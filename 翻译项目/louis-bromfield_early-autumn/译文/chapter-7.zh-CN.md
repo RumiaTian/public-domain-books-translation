@@ -11,14 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -206,12 +198,6 @@ And Olivia knew as she left the room that in the future she would have to deal w
 
 ### II /
 
-### II /
-
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -343,10 +329,6 @@ The little group turned away in silence, and in silence disappeared over the rim
 小小一群人默默转身，默默消失在山脊外、陡径下。这场秘密的葬礼完了；霍勒斯·彭特兰，只剩同波兰挖墓人在一起，到底回了家。
 
 ### III / 三
-
-### III /
-
-### III /
 
 ### III /
 
@@ -482,8 +464,6 @@ He waited because he understood, in the shrewdness of his long experience, that 
 
 ### IV /
 
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -525,8 +505,6 @@ The speculation fascinated her. The summer in Durham, even with the shadow of Ja
 这个推测叫她入迷。达勒姆的这个夏天，尽管罩着杰克之死的阴影，倒不像她怕的那样难捱；这桩新发展又勾着她的兴味——一样她从未观察过的东西……两个年轻人之间一段田园诗式的恋爱，而在她眼里，他们俩各是一个完满的、可爱的人。
 
 ### V / 五
-
-### V /
 
 ### V /
 

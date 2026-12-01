@@ -123,16 +123,6 @@ It will have to be told in a following chapter how it was that Fritz Schlessen h
 
 ## II The Beginning of Troubles /
 
-## II The Beginning of Troubles /
-
-## II The Beginning of Troubles /
-
-## II The Beginning of Troubles /
-
-## II The Beginning of Troubles /
-
-## II The Beginning of Troubles /
-
 ## II The Beginning of Troubles / 
 ===Original===
 
@@ -245,16 +235,6 @@ Then she walked forth from the house to a little arbour or summerhouse which was
 「什么也不用办；只把那张纸毁掉就是。」说着，太太转身回屋去了；弗里茨·施勒森望了望玛尔欣，当真把那张纸毁掉了。
 
 ## III The Question of the *Mitgift* / 三、嫁妆问题
-
-## III The Question of the *Mitgift* /
-
-## III The Question of the *Mitgift* /
-
-## III The Question of the *Mitgift* /
-
-## III The Question of the *Mitgift* /
-
-## III The Question of the *Mitgift* /
 
 ## III The Question of the *Mitgift* /
 
@@ -397,14 +377,6 @@ If she were to tell me that she did not want to see me any more in the Brunnenth
 
 ## IV The Frau Returns to the Simplicity of the Old Days /
 
-## IV The Frau Returns to the Simplicity of the Old Days /
-
-## IV The Frau Returns to the Simplicity of the Old Days /
-
-## IV The Frau Returns to the Simplicity of the Old Days /
-
-## IV The Frau Returns to the Simplicity of the Old Days /
-
 ## IV The Frau Returns to the Simplicity of the Old Days / 
 ===Original===
 
@@ -517,12 +489,6 @@ It was on the evening of that same day that Malchen, unaware that her mother’s
 「施瓦茨的尼娜·科巴德，等她家里点头，等了十年呢。眼下我正试一件大事情，旺季不完，钱上的话我一个字也不能说。」这个回答，玛尔欣只好将就；她也一点不慢地听出，这里头差不多算是许下了：旺季一完，事情自有分晓。
 
 ## V A *Zwanziger* Is a *Zwanziger* / 五、一兹旺齐格就是一兹旺齐格
-
-## V A *Zwanziger* Is a *Zwanziger* /
-
-## V A *Zwanziger* Is a *Zwanziger* /
-
-## V A *Zwanziger* Is a *Zwanziger* /
 
 ## V A *Zwanziger* Is a *Zwanziger* /
 
@@ -742,8 +708,6 @@ Shortly afterwards he was summoned into the Frau’s private room, and there had
 「这地方的名声都糟蹋成什么样了！」彼得说。「再说，我有时真怕把她逼疯了。昨天我对她说咱们得多买几头奶牛——唉，你真该看看她瞪我的那一眼！」
 
 ## VI Hoff the Butcher / 六、屠夫霍夫
-
-## VI Hoff the Butcher /
 
 ## VI Hoff the Butcher /
 

@@ -141,8 +141,6 @@ There were already several horses in the enclosure; they were taken round the ci
 围场里已有好几匹马；都照着赛跑时的同一方向——也就是逆着钟表指针的方向——绕圈遛。围场里还牵着些中等身量、腿脚结实、截短了尾的马，翡翠一眼认出那匹总在他近旁跑的小白马。两匹马互相轻轻地、友善地嘶了嘶。
 
 ### IV / 四
-
-### IV / 四
 ===Original===
 
 A bell was rung. The stablemen removed Emerald’s horsecloth. The Englishman, his eyes blinking under his spectacles owing to the sun, was showing his long yellow horse-like teeth as he came up with a whip under his arm, buttoning his gloves on his way. One of the stablemen picked up Emerald’s fluffy tail that reached almost to the back of his knees and placed it carefully on the seat of the racing buggy so that its light-coloured tip stuck out at the back. The shafts gave like elastic under the driver’s weight. Emerald took a peep round and saw him sitting almost over his haunches, his feet stretched wide apart on the shafts. Without any hurry, the driver took up the reins, then he shouted a brief order to the stablemen, who at once let go of the reins. Rejoicing at the coming race, Emerald at first plunged forward, but, reined in by those strong hands, he merely reared on his hind legs, shook his neck, and ran through the enclosure gate to the hippodrome at a strong restrained trot.

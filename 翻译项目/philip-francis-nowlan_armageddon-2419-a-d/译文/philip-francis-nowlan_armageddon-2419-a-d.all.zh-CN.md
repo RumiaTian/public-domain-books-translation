@@ -1,3 +1,375 @@
+## Foreword / 前言
+
+===Original===
+Elsewhere I have set down, for whatever interest they have in this, the 25th century, my personal recollections of the 20th century.
+
+Now it occurs to me that my memoirs of the 25th century may have an equal interest 500 years from now﻿—particularly in view of that unique perspective from which I have seen the 25th century, entering it as I did, in one leap across a gap of 492 years.
+
+This statement requires elucidation. There are still many in the world who are not familiar with my unique experience. Five centuries from now there may be many more, especially if civilization is fated to endure any worse convulsions than those which have occurred between 1975 AD and the present time.
+
+===Chinese===
+在别处，我已把本人对 20 世纪的种种回忆记录下来，供 25 世纪的人们各凭兴趣去读。
+
+如今我想到了，我对 25 世纪的回忆录，再过 500 年或许同样有人感兴趣——尤其鉴于我是从一个独特的视角看见这个 25 世纪的：像我那样，一步跨过 492 年的鸿沟走进它的人，世上再无第二个。
+
+这话需要解释。世上还有许多人并不了解我的独特经历。从今往后五个世纪，这样的人恐怕更多，尤其是倘若文明注定还要经受比公元 1975 年至今之间那些更剧烈的动荡的话。
+
+===Original===
+I should state therefore, that I, Anthony Rogers, am, so far as I know, the only man alive whose normal span of eighty-one years of life has been spread over a period of 573 years. To be precise, I lived the first twenty-nine years of my life between 1898 and 1927; the other fifty-two since 2419. The gap between these two, a period of nearly five hundred years, I spent in a state of suspended animation, free from the ravages of katabolic processes, and without any apparent effect on my physical or mental faculties.
+
+When I began my long sleep, man had just begun his real conquest of the air in a sudden series of transoceanic flights in airplanes driven by internal combustion motors. He had barely begun to speculate on the possibilities of harnessing subatomic forces, and had made no further practical penetration into the field of ethereal pulsations than the primitive radio and television of that day. The United States of America was the most powerful nation in the world, its political, financial, industrial and scientific influence being supreme; and in the arts also it was rapidly climbing into leadership.
+
+I awoke to find the America I knew a total wreck﻿—to find Americans a hunted race in their own land, hiding in the dense forests that covered the shattered and leveled ruins of their once magnificent cities, desperately preserving, and struggling to develop in their secret retreats, the remnants of their culture and science﻿—and the undying flame of their sturdy independence.
+
+===Chinese===
+因此我应当说明：我，安东尼·罗杰斯（Anthony Rogers），据我所知，是世上唯一一个把正常的 81 年寿命摊开在 573 年跨度里的人。确切地说，我一生头 29 年是在 1898 到 1927 年间度过的；其余 52 年则在 2419 年之后。这中间的空档，将近五百年的一段岁月，我处于假死状态，免受了分解代谢的摧残，身心机能也不见任何明显损伤。
+
+我开始长眠的时候，人类刚刚以内燃机驱动的飞机接连完成跨洋飞行，真正开始了对天空的征服。对驾驭亚原子力量的种种可能，人类才刚刚开始推测；对以太脉动领域的实际探索，也不比当日原始的无线电和电视更深入一步。美利坚合众国是世界上最强大的国家，政治、金融、工业和科学的影响都冠绝天下，在艺术上也正迅速跻身领袖之列。
+
+我一觉醒来，发现我熟识的美国已成一片废墟——发现美国人在自己的土地上沦为被追猎的种族，藏身于茂密的森林，森林覆盖着他们昔日辉煌城市那粉碎夷平的残骸；他们在秘密的藏身之地拼死保存、并勉力发展着自身文化科学的余脉——还有他们顽强独立精神的那簇不灭之火。
+
+===Original===
+World domination was in the hands of Mongolians and the center of world power lay in inland China, with Americans one of the few races of mankind unsubdued﻿—and it must be admitted in fairness to the truth, not worth the trouble of subduing in the eyes of the Han Airlords who ruled North America as titular tributaries of the Most Magnificent.
+
+For they needed not the forests in which the Americans lived, nor the resources of the vast territories these forests covered. With the perfection to which they had reduced the synthetic production of necessities and luxuries, their remarkable development of scientific processes and mechanical accomplishment of work, they had no economic need for the forests, and no economic desire for the enslaved labor of an unruly race.
+
+They had all they needed for their magnificently luxurious and degraded scheme of civilization, within the walls of the fifteen cities of sparkling glass they had flung skyward on the sites of ancient American centers, into the bowels of the earth underneath them, and with relatively small surrounding areas of agriculture.
+
+===Chinese===
+统治世界的大权握在蒙古人手里，世界权力的中心坐落在中国内陆；美国人则是人类中少数未被征服的种族之一——而且必须秉公承认一句实话：在汉人空主（Airlord）们眼里，是不值得费事去征服的。这些空主统治着北美，名义上不过是“至威大帝”（the Most Magnificent）的藩属。
+
+因为他们既不需要美国人栖身的那些森林，也不需要森林覆盖下广袤土地的资源。他们对必需品与奢侈品的合成生产已臻完善，科学流程与机械做工又发展得惊人，经济上既不需要森林，也毫无想要一个不驯种族之奴工的经济欲求。
+
+他们那套穷奢极欲而又堕落糜烂的文明所需的一切，尽在于此：十五座晶莹的玻璃城拔地撑天，矗立在昔日美国各大中心的旧址上，再往这些城市地底下的深处，加上周围相对不大的一片农业区。
+
+===Original===
+Complete domination of the air rendered communication between these centers a matter of ease and safety. Occasional destructive raids on the waste lands were considered all that was necessary to keep the “wild” Americans on the run within the shelter of their forests, and prevent their becoming a menace to the Han civilization.
+
+But nearly three hundred years of easily maintained security, the last century of which had been nearly sterile in scientific, social and economic progress, had softened and devitalized the Hans.
+
+It had likewise developed, beneath the protecting foliage of the forest, the growth of a vigorous new American civilization, remarkable in the mobility and flexibility of its organization, in its conquest of almost insuperable obstacles, in the development and guarding of its industrial and scientific resources, all in anticipation of that “Day of Hope” to which it had been looking forward for generations, when it would be strong enough to burst from the green chrysalis of the forests, soar into the upper air lanes and destroy the yellow incubus.
+
+===Chinese===
+完全的制空权，使这些中心之间的往来轻松而安全。对荒地偶尔来上几场毁灭性的空袭，便被他们认为足以让“野”美国人在森林庇护下疲于奔命，成不了汉人文明的威胁。
+
+然而，近三百年轻易维持的太平——其中最后一百年，科学、社会、经济几乎毫无进展——早已使汉人软弱涣散，失了元气。
+
+同样的岁月，却在森林的庇护枝叶之下，催生出一种蓬勃的新美国文明：其组织之机动灵活，其对几乎不可克服之障碍的征服，其工业与科学资源的开发与守护，皆蔚为可观——而这一切，都是为了迎接那个世世代代盼望着的“希望之日”（Day of Hope）：到那一天，它将强大到足以从森林这绿色的茧壳中破出，冲上高空的航道，摧毁那黄色的梦魇。
+
+===Original===
+At the time I awoke, the “Day of Hope” was almost at hand. I shall not attempt to set forth a detailed history of the Second War of Independence, for that has been recorded already by better historians than I am. Instead I shall confine myself largely to the part I was fortunate enough to play in this struggle and in the events leading up to it.
+
+It all resulted from my interest in radioactive gases. During the latter part of 1927 my company, the American Radioactive Gas Corporation, had been keeping me busy investigating reports of unusual phenomena observed in certain abandoned coal mines near the Wyoming Valley, in Pennsylvania.
+
+With two assistants and a complete equipment of scientific instruments, I began the exploration of a deserted working in a mountainous district, where several weeks before, a number of mining engineers had reported traces of carnotite1 and what they believed to be radioactive gases. Their report was not without foundation, it was apparent from the outset, for in our examination of the upper levels of the mine, our instruments indicated a vigorous radioactivity.
+
+===Chinese===
+在我醒来的时候，“希望之日”已近在眼前。我不打算细述第二次独立战争的始末，因为比我高明的史家早已记载过了。我将主要限于记述我在那场斗争及其前奏诸事中有幸扮演的角色。
+
+这一切都源于我对放射性气体的兴趣。1927 年后段，我所在的公司——美国放射性气体公司——一直忙着派我去调查宾夕法尼亚州怀俄明谷附近几座废弃煤矿中出现的异常现象的报告。
+
+我带着两名助手和成套的科学仪器，开始勘探一处山区里废弃的矿坑。几个星期前，好几名采矿工程师在那里报告发现了钒钾铀矿1（carnotite）的踪迹，以及他们认为是放射性的气体。他们的报告并非无稽之谈，这一点从一开始就显而易见，因为在我们检查矿井上层坑道时，仪器显示出了强烈的放射性。
+
+===Original===
+On the morning of December 15th, we descended to one of the lowest levels. To our surprise, we found no water there. Obviously it had drained off through some break in the strata. We noticed too that the rock in the side walls of the shaft was soft, evidently due to the radioactivity, and pieces crumbled under foot rather easily. We made our way cautiously down the shaft, when suddenly the rotted timbers above us gave way.
+
+I jumped ahead, barely escaping the avalanche of coal and soft rock, but my companions, who were several paces behind me, were buried under it, and undoubtedly met instant death.
+
+I was trapped. Return was impossible. With my electric torch I explored the shaft to its end, but could find no other way out. The air became increasingly difficult to breathe, probably from the rapid accumulation of the radioactive gas. In a little while my senses reeled and I lost consciousness.
+
+===Chinese===
+12 月 15 日早晨，我们下到最低的一层坑道。奇怪的是，那里竟然没有积水，显然是通过地层某处的裂口排干了。我们还注意到竖井侧壁的岩石发软，显然是放射性所致，碎块在脚下轻轻一踩就酥。我们小心翼翼地顺井而下，忽听头顶朽烂的坑木轰然塌落。
+
+我朝前一跳，堪堪躲过那阵煤块和酥石的崩落，可落后我几步的两个同伴被埋在了下面，无疑是当场殒命。
+
+我被困住了。退路已断。我用电筒把竖井探到了头，却再找不到别的出口。空气越来越难呼吸，多半是放射性气体迅速积聚的缘故。不多时，我便天旋地转，失去了知觉。
+
+===Original===
+When I awoke, there was a cool and refreshing circulation of air in the shaft. I had no thought that I had been unconscious more than a few hours, although it seems that the radioactive gas had kept me in a state of suspended animation for something like 500 years. My awakening, I figured out later, had been due to some shifting of the strata which reopened the shaft and cleared the atmosphere in the working. This must have been the case, for I was able to struggle back up the shaft over a pile of debris, and stagger up the long incline to the mouth of the mine, where an entirely different world, overgrown with a vast forest and no visible sign of human habitation, met my eyes.
+
+I shall pass over the days of mental agony that followed in my attempt to grasp the meaning of it all. There were times when I felt that I was on the verge of insanity. I roamed the unfamiliar forest like a lost soul. Had it not been for the necessity of improvising traps and crude clubs with which to slay my food, I believe I should have gone mad.
+
+Suffice it to say, however, that I survived this psychic crisis. I shall begin my narrative proper with my first contact with Americans of the year 2419 AD.
+
+===Chinese===
+再醒来时，井里有一股清凉宜人的流通空气。我绝想不到自己已昏迷了不止几个钟头，尽管看来那放射性气体让我处于假死状态，一躺约莫 500 年。我的醒来，我后来推想，是地层某种变动重新打通了竖井，廓清了坑道里的空气。必定如此，因为我才能攀过一堆碎石挣扎着爬回竖井，摇摇晃晃走上长长的斜坡，到了坑口——在那里迎接我双眼的，是一个全然不同的世界：一片浩瀚的森林覆满大地，看不见一丝人烟。
+
+此后那些日子里，我竭力想领悟这一切的含义，其间精神上的苦楚我不必细表。有几次，我觉得自己已在疯狂的边缘。我像个迷失的魂灵，在陌生的林子里游荡。若不是为了生存不得不就地设陷阱、削粗棍来猎杀果腹的野物，我相信自己早已疯了。
+
+不过，可以说我熬过了这场精神危机。我的正文，就从公元 2419 年我同美国人的第一次接触讲起。
+
+## I Floating Men / I 飘浮的人
+
+===Original===
+My first glimpse of a human being of the 25th century was obtained through a portion of woodland where the trees were thinly scattered, with a dense forest beyond.
+
+I had been wandering along aimlessly, and hopelessly, musing over my strange fate, when I noticed a figure that cautiously backed out of the dense growth across the glade. I was about to call out joyfully, but there was something furtive about the figure that prevented me. The boy’s attention (for it seemed to be a lad of fifteen or sixteen) was centered tensely on the heavy growth of trees from which he had just emerged.
+
+He was clad in rather tight-fitting garments entirely of green, and wore a helmet-like cap of the same color. High around his waist he wore a broad, thick belt, which bulked up in the back across the shoulders, into something of the proportions of a knapsack.
+
+===Chinese===
+我对 25 世纪人类的第一瞥，是隔着一片树木疏疏落落的林地得到的，林地外头便是一座密林。
+
+我正漫无目的地、绝望地游荡着，想着自己离奇的命运，忽然注意到一个人影，正小心翼翼地从密林里退出来，退向林间空地这边。我正要欢欣地呼喊，那人影却带着股鬼祟劲儿，让我把话咽了回去。那孩子——看去是个十五六岁的少年——的注意力，全绷在他刚钻出来的那片密林上。
+
+他穿着一身相当贴身的全绿衣装，戴一顶同色的头盔式便帽。腰间高高地系着一条又宽又厚的腰带，腰带在背后顺着双肩鼓起，大小颇像个背包。
+
+===Original===
+As I was taking in these details, there came a vivid flash and heavy detonation, like that of a hand grenade, not far to the left of him. He threw up an arm and staggered a bit in a queer, gliding way; then he recovered himself and slipped cautiously away from the place of the explosion, crouching slightly, and still facing the denser part of the forest. Every few steps he would raise his arm, and point into the forest with something he held in his hand. Wherever he pointed there was a terrific explosion, deeper in among the trees. It came to me then that he was shooting with some form of pistol, though there was neither flash nor detonation from the muzzle of the weapon itself.
+
+After firing several times, he seemed to come to a sudden resolution, and turning in my general direction, leaped﻿—to my amazement sailing through the air between the sparsely scattered trees in such a jump as I had never in my life seen before. That leap must have carried him a full fifty feet, although at the height of his arc, he was not more than ten or twelve feet from the ground.
+
+When he alighted, his foot caught in a projecting root, and he sprawled gently forward. I say “gently” for he did not crash down as I expected him to do. The only thing I could compare it with was a slow-motion cinema, although I had never seen one in which horizontal motions were registered at normal speed and only the vertical movements were slowed down.
+
+===Chinese===
+我正打量这些细节，忽见他左近不远处闪起一道强光，响起一声沉重的爆响，像手榴弹炸了。他扬起一条手臂，以一种古怪的、滑翔似的姿态踉跄了一下，随即稳住身子，小心翼翼地挪离爆炸地点，微微弓着身，仍旧面朝密林那面。每隔几步，他就举起手臂，用手里的什么东西朝林中一指。他指到哪里，林子深处哪里便腾起一声骇人的爆炸。我这才明白，他是在用某种手枪射击，只是那枪的枪口既不冒火，也不发响。
+
+打了几枪之后，他似乎猛然拿定了主意，转身朝着我的方向一跃——令我惊愕的是，他竟从疏落的树木之间凌空飞掠过去，那一跃是我平生从未见过的。那一跳准有足足五十英尺远，尽管在弧线的顶点，他离地也不过十英尺或十二英尺。
+
+他落地时，脚绊在一根凸出的树根上，身子朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
+
+===Original===
+Due to my surprise, I suppose my brain did not function with its normal quickness, for I gazed at the prone figure for several seconds before I saw the blood that oozed out from under the tight green cap. Regaining my power of action, I dragged him out of sight back of the big tree. For a few moments I busied myself in an attempt to staunch the flow of blood. The wound was not a deep one. My companion was more dazed than hurt. But what of the pursuers?
+
+I took the weapon from his grasp and examined it hurriedly. It was not unlike the automatic pistol to which I was accustomed, except that it apparently fired with a button instead of a trigger. I inserted several fresh rounds of ammunition into its magazine from my companion’s belt, as rapidly as I could, for I soon heard, near us, the suppressed conversation of his pursuers.
+
+There followed a series of explosions round about us, but none very close. They evidently had not spotted our hiding place, and were firing at random.
+
+===Chinese===
+大约是惊愕之故，我的脑子不如平常转得快，我对那趴伏的身影盯了好几秒，才看见血从他紧束的绿帽底下渗出来。我回过神来，把他拖到一棵大树后面藏好。有一阵子我忙着替他止血。伤得不深。我的同伴与其说伤着了，不如说吓晕了。可追赶他的人呢？
+
+我从他手里取过武器，匆匆察看。它同我惯用的自动手枪没多大差别，只是显然用按钮击发，而不是扳机。我赶紧从同伴的腰带上取弹，往弹匣里压进几发新弹，因为我很快便听见，追兵压低嗓门的交谈声已到了近旁。
+
+接着我们四周炸开了一连串爆炸，但都不很近。他们显然没有发现我们的藏身处，是在乱射。
+
+===Original===
+I waited tensely, balancing the gun in my hand, to accustom myself to its weight and probable throw.
+
+Then I saw a movement in the green foliage of a tree not far away, and the head and face of a man appeared. Like my companion, he was clad entirely in green, which made his figure difficult to distinguish. But his face could be seen clearly. It was an evil face, and had murder in it.
+
+That decided me. I raised the gun and fired. My aim was bad, for there was no kick in the gun, as I had expected, and I hit the trunk of the tree several feet below him. It blew him from his perch like a crumpled bit of paper, and he *floated* down to the ground, like some limp, dead thing, gently lowered by an invisible hand. The tree, its trunk blown apart by the explosion, crashed down.
+
+===Chinese===
+我紧张地等着，手里掂着枪掂来掂去，好习惯它的分量和大概的弹道。
+
+随后我看见不远处一棵树的绿荫里一动，探出一颗男人的头和一张脸。他同我的同伴一样，通身绿装，身影难以分辨。但那张脸看得分明。那是张凶恶的脸，脸上写着杀机。
+
+这一下我拿定了主意。我举枪就打。准头很差，因为枪全无我预想的后坐力，我打中了他脚下方好几英尺的树干。爆炸把他从栖身处掀了出去，像一团揉皱的纸，他*飘*落到地面，像一件瘫软的死物，被一只看不见的手轻轻放下。那棵树，树干被炸得迸裂，轰然倒下。
+
+===Original===
+There followed another series of explosions around us. These guns we were using made no sound in the firing, and my opponents were evidently as much at sea as to my position as I was to theirs. So I made no attempt to reply to their fire, contenting myself with keeping a sharp lookout in their general direction. And patience had its reward.
+
+Very soon I saw a cautious movement in the top of another tree. Exposing myself as little as possible, I aimed carefully at the tree trunk and fired again. A shriek followed the explosion. I heard the tree crash down; then a groan.
+
+There was silence for a while. Then I heard a faint sound of boughs swishing. I shot three times in its direction, pressing the button as rapidly as I could. Branches crashed down where my shells had exploded, but there was no body.
+
+===Chinese===
+我们周围又炸开一连串爆炸。我们用的这种枪发射时毫无声息，我的对手们显然摸不清我的位置，一如我摸不清他们的。所以我干脆不还击，只朝着他们大致的方向严密警戒。耐心得了报偿。
+
+很快，我看见另一棵树梢上有个谨慎的动作。我尽量少暴露自己，仔细瞄准树干，又开了一枪。爆炸之后是一声惨叫。我听见那树轰然倒下；接着一声呻吟。
+
+沉寂了一阵。然后我听见树枝晃动的轻微沙沙声。我朝那方向连开三枪，按钮按得飞快。我的弹头炸过之处，断枝纷纷砸落，却不见尸体。
+
+===Original===
+Then I saw one of them. He was starting one of those amazing leaps from the bough of one tree to another, about forty feet away.
+
+I threw up my gun impulsively and fired. By now I had gotten the feel of the weapon, and my aim was good. I hit him. The “bullet” must have penetrated his body and exploded. For one moment I saw him flying through the air. Then the explosion, and he had vanished. He never finished his leap. It was annihilation.
+
+How many more of them there were I don’t know. But this must have been too much for them. They used a final round of shells on us, all of which exploded harmlessly, and shortly after I heard them swishing and crashing away from us through the tree tops. Not one of them descended to earth.
+
+===Chinese===
+然后我看见了他们中的一个。他正从一棵树的枝头朝四十英尺开外另一棵树的枝头，起跳那样惊人的一跃。
+
+我不由自主地扬枪便打。到这时我已摸熟了这件武器的脾性，打得准。我打中了他。那“弹头”想必穿透了他的身体，随即爆炸。有一瞬，我看见他还在空中飞；接着爆炸，他没了踪影。他那一跃再也没能完成。那是彻底的湮灭。
+
+他们还剩多少人，我不知道。但这一下必定够他们受的了。他们朝我们打出最后一轮弹，全都炸了个空，不多时我便听见他们掠过树梢远去，枝叶沙沙作响、咔嚓折断，越来越远。没有一个人落回地面。
+
+===Original===
+Now I had time to give some attention to my companion. She was, I found, a girl, and not a boy. Despite her bulky appearance, due to the peculiar belt strapped around her body high up under the arms, she was very slender, and very pretty.
+
+There was a stream not far away, from which I brought water and bathed her face and wound.
+
+Apparently the mystery of these long leaps, the monkey-like ability to jump from bough to bough, and of the bodies that floated gently down instead of falling, lay in the belt. The thing was some sort of anti-gravity belt that almost balanced the weight of the wearer, thereby tremendously multiplying the propulsive power of the leg muscles, and the lifting power of the arms.
+
+===Chinese===
+这时我才有工夫照看我的同伴。我发现，她是个姑娘，不是小子。尽管那样子显得臃肿——是因为腋下高高地捆在身上的那条古怪腰带——她其实非常苗条，也非常漂亮。
+
+不远处有一条溪，我打来水，替她洗脸、洗伤口。
+
+这些长跳的秘密，这种从枝头跳到枝头的猿猴般的本事，还有那些身子轻轻飘落而非坠地的现象，显然全在这条腰带上。这是某种反重力腰带，几乎把穿戴者的体重平衡掉，从而极大地放大了腿部肌肉的蹬力和双臂的提力。
+
+===Original===
+When the girl came to, she regarded me as curiously as I did her, and promptly began to quiz me. Her accent and intonation puzzled me a lot, but nevertheless we were able to understand each other fairly well, except for certain words and phrases. I explained what had happened while she lay unconscious, and she thanked me simply for saving her life.
+
+“You are a strange exchange,” she said, eying my clothing quizzically. Evidently she found it mirth-provoking by contrast with her own neatly efficient garb. “Don’t you understand what I mean by ‘exchange?’ I mean ah﻿—let me see﻿—a stranger, somebody from some other gang. What gang do you belong to?” (She pronounced it “gan,” with only a suspicion of a nasal sound.)
+
+I laughed. “I’m not a gangster,” I said. But she evidently did not understand this word. “I don’t belong to any gang,” I explained, “and never did. Does everybody belong to a gang nowadays?”
+
+===Chinese===
+姑娘醒过来后，她好奇地打量我，一如我打量她，随即开始盘问我。她的口音和语调让我大为困惑，但除去某些字眼和短语，我们彼此还算听得懂。我把她昏迷期间发生的事讲了一遍，她朴实地谢我救了她的命。
+
+“你是个古怪的交换员，”她说，带着打趣的神气打量我的衣着。显然，同她自己那身利落合用的装束一比，她觉得我这身着实可乐。“你不懂我说的‘交换员’是什么意思吗？我是说呃——让我想想——一个外乡人，从别的帮来的人。你是哪个帮的？”（她把这个词念成“甘”，鼻音若有若无。）
+
+我笑了。“我不是匪帮分子，”我说。可她显然听不懂这个词。“我不属于任何帮，”我解释道，“从来也不属于。如今人人都得入帮吗？”
+
+===Original===
+“Naturally,” she said, frowning. “If you don’t belong to a gang, where and how do you live? Why have you not found and joined a gang? How do you eat? Where do you get your clothing?”
+
+“I’ve been eating wild game for the past two weeks,” I explained, “and this clothing I﻿—er﻿—ah﻿—.” I paused, wondering how I could explain that it must be many hundred years old.
+
+In the end I saw I would have to tell my story as well as I could, piecing it together with my assumptions as to what had happened. She listened patiently; incredulously at first, but with more confidence as I went on. When I had finished, she sat thinking for a long time.
+
+===Chinese===
+“那当然，”她皱着眉说，“不入帮，你在哪儿住、怎么活？你怎么还没找到个帮加进去？你吃什么？衣服从哪儿来？”
+
+“这两个星期我一直吃野味，”我解释说，“这身衣服嘛，我——呃——啊——”我顿住了，不知怎样才能解释清楚，这身衣服只怕已有好几百年历史。
+
+到头来我明白了，只好尽我所能把我的经历讲出来，再拼上我对眼前时局的种种推测。她耐心听着，起初不敢信，越听越信。我讲完了，她坐着想了很久。
+
+===Original===
+“That’s hard to believe,” she said, “but I believe it.” She looked me over with frank interest.
+
+“Were you married when you slipped into unconsciousness down in that mine?” she asked me suddenly. I assured her I had never married. “Well, that simplifies matters,” she continued. “You see, if you were technically classed as a family man, I could take you back only as an invited exchange and I, being unmarried, and no relation of yours, couldn’t do the inviting.”
+
+===Chinese===
+“这事难以相信，”她说，“可我信。”她落落大方、饶有兴致地把我上下打量了一遍。
+
+“你在那矿底下失去知觉的时候，成过家吗？”她突然问我。我向她保证，我从未结过婚。“嗯，那就简单了，”她接着说，“要知道，倘若照规矩把你归为有家室的人，我就只能把你当受邀请的交换员带回去，而我呢，未婚，又同你没有亲缘，是发不了这个邀请的。”
+
+## II The Forest Gangs / II 森林帮派
+
+===Original===
+She gave me a brief outline of the very peculiar social and economic system under which her people lived. At least it seemed very peculiar from my 20th century viewpoint.
+
+I learned with amazement that exactly 492 years had passed over my head as I lay unconscious in the mine.
+
+Wilma, for that was her name, did not profess to be a historian, and so could give me only a sketchy outline of the wars that had been fought, and the manner in which such radical changes had come about. It seemed that another war had followed the First World War, in which nearly all the European nations had banded together to break the financial and industrial power of America. They succeeded in their purpose, though they were beaten, for the war was a terrific one, and left America, like themselves, gasping, bleeding and disorganized, with only the hollow shell of a victory.
+
+===Chinese===
+她给我粗略讲了她的人民生活于其下的那套极为独特的社会经济制度。至少，从我这 20 世纪的眼光看，它独特极了。
+
+我惊愕地得知，正当我在矿井里不省人事地躺着时，整整 492 年从我头顶上过去了。
+
+威尔玛——她叫这个名字——不自命史家，所以关于历次战争、关于这些剧变何以发生，她只能给我一个粗疏的轮廓。似乎第一次世界大战之后又打了一场战争，几乎所有欧洲国家结成一伙，要摧垮美国的金融与工业力量。他们达到了目的，尽管吃了败仗，因为那是一场空前惨烈的战争，打得美国同他们自己一样，喘息、流血、溃乱，只落得一副胜利的空壳。
+
+===Original===
+This opportunity had been seized by the Russian Soviets, who had made a coalition with the Chinese, to sweep over all Europe and reduce it to a state of chaos.
+
+America, industrially geared to world production and the world trade, collapsed economically, and there ensued a long period of stagnation and desperate attempts at economic reconstruction. But it was impossible to stave off war with the Mongolians, who by now had subjugated the Russians, and were aiming at a world empire.
+
+In about 2109, it seems, the conflict was finally precipitated. The Mongolians, with overwhelming fleets of great airships, and a science that far outstripped that of crippled America, swept in over the Pacific and Atlantic Coasts, and down from Canada, annihilating American aircraft, armies and cities with their terrific “disintegrator” rays. These rays were projected from a machine not unlike a searchlight in appearance, the reflector of which, however, was not material substance, but a complicated balance of interacting electronic forces. This resulted in a terribly destructive beam. Under its influence, material substance melted into “nothingness”; i.e., into electronic vibrations. It destroyed all then known substances, from air to the most dense metals and stone.
+
+===Chinese===
+俄国苏维埃抓住了这个机会，同中国人结成联盟，横扫全欧，把它推入一片混乱。
+
+美国，这个为世界生产和世界贸易开足了工业马力的国家，经济上崩溃了，随后是漫长的停滞，和一次次拼死的重建努力。但同蒙古人的战争终究无法避免——他们这时已降服了俄国人，正觊觎着一个世界帝国。
+
+大约在 2109 年，冲突终于爆发。蒙古人凭着压倒性的巨型飞艇舰队，凭着远非残废的美国所能企及的科学，从太平洋和大西洋海岸扑进来，又从加拿大压下来，用他们那可怕的“裂解”射线（disintegrator ray），把美国的飞机、军队和城市一一荡平。这种射线由一种外表很像探照灯的机器射出，只是它的反射器并非实体物质，而是一组相互作用的电子力的精巧平衡。这便造成了一道毁灭力骇人的光束。在它的作用之下，物质熔解为“虚无”，也就是化为电子振动。从空气到最致密的金属和岩石，当时一切已知的物质，它都能销毁。
+
+===Original===
+They settled down to the establishment of what became known as the Han Dynasty in America, as a sort of province in their World Empire.
+
+Those were terrible days for the Americans. They were hunted like wild beasts. Only those survived who finally found refuge in mountains, canyons and forests. Government was at an end among them. Anarchy prevailed for several generations. Most would have been eager to submit to the Hans, even if it meant slavery. But the Hans did not want them, for they themselves had marvelous machinery and scientific process by which all difficult labor was accomplished.
+
+Ultimately they stopped their active search for, and annihilation of, the widely scattered groups of now savage Americans. So long as they remained hidden in their forests, and did not venture near the great cities the Hans had built, little attention was paid to them.
+
+===Chinese===
+他们安顿下来，建立了后来所称的美洲汉人王朝（Han Dynasty），作为他们世界帝国的一个行省。
+
+对美国人来说，那是可怕的岁月。他们像野兽一样被追猎。只有最终逃进深山、峡谷和森林的人才活了下来。政府在他们中间已告终结。无政府状态延续了数代。多数人本会巴不得投降汉人，哪怕这意味着为奴。可汉人不要他们，因为汉人自己有神妙的机器和科学流程，一切苦役重活都办得了。
+
+到头来，汉人停止了对这些四散各地、已经野化的美国人积极的搜捕和剿灭。只要他们躲在森林里，不走近汉人新建的大城，便没有谁来多加理会。
+
+===Original===
+Then began the building of the new American civilization. Families and individuals gathered together in clans or “gangs” for mutual protection. For nearly a century they lived a nomadic and primitive life, moving from place to place, in desperate fear of the casual and occasional Han air raids, and the terrible disintegrator ray. As the frequency of these raids decreased, they began to stay permanently in given localities, organizing upon lines which in many respects were similar to those of the military households of the Norman feudal barons, except that instead of gathering together in castles, their defense tactics necessitated a certain scattering of living quarters for families and individuals. They lived virtually in the open air, in the forests, in green tents, resorting to camouflage tactics that would conceal their presence from air observers. They dug underground factories and laboratories, that they might better be shielded from the electrical detectors of the Hans. They tapped the radio communication lines of the Hans, with crude instruments at first; better ones later on. They bent every effort toward the redevelopment of science. For many generations they labored as unseen, unknown scholars of the Hans, picking up their knowledge piecemeal, as fast as they were able to.
+
+During the earlier part of this period, there were many deadly wars fought between the various gangs, and occasional courageous but childishly futile attacks upon the Hans, followed by terribly punitive raids.
+
+===Chinese===
+接着，新的美国文明开始奠基。家庭和个人为互助自卫聚成氏族，也就是“帮”。将近一个世纪，他们过着游牧般的原始生活，辗转迁徙，时时惧怕汉人随兴偶发的空袭和那可怕的裂解射线。随着空袭渐稀，他们开始长居在固定的地方，其组织的路数，许多方面同诺曼封建男爵的军户相仿，只是他们不聚堡而居，其防御战术反倒要求家庭和个人把住处适当散开。他们差不多就住在露天，住在森林里、绿帐篷里，用伪装战术瞒过空中观察者的眼睛。他们掘出地下的工厂和实验室，好更稳妥地躲开汉人的电探仪。他们最初用粗陋的仪器窃接汉人的无线电讯线路，后来仪器越来越好。他们把全副气力用在科学的复兴上。多少代人，他们做着汉人看不见、不知名的学子，捡拾着汉人的知识，能多快捡多快。
+
+在这段时期的前半，各帮之间打过许多你死我活的战争，对汉人也偶有勇敢却幼稚得徒劳的攻击，换来的则是残忍至极的惩罚性空袭。
+
+===Original===
+But as knowledge progressed, the sense of American brotherhood redeveloped. Reciprocal arrangements were made among the gangs over constantly increasing areas. Trade developed to a certain extent, as between one gang and another. But the interchange of knowledge became more important than that of goods, as skill in the handling of synthetic processes developed.
+
+Within the gang, an economy was developed that was a compromise between individual liberty and a military socialism. The right of private property was limited practically to personal possessions, but private privileges were many, and sacredly regarded. Stimulation to achievement lay chiefly in the winning of various kinds of leadership and prerogatives, and only in a very limited degree in the hope of owning anything that might be classified as “wealth,” and nothing that might be classified as “resources.” Resources of every description, for military safety and efficiency, belonged as a matter of public interest to the community as a whole.
+
+In the meantime, through these many generations, the Hans had developed a luxury economy, and with it the perfection of gilded vice and degradation. The Americans were regarded as “wild men of the woods.” And since they neither needed nor wanted the woods or the wild men, they treated them as beasts, and were conscious of no human brotherhood with them. As time went on, and synthetic processes of producing foods and materials were further developed, less and less ground was needed by the Hans for the purposes of agriculture, and finally, even the working of mines was abandoned when it became cheaper to build up metal from electronic vibrations than to dig them out of the ground.
+
+===Chinese===
+但随着知识的长进，美国人的手足之情重新萌发。帮与帮之间在越来越大的地面上订下互惠之约。贸易有了相当的发展，一帮同另一帮互通有无。但随着合成工艺日益娴熟，知识的交换变得比货物的交换更为紧要。
+
+在帮的内部，发展出一种介于个人自由与军事社会主义之间的折中经济。私产权实际上仅限于个人随身之物，但私人特权繁多，且受神圣的尊重。进取的激励，主要在于赢得种种领导和特权，而指望拥有任何称得上“财富”的东西的成分极少，至于称得上“资源”的东西，则一丝也没有。为了军事上的安全与效率，一切资源不问种类，作为公益，一概属于整个社群。
+
+与此同时，这许多代人里，汉人发展出了奢侈经济，也把它那镀金的罪恶与堕落修到了极致。美国人被看作“林中野人”。既然汉人既不需要也不想要那片林子和那些野人，他们便把他们当畜生对待，对他们没有半点人类手足之情。随着时日推移，生产食物和材料的合成工艺进一步发展，汉人农作所需的地面越来越少，到末了，连开矿也废了——从电子振动里筑造金属，已比从地里挖出来还要便宜。
+
+===Original===
+The Han race, devitalized by its vices and luxuries, with machinery and scientific processes to satisfy its every want, with virtually no necessity of labor, began to assume a defensive attitude toward the Americans.
+
+And quite naturally, the Americans regarded the Hans with a deep, grim hatred. Conscious of individual superiority as men, knowing that latterly they were outstripping the Hans in science and civilization, they longed desperately for the day when they should be powerful enough to rise and annihilate the Yellow Blight that lay over the continent.
+
+At the time of my awakening, the gangs were rather loosely organized, but were considering the establishment of a special military force, whose special business it would be to harry the Hans and bring down their air ships whenever possible without causing general alarm among the Mongolians. This force was destined to become the nucleus of the national force, when the Day of Retribution arrived. But that, however, did not happen for ten years, and is another story.
+
+===Chinese===
+汉人这个种族，被罪恶和奢侈淘空了元气，有机器和科学流程满足每一分欲望，几乎全无劳动的必要，开始对美国人摆出守势。
+
+而美国人视汉人为死敌，怀着一腔深沉、冷峻的仇恨，这也再自然不过。他们自知作为人是优越的，知道自己在科学和文明上近来已后来居上，他们拼命巴望着那一天——强大到足以奋起，把罩在这片大陆上的黄色瘟疫斩尽杀绝。
+
+我醒来的时候，各帮组织还相当松散，但已在酝酿建立一支特别的军旅，专责袭扰汉人，并在不惊动蒙古人全局的前提下，凡有可能便击落他们的飞艇。这支力量，命定要在报应之日（Day of Retribution）来临时，成为国家军队的核心。可那件事，十年后才发生，是另一个故事了。
+
+===Original===
+Wilma told me she was a member of the Wyoming Gang, which claimed the entire Wyoming Valley as its territory, under the leadership of Boss Hart. Her mother and father were dead, and she was unmarried, so she was not a “family member.” She lived in a little group of tents known as Camp 17, under a woman Camp Boss, with seven other girls.
+
+Her duties alternated between military or police scouting and factory work. For the two-week period which would end the next day, she had been on “air patrol.” This did not mean, as I first imagined, that she was flying, but rather that she was on the lookout for Han ships over this outlying section of the Wyoming territory, and had spent most of her time perched in the tree tops scanning the skies. Had she seen one she would have fired a “drop flare” several miles off to one side, which would ignite when it was floating vertically toward the earth, so that the direction or point from which if had been fired might not be guessed by the airship and bring a blasting play of the disintegrator ray in her vicinity. Other members of the air patrol would send up rockets on seeing hers, until finally a scout equipped with an ultrophone, which, unlike the ancient radio, operated on the ultronic ethereal vibrations, would pass the warning simultaneously to the headquarters of the Wyoming Gang and other communities within a radius of several hundred miles, not to mention the few American rocket ships that might be in the air, and which instantly would duck to cover either through forest clearings or by flattening down to earth in green fields where their coloring would probably protect them from observation. The favorite American method of propulsion was known as “rocketing.” The “rocket” is what I would describe, from my 20th century comprehension of the matter, as an extremely powerful gas blast, atomically produced through the stimulation of chemical action. Scientists of today regard it as a childishly simple reaction, but by that very virtue, most economical and efficient.
+
+===Chinese===
+威尔玛告诉我，她是怀俄明帮的成员，这个帮在哈特头领治下，把整条怀俄明谷都算作自家地界。她父母双亡，又未婚，所以算不上“有家室的成员”（family member）。她住在一小片帐篷群里，叫 17 号营，营地头领是位女子，同她一起的还有七个姑娘。
+
+她的差事在军警斥候和工厂活计之间轮换。到明天为止的这两个星期，她一直担任“空巡”。这并不像我起初想象的那样是飞天，而是在怀俄明地界的边远地段了望汉船，大部分时间都栖在树梢上扫视天空。倘若看见一艘，她就该朝侧面几英里外打出一发“降落闪光弹”（drop flare），它要在竖直向地面飘落时才点燃，这样飞艇便猜不出它发射的方位点，也就不会招来她近旁一场裂解射线的轰扫。空巡的其他成员见了她的信号便升火箭，直到最后，由一名带超波电话的斥候——它不像古老的无线电，靠的是以太中的超波振动——把警报同时传到怀俄明帮总部和方圆数百英里的其他社群，更不用说空中那几艘美国火箭船了：它们会立即躲避隐藏，或钻林间空地，或平贴在绿野上，靠颜色多半逃过眼睛。美国人最得意的推进法子叫“火箭推进”（rocketing）。以我对这问题的 20 世纪理解，这“火箭”是一股极其强大的气体喷流，由激发化学作用在原子层面产生。今日的科学家视之为幼稚简单的反应，可恰恰凭着这一点，它最经济、最高效。
+
+===Original===
+But tomorrow, she explained, she would go back to work in the cloth plant, where she would take charge of one of the synthetic processes by which those wonderful substitutes for woven fabrics of wool, cotton and silk are produced. At the end of another two weeks, she would be back on military duty again, perhaps at the same work, or maybe as a “contact guard,” on duty where the territory of the Wyomings merged with that of the Delawares, or the “Susquannas” (Susquehannas) or one of the half dozen other “gangs” in that section of the country which I knew as Pennsylvania and New York States.
+
+Wilma cleared up for me the mystery of those flying leaps which she and her assailants had made, and explained in the following manner, how the inertron belt balances weight:
+
+“Jumpers” were in common use at the time I “awoke,” though they were costly, for at that time inertron had not been produced in very great quantity. They were very useful in the forest. They were belts, strapped high under the arms, containing an amount of inertron adjusted to the wearer’s weight and purposes. In effect they made a man weigh as little as he desired; two pounds if he liked.
+
+===Chinese===
+但明天，她解释说，她就要回织布厂上工了，在那里掌管一道合成工序——毛、棉、丝织物的那些神奇替代品便是这样造出来的。再过两周，她又该回军务了，也许还是这份差事，也许当“交界哨”（contact guard），驻在怀俄明地界同特拉华人、同“萨斯奎哈纳人”（Susquannas，即 Susquehannas）或那一带——我所知道的宾夕法尼亚州和纽约州——另外半打“帮”中某一帮交界的地方。
+
+威尔玛给我解开了她同袭击者那些飞翔跳跃之谜，并这样讲解了因纳特隆腰带如何平衡体重：
+
+“跳跃带”在我“醒来”的当时已很通行，只是昂贵，因为那时因纳特隆的产量还不大。在森林里它们非常有用。那是系在腋下高处的腰带，里面装的因纳特隆分量，按穿戴者的体重和用途调配。实际上，它能让一个人想多轻就多轻；乐意的话，两磅重也行。
+
+===Original===
+“Floaters” are a later development of “jumpers”﻿—rocket motors encased in inertron blocks and strapped to the back in such a way that the wearer floats, when drifting, facing slightly downward. With his motor in operation, he moves like a diver, headforemost, controlling his direction by twisting his body and by movements of his outstretched arms and hands. Ballast weights locked in the front of the belt adjust weight and lift. Some men prefer a few ounces of weight in floating, using a slight motor thrust to overcome this. Others prefer a buoyance balance of a few ounces. The inadvertent dropping of weight is not a serious matter. The motor thrust always can be used to descend. But as an extra precaution, in case the motor should fail, for any reason, there are built into every belt a number of detachable sections, one or more of which can be discarded to balance off any loss in weight.
+
+“But who were your assailants,” I asked, “and why were you attacked?”
+
+Her assailants, she told me, were members of an outlaw gang, referred to as “Bad Bloods,” a group which for several generations had been under the domination of conscienceless leaders who tried to advance the interests of their clan by tactics which their neighbors had come to regard as unfair, and who in consequence had been virtually boycotted. Their purpose had been to slay her near the Delaware frontier, making it appear that the crime had been committed by Delaware scouts and thus embroil the Delawares and Wyomings in acts of reprisal against each other, or at least cause suspicions.
+
+===Chinese===
+“浮游器”（Floater）是“跳跃带”后来的发展——火箭发动机封装在因纳特隆块里，捆在背上，穿戴者飘行时面朝下略作俯姿。发动机一开，他便像潜水员一样头朝前游动，靠拧转身体和张开的双臂双手控制方向。锁在腰带前部的配重调整重量与升力。有的人喜欢飘行时带几盎司的重量，用一点发动机推力抵消；有的人喜欢几盎司的浮力平衡。无意中掉了分量也不打紧，发动机的推力总可以用来下降。但为防万一发动机因故失灵，每条腰带里都嵌着几节可拆的组件，丢掉一节或几节，便可抵偿任何失重。
+
+“可袭击你的是什么人，”我问，“他们为什么袭击你？”
+
+袭击她的人，她告诉我，是一个匪帮的成员，人称“劣血帮”。这个帮几代人都在一伙没良心的头领把持之下，这伙人专靠邻帮视为不正当的手段谋本帮的好处，结果被大家事实上抵制了。他们那回的目的，是要在特拉华边界附近杀死她，做出是特拉华斥候作案的样子，好挑动特拉华帮和怀俄明帮彼此报复，至少也要种下嫌疑。
+
+===Original===
+Fortunately they had not succeeded in surprising her, and she had been successful in dodging them for some two hours before the shooting began, at the moment when I arrived on the scene.
+
+“But we must not stay here talking,” Wilma concluded. “I have to take you in, and besides I must report this attack right away. I think we had better slip over to the other side of the mountain. Whoever is on that post will have a phone, and I can make a direct report. But you’ll have to have a belt. Mine alone won’t help much against our combined weights, and there’s little to be gained by jumping heavy. It’s almost as bad as walking.”
+
+After a little search, we found one of the men I had killed, who had floated down among the trees some distance away and whose belt was not badly damaged. In detaching it from his body, it nearly got away from me and shot up in the air. Wilma caught it, however, and though it reinforced the lift of her own belt so that she had to hook her knee around a branch to hold herself down, she saved it. I climbed the tree and, with my weight added to hers, we floated down easily.
+
+===Chinese===
+幸亏他们没能偷袭得手，在开枪之前，她同他们周旋了约莫两个钟头——恰好那时我到了现场。
+
+“可咱们不能待在这儿说话，”威尔玛收了话头，“我得把你带回去，再说这回袭击我也必须立刻上报。我看咱们最好溜到山那面去。谁在哪个哨位上，谁就有电话，我可以直接报告。不过你得有条腰带。光我这条，对付咱俩的合重帮不了多大忙，负重跳跃也没多少便宜可占——差不多同走路一样糟。”
+
+找了一小阵，我们找到了我击毙的一人，他飘落到相当远的林子里，腰带也没大坏。从我手里往下摘的时候，它险些脱手射上天去。还是威尔玛抓住了它，虽然它把她自己腰带的升力也加大了，逼得她用膝盖勾住一根树枝才按得住自己，她总算保住了它。我爬上树去，加上我的分量，我们便轻轻悠悠地飘了下来。
+
 ## III Life in the 25th Century / III 25世纪的生活
 
 ===Original===
@@ -466,394 +838,6 @@ We reported to Boss Hart at once. He was silent, but interested, when he heard o
 
 “你们两个紧跟着我，”他说，又冷冷补了一句，“我马上带一百名精选的人回山谷去，我用得着你们。”
 
-## Endnotes / 尾注
-
-===Original===
-1. A hydrovanadate of uranium, and other metals; used as a source of radium compounds. ↩︎
-
-===Chinese===
-1. 一种铀及其他金属的水合钒酸盐；用作镭化合物的来源。↩︎
-
-## I Floating Men / I 飘浮的人
-
-===Original===
-My first glimpse of a human being of the 25th century was obtained through a portion of woodland where the trees were thinly scattered, with a dense forest beyond.
-
-I had been wandering along aimlessly, and hopelessly, musing over my strange fate, when I noticed a figure that cautiously backed out of the dense growth across the glade. I was about to call out joyfully, but there was something furtive about the figure that prevented me. The boy’s attention (for it seemed to be a lad of fifteen or sixteen) was centered tensely on the heavy growth of trees from which he had just emerged.
-
-He was clad in rather tight-fitting garments entirely of green, and wore a helmet-like cap of the same color. High around his waist he wore a broad, thick belt, which bulked up in the back across the shoulders, into something of the proportions of a knapsack.
-
-===Chinese===
-我对 25 世纪人类的第一瞥，是隔着一片树木疏疏落落的林地得到的，林地外头便是一座密林。
-
-我正漫无目的地、绝望地游荡着，想着自己离奇的命运，忽然注意到一个人影，正小心翼翼地从密林里退出来，退向林间空地这边。我正要欢欣地呼喊，那人影却带着股鬼祟劲儿，让我把话咽了回去。那孩子——看去是个十五六岁的少年——的注意力，全绷在他刚钻出来的那片密林上。
-
-他穿着一身相当贴身的全绿衣装，戴一顶同色的头盔式便帽。腰间高高地系着一条又宽又厚的腰带，腰带在背后顺着双肩鼓起，大小颇像个背包。
-
-===Original===
-As I was taking in these details, there came a vivid flash and heavy detonation, like that of a hand grenade, not far to the left of him. He threw up an arm and staggered a bit in a queer, gliding way; then he recovered himself and slipped cautiously away from the place of the explosion, crouching slightly, and still facing the denser part of the forest. Every few steps he would raise his arm, and point into the forest with something he held in his hand. Wherever he pointed there was a terrific explosion, deeper in among the trees. It came to me then that he was shooting with some form of pistol, though there was neither flash nor detonation from the muzzle of the weapon itself.
-
-After firing several times, he seemed to come to a sudden resolution, and turning in my general direction, leaped﻿—to my amazement sailing through the air between the sparsely scattered trees in such a jump as I had never in my life seen before. That leap must have carried him a full fifty feet, although at the height of his arc, he was not more than ten or twelve feet from the ground.
-
-When he alighted, his foot caught in a projecting root, and he sprawled gently forward. I say “gently” for he did not crash down as I expected him to do. The only thing I could compare it with was a slow-motion cinema, although I had never seen one in which horizontal motions were registered at normal speed and only the vertical movements were slowed down.
-
-===Chinese===
-我正打量这些细节，忽见他左近不远处闪起一道强光，响起一声沉重的爆响，像手榴弹炸了。他扬起一条手臂，以一种古怪的、滑翔似的姿态踉跄了一下，随即稳住身子，小心翼翼地挪离爆炸地点，微微弓着身，仍旧面朝密林那面。每隔几步，他就举起手臂，用手里的什么东西朝林中一指。他指到哪里，林子深处哪里便腾起一声骇人的爆炸。我这才明白，他是在用某种手枪射击，只是那枪的枪口既不冒火，也不发响。
-
-打了几枪之后，他似乎猛然拿定了主意，转身朝着我的方向一跃——令我惊愕的是，他竟从疏落的树木之间凌空飞掠过去，那一跃是我平生从未见过的。那一跳准有足足五十英尺远，尽管在弧线的顶点，他离地也不过十英尺或十二英尺。
-
-他落地时，脚绊在一根凸出的树根上，身子朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
-
-===Original===
-Due to my surprise, I suppose my brain did not function with its normal quickness, for I gazed at the prone figure for several seconds before I saw the blood that oozed out from under the tight green cap. Regaining my power of action, I dragged him out of sight back of the big tree. For a few moments I busied myself in an attempt to staunch the flow of blood. The wound was not a deep one. My companion was more dazed than hurt. But what of the pursuers?
-
-I took the weapon from his grasp and examined it hurriedly. It was not unlike the automatic pistol to which I was accustomed, except that it apparently fired with a button instead of a trigger. I inserted several fresh rounds of ammunition into its magazine from my companion’s belt, as rapidly as I could, for I soon heard, near us, the suppressed conversation of his pursuers.
-
-There followed a series of explosions round about us, but none very close. They evidently had not spotted our hiding place, and were firing at random.
-
-===Chinese===
-大约是惊愕之故，我的脑子不如平常转得快，我对那趴伏的身影盯了好几秒，才看见血从他紧束的绿帽底下渗出来。我回过神来，把他拖到一棵大树后面藏好。有一阵子我忙着替他止血。伤得不深。我的同伴与其说伤着了，不如说吓晕了。可追赶他的人呢？
-
-我从他手里取过武器，匆匆察看。它同我惯用的自动手枪没多大差别，只是显然用按钮击发，而不是扳机。我赶紧从同伴的腰带上取弹，往弹匣里压进几发新弹，因为我很快便听见，追兵压低嗓门的交谈声已到了近旁。
-
-接着我们四周炸开了一连串爆炸，但都不很近。他们显然没有发现我们的藏身处，是在乱射。
-
-===Original===
-I waited tensely, balancing the gun in my hand, to accustom myself to its weight and probable throw.
-
-Then I saw a movement in the green foliage of a tree not far away, and the head and face of a man appeared. Like my companion, he was clad entirely in green, which made his figure difficult to distinguish. But his face could be seen clearly. It was an evil face, and had murder in it.
-
-That decided me. I raised the gun and fired. My aim was bad, for there was no kick in the gun, as I had expected, and I hit the trunk of the tree several feet below him. It blew him from his perch like a crumpled bit of paper, and he *floated* down to the ground, like some limp, dead thing, gently lowered by an invisible hand. The tree, its trunk blown apart by the explosion, crashed down.
-
-===Chinese===
-我紧张地等着，手里掂着枪掂来掂去，好习惯它的分量和大概的弹道。
-
-随后我看见不远处一棵树的绿荫里一动，探出一颗男人的头和一张脸。他同我的同伴一样，通身绿装，身影难以分辨。但那张脸看得分明。那是张凶恶的脸，脸上写着杀机。
-
-这一下我拿定了主意。我举枪就打。准头很差，因为枪全无我预想的后坐力，我打中了他脚下方好几英尺的树干。爆炸把他从栖身处掀了出去，像一团揉皱的纸，他*飘*落到地面，像一件瘫软的死物，被一只看不见的手轻轻放下。那棵树，树干被炸得迸裂，轰然倒下。
-
-===Original===
-There followed another series of explosions around us. These guns we were using made no sound in the firing, and my opponents were evidently as much at sea as to my position as I was to theirs. So I made no attempt to reply to their fire, contenting myself with keeping a sharp lookout in their general direction. And patience had its reward.
-
-Very soon I saw a cautious movement in the top of another tree. Exposing myself as little as possible, I aimed carefully at the tree trunk and fired again. A shriek followed the explosion. I heard the tree crash down; then a groan.
-
-There was silence for a while. Then I heard a faint sound of boughs swishing. I shot three times in its direction, pressing the button as rapidly as I could. Branches crashed down where my shells had exploded, but there was no body.
-
-===Chinese===
-我们周围又炸开一连串爆炸。我们用的这种枪发射时毫无声息，我的对手们显然摸不清我的位置，一如我摸不清他们的。所以我干脆不还击，只朝着他们大致的方向严密警戒。耐心得了报偿。
-
-很快，我看见另一棵树梢上有个谨慎的动作。我尽量少暴露自己，仔细瞄准树干，又开了一枪。爆炸之后是一声惨叫。我听见那树轰然倒下；接着一声呻吟。
-
-沉寂了一阵。然后我听见树枝晃动的轻微沙沙声。我朝那方向连开三枪，按钮按得飞快。我的弹头炸过之处，断枝纷纷砸落，却不见尸体。
-
-===Original===
-Then I saw one of them. He was starting one of those amazing leaps from the bough of one tree to another, about forty feet away.
-
-I threw up my gun impulsively and fired. By now I had gotten the feel of the weapon, and my aim was good. I hit him. The “bullet” must have penetrated his body and exploded. For one moment I saw him flying through the air. Then the explosion, and he had vanished. He never finished his leap. It was annihilation.
-
-How many more of them there were I don’t know. But this must have been too much for them. They used a final round of shells on us, all of which exploded harmlessly, and shortly after I heard them swishing and crashing away from us through the tree tops. Not one of them descended to earth.
-
-===Chinese===
-然后我看见了他们中的一个。他正从一棵树的枝头朝四十英尺开外另一棵树的枝头，起跳那样惊人的一跃。
-
-我不由自主地扬枪便打。到这时我已摸熟了这件武器的脾性，打得准。我打中了他。那“弹头”想必穿透了他的身体，随即爆炸。有一瞬，我看见他还在空中飞；接着爆炸，他没了踪影。他那一跃再也没能完成。那是彻底的湮灭。
-
-他们还剩多少人，我不知道。但这一下必定够他们受的了。他们朝我们打出最后一轮弹，全都炸了个空，不多时我便听见他们掠过树梢远去，枝叶沙沙作响、咔嚓折断，越来越远。没有一个人落回地面。
-
-===Original===
-Now I had time to give some attention to my companion. She was, I found, a girl, and not a boy. Despite her bulky appearance, due to the peculiar belt strapped around her body high up under the arms, she was very slender, and very pretty.
-
-There was a stream not far away, from which I brought water and bathed her face and wound.
-
-Apparently the mystery of these long leaps, the monkey-like ability to jump from bough to bough, and of the bodies that floated gently down instead of falling, lay in the belt. The thing was some sort of anti-gravity belt that almost balanced the weight of the wearer, thereby tremendously multiplying the propulsive power of the leg muscles, and the lifting power of the arms.
-
-===Chinese===
-这时我才有工夫照看我的同伴。我发现，她是个姑娘，不是小子。尽管那样子显得臃肿——是因为腋下高高地捆在身上的那条古怪腰带——她其实非常苗条，也非常漂亮。
-
-不远处有一条溪，我打来水，替她洗脸、洗伤口。
-
-这些长跳的秘密，这种从枝头跳到枝头的猿猴般的本事，还有那些身子轻轻飘落而非坠地的现象，显然全在这条腰带上。这是某种反重力腰带，几乎把穿戴者的体重平衡掉，从而极大地放大了腿部肌肉的蹬力和双臂的提力。
-
-===Original===
-When the girl came to, she regarded me as curiously as I did her, and promptly began to quiz me. Her accent and intonation puzzled me a lot, but nevertheless we were able to understand each other fairly well, except for certain words and phrases. I explained what had happened while she lay unconscious, and she thanked me simply for saving her life.
-
-“You are a strange exchange,” she said, eying my clothing quizzically. Evidently she found it mirth-provoking by contrast with her own neatly efficient garb. “Don’t you understand what I mean by ‘exchange?’ I mean ah﻿—let me see﻿—a stranger, somebody from some other gang. What gang do you belong to?” (She pronounced it “gan,” with only a suspicion of a nasal sound.)
-
-I laughed. “I’m not a gangster,” I said. But she evidently did not understand this word. “I don’t belong to any gang,” I explained, “and never did. Does everybody belong to a gang nowadays?”
-
-===Chinese===
-姑娘醒过来后，她好奇地打量我，一如我打量她，随即开始盘问我。她的口音和语调让我大为困惑，但除去某些字眼和短语，我们彼此还算听得懂。我把她昏迷期间发生的事讲了一遍，她朴实地谢我救了她的命。
-
-“你是个古怪的交换员，”她说，带着打趣的神气打量我的衣着。显然，同她自己那身利落合用的装束一比，她觉得我这身着实可乐。“你不懂我说的‘交换员’是什么意思吗？我是说呃——让我想想——一个外乡人，从别的帮来的人。你是哪个帮的？”（她把这个词念成“甘”，鼻音若有若无。）
-
-我笑了。“我不是匪帮分子，”我说。可她显然听不懂这个词。“我不属于任何帮，”我解释道，“从来也不属于。如今人人都得入帮吗？”
-
-===Original===
-“Naturally,” she said, frowning. “If you don’t belong to a gang, where and how do you live? Why have you not found and joined a gang? How do you eat? Where do you get your clothing?”
-
-“I’ve been eating wild game for the past two weeks,” I explained, “and this clothing I﻿—er﻿—ah﻿—.” I paused, wondering how I could explain that it must be many hundred years old.
-
-In the end I saw I would have to tell my story as well as I could, piecing it together with my assumptions as to what had happened. She listened patiently; incredulously at first, but with more confidence as I went on. When I had finished, she sat thinking for a long time.
-
-===Chinese===
-“那当然，”她皱着眉说，“不入帮，你在哪儿住、怎么活？你怎么还没找到个帮加进去？你吃什么？衣服从哪儿来？”
-
-“这两个星期我一直吃野味，”我解释说，“这身衣服嘛，我——呃——啊——”我顿住了，不知怎样才能解释清楚，这身衣服只怕已有好几百年历史。
-
-到头来我明白了，只好尽我所能把我的经历讲出来，再拼上我对眼前时局的种种推测。她耐心听着，起初不敢信，越听越信。我讲完了，她坐着想了很久。
-
-===Original===
-“That’s hard to believe,” she said, “but I believe it.” She looked me over with frank interest.
-
-“Were you married when you slipped into unconsciousness down in that mine?” she asked me suddenly. I assured her I had never married. “Well, that simplifies matters,” she continued. “You see, if you were technically classed as a family man, I could take you back only as an invited exchange and I, being unmarried, and no relation of yours, couldn’t do the inviting.”
-
-===Chinese===
-“这事难以相信，”她说，“可我信。”她落落大方、饶有兴致地把我上下打量了一遍。
-
-“你在那矿底下失去知觉的时候，成过家吗？”她突然问我。我向她保证，我从未结过婚。“嗯，那就简单了，”她接着说，“要知道，倘若照规矩把你归为有家室的人，我就只能把你当受邀请的交换员带回去，而我呢，未婚，又同你没有亲缘，是发不了这个邀请的。”
-
-## Foreword / 前言
-
-===Original===
-Elsewhere I have set down, for whatever interest they have in this, the 25th century, my personal recollections of the 20th century.
-
-Now it occurs to me that my memoirs of the 25th century may have an equal interest 500 years from now﻿—particularly in view of that unique perspective from which I have seen the 25th century, entering it as I did, in one leap across a gap of 492 years.
-
-This statement requires elucidation. There are still many in the world who are not familiar with my unique experience. Five centuries from now there may be many more, especially if civilization is fated to endure any worse convulsions than those which have occurred between 1975 AD and the present time.
-
-===Chinese===
-在别处，我已把本人对 20 世纪的种种回忆记录下来，供 25 世纪的人们各凭兴趣去读。
-
-如今我想到了，我对 25 世纪的回忆录，再过 500 年或许同样有人感兴趣——尤其鉴于我是从一个独特的视角看见这个 25 世纪的：像我那样，一步跨过 492 年的鸿沟走进它的人，世上再无第二个。
-
-这话需要解释。世上还有许多人并不了解我的独特经历。从今往后五个世纪，这样的人恐怕更多，尤其是倘若文明注定还要经受比公元 1975 年至今之间那些更剧烈的动荡的话。
-
-===Original===
-I should state therefore, that I, Anthony Rogers, am, so far as I know, the only man alive whose normal span of eighty-one years of life has been spread over a period of 573 years. To be precise, I lived the first twenty-nine years of my life between 1898 and 1927; the other fifty-two since 2419. The gap between these two, a period of nearly five hundred years, I spent in a state of suspended animation, free from the ravages of katabolic processes, and without any apparent effect on my physical or mental faculties.
-
-When I began my long sleep, man had just begun his real conquest of the air in a sudden series of transoceanic flights in airplanes driven by internal combustion motors. He had barely begun to speculate on the possibilities of harnessing subatomic forces, and had made no further practical penetration into the field of ethereal pulsations than the primitive radio and television of that day. The United States of America was the most powerful nation in the world, its political, financial, industrial and scientific influence being supreme; and in the arts also it was rapidly climbing into leadership.
-
-I awoke to find the America I knew a total wreck﻿—to find Americans a hunted race in their own land, hiding in the dense forests that covered the shattered and leveled ruins of their once magnificent cities, desperately preserving, and struggling to develop in their secret retreats, the remnants of their culture and science﻿—and the undying flame of their sturdy independence.
-
-===Chinese===
-因此我应当说明：我，安东尼·罗杰斯（Anthony Rogers），据我所知，是世上唯一一个把正常的 81 年寿命摊开在 573 年跨度里的人。确切地说，我一生头 29 年是在 1898 到 1927 年间度过的；其余 52 年则在 2419 年之后。这中间的空档，将近五百年的一段岁月，我处于假死状态，免受了分解代谢的摧残，身心机能也不见任何明显损伤。
-
-我开始长眠的时候，人类刚刚以内燃机驱动的飞机接连完成跨洋飞行，真正开始了对天空的征服。对驾驭亚原子力量的种种可能，人类才刚刚开始推测；对以太脉动领域的实际探索，也不比当日原始的无线电和电视更深入一步。美利坚合众国是世界上最强大的国家，政治、金融、工业和科学的影响都冠绝天下，在艺术上也正迅速跻身领袖之列。
-
-我一觉醒来，发现我熟识的美国已成一片废墟——发现美国人在自己的土地上沦为被追猎的种族，藏身于茂密的森林，森林覆盖着他们昔日辉煌城市那粉碎夷平的残骸；他们在秘密的藏身之地拼死保存、并勉力发展着自身文化科学的余脉——还有他们顽强独立精神的那簇不灭之火。
-
-===Original===
-World domination was in the hands of Mongolians and the center of world power lay in inland China, with Americans one of the few races of mankind unsubdued﻿—and it must be admitted in fairness to the truth, not worth the trouble of subduing in the eyes of the Han Airlords who ruled North America as titular tributaries of the Most Magnificent.
-
-For they needed not the forests in which the Americans lived, nor the resources of the vast territories these forests covered. With the perfection to which they had reduced the synthetic production of necessities and luxuries, their remarkable development of scientific processes and mechanical accomplishment of work, they had no economic need for the forests, and no economic desire for the enslaved labor of an unruly race.
-
-They had all they needed for their magnificently luxurious and degraded scheme of civilization, within the walls of the fifteen cities of sparkling glass they had flung skyward on the sites of ancient American centers, into the bowels of the earth underneath them, and with relatively small surrounding areas of agriculture.
-
-===Chinese===
-统治世界的大权握在蒙古人手里，世界权力的中心坐落在中国内陆；美国人则是人类中少数未被征服的种族之一——而且必须秉公承认一句实话：在汉人空主（Airlord）们眼里，是不值得费事去征服的。这些空主统治着北美，名义上不过是“至威大帝”（the Most Magnificent）的藩属。
-
-因为他们既不需要美国人栖身的那些森林，也不需要森林覆盖下广袤土地的资源。他们对必需品与奢侈品的合成生产已臻完善，科学流程与机械做工又发展得惊人，经济上既不需要森林，也毫无想要一个不驯种族之奴工的经济欲求。
-
-他们那套穷奢极欲而又堕落糜烂的文明所需的一切，尽在于此：十五座晶莹的玻璃城拔地撑天，矗立在昔日美国各大中心的旧址上，再往这些城市地底下的深处，加上周围相对不大的一片农业区。
-
-===Original===
-Complete domination of the air rendered communication between these centers a matter of ease and safety. Occasional destructive raids on the waste lands were considered all that was necessary to keep the “wild” Americans on the run within the shelter of their forests, and prevent their becoming a menace to the Han civilization.
-
-But nearly three hundred years of easily maintained security, the last century of which had been nearly sterile in scientific, social and economic progress, had softened and devitalized the Hans.
-
-It had likewise developed, beneath the protecting foliage of the forest, the growth of a vigorous new American civilization, remarkable in the mobility and flexibility of its organization, in its conquest of almost insuperable obstacles, in the development and guarding of its industrial and scientific resources, all in anticipation of that “Day of Hope” to which it had been looking forward for generations, when it would be strong enough to burst from the green chrysalis of the forests, soar into the upper air lanes and destroy the yellow incubus.
-
-===Chinese===
-完全的制空权，使这些中心之间的往来轻松而安全。对荒地偶尔来上几场毁灭性的空袭，便被他们认为足以让“野”美国人在森林庇护下疲于奔命，成不了汉人文明的威胁。
-
-然而，近三百年轻易维持的太平——其中最后一百年，科学、社会、经济几乎毫无进展——早已使汉人软弱涣散，失了元气。
-
-同样的岁月，却在森林的庇护枝叶之下，催生出一种蓬勃的新美国文明：其组织之机动灵活，其对几乎不可克服之障碍的征服，其工业与科学资源的开发与守护，皆蔚为可观——而这一切，都是为了迎接那个世世代代盼望着的“希望之日”（Day of Hope）：到那一天，它将强大到足以从森林这绿色的茧壳中破出，冲上高空的航道，摧毁那黄色的梦魇。
-
-===Original===
-At the time I awoke, the “Day of Hope” was almost at hand. I shall not attempt to set forth a detailed history of the Second War of Independence, for that has been recorded already by better historians than I am. Instead I shall confine myself largely to the part I was fortunate enough to play in this struggle and in the events leading up to it.
-
-It all resulted from my interest in radioactive gases. During the latter part of 1927 my company, the American Radioactive Gas Corporation, had been keeping me busy investigating reports of unusual phenomena observed in certain abandoned coal mines near the Wyoming Valley, in Pennsylvania.
-
-With two assistants and a complete equipment of scientific instruments, I began the exploration of a deserted working in a mountainous district, where several weeks before, a number of mining engineers had reported traces of carnotite1 and what they believed to be radioactive gases. Their report was not without foundation, it was apparent from the outset, for in our examination of the upper levels of the mine, our instruments indicated a vigorous radioactivity.
-
-===Chinese===
-在我醒来的时候，“希望之日”已近在眼前。我不打算细述第二次独立战争的始末，因为比我高明的史家早已记载过了。我将主要限于记述我在那场斗争及其前奏诸事中有幸扮演的角色。
-
-这一切都源于我对放射性气体的兴趣。1927 年后段，我所在的公司——美国放射性气体公司——一直忙着派我去调查宾夕法尼亚州怀俄明谷附近几座废弃煤矿中出现的异常现象的报告。
-
-我带着两名助手和成套的科学仪器，开始勘探一处山区里废弃的矿坑。几个星期前，好几名采矿工程师在那里报告发现了钒钾铀矿1（carnotite）的踪迹，以及他们认为是放射性的气体。他们的报告并非无稽之谈，这一点从一开始就显而易见，因为在我们检查矿井上层坑道时，仪器显示出了强烈的放射性。
-
-===Original===
-On the morning of December 15th, we descended to one of the lowest levels. To our surprise, we found no water there. Obviously it had drained off through some break in the strata. We noticed too that the rock in the side walls of the shaft was soft, evidently due to the radioactivity, and pieces crumbled under foot rather easily. We made our way cautiously down the shaft, when suddenly the rotted timbers above us gave way.
-
-I jumped ahead, barely escaping the avalanche of coal and soft rock, but my companions, who were several paces behind me, were buried under it, and undoubtedly met instant death.
-
-I was trapped. Return was impossible. With my electric torch I explored the shaft to its end, but could find no other way out. The air became increasingly difficult to breathe, probably from the rapid accumulation of the radioactive gas. In a little while my senses reeled and I lost consciousness.
-
-===Chinese===
-12 月 15 日早晨，我们下到最低的一层坑道。奇怪的是，那里竟然没有积水，显然是通过地层某处的裂口排干了。我们还注意到竖井侧壁的岩石发软，显然是放射性所致，碎块在脚下轻轻一踩就酥。我们小心翼翼地顺井而下，忽听头顶朽烂的坑木轰然塌落。
-
-我朝前一跳，堪堪躲过那阵煤块和酥石的崩落，可落后我几步的两个同伴被埋在了下面，无疑是当场殒命。
-
-我被困住了。退路已断。我用电筒把竖井探到了头，却再找不到别的出口。空气越来越难呼吸，多半是放射性气体迅速积聚的缘故。不多时，我便天旋地转，失去了知觉。
-
-===Original===
-When I awoke, there was a cool and refreshing circulation of air in the shaft. I had no thought that I had been unconscious more than a few hours, although it seems that the radioactive gas had kept me in a state of suspended animation for something like 500 years. My awakening, I figured out later, had been due to some shifting of the strata which reopened the shaft and cleared the atmosphere in the working. This must have been the case, for I was able to struggle back up the shaft over a pile of debris, and stagger up the long incline to the mouth of the mine, where an entirely different world, overgrown with a vast forest and no visible sign of human habitation, met my eyes.
-
-I shall pass over the days of mental agony that followed in my attempt to grasp the meaning of it all. There were times when I felt that I was on the verge of insanity. I roamed the unfamiliar forest like a lost soul. Had it not been for the necessity of improvising traps and crude clubs with which to slay my food, I believe I should have gone mad.
-
-Suffice it to say, however, that I survived this psychic crisis. I shall begin my narrative proper with my first contact with Americans of the year 2419 AD.
-
-===Chinese===
-再醒来时，井里有一股清凉宜人的流通空气。我绝想不到自己已昏迷了不止几个钟头，尽管看来那放射性气体让我处于假死状态，一躺约莫 500 年。我的醒来，我后来推想，是地层某种变动重新打通了竖井，廓清了坑道里的空气。必定如此，因为我才能攀过一堆碎石挣扎着爬回竖井，摇摇晃晃走上长长的斜坡，到了坑口——在那里迎接我双眼的，是一个全然不同的世界：一片浩瀚的森林覆满大地，看不见一丝人烟。
-
-此后那些日子里，我竭力想领悟这一切的含义，其间精神上的苦楚我不必细表。有几次，我觉得自己已在疯狂的边缘。我像个迷失的魂灵，在陌生的林子里游荡。若不是为了生存不得不就地设陷阱、削粗棍来猎杀果腹的野物，我相信自己早已疯了。
-
-不过，可以说我熬过了这场精神危机。我的正文，就从公元 2419 年我同美国人的第一次接触讲起。
-
-## VII Incredible Treason / VII 骇人听闻的叛卖
-
-===Original===
-After receiving this report, and reassurances of support from the Big Bosses of the neighboring Gangs, Hart determined to reestablish the Wyoming Valley community.
-
-A careful survey of the territory showed that it was only the northern sections and slopes that had been “beamed” by the first Han ship.
-
-The synthetic-fabrics plant had been partially wiped out, though the lower levels underground had not been reached by the dis-ray. The forest screen above it, however, had been annihilated, and it was determined to abandon it, after removing all usable machinery and evidences of the processes that might be of interest to the Han scientists, should they return to the valley in the future.
-
-===Chinese===
-听过这份报告，又得了邻帮大头领们支援的保证，哈特决意重建怀俄明谷社群。
-
-对全境作了一番仔细勘察之后，发现被第一艘汉船光束扫过的，只是北面的几片地段和山坡。
-
-合成织物厂被毁去了一部分，不过地下深层坑道没有遭到裂解光束的波及。然而它上方的森林屏蔽已被荡平，众人决定把这座厂放弃，只是先撤走所有还能用的机器，以及种种工序痕迹——万一汉人日后重回山谷，那些东西可能正合汉人科学家的兴趣。
-
-===Original===
-The ammunition plant, and the rocket-ship plant, which had just been about to start operation at the time of the raid, were intact, as were the other important plants.
-
-Hart brought the Camboss up from the Susquanna Works, and laid out new camp locations, scattering them farther to the south, and avoiding ground which had been seared by the Han beams and the immediate locations of the Han wrecks.
-
-During this period, a sharp check was kept upon Han messages, for the phone plant had been one of the first to be put in operation, and when it became evident that the Hans did not intend any immediate reprisals, the entire membership of the community was summoned back, and normal life was resumed.
-
-===Chinese===
-弹药厂和火箭船厂——空袭之时刚刚要开工——都完好无损，其他重要工厂也一样。
-
-哈特把营地头领（Camboss）从萨斯奎哈纳工厂那边请了过来，重新划出一片片营址，散得更靠南，避开被汉人光束烧灼过的地面，也避开汉船残骸的近旁。
-
-这期间，大家对汉人的通讯严加侦听，因为电话厂是最先复工的工厂之一。等到看准汉人并不打算立即报复，全帮人马便被召回，正常生活重新开始。
-
-===Original===
-Wilma and I had been married the day after the destruction of the ships, and spent this intervening period in a delightful honeymoon, camping high in the mountains. On our return, we had a camp of our own, of course. We were assigned to location 1017. And as might be expected, we had a great deal of banter over which one of us was Camp Boss. The title stood after my name on the Big Boss’ records, and those of the Big Camboss, of course, but Wilma airily held that this meant nothing at all﻿—and generally succeeded in making me admit it whenever she chose.
-
-I found myself a full-fledged member of the Gang now, for I had elected to search no farther for a permanent alliance, much as I would have liked to familiarize myself with this 25th century life in other sections of the country. The Wyomings had a high morale, and had prospered under the rule of Big Boss Hart for many years. But many of the gangs, I found, were badly organized, lacked strong hands in authority, and were rife with intrigue. On the whole, I thought I would be wise to stay with a group which had already proved its friendliness, and in which I seemed to have prospects of advancement. Under these modern social and economic conditions, the kind of individual freedom to which I had been accustomed in the 20th century was impossible. I would have been as much of a nonentity in every phase of human relationship by attempting to avoid alliances, as any man of the 20th century would have been politically, who aligned himself with no political party.
-
-This entire modern life, it appeared to me, judging from my ancient viewpoint, was organized along what I called “political” lines. And in this connection, it amused me to notice how universal had become the use of the word “boss.” The leader, the person in charge or authority over anything, was a “boss.” There was as little formality in his relations with his followers as there was in the case of the 20th century political boss, and the same high respect paid him by his followers as well as the same high consideration by him of their interests. He was just as much of an autocrat, and just as much dependent upon the general popularity of his actions for the ability to maintain his autocracy.
-
-===Chinese===
-威尔玛和我在击毁汉船的第二天成了婚，其后这段日子便在高高的山间扎营，度了一段快活的蜜月。回来时，我们自然有了自己的营地，被分到 1017 号营址。不出所料，我们俩谁当营地头领这个问题，招来了无穷的打趣。大头领的册子上，这个头衔记在我的名下，大营地头领（Big Camboss）的册子上自然也是，可威尔玛轻飘飘地说这什么也算不得——而且往往她想什么时候让我认账，我就得什么时候认账。
-
-我发现自己如今已是帮里地道的正式成员，因为我决定不再到别处寻访长久的归属了，尽管我很想再熟悉熟悉这个 25 世纪在国中其他地方的生活。怀俄明帮士气高昂，在哈特大头领治下兴旺多年。但我发现，许多帮组织糟糕，当权者中缺铁腕人物，倾轧成风。总的掂量下来，我认为跟着一个已经证明过其友善、我又似乎颇有升迁前程的群体，才是明智的。在这种现代社会经济条件下，我在 20 世纪过惯的那种个人自由已无可能。倘若执意不结任何盟，我在人事的每个方面都将成为无足轻重之人，恰如 20 世纪哪个不投靠任何政党的人，在政治上无足轻重一样。
-
-依我这个古人的眼光看，这整套现代生活，是沿着我可称之为“政治”的路子组织起来的。由此我饶有兴味地注意到，“头领”（boss）这个词用得何等普遍。凡领导者、凡管着任何事务、握有任何权威的人，都是“头领”。他同追随者之间极少拘礼，一如 20 世纪的政治首脑；追随者对他也同样敬重有加，他对追随者的利益也同样斟酌体恤。他同样是十足的独裁者，也同样要靠行事大体得人心，才撑得住他的独裁。
-
-===Original===
-The sub-boss who could not command the loyalty of his followers was as quickly deposed, either by them or by his superiors, as the ancient ward leader of the 20th century who lost control of his votes.
-
-As society was organized in the 20th century, I do not believe the system could have worked in anything but politics. I tremble to think what would have happened, had the attempt been made to handle the A.E.F. this way during the First World War, instead of by that rigid military discipline and complete assumption of the individual as a mere standardized cog in the machine.
-
-But owing to the centuries of desperate suffering the people had endured at the hands of the Hans, there developed a spirit of self-sacrifice and consideration for the common good that made the scheme applicable and efficient in all forms of human cooperation.
-
-===Chinese===
-那个得不到部下拥戴的副头领，垮起来同 20 世纪丢了选票的选区头目一样快——不是被部下拉下马，就是被上头撤了职。
-
-按 20 世纪那种社会组织来看，我相信这套制度除了政治，放到哪里都行不通。一想到第一次世界大战时，倘若不用那种铁一般的军纪、不把个人彻底当作机器上一颗标准化的齿轮，而想用这套法子统带美国远征军（A.E.F.），会发生什么，我就不寒而栗。
-
-但由于人民在汉人手里熬过了几个世纪的苦难，养出了一种自我牺牲、顾全大局的精神，这套法子便在一切人间协作中都用得开、行得通了。
-
-===Original===
-I have a little heresy about all this, however. My associates regard the thought with as much horror as many worthy people of the 20th century felt in regard to any heretical suggestion that the original outline of government as laid down in the First Constitution did not apply as well to 20th century conditions as to those of the early 19th.
-
-In later years, I felt that there was a certain softening of moral fiber among the people, since the Hans had been finally destroyed with all their works; and Americans have developed a new luxury economy. I have seen signs of the reawakening of greed, of selfishness. The eternal cycle seems to be at work. I fear that slowly, though surely, private wealth is reappearing, codes of inflexibility are developing; they will be followed by corruption, degradation; and in the end some cataclysmic event will end this era and usher in a new one.
-
-All this, however, is wandering afar from my story, which concerns our early battles against the Hans, and not our more modern problems of self-control.
-
-===Chinese===
-不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一部宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
-
-汉人连同他们的一切事业终被荡尽之后，我觉得民间的道德骨气有了某种程度的松软，美国人发展出了一种新的奢侈经济。我看到了贪婪、自私重新苏醒的迹象。永恒的循环似乎又在运转。我担心，私财正在缓缓地、却确定地重现，僵硬的规矩正在滋生；接下去便是腐败、堕落；到头来，某场天崩地裂的大事变会终结这个时代，开启一个新的。
-
-可这些都离题太远了。我的故事讲的是我们早年抗击汉人的战斗，不是我们更晚近的那些克己问题。
-
-===Original===
-Our victory over the seven Han ships had set the country ablaze. The secret had been carefully communicated to the other gangs, and the country was agog from one end to the other. There was feverish activity in the ammunition plants, and the hunting of stray Han ships became an enthusiastic sport. The results were disastrous to our hereditary enemies.
-
-From the Pacific Coast came the report of a great transpacific liner of 75,000 tons “lift” being brought to earth from a position of invisibility above the clouds. A dozen Sacramentos had caught the hazy outlines of its rep rays approaching them, head-on, in the twilight, like ghostly pillars reaching into the sky. They had fired rockets into it with ease, whereas they would have had difficulty in hitting it if it had been moving at right angles to their position. They got one rep ray. The other was not strong enough to hold it up. It floated to earth, nose down, and since it was unarmed and unarmored, they had no difficulty in shooting it to pieces and massacring its crew and passengers. It seemed barbarous to me. But then I did not have centuries of bitter persecution in my blood.
-
-From the Jersey Beaches we received news of the destruction of a Nu-yok﻿–﻿A-lan-a liner. The Sand-snipers, practically invisible in their sand-colored clothing, and half buried along the beaches, lay in wait for days, risking the play of dis beams along the route, and finally registering four hits within a week. The Hans discontinued their service along this route, and as evidence that they were badly shaken by our success, sent no raiders down the Beaches.
-
-===Chinese===
-我们击毁七艘汉船的胜利，让全国沸腾起来。这个秘密已被小心地通报各帮，举国上下从东到西一片骚动。弹药厂里热火朝天，猎击落单的汉船成了一项叫人上瘾的运动。对我们的世仇宿敌，结果是灾难性的。
-
-太平洋沿岸传来报告：一艘 75,000 吨“浮力”的跨太平洋大班船，从云层之上隐不可见的位置被击落地面。十二个萨克拉门托帮（Sacramento）的人，在暮色里迎头望见它两道斥力光柱的朦胧轮廓朝他们逼来，宛如插进天里的两根鬼柱。他们轻而易举地把火箭弹射了进去——倘若那船是横着从他们面前经过，他们倒还难打中。他们击毁了一道斥力光束，剩下那道已托不住它。它头朝下飘落地面，又因为它既无武装也无装甲，他们毫不费力地把它打成了碎片，把船上的乘员和乘客杀了个干净。在我看来这似乎太野蛮。可我血液里终究没有那几个世纪的血腥迫害。
-
-泽西海滩（Jersey Beaches）那边，我们收到击毁一艘纽-约—阿-兰-阿（A-lan-a）班船的消息。沙狙帮（Sand-snipers）穿着沙色的衣裳，几乎隐没在沙滩上，半个身子埋在沙里，一连埋伏数日，冒着航线被裂解光束来回扫射的风险，终于在一星期内命中四弹。汉人中止了这条航线的班船，而且——足见他们被我们的成功震得不轻——再没派空袭船下海滩来。
-
-===Original===
-It was a few weeks later that Big Boss Hart sent for me.
-
-“Tony,” he said, “there are two things I want to talk to you about. One of them will become public property in a few days, I think. We aren’t going to get any more Han ships by shooting up their repellor rays unless we use much larger rockets. They are wise to us now. They’re putting armor of great thickness in the hulls of their ships below the rep-ray machines. Near Bah-flo this morning a party of Eries shot one without success. The explosions staggered her, but did not penetrate. As near as we can gather from their reports, their laboratories have developed a new alloy of great tensile strength and elasticity which nevertheless lets the rep rays through like a sieve. Our reports indicate that the Eries’ rockets bounced off harmlessly. Most of the party was wiped out as the dis-rays went into action on them.
-
-“This is going to mean real business for all of the gangs before long. The Big Bosses have just held a national ultrophone council. It was decided that America must organize on a national basis. The first move is to develop sectional organization by Zones. I have been made Superboss of the Mid-Atlantic Zone.
-
-===Chinese===
-过了几个星期，大头领哈特派人把我叫了去。
-
-“托尼，”他说，“有两件事我要同你谈谈。其中一件，我想不出几天就要成为公开的事了。咱们再想靠射击斥力射线来击落汉船，是不行了，除非用大得多的火箭弹。他们学乖了。他们正把厚厚的装甲装上船壳，装在斥力机下方的部位。今天早晨，巴-弗洛近旁，一队伊利帮（Eries）的人对一艘开了火，没有得手。爆炸震得它直晃，却穿不透。从他们的报告里我们大致得知，汉人的实验室造出了一种抗拉强度和弹性都极高的新合金，可它对斥力射线却又像筛子一般全放过去。我们的报告说，伊利帮的火箭弹都无害地弹开了。裂解光束一转向他们，那一队人几乎全军覆没。
-
-“这样一来，要不了多久，所有的帮都有硬仗打了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
-
-===Original===
-“We’re in for it now. The Hans are sure to launch reprisal expeditions. If we’re to save the race we must keep them away from our camps and plants. I’m thinking of developing a permanent field force, along the lines of the regular armies of the 20th century you told me about. Its business will be twofold: to carry the warfare as much as possible to the Hans, and to serve as a decoy, to beep their attention from our plants. I’m going to need your help in this.
-
-“The other thing I wanted to talk to you about is this: Amazing and impossible as it seems, there is a group, or perhaps an entire gang, somewhere among us, that is betraying us to the Hans. It may be the Bad Bloods, or it may be one of those gangs who live near one of the Han cities. You know, a hundred and fifteen or twenty years ago there were certain of these people’s ancestors who actually degraded themselves by mating with the Hans, sometimes even serving them as slaves, in the days before they brought all their service machinery to perfection.
-
-“There is such a gang, called the Nagras, up near Bah-flo, and another in Mid-Jersey that men call the Pineys. But I hardly suspect the Pineys. There is little intelligence among them. They wouldn’t have the information to give the Hans, nor would they be capable of imparting it. They’re absolute savages.”
-
-===Chinese===
-“咱们如今是骑虎难下了。汉人必定要派出报复远征队。要保住我们的种族，就得让他们够不着我们的营地和工厂。我在考虑建立一支常备的野战军，大致照你给我讲过的 20 世纪正规军的路子。它的任务有两桩：尽可能把战火烧到汉人头上去，再就是充当诱饵，把他们的注意力从我们的工厂那里引开。这件事我要你帮忙。
-
-“我要同你谈的另一件事是这个：尽管听来离奇而不可思议，我们中间不知哪里，有一伙人，或者整整一个帮，在向汉人出卖我们。可能是劣血帮，也可能是住在某座汉城近旁的那类帮之一。你知道，一百一二十年前，这些人的某些祖先当真自甘下贱，同汉人交合，有时甚至还给汉人当奴隶——那是在汉人把他们的种种服务机器做到尽善尽美之前的年月。
-
-“这样的帮是有的：巴-弗洛北边有一帮叫纳格拉（Nagras）的，泽西中部还有一帮，人们管他们叫松林佬（Pineys）。不过我几乎不疑心松林佬。那帮人里没什么心智。他们手里没有可以告诉汉人的情报，就算有，也讲不明白。他们是一群彻头彻尾的野人。”
-
-===Original===
-“Just what evidence is there that anybody has been clearing information to the Hans?” I asked.
-
-“Well,” he replied, “first of all there was that raid upon us. That first Han ship knew the location of our plants exactly. You remember it floated directly into position above the valley and began a systematic beaming. Then, the Hans quite obviously have learned that we are picking up their electrophone waves, for they’ve gone back to their old, but extremely accurate, system of directional control. But we’ve been getting them for the past week by installing automatic rebroadcast units along the scar paths. This is what the Americans called those strips of country directly under the regular ship routes of the Hans, who as a matter of precaution frequently blasted them with their dis beams to prevent the growth of foliage which might give shelter to the Americans. But they’ve been beaming those paths so hard, it looks as though they even had information of this strategy. And in addition, they’ve been using code. Finally, we’ve picked up three of their messages in which they discuss, with some nervousness, the existence of our ‘mysterious’ ultrophone.”
-
-“But they still have no knowledge of the nature and control of ultronic activity?” I asked.
-
-“No,” said the Big Boss thoughtfully, “they don’t seem to have a bit of information about it.”
-
-===Chinese===
-“到底有什么证据，说明有人在向汉人递情报？”我问。
-
-“这个，”他答道，“首先就是那场对我们的空袭。第一艘汉船对我们的工厂位置知道得分毫不差。你记得，它径直飘到山谷上空就位，立刻开始有系统的光束扫射。其次，汉人显然已发觉我们在接收他们的电波（electrophone 波），因为他们改回了那套古老却极精确的定向播发系统。可过去一个星期，我们沿着焦痕带装设自动转播装置，又把他们收听到了。焦痕带（scar path），是美国人给汉船常规航线正下方那些条状地带起的名字——汉人为防万一，常用裂解光束轰扫这些地带，不让草木长起来给美国人提供藏身处。可如今他们把那些地带轰得那么勤，看来连这一策略他们也都得了风声。不但如此，他们还用起了密码。末了，我们截获了他们的三份通讯，他们在里面带着几分紧张，议论我们那‘神秘的’超波电话。”
-
-“可他们对超波活动的性质和控制，仍旧一无所知？”我问。
-
-“没有，”大头领若有所思地说，“他们似乎对那方面一点消息也没有。”
-
-===Original===
-“Then it’s quite clear,” I ventured, “that whoever is ‘clearing’ us to them is doing it piecemeal. It sounds like a bit of occasional barter, rather than an out-and-out alliance. They’re holding back as much information as possible for future bartering, perhaps.”
-
-“Yes,” Hart said, “and it isn’t information the Hans are giving in return, but some form of goods, or privilege. The trick would be to locate the goods. I guess I’ll have to make a personal trip around among the Big Bosses.”
-
-===Chinese===
-“那么很清楚了，”我试探着说，“那个向他们‘递送’我们情报的人，是一点一点零卖的。听上去像是偶尔做上一票以物易物，而不是全盘结盟。他们多半还捏着尽量多的情报，留待日后讨价还价。”
-
-“是啊，”哈特说，“而且汉人回赠的不是情报，而是某种货物，或者特权。诀窍就在找到那些货物。我看我得亲自到各位大头领那里走一圈。”
-
 ## V Setting the Trap / V 设下陷阱
 
 ===Original===
@@ -1061,1084 +1045,6 @@ Peeping through a small fissure between two plates, I saw the vast hulk of the s
 最大的一艘汉船迅速而轻盈地落到地面。三艘向南疾速侦察，升到更高的高度。其余的悬浮在约一千英尺的高处，一动不动。
 
 从两块船板间的一道小缝里窥望，我看见那庞大的船身稳稳落定，正落在我们环形弹幕预定的一线上。一扇门在离地一两英尺处哐当打开，船员一个接一个走了出来。
-
-## IX The Fight in the Tower / IX 塔中激战
-
-===Original===
-So far we had not laid eyes on a Han. The tower seemed deserted. Blash and Gaunt, however, assured me that there would be at least one man on “duty” in the military offices, though he would probably be asleep, and two or three in the library proper and the projectoscope plant.
-
-“We’ve got to put them out of commission,” I said. “Did you bring the ‘dope’ cans, Wilma?”
-
-“Yes,” she said, “two for each. Here,” and she distributed them.
-
-===Chinese===
-到这时为止，我们还没照见过一个汉人。塔里似乎空无一人。不过布拉什（Blash）和冈特（Gaunt）向我保证：军事办公处至少会有一人“值班”——多半在打瞌睡——图书总室和投射镜机房里还会各有两三个人。
-
-“得叫他们失去行动能力，”我说。“‘迷魂罐’（dope can）你带了吗，威尔玛？”
-
-“带了，”她说，“一人两罐。给。”她把罐子分了下去。
-
-===Original===
-We were now two levels below the roof, and at the point where we were to separate.
-
-I did not want to let Wilma out of my sight, but it was necessary.
-
-According to our plan, Barker was to make his way to the projectoscope plant, Blash and I to the library, and Wilma and Gaunt to the military office.
-
-===Chinese===
-这时我们已在顶层以下第二层，到了分头行动的地方。
-
-我不想让威尔玛离开我的视线，可不能不如此。
-
-按计划，巴克（Barker）去投射镜机房，布拉什同我去图书馆，威尔玛同冈特去军事办公处。
-
-===Original===
-Blash and I traversed a long corridor, and paused at the great arched doorway of the library. Cautiously we peered in. Seated at three great switchboards were library operatives. Occasionally one of them would reach lazily for a lever, or sleepily push a button, as little numbered lights winked on and off. They were answering calls for electrograph and viewplate records on all sorts of subjects from all sections of the city.
-
-I apprised my companions of the situation.
-
-“Better wait a bit,” Blash added. “The calls will lessen shortly.”
-
-===Chinese===
-布拉什和我穿过一道长廊，在图书馆高大的拱门口停下，小心地向里窥望。三名图书馆操作员坐在三台巨大的交换台前。编号的小灯明明灭灭，他们偶尔才懒懒地伸手扳一下操纵杆，或睡眼惺忪地按一下按钮，应答全城各处打来的电书（electrograph）与视屏（viewplate）记录调阅，题目五花八门。
-
-我把情形通报了同伴们。
-
-“最好再等等，”布拉什补了一句，“过一会儿呼叫就少了。”
-
-===Original===
-Wilma reported an officer in the military office sound asleep.
-
-“Give him the can, then,” I said.
-
-Barker was to do nothing more than keep watch in the projectoscope plant, and a few moments later he reported himself well concealed, with a splendid view of the floor.
-
-===Chinese===
-威尔玛报告，军事办公处里一名军官睡得正沉。
-
-“那就给他上一罐，”我说。
-
-巴克在投射镜机房只需望风，不多时他便报告说自己藏得很好，机房全景一览无余。
-
-===Original===
-“I think we can take a chance now,” Blash said to me, and at my nod, he opened the lid of his dope can. Of course, the fumes did not affect us, through our helmets. They were absolutely without odor or visibility, and in a few seconds the librarians were unconscious. We stepped into the room.
-
-There ensued considerable cautious observation and experiment on the part of Gaunt, working from the military office, and Blash in the library; while Wilma and I, with drawn swords and sharply attuned microphones, stood guard, and occasionally patrolled nearby corridors.
-
-===Chinese===
-“我看现在可以碰碰运气了，”布拉什对我说。我一点头，他便掀开了迷魂罐的盖子。当然，烟气隔着头盔伤不着我们。它绝对无色无味，不出几秒，那几名图书管理员便人事不省了。我们跨进室内。
-
-随后，冈特在军事办公处、布拉什在图书馆，进行了好一阵小心翼翼的观察与试验；威尔玛和我则持剑而立，胸盘调得极灵敏，担任警戒，不时巡一巡近旁的走廊。
-
-===Original===
-“I hear something approaching,” Wilma said after a bit, with excitement in her voice. “It’s a soft, gliding sound.”
-
-“That’s an elevator somewhere,” Barker cut in from the projectoscope floor. “Can you locate it? I can’t hear it.”
-
-“It’s to the east of me,” she replied.
-
-===Chinese===
-“我听见有什么东西过来了，”过了一会儿威尔玛说，声音里带着兴奋，“是一种轻柔的、滑行似的声音。”
-
-“那是哪儿的升降梯，”巴克从投射镜机房那层插话。“你能定位吗？我听不见。”
-
-“在我东边，”她答。
-
-===Original===
-“And to my west,” said I, faintly catching it. “It’s between us, Wilma, and nearer you than me. Be careful. Have you got any information yet, Blash and Gaunt?”
-
-“Getting it now,” one of them replied. “Give us two minutes more.”
-
-“Keep at it then,” I said. “We’ll guard.”
-
-===Chinese===
-“在我西边，”我说，隐隐捕捉到了那声音。“它在我们两人之间，威尔玛，离你比离我近。当心。布拉什，冈特，你们的情报到手了没有？”
-
-“正在拿，”其中一人答道，“再给两分钟。”
-
-“那就接着干，”我说，“我们守着。”
-
-===Original===
-The soft, gliding sound ceased.
-
-“I think it’s very close to me,” Wilma almost whispered. “Come closer, Tony. I have a feeling something is going to happen. I’ve never known my nerves to get taut like this without reason.”
-
-In some alarm, I launched myself down the corridor in a great leap toward the intersection whence I knew I could see her.
-
-===Chinese===
-那轻柔的滑行声停了。
-
-“我想它离我很近了，”威尔玛几乎是耳语。“靠过来些，托尼。我预感要出事。我的神经从没有无缘无故绷得这么紧过。”
-
-我颇为惊慌，猛地一跃沿走廊冲向那个岔口——我知道从那里能望见她。
-
-===Original===
-In the middle of my leap my ultrophone registered her gasp of alarm. The next instant I glided to a stop at the intersection to see Wilma backing toward the door of the military office, her sword red with blood, and an inert form on the corridor floor. Two other Hans were circling to either side of her with wicked-looking knives, while a third evidently a high officer, judging by the resplendence of his garb tugged desperately to get an electrophone instrument out of a bulky pocket. If he ever gave the alarm, there was no telling what might happen to us.
-
-I was at least seventy feet away, but I crouched low and sprang with every bit of strength in my legs. It would be more correct to say that I dived, for I reached the fellow head on, with no attempt to draw my legs beneath me.
-
-===Chinese===
-跃到半途，我的超波电话里传来她惊惶的一声抽气。下一瞬我已滑停在岔口，只见威尔玛正朝军事办公处的门退去，剑上血迹殷红，走廊地上瘫着一具不动的人形。另有两个汉人持着凶相毕露的刀，从两侧向她包抄；第三个看那身行头的华贵，显然是名高级军官，正拼命从鼓鼓囊囊的口袋里往外掏一件通话器。他只要一报警，我们就不堪设想。
-
-我离那里少说也有七十英尺，但我矮身一蹲，使出双腿全部的力气猛扑过去。说“扑”不如说“俯冲”更确切，因为我是一头撞向那家伙，压根没打算收腿。
-
-===Original===
-Some instinct must have warned him, for he turned suddenly as I hurtled close to him. But by this time I had sunk close to the floor, and had stiffened myself rigidly, lest a dragging knee or foot might just prevent my reaching him. I brought my blade upward and over. It was a vicious slash that laid him open, bisecting him from groin to chin, and his dead body toppled down on me, as I slid to a tangled stop.
-
-The other two startled, turned. Wilma leaped at one and struck him down with a side slash. I looked up at this instant, and the dazed fear on his face at the length of her leap registered vividly. The Hans knew nothing of our inertron belts, it seemed, and these leaps and dives of ours filled them with terror.
-
-===Chinese===
-想必是某种本能警告了他，我贴着他呼啸而至时，他猛然转过身来。可这时我已沉得贴近地面，周身绷得笔直，生怕一条拖着的膝盖或脚偏偏害我够不着他。我的剑锋由下而上再挥过。那是凶狠的一刀，将他豁开了，从裆部直到下巴剖成两半；他死透的身子朝我压下来，我滑行着、纠缠着停了下来。
-
-另外两人吃了一惊，转过身来。威尔玛跃向其中一个，一记侧劈将他砍倒。恰在这一瞬我抬起头，他脸上那种对她这一跃之远的惊骇惶乱，我记得清清楚楚。汉人似乎对我们的因纳特隆腰带一无所知，我们的这些飞跃和俯冲叫他们魂飞魄散。
-
-===Original===
-As I rose to my feet, a gory mess, Wilma, with a poise and speed which I found time to admire even in this crisis, again leaped. This time she dove head first as I had done and, with a beautifully executed thrust, ran the last Han through the throat.
-
-Uncertainly, she scrambled to her feet, staggered queerly, and then sank gently prone on the corridor. She had fainted.
-
-At this juncture, Blash and Gaunt reported with elation that they had the record we wanted.
-
-===Chinese===
-我站起身来，浑身血污；威尔玛以一份即使在这般危急中我也来得及叹赏的镇定与迅捷，再度跃起。这一回她像我方才那样头朝下俯冲，一记漂亮利落的直刺，将最后那个汉人穿透了咽喉。
-
-她摇摇晃晃地爬起来，古怪地打了个趔趄，随即软软地俯卧到走廊上。她晕过去了。
-
-正当此时，布拉什和冈特兴冲冲地报告：我们要的记录已经到手。
-
-===Original===
-“Back to the roof, everybody!” I ordered, as I picked Wilma up in my arms. With her inertron belt, she felt as light as a feather.
-
-Gaunt joined me at once from the military office, and at the intersection of the corridor, we came upon Blash waiting for us. Barker, however, was not in evidence.
-
-“Where are you, Barker?” I called.
-
-“Go ahead,” he replied. “I’ll be with you on the roof at once.”
-
-===Chinese===
-“全体回屋顶！”我下令，一面把威尔玛抱进怀里。有她那条因纳特隆腰带，她轻得像根羽毛。
-
-冈特立刻从军事办公处过来同我会合，在走廊岔口，我们撞见布拉什在那里等。可是不见巴克的影子。
-
-“你在哪儿，巴克？”我喊。
-
-“你们先走，”他答，“我马上就到屋顶同你们会合。”
-
-===Original===
-We came out in the open without any further mishap, and I instructed Gibbons in the ship to light the knob on the end of the ultron wire. It flashed dully a few feet away from us. Just how he had maneuvered the ship to keep our end of the line in position, without its swinging in a tremendous arc, I have never been able to understand. Had not the night been an unusually still one, he could not have checked the initial pendulum-like movements. As it was, there was considerable air current at certain of the levels, and in different directions too. But Gibbons was an expert of rare ability and sensitivity in the handling of a rocket ship, and he managed, with the aid of his delicate instruments, to sense the drifts almost before they affected the fine ultron wire, and to neutralize them with little shifts in the position of the ship.
-
-Blash and Gaunt fastened their rings to the wire, and I hooked my own and Wilma’s on, too. But on looking around, I found Barker was still missing.
-
-===Chinese===
-我们没再出岔子便到了露天。我吩咐船上的吉本斯（Gibbons）点亮乌尔特隆线端头的那颗圆钮。它在离我们几英尺处幽幽地闪起光来。他究竟怎样操纵飞船，让我们这一头的线稳稳就位、不至于荡出一个巨大的弧来，我始终没能明白。若不是那晚夜分外静，他根本压不住线头最初那阵钟摆似的晃动。饶是如此，某些高度上仍有相当可观的气流，方向还各不相同。可吉本斯是操纵火箭船的稀世高手，感觉灵敏至极，靠着他那些精密仪器，那根细乌尔特隆线几乎还没被气流带着走，他已觉察出漂移，用飞船位置的微微挪动将其抵消了。
-
-布拉什和冈特把挂环扣上线，我也把自己和威尔玛的挂了上去。可环顾四周，巴克仍不见踪影。
-
-===Original===
-“Barker, come!” I called. “We’re waiting.”
-
-“Coming!” he replied, and indeed, at that instant, his figure appeared up the ramp. He chuckled as he fastened his ring to the wire, and said something about a little surprise he had left for the Hans.
-
-“Don’t reel in the wire more than a few hundred feet,” I instructed Gibbons. “It will take too long to wind it in. We’ll float up, and when we’re aboard, we can drop it.”
-
-===Chinese===
-“巴克，快来！”我喊道，“就等你了。”
-
-“来了！”他应道。果不其然，就在这一瞬，他的身影出现在坡道上。他把挂环扣上线时轻声一笑，说了句他给汉人留下了一点小小的意外。
-
-“线别多收，几百英尺就行，”我嘱咐吉本斯，“全卷上来太费工夫。我们浮上去，上了船就把线扔掉。”
-
-===Original===
-In order to float up, we had to dispense with a pound or two of weight apiece. We hurled our swords from us, and kicked off our shoes as Gibbons reeled up the line a bit, and then letting go of the wire, began to hum upward on our rings with increasing velocity.
-
-The rush of air brought Wilma to, and I hastily explained to her that we had been successful. Receding far below us now, I could see our dully shining knob swinging to and fro in an ever widening arc, as it crossed and recrossed the black square of the tower roof. As an extra precaution, I ordered Gibbons to shut off the light, and to show one from the belly of the ship, for so great was our speed now, that I began to fear we would have difficulty in checking ourselves. We were literally falling upward, and with terrific acceleration.
-
-Fortunately, we had several minutes in which to solve this difficulty, which none of us, strangely enough, had foreseen. It was Gibbons who found the answer.
-
-===Chinese===
-要浮上去，我们每人得卸掉一两磅的重量。我们把剑远远掷出去，踢掉鞋子；吉本斯把线略收了收，随后我们松开线，靠挂环嗡嗡地向上飞升，越飞越快。
-
-气流一激，威尔玛醒了过来，我匆匆向她解释我们得手了。此时下方远处，我看见我们那颗幽幽发亮的圆钮正前后摆荡，弧越荡越宽，在那方漆黑的塔顶上来回划过。为加倍保险，我命吉本斯熄了那灯，改从船腹亮一盏，因为我们此刻的速度已快得让我担心减速不易。我们简直是在向上坠落，加速度骇人。
-
-幸而，这道难题我们有几分钟工夫可解——说来奇怪，谁都没预见到它。找到答案的是吉本斯。
-
-===Original===
-“You’ll be all right if all of you grab the wire tight when I give the word,” he said. “First I’ll start reeling it in at full speed. You won’t get much of a jar, and then I’ll decrease its speed again gradually, and its weight will hold you back. Are you ready? One﻿—two﻿—three!”
-
-We all grabbed tightly with our gloved hands as he gave the word. We must have been rising a good bit faster than he figured, however, for it wrenched our arms considerably, and the maneuver set up a sickening pendulum motion.
-
-For a while all we could do was swing there in an arc that may have been a quarter of a mile across, about three and a half miles above the city, and still more than a mile from our ship.
-
-===Chinese===
-“等我喊口令，你们全都抓紧线，就没事了，”他说。“我先全速收线。你们不会怎么颠，然后我再逐渐减速，线的分量会把你们拽住。准备好了吗？一——二——三！”
-
-他喊出口令，我们戴着手套的手全都紧紧抓住。不过我们上升的速度想必比他估算的快得多，因为这一下把我们的胳膊拽得够呛，还荡起一阵令人作呕的钟摆运动。
-
-有一阵子，我们只能吊在那儿荡来荡去，弧宽也许有四分之一英里——那是悬在城市上空约三英里半、离我们的船还有一英里多的高处。
-
-===Original===
-Gibbons skilfully took up the slack as our momentum pulled up the line. Then at last we had ourselves under control again, and continued our upward journey, checking our speed somewhat with our gloves.
-
-There was not one of us who did not breathe a big sigh of relief when we scrambled through the hatch safely into the ship again, cast off the ultron line and slammed the trap shut.
-
-Little realizing that we had a still more terrible experience to go through, we discussed the information Blash and Gaunt had between them extracted from the Han records, and the advisability of ultrophoning Hart at once.
-
-===Chinese===
-我们的冲力把线往上拉，吉本斯熟练地把松线收拢。我们终于重新控制住自己，继续向上的旅程，靠手套在线上略略减速。
-
-等我们平安爬过舱口、重新回到船上，解下乌尔特隆线、砰地关上舱盖时，没有一个人不大大地松了一口气。
-
-我们全然没想到，还有一场更可怕的考验在前头。大家讨论着布拉什和冈特从汉人记录里提取的情报，商量要不要立即用超波电话报告哈特。
-
-## XII The Finger of Doom / XII 末日之指
-
-===Original===
-As we crossed the Hudson River, a few miles north of the city, we dropped several units of the Yellow Intelligence Division, with full instrumental equipment. Their apparatus cases were nicely balanced at only a few ounces weight each, and the men used their chute capes to ease their drops.
-
-We recrossed the river a little distance above and began dropping White Intelligence units and a few long and short range gun units. Then we held our position until we began to get reports. Gradually we ringed the territory of the Sinsings, our observation units working busily and patiently at their locators and scopes, both aloft and aground, until Garlin finally turned to me with the remark:
-
-“The map circle is complete now, Boss. We’ve got clear locations all the way around them.”
-
-===Chinese===
-我们在城市以北几英里处渡过哈德逊河时，投下了黄队情报部（Yellow Intelligence Division）的几个小队，携带全套仪器。他们的仪器箱平衡得极好，每只不过几盎司重，队员们用降落披风（chute cape）减缓下降。
-
-我们在上游不远处再度渡河，开始投放白队情报部（White Intelligence Division）的小队和若干远程、近程炮组。随后我们据守阵位，静候报告。渐渐地，我们把辛辛帮（Sinsings）的地界围了一圈，我们空中和地面的观测小队在定位仪和观测镜前忙碌而耐心地工作，直到加林（Garlin）终于转向我说：
-
-“地图上的圆环合拢了，头领。他们四周的净空位置，我们全拿到了。”
-
-===Original===
-“Let me see it,” I replied, and studied the illuminated viewplate map, with its little overlapping circles of light that indicated spots proved clear of the enemy by ultroscopic observation.
-
-I nodded to Bill Hearn. “Go ahead now, Hearn,” I said, “and place your barrage men.”
-
-He spoke into his ultrophone, and three of the ships began to glide in a wide ring around the enemy territory. Every few seconds, at the word from his Unit Boss, a gunner would drop off the wire, and slipping the clasp of his chute cape, drift down into the darkness below.
-
-===Chinese===
-“给我看，”我答道，随即细看那幅发光的视屏地图，上面一个个微微重叠的光圈，标示着业经超波镜观测证实无敌踪的各处地点。
-
-我同比尔·赫恩点了点头。“动手吧，赫恩，”我说，“把你的弹幕手部署下去。”
-
-他对着超波电话下令，三艘船开始沿敌界外围一个巨大的圆环滑行。每隔几秒，随着他手下单位头领（Unit Boss）一声令下，便有一名炮手从线上脱手下落，解开降落披风的搭扣，飘进下面的黑暗里。
-
-===Original===
-Bill formed two lines, parallel to and facing the river, and enclosing the entire territory of the enemy between them. Above and below, straddling the river, were two defensive lines. These latter were merely to hold their positions. The others were to close in toward each other, pushing a high-explosive barrage five miles ahead of them. When the two barrages met, both lines were to switch to short-vision-range barrage and continue to close in on any of the enemy who might have drifted through the previous curtain of fire.
-
-In the meantime Bill kept his reserves, a picked corps of a hundred men (the same that had accompanied Hart and myself in our fight with the Han squadron) in the air, divided about equally among the “kite-tails” of four ships.
-
-A final roll call, by units, companies, divisions and functions, established the fact that all our forces were in position. No Han activity was reported, and no Han broadcasts indicated any suspicion of our expedition. Nor was there any indication that the Sinsings had any knowledge of the fate in store for them. The idling of rep-ray generators was reported from the center of their camp, obviously those of the ships the Hans had given them﻿—the price of their treason to their race.
-
-===Chinese===
-比尔布下两道战线，与河平行、面河而立，把敌人的全部地界夹在中间。上下游各有一道跨河的防御线。后两道只须守住阵位。前两道则要彼此对进，将一道高爆弹幕推在身前五英里处。等两道弹幕相遇，两线便改用短视距弹幕，继续向漏过先前火幕的任何敌人收拢。
-
-与此同时，比尔把预备队——百名精选战士（即先前随哈特和我同汉人分舰队交战的那批人）——留在空中，大致均分在四艘船的“风筝尾”（kite-tail）上。
-
-最后按单位、连队、师和职能逐一点名，查明我们全部兵力业已就位。没有报告汉人活动，汉人的广播也无任何察觉此行的迹象。辛辛帮对他们行将临头的命运也似乎一无所知。他们营地中央报来了斥力机空转的信号，那些显然是汉人送给他们的船——他们出卖种族的价钱。
-
-===Original===
-Again I gave the word, and Hearn passed on the order to his subordinates.
-
-Far below us, and several miles to the right and left, the two barrage lines made their appearance. From the great height to which we had risen, they appeared like lines of brilliant, winking lights, and the detonations were muffled by the distances into a sort of rumbling, distant thunder. Hearn and his assistants were very busy: measuring, calculating, and snapping out ultrophone orders to unit commanders that resulted in the straightening of lines and the closing of gaps in the barrage.
-
-The White Division Boss reported the utmost confusion in the Sinsing organization. They were, as might be expected, an inefficient, loosely disciplined gang, and repeated broadcasts for help to neighboring gangs. Ignoring the fact that the Mongolians had not used explosives for many generations, they nevertheless jumped at the conclusion that they were being raided by the Hans. Their frantic broadcasts persisted in this thought, despite the nervous electrophonic inquiries of the Hans themselves, to whom the sound of the battle was evidently audible, and who were trying to locate the trouble.
-
-===Chinese===
-我再次下令，赫恩把命令传给部下。
-
-深深在我们脚下、左右各数英里处，两道弹幕线出现了。从我们升起的高处看去，它们像两串明亮的、眨动的灯火，爆炸声被距离捂成了滚滚的远雷。赫恩和他的助手们忙得不可开交：测量、计算，对着超波电话向各单位指挥厉声下达一道道指令，把战线拉直、把弹幕的缺口填上。
-
-白队头领报告，辛辛帮的组织里乱作一团。不出所料，他们是个效率低下、纪律涣散的帮，一再向邻帮广播求救。他们全不理会蒙古人已有多少代人不用炸药这一事实，一口咬定是汉人来剿他们了。任凭汉人自己发来电波的紧张询问——战斗的声响他们显然听得见，正想弄明祸端何在——那些声嘶力竭的广播仍咬定这一条不放。
-
-===Original===
-At this point, the swooper I had sent south toward the city went into action as a diversion, to keep the Hans at home. Its “kite-tail” loaded with long-range gunners, using the most highly explosive rockets we had, hung invisible in the darkness of the sky and bombarded the city from a distance of about five miles. With an entire city to shoot at, and the object of creating as much commotion therein as possible, regardless of actual damage, the gunners had no difficulty in hitting the mark. I could see the glow of the city and the stabbing flashes of exploding rockets. In the end, the Hans, uncertain as to what was going on, fell back on a defensive policy, and shot their “hell cylinder,” or wall of upturned disintegrator rays into operation. That, of course, ended our bombardment of them. The rays were a perfect defense, disintegrating our rockets as they were reached.
-
-If they had not sent out ships before turning on the rays, and if they had none within sufficient radius already in the air, all would be well.
-
-===Chinese===
-这时，我先前派往南面城市方向的那艘俯冲艇（swooper）作为佯动出手了，好把汉人钉在城里。它的“风筝尾”载满远程炮手，用我们威力最大的高爆火箭弹，隐在夜空里看不见，从约五英里外轰击那座城。目标是整整一座城，要的就是尽量闹出大乱子而不管实际毁伤，炮手们弹弹不落空。我望得见城市的光焰和火箭爆炸的刺目闪光。到头来，汉人摸不清状况，退而取守势，开动了他们的“地狱圆筒”，即向上竖起的裂解射线之墙。这一下自然终结了我们对他们的轰击。那道射线是完美的防御，我们的火箭一挨着便被分解。
-
-只要他们在开动射线之前没有放出船，也没有已经在空中的船处在足够的半径之内，那就万事大吉。
-
-===Original===
-I queried Garlin on this, but he assured me Yellow Intelligence reported no indications of Han ships nearer than 800 miles. This would probably give us a free hand for a while, since most of their instruments recorded only imperfectly or not at all, through the death wall.
-
-Requisitioning one of the viewplates of the headquarters ship, and the services of an expert operator, I instructed him to focus on our lines below. I wanted a closeup of the men in action.
-
-He began to manipulate his controls and chaotic shadows moved rapidly across the plate, fading in and out of focus, until he reached an adjustment that gave me a picture of the forest floor, apparently 100 feet wide, with the intervening branches and foliage of the trees appearing like shadows that melted into reality a few feet above the ground.
-
-===Chinese===
-这一点我问了加林，他向我保证，黄队情报部报告，800 英里以内没有任何汉船的迹象。这多半能让我们放手干上一阵子，因为隔着那道死亡之墙，他们的多数仪器只能残缺地记录，或者干脆记录不到。
-
-我调用了旗舰的一块视屏和一名熟练操作员，吩咐他把焦距对准我们下方的战线。我要看战斗中士兵们的特写。
-
-他拨弄控制器，视屏上一片乱影疾掠而过，忽虚忽实，直到他调到一个刻度，给了我一幅林间地面的画面——显然宽约 100 英尺——当中隔着的树枝树叶，看上去像在离地几英尺处化入实景的暗影。
-
-===Original===
-I watched one man setting up his long-gun with skillful speed. His lips pursed slightly as though he were whistling, as he adjusted the tall tripod on which the long tube was balanced. Swiftly he twirled the knobs controlling the aim and elevation of his piece. Then, lifting a belt of ammunition from the big box, which itself looked heavy enough to break down the spindly tripod, he inserted the end of it in the lock of his tube and touched the proper combination of buttons.
-
-Then he stepped aside, and occupied himself with peering carefully through the trees ahead. Not even a tremor shook the tube, but I knew that at intervals of something less than a second, it was discharging small projectiles which, traveling under their own continuously reduced power, were arching into the air, to fall precisely five miles ahead and explode with the force of eight-inch shells, such as we used in the First World War.
-
-Another gunner, fifty feet to the right of him, waved a hand and called out something to him. Then, picking up his own tube and tripod, he gauged the distance between the trees ahead of him, and the height of their lowest branches, and bending forward a bit, flexed his muscles and leaped lightly, some twenty-five feet. Another leap took him another twenty feet or so, where he began to set up his piece.
-
-===Chinese===
-我看见一名战士正以娴熟的手速架设长枪。他一面调平衡着长枪管的那副高高的三脚架，嘴唇微微撮起，仿佛在吹口哨。他飞快地捻动着控制瞄准和射角的旋钮。随后从大箱子里拎起一条弹链——那箱子本身看着就重得足以压垮细瘦的三脚架——把弹链头插进枪管的锁扣，按对了那几个钮的组合。
-
-然后他退到一旁，专心朝前面的树林里瞭望。枪管连一丝颤动都没有，可我知道，每隔不到一秒，它便射出一枚枚小弹，弹体靠自身不断递减的动力飞行，在空中划出弧线，不多不少落在前方五英里处，以第一次世界大战时我们那种八英寸炮弹的威力炸开。
-
-他右方五十英尺外的另一名炮手朝他挥了下手，喊了句什么。随后那炮手提起自己的枪管和三脚架，目测了一下前方树木的间距和最低枝的高度，微微前俯，绷起肌肉，轻轻一跃，约有二十五英尺。再一跃又是二十英尺上下，到了地方便开始架炮。
-
-===Original===
-I ordered my observer then to switch to the barrage itself. He got a close focus on it, but this showed little except a continuous series of blinding flashes, which, from the viewplate, lit up the entire interior of the ship. An eight-hundred-foot focus proved better. I had thought that some of our French and American artillery of the 20th century had achieved the ultimate in mathematical precision of fire, but I had never seen anything to equal the accuracy of that line of terrific explosions as it moved steadily forward, mowing down trees as a scythe cuts grass (or used to 500 years ago), literally churning up the earth and the splintered, blasted remains of the forest giants, to a depth of from ten to twenty feet.
-
-By now the two curtains of fire were nearing each other, lines of vibrant, shimmering, continuous, brilliant destruction, inevitably squeezing the panic-stricken Sinsings between them.
-
-===Chinese===
-我命观测员把镜头切到弹幕本身。他调到近焦，可除了接连不断、耀人眼目的闪光，几乎什么也看不见——那闪光从视屏上照亮了整个船舱内部。八百英尺的焦距就好多了。我原以为 20 世纪我们法国和美国的某些炮兵已把火力数学精度练到了极致，可我从没见过能同那道可怕爆炸之线的准确相比的东西——它稳步前移，像镰刀割草一般（或者说 500 年前镰刀割草那样）伐倒树木，当真把大地连同森林巨木炸裂的残骸搅翻了一遍，深达十到二十英尺。
-
-这时两道火幕已彼此逼近，那是两线颤动的、灼灼生辉的、连绵不断的煌煌毁灭，无可抗拒地把吓得魂飞魄散的辛辛帮夹在当中。
-
-===Original===
-Even as I watched, a group of them, who had been making a futile effort to get their three rep-ray machines into the air, abandoned their efforts, and rushed forth into the milling mob.
-
-I queried the Control Boss sharply on the futility of this attempt of theirs, and learned that the Hans, apparently in doubt as to what was going on, had continued to “play safe,” and broken off their power broadcast, after ordering all their own ships east of the Alleghenies to the ground, for fear these ships they had traded to the Sinsings might be used against them.
-
-Again I turned to my viewplate, which was still focused on the central section of the Sinsing works. The confusion of the traitors was entirely that of fear, for our barrage had not yet reached them.
-
-===Chinese===
-就在我观望的当儿，他们中有一伙人，原本还在徒劳地想把三台斥力机弄上天，这时彻底撒手，一头扎进乱作一团的人群里。
-
-我厉声询问管制头领（Control Boss），他们这番尝试何以如此徒劳，这才知道：汉人显然摸不清出了什么事，继续“求稳行事”，切断了电力播送，还命令他们自己在阿勒格尼山以东的所有船只落地，生怕这些卖给辛辛帮的船反过来打他们。
-
-我再转向我的视屏，它仍对准辛辛帮工场的中央地段。叛徒们乱的全然是恐惧，因为我们的弹幕还没有打到他们。
-
-===Original===
-Some of them set up their long-guns and fired at random over the barrage line, then gave it up. They realized that they had no target to shoot at, no way of knowing whether our gunners were a few hundred feet or several miles beyond it.
-
-Their ultrophone men, of whom they did not have many, stood around in tense attitudes, their helmet phones strapped around their ears, nervously fingering the tuning controls at their belts. Unquestionably they must have located some of our frequencies, and overheard many of our reports and orders. But they were confused and disorganized. If they had an Ultrophone Boss they evidently were not reporting to him in an organized way.
-
-They were beginning to draw back now before our advancing fire. With intermittent desperation, they began to shoot over our barrage again, and the explosions of their rockets flashed at widely scattered points beyond. A few took distance “pot shots.”
-
-===Chinese===
-有几个架起长枪，朝弹幕线上方乱打了一气，随即作罢。他们明白没有目标可打，也无法知道我们的炮手是在线外几百英尺，还是几英里。
-
-他们的超波电话员——这种人他们不多——紧绷着站在四周，头盔耳机箍在耳上，神经质地捻着腰间的调谐旋钮。毫无疑问，他们必定找到了我们的几个频率，窃听到了我们的许多报告和命令。可他们又乱又散。就算有个超波电话头领，他们显然也没有在有条不紊地向他报告。
-
-这时他们开始在我们的进逼火力前退却。他们一阵绝望一阵歇，又朝我们的弹幕上方开起火来，他们的火箭在远处四下里炸出闪光。有几个打起了远距离的“冷枪”。
-
-===Original===
-Oddly enough it was our own forces that suffered the first casualties in the battle. Some of these distance shots by chance registered hits, while our men were under strict orders not to exceed their barrage distances.
-
-Seen upon the ultroscope viewplate, the battle looked as though it were being fought in daylight, perhaps on a cloudy day, while the explosions of the rockets appeared as flashes of extra brilliance.
-
-The two barrage lines were not more than five hundred feet apart when the Sinsings resorted to tactics we had not foreseen. We noticed first that they began to lighten themselves by throwing away extra equipment. A few of them in their excitement threw away too much, and shot suddenly into the air. Then a scattering few floated up gently, followed by increasing numbers, while still others, preserving a weight balance, jumped toward the closing barrages and leaped high, hoping to clear them. Some succeeded. We saw others blown about like leaves in a windstorm, to crumple and drift slowly down, or else to fall into the barrage, their belts blown from their bodies.
-
-===Chinese===
-说来奇怪，这场战斗中最先伤亡的倒是我们自己的部队。有几发远射碰巧命中，而我们的战士却奉有严令，不得超过弹幕距离。
-
-在超波镜视屏上看，这场仗像是在白昼里打的，也许是个阴天，火箭的爆炸则显得格外明亮。
-
-两道弹幕线相距已不足五百英尺，这时辛辛帮使出了我们不曾料到的一招。我们先注意到他们开始抛掉多余的装备，给自己减重。有几个情急之下抛得太多，猛地射上了天。接着零零星星有人轻轻浮起，越浮越多，另一些人则保持着重量平衡，朝合拢来的弹幕跳去，高高跃起，指望越过火幕。有几个成功了。我们看见另一些人像风暴里的落叶一般被炸得四散，或蜷缩着缓缓飘落，或干脆栽进弹幕，腰带都被炸离了身体。
-
-===Original===
-However, it was not part of our plan to allow a single one of them to escape and find his way to the Hans. I quickly passed the word to Bill Hearn to have the alternate men in his line raise their barrages and heard him bark out a mathematical formula to the Unit Bosses.
-
-We backed off our ships as the explosions climbed into the air in stagger formation until they reached a height of three miles. I don’t believe any of the Sinsings who tried to float away to freedom succeeded.
-
-But we did know later, that a few who leaped the barrage got away and ultimately reached Nu-yok.
-
-===Chinese===
-然而，放走一个、让他逃到汉人那里去，不在我们的计划之内。我当即传话给比尔·赫恩，叫他把线上隔一的人升高弹幕，只听他朝各单位头领吼出一道数学公式。
-
-爆炸以梯次队形节节爬高，直上三英里，我们随之后撤了船。我不信任何想浮出去逃命的辛辛帮徒得了手。
-
-但后来我们确实知道，有几个跳过弹幕的逃脱了，最终到了纽-约。
-
-===Original===
-It was those who managed to jump the barrage who gave us the most trouble. With half of our long-guns turned aloft, I foresaw we would not have enough to establish successive ground barrages and so ordered the barrage back two miles, from which positions our “curtains” began to close in again, this time, however, gauged to explode, not on contact, but thirty feet in the air. This left little chance for the Sinsings to leap either over or under it.
-
-Gradually, the two barrages approached each other until they finally met, and in the grey dawn the battle ended.
-
-Our own casualties amounted to forty-seven men in the ground forces, eighteen of whom had been slain in hand to hand fighting with the few of the enemy who managed to reach our lines, and sixty-two in the crew and “kite-tail” force of swooper No. 4, which had been located by one of the enemy’s ultroscopes and brought down with long-gun fire.
-
-===Chinese===
-给我们惹最多麻烦的，正是那些跳过弹幕的人。我们的长枪已有一半转向天上，我预见再没有足够的枪去布设接续的地面弹幕，便下令弹幕后撤两英里，从那些阵位上，我们的“火幕”重新开始合拢，只是这一次校定的是在离地三十英尺的空中爆炸，而不是触物即炸。这样，辛辛帮就几乎没有机会从火幕上头或底下跳过去了。
-
-两道弹幕渐渐相逼，终于合到一处，灰蒙蒙的晨光里，战斗结束了。
-
-我们自己的伤亡是：地面部队四十七人，其中十八人死于同少数冲到我们阵前的敌人的白刃战中；还有 4 号俯冲艇的艇员和“风筝尾”部队六十二人——该艇被敌人的一具超波镜定位，遭长枪火力击落。
-
-===Original===
-Since nearly every member of the Sinsing Gang had, so far as we knew, been killed, we considered the raid a great success.
-
-It had, however, a far greater significance than this. To all of us who took part in the expedition, the effectiveness of our barrage tactics definitely established a confidence in our ability to overcome the Hans.
-
-As I pointed out to Wilma:
-
-===Chinese===
-据我们所知，辛辛帮几乎人人被杀，我们便认为这场突袭大获成功。
-
-但它还有远大于此的意义。对参加此行的我们每个人来说，弹幕战术的效力确凿地立起了一种信心：我们有能力打垮汉人。
-
-正如我对威尔玛指出的：
-
-===Original===
-“It has been my belief all along, dear, that the American explosive rocket is a far more efficient weapon than the disintegrator ray of the Hans, once we can train all our gangs to use it systematically and in coordinated fashion. As a weapon in the hands of a single individual, shooting at a mark in direct line of vision, the rocket-gun is inferior in destructive power to the dis-ray, except as its range may be a little greater. The trouble is that to date it has been used only as we used our rifles and shot guns in the 20th century. The possibilities of its use as artillery, in laying barrages that advance along the ground, or climb into the air, are tremendous.
-
-“The dis-ray inevitably reveals its source of emanation. The rocket-gun does not. The dis-ray can reach its target only in a straight line. The rocket may be made to travel in an arc, over intervening obstacles, to an unseen target.
-
-“Nor must we forget that our ultronists now are promising us a perfect shield against the dis-ray in inertron.”
-
-===Chinese===
-“亲爱的，我一向相信：美国的高爆火箭，一旦能训练我们所有的帮系统地、协同地使用，就是一件远比汉人裂解射线有效的武器。作为单兵手中的武器，对着视线内的目标直射，火箭枪的破坏力不如裂解射线，只是射程或许略远些。问题是迄今为止，它的用法还只相当于我们 20 世纪用步枪和鸟枪。而把它当炮兵用——铺出沿地面推进或升上空中的弹幕——其前途不可限量。
-
-“裂解射线必然暴露它的发射源。火箭枪不会。裂解射线只能走直线到达目标。火箭却可以走弧线，越过中间的障碍，打看不见的目标。
-
-“还有一条不能忘：我们的乌尔特隆学者如今已许诺，用因纳特隆造出对付裂解射线的完美屏障。”
-
-===Original===
-“I tremble though, Tony dear, when I think of the horrors that are ahead of us. The Hans are clever. They will develop defenses against our new tactics. And they are sure to mass against us not only the full force of their power in America, but the united forces of the World Empire. They are a cowardly race in one sense, but clever as the very Devils in Hell, and inheritors of a calm, ruthless, vicious persistency.”
-
-“Nevertheless,” I prophesied, “the Finger of Doom points squarely at them today, and unless you and I are killed in the struggle, we shall live to see America blast the Yellow Blight from the face of the Earth.”
-
-===Chinese===
-“可我一想到前头的种种恐怖就不寒而栗，亲爱的托尼。汉人精明。他们会造出对付我们新战术的防御。他们一定会拿来对付我们的，不只是他们在美洲的全部力量，还有世界帝国的合力。这个种族在某种意义上怯懦，却精明得像地狱里的魔鬼，而且秉承着一种冷静、无情、凶狠的执拗。”
-
-“然而，”我预言道，“今日，末日之指正正指着他们。只要你我不死于这场斗争，我们必将亲眼看到，美国把这场黄色瘟疫从地球的脸上轰灭。”
-
-## II The Forest Gangs / II 森林帮派
-
-===Original===
-She gave me a brief outline of the very peculiar social and economic system under which her people lived. At least it seemed very peculiar from my 20th century viewpoint.
-
-I learned with amazement that exactly 492 years had passed over my head as I lay unconscious in the mine.
-
-Wilma, for that was her name, did not profess to be a historian, and so could give me only a sketchy outline of the wars that had been fought, and the manner in which such radical changes had come about. It seemed that another war had followed the First World War, in which nearly all the European nations had banded together to break the financial and industrial power of America. They succeeded in their purpose, though they were beaten, for the war was a terrific one, and left America, like themselves, gasping, bleeding and disorganized, with only the hollow shell of a victory.
-
-===Chinese===
-她给我粗略讲了她的人民生活于其下的那套极为独特的社会经济制度。至少，从我这 20 世纪的眼光看，它独特极了。
-
-我惊愕地得知，正当我在矿井里不省人事地躺着时，整整 492 年从我头顶上过去了。
-
-威尔玛——她叫这个名字——不自命史家，所以关于历次战争、关于这些剧变何以发生，她只能给我一个粗疏的轮廓。似乎第一次世界大战之后又打了一场战争，几乎所有欧洲国家结成一伙，要摧垮美国的金融与工业力量。他们达到了目的，尽管吃了败仗，因为那是一场空前惨烈的战争，打得美国同他们自己一样，喘息、流血、溃乱，只落得一副胜利的空壳。
-
-===Original===
-This opportunity had been seized by the Russian Soviets, who had made a coalition with the Chinese, to sweep over all Europe and reduce it to a state of chaos.
-
-America, industrially geared to world production and the world trade, collapsed economically, and there ensued a long period of stagnation and desperate attempts at economic reconstruction. But it was impossible to stave off war with the Mongolians, who by now had subjugated the Russians, and were aiming at a world empire.
-
-In about 2109, it seems, the conflict was finally precipitated. The Mongolians, with overwhelming fleets of great airships, and a science that far outstripped that of crippled America, swept in over the Pacific and Atlantic Coasts, and down from Canada, annihilating American aircraft, armies and cities with their terrific “disintegrator” rays. These rays were projected from a machine not unlike a searchlight in appearance, the reflector of which, however, was not material substance, but a complicated balance of interacting electronic forces. This resulted in a terribly destructive beam. Under its influence, material substance melted into “nothingness”; i.e., into electronic vibrations. It destroyed all then known substances, from air to the most dense metals and stone.
-
-===Chinese===
-俄国苏维埃抓住了这个机会，同中国人结成联盟，横扫全欧，把它推入一片混乱。
-
-美国，这个为世界生产和世界贸易开足了工业马力的国家，经济上崩溃了，随后是漫长的停滞，和一次次拼死的重建努力。但同蒙古人的战争终究无法避免——他们这时已降服了俄国人，正觊觎着一个世界帝国。
-
-大约在 2109 年，冲突终于爆发。蒙古人凭着压倒性的巨型飞艇舰队，凭着远非残废的美国所能企及的科学，从太平洋和大西洋海岸扑进来，又从加拿大压下来，用他们那可怕的“裂解”射线（disintegrator ray），把美国的飞机、军队和城市一一荡平。这种射线由一种外表很像探照灯的机器射出，只是它的反射器并非实体物质，而是一组相互作用的电子力的精巧平衡。这便造成了一道毁灭力骇人的光束。在它的作用之下，物质熔解为“虚无”，也就是化为电子振动。从空气到最致密的金属和岩石，当时一切已知的物质，它都能销毁。
-
-===Original===
-They settled down to the establishment of what became known as the Han Dynasty in America, as a sort of province in their World Empire.
-
-Those were terrible days for the Americans. They were hunted like wild beasts. Only those survived who finally found refuge in mountains, canyons and forests. Government was at an end among them. Anarchy prevailed for several generations. Most would have been eager to submit to the Hans, even if it meant slavery. But the Hans did not want them, for they themselves had marvelous machinery and scientific process by which all difficult labor was accomplished.
-
-Ultimately they stopped their active search for, and annihilation of, the widely scattered groups of now savage Americans. So long as they remained hidden in their forests, and did not venture near the great cities the Hans had built, little attention was paid to them.
-
-===Chinese===
-他们安顿下来，建立了后来所称的美洲汉人王朝（Han Dynasty），作为他们世界帝国的一个行省。
-
-对美国人来说，那是可怕的岁月。他们像野兽一样被追猎。只有最终逃进深山、峡谷和森林的人才活了下来。政府在他们中间已告终结。无政府状态延续了数代。多数人本会巴不得投降汉人，哪怕这意味着为奴。可汉人不要他们，因为汉人自己有神妙的机器和科学流程，一切苦役重活都办得了。
-
-到头来，汉人停止了对这些四散各地、已经野化的美国人积极的搜捕和剿灭。只要他们躲在森林里，不走近汉人新建的大城，便没有谁来多加理会。
-
-===Original===
-Then began the building of the new American civilization. Families and individuals gathered together in clans or “gangs” for mutual protection. For nearly a century they lived a nomadic and primitive life, moving from place to place, in desperate fear of the casual and occasional Han air raids, and the terrible disintegrator ray. As the frequency of these raids decreased, they began to stay permanently in given localities, organizing upon lines which in many respects were similar to those of the military households of the Norman feudal barons, except that instead of gathering together in castles, their defense tactics necessitated a certain scattering of living quarters for families and individuals. They lived virtually in the open air, in the forests, in green tents, resorting to camouflage tactics that would conceal their presence from air observers. They dug underground factories and laboratories, that they might better be shielded from the electrical detectors of the Hans. They tapped the radio communication lines of the Hans, with crude instruments at first; better ones later on. They bent every effort toward the redevelopment of science. For many generations they labored as unseen, unknown scholars of the Hans, picking up their knowledge piecemeal, as fast as they were able to.
-
-During the earlier part of this period, there were many deadly wars fought between the various gangs, and occasional courageous but childishly futile attacks upon the Hans, followed by terribly punitive raids.
-
-===Chinese===
-接着，新的美国文明开始奠基。家庭和个人为互助自卫聚成氏族，也就是“帮”。将近一个世纪，他们过着游牧般的原始生活，辗转迁徙，时时惧怕汉人随兴偶发的空袭和那可怕的裂解射线。随着空袭渐稀，他们开始长居在固定的地方，其组织的路数，许多方面同诺曼封建男爵的军户相仿，只是他们不聚堡而居，其防御战术反倒要求家庭和个人把住处适当散开。他们差不多就住在露天，住在森林里、绿帐篷里，用伪装战术瞒过空中观察者的眼睛。他们掘出地下的工厂和实验室，好更稳妥地躲开汉人的电探仪。他们最初用粗陋的仪器窃接汉人的无线电讯线路，后来仪器越来越好。他们把全副气力用在科学的复兴上。多少代人，他们做着汉人看不见、不知名的学子，捡拾着汉人的知识，能多快捡多快。
-
-在这段时期的前半，各帮之间打过许多你死我活的战争，对汉人也偶有勇敢却幼稚得徒劳的攻击，换来的则是残忍至极的惩罚性空袭。
-
-===Original===
-But as knowledge progressed, the sense of American brotherhood redeveloped. Reciprocal arrangements were made among the gangs over constantly increasing areas. Trade developed to a certain extent, as between one gang and another. But the interchange of knowledge became more important than that of goods, as skill in the handling of synthetic processes developed.
-
-Within the gang, an economy was developed that was a compromise between individual liberty and a military socialism. The right of private property was limited practically to personal possessions, but private privileges were many, and sacredly regarded. Stimulation to achievement lay chiefly in the winning of various kinds of leadership and prerogatives, and only in a very limited degree in the hope of owning anything that might be classified as “wealth,” and nothing that might be classified as “resources.” Resources of every description, for military safety and efficiency, belonged as a matter of public interest to the community as a whole.
-
-In the meantime, through these many generations, the Hans had developed a luxury economy, and with it the perfection of gilded vice and degradation. The Americans were regarded as “wild men of the woods.” And since they neither needed nor wanted the woods or the wild men, they treated them as beasts, and were conscious of no human brotherhood with them. As time went on, and synthetic processes of producing foods and materials were further developed, less and less ground was needed by the Hans for the purposes of agriculture, and finally, even the working of mines was abandoned when it became cheaper to build up metal from electronic vibrations than to dig them out of the ground.
-
-===Chinese===
-但随着知识的长进，美国人的手足之情重新萌发。帮与帮之间在越来越大的地面上订下互惠之约。贸易有了相当的发展，一帮同另一帮互通有无。但随着合成工艺日益娴熟，知识的交换变得比货物的交换更为紧要。
-
-在帮的内部，发展出一种介于个人自由与军事社会主义之间的折中经济。私产权实际上仅限于个人随身之物，但私人特权繁多，且受神圣的尊重。进取的激励，主要在于赢得种种领导和特权，而指望拥有任何称得上“财富”的东西的成分极少，至于称得上“资源”的东西，则一丝也没有。为了军事上的安全与效率，一切资源不问种类，作为公益，一概属于整个社群。
-
-与此同时，这许多代人里，汉人发展出了奢侈经济，也把它那镀金的罪恶与堕落修到了极致。美国人被看作“林中野人”。既然汉人既不需要也不想要那片林子和那些野人，他们便把他们当畜生对待，对他们没有半点人类手足之情。随着时日推移，生产食物和材料的合成工艺进一步发展，汉人农作所需的地面越来越少，到末了，连开矿也废了——从电子振动里筑造金属，已比从地里挖出来还要便宜。
-
-===Original===
-The Han race, devitalized by its vices and luxuries, with machinery and scientific processes to satisfy its every want, with virtually no necessity of labor, began to assume a defensive attitude toward the Americans.
-
-And quite naturally, the Americans regarded the Hans with a deep, grim hatred. Conscious of individual superiority as men, knowing that latterly they were outstripping the Hans in science and civilization, they longed desperately for the day when they should be powerful enough to rise and annihilate the Yellow Blight that lay over the continent.
-
-At the time of my awakening, the gangs were rather loosely organized, but were considering the establishment of a special military force, whose special business it would be to harry the Hans and bring down their air ships whenever possible without causing general alarm among the Mongolians. This force was destined to become the nucleus of the national force, when the Day of Retribution arrived. But that, however, did not happen for ten years, and is another story.
-
-===Chinese===
-汉人这个种族，被罪恶和奢侈淘空了元气，有机器和科学流程满足每一分欲望，几乎全无劳动的必要，开始对美国人摆出守势。
-
-而美国人视汉人为死敌，怀着一腔深沉、冷峻的仇恨，这也再自然不过。他们自知作为人是优越的，知道自己在科学和文明上近来已后来居上，他们拼命巴望着那一天——强大到足以奋起，把罩在这片大陆上的黄色瘟疫斩尽杀绝。
-
-我醒来的时候，各帮组织还相当松散，但已在酝酿建立一支特别的军旅，专责袭扰汉人，并在不惊动蒙古人全局的前提下，凡有可能便击落他们的飞艇。这支力量，命定要在报应之日（Day of Retribution）来临时，成为国家军队的核心。可那件事，十年后才发生，是另一个故事了。
-
-===Original===
-Wilma told me she was a member of the Wyoming Gang, which claimed the entire Wyoming Valley as its territory, under the leadership of Boss Hart. Her mother and father were dead, and she was unmarried, so she was not a “family member.” She lived in a little group of tents known as Camp 17, under a woman Camp Boss, with seven other girls.
-
-Her duties alternated between military or police scouting and factory work. For the two-week period which would end the next day, she had been on “air patrol.” This did not mean, as I first imagined, that she was flying, but rather that she was on the lookout for Han ships over this outlying section of the Wyoming territory, and had spent most of her time perched in the tree tops scanning the skies. Had she seen one she would have fired a “drop flare” several miles off to one side, which would ignite when it was floating vertically toward the earth, so that the direction or point from which if had been fired might not be guessed by the airship and bring a blasting play of the disintegrator ray in her vicinity. Other members of the air patrol would send up rockets on seeing hers, until finally a scout equipped with an ultrophone, which, unlike the ancient radio, operated on the ultronic ethereal vibrations, would pass the warning simultaneously to the headquarters of the Wyoming Gang and other communities within a radius of several hundred miles, not to mention the few American rocket ships that might be in the air, and which instantly would duck to cover either through forest clearings or by flattening down to earth in green fields where their coloring would probably protect them from observation. The favorite American method of propulsion was known as “rocketing.” The “rocket” is what I would describe, from my 20th century comprehension of the matter, as an extremely powerful gas blast, atomically produced through the stimulation of chemical action. Scientists of today regard it as a childishly simple reaction, but by that very virtue, most economical and efficient.
-
-===Chinese===
-威尔玛告诉我，她是怀俄明帮的成员，这个帮在哈特头领治下，把整条怀俄明谷都算作自家地界。她父母双亡，又未婚，所以算不上“有家室的成员”（family member）。她住在一小片帐篷群里，叫 17 号营，营地头领是位女子，同她一起的还有七个姑娘。
-
-她的差事在军警斥候和工厂活计之间轮换。到明天为止的这两个星期，她一直担任“空巡”。这并不像我起初想象的那样是飞天，而是在怀俄明地界的边远地段了望汉船，大部分时间都栖在树梢上扫视天空。倘若看见一艘，她就该朝侧面几英里外打出一发“降落闪光弹”（drop flare），它要在竖直向地面飘落时才点燃，这样飞艇便猜不出它发射的方位点，也就不会招来她近旁一场裂解射线的轰扫。空巡的其他成员见了她的信号便升火箭，直到最后，由一名带超波电话的斥候——它不像古老的无线电，靠的是以太中的超波振动——把警报同时传到怀俄明帮总部和方圆数百英里的其他社群，更不用说空中那几艘美国火箭船了：它们会立即躲避隐藏，或钻林间空地，或平贴在绿野上，靠颜色多半逃过眼睛。美国人最得意的推进法子叫“火箭推进”（rocketing）。以我对这问题的 20 世纪理解，这“火箭”是一股极其强大的气体喷流，由激发化学作用在原子层面产生。今日的科学家视之为幼稚简单的反应，可恰恰凭着这一点，它最经济、最高效。
-
-===Original===
-But tomorrow, she explained, she would go back to work in the cloth plant, where she would take charge of one of the synthetic processes by which those wonderful substitutes for woven fabrics of wool, cotton and silk are produced. At the end of another two weeks, she would be back on military duty again, perhaps at the same work, or maybe as a “contact guard,” on duty where the territory of the Wyomings merged with that of the Delawares, or the “Susquannas” (Susquehannas) or one of the half dozen other “gangs” in that section of the country which I knew as Pennsylvania and New York States.
-
-Wilma cleared up for me the mystery of those flying leaps which she and her assailants had made, and explained in the following manner, how the inertron belt balances weight:
-
-“Jumpers” were in common use at the time I “awoke,” though they were costly, for at that time inertron had not been produced in very great quantity. They were very useful in the forest. They were belts, strapped high under the arms, containing an amount of inertron adjusted to the wearer’s weight and purposes. In effect they made a man weigh as little as he desired; two pounds if he liked.
-
-===Chinese===
-但明天，她解释说，她就要回织布厂上工了，在那里掌管一道合成工序——毛、棉、丝织物的那些神奇替代品便是这样造出来的。再过两周，她又该回军务了，也许还是这份差事，也许当“交界哨”（contact guard），驻在怀俄明地界同特拉华人、同“萨斯奎哈纳人”（Susquannas，即 Susquehannas）或那一带——我所知道的宾夕法尼亚州和纽约州——另外半打“帮”中某一帮交界的地方。
-
-威尔玛给我解开了她同袭击者那些飞翔跳跃之谜，并这样讲解了因纳特隆腰带如何平衡体重：
-
-“跳跃带”在我“醒来”的当时已很通行，只是昂贵，因为那时因纳特隆的产量还不大。在森林里它们非常有用。那是系在腋下高处的腰带，里面装的因纳特隆分量，按穿戴者的体重和用途调配。实际上，它能让一个人想多轻就多轻；乐意的话，两磅重也行。
-
-===Original===
-“Floaters” are a later development of “jumpers”﻿—rocket motors encased in inertron blocks and strapped to the back in such a way that the wearer floats, when drifting, facing slightly downward. With his motor in operation, he moves like a diver, headforemost, controlling his direction by twisting his body and by movements of his outstretched arms and hands. Ballast weights locked in the front of the belt adjust weight and lift. Some men prefer a few ounces of weight in floating, using a slight motor thrust to overcome this. Others prefer a buoyance balance of a few ounces. The inadvertent dropping of weight is not a serious matter. The motor thrust always can be used to descend. But as an extra precaution, in case the motor should fail, for any reason, there are built into every belt a number of detachable sections, one or more of which can be discarded to balance off any loss in weight.
-
-“But who were your assailants,” I asked, “and why were you attacked?”
-
-Her assailants, she told me, were members of an outlaw gang, referred to as “Bad Bloods,” a group which for several generations had been under the domination of conscienceless leaders who tried to advance the interests of their clan by tactics which their neighbors had come to regard as unfair, and who in consequence had been virtually boycotted. Their purpose had been to slay her near the Delaware frontier, making it appear that the crime had been committed by Delaware scouts and thus embroil the Delawares and Wyomings in acts of reprisal against each other, or at least cause suspicions.
-
-===Chinese===
-“浮游器”（Floater）是“跳跃带”后来的发展——火箭发动机封装在因纳特隆块里，捆在背上，穿戴者飘行时面朝下略作俯姿。发动机一开，他便像潜水员一样头朝前游动，靠拧转身体和张开的双臂双手控制方向。锁在腰带前部的配重调整重量与升力。有的人喜欢飘行时带几盎司的重量，用一点发动机推力抵消；有的人喜欢几盎司的浮力平衡。无意中掉了分量也不打紧，发动机的推力总可以用来下降。但为防万一发动机因故失灵，每条腰带里都嵌着几节可拆的组件，丢掉一节或几节，便可抵偿任何失重。
-
-“可袭击你的是什么人，”我问，“他们为什么袭击你？”
-
-袭击她的人，她告诉我，是一个匪帮的成员，人称“劣血帮”。这个帮几代人都在一伙没良心的头领把持之下，这伙人专靠邻帮视为不正当的手段谋本帮的好处，结果被大家事实上抵制了。他们那回的目的，是要在特拉华边界附近杀死她，做出是特拉华斥候作案的样子，好挑动特拉华帮和怀俄明帮彼此报复，至少也要种下嫌疑。
-
-===Original===
-Fortunately they had not succeeded in surprising her, and she had been successful in dodging them for some two hours before the shooting began, at the moment when I arrived on the scene.
-
-“But we must not stay here talking,” Wilma concluded. “I have to take you in, and besides I must report this attack right away. I think we had better slip over to the other side of the mountain. Whoever is on that post will have a phone, and I can make a direct report. But you’ll have to have a belt. Mine alone won’t help much against our combined weights, and there’s little to be gained by jumping heavy. It’s almost as bad as walking.”
-
-After a little search, we found one of the men I had killed, who had floated down among the trees some distance away and whose belt was not badly damaged. In detaching it from his body, it nearly got away from me and shot up in the air. Wilma caught it, however, and though it reinforced the lift of her own belt so that she had to hook her knee around a branch to hold herself down, she saved it. I climbed the tree and, with my weight added to hers, we floated down easily.
-
-===Chinese===
-幸亏他们没能偷袭得手，在开枪之前，她同他们周旋了约莫两个钟头——恰好那时我到了现场。
-
-“可咱们不能待在这儿说话，”威尔玛收了话头，“我得把你带回去，再说这回袭击我也必须立刻上报。我看咱们最好溜到山那面去。谁在哪个哨位上，谁就有电话，我可以直接报告。不过你得有条腰带。光我这条，对付咱俩的合重帮不了多大忙，负重跳跃也没多少便宜可占——差不多同走路一样糟。”
-
-找了一小阵，我们找到了我击毙的一人，他飘落到相当远的林子里，腰带也没大坏。从我手里往下摘的时候，它险些脱手射上天去。还是威尔玛抓住了它，虽然它把她自己腰带的升力也加大了，逼得她用膝盖勾住一根树枝才按得住自己，她总算保住了它。我爬上树去，加上我的分量，我们便轻轻悠悠地飘了下来。
-
-## VIII The Han City / VIII 汉人之城
-
-===Original===
-This conversation set me thinking. All of the Han electrophone intercommunication had been an open record to the Americans for a good many years, and the Hans were just finding it out. For centuries they had not regarded us as any sort of a menace. Unquestionably it had never occurred to them to secrete their own records. Somewhere in Nu-yok or Bah-flo, or possibly in Lo-Tan itself, the record of this traitorous transaction would be more or less openly filed. If we could only get at it! I wondered if a raid might not be possible.
-
-Bill Hearn and I talked it over with our Han-affairs Boss and his experts. There ensued several days of research, in which the Han records of the entire decade were scanned and analyzed. In the end they picked out a mass of detail, and fitted it together into a very definite picture of the great central filing office of the Hans in Nu-yok, where the entire mass of official records was kept, constantly available for instant projectoscoping to any of the city’s offices, and of the system by which the information was filed.
-
-The attempt began to look feasible, though Hart instantly turned the idea down when I first presented it to him. It was unthinkable, he said. Sheer suicide. But in the end I persuaded him.
-
-===Chinese===
-这番谈话让我动开了脑筋。汉人的电波通讯，多少年来对美国人是敞开的记录，而汉人这才刚发现。几个世纪里，他们从没把我们当过任何威胁。毫无疑问，他们从没想到过要把自己的记录藏起来。在纽-约或巴-弗洛的什么地方，也许就在洛-坦（Lo-Tan）本地，这笔叛卖交易的记录，会多少算得上公开地存着档。要是我们够得着它就好了！我寻思，能不能来上一场突袭。
-
-比尔·赫恩和我，同我们的汉务头领（Han-affairs Boss）和他手下的专家们商量了一番。随后是好几天的钻研，汉人整十年的记录被翻检剖析了一遍。末了，他们从一大堆细节里挑出材料，拼成一幅非常明确的图景：汉人在纽-约的中央大档案所——全部官方记录都存在那里，随时可供城中任何官署即时投射调阅——连同那套归档检索的体系。
-
-这场尝试渐渐显得可行了，虽然哈特在我头一回向他提出时当场就驳了回来。他说，这不堪设想，纯粹是自杀。可到头来我说服了他。
-
-===Original===
-“I will need,” I said, “Blash, who is thoroughly familiar with the Han library system; Bert Gaunt, who for years has specialized on their military offices; Bill Barker, the ray specialist, and the best swooper pilot we have.” “Swoopers” are one-man and two-man ships, developed by the Americans, with skeleton backbones of inertron (during the war painted green for invisibility against the green forests below) and “bellies” of clear ultron.
-
-“That will be Mort Gibbons,” said Hart. “We’ve only got three swoopers left, Tony, but I’ll risk one of them if you and the others will voluntarily risk your existences. But mind, I won’t urge or order one of you to go. I’ll spread the word to every Plant Boss at once to give you anything and everything you need in the way of equipment.”
-
-When I told Wilma of the plan, I expected her to raise violent and tearful objections, but she didn’t. She was made of far sterner stuff than the women of the 20th century. Not that she couldn’t weep as copiously or be just as whimsical on occasion; but she wouldn’t weep for the same reasons.
-
-===Chinese===
-“我需要，”我说，“布拉什，他熟悉汉人的图书体系；伯特·冈特（Bert Gaunt），他专攻他们的军事办公处多年；比尔·巴克（Bill Barker），射线专家；再加上我们最好的俯冲艇驾驶员。”“俯冲艇”是美国人研制的单座、双座小船，骨架是因纳特隆的龙骨（战时漆成绿色，以便对下方绿色森林隐形），“肚皮”则是透明的乌尔特隆。
-
-“那就是莫特·吉本斯（Mort Gibbons）了，”哈特说。“咱们的俯冲艇只剩三艘，托尼，可只要你和其余的人自愿豁出性命，我就豁上一艘。不过记住，我不会劝、也不会命令你们哪一个去。我马上传话给每一位工厂头领，设备上你们要什么给什么。”
-
-我把计划告诉威尔玛时，原以为她会激烈反对、泪流满面，可她没有。她比 20 世纪的女子硬气得多。倒不是说她不会大哭、不会时不时使小性子，只是她不会为同样的事哭。
-
-===Original===
-She just gave me an unfathomable look, in which there seemed to be a bit of pride, and asked eagerly for the details. I confess I was somewhat disappointed that she could so courageously risk my loss, even though I was amazed at her fortitude. But later I was to learn how little I knew her then.
-
-We were ready to slide off at dawn the next morning. I had kissed Wilma goodbye at our camp, and after a final conference over our plans, we boarded our craft and gently glided away over the tree tops on a course, which, after crossing three routes of the Han ships, would take us out over the Atlantic, off the Jersey coast, whence we would come up on Nu-yok from the ocean.
-
-Twice we had to nose down and lie motionless on the ground near a route while Han ships passed. Those were tense moments. Had the green back of our ship been observed, we would have been disintegrated in a second. But it wasn’t.
-
-===Chinese===
-她只是深深看了我一眼，那眼神深不可测，似乎还含着几分骄傲，随即急切地问起细节。我承认，她竟能这样勇敢地冒失去我的险，我心里有几分失落，尽管我也惊叹她的坚毅。可后来我才知道，那时我对她懂得多么少。
-
-第二天黎明，我们准备出发。我在营里吻别了威尔玛，把计划最后合计了一遍，便登上我们的艇，轻轻地滑过树梢而去。这条航线要三渡汉船的航线，然后把我们带出大西洋，到泽西海岸外，再从大洋那一面逼近纽-约。
-
-有两次，我们不得不俯冲下来，趴在航线近旁的地面上不动，等汉船过境。那真是紧张的时刻。我们那绿色的艇背若是被瞧见，一秒钟内我们就会被分解。可它没有被瞧见。
-
-===Original===
-Once over the water, however, we climbed in a great spiral, ten miles in diameter, until our altimeter registered ten miles. Here Gibbons shut off his rocket motor, and we floated, far above the level of the Atlantic liners, whose course was well to the north of us anyhow, and waited for nightfall.
-
-Then Gibbons turned from his control long enough to grin at me.
-
-“I have a surprise for you, Tony,” he said, throwing back the lid of what I had supposed was a big supply case. And with a sigh of relief, Wilma stepped out of the case.
-
-===Chinese===
-可一到大洋上空，我们便盘出一个直径十英里的大螺旋往上爬，直到高度计指向十英里。到了这里，吉本斯关掉火箭发动机，我们悬浮着——远在大西洋班船的航线之上，况且那航线还远在我们北面——只等夜幕降临。
-
-这时吉本斯从操纵板前转过身来，朝我咧嘴一笑。
-
-“我给你备了个意外，托尼，”他说着掀开那只我原以为是大型补给箱的盖子。威尔玛舒了口气，从箱子里跨了出来。
-
-===Original===
-“If you ‘go into zero’ (a common expression of the day for being annihilated by the disintegrator ray), you don’t think I’m going to let you go alone, do you, Tony? I couldn’t believe my ears last night when you spoke of going without me, until I realized that you are still five hundred years behind the times in lots of ways. Don’t you know, dear heart, that you offered me the greatest insult a husband could give a wife? You didn’t, of course.”
-
-The others, it seemed, had all been in on the secret, and now they would have kidded me unmercifully, except that Wilma’s eyes blazed dangerously.
-
-===Chinese===
-“你要是‘归零’了（这是当日对被裂解射线消灭的通俗说法），你总不至于以为我会放你一个人去吧，托尼？昨晚听你说要丢下我去，我简直不敢相信自己的耳朵，直到我想明白，你在好多方面还落后于时代五百年。亲爱的，你难道不知道，你这是把一个丈夫能加给妻子的最大侮辱给了我？当然，你并不是有意的。”
-
-看来其他人都知道这个秘密，这会儿他们本要狠狠取笑我一顿，幸亏威尔玛的眼睛危险地发着光。
-
-===Original===
-At nightfall, we maneuvered to a position directly above the city. This took some time and calculation on the part of Bill Barker, who explained to me that he had to determine our point by ultronic bearings. The slightest resort to an electronic instrument, he feared, might be detected by our enemies’ locators. In fact, we did not dare bring our swooper any lower than five miles for fear that its capacity might be reflected in their instruments.
-
-Finally, however, he succeeded in locating above the central tower of the city.
-
-“If my calculations are as much as ten feet off,” he remarked with confidence, “I’ll eat the tower. Now the rest is up to you, Mort. See what you can do to hold her steady. No﻿—here, watch this indicator﻿—the red beam, not the green one. See﻿—if you keep it exactly centered on the needle, you’re OK. The width of the beam represents seventeen feet. The tower platform is fifty feet square, so we’ve got a good margin to work on.”
-
-===Chinese===
-夜幕落时，我们把艇挪到城市的正上方。这花了比尔·巴克不少时间和计算。他向我解释，他必须凭超波方位定我们的点。他担心，只要稍稍动用一下电子仪器，就可能被敌人的定位仪察觉。事实上，我们不敢把俯冲艇降到五英里以下，就怕它的当量会在他们的仪器上反映出来。
-
-不过他终于成功地对准了城市中央塔的正上方。
-
-“我的计算若差了哪怕十英尺，”他信心十足地说，“我就把那座塔吃了。接下来的就看你了，莫特。看你能不能把她稳住。不——来，盯住这个指示器——红的那道束，不是绿的。瞧——你只要让它稳稳对正针尖，就没事。束宽代表十七英尺。塔顶平台是五十英尺见方，咱们的余量足得很。”
-
-===Original===
-For several moments we watched as Gibbons bent over his levers, constantly adjusting them with deft touches of his fingers. After a bit of wavering, the beam remained centered on the needle.
-
-“Now,” I said, “let’s drop.”
-
-I opened the trap and looked down, but quickly shut it again when I felt the air rushing out of the ship into the rarefied atmosphere in a torrent. Gibbons literally yelled a protest from his instrument board.
-
-===Chinese===
-有好一阵，我们盯着吉本斯俯身在手柄上，指尖灵巧地不断微调。晃了一阵之后，光束稳稳居中，对住了针尖。
-
-“好了，”我说，“下吧。”
-
-我打开舱口往下看，可立刻又关上了——我感到船里的空气正滚滚涌向外面稀薄的大气。吉本斯对着他的仪表板，简直是在吼着抗议。
-
-===Original===
-“I forgot,” I mumbled. “Silly of me. Of course, we’ll have to drop out of compartment.”
-
-The compartment, to which I referred, was similar to those in some of the 20th century submarines. We all entered it. There was barely room for us to stand, shoulder to shoulder. With some struggles, we got into our special air helmets and adjusted the pressure. At our signal, Gibbons exhausted the air in the compartment, pumping it into the body of the ship, and as the little signal light flashed, Wilma threw open the hatch.
-
-Setting the ultron-wire reel, I climbed through, and began to slide down gently.
-
-===Chinese===
-“我忘了，”我咕哝道，“真蠢。当然，我们得从气舱出去。”
-
-我说的气舱，同 20 世纪某些潜艇上的相似。我们全体进去了。里头挤得刚好够我们肩并肩站下。我们手忙脚乱地戴上特制的空气头盔，调好压力。我们一发信号，吉本斯便把舱里的空气抽空，泵回艇身。小信号灯一闪，威尔玛猛地掀开了舱盖。
-
-我装好乌尔特隆线卷，爬了出去，开始轻轻地滑降。
-
-===Original===
-We all had our belts on, of course, adjusted to a weight balance of but a few ounces. And the five-mile reel of ultron wire that was to be our guide, was of gossamer fineness, though, anyway, I believe it would have lifted the full weight of the five of us, so strong and tough was this invisible metal. As an extra precaution, since the wire was of the purest metal, and therefore totally invisible, even in daylight, we all had our belts hooked on small rings that slid down the wire.
-
-I went down with the end of the wire. Wilma followed a few feet above me, then Barker, Gaunt and Blash. Gibbons, of course, stayed behind to hold the ship in position and control the paying out of the line. We all had our ultrophones in place inside our air helmets, and so could converse with one another and with Gibbons. But at Wilma’s suggestion, although we would have liked to let the Big Boss listen in, we kept them adjusted to short-range work, for fear that those who had been clearing with the Hans, and against whom we were on a raid for evidence, might also pick up our conversation. We had no fear that the Hans would hear us. In fact, we had the added advantage that, even after we landed, we could converse freely without danger of their hearing our voices through our air helmets.
-
-===Chinese===
-我们当然都系着腰带，调到只剩几盎司的重量平衡。那卷作我们向导的五英里乌尔特隆线，细得如蛛丝；不过无论如何，我相信它就是吊起我们五个人的全重也吃得住——这看不见的金属就是这么韧、这么结实。为加倍保险起见——因为这线是最纯的金属，纵在白昼也全然隐形——我们都在腰带上挂了小环，顺线滑下。
-
-我带着线头先下。威尔玛在我上方几英尺跟着，再是巴克、冈特和布拉什。吉本斯自然留在上面稳住艇身，控制放线。我们的空气头盔里都戴好了超波电话，彼此之间、同吉本斯都可以通话。但按威尔玛的主意——虽然我们本想让大头领也听着——我们把通话都调在短程上，生怕那些一直同汉人做交易的人，也就是我们此行取证所要打击的人，也收听到我们的谈话。我们倒不怕汉人听见。事实上我们还有一层便宜：就算落地之后，隔着空气头盔，我们也能放心交谈，不怕他们听见声音。
-
-===Original===
-For a while I could see nothing below but utter darkness. Then I realized, from the feel of the air as much as from anything, that we were sinking through a cloud layer. We passed through two more cloud layers before anything was visible to us.
-
-Then there came under my gaze, about two miles below, one of the most beautiful sights I have ever seen; the soft, yet brilliant, radiance of the great Han city of Nu-yok. Every foot of its structural members seemed to glow with a wonderful incandescence, tower piled up on tower, and all built on the vast base-mass of the city, which, so I had been told, sheered upward from the surface of the rivers to a height of 728 levels.
-
-The city, I noticed with some surprise, did not cover anything like the same area as the New York of the 20th century. It occupied, as a matter of fact, only the lower half of Manhattan Island, with one section straddling the East River, and spreading out sufficiently over what once had been Brooklyn, to provide berths for the great liners and other air craft.
-
-===Chinese===
-有一阵，我脚下什么都看不见，只有漆黑。随后，多半凭空气的感觉，我明白我们正沉过一层云。我们又穿过两层云，才望见下面的东西。
-
-接着，在我眼下约两英里处，出现了我平生所见最美的景象之一：宏伟的汉人之城纽-约，那柔和而辉煌的光华。它的建筑构件仿佛每一寸都在燃着奇妙白炽的光，塔上叠塔，层层叠叠，全都筑在城市那庞大的基座上——听人说，那基座从河面陡然拔起，高达 728 层。
-
-我颇为惊奇地注意到，这座城远没有 20 世纪的纽约那么大的地盘。事实上，它只占曼哈顿岛的下半截，有一段跨在东河上，再往从前叫做布鲁克林的地方铺展出去一些，好给大班船和其他飞行器提供泊位。
-
-===Original===
-Straight beneath my feet was a tiny dark patch. It seemed the only spot in the entire city that was not aflame with radiance. This was the central tower, in the top floors of which were housed the vast library of record files and the main projectoscope plant.
-
-“You can shoot the wire now,” I ultrophoned Gibbons, and let go the little weighted knob. It dropped like a plummet, and we followed with considerable speed, but braking our descent with gloved hands sufficiently to see whether the knob, on which a faint light glowed as a signal for ourselves, might be observed by any Han guard or night prowler. Apparently it was not, and we again shot down with accelerated speed.
-
-We landed on the roof of the tower without any mishap, and fortunately for our plan, in darkness. Since there was nothing above it on which it would have been worth while to shed illumination, or from which there was any need to observe it, the Hans had neglected to light the tower roof, or indeed to occupy it at all. This was the reason we had selected it as our landing place.
-
-===Chinese===
-我脚下正对着的是一小块黑斑。它似乎是全城唯一没有燃着光焰的地方。这就是中央塔，顶层设着庞大的档案图书馆和投射镜总机房。
-
-“可以放线了，”我超波电话通知吉本斯，随即松开那枚小配重圆钮。它像铅锤一样直坠下去，我们跟着加速下降，又用手套握线略略刹车，好看看那枚圆钮——上面亮着一星微光，是给我们自己的信号——会不会被哪个汉人卫兵或夜游的人瞧见。显然没有，我们便再度加速射下。
-
-我们顺顺当当地落在塔顶上，而且托计划的福，落在黑暗里。塔顶上方既没有什么值得照明的东西，也没有需要从上面观察它的地方，汉人便没有给塔顶装灯，干脆压根不占用它。我们选中它做着陆点，原因正在于此。
-
-===Original===
-As soon as Gibbons had our word, he extinguished the knob light, and the knob, as well as the wire, became totally invisible. At our ultrophoned word, he would light it again.
-
-“No gun play now,” I warned. “Swords only, and then only if absolutely necessary.”
-
-Closely bunched, and treading as lightly as only inertron-belted people could, we made our way cautiously through a door and down an inclined plane to the floor below, where Gaunt and Blash assured us the military offices were located.
-
-===Chinese===
-吉本斯得了我们的信，立刻熄掉圆钮的光，圆钮连同线便全然隐形。只消我们超波电话一句话，他会再点亮的。
-
-“现在不许开枪，”我警告道，“只用剑，而且只在万不得已时。”
-
-我们紧紧凑成一团，脚步放得只有系因纳特隆腰带的人才做得到的轻，小心翼翼地穿过一道门，顺一道斜面下到下面一层——冈特和布拉什向我们保证，军事办公处就设在那里。
-
-===Original===
-Twice Barker cautioned us to stop as we were about to pass in front of mirror-like “windows” in the passage wall, and flattening ourselves to the floor, we crawled past them.
-
-“Projectoscopes,” he said. “Probably on automatic record only, at this time of night. Still, we don’t want to leave any records for them to study after we’re gone.”
-
-“Were you ever here before?” I asked.
-
-“No,” he replied, “but I haven’t been studying their electrophone communications for seven years without being able to recognize these machines when I run across them.”
-
-===Chinese===
-有两回，我们正要从通道墙上镜面似的“窗”前经过，巴克提醒大家停下，我们便贴平在地，从它们底下爬了过去。
-
-“投射镜，”他说，“这个时辰多半只做自动记录。不过，咱们也不想走后给他们留下什么可供研读的记录。”
-
-“你以前来过这儿？”我问。
-
-“没有，”他答，“可我钻研他们的电波通讯也有七年了，撞见这些机器还能认不出来？”
-
-## XI The New Boss / XI 新头领
-
-===Original===
-We had ultrophoned our arrival and the Big Boss himself, surrounded by the Council, was on hand to welcome us and learn our news. In turn we were informed that during the night a band of raiding Bad Bloods, disguised under the insignia of the Altoonas, a gang some distance to the west of us, had destroyed several of our camps before our people had rallied and driven them off. Their purpose, evidently, had been to embroil us with the Altoonas, but fortunately, one of our exchanges recognized the Bad Blood leader, who had been slain.
-
-The Big Boss had mobilized the full raiding force of the Gang, and was on the point of heading an expedition for the extermination of the Bad Bloods.
-
-I looked around the grim circle of the sub-bosses, and realized the fate of America, at this moment, lay in their hands. Their temper demanded the immediate expenditure of our full effort in revenging ourselves for this raid. But the strategic exigencies, to my mind, quite clearly demanded the instant and absolute extermination of the Sinsings. It might be only a matter of hours, for all we knew, before these degraded people would barter clues to the American ultronic secrets to the Hans.
-
-===Chinese===
-我们已用超波电话通报了到达，大头领亲自带着议事会众人前来迎接，听取我们的消息。我们则依次获悉：昨夜一伙前来劫营的劣血帮匪徒，打着阿尔图纳帮（Altoonas）——我们西面相当远的一个帮——的旗号，趁我们的人尚未集结，毁了我们几座营。他们的用意，显然是要挑拨我们同阿尔图纳帮相斗，幸而我们的一名交换员认出了那个已被击毙的劣血帮头目。
-
-大头领已把全帮的突袭兵力动员起来，正要亲自统队出征，去把劣血帮斩尽杀绝。
-
-我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给别人，卖给汉人了。
-
-===Original===
-“How large a force have we?” I asked Hart.
-
-“Every man and maid who can be spared,” he replied. “That gives us seven hundred married and unmarried men, and three hundred girls, more than the entire Bad Blood Gang. Everyone is equipped with belts, ultrophones, rocket-guns and swords, and all fighting mad.”
-
-I meditated how I might put the matter to these determined men, and was vaguely conscious that they were awaiting my words.
-
-===Chinese===
-“我们的兵力有多少？”我问哈特。
-
-“能抽的男女全抽来了，”他答。“这样我们有七百名已婚未婚的汉子，三百名姑娘，比劣血帮全帮还多。人人配齐了腰带、超波电话、火箭枪和剑，个个杀气腾腾。”
-
-我盘算着怎样把这层意思说给这些拿定主意的汉子听，隐约觉得他们正等着我的话。
-
-===Original===
-Finally I began to speak. I do not remember to this day just what I said. I talked calmly, with due regard for their passion, but with deep conviction. I went over the information we had collected, point by point, building my case logically, and painting a lurid picture of the danger impending in that half-alliance between the Sinsings and the Hans of Nu-yok. I became impassioned, culminating, I believe, with a vow to proceed single-handed against the hereditary enemies of our race, “if the Wyomings were blindly set on placing a gang feud ahead of honor and duty and the hopes of all America.”
-
-As I concluded, a great calm came over me, as of one detached. I had felt much the same way during several crises in the First World War. I gazed from face to face, striving to read their expressions, and in a mood to make good my threat without any further heroics, if the decision was against me.
-
-===Chinese===
-我终于开了口。到今天我也记不清当时究竟说了些什么。我说得很平静，顾全着他们的激愤，却带着深深的信念。我把我们收集的情报逐条摆出来，把我的道理一步步搭上去，把辛辛帮同纽-约汉人那桩半结盟里迫在眉睫的危险，涂成一幅惊心的图景。我说到激愤处——我记得是这样收的尾——起誓道，倘若怀俄明帮一味瞎了眼，把帮派恩怨摆在道义、责任和全美国的期望前头，我就一个人去单挑我们种族的世仇。
-
-话一收尾，一种大平静降临到我身上，仿佛身外之物。第一次世界大战的几场危机里，我有过差不多的感受。我从一张脸看到另一张脸，竭力读他们的神色，心里抱着这样的打算：倘若决议不利于我，我便不再多演什么英雄戏，说到做到。
-
-===Original===
-But it was Hart who sensed the temper of the Council more quickly than I did, and looked beyond it into the future.
-
-He arose from the tree trunk on which he had been sitting.
-
-“That settles it,” he said, looking around the ring. “I have felt this thing coming on for some time now. I’m sure the Council agrees with me that there is among us a man more capable than I, to boss the Wyoming Gang, despite his handicap of having had all too short a time in which to familiarize himself with our modern ways and facilities. Whatever I can do to support his effective leadership, at any cost, I pledge myself to do.”
-
-===Chinese===
-可比我更先摸到议事会情绪的正是哈特，他还越过了这情绪，望进了将来。
-
-他从坐着的那截树干上站起身来。
-
-“就这么定了，”他环视一圈说。“这事要来，我早觉出来有些日子了。我确信议事会同我一样看：我们中间有这么一个人，比我更有本事执掌怀俄明帮——尽管他有个短处，熟悉我们这些现代法子和设施的时日还太短。凡是有助于他有力领导的，要我做什么我就做什么，不惜任何代价，我在此立誓。”
-
-===Original===
-As he concluded, he advanced to where I stood, and taking from his head the green-crested helmet that constituted his badge of office, to my surprise he placed it in my mechanically extended hand.
-
-The roar of approval that went up from the Council members left me dazed. Somebody ultrophoned the news to the rest of the Gang, and even though the earflaps of my helmet were turned up, I could hear the cheers with which my invisible followers greeted me, from near and distant hillsides, camps and plants.
-
-My first move was to make sure that the Phone Boss, in communicating this news to the members of the Gang, had not rebroadcast my talk nor mentioned my plan of shifting the attack from the Bad Bloods to the Sinsings. I was relieved by his assurance that he had not, for it would have wrecked the whole plan. Everything depended upon our ability to surprise the Sinsings.
-
-===Chinese===
-他一说完，便走到我站的地方，从头上摘下那顶绿缨盔——那是他职位的标记——出我意料地放进了我机械伸出的手里。
-
-议事会众人轰然喝彩，震得我发懵。有人用超波电话把消息传给全帮，尽管我头盔的护耳还翻着，我仍听得见那些看不见的追随者从远近山坡、营地和工厂里向我发出的欢呼。
-
-我头一件事，是查问电话头领（Phone Boss）向全帮传达这消息时，有没有转播我的讲话，有没有提到我把攻击从劣血帮转向辛辛帮的计划。他保证没有，我这才放了心，否则全盘计划就砸了。一切都系于我们能否打辛辛帮一个措手不及。
-
-===Original===
-So I pledged the Council and my companions to secrecy, and allowed it to be believed that we were about to take to the air and the trees against the Bad Bloods.
-
-That outfit must have been badly scared, the way they were “burning” the ether with ultrophone alibis and propaganda for the benefit of the more distant gangs. It was their old game, and the only method by which they had avoided extermination long ago from their immediate neighbors﻿—these appeals to the spirit of American brotherhood, addressed to gangs too far away to have had the sort of experience with them that had fallen to our lot.
-
-I chuckled. Here was another good reason for the shift in my plans. Were we actually to undertake the exterminations of the Bad Bloods at once, it would have been a hard job to convince some of the gangs that we had not been precipitate and unjustified. Jealousies and prejudices existed. There were gangs which would give the benefit of the doubt to the Bad Bloods, rather than to ourselves, and the issue was now hopelessly beclouded with the clever lies that were being broadcast in an unceasing stream.
-
-===Chinese===
-于是我让议事会和同伴们立誓保密，听任大家相信，我们就要上天入林去打劣血帮。
-
-那一伙想必吓破了胆，瞧他们把超波电波“烧”得那个热闹，净是辩白和宣传，说给远处的帮听。这是他们的老把戏，也是他们至今没被近邻剿绝的唯一法子——这些对美国手足之情的呼吁，专冲着那些隔得太远、不曾像我们这样领教过他们的帮发。
-
-我暗暗好笑。这是我改计划的又一层好理由。倘若当真立刻动手剿灭劣血帮，要说服某些帮相信我们并非鲁莽失当，只怕难了。忌妒和偏见是有的。有的帮宁可把存疑的利益让给劣血帮，也不让给我们，而如今，那一股不歇气的巧妙谎言，已经把是非搅得一塌糊涂。
-
-===Original===
-But the extermination of the Sinsings would be another thing. In the first place, there would be no warning of our action until it was all over, I hoped. In the second place, we would have indisputable proof, in the form of their rep-ray ships and other paraphernalia, of their traffic with the Hans; and the state of American prejudice, at the time of which I write held trafficking with the Hans a far more heinous thing than even a vicious gang feud.
-
-I called an executive session of the Council at once. I wanted to inventory our military resources.
-
-===Chinese===
-可剿灭辛辛帮就另当别论。第一，但愿在我们事毕之前，谁也得不着风声。第二，我们有无可辩驳的铁证——他们的斥力船和其他家伙什——证明他们同汉人的勾当；而在我写作的那个时候，美国人的公论，把通汉看作比最凶残的帮派仇杀还要重得多的罪。
-
-我立即召集议事会开执行会议。我要盘点我们的军力家底。
-
-===Original===
-I created a new office on the spot, that of “Control Boss,” and appointed Ned Garlin to the post, turning over his former responsibility as Plants Boss to his assistant. I needed someone, I felt, to tie in the records of the various functional activities of the campaign, and take over from me the task of keeping the records of them up to the minute.
-
-I received reports from the bosses of the ultrophone unit, and those of food, transportation, fighting gear, chemistry, electronic activity and electrophone intelligence, ultroscopes, air patrol and contact guard.
-
-My ideas for the campaign, of course, were somewhat tinged with my 20th century experience, and I found myself faced with the task of working out a staff organization that was a composite of the best and most easily applied principles of business and military efficiency, as I knew them from the viewpoint of immediate practicality.
-
-===Chinese===
-我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时刻保持到最新。
-
-我听取了超波电话单位以及粮秣、运输、作战装备、化学、电子活动与电波情报、超波镜、空巡和交界哨各位头领的报告。
-
-我这场战役的构想，自然染着些我 20 世纪经验的色彩。我发觉自己面对的任务，是搭起一套参谋组织，把我所知的商业效率与军事效率中最精当、最易行的原则熔于一炉——从眼前的实用出发。
-
-===Original===
-What I wanted was an organization that would be specialized, functionally, not as that indicated above, but from the angles of: intelligence as to the Sinsings’ activities; intelligence as to Han activities; perfection of communication with my own units; cooperation of field command; and perfect mobilization of emergency supplies and resources.
-
-It took several hours of hard work with the Council to map out the plan. First we assigned functional experts and equipment to each “Division” in accordance with its needs. Then these in turn were reassigned by the new Division Bosses to the Field Commands as needed, or as Independent or Headquarters Units. The two intelligence divisions were named the White and the Yellow, indicating that one specialized on the American enemy and the other on the Mongolians.
-
-The division in charge of our own communications, the assignment of ultrophone frequencies and strengths, and the maintenance of operators and equipment, I called “Communications.”
-
-===Chinese===
-我要的不是上面那种按职能分工的组织，而是从这几个角度专门化的：对辛辛帮活动的情报；对汉人活动的情报；同我各部通讯的完善；战场指挥的协同；还有紧急补给和资源的完美动员。
-
-同议事会苦干了几个钟头，才把方案划出来。我们先按各“师”的需要，把职能专家和装备分派下去。再由新任的各位师长头领按需转派到各战场指挥之下，或编为独立单位、直属单位。两个情报师定名白队和黄队，标明一个专对美国人这边的敌人，一个专对蒙古人。
-
-掌管我们自家通讯、分派超波电话频率与功率、维护报务员和装备的那个师，我称之为“通讯”师。
-
-===Original===
-I named Bill Hearn to the post of Field Boss, in charge of the main or undetached fighting units, and to the Resources Division, I assigned all responsibility for what few aircraft we had; and all transportation and supply problems, I assigned to “Resources.” The functional bosses stayed with this division.
-
-We finally completed our organization with the assignment of liaison representatives among the various divisions as needed.
-
-Thus I had a “Headquarters Staff” composed of the Division Bosses who reported directly to Ned Garlin as Control Boss, or to Wilma as my personal assistant. And each of the Division Bosses had a small staff of his own.
-
-===Chinese===
-我任比尔·赫恩为战地头领（Field Boss），统辖主力即未分遣的作战单位；至于资源师（Resources Division），我们把仅有的那几架飞行器全归它负责；一切运输补给问题，也归“资源”。各职能头领都随这个师。
-
-最后，我们按需在各师之间派驻联络代表，组织才算搭齐。
-
-这样，我有了由各师长头领组成的“总部参谋”，他们直接向管制头领内德·加林汇报，或向我的私人助理威尔玛汇报。每位师长头领自己又各有一小套班子。
-
-===Original===
-In the final summing up of our personnel and resources, I found we had roughly a thousand “troops,” of whom some three hundred and fifty were, in what I called the Service Divisions, the rest being in Bill Hearn’s Field Division. This latter number, however, was cut down somewhat by the assignment of numerous small units to detached service. Altogether, the actual available fighting force, I figured, would number about five hundred, by the time we actually went into action.
-
-We had only six small swoopers, but I had an ingenious plan in my mind, as the result of our little raid on Nu-yok, that would make this sufficient, since the reserves of inertron blocks were larger than I expected to find them. The Resources Division, by packing its supply cases a bit tight, or by slipping in extra blocks of inertron, was able to reduce each to a weight of a few ounces. These easily could be floated and towed by the swoopers in any quantity. Hitched to ultron lines, it would be a virtual impossibility for them to break loose.
-
-The entire personnel, of course, was supplied with jumpers, and if each man and girl was careful to adjust balances properly, the entire number could also be towed along through the air, grasping wires of ultron, swinging below the swoopers, or stringing out behind them.
-
-===Chinese===
-最后清点人员和家底，我们约有千名“兵员”，其中约三百五十人在我所谓的服务师里，其余在比尔·赫恩的战地师。不过这后一个数目，因为派出了许多小队去执行分遣任务，又削去了一些。我盘算，到真正开打时，实际可用的战斗兵力约五百。
-
-我们只有六艘小俯冲艇，但我心里有个巧妙计划——那是我们那趟纽-约小突袭的成果——足以把这六艘用够，因为因纳特隆块的储备比我想象的多。资源师把补给箱装得紧一点，或者再塞进几块因纳特隆，便能把每箱减到几盎司重。这些箱子要多少都能轻而易举地浮起，由俯冲艇拖走。拴在乌尔特隆线上，它们想脱开都难。
-
-全体人员自然都配了跳跃带，只要每个男女把平衡调得当，全体都可以由俯冲艇牵着在空中拖走：手握乌尔特隆线，悬在艇下摆荡，或一串串缀在艇后。
-
-===Original===
-There would be nothing tiring about this, because the strain would be no greater than that of carrying a one or two pound weight in the hand, except for air friction at high speeds. But to make doubly sure that we should lose none of our personnel, I gave strict orders that the belts and tow lines should be equipped with rings and hooks.
-
-So great was the efficiency of the fundamental organization and discipline of the Gang, that we got under way at nightfall.
-
-One by one the swoopers eased into the air, each followed by its long train or “kite-tail” of humanity and supply cases hanging lightly from its tow line. For convenience, the tow lines were made of an alloy of ultron which, unlike the metal itself, is visible.
-
-===Chinese===
-这毫不费力，因为那点吃力不过相当于手里提着一两磅重的东西，只有高速时的空气摩擦例外。但为确保一个人员也不丢失，我严令腰带和拖线一律配上环和钩。
-
-全帮基层组织和纪律的效率竟这样高，入夜我们就出发了。
-
-俯冲艇一艘接一艘轻轻升空，各拖着一长列轻轻挂在拖线上的“风筝尾”——人员和补给箱。为方便起见，拖线用乌尔特隆合金制成——同那种金属本身不一样，合金是看得见的。
-
-===Original===
-At first these “tails” hung downward, but as the ships swung into formation and headed eastward toward the Bad Blood territory, gathering speed, they began to string out behind. And swinging low from each ship on heavily weighted lines, ultroscope, ultrophone, and straight-vision observers keenly scanned the countryside, while intelligence men in the swoopers above bent over their instrument boards and viewplates.
-
-Leaving Control Boss Ned Garlin temporarily in charge of affairs, Wilma and I dropped a weighted line from our ship, and slid down about halfway to the under lookouts, that is to say, about a thousand feet. The sensation of floating swiftly through the air like this, in the absolute security of one’s confidence in the inertron belt, was one of never-ending delight to me.
-
-We reascended into the swooper as the expedition approached the territory of the Bad Bloods, and directed the preparations for the bombardment. It was part of my plan to appear to carry out the attack as originally planned.
-
-===Chinese===
-起初这些“尾巴”垂在下面，可等各艇摆开队形、转向东面的劣血帮地界、越飞越快时，尾巴便在艇后拉直了。每艘艇下，观察员顺着加重的垂线低低荡着，用超波镜、超波电话和直视眼仔细扫视乡野，上面俯冲艇里的情报员则俯在仪表板和视屏前。
-
-我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到下面了望哨那一层——也就是说，约一千英尺的高处。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
-
-船队临近劣血帮地界时，我们升回俯冲艇，指挥轰击的准备。我的计划里有一环：要装作照原计划发动那场攻击。
-
-===Original===
-About fifteen miles from their camps our ships came to a halt and maintained their positions for a while with the idling blasts of their rocket motors, to give the ultroscope operators a chance to make a thorough examination of the territory below us, for it was very important that this next step in our program should be carried out with all secrecy.
-
-At length they reported the ground below us entirely clear of any appearance of human occupation, and a gun unit of long-range specialists was lowered with a dozen rocket-guns, equipped with special automatic devices that the Resources Division had developed at my request, a few hours before our departure. These were aiming and timing devices. After calculating the range, elevation and rocket charges carefully, the guns were left, concealed in a ravine, and the men were hauled up into the ship again. At the predetermined hour, those unmanned rocket-guns would begin automatically to bombard the Bad Bloods’ hillsides, shifting their aim and elevation slightly with each shot, as did many of our artillery pieces in the First World War.
-
-In the meantime, we turned south about twenty miles, and grounded, waiting for the bombardment to begin before we attempted to sneak across the Han ship lane. I was relying for security on the distraction that the bombardment might furnish the Han observers.
-
-===Chinese===
-离他们的营还有约十五英里，我们的船便停住，靠火箭发动机空转的喷流保持了一阵阵位，好让超波镜操作员把我们脚下的地界细细查验一遍，因为我们计划的下一步，务须瞒过一切人耳目。
-
-末了他们报告，脚下地面绝无人居的迹象。一支远程炮专家的炮组便吊了下去，带着十二杆火箭枪，装上了资源师应我之请、在出发前几小时赶出来的特殊自动装置。那是瞄准和定时装置。仔细算好射程、射角和装药之后，炮被留下，藏在一道冲沟里，人又拽回船上。到了预定时刻，这些无人火箭枪便会自动开始轰击劣血帮的山坡，每发一炮便把瞄准和射角微微挪动一下，就像第一次世界大战里我们的许多炮那样。
-
-与此同时，我们向南转了约二十英里，落地隐蔽，等轰击开始，再设法偷渡汉人的船路。我们的安全，指望的是那场轰击能给汉人观察员带去的分心。
-
-===Original===
-It was tense work waiting, but the affair went through as planned, our squadron drifting across the route high enough to enable the ships’ tails of troops and supply cases to clear the ground.
-
-In crossing the second ship route, out along the Beaches of Jersey, we were not so successful in escaping observation. A Han ship came speeding along at a very low elevation. We caught it on our electronic location and direction finders, and also located it with our ultroscopes, but it came so fast and so low that I thought it best to remain where we had grounded the second time, and lie quiet, rather than get under way and cross in front of it.
-
-The point was this. While the Hans had no such devices as our ultroscopes, with which we could see in the dark (within certain limitations of course), and their electronic instruments would be virtually useless in uncovering our presence, since all but natural electronic activities were carefully eliminated from our apparatus, except electrophone receivers (which are not easily spotted), the Hans did have some very highly sensitive sound devices which operated with great efficiency in calm weather, so far as sounds emanating from the air were concerned. But the “ground roar” greatly confused their use of these instruments in the location of specific sounds floating up from the surface of the earth.
-
-===Chinese===
-等候难熬，但事情按计划过了关。我们的分舰队飘过航线，高度足以让艇后那串人员和补给箱离得开地面。
-
-可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在 我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
-
-道理在这里。汉人没有我们超波镜那样的东西（我们靠它能在黑暗中看见，当然有一定限度）；他们的电子仪器也几乎探不着我们的行踪，因为我们的装备里，一切非天然的电子活动都被小心剔除了，只有电波接收器例外（这玩意不容易被察觉）。可汉人确有一些极灵敏的声响装置，天气平静时，对发自空中的声响效率极高。但“地面轰响”大大搅乱了它们，使它们定不准从地面浮上来的具体声响。
-
-===Original===
-This ship must have caught some slight noise of ours, however, in its sensitive instruments, for we heard its electronic devices go into play, and picked up the routine report of the noise to its Base Ship Commander. But from the nature of the conversation, I judged they had not identified it, and were, in fact, more curious about the detonations they were picking up now from the Bad Blood lands some sixty miles or so to the west.
-
-Immediately after this ship had shot by, we took the air again, and following much the same route that I had taken the previous night, climbed in a long semicircle out over the ocean, swung toward the north and finally the west. We set our course, however, for the Sinsings’ land north of Nu-yok, instead of for the city itself.
-
-===Chinese===
-不过这艘船的灵敏仪器想必还是捕到了我们的一点声息，因为我们听见它的电子装置开了工，还截获了它向母舰司令例行上报声响的报告。但从谈话的性质判断，他们没有辨明那是什么，实际上，倒是对他们这时从西面约六十英里外劣血帮地界收到的爆炸声更好奇。
-
-这艘船一掠过去，我们立刻升空，沿着同我前一夜所走大体相同的路线，在大洋上空盘出一个长长的半圆，转向北，最后转向西。只是我们定的航向，是纽-约以北的辛辛帮地界，不是那座城本身。
-
-## X The Walls of Hell / X 地狱之墙
-
-===Original===
-The traitors were, it seemed, a degenerate gang of Americans, located a few miles north of Nu-yok on the wooded banks of the Hudson, the Sinsings. They had exchanged scraps of information to the Hans in return for several old repellor-ray machines, and the privilege of tuning in on the Han electronic power broadcast for their operation, provided their ships agreed to subject themselves to the orders of the Han traffic office, while aloft.
-
-The rest wanted to ultrophone their news at once, since there was always danger that we might never get back to the gang with it.
-
-I objected, however. The Sinsings would be likely to pick up our message. Even if we used the directional projector, they might have scouts out to the west and south in the big inter-gang stretches of country. They would flee to Nu-yok and escape the punishment they merited. It seemed to be vitally important that they should not, for the sake of example to other weak groups among the American gangs, as well as to prevent a crisis in which they might clear more vital information to the enemy.
-
-===Chinese===
-这些叛徒，原来是一帮堕化的美国人，住在纽-约以北几英里哈德逊河的林木岸边，正是辛辛帮。他们拿零碎情报同汉人交换，换回几台旧式斥力射线机，还得了调收汉人电子电力播送的特权，供机器运转，条件是他们的船升空时须听汉人航运署的号令。
-
-其余的人都想立刻把消息用超波电话发回去，因为我们带着它回不了帮、命丧半路的危险，总是有的。
-
-我却反对。辛辛帮多半会收听到我们的讯息。就算用定向投射器，他们也可能在西面和南面、在各帮之间那些空旷的大片乡野里放有斥候。他们会逃进纽-约，逃脱他们应得的惩罚。而他们逃不脱，看来性命攸关：一来好叫美国各帮里的软弱团伙引以为戒，二来免得他们再来一场危机、把更要命的情报递给敌人。
-
-===Original===
-“Out to sea again,” I ordered Gibbons. “They’ll be less likely to look for us in that direction.”
-
-“Easy, Boss, easy,” he replied. “Wait until we get up a mile or two more. They must have discovered evidences of our raid by now, and their dis-ray wall may go in operation any moment.”
-
-Even as he spoke, the ship lurched downward and to one side.
-
-===Chinese===
-“再出海去，”我命令吉本斯。“朝那个方向，他们多半想不到找我们。”
-
-“别急，头领，别急，”他答，“等咱们再爬上一两英里。他们这会儿准是发现了咱们突袭的痕迹，那道裂解射线墙说不定随时会开。”
-
-话音未落，船身猛地向下、向一侧一歪。
-
-===Original===
-“There it is!” he shouted. “Hang on, everybody. We’re going to nose straight up!” And he flipped the rocket-motor control wide open.
-
-Looking through one of the rear ports, I could see a nebulous, luminous ring, and on all sides the atmosphere took on a faint iridescence.
-
-We were almost over the destructive range of the disintegrator-ray wall, a hollow cylinder of annihilation shooting upward from a solid ring of generators surrounding the city. It was the main defense system of the Hans, which had never been used except in periodic tests. They may or may not have suspected that an American rocket ship was within the cylinder; probably they had turned on their generators more as a precaution to prevent any reaching a position above the city.
-
-===Chinese===
-“来了！”他喊道。“都抓稳！咱们要笔直朝上冲！”说着他把火箭发动机的操纵杆一把推满。
-
-从后舷窗望出去，我看得见一圈朦胧发光的环，四面八方的大气都泛起淡淡的虹彩。
-
-我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开发了电机。
-
-===Original===
-But even at our present great height, we were in great danger. It was a question how much we might have been harmed by the rays themselves, for their effective range was not much more than seven or eight miles. The greater danger lay in the terrific downward rush of air within the cylinder to replace that which was being burned into nothingness by the continual play of the disintegrators. The air fell into the cylinder with the force of a gale. It would be rushing toward the wall from the outside with terrific force also, but, naturally, the effect was intensified on the interior.
-
-Our ship vibrated and trembled. We had only one chance of escape﻿—to fight our way well above the current. To drift down with it meant ultimately, and inevitably, to be sucked into the destruction wall at some lower level.
-
-===Chinese===
-可纵然我们已升到这么高的高处，仍处在极大的危险中。射线本身会伤我们多少，是个问号，因为它们的有效射程不过七八英里。更大的危险在圆柱内部骇人的下沉气流——裂解射线持续不断的扫射把空气烧成乌有，气流便拼命下灌补充。空气以狂风之力坠入圆柱。外面的空气自会朝那道墙猛冲，力道也骇人，可自然而然，这效应在圆柱内侧被加倍放大了。
-
-我们的船震颤不已。逃生的机会只有一个——拼出全力冲到这股气流上方去。随它飘落，到头来必然被吸进下面某一层高度的毁灭之墙。
-
-===Original===
-But very gradually and jerkily our upward movement, as shown on the indicators, began to increase, and after an hour of desperate struggle we were free of the maelstrom and into the rarefied upper levels. The terror beneath us was now invisible through several layers of cloud formations.
-
-Gibbons brought the ship back to an even keel, and drove her eastward into one of the most brilliantly gorgeous sunrises I have ever seen.
-
-We described a great circle to the south and west, in a long easy dive, for he had cut out his rocket motors to save them as much as possible. We had drawn terrifically on their fuel reserves in our battle with the elements. For the moment, the atmosphere below cleared, and we could see the Jersey coast far beneath, like a great map.
-
-===Chinese===
-但仪表显示，我们的上升渐渐的、一顿一顿地开始加快，绝望地搏斗了一个钟头之后，我们终于挣脱了这股大漩涡，升入稀薄的高层。脚下的恐怖，此刻已隔着几层云，看不见了。
-
-吉本斯把船扶平，驾着她向东，驶进我平生所见最壮丽辉煌的一次日出。
-
-我们向南、向西兜了个大圈，长长的、从容地俯冲，因为他已关掉火箭发动机，能省多少是多少。同这场天威的搏斗，把燃料储备抽得够呛。一时间，下面的天空放晴，我们望得见远远在下的泽西海岸，像一幅巨大的地图。
-
-===Original===
-“We’re not through yet,” remarked Gibbons suddenly, pointing at his periscope, and adjusting it to telescopic focus. “A Han ship, and a ‘drop ship’ at that﻿—and he’s seen us. If he whips that beam of his on us, we’re done.”
-
-I gazed, fascinated, at the viewplate. What I saw was a cigar-shaped ship not dissimilar to our own in design, and from the proportional size of its ports, of about the same size as our swoopers. We learned later that they carried crews, for the most part of not more than three or four men. They had streamline hulls and tails that embodied universal-jointed double fishtail rudders. In operation they rose to great heights on their powerful repellor rays, then gathered speed either by a straight nose dive, or an inclined dive in which they sometimes used the repellor ray slanted at a sharp angle. He was already above us, though several miles to the north. He could, of course, try to get on our tail and “spear” us with his beam as he dropped at us from a great height.
-
-===Chinese===
-“咱们还没脱险呢，”吉本斯忽然指着他的潜望镜说，一面把它调到望远镜焦距。“一艘汉船——还是艘‘俯降艇’（drop ship）——它瞧见咱们了。它要是把那道光束甩上咱们，咱们就完了。”
-
-我盯着视屏，看得入神。那是一支雪茄形的船，设计上同我们的不无相似，从舷窗的比例看，大小同我们的俯冲艇相仿。后来我们得知，这种船的乘员大多不过三四人。流线型的船身和船尾，装着万向关节的双鱼尾舵。作战时，它们凭强大的斥力射线升到极高的高空，再靠直头俯冲增速，或斜线俯冲——有时斜线俯冲时把斥力射线陡峭地斜着用。它已经在我们的上方，虽然偏北好几英里。它当然可以设法咬住我们的尾巴，从极高的高度朝我们俯砸下来，用光束把我们“串”了。
-
-===Original===
-Suddenly his beam blazed forth in a blinding flash, whipping downward slowly to our right. He went through a peculiar corkscrew-like evolution, evidently maneuvering to bring his beam to bear on us with a spiral motion.
-
-Gibbons instantly sent our ship into a series of evolutions that must have looked like those of a frightened hen. Alternately, he used the forward and the reverse rocket blasts, and in varying degree. We fluttered, we shot suddenly to right and left, and dropped like a plummet in uncertain movements. But all the time the Han scout dropped toward us, determinedly whipping the air around us with his beam. Once it sliced across beneath us, not more than a hundred feet, and we dropped with a jar into the pocket formed by the destruction of the air.
-
-===Chinese===
-蓦地，它的光束在一道耀眼闪光中烧起，缓缓地朝我们右下方抽来。它做了一个古怪的螺丝钻似的机动，显然是想盘旋着把光束拧到我们身上。
-
-吉本斯立刻让我们的船做出一连串机动，看去准像只吓坏了的母鸡。他交替使用正向和反向的火箭喷流，轻重不一。我们扑腾着，忽而向左忽而向右地乱窜，又像铅锤一样没个准头地直坠。可那艘汉人斥候艇一路朝我们压下来，执拗地用它的光束在我们四周的空气里抽打。有一回，光束从我们底下不到一百英尺处掠过，我们猛地一震，跌进被毁灭的空气留下的空穴里。
-
-===Original===
-He had dropped to within a mile of us, and was coming with the speed of a projectile, when the end came. Gibbons always swore it was sheer luck. Maybe it was, but I like pilots who are lucky that way.
-
-In the midst of a dizzy, fluttering maneuver of our own, with the Han ship enlarging to our gaze with terrifying rapidity, and its beam slowly slicing toward us in what looked like certain destruction within the second, I saw Gibbons’ fingers flick at the lever of his rocket-gun and a split second later the Han ship flew apart like a clay pigeon.
-
-===Chinese===
-它已俯冲到离我们一英里之内，正以炮弹般的速度逼来，这时结局到了。吉本斯一直咬定那纯属运气。也许是吧，可我就喜欢那样走运的驾驶员。
-
-我们自己正陷在一阵晕头转向的扑腾机动里，那艘汉船在我们眼中以吓人的速度胀大，它的光束慢慢切向我们，眼看不出一秒便是必死之局——就在这时，我看见吉本斯的手指在火箭枪的扳杆上一弹，转瞬之后，那艘汉船像只泥鸽子似的炸开了。
-
-===Original===
-We staggered, and fluttered crazily for several moments while Gibbons struggled to bring our ship into balance, and a section of about four square feet in the side of the ship near the stern slowly crumbled like rusted metal. His beam actually had touched us, but our explosive rocket had got him a thousandth of a second sooner.
-
-Part of our rudder had been annihilated, and our motor damaged. But we were able to swoop gently back across Jersey, fortunately crossing the ship lanes without sighting any more Han craft, and finally settling to rest in the little glade beneath the trees, near Hart’s camp.
-
-===Chinese===
-我们踉跄着，疯了似的扑腾了好一阵，吉本斯奋力把船稳住。船尾附近一侧大约四平方英尺的一块，像锈透的金属慢慢碎落。它的光束当真碰到了我们，可我们的爆炸火箭比它快了千分之一秒。
-
-我们的部分尾舵已被湮灭，发动机也受了伤。但我们还是能轻轻掠回泽西上空，幸运的是横渡船路时再没撞见汉船，最后在那片树下的小林间空地上落定歇息——就在哈特营的近旁。
 
 ## VI The “Wyoming Massacre” / VI “怀俄明大屠杀”
 
@@ -2393,3 +1299,1097 @@ The message ended with a repetition of the warning to other airmen to avoid the 
 
 ===Chinese===
 电文以向其他飞行者重申避开该谷的警告作结。
+
+## VII Incredible Treason / VII 骇人听闻的叛卖
+
+===Original===
+After receiving this report, and reassurances of support from the Big Bosses of the neighboring Gangs, Hart determined to reestablish the Wyoming Valley community.
+
+A careful survey of the territory showed that it was only the northern sections and slopes that had been “beamed” by the first Han ship.
+
+The synthetic-fabrics plant had been partially wiped out, though the lower levels underground had not been reached by the dis-ray. The forest screen above it, however, had been annihilated, and it was determined to abandon it, after removing all usable machinery and evidences of the processes that might be of interest to the Han scientists, should they return to the valley in the future.
+
+===Chinese===
+听过这份报告，又得了邻帮大头领们支援的保证，哈特决意重建怀俄明谷社群。
+
+对全境作了一番仔细勘察之后，发现被第一艘汉船光束扫过的，只是北面的几片地段和山坡。
+
+合成织物厂被毁去了一部分，不过地下深层坑道没有遭到裂解光束的波及。然而它上方的森林屏蔽已被荡平，众人决定把这座厂放弃，只是先撤走所有还能用的机器，以及种种工序痕迹——万一汉人日后重回山谷，那些东西可能正合汉人科学家的兴趣。
+
+===Original===
+The ammunition plant, and the rocket-ship plant, which had just been about to start operation at the time of the raid, were intact, as were the other important plants.
+
+Hart brought the Camboss up from the Susquanna Works, and laid out new camp locations, scattering them farther to the south, and avoiding ground which had been seared by the Han beams and the immediate locations of the Han wrecks.
+
+During this period, a sharp check was kept upon Han messages, for the phone plant had been one of the first to be put in operation, and when it became evident that the Hans did not intend any immediate reprisals, the entire membership of the community was summoned back, and normal life was resumed.
+
+===Chinese===
+弹药厂和火箭船厂——空袭之时刚刚要开工——都完好无损，其他重要工厂也一样。
+
+哈特把营地头领（Camboss）从萨斯奎哈纳工厂那边请了过来，重新划出一片片营址，散得更靠南，避开被汉人光束烧灼过的地面，也避开汉船残骸的近旁。
+
+这期间，大家对汉人的通讯严加侦听，因为电话厂是最先复工的工厂之一。等到看准汉人并不打算立即报复，全帮人马便被召回，正常生活重新开始。
+
+===Original===
+Wilma and I had been married the day after the destruction of the ships, and spent this intervening period in a delightful honeymoon, camping high in the mountains. On our return, we had a camp of our own, of course. We were assigned to location 1017. And as might be expected, we had a great deal of banter over which one of us was Camp Boss. The title stood after my name on the Big Boss’ records, and those of the Big Camboss, of course, but Wilma airily held that this meant nothing at all﻿—and generally succeeded in making me admit it whenever she chose.
+
+I found myself a full-fledged member of the Gang now, for I had elected to search no farther for a permanent alliance, much as I would have liked to familiarize myself with this 25th century life in other sections of the country. The Wyomings had a high morale, and had prospered under the rule of Big Boss Hart for many years. But many of the gangs, I found, were badly organized, lacked strong hands in authority, and were rife with intrigue. On the whole, I thought I would be wise to stay with a group which had already proved its friendliness, and in which I seemed to have prospects of advancement. Under these modern social and economic conditions, the kind of individual freedom to which I had been accustomed in the 20th century was impossible. I would have been as much of a nonentity in every phase of human relationship by attempting to avoid alliances, as any man of the 20th century would have been politically, who aligned himself with no political party.
+
+This entire modern life, it appeared to me, judging from my ancient viewpoint, was organized along what I called “political” lines. And in this connection, it amused me to notice how universal had become the use of the word “boss.” The leader, the person in charge or authority over anything, was a “boss.” There was as little formality in his relations with his followers as there was in the case of the 20th century political boss, and the same high respect paid him by his followers as well as the same high consideration by him of their interests. He was just as much of an autocrat, and just as much dependent upon the general popularity of his actions for the ability to maintain his autocracy.
+
+===Chinese===
+威尔玛和我在击毁汉船的第二天成了婚，其后这段日子便在高高的山间扎营，度了一段快活的蜜月。回来时，我们自然有了自己的营地，被分到 1017 号营址。不出所料，我们俩谁当营地头领这个问题，招来了无穷的打趣。大头领的册子上，这个头衔记在我的名下，大营地头领（Big Camboss）的册子上自然也是，可威尔玛轻飘飘地说这什么也算不得——而且往往她想什么时候让我认账，我就得什么时候认账。
+
+我发现自己如今已是帮里地道的正式成员，因为我决定不再到别处寻访长久的归属了，尽管我很想再熟悉熟悉这个 25 世纪在国中其他地方的生活。怀俄明帮士气高昂，在哈特大头领治下兴旺多年。但我发现，许多帮组织糟糕，当权者中缺铁腕人物，倾轧成风。总的掂量下来，我认为跟着一个已经证明过其友善、我又似乎颇有升迁前程的群体，才是明智的。在这种现代社会经济条件下，我在 20 世纪过惯的那种个人自由已无可能。倘若执意不结任何盟，我在人事的每个方面都将成为无足轻重之人，恰如 20 世纪哪个不投靠任何政党的人，在政治上无足轻重一样。
+
+依我这个古人的眼光看，这整套现代生活，是沿着我可称之为“政治”的路子组织起来的。由此我饶有兴味地注意到，“头领”（boss）这个词用得何等普遍。凡领导者、凡管着任何事务、握有任何权威的人，都是“头领”。他同追随者之间极少拘礼，一如 20 世纪的政治首脑；追随者对他也同样敬重有加，他对追随者的利益也同样斟酌体恤。他同样是十足的独裁者，也同样要靠行事大体得人心，才撑得住他的独裁。
+
+===Original===
+The sub-boss who could not command the loyalty of his followers was as quickly deposed, either by them or by his superiors, as the ancient ward leader of the 20th century who lost control of his votes.
+
+As society was organized in the 20th century, I do not believe the system could have worked in anything but politics. I tremble to think what would have happened, had the attempt been made to handle the A.E.F. this way during the First World War, instead of by that rigid military discipline and complete assumption of the individual as a mere standardized cog in the machine.
+
+But owing to the centuries of desperate suffering the people had endured at the hands of the Hans, there developed a spirit of self-sacrifice and consideration for the common good that made the scheme applicable and efficient in all forms of human cooperation.
+
+===Chinese===
+那个得不到部下拥戴的副头领，垮起来同 20 世纪丢了选票的选区头目一样快——不是被部下拉下马，就是被上头撤了职。
+
+按 20 世纪那种社会组织来看，我相信这套制度除了政治，放到哪里都行不通。一想到第一次世界大战时，倘若不用那种铁一般的军纪、不把个人彻底当作机器上一颗标准化的齿轮，而想用这套法子统带美国远征军（A.E.F.），会发生什么，我就不寒而栗。
+
+但由于人民在汉人手里熬过了几个世纪的苦难，养出了一种自我牺牲、顾全大局的精神，这套法子便在一切人间协作中都用得开、行得通了。
+
+===Original===
+I have a little heresy about all this, however. My associates regard the thought with as much horror as many worthy people of the 20th century felt in regard to any heretical suggestion that the original outline of government as laid down in the First Constitution did not apply as well to 20th century conditions as to those of the early 19th.
+
+In later years, I felt that there was a certain softening of moral fiber among the people, since the Hans had been finally destroyed with all their works; and Americans have developed a new luxury economy. I have seen signs of the reawakening of greed, of selfishness. The eternal cycle seems to be at work. I fear that slowly, though surely, private wealth is reappearing, codes of inflexibility are developing; they will be followed by corruption, degradation; and in the end some cataclysmic event will end this era and usher in a new one.
+
+All this, however, is wandering afar from my story, which concerns our early battles against the Hans, and not our more modern problems of self-control.
+
+===Chinese===
+不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一部宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
+
+汉人连同他们的一切事业终被荡尽之后，我觉得民间的道德骨气有了某种程度的松软，美国人发展出了一种新的奢侈经济。我看到了贪婪、自私重新苏醒的迹象。永恒的循环似乎又在运转。我担心，私财正在缓缓地、却确定地重现，僵硬的规矩正在滋生；接下去便是腐败、堕落；到头来，某场天崩地裂的大事变会终结这个时代，开启一个新的。
+
+可这些都离题太远了。我的故事讲的是我们早年抗击汉人的战斗，不是我们更晚近的那些克己问题。
+
+===Original===
+Our victory over the seven Han ships had set the country ablaze. The secret had been carefully communicated to the other gangs, and the country was agog from one end to the other. There was feverish activity in the ammunition plants, and the hunting of stray Han ships became an enthusiastic sport. The results were disastrous to our hereditary enemies.
+
+From the Pacific Coast came the report of a great transpacific liner of 75,000 tons “lift” being brought to earth from a position of invisibility above the clouds. A dozen Sacramentos had caught the hazy outlines of its rep rays approaching them, head-on, in the twilight, like ghostly pillars reaching into the sky. They had fired rockets into it with ease, whereas they would have had difficulty in hitting it if it had been moving at right angles to their position. They got one rep ray. The other was not strong enough to hold it up. It floated to earth, nose down, and since it was unarmed and unarmored, they had no difficulty in shooting it to pieces and massacring its crew and passengers. It seemed barbarous to me. But then I did not have centuries of bitter persecution in my blood.
+
+From the Jersey Beaches we received news of the destruction of a Nu-yok﻿–﻿A-lan-a liner. The Sand-snipers, practically invisible in their sand-colored clothing, and half buried along the beaches, lay in wait for days, risking the play of dis beams along the route, and finally registering four hits within a week. The Hans discontinued their service along this route, and as evidence that they were badly shaken by our success, sent no raiders down the Beaches.
+
+===Chinese===
+我们击毁七艘汉船的胜利，让全国沸腾起来。这个秘密已被小心地通报各帮，举国上下从东到西一片骚动。弹药厂里热火朝天，猎击落单的汉船成了一项叫人上瘾的运动。对我们的世仇宿敌，结果是灾难性的。
+
+太平洋沿岸传来报告：一艘 75,000 吨“浮力”的跨太平洋大班船，从云层之上隐不可见的位置被击落地面。十二个萨克拉门托帮（Sacramento）的人，在暮色里迎头望见它两道斥力光柱的朦胧轮廓朝他们逼来，宛如插进天里的两根鬼柱。他们轻而易举地把火箭弹射了进去——倘若那船是横着从他们面前经过，他们倒还难打中。他们击毁了一道斥力光束，剩下那道已托不住它。它头朝下飘落地面，又因为它既无武装也无装甲，他们毫不费力地把它打成了碎片，把船上的乘员和乘客杀了个干净。在我看来这似乎太野蛮。可我血液里终究没有那几个世纪的血腥迫害。
+
+泽西海滩（Jersey Beaches）那边，我们收到击毁一艘纽-约—阿-兰-阿（A-lan-a）班船的消息。沙狙帮（Sand-snipers）穿着沙色的衣裳，几乎隐没在沙滩上，半个身子埋在沙里，一连埋伏数日，冒着航线被裂解光束来回扫射的风险，终于在一星期内命中四弹。汉人中止了这条航线的班船，而且——足见他们被我们的成功震得不轻——再没派空袭船下海滩来。
+
+===Original===
+It was a few weeks later that Big Boss Hart sent for me.
+
+“Tony,” he said, “there are two things I want to talk to you about. One of them will become public property in a few days, I think. We aren’t going to get any more Han ships by shooting up their repellor rays unless we use much larger rockets. They are wise to us now. They’re putting armor of great thickness in the hulls of their ships below the rep-ray machines. Near Bah-flo this morning a party of Eries shot one without success. The explosions staggered her, but did not penetrate. As near as we can gather from their reports, their laboratories have developed a new alloy of great tensile strength and elasticity which nevertheless lets the rep rays through like a sieve. Our reports indicate that the Eries’ rockets bounced off harmlessly. Most of the party was wiped out as the dis-rays went into action on them.
+
+“This is going to mean real business for all of the gangs before long. The Big Bosses have just held a national ultrophone council. It was decided that America must organize on a national basis. The first move is to develop sectional organization by Zones. I have been made Superboss of the Mid-Atlantic Zone.
+
+===Chinese===
+过了几个星期，大头领哈特派人把我叫了去。
+
+“托尼，”他说，“有两件事我要同你谈谈。其中一件，我想不出几天就要成为公开的事了。咱们再想靠射击斥力射线来击落汉船，是不行了，除非用大得多的火箭弹。他们学乖了。他们正把厚厚的装甲装上船壳，装在斥力机下方的部位。今天早晨，巴-弗洛近旁，一队伊利帮（Eries）的人对一艘开了火，没有得手。爆炸震得它直晃，却穿不透。从他们的报告里我们大致得知，汉人的实验室造出了一种抗拉强度和弹性都极高的新合金，可它对斥力射线却又像筛子一般全放过去。我们的报告说，伊利帮的火箭弹都无害地弹开了。裂解光束一转向他们，那一队人几乎全军覆没。
+
+“这样一来，要不了多久，所有的帮都有硬仗打了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
+
+===Original===
+“We’re in for it now. The Hans are sure to launch reprisal expeditions. If we’re to save the race we must keep them away from our camps and plants. I’m thinking of developing a permanent field force, along the lines of the regular armies of the 20th century you told me about. Its business will be twofold: to carry the warfare as much as possible to the Hans, and to serve as a decoy, to beep their attention from our plants. I’m going to need your help in this.
+
+“The other thing I wanted to talk to you about is this: Amazing and impossible as it seems, there is a group, or perhaps an entire gang, somewhere among us, that is betraying us to the Hans. It may be the Bad Bloods, or it may be one of those gangs who live near one of the Han cities. You know, a hundred and fifteen or twenty years ago there were certain of these people’s ancestors who actually degraded themselves by mating with the Hans, sometimes even serving them as slaves, in the days before they brought all their service machinery to perfection.
+
+“There is such a gang, called the Nagras, up near Bah-flo, and another in Mid-Jersey that men call the Pineys. But I hardly suspect the Pineys. There is little intelligence among them. They wouldn’t have the information to give the Hans, nor would they be capable of imparting it. They’re absolute savages.”
+
+===Chinese===
+“咱们如今是骑虎难下了。汉人必定要派出报复远征队。要保住我们的种族，就得让他们够不着我们的营地和工厂。我在考虑建立一支常备的野战军，大致照你给我讲过的 20 世纪正规军的路子。它的任务有两桩：尽可能把战火烧到汉人头上去，再就是充当诱饵，把他们的注意力从我们的工厂那里引开。这件事我要你帮忙。
+
+“我要同你谈的另一件事是这个：尽管听来离奇而不可思议，我们中间不知哪里，有一伙人，或者整整一个帮，在向汉人出卖我们。可能是劣血帮，也可能是住在某座汉城近旁的那类帮之一。你知道，一百一二十年前，这些人的某些祖先当真自甘下贱，同汉人交合，有时甚至还给汉人当奴隶——那是在汉人把他们的种种服务机器做到尽善尽美之前的年月。
+
+“这样的帮是有的：巴-弗洛北边有一帮叫纳格拉（Nagras）的，泽西中部还有一帮，人们管他们叫松林佬（Pineys）。不过我几乎不疑心松林佬。那帮人里没什么心智。他们手里没有可以告诉汉人的情报，就算有，也讲不明白。他们是一群彻头彻尾的野人。”
+
+===Original===
+“Just what evidence is there that anybody has been clearing information to the Hans?” I asked.
+
+“Well,” he replied, “first of all there was that raid upon us. That first Han ship knew the location of our plants exactly. You remember it floated directly into position above the valley and began a systematic beaming. Then, the Hans quite obviously have learned that we are picking up their electrophone waves, for they’ve gone back to their old, but extremely accurate, system of directional control. But we’ve been getting them for the past week by installing automatic rebroadcast units along the scar paths. This is what the Americans called those strips of country directly under the regular ship routes of the Hans, who as a matter of precaution frequently blasted them with their dis beams to prevent the growth of foliage which might give shelter to the Americans. But they’ve been beaming those paths so hard, it looks as though they even had information of this strategy. And in addition, they’ve been using code. Finally, we’ve picked up three of their messages in which they discuss, with some nervousness, the existence of our ‘mysterious’ ultrophone.”
+
+“But they still have no knowledge of the nature and control of ultronic activity?” I asked.
+
+“No,” said the Big Boss thoughtfully, “they don’t seem to have a bit of information about it.”
+
+===Chinese===
+“到底有什么证据，说明有人在向汉人递情报？”我问。
+
+“这个，”他答道，“首先就是那场对我们的空袭。第一艘汉船对我们的工厂位置知道得分毫不差。你记得，它径直飘到山谷上空就位，立刻开始有系统的光束扫射。其次，汉人显然已发觉我们在接收他们的电波（electrophone 波），因为他们改回了那套古老却极精确的定向播发系统。可过去一个星期，我们沿着焦痕带装设自动转播装置，又把他们收听到了。焦痕带（scar path），是美国人给汉船常规航线正下方那些条状地带起的名字——汉人为防万一，常用裂解光束轰扫这些地带，不让草木长起来给美国人提供藏身处。可如今他们把那些地带轰得那么勤，看来连这一策略他们也都得了风声。不但如此，他们还用起了密码。末了，我们截获了他们的三份通讯，他们在里面带着几分紧张，议论我们那‘神秘的’超波电话。”
+
+“可他们对超波活动的性质和控制，仍旧一无所知？”我问。
+
+“没有，”大头领若有所思地说，“他们似乎对那方面一点消息也没有。”
+
+===Original===
+“Then it’s quite clear,” I ventured, “that whoever is ‘clearing’ us to them is doing it piecemeal. It sounds like a bit of occasional barter, rather than an out-and-out alliance. They’re holding back as much information as possible for future bartering, perhaps.”
+
+“Yes,” Hart said, “and it isn’t information the Hans are giving in return, but some form of goods, or privilege. The trick would be to locate the goods. I guess I’ll have to make a personal trip around among the Big Bosses.”
+
+===Chinese===
+“那么很清楚了，”我试探着说，“那个向他们‘递送’我们情报的人，是一点一点零卖的。听上去像是偶尔做上一票以物易物，而不是全盘结盟。他们多半还捏着尽量多的情报，留待日后讨价还价。”
+
+“是啊，”哈特说，“而且汉人回赠的不是情报，而是某种货物，或者特权。诀窍就在找到那些货物。我看我得亲自到各位大头领那里走一圈。”
+
+## VIII The Han City / VIII 汉人之城
+
+===Original===
+This conversation set me thinking. All of the Han electrophone intercommunication had been an open record to the Americans for a good many years, and the Hans were just finding it out. For centuries they had not regarded us as any sort of a menace. Unquestionably it had never occurred to them to secrete their own records. Somewhere in Nu-yok or Bah-flo, or possibly in Lo-Tan itself, the record of this traitorous transaction would be more or less openly filed. If we could only get at it! I wondered if a raid might not be possible.
+
+Bill Hearn and I talked it over with our Han-affairs Boss and his experts. There ensued several days of research, in which the Han records of the entire decade were scanned and analyzed. In the end they picked out a mass of detail, and fitted it together into a very definite picture of the great central filing office of the Hans in Nu-yok, where the entire mass of official records was kept, constantly available for instant projectoscoping to any of the city’s offices, and of the system by which the information was filed.
+
+The attempt began to look feasible, though Hart instantly turned the idea down when I first presented it to him. It was unthinkable, he said. Sheer suicide. But in the end I persuaded him.
+
+===Chinese===
+这番谈话让我动开了脑筋。汉人的电波通讯，多少年来对美国人是敞开的记录，而汉人这才刚发现。几个世纪里，他们从没把我们当过任何威胁。毫无疑问，他们从没想到过要把自己的记录藏起来。在纽-约或巴-弗洛的什么地方，也许就在洛-坦（Lo-Tan）本地，这笔叛卖交易的记录，会多少算得上公开地存着档。要是我们够得着它就好了！我寻思，能不能来上一场突袭。
+
+比尔·赫恩和我，同我们的汉务头领（Han-affairs Boss）和他手下的专家们商量了一番。随后是好几天的钻研，汉人整十年的记录被翻检剖析了一遍。末了，他们从一大堆细节里挑出材料，拼成一幅非常明确的图景：汉人在纽-约的中央大档案所——全部官方记录都存在那里，随时可供城中任何官署即时投射调阅——连同那套归档检索的体系。
+
+这场尝试渐渐显得可行了，虽然哈特在我头一回向他提出时当场就驳了回来。他说，这不堪设想，纯粹是自杀。可到头来我说服了他。
+
+===Original===
+“I will need,” I said, “Blash, who is thoroughly familiar with the Han library system; Bert Gaunt, who for years has specialized on their military offices; Bill Barker, the ray specialist, and the best swooper pilot we have.” “Swoopers” are one-man and two-man ships, developed by the Americans, with skeleton backbones of inertron (during the war painted green for invisibility against the green forests below) and “bellies” of clear ultron.
+
+“That will be Mort Gibbons,” said Hart. “We’ve only got three swoopers left, Tony, but I’ll risk one of them if you and the others will voluntarily risk your existences. But mind, I won’t urge or order one of you to go. I’ll spread the word to every Plant Boss at once to give you anything and everything you need in the way of equipment.”
+
+When I told Wilma of the plan, I expected her to raise violent and tearful objections, but she didn’t. She was made of far sterner stuff than the women of the 20th century. Not that she couldn’t weep as copiously or be just as whimsical on occasion; but she wouldn’t weep for the same reasons.
+
+===Chinese===
+“我需要，”我说，“布拉什，他熟悉汉人的图书体系；伯特·冈特（Bert Gaunt），他专攻他们的军事办公处多年；比尔·巴克（Bill Barker），射线专家；再加上我们最好的俯冲艇驾驶员。”“俯冲艇”是美国人研制的单座、双座小船，骨架是因纳特隆的龙骨（战时漆成绿色，以便对下方绿色森林隐形），“肚皮”则是透明的乌尔特隆。
+
+“那就是莫特·吉本斯（Mort Gibbons）了，”哈特说。“咱们的俯冲艇只剩三艘，托尼，可只要你和其余的人自愿豁出性命，我就豁上一艘。不过记住，我不会劝、也不会命令你们哪一个去。我马上传话给每一位工厂头领，设备上你们要什么给什么。”
+
+我把计划告诉威尔玛时，原以为她会激烈反对、泪流满面，可她没有。她比 20 世纪的女子硬气得多。倒不是说她不会大哭、不会时不时使小性子，只是她不会为同样的事哭。
+
+===Original===
+She just gave me an unfathomable look, in which there seemed to be a bit of pride, and asked eagerly for the details. I confess I was somewhat disappointed that she could so courageously risk my loss, even though I was amazed at her fortitude. But later I was to learn how little I knew her then.
+
+We were ready to slide off at dawn the next morning. I had kissed Wilma goodbye at our camp, and after a final conference over our plans, we boarded our craft and gently glided away over the tree tops on a course, which, after crossing three routes of the Han ships, would take us out over the Atlantic, off the Jersey coast, whence we would come up on Nu-yok from the ocean.
+
+Twice we had to nose down and lie motionless on the ground near a route while Han ships passed. Those were tense moments. Had the green back of our ship been observed, we would have been disintegrated in a second. But it wasn’t.
+
+===Chinese===
+她只是深深看了我一眼，那眼神深不可测，似乎还含着几分骄傲，随即急切地问起细节。我承认，她竟能这样勇敢地冒失去我的险，我心里有几分失落，尽管我也惊叹她的坚毅。可后来我才知道，那时我对她懂得多么少。
+
+第二天黎明，我们准备出发。我在营里吻别了威尔玛，把计划最后合计了一遍，便登上我们的艇，轻轻地滑过树梢而去。这条航线要三渡汉船的航线，然后把我们带出大西洋，到泽西海岸外，再从大洋那一面逼近纽-约。
+
+有两次，我们不得不俯冲下来，趴在航线近旁的地面上不动，等汉船过境。那真是紧张的时刻。我们那绿色的艇背若是被瞧见，一秒钟内我们就会被分解。可它没有被瞧见。
+
+===Original===
+Once over the water, however, we climbed in a great spiral, ten miles in diameter, until our altimeter registered ten miles. Here Gibbons shut off his rocket motor, and we floated, far above the level of the Atlantic liners, whose course was well to the north of us anyhow, and waited for nightfall.
+
+Then Gibbons turned from his control long enough to grin at me.
+
+“I have a surprise for you, Tony,” he said, throwing back the lid of what I had supposed was a big supply case. And with a sigh of relief, Wilma stepped out of the case.
+
+===Chinese===
+可一到大洋上空，我们便盘出一个直径十英里的大螺旋往上爬，直到高度计指向十英里。到了这里，吉本斯关掉火箭发动机，我们悬浮着——远在大西洋班船的航线之上，况且那航线还远在我们北面——只等夜幕降临。
+
+这时吉本斯从操纵板前转过身来，朝我咧嘴一笑。
+
+“我给你备了个意外，托尼，”他说着掀开那只我原以为是大型补给箱的盖子。威尔玛舒了口气，从箱子里跨了出来。
+
+===Original===
+“If you ‘go into zero’ (a common expression of the day for being annihilated by the disintegrator ray), you don’t think I’m going to let you go alone, do you, Tony? I couldn’t believe my ears last night when you spoke of going without me, until I realized that you are still five hundred years behind the times in lots of ways. Don’t you know, dear heart, that you offered me the greatest insult a husband could give a wife? You didn’t, of course.”
+
+The others, it seemed, had all been in on the secret, and now they would have kidded me unmercifully, except that Wilma’s eyes blazed dangerously.
+
+===Chinese===
+“你要是‘归零’了（这是当日对被裂解射线消灭的通俗说法），你总不至于以为我会放你一个人去吧，托尼？昨晚听你说要丢下我去，我简直不敢相信自己的耳朵，直到我想明白，你在好多方面还落后于时代五百年。亲爱的，你难道不知道，你这是把一个丈夫能加给妻子的最大侮辱给了我？当然，你并不是有意的。”
+
+看来其他人都知道这个秘密，这会儿他们本要狠狠取笑我一顿，幸亏威尔玛的眼睛危险地发着光。
+
+===Original===
+At nightfall, we maneuvered to a position directly above the city. This took some time and calculation on the part of Bill Barker, who explained to me that he had to determine our point by ultronic bearings. The slightest resort to an electronic instrument, he feared, might be detected by our enemies’ locators. In fact, we did not dare bring our swooper any lower than five miles for fear that its capacity might be reflected in their instruments.
+
+Finally, however, he succeeded in locating above the central tower of the city.
+
+“If my calculations are as much as ten feet off,” he remarked with confidence, “I’ll eat the tower. Now the rest is up to you, Mort. See what you can do to hold her steady. No﻿—here, watch this indicator﻿—the red beam, not the green one. See﻿—if you keep it exactly centered on the needle, you’re OK. The width of the beam represents seventeen feet. The tower platform is fifty feet square, so we’ve got a good margin to work on.”
+
+===Chinese===
+夜幕落时，我们把艇挪到城市的正上方。这花了比尔·巴克不少时间和计算。他向我解释，他必须凭超波方位定我们的点。他担心，只要稍稍动用一下电子仪器，就可能被敌人的定位仪察觉。事实上，我们不敢把俯冲艇降到五英里以下，就怕它的当量会在他们的仪器上反映出来。
+
+不过他终于成功地对准了城市中央塔的正上方。
+
+“我的计算若差了哪怕十英尺，”他信心十足地说，“我就把那座塔吃了。接下来的就看你了，莫特。看你能不能把她稳住。不——来，盯住这个指示器——红的那道束，不是绿的。瞧——你只要让它稳稳对正针尖，就没事。束宽代表十七英尺。塔顶平台是五十英尺见方，咱们的余量足得很。”
+
+===Original===
+For several moments we watched as Gibbons bent over his levers, constantly adjusting them with deft touches of his fingers. After a bit of wavering, the beam remained centered on the needle.
+
+“Now,” I said, “let’s drop.”
+
+I opened the trap and looked down, but quickly shut it again when I felt the air rushing out of the ship into the rarefied atmosphere in a torrent. Gibbons literally yelled a protest from his instrument board.
+
+===Chinese===
+有好一阵，我们盯着吉本斯俯身在手柄上，指尖灵巧地不断微调。晃了一阵之后，光束稳稳居中，对住了针尖。
+
+“好了，”我说，“下吧。”
+
+我打开舱口往下看，可立刻又关上了——我感到船里的空气正滚滚涌向外面稀薄的大气。吉本斯对着他的仪表板，简直是在吼着抗议。
+
+===Original===
+“I forgot,” I mumbled. “Silly of me. Of course, we’ll have to drop out of compartment.”
+
+The compartment, to which I referred, was similar to those in some of the 20th century submarines. We all entered it. There was barely room for us to stand, shoulder to shoulder. With some struggles, we got into our special air helmets and adjusted the pressure. At our signal, Gibbons exhausted the air in the compartment, pumping it into the body of the ship, and as the little signal light flashed, Wilma threw open the hatch.
+
+Setting the ultron-wire reel, I climbed through, and began to slide down gently.
+
+===Chinese===
+“我忘了，”我咕哝道，“真蠢。当然，我们得从气舱出去。”
+
+我说的气舱，同 20 世纪某些潜艇上的相似。我们全体进去了。里头挤得刚好够我们肩并肩站下。我们手忙脚乱地戴上特制的空气头盔，调好压力。我们一发信号，吉本斯便把舱里的空气抽空，泵回艇身。小信号灯一闪，威尔玛猛地掀开了舱盖。
+
+我装好乌尔特隆线卷，爬了出去，开始轻轻地滑降。
+
+===Original===
+We all had our belts on, of course, adjusted to a weight balance of but a few ounces. And the five-mile reel of ultron wire that was to be our guide, was of gossamer fineness, though, anyway, I believe it would have lifted the full weight of the five of us, so strong and tough was this invisible metal. As an extra precaution, since the wire was of the purest metal, and therefore totally invisible, even in daylight, we all had our belts hooked on small rings that slid down the wire.
+
+I went down with the end of the wire. Wilma followed a few feet above me, then Barker, Gaunt and Blash. Gibbons, of course, stayed behind to hold the ship in position and control the paying out of the line. We all had our ultrophones in place inside our air helmets, and so could converse with one another and with Gibbons. But at Wilma’s suggestion, although we would have liked to let the Big Boss listen in, we kept them adjusted to short-range work, for fear that those who had been clearing with the Hans, and against whom we were on a raid for evidence, might also pick up our conversation. We had no fear that the Hans would hear us. In fact, we had the added advantage that, even after we landed, we could converse freely without danger of their hearing our voices through our air helmets.
+
+===Chinese===
+我们当然都系着腰带，调到只剩几盎司的重量平衡。那卷作我们向导的五英里乌尔特隆线，细得如蛛丝；不过无论如何，我相信它就是吊起我们五个人的全重也吃得住——这看不见的金属就是这么韧、这么结实。为加倍保险起见——因为这线是最纯的金属，纵在白昼也全然隐形——我们都在腰带上挂了小环，顺线滑下。
+
+我带着线头先下。威尔玛在我上方几英尺跟着，再是巴克、冈特和布拉什。吉本斯自然留在上面稳住艇身，控制放线。我们的空气头盔里都戴好了超波电话，彼此之间、同吉本斯都可以通话。但按威尔玛的主意——虽然我们本想让大头领也听着——我们把通话都调在短程上，生怕那些一直同汉人做交易的人，也就是我们此行取证所要打击的人，也收听到我们的谈话。我们倒不怕汉人听见。事实上我们还有一层便宜：就算落地之后，隔着空气头盔，我们也能放心交谈，不怕他们听见声音。
+
+===Original===
+For a while I could see nothing below but utter darkness. Then I realized, from the feel of the air as much as from anything, that we were sinking through a cloud layer. We passed through two more cloud layers before anything was visible to us.
+
+Then there came under my gaze, about two miles below, one of the most beautiful sights I have ever seen; the soft, yet brilliant, radiance of the great Han city of Nu-yok. Every foot of its structural members seemed to glow with a wonderful incandescence, tower piled up on tower, and all built on the vast base-mass of the city, which, so I had been told, sheered upward from the surface of the rivers to a height of 728 levels.
+
+The city, I noticed with some surprise, did not cover anything like the same area as the New York of the 20th century. It occupied, as a matter of fact, only the lower half of Manhattan Island, with one section straddling the East River, and spreading out sufficiently over what once had been Brooklyn, to provide berths for the great liners and other air craft.
+
+===Chinese===
+有一阵，我脚下什么都看不见，只有漆黑。随后，多半凭空气的感觉，我明白我们正沉过一层云。我们又穿过两层云，才望见下面的东西。
+
+接着，在我眼下约两英里处，出现了我平生所见最美的景象之一：宏伟的汉人之城纽-约，那柔和而辉煌的光华。它的建筑构件仿佛每一寸都在燃着奇妙白炽的光，塔上叠塔，层层叠叠，全都筑在城市那庞大的基座上——听人说，那基座从河面陡然拔起，高达 728 层。
+
+我颇为惊奇地注意到，这座城远没有 20 世纪的纽约那么大的地盘。事实上，它只占曼哈顿岛的下半截，有一段跨在东河上，再往从前叫做布鲁克林的地方铺展出去一些，好给大班船和其他飞行器提供泊位。
+
+===Original===
+Straight beneath my feet was a tiny dark patch. It seemed the only spot in the entire city that was not aflame with radiance. This was the central tower, in the top floors of which were housed the vast library of record files and the main projectoscope plant.
+
+“You can shoot the wire now,” I ultrophoned Gibbons, and let go the little weighted knob. It dropped like a plummet, and we followed with considerable speed, but braking our descent with gloved hands sufficiently to see whether the knob, on which a faint light glowed as a signal for ourselves, might be observed by any Han guard or night prowler. Apparently it was not, and we again shot down with accelerated speed.
+
+We landed on the roof of the tower without any mishap, and fortunately for our plan, in darkness. Since there was nothing above it on which it would have been worth while to shed illumination, or from which there was any need to observe it, the Hans had neglected to light the tower roof, or indeed to occupy it at all. This was the reason we had selected it as our landing place.
+
+===Chinese===
+我脚下正对着的是一小块黑斑。它似乎是全城唯一没有燃着光焰的地方。这就是中央塔，顶层设着庞大的档案图书馆和投射镜总机房。
+
+“可以放线了，”我超波电话通知吉本斯，随即松开那枚小配重圆钮。它像铅锤一样直坠下去，我们跟着加速下降，又用手套握线略略刹车，好看看那枚圆钮——上面亮着一星微光，是给我们自己的信号——会不会被哪个汉人卫兵或夜游的人瞧见。显然没有，我们便再度加速射下。
+
+我们顺顺当当地落在塔顶上，而且托计划的福，落在黑暗里。塔顶上方既没有什么值得照明的东西，也没有需要从上面观察它的地方，汉人便没有给塔顶装灯，干脆压根不占用它。我们选中它做着陆点，原因正在于此。
+
+===Original===
+As soon as Gibbons had our word, he extinguished the knob light, and the knob, as well as the wire, became totally invisible. At our ultrophoned word, he would light it again.
+
+“No gun play now,” I warned. “Swords only, and then only if absolutely necessary.”
+
+Closely bunched, and treading as lightly as only inertron-belted people could, we made our way cautiously through a door and down an inclined plane to the floor below, where Gaunt and Blash assured us the military offices were located.
+
+===Chinese===
+吉本斯得了我们的信，立刻熄掉圆钮的光，圆钮连同线便全然隐形。只消我们超波电话一句话，他会再点亮的。
+
+“现在不许开枪，”我警告道，“只用剑，而且只在万不得已时。”
+
+我们紧紧凑成一团，脚步放得只有系因纳特隆腰带的人才做得到的轻，小心翼翼地穿过一道门，顺一道斜面下到下面一层——冈特和布拉什向我们保证，军事办公处就设在那里。
+
+===Original===
+Twice Barker cautioned us to stop as we were about to pass in front of mirror-like “windows” in the passage wall, and flattening ourselves to the floor, we crawled past them.
+
+“Projectoscopes,” he said. “Probably on automatic record only, at this time of night. Still, we don’t want to leave any records for them to study after we’re gone.”
+
+“Were you ever here before?” I asked.
+
+“No,” he replied, “but I haven’t been studying their electrophone communications for seven years without being able to recognize these machines when I run across them.”
+
+===Chinese===
+有两回，我们正要从通道墙上镜面似的“窗”前经过，巴克提醒大家停下，我们便贴平在地，从它们底下爬了过去。
+
+“投射镜，”他说，“这个时辰多半只做自动记录。不过，咱们也不想走后给他们留下什么可供研读的记录。”
+
+“你以前来过这儿？”我问。
+
+“没有，”他答，“可我钻研他们的电波通讯也有七年了，撞见这些机器还能认不出来？”
+
+## IX The Fight in the Tower / IX 塔中激战
+
+===Original===
+So far we had not laid eyes on a Han. The tower seemed deserted. Blash and Gaunt, however, assured me that there would be at least one man on “duty” in the military offices, though he would probably be asleep, and two or three in the library proper and the projectoscope plant.
+
+“We’ve got to put them out of commission,” I said. “Did you bring the ‘dope’ cans, Wilma?”
+
+“Yes,” she said, “two for each. Here,” and she distributed them.
+
+===Chinese===
+到这时为止，我们还没照见过一个汉人。塔里似乎空无一人。不过布拉什（Blash）和冈特（Gaunt）向我保证：军事办公处至少会有一人“值班”——多半在打瞌睡——图书总室和投射镜机房里还会各有两三个人。
+
+“得叫他们失去行动能力，”我说。“‘迷魂罐’（dope can）你带了吗，威尔玛？”
+
+“带了，”她说，“一人两罐。给。”她把罐子分了下去。
+
+===Original===
+We were now two levels below the roof, and at the point where we were to separate.
+
+I did not want to let Wilma out of my sight, but it was necessary.
+
+According to our plan, Barker was to make his way to the projectoscope plant, Blash and I to the library, and Wilma and Gaunt to the military office.
+
+===Chinese===
+这时我们已在顶层以下第二层，到了分头行动的地方。
+
+我不想让威尔玛离开我的视线，可不能不如此。
+
+按计划，巴克（Barker）去投射镜机房，布拉什同我去图书馆，威尔玛同冈特去军事办公处。
+
+===Original===
+Blash and I traversed a long corridor, and paused at the great arched doorway of the library. Cautiously we peered in. Seated at three great switchboards were library operatives. Occasionally one of them would reach lazily for a lever, or sleepily push a button, as little numbered lights winked on and off. They were answering calls for electrograph and viewplate records on all sorts of subjects from all sections of the city.
+
+I apprised my companions of the situation.
+
+“Better wait a bit,” Blash added. “The calls will lessen shortly.”
+
+===Chinese===
+布拉什和我穿过一道长廊，在图书馆高大的拱门口停下，小心地向里窥望。三名图书馆操作员坐在三台巨大的交换台前。编号的小灯明明灭灭，他们偶尔才懒懒地伸手扳一下操纵杆，或睡眼惺忪地按一下按钮，应答全城各处打来的电书（electrograph）与视屏（viewplate）记录调阅，题目五花八门。
+
+我把情形通报了同伴们。
+
+“最好再等等，”布拉什补了一句，“过一会儿呼叫就少了。”
+
+===Original===
+Wilma reported an officer in the military office sound asleep.
+
+“Give him the can, then,” I said.
+
+Barker was to do nothing more than keep watch in the projectoscope plant, and a few moments later he reported himself well concealed, with a splendid view of the floor.
+
+===Chinese===
+威尔玛报告，军事办公处里一名军官睡得正沉。
+
+“那就给他上一罐，”我说。
+
+巴克在投射镜机房只需望风，不多时他便报告说自己藏得很好，机房全景一览无余。
+
+===Original===
+“I think we can take a chance now,” Blash said to me, and at my nod, he opened the lid of his dope can. Of course, the fumes did not affect us, through our helmets. They were absolutely without odor or visibility, and in a few seconds the librarians were unconscious. We stepped into the room.
+
+There ensued considerable cautious observation and experiment on the part of Gaunt, working from the military office, and Blash in the library; while Wilma and I, with drawn swords and sharply attuned microphones, stood guard, and occasionally patrolled nearby corridors.
+
+===Chinese===
+“我看现在可以碰碰运气了，”布拉什对我说。我一点头，他便掀开了迷魂罐的盖子。当然，烟气隔着头盔伤不着我们。它绝对无色无味，不出几秒，那几名图书管理员便人事不省了。我们跨进室内。
+
+随后，冈特在军事办公处、布拉什在图书馆，进行了好一阵小心翼翼的观察与试验；威尔玛和我则持剑而立，胸盘调得极灵敏，担任警戒，不时巡一巡近旁的走廊。
+
+===Original===
+“I hear something approaching,” Wilma said after a bit, with excitement in her voice. “It’s a soft, gliding sound.”
+
+“That’s an elevator somewhere,” Barker cut in from the projectoscope floor. “Can you locate it? I can’t hear it.”
+
+“It’s to the east of me,” she replied.
+
+===Chinese===
+“我听见有什么东西过来了，”过了一会儿威尔玛说，声音里带着兴奋，“是一种轻柔的、滑行似的声音。”
+
+“那是哪儿的升降梯，”巴克从投射镜机房那层插话。“你能定位吗？我听不见。”
+
+“在我东边，”她答。
+
+===Original===
+“And to my west,” said I, faintly catching it. “It’s between us, Wilma, and nearer you than me. Be careful. Have you got any information yet, Blash and Gaunt?”
+
+“Getting it now,” one of them replied. “Give us two minutes more.”
+
+“Keep at it then,” I said. “We’ll guard.”
+
+===Chinese===
+“在我西边，”我说，隐隐捕捉到了那声音。“它在我们两人之间，威尔玛，离你比离我近。当心。布拉什，冈特，你们的情报到手了没有？”
+
+“正在拿，”其中一人答道，“再给两分钟。”
+
+“那就接着干，”我说，“我们守着。”
+
+===Original===
+The soft, gliding sound ceased.
+
+“I think it’s very close to me,” Wilma almost whispered. “Come closer, Tony. I have a feeling something is going to happen. I’ve never known my nerves to get taut like this without reason.”
+
+In some alarm, I launched myself down the corridor in a great leap toward the intersection whence I knew I could see her.
+
+===Chinese===
+那轻柔的滑行声停了。
+
+“我想它离我很近了，”威尔玛几乎是耳语。“靠过来些，托尼。我预感要出事。我的神经从没有无缘无故绷得这么紧过。”
+
+我颇为惊慌，猛地一跃沿走廊冲向那个岔口——我知道从那里能望见她。
+
+===Original===
+In the middle of my leap my ultrophone registered her gasp of alarm. The next instant I glided to a stop at the intersection to see Wilma backing toward the door of the military office, her sword red with blood, and an inert form on the corridor floor. Two other Hans were circling to either side of her with wicked-looking knives, while a third evidently a high officer, judging by the resplendence of his garb tugged desperately to get an electrophone instrument out of a bulky pocket. If he ever gave the alarm, there was no telling what might happen to us.
+
+I was at least seventy feet away, but I crouched low and sprang with every bit of strength in my legs. It would be more correct to say that I dived, for I reached the fellow head on, with no attempt to draw my legs beneath me.
+
+===Chinese===
+跃到半途，我的超波电话里传来她惊惶的一声抽气。下一瞬我已滑停在岔口，只见威尔玛正朝军事办公处的门退去，剑上血迹殷红，走廊地上瘫着一具不动的人形。另有两个汉人持着凶相毕露的刀，从两侧向她包抄；第三个看那身行头的华贵，显然是名高级军官，正拼命从鼓鼓囊囊的口袋里往外掏一件通话器。他只要一报警，我们就不堪设想。
+
+我离那里少说也有七十英尺，但我矮身一蹲，使出双腿全部的力气猛扑过去。说“扑”不如说“俯冲”更确切，因为我是一头撞向那家伙，压根没打算收腿。
+
+===Original===
+Some instinct must have warned him, for he turned suddenly as I hurtled close to him. But by this time I had sunk close to the floor, and had stiffened myself rigidly, lest a dragging knee or foot might just prevent my reaching him. I brought my blade upward and over. It was a vicious slash that laid him open, bisecting him from groin to chin, and his dead body toppled down on me, as I slid to a tangled stop.
+
+The other two startled, turned. Wilma leaped at one and struck him down with a side slash. I looked up at this instant, and the dazed fear on his face at the length of her leap registered vividly. The Hans knew nothing of our inertron belts, it seemed, and these leaps and dives of ours filled them with terror.
+
+===Chinese===
+想必是某种本能警告了他，我贴着他呼啸而至时，他猛然转过身来。可这时我已沉得贴近地面，周身绷得笔直，生怕一条拖着的膝盖或脚偏偏害我够不着他。我的剑锋由下而上再挥过。那是凶狠的一刀，将他豁开了，从裆部直到下巴剖成两半；他死透的身子朝我压下来，我滑行着、纠缠着停了下来。
+
+另外两人吃了一惊，转过身来。威尔玛跃向其中一个，一记侧劈将他砍倒。恰在这一瞬我抬起头，他脸上那种对她这一跃之远的惊骇惶乱，我记得清清楚楚。汉人似乎对我们的因纳特隆腰带一无所知，我们的这些飞跃和俯冲叫他们魂飞魄散。
+
+===Original===
+As I rose to my feet, a gory mess, Wilma, with a poise and speed which I found time to admire even in this crisis, again leaped. This time she dove head first as I had done and, with a beautifully executed thrust, ran the last Han through the throat.
+
+Uncertainly, she scrambled to her feet, staggered queerly, and then sank gently prone on the corridor. She had fainted.
+
+At this juncture, Blash and Gaunt reported with elation that they had the record we wanted.
+
+===Chinese===
+我站起身来，浑身血污；威尔玛以一份即使在这般危急中我也来得及叹赏的镇定与迅捷，再度跃起。这一回她像我方才那样头朝下俯冲，一记漂亮利落的直刺，将最后那个汉人穿透了咽喉。
+
+她摇摇晃晃地爬起来，古怪地打了个趔趄，随即软软地俯卧到走廊上。她晕过去了。
+
+正当此时，布拉什和冈特兴冲冲地报告：我们要的记录已经到手。
+
+===Original===
+“Back to the roof, everybody!” I ordered, as I picked Wilma up in my arms. With her inertron belt, she felt as light as a feather.
+
+Gaunt joined me at once from the military office, and at the intersection of the corridor, we came upon Blash waiting for us. Barker, however, was not in evidence.
+
+“Where are you, Barker?” I called.
+
+“Go ahead,” he replied. “I’ll be with you on the roof at once.”
+
+===Chinese===
+“全体回屋顶！”我下令，一面把威尔玛抱进怀里。有她那条因纳特隆腰带，她轻得像根羽毛。
+
+冈特立刻从军事办公处过来同我会合，在走廊岔口，我们撞见布拉什在那里等。可是不见巴克的影子。
+
+“你在哪儿，巴克？”我喊。
+
+“你们先走，”他答，“我马上就到屋顶同你们会合。”
+
+===Original===
+We came out in the open without any further mishap, and I instructed Gibbons in the ship to light the knob on the end of the ultron wire. It flashed dully a few feet away from us. Just how he had maneuvered the ship to keep our end of the line in position, without its swinging in a tremendous arc, I have never been able to understand. Had not the night been an unusually still one, he could not have checked the initial pendulum-like movements. As it was, there was considerable air current at certain of the levels, and in different directions too. But Gibbons was an expert of rare ability and sensitivity in the handling of a rocket ship, and he managed, with the aid of his delicate instruments, to sense the drifts almost before they affected the fine ultron wire, and to neutralize them with little shifts in the position of the ship.
+
+Blash and Gaunt fastened their rings to the wire, and I hooked my own and Wilma’s on, too. But on looking around, I found Barker was still missing.
+
+===Chinese===
+我们没再出岔子便到了露天。我吩咐船上的吉本斯（Gibbons）点亮乌尔特隆线端头的那颗圆钮。它在离我们几英尺处幽幽地闪起光来。他究竟怎样操纵飞船，让我们这一头的线稳稳就位、不至于荡出一个巨大的弧来，我始终没能明白。若不是那晚夜分外静，他根本压不住线头最初那阵钟摆似的晃动。饶是如此，某些高度上仍有相当可观的气流，方向还各不相同。可吉本斯是操纵火箭船的稀世高手，感觉灵敏至极，靠着他那些精密仪器，那根细乌尔特隆线几乎还没被气流带着走，他已觉察出漂移，用飞船位置的微微挪动将其抵消了。
+
+布拉什和冈特把挂环扣上线，我也把自己和威尔玛的挂了上去。可环顾四周，巴克仍不见踪影。
+
+===Original===
+“Barker, come!” I called. “We’re waiting.”
+
+“Coming!” he replied, and indeed, at that instant, his figure appeared up the ramp. He chuckled as he fastened his ring to the wire, and said something about a little surprise he had left for the Hans.
+
+“Don’t reel in the wire more than a few hundred feet,” I instructed Gibbons. “It will take too long to wind it in. We’ll float up, and when we’re aboard, we can drop it.”
+
+===Chinese===
+“巴克，快来！”我喊道，“就等你了。”
+
+“来了！”他应道。果不其然，就在这一瞬，他的身影出现在坡道上。他把挂环扣上线时轻声一笑，说了句他给汉人留下了一点小小的意外。
+
+“线别多收，几百英尺就行，”我嘱咐吉本斯，“全卷上来太费工夫。我们浮上去，上了船就把线扔掉。”
+
+===Original===
+In order to float up, we had to dispense with a pound or two of weight apiece. We hurled our swords from us, and kicked off our shoes as Gibbons reeled up the line a bit, and then letting go of the wire, began to hum upward on our rings with increasing velocity.
+
+The rush of air brought Wilma to, and I hastily explained to her that we had been successful. Receding far below us now, I could see our dully shining knob swinging to and fro in an ever widening arc, as it crossed and recrossed the black square of the tower roof. As an extra precaution, I ordered Gibbons to shut off the light, and to show one from the belly of the ship, for so great was our speed now, that I began to fear we would have difficulty in checking ourselves. We were literally falling upward, and with terrific acceleration.
+
+Fortunately, we had several minutes in which to solve this difficulty, which none of us, strangely enough, had foreseen. It was Gibbons who found the answer.
+
+===Chinese===
+要浮上去，我们每人得卸掉一两磅的重量。我们把剑远远掷出去，踢掉鞋子；吉本斯把线略收了收，随后我们松开线，靠挂环嗡嗡地向上飞升，越飞越快。
+
+气流一激，威尔玛醒了过来，我匆匆向她解释我们得手了。此时下方远处，我看见我们那颗幽幽发亮的圆钮正前后摆荡，弧越荡越宽，在那方漆黑的塔顶上来回划过。为加倍保险，我命吉本斯熄了那灯，改从船腹亮一盏，因为我们此刻的速度已快得让我担心减速不易。我们简直是在向上坠落，加速度骇人。
+
+幸而，这道难题我们有几分钟工夫可解——说来奇怪，谁都没预见到它。找到答案的是吉本斯。
+
+===Original===
+“You’ll be all right if all of you grab the wire tight when I give the word,” he said. “First I’ll start reeling it in at full speed. You won’t get much of a jar, and then I’ll decrease its speed again gradually, and its weight will hold you back. Are you ready? One﻿—two﻿—three!”
+
+We all grabbed tightly with our gloved hands as he gave the word. We must have been rising a good bit faster than he figured, however, for it wrenched our arms considerably, and the maneuver set up a sickening pendulum motion.
+
+For a while all we could do was swing there in an arc that may have been a quarter of a mile across, about three and a half miles above the city, and still more than a mile from our ship.
+
+===Chinese===
+“等我喊口令，你们全都抓紧线，就没事了，”他说。“我先全速收线。你们不会怎么颠，然后我再逐渐减速，线的分量会把你们拽住。准备好了吗？一——二——三！”
+
+他喊出口令，我们戴着手套的手全都紧紧抓住。不过我们上升的速度想必比他估算的快得多，因为这一下把我们的胳膊拽得够呛，还荡起一阵令人作呕的钟摆运动。
+
+有一阵子，我们只能吊在那儿荡来荡去，弧宽也许有四分之一英里——那是悬在城市上空约三英里半、离我们的船还有一英里多的高处。
+
+===Original===
+Gibbons skilfully took up the slack as our momentum pulled up the line. Then at last we had ourselves under control again, and continued our upward journey, checking our speed somewhat with our gloves.
+
+There was not one of us who did not breathe a big sigh of relief when we scrambled through the hatch safely into the ship again, cast off the ultron line and slammed the trap shut.
+
+Little realizing that we had a still more terrible experience to go through, we discussed the information Blash and Gaunt had between them extracted from the Han records, and the advisability of ultrophoning Hart at once.
+
+===Chinese===
+我们的冲力把线往上拉，吉本斯熟练地把松线收拢。我们终于重新控制住自己，继续向上的旅程，靠手套在线上略略减速。
+
+等我们平安爬过舱口、重新回到船上，解下乌尔特隆线、砰地关上舱盖时，没有一个人不大大地松了一口气。
+
+我们全然没想到，还有一场更可怕的考验在前头。大家讨论着布拉什和冈特从汉人记录里提取的情报，商量要不要立即用超波电话报告哈特。
+
+## X The Walls of Hell / X 地狱之墙
+
+===Original===
+The traitors were, it seemed, a degenerate gang of Americans, located a few miles north of Nu-yok on the wooded banks of the Hudson, the Sinsings. They had exchanged scraps of information to the Hans in return for several old repellor-ray machines, and the privilege of tuning in on the Han electronic power broadcast for their operation, provided their ships agreed to subject themselves to the orders of the Han traffic office, while aloft.
+
+The rest wanted to ultrophone their news at once, since there was always danger that we might never get back to the gang with it.
+
+I objected, however. The Sinsings would be likely to pick up our message. Even if we used the directional projector, they might have scouts out to the west and south in the big inter-gang stretches of country. They would flee to Nu-yok and escape the punishment they merited. It seemed to be vitally important that they should not, for the sake of example to other weak groups among the American gangs, as well as to prevent a crisis in which they might clear more vital information to the enemy.
+
+===Chinese===
+这些叛徒，原来是一帮堕化的美国人，住在纽-约以北几英里哈德逊河的林木岸边，正是辛辛帮。他们拿零碎情报同汉人交换，换回几台旧式斥力射线机，还得了调收汉人电子电力播送的特权，供机器运转，条件是他们的船升空时须听汉人航运署的号令。
+
+其余的人都想立刻把消息用超波电话发回去，因为我们带着它回不了帮、命丧半路的危险，总是有的。
+
+我却反对。辛辛帮多半会收听到我们的讯息。就算用定向投射器，他们也可能在西面和南面、在各帮之间那些空旷的大片乡野里放有斥候。他们会逃进纽-约，逃脱他们应得的惩罚。而他们逃不脱，看来性命攸关：一来好叫美国各帮里的软弱团伙引以为戒，二来免得他们再来一场危机、把更要命的情报递给敌人。
+
+===Original===
+“Out to sea again,” I ordered Gibbons. “They’ll be less likely to look for us in that direction.”
+
+“Easy, Boss, easy,” he replied. “Wait until we get up a mile or two more. They must have discovered evidences of our raid by now, and their dis-ray wall may go in operation any moment.”
+
+Even as he spoke, the ship lurched downward and to one side.
+
+===Chinese===
+“再出海去，”我命令吉本斯。“朝那个方向，他们多半想不到找我们。”
+
+“别急，头领，别急，”他答，“等咱们再爬上一两英里。他们这会儿准是发现了咱们突袭的痕迹，那道裂解射线墙说不定随时会开。”
+
+话音未落，船身猛地向下、向一侧一歪。
+
+===Original===
+“There it is!” he shouted. “Hang on, everybody. We’re going to nose straight up!” And he flipped the rocket-motor control wide open.
+
+Looking through one of the rear ports, I could see a nebulous, luminous ring, and on all sides the atmosphere took on a faint iridescence.
+
+We were almost over the destructive range of the disintegrator-ray wall, a hollow cylinder of annihilation shooting upward from a solid ring of generators surrounding the city. It was the main defense system of the Hans, which had never been used except in periodic tests. They may or may not have suspected that an American rocket ship was within the cylinder; probably they had turned on their generators more as a precaution to prevent any reaching a position above the city.
+
+===Chinese===
+“来了！”他喊道。“都抓稳！咱们要笔直朝上冲！”说着他把火箭发动机的操纵杆一把推满。
+
+从后舷窗望出去，我看得见一圈朦胧发光的环，四面八方的大气都泛起淡淡的虹彩。
+
+我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开发了电机。
+
+===Original===
+But even at our present great height, we were in great danger. It was a question how much we might have been harmed by the rays themselves, for their effective range was not much more than seven or eight miles. The greater danger lay in the terrific downward rush of air within the cylinder to replace that which was being burned into nothingness by the continual play of the disintegrators. The air fell into the cylinder with the force of a gale. It would be rushing toward the wall from the outside with terrific force also, but, naturally, the effect was intensified on the interior.
+
+Our ship vibrated and trembled. We had only one chance of escape﻿—to fight our way well above the current. To drift down with it meant ultimately, and inevitably, to be sucked into the destruction wall at some lower level.
+
+===Chinese===
+可纵然我们已升到这么高的高处，仍处在极大的危险中。射线本身会伤我们多少，是个问号，因为它们的有效射程不过七八英里。更大的危险在圆柱内部骇人的下沉气流——裂解射线持续不断的扫射把空气烧成乌有，气流便拼命下灌补充。空气以狂风之力坠入圆柱。外面的空气自会朝那道墙猛冲，力道也骇人，可自然而然，这效应在圆柱内侧被加倍放大了。
+
+我们的船震颤不已。逃生的机会只有一个——拼出全力冲到这股气流上方去。随它飘落，到头来必然被吸进下面某一层高度的毁灭之墙。
+
+===Original===
+But very gradually and jerkily our upward movement, as shown on the indicators, began to increase, and after an hour of desperate struggle we were free of the maelstrom and into the rarefied upper levels. The terror beneath us was now invisible through several layers of cloud formations.
+
+Gibbons brought the ship back to an even keel, and drove her eastward into one of the most brilliantly gorgeous sunrises I have ever seen.
+
+We described a great circle to the south and west, in a long easy dive, for he had cut out his rocket motors to save them as much as possible. We had drawn terrifically on their fuel reserves in our battle with the elements. For the moment, the atmosphere below cleared, and we could see the Jersey coast far beneath, like a great map.
+
+===Chinese===
+但仪表显示，我们的上升渐渐的、一顿一顿地开始加快，绝望地搏斗了一个钟头之后，我们终于挣脱了这股大漩涡，升入稀薄的高层。脚下的恐怖，此刻已隔着几层云，看不见了。
+
+吉本斯把船扶平，驾着她向东，驶进我平生所见最壮丽辉煌的一次日出。
+
+我们向南、向西兜了个大圈，长长的、从容地俯冲，因为他已关掉火箭发动机，能省多少是多少。同这场天威的搏斗，把燃料储备抽得够呛。一时间，下面的天空放晴，我们望得见远远在下的泽西海岸，像一幅巨大的地图。
+
+===Original===
+“We’re not through yet,” remarked Gibbons suddenly, pointing at his periscope, and adjusting it to telescopic focus. “A Han ship, and a ‘drop ship’ at that﻿—and he’s seen us. If he whips that beam of his on us, we’re done.”
+
+I gazed, fascinated, at the viewplate. What I saw was a cigar-shaped ship not dissimilar to our own in design, and from the proportional size of its ports, of about the same size as our swoopers. We learned later that they carried crews, for the most part of not more than three or four men. They had streamline hulls and tails that embodied universal-jointed double fishtail rudders. In operation they rose to great heights on their powerful repellor rays, then gathered speed either by a straight nose dive, or an inclined dive in which they sometimes used the repellor ray slanted at a sharp angle. He was already above us, though several miles to the north. He could, of course, try to get on our tail and “spear” us with his beam as he dropped at us from a great height.
+
+===Chinese===
+“咱们还没脱险呢，”吉本斯忽然指着他的潜望镜说，一面把它调到望远镜焦距。“一艘汉船——还是艘‘俯降艇’（drop ship）——它瞧见咱们了。它要是把那道光束甩上咱们，咱们就完了。”
+
+我盯着视屏，看得入神。那是一支雪茄形的船，设计上同我们的不无相似，从舷窗的比例看，大小同我们的俯冲艇相仿。后来我们得知，这种船的乘员大多不过三四人。流线型的船身和船尾，装着万向关节的双鱼尾舵。作战时，它们凭强大的斥力射线升到极高的高空，再靠直头俯冲增速，或斜线俯冲——有时斜线俯冲时把斥力射线陡峭地斜着用。它已经在我们的上方，虽然偏北好几英里。它当然可以设法咬住我们的尾巴，从极高的高度朝我们俯砸下来，用光束把我们“串”了。
+
+===Original===
+Suddenly his beam blazed forth in a blinding flash, whipping downward slowly to our right. He went through a peculiar corkscrew-like evolution, evidently maneuvering to bring his beam to bear on us with a spiral motion.
+
+Gibbons instantly sent our ship into a series of evolutions that must have looked like those of a frightened hen. Alternately, he used the forward and the reverse rocket blasts, and in varying degree. We fluttered, we shot suddenly to right and left, and dropped like a plummet in uncertain movements. But all the time the Han scout dropped toward us, determinedly whipping the air around us with his beam. Once it sliced across beneath us, not more than a hundred feet, and we dropped with a jar into the pocket formed by the destruction of the air.
+
+===Chinese===
+蓦地，它的光束在一道耀眼闪光中烧起，缓缓地朝我们右下方抽来。它做了一个古怪的螺丝钻似的机动，显然是想盘旋着把光束拧到我们身上。
+
+吉本斯立刻让我们的船做出一连串机动，看去准像只吓坏了的母鸡。他交替使用正向和反向的火箭喷流，轻重不一。我们扑腾着，忽而向左忽而向右地乱窜，又像铅锤一样没个准头地直坠。可那艘汉人斥候艇一路朝我们压下来，执拗地用它的光束在我们四周的空气里抽打。有一回，光束从我们底下不到一百英尺处掠过，我们猛地一震，跌进被毁灭的空气留下的空穴里。
+
+===Original===
+He had dropped to within a mile of us, and was coming with the speed of a projectile, when the end came. Gibbons always swore it was sheer luck. Maybe it was, but I like pilots who are lucky that way.
+
+In the midst of a dizzy, fluttering maneuver of our own, with the Han ship enlarging to our gaze with terrifying rapidity, and its beam slowly slicing toward us in what looked like certain destruction within the second, I saw Gibbons’ fingers flick at the lever of his rocket-gun and a split second later the Han ship flew apart like a clay pigeon.
+
+===Chinese===
+它已俯冲到离我们一英里之内，正以炮弹般的速度逼来，这时结局到了。吉本斯一直咬定那纯属运气。也许是吧，可我就喜欢那样走运的驾驶员。
+
+我们自己正陷在一阵晕头转向的扑腾机动里，那艘汉船在我们眼中以吓人的速度胀大，它的光束慢慢切向我们，眼看不出一秒便是必死之局——就在这时，我看见吉本斯的手指在火箭枪的扳杆上一弹，转瞬之后，那艘汉船像只泥鸽子似的炸开了。
+
+===Original===
+We staggered, and fluttered crazily for several moments while Gibbons struggled to bring our ship into balance, and a section of about four square feet in the side of the ship near the stern slowly crumbled like rusted metal. His beam actually had touched us, but our explosive rocket had got him a thousandth of a second sooner.
+
+Part of our rudder had been annihilated, and our motor damaged. But we were able to swoop gently back across Jersey, fortunately crossing the ship lanes without sighting any more Han craft, and finally settling to rest in the little glade beneath the trees, near Hart’s camp.
+
+===Chinese===
+我们踉跄着，疯了似的扑腾了好一阵，吉本斯奋力把船稳住。船尾附近一侧大约四平方英尺的一块，像锈透的金属慢慢碎落。它的光束当真碰到了我们，可我们的爆炸火箭比它快了千分之一秒。
+
+我们的部分尾舵已被湮灭，发动机也受了伤。但我们还是能轻轻掠回泽西上空，幸运的是横渡船路时再没撞见汉船，最后在那片树下的小林间空地上落定歇息——就在哈特营的近旁。
+
+## XI The New Boss / XI 新头领
+
+===Original===
+We had ultrophoned our arrival and the Big Boss himself, surrounded by the Council, was on hand to welcome us and learn our news. In turn we were informed that during the night a band of raiding Bad Bloods, disguised under the insignia of the Altoonas, a gang some distance to the west of us, had destroyed several of our camps before our people had rallied and driven them off. Their purpose, evidently, had been to embroil us with the Altoonas, but fortunately, one of our exchanges recognized the Bad Blood leader, who had been slain.
+
+The Big Boss had mobilized the full raiding force of the Gang, and was on the point of heading an expedition for the extermination of the Bad Bloods.
+
+I looked around the grim circle of the sub-bosses, and realized the fate of America, at this moment, lay in their hands. Their temper demanded the immediate expenditure of our full effort in revenging ourselves for this raid. But the strategic exigencies, to my mind, quite clearly demanded the instant and absolute extermination of the Sinsings. It might be only a matter of hours, for all we knew, before these degraded people would barter clues to the American ultronic secrets to the Hans.
+
+===Chinese===
+我们已用超波电话通报了到达，大头领亲自带着议事会众人前来迎接，听取我们的消息。我们则依次获悉：昨夜一伙前来劫营的劣血帮匪徒，打着阿尔图纳帮（Altoonas）——我们西面相当远的一个帮——的旗号，趁我们的人尚未集结，毁了我们几座营。他们的用意，显然是要挑拨我们同阿尔图纳帮相斗，幸而我们的一名交换员认出了那个已被击毙的劣血帮头目。
+
+大头领已把全帮的突袭兵力动员起来，正要亲自统队出征，去把劣血帮斩尽杀绝。
+
+我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给别人，卖给汉人了。
+
+===Original===
+“How large a force have we?” I asked Hart.
+
+“Every man and maid who can be spared,” he replied. “That gives us seven hundred married and unmarried men, and three hundred girls, more than the entire Bad Blood Gang. Everyone is equipped with belts, ultrophones, rocket-guns and swords, and all fighting mad.”
+
+I meditated how I might put the matter to these determined men, and was vaguely conscious that they were awaiting my words.
+
+===Chinese===
+“我们的兵力有多少？”我问哈特。
+
+“能抽的男女全抽来了，”他答。“这样我们有七百名已婚未婚的汉子，三百名姑娘，比劣血帮全帮还多。人人配齐了腰带、超波电话、火箭枪和剑，个个杀气腾腾。”
+
+我盘算着怎样把这层意思说给这些拿定主意的汉子听，隐约觉得他们正等着我的话。
+
+===Original===
+Finally I began to speak. I do not remember to this day just what I said. I talked calmly, with due regard for their passion, but with deep conviction. I went over the information we had collected, point by point, building my case logically, and painting a lurid picture of the danger impending in that half-alliance between the Sinsings and the Hans of Nu-yok. I became impassioned, culminating, I believe, with a vow to proceed single-handed against the hereditary enemies of our race, “if the Wyomings were blindly set on placing a gang feud ahead of honor and duty and the hopes of all America.”
+
+As I concluded, a great calm came over me, as of one detached. I had felt much the same way during several crises in the First World War. I gazed from face to face, striving to read their expressions, and in a mood to make good my threat without any further heroics, if the decision was against me.
+
+===Chinese===
+我终于开了口。到今天我也记不清当时究竟说了些什么。我说得很平静，顾全着他们的激愤，却带着深深的信念。我把我们收集的情报逐条摆出来，把我的道理一步步搭上去，把辛辛帮同纽-约汉人那桩半结盟里迫在眉睫的危险，涂成一幅惊心的图景。我说到激愤处——我记得是这样收的尾——起誓道，倘若怀俄明帮一味瞎了眼，把帮派恩怨摆在道义、责任和全美国的期望前头，我就一个人去单挑我们种族的世仇。
+
+话一收尾，一种大平静降临到我身上，仿佛身外之物。第一次世界大战的几场危机里，我有过差不多的感受。我从一张脸看到另一张脸，竭力读他们的神色，心里抱着这样的打算：倘若决议不利于我，我便不再多演什么英雄戏，说到做到。
+
+===Original===
+But it was Hart who sensed the temper of the Council more quickly than I did, and looked beyond it into the future.
+
+He arose from the tree trunk on which he had been sitting.
+
+“That settles it,” he said, looking around the ring. “I have felt this thing coming on for some time now. I’m sure the Council agrees with me that there is among us a man more capable than I, to boss the Wyoming Gang, despite his handicap of having had all too short a time in which to familiarize himself with our modern ways and facilities. Whatever I can do to support his effective leadership, at any cost, I pledge myself to do.”
+
+===Chinese===
+可比我更先摸到议事会情绪的正是哈特，他还越过了这情绪，望进了将来。
+
+他从坐着的那截树干上站起身来。
+
+“就这么定了，”他环视一圈说。“这事要来，我早觉出来有些日子了。我确信议事会同我一样看：我们中间有这么一个人，比我更有本事执掌怀俄明帮——尽管他有个短处，熟悉我们这些现代法子和设施的时日还太短。凡是有助于他有力领导的，要我做什么我就做什么，不惜任何代价，我在此立誓。”
+
+===Original===
+As he concluded, he advanced to where I stood, and taking from his head the green-crested helmet that constituted his badge of office, to my surprise he placed it in my mechanically extended hand.
+
+The roar of approval that went up from the Council members left me dazed. Somebody ultrophoned the news to the rest of the Gang, and even though the earflaps of my helmet were turned up, I could hear the cheers with which my invisible followers greeted me, from near and distant hillsides, camps and plants.
+
+My first move was to make sure that the Phone Boss, in communicating this news to the members of the Gang, had not rebroadcast my talk nor mentioned my plan of shifting the attack from the Bad Bloods to the Sinsings. I was relieved by his assurance that he had not, for it would have wrecked the whole plan. Everything depended upon our ability to surprise the Sinsings.
+
+===Chinese===
+他一说完，便走到我站的地方，从头上摘下那顶绿缨盔——那是他职位的标记——出我意料地放进了我机械伸出的手里。
+
+议事会众人轰然喝彩，震得我发懵。有人用超波电话把消息传给全帮，尽管我头盔的护耳还翻着，我仍听得见那些看不见的追随者从远近山坡、营地和工厂里向我发出的欢呼。
+
+我头一件事，是查问电话头领（Phone Boss）向全帮传达这消息时，有没有转播我的讲话，有没有提到我把攻击从劣血帮转向辛辛帮的计划。他保证没有，我这才放了心，否则全盘计划就砸了。一切都系于我们能否打辛辛帮一个措手不及。
+
+===Original===
+So I pledged the Council and my companions to secrecy, and allowed it to be believed that we were about to take to the air and the trees against the Bad Bloods.
+
+That outfit must have been badly scared, the way they were “burning” the ether with ultrophone alibis and propaganda for the benefit of the more distant gangs. It was their old game, and the only method by which they had avoided extermination long ago from their immediate neighbors﻿—these appeals to the spirit of American brotherhood, addressed to gangs too far away to have had the sort of experience with them that had fallen to our lot.
+
+I chuckled. Here was another good reason for the shift in my plans. Were we actually to undertake the exterminations of the Bad Bloods at once, it would have been a hard job to convince some of the gangs that we had not been precipitate and unjustified. Jealousies and prejudices existed. There were gangs which would give the benefit of the doubt to the Bad Bloods, rather than to ourselves, and the issue was now hopelessly beclouded with the clever lies that were being broadcast in an unceasing stream.
+
+===Chinese===
+于是我让议事会和同伴们立誓保密，听任大家相信，我们就要上天入林去打劣血帮。
+
+那一伙想必吓破了胆，瞧他们把超波电波“烧”得那个热闹，净是辩白和宣传，说给远处的帮听。这是他们的老把戏，也是他们至今没被近邻剿绝的唯一法子——这些对美国手足之情的呼吁，专冲着那些隔得太远、不曾像我们这样领教过他们的帮发。
+
+我暗暗好笑。这是我改计划的又一层好理由。倘若当真立刻动手剿灭劣血帮，要说服某些帮相信我们并非鲁莽失当，只怕难了。忌妒和偏见是有的。有的帮宁可把存疑的利益让给劣血帮，也不让给我们，而如今，那一股不歇气的巧妙谎言，已经把是非搅得一塌糊涂。
+
+===Original===
+But the extermination of the Sinsings would be another thing. In the first place, there would be no warning of our action until it was all over, I hoped. In the second place, we would have indisputable proof, in the form of their rep-ray ships and other paraphernalia, of their traffic with the Hans; and the state of American prejudice, at the time of which I write held trafficking with the Hans a far more heinous thing than even a vicious gang feud.
+
+I called an executive session of the Council at once. I wanted to inventory our military resources.
+
+===Chinese===
+可剿灭辛辛帮就另当别论。第一，但愿在我们事毕之前，谁也得不着风声。第二，我们有无可辩驳的铁证——他们的斥力船和其他家伙什——证明他们同汉人的勾当；而在我写作的那个时候，美国人的公论，把通汉看作比最凶残的帮派仇杀还要重得多的罪。
+
+我立即召集议事会开执行会议。我要盘点我们的军力家底。
+
+===Original===
+I created a new office on the spot, that of “Control Boss,” and appointed Ned Garlin to the post, turning over his former responsibility as Plants Boss to his assistant. I needed someone, I felt, to tie in the records of the various functional activities of the campaign, and take over from me the task of keeping the records of them up to the minute.
+
+I received reports from the bosses of the ultrophone unit, and those of food, transportation, fighting gear, chemistry, electronic activity and electrophone intelligence, ultroscopes, air patrol and contact guard.
+
+My ideas for the campaign, of course, were somewhat tinged with my 20th century experience, and I found myself faced with the task of working out a staff organization that was a composite of the best and most easily applied principles of business and military efficiency, as I knew them from the viewpoint of immediate practicality.
+
+===Chinese===
+我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时刻保持到最新。
+
+我听取了超波电话单位以及粮秣、运输、作战装备、化学、电子活动与电波情报、超波镜、空巡和交界哨各位头领的报告。
+
+我这场战役的构想，自然染着些我 20 世纪经验的色彩。我发觉自己面对的任务，是搭起一套参谋组织，把我所知的商业效率与军事效率中最精当、最易行的原则熔于一炉——从眼前的实用出发。
+
+===Original===
+What I wanted was an organization that would be specialized, functionally, not as that indicated above, but from the angles of: intelligence as to the Sinsings’ activities; intelligence as to Han activities; perfection of communication with my own units; cooperation of field command; and perfect mobilization of emergency supplies and resources.
+
+It took several hours of hard work with the Council to map out the plan. First we assigned functional experts and equipment to each “Division” in accordance with its needs. Then these in turn were reassigned by the new Division Bosses to the Field Commands as needed, or as Independent or Headquarters Units. The two intelligence divisions were named the White and the Yellow, indicating that one specialized on the American enemy and the other on the Mongolians.
+
+The division in charge of our own communications, the assignment of ultrophone frequencies and strengths, and the maintenance of operators and equipment, I called “Communications.”
+
+===Chinese===
+我要的不是上面那种按职能分工的组织，而是从这几个角度专门化的：对辛辛帮活动的情报；对汉人活动的情报；同我各部通讯的完善；战场指挥的协同；还有紧急补给和资源的完美动员。
+
+同议事会苦干了几个钟头，才把方案划出来。我们先按各“师”的需要，把职能专家和装备分派下去。再由新任的各位师长头领按需转派到各战场指挥之下，或编为独立单位、直属单位。两个情报师定名白队和黄队，标明一个专对美国人这边的敌人，一个专对蒙古人。
+
+掌管我们自家通讯、分派超波电话频率与功率、维护报务员和装备的那个师，我称之为“通讯”师。
+
+===Original===
+I named Bill Hearn to the post of Field Boss, in charge of the main or undetached fighting units, and to the Resources Division, I assigned all responsibility for what few aircraft we had; and all transportation and supply problems, I assigned to “Resources.” The functional bosses stayed with this division.
+
+We finally completed our organization with the assignment of liaison representatives among the various divisions as needed.
+
+Thus I had a “Headquarters Staff” composed of the Division Bosses who reported directly to Ned Garlin as Control Boss, or to Wilma as my personal assistant. And each of the Division Bosses had a small staff of his own.
+
+===Chinese===
+我任比尔·赫恩为战地头领（Field Boss），统辖主力即未分遣的作战单位；至于资源师（Resources Division），我们把仅有的那几架飞行器全归它负责；一切运输补给问题，也归“资源”。各职能头领都随这个师。
+
+最后，我们按需在各师之间派驻联络代表，组织才算搭齐。
+
+这样，我有了由各师长头领组成的“总部参谋”，他们直接向管制头领内德·加林汇报，或向我的私人助理威尔玛汇报。每位师长头领自己又各有一小套班子。
+
+===Original===
+In the final summing up of our personnel and resources, I found we had roughly a thousand “troops,” of whom some three hundred and fifty were, in what I called the Service Divisions, the rest being in Bill Hearn’s Field Division. This latter number, however, was cut down somewhat by the assignment of numerous small units to detached service. Altogether, the actual available fighting force, I figured, would number about five hundred, by the time we actually went into action.
+
+We had only six small swoopers, but I had an ingenious plan in my mind, as the result of our little raid on Nu-yok, that would make this sufficient, since the reserves of inertron blocks were larger than I expected to find them. The Resources Division, by packing its supply cases a bit tight, or by slipping in extra blocks of inertron, was able to reduce each to a weight of a few ounces. These easily could be floated and towed by the swoopers in any quantity. Hitched to ultron lines, it would be a virtual impossibility for them to break loose.
+
+The entire personnel, of course, was supplied with jumpers, and if each man and girl was careful to adjust balances properly, the entire number could also be towed along through the air, grasping wires of ultron, swinging below the swoopers, or stringing out behind them.
+
+===Chinese===
+最后清点人员和家底，我们约有千名“兵员”，其中约三百五十人在我所谓的服务师里，其余在比尔·赫恩的战地师。不过这后一个数目，因为派出了许多小队去执行分遣任务，又削去了一些。我盘算，到真正开打时，实际可用的战斗兵力约五百。
+
+我们只有六艘小俯冲艇，但我心里有个巧妙计划——那是我们那趟纽-约小突袭的成果——足以把这六艘用够，因为因纳特隆块的储备比我想象的多。资源师把补给箱装得紧一点，或者再塞进几块因纳特隆，便能把每箱减到几盎司重。这些箱子要多少都能轻而易举地浮起，由俯冲艇拖走。拴在乌尔特隆线上，它们想脱开都难。
+
+全体人员自然都配了跳跃带，只要每个男女把平衡调得当，全体都可以由俯冲艇牵着在空中拖走：手握乌尔特隆线，悬在艇下摆荡，或一串串缀在艇后。
+
+===Original===
+There would be nothing tiring about this, because the strain would be no greater than that of carrying a one or two pound weight in the hand, except for air friction at high speeds. But to make doubly sure that we should lose none of our personnel, I gave strict orders that the belts and tow lines should be equipped with rings and hooks.
+
+So great was the efficiency of the fundamental organization and discipline of the Gang, that we got under way at nightfall.
+
+One by one the swoopers eased into the air, each followed by its long train or “kite-tail” of humanity and supply cases hanging lightly from its tow line. For convenience, the tow lines were made of an alloy of ultron which, unlike the metal itself, is visible.
+
+===Chinese===
+这毫不费力，因为那点吃力不过相当于手里提着一两磅重的东西，只有高速时的空气摩擦例外。但为确保一个人员也不丢失，我严令腰带和拖线一律配上环和钩。
+
+全帮基层组织和纪律的效率竟这样高，入夜我们就出发了。
+
+俯冲艇一艘接一艘轻轻升空，各拖着一长列轻轻挂在拖线上的“风筝尾”——人员和补给箱。为方便起见，拖线用乌尔特隆合金制成——同那种金属本身不一样，合金是看得见的。
+
+===Original===
+At first these “tails” hung downward, but as the ships swung into formation and headed eastward toward the Bad Blood territory, gathering speed, they began to string out behind. And swinging low from each ship on heavily weighted lines, ultroscope, ultrophone, and straight-vision observers keenly scanned the countryside, while intelligence men in the swoopers above bent over their instrument boards and viewplates.
+
+Leaving Control Boss Ned Garlin temporarily in charge of affairs, Wilma and I dropped a weighted line from our ship, and slid down about halfway to the under lookouts, that is to say, about a thousand feet. The sensation of floating swiftly through the air like this, in the absolute security of one’s confidence in the inertron belt, was one of never-ending delight to me.
+
+We reascended into the swooper as the expedition approached the territory of the Bad Bloods, and directed the preparations for the bombardment. It was part of my plan to appear to carry out the attack as originally planned.
+
+===Chinese===
+起初这些“尾巴”垂在下面，可等各艇摆开队形、转向东面的劣血帮地界、越飞越快时，尾巴便在艇后拉直了。每艘艇下，观察员顺着加重的垂线低低荡着，用超波镜、超波电话和直视眼仔细扫视乡野，上面俯冲艇里的情报员则俯在仪表板和视屏前。
+
+我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到下面了望哨那一层——也就是说，约一千英尺的高处。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
+
+船队临近劣血帮地界时，我们升回俯冲艇，指挥轰击的准备。我的计划里有一环：要装作照原计划发动那场攻击。
+
+===Original===
+About fifteen miles from their camps our ships came to a halt and maintained their positions for a while with the idling blasts of their rocket motors, to give the ultroscope operators a chance to make a thorough examination of the territory below us, for it was very important that this next step in our program should be carried out with all secrecy.
+
+At length they reported the ground below us entirely clear of any appearance of human occupation, and a gun unit of long-range specialists was lowered with a dozen rocket-guns, equipped with special automatic devices that the Resources Division had developed at my request, a few hours before our departure. These were aiming and timing devices. After calculating the range, elevation and rocket charges carefully, the guns were left, concealed in a ravine, and the men were hauled up into the ship again. At the predetermined hour, those unmanned rocket-guns would begin automatically to bombard the Bad Bloods’ hillsides, shifting their aim and elevation slightly with each shot, as did many of our artillery pieces in the First World War.
+
+In the meantime, we turned south about twenty miles, and grounded, waiting for the bombardment to begin before we attempted to sneak across the Han ship lane. I was relying for security on the distraction that the bombardment might furnish the Han observers.
+
+===Chinese===
+离他们的营还有约十五英里，我们的船便停住，靠火箭发动机空转的喷流保持了一阵阵位，好让超波镜操作员把我们脚下的地界细细查验一遍，因为我们计划的下一步，务须瞒过一切人耳目。
+
+末了他们报告，脚下地面绝无人居的迹象。一支远程炮专家的炮组便吊了下去，带着十二杆火箭枪，装上了资源师应我之请、在出发前几小时赶出来的特殊自动装置。那是瞄准和定时装置。仔细算好射程、射角和装药之后，炮被留下，藏在一道冲沟里，人又拽回船上。到了预定时刻，这些无人火箭枪便会自动开始轰击劣血帮的山坡，每发一炮便把瞄准和射角微微挪动一下，就像第一次世界大战里我们的许多炮那样。
+
+与此同时，我们向南转了约二十英里，落地隐蔽，等轰击开始，再设法偷渡汉人的船路。我们的安全，指望的是那场轰击能给汉人观察员带去的分心。
+
+===Original===
+It was tense work waiting, but the affair went through as planned, our squadron drifting across the route high enough to enable the ships’ tails of troops and supply cases to clear the ground.
+
+In crossing the second ship route, out along the Beaches of Jersey, we were not so successful in escaping observation. A Han ship came speeding along at a very low elevation. We caught it on our electronic location and direction finders, and also located it with our ultroscopes, but it came so fast and so low that I thought it best to remain where we had grounded the second time, and lie quiet, rather than get under way and cross in front of it.
+
+The point was this. While the Hans had no such devices as our ultroscopes, with which we could see in the dark (within certain limitations of course), and their electronic instruments would be virtually useless in uncovering our presence, since all but natural electronic activities were carefully eliminated from our apparatus, except electrophone receivers (which are not easily spotted), the Hans did have some very highly sensitive sound devices which operated with great efficiency in calm weather, so far as sounds emanating from the air were concerned. But the “ground roar” greatly confused their use of these instruments in the location of specific sounds floating up from the surface of the earth.
+
+===Chinese===
+等候难熬，但事情按计划过了关。我们的分舰队飘过航线，高度足以让艇后那串人员和补给箱离得开地面。
+
+可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在 我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
+
+道理在这里。汉人没有我们超波镜那样的东西（我们靠它能在黑暗中看见，当然有一定限度）；他们的电子仪器也几乎探不着我们的行踪，因为我们的装备里，一切非天然的电子活动都被小心剔除了，只有电波接收器例外（这玩意不容易被察觉）。可汉人确有一些极灵敏的声响装置，天气平静时，对发自空中的声响效率极高。但“地面轰响”大大搅乱了它们，使它们定不准从地面浮上来的具体声响。
+
+===Original===
+This ship must have caught some slight noise of ours, however, in its sensitive instruments, for we heard its electronic devices go into play, and picked up the routine report of the noise to its Base Ship Commander. But from the nature of the conversation, I judged they had not identified it, and were, in fact, more curious about the detonations they were picking up now from the Bad Blood lands some sixty miles or so to the west.
+
+Immediately after this ship had shot by, we took the air again, and following much the same route that I had taken the previous night, climbed in a long semicircle out over the ocean, swung toward the north and finally the west. We set our course, however, for the Sinsings’ land north of Nu-yok, instead of for the city itself.
+
+===Chinese===
+不过这艘船的灵敏仪器想必还是捕到了我们的一点声息，因为我们听见它的电子装置开了工，还截获了它向母舰司令例行上报声响的报告。但从谈话的性质判断，他们没有辨明那是什么，实际上，倒是对他们这时从西面约六十英里外劣血帮地界收到的爆炸声更好奇。
+
+这艘船一掠过去，我们立刻升空，沿着同我前一夜所走大体相同的路线，在大洋上空盘出一个长长的半圆，转向北，最后转向西。只是我们定的航向，是纽-约以北的辛辛帮地界，不是那座城本身。
+
+## XII The Finger of Doom / XII 末日之指
+
+===Original===
+As we crossed the Hudson River, a few miles north of the city, we dropped several units of the Yellow Intelligence Division, with full instrumental equipment. Their apparatus cases were nicely balanced at only a few ounces weight each, and the men used their chute capes to ease their drops.
+
+We recrossed the river a little distance above and began dropping White Intelligence units and a few long and short range gun units. Then we held our position until we began to get reports. Gradually we ringed the territory of the Sinsings, our observation units working busily and patiently at their locators and scopes, both aloft and aground, until Garlin finally turned to me with the remark:
+
+“The map circle is complete now, Boss. We’ve got clear locations all the way around them.”
+
+===Chinese===
+我们在城市以北几英里处渡过哈德逊河时，投下了黄队情报部（Yellow Intelligence Division）的几个小队，携带全套仪器。他们的仪器箱平衡得极好，每只不过几盎司重，队员们用降落披风（chute cape）减缓下降。
+
+我们在上游不远处再度渡河，开始投放白队情报部（White Intelligence Division）的小队和若干远程、近程炮组。随后我们据守阵位，静候报告。渐渐地，我们把辛辛帮（Sinsings）的地界围了一圈，我们空中和地面的观测小队在定位仪和观测镜前忙碌而耐心地工作，直到加林（Garlin）终于转向我说：
+
+“地图上的圆环合拢了，头领。他们四周的净空位置，我们全拿到了。”
+
+===Original===
+“Let me see it,” I replied, and studied the illuminated viewplate map, with its little overlapping circles of light that indicated spots proved clear of the enemy by ultroscopic observation.
+
+I nodded to Bill Hearn. “Go ahead now, Hearn,” I said, “and place your barrage men.”
+
+He spoke into his ultrophone, and three of the ships began to glide in a wide ring around the enemy territory. Every few seconds, at the word from his Unit Boss, a gunner would drop off the wire, and slipping the clasp of his chute cape, drift down into the darkness below.
+
+===Chinese===
+“给我看，”我答道，随即细看那幅发光的视屏地图，上面一个个微微重叠的光圈，标示着业经超波镜观测证实无敌踪的各处地点。
+
+我同比尔·赫恩点了点头。“动手吧，赫恩，”我说，“把你的弹幕手部署下去。”
+
+他对着超波电话下令，三艘船开始沿敌界外围一个巨大的圆环滑行。每隔几秒，随着他手下单位头领（Unit Boss）一声令下，便有一名炮手从线上脱手下落，解开降落披风的搭扣，飘进下面的黑暗里。
+
+===Original===
+Bill formed two lines, parallel to and facing the river, and enclosing the entire territory of the enemy between them. Above and below, straddling the river, were two defensive lines. These latter were merely to hold their positions. The others were to close in toward each other, pushing a high-explosive barrage five miles ahead of them. When the two barrages met, both lines were to switch to short-vision-range barrage and continue to close in on any of the enemy who might have drifted through the previous curtain of fire.
+
+In the meantime Bill kept his reserves, a picked corps of a hundred men (the same that had accompanied Hart and myself in our fight with the Han squadron) in the air, divided about equally among the “kite-tails” of four ships.
+
+A final roll call, by units, companies, divisions and functions, established the fact that all our forces were in position. No Han activity was reported, and no Han broadcasts indicated any suspicion of our expedition. Nor was there any indication that the Sinsings had any knowledge of the fate in store for them. The idling of rep-ray generators was reported from the center of their camp, obviously those of the ships the Hans had given them﻿—the price of their treason to their race.
+
+===Chinese===
+比尔布下两道战线，与河平行、面河而立，把敌人的全部地界夹在中间。上下游各有一道跨河的防御线。后两道只须守住阵位。前两道则要彼此对进，将一道高爆弹幕推在身前五英里处。等两道弹幕相遇，两线便改用短视距弹幕，继续向漏过先前火幕的任何敌人收拢。
+
+与此同时，比尔把预备队——百名精选战士（即先前随哈特和我同汉人分舰队交战的那批人）——留在空中，大致均分在四艘船的“风筝尾”（kite-tail）上。
+
+最后按单位、连队、师和职能逐一点名，查明我们全部兵力业已就位。没有报告汉人活动，汉人的广播也无任何察觉此行的迹象。辛辛帮对他们行将临头的命运也似乎一无所知。他们营地中央报来了斥力机空转的信号，那些显然是汉人送给他们的船——他们出卖种族的价钱。
+
+===Original===
+Again I gave the word, and Hearn passed on the order to his subordinates.
+
+Far below us, and several miles to the right and left, the two barrage lines made their appearance. From the great height to which we had risen, they appeared like lines of brilliant, winking lights, and the detonations were muffled by the distances into a sort of rumbling, distant thunder. Hearn and his assistants were very busy: measuring, calculating, and snapping out ultrophone orders to unit commanders that resulted in the straightening of lines and the closing of gaps in the barrage.
+
+The White Division Boss reported the utmost confusion in the Sinsing organization. They were, as might be expected, an inefficient, loosely disciplined gang, and repeated broadcasts for help to neighboring gangs. Ignoring the fact that the Mongolians had not used explosives for many generations, they nevertheless jumped at the conclusion that they were being raided by the Hans. Their frantic broadcasts persisted in this thought, despite the nervous electrophonic inquiries of the Hans themselves, to whom the sound of the battle was evidently audible, and who were trying to locate the trouble.
+
+===Chinese===
+我再次下令，赫恩把命令传给部下。
+
+深深在我们脚下、左右各数英里处，两道弹幕线出现了。从我们升起的高处看去，它们像两串明亮的、眨动的灯火，爆炸声被距离捂成了滚滚的远雷。赫恩和他的助手们忙得不可开交：测量、计算，对着超波电话向各单位指挥厉声下达一道道指令，把战线拉直、把弹幕的缺口填上。
+
+白队头领报告，辛辛帮的组织里乱作一团。不出所料，他们是个效率低下、纪律涣散的帮，一再向邻帮广播求救。他们全不理会蒙古人已有多少代人不用炸药这一事实，一口咬定是汉人来剿他们了。任凭汉人自己发来电波的紧张询问——战斗的声响他们显然听得见，正想弄明祸端何在——那些声嘶力竭的广播仍咬定这一条不放。
+
+===Original===
+At this point, the swooper I had sent south toward the city went into action as a diversion, to keep the Hans at home. Its “kite-tail” loaded with long-range gunners, using the most highly explosive rockets we had, hung invisible in the darkness of the sky and bombarded the city from a distance of about five miles. With an entire city to shoot at, and the object of creating as much commotion therein as possible, regardless of actual damage, the gunners had no difficulty in hitting the mark. I could see the glow of the city and the stabbing flashes of exploding rockets. In the end, the Hans, uncertain as to what was going on, fell back on a defensive policy, and shot their “hell cylinder,” or wall of upturned disintegrator rays into operation. That, of course, ended our bombardment of them. The rays were a perfect defense, disintegrating our rockets as they were reached.
+
+If they had not sent out ships before turning on the rays, and if they had none within sufficient radius already in the air, all would be well.
+
+===Chinese===
+这时，我先前派往南面城市方向的那艘俯冲艇（swooper）作为佯动出手了，好把汉人钉在城里。它的“风筝尾”载满远程炮手，用我们威力最大的高爆火箭弹，隐在夜空里看不见，从约五英里外轰击那座城。目标是整整一座城，要的就是尽量闹出大乱子而不管实际毁伤，炮手们弹弹不落空。我望得见城市的光焰和火箭爆炸的刺目闪光。到头来，汉人摸不清状况，退而取守势，开动了他们的“地狱圆筒”，即向上竖起的裂解射线之墙。这一下自然终结了我们对他们的轰击。那道射线是完美的防御，我们的火箭一挨着便被分解。
+
+只要他们在开动射线之前没有放出船，也没有已经在空中的船处在足够的半径之内，那就万事大吉。
+
+===Original===
+I queried Garlin on this, but he assured me Yellow Intelligence reported no indications of Han ships nearer than 800 miles. This would probably give us a free hand for a while, since most of their instruments recorded only imperfectly or not at all, through the death wall.
+
+Requisitioning one of the viewplates of the headquarters ship, and the services of an expert operator, I instructed him to focus on our lines below. I wanted a closeup of the men in action.
+
+He began to manipulate his controls and chaotic shadows moved rapidly across the plate, fading in and out of focus, until he reached an adjustment that gave me a picture of the forest floor, apparently 100 feet wide, with the intervening branches and foliage of the trees appearing like shadows that melted into reality a few feet above the ground.
+
+===Chinese===
+这一点我问了加林，他向我保证，黄队情报部报告，800 英里以内没有任何汉船的迹象。这多半能让我们放手干上一阵子，因为隔着那道死亡之墙，他们的多数仪器只能残缺地记录，或者干脆记录不到。
+
+我调用了旗舰的一块视屏和一名熟练操作员，吩咐他把焦距对准我们下方的战线。我要看战斗中士兵们的特写。
+
+他拨弄控制器，视屏上一片乱影疾掠而过，忽虚忽实，直到他调到一个刻度，给了我一幅林间地面的画面——显然宽约 100 英尺——当中隔着的树枝树叶，看上去像在离地几英尺处化入实景的暗影。
+
+===Original===
+I watched one man setting up his long-gun with skillful speed. His lips pursed slightly as though he were whistling, as he adjusted the tall tripod on which the long tube was balanced. Swiftly he twirled the knobs controlling the aim and elevation of his piece. Then, lifting a belt of ammunition from the big box, which itself looked heavy enough to break down the spindly tripod, he inserted the end of it in the lock of his tube and touched the proper combination of buttons.
+
+Then he stepped aside, and occupied himself with peering carefully through the trees ahead. Not even a tremor shook the tube, but I knew that at intervals of something less than a second, it was discharging small projectiles which, traveling under their own continuously reduced power, were arching into the air, to fall precisely five miles ahead and explode with the force of eight-inch shells, such as we used in the First World War.
+
+Another gunner, fifty feet to the right of him, waved a hand and called out something to him. Then, picking up his own tube and tripod, he gauged the distance between the trees ahead of him, and the height of their lowest branches, and bending forward a bit, flexed his muscles and leaped lightly, some twenty-five feet. Another leap took him another twenty feet or so, where he began to set up his piece.
+
+===Chinese===
+我看见一名战士正以娴熟的手速架设长枪。他一面调平衡着长枪管的那副高高的三脚架，嘴唇微微撮起，仿佛在吹口哨。他飞快地捻动着控制瞄准和射角的旋钮。随后从大箱子里拎起一条弹链——那箱子本身看着就重得足以压垮细瘦的三脚架——把弹链头插进枪管的锁扣，按对了那几个钮的组合。
+
+然后他退到一旁，专心朝前面的树林里瞭望。枪管连一丝颤动都没有，可我知道，每隔不到一秒，它便射出一枚枚小弹，弹体靠自身不断递减的动力飞行，在空中划出弧线，不多不少落在前方五英里处，以第一次世界大战时我们那种八英寸炮弹的威力炸开。
+
+他右方五十英尺外的另一名炮手朝他挥了下手，喊了句什么。随后那炮手提起自己的枪管和三脚架，目测了一下前方树木的间距和最低枝的高度，微微前俯，绷起肌肉，轻轻一跃，约有二十五英尺。再一跃又是二十英尺上下，到了地方便开始架炮。
+
+===Original===
+I ordered my observer then to switch to the barrage itself. He got a close focus on it, but this showed little except a continuous series of blinding flashes, which, from the viewplate, lit up the entire interior of the ship. An eight-hundred-foot focus proved better. I had thought that some of our French and American artillery of the 20th century had achieved the ultimate in mathematical precision of fire, but I had never seen anything to equal the accuracy of that line of terrific explosions as it moved steadily forward, mowing down trees as a scythe cuts grass (or used to 500 years ago), literally churning up the earth and the splintered, blasted remains of the forest giants, to a depth of from ten to twenty feet.
+
+By now the two curtains of fire were nearing each other, lines of vibrant, shimmering, continuous, brilliant destruction, inevitably squeezing the panic-stricken Sinsings between them.
+
+===Chinese===
+我命观测员把镜头切到弹幕本身。他调到近焦，可除了接连不断、耀人眼目的闪光，几乎什么也看不见——那闪光从视屏上照亮了整个船舱内部。八百英尺的焦距就好多了。我原以为 20 世纪我们法国和美国的某些炮兵已把火力数学精度练到了极致，可我从没见过能同那道可怕爆炸之线的准确相比的东西——它稳步前移，像镰刀割草一般（或者说 500 年前镰刀割草那样）伐倒树木，当真把大地连同森林巨木炸裂的残骸搅翻了一遍，深达十到二十英尺。
+
+这时两道火幕已彼此逼近，那是两线颤动的、灼灼生辉的、连绵不断的煌煌毁灭，无可抗拒地把吓得魂飞魄散的辛辛帮夹在当中。
+
+===Original===
+Even as I watched, a group of them, who had been making a futile effort to get their three rep-ray machines into the air, abandoned their efforts, and rushed forth into the milling mob.
+
+I queried the Control Boss sharply on the futility of this attempt of theirs, and learned that the Hans, apparently in doubt as to what was going on, had continued to “play safe,” and broken off their power broadcast, after ordering all their own ships east of the Alleghenies to the ground, for fear these ships they had traded to the Sinsings might be used against them.
+
+Again I turned to my viewplate, which was still focused on the central section of the Sinsing works. The confusion of the traitors was entirely that of fear, for our barrage had not yet reached them.
+
+===Chinese===
+就在我观望的当儿，他们中有一伙人，原本还在徒劳地想把三台斥力机弄上天，这时彻底撒手，一头扎进乱作一团的人群里。
+
+我厉声询问管制头领（Control Boss），他们这番尝试何以如此徒劳，这才知道：汉人显然摸不清出了什么事，继续“求稳行事”，切断了电力播送，还命令他们自己在阿勒格尼山以东的所有船只落地，生怕这些卖给辛辛帮的船反过来打他们。
+
+我再转向我的视屏，它仍对准辛辛帮工场的中央地段。叛徒们乱的全然是恐惧，因为我们的弹幕还没有打到他们。
+
+===Original===
+Some of them set up their long-guns and fired at random over the barrage line, then gave it up. They realized that they had no target to shoot at, no way of knowing whether our gunners were a few hundred feet or several miles beyond it.
+
+Their ultrophone men, of whom they did not have many, stood around in tense attitudes, their helmet phones strapped around their ears, nervously fingering the tuning controls at their belts. Unquestionably they must have located some of our frequencies, and overheard many of our reports and orders. But they were confused and disorganized. If they had an Ultrophone Boss they evidently were not reporting to him in an organized way.
+
+They were beginning to draw back now before our advancing fire. With intermittent desperation, they began to shoot over our barrage again, and the explosions of their rockets flashed at widely scattered points beyond. A few took distance “pot shots.”
+
+===Chinese===
+有几个架起长枪，朝弹幕线上方乱打了一气，随即作罢。他们明白没有目标可打，也无法知道我们的炮手是在线外几百英尺，还是几英里。
+
+他们的超波电话员——这种人他们不多——紧绷着站在四周，头盔耳机箍在耳上，神经质地捻着腰间的调谐旋钮。毫无疑问，他们必定找到了我们的几个频率，窃听到了我们的许多报告和命令。可他们又乱又散。就算有个超波电话头领，他们显然也没有在有条不紊地向他报告。
+
+这时他们开始在我们的进逼火力前退却。他们一阵绝望一阵歇，又朝我们的弹幕上方开起火来，他们的火箭在远处四下里炸出闪光。有几个打起了远距离的“冷枪”。
+
+===Original===
+Oddly enough it was our own forces that suffered the first casualties in the battle. Some of these distance shots by chance registered hits, while our men were under strict orders not to exceed their barrage distances.
+
+Seen upon the ultroscope viewplate, the battle looked as though it were being fought in daylight, perhaps on a cloudy day, while the explosions of the rockets appeared as flashes of extra brilliance.
+
+The two barrage lines were not more than five hundred feet apart when the Sinsings resorted to tactics we had not foreseen. We noticed first that they began to lighten themselves by throwing away extra equipment. A few of them in their excitement threw away too much, and shot suddenly into the air. Then a scattering few floated up gently, followed by increasing numbers, while still others, preserving a weight balance, jumped toward the closing barrages and leaped high, hoping to clear them. Some succeeded. We saw others blown about like leaves in a windstorm, to crumple and drift slowly down, or else to fall into the barrage, their belts blown from their bodies.
+
+===Chinese===
+说来奇怪，这场战斗中最先伤亡的倒是我们自己的部队。有几发远射碰巧命中，而我们的战士却奉有严令，不得超过弹幕距离。
+
+在超波镜视屏上看，这场仗像是在白昼里打的，也许是个阴天，火箭的爆炸则显得格外明亮。
+
+两道弹幕线相距已不足五百英尺，这时辛辛帮使出了我们不曾料到的一招。我们先注意到他们开始抛掉多余的装备，给自己减重。有几个情急之下抛得太多，猛地射上了天。接着零零星星有人轻轻浮起，越浮越多，另一些人则保持着重量平衡，朝合拢来的弹幕跳去，高高跃起，指望越过火幕。有几个成功了。我们看见另一些人像风暴里的落叶一般被炸得四散，或蜷缩着缓缓飘落，或干脆栽进弹幕，腰带都被炸离了身体。
+
+===Original===
+However, it was not part of our plan to allow a single one of them to escape and find his way to the Hans. I quickly passed the word to Bill Hearn to have the alternate men in his line raise their barrages and heard him bark out a mathematical formula to the Unit Bosses.
+
+We backed off our ships as the explosions climbed into the air in stagger formation until they reached a height of three miles. I don’t believe any of the Sinsings who tried to float away to freedom succeeded.
+
+But we did know later, that a few who leaped the barrage got away and ultimately reached Nu-yok.
+
+===Chinese===
+然而，放走一个、让他逃到汉人那里去，不在我们的计划之内。我当即传话给比尔·赫恩，叫他把线上隔一的人升高弹幕，只听他朝各单位头领吼出一道数学公式。
+
+爆炸以梯次队形节节爬高，直上三英里，我们随之后撤了船。我不信任何想浮出去逃命的辛辛帮徒得了手。
+
+但后来我们确实知道，有几个跳过弹幕的逃脱了，最终到了纽-约。
+
+===Original===
+It was those who managed to jump the barrage who gave us the most trouble. With half of our long-guns turned aloft, I foresaw we would not have enough to establish successive ground barrages and so ordered the barrage back two miles, from which positions our “curtains” began to close in again, this time, however, gauged to explode, not on contact, but thirty feet in the air. This left little chance for the Sinsings to leap either over or under it.
+
+Gradually, the two barrages approached each other until they finally met, and in the grey dawn the battle ended.
+
+Our own casualties amounted to forty-seven men in the ground forces, eighteen of whom had been slain in hand to hand fighting with the few of the enemy who managed to reach our lines, and sixty-two in the crew and “kite-tail” force of swooper No. 4, which had been located by one of the enemy’s ultroscopes and brought down with long-gun fire.
+
+===Chinese===
+给我们惹最多麻烦的，正是那些跳过弹幕的人。我们的长枪已有一半转向天上，我预见再没有足够的枪去布设接续的地面弹幕，便下令弹幕后撤两英里，从那些阵位上，我们的“火幕”重新开始合拢，只是这一次校定的是在离地三十英尺的空中爆炸，而不是触物即炸。这样，辛辛帮就几乎没有机会从火幕上头或底下跳过去了。
+
+两道弹幕渐渐相逼，终于合到一处，灰蒙蒙的晨光里，战斗结束了。
+
+我们自己的伤亡是：地面部队四十七人，其中十八人死于同少数冲到我们阵前的敌人的白刃战中；还有 4 号俯冲艇的艇员和“风筝尾”部队六十二人——该艇被敌人的一具超波镜定位，遭长枪火力击落。
+
+===Original===
+Since nearly every member of the Sinsing Gang had, so far as we knew, been killed, we considered the raid a great success.
+
+It had, however, a far greater significance than this. To all of us who took part in the expedition, the effectiveness of our barrage tactics definitely established a confidence in our ability to overcome the Hans.
+
+As I pointed out to Wilma:
+
+===Chinese===
+据我们所知，辛辛帮几乎人人被杀，我们便认为这场突袭大获成功。
+
+但它还有远大于此的意义。对参加此行的我们每个人来说，弹幕战术的效力确凿地立起了一种信心：我们有能力打垮汉人。
+
+正如我对威尔玛指出的：
+
+===Original===
+“It has been my belief all along, dear, that the American explosive rocket is a far more efficient weapon than the disintegrator ray of the Hans, once we can train all our gangs to use it systematically and in coordinated fashion. As a weapon in the hands of a single individual, shooting at a mark in direct line of vision, the rocket-gun is inferior in destructive power to the dis-ray, except as its range may be a little greater. The trouble is that to date it has been used only as we used our rifles and shot guns in the 20th century. The possibilities of its use as artillery, in laying barrages that advance along the ground, or climb into the air, are tremendous.
+
+“The dis-ray inevitably reveals its source of emanation. The rocket-gun does not. The dis-ray can reach its target only in a straight line. The rocket may be made to travel in an arc, over intervening obstacles, to an unseen target.
+
+“Nor must we forget that our ultronists now are promising us a perfect shield against the dis-ray in inertron.”
+
+===Chinese===
+“亲爱的，我一向相信：美国的高爆火箭，一旦能训练我们所有的帮系统地、协同地使用，就是一件远比汉人裂解射线有效的武器。作为单兵手中的武器，对着视线内的目标直射，火箭枪的破坏力不如裂解射线，只是射程或许略远些。问题是迄今为止，它的用法还只相当于我们 20 世纪用步枪和鸟枪。而把它当炮兵用——铺出沿地面推进或升上空中的弹幕——其前途不可限量。
+
+“裂解射线必然暴露它的发射源。火箭枪不会。裂解射线只能走直线到达目标。火箭却可以走弧线，越过中间的障碍，打看不见的目标。
+
+“还有一条不能忘：我们的乌尔特隆学者如今已许诺，用因纳特隆造出对付裂解射线的完美屏障。”
+
+===Original===
+“I tremble though, Tony dear, when I think of the horrors that are ahead of us. The Hans are clever. They will develop defenses against our new tactics. And they are sure to mass against us not only the full force of their power in America, but the united forces of the World Empire. They are a cowardly race in one sense, but clever as the very Devils in Hell, and inheritors of a calm, ruthless, vicious persistency.”
+
+“Nevertheless,” I prophesied, “the Finger of Doom points squarely at them today, and unless you and I are killed in the struggle, we shall live to see America blast the Yellow Blight from the face of the Earth.”
+
+===Chinese===
+“可我一想到前头的种种恐怖就不寒而栗，亲爱的托尼。汉人精明。他们会造出对付我们新战术的防御。他们一定会拿来对付我们的，不只是他们在美洲的全部力量，还有世界帝国的合力。这个种族在某种意义上怯懦，却精明得像地狱里的魔鬼，而且秉承着一种冷静、无情、凶狠的执拗。”
+
+“然而，”我预言道，“今日，末日之指正正指着他们。只要你我不死于这场斗争，我们必将亲眼看到，美国把这场黄色瘟疫从地球的脸上轰灭。”
+
+## Endnotes / 尾注
+
+===Original===
+1. A hydrovanadate of uranium, and other metals; used as a source of radium compounds. ↩︎
+
+===Chinese===
+1. 一种铀及其他金属的水合钒酸盐；用作镭化合物的来源。↩︎

@@ -1,3 +1,15 @@
+## Dedication / 献词
+
+===Original===
+To Joan, Effie,
+
+			and Ernestine Bowes-Lyon
+
+===Chinese===
+献给琼（Joan）、埃菲（Effie），
+
+以及欧内斯廷·鲍斯-莱昂（Ernestine Bowes-Lyon）
+
 ## I / 一
 
 ===Original===
@@ -8989,15 +9001,3 @@ And, considering the circumstances, that remark, as Charteris was at some pains 
 
 
 “它已越出单纯厚颜的国度，”他说着，愉快地忆起自己心爱的一位作家，“扶摇直上，翱入纯粹无耻的无垠九霄。”
-
-## Dedication / 献词
-
-===Original===
-To Joan, Effie,
-
-			and Ernestine Bowes-Lyon
-
-===Chinese===
-献给琼（Joan）、埃菲（Effie），
-
-以及欧内斯廷·鲍斯-莱昂（Ernestine Bowes-Lyon）

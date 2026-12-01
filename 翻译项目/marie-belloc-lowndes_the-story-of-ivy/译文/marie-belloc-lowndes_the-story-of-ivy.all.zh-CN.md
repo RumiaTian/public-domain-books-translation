@@ -1,112 +1,240 @@
-## Epilogue / 尾声
-
+## Prologue / 序章
 ===Original===
-
-For the first few moments, spent alone by her in her bedroom, Ivy could only feel relief﻿—sheer, sobbing relief.
-
-Then there came over her a sensation of utter, numb despair.
-
-She had lost everything that makes life worth the living to such as she﻿ ﻿…
-
-But there was no time left her, now, to remember the past, or dread the future. She must hurry﻿—hurry.
-
-So it was that, in less than five minutes after Rushworth had left her, she was standing outside the flat, clad in a small pull-on black hat and a big fur coat.
-
-The lift came up, and then, just as she was going to step into it, she remembered suddenly the bolster bag Rushworth had bought for her at Dieppe. On the morning of Jervis’s death she had shaken out of the inner pochette the two or three pinches of﻿—of “stuff” which remained in it, into the fire, and then, hardly knowing what she was doing, she had put it back in the red despatch-box. It would be all right, there, till she went out of her widow’s mourning.
+“Tell me something about the Lextons, Mary. Where did you pick them up?” asked Lady Flora Desmond of her hostess, Mrs. Hampton. “As I looked at Mrs. Lexton during dinner, I thought I had never seen a prettier face. When I was a child, your little friend would have been what people then called a professional beauty.”
+“She certainly is very pretty, and a regular honeypot! Look at her now, with Miles Rushworth?”
+The speaker nodded towards the wide-open French window of the high-ceilinged, oval eighteenth-century sitting-room. She and two other women were sitting there together after dinner, on the Saturday evening of what Mrs. Hampton thought promised to be a very successful weekend party.
+The window gave access to a broad stone terrace. Beyond the terrace lay a wide lawn, bathed in bright moonlight, and across the lawn sauntered very slowly two figures, that of a tall man, and that of a slender woman dressed in a light-coloured frock. They were moving away from the beautiful old country-house where they were both staying as guests, making for an avenue of beeches.
 
 ===Chinese===
+“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的“职业美人”。”
 
-起初那几分钟，独自待在卧室里的艾薇，心里只觉得解脱——纯粹的、令人啜泣的解脱。
+“她确实生得漂亮，而且是个招人疼的甜姐儿！瞧她这会儿，不正跟迈尔斯·拉什沃思（Miles Rushworth）在一块儿吗？”
 
-随后，一种彻底的、麻木的绝望感将她整个笼罩。
+说话的人朝那扇敞开的落地长窗扬了扬头。这是一间十八世纪的客厅，顶棚高敞，呈椭圆形。晚饭后，她和另外两位女士正坐在屋里；这天是星期六晚上，在汉普顿太太看来，这个周末聚会正显出一派圆满成功的气象。
 
-她已经失去了一切——凡是使人生对她这样的人还值得过下去的东西……
-
-可如今，她已经没有工夫去回想过去，或是惧怕将来。她必须赶紧——赶紧。
-
-就这样，拉什沃思离开她还不到五分钟，她已站在公寓门外，头上是一顶黑色的小套头帽，身上裹着一件宽大的毛皮大衣。
-
-电梯升上来了。可就在她正要跨进去的当口，她突然想起拉什沃思在迪耶普给她买的那只长枕包。杰维斯死去的那天早晨，她曾把内袋里剩下的那两三撮——那点「东西」——抖进火里，然后，几乎不知道自己在做什么，又把它放回了那只红色公文箱。放在那儿是万无一失的，直到她脱下寡妇的丧服。
+长窗外是一方宽阔的石砌露台。露台再往外，是一片开阔的草坪，浸在皎洁的月光里；草坪上有两个人影在缓缓信步——一个是高大的男人，一个是身穿浅色衣裙的窈窕女子。他们正走离这座美丽的古老宅邸——两人都是来这里做客的——朝一条山毛榉林荫道踱去。
 
 ===Original===
-
-She couldn’t leave *that* behind. Why it was worth a lot of money! Besides, she would give up wearing black as soon as she reached the place of safety Rushworth had promised her.
-
-“Wait a minute,” she said to the porter. “I’ve forgotten something. I won’t be a second!”
-
-She put her key in the lock, and rushed back to her bedroom.
-
-Meanwhile there began an insistent ringing for the lift from the bottom of the shaft, in the hall of the Mansion.
-
-The porter knew pretty Mrs. Lexton’s ways. He felt sure that when she had said: “I won’t be a second!” she meant probably five minutes, maybe even longer than that, especially if she had forgotten something.
-
-The bell was ringing continuously now, and with a shock the man remembered that the agent for Duke of Kent Mansion was coming to see a leak in the roof this very afternoon.
+Mary Hampton went on, speaking not unkindly, but with a certain tartness: “He took her out in his motor after tea, so she might have left him alone after dinner.”
+“You oughtn’t to complain, my dear! You told me this morning that you had asked the Lextons this weekend so that they could make friends with your millionaire,” observed Joan Rodney.
+She was a sharp-tongued, clever spinster who enjoyed putting her friends right, and telling them home truths. Much was forgiven to Miss Rodney because she was, if sharp-tongued, fundamentally kindhearted.
+“My millionaire, as you call him, is one of the finest amateur billiard-players in England. I made Jack get hold of the best of the young ‘pros.’ He could only spare us this evening, and now that all the men, and two of the women, are either playing or watching the play in the billiard-room, Miles is philandering with Ivy Lexton in the garden!”
 
 ===Chinese===
+玛丽·汉普顿（Mary Hampton）接着说，语气不算刻薄，却带着几分酸意：“喝过下午茶他就开车带她出去兜风了，晚饭之后她总该让他清静清静吧。”
 
-她可不能把*那个*落下。嗐，它还值好大一笔钱呢！再说，只要一到拉什沃思答应她的那个安全之地，她马上就可以不穿黑衣了。
+“这可怨不得别人，亲爱的！你今早还跟我说，这回请莱克斯顿夫妇来过周末，就为的让他们结识结识你那位百万富翁，”琼·罗德尼（Joan Rodney）说。
 
-「等一下，」她对门房说，「我忘了一样东西。一转眼就回！」
+她是个伶牙俐齿、聪明过人的老小姐，最喜欢纠正朋友的错处，把逆耳的实话直说给他们听。不过大家都能原谅罗德尼小姐，因为她嘴上虽然厉害，心地到底是善良的。
 
-她把钥匙插进锁孔，奔回卧室去了。
-
-这时，大厦楼下门厅里，电梯井底响起了一阵急切不停的叫铃。
-
-门房深知漂亮的莱克斯顿太太的做派。他确信，她口中说「一转眼就回！」的时候，多半是指五分钟，说不定还要更久，尤其是她忘了带什么东西的时候。
-
-此刻铃声连绵不绝，他蓦地心头一凛，想起肯特公爵大厦的房产代理今天下午正要来看屋顶的漏处。
+“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位“职业球手”请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
 
 ===Original===
-
-Quickly he pulled the cable, and the lift slid down.
-
-Meanwhile Ivy had run back into her bedroom, turning up the electric light as she walked through the door. Quickly she took the three keys she always carried about with her in her embroidered black *vanité* case, and, unlocking the half of the great cupboard, she seized the despatch-box.
-
-The lid fell back the wrong side, queerly. Someone failing to force the lock had prized open the hinges, and the bag with its beautiful emerald and pearl clasp was gone﻿—gone!
-
-She threw a wild look round her. What could she take with her? Then she remembered what Rushworth had said. No, she mustn’t take anything. Nothing, apart from that little bolster bag, was of any real value.﻿ ﻿… She turned out the light, and, running blindly through the dark hall, opened the front door of the flat. She hadn’t been more than two or three minutes, after all.
-
-She was trembling now; she felt strung-up and terrified, hardly conscious of what she was doing.
-
-She opened wide the lift gates. They were already ajar, and then﻿—her little feet stepped through into the void.
+“Not philandering, Mary,” observed Lady Flora, smiling. “Mr. Rushworth never philanders.”
+“Well! You know what I mean. It’s my fault, of course. I ought to have known that no party would be big enough to hold Ivy Lexton and another attraction. Last time she was here she snatched such a nice boy from his best girl, and stopped, I’m afraid, a proposal.”
+Lady Flora looked sorry. A plain woman herself, she admired, without a touch of envy, physical beauty more than she admired anything else in the world.
+“I don’t suppose Mrs. Lexton can help attracting men. It’s human nature after all﻿—”
 
 ===Chinese===
+“不是调情，玛丽，”弗洛拉小姐含笑说道，“拉什沃思先生从不调情。”
 
-他赶紧拉动缆索，电梯滑了下去。
+“好吧！你明白我的意思。当然，这都怪我。我早该想到，天下没有够大的聚会，容得下艾薇·莱克斯顿之外再有旁人出风头。上回她来，就把一个怪可爱的青年从他心上人身边抢了过来，恐怕还生生断送了一桩求婚呢。”
 
-与此同时，艾薇已奔回卧室，进门便拧亮了电灯。她连忙从随身那只绣花的黑色小梳妆包（*vanité*）里取出常带的三把钥匙，打开大挂衣柜上锁的那半边，一把抓起公文箱。
+弗洛拉小姐面有憾色。她自己容貌平常，对天生的丽质却怀着一种全无妒意的倾慕——世上再没有别的什么更让她如此叹赏的了。
 
-箱盖朝错的一边翻落下去，样子怪诞。有人没能撬开那把锁，便把铰链撬开了，那只缀着漂亮祖母绿与珍珠搭扣的手袋不见了——不见了！
-
-她发狂似的环顾四周。还有什么能带走呢？随即她想起了拉什沃思的话。不，她什么也不许带。除了那只小长枕包，再没有一样东西真正值钱……她关掉电灯，跌跌撞撞地跑过黑暗的过厅，打开公寓的正门。说到底，她前后也不过离开了两三分钟。
-
-这时她浑身发抖，只觉得神经绷紧、心惊胆战，几乎不知道自己在做什么。
-
-她使劲拉开电梯的栅门。那两扇门原本就半开着，接着——她那双小小的脚，一脚踏进了虚空。
+“我想莱克斯顿太太招引男人，也是身不由己。这终究是人性嘛——”
 
 ===Original===
+Quoted Joan Rodney, with a sharp edge to her voice:
 
-The man below heard a terrible scream, followed by an awful thud, thud, on the iron top of the lift.
+> “It’s human nature but, if so, oh!
+ 
 
-And, at once, with a fearful sensation of dismay, he knew what he had done. He had omitted to shut the gates for the first time since he had been on this job.
-
-For one thing, apart altogether from that little matter of the agent’s visit, he, too, was excited﻿—he, too, had been wondering what was going to happen. Everyone in Duke of Kent Mansion had been thrilled by the news of the reprieve. And, in his excitement at seeing the heroine of the Lexton Mystery, and in his certainty that he would be up again in less than a minute, he had left the lift gates ajar.
-
-In one rushing moment, while on his way to the house-telephone to ring up the engineer, he visualised with dreadful clearness the Coroner’s court, the censure passed on him by the jury, his dismissal from this good situation, and the consequent angry despair of his wife.
-
-Poor, pretty, pleasant-spoken “Ivy,” as he, in the company of thousands of other men of all ages, conditions, and kinds, had fallen into the way of secretly calling her﻿—she had brought bad luck on everybody who came in touch with her. Well! Now she wouldn’t be able to harm anybody, man or woman, any more.
+ Isn’t human nature low?”
 
 ===Chinese===
+琼·罗德尼接口引用道，嗓音里带着尖利的刺儿：
 
-楼下的人听见一声可怕的尖叫，紧接着，咚、咚，两声可怕的闷响，落在了电梯的铁皮顶上。
+> “人性本是如此；可既然如此，哎呀！
 
-他顿觉大祸临头般的惊惶，立刻明白自己干了什么。自打干上这份差事以来，这是他头一回忘了关上栅门。
+>  人性岂非太低贱？”
 
-一则嘛，撇开房产代理要来那桩小事不谈，他自己也正激动着——他也在猜想接下来会发生什么。暂缓行刑的消息，使肯特公爵大厦里人人振奋不已。而正是在见到「莱克斯顿疑案」女主角的激动之中，在笃信自己不到一分钟便会再升上来的把握之中，他让电梯的栅门虚掩着。
+===Original===
+“Little Ivy isn’t exactly low; at least I hope not,” observed little Ivy’s hostess reflectively. “But I do feel that there’s a curiously soulless quality about her. Though she’s not what people call clever, there’s something baffling about Ivy Lexton. I liked her much better when I first knew her.”
+“She mayn’t be what silly people call clever, but she’s plenty of what used to be called ‘nous,’ ” said Miss Rodney drily. “She engineered her stroll with Mr. Rushworth very cleverly tonight. Your husband was determined to get him into the billiard-room﻿—”
+“She had a good excuse for that, Joan. As I told you yesterday, Jervis Lexton has been looking out for something to do for a long while.”
+Mrs. Hampton turned to her other friend. “It suddenly occurred to me, Flora, that Miles Rushworth, who must have many jobs in his gift, might find Jervis Lexton something to do. Ivy knows that I asked them both for this weekend on purpose that they might meet him. It isn’t easy to get hold of him for this kind of party.”
 
-在奔往内线电话、要唤技师上来的那一瞬里，种种景象清晰得可怕地在他眼前一闪而过：验尸官法庭，陪审团加给他的申斥，他被这份好差事辞退，以及妻子随之而来的狂怒与绝望。
+===Chinese===
+“我们的小艾薇倒谈不上低贱；至少我希望不至于，”小艾薇的女主人若有所思地说。“不过我总觉得她身上有一种奇怪的、没有灵魂的气质。虽说她算不上人们所谓的聪明，艾薇·莱克斯顿身上却有些令人捉摸不透的东西。我刚认识她那会儿，要喜欢她得多。”
 
-可怜的、漂亮的、说话客气的「艾薇」——他同成千上万年纪各异、境况各异、形形色色的男人一样，早已惯于在心里这样悄悄唤她——她给每一个同她有过接触的人都带来了厄运。好了！如今她再也害不了任何人了——不论男人，还是女人。
+“她也许不是蠢人们所谓的聪明，可她有的是老话儿说的那种‘乖觉’（nous），”罗德尼小姐干巴巴地说。“今晚她那一趟同拉什沃思先生的散步，就安排得非常巧妙。你丈夫本来铁了心要拉他进台球室的——”
+
+“她那样做自有充分的借口，琼。我昨天不是跟你说了么，杰维斯·莱克斯顿（Jervis Lexton）想找点事做已经好久了。”
+
+汉普顿太太转向另一位朋友。“弗洛拉，我忽然想到，迈尔斯·拉什沃思手里想必掌握着好些职位，兴许能给杰维斯·莱克斯顿找个事儿做。艾薇知道，我这回特意请他们两口子来过周末，就为的让他们跟他见见面。要请动他来赴这种聚会，可不容易。”
+
+===Original===
+“Have you known the Lextons long, Mary?” asked Lady Flora.
+She felt genuinely interested in Mrs. Jervis Lexton. The quiet, old-fashioned, some would have said very limited, middle-aged widow, and lovely, restless, self-absorbed, and very modern Ivy Lexton, had “made friends.”
+“I have known Jervis ever since he was born. His father was a friend of my father’s. But I had not seen him for years till I ran across him, in town, about three months ago. The last time I had seen him was early in the war, when his father had just died, and he had been given a fortnight’s leave. He’s what Jack calls quite a good sort; but it’s bad for a young man to become his own master at twenty. He seems to have married this lovely little thing when he was twenty-two. That’s six years ago.”
+“They seem to get on very well,” observed Lady Flora.
+
+===Chinese===
+“你认识莱克斯顿夫妇很久了吗，玛丽？”弗洛拉小姐问。
+
+她对杰维斯·莱克斯顿太太当真起了兴致。这位娴静而守旧——有人还会说见识十分有限——的中年寡妇，同这位娇美、不安分、只顾自己而又十足摩登的艾薇·莱克斯顿，竟然“交上了朋友”。
+
+“杰维斯一出世我就认识他。他父亲是我父亲的朋友。可我有好多年没见过他了，直到约莫三个月前，在城里撞见他。上回见面还是大战初期，他父亲刚刚去世，他获准了两周的休假。用杰克的话说，他是个挺不错的人；不过一个年轻人二十岁上就自己当家做主，终究不是好事。他娶这位可爱的小东西，好像是在二十二岁上。那是六年前的事了。”
+
+“他们两口子看样子处得很好，”弗洛拉小姐说。
+
+===Original===
+“I think they do, though I’m afraid they’ve muddled away most of his money in having what Ivy considers a good time. He must have come into a fair fortune, for his father had sold their place just before the war.”
+“What fools young people seem to be today﻿—I mean compared to the old days!” exclaimed Joan Rodney harshly.
+She went on: “John Oram﻿—you know, Mary, the big solicitor﻿—once told me that of ten men who sell their land at any given time, only two have anything of the purchase-price left at the end of ten years.”
+“Jervis Lexton won’t be one of those two men,” said his hostess regretfully. “Ivy told me today that they’re fearfully hard up.”
+
+===Chinese===
+“我想是挺好，只怕他的钱大半都让他们糊里糊涂地折腾光了，全花在艾薇所谓的快活日子里。他必定继承过一笔可观的家产，因为大战前夕他父亲刚把家里的田宅卖掉了。”
+
+“如今的年轻人真是糊涂——我是说，跟从前的人比！”琼·罗德尼尖刻地嚷道。
+
+她接着说：“约翰·奥拉姆（John Oram）——就是那位大律师，玛丽，你知道的——有一回告诉我，在随便哪个年月里卖掉地产的十个人当中，到了十年期满，手里还留着些卖地价钱的，不过两个。”
+
+“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说。
+
+===Original===
+“People often say that when it is laughably untrue! It’s the fashion to pretend one’s poor. Mrs. Lexton dresses beautifully. She must spend a great deal of money on her clothes,” interjected Joan Rodney.
+“I’m afraid there was no pretence about what Ivy told me this morning. She looked really worried, poor little thing! I do hope she will get something good for Jervis out of Miles Rushworth.”
+“She makes most of her frocks herself; it’s so easy nowadays,” said Lady Flora. And then she added: “She was telling me today about her girlhood. Her father failed in business, through no fault of his own, and for a little while she was on the stage﻿—”
+“Only a walking-on part in a musical comedy,” observed Joan Rodney, “if what her husband, who strikes me as an honest young fellow, told me is true. However, I’m surprised, even so, that she didn’t do better for herself in what I have heard described as the straight road to the peeresses’ gallery, to say nothing of ‘another place.’ ”
+
+===Chinese===
+“人们惯会说这种话，其实假得可笑！装穷如今成了时髦。莱克斯顿太太穿得多讲究。她的衣裳准得花掉好大一笔钱，”琼·罗德尼插嘴道。
+
+“只怕艾薇今早跟我说的话并非装假。她瞧着是真发愁，可怜的小东西！我真心指望她能从迈尔斯·拉什沃思那儿替杰维斯谋到件好事。”
+
+“她那些衣裙多半是自己做的；如今做这个容易得很，”弗洛拉小姐说。接着她又补了一句：“她今天正跟我讲起她少女时候的事。她父亲做买卖破了产——那完全不能怪他——有一小阵子她还在舞台上待过——”
+
+“不过是音乐喜剧里一个走场的龙套，”琼·罗德尼说，“如果她丈夫——我看他是个老实的青年——说的是实话的话。不过即便如此，我还是奇怪，她怎么没在那条人家所谓直通上议院贵妇旁听席的坦途上，给自己谋个更好的前程，更不必说‘另一个去处’了。”
+
+===Original===
+“Joan! Joan!” cried Mrs. Hampton deprecatingly.
+Miss Rodney got up and came across to where her hostess sat under a heavily-shaded lamp.
+She put her left elbow on the marble mantelpiece, and looking down into the other’s now upturned face, “I don’t like your little friend,” she said deliberately. “I’ve been studying her closely ever since she arrived on Thursday afternoon, though she didn’t seem aware of my existence till after lunch today. When I was in America last year, they’d invented a name for that sort of young woman. She’s out, all the time, for what she can get. ‘A gold-digger’﻿—that’s the slang American term for that kind of young person, Mary. I know what I’m talking about.”
+“How can you possibly know?”
+
+===Chinese===
+“琼！琼！”汉普顿太太连声劝阻道。
+
+罗德尼小姐站起身，走到女主人跟前——她正坐在一盏罩着厚灯罩的灯下。
+
+罗德尼小姐把左肘支在大理石壁炉台上，俯视着对方这时仰起来的脸。“我不喜欢你那位小朋友，”她一字一顿地说。“从她星期四下午进门起，我就在细细打量她，虽然直到今天吃过午饭，她好像才发觉世上有我这么一个人。去年我在美国的时候，人家给这种年轻女人起了个名目。她自始至终，都在一心捞取好处。‘淘金女’（gold-digger）——这是美国俚语里对这类年轻人的叫法，玛丽。我知道自己在说什么。”
+
+“你怎么可能知道呢？”
+
+===Original===
+“By instinct, my dear! If I were you I should give pretty Mrs. Lexton a very wide berth.”
+And then, rather to the relief of the other two, she exclaimed, “Having done what’s always foolish﻿—that is, said exactly what I think﻿—I’m off to watch the champion billiard-player.”
+After she had left the room, Mrs. Hampton said slowly, “It’s sad to hear a good woman, for Joan is really a good woman, say such cruel, unkind things.”
+“It’s odd, too, for no one can show more real understanding sympathy when one’s in trouble,” answered Lady Flora in a low voice. She was remembering a time of frightful sorrow in her own life, when Joan Rodney had been one of the few friends whose presence had not jarred on her.
+
+===Chinese===
+“凭直觉，亲爱的！我要是你，就对那位漂亮的莱克斯顿太太敬而远之。”
+
+接着，倒让另外两位暗暗松了口气，她扬声说道：“我干完了一桩素来犯傻的事——也就是把心里的想法原原本本说了出来——这就去看冠军球手打球了。”
+
+她出屋之后，汉普顿太太缓缓说道：“听一个好人——琼实实在在是个好人——说出这样刻薄无情的话来，真叫人难受。”
+
+“这也怪，”弗洛拉小姐低声答道，“因为一个人遭了难，再没有人比她更体贴、更懂人心的了。”她想起自己生平一段惨痛的时日，那时候，琼·罗德尼是少数几位待在她身边不让她心烦的朋友之一。
+
+===Original===
+“Ah, well! She’s devoted to you. Also, you’re an angel, Flora, so there’s no great merit in being kind to you. What Joan Rodney can’t forgive in another woman is youth, happiness﻿—”
+“And, I suppose, beauty,” interjected Lady Flora. “Yet to me there is something so disarming, so pathetic, about Mrs. Lexton.”
+“Then Joan has such a poor opinion of human nature,” went on Mrs. Hampton in a vexed tone. “You heard with what delight she quoted that horrid little bit of doggerel. Still, quite between ourselves, Flora, I must admit that, in a sense, she is more right than she knows about Ivy Lexton.”
+Lady Flora looked dismayed. “In what way, Mary?”
+
+===Chinese===
+“唉，也罢！她一心向着你。再说，你是个天使，弗洛拉，所以待你和善算不得什么功德。琼·罗德尼在别的女人身上不能原谅的，是青春，是幸福——”
+
+“大概还有美貌，”弗洛拉小姐插嘴道。“可是对我说来，莱克斯顿太太身上有那么一种叫人无法设防的东西，那么惹人怜惜。”
+
+“还有，琼把人性看得这样低，”汉普顿太太接着说，语气有些恼恼的。“你听见她念那首难听的歪诗时有多得意。不过，这话只在你我之间说说，弗洛拉，我得承认，从某种意义上说，她对艾薇·莱克斯顿的看法，比她自己意识到的还要正确。”
+
+弗洛拉小姐面露惶惑。“怎么讲呢，玛丽？”
+
+===Original===
+“Ivy is very fond of money, or rather of spending it. In fact she is idiotically extravagant. She is dancing mad, and belongs to the two most expensive night clubs in town. It’s her fault that they’ve frittered away a lot of Jervis Lexton’s capital. Also, there’s a side to her, for all her pretty manners, that isn’t pretty at all.”
+“How d’you mean?” and the other looked puzzled.
+Mrs. Hampton hesitated. Then she smiled a little ruefully. “My maid told me that when Ivy arrived she was quite rude to Annie﻿—you know, my nice old housemaid?﻿—because there was no bottle of scent on her dressing-table! There was one, it seems, last time she was here. It had been left by some visitor﻿—I don’t undertake to provide such luxuries.”
+“That doesn’t sound very nice, certainly,” Lady Flora looked naively surprised.
+
+===Chinese===
+“艾薇太爱钱了——或者说，太爱花钱了。事实上她挥霍起来简直没脑子。她跳舞跳得着魔，是城里两家花费最昂贵的夜总会的会员。他们把杰维斯·莱克斯顿那么多本金零敲碎打地折腾掉，就是她的缘故。再者，别看她仪态娇美，她还有一面可一点也不娇美。”
+
+“这话怎么讲？”对方露出困惑的神色。
+
+汉普顿太太迟疑了一下，随即自嘲地微微一笑。“我的贴身女仆告诉我，艾薇到的那天，对安妮（Annie）相当无礼——你认识安妮的，我那个和气的老女仆？——就因为她的梳妆台上没有摆香水！说是上回她来的时候倒是有一瓶。那是哪位客人落下的——这类奢侈品我可不负责供应。”
+
+“这听上去确实不怎么样，”弗洛拉小姐显出天真的惊讶。
+
+===Original===
+“Then, if I’m to be really honest, my dear, there’s no doubt that one reason why Joan Rodney has taken such a ferocious dislike to Ivy Lexton is owing to the fact that I stupidly told Ivy this morning of Joan’s marvellous bit of luck﻿—I mean of that big legacy from the American cousin. I’m afraid that’s why Ivy, who behaved all yesterday as if Joan hardly existed, began at once to make up to her! But pretty ways are very much lost on our Joan.”
+She began to laugh. She really couldn’t help it, remembering the way her friend had received the younger woman’s overtures of friendship.
+Lady Flora looked disturbed, for she was one of those rare human beings to whom it is a pain to think ill of anybody.
+“After all, Joan’s money is of no good to anyone but herself, Mary? I don’t see why you should suppose poor little Mrs. Lexton made up to her because of that legacy.”
+
+===Chinese===
+“再有，倘若要我说实话，亲爱的，那么毫无疑问，琼·罗德尼之所以这样穷凶极恶地厌恶艾薇·莱克斯顿，其中一个缘故就是：今早我蠢头蠢脑地告诉了艾薇琼那桩了不得的好运——我是说她那位美国表亲留下的那笔巨额遗产。恐怕正为这个，艾薇——昨天一整天还装得好像世上根本没有琼这个人似的——立刻就开始巴结她了！只是咱们这位琼，对甜言蜜语丝毫不为所动。”
+
+她笑了起来。想起她那位朋友接受这位年轻太太示好时的那副样子，她实在忍不住。
+
+弗洛拉小姐显得很不安，因为她是那种罕见的人：把人往坏处想，对她自己就是一桩痛苦。
+
+“说到底，琼的钱除了她自己，对谁也没用处呀，玛丽？我不明白你凭什么认定可怜的莱克斯顿太太是冲着那笔遗产去巴结她的。”
+
+===Original===
+The other looked at her fixedly.
+“Ivy Lexton has a good deal in common with the heroine of Jack’s favourite drawing-room story.”
+“What story?” asked Lady Flora. Her host’s rather sly sense of humour had never appealed to her, though they were quite good friends.
+
+===Chinese===
+对方直勾勾地望着她。
+
+“艾薇·莱克斯顿跟杰克最得意的那则客厅笑话里的女主角，大有相似之处。”
+
+“什么笑话？”弗洛拉小姐问。男主人那种有点促狭的幽默感，她从来不怎么欣赏，尽管他们交情很不错。
+
+===Original===
+“The story of the lady who said to her husband, ‘Oh, do let’s go and see them; they’re so rich!’ to be met with the answer, ‘My dear, I would if it was catching!’ ”
+Lady Flora looked a little puzzled. “He was quite right. Money is not catching, though I suppose most people wish it were.”
+“A great many people are convinced that it is, Flora, and our little Ivy is among them. I’m sure she feels that if she rubs herself up against it close enough, a little will certainly come off. And I’m not sure, in her case, that she’s not right!”
+But Lady Flora could be obstinate in her mild way.
+
+===Chinese===
+“就是那位太太的故事呀。她对丈夫说：‘哦，咱们去拜访拜访他们吧，他们多有钱啊！’结果得到的回答是：‘亲爱的，钱要是能沾上人，我就去！’”
+
+弗洛拉小姐显得有点迷惑。“他说得挺对。钱是不会沾上人的，不过我猜多数人都巴望着能沾上。”
+
+“许许多多的人却深信钱能沾上人，弗洛拉，咱们的小艾薇就是其中之一。我敢肯定她觉得，只要往钱跟前贴得够紧，就准能蹭下一点来！而且就她而言，我还真不敢说她想错了！”
+
+不过弗洛拉小姐也会以她那温和的方式固执己见。
+
+===Original===
+“I like Mrs. Lexton,” she said gently. “I’m going to call on her when we’re all in town again. She’s promised to take me to a nice quiet night club. I’ve always longed to see one. I want my sister-in-law, I mean Jenny, to know her. Jenny loves young people. She gives amusing little dances﻿—”
+“I think you’ll make a mistake if you introduce Ivy to the Duchess.”
+“I don’t see why, my dear? After all, Mary, your little friend has been very sweet to me, and that though she knows I’m really poor.”
+The other woman gave a quick look at her friend. Sometimes she thought Flora Desmond too good, too simple, even for human nature’s daily food.
+
+===Chinese===
+“我喜欢莱克斯顿太太，”她轻声说。“等大家再回到城里，我要去拜访她。她答应带我去看一家又好又清静的夜总会。我一直巴望见识见识呢。我还要让我弟媳——就是珍妮（Jenny）——认识认识她。珍妮喜欢年轻人。她常办些有趣的小舞会——”
+
+“我看你要是把艾薇引见给公爵夫人，可就办错事了。”
+
+“我不明白为什么，亲爱的？说到底，玛丽，你这位小朋友待我一直很好，何况她是明知道我实在穷得很的。”
+
+对方飞快地瞥了她的朋友一眼。有时候她想，弗洛拉·德斯蒙德这般善良、这般单纯，拿来充当凡人俗性的日常食粮，未免太过了。
 
 ## I / 一
 
@@ -2031,910 +2159,6 @@ As at last he tore himself from her arms, “Oh God,” he exclaimed. “If only
 他一个箭步抢上前去，她扑倒在他胸前。「你一定得走吗？没有你，我不知道该怎么活。」她呜咽着说。
 
 当他终于从她怀抱里挣脱出来时，「哦，上帝！」他喊道。「你若是个自由身该有多好！」
-
-## IX / 九
-
-===Original===
-
-Roger Gretorex had gone back to his consulting-room after a long morning’s round. He loved his work, yet today his heart was not in it, for he was extraordinarily excited, and moved as he had never before felt moved in his twenty-eight years of life.
-
-He had come up early from Sussex by a workman’s train, and had found waiting for him an undated and unsigned note in Ivy Lexton’s handwriting:
-
-> I’m not quite sure if you are in London; but I know you will be very sorry to hear that Jervis died suddenly last night.
-> I hardly know what I am doing﻿—the shock has been so great. Nurse says his heart must have given way. I would rather not see anybody for a little while.
-
-===Chinese===
-
-罗杰·格雷托雷克斯做完了漫长的上午巡诊，回到自己的诊室。他热爱本行，可今天心却不在上面，因为他格外亢奋，心头涌动着一种他二十八年的生命里从未体味过的激动。
-
-他一早从萨塞克斯搭工人列车上来，发现有张没有日期、也不具名的便条在等着他，是艾薇·莱克斯顿的笔迹：
-
-> 我说不准你在不在伦敦；但我知道，杰维斯昨晚突然去世的消息，你听了会非常难过。
-> 我几乎不知道自己在做什么——打击太大了。护士说，他的心脏一定是撑不住了。眼下这一阵子，我谁都不想见。
-
-===Original===
-
-Now that his morning’s work was over, he was free to commune with his own thoughts, and to dwell on what the future now held for him﻿—a lifetime of bliss with the woman whom he worshipped, and who had given him the greatest proof of her love a woman can give a man.
-
-His cherished darling was free﻿—free to become, after a decent interval had elapsed, his adored, honoured wife in the face of the world! He thanked God that he had never let his mother know the truth concerning their past relations. He thanked God again that the only time the two had met had been in those early days when he and Ivy had just been friends, and when he, at any rate, had thought that so they would remain.
-
-True, his mother was far too clever, too devoted to him, her only child, not to guess, even then, that he was in love with Ivy. She had even ventured to say a word to him as to the danger of too close a friendship with a married woman. And he had bitterly resented it. He remembered her words, and his answer, “You’re wrong, mother. Ivy Lexton is the best and purest woman I have ever known!”
-
-===Chinese===
-
-上午的工作既已了结，他终于可以独自沉潜于自己的思绪，细想如今摆在他面前的未来——同他崇爱的那个女人共度一生的至福；而她，已经把一个女人所能给予男人的最重大的爱情证明给了他。
-
-他视若珍宝的爱人自由了——只等挨过一段合乎体统的时日，便能当着世人的面，成为他敬爱的、名正言顺的妻子！他感谢上帝，从未让母亲知晓他们往日关系的真相。他再度感谢上帝：婆媳二人唯一的一次见面，还是在早年间——那时他和艾薇不过是朋友，至少他自己当时以为，两人会永远止乎此。
-
-诚然，他母亲太聪明，也太疼他这个独子，即便在那时也不会猜不到他爱上了艾薇。她甚至壮着胆子提点过他一句，说同一个有夫之妇过从太密自有危险。而他当时怨愤得很。他记得她的话，也记得自己的回答：「您错了，母亲。艾薇·莱克斯顿是我平生所知最好、最纯洁的女人！」
-
-===Original===
-
-No wonder that, as he had gone in and out of the poor dwellings of his patients this morning, he had asked himself, again and again, how long it would be before he and Ivy could declare their love?
-
-He remembered a war widow in their neighbourhood who had married again within four months of her husband’s being killed. Still, the world is very different in peacetime from what it is in wartime. All he would have to consider would be his own mother’s sense of what was right and fitting.
-
-Ivy’s friends? His sensitive lips curled in disdain. They would scarcely be surprised if she remarried a week after her husband’s death!
-
-Then, suddenly, there came over him a feeling which, to such a man as Roger Gretorex, was painfully like shame.
-
-===Chinese===
-
-怪不得今天上午，他在病人的贫寒住所里进进出出时，一遍又一遍地问自己：还要多久，他和艾薇才能公开他们的爱情？
-
-他记得他们街区有位战争寡妇，丈夫阵亡不出四个月便改嫁了。话虽如此，和平年月的世界毕竟不同于战时。他所要顾虑的，唯有自己母亲心里那把对错与体统的尺子。
-
-艾薇的那些朋友？他敏感的双唇鄙夷地一撇。丈夫死后一个星期她就再嫁，他们也不见得会吃惊！
-
-接着，一种情绪突然攫住了他；对罗杰·格雷托雷克斯这样的人来说，那情绪痛切得近乎羞愧。
-
-===Original===
-
-Jervis Lexton had been something of a wastrel and all of a fool, but the young man had also been, according to his lights, a good husband. It was not Jervis’s fault that Ivy had never loved him. Her heartless, money-loving mother had forced her into the marriage when she was almost a child. Such was the story she had told Gretorex, and that story he implicitly believed.
-
-He told himself that the only decent thing to do, now, would be to write her a short note of regret and sympathy, as cold and colourless as hers had been.
-
-How he longed, how he ached, to see her! But it was clear she wished to see no one, not even him, the one closest to her, yet.
-
-The long morning of pent-up emotion, and of really hard work, had tired him out﻿—made him feel, too, suddenly very hungry. He got up and took his hat off the peg on the door, intending to snatch a hasty meal at a restaurant in Victoria Street hard by.
-
-===Chinese===
-
-杰维斯·莱克斯顿固然多少是个浪荡子，而且彻头彻尾是个蠢人，可就这个青年自己的处世之道而言，他也算得上一位好丈夫。艾薇从未爱过他，那不是杰维斯的过错。是她那无情而贪财的母亲，在她几乎还是个孩子的时候，硬把她塞进了这门婚事。这是她对格雷托雷克斯讲的说法，而他对这说法深信不疑。
-
-他告诉自己，眼下唯一得体的做法，是给她写一封简短的吊唁慰问信，写得同她那封一样冷淡、一样平板。
-
-他多么渴望见到她，想得心口发疼！可她显然谁也不愿见——就连他这个与她最亲的人，眼下也不例外。
-
-一上午积压的情绪，加上实打实的操劳，早把他拖得疲惫不堪——还让他突然觉得饿得很了。他站起身，从门上的挂钉摘下帽子，打算就近去维多利亚街（Victoria Street）一家餐馆匆匆吃一顿。
-
-===Original===
-
-Then, just as he was turning towards the door, the telephone bell rang. With a feeling of irritation he took up the receiver.
-
-“Yes?” he called out impatiently.
-
-And then there came over him a thrill of intense joy, for the voice which said in a tremulous tone, “Is that you, darling?” was Ivy Lexton’s voice.
-
-She had not called him “darling” once, since her return to London, and that though he knew she often used the endearing term, even to the pet dogs of her women friends.
-
-===Chinese===
-
-就在他转身朝门口走去时，电话铃响了。他心头一阵烦躁，拿起了听筒。
-
-「喂？」他不耐烦地应了一声。
-
-随即，一阵强烈的喜悦贯穿全身——那个用颤抖的声调问「是你吗，亲爱的？」的声音，正是艾薇·莱克斯顿的声音。
-
-自打她回到伦敦，一次也没叫过他「亲爱的」——尽管他知道，这爱称她常挂在嘴边，连女友们的爱犬她也这么叫。
-
-===Original===
-
-“Of course it is,” he answered tenderly. “How are you, dearest? A little less tired and”﻿—he forced himself to add the word﻿—“unhappy?”
-
-And then he heard her voice again; but now it was full of a kind of cold urgency.
-
-“I’ve something so dreadfully important to say to you﻿—are you alone in the house?”
-
-“Absolutely alone,” he called back reassuringly.
-
-He did not count Mrs. Huntley, the old woman who lived a door or two off, and who “did” for him, as anybody.
-
-===Chinese===
-
-「当然是我。」他柔声答道，「你好吗，最亲爱的？不那么累了，也不那么——」他硬逼着自己补出那个词——「难过了？」
-
-接着他又听见了她的声音；可这一次，那声音里满是某种冷冰冰的急迫。
-
-「我有件要紧得不得了的事要对你说——屋里就你一个人吗？」
-
-「就我一个人。」他宽慰地回了一声。
-
-他没有把亨特利太太算在内——那老太太住在隔一两个门的地方，替他「打杂」料理家务，在他眼里算不得什么人。
-
-===Original===
-
-“Please don’t say my name, and I won’t say yours. Telephones are tapped sometimes, and I’m so﻿—so frightened,” came the whispered words.
-
-There followed a long pause, and Gretorex suddenly felt filled with an unreasoning sensation of acute apprehension. There had been that in Ivy’s tremulous tones which he had never heard there before﻿—a note of horrible fear.
-
-“Are you listening?” came at last the beloved voice, sounding now startlingly near.
-
-“I can hear you perfectly.”
-
-“Something so dreadful has happened! I don’t know how to tell you. It’s so﻿—so strange. You’d never guess what it was!”
-
-===Chinese===
-
-「请别说出我的名字，我也不说你的。电话有时候会叫人窃听，我好怕——好害怕。」传来的是压得低低的话语。
-
-接着是长长的静默，格雷托雷克斯骤然被一种莫可名状的尖锐忧惧攫住。艾薇那颤抖的声调里，有一样他从未听到过的东西——一丝骇人的惧意。
-
-「你在听吗？」那令他爱恋的声音终于又响起，此刻近得吓人。
-
-「我听得清清楚楚。」
-
-「出了一件可怕透顶的事！我不知道怎么说出口。这事太——太蹊跷了。你怎么也猜不到是什么！」
-
-===Original===
-
-He tried to curb his anxiety, his suspense, his impatience.
-
-“What is it that has happened?” he asked quietly.
-
-Again there followed a long unnatural pause. Then, at last, Ivy Lexton breathed the words:
-
-“The doctors found out yesterday that poor﻿—you know who I mean﻿—did not die what they call a natural death.”
-
-“Not a natural death?” he repeated in a tone of amazement. “What do you mean, darling?”
-
-“They say he died of some kind of poison.”
-
-===Chinese===
-
-他竭力按捺住自己的焦灼、悬念和急躁。
-
-「到底出了什么事？」他平静地问。
-
-又是一阵长长的、反常的沉默。末了，艾薇·莱克斯顿才吐出那几句话：
-
-「医生们昨天查出来了，可怜的——你知道我说的是谁——死得并不是他们所谓的那种自然死亡。」
-
-「不是自然死亡？」他愕然重复道，「你这是什么意思，亲爱的？」
-
-「他们说他死于某种毒药。」
-
-===Original===
-
-“Poison! D’you mean he committed suicide?” he asked incredulously.
-
-“Oh, no, they don’t think that.”
-
-Then, in a tone of great relief, she added: “But I suppose he may have done so.”
-
-Gretorex felt not only exceedingly surprised, but inexpressibly shocked as well.
-
-“I should be very loth to believe that,” he said at last.
-
-===Chinese===
-
-「毒药！你是说他自寻短见了？」他难以置信地问。
-
-「哦，不，他们不这么认为。」
-
-随后她用大大松了口气似的声调补了一句：「不过我想，他倒也可能是自己寻了短见。」
-
-格雷托雷克斯不仅万分诧异，更感到难以言表的震惊。
-
-「我很不愿意相信这种事。」他终于说道。
-
-===Original===
-
-“What I really want to tell you is that a dreadful man has been to see me this morning. He’s only been gone about half an hour. I was afraid to telephone from my own﻿—” She waited a moment, then uttered the word “house.” “I’m speaking from a call office.”
-
-“What did the man say? Who was he?” he asked.
-
-“He had to do with the police and he said he was going to see you as soon as he’d had something to eat. I said you generally went to your club to lunch, and that you wouldn’t be back before three.”
-
-“Why should he want to see me?” Gretorex said wonderingly.
-
-“He seemed to know so much about you. So much”﻿—her voice sank﻿—“about *us*. He asked me such funny questions, darling. Of course I told him﻿—I told him,” her voice faltered, “that you were just a great friend of mine and of﻿—you know of whom?”
-
-===Chinese===
-
-「我真正要告诉你的是，今天上午有个可怕的男人来见过我。他走了才半个钟头左右。我不敢从自己的——」她顿了顿，才吐出「家里」二字。「我这是在公用电话亭（call office）打的电话。」
-
-「那人说了什么？他是什么人？」他问。
-
-「他是同警方打交道的人，他说一吃过东西就要来见你。我说你午饭通常都去俱乐部吃，三点之前回不来。」
-
-「他为什么要见我？」格雷托雷克斯纳闷地说。
-
-「他好像知道你好多事。好多——」她的声音沉了下去，「关于*我们俩*的事。他问了我好些古怪的问题，亲爱的。我当然告诉他——我告诉他，」她的声音发起颤来，「说你只不过是我的一位要好朋友，还有——你知道是谁的朋友吧？」
-
-===Original===
-
-“So I am. So I was﻿—”
-
-But Roger Gretorex was no fool, and his whole being had become flooded, these last few moments, with an awful sensation of dismay and foreboding.
-
-“Tell me exactly what it was this man asked you, and what you said to him, my pet?”
-
-He tried to make his voice sound confident and reassuring.
-
-“I can’t tell you everything over the telephone. It would take too long. He wasn’t really disagreeable. In fact, we ended up quite good friends. But he said it was his duty to find out the truth, as that horrible man﻿—you know whom I mean?”
-
-===Chinese===
-
-「我确实是。我向来是——」
-
-可罗杰·格雷托雷克斯不是傻子；这最后几分钟里，一种可怕的惊惶与不祥的预感，早已漫过了他的整个身心。
-
-「原原本本告诉我，那人问了些什么，你又怎么答的，我的小宝贝？」
-
-他竭力让自己的嗓音听上去笃定，能宽慰人。
-
-「电话里没法把一切都告诉你，那说来话就长了。其实他倒不怎么讨人嫌。到后来我们简直成了好朋友。可他说，查明真相是他的职责，因为那个可恶的男人——你知道我指的是谁吧？」
-
-===Original===
-
-“No,” he called back rather sharply, “I have no idea whom you mean! Can’t you speak plainly, darling? No one is in the least likely to be listening over the wire.”
-
-And then she breathed the one name that she did breathe during that strange, to Gretorex that terrible and ominous, telephone conversation.
-
-“I mean Dr. Berwick, of course. He told them, I suppose, about you.”
-
-“Who do you mean by ‘them’?”
-
-“The people at Scotland Yard.”
-
-“But what could Dr. Berwick tell anybody about me?”
-
-===Chinese===
-
-「不知道，」他相当生硬地回道，「我根本不知道你指谁！你就不能说明白些吗，亲爱的？总不会有人在线上偷听。」
-
-随后，她轻轻吐出了一个名字——在那场古怪的、在格雷托雷克斯听来可怖而不祥的电话里，她唯一吐出的一个名字。
-
-「我当然是指伯威克医生。我想，是他对他们讲了你的事。」
-
-「你说的『他们』是谁？」
-
-「苏格兰场（Scotland Yard）的人。」
-
-「可伯威克医生能对别人讲出我什么来？」
-
-===Original===
-
-“That you used to come to the flat﻿—that we were friends.”
-
-And then, in an imploring voice that was scarcely audible, she murmured:
-
-“You won’t give me away, dear? You will never let anyone know that﻿—”
-
-Interrupting her he exclaimed, “There’s nothing to give away! You and I have only been friends﻿—nothing more.”
-
-He felt a thrill of relief when she said, in a more natural tone:
-
-===Chinese===
-
-「说你从前常到公寓来——说我们是朋友。」
-
-随后，她用一种几乎听不见的恳求声低语道：
-
-「你不会出卖我的，对吧，亲爱的？你永远不会让任何人知道那件——」
-
-他打断她，扬声道：「没什么可出卖的！你我不过是朋友——仅此而已。」
-
-待她用比较自然的口吻说出下面的话时，他感到一阵宽慰：
-
-===Original===
-
-“That’s exactly what I said. I mean that’s what I told the man who came from Scotland Yard. I think he did believe me at last, but﻿—”
-
-“Yes?” asked Gretorex anxiously. “But what, my dear?”
-
-“I was silly enough to let out that you had been rather fond of me, in a sort of a way.”
-
-“I’m sorry you did that. I’m afraid that was a mistake. I mean﻿—”
-
-“I know what you mean! The moment I’d said it I saw what a mistake I’d made! But he spoke as if he already knew such a lot, or at any rate, some part of it.”
-
-===Chinese===
-
-「我正是这么说的。我是说，我就是这么告诉那个从苏格兰场来的人的。我想他最后确实信了我的话，可是——」
-
-「可是什么？」格雷托雷克斯焦急地问，「怎么了，亲爱的？」
-
-「我傻乎乎地漏了口风，说你多少有些喜欢过我，有那么几分意思。」
-
-「你这么说我很难过。恐怕这是个失着。我是说——」
-
-「我知道你想说什么！话一出口我就明白自己铸成了大错！可他那口气，仿佛本来就知道好多，至少也知道一部分。」
-
-===Original===
-
-He said patiently, “What part of it?”
-
-“That even if I didn’t care for you, you had been very fond of me.”
-
-“I don’t see that our private affairs are anyone’s business but our own,” he said savagely.
-
-She answered despairingly, “Neither do I. But there it is! I know he’ll talk about me to you.”
-
-Gretorex felt as if he were living through a hideous nightmare. What could, what did, all that Ivy had said, and was saying, mean?
-
-“There’s something else I must tell you and warn you about, before I ring off. The man actually asked me, darling, if I’d ever been to see you﻿—I mean alone. Of course I said no, that I had never been alone to see you. Why should I? But I did tell him about the time I came to tea with Rose Arundell, when Captain Chichester came too. The man from Scotland Yard is sure to ask you about that﻿—at least I’m afraid so.”
-
-===Chinese===
-
-他耐着性子问：「哪一部分？」
-
-「就是说，纵然我无心于你，你却一直非常喜欢我。」
-
-「我不明白，你我之间的私事，除了我们自己还与什么人相干。」他狠狠地说。
-
-她绝望地答道：「我也不明白。可事情已经这样了！我知道他会在你面前议论我。」
-
-格雷托雷克斯只觉得自己正陷在一场狰狞的梦魇里。艾薇方才说过的、此刻正在说的这一切，能是什么意思？究竟是什么意思？
-
-「挂电话之前，我还有件事必须告诉你，提醒你。那人竟然问我，亲爱的，问我去没去见过你——我是说单独去。我当然说没有，说我从未单独去见过你。我为什么要去呢？不过我确实跟他提了那回我同罗丝·阿伦德尔一起去喝茶、奇切斯特上尉（Captain Chichester）也来了的事。苏格兰场那人准会问你这个——至少我怕是这样。」
-
-===Original===
-
-“About my tea-party? Why should he?”
-
-“No, no,” she cried shrilly.
-
-Then, in a low tone, she uttered the words, “He’ll certainly ask you whether I ever came to see you alone, at Ferry Place. Don’t you understand?”
-
-“I hear what you say. But everyone we know is aware that we’ve been great friends. There’s no mystery about it.”
-
-“That’s what I said. And also that you were so fond of﻿—you know who, and he so fond of you.”
-
-===Chinese===
-
-「问我那次茶会？他为什么要问？」
-
-「不，不是，」她尖声叫道。
-
-随后她压低嗓音说：「他肯定会问你，我到底有没有单独去费里街见过你。你还不明白吗？」
-
-「你的话我听见了。可我们认识的人谁都知道，我们是要好的朋友。这里面毫无秘密可言。」
-
-「我也是这么说的。我还说，你那么喜欢——你知道的那位，而他也那么喜欢你。」
-
-===Original===
-
-To that Gretorex made no answer. In a sense it was true that poor Jervis Lexton had become quite fond of him, and that this was so had made him feel wretched and ashamed.
-
-“Forgive me for having worried you, dear﻿—”
-
-There was something﻿—he would not even to himself use the words﻿—cringing, even abject, in the tone in which she uttered that poor little sentence.
-
-He answered at once, “You could never worry me, my darling! I can’t help thinking there’s some queer, spiteful enemy of yours, some cruel woman, behind all this?”
-
-She cried hysterically, “It’s a spiteful, cruel man! It’s Dr. Berwick﻿—I know it is!”
-
-===Chinese===
-
-这话格雷托雷克斯没有接茬。从某种意义上说，可怜的杰维斯·莱克斯顿确实变得相当喜欢他，而事实如此，也正让他感到痛苦而羞愧。
-
-「原谅我让你烦心了，亲爱的——」
-
-她说出这句可怜巴巴的话时，语气里有种东西——连对他自己，他都不肯用出那两个字——卑屈，甚至是低声下气。
-
-他立刻答道：「你永远不会让我烦心，我亲爱的！我总不免觉得，这一切背后藏着你哪个古怪刁毒的冤家，哪个狠毒的女人？」
-
-她歇斯底里地叫道：「是个歹毒、狠心的男人！是伯威克医生——我知道就是他！」
-
-===Original===
-
-“But why d’you think that, darling?”
-
-Gretorex waited a moment, then asked in almost a whisper, “Was he fond of you? Did he make love to you?”
-
-She was so long in answering his question that, for a moment, he thought they had been cut off. Then he heard the muffled reply, “Not exactly, though of course he liked me. But﻿—but he hated you! I do know that.”
-
-“I see,” and he thought that he did.
-
-“Dr. Berwick wouldn’t sign some kind of a certificate which nurse says a doctor always has to sign when a person dies,” she went on. “You know what I mean?”
-
-===Chinese===
-
-「可你为什么这么想呢，亲爱的？」
-
-格雷托雷克斯等了片刻，然后近乎耳语地问：「他喜欢你吗？他向你求过爱吗？」
-
-她迟迟不答，有一会儿工夫，他都以为线路断了。随后他听到那声闷闷的回答：「说不上，不过他当然喜欢过我。可是——可是他恨你！这个我确实知道。」
-
-「我明白了。」而且他自认为的确明白了。
-
-「伯威克医生不肯签一种什么证明书——护士说，人死了，医生总得签那么一张的，」她继续道，「你明白我的意思吧？」
-
-===Original===
-
-“Yes.”
-
-“That’s why they had what is called a postmortem, and found out my poor sweet had been﻿—” her voice faltered.
-
-It was, even now, like a blow between the eyes for Gretorex to hear Ivy call Jervis “my poor sweet.”
-
-Again she waited a while then he heard her whispered, agitated, half-question:
-
-“I do so wonder what that man will say to you? I feel so horribly nervous.”
-
-===Chinese===
-
-「明白。」
-
-「所以才做了那种叫验尸的检查，查出我可怜的心肝是——」她的声音颤了颤。
-
-直到此刻，听见艾薇管杰维斯叫「我可怜的心肝」，对格雷托雷克斯来说，仍像照着眉心挨了一记重击。
-
-她又停了片刻，随后他听见她那句低低的、心神不宁的半是问话：
-
-「我实在想知道那人会对你说些什么？我心里紧张得要命。」
-
-===Original===
-
-He said impatiently, “I don’t suppose he’ll say much. But of course it’s the business of the police to get in touch with everyone who can throw even a little light on a mysterious death.”
-
-“You’ll be very, very careful?”
-
-For the moment he could not think what she meant.
-
-Then, with a painful feeling of self-rebuke and fear, he hastened to reassure her, “Of course I will! Not that there’s anything to be careful about.”
-
-“I must go home now,” and he heard her blow him a kiss.
-
-===Chinese===
-
-他不耐烦地说：「我想他说不了什么。不过，但凡能为一桩离奇的死亡照亮一星半点的人，警方照例都要一一寻访。」
-
-「你会千万、千万小心的吧？」
-
-一时之间，他竟想不明白她这话的意思。
-
-随即，带着一种痛切的自责与忧惧，他赶紧宽慰她：「我当然会小心！倒不是说真有什么要小心的。」
-
-「我现在得回家了。」说着，他听见她给他飞了个吻。
-
-===Original===
-
-She hadn’t done that for﻿—it seemed an eternity to him.
-
-He hung up the receiver, went across to his writing-table, and sat down. He must think hard, and prepare some sort of story. But even now he could not imagine why his name, his personality, were being brought into this mysterious affair of Jervis Lexton’s sudden death.
-
-Jervis Lexton’s death caused by poison? And the police already making inquiries? The whole story sounded incredible to Roger Gretorex. He told himself that of course some extraordinary mistake had been made. But whose mistake?
-
-His mind turned at last to Dr. Berwick. He had only seen the man once﻿—and a damned offensive fellow he had seemed to be! So much did Gretorex remember. But Berwick was more than that﻿—he was a blackguard who had made love to a patient’s wife.
-
-Poor little Ivy! Poor precious little love! No wonder she had been frightened, made quite unlike her gay, brave self, by the ordeal she had just gone through. How he longed to go and seize her in his arms, to bear her away to some place where they could be just themselves﻿—lovers!
-
-===Chinese===
-
-她有多久没这样了——在他看来，仿佛已隔了一世。
-
-他挂上听筒，走到写字台前坐下。他必须好好想一想，编出一套说辞来。可直到此刻，他仍想不明白：自己的名字、自己这个人，怎么会牵进杰维斯·莱克斯顿猝死这桩离奇的案子。
-
-杰维斯·莱克斯顿死于毒药？警方已经在查问了？这整套说法在罗杰·格雷托雷克斯听来匪夷所思。他对自己说，这必定是出了什么非同小可的差错。可又是谁的差错呢？
-
-他的思绪终于转到伯威克医生身上。此人他只见过一面——而且当时就显得是个混账透顶的家伙！这一点格雷托雷克斯记得清楚。可伯威克不止如此——他是个向病人之妻求爱的无赖。
-
-可怜的小艾薇！可怜的、娇贵的小爱人！难怪她受了惊吓，全然不像平日那个快活、勇敢的自己——她刚熬过了那样一场磨难。他多么渴望奔过去把她搂进怀里，带她远走一方天地，在那里他们可以只做他们自己——一对恋人！
-
-===Original===
-
-The thought of a crowded restaurant was intolerable. He no longer felt hungry. Besides, the man, he supposed him to be a detective, mentioned by Ivy, would soon be here.
-
-All at once he heard the sounds made by a broom in the passage outside.
-
-He opened the door. “Will you come in here for a moment, Mrs. Huntley?”
-
-The old woman shuffled into the room, and he looked at her fixedly.
-
-“I feel very tired today﻿—too tired to go out.”
-
-Taking a two-shilling piece out of his pocket, he handed it to her: “Will you get me some pressed beef or ham? I suppose there’s bread and butter in the house? I’m ashamed to bother you, for I know you’re in a hurry to get home.”
-
-===Chinese===
-
-一想到人声鼎沸的餐馆，他就无法忍受。他已不觉得饿了。况且，艾薇提到的那个人——他料想是位探员——很快就要到了。
-
-蓦地，他听见外面过道里传来扫帚的声响。
-
-他打开房门。「能进来待一会儿吗，亨特利太太？」
-
-老太太拖着脚步进了屋，他定定地望着她。
-
-「我今天累得很——累得不想出门了。」
-
-他从口袋里摸出一枚两先令的硬币递给她：「能给我买点儿压制牛肉（pressed beef）或者火腿来吗？家里想必还有黄油面包吧？真不好意思麻烦您，我知道您急着回家。」
-
-===Original===
-
-Said Mrs. Huntley, with a rather pathetic laugh, “I’d do a good bit more than that for you, doctor! Why, I’d go to any trouble for you.”
-
-“Mrs. Huntley?”
-
-He moved a little nearer to the old woman.
-
-“You’ve just said that you’d go to any trouble for me﻿—”
-
-“Ay, and so I would! I’ll never forget how good you were to that poor daughter of mine. Why, it’s thanks to you that she died easy. I’m not likely to forget that, however long I may live.”
-
-===Chinese===
-
-亨特利太太带着几分凄然的笑说：「为您，比这多得多的事我都肯做，大夫！嗐，为您什么麻烦我都不怕。」
-
-「亨特利太太？」
-
-他朝老太太挪近了些。
-
-「您刚才说，为了我您什么麻烦都不怕——」
-
-「是啊，我说到做到！我永远忘不了您对我那苦命的闺女有多好。嗐，多亏了您，她才走得安稳。这话我活多久就记多久，一辈子忘不了。」
-
-===Original===
-
-“The time has come when you can do something﻿—something very important﻿—for me,” he said, wondering if he were being wise or foolish.
-
-“Can I, sir? You’ve only got to say what it is. I don’t mind no trouble.”
-
-“I regard you,” he said slowly, “as a very superior person, as well as a very trustworthy one, Mrs. Huntley.”
-
-She grew red with pleasure at his kind, flattering words, and, troubled as he was, Gretorex’s heart went out to her.
-
-“All I want you to do,” he went on, “is to hold your tongue on my behalf. The time may come when you will be asked what sort of visitors I have received since I came to live here. You may be questioned as to whether any ladies ever came to see me﻿—”
-
-He waited a moment, feeling acutely uncomfortable at having to ask the old woman to lie for him.
-
-===Chinese===
-
-「时候到了，您可以为我做一件事——一件顶要紧的事了。」他说着，心里却拿不准这一步是智是愚。
-
-「我能吗，先生？您只管吩咐是什么事。什么麻烦我都不在乎。」
-
-「我把您，」他缓缓地说，「看作一个不同凡俗的人，也是一个极其可靠的人，亨特利太太。」
-
-听了这番善意奉承的话，她高兴得涨红了脸；格雷托雷克斯尽管满腹心事，一颗心也不由得向她倾了过去。
-
-「我要您做的只有一件事，」他接着说，「就是替我把嘴闭严。往后说不定会有人问，我搬来这儿住以后都接待过些什么样的访客。人家兴许还会问，有没有哪位太太小姐来看过我——」
-
-他顿了顿，为不得不求这老太太替自己撒谎而感到万分难堪。
-
-===Original===
-
-“You will be doing me a great service, Mrs. Huntley, if you will answer that no friends ever come to see me unless they have an appointment. Also that, to the best of your belief, the only time you have ever seen any lady here was when I gave a tea-party some time ago. Do I make myself quite clear?”
-
-“Yes, sir, quite clear.”
-
-“And have I your promise?”
-
-“Yes, sir, you have my promise.”
-
-He took her withered, work-worn hand in his.
-
-===Chinese===
-
-「要是人家问起，您就这么答：从不曾有朋友不经预约就来看我；还有，就您所知，您唯一一次在这儿见到哪位太太小姐，是前些时候我办茶会的那一回。您若这样回答，就是帮了我一个大忙，亨特利太太。我说得够清楚了吗？」
-
-「清楚了，先生，够清楚的了。」
-
-「您答应我了？」
-
-「答应了，先生，我向您保证。」
-
-他把她那只枯瘦的、劳作磨损的手握进了自己手里。
-
-===Original===
-
-“I’m very grateful to you. This may mean more to me than you will ever know.”
-
-“I’ll go and get the things for your lunch, sir.”
-
-She shut the door behind her, and a moment later, as he saw her pass the window, a hot tide of humiliation seemed to overwhelm him. He had seen, by the expression on her face, that everything there was to know, she knew.
-
-As for Mrs. Huntley, she felt quite sure that Dr. Gretorex, who, though she knew him to be far from well off, had spared neither time nor money in his care of her dying daughter, was about to figure as a corespondent in a divorce case.
-
-Well, in so far as she could help him, she’d do anything. Lie for him? Of course she would! Where’s the good of caring for a person if you’re not willing to do anything for him or her? Such was Mrs. Huntley’s simple philosophy of life. She was a good hater as well as a good lover. In her fashion she loved Gretorex, but she hated Ivy Lexton.
-
-Those who are called “the poor” are seldom deceived in a man’s or a woman’s real nature and character. They are too close up against the hard realities of life to make many mistakes. It requires no touchstone to teach them the difference between dross and gold.
-
-===Chinese===
-
-「我非常感激您。这件事对我的干系之重，也许远不是您所能知道的。」
-
-「我这就去给您买午饭的东西，先生。」
-
-她随手带上了门。片刻之后，望着她的身影从窗前经过，一股滚烫的屈辱潮水劈头盖顶地涌来，几乎将他吞没。他从她脸上的神情看出来：凡是可知的一切，她全知道了。
-
-至于亨特利太太，她认定格雷托雷克斯医生就要在一桩离婚案里以「共同被告」（corespondent）的身份出场了——她明知他手头远说不上宽裕，可在她那垂死的闺女身上，他费的心血和钱财从来不曾吝惜过。
-
-嗐，只要帮得上他，她什么都肯做。为他撒谎？那还用说，她当然肯！疼一个人，若不肯为他出力，那份疼又算得什么疼？这便是亨特利太太朴素的人生哲学。她爱得真切，恨得也真切。她以她自己的方式爱着格雷托雷克斯，却恨透了艾薇·莱克斯顿。
-
-那些被称作「穷人」的人，在判断一个男人或女人的真实本性与人品时，很少看走眼。他们贴着生活的硬实底子过活，出不了多少岔子。渣滓与真金有什么分别，无需试金石来教他们。
-
----
-
-===Original===
-
-About three o’clock the telephone bell rang again.
-
-Gretorex hoped for a moment to hear Ivy’s voice again, but it was a man who asked, “Can I speak to Dr. Roger Gretorex?”
-
-“My name is Roger Gretorex.”
-
-“I have a matter of business to discuss with you, Dr. Gretorex; and I’m telephoning to know if I may come along now, as you are in?”
-
-===Chinese===
-
-三点钟左右，电话铃又响了。
-
-格雷托雷克斯一时间指望再听到艾薇的声音，可发问的却是个男人：「请问我能同罗杰·格雷托雷克斯医生通话吗？」
-
-「我就是罗杰·格雷托雷克斯。」
-
-「我有件公事要同您商谈，格雷托雷克斯医生；您既然在家，我打电话来问问，眼下是否可以登门。」
-
-===Original===
-
-“Pray do so. But may I ask your name? And would you mind telling me your business?” he called back.
-
-“My name is Orpington. As to my business, it would take too long to explain. But I will be with you in a very few minutes.”
-
-Mechanically Gretorex began to tidy his consulting-room. For the first time in his life he felt horribly afraid, he knew not of what, but that made his dread of the coming inquisition all the sharper, the fuller of suspense.
-
-His mother had managed to keep one conservatory going, and though he had given away a good many of the flowers he had brought up with him this morning, there was still a lovely nosegay on his writing-table. And the sight of these fragrant blossoms recalled poignantly to her son’s mind the woman who had gathered them for him. Was he going to bring sorrow, and what to her would be worse than sorrow﻿—shame﻿—on her honoured name?
-
-===Chinese===
-
-「请务必过来。不过可否请教尊姓大名？还有，可否见告您的来意？」他回道。
-
-「我叫奥平顿（Orpington）。至于来意，说起来话长。不过几分钟后我就到您那儿了。」
-
-格雷托雷克斯木然动手整理起诊室来。他有生以来第一次感到骇人的恐惧，却不知恐惧的是什么；而这一点，反倒让他对行将到来的盘问愈发胆寒，愈发悬心。
-
-他母亲好歹还撑着一间温室；今早他随身带上来的花，虽说已经送出去不少，写字台上仍留着一束可爱的小花。这些芬芳花朵的影子，让做儿子的心头蓦地一阵锥刺，想起了那位为他采下它们的女人。他难道要给她的名字——那受人敬重的名字——带上悲哀，乃至对她而言比悲哀更糟的耻辱吗？
-
-## Prologue / 序章
-===Original===
-“Tell me something about the Lextons, Mary. Where did you pick them up?” asked Lady Flora Desmond of her hostess, Mrs. Hampton. “As I looked at Mrs. Lexton during dinner, I thought I had never seen a prettier face. When I was a child, your little friend would have been what people then called a professional beauty.”
-“She certainly is very pretty, and a regular honeypot! Look at her now, with Miles Rushworth?”
-The speaker nodded towards the wide-open French window of the high-ceilinged, oval eighteenth-century sitting-room. She and two other women were sitting there together after dinner, on the Saturday evening of what Mrs. Hampton thought promised to be a very successful weekend party.
-The window gave access to a broad stone terrace. Beyond the terrace lay a wide lawn, bathed in bright moonlight, and across the lawn sauntered very slowly two figures, that of a tall man, and that of a slender woman dressed in a light-coloured frock. They were moving away from the beautiful old country-house where they were both staying as guests, making for an avenue of beeches.
-
-===Chinese===
-“跟我讲讲莱克斯顿家的事吧，玛丽。你是在哪儿结识他们的？”弗洛拉·德斯蒙德小姐（Lady Flora Desmond）问她的女主人汉普顿太太。“方才席间我瞧着莱克斯顿太太，心想从没见过比这更好看的面孔。在我小时候，你这位小朋友准会被称作当年人们所谓的“职业美人”。”
-
-“她确实生得漂亮，而且是个招人疼的甜姐儿！瞧她这会儿，不正跟迈尔斯·拉什沃思（Miles Rushworth）在一块儿吗？”
-
-说话的人朝那扇敞开的落地长窗扬了扬头。这是一间十八世纪的客厅，顶棚高敞，呈椭圆形。晚饭后，她和另外两位女士正坐在屋里；这天是星期六晚上，在汉普顿太太看来，这个周末聚会正显出一派圆满成功的气象。
-
-长窗外是一方宽阔的石砌露台。露台再往外，是一片开阔的草坪，浸在皎洁的月光里；草坪上有两个人影在缓缓信步——一个是高大的男人，一个是身穿浅色衣裙的窈窕女子。他们正走离这座美丽的古老宅邸——两人都是来这里做客的——朝一条山毛榉林荫道踱去。
-
-===Original===
-Mary Hampton went on, speaking not unkindly, but with a certain tartness: “He took her out in his motor after tea, so she might have left him alone after dinner.”
-“You oughtn’t to complain, my dear! You told me this morning that you had asked the Lextons this weekend so that they could make friends with your millionaire,” observed Joan Rodney.
-She was a sharp-tongued, clever spinster who enjoyed putting her friends right, and telling them home truths. Much was forgiven to Miss Rodney because she was, if sharp-tongued, fundamentally kindhearted.
-“My millionaire, as you call him, is one of the finest amateur billiard-players in England. I made Jack get hold of the best of the young ‘pros.’ He could only spare us this evening, and now that all the men, and two of the women, are either playing or watching the play in the billiard-room, Miles is philandering with Ivy Lexton in the garden!”
-
-===Chinese===
-玛丽·汉普顿（Mary Hampton）接着说，语气不算刻薄，却带着几分酸意：“喝过下午茶他就开车带她出去兜风了，晚饭之后她总该让他清静清静吧。”
-
-“这可怨不得别人，亲爱的！你今早还跟我说，这回请莱克斯顿夫妇来过周末，就为的让他们结识结识你那位百万富翁，”琼·罗德尼（Joan Rodney）说。
-
-她是个伶牙俐齿、聪明过人的老小姐，最喜欢纠正朋友的错处，把逆耳的实话直说给他们听。不过大家都能原谅罗德尼小姐，因为她嘴上虽然厉害，心地到底是善良的。
-
-“我那位百万富翁——随你怎么叫吧——是全英国最出色的业余台球手之一。我特意让杰克去把年轻一代里最棒的一位“职业球手”请了来。他只有今天晚上抽得出空，可如今呢，男的全体，外加两位女士，不是在台球室里打球就是围着看球，迈尔斯倒跑到花园里跟艾薇·莱克斯顿（Ivy Lexton）调情去了！”
-
-===Original===
-“Not philandering, Mary,” observed Lady Flora, smiling. “Mr. Rushworth never philanders.”
-“Well! You know what I mean. It’s my fault, of course. I ought to have known that no party would be big enough to hold Ivy Lexton and another attraction. Last time she was here she snatched such a nice boy from his best girl, and stopped, I’m afraid, a proposal.”
-Lady Flora looked sorry. A plain woman herself, she admired, without a touch of envy, physical beauty more than she admired anything else in the world.
-“I don’t suppose Mrs. Lexton can help attracting men. It’s human nature after all﻿—”
-
-===Chinese===
-“不是调情，玛丽，”弗洛拉小姐含笑说道，“拉什沃思先生从不调情。”
-
-“好吧！你明白我的意思。当然，这都怪我。我早该想到，天下没有够大的聚会，容得下艾薇·莱克斯顿之外再有旁人出风头。上回她来，就把一个怪可爱的青年从他心上人身边抢了过来，恐怕还生生断送了一桩求婚呢。”
-
-弗洛拉小姐面有憾色。她自己容貌平常，对天生的丽质却怀着一种全无妒意的倾慕——世上再没有别的什么更让她如此叹赏的了。
-
-“我想莱克斯顿太太招引男人，也是身不由己。这终究是人性嘛——”
-
-===Original===
-Quoted Joan Rodney, with a sharp edge to her voice:
-
-> “It’s human nature but, if so, oh!
- 
-
- Isn’t human nature low?”
-
-===Chinese===
-琼·罗德尼接口引用道，嗓音里带着尖利的刺儿：
-
-> “人性本是如此；可既然如此，哎呀！
-
->  人性岂非太低贱？”
-
-===Original===
-“Little Ivy isn’t exactly low; at least I hope not,” observed little Ivy’s hostess reflectively. “But I do feel that there’s a curiously soulless quality about her. Though she’s not what people call clever, there’s something baffling about Ivy Lexton. I liked her much better when I first knew her.”
-“She mayn’t be what silly people call clever, but she’s plenty of what used to be called ‘nous,’ ” said Miss Rodney drily. “She engineered her stroll with Mr. Rushworth very cleverly tonight. Your husband was determined to get him into the billiard-room﻿—”
-“She had a good excuse for that, Joan. As I told you yesterday, Jervis Lexton has been looking out for something to do for a long while.”
-Mrs. Hampton turned to her other friend. “It suddenly occurred to me, Flora, that Miles Rushworth, who must have many jobs in his gift, might find Jervis Lexton something to do. Ivy knows that I asked them both for this weekend on purpose that they might meet him. It isn’t easy to get hold of him for this kind of party.”
-
-===Chinese===
-“我们的小艾薇倒谈不上低贱；至少我希望不至于，”小艾薇的女主人若有所思地说。“不过我总觉得她身上有一种奇怪的、没有灵魂的气质。虽说她算不上人们所谓的聪明，艾薇·莱克斯顿身上却有些令人捉摸不透的东西。我刚认识她那会儿，要喜欢她得多。”
-
-“她也许不是蠢人们所谓的聪明，可她有的是老话儿说的那种‘乖觉’（nous），”罗德尼小姐干巴巴地说。“今晚她那一趟同拉什沃思先生的散步，就安排得非常巧妙。你丈夫本来铁了心要拉他进台球室的——”
-
-“她那样做自有充分的借口，琼。我昨天不是跟你说了么，杰维斯·莱克斯顿（Jervis Lexton）想找点事做已经好久了。”
-
-汉普顿太太转向另一位朋友。“弗洛拉，我忽然想到，迈尔斯·拉什沃思手里想必掌握着好些职位，兴许能给杰维斯·莱克斯顿找个事儿做。艾薇知道，我这回特意请他们两口子来过周末，就为的让他们跟他见见面。要请动他来赴这种聚会，可不容易。”
-
-===Original===
-“Have you known the Lextons long, Mary?” asked Lady Flora.
-She felt genuinely interested in Mrs. Jervis Lexton. The quiet, old-fashioned, some would have said very limited, middle-aged widow, and lovely, restless, self-absorbed, and very modern Ivy Lexton, had “made friends.”
-“I have known Jervis ever since he was born. His father was a friend of my father’s. But I had not seen him for years till I ran across him, in town, about three months ago. The last time I had seen him was early in the war, when his father had just died, and he had been given a fortnight’s leave. He’s what Jack calls quite a good sort; but it’s bad for a young man to become his own master at twenty. He seems to have married this lovely little thing when he was twenty-two. That’s six years ago.”
-“They seem to get on very well,” observed Lady Flora.
-
-===Chinese===
-“你认识莱克斯顿夫妇很久了吗，玛丽？”弗洛拉小姐问。
-
-她对杰维斯·莱克斯顿太太当真起了兴致。这位娴静而守旧——有人还会说见识十分有限——的中年寡妇，同这位娇美、不安分、只顾自己而又十足摩登的艾薇·莱克斯顿，竟然“交上了朋友”。
-
-“杰维斯一出世我就认识他。他父亲是我父亲的朋友。可我有好多年没见过他了，直到约莫三个月前，在城里撞见他。上回见面还是大战初期，他父亲刚刚去世，他获准了两周的休假。用杰克的话说，他是个挺不错的人；不过一个年轻人二十岁上就自己当家做主，终究不是好事。他娶这位可爱的小东西，好像是在二十二岁上。那是六年前的事了。”
-
-“他们两口子看样子处得很好，”弗洛拉小姐说。
-
-===Original===
-“I think they do, though I’m afraid they’ve muddled away most of his money in having what Ivy considers a good time. He must have come into a fair fortune, for his father had sold their place just before the war.”
-“What fools young people seem to be today﻿—I mean compared to the old days!” exclaimed Joan Rodney harshly.
-She went on: “John Oram﻿—you know, Mary, the big solicitor﻿—once told me that of ten men who sell their land at any given time, only two have anything of the purchase-price left at the end of ten years.”
-“Jervis Lexton won’t be one of those two men,” said his hostess regretfully. “Ivy told me today that they’re fearfully hard up.”
-
-===Chinese===
-“我想是挺好，只怕他的钱大半都让他们糊里糊涂地折腾光了，全花在艾薇所谓的快活日子里。他必定继承过一笔可观的家产，因为大战前夕他父亲刚把家里的田宅卖掉了。”
-
-“如今的年轻人真是糊涂——我是说，跟从前的人比！”琼·罗德尼尖刻地嚷道。
-
-她接着说：“约翰·奥拉姆（John Oram）——就是那位大律师，玛丽，你知道的——有一回告诉我，在随便哪个年月里卖掉地产的十个人当中，到了十年期满，手里还留着些卖地价钱的，不过两个。”
-
-“杰维斯·莱克斯顿怕是挤不进那两个人里头，”他的女主人惋惜地说。
-
-===Original===
-“People often say that when it is laughably untrue! It’s the fashion to pretend one’s poor. Mrs. Lexton dresses beautifully. She must spend a great deal of money on her clothes,” interjected Joan Rodney.
-“I’m afraid there was no pretence about what Ivy told me this morning. She looked really worried, poor little thing! I do hope she will get something good for Jervis out of Miles Rushworth.”
-“She makes most of her frocks herself; it’s so easy nowadays,” said Lady Flora. And then she added: “She was telling me today about her girlhood. Her father failed in business, through no fault of his own, and for a little while she was on the stage﻿—”
-“Only a walking-on part in a musical comedy,” observed Joan Rodney, “if what her husband, who strikes me as an honest young fellow, told me is true. However, I’m surprised, even so, that she didn’t do better for herself in what I have heard described as the straight road to the peeresses’ gallery, to say nothing of ‘another place.’ ”
-
-===Chinese===
-“人们惯会说这种话，其实假得可笑！装穷如今成了时髦。莱克斯顿太太穿得多讲究。她的衣裳准得花掉好大一笔钱，”琼·罗德尼插嘴道。
-
-“只怕艾薇今早跟我说的话并非装假。她瞧着是真发愁，可怜的小东西！我真心指望她能从迈尔斯·拉什沃思那儿替杰维斯谋到件好事。”
-
-“她那些衣裙多半是自己做的；如今做这个容易得很，”弗洛拉小姐说。接着她又补了一句：“她今天正跟我讲起她少女时候的事。她父亲做买卖破了产——那完全不能怪他——有一小阵子她还在舞台上待过——”
-
-“不过是音乐喜剧里一个走场的龙套，”琼·罗德尼说，“如果她丈夫——我看他是个老实的青年——说的是实话的话。不过即便如此，我还是奇怪，她怎么没在那条人家所谓直通上议院贵妇旁听席的坦途上，给自己谋个更好的前程，更不必说‘另一个去处’了。”
-
-===Original===
-“Joan! Joan!” cried Mrs. Hampton deprecatingly.
-Miss Rodney got up and came across to where her hostess sat under a heavily-shaded lamp.
-She put her left elbow on the marble mantelpiece, and looking down into the other’s now upturned face, “I don’t like your little friend,” she said deliberately. “I’ve been studying her closely ever since she arrived on Thursday afternoon, though she didn’t seem aware of my existence till after lunch today. When I was in America last year, they’d invented a name for that sort of young woman. She’s out, all the time, for what she can get. ‘A gold-digger’﻿—that’s the slang American term for that kind of young person, Mary. I know what I’m talking about.”
-“How can you possibly know?”
-
-===Chinese===
-“琼！琼！”汉普顿太太连声劝阻道。
-
-罗德尼小姐站起身，走到女主人跟前——她正坐在一盏罩着厚灯罩的灯下。
-
-罗德尼小姐把左肘支在大理石壁炉台上，俯视着对方这时仰起来的脸。“我不喜欢你那位小朋友，”她一字一顿地说。“从她星期四下午进门起，我就在细细打量她，虽然直到今天吃过午饭，她好像才发觉世上有我这么一个人。去年我在美国的时候，人家给这种年轻女人起了个名目。她自始至终，都在一心捞取好处。‘淘金女’（gold-digger）——这是美国俚语里对这类年轻人的叫法，玛丽。我知道自己在说什么。”
-
-“你怎么可能知道呢？”
-
-===Original===
-“By instinct, my dear! If I were you I should give pretty Mrs. Lexton a very wide berth.”
-And then, rather to the relief of the other two, she exclaimed, “Having done what’s always foolish﻿—that is, said exactly what I think﻿—I’m off to watch the champion billiard-player.”
-After she had left the room, Mrs. Hampton said slowly, “It’s sad to hear a good woman, for Joan is really a good woman, say such cruel, unkind things.”
-“It’s odd, too, for no one can show more real understanding sympathy when one’s in trouble,” answered Lady Flora in a low voice. She was remembering a time of frightful sorrow in her own life, when Joan Rodney had been one of the few friends whose presence had not jarred on her.
-
-===Chinese===
-“凭直觉，亲爱的！我要是你，就对那位漂亮的莱克斯顿太太敬而远之。”
-
-接着，倒让另外两位暗暗松了口气，她扬声说道：“我干完了一桩素来犯傻的事——也就是把心里的想法原原本本说了出来——这就去看冠军球手打球了。”
-
-她出屋之后，汉普顿太太缓缓说道：“听一个好人——琼实实在在是个好人——说出这样刻薄无情的话来，真叫人难受。”
-
-“这也怪，”弗洛拉小姐低声答道，“因为一个人遭了难，再没有人比她更体贴、更懂人心的了。”她想起自己生平一段惨痛的时日，那时候，琼·罗德尼是少数几位待在她身边不让她心烦的朋友之一。
-
-===Original===
-“Ah, well! She’s devoted to you. Also, you’re an angel, Flora, so there’s no great merit in being kind to you. What Joan Rodney can’t forgive in another woman is youth, happiness﻿—”
-“And, I suppose, beauty,” interjected Lady Flora. “Yet to me there is something so disarming, so pathetic, about Mrs. Lexton.”
-“Then Joan has such a poor opinion of human nature,” went on Mrs. Hampton in a vexed tone. “You heard with what delight she quoted that horrid little bit of doggerel. Still, quite between ourselves, Flora, I must admit that, in a sense, she is more right than she knows about Ivy Lexton.”
-Lady Flora looked dismayed. “In what way, Mary?”
-
-===Chinese===
-“唉，也罢！她一心向着你。再说，你是个天使，弗洛拉，所以待你和善算不得什么功德。琼·罗德尼在别的女人身上不能原谅的，是青春，是幸福——”
-
-“大概还有美貌，”弗洛拉小姐插嘴道。“可是对我说来，莱克斯顿太太身上有那么一种叫人无法设防的东西，那么惹人怜惜。”
-
-“还有，琼把人性看得这样低，”汉普顿太太接着说，语气有些恼恼的。“你听见她念那首难听的歪诗时有多得意。不过，这话只在你我之间说说，弗洛拉，我得承认，从某种意义上说，她对艾薇·莱克斯顿的看法，比她自己意识到的还要正确。”
-
-弗洛拉小姐面露惶惑。“怎么讲呢，玛丽？”
-
-===Original===
-“Ivy is very fond of money, or rather of spending it. In fact she is idiotically extravagant. She is dancing mad, and belongs to the two most expensive night clubs in town. It’s her fault that they’ve frittered away a lot of Jervis Lexton’s capital. Also, there’s a side to her, for all her pretty manners, that isn’t pretty at all.”
-“How d’you mean?” and the other looked puzzled.
-Mrs. Hampton hesitated. Then she smiled a little ruefully. “My maid told me that when Ivy arrived she was quite rude to Annie﻿—you know, my nice old housemaid?﻿—because there was no bottle of scent on her dressing-table! There was one, it seems, last time she was here. It had been left by some visitor﻿—I don’t undertake to provide such luxuries.”
-“That doesn’t sound very nice, certainly,” Lady Flora looked naively surprised.
-
-===Chinese===
-“艾薇太爱钱了——或者说，太爱花钱了。事实上她挥霍起来简直没脑子。她跳舞跳得着魔，是城里两家花费最昂贵的夜总会的会员。他们把杰维斯·莱克斯顿那么多本金零敲碎打地折腾掉，就是她的缘故。再者，别看她仪态娇美，她还有一面可一点也不娇美。”
-
-“这话怎么讲？”对方露出困惑的神色。
-
-汉普顿太太迟疑了一下，随即自嘲地微微一笑。“我的贴身女仆告诉我，艾薇到的那天，对安妮（Annie）相当无礼——你认识安妮的，我那个和气的老女仆？——就因为她的梳妆台上没有摆香水！说是上回她来的时候倒是有一瓶。那是哪位客人落下的——这类奢侈品我可不负责供应。”
-
-“这听上去确实不怎么样，”弗洛拉小姐显出天真的惊讶。
-
-===Original===
-“Then, if I’m to be really honest, my dear, there’s no doubt that one reason why Joan Rodney has taken such a ferocious dislike to Ivy Lexton is owing to the fact that I stupidly told Ivy this morning of Joan’s marvellous bit of luck﻿—I mean of that big legacy from the American cousin. I’m afraid that’s why Ivy, who behaved all yesterday as if Joan hardly existed, began at once to make up to her! But pretty ways are very much lost on our Joan.”
-She began to laugh. She really couldn’t help it, remembering the way her friend had received the younger woman’s overtures of friendship.
-Lady Flora looked disturbed, for she was one of those rare human beings to whom it is a pain to think ill of anybody.
-“After all, Joan’s money is of no good to anyone but herself, Mary? I don’t see why you should suppose poor little Mrs. Lexton made up to her because of that legacy.”
-
-===Chinese===
-“再有，倘若要我说实话，亲爱的，那么毫无疑问，琼·罗德尼之所以这样穷凶极恶地厌恶艾薇·莱克斯顿，其中一个缘故就是：今早我蠢头蠢脑地告诉了艾薇琼那桩了不得的好运——我是说她那位美国表亲留下的那笔巨额遗产。恐怕正为这个，艾薇——昨天一整天还装得好像世上根本没有琼这个人似的——立刻就开始巴结她了！只是咱们这位琼，对甜言蜜语丝毫不为所动。”
-
-她笑了起来。想起她那位朋友接受这位年轻太太示好时的那副样子，她实在忍不住。
-
-弗洛拉小姐显得很不安，因为她是那种罕见的人：把人往坏处想，对她自己就是一桩痛苦。
-
-“说到底，琼的钱除了她自己，对谁也没用处呀，玛丽？我不明白你凭什么认定可怜的莱克斯顿太太是冲着那笔遗产去巴结她的。”
-
-===Original===
-The other looked at her fixedly.
-“Ivy Lexton has a good deal in common with the heroine of Jack’s favourite drawing-room story.”
-“What story?” asked Lady Flora. Her host’s rather sly sense of humour had never appealed to her, though they were quite good friends.
-
-===Chinese===
-对方直勾勾地望着她。
-
-“艾薇·莱克斯顿跟杰克最得意的那则客厅笑话里的女主角，大有相似之处。”
-
-“什么笑话？”弗洛拉小姐问。男主人那种有点促狭的幽默感，她从来不怎么欣赏，尽管他们交情很不错。
-
-===Original===
-“The story of the lady who said to her husband, ‘Oh, do let’s go and see them; they’re so rich!’ to be met with the answer, ‘My dear, I would if it was catching!’ ”
-Lady Flora looked a little puzzled. “He was quite right. Money is not catching, though I suppose most people wish it were.”
-“A great many people are convinced that it is, Flora, and our little Ivy is among them. I’m sure she feels that if she rubs herself up against it close enough, a little will certainly come off. And I’m not sure, in her case, that she’s not right!”
-But Lady Flora could be obstinate in her mild way.
-
-===Chinese===
-“就是那位太太的故事呀。她对丈夫说：‘哦，咱们去拜访拜访他们吧，他们多有钱啊！’结果得到的回答是：‘亲爱的，钱要是能沾上人，我就去！’”
-
-弗洛拉小姐显得有点迷惑。“他说得挺对。钱是不会沾上人的，不过我猜多数人都巴望着能沾上。”
-
-“许许多多的人却深信钱能沾上人，弗洛拉，咱们的小艾薇就是其中之一。我敢肯定她觉得，只要往钱跟前贴得够紧，就准能蹭下一点来！而且就她而言，我还真不敢说她想错了！”
-
-不过弗洛拉小姐也会以她那温和的方式固执己见。
-
-===Original===
-“I like Mrs. Lexton,” she said gently. “I’m going to call on her when we’re all in town again. She’s promised to take me to a nice quiet night club. I’ve always longed to see one. I want my sister-in-law, I mean Jenny, to know her. Jenny loves young people. She gives amusing little dances﻿—”
-“I think you’ll make a mistake if you introduce Ivy to the Duchess.”
-“I don’t see why, my dear? After all, Mary, your little friend has been very sweet to me, and that though she knows I’m really poor.”
-The other woman gave a quick look at her friend. Sometimes she thought Flora Desmond too good, too simple, even for human nature’s daily food.
-
-===Chinese===
-“我喜欢莱克斯顿太太，”她轻声说。“等大家再回到城里，我要去拜访她。她答应带我去看一家又好又清静的夜总会。我一直巴望见识见识呢。我还要让我弟媳——就是珍妮（Jenny）——认识认识她。珍妮喜欢年轻人。她常办些有趣的小舞会——”
-
-“我看你要是把艾薇引见给公爵夫人，可就办错事了。”
-
-“我不明白为什么，亲爱的？说到底，玛丽，你这位小朋友待我一直很好，何况她是明知道我实在穷得很的。”
-
-对方飞快地瞥了她的朋友一眼。有时候她想，弗洛拉·德斯蒙德这般善良、这般单纯，拿来充当凡人俗性的日常食粮，未免太过了。
 
 ## V / 五
 ===Original===
@@ -5396,6 +4620,672 @@ Indeed, she, Janey Berwick herself, felt strongly prejudiced against Roger Greto
 「这我一点也不奇怪。」她低声说。
 
 确实，她，杰妮·伯威克自己，也对罗杰·格雷托雷克斯怀着强烈的偏见。
+
+## IX / 九
+
+===Original===
+
+Roger Gretorex had gone back to his consulting-room after a long morning’s round. He loved his work, yet today his heart was not in it, for he was extraordinarily excited, and moved as he had never before felt moved in his twenty-eight years of life.
+
+He had come up early from Sussex by a workman’s train, and had found waiting for him an undated and unsigned note in Ivy Lexton’s handwriting:
+
+> I’m not quite sure if you are in London; but I know you will be very sorry to hear that Jervis died suddenly last night.
+> I hardly know what I am doing﻿—the shock has been so great. Nurse says his heart must have given way. I would rather not see anybody for a little while.
+
+===Chinese===
+
+罗杰·格雷托雷克斯做完了漫长的上午巡诊，回到自己的诊室。他热爱本行，可今天心却不在上面，因为他格外亢奋，心头涌动着一种他二十八年的生命里从未体味过的激动。
+
+他一早从萨塞克斯搭工人列车上来，发现有张没有日期、也不具名的便条在等着他，是艾薇·莱克斯顿的笔迹：
+
+> 我说不准你在不在伦敦；但我知道，杰维斯昨晚突然去世的消息，你听了会非常难过。
+> 我几乎不知道自己在做什么——打击太大了。护士说，他的心脏一定是撑不住了。眼下这一阵子，我谁都不想见。
+
+===Original===
+
+Now that his morning’s work was over, he was free to commune with his own thoughts, and to dwell on what the future now held for him﻿—a lifetime of bliss with the woman whom he worshipped, and who had given him the greatest proof of her love a woman can give a man.
+
+His cherished darling was free﻿—free to become, after a decent interval had elapsed, his adored, honoured wife in the face of the world! He thanked God that he had never let his mother know the truth concerning their past relations. He thanked God again that the only time the two had met had been in those early days when he and Ivy had just been friends, and when he, at any rate, had thought that so they would remain.
+
+True, his mother was far too clever, too devoted to him, her only child, not to guess, even then, that he was in love with Ivy. She had even ventured to say a word to him as to the danger of too close a friendship with a married woman. And he had bitterly resented it. He remembered her words, and his answer, “You’re wrong, mother. Ivy Lexton is the best and purest woman I have ever known!”
+
+===Chinese===
+
+上午的工作既已了结，他终于可以独自沉潜于自己的思绪，细想如今摆在他面前的未来——同他崇爱的那个女人共度一生的至福；而她，已经把一个女人所能给予男人的最重大的爱情证明给了他。
+
+他视若珍宝的爱人自由了——只等挨过一段合乎体统的时日，便能当着世人的面，成为他敬爱的、名正言顺的妻子！他感谢上帝，从未让母亲知晓他们往日关系的真相。他再度感谢上帝：婆媳二人唯一的一次见面，还是在早年间——那时他和艾薇不过是朋友，至少他自己当时以为，两人会永远止乎此。
+
+诚然，他母亲太聪明，也太疼他这个独子，即便在那时也不会猜不到他爱上了艾薇。她甚至壮着胆子提点过他一句，说同一个有夫之妇过从太密自有危险。而他当时怨愤得很。他记得她的话，也记得自己的回答：「您错了，母亲。艾薇·莱克斯顿是我平生所知最好、最纯洁的女人！」
+
+===Original===
+
+No wonder that, as he had gone in and out of the poor dwellings of his patients this morning, he had asked himself, again and again, how long it would be before he and Ivy could declare their love?
+
+He remembered a war widow in their neighbourhood who had married again within four months of her husband’s being killed. Still, the world is very different in peacetime from what it is in wartime. All he would have to consider would be his own mother’s sense of what was right and fitting.
+
+Ivy’s friends? His sensitive lips curled in disdain. They would scarcely be surprised if she remarried a week after her husband’s death!
+
+Then, suddenly, there came over him a feeling which, to such a man as Roger Gretorex, was painfully like shame.
+
+===Chinese===
+
+怪不得今天上午，他在病人的贫寒住所里进进出出时，一遍又一遍地问自己：还要多久，他和艾薇才能公开他们的爱情？
+
+他记得他们街区有位战争寡妇，丈夫阵亡不出四个月便改嫁了。话虽如此，和平年月的世界毕竟不同于战时。他所要顾虑的，唯有自己母亲心里那把对错与体统的尺子。
+
+艾薇的那些朋友？他敏感的双唇鄙夷地一撇。丈夫死后一个星期她就再嫁，他们也不见得会吃惊！
+
+接着，一种情绪突然攫住了他；对罗杰·格雷托雷克斯这样的人来说，那情绪痛切得近乎羞愧。
+
+===Original===
+
+Jervis Lexton had been something of a wastrel and all of a fool, but the young man had also been, according to his lights, a good husband. It was not Jervis’s fault that Ivy had never loved him. Her heartless, money-loving mother had forced her into the marriage when she was almost a child. Such was the story she had told Gretorex, and that story he implicitly believed.
+
+He told himself that the only decent thing to do, now, would be to write her a short note of regret and sympathy, as cold and colourless as hers had been.
+
+How he longed, how he ached, to see her! But it was clear she wished to see no one, not even him, the one closest to her, yet.
+
+The long morning of pent-up emotion, and of really hard work, had tired him out﻿—made him feel, too, suddenly very hungry. He got up and took his hat off the peg on the door, intending to snatch a hasty meal at a restaurant in Victoria Street hard by.
+
+===Chinese===
+
+杰维斯·莱克斯顿固然多少是个浪荡子，而且彻头彻尾是个蠢人，可就这个青年自己的处世之道而言，他也算得上一位好丈夫。艾薇从未爱过他，那不是杰维斯的过错。是她那无情而贪财的母亲，在她几乎还是个孩子的时候，硬把她塞进了这门婚事。这是她对格雷托雷克斯讲的说法，而他对这说法深信不疑。
+
+他告诉自己，眼下唯一得体的做法，是给她写一封简短的吊唁慰问信，写得同她那封一样冷淡、一样平板。
+
+他多么渴望见到她，想得心口发疼！可她显然谁也不愿见——就连他这个与她最亲的人，眼下也不例外。
+
+一上午积压的情绪，加上实打实的操劳，早把他拖得疲惫不堪——还让他突然觉得饿得很了。他站起身，从门上的挂钉摘下帽子，打算就近去维多利亚街（Victoria Street）一家餐馆匆匆吃一顿。
+
+===Original===
+
+Then, just as he was turning towards the door, the telephone bell rang. With a feeling of irritation he took up the receiver.
+
+“Yes?” he called out impatiently.
+
+And then there came over him a thrill of intense joy, for the voice which said in a tremulous tone, “Is that you, darling?” was Ivy Lexton’s voice.
+
+She had not called him “darling” once, since her return to London, and that though he knew she often used the endearing term, even to the pet dogs of her women friends.
+
+===Chinese===
+
+就在他转身朝门口走去时，电话铃响了。他心头一阵烦躁，拿起了听筒。
+
+「喂？」他不耐烦地应了一声。
+
+随即，一阵强烈的喜悦贯穿全身——那个用颤抖的声调问「是你吗，亲爱的？」的声音，正是艾薇·莱克斯顿的声音。
+
+自打她回到伦敦，一次也没叫过他「亲爱的」——尽管他知道，这爱称她常挂在嘴边，连女友们的爱犬她也这么叫。
+
+===Original===
+
+“Of course it is,” he answered tenderly. “How are you, dearest? A little less tired and”﻿—he forced himself to add the word﻿—“unhappy?”
+
+And then he heard her voice again; but now it was full of a kind of cold urgency.
+
+“I’ve something so dreadfully important to say to you﻿—are you alone in the house?”
+
+“Absolutely alone,” he called back reassuringly.
+
+He did not count Mrs. Huntley, the old woman who lived a door or two off, and who “did” for him, as anybody.
+
+===Chinese===
+
+「当然是我。」他柔声答道，「你好吗，最亲爱的？不那么累了，也不那么——」他硬逼着自己补出那个词——「难过了？」
+
+接着他又听见了她的声音；可这一次，那声音里满是某种冷冰冰的急迫。
+
+「我有件要紧得不得了的事要对你说——屋里就你一个人吗？」
+
+「就我一个人。」他宽慰地回了一声。
+
+他没有把亨特利太太算在内——那老太太住在隔一两个门的地方，替他「打杂」料理家务，在他眼里算不得什么人。
+
+===Original===
+
+“Please don’t say my name, and I won’t say yours. Telephones are tapped sometimes, and I’m so﻿—so frightened,” came the whispered words.
+
+There followed a long pause, and Gretorex suddenly felt filled with an unreasoning sensation of acute apprehension. There had been that in Ivy’s tremulous tones which he had never heard there before﻿—a note of horrible fear.
+
+“Are you listening?” came at last the beloved voice, sounding now startlingly near.
+
+“I can hear you perfectly.”
+
+“Something so dreadful has happened! I don’t know how to tell you. It’s so﻿—so strange. You’d never guess what it was!”
+
+===Chinese===
+
+「请别说出我的名字，我也不说你的。电话有时候会叫人窃听，我好怕——好害怕。」传来的是压得低低的话语。
+
+接着是长长的静默，格雷托雷克斯骤然被一种莫可名状的尖锐忧惧攫住。艾薇那颤抖的声调里，有一样他从未听到过的东西——一丝骇人的惧意。
+
+「你在听吗？」那令他爱恋的声音终于又响起，此刻近得吓人。
+
+「我听得清清楚楚。」
+
+「出了一件可怕透顶的事！我不知道怎么说出口。这事太——太蹊跷了。你怎么也猜不到是什么！」
+
+===Original===
+
+He tried to curb his anxiety, his suspense, his impatience.
+
+“What is it that has happened?” he asked quietly.
+
+Again there followed a long unnatural pause. Then, at last, Ivy Lexton breathed the words:
+
+“The doctors found out yesterday that poor﻿—you know who I mean﻿—did not die what they call a natural death.”
+
+“Not a natural death?” he repeated in a tone of amazement. “What do you mean, darling?”
+
+“They say he died of some kind of poison.”
+
+===Chinese===
+
+他竭力按捺住自己的焦灼、悬念和急躁。
+
+「到底出了什么事？」他平静地问。
+
+又是一阵长长的、反常的沉默。末了，艾薇·莱克斯顿才吐出那几句话：
+
+「医生们昨天查出来了，可怜的——你知道我说的是谁——死得并不是他们所谓的那种自然死亡。」
+
+「不是自然死亡？」他愕然重复道，「你这是什么意思，亲爱的？」
+
+「他们说他死于某种毒药。」
+
+===Original===
+
+“Poison! D’you mean he committed suicide?” he asked incredulously.
+
+“Oh, no, they don’t think that.”
+
+Then, in a tone of great relief, she added: “But I suppose he may have done so.”
+
+Gretorex felt not only exceedingly surprised, but inexpressibly shocked as well.
+
+“I should be very loth to believe that,” he said at last.
+
+===Chinese===
+
+「毒药！你是说他自寻短见了？」他难以置信地问。
+
+「哦，不，他们不这么认为。」
+
+随后她用大大松了口气似的声调补了一句：「不过我想，他倒也可能是自己寻了短见。」
+
+格雷托雷克斯不仅万分诧异，更感到难以言表的震惊。
+
+「我很不愿意相信这种事。」他终于说道。
+
+===Original===
+
+“What I really want to tell you is that a dreadful man has been to see me this morning. He’s only been gone about half an hour. I was afraid to telephone from my own﻿—” She waited a moment, then uttered the word “house.” “I’m speaking from a call office.”
+
+“What did the man say? Who was he?” he asked.
+
+“He had to do with the police and he said he was going to see you as soon as he’d had something to eat. I said you generally went to your club to lunch, and that you wouldn’t be back before three.”
+
+“Why should he want to see me?” Gretorex said wonderingly.
+
+“He seemed to know so much about you. So much”﻿—her voice sank﻿—“about *us*. He asked me such funny questions, darling. Of course I told him﻿—I told him,” her voice faltered, “that you were just a great friend of mine and of﻿—you know of whom?”
+
+===Chinese===
+
+「我真正要告诉你的是，今天上午有个可怕的男人来见过我。他走了才半个钟头左右。我不敢从自己的——」她顿了顿，才吐出「家里」二字。「我这是在公用电话亭（call office）打的电话。」
+
+「那人说了什么？他是什么人？」他问。
+
+「他是同警方打交道的人，他说一吃过东西就要来见你。我说你午饭通常都去俱乐部吃，三点之前回不来。」
+
+「他为什么要见我？」格雷托雷克斯纳闷地说。
+
+「他好像知道你好多事。好多——」她的声音沉了下去，「关于*我们俩*的事。他问了我好些古怪的问题，亲爱的。我当然告诉他——我告诉他，」她的声音发起颤来，「说你只不过是我的一位要好朋友，还有——你知道是谁的朋友吧？」
+
+===Original===
+
+“So I am. So I was﻿—”
+
+But Roger Gretorex was no fool, and his whole being had become flooded, these last few moments, with an awful sensation of dismay and foreboding.
+
+“Tell me exactly what it was this man asked you, and what you said to him, my pet?”
+
+He tried to make his voice sound confident and reassuring.
+
+“I can’t tell you everything over the telephone. It would take too long. He wasn’t really disagreeable. In fact, we ended up quite good friends. But he said it was his duty to find out the truth, as that horrible man﻿—you know whom I mean?”
+
+===Chinese===
+
+「我确实是。我向来是——」
+
+可罗杰·格雷托雷克斯不是傻子；这最后几分钟里，一种可怕的惊惶与不祥的预感，早已漫过了他的整个身心。
+
+「原原本本告诉我，那人问了些什么，你又怎么答的，我的小宝贝？」
+
+他竭力让自己的嗓音听上去笃定，能宽慰人。
+
+「电话里没法把一切都告诉你，那说来话就长了。其实他倒不怎么讨人嫌。到后来我们简直成了好朋友。可他说，查明真相是他的职责，因为那个可恶的男人——你知道我指的是谁吧？」
+
+===Original===
+
+“No,” he called back rather sharply, “I have no idea whom you mean! Can’t you speak plainly, darling? No one is in the least likely to be listening over the wire.”
+
+And then she breathed the one name that she did breathe during that strange, to Gretorex that terrible and ominous, telephone conversation.
+
+“I mean Dr. Berwick, of course. He told them, I suppose, about you.”
+
+“Who do you mean by ‘them’?”
+
+“The people at Scotland Yard.”
+
+“But what could Dr. Berwick tell anybody about me?”
+
+===Chinese===
+
+「不知道，」他相当生硬地回道，「我根本不知道你指谁！你就不能说明白些吗，亲爱的？总不会有人在线上偷听。」
+
+随后，她轻轻吐出了一个名字——在那场古怪的、在格雷托雷克斯听来可怖而不祥的电话里，她唯一吐出的一个名字。
+
+「我当然是指伯威克医生。我想，是他对他们讲了你的事。」
+
+「你说的『他们』是谁？」
+
+「苏格兰场（Scotland Yard）的人。」
+
+「可伯威克医生能对别人讲出我什么来？」
+
+===Original===
+
+“That you used to come to the flat﻿—that we were friends.”
+
+And then, in an imploring voice that was scarcely audible, she murmured:
+
+“You won’t give me away, dear? You will never let anyone know that﻿—”
+
+Interrupting her he exclaimed, “There’s nothing to give away! You and I have only been friends﻿—nothing more.”
+
+He felt a thrill of relief when she said, in a more natural tone:
+
+===Chinese===
+
+「说你从前常到公寓来——说我们是朋友。」
+
+随后，她用一种几乎听不见的恳求声低语道：
+
+「你不会出卖我的，对吧，亲爱的？你永远不会让任何人知道那件——」
+
+他打断她，扬声道：「没什么可出卖的！你我不过是朋友——仅此而已。」
+
+待她用比较自然的口吻说出下面的话时，他感到一阵宽慰：
+
+===Original===
+
+“That’s exactly what I said. I mean that’s what I told the man who came from Scotland Yard. I think he did believe me at last, but﻿—”
+
+“Yes?” asked Gretorex anxiously. “But what, my dear?”
+
+“I was silly enough to let out that you had been rather fond of me, in a sort of a way.”
+
+“I’m sorry you did that. I’m afraid that was a mistake. I mean﻿—”
+
+“I know what you mean! The moment I’d said it I saw what a mistake I’d made! But he spoke as if he already knew such a lot, or at any rate, some part of it.”
+
+===Chinese===
+
+「我正是这么说的。我是说，我就是这么告诉那个从苏格兰场来的人的。我想他最后确实信了我的话，可是——」
+
+「可是什么？」格雷托雷克斯焦急地问，「怎么了，亲爱的？」
+
+「我傻乎乎地漏了口风，说你多少有些喜欢过我，有那么几分意思。」
+
+「你这么说我很难过。恐怕这是个失着。我是说——」
+
+「我知道你想说什么！话一出口我就明白自己铸成了大错！可他那口气，仿佛本来就知道好多，至少也知道一部分。」
+
+===Original===
+
+He said patiently, “What part of it?”
+
+“That even if I didn’t care for you, you had been very fond of me.”
+
+“I don’t see that our private affairs are anyone’s business but our own,” he said savagely.
+
+She answered despairingly, “Neither do I. But there it is! I know he’ll talk about me to you.”
+
+Gretorex felt as if he were living through a hideous nightmare. What could, what did, all that Ivy had said, and was saying, mean?
+
+“There’s something else I must tell you and warn you about, before I ring off. The man actually asked me, darling, if I’d ever been to see you﻿—I mean alone. Of course I said no, that I had never been alone to see you. Why should I? But I did tell him about the time I came to tea with Rose Arundell, when Captain Chichester came too. The man from Scotland Yard is sure to ask you about that﻿—at least I’m afraid so.”
+
+===Chinese===
+
+他耐着性子问：「哪一部分？」
+
+「就是说，纵然我无心于你，你却一直非常喜欢我。」
+
+「我不明白，你我之间的私事，除了我们自己还与什么人相干。」他狠狠地说。
+
+她绝望地答道：「我也不明白。可事情已经这样了！我知道他会在你面前议论我。」
+
+格雷托雷克斯只觉得自己正陷在一场狰狞的梦魇里。艾薇方才说过的、此刻正在说的这一切，能是什么意思？究竟是什么意思？
+
+「挂电话之前，我还有件事必须告诉你，提醒你。那人竟然问我，亲爱的，问我去没去见过你——我是说单独去。我当然说没有，说我从未单独去见过你。我为什么要去呢？不过我确实跟他提了那回我同罗丝·阿伦德尔一起去喝茶、奇切斯特上尉（Captain Chichester）也来了的事。苏格兰场那人准会问你这个——至少我怕是这样。」
+
+===Original===
+
+“About my tea-party? Why should he?”
+
+“No, no,” she cried shrilly.
+
+Then, in a low tone, she uttered the words, “He’ll certainly ask you whether I ever came to see you alone, at Ferry Place. Don’t you understand?”
+
+“I hear what you say. But everyone we know is aware that we’ve been great friends. There’s no mystery about it.”
+
+“That’s what I said. And also that you were so fond of﻿—you know who, and he so fond of you.”
+
+===Chinese===
+
+「问我那次茶会？他为什么要问？」
+
+「不，不是，」她尖声叫道。
+
+随后她压低嗓音说：「他肯定会问你，我到底有没有单独去费里街见过你。你还不明白吗？」
+
+「你的话我听见了。可我们认识的人谁都知道，我们是要好的朋友。这里面毫无秘密可言。」
+
+「我也是这么说的。我还说，你那么喜欢——你知道的那位，而他也那么喜欢你。」
+
+===Original===
+
+To that Gretorex made no answer. In a sense it was true that poor Jervis Lexton had become quite fond of him, and that this was so had made him feel wretched and ashamed.
+
+“Forgive me for having worried you, dear﻿—”
+
+There was something﻿—he would not even to himself use the words﻿—cringing, even abject, in the tone in which she uttered that poor little sentence.
+
+He answered at once, “You could never worry me, my darling! I can’t help thinking there’s some queer, spiteful enemy of yours, some cruel woman, behind all this?”
+
+She cried hysterically, “It’s a spiteful, cruel man! It’s Dr. Berwick﻿—I know it is!”
+
+===Chinese===
+
+这话格雷托雷克斯没有接茬。从某种意义上说，可怜的杰维斯·莱克斯顿确实变得相当喜欢他，而事实如此，也正让他感到痛苦而羞愧。
+
+「原谅我让你烦心了，亲爱的——」
+
+她说出这句可怜巴巴的话时，语气里有种东西——连对他自己，他都不肯用出那两个字——卑屈，甚至是低声下气。
+
+他立刻答道：「你永远不会让我烦心，我亲爱的！我总不免觉得，这一切背后藏着你哪个古怪刁毒的冤家，哪个狠毒的女人？」
+
+她歇斯底里地叫道：「是个歹毒、狠心的男人！是伯威克医生——我知道就是他！」
+
+===Original===
+
+“But why d’you think that, darling?”
+
+Gretorex waited a moment, then asked in almost a whisper, “Was he fond of you? Did he make love to you?”
+
+She was so long in answering his question that, for a moment, he thought they had been cut off. Then he heard the muffled reply, “Not exactly, though of course he liked me. But﻿—but he hated you! I do know that.”
+
+“I see,” and he thought that he did.
+
+“Dr. Berwick wouldn’t sign some kind of a certificate which nurse says a doctor always has to sign when a person dies,” she went on. “You know what I mean?”
+
+===Chinese===
+
+「可你为什么这么想呢，亲爱的？」
+
+格雷托雷克斯等了片刻，然后近乎耳语地问：「他喜欢你吗？他向你求过爱吗？」
+
+她迟迟不答，有一会儿工夫，他都以为线路断了。随后他听到那声闷闷的回答：「说不上，不过他当然喜欢过我。可是——可是他恨你！这个我确实知道。」
+
+「我明白了。」而且他自认为的确明白了。
+
+「伯威克医生不肯签一种什么证明书——护士说，人死了，医生总得签那么一张的，」她继续道，「你明白我的意思吧？」
+
+===Original===
+
+“Yes.”
+
+“That’s why they had what is called a postmortem, and found out my poor sweet had been﻿—” her voice faltered.
+
+It was, even now, like a blow between the eyes for Gretorex to hear Ivy call Jervis “my poor sweet.”
+
+Again she waited a while then he heard her whispered, agitated, half-question:
+
+“I do so wonder what that man will say to you? I feel so horribly nervous.”
+
+===Chinese===
+
+「明白。」
+
+「所以才做了那种叫验尸的检查，查出我可怜的心肝是——」她的声音颤了颤。
+
+直到此刻，听见艾薇管杰维斯叫「我可怜的心肝」，对格雷托雷克斯来说，仍像照着眉心挨了一记重击。
+
+她又停了片刻，随后他听见她那句低低的、心神不宁的半是问话：
+
+「我实在想知道那人会对你说些什么？我心里紧张得要命。」
+
+===Original===
+
+He said impatiently, “I don’t suppose he’ll say much. But of course it’s the business of the police to get in touch with everyone who can throw even a little light on a mysterious death.”
+
+“You’ll be very, very careful?”
+
+For the moment he could not think what she meant.
+
+Then, with a painful feeling of self-rebuke and fear, he hastened to reassure her, “Of course I will! Not that there’s anything to be careful about.”
+
+“I must go home now,” and he heard her blow him a kiss.
+
+===Chinese===
+
+他不耐烦地说：「我想他说不了什么。不过，但凡能为一桩离奇的死亡照亮一星半点的人，警方照例都要一一寻访。」
+
+「你会千万、千万小心的吧？」
+
+一时之间，他竟想不明白她这话的意思。
+
+随即，带着一种痛切的自责与忧惧，他赶紧宽慰她：「我当然会小心！倒不是说真有什么要小心的。」
+
+「我现在得回家了。」说着，他听见她给他飞了个吻。
+
+===Original===
+
+She hadn’t done that for﻿—it seemed an eternity to him.
+
+He hung up the receiver, went across to his writing-table, and sat down. He must think hard, and prepare some sort of story. But even now he could not imagine why his name, his personality, were being brought into this mysterious affair of Jervis Lexton’s sudden death.
+
+Jervis Lexton’s death caused by poison? And the police already making inquiries? The whole story sounded incredible to Roger Gretorex. He told himself that of course some extraordinary mistake had been made. But whose mistake?
+
+His mind turned at last to Dr. Berwick. He had only seen the man once﻿—and a damned offensive fellow he had seemed to be! So much did Gretorex remember. But Berwick was more than that﻿—he was a blackguard who had made love to a patient’s wife.
+
+Poor little Ivy! Poor precious little love! No wonder she had been frightened, made quite unlike her gay, brave self, by the ordeal she had just gone through. How he longed to go and seize her in his arms, to bear her away to some place where they could be just themselves﻿—lovers!
+
+===Chinese===
+
+她有多久没这样了——在他看来，仿佛已隔了一世。
+
+他挂上听筒，走到写字台前坐下。他必须好好想一想，编出一套说辞来。可直到此刻，他仍想不明白：自己的名字、自己这个人，怎么会牵进杰维斯·莱克斯顿猝死这桩离奇的案子。
+
+杰维斯·莱克斯顿死于毒药？警方已经在查问了？这整套说法在罗杰·格雷托雷克斯听来匪夷所思。他对自己说，这必定是出了什么非同小可的差错。可又是谁的差错呢？
+
+他的思绪终于转到伯威克医生身上。此人他只见过一面——而且当时就显得是个混账透顶的家伙！这一点格雷托雷克斯记得清楚。可伯威克不止如此——他是个向病人之妻求爱的无赖。
+
+可怜的小艾薇！可怜的、娇贵的小爱人！难怪她受了惊吓，全然不像平日那个快活、勇敢的自己——她刚熬过了那样一场磨难。他多么渴望奔过去把她搂进怀里，带她远走一方天地，在那里他们可以只做他们自己——一对恋人！
+
+===Original===
+
+The thought of a crowded restaurant was intolerable. He no longer felt hungry. Besides, the man, he supposed him to be a detective, mentioned by Ivy, would soon be here.
+
+All at once he heard the sounds made by a broom in the passage outside.
+
+He opened the door. “Will you come in here for a moment, Mrs. Huntley?”
+
+The old woman shuffled into the room, and he looked at her fixedly.
+
+“I feel very tired today﻿—too tired to go out.”
+
+Taking a two-shilling piece out of his pocket, he handed it to her: “Will you get me some pressed beef or ham? I suppose there’s bread and butter in the house? I’m ashamed to bother you, for I know you’re in a hurry to get home.”
+
+===Chinese===
+
+一想到人声鼎沸的餐馆，他就无法忍受。他已不觉得饿了。况且，艾薇提到的那个人——他料想是位探员——很快就要到了。
+
+蓦地，他听见外面过道里传来扫帚的声响。
+
+他打开房门。「能进来待一会儿吗，亨特利太太？」
+
+老太太拖着脚步进了屋，他定定地望着她。
+
+「我今天累得很——累得不想出门了。」
+
+他从口袋里摸出一枚两先令的硬币递给她：「能给我买点儿压制牛肉（pressed beef）或者火腿来吗？家里想必还有黄油面包吧？真不好意思麻烦您，我知道您急着回家。」
+
+===Original===
+
+Said Mrs. Huntley, with a rather pathetic laugh, “I’d do a good bit more than that for you, doctor! Why, I’d go to any trouble for you.”
+
+“Mrs. Huntley?”
+
+He moved a little nearer to the old woman.
+
+“You’ve just said that you’d go to any trouble for me﻿—”
+
+“Ay, and so I would! I’ll never forget how good you were to that poor daughter of mine. Why, it’s thanks to you that she died easy. I’m not likely to forget that, however long I may live.”
+
+===Chinese===
+
+亨特利太太带着几分凄然的笑说：「为您，比这多得多的事我都肯做，大夫！嗐，为您什么麻烦我都不怕。」
+
+「亨特利太太？」
+
+他朝老太太挪近了些。
+
+「您刚才说，为了我您什么麻烦都不怕——」
+
+「是啊，我说到做到！我永远忘不了您对我那苦命的闺女有多好。嗐，多亏了您，她才走得安稳。这话我活多久就记多久，一辈子忘不了。」
+
+===Original===
+
+“The time has come when you can do something﻿—something very important﻿—for me,” he said, wondering if he were being wise or foolish.
+
+“Can I, sir? You’ve only got to say what it is. I don’t mind no trouble.”
+
+“I regard you,” he said slowly, “as a very superior person, as well as a very trustworthy one, Mrs. Huntley.”
+
+She grew red with pleasure at his kind, flattering words, and, troubled as he was, Gretorex’s heart went out to her.
+
+“All I want you to do,” he went on, “is to hold your tongue on my behalf. The time may come when you will be asked what sort of visitors I have received since I came to live here. You may be questioned as to whether any ladies ever came to see me﻿—”
+
+He waited a moment, feeling acutely uncomfortable at having to ask the old woman to lie for him.
+
+===Chinese===
+
+「时候到了，您可以为我做一件事——一件顶要紧的事了。」他说着，心里却拿不准这一步是智是愚。
+
+「我能吗，先生？您只管吩咐是什么事。什么麻烦我都不在乎。」
+
+「我把您，」他缓缓地说，「看作一个不同凡俗的人，也是一个极其可靠的人，亨特利太太。」
+
+听了这番善意奉承的话，她高兴得涨红了脸；格雷托雷克斯尽管满腹心事，一颗心也不由得向她倾了过去。
+
+「我要您做的只有一件事，」他接着说，「就是替我把嘴闭严。往后说不定会有人问，我搬来这儿住以后都接待过些什么样的访客。人家兴许还会问，有没有哪位太太小姐来看过我——」
+
+他顿了顿，为不得不求这老太太替自己撒谎而感到万分难堪。
+
+===Original===
+
+“You will be doing me a great service, Mrs. Huntley, if you will answer that no friends ever come to see me unless they have an appointment. Also that, to the best of your belief, the only time you have ever seen any lady here was when I gave a tea-party some time ago. Do I make myself quite clear?”
+
+“Yes, sir, quite clear.”
+
+“And have I your promise?”
+
+“Yes, sir, you have my promise.”
+
+He took her withered, work-worn hand in his.
+
+===Chinese===
+
+「要是人家问起，您就这么答：从不曾有朋友不经预约就来看我；还有，就您所知，您唯一一次在这儿见到哪位太太小姐，是前些时候我办茶会的那一回。您若这样回答，就是帮了我一个大忙，亨特利太太。我说得够清楚了吗？」
+
+「清楚了，先生，够清楚的了。」
+
+「您答应我了？」
+
+「答应了，先生，我向您保证。」
+
+他把她那只枯瘦的、劳作磨损的手握进了自己手里。
+
+===Original===
+
+“I’m very grateful to you. This may mean more to me than you will ever know.”
+
+“I’ll go and get the things for your lunch, sir.”
+
+She shut the door behind her, and a moment later, as he saw her pass the window, a hot tide of humiliation seemed to overwhelm him. He had seen, by the expression on her face, that everything there was to know, she knew.
+
+As for Mrs. Huntley, she felt quite sure that Dr. Gretorex, who, though she knew him to be far from well off, had spared neither time nor money in his care of her dying daughter, was about to figure as a corespondent in a divorce case.
+
+Well, in so far as she could help him, she’d do anything. Lie for him? Of course she would! Where’s the good of caring for a person if you’re not willing to do anything for him or her? Such was Mrs. Huntley’s simple philosophy of life. She was a good hater as well as a good lover. In her fashion she loved Gretorex, but she hated Ivy Lexton.
+
+Those who are called “the poor” are seldom deceived in a man’s or a woman’s real nature and character. They are too close up against the hard realities of life to make many mistakes. It requires no touchstone to teach them the difference between dross and gold.
+
+===Chinese===
+
+「我非常感激您。这件事对我的干系之重，也许远不是您所能知道的。」
+
+「我这就去给您买午饭的东西，先生。」
+
+她随手带上了门。片刻之后，望着她的身影从窗前经过，一股滚烫的屈辱潮水劈头盖顶地涌来，几乎将他吞没。他从她脸上的神情看出来：凡是可知的一切，她全知道了。
+
+至于亨特利太太，她认定格雷托雷克斯医生就要在一桩离婚案里以「共同被告」（corespondent）的身份出场了——她明知他手头远说不上宽裕，可在她那垂死的闺女身上，他费的心血和钱财从来不曾吝惜过。
+
+嗐，只要帮得上他，她什么都肯做。为他撒谎？那还用说，她当然肯！疼一个人，若不肯为他出力，那份疼又算得什么疼？这便是亨特利太太朴素的人生哲学。她爱得真切，恨得也真切。她以她自己的方式爱着格雷托雷克斯，却恨透了艾薇·莱克斯顿。
+
+那些被称作「穷人」的人，在判断一个男人或女人的真实本性与人品时，很少看走眼。他们贴着生活的硬实底子过活，出不了多少岔子。渣滓与真金有什么分别，无需试金石来教他们。
+
+---
+
+===Original===
+
+About three o’clock the telephone bell rang again.
+
+Gretorex hoped for a moment to hear Ivy’s voice again, but it was a man who asked, “Can I speak to Dr. Roger Gretorex?”
+
+“My name is Roger Gretorex.”
+
+“I have a matter of business to discuss with you, Dr. Gretorex; and I’m telephoning to know if I may come along now, as you are in?”
+
+===Chinese===
+
+三点钟左右，电话铃又响了。
+
+格雷托雷克斯一时间指望再听到艾薇的声音，可发问的却是个男人：「请问我能同罗杰·格雷托雷克斯医生通话吗？」
+
+「我就是罗杰·格雷托雷克斯。」
+
+「我有件公事要同您商谈，格雷托雷克斯医生；您既然在家，我打电话来问问，眼下是否可以登门。」
+
+===Original===
+
+“Pray do so. But may I ask your name? And would you mind telling me your business?” he called back.
+
+“My name is Orpington. As to my business, it would take too long to explain. But I will be with you in a very few minutes.”
+
+Mechanically Gretorex began to tidy his consulting-room. For the first time in his life he felt horribly afraid, he knew not of what, but that made his dread of the coming inquisition all the sharper, the fuller of suspense.
+
+His mother had managed to keep one conservatory going, and though he had given away a good many of the flowers he had brought up with him this morning, there was still a lovely nosegay on his writing-table. And the sight of these fragrant blossoms recalled poignantly to her son’s mind the woman who had gathered them for him. Was he going to bring sorrow, and what to her would be worse than sorrow﻿—shame﻿—on her honoured name?
+
+===Chinese===
+
+「请务必过来。不过可否请教尊姓大名？还有，可否见告您的来意？」他回道。
+
+「我叫奥平顿（Orpington）。至于来意，说起来话长。不过几分钟后我就到您那儿了。」
+
+格雷托雷克斯木然动手整理起诊室来。他有生以来第一次感到骇人的恐惧，却不知恐惧的是什么；而这一点，反倒让他对行将到来的盘问愈发胆寒，愈发悬心。
+
+他母亲好歹还撑着一间温室；今早他随身带上来的花，虽说已经送出去不少，写字台上仍留着一束可爱的小花。这些芬芳花朵的影子，让做儿子的心头蓦地一阵锥刺，想起了那位为他采下它们的女人。他难道要给她的名字——那受人敬重的名字——带上悲哀，乃至对她而言比悲哀更糟的耻辱吗？
 
 ## X / 十
 
@@ -8283,626 +8173,6 @@ And then there began for them all what seemed an interminable time of waiting. A
 
 于是，对他们所有人来说，开始了一段仿佛望不到头的等待。当那个冬日终于破晓——罗杰·格雷托雷克斯将在老贝利出庭受审的日子终于到来时，凡与本案切身相关的人，除了艾薇本人，几乎都觉出了一阵如释重负。
 
-## XIX / 十九
-
-===Original===
-
-And now there were but two days﻿—to be accurate, but two nights﻿—to the date fixed for Roger Gretorex’s execution. All those to whom the matter was of grave moment had given up hope, and, to the great relief of each member of what may be described as the outside circle of those concerned in the still mysterious story, there was something stoic in the resignation and self-control of both the mother and the son.
-
-But Enid Dent showed many signs of the strain and agony she was enduring, and Sir Joseph Molloy felt quite unlike his powerful, jovial self. Even against his better judgment he still felt convinced that an awful miscarriage of justice was going to be enacted. His conviction actually affected the nerves of Sir Edward Law, the Home Secretary, who happened, unfortunately for himself, to be one of Sir Joseph’s oldest friends.
-
-Sir Edward hoped most fervently that Gretorex would make a last-moment confession. Not that the Home Secretary really doubted the fact of the young man’s guilt. But he felt the kind of anxiety which must possess any sensitive, conscientious human being who has the onerous gift of life in his hand, if he knows that the mind of a friend he trusts as deeply as he did trust Sir Joseph’s powerful mind, is convinced of a condemned man’s innocence.
-
-The execution had been fixed for a Thursday. Deliberately Sir Joseph arranged to cross to Calais on the Wednesday in order to meet his wife, who was coming back the next day from the south of France.
-
-Though Lady Molloy was an invalid, a tiny, fragile little body, and no longer young, her husband adored her, and when he was parted from “the woman who owned him,” as he sometimes oddly expressed it, he seemed at times only half himself. His Eileen, so he told himself now, would know how to heal the ache at his heart.
-
-For one thing, Lady Molloy was deeply religious in a happy childlike way. Heaven seemed to her a beautiful place, just hard by, and so she would naturally view Roger Gretorex’s terrible mode of exit from life as the certain gateway to a happier existence than he could have hoped for on this earth.
-
-===Chinese===
-
-到了这时，距罗杰·格雷托雷克斯行刑的日子只剩两天——确切地说，只剩两夜了。凡与此事有重大干系的人，都已放弃了希望；而在这个至今仍扑朔迷离的故事里，那些堪称「外围中人」的相关者，见母子二人那般听天由命、克己自持，其中竟有一种坚忍恬淡的气度，人人心头都为之一宽。
-
-然而伊妮德·登特身上，处处显出她正承受着的煎熬与痛楚；约瑟夫·莫洛伊爵士也全然不似平素那副精力弥满、谈笑风生的样子。纵然违着自己的理性判断，他依旧坚信，一场可怕的冤狱即将坐实。他这份笃信，竟搅动了内政大臣爱德华·劳爵士（Sir Edward Law）的神经——不巧的是，这位大臣恰是约瑟夫爵士最老的朋友之一。
-
-爱德华爵士满心恳切，只盼格雷托雷克斯能在最后关头招认。倒不是这位内政大臣当真怀疑这年轻人有罪。只是他体会到一种焦灼——凡是手握生杀大权（那实在是份沉重得可怕的赋予）、心思敏锐而良心未泯的人，只要得知一位自己深深信赖的朋友——他正是这样信赖着约瑟夫爵士那副强有力的头脑——竟认定一个待决之囚无辜，便必定会被这种焦灼攫住。
-
-行刑定在星期四。约瑟夫爵士有意安排星期三渡海去加来（Calais），去接他的妻子——她次日就要从法国南部回来了。
-
-莫洛伊夫人（Lady Molloy）虽是个久病之人，身量娇小纤弱，也不再年轻，丈夫却宠爱她至深；每逢与她——照他有时颇为古怪的说法，「那个拥有他的女人」——分开，他整个人便时有魂不守舍之态。他此刻对自己说，他的艾琳（Eileen）自会有法子抚平他心头的隐痛。
-
-其一，莫洛伊夫人的信教虔诚，是那种快活而孩子气的虔诚。在她看来，天堂便是一个美丽的地方，近在咫尺；因此，罗杰·格雷托雷克斯那可怕的人生退场方式，在她眼里自然而然便是必经之门——通向一种比他在尘世间所能指望的更为幸福的存在。
-
----
-
-===Original===
-
-“The day after tomorrow﻿—the day after tomorrow.”
-
-Those four words seemed to beat themselves on Enid Dent’s brain. Sometimes would come a variant﻿—“What can be done, surely something can be done, before the day after tomorrow?”
-
-Early on the Tuesday morning she wandered out of doors and walked for miles in the cold, still empty streets. At last she went into Westminster Abbey for a while, and then into the vast Catholic Cathedral. But she found she could not pray. She felt as if abandoned by God, as well as by man.
-
-Reluctantly, she at last turned her feet towards Ebury Street. She shrank from seeing Mrs. Gretorex. To Enid there was something horribly unnatural in the calmness and appearance of strength shown by Roger’s mother. It was, as the girl knew, by Roger’s plainly expressed desire that they were going home tomorrow down to Sussex. By his wish, also, they would be in the parish church, which was actually an enclave in the grounds attached to what was still his house, when nine o’clock struck out his hour of doom on Thursday.
-
-===Chinese===
-
-「后天——后天。」
-
-这四个字仿佛一下一下敲在伊妮德·登特的心上。有时又会变个花样——「还能做点什么？后天之前，总归还能做点什么吧？」
-
-星期二一大早，她信步走出门去，在清寒空寂、尚无人迹的街上走了好几英里。最后她进威斯敏斯特大教堂（Westminster Abbey）待了一阵，又走进那座宏伟的天主教大教堂。可她发觉自己竟无法祈祷。她只觉得自己被上帝抛弃了，一如被人抛弃。
-
-她百般不情愿，最后还是挪步往伊伯里街去了。她怕见格雷托雷克斯太太。在伊妮德看来，罗杰的母亲显露出的那份平静与貌似坚强，有一种令人心头发毛的不自然。姑娘知道，正是应罗杰明白表示的心愿，她们明天就要回萨塞克斯乡下去。也是依着他的意思，星期四九点钟敲响他命定之时，她们将待在教区教堂里——那教堂恰好嵌在仍归于他名下的宅邸园地之内，自成一方圣域。
-
-===Original===
-
-As Enid came in to their sitting-room Mrs. Gretorex held out an open letter.
-
-“This has just reached me﻿—sent on from Mr. Oram’s office this morning. It’s from the old woman who used to look after Roger.” And as the other took it from her, “Rather a touching letter, but I don’t feel I can bring myself to go to Ferry Place, my dear. I went there once, and spent such a happy, happy day with Roger. This Mrs. Huntley waited on us. Perhaps you will go instead of me? See what she says.”
-
-Enid took the letter, and this is what she read:
-
-===Chinese===
-
-伊妮德走进她们的起居室时，格雷托雷克斯太太递过来一封已拆开的信。
-
-「这信刚到我手里——今早从奥拉姆先生的事务所转来的。是那位从前照料罗杰的老妇人写来的。」待对方从她手里接过信，她又道：「信写得颇动人，可我实在打不起精神去费里街，亲爱的。我去过那儿一回，跟罗杰度过了那么快活、那么快活的一天。就是这位亨特利太太伺候我们的。也许你替我去一趟？看看她说什么。」
-
-伊妮德接过信，读到的是这样一封：
-
-===Original===
-
-> Dear Madam,
->
-> I don’t know what to do about the doctor’s things, and I should be glad if you could spare time to come here. Also there is something on my mind that I’d like to tell you, Mrs. Gretorex. But I gave my word, I even swore my oath to the doctor not to. So perhaps I oughtn’t to.
->
-> I’ve tried to keep everything tidy, but the police pulled everything about so.
->
-> Yours respectfully,
->
-> Bertha Huntley.
-
-===Chinese===
-
-> 尊敬的夫人：
-> 医生留下的东西我不知道该怎么处置，您若能抽空来此一趟，我将很高兴。另外，我心里有一件事想告诉您，格雷托雷克斯太太。可我答应过医生，甚至还对他起过誓，不说出去。所以也许我不该说。
-> 我一直尽力把每样东西都收拾整齐，可警察把东西翻得乱七八糟。
-> 您恭敬的仆人，
-> 伯莎·亨特利（Bertha Huntley）。
-
-===Original===
-
-“I wonder what she wants to tell you?”
-
-“I can form a shrewd guess,” said Mrs. Gretorex in a low voice.
-
-The girl looked at her with eager eyes. “It may be something tremendously important,” she exclaimed.
-
-The older woman shook her head.
-
-“It might have had a certain importance before the trial, but it would have no importance now. I have no doubt that what Mrs. Huntley wants to tell me is﻿—”
-
-Then she hesitated, for Mrs. Gretorex was an old-fashioned gentlewoman, who considered that certain things which unfortunately do happen in life should not be dwelt on, much less mentioned, by “nice” women.
-
-===Chinese===
-
-「不知她想告诉你什么？」
-
-「我心里能猜个八九不离十。」格雷托雷克斯太太低声说。
-
-姑娘热切地望着她。「那也许是天大了不得的大事。」她叫道。
-
-年长的妇人摇了摇头。
-
-「开庭之前，它或许还有几分分量；如今已毫无干系了。亨特利太太想告诉我的，无疑就是——」
-
-说到这里她迟疑了，因为格雷托雷克斯太太是位旧式的大家闺秀，认为生活中不幸确会发生的一些事情，「体面」女人不该萦怀于心，更不该宣之于口。
-
-===Original===
-
-“What do you mean, Mrs. Gretorex? Do tell me!”
-
-The girl was looking at her with perplexed, unhappy eyes. Perhaps, after all, it would be better to tell her the truth? It might cause her to forget Roger more quickly than she could otherwise do.
-
-“I have very little doubt, Enid, that Mrs. Lexton, at one time, often went to Ferry Place. Naturally Roger bound the old woman to silence. He may have even made her swear that she would never reveal a fact so damaging to Ivy Lexton’s reputation. I don’t know if a knowledge of what I feel sure was the truth would have made any difference, one way or the other, at the trial. In any case, it won’t make any difference now.”
-
-“May I go off to Ferry Place now?” asked Enid eagerly.
-
-“Do, if you like. But be careful what you say, child.” She gazed into the girl’s flushed face. “I think we ought to do what we know Roger would wish us to do﻿—and not to do.”
-
-And then, with a slight break in her even voice, she quoted the fine line﻿—“For silence is most noble to the end.”
-
-===Chinese===
-
-「您是什么意思，格雷托雷克斯太太？快告诉我吧！」
-
-姑娘正用困惑而忧伤的眼睛望着她。说到底，还是把实话告诉她为好？实话或许能让她把罗杰忘得快些——不然的话，她是忘不掉的。
-
-「伊妮德，我几乎可以断定，莱克斯顿太太有一阵子常去费里街。罗杰自然要这老妇人守口如瓶。他甚至可能要她起过誓，永远不泄露这样一桩有损艾薇·莱克斯顿名声的事。我不晓得，法庭上若是知道了这个我确信是事实的真相，会不会有什么不同——不管往哪边偏。事到如今，横竖是不会有什么不同了。」
-
-「我现在可以去费里街一趟吗？」伊妮德急切地问。
-
-「去吧，要是你愿意。可说话要留神，孩子。」她凝视着姑娘那张涨红的脸。「我想，凡是我们知道罗杰盼我们做的，就该去做；凡是知道他不盼我们做的，就不该做。」
-
-随后，她那平和的嗓音微微一颤，引出那句佳句——「沉默至终，最为高贵。」
-
----
-
-===Original===
-
-As Enid Dent walked with what, to one passing her, would have appeared to be the happy, eager steps of youth towards Ferry Place, she more than once felt strongly inclined to turn back.
-
-The thought of going to the house where Roger Gretorex had lived and worked during the months when he and she had become so entirely estranged was bitter to her. Also, she now had to endure the incessant talking and the kindly meant, but to her almost intolerable, sympathy of the landlady of Mrs. Gretorex’s lodgings. The thought that she would now endure more sympathy, and more garrulous talk, on the part of Mrs. Huntley was well nigh unendurable. Why not go back and write a nice letter to the old woman, explaining that Mrs. Gretorex was ill, but wished Mrs. Huntley to know how deep was her gratitude for everything she had done for her dear son?
-
-And then, just as she was going to turn around, Enid felt ashamed of her strained nerves. If this old woman had been fond of Roger, then she must be very unhappy now.
-
-She had to ask the way twice to Ferry Place, and each time she asked the question she saw a peculiar look come over the stranger’s face, showing, plainly enough, that he had recalled the fact that this was where Roger Gretorex had lived, the man who had committed murder for the sake of the woman he loved. The name of the obscure thoroughfare had been constantly mentioned, bandied to and fro, during Gretorex’s trial.
-
-Enid soon found the double row of shabby little houses. It was strange to remember that Roger had lived for over a year in this sordid-looking place.
-
-===Chinese===
-
-伊妮德·登特朝费里街走去，那步子在一个路人眼里，想必显得是青春的、轻快而热切的步子；可她自己一路上不止一次，极想转身回去。
-
-一想到要走进那座房子——在她与罗杰·格雷托雷克斯彻底疏远的那些月份里，他曾在那里生活、行医——她心里就发苦。再说，方才她还得忍受格雷托雷克斯太太寓所那位房东太太絮絮不休的谈话，以及那番出于好意、于她却几乎无法消受的怜悯。如今又要去领受亨特利太太更多的怜悯、更多的絮叨，这念头简直叫人忍无可忍。何不回去给老妇人写封得体的信，说明格雷托雷克斯太太病了，但愿亨特利太太知道，她为她爱子所做的一切，她是何等深深感念？
-
-可就在她打算转身的一刻，伊妮德为自己这紧绷的神经感到羞愧。这位老妇人既然疼爱过罗杰，此刻必定伤心得很。
-
-去费里街的路她得问上两回；每问一次，她都看见陌生人脸上掠过一种异样的神色，那分明表明对方想起了一个事实：这里正是罗杰·格雷托雷克斯——那个为了所爱的女人而犯下谋杀罪的男人——住过的地方。这条无名小街的街名，在格雷托雷克斯受审期间曾被反复提及，翻来覆去地念叨。
-
-伊妮德很快找到了那两排寒碜的小屋。想起罗杰竟在这个看去脏兮兮的地方住了一年多，实在叫人觉得怪异。
-
-===Original===
-
-She walked slowly down the middle of the roadway till she reached No. 6. It looked just a little cleaner and “better class” than the houses on each side of it.
-
-She knocked, and the door was opened almost at once, revealing a grey-haired, sad-faced old woman, who, before the visitor could speak, said sharply, “You’ve made a mistake. No one lives here now.”
-
-“I’ve come from Mrs. Gretorex,” said Enid in a low voice.
-
-And then the door, which had been nearly closed in her face, was opened widely.
-
-“Come in, miss. Come in, do!” and the old woman opened a door to the left, and showed the visitor into what had been Roger Gretorex’s consulting-room. It was bare and poor-looking, but the girl, with a stab of pain, saw at once a small piece of furniture which had always stood in what was still called “the day nursery” at Anchorford Hall.
-
-===Chinese===
-
-她沿着街心缓缓走去，一直走到6号门前。这房子看上去只比左右邻舍整洁些、「上等些」。
-
-她叩了门，门几乎应声而开，露出一位灰头发、愁容满面的老妇人；不等来客开口，她便没好气地说：「你走错门了。这儿现在没人住。」
-
-「我是格雷托雷克斯太太打发来的。」伊妮德低声说。
-
-那扇险些当面合上的门，随即敞开了。
-
-「进来吧，小姐。快请进来！」老妇人打开左手一扇门，把来客引进那间曾是罗杰·格雷托雷克斯诊察室（consulting-room）的屋子。屋内空落落的，一望便知清寒；可姑娘一阵锥心的痛楚，立刻认出一件小家具——那件家具，一向摆在安克福德府里至今仍被称作「日间育儿室」的那个房间里。
-
-===Original===
-
-“Mrs. Gretorex is ill, or she would have come herself. But she has given me a message for you, Mrs. Huntley. She wishes me to tell you how grateful﻿—how grateful﻿—”
-
-And then all at once Enid Dent broke down, and burst into a storm of tears.
-
-She had not so “let herself go,” at any rate not in the daytime, since the end of Roger Gretorex’s trial. But somehow now, with this stranger, she didn’t care. It was such a comfort to have a good cry, and something seemed to tell her that this sad, anxious-looking old woman would understand, and sympathise with, her grief.
-
-Mrs. Huntley pushed the sobbing girl gently down into the worn leather armchair in which Gretorex would sometimes put a delicate-looking woman patient﻿—the sort of patient who did not care to go into the surgery.
-
-“I suppose,” said Mrs. Huntley in a troubled voice, “that you was the doctor’s young lady, miss?”
-
-===Chinese===
-
-「格雷托雷克斯太太病了，不然她就亲自来了。可她托我给你带了话，亨特利太太。她要我对你说，她是多么感激——多么感激——」
-
-说到这里，伊妮德·登特蓦地撑不住了，泪水滂沱而下。
-
-自罗杰·格雷托雷克斯一案审理结束以来，她还不曾这样「放开了哭」——至少白天不曾。可此刻，对着这么一个陌生人，她竟什么都顾不得了。痛痛快快哭一场原是莫大的宽慰；况且冥冥中似有什么告诉她，这位愁苦焦虑的老妇人会懂得她的悲伤，也会同情她的悲伤。
-
-亨特利太太轻轻把啜泣的姑娘按进那把磨旧的皮扶手椅——格雷托雷克斯从前有时会让某位看去娇弱的女病人坐这把椅子，就是那种不情愿进诊室就诊的病人。
-
-「我琢磨着，」亨特利太太的声音里透着不安，「你从前就是大夫的那位心上人吧，小姐？」
-
-===Original===
-
-It somehow comforted Enid to hear those simple words, uttered in so quiet, if pitying a tone.
-
-“I think I was,” she sobbed. “Indeed, I am sure I was﻿—though that was a long time ago, Mrs. Huntley.”
-
-“I know,” came the low-toned answer. And the old woman did know, perhaps better than anyone else in the world, why Roger Gretorex had left off thinking of the girl who now sat, the picture of despair, before her.
-
-Enid suddenly got up. She dabbed her eyes with her handkerchief.
-
-“And now,” she said, “let me deliver the rest of my message, Mrs. Huntley. Mrs. Gretorex knows how good you were to her son, and she wants me to tell you that a little later on she would like you to come down to Anchorford, for she does want to see you.”
-
-“Later on?” echoed the old woman in a strange voice. “But that would be too late, miss. I has to see Mrs. Gretorex today for it to be of any good. Can’t you take me to her? Not that I likes to leave the house alone. I never do leave it﻿—not since I got the message from Mr. Oram that I was to regard myself as caretaker, that is.”
-
-===Chinese===
-
-这几句朴素的话，用那样安静——纵然含着怜惜——的声调说出来，伊妮德听了，竟得了几分安慰。
-
-「我想是的。」她抽泣着说。「真的，我肯定是——虽说那是很久以前的事了，亨特利太太。」
-
-「我知道。」回答的声音低沉。这位老妇人也确实知道——也许比世上任何人都更清楚——罗杰·格雷托雷克斯为什么不再念着此刻坐在她面前、一副绝望模样的这位姑娘。
-
-伊妮德霍地站起身，用手帕按了按眼睛。
-
-「好了，」她说，「让我把带来的话捎完吧，亨特利太太。格雷托雷克斯太太知道你待她儿子有多好，她要我对你说，过些时候她想请你到安克福德来一趟，因为她实在想见见你。」
-
-「过些时候？」老妇人应了一声，嗓音古怪。「那就太迟了，小姐。要顶用，我今儿个就得见着格雷托雷克斯太太。你不能带我去见她吗？倒不是我乐意把屋子撂下没人看。我从不离开这儿——自打奥拉姆先生捎话来、要我把自个儿当作看管人那天起，就没离开过。就是这么回事。」
-
-===Original===
-
-“I am afraid you can’t see Mrs. Gretorex today,” said Enid firmly. “But I’ll give her any message, and﻿—and you can trust me, Mrs. Huntley, you really can!”
-
-“I wonder if I can? I wonder if I dare?”
-
-“Have you anything to say that we don’t already know?” she asked.
-
-“Yes, I have, miss. But in telling it I may be doing wrong.”
-
-“D’you mean something about Dr. Gretorex? Something that might, even now, make a difference?”
-
-===Chinese===
-
-「恐怕你今天见不着格雷托雷克斯太太了。」伊妮德语气坚决。「不过有什么话，我都会捎给她；而且——而且你可以信得过我，亨特利太太，真的可以！」
-
-「也不知我能不能信？也不知我敢不敢信？」
-
-「你有什么要说的，是我们还不知道的吗？」她问。
-
-「有，小姐，我有。可说出来，我兴许是在作孽。」
-
-「你是说关于格雷托雷克斯医生的事？哪怕是现在，还可能扭转局面的事？」
-
-===Original===
-
-“I don’t know. I can’t tell. I fear me it may be too late.”
-
-“Let me judge of that,” said Enid Dent.
-
-She had become quiet, collected, though she was filled with a feeling of suspense and, she dared not call it “hope.”
-
-“Shall I tell you?” said Mrs. Huntley as if asking herself the question. And then, all at once, she answered it, “Yes, surely I will!”
-
-===Chinese===
-
-「我不知道。我说不上。我只怕已经太迟了。」
-
-「迟不迟，让我来判断。」伊妮德·登特说。
-
-她已归于安静、镇定，尽管满心悬悬；她不敢把那称作「希望」。
-
-「我说不说呢？」亨特利太太说，像是在问自己。跟着，她蓦地自己答了：「说，当然要说！」
-
----
-
-===Original===
-
-Alfred Finch was reading a copy of an old complicated will. But though he was trying to concentrate on the business in hand, he found his mind straying persistently to the prison cell where Roger Gretorex sat waiting for the morning of the day after tomorrow. For one thing, he had heard by a side wind that the warder who had Gretorex in his special charge believed him innocent, and this made a great impression on him. That warder had had charge of over thirty men condemned to death, and this was the first time he had ever believed one of them to have been innocent of the crime for which he was to suffer death.
-
-The telephone bell at his elbow rang.
-
-“Miss Dent is on the line, Mr. Finch. Can you speak to her? She says it’s very urgent.”
-
-“Put her through at once.”
-
-And then he heard an eager, quivering voice, “Is that Mr. Finch? Can you come at once, Mr. Finch, to 6 Ferry Place? I believe I’ve got some new evidence.”
-
-“New evidence?”
-
-===Chinese===
-
-阿尔弗雷德·芬奇正在读一份旧日复杂遗嘱的抄本。他虽竭力把心思收拢到手头的正事上，思绪却总固执地飘向那间囚室——罗杰·格雷托雷克斯正坐在里面，等着后天清晨的到来。其一，他曾间接听得风声：专门看管格雷托雷克斯的那名看守相信他是无辜的；这给他留下了极深的印象。那名看守先后看管过三十多个死囚，这还是头一回，他相信其中一个是清白的，不该为他将要受死的罪名偿命。
-
-手边的电话铃响了。
-
-「登特小姐来电话，芬奇先生。您能接吗？她说十万火急。」
-
-「马上接进来。」
-
-随后他听见一个急切发颤的声音：「是芬奇先生吗？您能马上来一趟吗，芬奇先生，到费里街6号？我相信我拿到了一些新证据。」
-
-「新证据？」
-
-===Original===
-
-Mr. Finch, though he was alone, shook his head. Had he not himself done everything that was in the power of mortal man to procure new evidence in the last three weeks, and had he not entirely failed?
-
-“I don’t wish to say more over the telephone, but can you come now, at once, to take a statement from Dr. Gretorex’s day maid, Mrs. Huntley?”
-
-Mrs. Huntley? Why, that was the old caretaker woman! He remembered distinctly reading over the record of her short, colourless, unimportant interview with Inspector Orpington.
-
-Mrs. Huntley could have nothing new to say of the slightest value. Stop, though﻿—she probably knew certain facts which might have been regarded as greatly to Mrs. Lexton’s discredit, had they come out at the trial. Facts which would certainly have added pungency to Sir Joseph Molloy’s speech for the defence. But Mrs. Huntley could have nothing to reveal that could make any real difference, now, to the fate of Roger Gretorex.
-
-However, if only because he had come to like and respect Mrs. Gretorex’s young friend, Mr. Finch made up his mind he would do what Enid Dent desired.
-
-===Chinese===
-
-芬奇先生虽是独自一人，还是摇了摇头。过去这三个星期，凡人力之所及，他哪一样没有做尽，去寻新证据？可他不是一败涂地了吗？
-
-「我不愿在电话里多说，可您能不能现在、马上就来，给格雷托雷克斯医生的日班女仆亨特利太太录一份证词？」
-
-亨特利太太？嗐，那不就是看管屋子的那个老妇人嘛！他清楚地记得，自己逐字读过奥平顿探长对她那次简短、平淡、无关紧要的问话笔录。
-
-亨特利太太不可能说出任何有丝毫价值的新东西。不过且慢——她多半知道某些事实，倘若在庭上抖出来，本会被看作大大有损莱克斯顿太太的名誉。某些事实，本必定会为约瑟夫·莫洛伊爵士的辩方陈词平添几许辛辣。可亨特利太太不可能揭出什么能真正改变罗杰·格雷托雷克斯命运的东西——事到如今。
-
-然而，哪怕只是因为他已喜欢上并敬重格雷托雷克斯太太的这位年轻朋友，芬奇先生也打定了主意，要照伊妮德·登特的心愿去做。
-
-===Original===
-
-“I’ll be with you within twenty minutes,” he called out.
-
-“Be as quick as you can. I’m so frightened, Mr. Finch.”
-
-“Frightened?” he repeated, surprised.
-
-“Yes.” The voice dropped. “Supposing Mrs. Huntley were to die, suddenly, before you’ve heard what she’s got to say? I dare not tell you what it is over the telephone. But it is very important﻿—”
-
-===Chinese===
-
-「二十分钟之内我就到。」他扬声道。
-
-「越快越好。我怕得很，芬奇先生。」
-
-「怕？」他讶异地重复了一遍。
-
-「嗯。」声音低了下去。「万一亨特利太太还没来得及说她要说的话，就突然死了呢？电话里我不敢说那是什么。可那非常重要——」
-
-===Original===
-
-Now Mr. Finch thought so little of what he was going to do, and, presumably, hear, that he simply left word for Mr. Oram that he had had to go out. And when he reached Westminster, he did not dismiss his taxicab; he left it at the end of Ferry Place.
-
-Enid Dent stood waiting for him at the open door of the little house, and he noted at once the strained, excited look on her face.
-
-Had she been a young man, and not a young woman, Alfred Finch would have exclaimed, “Come, come! What’s all this pother about?” But as it was, he looked at her very kindly, and made up his mind that he would “let her down” as gently as might be.
-
-“I hope she’ll tell you all she told me,” murmured Enid as he shut the door. “Mrs. Lexton told a lie when she said she had never been here but once, and then with a woman friend. Mrs. Huntley swore to Roger Gretorex that she would say nothing about that, and she feels that she is breaking her oath. But I doubt if she realises herself the fearful importance of something else she told me, something Roger may suspect, but which only she actually saw.”
-
-And then she opened the door of the consulting-room.
-
-===Chinese===
-
-芬奇先生对自己此行将做、大概也将听到的事情，全没放在心上，以致只给奥拉姆先生留了句话，说自己不得不出去一趟。到了威斯敏斯特，他也没打发掉出租汽车，而是让车停在费里街街口等着。
-
-伊妮德·登特站在小屋敞开的门口等他；他一眼便注意到她脸上那种绷紧而亢奋的神情。
-
-她若是个年轻人——年轻的男人，而非年轻的女人——阿尔弗雷德·芬奇准会嚷出声来：「得了，得了！这般慌慌张张，闹的哪一出？」可眼前既然不是，他便只朝她投去十分和善的目光，打定主意要把「让她失望」这件事，做得尽量温柔。
-
-「但愿她会把告诉我的都告诉你。」他关上门时，伊妮德低声说。「莱克斯顿太太撒了谎——她说她只来过这儿一回，还是跟一位女朋友一起来的。亨特利太太向罗杰·格雷托雷克斯起过誓，对此只字不提；她如今觉得自己是在毁弃誓言。可她告诉我的另一件事有多可怕的要紧，我怀疑她自己都没意识到——那件事罗杰兴许猜得到，但真正亲眼见过的，只有她一个。」
-
-随后她推开了诊察室的门。
-
-===Original===
-
-Mrs. Huntley was sitting all in a heap in a chair, staring before her. She looked up when the two came in, but she did not get up.
-
-“Here is Mr. Finch. I want you to tell him exactly what you told me.”
-
-“You tell him, miss,” muttered the old woman. “I’ve told you everything and﻿—and I feels very upset.”
-
-“Mrs. Huntley is ready to swear,” said Enid quietly, “that she once found Mrs. Lexton alone in the surgery here, with a jar labelled arsenic standing on the table before her.”
-
-Alfred Finch, startled, looked hard at the old woman. Was she telling the truth, or had she invented this ingenious story?
-
-===Chinese===
-
-亨特利太太瘫坐在一把椅子里，直勾勾望着前方。两人进来时她抬起眼，却没有起身。
-
-「这位是芬奇先生。我要你把告诉我的话，原原本本告诉他。」
-
-「你替我说吧，小姐。」老妇人咕哝道。「我都告诉你了，可——可我心里乱得很。」
-
-「亨特利太太愿意起誓，」伊妮德平静地说，「她曾有一次撞见莱克斯顿太太独自待在这间诊室里，面前的桌上立着一只贴着砒霜标签的罐子。」
-
-阿尔弗雷德·芬奇吃了一惊，紧紧盯着老妇人。她说的是实话，还是凭空编出了这么一段巧妙的故事？
-
-===Original===
-
-“When did that happen?” he asked quietly. “Is there any way in which you can fix the date of that occurrence, Mrs. Huntley?”
-
-She looked up at him. “Yes,” she said dully. “ ’Twas the last time Mrs. Lexton ever had supper here. The doctor got a messenger boy, and sent him up to a grand shop in Piccadilly for some cold fish﻿—sole, I thinks it was﻿—done up in a newfangled fashion. Also there was a game pie, likewise an ice.”
-
-“But how does that fix the date in your mind?” asked Alfred Finch rather impatiently.
-
-“I can’t fix it. But you could, sir, from the messenger boys’ office. I heard one of them boys once tell the doctor that they kep’ all their receipts. ’Twas early last summer when that happened.”
-
-He felt suddenly convinced that she at least believed she was telling the truth.
-
-===Chinese===
-
-「那是什么时候的事？」他平静地问。「有没有什么法子，能把那件事的日子确定下来，亨特利太太？」
-
-她抬眼望他。「能。」她木然地说。「那是莱克斯顿太太末一回在这儿吃夜宵。大夫唤了个送信的信差少年（messenger boy），打发他去皮卡迪利一家高级铺子买冷鱼——我记得是鳎鱼——用新式花样装点过的。另外还有一只野味派，还有一道冰淇淋。」
-
-「可这怎么就把日子定在你心里了？」阿尔弗雷德·芬奇问，颇有点不耐烦。
-
-「我定不了。可您能啊，先生——去那家信差行查。我听见其中一个孩子有回跟大夫说，他们那些单据都留着呢。那事儿出在去年初夏。」
-
-他蓦地信了：至少她自己相信，说的句句是实话。
-
-===Original===
-
-“The last time Mrs. Lexton had supper here?” It was that statement which in a sense impressed him. And had he been another kind of man he would undoubtedly have explained, “But you yourself signed a statement declaring that Mrs. Lexton had never been here, at 6 Ferry Place, excepting on one occasion to tea?”
-
-But, instead of saying that, he observed encouragingly, “Now listen to me, Mrs. Huntley. You say, I notice, ‘the last time.’ Would Mrs. Lexton have been here to supper as many, say, as three or four times?”
-
-“Much oftener than that!” exclaimed the old woman, rousing herself. “At one time, Mrs. Lexton was here constant. She’d come in just for ten minutes. ’Nother time, maybe, for a couple of hours. She’d phone first, to see if the doctor’ud be in. Mostly I couldn’t help knowing about it, though the doctor always made an excuse to get me out of the place before she come.”
-
-“And on that last occasion, what exactly was it that happened? Are you sure this jar of arsenic was on the table, in front of Mrs. Lexton?”
-
-In his eagerness he came and flung himself across a chair, close to the old woman.
-
-===Chinese===
-
-「莱克斯顿太太末一回在这儿吃夜宵？」在某种意义上，打动他的正是这句话。他若是另一种人，必定会指出来：「可你自己签过一份书面声明，说莱克斯顿太太除了有一回来喝过茶，从不曾到过费里街6号这地方？」
-
-可他没这么说，而是鼓励道：「现在听我说，亨特利太太。我注意到，你说的是『末一回』。照你说，莱克斯顿太太来这儿吃夜宵，总有——比方说——三四回吧？」
-
-「哪止那么多！」老妇人打起精神叫道。「有一阵子，莱克斯顿太太来得可勤了。有时进来只待十分钟；隔一回呢，兴许待上两个钟头。她总先打电话，问问大夫在不在家。多半我想不知道都不成——虽说每回她来之前，大夫总要寻个由头把我支出门去。」
-
-「那么末回那次，究竟出了什么事？你敢肯定那罐砒霜就摆在桌上、摆在莱克斯顿太太面前？」
-
-他一时心切，走过来横身坐上一把椅子，紧挨着老妇人。
-
-===Original===
-
-“I’m sure ’twas there, though I don’t know how it come there, excepting that the doctor had maybe some medicine to make up. I come in to clear up, and as I puts my key in the surgery door﻿—that’s our back-way in, sir﻿—she didn’t hear me. When she did, she was awfully put about. I begged her pardon, and I went away. And when I come round to the front of the house, I saw the doctor letting a man out. That was why Mrs. Lexton was alone, then, in the surgery. She was waiting for the doctor, maybe to get her a cab. He often did that.”
-
-“I suppose you can give me nothing that would afford any corroboration as to what you have just told me? I mean that would make anyone know that you are now telling the truth? *I* believe you, Mrs. Huntley, but you know that, in a matter of this sort, belief doesn’t go very far. People want proof.”
-
-“I knows that. But I can’t say no more than I have said.”
-
-“Is there nothing? Think, Mrs. Huntley!” exclaimed Enid Dent. “Did you never tell anyone outside that you’d found Mrs. Lexton in the surgery under such curious circumstances?”
-
-===Chinese===
-
-「我敢肯定罐子是在那儿，虽说我不晓得它怎么会搁在那儿——除非是大夫兴许要配点什么药。我是进来收拾屋子的；我把钥匙插进诊室门上——那是我们打后头进来的门，先生——她没听见。等她瞧见了，可是慌得不行。我给她赔了不是，就走开了。等我绕到房子前头，看见大夫正送一位先生出去。所以那会儿莱克斯顿太太才一个人在诊室里。她是在等大夫，兴许等他给她叫车。他常这么办的。」
-
-「我想，关于你方才所说的，你拿不出任何可以佐证的东西吧？我是说，能让人确知你如今说的是实话的东西？*我*是信你的，亨特利太太，可你知道，在这类事情上，空口相信顶不了多大事。人们要的是证据。」
-
-「这我知道。可除了说过的，我再说不出别的了。」
-
-「当真没有了吗？想想，亨特利太太！」伊妮德·登特叫道。「你从没跟外头的任何人说过，你是在那样蹊跷的情形下撞见莱克斯顿太太在诊室里的吗？」
-
-===Original===
-
-“I give the doctor my word I’d never tell on either of them. He said I could do a great thing for him in doing that, and I’ve kep’ my word till today.”
-
-And then Alfred Finch had something like an inspiration.
-
-“Of course, I know the police made a thorough search of this house,” he observed. “But I ask myself, Mrs. Huntley, if they overlooked anything﻿—*anything in the way of a letter or letters*?” And he looked very hard at the old woman.
-
-Mrs. Huntley blinked at him, and for the first time she looked uneasy and ashamed.
-
-“I’ve got summat,” she said in a low reluctant voice. “Summat I’ve no business to have. It’s two love-letters Mrs. Lexton wrote to the doctor. As was his way, poor young gentleman, he tore them up in little pieces, and﻿—”
-
-===Chinese===
-
-「我向大夫发过话，永远不会告发他们俩当中的哪一个。他说，我这样做，等于帮了他天大的忙；我的话，我一直守到今天。」
-
-就在这时，阿尔弗雷德·芬奇灵光一闪。
-
-「我当然知道，警察把这宅子里里外外搜了个遍。」他说。「可我自个儿纳闷，亨特利太太，他们有没有漏掉什么——*比如一封信，或者几封信之类的什么东西*？」说着他死死盯着老妇人。
-
-亨特利太太朝他眨巴着眼，头一回露出了不安和羞愧的神色。
-
-「我藏着点东西。」她的声音低而勉强。「不该留的东西。是莱克斯顿太太写给大夫的两封情书。那位可怜的年轻老爷，照他惯来的做法，把信撕成了小碎片，后来——」
-
-===Original===
-
-“You pieced them together,” observed Mr. Finch pleasantly.
-
-Enid Dent gave a gasp, as he went on:
-
-“If you can produce those letters, I think I can promise you, Mrs. Huntley, that Dr. Gretorex will not hang the day after tomorrow. They, together with a sworn statement made by you before a Commissioner of Oaths, will provide what is called ‘new evidence.’ I want you to go with me now into the surgery, to tell me exactly where Mrs. Lexton was standing when you surprised her. You are sure that she was alone?” he added quickly.
-
-“She was quite alone,” said Mrs. Huntley positively. “I come in softly like, and there she was! I can show you exactly where she was standing.”
-
-===Chinese===
-
-「你再把碎片拼了起来。」芬奇先生和悦地接了一句。
-
-伊妮德·登特倒抽一口气，他继续说道：
-
-「你若能拿出那两封信，我想我可以向你担保，亨特利太太，格雷托雷克斯医生后天不会被绞死。那两封信，连同你在宣誓公证人（Commissioner of Oaths）面前立下的一份宣誓书，便构成了所谓的『新证据』。我现在要你跟我到诊室里去，确切告诉我，你惊动她时莱克斯顿太太站的位置。你肯定当时只有她一个人？」他又急急补了一句。
-
-「就她一个人，千真万确。」亨特利太太斩钉截铁地说。「我进去时轻手轻脚的，她就那么在那儿！她站的那个位置，我能一五一十指给你看。」
-
-===Original===
-
-She got up and led the way down the passage, and through the two doors which shut off the surgery from the house.
-
-“Is everything here just as it was?” asked Mr. Finch quickly.
-
-“No, sir. They took away everything as was in that cupboard, but they left the books.”
-
-He glanced up at the row of shabby volumes in the hanging bookcase, but made no comment.
-
-“Is that the same table where stood the jar labelled arsenic?”
-
-===Chinese===
-
-她站起身，领路走过过道，穿过那两道把诊室与住房隔开的门。
-
-「这里的东西都还是原样吗？」芬奇先生急问。
-
-「不是了，先生。橱柜里的东西他们都搬走了，书倒留下了。」
-
-他抬眼看了看悬挂书架上那一排寒碜的书，未置一词。
-
-「桌上立着砒霜罐的，就是这张桌子吗？」
-
-===Original===
-
-Mrs. Huntley put her work-worn hand on a certain spot on the deal table.
-
-“The jar was here; the light was full on it, and I saw it plain as plain.”
-
-And then she acted, or, rather, enacted, the scene with some spirit, making Enid Dent stand exactly where Ivy Lexton had stood.
-
-“I noticed particular how she was dressed,” she went on eagerly. “She always dressed very dainty-like, lovely clothes they was! And she had the most peculiar looking bag I ever did see. ’Twas exactly like mother-of-pearl. Lovely it was! I noticed it when she turned round. Says she, ‘Why, Mrs. Huntley, how you did startle me,’ or something like that, sir.”
-
-===Chinese===
-
-亨特利太太把那双做活儿做粗了的手，按在松木桌的某一点上。
-
-「罐子就在这儿；灯光正正照着它，我看得真真切切。」
-
-随后她竟有模有样地把那一幕演了起来——也可以说是重演——让伊妮德·登特站到艾薇·莱克斯顿当年站过的确切位置上。
-
-「她那天穿什么衣裳，我特别留意了。」她兴致勃勃地说下去。「她穿得总是那么讲究，那些衣裳多好看哪！还有她那只提包，是我这辈子见过的最特别的。活脱脱像是珍珠母做的。可好看啦！她一转身我就瞧见了。她说：『哎哟，亨特利太太，你可把我吓了一大跳，』还是句什么类似的话，先生。」
-
-===Original===
-
-Alfred Finch was writing down every word that came out of her mouth. He was one of those men who never lose a chance, and he had invented a kind of shorthand for himself. Everything the woman had said since he had come into the room had been put on record by him.
-
-“And now,” he said quietly, “I’ll trouble you to show me those two letters.”
-
-Finch noticed that Mrs. Huntley gave just an imperceptible glance towards the girl who stood a little aside, gazing into vacancy, as if her thoughts were far away, as indeed they were﻿—with Roger Gretorex in his prison cell.
-
-“Yes, sir, I’ll go and get the letters, but I do hope Dr. Gretorex won’t ever know I did such a thing as that, sir? I was very attached to the doctor, and that made me feel curious, I suppose. I oughtn’t to have acted so, sir; I knew I was doing wrong.”
-
-“All I can say now is, thank God you did do wrong, Mrs. Huntley! But don’t you worry﻿—we won’t let him ever know you did what you did. After all, anyone who found those pieces might have put them together, eh? Why people don’t burn compromising documents always beats me! I’ve got a cab at the end of the street, and I want you to come along this very minute to a Commissioner of Oaths. I’ve got all you’ve told me in black and white. You’ll only have just to repeat word for word what I’ve got down here before the gentleman, and then swear it’s true.”
-
-===Chinese===
-
-阿尔弗雷德·芬奇正把她口中说出的每一个字都记录下来。他是那种从不放过任何机会的人，还给自己发明了一套速记法。自他进屋以来，这女人说过的一切，都已被他录在案了。
-
-「好了，」他平静地说，「麻烦你把那两封信拿给我看看。」
-
-芬奇注意到，亨特利太太朝姑娘那边飞快地、几乎察觉不到地瞥了一眼；姑娘略站开些，目光茫然望着虚空，仿佛心思远在他方——也确实如此：她的心思正与罗杰·格雷托雷克斯一道，在那间囚室里。
-
-「好，先生，我去把信取来。可我真盼着格雷托雷克斯医生永远不知道我干过这种事，先生？我打心眼里喜欢这位大夫，兴许就因为这个，才起了那份好奇心。我不该那样做，先生；我那时候也知道是在作孽。」
-
-「如今我只能说：谢天谢地，幸亏你作了这个恶，亨特利太太！不过你放心——我们绝不会让他知道你干过什么。再说，谁捡着那些碎片，都可能把它们拼起来，对吧？人们干吗不把招祸的文书烧掉，这一直让我纳闷！街口我备着一部车，我要你这会儿就跟我去见一位宣誓公证人。你跟我说的这一切，我都白纸黑字记下了。到那位先生面前，你只消把我记在这里的话一字一句重说一遍，然后起誓属实就成。」
-
-===Original===
-
-“But do you think I ought to leave the house, sir?”
-
-“We can leave Miss Dent here, while I go on to your place to get those letters.”
-
-When, within a quarter of an hour, the three were standing outside the queer little office of a Commissioner of Oaths, with whom Alfred Finch happened to be acquainted, Mr. Finch said something which surprised Enid Dent. “I think you’d better not come in here with us,” he muttered. “You see, it’s better, in such a case, to have the witness alone. Prevents her being nervous.”
-
-She did not guess the truth, which was that, in the few minutes he had been away with the old woman, she had spoken more freely than she had cared to do before the girl whom she regarded as Gretorex’s “young lady.” And some of the things she had then told him Alfred Finch determined should be embodied in her statutory declaration. Mr. Finch was keenly alive to the value of prejudice. He was aware that the Home Secretary was a man of rigid, some would have said too rigid, moral principle.
-
-So it was with considerable satisfaction that he had exclaimed, after reading through the two letters, “My word! Mrs. Lexton’s what *I* call a hot cup of tea. Eh? Mrs. Huntley?”
-
-Solemnly she had nodded her head. She had always known that such was the fact, though she wouldn’t perhaps have put it in just those words, for she was a refined, delicate-natured old woman.
-
-===Chinese===
-
-「可您觉得我该离开这屋子吗，先生？」
-
-「登特小姐可以留在这儿，我先上你屋里去取那两封信。」
-
-一刻钟之内，三个人已站在一位宣誓公证人的怪模怪样的小办公室门外——这位公证人恰是阿尔弗雷德·芬奇的熟人。芬奇先生说了一句让伊妮德·登特吃惊的话。「我看你最好别跟我们一起进去。」他低声说。「你要知道，遇上这种事，让证人独自一个更好。省得她紧张。」
-
-她没有猜到实情：方才他与老妇人单独待着的那几分钟里，她说话比在那位被她视作格雷托雷克斯「心上人」的姑娘面前放得开多了。她那时告诉他的一些事情，阿尔弗雷德·芬奇打定主意，要写进她的法定声明（statutory declaration）里。芬奇先生对成见的分量，敏锐得很。他知道那位内政大臣是个道德原则严苛的人——有人甚至会说过于严苛。
-
-于是，读完那两封信后，他心满意足地感叹道：「我的天！要说莱克斯顿太太嘛，照*我*看，可真是一杯滚烫的茶。嗯？亨特利太太？」
-
-她郑重地点了点头。事实如此，她心里一向有数——只是她自己多半不会用那样的话来讲，因为她是个教养有素、心性细致的老妇人。
-
 ## XV / 十五
 
 ===Original===
@@ -10483,6 +9753,626 @@ And so they all﻿—those who loved Roger, and she who feared him, together wit
 就在同一天，罗杰·格雷托雷克斯已决意不再上诉的消息，登在了晚报的晚版上。「这只会延长我母亲的煎熬，」他对奥拉姆先生说，「至于我，我算得上够懦弱的了，只盼这一切早点了结。」
 
 于是他们所有人——那些爱着罗杰的人，和那个惧怕他的人，连同把他视为冷酷凶手、巴望他最终认罪的无数男男女女——都在等待着结局。
+
+## XIX / 十九
+
+===Original===
+
+And now there were but two days﻿—to be accurate, but two nights﻿—to the date fixed for Roger Gretorex’s execution. All those to whom the matter was of grave moment had given up hope, and, to the great relief of each member of what may be described as the outside circle of those concerned in the still mysterious story, there was something stoic in the resignation and self-control of both the mother and the son.
+
+But Enid Dent showed many signs of the strain and agony she was enduring, and Sir Joseph Molloy felt quite unlike his powerful, jovial self. Even against his better judgment he still felt convinced that an awful miscarriage of justice was going to be enacted. His conviction actually affected the nerves of Sir Edward Law, the Home Secretary, who happened, unfortunately for himself, to be one of Sir Joseph’s oldest friends.
+
+Sir Edward hoped most fervently that Gretorex would make a last-moment confession. Not that the Home Secretary really doubted the fact of the young man’s guilt. But he felt the kind of anxiety which must possess any sensitive, conscientious human being who has the onerous gift of life in his hand, if he knows that the mind of a friend he trusts as deeply as he did trust Sir Joseph’s powerful mind, is convinced of a condemned man’s innocence.
+
+The execution had been fixed for a Thursday. Deliberately Sir Joseph arranged to cross to Calais on the Wednesday in order to meet his wife, who was coming back the next day from the south of France.
+
+Though Lady Molloy was an invalid, a tiny, fragile little body, and no longer young, her husband adored her, and when he was parted from “the woman who owned him,” as he sometimes oddly expressed it, he seemed at times only half himself. His Eileen, so he told himself now, would know how to heal the ache at his heart.
+
+For one thing, Lady Molloy was deeply religious in a happy childlike way. Heaven seemed to her a beautiful place, just hard by, and so she would naturally view Roger Gretorex’s terrible mode of exit from life as the certain gateway to a happier existence than he could have hoped for on this earth.
+
+===Chinese===
+
+到了这时，距罗杰·格雷托雷克斯行刑的日子只剩两天——确切地说，只剩两夜了。凡与此事有重大干系的人，都已放弃了希望；而在这个至今仍扑朔迷离的故事里，那些堪称「外围中人」的相关者，见母子二人那般听天由命、克己自持，其中竟有一种坚忍恬淡的气度，人人心头都为之一宽。
+
+然而伊妮德·登特身上，处处显出她正承受着的煎熬与痛楚；约瑟夫·莫洛伊爵士也全然不似平素那副精力弥满、谈笑风生的样子。纵然违着自己的理性判断，他依旧坚信，一场可怕的冤狱即将坐实。他这份笃信，竟搅动了内政大臣爱德华·劳爵士（Sir Edward Law）的神经——不巧的是，这位大臣恰是约瑟夫爵士最老的朋友之一。
+
+爱德华爵士满心恳切，只盼格雷托雷克斯能在最后关头招认。倒不是这位内政大臣当真怀疑这年轻人有罪。只是他体会到一种焦灼——凡是手握生杀大权（那实在是份沉重得可怕的赋予）、心思敏锐而良心未泯的人，只要得知一位自己深深信赖的朋友——他正是这样信赖着约瑟夫爵士那副强有力的头脑——竟认定一个待决之囚无辜，便必定会被这种焦灼攫住。
+
+行刑定在星期四。约瑟夫爵士有意安排星期三渡海去加来（Calais），去接他的妻子——她次日就要从法国南部回来了。
+
+莫洛伊夫人（Lady Molloy）虽是个久病之人，身量娇小纤弱，也不再年轻，丈夫却宠爱她至深；每逢与她——照他有时颇为古怪的说法，「那个拥有他的女人」——分开，他整个人便时有魂不守舍之态。他此刻对自己说，他的艾琳（Eileen）自会有法子抚平他心头的隐痛。
+
+其一，莫洛伊夫人的信教虔诚，是那种快活而孩子气的虔诚。在她看来，天堂便是一个美丽的地方，近在咫尺；因此，罗杰·格雷托雷克斯那可怕的人生退场方式，在她眼里自然而然便是必经之门——通向一种比他在尘世间所能指望的更为幸福的存在。
+
+---
+
+===Original===
+
+“The day after tomorrow﻿—the day after tomorrow.”
+
+Those four words seemed to beat themselves on Enid Dent’s brain. Sometimes would come a variant﻿—“What can be done, surely something can be done, before the day after tomorrow?”
+
+Early on the Tuesday morning she wandered out of doors and walked for miles in the cold, still empty streets. At last she went into Westminster Abbey for a while, and then into the vast Catholic Cathedral. But she found she could not pray. She felt as if abandoned by God, as well as by man.
+
+Reluctantly, she at last turned her feet towards Ebury Street. She shrank from seeing Mrs. Gretorex. To Enid there was something horribly unnatural in the calmness and appearance of strength shown by Roger’s mother. It was, as the girl knew, by Roger’s plainly expressed desire that they were going home tomorrow down to Sussex. By his wish, also, they would be in the parish church, which was actually an enclave in the grounds attached to what was still his house, when nine o’clock struck out his hour of doom on Thursday.
+
+===Chinese===
+
+「后天——后天。」
+
+这四个字仿佛一下一下敲在伊妮德·登特的心上。有时又会变个花样——「还能做点什么？后天之前，总归还能做点什么吧？」
+
+星期二一大早，她信步走出门去，在清寒空寂、尚无人迹的街上走了好几英里。最后她进威斯敏斯特大教堂（Westminster Abbey）待了一阵，又走进那座宏伟的天主教大教堂。可她发觉自己竟无法祈祷。她只觉得自己被上帝抛弃了，一如被人抛弃。
+
+她百般不情愿，最后还是挪步往伊伯里街去了。她怕见格雷托雷克斯太太。在伊妮德看来，罗杰的母亲显露出的那份平静与貌似坚强，有一种令人心头发毛的不自然。姑娘知道，正是应罗杰明白表示的心愿，她们明天就要回萨塞克斯乡下去。也是依着他的意思，星期四九点钟敲响他命定之时，她们将待在教区教堂里——那教堂恰好嵌在仍归于他名下的宅邸园地之内，自成一方圣域。
+
+===Original===
+
+As Enid came in to their sitting-room Mrs. Gretorex held out an open letter.
+
+“This has just reached me﻿—sent on from Mr. Oram’s office this morning. It’s from the old woman who used to look after Roger.” And as the other took it from her, “Rather a touching letter, but I don’t feel I can bring myself to go to Ferry Place, my dear. I went there once, and spent such a happy, happy day with Roger. This Mrs. Huntley waited on us. Perhaps you will go instead of me? See what she says.”
+
+Enid took the letter, and this is what she read:
+
+===Chinese===
+
+伊妮德走进她们的起居室时，格雷托雷克斯太太递过来一封已拆开的信。
+
+「这信刚到我手里——今早从奥拉姆先生的事务所转来的。是那位从前照料罗杰的老妇人写来的。」待对方从她手里接过信，她又道：「信写得颇动人，可我实在打不起精神去费里街，亲爱的。我去过那儿一回，跟罗杰度过了那么快活、那么快活的一天。就是这位亨特利太太伺候我们的。也许你替我去一趟？看看她说什么。」
+
+伊妮德接过信，读到的是这样一封：
+
+===Original===
+
+> Dear Madam,
+>
+> I don’t know what to do about the doctor’s things, and I should be glad if you could spare time to come here. Also there is something on my mind that I’d like to tell you, Mrs. Gretorex. But I gave my word, I even swore my oath to the doctor not to. So perhaps I oughtn’t to.
+>
+> I’ve tried to keep everything tidy, but the police pulled everything about so.
+>
+> Yours respectfully,
+>
+> Bertha Huntley.
+
+===Chinese===
+
+> 尊敬的夫人：
+> 医生留下的东西我不知道该怎么处置，您若能抽空来此一趟，我将很高兴。另外，我心里有一件事想告诉您，格雷托雷克斯太太。可我答应过医生，甚至还对他起过誓，不说出去。所以也许我不该说。
+> 我一直尽力把每样东西都收拾整齐，可警察把东西翻得乱七八糟。
+> 您恭敬的仆人，
+> 伯莎·亨特利（Bertha Huntley）。
+
+===Original===
+
+“I wonder what she wants to tell you?”
+
+“I can form a shrewd guess,” said Mrs. Gretorex in a low voice.
+
+The girl looked at her with eager eyes. “It may be something tremendously important,” she exclaimed.
+
+The older woman shook her head.
+
+“It might have had a certain importance before the trial, but it would have no importance now. I have no doubt that what Mrs. Huntley wants to tell me is﻿—”
+
+Then she hesitated, for Mrs. Gretorex was an old-fashioned gentlewoman, who considered that certain things which unfortunately do happen in life should not be dwelt on, much less mentioned, by “nice” women.
+
+===Chinese===
+
+「不知她想告诉你什么？」
+
+「我心里能猜个八九不离十。」格雷托雷克斯太太低声说。
+
+姑娘热切地望着她。「那也许是天大了不得的大事。」她叫道。
+
+年长的妇人摇了摇头。
+
+「开庭之前，它或许还有几分分量；如今已毫无干系了。亨特利太太想告诉我的，无疑就是——」
+
+说到这里她迟疑了，因为格雷托雷克斯太太是位旧式的大家闺秀，认为生活中不幸确会发生的一些事情，「体面」女人不该萦怀于心，更不该宣之于口。
+
+===Original===
+
+“What do you mean, Mrs. Gretorex? Do tell me!”
+
+The girl was looking at her with perplexed, unhappy eyes. Perhaps, after all, it would be better to tell her the truth? It might cause her to forget Roger more quickly than she could otherwise do.
+
+“I have very little doubt, Enid, that Mrs. Lexton, at one time, often went to Ferry Place. Naturally Roger bound the old woman to silence. He may have even made her swear that she would never reveal a fact so damaging to Ivy Lexton’s reputation. I don’t know if a knowledge of what I feel sure was the truth would have made any difference, one way or the other, at the trial. In any case, it won’t make any difference now.”
+
+“May I go off to Ferry Place now?” asked Enid eagerly.
+
+“Do, if you like. But be careful what you say, child.” She gazed into the girl’s flushed face. “I think we ought to do what we know Roger would wish us to do﻿—and not to do.”
+
+And then, with a slight break in her even voice, she quoted the fine line﻿—“For silence is most noble to the end.”
+
+===Chinese===
+
+「您是什么意思，格雷托雷克斯太太？快告诉我吧！」
+
+姑娘正用困惑而忧伤的眼睛望着她。说到底，还是把实话告诉她为好？实话或许能让她把罗杰忘得快些——不然的话，她是忘不掉的。
+
+「伊妮德，我几乎可以断定，莱克斯顿太太有一阵子常去费里街。罗杰自然要这老妇人守口如瓶。他甚至可能要她起过誓，永远不泄露这样一桩有损艾薇·莱克斯顿名声的事。我不晓得，法庭上若是知道了这个我确信是事实的真相，会不会有什么不同——不管往哪边偏。事到如今，横竖是不会有什么不同了。」
+
+「我现在可以去费里街一趟吗？」伊妮德急切地问。
+
+「去吧，要是你愿意。可说话要留神，孩子。」她凝视着姑娘那张涨红的脸。「我想，凡是我们知道罗杰盼我们做的，就该去做；凡是知道他不盼我们做的，就不该做。」
+
+随后，她那平和的嗓音微微一颤，引出那句佳句——「沉默至终，最为高贵。」
+
+---
+
+===Original===
+
+As Enid Dent walked with what, to one passing her, would have appeared to be the happy, eager steps of youth towards Ferry Place, she more than once felt strongly inclined to turn back.
+
+The thought of going to the house where Roger Gretorex had lived and worked during the months when he and she had become so entirely estranged was bitter to her. Also, she now had to endure the incessant talking and the kindly meant, but to her almost intolerable, sympathy of the landlady of Mrs. Gretorex’s lodgings. The thought that she would now endure more sympathy, and more garrulous talk, on the part of Mrs. Huntley was well nigh unendurable. Why not go back and write a nice letter to the old woman, explaining that Mrs. Gretorex was ill, but wished Mrs. Huntley to know how deep was her gratitude for everything she had done for her dear son?
+
+And then, just as she was going to turn around, Enid felt ashamed of her strained nerves. If this old woman had been fond of Roger, then she must be very unhappy now.
+
+She had to ask the way twice to Ferry Place, and each time she asked the question she saw a peculiar look come over the stranger’s face, showing, plainly enough, that he had recalled the fact that this was where Roger Gretorex had lived, the man who had committed murder for the sake of the woman he loved. The name of the obscure thoroughfare had been constantly mentioned, bandied to and fro, during Gretorex’s trial.
+
+Enid soon found the double row of shabby little houses. It was strange to remember that Roger had lived for over a year in this sordid-looking place.
+
+===Chinese===
+
+伊妮德·登特朝费里街走去，那步子在一个路人眼里，想必显得是青春的、轻快而热切的步子；可她自己一路上不止一次，极想转身回去。
+
+一想到要走进那座房子——在她与罗杰·格雷托雷克斯彻底疏远的那些月份里，他曾在那里生活、行医——她心里就发苦。再说，方才她还得忍受格雷托雷克斯太太寓所那位房东太太絮絮不休的谈话，以及那番出于好意、于她却几乎无法消受的怜悯。如今又要去领受亨特利太太更多的怜悯、更多的絮叨，这念头简直叫人忍无可忍。何不回去给老妇人写封得体的信，说明格雷托雷克斯太太病了，但愿亨特利太太知道，她为她爱子所做的一切，她是何等深深感念？
+
+可就在她打算转身的一刻，伊妮德为自己这紧绷的神经感到羞愧。这位老妇人既然疼爱过罗杰，此刻必定伤心得很。
+
+去费里街的路她得问上两回；每问一次，她都看见陌生人脸上掠过一种异样的神色，那分明表明对方想起了一个事实：这里正是罗杰·格雷托雷克斯——那个为了所爱的女人而犯下谋杀罪的男人——住过的地方。这条无名小街的街名，在格雷托雷克斯受审期间曾被反复提及，翻来覆去地念叨。
+
+伊妮德很快找到了那两排寒碜的小屋。想起罗杰竟在这个看去脏兮兮的地方住了一年多，实在叫人觉得怪异。
+
+===Original===
+
+She walked slowly down the middle of the roadway till she reached No. 6. It looked just a little cleaner and “better class” than the houses on each side of it.
+
+She knocked, and the door was opened almost at once, revealing a grey-haired, sad-faced old woman, who, before the visitor could speak, said sharply, “You’ve made a mistake. No one lives here now.”
+
+“I’ve come from Mrs. Gretorex,” said Enid in a low voice.
+
+And then the door, which had been nearly closed in her face, was opened widely.
+
+“Come in, miss. Come in, do!” and the old woman opened a door to the left, and showed the visitor into what had been Roger Gretorex’s consulting-room. It was bare and poor-looking, but the girl, with a stab of pain, saw at once a small piece of furniture which had always stood in what was still called “the day nursery” at Anchorford Hall.
+
+===Chinese===
+
+她沿着街心缓缓走去，一直走到6号门前。这房子看上去只比左右邻舍整洁些、「上等些」。
+
+她叩了门，门几乎应声而开，露出一位灰头发、愁容满面的老妇人；不等来客开口，她便没好气地说：「你走错门了。这儿现在没人住。」
+
+「我是格雷托雷克斯太太打发来的。」伊妮德低声说。
+
+那扇险些当面合上的门，随即敞开了。
+
+「进来吧，小姐。快请进来！」老妇人打开左手一扇门，把来客引进那间曾是罗杰·格雷托雷克斯诊察室（consulting-room）的屋子。屋内空落落的，一望便知清寒；可姑娘一阵锥心的痛楚，立刻认出一件小家具——那件家具，一向摆在安克福德府里至今仍被称作「日间育儿室」的那个房间里。
+
+===Original===
+
+“Mrs. Gretorex is ill, or she would have come herself. But she has given me a message for you, Mrs. Huntley. She wishes me to tell you how grateful﻿—how grateful﻿—”
+
+And then all at once Enid Dent broke down, and burst into a storm of tears.
+
+She had not so “let herself go,” at any rate not in the daytime, since the end of Roger Gretorex’s trial. But somehow now, with this stranger, she didn’t care. It was such a comfort to have a good cry, and something seemed to tell her that this sad, anxious-looking old woman would understand, and sympathise with, her grief.
+
+Mrs. Huntley pushed the sobbing girl gently down into the worn leather armchair in which Gretorex would sometimes put a delicate-looking woman patient﻿—the sort of patient who did not care to go into the surgery.
+
+“I suppose,” said Mrs. Huntley in a troubled voice, “that you was the doctor’s young lady, miss?”
+
+===Chinese===
+
+「格雷托雷克斯太太病了，不然她就亲自来了。可她托我给你带了话，亨特利太太。她要我对你说，她是多么感激——多么感激——」
+
+说到这里，伊妮德·登特蓦地撑不住了，泪水滂沱而下。
+
+自罗杰·格雷托雷克斯一案审理结束以来，她还不曾这样「放开了哭」——至少白天不曾。可此刻，对着这么一个陌生人，她竟什么都顾不得了。痛痛快快哭一场原是莫大的宽慰；况且冥冥中似有什么告诉她，这位愁苦焦虑的老妇人会懂得她的悲伤，也会同情她的悲伤。
+
+亨特利太太轻轻把啜泣的姑娘按进那把磨旧的皮扶手椅——格雷托雷克斯从前有时会让某位看去娇弱的女病人坐这把椅子，就是那种不情愿进诊室就诊的病人。
+
+「我琢磨着，」亨特利太太的声音里透着不安，「你从前就是大夫的那位心上人吧，小姐？」
+
+===Original===
+
+It somehow comforted Enid to hear those simple words, uttered in so quiet, if pitying a tone.
+
+“I think I was,” she sobbed. “Indeed, I am sure I was﻿—though that was a long time ago, Mrs. Huntley.”
+
+“I know,” came the low-toned answer. And the old woman did know, perhaps better than anyone else in the world, why Roger Gretorex had left off thinking of the girl who now sat, the picture of despair, before her.
+
+Enid suddenly got up. She dabbed her eyes with her handkerchief.
+
+“And now,” she said, “let me deliver the rest of my message, Mrs. Huntley. Mrs. Gretorex knows how good you were to her son, and she wants me to tell you that a little later on she would like you to come down to Anchorford, for she does want to see you.”
+
+“Later on?” echoed the old woman in a strange voice. “But that would be too late, miss. I has to see Mrs. Gretorex today for it to be of any good. Can’t you take me to her? Not that I likes to leave the house alone. I never do leave it﻿—not since I got the message from Mr. Oram that I was to regard myself as caretaker, that is.”
+
+===Chinese===
+
+这几句朴素的话，用那样安静——纵然含着怜惜——的声调说出来，伊妮德听了，竟得了几分安慰。
+
+「我想是的。」她抽泣着说。「真的，我肯定是——虽说那是很久以前的事了，亨特利太太。」
+
+「我知道。」回答的声音低沉。这位老妇人也确实知道——也许比世上任何人都更清楚——罗杰·格雷托雷克斯为什么不再念着此刻坐在她面前、一副绝望模样的这位姑娘。
+
+伊妮德霍地站起身，用手帕按了按眼睛。
+
+「好了，」她说，「让我把带来的话捎完吧，亨特利太太。格雷托雷克斯太太知道你待她儿子有多好，她要我对你说，过些时候她想请你到安克福德来一趟，因为她实在想见见你。」
+
+「过些时候？」老妇人应了一声，嗓音古怪。「那就太迟了，小姐。要顶用，我今儿个就得见着格雷托雷克斯太太。你不能带我去见她吗？倒不是我乐意把屋子撂下没人看。我从不离开这儿——自打奥拉姆先生捎话来、要我把自个儿当作看管人那天起，就没离开过。就是这么回事。」
+
+===Original===
+
+“I am afraid you can’t see Mrs. Gretorex today,” said Enid firmly. “But I’ll give her any message, and﻿—and you can trust me, Mrs. Huntley, you really can!”
+
+“I wonder if I can? I wonder if I dare?”
+
+“Have you anything to say that we don’t already know?” she asked.
+
+“Yes, I have, miss. But in telling it I may be doing wrong.”
+
+“D’you mean something about Dr. Gretorex? Something that might, even now, make a difference?”
+
+===Chinese===
+
+「恐怕你今天见不着格雷托雷克斯太太了。」伊妮德语气坚决。「不过有什么话，我都会捎给她；而且——而且你可以信得过我，亨特利太太，真的可以！」
+
+「也不知我能不能信？也不知我敢不敢信？」
+
+「你有什么要说的，是我们还不知道的吗？」她问。
+
+「有，小姐，我有。可说出来，我兴许是在作孽。」
+
+「你是说关于格雷托雷克斯医生的事？哪怕是现在，还可能扭转局面的事？」
+
+===Original===
+
+“I don’t know. I can’t tell. I fear me it may be too late.”
+
+“Let me judge of that,” said Enid Dent.
+
+She had become quiet, collected, though she was filled with a feeling of suspense and, she dared not call it “hope.”
+
+“Shall I tell you?” said Mrs. Huntley as if asking herself the question. And then, all at once, she answered it, “Yes, surely I will!”
+
+===Chinese===
+
+「我不知道。我说不上。我只怕已经太迟了。」
+
+「迟不迟，让我来判断。」伊妮德·登特说。
+
+她已归于安静、镇定，尽管满心悬悬；她不敢把那称作「希望」。
+
+「我说不说呢？」亨特利太太说，像是在问自己。跟着，她蓦地自己答了：「说，当然要说！」
+
+---
+
+===Original===
+
+Alfred Finch was reading a copy of an old complicated will. But though he was trying to concentrate on the business in hand, he found his mind straying persistently to the prison cell where Roger Gretorex sat waiting for the morning of the day after tomorrow. For one thing, he had heard by a side wind that the warder who had Gretorex in his special charge believed him innocent, and this made a great impression on him. That warder had had charge of over thirty men condemned to death, and this was the first time he had ever believed one of them to have been innocent of the crime for which he was to suffer death.
+
+The telephone bell at his elbow rang.
+
+“Miss Dent is on the line, Mr. Finch. Can you speak to her? She says it’s very urgent.”
+
+“Put her through at once.”
+
+And then he heard an eager, quivering voice, “Is that Mr. Finch? Can you come at once, Mr. Finch, to 6 Ferry Place? I believe I’ve got some new evidence.”
+
+“New evidence?”
+
+===Chinese===
+
+阿尔弗雷德·芬奇正在读一份旧日复杂遗嘱的抄本。他虽竭力把心思收拢到手头的正事上，思绪却总固执地飘向那间囚室——罗杰·格雷托雷克斯正坐在里面，等着后天清晨的到来。其一，他曾间接听得风声：专门看管格雷托雷克斯的那名看守相信他是无辜的；这给他留下了极深的印象。那名看守先后看管过三十多个死囚，这还是头一回，他相信其中一个是清白的，不该为他将要受死的罪名偿命。
+
+手边的电话铃响了。
+
+「登特小姐来电话，芬奇先生。您能接吗？她说十万火急。」
+
+「马上接进来。」
+
+随后他听见一个急切发颤的声音：「是芬奇先生吗？您能马上来一趟吗，芬奇先生，到费里街6号？我相信我拿到了一些新证据。」
+
+「新证据？」
+
+===Original===
+
+Mr. Finch, though he was alone, shook his head. Had he not himself done everything that was in the power of mortal man to procure new evidence in the last three weeks, and had he not entirely failed?
+
+“I don’t wish to say more over the telephone, but can you come now, at once, to take a statement from Dr. Gretorex’s day maid, Mrs. Huntley?”
+
+Mrs. Huntley? Why, that was the old caretaker woman! He remembered distinctly reading over the record of her short, colourless, unimportant interview with Inspector Orpington.
+
+Mrs. Huntley could have nothing new to say of the slightest value. Stop, though﻿—she probably knew certain facts which might have been regarded as greatly to Mrs. Lexton’s discredit, had they come out at the trial. Facts which would certainly have added pungency to Sir Joseph Molloy’s speech for the defence. But Mrs. Huntley could have nothing to reveal that could make any real difference, now, to the fate of Roger Gretorex.
+
+However, if only because he had come to like and respect Mrs. Gretorex’s young friend, Mr. Finch made up his mind he would do what Enid Dent desired.
+
+===Chinese===
+
+芬奇先生虽是独自一人，还是摇了摇头。过去这三个星期，凡人力之所及，他哪一样没有做尽，去寻新证据？可他不是一败涂地了吗？
+
+「我不愿在电话里多说，可您能不能现在、马上就来，给格雷托雷克斯医生的日班女仆亨特利太太录一份证词？」
+
+亨特利太太？嗐，那不就是看管屋子的那个老妇人嘛！他清楚地记得，自己逐字读过奥平顿探长对她那次简短、平淡、无关紧要的问话笔录。
+
+亨特利太太不可能说出任何有丝毫价值的新东西。不过且慢——她多半知道某些事实，倘若在庭上抖出来，本会被看作大大有损莱克斯顿太太的名誉。某些事实，本必定会为约瑟夫·莫洛伊爵士的辩方陈词平添几许辛辣。可亨特利太太不可能揭出什么能真正改变罗杰·格雷托雷克斯命运的东西——事到如今。
+
+然而，哪怕只是因为他已喜欢上并敬重格雷托雷克斯太太的这位年轻朋友，芬奇先生也打定了主意，要照伊妮德·登特的心愿去做。
+
+===Original===
+
+“I’ll be with you within twenty minutes,” he called out.
+
+“Be as quick as you can. I’m so frightened, Mr. Finch.”
+
+“Frightened?” he repeated, surprised.
+
+“Yes.” The voice dropped. “Supposing Mrs. Huntley were to die, suddenly, before you’ve heard what she’s got to say? I dare not tell you what it is over the telephone. But it is very important﻿—”
+
+===Chinese===
+
+「二十分钟之内我就到。」他扬声道。
+
+「越快越好。我怕得很，芬奇先生。」
+
+「怕？」他讶异地重复了一遍。
+
+「嗯。」声音低了下去。「万一亨特利太太还没来得及说她要说的话，就突然死了呢？电话里我不敢说那是什么。可那非常重要——」
+
+===Original===
+
+Now Mr. Finch thought so little of what he was going to do, and, presumably, hear, that he simply left word for Mr. Oram that he had had to go out. And when he reached Westminster, he did not dismiss his taxicab; he left it at the end of Ferry Place.
+
+Enid Dent stood waiting for him at the open door of the little house, and he noted at once the strained, excited look on her face.
+
+Had she been a young man, and not a young woman, Alfred Finch would have exclaimed, “Come, come! What’s all this pother about?” But as it was, he looked at her very kindly, and made up his mind that he would “let her down” as gently as might be.
+
+“I hope she’ll tell you all she told me,” murmured Enid as he shut the door. “Mrs. Lexton told a lie when she said she had never been here but once, and then with a woman friend. Mrs. Huntley swore to Roger Gretorex that she would say nothing about that, and she feels that she is breaking her oath. But I doubt if she realises herself the fearful importance of something else she told me, something Roger may suspect, but which only she actually saw.”
+
+And then she opened the door of the consulting-room.
+
+===Chinese===
+
+芬奇先生对自己此行将做、大概也将听到的事情，全没放在心上，以致只给奥拉姆先生留了句话，说自己不得不出去一趟。到了威斯敏斯特，他也没打发掉出租汽车，而是让车停在费里街街口等着。
+
+伊妮德·登特站在小屋敞开的门口等他；他一眼便注意到她脸上那种绷紧而亢奋的神情。
+
+她若是个年轻人——年轻的男人，而非年轻的女人——阿尔弗雷德·芬奇准会嚷出声来：「得了，得了！这般慌慌张张，闹的哪一出？」可眼前既然不是，他便只朝她投去十分和善的目光，打定主意要把「让她失望」这件事，做得尽量温柔。
+
+「但愿她会把告诉我的都告诉你。」他关上门时，伊妮德低声说。「莱克斯顿太太撒了谎——她说她只来过这儿一回，还是跟一位女朋友一起来的。亨特利太太向罗杰·格雷托雷克斯起过誓，对此只字不提；她如今觉得自己是在毁弃誓言。可她告诉我的另一件事有多可怕的要紧，我怀疑她自己都没意识到——那件事罗杰兴许猜得到，但真正亲眼见过的，只有她一个。」
+
+随后她推开了诊察室的门。
+
+===Original===
+
+Mrs. Huntley was sitting all in a heap in a chair, staring before her. She looked up when the two came in, but she did not get up.
+
+“Here is Mr. Finch. I want you to tell him exactly what you told me.”
+
+“You tell him, miss,” muttered the old woman. “I’ve told you everything and﻿—and I feels very upset.”
+
+“Mrs. Huntley is ready to swear,” said Enid quietly, “that she once found Mrs. Lexton alone in the surgery here, with a jar labelled arsenic standing on the table before her.”
+
+Alfred Finch, startled, looked hard at the old woman. Was she telling the truth, or had she invented this ingenious story?
+
+===Chinese===
+
+亨特利太太瘫坐在一把椅子里，直勾勾望着前方。两人进来时她抬起眼，却没有起身。
+
+「这位是芬奇先生。我要你把告诉我的话，原原本本告诉他。」
+
+「你替我说吧，小姐。」老妇人咕哝道。「我都告诉你了，可——可我心里乱得很。」
+
+「亨特利太太愿意起誓，」伊妮德平静地说，「她曾有一次撞见莱克斯顿太太独自待在这间诊室里，面前的桌上立着一只贴着砒霜标签的罐子。」
+
+阿尔弗雷德·芬奇吃了一惊，紧紧盯着老妇人。她说的是实话，还是凭空编出了这么一段巧妙的故事？
+
+===Original===
+
+“When did that happen?” he asked quietly. “Is there any way in which you can fix the date of that occurrence, Mrs. Huntley?”
+
+She looked up at him. “Yes,” she said dully. “ ’Twas the last time Mrs. Lexton ever had supper here. The doctor got a messenger boy, and sent him up to a grand shop in Piccadilly for some cold fish﻿—sole, I thinks it was﻿—done up in a newfangled fashion. Also there was a game pie, likewise an ice.”
+
+“But how does that fix the date in your mind?” asked Alfred Finch rather impatiently.
+
+“I can’t fix it. But you could, sir, from the messenger boys’ office. I heard one of them boys once tell the doctor that they kep’ all their receipts. ’Twas early last summer when that happened.”
+
+He felt suddenly convinced that she at least believed she was telling the truth.
+
+===Chinese===
+
+「那是什么时候的事？」他平静地问。「有没有什么法子，能把那件事的日子确定下来，亨特利太太？」
+
+她抬眼望他。「能。」她木然地说。「那是莱克斯顿太太末一回在这儿吃夜宵。大夫唤了个送信的信差少年（messenger boy），打发他去皮卡迪利一家高级铺子买冷鱼——我记得是鳎鱼——用新式花样装点过的。另外还有一只野味派，还有一道冰淇淋。」
+
+「可这怎么就把日子定在你心里了？」阿尔弗雷德·芬奇问，颇有点不耐烦。
+
+「我定不了。可您能啊，先生——去那家信差行查。我听见其中一个孩子有回跟大夫说，他们那些单据都留着呢。那事儿出在去年初夏。」
+
+他蓦地信了：至少她自己相信，说的句句是实话。
+
+===Original===
+
+“The last time Mrs. Lexton had supper here?” It was that statement which in a sense impressed him. And had he been another kind of man he would undoubtedly have explained, “But you yourself signed a statement declaring that Mrs. Lexton had never been here, at 6 Ferry Place, excepting on one occasion to tea?”
+
+But, instead of saying that, he observed encouragingly, “Now listen to me, Mrs. Huntley. You say, I notice, ‘the last time.’ Would Mrs. Lexton have been here to supper as many, say, as three or four times?”
+
+“Much oftener than that!” exclaimed the old woman, rousing herself. “At one time, Mrs. Lexton was here constant. She’d come in just for ten minutes. ’Nother time, maybe, for a couple of hours. She’d phone first, to see if the doctor’ud be in. Mostly I couldn’t help knowing about it, though the doctor always made an excuse to get me out of the place before she come.”
+
+“And on that last occasion, what exactly was it that happened? Are you sure this jar of arsenic was on the table, in front of Mrs. Lexton?”
+
+In his eagerness he came and flung himself across a chair, close to the old woman.
+
+===Chinese===
+
+「莱克斯顿太太末一回在这儿吃夜宵？」在某种意义上，打动他的正是这句话。他若是另一种人，必定会指出来：「可你自己签过一份书面声明，说莱克斯顿太太除了有一回来喝过茶，从不曾到过费里街6号这地方？」
+
+可他没这么说，而是鼓励道：「现在听我说，亨特利太太。我注意到，你说的是『末一回』。照你说，莱克斯顿太太来这儿吃夜宵，总有——比方说——三四回吧？」
+
+「哪止那么多！」老妇人打起精神叫道。「有一阵子，莱克斯顿太太来得可勤了。有时进来只待十分钟；隔一回呢，兴许待上两个钟头。她总先打电话，问问大夫在不在家。多半我想不知道都不成——虽说每回她来之前，大夫总要寻个由头把我支出门去。」
+
+「那么末回那次，究竟出了什么事？你敢肯定那罐砒霜就摆在桌上、摆在莱克斯顿太太面前？」
+
+他一时心切，走过来横身坐上一把椅子，紧挨着老妇人。
+
+===Original===
+
+“I’m sure ’twas there, though I don’t know how it come there, excepting that the doctor had maybe some medicine to make up. I come in to clear up, and as I puts my key in the surgery door﻿—that’s our back-way in, sir﻿—she didn’t hear me. When she did, she was awfully put about. I begged her pardon, and I went away. And when I come round to the front of the house, I saw the doctor letting a man out. That was why Mrs. Lexton was alone, then, in the surgery. She was waiting for the doctor, maybe to get her a cab. He often did that.”
+
+“I suppose you can give me nothing that would afford any corroboration as to what you have just told me? I mean that would make anyone know that you are now telling the truth? *I* believe you, Mrs. Huntley, but you know that, in a matter of this sort, belief doesn’t go very far. People want proof.”
+
+“I knows that. But I can’t say no more than I have said.”
+
+“Is there nothing? Think, Mrs. Huntley!” exclaimed Enid Dent. “Did you never tell anyone outside that you’d found Mrs. Lexton in the surgery under such curious circumstances?”
+
+===Chinese===
+
+「我敢肯定罐子是在那儿，虽说我不晓得它怎么会搁在那儿——除非是大夫兴许要配点什么药。我是进来收拾屋子的；我把钥匙插进诊室门上——那是我们打后头进来的门，先生——她没听见。等她瞧见了，可是慌得不行。我给她赔了不是，就走开了。等我绕到房子前头，看见大夫正送一位先生出去。所以那会儿莱克斯顿太太才一个人在诊室里。她是在等大夫，兴许等他给她叫车。他常这么办的。」
+
+「我想，关于你方才所说的，你拿不出任何可以佐证的东西吧？我是说，能让人确知你如今说的是实话的东西？*我*是信你的，亨特利太太，可你知道，在这类事情上，空口相信顶不了多大事。人们要的是证据。」
+
+「这我知道。可除了说过的，我再说不出别的了。」
+
+「当真没有了吗？想想，亨特利太太！」伊妮德·登特叫道。「你从没跟外头的任何人说过，你是在那样蹊跷的情形下撞见莱克斯顿太太在诊室里的吗？」
+
+===Original===
+
+“I give the doctor my word I’d never tell on either of them. He said I could do a great thing for him in doing that, and I’ve kep’ my word till today.”
+
+And then Alfred Finch had something like an inspiration.
+
+“Of course, I know the police made a thorough search of this house,” he observed. “But I ask myself, Mrs. Huntley, if they overlooked anything﻿—*anything in the way of a letter or letters*?” And he looked very hard at the old woman.
+
+Mrs. Huntley blinked at him, and for the first time she looked uneasy and ashamed.
+
+“I’ve got summat,” she said in a low reluctant voice. “Summat I’ve no business to have. It’s two love-letters Mrs. Lexton wrote to the doctor. As was his way, poor young gentleman, he tore them up in little pieces, and﻿—”
+
+===Chinese===
+
+「我向大夫发过话，永远不会告发他们俩当中的哪一个。他说，我这样做，等于帮了他天大的忙；我的话，我一直守到今天。」
+
+就在这时，阿尔弗雷德·芬奇灵光一闪。
+
+「我当然知道，警察把这宅子里里外外搜了个遍。」他说。「可我自个儿纳闷，亨特利太太，他们有没有漏掉什么——*比如一封信，或者几封信之类的什么东西*？」说着他死死盯着老妇人。
+
+亨特利太太朝他眨巴着眼，头一回露出了不安和羞愧的神色。
+
+「我藏着点东西。」她的声音低而勉强。「不该留的东西。是莱克斯顿太太写给大夫的两封情书。那位可怜的年轻老爷，照他惯来的做法，把信撕成了小碎片，后来——」
+
+===Original===
+
+“You pieced them together,” observed Mr. Finch pleasantly.
+
+Enid Dent gave a gasp, as he went on:
+
+“If you can produce those letters, I think I can promise you, Mrs. Huntley, that Dr. Gretorex will not hang the day after tomorrow. They, together with a sworn statement made by you before a Commissioner of Oaths, will provide what is called ‘new evidence.’ I want you to go with me now into the surgery, to tell me exactly where Mrs. Lexton was standing when you surprised her. You are sure that she was alone?” he added quickly.
+
+“She was quite alone,” said Mrs. Huntley positively. “I come in softly like, and there she was! I can show you exactly where she was standing.”
+
+===Chinese===
+
+「你再把碎片拼了起来。」芬奇先生和悦地接了一句。
+
+伊妮德·登特倒抽一口气，他继续说道：
+
+「你若能拿出那两封信，我想我可以向你担保，亨特利太太，格雷托雷克斯医生后天不会被绞死。那两封信，连同你在宣誓公证人（Commissioner of Oaths）面前立下的一份宣誓书，便构成了所谓的『新证据』。我现在要你跟我到诊室里去，确切告诉我，你惊动她时莱克斯顿太太站的位置。你肯定当时只有她一个人？」他又急急补了一句。
+
+「就她一个人，千真万确。」亨特利太太斩钉截铁地说。「我进去时轻手轻脚的，她就那么在那儿！她站的那个位置，我能一五一十指给你看。」
+
+===Original===
+
+She got up and led the way down the passage, and through the two doors which shut off the surgery from the house.
+
+“Is everything here just as it was?” asked Mr. Finch quickly.
+
+“No, sir. They took away everything as was in that cupboard, but they left the books.”
+
+He glanced up at the row of shabby volumes in the hanging bookcase, but made no comment.
+
+“Is that the same table where stood the jar labelled arsenic?”
+
+===Chinese===
+
+她站起身，领路走过过道，穿过那两道把诊室与住房隔开的门。
+
+「这里的东西都还是原样吗？」芬奇先生急问。
+
+「不是了，先生。橱柜里的东西他们都搬走了，书倒留下了。」
+
+他抬眼看了看悬挂书架上那一排寒碜的书，未置一词。
+
+「桌上立着砒霜罐的，就是这张桌子吗？」
+
+===Original===
+
+Mrs. Huntley put her work-worn hand on a certain spot on the deal table.
+
+“The jar was here; the light was full on it, and I saw it plain as plain.”
+
+And then she acted, or, rather, enacted, the scene with some spirit, making Enid Dent stand exactly where Ivy Lexton had stood.
+
+“I noticed particular how she was dressed,” she went on eagerly. “She always dressed very dainty-like, lovely clothes they was! And she had the most peculiar looking bag I ever did see. ’Twas exactly like mother-of-pearl. Lovely it was! I noticed it when she turned round. Says she, ‘Why, Mrs. Huntley, how you did startle me,’ or something like that, sir.”
+
+===Chinese===
+
+亨特利太太把那双做活儿做粗了的手，按在松木桌的某一点上。
+
+「罐子就在这儿；灯光正正照着它，我看得真真切切。」
+
+随后她竟有模有样地把那一幕演了起来——也可以说是重演——让伊妮德·登特站到艾薇·莱克斯顿当年站过的确切位置上。
+
+「她那天穿什么衣裳，我特别留意了。」她兴致勃勃地说下去。「她穿得总是那么讲究，那些衣裳多好看哪！还有她那只提包，是我这辈子见过的最特别的。活脱脱像是珍珠母做的。可好看啦！她一转身我就瞧见了。她说：『哎哟，亨特利太太，你可把我吓了一大跳，』还是句什么类似的话，先生。」
+
+===Original===
+
+Alfred Finch was writing down every word that came out of her mouth. He was one of those men who never lose a chance, and he had invented a kind of shorthand for himself. Everything the woman had said since he had come into the room had been put on record by him.
+
+“And now,” he said quietly, “I’ll trouble you to show me those two letters.”
+
+Finch noticed that Mrs. Huntley gave just an imperceptible glance towards the girl who stood a little aside, gazing into vacancy, as if her thoughts were far away, as indeed they were﻿—with Roger Gretorex in his prison cell.
+
+“Yes, sir, I’ll go and get the letters, but I do hope Dr. Gretorex won’t ever know I did such a thing as that, sir? I was very attached to the doctor, and that made me feel curious, I suppose. I oughtn’t to have acted so, sir; I knew I was doing wrong.”
+
+“All I can say now is, thank God you did do wrong, Mrs. Huntley! But don’t you worry﻿—we won’t let him ever know you did what you did. After all, anyone who found those pieces might have put them together, eh? Why people don’t burn compromising documents always beats me! I’ve got a cab at the end of the street, and I want you to come along this very minute to a Commissioner of Oaths. I’ve got all you’ve told me in black and white. You’ll only have just to repeat word for word what I’ve got down here before the gentleman, and then swear it’s true.”
+
+===Chinese===
+
+阿尔弗雷德·芬奇正把她口中说出的每一个字都记录下来。他是那种从不放过任何机会的人，还给自己发明了一套速记法。自他进屋以来，这女人说过的一切，都已被他录在案了。
+
+「好了，」他平静地说，「麻烦你把那两封信拿给我看看。」
+
+芬奇注意到，亨特利太太朝姑娘那边飞快地、几乎察觉不到地瞥了一眼；姑娘略站开些，目光茫然望着虚空，仿佛心思远在他方——也确实如此：她的心思正与罗杰·格雷托雷克斯一道，在那间囚室里。
+
+「好，先生，我去把信取来。可我真盼着格雷托雷克斯医生永远不知道我干过这种事，先生？我打心眼里喜欢这位大夫，兴许就因为这个，才起了那份好奇心。我不该那样做，先生；我那时候也知道是在作孽。」
+
+「如今我只能说：谢天谢地，幸亏你作了这个恶，亨特利太太！不过你放心——我们绝不会让他知道你干过什么。再说，谁捡着那些碎片，都可能把它们拼起来，对吧？人们干吗不把招祸的文书烧掉，这一直让我纳闷！街口我备着一部车，我要你这会儿就跟我去见一位宣誓公证人。你跟我说的这一切，我都白纸黑字记下了。到那位先生面前，你只消把我记在这里的话一字一句重说一遍，然后起誓属实就成。」
+
+===Original===
+
+“But do you think I ought to leave the house, sir?”
+
+“We can leave Miss Dent here, while I go on to your place to get those letters.”
+
+When, within a quarter of an hour, the three were standing outside the queer little office of a Commissioner of Oaths, with whom Alfred Finch happened to be acquainted, Mr. Finch said something which surprised Enid Dent. “I think you’d better not come in here with us,” he muttered. “You see, it’s better, in such a case, to have the witness alone. Prevents her being nervous.”
+
+She did not guess the truth, which was that, in the few minutes he had been away with the old woman, she had spoken more freely than she had cared to do before the girl whom she regarded as Gretorex’s “young lady.” And some of the things she had then told him Alfred Finch determined should be embodied in her statutory declaration. Mr. Finch was keenly alive to the value of prejudice. He was aware that the Home Secretary was a man of rigid, some would have said too rigid, moral principle.
+
+So it was with considerable satisfaction that he had exclaimed, after reading through the two letters, “My word! Mrs. Lexton’s what *I* call a hot cup of tea. Eh? Mrs. Huntley?”
+
+Solemnly she had nodded her head. She had always known that such was the fact, though she wouldn’t perhaps have put it in just those words, for she was a refined, delicate-natured old woman.
+
+===Chinese===
+
+「可您觉得我该离开这屋子吗，先生？」
+
+「登特小姐可以留在这儿，我先上你屋里去取那两封信。」
+
+一刻钟之内，三个人已站在一位宣誓公证人的怪模怪样的小办公室门外——这位公证人恰是阿尔弗雷德·芬奇的熟人。芬奇先生说了一句让伊妮德·登特吃惊的话。「我看你最好别跟我们一起进去。」他低声说。「你要知道，遇上这种事，让证人独自一个更好。省得她紧张。」
+
+她没有猜到实情：方才他与老妇人单独待着的那几分钟里，她说话比在那位被她视作格雷托雷克斯「心上人」的姑娘面前放得开多了。她那时告诉他的一些事情，阿尔弗雷德·芬奇打定主意，要写进她的法定声明（statutory declaration）里。芬奇先生对成见的分量，敏锐得很。他知道那位内政大臣是个道德原则严苛的人——有人甚至会说过于严苛。
+
+于是，读完那两封信后，他心满意足地感叹道：「我的天！要说莱克斯顿太太嘛，照*我*看，可真是一杯滚烫的茶。嗯？亨特利太太？」
+
+她郑重地点了点头。事实如此，她心里一向有数——只是她自己多半不会用那样的话来讲，因为她是个教养有素、心性细致的老妇人。
 
 ## XX / 二十
 ===Original===
@@ -12084,3 +11974,113 @@ He saw her lips, which were quivering under the dab of lipstick rouge, try to fo
 他看见她的嘴唇——那涂着一抹口红的唇正在颤抖——竭力想凑出「谢谢」两个字。
 
 「恐怕一刻也耽误不得。我们最好别让人看见一同离开公寓。我就在门厅里向你道别，你大约五分钟后再跟出来。我的车停在帕利斯罗街（Palace Row）。*身上什么东西也不要带。*前门也许有人盯守，不过我想没有——他们以为你还在乡下。」
+
+## Epilogue / 尾声
+
+===Original===
+
+For the first few moments, spent alone by her in her bedroom, Ivy could only feel relief﻿—sheer, sobbing relief.
+
+Then there came over her a sensation of utter, numb despair.
+
+She had lost everything that makes life worth the living to such as she﻿ ﻿…
+
+But there was no time left her, now, to remember the past, or dread the future. She must hurry﻿—hurry.
+
+So it was that, in less than five minutes after Rushworth had left her, she was standing outside the flat, clad in a small pull-on black hat and a big fur coat.
+
+The lift came up, and then, just as she was going to step into it, she remembered suddenly the bolster bag Rushworth had bought for her at Dieppe. On the morning of Jervis’s death she had shaken out of the inner pochette the two or three pinches of﻿—of “stuff” which remained in it, into the fire, and then, hardly knowing what she was doing, she had put it back in the red despatch-box. It would be all right, there, till she went out of her widow’s mourning.
+
+===Chinese===
+
+起初那几分钟，独自待在卧室里的艾薇，心里只觉得解脱——纯粹的、令人啜泣的解脱。
+
+随后，一种彻底的、麻木的绝望感将她整个笼罩。
+
+她已经失去了一切——凡是使人生对她这样的人还值得过下去的东西……
+
+可如今，她已经没有工夫去回想过去，或是惧怕将来。她必须赶紧——赶紧。
+
+就这样，拉什沃思离开她还不到五分钟，她已站在公寓门外，头上是一顶黑色的小套头帽，身上裹着一件宽大的毛皮大衣。
+
+电梯升上来了。可就在她正要跨进去的当口，她突然想起拉什沃思在迪耶普给她买的那只长枕包。杰维斯死去的那天早晨，她曾把内袋里剩下的那两三撮——那点「东西」——抖进火里，然后，几乎不知道自己在做什么，又把它放回了那只红色公文箱。放在那儿是万无一失的，直到她脱下寡妇的丧服。
+
+===Original===
+
+She couldn’t leave *that* behind. Why it was worth a lot of money! Besides, she would give up wearing black as soon as she reached the place of safety Rushworth had promised her.
+
+“Wait a minute,” she said to the porter. “I’ve forgotten something. I won’t be a second!”
+
+She put her key in the lock, and rushed back to her bedroom.
+
+Meanwhile there began an insistent ringing for the lift from the bottom of the shaft, in the hall of the Mansion.
+
+The porter knew pretty Mrs. Lexton’s ways. He felt sure that when she had said: “I won’t be a second!” she meant probably five minutes, maybe even longer than that, especially if she had forgotten something.
+
+The bell was ringing continuously now, and with a shock the man remembered that the agent for Duke of Kent Mansion was coming to see a leak in the roof this very afternoon.
+
+===Chinese===
+
+她可不能把*那个*落下。嗐，它还值好大一笔钱呢！再说，只要一到拉什沃思答应她的那个安全之地，她马上就可以不穿黑衣了。
+
+「等一下，」她对门房说，「我忘了一样东西。一转眼就回！」
+
+她把钥匙插进锁孔，奔回卧室去了。
+
+这时，大厦楼下门厅里，电梯井底响起了一阵急切不停的叫铃。
+
+门房深知漂亮的莱克斯顿太太的做派。他确信，她口中说「一转眼就回！」的时候，多半是指五分钟，说不定还要更久，尤其是她忘了带什么东西的时候。
+
+此刻铃声连绵不绝，他蓦地心头一凛，想起肯特公爵大厦的房产代理今天下午正要来看屋顶的漏处。
+
+===Original===
+
+Quickly he pulled the cable, and the lift slid down.
+
+Meanwhile Ivy had run back into her bedroom, turning up the electric light as she walked through the door. Quickly she took the three keys she always carried about with her in her embroidered black *vanité* case, and, unlocking the half of the great cupboard, she seized the despatch-box.
+
+The lid fell back the wrong side, queerly. Someone failing to force the lock had prized open the hinges, and the bag with its beautiful emerald and pearl clasp was gone﻿—gone!
+
+She threw a wild look round her. What could she take with her? Then she remembered what Rushworth had said. No, she mustn’t take anything. Nothing, apart from that little bolster bag, was of any real value.﻿ ﻿… She turned out the light, and, running blindly through the dark hall, opened the front door of the flat. She hadn’t been more than two or three minutes, after all.
+
+She was trembling now; she felt strung-up and terrified, hardly conscious of what she was doing.
+
+She opened wide the lift gates. They were already ajar, and then﻿—her little feet stepped through into the void.
+
+===Chinese===
+
+他赶紧拉动缆索，电梯滑了下去。
+
+与此同时，艾薇已奔回卧室，进门便拧亮了电灯。她连忙从随身那只绣花的黑色小梳妆包（*vanité*）里取出常带的三把钥匙，打开大挂衣柜上锁的那半边，一把抓起公文箱。
+
+箱盖朝错的一边翻落下去，样子怪诞。有人没能撬开那把锁，便把铰链撬开了，那只缀着漂亮祖母绿与珍珠搭扣的手袋不见了——不见了！
+
+她发狂似的环顾四周。还有什么能带走呢？随即她想起了拉什沃思的话。不，她什么也不许带。除了那只小长枕包，再没有一样东西真正值钱……她关掉电灯，跌跌撞撞地跑过黑暗的过厅，打开公寓的正门。说到底，她前后也不过离开了两三分钟。
+
+这时她浑身发抖，只觉得神经绷紧、心惊胆战，几乎不知道自己在做什么。
+
+她使劲拉开电梯的栅门。那两扇门原本就半开着，接着——她那双小小的脚，一脚踏进了虚空。
+
+===Original===
+
+The man below heard a terrible scream, followed by an awful thud, thud, on the iron top of the lift.
+
+And, at once, with a fearful sensation of dismay, he knew what he had done. He had omitted to shut the gates for the first time since he had been on this job.
+
+For one thing, apart altogether from that little matter of the agent’s visit, he, too, was excited﻿—he, too, had been wondering what was going to happen. Everyone in Duke of Kent Mansion had been thrilled by the news of the reprieve. And, in his excitement at seeing the heroine of the Lexton Mystery, and in his certainty that he would be up again in less than a minute, he had left the lift gates ajar.
+
+In one rushing moment, while on his way to the house-telephone to ring up the engineer, he visualised with dreadful clearness the Coroner’s court, the censure passed on him by the jury, his dismissal from this good situation, and the consequent angry despair of his wife.
+
+Poor, pretty, pleasant-spoken “Ivy,” as he, in the company of thousands of other men of all ages, conditions, and kinds, had fallen into the way of secretly calling her﻿—she had brought bad luck on everybody who came in touch with her. Well! Now she wouldn’t be able to harm anybody, man or woman, any more.
+
+===Chinese===
+
+楼下的人听见一声可怕的尖叫，紧接着，咚、咚，两声可怕的闷响，落在了电梯的铁皮顶上。
+
+他顿觉大祸临头般的惊惶，立刻明白自己干了什么。自打干上这份差事以来，这是他头一回忘了关上栅门。
+
+一则嘛，撇开房产代理要来那桩小事不谈，他自己也正激动着——他也在猜想接下来会发生什么。暂缓行刑的消息，使肯特公爵大厦里人人振奋不已。而正是在见到「莱克斯顿疑案」女主角的激动之中，在笃信自己不到一分钟便会再升上来的把握之中，他让电梯的栅门虚掩着。
+
+在奔往内线电话、要唤技师上来的那一瞬里，种种景象清晰得可怕地在他眼前一闪而过：验尸官法庭，陪审团加给他的申斥，他被这份好差事辞退，以及妻子随之而来的狂怒与绝望。
+
+可怜的、漂亮的、说话客气的「艾薇」——他同成千上万年纪各异、境况各异、形形色色的男人一样，早已惯于在心里这样悄悄唤她——她给每一个同她有过接触的人都带来了厄运。好了！如今她再也害不了任何人了——不论男人，还是女人。

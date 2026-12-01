@@ -11,8 +11,6 @@
 
 #### I /
 
-#### I /
-
 #### I / 
 ===Original===
 
@@ -79,8 +77,6 @@ Jane made her way slowly back through the narrow Pullman corridor to her seat in
 简慢慢穿过普尔曼车厢狭窄的过道，回到客厅车她的座位上。她真的上路了。八年前从欧洲回来以后，她再没到过纽约。再见艾格尼丝*确实*会很有意思。孩子们有帕罗特小姐万无一失。一个是期后她就到家。
 
 #### II / 二
-
-#### II /
 
 #### II /
 

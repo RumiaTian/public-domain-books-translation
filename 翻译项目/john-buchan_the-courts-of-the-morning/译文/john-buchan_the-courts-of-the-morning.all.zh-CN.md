@@ -1,3 +1,2727 @@
+===Original===
+
+Dedication
+
+to
+
+Ferris Greenslet
+
+of
+
+Ipswich, Massachusetts
+
+> The trout that haunts the Beaverkill
+
+Will flick the same sarcastic tail,
+
+When badly struck, as him my skill
+
+Would vainly lure from Tweed or Kale.
+> The same old tremor of the Spring
+
+Assails the heart of you and me;
+
+Nor does the reel less blithely ring
+
+By Willowemoc than by Dee.
+> As bright the Ammonoosuc streams
+
+Dance through their silent scented woods
+
+As those which fill my waking dreams
+
+In Hebridean solitudes.
+> Your land, old friend, is one with mine,
+
+Whate’er may hap from time or tide,
+
+While, with St. Izaak the Divine,
+
+We worship at the waterside.
+
+===Chinese===
+
+献词
+
+献给
+
+马萨诸塞州伊普斯威奇的
+
+费里斯·格林斯利特
+
+> 栖在比弗基尔溪的鳟鱼
+
+被人失手一击时甩起的那条讥诮的尾
+
+同我枉费钓技也难从特威德河
+
+或凯尔河里诱出的那家伙，一模一样
+
+> 春天那同一种古老的震颤
+
+照样袭上你我二人的心头
+
+渔轮在威洛莫克溪畔响得欢畅
+
+不亚于在迪伊河畔的时候
+
+> 阿莫努苏克河的条条溪流
+
+穿过幽静芬芳的树林舞蹈，波光一样明丽
+
+正如那充盈我白日梦寐的流水
+
+在赫布里底荒岛的寂寥里
+
+> 你的乡土，老友，与我的连成一体
+
+任凭时运与潮汐如何更改
+
+只消同神圣的圣艾萨克一起
+
+我们便在水边礼拜
+
+## Prologue by Sir Richard Hannay / 序（理查德·汉内爵士）
+===Original===
+
+
+
+===Chinese===
+
+序（理查德·汉内爵士）
+
+### I / 一
+===Original===
+
+This story begins, so far as I am concerned, in the August of 192‒, when I had for the second time a lease of the forest of Machray. Mary and Peter John and the household had gone north at the end of July, but I was detained for ten days in London over the business of a Rhodesian land company, of which I had recently become chairman. I was putting up at my club, and one morning I was rung up by Ellery Willis of the American Embassy, who had been wiring about me all over the country. He seemed to be in a hurry to see me, so I asked him to luncheon.
+I had known Willis in the War, when he had had a field battery with the American 2nd Corps. After that he had been on the Headquarters Staff at Washington, and was now a military attaché at the London Embassy. He seemed to have a good many duties besides the study of military affairs, and when I met him he was always discoursing about world-politics and the need of England and America getting close to each other. I agreed with him about that, but used to tell him that the best way was not to talk too much, but to send Englishmen and Americans fishing together. He was an ardent, rather solemn young man, but with a quick sense of humour, and Mary said he was the best dancer in London.
+He cut at once into business.
+“You are a friend of Mr. Blenkiron’s﻿—John S. Blenkiron,” he said. “I want to know if you have heard from him lately?”
+“Not for months,” I said. “Blenkiron was never a regular correspondent, and the fount has dried up since last December.”
+He looked grave. “That’s bad,” he said.
+“There’s nothing wrong?” I asked anxiously.
+“Only that nobody knows what has become of him.”
+“But that was always the old ruffian’s way. He likes to cover his tracks, like Providence, and turn up suddenly when he is not expected. There’s a lot of the child in him.”
+Willis shook his head. “I expect there’s more to it this time than that. I’ll tell you what we know. He made a dive back into Wall Street last fall, and did some big things in electrolytic zinc. Then he went to Santa Catalina, and returned to New York in the second week of January. On the 27th day of that month he sailed for Panama in a fruit-steamer, having previously shut up his office and wound up his affairs as if he were thinking of his decease. From that day no one has clapped eyes on him.
+
+===Chinese===
+
+这个故事，就我而言，始于一九二×年的八月，那时我第二次租下了马克雷猎场。玛丽、彼得·约翰和一家仆佣七月底就北上了，我却在伦敦被一桩罗得西亚土地公司的事绊了十天——我新近做了这家公司的董事长。我住在俱乐部里，一天早晨，美国大使馆的埃勒里·威利斯打电话来，他为了找我，电报打遍了全国。他像是有急事见我，我便请他吃午饭。
+战争年代我认得威利斯，那时他在美国第二军带一个野炮连。后来他在华盛顿的总部参谋处，如今是伦敦大使馆的武官。除了研究军务，他似乎还有一大堆差事，每次见到他，他都在讲世界政治，讲英美必须亲近。这我同意，可我总对他说，最好的法子不是多讲，而是多让英国人和美国人一起去钓鱼。他是个热烈、颇为严肃的年轻人，幽默感却快，玛丽说他是伦敦跳得最好的舞伴。
+他开门见山。
+“您是布伦基伦先生的朋友——约翰·S·布伦基伦，”他说，“我想知道，您近来收到过他的信么？”
+“几个月没有了，”我说，“布伦基伦从来不是勤于通信的人，去年十二月以后，那眼泉干脆干了。”
+他神色凝重。“这就糟了。”他说。
+“出事了？”我焦急地问。
+“只是谁也不知道他的下落。”
+“可那向来是那老滑头的做派。他喜欢学天意，抹掉自己的踪迹，趁人不备忽然露面。他身上孩子气很重。”
+威利斯摇头。“我看这回不止于此。我把我们知道的讲给您听。去年秋天他一头扎回华尔街，在电解锌上干了几票大的。随后他去了圣卡塔利娜，一月第二个星期回到纽约。当月二十七日，他乘一条水果货船去了巴拿马，事先关了办公室，清理了一应事务，像在料理自己的后事。从那天起，再没人见过他一眼。
+
+===Original===
+
+He has nothing in the way of family life, but I needn’t tell you that he has plenty of friends, and they are beginning to get anxious. All that we can find out is that last March a little Jew man turned up in New York with an order from Mr. Blenkiron for a quarter of a million dollars. It was all right, and the money was handed over, and the shape it took was a draft on Valparaiso to be paid after countersignature by our consul there. We got in touch with the consul, and heard that the money had been collected on Mr. Blenkiron’s instructions by some fellow with a Spanish name.”
+“That sounds queer,” I said.
+“It certainly does. But there’s something queerer still. In June Mr. Neston of the Treasury got a letter﻿—he had been a business associate of Mr. Blenkiron’s at one time and they used to go bass-fishing in Minnesota. It didn’t come by mail, but was handed in one evening at Mr. Neston’s private residence. It bore no name, but there could be no doubt it was from Mr. Blenkiron. I have seen a copy of it with Mr. Neston’s commentary, and I can tell you it was great stuff. The writer warned his old friend that there might be trouble brewing in certain parts of the world which he did not specify, and he begged him, as he was a good American, to keep his eyes skinned. He also said that he, the writer, might have to ask some day soon for help, and that he counted on getting it. The funny thing was that the letter was in a kind of cipher. I understand that Mr. Blenkiron used to write to his friends in a high-coloured version of our national slang, and that he had a good many private expressions that were Choctaw to those that did not know him. That letter might have been read as the perfectly natural expression of a lightheaded American, who had been having too many cocktails and was writing drivel about his health and his habits and the fine weather. But, knowing how to construe it, it made Mr. Neston sit up and take notice.﻿ ﻿… There was another thing. I have said that the letter had no name, but it was signed all the same. It seems that in any very important and intimate communication Mr. Blenkiron used to make a hieroglyphic of his surname and stick J. S. after it in brackets. That was meant to be a kind of SOS to his friends that the thing was mighty important.
+
+===Chinese===
+
+他没有家室，可不必我说，他朋友极多，他们开始着急了。我们查得到的只有：去年三月，一个小个子犹太人在纽约出现，拿着布伦基伦先生的一张二十五万美元的凭证。手续无误，钱付了，形式是瓦尔帕莱索的汇票，须由我们在那里的领事会签后兑付。我们同领事接上了头，得知钱已按布伦基伦先生的指示，由一个西班牙姓氏的家伙取走了。”
+“听着蹊跷。”我说。
+“确实蹊跷。可还有更蹊跷的。六月里，财政部的内斯顿先生收到一封信——他早年间同布伦基伦先生做过生意，两人常去明尼苏达钓鲈鱼。信不是邮寄的，是一天傍晚送到内斯顿先生私宅的。信上没有署名，可毫无疑问出自布伦基伦先生。我见过抄件，连同内斯顿先生的按语，我可以告诉您，那是了不得的东西。写信人警告老友，世上某些地方——他没有指明——可能正在酦酿麻烦，求他做个好美国人，把眼睛放亮些。他还说，写信人本人说不定不久就要开口求援，而且指望着能得着。有趣的是，那信用的是一种密码。我知道布伦基伦先生给朋友写信，惯用一套浓墨重彩的美国土话，还有许多私房用语，外人不识得，如同乔克托语。那封信大可以读成一个轻浮美国人的自然流露——鸡尾酒喝多了，胡写着他的健康、他的习惯和好天气。可是会解的人一解，内斯顿先生便坐直了身子。……还有一件事。我说过信上没有署名，可它到底还是签了名的。原来，每逢极重大、极贴己的通信，布伦基伦先生总要把自己的姓画成一个符号，后面括号里缀上 J. S.。那是给朋友的一种呼救信号：此事务关重大。
+
+===Original===
+
+Well, this letter had the hieroglyphic in three places, scrawled in as if the writer had been playing absentmindedly with his pen. Mr. Neston’s conclusion was that Mr. Blenkiron had written it in some place where he was not allowed to communicate freely, and might be in considerable danger.”
+I admitted that it looked like it, and said that if Blenkiron had been captured by bandits and held up to ransom, I could vouch for it, from what I knew of him, that his captors had done the worst day’s work of their lives. I asked what his Government was doing about it.
+“Nothing official,” said Willis, “for we are in this difficulty. We are afraid of spoiling Mr. Blenkiron’s game, whatever it may be. Washington has a very high respect for his talents, and we should hate to cross him by being officious. All the same, we are anxious, and that is why I have come to you.”
+He proceeded to give me one of his lectures on international affairs. America, by his way of it, was in a delicate position, in spite of being rich enough to buy up the globe. She was trying to set her house in order, and it was a large-sized job, owing to the melting-pot not properly melting but leaving chunks of undigested matter. That was the real reason why she could not take a big hand in world-affairs﻿—the League of Nations and so forth; she had too much to do at home, and wanted all her energies for it. That was the reason, too, why she was so set on prohibition of all kinds﻿—drink, drugs, and aliens. But her hand might be forced, if anything went wrong in the American continent itself, because of her Monroe Doctrine. She didn’t want any foreign complications at the moment. They would be very awkward for her, and possibly very dangerous, and she would resolutely keep out of them, unless they occurred, so to speak, opposite her front yard, in which case she would be bound to intervene. Therefore, if anyone wanted to do her the worst kind of turn, he would stir up trouble in some place like South America. Willis believed that Blenkiron had got on the track of something of the kind, and was trying to warn her.
+That sounded reasonable enough, but what was not reasonable was Willis’s straight request that I should put on my boots and go and look for him. “We can’t do anything officially,” he repeated. “An American would be suspected where an Englishman would get through.
+
+===Chinese===
+
+这封信里，那符号在三处出现，涂画得很随意，像写信人心不在焉玩着笔。内斯顿先生的结论是：布伦基伦先生是在一个不许自由通信的地方写的它，处境可能相当危险。”
+我承认看着像。我说，倘若布伦基伦被土匪绑了票等着赎，凭我对他的了解，我可以担保：绑他的人干下了此生最亏本的一天买卖。我问他的政府打算怎么办。
+“官方什么都不做，”威利斯说，“因为我们有为难处。我们怕搅了布伦基伦先生的局，不管那是什么局。华盛顿对他的才干极其敬重，我们不愿多管闲事反而坏了他的事。话虽如此，我们不放心，所以我来找您。”
+接着他对我发表了一篇国际时局的长论。照他的说法，美国尽管阔得买得下全球，处境却微妙。她正想理好家务，而这是件大工程，因为那只熔炉熔得不透，尽是一块块没化的生料。这正是她不能在世界事务——国联之类——上大举插手的真正原因：她家里的事就够她忙的，全部精力都得留在家里。这也正是她对各式禁令——酒、毒品、外侨——如此起劲的缘故。可她的手可能被迫伸出，倘若美洲大陆本身出了乱子，因为她有门罗主义。她眼下不要任何外患。外患对她会很棘手，说不定很危险，她会坚决躲开——除非，可以说，乱子出在她家前院对面，那她就非插手不可。所以，谁若想给她使最坏的一招，就该在南美一类的什么地方挑起事端。威利斯相信，布伦基伦追到了这一类事情的踪迹，正设法向她报警。
+这话听着相当在理，不在理的是威利斯那直截了当的请求：要我绑上靴子，亲自去找他。“我们官方不能动手，”他重复道，“美国人去要被疑心，英国人过得去。
+
+===Original===
+
+Besides, I believe you are his closest friend.”
+Of course I at once disabused him of that notion. I knew old Blenkiron too well to be nervous about him; he could no more be badly lost than Ulysses. I saw Willis’s point about American politics, but they were no concern of mine. I told him in so many words that my travelling days were over, that I was a landowner and a married man and the father of a son, with all sorts of prior duties. But he was so downcast at my refusal, and so earnest that something should be done, that I promised to put the matter before Sandy Arbuthnot. I proposed in any case to go to Laverlaw for a couple of days on my way to Machray.
+
+===Chinese===
+
+再说，我想您是他最亲近的朋友。”
+我当然立刻打消了他这个念头。老布伦基伦我知道得太清楚了，为他担惊是多余的；他跟尤利西斯一样，丢不了。威利斯关于美国政治的道理我明白，可那与我无干。我明明白白告诉他：我跑江湖的日子完了，我是地主，是已婚的人，是一个儿子的父亲，有一大堆更优先的本分。可我的拒绝叫他那么沮丧，又那么恳切地主张总得有人做点什么，我便答应把这事摆到桑迪·阿巴思诺特面前。反正我去马克雷的路上，原就打算去拉弗劳盘桐两天。
+
+### II / 二
+===Original===
+
+Laverlaw is a very good imitation of the end of the world. You alight at a wayside station in a Border valley, and drive for eight miles up a tributary glen between high green hills; then, when the stream has grown small and you think that the glen must stop, it suddenly opens into an upland paradise﻿—an amphitheatre of turf and woodland which is the park, and in the heart of it an old stone castle. The keep was once a peel-tower, famous in a hundred ballads, and the house which had grown round dated mostly from the sixteenth century. I had never been there before, for the old Lord Clanroyden had lived sick and solitary for years, and Sandy had only succeeded in the previous February. When I arrived in the early gloaming, with that green cup swimming in amber light and the bell-heather on the high ground smouldering in the sunset, I had to rub my eyes to make sure that the place was not a dream. I thought it the right kind of home for Sandy, a fairytale fortress lying secret in the hills, from which he could descend to colour the prose of the world.
+Sandy met me at the gates and made me get out of the car and walk the rest of the way with him. In his shocking old tweeds, with his lithe figure, his girlish colouring, and his steady, glowing eyes, he fitted well into that fantastic landscape. You could see that he was glad to have me there, and he made me welcome with all his old warmth, but in the half-mile walk I felt a subtle change in him. His talk didn’t bubble over as it used to, and I had a feeling that he was rather making conversation. I wondered if being a peer and a landowner and that sort of thing had sobered him, but I promptly dismissed the idea. I wasn’t prepared to believe that external circumstances could have any effect on one who had about as much worldliness as a fakir with his begging-bowl.
+All the same there was a change, and I was conscious of it during the evening. Archie Roylance and his young wife were staying there﻿—like me, for the first time. I am prepared to rank Janet Roylance second only to Mary as the prettiest and most delightful thing in the world, and I knew that she and Sandy were close friends.
+
+===Chinese===
+
+拉弗劳是一处极好的“世界尽头”的仿品。你在一条边境山谷的路边小站下车，沿一条支谷往上驶八英里，两边是高高的青山；等溪流细了、你以为谷到头了，它忽然敞开成一片高地乐园——一圈草坡和树林围成的园子，园心一座古石堡。主楼原是一座边防塔楼，上百首民谣里有它的名，围着它长出的宅子大半是十六世纪的。我从没来过，因为老克兰罗伊登勋爵抱病独居多年，桑迪到前一年二月才承了爵。我于暮色初临的时分到达，那绿色的小盆地里漾着琥珀色的光，高地的铃兰石楠在落日里明明灭灭，我直要揉揉眼睛，才确信这地方不是梦。我想，这正是配桑迪的那种家：一座秘藏山中的童话堡垒，他可以从这里下山，去给世界的散文添颜色。
+桑迪在大门口迎我，叫我下车，陪他走完余下的路。他穿着一身破得吓人的旧花呢，身段轻捷，气色像姑娘，眼睛沉静发亮，同那奇幻的风景正相衬。看得出他高兴我来，拿出全部旧日的热诚欢迎我，可在那半英里的路上，我觉出他有一种微妙的变化。他的谈吐不再像从前那样冒泡，我甚至觉得他有点勉强找话。我心想，莫非做了贵族、地主这一类的事叫他持重了，随即又把这念头赶开。我不肯相信，外间的境遇能对一个几乎像托钵苦行僧一样不沾世故的人起什么作用。
+尽管如此，变化总归有，整个晚上我都感觉到它。阿奇·罗伊兰斯和他年轻的妻子正住在那儿——同我一样，也是头一回来。我敢把珍妮特·罗伊兰斯排在玛丽之后，世上第二好看、第二可爱；我也知道她和桑迪是至交。
+
+===Original===
+
+In the daytime she was always, so to speak, booted and spurred, and seemed to have the alertness and vigour of an active boy; but in the evening she used to become the daintiest little porcelain lady; and those who saw Janet as a Dresden shepherdess in a drawing-room would scarcely believe that it was the same person who that morning had been scampering over the heather. She was in tremendous spirits, and Archie is a cheerful soul, but they found it heavy going with Sandy.
+We dined in what had been the hall of the thirteenth-century keep﻿—stone walls, a fireplace like a cave, and Jacobean rafters and panelling. Sandy wore the green coat of some Border club, and sat like a solemn sprite in the great chair at the head of his table, while Janet tried to keep the talk going from the other end. The ancient candelabra, which gave a dim religious light, and the long lines of mailed or periwigged Arbuthnots on the wall made the place too heavy a setting for one whom I had always known as a dweller in tents. I felt somehow as if the old Sandy were being shackled and stifled by this feudal magnificence.
+The Roylances, having been married in the winter, had postponed their honeymoon, and Janet was full of plans for bringing it off that autumn. She rather fancied the East. Sandy was discouraging. The East, he said, was simply dusty bric-a-brac, for the spirit had gone out of it, and there were no mysteries left, only half-baked Occidentalism. “Go to Samarkand, and you will get the chatter of Bloomsbury intellectuals. I expect in Lhasa they are discussing Freud.”
+I suggested South Africa, or a trip up through the Lakes to the Nile. Janet vetoed this, because of Archie’s stiff leg; she thought big-game hunting would be bad for him, and she considered with justice that if he were in the neighbourhood of wild beasts he would go after them.
+Archie himself was inclined to South America. He said he had always had a romance about that part of the world, and he understood that it was the only place which still held some geographical secrets. Also it appeared that, though a poor linguist, he could talk a sort of Spanish, owing to having spent some time in the Madrid Embassy.
+“I’ve never been there,” said Sandy, “and I never want to go. It’s too big and badly put together, like a child’s mud castle.
+
+===Chinese===
+
+白日里她可以说是永远靴刺在身，有一副活泼小伙子的机警和劲头；到了晚上，她又变成一位顶精巧的瓷人小姐；在客厅里见过德累斯顿牧羊女似的珍妮特的人，几乎不会相信，那天早晨在石楠丛里撒欢的是同一个人。她兴致极高，阿奇又是个乐天派，可他们俩同桑迪谈得很费劲。
+我们在那座十三世纪主楼原来的大厅里用晚餐——石墙，洞窟似的壁炉，詹姆斯时代的椽木和护板。桑迪穿着哪家边境俱乐部的绿上衣，坐在长桌尽头的大椅子里，像个一本正经的小精灵，珍妮特在另一头勉强支着谈话。古式烛台洒下昏暗如教堂的光，墙上那一长列披甲的、戴假发的阿巴思诺特先人，对这位我素来当作帐篷客的朋友来说，布景太沉重了。我隐隐觉得，老桑迪正被这封建的富丽捆住、闷住。
+罗伊兰斯夫妇是冬天结的婚，蜜月推迟了，珍妮特满心计划着当年秋天补上。她颇属意东方。桑迪泼冷水。他说东方不过是满是尘土的古董摊，魂早散了，神秘一桩不剩，只剩半生不熟的西方舶来品。“去撒马尔罕，你听到的是布卢姆斯伯里文人的清谈。我料想拉萨城里正讨论弗洛伊德呢。”
+我提议南非，或者取道湖区溯尼罗河一游。珍妮特否了，因为阿奇的腿不便；她认为猎大兽于他不宜，而且她有道理地认定，他只要到了野兽左近，就一定会去追。
+阿奇自己倾向南美。他说他对那片世界素来有一段罗曼史，又听说那是唯一还剩几桩地理秘密的地方。而且，虽然他不善语言，却能说一口凑合的西班牙语，因为他在马德里大使馆待过一阵。
+“我从没去过，”桑迪说，“也永远不想去。那地方太大，拼得太糟，像小孩的泥城堡。
+
+===Original===
+
+There’s cannibal fish, and every kind of noxious insect, and it’s the happy home of poisons, and the people are as ugly as sin. The land isn’t built according to our human scale, and I have no taste for nightmares.”
+“All the same, it’s tremendously important,” Archie replied. “Charles Lamancha says that all the big problems of the future will be concerned with the New World. It might be rather useful to me in politics if I went and had a look round.”
+Sandy laughed. “Better go to the States. That’s the powerhouse where you press the button.”
+This gave me the chance to talk about Blenkiron, and I told them what I had heard from Ellery Willis. Archie, who had only seen Blenkiron in the last year of the War, was rather excited; Sandy, who knew him intimately, was apathetic.
+“He’ll turn up all right. Trust John S. You can’t mislay a battered warrior like that. You’d better tell Willis that he is doing a very poor service to Blenkiron by starting a hue-and-cry. The old man won’t like it a bit.”
+“But, I assure you, Willis is very much in earnest. He wanted me to start out right away on a secret expedition, and to quiet him I promised to speak to you.”
+“Well, you’ve spoken,” said Sandy, “and you can tell him I think it moonshine. Blenkiron will come back to his friends when his job is done, whatever it may be.﻿ ﻿… Unless Archie likes to take the thing on?”
+He seemed to want to drop the subject, but Janet broke in:
+“I always understood that Mr. Blenkiron had no relations except the nephew who was killed in the War. But I met a girl last month who was a niece or a cousin of his. She told me she had been staying in the Borders and had been taken to see you at Laverlaw.”
+Sandy looked up, and I could have sworn that a shade of anxiety passed over his face.
+“Her name was Dasent,” Janet went on. “I can’t remember her Christian name.”
+“Probably Irene﻿—pronounced Ireen,” said Sandy. “I remember her. She came over with the Manorwaters. She seemed to have got a little mixed about Scotland, for she wanted to know why I wasn’t wearing a kilt, and I told her ‘because I was neither a Highlander nor a Cockney stockbroker.’ ”
+He spoke sharply, as if the visit had left an unpleasant memory.
+“I should like to meet a niece of Blenkiron’s,” I said. “Tell me more about her.”
+In reply Sandy made a few comments on American young women which were not flattering.
+
+===Chinese===
+
+有食人鱼，有各式毒虫，是毒物的安乐窝，人又丑得罪过。那片陆地不合我们人的尺度，我对噩梦没有胃口。”
+“话虽如此，它要紧得很，”阿奇答道，“查尔斯·拉曼查说，未来一切大问题都要落到新世界头上。我去转一圈，日后从政也许颇有用处。”
+桑迪笑了。“不如去合众国。那才是按钮一按就发电的动力厂。”
+这给了我谈布伦基伦的机会，我把从埃勒里·威利斯那里听来的讲了一遍。阿奇只在战争最后一年见过布伦基伦，相当兴奋；深知其人的桑迪却无动于衷。
+“他会好好露面的。信约翰·S。那样一个打烂了的老兵是失不了踪的。你最好告诉威利斯，他这样大张旗鼓地寻人，是给布伦基伦帮倒忙。老头子一点也不会喜欢。”
+“可我向您担保，威利斯是极其认真的。他要我立刻动身去搞一次秘密远征，为了安他的心，我答应同您谈一谈。”
+“好，你谈过了，”桑迪说，“你可以告诉他，我看这是痴人说梦。布伦基伦办完他的差事——不管是什么差事——自会回到朋友中间。……除非阿奇愿意接这桩事？”
+他像是要撇开这话题，珍妮特却插了进来：
+“我一向以为，布伦基伦先生除了阵亡在战场上的那个侄子，再没有亲人了。可上个月我见到一位姑娘，是他的侄女或表亲。她说她在苏格兰边界小住过，还被人带去拉弗劳看过您。”
+桑迪抬起头，我敢发誓，一丝焦虑掠过他的脸。
+“她姓戴森特，”珍妮特接着说，“名字我记不得了。”
+“多半叫艾琳——读作‘艾琳’的那个，”桑迪说，“我记得她。她是随曼纳沃特家来的。她像是把苏格兰弄得有点糊涂，问我为什么不穿格子裙，我告诉她‘因为我既不是高地人，也不是伦敦城的股票经纪人’。”
+他说得尖利，那次拜访像是留下了不愉快的记忆。
+“我倒想见见布伦基伦的侄女，”我说，“多给我讲讲她。”
+作为回答，桑迪对美国青年女子发了几点评论，都不好听。
+
+===Original===
+
+I could see what had happened﻿—Sandy at a loose end and a little choked by his new life, and a brisk and ignorant lady who wanted to enthuse about it. They had met “head on,” as Americans say.
+“You didn’t like her?” I asked.
+“I didn’t think enough about her to dislike her. Ask Janet.”
+“I only saw her for about an hour,” said that lady. “She came to stay with Junius and Agatha at Strathlarrig just when I was leaving. I think I rather liked her. She was from South Carolina, and had a nice, soft, slurring voice. So far as I remember she talked very little. She looked delicious, too﻿—tallish and slim and rather dark, with deep eyes that said all sorts of wonderful things. You must be as blind as a bat, Sandy, if you didn’t see that.”
+“I am. I don’t boast of it﻿—indeed I’m rather ashamed of it﻿—but I’m horribly unsusceptible. Once﻿—long ago﻿—when I was at Oxford, I was staying in the West Highlands, and in the evening we sat in a room which looked over the sea into the sunset, and a girl sang old songs. I don’t remember whether she was pretty or not﻿—I don’t remember her name﻿—but I remember that her singing made me want to fall in love.﻿ ﻿… Since I grew up I’ve had no time.”
+Janet was shocked. “But, Sandy dear, you must marry.”
+He shook his head. “Never! I should make a rotten husband. Besides, Dick and Archie have carried off the only two women I love.”
+After that he seemed to cheer up. I remember that he took to telling stories of poisons﻿—I suppose the mention of South America set him off on that. He showed us a box with three tiny pellets in it, things which looked like discoloured pearls, and which he said were the most mysterious narcotics in the world, and one of the deadliest poisons. They reminded me of pills I once got from an old Portugee prospector, which I carried about with me for years but never touched, pills to be used if you were lost in the bush, for one was said to put you into a forty-hours sleep and two gave a painless death. Sandy would explain nothing further about them, and locked them away.
+What with one thing and another we had rather a jolly evening. But next morning, when the Roylances had gone, I had the same impression of some subtle change. This new Sandy was not the one I had known. We went for a long tramp on the hills, with sandwiches in our pockets, for neither of us seemed inclined to shoulder a gun.
+
+===Chinese===
+
+我看出了是怎么回事——桑迪闲得发慌，被新生活闷得慌，又来了一位活跃而无知的女士，要对着这地方发她的热。他们“迎头相撞”了，用美国人的话说。
+“你不喜欢她？”我问。
+“我对她想得还没到不喜欢的地方。问珍妮特。”
+“我只见了她大约一个钟头，”那位夫人说，“我正要动身时，她来朱尼厄斯和阿加莎家做客，在斯特拉斯拉里格。我想我是相当喜欢她的。她是南卡罗来纳人，有一副好听的、软软的拖音。我记得她话很少。人也长得好看——高挑、苗条、肤色偏深，一双深眼睛说着各种美妙的事。你要是没看出来，桑迪，你准是瞎得像蝙蝠。”
+“我是瞎。这我不夸口——实在还替它害臊——可我这人对女人麻木得很。有一回——很久以前——我还在牛津，在西高地做客，晚上我们坐在一间望得见海和落日的屋里，一位姑娘唱老歌。她漂亮不漂亮我不记得了——名字我也不记得了——可我记得，她的歌声让我想恋爱。……长大以后，我就再没有工夫。”
+珍妮特震惊了。“可是，亲爱的桑迪，你必须结婚。”
+他摇头。“绝不！我会做个糟糕透顶的丈夫。再说，迪克和阿奇把我爱的两个女人都抢走了。”
+这以后他像是快活了些。我记得他转而讲起毒药的故事——大约是提到南美引出来的。他给我们看一只小盒，里面三粒小药丸，样子像变色的珍珠，他说那是世上最神秘的麻醉品之一，又是最毒的毒药之一。它们叫我想起我从前从一个葡萄牙老探矿人手里得来的几粒药丸，随身带了好些年从没碰过——在丛林里途穷时用的：据说吃一粒叫你睡足四十个钟头，吃两粒给你一个不疼的死。桑迪不肯再解释什么，把它们锁了起来。
+这样那样，我们这晚过得相当快活。可第二天早晨罗伊兰斯夫妇走了以后，我又有了那种微妙变化的印象。这个新桑迪不是我认识的那个。我们上山走了长长一程，口袋里搞着三明治，因为我们俩都似乎不想背枪。
+
+===Original===
+
+It was a crisp morning with a slight frost, and before midday it had become one of those blazing August days when there is not a breath of wind and the heather smells as hot as tamarisks. We climbed the Lammer Law and did about twenty miles of a circuit along the hilltops. It was excellent training for Machray, and I would have enjoyed myself had it not been for Sandy.
+He talked a great deal and it was all in one strain, and﻿—for a marvel﻿—all about himself. The gist of it was that he was as one born out of due season, and mighty discontented with his lot.
+“I can’t grow old decently,” he said. “Here am I﻿—over forty﻿—and I haven’t matured one bit since I left Oxford. I don’t want to do the things befitting my age and position. I suppose I ought to be ambitious﻿—make speeches in the House of Lords﻿—become an expert on some rotten subject﻿—take the chair at public dinners﻿—row my weight in the silly old boat﻿—and end by governing some distant Dominion.”
+“Why not?” I asked.
+“Because I don’t want to. I’d rather eat cold mutton in a cabman’s shelter, as Lamancha once observed about political banquets. Good Lord, Dick, I can’t begin to tell you how I loathe the little squirrel’s cage of the careerists. All that solemn twaddle about trifles! Oh, I daresay it’s got to be done by somebody, but not by me. If I touched politics I’d join the Labour Party, not because I think them less futile than the others, but because as yet they haven’t got such a larder of loaves and fishes.”
+“I want a job,” he declared a little later. “I was meant by Providence to be in a service, and to do work under discipline﻿—not for what it brought me, but because it had to be done. I’m a bad case of the inferiority complex. When I see one of my shepherds at work, or the hands coming out of a factory, I’m ashamed of myself. They all have their niche, and it is something that matters, whereas I am a cumberer of the ground. If I want to work I’ve got to make the job for myself, and the one motive is personal vanity. I tell you, I’m in very real danger of losing my self-respect.”
+It was no good arguing with Sandy in this mood, though there were a great many commonsense things I wanted to say. The danger with anyone so high-strung and imaginative as he is that every now and then come periods of self-disgust and despondency.
+“You’re like Ulysses,” I told him.
+
+===Chinese===
+
+那是个干爽的早晨，薄薄一层霜，不到中午，就变成了八月里那种火辣辣的日子，一丝风也没有，石楠热得像热风里的柽柳。我们登上了拉默山，沿山顶绕了大约二十英里。这对马克雷是顶好的练腿，要不是桑迪，我本来会走得很痛快。
+他讲了许多，全是同一个调子，而且——稀罕——全是讲他自己。大意是，他生不逢辰，对自己这份命运大大的不满。
+“我没法体面地变老，”他说，“你瞧我——四十开外——可自打离开牛津，一点没长熟。我不想做合乎我年纪和身份的事。照说该有野心——在上院演说——做哪门子破学问的权威——在公共宴会上做主席——在一条傻老船里划我那份重量——末了去治理哪个远在天边的自治领。”
+“为什么不做？”我问。
+“因为我不想。我宁可去马车夫避风棚里吃冷羊肉，拉曼查议论政治宴会时就这么说过。天哪，迪克，我跟你说不清我多么厌恶野心家们那套小松鼠笼。为鸡毛蒜皮扯那许多一本正经的淡！哦，我不妨说，总得有人干，可不该是我。我若沾政治，就入工党——倒不是我觉得他们比别人少一点徒劳，而是他们还没攒下那么大一橱的面包和鱼可分。”
+“我要一份差事，”过了一会他又宣布，“天意造我，是叫我在一个机构里、在纪律之下做事——不为它给我带来什么，只因为它非做不可。我是自卑情结的重症。看见我的牧羊人干活，或是工人们下工出厂门，我就臊得慌。他们都有自己的位置，顶要紧的位置，我却是个白占地土的人。我想做事，就得自己造一份差事，唯一的动机是虚荣。告诉你，我的自尊真处在丢掉的危险里。”
+桑迪在这种心情里，同他争是没有用的，虽然我有许多常识话想说。像他这样敏感而富于想象力的人，危险就在于每隔一阵就袭来自厌和消沉的一期。
+“你像尤利西斯。”我对他说。
+
+===Original===
+
+“The fellow in Tennyson’s poem, you know. Well, there’s a widish world before you, and a pretty unsettled one. Ships sail every day to some part of it.”
+He shook his head.
+“That’s the rub. As I’ve told you, I can’t grow up. There’s a couple of lines by some poet that describes me accurately: ‘He is crazed by the spell of far Arabia, It has stolen his mind away.’ Far Arabia﻿—that’s my trouble. But the Ulysses business won’t do for an ageing child of forty. Besides, what about the mariners? Where are the ‘free hearts, free foreheads?’ We used to have a rather nice little Round Table, Dick, but it is all broken up now and the wood turned into cigar-boxes for wedding presents. Peter is dead, and you and Archie are married, and Leithen and Lamancha are happy parts of the machine.”
+“There’s still Blenkiron.”
+“He doesn’t count. He was a wandering star, that joined us and revolved cheerfully with us for a little, and then shot back to where it belonged.﻿ ﻿… You can’t alter it by talking, my dear chap. I’m the old buccaneer marooned on a rock, watching his ancient companions passing in ocean liners.”
+We had reached the top of the hill above Laverlaw and were looking down into the green cup filled with the afternoon sunlight, in which the house seemed as natural a thing as a stone from the hillside. I observed that it was a very pleasant rock to be marooned on. Sandy stared at the scene, and for a moment did not reply.
+“I wish I had been born an Englishman,” he said at last. “Then I could have lived for that place, and been quite content to grow old in it. But that has never been our way. Our homes were only a jumping-off ground. We loved them painfully and were always homesick for them, but we were very little in them. That is the blight on us﻿—we never had any sense of a continuing city, and our families survived only by accident. It’s a miracle that I’m the sixteenth Clanroyden.﻿ ﻿… It’s not likely that there will be a seventeenth.”
+
+===Chinese===
+
+“就是丁尼生诗里那位，你知道。嗐，你面前还宽着大半个世界呢，也是够不安分的一个。船天天往它某处开。”
+他摇头。
+“难就难在这里。我同你说过了，我长不大。有哪位诗人的两行诗把我写得准极了：‘他被遥远阿拉伯的魔咒缠住，它偷走了他的心智。’遥远的阿拉伯——那就是我的病。可尤利西斯那套，四十岁的老小孩玩不转了。再说，水手们呢？‘自由的心、自由的额’在哪里？我们从前有一张满不错的小圆桌，迪克，如今全散了，木头都拿去做了贺礼的雪茄盒。彼得死了，你和阿奇都结了婚，利森和拉曼查成了机器上快活的零件。”
+“还有布伦基伦呢。”
+“他不算。他是一颗游星，加入我们，同我们快活地转了一阵，又射回它原属的地方去了。……你是说不回来的，老伙计。我是那个被放逐在礁石上的老海盗，眼看旧日的伙伴们乘着邮轮驶过。”
+我们已到拉弗劳上方山顶，正俯望盛满下午阳光的绿色小盆，宅子在其中自然得像山坡上滚下的一块石头。我说，这是块叫人流连的好礁石。桑迪盯着这景色，一时没有作答。
+“但愿我生来是个英格兰人，”他终于说，“那样我就能为这个地方活着，心满意足地在里面老去。可我们家从来不是这个路数。我们的家只是跳板。我们苦苦地爱它们，永远害着它们的相思，却极少住在里面。这是压在我们身上的枯萎——我们从来没有一座存到永远的城，我们的家族能延续，纯属偶然。我居然是第十六代克兰罗伊登，已是奇迹。……未必会有第十七代了。”
+
+### III / 三
+===Original===
+
+I left Laverlaw rather anxious about Sandy, and during our time at Machray I thought a good deal about my friend. He was in an odd, jumpy, unpredictable state of mind, and I didn’t see what was to be the outcome of it. At Machray I had a piece of news which showed his restlessness. Martendale, the newspaper man, came to stay, and was talking about boats, for his chief hobby is yacht-racing.
+“What’s Arbuthnot up to now?” he asked. “I saw him at Cowes﻿—at least I’m pretty sure it was he. In an odd getup, even for him.”
+I said that I had been staying with Sandy in August and that he had never mentioned Cowes, so I thought he must be mistaken. But Martendale was positive. He had been on the Squadron lawn, looking down on the crowd passing below, and he had seen Sandy, and caught his eye. He knew him slightly, but apparently Sandy had not wanted to be recognised and had simply stared at him. Martendale noticed him later, lunching out of a paper bag with the other trippers on the front. He was dressed like a yacht’s hand, rather a shabby yacht’s hand, and Martendale said that he thought he had a glimpse of him later with some of the crew of the big Argentine steam yacht, the *Santa Barbara*, which had been at Cowes that year. “The dago does not make an ornamental sailor,” said Martendale, “and if it was Arbuthnot, and I am pretty certain it was, he managed to assimilate himself very well to his background. I only picked him out of the bunch by his clean-cut face. Do you happen to know if he speaks Spanish? They were all jabbering that lingo.”
+“Probably,” I said. “He’s one of the best linguists alive. But, all the same, I think you were mistaken. I saw him a fortnight later, and, I can tell you, he isn’t in the humour for escapades.”
+In November, when I ran up to London from Fosse for a few days, I got further news of Sandy which really disquieted me. It appeared that he had gone down to the grass countries to hunt﻿—a fact which in itself surprised me, for, though a fine horseman, he had always professed to hate hunting society. But for some reason or other he kept a couple of horses at Birkham and spent a lot of time there. And he seemed to have got mixed up with a rather raffish lot, for since the War the company in the Shires has not been what you might call select.
+
+===Chinese===
+
+我离开拉弗劳时，心里颇替桑迪挂虑，在马克雷的那段日子，我想了许多这位朋友的事。他处在一种古怪、躁动、不可测的心境里，我看不出它的结局。在马克雷，我得了消息，可见他的不安分。报人马滕代尔来小住，谈起了船，因为他头号的癖好是赛游艇。
+“阿巴思诺特如今在忙什么？”他问，“我在考斯见过他——至少我相当肯定是他。一身古怪的行头，即便按他的标准。”
+我说我八月还同桑迪住在一起，他从未提过考斯，想必是看错了。可马滕代尔一口咬定。他当时在中队的草坪上，俯看下面走过的人群，看见了桑迪，还对了眼。他同桑迪只有一面之识，可桑迪分明不愿被认出，只直直地瞪他。后来马滕代尔又注意到他，同别的观光客一起在海滨拿纸袋吃着午饭。他穿得像游艇上的水手，还是相当寒酸的水手，马滕代尔说，后来还仿佛矄见他同那条阿根廷大汽艇“圣巴巴拉”（Santa Barbara）号的水手们在一起——那年它正停在考斯。“南欧佬当水手并不好看，”马滕代尔说，“那若是阿巴思诺特——我相当肯定就是——他把自己化进背景里化得很好。我是单凭他那轮廓分明的脸才从人堆里把他认出来的。您可知道他说西班牙话么？他们全在哇啦哇啦讲那国话。”
+“多半会，”我说，“他是当今活着的最了不起的语言学家之一。不过，我还是觉得您认错了。两星期后我见过他，我告诉您，他现在没有玩把戏的心情。”
+十一月，我从福斯进伦敦小住几天，又得了些桑迪的消息，那真叫我悬心了。据说他下猎狐郡打猎去了——这件事本身就叫我意外，因为他马骑得极好，却一向自称厌恶猎狐界的交际。可不知为什么，他在伯克姆养了两匹马，在那儿耗了许多时候。他还像是同一伙不大规矩的人搅在了一起，因为战后以来，猎狐郡的社交圈早不是可以称为精选的了。
+
+===Original===
+
+The story told to me was that at a dinner where much champagne was swallowed Sandy had had a drunken row with a young profiteering lout, which had just about come to blows. He seemed to have behaved rather badly at dinner and worse later, for after having made a scene he had bolted, shown the white feather, and refused to take responsibility for what he had done.
+Of course I didn’t believe a word of it. In the first place, Sandy was as abstemious as a Muslim; in the second place, he had the temper of a seraph and never quarrelled; and, in the third place, he didn’t keep any white feathers in his collection. But the story was repeated everywhere and, I am sorry to say, was believed. You see, Sandy had a great reputation in a vague way, but he hadn’t the kind of large devoted acquaintance which could be always trusted to give the lie to a slander. And I am bound to say that this story was abominably circumstantial. I had it from an eyewitness, quite a decent fellow whose word it was hard to disbelieve. He described a horrid scene﻿—Sandy, rather drunk and deliberately insulting an ill-tempered oaf in the same condition, and then, when it almost came to fisticuffs, funking the consequences, and slipping off early next morning without a word of explanation.
+I hotly denied the whole thing, but my denials did not carry very far. Sandy had disappeared again, and his absence gave gossip its chance. The ordinary story was that he had taken to drink or drugs﻿—most people said drugs. Even those who believed in him began to talk of a bad breakdown, and explained that the kind of life he had led was bound some day to exact its penalty. I tried to get hold of him, but my telegrams to Laverlaw brought the answer that his lordship had gone abroad and left no address for letters.
+---
+Three days after Christmas I got the shock of my life. I opened *The Times* and found on the foreign page a short telegram from New York which reported the death of Mr. John Scantlebury Blenkiron on board his yacht at Honolulu. The message said that he had once been well known as a mining engineer, and that at various times he had made coups in Wall Street.
+I took the first train to London and interviewed Ellery Willis at the Embassy. He confirmed the news, for he had had a wire from Washington to the same effect.
+“What did he die of?” I demanded. “And what was he doing at Honolulu?
+
+===Chinese===
+
+讲给我听的故事是：在一次香槟灌得很凶的晚餐上，桑迪同一个发战争财的浑小子酒后恶吵，几乎动拳。他在席上像是行为就很不堪，后来更糟——闹了一场之后，居然拔腿就跑，露了怯，拒绝为自己干的事担干系。
+当然，我一个字也不信。第一，桑迪节制得像穆斯林；第二，他有六翼天使的脾气，从不吵架；第三，他的收藏里根本没有白色羽毛这种东西。可这故事到处传，而且——我很遗憾地说——有人信。你们知道，桑迪名气很大，却是虚虚的一团，他没有那种人数众多、忠心耿耿的熟人圈子，可以随时替他当面戳穿谰言。而我也不能不说，这故事编得细节齐整得可恨。我从一个目击者那里听来——是个顶正派的家伙，他的话很难不信。他描绘了一幅恶劣的场面——桑迪带着醉意，存心激怒一个同样带醉的坏脾气蠢货，等到几乎要挥拳，又怯了后果，第二天一清早不辞而别，一句解释也没有。
+我激烈地全盘否认，可我的否认传不远。桑迪又没了踪影，他不在，流言便得了机会。寻常的说法是他迷上了酒或者毒品——多数人说毒品。连信他的人也开始说什么彻底垮掉，解释说他过的那种日子，早晚要讨它的债。我想找他，可发往拉弗劳的电报都回说：爵爷已出国，未留通信地址。
+---
+圣诞节后三天，我受到了平生最大的一惊。我翻开《泰晤士报》，在外闻版看到一则纽约短讯，报道约翰·斯坎特尔伯里·布伦基伦先生在檀香山他的游艇上逝世。讯里说，他从前是有名的采矿工程师，在华尔街不时有过大手笔。
+我搭头班火车进伦敦，到大使馆见了埃勒里·威利斯。他证实了消息，华盛顿也来了同样内容的电报。
+“他死于什么？”我问，“他在檀香山干什么？
+
+===Original===
+
+And in a yacht? He loathed the sea. He used to say that he would as soon take to yachting for pleasure as make his meals off emetics.”
+“He must have been ill some time,” Willis suggested. “That would account for his disappearance. He wanted to be by himself, like a sick animal.”
+I simply wouldn’t credit it, and I asked Willis to wire for details. But none came﻿—only a recapitulation of the bare fact. When a week later I got the American papers, my scepticism was a little shaken. For there were obituaries with photographs. The writers enlarged on his business career, but said nothing about his incursions into politics, nor did they give any further news of his illness. I was almost convinced, but not quite. The obituaries were full, but not full enough, for Blenkiron had been a big figure, and one would have expected the press to go large on his career and personality. But the notices all gave me the impression of having been written to order and deliberately keeping wide of the subject. There was nothing in the way of personal reminiscences, no attempt to describe his character or assess his work. The articles were uncommonly like the colourless recitals you find in a biographical dictionary.
+I wired about it to Sandy, and got a reply from his butler that he was still abroad, address unknown. I wished that I knew where to find the niece who had visited Laverlaw in the summer, but Janet Roylance, to whom I applied, could tell me nothing. She and Archie were setting out almost at once on their delayed honeymoon, and had chosen South America.
+---
+I have one other incident to record before I bring these preliminaries to a close. Palliser-Yeates came to stay with us for a weekend in January, and one night, after Mary had gone to bed, we sat talking in the library. He had never known Blenkiron, but he was a friend of Sandy, and to him I unburdened my anxieties. I thought he listened to me with an odd look on his face.
+“You don’t believe the stories?” he asked.
+“Not one blessed word,” I said. “But the poor old chap has managed to get himself a pretty flyblown reputation.”
+“Perhaps he wanted to,” was the astounding answer.
+I stared, and asked him what he meant.
+“It’s only a guess,” he said. “But Sandy has for a long time had a unique reputation. Not with the world at large, but with the people who matter in two hemispheres.
+
+===Chinese===
+
+还坐游艇？他厌恶海。他常说，拿游艇取乐，同拿催吐剂当饭吃一样荒唐。”
+“他一定病了些时候了，”威利斯猜道，“这就解释了他的失踪。他想独自待着，像生病的牲口。”
+我干脆不肯信，请威利斯去电问细节。可什么也没来——只有那桩干巴巴事实的复述。一星期后我拿到美国的报纸，我的怀疑才略略动摇。因为上面有讣告，还配了照片。执笔者铺陈他的商业生涯，却绝口不提他在政治上的历险，对他病情也没再给半点消息。我几乎被说服了，但没有全服。讣告是长的，可不够长，布伦基伦是个大人物，报界本该连篇累牍写他的生涯与为人。可这些讣文给我的印象，全像奉命而作，刻意躲着正题。没有一点个人回忆的意味，不去描画他的性格，不抩量他的功业。那些文章同传记词典里那种没颜色的条目像得离奇。
+我为此打电报给桑迪，回电是他的管家：爵爷仍在国外，地址不详。我但愿知道上哪儿去找夏天到过拉弗劳的那位侄女，可我去问珍妮特·罗伊兰斯，她也说不上来。她和阿奇几乎立刻就要动身，补他们推迟的蜜月，选定的正是南美。
+---
+在这番开场白收束之前，我还有一件事要记。一月里帕利瑟-耶茨来我们家过周末，一天夜里玛丽睡下后，我们坐在书房里谈天。他不认得布伦基伦，却是桑迪的朋友，我便向他倾吐了我的焦虑。我觉得他听我讲时，脸上有一种古怪的神情。
+“你不信那些说法？”他问。
+“一个字也不信，”我说，“可这可怜的老家伙把自己弄出了顶风臭的名声。”
+“也许他要的就是这个。”这回答叫人瞠目。
+我瞪着他，问他什么意思。
+“不过是猜，”他说，“可桑迪长久以来有一种独一无二的名声。不在大世界里，而在两个半球上说话算数的人中间。
+
+===Original===
+
+He was known to be one of the most formidable men in the world. Now, suppose that he was engaged, or about to be engaged, in some very delicate and dangerous business. He would be marked down from the start by certain people who feared him. So he might wish to be counted out, to be regarded as no longer formidable, and what better way than to have it generally believed that his nerve had gone and that he was all to pieces? If I wanted to create that impression, I would lay the foundation of it in the Shires, where they make a speciality of scandal. If that was his purpose, he has certainly succeeded. By this time the rumour has gone all over Europe in the circles where his name was known.”
+I was digesting this startling hypothesis, when Palliser-Yeates told me the following story:
+He had been in Paris just before Christmas on some business connected with Argentine banking, and one of his South American colleagues had taken him to dine at a restaurant much in vogue among the “rastas.” I think it was on the Rive Gauche, not a specially reputable place, but with amazingly good food. The proprietor was from the Argentine, and all the staff were South Americans. Palliser-Yeates noticed one of the waiters, not at his own table but a little way off, and he recognised the man’s face. The hair and skin were darkened, but he was positive that it was Sandy﻿—Sandy in a greasy dress suit and a made-up black tie. When the room filled up and got rather noisy, he made an errand to speak to the conductor of the orchestra, and managed to get a word with this waiter. He cannoned against him in one of the doors and said, “Sorry, Sandy.” The waiter knew him perfectly, and whispered from behind his pile of dishes, “Don’t give me away, John. It’s damnably serious. And never come here again.” So Palliser-Yeates took himself off, and had scrupulously held his tongue except for telling me. He said that Sandy looked well enough, and seemed to have mastered his job, for you couldn’t detect any difference between him and the rest of the outfit.
+When I heard this, I decided to go to Paris myself and have a look at the restaurant, for anxiety about Sandy was coming between me and my sleep. There was something about Palliser-Yeates’s story which took my memory back a dozen years to old Kuprasso’s dancing-house in Constantinople and the man who had led the Company of the Rosy Hours.
+
+===Chinese===
+
+谁都知道他是世上最可怕的人之一。现在假定，他正从事——或即将从事——某桩极微妙、极危险的营生。打一开始，某些怕他的人就会盯死他。所以他也许愿意叫人把他划出名单，当作不再可怕的人看待，那还有什么法子，比让人普遍相信他神经垮了、整个人散了架更好？我要造这个印象，就先去猎狐郡打地基，那里是制造丑闻的专门行当。他若存的是这个心，那他是大获成功了。到如今，这谣言已经传遍欧洲一切知道他名字的圈子。”
+我正消化这个惊人的假说，帕利瑟-耶茨又给我讲了下面这件事：
+圣诞节前他在巴黎办一桩阿根廷银行方面的差事，一位南美同行带他去一家饭馆吃饭，那馆子在“拉斯特”们中间正时幯。我想是在左岸，不是个特别体面的地方，菜却好得出奇。老板是阿根廷人，伙计清一色南美人。帕利瑟-耶茨注意到一名侍者，不在自己桌上，离得略远，他认出了那张脸。头发和皮肤都染深了，可他咬定那就是桑迪——穿一身油渍斑斑的礼服、系一条打好的黑领结的桑迪。等到屋子坐满、人声嘈杂，他借故去找乐队指挥搭话，设法同这侍者讲了一句。他在一道门口撞上他，说了声：“对不住，桑迪。”侍者认得他清清楚楚，从一摞盘子后面低声说：“别揭我的底，约翰。事情严重得要命。永远别再上这儿来。”于是帕利瑟-耶茨走开了，此后缄口如瓶，只告诉了我一个。他说桑迪气色不坏，那份差事也像拿下来了，因为你辨不出他同那班人有什么两样。
+听到这里，我决定亲自去巴黎看看那家饭馆，因为对桑迪的焦虑已经搅进我的睡眠。帕利瑟-耶茨的故事里有一点什么，把我的记忆带回十几年前，君士坦丁堡库普拉索那家舞场，和那位领着“玫瑰时光剧团”的人。
+桑迪又上了征途，我不能不盯着他。
+
+===Original===
+
+Sandy was on the warpath again, and I was bound to keep an eye on him.
+But two days later I had a letter﻿—from Blenkiron. It had a typed address and a Southampton postmark﻿—which was no clue, for it had probably been brought over by a passenger in a ship and posted at the port of arrival. The handwriting was Blenkiron’s unmistakable scrawl. It ran as follows:
+
+> “The papers will say I have gotten across the River. Don’t let that worry you. But the Golden Shore at present is important and I may have to stay there quite a time. Therefore keep up the requiems and dirges until further notice.”
+
+Also at last I got a reply from Sandy, in answer to my string of letters. It was a telegram from London, so he had left Paris, and it merely contained Abraham Lincoln’s words: “You stop still and saw wood.”
+After that I stopped still. Both Blenkiron and Sandy were up to some devilry, and I had an instinct that they were working together. I have set down here my slender personal knowledge of the beginning of the strange events now to be related. The rest comes from the actors themselves.
+
+===Chinese===
+
+可两天后我收到一封信——布伦基伦的。信封是打印的地址，南安普敦的邮戳——这算不得线索，多半是哪个乘客随身带来，在入境口岸投的邮。笔迹是布伦基伦谁也错不了的那手狂草。信上写道：
+
+> “报上会说我渡过河去了。别叫这个烦您。不过金色海岸眼下顶要紧，我可能得在那儿待上好一阵子。所以安魂曲和挽歌，照旧奏下去，直到另行通知。”
+
+随后我终于得了桑迪的回音，回我那一长串信。是伦敦发来的电报，可见他已离开巴黎，电文只有林肯的一句话：“原地不动，埋头锯木。”
+这以后我便原地不动了。布伦基伦和桑迪都在捣什么鬼，而我有一种直觉：他们是在一起干的。我在这里记下的，只是我对即将铺开的这桩奇事的开端的浅薄亲历。其余的，出自当事人们自己之口。
+
+## Book / 部
+===Original===
+
+I The Gran Seco
+
+===Chinese===
+
+I 大旱原
+
+### I / 一
+===Original===
+
+The open windows, protected by wire blinds as fine-meshed as gauze, allowed the cool airs from the sea to slip in from the dusk. The big restaurant was in a pleasant gloom broken by patches of candlelight from the few occupied tables. The Hotel de la Constitución stands on a little promontory above the harbour of Olifa, so the noise of the streets comes to it only like the echo of waves from a breakwater. Archie Roylance, looking into the great square of velvet sky now beginning to be patterned by stars, felt as if he were still at sea.
+The Vice-Consul interpreted his thoughts.
+“You are surprised at the quiet,” he said. “That is only because we dine early. In a little there will be many lights and a jigging band and young people dancing. Yet we have good taste in Olifa and are not garish. If you will be my guest on another occasion, I will take you to a club as well equipped as any in Pall Mall, or to a theatre where you will see better acting than in London, and I will give you a supper afterwards which Voisin’s could not better. We have civilisation, you see﻿—for what it is worth.”
+The Vice-Consul, whose name was Alejandro Gedd, was a small man with a neat, dark, clean-shaven face, and high cheekbones from which his critics deduced Indian blood. As a matter of fact they came from another ancestry. His grandfather, Alexander Geddes, had come out in his youth from Dundee as a clerk in a merchant’s house, had prospered, married a pretty Olifera, begotten a son, and founded a bank which rose in the silver boom to fortune. That son had married a lady of pure Castilian descent, whose beauty was not equal to her lineage, so the grandson of old Geddes had missed both the vigour of the Scot and the suave comeliness of the Olifera. Don Alejandro was an insignificant little man, and he was growing fat. The father had sold his interest in the bank at a high figure, and had thereafter dabbled in politics and horse-breeding; the son, at his death, had promptly got rid of the stud and left the government of his country to get on without him. He had been sent to an English school, and later to the Sorbonne, and had emerged from his education a dilettante and a cosmopolitan. He professed a stout Olifa patriotism, but his private sentiment was for England, and in confidential moments he would speak of his life as exile.
+
+===Chinese===
+
+敞开的窗子上装着细如纱网的铁丝帘，让海上来的凉气从暮色里滑进来。宽大的餐厅浸在宜人的幽暗中，只有几张有客的桌子点着蜡烛，烛光成片地切开暗影。宪法饭店立在奥利法港上方的一座小海岬上，街市的喧闹传到那里，只像防波堤外隐隐的浪声。阿奇·罗伊兰斯望着那一大块丝绒般的天空——星子正开始在上面缀出图案——恍惚觉得自己仍在海上。
+副领事替他说出了心事。
+“您觉得这份清静奇怪，”他说，“那只是因为我们吃饭吃得早。过一会儿就会灯烛满堂，乐队叮叮咚咚，年轻人跳起舞来。不过我们奥利法人趣味不俗，不尚浮华。您若改日再赏光做我的客人，我带您去一家俱乐部，陈设不输蓓尔美尔街任何一家；或者去一家剧院，看一场比伦敦高明的戏，然后我请您吃一顿夜宵，瓦赞饭店也未必胜得过。您瞧，我们有的是文明——管它值几个钱。”
+副领事名叫阿莱汉德罗·格德，是个矮小男人，脸庞干净黢黑，修得精光，高颧骨——爱说闲话的人便由这颧骨推断他有印第安血统。其实那是另一支血统。他的祖父亚历山大·格迪斯年轻时从邓迪出来，在一家商行当职员，后来发了家，娶了位漂亮的奥利法姑娘，生下一子，又办起一家银行，趁着白银景气挣下大财。那儿子娶了位纯卡斯蒂利亚血统的夫人，美貌配不上门第，于是老格迪斯的孙儿既没沾上苏格兰人的元气，也没沾上奥利法女子的姣好。堂阿莱汉德罗是个不起眼的小个子，而且正在发胖。父亲当年高价卖掉了银行的股份，此后玩玩政治，养养马；父亲一死，儿子便麻利地处理掉马群，把自己国家的政府撇下，随它自己往前走。他上过英国的中学，后来又进索邦，受了这一番教育出来，成了个闲情逸致的四海为家者。他自称是坚定的奥利法爱国者，私心里却向着英国，说体己话的时候，他把自己的日子称作流亡。
+
+===Original===
+
+Already he had asked Archie a dozen questions about common friends, and had dwelt like an epicure on the recollections of his last visit﻿—the Park on a May morning, an English garden in midsummer, the Solent in August, the October colouring of Scottish hills. His dinner-jacket had been made in the vicinity of Hanover Square, and he hoped that his black stock and his black-ribboned eyeglass were, if not English, at any rate European.
+Archie was looking at the windows. “Out there is the Pacific,” he said, “nothing nearer you than China. What is it like the other way?”
+“The coastal plain for a hundred miles. Then the foothills and the valleys where the wine is made. A very pretty light claret, I assure you. Then, for many hundreds of miles, the great mountains.”
+“Have you travelled there much?”
+Don Alejandro shook his head. “I do not travel in this land. What is there to see? In the mountains there are nothing but Indians and wild animals and bleak forests and snow. I am content with this city, where, as I have said, there is civilisation.”
+“A man I met on the boat told me about a place called the Gran Seco. He said it was bound to be soon the greatest copper area in the world.”
+Don Alejandro laughed. “That ill-favoured spot becomes famous. Five years ago it was scarcely known. Today many strangers ask me about it. The name is Indian-Spanish. You must understand that a hundred miles north of this city the coastal plain ends, and the Cordilleras swing round so that there is no room between them and the ocean. But at the curve the mountains, though high, are not the great peaks. These are far to the east, and you have for a big space a kind of tableland. That is what we call the Gran Seco﻿—the Great Thirst﻿—for it is mostly waterless and desert. But it is very rich in minerals. For long we have known that, and before the War there were many companies at work there. Now there is one great company, in which our Government has a share, and from which Olifa derives much of its wealth. The capital employed is mostly foreign﻿—no, not American﻿—European, but of what country I do not know. The labourers are the people of the hills, and the managers are Europeans of many nationalities. They pass through this city going and coming﻿—through this hotel often﻿—perhaps we may see some of them tonight. They are strange folk who do not mix freely with us of Olifa.
+
+===Chinese===
+
+他已经问了阿奇十来个共同朋友的事，又像个美食家似的一遍遍回味上次旅行的印象——五月清晨的海德公园，仲夏的英国花园，八月的索伦特海峡，十月苏格兰山上的颜色。他的晚餐上衣是在汉诺威广场一带做的，他希望他那黑领带和挂黑丝带的单片眼镜，纵然算不得英国气派，至少也算欧洲气派。
+阿奇望着窗外。“外头就是太平洋，”他说，“离你们最近的是中国。往另一边走是什么光景？”
+“海岸平原一百英里。然后是山麓丘陵和酿葡萄酒的谷地。是一种很不错的淡红酒，我担保。再往里，几百英里，都是大山。”
+“你在那边常旅行么？”
+堂阿莱汉德罗摇头。“我不在本国内地旅行。有什么可看的？山里除了印第安人、野兽、荒林和雪，什么也没有。有这座城我就知足了——我说过，这里有文明。”
+“船上遇到一个人跟我讲起一个叫大旱原的地方。他说它不久准会成为世界上最大的产铜地。”
+堂阿莱汉德罗笑了。“那块丑地方竟出了名。五年前还没什么人知道。如今多少生人向我打听它。这名字是印第安-西班牙语。您得明白，从这座城往北一百英里，海岸平原就到了头，科迪勒拉山脉拐了过来，山与海之间再没有空隙。但在拐弯处，山虽高，却不是那些巨峰。巨峰远在东边，于是有一大片地方成了一块高地。那便是我们叫的大旱原——大渴之地——因为它大部分无水，是荒漠。可它矿产极富。这一点我们早就知道，战前就有许多公司在那里开工。如今只剩一家大公司，我国政府占有股份，奥利法的财富很大一部分从它来。投进去的资本大半是外国的——不，不是美国的——是欧洲的，哪一国的我说不上。劳工是山民，经理是各国欧洲人。他们来来去去都要经过这座城——常经过这家饭店——今晚说不定就能见上几个。那是一伙怪人，不跟我们奥利法人随意往来。
+
+===Original===
+
+I am told they are growing as wealthy as Rockefeller. There are no English among them, I think﻿—Slavs mostly, with some Italians and now and then a German, so I do not come across them in the way of business, and it would appear that they have no time for pleasure.﻿ ﻿… May I ask, Sir Archibald, for what purpose especially you honour us with a visit? I want to know how best I can serve you.”
+Archie wrinkled his brow. “You are very kind, Don Alejandro. The fact is we’re here mainly for the fun of it. This is a sort of belated honeymoon trip. Also, I’d like to know something about the politics of Olifa and South America generally. You see, I’m a Member of Parliament, and I’ve an idea that this part of the globe may soon become rather important. I have brought several introductions.”
+Don Alejandro waved his hand deprecatingly.
+“That will be readily arranged. Your Minister is on leave, and the Embassy has left you in my hands. Without doubt you will be received by our President. I myself will take you to our Minister for External Affairs, who is my second cousin. Our Minister of Finance will expound to you our extravagant prosperity. But of politics in the old sense you will find little. We are too rich and too busy. When we were poor we talked government all the day. And we had revolutions﻿—dictatorships tempered by revolutions. My father more than once saved his neck by the good blood of his racing stable. But now we are very tame and virtuous. Our Government is rich enough to be enlightened, and our people, being also rich, do not trouble their heads about theories. Even the peons on the estancias and the vaqueros in the hills are content. Olifa is﻿—how do you say?﻿—a plutocratic democracy﻿—a liberal plutocracy. Once it was a battered little packet-boat, now it is a great liner careless of weather and tides. It has no problems, this fortunate country.”
+“Jolly place for a holiday,” said Archie. “Well, we mean to have a good look round. What do you advise?”
+Don Alejandro became lyrical. “You can go south for eight hundred miles in an ever-widening plain. There you will see such orange groves as the world cannot match, and nearer the mountains the savannahs which are the richest pasture on earth. I will write to my cousin at Veiro, and he will entertain you at the stud farm which was once my father’s.
+
+===Chinese===
+
+听说他们一个个富得快赶上洛克菲勒。里头我想没有英国人——多半是斯拉夫人，有些意大利人，偶尔一个德国人，所以生意上我碰不到他们，而且他们似乎也无心消遣。……可否请问阿奇博尔德爵士，您此番惠临，特为的是什么事？我想知道怎样效劳最好。”
+阿奇皱起眉头。“您太客气了，堂阿莱汉德罗。实情是，我们来主要是图个乐趣。这算是趟迟来的蜜月旅行。另外，我也想了解一下奥利法乃至南美一般的政局。您知道，我是议员，我有种预感，地球的这一角不久可能相当要紧。我带了好几封介绍信呢。”
+堂阿莱汉德罗不以为然地摆摆手。
+“那都好办。你们公使休假去了，使馆把您交托给我。毫无疑问总统会接见您。我亲自带您去见外务部长，他是我的远房表弟。财政部长会向您宣讲我们蒸蒸日上的繁荣。可要说老意义上的政治，您找不着多少。我们太富，也太忙。穷的时候，我们成天谈国政。我们还有过革命——被革命冲淡的独裁。我父亲不止一次靠他马场里那些良马的血统保住了脖子。如今我们驯顺得很，也规矩得很。政府富得足以开明，人民也富，便不拿理论来烦神。连庄园上的雇工、山里的牧牛人都安居乐业。奥利法是——你们怎么说来着？——财主的民主国——开明的财主政治。从前它是一条破破烂烂的小邮船，如今是一艘不把风雨潮汐放在眼里的大邮轮。这个幸运的国家没有难题。”
+“度假倒是块好地方，”阿奇说，“那么，我们打算好好转一圈。您有何高见？”
+堂阿莱汉德罗兴致大发。“您可以往南走八百英里，走进一片越走越宽的平原。那里有举世无双的橘林，靠近山的地方有世上最丰美的草原牧场。我写信给维罗的表兄，让他去那座从前属于我父亲的种马场款待你们。
+
+===Original===
+
+It will not be like an English Sunday afternoon in the country, where a fat stud groom with a bunch of carrots takes the guests round the stables. It is a wild place between the knees of the hills, but there is some pretty horseflesh there.”
+“Can I get up into the mountains?” Archie put in, but Don Alejandro was not to be interrupted.
+“You must visit our great cities, for Olifa, though the capital, is not the largest. Cardanio has now four to five hundred thousand souls. That is the port from which our fruits and hides and frozen beef are shipped. And there is Alcorta in the hinterland, which is our little Birmingham. But madame will weary of these commercial glories. She will be happier, I think, among the horses at Veiro, or in some pretty hacienda.﻿ ﻿…”
+Janet Roylance had paid little heed to the conversation, being engaged in studying the slowly increasing number of diners.
+“I would like to go into the mountains,” she said. “I saw them from far out at sea, and they looked like the battlements of Paradise.”
+“A very savage Paradise you would find it, Lady Roylance. None of your green Swiss valleys with snow-peaks rising from meadows. It is all dusty and bare and cruel. Take my advice and be content with our sunny estancias﻿—”
+“Look at these chaps, Janet,” said Archie suddenly. “There’s a queer class of lad for you!”
+Don Alejandro fixed his eyeglass and regarded four men who had taken their seats at a table a little way off. It was a curious quartet. There was a tall man with hair so pale that at first sight he looked like an albino; he had a bony face and skin like old parchment, but from his bearing it was clear that he was still young. Two were small and dark and Jewish, and the fourth was a short burly fellow, with the prognathous jaw of a negro but the luminous eyes of a Latin. All were dressed in well-cut evening clothes, and each wore in his buttonhole a yellow flower﻿—to Archie it looked like a carnation. The notable things about them were their extreme pallor and their quiet. They sat almost motionless, speaking very little and showing that they were alive by only the tiniest gestures. A waiter brought them caviar, and poured champagne into their glasses, and as they moved their arms to eat and drink they had an odd suggestion of automata.
+Don Alejandro dropped his eyeglass. “From the Gran Seco,” he said. “That is the ‘type Gran Seco.’
+
+===Chinese===
+
+那可不像英国乡下的星期天下午，一个胖马夫拿一把胡萝卜领着客人逛马厩。那是山膝之间的一处野地方，可那儿有些相当漂亮的马。”
+“我能进山么？”阿奇插嘴，可堂阿莱汉德罗不肯被打断。
+“您务必去看看我们的大城市，奥利法虽是都城，却不是最大的。卡达尼奥如今有四五十万人口。我们的水果、皮革、冻牛肉都从那个港装船。内陆还有阿尔科塔，那是我们的小伯明翰。不过这些工商胜景，夫人会看腻的。她待在维罗的马群里，或哪处漂亮的庄园里，会更开心。……”
+珍妮特·罗伊兰斯一直没大听他们谈话，只顾端详渐渐多起来的用餐人。
+“我想进山，”她说，“我在老远的海上望见了它们，它们像天堂的雉堞。”
+“您会发现那是个蛮荒的天堂，罗伊兰斯夫人。那可不是你们瑞士的青山谷，雪峰从草甸上拔起。那里处处是尘土、赤裸和严酷。听我的劝，知足常乐，守着我们的向阳庄园吧——”
+“珍妮特，你瞧那几个家伙，”阿奇忽然说，“好一班古怪的小子！”
+堂阿莱汉德罗架上单片眼镜，打量在不远处一张桌边落座的四个人。那是古怪的四人组。一个高个子，头发淡得乍看像个白化病人；瘦骨脸，皮肤像旧羊皮纸，但从做派看得出他还年轻。两个矮小黝黑的犹太人，第四个矮壮墩实，长着黑人式的突颌，却有一双拉丁人的亮眼睛。四人穿的夜礼服都剪裁得体，扣眼里各簪一朵黄花——阿奇看像石竹。他们最惹眼的是极度的苍白和安静。他们几乎一动不动地坐着，很少说话，只以最细小的手势表示自己活着。侍者端来鱼子酱，往杯里斟香槟，他们抬臂吃喝时，隐约有种机器人的味道。
+堂阿莱汉德罗放下眼镜。“大旱原来的，”他说，“那就是‘大旱原型’。”
+
+===Original===
+
+European, I think﻿—the tall man might be a Swede﻿—going from or returning to their place of work. No. I do not know anyone of them. Olifa is full of these birds of passage, who linger only for a day. They do not mix with our society. They are civil and inoffensive, but they keep to themselves. Observe the chic of their clothes, and the yellow buttonholes. That is the fashion of the copper magnates.”
+“They look to me like pretty sick men,” said Archie.
+“That, too, is their fashion. Those who go to that uncouth place speedily lose their complexions. It may be the copper fumes or some fever of the hills.”
+“I should rather like to go there,” said Archie.
+Don Alejandro laughed.
+“Ah, you are intrigued. That is like an Englishman. He must be forever hunting romance. No doubt a visit to the Gran Seco can be accomplished, but it must first be arranged. The railway beyond Santa Ana is not for the public. It is owned by the company, and their permission is necessary to travel on it. Also there must be a permit from the Gobernador of the province, who is also the Company’s president, for the workers in the mines are a brutal race and the rule of the Gran Seco must be like the rule of a country in wartime.﻿ ﻿… If you wish, I will put the matter in train. But I do not think it is quite the place for a lady. Such cheeks as madame’s are not for the withering airs of the hills.”
+“I will follow the Olifero custom,” said Janet. “Your ladies, Don Alejandro, are very fond of pearl powder.”
+The restaurant was filling up. It appeared that many Oliferos were dining, for large lustrous women’s eyes looked out of dead-white faces. At the far end of the room, close to the band, a noisy party took their seats at a table. They were all young, and, since they had not troubled to change, their clothes made a startling blotch of colour among the sober black and white of the other guests. All looked as if they had just left a golf-course, the men in knickerbockers of white flannel and both sexes in outrageous jumpers.
+“Behold our protectors!” said Don Alejandro with a touch of acid in his tone. “Behold the flower of Yanqui youth! No. I do not know them﻿—for that you must ask my colleague, Señor Wilbur. But I know where they come from. They are from the big Yanqui yacht now in the harbour. It is called the *Corinna*.”
+“Good lord! That was Mike Burminster’s boat.
+
+===Chinese===
+
+欧洲人吧——那高个子没准是个瑞典人——正去上工，或是完工回来。不，我一个也不认识。奥利法满是这类过路鸟，只歇一天脚。他们不与我们的社交圈往来。客气，无害，但自成一体。瞧他们衣着的考究，瞧那黄扣眼。那是铜业大亨的时兴。”
+“我看他们像一伙病人，”阿奇说。
+“那也是他们的时兴。去那荒僻地方的人，脸色很快败掉。也许是铜的烟气，也许是山里什么热病。”
+“我倒挺想去那儿看看，”阿奇说。
+堂阿莱汉德罗笑了。
+“啊，您被勾起兴致了。英国人就是这样，永远要猎奇探幽。去大旱原一趟，无疑办得到，但先得安排。圣安娜以外的铁路不对公众开放，那是公司的产业，乘车须得他们许可。还须有省总督的许可——总督也就是公司的总裁——因为矿上工人是凶悍的一族，大旱原的治理必须像战时治理一个国家。……您若有意，我可以着手去办。不过我想那里究竟不是太太去的地方。夫人这样的脸颊，可不是给山上的风霜吹的。”
+“那我入乡随俗，”珍妮特说，“贵国的太太们，堂阿莱汉德罗，不是都很爱珍珠粉么。”
+餐厅渐渐坐满。看来有许多奥利法人在用晚餐，因为一张张死白的脸上，睁着大而油亮的妇人眼睛。屋子尽头靠近乐队处，一伙吵吵嚷嚷的人在桌边坐下。都是年轻人，又懒得换衣服，在满座端庄的黑白两色中间，他们的衣着像一大块刺眼的色斑。个个都像刚下高尔夫球场，男人穿白色法兰绒灯笼裤，男女都套着花哨扎眼的运动毛衫。
+“瞧，我们的保护者们！”堂阿莱汉德罗话里带了点酸味。“瞧美国仔的青年菁华！不，我不认识他们——这您得问我的同事威尔伯先生。可我知道他们从哪儿来。从港里那条美国大游艇上来。艇名叫‘科琳娜’号。”
+“天哪！那不是迈克·伯明斯特的船么。
+
+===Original===
+
+I didn’t know he had sold it.” Archie regarded the party with disfavour.
+“I do not know who is the present owner, except that he is a Yanqui. The guests I should judge from their appearance to have sprung from Hollywood.”
+“They were lunching here today,” said Janet. “I saw them when Archie was inquiring about his lost kit-bag.﻿ ﻿… There was a girl among them that I thought I must have seen before.﻿ ﻿… I don’t see her here tonight.﻿ ﻿… I rather like the look of them, Don Alejandro. They are fresh, and jolly, and young.”
+“Believe me, they will not repay further acquaintance, Lady Roylance.” Don Alejandro was unconsciously imitating his Castilian mother. “They come here in opulent yachts and behave as if Olifa were one of their vulgar joy-cities. That is what they call ‘having a good time.’ Yanqui youth, as I have observed it, is chronically alcoholic and amorous, and its manners are a brilliant copy of the parrot-house.”
+The three had their coffee in the spacious arcade which adjoined the restaurant. It was Don Alejandro’s turn to ask questions, and he became for a little the English exile, seeking eagerly for news﻿—who had married whom, what was thought in London of this and that﻿—till Olifa dropped from him like a mantle and he felt himself once more a European. Presently their retreat was invaded by other diners, the band moved thither from the restaurant, and dancing began in a cleared space. The young Americans had not lingered over their meal, and had soon annexed the dancing-floor. Fragments of shrill badinage and endearments were heard in the pauses of the music.
+Don Alejandro advised against liqueurs, and commended what he called the Olifa Tokay, which proved to be a light sweet wine of the colour of sloe-gin. Holding his glass to the corona of light in the centre of the patio, he passed from reminiscence to philosophy.
+“You are unfortunate pilgrims,” he said. “You come seeking romance and I can only offer the prosaic. No doubt, Sir Archibald, you have been led to believe that we Latin Americans are all desperadoes, and our countries a volcanic territory sputtering with little fires of revolution. You find instead the typical bourgeois republic, as bourgeois as the United States. We do not worry about liberty, for we have learned that wealth is a better and less troublesome thing.
+
+===Chinese===
+
+我不知道他已经卖了它。”阿奇带着反感打量那一伙人。
+“现在的船主是谁我不清楚，只知道是个美国仔。至于客人，看他们的做派，我看是从好莱坞蹦出来的。”
+“今天中午他们在这儿吃的午饭，”珍妮特说，“阿奇打听他丢了的行李袋时我看见的。……里头有个姑娘，我觉得从前准见过。……今晚她不在。……我倒挺喜欢他们的样子，堂阿莱汉德罗。鲜亮，快活，年轻。”
+“相信我，再往下认识就不值了，罗伊兰斯夫人。”堂阿莱汉德罗不知不觉学起了他那位卡斯蒂利亚母亲。“他们坐着阔气游艇来，把奥利法当成他们哪个俗气的游乐城。这就是他们所谓的‘玩个痛快’。据我看，美国仔的青年常年泡在酒和爱情里，做派则是鹦鹉馆里学来的漂亮翻版。”
+三人在餐厅旁边宽敞的拱廊里喝咖啡。这回轮到堂阿莱汉德罗发问了，一时间他成了个英国流亡客，急切地打听消息——谁娶了谁，伦敦对这事那事怎么看的——直到奥利法像一件斗篷从他身上滑落，他自觉又是个欧洲人了。不久他们的清静角落被别的用餐人侵占，乐队从餐厅移了过来，在清出的一块空地上开始奏舞曲。那群美国年轻人吃饭不肯多耽搁，很快占领了舞池。音乐歇处的间隙里，飘来尖利的调笑和情话的碎片。
+堂阿莱汉德罗劝他们别喝利口酒，荐了一样他称作奥利法托卡伊的酒，端上来是一种野梅金酒颜色的甜淡酒。他把酒杯举向天井中央那圈灯光，从怀旧谈进了哲理。
+“你们是运气不好的香客，”他说，“来寻浪漫，我却只能奉上平淡。毫无疑问，阿奇博尔德爵士，人家让您相信我们拉美人大半是亡命徒，我们的国家是块喷着革命小火头的火山地。可您找到的却是典型的市侩共和国，和美国一样市侩。我们不操心自由，因为我们已经懂得，财富是更好、也更省心的东西。
+
+===Original===
+
+In the old days we were always quarrelling with our neighbours, and because we conscripted our youth for our armies there was discontent and presently revolution. Now we are secure, and do not give occasion for discontent.”
+“Someone told me that you had a pretty effective army.”
+“We have a very effective police. As for our army, it is good, no doubt, but it is small. For what should we use our army? We have no ambition of conquest, and no enemy against whom we need defence.”
+“Still, you can’t count on perpetual peace, you know. You are rich, and wealth means rivals.”
+“Have we not the League of Nations?” Don Alejandro cried merrily. “Is not Olifa even now a member of the Council? And is there not the Monroe Doctrine, invented by the great-grandfathers of those depraved children who are dancing yonder?”
+“Oh, well, if you like to put it that way﻿—”
+“I do not like to put it that way. I do not believe in the League of Nations, and I do not love the United States, and I regard the Monroe Doctrine as an insult to my race. But what would you have, my dear Sir Archibald? We have chosen prosperity, and the price we pay for it is our pride. Olifa is a well-nourished body without a soul. Life and property are as safe here as in England, and what more can the heart of man desire? We have a stable Government because our people have lost interest in being governed. Therefore I say, do not propose to study our politics, for there is nothing to study. To you in England, with a bankrupt Europe at your door and the poison of Communism trickling into your poverty, politics are life and death. To us, in our sheltered Hesperides, they are only a bad dream of the past. There is no mystery left in Olifa.﻿ ﻿…”
+As Don Alejandro spoke, the four men from the Gran Seco were moving through the arcade. They held themselves stiffly, but walked as lightly as cats, deftly steering their way among the tables and at the same time keeping close together. They looked neither to right nor left, but, as they passed, Janet and Archie had a good view of their waxen faces. The eyes of all﻿—the pale eyes of the tall man, the beady eyes of the Jews, and the fine eyes of the Latin﻿—had the same look of unnatural composure, as if the exterior world did not exist for them and they were all the time looking inward in a profound absorption. They had something of the eery detachment of sleepwalkers.
+
+===Chinese===
+
+从前我们总和邻国吵架，因为征青年入伍，积下怨气，不久就闹革命。如今我们安稳了，也招不来怨气。”
+“有人跟我说，你们有一支相当顶用的军队。”
+“我们有一支很顶用的警察。至于军队，无疑不坏，但规模小。我们要军队做什么？我们没有征服的野心，也没有需要防御的敌人。”
+“可你不能指望永久和平啊。你们富，富就有对手。”
+“我们不是有国际联盟么？”堂阿莱汉德罗快活地叫起来。“奥利法此刻不还是国联行政院的成员么？不是还有门罗主义么——那可是在那边跳舞的那群堕落娃娃的曾祖父们发明的。”
+“哦，好吧，你要愿意这么说——”
+“我不愿意这么说。我不信国际联盟，我也不爱美国，我还把门罗主义看作对我们种族的侮辱。可您要我怎样呢，亲爱的阿奇博尔德爵士？我们选中了繁荣，付出的代价是自尊。奥利法是一具养得肥肥的躯体，没有灵魂。这里的生命和财产和在英国一样安全，人心还能更求什么呢？我们的政府稳当，因为人民对被治理已失去兴趣。所以我说，别打算研究我们的政治了，没什么可研究的。对你们英国人，门口躺着破产的欧洲，共产主义的毒液滴进你们的穷困，政治是生死攸关。对我们，在我们这荫蔽的赫斯珀里得斯园里，政治只是往昔一场噩梦。奥利法再没有秘密了。……”
+堂阿莱汉德罗说话的时候，那四个大旱原的人正穿过拱廊。他们身子挺得僵直，脚下却轻得像猫，灵巧地在桌间择路，同时紧紧靠作一堆。他们左右都不看，可走过时，珍妮特和阿奇把他们蜡黄的脸看了个正着。四双眼睛——高个子的浅色眼睛，两个犹太人的豆子眼，拉丁人那双秀目——都带着同一种不自然的镇定，仿佛身外世界对他们并不存在，他们一直在深深出神地向内看。他们有几分梦游者那种令人发冷的超然。
+
+===Original===
+
+Don Alejandro was talking again.
+“Be content, my friends, with what we can offer﻿—our beauty and our civilisation. Think of us as a little enclave of colour between the glooms of the great sea and the clouds of the great mountains. Here man has made a paradise for himself, where during his short day of life he can live happily without questioning.”
+Archie had been looking at Janet.
+“I think we both want to go to the Gran Seco,” he said.
+
+===Chinese===
+
+堂阿莱汉德罗又说了起来。
+“知足吧，我的朋友，满足于我们能奉献的——我们的美景和我们的文明。把我们看作一小块颜色的飞地，夹在大海的幽暗与大山的云雾之间。人在这里为自己造了一座乐园，在短短一生的白昼里，可以不经盘问，快快活活地过。”
+阿奇一直在看珍妮特。
+“我想我们两个都想去大旱原。”他说。
+
+### II / 二
+===Original===
+
+Archie left Janet writing letters and started out next morning to explore the city. The first taste of a foreign town was always to him an intoxication, and, in the hot aromatic sunshine of that month which for Olifa is the sweet of the year, the place seemed a riot of coloured and exultant life. He descended the broad terraced road which by easy gradients led from the hotel to the twisted streets of the old city. Some of the calles were only narrow ravines of shade, where between high windowless walls country mule-carts struggled towards the marketplace. Others were unhappily provided with screeching electric tramways, so that the passerby on foot or on a horse had to mount high on the ill-paved sidewalk to avoid destruction. Presently he came into a hot marketplace, where around an old Spanish fountain were massed stalls laden with glowing flowers and fruit, and strange unwholesome fishes, and coarse pottery, and garish fabrics, and country-woven straw hats. Through this medley Archie limped happily, testing his Spanish on the vendors, or trying with most inadequate knowledge to disentangle the racial mixture. The town Oliferos were a small race, in which he thought there must be considerable negro blood, but the countryfolk were well-made and upstanding, often with a classic and melancholy dignity in their faces. There were lean, wild-looking people, too, whose speech was not any kind of Spanish, with an odd angle to their foreheads and the shyness of an animal in their small anxious eyes, who squatted in their dark ponchos beside their mules and spoke only to each other. An Indian breed, thought Archie﻿—perhaps from the foothills.
+A maze of calles took him to the main Plaza, where a great baroque cathedral raised its sculptured front above a medley of beggars and vendors of holy medals. The square was shamefully paved, the façades of the old Spanish houses were often in disrepair, but the crumbling plaster and the blotched paint blended into something beautiful and haunting. Here it was very quiet, as if the city hushed itself in the environs of the house of God. To Archie it seemed that he was looking upon that ancient Olifa, before the hustling modern world was born, Olifa as it had appeared to the eyes of Captain Cook’s sailors when they landed, a city which kept the manners and faith of sixteenth-century Spain.
+
+===Chinese===
+
+阿奇把珍妮特留下写信，第二天一早自己出门去逛这座城。初到一座外国城市，对他向来是件叫人沉醉的事，而在奥利法一年中最甜美的这个月份的热辣芳香的阳光里，这地方简直是一场彩色而欢腾的生命的狂欢。他顺着宽阔的梯级大道往下走，坡度平缓，从旅馆一直通到老城那些扭曲的街巷。有些街巷只是窄窄的阴凉深谷，高高的无窗高墙之间，乡下的骡车挣扎着往市场去。另一些街巷不幸装了吱吱尖叫的电车，步行的或骑马的行人只好登上铺得糟糕的人行道高处，免遭碾压。不久他走进一片热烘烘的集市，一座西班牙老喷泉四周挤满摊子，摆着鲜亮的鲜花水果、样子可疑的怪鱼、粗陶、艳俗的布匹和乡下织的草帽。阿奇一瘸一拐却快快活活地穿过这片杂凑，拿西班牙语跟小贩搭腔，又凭那点可怜的见识，试着分辨这种族的大杂烩。城里的奥利法人是个矮小种族，他看其中必有不少黑人血统；乡下人却身板周正、站姿挺拔，脸上常有一种古典而忧郁的尊严。还有瘦削、野性的人，说的话不是任何一种西班牙语，前额有个古怪的角度，小小的、不安的眼睛里有兽类的怯意，裹着深色斗篷蹲在骡子旁边，只彼此交谈。印第安血统，阿奇想——没准是山麓来的。
+一座迷宫似的街巷把他带到了大广场，一座宏大的巴罗克式大教堂，用它雕满花饰的正立面，俯临着一群乞丐和卖圣牌的小贩。广场的地面铺得不成体统，老西班牙宅子的立面也多失修，可剥落的灰泥和斑驳的油漆，调成了某种美丽而萦怀的东西。这里非常安静，仿佛全城在上帝之宅的近旁自觉瘠了声。在阿奇看来，他看到的是那个古老的奥利法，是喧嚣的现代世界诞生之前的奥利法，是库克船长的水手们登岸时眼中所见的奥利法——一座保存着十六世纪西班牙风习与信仰的城。
+
+===Original===
+
+He entered the church, and found a vast, cavernous darkness like the inside of a mountain, candles twinkling like distant glowworms, echoes of muttered prayers and the heavy sweetness of incense. After it the Plaza seemed as bright as a mountaintop.
+Another labyrinth brought him into a different world. The great Avenida de la Paz is a creation of the last twenty years, and runs straight as a ruler from the villas of the most fashionable suburb to the old harbour of the city. In its making it has swallowed up much ancient derelict architecture, and many nests of squalid huts, but, since it was built with a clear purpose by a good architect, it is in itself a splendid thing, in which Olifa takes a fitting pride. Where Archie struck it, it was still residential, the home of the rank and fashion of the city, with the white mass of the Government buildings and the copper dome of the Parliament House rising beyond it. But as he walked westward it gradually changed. Soon it was all huge blocks of flats and shops, with here and there the arrogant palace of a bank or shipping company.
+One of these caught Archie’s attention. It was an immense square edifice built of the local marble, with a flight of steps running up to doors like those of the Baptistry in Florence. Two sentries with fixed bayonets were on guard, and at first he thought it a Government office. Then his eye caught a modest inscription above the entrance﻿—**Administración de Gran Seco**. The name had stuck in his memory from last night’s talk﻿—linked with the sight of the four copper magnates and Don Alejandro’s aloofness. The Gran Seco was a strange and comfortless place, and it was perched far up in the mountains. This gorgeous building was at variance with the atmosphere with which the name was invested for him, and he stared with lively curiosity at its magnificence.
+Suddenly the great doors opened and a man came out, escorted by two bowing porters. The sentries saluted, a big limousine drew up, and he was borne away. Archie had a glimpse of a tall figure in dark grey clothes, and, what seemed out of keeping with the weather, a bowler hat. The face was middle-aged and bearded﻿—a trim black beard like a naval officer’s. As he passed, the man had glanced at him, and, even in that short second of time, there was something in those eyes which startled him. They seemed so furiously alive.
+
+===Chinese===
+
+他走进教堂，里面是巨大洞窟似的黑暗，像山的内部，蜡烛像远处的萤火虫一样眨眼，回响着喃喃的祷声和香炉浓甜的气味。从教堂出来，广场亮得像山顶。
+又一座迷宫把他带进另一个世界。宽阔的和平大道是近二十年的产物，直得像一把尺子，从最时髦郊区的别墅区一直通到老港。修它的时候吞掉了不少古代的残破建筑和成片的肥脏棚屋，但它出自一位好建筑师之手、怀着明确的目的，本身便是一件辉煌的东西，奥利法对它怀着相称的自豪。阿奇撞上它的那段还算是住宅区，城中富贵时髦人家的地界，再往外，政府大楼的白色巨块和国会大厦的铜穹顶拔地而起。可他往西走，它渐渐变了。不久两边尽是巨大的公寓和商铺楼群，间或立着一家银行或航运公司倨傲的宫殿。
+其中一座引住了阿奇的目光。那是一座巨大的方形建筑，用本地大理石砌成，一道台阶直上大门，门像佛罗伦萨洗礼堂的门。两名上了刺刀的哨兵站岗，起初他当它是座政府机关。随后他奄见门楣上一方不大的铭文——**大旱原行政署**（Administración de Gran Seco）。昨夜的谈话让这名字在他记忆里生了根——同四位铜业巨头的模样、堂亚历杭德罗的冷淡连在一起。大旱原是个古怪而不舒服的地方，高高地蹲在山里。这座华丽的建筑，同这名字在他心里染上的氛围全不相称，他怀着活跃的好奇，盯着它的富丽看。
+忽然大门开了，一个人走了出来，两名躬身的门房随侍。哨兵敬礼，一辆大轿车驶近，把人接走了。阿奇奄见一个穿深灰衣服的高个子身影，还有那顶与天气不相称的圆顶硬礼帽。那脸是中年、有须——一部修剪齐整的黑胡子，像海军军官的。经过时，那人朝他望了一眼，哪怕只那一秒钟，那双眼睛里也有种叫他吃惊的东西。它们活跃得吓人。
+
+===Original===
+
+There was nothing inquisitive in them, but they were searching, all-embracing. Archie felt that this was one who missed nothing and forgot nothing; he had had an impression of supreme competence which was as vivid as an electric shock. No wonder the Gran Seco was a success, he thought, if it had men of that quality in its management.
+The broad pavements, the double line of trams, the shopwindows as soberly rich as those of the Rue de la Paix, the high white buildings narrowing in the distance to enfold a blue gleam of the sea, made an impressive picture of wealth and enlightenment. There was a curious absence of colour, for the people he passed seemed all to be wearing dark clothes; they were a quiet people, too, who spoke without the southern vehemence. Emancipation had come to the ladies of Olifa, for there were many abroad, walking delicately on the pavement, or showing their powdered prettiness in motorcars. Here was none of the riotous life of the old quarter, and Archie had an impression of the city as elaborately civilised and of its richer inhabitants as decorous to the point of inanity. There were no peasants to be seen, nor a single beggar; the Avenida de la Paz seemed to be kept as a promenade for big business and cultivated leisure. Archie grinned when he remembered the picture he had formed of Olifa, as a decadent blend of ancient Spain and second-rate modern Europe, with a vast wild hinterland pressing in upon its streets. The reality was as polished and secure as Paris﻿—a reticent Paris, with a dash of Wall Street.
+One splash of colour caught his eye. It came from a big touring car, which had drawn up at the pavement’s edge and had disgorged its occupants. The driver was a young man strangely clad in starched linen knickerbockers, a golf-jumper designed in a willow-plate pattern of blue and white, pale blue stockings, and a wide-brimmed straw hat. He sat negligently at the wheel, and as Archie stared at him he tilted his hat over his brow. Presently there emerged from the shop two girls and a second youth﻿—the youth in snowy white flannels with a scarlet sash, and the girls in clothes the like of which Archie had never seen, but which in his own mind he classed as the kind of thing for a tropical garden-party.
+
+===Chinese===
+
+里面没有好奇，只有搜索，包罗一切的搜索。阿奇觉得，这是一个不漏过任何事、不忘掉任何事的人；他得到的那种至高才干的印象，像电击一样鲜明。难怪大旱原能成事，他想，若它的管理层里有这等人物。
+宽阔的人行道，双轨的电车，像巴黎和平街（Rue de la Paix）橱窗一般雅而不炫的店窗，高高的白色楼群在远处收拢，围出一线蓝色海光，合成一幅叫人难忘的富裕与文明的图景。这里出奇地缺少色彩，因为他一路经过的人似乎都穿深色衣裳；也是个安静的民族，说话没有南方人的激烈。奥利法的太太们得了解放，出门的很多，在人行道上款款走着，或在汽车里露出扑粉的俏脸。这里全无老城区那种喧闹的生命，阿奇得到的印象是：这城精致文明得过了头，富有的居民规矩得近乎无趣。看不见乡下人，也看不见一个乞丐；和平大道像是专门留作大生意和有教养的闲暇的散步场。阿奇想起自己先前给奥利法画的像——古西班牙加二流现代欧洲的颓废混合体，背后一大片荒野压着它的街道——不由咧嘴一笑。眼前这地方却光鲜安稳得像巴黎——一个收敛的巴黎，掺了一撮华尔街。
+一抹亮色撞进他眼里。那来自一辆大旅行车，它停在道边，把乘客吐了出来。司机是个衣着古怪的年轻人，浆过的亚麻灯笼裤，一件柳纹青花瓷图案的高尔夫毛衫，淡蓝长袜，一顶宽边草帽。他懒散地坐在方向盘后，见阿奇盯着他，便把帽子往眉棱上一压。不久店里又走出两个姑娘和另一个青年——青年一身雪白法兰绒，系一条猩红腰带；姑娘们那身衣裳，阿奇平生没见过，心里归类为“热带游园会专用”。
+
+===Original===
+
+He noticed, since the extreme shortness of their skirts made their legs their most notable feature, that they had black patent-leather shoes with silver buckles, and wonderful shot-silver stockings.
+“You all right, honey?” one of them addressed the driver.
+“Fine. Got the candy you want?”
+Then an argument arose between the two girls and the other youth, an argument conducted in a dialect unintelligible to Archie, and in voices which forcibly reminded him of the converse of a basket of kittens. The four in that discreet monochrome place were indecently conspicuous, but they were without modesty, and among the stares and whispers of the crowded pavement conducted their private dispute with the freedom of children. The driver at last grew bored.
+“Aw, come on, Baby,” he cried. “Get off the sidewalk and come aboard. We got to hustle.”
+They obeyed him, and the car presently slid into the traffic, the driver’s hat still tilted over his brows. Archie believed that he recognised one of the young women as a member of the party from the American yacht who had been dining in the hotel restaurant the night before. He rather resented their presence in Olifa. These half-witted children of pleasure were out of the picture which he had made for himself; they even conflicted with Olifa’s conception of herself. “The United States,” he told himself, “won’t be too popular in Latin America if it unlooses on it much goods of that type.”
+At last the Avenida passed from shops and offices into a broad belt of garden, flanked on one side by the Customs House and on the other by the building which housed the Port authorities. Beyond them lay the green waters of the old harbour, and the very spot where the first Conquistadors had landed. The new harbour, where the copper from the Gran Seco was shipped, lay farther south, close to the railway-stations; the old one was now almost unused except for fishing-boats, and as a landing-place for the yachts which berthed in the outer basin behind the great breakwater. To the north was a little plaza which was all that remained of the first port of Olifa. It was a picturesque half-moon of crumbling stone, and seemed to be mainly composed of cafés and cinema houses.
+Archie sniffed the salt breeze from the west, and limped cheerfully along the waterfront, for he loved to be near the sea.
+
+===Chinese===
+
+他注意到——因为裙子短到了家，两条腿成了她们最显眼的特征——她们穿黑漆皮鞋、缀银扣，配着闪光的银丝长袜。
+“没事吧，宝贝儿？”其中一个朝司机说。
+“好着呢。要的糖买到了？”
+接着两个姑娘同另一个青年争执起来，说的是一种阿奇听不懂的方言，那嗓音叫他死活想起一篮子小猫的对话。在那片拘谨的单色地方，这四个人显眼得不成体统，可他们毫无羞耻，在拥挤的人行道的盯视和窃语中间，像孩子一样随便吵他们的私架。司机终于腻了。
+“哎呀，来吧，宝贝，”他喊道，“离开人行道，上车。咱们得赶趟儿。”
+他们听了他，车不久滑进车流，司机的帽子仍旧压着眉棱。阿奇相信，他认出其中一个年轻女子，正是昨晚在旅馆餐厅用饭的那伙美国游艇上的人。他们对奥利法的在场，他颇有点不痛快。这班半痴的寻欢的孩子，不合他给自己画的那幅图，甚至同奥利法对自身的看法也相抵触。“合众国，”他对自己说，“要是老往拉丁美洲撒这路货色，在这儿不会太得人心的。”
+最后，大道走出商铺与写字楼，进入一条宽阔的园林带，一边是海关大楼，另一边是港务局的所在。再往外，便是老港的绿水，和首批征服者当年登陆的那处地方。新港——大旱原的铜就从那里装船——在更南边，紧挨着火车站；老港如今几乎只有渔船使用，外加那些停在外港大防波堤后面的游艇做登岸处。北面有个小广场，是奥利法第一座港口仅存的遗存，一弯如画的、石块剥蚀的半月形，看起来主要由咖啡馆和电影院构成。
+阿奇嗅着西面来的带咸味的风，一瘸一拐却兴致很高地沿着滨水走，因为他喜欢捾着海。
+
+===Original===
+
+In the outer basin he saw the funnels and top-gear of the yacht *Corinna*, on which he had aforetime enjoyed the Duke of Burminster’s hospitality. It annoyed him that his friend should have sold or chartered it to the kind of people he had seen in the motorcar.
+A launch from the yacht was even then approaching the landing-stage. Archie could read the name on a sailor’s jersey. Two men were landed, one who looked like a steward, and the other a thickset fellow in an engineer’s overalls. They separated at once, and the second of the two walked in Archie’s direction. Archie had a bad memory for faces, but there was something in this figure which woke recollection. As they came abreast and their eyes met, both came half unconsciously to a halt. The man seemed to stiffen and his right hand to rise in a salute which he promptly checked. He had a rugged face which might have been hewn out of mahogany, and honest, sullen, blue eyes.
+“Hullo,” said Archie, “I’ve seen you before. Now, where on earth﻿ ﻿… ?”
+The man gave him no assistance, but stood regarding him in a sulky embarrassment. He sniffed, and in lieu of a handkerchief drew his hand across his nose, and the movement stirred some chord in Archie’s memory.
+“I’ve got it. You were with General Hannay. I remember you in that black time before Amiens. Hamilton’s your name, isn’t it? Corporal Hamilton?”
+Like an automaton the figure stiffened. “Sirr, that’s my name.” Then it relaxed. It was as if Archie’s words had recalled it for a moment to a military discipline which it hastened to repudiate.
+“Do you remember me?”
+“Ay. Ye’re Captain Sir Erchibald Roylance.” There was no “sirr” this time.
+“Well, this is a queer place to foregather. I think the occasion demands a drink. Let’s try one of these cafés.”
+The man seemed unwilling. “I’m a wee bit pressed for time.”
+“Nonsense, Hamilton, you can spare five minutes. I want to hear how you’ve been getting on and what landed you here. Hang it, you and I and the General went through some pretty stiff times together. We can’t part on this foreign strand with a how-d’ye-do.”
+Archie led the way to a café in the crescent of old houses which looked a little cleaner than the rest.
+“What’ll you have, Hamilton?” he asked when they had found a table. “You probably don’t fancy the native wine. Bottled beer? Or rum? Or can you face aguardiente, which is the local whisky?”
+
+===Chinese===
+
+外港里，他望见游艇“科琳娜”（Corinna）号的烟囱和桅上索具，他从前曾在艇上领受过伯明斯特公爵的款待。他的朋友竟把它卖掉或租给了方才汽车里那路人，这叫他恼火。
+一条从游艇放下来的小艇正靠向登岸台阶。阿奇认得出一名水手运动衫上的船名。艇上下来两个人，一个像是乘务员，另一个是穿技工工装的壮实汉子。两人随即分手，第二个朝阿奇这边走来。阿奇记性一向差，可这身影里有种东西唤起了回忆。两人走到并排、目光相接时，都半不觉地停了步。那人像是绷紧了，右手抬起来要行礼，又赶紧刹住。他有一张粗砺的脸，像红木里劈出来的，一双诚实的、愠怒的蓝眼睛。
+“喂，”阿奇说，“我见过你。可到底是在哪儿……？”
+那人不帮他忙，只站在那儿，愠愠地窘着望他。他抽了下鼻子，不用手帕，只拿手在鼻子上抹了一把，这动作拨动了阿奇记忆里的一根弦。
+“我想起来了。你跟着汉内将军。我记得你，在亚眠之前那段黑日子里。你叫汉密尔顿，对不对？汉密尔顿下士？”
+那身影像自动机器一样绷直了。“报告长官，是俺的名字。”随即又松下来。仿佛阿奇的话让它一时间回到了军纪里，而它又急着把军纪甩脱。
+“你还记得我么？”
+“记得。您是阿奇博尔德·罗伊兰斯爵士。”这回没有“报告长官”了。
+“嘿，这可是个蹊跷的碰头地方。我看这场合得喝一杯。咱们试试这几家咖啡馆。”
+那人像是不情愿。“俺时间有点紧。”
+“胡说，汉密尔顿，五分钟总是有的。我想知道你这些日子怎么过的，怎么跑到这儿来的。见鬼，你、我，还有将军，一起熬过多少苦日子。总不能在这外国的海滩上，道一声好就分手。”
+阿奇领路进了老房子那一弯里一家看着略干净些的咖啡馆。
+“你喝什么，汉密尔顿？”落座后他问。“本地酒你多半瞧不上。瓶装啤酒？还是朗姆？要不斗胆来一杯烧酒（aguardiente），本地人的威士忌？”
+
+===Original===
+
+“I’m a teetotaller. I’ll hae a glass o’ syrup.”
+“Well, I’m dashed.﻿ ﻿… Certainly﻿—I never drink myself in the morning. Now, about yourself? You’re a Glasgow man, aren’t you? Pretty warm place, Glasgow. Are you and the other soldier-lads keeping the Bolshies in order?”
+Hamilton’s mahogany face moved convulsively, and his blue eyes wandered embarrassedly to the door.
+“My opinions has underwent a change. I’m thinkin’ of anither kind of war nowadays. I’m for the prolytawriat.”
+“The devil you are!” Archie gasped. “So am I, but my opinions are still the same. What exactly do you mean?”
+The man’s embarrassment increased. “I’m for the proly﻿—prolytawriat. Us worrkers maun stick thegither and brek our chains. I’ve been fechtin’ for the rights o’ man.”
+“Fighting with what?”
+“Wi’ the pollis. That’s the reason I’m out here. I made Govan a wee thing ower het for me.”
+Archie regarded him with a mystified face, which slowly broke into a smile.
+“I’m sorry to say that you’re a liar, Hamilton.”
+“I’m tellin’ ye God’s truth,” was the reply without heat. Embarrassment had gone, and the man seemed to be speaking a part which he had already rehearsed.
+“No. You’re lying. Very likely you had trouble with the police, but I bet it wasn’t over politics. More likely a public-house scrap, or a girl. Why on earth you should want to make yourself out a Bolshie﻿ ﻿… ?”
+“My opinions has underwent a change,” the man chanted.
+“Oh, drat your opinions! You got into some kind of row and cleared out. That’s intelligible enough, though I’m sorry to hear it. What’s your present job? Are you in the *Corinna*?”
+“Ay, I cam out in her. I’m in the engine-room.”
+“But you know nothing about ships?”
+“I ken something aboot ship’s engines. Afore the war I wrocht at Clydebank.﻿ ﻿… And now, if ye’ll excuse me, I maun be off, for I’ve a heap o’ jobs ashore. Thank ye for your kindness.”
+“I call this a perfectly rotten affair,” said Archie. “You won’t stay, you won’t drink, and you keep on talking like a parrot about the proletariat. What am I to say to General Hannay when I meet him? That you have become a blithering foreign communist?”
+“Na, na. Ye maunna say that.” The man’s sullenness had gone, and there was humour in his eye. “Say that Geordie Hamilton is still obeyin’ orders, and daein’ his duty up to his lights.”
+“Whose orders?” Archie asked, but the corporal was already making for the door.
+
+===Chinese===
+
+“俺忌酒。俺来杯糖水。”
+“好家伙。……行——我自己上午也从不喝酒。说说你自己吧？你是格拉斯哥人吧？格拉斯哥，够热的。你们这些当兵的小伙子，把布尔什维克管得服服帖帖吧？”
+汉密尔顿那张红木脸抽搐了一下，蓝眼睛窘窘地往门口溜。
+“俺的见解变了。如今俺琢磨的是另一种仗。俺站在普罗——普罗塔里亚特一边。”
+“好家伙！”阿奇倒抽一口气。“我也算一个，可我的见解没变。你这话到底什么意思？”
+那人的窘迫更深了。“俺站在普罗——普罗塔里亚特一边。俺们做工的必须抱成团，砸碎锁链。俺一直在为人权而战。”
+“拿什么战？”
+“拿警察战。所以俺才跑到这儿来。俺把戈万闹得对俺来说有点太热了。”
+阿奇一脸迷惑地打量他，慢慢地迷惑化成了笑。
+“很遗憾地告诉你，你在撒谎，汉密尔顿。”
+“俺说的是上帝的实话。”回答不温不火。窘迫没了，这人像在背一段早已排演过的台词。
+“不，你在撒谎。你多半真跟警察有过麻烦，可我打赌不是为政治。多半是酒馆打架，或者为了个姑娘。你干吗非把自己编排成一个布尔什维克……？”
+“俺的见解变了。”那人像念经。
+“去你的见解吧！你是惹了什么乱子，跑出来了。这我懂，虽然听着难受。你眼下干什么营生？在‘科琳娜’号上？”
+“是，俺是搭她出来的。俺在机舱。”
+“可你根本不懂船？”
+“俺懂点船上的机器。战前俺在克莱德班克做工。……现在，您不见怪的话，俺得走了，岸上还有一大堆差事。谢谢您的好意。”
+“这算什么事儿，”阿奇说，“你不停留，不喝酒，还一个劲儿像鹦鹉一样念叨无产阶级。回头我见了汉内将军，叫他怎么交代？说您变成个满嘴胡话的外国共产党了？”
+“别，别。您可不能那么说。”那人的愠色没了，眼睛里有了笑意。“您就说，乔迪·汉密尔顿还在服从命令，还在照他的本分尽他的力。”
+“谁的命令？”阿奇问，可下士已经往门口去了。
+
+===Original===
+
+The young man walked back to the hotel in a reflective mood, and at luncheon gave Janet a summary of the events of the morning. He had been storing up his impressions of Olifa for her, and had meant to descant upon the old city and the market and the Cathedral Square, but he found these pictures obscured by his later experiences. “Most extraordinary thing. I ran up against a fellow who used to be Dick Hannay’s batman﻿—regular chunky Scots Fusilier and brave as a badger﻿—Hamilton they call him. Well, he had the cheek to tell me that he had changed his views and become a Bolshie and had consequently had to clear out of Glasgow. I swear the chap was lying﻿—could see it in his face﻿—but I’m puzzled why he should want to lie to me.﻿ ﻿… He says he has some kind of engineer’s job on the *Corinna*.﻿ ﻿… More by token, I saw a selection of the *Corinna* party in a motorcar in the Avenida. Dressed up like nothing on earth, and chattering like jays!”
+“We had them here this morning,” said Janet. “Pretty little savages with heads like mops. I’ve christened them the Moplahs.”
+“Was there a fellow in starched linen bags? He was the prize donkey.”
+Janet shook her head. “There was only one man with them and he wore white flannels. I can’t quite make them out. They behave like demented trippers, and are always pawing and ragging each other, but I came on the young man suddenly when I went to the bureau to ask about postage, and when the clerk couldn’t tell me he answered my question. His whole voice and manner seemed to change, and he became startlingly well-bred.﻿ ﻿… I want to explore the Moplahs. And I would rather like to see again the tall girl I had a glimpse of yesterday. I can’t get it out of my head that I’ve seen her before.”
+
+===Chinese===
+
+年轻人一路琢磨着走回旅馆，午饭时把上午的事捾着说了个大概。他把对奥利法的种种观感攒着留给珍妮特，本想好好讲讲老城、集市和大教堂广场，却发现这些图画全被后来的经历盖住了。“顶顶离奇的事。我撞见一个人，从前是迪克·汉内的勤务兵——方方正正一个苏格兰燧发枪手，胆子大得像獾——他们叫他汉密尔顿。嘿，他竟有脸对我说，他改了主张，成了布尔什维克，因此不得不滚出格拉斯哥。我发誓这家伙在撒谎——看他脸就看得出来——可我不明白，他干吗偏要对我撒谎。……他说他在‘科琳娜’号上干某种机械师的活。……还有一层，我在大道上看见‘科琳娜’号那伙人的一小撮，坐在汽车里。穿得人不人鬼不鬼，吵得像一群松鸦！”
+“他们今早在我们这儿，”珍妮特说，“漂亮的小野人，脑袋像拖把。我给他们起了名，叫‘拖把头’。”
+“有没有一个穿浆硬亚麻布袋裤的家伙？他是那群驴里的头奖。”
+珍妮特摇头。“跟他们一起的只有一个男人，穿白法兰绒。我有点摸不透他们。他们举动像发了疯的观光客，老是又抓又闹，可我去服务台问邮资、职员答不上来的时候，无意间撞见那青年，是他答了我的问题。他的嗓音和举止像是整个变了，一下子体面得吓人。……我要去探一探这班拖把头。还有，我也挺想再见见昨天奄了一眼的那个高挑姑娘。我总忘不掉，我从前在哪儿见过她。”
+
+### III / 三
+===Original===
+
+On the following evening Janet and Archie dined as Don Alejandro’s guests at the Club de Residentes Extranjeros. The club, situated in one of the squares to the north of the Avenida, was a proof of Olifa’s wealth and her cosmopolitanism. In the broad cool patio a fountain tinkled, and between it and the adjoining arcades tropical plants in green tubs made the air fragrant. The building was for the most part a copy of an old Spanish town house, but the billiard-room was panelled in oak with a Tudor ceiling, the cardroom was Flemish, and the big dining-room Italian Renaissance. The night was freshly warm, with light airs stirring the oleanders, and, from the table which Don Alejandro had selected, the patio was a velvet dusk shot with gold and silver gleams like tiny searchlights.
+The only other guest was the American Consul. Mr. Roderick Wilbur was a heavy man, with the smooth pale face of eupeptic but sedentary middle-age. His years in Olifa had not mellowed his dry, high-pitched New England voice, or endowed him with a single Latin grace. He looked upon the other diners with the disapproving air of a Scots elder of the kirk surveying a travelling theatrical company, and the humour which now and then entered his eye was like the frosty twinkle of a very distant star.
+Don Alejandro was in a vivacious mood. He was the showman of his beloved city, but he was no less a representative of his beloved Europe; he wished the strangers to praise Olifa but to recognise him as a cosmopolitan. Archie and Janet satisfied his patriotism, for, having hired a car that afternoon and driven round the city, they overflowed in admiration.
+“You were right,” Janet told him. “There is no mystery in Olifa. It is all as smooth and polished as a cabochon emerald, and, like a cabochon, you can’t see far inside it. Your people have the satisfied look of London suburbanites on a Sunday up the river.”
+“Your police are too good,” said Archie. “One doesn’t see a single ragamuffin in the main streets. Janet and I prefer the old quarter. Some day, Don Alejandro, we want you to take us round it and tell us who the people are. They look like samples of every South American brand since the Aztecs.”
+“The Aztecs lived in Mexico,” Janet corrected.
+“Well, I mean the chaps that were downed by the Conquistadors.”
+Don Alejandro laughed.
+
+===Chinese===
+
+第二天晚上，珍妮特和阿奇应堂亚历杭德罗之邀，到外侨俱乐部（Club de Residentes Extranjeros）用晚餐。这俱乐部坐落在和平大道以北的一处广场里，是奥利法的财富与世界主义的明证。宽敞凉快的庭院里喷泉淙淙，喷泉与四周拱廊之间，绿盆里的热带植物熏香了空气。建筑大体仿一座西班牙老城宅，可台球室镶着橡木护板、都铎式天花板，牌室是佛兰德风味，大餐厅则是意大利文艺复兴式。夜里温暖清新，微风摇着夹竹桃，从堂亚历杭德罗挀定的桌子望出去，庭院是一片天鹅绒的暮色，金银的光斑像小小的探照灯不时闪过。
+另一位客人是美国领事。罗德里克·威尔伯先生是个沉甸甸的人，一张消化良好却久坐不动的中年人的白净光滑脸。在奥利法的这些年，没能让他的新英格兰干嗓子放软半分，也没给他添上一星半点拉丁人的风雅。他看其余用膳客人的神气，像一位审视流动戏班的苏格兰教会长老，偶尔进到他眼里的那点幽默，也像极远一颗寒星的冷光。
+堂亚历杭德罗今晚兴致勃勃。他是心爱城市的展示人，也同样是他心爱欧洲的代表；他愿客人夸奥利法，也愿客人认他是个世界公民。阿奇和珍妮特满足了他的爱国心——他们下午雇了车绕城一转，赞美之词溢于言表。
+“您说得对，”珍妮特对他说，“奥利法没有神秘。它光润平滑得像一颗弧面翡翠，而像弧面翡翠一样，望不进深处。您的人民一脸满足，像礼拜天溯河而上的伦敦郊区人。”
+“你们的警察太棒了，”阿奇说，“大街上看不见一个小流氓。珍妮特和我更喜欢老城区。堂亚历杭德罗，哪天我们要您带我们逛一圈，讲讲那些人都是谁。他们像是自阿兹特克以来南美各种牌子的人样。”
+“阿兹特克人在墨西哥。”珍妮特纠正。
+“呢，我是说被征服者放倒的那些家伙。”
+堂亚历杭德罗笑了。
+
+===Original===
+
+“Our old quarter is only a tourist spectacle, like the native city in Tangier. For the true country life you must go to the estancias and the savannahs. I have arranged by telegraph for your visit to my cousin at Veiro.”
+“And the Gran Seco?”
+“That also is in train. But it is more difficult and will take time.”
+“I said there was no mystery in Olifa,” Janet observed, “but I rather think I was wrong. There is the Gran Seco. It seems to be as difficult to get into it as into a munition factory. Have you been there, Mr. Wilbur?”
+The American Consul had been devoting serious attention to his food, stopping now and then to regard Janet with benevolent attention.
+“Why, yes, Lady Roylance,” he said. “I’ve been up to the Gran Seco just the once since it blossomed out. I’ve no great call to go there, for Americans don’t frequent it to any considerable extent.”
+“Wilbur hates the place,” said Don Alejandro. “He thinks that every commercial undertaking on the globe should belong to his countrymen, and it vexes him that the Gran Seco capital should be European.”
+“Don’t you pay any attention to Mr. Gedd,” said the big man placidly. “He’s always picking on my poor little country. But I can’t say I care for that salubrious plateau. I don’t like being shepherded at every turn as if I was a crook, and I reckon the Montana sagebrush is more picturesque. Also they haven’t much notion up there of laying out a township. They’d be the better of some honest-to-God Americans to look after the plumbing.”
+“See! He is all for standardising life. What a dull world the United States would make of it!”
+“That’s so. We prefer dullness to microbes. All the same, there’s things about the Gran Seco which you can see with half an eye aren’t right. I didn’t like the look of the miners. You never in your days saw such a hangdog, miserable bunch, just like some of our old Indian reservations, where big chief Wet Blanket and his wives used to drink themselves silly on cheap bourbon. And how in thunder does Castor get his labour? He’s got a mighty graft somewhere, but when I first came here the Gran Seco Indians were a difficult folk to drive. I’ve heard that in old times the Olifa Government had trouble with them over the conscription.”
+“They were savages,” said Don Alejandro, “and they are savages still.
+
+===Chinese===
+
+“我们的老城区只是给游客看的景致，像丹吉尔的土城。要看真正的乡下生活，得去牧场和稀树草原。我已发电报，安排你们去维罗我表亲那里做客。”
+“那大旱原呢？”
+“也已在办。但那更难，要花些时间。”
+“我说过奥利法没有神秘，”珍妮特说，“如今我看我说错了。还有个大旱原。进它似乎比进兵工厂还难。您去过么，威尔伯先生？”
+美国领事一直在专心致志对付他的食物，不时停下来，好心地端详珍妮特一眼。
+“去过，罗伊兰斯夫人，”他说，“自那地方发达起来，我上去过就那么一回。我也不大有由头去，因为美国人不大往那儿跑。”
+“威尔伯恨那地方，”堂亚历杭德罗说，“他认为全球每一桩买卖都该归他的同胞，大旱原的股本是欧洲的，就很叫他憋气。”
+“您别理会格德先生，”大个子不动声色地说，“他老是找我这可怜小国的荐儿。不过那个卫生的高原，我也说不上喜欢。我不爱走到哪儿都有人押着，把我当个骗子，我看蒙大拿的鼠尾草地还更好看些。再说，他们在那上头也根本不懂怎么规划一座镇子。该请几个货真价实的美国人去管管管道。”
+“瞧！他一门心思要把生活标准化。合众国要把世界弄成个多么乏味的地方！”
+“可不是。我们宁可乏味，不要细菌。话虽这么说，大旱原有些事儿，你一眼半眼就看得出不对劲。我不喜欢那些矿工的模样。你一辈子没见过那么一副晦气相，跟咱们老印第安保留地一模一样，‘扫兴’大酋长带着他的婆娘们，喝廉价波本喝得人事不省。再说，卡斯特到底是怎么弄到劳工的？他在哪一处有顶大的门道，可我刚来那阵，大旱原的印第安人是出了名难驱使的。我听说早年间奥利法政府为征兵的事跟他们闹过纠纷。”
+“他们是野人，”堂亚历杭德罗说，“如今也还是野人。卡斯特无疑有驾驭他们的本事，因为他本人，放大了看，就是个野人。”
+
+===Original===
+
+Castor has doubtless the art of dealing with them, for he himself is on the grand scale a savage.”
+Archie pricked up his ears.
+“Castor? Who is he?”
+“The Gobernador of the province. Also the President of the company.”
+“I saw a fellow coming out of the Gran Seco head office﻿—a fellow with a black beard, who didn’t look as if he missed much.”
+“That was Señor Castor. You are fortunate, Sir Archibald, for you, a new arrival, have already seen Olifa’s great man, and that is a privilege but rarely granted to us Oliferos. He descends upon us and vanishes as suddenly as a river mist.”
+“Tell me about him,” said Janet. “Where does he come from? What is his nationality?”
+Don Alejandro shook his head. “I do not know. Mr. Wilbur, who is a man of hasty judgments, will say that he is a Jew. He is certainly a European, but not a Spaniard, though he speaks our tongue. I can only say that he emerged out of nothing five years ago, and became at once a prince. He rules the Gran Seco, and its officials are altogether his creation. And since he rules the Gran Seco he rules Olifa. He has, as Mr. Wilbur would say, this country of mine by the short hairs.”
+“He don’t meddle with politics,” said the American, and Janet noticed that as he spoke he cast a quick glance around him, as if he did not wish to be overheard. Don Alejandro, too, had lowered his voice.
+“What nonsense!” said the latter. “He is money, and money is our politics today. Once we Latins of America were a great race. We were Europeans, with minds enlarged and spirits braced by a new continent. You are a soldier, Sir Archibald, and will remember that the bloodiest battles of last century were fought in La Plata and on the Uruguay. Our plains were the nursery of the liberties of Italy. But now we have but the one goddess. We are rich and nothing more. Soon we shall be richer, and then, my dear Wilbur, we shall be the devotees of your great country, which is the high-priest of riches.”
+“I can’t say that you’re showing any special devotion just at present,” said the other dryly. “My nationals﻿—thank God there aren’t many﻿—are about the most unpopular in this State. But quit talking about politics. We’re out to give you a good time, Lady Roylance, and we want to know just how you’d like us to set about it.”
+Janet was of a patient and philosophical temper, but Archie liked to take his sensations in gulps.
+
+===Chinese===
+
+阿奇竖起了耳朵。
+“卡斯特？他是谁？”
+“该省的总督。也是公司的总裁。”
+“我看见一个人从大旱原总署里出来——一个黑胡子家伙，那样子像什么都不放过的。”
+“那就是卡斯特先生。您真运气，阿奇博尔德爵士，您一位新客，居然已见过奥利法的伟人，这是我们奥利法人少有的荣幸。他驾临我们中间，又像河上的雾一样骤然消散。”
+“给我讲讲他，”珍妮特说，“他是哪里人？哪国国籍？”
+堂亚历杭德罗摇头。“我不知道。威尔伯先生下判断向来快，会说他是犹太人。他自然是欧洲人，但不是西班牙人，虽然他说我们的话。我只知道，五年前他从虚无中冒出来，一跃而为王侯。他统治大旱原，那里的官员全是他一手造出来的。而他既统治大旱原，也就统治了奥利法。用威尔伯先生的话说，他把我这个国家攦在了手心里。”
+“他不插手政治。”美国人说。珍妮特注意到，他说这话时飞快地朝四下扫了一眼，像是怕人听见。堂亚历杭德罗也压低了嗓音。
+“胡说！”后者说，“他就是钱，而钱就是我们今天的政治。我们美洲的拉丁人，也曾是一个伟大的种族。我们是欧洲人，被一块新大陆撑大了头脑绷硬了筋骨。您是军人，阿奇博尔德爵士，想必记得上个世纪流血最多的战役，是在拉普拉塔和乌拉圭打的。我们的平原是意大利自由的摇篮。可如今我们只剩一位女神。我们只是有钱，仅此而已。不久我们还会更有钱，到那时，我亲爱的威尔伯，我们就要仹依您的伟大祖国了，它是财富的大祭司。”
+“眼下的虔诚我可没瞧出多少，”对方干巴巴地说。“我的侨民——感谢上帝，人数不多——差不多是这个国家里最不受待见的。别谈政治了。咱们今晚是请罗伊兰斯夫人好好玩儿的，正想听听您想怎么个玩法。”
+珍妮特的性子有耐心而达观，阿奇却喜欢把感受大口大口地灌。
+
+===Original===
+
+So far Olifa, he admitted to himself, had been a little boring. The place, for all its beauty, had a deadly commonplaceness﻿—it was the typical bourgeois State, as Don Alejandro had declared the first night. And yet he was conscious that this judgment did not exhaust the matter. There were moments when he felt that Olifa was a strange woman in a mask of cheap silk, a volcano overspread with suburban gardens. Behind even the decorousness of the Avenida he savoured a mystery. Into the pleasant monotony of the days had come wafts of air from some other sphere﻿—a peasant’s face in the market, the bearded Gobernador, the pallid men in the hotel, even the preposterous figure of Dick Hannay’s former batman. These things had stirred in him an irrational interest.﻿ ﻿… Perhaps if he went into the hinterland he would find the glamour of Olifa, of whose existence he was convinced, but which had hitherto contrived to evade him.
+The club dining-room was full, and when they left it for coffee on the terrace beside the patio they had difficulty in finding chairs. It was apparently the practice to dine elsewhere and come to the club to dance, for a band was pounding out ragtime, and a dozen couples were on the floor.
+“The Moplahs,” Janet sighed happily.
+It was beyond doubt the American party from the yacht, and in that place they were as exotic as a tuberose in a bed of wallflowers. They had conformed to convention in their dress, for the four men wore dinner-jackets, and the four girls bright, short-skirted, silk-taffeta gowns and long pearl necklaces. Among the powdered Olifero ladies and the sallow Olifero cavaliers their fresh skins made a startling contrast, and not less startling were their shrill, toneless voices. They chattered incessantly, crying badinage to each other and to the band, as they danced the half-savage dances with an abandon which now suggested wild children and now the lunatic waltzing of hares in an April moonlight. Janet laughed aloud, the picture was so crazily fantastic. A Spanish girl, in a frock with wide flounces and with blue-black hair dressed high and surmounted by a gold comb, was suddenly cannoned into by a fluffy-headed minx, who apologised in a voice like a vindictive kitten’s, and was rewarded by a stony stare. Just so, Janet remembered, she had seen a greyhound repel the impudence of a Skye terrier.
+
+===Chinese===
+
+到目前为止，他私下承认，奥利法有点乏味。这地方尽管美，却有一种致命的平庸——如堂亚历杭德罗头一晚所说，是个典型的市民国家。可他又觉得，这个判断没有说尽。有些时刻，他感到奥利法是一个戴便宜绸面具的陌生女人，一座铺满郊区花园的火山。连和平大道的规整背后，他也咂摸出一股神秘。那些日子的惬意的单调里，不时有来自另一个境域的气息飘来——集市上一张农夫的脸，那位有胡子的总督，旅馆里那些苍白的人，甚至迪克·汉内前勤务兵那副荒唐的身影。这些东西在他心里搅起了一种没来由的兴趣。……也许，进到内地，他就能找到奥利法的魅力——他确信它存在，只是至今一直躲着他。
+俱乐部的餐厅满了，他们离席去庭院旁的露台上喝咖啡时，找座儿都费了劲。看来这里的规矩是别处用饭、来俱乐部跳舞，因为一支乐队正敲着拉格泰姆，舞池里有十几对舞伴。
+“拖把头们。”珍妮特快活地叹道。
+那分明是游艇上的美国一行人，在那地方，他们就像桂竹香花坛里的一株晚香玉。衣着倒还随了俗：四个男人穿晚礼服上衣，四个姑娘穿鲜艳的短裙塔夫绸长裙，戴长珍珠项链。在扑粉的奥利法太太和面色蜡黄的奥利法骑士中间，他们鲜嫩的皮肤对比得惊人，那尖利无调的嗓音也一样惊人。他们叽叽喳喳说个不停，彼此、又朝乐队喊着玩笑，跳着半野性的舞，那份放纵一时像野孩子，一时又像四月月光下野兔的疯华尔兹。珍妮特笑出了声，这画面疯得实在太离奇。一位西班牙姑娘，穿宽荷叶边的裙子，蓝黑的头发高高挽起，插一把金梳，忽然被一个蓬头的小浪蹄子撞了个满怀，后者用一副记仇小猫的嗓音道歉，换来一记冷冰冰的琚视。珍妮特记得，她正这样见过一条灵犬怎么回敬一条斯凯梗的无礼。
+
+===Original===
+
+“I don’t see my tall girl,” she said.
+“The fellow with the starched linen knickerbockers isn’t here,” said Archie. “I didn’t see his face, but I think I would know him again. Who are they, Mr. Wilbur?”
+The American’s eyes were hard with disapproval. “I can’t tell you their names, but they’re off the *Corinna*. They’re in Burton Rawlinson’s party. Mr. Rawlinson isn’t on board himself, and there can’t be much of a restraining hand to shepherd the bunch. Some of them have been to my office, and I judge I’m going to hear of trouble with them before they quit these shores. They want this city to stop still and take notice of them.”
+Archie inquired concerning Mr. Rawlinson.
+“He’s a fine man and a big man, one of the biggest on the Pacific coast. I’ve nothing against Burton. He’s rich, and he’s public-spirited, and he’s gotten a mighty fine collection of pictures. I can’t say I take to his offspring and their friends. There’s more dollars than sense in that outfit.”
+“I like the Moplahs,” said Janet. “I want to know them.”
+Archie, who was a connoisseur of dancing, observed that the men danced better than the women, a thing he had noticed before with Americans. “Did a fellow with starched linen bags ever come to your office?” he asked the Consul. “Slightly built fellow, a little shorter than me?”
+Mr. Wilbur shook his head. “Maybe, but I don’t remember him. All their garments struck me as curious. Heaven knows what’s going to become of our youth, Sir Archibald. They’ve quit behaving like ladies and gentlemen﻿—running wild like bronchos, and their parents can’t do the lassooing. They’re hard cases at seventeen.”
+“There’s an appalling innocence about them,” said Janet and looked up smiling, for two of the dancers had left the floor and were approaching them.
+The girl was small, and a little too plump, but very pretty, with a mop of golden curls like a medieval page’s. The young man was thin and beaky, and his longish hair was parted in the middle.
+“Say, what about dancing?” he said. “Won’t you cut in?” He looked at Janet, while the girl smiled pleasantly on Archie.
+“Most awfully sorry,” said Archie. “I’d love to, but I’ve got a game leg.”
+“Pardon?”
+“I mean I’m a bit lame.”
+Janet rose smiling and took the young man’s arm.
+“I don’t know your name,” said Mr. Wilbur, who was a stickler for the conventions, “but I reckon you’re with the *Corinna* party.
+
+===Chinese===
+
+“我没看见我那高挑姑娘。”她说。
+“那个穿浆硬亚麻灯笼裤的家伙不在，”阿奇说，“我没看清他的脸，可我想再见一面准认得出。他们是些什么人，威尔伯先生？”
+美国人的眼睛因不以为然而发硬。“名字我说不上，他们是‘科琳娜’号上下来的，是伯顿·罗林森一行。罗林森先生本人不在船上，管束这一伙的手也就松了。有几个到过我领事馆，我看他们还没离开这片海岸，我就得听到他们惹的乱子。他们要这座城停下来看他们的颜色。”
+阿奇打听罗林森先生。
+“他是个好人，也是个大人物，太平洋沿岸数一数二的。对伯顿我没有二话。他有钱，热心公益，还收着一批顶好的画。他的晚辈和他们那班朋友，我就说不上喜欢了。那一伙人，美元多过见识。”
+“我喜欢拖把头，”珍妮特说，“我想认识他们。”
+阿奇是个跳舞的行家，他看出男的比女的跳得好，这种事他在美国人身上见过。“有个穿浆硬亚麻布袋裤的家伙到过您领事馆么？”他问领事。“瘦挑个儿，比我略矮？”
+威尔伯先生摇头。“也许来过，我不记得了。他们那身衣裳只叫我觉得古怪。天知道我们的青年要变成什么样子，阿奇博尔德爵士。他们不再像淑女和绅士行事——像野马一样撒开蹄子，爹娘又套不住笼头。十七岁就是难缠的角色了。”
+“他们身上有一种骇人的天真。”珍妮特说着，含笑抬起头，因为有两个舞者已离了舞池，朝他们走来。
+姑娘个子小小的，稍嫌丰肥，但很俏丽，一头金卷发像中世纪侍童。青年瘦长，鹰钩鼻，不长的头发中分。
+“我说，跳个舞怎么样？”他说，“您不来插一场么？”他望着珍妮特，姑娘朝阿奇甜甜地笑。
+“实在抱歉得很，”阿奇说，“我很乐意，可我这条腿不争气。”
+“您说什么？”
+“我是说，我有点瘸。”
+珍妮特含笑起身，挽住青年的手臂。
+“我还不知道您的名字，”威尔伯先生说，他是个讲究规矩的人，“不过我猜您是‘科琳娜’号一行的。”
+
+===Original===
+
+This lady is Lady Roylance.”
+The youth regarded him solemnly. “You’ve said it, Grandpa,” was his reply. “Come on, lady.”
+The girl was still partnerless, and Don Alejandro offered himself for the breach. He sprang to his feet and bowed deeply from the waist. “If I may have the honour,” he said. Archie and the Consul were left alone to their cigars.
+The dancing-place was soon crowded, and Janet and Don Alejandro seemed to have been completely absorbed into the whirl. Glimpses could be caught of Janet’s porcelain elegance, and of an unwontedly energetic Don Alejandro in the grip of various corybantic maidens. The two men in the lounge-chairs presently ceased to be spectators and fell into talk.
+Mr. Wilbur, as if the absence of his colleague had unsealed his tongue, expanded and became almost confidential. He asked Archie for his impressions of Olifa, and when he was told “tidy and contented and opulent,” nodded an acquiescent head.
+“You’re about right, sir. That’s Olifa first and last﻿—the Olifa of today. Better policed than New York, and just about as clean as Philadelphia. Manicured, you might say. But it wasn’t always like that. When I first came here Olifa was the ordinary South American republic, always on the edge of bankruptcy and revolution, and this city had one of the worst names on the coast. The waterfront was a perfect rat-hole for every criminal in the Pacific﻿—every brand of roughneck and dope-smuggler and crook﻿—dagos with knives and niggers with razors and the scum of the U‑nited States with guns. Today you could take your wife along it in perfect safety any hour of the night. The Treasury was empty, for politics were simply who could get their hands first and deepest into it. There was bad trouble upcountry, and there was always a war going on in the mountains, which the little underfed and never-paid soldiers couldn’t win. Now we’ve got a big balance in the budget and the peace of God over the land. It’s a kind of miracle. It’s almost against nature, Sir Archibald.”
+“Why, it’s principally the Gran Seco,” he continued, in response to Archie’s request for an explanation. “That, as you know, is the richest copper proposition on the globe, and the Government has a big share in it. There’s money to burn for everybody nowadays. But there’s more than money. Olifa’s gotten a first-class brain to help her along.”
+“The President?”
+Wilbur laughed.
+
+===Chinese===
+
+“这位是罗伊兰斯夫人。”
+青年神情庄重地打量他。“您说中了，老爷爷。”他答道。“来吧，女士。”
+姑娘还没有舞伴，堂亚历杭德罗毛遂自荐补缺。他一跃而起，深深一躬到底。“若蒙赏光。”他说。阿奇和领事被撇下抽雪茄。
+舞场很快挤满了，珍妮特和堂亚历杭德罗像是被整个吸进了旋涡。可以瞥见珍妮特瓷人似的雅致，也可瞥见一反常态卖力气的堂亚历杭德罗，被几个酒神女祭司似的姑娘缠着。安乐椅上的两个人不久也不再观战，谈了起来。
+威尔伯先生像是同僚一走便解了口封，话多了起来，几乎算得上交心。他问阿奇对奥利法的观感，听到“整洁、安逸、富足”，点了点头。
+“您说得差不多，先生。奥利法从头到尾就是这样——今天的奥利法。治安比纽约还好，干净赶得上费城。可以说，修过指甲的。可从前不是这样。我刚来那阵，奥利法是个普普通通的南美共和国，老在破产和革命的边上晃，这座城在海边名声最坏。滨水区是整个太平洋罪犯的老鼠洞——各式各样的暴徒、毒贩、骗子——带刀的南欧佬、带剃刀的黑人，还有带枪的合众国渣滓。如今夜里随便哪个钟头，您都可以放心带太太去散步。国库当年是空的，因为政治说白了就是看谁先下手、下手深。内地乱子不断，山里常年有仗打，那些吃得半饱、军饷常年拖欠的小兵又打不赢。如今我们预算有大笔结余，普天之下是上帝的平安。这是一种奇迹。简直逆天理，阿奇博尔德爵士。”
+“呢，主要靠的是大旱原，”阿奇请他解释，他便接着说，“您知道，那是全球最富的铜矿，政府又占着大股。如今人人都有烧不完的钱。可不止是钱。奥利法得了一颗第一流的头脑帮衬。”
+“总统？”
+威尔伯笑了。
+
+===Original===
+
+“The *Excelentísimo* is a worthy gentleman, and he has gotten some respectable folks to help him, but it isn’t the President of this republic that has made the desert blossom like the rose. There’s a bigger brain behind him.”
+“You mean the Gran Seco fellow﻿—what’s his name?”
+“I mean Mr. Castor. At least I reckon it must be Mr. Castor, for there isn’t anybody else. You see, I can size up the members of the Government, because I know them, so it must be the man I don’t know.”
+“I see. Well, it’s clear that I must get alongside of this Castor if I’m to learn much about Olifa. What’s the best way to work it?”
+“Through the President, I reckon. I’d like to help you, but I haven’t much of a pull in Olifa just at the moment. You see, the U‑nited States is going through one of its periodical fits of unpopularity. Olifa has waxed fat, like the man in the Bible, and she’s kicking, and when a South American nation kicks it’s generally against the U‑nited States. Don Alejandro will fix an interview with the President for you, and he’ll arrange your trip to the Gran Seco. He’s a good little man, though he don’t like my country.”
+Thereafter Mr. Wilbur discoursed of his nation﻿—its strength and its weakness, its active intelligence, imperfect manners, and great heart. He was a critic, but he was also an enthusiast. To this man, grown old in foreign lands in his country’s service, America was still the America of his youth. Her recent developments he knew only from the newspapers, and he loyally strove to reconcile them with his old ideal. America only needed to be understood to be loved, but it was hard to get her true worth across the footlights. “You English,” he said, “have got a neat, hard-shell national character, with a high gloss on it. Foreigners may not like it, but they can’t mistake it. It hits them in the eye every time. But we’re young and growing and have a lot of loose edges, and it’s mighty hard to make people understand that often when we talk foolishness we mean wisdom, and that when we act high and mighty and rile our neighbours it’s because we’re that busy trying to get a deal through we haven’t time to think of susceptibilities. You’ve got to forget our untidy fringes.”
+“Like the crowd from the yacht,” said Archie. “They don’t rile me a bit, I assure you.﻿ ﻿… Just look at the way that lad dances. He might be David capering before the Lord.”
+
+===Chinese===
+
+“*总统阁下*是位可敬的先生，身边也有几个体面人帮衬，但叫荒漠开花如玫瑰的，并不是本国的总统。他背后还有一颗更大的头脑。”
+“您是说大旱原那家伙——叫什么来着？”
+“我是说卡斯特先生。至少我估摸必是卡斯特先生，因为没有别人。您瞧，政府里的人我都掂量得出，因为我认得他们，所以必是我不认得的那位。”
+“明白了。看来我要想多了解奥利法，就得设法接近这位卡斯特。最好的路子怎么走？”
+“我看走总统这条路。我乐意帮您，可眼下我在奥利法没有多少面子。您瞧，合众国正闹它周期性的不受待见。奥利法养肥了，像《圣经》里那个人，就蹬起腿来，而南美国家一蹬腿，多半蹬的是合众国。堂亚历杭德罗会给您安排谒见总统，也会安排您的大旱原之行。他是个不错的小个子人，虽然不喜欢我的国家。”
+此后威尔伯先生谈起他的国家——它的长处与短处，它活跃的智力、不完美的举止和宽大的心肠。他是批评者，也是热心人。对这个在祖国海外效力到老的人，美国仍是他青年时代的美国。近年的变化他只从报纸上知道，又忠心耿耿地想把它们同旧理想调和。美国只须被人理解就会被人爱，可要让它的真正价值越过脚灯传过去，太难了。“你们英国人，”他说，“有一种利落的硬壳民族性，壳上罩着高级的亮光。外国人也许不喜欢，可错不了。回回都打在眼上。可我们年轻，还在长，毛边很多。人家很难明白：我们说胡话的时候，往往是正经的智慧；我们摆架子、惹邻居上火的时候，往往是因为忙着做成一笔交易，顾不上体恤人家的敏感。你得不计较我们邋遢的毛边。”
+“比如游艇上那伙人，”阿奇说，“他们一点也不惹我上火，我向您保证。……瞧那小子跳舞的架势。简直是大卫在耶和华面前跳舞。”
+
+===Original===
+
+“That’s because you’ve seen a lot of the world, Sir Archibald. I reckon you’ve met enough Americans to know the real thing.”
+“No, I’ve met very few. You see, I’ve never crossed the Atlantic before. But I knew one American, and for his sake I’m ready to back your country against all comers. He was about the wisest and bravest and kindest old fellow I ever came across.”
+Mr. Wilbur asked his name.
+“He’s dead, poor chap. Died a few months ago. I daresay you’ve heard of him. His name was Blenkiron﻿—John S. Blenkiron.”
+Archie had his eye on the Hebraic dancer or he might have noticed a sudden change in his companion’s face. When Mr. Wilbur spoke again﻿—and that was after a considerable pause﻿—it was in a voice from which all feeling had gone, the voice in which he conducted his consular duties.
+“Yes. I’ve heard of Mr. Blenkiron. Mighty fine man, they tell me. Just how well did you know him, Sir Archibald?”
+“I only saw him for a week or two in the Amiens business of March ’18. But they were pretty solemn weeks, and you get to know a man reasonably well if you’re fighting for your life beside him. He was with a great pal of mine, General Hannay, and the two of them put up a famous show at Gavrelle. I can see old Blenkiron’s face yet, getting cheerier the more things went to the devil, and fairly beaming when the ultimate hell was reached. I wouldn’t ask for a better partner in a scrap. I’m most awfully sorry he died. I always hoped to see him again.”
+“Too bad,” said Mr. Wilbur, and he seemed to be absorbed in some calculation, for his brows were knitted.
+A flushed Janet joined them, attended by two cavaliers who insisted on plundering the pot plants to give her flowers. Presently Don Alejandro also extricated himself from the dancers, with his black-corded eyeglass hanging over his left shoulder.
+“These innocents are going to the Gran Seco,” Janet announced. “They seem to think it is a sort of country club, but if your account is true, Mr. Wilbur, they’ll be like hummingbirds in a dustbin.”
+“They surely will,” said the Consul. “When do you expect your own permits, Lady Roylance?”
+“They should be ready tomorrow,” said Don Alejandro.
+---
+Archie and Janet left their calèche at the hotel gates, and walked up the steep avenue to enjoy the coolness of the night wind. At the esplanade on the top they halted to marvel at the view.
+
+===Chinese===
+
+“那是因为您见得多，阿奇博尔德爵士。我看您见过的美国人够多，认得出真货。”
+“不，我见得很少。您知道，我从没跨过大西洋。可我认识一个美国人，看在他的分上，我愿意为贵国跟任何人对赌。他差不多是我遇到过的最智慧、最勇敢、最和善的老家伙。”
+威尔伯先生问他的名字。
+“他去世了，可怜人。几个月前死的。您多半听说过。他叫布伦基伦——约翰·S·布伦基伦。”
+阿奇的眼睛盯着那跳舞的闪米特模样青年，不然他也许会看见同伴脸上骤然的变化。威尔伯先生再开口时——那已是好半天之后——嗓音里感情褪尽了，是他办领事公事的那副嗓音。
+“是的。我听说过布伦基伦先生。听说是个顶好的人。您跟他到底有多熟，阿奇博尔德爵士？”
+“我只在一九一八年三月亚眠那档子事里同他处了一两个星期。可那几个星期非同小可，人要是同谁一起为性命厮拼，是能把人认得八九分的。他同我一位挚友汉内将军在一起，他们俩在加夫雷勒干了一场名垂一时的好戏。我如今还看得见老布伦基伦的脸，事情越糟他人越精神，等到终极的地狱降临，他简直满面红光。打架我再也挑不出更好的搭伙了。他去世，我难过极了。我总盼着能再见他一面。”
+“太糟了。”威尔伯先生说。他像是埋头在什么计算里，眉头都拧紧了。
+满面红光的珍妮特回到他们中间，身后跟着两位骑士，非要掠夺盆栽的花送她。不久堂亚历杭德罗也从舞客中脱身出来，黑线单片眼镜垂在左肩上。
+“这几个天真的孩子要去大旱原，”珍妮特宣布，“他们好像当它是某种乡村俱乐部。可要是您讲的是实情，威尔伯先生，他们就成了垃圾箱里的蜂鸟。”
+“保准是。”领事说。“您自己的通行证几时能好，罗伊兰斯夫人？”
+“明天就该齐了。”堂亚历杭德罗说。
+---
+阿奇和珍妮特在旅馆大门前下了敞篷马车，步行上那条陡峭的林荫道，享受夜风的凉意。到了顶上的散步场，他们停下来，惊叹眼前的景色。
+
+===Original===
+
+Below them lay the old town with the cathedral towers white in the moonlight﻿—a blur of shadows in which things like glowworms twinkled at rare intervals, and from which came confused echoes of some secret nocturnal life. Beyond lay the shining belt of the Avenida, and the Ciudad Nueva mounting its little hills in concentric circles of light. On the other side the old harbour was starred with the riding lights of ships, and the lamps of the waterfront made a double line, reflection and reality. To the south at the new harbour there was a glow of fires and the clamour of an industry which did not cease at sunset. To the west, beyond the great breakwater, sea and sky melted under the moon into a pale infinity.
+Suddenly Archie’s spirits awoke. He seemed to see Olifa as what he had hoped﻿—not a decorous city of careerists, but a frontier post on the edge of mysteries. The unknown was there, crowding in upon the pert little pride of man. In the golden brume to the east were mountains﻿—he could almost see them﻿—running up to icefields and splintered pinnacles, and beyond them swamps and forests as little travelled as in the days of Cortes. Between the desert of the ocean and the desert of the hills lay this trivial slip of modernity, but a step would take him beyond it into an antique land. The whiff of a tropical blossom from the shrubberies and the faint odour of wood smoke unloosed a flood of memories﻿—hot days in the African bush, long marches in scented Kashmir glens, shivering camps on Himalayan spurs. The War had overlaid that first youth of his, when he had gone east to see the world, but the rapture and magic were now returning. He felt curiously expectant and happy.
+“I’ve a notion that we’re going to have the time of our lives here,” he told his wife.
+But Janet did not reply. For three days she had been busy chasing a clue through her memory and now she had grasped it. She had suddenly remembered who was the tall girl she had seen with the party from the *Corinna* on the day of their arrival.
+All night Archie dreamed of the Gran Seco. As he saw it, it was a desolate plateau culminating in a volcano. The volcano was erupting, and amid the smoke and fire a colossal human figure sat at its ease.
+
+===Chinese===
+
+脚下是老城，大教堂的塔楼在月光里泛白——一片模糊的暗影，稀稀落落有萤火虫似的光在眨，从中传出某种隐秘夜生活的纷杂回响。再外是和平大道发亮的一带，和新城沿着一圈圈同心圆的灯火爬上它的小山。另一侧，老港泊船上桅灯点点，滨水的灯排成双行，倒影与真身。南面新港那边，炉火通红，一种日落后也不停歇的工业在喧响。西面，在大防波堤之外，海与天在月下熔成一片苍白的无限。
+阿奇的精神忽然醒了。他仿佛看见奥利法正是他盼望的样子——不是一座由野心家组成的规规矩矩的城，而是神秘边缘上的一座边哨。未知就在那里，挤压着人类这点神气的小骄傲。东边金色的雾霭深处是群山——他几乎望得见——一路升到雪原和崩裂的尖峰，山那边是沼泽和森林，自科尔特斯的时代起就少有人迹。在海洋的荒漠与群山的荒漠之间，躺着这一小条现代的文明，可一步就能跨过它，踏进一片古老的土地。灌木丛里飘来一缕热带花香，加上一缕淡淡的柴烟，放出了一片记忆的洪水——非洲丛林的酷热白天，克什米尔香谷里的长途行军，喜马拉雅山脊上打颤的营地。战争覆盖了他东行看世界的那段少年岁月，可那份狂喜与魔力如今正在回来。他感到一种奇异的期待和快乐。
+“我有种预感，咱们在这儿要过一辈子最痛快的时光了。”他对妻子说。
+可珍妮特没有答话。三天来她一直在记忆里追一条线索，现在她抓着了。她猛然想起来，他们到达那天，她在‘科琳娜’号一行人里看见的高挑姑娘是谁了。
+整夜阿奇都梦见大旱原。在他的梦里，那是一座荒凉的高原，顶端一座火山。火山正在喷发，烟与火之中，一个巨人般的身影安坐不动。
+
+===Original===
+
+Then the dream became a nightmare﻿—for the figure revealed itself as having the face and beard of the man he had seen leaving the office in the Avenida, but the starched white linen knickerbockers of the preposterous young American.
+
+===Chinese===
+
+随后梦变成了噩梦——因为那身影露出了真相：脸和胡子是他在和平大道那座办公楼门前看见的出走之人，下身却是那个荒唐的美国青年穿的一条浆硬的白亚麻灯笼裤。
+
+### IV / 四
+===Original===
+
+Archie set out on his exploration of Olifa with his nose in the air, like a dog looking for game. The spell of a new country had fallen on him, as had happened fifteen years before when he left school. The burden of the War and all it had brought, the cares of politics, the preoccupations of home had slipped from his shoulders, and he felt himself again an adventurer, as when he had first studied maps and listened hungrily to travellers’ tales. But now he had one supreme advantage﻿—he had a companion; and Janet, who had never before been out of Europe, was as eager as he was to squeeze the last drop out of new experience.
+He left over his more important letters for the moment and used those introductions which had been given him by the friends he had made during his time at the Madrid Embassy. The result was that the pair were taken to the heart of a pleasant, rigid little society﻿—as remote from interest in the Government of Olifa as an unreconstructed Southern planter is from a Republican White House, or a Royalist Breton from the Élysée. Archie was made a member of the Polo Club and played with agreeable young men, who had their clothes and saddlery from London and their manners from the eighteenth century. A ball was given in their honour, where the most popular dance, to Janet’s amazement, was a form of Lancers. They met composed maidens who were still in bondage to their duennas: and young married women, languishing and voluble, or discreet and domesticated, among whose emphatic complexions Janet’s delicate colouring was like a wood-anemone among gardenias: and witty grandmothers running terribly to fat: and ancient hidalgos with beaks like birds of prey. It was a comfortable society, with the secure good manners of a tiny aristocracy, but it knew of no world beyond its pale, and was profoundly uninterested in its neighbours.
+They went a little, too, into business circles, both Olifero and alien, the representatives of shipping and trading companies and the big foreign banks. This, too, was a pleasant world, good-tempered and prosperous. Here they heard much of politics, but it was business politics. The existing Government was spoken of with respect, but not with intimate knowledge; it functioned well, kept the country solvent, and left trade in peace.
+
+===Chinese===
+
+阿奇开始了他的奥利法探险，鼻子嗅在半空，像一条寻猎的狗。一片新国度的魔咒罩住了他，如同十五年前他离开学校时那样。战争的负担及其带来的一切，政坛的烦劳，家室的牵挂，都从他肩上滑落了，他自觉又成了一个冒险家，像当年初次研究地图、饥渴地听旅人讲故事时一样。不过如今他有一桩顶大的好处——他有了同伴；珍妮特从未出过欧洲，同他一样急切，要把新经历的最后一滴也挤出来。
+他把要紧的介绍信暂且採下，先用上马德里大使馆任职时结识的朋友们给他的那几封。结果是这一对夫妇被领进了一个可爱、刻板的小社会的核心——那个社会对奥利法政府的漠不关心，好比死不改悔的南方种植园主之于共和党的白宫，布列塔尼保王党人之于爱丽舍宫。阿奇被接纳为马球俱乐部会员，同讨人喜欢的年轻人们对阵，那些人的衣裳和鞍盂来自伦敦，做派来自十八世纪。为他们举行了一场舞会，最流行的舞蹈，令珍妮特吃惊，竟是兰切斯舞的一种变体。他们见到落落大方的少女们，仍旧受着陪侍嫌嫌的管束；见到年轻的已婚妇人，有的慵懒多话，有的端方恋家，她们浓艳的容色中间，珍妮特淡淡的颜色就像栀子花丛中一株银莲花；见到机智的祖母们，胖得一发不可收拾；见到年迈的老绅士，鹰钩鼻像猛禽的喙。这是个安逸的社会，有着小小贵族集团那种稳当的教养，但它不知道樊篱之外还有世界，对左邻右舍也全无兴趣。
+他们还稍稍进了些商界圈子，奥利法的和外国的都有——航运公司、贸易公司和大外国银行的代表们。这也是个愉快的世界，和气而兴旺。这里政治谈得多，但谈的是生意人的政治。人们对现政府怀着敬意谈起，却不甚了了；它运转良好，维持国家偿付能力，让买卖太太平平。
+
+===Original===
+
+Politicians were a class by themselves, a dubious class, though it was believed that the present lot were honest. But they met none of the Copper people. These seemed to form an oligarchy apart, and were mentioned respectfully but distantly. When Archie asked about the Gran Seco he was only given statistics of output and an encomium on its efficiency. Of its President the commercial world of Olifa spoke as an ordinary automobile-manufacturer might speak of Henry Ford, as one who was a law to himself, an object to admire, but not to emulate.
+“This is a queer place,” Archie told Janet. “It seems to have two Governors﻿—the Castor fellow and the President﻿—and the ordinary man don’t seem to know or care much about either. It’s about time we started out for the Gran Seco.”
+But when Don Alejandro was approached on the matter he had to explain with many apologies that their permits had not arrived. There was some inconceivably foolish hitch, which he had not yet tracked down.
+“But the American troupe got through straight away,” Archie complained. “They left a week ago.”
+“I know. That is a way Americans have. Perhaps in your case the difficulty is Mr. Wilbur. Officiously and quite unnecessarily he interested himself in getting your passes, so he said﻿—and he may have exhausted his purchase in franking his countrymen through and raised a prejudice. As I have told you, his nation is not loved by our Government.”
+Don Alejandro went on to explain that the delay could only be a matter of days. “Meantime, why not visit my cousin at Veiro? There you must go some time, and this hiatus gives you the chance.”
+So to Veiro they went﻿—fifty miles by train and twenty by motorcar along a superb concrete highway, which suddenly gave out four miles from the house, so that the journey was completed by a sandy track over primeval prairie. They arrived just at sunset, when the place swam in a clear coppery gold. The house was low and white and seemed to cover acres, with its adobe outbuildings, its great corrals for the cattle, and its trim red-roofed stables built on the English model. The palms of the coast had been left behind, and at this elevation the tropics had faded from the landscape. The garden was ablaze with coverts of hibiscus and plots of scarlet zinnias among the rough lawns, and the windbreaks which flanked it were of acacias and walnuts.
+
+===Chinese===
+
+政治家们自成一类，是可疑的一类，尽管据说眼下这一批还算诚实。可铜业那班人他们一个也没遇到。那些人俨然自成一派的寡头，被提起时恭敬而疏远。阿奇问起大旱原，人家只给他产量的统计数字，再夸赞一通它的高效率。至于它的总裁，奥利法商界谈起他来，就像一个普通汽车制造商谈起亨利·福特，说他是自有一套法则的人，是可以钦佩、却不可效法的对象。
+“这地方古怪，”阿奇对珍妮特说，“它好像有两个当家人——那个卡斯特，还有总裁——普通人似乎对哪一位都不大知道，也不大理会。咱们该动身去大旱原了。”
+可是一提这事，堂阿莱汉德罗只好连声道歉地解释，他们的通行证还没下来。出了点说不通的荒唐岔子，他还没查到症结所在。
+“可那伙美国人一路畅通无阻，”阿奇抱怨道，“他们一星期前就走了。”
+“我知道。美国人就有这个办法。或许您这桩的难处是威尔伯先生。他越俎代庖、全无必要地插手给您办证——他自己这么说——也许他把垫的交情都用在给自己同胞盖戳放行上，反倒惹出了成见。我跟您说过，他的国家不受我们政府待见。”
+堂阿莱汉德罗接着解释，耽搁不过几天的事。“这期间，何不去看看我在维罗的表兄？那地方你们早晚要去，这段空当正好给你机会。”
+于是他们去了维罗——五十英里火车，二十英里汽车，走一条堂皇的混凝土公路，可这公路在离宅子四英里处戞然而止，剩下的一段只得走原始草原上的沙径。他们到达时恰是日落，整片地方浸在清亮的铜金色里。宅子低而白，连同土坯的杂屋、圈牛的大畜栏、英式格局的红顶马厩，占地似有数英亩。海岸的棕榈已落在身后，在这样的海拔，热带气象已从风景中褪尽。园子里粗放的草坪间，一丛丛扶桑和一方方猩红的百日菊烧得正旺，园子两侧的防风林是金合欢和胡桃。
+
+===Original===
+
+A big irrigation dam to the right caught the last rays of the sun, and beyond it the tender green of the alfalfa fields seemed a continuation of its waters. Far to the east, above the lifting savannahs, was a saw-like edge of tenuous white mountains which seemed to hang in the central heavens. There was a succession of thin spires now picked out with gold and rose. Archie asked their name.
+“Los Doce Apóstolas﻿—the Twelve Apostles,” said the driver, and rattled off a list of uncouth syllables.
+Don Mario Sanfuentes, the cousin of Don Alejandro, was small, spare, and blue-jowled, with the figure of a groom and the profound solemnity of the man who lives with horses. His wife was dead and his ranch and stables were to him both family and profession. He greeted his visitors with the grave courtesy of manner which needs no words to emphasise it. Their rooms were wide chambers with scrubbed wooden floors and windows looking across a broad verandah to a hundred miles of space, as bare and fresh as a convent dormitory. They had their meals in a dining-room which contained the remnants of the Sanfuentes heirlooms﻿—cabinets of lacquer and tortoiseshell, a Murillo which had been an altarpiece in one of the forgotten churches of the Conquistadors, fantastic tapestries now faded into a mellow confusion, an Italian triptych of carved ivory, and a great galleon of tarnished silver. But they sat mostly in Don Mario’s own room, where in the evenings a wood fire was lit in the wide fireplace﻿—a room where every table was littered with books and papers and cigar-boxes and quirts and crops and spurs, and from the walls looked down the delicate heads of those descendants of the Darley Arab, the Byerley Turk, and the Godolphin Barb whose fame has gone abroad wherever men love horses.
+By day Archie and Janet rode with their host about his estate, examined his young stock, and tried out promising colts on the gallops, where by assiduous care a better turf had been got than in the ordinary savannah. At every meal the talk was of horses, but at night, when the fire was lit, Don Mario from the depths of his well-rubbed armchair would speak at large of the land.
+
+===Chinese===
+
+右边一道大灌溉坝接住了落日的最后余晖，坝外苜蓿田的嫩绿仿佛是它水面的延续。远在东方，在渐渐升起的草原之上，横着一线锯齿般的白色远山，纤薄得像悬在中天。一列细瘦的尖峰，此刻被金色和玫瑰色描出。阿奇问它们的名字。
+“洛斯·多塞·阿波斯托莱斯——十二使徒。”司机说着，滚出一串拗口的音节。
+堂阿莱汉德罗的表兄堂马里奥·桑富恩特斯，个子矮小精瘦，下巴青青的，身量像个马夫，神情却带着与马为生之人深沉的庄严。他妻子已故，牧场和马厩于他既是家，又是事业。他以一种无须言语强调的郑重礼数迎接客人。他们的房间是宽敞的屋子，擦洗过的木地板，窗外越过一道宽阔的游廊，直望到一百英里的空阔，光秃新鲜得像修道院的宿舍。他们在饭厅用膳，厅里存着桑富恩特斯家传的残余——漆器和玳瑁镶嵌的橱柜，一幅穆里略，从前是征服者某座被遗忘教堂里的祭坛画，几幅花纹诡奇的挂毯，如今褪成一团温润的斑斓，一座雕花的象牙意大利三联画，还有一艘乌银打造的大帆船。但他们多半坐在堂马里奥自己的房间里，晚上宽大的壁炉里燃起柴火——那屋里每张桌上都堆着书报、雪茄盒、短马鞭、马鞭和马刺，墙上俯视着达利阿拉伯、拜耶利土耳其和戈多尔芬巴布那些子孙们秀美的头颅，凡有人爱马的地方，它们的声名便传到了那里。
+白天，阿奇和珍妮特随主人骑马巡视庄园，看他的幼畜，在跑马道上试骑有出息的驹子——那里经精心养护，草皮比寻常草原好得多。每顿饭谈的都是马，可一到夜里炉火点起，堂马里奥便从他擦得油亮的扶手椅深处，放开谈这片土地。
+
+===Original===
+
+In modern Olifa he had little interest, but he told of the diversions of his youth﻿—his pack of foxhounds which had to be so constantly renewed from England that he gave up the game in despair, tiger hunting in the forest country, punitive expeditions against Indian horse-thieves from the hills. The time passed in a delicious calm: a combination, said Janet, of Newmarket and Scotland. And then on the last day of their stay came another visitor.
+“I cannot tell you about this country,” Don Mario said, “for I am an old horse-breeder who lives apart. But I have bidden young Luis de Marzaniga to sleep the night. His mother was cousin to the husband of my great-aunt’s niece. Luis has travelled abroad and seen the world, but especially he has travelled in Olifa. No. He is no politician, nor is he engaged in business. He is like me﻿—what you call a country gentleman. But he has youth and inquisitiveness, both of which I have long since lost.”
+So, when the Roylances, having bathed and changed after a long ride in the sun, came down to dinner, they found a strange young man awaiting them. Don Mario’s evening garb had been a little like that of a deaf-mute at a funeral, but this young man wore the trimmest of dinner-jackets and the neatest of patent-leather shoes. His hair was as fair as Archie’s; but some colouring in his skin had made him sunburn not to Archie’s brick-red but to a rich golden-brown. His eyes were brown, and the large expanse of white in them was the only foreign thing in his appearance. Otherwise he looked like a young English cavalry subaltern, whose duties permitted him to hunt three days a week.
+Dinner that evening was a cheerful meal. Don Luis chaffed his distant kinsman, with whom he was obviously in high favour, and Don Mario expanded in silent laughter. All spoke English﻿—Don Mario very correct and stilted, Don Luis nobly ungrammatical but notably idiomatic. To Janet’s questions he replied that his education had been chiefly in Olifa, but that he had visited Europe seven times, and during the last six months of the War had had a commission in the French Air Force. He had only just returned from Paris.
+The mention of flying woke up Archie, and for a little the room hummed with technicalities. Archie inquired concerning the Olifa Air Force, and was told that it was efficient but small﻿—not more than five squadrons.
+
+===Chinese===
+
+对现代的奥利法他没多大兴致，他讲的是他年轻时的消遣——他的猎狐犬，因为得不断从英国补充，害他绝望地放弃了这门营生；森林地带的猎虎；对下山盗马的印第安马贼的讨伐。日子在美妙的宁静中过去：照珍妮特的说法，是纽马克特和苏格兰的合璧。随后，在他们逗留的最后一天，来了另一位客人。
+“这个国家我给你们讲不出什么，”堂马里奥说，“我是个离群索居的老马贩子。可我邀了年轻的路易斯·德·马尔萨尼加来过夜。他母亲是我姑婆侄女的丈夫的表妹。路易斯出洋见过世面，尤其把奥利法国内走遍了。不，他不是政客，也不经商。他同我一样——是你们所说的乡绅。可他有青春，有好奇心，这两样我早就没有了。”
+于是，罗伊兰斯夫妇在烈日下长途骑乘、沐浴更衣之后下楼用晚餐时，发现一个陌生的青年在等他们。堂马里奥的晚装有点像葬礼上的聋哑人，这位青年却穿着最挺括的晚餐上衣和最光洁的漆皮鞋。他的头发同阿奇的一样金黄；可他皮肤里的某种成分，让他晒出来的不是阿奇那种砖红，而是浓郁的金褐。他眼睛是棕色的，大片的眼白是他相貌中唯一的外邦东西。此外，他看上去就像一个年轻的英国骑兵少尉，职责之余，一周还能打三天猎。
+那晚的晚餐吃得热闹。堂路易斯打趣他这位远亲——显然极得老人欢心——堂马里奥无声地笑开了怀。人人都说英语——堂马里奥说得端整而拘谨，堂路易斯错得堂皇，成语却地道。对珍妮特的问话，他答道，他受教育主要在奥利法，但游历过欧洲七次，大战最后六个月里在法国空军服役，得过委任。他刚从巴黎回来。
+一提到飞行，阿奇就来了精神，一时间满屋嗡嗡地响着行话。阿奇问起奥利法空军，得到的答复是精干但规模小——不超过五个中队。
+
+===Original===
+
+The Olifero did not take readily to the air, and the pilots were mostly foreigners﻿—Germans who had found their career cut short at home, and, Don Luis thought, one or two Russians. “It is like all our army,” he said, “a little force of expert mercenaries. Olifa needs no army. In the future she will fight her battles with gold.”
+Don Luis was very ready to talk. He answered Archie’s many questions on sport with enthusiasm, and drew sketch-maps to illustrate the lie of the land. As to politics, he had not Don Mario’s apathy. He was ready with amusing portraits of Olifa’s statesmen and with cogent summaries of policy. He was also a humorist, and had a repertoire of tales. But he was a discreet young man, and ventured no opinion of his own. He was neither reactionary nor progressive, only an interested spectator.
+On the Gran Seco he was highly informing. He described the nature of the copper deposits, and the new processes which had reduced costs and made it the Golconda of Olifa. Castor he knew only by sight. “We of Olifa do not meet him, but we worship him from afar. He is the god who dwells in the sanctuary.”
+“The American Consul thought there might be trouble some day. The mine-labourers are rather a savage lot, aren’t they?”
+Don Luis laughed.
+“I think the wish may be﻿—how you say?﻿—mother to the thought. Señor Wilbur does not love the Gran Seco. No doubt it is a difficult place, but Señor Castor is beyond doubt a Napoleon and flourishes on difficulties. It will be all right.”
+“Why does he keep the place so tightly shut? We have been waiting a fortnight for a permit to enter.”
+“So! Then there must be some foolish mistake of clerks. Señor Castor is not likely to be uncivil﻿—least of all to a charming lady and to a member of the English Parliament. He is a lover of Europe.”
+Don Luis had many questions to ask in turn, and it slowly dawned upon one of his hearers that this candid and friendly young man was taking in more than he gave out. Archie was drawn to speak of his own past﻿—his eastern travels, his experiences in the War, even of his friends, who could mean nothing to a South American who had only once been in England. He found himself quoting Sandy Arbuthnot by name, as if he had been in his club at home.
+“I beg your pardon,” he said confusedly. “You can’t be interested in my yarning about people you never heard of.”
+“But I am deeply interested.
+
+===Chinese===
+
+奥利法人不大上得了天，飞行员多是外国人——在本国断了前程的德国人，堂路易斯想，还有一两个俄国人。“我们的军队全都这样，”他说，“一小支职业雇佣兵。奥利法用不着军队。将来她打仗，用金子打。”
+堂路易斯非常健谈。他热忱地回答阿奇许多关于运动的问题，还画草图说明地势。说到政治，他没有堂马里奥那份冷漠。他随口能给奥利法的政治家们画像，风趣而传神，对政策的概括也鞭辟入里。他还是个幽默家，肚子里存着一堆段子。但他是个谨慎的青年，从不妄下己见。他不保守，也不激进，只是个兴致勃勃的看客。
+谈到大旱原，他极有见地。他讲了铜矿藏的性质，讲了那些压低成本、使它成为奥利法戈尔康达宝山的新工艺。卡斯特他只是见过。“我们奥利法人见不着他，只能在远处拜他。他是住在圣所里的神。”
+“美国领事觉得总有一天会出乱子。矿上的劳工是相当野蛮的一伙，不是么？”
+堂路易斯笑了。
+“我看那是愿望——你们英语怎么说来着？——生出了念头。威尔伯先生不喜欢大旱原。那无疑是个难缠的地方，可卡斯特先生毋庸置疑是位拿破仑，越是困难越精神。不会出事的。”
+“他为什么把那地方关得那么死？我们等通行证等了半个月了。”
+“瞧！那一定是哪个文书犯了蠢。卡斯特先生不至于失礼——尤其对一位迷人的夫人、一位英国议员。他是个热爱欧洲的人。”
+堂路易斯反过来也有许多问题要问，听的人这才渐渐明白，这个坦率友好的青年，收进去的比吐出来的多。阿奇被引着讲起了自己的过去——东方的游历，战争中的经历，甚至讲起他的朋友们，其实那些人对一个只去过一次英国的南美人毫无意义。他发觉自己提名道姓地引用起桑迪·阿巴思诺特来，仿佛坐在伦敦自己的俱乐部里。
+“恕我失言，”他赦然说，“我絮叨这些您从没听说过的人，您不会感兴趣的。”
+“可我极感兴趣。
+
+===Original===
+
+Your friend is a wise man. How do you call him﻿—Arbuttnot?”
+“He was Sandy Arbuthnot, but his father is dead and he is Lord Clanroyden now.”
+“A lord! Clan‑roy‑den. *Por dios!* That is a strange name.”
+“Scotch,” said Archie.
+“Ah yes﻿—Scotch. That is your Highlands? Your Gran Seco? This Lord Clay-roy-den, he is in Scotland?”
+“I’m blessed if I know where he is at the moment. He’s never long off the road.”
+Janet, too, to her surprise found herself talking to this stranger as if she had known him from childhood. She described vivaciously her encounter with the Moplahs.
+“They are common as lentils in Olifa at certain seasons,” said Don Luis, “those noisy, emancipated American children. They have gone, you say, to the Gran Seco, where Americans are not loved. There may be work then for Señor Wilbur.”
+“They are really rather nice,” said Janet. “I think I have met one of them before.﻿ ﻿… Archie, I didn’t tell you, but I believe the tall girl who was with the Moplahs the first day and whom we never saw again was the Miss Dasent who came to Strathlarrig. She was some sort of relation of Mr. Blenkiron.”
+“Not really?” exclaimed the interested Archie. “That’s curious. Did you ever hear of Blenkiron, Don Luis? He died the other day﻿—American, rather a great man﻿—he was the chap I was telling you about in the Shark-Gladas affair.”
+The other shook his head. “I do not think so. But American names are so difficult that it is hard to remember. They are worse than Clan-roy-den.”
+Don Mario made it his habit to retire to rest at ten o’clock, and Janet, being very sleepy, followed soon after. Archie and Don Luis lit a final cigar, and in the smoking of it strolled into the moonlit verandah. On this side of the house the view was not broken by outbuildings, and beyond a string of paddocks the eye passed to an endless sweep of yellow savannah which faded in the distance into a golden haze. The air was fresh, and, though the night was still, cool wafts seemed to drift soundlessly down from the hidden mountains.
+“My countrymen and yours fought each other for three hundred years,” said Don Luis, “but a Spaniard and an Englishman, when they meet, usually understand each other. I presume, with your permission, on that old sympathy, and I ask you boldly what are you doing here?”
+The young man’s manner had changed from the debonair ease which had marked it at dinner.
+
+===Chinese===
+
+您的朋友是位智者。您怎么称呼他——阿巴思诺特？”
+“他从前是桑迪·阿巴思诺特，可他父亲去世了，他如今是克兰罗伊登勋爵。”
+“一位勋爵！克兰-罗伊-登。Por dios！这名字真怪。”
+“苏格兰人，”阿奇说。
+“啊，是的——苏格兰。就是你们的高地？你们的大旱原？这位克来-罗伊-登勋爵，他住在苏格兰？”
+“这一阵他在哪儿，天晓得。他从不肯在路上消停。”
+珍妮特也吃惊地发现，自己同这陌生人谈起话来，仿佛从小就认识。她绘声绘色地讲起她同那伙“莫普拉人”的遭遇。
+“到了某些季节，这种吵吵嚷嚷、解放过头了的美国孩子，在奥利法多得像扁豆，”堂路易斯说，“照你说，他们去了大旱原，那地方不待见美国人。那威尔伯先生可有事干了。”
+“他们其实挺可爱的，”珍妮特说，“我想我从前还见过其中一个。……阿奇，我没跟你说过，我相信头一天同‘莫普拉人’在一起、后来再没露面的那个高个子姑娘，就是到过斯特拉斯拉里奇的戴森特小姐。她是布伦基伦先生的什么亲戚。”
+“当真？”阿奇来了兴致。“太巧了。你听说过布伦基伦吗，堂路易斯？他前几天死了——美国人，算得上有号人物——就是我跟你讲沙克-格拉达斯那桩事时提到的那位。”
+对方摇头。“我想没有。美国人的名字实在难记。比克兰-罗伊-登还难。”
+堂马里奥照例十点就寝，珍妮特困得很，随后也去了。阿奇和堂路易斯点上最后一支雪茄，抽着抽着，踱进了月色里的游廊。宅子这一面的视野不被杂屋遮挡，越过一串围栏，目光直抵一片无边泛黄的草原，草原在远处融进金色的雾霭。空气清新，夜里虽然无风，一阵阵凉意仿佛从看不见的群山间无声地漂落下来。
+“我的同胞和你们的同胞互相打了三百年，”堂路易斯说，“可西班牙人和英国人一见面，通常彼此就懂。我冒昧倚仗这份老交情，大胆问您一句——您来这里做什么？”
+青年的神气变了，晚饭时那种潇洒随和不见了。
+
+===Original===
+
+It had become at once confidential and authoritative.
+“Fact is, I don’t know,” was Archie’s reply. “Principally, Janet and I are on a postponed honeymoon. I had a notion to pick up something about South American politics, which might be useful to me in Parliament.”
+“And you find Olifa rather barren ground?”
+“I did at first.﻿ ﻿… Now, I am not so sure.”
+“Will you let me advise you? We are both young men and have served in war. Stay a little in Olifa if you have not yet exhausted the charm of the capital, and then take your delightful lady on board the first ship and go straight home.”
+“Home? Why in the world?” Archie stared at the speaker.
+“You can go to Valparaiso and Buenos Aires if they amuse you. But get out of Olifa.”
+“But why?”
+“I cannot tell you why. I am your friend, and a friend may venture to advise without reasons.”
+“But what’s the trouble? Olifa is a great deal more peaceful than Europe. You don’t mean to say that there’s danger.﻿ ﻿…”
+“Olifa is a mask﻿—you have not seen her face. Look in front of you. You see nothing but flat pastures. But beyond you know that there are wild mountains. So I tell you that behind the flatness of Olifa there are wild things.”
+“Well, I’m blessed! D’you know, Don Luis, you are making Olifa rather attractive. You are giving me a very good reason why I should stay.”
+“But madame﻿ ﻿…”
+“I don’t know. For heaven’s sake, don’t tell her what you’re telling me, for if she gets a notion that there’s mystery abroad she won’t stop till she is up to the neck in it. But of course I can’t let her run any risks.﻿ ﻿…”
+“I do not think that you will be able to help yourself﻿—if you stay. You may be caught up in a tide which will carry you to things very different from your respectable English politics.﻿ ﻿… And these things will not be a honeymoon.”
+Archie stared at his companion’s face. The moon was very bright and the face which it revealed was grave and set.
+“You are talking in riddles,” said Archie. “I wish you would be more explicit. You tell me to get out of the country, because if I stay I may have trouble. You can hardly leave it at that, you know. What kind of trouble? Perhaps it’s the kind that Janet and I might rather fancy.”
+“That is why I warn you. You are a young man with a wife. It is easy to see that you are not the type which avoids danger. But a wife makes a difference﻿—especially such a lady as yours.
+
+===Chinese===
+
+此刻又推心置腹，又带着权威。
+“实情是，我自己也不知道，”阿奇答，“主要是珍妮特和我补一趟推迟了的蜜月。我还想捡一点南美政治的皮毛，在议会里兴许用得上。”
+“您觉得奥利法是块贫瘠的地？”
+“起初是。……现在，我拿不准了。”
+“容我进一言好么？咱们都是年轻人，都打过仗。要是都城的风味您还没尝够，就在奥利法多住些日子；然后带上您可爱的夫人，搭第一班船，径直回家去。”
+“回家？到底为什么？”阿奇瞪着说话的人。
+“您要去瓦尔帕莱索、布宜诺斯艾利斯散心，随您。但离开奥利法。”
+“可为什么？”
+“我不能告诉您为什么。我是您的朋友，朋友进言，可以不讲理由。”
+“可到底有什么麻烦？奥利法比欧洲太平得多。您总不是要说有危险。……”
+“奥利法是一副面具——您还没见过她的脸。看您眼前。您只看得见平坦的牧场。可您知道，牧场之外有荒山。所以我告诉您，奥利法的平坦背后，藏着荒野的东西。”
+“哎呀，天哪！您知道么，堂路易斯，您倒把奥利法说得动人起来了。您给了我留下来的绝好理由。”
+“可夫人。……”
+“难说。看在老天份上，别把您跟我说的这番话告诉她，她一旦起了疑，觉得外头有蹊跷，不弄到脖子深是不肯罢休的。当然，我也不能让她冒半点风险。……”
+“我看由不得您——要是您留下的话。您也许会被一股潮水卷走，卷到同您体面的英国政治大不相同的事情里去。……而这些事情可不是蜜月。”
+阿奇盯着同伴的脸。月色明亮，照出的那张脸凝重而坚决。
+“您在打哑谜，”阿奇说，“但愿您说得明白些。您叫我离开这个国家，因为留下也许有麻烦。您总不能到此为止吧。什么样的麻烦？说不定正是珍妮特和我挺喜欢的那种。”
+“这正是我警告您的缘故。您是个带着妻子的年轻人。一眼看得出，您不是躲事的人。可妻子就不同了——尤其是您这样一位夫人。
+
+===Original===
+
+You would not wish to involve her, and yet you may unwittingly, if you do not leave Olifa.”
+“Supposing I were a bachelor, what would you say?”
+Don Luis laughed. “Ah, then, I should speak otherwise. I should make of you a confidant﻿—perhaps an ally. You wish to visit the Gran Seco, but your passports are unaccountably delayed. I might offer to take you to the Gran Seco, but not by Santa Ana and the Company’s railway.”
+Archie pondered. “Everything in this country seems to turn on the Gran Seco,” he said, “and we don’t seem to be able to get there.”
+“It may be that that blunder of officialdom is doing you a service,” said Don Luis solemnly.
+“Well, I’ve no desire to go there and get tangled up in a local shindy, which I take it is what you are hinting at. I remember Mr. Wilbur said that the miners seemed to be an ugly crowd. I’m very much obliged to you, Don Luis.”
+“You will not tell anyone that I have warned you.”
+“Certainly not.﻿ ﻿… I’m rather inclined to take your advice, and tell Gedd to drop the passport business. I didn’t come here looking for trouble﻿—and, besides, there’s my wife.”
+But in this Archie was not wholly candid. He told himself that what he called a “dago revolution” had no charms for him, especially with Janet to take care of. But he realised that this phrase did not exhaust the mystery in Olifa, which had been slowly accumulating in his mind till the sense of it was like an atmosphere about him. Also he had taken a strong liking to Don Luis. The young man had a curious appeal in his alternate gaiety and gravity. There was that in him which seemed to beckon to wild and delightful things; he was such a companion as Archie a dozen years ago would have welcomed to ride with over the edge of the world. But Archie﻿—*rangé*, married, lame of one leg﻿—decided with a half-sigh that such visions and such comrades were no longer for him.
+
+===Chinese===
+
+您绝不愿牵连她，可若不离开奥利法，您也许会不知不觉地牵连她。”
+“假如我是单身汉，您会怎么说？”
+堂路易斯笑了。“啊，那样，我就换一套说法了。我会让您做我的心腹——也许做我的同道。您想去大旱原，通行证却莫名其妙地耽搁了。我本可以带您去大旱原——但走圣安娜和公司的铁路那条道不行。”
+阿奇沉吟。“这个国家的事好像全绕着大旱原转，”他说，“可我们偏偏到不了那儿。”
+“官府那个岔子，说不定正是帮了您的忙。”堂路易斯郑重地说。
+“好吧，我本也没想去卷进一场当地的小骚乱——我想您指的就是这个。记得威尔伯先生说过，矿工像是群凶悍的家伙。多谢您了，堂路易斯。”
+“您不会告诉别人是我提醒您的。”
+“当然不会。……我倒倾向于听您的劝，让格德把办证的事採下。我来这儿不是找麻烦的——再说，还有我太太呢。”
+可这话里，阿奇并不全然诚实。他对自己说，他所谓的“南欧佬革命”对他毫无吸引力，何况还要照应珍妮特。可他明白，这句话并没有穷尽奥利法的疑团，那疑团在他心里慢慢积攒，此刻已有如四周的空气。他也着实喜欢上了堂路易斯。这青年一阵欢快、一阵郑重，自有一种奇异的动人处。他身上有种东西，仿佛在向狂野而快活的事情招手；他是那样一个伴侣，十二年前阿奇会欢天喜地同他并辔骑到世界的边缘。可是阿奇——安分了，结了婚，一条腿还瘸——半叹了口气，认定这样的憧憬、这样的伙伴，已不再属于他。
+
+### V / 五
+===Original===
+
+On their return to the city they were met by an incensed Don Alejandro. Not only had the permits for the Gran Seco not arrived, they had been definitely refused. It was not the work of the Government﻿—this he had ascertained from his second cousin, the Minister for External Affairs. The refusal came from the Company itself, and Don Alejandro was positive that it was due to the interference of the American Consul. No doubt Wilbur had meant well, but apparently he had pressed the request so that the Company had assumed that he was its principal sponsor, and had naturally refused, since they thought they had done enough for his unpopular country by permitting the entrance of the party from the *Corinna*. There was no doubt about it. Don Alejandro had heard from a friend who was deep in the Company’s affairs that Wilbur was the cause of the refusal.
+To Janet’s surprise Archie seemed rather relieved than otherwise. “Just as well, perhaps,” he said. “We should probably have got fever or something, and we didn’t come six thousand miles to look at a mining district. We have plenty of them at home.”
+He had not told Janet of Don Luis’s warning, but he had brooded over it, and with his separation from the giver its good sense seemed to grow more convincing. Why on earth should Janet and he waste time in visiting a dusty plateau, even though it was the source of Olifa’s prosperity and might have importance in Olifa’s future politics? He would learn little in a hurried tour, and it wasn’t his line to pick up gossip and go home and raise a racket in Parliament about Gran Seco atrocities.﻿ ﻿… They would go south to Cardanio and Alcorta, and might make a short trip into the mountains. The Twelve Apostles would bear inspection from closer quarters.﻿ ﻿… After that they would go home by Panama, and perhaps visit Jamaica. His mother’s family had once owned big plantations there, established by an ancestor who had left the country hurriedly after Culloden.
+So they fell back upon Olifa society, and Archie played polo daily at the club, and they gave a dinner at the hotel; and were just preparing to set out for Cardanio, when they were bidden to luncheon by no less a person than the President. A superb card of invitation, surmounted by the Olifa arms in gold, gave Archie the title of “Right Honourable,” and designed Janet as the “Honourable Lady A. Roylance.”
+
+===Chinese===
+
+他们回到城里，迎头碰上怒气冲冲的堂阿莱汉德罗。不但大旱原的通行证没批下来，还被正式回绝了。这不是政府的作为——这一点他从他的远房表弟外务部长那里查明白了。回绝出自公司本身，而且堂阿莱汉德罗断定，是美国领事插手的结果。威尔伯无疑出于好意，可他显然催得太紧，让公司认定他是这桩请求的主保人，自然一口回绝，因为放“科琳娜”号那伙人入境，他们觉得对这个不受欢迎的国家已经仁至义尽了。这不会有错。堂阿莱汉德罗从一位深涉公司事务的朋友处听得风声，回绝正是威尔伯招的。
+令珍妮特吃惊的是，阿奇听了反倒像是松了口气。“也许这样正好，”他说，“去了八成要染上热病什么的，我们大老远跑了六千英里，可不是来看矿区的。矿区家里有的是。”
+他没有把堂路易斯的警告告诉珍妮特，只是一直在心里掂量，同进言的人一分开，那警告的见识倒显得愈发可信。珍妮特和他究竟何苦浪费工夫，去逛一片灰扑扑的高原呢，哪怕它是奥利法富庶的源头，在奥利法未来的政治里兴许举足轻重？走马观花看一圈学不到什么，四处打探小道消息、回国后在议会里为大旱原的暴行大吵大嚷，也不是他的路数。……他们南下卡达尼奥和阿尔科塔去，或者进山小小一游。十二使徒峰值得凑近观瞻一番。……之后取道巴拿马回国，兴许顺路再去牙买加。他母亲的家族从前在那里拥过大片种植园，是一位祖先创建的——那位祖先在卡洛登之战后仓皇逃离了苏格兰。
+于是他们退回奥利法的社交圈，阿奇天天在俱乐部打马球，还在饭店回请了一顿晚餐；正要动身去卡达尼奥，忽然接到宴请——请他们午宴的，不是别人，正是总统。一张华贵的请柬，顶头烫金印着奥利法国徽，称阿奇为“非常尊敬的”，称珍妮特为“尊敬的A·罗伊兰斯夫人”。
+
+===Original===
+
+Archie consulted Don Alejandro as to his garments, and was informed that the manners of Olifa were English and that they might both wear what they pleased. So Janet and he appeared at the President’s mansion in their ordinary clothes, to find most of the men in evening dress with ribbons and stars, and all the women in Paris hats and what looked like wedding gowns. Janet promptly had a fit of giggles, and it was a flushed and embarrassed pair who made their bow to the heavy, sallow, bull-necked *Excelentísimo*.
+The day was hot, the place where they sat was as heavily upholstered as a Victorian dining-room, and the conversation had the languor of a ceremonial banquet. Janet, as the guest of honour, sat on the President’s right hand, while Archie at the other end was sandwiched between a voluminous elderly woman who was the President’s wife and a sleepy Frenchwoman whose husband was Don Alejandro’s kinsman. His head had been confused by many introductions, but he had made out that kinsman, a Sanfuentes of the younger branch, and a tall man with a forked beard who was Aribia, the Minister of Finance. There was a vacant chair on Janet’s right side.
+The meal seemed interminable. The food was pretentiously good, and the guests seemed to have been starved for days, for they refused none of the dishes. Sweet champagne was served, and the Olifa Tokay, but when Archie, greatly daring, asked for a whisky-and-soda, it was brought him, and to his surprise was prewar whisky. There seemed to be about twenty footmen, all in knee-breeches, mestizos who in their gaudy liveries had an air of comic opera. Archie tried his bad Spanish on his two ladies, and, having exhausted the beauties and greatness of Olifa, the distress of Europe, their families, and his visit to Veiro, was hard put to it for topics. Señora Sanfuentes received every mention of Don Alejandro with a shrug and a giggle, Madame la Présidente did not appear to have heard of him.
+Suddenly there was a movement in the company. Someone had entered and taken the vacant chair by Janet’s side. The light in the room was very dim, and Archie saw only a tall figure, to greet whom the President and the other men rose and bowed. The man, whoever he was, was not in evening dress. Later, he saw Janet’s fair head inclined towards him, and from the vivacity of her manner she seemed to be finding interest in the new guest.
+
+===Chinese===
+
+关于穿什么，阿奇请教了堂阿莱汉德罗，得到的答复是：奥利法的规矩是英国式的，两位尽可随意。于是珍妮特和他穿着平常衣裳到了总统官邸，却发现男宾多半身着礼服、佩戴绶带星章，女宾个个戴巴黎帽、穿得像婚礼礼服。珍妮特顿时咯咯笑出声来，两人红着脸、窘迫地向那位体重沉甸甸、面色蜡黄、脖颈粗壮的总统阁下行礼。
+那天很热，落座的地方装璜厚重得像维多利亚时代的餐室，谈话带着典礼宴会特有的倦怠。珍妮特是主宾，坐在总统右手，阿奇在另一头，被夹在总统夫人——一位丰肥的老妇——和一位睡眼惺忪的法国太太中间，后者的丈夫是堂阿莱汉德罗的亲戚。一连串的引见把他头都搅昏了，但他听明白了两件事：那位亲戚，是桑富恩特斯小支的一位；还有个留着山羊胡的高个子，是财政部长阿里比亚。珍妮特右手边空着一把椅子。
+这顿饭似无尽头。菜肴排场地道，宾客们像饿了几天，道道菜来者不拒。席上备有甜香槟和奥利法托卡伊，阿奇大着胆子要威士忌苏打，居然端了上来，而且令他吃惊，是战前的威士忌。侍者约有二十名，一概短裤套袜，混血的，穿着艳丽的号衣，颇有喜歌剧的气派。阿奇对左右两位夫人操起他蹩脚的西班牙语，把奥利法的美好与伟大、欧洲的困厄、各自的家世、维罗之行都谈完了，一时找不着话了。桑富恩特斯夫人每提堂阿莱汉德罗必耸肩而咯咯，总统夫人则似乎压根没听说过他。
+席间忽然起了一阵骚动。有人进来，在珍妮特身旁的空位上落了座。屋里灯光昏暗，阿奇只看见一个高大的身影，总统和众男宾都起身向他鞠躬。这人不管是谁，没穿礼服。随后他看见珍妮特淡色的头朝那人倾过去，从她活泼的神气看，新来的客人让她觉得有趣。
+
+===Original===
+
+At last, with a marvellous course of fruits and sweetmeats, the meal came to an end. The hostess rose heavily and led the ladies from the room, and the men moved up to a semicircle round their host. Room was made for Archie next to the President, and beyond that impressive figure sat the late arrival. With a thrill he recognised the man he had seen the first day leaving the office in the Avenida, the great Señor Castor, the Gobernador of the province of the Gran Seco and the head of the Company.
+Huge cigars had been provided, but the Gobernador had refused them, and, after asking his host’s permission, had lit a short briar pipe. It was some minutes before the President formally introduced them, being himself engaged in a whispered conversation, so Archie had the opportunity to study the great man’s features. Seen at close quarters they were not less impressive than in the fleeting view in the Avenida. The brow was broad and high, and had the heavy frontal development above the eyebrows which Archie had been told betokened mathematical genius. The complexion was pale, but clear and healthy; the nose short and finely formed, and springing from the forehead like the prow of a ship. The mouth was hidden by the beard, but it might be guessed that the lips were full. The eyes were the compelling feature. They were large and grey and set rather wide apart, and, though narrow-lidded, gave their possessor an air of steady, competent watchfulness. There was thought in them, and masterfulness, but no hint of passion, only a calm, all-embracing intelligence. Among the beady opaque eyes around him, this man’s were like pools of living light contrasted with scummed morasses. The face was grave and composed, but when Archie’s name was spoken it broke into a curiously pleasant smile.
+The Gobernador of the Gran Seco addressed him in flawless English. He inquired after his journey, spoke of the pleasure with which he had made Janet’s acquaintance, and, on being informed by the President that Archie was a member of the British Legislature, asked one or two shrewd questions about current British politics. In five minutes’ talk across the table he seemed to take soundings of Archie’s mind, and elicited his special interests. He even detected his love of birds, and had something to say of the need for a sound ornithologist to investigate certain of the mountain areas.
+
+===Chinese===
+
+最后，随着一道精美的果品甜点，饭总算吃完了。女主人沉重地起身，领着女宾离席，男宾们挪过去，在主人面前围成半圆。给阿奇让出了总统身边的位子，而在那位气派逼人的身影另一侧坐着的，正是迟来的客人。他心头一磒，认出了第一天在阿维尼达大街上看见从写字楼里出来的那个人——了不起的卡斯特先生，大旱原省的总督，公司的首脑。
+席上备好了粗大的雪茄，总督却辞了，征得主人允许后，点起一支短短的石楠木烟斗。总统正忙着同人咬耳朵，隔了好几分钟才正式引见，阿奇因而得了机会端详这位大人物的面容。近看并不逊于阿维尼达大街上那惊鸿一瞥。额头宽阔高耸，眉骨上方隆起厚重的额部——人家告诉过阿奇，那是数学天才的标志。脸色苍白，却明净健康；鼻子短而秀挺，从眉心探出，像船的艏柱。嘴被胡须遮着，但可以想见唇是丰厚的。眼睛最有摄人的力量。那双眼睛大而灰，长得稍开，眼睑虽窄，却给主人添上一副沉稳干练的守望神气。眼里有思想，有专断，却无半点情热的痕迹，只有一片平静的、包罗万象的智慧。在四周那些豆子般浑浊的眼睛中间，这双眼睛好比活水潭对着生了浮渣的死泽。那张脸庄重沉着，可一提到阿奇的名字，忽然绽出一个出奇愉快的微笑。
+大旱原的总督用无懈可击的英语同他交谈。他询问旅途情形，说起与珍妮特结识的愉快，又听总统讲阿奇是英国立法议会议员，便就当前的英国政治问了一两个犀利的问题。隔着桌子谈了五分钟，他仿佛已把阿奇的心思探了底，摸出了他特别的兴味，甚至察觉了他对鸟类的爱好，还谈了几句山区亟需一位可靠的鸟类学家去考察一番。
+
+===Original===
+
+Archie had a feeling that this astonishing man, if he had been told that his hobby was marine zoology or Coptic antiquities, would have talked about it with the same intimate intelligence.
+“You will visit us, I hope, in our little mountain kingdom. Perhaps you have heard of our Gran Seco?”
+“I’ve heard about nothing else. But there’s a hitch somewhere, and I’ve been told that we can’t get passports for the present.”
+The Gobernador frowned.
+“What incomprehensible folly! That is a matter which shall at once be set right. I cannot think how the mistake has arisen. Your hotel? The Constitución? Permits shall be sent round to you this afternoon, and you have only to fix the day of your journey and we shall make all arrangements. What must you think of us, Sir Archibald? Believe me, we are not accustomed to treat distinguished strangers with impoliteness.”
+The manner of the Gobernador was so open and friendly that Archie’s distaste for the Gran Seco and his memory of Don Luis’s talk straightway vanished. The President observed that in old days the Gran Seco had been a closed country, and that, as Sir Archibald would realise, it could not be thrown open in a day.
+“I am positive Sir Archibald will understand,” said the Gobernador. “We have established, as it were, a Sheffield and a Birmingham in a rude hill-country, and we must limit our administrative problems. The sixteenth century and the twentieth can coexist only if the latter is given in small doses. Slowly they will harmonise﻿—but slowly. You have the same problem in your India. I understand that you do not permit tourists, however well accredited, even to enter some of the hill-states.”
+“That’s true,” said Archie. “When I was there, they wouldn’t let me put a foot across the Nepal border.”
+“Also we are a big business, with our secrets, and we cannot have agents of our rivals prowling about the place, which is, so to speak, all one workshop. But we welcome visitors who recognise our difficulties and submit to our modest rules.”
+“It is the Yanquis who give trouble,” said the President darkly.
+The Gobernador laughed. “Some Yanquis. I do not share his Excellency’s distrust of the whole of that great nation. The bright special correspondent on the lookout for a ‘scoop’ is the most dangerous of created things. But we welcome the reasonable journalist.
+
+===Chinese===
+
+阿奇有个感觉：这位惊人的先生，倘若听说他的癖好是海洋动物学或科普特古物，也照样会谈得头头是道。
+“希望两位到我们小小的山中王国来作客。也许您已经听说过我们的大旱原？”
+“别的没听说，尽听说它了。可不知哪儿卡了壳，人家告诉我，眼下办不下通行证。”
+总督皱起眉头。
+“何等不可理喻的蠢事！这件事立刻纠正。我想不出怎么会出这样的差错。您下榻的饭店？宪法饭店？今天下午许可就给您送到，您只消定下动身的日子，一切由我们安排。您该怎么想我们呢，阿奇博尔德爵士？请相信，我们惯于礼遇杰出的外客，从不敢怠慢。”
+总督的态度如此坦率友好，阿奇对大旱原的嫌恶、对堂路易斯那番话的记忆，登时烟消云散。总统说，从前大旱原是个封闭之地，阿奇博尔德爵士想必明白，它无法一日之间洞开。
+“我确信阿奇博尔德爵士会理解，”总督说，“我们等于是在一片粗粝的山区建起了一座谢菲尔德、一座伯明翰，行政难题不能不加限制。十六世纪和二十世纪要并存，只有让后者小剂小剂地给药才行。慢慢地它们自会调和——但要慢慢。你们的印度就有同样的问题。据我了解，游客再怎么身家清白，你们也不许他们踏进某些山邦一步。”
+“不假，”阿奇说，“我在那时，连尼泊尔边境都不许我跨过一只脚。”
+“同时我们也是一桩大生意，有自己的机密，不能容对手的探子在这地方转悠——这地方可以说就是一座整炉的车间。但来客若体谅我们的难处、遵从我们适度的规矩，我们是欢迎的。”
+“惹麻烦的是美国佬，”总统阴沉沉地说。
+总督笑了。“有些美国佬。我不像总统阁下那样不信任那整个伟大民族。专候‘独家新闻’的亮眼的特派记者，是造物中最危险的东西。但讲道理的记者，我们是欢迎的。
+
+===Original===
+
+You may have read a series of articles on Olifa in the *Saturday Evening Post*. There you had the Gran Seco accurately portrayed with our full assent. Yet on the whole it is not the journalist who perplexes us most. It is the Yanqui tripper on a circular tour. We cannot have them making drunken fools of themselves in a place where the prestige of the white man is his only security.”
+“There was an American party at the hotel,” said Archie. “Noisy young devils from a yacht. I think they went up to the Gran Seco a week ago.”
+The Gobernador shrugged his shoulders.
+“We do not antagonise the great, we who are business men. But those young people will not be given the privileges which await you, Sir Archibald.”
+Archie felt as if he were being treated with especial frankness and friendliness, and his susceptible soul was in a pleasant glow. Then the conversation became general, and he had leisure to observe the company. The Gobernador said little, the Olifero statesmen much, but it seemed to Archie that they all talked under his eye and for his approbation. After an argument there came a hush, as if they deferred to him for the ultimate word. But he scarcely spoke. He sat silent, watchful, now and then smiling tolerantly. Once only he intervened. The Minister of Finance was discoursing on some aspect of the policy of the United States, and his comments were caustic. The Gobernador looked across at Archie and spoke in English.
+“Yanquis are unpopular in England?” he asked.
+“No. I shouldn’t say that. Americans are popular with us, as they always have been. You see, we get the best of them. But the abstract thing, America, is unpopular. She always seems to have a rather left-handed Government.”
+A spark seemed to kindle in the other’s eye.
+“That is right. No section of humanity deserves blame. It is governments, not peoples, that offend.”
+Then the spark died out.
+---
+As Janet and Archie walked back to the hotel they spoke of the luncheon party. They had taken the road through the old town, and were in the marketplace among the stalls.
+“That man Castor doesn’t belong here,” said Archie. “He has nothing in common with those bland Oliferos. He’s nearer to that lot,” and he pointed to a group of Indians in shaggy ponchos squatted by the fountain.
+“He is one of the most extraordinary people I ever met,” said Janet. “Can you guess what he talked to me about?
+
+===Chinese===
+
+您也许读过《星期六晚邮报》上那组关于奥利法的文章。那里的描写是经我们首肯的，大旱原写得一点不差。不过总的说来，最让我们为难的还不是记者，而是周游列国的美国佬游客。我们不能让他们在一个地方喝得烂醉、丑态百出——在那地方，白人的体面是他唯一的安全。”
+“饭店里就住过一伙美国人，”阿奇说，“游艇上下来的吵吵嚷嚷的小鬼。一个星期前上大旱原去了，我想。”
+总督耸耸肩。
+“我们是生意人，不得罪巨头。可那帮年轻人享受不到恭候您的种种优待，阿奇博尔德爵士。”
+阿奇觉得人家待自己格外坦率亲热，他这颗易感的心暖洋洋的。随后谈话散开了，他得了闲工夫观察满座的人。总督说得少，奥利法的政治家们说得多，可阿奇觉得，他们全在他眼皮底下说话，说给他听、讨他认可。一场争执之后便是一阵肃静，仿佛都在等他一锤定音。他却几乎不开口，只静坐着，观察着，不时宽容地一笑。只有一回他插了话。财政部长正就美国的某项政策大发议论，言辞刻毒。总督望过阿奇这边，改说英语。
+“美国佬在英国不受欢迎？”他问。
+“不，我不这么说。美国人在我们那儿得人心，一向如此。您知道，我们见到的是他们最好的一面。可美国这个抽象的东西，不得人心。她那政府总像有点不上正道。”
+对方眼里仿佛燃起一点火星。
+“这就对了。人类中没有任何一部分该受责难。作祟的是政府，不是人民。”
+随后火星熄了。
+---
+珍妮特和阿奇步行回饭店，一路谈着这场午宴。他们走的是老城那条路，正到集市，夹在摊贩中间。
+“卡斯特那人不属于这里，”阿奇说，“他同这些温吞的奥利法人没有共通之处。倒同那一伙近些。”他指指喷泉边一堆披着粗毛篷蹲坐的印第安人。
+“他是我平生遇到的最不可思议的人之一，”珍妮特说，“你能猜到他同我谈了什么？
+
+===Original===
+
+Ossian﻿—Papa’s bête noire, you know﻿—Lord Balfour, and Marcel Proust! And I believe he could have talked just as well about clothes and Paris models.”
+“I never in my life got so strong an impression of all-round competence.﻿ ﻿… I like him, too. I think he’s a good fellow. Don’t you?”
+“I’m not so sure,” said Janet. “I should like to see him clean-shaven. I’ve an idea that the mouth under that beard of his might be horribly cruel.”
+
+===Chinese===
+
+崤相——爸爸的眼中钉，你知道的——贝尔福勋爵，还有马塞尔·普鲁斯特！而且我相信，他谈衣裳和巴黎时装也一样在行。”
+“我这辈子从没得到过这么强烈的印象：一个人样样精通。……我也喜欢他。我看他是条好汉。你说呢？”
+“我说不准，”珍妮特说，“我想看看他刮净胡子的样子。我总觉得，那部胡子底下藏着的嘴，说不定狠得吓人。”
+
+### VI / 六
+===Original===
+
+The Gran Seco has not often appeared in the world’s literature. Francisco de Toledo first entered it in the sixteenth century, but after that there is no mention of it till Calamity Brown wandered thither from the coast in the late years of the eighteenth. That luckless and probably mendacious mariner has little good to say of it; it was the abode of devilish insects and devilish men, and, if we are to believe him, he barely escaped with his life. In the nineteenth century it was partially explored by the Spanish naturalist, Mendoza, and a Smithsonian expedition investigated its peculiar geology. Its later history is written in the reports of its copper companies, but Sylvester Perry visited it in his celebrated journey round the globe, and it has a short and comminatory chapter in his *Seeing Eyes*. Mr. Perry did not like the place, and in his characteristic way has likened it to a half-healed abscess, sloughed over with unwholesome skin.
+Mr. Perry was partially right. The Gran Seco is not built to the scale of man and it has no care for his comforts. But it has its own magnificence. Its gate is the town of Santa Ana, in whose marketplace stands the colossal figure of the crucified Christ, first erected by Pizarro, many times destroyed by earthquakes, and always replaced, since it is the defiance of the plains to the mountains. But the gate is far from the citadel, for the avenue is a hundred miles long. The Gran Seco railway, now a double line most skilfully engineered, and wholly controlled by the Company, runs first up a long valley where only in midwinter a river flows. Then it passes over tiers of high desert, sinks into hollows where sometimes there are waters and forests, climbs again in tortuous gullies, till at length it emerges upon the great plateau; and always beside it can be traced the old highroad where once rode Toledo’s men-at-arms, and only the other day the ore from the mines jolted down-country on mule-back. But there are still many miles to go before the city of Gran Seco is reached, sunk in a shallow trough among its barren and blistered hills.
+At first sight Sylvester Perry’s phrase seems to have a certain justice. Twenty years ago in the hollow there was only a wretched Indian puebla roosting among the ruins of an old city, for the copper from the distant mines was exported in its crude form.
+
+===Chinese===
+
+大旱原在世界文学里不常见经传。十六世纪，弗朗西斯科·德·托莱多第一个进入它，此后便再无记载，直到十八世纪末，“灾星”布朗从海岸流浪到那里。这个倒霉的、多半满嘴谎话的水手对它没有一句好话；那是恶虫和恶人的巢穴，若信他的话，他险些丢了性命。十九世纪，西班牙博物学家门多萨对它做过部分探察，一支史密森学会的远征队研究过它奇特的地质。它后来的历史写在各铜公司的报告里，而西尔维斯特·佩里在他著名的环球旅行中到过它，在他那本《洞察之眼》（*Seeing Eyes*）里，它占了一章短短的、警戒意味的篇幅。佩里先生不喜欢这地方，还以他特有的笔法把它比作一个半愈的脓疮，结着一层不健康的皮。
+佩里先生对了一半。大旱原不是按人的尺度造的，也全不体贴人的舒适。可它自有它的壮丽。它的大门是圣安娜镇，镇子的集市上立着一尊巨大的被钉十字架的基督像，最早由皮萨罗竖立，屡次毁于地震，又屡次重立，因为那是平原对群山的挑衅。可大门离堡垒还远，因为那条大道长一百英里。大旱原铁路——如今是一条工程极其精巧的复线，全归公司控制——先沿一条长谷上行，谷中的河只有隆冬有水。随后它越过一层层高处的荒漠，沉入偶有泉水和树林的洼地，再在曲折的冲沟里攀爬，最后终于冒上大高原；铁路旁始终可辨一条古老的大道，从前托莱多的披甲武士在那上面骑行，而直到昨日，矿里的矿石还靠骡背驮着下坡。可离大旱原城还有许多英里要赶，那城陷在它赤裸嫴裂的群山间一道浅槽里。
+乍一看，西尔维斯特·佩里那个比方似乎有几分道理。二十年前，这洼地里只有一座破烂的印第安普韦布洛，蹲在一座古城的废墟间，因为远处矿山采的铜都以粗矿形态外运。
+
+===Original===
+
+It was chiefly what is called virgin copper, with a certain amount of malachite and azurite ores. Ten years ago a new city began to rise, when the sulphuretted ores were first mined, and smelting was started. There was a furious rivalry among the companies till they were united in a great combine, and the whole mineral wealth gathered under a single direction. Process succeeded process, furnaces were multiplied till they covered many acres, wells were sunk and pumping-stations erected, great dams were built in the hills to catch the winter rains, and street after street rose in the dust. The Castor methods of calcination and electrolytic refining soon quadrupled its size. To one looking down from the surrounding ridges the place seems a hive of ugly activity: on one side a wilderness of furnaces and converters, with beyond them the compounds where the workmen are housed; on the other a modern city with high buildings and clanking electric trams. By day it is an inferno of noise and dust and vapours, with a dull metallic green the prevailing tint; by night a bivouac of devils warmed by angry fires. Mr. Perry is right. The place has the look of a gangrening sore, with for the surrounding skin the pale shaley hills. And the climate is in itself a disease. In winter the hollow is scourged and frozen, and in summer the sun’s heat, refracted from naked stone, strikes the face like a blow.
+In the streets the first impression is of extreme orderliness. The traffic is methodically conducted by vigilant police in spruce uniforms﻿—for the most part of the Indian or mestizo type, with European superintendents. They are a fine body of men; too good, the spectator decides, for such an environment. The main street, the Avenida Bolivar, is broad and paved with concrete, and along it rise structures which would not disgrace New York. The Regina Hotel is larger than the Ritz, and there are others; the offices of the Company’s administration form a block scarcely smaller than Carlton House Terrace; there are clubs and many apartment houses, all built of the white local stone. But the shops are few and poor, and there are no villas in the environs, so that the impression grows that the Gran Seco is a camp, which its inhabitants regard as no continuing city. Hourly the sense of the bivouac expands in the traveller’s mind. The place is one great caravanserai for pilgrims.
+
+===Chinese===
+
+那主要是所谓的自然铜，加上一定量的孔雀石和蓝铜矿。十年前，一座新城开始拔起，那时硫化矿初次开采，熔炼也开始了。各公司之间先有一场火热的倾轧，随后它们合并成一个大托拉斯，全部矿产集中到一个指挥之下。工艺一茬接一茬，高炉成倍增加，直到占地上百英亩，井打了，泵站建了，山里筑起大坝蓄冬季的雨，一条条街道在尘土里立起来。卡斯特的焙烧法和电解精炼法，很快使城的规模翻了两番。从四周山脊上俯望，这地方像一窝丑陋的忙碌：一边是高炉和转炉的荒原，再往外是安置工人的营区；另一边是一座现代城，高楼矗立，电车可当。白天，它是噪声、尘土和蒸汽的地狱，主色调是一种暗哑的金属绿；夜里，它是怒火烘暖的魔鬼的露营地。佩里先生是对的。这地方有坏疽疮口的神气，四围的皮，便是那些苍白的页岩山。而气候本身就是一场病。冬天，洼地挨着鞭打、上着冻；夏天，赤裸石头反射的烈日，打在脸上像一记耳光。
+街上头一个印象是极度的井然。交通由穿漂亮制服、眼睛尖利的警察有条不紊地指挥——他们多半是印第安人或混血模样，督率的却是欧洲人。那是一支精良的队伍；观者断定，配这样的环境未免太好了。主街玻利瓦尔大道宽阔，铺着混凝土，沿街立起的建筑放在纽约也不丢脸。里贾纳旅馆比里兹还大，此外还有别家；公司行政署的办公楼成排成块，比卡尔顿府联排小不了多少；有俱乐部，有许多公寓楼，全用本地白石建成。可店铺又少又寒酸，四郊没有一座别墅，于是印象渐渐长成：大旱原是一座营地，居民没拿它当久居之城。旅人心里，那露营之感一个钟头一个钟头地膨胀。这地方是一座供香客投宿的大旅店。
+
+===Original===
+
+These busy, preoccupied people are here for the day only and tomorrow will be gone.
+Other things will soon strike him. There seem to be no peasants. No neighbouring countryside obtrudes itself into this monastic industry. Every man﻿—there are few women﻿—is regimented by the Company. If the traveller is escorted to the area of the smelting and refining plant (and his passports must be very high-powered to ensure this privilege), he will see the unskilled work done by Indians and mestizos﻿—men with faces like mechanical automata﻿—but the skilled foremen are all European. He will puzzle over these Europeans, for however wide his racial knowledge, he will find it hard to guess their nationality, since their occupation seems to have smoothed out all differences into one common type with a preoccupation so intense as to be almost furtive. In the streets, too, in the clubs and hotels, he will be struck by the waxwork look of some of the well-dressed employees. They are inhumanly pale, and so concentrated upon some single purpose that their faces are expressionless and their eyes unseeing.
+He will be much shepherded and supervised, and, though his *permission de séjour* is for only a few days, he will be apt to find these days pass heavily. If he is a mining expert, he will not be allowed to indulge his curiosity, for the Castor processes are jealously guarded. If he is the ordinary tourist, he will find no sights to repay him, and for the only amusement an occasional concert of austerely classical music, given by the Administration staff. He will probably leave the place with relief, glad to have seen the marvel, but thankful that his lines are cast among ordinary humanity. At the station, on his departure, he will be presented with a wonderful booklet, containing an eloquent speech of the Gobernador, and extracts (with illustrations) from the recent articles on the Gran Seco in the *Saturday Evening Post*.
+---
+The young party from the *Corinna* did not appear to find the time hang heavy on their hands. There were ten of them, five of each sex, with no older person to look after them, though a very moderate chaperonage seemed to be exercised by a tall girl with fine eyes and a pleasant Southern voice.
+
+===Chinese===
+
+这些忙碌的、心事重重的人，只为今日而来，明日便去。
+别的情形不久也会撞进他的眼睛。这里似乎没有农夫。没有四乡的野趣来搅扰这修院一般的工业。每一个人——女人很少——都被公司编入了队伍。旅人若被领去参观熔炼精炼厂（他的通行证必须极硬，才换得这份荣幸），会看见粗工都由印第安人和混血做——一张张脸像机械的自动人——而技工工头全是欧洲人。这些欧洲人会叫他纳闷，因为无论他种族知识多广，都难猜出他们的国籍，他们的职业仿佛把一切差异抹平成同一个类型，专注得近乎鬼祓。街上、俱乐部和旅馆里，他也会被一些衣冠楚楚的雇员那蜡像似的神情撞一下。他们苍白得不似活人，专注在某一个目的上，专注得脸上没有表情，眼里没有看见。
+他会受到层层押送和看管，虽然他的居留许可只有几天，这几天多半过得沉闷。他若是采矿专家，好奇心得不到满足，因为卡斯特的工艺被人虎视眈眈地守着。他若是寻常游客，则没有可看的景致抵偿他，唯一的消遣是行政署人员偶尔办一场严正的古典音乐会。他多半会松一口气离开这地方，高兴见过这奇观，又庆幸自己的命落在寻常人间。临行，在车站上，会有人奉上一本精美的小册子，里面是总督一篇雄辩的演说，还有近期谈大旱原的文章的摘录（附插图），选自《星期六晚邮报》（*Saturday Evening Post*）。
+---
+“科琳娜”号那伙年轻人，看起来倒不觉得光阴难捱。他们共十人，男女各五，没有一个年长的人照看，只有一位高挑姑娘——眼睛漂亮，一口好听的南方口音——像是行使着一份十分有限的监护。
+
+===Original===
+
+That their purchase was considerable was shown by their entertainment, for they were shown everything and went everywhere; that they were unwelcome visitors, unwillingly privileged, was proved by their close oversight. Indeed they were uncomfortable guests, for they made a patch of garish colour in the drab of the Gran Seco and a discord in its orderly rhythm. The mere sight of them in the streets was enough to send the ordinary policeman to the Commissary to ask for instructions.
+They were patently harmless, but deplorably silly. The Regina was turned by them into a cabaret. They danced every night in the restaurant to the disquiet of the diners, and they chaffed mercilessly an unsmiling staff. Bedroom riots seemed to be their speciality, and it was an unlucky official of the Company who had his quarters in their corridor. When they were entertained to luncheon by the Administration they asked questions so sublimely idiotic that the Vice-President, a heavy sallow man, called Rosas, of Mexican extraction, actually coloured, thinking that he was being made a fool of; and their visit to the smelting plant was attended by the same exasperating buffoonery. Presently it appeared that their idiocy was congenital and not a pose. Their jazz chatter and jazz manners were the natural expression of jazz minds, and must be endured because of the prestige of Mr. Burton Rawlinson. So “Baby” and “Bawby” and “Honey” and “Gerry” went their preposterous way, and the Gran Seco shrugged outraged shoulders and spat.
+Nevertheless there were signs, had there been eyes to note them, that the yacht party was not quite what it seemed. In unguarded moments, as Janet had already observed, they could be betrayed into sanity and good breeding. At nights, too, when their ragging was over, there were odd discussions in the privacy of bedrooms. At least one of the young men would sit far into the dawn working at notes and plans.
+Presently, as if they had had enough of the city, they extended their revels into the surrounding country. They procured two touring cars, and, after some trouble with the Commissary of Police, embarked on long excursions. The mines lie in three main groups﻿—the San Tomé, the Alhuema, and the Universum﻿—and they visited all three. There they seemed to find much to interest them, and the managers feverishly telephoned to headquarters for instructions.
+
+===Chinese===
+
+他们之被重金礼遇，从接待上看得出来：样样都看，处处都去；他们之不受欢迎、是被勉强给予礼遇，也从贴身的监视上得到了证明。他们实在是叫人为难的客人，因为他们在大旱原的灰暗里是一块扎眼的艳色，在它规整的节奏里是一记走音。单是他们在街上露面，就足以叫寻常警察跑到总监署去请示。
+他们一望而知无害，却蠢得叫人叹气。他们把里贾纳变成了卡巴莱。他们夜夜在餐厅里跳舞，闹得用餐者心神不宁，又无情地取笑一班不会笑的侍应。卧室暴动像是他们的专长，公司里那位不幸住在他们那道走廊上的官员算倒了霉。行政署请他们午餐，他们问的问题蠢得登峰造极，那位副行政长官——一个阴沉蜡黄的、名叫罗萨斯的墨西哥裔——竟红了脸，以为被人耍了；他们参观熔炼厂，也是同一路叫人冒火的插科打诨。不久便清楚了，他们的蠢是先天的，不是装的。他们爵士乐式的谈吐和做派，是爵士脑袋的自然流露，看在伯顿·罗林森先生的面子上，只好忍受。于是“宝贝”“波比”“甜心”“格里”照旧走他们荒唐的路，大旱原耸着愤怒的肩膀，啀了一口。
+话虽如此，倘若有眼睛留心，也有迹象表明，这游艇一行并不全像表面那样。在不设防的时刻，正如珍妮特已观察到的，他们会露出行家与教养的马脚。夜里，闹过之后，卧室的私处里也有古怪的讨论。至少有一个青年，会伏在笔记和图纸上干到天色发白。
+不久，像是城里玩够了，他们把狂欢扩到了四乡。他们弄到两辆旅行车，同警察总监署费了一番交涉，开始了长途远足。矿山分三大群——圣托梅、阿尔韦马和宇宙矿——三处他们都去了。在那些地方他们像是有许多可看的，经理们慌忙打电话到总部请示。
+
+===Original===
+
+These children were imbeciles doubtless, they reported, but they were poking their noses into forbidden places. So on their return the troupe had to interview the Commissary of Police, who politely cautioned them against breaches of the regulations of the province.
+Their next escapade was more serious. They packed luncheon-baskets and departed, as they said, for a visit to the caves of Marequito﻿—a permitted excursion. Then for three days they disappeared, the police were furious and anxious, and a posse was sent out in motorcars to discover their whereabouts. Six of the party﻿—five girls and a man﻿—and one of the cars were found two hundred miles off in a valley under the high peaks called the Spanish Ladies. They told a pitiful story; they had lost their road, exhausted their food, and had had to spend chilly nights on the ground. The other car had gone off the day before to find supplies, and had not returned.
+The inspector of police wrung his hands. “Do you not know that in these parts the natives are dangerous? You have narrowly escaped throat-cutting.” The party was sent back to the city in disgrace, but they did not seem to feel their position. They were inordinately cheerful, and scarcely looked as if they had suffered a three days’ fast.
+In spite of the police activity no word came of the other car, till two days later it returned brazenly of its own accord. The occupants told the same story﻿—a lost road, a breakdown, semi-starvation, a lucky meeting in the end with an intelligent vaquero who put them on the way to the San Tomé mine. This party did indeed show some signs of privation, and one of the four men had his arm in a sling, the result, he said, of a fall from a rock when he was trying to get a prospect.
+There was a stern inquiry at the office of the Commissary, and the four were closely cross-examined about their journey. But they proved to be bewildered and obtuse. Their accounts conflicted, and when maps were placed before them they were quite unable to point out their route. “Can’t you realise that we were lost?” they repeated, “lost like a tick in a woodpile? What d’you keep worrying about? It’s no good quoting lists of your darned hills. We can’t locate them.”
+After this episode the American party showed better behaviour.
+
+===Chinese===
+
+这些孩子无疑都是白痴，他们报告说，可他们正把鼻子往禁地里捯。于是回来之后，这一伙被叫到警察总监署问话，被客气地告诫不得违反省里的规章。
+他们下一桩乱子更重。他们打起野餐篮子，说是去游马雷基托溶洞——一项被准许的远足。随后三天，他们没了踪影，警察又怒又急，派了一队人乘汽车出去寻访。一行中的六个——五个姑娘一个男人——和其中一辆车，在两百英里外一条山谷里被找到，山谷在高峰之下，那峰名叫西班牙贵妇峰。他们讲了一个可怜的故事：迷了路，吃光了粮，只好在地上熬过寒夜。另一辆车前一天出去找补给，没有回来。
+警察总监绞着手。“你们不知道这一带土人危险么？差一点就挨了割喉。”这一伙被灰头土脸地送回城，可他们并不觉得处境难堪。他们快活得出格，也不大有饿了三天的模样。
+尽管警察卖力，另一辆车音信全无，直到两天后，它大模大样自己开了回来。车上人讲的是同一套故事——迷路，抛锚，半饥半饱，末了侥幸遇上一个明白的牧工，把他们指上圣托梅矿的路。这一伙倒真显出些困顿的痕迹，四个男人中有一个吊着胳膊，他说是在岩石上想敲块矿样时摔的。
+警察总监署里进行了一场严厉的审查，四人被细细盘问旅程。可他们表现得又糊涂又钝。口供彼此打架，把地图摊到面前，他们也全指不出自己的路线。“你们不明白我们迷了路么？”他们翻来覆去地说，“迷得像柴堆里的一只壁虱？你们老揪着不放干什么？报你们那些破山头的单子没有用。我们认不出它们。”
+这场风波之后，美国一行规矩了些。
+
+===Original===
+
+For the last days of their stay they confined themselves to the city, and got up a fancy-dress ball in the Regina, into which they dragged some of the unwilling residents. The young man with his arm in a sling did not appear at this function; indeed he did not leave his room, being a little fevered﻿—so he told the hotel servants﻿—by his accident, though he refused to see a doctor. This was perhaps natural, for in the small hours after his return there had been some rough surgery in his bedroom. One of his companions had cut out a pistol bullet from above his left elbow, and the tall girl, who had once nursed in a hospital, had done the bandaging.
+Archie and Janet were very different visitors. It almost appeared as if they were welcome ones. A special coach was attached for them to the Santa Ana train, and this was shunted on to the Gran Seco line. It contained two compartments, in one of which they were given excellent meals, while the other was on the lines of an observation car, so filled with bridal flowers that Archie looked anxiously about for rice and slippers. They were also given a guide, a well-mannered young Olifero who unobtrusively offered information. He pointed out the objects of interest on the way to Santa Ana, and during the hour of waiting there conducted them over the cathedral, which has a famous altarpiece, and, under the great crucifix, told with pride the tale of the first Conquistadors. The long climb into the Gran Seco was enlivened by his anecdotes. He showed them the valley where Toledo’s men had been ambushed by Indians, the corner where the copper convoy had once been destroyed by a landslide, the gully which had long defied the railway engineers. At the frontier station he had managed their passes for them, and as the train crawled on to the plateau had sketched for them vivaciously the history of the mining industry.
+“We can’t tip this fellow,” Archie whispered to Janet. “He’s a gentleman.” And his wife had agreed.
+He saw them to their hotel, where rooms had been secured for them by the Administration. On parting, Archie and Janet warmly thanked him, and asked him his name. The young man smiled pleasantly. “That is nice of you, for I think we shall meet again. They call me Carlos Rivero.” He added, “I am a friend of Luis de Marzaniga,” and it seemed to Archie that his eyes said something confidential which he could not fathom.
+
+===Chinese===
+
+逗留的最后几天，他们守在城里，在里贾纳办了一场化装舞会，还拉了几个不情愿的住客入伙。吊着胳膊的那个青年没有在这场盛会露面；他确实没出房门——他告诉旅馆仆役，伤处有点发烧——也不肯看医生。这也许很自然，因为他回来后的后半夜，他卧室里做过一场粗糙的外科手术。他的一个同伴从他左肘上方挖出一颗手枪子弹，而那位一度在医院做过护士的高挑姑娘，包了扎。
+阿奇和珍妮特是截然不同的客人。他们几乎像是受欢迎的。一节专用车厢为他们挂在圣安娜的列车上，又调上大旱原线。车厢两间：一间里他们吃着极好的饭食，另一间是瞭望车的样式，满摆着新娘花，阿奇不安地四下张望，找扔过来的大米和拖鞋。还给他们派了一位向导，一个举止得体的奥利法青年，不露痕迹地供给情报。他指出去圣安娜一路的胜景，等车的一个钟头里，又领他们看了大教堂——教堂有一座著名的祭坛屏——在那巨大的十字架下，他自豪地讲了首批征服者的故事。爬上大旱原的长路上，他的掌故一路生风。他指给他们看托莱多的人马遭印第安人伏击的山谷，铜矿车队当年被山崩毁掉的拐角，长期难倒铁路工程师的冲沟。到了边境车站，他替他们办好了通行证，火车爬上高原时，又兴致勃勃地给他们勾画采矿业的沿革。
+“这人没法给小费，”阿奇对珍妮特耳语，“他是位绅士。”他的妻子也这样想。
+他送他们到旅馆，行政署早给他们订好了房间。分别时，阿奇和珍妮特热诚道谢，问他的名字。青年愉快地笑了。“您真客气，我想我们会再见的。他们叫我卡洛斯·里维罗。”他补了一句：“我是路易斯·德·马尔萨尼加的朋友。”阿奇觉得，他的眼睛里说着什么机密的、他参不透的东西。
+
+===Original===
+
+The Moplahs were in the hotel, but in a somewhat chastened mood. The tall girl, whom Janet believed she had recognised, did not appear, nor did the young man in the starched linen knickerbockers, though Archie looked for him longingly. But the corybants of the Club de Residentes Extranjeros were there and greeted them with boisterous friendliness, though, somewhat to Janet’s surprise, they did not invite them to join their party.
+In any case that would have been impossible, for the newcomers found a complex programme provided for their entertainment. They had no occasion to hire a car: the Administration provided one, a neat Daimler limousine which at all hours waited on their convenience. They were shown every phase of the great industry, and the day after their arrival they lunched with the Administration. The Gobernador himself appeared at the meal, an honour which, it was hinted, was almost unexampled. He apologised for the absence of the Vice-President, the same who had been made to blush by the Moplahs. “My colleague,” he said, “sends his profound apologies, but at the moment he is suffering from a slight attack of jaundice. He deeply regrets that he cannot be here to welcome you, for he has many friends in your country and in Europe. He is of Mexico, and a Mexican is like a Russian﻿—his country is so remote from the life of the world that he must needs adopt all countries. He is the true international.”
+The meal was a Spartan one compared to the banquet at the President’s mansion, but the food was perfectly cooked, and, for a place in the heart of wild hills, extraordinarily varied. The company were all grave, pallid, perfectly mannered, with expressionless eyes and no gestures﻿—what Don Alejandro had called the “type Gran Seco.” There was nothing of the hustling liveliness which Archie associated with a luncheon of commercial magnates. Also all seemed to be in awe of their President, and hung on his lips. Castor talked indeed, brilliantly and continuously, but it was a monologue, and he went through a series of subjects, adorning each and then dropping it. There was none of the give-and-take of good conversation. Yet the time passed pleasantly, and when they rose from table Castor offered to show them his office.
+
+===Chinese===
+
+拖把头们住在旅馆里，情绪却收敛了些。珍妮特自信认出的那位高挑姑娘没有露面，穿浆硬亚麻灯笼裤的青年也没有，虽然阿奇望眼欲穿。外侨俱乐部那班狂舞的男女倒都在，闹哄哄地同他们打招呼，只是——颇出珍妮特意料——没有邀他们入伙。
+反正也办不到，因为新客人们发现，一套繁复的节目单已为他们备好。他们无须雇车：行政署派了一辆，一辆精巧的戴姆勒轿车，任何钟点听候方便。这伟大工业的每一层面他们都看了个遍，到达次日便同行政署共进午餐。总督本人也在席上露面——有人暗示，这荣耀几乎史无前例。他为副行政长官的缺席致歉，就是被拖把头们闹红了脸的那位。“我的同僚，”他说，“深表歉意，他此刻正害一点黄疸。不能亲自欢迎二位，他极为遗憾，因为他在贵国和欧洲都有许多朋友。他是墨西哥人，墨西哥人像俄国人——他的祖国离世界的生活太远，只好把各国都认作自己的。他是真正的国际人。”
+这顿饭比总统府的国宴素净，菜却烹得无可挑剃，而且就一处深山腹地而言，丰盛得出奇。席上诸公个个庄重、苍白、举止无懈，眼睛无表情，手势一个没有——正是堂亚历杭德罗说过的“大旱原型”。全无阿奇所联想的商业巨子午宴上那种奔放的活泼。而且人人似乎都敬畏他们的总裁，屏息听他。卡斯特确实在讲，讲得漂亮而滔滔，可那是独白，他一题一题地过，把每题装点一番便丢开。全无好谈话的你来我往。时间却过得愉快，离席时，卡斯特提出带他们看他的办公室。
+
+===Original===
+
+It was on the first floor of the main building, lit by four large windows, into which travellers on the top of the tramcars could look and see the great man at his work. Here there was no seclusion or mystery. The big bright chambers gave its occupant no more privacy than an aviary gives a bird, for not only could it be looked into from the street, but at one end was a glass partition separating it inadequately from a room full of busy secretaries. There were maps and plans of the Gran Seco on the walls, a complicated mechanism of desk telephones, a bookcase full of mining reports, an immense safe, a cigar cabinet﻿—and that was all. It might have been the office of a real-estate agent in a provincial town in the United States or Canada. The contrast between Castor’s personality and his modest habitation was so startling that Janet laughed.
+The Gobernador seemed to understand her feelings. “I have other lairs,” he said, smiling. “One, much grander, is in Olifa, and I have my rooms too in Paris and London. But this is my true workshop.”
+He opened a door, which revealed a tiny bedroom and bathroom.
+“Compact, is it not?” he said. “I need no more. I am a simple man.”
+That night Archie and Janet dined in the hotel with the Financial Secretary, and afterwards went to hear Beethoven performed by a string quartet in the music-room of the Gran Seco Club. When they returned to their apartments, Archie was loud in his praises of his hosts.
+“Odd, isn’t it? to find Castilian manners in business grandees! We didn’t find them at Veiro, for old Sanfuentes was just like the ordinary country gentleman at home. But these fellows here are all hidalgos. I feel noisy and rather vulgar among them. And, good Lord! what must they think of the Moplahs?
+“Castor too!” he went on. “What rot it was Gedd and Wilbur making him out a mystery man! He’s an extraordinarily clever fellow, but as open as the day. A mystery man couldn’t live in a place like a cricket pavilion!”
+“Did you ever read a poem called ‘How It Strikes a Contemporary’? Browning, you know.”
+“No,” said Archie.
+“Well, the poem is all about a tremendous mystery man﻿—the *Corregidor*, Browning calls him﻿—and he lived in just such a way as Mr. Castor. How does it go?﻿—
+
+> ‘Poor man, he lived another kind of life
+
+In that new stuccoed third house by the bridge,
+
+Fresh-painted, rather smart than otherwise!
+
+===Chinese===
+
+办公室在主楼二层，四扇大窗透光，电车顶上的乘客可以望进去，看见伟人办公。这里没有幽居，没有神秘。那几间亮堂的大屋给主人的私隐，不比鸟笼给鸟的多：不但街上看得进来，一头还隔着一道玻璃，隔而不严地邻着一屋子忙碌的秘书。墙上挂着大旱原的地图和规划图，一套复杂的桌机电话，一书柜矿业报告，一座巨大的保险柜，一只雪茄柜——仅此而已。它大可以是美国或加拿大外省小城一家地产经纪的办公室。卡斯特其人与他这朴素居所的反差大得惊人，珍妮特笑出了声。
+总督像是懂得她的心情。“我另有巢穴，”他微笑道，“有一处阔得多，在奥利法，巴黎和伦敦也有我的房间。可这里才是我真正的作坊。”
+他打开一扇门，门里是一间小小的卧室和浴室。
+“紧凑，是不是？”他说，“我用不着更多。我是个简单的人。”
+当晚，阿奇和珍妮特同财政秘书在旅馆用了晚餐，随后去大旱原俱乐部的音乐室，听一支弦乐四重奏演贝多芬。回到房间，阿奇高声夸着他的主人们。
+“怪不怪？买卖大亨里竟有卡斯蒂利亚的礼数！我们在维罗没见着，老桑富恩特斯跟国内寻常乡绅一个样。可这儿的家伙个个是贵族。夹在他们中间，我觉得自己又吵又俗。天哪，他们心里不知怎么看那班拖把头！
+“还有卡斯特！”他接着说，“格德和威尔伯把他编排成神秘人，全是胡扯！他是个聪明绝顶的家伙，可坦白得像白昼。神秘人哪能住在一座板球场似的亭子里！”
+“你读过一首叫《它如何打动一个同时代人》的诗么？勃朗宁的，你知道。”
+“没有。”阿奇说。
+“嗐，那首诗全写一位了不得的神秘人——勃朗宁管他叫*巡察官*——他的活法正同卡斯特先生一样。怎么念来着？——
+
+> “可怜的人，他过着另一种生活
+
+> 在桥头第三座新粉的灰泥宅子里
+
+> 油漆簇新，说漂亮倒也谈不上！
+
+===Original===
+
+The whole street might o’erlook him as he sat
+
+Leg crossing leg﻿—and﻿—’
+
+===Chinese===
+
+> 全街的人都可以望见他坐着
+
+> 一条腿翘着另一条腿——”
+
+===Original===
+
+I can’t remember it all, but anyhow he played cribbage every night with his housekeeper and went to bed punctually at ten.”
+Their permit for the Gran Seco had specified no time-limit. For two days they explored the details of the industry, were conducted through vast laboratories, studied the latest type of furnace and converter, pored over blue prints in offices, and gave themselves vile headaches. Archie declared that the smelting works were like the Ypres Salient after a gas attack. He tried to be intelligent, but found himself gravely handicapped by his lack of all scientific knowledge. “I have had the meaning of a reverberatory furnace explained to me a dozen times,” he complained, “but I’m hanged if I can keep it in my head. And what Bessemerising is remains for me one of Allah’s secrets. It’s no good, Janet, this isn’t my pidgin. Thank God, we’re going to the Mines tomorrow. I think that should be more in my line.”
+They were taken to the Mines through a sad grey country, a desert of shale and rock. “Calcined,” Archie called it, having just acquired that word, and Janet said that she supposed it must be like the landscapes in the moon. Every stream-course was bone-dry, and the big dams they passed, with the green water very low in their beds, only accentuated the desiccation. Yet, where wells had been sunk, the soil was not without fertility, and the thin grasses seemed to give a living to considerable flocks of sheep and goats. They passed many ruins﻿—not only old mine workings, but the remains of Indian villages, which suggested that at one time the Gran Seco had been a more habitable country.
+At the Mines they were shown little, for there was little time. Managers were ready with sheafs of statistics, and at the Universum they lunched luxuriously. But of the miners at work they saw nothing. They returned invigorated by the keen air of the steppes, and Archie, who had caught from a ridge a glimpse of the snowy peaks of the Spanish Ladies, had had his appetite whetted for further travel. But the Administration was not encouraging. That was all Indian country﻿—policed, it was true, for it was the chief recruiting-ground of labour, but not open to ordinary travel. “We could send you there,” said an urbane secretary, “but you would have to take an escort, and you would have to submit to be treated like a schoolboy.
+
+===Chinese===
+
+后头的我记不全了，反正他夜夜同管家打克里比奇，十点准时上床。”
+他们的大旱原许可没有写期限。接连两天，他们探究了工业的细节，被领着穿过巨大的实验室，研究最新式的高炉和转炉，在办公室里对着蓝图苦读，读得脑仁生疼。阿奇宣称熔炼厂像毒气袭击之后的伊普尔突出部。他努力想显出内行，却发现自己吃了大亏，全亏一点科学知识也没有。“反射炉的道理，人家给我讲过一打了，”他抱怨，“可它就是留不在脑子里。贝塞麦法到底是什么，对我来说始终是安拉的机密。不成的，珍妮特，这不是我的行当。谢天谢地，明天我们上矿区去。我猜那总该对我路些。”
+他们穿过一片灰扑扑的愁惨乡野去矿区，一片页岩和岩石的荒漠。“焙烧过的。”阿奇这样叫它，这词他刚学到，珍妮特说她想月亮上的风景必是这般。每道河床都干得见骨，路过的大坝，坝里的绿水低得贴底，只把干旱衬得更凶。然而，凡打了井的地方，土壤并非没有肥力，稀疏的草像是养得活相当成群的绵羊和山羊。他们经过许多废墟——不仅有旧矿的坑道，还有印第安村落的遗迹，可见大旱原曾是一个更宜人居的地方。
+到了矿区，给他们看的很少，因为时间很少。经理们捧着大把的统计数字候着，在宇宙矿，他们吃了一顿奢侈的午餐。可矿工干活，他们一无所见。他们带着草原劲风的振奋归来，阿奇从一道山脊上望见了西班牙贵妇峰的雪顶，远游的胃口被吊了起来。可行政署不鼓励。那全是印第安人的地方——诚然设着警察，因为它是劳工的主要招募地——但不向寻常旅行开放。“我们可以送您去，”一位文雅的秘书说，“可您得带上卫队，还得甘愿被当小学生看待。您会理解的，阿奇博尔德爵士，我们这大旱原，有些部分是一台精密的机器，哪怕一点点外来的渣滓，都可能造成损害。”
+
+===Original===
+
+You will understand, Sir Archibald, that this Gran Seco of ours is in parts a delicate machine, and the presence of ever so little extraneous matter might do harm.”
+That evening after dinner Janet and Archie were in their sitting-room. The Regina was full of the preparations for departure of the Moplahs, who were going down-country by the night train, and their shrill cries could be heard in the corridor, since their rooms were on the same floor.
+“We’re extraneous matter here,” said Archie. “What about it, Janet? They’ve given us a very good show, but I’m disillusioned about the Gran Seco. Wilbur must have been pulling my leg. The place is as humdrum as the Potteries, and just about as ugly. I should have liked to have had a shot at the high mountains, but I can see their reason for not encouraging visitors in their labour reserve. I rather like the crowd﻿—they behave well and they must be the last word in efficiency.﻿ ﻿… Confound those Moplahs! This is like living beside a hen-coop!”
+Janet looked serious, and, as was her way in such a mood, she sat with her hands idle in her lap.
+“Let’s get away from this place,” she said. “I hate it!”
+“Why in the world﻿ ﻿… ?”
+“I hate it. Those soft-spoken, solemn men have got on my nerves. I think there’s something inhuman about them. Most of the faces of the people at the smelting works and at the Mines were like masks.﻿ ﻿… And at that awful luncheon!﻿ ﻿… I believe that sometimes I saw the devil grinning out from behind them.﻿ ﻿… And in the streets. I saw one or two villainous ruffians, who should have been in rags, but were as spruce as bagmen. I felt as if I were in an orderly and well-policed Hell.﻿ ﻿… Why did they shepherd us away from the Mines, for remember we saw nothing there? Why won’t they let us go into the back country? I believe it is because they are concealing something, something so bad that the world must never know of it.”
+Archie stared.
+“I must say you’ve got a lively imagination,” he began, but Janet was not listening.
+“Let us go away﻿—at once﻿—tomorrow morning. I should like to be going tonight.﻿ ﻿… Ring up the Administration and say we must get home in a hurry.﻿ ﻿… I think there’s something infernal about this big, noiseless machine. I want to be back at Veiro, where there are human beings. I want to be with the honest silly little Moplahs. I want something more peaceful.﻿ ﻿…”
+
+===Chinese===
+
+那天晚饭后，珍妮特和阿奇坐在他们的起居室里。里贾纳满楼是拖把头们动身的忙乱，他们要乘夜车南下，他们的尖叫隔着走廊都听得见，因为他们的房间就在同一层。
+“咱们在这儿就是渣滓，”阿奇说，“怎么样，珍妮特？他们给咱们看了极好的戏，可我对大旱原幻灭了。威尔伯准是耍我。这地方跟陶土区一样单调，也差不多一样丑。我本想到高山里试一手，可看得出他们不鼓励人进他们的劳工保留地，自有道理。我倒喜欢这班人——举止好，效率只怕是登峰造极。……这班拖把头真该死！这跟住在鸡窝隔壁一样！”
+珍妮特神情郑重，她这种心情时有个习惯：两手闲闲地搁在膝上坐着。
+“离开这地方吧，”她说，“我恨它！”
+“到底为什么……？”
+“我恨它。那些说话轻柔、一本正经的人，搅得我神经发毛。我觉得他们身上有种非人的东西。熔炼厂和矿区，大多数人的脸都像面具。……还有那顿可怕的午餐！……我相信，有时我看见魔鬼从他们背后到嘴笑。……还有街上。我见过一两个恶棍模样的家伙，本该衣衫褴褛，却整齐得像行商。我觉得自己置身一座井然有序、警察密布的地狱。……他们为什么把我们从矿区引开？记得么，我们在那儿什么也没看见。他们为什么不放我们进内地？我相信他们在藏着什么，藏的东西坏到世人永远不能知道。”
+阿奇瞪着她。
+“我得说，你这想象力真活跃。”他开口道，珍妮特却没有听。
+“我们走吧——立刻——明早就走。今晚就走才好。……给行政署打电话，说我们急着回家。……我觉得这台巨大而无声的机器有股地狱气。我要回维罗，那里有人。我要同那班诚实的小傻拖把头在一起。我要点更安生的东西。……”
+
+===Original===
+
+“I should have thought that the Gran Seco was more peaceful than the Moplahs.”
+“No, it isn’t, for there is death here and death is unsettling.”
+“Well, we’ll go off tomorrow, if you wish it. We’re not likely to want for peace in the next few weeks. The thing is how to avoid boredom.﻿ ﻿… By the way, oughtn’t we to go downstairs and say goodbye to the Americans? They’re friendly souls.”
+But Janet was in a strange mood. “You go. I don’t think I’ll come.” She still sat with her hands in her lap, looking straight before her.
+But the Americans were already packed into the station omnibus, and Archie could only shout to them from the doorway, and receive in return blown kisses from the ladies and hand-waves from the men. They seemed to be waiting for a member of their party, and as Archie turned into the hall he met the laggard charging through the crowd of waiters and porters. It was the one who had not yet shown himself, and Archie realised that it must be the driver of the car in the Avenida de la Paz, the youth in the linen knickerbockers. What his present clothes were could not be guessed, since he wore a tweed ulster, but he had the same preposterous, broad-brimmed hat on his head.
+To his surprise the young man, whom he had never met, made straight for him, and gave him his hand. Something passed from it, and Archie’s fist held a crumpled paper.
+The next second he was gone, but not before Archie had had another shock. For this was not the youth of the Avenida de la Paz. It was Don Luis de Marzaniga, and in their moment of contact his eyes had looked into his and they had commanded silence.
+Deeply mystified, Archie went upstairs with the paper pellet tight in his fingers. When his door closed behind him, he opened it. The scrap contained a scrawl in pencil in a large, irregular hand. It read: “Please be both in your sitting-room at eleven o’clock.”
+He showed it to Janet.
+“I said there was no mystery in the Gran Seco, but it seems I spoke too soon. I’m hanged if I can make it out. It was Luis that gave me this paper, but it was Luis pretending to be that American lad in the linen knickerbockers. You remember he was the one of the Moplahs we never saw.”
+“We never saw the tall girl either. I am positive that she was Miss Dasent.” Janet looked at her wristwatch. “Eleven, the note said. A quarter of an hour to wait.”
+
+===Chinese===
+
+“我还以为大旱原比拖把头安生呢。”
+“不，不安生，这里有死，死搅动人的心。”
+“好，依你，我们明天走。往后几个礼拜，咱们不愁没有安生。愁的是怎么躲无聊。……对了，咱们不该下楼同美国人道个别么？都是好心人。”
+可珍妮特正处在古怪的心绪里。“你去吧。我不想去了。”她仍旧两手搁在膝上坐着，直望着前方。
+美国人已经塞进了车站班车，阿奇只能在门口朝他们喊，换回女士们抛来的飞吻和先生们挥动的手。他们像是在等一行中的某一位，阿奇转身进大厅时，正撞见那落后的人从侍者和脚夫堆里冲出来。正是那位从未露过面的，阿奇明白，他必是和平大道上开车的那位，穿亚麻灯笼裤的青年。他此刻穿什么无从猜起，因为他裹着一件粗花呢长大衣，头上却还是那顶荒唐的宽边帽。
+叫他吃惊的是，这位素未谋面的青年径直朝他走来，伸出手来。有什么东西从掌心递过，阿奇的拳心里攥了一团揉皱的纸。
+下一秒人已不见，可阿奇又捯了一惊。因为这不是和平大道的那个青年。是堂路易斯·德·马尔萨尼加，接触的一瞬，他的眼睛望进了他的眼睛，命令他沉默。
+阿奇满腹狐疑地上楼，指头攥紧那团纸。房门在身后关上，他展开它。纸片上是一行铅笔涂写的大而歪斜的字：“请两位十一点在起居室。”
+他拿给珍妮特看。
+“我说过大旱原没有神秘，看来话说早了。要我命我也想不通。递纸的是路易斯，可那又是路易斯装成穿亚麻灯笼裤的那个美国小子。你记得，他就是拖把头里我们从没见过面的那个。”
+“那位高挑姑娘我们也没见过。我肯定她是戴森特小姐。”珍妮特看看腕表。“十一点，条子上说的。还有一刻钟。”
+
+===Original===
+
+That quarter of an hour was spent by Janet in the same contemplative immobility, while Archie tried to read, smoked two cigarettes feverishly, and occupied a few minutes in washing his hands. The bedroom opened from the sitting-room, and beyond it was the bathroom which he used as a dressing-room. He was just about to begin a third cigarette when he saw that the hands of the sham ormolu clock on the mantelpiece pointed to eleven. After that he kept his eyes on the door which led to the corridor.
+But that door did not open. It was an exclamation from Janet that made him turn his head.
+A waiter had appeared suddenly, entering from the bedroom. He carried a tray with three cups of maté, which he placed on the table at Janet’s elbow.
+“Look here, you’ve made a mistake,” Archie said in his halting Spanish. “We gave no orders.”
+The man replied in English.
+“Didn’t you? All the same, you’d be the better for a cup. I’m going to have one myself. You might lock that door, Archie, and give me a cigarette.”
+While Archie stared thunderstruck, Janet laughed﻿—a laugh which began as a low gurgle and ended in riotous merriment. She rose from her chair and stood before the waiter, her shoulders shaking, while she dabbed her small handkerchief on her eyes. Then, suddenly, she became grave. “You have been having a rough time, Sandy,” she said, and she laid a hand on his shoulder. He winced, and drew back.
+“So-so,” he said. “That arm is still tender.﻿ ﻿… What malign fate brought the pair of you here?”
+The waiter was to all appearance an ordinary mestizo, sallow-skinned, with shaggy dark hair, handsome after a fashion because of his pleasant eyes. He wore ill-fitting dress trousers, a shirt not too clean, a short alpaca jacket, and slippers rather down at heel. He smiled on Janet as he poured out the maté, and then from Archie’s case he took a cigarette.
+“Yes. I want to know just how you managed it,” he continued. “Wilbur did his best to prevent you, and Luis told me he thought he had dissuaded you, and in spite of everything you bubble up. You’re an incorrigible pair!”
+“But why shouldn’t we come here if we want?” Janet asked.
+“Because it’s deadly danger﻿—for yourselves and for others. You go to lunch with the Administration, and the Vice-President hears of it just in time to have a touch of jaundice.
+
+===Chinese===
+
+那一刻钟，珍妮特依旧那样凝然不动地坐着，阿奇试着读书，狂抽了两支烟，又花几分钟洗了手。卧室由起居室开门进去，卧室再往里是浴室，他把它用作更衣室。他正要点第三支烟，看见壁炉上那座假镀金钟的针指到了十一点。此后他的眼睛就盯住通走廊的那扇门。
+可那扇门没有开。是珍妮特一声轻呼叫他回了头。
+一名侍者突然出现，从卧室那头走进来。他端着托盘，三杯马黛茶，放在珍妮特肘边的桌上。
+“喂，你弄错了，”阿奇用他磕磕绊绊的西班牙语说，“我们没有叫。”
+那人用英语回答。
+“是么？可你们还是喝一杯好。我自己也要一杯。把那门锁上，阿奇，再给我一支烟。”
+阿奇目瞪口呆，珍妮特笑起来——一声低低的咯咯，末了笑成一片喧腾。她从椅上起身，站到侍者面前，肩膀直抖，拿小手绢按着眼睛。随后，她忽然郑重起来。“你吃了苦了，桑迪。”她说，一只手搭上他的肩。他瑟缩了一下，退开。
+“还凑合，”他说，“那条胳膊还娇嫩。……是哪路凶神把你们两位送到这儿来的？”
+这侍者看外表是个寻常的混血，皮肤蜡黄，深色乱发，说得上俊，因为眼睛和善。他穿着不合身的礼服裤，一件不太干净的衬衫，一件短阿尔帕卡外套，一双后跟磨塌的拖鞋。他斟马黛茶时朝珍妮特微笑，又从阿奇的烟盒里取了一支烟。
+“正是。我正想知道你们是怎么混进来的。威尔伯竭力拦你们，路易斯告诉我，他以为已把你们劝住了，可你们还是冒了出来。你们这对人是无可救药！”
+“可我们想来，为什么不能来？”珍妮特问。
+“因为这是致命的危险——对你们自己，也对别人。你们去同行政署午餐，副行政长官赶在末一息得了黄疸。
+
+===Original===
+
+You blunder into this hotel, and I can only save myself by making this assignation. You two innocents have been complicating my life.”
+Enlightenment broke in on Archie. “You were the bounder in the linen bags﻿—the fellow that drove the car.”
+“I was. You were within an ace of recognising me, if I hadn’t tilted my hat.”
+“Then what was Luis doing, got up in your rig?”
+“He took my passport. This is a country of passports, you know, much more efficient than anything we had in the war zone in France. He came into the Gran Seco by a back door, and so didn’t require one. But it was essential that mine should be used and that I should be believed to be out of the place. It was equally essential that I should remain here.”
+“How did you manage your present camouflage?”
+The waiter looked down with pride at his spotty shirt. “Rather successful, isn’t it? I have a bit of a graft in this line. My weeks in the Café de l’Enfer were not altogether wasted.”
+He finished his maté and lit a cigarette. He looked at the two before him, Janet with her girlish windblown grace, Archie with his puzzled honesty, and he suddenly ceased to be a waiter. His brows bent, and his voice from friendly banter became the voice of authority.
+“You must clear out at once,” he said. “Tomorrow morning. Do you know that you are walking gaily on a road which is mined in every yard?”
+“I knew it,” said Janet. “I felt in my bones that this place was accursed.”
+“You don’t know it. You cannot know just how accursed it is, and I have no time to explain. What I have to tell you is that you must go down to Olifa tomorrow morning. You will be encouraged to stay longer, but you must refuse.”
+“But look here, Sandy”﻿—it was Archie who spoke﻿—“they have nothing against us. Janet and I can’t be in any danger.”
+“No, but you are a source of danger to others. Myself, for example, and the Vice-President, Señor Rosas.”
+“Rosas﻿—I never heard of him.”
+“A very pleasant Mexican gentleman. You once knew him as Mr. Blenkiron.”
+“Good Lord! But he’s dead!”
+“He is officially dead. That is why it won’t do for him to meet old friends.”
+“Sandy dear,” said Janet, “you mustn’t treat us like this. We’re not babies. We’ll do what you tell us, but we deserve more confidence.”
+The waiter compared his Ingersoll watch with the sham ormolu clock.
+“Indeed, you do, but the story would take hours, and I have only three minutes left.
+
+===Chinese===
+
+你们一头撞进这家旅馆，我只得设这场密会自救。你们这两个没事人，一直在把我的日子搅复杂。”
+阿奇恍然大悟。“你就是穿亚麻布袋裤的那个家伙——开车的那个。”
+“正是。要不是我把帽子往下一压，你差一点认出我。”
+“那路易斯干什么去了，套着你的行头？”
+“他用了我的护照。这是个护照的国家，你知道，比我们在法兰西战区的任何一套都高效。他是打后门进的大旱原，用不着护照。可我的那本必须被使用，而且必须叫人相信我已离开此地。同样要紧的是，我得留下。”
+“你这身伪装又是怎么弄的？”
+侍者自豪地低头看看他那件斑斑点点的衬衫。“相当成功，是不是？这一行我有点门道。我在地狱咖啡馆的那几个星期没有全白费。”
+他喝完马黛茶，点上一支烟。他看看面前两位——珍妮特带着她少女似的迎风之姿，阿奇带着他一脸老实的困惑——他忽然不再是侍者了。他眉头一沉，嗓音从友好的调侃变成了权威的声音。
+“你们必须立刻走，”他说，“明早。你们知道自己正欢欢喜喜走在一条每一码都埋了地雷的路上么？”
+“我知道，”珍妮特说，“我骨子里就觉得这地方是被咒诅的。”
+“你不知道。你不知道它被咒诅到什么地步，我也没工夫解释。我要告诉你们的是：明早你们必须下奥利法去。会有人劝你们多住，你们必须拒绝。”
+“可你听着，桑迪——”说话的是阿奇——“他们没有拿住我们什么把柄。珍妮特和我不会有什么危险。”
+“没有，可你们是别人的危险源。比如我，还有副行政长官，罗萨斯先生。”
+“罗萨斯——我没听说过。”
+“一位非常和气的墨西哥绅士。你从前认得他，叫布伦基伦先生。”
+“天哪！可他死了！”
+“他在公文上死了。所以老朋友见不得他。”
+“亲爱的桑迪，”珍妮特说，“你不能这样待我们。我们不是娃娃。你怎么吩咐我们怎么做，可我们配得多一点信任。”
+侍者把他的英格索尔表对了对那座假镀金钟。
+“的确配得，可故事要讲几个钟头，我只剩三分钟了。
+
+===Original===
+
+But I will tell you one thing. Do you remember my showing you at Laverlaw the passage in the chronicle about the Old Man of the Mountain, the King of the Assassins, who lived in the Lebanon, and doped his followers with hashish and sent them about the world to do his errands? Well, that story has a counterpart today.”
+“Mr. Castor!” Janet exclaimed. “Archie liked him, but I felt that he might be a devil.”
+“A devil! Perhaps. He is also a kind of saint, and he is beyond doubt a genius. You will know more about him some day.”
+“But you are sending us away.﻿ ﻿… Sandy, I won’t have it. We are too old friends to be bundled off like stray dogs from a racecourse. You are in some awful pickle and we must help.”
+“I am sending you away,” said the waiter gravely, “because I want your help﻿—when the time comes. There’s another woman in this business, Janet, and I want you to be with her. I want you both. I pay you the compliment of saying that I can’t do without you. You will go back to Olifa to the Hotel de la Constitución, and you will make friends with an American girl there. She is expecting you and she will give you your instructions.”
+“I know,” said Janet. “She is Mr. Blenkiron’s niece﻿—a Miss Dasent. What is her Christian name?”
+The waiter looked puzzled. “I’m afraid I don’t know. I never asked her.”
+
+===Chinese===
+
+但我告诉你们一件事。还记得我在拉弗劳给你们看的那段编年史么——山中老人、阿萨辛人的王，住在黎巴嫩，拿大麻脂喂他的信徒，派他们到世上办他的差事？嗐，那故事今天有一个翻版。”
+“卡斯特先生！”珍妮特失声道，“阿奇喜欢他，可我觉得他可能是个魔鬼。”
+“魔鬼！也许。他也是一种圣徒，而且无疑是个天才。有一天你们会多知道他的。”
+“可你要把我们送走。……桑迪，我不依。咱们这么老的交情，不能像赛马场上的野狗一样被赶开。你正陷在可怕的麻烦里，我们必须帮忙。”
+“我送你们走，”侍者郑重地说，“正因为我要你们帮忙——等时候到了。这件事里还有另一个女人，珍妮特，我要你陪着她。你们两个我都要。我恭维你们一句：我没有你们不行。你们回奥利法，住宪法旅馆（Hotel de la Constitución），同那里一位美国姑娘交朋友。她在等你们，她会给你们指示。”
+“我知道，”珍妮特说，“她是布伦基伦先生的侄女——一位戴森特小姐。她的名字叫什么？”
+侍者露出困惑。“这个我说不上。我没问过她。”
+
+### VII / 七
+===Original===
+
+The waiter at the Regina was an exemplary servant. He dispensed the morning meal of fruit and coffee with soft-footed alacrity. At the midday déjeuner, when it was the custom of the Company’s officials, including some of the greatest, to patronise the hotel, he had the big round table in the north window, and in a day or two had earned the approval of his fastidious clients. Miguel was his name, and presently he was addressed by it as if he had been an old feature of the establishment. Those solemn gentlemen talked little, and at their meals they did not ransack the wine-list or summon the cook, but each had his little peculiarities of taste which Miguel made it his business to remember. He was always at their elbow, smiling gravely, to anticipate their wants. In the evening the restaurant was less full, only the guests living in the hotel and a few junior officials, for it was the custom of the magnates to dine at the club. In the evening Miguel was frequently off duty in the restaurant, engaged in other branches of hotel work, and twice a week he had his time after 7 p.m. to himself.
+The waiter did not spend his leisure hours in his attic bedroom, which was like an oven after the sun had beat all day on the slatted roof. Once or twice he joined his fellow-employees in a visit to the cinema or to a shabby little gaming-room where one drank cheap aguardiente and played a languid kind of poker. But generally he seemed to have business of his own, and the negro porter at the back entrance grew familiar with his figure arriving punctually on the stroke of midnight, and chaffed him heavily about an imaginary girl. It was no one’s business to keep a watch on this humble half-caste, whose blood showed so clearly in his shadowy fingernails and dull yellow skin. But if he had been followed, curious things might have been noted.﻿ ﻿…
+He generally made for a new block of flats on the edge of the dry hollow which separated the smelting works from the city, and he frequently varied his route thither. The place, with its concrete stairs and whitewashed walls, was not unlike a penitentiary, but it housed many of the works engineers and foremen. He would stop at a door on the third landing, consult his watch as to the hour, wait a minute or two, and then knock, and he was instantly admitted.
+
+===Chinese===
+
+雷吉娜饭店的那个侍者是个模范的仆役。他脚步轻捷地张罗水果加咖啡的早餐。正午的午宴——公司官员，连几位最大的头面人物也包括在内，惯于光顾这家饭店——他管北窗那张大圆桌，一两天里便赢得了那班挑剔的主顾的赞许。他名叫米格尔，不久人人便直呼其名，仿佛他是这家老店的固有陈设。那些庄重的先生们话不多，用餐时既不翻酒单，也不传厨子，但各人有各人小小的口味癖好，米格尔把记住这些当作本分。他总在他们肘边，郑重地微笑着，客人还没开口，他要的已经到了。晚上餐厅里人少些，只有住店的客人和几名低级职员，因为大亨们习惯去俱乐部用晚餐。晚间米格尔常不在餐厅当班，忙着饭店别的活计，一周还有两天，晚七点以后归他自己。
+这位侍者并不把闲暇消磨在阁楼卧室里——太阳在板条屋顶上晒了一整天，那屋子活像烤炉。他偶尔同伙计们去看一回电影，或去一家寒碜的小赌坊，喝劣质烧酒，打一种没精打采的扑克。但他多半像有自个儿的事，后门的黑人门房对他深夜十二点整准点回来的身影熟了，还重重地打趣他，说他有个想象中的姑娘。这么个卑微的混血儿，没人有兴趣盯他的梢——他的血统明明白白写在晦暗的指甲缝和死黄的皮肤上。可若真有人跟踪，会看出些古怪来。……
+
+===Original===
+
+Thence he would emerge in half an hour, generally accompanied by someone, and always in a new guise. Sometimes he was a dapper Olifero clerk with a spruce collar and an attaché case; sometimes in rough clothes with big spectacles, so that his former half-caste air disappeared, and he might have been an engineer from Europe; sometimes a workman indistinguishable from an ordinary hand in the furnaces. He always returned to the same door about half past eleven, and issued from it once more the waiter at the Regina.
+Between the hours of 7:30 and 11 p.m. the waiter seemed to have a surprising variety of duties. Occasionally he would pass the evening in one of the flats, or in a room in another block which adjoined the costing department. There he would meet silent people who slipped in one by one, and the conversation would be in low tones. Maps and papers would lie on the table, and there would be much talk of the names on certain lists, and notes would be pencilled alongside them. Sometimes there would be a colloquy of one or two, and then the waiter would do most of the talking﻿—but not in Spanish. Sometimes the meeting would be at a café in a back street, which could only be entered by devious ways, and there, over glasses of indifferent beer, the waiter would make new acquaintances. His manners were odd, for he would regard these newcomers as a sergeant regards recruits, questioning them with an air of authority. There were strange ceremonies on these occasions, so that the spectator might have thought them meetings of some demented Masonic lodge. Sometimes, too, the waiter in one of the rooms of the big block of flats would meet a figure with the scorched face of a countryman and the dust of the hills on his clothes﻿—often in the uniform of the Mines Police and once or twice dressed like a mestizo farmer. Then the talk would be hard to follow﻿—strings of uncouth names, torrents of excited description, and a perpetual recourse to maps.
+But the waiter’s most curious visits﻿—and they happened only twice during his time at the Regina﻿—were to a big house behind the Administration Headquarters, which stood in what for the Gran Seco was a respectable garden. At such times the waiter became the conventional clerk, very dapper in a brown flannel suit, yellow boots, and a green satin tie with a garnet pin.
+
+===Chinese===
+
+半小时后他会从那扇门里出来，多半带着人，而且总是一副新装扮。有时他是利落的奥利法小文书，衣领挺括，夹着公文包；有时一身粗布衣，架一副大眼镜，混血儿的神气一扫而空，像个欧洲来的工程师；有时是个工装汉子，同炉前的普通工人没两样。他总在十一点半前后回到同一扇门，再出来时，又是雷吉娜饭店的那个侍者。
+晚七点半到十一点之间，这位侍者的差事似乎五花八门。他有时在某套公寓里过一晚，有时在毗邻成本核算部的另一栋楼的一个房间里。在那里，沉默的人们一个接一个溜进来，谈话压得极低。桌上摊着地图和文件，大家反复推敲某些名单上的名字，在旁边用铅笔做记号。有时会商只有一两个人，这时主要靠那侍者讲——但讲的不是西班牙语。有时碰头在一家后街咖啡馆，进去得绕好几个弯，在那里，就着几杯劣质啤酒，侍者结识新朋友。他的做派古怪，看那些新来的人像军曹看新兵，带着权威的口气盘问。这些场合有些古怪的仪式，旁观的人兴许会当成疯人共济会支部的集会。有时，在大公寓楼的一间屋里，侍者还会接待一张乡村汉子般风霜的脸、一身山里的尘土——常穿着矿警的制服，一两回打扮成混血庄稼汉。那种谈话就难跟了——一串串拗口的地名，一片激动的滔滔描述，还有没完没了地翻地图。
+但这侍者最古怪的拜访——他在雷吉娜的全部日子里也只有两回——是去行政总部后面的一所大宅，宅子带着一座按大旱原的标准算体面的花园。这种时候，侍者变成了规规矩矩的小文书，棕色法兰绒西装、黄皮靴、绿缎领带别一枚石榴石别针，利落极了。
+
+===Original===
+
+He was evidently expected, for, on giving his name, he was admitted without question, and taken to a little room on the first floor which looked like the owner’s study. “Señor Garcia from the Universum”﻿—thus he was ushered in, and the occupant greeted him gruffly with “Come along, Garcia. Say, you’re late. Have you brought the figures I asked for?”﻿—followed by the injunction to the servant, “I can’t be disturbed for the next two hours, so I guess you’d better disconnect the telephone. If anyone calls, say I’m mighty busy.”
+Then the occupant of the room would lock the door and pay some attention to the windows, after which he would greet the waiter like a long-lost brother. He was a big man, with a sallow face but a clear healthy eye﻿—a man who looked as if he would have put on flesh but for some specially arduous work which kept him thin. He would catch the so-called Garcia by the shoulder as if he would hug him, then he would pat his back, and produce such refreshments as are not usually offered to a junior clerk. Strangely enough, there would be no mention of the awaited figures from the Universum.
+“How much longer can you stick it?” he asked on the second occasion. “You’re looking peaked.”
+“I’ve another week here. Then I break for the open. I doubt if I could keep it up for more than a week, for people are asking questions. Have you squared it with old Josephs and notified the Universum people?”
+The big man nodded. “But after that you’re beyond my jurisdiction. Peters in the Police is prepared for you, but it’s up to you to slip over to him without exciting comment. The cook-boy at the Universum has got to perish. Can you manage that neatly?”
+“I’ll try. I’ll have to do a lot of perishing in the next fortnight, before Luis picks me up. I’m terrified of going sick, you know. The Regina hasn’t done me any good, and the Tierra Caliente isn’t exactly a health-resort.”
+The other looked at him with affectionate anxiety.
+“That’s too bad.﻿ ﻿… I haven’t an easy row to hoe, but yours is hell with the lid off, and the almighty vexation is that I can’t do much to help you. Just at present the game’s with you. For the love of Mike keep on your feet, sonnie. You don’t mean to go far into the Poison Country?”
+“Not a yard farther than I can help. But Luis says I must be at least a couple of days there. Don’t worry. I’ll take care of myself.”
+
+===Chinese===
+
+显然人家在等他，因为一报姓名，便无人盘问地放进，领到二楼一间小屋，看模样是主人的书房。“宇宙矿来的加西亚先生”——他就这样被通报进去，主人粗声粗气地招呼：“来吧，加西亚。我说，你可来晚了。我要的数字带来了没有？”接着吩咐仆人：“往后两个钟头别让人搅我，我看你最好把电话线拔了。有人找，就说我忙得很。”
+随后主人锁上门，把窗户也料理妥当，这才像迎接失散多年的兄弟那样招呼侍者。他是个大块头，脸色蜡黄，眼睛却清亮康健——看那样子，若不是有件格外劳苦的差事把他捱瘦了，本该发起福来。他会抓住这位所谓的加西亚的肩膀，像要拥抱他，又拍他的背，端出通常不待见小文员的茶点来。奇怪的是，宇宙矿的数字一句也没人提起。
+“你还能撑多久？”第二回他问，“你气色不正。”
+“我在这儿还有一礼拜。然后就撒开腿跑。我怕撑不过一礼拜了，已经有人起疑。同老约瑟夫斯说妥了？宇宙矿那边也通知了？”
+大块头点头。“可再往后就出了我的地界。警察里的彼得斯那边给你备好了，但要不惹眼地溜到他那儿去，全看你自己。宇宙矿那个厨子小俐得没命。你能办得干净么？”
+“我试试。往后半个月我还得没好多次命，等路易斯来接我。您知道，我最怕病倒。雷吉娜没养好我，蒂耶拉·卡连特也算不得疗养地。”
+对方带着疼爱的忧愁看他。
+“太苦了。……我这条命也不好过，你那是揭了盖的地狱，最气人的是我帮不上你多少忙。眼下这局棋在你手里。千万撑住，小子。可别打算往毒乡深处去吧？”
+“能少走一码就少走一码。可路易斯说我至少得在那儿待上两天。放心，我会照顾好自己。”
+
+===Original===
+
+After that the conversation was conducted in low tones, as if even the locked door and the guarded window might have ears. But had that talk been overheard, one phrase would have puzzled the eavesdropper, a phrase which constantly recurred and was spoken by both with a certain hesitation, even in that secret room. It was “*Los Patios de la Mañana*,” which, being translated, means “The Courts of the Morning.” It might have been a mere password, or the name of some authority to which the speaker was subject, or a poetic description of a place. Most likely the last, for a map was produced﻿—an amateur map neatly drawn and coloured, inscribed not with names but with letters. It showed steep gradients, so it must have referred to some mountain district.
+At their parting the Roylances were mentioned. “They’re back in Olifa,” said the big man, “and Babs is looking after them good and sure. I’m mighty relieved that Babs has got a wise lady to keep her company. You’re certain you can make use of Sir Archibald?”
+“I can use him right enough,” was the answer, “if he’ll stay quiet on the ice till I want him.”
+---
+A week later the waiter Miguel was seen no more at the Regina. When the occupants of the big table in the north window inquired of M. Josephs, the proprietor, as to his absence, they were told that he had been lent to the mess at the Universum Mine.
+Miguel was four days at the Universum. He had a variety of tasks, for not only did he wait at table in the big adobe mess-room, but he lent a hand in the kitchen, for he was the soul of friendliness. Indeed he carried his willingness too far, for he was found in the kitchens of the compounds, where the Indian miners were fed like pigs at troughs, and was peremptorily ordered back. He had little leisure these days, but he managed to do various things not quite within the sphere of his duties. For one thing, he became intimate with the engineering staff, which contained two Scots, one American, and three Italians, and he used to gossip with them at their table when the room emptied at the end of meals. Also he was found sometimes in their office among blue prints and specimens of ore, and on these occasions the door happened to be locked. If he was not permitted inside the compounds, he used to fossick about the mines themselves, when the shifts of sallow, hollow-eyed labourers were going up or down.
+
+===Chinese===
+
+此后谈话全压在低声里，仿佛上了锁的门、看住的窗也长着耳朵。可那番话若被人偷听了去，有一个短语会让偷听的人犯糊涂——它反复出现，两人说它时都带着几分迟疑，就在那间密室里也不例外。那是“Los Patios de la Mañana”，译出来便是“晨光之庭”。它也许只是个口令，也许是说话人隶属的某个权威的名号，也许是某处地方的富有诗意的描述。多半是最后一种，因为取出了一张地图——一张业余手笔、绘制着色都工整的地图，标注的不是地名而是字母。图上坡度陡峻，所指必是某处山地。
+临别时提到了罗伊兰斯夫妇。“他们回奥利法了，”大块头说，“芭布斯稳稳当当地照看着他们呢。芭布斯身边有位明白的太太作伴，我大大松了口气。你能用得上阿奇博尔德爵士，这有把握？”
+“用是绝对用得上，”回答是，“只要他肯老老实实待在冰上，等我用他。”
+---
+一星期后，雷吉娜饭店再看不见侍者米格尔。北窗大桌的主顾们向店主约瑟夫斯先生问起他的去向，得到的答复是，他被借调到宇宙矿的食堂去了。
+米格尔在宇宙矿待了四天。他的差事五花八门，不但在土坯大饭堂里伺候开饭，还下厨房帮厨，因为他是热心肠的化身。热心得过了头，因为他被人发现在工棚区的伙房里——印第安矿工在那里像槽边的猪一样被喂食——被厉声喝回了岗位。这些天他难得清闲，却还是办成了几件职责之外的事。其一，他同工程人员混熟了——那班人里有两个苏格兰人、一个美国人、三个意大利人——饭堂散了席，他常在他们桌边闲聊。他还被撞见在他们的办公室里，混在蓝图和矿石标本中间，而且那几回，门恰巧都是闩上的。工棚区既然不让进，他便常去矿井附近转悠，专挑那些面黄眼陷的劳工换班上下的时候。
+
+===Original===
+
+Occasionally he talked to them when no overseer was at hand, and he seemed to know something of their patois, for they replied, furtively, and once or twice volubly, when no one was looking.
+The cheerful inquisitiveness of the mess waiter was his undoing. For on the evening of the fourth day there was a sad accident. Through a mysterious blunder a small packet of lentonite was detonated, and a corner of the compound wall was blown down and a great crater made in the earth. For some inexplicable reason Miguel seemed to have been in the neighbourhood at the time and he was the only casualty. Fragments of his clothing were found, and a bit of a hat which he was known to be wearing, and it was assumed that his remains were dispersed among the two acres of debris. The fatality was duly reported to the Administration and to M. Josephs, and the agreeable half-caste waiter ceased to be on the register of the Gran Seco.
+Next morning a certain Featherstone Peters, a captain of the Mines Police, whose station was ten miles or so from the Universum, introduced at breakfast to his troopers a new recruit, who had just arrived to report. Peters was a tough, grizzled fellow of fifty, who had fought for the Boers in the South African War, had been in the old Macedonian gendarmerie, and was believed by his friends to have done a good deal of gunrunning in Morocco. The new recruit, whose name was Black, was a sallow youngish man, who looked as if he had fever in his blood. He spoke English fluently but ungrammatically, and gave out that his father had been in the Italian Consulate at Alexandria. He was good company, and entertained the men with yarns which enthralled even that collection of hard citizens.
+For the next week Black was engaged on patrols far up into the Indian country. The map shows that east of the city of Gran Seco lies the land of rolling desert hills where the copper is mined, but beyond that the traveller enters a region of deep-cut desiccated valleys﻿—a plateau, but with the contours of highlands. It is the Indian territory, whence the Mines’ labourers are drawn, a place of sparse tillage but much pasturage, a place, too, which in recent centuries has been drying up, since the wretched pueblas are often on the site of what, from the ruins, must once have been considerable cities.
+
+===Chinese===
+
+没监工在跟前时，他偶尔也同劳工搭话，他们的土话他似乎懂一些，因为劳工们背着人偷偷回话，有一两回四下无人，答得还挺起劲。
+饭堂侍者这份快活的好奇心毁了他。第四天傍晚，出了一场惨祸。一个莫名其妙的大意，一小包伦托炸药被引爆，工棚围墙塌了一角，地上炸出一个大坑。出于某种说不清的缘由，出事时米格尔恰好在近旁，成了唯一的死伤者。人们找到他几片衣裳，还有一截他素日常戴的帽子，便认定他的遗骸已散布在两英亩的碎石里。这起死亡按规定报到了行政当局和约瑟夫斯先生那里，那个讨人喜欢的混血侍者就此从大旱原的名册上销了号。
+次日上午，矿警里一位费瑟斯通·彼得斯上尉——他的驻地在离宇宙矿十英里左右的地方——向他的骑警们介绍一名新招募的警员，那人是刚来报到的。彼得斯五十岁，粗悍，头发花白，南非战争中替布尔人打过仗，进过老马其顿宪兵队，朋友们相信他还在摩洛哥走私过不少军火。新警员名叫布莱克，是个面色蜡黄的年轻汉子，看着像血里有热病。他英语说得流利而不合语法，自称父亲从前在亚历山大港的意大利领事馆做事。他是个好伴儿，讲的故事把那班硬汉都听得入了迷。
+接下来一星期，布莱克被派往印第安人地区深处巡逻。地图上可以看到，大旱原城以东是起伏的荒漠丘陵产铜地带，再往里，旅人就进入一片深切的干谷地区——是高原，却带着高山的皱褶。那便是印第安人地区，矿上的劳工都从那里征来；那里耕地寥寥，牧业颇多，近几个世纪还在不断干涸，因为那些可怜的村镇，从废墟看，往往坐落在当年颇为可观的古城城址上。
+
+===Original===
+
+It is called the Tierra Caliente, for there is little shade from a merciless sun, and the stages are long from water to water. The midday heat falls like a suffocating curtain, and does not lift till night arrives with the speed of a wind from the far snows.
+It was patrol not escort duty, but the new recruit saw many of his fellow-policemen engaged in the latter task. The processions of labourers had the melancholy of a funeral cortège, and Black, who was well-read for one in his position, was reminded of the pictures of the Zanzibar slave-caravans in old books of African travel. It was a sight which visitors to the Gran Seco were not allowed to see, for there were no permits for the Indian country. The gangs bound for the Mines were not shackled, but they were closely shepherded by armed police escorts, and the faces of the men showed every degree of sullen and hopeless ferocity. But the gangs returning from the Mines to the villages were a spectacle to send a man to his prayers. “Returned empties,” Peters called them. Young men crawled and tottered like dotards, all were terribly emaciated, their eyes had lost every human quality and had the blank impassiveness of beasts. Yet the Mines were a business concern, famed for feeding their workers well and for utilising the latest scientific conclusions on hygiene and industrial fatigue. Had not the intelligent press of America and Europe borne testimony to their progressiveness?
+As Black and Peters watched one gang pass, the latter spat vigorously and observed: “I’ve never taken stock in all that meetinghouse stuff about individual liberty and the rights of man. But I guess there may be something in it. That outfit kind of makes one think.”
+Black said nothing, but his bright feverish eyes seemed to miss little. He was obviously on good terms with his officer, for he was constantly going off on little journeys of his own, which could scarcely be interpreted as police duty. These journeys took him generally into the Indian pueblas, and on two occasions he did not return to the police bivouac till the following day. He was obviously a sick man, and when the patrol reached the limit of its journey, Peters was heard to complain loudly that the new recruit should be in hospital. By this time they were nearing the eastern edge of the Indian country, with the peaks of the Cordilleras within a day’s march.
+
+===Chinese===
+
+这地方叫蒂耶拉·卡连特，因为毒日头下几乎无处遮荫，从一口水到另一口水，路程很长。正午的暑气像一幅闷死人的帘子垂下来，直到夜里才卷起——夜来得像远方雪山上吹下的一阵风那样快。
+这是巡逻，不是押送，可新警员看见不少同僚在干后一样差事。劳工的队伍带着送葬的凄凉，布莱克——就他的身份而言算是读过些书的——想起旧日非洲游记里桑给巴尔奴隶商队的插图。这景象是不许大旱原的来客看的，因为印第安人地区不发通行证。开往矿上的队伙虽不戴镖铐，却有武装警察卫队紧紧押着，男人们的脸上透着各式程度的阴郁而绝望的凶悍。而从矿上放回村去的队伙，那光景能让人当场祷告。彼得斯管他们叫“回空车”。年轻人爬着、摇晃着，像老朽一样，个个瘦得吓人，眼睛里人的东西荡然无存，只剩牲口似的空茫麻木。可矿上分明是家买卖行，以伙食优厚著称，以采用卫生与工业疲劳的最新科学结论著称。美国和欧洲的那些有见识的报刊，不是还作证称道它们的进步么？
+一队人马经过时，布莱克和彼得斯望着，后者狠狠啐了一口，说：“个人自由啦、人的权利啦，教堂里那一套，我从来不买账。可我寻思这里头兴许真有点名堂。那一伙东西，叫人不由得想。”
+布莱克不言语，可他那双发亮的、热病似的眼睛似乎什么也没漏掉。他显然很得长官的欢心，因为他三天两头独自出去跑小差事，那怎么也算不得警务。这些跑动多半把他带进印第安村镇，有两回他到第二天才回警察的露营地。他显然是个病夫，巡逻到达终点时，听见彼得斯大声抱怨，说新警员该进医院。这时他们已逼近印第安人地区的东缘，科迪勒拉的雪峰已在一天行程之内。
+
+===Original===
+
+The land was changing, for they had come to a watershed. The line of the great mountains was not the watershed, for, as in the case of the Nepal Himalaya, they stood a little beyond it. It was a country of running waters, and the streams flowed east, cutting a path through the range in deep gorges on their way to the distant Orazon.
+They arrived at a ruined village of mud where a couple of Indians had made their camp﻿—hunters they seemed, tall active fellows of a different stamp from the broken men of the pueblas. Peters appeared to know them, for he called them by their names, and addressed them in pidgin Spanish which they understood. That night he told his troopers that the patrol was ended. He had been instructed to report on this eastern frontier of the Gran Seco, and next morning they would turn back. All to the east, he told them, was a God-forgotten country, which nature and man had combined to make unhealthy for Christians. He asked questions of the Indians and expounded their replies. There was fever there, and much poison, and very bad men, and valleys so deep that from the bottom one could see by day the stars and the moon. The troopers were impressed, and looked anxiously at the menacing mountain wall, with its coronal of snowfields now rosy in the afterglow.
+But next morning Black was in no state to travel. Peters condemned the cussedness of things and declared that he could not afford to wait another hour. He was not unkind, and he did his best to ease the sufferer, but duty was duty and his called him back to headquarters. Black must be made as comfortable as possible, and the two Indians, whom he knew to be trustworthy, would look after him till the bout of fever had passed, and put him on his way home. After breakfast the patrol jingled off up the slope, and left Black wrapped in a foxskin kaross, drowsing in a corner of the ruins, while the Indians twenty yards off sat hunched and meditative beside their brushwood fire.
+Black was really sick, but not with malaria. His vitality had run down like a clock, since too much had been demanded of it, and his trouble was partly a low nervous fever, and partly a deep fatigue. When the police had been gone an hour, the two Indians held a consultation on his case. Then they proceeded to strange remedies.
+
+===Chinese===
+
+地势在变，他们到了一道分水岭。大山的山脊并不是分水岭——同喜马拉雅在尼泊尔的样子一样，大山还站在分水岭再过去一点。这是一片流水的国土，条条溪河东流，在深谷里切开山脉，奔向远方的奥拉松河。
+他们到了一座败落的泥墙村子，两个印第安人在村里扎了营——看模样是猎人，个子高，手脚矫健，同村镇里那些垮掉的人全然两路。彼得斯像是认识他们，叫得出名字，还用他们听得懂的洋泾浜西班牙语同他们讲话。当夜他告诉骑警们，巡逻到此为止。他奉命察看大旱原这段东边边境，明早回转。东边那些地方，他告诉大家，全是上帝忘了的国土，天时和人事凑在一处，专叫基督徒待不住。他向印第安人问话，又转述他们的回答。那边有热病，有许多毒物，有很坏的人，还有深得谷底白天也看得见星星月亮的谷。骑警们肃然，忧心忡忡地望着那堵逼人的山墙，墙头一冠雪原正在余晖里泛红。
+可第二天早晨，布莱克已病得起不了路。彼得斯咒骂世事的别扭，声明自己一个钟头也等不起。他不刻薄，尽力让病人好受些，可差事是差事，差事在唤他回营部。布莱克要安置得尽量舒服，那两个印第安人——他知道靠得住——会照看他，等热病这一阵过去，再送他上路。早饭后，巡逻队叮叮当当上坡去了，留下布莱克裹着狐皮氅，在残垣一角打盹，印第安人在二十码外弓着腰，守着柴火堆出神。
+布莱克真病了，但不是疟疾。他的生命力像一座钟走完了发条，因为要它做的太多；他的病症，一半是低烧的神经热，一半是深透的疲惫。警察走后一个钟头，两个印第安人就他的病商议了一番。随后他们着手奇怪的治疗。
+
+===Original===
+
+They seemed to be friends of his, for he grinned when they bent over him and submitted readily to their ministrations. The country was volcanic, and close at hand, hidden in a crinkle of the hills, a hot sulphur spring bubbled from the rocks. They undressed him, and carried him, wrapped in the kaross, to the pool, where they plunged him into the most violent bath which he had ever encountered. Then they dried him roughly with a fine leather poncho, and rubbed the skin of his back and chest with an aromatic ointment. After that one of them massaged him for the space of an hour, a cunning massage which seemed to remould flaccid muscles and adjust disordered nerves and put him into a state of delicious stupor. Lastly, he was given a bitter brew to drink, and then permitted to sleep. This he proceeded to do for eighteen hours, and when he awoke in broad daylight the following morning his head was cool and his eye was clear, though he was still shaky on his feet. Peters had left enough provisions, and he ate the first enjoyable meal he had known for weeks.
+There was another figure at breakfast, a fair young man with a golden-brown skin, who, judging by the dust on his boots and breeches, had ridden far that morning.
+“My felicitations, Señor,” the newcomer said. “I do not think you have taken any hurt in the last weeks, and that is a miracle. But where we are now going we must go on our feet, and for that you are not yet able. I am in command for the moment, and my orders are that today you rest.”
+So Black slept again and awoke in the afternoon with a most healthy hunger. The newcomer sat by him and rolled and smoked many cigarettes, but he would not permit the patient to talk. “Time enough, my friend. We do not part company for a little while. But I will show you this to cheer you.”
+He exhibited a small tinsel medal, such as humble pilgrims purchase at some famous shrine. On one side it bore a face which was clearly that of the Gobernador of the Gran Seco.
+Black puzzled over it, for he was still dazed, and asked whose was the head.
+“It is that of our noble leader,” the young man laughed. “Yours and mine﻿—he who is to lead this unhappy people to freedom.”
+Black seemed to see the obscure joke, for he too laughed.
+“Jesucristo!” said the young man, “but that is a chief to fight for!”
+
+===Chinese===
+
+他们像是他的朋友，因为他们俯身看他时他咧嘴笑了，乖乖受他们摆布。这一带是火山区，近旁山坳里藏着一眼滚热的硫磺泉，从岩缝里咕嘟冒泡。他们替他脱光，连氅裹着抬到泉边，把他浸进他生平领教过的最凶猛的一浴。然后用一张细皮篷布把他粗粗擦干，往他胸背的皮肤上抹芳香的油膏。随后其中一人给他按摩了一个钟头——手法精妙，仿佛把松弛的肌肉重新捏塑，把错乱的神经一一归位，把他放进一种美滋滋的迷离境界。末了，给他喝下一剂苦汤，准他睡觉。这一觉他足足睡了十八个钟头，次日上午大天亮醒来，头是凉的，眼神清亮，只是脚下还虚。彼得斯留下了足够的口粮，他几个星期以来头一回吃了顿香的。
+早餐桌上还有一个人，一个金褐色皮肤、头发浅黄的青年，看他靴子上、马裤上的尘土，那天早晨已经跑了不近的路。
+“恭喜您，先生，”新来的人说，“我看这几个礼拜您没落下什么伤损，这是奇迹。可我们要去的地方，接下来得靠两条腿，眼下您还走不动。这一刻我负责，我接到的命令是：今天您休息。”
+于是布莱克又睡了一觉，下午醒来，胃口好得康健。新来的人坐在他旁边，卷了一支又一支烟抽着，却不许病人说话。“有的是工夫，我的朋友。咱们还得做一阵子伴呢。不过我给您看样东西，给您提提神。”
+他出示一枚小小的箔质纪念章，是穷香客们在哪处名圣地里买的那种。一面铸着一张脸，分明是大旱原总督的脸。
+布莱克还晕着，对着它纳闷，问那是谁的头像。
+“咱们高贵的领袖的，”青年笑道，“您的和我的——他要领这不幸的人民走向自由的那一位。”
+布莱克像是参透了这个晦涩的玩笑，因为他也笑了。
+“Jesucristo！”青年说，“这才是一位值得为之而战的首领！”
+
+### VIII / 八
+===Original===
+
+Black slept soundly all night, and next morning rose renewed in body and mind. The party set out down the glen of the stream, one of the Indians carrying food and blankets, while the other remained behind with the horses. Black had his pistol, but he had left his police carbine at the bivouac, while the newcomer had no weapon at all. “What do I want with a gun?” he had said lightly in reply to his companion’s question. “We are going into the Poison Country﻿—*El País de Venenos*﻿—where lead and powder are trivial things. A gun is of as little use as a single lifebelt would be to a man proposing to cross the Atlantic in a skiff. We are now in the hands of the older gods.”
+It was a strange land which they entered, when the stream which they were descending plunged into the shadow of the high peaks. It was fed by many affluents, and presently became a considerable river, running in a broad grassy vale on which the dew lay like hoarfrost. Suddenly the hills closed in like a wall, and the stream leaped in a great spout into a profound ravine, where in potholes and cascades it poured its way from shelf to shelf of the mountain ribs. The sides of the glen were cloaked with bush, which in the lower levels became tall timber trees. In the woody recesses the freshness went out of the air, mosses and creepers muffled the tree-trunks, gaudy birds and butterflies flitted through the branches, and a hot, headachy languor seemed to well out of the sodden ground.
+The party, guided by the Indian, kept high above the stream, following paths no wider than a fox’s track. As they advanced they descended, the ravine opened, and from a promontory they looked into a great cup among the cliffs, brimming with forest, with above on the periphery the hard bright line of the snows. Black, who was apparently something of a scholar, quoted Latin. It was a sight which held the two men breathless for a moment. Then Luis shook his head. “It is beautiful, but devilish,” he said. “The malevolence rises like a fog,” and Black nodded assent.
+They found themselves in an eery world, as if they were sunk deep in a hot sea. Moisture streamed from every twig and blade and tendril, and a sickening sweetness, like the decaying vegetation of a marsh, rose from whatever their feet crushed. Black remarked that it was like some infernal chemist’s shop.
+
+===Chinese===
+
+布莱克整夜睡得沉，次日清晨起身，身心都换了新。一行人顺溪谷下行，一个印第安人背着食物和毯子，另一个留在原地看马。布莱克带着手枪，警察卡宾枪却留在了露营地，而新来的那位根本没带武器。“我要枪干什么？”他回答同伴的疑问时说得轻飘飘，“我们要进的是毒国——*维诺索之国*（El País de Venenos）——在那儿，铅和火药都是小事。枪的用处，跟一个打算乘小艇横渡大西洋的人手里一件救生衣差不多。我们如今在古老众神的手心里了。”
+他们进入的是一片古怪的土地，下行的溪水一头扎进高峰的阴影里。它接纳了许多支流，不久便成了一条可观的河，流在宽阔的草谷里，谷上的露水像白霜。忽然，山像墙一样合拢，溪水化作一股巨大的喷流，跃进一道深不可测的峡谷，在壶穴和瀑布里，沿着山肋一层层石台倾泻而下。峡谷两坡披着灌木，到低处便成了高大的林木。树林深处，空气里的清新没有了，苔藓和藤蔓裹住树干，艳丽的鸟和蝶在枝间穿飞，一种热烘烘、叫人头痛的倦意，仿佛从湿透的地里渗出来。
+一行人在印第安人引领下，始终走在高出溪水的地方，沿着比狐狸足迹宽不了多少的小径。他们边走边降，峡谷敞开，从一个岬角上，他们望进峭壁间一座盛满森林的大杯，杯口外围，是雪的又硬又亮的线。布莱克显然算得半个读书人，引用了一句拉丁文。那景象把两个人惊得屏了片刻的息。随后路易斯摇头。“美，可是邪。”他说，“那恶意像雾一样往上升。”布莱克点头赞同。
+他们发现自己置身一个阴森的世界，仿佛沉在一片炎热的大海深处。每一根细枝、每一片叶、每一条卷须都淌着水汽，脚下踩碎的一切，都升起一种令人作呕的甜，像沼泽里腐烂的植物。布莱克说，这像一间地狱的药房。
+
+===Original===
+
+Under the Indian’s direction they took curious precautions. Each man drew on leather gauntlets which strapped tight on the wrist. Each shrouded his face and neck with what looked like a fine-meshed mosquito-curtain. Also they advanced with extreme caution. The Indian would scout ahead, while the other two waited in the sweltering vapour-bath. Then he would return and lead them by minute tracks, now climbing, now descending, and they followed blindly, for in that steaming maze there was neither prospect nor landmark.
+That there was need for caution was shown by one incident. The Indian hurriedly drew them off the trail into the cover of what looked like a monstrous cactus, and from their hiding-place they watched four men pass with the softness of deer. Three were Indians, not of the pueblas in the Tierra Caliente, for they were tall and lean as the Shilluks of the Upper Nile. The fourth was a white man in shirt and breeches, gauntleted and hooded, and his breeches were the type worn by the Mines Police. But he was not an ordinary policeman, for, as seen under the veil, his face had the pallor and his eyes the unseeing concentration of the magnates of the Gran Seco.
+Black looked inquiringly at Luis, who grinned behind his mosquito-mask. “One of the Conquistadors,” he whispered, and the other seemed to understand.
+In that long, torrid day the party neither ate nor drank. Just before nightfall they descended almost to the floor of the cup, where they were within hearing of the noise of the river. Here they moved with redoubled caution. Once they came out on the stream bank, and Black thought that he had never seen stranger waters. They were clear, but with purple glooms in them, and the foam in the eddies was not the spume of beaten water, but more like the bubbling of molten lead. Then they struck inland, climbed a tortuous gully, and came into a clearing where they had a glimpse of a cone of snow flaming like a lamp in the sunset.
+The place was cunningly hidden, being a little mantelpiece between two precipitous ravines﻿—on the eyebrow of a cliff, so that from below it was not suspected﻿—and protected above by a screen of jungle. An empty hut stood there, and the Indian proceeded to make camp. A fire was lit in a corner, and water from the nearest rivulet put on to boil.
+
+===Chinese===
+
+遵照印第安人的指点，他们采取了古怪的预防。每人戴上皮长手套，腕口扎紧。每人用一张看着像细孔蚊帐的东西罩住脸和脖颈。他们前进得也极端小心。印第安人先探路，另外两人便在那蒸笼似的水汽里等。随后他回来，领他们走细微的小径，一时攀，一时降，他们盲目地跟着，因为在那蒸腾的迷宫里，既没有远景，也没有地标。
+有一桩事证明这谨慎不是多余。印第安人慌忙把他们拉下小径，躲进一株样子怪诞如巨型仙人掌的东西后面，从藏身处，他们看着四个人踩着鹿一般轻的步子过去。三个是印第安人，不是热地那些普韦布洛的人，因为他们又高又瘦，像上尼罗河的希卢克人。第四个是白人，穿衬衫和马裤，戴手套、罩头巾，那条马裤正是矿区警察的制式。可他不是寻常警察，因为面纱底下看得分明，他的脸带着大旱原巨头们那种苍白，眼睛带着那种目中无物的专注。
+布莱克询问地看路易斯，路易斯在蚊帐面具后面到嘴一笑。“征服者之一。”他悄声说，对方像是懂了。
+在那漫长的酷热白昼里，一行人不吃也不喝。天黑之前，他们几乎降到杯底，河水的喧声已在耳内。这里他们加倍小心。有一回他们来到河边，布莱克想，他从未见过这样古怪的水。水是清的，却含着紫色的幽暗，漩涡里的泡沫不是拍打出来的水沫，倒更像熔铅的翻泡。随后他们折向内陆，爬上一条曲折的冲沟，进入一片林中空地，望见一座雪锥，像一盏灯在落日里燃烧。
+这地方藏得刁钻，是两道陡峡之间一小块壁炉架似的石台——在悬崖的眉棱上，底下无从起疑——上头又有丛林遮屏。那里立着一间空屋，印第安人动手扎营。角落里生了火，最近溪流里的水坐上烧开。
+
+===Original===
+
+It might have been a Jewish feast, for all three went through elaborate purification ceremonies. Food had been brought with them, but no morsel of it was touched till the hands of each had been washed with a chemical solution. The food-box was then sealed up again as carefully as if it were to be cached for months. The hut floor was swept, and before the bedding was laid down it was sprayed with a disinfectant. There was no window, and the door was kept tightly shut, all but a grating in it over which Luis fastened a square of thick gauze netting. The place would have been abominably stuffy but for the fact that with nightfall a chill like death had crept over the land, as if with the darkness the high snows had asserted their dominion.
+Later in the night men came to the hut, silently as ghosts, brought by the Indian, who, though not of their tribe, seemed to know them and speak their tongue. They were of the same race as the three whom the travellers had encountered in the forest that afternoon and had stepped aside to avoid. Strange figures they were, lean and tall, and in the lantern light their cheekbones stood out so sharp that their faces looked like skulls. Their eyes were not dull, like those of the Gran Seco magnates, but unnaturally bright, and their voices had so low a pitch that their slow, soft speech sounded like the purring of cats. Luis spoke to them in their own language and translated for Black’s benefit. When they had gone, he turned to his companion.
+“You have seen the people of the País de Venenos. An interesting case of adaptation to environment? What would the scientists of Europe not give to investigate this curiosity? These men during long generations have become immune to the rankest poison in the world.”
+“They terrify me,” said Black. “I have seen men very near to the brutes, but these fellows are uncannier than any beast. They are not inhuman, they are unnatural. How on earth did you get a graft here?”
+“They have their virtues,” said Luis, “and one of them is faithfulness. My graft is ancestral. Centuries ago one of my family came here and did them a service, and the memory is handed down so that only a Marzaniga can go among them. Indeed, I think that my blood has something of their immunity. I take precautions, as you see, but I do not know if in my case they are so needful.”
+Black asked about the poison.
+
+===Chinese===
+
+那简直像一场犹太教的节日，因为三个人都行了繁复的洁净礼。食物是随身带来的，可谁的手没用药水洗过，谁也不碰一口。食物箱随后又仔细封好，像要窖藏几个月。屋地扫过，铺盖放下之前，先喷了消毒药水。屋里没有窗，门关得严严实实，只留门上一道格栅，路易斯在格栅上钉了一方厚纱网。若不是入夜后一种死一样的寒意悄悄罩下大地——仿佛黑暗一临，高处的雪便宣告了它们的统治——这屋子本会闷得可憎。
+夜里稍晚，有人来到屋前，安静得像鬼，是那印第安人引来的，他虽非他们的族人，却像认得他们，会说他们的话。他们同那天下午旅人在林中相遇、闪身避过的那三个人同族。古怪的人形，又瘦又高，灯光里颧骨突得锋利，脸像骷髅。他们的眼睛不呆，不像大旱原的巨头，而是亮得反常，嗓音低到他们那缓慢轻柔的谈话听着像猫的呼噜。路易斯用他们的语言同他们交谈，又替布莱克翻译。他们走后，他转向同伴。
+“你见过维诺索之国的人民了。适应环境的一个有趣例证？欧洲的科学家们若能研究这桩奇观，还有什么舍不得给的？这些人经过许多世代，已对世上最霸道的毒有了免疫力。”
+“他们叫我害怕，”布莱克说，“接近禽兽的人我见过，可这些人比任何野兽都更异样。他们不是非人，是不自然。你到底在这儿怎么有的门路？”
+“他们有他们的德行，”路易斯说，“其一便是忠。我的门路是祖传的。几百年前，我家有一个人到了这里，帮过他们的忙，这记忆代代传下，所以只有马尔萨尼加家的人能在他们中间行走。说实在的，我想我的血里也带着几分他们的免疫。你也看见了，我采取预防，可就我而言，是不是真少不了，我自己也不知道。”
+布莱克问起毒物。
+
+===Original===
+
+“They are many,” he was told. “There is poison here in earth and water, in a hundred plants, in a thousand insects, in the very air we breathe. But the chief is what they call *astura*﻿—the drug of our friends the Conquistadors. Once this country was guarded like a leper-settlement, so that nothing came out of it. Now, as you know, its chief product is being exploited. The Gran Seco has brought it within its beneficent civilisation.”
+The Indian was already asleep, and, as the two white men adjusted their blankets, Black commented on the utter stillness. “We might be buried deep under the ground,” he said.
+“There is no animal life in the forest,” was the answer, “except insects. There are no birds or deer or even reptiles. The poison is too strong. But there is one exception. Listen!”
+He held up his hand, and from somewhere in the thickets came a harsh bark, which in the silence had a horrid savagery.
+“Jackal?” Black asked.
+“No. That is one of our foxes. They are immune, like the men, and they hunt on the uplands above the forest where there is plenty of animal life. I think they are the chief horror of the place. Picture your English fox, with his sharp muzzle and prick ears, but picture him as big as a wolf, and a cannibal, who will rend and eat his own kind.”
+As Black fell asleep, he heard again the snarling bark and he shivered. It was as if the devilishness of the Poison Country had found its appropriate voice.
+They stayed there for four days, and in all that time they did not move from the little mantelpiece. Every night ghosts which were men slipped out of the jungle and talked with them in the hut. Black fell ill again, with his old fever, and Luis looked grave and took the Indian aside. The result was that on the third night, when the men came and Black lay tossing on his couch, there was a consultation, and one of the visitors rolled in his hands a small pellet. It began by being a greyish paste, but when rolled it became translucent like a flawed pearl. Black was made to swallow it, and presently fell into a torpor so deep that all the night Luis anxiously felt his heartbeats. But in the morning the sickness had gone. Black woke with a clear eye and a clean tongue, and announced that he felt years younger, and in the best of spirits.
+“You have tasted *astura*,” said Luis, “and that is more than I have ever done, for I am afraid.
+
+===Chinese===
+
+“多的很，”他得到的回答是。“这儿的毒，在地里，在水里，在百样植物里，在千种虫豸里，在我们呼吸的空气本身里。可头一号的，是他们叫做*阿斯图拉*的那味——我们征服者朋友们的药。从前，这地方像麻风隔离区一样被看守着，任何东西出不来。如今你知道，它的头号产品正在被开采。大旱原已把它收进了它那造福万方的文明。”
+印第安人已经睡了，两个白人铺毯子的时候，布莱克说起这彻骨的寂静。“我们像被深深埋在地下。”他说。
+“森林里没有动物，”回答是，“除了虫。没有鸟，没有鹿，连爬虫都没有。毒太重了。可有一个例外。听！”
+他举起手，灌木丛里什么地方传来一声刺耳的吠叫，在那寂静里有一种可怖的凶蛮。
+“豺？”布莱克问。
+“不。那是我们的一种狐狸。它们同人一样免疫，在森林上头的高地上打猎，那里动物多得很。我想，它们是这地方头一号的恐怖。想象你的英国狐狸，尖嘴，竖耳，再把它想象得狼一样大，而且是食同类的，会撕碎并吃掉自己的同类。”
+布莱克入睡时，又听见那狞吠，他打了个寒嗊。仿佛毒国的邪毒找到了与它相称的嗓子。
+他们在那里待了四天，四天里没有离开过那小小的壁炉架。每夜，人形的鬼影从丛林里溜出来，在屋里同他们谈话。布莱克又病了，还是那老热病，路易斯神色凝重，把印第安人拉到一边。结果是第三夜，那些人来时，布莱克正躺在铺上翻腾，便有一场会诊，一个来客在掌心搓一粒小药丸。起先是灰色的膏，搓着搓着变得半透，像一粒有瑕疵的珍珠。布莱克被让着吞了它，不久便陷入一种极深的昏沉，整夜里路易斯焦心地摸他的心跳。可到了早晨，病去了。布莱克醒来，眼清明，舌苔净，宣称自己年轻了好几岁，精神好到极点。
+“你尝了*阿斯图拉*，”路易斯说，“这我可从来没有过，因为我不敢。
+
+===Original===
+
+You will have no more, my friend. It cures fever, but it makes too soon its own diseases.”
+The four days were cloudless and very warm. The forest reeked in the sunshine, and wafts of odours drifted up to the mantelpiece, odours such as Black had never before known in nature. The place seemed a crucible in some infernal laboratory, where through the ages Natura Maligna had been distilling her dreadful potions. His dreams were bad, and they were often broken by the yelp of the cannibal foxes. Horror of this abyss came on him, and even Luis, who had been there before and had grown up with the knowledge of it, became uneasy as the hours passed. These days were not idle. Information was collected, and presently they had a fairly complete knowledge of the methods by which those whom they called the Conquistadors worked. Then on the last night came a deluge of rain, and Luis looked grave. “If this continues,” he said, “we may be trapped; and if we are trapped here, we shall die. Then it will be farewell to the Courts of the Morning, my friend.”
+But in the night the rain stopped, and at dawn they hooded and gauntleted themselves and started back. It was a nightmare journey, for the track had become slime, and the queer smells had increased to a miasma. Their feet slipped, and they made shrinking contact with foetid mud and obscene plants whose pallid leaves seemed like limbs of the dead. The heat was intense, and the place was loud with the noise of swollen rivulets and the buzz of maleficent insects. Black grew very weary, but Luis would permit of no halt, and even the Indians seemed eager to get the journey over.
+They did not reach their old camp till the darkness had long fallen, but the last hour was for Black like an awakening from a bad dream. For he smelt clean earth and herbage and pure water again, and he could have buried his face in the cool grass.
+---
+The next day they left the Indians behind and rode over the mountains by intricate passes farther to the south, which brought them to a long valley inclining to the southwest. Three nights later they slept in an upland meadow, and by the following evening had crossed a further pass and reached a grassy vale which looked westward to the plains. Luis pointed out a blue scarp to the north.
+“That is the Gran Seco frontier,” he said. “It is guarded by patrols and blockhouses, but we have outflanked them.
+
+===Chinese===
+
+你不会再有了，我的朋友。它治热病，可它自己的病来得太快。”
+那四天无云，而且很暖。森林在阳光下蒸腾，一团团气味升上壁炉架，那些气味，布莱克在自然界从没领教过。这地方像某间地狱实验室里的一只甘埚，“恶毒的自然”（Natura Maligna）在那里世世代代蒸馏她可怕的药剂。他梦得凶，又常被食人狐的吠叫惊断。这深渊的恐怖压上他，连从前到过这里、自幼便知道它的路易斯，随着时辰过去也焦躁起来。这些天并没有白过。情报收集起来了，不久，他们对他们称之为征服者的那班人的行事法门，就有了相当完整的认识。随后，最后一夜来了一场滂沱大雨，路易斯神色一棗。“再这么下，”他说，“我们可能被困住；困在这儿，我们就死定了。那就要永别晨光苑了，我的朋友。”
+可夜里雨停了，拂晓时分，他们罩上面罩、戴好手套，动身回程。那是一场噩梦般的旅程，小径成了烂泥，古怪的气味浓成瘴气。脚下打滑，他们缩着身子接触恶臭的泥浆和那些苍白的叶子像死人肢体的污秽植物。热得厉害，满耳是涨水的溪流的喧声和恶毒虫豸的嗡嗡。布莱克疲乏到了极点，路易斯却不许停，连印第安人也像急着赶完这趟路。
+他们摸黑很久之后才回到旧营地，可最后那一个钟头，对布莱克像从一场噩梦里醒来。因为他又闻到了干净的土地、草叶和清水，他真想把脸埋进凉凉的草里。
+---
+第二天，他们把印第安人留下，骑马翻山，走南边更曲折的隘口，进了一条向西南倾斜的长谷。三夜之后，他们睡在一块高地草甸上，次日傍晚又翻过一道山口，到达一条向西望着平原的草谷。路易斯指了指北面一线青色的陡崖。
+“那是大旱原的边界，”他说，“有巡逻队和碉堡守着，可我们已经绕到了它们外头。
+
+===Original===
+
+I have brought you by a way which the Gobernador does not know﻿—only those of my family and perhaps two others. We may relax now, for our immediate troubles are over.”
+They slept at a camp of vaqueros, and in the morning Black had several surprises. The first was an ancient Ford car which stood under a tarpaulin in the corner of one of the cattle-pens. The second was the change in his garb upon which Luis insisted. The uniform of the Mines Police was carefully packed in the car, and in its place he was given the cotton trousers and dark-blue shirt of an ordinary peon on the estancias. Luis drove the Ford all day through rolling savannah, with beside him a lean mestizo servant, to whom he talked earnestly, except when they halted for food at an inn or met other travellers. In the evening they came to a big hacienda, low and white, with wide corrals for cattle, and red-roofed stables which suggested Newmarket.
+Half a mile from the place a girl, who had seen them approaching, cantered up to them on a young Arab mare. The car slowed down, and driver and peon took off their hats.
+“You are a day behind time,” she said.
+“Well, what about it, Miss Dasent?” It was the peon who spoke, and there was anxiety in his tone.
+“Only that you have missed his Excellency the Gobernador,” said the girl in her pleasant Southern voice. “He paid us a visit of ceremony yesterday, to talk about horses. Curious that he should have chosen the day you were expected. Don Mario thinks that Lord Clanroyden had better not sleep in the house. If he will get out at the gate of the cattle-yard, I will show him the way to the overseer’s quarters.”
+
+===Chinese===
+
+我带你们走的是总督不知道的一条路——只有我家的人，外加也许两个人知道。现在我们可以松口气了，眼下的麻烦过去了。”
+他们在一处牧工营地过夜，早晨，布莱克得了几个意外。头一个，是一辆老式福特车，蒙着帆布，停在牛栏一角。第二个，是路易斯坚持的改装。矿区警察的制服仔细收进了车里，换上一身棉布裤和深蓝衬衫，扮成牧场上寻常的雇工。路易斯亲自开那辆福特，跑了一整天起伏的稀树草原，身边坐着一个瘦削的混血仆人，除了在小客店停车吃饭或遇上别的旅人，他一路同那人认真地说话。傍晚，他们来到一座大庄院，低而白，牛栏宽大，红顶的马厩叫人想起纽马克特。
+离庄院半英里，一位望见他们驶来的姑娘，骑一匹年轻的阿拉伯母马小跑着迎上来。车慢下来，司机和雇工都摘了帽。
+“你们比约定的晚了一天。”她说。
+“嗐，那怎么了，戴森特小姐？”说话的是那雇工，口气里带着焦急。
+“也没什么，只是你们错过了总督阁下，”姑娘用她那好听的南方口音说，“他昨天来做了礼节性的拜访，谈马。真凑巧，他偏偏挑了你们该到的日子。堂马里奥觉得，克兰罗伊登勋爵最好别睡在宅子里。要是他肯在牛栏门口下车，我就领他去总管的住处。”
+
+### IX / 九
+===Original===
+
+When Archie and Janet came down to dinner that evening at Veiro they found Don Luis de Marzaniga, a little thinner and browner than before, but spruce and composed as if he were about to dine at his Olifa club. He kissed Janet’s hand, and asked Archie if he had enjoyed the weeks since his return from the Gran Seco.
+“I’ve been obeying orders,” was the answer. “There’s my commander-in-chief. She’ll tell you how docile I’ve been, and how I’ve never bothered her with questions, though Janet and I are sick with curiosity.”
+The tall girl, whose name was Barbara Dasent, smiled. “I’ll testify that he has been a good boy.”
+She was very slim, and at first sight the delicate lines of her neck and her small head gave her an air of fragility﻿—an impression presently corrected by the vigour and grace of her movements. Her face was a classic oval, but without the classic sculptural heaviness, her dark hair clustered about her head in childish curls, her clear skin had a healthy pallor which intensified the colouring of lips and eyes. These eyes were a miracle﻿—deep and dark, at once brooding and kindling, as full of changes as a pool in the sunlight, and yet holding, like a pool, some elemental profundity. The lashes were long and the eyebrows a slender crescent. Janet had crossed the room and stood beside her, and each was to the other a perfect foil. Yet, though they had no feature in common, there was an odd kinship, due perhaps to the young freedom of each, their candid *regard* and a certain boyish gallantry of bearing.
+At dinner, under the Sanfuentes Murillo, Luis cross-examined Archie about his recent doings. It appeared that, on Miss Dasent’s instructions, he had been travelling widely in the coastal flats of Olifa. He had been given introductions from the Minister of Defence, and had been the guest of several regiments, attended an infantry camp of instruction, and taken part in cavalry manoeuvres. Also he had visited various flying-stations, and had made several flights. The result was unqualified admiration.
+“I can’t claim to be a military pundit,” he said, “but I know a first-class thing when I meet it. All I have to say is that Olifa has got the most completely professional outfit I have ever seen. There isn’t one lesson of the Great War she hasn’t learned. Her infantry tactics are the sort of thing we were feeling our way to before the Armistice.
+
+===Chinese===
+
+当晚，阿奇和珍妮特在维罗下楼用晚餐，见到堂路易斯·德·马尔萨尼加——比先前略瘦略黑，却依旧衣冠楚楚、从容自若，像正要去他的奥利法俱乐部用饭。他吻了珍妮特的手，问阿奇自大旱原回来后这几个星期过得如何。
+“我一直服从命令，”对方答道，“我的总司令就在那儿。她会告诉你们我多么听话，多么从不拿问题烦她——虽然珍妮特和我都好奇得要命。”
+那位高挑姑娘——她名叫芭芭拉·戴森特——微笑道：“我作证，他一直是个乖孩子。”
+她身段十分纤细，乍一看，颈项和小脑袋的纤细线条给她一种易碎的意味——这印象很快就被她动作的劲健和优美纠正了。她的脸是古典的鹅蛋形，却没有古典雕塑的沉重；深色头发挽着孩子气的鬈，围在头边；清透的肌肤是一种健康的苍白，衬得唇与眼的颜色更深。那双眼睛是个奇迹——又深又黑，既沉静又易燃，像阳光下的池塘一样变幻不定，又像池塘一样，藏着某种本源的深。睫毛很长，眉是一弯细细的新月。珍妮特已穿过房间站到她身旁，两人互为绝妙的映衬。她们虽无一相像的五官，却有一种奇特的亲缘，也许因为彼此都有年轻的自由、坦率的*注视*，和某种少年气的英姿。
+晚餐桌上，在那幅桑富恩特斯家的穆里略底下，路易斯盘问阿奇近来的行止。原来，奉戴森特小姐之命，他在奥利法的滨海平原上广泛游历了一番。他有国防部长的介绍信，做过几个团的宾客，参观过一步兵训练营，还参加了骑兵演习。他还到过几个飞行站，飞过几回。结果是无保留的赞美。
+“我不敢自称军事权威，”他说，“可好东西我一见面就认得。我只想说：奥利法拥有我平生所见最彻底的职业化配备。大战的每一课她都学到了。她的步兵战术，正是我们停战前摸索着要走到的那一路。
+
+===Original===
+
+Her tanks are the latest pattern, better than anything I’ve seen in England, and, by Jove, she knows how to use them. Her army is mechanised to the full, but not too far, for she has the sense to see that cavalry rightly handled will never be out of date. And she has an amazing good staff, picked from up and down the earth, all as keen as mustard﻿—like what we used to imagine the German staff to be, but less hidebound. Of course I don’t know what strength she has in the way of reserves, and I can’t speak of the fighting spirit, but there’s no doubt she has a most efficient standing army for a nucleus. What puzzles me is why she should want anything so good when she’s so secure.”
+Luis asked about the Air Force.
+“That was the only thing with which I was a little disappointed,” Archie replied. “It’s extraordinarily good in the scientific way﻿—the last word in machines and engines and all that sort of thing﻿—but just a little lacking in life. Those chaps don’t spend enough hours in the air. They’ve got all the theory and expert knowledge they can carry, but they haven’t got as much devil as we have. Too serious, I should say. Keener about the theory than the game.”
+Luis had been listening closely. “You are very near the truth, Señor Roylance,” he said. “We in Olifa have all that science and money can give us, but we have not enough soul. What is your English word﻿—‘guts’?”
+“Oh, I didn’t say that.”
+“But *I* will say it. And it is perhaps fortunate. I do not blame my nation, for our army is not national, since its leaders are mercenaries.”
+“I’m still puzzled. What do you want it for? I never got any figures of manpower and reserves, but if you’ve an adequate shaft behind this spearhead, you’ve a superb fighting-machine. What do you mean to use it against?”
+Luis laughed. “It is the conventional insurance premium which our rich Olifa pays. Pays carelessly and without conviction. That is why, as you truly say, our army is made up chiefly of mercenaries. We have collected the best soldiers of Europe who were out of a job. It is a police, if you choose. If a little political war came with a neighbour, Olifa would use her pretty toy and ask only that she got her money’s worth.﻿ ﻿… Unless, of course, it was a war which touched her heart, and then she would fight in the old way﻿—with her people.”
+
+===Chinese===
+
+她的坦克是最新式样，比我在英国见过的都好，而且，天晓得，她会使。她的军队彻底机械化了，又没有过头，因为她有见识，看得出运用得当的骑兵永不过时。她还有一支惊人的好参谋班子，从天南地北挑来，个个热得像芥末——像我们从前想象中的德国参谋，但不那么死板。当然，预备役的实力我不知道，战斗精神也无从说起，但毫无疑问，她有一支极其精干的常备军做骨干。叫我不解的是，她这么安稳，要这么好的东西干什么。”
+路易斯问起空军。
+“那是我唯一有点失望的，”阿奇答，“就科学而论好得出奇——机器、发动机之类都是登峰造极——就是稍欠生气。那些家伙在空中的钟点不够。理论与专门学问满载，可那股凶劲儿不如我们。我看是太严肃了。对理论的兴致多过对这门游戏本身的兴致。”
+路易斯一直凝神听着。“您离真相很近了，罗伊兰斯先生，”他说，“我们在奥利法，科学和金钱能给的全有了，唯独缺魂。你们英文怎么说来着——‘胆气’（guts）？”
+“哦，我说的可不是这个。”
+“可*我*要说。而这也未始不是幸事。我不怪我的国家，因为我们的军队不是国家的军队，它的头领是雇佣兵。”
+“我还是不明白。你要它做什么？兵员和后备的数字我从未拿到，可这矛头后面若有一根够分量的矛杆，你们就有一部顶好的战争机器。你们打算拿它打谁？”
+路易斯笑了。“这是我们阔气的奥利法缴的惯例保险费。缴得漫不经心、毫无信念。所以，正如您如实所说，我们的军队主要由雇佣兵组成。我们把欧洲失业的好兵全收罗来了。可以说是一支警察。倘若同邻国来一场小小的政治仗，奥利法会搬出她漂亮的玩物，只求物有所值。……当然，除非那是一场动了她心的战争，那时她会用老法子打——用她的人民打。”
+
+===Original===
+
+They sat late at table, Archie answering Luis’s questions and illustrating his views by diagrams on the backs of envelopes. Presently Miss Dasent left the room, and on her return said something to Don Mario. He rose and led the way to his sitting-room, where, according to custom, a wood fire crackled on the wide hearth. The curtains, usually left untouched to reveal the luminous night, were now closely drawn. A man in a flannel suit stood with his back to the fireplace.
+Janet blinked at him for a moment, and then ran up to him with both hands outstretched.
+“Oh, Sandy dear, I have been miserable about you. Thank God, you’re safely back. You’re desperately thin. You’re not ill?”
+“I’m perfectly well, thank you. But I’ve been pushed up to the limit of my strength. It’s all right. I’ve done it often before, you know. I only want to lie fallow for a bit. It’s good to see you and Archie.﻿ ﻿… I feel as if I had come home.”
+“Are you safe here?” Janet asked anxiously.
+Luis answered. “Perfectly﻿—at present. The Gobernador must suspect something or he would not have been here yesterday. But he can know nothing. We have pickets out, and at the worst we shall get ample warning. Tonight, at any rate, we can sleep sound.”
+“We have asked no questions,” said Janet. “For the past week Archie has been behaving like the intelligent tourist, and I have been sketching in watercolours. We want to be enlightened, Sandy dear.”
+The man addressed﻿—he looked very young in the dim light, for his hair had grown long and was tousled like a boy’s over his forehead﻿—flung himself into an armchair and stretched his lean shanks to the blaze. He slowly filled an old pipe and looked round at the audience﻿—Don Mario erect and prim, Luis sprawling on a couch, Archie swinging his long legs from a corner of the table, Miss Dasent very quiet in the shadow, Janet standing on the tiger-skin rug, an incarnate note of interrogation. He looked round and laughed.
+“You ask a good deal. Luis knows everything, and Miss Dasent. Don Mario knows as much as he wants to. But you two are newcomers, so I must begin from the beginning. Sit down on that stool, Janet, and, Archie, get off the table. I’m going to make a second-reading speech, as they say in your little Parliament. After that the House can go into committee.﻿ ﻿…
+“First of all, I need hardly tell you that the world today is stuffed with megalomania.
+
+===Chinese===
+
+他们在桌边坐到很晚，阿奇答着路易斯的问话，还拿信封背面画图解。不久戴森特小姐离席，回来对堂马里奥说了句什么。他起身领路去他的起居室，那里照例在宽大的壁炉里爆着柴火。平日为着望见明亮的夜色从不拉拢的窗帘，此刻拉得严严实实。一个穿法兰绒西装的男人背对壁炉站着。
+珍妮特朝他眨了眨眼，随即跑上前去，双手齐伸。
+“哦，亲爱的桑迪，我为你担心死了。感谢上帝，你平安回来了。你瘦得吓人。没病吧？”
+“我好得很，谢谢。只是一直绷到了力气的极限。不妨事。你知道，这种事我从前常干。我只想歇荒一阵子。见到你和阿奇真高兴。……我觉得像回了家。”
+“你在这儿安全么？”珍妮特焦急地问。
+路易斯代答：“安全——眼下是。总督必是起了疑，不然他昨天不会来。可他什么都不知道。我们放出了警戒哨，最坏也能得到充分的预警。今晚无论如何，可以睡个安稳觉。”
+“我们什么也没问过，”珍妮特说，“这一礼拜阿奇一直做模范观光客，我一直画水彩。我们等着受教呢，亲爱的桑迪。”
+被称呼的那人——暗光里他显得很年轻，头发长了，像男孩似的乱蓬蓬披在额前——一屁股坐进安乐椅，把两条瘦长腿伸向火光。他慢慢装上一只旧烟斗，环顾他的听众——堂马里奥挺拔而拘谨，路易斯摊在躺椅上，阿奇从桌角晃着他的长腿，戴森特小姐静静待在暗影里，珍妮特站在虎皮地毯上，一个化身的问号。他看看大家，笑了。
+“你们要的可不少。路易斯全知道，戴森特小姐也是。堂马里奥知道他愿意知道的那么多。可你们两位是新来的，我只得从头讲起。坐到那凳子上，珍妮特；阿奇，从桌上下来。我要作一场‘二读演说’，照你们那小议会的说法。之后全院进委员会。……
+“首先，不必我说你们也知道，今日的世界塞满了自大狂。
+
+===Original===
+
+Megalomania in politics, megalomania in business, megalomania in art﻿—there are a dozen kinds. You have the man who wants to be a dictator in his own country, you have the man who wants to corner a dozen great businesses and control the finance of half the world, you have the man who wants to break down the historic rules of art and be a law to himself. The motive is the same in every case﻿—rootlessness, an unbalanced consciousness of ability, and an overweening pride. They want to rule the world, but they do not see that by their methods they must first deprive the world of its soul, and that what would be left for their dictatorship would be an inanimate corpse. You see, for all their splendid gifts they have no humour.”
+“What is Mr. Castor’s nationality?” Janet asked irrelevantly.
+“He has none. He was born in Austria, and I think he has a Spanish strain in him. Blenkiron has a notion that he has English blood, too, but he cannot prove it. The man is like Melchizedek, without apparent origin. He’s what you call a *weltkind*, the true international.”
+“*He* has no humour,” said Janet with emphasis.
+“I agree. But he has most other things, and one is a clear and searching mind. His strength, and also his weakness, is that he has no illusions. For one thing, he does not possess the illusion which ordinary people call a creed. He does not want to remake the world on some new fantastic pattern, like the Communists. He has none of Mussolini’s arbitrary patriotism. He wants to root out various things, but I doubt if he has a preference for what should take their place. I don’t profess to understand more than bits of him. He is an egotist, but in the colossal sense, for he has no vanity. He considers that he has been called on to do certain things, and that he is the only man living who can. The world, as he sees it, is suffocating from the debris of democracy, and he wants to clear it away. He does not hate it, he despises it. He is the scientist and philosopher, who would introduce the reign of reason and the rule of law, but first some decaying refuse called popular liberties must be destroyed. Therefore he is against Britain, but only half-heartedly, for he thinks that with us democracy is tempered by more rational instincts, and that in any case our number is up.
+
+===Chinese===
+
+政治里的自大狂，商业里的自大狂，艺术里的自大狂——有一打之多。有人想在本国做独裁者，有人想垄断一打大买卖、操纵半个世界的金融，有人想砸碎艺术的历史陈规、自为立法。动机在每一案中都一样——无根、对自身才能的失衡意识，和一种狂妄的骄傲。他们要统治世界，却看不到：照他们的办法，必须先剥夺世界的灵魂，留给他们的独裁的，只会是一具没有生气的尸首。你们瞧，他们有那么多了不起的天赋，偏偏没有幽默。”
+“卡斯特先生是哪国人？”珍妮特没头没脑地问。
+“他没有国籍。他生在奥地利，我想他身上有西班牙血统。布伦基伦有个想法，说他也有英国血统，可拿不出证据。这人像麦基洗德，来历不明。他就是你们说的*世界公民*（Weltkind），真正的国际人。”
+“*他*可没有幽默。”珍妮特加重语气说。
+“我同意。可其余的东西他几乎都有，其中一样是清醒而犀利的头脑。他的力量，也是他的弱点，在于他没有幻想。比如说，他不拥有普通人称为信仰的那一种幻想。他不想按什么新的空想图样改造世界，不像共产党人。他没有墨索里尼那种随心所欲的爱国主义。他想连根拔掉种种东西，但接替它们的该是什么，我怀疑他并无偏好。我不敢说懂得他整个人，只懂得零碎几块。他是个自我主义者，但是宏大意义上的，因为他没有虚荣心。他认为自己受了召唤来做某些事，而他是世上唯一能做的人。在他看来，世界正被民主的废料窒息，他要把它清除掉。他并不恨它，他蔑视它。他是科学家兼哲学家，要引进理性的统治和法律的统治，但先得消灭一种叫作民众自由的腐烂垃圾。因此他反对英国，但只有一半心思在此，因为他认为在我们这里，民主已被较理性的本能冲淡，而且反正我们的气数已尽。
+
+===Original===
+
+But for America he has the unfaltering contempt which a trained athlete might have for a great, overgrown, noisy, slobbering, untrained hobbledehoy. With America it is war to the death.”
+“I’ve known other people take that view,” Archie put in.
+“With him it is not a view, it is a crusading passion. In Castor you have the normally passionless, scientific mind kindled to a white heat. The mischief is that he is inhuman﻿—not cruel, but inhuman. He will use the ordinary stuff of humanity to further his ends as ruthlessly as a furnace swallows coke. He will do any evil in order that what he considers good may come.”
+“That is the definition of a devil,” said Janet.
+“Not quite. Castor is just as near being a saint. If he had a different religion he might deserve to be beatified, for he is scrupulously loyal to what he believes to be the right. He’s not evil﻿—he just happens to have missed the human touch. He knows nothing of friendship﻿—nor, of course, of any kind of love. His world is a narrow cell with the big dynamo of his brain purring in it. He is cruel, simply because he cannot conceive the feelings of anybody but himself, and is not interested in them. He is a master over *things*, and over men so long as he can treat them as things. If he were Emperor of the world I have no doubt he would be a just ruler. As it is﻿—well, I have been seeing too much of his methods these last days to be in love with him.”
+He paused for a second to shake out the ashes from his pipe.
+“Well, I’ve given you what Blenkiron would call the ‘general Castor proposition.’ Now, how would a man, obsessed by this idea, set about realising it? First of all, he would want money, money on a gigantic scale. He has got it in the Gran Seco. Remember, he is a very great practical engineer and chemist﻿—Blenkiron, who should know, says the greatest in the world﻿—and he is a first-class man of business. Second, he would want a base, and a well-camouflaged base. He has got that in the republic of Olifa. You have seen for yourselves how completely Olifa is in his power. He has changed in a few years the whole character of her governing class. He has made her Government rich and supine, and got it under his thumb. The thing is a miracle of tact and diplomacy.
+
+===Chinese===
+
+对美国的藐视他却毫不动摇，像一位训练有素的运动员藐视一个高大、聒噪、流口水、没受过训练的笨拙小子。对美国，那是生死之战。”
+“抱这种看法的人我也见过。”阿奇插话。
+“在他不是看法，是十字军的激情。在卡斯特身上，你看到一副素无激情的科学头脑烧到了白热。麻烦在于他非人——不是残忍，是非人。他会拿普通的人料推进他的目的，像熔炉吞焦炭一样无情。为了他认定的善，他会做任何恶。”
+“这是魔鬼的定义。”珍妮特说。
+“不全是。卡斯特离圣徒也只差一线。他若信另一种教，说不定配得封圣，因为他对自认为对的东西忠诚得一丝不苟。他不恶——他只是恰好错过了人心的那一下。他对友谊一无所知——自然，对任何一种爱也一无所知。他的世界是一间窄小的囚室，里面他头脑那台大发电机嗡嗡地转。他残忍，只因为他设身处地想不了任何人，也不感兴趣。他是*物*的主人，对人，只要能把人当物使，他也是主人。他若做世界皇帝，我毫不怀疑他会是个公正的统治者。可眼下——这一向我看他的手段看得太多，实在喜欢不上他。”
+他顿了顿，磕出烟斗里的灰。
+“好，我给你们讲完了布伦基伦所谓的‘卡斯特总纲’。那么，一个被这念头缠住的人，会怎么着手实现它？第一，他要钱，海量的钱。他在大旱原已经有了。记住，他还是一位非常了不起的实用工程师和化学家——布伦基伦有资格评判，说是当世第一——又是一位一流的生意人。第二，他要一个基地，一个伪装得很好的基地。这个他在奥利法共和国也有了。你们亲眼见过，奥利法何等彻底地攥在他手心。短短几年，他改换了她整个统治阶级的品性。他叫她的政府又富又懒，攥进了他的拇指底下。这件事是手腕与权术的奇迹。
+
+===Original===
+
+The Olifa ministers do not share in his secrets, they know very little of his schemes, but he has organised them as he wanted, and they do his bidding without a question. Up in the Gran Seco he has his laboratory and factory, and in the State of Olifa he has his outer barrage, the decorous, bourgeois republic which keeps watch at his door.
+“Thirdly, he had to have his staff and his army to operate for him throughout the globe. He has got that, too﻿—slaves who mechanically obey him. You have seen some of them in your Olifa hotel and in the Gran Seco. You have lunched with them, and Janet says that they made her flesh creep.”
+“The ‘type Gran Seco,’ ” said Archie.
+“The ‘type Gran Seco.’ Have you any notion who they are? They look like robots, with their pallid faces and soft voices and small, precise gestures. All their individuality seems to have been smoothed away, so that they conform to one pattern. Nevertheless, they were once men of brains and character. Their brains they have kept, but their characters have been stereotyped, and they have surrendered their wills into the hand of their master. They have been most carefully selected from every nation. One or two you have known before, Archie.”
+“I swear I haven’t.”
+“But you have. The Gran Seco is the port for missing ships. Men who have foundered somehow in life﻿—respectable careerists who suddenly crash on some private vice﻿—fellows who show the white feather﻿—soldiers without regiments, financiers without credit﻿—they are all there. Do you remember Lariarty, Archie? He was about your time at Eton. There was a bad scandal about him in 1915.”
+“Good God! Of course I do. I heard he was dead.”
+“He sat opposite you a few weeks ago when you lunched with the Administration. You couldn’t recognise him. Everything that once was Lariarty has gone out of him, except his brain. You remember he was a clever fellow. And Romanes﻿—the man who was in the 23rd﻿—people said he was with the Touaregs in the Sahara. He is one of them, but I believe at the moment he is in Europe. And Freddy Larbert, who was once a rising man in the Diplomatic Service. He did not hang himself at Bucharest, as they said he did, for today he is in the Gran Seco.
+
+===Chinese===
+
+奥利法的部长们并不参与他的机密，对他的图谋所知甚少，可他照自己的意思把他们组织起来，他们毫无二话地听他调遣。在大旱原上面，他有他的实验室和工厂；在奥利法国里，他有他的外围堡垒——那个规规矩矩的市民共和国，替他看家守门。
+“第三，他得有他的班子和军队，替他在全球行事。这他也有了——一帮机械服从他的奴隶。你们在奥利法的旅馆里、在大旱原见过其中几个。你们同他们吃过午饭，珍妮特说他们叫她皮肤发麻。”
+“‘大旱原型’。”阿奇说。
+“‘大旱原型’。你们知道他们是谁么？他们看着像机器人，脸色苍白，嗓音轻柔，动作小而精确。个性仿佛全被磨平了，齐着一个模子。然而他们从前都是有头脑、有性格的人。头脑留下了，性格却定了型，意志交到了主人手里。他们是从各国极仔细地挑选来的。其中一两个你从前认识，阿奇。”
+“我发誓我不认识。”
+“可你认识。大旱原是失踪船只的口岸。人生里翻掉的人——体面的野心家忽然栽在某桩私癖上——露怯的家伙——没有团队的军人、没有信用的金融家——全在那儿。你记得拉里亚蒂么，阿奇？他在伊顿差不多同你一届。一九一五年他出过一桩坏丑闻。”
+“天哪！当然记得。我听说他死了。”
+“几个星期前你在行政署用午餐，他就坐在你对面。你认不出他了。曾经是拉里亚蒂的一切都从他身上退尽了，只剩头脑。你记得，他原是个聪明人。还有罗马内斯——原在二十三团的那位——人家说他在撒哈拉跟图阿雷格人混。他也是其中一个，不过我想他眼下在欧洲。还有弗雷迪·拉伯特，从前外交界一个上升的明星。他没有像传说的那样在布加勒斯特上吊，因为他今天活在大旱原。
+
+===Original===
+
+I could mention others, and they come from every country﻿—Russian aristocrats who were beggared and Russian revolutionists who were too clever, broken soldiers and blown-on politicians and speculators who missed their market. The Gran Seco is the true Foreign Legion, and it needs no discipline. Castor asks only for two things, brains and submission to his will, and once a man enters his service he can never leave it.”
+“Why?” Archie asked.
+“Because he does not want to. Because the Gran Seco is his only home and away from it he is lost. I told you that Castor was like the Old Man of the Mountain in the chronicle I showed you at Laverlaw. There is nothing new under the sun. Castor rules his initiates as the old ruffian in the Lebanon ruled his Assassins. You remember he gave them hashish, so that their one desire was to get their job in the outer world finished and return to the Lebanon to dream. Castor has the same secret. As I have told you, he is a mighty chemist, and this continent is the home of drugs. One in particular is called *astura* and is found in what they call the País de Venenos, the Poison Country in the eastern mountains. The secret of it was lost for ages till he revived it, and, except as a legend in the Marzaniga family, it was unknown in Olifa. This *astura* is deadly poison, but it can be used in two ways as a drug. In one preparation it takes the heart out of a man, but gives him increased physical strength, till suddenly he cracks and becomes doddering. That preparation Castor uses to turn out docile labourers for the mines. He gets marvellous results in output, and the reports say that it is due to his scientific management and his study of industrial fatigue, but we know better. The other preparation does not apparently weaken the bodily strength, though it alters the colour of the skin and the look in the eyes. But it is a most potent mental stimulant, and its addicts tend to live for the next dose. It kills in the end, but only after a considerable period, and during that period it gives increased intellectual vitality and an almost insane power of absorption, varied by languors like the opium-eater’s. Those who once take to it can never free themselves, and they are the slaves of him who can supply it. Willing slaves, competent slaves, even happy slaves, but only the shadows of what once were men.
+
+===Chinese===
+
+我还能点出别的，他们来自各国——穷了的俄国贵族和太精明的俄国革命者，垮掉的军人、名声扫地的政客、踏空的投机家。大旱原是真正的外籍军团，而且不需要军纪。卡斯特只要两样东西：头脑，和对他意志的服从。人一旦进了他的差事，就永不能脱身。”
+“为什么？”阿奇问。
+“因为他自己也不想。因为大旱原是他唯一的家，离开它他就完了。我告诉过你们，卡斯特像我在拉弗劳给你们看的那份编年史里的山中老人。太阳底下无新事。卡斯特统治他的门徒，就像黎巴嫩那个老恶徒统治他的阿萨辛。你记得，他给他们大麻脂，叫他们一心只想把外面世界的差事办完，回黎巴嫩做梦。卡斯特有同一个秘密。我说过，他是了不起的化学家，而这片大陆是毒品的老家。其中有一种叫*阿斯图拉*，出在东边山里他们叫做维诺索之国——毒国——的地方。它的秘方失传多年，是他复活了它；除了马尔萨尼加家一则传说，奥利法无人知晓。这*阿斯图拉*是剧毒，却可以作两种用途的药。一种制剂抽走人的心气，却给他加倍的外体力，直到他忽然崩裂，变得老态龙钟。卡斯特用这一种为矿山造听话的劳工。他的产量好得惊人，报告说全靠他的科学管理和对工业疲劳的研究，可我们心里有数。另一种制剂看来不损体力，只改变肤色和眼神。但它是效力极强的精神兴奋剂，上瘾的人活着就为下一剂。它最终致死，但要拖很久，而在这期间，它给人加倍的智力活力和一种近乎疯狂的专注，间或发作鸦片鬼似的委顿。一旦沾上就永不能自拔，于是成了供药者的奴隶。自愿的奴隶，能干的奴隶，甚至快活的奴隶，但只是从前那些人的影子。”
+
+===Original===
+
+Lariarty and Romanes and Larbert and others are among the initiates. They go about the world on Gran Seco business and they do Castor’s will as little wheels obey a master-wheel. They have a name for their brotherhood. They call themselves the new Conquistadors﻿—conquerors, you see, over all the old standards and decencies of human nature.”
+Archie inquired what precisely they did in their journeys about the world. He had rumpled his hair, and his eyes looked as if he were painfully adjusting a manifold of experience in the light of a new idea.
+“First of all, they make money. They are the most efficient bagmen alive. For the rest, they break down things and loosen screws, and they have unlimited funds at their disposal, for Castor spends nearly as fast as he earns.﻿ ﻿… No, no. Not Bolshevism. The donkeys in Moscow have in a sense played Castor’s game, but they were far too crude for him, and today I fancy he finds them rather a nuisance. By their folly they are creating a reaction in favour of that democracy which he hates.﻿ ﻿… Remember, I don’t know him. I’ve seen him, but have never spoken to him. I can only speak at secondhand of his methods, but I’ll give you Blenkiron’s summary. Blenkiron says that half a century ago Abraham Lincoln fought a great war to prevent democracy making a fool of itself. He says that Castor’s object is just the opposite﻿—he wants to encourage democracy to make a fool of itself, to inflate the bladder till it bursts.﻿ ﻿… His instruments? The press, for one thing. He has a mighty grip on that. The politicians, too, and every kind of fool organisation for boost and uplift. You’d be amazed to learn how many gushing societies, that look like spontaneous ebullitions of popular folly, have his patient direction behind them. He is the greatest agent provocateur in history.”
+“But the thing is impossible,” Archie exclaimed. “He can’t bring it to a head, and I take it that he knows he is not immortal and wants some sort of result in his lifetime.”
+Sandy nodded. “He has a general ultimate purpose, but he has also a very clear, practical, immediate purpose. He wants to make trouble for America﻿—before she can set her house in order. The United States, Blenkiron says, have reached the biggest crisis in their history. They have got wealth and power, but they have lost the close national integration they had when they were poorer.
+
+===Chinese===
+
+拉里亚蒂、罗马内斯、拉伯特都在门徒之列。他们揣着大旱原的公务走遍世界，照卡斯特的意志行事，像小齿轮服从主轮。他们给他们的兄弟会起了名字。他们自称新征服者——你们瞧，征服的是人性的全部老标准和老体面。”
+阿奇问他们周游世界究竟干些什么。他揉乱了头发，眼睛像是在拿一个新念头吃力地对着一叠经验校勘。
+“第一，挣钱。他们是世上效率最高的行商。其余的，他们拆东西、松螺丝，手里经费无穷无尽，因为卡斯特挣得多快，花得也几乎一样快。……不，不。不是布尔什维克。莫斯科那班蠢驴在某种意义上倒帮卡斯特玩了他的局，可对他们来说他们太粗，我看今天他倒嫌他们碍事了。由于他们的蠢行，正为他所恨的民主造出一股回潮。……记住，我并不认识他。我见过他，但从未同他交谈。他的手段我只能二手地讲，我给你们布伦基伦的概括。布伦基伦说，半世纪前，亚伯拉罕·林肯打了一场大战，为的是不让民主出丑。他说卡斯特的目的恰恰相反——他要怂恿民主出丑，把这个尿泡吹胀，直到吹爆。……他的工具？报纸是头一件。这一件他攥得极牢。还有政客，还有各种抬高嗓门教人进步的傻瓜组织。你们要吃惊的：多少滔滔不绝的团体，看着像民众愚行的自发沸腾，背后都有他耐心的指点。他是史上最大的挑峻密探。”
+“可这不可能，”阿奇喊道，“他没法把它收拢成气候，而我想他也知道自己不能长生，总想在有生之年见个结果。”
+桑迪点头。“他有一个笼统的终极目的，但也有一个非常清楚、实际、迫近的目的。他要给美国制造麻烦——赶她还来不及理好家务。布伦基伦说，合众国正处在历史上最大的危机里。她们有了财富和权力，却丢了穷日子里那种紧密的民族一体。
+
+===Original===
+
+Their best men are labouring like galley-slaves to discipline their country. They have to give it an adequate law, and a proper public service, and modernise its antediluvian constitution. Castor wants to catch them at the moment of transition, when they haven’t found their balance. He believes that bad foreign trouble, which they couldn’t afford to neglect, would split the unwieldy fabric. Democracy, of which America is the incoherent champion, would become a laughingstock, and he and his kind would have the reordering of the fragments.”
+“I think,” said Janet, “that he has taken on too big a job. Does he imagine that any alliance of Latin republics would have any effect on America? I have heard you say yourself that she couldn’t be conquered.”
+“True.” The speaker’s eyes were on the other girl who was sitting in the shadow outside the circle of firelight. “No Power or alliance of Powers could conquer America. But assume that she is compelled to quarrel with a group of Olifas, and that with her genius for misrepresenting herself she appears to have a bad cause. Has she many friends on the globe except Britain? Most countries will flatter her and kowtow to her and borrow money of her, but they hate her like hell. Trust them not to help matters by interpreting her case sympathetically. Inside her borders she has half a dozen nations instead of one, and that is where Castor comes in. A situation like that, when she was forced to act and yet didn’t want to and didn’t know how to, might, if properly manipulated, split her from top to bottom. Look what happened in the Civil War, and she was an integrated nation then compared to what she is now. Twenty years ago the danger would not have been there; ten years hence, if all goes well, it may be past; but today, Blenkiron says, there is precisely as big a risk of a blowup as there was in Europe in June 1914. The men who count in America know it, even without Blenkiron telling them.”
+“Mr. Blenkiron discovered Castor?” Janet asked.
+“Yes. He came on the track of some of Castor’s agents, and in his slow, patient way worked backwards to the source. Then he succeeded in laying himself alongside of Castor. How he managed it, I can’t tell. You see, he’s a big engineering swell, and I daresay he made himself useful over the actual copper business.
+
+===Chinese===
+
+她们最优秀的人像苦役船的奴隶一样卖力，要管束住自己的国家。她们得给它一部像样的法律、一个像样的文官系统，还得把那部老掉牙的宪法现代化。卡斯特要抓她们正在换轨的那一刻，赶她们还没找平衡。他相信，一场她们顾不上置之不理的坏的外患，会把这臃肿的大家伙豁开。民主——美国是它语无伦次的旗手——会成为笑柄，而他和他的同类来收拾残片。”
+“我看，”珍妮特说，“他揽的这活儿太大了。难道他以为，拉丁共和国结成什么同盟，就能对美国起作用？我听你亲口说过，美国是征服不了的。”
+“不错。”说话人的眼睛望着坐在火光圈外暗影里的另一位姑娘。“任何强国或强国同盟都征服不了美国。可假定她被迫同一群奥利法这样的国家吵翻，又凭她自我表错情的本事，显得理亏。这地球上除了英国，她还有几个朋友？多数国家会捧她、朝她磕头、找她借钱，心里恨她入骨。别指望他们会善解人意地替她解说。她国境之内本就有六七个国家而不是一个，这正是卡斯特的下手处。那样一个局面——她不得不行动，又不想行动，又不知怎么行动——只要运用得法，就可能把她从顶到底豁开。想想南北战争出了什么事，何况那时同今天相比，她还算一个整体。二十年前这危险不存在；十年之后，倘若一切顺遂，它也许就过去了；可就在今天，布伦基伦说，爆发之险恰同一九一四年六月的欧洲一样大。美国有分量的人心里有数，不用布伦基伦告诉他们。”
+“是布伦基伦先生发现了卡斯特？”珍妮特问。
+“是的。他撞上了卡斯特几个代理人的踪迹，又用他那缓慢、耐心的法子倒着追到了源头。随后他设法贴上了卡斯特本人。怎么做到的，我说不上。你们知道，他是个工程界的大人物，我看他在铜生意本身上帮过忙。
+
+===Original===
+
+Not as John Scantlebury Blenkiron, of course﻿—as Señor Rosas, the agreeable denationalised Mexican, who has lived long enough in the States to have a healthy hatred for them. He must have had a pretty delicate time, and I don’t suppose he was ever free from anxiety till he managed to arrange for his opportune decease. He was never in Castor’s full confidence, for he didn’t belong to the Conquistadors and never touched *astura*﻿—gave out that he had to be careful in his habits because of his duodenum. His graft was that he understood the mining business like nobody else except Castor. But he had to be very cautious and had to stick like a limpet to his rock. Till he got in touch with Luis, he was next door to a prisoner.”
+Janet asked how that had been contrived, and Luis replied.
+“Through Wilbur. I am afraid you underrated that drawling New England Consul! Wilbur is a great man. He was a friend of mine, and enlisted me, and then we enlisted others. After a time﻿—after a long time﻿—we got in touch with Lord Clanroyden.”
+Archie drew a deep breath. “I think I see the layout,” he said. “That is to say, I see what Castor is driving at. But I can’t for the life of me see what we can do to stop him.﻿ ﻿… Unless we got America to chip in first.”
+“That was Blenkiron’s original plan,” said Sandy. “But it was too difficult﻿—might have precipitated what we wanted to avoid. So we decided to do the job ourselves.”
+Archie stared at the speaker, and then whistled long and low. “You haven’t lost your nerve, old man,” he said at last. “I’m on for anything you propose﻿—likewise Janet﻿—but what precisely are the odds? About a million to one?”
+Sandy laughed and hoisted himself out of the chair. “Not quite so bad! Stiffish, I agree, but not farcical. You see, we hold certain cards.”
+“I should like to know about them,” said Archie. “You seem to me to have taken on one of the toughest propositions in history. A species of Napoleon﻿—unlimited cash﻿—a big, docile, and highly competent staff﻿—a graft everywhere﻿—and at his back the republic of Olifa with the latest thing in armies. I assure you, it won’t do to underrate the Olifa field force. And to set against all that you’ve Blenkiron, more or less a prisoner﻿—yourself﻿—Miss Dasent and her friends﻿—with Janet and me as camp-followers. It’s a sporting proposition.”
+“Nevertheless, we hold certain cards.
+
+===Chinese===
+
+当然不是约翰·斯坎特尔伯里·布伦基伦的身份——是以罗萨斯先生的身份，一个讨人喜欢的、去国籍的墨西哥人，在美国住得够久，对它怀有健康的仇恨。他那段日子想必如履薄冰，我猜直到安排好自己那场适时的死亡，他没一天不悬着心。他从未进入卡斯特的全盘信任，因为他不属征服者，也从不碰*阿斯图拉*——他放风说，自己为了十二指肠，饮食起居不得不小心。他的门道是，采矿这门生意，除卡斯特外没有人比他更懂。可他不得不处处谨慎，不得不像帽贝一样死死吸住他的岩石。直到同路易斯接上头，他差不多就是囚犯。”
+珍妮特问那是怎么安排的，路易斯作答。
+“通过威尔伯。恐怕你们小看了那位拖着长音的新英格兰领事！威尔伯是个了不起的人。他是我的朋友，先吸收了我，我们又吸收了别人。过了很久——很久——我们同克兰罗伊登勋爵接上了头。”
+阿奇深深吸了口气。“我想我看清布局了，”他说，“也就是说，我看清卡斯特图的是什么。可要我命我也想不出我们能怎么拦他。……除非我们先拉美国入伙。”
+“那本是布伦基伦最初的主意，”桑迪说，“可太难——说不定倒促发我们要避免的事。所以我们决定自己来干。”
+阿奇盯着说话人，随后低低地长吹一声口哨。“你们的胆子没小啊，老伙计，”他终于说，“你们提什么我都入伙——珍妮特也一样——可赔率到底是多少？总有个一百万比一吧？”
+桑迪笑了，从椅子里撑起身。“没那么糟！够硬，我承认，但还不算胡闹。你们瞧，我们手里有几张牌。”
+“我倒想听听，”阿奇说，“在我看，你们揽下的是史上最难啿的题目之一。一个拿破仑式的人物——无限的现钱——一大班听话而极能干的班底——处处有门路——背后还站着拥有最新式军队的奥利法共和国。我向你们担保，小看奥利法的野战军可不行。同这一切对垒的，你们只有布伦基伦，多多少少是个囚徒——你本人——戴森小姐和她的朋友——外加我和珍妮特打杂。这是一场碰运气的赌局。”
+“尽管如此，我们手里有几张牌。
+
+===Original===
+
+There’s a fair amount of explosive stuff in the Gran Seco and we have been organising it.”
+“The Indians?”
+“The Indians. Castor has bled them white with his accursed forced labour, but there’s still a reserve of manhood to be used﻿—very desperate and vindictive manhood. Also, there is an element among the white employees. You have the Conquistadors at the top and the Indians at the bottom, and between them the foremen and the engineers. They are the weak point of Castor’s scheme, for they are not under his spell and know nothing of *astura*. He had to have skilled men and men whose interest lay in asking no questions, but he could never count upon their loyalty. He recruited every kind of scallywag and paid them lavishly, for he wanted people whose interest lay in sticking to the Gran Seco. But he has always had his troubles with them, and he and his Conquistadors in self-protection had to have their bodyguard. What sort of bodyguard? Oh, the usual bad-man type, the killer, the gunman.﻿ ﻿… You must have noticed them in the Gran Seco, quiet, steady-eyed, frozen-faced fellows﻿—the Town Police is full of them, and so was the Mines Police till Blenkiron began to weed them out.﻿ ﻿… Well, Blenkiron has had a lot to do for the past year with recruiting both the foremen and engineers and the Mines Police, and we have managed to get them pretty well staffed with our own men. Hard cases, most of them, but a different kind of hard case. Blackguards often, but a more wholesome brand of blackguard. The Gran Seco at this moment is a sort of chessboard of black and white, and we know pretty exactly which are the white squares. If a row begins, we calculate that we have rather the balance of strength on that cheerful plateau. But I hope there will be no row. I don’t like that crude way of doing things.”
+Archie passed a hand over his forehead.
+“I don’t know what you’re talking about,” he said plaintively. “There must be a row, a most unholy row. You want to raise the Indians, assisted by your friends in the Police and in the Mines, against the Administration. The Gobernador, if he is what you say he is, will resist like a tiger, and he has his gunmen behind him, and Olifa at the back of all. You will have to fight Castor.﻿ ﻿…”
+Sandy smiled. “Oh, no. We will not fight Castor. We mean to fight *for* him. Castor will be our leader.
+
+===Chinese===
+
+大旱原里存着相当数量的爆炸物，我们一直在组织它。”
+“印第安人？”
+“印第安人。卡斯特用他那该死的强制劳役把他们榨干了，可男子汉的底子还在——非常亡命、非常记仇的男子汉。另外，白人雇员里也有一股。征服者在顶上，印第安人在底下，中间是工头和工程师。他们是卡斯特方案里的薄弱点，因为他们不在他的咒下，对*阿斯图拉*一无所知。他不得不用有技艺的人、用利益在于不多问的人，可他永远指不上他们的忠心。他招募了各路泼皮，出手豪阔，因为他要的就是利益拴在大旱原上的人。可他同他们一直麻烦不断，他和他的征服者为了自保，还不得不养卫队。什么样的卫队？哦，寻常的亡命徒路数，杀手，枪手。……你们在大旱原必定注意到了，安静、眼神定、脸像冻住的家伙——城市警察里全是，矿区警察从前也是，直到布伦基伦开始往外清。……这一年来，工头、工程师和矿区警察的招募，布伦基伦插手很多，我们想法子安插了自己人。多是难缠的主儿，但是另一种难缠。无赖是常有的事，却是更健康一路的无赖。此刻的大旱原是一张黑白棋盘，哪几格是白的，我们知道得相当准。真起了乱子，我们算过，在那片快活的高原上，力量天平略略偏我们。可我希望不起乱子。我不喜欢那种粗糙的做法。”
+阿奇一只手抹过额头。
+“我听不懂你在说什么了，”他委屈地说，“必然要起乱子，一场天翻地覆的乱子。你们要发动印第安人，加上你们在警察和矿区里的朋友，去打行政署。总督要是真如你说的那样，会像老虎一样反抗，他背后有枪手，最后还有奥利法。你们将不得不同卡斯特打。……”
+桑迪微笑。“哦，不。我们不同卡斯特打。我们要*为他*打。卡斯特将做我们的领袖。
+
+===Original===
+
+The Indians in the back-country are wearing medals with his face on them, and look to him as their deliverer. That’s the advantage of being a mystery man. No one knows him, except the Conquistadors, who don’t count. He is going to be the Bolivar of the Gran Seco, the pioneer of liberty.”
+“Good God! Do you mean to say you are working in with him?”
+“No. I won’t go as far as that. But we hope to make him work for us. He won’t like it, but it’s the obvious move in the game. It will not be a rising of the oppressed against the Administration, but a revolt of the whole Gran Seco, oppressed and oppressors, against the tyrannical government of Olifa. And in the forefront of the battle will be Castor, like a new Uriah the Hittite.”
+Janet, who had been listening with a strained face, suddenly broke into one of her fits of helpless laughter. “That was your idea, Sandy. Mr. Blenkiron never thought of anything so wild.”
+“It is not wild. It is common sense. It’s jujitsu, where you use the strength of your opponent to defeat him.”
+“It is not common sense,” Archie declared vehemently. “It is insanity. If Dick Hannay were here, he’d say the same thing. Supposing you unite the Gran Seco, with Castor at your head, what better off are you? You’re up against Olifa with an army that will crumple you as easy as winking. You are cut off from the sea. You have no base and no communications. Where are you to get your munitions? Olifa will smash you in a week﻿—or, better still, starve you out in a month.”
+“May be,” said Sandy calmly. “That’s the risk we run. But it isn’t quite as bad as you think. We have a base, and presently you’ll hear all about it. Also, I rather think it will be a new kind of war. I always had a notion of a new kind of war﻿—an economical war﻿—and I’m going to have a shot at it, even though we take a good many chances. You’ve been doing useful work, old man, in sticking your nose into Olifa’s army system, and you naturally have a high regard for it. So have I. But it’s an old-fashioned system.”
+“You’re wrong. It’s the most up-to-date thing on the globe.”
+“It has learned all the lessons of our little scrap in France and Flanders, and I daresay it would make a very good showing in that sort of business. But it won’t be allowed to, for it’s going to be a different kind of business. We’re the challengers, and will decide the form of the combat.
+
+===Chinese===
+
+内地的印第安人正戴着铸他脸的像章，把他当救主盼。这就是做个神秘人的好处。没人认识他，除了那些不算数的征服者。他要做大旱原的玻利瓦尔，自由的先驱。”
+“天哪！你是说你们在跟他合作？”
+“不。我不至于走到那一步。但我们希望叫他为我们在干。他不会乐意，可这是局中显然的一手。那将不是受压迫者反行政署的起事，而是整个大旱原——被压迫的和压迫人的——反抗奥利法暴虐政府的一场起义。而战斗最前列的将是卡斯特，像一位新的赫梯人乌利亚。”
+一直绷着脸听的珍妮特，忽然又犯起她那种忍不住的笑。“这是你的主意，桑迪。布伦基伦先生可想不出这么疯的东西。”
+“这不疯。这是常识。这是柔术，借对手的力气摔倒对手。”
+“这不是常识，”阿奇激烈地宣布，“是发疯。迪克·汉内要是在这儿，也会这么说。假定你们联合了大旱原，让卡斯特带头，你们又好了多少？你们对面是奥利法，一支眨眼就把你们碾皱的军队。你们同大海隔绝。你们没有基地，没有交通。军火从哪儿来？奥利法一个礼拜就砸碎你们——或者更妙，一个月饿死你们。”
+“也许，”桑迪平静地说，“这是我们冒的险。可它没有你想的那么糟。我们有基地，回头你们会听到全部。而且，我倒想这会是一场新式的战争。我一向有个新式战争的念头——一种经济的战争——我要试它一试，哪怕要担不少风险。你这向钻进奥利法军制里的鼻子，干得很有用，你自然高看它一眼。我也高看。可那是一套老式系统。”
+“你错了。它是全球最时新的东西。”
+“它把我们在法兰西和佛兰德那场小仗的课全学齐了，在那类战事里它想必很能拿出好戏。可它得不到机会，因为这将不是那一类战事。我们是挑战方，比斗的形式由我们定。
+
+===Original===
+
+The Olifa army is as rigid in its up-to-dateness as the old British army was rigid in its antiquarianism. Castor is going to puzzle it.”
+Archie called fervently upon his Maker.
+“You’re as mad as a hatter,” he cried, “but it’s a madness I’ve got to have a hand in. You promised to let me in, Sandy. I’ll do anything I’m told.﻿ ﻿…”
+“I gave you a promise. But now you know what we propose, do you still hold me to it? What do you say, Janet? I can’t put the odds better than three to one. We may all be blotted out. Worse still, we may end in a fiasco with our reputation gone for good. This is not your quarrel. I’ve no business to implicate you, and if you both slip down to Olifa and take the next steamer home, I admit I’ll be happier in my mind.”
+“You want us to go home?” Janet asked. Her slight figure in the firelight had stiffened like a soldier on parade.
+“I should be easier if you went.”
+Miss Dasent rose and came out of the shadows.
+“You say it is not Sir Archibald’s quarrel,” she said. The clear sweet pallor of her skin was coloured by the glow from the hearth, and her dark eyes had the depth of a tragic muse. “But is it *your* quarrel, Lord Clanroyden? Why are you doing this? Only out of friendship for my uncle? If you say that, I cannot believe you. I could understand you taking any risk to get my uncle out of the Gran Seco﻿—that would be your loyalty﻿—but this is more than that. It cannot be for America’s sake, for I have heard you say harsh things about my country. What is your reason? You can’t expect Lady Roylance to answer till she has heard it.”
+Sandy flushed under the gaze of the dark eyes.
+“I don’t know. I never analyse my motives. But I think﻿—I think I would go on with this affair, even if your uncle were out of it. You see, down at the bottom of my heart I hate the things that Castor stands for. I hate cruelty. I hate using human beings as pawns in a game of egotism. I hate all rotten, machine-made, scientific creeds. I loathe and detest all that superman cant, which is worse nonsense than the stuff it tries to replace. I really believe in liberty, though it’s out of fashion.﻿ ﻿… And because America in her queer way is on the same side, I’m for America.”
+“Thank you,” the girl said quietly.
+Janet held out her hand.
+“*We* shan’t stay out, Sandy. I wouldn’t let Archie go home if he wanted to. We’re both too young to miss this party.
+
+===Chinese===
+
+奥利法军队的时新僵死，恰如老英军的古玩僵死。卡斯特要把它难住了。”
+阿奇热切地呼告起造物主来。
+“你疯得像帽匠，”他喊道，“可这疯病我非沾一手不可。你答应过让我入伙，桑迪。叫我干什么我都干。……”
+“我许过你。可如今你们知道了我们的打算，还要我兑现么？你说呢，珍妮特？赔率我至多算到三比一。我们可能全军覆没。更糟的是，可能惨淡收场，名声永远扫地。这不是你们的恩怨。我没有权利把你们搅进来，要是你们俩溜回奥利法、搭下一班船回家，我承认我心里会松快些。”
+“你要我们回家？”珍妮特问。火光里她那苗条的身形绷得像阅兵的士兵。
+“你们走了，我会安稳些。”
+戴森特小姐起身，走出暗影。
+“您说这不是阿奇博尔德爵士的恩怨，”她说。她肌肤那种清甜的苍白被炉火染上了红，深色的眼睛有了悲剧缪斯的深度。“可这是*您*的恩怨么，克兰罗伊登勋爵？您为什么做这件事？只为我叔叔的交情？您要是这么说，我不能信。我能理解您为把我叔叔救出大旱原冒任何险——那是您的忠义——可这不止于此。这不可能是为美国的缘故，因为我听您说过我祖国的刻薄话。您的理由是什么？罗伊兰斯夫人没听见之前，您总不能指望她回答。”
+桑迪在那双深色眼睛的注视下红了脸。
+“我不知道。我从不解剖自己的动机。可我想——我想，即便您叔叔脱了身，这件事我也会做下去。你们瞧，在我心底，我恨卡斯特代表的一切。我恨残忍。我恨把人当棋子用在一场自我主义的游戏里。我恨一切腐烂的、机器造的、科学的教条。那套超人呓语我深恶痛绝，它比它要取代的东西更是胡说八道。我真信自由，虽然自由已经过时。……而美国以她那古怪的法子站在同一边，所以我站在美国一边。”
+“谢谢您。”姑娘轻声说。
+珍妮特伸出手。
+“*我们*不会置身局外，桑迪。阿奇就是想回家，我也不放他走。我们俩都还年轻，舍不得错过这场热闹。
+
+===Original===
+
+It’s what I used to dream about as a child at Glenraden.﻿ ﻿… Is there anything to drink? We ought to have a toast.”
+“I said I would be happier if you went home,” said Sandy, “but I lied.”
+Luis jumped to his feet. A whistle had blown faintly out-of-doors, and a second later there was another low whistle in the corridor.
+“Quick,” he said to Sandy. “That is José. The outer pickets have seen something, and passed the word back.”
+The two men slipped through the curtained window into the darkness. Don Mario rang a bell and bade a servant bring maté and other drinks, and no more than five glasses. Earlier in the evening the company had numbered six. Then Luis reentered by the window, drew the curtains, and dropped into an armchair with a cigarette.
+Presently there was the sound of a motorcar on the hard earth of the courtyard, and the bustle of arrival in the hall. The door of Don Mario’s room was thrown open, and the butler ushered in three men in the uniform of the Olifa police. Two were junior officers, but the third was no less than Colonel Lindburg, the commissioner of the province in which Veiro lay.
+The Colonel was a tall Swede, with a quick blue eye, close-cropped hair, and a small jaw like a terrier’s. He greeted Don Mario heartily, announcing that he was on his way to Bonaventura, and had called to beg an additional tin of petrol. Luis he already knew, and he was introduced to the others﻿—Sir Archie who limped about to get him a chair, Janet who was turning over an American picture paper, Miss Dasent who was busy with a small piece of needlework. The group made a pleasant picture of a family party, just about to retire to bed. The Colonel noted the five glasses, and when the servants brought mint juleps the three officers toasted Don Mario and the ladies. The newcomers talked of horses, of the visit of the Gobernador on the previous day, of the cool air of Veiro as compared with the Olifa heats. “You were not here yesterday, Señor de Marzaniga,” the Colonel said, and Luis explained that he had only arrived from his ranch that afternoon.
+They stayed for twenty minutes, finished their juleps, and, at a nod from the Colonel, rose to go. Don Mario and Luis accompanied them to the door. One of the peons made himself useful in filling the tank of the car, and was rewarded with a twenty-peseta piece.
+
+===Chinese===
+
+这是我在格伦拉丁小时候就梦寐以求的。……有喝的吗？咱们该干一杯。”
+“我说过你们回家我会更高兴，”桑迪说，“可我撒了谎。”
+路易斯霍地站起。户外一声短促的呼哨隐约传来，一秒之后，走廊里又一声低哨。
+“快，”他对桑迪说，“是何塞。外围警戒哨看见了什么，把话递回来了。”
+两人从垂帘的窗子闪进黑暗。堂马里奥按铃，吩咐仆人上马黛茶和别的饮品，只要五只杯子。当晚早些时候，屋里的人数还是六位。随后路易斯从窗口回来，拉拢窗帘，叼上一支烟跌进安乐椅。
+不久，院中硬土上传来汽车声，门厅里一阵到达的忙乱。堂马里奥的房门推开，管家引进三名穿奥利法警察制服的男人。两个是下级军官，第三位竟不是别人，正是林德堡上校，维罗所在省份的警察总监。
+上校是个高个子瑞典人，蓝眼睛锐利，头发剪得极短，一副小得像梗犬的下巴。他热络地向堂马里奥问好，说自己正要去博纳文图拉，顺路来讨一罐汽油。路易斯他早已认识，又经介绍认识了其余各位——一瘸一拐替他搬椅子的阿奇爵士，正翻一本美国画报的珍妮特，忙着做针线活的戴森特小姐。这一伙正好是一幅家宴将散、正要就寝的动人图画。上校注意到那五只杯子，仆人端上薄荷朱丽普时，三位军官为堂马里奥和女士们祝了酒。来客谈马，谈总督前一天的到访，谈维罗的凉爽比奥利法的酷热如何。“您昨天不在，马尔萨尼加先生。”上校说，路易斯解释他当天下午才从牧场赶到。
+他们坐了二十分钟，喝完朱丽普，上校一点头，便起身告辞。堂马里奥和路易斯送他们到门口。一个雇工殷勤地替汽车油箱加油，得了一枚二十比索的银币。
+
+===Original===
+
+When the sound of the car had died away, the two men returned to the ladies. Luis was laughing. “They are clumsy fellows, the police. There were four of them, not three. The fourth was young Azar. He asked permission to wash his hands, and, since he knows the house, for he has been to see the yearlings, he took the opportunity of inspecting all the bedrooms. Pedro heard him tramping about upstairs. Also that story of too little petrol was stupidly contrived. They had four full tins.”
+The curtains opened and the peon entered, he who had been so useful with the car. He held up the twenty-peseta piece.
+“I have got my stake,” he said. “Janet, you shall keep it. This little coin against Castor’s millions.”
+With his rough clothes and dark skin he seemed to have shrunken to the leanest of lean scarecrows. He swayed a little, and caught Janet’s shoulder.
+“Sandy, you are worn out,” she cried in alarm.
+“I’m rather done up. Luis, you must put me in a place where I can sleep for a round of the clock. I must say goodbye, for it won’t do for us to be together.﻿ ﻿… Luis will look after you.”
+He took the whisky-and-soda which Don Mario brought him, and, in the toast he gave, Janet heard for the first time a name which was to haunt her dreams.
+“I drink,” he said, “to our meeting in the Courts of the Morning.”
+
+===Chinese===
+
+车声消逝后，两个男人回到女士那里。路易斯笑着。“警察这班家伙笨手笨脚。他们来了四个，不是三个。第四个是小阿萨尔。他请求洗个手，又因为认得这宅子——他来看过一岁马驹——就趁机把每间卧室都察看了一遍。佩德罗听见他在楼上咚咚地走。还有，汽油不够那套说辞也编得蠢。他们带着四满桶呢。”
+窗帘拉开，那雇工走了进来——就是方才替汽车出过力的那位。他举起那枚二十比索银币。
+“我的赌注到手了，”他说，“珍妮特，你替我收着。这枚小钱，对卡斯特的几百万。”
+粗布衣裳，黑皮肤，他像是缩成了瘦骨嶙峋里最瘦的一个稻草人。他晃了晃，抓住珍妮特的肩膀。
+“桑迪，你累坏了。”她惊呼道。
+“我有点散架了。路易斯，你得给我找个地方，让我睡足一整个昼夜。我必须道别了，咱们再碰头不合适。……路易斯会照应你们。”
+他接过堂马里奥端来的威士忌苏打，在他祝的酒里，珍妮特头一次听到一个日后萦绕她梦寐的名字。
+“我祝酒，”他说，“祝我们在晨光苑相会。”
+
+### X / 十
+===Original===
+
+Mr. Sylvester Perry in his *Seeing Eyes* asked a question which has often been asked by travellers, why the Gran Seco had no other route to the sea except by the three-hundred-mile journey south to the port of Olifa. Its city is not more than a hundred miles as the crow flies from the Pacific. The answer which Mr. Perry gives is that which he had from one of the transient managers of the struggling copper companies, that on the western side of the plateau the mountains simply cascade into the sea. Archie, who had asked himself the question, reached the same conclusion from a study of a map prepared long ago by the British Admiralty. The close lines of the hatching, though they must have been largely a matter of guesswork, showed that the sailors who had surveyed the coast had no doubt about its precipitous character, and up in the northern apex, where the great peak of Choharua overhung the ocean, the contours made the drop as sheer as the side of a house.
+Oddly enough, about this time the same question occurred to the Gobernador. That northern angle had been left alone in his careful organisation of his province, for up there was neither wealth to be got nor men to get it. He called for the reports of those who had penetrated its recesses and all spoke with the same voice. The plateau rose in sharp tiers to meet the curve of the mountains, and these tiers were waterless desert. Higher up there were forests, which might some day be used for mine timber, and it might be possible to divert the streams from the snows, which now flowed seaward in sheer ravines, to the Gran Seco watershed. These things, however, were for the future. The Gobernador closed the reports and rolled up the maps, with a mental note that some day soon he must undertake a complete scientific survey of his province.
+It had become necessary for him to pay one of his hurried visits to Europe. The Gobernador led a life as arduous as Napoleon’s during the early years of his Consulate. Like Napoleon, he had made himself the master of every detail in every department, and, like Napoleon, he had instituted a zealous inquest for capacity, and, having found it, used it to the full. But, unlike the First Consul, he did not need to keep a close eye on his subordinates; they had become automata, minor replicas of himself, whose minds worked in accurate conformity with his.
+
+===Chinese===
+
+西尔维斯特·佩里先生在《洞察之眼》里提过一个旅行家常问的问题：为什么大旱原除了南下三百英里到奥利法港，就没有别的出海路？它的城离太平洋直线不过一百英里。佩里先生给出的答案，得自早期挣扎求存的铜公司里一位过客经理：高原西侧，群山简直是瀑布般泻进大海。阿奇也自问过这问题，从一张英国海军部早年绘制的地图上得了同一结论。那些细密的晕线虽多半出于猜测，却表明测绘海岸的水手们对它的陡峭毫不怀疑，而在北边的顶角，大乔阿鲁阿峰俯临大洋的地方，等高线画出的落差，直得像房子的侧墙。
+说来奇怪，正在这时，总督自己也想到了同一问题。在他对全省的精心经营里，那个北角一直闲置着，因为那上头既无财可取，也无人取财。他调来所有深入过其腹地者的报告，众口一词。高原以陡峻的层级迎上山脉的弧线，这些层级是无水的荒漠。再高处有森林，将来或可充矿用木材，雪水溪流——如今都顺着直上直下的峡谷入海——或许可以改引到大旱原流域。不过这些都属于将来。总督合上报告，卷起地图，心里记下一笔：不久必须对全省做一次完备的科学勘察。
+他有必要对欧洲做一次匆匆的出访了。总督过着一种执政官初年拿破仑式的劳碌生活。同拿破仑一样，他使自己成了每一部门每一细节的主人；同拿破仑一样，他发起了一场对才干的火热搜求，寻到了便用足。但同第一执政不一样，他无须盯紧下属；他们已成自动机器，他的小型复制品，头脑同他的严丝合缝地运转。
+
+===Original===
+
+Of this loyalty there could be no doubt; they had lost the capacity for treason, since treason implies initiative.
+But on certain matters he kept his own counsel. There were letters from Europe and the United States, specially marked, which he opened himself, and which were never answered or filed by his most efficient secretaries. There were visits to various South American cities of which no report existed in the Gran Seco offices, though at the other end, in various secret Government bureaus, there may have been some record. In recent months these curious activities had increased. Messages in the Gobernador’s most private cipher had been more frequent; He had begun to take a minute interest in the policing of his province, in the matter of passports, in the safeguarding of every mile of the frontier. Distant police officials had been badgered with questions, and the special bodyguard of the Administration had been increased. Also the Sanfuentes of the younger branch, who was Olifa’s Minister for External Affairs, had twice journeyed to the Gran Seco﻿—an unheard-of affair﻿—and had been closeted for hours with the Gobernador, and on the second visit he had been accompanied by Señor Aribia, the Minister of Finance. New business, it appeared, was on the carpet, and for a fortnight the Gobernador did not appear at the Administration luncheons.
+There was an air of tension, too, in the province, which, like an electric current, made itself felt in more distant quarters. It affected Olifa, where there was an unwonted bustle in various departments, and high officials went about with laden brows and preoccupied eyes. It affected the foreign consulates and embassies of various South American States. It was felt in certain rooms in Washington, London, Paris, Berlin, and Rome, large rooms decorated and furnished in the deplorable style of Government offices, where behind locked doors anxious men talked far into the night. There was even a little extra stir in the dovecotes of Moscow, where a pale young man, who spoke bad French, had an interview with five others whose power was so great that even the governing caste knew them only by numbers, and thereafter a dozen insignificant-looking people crossed the Russian frontier with passports for various remote lands. It especially affected Mr. Roderick Wilbur, the American Consul in Olifa.
+
+===Chinese===
+
+这样的忠心没有可疑之处；他们已丧失叛变的能力，因为叛变意味着首倡。
+可在某些事上，他只同自己商量。有些来自欧洲和美国的信件，做了特别记号，他亲自拆看，从不叫他那班极有效率的秘书答复或归档。有些对南美各城的出访，大旱原的办公室里查无报告，虽然在另一头，各秘密官署里或许有些记录。近几个月，这类古怪的活动增加了。总督最私密密码的电讯频繁起来；他开始对本省警务、护照事务、边界每一英里的守卫，生出细致入微的兴趣。远地的警官被追问不休，行政署的特别卫队扩充了。还有小支系的桑富恩特斯——奥利法的外交部长——两度前来大旱原（前所未闻的事），同总督闭门数小时，第二次还带着财政部长阿里维亚先生。看来有新生意上了台面，总督有两个星期没有在行政署的午餐上露面。
+全省也有一股紧张的空气，像电流一样，连更远的地方都感觉得到。它波及奥利法，各部都有一阵反常的忙乱，高级官员们皱着眉、心事重重地走来走去。它波及各南美国家驻外的领事馆和使馆。它在华盛顿、伦敦、巴黎、柏林、罗马的某些屋子里也被感觉到——那些大房间，装点着政府机关那种糟糕透顶的气派，门锁着，焦虑的人一直谈到深夜。莫斯科的鸽笼里甚至也起了一点额外的骚动，一个法语蹩脚的苍白青年，同另外五个人谈了一次，那五个人的权势大到连统治阶层也只知道他们的编号，随后十几个面目不起眼的人，揣着去往各个遥远国度的护照，越过了俄国边界。它尤其波及奥利法的美国领事，罗德里克·威尔伯先生。
+
+===Original===
+
+That heavy man spent two energetic days, and a still more energetic night, which was largely occupied in burning papers. Then, leaving his office in the charge of his assistant and under the general care of Don Alejandro Gedd, he announced that he was about to take a holiday, and departed for the capital of an adjacent republic. There his holiday consisted in sitting in the office of the British Consul, and, being permitted to use his cipher, in sending, by way of the British Embassy in Washington, a series of messages which brought two of his Ministers out of bed at one in the morning.
+Yet in the midst of this activity the Gobernador must go journeying. His mission was, he said, to Europe, and in two months he would return. To Señor Rosas, the Vice-President of the Company, he committed the temporary charge. As the two sat in the big bright room on the first floor of the great Administration Headquarters, into which travellers on the top of the tramcars could stare, while the clack of typewriters around them was like the noise of frogs in a pond at night, they made an interesting contrast. Both were big men, but while the Gobernador was hard and trim and spare, the Mexican looked sallow and flabby, as if he had been meant for a fat man but was kept lean by overwork and anxiety. Nevertheless his eye was clear and healthy. There was no intimacy between the two, but there was obviously respect. For Señor Rosas had under his special charge the most difficult element in the community, the white foremen and engineers, who did not belong to the close brotherhood of the Conquistadors or the Bodyguard, and were not subject to the harsh discipline of the mine labourers. They were the nearest approach in the Gran Seco to a free society, and needed careful handling.
+Instructions were given, minute instructions, reports were referred to, diagrams consulted, calculations made, and the Mexican took many notes. Then the Gobernador pushed the papers aside, and his penetrating eyes dwelt on the other’s face. There was no cordiality between these two, only the confidence of a business partnership. They addressed each other formally, as was the custom in the Gran Seco.
+“I am not satisfied with the Police, Señor,” he said. “I have information that there is a leakage somewhere. It is certain that in recent months unlicensed persons have been inside our border.
+
+===Chinese===
+
+那位沉甸甸的人精力充沛地忙了两天，又忙了精力更充沛的一夜，大半用来烧文件。随后，他把办公室交给助手，本人托堂亚历杭德罗·格德总体照应，宣布要休个假，动身去了邻国的首都。他的休假是：坐在英国领事的办公室里，获准使用人家的密码，经驻华盛顿的英国大使馆，发出一连串电报，把他的两位部长在凌晨一点从床上拽了起来。
+可就在这一切活动中，总督还得出门远行。他的使命，他说，是去欧洲，两个月后回来。他把临时的执掌交托给公司副行政长官罗萨斯先生。两人坐在行政署总部二楼那间亮堂的大屋里——电车顶上的乘客可以盯进来的那间——四周打字机的嗒嗒声像夜里池塘的蛙鸣，两人构成一幅有趣的对照。都是大块头，可总督精悍紧扎瘦削，墨西哥人却蜡黄而松软，像天生该是个胖子，被过劳和焦虑压瘦了。然而他眼睛清亮健康。两人之间没有亲昵，却分明有敬意。因为罗萨斯先生特别掌管着这块地方最难弄的一群人：白人工头和工程师，他们既不属于征服者的紧密兄弟会，也不属于卫队，更不受矿工的严酷纪律约束。他们是全大旱原最接近自由社会的人群，需要小心摆弄。
+指示下达了，细密的指示，报告调出来了，图样查了，计算做了，墨西哥人记了满满几页。随后总督把文件推到一边，那双穿透的眼睛落在对方脸上。这两人之间没有热络，只有生意合伙人的信任。他们以正式的称呼相称，这是大旱原的规矩。
+“我对警察不满意，先生，”他说，“我有情报，某处有渗漏。近几个月里，确有无证人员进过我们的边界，这可以肯定。
+
+===Original===
+
+They may still be here. If they have gone, what have they gone to do? I have given instructions to make the mesh closer. That is not your province, I know, but as my substitute I look to you to see that the work is done.”
+The Mexican met the steady gaze of the other with an almost childlike candour. The hard lines of the jaw and cheekbones made his large ruminant eyes at once innocent and unfathomable. English was being talked, and he replied in the drawl which he had learned in the States.
+“I reckon you can trust me, Excellency, to hand over this territory to you a little bit more healthy than when you left it. I’m to expect you back in two months’ time?”
+The other smiled. “That is my official leave. I may return earlier.﻿ ﻿… I have much to do, but it may take less time than I expect. Perhaps in a month﻿ ﻿… or less﻿ ﻿…”
+“Then you’ve got to fly to Europe.”
+“Europe is for the public, Señor. My business may be done nearer home. As yet I cannot tell.”
+“Say, you’re taking precautions? You’re not going alone? You’re a lot too valuable a commodity to be touring about like an ordinary citizen. There’s heaps of folk that are keeping something for us. You got to take precautions.”
+The Gobernador frowned. “It has never been my custom, as you know, Señor. A man who goes in fear of his life is a fool﻿—he had better be dead.”
+“That’s sound as a general principle. But I guess this is a special emergency, and I can’t have you running risks. You got to take the three men you had when you last went north. You know the bunch﻿—Carreras, and Dan Judson, and Biretti. I’ll have them washed and tidied up so as to do you credit. They won’t obtrude themselves, and they’ll do as they’re bid, but they’ll be at hand in case of dirty work. If there’s any shooting, I’ll say they shoot first. You aren’t justified in taking risks, Excellency. There’s a darned lot too much depends on you. I reckon you’re too big a man and too brave a man to be afraid of having some fool say you take mighty good care of your skin.”
+The frown relaxed. “I suppose that is common sense. I will take the men with me.”
+---
+In Olifa the Gobernador did not go to a hotel. He had his rooms in the great Gran Seco building in the Avenida de la Paz. He did not leave the building much﻿—at any rate by day; but he was a magnet to draw the eminent thither.
+
+===Chinese===
+
+他们可能还在。若是走了，是去干什么了？我已下令把网眼收密。那不归您管，我知道，可您代我的位子，这事情办没办，我要看您的。”
+墨西哥人以一种近乎孩子气的坦率迎住对方沉稳的目光。下顋和顋骨的硬线条，使他那双大而沉静的眼睛既天真又深不可测。两人说的是英语，他用他在合众国学来的拖腔作答。
+“我看您可以信得过我，阁下，等您回来，我把这块地方交给您时，比您离开时健康一点。您是要两个月后回来，对吧？”
+对方微笑。“那是我的公假。我可能早回。……我有许多事，但也许用不了我料想的那么多。也许一个月……或者更少……”
+“那您就得飞去欧洲了。”
+“欧洲是说给公众听的，先生。我的事也许在离家更近的地方办。眼下还说不好。”
+“我说，您采取了防范措施吧？不是一个人走吧？您这样的宝贝，可不能像个寻常公民到处跑。有一大帮人正替咱们存着东西呢。您得采取防范。”
+总督皱眉。“您知道，先生，这从来不是我的习惯。怕死的人是傻瓜——不如死了干净。”
+“作为一般原则，这话不差。可我看这是特殊的非常时期，我不能叫您冒险。您得带上上次北上时带的那三个人。您认得那几个——卡雷拉斯、丹·贾德森、比雷蒂。我会把他们洗刷干净、收拾齐整，好给您添光彩。他们不会碍眼，叫干什么干什么，可一旦有脏活，他们就在手边。真要开枪，我敢说他们先开。您没有理由冒险，阁下。太多太多的事，系在您一个人身上。我看您这样的大人物、这样的勇士，不至于怕哪个蠢货说您把自己的皮照看得太周全。”
+皱眉松开了。“我想这是常识。我带上他们。”
+---
+在奥利法，总督不下旅馆。他在和平大道大旱原那座大楼里有自己的房间。他不大出楼——至少白天不出去；可他是一块磁石，把显贵们都吸了来。
+
+===Original===
+
+Señor Vicente Sanfuentes and Señor Aribia visited him there, and on two occasions the President himself, modestly on foot, and not accompanied by the tossing plumes and bright harness of the Presidential Guard. Also General Bianca, the Minister of War, who had been in a dozen of the old wars of Olifa, came to pay his respects, and with him came the departmental heads, the Chief of Staff, the Director-General of Transport, the officer commanding the Olifa district, all youngish men, who had found in Olifa a market for professional talents which were no longer valued in Europe.
+Among the callers was Colonel Lindburg, the commissioner of police of one of the provinces. He had a report to make. “Acting upon your instructions, Excellency, we have inquired into the doings of our friend Don Luis de Marzaniga. He spends his time between the country house, where he lives alone with his widowed mother, and his cattle-ranch in the Vulpas valley. In an ancient car he is at all times bumping over the roads between the two. Also he is often at Veiro, for he advises the old Don Mario about his young stock. I am satisfied that every movement of Don Luis for the past month can be amply explained.”
+“And Veiro?”
+“You yourself have seen, Excellency. Don Mario has entertained the young English baronet and his wife, and the American girl, Señorita Dasent. They were sent to him by his foolish cousin, Don Alejandro Gedd. I have had the place watched, and, except for Don Luis, no one else has visited there.”
+The Gobernador appeared to be satisfied, and, after compliments, Colonel Lindburg withdrew. But when the policeman had gone the great man opened a dispatch-box and took from it a small memoranda book. He reread in it a message which he had received from Paris a month earlier, warning him that there was reason to believe that one X﻿—﻿— (the name was obviously in code) had left Europe and was probably in Olifa. At the same time he turned up certain reports handed to him by the most trusted member of the Administration’s special police. These recorded various odd actions on the part of several members of the Mines engineering staff, on whom the Administration had chosen to keep a special eye. There seemed, said one report, to be a good deal of private meeting and talking among them, as if some agent had arrived to stir them up.
+
+===Chinese===
+
+比森特·桑富恩特斯先生和阿里维亚先生到那里拜访过他，总统本人也来过两次，谦逊地步行，没有总统卫队翻飞的翎毛和望亮的马具随行。还有陆军部长比安卡将军——奥利法十几次旧战争的参加者——也来致敬，随他同来的还有各部首脑：参谋长、运输总监、奥利法军区司令官，都是些年轻些的人，他们在奥利法找到了市场，收容他们在欧洲已不值钱的专业才干。
+来客中有林德堡上校，某省的警察总监。他有一份报告要呈。“遵照您的指示，阁下，我们查问了我们朋友堂路易斯·德·马尔萨尼加的行止。他的时间分在两处：乡下宅子，同寡母独住；和武尔帕斯河谷的牧场。他坐一辆旧车，整天在两处之间的路上颠簸。他还常去维罗，替老堂马里奥参谋幼畜的事。过去一个月堂路易斯的每一行动，我都满意，全可充分解释。”
+“那维罗呢？”
+“您亲眼见过，阁下。堂马里奥款待了那位年轻的英国从男爵夫妇，还有美国姑娘戴森特小姐。是把他俩送去的那位糊涂表亲，堂亚历杭德罗·格德送的。我让人守着那地方，除堂路易斯外，再没有别人到访。”
+总督像是满意了，寒暄之后，林德堡上校退了出去。可警察走后，伟人打开一只公文匣，取出一本小小的记事簿。他重读了一个月前从巴黎收到的一则消息，警告他说，有理由相信某 X——（名字显系密码）已离开欧洲，可能正在奥利法。同时他翻出行政署特务警察中最受信任的一员交来的几份报告。里面记着矿区工程人员中几人的种种古怪举动——行政署特意对他们盯得紧。一份报告说，他们中间似乎私会私谈得很不少，像是有个什么代理人到了，在煽动他们。
+
+===Original===
+
+A mysterious visitor had been seen, but the trail of him had been lost before he could be identified; his physical appearance had suggested Señor de Marzaniga, with whom, as a member of an ancient and intransigent Olifa family, the secret service was well acquainted. The Gobernador brooded over these notes. There was nothing of special importance in them; weekly, daily, he was in the habit of receiving similar communications; but some instinct had led him to single these out, and he had diverted the Olifa police to what had proved to be a wild-goose chase.﻿ ﻿… He was not satisfied, but he dismissed the thing from his mind. He had too many hard certainties before him to waste time on speculations.
+It was surprising during these days how much time the great man gave to the study of the press. Not the Olifa press, but that of every other South American country, and of the United States. His sitting-room was often like the reading-room in a public library, for he seemed to have an insatiable appetite for the journalism of the New World. Often he studied it in conjunction with the Olifa Ministers, and the study appeared to give them pleasure. There was at the moment an awkward situation in Mexico, and a more awkward one in connection with the little republic of Costemala, where Washington was upholding with several warships and a considerable force of marines an administration which apparently was not desired by the Costemalans. There was also trouble in the Canal Zone, where a certain State, hitherto most amenable to America’s persuasion, had displayed a sudden recalcitrancy. The American people seemed to be in a bad temper over these pinpricks, an influential Senator had made a truculent speech, various patriotic societies had held monster demonstrations, and the press was inclined to be flamboyant. There was a great deal of talk about America’s manifest destiny; responsible newspapers discoursed upon the difficulty of a high civilisation coexisting side by side with a lower, and of the duty of the imperfect democracies of the South to accept the guidance of the mature democracy of the North. The popular press waved the flag vigorously, published halftone pictures of stalwart American marines among the debased citizens of Costemala, and graphs showing how trivial was the wealth and how trumpery the armed forces of Latin America as compared with their own.
+
+===Chinese===
+
+有人见过一个神秘的来客，可不等查明身份，踪迹就断了；他的相貌叫人想起德·马尔萨尼加先生——作为古老而不妥协的奥利法世家的一员，特务机关对他知之甚详。总督对这些笔记出神。里面没有什么特别要紧的东西；每星期、每天，他惯于收到类似的通信；可某种本能叫他单单挑出了这几件，还把奥利法警察引上了一场证明是白费的追逐。……他不满意，但他把这事从心里挥开了。眼前硬邦邦的事实太多，没工夫浪费在玄想上。
+这些天里，这位伟人花在研读报纸上的时间多得惊人。不是奥利法的报纸，而是其余每一个南美国家的，还有合众国的。他的起居室常常像公共图书馆的阅览室，因为他似乎对新世界的新闻纸有不知足的胃口。他常常同奥利法的部长们一同研读，这研读看来给了他们乐趣。此刻墨西哥有一个尴尬的局面，同小共和国科斯特马拉相连的更尴尬——华盛顿正用几艘军舰和一支相当规模的陆战队，撑扶一个科斯特马拉人自己显然不想要的政府。运河区也有麻烦，某个迄今对美国劝导最为顺从的国家，忽然桀骜起来。这些针尖大的刺似乎叫美国民众大为光火，一位有势力的参议员发表了一篇好战的演说，各爱国社团举行了盛大集会，报界的口气趋于浮夸。人们大谈美国的天定命运；负责的报纸论述高文明与低文明比邻共处之难，论述南方不成熟的民主接受北方成熟民主指导的义务。通俗报纸用力挥舞旗帜，刊登美国陆战队员威武地立于科斯特马拉堕落市民中间的铜版照片，还有图表，显示同他们自己相比，拉丁美洲的财富多么微不足道，武装多么寒酸。
+
+===Original===
+
+The rest of the New World, it said, had got to learn to be democratic or take its medicine. These heroics did not go unchallenged, for on the Gobernador’s table were clippings from high-toned American weeklies, and addresses by University professors, and speeches of cross-bench public men, who, also in the name of democracy, denounced what they called a policy of imperial brigandage. The Gobernador read both sides with an approving eye. “This thing has been well managed,” he told Señor Sanfuentes. “Holloway has not disappointed me.”
+The press of the Latin South had a quieter tone, but it was notable for its curious unanimity, which extended even to the phrasing. The United States, it announced, was forsaking democracy for imperialism, the white robes of liberty for the purple of the tyrant. Very carefully and learnedly and urbanely, with many references to past history, it stated the case for the sacrosanctity of nationalities. It did not refer to the League of Nations, but professed to base its arguments on America’s past professions, and the great republican cause to which the continent was dedicated. There was an admirable good temper in its tone, and a modest but complete defiance. It could not believe that the great hearts and the wise heads of Washington would be betrayed into this dictatorial folly. The sounder elements in the United States would prevent it. It appealed from Philip drunk to Philip sober.
+The Gobernador studied the journalism of the Latin republics with special attention, and his visitors shared his satisfaction. “There is not a word wrong or a word too much,” observed Señor Aribia, who was himself a newspaper-owner. “This will make havoc among the mugwumps.”
+“What a fortunate chance,” exclaimed the Minister for External Affairs, “that the trouble with Costemala and Panama has arisen just at this moment!” His prominent eyes twinkled.
+“It is indeed a fortunate chance,” said the Gobernador gravely.
+
+===Chinese===
+
+它说，新世界的其余部分必须学会民主，不然就自讨苦吃。这些英雄气概并未无人挑战，因为总督桌上也有高雅的美国周刊的剪报，有大学教授的演说，有无党派人士的讲稿，同样以民主之名，痛斥他们所谓的帝国主义强盗政策。总督两边都带着嘉许的眼光读。“这事办得好，”他对桑富恩特斯先生说，“霍洛韦没有叫我失望。”
+拉丁南方的报界调子安静些，却以其古怪的一致著称，连措辞都一致。它宣告：合众国正在抛抛弃民主投向帝国主义，抛掉自由的素袍，换上偺主的紫衣。它极为审慎、渊博而文雅地，引着许多往史，陈说民族神圣不可侵犯的道理。它不提国联，却宣称立论于美国过去的自白，立论于这块大陆所献身的伟大共和事业。它的调子里有一种极好的心平气和，和一种谦逊而完全的挑衅。它不能相信，华盛顿那些伟大的心和智慧的头脑，会被诱入这独裁的愚行。合众国健全的力量会阻止它。它从醉酒的菲利普上诉到清醒的菲利普。
+总督以特别的专注研读拉丁诸共和国的新闻，来访者同他一起满意。“没有一个字错，没有一个字多，”阿里维亚先生评论道，他自己就是报业主。“这要在骑墙派中间搅个天翻地覆。”
+“多么幸运的巧事，”外交部长惊叹，“科斯特马拉和巴拿马的麻烦，偏偏在这个节骨眼上闹起来！”他凸出的眼睛闪着光。
+“实在是幸运的巧事。”总督郑重地说。
+
+### XI / 十一
+===Original===
+
+On the third day of the Gobernador’s stay visitors of a different type came to the building in the Avenida. Archie, in a new suit of flannels, limped up the steps, and had his card sent up to the great man. While he waited, Janet appeared, in a summer costume of pale blue linen, with a cornflower-blue hat which brought out delightfully the colour of her eyes and hair. They were admitted at once, for they had evidently come by appointment. The tall porter who conducted them to the lift looked approvingly at the lady, and the three men who were lounging in the corridor outside the Gobernador’s private room made audible and appreciative comments. The three were dressed like the ordinary Olifero clerk, but they bulged a little at the hips; their names were Carreras, a Spaniard, Biretti, an Italian, and Daniel Judson, who passed as an Australian.
+The Gobernador seemed to welcome the Roylances’ intrusion. He had many questions to ask﻿—about their impressions of the Gran Seco, about Veiro and Don Mario, what class of polo Olifa afforded in Archie’s view, the date of their return home. His manner towards them was paternal, as to two attractive children who had strayed into a dusty office.
+“The heats are beginning,” he said, “and Olifa loses its pleasant visitors. The Americans have fled, I understand﻿—the noisy young people, I mean, who were in the Gran Seco when you were there.”
+“All but one,” said Janet. “Barbara Dasent, whom you met at Veiro, is still here. The *Corinna* is back in the Old Harbour, and she will give us a lift to Panama.﻿ ﻿… Excellency, I am going to be very bold. We want you to come and dine with us one night before we go.”
+The Gobernador looked at the girl, flushed, laughing, like a child who is in doubt as to how its audacity will be taken; he looked at Archie, very cool and sunburnt; and then he looked at Janet again. He was a student of human nature, but he had never in his varied experience met such a type before. Here was beauty without egotism, one who seemed to him to look out upon life in a mood of mingled innocence, mirth, and adventure, a woman without those feminine arts which had always wearied him, but with a charm the stronger for its unconsciousness. The Gobernador did not allow himself holidays, but, like all mortals, he needed change, and Janet seemed to offer a new atmosphere.
+“I thank you, but, alas!
+
+===Chinese===
+
+总督到任的第三天，另一路客人来到了阿维尼达那座大楼。阿奇穿着一身新法兰绒衣，一瘸一拐地走上台阶，命人把名片递给那位大人物。他候着的当口，珍妮特到了，一身浅蓝亚麻夏装，一顶矢车菊蓝的帽子，把她的眼睛和头发的颜色衬得恰到好处。两人立刻被请了进去，因为显然是约好的。领他们上电梯的高个子门房赞许地看了看那位夫人，总督私人房间外走廊里闲荡的三个人则出声地啧啧称赞。三人穿着同普通奥利法文书一样，只是跨边微微鼓着；他们名叫卡雷拉斯，西班牙人，比雷蒂，意大利人，还有丹尼尔·贾德森，冒充澳大利亚人。
+总督似乎乐见罗伊兰斯夫妇闯进来。他有许多话要问——他们对大旱原的观感，维罗和堂马里奥，照阿奇的看法奥利法的马球是什么水平，他们回国的日期。他对他们的态度是父辈式的，像对两个误入灰尘扑扑的办公室的可爱孩子。
+“暑热起来了，”他说，“奥利法要失去它可爱的客人了。美国人都逃走了，我听说——我是说那伙吵闹的年轻人，你们在大旱原时他们也在。”
+“还剩一个，”珍妮特说，“芭芭拉·戴森特，您在维罗见过的，还在这里。‘科琳娜’号回了老港，愿意捎我们去巴拿马。……阁下，我要放肆一回了。走之前，我们想请您哪天晚上来同我们吃顿饭。”
+总督望着这位姑娘，红着脸，笑着，像拿不准自己的放肆会被怎样发落的孩子；又望着阿奇，一脸冷静，晒得黑黑；随后再看珍妮特。他是研究人性的，可他阅历再杂，也从没见过这样的类型。这里有一种不带自负的美，在他看来，她是以纯真、欢笑与冒险的混合心绪面对人生的，一个没有那些一向令他厌倦的女人伎俩的女人，魅力却因浑然不觉而愈加强烈。总督不许自己休假，但同所有凡人一样，他需要换换空气，而珍妮特似乎正提供了一种新的空气。
+“谢谢您，可惜——
+
+===Original===
+
+I do not go into society,” he said. “There are difficulties, you see. You are at the Hotel de la Constitutión? Well, if I dined with you at the hotel, there would be something of a scene. That is not vanity on my part, Lady Roylance, but there are so many people who wish me to do things for them or to ask me questions that I cannot safely go into public places.”
+His face showed that he wished to accept, and Janet was emboldened.
+“We quite see that. Besides, the hotel is a noisy place. What we propose is that you come and dine with us on the *Corinna*. It will be deliciously cool on the water, and only Barbara Dasent will be there. Then we can have a proper talk, and Archie and I will sit at your feet.”
+The Gobernador smiled. “Your invitation is very seductive. I think I can arrange tomorrow night. I will be on the quay at the Old Harbour at half past seven﻿—the *Corinna*, I think, lies in the outer basin.﻿ ﻿… By the way, I have to take certain precautions﻿—the Government insist on it. There are three men who always attend me﻿ ﻿…”
+“That’s all right,” said Archie. “We’ll send the big launch. I say, this is topping. I only wish you were coming on with us to Panama!”
+The three men, Carreras, Biretti, and Judson, took their duties seriously. As soon as they heard that the Gobernador was to dine on board the American yacht, they set about preparing for emergencies. They were supreme ruffians, each with a string of murders to his credit, but they were loyal to their immediate paymaster. They arranged with the Port authorities﻿—for the Gobernador’s bodyguard had considerable purchase in Olifa and often acted without consulting their master﻿—that a harbour patrol boat should be lying adjacent to the *Corinna* between the hours of seven and eleven on the following night. In response to an agreed signal it should close the yacht. They also took counsel with one of the *Corinna*’s engineers, for in their profession they left nothing to chance. This was a rough, sulky-looking fellow who spoke with a strong Glasgow accent. He must have had a past uncommon among the hands of a well-appointed yacht, for on his arrival in Olifa he had been welcomed into a life of which the authorities of that respectable capital knew little. He seemed to have ample leisure, and spent it for the most part in shadowy back streets.
+
+===Chinese===
+
+我是不进社交场的，”他说，“您知道，有难处。两位住宪法饭店？我要是在饭店同你们用晚餐，那要惹出一场戏。这不是我虚荣，罗伊兰斯夫人，实在是想求我办事、想向我提问的人太多，公开场合我去不得。”
+他的神色表明他很想应下，珍妮特胆子大了。
+“这个我们完全明白。再说饭店本来就吵。我们的意思是，请您到‘科琳娜’号上来同我们吃饭。水面上凉快极了，到场的只有芭芭拉·戴森特一个外人。到时候咱们好好谈谈，阿奇和我坐在您脚边听讲。”
+总督微笑。“您的邀请很诱人。明晚我想法子安排。七点半我在老港码头上——‘科琳娜’号，我记得，泊在外港。……对了，我得采取几项防范措施——政府坚持的。有三个随从，一向跟着我……”
+“没问题，”阿奇说，“我们派大艇去接。嘿，这可太棒了。只可惜您不能同我们一起去巴拿马！”
+那三个人，卡雷拉斯、比雷蒂和贾德森，把自己的差事看得很重。一听说总督要去美国游艇上赴宴，他们立刻着手防备万一。三人都是顶级恶棍，人人身上背着几条人命，但对眼下的雇主倒是忠心。他们同港务当局打了招呼——总督的卫队在奥利法势力不小，常常不请示主人就自行其是——约定次日晚七点到十一点，一条港口巡逻艇停在‘科琳娜’号近旁，一有约定的信号，就逼近游艇。他们还找‘科琳娜’号上的一名轮机员合计过，因为干他们这一行的，什么都不靠碰运气。那是个粗鲁阴沉的家伙，一口浓重的格拉斯哥腔。他这样的来历，在一条装备精良的游艇的船员里想必少见，因为一到奥利法，他就被迎进了一种生活，那座体面都城当局对之几乎一无所知。他闲暇似乎不少，多半消磨在阴沉沉的后街里。
+
+===Original===
+
+In small wine-shops, in rooms remote from the public eye, he drank and gambled and talked with queer customers. They were not the ordinary riffraff of the port, but some of them men of good presence and manners, with pale faces and absorbed eyes and a great gift of silence. It was a furtive company, which dispersed always one by one, and did not talk till it was certain of secrecy.
+Carreras, Biretti, and Judson had joined this group on their arrival, and the Scotsman had become their special intimate. To the others he was Señor Jorge, but Judson, who seemed to have known him before, called him Red Geordie. The massive set of his jaw and his sullen blue eyes seemed to have earned him respect, for, when he spoke, he was always listened to. There was some bond between him and the Gobernador’s three, for they told him of the approaching visit to the *Corinna* and the precautions they had taken. The consequence was that on the following morning he, too, became active. He put on his engineer’s uniform and visited the Port authorities, where he interviewed a variety of polite officials. After that he descended into the harbourside quarters, and had speech with others who were not polite. It is probable that he returned from his round of interviews a little poorer than when he started.
+---
+The early tropic dusk had fallen when the Gobernador’s car deposited him at the quay of the Old Harbour, and from a taxi in his wake descended his three attendants. Archie Roylance was waiting on the steps, and conducted his guest to the trim launch, manned by two of the yacht’s hands and the sulky Scottish engineer. The three trusties bestowed themselves forward, and a look of intelligence passed between them and the engineer. Archie fussed about to make the Gobernador comfortable in the stern, and wrapped a rug round his knees to avert the evening chill from the water.
+The launch threaded its way through the shipping of the Old Harbour and came into the outer basin where the *Corinna* lay alone, except for a patrol boat a quarter of a mile off. In the dusk the waterfront was a half-moon of twinkling lights, while beyond them the Avenida de la Paz ran in a great double belt of radiance to the starry cone of the Ciudad Nueva. Against the mulberry sky a thin fluff of smoke stood out from the *Corinna*’s funnels.
+“Getting up steam, sir,” Archie observed.
+
+===Chinese===
+
+在小酒馆里，在远离人眼的屋子里，他同形迹古怪的客人喝酒、赌博、谈话。那些人不是港口上寻常的渣滓，有几个还是体面人物，脸色苍白，眼神专注，极有缄默的功夫。这是个鬼祟的团伙，散伙永远一个一个地散，不到确信无人偷听绝不开口。
+卡雷拉斯、比雷蒂和贾德森一到奥利法就入了这一伙，那苏格兰人成了他们特别的知己。旁人叫他豪尔赫先生，只有贾德森像是从前就认识他，管他叫“红乔迪”。他那副沉重的下颌和阴郁的蓝眼睛似乎替他挣得了敬意，他一开口，人人静听。他同总督那三人之间显然有某种牵连，因为他们把即将造访‘科琳娜’号的事和采取的防范都告诉了他。于是第二天上午，他也活动起来。他穿上轮机员制服，去了港务当局，会晤了一串客客气气的官员。随后他下到码头边的街区，同另一批不客气的人攀谈。这一圈跑下来，他口袋里的钱多半比出门时薄了些。
+---
+热带的暮色早早点落，总督的车把他放在老港码头，他身后一辆出租车上下来他那三名随从。阿奇·罗伊兰斯在台阶上候着，把客人领上整洁的大艇，艇上除游艇的两名水手，还有那个阴沉的苏格兰轮机员。三名亲信在前舱安顿下来，同轮机员交换了一个会意的眼色。阿奇忙前忙后，把总督在艇尾安顿舒服，又拿毯子裹住他的膝盖，免得水上晚凉侵人。
+大艇在老港的船阵间穿行，进了外港，‘科琳娜’号孤另另泊在那里，四分之一英里外有一条巡逻艇。暮色里，滨水一线是半轮闪烁的灯火，灯火尽头，和平大道拖着两道辉煌的光带，直通新城那星光般的圆锥。桑葚色的天空上，‘科琳娜’号的烟囱耸起一缕薄薄的烟。
+“在升汽，先生，”阿奇说。
+
+===Original===
+
+“We’ve said goodbye to Olifa and we start in the small hours. A place always looks its jolliest when you are leaving it.”
+The dining-room of the yacht was already cool with the land breeze drifting through its open portholes. The little table, bright with linen and glass and silver, was only large enough for the party of four. The Gobernador, sitting between Janet and Barbara Dasent, was in good spirits, and looked appreciatively at the soft harmony of colours. Some sunset gleam had caught the water and the reflection of it brought a delicate glow into the room. Even Barbara’s paleness was rosy.
+They talked of many things﻿—of Europe, of politics, of books, of the future of mankind (these were some chaotic speculations of Archie, who seemed to be nervous and had the air of a lower boy breakfasting with the headmaster), of England a little, and much of America. The Gobernador was the soul of courtesy, and was accustomed to respect the prejudices of others. But Barbara was in a mood of candour about her countrymen and she occasionally forced him into a polite agreement. Something had happened to Barbara, for she talked fast and brilliantly, and her eyes had an unaccustomed vivacity.
+“We are overrun with silly women,” she said. “The United States is a woman’s country, Excellency, and we let them paint the picture which we show to the world. I do not think it is an attractive picture﻿—a mixture of shallow *schwärmerei* and comfortless luxury﻿—a life of plumbing, and dentistry, and bifocal glasses, and facial and mental uplift, and snobbery about mushroom families, and a hard, brittle sweetness stuck on with pins. No wonder you do not like us!”
+“I did not say that, Miss Dasent. I am not sure that I assent to any of your complaints, except the *schwärmerei*; and that I think is not confined to your ladies.”
+“I was making a catalogue of the details of the picture we present to the world. It is an ugly picture, and I know you hate it. So do I.﻿ ﻿… All the same it is a false picture, for we are the worst publicity agents on earth. The trouble is that we have had no second Columbus. Nobody from outside has ever discovered the true America.”
+The Gobernador dissented.
+“You are hard on yourselves. If I want acrid criticism of the United States, I pick up an American novel.
+
+===Chinese===
+
+“我们已同奥利法道过别，凌晨就开船。一个地方，离开的时候总显得最可爱。”
+游艇的餐厅敞着舷窗，陆风穿堂，已经凉快了。小桌上亚麻布、玻璃器皿和银器锃亮，刚够四人围坐。总督坐在珍妮特和芭芭拉·戴森特中间，兴致很好，赞许地看着那一室柔和的色调谐调。落日的一点余光落在水面上，映进屋来，添了一层淡淡的红晕。连芭芭拉的苍白也透出玫瑰色。
+他们什么都谈——谈欧洲，谈政治，谈书，谈人类的未来（这是阿奇几段语无伦次的宏论，他似乎很紧张，一副低年级学生陪校长吃早饭的神气），谈英国少许，谈美国极多。总督是礼貌的化身，惯于尊重别人的偏见。可芭芭拉今晚对自己同胞毫不姑息，几次逼得他客气地附和。芭芭拉像是出了什么事，她谈得又快又漂亮，眼睛里有一种不常见的光彩。
+“我们让蠢女人淹没了，”她说，“美国是个女人的国家，阁下，由着她们描出那幅拿给世人看的画。我看那画不招人喜欢——一半是浅薄的狂热，一半是无慰藉的奢侈——一种水管、镶牙、双光眼镜、面部与精神拉皮、暴发户势利眼的生活，还有一种用别针别上去的又硬又脆的甜。难怪您不喜欢我们！”
+“我没这样说，戴森特小姐。您的控诉我一条也不敢附和，除了那狂热；而且我想那也并非贵国女士所独有。”
+“我是在开一张清单，开我们拿给世人看的那幅画的细部。那是幅丑画，我知道您厌恶它。我也厌恶。……可它又是一幅失真的画，因为我们是天底下最蹩脚的宣传员。毛病出在我们一直没有第二个哥伦布。从外面来的那个人，还从没发现过真正的美国。”
+总督不同意。
+“你们对自己太苛刻。我要听刻毒的美国批评，捡起一本美国小说就是。
+
+===Original===
+
+Or I take the saying of one of your own Presidents that the modern American millionaire has usually a daughter who is a foreign princess and a son who is in a lunatic asylum. I do not take that sort of thing at its face value. You are a great people which has not yet found itself.”
+“You do not like us.”
+“As a student of humanity I am deeply interested in you.”
+“You are tolerant, because you do not like America. I am intolerant because I love it.”
+The Gobernador raised his glass and bowed. “A very honourable confession of faith. If all her daughters were like you, Miss Dasent, it would be right that America should remain a woman’s country.”
+The talk drifted to lighter matters﻿—to music which Barbara and the Gobernador discussed with a technical profundity appalling to Archie; to a German novel which had set the world talking; to European personalities in art and politics. Presently they left the dining-room, and ascended to a shelter on the upper deck from which the harbour was seen like a gulf of blackness rimmed by fiery particles. The Gobernador, who noticed everything, observed that the patrol boat was no longer there and that the *Corinna* swam alone in an inky solitude. He saw no signs of his bodyguard; no doubt, he decided, they were ensconced in the shadows beyond, where the lifeboats swung from their davits.
+But the three trusties were not there. They had spent a turbulent evening, and were now in a less comfortable state than their master. They had insisted on having their meal in close proximity to the dining-room, and the surly Scotch engineer had shared it with them. Between them these convivial souls had consumed a good deal of liquor, which appeared to go rapidly to the heads of the visitors. The engineer had then proposed an adjournment to his own quarters for further refreshment, and had shepherded them down a narrow alleyway, he himself going last. There was a heavy iron door, and as each of the three passed through it, on the other side he was caught round the middle by powerful arms which prevented him getting at his hip-pocket. Other hands swiftly gagged him, and still others removed his gun. The thing was done in almost complete silence. Only one of the three managed to put up a fight, and he was promptly laid low by a terrific uppercut from a seaman who had once been known as Battling Hubby, the pride of Jersey City.
+
+===Chinese===
+
+再不就引你们自己一位总统的话：现代美国百万富翁，通常有一个当外国公主的女儿，和一个关疯人院的儿子。这类话我不照单全收。你们是一个还没找到自己的伟大民族。”
+“您不喜欢我们。”
+“作为人性的研究者，我对你们深感兴趣。”
+“您这是宽容，因为您不喜欢美国。我不宽容，因为我爱它。”
+总督举杯欠身。“一条极可敬的信仰告白。要是美国的女儿都像您，戴森特小姐，美国做一个女人的国家，倒也是理直气壮。”
+话头转到了轻快的事情上——音乐，芭芭拉同总督谈得精深到令阿奇胆寒；一部闹得全世界议论的德国小说；欧洲艺术界政界的名流。随后他们离了餐厅，上了顶层甲板的一处凉棚，从那儿望出去，海港像一湾镶着火粒的黑水。总督什么都留意到，他发现巡逻艇已不在了，‘科琳娜’号独自浮在墨黑的单调里。他看不见卫队的影子；他断定，他们一定藏在前面那片吊着救生艇的阴影里。
+可那三名亲信并不在那里。他们过了一晚上折腾的夜晚，此刻的处境还不如主人舒服。他们坚持要在紧挨餐厅的地方用饭，那阴沉的苏格兰轮机员奉陪了。这一伙好客之徒灌下去不少酒，酒劲上客人的头似乎快得很。随后轮机员提议挪到他自己的舱里再乐一乐，把三人引进一条窄甬道，自己殿后。有一扇沉重的铁门，三人摸个过去，门那边就有两条铁臂拦腰抱住，叫他够不着跨上的枪袋。别的手飞快堵嘴，另一些手下了枪。全程几乎悄无声息。三人里只有一个来得及还了手，随即被一记漂亮的上勾拳撩倒，出拳的水手从前有个绰号“拳王”哈比，泽西城之光。
+
+===Original===
+
+In something under three minutes the three heroes were gagged and trussed, and reposing, in a somewhat unreposeful state of mind, on a pile of awnings.
+“That’s a tidy bit of work, Geordie,” the pugilistic seaman observed to the morose engineer, and the answer was, “I’ve seen waur.”
+Then the engineer did a curious thing. He went aft, and with a lantern signalled to the patrol boat which lay a quarter of a mile off. The signal was observed, and presently the boat moved quietly away, leaving the *Corinna* solitary in the outer basin.
+Coffee was served to the party on the upper deck, and the guest filled his ancient briar. The steward, as he left, gave a message to Archie: “Hamilton’s compliments, sir, and the men has finished the job forward”﻿—at which Archie nodded. He was sitting in an alcove, with a small electric bell behind his arm. The Gobernador sat in a wicker chair, with a lamp on his left side, so that, by the configuration of the deck, his splendid head was silhouetted against the opaque velvet of the harbour waters. Janet and Barbara on lower chairs were sitting literally at his feet.
+The guest seemed to have fallen under the spell of the night which was drawing round them as close as a mantle. The shore lights did not speak of human habitation; rather they seemed as remote as a star, an extension of the infinite stellar system which faintly patterned the darkness. The stillness, the brooding canopy of the night, silenced the others, but with the Gobernador it acted as a stimulus to talk. He seemed to sit above them like an impersonal mind, his profile growing clearer as the light went out of the background of the sea.
+“You are a soldier?” he asked Archie.
+“I was. Keen, but undistinguished. The Air Force wasn’t a place for high strategy. But I’ve always lived among soldiers and heard their chat.”
+“It has been a great profession, but it is closed now, Sir Archibald. Science has reduced war to an everlasting stalemate. It was always on the edge of stalemate. Consider how few moves any general had to his hand. He could break a line or he could outflank it, and he could do either only by superior force or by surprise. But science has now created a norm of weapon and munitionment, which is substantially the same for all armies. It has eliminated the human factor of superiority both in general and troops.
+
+===Chinese===
+
+前后不到三分钟，三位好汉就被堵了嘴捆了结实，摸在一堆天篷上，心里可一点都不安生。
+“活儿干得利索，乔迪。”那位拳师水手对阴沉的轮机员说。回答是：“我见过更糟的。”
+随后轮机员干了件古怪的事。他到船尾，用灯朝四分之一英里外的巡逻艇打信号。信号被收下了，巡逻艇悄悄挪开，把外港留给了孤另另的‘科琳娜’号。
+咖啡送到顶层甲板上来，客人装满他那支老石楠木烟斗。侍者退下时给阿奇带了句话：“汉密尔顿先生向您致意，先生，前头的活计已经办完了。”阿奇点点头。他坐在一处凹座里，臂肘后藏着一枚小电铃。总督坐在藤椅里，左边一盏灯，借着甲板的形势，他那颗气派的头颅正衬在港水不透明的丝绒底上。珍妮特和芭芭拉坐在矮椅上，当真坐在他脚边。
+客人像是落进了夜色的魔力，夜像一件斗篷把众人越裹越紧。岸上的灯火不说人间烟火，倒像一颗星那样遥远，是缀着暗夜的无限星系的延伸。这份静谧，这低垂的夜的穹隆，叫旁人都不作声了，对总督却像一剂谈话的兴奋剂。他高坐在他们上首，像个非人格的心智，海面背景的光越暗，他的侧影越清楚。
+“您是军人？”他问阿奇。
+“当过。热心，但不出众。空军那地方用不上大战略。可我一直生活在军人中间，听惯了他们的闲谈。”
+“那曾是一门伟大的职业，如今关门了，阿奇博尔德爵士。科学已把战争化成永久的僵局。它本来就一直在僵局的边上。想想看，任何将军手里的招数何其少。他要么突破防线，要么迂回侧翼，而两者都得靠优势兵力或出其不意。可科学如今造出了武器与军械的常态，各支军队实质上不相上下。它把人与部队的优越这一人的因素都除掉了。
+
+===Original===
+
+It has established, too, a norm of intelligence which makes surprise impossible. Therefore there is no room today for a military Napoleon. The Napoleon of the future must win by other methods than war. Do you agree?”
+“No,” said Archie; “I respectfully disagree. I can’t argue properly, but I know what I think. First, I don’t believe you can ever get rid of the human factor. Science has to be applied by mortal men, and the efficiency of its application will depend upon those who use it. You can never create what you call a norm either of character or of brains. Second, I agree that the old rules of war are a back number. A modern army can conquer savages, but in the old style of warfare it can’t conquer another modern army. But I believe that one modern nation can still conquer another. You need a wider definition of war, sir. It’s far more than marching and countermarching, and frontal and flank attacks, and number of men and weight of guns and speed of transport. It’s the effort of one people to smash the morale of another, and there are a thousand ways of doing that.”
+“I assent. But not in the field.”
+“Yes, in the field. We’ve been frozen into convention for two thousand years. The autumn of 1918 saw the end of that regime. Now mankind is going to discover new ways of exercising superiority﻿—in the field, but not by the old field tactics. Conquest is always a spiritual conquest, and means will be found for making spirit act directly on spirit.”
+“You are quoting. Whom?” The voice from above had a sudden interest.
+“A friend of mine who thinks a lot about these things. You wouldn’t know him.”
+“I differ from him absolutely. You are still clinging to the old notion of something incalculable and mystic which can defeat reason. You are wrong, for reason is the only power. Every day we are rationalising life, and what we cannot rationalise we can isolate and nullify. You young people are relics of the Middle Ages.”
+“But so is human nature.” It was Barbara who spoke.
+“Do not misunderstand me. We allow for the spasmodic impulses of human nature. But we analyse them and evaluate them, and by understanding them we can use them. Liberty, for example. That ancient instinct can be worked out to four places of decimals, and can consequently be used by reason.
+
+===Chinese===
+
+它还立起了情报的常态，叫奇袭无从谈起。所以今天再没有军事拿破仑的余地。未来的拿破仑必须用战争以外的手段取胜。您同意么？”
+“不，”阿奇说，“恕我不能同意。正经的道理我讲不来，可我知道自己怎么想。第一，我不信人的因素真能除掉。科学得由凡人来运用，运用的效力取决于用它的人。您所谓的常态，无论品格的还是头脑的，永远造不出来。第二，我同意，战争的老规矩过时了。现代军队征服得了野蛮人，可照老式打法，征服不了另一支现代军队。但我相信，一个现代民族仍能征服另一个现代民族。您得给战争下一个更宽的定义，先生。它远不止行军与迂回、正面与侧翼、兵员数目、炮火分量和运输速度。它是一个民族打垮另一个民族士气的努力，而做到这一点的路子有一千条。”
+“我同意。但不在战场上。”
+“就在战场上。两千年来我们被惯例冻住了。1918年秋天，那个体制寿终正寝。如今人类会发现施展优越性的新路子——在战场上，但不是靠老的战场战术。征服从来都是精神的征服，而且人们会找到办法，让精神直接作用于精神。”
+“您在引用。引用谁？”头顶的声音忽然来了兴致。
+“我的一位朋友，他对这些事想得很多。您不会认识他。”
+“我同他绝对相反。您还死抱住那个老观念，以为有某种不可测度的、神秘的东西能打败理性。您错了，因为理性是唯一的力。我们每天都在把生活理性化，理性化不了的，我们也能把它隔离掉、作废掉。你们这些年轻人，是中世纪的遗物。”
+“可人性也是。”说话的是芭芭拉。
+“别误会我。人性的一阵阵冲动，我们是容许的。但我们分析它、评估它，理解了它，就能利用它。比如自由。那种古老的直觉，可以算到小数点后四位，因而也就能被理性所用。难道人类的智慧该乖乖听命于、受挫于人类同畜类共享的那些盲目反应么？”
+
+===Original===
+
+Is the human intelligence to submit docilely to be governed and thwarted by blind reactions which mankind shares with the brutes?”
+“You are very clever, Excellency, but I think that there is always an unknown *x* which will defeat you. You are too clever, for you would make science and reason rule over a dimension to which they don’t apply. Humility may be more scientific than arrogance.”
+The guest laughed pleasantly. “I think you also are quoting. Whom, may I ask?”
+“A friend. Sir Archie’s friend.”
+Had anyone been observing Archie closely, he would have noticed that he had looked at his watch, and then made a movement towards the electric button behind his elbow. The act seemed to afford him some satisfaction, for he gave a sigh of relief and lit a cigarette.
+The Gobernador had turned to catch Barbara’s reply.
+“I should like to meet your friend,” he said, and then suddenly he flung his head back and listened. The throb of the propeller was felt through the vessel, and the ear caught the swish of moving water.
+“You will soon have that pleasure,” said Barbara, “for we are taking you to him.”
+In an instant the guest was on his feet. “What nonsense is this?” he asked sharply. His tall figure towered menacingly above the others, who remained seated in their chairs.
+“It is all right, sir,” said Archie. A change had come over the young man, for the diffidence, the lower-boy shyness, which had been noticeable all the evening, had gone. Now he seemed to be at his ease and to be enjoying himself. “I know it is a bit of a liberty, and we apologise and all that sort of thing, but it had to be done. You see, we greatly admire you and we want you to be our leader.﻿ ﻿… It is no use shouting for your bodyguard. I’m afraid we had to handle them a little roughly, and at this moment they are trussed up and adrift in a boat. The tide’s all right and they’ll be picked up tomorrow morning in the harbour.﻿ ﻿… Please don’t do anything rash, sir. Our men are all about, and they carry guns. You see, we really mean business.”
+The Gobernador had his face averted so the other three could not see his change of mood. But a change there was, for he flung himself down in his chair and refilled his pipe.
+“I’m a busy man,” he said, “and you are doing more harm than you can realise. Also I am afraid you are making serious trouble for yourselves. But I suppose I must submit to this prank.
+
+===Chinese===
+
+“您非常聪明，阁下，可我想总有一个未知的x会打败您。您太聪明了，因为您要让科学与理性去统治一个它们管不着的维度。谦卑也许比傲慢更科学。”
+客人愉快地笑了。“我想您也在引用。恕我冒昧，引用谁？”
+“一位朋友。阿奇爵士的朋友。”
+若有人细看阿奇，会注意到他看了一眼表，随后朝肘后的电钮动了动手指。这个动作似乎让他很满意，因为他松了口气，点上一支烟。
+总督正转过来听芭芭拉的答话。
+“我很想见见您那位朋友，”他说，随即忽然仰头倾听。螺旋桨的震颤顺着船身传来，耳朵听得见划水的声音。
+“您很快就会有这个乐趣，”芭芭拉说，“因为我们正带您去见他。”
+一瞬间客人站了起来。“这是什么胡闹？”他厉声问。他高大的身影带着威压耸立在仍旧坐在椅子里的众人上方。
+“没事的，先生，”阿奇说。这年轻人变了样，一晚上显眼的那种怯生生的学童羞涩不见了。此刻他从容自在，还颇为自得。“我知道这有点唐突，我们道歉，诸如此类的话都不缺，可这事非做不可。您瞧，我们非常钦佩您，我们想请您做我们的领袖。……喊卫队没有用。恐怕我们对他们稍稍动了点粗，这会儿正捆着扔在一条小船上漂着呢。潮流没问题，明早就会在港里被人捞起。……请别做鲁莽的事，先生。我们的人到处都是，都带着枪。您瞧，我们是动真格的。”
+总督把脸偏过去，另外三人看不见他神色的变化。变化确乎有，因为他一屁股坐回椅子里，重新装上烟斗。
+“我是个忙人，”他说，“你们闯的祸比你们知道的大。而且恐怕你们也在给自己惹大麻烦。不过这场恶作剧，我想我只好听凭摆布了。
+
+===Original===
+
+I was right when I said you were still in the Middle Ages. You are a set of melodramatic children.﻿ ﻿… I hope you don’t mean it to last long. By the way, where are you taking me?”
+Janet clapped her hands. “I have won my bet. I knew you would take it well. I told you when we asked you to dinner that we were going to sit at your feet. That is true, you know. We want you to lead us.”
+“We are going to help you to discover America,” said Barbara. “You will be our new Columbus.”
+“You will meet the friend,” said Archie, “whom Miss Dasent and I have been quoting.”
+“Perhaps you will now tell me his name,” said the Gobernador.
+“We call him Sandy,” Archie said casually. “His name used to be Arbuthnot. Now it’s Clanroyden.”
+The recovered urbanity of the Gobernador was suddenly broken. A cry escaped him, and he turned his face away to the racing seas, but not before Janet had seen his brows knit in a mood so dark that she unconsciously reached for Archie’s hand.
+
+===Chinese===
+
+我说你们还处在中世纪，没有说错。你们是一帮闹戏文的孩子。……我希望你们不打算拖得太久。对了，你们这是把我带到哪儿去？”
+珍妮特拍起手来。“我赌赢了。我就知道您会想得开。请您吃饭时我说过，我们要坐在您脚边听讲。这是真话，您知道。我们要您领着我们。”
+“我们要帮您发现美国，”芭芭拉说，“您就做我们的新哥伦布。”
+“您会见到那位朋友，”阿奇说，“我和戴森特小姐一路引用的那位。”
+“现在也许可以告诉我他的名字了。”总督说。
+“我们叫他桑迪，”阿奇随口说，“他从前姓阿巴思诺特。现在是克兰罗伊登。”
+总督方才恢复的从容忽然碎了。他失声叫了一下，把脸转向飞驰的海水，但已来不及，珍妮特看见他双眉拧紧，神色阴沉得可怕，她不由自主地伸手去抓阿奇的手。
+
+### XII / 十二
+===Original===
+
+When the *Corinna* was beginning to move out of the dusky harbour of Olifa, a wireless message was sent from it to an address in the Gran Seco. That message consisted of two words: Francis First. There had been various schemes agreed upon for the handling of the Gobernador, and the numeral was intended to signify the one which had been adopted. By a happy chance, the first and simplest had succeeded.
+The receipt of this brief message was like a spark to powder. The events of the next few days in the Gran Seco cannot be told in orderly history. They had the speed and apparent inconsequence of moving pictures, and can only be set forth as flashes of light in a fog of confusion.
+---
+At the Universum Mine the manager woke as usual, breakfasted on his veranda, read his mail, and was a little surprised that certain telephone calls, which he had expected, had not come through from Headquarters. He was about to ring for his secretary and bid him call up the Gran Seco city, when the chief engineer, a Texan named Varnay, appeared on the scene and accepted a cup of coffee and a cigar. The manager was a newcomer who had been specially chosen by the Gobernador, a highly efficient machine whose pragmatic soul dwelt mainly in graphs and statistics. The Texan was a lean, lanky, hollow-eyed man, whose ordinary costume was dirty duck trousers and shirtsleeves. Today he wore breeches and boots and a drill jacket, and in his belt was an ostentatious revolver. The manager opened his eyes at this magnificence and waited for Varnay to speak. He was itching to get at his secretary and start the day’s routine.
+The Texan was in no hurry. He poured himself out a cup of coffee with extreme deliberation, lit his cigar, and blew smoke-rings.
+“The new draft will be in by midday,” said the manager. It was the day in the month when a batch of fresh labour arrived, and what Peters had called the “returned empties” began their melancholy journey to the pueblas.
+“Yep,” said the Texan. “The outgoing batch went last night, and the new outfit arrived an hour ago.”
+The manager jumped to his feet. “Who altered the schedule?” he cried angrily. “Who the hell has been monkeying with my plans? I’ve had the schedule fixed this last month, and the Universum Mine has got to be run according to it. I’ll flay the man that stuck his clumsy hoof into it.”
+
+===Chinese===
+
+“科琳娜”号正驶出奥利法昏暗的港口时，船上发了一封无线电报，给大旱原的一个地址。电文只有两个字：弗朗西斯第一。处置总督的方案议定过好几套，这个数字表明采用的是哪一套。天幸第一套、也是最简单的一套，成功了。
+这封短讯像火星落进火药。此后几天大旱原的事变，无法用井然的历史来讲述。它们有电影的速度和表面的不相干，只能当作迷雾中的一道道闪光来记。
+---
+宇宙矿的经理照常醒来，在游廊上用了早餐，读了信件，只略觉奇怪：他等待的几个电话，总部没有打来。他正要摇铃叫秘书去接大旱原城，总工程师——一个叫瓦尔奈的得克萨斯人——上了游廊，接了一杯咖啡和一支雪茄。经理是新来者，总督亲自拣选的，一部高效能的机器，那讲求实际的灵魂主要住在图表和统计数字里。得克萨斯人瘦长，眼睛凹陷，平日的行头是脏帆布裤和衬衫袖子。今天他穿了马裤、马靴和斜纹布外衣，腰带上炫耀似的插着一支左轮。经理对这派头睁大了眼，等瓦尔奈开口。他正急着找秘书，开始一天的例行公事。
+得克萨斯人不急。他极从容地给自己倒了一杯咖啡，点上雪茄，吐着烟圈。
+“新一批劳工正午到。”经理说。今天是每月一批新劳力到达的日子，彼得斯所谓的“回空酒瓶”们，将开始他们回普韦布洛的凄惶旅程。
+“是呢，”得克萨斯人说，“走的那批昨夜走了，新的一伙一个钟头前到了。”
+经理跳了起来。“谁改了班次表？”他怒喝，“是哪个混蛋动了老子的计划？这班次表我定了整整一个月，宇宙矿就得照它办。谁把他那只笨蹄子伸进来，我剥了他的皮。”
+
+===Original===
+
+He was about to cross the veranda to the bell which would have brought his secretary when the quiet drawl of the other detained him. The Texan had stuck out his long legs, and was regarding with abstracted eyes a butterfly which had perched on his coffee-cup.
+“Sit down, mister,” he said. “Things have been happening this morning in this outfit, and I got to put you wise about them. The Universum is closed down till further notice.”
+“By whose order?” the manager barked.
+“By the Gobernador’s.”
+The manager cursed with vehemence and point. He was the boss, and any instructions from Headquarters came through him. What misbegotten son of a yellow dog had dared to usurp his authority? If this was a holdup﻿—
+“Say, this love-talk don’t cut no ice,” said the Texan without heat. “You haven’t been let in on this scheme, because you’re a newcomer and wouldn’t have got the hang of it. Say, listen. Things have been going crooked in this little old country, and his Excellency is going to straighten them out. Those dagos in Olifa are giving us a dirty deal, and we reckon it’s time a white man took charge. It ain’t sense. We’re using up these poor goldarned Indians and chucking them aside like old boots. That’s bad business, mister, and the pueblas won’t stand for it.”
+“You fool! What can the Indians do?”
+“You’d be surprised,” said Varnay gently. “But it ain’t the Indians only. There’s the Police, and there’s all of us white men who think the time has come for a cleanup.”
+“Man, that’s rebellion,” the manager cried, his orderly soul shocked to its roots.
+“Why, yes. I guess it’s rebellion. But you’ve no cause to get scared, for we’re not rebelling against the boss. It’s our boss rebelling against Olifa.”
+“You’re a liar. Headquarters would never be such God-forgotten idiots. They’re business men and know where their profit lies.”
+“I don’t say there mayn’t be some pikers at Headquarters and a bit of trouble, but I reckon that his Excellency Señor Castor is a mighty clever man, and it’s him we follow. Why, the vaqueros are all wearing medals with his face on them, and they look up to him as a God Almighty.”
+The shaken manager at last turned to the telephone. But there was no answer from Headquarters and the bell failed to bring his secretary.
+“The lines were cut last night,” said Varnay, “after our orders came through.﻿ ﻿… But see here, mister. We want to treat you on the square.
+
+===Chinese===
+
+他正要穿过游廊去摇铃唤秘书，对方那安静的拖腔又把他拉住了。得克萨斯人伸直了长腿，正出神地端详落在咖啡杯上的一只蝴蝶。
+“坐下吧，先生，”他说，“今天早上这摊子事出了不少，我得让你明白明白。宇宙矿无限期停工。”
+“谁的命令？”经理吼道。
+“总督的。”
+经理骂得又凶又到点子。他才是老板，总部任何指令都得经他传达。是哪条杂种的狗崽子，敢篡他的权？若这是打劫——
+“我说，这套甜话顶不了事，”得克萨斯人不温不火地说，“没有让你进这个局，因为你是新来的，摸不着门道。你听着。这个老国度里事情一直不正，总督阁下要把它们扳正。奥利法那帮南欧佬在给我们穿小鞋，我们看，该白人出来当家了。这没道理。我们把可怜的印第安人榨干，像旧靴子一样扔掉。这是坏买卖，先生，普韦布洛不会再忍了。”
+“你这蠢货！印第安人能干什么？”
+“你会吃一惊的。”瓦尔奈温和地说，“可不光是印第安人。还有警察，还有我们全体认为该清理门户的白人。”
+“老兄，那是叛乱。”经理喊道，他那秩序井然的灵魂被连根震撼了。
+“呢，是。我看是叛乱。可你不必害怕，因为我们不是反老板。是咱们的老板，反奥利法。”
+“你撒谎。总部绝不会昏到那步。他们是生意人，知道利润在哪儿。”
+“我不敢说总部没有几个缩头货，也不闹点麻烦，可我看卡斯特总督阁下是顶精明的人，我们跟的是他。喏，牧工们个个戴着铸他脸的像章，把他当万能上帝敬着呢。”
+动摇了的经理终于转向电话。可总部没有应答，铃也叫不来他的秘书。
+“线路昨夜断了，”瓦尔奈说，“我们的命令到了之后。……不过你听着，先生。我们想对你光明正大。
+
+===Original===
+
+You’ve not been let in on this deal, and you’ve no cause to mix yourself up in it if you don’t want to. We’re going to town presently, but there’s no reason why you shouldn’t get on ahead and judge things for yourself. There’s an automobile at your disposal whenever you like to start.”
+The manager took the hint, and departed with a box full of confidential papers and the balances left in the pay-chest. He was loyal to his employers, but it remained for him to find out who these employers were.
+At the Alhuema Mine things went with equal smoothness, for the manager there was in the plot. But at the San Tomé there was some unpleasantness and for an hour or two a difficult situation. The San Tomé manager had only just come, having been before in the Administration at Headquarters. He was a young American from Montana, who had had experience of copper-mining in half a dozen quarters of the globe, and had earned a reputation as a go-getter and a firm handler of coloured human material. He was set on making good, for there was a girl waiting for him at home, and he had the contempt of the youth of his country, scientifically trained and furiously ambitious, for all things which cannot be set out in graphs and figures. Also, having just come from the city and having heard for months the intimate talk of Headquarters, he was not easy to bluff.
+The situation was complicated by the fact that the white technical staff of the mine were not unanimous. Three of the engineers had refused to join in the plot, and had only refrained from prematurely exposing it on being assured that the thing had failed and had been abandoned. Moreover, when the ringleader, a Scotsman called Melville, received the message which was to fire the train, it was found impossible to cut the telephone line to Headquarters. The outgoing draft of labour was too slow in starting, and the incoming draft, which was to give the rebels their armed force, was unaccountably delayed. The night was spent anxiously by Melville and his colleagues in a vain attempt to get into touch with Peters and the police. But Peters had his own troubles, for his squadron also had its doubtful elements. Headquarters had taken alarm and had just drafted into it some of the more desperate characters in the Mines guard.
+
+===Chinese===
+
+你没有进这桩买卖，你也不必非搅进来不可，如果你不愿意。我们这就进城，但你完全可以先走一步，自己去判断。有一辆汽车听你用，什么时候走都行。”
+经理听懂了暗示，带着一箱密件和发饷箱里的余款走了。他对东家是忠的，只是有待查明：如今这些东家究竟是谁。
+阿尔韦马矿进行得同样顺当，因为那里的经理就是同谋。可圣托梅出了些不愉快，有那么一两个钟头，局面很僵。圣托梅的经理才来不久，先前在总部行政署任职。他是个蒙大拿来的美国青年，在地球上五六个角落采过铜，赢得过“闯将”和驾驭有色人等的好手的名声。他一心要干出名堂，因为家里有位姑娘在等他；他又怀着他那一代人——受过科学训练、野心勃勃——的傲气，看不起一切不能摆进图表和数字里的东西。而且，他刚从城里来，几个月来听惯了总署的贴心话，不是轻易唬得住的。
+局面又因矿上白人技术人员的不齐而复杂化。三名工程师拒绝入伙，只因得到保证说事已败露、业已作罢，才没有提前捯出去。更有甚者，当主谋——一个叫梅尔维尔的苏格兰人——收到点火的信号时，通往总部的电话线却怎么也切不断。外送的那批劳力动身太慢，预定给义军充当武装的那批新到劳力又莫名其妙地延误了。梅尔维尔和同伙提心吊胆地过了一夜，徒劳地想同彼得斯和警察接上头。可彼得斯有他自己的难处，他的骑兵中队里也有靠不住的分子。总部已生警觉，刚往里面补充了矿区卫队几个最亡命的角色。
+
+===Original===
+
+The consequence was that there was shooting, and at daybreak, when Peters had his force ready for the road, two dead men and three trussed-up prisoners were left behind.
+Early in the morning, when Melville played his hand, the young manager was beforehand with him. The manifesto of the malcontents infuriated him, and their use of Castor’s name did not convince, for he rang up Headquarters and thereby precipitated trouble in the city two hours before it was due. Believing that he had to deal with a piece of common brigandage, and having been promised immediate reinforcements, he resolved to hold the fort. He had the three malcontent engineers, his staff of Olifero clerks, his half-caste servants, and his own stout heart. He put his house into a state of defence, and he had one conspicuous asset, for in the same building was the magazine of explosives, and, with such perilous stuff about, his assailants must go circumspectly.
+About 10 a.m. Peters arrived with his police. The manager took them for his reinforcements, and Peters might have entered his house and taken peaceful possession, but for the fact that his greeting by Melville was observed from an upper window. A parley was attempted, and Peters and the manager sat opposite each other in chairs on the veranda, each with a revolver on his knee. The policeman was no diplomatist. His temper had been soured by his difficulties in the night watches, and he talked to the manager like a sergeant to a recruit, and was met by a stiff defiance. Did he imagine that a rising of Indians and a few mutinous police would worry the Gran Seco, much less the republic of Olifa with its potent army? The thing was moonshine. That the Gobernador was a party to it was an impudent lie. The manager knew the mind of the Administration better than any bush policeman. He would hold the place till succour arrived, and if there was any attempt to rush his defences, they would all go to glory﻿—and he nodded towards the magazine. Peters retired discomfited, for he read in the stiff chin and the frosty eyes that this man would be as good as his word.
+The impasse continued till noon, while Peters and Melville consulted anxiously, for this delay was dislocating the whole programme.
+
+===Chinese===
+
+结果开了枪。破晓时分，彼得斯把队伍拉上大路时，身后留下两具尸体和三个捆起的俘虏。
+清早，梅尔维尔出牌时，年轻的经理抢在了他前头。不满者的宣言激怒了他，他们抬出卡斯特的名字也说服不了他，因为他摇通了总部，反倒提前两个钟头促成了城里的乱子。他自认对付的是一场寻常的匪劫，又得了即刻增援的许诺，便决意固守。他手上有三名不满的工程师、他那一班奥利法文书、他的混血仆役，和他自己一颗壮胆。他把住宅布置成防御状态，还有一项显眼的本钱：同一座建筑里就是炸药库，有这样危险的家当在侧，来犯者不得不处处小心。
+上午十点来钟，彼得斯带着警察到了。经理把他们当成了自己的援军，彼得斯本来满可以进他的宅子和平接收，坏在梅尔维尔同他打招呼的一幕，被楼上窗口望见了。双方试着谈判，彼得斯和经理在游廊上对坐，膝上各搆一支左轮。警察不是外交家。夜里的难处窝了一肚子火，他拿腔拿调教训经理，像军士教训新兵，换来的是硬邦邦的抗拒。他当真以为，一场印第安人的起事加上几个喌变的警察，就撼得动大旱原？更别说拥有强大军队的奥利法共和国了？痴人说梦。说总督参与其中，是无耻的谎言。经理对行政署心思的了解，比哪个乡警都深。他要守到援兵到来，谁要硬冲他的防务，就大家一起去见上帝——说着朝炸药库那边点了点头。彼得斯悻悻而退，他从那绷紧的下巴和冷霜似的眼睛里读出，这人说到做到。
+僵局一直拖到正午，彼得斯和梅尔维尔焦急计议，因为这一耽搁，全盘的日程都乱了套。
+
+===Original===
+
+Then at long last the incoming Indian draft arrived, and with it a young man, the Olifero called Carlos Rivero, who had chaperoned Janet and Archie on their journey to the Gran Seco. When he heard of the trouble he proposed to interview the manager a second time, and under a flag of truce the two sat again on the veranda. But Rivero had no revolver on his knee.
+What he said can only be guessed. But as an Olifero of an ancient stock he must have spoken with an authority denied to Peters. It is probable that he told the manager quite frankly certain things of which Peters had no knowledge. At any rate, he seems to have impressed him, and to have shaken his obstinacy. But the faithful servant demanded proof. If he were to act without superior instruction, he must be convinced that he yielded to the strongest of all arguments.
+“Right,” said Rivero. “You shall have your proof, Señor. You are familiar with the sight of an incoming draft﻿—sullen, wolfish men herded by the police? Come and see what I have brought you. You have my word of honour that, if you are not convinced, you can return to this place to continue your defiance. More, Señor Melville shall be brought here and remain as a hostage.”
+The manager accompanied Rivero to the compound behind the Mines buildings which was reserved for the Indian labourers. And this is what he saw. A compact body of five hundred men, mounted on small wiry horses and each carrying a rifle at his saddlebow. These lithe figures were very unlike the weary, hopeless automata that had been accustomed to stumble into the compound. They held themselves erect, and, if their faces were sullen, it was the sullenness of a grim purpose. There were white officers and sergeants among them in the uniform of the Police, but the impressiveness of the spectacle was not in them, but in the solid, disciplined ranks of fighting men sprung out of an older age.
+“These,” said Rivero, “are the labourers whom the Gobernador is now calling to his side.”
+The manager stared, rubbed his eyes, and laughed.
+“I reckon the game’s with you,” he said at last. “I climb down. This is sure a business proposition.”
+---
+The daily meeting of the heads of departments was held as usual in the Administration Headquarters at ten o’clock, with the Vice-President, the Mexican Rosas, in the chair.
+
+===Chinese===
+
+最后，新到的印第安劳力终于到了，随行的还有一位年轻人——那位护送珍妮特和阿奇来大旱原的奥利法人，卡洛斯·里维罗。他听说了麻烦，提议再同经理谈一次，两人打着白旗，再次在游廊上对坐。可里维罗膝上没有左轮。
+他说了什么，只能猜测。但作为古老世家的奥利法人，他说话自有一种彼得斯没有的分量。多半他把某些连彼得斯都不知道的事，相当坦白地告诉了经理。总之，他像是镇住了他，动摇了他的执拗。可这位忠仆要求证据。他若要在没有上级指令的情况下行动，就必须信服自己屈服的是一切论证中最强的一种。
+“好，”里维罗说，“您会得到您的证据，先生。新到劳力是什么光景，您熟——阴沉的、狼一样的人，被警察押着进来？来，看看我给您带来了什么。我以名誉担保：您若不信服，可以回到这里，继续顽抗。还有，梅尔维尔先生会被带到这儿，留下作人质。”
+经理随里维罗到了矿区建筑后面专拨给印第安劳工的营区。他看到的是：一支五百人的紧凑队伍，骑着矮小结实的马，每人的鞍鞒旁挂一支步枪。这些轻捷的身影，同平日跌跌撞撞进营的那些疲惫绝望的机器人毫无相似。他们腰背笔直，脸上若说阴沉，也是一种狠下决心的阴沉。队中有穿警察制服的白人军官和军士，可这景象的慑人处不在他们，而在那来自更古老时代的、坚实而纪律井然的战人行伍。
+“这些，”里维罗说，“就是总督此刻召到身边的劳工。”
+经理瞪着，揉揉眼，笑了。
+“我看棋在你们手里，”他终于说，“我认输。这确确实实是一桩买卖。”
+---
+上午十点，各部门首脑的例会照常在行政署总部举行，由副行政长官、墨西哥人罗萨斯主持。
+
+===Original===
+
+The members met in a large room on the same floor as the Gobernador’s private office, but at the side of the building away from the main street. The Vice-President said a word to his private secretary, who sat in a little office behind the chair, and when the meeting began the doors were quietly locked, so that the only entrance lay through the secretary’s room. There was a vast amount of detail on the agenda that morning, to which the meeting duly bent its mind.
+During the night there had been odd happenings at the railway-station. The daily freight train, which should have left at 9 p.m., did not start; instead the freight train of the day before, which on its up-journey should have passed the other at the frontier station of Gabones, was ordered by telegraph to proceed without delay to the Gran Seco. Also the upcoming passenger train, which was not due to leave Santa Ana till noon, had been expedited, so that it arrived almost empty about daybreak, and intending travellers that day found themselves stranded at Santa Ana without a connection. The down-going train was due to leave at 10 a.m., but it did not start. Those who meant to travel by it found the station closed and under guard, and the yards full of rolling stock. By 10 a.m. on that morning the whole of the rolling stock of the Gran Seco line, with the exception of a few trucks delayed at Santa Ana, was concentrated at the Gran Seco terminus.
+If the doings at the railway-station were curious, still more remarkable was what took place elsewhere in the city. In the area of the smelting and refining works there had been since the early morning a great peace. Walkers in the Avenida Bolivar suddenly awoke to the fact that the hum of industry, which day and night sounded like breakers on a beach, had ceased. The previous night had been a busy time for a certain section of the white employers, perhaps three-fourths of the total. They had begun by isolating the works area from the city and guarding the approaches. Then they had set about the compulsory conversion of the remaining fourth, a rapid business, and not unattended by violence. Three men attempted to break away, and were shot before they crossed the barrier. After that came the dealing with the Indian and mestizo labourers.
+
+===Chinese===
+
+与会者聚在同一层的一间大屋里，同总督私人办公室同层，却在楼背街的一面。副行政长官对私人秘书交代了一句——秘书坐在主席身后一间小办公室里——会议一开始，门便悄悄锁上，唯一的入口就在秘书那间屋。那天早晨议程上有海量细节，与会者按部就班地把心思俯了上去。
+夜里，车站出了些古怪事。每晚九点该发的货运列车没有开；倒是前一天的那列货车——上行时本该在边境站加博内斯与它交会——奉电令毫不耽搁直开大旱原。还有那趟上行客车，正午才该离开圣安娜的，也被催了发，天亮前后几乎是空车到达，那天要出行的旅客发现被摃在圣安娜，接不上线。下行客车定于上午十点发车，也没有开。要乘它的人发现车站关了门，有人把守，车场里堆满车辆。到那天上午十点，大旱原线的全部车辆，除了几节耽搁在圣安娜的车皮，都集中在大旱原终点站。
+如果说车站的事古怪，城里别处发生的事就更可观。熔炼精炼厂区，从清晨起一片大平安。玻利瓦尔大道上散步的人，忽然醒悟到那昼夜不息、像海滩碎浪一样的工业嗡鸣，停了。前一夜对某一伙白人雇员——约占全数四分之三——是段忙碌时光。他们先把厂区同城市隔断，把守住各处路口。随后着手对剩下的四分之一强制归化，一桩快活，也未免动了粗。有三人想跑，没过警戒线就被打死了。接下来是对付印第安和混血劳工。
+
+===Original===
+
+Some were sent back to their pueblas under escort of a file of Mines Police, a few picked men were added to the white strength, but most remained in their compounds, which were put under guard. The furnaces were damped down, and by 6 a.m. the whole of the great works area was shuddering into quiet. The white employees, armed and disciplined, were waiting on the next stage.
+An hour later mutiny broke out in the barracks of the Town Police. It had been skilfully prepared, for many of the chief officers were implicated, and at first it moved swiftly and surely. The armoury was captured, those known to be recalcitrant were made prisoners in their beds, and in less than half an hour the mutineers held the barracks and had at any rate immobilised the opposition. But a certain part of the police was on duty in the city, and beside these was that special force, the Mines Bodyguard, which was responsible not to the Commissary of Police but directly to the Administration, and which was not concentrated in one place but scattered in many quarters.
+It was now that the ill-effect was felt of the failure to cut the line at the San Tomé Mine. For the manager of the San Tomé had rung up the Administration secretariat about eight o’clock, and, since he babbled of rebellion, had been put through to the officer in charge of the Bodyguard. This man, Kubek by name, had long been uneasy and alert﻿—indeed he had been the cause of the Gobernador’s suspicions. The appeal from San Tomé put him on his mettle, and he at once mobilised his force. He could rely on the fifty members of the Bodyguard who had not been tampered with, and, as soon as he found out what was happening at the barracks, he turned his attention to the members of the Town Police on outside duty. He informed the Administration of what was happening, a message received but not circulated by Señor Rosas’s private secretary.
+The consequence was that by 10 a.m. the situation was as follows: The works area was held by a force of foremen and engineers, who had cut it off from the city and were waiting for the arrival of the Mines Police.
+
+===Chinese===
+
+一部分由一小队矿区警察押回普韦布洛，少数挑出的加了白人一伙，大多数留在营区里，营区上了岗。高炉封了火，到早晨六点，整片大厂区颤巍巍地静了下来。武装而有了纪律的白人雇员，静候下一幕。
+一个钟头后，城市警察的营房里爆发了兵变。这是巧妙布置过的，许多主官都在局中，起初进展又快又稳。军械库被占领，知名顽抗的在床上就了囚，不到半个钟头，兵变者已据有营房，至少也瘫痰了对方。可警察有一部分在城里值勤，此外还有那支特别的队伍——矿区卫队，它不归警察总监管，直属行政署，也不驻在一处，而是散在好些地方。
+这时，圣托梅切线失败的后遗症显出来了。圣托梅的经理八点来钟摇通了行政署秘书处，因为他嚷嚷的是叛乱，电话被转给了卫队主管。这人名叫库贝克，久已不安而警觉——总督的疑心，其实就是他引起的。圣托梅的呼救提起了他的劲，他立刻动员了本部。他靠得住的，是卫队里没有被动过手脚的五十人；他一查明营房里的动静，便转而去对付在外面值勤的城市警察。他把发生的事呈报了行政署——这封消息被罗萨斯先生的私人秘书收到，却没有传阅。
+于是到上午十点，局面如下：厂区由一伙工头和工程师据守，同城市隔断，等候矿区警察到来。
+
+===Original===
+
+The Town Police were in the main on the side of the rebels and waited in barracks, but some of their members were with Kubek, who had about two hundred men under him and was holding what he regarded as the key positions﻿—a house at the corner of the Avenida Bolivar and the Calle of the Virgin, the Regina Hotel, and the house in the garden behind the Administration building which was the residence of the Vice-President. He believed that he had to deal only with the mutinous Town Police and with trouble at the Mines, and had no notion that the Mines Police were in the rising. The city as a whole knew nothing of what was happening. Promenaders in the Avenida Bolivar noted only the curious quiet and the absence of policemen on point duty.
+Meantime the meeting presided over by Señor Rosas pursued its decorous way. There were marketing reports from Europe which had to be discussed, and certain difficulties which had arisen with the shipping companies. Mr. Lariarty presented a report on the latter subject which required close consideration.
+At 11 a.m. the first contingent of the Mines Police under Peters arrived. They went straight to the works, where they found everything satisfactory, and gave directions to the forces assembled there. The latter had sent out scouts, who reported what had happened at the barracks of the Town Police. Peters was a cautious man, and, before effecting a junction, sent out patrols to discover if all was quiet in the city. His intention was to round up the Bodyguard man by man, for he knew all their lairs; but his patrols brought the disquieting news that the Bodyguard were forewarned and mobilised, and that they held the Regina Hotel and the corner house in the Calle of the Virgin. The third concentration, at the Vice-President’s residence, they had not discovered. Their news meant that the approaches to the Administration Building were blocked and must be cleared. Peters accordingly got in touch with the Town Police and made his plans.
+Just after noon, when the Board meeting had reached the question of a contract with Guggenheims, the noise of dropping fire began to be heard. A confused murmur penetrated too into the back chamber from the Avenida Bolivar. The Vice-President, who was frequently interrupted by the advent of his secretary with messages from the inner office, pushed his spectacles up on his brow and smiled benignly.
+
+===Chinese===
+
+城市警察大体站在义军一边，在营房里待命，可他们有些成员跟了库贝克。库贝克手下约两百人，守着他视为锁钥的几处——玻利瓦尔大道同圣女街转角的一座宅子、里贾纳旅馆，和行政署楼后园中那座副行政长官的住宅。他以为自己要对付的只是喌变的城市警察和矿区的乱子，全不知道矿区警察也在起事之中。全城对发生的事一无所知。玻利瓦尔大道上闲逛的人，只觉出古怪的安静，和指挥交通的警察不见了。
+与此同时，罗萨斯先生主持的会议循规蹈矩地进行。有欧洲市场的报告要讨论，还有同几家轮船公司起的纠纷。拉里亚蒂先生就后一题目提交了一份需要细酌的报告。
+上午十一点，彼得斯率领的矿区警察第一批到了。他们直奔厂区，见一切妥帖，便给聚集在那里的各路人马下了指示。那边已派出斥候，报告了城市警察营房的情形。彼得斯是个谨慎人，会合之前，先放出巡逻队探明城里是否平静。他的打算是把卫队一个一个收拾掉，因为他们的窝他全知道；可巡逻队带回叫人不安的消息：卫队已得风声、动了员，占着里贾纳旅馆和圣女街的角屋。第三处集结点，副行政长官住宅，他们没有发现。这消息意味着通往行政署大楼的路被封死了，必须打通。彼得斯于是同城市警察接上了头，定下计划。
+刚过正午，董事会正议到同古根海姆家的一份合同，零落的枪声开始听得见了。一阵嘈杂的低响也从玻利瓦尔大道渗进后间。副行政长官——他不时被秘书从内室递消息出来打断——把眼镜推上额头，慈祥地笑着。
+
+===Original===
+
+“There’s a little trouble, gentlemen,” he observed. “Some foreign matter has gotten into our machine, and the police are digging it out.”
+Before 1 p.m. there was fighting at three points in the city, for the garrison in the Vice-President’s house had revealed itself by sniping one of Peters’s contingents. The Bodyguard were all desperadoes, and very quick with their guns, but they were hopelessly outnumbered, and, for the matter of that, outgeneralled. The Regina fell about 2:30, for it had not been difficult to force a way in from the back and take the defence in the rear. Nine of the defenders were killed, and the Police had seven dead and fifteen wounded. The house in the Calle of the Virgin resisted longer, for, being a corner house with fronts on two streets, it was less open to attack from behind. Yet that nest was smoked out before 4 p.m. and Peters could concentrate all his forces on the Vice-President’s residence.
+The Board meeting after three o’clock sat to a continuous accompaniment of rifle fire. But Señor Rosas with a Roman fortitude held the attention of his colleagues to the business of the agenda. The members seemed sunk in bewilderment, and it is difficult to believe that their minds worked competently on their business. The Vice-President did most of the talking. “It is all right, gentlemen,” he would say, on receiving a message from his secretary: “the Police are managing this little affair very well.”
+At half past five the last defences of the Bodyguard fell. It was a bloody business, for Kubek, who had learned the art of street-fighting in Eastern Europe, put up a stout resistance till he got a bullet in his windpipe. Peters ruefully calculated that that day the Police had over sixty men dead and nearly a hundred wounded, but he consoled himself with the reflection that the Bodyguard could not have a dozen survivors. He himself was bleeding from two wounds, but they must go untended, for he had still much to do. He hastened to confer with a slight youngish man, who wore civilian clothes﻿—an old tweed jacket and riding breeches of the English cut﻿—and who had joined him at the smelting works on his arrival that morning.
+About 6 p.m. the Vice-President at last brought the Board meeting to an end. His secretary had just handed him a written message which seemed to give him satisfaction.
+
+===Chinese===
+
+“有点小麻烦，诸位先生，”他说，“一点外来的东西落进了我们的机器，警察正在把它挖出来。”
+下午一点前，城里三处开了火，因为副行政长官住宅里的守军狙击了彼得斯的一支队伍，暴露了自己。卫队个个亡命，枪又快，可人数悬殊得没指望，而且——就事论事——指挥也差着。里贾纳两点半陷落，从后头摸进去、兜守军的后路并不难。守方死了九个，警察死七人、伤十五。圣女街那座宅子抵抗得久些，因为它是角屋，两面临街，后面不易下手。可那窝到下午四点前也被熏了出来，彼得斯得以把全部兵力集中到副行政长官住宅。
+三点以后，董事会就在步枪声的持续伴奏下开会。可罗萨斯先生以罗马人的坚毅，把同事们的注意力拴在议程的公务上。与会者像是陷在迷惘里，很难相信他们的脑子还在称职地办公。副行政长官包搅了大部分谈话。“没事的，诸位先生，”每接秘书一纸消息，他便说，“警察把这桩小事办得很好。”
+五点半，卫队最后的防线垮了。那是一场血战，库贝克——他那套巷战的本事是在东欧学的——顽抗到一颗子弹打进他的气管。彼得斯痛心地盘算，这一天警察死了六十多个，伤近一百，但他安慰自己：卫队活下来的不会有一打。他自己也带着两处伤在流血，可顾不上裹，他还有许多事要做。他赶去同一位瘦削的年轻人会商——那人穿便衣，一件旧花呢上衣和英式马裤——当天早晨他一到熔炼厂就同他会合了。
+下午六点来钟，副行政长官终于收了会。秘书刚递给他一纸手书，看去叫他满意。
+
+===Original===
+
+“Gentlemen,” he said, “our labours are over for the day. I thank you for the attention you have given to the Company’s business under somewhat trying conditions. And now, I judge, we are all going to have a bit of a holiday. I ought to tell you that important events have just taken place in this city, and our activities have got to close down for a spell. There has been a revolution, gentlemen. The workers of the Gran Seco have risen against the Government of Olifa, and they are counting on our President being their leader. I have no authority to speak for his Excellency, but I guess it’s more than likely that he will consent. What I have got to say is that you gentlemen are free to do what you please. You can’t oppose the revolution in this township, for it has already succeeded, but there’s no call for you to take a part in it unless you like. You can stay on here, and”﻿—here there was a significant pause﻿—“I will make it my business to see that your comforts are attended to.”
+The members, hypnotised by the long tension of the afternoon, stared blankly at the speaker. Then slowly life seemed to waken in their opaque eyes. The man called Lariarty became their spokesman. He rose and bowed to the chair.
+“I think we will go down to Olifa,” he said.
+At that moment there came the sound of explosions one after another in a chain, which set the windows rattling.
+The Vice-President shook his head.
+“I reckon that’s impossible, gentlemen. What you hear is the blowing up of the rolling stock at the railway-station. There will be no facilities for travel to Olifa, till Olifa makes them afresh.”
+
+===Chinese===
+
+“诸位先生，”他说，“今天的劳作结束了。在相当考验人的境况下，诸位对公司事务的专注，我表示感谢。如今我判断，咱们大家要放一小段假了。我应当告诉诸位，本城刚刚发生了重大事件，我们的活动得停一个时期。发生了一场革命，诸位先生。大旱原的劳动者起而反抗奥利法政府，他们指望我们的总裁做他们的领袖。我无权替总督阁下说话，可我看，他多半会应允。我要说的是：诸位先生去留自便。在这座城里你们反不了这场革命，因为它已经成了；可你们也不必非入伙不可，除非自愿。你们可以留下，而且”——此处意味深长地一顿——“我会亲自过问，保证诸位的舒适得到照料。”
+与会者被下午漫长的紧张催眠了，茫然瞪着说话的人。随后，迟缓的生气仿佛在他们浑浊的眼睛里醒来。那位叫拉里亚蒂的做了他们的代言人。他起身向主席一躬。
+“我想，我们要下奥利法去。”他说。
+正在此时，传来一声接一声连成一串的爆炸，震得窗玻璃格格响。
+副行政长官摇了摇头。
+“我看这不可能了，诸位先生。你们听见的是车站上车辆的爆破。去奥利法的交通便利是没有了——除非奥利法自己重新造出来。”
+
+### XIII / 十三
+===Original===
+
+About 8 p.m., when the dark had fallen, two men groped their way into a room in the oldest quarter of the city, just above the dusty hollow which separated it from the works area. It was a hut in a yard, reached by a circuitous passage among sheds and the back premises of low-class taverns. The place was very quiet, for the inhabitants were out in the main streets, eager to catch what they could in the troubled waters. It was also very dark, till one of the men struck a light and revealed a dirty little cubbyhole which had once been an Indian cabin. Then he put his back to the door and listened, as if he were expecting others to join him.
+The man at the door bore the marks of hard usage. He was dirty and dishevelled, there was a long shallow cut on his left cheek, and he limped as if from a wound in the leg. His face was white, his air was weary and dejected, but his eyes were as quick and ugly as a mad hound’s. The other, who had seated himself on a barrel, was of a different type. He was neatly dressed in a dark suit, with a blue linen collar, a black tie, and a pearl pin. His face likewise was white, but it was with the pallor of settled habit and not of strain, and his eyes, opaque and expressionless, gave him an air of calm and self-possession.
+“How many’s left?” said the man at the door, as if in answer to a question. “God knows, and He won’t tell. Mollison got away from the last bloody show, and Snell was on the Regina roof and presumably escaped the roundup. Bechstein was never in the scrap at all, for he was in bed this morning with a touch of fever. Radin got off, I hear, and no one saw Molinoff after midday. Let’s put our salvage at half a dozen. Enough to do the job, say I, if there’s any luck left to us.”
+The man on the barrel said something in a low voice, and the other laughed angrily.
+“That blasted Mexican was at the bottom of it. Of course I know that, but how in hell can we touch him? He has gotten five thousand men to protect his fat carcase. Poor old Kubek! He never spotted that Rosas was in the game or there would have been one dago less in the world. It’s the other we’re laying for, the man that Kubek got on the trail of but couldn’t get up with. I don’t know his name, curse him, but I know the cut of his jib. If I can put it across him, I’ll die happy.
+
+===Chinese===
+
+晚上八点来钟，天黑透了，两个人摸进老城区一间屋子，就在隔开老城与厂区的那道满是尘土的洼地上方。那是院中一间棚屋，要穿过棚舍和低等酒馆后院之间一条绕来绕去的通道才到。这一带很静，居民都上大街去了，指望在浑水里捞点什么。屋里也很黑，直到其中一人划亮一根火柴，照出一间肮脏的小窝棚，从前是印第安人的住屋。随后他背靠门站定，听着动静，像在等别的人来会合。
+守门的人带着苦斗的痕迹。他浑身脏乱，左颊一道又长又浅的口子，走路一瘸一拐，像腿上有伤。他脸色惨白，神气疲惫颓丧，可一双眼睛又快又凶，像条疯狗。另一个已在一个桶上坐下，是另一路人物。他穿一身整洁的深色西装，蓝色亚麻领子，黑领带，别一枚珍珠别针。他的脸也白，却是积年的白，不是绷出来的，那双浑浊无表情的眼睛，给他一种安静自持的气派。
+“还剩几个？”守门的说，像在回答一个问题。“天知道，天也不肯讲。莫利森从最后那场血战里脱了身，斯内尔在里贾纳房顶上，多半躲过了大搜捕。贝希斯坦压根没上火线，他今早还发烧躺着呢。拉丁跑了，听说中午以后就没人见过莫利诺夫。咱们捞回的残数就算六个吧。要我说，只要还剩点运气，办这事够了。”
+桶上那人低声说了句什么，另一个愤怒地笑了。
+“根子在那该死的墨西哥人身上。这个我当然知道，可咱们怎么碰得了他？他有五千人护着他那身肥膘。可怜的老库贝克！他到死也没看出罗萨斯在这局里，不然世上早少一个南欧佬了。咱们埋伏的是另一个，库贝克追到踪迹却追不上的人。他叫什么我不知道，遭瘟的，可我认得他那副船型。要是能办了他，我死也瞑目。
+
+===Original===
+
+He’s been up here off and on for months, slipping about in the dark like a skunk, and leaving no trace but a stink.”
+“He will not come here,” said the man on the barrel.
+“I say he will. Mollison knew where to find him, for they used to drink together. Pete is the stricken penitent now, anxious to stand well with the new authorities, and that God-darned mystery man is the brain of the business. He wants to round up the remnant of us, and Pete’s going to help him. He’s coming here at half past eight to be put wise by Pete about certain little things that concern the public peace. I reckon he’ll find the peace of God.”
+There were steps in the alley, and the doorkeeper, looking through a chink in the boarding, was satisfied. He opened, and a man entered. It was a squat fellow with a muffler round his throat and the bright eyes of fever. “Snell’s dead,” he gasped as he dropped wearily on a heap of straw.
+A moment later there came the sound of double footsteps, and two men were admitted, one a tall man with high cheekbones and the other a handsome youth with a neat fair moustache. Both wore bandages, one on his left arm and one across the forehead. But they seemed less weary than the others, and they remained standing, each with a hand in a side-pocket and their eyes fixed on the doorway.
+Once again came double footsteps and the little party fell as silent as the grave. A hat was put over the lantern. The man at the door held up a warning hand and did not open it, but stood back a pace. There was a sound of fumbling with the latch, and the door opened slowly. Two men entered, one a bearded giant whose coat had been rent so that the left side flapped over his shoulder and whose lips were bleeding, the other a slim, youngish man in an old tweed jacket and breeches of an English cut.
+No sooner were they inside than the covering was removed from the lamp. The doorkeeper had his back to the door, the man on the straw got to his feet, and the giant caught his companion from behind and held his arms. Four pistol barrels glimmered in the scanty light.
+“Hullo,” said the newcomer. “There are more friends here than I expected. You have done me proud, Mollison.”
+It was a strange and macabre scene. The man with the dark suit and the pearl pin sat unmoved on the barrel, his opaque eyes stolidly regarding him who seemed to be a prisoner.
+
+===Chinese===
+
+他在这上头断断续续摸了好几个月，像只臭鼬在黑地里溜，不留痕迹，只留一股臭。”
+“他不会上这儿来。”桶上的人说。
+“我说他会。莫利森知道上哪儿找他，他们从前常一起喝酒。皮特如今是挨了打的悔罪人，急着同新当局搞好关系，而那位遭瘟的神秘人，正是全盘买卖的脑子。他要收拾我们这伙残渣，皮特就去帮忙。他八点半要到这儿来，让皮特给他讲讲几桩关乎公共治安的小事。我看他会找到上帝的平安的。”
+小巷里起了脚步声，守门人从板缝里张了一眼，放了心。他开门，进来一个人。是个矮胖子，脖子上围一条围巾，眼睛发着烧的亮。“斯内尔死了。”他喘着气，疲惫地跌坐到一堆稻草上。
+过了一刻，又响起成双的脚步声，放进两个人来：一个是高顋骨的高个子，一个是蓄着漂亮浅色小胡子的俊俏青年。两人都缠着绷带，一个在左臂，一个横过额头。可他们不像旁人那么疲惫，进来也不坐，一人一只手插在侧袋里，眼睛盯着门口。
+又是成双的脚步，这一小伙人顿时静得像坟墓。一只帽子罩上了提灯。守门人举起一只手示警，没有开门，退后一步。门闩上一阵摸索，门缓缓开了。进来两个人：一个是胡子拉碴的巨人，外套撕破了，左襟耷拉在肩上，嘴唇淌着血；另一个是瘦削的年轻男子，旧花呢上衣，英式马裤。
+两人刚进屋，灯罩便摘了。守门人背抵住门，稻草上那人爬起身，巨人从背后钳住同伴的双臂。四支枪管在微光里闪。
+“哟，”新来的人说，“这儿的朋友比我料想的多。你太给我面子了，莫利森。”
+那是一场古怪而阴森的戏。穿深色西装、别珍珠别针的人纹丝不动地坐在桶上，浑浊的眼睛呆呆地望着这个像是俘虏的人。
+
+===Original===
+
+Bechstein, the man with the fever, had his revolver laid over one arm, as if he were uncertain of his shaking limbs. The doorkeeper lolled against the doorpost grinning, Radin and Molinoff stood on each side like executioners, and the giant Mollison spat blood from his mouth, while his great face hung like a monstrous gargoyle over the slim figure of his captive.
+That captive seemed very little perturbed.
+“I owe you a good turn for this, Mollison,” he said pleasantly. “Hullo, Bechstein! I heard you were ill in bed. I’m afraid you are taking liberties with your health.﻿ ﻿… I can’t see very well, but can it be Radin, and, by Jove, Molinoff, too? The Devil has looked after his own today.”
+“He hasn’t looked after *you*, my friend,” said Mollison. “Your number’s up all right. You’re going to be a quiet little corpse within sixty seconds, as soon as we have tossed for who is to have the pleasure of sending you to hell.”
+“Well, let go my arm and let me draw my last breath in comfort. I haven’t a gun.”
+The giant ran one hand down the prisoner’s figure. “True enough,” he said, and relaxed his grip. “But don’t move, or you won’t have sixty seconds.”
+“It’s my right to kill the swine,” said the doorkeeper. “I was Kubek’s second-in-command and I owe him one for the chief.”
+The plea seemed to meet with general acceptance, and the prisoner saw his time of probation shortened by this unanimity. For a moment he seemed at a loss, and then he laughed with a fair pretence of merriment.
+“By the way, you haven’t told me what you have against me. Isn’t it right that I should hear the charge?”
+“Damn you, there’s no time to waste,” said the doorkeeper. “You have been the mainspring of this tomfool revolution, which has already done in our best pals and will make life a bloody hell for the rest of us. We are going to give ourselves the satisfaction of shooting you like a dog before we scatter.”
+“You don’t even know my name.”
+“We know your game and that’s enough for us.”
+The prisoner seemed to be anxious to continue the talk. He spoke slowly, and in a pleasant, soft voice. It might have been noticed that he held his head in the attitude of a man listening intently, as if he expected to hear more steps on the cobbles of the yard.
+“There’s one here who knows me,” he said. “Tim﻿—Tim Lariarty,” and he addressed the sphinx-like figure on the barrel. “You remember Arbuthnot.
+
+===Chinese===
+
+发烧的贝希斯坦把左轮搁在一条胳膊上，像是对自己发颤的四肢信不过。守门人倚着门柱斜立，琚着牙笑，拉丁和莫利诺夫一边一个站着，像刽子手，巨人莫利森吐掉嘴里的血，那张大脸像一尊狰狞的兽形滴水嘴，悬在他俘虏那瘦削的身形上。
+那俘虏却似乎毫不慌乱。
+“这回我欠你一个人情，莫利森。”他愉快地说。“喂，贝希斯坦！听说你卧病在床。恐怕你这样是糟蹋身体。……我看不太清，那可是拉丁么？好家伙，还有莫利诺夫？魔鬼今天照应了自己人。”
+“他可没照应*你*，我的朋友。”莫利森说。“你的气数到了。不出六十秒，你就是一具安安静静的小尸首——马上掷签，看谁有幸送你下地狱。”
+“那么松开我的胳膊，让我舒舒服服咽这口气。我可没带枪。”
+巨人一只手顺着俘虏的身形摸了一遍。“不假。”他说，松了钳制。“可不许动，不然六十秒也没有。”
+“宰这头猪是我的权利。”守门人说。“我是库贝克的副手，头儿这笔账我得替他讨。”
+这主张像是得到一致的认可，俘虏明白，这份齐心把他的考验期缩短了。他一时像是没了主意，随后装出相当像样的欢快，笑了。
+“对了，你们还没告诉我，你们拿住了我什么。让我听听罪名，不是应当的么？”
+“该死的，没工夫磨蹭。”守门人说。“这场荒唐革命，主发条就是你，它已经送了我们最好的弟兄，还要叫我们余下的人活受地狱。散伙之前，我们要赏自己一个痛快：像打狗一样毙了你。”
+“你们连我的名字都不知道。”
+“我们知道你的把戏，这就够了。”
+那俘虏像是急着把谈话延续下去。他说得慢，嗓音好听而柔和。可以注意到，他的头摆出一种凝神谛听的姿势，像在等院子里石板路上再响起脚步。
+“这儿有一位认得我。”他说。“蒂姆——蒂姆·拉里亚蒂。”他冲着桶上那位斯芬克斯似的人影说。“你记得阿巴思诺特。
+
+===Original===
+
+I was at Brodie’s when you were at Ridgeway’s. We got our twenty-two together, and we were elected to Pop the same day. You were a bit of a sap and got into the Sixth, while I never got beyond the First Hundred. You remember Sandy Arbuthnot?”
+The face of the man on the barrel did not change perceptibly, but there was a trifle more life in his voice when he spoke. “You are Arbuthnot? Of course you would be Arbuthnot. I might have guessed it.”
+“Then for God’s sake, Timmy, tell that blighter behind me to put down his gun. I’ll take my medicine when it comes, but I’d like to tell *you* something. You’re a clever chap with a future, and I’ve got something to say to you about the Gran Seco which you ought to hear. Give me five minutes.”
+There was a protest, but the sphinx nodded. “Give him five minutes,” he said and took out his watch.
+The prisoner began to talk in his compelling way, and unconsciously the interest of his executioners awakened. Being on the edge of death, he had no reticences. He divulged the whole tale of the revolution, and he made a good story of it. He told of Blenkiron’s coming to the Gran Seco, of the slow sapping of the loyalty of the Mines Police, of the successful propaganda among the technical staff, of the organising of the Indian pueblas, in which he claimed a modest share. The others dropped their pistol-hands and poked forward their heads to listen. The five minutes lengthened to six, to eight, to ten, and he still held his audience. He addressed himself to the man on the barrel, and sometimes he lowered his voice till the doorkeeper took a step nearer.
+Then he became more confidential, and his voice dropped further. “How do you think it was managed? A miracle? No, a very simple secret which none of you clever folk discovered. We had a base and you never knew it. Go into the pueblas and the old men will speak of a place which they call Uasini Maconoa. That means the Courts of the Morning﻿—Los Patios de la Mañana. Where do you think it is? Listen, and I will tell you.”
+They listened, but only for his words, while the speaker was listening for another sound which he seemed at last to have detected. He suddenly caught two of the heads bent forward, those of Radin and Molinoff, and brought them crashing together.
+
+===Chinese===
+
+我在布罗迪家时你在里奇韦家。我们一起进过二十二人队，同一天当选‘波普’。你有点书呆气，进了六年级；我呢，从没出过头一百名。你记得桑迪·阿巴思诺特么？”
+桶上那人的脸没有明显的变化，可他开口时，嗓音里多了一丝活气。“你是阿巴思诺特？当然，你只能是阿巴思诺特。我本该猜到的。”
+“那看在上帝分上，蒂米，叫身后那个家伙把枪放下。该来的药我认，可我想对*你*说件事。你是个有前程的聪明人，我有关大旱原的话，你该听一听。给我五分钟。”
+有人反对，可那位斯芬克斯点了头。“给他五分钟。”他说着掣出表。
+俘虏用他那不由人不听的口才讲起来，不知不觉间，刽子手们的兴味醒了。人已在死沿上，他没有任何讳言。他把革命的全本始末抖了出来，而且讲成了一个好故事。他讲布伦基伦怎样来到大旱原，矿区警察的忠心怎样被慢慢掏空，技术人员中间的宣传怎样得手，印第安普韦布洛怎样组织起来——这一件他给自己认了谦虚的一份。其余人垂下了枪口，伸长了脖子听。五分钟拖成六分、八分、十分，他仍旧攥着听众。他专门对着桶上那人讲，有时压低嗓音，压得守门人又凑近一步。
+随后他更加贴己，嗓音又降了下去。“你们猜这事是怎么办成的？奇迹？不，一个非常简单的秘密，你们这些聪明人一个也没发现。我们有一个基地，你们从来不知道。到普韦布洛去，老人们会说起一个地方，他们叫它瓦西尼·马科诺阿。意思是晨光苑——洛斯帕蒂奥斯·德拉马尼亚纳（Los Patios de la Mañana）。你们猜它在哪儿？听着，我告诉你们。”
+他们听着，可只听他的话，而说话的人却在等另一种声响，那声响他像是终于侦到了。他猛地抓住凑在前面的两颗头——拉丁的和莫利诺夫的——把它们狠狠撞在一起。
+
+===Original===
+
+The doorkeeper could not shoot, because Mollison was in his way, and in an instant the chance was gone, for a blow on the head felled him to the ground. Mollison with a shout swung the dazed Radin and Molinoff aside and had his pistol in the air, when a report rang out and he toppled like a great tree, shot through the brain. The hut had filled with men, and the two whose heads had crashed and the fever-stricken Bechstein were throttled from behind and promptly pinioned.
+Then the prisoner showed what the strain had been by fainting at the feet of the man on the barrel.
+He came to himself, and found Peters holding a brandy-flask to his mouth. Peters had a whitish face.
+“My God, sir,” he stammered, “you will never be nearer death.”
+The young man seemed to have recovered, for he had strength enough to laugh.
+“I cut it pretty fine, but there was no other way. I had to make myself ground-bait if we were to catch these pike. We’ve got them all now.﻿ ﻿… I think I could have held them for another five minutes, but I chose to precipitate things. You see, I saw by the flicker of the lantern that the door was opening, and that meant you. If I hadn’t thought of that head-crashing dodge, I think I might have stopped a bullet.”
+The man on the barrel had risen and was looking sombrely on. The policeman jerked his head towards him. “What about that fellow?” he asked.
+“Oh, let him alone,” was the answer. “He is free to go where he likes. He was at school with me, and I owe him a good turn for this evening.”
+
+===Chinese===
+
+守门人开不得枪，莫利森挡在他枪口上，一眨眼机会没了：一记重拳砸在头上，他栽倒在地。莫利森大吼一声，把晕头转向的拉丁和莫利诺夫抡开，手枪刚举到半空，一声枪响，他像一棵大树倾倒，子弹穿了脑。屋里顿时挤满了人，那两颗头相撞的，和发烧的贝希斯坦，都被人从背后锁喉，麻利地捆了。
+随后，那俘虏往桶上那人的脚边一倒，晕了过去，这才显出方才绷得多紧。
+他醒过来，发现彼得斯正把一只白兰地酒瓶凑在他嘴边。彼得斯脸煞白。
+“我的天，先生，”他结结巴巴地说，“您再没有比这更贴着死神的时候了。”
+年轻人像是缓过来了，因为他还有力气笑。
+“我掐得是紧了点，可没有别的法子。要钓这班狗鱼，我只好自己当打窝的食。如今一网打尽了。……我想我还能再稳他们五分钟，可我情愿提前发作。你们瞧，我从提灯的火苗里看见门在开，那就是说你们到了。要不是急中生智想起那招撞头，我看我多半要吃一颗子弹。”
+桶上那人已站起来，郁郁地在旁看着。警察朝他扬了扬下巴。“那位怎么办？”他问。
+“哦，随他去。”回答是。“他爱去哪儿去哪儿。他同我同过学，今晚这个人情我欠着他。”
+
+## Book / 部
+===Original===
+
+II The Courts of the Morning
+
+===Chinese===
+
+II 晨光之庭
+
 ### I / 一
 ===Original===
 
@@ -1199,85 +3923,6 @@ She found Archie and Castor outside the mess-hut.
 “全世界只有一个人能玩那一手，”他喊道，“我见过他玩过十几回。……谁？一个法国人，叫丹格拉维尔。他从前专门猎杀伦施，若不是彼得·皮纳尔（Peter Pienaar）先插了一手，他早就得手了。可丹格拉维尔早就死了。”
 “我想您弄错了，”卡斯特平静地说，“雅克·丹格拉维尔上尉几年来一直在我的幕僚之中。”
 
-### IX / 九
-===Original===
-
-The Seaforth flew first to Loa, where Archie asked for news of Don Luis. He was believed to be on the southern front, somewhere in the Pacheco area, where there was a good deal of activity. Loa itself was at present stagnant, a mere blockhouse to guard the road to the Courts of the Morning, and a forwarding depot for Magdalena. Lossberg’s advance party, which a week before had been within twenty miles, had now withdrawn.
-Then, hugging the skirts of the hills, and having a good deal of trouble with the eddies of wind that blew down the gullies, Archie flew southeast to Magdalena, Escrick’s headquarters, under the snowy peaks of the Spanish Ladies. There he had an interview with Escrick’s chief Intelligence officer and was shown the dispositions of the enemy in the Tierra Caliente. The nearest enemy planes were based on the Mines, and were probably at that moment busily engaged, since Sandy was worrying the Universum sector. But there was no one at Magdalena who had any knowledge of the approaches to the Poison Country; it was out of their area, and belonged properly to Peters.
-The right course would have been to seek Peters at Pacheco, and above all things to find Don Luis. But Archie was not in a mood to think calmly. During the flight from the Courts of the Morning his anxiety about Janet had been rising to fever heat. Barbara’s kiss of farewell seemed to have let loose a flood of dreadful fancies. He tortured himself with pictures﻿—Janet small and solitary in the hands of men such as he had seen in the Gran Seco streets, men with evil, furtive eyes and corpse-like faces.﻿ ﻿… Weeks before Sandy had drawn for him a rough map of the whereabouts of the País de Venenos, as a preliminary for certain exploratory flights which were contemplated in the southeast angle of the province.﻿ ﻿… At the back of his head he still intended to go to Pacheco, but he felt an uncontrollable impulse first to do another thing. The straight route to Pacheco was over the eastern downs of the Tierre Caliente; but it was still afternoon, the moon would rise early, and even in the dark Pacheco could be reached on a compass course. To allay his anxiety by action of some sort had become a necessity. He decided to follow the line of the mountains, and find, if possible, the gate of the Poison Country which Sandy had described to him.
-
-===Chinese===
-
-西福斯号先飞到洛阿，阿奇在那里打听堂路易斯（Don Luis）的消息。据信他在南线，帕切科一带的某处，那地方眼下动静不小。洛阿本身则处于沉寂，只是守护通往晨光之庭道路的一座碉堡，兼作马格达莱娜的中转库。洛斯贝格的先头部队一周前曾逼近到二十英里之内，如今已撤走。
-随后，紧贴着山裙，吃了不少从沟壑灌下的旋风乱流的苦头，阿奇向东南飞往马格达莱娜——埃斯里克的总部，在西班牙贵妇峰的雪峰之下。在那里他会见了埃斯里克的首席情报官，看了敌军在炎热之地的部署。最近的敌机以矿区为基地，此刻八成正忙得团团转，因为桑迪正在骚扰宇宙矿区。但马格达莱娜没有人了解进入毒物之乡的路径；那超出他们的辖区，本归彼得斯管。
-正当的做法是去帕切科找彼得斯，尤其是先找到堂路易斯。可阿奇没有心思冷静盘算。从晨光之庭起飞的一路，他对珍妮特的挂念已烧成高热。芭芭拉道别的一吻似乎放出了一闸可怕的想象。他用种种画面折磨自己——珍妮特，小而无助，落在他在大旱原街头见过的那类人手里，那些人眼睨险祟，脸色如尸。……几周前，桑迪为他画过一张维诺索之国（País de Venenos）位置的草图，作为计划中在全省东南角进行几番侦察飞行的准备。……他脑子深处仍打算去帕切科，但他感到一股不可遏制的冲动，要先做另一件事。去帕切科的直路要飞越炎热之地的东部丘陵；但天色尚在下午，月亮会早早升起，即使在黑暗中，凭罗盘也能飞到帕切科。用某种行动来平息焦虑，已成必需。他决定沿山脉走向飞行，若有可能，就找到桑迪向他描述过的那道毒物之乡的门。
-
-===Original===
-
-After that he would get in touch with Luis, and discover from him where in that neighbourhood a seaplane might have landed.
-He took the Intelligence officer into his confidence and explained his purpose. “I expect to be at Pacheco tomorrow. If I don’t turn up there, you can tell General Peters the road I meant to take, and get him to tell Señor de Marzaniga. They’ll know where to look for me, if I have to descend.” He borrowed an extra revolver and a supply of cartridges for Hamilton, who had also his rifle. Likewise he borrowed two thick overcoats, for the nights were cold and he might be late. Hamilton ate a large meal, but Archie had no appetite for anything but a couple of dried figs.
-The Seaforth left Magdalena a few minutes after 4 p.m. It was a warm bright afternoon, with the visibility so good that every rock and crinkle were clear on the mountain wall. Archie kept along the watershed where the barrens of the Tierra Caliente changed to a greener country, and where were the springs of the streams that forced their way through the range. The Cordilleras at that point are a double chain, and the country between the two is in part a maze of deep glens leading ultimately to valleys which debouch on the Orazon, and partly a high desert of shale and sand. Below him was an even level of greenish-grey downs, shading into umber on the west﻿—a land in which there was no sign of human life. He flew low, and saw the ruins of Indian pueblas, the inhabitants of which had been removed to Lossberg’s concentration camp. Then these ceased, and he swung nearer the mountains, till he found himself in a long hollow, like a ditch under ramparts. He saw the gleam of water far below, and realised that there were many streams, and that all seemed to be affluents of a considerable river.
-It was almost dark before the country began to change. The bald screes of the hills gave way to patches of wood, and at the same time the upper slopes grew more precipitous. Then the hollow seemed to draw to a funnel and the mountains fell back a little to receive it. Two peaks stood like sentinels, and between them lay a great wedge of darkness. The sun was now behind the downs to the west, and as Archie dropped lower the hollow seemed to be already brimming with dusk. Inside the great wedge it was already dark, but beyond were the shadows of dim green mountains.
-
-===Chinese===
-
-事成之后他再与路易斯取得联系，向他打听那附近何处可能降过一架水上飞机。
-他向情报官交了底，说明了意图。“我预计明天到帕切科。若我没在那里露面，你可以把我想走的路线告诉彼得斯将军，请他转告马尔萨尼加先生。万一我被迫降落，他们也好知道上哪里找我。”他为汉密尔顿（Hamilton）借了一支备用左轮枪和一批弹药——汉密尔顿还自带步枪——又借了两件厚大衣，因为夜里冷，他或许会误了时辰。汉密尔顿饱餐了一顿，阿奇却什么也咽不下，只吞了两枚干无花果。
-下午四点过几分，西福斯号离开马格达莱娜。这是个温暖明亮的下午，能见度极佳，山壁上每块岩石、每道皱褶都看得清清楚楚。阿奇沿分水岭飞行，炎热之地的荒滩在此让位给较绿的乡野，那些凿山而出的溪流也在此发源。科迪勒拉在这一段是双重山链，两链之间的土地，一部分是深谷的迷宫，最终通向注入奥拉松（Orazon）的诸河谷；一部分是页岩与沙子的高地荒漠。他下方是一带平缓的青灰色丘陵，往西渐深成褐色——一片不见人烟的土地。他飞得很低，看见印第安村寨的废墟，居民已被迁往洛斯贝格的集中营。随后废墟也断了，他转向大山更近处，直到发觉自己进了一条长长的凹地，像壁垒下的一道壕沟。他看见深处水光闪烁，意识到这里溪流众多，而且似乎全是一条大河的支流。
-将近天黑，地势才开始变化。山丘光秃的碎石坡让位给一片片树林，同时上坡也愈发陡峭。随后凹地似乎收拢成一个漏斗，大山微微后退，把它接住。两座山峰如哨兵对時，中间躺着一大楔黑暗。太阳已落到西面丘陵背后，阿奇降低高度时，那凹地似乎已盛满暮色。大楔之内已经全黑，外面则是暗绿色群山的幢幢影。
-
-===Original===
-
-The journey had taken longer than he thought. There was now no hope of getting to Pacheco much before midnight. Archie resolved to descend on one of the green levels and bivouac for the night. But there was still light enough to look inside the great gorge, for he decided that these were the gates he had been seeking. It was a foolish thing to do at such a time of day, but his anxious mind was beyond prudence. He turned to his left and flew towards the cleft.
-The funnel was less dark than he had thought. He was flying low, and could see quite clearly beneath him the sudden abrupt descent of the stream and the mat of forest into which it fell. Soon he had passed the portals and the great cup opened out, lying in a clear green gloom like an emerald. In front of him, perhaps six miles away, a mountain rose out of the deeps, and its crest was a cone of snow, now rosy with the sunset. The periphery of the cup was also snow-rimmed, gold and crimson where the dying sun caught it, and elsewhere a cold blue grey.
-He dropped still lower. The forest was dense as the grass on a lawn. Tall trees now and then broke it, and sudden rocky spurs, but, though he was less than five hundred feet above it, he could make out no details, except where the river broadened into a leaden pool. The vegetation was as thick as an animal’s pelt. A strange odour ascended to him﻿—sweet and stupefying and rotten.﻿ ﻿… Could Janet be in that jungle of death? Could any human being be there and hope for life? The place seemed like a charnel-house encrusted by foul mosses.
-Janet was not there﻿—of that he had a sudden, complete conviction. The horror of the place grew on him, but he still held on. It was fast growing dark, and out of the forest a fog was rising like a wraith. He saw it billowing up towards him, and started to climb.﻿ ﻿…
-Then his eye fell on the petrol gauge, and he had an ugly shock. What on earth had happened? He remembered now﻿—he had forgotten to refill at Magdalena as he had intended. But still he had started that morning with enough for a twenty-four hours’ flight. The tank must have sprung a leak, for there were only about twenty minutes of petrol left.
-He turned and flew in what he thought was the direction of the entrance to the gorge. There was just a chance that he might reach it in time and find a landing-place beyond it, for there could be no landing in this jungle.
-
-===Chinese===
-
-旅程比他预想的耗时更长。午夜前赶到帕切科已无望。阿奇决意降到一处绿色平地上露宿一夜。但光线尚足，还可以看清那道大峡谷内部，因为他断定，这正是他寻找的那道门。在这个时辰干这种事是愚舉的，但他焦虑的心早已顾不上谨慎。他向左转，朝那道裂口飞去。
-漏斗里比他想的亮些。他飞得低，脚下看得清清楚楚：溪流骤然跌落，坠入一片森林的厚垫。很快他穿过了门间，巨杯般的谷地豁然展开，躺在一片清朗的绿色幽暗里，像一块祖母绿。他前方约六英里处，一座山从深处拔起，峰顶是一锥积雪，此刻被落日染成玫瑰色。杯沿也镶着雪边，残阳照到处金红交灼，其余地方则是冷冷的蓝灰。
-他降得更低。森林密得像草坪上的草。偶尔有巨树或突兀的石脊将其撑破，但虽然离地不足五百英尺，他仍辨不出细节，只有河流拓宽成铅灰色水潭的地方除外。植被厚得像兽皮。一股怪味升起，甜得令人昏沉，又带着腐烂气。……珍妮特会在那片死亡丛林里吗？还有人能身在其中而指望活命吗？这地方像一座长满恶心苔藓的藏骸所。
-珍妮特不在那里——这一点他忽然间彻底确信。此地的恐怖越压越重，但他仍往前飞。天黑得快了，森林里正升起一场雾，像一个幽灵。他看见它翻滚着涌上来，便开始爬升。……
-然后他的目光落在油表上，他惊出一身冷汗。到底出了什么事？他想起来了——他忘了按计划在马格达莱娜加油。可他早晨起飞时带的是够飞二十四小时的油。油箱准是漏了，因为剩下的油只够飞大约二十分钟。
-他掉转机头，朝他判断的峡谷入口方向飞去。还有一线希望能及时赶到，并在谷外找到降落地，因为这片丛林里无路可降。
-
-===Original===
-
-But the fog had enveloped him and was now far above him, a horrible, thick, choking whiteness which smelt of violets. He turned to look at Hamilton. That worthy, with the collar of his coat turned up, had his usual sullen calm. “It’s comin’ on for a thick nicht,” he observed.
-Archie looked again and saw that the main tank had gone dry. There was only the reserve tank left, and that would last at the most a quarter of an hour. He climbed steeply, for he remembered that he had been descending since he passed through the gorge. Below him was now thick darkness, but the mist above him seemed to hold the late sunshine. It might be thinner higher up, so he climbed towards the light.
-Something not unlike panic had now seized Archie. If the petrol failed before he reached a landing-place, then he must crash in this noisome forest. Horror of the place gripped him like a nightmare. He climbed up and up, struggling to get above the mist, only dimly aware of the direction of his course.﻿ ﻿… Could he hit off the gorge in this suffocating gloom? Was it worth trying? He had seen the zone of snow which encircled the cup. Up there there must be open ground, where a landing might be made. So he contented himself with climbing, bearing blindly to the left. His one aim was to get above the forest.
-It was certainly less dark. He was coming out of the main shroud of the fog, and the white veil seemed to have patches in it. The altimeter registered nearly twelve thousand feet.﻿ ﻿… But the forest was climbing with him, and suddenly below him he saw in the brume the top of a tall tree, a thin etching of black in the dimness. He must be far up the containing slopes. Then he observed from the gauge that only a few minutes more of petrol remained.
-He came to a decision.
-“Hamilton,” he cried, “we’ve got to go overboard. Get your chute ready.”
-There was no change in the man’s stolidity. He had practised this drill in the Courts of the Morning, and now quietly made his preparations. Archie directed his spotlight downwards, and once again a fluff of tree tops came into view.
-“Quick,” he said. “I’ll follow in a second.”
-“I doot I’ll get a dunt,” said Hamilton grimly as he went over the left side of the cockpit. Archie saw that the chute had opened and righted at once, and that he was descending steadily into the void.
-His own task was more difficult.
-
-===Chinese===
-
-但雾已罩住了他，如今反而高踞他头顶之上——一种可怕的、浓稠的、令人窒息的白，带着紫罗兰的气味。他回头看汉密尔顿。这位好汉竖着衣领，还是平日那副郁沉沉的镇定。“这是要起一场大雾夜喽。”他评论道。
-阿奇再看一眼，主油箱已经干了。只剩备用箱，至多再撑一刻钟。他陡然爬升，因为他记起自打穿过峡谷，自己一直在下降。脚下已是浓黑，头顶的雾霭却似乎兜着迟暮的阳光。高处也许薄些，于是他朝光亮处爬去。
-这时阿奇心里已搭上了一种近似恐慌的东西。若在找到降落地之前汽油耗尽，他就只能坠进这片恶臭的森林。此地的恐怖像噩梦一样攫住他。他爬呀爬呀，挣扎着要升到雾之上，只迷迷糊糊知道自己的航向。……在这令人窒息的幽暗里，他还找得到那道峡谷吗？值得一试吗？他见过环绕杯状谷的那圈雪带。那上头必有开阔地，可以降落。于是他只管爬，盲目的偏左。他唯一的目标是升到森林之上。
-天色确实不那么黑了。他正钻出雾的主体，白纱似的雾幕似乎破了几个口子。高度计指着将近一万二千英尺。……可森林也跟着他一起爬升，忽然，下方雾霭里现出一棵巨树的树冠，在昏暝中一道纤细的黑色蚀刻。他必定已深入两侧的高坡。这时他从表上看到，剩下的汽油只够几分钟了。
-他拿定了主意。
-“汉密尔顿，”他喊道，“咱们得弃机跳伞。把伞备好。”
-那人的木然毫无变化。这套动作他在晨光之庭演练过，此刻不声不响做好准备。阿奇把探照灯打向下 方，又一簇树尖映入眼帘。
-“快，”他说，“我随后就来。”
-“我怕免不了要磕一下。”汉密尔顿冷冷说着，翻出了座舱左侧。阿奇看见伞花旋即张开、摆正，那人平稳地降向虚空。
-他自己的活儿更难。
-
-===Original===
-
-He cut out the switches and pulled the plane into a stall. He meant to go out on the right, when suddenly the right wing began to droop, which meant that it would strike the parachute. He therefore steadied the plane, and followed Hamilton over the left side. He started head foremost, but the risers pulled him upright and the parachute opened. The plane above him was lost in an instant, and Archie, oscillating violently and feeling very sick, plunged into a gulf of primeval darkness. Something hit his head; then he hung for a second upside-down before slipping into what seemed a gigantic bramble bush which scratched his face. Another bump, a plunge, and Archie found himself standing on tiptoe on solid earth, with the ruins of the parachute and his greatcoat hanked in the lower boughs of a tree.
-
-===Chinese===
-
-他切断电门，把飞机拉成失速。他本想从右侧出去，不料右翼忽然下坠，那意味着它会撞上降落伞。于是他稳住机身，照汉密尔顿的样子从左侧翻出。他头朝下窜了出去，背带把他拽成正身，降落伞打开了。头顶的飞机眨眼无踪，阿奇剧烈摆荡着，胃里翻江倒海，坠入一片洪荒的黑暗深渊。什么东西撞了他的头；随后他倒挂了一秒，滑进一丛像巨型荆棘的东西，刺得他满脸生疼。又一下颠簸，一次猛坠，阿奇发现自己踮着脚尖站在了实地上，降落伞的残骸和大衣缠在身旁一棵树的低枝上。
-
 ### V / 五
 ===Original===
 
@@ -1769,6 +4414,85 @@ It was the first time that any of the party had shaken hands with the Gobernador
 “去找珍妮特。”在芭芭拉看来，年轻人的脸上恢复了一种平静。他不会独自回来。她心念一动，吻了他的脸颊。
 “谢谢你，亲爱的芭布斯。”他说。然后他向卡斯特伸出手。“再见了，先生，我想您是盼我好运的。”
 这是这伙人里头一个与总督握手的人。
+
+### IX / 九
+===Original===
+
+The Seaforth flew first to Loa, where Archie asked for news of Don Luis. He was believed to be on the southern front, somewhere in the Pacheco area, where there was a good deal of activity. Loa itself was at present stagnant, a mere blockhouse to guard the road to the Courts of the Morning, and a forwarding depot for Magdalena. Lossberg’s advance party, which a week before had been within twenty miles, had now withdrawn.
+Then, hugging the skirts of the hills, and having a good deal of trouble with the eddies of wind that blew down the gullies, Archie flew southeast to Magdalena, Escrick’s headquarters, under the snowy peaks of the Spanish Ladies. There he had an interview with Escrick’s chief Intelligence officer and was shown the dispositions of the enemy in the Tierra Caliente. The nearest enemy planes were based on the Mines, and were probably at that moment busily engaged, since Sandy was worrying the Universum sector. But there was no one at Magdalena who had any knowledge of the approaches to the Poison Country; it was out of their area, and belonged properly to Peters.
+The right course would have been to seek Peters at Pacheco, and above all things to find Don Luis. But Archie was not in a mood to think calmly. During the flight from the Courts of the Morning his anxiety about Janet had been rising to fever heat. Barbara’s kiss of farewell seemed to have let loose a flood of dreadful fancies. He tortured himself with pictures﻿—Janet small and solitary in the hands of men such as he had seen in the Gran Seco streets, men with evil, furtive eyes and corpse-like faces.﻿ ﻿… Weeks before Sandy had drawn for him a rough map of the whereabouts of the País de Venenos, as a preliminary for certain exploratory flights which were contemplated in the southeast angle of the province.﻿ ﻿… At the back of his head he still intended to go to Pacheco, but he felt an uncontrollable impulse first to do another thing. The straight route to Pacheco was over the eastern downs of the Tierre Caliente; but it was still afternoon, the moon would rise early, and even in the dark Pacheco could be reached on a compass course. To allay his anxiety by action of some sort had become a necessity. He decided to follow the line of the mountains, and find, if possible, the gate of the Poison Country which Sandy had described to him.
+
+===Chinese===
+
+西福斯号先飞到洛阿，阿奇在那里打听堂路易斯（Don Luis）的消息。据信他在南线，帕切科一带的某处，那地方眼下动静不小。洛阿本身则处于沉寂，只是守护通往晨光之庭道路的一座碉堡，兼作马格达莱娜的中转库。洛斯贝格的先头部队一周前曾逼近到二十英里之内，如今已撤走。
+随后，紧贴着山裙，吃了不少从沟壑灌下的旋风乱流的苦头，阿奇向东南飞往马格达莱娜——埃斯里克的总部，在西班牙贵妇峰的雪峰之下。在那里他会见了埃斯里克的首席情报官，看了敌军在炎热之地的部署。最近的敌机以矿区为基地，此刻八成正忙得团团转，因为桑迪正在骚扰宇宙矿区。但马格达莱娜没有人了解进入毒物之乡的路径；那超出他们的辖区，本归彼得斯管。
+正当的做法是去帕切科找彼得斯，尤其是先找到堂路易斯。可阿奇没有心思冷静盘算。从晨光之庭起飞的一路，他对珍妮特的挂念已烧成高热。芭芭拉道别的一吻似乎放出了一闸可怕的想象。他用种种画面折磨自己——珍妮特，小而无助，落在他在大旱原街头见过的那类人手里，那些人眼睨险祟，脸色如尸。……几周前，桑迪为他画过一张维诺索之国（País de Venenos）位置的草图，作为计划中在全省东南角进行几番侦察飞行的准备。……他脑子深处仍打算去帕切科，但他感到一股不可遏制的冲动，要先做另一件事。去帕切科的直路要飞越炎热之地的东部丘陵；但天色尚在下午，月亮会早早升起，即使在黑暗中，凭罗盘也能飞到帕切科。用某种行动来平息焦虑，已成必需。他决定沿山脉走向飞行，若有可能，就找到桑迪向他描述过的那道毒物之乡的门。
+
+===Original===
+
+After that he would get in touch with Luis, and discover from him where in that neighbourhood a seaplane might have landed.
+He took the Intelligence officer into his confidence and explained his purpose. “I expect to be at Pacheco tomorrow. If I don’t turn up there, you can tell General Peters the road I meant to take, and get him to tell Señor de Marzaniga. They’ll know where to look for me, if I have to descend.” He borrowed an extra revolver and a supply of cartridges for Hamilton, who had also his rifle. Likewise he borrowed two thick overcoats, for the nights were cold and he might be late. Hamilton ate a large meal, but Archie had no appetite for anything but a couple of dried figs.
+The Seaforth left Magdalena a few minutes after 4 p.m. It was a warm bright afternoon, with the visibility so good that every rock and crinkle were clear on the mountain wall. Archie kept along the watershed where the barrens of the Tierra Caliente changed to a greener country, and where were the springs of the streams that forced their way through the range. The Cordilleras at that point are a double chain, and the country between the two is in part a maze of deep glens leading ultimately to valleys which debouch on the Orazon, and partly a high desert of shale and sand. Below him was an even level of greenish-grey downs, shading into umber on the west﻿—a land in which there was no sign of human life. He flew low, and saw the ruins of Indian pueblas, the inhabitants of which had been removed to Lossberg’s concentration camp. Then these ceased, and he swung nearer the mountains, till he found himself in a long hollow, like a ditch under ramparts. He saw the gleam of water far below, and realised that there were many streams, and that all seemed to be affluents of a considerable river.
+It was almost dark before the country began to change. The bald screes of the hills gave way to patches of wood, and at the same time the upper slopes grew more precipitous. Then the hollow seemed to draw to a funnel and the mountains fell back a little to receive it. Two peaks stood like sentinels, and between them lay a great wedge of darkness. The sun was now behind the downs to the west, and as Archie dropped lower the hollow seemed to be already brimming with dusk. Inside the great wedge it was already dark, but beyond were the shadows of dim green mountains.
+
+===Chinese===
+
+事成之后他再与路易斯取得联系，向他打听那附近何处可能降过一架水上飞机。
+他向情报官交了底，说明了意图。“我预计明天到帕切科。若我没在那里露面，你可以把我想走的路线告诉彼得斯将军，请他转告马尔萨尼加先生。万一我被迫降落，他们也好知道上哪里找我。”他为汉密尔顿（Hamilton）借了一支备用左轮枪和一批弹药——汉密尔顿还自带步枪——又借了两件厚大衣，因为夜里冷，他或许会误了时辰。汉密尔顿饱餐了一顿，阿奇却什么也咽不下，只吞了两枚干无花果。
+下午四点过几分，西福斯号离开马格达莱娜。这是个温暖明亮的下午，能见度极佳，山壁上每块岩石、每道皱褶都看得清清楚楚。阿奇沿分水岭飞行，炎热之地的荒滩在此让位给较绿的乡野，那些凿山而出的溪流也在此发源。科迪勒拉在这一段是双重山链，两链之间的土地，一部分是深谷的迷宫，最终通向注入奥拉松（Orazon）的诸河谷；一部分是页岩与沙子的高地荒漠。他下方是一带平缓的青灰色丘陵，往西渐深成褐色——一片不见人烟的土地。他飞得很低，看见印第安村寨的废墟，居民已被迁往洛斯贝格的集中营。随后废墟也断了，他转向大山更近处，直到发觉自己进了一条长长的凹地，像壁垒下的一道壕沟。他看见深处水光闪烁，意识到这里溪流众多，而且似乎全是一条大河的支流。
+将近天黑，地势才开始变化。山丘光秃的碎石坡让位给一片片树林，同时上坡也愈发陡峭。随后凹地似乎收拢成一个漏斗，大山微微后退，把它接住。两座山峰如哨兵对時，中间躺着一大楔黑暗。太阳已落到西面丘陵背后，阿奇降低高度时，那凹地似乎已盛满暮色。大楔之内已经全黑，外面则是暗绿色群山的幢幢影。
+
+===Original===
+
+The journey had taken longer than he thought. There was now no hope of getting to Pacheco much before midnight. Archie resolved to descend on one of the green levels and bivouac for the night. But there was still light enough to look inside the great gorge, for he decided that these were the gates he had been seeking. It was a foolish thing to do at such a time of day, but his anxious mind was beyond prudence. He turned to his left and flew towards the cleft.
+The funnel was less dark than he had thought. He was flying low, and could see quite clearly beneath him the sudden abrupt descent of the stream and the mat of forest into which it fell. Soon he had passed the portals and the great cup opened out, lying in a clear green gloom like an emerald. In front of him, perhaps six miles away, a mountain rose out of the deeps, and its crest was a cone of snow, now rosy with the sunset. The periphery of the cup was also snow-rimmed, gold and crimson where the dying sun caught it, and elsewhere a cold blue grey.
+He dropped still lower. The forest was dense as the grass on a lawn. Tall trees now and then broke it, and sudden rocky spurs, but, though he was less than five hundred feet above it, he could make out no details, except where the river broadened into a leaden pool. The vegetation was as thick as an animal’s pelt. A strange odour ascended to him﻿—sweet and stupefying and rotten.﻿ ﻿… Could Janet be in that jungle of death? Could any human being be there and hope for life? The place seemed like a charnel-house encrusted by foul mosses.
+Janet was not there﻿—of that he had a sudden, complete conviction. The horror of the place grew on him, but he still held on. It was fast growing dark, and out of the forest a fog was rising like a wraith. He saw it billowing up towards him, and started to climb.﻿ ﻿…
+Then his eye fell on the petrol gauge, and he had an ugly shock. What on earth had happened? He remembered now﻿—he had forgotten to refill at Magdalena as he had intended. But still he had started that morning with enough for a twenty-four hours’ flight. The tank must have sprung a leak, for there were only about twenty minutes of petrol left.
+He turned and flew in what he thought was the direction of the entrance to the gorge. There was just a chance that he might reach it in time and find a landing-place beyond it, for there could be no landing in this jungle.
+
+===Chinese===
+
+旅程比他预想的耗时更长。午夜前赶到帕切科已无望。阿奇决意降到一处绿色平地上露宿一夜。但光线尚足，还可以看清那道大峡谷内部，因为他断定，这正是他寻找的那道门。在这个时辰干这种事是愚舉的，但他焦虑的心早已顾不上谨慎。他向左转，朝那道裂口飞去。
+漏斗里比他想的亮些。他飞得低，脚下看得清清楚楚：溪流骤然跌落，坠入一片森林的厚垫。很快他穿过了门间，巨杯般的谷地豁然展开，躺在一片清朗的绿色幽暗里，像一块祖母绿。他前方约六英里处，一座山从深处拔起，峰顶是一锥积雪，此刻被落日染成玫瑰色。杯沿也镶着雪边，残阳照到处金红交灼，其余地方则是冷冷的蓝灰。
+他降得更低。森林密得像草坪上的草。偶尔有巨树或突兀的石脊将其撑破，但虽然离地不足五百英尺，他仍辨不出细节，只有河流拓宽成铅灰色水潭的地方除外。植被厚得像兽皮。一股怪味升起，甜得令人昏沉，又带着腐烂气。……珍妮特会在那片死亡丛林里吗？还有人能身在其中而指望活命吗？这地方像一座长满恶心苔藓的藏骸所。
+珍妮特不在那里——这一点他忽然间彻底确信。此地的恐怖越压越重，但他仍往前飞。天黑得快了，森林里正升起一场雾，像一个幽灵。他看见它翻滚着涌上来，便开始爬升。……
+然后他的目光落在油表上，他惊出一身冷汗。到底出了什么事？他想起来了——他忘了按计划在马格达莱娜加油。可他早晨起飞时带的是够飞二十四小时的油。油箱准是漏了，因为剩下的油只够飞大约二十分钟。
+他掉转机头，朝他判断的峡谷入口方向飞去。还有一线希望能及时赶到，并在谷外找到降落地，因为这片丛林里无路可降。
+
+===Original===
+
+But the fog had enveloped him and was now far above him, a horrible, thick, choking whiteness which smelt of violets. He turned to look at Hamilton. That worthy, with the collar of his coat turned up, had his usual sullen calm. “It’s comin’ on for a thick nicht,” he observed.
+Archie looked again and saw that the main tank had gone dry. There was only the reserve tank left, and that would last at the most a quarter of an hour. He climbed steeply, for he remembered that he had been descending since he passed through the gorge. Below him was now thick darkness, but the mist above him seemed to hold the late sunshine. It might be thinner higher up, so he climbed towards the light.
+Something not unlike panic had now seized Archie. If the petrol failed before he reached a landing-place, then he must crash in this noisome forest. Horror of the place gripped him like a nightmare. He climbed up and up, struggling to get above the mist, only dimly aware of the direction of his course.﻿ ﻿… Could he hit off the gorge in this suffocating gloom? Was it worth trying? He had seen the zone of snow which encircled the cup. Up there there must be open ground, where a landing might be made. So he contented himself with climbing, bearing blindly to the left. His one aim was to get above the forest.
+It was certainly less dark. He was coming out of the main shroud of the fog, and the white veil seemed to have patches in it. The altimeter registered nearly twelve thousand feet.﻿ ﻿… But the forest was climbing with him, and suddenly below him he saw in the brume the top of a tall tree, a thin etching of black in the dimness. He must be far up the containing slopes. Then he observed from the gauge that only a few minutes more of petrol remained.
+He came to a decision.
+“Hamilton,” he cried, “we’ve got to go overboard. Get your chute ready.”
+There was no change in the man’s stolidity. He had practised this drill in the Courts of the Morning, and now quietly made his preparations. Archie directed his spotlight downwards, and once again a fluff of tree tops came into view.
+“Quick,” he said. “I’ll follow in a second.”
+“I doot I’ll get a dunt,” said Hamilton grimly as he went over the left side of the cockpit. Archie saw that the chute had opened and righted at once, and that he was descending steadily into the void.
+His own task was more difficult.
+
+===Chinese===
+
+但雾已罩住了他，如今反而高踞他头顶之上——一种可怕的、浓稠的、令人窒息的白，带着紫罗兰的气味。他回头看汉密尔顿。这位好汉竖着衣领，还是平日那副郁沉沉的镇定。“这是要起一场大雾夜喽。”他评论道。
+阿奇再看一眼，主油箱已经干了。只剩备用箱，至多再撑一刻钟。他陡然爬升，因为他记起自打穿过峡谷，自己一直在下降。脚下已是浓黑，头顶的雾霭却似乎兜着迟暮的阳光。高处也许薄些，于是他朝光亮处爬去。
+这时阿奇心里已搭上了一种近似恐慌的东西。若在找到降落地之前汽油耗尽，他就只能坠进这片恶臭的森林。此地的恐怖像噩梦一样攫住他。他爬呀爬呀，挣扎着要升到雾之上，只迷迷糊糊知道自己的航向。……在这令人窒息的幽暗里，他还找得到那道峡谷吗？值得一试吗？他见过环绕杯状谷的那圈雪带。那上头必有开阔地，可以降落。于是他只管爬，盲目的偏左。他唯一的目标是升到森林之上。
+天色确实不那么黑了。他正钻出雾的主体，白纱似的雾幕似乎破了几个口子。高度计指着将近一万二千英尺。……可森林也跟着他一起爬升，忽然，下方雾霭里现出一棵巨树的树冠，在昏暝中一道纤细的黑色蚀刻。他必定已深入两侧的高坡。这时他从表上看到，剩下的汽油只够几分钟了。
+他拿定了主意。
+“汉密尔顿，”他喊道，“咱们得弃机跳伞。把伞备好。”
+那人的木然毫无变化。这套动作他在晨光之庭演练过，此刻不声不响做好准备。阿奇把探照灯打向下 方，又一簇树尖映入眼帘。
+“快，”他说，“我随后就来。”
+“我怕免不了要磕一下。”汉密尔顿冷冷说着，翻出了座舱左侧。阿奇看见伞花旋即张开、摆正，那人平稳地降向虚空。
+他自己的活儿更难。
+
+===Original===
+
+He cut out the switches and pulled the plane into a stall. He meant to go out on the right, when suddenly the right wing began to droop, which meant that it would strike the parachute. He therefore steadied the plane, and followed Hamilton over the left side. He started head foremost, but the risers pulled him upright and the parachute opened. The plane above him was lost in an instant, and Archie, oscillating violently and feeling very sick, plunged into a gulf of primeval darkness. Something hit his head; then he hung for a second upside-down before slipping into what seemed a gigantic bramble bush which scratched his face. Another bump, a plunge, and Archie found himself standing on tiptoe on solid earth, with the ruins of the parachute and his greatcoat hanked in the lower boughs of a tree.
+
+===Chinese===
+
+他切断电门，把飞机拉成失速。他本想从右侧出去，不料右翼忽然下坠，那意味着它会撞上降落伞。于是他稳住机身，照汉密尔顿的样子从左侧翻出。他头朝下窜了出去，背带把他拽成正身，降落伞打开了。头顶的飞机眨眼无踪，阿奇剧烈摆荡着，胃里翻江倒海，坠入一片洪荒的黑暗深渊。什么东西撞了他的头；随后他倒挂了一秒，滑进一丛像巨型荆棘的东西，刺得他满脸生疼。又一下颠簸，一次猛坠，阿奇发现自己踮着脚尖站在了实地上，降落伞的残骸和大衣缠在身旁一棵树的低枝上。
 
 ### X / 十
 ===Original===
@@ -2860,6 +5584,236 @@ Janet dropped his hands and stared open-mouthed.
 “另一位？”珍妮特重复，心头涌上一阵疯狂的期待。
 “另一位是您的丈夫。”
 
+### XIV / 十四
+===Original===
+
+Janet looked out next morning on a new world. Hitherto her eyes had been turning inward, busy with her own grief. Now she was in a mood of confidence, almost of exhilaration, and the outer scene made a sharper impact upon her senses. She saw the strange beauty of this glen of sepulchre, the uncanny shafts of ghostly stone, the avenues white and crackling in the heat, the cincture of green forest, the sentinel and enveloping mountains. The sight of a far blue peak seen through a gap seemed a promise of liberty. Her youth had returned to her and she was almost in a mood for singing.﻿ ﻿… Then she remembered the part she had to play, and composed herself to a decent bewilderment.
+She soon found that she had no need to dissemble, for her new-gained cheerfulness evaporated during breakfast. Her hosts seemed overnight to have changed their attitude. Their formal politeness had gone, and they treated her roughly, like an embarrassing chattel. Behind their iron composure a deep restlessness was patent. Their schemes were going awry, they could not get in touch with their allies, the place which they had thought a strategic vantage-ground was in danger of becoming their prison.
+They talked freely before her, too, and, with what she had learned from Luis, she could follow the drift of it. They spoke of methods of access and egress. Now that the seaplane was useless, and Lossberg’s planes seemed unable to arrive, they discussed the land routes. Some had come by the País de Venenos, but that was a difficult road, and it would land them in that eastern part of the Tierra Caliente where the patrols of Peters and Escrick were too active for comfort. There was a way through the hills direct to the west, the way by which they had dispatched Magee, but that also was slow and difficult, and came out on to the plateau too near Pacheco. They spoke of a road to the south, the road their daily scouting parties had taken, and in that appeared to lie their chief hope. But it had clearly been no part of their plan to leave﻿—rather they expected Lossberg to make contact with them, and Janet knew the reason. They commanded the secret outlet to Olifa; they were the forward observation-post for Lossberg; but unless Lossberg received and acted on their intelligence, they would be more in the nature of a forlorn hope.
+They had other anxieties.
+
+===Chinese===
+
+第二天早晨，珍妮特望出去是一个新世界。此前她的眼睛一直向内看，忙着咀爵自己的悲伤。此刻她满怀信心，近乎振奋，外部景物在感官上留下的印迹便鲜明起来。她看见这处墓谷奇异的秀美，那些鬼影般石柱的骇人，那些在灼热中发白、噼啪作响的甬道，那圈绿林的束带，那些哨兵般环抱的群山。透过一处山口望见的一点远峰之蓝，像是自由的许诺。青春回到了她身上，她几乎想唱歌。……随后她记起自己还要扮演的角色，便敄容作出一副得体的惶惑。
+她很快发觉无须作假，因为新得的开朗在早餐桌上就蒸发了。主人们仿佛一夜之间改了态度。客套的礼数没有了，待她粗鲁，像待一件惹麻烦的家当。他们的铁般的镇定背后，深深的躁动一望可知。他们的盘算在走岔，联络不上同伙，这个他们原以为的战略要地，眼看要变成他们的牢笼。
+他们当她面也随便谈，凭着从路易斯那里听来的底细，她能听出话头。他们谈进路和退路。水上飞机既已无用，洛斯贝格的飞机又似乎到不了，他们便讨论陆路。有人是从毒乡（País de Venenos）来的，可那条路难走，而且落点在蒂耶拉·卡连特东部，彼得斯和埃斯里克的巡逻在那里活跃得叫人不安。有一条翻山直通西边的路，就是他们打发马吉走的那条，但也又慢又险，上到高原的地方离帕切科太近。他们还谈到一条南去的路，每天侦察队走的那条，看来那是他们最大的指望。但离开显然本不在他们的计划之内——他们等的是洛斯贝格来接头，而珍妮特知道缘故。他们握着通奥利法的秘密出口；他们是洛斯贝格的前方观察哨；可洛斯贝格若不接到并采信他们的情报，他们就成了一支孤注了。
+他们还有别的焦虑。
+
+===Original===
+
+Janet gathered that the Bodyguard was getting a little out of hand. It had been docile enough when it believed that it was being led back to Castor and its old life. But if it scented failure it would take its own road. She realised that the only tie between the two parties was a common interest; remove that, and there would remain only dislike and contempt. For the first time she heard a note of natural passion among these marionettes, when Lariarty spoke of a wrangle he had had with Judson. For the first time, too, she heard an oath on their discreet lips. Into the face of Romanes there had come a spark of human anger. “By God,” he said, “I’ll show these curs who is top dog.”
+Janet played well her game of an ailing and heartbroken prisoner, but she was unregarded. Presently she was to have a striking proof of her hosts’ suspicions. The day before in her loneliness she had had thoughts of throwing herself on the mercy of the Bodyguard, and had tried to enter into conversation with them, but had been surlily rebuffed. The most she had succeeded in was a halfhearted friendship with the mongrel terrier that belonged to Carreras. She passed a group of them who were playing cards in the shade of one of the towers, squatted in the white dust. The dog ran to her and she stopped to fondle it.
+Suddenly she felt her arms pinioned and looked into a grinning face.
+“Come and join our little party, dearie,” a voice said. “We’re better men than the deadheads up the way. We’re all of us free, white, twenty-one, and hairy chested, and we know how to be kind to a pretty girl.”
+She struggled to release her arms, but the man’s grip remained, while the card-party laughed. Even in her terror she noticed how curiously low the ears were set on his head. “Let her alone, Jake,” said one of them; “she ain’t yours. We’ve got to toss for her, and act on the square.”
+The man released her. “I guess that’s right. Run away, my beauty. We got a bond on you, and it’s soon goin’ to be cashed in.” As she hurried off, not daring to look behind, she heard again the ill-omened laughter.
+At the midday meal her fears were increased. She was curtly told by Romanes that she must prepare to change her quarters. That evening after sundown she would be sent with D’Ingraville to another place. He was perfectly frank. “It is for your own safety, madame,” he said.
+
+===Chinese===
+
+珍妮特听出，卫队渐渐有些管不住了。当初它相信这是要领他们回卡斯特、回旧日生活，还相当驯顺。可它一旦嗅出失败，就会走自己的路。她明白两伙人之间唯一的纽带是利害一致；这纽带一去，剩下的便只有厌恶和轻蔑。她头一回在这些提线木偶中间听到自然的火气，是拉里亚蒂说起他同贾德森的一场争吵。她也头一回在这些谨慎的嘴上听到咒骂。罗马内斯的脸上透出一点人的怒意。“天哪，”他说，“我要让这群狗东西看看谁是大爷。”
+珍妮特把病弱心碎的囚徒这出戏演得不错，可根本没人看她。不久她就要领教主人们的疑心了。前一天她孤单无聊，动过向卫队乞怜的念头，想同他们搭话，却被没好气地顶了回来。她最大的成功，是同卡雷拉斯那只杂种狸犬结了半心半意的友谊。此刻她经过一堆人，他们蹲在白土里，在一座塔的荫下打牌。狗朝她跑来，她停下抚弄它。
+忽然她觉出双臂被钳住，一张狞笑的脸凑到眼前。
+“来入咱们这一伙吧，宝贝，”一个声音说，“咱们比上头那班死脑筋更是汉子。咱们个个自由、白种、满二十一、胸口长毛，还懂得怎么疼一个俊姑娘。”
+她挣扎着想抽出胳膊，那人的手钳着不放，牌局的人哄笑。即便在恐惧里她也注意到，他的耳朵在头颅上生得出奇地低。“放了她吧，杰克，”其中一人说，“她不是你的。得掷硬币，照规矩来。”
+那人松了手。“这话在理。跑吧，小美人。你身上押着咱们的债券，眼看就要兑现了。”她疾步走开，不敢回头，身后又响起那不祥的哄笑。
+午饭时她的恐惧更重了。罗马内斯冷冷地通知她，必须准备挪地方。当晚日落后，她将被送往别处，由丹格拉维尔押送。他说得毫无遮掩。“这是为您自身的安全，夫人，”他说。
+
+===Original===
+
+“You are in danger here at the moment, for there are fools among us. It is not yet in our interest that you should come to any harm.”
+There was no need of acting now. With a face like a sheet she stammered that she was feeling too unwell to travel. “Tomorrow, I will be better,” she wailed. “But not today, please﻿—not today.”
+They talked among themselves. “There is no hurry,” said D’Ingraville. “If she is sick, I cannot carry her to Agua Secreta. It is the devil’s own road.”
+Romanes demurred, but in the end was persuaded. “A word of advice to you, madame,” he said at last. “Do not show yourself this afternoon. Keep in this vicinity, and above all do not go near the camp of those others. Do you understand me?”
+Janet understood only too well, for the leering faces of the cardplayers that morning had chilled her with a new and terrible fear.﻿ ﻿… What refuge could she find between now and sundown?﻿ ﻿… Could she get hold of Luis and tell him of this fresh peril? He alone would be able to protect her, for if it came to a fight she did not believe that the Conquistadors could stand up against the Bodyguard.﻿ ﻿… She was in terror of both parties, but she wondered if it would not have been wise to go with D’Ingraville. The Indians﻿—Luis﻿—would follow her, and could rescue her. But she remembered Luis’s strict injunction that she was to be in the great rotunda after nightfall and before moonrise. He had made his plans, and had told her that they were urgent.﻿ ﻿… If only she could find him!﻿ ﻿… She had seen two of the Indians at a distance that morning bringing in logs for the fires. But now there was not a sign of any Indian. She peered down the avenues, quiet in the blinding glare of the afternoon, and not a soul was to be seen. She felt very small and solitary and forlorn.
+Then she remembered the roof to which Luis had taken her. There she could hide herself and be at peace till sunset. At the thought her courage returned. She ran across the patch of sun which separated her from the rotunda, and plunged into its deep shadows.﻿ ﻿… At the entrance lay the blocks which every night were used to make a door. She longed to wall herself up like a condemned nun, but each block required two men to lift.﻿ ﻿…
+There was no light in the vast place except the shaft from the door, and a dimness far up which may have come from a crack in the roof.
+
+===Chinese===
+
+“眼下您在这儿有危险，我们中间有蠢货。您若出了事，暂时还不合我们的利益。”
+这回无须演戏了。她脸白得像纸，结结巴巴说自己病得走不动。“明天，明天我会好些，”她哀求道，“可别是今天，求你们——别是今天。”
+他们自行商议。“不必急，”丹格拉维尔说，“她若病着，我总不能把她背到阿瓜·塞克雷塔。那是魔鬼走的路。”
+罗马内斯犹疑，末了被说服。“给您一句忠告，夫人，”他最后说，“今天下午别露面。就在这一带待着，尤其别到那边那伙人的营地去。听懂了么？”
+珍妮特懂得再清楚不过，因为早晨那几张打牌的淫邪的脸，已用一种全新而可怕的恐惧浸透了她。……日落之前，她能在哪里找到庇护？……她能不能找到路易斯，把这个新的危险告诉他？唯有他能护住她，真要动起手来，她不信征服者敌得住卫队。……两伙人她都怕，可她在想，跟丹格拉维尔走会不会反倒聪明。印第安人——路易斯——会跟上她，能救她。可她记得路易斯严厉的叮嘱：入夜之后、月出之前，她必须在大圆厅里。他定好了计划，还告诉她十万火急。……要是能找到他就好了！……早晨她还远远望见两个印第安人在给火堆运木柴。此刻却一个印第安人的影子也没有。她顺着一条条甬道张望，午后炫目的白光里一片寂静，一个人影也没有。她觉得自己渺小、孤单、无援。
+随后她想起路易斯带她上去过的那处屋顶。在那儿她能藏身，能安生等到日落。想到这里，她的勇气回来了。她跑过一段隔开她和大圆厅的烈日，一头扎进那深深的幽暗。……入口处堆着那些每夜用来堵门的石块。她渴望像一名被处幽闭的修女那样把自己砌进去，可每块石头都得两个人才抬得动。……
+这座巨大的建筑里没有光，只有门口射进的一柱，还有高处一点朦胧，或许来自屋顶的裂缝。
+
+===Original===
+
+She groped in the far corner till she found the entrance to the tunnel.﻿ ﻿… She tried to remember what Luis had done. They had crawled in for some yards, and then he had found an opening on the left-hand side. She ran her hand along the wall, and found such an opening, but the next second her hand was in the void. It was a shaft, not a passage.﻿ ﻿… Very carefully she crawled a little farther along the main tunnel. Luis had said it was a trap, so she must not go too far. Again her hand found an opening in the left wall, and this time it touched solid floor and solid roof. She crept in, and to her joy found the first step of the staircase. Presently she could stand upright, and soon she was out on the barbican, with a fierce sun beating on her head, and the world at her feet, hot, intense, and coloured like blue steel.
+The trouble was to get out of the pitiless sun. She could only find shelter by lying flat under the parapet, and moving as the sun moved. She had eaten not a morsel at luncheon, and now that her immediate terror was abated, she began to wish she had. She was safe here﻿—she must be safe. She would stay till nightfall, and then slip down and meet Luis. Her confidence returned, and she felt herself almost free. But there were still dregs of fear in her mind, as she remembered the animal faces of the cardplayers, and the cold inhumanity of Romanes, to whom she was only a counter, to be protected until its usefulness was gone.﻿ ﻿… She looked every now and then over the parapet. She saw little figures cross and recross the avenue, but none had the slimness and the litheness of the Indians. Where were her deliverers? Luis had said that Archie would be there, but how in the name of all that was marvellous had Archie managed it? He must be somewhere within a mile or two, and she looked with a sudden friendliness at the circumference of forest. Yet the thought that Archie was near gave her a new nervousness. He too might be in danger.﻿ ﻿… She fixed her eyes on a distant blue mountain and told herself that she and Archie were not really far from home, for the other side of that peak must be visible to watchers from Pacheco.
+She must have dozed, for she suddenly realised that the sun was behind the peaks, and that the swift tropical twilight had fallen.
+
+===Chinese===
+
+她在远处的角落里摸索，找到了地道口。……她努力回想路易斯当时的动作。他们爬进去了几码，随后他在左手找到一处开口。她顺着墙摸过去，摸到了这样一处开口，可下一秒她的手悬进了虚空。那是口竖井，不是通道。……她万分小心地沿主隧道再往前爬了一小段。路易斯说过那是陷阱，所以不能走远。她的手又在左墙上找到一处开口，这一回触到的是实实的地面和实实的顶。她爬进去，欢喜地摸到了第一级台阶。不久她能直起身了，很快她便出了地道，站到外堡高台上，烈日当头打下来，世界在脚下，灼热、逼仄，颜色像蓝钢。
+麻烦是躲开那无情的太阳。她只有平躺在矮墙下才能寻得荫蔽，太阳移一步，她挪一步。午饭她一口没吃，眼下直接的恐惧退了，她开始懊悔没吃。这里安全——必定安全。她待到天黑，再溜下去见路易斯。她的信心回来了，自觉几乎是自由的。可恐惧的残渣还在心里，她想起牌局那几张兽性的脸，想起罗马内斯冰冷的非人的做派——在她，他只是一枚筹码，护到失去用处为止。……她不时朝矮墙外张望。她看见小小的人影在甬道上来来去去，可没有一个有印第安人的清瘦与轻捷。她的救星在哪里？路易斯说过阿奇也会到，可阿奇究竟施了什么天大的法术？他必定就在一两英里之内，她带着一阵突来的亲切，望着那圈林海。可想到阿奇就在近旁，她又添了一层紧张。他也会有危险。……她把眼睛盯住一座远处的青山，告诉自己，她和阿奇离家其实不远，因为从帕切科瞭望的人，望得见那座峰的另一面。
+她一定是打了个盹，因为她猛然发觉太阳已落到峰后，热带迅捷的暮色已经降临。
+
+===Original===
+
+It was now time to nerve herself for action, for presently the Conquistadors would be sitting down to supper in their mess, and the Indians would come to block up the door. She wondered if, when they missed her from the mess, they would send her food, as they had done previously. She hoped so, for she was very hungry.
+Down the staircase she groped her way, and crawled back into the tunnel. She only knew that she had reached the rotunda by seeing far off a slant of amber dusk. It showed her the way to her bed, and beside it, to her delight, she found that food had been placed. It was not an appetising meal, for the commissariat of the camp was running low, but she ate it ravenously, and emptied the tin pannikin of water.
+Then she saw that the men had come to block the door. That gave her comfort, for they were Indians, Luis’s people. She watched the oblong of pale amethyst slowly lessen, and as the blocks rose the remaining daylight seemed to take on a deeper tint, till it was almost crimson. When that had gone, she would light her candle and await her deliverers.
+Suddenly there seemed to be a scuffle at the entrance. She heard a voice, a thick angry voice, and then the narrow gap above the blocks seemed to be filled﻿—by a man’s body. Someone was clambering over﻿—she heard a thud as he fell on the inner side.﻿ ﻿… With a flash of dreadful illumination she knew who it was. The Bodyguard had cast lots for her, and this man had won.﻿ ﻿… She screamed for help to the Indians outside the door, but they took no notice. Instead, they went on with the last blocks, and the crimson segment disappeared in utter blackness.
+Panic drove Janet’s fainting limbs into motion. Her one hope was to reach the tunnel, but in the instant darkness she had lost her bearings and she fluttered blindly. The newcomer, too, seemed at a loss. She could hear his hard breathing. Suddenly he lit a match, and she saw the face of one of the cardplayers, a dreadful face, bestial and pitiless.
+The sight was too much for her nerves, and once again her despairing cry for help rang out. The match flickered and died, but her voice had given him a clue, and she heard him moving nearer. He came slowly and cautiously, for there was no need of haste. He had the whole night in which to find her.
+
+===Chinese===
+
+此刻该鼓起劲来行动了，因为不久征服者们就要在食堂围坐用晚饭，印第安人要来堵门。她猜想，他们在食堂发现缺了她，会不会像先前那样给她送饭来。她希望会，因为她饿极了。
+她摸索着下了楼梯，爬回地道里。直到望见远处一斜角琥珀色的暮光，她才知道已到了大圆厅。那光给她引路到床边，床边令她欢喜地放着饭食。那不是一顿开胃的饭，营地的给养快见底了，可她狼吞虎咽地吃光，又把铁缸子里的水喝干。
+随后她看见堵门的人来了。这给了她安慰，因为那是印第安人，路易斯的人。她望着那长方形的淡紫水晶慢慢缩小，石块一层层垒起，余下的日光仿佛染得越来越深，深到近乎猩红。等它灭了，她就点起蜡烛，等候她的救星。
+忽然入口处像是起了一阵扭打。她听见一个声音，含混而狂怒，随后石块上方那道窄缝像是被填满了——被一个男人的身体。有人在往上爬——她听见他跌在内侧的一声闷响。……一道可怕的闪光照彻她心，她知道那是谁。卫队为她掷了签，这个人赢了。……她朝门外印第安人呼救，他们却不理会，只顾垒最后的石块，那一线猩红在彻底的黑暗里消失了。
+恐慌驱动着珍妮特发软的四肢。她唯一的指望是摸到地道，可骤然的黑暗里她迷失了方向，盲目地扑腾。新来的那人似乎也茫然。她听得见他粗重的呼吸。忽然他划亮一根火柴，她看见一张打牌人的脸，一张可怕的脸，兽性而无怜悯。
+这一眼击溃了她的神经，绝望的呼救又一次冲出喉咙。火柴闪了闪灭了，可她的声音给了他线索，她听见他越摸越近。他走得慢而稳，因为无须匆忙。他有一整个长夜来找她。
+
+===Original===
+
+All power seemed to have gone from her body, her throat was dry so that she could not utter a word, her feet were like lead, she had lost all sense of direction. Hopeless now to find the tunnel; she could only struggle vainly like a fly till the spider reached her. Already she felt his clutch on her. And then from her palsied lips came one last gasp of terror, for she suddenly felt herself caught in a man’s arms.
+But it was not her pursuer. Even her confused senses could still hear him stumbling towards her. A voice spoke low in her ears: “Janet, darling, I’m here! Archie!”
+Then many things seemed to happen at once. A circle of light sprang into being from an electric torch. She saw her pursuer stop in his tracks and blink. Then she saw his hand go to his side, and be pinioned there, and a pistol neatly snatched from it by someone behind him. And then between him and her a figure appeared, no Indian, but a stocky figure with bandy legs, a figure that whistled through its teeth like a groom and addressed her enemy in a tongue which fell like music on her ears.
+“Sae it’s you, my mannie? I’ll learn ye to frichten a leddy.”
+There was a sound of a violent impact of fist on chin and then the rattle of a skull on hard stone.
+“That’ll keep him quiet till the morn,” said the same voice. “I’ve gi’en that wheasel the same as he got on the *Corinna*.”
+---
+For a little time and space disappeared for Janet. Overpowering relief and the sense of Archie beside her brought a happy stupor. She was conscious of kissing and fondling the hand which guided her, and murmuring idiotic endearments. They seemed to be descending stone steps, and then following long winding passages. Somewhere there was a light, and she realised that they were a party of four, but more often they moved in profound darkness. Then it seemed to her that they ascended, not by steps, but in a long slanting tunnel. The close air freshened, and at last with a scramble they came out into the night under a sky ablaze with stars. Luis held up his hand to enjoin silence, but Janet had no wish to speak. She was hugging Archie’s arm as if to make sure that he was a bodily presence and not a dream.
+They were in a little stone courtyard, on the edge of the forest, and at the far southern end of the Tronos del Rey.
+
+===Chinese===
+
+力气仿佛全从她身上走了，喉咙干得发不出一个字，双脚像灌了铅，方向感荡然无存。找地道已是无望；她只能像一只苍蝇徒然挣扎，等蜘蛛摸近。她已经感到他攫住她了。随即她麻木的唇间迸出最后一口恐怖的喘息，因为她忽然觉得落进了一个男人的怀抱。
+可那不是追她的人。即便感觉混乱，她仍听得见他跌跌撞撞朝她摸来。一个声音低低响在她耳边：“珍妮特，亲爱的，我在这儿！阿奇！”
+随后许多事仿佛一齐发生。一圈电筒的光亮了起来。她看见追她的人猛地收步，眨着眼。随后她看见他的手往腰间摸，却被死死按住，一支手枪被人从背后利落地抽走。接着在他和她之间现出一个人影，不是印第安人，是个矮壮的罗圈腿身影，那人从牙缝里打出马夫一样的呼哨，用一种在她耳中如闻仙乐的口音向她的敌人发话。
+“原来是你这小子？俺来教教你咋吓唬一位太太。”
+拳头撞下巴的一声闷响，随后是脑壳磕在硬石上的咔啦声。
+“这一下够他安生到明早，”还是那个声音，“俺给这只黄鼠狼的，跟‘科琳娜’号上那回一样。”
+---
+有一小会儿，时间与空间从珍妮特那里消失了。排山倒海的解脱，加上阿奇就在身旁的感觉，带来一种幸福的昏沉。她知觉到自己吻着、抚着那只引路的手，喃喃说着痴话。他们像是在下石阶，随后又走长长的弯曲甬道。某处有光，她看清他们是四人一伙，但更多时候他们在深不见五指的黑暗里走。再后来她觉得是在上坡，不是台阶，而是一条长长的斜隧道。闷浊的空气清新起来，末了他们手脚并用地爬出，到了夜里，满天星斗烧得正旺。路易斯举手示意噤声，可珍妮特本来就一个字也不想说。她紧搂着阿奇的胳膊，仿佛要确认他是血肉之躯，不是一场梦。
+他们在一座小小的石头天井里，林海边缘，特罗诺斯-德尔雷山的最南端。
+
+===Original===
+
+It was the frontier of the jungle and creepers had encroached upon the stone, completely hiding the tunnel’s mouth, and making the courtyard look like a subsidence in the ruins. They were close to the camp, for voices sounded not a hundred yards away, and against the starlight they could see the pale flicker of fires.
+Luis signed to them to follow, and they scrambled out of the hollow into the forest, which was thick as moss, except for an occasional trail. “We must go carefully,” he whispered. “Carreras went out this evening to shoot for the pot. He may not have returned. It would not do to meet him.”
+Luis moved first with Archie at his heels, then Janet, and Hamilton brought up the rear. It was painful going, for chips and slivers of stone were everywhere embedded in the lush herbage and the stones were as unyielding as adamant. Janet felt her stockings and the fringes of her dress being slowly shredded. Then they reached an opening which she judged to be a trail. Luis took one look and then ducked his head, and the others crouched flat to conform.
+Janet wondered what was coming next. There was still the glow of sunset in the sky, and it made the aisle through which the trail ran a slender cleft of opaque unrevealing light. What came next was a dog. To her horror she found Carreras’s terrier breathing heavily at her shoulder. He had been trained not to bark, but he showed his recognition by shaking himself and sending the dew flying like a shower-bath.
+She glared at him, she threatened him, but the beast stood wagging his imbecile tail. He had found a friend, and was determined to let his master come up and share in the discovery.
+Luis did not wait for the meeting. He doubled back and clutched Archie’s arm.
+“The fellow will be here in a second,” he whispered. “We must show ourselves.﻿ ﻿… You know the road.﻿ ﻿… Here, take the hatchet.﻿ ﻿… I will try to divert them. Once at Agua Secreta you are safe. Quick!”
+The next five minutes were not for Janet a period of very clear consciousness. She was dragged to her feet, pulled through what seemed to be a fine-meshed sieve of creepers, and landed in a narrow avenue cut as if with a knife between two walls of forest. Then she seemed to be made to halt, and she had the feeling as if alone she was exposed to someone’s gaze, while the rest were hidden.﻿ ﻿…
+
+===Chinese===
+
+这里是丛林的边疆，藤蔓爬满了石头，把隧道口遮得严严实实，天井看上去像废墟里的一处塌陷。他们离营地很近，不出一百码就有人声，衬着星光，还望得见火堆惨白的摇曳。
+路易斯招手让他们跟上，他们爬出洼地进了林子。林子密得像苔藓，只偶尔有一条兽径。“得小心走，”他低声说，“卡雷拉斯傍晚出去打野味了。说不定还没回来。撞上他可不行。”
+路易斯在前，阿奇紧随，然后珍妮特，汉密尔顿殿后。路走得苦，碎石断片嵌满丰草，石头硬得赛玄铁，处处碋脚。珍妮特觉出长袜和裙裾正被一点点撕成条。随后他们到了一处豁口，她判断是一条兽径。路易斯看了一眼便低下头，其余的人也伏倒。
+珍妮特不知接下来是什么。天边还留着落日的余光，把兽径穿行的那道林廊照成一线不透明的、什么也看不透的亮。接下来来的是一条狗。她惊恐地发现卡雷拉斯的狸犬正伏在她肩头喘气。它受过不叫的训练，可它抖了抖身子，露水洒得像一阵淋浴，表示认出了她。
+她瞪它，她吓它，那畜生只管摇着它那条蠢尾巴。它找到了朋友，拿定主意要等主人赶来分享这个发现。
+路易斯不肯等这场会面。他折回来，抓住阿奇的胳膊。
+“那家伙一秒钟就到，”他低语，“咱们必须现身。……路你认得。……拿着这把斧子。……我去引开他们。一到阿瓜·塞克雷塔你们就安全。快！”
+接下来的五分钟，珍妮特的意识不很清楚。她被拽起来，拖过一道仿佛细筛般的藤网，落进一条窄径，那路像用刀在两堵林墙之间裁出来的。随后她像是被叫停，只觉自己独自暴露在谁的目光下，其余的人都藏着。……
+
+===Original===
+
+She heard a cry, heard a shot fired, heard other pistol shots from the direction of the camp.﻿ ﻿… And then she found herself running faster than she had ever run before in her life.
+Luis was last and he was urging them on. They were being pursued﻿—she heard a distant crashing in the undergrowth﻿—perhaps the trail twisted and someone was trying to take a shortcut. Then Luis’s clear whisper followed them. “I leave you. You know the road.﻿ ﻿… Do not for the love of God stop to fight.﻿ ﻿… I do not think you will be followed.﻿ ﻿… Say that I will be at Pacheco in thirty-six hours, no more. Adios!”
+She had no time to look behind, for Archie’s hand was dragging her, Archie whose game leg seemed to be performing miracles, but she had the sensation that Luis was no longer there. He had swerved to the right down a subsidiary path and was making mighty heavy going. His movements sounded like those of a bull rhinoceros; he was giving tongue, too, babbling loudly to himself. He will betray us all, she thought in a panic, and then she realised that this was his purpose. He was there to be followed.﻿ ﻿… Far back she heard a different kind of cry, the shouting of angry men on a scent which they have missed and recovered.
+After that it seemed that for hours they struggled and plunged and slipped, always keeping to some sort of trail, but tripped up by creepers, or slithering on greasy earth, or edging painfully through acres of cruel thorn. She used to be famous for her good wind, and had been able to stride from Glenraden to the highest top of Carnmor without a halt. But that had been in clear hill air, with a bright world of salt and heather at her feet and no goad except her fancy. It was a different matter to run through this choking sodden forest, with life as the stake﻿—Archie’s life and her own﻿—maybe, too, the fortunes of the campaign. The girl kept her mind savagely upon a single purpose﻿—to keep up with Archie, and to give him as little trouble as possible, for she knew by his laboured breathing that the strain must be terrible for a lame man.
+Hamilton, the leader, stopped. He was panting like a dog, but he had voice enough left to whisper hoarsely, “I hear nothing. Maister Lewis maun hae got the hale pack at his heels. They’ll no catch him this side o’ Martinmas. We maun be better than half road. Tak your breath, mem.”
+
+===Chinese===
+
+她听见一声喊，听见一声枪响，听见营地方向另外几声手枪。……随后她发现自己跑了起来，比平生任何时候都快。
+路易斯在最后，催着他们。有人在追——她听见远处灌木里的哗啦声——也许兽径拐了弯，有人想抄近道。随后路易斯清晰的低语追上他们：“我在这儿别过。路你们认得。……看在上帝份上，千万别停下打。……我想他们不会追你们。……请转告，我三十六小时内到帕切科，只多不少。再会！”
+她无暇回头，因为阿奇的手拽着她——阿奇那条病腿正创造奇迹——可她有一种感觉，路易斯已不在了。他拐向右边一条岔路，走得惊天动地。那动静听来像头公犀牛；他还一路出声，大声自言自语。他要出卖我们全体了，她惊慌地想，随即明白这正是他的用意。他就是要人来追他。……远处她听见另一种喊声，是一群怒汉丢失又寻回嗅迹时的吼叫。
+此后仿佛有几个钟头，他们挣扎、跌撞、打滑，始终顺着某种径走，却被藤蔓绊倒，在滑腻的泥土上出溜，一英亩一英亩地蹭过残忍的荆棘丛。她素来以脚力著称，能从格伦雷登一口气跨上卡恩莫尔的最高顶。可那是在清朗的山风里，脚下是盐沼与石楠的明亮世界，驱策她的只有兴致。如今是另一回事了：在这片憋气的湿林子里跑，押上的是性命——阿奇的命和她的命——说不定还有整场战局的成败。姑娘狠狠地把心钉在一个念头上——跟住阿奇，尽量不给他添累赘，因为从他喘息的艰难她知道，这对一个瘸腿人是何等的酷刑。
+领路的汉密尔顿停住了。他像狗一样喘，可还剩着声音沙哑地低语：“俺啥也听不见。路易斯先生准把那一整群都兜到脚后跟了。赶不到圣马丁节，他们撵不上他。咱们怕是走过一半路了。喘口气，太太。”
+
+===Original===
+
+But the merciful respite seemed only to last for a second. Again they were off, and now they seemed to be ascending. The ground was harder. They passed over banks of dry gravelly soil, and in places the roots of the trees showed as in a pinewood, instead of being buried deep in rank verdure. Once even there was a shelf of layered rock, and she had to give Archie a hand. But the gain in elevation told them nothing of their position, for it was that murky mulberry dusk in which the foreground is just visible, but everything else an impenetrable blur.
+They seemed to reach a summit, where curiously enough it was darker than below. After that it was flat for a little, with thinner vegetation but many thorns﻿—Janet felt her hands ache from their attentions. She was feeling a little more at ease. They were on the right road﻿—Hamilton seemed to have no doubt about that﻿—they could not be very far from their goal, and there was no sign of pursuit. Luis must have lifted the enemy cleverly off the scent. She wondered if he were safe.﻿ ﻿…
+It was Archie who stopped suddenly and put his hand to his head. “Hamilton!” he panted. “Listen! Do you hear anything?”
+Janet pushed her hair away from her ears. Somewhere back in the forest there was a sound like a little wind. But the night was very still.﻿ ﻿… She listened again, and in the heart of it she heard the unmistakable note of human speech.﻿ ﻿… And then suddenly it sounded much nearer, not a hundred yards away: “Oh! Quick,” she cried. “They’re almost up on us.”
+She was not quite right, for the acoustics of the place were strange. Actually at the moment the nearest of the pursuers was at least a quarter of a mile off. But all three had felt the ominous proximity of the sound, and all in their different ways reacted to the spur of fear. Hamilton, being of a stocky build, could not quicken his pace, for he had come nearly to the end of his running resources; instead he slowed down, and his hand fiddled with his belt. He would have preferred to fight. Janet got her second wind, and felt an extraordinary lightness and vigour. It was she now who dragged Archie. Inevitably they passed Hamilton, so when they suddenly came to the brink of the gorge she was leading the party.
+It was the kind of spectacle which cuts short the breath for the sheer marvel of its beauty.
+
+===Chinese===
+
+可这仁慈的喘息仿佛只有一秒。他们又上了路，而且像是在爬坡。地面硬了些。他们越过一道道干砾土坡，有几处树根裸露着，像在松林里，不再深埋在疯长的草莽下。有一段甚至是层岩搭的小台，她还得拉阿奇一把。可是升高的地势一点也没告诉他们身在何处，因为那是昏暗的桑葚色薄暮，近处刚看得见，其余一切是一团透不进的模糊。
+他们像是到了一处山顶，奇怪的是这里反倒比下面更暗。随后有一小段平地，草木稀了，荆棘却多——珍妮特的两只手被它们伺候得生疼。她心里松了些。路走对了——汉密尔顿对此似乎毫无怀疑——离目的地不会太远，也没有追兵的迹象。路易斯准是把敌人利利索索地引下了嗅迹。他现在安全么？……
+是阿奇忽然停住，手按在头上。“汉密尔顿！”他喘着说，“听！你们听见什么没有？”
+珍妮特把头发从耳后撩开。林子深处某处有一种小风似的声音。可夜里静得很。……她又听，在风声的心口听出了人语，错不了的。……随即那声音忽然近了许多，就在百码之内：“哦！快，”她喊，“他们快撵上了。”
+她说得不全对，因为此地声学古怪。其实那一刻，最近的追兵至少还在四分之一英里外。可三个人都感到了那声音的不祥的迫近，又都以各自的方式应了恐惧的鞭策。汉密尔顿身量矮壮，加快不了，他的跑力已近枯竭；他索性放慢，手在腰带上摸索。他宁可打一仗。珍妮特来了第二口气，觉出一股异样的轻健。这回是她拽着阿奇了。他们不可避免地越过了汉密尔顿，所以当他们突然来到峡谷边上时，领队的是她。
+那是那种叫人屏息的景象，单为它的美。
+
+===Original===
+
+From her feet the ground broke into a cliff, but a cliff not of stone but of soil, for it was all forested. The trees were set on so steep a gradient that two yards from her she was looking into branches reached commonly only by high-flying birds. The angle was not less than sixty degrees, but some strange adhesive quality in the soil enabled it to cling to this difficult foundation and support life. But the miracle lay in the depth. In that luminous purple night it ran down from layer to layer of darkness, keeping an exact perspective, till it seemed that it had sunk for miles. The cleft must go to the centre of the globe, and yet a bottom could be detected, though not discerned. Somewhere at an infinite distance below there was water﻿—the so-called Agua Secreta﻿—strong water, too, for out of the deeps rose the murmur of a furious river.
+From Janet’s feet a bridge flung out into the void. It looked like a ship’s bowsprit hanging over dark oceans, for the eye could not see its further abutment. And such a bridge! It was made of slats and twined osiers and lianas, solidly made, and its making was not of yesterday. But there was no planking to hide the abyss. Between the slats showed the naked void, and the slats were each a pace apart.
+“On ye gang,” a hoarse voice spoke behind. “It’s the brig we maun cross. Haud fast by the side-ropes, mem, and ye’ll no fa’. Sir Erchibald will keep haud o’ ye.”
+But Janet had no fear for herself. This lath strung across immensity was a beautiful thing.﻿ ﻿… Suddenly one half of it seemed to become brightly gilt, and she realised that the rim of the moon had lifted above a corner of hill.﻿ ﻿… And it meant safety! It was Archie she feared for, Archie with his crippled leg. She stepped cheerfully out on the bridge. “Hold tight, Archie dear, and go very slow. Balance yourself by my shoulder.”
+The crossing of that bridge was a comment upon the character of each of the three. Janet was in a kind of ecstasy. To be islanded between sky and earth was an intoxication, and every step was nearer home. If only Archie﻿ ﻿… ! Archie, painfully groping his way, minded the vertigo of it not at all, but he realised, as she did not, how slowly they moved and how imperative was haste.
+
+===Chinese===
+
+脚下的地面塌成一道崖，但不是石崖，是土崖，因为整个崖壁覆满森林。树木生在那么陡的坡上，离她两码远，她已是在俯瞰枝头——寻常只有高飞的鸟才到得了的枝头。坡度不下六十度，可泥土里某种奇异的黏性使它抓住这艰难的根基，养得活生命。奇迹却在深度。在那明净的紫夜里，它一层暗过一层地陷下去，透视丝毫不乱，仿佛陷下去有几英里。这道裂谷必是通到地心的，居然还探得出底，虽然看不清。极深极深的某处有水——就是所谓的阿瓜·塞克雷塔——还是烈性的水，因为深底升起一条狂怒的河的吼声。
+从珍妮特脚下，一座桥扑进虚空。它像一根船首斜桁悬在黑色的洋面上，因为眼睛望不见它的彼岸。而且是这样一座桥！木板条、绞缠的柳条和藤索扎成，扎得结实，年头也绝不止昨天。可是没有铺板来遮掩深渊。板条之间露出赤裸裸的空，板条与板条相距各有一步宽。
+“上吧，”身后一个沙哑的声音说，“这桥咱们非过不可。抓紧边索，太太，摔不了。阿奇博尔德爵士会攥着您。”
+可珍妮特不为自己害怕。这根横跨万丈的木条是件美的东西。……忽然它的一半像镀了亮金，她明白月轮的边缘已从一角山头升起。……那意味着安全！她怕的是阿奇，是拖着残腿的阿奇。她轻快地踏上桥去。“抓稳了，亲爱的阿奇，走慢一点。扶着我的肩膀找平衡。”
+过这座桥，是对三人各自性情的评注。珍妮特在一种出神的状态里。悬在天与地之间做一座孤岛，是一种沉醉，而且每一步都更挨近家。只要阿奇无事就好！……阿奇艰难地摸索着，全不顾那晕眩，可他同她一样明白，他们走得多慢，而火速何等要紧。
+
+===Original===
+
+As for Hamilton, the thing was to him pure torment, he was terrified, half out of his senses, but he doggedly plugged along because there was nothing else to be done. He was praying fervently and blaspheming steadily, and prayer and blasphemy continued till the first shot was fired. After that he was more at his ease.
+They were in the middle of the bridge when the pursuers reached the edge. A cry followed them, heard as clearly in that funnel as if it had been spoken in their ear, to halt and come back or someone would shoot. The warning was followed by a shot, fired wide.
+The last part of the journey was a nightmare for all three. Speed was an urgent matter, yet a slip would send them whirling into unplumbed gulfs. For Janet all the exhilaration was gone, and her heart was fluttering wildly. She was terrified for Archie, who had had some ugly slips and was leaning heavily on her arm. Also the gulf was now lit with silver moonshine. Before it had merely been a sensation of dark space, felt but not realised; now she could see its shimmering infinity, and something of the old terror of the Abyss began to clutch at her.
+Before she knew she was off the bridge and had pulled Archie beside her on to a tussock of dwarf arbutus. A deadly faintness was on her, and her head swam. Dimly she saw Hamilton busy with his hatchet.﻿ ﻿… What was he doing?﻿ ﻿… There were men on the bridge. She saw them clearly. They were getting nearer.﻿ ﻿…
+Then she realised. The fear of the Abyss came back to her. It seemed an awful thing to sacrifice men to it, even enemies. “Stop!” she pleaded. “You can’t. Let’s go on.﻿ ﻿…”
+“It’s my orders, mem,” said the other, stolidly cutting through the twisted lianas. “Maister Lewis says﻿—at all costs ye maun destroy the brig ahint you.”
+The pursuit realised what was happening. They were more than halfway across, and the moonlight was so bright that the visibility was like day. Janet could see each of the four figures distinctly. They were all of the Bodyguard. One of them, the foremost, seemed to be the man who had pursued her in the rotunda.
+A pistol shot struck the earth a yard from Hamilton.
+“Ye’ll maybe get hurt, mem,” he observed between his strokes. “Get you and the Captain in ahint the buss. I’m near finished.”
+But apprehension and horror held both Archie and Janet motionless. There was one other pistol shot, which went wide.
+
+===Chinese===
+
+至于汉密尔顿，这事于他是纯粹的酷刑，他吓坏了，半个魂都没了，可他还是一步一挪地往前拱，因为不这样无路可走。他一面热切祷告，一面不住渎神，祷告和渎神一直持续到第一枪打响。此后他倒安心了。
+他们正走在桥心，追兵到了崖边。一声呼喊追上他们，在那漏斗里听得清清楚楚，像贴着耳朵说的：站住，回来，不然开枪。警告之后是一枪，打得偏。
+最后一段路对三人是一场噩梦。火速万分要紧，可一步踩空就会叫他们旋进无底的深渊。珍妮特身上，那点醉意全没了，心狂跳不止。她怕的是阿奇，他已打了几次险滑，重重倚在她臂上。峡谷此刻又洒满了银月。先前那只是一种黑暗空间的感应，感得到却想不真；此刻她看得见它粼粼的无穷，深渊的旧恐开始攫住她。
+不知不觉她已下了桥，把阿奇拉到身边一丛矮杨梅树上。一阵要命的虚弱罩住她，头直发晕。她恍忽看见汉密尔顿在忙他的斧子。……他在干什么？……桥上有人。她看得清楚。他们在逼近。……
+随后她明白了。对深渊的恐惧又回来。拿人去喂它，哪怕是敌人，也是可怕的事。“住手！”她哀求道，“不行。咱们走吧。…”
+“这是命令，太太，”对方一边一下一下剁着绞缠的藤索，一边说，“路易斯先生说的——不惜一切，身后的桥必须毁掉。”
+追兵明白了正在发生什么。他们已过桥心，月光亮得视同白昼。珍妮特看得清那四条身影的每一个。全是卫队的人。最前面的那个，似乎就是大圆厅里追她的那个。
+一粒子弹打在离汉密尔顿一码的地上。
+“您兴许会挂彩，太太，”他一斧一斧之间说，“您和上尉躲到树丛后头去。我快弄完了。”
+可是忧惧和恐怖把阿奇和珍妮特都钉在了原地。又是一枪，还是打偏。
+
+===Original===
+
+The men on the bridge had stopped shooting and were labouring grimly in the race with death.﻿ ﻿… Supposing they won, thought Janet.﻿ ﻿… But they did not win. Very gently, without any sag or jerk, the bridge swung out into the gulf like a silver pendulum, and several little black things were shaken from it.
+---
+Two hours later four of Peters’s troopers, patrolling up the long moraine of shale in one of the tributary glens of the Catalpas stream, came upon three very weary travellers, who were staggering knee-deep in the shingle. To their amazement they found that they were English﻿—two men and a woman, who asked to be taken to Pacheco. One of the men was lame, and he and the woman were set on horseback.
+When after midnight they reached the camp in the valley bottom their captain, Carlos Rivero, received the travellers with excitement. He fed them, but they made only a hasty meal, demanding at once to be taken to headquarters. At the place which is called Maximoras, but in the old speech Hatuelpec, Captain Rivero, who himself conducted them, was again surprised to be met by a fresh troop from Pacheco, which contained a woman. But it was the commander of this troop who gave Rivero the third and most shattering surprise of the night. For he recognised in him the Gobernador of the Gran Seco.
+
+===Chinese===
+
+桥上的人停了射击，闷头在一场与死亡的赛跑里挣扎。……倘若他们赢了呢，珍妮特想。……可他们没有赢。非常轻缓地，不塌也不坠，那桥像一根银摆荡出峡谷，几粒小小的黑东西从它身上抖了下去。
+---
+两小时后，彼得斯手下四名骑警，在卡塔尔帕溪一条支谷长长的页岩碛上巡逻，撞见三个疲惫不堪的旅人，正在没膝的碎石里深一脚浅一脚。他们惊讶地发现竟是英国人——两男一女，要求带他们去帕切科。其中一个男人瘸着腿，他和那女人被扶上了马。
+午夜过后他们到达谷底的营地，队长卡洛斯·里韦罗激动地接待了旅人。他给他们吃的，他们只匆匆吃了几口，立刻要求带去指挥部。到了那处名叫马克西莫拉斯——古语叫哈图埃尔佩克——的地方，亲自护送的里韦罗队长又一次吃了一惊：迎面遇上帕切科新开来的另一队人马里，也有一个女人。可给里韦罗带来当晚第三个、也是最惊心动魄一惊的，是这一队的指挥官。因为他认出，那人竟是大旱原的总督。
+
+## Book / 部
+===Original===
+
+III Olifa
+
+===Chinese===
+
+III 奥利法
+
 ### I / 一
 ===Original===
 
@@ -3614,245 +6568,6 @@ Rogerson lingered.
 
 “戴森特小姐特意托我带句话给您，长官，”他说，“她说，她一定服从您的命令，直接上床睡觉。”
 
-### IX / 九
-===Original===
-
-That day the life at Veiro had returned to something of its ancient serenity. Castor, indeed, was kept busy with constant telephone calls from the city, and on four occasions messengers came to him by car. But otherwise there was no sign that the place was any kind of headquarters. No garrison was in the house, and no sentries were at the gates, for considerable armies lay between it and the city on one side, and Pecos and the road to the Gran Seco on the other.
-Don Mario pottered about the stables and the garden and had a long siesta in the darkened library. Janet also slept, for the strain of the past weeks had fatigued her more than she knew. Barbara wrote letters and went riding in the first cool of the evening. In the dim, musty-smelling rooms, in the sunny courtyard, in the garden where the lawns were beginning to brown under the summer heats, there was an air of calm after storm, of a general relaxing. The feeling was in the atmosphere, but with Janet it was less a positive satisfaction than a mere rest from anxiety. She understood now that she and Barbara had been living for a long time on the extreme edge of their nerves. The news that victory had been won brought relief rather than triumph. She had not yet adjusted her world to meet it; she was simply aware that her mind could leave the weary treadmill and be still.
-But at dinner she realised that a change was coming over her mood. She felt lighthearted again, and had begun to look into the future. Barbara seemed to have suffered the same change, for she had been singing as she dressed. Don Mario was in his usual placid humour, but Castor was in tune with her new temper. His work for the day was finished; he had bathed and got himself into dress-clothes, for some of his kit had been sent out that morning from the city; and now he relaxed into something very like high spirits. Janet had never witnessed this new mood of his, and she found it delightful. Before he had always retained the manner of one in command, one a little apart, for whom friendliness involved a slight descent and unbending. But now he had dropped without effort to the level of ordinary folk, he laughed without constraint, his eyes had a frank companionship.
-At dinner he talked to Don Mario of past days in Olifa. He even spoke of his Campanillo grandmother.
-
-===Chinese===
-
-那一天，维罗的生活恢复了几分往日的宁静。卡斯特固然忙个不停——城里电话不断，还有四拨人开车送信来。但除此之外，这里看不出半点指挥部的样子。宅子里没有驻军，大门口没有岗哨，因为它一侧与城之间隔着可观的兵力，另一侧通往佩科斯和大旱原的路上也是如此。
-堂马里奥在马厩和园子里转悠了一阵，又在遮暗的图书室里睡了长长的午觉。珍妮特也睡了，几周来的紧张把她折磨得比自己知道的还要疲惫。芭芭拉写了几封信，趁傍晚初凉骑马出去。在幽暗而有霉味的房间里，在阳光灿烂的院子里，在夏日炎威下草坪开始泛黄的园子里，处处是一种暴风雨后的安宁，一种普遍的松弛。这种感觉弥漫在空气中，但对珍妮特来说，与其说是实在的满足，不如说只是从焦虑中得了歇息。她如今才明白，她和芭芭拉长久以来都活在神经的极限边缘。胜利的消息带来的与其说是狂喜，不如说是解脱。她还没把自己的世界调整过来去适应它；她只是意识到，她的心可以离开那令人疲乏的踏车，安静下来了。
-但吃晚饭时她察觉自己的心境正在起变化。她又觉得轻松了，开始向前看了。芭芭拉似乎也经历着同样的变化，因为她换衣服时一直在唱歌。堂马里奥还是平日那副平和的神气，而卡斯特正与她这番新心绪合拍。他一天的事已经办完，洗了澡，换上了礼服——他的一部分行装那天早上从城里送到了——这会儿他松快下来，简直称得上兴致勃勃。珍妮特从未见过他这种新气象，只觉得喜欢。从前他总保持着统帅的派头，多少超然物外，友好对他而言是一种小小的屈尊和俯就。可现在他毫不费力地落回凡人的水准，笑得毫无拘束，眼睛里有坦率的伙伴之情。
-晚饭时他和堂马里奥聊起从前在奥利法的日子。他甚至说起了他那位坎帕尼约血统的祖母。
-
-===Original===
-
-The old man presently passed from his stilted English into Spanish, which Janet could not easily follow, but it was clear that he was pleased by Castor’s questions and was expanding happily on some matter very dear to his heart. Once again Janet saw in the two faces that which she had noted weeks before at Charcillo in the faces of Luis and his young caballeros﻿—something innocently apostolic, the ardour of men in the grip of an idea. She looked across the table at Barbara, who wore pale pink roses on the breast of her black gown. Barbara had spoken little, but there was a pleasant content in her dark eyes﻿—and now, as she caught Janet’s glance and followed it to Castor’s ardent face, there was also a flicker of amusement.
-They drank their coffee in Don Mario’s own room, among the spurs and whips and sporting pictures. The French windows were open wide, for the night was warm, but a fine-meshed curtain of gauze hung over them to keep out moths and flying ants. Without the stars burned fiercely, and in their light an ancient baroque group, which adorned the terrace, had the appearance of a knot of eavesdroppers. Barbara had started at her first sight of the statuary.
-Castor stood before the empty fireplace which had been filled with a tapestry screen. There were three lamps in the room set on little tables, which illumined the heads of the two women and of Don Mario in his high-backed chair. The face of the Gobernador, being only partially lit, revealed none of the lesser details of age. The fine lines on the forehead, the streaks of grey in beard and hair were unseen; only the trim figure and the noble contour of the head stood out, and these had an air of vital youth. The impression was strengthened by the new note in his voice.
-“You are twenty years younger tonight, Excellency,” said Don Mario.
-“I am beginning life again,” was the answer. “I have been middle-aged﻿—I have been old﻿—and now I am young.”
-“Can one begin life anew?” the old man asked in his precise English. “It is the fashion for people to talk so, but I wonder. It has never been my fate, for I have carried into each new stage of my life heavy burdens from the last stages. But perhaps I was always lazy﻿—lazy and a little timid.”
-“I have been fortunate,” said Castor gravely, “for Fate itself has shut the door on that which I would leave behind.”
-“But is the door fast?
-
-===Chinese===
-
-老人说着说着便从字斟句酌的英语换成西班牙语，珍妮特不大跟得上，但显然卡斯特的问话让他高兴，他正就一桩心头至爱之事兴致勃勃地铺陈。珍妮特又一次在两张脸上看见了几周前她在查西略从路易斯和他那班年轻骑士脸上注意到的东西——某种天真的使徒气，被一个念头攥住的人的热忱。她隔着桌子望向芭芭拉，芭芭拉黑裙胸前别着浅粉的玫瑰。芭芭拉话不多，但她黝黑的眼睛里有种惬意的满足——此刻她接住珍妮特的目光，顺着它落到卡斯特热切的脸上，眼里又闪过一丝笑意。
-他们在堂马里奥自己的房间里喝咖啡，四壁挂着马刺、马鞭和狩猎图画。落地长窗大敞着，因为夜里暖和，窗上悬了细纱网帘，防飞蛾和飞蚁。外面星斗灼灼，星光下装点露台的那组古旧巴洛克雕像，看上去活像一小簇窃听者。芭芭拉第一眼看见那组雕像时吓了一跳。
-卡斯特站在空壁炉前，炉膛前立着一面织锦屏风。屋里三盏灯分设在小桌上，照亮了两位女士的脸和坐在高背椅里的堂马里奥。总督的脸只被照到一半，看不出岁月的细部。额上的细纹、须发中的灰缕都隐而不见；只有那利落的身形和高贵的头部轮廓凸显出来，而这些带着一股生气勃勃的青春。他嗓音里的新调子更加强了这一印象。
-“今晚您年轻了二十岁，阁下。”堂马里奥说。
-“我在重新开始生活，”回答是，“我中年过——也老过——现在我年轻了。”
-“人能重新开始生活么？”老人用他一丝不苟的英语问。“如今人人时兴这么讲，可我存疑。那从来不是我的命，因为我每跨入人生一个新阶段，都从上一阶段背来沉重的包袱。不过也许我一向懒惰——懒惰，还有点儿胆怯。”
-“我一直幸运，”卡斯特正色道，“因为命运本身已替我把要撇在身后的东西关在了门外。”
-“可那扇门关得严实么？”
-
-===Original===
-
-Will nothing creep through?”
-“It can be kept fast and well guarded. I do not mean that I must not atone for my blunders. God knows I have made many and I have much folly to expiate. Yet that too is part of my good fortune. I am in a position to mend what I have done wrongly.”
-The old man shook his head.
-“You are luckier than I. The blunders I have made were such as did not permit themselves to be atoned for. Witness my error in crossing the Vidas and the Cintra blood. I was warned by my father about the Cintra stock, which he said meant speed but no heart, and in the mares a lamentable barrenness. But I would not listen, and all my life I have paid the penalty.”
-“I am not a fatalist,” was the answer. “That is the blindest of superstitions. The spirit and mind of man are free to shape life if they are resolute enough and wise enough. A man is not the slave of his father’s actions, or of his own. Any error can be redeemed on this side of the grave.”
-Don Mario laughed. “I will not discourage your optimism, Excellency. It is a pleasant gift of youth. I who am old practise humility.”
-“I too would practise humility,” said Castor. “That is what I have learned in the Courts of the Morning. Before, I was arrogant and self-centred and friendless and inhuman. But up in that mountain eyrie I found a juster perspective.﻿ ﻿… Call it a revelation. I was granted a view of life from a great height, and many things, including myself, took different proportions. That I owe to you, Lady Roylance, and to your friends. If I were to die now, I should die happy, for I have become young again. You opened a door for me, and I have passed through it.”
-“You are certain that it is closed behind you?” Janet did not know what made her ask the question. The words seemed to come mechanically to her lips.
-“Closed and bolted and guarded.” There was both solemnity and exhilaration in his tone. Janet never forgot the picture he made in that moment, his head flung back, his eyes looking down under their heavy lids with a glow of something more than friendliness, his voice grave and vibrant and masterful. It challenged Fate, but in the challenge there was no vanity. She felt a sudden kindling of enthusiasm, a longing to follow this man who was born to lead his fellows.
-
-===Chinese===
-
-“就没有什么会从缝里爬进来么？”
-“可以关得严实，守得妥帖。我不是说我无须赎我的过错。天知道我犯过多少错，有多少荒唐事要抵偿。可那也是我好运的一部分。我如今有能力弥补我做错的事。”
-老人摇了摇头。
-“您比我幸运。我犯下的过错，是那种不容抵赎的。看看我把维达斯和辛特拉血统错配在一起的失误。我父亲警告过我辛特拉这一系，说这系马有速度没心性，母马又可怜地不产驹。可我不肯听，一辈子都在还这笔债。”
-“我不是宿命论者，”回答是，“那是最盲目的迷信。人的精神与心智，只要足够坚决、足够明智，尽可自由地塑造人生。人不是父亲的行为的奴隶，也不是自己行为的奴隶。任何过错都能在坟墓的这一侧赎清。”
-堂马里奥笑了。“我不愿扫您的兴，阁下。那是青春的可爱禀赋。我老了，修行的是谦卑。”
-“我也要修行谦卑，”卡斯特说，“这正是我在晨光之庭学到的。从前我傲慢、自我中心、没有朋友、不近人情。但在那山巅的巢穴里，我得到了一副更公正的透视。……不妨称之为一次启示。我被恩准从高处俯瞰人生，许多东西，包括我自己，都换了比例。这我得归功于您，罗伊兰斯夫人，还有您的朋友们。倘若此刻就死，我也会死得快乐，因为我又年轻了。你们为我打开了一扇门，我已从门里走了过去。”
-“您能肯定它在您身后已经关上了么？”珍妮特不知道是什么让她问出这句话。那话仿佛是自行机械地涌到她唇边的。
-“关上了，闩好了，有人把守。”他的声调里既有庄严又有振奋。珍妮特永远忘不了他那一刻的模样：头向后仰着，沉重的眼睑下目光低垂，灼灼有光，多于友谊；嗓音庄重、震颤而威严。那是在向命运挑战，而挑战里没有半点虚荣。她感到一阵骤然点燃的热忱，一种渴望，想追随这个生来要领袖群伦的人。
-
-===Original===
-
-The cold Olympian had disappeared, and Prometheus was in his place, Prometheus the pioneer of humanity, the bringer of gifts to men.
----
-In the pause which followed Janet alone caught Barbara’s whisper. “Turn your head slowly round﻿ ﻿… to the window.﻿ ﻿… Watch the group of statues. I saw them move﻿ ﻿… there are people there.”
-She obeyed. She saw the edge of the group, where Hercules was engaged with the Hydra, move ever so slightly. She saw, too, a dark blur close to the right of the window, which had not been there before. In an instant she divined the truth. This was Fate’s answer to the challenge. The Gobernador had shut the door on his past, but something had forced it ajar and slipped through.
-She heard Barbara speaking low and composedly. “They cannot see me. I am behind the light.﻿ ﻿… I will slip out.﻿ ﻿… Go on talking.”
-Janet’s heart seemed to stop, and then resumed its beating, so loudly that she felt that it must drown the ticking of the silver clock behind Castor’s head. In a voice so steady that it surprised her, she began to question Don Mario about the coloured print of Eclipse beside his chair. She was aware of a slight stirring in the shadows and knew that Barbara had left the room.
----
-Barbara found herself in a long corridor which had suddenly become very dark, and realised that the lamp in the hall beyond had been put out. Why? It was too early for the servants to have gone to bed. Someone must have entered the house, someone different from the group outside the window.
-It required all her courage to traverse the corridor and reach the hall. It was in black darkness, and she began to grope her way to the passage beyond, which led to the courtyard.﻿ ﻿… She stopped to listen. There seemed to be a sound coming from the courtyard﻿—servants, perhaps﻿—there were four men indoors, a butler, two footmen, and Don Mario’s valet. Outside by the corrals there were the grooms and the cattlemen, hardy peons who might be trusted to defend their master. She must get to them﻿—at any cost she must get to them. She stilled every other thought by clenching her teeth on that purpose.
-Presently she was at the foot of the main staircase, a broad shallow thing which led direct to the galleries of the upper floor. Here there was a faint glimmer of light, for the stars were shining through the staircase window.
-
-===Chinese===
-
-那冷若奥林波斯山神的他不见了，取而代之的是普罗米修斯——人类的先驱普罗米修斯，给凡人带来馈赠的人。
----
-在随后的静默里，只有珍妮特捕捉到芭芭拉的耳语。“把头慢慢地转过去……看窗户。……盯住那组雕像。我看见它们动了……那儿有人。”
-她照办了。她看见雕像群的边缘，赫拉克勒斯与九头蛇缠斗的那一角，极轻微地动了一下。她还看见窗子右侧贴近处多了一团黑影，方才还没有。一刹那间她猜到了真相。这是命运对挑战的回答。总督已把过去关在门外，可有东西把门撬开了一条缝，钻了进来。
-她听见芭芭拉低声而镇定地说话。“他们看不见我。我在灯后。……我溜出去。……你们只管说话。”
-珍妮特的心仿佛停了跳，随即又跳起来，咚咚响得她觉得准会盖过卡斯特脑后那座银钟的滴答。她用一种连自己都吃惊的平稳嗓音，开始向堂马里奥打听他座椅旁那幅“日蚀”的彩色版画。她觉察到阴影里极轻的一动，知道芭芭拉已离开了房间。
----
-芭芭拉发现自己置身于一条骤然变得漆黑的长廊，并意识到外面前厅的灯已被人熄了。为什么？这时候仆人还远没到睡觉的钟点。一定有人进了宅子，另一拨人，不是窗外那伙。
-穿过长廊走到前厅，需要她拿出全部勇气。前厅一团漆黑，她开始摸索着走向通往院子的那条过道。……她停下细听。院子里似乎有动静——也许是仆人——屋里有四个男人：一个管家，两个男仆，还有堂马里奥的贴身男仆。外面畜栏那边有马夫和牧牛人，都是剽悍的雇工，信得过，肯替主人拼命。她必须到他们那儿去——不惜一切代价也必须到他们那儿去。她把牙齿咬在这个念头上，压下其余一切念头。
-不多时她到了大楼梯脚下。那是一道宽而浅的楼梯，直通上层各楼的回廊。这里透着一线微光，因为星光正从楼梯间的窗子照进来。
-
-===Original===
-
-Her eyes were on it when she stumbled over something which lay sprawled across the bottom step.
-She bit hard into her lips and stood shivering. It was a man’s body. She bent, and even in the dim light she saw by the uniform that it was one of the house-servants. He was dead. Her hands, as they touched his shoulder, felt something warm and sticky.
-At the same moment sounds, stealthy sounds, reached her ear from the direction of the courtyard. The murderers were there, and that way there was no escape. Scarcely knowing what she did, she stepped over the body and ran up the staircase. She had a blind idea of getting to her own room, as if there she would find sanctuary.
-She sped like a hare along the top gallery, and reached her room. At the door she stopped to listen. All seemed quiet on the upper floor. Inside the door there was the same faint sheen of starlight. Barbara sat down on her bed, and struggled against the terrible lassitude which weakened her limbs and dulled her brain.
-She forced herself to think. She did not trouble to guess who the enemies were﻿—it was enough for her that they had come for murder. The little party in the room below were unarmed, and one was a girl and another an old man. She must act﻿—at once﻿—rouse the peons﻿—destroy the ruffians outside on the lawn before they had time to shoot. It was the only way, and she tottered to the window.
-The room was at the other side of the house from the garden, and the window looked down on some outhouses and part of a little enclosed court. The peons lived beyond the big orchard where the corrals began. She must get to them, and almost before she knew she found herself on the veranda. There was a drop of a few feet to a roof whence she might reach the courtyard.﻿ ﻿… But the courtyard might be a cul-de-sac. It must be, for the enemy would guard all the approaches.
-She dropped on to the roof of a shed. The courtyard was empty, but she thought she heard a sound from the gate which led to the stableyard. That was on her left; on her right were other roofs and then a grove of trees; in front a wall ran straight to the edge of the orchard. This last must be her road, and she started climbing along the top of the adobe wall, which was plentifully studded with sharp tiles.
-The pain of the traverse seemed to restore her balance.
-
-===Chinese===
-
-她的眼睛正望着那光，脚下却绊在一样东西上——那东西横摊在最底一级台阶上。
-她狠狠咬住嘴唇，站着直发抖。那是一个男人的身体。她俯下身，即便在昏暗的光里，也从制服认出那是宅内仆人中的一个。他死了。她的手碰到他的肩头时，摸到了温热黏腻的东西。
-就在同一刻，一阵鬼祟的声响从院子的方向传入她耳中。凶手们在那边，那条路出不去了。她几乎不知道自己在做什么，跨过那具尸体，跑上了楼梯。她有个盲目的念头，要回到自己的房间去，仿佛在那里能找到庇护。
-她野兔似的沿着楼上回廊飞奔，到了自己房门口。她在门口停下细听。楼上似乎一切安静。门内同样泛着微弱的星光。芭芭拉在床沿坐下，同那股压垮四肢、麻痹头脑的可怕倦怠搏斗。
-她强迫自己思考。她不必费神去猜敌人是谁——他们来的是凶杀，这对她已足够。楼下房里那一小圈人手无寸铁，其中一个还是姑娘，一个是老人。她必须行动——立刻——唤起雇工——趁草坪上那伙恶徒还没来得及开枪，先结果了他们。这是唯一的办法。她摇摇晃晃走向窗边。
-她的房间在宅子背园子的一侧，窗子俯瞰着几间杂屋和一方小天井的一部分。雇工们住在大果园之外、畜栏起首的地方。她必须到他们那儿去，几乎不等她自己明白过来，她已发现自己在游廊上了。往下几英尺是一处屋面，从那儿她可以下到天井。……可天井也许是条死路。一定是，因为敌人会守住所有通道。
-她跳落到一间棚屋的顶上。天井空着，但她似乎听见通马厩院的那扇门有动静。那在她左边；右边是另外几片屋顶，再过去一丛树木；正前方一堵墙笔直延到果园边上。这最后一条必是她的路，于是她开始沿着土坯墙的墙顶爬，墙头上密密地嵌满尖利的瓦片。
-这一路攀爬的疼痛似乎反倒让她回稳了心神。
-
-===Original===
-
-She felt her gown tearing, and her stockings in shreds, and her knees and wrists ached. In her haste she had no time to pick her way, but when the wall suddenly broadened she scrambled to her feet, and the last stage she almost ran.
-Now she was at the transverse wall which bounded the orchard. She remembered that the place was walled all round, and that once inside it might be hard to get out. So she still kept to the wall, which continued to be of a fair breadth, and endeavoured to circuit the orchard so as to reach the corrals. But this took her at right angles to her former course, and brought her back again to the edge of the first courtyard.
-Suddenly she flung herself flat. There were men in the courtyard. Two men came at a run from the direction of the house. There must be a backdoor there which she had forgotten. The door into the stableyard opened, but they did not pass through. They seemed to be listening. Had they caught sight of her? She lay in a cold terror for several minutes, till she dared to raise her head again. They were gone, and the door into the stableyard was shut.
-Barbara did not venture to rise again, but crawled for the rest of the road.﻿ ﻿… Presently she was looking into open ground, the ribbon of rough pasture between the orchard and the alfalfa fields.﻿ ﻿… Her sense of direction had become a little confused, but she thought that the peons’ quarters were to her right beyond the orchard.
-She dropped off the wall. It was higher than she had thought, and she felt her ankle wrenched. Then she began to run, keeping in the shadow of the orchard wall. The need for haste was urgent, but her legs seemed to have no power and the pain of her ankle sickened her. Also her heart kept hammering so fast that it choked her breathing.
-Now she was at the angle of the orchard wall, but there were no peons’ quarters before her﻿—only the savannah, with the alfalfa lands on the left, and the rails of a paddock on her right.﻿ ﻿… She turned blindly to the right﻿ ﻿… ran a few steps﻿ ﻿… changed her mind﻿ ﻿… and suddenly found herself almost ridden down by a mounted man.
-The face she saw had the pallor of a Conquistador. She had blundered into the enemy. The man had just avoided her, and was now in difficulties with his beast. A second horseman had leaped to the ground at the sight of her, and it was into his arms that she staggered.
-
-===Chinese===
-
-她觉出裙子在撕裂，长袜成了破条，膝盖和手腕都在疼。慌忙中她无暇择路，待墙头忽然放宽，她手脚并用爬起来，最后一段几乎是跑着过去的。
-现在她到了横隔果园的那道界墙跟前。她记得这园子四面围墙，一旦进去恐怕难出来。于是她仍旧贴着墙走，墙顶还算宽绰，她试图绕果园兜一圈，好到畜栏那边去。可这一来她与原先的走向成了直角，又把她带回到第一个天井的边上。
-她猛地扑倒。天井里有人。两个男人从宅子的方向跑来。那边一定有一扇她忘了的后门。通马厩院的门开了，两人却没有进去。他们似乎在听。他们瞧见她了么？她带着一身冰冷的恐惧趴了好几分钟，才敢再抬头。他们走了，马厩院的门关上了。
-芭芭拉不敢再起身，余下的路都是爬过去的。……不多时她望见一片开阔地，果园与苜蓿田之间那条粗草牧地的长带。……她的方向感有点乱了，但她想，雇工的住处在她右手边、果园之外。
-她翻下墙。墙比她想的要高，她觉出脚踝崴了。随后她开始跑，贴着果园墙的影子跑。急需火速，可她的两条腿仿佛没了力气，脚踝疼得她发呕。她的心也一直擂个不停，快得堵住了呼吸。
-现在她到了果园墙的转角，眼前却没有雇工的住房——只有草原，左边是苜蓿地，右边是一道马栏的栏木。……她盲目地朝右转……跑了几步……又改了主意……忽然发现自己险些被一个骑马的人踏翻在地。
-她看见的那张脸，带着征服者般的苍白。她一头撞进了敌人手里。那人堪堪避开她，正被胯下的牲口搞得狼狈。第二个骑手一见她便翻身下马，她踉跄着，正跌进他的怀里。
-
-===Original===
-
-To her amazement she heard her name spoken, and looked up into Sandy’s face.
-She clung to him, while she stammered her story.
-“Murder,” he said quietly. “And they are desperate men with no care for their own lives.﻿ ﻿… Timmy, it’s the mercy of God that sent you with us. You’re our only hope. You’ve got to get into the house.”
----
-Janet realised that the great crisis of her life had come.﻿ ﻿… Don Mario expounded in his hoarse old voice the merits of the Eclipse print﻿—it was from the Sartorius picture which he preferred to the better known Stubbs﻿—he had picked it up in St. James’s Street in ’98﻿—no, it must have been ’96, when he was in England for the Fitzgibbon sale.﻿ ﻿… And all the time her eyes were on Castor, who still stood before the fireplace. He lit a cigarette and the match made a spurt of light before his face.
-Janet did not dare to look towards the window.﻿ ﻿… The only hope was to keep still. Perhaps the cat would linger over the watching of the mouse. Barbara would now be alarming the house-servants; they would get at the arms, which were all in the gun-room; probably they would first get in touch with the outdoor peons. That would all take time, and meantime they must let the murderers savour their revenge at ease. For she had no doubt of the meaning of it all. The Conquistadors and the Bodyguard could have no thought but vengeance; ruin and death lay before them, and they had nothing more to hope or fear.﻿ ﻿… She wished the clock did not tick so loudly.
-Suddenly Castor turned towards the window. Her eyes were on him, and she saw his face go grim. At the same moment there came a sound, which she knew was the rending of the gauze curtain. Now at last she turned her head, and Don Mario craned his from the depth of his chair. Outside in the starlight, close up to the sill, were half a dozen men, each with a pistol held to cover the inmates of the room. She saw what she had expected﻿—the rabbit teeth and the weasel face of Judson, Radin with his high cheekbones and his scar, Suvorin’s parched skin and albino hair, Laschallas’s thick eyebrows. It was as if a wave of corruption had flowed out of the night, and hung, ready to break, at the window.
-One man had entered the room and stood beside Don Mario’s chair. She recognised Romanes. But it was a different figure from the trim cavalryman whom she had last seen in the Tronos del Rey.
-
-===Chinese===
-
-令她惊愕的是，她听见有人唤她的名字，抬头正对着桑迪的脸。
-她紧紧抓住他，结结巴巴地把事情说了一遍。
-“凶杀，”他平静地说，“而且他们是一伙亡命徒，连自己的性命都不顾。……蒂米，是上帝的仁慈把你派到我们这伙人里来的。你是我们唯一的指望。你必须进宅子里去。”
----
-珍妮特明白，她一生最大的危机到了。……堂马里奥用他沙哑的老嗓音讲述着那幅“日蚀”版画的妙处——它出自萨托里斯的原画，比起更有名的斯塔布斯，他更爱萨托里斯那张——那是他九八年在圣詹姆斯街淘来的——不对，准是九六年，他来英国参加菲茨吉本拍卖会那年。……而她的眼睛一直盯着卡斯特，他还站在壁炉前。他点起一支烟，火柴在他脸前迸出一簇光。
-珍妮特不敢朝窗户看。……唯一的指望是保持不动。兴许猫会慢条斯理地看住这只老鼠。芭芭拉这会儿该已惊动了宅内仆人；他们会去取枪，枪全在枪房里；多半他们会先去联络外面的雇工。这些都要时间，而这段时间里，只得听凭凶手们从容咂摸他们的复仇滋味。因为这一切意味着什么，她毫不怀疑。征服者和卫队心里不会有别的念头，只有复仇；毁灭与死亡就在眼前，他们再没有可盼的，也没有可怕的了。……她只盼那座钟别走得这么响。
-忽然卡斯特转身朝向窗户。她的眼睛正望着他，看见他的脸沉了下来。同一刻传来一声响，她听得出那是纱帘被撕开。到这时她终于转过头去，堂马里奥也从座椅深处探出头来。外面星光里，紧贴窗台站着半打男人，人人一支手枪，指着屋里的人。她看见了她料想中的一切——贾德森的兔牙和黄鼠狼脸，高颧骨带疤的拉丁，苏沃林那张羊皮纸似的脸和白化病人似的头发，拉斯查拉斯的浓眉。仿佛一股腐朽的浊浪从夜色里涌了出来，悬在窗口，眼看就要砸下来。
-有一个人已经进了屋，站在堂马里奥的座椅旁。她认出是罗马内斯。可这已不是她上次在特罗诺斯-德尔雷山里见到的那个整洁的骑兵了。
-
-===Original===
-
-The lamp on the table at his left showed him clearly, and it seemed as if some screw had been removed which had dislocated the whole fabric of his being. He was unshaven and dirty, his clothes were ragged, and there was a long blue weal on his forehead. She saw the lean, knotted neck, the oddly-shaped skull, the pale, sneering face, as if the soul had wholly mastered the body, and transformed it to an exact reflex. But the eyes, which had once been dull and expressionless, now danced and glowed with a crazy brilliance.
-“Good evening, sir,” he said, and his voice, once so passionless, had an odd lilt in it, like a parson who intones a litany. “Ah, it is the old horse-breeder, Sanfuentes!﻿ ﻿… And you, madame! I have been longing to meet you again, for the last time you left in rather a hurry.” But he looked not at Janet or Don Mario, but steadily, devouringly, at the Gobernador.
-Janet sat very still in her chair, a yard from each. Castor had moved his head and she saw the clock. It must be ten minutes since Barbara had slipped out. She kept her gaze rigidly on its minute-hand, as if by some mental concentration she could hasten its circuit, for she had a notion that if the end did not come for another ten minutes there was hope.
-“Good evening,” she heard Castor say. “You’ve an odd way of announcing yourself. You look a little off-colour. Would you like some food?”
-The other did not reply. He was smiling, but so close were his lips to his teeth that it looked like a snarl.
-“A cigarette anyhow.” Castor was about to feel for his case in his pocket, when a pistol barrel confronted him.
-“Stay still,” said Romanes. “Not a movement. You will stand quite rigid, please, while I say what I have to say.”
-“Right!” was the answer. “You used to have better manners, Romanes. Let me hear what you want to say. You have come, I suppose, to ask for terms.”
-The coolness of the Gobernador’s tone seemed to move the other to fresh mirth.
-“Terms!” he cried. “Oh, yes, we ask for terms. A free pardon, of course, and our passage paid to Europe, and five hundred apiece on which to begin a new life. Terms!” and his voice rose almost to a shriek. “Do you not know that there are no terms on God’s earth you could offer us?”
-“There is nothing I intend to offer you,” was the answer.
-“No. You are wise. I never underestimated your brains.﻿ ﻿…
-
-===Chinese===
-
-他左侧桌上的灯把他照得清清楚楚，仿佛有颗什么螺丝被卸了下来，把他整个人的构造都弄脱了榫。他没刮脸，一身污垢，衣衫褴褛，额头上横着一道长长的青痕。她看见那精瘦多节的脖颈，那形状古怪的头颅，那张苍白讥诮的脸——仿佛灵魂已彻底制伏了肉体，把肉体改造成自己分毫不差的映像。可那双曾经迟钝无光的眼睛，此刻灼灼闪动，燃着疯狂的光。
-“晚上好，先生，”他说，那曾经毫无起伏的嗓音里带着一种古怪的咏叹，像牧师在诵经。“啊，是老马贩子桑富恩特斯！……还有您，夫人！我一直盼着再见到您呢，上回您走得未免仓促。”可他的眼睛并不看珍妮特或堂马里奥，而是死死地、贪婪地盯着总督。
-珍妮特端坐椅中一动不动，离两人各有一码。卡斯特动了一下头，她看见了那座钟。芭芭拉溜出去到现在，准有十分钟了。她把目光死死钉在分针上，仿佛凭着某种精神的高度集中就能催它快走完一圈，因为她有个念头：只要结局再过十分钟不降临，就还有希望。
-“晚上好，”她听见卡斯特说，“你通报自己的方式可真别致。你脸色有点不济。要不要来点吃的？”
-对方不答。他在笑，可嘴唇贴牙齿贴得那样紧，笑竟像一声狞笑。
-“那好歹抽支烟。”卡斯特正要往口袋里摸烟盒，一管枪口顶住了他。
-“不许动，”罗马内斯说，“一下也不许动。请站得笔直，一动不动，听我把话说完。”
-“行！”回答是，“你从前可比现在懂规矩，罗马内斯。我倒要听听你想说什么。我想，你是来谈条件的吧。”
-总督声调里的镇定，似乎又惹得对方一阵新的狂笑。
-“条件！”他喊道，“哦，是啊，我们要谈条件。当然是无条件赦免，再给垫付去欧洲的船票，每人五百，好开始新生活。条件！”他的嗓门几乎拔成了尖啸。“你不知道么，普天之下，你根本拿不出什么条件来给我们？”
-“我本来什么也不打算给。”回答是。
-“不错。你精明。我从没低估过你的脑子。……
-
-===Original===
-
-You have used us, and I think we have given you good service.﻿ ﻿… Now you have changed your plans, and would fling us on the scrapheap. You have different ambitions now, and your old tools are no longer required. But the tools may have something to say to that.”
-“True. I am inclined to agree with you. I am not the man to shirk my responsibility.” Castor’s eyes had made the circuit of the room. He saw the ravening faces at the window, old Don Mario huddled in his chair, Janet below him white-lipped and tense. He saw something else﻿—a new figure which had slipped in by the door, and which he recognised as Lariarty. He saw him before Romanes did, and it was the almost imperceptible start which he gave that caused the other to cast a swift glance to his left.
-Romanes smiled as he observed the newcomer. “Just in time,” he said. “I wondered if you would bring it off. We are going to be offered terms after all. Our old chief says he admits his responsibility.”
-Lariarty’s sick, drawn face made no response, but he moved nearer Romanes, till their elbows almost touched. His hands were empty, but there was a bulge in his side pocket.
-“Terms!” Romanes cried again. “You have broken our world in bits, and you speak of recognising your responsibility! You have played with souls, and you are going to find that it is an awkward game. We are dying﻿—dying. *Morituri te salutamus.* And the way we salute you is to take you with us. There will be no Castor, the regenerator of Olifa, for little boys to read about in their history books. For in about two minutes Castor will be dead.”
-The man on the hearthrug flung back his head.
-“When we worked together, Romanes,” he said, “you did not make full use of your opportunities. You cannot know much about me if you think that I can be frightened by threats of death. I am afraid of many things, but not of that.﻿ ﻿… You seem to hold a strong hand. Take me away with you﻿—anywhere﻿—away from this house. Then, if you are determined on it, put a pistol bullet through my head, or put me against a wall for the rest of your gang to have a share in the pleasure of killing me. I accept what Fate sends﻿—I have always accepted it. But why should you bring an old man and a girl into this unpleasant business?”
-Romanes thrust his face close to the other’s, and to Janet it seemed that it was now the mask of madness.
-
-===Chinese===
-
-“你利用了我们，而我想，我们替你当差当得不坏。……如今你改了计划，要把我们扔上废铁堆。你如今另有抱负，旧工具用不着了。可工具们对这件事，或许也有话要说。”
-“没错。我倾向于同意你。我不是推卸责任的人。”卡斯特的眼睛在屋里扫了一圈。他看见窗口那些饿狼般的脸，看见老堂马里奥缩在椅中，看见他脚边嘴唇煞白、浑身绷紧的珍妮特。他还看见了别的——一个新身影从门边溜了进来，他认出是拉里亚蒂。他比罗马内斯先看见，而正是他那几乎觉察不出的一怔，引得对方朝左侧飞快地瞥了一眼。
-罗马内斯看见新来的人，笑了。“来得正好，”他说，“我还嘀咕你办不办得成呢。我们到底要拿到条件了。咱们老首领说他认账。”
-拉里亚蒂那张病恹恹、紧绷绷的脸毫无回应，但他朝罗马内斯挪近了些，两人的胳膊肘几乎相碰。他两手空空，可侧口袋里鼓着一团。
-“条件！”罗马内斯又喊起来，“你把我们的世界砸了个粉碎，倒讲什么认下你的责任！你玩弄过人的灵魂，你会发现这游戏不好收场。我们在死——死着呢。Morituri te salutamus，赴死者向你致敬。而我们致敬的法子，就是拉你同路。不会再有什么奥利法的革新者卡斯特，供小娃娃在历史课本里念到了。因为大约两分钟之后，卡斯特就要死了。”
-炉前地毯上的那人仰起了头。
-“我们共事的时候，罗马内斯，”他说，“你没有把你的机会用足。你若以为拿死亡能吓住我，那你对我了解得太少。我怕的东西多得很，可不怕这个。……你手里似乎攥着好牌。带我走——去哪儿都行——离开这座宅子。然后，你若拿定了主意，就一枪打穿我的脑袋，或者把我靠墙立着，让你那伙余党也分一份杀我的乐趣。命运送来什么，我就受什么——我一向如此。可你何苦把一位老先生和一位姑娘，也拖进这桩不痛快的事里来？”
-罗马内斯把脸逼到对方眼前，在珍妮特看来，那已是一张疯狂的假面。
-
-===Original===
-
-She had forgotten about the slow minute-hand of the clock, for with Lariarty’s coming﻿—and coming through the door﻿—she had realised that all hope was gone. But in that moment she did not think of her own danger. What held her gaze was Castor, who seemed to have risen to a strange nobility. There was not a tremor in his face, not a shadow of hesitation in his grave eyes. It was man towering above the beast, humanity triumphing even in its overthrow.﻿ ﻿… These broken things before him were in part his handiwork. They were the world he had left﻿—but he had left it. Yes, whatever happened, he had left it.﻿ ﻿…
-“Not so,” Romanes was saying. “We are not civilised executioners. We are damned and dying, and our vengeance is the vengeance of the damned. The women go with you﻿—there was another here who must be found. And the old horse-coping fool.﻿ ﻿… After that we will find Rosas﻿ ﻿… and Clanroyden, curse him﻿ ﻿… and﻿ ﻿…”
-It was then that Don Mario struck. He had been quietly reaching with his right hand for a loaded riding-whip which was on the rack on the wall beside his chair. Its handle had a heavy metal knob, and, without rising in his seat, he swung it with surprising agility at Romanes’s head. But the eyes of age are not those of youth and he missed his aim. The handle only grazed Romanes’s shoulder, glanced off, hit the lamp on the table behind him, and sent it crashing to the ground.
-Romanes half turned to his assailant, and as he moved Lariarty leaped on him. As he leaped he cried in a strange, stifled voice the single word “Pecos,” the signal which he had agreed upon with Sandy. If he could deal with the tiger within, it was for Sandy to frustrate the wolves without.
-But Don Mario’s unexpected attack had deranged the plan. Lariarty should have trusted to his pistol; instead, he yielded to that ancient instinct which urges a man to grapple with an enemy who is suddenly unbalanced. The signal which he should have shouted was muffled by his haste, and the watchers at the window were given a moment to act before Sandy could strike. When “Pecos” rang out a second time with a desperate shrillness it was too late.
-For Romanes, even in his madness, had judged the situation right. He could make certain of at least part of his vengeance. Castor, too, was upon him, but his right hand was free, and he shot him at close quarters in the neck.
-
-===Chinese===
-
-她早忘了钟上那爬也似的分针，因为拉里亚蒂一来——而且是从门里进来——她便明白一切希望都完了。可在那一刻，她想的不属于自己的危险。攫住她目光的是卡斯特，他仿佛升入了一种奇异的高贵。脸上没有一丝震颤，深沉的眼睛里没有一毫犹疑。那是人高踞于兽之上，是人性即便在倾覆之中也在奏凯。……他面前这些残破的东西，有一部分正是他的手笔。它们是他撇下的世界——可他确实撇下了它。是的，无论发生什么，他撇下了它。……
-“不是这样，”罗马内斯正说着，“我们不是文明的刽子手。我们是下了地狱、正在死的人，我们的复仇是被诅咒者的复仇。女人们随你们一起去——这里本来还有一个，得找出来。还有那个贩马的老傻瓜。……收拾完你们，我们再去找罗萨斯……找克兰罗伊登，咒他……还有……”
-就在那时，堂马里奥出手了。他一直在悄悄用右手去够挂在座椅旁墙上的鞭架里那支灌了铅的马鞭。鞭柄有个沉甸甸的金属箍头，他身子不离座位，抡起鞭子便向罗马内斯的头挥去，敏捷得惊人。可老年人的眼睛不是年轻人的眼睛，他失了准头。柄只在罗马内斯肩上擦了一下，滑开去，打在他身后桌上的灯上，把灯砸翻在地。
-罗马内斯半转过身来对付袭击他的人，就在他一动之际，拉里亚蒂扑了上去。扑上去的同时，他用一种古怪而憋闷的嗓音喊出一个词：“佩科斯。”那是他与桑迪约定的暗号。他若能制住屋里的虎，外面的狼就归桑迪去收拾。
-可堂马里奥这记意外的突袭搅乱了全局。拉里亚蒂本该信他的手枪；他却顺从了那股古老的本能——人见了骤然失措的敌人，总忍不住要扑上去扭打。他本该喊出的暗号，因了仓促闷在了喉咙里，窗口那些盯梢的便多得了片刻工夫动手，桑迪来不及发难。等“佩科斯”第二次响起，带着孤注一掷的尖厉，已经太迟了。
-因为罗马内斯即便疯着，也把局势掂量得分毫不差。他至少能稳拿他那份复仇的一部分。卡斯特也扑到了他身上，可他的右手腾着，他抵近开枪，打中了他的颈子。
-
-===Original===
-
-The Gobernador fell forward on the sitting Janet, and in the same instant shots were fired from the window. They may have been meant for Castor, but they found other quarries. Lariarty dropped with a bullet in his brain, and Romanes clutched at space, gasped, and fell beside him.
-Janet, struggling to rise, with the shots still like whiplashes in her ear, heard a second burst of fire. It came from outside the window, and she knew it for rifles. Then there seemed to be a great quiet, and the world disappeared for her﻿—everything except a dying man whom she had laid in her chair.﻿ ﻿…
-He was beyond speech, and his eyes were vacant and innocent like a child’s. She pressed her face to his and kissed him on the lips.﻿ ﻿… A fresh lamp seemed to have been lit behind her, and by its aid she saw the glazing eyes wake for a second, and through them the soul struggle to send a last message. There was peace in the face.﻿ ﻿…
----
-When Archie arrived ten minutes later his first demand was for Janet. Sandy drew him gently up to the ragged gauze curtain.
-“She is safe﻿—by a miracle,” he said. “But Castor is dead﻿—he died in her arms. Don’t disturb her yet, Archie. A woman can only love one man truly, but many men may love her.﻿ ﻿… Janet was the only love of Castor’s life. He died happy with her kiss on his cheek.﻿ ﻿… Let her stay a little longer beside him.”
-
-===Chinese===
-
-总督向前倒下，压在端坐的珍妮特身上，同一瞬间，窗外开了枪。那些子弹或许本是要打卡斯特的，却寻着了别的猎物。拉里亚蒂脑门上着了一弹，倒了下去；罗马内斯两手朝空里抓了一把，喘了口气，倒在他身旁。
-珍妮特挣扎着要起身，枪声还像鞭子一样抽在耳中，她又听见一阵枪响。那来自窗外，她听得出是步枪。随后仿佛是极大的寂静，世界从她眼前消失了——一切都消失了，除了那个被她安放在自己座椅里的垂死的人。……
-他已说不出话来，眼睛空茫而天真，像孩子的眼睛。她把自己的脸贴上他的脸，吻在他的唇上。……她身后仿佛新点亮了一盏灯，借着那灯光，她看见那双正在失神的眼睛醒转了一瞬，透过它们，灵魂挣扎着要送出最后的信息。那张脸上一片安宁。……
----
-十分钟后阿奇赶到时，他头一件事就是要见珍妮特。桑迪轻轻把他拉到撕破的纱帘前。
-“她平安——凭着一场奇迹，”他说，“可卡斯特死了——死在她怀里。先别去搅扰她，阿奇。一个女人真正能爱的男人只有一个，可爱她的男人可以有许多。……珍妮特是卡斯特此生唯一的爱。他死得幸福，颊上还带着她的吻。……让她在他身边再陪一会儿吧。”
-
 ### V / 五
 ===Original===
 
@@ -4433,101 +7148,244 @@ But when a quarter of an hour later Archie and Blenkiron were roused by the news
 “就没有一架飞机么？”他喊道，“咱们得从天上走，走公路他们要抢在咱们前头。”
 可是一刻钟后，阿奇和布伦基伦被这消息惊起、雷厉风行地动起来时，却发现奥利法城内外找不到一架飞机。又查明，奥利法与维罗之间的电线已遭破坏。连阿尔科塔枢纽也联系不上了。
 
+### IX / 九
 ===Original===
 
-Dedication
-
-to
-
-Ferris Greenslet
-
-of
-
-Ipswich, Massachusetts
-
-> The trout that haunts the Beaverkill
-
-Will flick the same sarcastic tail,
-
-When badly struck, as him my skill
-
-Would vainly lure from Tweed or Kale.
-> The same old tremor of the Spring
-
-Assails the heart of you and me;
-
-Nor does the reel less blithely ring
-
-By Willowemoc than by Dee.
-> As bright the Ammonoosuc streams
-
-Dance through their silent scented woods
-
-As those which fill my waking dreams
-
-In Hebridean solitudes.
-> Your land, old friend, is one with mine,
-
-Whate’er may hap from time or tide,
-
-While, with St. Izaak the Divine,
-
-We worship at the waterside.
+That day the life at Veiro had returned to something of its ancient serenity. Castor, indeed, was kept busy with constant telephone calls from the city, and on four occasions messengers came to him by car. But otherwise there was no sign that the place was any kind of headquarters. No garrison was in the house, and no sentries were at the gates, for considerable armies lay between it and the city on one side, and Pecos and the road to the Gran Seco on the other.
+Don Mario pottered about the stables and the garden and had a long siesta in the darkened library. Janet also slept, for the strain of the past weeks had fatigued her more than she knew. Barbara wrote letters and went riding in the first cool of the evening. In the dim, musty-smelling rooms, in the sunny courtyard, in the garden where the lawns were beginning to brown under the summer heats, there was an air of calm after storm, of a general relaxing. The feeling was in the atmosphere, but with Janet it was less a positive satisfaction than a mere rest from anxiety. She understood now that she and Barbara had been living for a long time on the extreme edge of their nerves. The news that victory had been won brought relief rather than triumph. She had not yet adjusted her world to meet it; she was simply aware that her mind could leave the weary treadmill and be still.
+But at dinner she realised that a change was coming over her mood. She felt lighthearted again, and had begun to look into the future. Barbara seemed to have suffered the same change, for she had been singing as she dressed. Don Mario was in his usual placid humour, but Castor was in tune with her new temper. His work for the day was finished; he had bathed and got himself into dress-clothes, for some of his kit had been sent out that morning from the city; and now he relaxed into something very like high spirits. Janet had never witnessed this new mood of his, and she found it delightful. Before he had always retained the manner of one in command, one a little apart, for whom friendliness involved a slight descent and unbending. But now he had dropped without effort to the level of ordinary folk, he laughed without constraint, his eyes had a frank companionship.
+At dinner he talked to Don Mario of past days in Olifa. He even spoke of his Campanillo grandmother.
 
 ===Chinese===
 
-献词
+那一天，维罗的生活恢复了几分往日的宁静。卡斯特固然忙个不停——城里电话不断，还有四拨人开车送信来。但除此之外，这里看不出半点指挥部的样子。宅子里没有驻军，大门口没有岗哨，因为它一侧与城之间隔着可观的兵力，另一侧通往佩科斯和大旱原的路上也是如此。
+堂马里奥在马厩和园子里转悠了一阵，又在遮暗的图书室里睡了长长的午觉。珍妮特也睡了，几周来的紧张把她折磨得比自己知道的还要疲惫。芭芭拉写了几封信，趁傍晚初凉骑马出去。在幽暗而有霉味的房间里，在阳光灿烂的院子里，在夏日炎威下草坪开始泛黄的园子里，处处是一种暴风雨后的安宁，一种普遍的松弛。这种感觉弥漫在空气中，但对珍妮特来说，与其说是实在的满足，不如说只是从焦虑中得了歇息。她如今才明白，她和芭芭拉长久以来都活在神经的极限边缘。胜利的消息带来的与其说是狂喜，不如说是解脱。她还没把自己的世界调整过来去适应它；她只是意识到，她的心可以离开那令人疲乏的踏车，安静下来了。
+但吃晚饭时她察觉自己的心境正在起变化。她又觉得轻松了，开始向前看了。芭芭拉似乎也经历着同样的变化，因为她换衣服时一直在唱歌。堂马里奥还是平日那副平和的神气，而卡斯特正与她这番新心绪合拍。他一天的事已经办完，洗了澡，换上了礼服——他的一部分行装那天早上从城里送到了——这会儿他松快下来，简直称得上兴致勃勃。珍妮特从未见过他这种新气象，只觉得喜欢。从前他总保持着统帅的派头，多少超然物外，友好对他而言是一种小小的屈尊和俯就。可现在他毫不费力地落回凡人的水准，笑得毫无拘束，眼睛里有坦率的伙伴之情。
+晚饭时他和堂马里奥聊起从前在奥利法的日子。他甚至说起了他那位坎帕尼约血统的祖母。
 
-献给
-
-马萨诸塞州伊普斯威奇的
-
-费里斯·格林斯利特
-
-> 栖在比弗基尔溪的鳟鱼
-
-被人失手一击时甩起的那条讥诮的尾
-
-同我枉费钓技也难从特威德河
-
-或凯尔河里诱出的那家伙，一模一样
-
-> 春天那同一种古老的震颤
-
-照样袭上你我二人的心头
-
-渔轮在威洛莫克溪畔响得欢畅
-
-不亚于在迪伊河畔的时候
-
-> 阿莫努苏克河的条条溪流
-
-穿过幽静芬芳的树林舞蹈，波光一样明丽
-
-正如那充盈我白日梦寐的流水
-
-在赫布里底荒岛的寂寥里
-
-> 你的乡土，老友，与我的连成一体
-
-任凭时运与潮汐如何更改
-
-只消同神圣的圣艾萨克一起
-
-我们便在水边礼拜
-
-## Endnotes / 尾注
 ===Original===
 
-1. See the map of the Republic of Olifa. ↩︎
-2. See the map of the Gran Seco Railway. ↩︎
-3. See the map of the Eastern Passes. ↩︎
+The old man presently passed from his stilted English into Spanish, which Janet could not easily follow, but it was clear that he was pleased by Castor’s questions and was expanding happily on some matter very dear to his heart. Once again Janet saw in the two faces that which she had noted weeks before at Charcillo in the faces of Luis and his young caballeros﻿—something innocently apostolic, the ardour of men in the grip of an idea. She looked across the table at Barbara, who wore pale pink roses on the breast of her black gown. Barbara had spoken little, but there was a pleasant content in her dark eyes﻿—and now, as she caught Janet’s glance and followed it to Castor’s ardent face, there was also a flicker of amusement.
+They drank their coffee in Don Mario’s own room, among the spurs and whips and sporting pictures. The French windows were open wide, for the night was warm, but a fine-meshed curtain of gauze hung over them to keep out moths and flying ants. Without the stars burned fiercely, and in their light an ancient baroque group, which adorned the terrace, had the appearance of a knot of eavesdroppers. Barbara had started at her first sight of the statuary.
+Castor stood before the empty fireplace which had been filled with a tapestry screen. There were three lamps in the room set on little tables, which illumined the heads of the two women and of Don Mario in his high-backed chair. The face of the Gobernador, being only partially lit, revealed none of the lesser details of age. The fine lines on the forehead, the streaks of grey in beard and hair were unseen; only the trim figure and the noble contour of the head stood out, and these had an air of vital youth. The impression was strengthened by the new note in his voice.
+“You are twenty years younger tonight, Excellency,” said Don Mario.
+“I am beginning life again,” was the answer. “I have been middle-aged﻿—I have been old﻿—and now I am young.”
+“Can one begin life anew?” the old man asked in his precise English. “It is the fashion for people to talk so, but I wonder. It has never been my fate, for I have carried into each new stage of my life heavy burdens from the last stages. But perhaps I was always lazy﻿—lazy and a little timid.”
+“I have been fortunate,” said Castor gravely, “for Fate itself has shut the door on that which I would leave behind.”
+“But is the door fast?
 
 ===Chinese===
 
-1. 见奥利法共和国地图。 ↩︎
-2. 见大旱原铁路地图。 ↩︎
-3. 见东部山口地图。 ↩︎
+老人说着说着便从字斟句酌的英语换成西班牙语，珍妮特不大跟得上，但显然卡斯特的问话让他高兴，他正就一桩心头至爱之事兴致勃勃地铺陈。珍妮特又一次在两张脸上看见了几周前她在查西略从路易斯和他那班年轻骑士脸上注意到的东西——某种天真的使徒气，被一个念头攥住的人的热忱。她隔着桌子望向芭芭拉，芭芭拉黑裙胸前别着浅粉的玫瑰。芭芭拉话不多，但她黝黑的眼睛里有种惬意的满足——此刻她接住珍妮特的目光，顺着它落到卡斯特热切的脸上，眼里又闪过一丝笑意。
+他们在堂马里奥自己的房间里喝咖啡，四壁挂着马刺、马鞭和狩猎图画。落地长窗大敞着，因为夜里暖和，窗上悬了细纱网帘，防飞蛾和飞蚁。外面星斗灼灼，星光下装点露台的那组古旧巴洛克雕像，看上去活像一小簇窃听者。芭芭拉第一眼看见那组雕像时吓了一跳。
+卡斯特站在空壁炉前，炉膛前立着一面织锦屏风。屋里三盏灯分设在小桌上，照亮了两位女士的脸和坐在高背椅里的堂马里奥。总督的脸只被照到一半，看不出岁月的细部。额上的细纹、须发中的灰缕都隐而不见；只有那利落的身形和高贵的头部轮廓凸显出来，而这些带着一股生气勃勃的青春。他嗓音里的新调子更加强了这一印象。
+“今晚您年轻了二十岁，阁下。”堂马里奥说。
+“我在重新开始生活，”回答是，“我中年过——也老过——现在我年轻了。”
+“人能重新开始生活么？”老人用他一丝不苟的英语问。“如今人人时兴这么讲，可我存疑。那从来不是我的命，因为我每跨入人生一个新阶段，都从上一阶段背来沉重的包袱。不过也许我一向懒惰——懒惰，还有点儿胆怯。”
+“我一直幸运，”卡斯特正色道，“因为命运本身已替我把要撇在身后的东西关在了门外。”
+“可那扇门关得严实么？”
+
+===Original===
+
+Will nothing creep through?”
+“It can be kept fast and well guarded. I do not mean that I must not atone for my blunders. God knows I have made many and I have much folly to expiate. Yet that too is part of my good fortune. I am in a position to mend what I have done wrongly.”
+The old man shook his head.
+“You are luckier than I. The blunders I have made were such as did not permit themselves to be atoned for. Witness my error in crossing the Vidas and the Cintra blood. I was warned by my father about the Cintra stock, which he said meant speed but no heart, and in the mares a lamentable barrenness. But I would not listen, and all my life I have paid the penalty.”
+“I am not a fatalist,” was the answer. “That is the blindest of superstitions. The spirit and mind of man are free to shape life if they are resolute enough and wise enough. A man is not the slave of his father’s actions, or of his own. Any error can be redeemed on this side of the grave.”
+Don Mario laughed. “I will not discourage your optimism, Excellency. It is a pleasant gift of youth. I who am old practise humility.”
+“I too would practise humility,” said Castor. “That is what I have learned in the Courts of the Morning. Before, I was arrogant and self-centred and friendless and inhuman. But up in that mountain eyrie I found a juster perspective.﻿ ﻿… Call it a revelation. I was granted a view of life from a great height, and many things, including myself, took different proportions. That I owe to you, Lady Roylance, and to your friends. If I were to die now, I should die happy, for I have become young again. You opened a door for me, and I have passed through it.”
+“You are certain that it is closed behind you?” Janet did not know what made her ask the question. The words seemed to come mechanically to her lips.
+“Closed and bolted and guarded.” There was both solemnity and exhilaration in his tone. Janet never forgot the picture he made in that moment, his head flung back, his eyes looking down under their heavy lids with a glow of something more than friendliness, his voice grave and vibrant and masterful. It challenged Fate, but in the challenge there was no vanity. She felt a sudden kindling of enthusiasm, a longing to follow this man who was born to lead his fellows.
+
+===Chinese===
+
+“就没有什么会从缝里爬进来么？”
+“可以关得严实，守得妥帖。我不是说我无须赎我的过错。天知道我犯过多少错，有多少荒唐事要抵偿。可那也是我好运的一部分。我如今有能力弥补我做错的事。”
+老人摇了摇头。
+“您比我幸运。我犯下的过错，是那种不容抵赎的。看看我把维达斯和辛特拉血统错配在一起的失误。我父亲警告过我辛特拉这一系，说这系马有速度没心性，母马又可怜地不产驹。可我不肯听，一辈子都在还这笔债。”
+“我不是宿命论者，”回答是，“那是最盲目的迷信。人的精神与心智，只要足够坚决、足够明智，尽可自由地塑造人生。人不是父亲的行为的奴隶，也不是自己行为的奴隶。任何过错都能在坟墓的这一侧赎清。”
+堂马里奥笑了。“我不愿扫您的兴，阁下。那是青春的可爱禀赋。我老了，修行的是谦卑。”
+“我也要修行谦卑，”卡斯特说，“这正是我在晨光之庭学到的。从前我傲慢、自我中心、没有朋友、不近人情。但在那山巅的巢穴里，我得到了一副更公正的透视。……不妨称之为一次启示。我被恩准从高处俯瞰人生，许多东西，包括我自己，都换了比例。这我得归功于您，罗伊兰斯夫人，还有您的朋友们。倘若此刻就死，我也会死得快乐，因为我又年轻了。你们为我打开了一扇门，我已从门里走了过去。”
+“您能肯定它在您身后已经关上了么？”珍妮特不知道是什么让她问出这句话。那话仿佛是自行机械地涌到她唇边的。
+“关上了，闩好了，有人把守。”他的声调里既有庄严又有振奋。珍妮特永远忘不了他那一刻的模样：头向后仰着，沉重的眼睑下目光低垂，灼灼有光，多于友谊；嗓音庄重、震颤而威严。那是在向命运挑战，而挑战里没有半点虚荣。她感到一阵骤然点燃的热忱，一种渴望，想追随这个生来要领袖群伦的人。
+
+===Original===
+
+The cold Olympian had disappeared, and Prometheus was in his place, Prometheus the pioneer of humanity, the bringer of gifts to men.
+---
+In the pause which followed Janet alone caught Barbara’s whisper. “Turn your head slowly round﻿ ﻿… to the window.﻿ ﻿… Watch the group of statues. I saw them move﻿ ﻿… there are people there.”
+She obeyed. She saw the edge of the group, where Hercules was engaged with the Hydra, move ever so slightly. She saw, too, a dark blur close to the right of the window, which had not been there before. In an instant she divined the truth. This was Fate’s answer to the challenge. The Gobernador had shut the door on his past, but something had forced it ajar and slipped through.
+She heard Barbara speaking low and composedly. “They cannot see me. I am behind the light.﻿ ﻿… I will slip out.﻿ ﻿… Go on talking.”
+Janet’s heart seemed to stop, and then resumed its beating, so loudly that she felt that it must drown the ticking of the silver clock behind Castor’s head. In a voice so steady that it surprised her, she began to question Don Mario about the coloured print of Eclipse beside his chair. She was aware of a slight stirring in the shadows and knew that Barbara had left the room.
+---
+Barbara found herself in a long corridor which had suddenly become very dark, and realised that the lamp in the hall beyond had been put out. Why? It was too early for the servants to have gone to bed. Someone must have entered the house, someone different from the group outside the window.
+It required all her courage to traverse the corridor and reach the hall. It was in black darkness, and she began to grope her way to the passage beyond, which led to the courtyard.﻿ ﻿… She stopped to listen. There seemed to be a sound coming from the courtyard﻿—servants, perhaps﻿—there were four men indoors, a butler, two footmen, and Don Mario’s valet. Outside by the corrals there were the grooms and the cattlemen, hardy peons who might be trusted to defend their master. She must get to them﻿—at any cost she must get to them. She stilled every other thought by clenching her teeth on that purpose.
+Presently she was at the foot of the main staircase, a broad shallow thing which led direct to the galleries of the upper floor. Here there was a faint glimmer of light, for the stars were shining through the staircase window.
+
+===Chinese===
+
+那冷若奥林波斯山神的他不见了，取而代之的是普罗米修斯——人类的先驱普罗米修斯，给凡人带来馈赠的人。
+---
+在随后的静默里，只有珍妮特捕捉到芭芭拉的耳语。“把头慢慢地转过去……看窗户。……盯住那组雕像。我看见它们动了……那儿有人。”
+她照办了。她看见雕像群的边缘，赫拉克勒斯与九头蛇缠斗的那一角，极轻微地动了一下。她还看见窗子右侧贴近处多了一团黑影，方才还没有。一刹那间她猜到了真相。这是命运对挑战的回答。总督已把过去关在门外，可有东西把门撬开了一条缝，钻了进来。
+她听见芭芭拉低声而镇定地说话。“他们看不见我。我在灯后。……我溜出去。……你们只管说话。”
+珍妮特的心仿佛停了跳，随即又跳起来，咚咚响得她觉得准会盖过卡斯特脑后那座银钟的滴答。她用一种连自己都吃惊的平稳嗓音，开始向堂马里奥打听他座椅旁那幅“日蚀”的彩色版画。她觉察到阴影里极轻的一动，知道芭芭拉已离开了房间。
+---
+芭芭拉发现自己置身于一条骤然变得漆黑的长廊，并意识到外面前厅的灯已被人熄了。为什么？这时候仆人还远没到睡觉的钟点。一定有人进了宅子，另一拨人，不是窗外那伙。
+穿过长廊走到前厅，需要她拿出全部勇气。前厅一团漆黑，她开始摸索着走向通往院子的那条过道。……她停下细听。院子里似乎有动静——也许是仆人——屋里有四个男人：一个管家，两个男仆，还有堂马里奥的贴身男仆。外面畜栏那边有马夫和牧牛人，都是剽悍的雇工，信得过，肯替主人拼命。她必须到他们那儿去——不惜一切代价也必须到他们那儿去。她把牙齿咬在这个念头上，压下其余一切念头。
+不多时她到了大楼梯脚下。那是一道宽而浅的楼梯，直通上层各楼的回廊。这里透着一线微光，因为星光正从楼梯间的窗子照进来。
+
+===Original===
+
+Her eyes were on it when she stumbled over something which lay sprawled across the bottom step.
+She bit hard into her lips and stood shivering. It was a man’s body. She bent, and even in the dim light she saw by the uniform that it was one of the house-servants. He was dead. Her hands, as they touched his shoulder, felt something warm and sticky.
+At the same moment sounds, stealthy sounds, reached her ear from the direction of the courtyard. The murderers were there, and that way there was no escape. Scarcely knowing what she did, she stepped over the body and ran up the staircase. She had a blind idea of getting to her own room, as if there she would find sanctuary.
+She sped like a hare along the top gallery, and reached her room. At the door she stopped to listen. All seemed quiet on the upper floor. Inside the door there was the same faint sheen of starlight. Barbara sat down on her bed, and struggled against the terrible lassitude which weakened her limbs and dulled her brain.
+She forced herself to think. She did not trouble to guess who the enemies were﻿—it was enough for her that they had come for murder. The little party in the room below were unarmed, and one was a girl and another an old man. She must act﻿—at once﻿—rouse the peons﻿—destroy the ruffians outside on the lawn before they had time to shoot. It was the only way, and she tottered to the window.
+The room was at the other side of the house from the garden, and the window looked down on some outhouses and part of a little enclosed court. The peons lived beyond the big orchard where the corrals began. She must get to them, and almost before she knew she found herself on the veranda. There was a drop of a few feet to a roof whence she might reach the courtyard.﻿ ﻿… But the courtyard might be a cul-de-sac. It must be, for the enemy would guard all the approaches.
+She dropped on to the roof of a shed. The courtyard was empty, but she thought she heard a sound from the gate which led to the stableyard. That was on her left; on her right were other roofs and then a grove of trees; in front a wall ran straight to the edge of the orchard. This last must be her road, and she started climbing along the top of the adobe wall, which was plentifully studded with sharp tiles.
+The pain of the traverse seemed to restore her balance.
+
+===Chinese===
+
+她的眼睛正望着那光，脚下却绊在一样东西上——那东西横摊在最底一级台阶上。
+她狠狠咬住嘴唇，站着直发抖。那是一个男人的身体。她俯下身，即便在昏暗的光里，也从制服认出那是宅内仆人中的一个。他死了。她的手碰到他的肩头时，摸到了温热黏腻的东西。
+就在同一刻，一阵鬼祟的声响从院子的方向传入她耳中。凶手们在那边，那条路出不去了。她几乎不知道自己在做什么，跨过那具尸体，跑上了楼梯。她有个盲目的念头，要回到自己的房间去，仿佛在那里能找到庇护。
+她野兔似的沿着楼上回廊飞奔，到了自己房门口。她在门口停下细听。楼上似乎一切安静。门内同样泛着微弱的星光。芭芭拉在床沿坐下，同那股压垮四肢、麻痹头脑的可怕倦怠搏斗。
+她强迫自己思考。她不必费神去猜敌人是谁——他们来的是凶杀，这对她已足够。楼下房里那一小圈人手无寸铁，其中一个还是姑娘，一个是老人。她必须行动——立刻——唤起雇工——趁草坪上那伙恶徒还没来得及开枪，先结果了他们。这是唯一的办法。她摇摇晃晃走向窗边。
+她的房间在宅子背园子的一侧，窗子俯瞰着几间杂屋和一方小天井的一部分。雇工们住在大果园之外、畜栏起首的地方。她必须到他们那儿去，几乎不等她自己明白过来，她已发现自己在游廊上了。往下几英尺是一处屋面，从那儿她可以下到天井。……可天井也许是条死路。一定是，因为敌人会守住所有通道。
+她跳落到一间棚屋的顶上。天井空着，但她似乎听见通马厩院的那扇门有动静。那在她左边；右边是另外几片屋顶，再过去一丛树木；正前方一堵墙笔直延到果园边上。这最后一条必是她的路，于是她开始沿着土坯墙的墙顶爬，墙头上密密地嵌满尖利的瓦片。
+这一路攀爬的疼痛似乎反倒让她回稳了心神。
+
+===Original===
+
+She felt her gown tearing, and her stockings in shreds, and her knees and wrists ached. In her haste she had no time to pick her way, but when the wall suddenly broadened she scrambled to her feet, and the last stage she almost ran.
+Now she was at the transverse wall which bounded the orchard. She remembered that the place was walled all round, and that once inside it might be hard to get out. So she still kept to the wall, which continued to be of a fair breadth, and endeavoured to circuit the orchard so as to reach the corrals. But this took her at right angles to her former course, and brought her back again to the edge of the first courtyard.
+Suddenly she flung herself flat. There were men in the courtyard. Two men came at a run from the direction of the house. There must be a backdoor there which she had forgotten. The door into the stableyard opened, but they did not pass through. They seemed to be listening. Had they caught sight of her? She lay in a cold terror for several minutes, till she dared to raise her head again. They were gone, and the door into the stableyard was shut.
+Barbara did not venture to rise again, but crawled for the rest of the road.﻿ ﻿… Presently she was looking into open ground, the ribbon of rough pasture between the orchard and the alfalfa fields.﻿ ﻿… Her sense of direction had become a little confused, but she thought that the peons’ quarters were to her right beyond the orchard.
+She dropped off the wall. It was higher than she had thought, and she felt her ankle wrenched. Then she began to run, keeping in the shadow of the orchard wall. The need for haste was urgent, but her legs seemed to have no power and the pain of her ankle sickened her. Also her heart kept hammering so fast that it choked her breathing.
+Now she was at the angle of the orchard wall, but there were no peons’ quarters before her﻿—only the savannah, with the alfalfa lands on the left, and the rails of a paddock on her right.﻿ ﻿… She turned blindly to the right﻿ ﻿… ran a few steps﻿ ﻿… changed her mind﻿ ﻿… and suddenly found herself almost ridden down by a mounted man.
+The face she saw had the pallor of a Conquistador. She had blundered into the enemy. The man had just avoided her, and was now in difficulties with his beast. A second horseman had leaped to the ground at the sight of her, and it was into his arms that she staggered.
+
+===Chinese===
+
+她觉出裙子在撕裂，长袜成了破条，膝盖和手腕都在疼。慌忙中她无暇择路，待墙头忽然放宽，她手脚并用爬起来，最后一段几乎是跑着过去的。
+现在她到了横隔果园的那道界墙跟前。她记得这园子四面围墙，一旦进去恐怕难出来。于是她仍旧贴着墙走，墙顶还算宽绰，她试图绕果园兜一圈，好到畜栏那边去。可这一来她与原先的走向成了直角，又把她带回到第一个天井的边上。
+她猛地扑倒。天井里有人。两个男人从宅子的方向跑来。那边一定有一扇她忘了的后门。通马厩院的门开了，两人却没有进去。他们似乎在听。他们瞧见她了么？她带着一身冰冷的恐惧趴了好几分钟，才敢再抬头。他们走了，马厩院的门关上了。
+芭芭拉不敢再起身，余下的路都是爬过去的。……不多时她望见一片开阔地，果园与苜蓿田之间那条粗草牧地的长带。……她的方向感有点乱了，但她想，雇工的住处在她右手边、果园之外。
+她翻下墙。墙比她想的要高，她觉出脚踝崴了。随后她开始跑，贴着果园墙的影子跑。急需火速，可她的两条腿仿佛没了力气，脚踝疼得她发呕。她的心也一直擂个不停，快得堵住了呼吸。
+现在她到了果园墙的转角，眼前却没有雇工的住房——只有草原，左边是苜蓿地，右边是一道马栏的栏木。……她盲目地朝右转……跑了几步……又改了主意……忽然发现自己险些被一个骑马的人踏翻在地。
+她看见的那张脸，带着征服者般的苍白。她一头撞进了敌人手里。那人堪堪避开她，正被胯下的牲口搞得狼狈。第二个骑手一见她便翻身下马，她踉跄着，正跌进他的怀里。
+
+===Original===
+
+To her amazement she heard her name spoken, and looked up into Sandy’s face.
+She clung to him, while she stammered her story.
+“Murder,” he said quietly. “And they are desperate men with no care for their own lives.﻿ ﻿… Timmy, it’s the mercy of God that sent you with us. You’re our only hope. You’ve got to get into the house.”
+---
+Janet realised that the great crisis of her life had come.﻿ ﻿… Don Mario expounded in his hoarse old voice the merits of the Eclipse print﻿—it was from the Sartorius picture which he preferred to the better known Stubbs﻿—he had picked it up in St. James’s Street in ’98﻿—no, it must have been ’96, when he was in England for the Fitzgibbon sale.﻿ ﻿… And all the time her eyes were on Castor, who still stood before the fireplace. He lit a cigarette and the match made a spurt of light before his face.
+Janet did not dare to look towards the window.﻿ ﻿… The only hope was to keep still. Perhaps the cat would linger over the watching of the mouse. Barbara would now be alarming the house-servants; they would get at the arms, which were all in the gun-room; probably they would first get in touch with the outdoor peons. That would all take time, and meantime they must let the murderers savour their revenge at ease. For she had no doubt of the meaning of it all. The Conquistadors and the Bodyguard could have no thought but vengeance; ruin and death lay before them, and they had nothing more to hope or fear.﻿ ﻿… She wished the clock did not tick so loudly.
+Suddenly Castor turned towards the window. Her eyes were on him, and she saw his face go grim. At the same moment there came a sound, which she knew was the rending of the gauze curtain. Now at last she turned her head, and Don Mario craned his from the depth of his chair. Outside in the starlight, close up to the sill, were half a dozen men, each with a pistol held to cover the inmates of the room. She saw what she had expected﻿—the rabbit teeth and the weasel face of Judson, Radin with his high cheekbones and his scar, Suvorin’s parched skin and albino hair, Laschallas’s thick eyebrows. It was as if a wave of corruption had flowed out of the night, and hung, ready to break, at the window.
+One man had entered the room and stood beside Don Mario’s chair. She recognised Romanes. But it was a different figure from the trim cavalryman whom she had last seen in the Tronos del Rey.
+
+===Chinese===
+
+令她惊愕的是，她听见有人唤她的名字，抬头正对着桑迪的脸。
+她紧紧抓住他，结结巴巴地把事情说了一遍。
+“凶杀，”他平静地说，“而且他们是一伙亡命徒，连自己的性命都不顾。……蒂米，是上帝的仁慈把你派到我们这伙人里来的。你是我们唯一的指望。你必须进宅子里去。”
+---
+珍妮特明白，她一生最大的危机到了。……堂马里奥用他沙哑的老嗓音讲述着那幅“日蚀”版画的妙处——它出自萨托里斯的原画，比起更有名的斯塔布斯，他更爱萨托里斯那张——那是他九八年在圣詹姆斯街淘来的——不对，准是九六年，他来英国参加菲茨吉本拍卖会那年。……而她的眼睛一直盯着卡斯特，他还站在壁炉前。他点起一支烟，火柴在他脸前迸出一簇光。
+珍妮特不敢朝窗户看。……唯一的指望是保持不动。兴许猫会慢条斯理地看住这只老鼠。芭芭拉这会儿该已惊动了宅内仆人；他们会去取枪，枪全在枪房里；多半他们会先去联络外面的雇工。这些都要时间，而这段时间里，只得听凭凶手们从容咂摸他们的复仇滋味。因为这一切意味着什么，她毫不怀疑。征服者和卫队心里不会有别的念头，只有复仇；毁灭与死亡就在眼前，他们再没有可盼的，也没有可怕的了。……她只盼那座钟别走得这么响。
+忽然卡斯特转身朝向窗户。她的眼睛正望着他，看见他的脸沉了下来。同一刻传来一声响，她听得出那是纱帘被撕开。到这时她终于转过头去，堂马里奥也从座椅深处探出头来。外面星光里，紧贴窗台站着半打男人，人人一支手枪，指着屋里的人。她看见了她料想中的一切——贾德森的兔牙和黄鼠狼脸，高颧骨带疤的拉丁，苏沃林那张羊皮纸似的脸和白化病人似的头发，拉斯查拉斯的浓眉。仿佛一股腐朽的浊浪从夜色里涌了出来，悬在窗口，眼看就要砸下来。
+有一个人已经进了屋，站在堂马里奥的座椅旁。她认出是罗马内斯。可这已不是她上次在特罗诺斯-德尔雷山里见到的那个整洁的骑兵了。
+
+===Original===
+
+The lamp on the table at his left showed him clearly, and it seemed as if some screw had been removed which had dislocated the whole fabric of his being. He was unshaven and dirty, his clothes were ragged, and there was a long blue weal on his forehead. She saw the lean, knotted neck, the oddly-shaped skull, the pale, sneering face, as if the soul had wholly mastered the body, and transformed it to an exact reflex. But the eyes, which had once been dull and expressionless, now danced and glowed with a crazy brilliance.
+“Good evening, sir,” he said, and his voice, once so passionless, had an odd lilt in it, like a parson who intones a litany. “Ah, it is the old horse-breeder, Sanfuentes!﻿ ﻿… And you, madame! I have been longing to meet you again, for the last time you left in rather a hurry.” But he looked not at Janet or Don Mario, but steadily, devouringly, at the Gobernador.
+Janet sat very still in her chair, a yard from each. Castor had moved his head and she saw the clock. It must be ten minutes since Barbara had slipped out. She kept her gaze rigidly on its minute-hand, as if by some mental concentration she could hasten its circuit, for she had a notion that if the end did not come for another ten minutes there was hope.
+“Good evening,” she heard Castor say. “You’ve an odd way of announcing yourself. You look a little off-colour. Would you like some food?”
+The other did not reply. He was smiling, but so close were his lips to his teeth that it looked like a snarl.
+“A cigarette anyhow.” Castor was about to feel for his case in his pocket, when a pistol barrel confronted him.
+“Stay still,” said Romanes. “Not a movement. You will stand quite rigid, please, while I say what I have to say.”
+“Right!” was the answer. “You used to have better manners, Romanes. Let me hear what you want to say. You have come, I suppose, to ask for terms.”
+The coolness of the Gobernador’s tone seemed to move the other to fresh mirth.
+“Terms!” he cried. “Oh, yes, we ask for terms. A free pardon, of course, and our passage paid to Europe, and five hundred apiece on which to begin a new life. Terms!” and his voice rose almost to a shriek. “Do you not know that there are no terms on God’s earth you could offer us?”
+“There is nothing I intend to offer you,” was the answer.
+“No. You are wise. I never underestimated your brains.﻿ ﻿…
+
+===Chinese===
+
+他左侧桌上的灯把他照得清清楚楚，仿佛有颗什么螺丝被卸了下来，把他整个人的构造都弄脱了榫。他没刮脸，一身污垢，衣衫褴褛，额头上横着一道长长的青痕。她看见那精瘦多节的脖颈，那形状古怪的头颅，那张苍白讥诮的脸——仿佛灵魂已彻底制伏了肉体，把肉体改造成自己分毫不差的映像。可那双曾经迟钝无光的眼睛，此刻灼灼闪动，燃着疯狂的光。
+“晚上好，先生，”他说，那曾经毫无起伏的嗓音里带着一种古怪的咏叹，像牧师在诵经。“啊，是老马贩子桑富恩特斯！……还有您，夫人！我一直盼着再见到您呢，上回您走得未免仓促。”可他的眼睛并不看珍妮特或堂马里奥，而是死死地、贪婪地盯着总督。
+珍妮特端坐椅中一动不动，离两人各有一码。卡斯特动了一下头，她看见了那座钟。芭芭拉溜出去到现在，准有十分钟了。她把目光死死钉在分针上，仿佛凭着某种精神的高度集中就能催它快走完一圈，因为她有个念头：只要结局再过十分钟不降临，就还有希望。
+“晚上好，”她听见卡斯特说，“你通报自己的方式可真别致。你脸色有点不济。要不要来点吃的？”
+对方不答。他在笑，可嘴唇贴牙齿贴得那样紧，笑竟像一声狞笑。
+“那好歹抽支烟。”卡斯特正要往口袋里摸烟盒，一管枪口顶住了他。
+“不许动，”罗马内斯说，“一下也不许动。请站得笔直，一动不动，听我把话说完。”
+“行！”回答是，“你从前可比现在懂规矩，罗马内斯。我倒要听听你想说什么。我想，你是来谈条件的吧。”
+总督声调里的镇定，似乎又惹得对方一阵新的狂笑。
+“条件！”他喊道，“哦，是啊，我们要谈条件。当然是无条件赦免，再给垫付去欧洲的船票，每人五百，好开始新生活。条件！”他的嗓门几乎拔成了尖啸。“你不知道么，普天之下，你根本拿不出什么条件来给我们？”
+“我本来什么也不打算给。”回答是。
+“不错。你精明。我从没低估过你的脑子。……
+
+===Original===
+
+You have used us, and I think we have given you good service.﻿ ﻿… Now you have changed your plans, and would fling us on the scrapheap. You have different ambitions now, and your old tools are no longer required. But the tools may have something to say to that.”
+“True. I am inclined to agree with you. I am not the man to shirk my responsibility.” Castor’s eyes had made the circuit of the room. He saw the ravening faces at the window, old Don Mario huddled in his chair, Janet below him white-lipped and tense. He saw something else﻿—a new figure which had slipped in by the door, and which he recognised as Lariarty. He saw him before Romanes did, and it was the almost imperceptible start which he gave that caused the other to cast a swift glance to his left.
+Romanes smiled as he observed the newcomer. “Just in time,” he said. “I wondered if you would bring it off. We are going to be offered terms after all. Our old chief says he admits his responsibility.”
+Lariarty’s sick, drawn face made no response, but he moved nearer Romanes, till their elbows almost touched. His hands were empty, but there was a bulge in his side pocket.
+“Terms!” Romanes cried again. “You have broken our world in bits, and you speak of recognising your responsibility! You have played with souls, and you are going to find that it is an awkward game. We are dying﻿—dying. *Morituri te salutamus.* And the way we salute you is to take you with us. There will be no Castor, the regenerator of Olifa, for little boys to read about in their history books. For in about two minutes Castor will be dead.”
+The man on the hearthrug flung back his head.
+“When we worked together, Romanes,” he said, “you did not make full use of your opportunities. You cannot know much about me if you think that I can be frightened by threats of death. I am afraid of many things, but not of that.﻿ ﻿… You seem to hold a strong hand. Take me away with you﻿—anywhere﻿—away from this house. Then, if you are determined on it, put a pistol bullet through my head, or put me against a wall for the rest of your gang to have a share in the pleasure of killing me. I accept what Fate sends﻿—I have always accepted it. But why should you bring an old man and a girl into this unpleasant business?”
+Romanes thrust his face close to the other’s, and to Janet it seemed that it was now the mask of madness.
+
+===Chinese===
+
+“你利用了我们，而我想，我们替你当差当得不坏。……如今你改了计划，要把我们扔上废铁堆。你如今另有抱负，旧工具用不着了。可工具们对这件事，或许也有话要说。”
+“没错。我倾向于同意你。我不是推卸责任的人。”卡斯特的眼睛在屋里扫了一圈。他看见窗口那些饿狼般的脸，看见老堂马里奥缩在椅中，看见他脚边嘴唇煞白、浑身绷紧的珍妮特。他还看见了别的——一个新身影从门边溜了进来，他认出是拉里亚蒂。他比罗马内斯先看见，而正是他那几乎觉察不出的一怔，引得对方朝左侧飞快地瞥了一眼。
+罗马内斯看见新来的人，笑了。“来得正好，”他说，“我还嘀咕你办不办得成呢。我们到底要拿到条件了。咱们老首领说他认账。”
+拉里亚蒂那张病恹恹、紧绷绷的脸毫无回应，但他朝罗马内斯挪近了些，两人的胳膊肘几乎相碰。他两手空空，可侧口袋里鼓着一团。
+“条件！”罗马内斯又喊起来，“你把我们的世界砸了个粉碎，倒讲什么认下你的责任！你玩弄过人的灵魂，你会发现这游戏不好收场。我们在死——死着呢。Morituri te salutamus，赴死者向你致敬。而我们致敬的法子，就是拉你同路。不会再有什么奥利法的革新者卡斯特，供小娃娃在历史课本里念到了。因为大约两分钟之后，卡斯特就要死了。”
+炉前地毯上的那人仰起了头。
+“我们共事的时候，罗马内斯，”他说，“你没有把你的机会用足。你若以为拿死亡能吓住我，那你对我了解得太少。我怕的东西多得很，可不怕这个。……你手里似乎攥着好牌。带我走——去哪儿都行——离开这座宅子。然后，你若拿定了主意，就一枪打穿我的脑袋，或者把我靠墙立着，让你那伙余党也分一份杀我的乐趣。命运送来什么，我就受什么——我一向如此。可你何苦把一位老先生和一位姑娘，也拖进这桩不痛快的事里来？”
+罗马内斯把脸逼到对方眼前，在珍妮特看来，那已是一张疯狂的假面。
+
+===Original===
+
+She had forgotten about the slow minute-hand of the clock, for with Lariarty’s coming﻿—and coming through the door﻿—she had realised that all hope was gone. But in that moment she did not think of her own danger. What held her gaze was Castor, who seemed to have risen to a strange nobility. There was not a tremor in his face, not a shadow of hesitation in his grave eyes. It was man towering above the beast, humanity triumphing even in its overthrow.﻿ ﻿… These broken things before him were in part his handiwork. They were the world he had left﻿—but he had left it. Yes, whatever happened, he had left it.﻿ ﻿…
+“Not so,” Romanes was saying. “We are not civilised executioners. We are damned and dying, and our vengeance is the vengeance of the damned. The women go with you﻿—there was another here who must be found. And the old horse-coping fool.﻿ ﻿… After that we will find Rosas﻿ ﻿… and Clanroyden, curse him﻿ ﻿… and﻿ ﻿…”
+It was then that Don Mario struck. He had been quietly reaching with his right hand for a loaded riding-whip which was on the rack on the wall beside his chair. Its handle had a heavy metal knob, and, without rising in his seat, he swung it with surprising agility at Romanes’s head. But the eyes of age are not those of youth and he missed his aim. The handle only grazed Romanes’s shoulder, glanced off, hit the lamp on the table behind him, and sent it crashing to the ground.
+Romanes half turned to his assailant, and as he moved Lariarty leaped on him. As he leaped he cried in a strange, stifled voice the single word “Pecos,” the signal which he had agreed upon with Sandy. If he could deal with the tiger within, it was for Sandy to frustrate the wolves without.
+But Don Mario’s unexpected attack had deranged the plan. Lariarty should have trusted to his pistol; instead, he yielded to that ancient instinct which urges a man to grapple with an enemy who is suddenly unbalanced. The signal which he should have shouted was muffled by his haste, and the watchers at the window were given a moment to act before Sandy could strike. When “Pecos” rang out a second time with a desperate shrillness it was too late.
+For Romanes, even in his madness, had judged the situation right. He could make certain of at least part of his vengeance. Castor, too, was upon him, but his right hand was free, and he shot him at close quarters in the neck.
+
+===Chinese===
+
+她早忘了钟上那爬也似的分针，因为拉里亚蒂一来——而且是从门里进来——她便明白一切希望都完了。可在那一刻，她想的不属于自己的危险。攫住她目光的是卡斯特，他仿佛升入了一种奇异的高贵。脸上没有一丝震颤，深沉的眼睛里没有一毫犹疑。那是人高踞于兽之上，是人性即便在倾覆之中也在奏凯。……他面前这些残破的东西，有一部分正是他的手笔。它们是他撇下的世界——可他确实撇下了它。是的，无论发生什么，他撇下了它。……
+“不是这样，”罗马内斯正说着，“我们不是文明的刽子手。我们是下了地狱、正在死的人，我们的复仇是被诅咒者的复仇。女人们随你们一起去——这里本来还有一个，得找出来。还有那个贩马的老傻瓜。……收拾完你们，我们再去找罗萨斯……找克兰罗伊登，咒他……还有……”
+就在那时，堂马里奥出手了。他一直在悄悄用右手去够挂在座椅旁墙上的鞭架里那支灌了铅的马鞭。鞭柄有个沉甸甸的金属箍头，他身子不离座位，抡起鞭子便向罗马内斯的头挥去，敏捷得惊人。可老年人的眼睛不是年轻人的眼睛，他失了准头。柄只在罗马内斯肩上擦了一下，滑开去，打在他身后桌上的灯上，把灯砸翻在地。
+罗马内斯半转过身来对付袭击他的人，就在他一动之际，拉里亚蒂扑了上去。扑上去的同时，他用一种古怪而憋闷的嗓音喊出一个词：“佩科斯。”那是他与桑迪约定的暗号。他若能制住屋里的虎，外面的狼就归桑迪去收拾。
+可堂马里奥这记意外的突袭搅乱了全局。拉里亚蒂本该信他的手枪；他却顺从了那股古老的本能——人见了骤然失措的敌人，总忍不住要扑上去扭打。他本该喊出的暗号，因了仓促闷在了喉咙里，窗口那些盯梢的便多得了片刻工夫动手，桑迪来不及发难。等“佩科斯”第二次响起，带着孤注一掷的尖厉，已经太迟了。
+因为罗马内斯即便疯着，也把局势掂量得分毫不差。他至少能稳拿他那份复仇的一部分。卡斯特也扑到了他身上，可他的右手腾着，他抵近开枪，打中了他的颈子。
+
+===Original===
+
+The Gobernador fell forward on the sitting Janet, and in the same instant shots were fired from the window. They may have been meant for Castor, but they found other quarries. Lariarty dropped with a bullet in his brain, and Romanes clutched at space, gasped, and fell beside him.
+Janet, struggling to rise, with the shots still like whiplashes in her ear, heard a second burst of fire. It came from outside the window, and she knew it for rifles. Then there seemed to be a great quiet, and the world disappeared for her﻿—everything except a dying man whom she had laid in her chair.﻿ ﻿…
+He was beyond speech, and his eyes were vacant and innocent like a child’s. She pressed her face to his and kissed him on the lips.﻿ ﻿… A fresh lamp seemed to have been lit behind her, and by its aid she saw the glazing eyes wake for a second, and through them the soul struggle to send a last message. There was peace in the face.﻿ ﻿…
+---
+When Archie arrived ten minutes later his first demand was for Janet. Sandy drew him gently up to the ragged gauze curtain.
+“She is safe﻿—by a miracle,” he said. “But Castor is dead﻿—he died in her arms. Don’t disturb her yet, Archie. A woman can only love one man truly, but many men may love her.﻿ ﻿… Janet was the only love of Castor’s life. He died happy with her kiss on his cheek.﻿ ﻿… Let her stay a little longer beside him.”
+
+===Chinese===
+
+总督向前倒下，压在端坐的珍妮特身上，同一瞬间，窗外开了枪。那些子弹或许本是要打卡斯特的，却寻着了别的猎物。拉里亚蒂脑门上着了一弹，倒了下去；罗马内斯两手朝空里抓了一把，喘了口气，倒在他身旁。
+珍妮特挣扎着要起身，枪声还像鞭子一样抽在耳中，她又听见一阵枪响。那来自窗外，她听得出是步枪。随后仿佛是极大的寂静，世界从她眼前消失了——一切都消失了，除了那个被她安放在自己座椅里的垂死的人。……
+他已说不出话来，眼睛空茫而天真，像孩子的眼睛。她把自己的脸贴上他的脸，吻在他的唇上。……她身后仿佛新点亮了一盏灯，借着那灯光，她看见那双正在失神的眼睛醒转了一瞬，透过它们，灵魂挣扎着要送出最后的信息。那张脸上一片安宁。……
+---
+十分钟后阿奇赶到时，他头一件事就是要见珍妮特。桑迪轻轻把他拉到撕破的纱帘前。
+“她平安——凭着一场奇迹，”他说，“可卡斯特死了——死在她怀里。先别去搅扰她，阿奇。一个女人真正能爱的男人只有一个，可爱她的男人可以有许多。……珍妮特是卡斯特此生唯一的爱。他死得幸福，颊上还带着她的吻。……让她在他身边再陪一会儿吧。”
 
 ## Epilogue / 尾声
 ===Original===
@@ -4662,1051 +7520,18 @@ He stopped, for he felt that words were needless in view of a depth of comprehen
 “我知道，我没有指望。”他讷讷地说。
 “一星半点的指望也没有，”她干脆地说，“可你总还可以求一求她。她大约五分钟后就到。我出去走走，找路易斯他们去。我们几个钟头几个钟头地不会回来。”
 
-### I / 一
+## Endnotes / 尾注
 ===Original===
 
-The open windows, protected by wire blinds as fine-meshed as gauze, allowed the cool airs from the sea to slip in from the dusk. The big restaurant was in a pleasant gloom broken by patches of candlelight from the few occupied tables. The Hotel de la Constitución stands on a little promontory above the harbour of Olifa, so the noise of the streets comes to it only like the echo of waves from a breakwater. Archie Roylance, looking into the great square of velvet sky now beginning to be patterned by stars, felt as if he were still at sea.
-The Vice-Consul interpreted his thoughts.
-“You are surprised at the quiet,” he said. “That is only because we dine early. In a little there will be many lights and a jigging band and young people dancing. Yet we have good taste in Olifa and are not garish. If you will be my guest on another occasion, I will take you to a club as well equipped as any in Pall Mall, or to a theatre where you will see better acting than in London, and I will give you a supper afterwards which Voisin’s could not better. We have civilisation, you see﻿—for what it is worth.”
-The Vice-Consul, whose name was Alejandro Gedd, was a small man with a neat, dark, clean-shaven face, and high cheekbones from which his critics deduced Indian blood. As a matter of fact they came from another ancestry. His grandfather, Alexander Geddes, had come out in his youth from Dundee as a clerk in a merchant’s house, had prospered, married a pretty Olifera, begotten a son, and founded a bank which rose in the silver boom to fortune. That son had married a lady of pure Castilian descent, whose beauty was not equal to her lineage, so the grandson of old Geddes had missed both the vigour of the Scot and the suave comeliness of the Olifera. Don Alejandro was an insignificant little man, and he was growing fat. The father had sold his interest in the bank at a high figure, and had thereafter dabbled in politics and horse-breeding; the son, at his death, had promptly got rid of the stud and left the government of his country to get on without him. He had been sent to an English school, and later to the Sorbonne, and had emerged from his education a dilettante and a cosmopolitan. He professed a stout Olifa patriotism, but his private sentiment was for England, and in confidential moments he would speak of his life as exile.
+1. See the map of the Republic of Olifa. ↩︎
+2. See the map of the Gran Seco Railway. ↩︎
+3. See the map of the Eastern Passes. ↩︎
 
 ===Chinese===
 
-敞开的窗子上装着细如纱网的铁丝帘，让海上来的凉气从暮色里滑进来。宽大的餐厅浸在宜人的幽暗中，只有几张有客的桌子点着蜡烛，烛光成片地切开暗影。宪法饭店立在奥利法港上方的一座小海岬上，街市的喧闹传到那里，只像防波堤外隐隐的浪声。阿奇·罗伊兰斯望着那一大块丝绒般的天空——星子正开始在上面缀出图案——恍惚觉得自己仍在海上。
-副领事替他说出了心事。
-“您觉得这份清静奇怪，”他说，“那只是因为我们吃饭吃得早。过一会儿就会灯烛满堂，乐队叮叮咚咚，年轻人跳起舞来。不过我们奥利法人趣味不俗，不尚浮华。您若改日再赏光做我的客人，我带您去一家俱乐部，陈设不输蓓尔美尔街任何一家；或者去一家剧院，看一场比伦敦高明的戏，然后我请您吃一顿夜宵，瓦赞饭店也未必胜得过。您瞧，我们有的是文明——管它值几个钱。”
-副领事名叫阿莱汉德罗·格德，是个矮小男人，脸庞干净黢黑，修得精光，高颧骨——爱说闲话的人便由这颧骨推断他有印第安血统。其实那是另一支血统。他的祖父亚历山大·格迪斯年轻时从邓迪出来，在一家商行当职员，后来发了家，娶了位漂亮的奥利法姑娘，生下一子，又办起一家银行，趁着白银景气挣下大财。那儿子娶了位纯卡斯蒂利亚血统的夫人，美貌配不上门第，于是老格迪斯的孙儿既没沾上苏格兰人的元气，也没沾上奥利法女子的姣好。堂阿莱汉德罗是个不起眼的小个子，而且正在发胖。父亲当年高价卖掉了银行的股份，此后玩玩政治，养养马；父亲一死，儿子便麻利地处理掉马群，把自己国家的政府撇下，随它自己往前走。他上过英国的中学，后来又进索邦，受了这一番教育出来，成了个闲情逸致的四海为家者。他自称是坚定的奥利法爱国者，私心里却向着英国，说体己话的时候，他把自己的日子称作流亡。
-
-===Original===
-
-Already he had asked Archie a dozen questions about common friends, and had dwelt like an epicure on the recollections of his last visit﻿—the Park on a May morning, an English garden in midsummer, the Solent in August, the October colouring of Scottish hills. His dinner-jacket had been made in the vicinity of Hanover Square, and he hoped that his black stock and his black-ribboned eyeglass were, if not English, at any rate European.
-Archie was looking at the windows. “Out there is the Pacific,” he said, “nothing nearer you than China. What is it like the other way?”
-“The coastal plain for a hundred miles. Then the foothills and the valleys where the wine is made. A very pretty light claret, I assure you. Then, for many hundreds of miles, the great mountains.”
-“Have you travelled there much?”
-Don Alejandro shook his head. “I do not travel in this land. What is there to see? In the mountains there are nothing but Indians and wild animals and bleak forests and snow. I am content with this city, where, as I have said, there is civilisation.”
-“A man I met on the boat told me about a place called the Gran Seco. He said it was bound to be soon the greatest copper area in the world.”
-Don Alejandro laughed. “That ill-favoured spot becomes famous. Five years ago it was scarcely known. Today many strangers ask me about it. The name is Indian-Spanish. You must understand that a hundred miles north of this city the coastal plain ends, and the Cordilleras swing round so that there is no room between them and the ocean. But at the curve the mountains, though high, are not the great peaks. These are far to the east, and you have for a big space a kind of tableland. That is what we call the Gran Seco﻿—the Great Thirst﻿—for it is mostly waterless and desert. But it is very rich in minerals. For long we have known that, and before the War there were many companies at work there. Now there is one great company, in which our Government has a share, and from which Olifa derives much of its wealth. The capital employed is mostly foreign﻿—no, not American﻿—European, but of what country I do not know. The labourers are the people of the hills, and the managers are Europeans of many nationalities. They pass through this city going and coming﻿—through this hotel often﻿—perhaps we may see some of them tonight. They are strange folk who do not mix freely with us of Olifa.
-
-===Chinese===
-
-他已经问了阿奇十来个共同朋友的事，又像个美食家似的一遍遍回味上次旅行的印象——五月清晨的海德公园，仲夏的英国花园，八月的索伦特海峡，十月苏格兰山上的颜色。他的晚餐上衣是在汉诺威广场一带做的，他希望他那黑领带和挂黑丝带的单片眼镜，纵然算不得英国气派，至少也算欧洲气派。
-阿奇望着窗外。“外头就是太平洋，”他说，“离你们最近的是中国。往另一边走是什么光景？”
-“海岸平原一百英里。然后是山麓丘陵和酿葡萄酒的谷地。是一种很不错的淡红酒，我担保。再往里，几百英里，都是大山。”
-“你在那边常旅行么？”
-堂阿莱汉德罗摇头。“我不在本国内地旅行。有什么可看的？山里除了印第安人、野兽、荒林和雪，什么也没有。有这座城我就知足了——我说过，这里有文明。”
-“船上遇到一个人跟我讲起一个叫大旱原的地方。他说它不久准会成为世界上最大的产铜地。”
-堂阿莱汉德罗笑了。“那块丑地方竟出了名。五年前还没什么人知道。如今多少生人向我打听它。这名字是印第安-西班牙语。您得明白，从这座城往北一百英里，海岸平原就到了头，科迪勒拉山脉拐了过来，山与海之间再没有空隙。但在拐弯处，山虽高，却不是那些巨峰。巨峰远在东边，于是有一大片地方成了一块高地。那便是我们叫的大旱原——大渴之地——因为它大部分无水，是荒漠。可它矿产极富。这一点我们早就知道，战前就有许多公司在那里开工。如今只剩一家大公司，我国政府占有股份，奥利法的财富很大一部分从它来。投进去的资本大半是外国的——不，不是美国的——是欧洲的，哪一国的我说不上。劳工是山民，经理是各国欧洲人。他们来来去去都要经过这座城——常经过这家饭店——今晚说不定就能见上几个。那是一伙怪人，不跟我们奥利法人随意往来。
-
-===Original===
-
-I am told they are growing as wealthy as Rockefeller. There are no English among them, I think﻿—Slavs mostly, with some Italians and now and then a German, so I do not come across them in the way of business, and it would appear that they have no time for pleasure.﻿ ﻿… May I ask, Sir Archibald, for what purpose especially you honour us with a visit? I want to know how best I can serve you.”
-Archie wrinkled his brow. “You are very kind, Don Alejandro. The fact is we’re here mainly for the fun of it. This is a sort of belated honeymoon trip. Also, I’d like to know something about the politics of Olifa and South America generally. You see, I’m a Member of Parliament, and I’ve an idea that this part of the globe may soon become rather important. I have brought several introductions.”
-Don Alejandro waved his hand deprecatingly.
-“That will be readily arranged. Your Minister is on leave, and the Embassy has left you in my hands. Without doubt you will be received by our President. I myself will take you to our Minister for External Affairs, who is my second cousin. Our Minister of Finance will expound to you our extravagant prosperity. But of politics in the old sense you will find little. We are too rich and too busy. When we were poor we talked government all the day. And we had revolutions﻿—dictatorships tempered by revolutions. My father more than once saved his neck by the good blood of his racing stable. But now we are very tame and virtuous. Our Government is rich enough to be enlightened, and our people, being also rich, do not trouble their heads about theories. Even the peons on the estancias and the vaqueros in the hills are content. Olifa is﻿—how do you say?﻿—a plutocratic democracy﻿—a liberal plutocracy. Once it was a battered little packet-boat, now it is a great liner careless of weather and tides. It has no problems, this fortunate country.”
-“Jolly place for a holiday,” said Archie. “Well, we mean to have a good look round. What do you advise?”
-Don Alejandro became lyrical. “You can go south for eight hundred miles in an ever-widening plain. There you will see such orange groves as the world cannot match, and nearer the mountains the savannahs which are the richest pasture on earth. I will write to my cousin at Veiro, and he will entertain you at the stud farm which was once my father’s.
-
-===Chinese===
-
-听说他们一个个富得快赶上洛克菲勒。里头我想没有英国人——多半是斯拉夫人，有些意大利人，偶尔一个德国人，所以生意上我碰不到他们，而且他们似乎也无心消遣。……可否请问阿奇博尔德爵士，您此番惠临，特为的是什么事？我想知道怎样效劳最好。”
-阿奇皱起眉头。“您太客气了，堂阿莱汉德罗。实情是，我们来主要是图个乐趣。这算是趟迟来的蜜月旅行。另外，我也想了解一下奥利法乃至南美一般的政局。您知道，我是议员，我有种预感，地球的这一角不久可能相当要紧。我带了好几封介绍信呢。”
-堂阿莱汉德罗不以为然地摆摆手。
-“那都好办。你们公使休假去了，使馆把您交托给我。毫无疑问总统会接见您。我亲自带您去见外务部长，他是我的远房表弟。财政部长会向您宣讲我们蒸蒸日上的繁荣。可要说老意义上的政治，您找不着多少。我们太富，也太忙。穷的时候，我们成天谈国政。我们还有过革命——被革命冲淡的独裁。我父亲不止一次靠他马场里那些良马的血统保住了脖子。如今我们驯顺得很，也规矩得很。政府富得足以开明，人民也富，便不拿理论来烦神。连庄园上的雇工、山里的牧牛人都安居乐业。奥利法是——你们怎么说来着？——财主的民主国——开明的财主政治。从前它是一条破破烂烂的小邮船，如今是一艘不把风雨潮汐放在眼里的大邮轮。这个幸运的国家没有难题。”
-“度假倒是块好地方，”阿奇说，“那么，我们打算好好转一圈。您有何高见？”
-堂阿莱汉德罗兴致大发。“您可以往南走八百英里，走进一片越走越宽的平原。那里有举世无双的橘林，靠近山的地方有世上最丰美的草原牧场。我写信给维罗的表兄，让他去那座从前属于我父亲的种马场款待你们。
-
-===Original===
-
-It will not be like an English Sunday afternoon in the country, where a fat stud groom with a bunch of carrots takes the guests round the stables. It is a wild place between the knees of the hills, but there is some pretty horseflesh there.”
-“Can I get up into the mountains?” Archie put in, but Don Alejandro was not to be interrupted.
-“You must visit our great cities, for Olifa, though the capital, is not the largest. Cardanio has now four to five hundred thousand souls. That is the port from which our fruits and hides and frozen beef are shipped. And there is Alcorta in the hinterland, which is our little Birmingham. But madame will weary of these commercial glories. She will be happier, I think, among the horses at Veiro, or in some pretty hacienda.﻿ ﻿…”
-Janet Roylance had paid little heed to the conversation, being engaged in studying the slowly increasing number of diners.
-“I would like to go into the mountains,” she said. “I saw them from far out at sea, and they looked like the battlements of Paradise.”
-“A very savage Paradise you would find it, Lady Roylance. None of your green Swiss valleys with snow-peaks rising from meadows. It is all dusty and bare and cruel. Take my advice and be content with our sunny estancias﻿—”
-“Look at these chaps, Janet,” said Archie suddenly. “There’s a queer class of lad for you!”
-Don Alejandro fixed his eyeglass and regarded four men who had taken their seats at a table a little way off. It was a curious quartet. There was a tall man with hair so pale that at first sight he looked like an albino; he had a bony face and skin like old parchment, but from his bearing it was clear that he was still young. Two were small and dark and Jewish, and the fourth was a short burly fellow, with the prognathous jaw of a negro but the luminous eyes of a Latin. All were dressed in well-cut evening clothes, and each wore in his buttonhole a yellow flower﻿—to Archie it looked like a carnation. The notable things about them were their extreme pallor and their quiet. They sat almost motionless, speaking very little and showing that they were alive by only the tiniest gestures. A waiter brought them caviar, and poured champagne into their glasses, and as they moved their arms to eat and drink they had an odd suggestion of automata.
-Don Alejandro dropped his eyeglass. “From the Gran Seco,” he said. “That is the ‘type Gran Seco.’
-
-===Chinese===
-
-那可不像英国乡下的星期天下午，一个胖马夫拿一把胡萝卜领着客人逛马厩。那是山膝之间的一处野地方，可那儿有些相当漂亮的马。”
-“我能进山么？”阿奇插嘴，可堂阿莱汉德罗不肯被打断。
-“您务必去看看我们的大城市，奥利法虽是都城，却不是最大的。卡达尼奥如今有四五十万人口。我们的水果、皮革、冻牛肉都从那个港装船。内陆还有阿尔科塔，那是我们的小伯明翰。不过这些工商胜景，夫人会看腻的。她待在维罗的马群里，或哪处漂亮的庄园里，会更开心。……”
-珍妮特·罗伊兰斯一直没大听他们谈话，只顾端详渐渐多起来的用餐人。
-“我想进山，”她说，“我在老远的海上望见了它们，它们像天堂的雉堞。”
-“您会发现那是个蛮荒的天堂，罗伊兰斯夫人。那可不是你们瑞士的青山谷，雪峰从草甸上拔起。那里处处是尘土、赤裸和严酷。听我的劝，知足常乐，守着我们的向阳庄园吧——”
-“珍妮特，你瞧那几个家伙，”阿奇忽然说，“好一班古怪的小子！”
-堂阿莱汉德罗架上单片眼镜，打量在不远处一张桌边落座的四个人。那是古怪的四人组。一个高个子，头发淡得乍看像个白化病人；瘦骨脸，皮肤像旧羊皮纸，但从做派看得出他还年轻。两个矮小黝黑的犹太人，第四个矮壮墩实，长着黑人式的突颌，却有一双拉丁人的亮眼睛。四人穿的夜礼服都剪裁得体，扣眼里各簪一朵黄花——阿奇看像石竹。他们最惹眼的是极度的苍白和安静。他们几乎一动不动地坐着，很少说话，只以最细小的手势表示自己活着。侍者端来鱼子酱，往杯里斟香槟，他们抬臂吃喝时，隐约有种机器人的味道。
-堂阿莱汉德罗放下眼镜。“大旱原来的，”他说，“那就是‘大旱原型’。”
-
-===Original===
-
-European, I think﻿—the tall man might be a Swede﻿—going from or returning to their place of work. No. I do not know anyone of them. Olifa is full of these birds of passage, who linger only for a day. They do not mix with our society. They are civil and inoffensive, but they keep to themselves. Observe the chic of their clothes, and the yellow buttonholes. That is the fashion of the copper magnates.”
-“They look to me like pretty sick men,” said Archie.
-“That, too, is their fashion. Those who go to that uncouth place speedily lose their complexions. It may be the copper fumes or some fever of the hills.”
-“I should rather like to go there,” said Archie.
-Don Alejandro laughed.
-“Ah, you are intrigued. That is like an Englishman. He must be forever hunting romance. No doubt a visit to the Gran Seco can be accomplished, but it must first be arranged. The railway beyond Santa Ana is not for the public. It is owned by the company, and their permission is necessary to travel on it. Also there must be a permit from the Gobernador of the province, who is also the Company’s president, for the workers in the mines are a brutal race and the rule of the Gran Seco must be like the rule of a country in wartime.﻿ ﻿… If you wish, I will put the matter in train. But I do not think it is quite the place for a lady. Such cheeks as madame’s are not for the withering airs of the hills.”
-“I will follow the Olifero custom,” said Janet. “Your ladies, Don Alejandro, are very fond of pearl powder.”
-The restaurant was filling up. It appeared that many Oliferos were dining, for large lustrous women’s eyes looked out of dead-white faces. At the far end of the room, close to the band, a noisy party took their seats at a table. They were all young, and, since they had not troubled to change, their clothes made a startling blotch of colour among the sober black and white of the other guests. All looked as if they had just left a golf-course, the men in knickerbockers of white flannel and both sexes in outrageous jumpers.
-“Behold our protectors!” said Don Alejandro with a touch of acid in his tone. “Behold the flower of Yanqui youth! No. I do not know them﻿—for that you must ask my colleague, Señor Wilbur. But I know where they come from. They are from the big Yanqui yacht now in the harbour. It is called the *Corinna*.”
-“Good lord! That was Mike Burminster’s boat.
-
-===Chinese===
-
-欧洲人吧——那高个子没准是个瑞典人——正去上工，或是完工回来。不，我一个也不认识。奥利法满是这类过路鸟，只歇一天脚。他们不与我们的社交圈往来。客气，无害，但自成一体。瞧他们衣着的考究，瞧那黄扣眼。那是铜业大亨的时兴。”
-“我看他们像一伙病人，”阿奇说。
-“那也是他们的时兴。去那荒僻地方的人，脸色很快败掉。也许是铜的烟气，也许是山里什么热病。”
-“我倒挺想去那儿看看，”阿奇说。
-堂阿莱汉德罗笑了。
-“啊，您被勾起兴致了。英国人就是这样，永远要猎奇探幽。去大旱原一趟，无疑办得到，但先得安排。圣安娜以外的铁路不对公众开放，那是公司的产业，乘车须得他们许可。还须有省总督的许可——总督也就是公司的总裁——因为矿上工人是凶悍的一族，大旱原的治理必须像战时治理一个国家。……您若有意，我可以着手去办。不过我想那里究竟不是太太去的地方。夫人这样的脸颊，可不是给山上的风霜吹的。”
-“那我入乡随俗，”珍妮特说，“贵国的太太们，堂阿莱汉德罗，不是都很爱珍珠粉么。”
-餐厅渐渐坐满。看来有许多奥利法人在用晚餐，因为一张张死白的脸上，睁着大而油亮的妇人眼睛。屋子尽头靠近乐队处，一伙吵吵嚷嚷的人在桌边坐下。都是年轻人，又懒得换衣服，在满座端庄的黑白两色中间，他们的衣着像一大块刺眼的色斑。个个都像刚下高尔夫球场，男人穿白色法兰绒灯笼裤，男女都套着花哨扎眼的运动毛衫。
-“瞧，我们的保护者们！”堂阿莱汉德罗话里带了点酸味。“瞧美国仔的青年菁华！不，我不认识他们——这您得问我的同事威尔伯先生。可我知道他们从哪儿来。从港里那条美国大游艇上来。艇名叫‘科琳娜’号。”
-“天哪！那不是迈克·伯明斯特的船么。
-
-===Original===
-
-I didn’t know he had sold it.” Archie regarded the party with disfavour.
-“I do not know who is the present owner, except that he is a Yanqui. The guests I should judge from their appearance to have sprung from Hollywood.”
-“They were lunching here today,” said Janet. “I saw them when Archie was inquiring about his lost kit-bag.﻿ ﻿… There was a girl among them that I thought I must have seen before.﻿ ﻿… I don’t see her here tonight.﻿ ﻿… I rather like the look of them, Don Alejandro. They are fresh, and jolly, and young.”
-“Believe me, they will not repay further acquaintance, Lady Roylance.” Don Alejandro was unconsciously imitating his Castilian mother. “They come here in opulent yachts and behave as if Olifa were one of their vulgar joy-cities. That is what they call ‘having a good time.’ Yanqui youth, as I have observed it, is chronically alcoholic and amorous, and its manners are a brilliant copy of the parrot-house.”
-The three had their coffee in the spacious arcade which adjoined the restaurant. It was Don Alejandro’s turn to ask questions, and he became for a little the English exile, seeking eagerly for news﻿—who had married whom, what was thought in London of this and that﻿—till Olifa dropped from him like a mantle and he felt himself once more a European. Presently their retreat was invaded by other diners, the band moved thither from the restaurant, and dancing began in a cleared space. The young Americans had not lingered over their meal, and had soon annexed the dancing-floor. Fragments of shrill badinage and endearments were heard in the pauses of the music.
-Don Alejandro advised against liqueurs, and commended what he called the Olifa Tokay, which proved to be a light sweet wine of the colour of sloe-gin. Holding his glass to the corona of light in the centre of the patio, he passed from reminiscence to philosophy.
-“You are unfortunate pilgrims,” he said. “You come seeking romance and I can only offer the prosaic. No doubt, Sir Archibald, you have been led to believe that we Latin Americans are all desperadoes, and our countries a volcanic territory sputtering with little fires of revolution. You find instead the typical bourgeois republic, as bourgeois as the United States. We do not worry about liberty, for we have learned that wealth is a better and less troublesome thing.
-
-===Chinese===
-
-我不知道他已经卖了它。”阿奇带着反感打量那一伙人。
-“现在的船主是谁我不清楚，只知道是个美国仔。至于客人，看他们的做派，我看是从好莱坞蹦出来的。”
-“今天中午他们在这儿吃的午饭，”珍妮特说，“阿奇打听他丢了的行李袋时我看见的。……里头有个姑娘，我觉得从前准见过。……今晚她不在。……我倒挺喜欢他们的样子，堂阿莱汉德罗。鲜亮，快活，年轻。”
-“相信我，再往下认识就不值了，罗伊兰斯夫人。”堂阿莱汉德罗不知不觉学起了他那位卡斯蒂利亚母亲。“他们坐着阔气游艇来，把奥利法当成他们哪个俗气的游乐城。这就是他们所谓的‘玩个痛快’。据我看，美国仔的青年常年泡在酒和爱情里，做派则是鹦鹉馆里学来的漂亮翻版。”
-三人在餐厅旁边宽敞的拱廊里喝咖啡。这回轮到堂阿莱汉德罗发问了，一时间他成了个英国流亡客，急切地打听消息——谁娶了谁，伦敦对这事那事怎么看的——直到奥利法像一件斗篷从他身上滑落，他自觉又是个欧洲人了。不久他们的清静角落被别的用餐人侵占，乐队从餐厅移了过来，在清出的一块空地上开始奏舞曲。那群美国年轻人吃饭不肯多耽搁，很快占领了舞池。音乐歇处的间隙里，飘来尖利的调笑和情话的碎片。
-堂阿莱汉德罗劝他们别喝利口酒，荐了一样他称作奥利法托卡伊的酒，端上来是一种野梅金酒颜色的甜淡酒。他把酒杯举向天井中央那圈灯光，从怀旧谈进了哲理。
-“你们是运气不好的香客，”他说，“来寻浪漫，我却只能奉上平淡。毫无疑问，阿奇博尔德爵士，人家让您相信我们拉美人大半是亡命徒，我们的国家是块喷着革命小火头的火山地。可您找到的却是典型的市侩共和国，和美国一样市侩。我们不操心自由，因为我们已经懂得，财富是更好、也更省心的东西。
-
-===Original===
-
-In the old days we were always quarrelling with our neighbours, and because we conscripted our youth for our armies there was discontent and presently revolution. Now we are secure, and do not give occasion for discontent.”
-“Someone told me that you had a pretty effective army.”
-“We have a very effective police. As for our army, it is good, no doubt, but it is small. For what should we use our army? We have no ambition of conquest, and no enemy against whom we need defence.”
-“Still, you can’t count on perpetual peace, you know. You are rich, and wealth means rivals.”
-“Have we not the League of Nations?” Don Alejandro cried merrily. “Is not Olifa even now a member of the Council? And is there not the Monroe Doctrine, invented by the great-grandfathers of those depraved children who are dancing yonder?”
-“Oh, well, if you like to put it that way﻿—”
-“I do not like to put it that way. I do not believe in the League of Nations, and I do not love the United States, and I regard the Monroe Doctrine as an insult to my race. But what would you have, my dear Sir Archibald? We have chosen prosperity, and the price we pay for it is our pride. Olifa is a well-nourished body without a soul. Life and property are as safe here as in England, and what more can the heart of man desire? We have a stable Government because our people have lost interest in being governed. Therefore I say, do not propose to study our politics, for there is nothing to study. To you in England, with a bankrupt Europe at your door and the poison of Communism trickling into your poverty, politics are life and death. To us, in our sheltered Hesperides, they are only a bad dream of the past. There is no mystery left in Olifa.﻿ ﻿…”
-As Don Alejandro spoke, the four men from the Gran Seco were moving through the arcade. They held themselves stiffly, but walked as lightly as cats, deftly steering their way among the tables and at the same time keeping close together. They looked neither to right nor left, but, as they passed, Janet and Archie had a good view of their waxen faces. The eyes of all﻿—the pale eyes of the tall man, the beady eyes of the Jews, and the fine eyes of the Latin﻿—had the same look of unnatural composure, as if the exterior world did not exist for them and they were all the time looking inward in a profound absorption. They had something of the eery detachment of sleepwalkers.
-
-===Chinese===
-
-从前我们总和邻国吵架，因为征青年入伍，积下怨气，不久就闹革命。如今我们安稳了，也招不来怨气。”
-“有人跟我说，你们有一支相当顶用的军队。”
-“我们有一支很顶用的警察。至于军队，无疑不坏，但规模小。我们要军队做什么？我们没有征服的野心，也没有需要防御的敌人。”
-“可你不能指望永久和平啊。你们富，富就有对手。”
-“我们不是有国际联盟么？”堂阿莱汉德罗快活地叫起来。“奥利法此刻不还是国联行政院的成员么？不是还有门罗主义么——那可是在那边跳舞的那群堕落娃娃的曾祖父们发明的。”
-“哦，好吧，你要愿意这么说——”
-“我不愿意这么说。我不信国际联盟，我也不爱美国，我还把门罗主义看作对我们种族的侮辱。可您要我怎样呢，亲爱的阿奇博尔德爵士？我们选中了繁荣，付出的代价是自尊。奥利法是一具养得肥肥的躯体，没有灵魂。这里的生命和财产和在英国一样安全，人心还能更求什么呢？我们的政府稳当，因为人民对被治理已失去兴趣。所以我说，别打算研究我们的政治了，没什么可研究的。对你们英国人，门口躺着破产的欧洲，共产主义的毒液滴进你们的穷困，政治是生死攸关。对我们，在我们这荫蔽的赫斯珀里得斯园里，政治只是往昔一场噩梦。奥利法再没有秘密了。……”
-堂阿莱汉德罗说话的时候，那四个大旱原的人正穿过拱廊。他们身子挺得僵直，脚下却轻得像猫，灵巧地在桌间择路，同时紧紧靠作一堆。他们左右都不看，可走过时，珍妮特和阿奇把他们蜡黄的脸看了个正着。四双眼睛——高个子的浅色眼睛，两个犹太人的豆子眼，拉丁人那双秀目——都带着同一种不自然的镇定，仿佛身外世界对他们并不存在，他们一直在深深出神地向内看。他们有几分梦游者那种令人发冷的超然。
-
-===Original===
-
-Don Alejandro was talking again.
-“Be content, my friends, with what we can offer﻿—our beauty and our civilisation. Think of us as a little enclave of colour between the glooms of the great sea and the clouds of the great mountains. Here man has made a paradise for himself, where during his short day of life he can live happily without questioning.”
-Archie had been looking at Janet.
-“I think we both want to go to the Gran Seco,” he said.
-
-===Chinese===
-
-堂阿莱汉德罗又说了起来。
-“知足吧，我的朋友，满足于我们能奉献的——我们的美景和我们的文明。把我们看作一小块颜色的飞地，夹在大海的幽暗与大山的云雾之间。人在这里为自己造了一座乐园，在短短一生的白昼里，可以不经盘问，快快活活地过。”
-阿奇一直在看珍妮特。
-“我想我们两个都想去大旱原。”他说。
-
-### II / 二
-===Original===
-
-Archie left Janet writing letters and started out next morning to explore the city. The first taste of a foreign town was always to him an intoxication, and, in the hot aromatic sunshine of that month which for Olifa is the sweet of the year, the place seemed a riot of coloured and exultant life. He descended the broad terraced road which by easy gradients led from the hotel to the twisted streets of the old city. Some of the calles were only narrow ravines of shade, where between high windowless walls country mule-carts struggled towards the marketplace. Others were unhappily provided with screeching electric tramways, so that the passerby on foot or on a horse had to mount high on the ill-paved sidewalk to avoid destruction. Presently he came into a hot marketplace, where around an old Spanish fountain were massed stalls laden with glowing flowers and fruit, and strange unwholesome fishes, and coarse pottery, and garish fabrics, and country-woven straw hats. Through this medley Archie limped happily, testing his Spanish on the vendors, or trying with most inadequate knowledge to disentangle the racial mixture. The town Oliferos were a small race, in which he thought there must be considerable negro blood, but the countryfolk were well-made and upstanding, often with a classic and melancholy dignity in their faces. There were lean, wild-looking people, too, whose speech was not any kind of Spanish, with an odd angle to their foreheads and the shyness of an animal in their small anxious eyes, who squatted in their dark ponchos beside their mules and spoke only to each other. An Indian breed, thought Archie﻿—perhaps from the foothills.
-A maze of calles took him to the main Plaza, where a great baroque cathedral raised its sculptured front above a medley of beggars and vendors of holy medals. The square was shamefully paved, the façades of the old Spanish houses were often in disrepair, but the crumbling plaster and the blotched paint blended into something beautiful and haunting. Here it was very quiet, as if the city hushed itself in the environs of the house of God. To Archie it seemed that he was looking upon that ancient Olifa, before the hustling modern world was born, Olifa as it had appeared to the eyes of Captain Cook’s sailors when they landed, a city which kept the manners and faith of sixteenth-century Spain.
-
-===Chinese===
-
-阿奇把珍妮特留下写信，第二天一早自己出门去逛这座城。初到一座外国城市，对他向来是件叫人沉醉的事，而在奥利法一年中最甜美的这个月份的热辣芳香的阳光里，这地方简直是一场彩色而欢腾的生命的狂欢。他顺着宽阔的梯级大道往下走，坡度平缓，从旅馆一直通到老城那些扭曲的街巷。有些街巷只是窄窄的阴凉深谷，高高的无窗高墙之间，乡下的骡车挣扎着往市场去。另一些街巷不幸装了吱吱尖叫的电车，步行的或骑马的行人只好登上铺得糟糕的人行道高处，免遭碾压。不久他走进一片热烘烘的集市，一座西班牙老喷泉四周挤满摊子，摆着鲜亮的鲜花水果、样子可疑的怪鱼、粗陶、艳俗的布匹和乡下织的草帽。阿奇一瘸一拐却快快活活地穿过这片杂凑，拿西班牙语跟小贩搭腔，又凭那点可怜的见识，试着分辨这种族的大杂烩。城里的奥利法人是个矮小种族，他看其中必有不少黑人血统；乡下人却身板周正、站姿挺拔，脸上常有一种古典而忧郁的尊严。还有瘦削、野性的人，说的话不是任何一种西班牙语，前额有个古怪的角度，小小的、不安的眼睛里有兽类的怯意，裹着深色斗篷蹲在骡子旁边，只彼此交谈。印第安血统，阿奇想——没准是山麓来的。
-一座迷宫似的街巷把他带到了大广场，一座宏大的巴罗克式大教堂，用它雕满花饰的正立面，俯临着一群乞丐和卖圣牌的小贩。广场的地面铺得不成体统，老西班牙宅子的立面也多失修，可剥落的灰泥和斑驳的油漆，调成了某种美丽而萦怀的东西。这里非常安静，仿佛全城在上帝之宅的近旁自觉瘠了声。在阿奇看来，他看到的是那个古老的奥利法，是喧嚣的现代世界诞生之前的奥利法，是库克船长的水手们登岸时眼中所见的奥利法——一座保存着十六世纪西班牙风习与信仰的城。
-
-===Original===
-
-He entered the church, and found a vast, cavernous darkness like the inside of a mountain, candles twinkling like distant glowworms, echoes of muttered prayers and the heavy sweetness of incense. After it the Plaza seemed as bright as a mountaintop.
-Another labyrinth brought him into a different world. The great Avenida de la Paz is a creation of the last twenty years, and runs straight as a ruler from the villas of the most fashionable suburb to the old harbour of the city. In its making it has swallowed up much ancient derelict architecture, and many nests of squalid huts, but, since it was built with a clear purpose by a good architect, it is in itself a splendid thing, in which Olifa takes a fitting pride. Where Archie struck it, it was still residential, the home of the rank and fashion of the city, with the white mass of the Government buildings and the copper dome of the Parliament House rising beyond it. But as he walked westward it gradually changed. Soon it was all huge blocks of flats and shops, with here and there the arrogant palace of a bank or shipping company.
-One of these caught Archie’s attention. It was an immense square edifice built of the local marble, with a flight of steps running up to doors like those of the Baptistry in Florence. Two sentries with fixed bayonets were on guard, and at first he thought it a Government office. Then his eye caught a modest inscription above the entrance﻿—**Administración de Gran Seco**. The name had stuck in his memory from last night’s talk﻿—linked with the sight of the four copper magnates and Don Alejandro’s aloofness. The Gran Seco was a strange and comfortless place, and it was perched far up in the mountains. This gorgeous building was at variance with the atmosphere with which the name was invested for him, and he stared with lively curiosity at its magnificence.
-Suddenly the great doors opened and a man came out, escorted by two bowing porters. The sentries saluted, a big limousine drew up, and he was borne away. Archie had a glimpse of a tall figure in dark grey clothes, and, what seemed out of keeping with the weather, a bowler hat. The face was middle-aged and bearded﻿—a trim black beard like a naval officer’s. As he passed, the man had glanced at him, and, even in that short second of time, there was something in those eyes which startled him. They seemed so furiously alive.
-
-===Chinese===
-
-他走进教堂，里面是巨大洞窟似的黑暗，像山的内部，蜡烛像远处的萤火虫一样眨眼，回响着喃喃的祷声和香炉浓甜的气味。从教堂出来，广场亮得像山顶。
-又一座迷宫把他带进另一个世界。宽阔的和平大道是近二十年的产物，直得像一把尺子，从最时髦郊区的别墅区一直通到老港。修它的时候吞掉了不少古代的残破建筑和成片的肥脏棚屋，但它出自一位好建筑师之手、怀着明确的目的，本身便是一件辉煌的东西，奥利法对它怀着相称的自豪。阿奇撞上它的那段还算是住宅区，城中富贵时髦人家的地界，再往外，政府大楼的白色巨块和国会大厦的铜穹顶拔地而起。可他往西走，它渐渐变了。不久两边尽是巨大的公寓和商铺楼群，间或立着一家银行或航运公司倨傲的宫殿。
-其中一座引住了阿奇的目光。那是一座巨大的方形建筑，用本地大理石砌成，一道台阶直上大门，门像佛罗伦萨洗礼堂的门。两名上了刺刀的哨兵站岗，起初他当它是座政府机关。随后他奄见门楣上一方不大的铭文——**大旱原行政署**（Administración de Gran Seco）。昨夜的谈话让这名字在他记忆里生了根——同四位铜业巨头的模样、堂亚历杭德罗的冷淡连在一起。大旱原是个古怪而不舒服的地方，高高地蹲在山里。这座华丽的建筑，同这名字在他心里染上的氛围全不相称，他怀着活跃的好奇，盯着它的富丽看。
-忽然大门开了，一个人走了出来，两名躬身的门房随侍。哨兵敬礼，一辆大轿车驶近，把人接走了。阿奇奄见一个穿深灰衣服的高个子身影，还有那顶与天气不相称的圆顶硬礼帽。那脸是中年、有须——一部修剪齐整的黑胡子，像海军军官的。经过时，那人朝他望了一眼，哪怕只那一秒钟，那双眼睛里也有种叫他吃惊的东西。它们活跃得吓人。
-
-===Original===
-
-There was nothing inquisitive in them, but they were searching, all-embracing. Archie felt that this was one who missed nothing and forgot nothing; he had had an impression of supreme competence which was as vivid as an electric shock. No wonder the Gran Seco was a success, he thought, if it had men of that quality in its management.
-The broad pavements, the double line of trams, the shopwindows as soberly rich as those of the Rue de la Paix, the high white buildings narrowing in the distance to enfold a blue gleam of the sea, made an impressive picture of wealth and enlightenment. There was a curious absence of colour, for the people he passed seemed all to be wearing dark clothes; they were a quiet people, too, who spoke without the southern vehemence. Emancipation had come to the ladies of Olifa, for there were many abroad, walking delicately on the pavement, or showing their powdered prettiness in motorcars. Here was none of the riotous life of the old quarter, and Archie had an impression of the city as elaborately civilised and of its richer inhabitants as decorous to the point of inanity. There were no peasants to be seen, nor a single beggar; the Avenida de la Paz seemed to be kept as a promenade for big business and cultivated leisure. Archie grinned when he remembered the picture he had formed of Olifa, as a decadent blend of ancient Spain and second-rate modern Europe, with a vast wild hinterland pressing in upon its streets. The reality was as polished and secure as Paris﻿—a reticent Paris, with a dash of Wall Street.
-One splash of colour caught his eye. It came from a big touring car, which had drawn up at the pavement’s edge and had disgorged its occupants. The driver was a young man strangely clad in starched linen knickerbockers, a golf-jumper designed in a willow-plate pattern of blue and white, pale blue stockings, and a wide-brimmed straw hat. He sat negligently at the wheel, and as Archie stared at him he tilted his hat over his brow. Presently there emerged from the shop two girls and a second youth﻿—the youth in snowy white flannels with a scarlet sash, and the girls in clothes the like of which Archie had never seen, but which in his own mind he classed as the kind of thing for a tropical garden-party.
-
-===Chinese===
-
-里面没有好奇，只有搜索，包罗一切的搜索。阿奇觉得，这是一个不漏过任何事、不忘掉任何事的人；他得到的那种至高才干的印象，像电击一样鲜明。难怪大旱原能成事，他想，若它的管理层里有这等人物。
-宽阔的人行道，双轨的电车，像巴黎和平街（Rue de la Paix）橱窗一般雅而不炫的店窗，高高的白色楼群在远处收拢，围出一线蓝色海光，合成一幅叫人难忘的富裕与文明的图景。这里出奇地缺少色彩，因为他一路经过的人似乎都穿深色衣裳；也是个安静的民族，说话没有南方人的激烈。奥利法的太太们得了解放，出门的很多，在人行道上款款走着，或在汽车里露出扑粉的俏脸。这里全无老城区那种喧闹的生命，阿奇得到的印象是：这城精致文明得过了头，富有的居民规矩得近乎无趣。看不见乡下人，也看不见一个乞丐；和平大道像是专门留作大生意和有教养的闲暇的散步场。阿奇想起自己先前给奥利法画的像——古西班牙加二流现代欧洲的颓废混合体，背后一大片荒野压着它的街道——不由咧嘴一笑。眼前这地方却光鲜安稳得像巴黎——一个收敛的巴黎，掺了一撮华尔街。
-一抹亮色撞进他眼里。那来自一辆大旅行车，它停在道边，把乘客吐了出来。司机是个衣着古怪的年轻人，浆过的亚麻灯笼裤，一件柳纹青花瓷图案的高尔夫毛衫，淡蓝长袜，一顶宽边草帽。他懒散地坐在方向盘后，见阿奇盯着他，便把帽子往眉棱上一压。不久店里又走出两个姑娘和另一个青年——青年一身雪白法兰绒，系一条猩红腰带；姑娘们那身衣裳，阿奇平生没见过，心里归类为“热带游园会专用”。
-
-===Original===
-
-He noticed, since the extreme shortness of their skirts made their legs their most notable feature, that they had black patent-leather shoes with silver buckles, and wonderful shot-silver stockings.
-“You all right, honey?” one of them addressed the driver.
-“Fine. Got the candy you want?”
-Then an argument arose between the two girls and the other youth, an argument conducted in a dialect unintelligible to Archie, and in voices which forcibly reminded him of the converse of a basket of kittens. The four in that discreet monochrome place were indecently conspicuous, but they were without modesty, and among the stares and whispers of the crowded pavement conducted their private dispute with the freedom of children. The driver at last grew bored.
-“Aw, come on, Baby,” he cried. “Get off the sidewalk and come aboard. We got to hustle.”
-They obeyed him, and the car presently slid into the traffic, the driver’s hat still tilted over his brows. Archie believed that he recognised one of the young women as a member of the party from the American yacht who had been dining in the hotel restaurant the night before. He rather resented their presence in Olifa. These half-witted children of pleasure were out of the picture which he had made for himself; they even conflicted with Olifa’s conception of herself. “The United States,” he told himself, “won’t be too popular in Latin America if it unlooses on it much goods of that type.”
-At last the Avenida passed from shops and offices into a broad belt of garden, flanked on one side by the Customs House and on the other by the building which housed the Port authorities. Beyond them lay the green waters of the old harbour, and the very spot where the first Conquistadors had landed. The new harbour, where the copper from the Gran Seco was shipped, lay farther south, close to the railway-stations; the old one was now almost unused except for fishing-boats, and as a landing-place for the yachts which berthed in the outer basin behind the great breakwater. To the north was a little plaza which was all that remained of the first port of Olifa. It was a picturesque half-moon of crumbling stone, and seemed to be mainly composed of cafés and cinema houses.
-Archie sniffed the salt breeze from the west, and limped cheerfully along the waterfront, for he loved to be near the sea.
-
-===Chinese===
-
-他注意到——因为裙子短到了家，两条腿成了她们最显眼的特征——她们穿黑漆皮鞋、缀银扣，配着闪光的银丝长袜。
-“没事吧，宝贝儿？”其中一个朝司机说。
-“好着呢。要的糖买到了？”
-接着两个姑娘同另一个青年争执起来，说的是一种阿奇听不懂的方言，那嗓音叫他死活想起一篮子小猫的对话。在那片拘谨的单色地方，这四个人显眼得不成体统，可他们毫无羞耻，在拥挤的人行道的盯视和窃语中间，像孩子一样随便吵他们的私架。司机终于腻了。
-“哎呀，来吧，宝贝，”他喊道，“离开人行道，上车。咱们得赶趟儿。”
-他们听了他，车不久滑进车流，司机的帽子仍旧压着眉棱。阿奇相信，他认出其中一个年轻女子，正是昨晚在旅馆餐厅用饭的那伙美国游艇上的人。他们对奥利法的在场，他颇有点不痛快。这班半痴的寻欢的孩子，不合他给自己画的那幅图，甚至同奥利法对自身的看法也相抵触。“合众国，”他对自己说，“要是老往拉丁美洲撒这路货色，在这儿不会太得人心的。”
-最后，大道走出商铺与写字楼，进入一条宽阔的园林带，一边是海关大楼，另一边是港务局的所在。再往外，便是老港的绿水，和首批征服者当年登陆的那处地方。新港——大旱原的铜就从那里装船——在更南边，紧挨着火车站；老港如今几乎只有渔船使用，外加那些停在外港大防波堤后面的游艇做登岸处。北面有个小广场，是奥利法第一座港口仅存的遗存，一弯如画的、石块剥蚀的半月形，看起来主要由咖啡馆和电影院构成。
-阿奇嗅着西面来的带咸味的风，一瘸一拐却兴致很高地沿着滨水走，因为他喜欢捾着海。
-
-===Original===
-
-In the outer basin he saw the funnels and top-gear of the yacht *Corinna*, on which he had aforetime enjoyed the Duke of Burminster’s hospitality. It annoyed him that his friend should have sold or chartered it to the kind of people he had seen in the motorcar.
-A launch from the yacht was even then approaching the landing-stage. Archie could read the name on a sailor’s jersey. Two men were landed, one who looked like a steward, and the other a thickset fellow in an engineer’s overalls. They separated at once, and the second of the two walked in Archie’s direction. Archie had a bad memory for faces, but there was something in this figure which woke recollection. As they came abreast and their eyes met, both came half unconsciously to a halt. The man seemed to stiffen and his right hand to rise in a salute which he promptly checked. He had a rugged face which might have been hewn out of mahogany, and honest, sullen, blue eyes.
-“Hullo,” said Archie, “I’ve seen you before. Now, where on earth﻿ ﻿… ?”
-The man gave him no assistance, but stood regarding him in a sulky embarrassment. He sniffed, and in lieu of a handkerchief drew his hand across his nose, and the movement stirred some chord in Archie’s memory.
-“I’ve got it. You were with General Hannay. I remember you in that black time before Amiens. Hamilton’s your name, isn’t it? Corporal Hamilton?”
-Like an automaton the figure stiffened. “Sirr, that’s my name.” Then it relaxed. It was as if Archie’s words had recalled it for a moment to a military discipline which it hastened to repudiate.
-“Do you remember me?”
-“Ay. Ye’re Captain Sir Erchibald Roylance.” There was no “sirr” this time.
-“Well, this is a queer place to foregather. I think the occasion demands a drink. Let’s try one of these cafés.”
-The man seemed unwilling. “I’m a wee bit pressed for time.”
-“Nonsense, Hamilton, you can spare five minutes. I want to hear how you’ve been getting on and what landed you here. Hang it, you and I and the General went through some pretty stiff times together. We can’t part on this foreign strand with a how-d’ye-do.”
-Archie led the way to a café in the crescent of old houses which looked a little cleaner than the rest.
-“What’ll you have, Hamilton?” he asked when they had found a table. “You probably don’t fancy the native wine. Bottled beer? Or rum? Or can you face aguardiente, which is the local whisky?”
-
-===Chinese===
-
-外港里，他望见游艇“科琳娜”（Corinna）号的烟囱和桅上索具，他从前曾在艇上领受过伯明斯特公爵的款待。他的朋友竟把它卖掉或租给了方才汽车里那路人，这叫他恼火。
-一条从游艇放下来的小艇正靠向登岸台阶。阿奇认得出一名水手运动衫上的船名。艇上下来两个人，一个像是乘务员，另一个是穿技工工装的壮实汉子。两人随即分手，第二个朝阿奇这边走来。阿奇记性一向差，可这身影里有种东西唤起了回忆。两人走到并排、目光相接时，都半不觉地停了步。那人像是绷紧了，右手抬起来要行礼，又赶紧刹住。他有一张粗砺的脸，像红木里劈出来的，一双诚实的、愠怒的蓝眼睛。
-“喂，”阿奇说，“我见过你。可到底是在哪儿……？”
-那人不帮他忙，只站在那儿，愠愠地窘着望他。他抽了下鼻子，不用手帕，只拿手在鼻子上抹了一把，这动作拨动了阿奇记忆里的一根弦。
-“我想起来了。你跟着汉内将军。我记得你，在亚眠之前那段黑日子里。你叫汉密尔顿，对不对？汉密尔顿下士？”
-那身影像自动机器一样绷直了。“报告长官，是俺的名字。”随即又松下来。仿佛阿奇的话让它一时间回到了军纪里，而它又急着把军纪甩脱。
-“你还记得我么？”
-“记得。您是阿奇博尔德·罗伊兰斯爵士。”这回没有“报告长官”了。
-“嘿，这可是个蹊跷的碰头地方。我看这场合得喝一杯。咱们试试这几家咖啡馆。”
-那人像是不情愿。“俺时间有点紧。”
-“胡说，汉密尔顿，五分钟总是有的。我想知道你这些日子怎么过的，怎么跑到这儿来的。见鬼，你、我，还有将军，一起熬过多少苦日子。总不能在这外国的海滩上，道一声好就分手。”
-阿奇领路进了老房子那一弯里一家看着略干净些的咖啡馆。
-“你喝什么，汉密尔顿？”落座后他问。“本地酒你多半瞧不上。瓶装啤酒？还是朗姆？要不斗胆来一杯烧酒（aguardiente），本地人的威士忌？”
-
-===Original===
-
-“I’m a teetotaller. I’ll hae a glass o’ syrup.”
-“Well, I’m dashed.﻿ ﻿… Certainly﻿—I never drink myself in the morning. Now, about yourself? You’re a Glasgow man, aren’t you? Pretty warm place, Glasgow. Are you and the other soldier-lads keeping the Bolshies in order?”
-Hamilton’s mahogany face moved convulsively, and his blue eyes wandered embarrassedly to the door.
-“My opinions has underwent a change. I’m thinkin’ of anither kind of war nowadays. I’m for the prolytawriat.”
-“The devil you are!” Archie gasped. “So am I, but my opinions are still the same. What exactly do you mean?”
-The man’s embarrassment increased. “I’m for the proly﻿—prolytawriat. Us worrkers maun stick thegither and brek our chains. I’ve been fechtin’ for the rights o’ man.”
-“Fighting with what?”
-“Wi’ the pollis. That’s the reason I’m out here. I made Govan a wee thing ower het for me.”
-Archie regarded him with a mystified face, which slowly broke into a smile.
-“I’m sorry to say that you’re a liar, Hamilton.”
-“I’m tellin’ ye God’s truth,” was the reply without heat. Embarrassment had gone, and the man seemed to be speaking a part which he had already rehearsed.
-“No. You’re lying. Very likely you had trouble with the police, but I bet it wasn’t over politics. More likely a public-house scrap, or a girl. Why on earth you should want to make yourself out a Bolshie﻿ ﻿… ?”
-“My opinions has underwent a change,” the man chanted.
-“Oh, drat your opinions! You got into some kind of row and cleared out. That’s intelligible enough, though I’m sorry to hear it. What’s your present job? Are you in the *Corinna*?”
-“Ay, I cam out in her. I’m in the engine-room.”
-“But you know nothing about ships?”
-“I ken something aboot ship’s engines. Afore the war I wrocht at Clydebank.﻿ ﻿… And now, if ye’ll excuse me, I maun be off, for I’ve a heap o’ jobs ashore. Thank ye for your kindness.”
-“I call this a perfectly rotten affair,” said Archie. “You won’t stay, you won’t drink, and you keep on talking like a parrot about the proletariat. What am I to say to General Hannay when I meet him? That you have become a blithering foreign communist?”
-“Na, na. Ye maunna say that.” The man’s sullenness had gone, and there was humour in his eye. “Say that Geordie Hamilton is still obeyin’ orders, and daein’ his duty up to his lights.”
-“Whose orders?” Archie asked, but the corporal was already making for the door.
-
-===Chinese===
-
-“俺忌酒。俺来杯糖水。”
-“好家伙。……行——我自己上午也从不喝酒。说说你自己吧？你是格拉斯哥人吧？格拉斯哥，够热的。你们这些当兵的小伙子，把布尔什维克管得服服帖帖吧？”
-汉密尔顿那张红木脸抽搐了一下，蓝眼睛窘窘地往门口溜。
-“俺的见解变了。如今俺琢磨的是另一种仗。俺站在普罗——普罗塔里亚特一边。”
-“好家伙！”阿奇倒抽一口气。“我也算一个，可我的见解没变。你这话到底什么意思？”
-那人的窘迫更深了。“俺站在普罗——普罗塔里亚特一边。俺们做工的必须抱成团，砸碎锁链。俺一直在为人权而战。”
-“拿什么战？”
-“拿警察战。所以俺才跑到这儿来。俺把戈万闹得对俺来说有点太热了。”
-阿奇一脸迷惑地打量他，慢慢地迷惑化成了笑。
-“很遗憾地告诉你，你在撒谎，汉密尔顿。”
-“俺说的是上帝的实话。”回答不温不火。窘迫没了，这人像在背一段早已排演过的台词。
-“不，你在撒谎。你多半真跟警察有过麻烦，可我打赌不是为政治。多半是酒馆打架，或者为了个姑娘。你干吗非把自己编排成一个布尔什维克……？”
-“俺的见解变了。”那人像念经。
-“去你的见解吧！你是惹了什么乱子，跑出来了。这我懂，虽然听着难受。你眼下干什么营生？在‘科琳娜’号上？”
-“是，俺是搭她出来的。俺在机舱。”
-“可你根本不懂船？”
-“俺懂点船上的机器。战前俺在克莱德班克做工。……现在，您不见怪的话，俺得走了，岸上还有一大堆差事。谢谢您的好意。”
-“这算什么事儿，”阿奇说，“你不停留，不喝酒，还一个劲儿像鹦鹉一样念叨无产阶级。回头我见了汉内将军，叫他怎么交代？说您变成个满嘴胡话的外国共产党了？”
-“别，别。您可不能那么说。”那人的愠色没了，眼睛里有了笑意。“您就说，乔迪·汉密尔顿还在服从命令，还在照他的本分尽他的力。”
-“谁的命令？”阿奇问，可下士已经往门口去了。
-
-===Original===
-
-The young man walked back to the hotel in a reflective mood, and at luncheon gave Janet a summary of the events of the morning. He had been storing up his impressions of Olifa for her, and had meant to descant upon the old city and the market and the Cathedral Square, but he found these pictures obscured by his later experiences. “Most extraordinary thing. I ran up against a fellow who used to be Dick Hannay’s batman﻿—regular chunky Scots Fusilier and brave as a badger﻿—Hamilton they call him. Well, he had the cheek to tell me that he had changed his views and become a Bolshie and had consequently had to clear out of Glasgow. I swear the chap was lying﻿—could see it in his face﻿—but I’m puzzled why he should want to lie to me.﻿ ﻿… He says he has some kind of engineer’s job on the *Corinna*.﻿ ﻿… More by token, I saw a selection of the *Corinna* party in a motorcar in the Avenida. Dressed up like nothing on earth, and chattering like jays!”
-“We had them here this morning,” said Janet. “Pretty little savages with heads like mops. I’ve christened them the Moplahs.”
-“Was there a fellow in starched linen bags? He was the prize donkey.”
-Janet shook her head. “There was only one man with them and he wore white flannels. I can’t quite make them out. They behave like demented trippers, and are always pawing and ragging each other, but I came on the young man suddenly when I went to the bureau to ask about postage, and when the clerk couldn’t tell me he answered my question. His whole voice and manner seemed to change, and he became startlingly well-bred.﻿ ﻿… I want to explore the Moplahs. And I would rather like to see again the tall girl I had a glimpse of yesterday. I can’t get it out of my head that I’ve seen her before.”
-
-===Chinese===
-
-年轻人一路琢磨着走回旅馆，午饭时把上午的事捾着说了个大概。他把对奥利法的种种观感攒着留给珍妮特，本想好好讲讲老城、集市和大教堂广场，却发现这些图画全被后来的经历盖住了。“顶顶离奇的事。我撞见一个人，从前是迪克·汉内的勤务兵——方方正正一个苏格兰燧发枪手，胆子大得像獾——他们叫他汉密尔顿。嘿，他竟有脸对我说，他改了主张，成了布尔什维克，因此不得不滚出格拉斯哥。我发誓这家伙在撒谎——看他脸就看得出来——可我不明白，他干吗偏要对我撒谎。……他说他在‘科琳娜’号上干某种机械师的活。……还有一层，我在大道上看见‘科琳娜’号那伙人的一小撮，坐在汽车里。穿得人不人鬼不鬼，吵得像一群松鸦！”
-“他们今早在我们这儿，”珍妮特说，“漂亮的小野人，脑袋像拖把。我给他们起了名，叫‘拖把头’。”
-“有没有一个穿浆硬亚麻布袋裤的家伙？他是那群驴里的头奖。”
-珍妮特摇头。“跟他们一起的只有一个男人，穿白法兰绒。我有点摸不透他们。他们举动像发了疯的观光客，老是又抓又闹，可我去服务台问邮资、职员答不上来的时候，无意间撞见那青年，是他答了我的问题。他的嗓音和举止像是整个变了，一下子体面得吓人。……我要去探一探这班拖把头。还有，我也挺想再见见昨天奄了一眼的那个高挑姑娘。我总忘不掉，我从前在哪儿见过她。”
-
-### III / 三
-===Original===
-
-On the following evening Janet and Archie dined as Don Alejandro’s guests at the Club de Residentes Extranjeros. The club, situated in one of the squares to the north of the Avenida, was a proof of Olifa’s wealth and her cosmopolitanism. In the broad cool patio a fountain tinkled, and between it and the adjoining arcades tropical plants in green tubs made the air fragrant. The building was for the most part a copy of an old Spanish town house, but the billiard-room was panelled in oak with a Tudor ceiling, the cardroom was Flemish, and the big dining-room Italian Renaissance. The night was freshly warm, with light airs stirring the oleanders, and, from the table which Don Alejandro had selected, the patio was a velvet dusk shot with gold and silver gleams like tiny searchlights.
-The only other guest was the American Consul. Mr. Roderick Wilbur was a heavy man, with the smooth pale face of eupeptic but sedentary middle-age. His years in Olifa had not mellowed his dry, high-pitched New England voice, or endowed him with a single Latin grace. He looked upon the other diners with the disapproving air of a Scots elder of the kirk surveying a travelling theatrical company, and the humour which now and then entered his eye was like the frosty twinkle of a very distant star.
-Don Alejandro was in a vivacious mood. He was the showman of his beloved city, but he was no less a representative of his beloved Europe; he wished the strangers to praise Olifa but to recognise him as a cosmopolitan. Archie and Janet satisfied his patriotism, for, having hired a car that afternoon and driven round the city, they overflowed in admiration.
-“You were right,” Janet told him. “There is no mystery in Olifa. It is all as smooth and polished as a cabochon emerald, and, like a cabochon, you can’t see far inside it. Your people have the satisfied look of London suburbanites on a Sunday up the river.”
-“Your police are too good,” said Archie. “One doesn’t see a single ragamuffin in the main streets. Janet and I prefer the old quarter. Some day, Don Alejandro, we want you to take us round it and tell us who the people are. They look like samples of every South American brand since the Aztecs.”
-“The Aztecs lived in Mexico,” Janet corrected.
-“Well, I mean the chaps that were downed by the Conquistadors.”
-Don Alejandro laughed.
-
-===Chinese===
-
-第二天晚上，珍妮特和阿奇应堂亚历杭德罗之邀，到外侨俱乐部（Club de Residentes Extranjeros）用晚餐。这俱乐部坐落在和平大道以北的一处广场里，是奥利法的财富与世界主义的明证。宽敞凉快的庭院里喷泉淙淙，喷泉与四周拱廊之间，绿盆里的热带植物熏香了空气。建筑大体仿一座西班牙老城宅，可台球室镶着橡木护板、都铎式天花板，牌室是佛兰德风味，大餐厅则是意大利文艺复兴式。夜里温暖清新，微风摇着夹竹桃，从堂亚历杭德罗挀定的桌子望出去，庭院是一片天鹅绒的暮色，金银的光斑像小小的探照灯不时闪过。
-另一位客人是美国领事。罗德里克·威尔伯先生是个沉甸甸的人，一张消化良好却久坐不动的中年人的白净光滑脸。在奥利法的这些年，没能让他的新英格兰干嗓子放软半分，也没给他添上一星半点拉丁人的风雅。他看其余用膳客人的神气，像一位审视流动戏班的苏格兰教会长老，偶尔进到他眼里的那点幽默，也像极远一颗寒星的冷光。
-堂亚历杭德罗今晚兴致勃勃。他是心爱城市的展示人，也同样是他心爱欧洲的代表；他愿客人夸奥利法，也愿客人认他是个世界公民。阿奇和珍妮特满足了他的爱国心——他们下午雇了车绕城一转，赞美之词溢于言表。
-“您说得对，”珍妮特对他说，“奥利法没有神秘。它光润平滑得像一颗弧面翡翠，而像弧面翡翠一样，望不进深处。您的人民一脸满足，像礼拜天溯河而上的伦敦郊区人。”
-“你们的警察太棒了，”阿奇说，“大街上看不见一个小流氓。珍妮特和我更喜欢老城区。堂亚历杭德罗，哪天我们要您带我们逛一圈，讲讲那些人都是谁。他们像是自阿兹特克以来南美各种牌子的人样。”
-“阿兹特克人在墨西哥。”珍妮特纠正。
-“呢，我是说被征服者放倒的那些家伙。”
-堂亚历杭德罗笑了。
-
-===Original===
-
-“Our old quarter is only a tourist spectacle, like the native city in Tangier. For the true country life you must go to the estancias and the savannahs. I have arranged by telegraph for your visit to my cousin at Veiro.”
-“And the Gran Seco?”
-“That also is in train. But it is more difficult and will take time.”
-“I said there was no mystery in Olifa,” Janet observed, “but I rather think I was wrong. There is the Gran Seco. It seems to be as difficult to get into it as into a munition factory. Have you been there, Mr. Wilbur?”
-The American Consul had been devoting serious attention to his food, stopping now and then to regard Janet with benevolent attention.
-“Why, yes, Lady Roylance,” he said. “I’ve been up to the Gran Seco just the once since it blossomed out. I’ve no great call to go there, for Americans don’t frequent it to any considerable extent.”
-“Wilbur hates the place,” said Don Alejandro. “He thinks that every commercial undertaking on the globe should belong to his countrymen, and it vexes him that the Gran Seco capital should be European.”
-“Don’t you pay any attention to Mr. Gedd,” said the big man placidly. “He’s always picking on my poor little country. But I can’t say I care for that salubrious plateau. I don’t like being shepherded at every turn as if I was a crook, and I reckon the Montana sagebrush is more picturesque. Also they haven’t much notion up there of laying out a township. They’d be the better of some honest-to-God Americans to look after the plumbing.”
-“See! He is all for standardising life. What a dull world the United States would make of it!”
-“That’s so. We prefer dullness to microbes. All the same, there’s things about the Gran Seco which you can see with half an eye aren’t right. I didn’t like the look of the miners. You never in your days saw such a hangdog, miserable bunch, just like some of our old Indian reservations, where big chief Wet Blanket and his wives used to drink themselves silly on cheap bourbon. And how in thunder does Castor get his labour? He’s got a mighty graft somewhere, but when I first came here the Gran Seco Indians were a difficult folk to drive. I’ve heard that in old times the Olifa Government had trouble with them over the conscription.”
-“They were savages,” said Don Alejandro, “and they are savages still.
-
-===Chinese===
-
-“我们的老城区只是给游客看的景致，像丹吉尔的土城。要看真正的乡下生活，得去牧场和稀树草原。我已发电报，安排你们去维罗我表亲那里做客。”
-“那大旱原呢？”
-“也已在办。但那更难，要花些时间。”
-“我说过奥利法没有神秘，”珍妮特说，“如今我看我说错了。还有个大旱原。进它似乎比进兵工厂还难。您去过么，威尔伯先生？”
-美国领事一直在专心致志对付他的食物，不时停下来，好心地端详珍妮特一眼。
-“去过，罗伊兰斯夫人，”他说，“自那地方发达起来，我上去过就那么一回。我也不大有由头去，因为美国人不大往那儿跑。”
-“威尔伯恨那地方，”堂亚历杭德罗说，“他认为全球每一桩买卖都该归他的同胞，大旱原的股本是欧洲的，就很叫他憋气。”
-“您别理会格德先生，”大个子不动声色地说，“他老是找我这可怜小国的荐儿。不过那个卫生的高原，我也说不上喜欢。我不爱走到哪儿都有人押着，把我当个骗子，我看蒙大拿的鼠尾草地还更好看些。再说，他们在那上头也根本不懂怎么规划一座镇子。该请几个货真价实的美国人去管管管道。”
-“瞧！他一门心思要把生活标准化。合众国要把世界弄成个多么乏味的地方！”
-“可不是。我们宁可乏味，不要细菌。话虽这么说，大旱原有些事儿，你一眼半眼就看得出不对劲。我不喜欢那些矿工的模样。你一辈子没见过那么一副晦气相，跟咱们老印第安保留地一模一样，‘扫兴’大酋长带着他的婆娘们，喝廉价波本喝得人事不省。再说，卡斯特到底是怎么弄到劳工的？他在哪一处有顶大的门道，可我刚来那阵，大旱原的印第安人是出了名难驱使的。我听说早年间奥利法政府为征兵的事跟他们闹过纠纷。”
-“他们是野人，”堂亚历杭德罗说，“如今也还是野人。卡斯特无疑有驾驭他们的本事，因为他本人，放大了看，就是个野人。”
-
-===Original===
-
-Castor has doubtless the art of dealing with them, for he himself is on the grand scale a savage.”
-Archie pricked up his ears.
-“Castor? Who is he?”
-“The Gobernador of the province. Also the President of the company.”
-“I saw a fellow coming out of the Gran Seco head office﻿—a fellow with a black beard, who didn’t look as if he missed much.”
-“That was Señor Castor. You are fortunate, Sir Archibald, for you, a new arrival, have already seen Olifa’s great man, and that is a privilege but rarely granted to us Oliferos. He descends upon us and vanishes as suddenly as a river mist.”
-“Tell me about him,” said Janet. “Where does he come from? What is his nationality?”
-Don Alejandro shook his head. “I do not know. Mr. Wilbur, who is a man of hasty judgments, will say that he is a Jew. He is certainly a European, but not a Spaniard, though he speaks our tongue. I can only say that he emerged out of nothing five years ago, and became at once a prince. He rules the Gran Seco, and its officials are altogether his creation. And since he rules the Gran Seco he rules Olifa. He has, as Mr. Wilbur would say, this country of mine by the short hairs.”
-“He don’t meddle with politics,” said the American, and Janet noticed that as he spoke he cast a quick glance around him, as if he did not wish to be overheard. Don Alejandro, too, had lowered his voice.
-“What nonsense!” said the latter. “He is money, and money is our politics today. Once we Latins of America were a great race. We were Europeans, with minds enlarged and spirits braced by a new continent. You are a soldier, Sir Archibald, and will remember that the bloodiest battles of last century were fought in La Plata and on the Uruguay. Our plains were the nursery of the liberties of Italy. But now we have but the one goddess. We are rich and nothing more. Soon we shall be richer, and then, my dear Wilbur, we shall be the devotees of your great country, which is the high-priest of riches.”
-“I can’t say that you’re showing any special devotion just at present,” said the other dryly. “My nationals﻿—thank God there aren’t many﻿—are about the most unpopular in this State. But quit talking about politics. We’re out to give you a good time, Lady Roylance, and we want to know just how you’d like us to set about it.”
-Janet was of a patient and philosophical temper, but Archie liked to take his sensations in gulps.
-
-===Chinese===
-
-阿奇竖起了耳朵。
-“卡斯特？他是谁？”
-“该省的总督。也是公司的总裁。”
-“我看见一个人从大旱原总署里出来——一个黑胡子家伙，那样子像什么都不放过的。”
-“那就是卡斯特先生。您真运气，阿奇博尔德爵士，您一位新客，居然已见过奥利法的伟人，这是我们奥利法人少有的荣幸。他驾临我们中间，又像河上的雾一样骤然消散。”
-“给我讲讲他，”珍妮特说，“他是哪里人？哪国国籍？”
-堂亚历杭德罗摇头。“我不知道。威尔伯先生下判断向来快，会说他是犹太人。他自然是欧洲人，但不是西班牙人，虽然他说我们的话。我只知道，五年前他从虚无中冒出来，一跃而为王侯。他统治大旱原，那里的官员全是他一手造出来的。而他既统治大旱原，也就统治了奥利法。用威尔伯先生的话说，他把我这个国家攦在了手心里。”
-“他不插手政治。”美国人说。珍妮特注意到，他说这话时飞快地朝四下扫了一眼，像是怕人听见。堂亚历杭德罗也压低了嗓音。
-“胡说！”后者说，“他就是钱，而钱就是我们今天的政治。我们美洲的拉丁人，也曾是一个伟大的种族。我们是欧洲人，被一块新大陆撑大了头脑绷硬了筋骨。您是军人，阿奇博尔德爵士，想必记得上个世纪流血最多的战役，是在拉普拉塔和乌拉圭打的。我们的平原是意大利自由的摇篮。可如今我们只剩一位女神。我们只是有钱，仅此而已。不久我们还会更有钱，到那时，我亲爱的威尔伯，我们就要仹依您的伟大祖国了，它是财富的大祭司。”
-“眼下的虔诚我可没瞧出多少，”对方干巴巴地说。“我的侨民——感谢上帝，人数不多——差不多是这个国家里最不受待见的。别谈政治了。咱们今晚是请罗伊兰斯夫人好好玩儿的，正想听听您想怎么个玩法。”
-珍妮特的性子有耐心而达观，阿奇却喜欢把感受大口大口地灌。
-
-===Original===
-
-So far Olifa, he admitted to himself, had been a little boring. The place, for all its beauty, had a deadly commonplaceness﻿—it was the typical bourgeois State, as Don Alejandro had declared the first night. And yet he was conscious that this judgment did not exhaust the matter. There were moments when he felt that Olifa was a strange woman in a mask of cheap silk, a volcano overspread with suburban gardens. Behind even the decorousness of the Avenida he savoured a mystery. Into the pleasant monotony of the days had come wafts of air from some other sphere﻿—a peasant’s face in the market, the bearded Gobernador, the pallid men in the hotel, even the preposterous figure of Dick Hannay’s former batman. These things had stirred in him an irrational interest.﻿ ﻿… Perhaps if he went into the hinterland he would find the glamour of Olifa, of whose existence he was convinced, but which had hitherto contrived to evade him.
-The club dining-room was full, and when they left it for coffee on the terrace beside the patio they had difficulty in finding chairs. It was apparently the practice to dine elsewhere and come to the club to dance, for a band was pounding out ragtime, and a dozen couples were on the floor.
-“The Moplahs,” Janet sighed happily.
-It was beyond doubt the American party from the yacht, and in that place they were as exotic as a tuberose in a bed of wallflowers. They had conformed to convention in their dress, for the four men wore dinner-jackets, and the four girls bright, short-skirted, silk-taffeta gowns and long pearl necklaces. Among the powdered Olifero ladies and the sallow Olifero cavaliers their fresh skins made a startling contrast, and not less startling were their shrill, toneless voices. They chattered incessantly, crying badinage to each other and to the band, as they danced the half-savage dances with an abandon which now suggested wild children and now the lunatic waltzing of hares in an April moonlight. Janet laughed aloud, the picture was so crazily fantastic. A Spanish girl, in a frock with wide flounces and with blue-black hair dressed high and surmounted by a gold comb, was suddenly cannoned into by a fluffy-headed minx, who apologised in a voice like a vindictive kitten’s, and was rewarded by a stony stare. Just so, Janet remembered, she had seen a greyhound repel the impudence of a Skye terrier.
-
-===Chinese===
-
-到目前为止，他私下承认，奥利法有点乏味。这地方尽管美，却有一种致命的平庸——如堂亚历杭德罗头一晚所说，是个典型的市民国家。可他又觉得，这个判断没有说尽。有些时刻，他感到奥利法是一个戴便宜绸面具的陌生女人，一座铺满郊区花园的火山。连和平大道的规整背后，他也咂摸出一股神秘。那些日子的惬意的单调里，不时有来自另一个境域的气息飘来——集市上一张农夫的脸，那位有胡子的总督，旅馆里那些苍白的人，甚至迪克·汉内前勤务兵那副荒唐的身影。这些东西在他心里搅起了一种没来由的兴趣。……也许，进到内地，他就能找到奥利法的魅力——他确信它存在，只是至今一直躲着他。
-俱乐部的餐厅满了，他们离席去庭院旁的露台上喝咖啡时，找座儿都费了劲。看来这里的规矩是别处用饭、来俱乐部跳舞，因为一支乐队正敲着拉格泰姆，舞池里有十几对舞伴。
-“拖把头们。”珍妮特快活地叹道。
-那分明是游艇上的美国一行人，在那地方，他们就像桂竹香花坛里的一株晚香玉。衣着倒还随了俗：四个男人穿晚礼服上衣，四个姑娘穿鲜艳的短裙塔夫绸长裙，戴长珍珠项链。在扑粉的奥利法太太和面色蜡黄的奥利法骑士中间，他们鲜嫩的皮肤对比得惊人，那尖利无调的嗓音也一样惊人。他们叽叽喳喳说个不停，彼此、又朝乐队喊着玩笑，跳着半野性的舞，那份放纵一时像野孩子，一时又像四月月光下野兔的疯华尔兹。珍妮特笑出了声，这画面疯得实在太离奇。一位西班牙姑娘，穿宽荷叶边的裙子，蓝黑的头发高高挽起，插一把金梳，忽然被一个蓬头的小浪蹄子撞了个满怀，后者用一副记仇小猫的嗓音道歉，换来一记冷冰冰的琚视。珍妮特记得，她正这样见过一条灵犬怎么回敬一条斯凯梗的无礼。
-
-===Original===
-
-“I don’t see my tall girl,” she said.
-“The fellow with the starched linen knickerbockers isn’t here,” said Archie. “I didn’t see his face, but I think I would know him again. Who are they, Mr. Wilbur?”
-The American’s eyes were hard with disapproval. “I can’t tell you their names, but they’re off the *Corinna*. They’re in Burton Rawlinson’s party. Mr. Rawlinson isn’t on board himself, and there can’t be much of a restraining hand to shepherd the bunch. Some of them have been to my office, and I judge I’m going to hear of trouble with them before they quit these shores. They want this city to stop still and take notice of them.”
-Archie inquired concerning Mr. Rawlinson.
-“He’s a fine man and a big man, one of the biggest on the Pacific coast. I’ve nothing against Burton. He’s rich, and he’s public-spirited, and he’s gotten a mighty fine collection of pictures. I can’t say I take to his offspring and their friends. There’s more dollars than sense in that outfit.”
-“I like the Moplahs,” said Janet. “I want to know them.”
-Archie, who was a connoisseur of dancing, observed that the men danced better than the women, a thing he had noticed before with Americans. “Did a fellow with starched linen bags ever come to your office?” he asked the Consul. “Slightly built fellow, a little shorter than me?”
-Mr. Wilbur shook his head. “Maybe, but I don’t remember him. All their garments struck me as curious. Heaven knows what’s going to become of our youth, Sir Archibald. They’ve quit behaving like ladies and gentlemen﻿—running wild like bronchos, and their parents can’t do the lassooing. They’re hard cases at seventeen.”
-“There’s an appalling innocence about them,” said Janet and looked up smiling, for two of the dancers had left the floor and were approaching them.
-The girl was small, and a little too plump, but very pretty, with a mop of golden curls like a medieval page’s. The young man was thin and beaky, and his longish hair was parted in the middle.
-“Say, what about dancing?” he said. “Won’t you cut in?” He looked at Janet, while the girl smiled pleasantly on Archie.
-“Most awfully sorry,” said Archie. “I’d love to, but I’ve got a game leg.”
-“Pardon?”
-“I mean I’m a bit lame.”
-Janet rose smiling and took the young man’s arm.
-“I don’t know your name,” said Mr. Wilbur, who was a stickler for the conventions, “but I reckon you’re with the *Corinna* party.
-
-===Chinese===
-
-“我没看见我那高挑姑娘。”她说。
-“那个穿浆硬亚麻灯笼裤的家伙不在，”阿奇说，“我没看清他的脸，可我想再见一面准认得出。他们是些什么人，威尔伯先生？”
-美国人的眼睛因不以为然而发硬。“名字我说不上，他们是‘科琳娜’号上下来的，是伯顿·罗林森一行。罗林森先生本人不在船上，管束这一伙的手也就松了。有几个到过我领事馆，我看他们还没离开这片海岸，我就得听到他们惹的乱子。他们要这座城停下来看他们的颜色。”
-阿奇打听罗林森先生。
-“他是个好人，也是个大人物，太平洋沿岸数一数二的。对伯顿我没有二话。他有钱，热心公益，还收着一批顶好的画。他的晚辈和他们那班朋友，我就说不上喜欢了。那一伙人，美元多过见识。”
-“我喜欢拖把头，”珍妮特说，“我想认识他们。”
-阿奇是个跳舞的行家，他看出男的比女的跳得好，这种事他在美国人身上见过。“有个穿浆硬亚麻布袋裤的家伙到过您领事馆么？”他问领事。“瘦挑个儿，比我略矮？”
-威尔伯先生摇头。“也许来过，我不记得了。他们那身衣裳只叫我觉得古怪。天知道我们的青年要变成什么样子，阿奇博尔德爵士。他们不再像淑女和绅士行事——像野马一样撒开蹄子，爹娘又套不住笼头。十七岁就是难缠的角色了。”
-“他们身上有一种骇人的天真。”珍妮特说着，含笑抬起头，因为有两个舞者已离了舞池，朝他们走来。
-姑娘个子小小的，稍嫌丰肥，但很俏丽，一头金卷发像中世纪侍童。青年瘦长，鹰钩鼻，不长的头发中分。
-“我说，跳个舞怎么样？”他说，“您不来插一场么？”他望着珍妮特，姑娘朝阿奇甜甜地笑。
-“实在抱歉得很，”阿奇说，“我很乐意，可我这条腿不争气。”
-“您说什么？”
-“我是说，我有点瘸。”
-珍妮特含笑起身，挽住青年的手臂。
-“我还不知道您的名字，”威尔伯先生说，他是个讲究规矩的人，“不过我猜您是‘科琳娜’号一行的。”
-
-===Original===
-
-This lady is Lady Roylance.”
-The youth regarded him solemnly. “You’ve said it, Grandpa,” was his reply. “Come on, lady.”
-The girl was still partnerless, and Don Alejandro offered himself for the breach. He sprang to his feet and bowed deeply from the waist. “If I may have the honour,” he said. Archie and the Consul were left alone to their cigars.
-The dancing-place was soon crowded, and Janet and Don Alejandro seemed to have been completely absorbed into the whirl. Glimpses could be caught of Janet’s porcelain elegance, and of an unwontedly energetic Don Alejandro in the grip of various corybantic maidens. The two men in the lounge-chairs presently ceased to be spectators and fell into talk.
-Mr. Wilbur, as if the absence of his colleague had unsealed his tongue, expanded and became almost confidential. He asked Archie for his impressions of Olifa, and when he was told “tidy and contented and opulent,” nodded an acquiescent head.
-“You’re about right, sir. That’s Olifa first and last﻿—the Olifa of today. Better policed than New York, and just about as clean as Philadelphia. Manicured, you might say. But it wasn’t always like that. When I first came here Olifa was the ordinary South American republic, always on the edge of bankruptcy and revolution, and this city had one of the worst names on the coast. The waterfront was a perfect rat-hole for every criminal in the Pacific﻿—every brand of roughneck and dope-smuggler and crook﻿—dagos with knives and niggers with razors and the scum of the U‑nited States with guns. Today you could take your wife along it in perfect safety any hour of the night. The Treasury was empty, for politics were simply who could get their hands first and deepest into it. There was bad trouble upcountry, and there was always a war going on in the mountains, which the little underfed and never-paid soldiers couldn’t win. Now we’ve got a big balance in the budget and the peace of God over the land. It’s a kind of miracle. It’s almost against nature, Sir Archibald.”
-“Why, it’s principally the Gran Seco,” he continued, in response to Archie’s request for an explanation. “That, as you know, is the richest copper proposition on the globe, and the Government has a big share in it. There’s money to burn for everybody nowadays. But there’s more than money. Olifa’s gotten a first-class brain to help her along.”
-“The President?”
-Wilbur laughed.
-
-===Chinese===
-
-“这位是罗伊兰斯夫人。”
-青年神情庄重地打量他。“您说中了，老爷爷。”他答道。“来吧，女士。”
-姑娘还没有舞伴，堂亚历杭德罗毛遂自荐补缺。他一跃而起，深深一躬到底。“若蒙赏光。”他说。阿奇和领事被撇下抽雪茄。
-舞场很快挤满了，珍妮特和堂亚历杭德罗像是被整个吸进了旋涡。可以瞥见珍妮特瓷人似的雅致，也可瞥见一反常态卖力气的堂亚历杭德罗，被几个酒神女祭司似的姑娘缠着。安乐椅上的两个人不久也不再观战，谈了起来。
-威尔伯先生像是同僚一走便解了口封，话多了起来，几乎算得上交心。他问阿奇对奥利法的观感，听到“整洁、安逸、富足”，点了点头。
-“您说得差不多，先生。奥利法从头到尾就是这样——今天的奥利法。治安比纽约还好，干净赶得上费城。可以说，修过指甲的。可从前不是这样。我刚来那阵，奥利法是个普普通通的南美共和国，老在破产和革命的边上晃，这座城在海边名声最坏。滨水区是整个太平洋罪犯的老鼠洞——各式各样的暴徒、毒贩、骗子——带刀的南欧佬、带剃刀的黑人，还有带枪的合众国渣滓。如今夜里随便哪个钟头，您都可以放心带太太去散步。国库当年是空的，因为政治说白了就是看谁先下手、下手深。内地乱子不断，山里常年有仗打，那些吃得半饱、军饷常年拖欠的小兵又打不赢。如今我们预算有大笔结余，普天之下是上帝的平安。这是一种奇迹。简直逆天理，阿奇博尔德爵士。”
-“呢，主要靠的是大旱原，”阿奇请他解释，他便接着说，“您知道，那是全球最富的铜矿，政府又占着大股。如今人人都有烧不完的钱。可不止是钱。奥利法得了一颗第一流的头脑帮衬。”
-“总统？”
-威尔伯笑了。
-
-===Original===
-
-“The *Excelentísimo* is a worthy gentleman, and he has gotten some respectable folks to help him, but it isn’t the President of this republic that has made the desert blossom like the rose. There’s a bigger brain behind him.”
-“You mean the Gran Seco fellow﻿—what’s his name?”
-“I mean Mr. Castor. At least I reckon it must be Mr. Castor, for there isn’t anybody else. You see, I can size up the members of the Government, because I know them, so it must be the man I don’t know.”
-“I see. Well, it’s clear that I must get alongside of this Castor if I’m to learn much about Olifa. What’s the best way to work it?”
-“Through the President, I reckon. I’d like to help you, but I haven’t much of a pull in Olifa just at the moment. You see, the U‑nited States is going through one of its periodical fits of unpopularity. Olifa has waxed fat, like the man in the Bible, and she’s kicking, and when a South American nation kicks it’s generally against the U‑nited States. Don Alejandro will fix an interview with the President for you, and he’ll arrange your trip to the Gran Seco. He’s a good little man, though he don’t like my country.”
-Thereafter Mr. Wilbur discoursed of his nation﻿—its strength and its weakness, its active intelligence, imperfect manners, and great heart. He was a critic, but he was also an enthusiast. To this man, grown old in foreign lands in his country’s service, America was still the America of his youth. Her recent developments he knew only from the newspapers, and he loyally strove to reconcile them with his old ideal. America only needed to be understood to be loved, but it was hard to get her true worth across the footlights. “You English,” he said, “have got a neat, hard-shell national character, with a high gloss on it. Foreigners may not like it, but they can’t mistake it. It hits them in the eye every time. But we’re young and growing and have a lot of loose edges, and it’s mighty hard to make people understand that often when we talk foolishness we mean wisdom, and that when we act high and mighty and rile our neighbours it’s because we’re that busy trying to get a deal through we haven’t time to think of susceptibilities. You’ve got to forget our untidy fringes.”
-“Like the crowd from the yacht,” said Archie. “They don’t rile me a bit, I assure you.﻿ ﻿… Just look at the way that lad dances. He might be David capering before the Lord.”
-
-===Chinese===
-
-“*总统阁下*是位可敬的先生，身边也有几个体面人帮衬，但叫荒漠开花如玫瑰的，并不是本国的总统。他背后还有一颗更大的头脑。”
-“您是说大旱原那家伙——叫什么来着？”
-“我是说卡斯特先生。至少我估摸必是卡斯特先生，因为没有别人。您瞧，政府里的人我都掂量得出，因为我认得他们，所以必是我不认得的那位。”
-“明白了。看来我要想多了解奥利法，就得设法接近这位卡斯特。最好的路子怎么走？”
-“我看走总统这条路。我乐意帮您，可眼下我在奥利法没有多少面子。您瞧，合众国正闹它周期性的不受待见。奥利法养肥了，像《圣经》里那个人，就蹬起腿来，而南美国家一蹬腿，多半蹬的是合众国。堂亚历杭德罗会给您安排谒见总统，也会安排您的大旱原之行。他是个不错的小个子人，虽然不喜欢我的国家。”
-此后威尔伯先生谈起他的国家——它的长处与短处，它活跃的智力、不完美的举止和宽大的心肠。他是批评者，也是热心人。对这个在祖国海外效力到老的人，美国仍是他青年时代的美国。近年的变化他只从报纸上知道，又忠心耿耿地想把它们同旧理想调和。美国只须被人理解就会被人爱，可要让它的真正价值越过脚灯传过去，太难了。“你们英国人，”他说，“有一种利落的硬壳民族性，壳上罩着高级的亮光。外国人也许不喜欢，可错不了。回回都打在眼上。可我们年轻，还在长，毛边很多。人家很难明白：我们说胡话的时候，往往是正经的智慧；我们摆架子、惹邻居上火的时候，往往是因为忙着做成一笔交易，顾不上体恤人家的敏感。你得不计较我们邋遢的毛边。”
-“比如游艇上那伙人，”阿奇说，“他们一点也不惹我上火，我向您保证。……瞧那小子跳舞的架势。简直是大卫在耶和华面前跳舞。”
-
-===Original===
-
-“That’s because you’ve seen a lot of the world, Sir Archibald. I reckon you’ve met enough Americans to know the real thing.”
-“No, I’ve met very few. You see, I’ve never crossed the Atlantic before. But I knew one American, and for his sake I’m ready to back your country against all comers. He was about the wisest and bravest and kindest old fellow I ever came across.”
-Mr. Wilbur asked his name.
-“He’s dead, poor chap. Died a few months ago. I daresay you’ve heard of him. His name was Blenkiron﻿—John S. Blenkiron.”
-Archie had his eye on the Hebraic dancer or he might have noticed a sudden change in his companion’s face. When Mr. Wilbur spoke again﻿—and that was after a considerable pause﻿—it was in a voice from which all feeling had gone, the voice in which he conducted his consular duties.
-“Yes. I’ve heard of Mr. Blenkiron. Mighty fine man, they tell me. Just how well did you know him, Sir Archibald?”
-“I only saw him for a week or two in the Amiens business of March ’18. But they were pretty solemn weeks, and you get to know a man reasonably well if you’re fighting for your life beside him. He was with a great pal of mine, General Hannay, and the two of them put up a famous show at Gavrelle. I can see old Blenkiron’s face yet, getting cheerier the more things went to the devil, and fairly beaming when the ultimate hell was reached. I wouldn’t ask for a better partner in a scrap. I’m most awfully sorry he died. I always hoped to see him again.”
-“Too bad,” said Mr. Wilbur, and he seemed to be absorbed in some calculation, for his brows were knitted.
-A flushed Janet joined them, attended by two cavaliers who insisted on plundering the pot plants to give her flowers. Presently Don Alejandro also extricated himself from the dancers, with his black-corded eyeglass hanging over his left shoulder.
-“These innocents are going to the Gran Seco,” Janet announced. “They seem to think it is a sort of country club, but if your account is true, Mr. Wilbur, they’ll be like hummingbirds in a dustbin.”
-“They surely will,” said the Consul. “When do you expect your own permits, Lady Roylance?”
-“They should be ready tomorrow,” said Don Alejandro.
----
-Archie and Janet left their calèche at the hotel gates, and walked up the steep avenue to enjoy the coolness of the night wind. At the esplanade on the top they halted to marvel at the view.
-
-===Chinese===
-
-“那是因为您见得多，阿奇博尔德爵士。我看您见过的美国人够多，认得出真货。”
-“不，我见得很少。您知道，我从没跨过大西洋。可我认识一个美国人，看在他的分上，我愿意为贵国跟任何人对赌。他差不多是我遇到过的最智慧、最勇敢、最和善的老家伙。”
-威尔伯先生问他的名字。
-“他去世了，可怜人。几个月前死的。您多半听说过。他叫布伦基伦——约翰·S·布伦基伦。”
-阿奇的眼睛盯着那跳舞的闪米特模样青年，不然他也许会看见同伴脸上骤然的变化。威尔伯先生再开口时——那已是好半天之后——嗓音里感情褪尽了，是他办领事公事的那副嗓音。
-“是的。我听说过布伦基伦先生。听说是个顶好的人。您跟他到底有多熟，阿奇博尔德爵士？”
-“我只在一九一八年三月亚眠那档子事里同他处了一两个星期。可那几个星期非同小可，人要是同谁一起为性命厮拼，是能把人认得八九分的。他同我一位挚友汉内将军在一起，他们俩在加夫雷勒干了一场名垂一时的好戏。我如今还看得见老布伦基伦的脸，事情越糟他人越精神，等到终极的地狱降临，他简直满面红光。打架我再也挑不出更好的搭伙了。他去世，我难过极了。我总盼着能再见他一面。”
-“太糟了。”威尔伯先生说。他像是埋头在什么计算里，眉头都拧紧了。
-满面红光的珍妮特回到他们中间，身后跟着两位骑士，非要掠夺盆栽的花送她。不久堂亚历杭德罗也从舞客中脱身出来，黑线单片眼镜垂在左肩上。
-“这几个天真的孩子要去大旱原，”珍妮特宣布，“他们好像当它是某种乡村俱乐部。可要是您讲的是实情，威尔伯先生，他们就成了垃圾箱里的蜂鸟。”
-“保准是。”领事说。“您自己的通行证几时能好，罗伊兰斯夫人？”
-“明天就该齐了。”堂亚历杭德罗说。
----
-阿奇和珍妮特在旅馆大门前下了敞篷马车，步行上那条陡峭的林荫道，享受夜风的凉意。到了顶上的散步场，他们停下来，惊叹眼前的景色。
-
-===Original===
-
-Below them lay the old town with the cathedral towers white in the moonlight﻿—a blur of shadows in which things like glowworms twinkled at rare intervals, and from which came confused echoes of some secret nocturnal life. Beyond lay the shining belt of the Avenida, and the Ciudad Nueva mounting its little hills in concentric circles of light. On the other side the old harbour was starred with the riding lights of ships, and the lamps of the waterfront made a double line, reflection and reality. To the south at the new harbour there was a glow of fires and the clamour of an industry which did not cease at sunset. To the west, beyond the great breakwater, sea and sky melted under the moon into a pale infinity.
-Suddenly Archie’s spirits awoke. He seemed to see Olifa as what he had hoped﻿—not a decorous city of careerists, but a frontier post on the edge of mysteries. The unknown was there, crowding in upon the pert little pride of man. In the golden brume to the east were mountains﻿—he could almost see them﻿—running up to icefields and splintered pinnacles, and beyond them swamps and forests as little travelled as in the days of Cortes. Between the desert of the ocean and the desert of the hills lay this trivial slip of modernity, but a step would take him beyond it into an antique land. The whiff of a tropical blossom from the shrubberies and the faint odour of wood smoke unloosed a flood of memories﻿—hot days in the African bush, long marches in scented Kashmir glens, shivering camps on Himalayan spurs. The War had overlaid that first youth of his, when he had gone east to see the world, but the rapture and magic were now returning. He felt curiously expectant and happy.
-“I’ve a notion that we’re going to have the time of our lives here,” he told his wife.
-But Janet did not reply. For three days she had been busy chasing a clue through her memory and now she had grasped it. She had suddenly remembered who was the tall girl she had seen with the party from the *Corinna* on the day of their arrival.
-All night Archie dreamed of the Gran Seco. As he saw it, it was a desolate plateau culminating in a volcano. The volcano was erupting, and amid the smoke and fire a colossal human figure sat at its ease.
-
-===Chinese===
-
-脚下是老城，大教堂的塔楼在月光里泛白——一片模糊的暗影，稀稀落落有萤火虫似的光在眨，从中传出某种隐秘夜生活的纷杂回响。再外是和平大道发亮的一带，和新城沿着一圈圈同心圆的灯火爬上它的小山。另一侧，老港泊船上桅灯点点，滨水的灯排成双行，倒影与真身。南面新港那边，炉火通红，一种日落后也不停歇的工业在喧响。西面，在大防波堤之外，海与天在月下熔成一片苍白的无限。
-阿奇的精神忽然醒了。他仿佛看见奥利法正是他盼望的样子——不是一座由野心家组成的规规矩矩的城，而是神秘边缘上的一座边哨。未知就在那里，挤压着人类这点神气的小骄傲。东边金色的雾霭深处是群山——他几乎望得见——一路升到雪原和崩裂的尖峰，山那边是沼泽和森林，自科尔特斯的时代起就少有人迹。在海洋的荒漠与群山的荒漠之间，躺着这一小条现代的文明，可一步就能跨过它，踏进一片古老的土地。灌木丛里飘来一缕热带花香，加上一缕淡淡的柴烟，放出了一片记忆的洪水——非洲丛林的酷热白天，克什米尔香谷里的长途行军，喜马拉雅山脊上打颤的营地。战争覆盖了他东行看世界的那段少年岁月，可那份狂喜与魔力如今正在回来。他感到一种奇异的期待和快乐。
-“我有种预感，咱们在这儿要过一辈子最痛快的时光了。”他对妻子说。
-可珍妮特没有答话。三天来她一直在记忆里追一条线索，现在她抓着了。她猛然想起来，他们到达那天，她在‘科琳娜’号一行人里看见的高挑姑娘是谁了。
-整夜阿奇都梦见大旱原。在他的梦里，那是一座荒凉的高原，顶端一座火山。火山正在喷发，烟与火之中，一个巨人般的身影安坐不动。
-
-===Original===
-
-Then the dream became a nightmare﻿—for the figure revealed itself as having the face and beard of the man he had seen leaving the office in the Avenida, but the starched white linen knickerbockers of the preposterous young American.
-
-===Chinese===
-
-随后梦变成了噩梦——因为那身影露出了真相：脸和胡子是他在和平大道那座办公楼门前看见的出走之人，下身却是那个荒唐的美国青年穿的一条浆硬的白亚麻灯笼裤。
-
-### IV / 四
-===Original===
-
-Archie set out on his exploration of Olifa with his nose in the air, like a dog looking for game. The spell of a new country had fallen on him, as had happened fifteen years before when he left school. The burden of the War and all it had brought, the cares of politics, the preoccupations of home had slipped from his shoulders, and he felt himself again an adventurer, as when he had first studied maps and listened hungrily to travellers’ tales. But now he had one supreme advantage﻿—he had a companion; and Janet, who had never before been out of Europe, was as eager as he was to squeeze the last drop out of new experience.
-He left over his more important letters for the moment and used those introductions which had been given him by the friends he had made during his time at the Madrid Embassy. The result was that the pair were taken to the heart of a pleasant, rigid little society﻿—as remote from interest in the Government of Olifa as an unreconstructed Southern planter is from a Republican White House, or a Royalist Breton from the Élysée. Archie was made a member of the Polo Club and played with agreeable young men, who had their clothes and saddlery from London and their manners from the eighteenth century. A ball was given in their honour, where the most popular dance, to Janet’s amazement, was a form of Lancers. They met composed maidens who were still in bondage to their duennas: and young married women, languishing and voluble, or discreet and domesticated, among whose emphatic complexions Janet’s delicate colouring was like a wood-anemone among gardenias: and witty grandmothers running terribly to fat: and ancient hidalgos with beaks like birds of prey. It was a comfortable society, with the secure good manners of a tiny aristocracy, but it knew of no world beyond its pale, and was profoundly uninterested in its neighbours.
-They went a little, too, into business circles, both Olifero and alien, the representatives of shipping and trading companies and the big foreign banks. This, too, was a pleasant world, good-tempered and prosperous. Here they heard much of politics, but it was business politics. The existing Government was spoken of with respect, but not with intimate knowledge; it functioned well, kept the country solvent, and left trade in peace.
-
-===Chinese===
-
-阿奇开始了他的奥利法探险，鼻子嗅在半空，像一条寻猎的狗。一片新国度的魔咒罩住了他，如同十五年前他离开学校时那样。战争的负担及其带来的一切，政坛的烦劳，家室的牵挂，都从他肩上滑落了，他自觉又成了一个冒险家，像当年初次研究地图、饥渴地听旅人讲故事时一样。不过如今他有一桩顶大的好处——他有了同伴；珍妮特从未出过欧洲，同他一样急切，要把新经历的最后一滴也挤出来。
-他把要紧的介绍信暂且採下，先用上马德里大使馆任职时结识的朋友们给他的那几封。结果是这一对夫妇被领进了一个可爱、刻板的小社会的核心——那个社会对奥利法政府的漠不关心，好比死不改悔的南方种植园主之于共和党的白宫，布列塔尼保王党人之于爱丽舍宫。阿奇被接纳为马球俱乐部会员，同讨人喜欢的年轻人们对阵，那些人的衣裳和鞍盂来自伦敦，做派来自十八世纪。为他们举行了一场舞会，最流行的舞蹈，令珍妮特吃惊，竟是兰切斯舞的一种变体。他们见到落落大方的少女们，仍旧受着陪侍嫌嫌的管束；见到年轻的已婚妇人，有的慵懒多话，有的端方恋家，她们浓艳的容色中间，珍妮特淡淡的颜色就像栀子花丛中一株银莲花；见到机智的祖母们，胖得一发不可收拾；见到年迈的老绅士，鹰钩鼻像猛禽的喙。这是个安逸的社会，有着小小贵族集团那种稳当的教养，但它不知道樊篱之外还有世界，对左邻右舍也全无兴趣。
-他们还稍稍进了些商界圈子，奥利法的和外国的都有——航运公司、贸易公司和大外国银行的代表们。这也是个愉快的世界，和气而兴旺。这里政治谈得多，但谈的是生意人的政治。人们对现政府怀着敬意谈起，却不甚了了；它运转良好，维持国家偿付能力，让买卖太太平平。
-
-===Original===
-
-Politicians were a class by themselves, a dubious class, though it was believed that the present lot were honest. But they met none of the Copper people. These seemed to form an oligarchy apart, and were mentioned respectfully but distantly. When Archie asked about the Gran Seco he was only given statistics of output and an encomium on its efficiency. Of its President the commercial world of Olifa spoke as an ordinary automobile-manufacturer might speak of Henry Ford, as one who was a law to himself, an object to admire, but not to emulate.
-“This is a queer place,” Archie told Janet. “It seems to have two Governors﻿—the Castor fellow and the President﻿—and the ordinary man don’t seem to know or care much about either. It’s about time we started out for the Gran Seco.”
-But when Don Alejandro was approached on the matter he had to explain with many apologies that their permits had not arrived. There was some inconceivably foolish hitch, which he had not yet tracked down.
-“But the American troupe got through straight away,” Archie complained. “They left a week ago.”
-“I know. That is a way Americans have. Perhaps in your case the difficulty is Mr. Wilbur. Officiously and quite unnecessarily he interested himself in getting your passes, so he said﻿—and he may have exhausted his purchase in franking his countrymen through and raised a prejudice. As I have told you, his nation is not loved by our Government.”
-Don Alejandro went on to explain that the delay could only be a matter of days. “Meantime, why not visit my cousin at Veiro? There you must go some time, and this hiatus gives you the chance.”
-So to Veiro they went﻿—fifty miles by train and twenty by motorcar along a superb concrete highway, which suddenly gave out four miles from the house, so that the journey was completed by a sandy track over primeval prairie. They arrived just at sunset, when the place swam in a clear coppery gold. The house was low and white and seemed to cover acres, with its adobe outbuildings, its great corrals for the cattle, and its trim red-roofed stables built on the English model. The palms of the coast had been left behind, and at this elevation the tropics had faded from the landscape. The garden was ablaze with coverts of hibiscus and plots of scarlet zinnias among the rough lawns, and the windbreaks which flanked it were of acacias and walnuts.
-
-===Chinese===
-
-政治家们自成一类，是可疑的一类，尽管据说眼下这一批还算诚实。可铜业那班人他们一个也没遇到。那些人俨然自成一派的寡头，被提起时恭敬而疏远。阿奇问起大旱原，人家只给他产量的统计数字，再夸赞一通它的高效率。至于它的总裁，奥利法商界谈起他来，就像一个普通汽车制造商谈起亨利·福特，说他是自有一套法则的人，是可以钦佩、却不可效法的对象。
-“这地方古怪，”阿奇对珍妮特说，“它好像有两个当家人——那个卡斯特，还有总裁——普通人似乎对哪一位都不大知道，也不大理会。咱们该动身去大旱原了。”
-可是一提这事，堂阿莱汉德罗只好连声道歉地解释，他们的通行证还没下来。出了点说不通的荒唐岔子，他还没查到症结所在。
-“可那伙美国人一路畅通无阻，”阿奇抱怨道，“他们一星期前就走了。”
-“我知道。美国人就有这个办法。或许您这桩的难处是威尔伯先生。他越俎代庖、全无必要地插手给您办证——他自己这么说——也许他把垫的交情都用在给自己同胞盖戳放行上，反倒惹出了成见。我跟您说过，他的国家不受我们政府待见。”
-堂阿莱汉德罗接着解释，耽搁不过几天的事。“这期间，何不去看看我在维罗的表兄？那地方你们早晚要去，这段空当正好给你机会。”
-于是他们去了维罗——五十英里火车，二十英里汽车，走一条堂皇的混凝土公路，可这公路在离宅子四英里处戞然而止，剩下的一段只得走原始草原上的沙径。他们到达时恰是日落，整片地方浸在清亮的铜金色里。宅子低而白，连同土坯的杂屋、圈牛的大畜栏、英式格局的红顶马厩，占地似有数英亩。海岸的棕榈已落在身后，在这样的海拔，热带气象已从风景中褪尽。园子里粗放的草坪间，一丛丛扶桑和一方方猩红的百日菊烧得正旺，园子两侧的防风林是金合欢和胡桃。
-
-===Original===
-
-A big irrigation dam to the right caught the last rays of the sun, and beyond it the tender green of the alfalfa fields seemed a continuation of its waters. Far to the east, above the lifting savannahs, was a saw-like edge of tenuous white mountains which seemed to hang in the central heavens. There was a succession of thin spires now picked out with gold and rose. Archie asked their name.
-“Los Doce Apóstolas﻿—the Twelve Apostles,” said the driver, and rattled off a list of uncouth syllables.
-Don Mario Sanfuentes, the cousin of Don Alejandro, was small, spare, and blue-jowled, with the figure of a groom and the profound solemnity of the man who lives with horses. His wife was dead and his ranch and stables were to him both family and profession. He greeted his visitors with the grave courtesy of manner which needs no words to emphasise it. Their rooms were wide chambers with scrubbed wooden floors and windows looking across a broad verandah to a hundred miles of space, as bare and fresh as a convent dormitory. They had their meals in a dining-room which contained the remnants of the Sanfuentes heirlooms﻿—cabinets of lacquer and tortoiseshell, a Murillo which had been an altarpiece in one of the forgotten churches of the Conquistadors, fantastic tapestries now faded into a mellow confusion, an Italian triptych of carved ivory, and a great galleon of tarnished silver. But they sat mostly in Don Mario’s own room, where in the evenings a wood fire was lit in the wide fireplace﻿—a room where every table was littered with books and papers and cigar-boxes and quirts and crops and spurs, and from the walls looked down the delicate heads of those descendants of the Darley Arab, the Byerley Turk, and the Godolphin Barb whose fame has gone abroad wherever men love horses.
-By day Archie and Janet rode with their host about his estate, examined his young stock, and tried out promising colts on the gallops, where by assiduous care a better turf had been got than in the ordinary savannah. At every meal the talk was of horses, but at night, when the fire was lit, Don Mario from the depths of his well-rubbed armchair would speak at large of the land.
-
-===Chinese===
-
-右边一道大灌溉坝接住了落日的最后余晖，坝外苜蓿田的嫩绿仿佛是它水面的延续。远在东方，在渐渐升起的草原之上，横着一线锯齿般的白色远山，纤薄得像悬在中天。一列细瘦的尖峰，此刻被金色和玫瑰色描出。阿奇问它们的名字。
-“洛斯·多塞·阿波斯托莱斯——十二使徒。”司机说着，滚出一串拗口的音节。
-堂阿莱汉德罗的表兄堂马里奥·桑富恩特斯，个子矮小精瘦，下巴青青的，身量像个马夫，神情却带着与马为生之人深沉的庄严。他妻子已故，牧场和马厩于他既是家，又是事业。他以一种无须言语强调的郑重礼数迎接客人。他们的房间是宽敞的屋子，擦洗过的木地板，窗外越过一道宽阔的游廊，直望到一百英里的空阔，光秃新鲜得像修道院的宿舍。他们在饭厅用膳，厅里存着桑富恩特斯家传的残余——漆器和玳瑁镶嵌的橱柜，一幅穆里略，从前是征服者某座被遗忘教堂里的祭坛画，几幅花纹诡奇的挂毯，如今褪成一团温润的斑斓，一座雕花的象牙意大利三联画，还有一艘乌银打造的大帆船。但他们多半坐在堂马里奥自己的房间里，晚上宽大的壁炉里燃起柴火——那屋里每张桌上都堆着书报、雪茄盒、短马鞭、马鞭和马刺，墙上俯视着达利阿拉伯、拜耶利土耳其和戈多尔芬巴布那些子孙们秀美的头颅，凡有人爱马的地方，它们的声名便传到了那里。
-白天，阿奇和珍妮特随主人骑马巡视庄园，看他的幼畜，在跑马道上试骑有出息的驹子——那里经精心养护，草皮比寻常草原好得多。每顿饭谈的都是马，可一到夜里炉火点起，堂马里奥便从他擦得油亮的扶手椅深处，放开谈这片土地。
-
-===Original===
-
-In modern Olifa he had little interest, but he told of the diversions of his youth﻿—his pack of foxhounds which had to be so constantly renewed from England that he gave up the game in despair, tiger hunting in the forest country, punitive expeditions against Indian horse-thieves from the hills. The time passed in a delicious calm: a combination, said Janet, of Newmarket and Scotland. And then on the last day of their stay came another visitor.
-“I cannot tell you about this country,” Don Mario said, “for I am an old horse-breeder who lives apart. But I have bidden young Luis de Marzaniga to sleep the night. His mother was cousin to the husband of my great-aunt’s niece. Luis has travelled abroad and seen the world, but especially he has travelled in Olifa. No. He is no politician, nor is he engaged in business. He is like me﻿—what you call a country gentleman. But he has youth and inquisitiveness, both of which I have long since lost.”
-So, when the Roylances, having bathed and changed after a long ride in the sun, came down to dinner, they found a strange young man awaiting them. Don Mario’s evening garb had been a little like that of a deaf-mute at a funeral, but this young man wore the trimmest of dinner-jackets and the neatest of patent-leather shoes. His hair was as fair as Archie’s; but some colouring in his skin had made him sunburn not to Archie’s brick-red but to a rich golden-brown. His eyes were brown, and the large expanse of white in them was the only foreign thing in his appearance. Otherwise he looked like a young English cavalry subaltern, whose duties permitted him to hunt three days a week.
-Dinner that evening was a cheerful meal. Don Luis chaffed his distant kinsman, with whom he was obviously in high favour, and Don Mario expanded in silent laughter. All spoke English﻿—Don Mario very correct and stilted, Don Luis nobly ungrammatical but notably idiomatic. To Janet’s questions he replied that his education had been chiefly in Olifa, but that he had visited Europe seven times, and during the last six months of the War had had a commission in the French Air Force. He had only just returned from Paris.
-The mention of flying woke up Archie, and for a little the room hummed with technicalities. Archie inquired concerning the Olifa Air Force, and was told that it was efficient but small﻿—not more than five squadrons.
-
-===Chinese===
-
-对现代的奥利法他没多大兴致，他讲的是他年轻时的消遣——他的猎狐犬，因为得不断从英国补充，害他绝望地放弃了这门营生；森林地带的猎虎；对下山盗马的印第安马贼的讨伐。日子在美妙的宁静中过去：照珍妮特的说法，是纽马克特和苏格兰的合璧。随后，在他们逗留的最后一天，来了另一位客人。
-“这个国家我给你们讲不出什么，”堂马里奥说，“我是个离群索居的老马贩子。可我邀了年轻的路易斯·德·马尔萨尼加来过夜。他母亲是我姑婆侄女的丈夫的表妹。路易斯出洋见过世面，尤其把奥利法国内走遍了。不，他不是政客，也不经商。他同我一样——是你们所说的乡绅。可他有青春，有好奇心，这两样我早就没有了。”
-于是，罗伊兰斯夫妇在烈日下长途骑乘、沐浴更衣之后下楼用晚餐时，发现一个陌生的青年在等他们。堂马里奥的晚装有点像葬礼上的聋哑人，这位青年却穿着最挺括的晚餐上衣和最光洁的漆皮鞋。他的头发同阿奇的一样金黄；可他皮肤里的某种成分，让他晒出来的不是阿奇那种砖红，而是浓郁的金褐。他眼睛是棕色的，大片的眼白是他相貌中唯一的外邦东西。此外，他看上去就像一个年轻的英国骑兵少尉，职责之余，一周还能打三天猎。
-那晚的晚餐吃得热闹。堂路易斯打趣他这位远亲——显然极得老人欢心——堂马里奥无声地笑开了怀。人人都说英语——堂马里奥说得端整而拘谨，堂路易斯错得堂皇，成语却地道。对珍妮特的问话，他答道，他受教育主要在奥利法，但游历过欧洲七次，大战最后六个月里在法国空军服役，得过委任。他刚从巴黎回来。
-一提到飞行，阿奇就来了精神，一时间满屋嗡嗡地响着行话。阿奇问起奥利法空军，得到的答复是精干但规模小——不超过五个中队。
-
-===Original===
-
-The Olifero did not take readily to the air, and the pilots were mostly foreigners﻿—Germans who had found their career cut short at home, and, Don Luis thought, one or two Russians. “It is like all our army,” he said, “a little force of expert mercenaries. Olifa needs no army. In the future she will fight her battles with gold.”
-Don Luis was very ready to talk. He answered Archie’s many questions on sport with enthusiasm, and drew sketch-maps to illustrate the lie of the land. As to politics, he had not Don Mario’s apathy. He was ready with amusing portraits of Olifa’s statesmen and with cogent summaries of policy. He was also a humorist, and had a repertoire of tales. But he was a discreet young man, and ventured no opinion of his own. He was neither reactionary nor progressive, only an interested spectator.
-On the Gran Seco he was highly informing. He described the nature of the copper deposits, and the new processes which had reduced costs and made it the Golconda of Olifa. Castor he knew only by sight. “We of Olifa do not meet him, but we worship him from afar. He is the god who dwells in the sanctuary.”
-“The American Consul thought there might be trouble some day. The mine-labourers are rather a savage lot, aren’t they?”
-Don Luis laughed.
-“I think the wish may be﻿—how you say?﻿—mother to the thought. Señor Wilbur does not love the Gran Seco. No doubt it is a difficult place, but Señor Castor is beyond doubt a Napoleon and flourishes on difficulties. It will be all right.”
-“Why does he keep the place so tightly shut? We have been waiting a fortnight for a permit to enter.”
-“So! Then there must be some foolish mistake of clerks. Señor Castor is not likely to be uncivil﻿—least of all to a charming lady and to a member of the English Parliament. He is a lover of Europe.”
-Don Luis had many questions to ask in turn, and it slowly dawned upon one of his hearers that this candid and friendly young man was taking in more than he gave out. Archie was drawn to speak of his own past﻿—his eastern travels, his experiences in the War, even of his friends, who could mean nothing to a South American who had only once been in England. He found himself quoting Sandy Arbuthnot by name, as if he had been in his club at home.
-“I beg your pardon,” he said confusedly. “You can’t be interested in my yarning about people you never heard of.”
-“But I am deeply interested.
-
-===Chinese===
-
-奥利法人不大上得了天，飞行员多是外国人——在本国断了前程的德国人，堂路易斯想，还有一两个俄国人。“我们的军队全都这样，”他说，“一小支职业雇佣兵。奥利法用不着军队。将来她打仗，用金子打。”
-堂路易斯非常健谈。他热忱地回答阿奇许多关于运动的问题，还画草图说明地势。说到政治，他没有堂马里奥那份冷漠。他随口能给奥利法的政治家们画像，风趣而传神，对政策的概括也鞭辟入里。他还是个幽默家，肚子里存着一堆段子。但他是个谨慎的青年，从不妄下己见。他不保守，也不激进，只是个兴致勃勃的看客。
-谈到大旱原，他极有见地。他讲了铜矿藏的性质，讲了那些压低成本、使它成为奥利法戈尔康达宝山的新工艺。卡斯特他只是见过。“我们奥利法人见不着他，只能在远处拜他。他是住在圣所里的神。”
-“美国领事觉得总有一天会出乱子。矿上的劳工是相当野蛮的一伙，不是么？”
-堂路易斯笑了。
-“我看那是愿望——你们英语怎么说来着？——生出了念头。威尔伯先生不喜欢大旱原。那无疑是个难缠的地方，可卡斯特先生毋庸置疑是位拿破仑，越是困难越精神。不会出事的。”
-“他为什么把那地方关得那么死？我们等通行证等了半个月了。”
-“瞧！那一定是哪个文书犯了蠢。卡斯特先生不至于失礼——尤其对一位迷人的夫人、一位英国议员。他是个热爱欧洲的人。”
-堂路易斯反过来也有许多问题要问，听的人这才渐渐明白，这个坦率友好的青年，收进去的比吐出来的多。阿奇被引着讲起了自己的过去——东方的游历，战争中的经历，甚至讲起他的朋友们，其实那些人对一个只去过一次英国的南美人毫无意义。他发觉自己提名道姓地引用起桑迪·阿巴思诺特来，仿佛坐在伦敦自己的俱乐部里。
-“恕我失言，”他赦然说，“我絮叨这些您从没听说过的人，您不会感兴趣的。”
-“可我极感兴趣。
-
-===Original===
-
-Your friend is a wise man. How do you call him﻿—Arbuttnot?”
-“He was Sandy Arbuthnot, but his father is dead and he is Lord Clanroyden now.”
-“A lord! Clan‑roy‑den. *Por dios!* That is a strange name.”
-“Scotch,” said Archie.
-“Ah yes﻿—Scotch. That is your Highlands? Your Gran Seco? This Lord Clay-roy-den, he is in Scotland?”
-“I’m blessed if I know where he is at the moment. He’s never long off the road.”
-Janet, too, to her surprise found herself talking to this stranger as if she had known him from childhood. She described vivaciously her encounter with the Moplahs.
-“They are common as lentils in Olifa at certain seasons,” said Don Luis, “those noisy, emancipated American children. They have gone, you say, to the Gran Seco, where Americans are not loved. There may be work then for Señor Wilbur.”
-“They are really rather nice,” said Janet. “I think I have met one of them before.﻿ ﻿… Archie, I didn’t tell you, but I believe the tall girl who was with the Moplahs the first day and whom we never saw again was the Miss Dasent who came to Strathlarrig. She was some sort of relation of Mr. Blenkiron.”
-“Not really?” exclaimed the interested Archie. “That’s curious. Did you ever hear of Blenkiron, Don Luis? He died the other day﻿—American, rather a great man﻿—he was the chap I was telling you about in the Shark-Gladas affair.”
-The other shook his head. “I do not think so. But American names are so difficult that it is hard to remember. They are worse than Clan-roy-den.”
-Don Mario made it his habit to retire to rest at ten o’clock, and Janet, being very sleepy, followed soon after. Archie and Don Luis lit a final cigar, and in the smoking of it strolled into the moonlit verandah. On this side of the house the view was not broken by outbuildings, and beyond a string of paddocks the eye passed to an endless sweep of yellow savannah which faded in the distance into a golden haze. The air was fresh, and, though the night was still, cool wafts seemed to drift soundlessly down from the hidden mountains.
-“My countrymen and yours fought each other for three hundred years,” said Don Luis, “but a Spaniard and an Englishman, when they meet, usually understand each other. I presume, with your permission, on that old sympathy, and I ask you boldly what are you doing here?”
-The young man’s manner had changed from the debonair ease which had marked it at dinner.
-
-===Chinese===
-
-您的朋友是位智者。您怎么称呼他——阿巴思诺特？”
-“他从前是桑迪·阿巴思诺特，可他父亲去世了，他如今是克兰罗伊登勋爵。”
-“一位勋爵！克兰-罗伊-登。Por dios！这名字真怪。”
-“苏格兰人，”阿奇说。
-“啊，是的——苏格兰。就是你们的高地？你们的大旱原？这位克来-罗伊-登勋爵，他住在苏格兰？”
-“这一阵他在哪儿，天晓得。他从不肯在路上消停。”
-珍妮特也吃惊地发现，自己同这陌生人谈起话来，仿佛从小就认识。她绘声绘色地讲起她同那伙“莫普拉人”的遭遇。
-“到了某些季节，这种吵吵嚷嚷、解放过头了的美国孩子，在奥利法多得像扁豆，”堂路易斯说，“照你说，他们去了大旱原，那地方不待见美国人。那威尔伯先生可有事干了。”
-“他们其实挺可爱的，”珍妮特说，“我想我从前还见过其中一个。……阿奇，我没跟你说过，我相信头一天同‘莫普拉人’在一起、后来再没露面的那个高个子姑娘，就是到过斯特拉斯拉里奇的戴森特小姐。她是布伦基伦先生的什么亲戚。”
-“当真？”阿奇来了兴致。“太巧了。你听说过布伦基伦吗，堂路易斯？他前几天死了——美国人，算得上有号人物——就是我跟你讲沙克-格拉达斯那桩事时提到的那位。”
-对方摇头。“我想没有。美国人的名字实在难记。比克兰-罗伊-登还难。”
-堂马里奥照例十点就寝，珍妮特困得很，随后也去了。阿奇和堂路易斯点上最后一支雪茄，抽着抽着，踱进了月色里的游廊。宅子这一面的视野不被杂屋遮挡，越过一串围栏，目光直抵一片无边泛黄的草原，草原在远处融进金色的雾霭。空气清新，夜里虽然无风，一阵阵凉意仿佛从看不见的群山间无声地漂落下来。
-“我的同胞和你们的同胞互相打了三百年，”堂路易斯说，“可西班牙人和英国人一见面，通常彼此就懂。我冒昧倚仗这份老交情，大胆问您一句——您来这里做什么？”
-青年的神气变了，晚饭时那种潇洒随和不见了。
-
-===Original===
-
-It had become at once confidential and authoritative.
-“Fact is, I don’t know,” was Archie’s reply. “Principally, Janet and I are on a postponed honeymoon. I had a notion to pick up something about South American politics, which might be useful to me in Parliament.”
-“And you find Olifa rather barren ground?”
-“I did at first.﻿ ﻿… Now, I am not so sure.”
-“Will you let me advise you? We are both young men and have served in war. Stay a little in Olifa if you have not yet exhausted the charm of the capital, and then take your delightful lady on board the first ship and go straight home.”
-“Home? Why in the world?” Archie stared at the speaker.
-“You can go to Valparaiso and Buenos Aires if they amuse you. But get out of Olifa.”
-“But why?”
-“I cannot tell you why. I am your friend, and a friend may venture to advise without reasons.”
-“But what’s the trouble? Olifa is a great deal more peaceful than Europe. You don’t mean to say that there’s danger.﻿ ﻿…”
-“Olifa is a mask﻿—you have not seen her face. Look in front of you. You see nothing but flat pastures. But beyond you know that there are wild mountains. So I tell you that behind the flatness of Olifa there are wild things.”
-“Well, I’m blessed! D’you know, Don Luis, you are making Olifa rather attractive. You are giving me a very good reason why I should stay.”
-“But madame﻿ ﻿…”
-“I don’t know. For heaven’s sake, don’t tell her what you’re telling me, for if she gets a notion that there’s mystery abroad she won’t stop till she is up to the neck in it. But of course I can’t let her run any risks.﻿ ﻿…”
-“I do not think that you will be able to help yourself﻿—if you stay. You may be caught up in a tide which will carry you to things very different from your respectable English politics.﻿ ﻿… And these things will not be a honeymoon.”
-Archie stared at his companion’s face. The moon was very bright and the face which it revealed was grave and set.
-“You are talking in riddles,” said Archie. “I wish you would be more explicit. You tell me to get out of the country, because if I stay I may have trouble. You can hardly leave it at that, you know. What kind of trouble? Perhaps it’s the kind that Janet and I might rather fancy.”
-“That is why I warn you. You are a young man with a wife. It is easy to see that you are not the type which avoids danger. But a wife makes a difference﻿—especially such a lady as yours.
-
-===Chinese===
-
-此刻又推心置腹，又带着权威。
-“实情是，我自己也不知道，”阿奇答，“主要是珍妮特和我补一趟推迟了的蜜月。我还想捡一点南美政治的皮毛，在议会里兴许用得上。”
-“您觉得奥利法是块贫瘠的地？”
-“起初是。……现在，我拿不准了。”
-“容我进一言好么？咱们都是年轻人，都打过仗。要是都城的风味您还没尝够，就在奥利法多住些日子；然后带上您可爱的夫人，搭第一班船，径直回家去。”
-“回家？到底为什么？”阿奇瞪着说话的人。
-“您要去瓦尔帕莱索、布宜诺斯艾利斯散心，随您。但离开奥利法。”
-“可为什么？”
-“我不能告诉您为什么。我是您的朋友，朋友进言，可以不讲理由。”
-“可到底有什么麻烦？奥利法比欧洲太平得多。您总不是要说有危险。……”
-“奥利法是一副面具——您还没见过她的脸。看您眼前。您只看得见平坦的牧场。可您知道，牧场之外有荒山。所以我告诉您，奥利法的平坦背后，藏着荒野的东西。”
-“哎呀，天哪！您知道么，堂路易斯，您倒把奥利法说得动人起来了。您给了我留下来的绝好理由。”
-“可夫人。……”
-“难说。看在老天份上，别把您跟我说的这番话告诉她，她一旦起了疑，觉得外头有蹊跷，不弄到脖子深是不肯罢休的。当然，我也不能让她冒半点风险。……”
-“我看由不得您——要是您留下的话。您也许会被一股潮水卷走，卷到同您体面的英国政治大不相同的事情里去。……而这些事情可不是蜜月。”
-阿奇盯着同伴的脸。月色明亮，照出的那张脸凝重而坚决。
-“您在打哑谜，”阿奇说，“但愿您说得明白些。您叫我离开这个国家，因为留下也许有麻烦。您总不能到此为止吧。什么样的麻烦？说不定正是珍妮特和我挺喜欢的那种。”
-“这正是我警告您的缘故。您是个带着妻子的年轻人。一眼看得出，您不是躲事的人。可妻子就不同了——尤其是您这样一位夫人。
-
-===Original===
-
-You would not wish to involve her, and yet you may unwittingly, if you do not leave Olifa.”
-“Supposing I were a bachelor, what would you say?”
-Don Luis laughed. “Ah, then, I should speak otherwise. I should make of you a confidant﻿—perhaps an ally. You wish to visit the Gran Seco, but your passports are unaccountably delayed. I might offer to take you to the Gran Seco, but not by Santa Ana and the Company’s railway.”
-Archie pondered. “Everything in this country seems to turn on the Gran Seco,” he said, “and we don’t seem to be able to get there.”
-“It may be that that blunder of officialdom is doing you a service,” said Don Luis solemnly.
-“Well, I’ve no desire to go there and get tangled up in a local shindy, which I take it is what you are hinting at. I remember Mr. Wilbur said that the miners seemed to be an ugly crowd. I’m very much obliged to you, Don Luis.”
-“You will not tell anyone that I have warned you.”
-“Certainly not.﻿ ﻿… I’m rather inclined to take your advice, and tell Gedd to drop the passport business. I didn’t come here looking for trouble﻿—and, besides, there’s my wife.”
-But in this Archie was not wholly candid. He told himself that what he called a “dago revolution” had no charms for him, especially with Janet to take care of. But he realised that this phrase did not exhaust the mystery in Olifa, which had been slowly accumulating in his mind till the sense of it was like an atmosphere about him. Also he had taken a strong liking to Don Luis. The young man had a curious appeal in his alternate gaiety and gravity. There was that in him which seemed to beckon to wild and delightful things; he was such a companion as Archie a dozen years ago would have welcomed to ride with over the edge of the world. But Archie﻿—*rangé*, married, lame of one leg﻿—decided with a half-sigh that such visions and such comrades were no longer for him.
-
-===Chinese===
-
-您绝不愿牵连她，可若不离开奥利法，您也许会不知不觉地牵连她。”
-“假如我是单身汉，您会怎么说？”
-堂路易斯笑了。“啊，那样，我就换一套说法了。我会让您做我的心腹——也许做我的同道。您想去大旱原，通行证却莫名其妙地耽搁了。我本可以带您去大旱原——但走圣安娜和公司的铁路那条道不行。”
-阿奇沉吟。“这个国家的事好像全绕着大旱原转，”他说，“可我们偏偏到不了那儿。”
-“官府那个岔子，说不定正是帮了您的忙。”堂路易斯郑重地说。
-“好吧，我本也没想去卷进一场当地的小骚乱——我想您指的就是这个。记得威尔伯先生说过，矿工像是群凶悍的家伙。多谢您了，堂路易斯。”
-“您不会告诉别人是我提醒您的。”
-“当然不会。……我倒倾向于听您的劝，让格德把办证的事採下。我来这儿不是找麻烦的——再说，还有我太太呢。”
-可这话里，阿奇并不全然诚实。他对自己说，他所谓的“南欧佬革命”对他毫无吸引力，何况还要照应珍妮特。可他明白，这句话并没有穷尽奥利法的疑团，那疑团在他心里慢慢积攒，此刻已有如四周的空气。他也着实喜欢上了堂路易斯。这青年一阵欢快、一阵郑重，自有一种奇异的动人处。他身上有种东西，仿佛在向狂野而快活的事情招手；他是那样一个伴侣，十二年前阿奇会欢天喜地同他并辔骑到世界的边缘。可是阿奇——安分了，结了婚，一条腿还瘸——半叹了口气，认定这样的憧憬、这样的伙伴，已不再属于他。
-
-### IX / 九
-===Original===
-
-When Archie and Janet came down to dinner that evening at Veiro they found Don Luis de Marzaniga, a little thinner and browner than before, but spruce and composed as if he were about to dine at his Olifa club. He kissed Janet’s hand, and asked Archie if he had enjoyed the weeks since his return from the Gran Seco.
-“I’ve been obeying orders,” was the answer. “There’s my commander-in-chief. She’ll tell you how docile I’ve been, and how I’ve never bothered her with questions, though Janet and I are sick with curiosity.”
-The tall girl, whose name was Barbara Dasent, smiled. “I’ll testify that he has been a good boy.”
-She was very slim, and at first sight the delicate lines of her neck and her small head gave her an air of fragility﻿—an impression presently corrected by the vigour and grace of her movements. Her face was a classic oval, but without the classic sculptural heaviness, her dark hair clustered about her head in childish curls, her clear skin had a healthy pallor which intensified the colouring of lips and eyes. These eyes were a miracle﻿—deep and dark, at once brooding and kindling, as full of changes as a pool in the sunlight, and yet holding, like a pool, some elemental profundity. The lashes were long and the eyebrows a slender crescent. Janet had crossed the room and stood beside her, and each was to the other a perfect foil. Yet, though they had no feature in common, there was an odd kinship, due perhaps to the young freedom of each, their candid *regard* and a certain boyish gallantry of bearing.
-At dinner, under the Sanfuentes Murillo, Luis cross-examined Archie about his recent doings. It appeared that, on Miss Dasent’s instructions, he had been travelling widely in the coastal flats of Olifa. He had been given introductions from the Minister of Defence, and had been the guest of several regiments, attended an infantry camp of instruction, and taken part in cavalry manoeuvres. Also he had visited various flying-stations, and had made several flights. The result was unqualified admiration.
-“I can’t claim to be a military pundit,” he said, “but I know a first-class thing when I meet it. All I have to say is that Olifa has got the most completely professional outfit I have ever seen. There isn’t one lesson of the Great War she hasn’t learned. Her infantry tactics are the sort of thing we were feeling our way to before the Armistice.
-
-===Chinese===
-
-当晚，阿奇和珍妮特在维罗下楼用晚餐，见到堂路易斯·德·马尔萨尼加——比先前略瘦略黑，却依旧衣冠楚楚、从容自若，像正要去他的奥利法俱乐部用饭。他吻了珍妮特的手，问阿奇自大旱原回来后这几个星期过得如何。
-“我一直服从命令，”对方答道，“我的总司令就在那儿。她会告诉你们我多么听话，多么从不拿问题烦她——虽然珍妮特和我都好奇得要命。”
-那位高挑姑娘——她名叫芭芭拉·戴森特——微笑道：“我作证，他一直是个乖孩子。”
-她身段十分纤细，乍一看，颈项和小脑袋的纤细线条给她一种易碎的意味——这印象很快就被她动作的劲健和优美纠正了。她的脸是古典的鹅蛋形，却没有古典雕塑的沉重；深色头发挽着孩子气的鬈，围在头边；清透的肌肤是一种健康的苍白，衬得唇与眼的颜色更深。那双眼睛是个奇迹——又深又黑，既沉静又易燃，像阳光下的池塘一样变幻不定，又像池塘一样，藏着某种本源的深。睫毛很长，眉是一弯细细的新月。珍妮特已穿过房间站到她身旁，两人互为绝妙的映衬。她们虽无一相像的五官，却有一种奇特的亲缘，也许因为彼此都有年轻的自由、坦率的*注视*，和某种少年气的英姿。
-晚餐桌上，在那幅桑富恩特斯家的穆里略底下，路易斯盘问阿奇近来的行止。原来，奉戴森特小姐之命，他在奥利法的滨海平原上广泛游历了一番。他有国防部长的介绍信，做过几个团的宾客，参观过一步兵训练营，还参加了骑兵演习。他还到过几个飞行站，飞过几回。结果是无保留的赞美。
-“我不敢自称军事权威，”他说，“可好东西我一见面就认得。我只想说：奥利法拥有我平生所见最彻底的职业化配备。大战的每一课她都学到了。她的步兵战术，正是我们停战前摸索着要走到的那一路。
-
-===Original===
-
-Her tanks are the latest pattern, better than anything I’ve seen in England, and, by Jove, she knows how to use them. Her army is mechanised to the full, but not too far, for she has the sense to see that cavalry rightly handled will never be out of date. And she has an amazing good staff, picked from up and down the earth, all as keen as mustard﻿—like what we used to imagine the German staff to be, but less hidebound. Of course I don’t know what strength she has in the way of reserves, and I can’t speak of the fighting spirit, but there’s no doubt she has a most efficient standing army for a nucleus. What puzzles me is why she should want anything so good when she’s so secure.”
-Luis asked about the Air Force.
-“That was the only thing with which I was a little disappointed,” Archie replied. “It’s extraordinarily good in the scientific way﻿—the last word in machines and engines and all that sort of thing﻿—but just a little lacking in life. Those chaps don’t spend enough hours in the air. They’ve got all the theory and expert knowledge they can carry, but they haven’t got as much devil as we have. Too serious, I should say. Keener about the theory than the game.”
-Luis had been listening closely. “You are very near the truth, Señor Roylance,” he said. “We in Olifa have all that science and money can give us, but we have not enough soul. What is your English word﻿—‘guts’?”
-“Oh, I didn’t say that.”
-“But *I* will say it. And it is perhaps fortunate. I do not blame my nation, for our army is not national, since its leaders are mercenaries.”
-“I’m still puzzled. What do you want it for? I never got any figures of manpower and reserves, but if you’ve an adequate shaft behind this spearhead, you’ve a superb fighting-machine. What do you mean to use it against?”
-Luis laughed. “It is the conventional insurance premium which our rich Olifa pays. Pays carelessly and without conviction. That is why, as you truly say, our army is made up chiefly of mercenaries. We have collected the best soldiers of Europe who were out of a job. It is a police, if you choose. If a little political war came with a neighbour, Olifa would use her pretty toy and ask only that she got her money’s worth.﻿ ﻿… Unless, of course, it was a war which touched her heart, and then she would fight in the old way﻿—with her people.”
-
-===Chinese===
-
-她的坦克是最新式样，比我在英国见过的都好，而且，天晓得，她会使。她的军队彻底机械化了，又没有过头，因为她有见识，看得出运用得当的骑兵永不过时。她还有一支惊人的好参谋班子，从天南地北挑来，个个热得像芥末——像我们从前想象中的德国参谋，但不那么死板。当然，预备役的实力我不知道，战斗精神也无从说起，但毫无疑问，她有一支极其精干的常备军做骨干。叫我不解的是，她这么安稳，要这么好的东西干什么。”
-路易斯问起空军。
-“那是我唯一有点失望的，”阿奇答，“就科学而论好得出奇——机器、发动机之类都是登峰造极——就是稍欠生气。那些家伙在空中的钟点不够。理论与专门学问满载，可那股凶劲儿不如我们。我看是太严肃了。对理论的兴致多过对这门游戏本身的兴致。”
-路易斯一直凝神听着。“您离真相很近了，罗伊兰斯先生，”他说，“我们在奥利法，科学和金钱能给的全有了，唯独缺魂。你们英文怎么说来着——‘胆气’（guts）？”
-“哦，我说的可不是这个。”
-“可*我*要说。而这也未始不是幸事。我不怪我的国家，因为我们的军队不是国家的军队，它的头领是雇佣兵。”
-“我还是不明白。你要它做什么？兵员和后备的数字我从未拿到，可这矛头后面若有一根够分量的矛杆，你们就有一部顶好的战争机器。你们打算拿它打谁？”
-路易斯笑了。“这是我们阔气的奥利法缴的惯例保险费。缴得漫不经心、毫无信念。所以，正如您如实所说，我们的军队主要由雇佣兵组成。我们把欧洲失业的好兵全收罗来了。可以说是一支警察。倘若同邻国来一场小小的政治仗，奥利法会搬出她漂亮的玩物，只求物有所值。……当然，除非那是一场动了她心的战争，那时她会用老法子打——用她的人民打。”
-
-===Original===
-
-They sat late at table, Archie answering Luis’s questions and illustrating his views by diagrams on the backs of envelopes. Presently Miss Dasent left the room, and on her return said something to Don Mario. He rose and led the way to his sitting-room, where, according to custom, a wood fire crackled on the wide hearth. The curtains, usually left untouched to reveal the luminous night, were now closely drawn. A man in a flannel suit stood with his back to the fireplace.
-Janet blinked at him for a moment, and then ran up to him with both hands outstretched.
-“Oh, Sandy dear, I have been miserable about you. Thank God, you’re safely back. You’re desperately thin. You’re not ill?”
-“I’m perfectly well, thank you. But I’ve been pushed up to the limit of my strength. It’s all right. I’ve done it often before, you know. I only want to lie fallow for a bit. It’s good to see you and Archie.﻿ ﻿… I feel as if I had come home.”
-“Are you safe here?” Janet asked anxiously.
-Luis answered. “Perfectly﻿—at present. The Gobernador must suspect something or he would not have been here yesterday. But he can know nothing. We have pickets out, and at the worst we shall get ample warning. Tonight, at any rate, we can sleep sound.”
-“We have asked no questions,” said Janet. “For the past week Archie has been behaving like the intelligent tourist, and I have been sketching in watercolours. We want to be enlightened, Sandy dear.”
-The man addressed﻿—he looked very young in the dim light, for his hair had grown long and was tousled like a boy’s over his forehead﻿—flung himself into an armchair and stretched his lean shanks to the blaze. He slowly filled an old pipe and looked round at the audience﻿—Don Mario erect and prim, Luis sprawling on a couch, Archie swinging his long legs from a corner of the table, Miss Dasent very quiet in the shadow, Janet standing on the tiger-skin rug, an incarnate note of interrogation. He looked round and laughed.
-“You ask a good deal. Luis knows everything, and Miss Dasent. Don Mario knows as much as he wants to. But you two are newcomers, so I must begin from the beginning. Sit down on that stool, Janet, and, Archie, get off the table. I’m going to make a second-reading speech, as they say in your little Parliament. After that the House can go into committee.﻿ ﻿…
-“First of all, I need hardly tell you that the world today is stuffed with megalomania.
-
-===Chinese===
-
-他们在桌边坐到很晚，阿奇答着路易斯的问话，还拿信封背面画图解。不久戴森特小姐离席，回来对堂马里奥说了句什么。他起身领路去他的起居室，那里照例在宽大的壁炉里爆着柴火。平日为着望见明亮的夜色从不拉拢的窗帘，此刻拉得严严实实。一个穿法兰绒西装的男人背对壁炉站着。
-珍妮特朝他眨了眨眼，随即跑上前去，双手齐伸。
-“哦，亲爱的桑迪，我为你担心死了。感谢上帝，你平安回来了。你瘦得吓人。没病吧？”
-“我好得很，谢谢。只是一直绷到了力气的极限。不妨事。你知道，这种事我从前常干。我只想歇荒一阵子。见到你和阿奇真高兴。……我觉得像回了家。”
-“你在这儿安全么？”珍妮特焦急地问。
-路易斯代答：“安全——眼下是。总督必是起了疑，不然他昨天不会来。可他什么都不知道。我们放出了警戒哨，最坏也能得到充分的预警。今晚无论如何，可以睡个安稳觉。”
-“我们什么也没问过，”珍妮特说，“这一礼拜阿奇一直做模范观光客，我一直画水彩。我们等着受教呢，亲爱的桑迪。”
-被称呼的那人——暗光里他显得很年轻，头发长了，像男孩似的乱蓬蓬披在额前——一屁股坐进安乐椅，把两条瘦长腿伸向火光。他慢慢装上一只旧烟斗，环顾他的听众——堂马里奥挺拔而拘谨，路易斯摊在躺椅上，阿奇从桌角晃着他的长腿，戴森特小姐静静待在暗影里，珍妮特站在虎皮地毯上，一个化身的问号。他看看大家，笑了。
-“你们要的可不少。路易斯全知道，戴森特小姐也是。堂马里奥知道他愿意知道的那么多。可你们两位是新来的，我只得从头讲起。坐到那凳子上，珍妮特；阿奇，从桌上下来。我要作一场‘二读演说’，照你们那小议会的说法。之后全院进委员会。……
-“首先，不必我说你们也知道，今日的世界塞满了自大狂。
-
-===Original===
-
-Megalomania in politics, megalomania in business, megalomania in art﻿—there are a dozen kinds. You have the man who wants to be a dictator in his own country, you have the man who wants to corner a dozen great businesses and control the finance of half the world, you have the man who wants to break down the historic rules of art and be a law to himself. The motive is the same in every case﻿—rootlessness, an unbalanced consciousness of ability, and an overweening pride. They want to rule the world, but they do not see that by their methods they must first deprive the world of its soul, and that what would be left for their dictatorship would be an inanimate corpse. You see, for all their splendid gifts they have no humour.”
-“What is Mr. Castor’s nationality?” Janet asked irrelevantly.
-“He has none. He was born in Austria, and I think he has a Spanish strain in him. Blenkiron has a notion that he has English blood, too, but he cannot prove it. The man is like Melchizedek, without apparent origin. He’s what you call a *weltkind*, the true international.”
-“*He* has no humour,” said Janet with emphasis.
-“I agree. But he has most other things, and one is a clear and searching mind. His strength, and also his weakness, is that he has no illusions. For one thing, he does not possess the illusion which ordinary people call a creed. He does not want to remake the world on some new fantastic pattern, like the Communists. He has none of Mussolini’s arbitrary patriotism. He wants to root out various things, but I doubt if he has a preference for what should take their place. I don’t profess to understand more than bits of him. He is an egotist, but in the colossal sense, for he has no vanity. He considers that he has been called on to do certain things, and that he is the only man living who can. The world, as he sees it, is suffocating from the debris of democracy, and he wants to clear it away. He does not hate it, he despises it. He is the scientist and philosopher, who would introduce the reign of reason and the rule of law, but first some decaying refuse called popular liberties must be destroyed. Therefore he is against Britain, but only half-heartedly, for he thinks that with us democracy is tempered by more rational instincts, and that in any case our number is up.
-
-===Chinese===
-
-政治里的自大狂，商业里的自大狂，艺术里的自大狂——有一打之多。有人想在本国做独裁者，有人想垄断一打大买卖、操纵半个世界的金融，有人想砸碎艺术的历史陈规、自为立法。动机在每一案中都一样——无根、对自身才能的失衡意识，和一种狂妄的骄傲。他们要统治世界，却看不到：照他们的办法，必须先剥夺世界的灵魂，留给他们的独裁的，只会是一具没有生气的尸首。你们瞧，他们有那么多了不起的天赋，偏偏没有幽默。”
-“卡斯特先生是哪国人？”珍妮特没头没脑地问。
-“他没有国籍。他生在奥地利，我想他身上有西班牙血统。布伦基伦有个想法，说他也有英国血统，可拿不出证据。这人像麦基洗德，来历不明。他就是你们说的*世界公民*（Weltkind），真正的国际人。”
-“*他*可没有幽默。”珍妮特加重语气说。
-“我同意。可其余的东西他几乎都有，其中一样是清醒而犀利的头脑。他的力量，也是他的弱点，在于他没有幻想。比如说，他不拥有普通人称为信仰的那一种幻想。他不想按什么新的空想图样改造世界，不像共产党人。他没有墨索里尼那种随心所欲的爱国主义。他想连根拔掉种种东西，但接替它们的该是什么，我怀疑他并无偏好。我不敢说懂得他整个人，只懂得零碎几块。他是个自我主义者，但是宏大意义上的，因为他没有虚荣心。他认为自己受了召唤来做某些事，而他是世上唯一能做的人。在他看来，世界正被民主的废料窒息，他要把它清除掉。他并不恨它，他蔑视它。他是科学家兼哲学家，要引进理性的统治和法律的统治，但先得消灭一种叫作民众自由的腐烂垃圾。因此他反对英国，但只有一半心思在此，因为他认为在我们这里，民主已被较理性的本能冲淡，而且反正我们的气数已尽。
-
-===Original===
-
-But for America he has the unfaltering contempt which a trained athlete might have for a great, overgrown, noisy, slobbering, untrained hobbledehoy. With America it is war to the death.”
-“I’ve known other people take that view,” Archie put in.
-“With him it is not a view, it is a crusading passion. In Castor you have the normally passionless, scientific mind kindled to a white heat. The mischief is that he is inhuman﻿—not cruel, but inhuman. He will use the ordinary stuff of humanity to further his ends as ruthlessly as a furnace swallows coke. He will do any evil in order that what he considers good may come.”
-“That is the definition of a devil,” said Janet.
-“Not quite. Castor is just as near being a saint. If he had a different religion he might deserve to be beatified, for he is scrupulously loyal to what he believes to be the right. He’s not evil﻿—he just happens to have missed the human touch. He knows nothing of friendship﻿—nor, of course, of any kind of love. His world is a narrow cell with the big dynamo of his brain purring in it. He is cruel, simply because he cannot conceive the feelings of anybody but himself, and is not interested in them. He is a master over *things*, and over men so long as he can treat them as things. If he were Emperor of the world I have no doubt he would be a just ruler. As it is﻿—well, I have been seeing too much of his methods these last days to be in love with him.”
-He paused for a second to shake out the ashes from his pipe.
-“Well, I’ve given you what Blenkiron would call the ‘general Castor proposition.’ Now, how would a man, obsessed by this idea, set about realising it? First of all, he would want money, money on a gigantic scale. He has got it in the Gran Seco. Remember, he is a very great practical engineer and chemist﻿—Blenkiron, who should know, says the greatest in the world﻿—and he is a first-class man of business. Second, he would want a base, and a well-camouflaged base. He has got that in the republic of Olifa. You have seen for yourselves how completely Olifa is in his power. He has changed in a few years the whole character of her governing class. He has made her Government rich and supine, and got it under his thumb. The thing is a miracle of tact and diplomacy.
-
-===Chinese===
-
-对美国的藐视他却毫不动摇，像一位训练有素的运动员藐视一个高大、聒噪、流口水、没受过训练的笨拙小子。对美国，那是生死之战。”
-“抱这种看法的人我也见过。”阿奇插话。
-“在他不是看法，是十字军的激情。在卡斯特身上，你看到一副素无激情的科学头脑烧到了白热。麻烦在于他非人——不是残忍，是非人。他会拿普通的人料推进他的目的，像熔炉吞焦炭一样无情。为了他认定的善，他会做任何恶。”
-“这是魔鬼的定义。”珍妮特说。
-“不全是。卡斯特离圣徒也只差一线。他若信另一种教，说不定配得封圣，因为他对自认为对的东西忠诚得一丝不苟。他不恶——他只是恰好错过了人心的那一下。他对友谊一无所知——自然，对任何一种爱也一无所知。他的世界是一间窄小的囚室，里面他头脑那台大发电机嗡嗡地转。他残忍，只因为他设身处地想不了任何人，也不感兴趣。他是*物*的主人，对人，只要能把人当物使，他也是主人。他若做世界皇帝，我毫不怀疑他会是个公正的统治者。可眼下——这一向我看他的手段看得太多，实在喜欢不上他。”
-他顿了顿，磕出烟斗里的灰。
-“好，我给你们讲完了布伦基伦所谓的‘卡斯特总纲’。那么，一个被这念头缠住的人，会怎么着手实现它？第一，他要钱，海量的钱。他在大旱原已经有了。记住，他还是一位非常了不起的实用工程师和化学家——布伦基伦有资格评判，说是当世第一——又是一位一流的生意人。第二，他要一个基地，一个伪装得很好的基地。这个他在奥利法共和国也有了。你们亲眼见过，奥利法何等彻底地攥在他手心。短短几年，他改换了她整个统治阶级的品性。他叫她的政府又富又懒，攥进了他的拇指底下。这件事是手腕与权术的奇迹。
-
-===Original===
-
-The Olifa ministers do not share in his secrets, they know very little of his schemes, but he has organised them as he wanted, and they do his bidding without a question. Up in the Gran Seco he has his laboratory and factory, and in the State of Olifa he has his outer barrage, the decorous, bourgeois republic which keeps watch at his door.
-“Thirdly, he had to have his staff and his army to operate for him throughout the globe. He has got that, too﻿—slaves who mechanically obey him. You have seen some of them in your Olifa hotel and in the Gran Seco. You have lunched with them, and Janet says that they made her flesh creep.”
-“The ‘type Gran Seco,’ ” said Archie.
-“The ‘type Gran Seco.’ Have you any notion who they are? They look like robots, with their pallid faces and soft voices and small, precise gestures. All their individuality seems to have been smoothed away, so that they conform to one pattern. Nevertheless, they were once men of brains and character. Their brains they have kept, but their characters have been stereotyped, and they have surrendered their wills into the hand of their master. They have been most carefully selected from every nation. One or two you have known before, Archie.”
-“I swear I haven’t.”
-“But you have. The Gran Seco is the port for missing ships. Men who have foundered somehow in life﻿—respectable careerists who suddenly crash on some private vice﻿—fellows who show the white feather﻿—soldiers without regiments, financiers without credit﻿—they are all there. Do you remember Lariarty, Archie? He was about your time at Eton. There was a bad scandal about him in 1915.”
-“Good God! Of course I do. I heard he was dead.”
-“He sat opposite you a few weeks ago when you lunched with the Administration. You couldn’t recognise him. Everything that once was Lariarty has gone out of him, except his brain. You remember he was a clever fellow. And Romanes﻿—the man who was in the 23rd﻿—people said he was with the Touaregs in the Sahara. He is one of them, but I believe at the moment he is in Europe. And Freddy Larbert, who was once a rising man in the Diplomatic Service. He did not hang himself at Bucharest, as they said he did, for today he is in the Gran Seco.
-
-===Chinese===
-
-奥利法的部长们并不参与他的机密，对他的图谋所知甚少，可他照自己的意思把他们组织起来，他们毫无二话地听他调遣。在大旱原上面，他有他的实验室和工厂；在奥利法国里，他有他的外围堡垒——那个规规矩矩的市民共和国，替他看家守门。
-“第三，他得有他的班子和军队，替他在全球行事。这他也有了——一帮机械服从他的奴隶。你们在奥利法的旅馆里、在大旱原见过其中几个。你们同他们吃过午饭，珍妮特说他们叫她皮肤发麻。”
-“‘大旱原型’。”阿奇说。
-“‘大旱原型’。你们知道他们是谁么？他们看着像机器人，脸色苍白，嗓音轻柔，动作小而精确。个性仿佛全被磨平了，齐着一个模子。然而他们从前都是有头脑、有性格的人。头脑留下了，性格却定了型，意志交到了主人手里。他们是从各国极仔细地挑选来的。其中一两个你从前认识，阿奇。”
-“我发誓我不认识。”
-“可你认识。大旱原是失踪船只的口岸。人生里翻掉的人——体面的野心家忽然栽在某桩私癖上——露怯的家伙——没有团队的军人、没有信用的金融家——全在那儿。你记得拉里亚蒂么，阿奇？他在伊顿差不多同你一届。一九一五年他出过一桩坏丑闻。”
-“天哪！当然记得。我听说他死了。”
-“几个星期前你在行政署用午餐，他就坐在你对面。你认不出他了。曾经是拉里亚蒂的一切都从他身上退尽了，只剩头脑。你记得，他原是个聪明人。还有罗马内斯——原在二十三团的那位——人家说他在撒哈拉跟图阿雷格人混。他也是其中一个，不过我想他眼下在欧洲。还有弗雷迪·拉伯特，从前外交界一个上升的明星。他没有像传说的那样在布加勒斯特上吊，因为他今天活在大旱原。
-
-===Original===
-
-I could mention others, and they come from every country﻿—Russian aristocrats who were beggared and Russian revolutionists who were too clever, broken soldiers and blown-on politicians and speculators who missed their market. The Gran Seco is the true Foreign Legion, and it needs no discipline. Castor asks only for two things, brains and submission to his will, and once a man enters his service he can never leave it.”
-“Why?” Archie asked.
-“Because he does not want to. Because the Gran Seco is his only home and away from it he is lost. I told you that Castor was like the Old Man of the Mountain in the chronicle I showed you at Laverlaw. There is nothing new under the sun. Castor rules his initiates as the old ruffian in the Lebanon ruled his Assassins. You remember he gave them hashish, so that their one desire was to get their job in the outer world finished and return to the Lebanon to dream. Castor has the same secret. As I have told you, he is a mighty chemist, and this continent is the home of drugs. One in particular is called *astura* and is found in what they call the País de Venenos, the Poison Country in the eastern mountains. The secret of it was lost for ages till he revived it, and, except as a legend in the Marzaniga family, it was unknown in Olifa. This *astura* is deadly poison, but it can be used in two ways as a drug. In one preparation it takes the heart out of a man, but gives him increased physical strength, till suddenly he cracks and becomes doddering. That preparation Castor uses to turn out docile labourers for the mines. He gets marvellous results in output, and the reports say that it is due to his scientific management and his study of industrial fatigue, but we know better. The other preparation does not apparently weaken the bodily strength, though it alters the colour of the skin and the look in the eyes. But it is a most potent mental stimulant, and its addicts tend to live for the next dose. It kills in the end, but only after a considerable period, and during that period it gives increased intellectual vitality and an almost insane power of absorption, varied by languors like the opium-eater’s. Those who once take to it can never free themselves, and they are the slaves of him who can supply it. Willing slaves, competent slaves, even happy slaves, but only the shadows of what once were men.
-
-===Chinese===
-
-我还能点出别的，他们来自各国——穷了的俄国贵族和太精明的俄国革命者，垮掉的军人、名声扫地的政客、踏空的投机家。大旱原是真正的外籍军团，而且不需要军纪。卡斯特只要两样东西：头脑，和对他意志的服从。人一旦进了他的差事，就永不能脱身。”
-“为什么？”阿奇问。
-“因为他自己也不想。因为大旱原是他唯一的家，离开它他就完了。我告诉过你们，卡斯特像我在拉弗劳给你们看的那份编年史里的山中老人。太阳底下无新事。卡斯特统治他的门徒，就像黎巴嫩那个老恶徒统治他的阿萨辛。你记得，他给他们大麻脂，叫他们一心只想把外面世界的差事办完，回黎巴嫩做梦。卡斯特有同一个秘密。我说过，他是了不起的化学家，而这片大陆是毒品的老家。其中有一种叫*阿斯图拉*，出在东边山里他们叫做维诺索之国——毒国——的地方。它的秘方失传多年，是他复活了它；除了马尔萨尼加家一则传说，奥利法无人知晓。这*阿斯图拉*是剧毒，却可以作两种用途的药。一种制剂抽走人的心气，却给他加倍的外体力，直到他忽然崩裂，变得老态龙钟。卡斯特用这一种为矿山造听话的劳工。他的产量好得惊人，报告说全靠他的科学管理和对工业疲劳的研究，可我们心里有数。另一种制剂看来不损体力，只改变肤色和眼神。但它是效力极强的精神兴奋剂，上瘾的人活着就为下一剂。它最终致死，但要拖很久，而在这期间，它给人加倍的智力活力和一种近乎疯狂的专注，间或发作鸦片鬼似的委顿。一旦沾上就永不能自拔，于是成了供药者的奴隶。自愿的奴隶，能干的奴隶，甚至快活的奴隶，但只是从前那些人的影子。”
-
-===Original===
-
-Lariarty and Romanes and Larbert and others are among the initiates. They go about the world on Gran Seco business and they do Castor’s will as little wheels obey a master-wheel. They have a name for their brotherhood. They call themselves the new Conquistadors﻿—conquerors, you see, over all the old standards and decencies of human nature.”
-Archie inquired what precisely they did in their journeys about the world. He had rumpled his hair, and his eyes looked as if he were painfully adjusting a manifold of experience in the light of a new idea.
-“First of all, they make money. They are the most efficient bagmen alive. For the rest, they break down things and loosen screws, and they have unlimited funds at their disposal, for Castor spends nearly as fast as he earns.﻿ ﻿… No, no. Not Bolshevism. The donkeys in Moscow have in a sense played Castor’s game, but they were far too crude for him, and today I fancy he finds them rather a nuisance. By their folly they are creating a reaction in favour of that democracy which he hates.﻿ ﻿… Remember, I don’t know him. I’ve seen him, but have never spoken to him. I can only speak at secondhand of his methods, but I’ll give you Blenkiron’s summary. Blenkiron says that half a century ago Abraham Lincoln fought a great war to prevent democracy making a fool of itself. He says that Castor’s object is just the opposite﻿—he wants to encourage democracy to make a fool of itself, to inflate the bladder till it bursts.﻿ ﻿… His instruments? The press, for one thing. He has a mighty grip on that. The politicians, too, and every kind of fool organisation for boost and uplift. You’d be amazed to learn how many gushing societies, that look like spontaneous ebullitions of popular folly, have his patient direction behind them. He is the greatest agent provocateur in history.”
-“But the thing is impossible,” Archie exclaimed. “He can’t bring it to a head, and I take it that he knows he is not immortal and wants some sort of result in his lifetime.”
-Sandy nodded. “He has a general ultimate purpose, but he has also a very clear, practical, immediate purpose. He wants to make trouble for America﻿—before she can set her house in order. The United States, Blenkiron says, have reached the biggest crisis in their history. They have got wealth and power, but they have lost the close national integration they had when they were poorer.
-
-===Chinese===
-
-拉里亚蒂、罗马内斯、拉伯特都在门徒之列。他们揣着大旱原的公务走遍世界，照卡斯特的意志行事，像小齿轮服从主轮。他们给他们的兄弟会起了名字。他们自称新征服者——你们瞧，征服的是人性的全部老标准和老体面。”
-阿奇问他们周游世界究竟干些什么。他揉乱了头发，眼睛像是在拿一个新念头吃力地对着一叠经验校勘。
-“第一，挣钱。他们是世上效率最高的行商。其余的，他们拆东西、松螺丝，手里经费无穷无尽，因为卡斯特挣得多快，花得也几乎一样快。……不，不。不是布尔什维克。莫斯科那班蠢驴在某种意义上倒帮卡斯特玩了他的局，可对他们来说他们太粗，我看今天他倒嫌他们碍事了。由于他们的蠢行，正为他所恨的民主造出一股回潮。……记住，我并不认识他。我见过他，但从未同他交谈。他的手段我只能二手地讲，我给你们布伦基伦的概括。布伦基伦说，半世纪前，亚伯拉罕·林肯打了一场大战，为的是不让民主出丑。他说卡斯特的目的恰恰相反——他要怂恿民主出丑，把这个尿泡吹胀，直到吹爆。……他的工具？报纸是头一件。这一件他攥得极牢。还有政客，还有各种抬高嗓门教人进步的傻瓜组织。你们要吃惊的：多少滔滔不绝的团体，看着像民众愚行的自发沸腾，背后都有他耐心的指点。他是史上最大的挑峻密探。”
-“可这不可能，”阿奇喊道，“他没法把它收拢成气候，而我想他也知道自己不能长生，总想在有生之年见个结果。”
-桑迪点头。“他有一个笼统的终极目的，但也有一个非常清楚、实际、迫近的目的。他要给美国制造麻烦——赶她还来不及理好家务。布伦基伦说，合众国正处在历史上最大的危机里。她们有了财富和权力，却丢了穷日子里那种紧密的民族一体。
-
-===Original===
-
-Their best men are labouring like galley-slaves to discipline their country. They have to give it an adequate law, and a proper public service, and modernise its antediluvian constitution. Castor wants to catch them at the moment of transition, when they haven’t found their balance. He believes that bad foreign trouble, which they couldn’t afford to neglect, would split the unwieldy fabric. Democracy, of which America is the incoherent champion, would become a laughingstock, and he and his kind would have the reordering of the fragments.”
-“I think,” said Janet, “that he has taken on too big a job. Does he imagine that any alliance of Latin republics would have any effect on America? I have heard you say yourself that she couldn’t be conquered.”
-“True.” The speaker’s eyes were on the other girl who was sitting in the shadow outside the circle of firelight. “No Power or alliance of Powers could conquer America. But assume that she is compelled to quarrel with a group of Olifas, and that with her genius for misrepresenting herself she appears to have a bad cause. Has she many friends on the globe except Britain? Most countries will flatter her and kowtow to her and borrow money of her, but they hate her like hell. Trust them not to help matters by interpreting her case sympathetically. Inside her borders she has half a dozen nations instead of one, and that is where Castor comes in. A situation like that, when she was forced to act and yet didn’t want to and didn’t know how to, might, if properly manipulated, split her from top to bottom. Look what happened in the Civil War, and she was an integrated nation then compared to what she is now. Twenty years ago the danger would not have been there; ten years hence, if all goes well, it may be past; but today, Blenkiron says, there is precisely as big a risk of a blowup as there was in Europe in June 1914. The men who count in America know it, even without Blenkiron telling them.”
-“Mr. Blenkiron discovered Castor?” Janet asked.
-“Yes. He came on the track of some of Castor’s agents, and in his slow, patient way worked backwards to the source. Then he succeeded in laying himself alongside of Castor. How he managed it, I can’t tell. You see, he’s a big engineering swell, and I daresay he made himself useful over the actual copper business.
-
-===Chinese===
-
-她们最优秀的人像苦役船的奴隶一样卖力，要管束住自己的国家。她们得给它一部像样的法律、一个像样的文官系统，还得把那部老掉牙的宪法现代化。卡斯特要抓她们正在换轨的那一刻，赶她们还没找平衡。他相信，一场她们顾不上置之不理的坏的外患，会把这臃肿的大家伙豁开。民主——美国是它语无伦次的旗手——会成为笑柄，而他和他的同类来收拾残片。”
-“我看，”珍妮特说，“他揽的这活儿太大了。难道他以为，拉丁共和国结成什么同盟，就能对美国起作用？我听你亲口说过，美国是征服不了的。”
-“不错。”说话人的眼睛望着坐在火光圈外暗影里的另一位姑娘。“任何强国或强国同盟都征服不了美国。可假定她被迫同一群奥利法这样的国家吵翻，又凭她自我表错情的本事，显得理亏。这地球上除了英国，她还有几个朋友？多数国家会捧她、朝她磕头、找她借钱，心里恨她入骨。别指望他们会善解人意地替她解说。她国境之内本就有六七个国家而不是一个，这正是卡斯特的下手处。那样一个局面——她不得不行动，又不想行动，又不知怎么行动——只要运用得法，就可能把她从顶到底豁开。想想南北战争出了什么事，何况那时同今天相比，她还算一个整体。二十年前这危险不存在；十年之后，倘若一切顺遂，它也许就过去了；可就在今天，布伦基伦说，爆发之险恰同一九一四年六月的欧洲一样大。美国有分量的人心里有数，不用布伦基伦告诉他们。”
-“是布伦基伦先生发现了卡斯特？”珍妮特问。
-“是的。他撞上了卡斯特几个代理人的踪迹，又用他那缓慢、耐心的法子倒着追到了源头。随后他设法贴上了卡斯特本人。怎么做到的，我说不上。你们知道，他是个工程界的大人物，我看他在铜生意本身上帮过忙。
-
-===Original===
-
-Not as John Scantlebury Blenkiron, of course﻿—as Señor Rosas, the agreeable denationalised Mexican, who has lived long enough in the States to have a healthy hatred for them. He must have had a pretty delicate time, and I don’t suppose he was ever free from anxiety till he managed to arrange for his opportune decease. He was never in Castor’s full confidence, for he didn’t belong to the Conquistadors and never touched *astura*﻿—gave out that he had to be careful in his habits because of his duodenum. His graft was that he understood the mining business like nobody else except Castor. But he had to be very cautious and had to stick like a limpet to his rock. Till he got in touch with Luis, he was next door to a prisoner.”
-Janet asked how that had been contrived, and Luis replied.
-“Through Wilbur. I am afraid you underrated that drawling New England Consul! Wilbur is a great man. He was a friend of mine, and enlisted me, and then we enlisted others. After a time﻿—after a long time﻿—we got in touch with Lord Clanroyden.”
-Archie drew a deep breath. “I think I see the layout,” he said. “That is to say, I see what Castor is driving at. But I can’t for the life of me see what we can do to stop him.﻿ ﻿… Unless we got America to chip in first.”
-“That was Blenkiron’s original plan,” said Sandy. “But it was too difficult﻿—might have precipitated what we wanted to avoid. So we decided to do the job ourselves.”
-Archie stared at the speaker, and then whistled long and low. “You haven’t lost your nerve, old man,” he said at last. “I’m on for anything you propose﻿—likewise Janet﻿—but what precisely are the odds? About a million to one?”
-Sandy laughed and hoisted himself out of the chair. “Not quite so bad! Stiffish, I agree, but not farcical. You see, we hold certain cards.”
-“I should like to know about them,” said Archie. “You seem to me to have taken on one of the toughest propositions in history. A species of Napoleon﻿—unlimited cash﻿—a big, docile, and highly competent staff﻿—a graft everywhere﻿—and at his back the republic of Olifa with the latest thing in armies. I assure you, it won’t do to underrate the Olifa field force. And to set against all that you’ve Blenkiron, more or less a prisoner﻿—yourself﻿—Miss Dasent and her friends﻿—with Janet and me as camp-followers. It’s a sporting proposition.”
-“Nevertheless, we hold certain cards.
-
-===Chinese===
-
-当然不是约翰·斯坎特尔伯里·布伦基伦的身份——是以罗萨斯先生的身份，一个讨人喜欢的、去国籍的墨西哥人，在美国住得够久，对它怀有健康的仇恨。他那段日子想必如履薄冰，我猜直到安排好自己那场适时的死亡，他没一天不悬着心。他从未进入卡斯特的全盘信任，因为他不属征服者，也从不碰*阿斯图拉*——他放风说，自己为了十二指肠，饮食起居不得不小心。他的门道是，采矿这门生意，除卡斯特外没有人比他更懂。可他不得不处处谨慎，不得不像帽贝一样死死吸住他的岩石。直到同路易斯接上头，他差不多就是囚犯。”
-珍妮特问那是怎么安排的，路易斯作答。
-“通过威尔伯。恐怕你们小看了那位拖着长音的新英格兰领事！威尔伯是个了不起的人。他是我的朋友，先吸收了我，我们又吸收了别人。过了很久——很久——我们同克兰罗伊登勋爵接上了头。”
-阿奇深深吸了口气。“我想我看清布局了，”他说，“也就是说，我看清卡斯特图的是什么。可要我命我也想不出我们能怎么拦他。……除非我们先拉美国入伙。”
-“那本是布伦基伦最初的主意，”桑迪说，“可太难——说不定倒促发我们要避免的事。所以我们决定自己来干。”
-阿奇盯着说话人，随后低低地长吹一声口哨。“你们的胆子没小啊，老伙计，”他终于说，“你们提什么我都入伙——珍妮特也一样——可赔率到底是多少？总有个一百万比一吧？”
-桑迪笑了，从椅子里撑起身。“没那么糟！够硬，我承认，但还不算胡闹。你们瞧，我们手里有几张牌。”
-“我倒想听听，”阿奇说，“在我看，你们揽下的是史上最难啿的题目之一。一个拿破仑式的人物——无限的现钱——一大班听话而极能干的班底——处处有门路——背后还站着拥有最新式军队的奥利法共和国。我向你们担保，小看奥利法的野战军可不行。同这一切对垒的，你们只有布伦基伦，多多少少是个囚徒——你本人——戴森小姐和她的朋友——外加我和珍妮特打杂。这是一场碰运气的赌局。”
-“尽管如此，我们手里有几张牌。
-
-===Original===
-
-There’s a fair amount of explosive stuff in the Gran Seco and we have been organising it.”
-“The Indians?”
-“The Indians. Castor has bled them white with his accursed forced labour, but there’s still a reserve of manhood to be used﻿—very desperate and vindictive manhood. Also, there is an element among the white employees. You have the Conquistadors at the top and the Indians at the bottom, and between them the foremen and the engineers. They are the weak point of Castor’s scheme, for they are not under his spell and know nothing of *astura*. He had to have skilled men and men whose interest lay in asking no questions, but he could never count upon their loyalty. He recruited every kind of scallywag and paid them lavishly, for he wanted people whose interest lay in sticking to the Gran Seco. But he has always had his troubles with them, and he and his Conquistadors in self-protection had to have their bodyguard. What sort of bodyguard? Oh, the usual bad-man type, the killer, the gunman.﻿ ﻿… You must have noticed them in the Gran Seco, quiet, steady-eyed, frozen-faced fellows﻿—the Town Police is full of them, and so was the Mines Police till Blenkiron began to weed them out.﻿ ﻿… Well, Blenkiron has had a lot to do for the past year with recruiting both the foremen and engineers and the Mines Police, and we have managed to get them pretty well staffed with our own men. Hard cases, most of them, but a different kind of hard case. Blackguards often, but a more wholesome brand of blackguard. The Gran Seco at this moment is a sort of chessboard of black and white, and we know pretty exactly which are the white squares. If a row begins, we calculate that we have rather the balance of strength on that cheerful plateau. But I hope there will be no row. I don’t like that crude way of doing things.”
-Archie passed a hand over his forehead.
-“I don’t know what you’re talking about,” he said plaintively. “There must be a row, a most unholy row. You want to raise the Indians, assisted by your friends in the Police and in the Mines, against the Administration. The Gobernador, if he is what you say he is, will resist like a tiger, and he has his gunmen behind him, and Olifa at the back of all. You will have to fight Castor.﻿ ﻿…”
-Sandy smiled. “Oh, no. We will not fight Castor. We mean to fight *for* him. Castor will be our leader.
-
-===Chinese===
-
-大旱原里存着相当数量的爆炸物，我们一直在组织它。”
-“印第安人？”
-“印第安人。卡斯特用他那该死的强制劳役把他们榨干了，可男子汉的底子还在——非常亡命、非常记仇的男子汉。另外，白人雇员里也有一股。征服者在顶上，印第安人在底下，中间是工头和工程师。他们是卡斯特方案里的薄弱点，因为他们不在他的咒下，对*阿斯图拉*一无所知。他不得不用有技艺的人、用利益在于不多问的人，可他永远指不上他们的忠心。他招募了各路泼皮，出手豪阔，因为他要的就是利益拴在大旱原上的人。可他同他们一直麻烦不断，他和他的征服者为了自保，还不得不养卫队。什么样的卫队？哦，寻常的亡命徒路数，杀手，枪手。……你们在大旱原必定注意到了，安静、眼神定、脸像冻住的家伙——城市警察里全是，矿区警察从前也是，直到布伦基伦开始往外清。……这一年来，工头、工程师和矿区警察的招募，布伦基伦插手很多，我们想法子安插了自己人。多是难缠的主儿，但是另一种难缠。无赖是常有的事，却是更健康一路的无赖。此刻的大旱原是一张黑白棋盘，哪几格是白的，我们知道得相当准。真起了乱子，我们算过，在那片快活的高原上，力量天平略略偏我们。可我希望不起乱子。我不喜欢那种粗糙的做法。”
-阿奇一只手抹过额头。
-“我听不懂你在说什么了，”他委屈地说，“必然要起乱子，一场天翻地覆的乱子。你们要发动印第安人，加上你们在警察和矿区里的朋友，去打行政署。总督要是真如你说的那样，会像老虎一样反抗，他背后有枪手，最后还有奥利法。你们将不得不同卡斯特打。……”
-桑迪微笑。“哦，不。我们不同卡斯特打。我们要*为他*打。卡斯特将做我们的领袖。
-
-===Original===
-
-The Indians in the back-country are wearing medals with his face on them, and look to him as their deliverer. That’s the advantage of being a mystery man. No one knows him, except the Conquistadors, who don’t count. He is going to be the Bolivar of the Gran Seco, the pioneer of liberty.”
-“Good God! Do you mean to say you are working in with him?”
-“No. I won’t go as far as that. But we hope to make him work for us. He won’t like it, but it’s the obvious move in the game. It will not be a rising of the oppressed against the Administration, but a revolt of the whole Gran Seco, oppressed and oppressors, against the tyrannical government of Olifa. And in the forefront of the battle will be Castor, like a new Uriah the Hittite.”
-Janet, who had been listening with a strained face, suddenly broke into one of her fits of helpless laughter. “That was your idea, Sandy. Mr. Blenkiron never thought of anything so wild.”
-“It is not wild. It is common sense. It’s jujitsu, where you use the strength of your opponent to defeat him.”
-“It is not common sense,” Archie declared vehemently. “It is insanity. If Dick Hannay were here, he’d say the same thing. Supposing you unite the Gran Seco, with Castor at your head, what better off are you? You’re up against Olifa with an army that will crumple you as easy as winking. You are cut off from the sea. You have no base and no communications. Where are you to get your munitions? Olifa will smash you in a week﻿—or, better still, starve you out in a month.”
-“May be,” said Sandy calmly. “That’s the risk we run. But it isn’t quite as bad as you think. We have a base, and presently you’ll hear all about it. Also, I rather think it will be a new kind of war. I always had a notion of a new kind of war﻿—an economical war﻿—and I’m going to have a shot at it, even though we take a good many chances. You’ve been doing useful work, old man, in sticking your nose into Olifa’s army system, and you naturally have a high regard for it. So have I. But it’s an old-fashioned system.”
-“You’re wrong. It’s the most up-to-date thing on the globe.”
-“It has learned all the lessons of our little scrap in France and Flanders, and I daresay it would make a very good showing in that sort of business. But it won’t be allowed to, for it’s going to be a different kind of business. We’re the challengers, and will decide the form of the combat.
-
-===Chinese===
-
-内地的印第安人正戴着铸他脸的像章，把他当救主盼。这就是做个神秘人的好处。没人认识他，除了那些不算数的征服者。他要做大旱原的玻利瓦尔，自由的先驱。”
-“天哪！你是说你们在跟他合作？”
-“不。我不至于走到那一步。但我们希望叫他为我们在干。他不会乐意，可这是局中显然的一手。那将不是受压迫者反行政署的起事，而是整个大旱原——被压迫的和压迫人的——反抗奥利法暴虐政府的一场起义。而战斗最前列的将是卡斯特，像一位新的赫梯人乌利亚。”
-一直绷着脸听的珍妮特，忽然又犯起她那种忍不住的笑。“这是你的主意，桑迪。布伦基伦先生可想不出这么疯的东西。”
-“这不疯。这是常识。这是柔术，借对手的力气摔倒对手。”
-“这不是常识，”阿奇激烈地宣布，“是发疯。迪克·汉内要是在这儿，也会这么说。假定你们联合了大旱原，让卡斯特带头，你们又好了多少？你们对面是奥利法，一支眨眼就把你们碾皱的军队。你们同大海隔绝。你们没有基地，没有交通。军火从哪儿来？奥利法一个礼拜就砸碎你们——或者更妙，一个月饿死你们。”
-“也许，”桑迪平静地说，“这是我们冒的险。可它没有你想的那么糟。我们有基地，回头你们会听到全部。而且，我倒想这会是一场新式的战争。我一向有个新式战争的念头——一种经济的战争——我要试它一试，哪怕要担不少风险。你这向钻进奥利法军制里的鼻子，干得很有用，你自然高看它一眼。我也高看。可那是一套老式系统。”
-“你错了。它是全球最时新的东西。”
-“它把我们在法兰西和佛兰德那场小仗的课全学齐了，在那类战事里它想必很能拿出好戏。可它得不到机会，因为这将不是那一类战事。我们是挑战方，比斗的形式由我们定。
-
-===Original===
-
-The Olifa army is as rigid in its up-to-dateness as the old British army was rigid in its antiquarianism. Castor is going to puzzle it.”
-Archie called fervently upon his Maker.
-“You’re as mad as a hatter,” he cried, “but it’s a madness I’ve got to have a hand in. You promised to let me in, Sandy. I’ll do anything I’m told.﻿ ﻿…”
-“I gave you a promise. But now you know what we propose, do you still hold me to it? What do you say, Janet? I can’t put the odds better than three to one. We may all be blotted out. Worse still, we may end in a fiasco with our reputation gone for good. This is not your quarrel. I’ve no business to implicate you, and if you both slip down to Olifa and take the next steamer home, I admit I’ll be happier in my mind.”
-“You want us to go home?” Janet asked. Her slight figure in the firelight had stiffened like a soldier on parade.
-“I should be easier if you went.”
-Miss Dasent rose and came out of the shadows.
-“You say it is not Sir Archibald’s quarrel,” she said. The clear sweet pallor of her skin was coloured by the glow from the hearth, and her dark eyes had the depth of a tragic muse. “But is it *your* quarrel, Lord Clanroyden? Why are you doing this? Only out of friendship for my uncle? If you say that, I cannot believe you. I could understand you taking any risk to get my uncle out of the Gran Seco﻿—that would be your loyalty﻿—but this is more than that. It cannot be for America’s sake, for I have heard you say harsh things about my country. What is your reason? You can’t expect Lady Roylance to answer till she has heard it.”
-Sandy flushed under the gaze of the dark eyes.
-“I don’t know. I never analyse my motives. But I think﻿—I think I would go on with this affair, even if your uncle were out of it. You see, down at the bottom of my heart I hate the things that Castor stands for. I hate cruelty. I hate using human beings as pawns in a game of egotism. I hate all rotten, machine-made, scientific creeds. I loathe and detest all that superman cant, which is worse nonsense than the stuff it tries to replace. I really believe in liberty, though it’s out of fashion.﻿ ﻿… And because America in her queer way is on the same side, I’m for America.”
-“Thank you,” the girl said quietly.
-Janet held out her hand.
-“*We* shan’t stay out, Sandy. I wouldn’t let Archie go home if he wanted to. We’re both too young to miss this party.
-
-===Chinese===
-
-奥利法军队的时新僵死，恰如老英军的古玩僵死。卡斯特要把它难住了。”
-阿奇热切地呼告起造物主来。
-“你疯得像帽匠，”他喊道，“可这疯病我非沾一手不可。你答应过让我入伙，桑迪。叫我干什么我都干。……”
-“我许过你。可如今你们知道了我们的打算，还要我兑现么？你说呢，珍妮特？赔率我至多算到三比一。我们可能全军覆没。更糟的是，可能惨淡收场，名声永远扫地。这不是你们的恩怨。我没有权利把你们搅进来，要是你们俩溜回奥利法、搭下一班船回家，我承认我心里会松快些。”
-“你要我们回家？”珍妮特问。火光里她那苗条的身形绷得像阅兵的士兵。
-“你们走了，我会安稳些。”
-戴森特小姐起身，走出暗影。
-“您说这不是阿奇博尔德爵士的恩怨，”她说。她肌肤那种清甜的苍白被炉火染上了红，深色的眼睛有了悲剧缪斯的深度。“可这是*您*的恩怨么，克兰罗伊登勋爵？您为什么做这件事？只为我叔叔的交情？您要是这么说，我不能信。我能理解您为把我叔叔救出大旱原冒任何险——那是您的忠义——可这不止于此。这不可能是为美国的缘故，因为我听您说过我祖国的刻薄话。您的理由是什么？罗伊兰斯夫人没听见之前，您总不能指望她回答。”
-桑迪在那双深色眼睛的注视下红了脸。
-“我不知道。我从不解剖自己的动机。可我想——我想，即便您叔叔脱了身，这件事我也会做下去。你们瞧，在我心底，我恨卡斯特代表的一切。我恨残忍。我恨把人当棋子用在一场自我主义的游戏里。我恨一切腐烂的、机器造的、科学的教条。那套超人呓语我深恶痛绝，它比它要取代的东西更是胡说八道。我真信自由，虽然自由已经过时。……而美国以她那古怪的法子站在同一边，所以我站在美国一边。”
-“谢谢您。”姑娘轻声说。
-珍妮特伸出手。
-“*我们*不会置身局外，桑迪。阿奇就是想回家，我也不放他走。我们俩都还年轻，舍不得错过这场热闹。
-
-===Original===
-
-It’s what I used to dream about as a child at Glenraden.﻿ ﻿… Is there anything to drink? We ought to have a toast.”
-“I said I would be happier if you went home,” said Sandy, “but I lied.”
-Luis jumped to his feet. A whistle had blown faintly out-of-doors, and a second later there was another low whistle in the corridor.
-“Quick,” he said to Sandy. “That is José. The outer pickets have seen something, and passed the word back.”
-The two men slipped through the curtained window into the darkness. Don Mario rang a bell and bade a servant bring maté and other drinks, and no more than five glasses. Earlier in the evening the company had numbered six. Then Luis reentered by the window, drew the curtains, and dropped into an armchair with a cigarette.
-Presently there was the sound of a motorcar on the hard earth of the courtyard, and the bustle of arrival in the hall. The door of Don Mario’s room was thrown open, and the butler ushered in three men in the uniform of the Olifa police. Two were junior officers, but the third was no less than Colonel Lindburg, the commissioner of the province in which Veiro lay.
-The Colonel was a tall Swede, with a quick blue eye, close-cropped hair, and a small jaw like a terrier’s. He greeted Don Mario heartily, announcing that he was on his way to Bonaventura, and had called to beg an additional tin of petrol. Luis he already knew, and he was introduced to the others﻿—Sir Archie who limped about to get him a chair, Janet who was turning over an American picture paper, Miss Dasent who was busy with a small piece of needlework. The group made a pleasant picture of a family party, just about to retire to bed. The Colonel noted the five glasses, and when the servants brought mint juleps the three officers toasted Don Mario and the ladies. The newcomers talked of horses, of the visit of the Gobernador on the previous day, of the cool air of Veiro as compared with the Olifa heats. “You were not here yesterday, Señor de Marzaniga,” the Colonel said, and Luis explained that he had only arrived from his ranch that afternoon.
-They stayed for twenty minutes, finished their juleps, and, at a nod from the Colonel, rose to go. Don Mario and Luis accompanied them to the door. One of the peons made himself useful in filling the tank of the car, and was rewarded with a twenty-peseta piece.
-
-===Chinese===
-
-这是我在格伦拉丁小时候就梦寐以求的。……有喝的吗？咱们该干一杯。”
-“我说过你们回家我会更高兴，”桑迪说，“可我撒了谎。”
-路易斯霍地站起。户外一声短促的呼哨隐约传来，一秒之后，走廊里又一声低哨。
-“快，”他对桑迪说，“是何塞。外围警戒哨看见了什么，把话递回来了。”
-两人从垂帘的窗子闪进黑暗。堂马里奥按铃，吩咐仆人上马黛茶和别的饮品，只要五只杯子。当晚早些时候，屋里的人数还是六位。随后路易斯从窗口回来，拉拢窗帘，叼上一支烟跌进安乐椅。
-不久，院中硬土上传来汽车声，门厅里一阵到达的忙乱。堂马里奥的房门推开，管家引进三名穿奥利法警察制服的男人。两个是下级军官，第三位竟不是别人，正是林德堡上校，维罗所在省份的警察总监。
-上校是个高个子瑞典人，蓝眼睛锐利，头发剪得极短，一副小得像梗犬的下巴。他热络地向堂马里奥问好，说自己正要去博纳文图拉，顺路来讨一罐汽油。路易斯他早已认识，又经介绍认识了其余各位——一瘸一拐替他搬椅子的阿奇爵士，正翻一本美国画报的珍妮特，忙着做针线活的戴森特小姐。这一伙正好是一幅家宴将散、正要就寝的动人图画。上校注意到那五只杯子，仆人端上薄荷朱丽普时，三位军官为堂马里奥和女士们祝了酒。来客谈马，谈总督前一天的到访，谈维罗的凉爽比奥利法的酷热如何。“您昨天不在，马尔萨尼加先生。”上校说，路易斯解释他当天下午才从牧场赶到。
-他们坐了二十分钟，喝完朱丽普，上校一点头，便起身告辞。堂马里奥和路易斯送他们到门口。一个雇工殷勤地替汽车油箱加油，得了一枚二十比索的银币。
-
-===Original===
-
-When the sound of the car had died away, the two men returned to the ladies. Luis was laughing. “They are clumsy fellows, the police. There were four of them, not three. The fourth was young Azar. He asked permission to wash his hands, and, since he knows the house, for he has been to see the yearlings, he took the opportunity of inspecting all the bedrooms. Pedro heard him tramping about upstairs. Also that story of too little petrol was stupidly contrived. They had four full tins.”
-The curtains opened and the peon entered, he who had been so useful with the car. He held up the twenty-peseta piece.
-“I have got my stake,” he said. “Janet, you shall keep it. This little coin against Castor’s millions.”
-With his rough clothes and dark skin he seemed to have shrunken to the leanest of lean scarecrows. He swayed a little, and caught Janet’s shoulder.
-“Sandy, you are worn out,” she cried in alarm.
-“I’m rather done up. Luis, you must put me in a place where I can sleep for a round of the clock. I must say goodbye, for it won’t do for us to be together.﻿ ﻿… Luis will look after you.”
-He took the whisky-and-soda which Don Mario brought him, and, in the toast he gave, Janet heard for the first time a name which was to haunt her dreams.
-“I drink,” he said, “to our meeting in the Courts of the Morning.”
-
-===Chinese===
-
-车声消逝后，两个男人回到女士那里。路易斯笑着。“警察这班家伙笨手笨脚。他们来了四个，不是三个。第四个是小阿萨尔。他请求洗个手，又因为认得这宅子——他来看过一岁马驹——就趁机把每间卧室都察看了一遍。佩德罗听见他在楼上咚咚地走。还有，汽油不够那套说辞也编得蠢。他们带着四满桶呢。”
-窗帘拉开，那雇工走了进来——就是方才替汽车出过力的那位。他举起那枚二十比索银币。
-“我的赌注到手了，”他说，“珍妮特，你替我收着。这枚小钱，对卡斯特的几百万。”
-粗布衣裳，黑皮肤，他像是缩成了瘦骨嶙峋里最瘦的一个稻草人。他晃了晃，抓住珍妮特的肩膀。
-“桑迪，你累坏了。”她惊呼道。
-“我有点散架了。路易斯，你得给我找个地方，让我睡足一整个昼夜。我必须道别了，咱们再碰头不合适。……路易斯会照应你们。”
-他接过堂马里奥端来的威士忌苏打，在他祝的酒里，珍妮特头一次听到一个日后萦绕她梦寐的名字。
-“我祝酒，”他说，“祝我们在晨光苑相会。”
+1. 见奥利法共和国地图。 ↩︎
+2. 见大旱原铁路地图。 ↩︎
+3. 见东部山口地图。 ↩︎
 
 ## List of Illustrations / 插图目录
 ===Original===
@@ -5720,1828 +7545,3 @@ He took the whisky-and-soda which Don Mario brought him, and, in the toast he ga
 1. 奥利法共和国地图。
 2. 东部山口地图。
 3. 大旱原铁路地图。
-
-## Book / 部
-===Original===
-
-III Olifa
-
-===Chinese===
-
-III 奥利法
-
-## Prologue by Sir Richard Hannay / 序（理查德·汉内爵士）
-===Original===
-
-
-
-===Chinese===
-
-序（理查德·汉内爵士）
-
-### I / 一
-===Original===
-
-This story begins, so far as I am concerned, in the August of 192‒, when I had for the second time a lease of the forest of Machray. Mary and Peter John and the household had gone north at the end of July, but I was detained for ten days in London over the business of a Rhodesian land company, of which I had recently become chairman. I was putting up at my club, and one morning I was rung up by Ellery Willis of the American Embassy, who had been wiring about me all over the country. He seemed to be in a hurry to see me, so I asked him to luncheon.
-I had known Willis in the War, when he had had a field battery with the American 2nd Corps. After that he had been on the Headquarters Staff at Washington, and was now a military attaché at the London Embassy. He seemed to have a good many duties besides the study of military affairs, and when I met him he was always discoursing about world-politics and the need of England and America getting close to each other. I agreed with him about that, but used to tell him that the best way was not to talk too much, but to send Englishmen and Americans fishing together. He was an ardent, rather solemn young man, but with a quick sense of humour, and Mary said he was the best dancer in London.
-He cut at once into business.
-“You are a friend of Mr. Blenkiron’s﻿—John S. Blenkiron,” he said. “I want to know if you have heard from him lately?”
-“Not for months,” I said. “Blenkiron was never a regular correspondent, and the fount has dried up since last December.”
-He looked grave. “That’s bad,” he said.
-“There’s nothing wrong?” I asked anxiously.
-“Only that nobody knows what has become of him.”
-“But that was always the old ruffian’s way. He likes to cover his tracks, like Providence, and turn up suddenly when he is not expected. There’s a lot of the child in him.”
-Willis shook his head. “I expect there’s more to it this time than that. I’ll tell you what we know. He made a dive back into Wall Street last fall, and did some big things in electrolytic zinc. Then he went to Santa Catalina, and returned to New York in the second week of January. On the 27th day of that month he sailed for Panama in a fruit-steamer, having previously shut up his office and wound up his affairs as if he were thinking of his decease. From that day no one has clapped eyes on him.
-
-===Chinese===
-
-这个故事，就我而言，始于一九二×年的八月，那时我第二次租下了马克雷猎场。玛丽、彼得·约翰和一家仆佣七月底就北上了，我却在伦敦被一桩罗得西亚土地公司的事绊了十天——我新近做了这家公司的董事长。我住在俱乐部里，一天早晨，美国大使馆的埃勒里·威利斯打电话来，他为了找我，电报打遍了全国。他像是有急事见我，我便请他吃午饭。
-战争年代我认得威利斯，那时他在美国第二军带一个野炮连。后来他在华盛顿的总部参谋处，如今是伦敦大使馆的武官。除了研究军务，他似乎还有一大堆差事，每次见到他，他都在讲世界政治，讲英美必须亲近。这我同意，可我总对他说，最好的法子不是多讲，而是多让英国人和美国人一起去钓鱼。他是个热烈、颇为严肃的年轻人，幽默感却快，玛丽说他是伦敦跳得最好的舞伴。
-他开门见山。
-“您是布伦基伦先生的朋友——约翰·S·布伦基伦，”他说，“我想知道，您近来收到过他的信么？”
-“几个月没有了，”我说，“布伦基伦从来不是勤于通信的人，去年十二月以后，那眼泉干脆干了。”
-他神色凝重。“这就糟了。”他说。
-“出事了？”我焦急地问。
-“只是谁也不知道他的下落。”
-“可那向来是那老滑头的做派。他喜欢学天意，抹掉自己的踪迹，趁人不备忽然露面。他身上孩子气很重。”
-威利斯摇头。“我看这回不止于此。我把我们知道的讲给您听。去年秋天他一头扎回华尔街，在电解锌上干了几票大的。随后他去了圣卡塔利娜，一月第二个星期回到纽约。当月二十七日，他乘一条水果货船去了巴拿马，事先关了办公室，清理了一应事务，像在料理自己的后事。从那天起，再没人见过他一眼。
-
-===Original===
-
-He has nothing in the way of family life, but I needn’t tell you that he has plenty of friends, and they are beginning to get anxious. All that we can find out is that last March a little Jew man turned up in New York with an order from Mr. Blenkiron for a quarter of a million dollars. It was all right, and the money was handed over, and the shape it took was a draft on Valparaiso to be paid after countersignature by our consul there. We got in touch with the consul, and heard that the money had been collected on Mr. Blenkiron’s instructions by some fellow with a Spanish name.”
-“That sounds queer,” I said.
-“It certainly does. But there’s something queerer still. In June Mr. Neston of the Treasury got a letter﻿—he had been a business associate of Mr. Blenkiron’s at one time and they used to go bass-fishing in Minnesota. It didn’t come by mail, but was handed in one evening at Mr. Neston’s private residence. It bore no name, but there could be no doubt it was from Mr. Blenkiron. I have seen a copy of it with Mr. Neston’s commentary, and I can tell you it was great stuff. The writer warned his old friend that there might be trouble brewing in certain parts of the world which he did not specify, and he begged him, as he was a good American, to keep his eyes skinned. He also said that he, the writer, might have to ask some day soon for help, and that he counted on getting it. The funny thing was that the letter was in a kind of cipher. I understand that Mr. Blenkiron used to write to his friends in a high-coloured version of our national slang, and that he had a good many private expressions that were Choctaw to those that did not know him. That letter might have been read as the perfectly natural expression of a lightheaded American, who had been having too many cocktails and was writing drivel about his health and his habits and the fine weather. But, knowing how to construe it, it made Mr. Neston sit up and take notice.﻿ ﻿… There was another thing. I have said that the letter had no name, but it was signed all the same. It seems that in any very important and intimate communication Mr. Blenkiron used to make a hieroglyphic of his surname and stick J. S. after it in brackets. That was meant to be a kind of SOS to his friends that the thing was mighty important.
-
-===Chinese===
-
-他没有家室，可不必我说，他朋友极多，他们开始着急了。我们查得到的只有：去年三月，一个小个子犹太人在纽约出现，拿着布伦基伦先生的一张二十五万美元的凭证。手续无误，钱付了，形式是瓦尔帕莱索的汇票，须由我们在那里的领事会签后兑付。我们同领事接上了头，得知钱已按布伦基伦先生的指示，由一个西班牙姓氏的家伙取走了。”
-“听着蹊跷。”我说。
-“确实蹊跷。可还有更蹊跷的。六月里，财政部的内斯顿先生收到一封信——他早年间同布伦基伦先生做过生意，两人常去明尼苏达钓鲈鱼。信不是邮寄的，是一天傍晚送到内斯顿先生私宅的。信上没有署名，可毫无疑问出自布伦基伦先生。我见过抄件，连同内斯顿先生的按语，我可以告诉您，那是了不得的东西。写信人警告老友，世上某些地方——他没有指明——可能正在酦酿麻烦，求他做个好美国人，把眼睛放亮些。他还说，写信人本人说不定不久就要开口求援，而且指望着能得着。有趣的是，那信用的是一种密码。我知道布伦基伦先生给朋友写信，惯用一套浓墨重彩的美国土话，还有许多私房用语，外人不识得，如同乔克托语。那封信大可以读成一个轻浮美国人的自然流露——鸡尾酒喝多了，胡写着他的健康、他的习惯和好天气。可是会解的人一解，内斯顿先生便坐直了身子。……还有一件事。我说过信上没有署名，可它到底还是签了名的。原来，每逢极重大、极贴己的通信，布伦基伦先生总要把自己的姓画成一个符号，后面括号里缀上 J. S.。那是给朋友的一种呼救信号：此事务关重大。
-
-===Original===
-
-Well, this letter had the hieroglyphic in three places, scrawled in as if the writer had been playing absentmindedly with his pen. Mr. Neston’s conclusion was that Mr. Blenkiron had written it in some place where he was not allowed to communicate freely, and might be in considerable danger.”
-I admitted that it looked like it, and said that if Blenkiron had been captured by bandits and held up to ransom, I could vouch for it, from what I knew of him, that his captors had done the worst day’s work of their lives. I asked what his Government was doing about it.
-“Nothing official,” said Willis, “for we are in this difficulty. We are afraid of spoiling Mr. Blenkiron’s game, whatever it may be. Washington has a very high respect for his talents, and we should hate to cross him by being officious. All the same, we are anxious, and that is why I have come to you.”
-He proceeded to give me one of his lectures on international affairs. America, by his way of it, was in a delicate position, in spite of being rich enough to buy up the globe. She was trying to set her house in order, and it was a large-sized job, owing to the melting-pot not properly melting but leaving chunks of undigested matter. That was the real reason why she could not take a big hand in world-affairs﻿—the League of Nations and so forth; she had too much to do at home, and wanted all her energies for it. That was the reason, too, why she was so set on prohibition of all kinds﻿—drink, drugs, and aliens. But her hand might be forced, if anything went wrong in the American continent itself, because of her Monroe Doctrine. She didn’t want any foreign complications at the moment. They would be very awkward for her, and possibly very dangerous, and she would resolutely keep out of them, unless they occurred, so to speak, opposite her front yard, in which case she would be bound to intervene. Therefore, if anyone wanted to do her the worst kind of turn, he would stir up trouble in some place like South America. Willis believed that Blenkiron had got on the track of something of the kind, and was trying to warn her.
-That sounded reasonable enough, but what was not reasonable was Willis’s straight request that I should put on my boots and go and look for him. “We can’t do anything officially,” he repeated. “An American would be suspected where an Englishman would get through.
-
-===Chinese===
-
-这封信里，那符号在三处出现，涂画得很随意，像写信人心不在焉玩着笔。内斯顿先生的结论是：布伦基伦先生是在一个不许自由通信的地方写的它，处境可能相当危险。”
-我承认看着像。我说，倘若布伦基伦被土匪绑了票等着赎，凭我对他的了解，我可以担保：绑他的人干下了此生最亏本的一天买卖。我问他的政府打算怎么办。
-“官方什么都不做，”威利斯说，“因为我们有为难处。我们怕搅了布伦基伦先生的局，不管那是什么局。华盛顿对他的才干极其敬重，我们不愿多管闲事反而坏了他的事。话虽如此，我们不放心，所以我来找您。”
-接着他对我发表了一篇国际时局的长论。照他的说法，美国尽管阔得买得下全球，处境却微妙。她正想理好家务，而这是件大工程，因为那只熔炉熔得不透，尽是一块块没化的生料。这正是她不能在世界事务——国联之类——上大举插手的真正原因：她家里的事就够她忙的，全部精力都得留在家里。这也正是她对各式禁令——酒、毒品、外侨——如此起劲的缘故。可她的手可能被迫伸出，倘若美洲大陆本身出了乱子，因为她有门罗主义。她眼下不要任何外患。外患对她会很棘手，说不定很危险，她会坚决躲开——除非，可以说，乱子出在她家前院对面，那她就非插手不可。所以，谁若想给她使最坏的一招，就该在南美一类的什么地方挑起事端。威利斯相信，布伦基伦追到了这一类事情的踪迹，正设法向她报警。
-这话听着相当在理，不在理的是威利斯那直截了当的请求：要我绑上靴子，亲自去找他。“我们官方不能动手，”他重复道，“美国人去要被疑心，英国人过得去。
-
-===Original===
-
-Besides, I believe you are his closest friend.”
-Of course I at once disabused him of that notion. I knew old Blenkiron too well to be nervous about him; he could no more be badly lost than Ulysses. I saw Willis’s point about American politics, but they were no concern of mine. I told him in so many words that my travelling days were over, that I was a landowner and a married man and the father of a son, with all sorts of prior duties. But he was so downcast at my refusal, and so earnest that something should be done, that I promised to put the matter before Sandy Arbuthnot. I proposed in any case to go to Laverlaw for a couple of days on my way to Machray.
-
-===Chinese===
-
-再说，我想您是他最亲近的朋友。”
-我当然立刻打消了他这个念头。老布伦基伦我知道得太清楚了，为他担惊是多余的；他跟尤利西斯一样，丢不了。威利斯关于美国政治的道理我明白，可那与我无干。我明明白白告诉他：我跑江湖的日子完了，我是地主，是已婚的人，是一个儿子的父亲，有一大堆更优先的本分。可我的拒绝叫他那么沮丧，又那么恳切地主张总得有人做点什么，我便答应把这事摆到桑迪·阿巴思诺特面前。反正我去马克雷的路上，原就打算去拉弗劳盘桐两天。
-
-### II / 二
-===Original===
-
-Laverlaw is a very good imitation of the end of the world. You alight at a wayside station in a Border valley, and drive for eight miles up a tributary glen between high green hills; then, when the stream has grown small and you think that the glen must stop, it suddenly opens into an upland paradise﻿—an amphitheatre of turf and woodland which is the park, and in the heart of it an old stone castle. The keep was once a peel-tower, famous in a hundred ballads, and the house which had grown round dated mostly from the sixteenth century. I had never been there before, for the old Lord Clanroyden had lived sick and solitary for years, and Sandy had only succeeded in the previous February. When I arrived in the early gloaming, with that green cup swimming in amber light and the bell-heather on the high ground smouldering in the sunset, I had to rub my eyes to make sure that the place was not a dream. I thought it the right kind of home for Sandy, a fairytale fortress lying secret in the hills, from which he could descend to colour the prose of the world.
-Sandy met me at the gates and made me get out of the car and walk the rest of the way with him. In his shocking old tweeds, with his lithe figure, his girlish colouring, and his steady, glowing eyes, he fitted well into that fantastic landscape. You could see that he was glad to have me there, and he made me welcome with all his old warmth, but in the half-mile walk I felt a subtle change in him. His talk didn’t bubble over as it used to, and I had a feeling that he was rather making conversation. I wondered if being a peer and a landowner and that sort of thing had sobered him, but I promptly dismissed the idea. I wasn’t prepared to believe that external circumstances could have any effect on one who had about as much worldliness as a fakir with his begging-bowl.
-All the same there was a change, and I was conscious of it during the evening. Archie Roylance and his young wife were staying there﻿—like me, for the first time. I am prepared to rank Janet Roylance second only to Mary as the prettiest and most delightful thing in the world, and I knew that she and Sandy were close friends.
-
-===Chinese===
-
-拉弗劳是一处极好的“世界尽头”的仿品。你在一条边境山谷的路边小站下车，沿一条支谷往上驶八英里，两边是高高的青山；等溪流细了、你以为谷到头了，它忽然敞开成一片高地乐园——一圈草坡和树林围成的园子，园心一座古石堡。主楼原是一座边防塔楼，上百首民谣里有它的名，围着它长出的宅子大半是十六世纪的。我从没来过，因为老克兰罗伊登勋爵抱病独居多年，桑迪到前一年二月才承了爵。我于暮色初临的时分到达，那绿色的小盆地里漾着琥珀色的光，高地的铃兰石楠在落日里明明灭灭，我直要揉揉眼睛，才确信这地方不是梦。我想，这正是配桑迪的那种家：一座秘藏山中的童话堡垒，他可以从这里下山，去给世界的散文添颜色。
-桑迪在大门口迎我，叫我下车，陪他走完余下的路。他穿着一身破得吓人的旧花呢，身段轻捷，气色像姑娘，眼睛沉静发亮，同那奇幻的风景正相衬。看得出他高兴我来，拿出全部旧日的热诚欢迎我，可在那半英里的路上，我觉出他有一种微妙的变化。他的谈吐不再像从前那样冒泡，我甚至觉得他有点勉强找话。我心想，莫非做了贵族、地主这一类的事叫他持重了，随即又把这念头赶开。我不肯相信，外间的境遇能对一个几乎像托钵苦行僧一样不沾世故的人起什么作用。
-尽管如此，变化总归有，整个晚上我都感觉到它。阿奇·罗伊兰斯和他年轻的妻子正住在那儿——同我一样，也是头一回来。我敢把珍妮特·罗伊兰斯排在玛丽之后，世上第二好看、第二可爱；我也知道她和桑迪是至交。
-
-===Original===
-
-In the daytime she was always, so to speak, booted and spurred, and seemed to have the alertness and vigour of an active boy; but in the evening she used to become the daintiest little porcelain lady; and those who saw Janet as a Dresden shepherdess in a drawing-room would scarcely believe that it was the same person who that morning had been scampering over the heather. She was in tremendous spirits, and Archie is a cheerful soul, but they found it heavy going with Sandy.
-We dined in what had been the hall of the thirteenth-century keep﻿—stone walls, a fireplace like a cave, and Jacobean rafters and panelling. Sandy wore the green coat of some Border club, and sat like a solemn sprite in the great chair at the head of his table, while Janet tried to keep the talk going from the other end. The ancient candelabra, which gave a dim religious light, and the long lines of mailed or periwigged Arbuthnots on the wall made the place too heavy a setting for one whom I had always known as a dweller in tents. I felt somehow as if the old Sandy were being shackled and stifled by this feudal magnificence.
-The Roylances, having been married in the winter, had postponed their honeymoon, and Janet was full of plans for bringing it off that autumn. She rather fancied the East. Sandy was discouraging. The East, he said, was simply dusty bric-a-brac, for the spirit had gone out of it, and there were no mysteries left, only half-baked Occidentalism. “Go to Samarkand, and you will get the chatter of Bloomsbury intellectuals. I expect in Lhasa they are discussing Freud.”
-I suggested South Africa, or a trip up through the Lakes to the Nile. Janet vetoed this, because of Archie’s stiff leg; she thought big-game hunting would be bad for him, and she considered with justice that if he were in the neighbourhood of wild beasts he would go after them.
-Archie himself was inclined to South America. He said he had always had a romance about that part of the world, and he understood that it was the only place which still held some geographical secrets. Also it appeared that, though a poor linguist, he could talk a sort of Spanish, owing to having spent some time in the Madrid Embassy.
-“I’ve never been there,” said Sandy, “and I never want to go. It’s too big and badly put together, like a child’s mud castle.
-
-===Chinese===
-
-白日里她可以说是永远靴刺在身，有一副活泼小伙子的机警和劲头；到了晚上，她又变成一位顶精巧的瓷人小姐；在客厅里见过德累斯顿牧羊女似的珍妮特的人，几乎不会相信，那天早晨在石楠丛里撒欢的是同一个人。她兴致极高，阿奇又是个乐天派，可他们俩同桑迪谈得很费劲。
-我们在那座十三世纪主楼原来的大厅里用晚餐——石墙，洞窟似的壁炉，詹姆斯时代的椽木和护板。桑迪穿着哪家边境俱乐部的绿上衣，坐在长桌尽头的大椅子里，像个一本正经的小精灵，珍妮特在另一头勉强支着谈话。古式烛台洒下昏暗如教堂的光，墙上那一长列披甲的、戴假发的阿巴思诺特先人，对这位我素来当作帐篷客的朋友来说，布景太沉重了。我隐隐觉得，老桑迪正被这封建的富丽捆住、闷住。
-罗伊兰斯夫妇是冬天结的婚，蜜月推迟了，珍妮特满心计划着当年秋天补上。她颇属意东方。桑迪泼冷水。他说东方不过是满是尘土的古董摊，魂早散了，神秘一桩不剩，只剩半生不熟的西方舶来品。“去撒马尔罕，你听到的是布卢姆斯伯里文人的清谈。我料想拉萨城里正讨论弗洛伊德呢。”
-我提议南非，或者取道湖区溯尼罗河一游。珍妮特否了，因为阿奇的腿不便；她认为猎大兽于他不宜，而且她有道理地认定，他只要到了野兽左近，就一定会去追。
-阿奇自己倾向南美。他说他对那片世界素来有一段罗曼史，又听说那是唯一还剩几桩地理秘密的地方。而且，虽然他不善语言，却能说一口凑合的西班牙语，因为他在马德里大使馆待过一阵。
-“我从没去过，”桑迪说，“也永远不想去。那地方太大，拼得太糟，像小孩的泥城堡。
-
-===Original===
-
-There’s cannibal fish, and every kind of noxious insect, and it’s the happy home of poisons, and the people are as ugly as sin. The land isn’t built according to our human scale, and I have no taste for nightmares.”
-“All the same, it’s tremendously important,” Archie replied. “Charles Lamancha says that all the big problems of the future will be concerned with the New World. It might be rather useful to me in politics if I went and had a look round.”
-Sandy laughed. “Better go to the States. That’s the powerhouse where you press the button.”
-This gave me the chance to talk about Blenkiron, and I told them what I had heard from Ellery Willis. Archie, who had only seen Blenkiron in the last year of the War, was rather excited; Sandy, who knew him intimately, was apathetic.
-“He’ll turn up all right. Trust John S. You can’t mislay a battered warrior like that. You’d better tell Willis that he is doing a very poor service to Blenkiron by starting a hue-and-cry. The old man won’t like it a bit.”
-“But, I assure you, Willis is very much in earnest. He wanted me to start out right away on a secret expedition, and to quiet him I promised to speak to you.”
-“Well, you’ve spoken,” said Sandy, “and you can tell him I think it moonshine. Blenkiron will come back to his friends when his job is done, whatever it may be.﻿ ﻿… Unless Archie likes to take the thing on?”
-He seemed to want to drop the subject, but Janet broke in:
-“I always understood that Mr. Blenkiron had no relations except the nephew who was killed in the War. But I met a girl last month who was a niece or a cousin of his. She told me she had been staying in the Borders and had been taken to see you at Laverlaw.”
-Sandy looked up, and I could have sworn that a shade of anxiety passed over his face.
-“Her name was Dasent,” Janet went on. “I can’t remember her Christian name.”
-“Probably Irene﻿—pronounced Ireen,” said Sandy. “I remember her. She came over with the Manorwaters. She seemed to have got a little mixed about Scotland, for she wanted to know why I wasn’t wearing a kilt, and I told her ‘because I was neither a Highlander nor a Cockney stockbroker.’ ”
-He spoke sharply, as if the visit had left an unpleasant memory.
-“I should like to meet a niece of Blenkiron’s,” I said. “Tell me more about her.”
-In reply Sandy made a few comments on American young women which were not flattering.
-
-===Chinese===
-
-有食人鱼，有各式毒虫，是毒物的安乐窝，人又丑得罪过。那片陆地不合我们人的尺度，我对噩梦没有胃口。”
-“话虽如此，它要紧得很，”阿奇答道，“查尔斯·拉曼查说，未来一切大问题都要落到新世界头上。我去转一圈，日后从政也许颇有用处。”
-桑迪笑了。“不如去合众国。那才是按钮一按就发电的动力厂。”
-这给了我谈布伦基伦的机会，我把从埃勒里·威利斯那里听来的讲了一遍。阿奇只在战争最后一年见过布伦基伦，相当兴奋；深知其人的桑迪却无动于衷。
-“他会好好露面的。信约翰·S。那样一个打烂了的老兵是失不了踪的。你最好告诉威利斯，他这样大张旗鼓地寻人，是给布伦基伦帮倒忙。老头子一点也不会喜欢。”
-“可我向您担保，威利斯是极其认真的。他要我立刻动身去搞一次秘密远征，为了安他的心，我答应同您谈一谈。”
-“好，你谈过了，”桑迪说，“你可以告诉他，我看这是痴人说梦。布伦基伦办完他的差事——不管是什么差事——自会回到朋友中间。……除非阿奇愿意接这桩事？”
-他像是要撇开这话题，珍妮特却插了进来：
-“我一向以为，布伦基伦先生除了阵亡在战场上的那个侄子，再没有亲人了。可上个月我见到一位姑娘，是他的侄女或表亲。她说她在苏格兰边界小住过，还被人带去拉弗劳看过您。”
-桑迪抬起头，我敢发誓，一丝焦虑掠过他的脸。
-“她姓戴森特，”珍妮特接着说，“名字我记不得了。”
-“多半叫艾琳——读作‘艾琳’的那个，”桑迪说，“我记得她。她是随曼纳沃特家来的。她像是把苏格兰弄得有点糊涂，问我为什么不穿格子裙，我告诉她‘因为我既不是高地人，也不是伦敦城的股票经纪人’。”
-他说得尖利，那次拜访像是留下了不愉快的记忆。
-“我倒想见见布伦基伦的侄女，”我说，“多给我讲讲她。”
-作为回答，桑迪对美国青年女子发了几点评论，都不好听。
-
-===Original===
-
-I could see what had happened﻿—Sandy at a loose end and a little choked by his new life, and a brisk and ignorant lady who wanted to enthuse about it. They had met “head on,” as Americans say.
-“You didn’t like her?” I asked.
-“I didn’t think enough about her to dislike her. Ask Janet.”
-“I only saw her for about an hour,” said that lady. “She came to stay with Junius and Agatha at Strathlarrig just when I was leaving. I think I rather liked her. She was from South Carolina, and had a nice, soft, slurring voice. So far as I remember she talked very little. She looked delicious, too﻿—tallish and slim and rather dark, with deep eyes that said all sorts of wonderful things. You must be as blind as a bat, Sandy, if you didn’t see that.”
-“I am. I don’t boast of it﻿—indeed I’m rather ashamed of it﻿—but I’m horribly unsusceptible. Once﻿—long ago﻿—when I was at Oxford, I was staying in the West Highlands, and in the evening we sat in a room which looked over the sea into the sunset, and a girl sang old songs. I don’t remember whether she was pretty or not﻿—I don’t remember her name﻿—but I remember that her singing made me want to fall in love.﻿ ﻿… Since I grew up I’ve had no time.”
-Janet was shocked. “But, Sandy dear, you must marry.”
-He shook his head. “Never! I should make a rotten husband. Besides, Dick and Archie have carried off the only two women I love.”
-After that he seemed to cheer up. I remember that he took to telling stories of poisons﻿—I suppose the mention of South America set him off on that. He showed us a box with three tiny pellets in it, things which looked like discoloured pearls, and which he said were the most mysterious narcotics in the world, and one of the deadliest poisons. They reminded me of pills I once got from an old Portugee prospector, which I carried about with me for years but never touched, pills to be used if you were lost in the bush, for one was said to put you into a forty-hours sleep and two gave a painless death. Sandy would explain nothing further about them, and locked them away.
-What with one thing and another we had rather a jolly evening. But next morning, when the Roylances had gone, I had the same impression of some subtle change. This new Sandy was not the one I had known. We went for a long tramp on the hills, with sandwiches in our pockets, for neither of us seemed inclined to shoulder a gun.
-
-===Chinese===
-
-我看出了是怎么回事——桑迪闲得发慌，被新生活闷得慌，又来了一位活跃而无知的女士，要对着这地方发她的热。他们“迎头相撞”了，用美国人的话说。
-“你不喜欢她？”我问。
-“我对她想得还没到不喜欢的地方。问珍妮特。”
-“我只见了她大约一个钟头，”那位夫人说，“我正要动身时，她来朱尼厄斯和阿加莎家做客，在斯特拉斯拉里格。我想我是相当喜欢她的。她是南卡罗来纳人，有一副好听的、软软的拖音。我记得她话很少。人也长得好看——高挑、苗条、肤色偏深，一双深眼睛说着各种美妙的事。你要是没看出来，桑迪，你准是瞎得像蝙蝠。”
-“我是瞎。这我不夸口——实在还替它害臊——可我这人对女人麻木得很。有一回——很久以前——我还在牛津，在西高地做客，晚上我们坐在一间望得见海和落日的屋里，一位姑娘唱老歌。她漂亮不漂亮我不记得了——名字我也不记得了——可我记得，她的歌声让我想恋爱。……长大以后，我就再没有工夫。”
-珍妮特震惊了。“可是，亲爱的桑迪，你必须结婚。”
-他摇头。“绝不！我会做个糟糕透顶的丈夫。再说，迪克和阿奇把我爱的两个女人都抢走了。”
-这以后他像是快活了些。我记得他转而讲起毒药的故事——大约是提到南美引出来的。他给我们看一只小盒，里面三粒小药丸，样子像变色的珍珠，他说那是世上最神秘的麻醉品之一，又是最毒的毒药之一。它们叫我想起我从前从一个葡萄牙老探矿人手里得来的几粒药丸，随身带了好些年从没碰过——在丛林里途穷时用的：据说吃一粒叫你睡足四十个钟头，吃两粒给你一个不疼的死。桑迪不肯再解释什么，把它们锁了起来。
-这样那样，我们这晚过得相当快活。可第二天早晨罗伊兰斯夫妇走了以后，我又有了那种微妙变化的印象。这个新桑迪不是我认识的那个。我们上山走了长长一程，口袋里搞着三明治，因为我们俩都似乎不想背枪。
-
-===Original===
-
-It was a crisp morning with a slight frost, and before midday it had become one of those blazing August days when there is not a breath of wind and the heather smells as hot as tamarisks. We climbed the Lammer Law and did about twenty miles of a circuit along the hilltops. It was excellent training for Machray, and I would have enjoyed myself had it not been for Sandy.
-He talked a great deal and it was all in one strain, and﻿—for a marvel﻿—all about himself. The gist of it was that he was as one born out of due season, and mighty discontented with his lot.
-“I can’t grow old decently,” he said. “Here am I﻿—over forty﻿—and I haven’t matured one bit since I left Oxford. I don’t want to do the things befitting my age and position. I suppose I ought to be ambitious﻿—make speeches in the House of Lords﻿—become an expert on some rotten subject﻿—take the chair at public dinners﻿—row my weight in the silly old boat﻿—and end by governing some distant Dominion.”
-“Why not?” I asked.
-“Because I don’t want to. I’d rather eat cold mutton in a cabman’s shelter, as Lamancha once observed about political banquets. Good Lord, Dick, I can’t begin to tell you how I loathe the little squirrel’s cage of the careerists. All that solemn twaddle about trifles! Oh, I daresay it’s got to be done by somebody, but not by me. If I touched politics I’d join the Labour Party, not because I think them less futile than the others, but because as yet they haven’t got such a larder of loaves and fishes.”
-“I want a job,” he declared a little later. “I was meant by Providence to be in a service, and to do work under discipline﻿—not for what it brought me, but because it had to be done. I’m a bad case of the inferiority complex. When I see one of my shepherds at work, or the hands coming out of a factory, I’m ashamed of myself. They all have their niche, and it is something that matters, whereas I am a cumberer of the ground. If I want to work I’ve got to make the job for myself, and the one motive is personal vanity. I tell you, I’m in very real danger of losing my self-respect.”
-It was no good arguing with Sandy in this mood, though there were a great many commonsense things I wanted to say. The danger with anyone so high-strung and imaginative as he is that every now and then come periods of self-disgust and despondency.
-“You’re like Ulysses,” I told him.
-
-===Chinese===
-
-那是个干爽的早晨，薄薄一层霜，不到中午，就变成了八月里那种火辣辣的日子，一丝风也没有，石楠热得像热风里的柽柳。我们登上了拉默山，沿山顶绕了大约二十英里。这对马克雷是顶好的练腿，要不是桑迪，我本来会走得很痛快。
-他讲了许多，全是同一个调子，而且——稀罕——全是讲他自己。大意是，他生不逢辰，对自己这份命运大大的不满。
-“我没法体面地变老，”他说，“你瞧我——四十开外——可自打离开牛津，一点没长熟。我不想做合乎我年纪和身份的事。照说该有野心——在上院演说——做哪门子破学问的权威——在公共宴会上做主席——在一条傻老船里划我那份重量——末了去治理哪个远在天边的自治领。”
-“为什么不做？”我问。
-“因为我不想。我宁可去马车夫避风棚里吃冷羊肉，拉曼查议论政治宴会时就这么说过。天哪，迪克，我跟你说不清我多么厌恶野心家们那套小松鼠笼。为鸡毛蒜皮扯那许多一本正经的淡！哦，我不妨说，总得有人干，可不该是我。我若沾政治，就入工党——倒不是我觉得他们比别人少一点徒劳，而是他们还没攒下那么大一橱的面包和鱼可分。”
-“我要一份差事，”过了一会他又宣布，“天意造我，是叫我在一个机构里、在纪律之下做事——不为它给我带来什么，只因为它非做不可。我是自卑情结的重症。看见我的牧羊人干活，或是工人们下工出厂门，我就臊得慌。他们都有自己的位置，顶要紧的位置，我却是个白占地土的人。我想做事，就得自己造一份差事，唯一的动机是虚荣。告诉你，我的自尊真处在丢掉的危险里。”
-桑迪在这种心情里，同他争是没有用的，虽然我有许多常识话想说。像他这样敏感而富于想象力的人，危险就在于每隔一阵就袭来自厌和消沉的一期。
-“你像尤利西斯。”我对他说。
-
-===Original===
-
-“The fellow in Tennyson’s poem, you know. Well, there’s a widish world before you, and a pretty unsettled one. Ships sail every day to some part of it.”
-He shook his head.
-“That’s the rub. As I’ve told you, I can’t grow up. There’s a couple of lines by some poet that describes me accurately: ‘He is crazed by the spell of far Arabia, It has stolen his mind away.’ Far Arabia﻿—that’s my trouble. But the Ulysses business won’t do for an ageing child of forty. Besides, what about the mariners? Where are the ‘free hearts, free foreheads?’ We used to have a rather nice little Round Table, Dick, but it is all broken up now and the wood turned into cigar-boxes for wedding presents. Peter is dead, and you and Archie are married, and Leithen and Lamancha are happy parts of the machine.”
-“There’s still Blenkiron.”
-“He doesn’t count. He was a wandering star, that joined us and revolved cheerfully with us for a little, and then shot back to where it belonged.﻿ ﻿… You can’t alter it by talking, my dear chap. I’m the old buccaneer marooned on a rock, watching his ancient companions passing in ocean liners.”
-We had reached the top of the hill above Laverlaw and were looking down into the green cup filled with the afternoon sunlight, in which the house seemed as natural a thing as a stone from the hillside. I observed that it was a very pleasant rock to be marooned on. Sandy stared at the scene, and for a moment did not reply.
-“I wish I had been born an Englishman,” he said at last. “Then I could have lived for that place, and been quite content to grow old in it. But that has never been our way. Our homes were only a jumping-off ground. We loved them painfully and were always homesick for them, but we were very little in them. That is the blight on us﻿—we never had any sense of a continuing city, and our families survived only by accident. It’s a miracle that I’m the sixteenth Clanroyden.﻿ ﻿… It’s not likely that there will be a seventeenth.”
-
-===Chinese===
-
-“就是丁尼生诗里那位，你知道。嗐，你面前还宽着大半个世界呢，也是够不安分的一个。船天天往它某处开。”
-他摇头。
-“难就难在这里。我同你说过了，我长不大。有哪位诗人的两行诗把我写得准极了：‘他被遥远阿拉伯的魔咒缠住，它偷走了他的心智。’遥远的阿拉伯——那就是我的病。可尤利西斯那套，四十岁的老小孩玩不转了。再说，水手们呢？‘自由的心、自由的额’在哪里？我们从前有一张满不错的小圆桌，迪克，如今全散了，木头都拿去做了贺礼的雪茄盒。彼得死了，你和阿奇都结了婚，利森和拉曼查成了机器上快活的零件。”
-“还有布伦基伦呢。”
-“他不算。他是一颗游星，加入我们，同我们快活地转了一阵，又射回它原属的地方去了。……你是说不回来的，老伙计。我是那个被放逐在礁石上的老海盗，眼看旧日的伙伴们乘着邮轮驶过。”
-我们已到拉弗劳上方山顶，正俯望盛满下午阳光的绿色小盆，宅子在其中自然得像山坡上滚下的一块石头。我说，这是块叫人流连的好礁石。桑迪盯着这景色，一时没有作答。
-“但愿我生来是个英格兰人，”他终于说，“那样我就能为这个地方活着，心满意足地在里面老去。可我们家从来不是这个路数。我们的家只是跳板。我们苦苦地爱它们，永远害着它们的相思，却极少住在里面。这是压在我们身上的枯萎——我们从来没有一座存到永远的城，我们的家族能延续，纯属偶然。我居然是第十六代克兰罗伊登，已是奇迹。……未必会有第十七代了。”
-
-### III / 三
-===Original===
-
-I left Laverlaw rather anxious about Sandy, and during our time at Machray I thought a good deal about my friend. He was in an odd, jumpy, unpredictable state of mind, and I didn’t see what was to be the outcome of it. At Machray I had a piece of news which showed his restlessness. Martendale, the newspaper man, came to stay, and was talking about boats, for his chief hobby is yacht-racing.
-“What’s Arbuthnot up to now?” he asked. “I saw him at Cowes﻿—at least I’m pretty sure it was he. In an odd getup, even for him.”
-I said that I had been staying with Sandy in August and that he had never mentioned Cowes, so I thought he must be mistaken. But Martendale was positive. He had been on the Squadron lawn, looking down on the crowd passing below, and he had seen Sandy, and caught his eye. He knew him slightly, but apparently Sandy had not wanted to be recognised and had simply stared at him. Martendale noticed him later, lunching out of a paper bag with the other trippers on the front. He was dressed like a yacht’s hand, rather a shabby yacht’s hand, and Martendale said that he thought he had a glimpse of him later with some of the crew of the big Argentine steam yacht, the *Santa Barbara*, which had been at Cowes that year. “The dago does not make an ornamental sailor,” said Martendale, “and if it was Arbuthnot, and I am pretty certain it was, he managed to assimilate himself very well to his background. I only picked him out of the bunch by his clean-cut face. Do you happen to know if he speaks Spanish? They were all jabbering that lingo.”
-“Probably,” I said. “He’s one of the best linguists alive. But, all the same, I think you were mistaken. I saw him a fortnight later, and, I can tell you, he isn’t in the humour for escapades.”
-In November, when I ran up to London from Fosse for a few days, I got further news of Sandy which really disquieted me. It appeared that he had gone down to the grass countries to hunt﻿—a fact which in itself surprised me, for, though a fine horseman, he had always professed to hate hunting society. But for some reason or other he kept a couple of horses at Birkham and spent a lot of time there. And he seemed to have got mixed up with a rather raffish lot, for since the War the company in the Shires has not been what you might call select.
-
-===Chinese===
-
-我离开拉弗劳时，心里颇替桑迪挂虑，在马克雷的那段日子，我想了许多这位朋友的事。他处在一种古怪、躁动、不可测的心境里，我看不出它的结局。在马克雷，我得了消息，可见他的不安分。报人马滕代尔来小住，谈起了船，因为他头号的癖好是赛游艇。
-“阿巴思诺特如今在忙什么？”他问，“我在考斯见过他——至少我相当肯定是他。一身古怪的行头，即便按他的标准。”
-我说我八月还同桑迪住在一起，他从未提过考斯，想必是看错了。可马滕代尔一口咬定。他当时在中队的草坪上，俯看下面走过的人群，看见了桑迪，还对了眼。他同桑迪只有一面之识，可桑迪分明不愿被认出，只直直地瞪他。后来马滕代尔又注意到他，同别的观光客一起在海滨拿纸袋吃着午饭。他穿得像游艇上的水手，还是相当寒酸的水手，马滕代尔说，后来还仿佛矄见他同那条阿根廷大汽艇“圣巴巴拉”（Santa Barbara）号的水手们在一起——那年它正停在考斯。“南欧佬当水手并不好看，”马滕代尔说，“那若是阿巴思诺特——我相当肯定就是——他把自己化进背景里化得很好。我是单凭他那轮廓分明的脸才从人堆里把他认出来的。您可知道他说西班牙话么？他们全在哇啦哇啦讲那国话。”
-“多半会，”我说，“他是当今活着的最了不起的语言学家之一。不过，我还是觉得您认错了。两星期后我见过他，我告诉您，他现在没有玩把戏的心情。”
-十一月，我从福斯进伦敦小住几天，又得了些桑迪的消息，那真叫我悬心了。据说他下猎狐郡打猎去了——这件事本身就叫我意外，因为他马骑得极好，却一向自称厌恶猎狐界的交际。可不知为什么，他在伯克姆养了两匹马，在那儿耗了许多时候。他还像是同一伙不大规矩的人搅在了一起，因为战后以来，猎狐郡的社交圈早不是可以称为精选的了。
-
-===Original===
-
-The story told to me was that at a dinner where much champagne was swallowed Sandy had had a drunken row with a young profiteering lout, which had just about come to blows. He seemed to have behaved rather badly at dinner and worse later, for after having made a scene he had bolted, shown the white feather, and refused to take responsibility for what he had done.
-Of course I didn’t believe a word of it. In the first place, Sandy was as abstemious as a Muslim; in the second place, he had the temper of a seraph and never quarrelled; and, in the third place, he didn’t keep any white feathers in his collection. But the story was repeated everywhere and, I am sorry to say, was believed. You see, Sandy had a great reputation in a vague way, but he hadn’t the kind of large devoted acquaintance which could be always trusted to give the lie to a slander. And I am bound to say that this story was abominably circumstantial. I had it from an eyewitness, quite a decent fellow whose word it was hard to disbelieve. He described a horrid scene﻿—Sandy, rather drunk and deliberately insulting an ill-tempered oaf in the same condition, and then, when it almost came to fisticuffs, funking the consequences, and slipping off early next morning without a word of explanation.
-I hotly denied the whole thing, but my denials did not carry very far. Sandy had disappeared again, and his absence gave gossip its chance. The ordinary story was that he had taken to drink or drugs﻿—most people said drugs. Even those who believed in him began to talk of a bad breakdown, and explained that the kind of life he had led was bound some day to exact its penalty. I tried to get hold of him, but my telegrams to Laverlaw brought the answer that his lordship had gone abroad and left no address for letters.
----
-Three days after Christmas I got the shock of my life. I opened *The Times* and found on the foreign page a short telegram from New York which reported the death of Mr. John Scantlebury Blenkiron on board his yacht at Honolulu. The message said that he had once been well known as a mining engineer, and that at various times he had made coups in Wall Street.
-I took the first train to London and interviewed Ellery Willis at the Embassy. He confirmed the news, for he had had a wire from Washington to the same effect.
-“What did he die of?” I demanded. “And what was he doing at Honolulu?
-
-===Chinese===
-
-讲给我听的故事是：在一次香槟灌得很凶的晚餐上，桑迪同一个发战争财的浑小子酒后恶吵，几乎动拳。他在席上像是行为就很不堪，后来更糟——闹了一场之后，居然拔腿就跑，露了怯，拒绝为自己干的事担干系。
-当然，我一个字也不信。第一，桑迪节制得像穆斯林；第二，他有六翼天使的脾气，从不吵架；第三，他的收藏里根本没有白色羽毛这种东西。可这故事到处传，而且——我很遗憾地说——有人信。你们知道，桑迪名气很大，却是虚虚的一团，他没有那种人数众多、忠心耿耿的熟人圈子，可以随时替他当面戳穿谰言。而我也不能不说，这故事编得细节齐整得可恨。我从一个目击者那里听来——是个顶正派的家伙，他的话很难不信。他描绘了一幅恶劣的场面——桑迪带着醉意，存心激怒一个同样带醉的坏脾气蠢货，等到几乎要挥拳，又怯了后果，第二天一清早不辞而别，一句解释也没有。
-我激烈地全盘否认，可我的否认传不远。桑迪又没了踪影，他不在，流言便得了机会。寻常的说法是他迷上了酒或者毒品——多数人说毒品。连信他的人也开始说什么彻底垮掉，解释说他过的那种日子，早晚要讨它的债。我想找他，可发往拉弗劳的电报都回说：爵爷已出国，未留通信地址。
----
-圣诞节后三天，我受到了平生最大的一惊。我翻开《泰晤士报》，在外闻版看到一则纽约短讯，报道约翰·斯坎特尔伯里·布伦基伦先生在檀香山他的游艇上逝世。讯里说，他从前是有名的采矿工程师，在华尔街不时有过大手笔。
-我搭头班火车进伦敦，到大使馆见了埃勒里·威利斯。他证实了消息，华盛顿也来了同样内容的电报。
-“他死于什么？”我问，“他在檀香山干什么？
-
-===Original===
-
-And in a yacht? He loathed the sea. He used to say that he would as soon take to yachting for pleasure as make his meals off emetics.”
-“He must have been ill some time,” Willis suggested. “That would account for his disappearance. He wanted to be by himself, like a sick animal.”
-I simply wouldn’t credit it, and I asked Willis to wire for details. But none came﻿—only a recapitulation of the bare fact. When a week later I got the American papers, my scepticism was a little shaken. For there were obituaries with photographs. The writers enlarged on his business career, but said nothing about his incursions into politics, nor did they give any further news of his illness. I was almost convinced, but not quite. The obituaries were full, but not full enough, for Blenkiron had been a big figure, and one would have expected the press to go large on his career and personality. But the notices all gave me the impression of having been written to order and deliberately keeping wide of the subject. There was nothing in the way of personal reminiscences, no attempt to describe his character or assess his work. The articles were uncommonly like the colourless recitals you find in a biographical dictionary.
-I wired about it to Sandy, and got a reply from his butler that he was still abroad, address unknown. I wished that I knew where to find the niece who had visited Laverlaw in the summer, but Janet Roylance, to whom I applied, could tell me nothing. She and Archie were setting out almost at once on their delayed honeymoon, and had chosen South America.
----
-I have one other incident to record before I bring these preliminaries to a close. Palliser-Yeates came to stay with us for a weekend in January, and one night, after Mary had gone to bed, we sat talking in the library. He had never known Blenkiron, but he was a friend of Sandy, and to him I unburdened my anxieties. I thought he listened to me with an odd look on his face.
-“You don’t believe the stories?” he asked.
-“Not one blessed word,” I said. “But the poor old chap has managed to get himself a pretty flyblown reputation.”
-“Perhaps he wanted to,” was the astounding answer.
-I stared, and asked him what he meant.
-“It’s only a guess,” he said. “But Sandy has for a long time had a unique reputation. Not with the world at large, but with the people who matter in two hemispheres.
-
-===Chinese===
-
-还坐游艇？他厌恶海。他常说，拿游艇取乐，同拿催吐剂当饭吃一样荒唐。”
-“他一定病了些时候了，”威利斯猜道，“这就解释了他的失踪。他想独自待着，像生病的牲口。”
-我干脆不肯信，请威利斯去电问细节。可什么也没来——只有那桩干巴巴事实的复述。一星期后我拿到美国的报纸，我的怀疑才略略动摇。因为上面有讣告，还配了照片。执笔者铺陈他的商业生涯，却绝口不提他在政治上的历险，对他病情也没再给半点消息。我几乎被说服了，但没有全服。讣告是长的，可不够长，布伦基伦是个大人物，报界本该连篇累牍写他的生涯与为人。可这些讣文给我的印象，全像奉命而作，刻意躲着正题。没有一点个人回忆的意味，不去描画他的性格，不抩量他的功业。那些文章同传记词典里那种没颜色的条目像得离奇。
-我为此打电报给桑迪，回电是他的管家：爵爷仍在国外，地址不详。我但愿知道上哪儿去找夏天到过拉弗劳的那位侄女，可我去问珍妮特·罗伊兰斯，她也说不上来。她和阿奇几乎立刻就要动身，补他们推迟的蜜月，选定的正是南美。
----
-在这番开场白收束之前，我还有一件事要记。一月里帕利瑟-耶茨来我们家过周末，一天夜里玛丽睡下后，我们坐在书房里谈天。他不认得布伦基伦，却是桑迪的朋友，我便向他倾吐了我的焦虑。我觉得他听我讲时，脸上有一种古怪的神情。
-“你不信那些说法？”他问。
-“一个字也不信，”我说，“可这可怜的老家伙把自己弄出了顶风臭的名声。”
-“也许他要的就是这个。”这回答叫人瞠目。
-我瞪着他，问他什么意思。
-“不过是猜，”他说，“可桑迪长久以来有一种独一无二的名声。不在大世界里，而在两个半球上说话算数的人中间。
-
-===Original===
-
-He was known to be one of the most formidable men in the world. Now, suppose that he was engaged, or about to be engaged, in some very delicate and dangerous business. He would be marked down from the start by certain people who feared him. So he might wish to be counted out, to be regarded as no longer formidable, and what better way than to have it generally believed that his nerve had gone and that he was all to pieces? If I wanted to create that impression, I would lay the foundation of it in the Shires, where they make a speciality of scandal. If that was his purpose, he has certainly succeeded. By this time the rumour has gone all over Europe in the circles where his name was known.”
-I was digesting this startling hypothesis, when Palliser-Yeates told me the following story:
-He had been in Paris just before Christmas on some business connected with Argentine banking, and one of his South American colleagues had taken him to dine at a restaurant much in vogue among the “rastas.” I think it was on the Rive Gauche, not a specially reputable place, but with amazingly good food. The proprietor was from the Argentine, and all the staff were South Americans. Palliser-Yeates noticed one of the waiters, not at his own table but a little way off, and he recognised the man’s face. The hair and skin were darkened, but he was positive that it was Sandy﻿—Sandy in a greasy dress suit and a made-up black tie. When the room filled up and got rather noisy, he made an errand to speak to the conductor of the orchestra, and managed to get a word with this waiter. He cannoned against him in one of the doors and said, “Sorry, Sandy.” The waiter knew him perfectly, and whispered from behind his pile of dishes, “Don’t give me away, John. It’s damnably serious. And never come here again.” So Palliser-Yeates took himself off, and had scrupulously held his tongue except for telling me. He said that Sandy looked well enough, and seemed to have mastered his job, for you couldn’t detect any difference between him and the rest of the outfit.
-When I heard this, I decided to go to Paris myself and have a look at the restaurant, for anxiety about Sandy was coming between me and my sleep. There was something about Palliser-Yeates’s story which took my memory back a dozen years to old Kuprasso’s dancing-house in Constantinople and the man who had led the Company of the Rosy Hours.
-
-===Chinese===
-
-谁都知道他是世上最可怕的人之一。现在假定，他正从事——或即将从事——某桩极微妙、极危险的营生。打一开始，某些怕他的人就会盯死他。所以他也许愿意叫人把他划出名单，当作不再可怕的人看待，那还有什么法子，比让人普遍相信他神经垮了、整个人散了架更好？我要造这个印象，就先去猎狐郡打地基，那里是制造丑闻的专门行当。他若存的是这个心，那他是大获成功了。到如今，这谣言已经传遍欧洲一切知道他名字的圈子。”
-我正消化这个惊人的假说，帕利瑟-耶茨又给我讲了下面这件事：
-圣诞节前他在巴黎办一桩阿根廷银行方面的差事，一位南美同行带他去一家饭馆吃饭，那馆子在“拉斯特”们中间正时幯。我想是在左岸，不是个特别体面的地方，菜却好得出奇。老板是阿根廷人，伙计清一色南美人。帕利瑟-耶茨注意到一名侍者，不在自己桌上，离得略远，他认出了那张脸。头发和皮肤都染深了，可他咬定那就是桑迪——穿一身油渍斑斑的礼服、系一条打好的黑领结的桑迪。等到屋子坐满、人声嘈杂，他借故去找乐队指挥搭话，设法同这侍者讲了一句。他在一道门口撞上他，说了声：“对不住，桑迪。”侍者认得他清清楚楚，从一摞盘子后面低声说：“别揭我的底，约翰。事情严重得要命。永远别再上这儿来。”于是帕利瑟-耶茨走开了，此后缄口如瓶，只告诉了我一个。他说桑迪气色不坏，那份差事也像拿下来了，因为你辨不出他同那班人有什么两样。
-听到这里，我决定亲自去巴黎看看那家饭馆，因为对桑迪的焦虑已经搅进我的睡眠。帕利瑟-耶茨的故事里有一点什么，把我的记忆带回十几年前，君士坦丁堡库普拉索那家舞场，和那位领着“玫瑰时光剧团”的人。
-桑迪又上了征途，我不能不盯着他。
-
-===Original===
-
-Sandy was on the warpath again, and I was bound to keep an eye on him.
-But two days later I had a letter﻿—from Blenkiron. It had a typed address and a Southampton postmark﻿—which was no clue, for it had probably been brought over by a passenger in a ship and posted at the port of arrival. The handwriting was Blenkiron’s unmistakable scrawl. It ran as follows:
-
-> “The papers will say I have gotten across the River. Don’t let that worry you. But the Golden Shore at present is important and I may have to stay there quite a time. Therefore keep up the requiems and dirges until further notice.”
-
-Also at last I got a reply from Sandy, in answer to my string of letters. It was a telegram from London, so he had left Paris, and it merely contained Abraham Lincoln’s words: “You stop still and saw wood.”
-After that I stopped still. Both Blenkiron and Sandy were up to some devilry, and I had an instinct that they were working together. I have set down here my slender personal knowledge of the beginning of the strange events now to be related. The rest comes from the actors themselves.
-
-===Chinese===
-
-可两天后我收到一封信——布伦基伦的。信封是打印的地址，南安普敦的邮戳——这算不得线索，多半是哪个乘客随身带来，在入境口岸投的邮。笔迹是布伦基伦谁也错不了的那手狂草。信上写道：
-
-> “报上会说我渡过河去了。别叫这个烦您。不过金色海岸眼下顶要紧，我可能得在那儿待上好一阵子。所以安魂曲和挽歌，照旧奏下去，直到另行通知。”
-
-随后我终于得了桑迪的回音，回我那一长串信。是伦敦发来的电报，可见他已离开巴黎，电文只有林肯的一句话：“原地不动，埋头锯木。”
-这以后我便原地不动了。布伦基伦和桑迪都在捣什么鬼，而我有一种直觉：他们是在一起干的。我在这里记下的，只是我对即将铺开的这桩奇事的开端的浅薄亲历。其余的，出自当事人们自己之口。
-
-## Book / 部
-===Original===
-
-II The Courts of the Morning
-
-===Chinese===
-
-II 晨光之庭
-
-## Book / 部
-===Original===
-
-I The Gran Seco
-
-===Chinese===
-
-I 大旱原
-
-### V / 五
-===Original===
-
-On their return to the city they were met by an incensed Don Alejandro. Not only had the permits for the Gran Seco not arrived, they had been definitely refused. It was not the work of the Government﻿—this he had ascertained from his second cousin, the Minister for External Affairs. The refusal came from the Company itself, and Don Alejandro was positive that it was due to the interference of the American Consul. No doubt Wilbur had meant well, but apparently he had pressed the request so that the Company had assumed that he was its principal sponsor, and had naturally refused, since they thought they had done enough for his unpopular country by permitting the entrance of the party from the *Corinna*. There was no doubt about it. Don Alejandro had heard from a friend who was deep in the Company’s affairs that Wilbur was the cause of the refusal.
-To Janet’s surprise Archie seemed rather relieved than otherwise. “Just as well, perhaps,” he said. “We should probably have got fever or something, and we didn’t come six thousand miles to look at a mining district. We have plenty of them at home.”
-He had not told Janet of Don Luis’s warning, but he had brooded over it, and with his separation from the giver its good sense seemed to grow more convincing. Why on earth should Janet and he waste time in visiting a dusty plateau, even though it was the source of Olifa’s prosperity and might have importance in Olifa’s future politics? He would learn little in a hurried tour, and it wasn’t his line to pick up gossip and go home and raise a racket in Parliament about Gran Seco atrocities.﻿ ﻿… They would go south to Cardanio and Alcorta, and might make a short trip into the mountains. The Twelve Apostles would bear inspection from closer quarters.﻿ ﻿… After that they would go home by Panama, and perhaps visit Jamaica. His mother’s family had once owned big plantations there, established by an ancestor who had left the country hurriedly after Culloden.
-So they fell back upon Olifa society, and Archie played polo daily at the club, and they gave a dinner at the hotel; and were just preparing to set out for Cardanio, when they were bidden to luncheon by no less a person than the President. A superb card of invitation, surmounted by the Olifa arms in gold, gave Archie the title of “Right Honourable,” and designed Janet as the “Honourable Lady A. Roylance.”
-
-===Chinese===
-
-他们回到城里，迎头碰上怒气冲冲的堂阿莱汉德罗。不但大旱原的通行证没批下来，还被正式回绝了。这不是政府的作为——这一点他从他的远房表弟外务部长那里查明白了。回绝出自公司本身，而且堂阿莱汉德罗断定，是美国领事插手的结果。威尔伯无疑出于好意，可他显然催得太紧，让公司认定他是这桩请求的主保人，自然一口回绝，因为放“科琳娜”号那伙人入境，他们觉得对这个不受欢迎的国家已经仁至义尽了。这不会有错。堂阿莱汉德罗从一位深涉公司事务的朋友处听得风声，回绝正是威尔伯招的。
-令珍妮特吃惊的是，阿奇听了反倒像是松了口气。“也许这样正好，”他说，“去了八成要染上热病什么的，我们大老远跑了六千英里，可不是来看矿区的。矿区家里有的是。”
-他没有把堂路易斯的警告告诉珍妮特，只是一直在心里掂量，同进言的人一分开，那警告的见识倒显得愈发可信。珍妮特和他究竟何苦浪费工夫，去逛一片灰扑扑的高原呢，哪怕它是奥利法富庶的源头，在奥利法未来的政治里兴许举足轻重？走马观花看一圈学不到什么，四处打探小道消息、回国后在议会里为大旱原的暴行大吵大嚷，也不是他的路数。……他们南下卡达尼奥和阿尔科塔去，或者进山小小一游。十二使徒峰值得凑近观瞻一番。……之后取道巴拿马回国，兴许顺路再去牙买加。他母亲的家族从前在那里拥过大片种植园，是一位祖先创建的——那位祖先在卡洛登之战后仓皇逃离了苏格兰。
-于是他们退回奥利法的社交圈，阿奇天天在俱乐部打马球，还在饭店回请了一顿晚餐；正要动身去卡达尼奥，忽然接到宴请——请他们午宴的，不是别人，正是总统。一张华贵的请柬，顶头烫金印着奥利法国徽，称阿奇为“非常尊敬的”，称珍妮特为“尊敬的A·罗伊兰斯夫人”。
-
-===Original===
-
-Archie consulted Don Alejandro as to his garments, and was informed that the manners of Olifa were English and that they might both wear what they pleased. So Janet and he appeared at the President’s mansion in their ordinary clothes, to find most of the men in evening dress with ribbons and stars, and all the women in Paris hats and what looked like wedding gowns. Janet promptly had a fit of giggles, and it was a flushed and embarrassed pair who made their bow to the heavy, sallow, bull-necked *Excelentísimo*.
-The day was hot, the place where they sat was as heavily upholstered as a Victorian dining-room, and the conversation had the languor of a ceremonial banquet. Janet, as the guest of honour, sat on the President’s right hand, while Archie at the other end was sandwiched between a voluminous elderly woman who was the President’s wife and a sleepy Frenchwoman whose husband was Don Alejandro’s kinsman. His head had been confused by many introductions, but he had made out that kinsman, a Sanfuentes of the younger branch, and a tall man with a forked beard who was Aribia, the Minister of Finance. There was a vacant chair on Janet’s right side.
-The meal seemed interminable. The food was pretentiously good, and the guests seemed to have been starved for days, for they refused none of the dishes. Sweet champagne was served, and the Olifa Tokay, but when Archie, greatly daring, asked for a whisky-and-soda, it was brought him, and to his surprise was prewar whisky. There seemed to be about twenty footmen, all in knee-breeches, mestizos who in their gaudy liveries had an air of comic opera. Archie tried his bad Spanish on his two ladies, and, having exhausted the beauties and greatness of Olifa, the distress of Europe, their families, and his visit to Veiro, was hard put to it for topics. Señora Sanfuentes received every mention of Don Alejandro with a shrug and a giggle, Madame la Présidente did not appear to have heard of him.
-Suddenly there was a movement in the company. Someone had entered and taken the vacant chair by Janet’s side. The light in the room was very dim, and Archie saw only a tall figure, to greet whom the President and the other men rose and bowed. The man, whoever he was, was not in evening dress. Later, he saw Janet’s fair head inclined towards him, and from the vivacity of her manner she seemed to be finding interest in the new guest.
-
-===Chinese===
-
-关于穿什么，阿奇请教了堂阿莱汉德罗，得到的答复是：奥利法的规矩是英国式的，两位尽可随意。于是珍妮特和他穿着平常衣裳到了总统官邸，却发现男宾多半身着礼服、佩戴绶带星章，女宾个个戴巴黎帽、穿得像婚礼礼服。珍妮特顿时咯咯笑出声来，两人红着脸、窘迫地向那位体重沉甸甸、面色蜡黄、脖颈粗壮的总统阁下行礼。
-那天很热，落座的地方装璜厚重得像维多利亚时代的餐室，谈话带着典礼宴会特有的倦怠。珍妮特是主宾，坐在总统右手，阿奇在另一头，被夹在总统夫人——一位丰肥的老妇——和一位睡眼惺忪的法国太太中间，后者的丈夫是堂阿莱汉德罗的亲戚。一连串的引见把他头都搅昏了，但他听明白了两件事：那位亲戚，是桑富恩特斯小支的一位；还有个留着山羊胡的高个子，是财政部长阿里比亚。珍妮特右手边空着一把椅子。
-这顿饭似无尽头。菜肴排场地道，宾客们像饿了几天，道道菜来者不拒。席上备有甜香槟和奥利法托卡伊，阿奇大着胆子要威士忌苏打，居然端了上来，而且令他吃惊，是战前的威士忌。侍者约有二十名，一概短裤套袜，混血的，穿着艳丽的号衣，颇有喜歌剧的气派。阿奇对左右两位夫人操起他蹩脚的西班牙语，把奥利法的美好与伟大、欧洲的困厄、各自的家世、维罗之行都谈完了，一时找不着话了。桑富恩特斯夫人每提堂阿莱汉德罗必耸肩而咯咯，总统夫人则似乎压根没听说过他。
-席间忽然起了一阵骚动。有人进来，在珍妮特身旁的空位上落了座。屋里灯光昏暗，阿奇只看见一个高大的身影，总统和众男宾都起身向他鞠躬。这人不管是谁，没穿礼服。随后他看见珍妮特淡色的头朝那人倾过去，从她活泼的神气看，新来的客人让她觉得有趣。
-
-===Original===
-
-At last, with a marvellous course of fruits and sweetmeats, the meal came to an end. The hostess rose heavily and led the ladies from the room, and the men moved up to a semicircle round their host. Room was made for Archie next to the President, and beyond that impressive figure sat the late arrival. With a thrill he recognised the man he had seen the first day leaving the office in the Avenida, the great Señor Castor, the Gobernador of the province of the Gran Seco and the head of the Company.
-Huge cigars had been provided, but the Gobernador had refused them, and, after asking his host’s permission, had lit a short briar pipe. It was some minutes before the President formally introduced them, being himself engaged in a whispered conversation, so Archie had the opportunity to study the great man’s features. Seen at close quarters they were not less impressive than in the fleeting view in the Avenida. The brow was broad and high, and had the heavy frontal development above the eyebrows which Archie had been told betokened mathematical genius. The complexion was pale, but clear and healthy; the nose short and finely formed, and springing from the forehead like the prow of a ship. The mouth was hidden by the beard, but it might be guessed that the lips were full. The eyes were the compelling feature. They were large and grey and set rather wide apart, and, though narrow-lidded, gave their possessor an air of steady, competent watchfulness. There was thought in them, and masterfulness, but no hint of passion, only a calm, all-embracing intelligence. Among the beady opaque eyes around him, this man’s were like pools of living light contrasted with scummed morasses. The face was grave and composed, but when Archie’s name was spoken it broke into a curiously pleasant smile.
-The Gobernador of the Gran Seco addressed him in flawless English. He inquired after his journey, spoke of the pleasure with which he had made Janet’s acquaintance, and, on being informed by the President that Archie was a member of the British Legislature, asked one or two shrewd questions about current British politics. In five minutes’ talk across the table he seemed to take soundings of Archie’s mind, and elicited his special interests. He even detected his love of birds, and had something to say of the need for a sound ornithologist to investigate certain of the mountain areas.
-
-===Chinese===
-
-最后，随着一道精美的果品甜点，饭总算吃完了。女主人沉重地起身，领着女宾离席，男宾们挪过去，在主人面前围成半圆。给阿奇让出了总统身边的位子，而在那位气派逼人的身影另一侧坐着的，正是迟来的客人。他心头一磒，认出了第一天在阿维尼达大街上看见从写字楼里出来的那个人——了不起的卡斯特先生，大旱原省的总督，公司的首脑。
-席上备好了粗大的雪茄，总督却辞了，征得主人允许后，点起一支短短的石楠木烟斗。总统正忙着同人咬耳朵，隔了好几分钟才正式引见，阿奇因而得了机会端详这位大人物的面容。近看并不逊于阿维尼达大街上那惊鸿一瞥。额头宽阔高耸，眉骨上方隆起厚重的额部——人家告诉过阿奇，那是数学天才的标志。脸色苍白，却明净健康；鼻子短而秀挺，从眉心探出，像船的艏柱。嘴被胡须遮着，但可以想见唇是丰厚的。眼睛最有摄人的力量。那双眼睛大而灰，长得稍开，眼睑虽窄，却给主人添上一副沉稳干练的守望神气。眼里有思想，有专断，却无半点情热的痕迹，只有一片平静的、包罗万象的智慧。在四周那些豆子般浑浊的眼睛中间，这双眼睛好比活水潭对着生了浮渣的死泽。那张脸庄重沉着，可一提到阿奇的名字，忽然绽出一个出奇愉快的微笑。
-大旱原的总督用无懈可击的英语同他交谈。他询问旅途情形，说起与珍妮特结识的愉快，又听总统讲阿奇是英国立法议会议员，便就当前的英国政治问了一两个犀利的问题。隔着桌子谈了五分钟，他仿佛已把阿奇的心思探了底，摸出了他特别的兴味，甚至察觉了他对鸟类的爱好，还谈了几句山区亟需一位可靠的鸟类学家去考察一番。
-
-===Original===
-
-Archie had a feeling that this astonishing man, if he had been told that his hobby was marine zoology or Coptic antiquities, would have talked about it with the same intimate intelligence.
-“You will visit us, I hope, in our little mountain kingdom. Perhaps you have heard of our Gran Seco?”
-“I’ve heard about nothing else. But there’s a hitch somewhere, and I’ve been told that we can’t get passports for the present.”
-The Gobernador frowned.
-“What incomprehensible folly! That is a matter which shall at once be set right. I cannot think how the mistake has arisen. Your hotel? The Constitución? Permits shall be sent round to you this afternoon, and you have only to fix the day of your journey and we shall make all arrangements. What must you think of us, Sir Archibald? Believe me, we are not accustomed to treat distinguished strangers with impoliteness.”
-The manner of the Gobernador was so open and friendly that Archie’s distaste for the Gran Seco and his memory of Don Luis’s talk straightway vanished. The President observed that in old days the Gran Seco had been a closed country, and that, as Sir Archibald would realise, it could not be thrown open in a day.
-“I am positive Sir Archibald will understand,” said the Gobernador. “We have established, as it were, a Sheffield and a Birmingham in a rude hill-country, and we must limit our administrative problems. The sixteenth century and the twentieth can coexist only if the latter is given in small doses. Slowly they will harmonise﻿—but slowly. You have the same problem in your India. I understand that you do not permit tourists, however well accredited, even to enter some of the hill-states.”
-“That’s true,” said Archie. “When I was there, they wouldn’t let me put a foot across the Nepal border.”
-“Also we are a big business, with our secrets, and we cannot have agents of our rivals prowling about the place, which is, so to speak, all one workshop. But we welcome visitors who recognise our difficulties and submit to our modest rules.”
-“It is the Yanquis who give trouble,” said the President darkly.
-The Gobernador laughed. “Some Yanquis. I do not share his Excellency’s distrust of the whole of that great nation. The bright special correspondent on the lookout for a ‘scoop’ is the most dangerous of created things. But we welcome the reasonable journalist.
-
-===Chinese===
-
-阿奇有个感觉：这位惊人的先生，倘若听说他的癖好是海洋动物学或科普特古物，也照样会谈得头头是道。
-“希望两位到我们小小的山中王国来作客。也许您已经听说过我们的大旱原？”
-“别的没听说，尽听说它了。可不知哪儿卡了壳，人家告诉我，眼下办不下通行证。”
-总督皱起眉头。
-“何等不可理喻的蠢事！这件事立刻纠正。我想不出怎么会出这样的差错。您下榻的饭店？宪法饭店？今天下午许可就给您送到，您只消定下动身的日子，一切由我们安排。您该怎么想我们呢，阿奇博尔德爵士？请相信，我们惯于礼遇杰出的外客，从不敢怠慢。”
-总督的态度如此坦率友好，阿奇对大旱原的嫌恶、对堂路易斯那番话的记忆，登时烟消云散。总统说，从前大旱原是个封闭之地，阿奇博尔德爵士想必明白，它无法一日之间洞开。
-“我确信阿奇博尔德爵士会理解，”总督说，“我们等于是在一片粗粝的山区建起了一座谢菲尔德、一座伯明翰，行政难题不能不加限制。十六世纪和二十世纪要并存，只有让后者小剂小剂地给药才行。慢慢地它们自会调和——但要慢慢。你们的印度就有同样的问题。据我了解，游客再怎么身家清白，你们也不许他们踏进某些山邦一步。”
-“不假，”阿奇说，“我在那时，连尼泊尔边境都不许我跨过一只脚。”
-“同时我们也是一桩大生意，有自己的机密，不能容对手的探子在这地方转悠——这地方可以说就是一座整炉的车间。但来客若体谅我们的难处、遵从我们适度的规矩，我们是欢迎的。”
-“惹麻烦的是美国佬，”总统阴沉沉地说。
-总督笑了。“有些美国佬。我不像总统阁下那样不信任那整个伟大民族。专候‘独家新闻’的亮眼的特派记者，是造物中最危险的东西。但讲道理的记者，我们是欢迎的。
-
-===Original===
-
-You may have read a series of articles on Olifa in the *Saturday Evening Post*. There you had the Gran Seco accurately portrayed with our full assent. Yet on the whole it is not the journalist who perplexes us most. It is the Yanqui tripper on a circular tour. We cannot have them making drunken fools of themselves in a place where the prestige of the white man is his only security.”
-“There was an American party at the hotel,” said Archie. “Noisy young devils from a yacht. I think they went up to the Gran Seco a week ago.”
-The Gobernador shrugged his shoulders.
-“We do not antagonise the great, we who are business men. But those young people will not be given the privileges which await you, Sir Archibald.”
-Archie felt as if he were being treated with especial frankness and friendliness, and his susceptible soul was in a pleasant glow. Then the conversation became general, and he had leisure to observe the company. The Gobernador said little, the Olifero statesmen much, but it seemed to Archie that they all talked under his eye and for his approbation. After an argument there came a hush, as if they deferred to him for the ultimate word. But he scarcely spoke. He sat silent, watchful, now and then smiling tolerantly. Once only he intervened. The Minister of Finance was discoursing on some aspect of the policy of the United States, and his comments were caustic. The Gobernador looked across at Archie and spoke in English.
-“Yanquis are unpopular in England?” he asked.
-“No. I shouldn’t say that. Americans are popular with us, as they always have been. You see, we get the best of them. But the abstract thing, America, is unpopular. She always seems to have a rather left-handed Government.”
-A spark seemed to kindle in the other’s eye.
-“That is right. No section of humanity deserves blame. It is governments, not peoples, that offend.”
-Then the spark died out.
----
-As Janet and Archie walked back to the hotel they spoke of the luncheon party. They had taken the road through the old town, and were in the marketplace among the stalls.
-“That man Castor doesn’t belong here,” said Archie. “He has nothing in common with those bland Oliferos. He’s nearer to that lot,” and he pointed to a group of Indians in shaggy ponchos squatted by the fountain.
-“He is one of the most extraordinary people I ever met,” said Janet. “Can you guess what he talked to me about?
-
-===Chinese===
-
-您也许读过《星期六晚邮报》上那组关于奥利法的文章。那里的描写是经我们首肯的，大旱原写得一点不差。不过总的说来，最让我们为难的还不是记者，而是周游列国的美国佬游客。我们不能让他们在一个地方喝得烂醉、丑态百出——在那地方，白人的体面是他唯一的安全。”
-“饭店里就住过一伙美国人，”阿奇说，“游艇上下来的吵吵嚷嚷的小鬼。一个星期前上大旱原去了，我想。”
-总督耸耸肩。
-“我们是生意人，不得罪巨头。可那帮年轻人享受不到恭候您的种种优待，阿奇博尔德爵士。”
-阿奇觉得人家待自己格外坦率亲热，他这颗易感的心暖洋洋的。随后谈话散开了，他得了闲工夫观察满座的人。总督说得少，奥利法的政治家们说得多，可阿奇觉得，他们全在他眼皮底下说话，说给他听、讨他认可。一场争执之后便是一阵肃静，仿佛都在等他一锤定音。他却几乎不开口，只静坐着，观察着，不时宽容地一笑。只有一回他插了话。财政部长正就美国的某项政策大发议论，言辞刻毒。总督望过阿奇这边，改说英语。
-“美国佬在英国不受欢迎？”他问。
-“不，我不这么说。美国人在我们那儿得人心，一向如此。您知道，我们见到的是他们最好的一面。可美国这个抽象的东西，不得人心。她那政府总像有点不上正道。”
-对方眼里仿佛燃起一点火星。
-“这就对了。人类中没有任何一部分该受责难。作祟的是政府，不是人民。”
-随后火星熄了。
----
-珍妮特和阿奇步行回饭店，一路谈着这场午宴。他们走的是老城那条路，正到集市，夹在摊贩中间。
-“卡斯特那人不属于这里，”阿奇说，“他同这些温吞的奥利法人没有共通之处。倒同那一伙近些。”他指指喷泉边一堆披着粗毛篷蹲坐的印第安人。
-“他是我平生遇到的最不可思议的人之一，”珍妮特说，“你能猜到他同我谈了什么？
-
-===Original===
-
-Ossian﻿—Papa’s bête noire, you know﻿—Lord Balfour, and Marcel Proust! And I believe he could have talked just as well about clothes and Paris models.”
-“I never in my life got so strong an impression of all-round competence.﻿ ﻿… I like him, too. I think he’s a good fellow. Don’t you?”
-“I’m not so sure,” said Janet. “I should like to see him clean-shaven. I’ve an idea that the mouth under that beard of his might be horribly cruel.”
-
-===Chinese===
-
-崤相——爸爸的眼中钉，你知道的——贝尔福勋爵，还有马塞尔·普鲁斯特！而且我相信，他谈衣裳和巴黎时装也一样在行。”
-“我这辈子从没得到过这么强烈的印象：一个人样样精通。……我也喜欢他。我看他是条好汉。你说呢？”
-“我说不准，”珍妮特说，“我想看看他刮净胡子的样子。我总觉得，那部胡子底下藏着的嘴，说不定狠得吓人。”
-
-### VI / 六
-===Original===
-
-The Gran Seco has not often appeared in the world’s literature. Francisco de Toledo first entered it in the sixteenth century, but after that there is no mention of it till Calamity Brown wandered thither from the coast in the late years of the eighteenth. That luckless and probably mendacious mariner has little good to say of it; it was the abode of devilish insects and devilish men, and, if we are to believe him, he barely escaped with his life. In the nineteenth century it was partially explored by the Spanish naturalist, Mendoza, and a Smithsonian expedition investigated its peculiar geology. Its later history is written in the reports of its copper companies, but Sylvester Perry visited it in his celebrated journey round the globe, and it has a short and comminatory chapter in his *Seeing Eyes*. Mr. Perry did not like the place, and in his characteristic way has likened it to a half-healed abscess, sloughed over with unwholesome skin.
-Mr. Perry was partially right. The Gran Seco is not built to the scale of man and it has no care for his comforts. But it has its own magnificence. Its gate is the town of Santa Ana, in whose marketplace stands the colossal figure of the crucified Christ, first erected by Pizarro, many times destroyed by earthquakes, and always replaced, since it is the defiance of the plains to the mountains. But the gate is far from the citadel, for the avenue is a hundred miles long. The Gran Seco railway, now a double line most skilfully engineered, and wholly controlled by the Company, runs first up a long valley where only in midwinter a river flows. Then it passes over tiers of high desert, sinks into hollows where sometimes there are waters and forests, climbs again in tortuous gullies, till at length it emerges upon the great plateau; and always beside it can be traced the old highroad where once rode Toledo’s men-at-arms, and only the other day the ore from the mines jolted down-country on mule-back. But there are still many miles to go before the city of Gran Seco is reached, sunk in a shallow trough among its barren and blistered hills.
-At first sight Sylvester Perry’s phrase seems to have a certain justice. Twenty years ago in the hollow there was only a wretched Indian puebla roosting among the ruins of an old city, for the copper from the distant mines was exported in its crude form.
-
-===Chinese===
-
-大旱原在世界文学里不常见经传。十六世纪，弗朗西斯科·德·托莱多第一个进入它，此后便再无记载，直到十八世纪末，“灾星”布朗从海岸流浪到那里。这个倒霉的、多半满嘴谎话的水手对它没有一句好话；那是恶虫和恶人的巢穴，若信他的话，他险些丢了性命。十九世纪，西班牙博物学家门多萨对它做过部分探察，一支史密森学会的远征队研究过它奇特的地质。它后来的历史写在各铜公司的报告里，而西尔维斯特·佩里在他著名的环球旅行中到过它，在他那本《洞察之眼》（*Seeing Eyes*）里，它占了一章短短的、警戒意味的篇幅。佩里先生不喜欢这地方，还以他特有的笔法把它比作一个半愈的脓疮，结着一层不健康的皮。
-佩里先生对了一半。大旱原不是按人的尺度造的，也全不体贴人的舒适。可它自有它的壮丽。它的大门是圣安娜镇，镇子的集市上立着一尊巨大的被钉十字架的基督像，最早由皮萨罗竖立，屡次毁于地震，又屡次重立，因为那是平原对群山的挑衅。可大门离堡垒还远，因为那条大道长一百英里。大旱原铁路——如今是一条工程极其精巧的复线，全归公司控制——先沿一条长谷上行，谷中的河只有隆冬有水。随后它越过一层层高处的荒漠，沉入偶有泉水和树林的洼地，再在曲折的冲沟里攀爬，最后终于冒上大高原；铁路旁始终可辨一条古老的大道，从前托莱多的披甲武士在那上面骑行，而直到昨日，矿里的矿石还靠骡背驮着下坡。可离大旱原城还有许多英里要赶，那城陷在它赤裸嫴裂的群山间一道浅槽里。
-乍一看，西尔维斯特·佩里那个比方似乎有几分道理。二十年前，这洼地里只有一座破烂的印第安普韦布洛，蹲在一座古城的废墟间，因为远处矿山采的铜都以粗矿形态外运。
-
-===Original===
-
-It was chiefly what is called virgin copper, with a certain amount of malachite and azurite ores. Ten years ago a new city began to rise, when the sulphuretted ores were first mined, and smelting was started. There was a furious rivalry among the companies till they were united in a great combine, and the whole mineral wealth gathered under a single direction. Process succeeded process, furnaces were multiplied till they covered many acres, wells were sunk and pumping-stations erected, great dams were built in the hills to catch the winter rains, and street after street rose in the dust. The Castor methods of calcination and electrolytic refining soon quadrupled its size. To one looking down from the surrounding ridges the place seems a hive of ugly activity: on one side a wilderness of furnaces and converters, with beyond them the compounds where the workmen are housed; on the other a modern city with high buildings and clanking electric trams. By day it is an inferno of noise and dust and vapours, with a dull metallic green the prevailing tint; by night a bivouac of devils warmed by angry fires. Mr. Perry is right. The place has the look of a gangrening sore, with for the surrounding skin the pale shaley hills. And the climate is in itself a disease. In winter the hollow is scourged and frozen, and in summer the sun’s heat, refracted from naked stone, strikes the face like a blow.
-In the streets the first impression is of extreme orderliness. The traffic is methodically conducted by vigilant police in spruce uniforms﻿—for the most part of the Indian or mestizo type, with European superintendents. They are a fine body of men; too good, the spectator decides, for such an environment. The main street, the Avenida Bolivar, is broad and paved with concrete, and along it rise structures which would not disgrace New York. The Regina Hotel is larger than the Ritz, and there are others; the offices of the Company’s administration form a block scarcely smaller than Carlton House Terrace; there are clubs and many apartment houses, all built of the white local stone. But the shops are few and poor, and there are no villas in the environs, so that the impression grows that the Gran Seco is a camp, which its inhabitants regard as no continuing city. Hourly the sense of the bivouac expands in the traveller’s mind. The place is one great caravanserai for pilgrims.
-
-===Chinese===
-
-那主要是所谓的自然铜，加上一定量的孔雀石和蓝铜矿。十年前，一座新城开始拔起，那时硫化矿初次开采，熔炼也开始了。各公司之间先有一场火热的倾轧，随后它们合并成一个大托拉斯，全部矿产集中到一个指挥之下。工艺一茬接一茬，高炉成倍增加，直到占地上百英亩，井打了，泵站建了，山里筑起大坝蓄冬季的雨，一条条街道在尘土里立起来。卡斯特的焙烧法和电解精炼法，很快使城的规模翻了两番。从四周山脊上俯望，这地方像一窝丑陋的忙碌：一边是高炉和转炉的荒原，再往外是安置工人的营区；另一边是一座现代城，高楼矗立，电车可当。白天，它是噪声、尘土和蒸汽的地狱，主色调是一种暗哑的金属绿；夜里，它是怒火烘暖的魔鬼的露营地。佩里先生是对的。这地方有坏疽疮口的神气，四围的皮，便是那些苍白的页岩山。而气候本身就是一场病。冬天，洼地挨着鞭打、上着冻；夏天，赤裸石头反射的烈日，打在脸上像一记耳光。
-街上头一个印象是极度的井然。交通由穿漂亮制服、眼睛尖利的警察有条不紊地指挥——他们多半是印第安人或混血模样，督率的却是欧洲人。那是一支精良的队伍；观者断定，配这样的环境未免太好了。主街玻利瓦尔大道宽阔，铺着混凝土，沿街立起的建筑放在纽约也不丢脸。里贾纳旅馆比里兹还大，此外还有别家；公司行政署的办公楼成排成块，比卡尔顿府联排小不了多少；有俱乐部，有许多公寓楼，全用本地白石建成。可店铺又少又寒酸，四郊没有一座别墅，于是印象渐渐长成：大旱原是一座营地，居民没拿它当久居之城。旅人心里，那露营之感一个钟头一个钟头地膨胀。这地方是一座供香客投宿的大旅店。
-
-===Original===
-
-These busy, preoccupied people are here for the day only and tomorrow will be gone.
-Other things will soon strike him. There seem to be no peasants. No neighbouring countryside obtrudes itself into this monastic industry. Every man﻿—there are few women﻿—is regimented by the Company. If the traveller is escorted to the area of the smelting and refining plant (and his passports must be very high-powered to ensure this privilege), he will see the unskilled work done by Indians and mestizos﻿—men with faces like mechanical automata﻿—but the skilled foremen are all European. He will puzzle over these Europeans, for however wide his racial knowledge, he will find it hard to guess their nationality, since their occupation seems to have smoothed out all differences into one common type with a preoccupation so intense as to be almost furtive. In the streets, too, in the clubs and hotels, he will be struck by the waxwork look of some of the well-dressed employees. They are inhumanly pale, and so concentrated upon some single purpose that their faces are expressionless and their eyes unseeing.
-He will be much shepherded and supervised, and, though his *permission de séjour* is for only a few days, he will be apt to find these days pass heavily. If he is a mining expert, he will not be allowed to indulge his curiosity, for the Castor processes are jealously guarded. If he is the ordinary tourist, he will find no sights to repay him, and for the only amusement an occasional concert of austerely classical music, given by the Administration staff. He will probably leave the place with relief, glad to have seen the marvel, but thankful that his lines are cast among ordinary humanity. At the station, on his departure, he will be presented with a wonderful booklet, containing an eloquent speech of the Gobernador, and extracts (with illustrations) from the recent articles on the Gran Seco in the *Saturday Evening Post*.
----
-The young party from the *Corinna* did not appear to find the time hang heavy on their hands. There were ten of them, five of each sex, with no older person to look after them, though a very moderate chaperonage seemed to be exercised by a tall girl with fine eyes and a pleasant Southern voice.
-
-===Chinese===
-
-这些忙碌的、心事重重的人，只为今日而来，明日便去。
-别的情形不久也会撞进他的眼睛。这里似乎没有农夫。没有四乡的野趣来搅扰这修院一般的工业。每一个人——女人很少——都被公司编入了队伍。旅人若被领去参观熔炼精炼厂（他的通行证必须极硬，才换得这份荣幸），会看见粗工都由印第安人和混血做——一张张脸像机械的自动人——而技工工头全是欧洲人。这些欧洲人会叫他纳闷，因为无论他种族知识多广，都难猜出他们的国籍，他们的职业仿佛把一切差异抹平成同一个类型，专注得近乎鬼祓。街上、俱乐部和旅馆里，他也会被一些衣冠楚楚的雇员那蜡像似的神情撞一下。他们苍白得不似活人，专注在某一个目的上，专注得脸上没有表情，眼里没有看见。
-他会受到层层押送和看管，虽然他的居留许可只有几天，这几天多半过得沉闷。他若是采矿专家，好奇心得不到满足，因为卡斯特的工艺被人虎视眈眈地守着。他若是寻常游客，则没有可看的景致抵偿他，唯一的消遣是行政署人员偶尔办一场严正的古典音乐会。他多半会松一口气离开这地方，高兴见过这奇观，又庆幸自己的命落在寻常人间。临行，在车站上，会有人奉上一本精美的小册子，里面是总督一篇雄辩的演说，还有近期谈大旱原的文章的摘录（附插图），选自《星期六晚邮报》（*Saturday Evening Post*）。
----
-“科琳娜”号那伙年轻人，看起来倒不觉得光阴难捱。他们共十人，男女各五，没有一个年长的人照看，只有一位高挑姑娘——眼睛漂亮，一口好听的南方口音——像是行使着一份十分有限的监护。
-
-===Original===
-
-That their purchase was considerable was shown by their entertainment, for they were shown everything and went everywhere; that they were unwelcome visitors, unwillingly privileged, was proved by their close oversight. Indeed they were uncomfortable guests, for they made a patch of garish colour in the drab of the Gran Seco and a discord in its orderly rhythm. The mere sight of them in the streets was enough to send the ordinary policeman to the Commissary to ask for instructions.
-They were patently harmless, but deplorably silly. The Regina was turned by them into a cabaret. They danced every night in the restaurant to the disquiet of the diners, and they chaffed mercilessly an unsmiling staff. Bedroom riots seemed to be their speciality, and it was an unlucky official of the Company who had his quarters in their corridor. When they were entertained to luncheon by the Administration they asked questions so sublimely idiotic that the Vice-President, a heavy sallow man, called Rosas, of Mexican extraction, actually coloured, thinking that he was being made a fool of; and their visit to the smelting plant was attended by the same exasperating buffoonery. Presently it appeared that their idiocy was congenital and not a pose. Their jazz chatter and jazz manners were the natural expression of jazz minds, and must be endured because of the prestige of Mr. Burton Rawlinson. So “Baby” and “Bawby” and “Honey” and “Gerry” went their preposterous way, and the Gran Seco shrugged outraged shoulders and spat.
-Nevertheless there were signs, had there been eyes to note them, that the yacht party was not quite what it seemed. In unguarded moments, as Janet had already observed, they could be betrayed into sanity and good breeding. At nights, too, when their ragging was over, there were odd discussions in the privacy of bedrooms. At least one of the young men would sit far into the dawn working at notes and plans.
-Presently, as if they had had enough of the city, they extended their revels into the surrounding country. They procured two touring cars, and, after some trouble with the Commissary of Police, embarked on long excursions. The mines lie in three main groups﻿—the San Tomé, the Alhuema, and the Universum﻿—and they visited all three. There they seemed to find much to interest them, and the managers feverishly telephoned to headquarters for instructions.
-
-===Chinese===
-
-他们之被重金礼遇，从接待上看得出来：样样都看，处处都去；他们之不受欢迎、是被勉强给予礼遇，也从贴身的监视上得到了证明。他们实在是叫人为难的客人，因为他们在大旱原的灰暗里是一块扎眼的艳色，在它规整的节奏里是一记走音。单是他们在街上露面，就足以叫寻常警察跑到总监署去请示。
-他们一望而知无害，却蠢得叫人叹气。他们把里贾纳变成了卡巴莱。他们夜夜在餐厅里跳舞，闹得用餐者心神不宁，又无情地取笑一班不会笑的侍应。卧室暴动像是他们的专长，公司里那位不幸住在他们那道走廊上的官员算倒了霉。行政署请他们午餐，他们问的问题蠢得登峰造极，那位副行政长官——一个阴沉蜡黄的、名叫罗萨斯的墨西哥裔——竟红了脸，以为被人耍了；他们参观熔炼厂，也是同一路叫人冒火的插科打诨。不久便清楚了，他们的蠢是先天的，不是装的。他们爵士乐式的谈吐和做派，是爵士脑袋的自然流露，看在伯顿·罗林森先生的面子上，只好忍受。于是“宝贝”“波比”“甜心”“格里”照旧走他们荒唐的路，大旱原耸着愤怒的肩膀，啀了一口。
-话虽如此，倘若有眼睛留心，也有迹象表明，这游艇一行并不全像表面那样。在不设防的时刻，正如珍妮特已观察到的，他们会露出行家与教养的马脚。夜里，闹过之后，卧室的私处里也有古怪的讨论。至少有一个青年，会伏在笔记和图纸上干到天色发白。
-不久，像是城里玩够了，他们把狂欢扩到了四乡。他们弄到两辆旅行车，同警察总监署费了一番交涉，开始了长途远足。矿山分三大群——圣托梅、阿尔韦马和宇宙矿——三处他们都去了。在那些地方他们像是有许多可看的，经理们慌忙打电话到总部请示。
-
-===Original===
-
-These children were imbeciles doubtless, they reported, but they were poking their noses into forbidden places. So on their return the troupe had to interview the Commissary of Police, who politely cautioned them against breaches of the regulations of the province.
-Their next escapade was more serious. They packed luncheon-baskets and departed, as they said, for a visit to the caves of Marequito﻿—a permitted excursion. Then for three days they disappeared, the police were furious and anxious, and a posse was sent out in motorcars to discover their whereabouts. Six of the party﻿—five girls and a man﻿—and one of the cars were found two hundred miles off in a valley under the high peaks called the Spanish Ladies. They told a pitiful story; they had lost their road, exhausted their food, and had had to spend chilly nights on the ground. The other car had gone off the day before to find supplies, and had not returned.
-The inspector of police wrung his hands. “Do you not know that in these parts the natives are dangerous? You have narrowly escaped throat-cutting.” The party was sent back to the city in disgrace, but they did not seem to feel their position. They were inordinately cheerful, and scarcely looked as if they had suffered a three days’ fast.
-In spite of the police activity no word came of the other car, till two days later it returned brazenly of its own accord. The occupants told the same story﻿—a lost road, a breakdown, semi-starvation, a lucky meeting in the end with an intelligent vaquero who put them on the way to the San Tomé mine. This party did indeed show some signs of privation, and one of the four men had his arm in a sling, the result, he said, of a fall from a rock when he was trying to get a prospect.
-There was a stern inquiry at the office of the Commissary, and the four were closely cross-examined about their journey. But they proved to be bewildered and obtuse. Their accounts conflicted, and when maps were placed before them they were quite unable to point out their route. “Can’t you realise that we were lost?” they repeated, “lost like a tick in a woodpile? What d’you keep worrying about? It’s no good quoting lists of your darned hills. We can’t locate them.”
-After this episode the American party showed better behaviour.
-
-===Chinese===
-
-这些孩子无疑都是白痴，他们报告说，可他们正把鼻子往禁地里捯。于是回来之后，这一伙被叫到警察总监署问话，被客气地告诫不得违反省里的规章。
-他们下一桩乱子更重。他们打起野餐篮子，说是去游马雷基托溶洞——一项被准许的远足。随后三天，他们没了踪影，警察又怒又急，派了一队人乘汽车出去寻访。一行中的六个——五个姑娘一个男人——和其中一辆车，在两百英里外一条山谷里被找到，山谷在高峰之下，那峰名叫西班牙贵妇峰。他们讲了一个可怜的故事：迷了路，吃光了粮，只好在地上熬过寒夜。另一辆车前一天出去找补给，没有回来。
-警察总监绞着手。“你们不知道这一带土人危险么？差一点就挨了割喉。”这一伙被灰头土脸地送回城，可他们并不觉得处境难堪。他们快活得出格，也不大有饿了三天的模样。
-尽管警察卖力，另一辆车音信全无，直到两天后，它大模大样自己开了回来。车上人讲的是同一套故事——迷路，抛锚，半饥半饱，末了侥幸遇上一个明白的牧工，把他们指上圣托梅矿的路。这一伙倒真显出些困顿的痕迹，四个男人中有一个吊着胳膊，他说是在岩石上想敲块矿样时摔的。
-警察总监署里进行了一场严厉的审查，四人被细细盘问旅程。可他们表现得又糊涂又钝。口供彼此打架，把地图摊到面前，他们也全指不出自己的路线。“你们不明白我们迷了路么？”他们翻来覆去地说，“迷得像柴堆里的一只壁虱？你们老揪着不放干什么？报你们那些破山头的单子没有用。我们认不出它们。”
-这场风波之后，美国一行规矩了些。
-
-===Original===
-
-For the last days of their stay they confined themselves to the city, and got up a fancy-dress ball in the Regina, into which they dragged some of the unwilling residents. The young man with his arm in a sling did not appear at this function; indeed he did not leave his room, being a little fevered﻿—so he told the hotel servants﻿—by his accident, though he refused to see a doctor. This was perhaps natural, for in the small hours after his return there had been some rough surgery in his bedroom. One of his companions had cut out a pistol bullet from above his left elbow, and the tall girl, who had once nursed in a hospital, had done the bandaging.
-Archie and Janet were very different visitors. It almost appeared as if they were welcome ones. A special coach was attached for them to the Santa Ana train, and this was shunted on to the Gran Seco line. It contained two compartments, in one of which they were given excellent meals, while the other was on the lines of an observation car, so filled with bridal flowers that Archie looked anxiously about for rice and slippers. They were also given a guide, a well-mannered young Olifero who unobtrusively offered information. He pointed out the objects of interest on the way to Santa Ana, and during the hour of waiting there conducted them over the cathedral, which has a famous altarpiece, and, under the great crucifix, told with pride the tale of the first Conquistadors. The long climb into the Gran Seco was enlivened by his anecdotes. He showed them the valley where Toledo’s men had been ambushed by Indians, the corner where the copper convoy had once been destroyed by a landslide, the gully which had long defied the railway engineers. At the frontier station he had managed their passes for them, and as the train crawled on to the plateau had sketched for them vivaciously the history of the mining industry.
-“We can’t tip this fellow,” Archie whispered to Janet. “He’s a gentleman.” And his wife had agreed.
-He saw them to their hotel, where rooms had been secured for them by the Administration. On parting, Archie and Janet warmly thanked him, and asked him his name. The young man smiled pleasantly. “That is nice of you, for I think we shall meet again. They call me Carlos Rivero.” He added, “I am a friend of Luis de Marzaniga,” and it seemed to Archie that his eyes said something confidential which he could not fathom.
-
-===Chinese===
-
-逗留的最后几天，他们守在城里，在里贾纳办了一场化装舞会，还拉了几个不情愿的住客入伙。吊着胳膊的那个青年没有在这场盛会露面；他确实没出房门——他告诉旅馆仆役，伤处有点发烧——也不肯看医生。这也许很自然，因为他回来后的后半夜，他卧室里做过一场粗糙的外科手术。他的一个同伴从他左肘上方挖出一颗手枪子弹，而那位一度在医院做过护士的高挑姑娘，包了扎。
-阿奇和珍妮特是截然不同的客人。他们几乎像是受欢迎的。一节专用车厢为他们挂在圣安娜的列车上，又调上大旱原线。车厢两间：一间里他们吃着极好的饭食，另一间是瞭望车的样式，满摆着新娘花，阿奇不安地四下张望，找扔过来的大米和拖鞋。还给他们派了一位向导，一个举止得体的奥利法青年，不露痕迹地供给情报。他指出去圣安娜一路的胜景，等车的一个钟头里，又领他们看了大教堂——教堂有一座著名的祭坛屏——在那巨大的十字架下，他自豪地讲了首批征服者的故事。爬上大旱原的长路上，他的掌故一路生风。他指给他们看托莱多的人马遭印第安人伏击的山谷，铜矿车队当年被山崩毁掉的拐角，长期难倒铁路工程师的冲沟。到了边境车站，他替他们办好了通行证，火车爬上高原时，又兴致勃勃地给他们勾画采矿业的沿革。
-“这人没法给小费，”阿奇对珍妮特耳语，“他是位绅士。”他的妻子也这样想。
-他送他们到旅馆，行政署早给他们订好了房间。分别时，阿奇和珍妮特热诚道谢，问他的名字。青年愉快地笑了。“您真客气，我想我们会再见的。他们叫我卡洛斯·里维罗。”他补了一句：“我是路易斯·德·马尔萨尼加的朋友。”阿奇觉得，他的眼睛里说着什么机密的、他参不透的东西。
-
-===Original===
-
-The Moplahs were in the hotel, but in a somewhat chastened mood. The tall girl, whom Janet believed she had recognised, did not appear, nor did the young man in the starched linen knickerbockers, though Archie looked for him longingly. But the corybants of the Club de Residentes Extranjeros were there and greeted them with boisterous friendliness, though, somewhat to Janet’s surprise, they did not invite them to join their party.
-In any case that would have been impossible, for the newcomers found a complex programme provided for their entertainment. They had no occasion to hire a car: the Administration provided one, a neat Daimler limousine which at all hours waited on their convenience. They were shown every phase of the great industry, and the day after their arrival they lunched with the Administration. The Gobernador himself appeared at the meal, an honour which, it was hinted, was almost unexampled. He apologised for the absence of the Vice-President, the same who had been made to blush by the Moplahs. “My colleague,” he said, “sends his profound apologies, but at the moment he is suffering from a slight attack of jaundice. He deeply regrets that he cannot be here to welcome you, for he has many friends in your country and in Europe. He is of Mexico, and a Mexican is like a Russian﻿—his country is so remote from the life of the world that he must needs adopt all countries. He is the true international.”
-The meal was a Spartan one compared to the banquet at the President’s mansion, but the food was perfectly cooked, and, for a place in the heart of wild hills, extraordinarily varied. The company were all grave, pallid, perfectly mannered, with expressionless eyes and no gestures﻿—what Don Alejandro had called the “type Gran Seco.” There was nothing of the hustling liveliness which Archie associated with a luncheon of commercial magnates. Also all seemed to be in awe of their President, and hung on his lips. Castor talked indeed, brilliantly and continuously, but it was a monologue, and he went through a series of subjects, adorning each and then dropping it. There was none of the give-and-take of good conversation. Yet the time passed pleasantly, and when they rose from table Castor offered to show them his office.
-
-===Chinese===
-
-拖把头们住在旅馆里，情绪却收敛了些。珍妮特自信认出的那位高挑姑娘没有露面，穿浆硬亚麻灯笼裤的青年也没有，虽然阿奇望眼欲穿。外侨俱乐部那班狂舞的男女倒都在，闹哄哄地同他们打招呼，只是——颇出珍妮特意料——没有邀他们入伙。
-反正也办不到，因为新客人们发现，一套繁复的节目单已为他们备好。他们无须雇车：行政署派了一辆，一辆精巧的戴姆勒轿车，任何钟点听候方便。这伟大工业的每一层面他们都看了个遍，到达次日便同行政署共进午餐。总督本人也在席上露面——有人暗示，这荣耀几乎史无前例。他为副行政长官的缺席致歉，就是被拖把头们闹红了脸的那位。“我的同僚，”他说，“深表歉意，他此刻正害一点黄疸。不能亲自欢迎二位，他极为遗憾，因为他在贵国和欧洲都有许多朋友。他是墨西哥人，墨西哥人像俄国人——他的祖国离世界的生活太远，只好把各国都认作自己的。他是真正的国际人。”
-这顿饭比总统府的国宴素净，菜却烹得无可挑剃，而且就一处深山腹地而言，丰盛得出奇。席上诸公个个庄重、苍白、举止无懈，眼睛无表情，手势一个没有——正是堂亚历杭德罗说过的“大旱原型”。全无阿奇所联想的商业巨子午宴上那种奔放的活泼。而且人人似乎都敬畏他们的总裁，屏息听他。卡斯特确实在讲，讲得漂亮而滔滔，可那是独白，他一题一题地过，把每题装点一番便丢开。全无好谈话的你来我往。时间却过得愉快，离席时，卡斯特提出带他们看他的办公室。
-
-===Original===
-
-It was on the first floor of the main building, lit by four large windows, into which travellers on the top of the tramcars could look and see the great man at his work. Here there was no seclusion or mystery. The big bright chambers gave its occupant no more privacy than an aviary gives a bird, for not only could it be looked into from the street, but at one end was a glass partition separating it inadequately from a room full of busy secretaries. There were maps and plans of the Gran Seco on the walls, a complicated mechanism of desk telephones, a bookcase full of mining reports, an immense safe, a cigar cabinet﻿—and that was all. It might have been the office of a real-estate agent in a provincial town in the United States or Canada. The contrast between Castor’s personality and his modest habitation was so startling that Janet laughed.
-The Gobernador seemed to understand her feelings. “I have other lairs,” he said, smiling. “One, much grander, is in Olifa, and I have my rooms too in Paris and London. But this is my true workshop.”
-He opened a door, which revealed a tiny bedroom and bathroom.
-“Compact, is it not?” he said. “I need no more. I am a simple man.”
-That night Archie and Janet dined in the hotel with the Financial Secretary, and afterwards went to hear Beethoven performed by a string quartet in the music-room of the Gran Seco Club. When they returned to their apartments, Archie was loud in his praises of his hosts.
-“Odd, isn’t it? to find Castilian manners in business grandees! We didn’t find them at Veiro, for old Sanfuentes was just like the ordinary country gentleman at home. But these fellows here are all hidalgos. I feel noisy and rather vulgar among them. And, good Lord! what must they think of the Moplahs?
-“Castor too!” he went on. “What rot it was Gedd and Wilbur making him out a mystery man! He’s an extraordinarily clever fellow, but as open as the day. A mystery man couldn’t live in a place like a cricket pavilion!”
-“Did you ever read a poem called ‘How It Strikes a Contemporary’? Browning, you know.”
-“No,” said Archie.
-“Well, the poem is all about a tremendous mystery man﻿—the *Corregidor*, Browning calls him﻿—and he lived in just such a way as Mr. Castor. How does it go?﻿—
-
-> ‘Poor man, he lived another kind of life
-
-In that new stuccoed third house by the bridge,
-
-Fresh-painted, rather smart than otherwise!
-
-===Chinese===
-
-办公室在主楼二层，四扇大窗透光，电车顶上的乘客可以望进去，看见伟人办公。这里没有幽居，没有神秘。那几间亮堂的大屋给主人的私隐，不比鸟笼给鸟的多：不但街上看得进来，一头还隔着一道玻璃，隔而不严地邻着一屋子忙碌的秘书。墙上挂着大旱原的地图和规划图，一套复杂的桌机电话，一书柜矿业报告，一座巨大的保险柜，一只雪茄柜——仅此而已。它大可以是美国或加拿大外省小城一家地产经纪的办公室。卡斯特其人与他这朴素居所的反差大得惊人，珍妮特笑出了声。
-总督像是懂得她的心情。“我另有巢穴，”他微笑道，“有一处阔得多，在奥利法，巴黎和伦敦也有我的房间。可这里才是我真正的作坊。”
-他打开一扇门，门里是一间小小的卧室和浴室。
-“紧凑，是不是？”他说，“我用不着更多。我是个简单的人。”
-当晚，阿奇和珍妮特同财政秘书在旅馆用了晚餐，随后去大旱原俱乐部的音乐室，听一支弦乐四重奏演贝多芬。回到房间，阿奇高声夸着他的主人们。
-“怪不怪？买卖大亨里竟有卡斯蒂利亚的礼数！我们在维罗没见着，老桑富恩特斯跟国内寻常乡绅一个样。可这儿的家伙个个是贵族。夹在他们中间，我觉得自己又吵又俗。天哪，他们心里不知怎么看那班拖把头！
-“还有卡斯特！”他接着说，“格德和威尔伯把他编排成神秘人，全是胡扯！他是个聪明绝顶的家伙，可坦白得像白昼。神秘人哪能住在一座板球场似的亭子里！”
-“你读过一首叫《它如何打动一个同时代人》的诗么？勃朗宁的，你知道。”
-“没有。”阿奇说。
-“嗐，那首诗全写一位了不得的神秘人——勃朗宁管他叫*巡察官*——他的活法正同卡斯特先生一样。怎么念来着？——
-
-> “可怜的人，他过着另一种生活
-
-> 在桥头第三座新粉的灰泥宅子里
-
-> 油漆簇新，说漂亮倒也谈不上！
-
-===Original===
-
-The whole street might o’erlook him as he sat
-
-Leg crossing leg﻿—and﻿—’
-
-===Chinese===
-
-> 全街的人都可以望见他坐着
-
-> 一条腿翘着另一条腿——”
-
-===Original===
-
-I can’t remember it all, but anyhow he played cribbage every night with his housekeeper and went to bed punctually at ten.”
-Their permit for the Gran Seco had specified no time-limit. For two days they explored the details of the industry, were conducted through vast laboratories, studied the latest type of furnace and converter, pored over blue prints in offices, and gave themselves vile headaches. Archie declared that the smelting works were like the Ypres Salient after a gas attack. He tried to be intelligent, but found himself gravely handicapped by his lack of all scientific knowledge. “I have had the meaning of a reverberatory furnace explained to me a dozen times,” he complained, “but I’m hanged if I can keep it in my head. And what Bessemerising is remains for me one of Allah’s secrets. It’s no good, Janet, this isn’t my pidgin. Thank God, we’re going to the Mines tomorrow. I think that should be more in my line.”
-They were taken to the Mines through a sad grey country, a desert of shale and rock. “Calcined,” Archie called it, having just acquired that word, and Janet said that she supposed it must be like the landscapes in the moon. Every stream-course was bone-dry, and the big dams they passed, with the green water very low in their beds, only accentuated the desiccation. Yet, where wells had been sunk, the soil was not without fertility, and the thin grasses seemed to give a living to considerable flocks of sheep and goats. They passed many ruins﻿—not only old mine workings, but the remains of Indian villages, which suggested that at one time the Gran Seco had been a more habitable country.
-At the Mines they were shown little, for there was little time. Managers were ready with sheafs of statistics, and at the Universum they lunched luxuriously. But of the miners at work they saw nothing. They returned invigorated by the keen air of the steppes, and Archie, who had caught from a ridge a glimpse of the snowy peaks of the Spanish Ladies, had had his appetite whetted for further travel. But the Administration was not encouraging. That was all Indian country﻿—policed, it was true, for it was the chief recruiting-ground of labour, but not open to ordinary travel. “We could send you there,” said an urbane secretary, “but you would have to take an escort, and you would have to submit to be treated like a schoolboy.
-
-===Chinese===
-
-后头的我记不全了，反正他夜夜同管家打克里比奇，十点准时上床。”
-他们的大旱原许可没有写期限。接连两天，他们探究了工业的细节，被领着穿过巨大的实验室，研究最新式的高炉和转炉，在办公室里对着蓝图苦读，读得脑仁生疼。阿奇宣称熔炼厂像毒气袭击之后的伊普尔突出部。他努力想显出内行，却发现自己吃了大亏，全亏一点科学知识也没有。“反射炉的道理，人家给我讲过一打了，”他抱怨，“可它就是留不在脑子里。贝塞麦法到底是什么，对我来说始终是安拉的机密。不成的，珍妮特，这不是我的行当。谢天谢地，明天我们上矿区去。我猜那总该对我路些。”
-他们穿过一片灰扑扑的愁惨乡野去矿区，一片页岩和岩石的荒漠。“焙烧过的。”阿奇这样叫它，这词他刚学到，珍妮特说她想月亮上的风景必是这般。每道河床都干得见骨，路过的大坝，坝里的绿水低得贴底，只把干旱衬得更凶。然而，凡打了井的地方，土壤并非没有肥力，稀疏的草像是养得活相当成群的绵羊和山羊。他们经过许多废墟——不仅有旧矿的坑道，还有印第安村落的遗迹，可见大旱原曾是一个更宜人居的地方。
-到了矿区，给他们看的很少，因为时间很少。经理们捧着大把的统计数字候着，在宇宙矿，他们吃了一顿奢侈的午餐。可矿工干活，他们一无所见。他们带着草原劲风的振奋归来，阿奇从一道山脊上望见了西班牙贵妇峰的雪顶，远游的胃口被吊了起来。可行政署不鼓励。那全是印第安人的地方——诚然设着警察，因为它是劳工的主要招募地——但不向寻常旅行开放。“我们可以送您去，”一位文雅的秘书说，“可您得带上卫队，还得甘愿被当小学生看待。您会理解的，阿奇博尔德爵士，我们这大旱原，有些部分是一台精密的机器，哪怕一点点外来的渣滓，都可能造成损害。”
-
-===Original===
-
-You will understand, Sir Archibald, that this Gran Seco of ours is in parts a delicate machine, and the presence of ever so little extraneous matter might do harm.”
-That evening after dinner Janet and Archie were in their sitting-room. The Regina was full of the preparations for departure of the Moplahs, who were going down-country by the night train, and their shrill cries could be heard in the corridor, since their rooms were on the same floor.
-“We’re extraneous matter here,” said Archie. “What about it, Janet? They’ve given us a very good show, but I’m disillusioned about the Gran Seco. Wilbur must have been pulling my leg. The place is as humdrum as the Potteries, and just about as ugly. I should have liked to have had a shot at the high mountains, but I can see their reason for not encouraging visitors in their labour reserve. I rather like the crowd﻿—they behave well and they must be the last word in efficiency.﻿ ﻿… Confound those Moplahs! This is like living beside a hen-coop!”
-Janet looked serious, and, as was her way in such a mood, she sat with her hands idle in her lap.
-“Let’s get away from this place,” she said. “I hate it!”
-“Why in the world﻿ ﻿… ?”
-“I hate it. Those soft-spoken, solemn men have got on my nerves. I think there’s something inhuman about them. Most of the faces of the people at the smelting works and at the Mines were like masks.﻿ ﻿… And at that awful luncheon!﻿ ﻿… I believe that sometimes I saw the devil grinning out from behind them.﻿ ﻿… And in the streets. I saw one or two villainous ruffians, who should have been in rags, but were as spruce as bagmen. I felt as if I were in an orderly and well-policed Hell.﻿ ﻿… Why did they shepherd us away from the Mines, for remember we saw nothing there? Why won’t they let us go into the back country? I believe it is because they are concealing something, something so bad that the world must never know of it.”
-Archie stared.
-“I must say you’ve got a lively imagination,” he began, but Janet was not listening.
-“Let us go away﻿—at once﻿—tomorrow morning. I should like to be going tonight.﻿ ﻿… Ring up the Administration and say we must get home in a hurry.﻿ ﻿… I think there’s something infernal about this big, noiseless machine. I want to be back at Veiro, where there are human beings. I want to be with the honest silly little Moplahs. I want something more peaceful.﻿ ﻿…”
-
-===Chinese===
-
-那天晚饭后，珍妮特和阿奇坐在他们的起居室里。里贾纳满楼是拖把头们动身的忙乱，他们要乘夜车南下，他们的尖叫隔着走廊都听得见，因为他们的房间就在同一层。
-“咱们在这儿就是渣滓，”阿奇说，“怎么样，珍妮特？他们给咱们看了极好的戏，可我对大旱原幻灭了。威尔伯准是耍我。这地方跟陶土区一样单调，也差不多一样丑。我本想到高山里试一手，可看得出他们不鼓励人进他们的劳工保留地，自有道理。我倒喜欢这班人——举止好，效率只怕是登峰造极。……这班拖把头真该死！这跟住在鸡窝隔壁一样！”
-珍妮特神情郑重，她这种心情时有个习惯：两手闲闲地搁在膝上坐着。
-“离开这地方吧，”她说，“我恨它！”
-“到底为什么……？”
-“我恨它。那些说话轻柔、一本正经的人，搅得我神经发毛。我觉得他们身上有种非人的东西。熔炼厂和矿区，大多数人的脸都像面具。……还有那顿可怕的午餐！……我相信，有时我看见魔鬼从他们背后到嘴笑。……还有街上。我见过一两个恶棍模样的家伙，本该衣衫褴褛，却整齐得像行商。我觉得自己置身一座井然有序、警察密布的地狱。……他们为什么把我们从矿区引开？记得么，我们在那儿什么也没看见。他们为什么不放我们进内地？我相信他们在藏着什么，藏的东西坏到世人永远不能知道。”
-阿奇瞪着她。
-“我得说，你这想象力真活跃。”他开口道，珍妮特却没有听。
-“我们走吧——立刻——明早就走。今晚就走才好。……给行政署打电话，说我们急着回家。……我觉得这台巨大而无声的机器有股地狱气。我要回维罗，那里有人。我要同那班诚实的小傻拖把头在一起。我要点更安生的东西。……”
-
-===Original===
-
-“I should have thought that the Gran Seco was more peaceful than the Moplahs.”
-“No, it isn’t, for there is death here and death is unsettling.”
-“Well, we’ll go off tomorrow, if you wish it. We’re not likely to want for peace in the next few weeks. The thing is how to avoid boredom.﻿ ﻿… By the way, oughtn’t we to go downstairs and say goodbye to the Americans? They’re friendly souls.”
-But Janet was in a strange mood. “You go. I don’t think I’ll come.” She still sat with her hands in her lap, looking straight before her.
-But the Americans were already packed into the station omnibus, and Archie could only shout to them from the doorway, and receive in return blown kisses from the ladies and hand-waves from the men. They seemed to be waiting for a member of their party, and as Archie turned into the hall he met the laggard charging through the crowd of waiters and porters. It was the one who had not yet shown himself, and Archie realised that it must be the driver of the car in the Avenida de la Paz, the youth in the linen knickerbockers. What his present clothes were could not be guessed, since he wore a tweed ulster, but he had the same preposterous, broad-brimmed hat on his head.
-To his surprise the young man, whom he had never met, made straight for him, and gave him his hand. Something passed from it, and Archie’s fist held a crumpled paper.
-The next second he was gone, but not before Archie had had another shock. For this was not the youth of the Avenida de la Paz. It was Don Luis de Marzaniga, and in their moment of contact his eyes had looked into his and they had commanded silence.
-Deeply mystified, Archie went upstairs with the paper pellet tight in his fingers. When his door closed behind him, he opened it. The scrap contained a scrawl in pencil in a large, irregular hand. It read: “Please be both in your sitting-room at eleven o’clock.”
-He showed it to Janet.
-“I said there was no mystery in the Gran Seco, but it seems I spoke too soon. I’m hanged if I can make it out. It was Luis that gave me this paper, but it was Luis pretending to be that American lad in the linen knickerbockers. You remember he was the one of the Moplahs we never saw.”
-“We never saw the tall girl either. I am positive that she was Miss Dasent.” Janet looked at her wristwatch. “Eleven, the note said. A quarter of an hour to wait.”
-
-===Chinese===
-
-“我还以为大旱原比拖把头安生呢。”
-“不，不安生，这里有死，死搅动人的心。”
-“好，依你，我们明天走。往后几个礼拜，咱们不愁没有安生。愁的是怎么躲无聊。……对了，咱们不该下楼同美国人道个别么？都是好心人。”
-可珍妮特正处在古怪的心绪里。“你去吧。我不想去了。”她仍旧两手搁在膝上坐着，直望着前方。
-美国人已经塞进了车站班车，阿奇只能在门口朝他们喊，换回女士们抛来的飞吻和先生们挥动的手。他们像是在等一行中的某一位，阿奇转身进大厅时，正撞见那落后的人从侍者和脚夫堆里冲出来。正是那位从未露过面的，阿奇明白，他必是和平大道上开车的那位，穿亚麻灯笼裤的青年。他此刻穿什么无从猜起，因为他裹着一件粗花呢长大衣，头上却还是那顶荒唐的宽边帽。
-叫他吃惊的是，这位素未谋面的青年径直朝他走来，伸出手来。有什么东西从掌心递过，阿奇的拳心里攥了一团揉皱的纸。
-下一秒人已不见，可阿奇又捯了一惊。因为这不是和平大道的那个青年。是堂路易斯·德·马尔萨尼加，接触的一瞬，他的眼睛望进了他的眼睛，命令他沉默。
-阿奇满腹狐疑地上楼，指头攥紧那团纸。房门在身后关上，他展开它。纸片上是一行铅笔涂写的大而歪斜的字：“请两位十一点在起居室。”
-他拿给珍妮特看。
-“我说过大旱原没有神秘，看来话说早了。要我命我也想不通。递纸的是路易斯，可那又是路易斯装成穿亚麻灯笼裤的那个美国小子。你记得，他就是拖把头里我们从没见过面的那个。”
-“那位高挑姑娘我们也没见过。我肯定她是戴森特小姐。”珍妮特看看腕表。“十一点，条子上说的。还有一刻钟。”
-
-===Original===
-
-That quarter of an hour was spent by Janet in the same contemplative immobility, while Archie tried to read, smoked two cigarettes feverishly, and occupied a few minutes in washing his hands. The bedroom opened from the sitting-room, and beyond it was the bathroom which he used as a dressing-room. He was just about to begin a third cigarette when he saw that the hands of the sham ormolu clock on the mantelpiece pointed to eleven. After that he kept his eyes on the door which led to the corridor.
-But that door did not open. It was an exclamation from Janet that made him turn his head.
-A waiter had appeared suddenly, entering from the bedroom. He carried a tray with three cups of maté, which he placed on the table at Janet’s elbow.
-“Look here, you’ve made a mistake,” Archie said in his halting Spanish. “We gave no orders.”
-The man replied in English.
-“Didn’t you? All the same, you’d be the better for a cup. I’m going to have one myself. You might lock that door, Archie, and give me a cigarette.”
-While Archie stared thunderstruck, Janet laughed﻿—a laugh which began as a low gurgle and ended in riotous merriment. She rose from her chair and stood before the waiter, her shoulders shaking, while she dabbed her small handkerchief on her eyes. Then, suddenly, she became grave. “You have been having a rough time, Sandy,” she said, and she laid a hand on his shoulder. He winced, and drew back.
-“So-so,” he said. “That arm is still tender.﻿ ﻿… What malign fate brought the pair of you here?”
-The waiter was to all appearance an ordinary mestizo, sallow-skinned, with shaggy dark hair, handsome after a fashion because of his pleasant eyes. He wore ill-fitting dress trousers, a shirt not too clean, a short alpaca jacket, and slippers rather down at heel. He smiled on Janet as he poured out the maté, and then from Archie’s case he took a cigarette.
-“Yes. I want to know just how you managed it,” he continued. “Wilbur did his best to prevent you, and Luis told me he thought he had dissuaded you, and in spite of everything you bubble up. You’re an incorrigible pair!”
-“But why shouldn’t we come here if we want?” Janet asked.
-“Because it’s deadly danger﻿—for yourselves and for others. You go to lunch with the Administration, and the Vice-President hears of it just in time to have a touch of jaundice.
-
-===Chinese===
-
-那一刻钟，珍妮特依旧那样凝然不动地坐着，阿奇试着读书，狂抽了两支烟，又花几分钟洗了手。卧室由起居室开门进去，卧室再往里是浴室，他把它用作更衣室。他正要点第三支烟，看见壁炉上那座假镀金钟的针指到了十一点。此后他的眼睛就盯住通走廊的那扇门。
-可那扇门没有开。是珍妮特一声轻呼叫他回了头。
-一名侍者突然出现，从卧室那头走进来。他端着托盘，三杯马黛茶，放在珍妮特肘边的桌上。
-“喂，你弄错了，”阿奇用他磕磕绊绊的西班牙语说，“我们没有叫。”
-那人用英语回答。
-“是么？可你们还是喝一杯好。我自己也要一杯。把那门锁上，阿奇，再给我一支烟。”
-阿奇目瞪口呆，珍妮特笑起来——一声低低的咯咯，末了笑成一片喧腾。她从椅上起身，站到侍者面前，肩膀直抖，拿小手绢按着眼睛。随后，她忽然郑重起来。“你吃了苦了，桑迪。”她说，一只手搭上他的肩。他瑟缩了一下，退开。
-“还凑合，”他说，“那条胳膊还娇嫩。……是哪路凶神把你们两位送到这儿来的？”
-这侍者看外表是个寻常的混血，皮肤蜡黄，深色乱发，说得上俊，因为眼睛和善。他穿着不合身的礼服裤，一件不太干净的衬衫，一件短阿尔帕卡外套，一双后跟磨塌的拖鞋。他斟马黛茶时朝珍妮特微笑，又从阿奇的烟盒里取了一支烟。
-“正是。我正想知道你们是怎么混进来的。威尔伯竭力拦你们，路易斯告诉我，他以为已把你们劝住了，可你们还是冒了出来。你们这对人是无可救药！”
-“可我们想来，为什么不能来？”珍妮特问。
-“因为这是致命的危险——对你们自己，也对别人。你们去同行政署午餐，副行政长官赶在末一息得了黄疸。
-
-===Original===
-
-You blunder into this hotel, and I can only save myself by making this assignation. You two innocents have been complicating my life.”
-Enlightenment broke in on Archie. “You were the bounder in the linen bags﻿—the fellow that drove the car.”
-“I was. You were within an ace of recognising me, if I hadn’t tilted my hat.”
-“Then what was Luis doing, got up in your rig?”
-“He took my passport. This is a country of passports, you know, much more efficient than anything we had in the war zone in France. He came into the Gran Seco by a back door, and so didn’t require one. But it was essential that mine should be used and that I should be believed to be out of the place. It was equally essential that I should remain here.”
-“How did you manage your present camouflage?”
-The waiter looked down with pride at his spotty shirt. “Rather successful, isn’t it? I have a bit of a graft in this line. My weeks in the Café de l’Enfer were not altogether wasted.”
-He finished his maté and lit a cigarette. He looked at the two before him, Janet with her girlish windblown grace, Archie with his puzzled honesty, and he suddenly ceased to be a waiter. His brows bent, and his voice from friendly banter became the voice of authority.
-“You must clear out at once,” he said. “Tomorrow morning. Do you know that you are walking gaily on a road which is mined in every yard?”
-“I knew it,” said Janet. “I felt in my bones that this place was accursed.”
-“You don’t know it. You cannot know just how accursed it is, and I have no time to explain. What I have to tell you is that you must go down to Olifa tomorrow morning. You will be encouraged to stay longer, but you must refuse.”
-“But look here, Sandy”﻿—it was Archie who spoke﻿—“they have nothing against us. Janet and I can’t be in any danger.”
-“No, but you are a source of danger to others. Myself, for example, and the Vice-President, Señor Rosas.”
-“Rosas﻿—I never heard of him.”
-“A very pleasant Mexican gentleman. You once knew him as Mr. Blenkiron.”
-“Good Lord! But he’s dead!”
-“He is officially dead. That is why it won’t do for him to meet old friends.”
-“Sandy dear,” said Janet, “you mustn’t treat us like this. We’re not babies. We’ll do what you tell us, but we deserve more confidence.”
-The waiter compared his Ingersoll watch with the sham ormolu clock.
-“Indeed, you do, but the story would take hours, and I have only three minutes left.
-
-===Chinese===
-
-你们一头撞进这家旅馆，我只得设这场密会自救。你们这两个没事人，一直在把我的日子搅复杂。”
-阿奇恍然大悟。“你就是穿亚麻布袋裤的那个家伙——开车的那个。”
-“正是。要不是我把帽子往下一压，你差一点认出我。”
-“那路易斯干什么去了，套着你的行头？”
-“他用了我的护照。这是个护照的国家，你知道，比我们在法兰西战区的任何一套都高效。他是打后门进的大旱原，用不着护照。可我的那本必须被使用，而且必须叫人相信我已离开此地。同样要紧的是，我得留下。”
-“你这身伪装又是怎么弄的？”
-侍者自豪地低头看看他那件斑斑点点的衬衫。“相当成功，是不是？这一行我有点门道。我在地狱咖啡馆的那几个星期没有全白费。”
-他喝完马黛茶，点上一支烟。他看看面前两位——珍妮特带着她少女似的迎风之姿，阿奇带着他一脸老实的困惑——他忽然不再是侍者了。他眉头一沉，嗓音从友好的调侃变成了权威的声音。
-“你们必须立刻走，”他说，“明早。你们知道自己正欢欢喜喜走在一条每一码都埋了地雷的路上么？”
-“我知道，”珍妮特说，“我骨子里就觉得这地方是被咒诅的。”
-“你不知道。你不知道它被咒诅到什么地步，我也没工夫解释。我要告诉你们的是：明早你们必须下奥利法去。会有人劝你们多住，你们必须拒绝。”
-“可你听着，桑迪——”说话的是阿奇——“他们没有拿住我们什么把柄。珍妮特和我不会有什么危险。”
-“没有，可你们是别人的危险源。比如我，还有副行政长官，罗萨斯先生。”
-“罗萨斯——我没听说过。”
-“一位非常和气的墨西哥绅士。你从前认得他，叫布伦基伦先生。”
-“天哪！可他死了！”
-“他在公文上死了。所以老朋友见不得他。”
-“亲爱的桑迪，”珍妮特说，“你不能这样待我们。我们不是娃娃。你怎么吩咐我们怎么做，可我们配得多一点信任。”
-侍者把他的英格索尔表对了对那座假镀金钟。
-“的确配得，可故事要讲几个钟头，我只剩三分钟了。
-
-===Original===
-
-But I will tell you one thing. Do you remember my showing you at Laverlaw the passage in the chronicle about the Old Man of the Mountain, the King of the Assassins, who lived in the Lebanon, and doped his followers with hashish and sent them about the world to do his errands? Well, that story has a counterpart today.”
-“Mr. Castor!” Janet exclaimed. “Archie liked him, but I felt that he might be a devil.”
-“A devil! Perhaps. He is also a kind of saint, and he is beyond doubt a genius. You will know more about him some day.”
-“But you are sending us away.﻿ ﻿… Sandy, I won’t have it. We are too old friends to be bundled off like stray dogs from a racecourse. You are in some awful pickle and we must help.”
-“I am sending you away,” said the waiter gravely, “because I want your help﻿—when the time comes. There’s another woman in this business, Janet, and I want you to be with her. I want you both. I pay you the compliment of saying that I can’t do without you. You will go back to Olifa to the Hotel de la Constitución, and you will make friends with an American girl there. She is expecting you and she will give you your instructions.”
-“I know,” said Janet. “She is Mr. Blenkiron’s niece﻿—a Miss Dasent. What is her Christian name?”
-The waiter looked puzzled. “I’m afraid I don’t know. I never asked her.”
-
-===Chinese===
-
-但我告诉你们一件事。还记得我在拉弗劳给你们看的那段编年史么——山中老人、阿萨辛人的王，住在黎巴嫩，拿大麻脂喂他的信徒，派他们到世上办他的差事？嗐，那故事今天有一个翻版。”
-“卡斯特先生！”珍妮特失声道，“阿奇喜欢他，可我觉得他可能是个魔鬼。”
-“魔鬼！也许。他也是一种圣徒，而且无疑是个天才。有一天你们会多知道他的。”
-“可你要把我们送走。……桑迪，我不依。咱们这么老的交情，不能像赛马场上的野狗一样被赶开。你正陷在可怕的麻烦里，我们必须帮忙。”
-“我送你们走，”侍者郑重地说，“正因为我要你们帮忙——等时候到了。这件事里还有另一个女人，珍妮特，我要你陪着她。你们两个我都要。我恭维你们一句：我没有你们不行。你们回奥利法，住宪法旅馆（Hotel de la Constitución），同那里一位美国姑娘交朋友。她在等你们，她会给你们指示。”
-“我知道，”珍妮特说，“她是布伦基伦先生的侄女——一位戴森特小姐。她的名字叫什么？”
-侍者露出困惑。“这个我说不上。我没问过她。”
-
-### VII / 七
-===Original===
-
-The waiter at the Regina was an exemplary servant. He dispensed the morning meal of fruit and coffee with soft-footed alacrity. At the midday déjeuner, when it was the custom of the Company’s officials, including some of the greatest, to patronise the hotel, he had the big round table in the north window, and in a day or two had earned the approval of his fastidious clients. Miguel was his name, and presently he was addressed by it as if he had been an old feature of the establishment. Those solemn gentlemen talked little, and at their meals they did not ransack the wine-list or summon the cook, but each had his little peculiarities of taste which Miguel made it his business to remember. He was always at their elbow, smiling gravely, to anticipate their wants. In the evening the restaurant was less full, only the guests living in the hotel and a few junior officials, for it was the custom of the magnates to dine at the club. In the evening Miguel was frequently off duty in the restaurant, engaged in other branches of hotel work, and twice a week he had his time after 7 p.m. to himself.
-The waiter did not spend his leisure hours in his attic bedroom, which was like an oven after the sun had beat all day on the slatted roof. Once or twice he joined his fellow-employees in a visit to the cinema or to a shabby little gaming-room where one drank cheap aguardiente and played a languid kind of poker. But generally he seemed to have business of his own, and the negro porter at the back entrance grew familiar with his figure arriving punctually on the stroke of midnight, and chaffed him heavily about an imaginary girl. It was no one’s business to keep a watch on this humble half-caste, whose blood showed so clearly in his shadowy fingernails and dull yellow skin. But if he had been followed, curious things might have been noted.﻿ ﻿…
-He generally made for a new block of flats on the edge of the dry hollow which separated the smelting works from the city, and he frequently varied his route thither. The place, with its concrete stairs and whitewashed walls, was not unlike a penitentiary, but it housed many of the works engineers and foremen. He would stop at a door on the third landing, consult his watch as to the hour, wait a minute or two, and then knock, and he was instantly admitted.
-
-===Chinese===
-
-雷吉娜饭店的那个侍者是个模范的仆役。他脚步轻捷地张罗水果加咖啡的早餐。正午的午宴——公司官员，连几位最大的头面人物也包括在内，惯于光顾这家饭店——他管北窗那张大圆桌，一两天里便赢得了那班挑剔的主顾的赞许。他名叫米格尔，不久人人便直呼其名，仿佛他是这家老店的固有陈设。那些庄重的先生们话不多，用餐时既不翻酒单，也不传厨子，但各人有各人小小的口味癖好，米格尔把记住这些当作本分。他总在他们肘边，郑重地微笑着，客人还没开口，他要的已经到了。晚上餐厅里人少些，只有住店的客人和几名低级职员，因为大亨们习惯去俱乐部用晚餐。晚间米格尔常不在餐厅当班，忙着饭店别的活计，一周还有两天，晚七点以后归他自己。
-这位侍者并不把闲暇消磨在阁楼卧室里——太阳在板条屋顶上晒了一整天，那屋子活像烤炉。他偶尔同伙计们去看一回电影，或去一家寒碜的小赌坊，喝劣质烧酒，打一种没精打采的扑克。但他多半像有自个儿的事，后门的黑人门房对他深夜十二点整准点回来的身影熟了，还重重地打趣他，说他有个想象中的姑娘。这么个卑微的混血儿，没人有兴趣盯他的梢——他的血统明明白白写在晦暗的指甲缝和死黄的皮肤上。可若真有人跟踪，会看出些古怪来。……
-
-===Original===
-
-Thence he would emerge in half an hour, generally accompanied by someone, and always in a new guise. Sometimes he was a dapper Olifero clerk with a spruce collar and an attaché case; sometimes in rough clothes with big spectacles, so that his former half-caste air disappeared, and he might have been an engineer from Europe; sometimes a workman indistinguishable from an ordinary hand in the furnaces. He always returned to the same door about half past eleven, and issued from it once more the waiter at the Regina.
-Between the hours of 7:30 and 11 p.m. the waiter seemed to have a surprising variety of duties. Occasionally he would pass the evening in one of the flats, or in a room in another block which adjoined the costing department. There he would meet silent people who slipped in one by one, and the conversation would be in low tones. Maps and papers would lie on the table, and there would be much talk of the names on certain lists, and notes would be pencilled alongside them. Sometimes there would be a colloquy of one or two, and then the waiter would do most of the talking﻿—but not in Spanish. Sometimes the meeting would be at a café in a back street, which could only be entered by devious ways, and there, over glasses of indifferent beer, the waiter would make new acquaintances. His manners were odd, for he would regard these newcomers as a sergeant regards recruits, questioning them with an air of authority. There were strange ceremonies on these occasions, so that the spectator might have thought them meetings of some demented Masonic lodge. Sometimes, too, the waiter in one of the rooms of the big block of flats would meet a figure with the scorched face of a countryman and the dust of the hills on his clothes﻿—often in the uniform of the Mines Police and once or twice dressed like a mestizo farmer. Then the talk would be hard to follow﻿—strings of uncouth names, torrents of excited description, and a perpetual recourse to maps.
-But the waiter’s most curious visits﻿—and they happened only twice during his time at the Regina﻿—were to a big house behind the Administration Headquarters, which stood in what for the Gran Seco was a respectable garden. At such times the waiter became the conventional clerk, very dapper in a brown flannel suit, yellow boots, and a green satin tie with a garnet pin.
-
-===Chinese===
-
-半小时后他会从那扇门里出来，多半带着人，而且总是一副新装扮。有时他是利落的奥利法小文书，衣领挺括，夹着公文包；有时一身粗布衣，架一副大眼镜，混血儿的神气一扫而空，像个欧洲来的工程师；有时是个工装汉子，同炉前的普通工人没两样。他总在十一点半前后回到同一扇门，再出来时，又是雷吉娜饭店的那个侍者。
-晚七点半到十一点之间，这位侍者的差事似乎五花八门。他有时在某套公寓里过一晚，有时在毗邻成本核算部的另一栋楼的一个房间里。在那里，沉默的人们一个接一个溜进来，谈话压得极低。桌上摊着地图和文件，大家反复推敲某些名单上的名字，在旁边用铅笔做记号。有时会商只有一两个人，这时主要靠那侍者讲——但讲的不是西班牙语。有时碰头在一家后街咖啡馆，进去得绕好几个弯，在那里，就着几杯劣质啤酒，侍者结识新朋友。他的做派古怪，看那些新来的人像军曹看新兵，带着权威的口气盘问。这些场合有些古怪的仪式，旁观的人兴许会当成疯人共济会支部的集会。有时，在大公寓楼的一间屋里，侍者还会接待一张乡村汉子般风霜的脸、一身山里的尘土——常穿着矿警的制服，一两回打扮成混血庄稼汉。那种谈话就难跟了——一串串拗口的地名，一片激动的滔滔描述，还有没完没了地翻地图。
-但这侍者最古怪的拜访——他在雷吉娜的全部日子里也只有两回——是去行政总部后面的一所大宅，宅子带着一座按大旱原的标准算体面的花园。这种时候，侍者变成了规规矩矩的小文书，棕色法兰绒西装、黄皮靴、绿缎领带别一枚石榴石别针，利落极了。
-
-===Original===
-
-He was evidently expected, for, on giving his name, he was admitted without question, and taken to a little room on the first floor which looked like the owner’s study. “Señor Garcia from the Universum”﻿—thus he was ushered in, and the occupant greeted him gruffly with “Come along, Garcia. Say, you’re late. Have you brought the figures I asked for?”﻿—followed by the injunction to the servant, “I can’t be disturbed for the next two hours, so I guess you’d better disconnect the telephone. If anyone calls, say I’m mighty busy.”
-Then the occupant of the room would lock the door and pay some attention to the windows, after which he would greet the waiter like a long-lost brother. He was a big man, with a sallow face but a clear healthy eye﻿—a man who looked as if he would have put on flesh but for some specially arduous work which kept him thin. He would catch the so-called Garcia by the shoulder as if he would hug him, then he would pat his back, and produce such refreshments as are not usually offered to a junior clerk. Strangely enough, there would be no mention of the awaited figures from the Universum.
-“How much longer can you stick it?” he asked on the second occasion. “You’re looking peaked.”
-“I’ve another week here. Then I break for the open. I doubt if I could keep it up for more than a week, for people are asking questions. Have you squared it with old Josephs and notified the Universum people?”
-The big man nodded. “But after that you’re beyond my jurisdiction. Peters in the Police is prepared for you, but it’s up to you to slip over to him without exciting comment. The cook-boy at the Universum has got to perish. Can you manage that neatly?”
-“I’ll try. I’ll have to do a lot of perishing in the next fortnight, before Luis picks me up. I’m terrified of going sick, you know. The Regina hasn’t done me any good, and the Tierra Caliente isn’t exactly a health-resort.”
-The other looked at him with affectionate anxiety.
-“That’s too bad.﻿ ﻿… I haven’t an easy row to hoe, but yours is hell with the lid off, and the almighty vexation is that I can’t do much to help you. Just at present the game’s with you. For the love of Mike keep on your feet, sonnie. You don’t mean to go far into the Poison Country?”
-“Not a yard farther than I can help. But Luis says I must be at least a couple of days there. Don’t worry. I’ll take care of myself.”
-
-===Chinese===
-
-显然人家在等他，因为一报姓名，便无人盘问地放进，领到二楼一间小屋，看模样是主人的书房。“宇宙矿来的加西亚先生”——他就这样被通报进去，主人粗声粗气地招呼：“来吧，加西亚。我说，你可来晚了。我要的数字带来了没有？”接着吩咐仆人：“往后两个钟头别让人搅我，我看你最好把电话线拔了。有人找，就说我忙得很。”
-随后主人锁上门，把窗户也料理妥当，这才像迎接失散多年的兄弟那样招呼侍者。他是个大块头，脸色蜡黄，眼睛却清亮康健——看那样子，若不是有件格外劳苦的差事把他捱瘦了，本该发起福来。他会抓住这位所谓的加西亚的肩膀，像要拥抱他，又拍他的背，端出通常不待见小文员的茶点来。奇怪的是，宇宙矿的数字一句也没人提起。
-“你还能撑多久？”第二回他问，“你气色不正。”
-“我在这儿还有一礼拜。然后就撒开腿跑。我怕撑不过一礼拜了，已经有人起疑。同老约瑟夫斯说妥了？宇宙矿那边也通知了？”
-大块头点头。“可再往后就出了我的地界。警察里的彼得斯那边给你备好了，但要不惹眼地溜到他那儿去，全看你自己。宇宙矿那个厨子小俐得没命。你能办得干净么？”
-“我试试。往后半个月我还得没好多次命，等路易斯来接我。您知道，我最怕病倒。雷吉娜没养好我，蒂耶拉·卡连特也算不得疗养地。”
-对方带着疼爱的忧愁看他。
-“太苦了。……我这条命也不好过，你那是揭了盖的地狱，最气人的是我帮不上你多少忙。眼下这局棋在你手里。千万撑住，小子。可别打算往毒乡深处去吧？”
-“能少走一码就少走一码。可路易斯说我至少得在那儿待上两天。放心，我会照顾好自己。”
-
-===Original===
-
-After that the conversation was conducted in low tones, as if even the locked door and the guarded window might have ears. But had that talk been overheard, one phrase would have puzzled the eavesdropper, a phrase which constantly recurred and was spoken by both with a certain hesitation, even in that secret room. It was “*Los Patios de la Mañana*,” which, being translated, means “The Courts of the Morning.” It might have been a mere password, or the name of some authority to which the speaker was subject, or a poetic description of a place. Most likely the last, for a map was produced﻿—an amateur map neatly drawn and coloured, inscribed not with names but with letters. It showed steep gradients, so it must have referred to some mountain district.
-At their parting the Roylances were mentioned. “They’re back in Olifa,” said the big man, “and Babs is looking after them good and sure. I’m mighty relieved that Babs has got a wise lady to keep her company. You’re certain you can make use of Sir Archibald?”
-“I can use him right enough,” was the answer, “if he’ll stay quiet on the ice till I want him.”
----
-A week later the waiter Miguel was seen no more at the Regina. When the occupants of the big table in the north window inquired of M. Josephs, the proprietor, as to his absence, they were told that he had been lent to the mess at the Universum Mine.
-Miguel was four days at the Universum. He had a variety of tasks, for not only did he wait at table in the big adobe mess-room, but he lent a hand in the kitchen, for he was the soul of friendliness. Indeed he carried his willingness too far, for he was found in the kitchens of the compounds, where the Indian miners were fed like pigs at troughs, and was peremptorily ordered back. He had little leisure these days, but he managed to do various things not quite within the sphere of his duties. For one thing, he became intimate with the engineering staff, which contained two Scots, one American, and three Italians, and he used to gossip with them at their table when the room emptied at the end of meals. Also he was found sometimes in their office among blue prints and specimens of ore, and on these occasions the door happened to be locked. If he was not permitted inside the compounds, he used to fossick about the mines themselves, when the shifts of sallow, hollow-eyed labourers were going up or down.
-
-===Chinese===
-
-此后谈话全压在低声里，仿佛上了锁的门、看住的窗也长着耳朵。可那番话若被人偷听了去，有一个短语会让偷听的人犯糊涂——它反复出现，两人说它时都带着几分迟疑，就在那间密室里也不例外。那是“Los Patios de la Mañana”，译出来便是“晨光之庭”。它也许只是个口令，也许是说话人隶属的某个权威的名号，也许是某处地方的富有诗意的描述。多半是最后一种，因为取出了一张地图——一张业余手笔、绘制着色都工整的地图，标注的不是地名而是字母。图上坡度陡峻，所指必是某处山地。
-临别时提到了罗伊兰斯夫妇。“他们回奥利法了，”大块头说，“芭布斯稳稳当当地照看着他们呢。芭布斯身边有位明白的太太作伴，我大大松了口气。你能用得上阿奇博尔德爵士，这有把握？”
-“用是绝对用得上，”回答是，“只要他肯老老实实待在冰上，等我用他。”
----
-一星期后，雷吉娜饭店再看不见侍者米格尔。北窗大桌的主顾们向店主约瑟夫斯先生问起他的去向，得到的答复是，他被借调到宇宙矿的食堂去了。
-米格尔在宇宙矿待了四天。他的差事五花八门，不但在土坯大饭堂里伺候开饭，还下厨房帮厨，因为他是热心肠的化身。热心得过了头，因为他被人发现在工棚区的伙房里——印第安矿工在那里像槽边的猪一样被喂食——被厉声喝回了岗位。这些天他难得清闲，却还是办成了几件职责之外的事。其一，他同工程人员混熟了——那班人里有两个苏格兰人、一个美国人、三个意大利人——饭堂散了席，他常在他们桌边闲聊。他还被撞见在他们的办公室里，混在蓝图和矿石标本中间，而且那几回，门恰巧都是闩上的。工棚区既然不让进，他便常去矿井附近转悠，专挑那些面黄眼陷的劳工换班上下的时候。
-
-===Original===
-
-Occasionally he talked to them when no overseer was at hand, and he seemed to know something of their patois, for they replied, furtively, and once or twice volubly, when no one was looking.
-The cheerful inquisitiveness of the mess waiter was his undoing. For on the evening of the fourth day there was a sad accident. Through a mysterious blunder a small packet of lentonite was detonated, and a corner of the compound wall was blown down and a great crater made in the earth. For some inexplicable reason Miguel seemed to have been in the neighbourhood at the time and he was the only casualty. Fragments of his clothing were found, and a bit of a hat which he was known to be wearing, and it was assumed that his remains were dispersed among the two acres of debris. The fatality was duly reported to the Administration and to M. Josephs, and the agreeable half-caste waiter ceased to be on the register of the Gran Seco.
-Next morning a certain Featherstone Peters, a captain of the Mines Police, whose station was ten miles or so from the Universum, introduced at breakfast to his troopers a new recruit, who had just arrived to report. Peters was a tough, grizzled fellow of fifty, who had fought for the Boers in the South African War, had been in the old Macedonian gendarmerie, and was believed by his friends to have done a good deal of gunrunning in Morocco. The new recruit, whose name was Black, was a sallow youngish man, who looked as if he had fever in his blood. He spoke English fluently but ungrammatically, and gave out that his father had been in the Italian Consulate at Alexandria. He was good company, and entertained the men with yarns which enthralled even that collection of hard citizens.
-For the next week Black was engaged on patrols far up into the Indian country. The map shows that east of the city of Gran Seco lies the land of rolling desert hills where the copper is mined, but beyond that the traveller enters a region of deep-cut desiccated valleys﻿—a plateau, but with the contours of highlands. It is the Indian territory, whence the Mines’ labourers are drawn, a place of sparse tillage but much pasturage, a place, too, which in recent centuries has been drying up, since the wretched pueblas are often on the site of what, from the ruins, must once have been considerable cities.
-
-===Chinese===
-
-没监工在跟前时，他偶尔也同劳工搭话，他们的土话他似乎懂一些，因为劳工们背着人偷偷回话，有一两回四下无人，答得还挺起劲。
-饭堂侍者这份快活的好奇心毁了他。第四天傍晚，出了一场惨祸。一个莫名其妙的大意，一小包伦托炸药被引爆，工棚围墙塌了一角，地上炸出一个大坑。出于某种说不清的缘由，出事时米格尔恰好在近旁，成了唯一的死伤者。人们找到他几片衣裳，还有一截他素日常戴的帽子，便认定他的遗骸已散布在两英亩的碎石里。这起死亡按规定报到了行政当局和约瑟夫斯先生那里，那个讨人喜欢的混血侍者就此从大旱原的名册上销了号。
-次日上午，矿警里一位费瑟斯通·彼得斯上尉——他的驻地在离宇宙矿十英里左右的地方——向他的骑警们介绍一名新招募的警员，那人是刚来报到的。彼得斯五十岁，粗悍，头发花白，南非战争中替布尔人打过仗，进过老马其顿宪兵队，朋友们相信他还在摩洛哥走私过不少军火。新警员名叫布莱克，是个面色蜡黄的年轻汉子，看着像血里有热病。他英语说得流利而不合语法，自称父亲从前在亚历山大港的意大利领事馆做事。他是个好伴儿，讲的故事把那班硬汉都听得入了迷。
-接下来一星期，布莱克被派往印第安人地区深处巡逻。地图上可以看到，大旱原城以东是起伏的荒漠丘陵产铜地带，再往里，旅人就进入一片深切的干谷地区——是高原，却带着高山的皱褶。那便是印第安人地区，矿上的劳工都从那里征来；那里耕地寥寥，牧业颇多，近几个世纪还在不断干涸，因为那些可怜的村镇，从废墟看，往往坐落在当年颇为可观的古城城址上。
-
-===Original===
-
-It is called the Tierra Caliente, for there is little shade from a merciless sun, and the stages are long from water to water. The midday heat falls like a suffocating curtain, and does not lift till night arrives with the speed of a wind from the far snows.
-It was patrol not escort duty, but the new recruit saw many of his fellow-policemen engaged in the latter task. The processions of labourers had the melancholy of a funeral cortège, and Black, who was well-read for one in his position, was reminded of the pictures of the Zanzibar slave-caravans in old books of African travel. It was a sight which visitors to the Gran Seco were not allowed to see, for there were no permits for the Indian country. The gangs bound for the Mines were not shackled, but they were closely shepherded by armed police escorts, and the faces of the men showed every degree of sullen and hopeless ferocity. But the gangs returning from the Mines to the villages were a spectacle to send a man to his prayers. “Returned empties,” Peters called them. Young men crawled and tottered like dotards, all were terribly emaciated, their eyes had lost every human quality and had the blank impassiveness of beasts. Yet the Mines were a business concern, famed for feeding their workers well and for utilising the latest scientific conclusions on hygiene and industrial fatigue. Had not the intelligent press of America and Europe borne testimony to their progressiveness?
-As Black and Peters watched one gang pass, the latter spat vigorously and observed: “I’ve never taken stock in all that meetinghouse stuff about individual liberty and the rights of man. But I guess there may be something in it. That outfit kind of makes one think.”
-Black said nothing, but his bright feverish eyes seemed to miss little. He was obviously on good terms with his officer, for he was constantly going off on little journeys of his own, which could scarcely be interpreted as police duty. These journeys took him generally into the Indian pueblas, and on two occasions he did not return to the police bivouac till the following day. He was obviously a sick man, and when the patrol reached the limit of its journey, Peters was heard to complain loudly that the new recruit should be in hospital. By this time they were nearing the eastern edge of the Indian country, with the peaks of the Cordilleras within a day’s march.
-
-===Chinese===
-
-这地方叫蒂耶拉·卡连特，因为毒日头下几乎无处遮荫，从一口水到另一口水，路程很长。正午的暑气像一幅闷死人的帘子垂下来，直到夜里才卷起——夜来得像远方雪山上吹下的一阵风那样快。
-这是巡逻，不是押送，可新警员看见不少同僚在干后一样差事。劳工的队伍带着送葬的凄凉，布莱克——就他的身份而言算是读过些书的——想起旧日非洲游记里桑给巴尔奴隶商队的插图。这景象是不许大旱原的来客看的，因为印第安人地区不发通行证。开往矿上的队伙虽不戴镖铐，却有武装警察卫队紧紧押着，男人们的脸上透着各式程度的阴郁而绝望的凶悍。而从矿上放回村去的队伙，那光景能让人当场祷告。彼得斯管他们叫“回空车”。年轻人爬着、摇晃着，像老朽一样，个个瘦得吓人，眼睛里人的东西荡然无存，只剩牲口似的空茫麻木。可矿上分明是家买卖行，以伙食优厚著称，以采用卫生与工业疲劳的最新科学结论著称。美国和欧洲的那些有见识的报刊，不是还作证称道它们的进步么？
-一队人马经过时，布莱克和彼得斯望着，后者狠狠啐了一口，说：“个人自由啦、人的权利啦，教堂里那一套，我从来不买账。可我寻思这里头兴许真有点名堂。那一伙东西，叫人不由得想。”
-布莱克不言语，可他那双发亮的、热病似的眼睛似乎什么也没漏掉。他显然很得长官的欢心，因为他三天两头独自出去跑小差事，那怎么也算不得警务。这些跑动多半把他带进印第安村镇，有两回他到第二天才回警察的露营地。他显然是个病夫，巡逻到达终点时，听见彼得斯大声抱怨，说新警员该进医院。这时他们已逼近印第安人地区的东缘，科迪勒拉的雪峰已在一天行程之内。
-
-===Original===
-
-The land was changing, for they had come to a watershed. The line of the great mountains was not the watershed, for, as in the case of the Nepal Himalaya, they stood a little beyond it. It was a country of running waters, and the streams flowed east, cutting a path through the range in deep gorges on their way to the distant Orazon.
-They arrived at a ruined village of mud where a couple of Indians had made their camp﻿—hunters they seemed, tall active fellows of a different stamp from the broken men of the pueblas. Peters appeared to know them, for he called them by their names, and addressed them in pidgin Spanish which they understood. That night he told his troopers that the patrol was ended. He had been instructed to report on this eastern frontier of the Gran Seco, and next morning they would turn back. All to the east, he told them, was a God-forgotten country, which nature and man had combined to make unhealthy for Christians. He asked questions of the Indians and expounded their replies. There was fever there, and much poison, and very bad men, and valleys so deep that from the bottom one could see by day the stars and the moon. The troopers were impressed, and looked anxiously at the menacing mountain wall, with its coronal of snowfields now rosy in the afterglow.
-But next morning Black was in no state to travel. Peters condemned the cussedness of things and declared that he could not afford to wait another hour. He was not unkind, and he did his best to ease the sufferer, but duty was duty and his called him back to headquarters. Black must be made as comfortable as possible, and the two Indians, whom he knew to be trustworthy, would look after him till the bout of fever had passed, and put him on his way home. After breakfast the patrol jingled off up the slope, and left Black wrapped in a foxskin kaross, drowsing in a corner of the ruins, while the Indians twenty yards off sat hunched and meditative beside their brushwood fire.
-Black was really sick, but not with malaria. His vitality had run down like a clock, since too much had been demanded of it, and his trouble was partly a low nervous fever, and partly a deep fatigue. When the police had been gone an hour, the two Indians held a consultation on his case. Then they proceeded to strange remedies.
-
-===Chinese===
-
-地势在变，他们到了一道分水岭。大山的山脊并不是分水岭——同喜马拉雅在尼泊尔的样子一样，大山还站在分水岭再过去一点。这是一片流水的国土，条条溪河东流，在深谷里切开山脉，奔向远方的奥拉松河。
-他们到了一座败落的泥墙村子，两个印第安人在村里扎了营——看模样是猎人，个子高，手脚矫健，同村镇里那些垮掉的人全然两路。彼得斯像是认识他们，叫得出名字，还用他们听得懂的洋泾浜西班牙语同他们讲话。当夜他告诉骑警们，巡逻到此为止。他奉命察看大旱原这段东边边境，明早回转。东边那些地方，他告诉大家，全是上帝忘了的国土，天时和人事凑在一处，专叫基督徒待不住。他向印第安人问话，又转述他们的回答。那边有热病，有许多毒物，有很坏的人，还有深得谷底白天也看得见星星月亮的谷。骑警们肃然，忧心忡忡地望着那堵逼人的山墙，墙头一冠雪原正在余晖里泛红。
-可第二天早晨，布莱克已病得起不了路。彼得斯咒骂世事的别扭，声明自己一个钟头也等不起。他不刻薄，尽力让病人好受些，可差事是差事，差事在唤他回营部。布莱克要安置得尽量舒服，那两个印第安人——他知道靠得住——会照看他，等热病这一阵过去，再送他上路。早饭后，巡逻队叮叮当当上坡去了，留下布莱克裹着狐皮氅，在残垣一角打盹，印第安人在二十码外弓着腰，守着柴火堆出神。
-布莱克真病了，但不是疟疾。他的生命力像一座钟走完了发条，因为要它做的太多；他的病症，一半是低烧的神经热，一半是深透的疲惫。警察走后一个钟头，两个印第安人就他的病商议了一番。随后他们着手奇怪的治疗。
-
-===Original===
-
-They seemed to be friends of his, for he grinned when they bent over him and submitted readily to their ministrations. The country was volcanic, and close at hand, hidden in a crinkle of the hills, a hot sulphur spring bubbled from the rocks. They undressed him, and carried him, wrapped in the kaross, to the pool, where they plunged him into the most violent bath which he had ever encountered. Then they dried him roughly with a fine leather poncho, and rubbed the skin of his back and chest with an aromatic ointment. After that one of them massaged him for the space of an hour, a cunning massage which seemed to remould flaccid muscles and adjust disordered nerves and put him into a state of delicious stupor. Lastly, he was given a bitter brew to drink, and then permitted to sleep. This he proceeded to do for eighteen hours, and when he awoke in broad daylight the following morning his head was cool and his eye was clear, though he was still shaky on his feet. Peters had left enough provisions, and he ate the first enjoyable meal he had known for weeks.
-There was another figure at breakfast, a fair young man with a golden-brown skin, who, judging by the dust on his boots and breeches, had ridden far that morning.
-“My felicitations, Señor,” the newcomer said. “I do not think you have taken any hurt in the last weeks, and that is a miracle. But where we are now going we must go on our feet, and for that you are not yet able. I am in command for the moment, and my orders are that today you rest.”
-So Black slept again and awoke in the afternoon with a most healthy hunger. The newcomer sat by him and rolled and smoked many cigarettes, but he would not permit the patient to talk. “Time enough, my friend. We do not part company for a little while. But I will show you this to cheer you.”
-He exhibited a small tinsel medal, such as humble pilgrims purchase at some famous shrine. On one side it bore a face which was clearly that of the Gobernador of the Gran Seco.
-Black puzzled over it, for he was still dazed, and asked whose was the head.
-“It is that of our noble leader,” the young man laughed. “Yours and mine﻿—he who is to lead this unhappy people to freedom.”
-Black seemed to see the obscure joke, for he too laughed.
-“Jesucristo!” said the young man, “but that is a chief to fight for!”
-
-===Chinese===
-
-他们像是他的朋友，因为他们俯身看他时他咧嘴笑了，乖乖受他们摆布。这一带是火山区，近旁山坳里藏着一眼滚热的硫磺泉，从岩缝里咕嘟冒泡。他们替他脱光，连氅裹着抬到泉边，把他浸进他生平领教过的最凶猛的一浴。然后用一张细皮篷布把他粗粗擦干，往他胸背的皮肤上抹芳香的油膏。随后其中一人给他按摩了一个钟头——手法精妙，仿佛把松弛的肌肉重新捏塑，把错乱的神经一一归位，把他放进一种美滋滋的迷离境界。末了，给他喝下一剂苦汤，准他睡觉。这一觉他足足睡了十八个钟头，次日上午大天亮醒来，头是凉的，眼神清亮，只是脚下还虚。彼得斯留下了足够的口粮，他几个星期以来头一回吃了顿香的。
-早餐桌上还有一个人，一个金褐色皮肤、头发浅黄的青年，看他靴子上、马裤上的尘土，那天早晨已经跑了不近的路。
-“恭喜您，先生，”新来的人说，“我看这几个礼拜您没落下什么伤损，这是奇迹。可我们要去的地方，接下来得靠两条腿，眼下您还走不动。这一刻我负责，我接到的命令是：今天您休息。”
-于是布莱克又睡了一觉，下午醒来，胃口好得康健。新来的人坐在他旁边，卷了一支又一支烟抽着，却不许病人说话。“有的是工夫，我的朋友。咱们还得做一阵子伴呢。不过我给您看样东西，给您提提神。”
-他出示一枚小小的箔质纪念章，是穷香客们在哪处名圣地里买的那种。一面铸着一张脸，分明是大旱原总督的脸。
-布莱克还晕着，对着它纳闷，问那是谁的头像。
-“咱们高贵的领袖的，”青年笑道，“您的和我的——他要领这不幸的人民走向自由的那一位。”
-布莱克像是参透了这个晦涩的玩笑，因为他也笑了。
-“Jesucristo！”青年说，“这才是一位值得为之而战的首领！”
-
-### VIII / 八
-===Original===
-
-Black slept soundly all night, and next morning rose renewed in body and mind. The party set out down the glen of the stream, one of the Indians carrying food and blankets, while the other remained behind with the horses. Black had his pistol, but he had left his police carbine at the bivouac, while the newcomer had no weapon at all. “What do I want with a gun?” he had said lightly in reply to his companion’s question. “We are going into the Poison Country﻿—*El País de Venenos*﻿—where lead and powder are trivial things. A gun is of as little use as a single lifebelt would be to a man proposing to cross the Atlantic in a skiff. We are now in the hands of the older gods.”
-It was a strange land which they entered, when the stream which they were descending plunged into the shadow of the high peaks. It was fed by many affluents, and presently became a considerable river, running in a broad grassy vale on which the dew lay like hoarfrost. Suddenly the hills closed in like a wall, and the stream leaped in a great spout into a profound ravine, where in potholes and cascades it poured its way from shelf to shelf of the mountain ribs. The sides of the glen were cloaked with bush, which in the lower levels became tall timber trees. In the woody recesses the freshness went out of the air, mosses and creepers muffled the tree-trunks, gaudy birds and butterflies flitted through the branches, and a hot, headachy languor seemed to well out of the sodden ground.
-The party, guided by the Indian, kept high above the stream, following paths no wider than a fox’s track. As they advanced they descended, the ravine opened, and from a promontory they looked into a great cup among the cliffs, brimming with forest, with above on the periphery the hard bright line of the snows. Black, who was apparently something of a scholar, quoted Latin. It was a sight which held the two men breathless for a moment. Then Luis shook his head. “It is beautiful, but devilish,” he said. “The malevolence rises like a fog,” and Black nodded assent.
-They found themselves in an eery world, as if they were sunk deep in a hot sea. Moisture streamed from every twig and blade and tendril, and a sickening sweetness, like the decaying vegetation of a marsh, rose from whatever their feet crushed. Black remarked that it was like some infernal chemist’s shop.
-
-===Chinese===
-
-布莱克整夜睡得沉，次日清晨起身，身心都换了新。一行人顺溪谷下行，一个印第安人背着食物和毯子，另一个留在原地看马。布莱克带着手枪，警察卡宾枪却留在了露营地，而新来的那位根本没带武器。“我要枪干什么？”他回答同伴的疑问时说得轻飘飘，“我们要进的是毒国——*维诺索之国*（El País de Venenos）——在那儿，铅和火药都是小事。枪的用处，跟一个打算乘小艇横渡大西洋的人手里一件救生衣差不多。我们如今在古老众神的手心里了。”
-他们进入的是一片古怪的土地，下行的溪水一头扎进高峰的阴影里。它接纳了许多支流，不久便成了一条可观的河，流在宽阔的草谷里，谷上的露水像白霜。忽然，山像墙一样合拢，溪水化作一股巨大的喷流，跃进一道深不可测的峡谷，在壶穴和瀑布里，沿着山肋一层层石台倾泻而下。峡谷两坡披着灌木，到低处便成了高大的林木。树林深处，空气里的清新没有了，苔藓和藤蔓裹住树干，艳丽的鸟和蝶在枝间穿飞，一种热烘烘、叫人头痛的倦意，仿佛从湿透的地里渗出来。
-一行人在印第安人引领下，始终走在高出溪水的地方，沿着比狐狸足迹宽不了多少的小径。他们边走边降，峡谷敞开，从一个岬角上，他们望进峭壁间一座盛满森林的大杯，杯口外围，是雪的又硬又亮的线。布莱克显然算得半个读书人，引用了一句拉丁文。那景象把两个人惊得屏了片刻的息。随后路易斯摇头。“美，可是邪。”他说，“那恶意像雾一样往上升。”布莱克点头赞同。
-他们发现自己置身一个阴森的世界，仿佛沉在一片炎热的大海深处。每一根细枝、每一片叶、每一条卷须都淌着水汽，脚下踩碎的一切，都升起一种令人作呕的甜，像沼泽里腐烂的植物。布莱克说，这像一间地狱的药房。
-
-===Original===
-
-Under the Indian’s direction they took curious precautions. Each man drew on leather gauntlets which strapped tight on the wrist. Each shrouded his face and neck with what looked like a fine-meshed mosquito-curtain. Also they advanced with extreme caution. The Indian would scout ahead, while the other two waited in the sweltering vapour-bath. Then he would return and lead them by minute tracks, now climbing, now descending, and they followed blindly, for in that steaming maze there was neither prospect nor landmark.
-That there was need for caution was shown by one incident. The Indian hurriedly drew them off the trail into the cover of what looked like a monstrous cactus, and from their hiding-place they watched four men pass with the softness of deer. Three were Indians, not of the pueblas in the Tierra Caliente, for they were tall and lean as the Shilluks of the Upper Nile. The fourth was a white man in shirt and breeches, gauntleted and hooded, and his breeches were the type worn by the Mines Police. But he was not an ordinary policeman, for, as seen under the veil, his face had the pallor and his eyes the unseeing concentration of the magnates of the Gran Seco.
-Black looked inquiringly at Luis, who grinned behind his mosquito-mask. “One of the Conquistadors,” he whispered, and the other seemed to understand.
-In that long, torrid day the party neither ate nor drank. Just before nightfall they descended almost to the floor of the cup, where they were within hearing of the noise of the river. Here they moved with redoubled caution. Once they came out on the stream bank, and Black thought that he had never seen stranger waters. They were clear, but with purple glooms in them, and the foam in the eddies was not the spume of beaten water, but more like the bubbling of molten lead. Then they struck inland, climbed a tortuous gully, and came into a clearing where they had a glimpse of a cone of snow flaming like a lamp in the sunset.
-The place was cunningly hidden, being a little mantelpiece between two precipitous ravines﻿—on the eyebrow of a cliff, so that from below it was not suspected﻿—and protected above by a screen of jungle. An empty hut stood there, and the Indian proceeded to make camp. A fire was lit in a corner, and water from the nearest rivulet put on to boil.
-
-===Chinese===
-
-遵照印第安人的指点，他们采取了古怪的预防。每人戴上皮长手套，腕口扎紧。每人用一张看着像细孔蚊帐的东西罩住脸和脖颈。他们前进得也极端小心。印第安人先探路，另外两人便在那蒸笼似的水汽里等。随后他回来，领他们走细微的小径，一时攀，一时降，他们盲目地跟着，因为在那蒸腾的迷宫里，既没有远景，也没有地标。
-有一桩事证明这谨慎不是多余。印第安人慌忙把他们拉下小径，躲进一株样子怪诞如巨型仙人掌的东西后面，从藏身处，他们看着四个人踩着鹿一般轻的步子过去。三个是印第安人，不是热地那些普韦布洛的人，因为他们又高又瘦，像上尼罗河的希卢克人。第四个是白人，穿衬衫和马裤，戴手套、罩头巾，那条马裤正是矿区警察的制式。可他不是寻常警察，因为面纱底下看得分明，他的脸带着大旱原巨头们那种苍白，眼睛带着那种目中无物的专注。
-布莱克询问地看路易斯，路易斯在蚊帐面具后面到嘴一笑。“征服者之一。”他悄声说，对方像是懂了。
-在那漫长的酷热白昼里，一行人不吃也不喝。天黑之前，他们几乎降到杯底，河水的喧声已在耳内。这里他们加倍小心。有一回他们来到河边，布莱克想，他从未见过这样古怪的水。水是清的，却含着紫色的幽暗，漩涡里的泡沫不是拍打出来的水沫，倒更像熔铅的翻泡。随后他们折向内陆，爬上一条曲折的冲沟，进入一片林中空地，望见一座雪锥，像一盏灯在落日里燃烧。
-这地方藏得刁钻，是两道陡峡之间一小块壁炉架似的石台——在悬崖的眉棱上，底下无从起疑——上头又有丛林遮屏。那里立着一间空屋，印第安人动手扎营。角落里生了火，最近溪流里的水坐上烧开。
-
-===Original===
-
-It might have been a Jewish feast, for all three went through elaborate purification ceremonies. Food had been brought with them, but no morsel of it was touched till the hands of each had been washed with a chemical solution. The food-box was then sealed up again as carefully as if it were to be cached for months. The hut floor was swept, and before the bedding was laid down it was sprayed with a disinfectant. There was no window, and the door was kept tightly shut, all but a grating in it over which Luis fastened a square of thick gauze netting. The place would have been abominably stuffy but for the fact that with nightfall a chill like death had crept over the land, as if with the darkness the high snows had asserted their dominion.
-Later in the night men came to the hut, silently as ghosts, brought by the Indian, who, though not of their tribe, seemed to know them and speak their tongue. They were of the same race as the three whom the travellers had encountered in the forest that afternoon and had stepped aside to avoid. Strange figures they were, lean and tall, and in the lantern light their cheekbones stood out so sharp that their faces looked like skulls. Their eyes were not dull, like those of the Gran Seco magnates, but unnaturally bright, and their voices had so low a pitch that their slow, soft speech sounded like the purring of cats. Luis spoke to them in their own language and translated for Black’s benefit. When they had gone, he turned to his companion.
-“You have seen the people of the País de Venenos. An interesting case of adaptation to environment? What would the scientists of Europe not give to investigate this curiosity? These men during long generations have become immune to the rankest poison in the world.”
-“They terrify me,” said Black. “I have seen men very near to the brutes, but these fellows are uncannier than any beast. They are not inhuman, they are unnatural. How on earth did you get a graft here?”
-“They have their virtues,” said Luis, “and one of them is faithfulness. My graft is ancestral. Centuries ago one of my family came here and did them a service, and the memory is handed down so that only a Marzaniga can go among them. Indeed, I think that my blood has something of their immunity. I take precautions, as you see, but I do not know if in my case they are so needful.”
-Black asked about the poison.
-
-===Chinese===
-
-那简直像一场犹太教的节日，因为三个人都行了繁复的洁净礼。食物是随身带来的，可谁的手没用药水洗过，谁也不碰一口。食物箱随后又仔细封好，像要窖藏几个月。屋地扫过，铺盖放下之前，先喷了消毒药水。屋里没有窗，门关得严严实实，只留门上一道格栅，路易斯在格栅上钉了一方厚纱网。若不是入夜后一种死一样的寒意悄悄罩下大地——仿佛黑暗一临，高处的雪便宣告了它们的统治——这屋子本会闷得可憎。
-夜里稍晚，有人来到屋前，安静得像鬼，是那印第安人引来的，他虽非他们的族人，却像认得他们，会说他们的话。他们同那天下午旅人在林中相遇、闪身避过的那三个人同族。古怪的人形，又瘦又高，灯光里颧骨突得锋利，脸像骷髅。他们的眼睛不呆，不像大旱原的巨头，而是亮得反常，嗓音低到他们那缓慢轻柔的谈话听着像猫的呼噜。路易斯用他们的语言同他们交谈，又替布莱克翻译。他们走后，他转向同伴。
-“你见过维诺索之国的人民了。适应环境的一个有趣例证？欧洲的科学家们若能研究这桩奇观，还有什么舍不得给的？这些人经过许多世代，已对世上最霸道的毒有了免疫力。”
-“他们叫我害怕，”布莱克说，“接近禽兽的人我见过，可这些人比任何野兽都更异样。他们不是非人，是不自然。你到底在这儿怎么有的门路？”
-“他们有他们的德行，”路易斯说，“其一便是忠。我的门路是祖传的。几百年前，我家有一个人到了这里，帮过他们的忙，这记忆代代传下，所以只有马尔萨尼加家的人能在他们中间行走。说实在的，我想我的血里也带着几分他们的免疫。你也看见了，我采取预防，可就我而言，是不是真少不了，我自己也不知道。”
-布莱克问起毒物。
-
-===Original===
-
-“They are many,” he was told. “There is poison here in earth and water, in a hundred plants, in a thousand insects, in the very air we breathe. But the chief is what they call *astura*﻿—the drug of our friends the Conquistadors. Once this country was guarded like a leper-settlement, so that nothing came out of it. Now, as you know, its chief product is being exploited. The Gran Seco has brought it within its beneficent civilisation.”
-The Indian was already asleep, and, as the two white men adjusted their blankets, Black commented on the utter stillness. “We might be buried deep under the ground,” he said.
-“There is no animal life in the forest,” was the answer, “except insects. There are no birds or deer or even reptiles. The poison is too strong. But there is one exception. Listen!”
-He held up his hand, and from somewhere in the thickets came a harsh bark, which in the silence had a horrid savagery.
-“Jackal?” Black asked.
-“No. That is one of our foxes. They are immune, like the men, and they hunt on the uplands above the forest where there is plenty of animal life. I think they are the chief horror of the place. Picture your English fox, with his sharp muzzle and prick ears, but picture him as big as a wolf, and a cannibal, who will rend and eat his own kind.”
-As Black fell asleep, he heard again the snarling bark and he shivered. It was as if the devilishness of the Poison Country had found its appropriate voice.
-They stayed there for four days, and in all that time they did not move from the little mantelpiece. Every night ghosts which were men slipped out of the jungle and talked with them in the hut. Black fell ill again, with his old fever, and Luis looked grave and took the Indian aside. The result was that on the third night, when the men came and Black lay tossing on his couch, there was a consultation, and one of the visitors rolled in his hands a small pellet. It began by being a greyish paste, but when rolled it became translucent like a flawed pearl. Black was made to swallow it, and presently fell into a torpor so deep that all the night Luis anxiously felt his heartbeats. But in the morning the sickness had gone. Black woke with a clear eye and a clean tongue, and announced that he felt years younger, and in the best of spirits.
-“You have tasted *astura*,” said Luis, “and that is more than I have ever done, for I am afraid.
-
-===Chinese===
-
-“多的很，”他得到的回答是。“这儿的毒，在地里，在水里，在百样植物里，在千种虫豸里，在我们呼吸的空气本身里。可头一号的，是他们叫做*阿斯图拉*的那味——我们征服者朋友们的药。从前，这地方像麻风隔离区一样被看守着，任何东西出不来。如今你知道，它的头号产品正在被开采。大旱原已把它收进了它那造福万方的文明。”
-印第安人已经睡了，两个白人铺毯子的时候，布莱克说起这彻骨的寂静。“我们像被深深埋在地下。”他说。
-“森林里没有动物，”回答是，“除了虫。没有鸟，没有鹿，连爬虫都没有。毒太重了。可有一个例外。听！”
-他举起手，灌木丛里什么地方传来一声刺耳的吠叫，在那寂静里有一种可怖的凶蛮。
-“豺？”布莱克问。
-“不。那是我们的一种狐狸。它们同人一样免疫，在森林上头的高地上打猎，那里动物多得很。我想，它们是这地方头一号的恐怖。想象你的英国狐狸，尖嘴，竖耳，再把它想象得狼一样大，而且是食同类的，会撕碎并吃掉自己的同类。”
-布莱克入睡时，又听见那狞吠，他打了个寒嗊。仿佛毒国的邪毒找到了与它相称的嗓子。
-他们在那里待了四天，四天里没有离开过那小小的壁炉架。每夜，人形的鬼影从丛林里溜出来，在屋里同他们谈话。布莱克又病了，还是那老热病，路易斯神色凝重，把印第安人拉到一边。结果是第三夜，那些人来时，布莱克正躺在铺上翻腾，便有一场会诊，一个来客在掌心搓一粒小药丸。起先是灰色的膏，搓着搓着变得半透，像一粒有瑕疵的珍珠。布莱克被让着吞了它，不久便陷入一种极深的昏沉，整夜里路易斯焦心地摸他的心跳。可到了早晨，病去了。布莱克醒来，眼清明，舌苔净，宣称自己年轻了好几岁，精神好到极点。
-“你尝了*阿斯图拉*，”路易斯说，“这我可从来没有过，因为我不敢。
-
-===Original===
-
-You will have no more, my friend. It cures fever, but it makes too soon its own diseases.”
-The four days were cloudless and very warm. The forest reeked in the sunshine, and wafts of odours drifted up to the mantelpiece, odours such as Black had never before known in nature. The place seemed a crucible in some infernal laboratory, where through the ages Natura Maligna had been distilling her dreadful potions. His dreams were bad, and they were often broken by the yelp of the cannibal foxes. Horror of this abyss came on him, and even Luis, who had been there before and had grown up with the knowledge of it, became uneasy as the hours passed. These days were not idle. Information was collected, and presently they had a fairly complete knowledge of the methods by which those whom they called the Conquistadors worked. Then on the last night came a deluge of rain, and Luis looked grave. “If this continues,” he said, “we may be trapped; and if we are trapped here, we shall die. Then it will be farewell to the Courts of the Morning, my friend.”
-But in the night the rain stopped, and at dawn they hooded and gauntleted themselves and started back. It was a nightmare journey, for the track had become slime, and the queer smells had increased to a miasma. Their feet slipped, and they made shrinking contact with foetid mud and obscene plants whose pallid leaves seemed like limbs of the dead. The heat was intense, and the place was loud with the noise of swollen rivulets and the buzz of maleficent insects. Black grew very weary, but Luis would permit of no halt, and even the Indians seemed eager to get the journey over.
-They did not reach their old camp till the darkness had long fallen, but the last hour was for Black like an awakening from a bad dream. For he smelt clean earth and herbage and pure water again, and he could have buried his face in the cool grass.
----
-The next day they left the Indians behind and rode over the mountains by intricate passes farther to the south, which brought them to a long valley inclining to the southwest. Three nights later they slept in an upland meadow, and by the following evening had crossed a further pass and reached a grassy vale which looked westward to the plains. Luis pointed out a blue scarp to the north.
-“That is the Gran Seco frontier,” he said. “It is guarded by patrols and blockhouses, but we have outflanked them.
-
-===Chinese===
-
-你不会再有了，我的朋友。它治热病，可它自己的病来得太快。”
-那四天无云，而且很暖。森林在阳光下蒸腾，一团团气味升上壁炉架，那些气味，布莱克在自然界从没领教过。这地方像某间地狱实验室里的一只甘埚，“恶毒的自然”（Natura Maligna）在那里世世代代蒸馏她可怕的药剂。他梦得凶，又常被食人狐的吠叫惊断。这深渊的恐怖压上他，连从前到过这里、自幼便知道它的路易斯，随着时辰过去也焦躁起来。这些天并没有白过。情报收集起来了，不久，他们对他们称之为征服者的那班人的行事法门，就有了相当完整的认识。随后，最后一夜来了一场滂沱大雨，路易斯神色一棗。“再这么下，”他说，“我们可能被困住；困在这儿，我们就死定了。那就要永别晨光苑了，我的朋友。”
-可夜里雨停了，拂晓时分，他们罩上面罩、戴好手套，动身回程。那是一场噩梦般的旅程，小径成了烂泥，古怪的气味浓成瘴气。脚下打滑，他们缩着身子接触恶臭的泥浆和那些苍白的叶子像死人肢体的污秽植物。热得厉害，满耳是涨水的溪流的喧声和恶毒虫豸的嗡嗡。布莱克疲乏到了极点，路易斯却不许停，连印第安人也像急着赶完这趟路。
-他们摸黑很久之后才回到旧营地，可最后那一个钟头，对布莱克像从一场噩梦里醒来。因为他又闻到了干净的土地、草叶和清水，他真想把脸埋进凉凉的草里。
----
-第二天，他们把印第安人留下，骑马翻山，走南边更曲折的隘口，进了一条向西南倾斜的长谷。三夜之后，他们睡在一块高地草甸上，次日傍晚又翻过一道山口，到达一条向西望着平原的草谷。路易斯指了指北面一线青色的陡崖。
-“那是大旱原的边界，”他说，“有巡逻队和碉堡守着，可我们已经绕到了它们外头。
-
-===Original===
-
-I have brought you by a way which the Gobernador does not know﻿—only those of my family and perhaps two others. We may relax now, for our immediate troubles are over.”
-They slept at a camp of vaqueros, and in the morning Black had several surprises. The first was an ancient Ford car which stood under a tarpaulin in the corner of one of the cattle-pens. The second was the change in his garb upon which Luis insisted. The uniform of the Mines Police was carefully packed in the car, and in its place he was given the cotton trousers and dark-blue shirt of an ordinary peon on the estancias. Luis drove the Ford all day through rolling savannah, with beside him a lean mestizo servant, to whom he talked earnestly, except when they halted for food at an inn or met other travellers. In the evening they came to a big hacienda, low and white, with wide corrals for cattle, and red-roofed stables which suggested Newmarket.
-Half a mile from the place a girl, who had seen them approaching, cantered up to them on a young Arab mare. The car slowed down, and driver and peon took off their hats.
-“You are a day behind time,” she said.
-“Well, what about it, Miss Dasent?” It was the peon who spoke, and there was anxiety in his tone.
-“Only that you have missed his Excellency the Gobernador,” said the girl in her pleasant Southern voice. “He paid us a visit of ceremony yesterday, to talk about horses. Curious that he should have chosen the day you were expected. Don Mario thinks that Lord Clanroyden had better not sleep in the house. If he will get out at the gate of the cattle-yard, I will show him the way to the overseer’s quarters.”
-
-===Chinese===
-
-我带你们走的是总督不知道的一条路——只有我家的人，外加也许两个人知道。现在我们可以松口气了，眼下的麻烦过去了。”
-他们在一处牧工营地过夜，早晨，布莱克得了几个意外。头一个，是一辆老式福特车，蒙着帆布，停在牛栏一角。第二个，是路易斯坚持的改装。矿区警察的制服仔细收进了车里，换上一身棉布裤和深蓝衬衫，扮成牧场上寻常的雇工。路易斯亲自开那辆福特，跑了一整天起伏的稀树草原，身边坐着一个瘦削的混血仆人，除了在小客店停车吃饭或遇上别的旅人，他一路同那人认真地说话。傍晚，他们来到一座大庄院，低而白，牛栏宽大，红顶的马厩叫人想起纽马克特。
-离庄院半英里，一位望见他们驶来的姑娘，骑一匹年轻的阿拉伯母马小跑着迎上来。车慢下来，司机和雇工都摘了帽。
-“你们比约定的晚了一天。”她说。
-“嗐，那怎么了，戴森特小姐？”说话的是那雇工，口气里带着焦急。
-“也没什么，只是你们错过了总督阁下，”姑娘用她那好听的南方口音说，“他昨天来做了礼节性的拜访，谈马。真凑巧，他偏偏挑了你们该到的日子。堂马里奥觉得，克兰罗伊登勋爵最好别睡在宅子里。要是他肯在牛栏门口下车，我就领他去总管的住处。”
-
-### X / 十
-===Original===
-
-Mr. Sylvester Perry in his *Seeing Eyes* asked a question which has often been asked by travellers, why the Gran Seco had no other route to the sea except by the three-hundred-mile journey south to the port of Olifa. Its city is not more than a hundred miles as the crow flies from the Pacific. The answer which Mr. Perry gives is that which he had from one of the transient managers of the struggling copper companies, that on the western side of the plateau the mountains simply cascade into the sea. Archie, who had asked himself the question, reached the same conclusion from a study of a map prepared long ago by the British Admiralty. The close lines of the hatching, though they must have been largely a matter of guesswork, showed that the sailors who had surveyed the coast had no doubt about its precipitous character, and up in the northern apex, where the great peak of Choharua overhung the ocean, the contours made the drop as sheer as the side of a house.
-Oddly enough, about this time the same question occurred to the Gobernador. That northern angle had been left alone in his careful organisation of his province, for up there was neither wealth to be got nor men to get it. He called for the reports of those who had penetrated its recesses and all spoke with the same voice. The plateau rose in sharp tiers to meet the curve of the mountains, and these tiers were waterless desert. Higher up there were forests, which might some day be used for mine timber, and it might be possible to divert the streams from the snows, which now flowed seaward in sheer ravines, to the Gran Seco watershed. These things, however, were for the future. The Gobernador closed the reports and rolled up the maps, with a mental note that some day soon he must undertake a complete scientific survey of his province.
-It had become necessary for him to pay one of his hurried visits to Europe. The Gobernador led a life as arduous as Napoleon’s during the early years of his Consulate. Like Napoleon, he had made himself the master of every detail in every department, and, like Napoleon, he had instituted a zealous inquest for capacity, and, having found it, used it to the full. But, unlike the First Consul, he did not need to keep a close eye on his subordinates; they had become automata, minor replicas of himself, whose minds worked in accurate conformity with his.
-
-===Chinese===
-
-西尔维斯特·佩里先生在《洞察之眼》里提过一个旅行家常问的问题：为什么大旱原除了南下三百英里到奥利法港，就没有别的出海路？它的城离太平洋直线不过一百英里。佩里先生给出的答案，得自早期挣扎求存的铜公司里一位过客经理：高原西侧，群山简直是瀑布般泻进大海。阿奇也自问过这问题，从一张英国海军部早年绘制的地图上得了同一结论。那些细密的晕线虽多半出于猜测，却表明测绘海岸的水手们对它的陡峭毫不怀疑，而在北边的顶角，大乔阿鲁阿峰俯临大洋的地方，等高线画出的落差，直得像房子的侧墙。
-说来奇怪，正在这时，总督自己也想到了同一问题。在他对全省的精心经营里，那个北角一直闲置着，因为那上头既无财可取，也无人取财。他调来所有深入过其腹地者的报告，众口一词。高原以陡峻的层级迎上山脉的弧线，这些层级是无水的荒漠。再高处有森林，将来或可充矿用木材，雪水溪流——如今都顺着直上直下的峡谷入海——或许可以改引到大旱原流域。不过这些都属于将来。总督合上报告，卷起地图，心里记下一笔：不久必须对全省做一次完备的科学勘察。
-他有必要对欧洲做一次匆匆的出访了。总督过着一种执政官初年拿破仑式的劳碌生活。同拿破仑一样，他使自己成了每一部门每一细节的主人；同拿破仑一样，他发起了一场对才干的火热搜求，寻到了便用足。但同第一执政不一样，他无须盯紧下属；他们已成自动机器，他的小型复制品，头脑同他的严丝合缝地运转。
-
-===Original===
-
-Of this loyalty there could be no doubt; they had lost the capacity for treason, since treason implies initiative.
-But on certain matters he kept his own counsel. There were letters from Europe and the United States, specially marked, which he opened himself, and which were never answered or filed by his most efficient secretaries. There were visits to various South American cities of which no report existed in the Gran Seco offices, though at the other end, in various secret Government bureaus, there may have been some record. In recent months these curious activities had increased. Messages in the Gobernador’s most private cipher had been more frequent; He had begun to take a minute interest in the policing of his province, in the matter of passports, in the safeguarding of every mile of the frontier. Distant police officials had been badgered with questions, and the special bodyguard of the Administration had been increased. Also the Sanfuentes of the younger branch, who was Olifa’s Minister for External Affairs, had twice journeyed to the Gran Seco﻿—an unheard-of affair﻿—and had been closeted for hours with the Gobernador, and on the second visit he had been accompanied by Señor Aribia, the Minister of Finance. New business, it appeared, was on the carpet, and for a fortnight the Gobernador did not appear at the Administration luncheons.
-There was an air of tension, too, in the province, which, like an electric current, made itself felt in more distant quarters. It affected Olifa, where there was an unwonted bustle in various departments, and high officials went about with laden brows and preoccupied eyes. It affected the foreign consulates and embassies of various South American States. It was felt in certain rooms in Washington, London, Paris, Berlin, and Rome, large rooms decorated and furnished in the deplorable style of Government offices, where behind locked doors anxious men talked far into the night. There was even a little extra stir in the dovecotes of Moscow, where a pale young man, who spoke bad French, had an interview with five others whose power was so great that even the governing caste knew them only by numbers, and thereafter a dozen insignificant-looking people crossed the Russian frontier with passports for various remote lands. It especially affected Mr. Roderick Wilbur, the American Consul in Olifa.
-
-===Chinese===
-
-这样的忠心没有可疑之处；他们已丧失叛变的能力，因为叛变意味着首倡。
-可在某些事上，他只同自己商量。有些来自欧洲和美国的信件，做了特别记号，他亲自拆看，从不叫他那班极有效率的秘书答复或归档。有些对南美各城的出访，大旱原的办公室里查无报告，虽然在另一头，各秘密官署里或许有些记录。近几个月，这类古怪的活动增加了。总督最私密密码的电讯频繁起来；他开始对本省警务、护照事务、边界每一英里的守卫，生出细致入微的兴趣。远地的警官被追问不休，行政署的特别卫队扩充了。还有小支系的桑富恩特斯——奥利法的外交部长——两度前来大旱原（前所未闻的事），同总督闭门数小时，第二次还带着财政部长阿里维亚先生。看来有新生意上了台面，总督有两个星期没有在行政署的午餐上露面。
-全省也有一股紧张的空气，像电流一样，连更远的地方都感觉得到。它波及奥利法，各部都有一阵反常的忙乱，高级官员们皱着眉、心事重重地走来走去。它波及各南美国家驻外的领事馆和使馆。它在华盛顿、伦敦、巴黎、柏林、罗马的某些屋子里也被感觉到——那些大房间，装点着政府机关那种糟糕透顶的气派，门锁着，焦虑的人一直谈到深夜。莫斯科的鸽笼里甚至也起了一点额外的骚动，一个法语蹩脚的苍白青年，同另外五个人谈了一次，那五个人的权势大到连统治阶层也只知道他们的编号，随后十几个面目不起眼的人，揣着去往各个遥远国度的护照，越过了俄国边界。它尤其波及奥利法的美国领事，罗德里克·威尔伯先生。
-
-===Original===
-
-That heavy man spent two energetic days, and a still more energetic night, which was largely occupied in burning papers. Then, leaving his office in the charge of his assistant and under the general care of Don Alejandro Gedd, he announced that he was about to take a holiday, and departed for the capital of an adjacent republic. There his holiday consisted in sitting in the office of the British Consul, and, being permitted to use his cipher, in sending, by way of the British Embassy in Washington, a series of messages which brought two of his Ministers out of bed at one in the morning.
-Yet in the midst of this activity the Gobernador must go journeying. His mission was, he said, to Europe, and in two months he would return. To Señor Rosas, the Vice-President of the Company, he committed the temporary charge. As the two sat in the big bright room on the first floor of the great Administration Headquarters, into which travellers on the top of the tramcars could stare, while the clack of typewriters around them was like the noise of frogs in a pond at night, they made an interesting contrast. Both were big men, but while the Gobernador was hard and trim and spare, the Mexican looked sallow and flabby, as if he had been meant for a fat man but was kept lean by overwork and anxiety. Nevertheless his eye was clear and healthy. There was no intimacy between the two, but there was obviously respect. For Señor Rosas had under his special charge the most difficult element in the community, the white foremen and engineers, who did not belong to the close brotherhood of the Conquistadors or the Bodyguard, and were not subject to the harsh discipline of the mine labourers. They were the nearest approach in the Gran Seco to a free society, and needed careful handling.
-Instructions were given, minute instructions, reports were referred to, diagrams consulted, calculations made, and the Mexican took many notes. Then the Gobernador pushed the papers aside, and his penetrating eyes dwelt on the other’s face. There was no cordiality between these two, only the confidence of a business partnership. They addressed each other formally, as was the custom in the Gran Seco.
-“I am not satisfied with the Police, Señor,” he said. “I have information that there is a leakage somewhere. It is certain that in recent months unlicensed persons have been inside our border.
-
-===Chinese===
-
-那位沉甸甸的人精力充沛地忙了两天，又忙了精力更充沛的一夜，大半用来烧文件。随后，他把办公室交给助手，本人托堂亚历杭德罗·格德总体照应，宣布要休个假，动身去了邻国的首都。他的休假是：坐在英国领事的办公室里，获准使用人家的密码，经驻华盛顿的英国大使馆，发出一连串电报，把他的两位部长在凌晨一点从床上拽了起来。
-可就在这一切活动中，总督还得出门远行。他的使命，他说，是去欧洲，两个月后回来。他把临时的执掌交托给公司副行政长官罗萨斯先生。两人坐在行政署总部二楼那间亮堂的大屋里——电车顶上的乘客可以盯进来的那间——四周打字机的嗒嗒声像夜里池塘的蛙鸣，两人构成一幅有趣的对照。都是大块头，可总督精悍紧扎瘦削，墨西哥人却蜡黄而松软，像天生该是个胖子，被过劳和焦虑压瘦了。然而他眼睛清亮健康。两人之间没有亲昵，却分明有敬意。因为罗萨斯先生特别掌管着这块地方最难弄的一群人：白人工头和工程师，他们既不属于征服者的紧密兄弟会，也不属于卫队，更不受矿工的严酷纪律约束。他们是全大旱原最接近自由社会的人群，需要小心摆弄。
-指示下达了，细密的指示，报告调出来了，图样查了，计算做了，墨西哥人记了满满几页。随后总督把文件推到一边，那双穿透的眼睛落在对方脸上。这两人之间没有热络，只有生意合伙人的信任。他们以正式的称呼相称，这是大旱原的规矩。
-“我对警察不满意，先生，”他说，“我有情报，某处有渗漏。近几个月里，确有无证人员进过我们的边界，这可以肯定。
-
-===Original===
-
-They may still be here. If they have gone, what have they gone to do? I have given instructions to make the mesh closer. That is not your province, I know, but as my substitute I look to you to see that the work is done.”
-The Mexican met the steady gaze of the other with an almost childlike candour. The hard lines of the jaw and cheekbones made his large ruminant eyes at once innocent and unfathomable. English was being talked, and he replied in the drawl which he had learned in the States.
-“I reckon you can trust me, Excellency, to hand over this territory to you a little bit more healthy than when you left it. I’m to expect you back in two months’ time?”
-The other smiled. “That is my official leave. I may return earlier.﻿ ﻿… I have much to do, but it may take less time than I expect. Perhaps in a month﻿ ﻿… or less﻿ ﻿…”
-“Then you’ve got to fly to Europe.”
-“Europe is for the public, Señor. My business may be done nearer home. As yet I cannot tell.”
-“Say, you’re taking precautions? You’re not going alone? You’re a lot too valuable a commodity to be touring about like an ordinary citizen. There’s heaps of folk that are keeping something for us. You got to take precautions.”
-The Gobernador frowned. “It has never been my custom, as you know, Señor. A man who goes in fear of his life is a fool﻿—he had better be dead.”
-“That’s sound as a general principle. But I guess this is a special emergency, and I can’t have you running risks. You got to take the three men you had when you last went north. You know the bunch﻿—Carreras, and Dan Judson, and Biretti. I’ll have them washed and tidied up so as to do you credit. They won’t obtrude themselves, and they’ll do as they’re bid, but they’ll be at hand in case of dirty work. If there’s any shooting, I’ll say they shoot first. You aren’t justified in taking risks, Excellency. There’s a darned lot too much depends on you. I reckon you’re too big a man and too brave a man to be afraid of having some fool say you take mighty good care of your skin.”
-The frown relaxed. “I suppose that is common sense. I will take the men with me.”
----
-In Olifa the Gobernador did not go to a hotel. He had his rooms in the great Gran Seco building in the Avenida de la Paz. He did not leave the building much﻿—at any rate by day; but he was a magnet to draw the eminent thither.
-
-===Chinese===
-
-他们可能还在。若是走了，是去干什么了？我已下令把网眼收密。那不归您管，我知道，可您代我的位子，这事情办没办，我要看您的。”
-墨西哥人以一种近乎孩子气的坦率迎住对方沉稳的目光。下顋和顋骨的硬线条，使他那双大而沉静的眼睛既天真又深不可测。两人说的是英语，他用他在合众国学来的拖腔作答。
-“我看您可以信得过我，阁下，等您回来，我把这块地方交给您时，比您离开时健康一点。您是要两个月后回来，对吧？”
-对方微笑。“那是我的公假。我可能早回。……我有许多事，但也许用不了我料想的那么多。也许一个月……或者更少……”
-“那您就得飞去欧洲了。”
-“欧洲是说给公众听的，先生。我的事也许在离家更近的地方办。眼下还说不好。”
-“我说，您采取了防范措施吧？不是一个人走吧？您这样的宝贝，可不能像个寻常公民到处跑。有一大帮人正替咱们存着东西呢。您得采取防范。”
-总督皱眉。“您知道，先生，这从来不是我的习惯。怕死的人是傻瓜——不如死了干净。”
-“作为一般原则，这话不差。可我看这是特殊的非常时期，我不能叫您冒险。您得带上上次北上时带的那三个人。您认得那几个——卡雷拉斯、丹·贾德森、比雷蒂。我会把他们洗刷干净、收拾齐整，好给您添光彩。他们不会碍眼，叫干什么干什么，可一旦有脏活，他们就在手边。真要开枪，我敢说他们先开。您没有理由冒险，阁下。太多太多的事，系在您一个人身上。我看您这样的大人物、这样的勇士，不至于怕哪个蠢货说您把自己的皮照看得太周全。”
-皱眉松开了。“我想这是常识。我带上他们。”
----
-在奥利法，总督不下旅馆。他在和平大道大旱原那座大楼里有自己的房间。他不大出楼——至少白天不出去；可他是一块磁石，把显贵们都吸了来。
-
-===Original===
-
-Señor Vicente Sanfuentes and Señor Aribia visited him there, and on two occasions the President himself, modestly on foot, and not accompanied by the tossing plumes and bright harness of the Presidential Guard. Also General Bianca, the Minister of War, who had been in a dozen of the old wars of Olifa, came to pay his respects, and with him came the departmental heads, the Chief of Staff, the Director-General of Transport, the officer commanding the Olifa district, all youngish men, who had found in Olifa a market for professional talents which were no longer valued in Europe.
-Among the callers was Colonel Lindburg, the commissioner of police of one of the provinces. He had a report to make. “Acting upon your instructions, Excellency, we have inquired into the doings of our friend Don Luis de Marzaniga. He spends his time between the country house, where he lives alone with his widowed mother, and his cattle-ranch in the Vulpas valley. In an ancient car he is at all times bumping over the roads between the two. Also he is often at Veiro, for he advises the old Don Mario about his young stock. I am satisfied that every movement of Don Luis for the past month can be amply explained.”
-“And Veiro?”
-“You yourself have seen, Excellency. Don Mario has entertained the young English baronet and his wife, and the American girl, Señorita Dasent. They were sent to him by his foolish cousin, Don Alejandro Gedd. I have had the place watched, and, except for Don Luis, no one else has visited there.”
-The Gobernador appeared to be satisfied, and, after compliments, Colonel Lindburg withdrew. But when the policeman had gone the great man opened a dispatch-box and took from it a small memoranda book. He reread in it a message which he had received from Paris a month earlier, warning him that there was reason to believe that one X﻿—﻿— (the name was obviously in code) had left Europe and was probably in Olifa. At the same time he turned up certain reports handed to him by the most trusted member of the Administration’s special police. These recorded various odd actions on the part of several members of the Mines engineering staff, on whom the Administration had chosen to keep a special eye. There seemed, said one report, to be a good deal of private meeting and talking among them, as if some agent had arrived to stir them up.
-
-===Chinese===
-
-比森特·桑富恩特斯先生和阿里维亚先生到那里拜访过他，总统本人也来过两次，谦逊地步行，没有总统卫队翻飞的翎毛和望亮的马具随行。还有陆军部长比安卡将军——奥利法十几次旧战争的参加者——也来致敬，随他同来的还有各部首脑：参谋长、运输总监、奥利法军区司令官，都是些年轻些的人，他们在奥利法找到了市场，收容他们在欧洲已不值钱的专业才干。
-来客中有林德堡上校，某省的警察总监。他有一份报告要呈。“遵照您的指示，阁下，我们查问了我们朋友堂路易斯·德·马尔萨尼加的行止。他的时间分在两处：乡下宅子，同寡母独住；和武尔帕斯河谷的牧场。他坐一辆旧车，整天在两处之间的路上颠簸。他还常去维罗，替老堂马里奥参谋幼畜的事。过去一个月堂路易斯的每一行动，我都满意，全可充分解释。”
-“那维罗呢？”
-“您亲眼见过，阁下。堂马里奥款待了那位年轻的英国从男爵夫妇，还有美国姑娘戴森特小姐。是把他俩送去的那位糊涂表亲，堂亚历杭德罗·格德送的。我让人守着那地方，除堂路易斯外，再没有别人到访。”
-总督像是满意了，寒暄之后，林德堡上校退了出去。可警察走后，伟人打开一只公文匣，取出一本小小的记事簿。他重读了一个月前从巴黎收到的一则消息，警告他说，有理由相信某 X——（名字显系密码）已离开欧洲，可能正在奥利法。同时他翻出行政署特务警察中最受信任的一员交来的几份报告。里面记着矿区工程人员中几人的种种古怪举动——行政署特意对他们盯得紧。一份报告说，他们中间似乎私会私谈得很不少，像是有个什么代理人到了，在煽动他们。
-
-===Original===
-
-A mysterious visitor had been seen, but the trail of him had been lost before he could be identified; his physical appearance had suggested Señor de Marzaniga, with whom, as a member of an ancient and intransigent Olifa family, the secret service was well acquainted. The Gobernador brooded over these notes. There was nothing of special importance in them; weekly, daily, he was in the habit of receiving similar communications; but some instinct had led him to single these out, and he had diverted the Olifa police to what had proved to be a wild-goose chase.﻿ ﻿… He was not satisfied, but he dismissed the thing from his mind. He had too many hard certainties before him to waste time on speculations.
-It was surprising during these days how much time the great man gave to the study of the press. Not the Olifa press, but that of every other South American country, and of the United States. His sitting-room was often like the reading-room in a public library, for he seemed to have an insatiable appetite for the journalism of the New World. Often he studied it in conjunction with the Olifa Ministers, and the study appeared to give them pleasure. There was at the moment an awkward situation in Mexico, and a more awkward one in connection with the little republic of Costemala, where Washington was upholding with several warships and a considerable force of marines an administration which apparently was not desired by the Costemalans. There was also trouble in the Canal Zone, where a certain State, hitherto most amenable to America’s persuasion, had displayed a sudden recalcitrancy. The American people seemed to be in a bad temper over these pinpricks, an influential Senator had made a truculent speech, various patriotic societies had held monster demonstrations, and the press was inclined to be flamboyant. There was a great deal of talk about America’s manifest destiny; responsible newspapers discoursed upon the difficulty of a high civilisation coexisting side by side with a lower, and of the duty of the imperfect democracies of the South to accept the guidance of the mature democracy of the North. The popular press waved the flag vigorously, published halftone pictures of stalwart American marines among the debased citizens of Costemala, and graphs showing how trivial was the wealth and how trumpery the armed forces of Latin America as compared with their own.
-
-===Chinese===
-
-有人见过一个神秘的来客，可不等查明身份，踪迹就断了；他的相貌叫人想起德·马尔萨尼加先生——作为古老而不妥协的奥利法世家的一员，特务机关对他知之甚详。总督对这些笔记出神。里面没有什么特别要紧的东西；每星期、每天，他惯于收到类似的通信；可某种本能叫他单单挑出了这几件，还把奥利法警察引上了一场证明是白费的追逐。……他不满意，但他把这事从心里挥开了。眼前硬邦邦的事实太多，没工夫浪费在玄想上。
-这些天里，这位伟人花在研读报纸上的时间多得惊人。不是奥利法的报纸，而是其余每一个南美国家的，还有合众国的。他的起居室常常像公共图书馆的阅览室，因为他似乎对新世界的新闻纸有不知足的胃口。他常常同奥利法的部长们一同研读，这研读看来给了他们乐趣。此刻墨西哥有一个尴尬的局面，同小共和国科斯特马拉相连的更尴尬——华盛顿正用几艘军舰和一支相当规模的陆战队，撑扶一个科斯特马拉人自己显然不想要的政府。运河区也有麻烦，某个迄今对美国劝导最为顺从的国家，忽然桀骜起来。这些针尖大的刺似乎叫美国民众大为光火，一位有势力的参议员发表了一篇好战的演说，各爱国社团举行了盛大集会，报界的口气趋于浮夸。人们大谈美国的天定命运；负责的报纸论述高文明与低文明比邻共处之难，论述南方不成熟的民主接受北方成熟民主指导的义务。通俗报纸用力挥舞旗帜，刊登美国陆战队员威武地立于科斯特马拉堕落市民中间的铜版照片，还有图表，显示同他们自己相比，拉丁美洲的财富多么微不足道，武装多么寒酸。
-
-===Original===
-
-The rest of the New World, it said, had got to learn to be democratic or take its medicine. These heroics did not go unchallenged, for on the Gobernador’s table were clippings from high-toned American weeklies, and addresses by University professors, and speeches of cross-bench public men, who, also in the name of democracy, denounced what they called a policy of imperial brigandage. The Gobernador read both sides with an approving eye. “This thing has been well managed,” he told Señor Sanfuentes. “Holloway has not disappointed me.”
-The press of the Latin South had a quieter tone, but it was notable for its curious unanimity, which extended even to the phrasing. The United States, it announced, was forsaking democracy for imperialism, the white robes of liberty for the purple of the tyrant. Very carefully and learnedly and urbanely, with many references to past history, it stated the case for the sacrosanctity of nationalities. It did not refer to the League of Nations, but professed to base its arguments on America’s past professions, and the great republican cause to which the continent was dedicated. There was an admirable good temper in its tone, and a modest but complete defiance. It could not believe that the great hearts and the wise heads of Washington would be betrayed into this dictatorial folly. The sounder elements in the United States would prevent it. It appealed from Philip drunk to Philip sober.
-The Gobernador studied the journalism of the Latin republics with special attention, and his visitors shared his satisfaction. “There is not a word wrong or a word too much,” observed Señor Aribia, who was himself a newspaper-owner. “This will make havoc among the mugwumps.”
-“What a fortunate chance,” exclaimed the Minister for External Affairs, “that the trouble with Costemala and Panama has arisen just at this moment!” His prominent eyes twinkled.
-“It is indeed a fortunate chance,” said the Gobernador gravely.
-
-===Chinese===
-
-它说，新世界的其余部分必须学会民主，不然就自讨苦吃。这些英雄气概并未无人挑战，因为总督桌上也有高雅的美国周刊的剪报，有大学教授的演说，有无党派人士的讲稿，同样以民主之名，痛斥他们所谓的帝国主义强盗政策。总督两边都带着嘉许的眼光读。“这事办得好，”他对桑富恩特斯先生说，“霍洛韦没有叫我失望。”
-拉丁南方的报界调子安静些，却以其古怪的一致著称，连措辞都一致。它宣告：合众国正在抛抛弃民主投向帝国主义，抛掉自由的素袍，换上偺主的紫衣。它极为审慎、渊博而文雅地，引着许多往史，陈说民族神圣不可侵犯的道理。它不提国联，却宣称立论于美国过去的自白，立论于这块大陆所献身的伟大共和事业。它的调子里有一种极好的心平气和，和一种谦逊而完全的挑衅。它不能相信，华盛顿那些伟大的心和智慧的头脑，会被诱入这独裁的愚行。合众国健全的力量会阻止它。它从醉酒的菲利普上诉到清醒的菲利普。
-总督以特别的专注研读拉丁诸共和国的新闻，来访者同他一起满意。“没有一个字错，没有一个字多，”阿里维亚先生评论道，他自己就是报业主。“这要在骑墙派中间搅个天翻地覆。”
-“多么幸运的巧事，”外交部长惊叹，“科斯特马拉和巴拿马的麻烦，偏偏在这个节骨眼上闹起来！”他凸出的眼睛闪着光。
-“实在是幸运的巧事。”总督郑重地说。
-
-### XI / 十一
-===Original===
-
-On the third day of the Gobernador’s stay visitors of a different type came to the building in the Avenida. Archie, in a new suit of flannels, limped up the steps, and had his card sent up to the great man. While he waited, Janet appeared, in a summer costume of pale blue linen, with a cornflower-blue hat which brought out delightfully the colour of her eyes and hair. They were admitted at once, for they had evidently come by appointment. The tall porter who conducted them to the lift looked approvingly at the lady, and the three men who were lounging in the corridor outside the Gobernador’s private room made audible and appreciative comments. The three were dressed like the ordinary Olifero clerk, but they bulged a little at the hips; their names were Carreras, a Spaniard, Biretti, an Italian, and Daniel Judson, who passed as an Australian.
-The Gobernador seemed to welcome the Roylances’ intrusion. He had many questions to ask﻿—about their impressions of the Gran Seco, about Veiro and Don Mario, what class of polo Olifa afforded in Archie’s view, the date of their return home. His manner towards them was paternal, as to two attractive children who had strayed into a dusty office.
-“The heats are beginning,” he said, “and Olifa loses its pleasant visitors. The Americans have fled, I understand﻿—the noisy young people, I mean, who were in the Gran Seco when you were there.”
-“All but one,” said Janet. “Barbara Dasent, whom you met at Veiro, is still here. The *Corinna* is back in the Old Harbour, and she will give us a lift to Panama.﻿ ﻿… Excellency, I am going to be very bold. We want you to come and dine with us one night before we go.”
-The Gobernador looked at the girl, flushed, laughing, like a child who is in doubt as to how its audacity will be taken; he looked at Archie, very cool and sunburnt; and then he looked at Janet again. He was a student of human nature, but he had never in his varied experience met such a type before. Here was beauty without egotism, one who seemed to him to look out upon life in a mood of mingled innocence, mirth, and adventure, a woman without those feminine arts which had always wearied him, but with a charm the stronger for its unconsciousness. The Gobernador did not allow himself holidays, but, like all mortals, he needed change, and Janet seemed to offer a new atmosphere.
-“I thank you, but, alas!
-
-===Chinese===
-
-总督到任的第三天，另一路客人来到了阿维尼达那座大楼。阿奇穿着一身新法兰绒衣，一瘸一拐地走上台阶，命人把名片递给那位大人物。他候着的当口，珍妮特到了，一身浅蓝亚麻夏装，一顶矢车菊蓝的帽子，把她的眼睛和头发的颜色衬得恰到好处。两人立刻被请了进去，因为显然是约好的。领他们上电梯的高个子门房赞许地看了看那位夫人，总督私人房间外走廊里闲荡的三个人则出声地啧啧称赞。三人穿着同普通奥利法文书一样，只是跨边微微鼓着；他们名叫卡雷拉斯，西班牙人，比雷蒂，意大利人，还有丹尼尔·贾德森，冒充澳大利亚人。
-总督似乎乐见罗伊兰斯夫妇闯进来。他有许多话要问——他们对大旱原的观感，维罗和堂马里奥，照阿奇的看法奥利法的马球是什么水平，他们回国的日期。他对他们的态度是父辈式的，像对两个误入灰尘扑扑的办公室的可爱孩子。
-“暑热起来了，”他说，“奥利法要失去它可爱的客人了。美国人都逃走了，我听说——我是说那伙吵闹的年轻人，你们在大旱原时他们也在。”
-“还剩一个，”珍妮特说，“芭芭拉·戴森特，您在维罗见过的，还在这里。‘科琳娜’号回了老港，愿意捎我们去巴拿马。……阁下，我要放肆一回了。走之前，我们想请您哪天晚上来同我们吃顿饭。”
-总督望着这位姑娘，红着脸，笑着，像拿不准自己的放肆会被怎样发落的孩子；又望着阿奇，一脸冷静，晒得黑黑；随后再看珍妮特。他是研究人性的，可他阅历再杂，也从没见过这样的类型。这里有一种不带自负的美，在他看来，她是以纯真、欢笑与冒险的混合心绪面对人生的，一个没有那些一向令他厌倦的女人伎俩的女人，魅力却因浑然不觉而愈加强烈。总督不许自己休假，但同所有凡人一样，他需要换换空气，而珍妮特似乎正提供了一种新的空气。
-“谢谢您，可惜——
-
-===Original===
-
-I do not go into society,” he said. “There are difficulties, you see. You are at the Hotel de la Constitutión? Well, if I dined with you at the hotel, there would be something of a scene. That is not vanity on my part, Lady Roylance, but there are so many people who wish me to do things for them or to ask me questions that I cannot safely go into public places.”
-His face showed that he wished to accept, and Janet was emboldened.
-“We quite see that. Besides, the hotel is a noisy place. What we propose is that you come and dine with us on the *Corinna*. It will be deliciously cool on the water, and only Barbara Dasent will be there. Then we can have a proper talk, and Archie and I will sit at your feet.”
-The Gobernador smiled. “Your invitation is very seductive. I think I can arrange tomorrow night. I will be on the quay at the Old Harbour at half past seven﻿—the *Corinna*, I think, lies in the outer basin.﻿ ﻿… By the way, I have to take certain precautions﻿—the Government insist on it. There are three men who always attend me﻿ ﻿…”
-“That’s all right,” said Archie. “We’ll send the big launch. I say, this is topping. I only wish you were coming on with us to Panama!”
-The three men, Carreras, Biretti, and Judson, took their duties seriously. As soon as they heard that the Gobernador was to dine on board the American yacht, they set about preparing for emergencies. They were supreme ruffians, each with a string of murders to his credit, but they were loyal to their immediate paymaster. They arranged with the Port authorities﻿—for the Gobernador’s bodyguard had considerable purchase in Olifa and often acted without consulting their master﻿—that a harbour patrol boat should be lying adjacent to the *Corinna* between the hours of seven and eleven on the following night. In response to an agreed signal it should close the yacht. They also took counsel with one of the *Corinna*’s engineers, for in their profession they left nothing to chance. This was a rough, sulky-looking fellow who spoke with a strong Glasgow accent. He must have had a past uncommon among the hands of a well-appointed yacht, for on his arrival in Olifa he had been welcomed into a life of which the authorities of that respectable capital knew little. He seemed to have ample leisure, and spent it for the most part in shadowy back streets.
-
-===Chinese===
-
-我是不进社交场的，”他说，“您知道，有难处。两位住宪法饭店？我要是在饭店同你们用晚餐，那要惹出一场戏。这不是我虚荣，罗伊兰斯夫人，实在是想求我办事、想向我提问的人太多，公开场合我去不得。”
-他的神色表明他很想应下，珍妮特胆子大了。
-“这个我们完全明白。再说饭店本来就吵。我们的意思是，请您到‘科琳娜’号上来同我们吃饭。水面上凉快极了，到场的只有芭芭拉·戴森特一个外人。到时候咱们好好谈谈，阿奇和我坐在您脚边听讲。”
-总督微笑。“您的邀请很诱人。明晚我想法子安排。七点半我在老港码头上——‘科琳娜’号，我记得，泊在外港。……对了，我得采取几项防范措施——政府坚持的。有三个随从，一向跟着我……”
-“没问题，”阿奇说，“我们派大艇去接。嘿，这可太棒了。只可惜您不能同我们一起去巴拿马！”
-那三个人，卡雷拉斯、比雷蒂和贾德森，把自己的差事看得很重。一听说总督要去美国游艇上赴宴，他们立刻着手防备万一。三人都是顶级恶棍，人人身上背着几条人命，但对眼下的雇主倒是忠心。他们同港务当局打了招呼——总督的卫队在奥利法势力不小，常常不请示主人就自行其是——约定次日晚七点到十一点，一条港口巡逻艇停在‘科琳娜’号近旁，一有约定的信号，就逼近游艇。他们还找‘科琳娜’号上的一名轮机员合计过，因为干他们这一行的，什么都不靠碰运气。那是个粗鲁阴沉的家伙，一口浓重的格拉斯哥腔。他这样的来历，在一条装备精良的游艇的船员里想必少见，因为一到奥利法，他就被迎进了一种生活，那座体面都城当局对之几乎一无所知。他闲暇似乎不少，多半消磨在阴沉沉的后街里。
-
-===Original===
-
-In small wine-shops, in rooms remote from the public eye, he drank and gambled and talked with queer customers. They were not the ordinary riffraff of the port, but some of them men of good presence and manners, with pale faces and absorbed eyes and a great gift of silence. It was a furtive company, which dispersed always one by one, and did not talk till it was certain of secrecy.
-Carreras, Biretti, and Judson had joined this group on their arrival, and the Scotsman had become their special intimate. To the others he was Señor Jorge, but Judson, who seemed to have known him before, called him Red Geordie. The massive set of his jaw and his sullen blue eyes seemed to have earned him respect, for, when he spoke, he was always listened to. There was some bond between him and the Gobernador’s three, for they told him of the approaching visit to the *Corinna* and the precautions they had taken. The consequence was that on the following morning he, too, became active. He put on his engineer’s uniform and visited the Port authorities, where he interviewed a variety of polite officials. After that he descended into the harbourside quarters, and had speech with others who were not polite. It is probable that he returned from his round of interviews a little poorer than when he started.
----
-The early tropic dusk had fallen when the Gobernador’s car deposited him at the quay of the Old Harbour, and from a taxi in his wake descended his three attendants. Archie Roylance was waiting on the steps, and conducted his guest to the trim launch, manned by two of the yacht’s hands and the sulky Scottish engineer. The three trusties bestowed themselves forward, and a look of intelligence passed between them and the engineer. Archie fussed about to make the Gobernador comfortable in the stern, and wrapped a rug round his knees to avert the evening chill from the water.
-The launch threaded its way through the shipping of the Old Harbour and came into the outer basin where the *Corinna* lay alone, except for a patrol boat a quarter of a mile off. In the dusk the waterfront was a half-moon of twinkling lights, while beyond them the Avenida de la Paz ran in a great double belt of radiance to the starry cone of the Ciudad Nueva. Against the mulberry sky a thin fluff of smoke stood out from the *Corinna*’s funnels.
-“Getting up steam, sir,” Archie observed.
-
-===Chinese===
-
-在小酒馆里，在远离人眼的屋子里，他同形迹古怪的客人喝酒、赌博、谈话。那些人不是港口上寻常的渣滓，有几个还是体面人物，脸色苍白，眼神专注，极有缄默的功夫。这是个鬼祟的团伙，散伙永远一个一个地散，不到确信无人偷听绝不开口。
-卡雷拉斯、比雷蒂和贾德森一到奥利法就入了这一伙，那苏格兰人成了他们特别的知己。旁人叫他豪尔赫先生，只有贾德森像是从前就认识他，管他叫“红乔迪”。他那副沉重的下颌和阴郁的蓝眼睛似乎替他挣得了敬意，他一开口，人人静听。他同总督那三人之间显然有某种牵连，因为他们把即将造访‘科琳娜’号的事和采取的防范都告诉了他。于是第二天上午，他也活动起来。他穿上轮机员制服，去了港务当局，会晤了一串客客气气的官员。随后他下到码头边的街区，同另一批不客气的人攀谈。这一圈跑下来，他口袋里的钱多半比出门时薄了些。
----
-热带的暮色早早点落，总督的车把他放在老港码头，他身后一辆出租车上下来他那三名随从。阿奇·罗伊兰斯在台阶上候着，把客人领上整洁的大艇，艇上除游艇的两名水手，还有那个阴沉的苏格兰轮机员。三名亲信在前舱安顿下来，同轮机员交换了一个会意的眼色。阿奇忙前忙后，把总督在艇尾安顿舒服，又拿毯子裹住他的膝盖，免得水上晚凉侵人。
-大艇在老港的船阵间穿行，进了外港，‘科琳娜’号孤另另泊在那里，四分之一英里外有一条巡逻艇。暮色里，滨水一线是半轮闪烁的灯火，灯火尽头，和平大道拖着两道辉煌的光带，直通新城那星光般的圆锥。桑葚色的天空上，‘科琳娜’号的烟囱耸起一缕薄薄的烟。
-“在升汽，先生，”阿奇说。
-
-===Original===
-
-“We’ve said goodbye to Olifa and we start in the small hours. A place always looks its jolliest when you are leaving it.”
-The dining-room of the yacht was already cool with the land breeze drifting through its open portholes. The little table, bright with linen and glass and silver, was only large enough for the party of four. The Gobernador, sitting between Janet and Barbara Dasent, was in good spirits, and looked appreciatively at the soft harmony of colours. Some sunset gleam had caught the water and the reflection of it brought a delicate glow into the room. Even Barbara’s paleness was rosy.
-They talked of many things﻿—of Europe, of politics, of books, of the future of mankind (these were some chaotic speculations of Archie, who seemed to be nervous and had the air of a lower boy breakfasting with the headmaster), of England a little, and much of America. The Gobernador was the soul of courtesy, and was accustomed to respect the prejudices of others. But Barbara was in a mood of candour about her countrymen and she occasionally forced him into a polite agreement. Something had happened to Barbara, for she talked fast and brilliantly, and her eyes had an unaccustomed vivacity.
-“We are overrun with silly women,” she said. “The United States is a woman’s country, Excellency, and we let them paint the picture which we show to the world. I do not think it is an attractive picture﻿—a mixture of shallow *schwärmerei* and comfortless luxury﻿—a life of plumbing, and dentistry, and bifocal glasses, and facial and mental uplift, and snobbery about mushroom families, and a hard, brittle sweetness stuck on with pins. No wonder you do not like us!”
-“I did not say that, Miss Dasent. I am not sure that I assent to any of your complaints, except the *schwärmerei*; and that I think is not confined to your ladies.”
-“I was making a catalogue of the details of the picture we present to the world. It is an ugly picture, and I know you hate it. So do I.﻿ ﻿… All the same it is a false picture, for we are the worst publicity agents on earth. The trouble is that we have had no second Columbus. Nobody from outside has ever discovered the true America.”
-The Gobernador dissented.
-“You are hard on yourselves. If I want acrid criticism of the United States, I pick up an American novel.
-
-===Chinese===
-
-“我们已同奥利法道过别，凌晨就开船。一个地方，离开的时候总显得最可爱。”
-游艇的餐厅敞着舷窗，陆风穿堂，已经凉快了。小桌上亚麻布、玻璃器皿和银器锃亮，刚够四人围坐。总督坐在珍妮特和芭芭拉·戴森特中间，兴致很好，赞许地看着那一室柔和的色调谐调。落日的一点余光落在水面上，映进屋来，添了一层淡淡的红晕。连芭芭拉的苍白也透出玫瑰色。
-他们什么都谈——谈欧洲，谈政治，谈书，谈人类的未来（这是阿奇几段语无伦次的宏论，他似乎很紧张，一副低年级学生陪校长吃早饭的神气），谈英国少许，谈美国极多。总督是礼貌的化身，惯于尊重别人的偏见。可芭芭拉今晚对自己同胞毫不姑息，几次逼得他客气地附和。芭芭拉像是出了什么事，她谈得又快又漂亮，眼睛里有一种不常见的光彩。
-“我们让蠢女人淹没了，”她说，“美国是个女人的国家，阁下，由着她们描出那幅拿给世人看的画。我看那画不招人喜欢——一半是浅薄的狂热，一半是无慰藉的奢侈——一种水管、镶牙、双光眼镜、面部与精神拉皮、暴发户势利眼的生活，还有一种用别针别上去的又硬又脆的甜。难怪您不喜欢我们！”
-“我没这样说，戴森特小姐。您的控诉我一条也不敢附和，除了那狂热；而且我想那也并非贵国女士所独有。”
-“我是在开一张清单，开我们拿给世人看的那幅画的细部。那是幅丑画，我知道您厌恶它。我也厌恶。……可它又是一幅失真的画，因为我们是天底下最蹩脚的宣传员。毛病出在我们一直没有第二个哥伦布。从外面来的那个人，还从没发现过真正的美国。”
-总督不同意。
-“你们对自己太苛刻。我要听刻毒的美国批评，捡起一本美国小说就是。
-
-===Original===
-
-Or I take the saying of one of your own Presidents that the modern American millionaire has usually a daughter who is a foreign princess and a son who is in a lunatic asylum. I do not take that sort of thing at its face value. You are a great people which has not yet found itself.”
-“You do not like us.”
-“As a student of humanity I am deeply interested in you.”
-“You are tolerant, because you do not like America. I am intolerant because I love it.”
-The Gobernador raised his glass and bowed. “A very honourable confession of faith. If all her daughters were like you, Miss Dasent, it would be right that America should remain a woman’s country.”
-The talk drifted to lighter matters﻿—to music which Barbara and the Gobernador discussed with a technical profundity appalling to Archie; to a German novel which had set the world talking; to European personalities in art and politics. Presently they left the dining-room, and ascended to a shelter on the upper deck from which the harbour was seen like a gulf of blackness rimmed by fiery particles. The Gobernador, who noticed everything, observed that the patrol boat was no longer there and that the *Corinna* swam alone in an inky solitude. He saw no signs of his bodyguard; no doubt, he decided, they were ensconced in the shadows beyond, where the lifeboats swung from their davits.
-But the three trusties were not there. They had spent a turbulent evening, and were now in a less comfortable state than their master. They had insisted on having their meal in close proximity to the dining-room, and the surly Scotch engineer had shared it with them. Between them these convivial souls had consumed a good deal of liquor, which appeared to go rapidly to the heads of the visitors. The engineer had then proposed an adjournment to his own quarters for further refreshment, and had shepherded them down a narrow alleyway, he himself going last. There was a heavy iron door, and as each of the three passed through it, on the other side he was caught round the middle by powerful arms which prevented him getting at his hip-pocket. Other hands swiftly gagged him, and still others removed his gun. The thing was done in almost complete silence. Only one of the three managed to put up a fight, and he was promptly laid low by a terrific uppercut from a seaman who had once been known as Battling Hubby, the pride of Jersey City.
-
-===Chinese===
-
-再不就引你们自己一位总统的话：现代美国百万富翁，通常有一个当外国公主的女儿，和一个关疯人院的儿子。这类话我不照单全收。你们是一个还没找到自己的伟大民族。”
-“您不喜欢我们。”
-“作为人性的研究者，我对你们深感兴趣。”
-“您这是宽容，因为您不喜欢美国。我不宽容，因为我爱它。”
-总督举杯欠身。“一条极可敬的信仰告白。要是美国的女儿都像您，戴森特小姐，美国做一个女人的国家，倒也是理直气壮。”
-话头转到了轻快的事情上——音乐，芭芭拉同总督谈得精深到令阿奇胆寒；一部闹得全世界议论的德国小说；欧洲艺术界政界的名流。随后他们离了餐厅，上了顶层甲板的一处凉棚，从那儿望出去，海港像一湾镶着火粒的黑水。总督什么都留意到，他发现巡逻艇已不在了，‘科琳娜’号独自浮在墨黑的单调里。他看不见卫队的影子；他断定，他们一定藏在前面那片吊着救生艇的阴影里。
-可那三名亲信并不在那里。他们过了一晚上折腾的夜晚，此刻的处境还不如主人舒服。他们坚持要在紧挨餐厅的地方用饭，那阴沉的苏格兰轮机员奉陪了。这一伙好客之徒灌下去不少酒，酒劲上客人的头似乎快得很。随后轮机员提议挪到他自己的舱里再乐一乐，把三人引进一条窄甬道，自己殿后。有一扇沉重的铁门，三人摸个过去，门那边就有两条铁臂拦腰抱住，叫他够不着跨上的枪袋。别的手飞快堵嘴，另一些手下了枪。全程几乎悄无声息。三人里只有一个来得及还了手，随即被一记漂亮的上勾拳撩倒，出拳的水手从前有个绰号“拳王”哈比，泽西城之光。
-
-===Original===
-
-In something under three minutes the three heroes were gagged and trussed, and reposing, in a somewhat unreposeful state of mind, on a pile of awnings.
-“That’s a tidy bit of work, Geordie,” the pugilistic seaman observed to the morose engineer, and the answer was, “I’ve seen waur.”
-Then the engineer did a curious thing. He went aft, and with a lantern signalled to the patrol boat which lay a quarter of a mile off. The signal was observed, and presently the boat moved quietly away, leaving the *Corinna* solitary in the outer basin.
-Coffee was served to the party on the upper deck, and the guest filled his ancient briar. The steward, as he left, gave a message to Archie: “Hamilton’s compliments, sir, and the men has finished the job forward”﻿—at which Archie nodded. He was sitting in an alcove, with a small electric bell behind his arm. The Gobernador sat in a wicker chair, with a lamp on his left side, so that, by the configuration of the deck, his splendid head was silhouetted against the opaque velvet of the harbour waters. Janet and Barbara on lower chairs were sitting literally at his feet.
-The guest seemed to have fallen under the spell of the night which was drawing round them as close as a mantle. The shore lights did not speak of human habitation; rather they seemed as remote as a star, an extension of the infinite stellar system which faintly patterned the darkness. The stillness, the brooding canopy of the night, silenced the others, but with the Gobernador it acted as a stimulus to talk. He seemed to sit above them like an impersonal mind, his profile growing clearer as the light went out of the background of the sea.
-“You are a soldier?” he asked Archie.
-“I was. Keen, but undistinguished. The Air Force wasn’t a place for high strategy. But I’ve always lived among soldiers and heard their chat.”
-“It has been a great profession, but it is closed now, Sir Archibald. Science has reduced war to an everlasting stalemate. It was always on the edge of stalemate. Consider how few moves any general had to his hand. He could break a line or he could outflank it, and he could do either only by superior force or by surprise. But science has now created a norm of weapon and munitionment, which is substantially the same for all armies. It has eliminated the human factor of superiority both in general and troops.
-
-===Chinese===
-
-前后不到三分钟，三位好汉就被堵了嘴捆了结实，摸在一堆天篷上，心里可一点都不安生。
-“活儿干得利索，乔迪。”那位拳师水手对阴沉的轮机员说。回答是：“我见过更糟的。”
-随后轮机员干了件古怪的事。他到船尾，用灯朝四分之一英里外的巡逻艇打信号。信号被收下了，巡逻艇悄悄挪开，把外港留给了孤另另的‘科琳娜’号。
-咖啡送到顶层甲板上来，客人装满他那支老石楠木烟斗。侍者退下时给阿奇带了句话：“汉密尔顿先生向您致意，先生，前头的活计已经办完了。”阿奇点点头。他坐在一处凹座里，臂肘后藏着一枚小电铃。总督坐在藤椅里，左边一盏灯，借着甲板的形势，他那颗气派的头颅正衬在港水不透明的丝绒底上。珍妮特和芭芭拉坐在矮椅上，当真坐在他脚边。
-客人像是落进了夜色的魔力，夜像一件斗篷把众人越裹越紧。岸上的灯火不说人间烟火，倒像一颗星那样遥远，是缀着暗夜的无限星系的延伸。这份静谧，这低垂的夜的穹隆，叫旁人都不作声了，对总督却像一剂谈话的兴奋剂。他高坐在他们上首，像个非人格的心智，海面背景的光越暗，他的侧影越清楚。
-“您是军人？”他问阿奇。
-“当过。热心，但不出众。空军那地方用不上大战略。可我一直生活在军人中间，听惯了他们的闲谈。”
-“那曾是一门伟大的职业，如今关门了，阿奇博尔德爵士。科学已把战争化成永久的僵局。它本来就一直在僵局的边上。想想看，任何将军手里的招数何其少。他要么突破防线，要么迂回侧翼，而两者都得靠优势兵力或出其不意。可科学如今造出了武器与军械的常态，各支军队实质上不相上下。它把人与部队的优越这一人的因素都除掉了。
-
-===Original===
-
-It has established, too, a norm of intelligence which makes surprise impossible. Therefore there is no room today for a military Napoleon. The Napoleon of the future must win by other methods than war. Do you agree?”
-“No,” said Archie; “I respectfully disagree. I can’t argue properly, but I know what I think. First, I don’t believe you can ever get rid of the human factor. Science has to be applied by mortal men, and the efficiency of its application will depend upon those who use it. You can never create what you call a norm either of character or of brains. Second, I agree that the old rules of war are a back number. A modern army can conquer savages, but in the old style of warfare it can’t conquer another modern army. But I believe that one modern nation can still conquer another. You need a wider definition of war, sir. It’s far more than marching and countermarching, and frontal and flank attacks, and number of men and weight of guns and speed of transport. It’s the effort of one people to smash the morale of another, and there are a thousand ways of doing that.”
-“I assent. But not in the field.”
-“Yes, in the field. We’ve been frozen into convention for two thousand years. The autumn of 1918 saw the end of that regime. Now mankind is going to discover new ways of exercising superiority﻿—in the field, but not by the old field tactics. Conquest is always a spiritual conquest, and means will be found for making spirit act directly on spirit.”
-“You are quoting. Whom?” The voice from above had a sudden interest.
-“A friend of mine who thinks a lot about these things. You wouldn’t know him.”
-“I differ from him absolutely. You are still clinging to the old notion of something incalculable and mystic which can defeat reason. You are wrong, for reason is the only power. Every day we are rationalising life, and what we cannot rationalise we can isolate and nullify. You young people are relics of the Middle Ages.”
-“But so is human nature.” It was Barbara who spoke.
-“Do not misunderstand me. We allow for the spasmodic impulses of human nature. But we analyse them and evaluate them, and by understanding them we can use them. Liberty, for example. That ancient instinct can be worked out to four places of decimals, and can consequently be used by reason.
-
-===Chinese===
-
-它还立起了情报的常态，叫奇袭无从谈起。所以今天再没有军事拿破仑的余地。未来的拿破仑必须用战争以外的手段取胜。您同意么？”
-“不，”阿奇说，“恕我不能同意。正经的道理我讲不来，可我知道自己怎么想。第一，我不信人的因素真能除掉。科学得由凡人来运用，运用的效力取决于用它的人。您所谓的常态，无论品格的还是头脑的，永远造不出来。第二，我同意，战争的老规矩过时了。现代军队征服得了野蛮人，可照老式打法，征服不了另一支现代军队。但我相信，一个现代民族仍能征服另一个现代民族。您得给战争下一个更宽的定义，先生。它远不止行军与迂回、正面与侧翼、兵员数目、炮火分量和运输速度。它是一个民族打垮另一个民族士气的努力，而做到这一点的路子有一千条。”
-“我同意。但不在战场上。”
-“就在战场上。两千年来我们被惯例冻住了。1918年秋天，那个体制寿终正寝。如今人类会发现施展优越性的新路子——在战场上，但不是靠老的战场战术。征服从来都是精神的征服，而且人们会找到办法，让精神直接作用于精神。”
-“您在引用。引用谁？”头顶的声音忽然来了兴致。
-“我的一位朋友，他对这些事想得很多。您不会认识他。”
-“我同他绝对相反。您还死抱住那个老观念，以为有某种不可测度的、神秘的东西能打败理性。您错了，因为理性是唯一的力。我们每天都在把生活理性化，理性化不了的，我们也能把它隔离掉、作废掉。你们这些年轻人，是中世纪的遗物。”
-“可人性也是。”说话的是芭芭拉。
-“别误会我。人性的一阵阵冲动，我们是容许的。但我们分析它、评估它，理解了它，就能利用它。比如自由。那种古老的直觉，可以算到小数点后四位，因而也就能被理性所用。难道人类的智慧该乖乖听命于、受挫于人类同畜类共享的那些盲目反应么？”
-
-===Original===
-
-Is the human intelligence to submit docilely to be governed and thwarted by blind reactions which mankind shares with the brutes?”
-“You are very clever, Excellency, but I think that there is always an unknown *x* which will defeat you. You are too clever, for you would make science and reason rule over a dimension to which they don’t apply. Humility may be more scientific than arrogance.”
-The guest laughed pleasantly. “I think you also are quoting. Whom, may I ask?”
-“A friend. Sir Archie’s friend.”
-Had anyone been observing Archie closely, he would have noticed that he had looked at his watch, and then made a movement towards the electric button behind his elbow. The act seemed to afford him some satisfaction, for he gave a sigh of relief and lit a cigarette.
-The Gobernador had turned to catch Barbara’s reply.
-“I should like to meet your friend,” he said, and then suddenly he flung his head back and listened. The throb of the propeller was felt through the vessel, and the ear caught the swish of moving water.
-“You will soon have that pleasure,” said Barbara, “for we are taking you to him.”
-In an instant the guest was on his feet. “What nonsense is this?” he asked sharply. His tall figure towered menacingly above the others, who remained seated in their chairs.
-“It is all right, sir,” said Archie. A change had come over the young man, for the diffidence, the lower-boy shyness, which had been noticeable all the evening, had gone. Now he seemed to be at his ease and to be enjoying himself. “I know it is a bit of a liberty, and we apologise and all that sort of thing, but it had to be done. You see, we greatly admire you and we want you to be our leader.﻿ ﻿… It is no use shouting for your bodyguard. I’m afraid we had to handle them a little roughly, and at this moment they are trussed up and adrift in a boat. The tide’s all right and they’ll be picked up tomorrow morning in the harbour.﻿ ﻿… Please don’t do anything rash, sir. Our men are all about, and they carry guns. You see, we really mean business.”
-The Gobernador had his face averted so the other three could not see his change of mood. But a change there was, for he flung himself down in his chair and refilled his pipe.
-“I’m a busy man,” he said, “and you are doing more harm than you can realise. Also I am afraid you are making serious trouble for yourselves. But I suppose I must submit to this prank.
-
-===Chinese===
-
-“您非常聪明，阁下，可我想总有一个未知的x会打败您。您太聪明了，因为您要让科学与理性去统治一个它们管不着的维度。谦卑也许比傲慢更科学。”
-客人愉快地笑了。“我想您也在引用。恕我冒昧，引用谁？”
-“一位朋友。阿奇爵士的朋友。”
-若有人细看阿奇，会注意到他看了一眼表，随后朝肘后的电钮动了动手指。这个动作似乎让他很满意，因为他松了口气，点上一支烟。
-总督正转过来听芭芭拉的答话。
-“我很想见见您那位朋友，”他说，随即忽然仰头倾听。螺旋桨的震颤顺着船身传来，耳朵听得见划水的声音。
-“您很快就会有这个乐趣，”芭芭拉说，“因为我们正带您去见他。”
-一瞬间客人站了起来。“这是什么胡闹？”他厉声问。他高大的身影带着威压耸立在仍旧坐在椅子里的众人上方。
-“没事的，先生，”阿奇说。这年轻人变了样，一晚上显眼的那种怯生生的学童羞涩不见了。此刻他从容自在，还颇为自得。“我知道这有点唐突，我们道歉，诸如此类的话都不缺，可这事非做不可。您瞧，我们非常钦佩您，我们想请您做我们的领袖。……喊卫队没有用。恐怕我们对他们稍稍动了点粗，这会儿正捆着扔在一条小船上漂着呢。潮流没问题，明早就会在港里被人捞起。……请别做鲁莽的事，先生。我们的人到处都是，都带着枪。您瞧，我们是动真格的。”
-总督把脸偏过去，另外三人看不见他神色的变化。变化确乎有，因为他一屁股坐回椅子里，重新装上烟斗。
-“我是个忙人，”他说，“你们闯的祸比你们知道的大。而且恐怕你们也在给自己惹大麻烦。不过这场恶作剧，我想我只好听凭摆布了。
-
-===Original===
-
-I was right when I said you were still in the Middle Ages. You are a set of melodramatic children.﻿ ﻿… I hope you don’t mean it to last long. By the way, where are you taking me?”
-Janet clapped her hands. “I have won my bet. I knew you would take it well. I told you when we asked you to dinner that we were going to sit at your feet. That is true, you know. We want you to lead us.”
-“We are going to help you to discover America,” said Barbara. “You will be our new Columbus.”
-“You will meet the friend,” said Archie, “whom Miss Dasent and I have been quoting.”
-“Perhaps you will now tell me his name,” said the Gobernador.
-“We call him Sandy,” Archie said casually. “His name used to be Arbuthnot. Now it’s Clanroyden.”
-The recovered urbanity of the Gobernador was suddenly broken. A cry escaped him, and he turned his face away to the racing seas, but not before Janet had seen his brows knit in a mood so dark that she unconsciously reached for Archie’s hand.
-
-===Chinese===
-
-我说你们还处在中世纪，没有说错。你们是一帮闹戏文的孩子。……我希望你们不打算拖得太久。对了，你们这是把我带到哪儿去？”
-珍妮特拍起手来。“我赌赢了。我就知道您会想得开。请您吃饭时我说过，我们要坐在您脚边听讲。这是真话，您知道。我们要您领着我们。”
-“我们要帮您发现美国，”芭芭拉说，“您就做我们的新哥伦布。”
-“您会见到那位朋友，”阿奇说，“我和戴森特小姐一路引用的那位。”
-“现在也许可以告诉我他的名字了。”总督说。
-“我们叫他桑迪，”阿奇随口说，“他从前姓阿巴思诺特。现在是克兰罗伊登。”
-总督方才恢复的从容忽然碎了。他失声叫了一下，把脸转向飞驰的海水，但已来不及，珍妮特看见他双眉拧紧，神色阴沉得可怕，她不由自主地伸手去抓阿奇的手。
-
-### XII / 十二
-===Original===
-
-When the *Corinna* was beginning to move out of the dusky harbour of Olifa, a wireless message was sent from it to an address in the Gran Seco. That message consisted of two words: Francis First. There had been various schemes agreed upon for the handling of the Gobernador, and the numeral was intended to signify the one which had been adopted. By a happy chance, the first and simplest had succeeded.
-The receipt of this brief message was like a spark to powder. The events of the next few days in the Gran Seco cannot be told in orderly history. They had the speed and apparent inconsequence of moving pictures, and can only be set forth as flashes of light in a fog of confusion.
----
-At the Universum Mine the manager woke as usual, breakfasted on his veranda, read his mail, and was a little surprised that certain telephone calls, which he had expected, had not come through from Headquarters. He was about to ring for his secretary and bid him call up the Gran Seco city, when the chief engineer, a Texan named Varnay, appeared on the scene and accepted a cup of coffee and a cigar. The manager was a newcomer who had been specially chosen by the Gobernador, a highly efficient machine whose pragmatic soul dwelt mainly in graphs and statistics. The Texan was a lean, lanky, hollow-eyed man, whose ordinary costume was dirty duck trousers and shirtsleeves. Today he wore breeches and boots and a drill jacket, and in his belt was an ostentatious revolver. The manager opened his eyes at this magnificence and waited for Varnay to speak. He was itching to get at his secretary and start the day’s routine.
-The Texan was in no hurry. He poured himself out a cup of coffee with extreme deliberation, lit his cigar, and blew smoke-rings.
-“The new draft will be in by midday,” said the manager. It was the day in the month when a batch of fresh labour arrived, and what Peters had called the “returned empties” began their melancholy journey to the pueblas.
-“Yep,” said the Texan. “The outgoing batch went last night, and the new outfit arrived an hour ago.”
-The manager jumped to his feet. “Who altered the schedule?” he cried angrily. “Who the hell has been monkeying with my plans? I’ve had the schedule fixed this last month, and the Universum Mine has got to be run according to it. I’ll flay the man that stuck his clumsy hoof into it.”
-
-===Chinese===
-
-“科琳娜”号正驶出奥利法昏暗的港口时，船上发了一封无线电报，给大旱原的一个地址。电文只有两个字：弗朗西斯第一。处置总督的方案议定过好几套，这个数字表明采用的是哪一套。天幸第一套、也是最简单的一套，成功了。
-这封短讯像火星落进火药。此后几天大旱原的事变，无法用井然的历史来讲述。它们有电影的速度和表面的不相干，只能当作迷雾中的一道道闪光来记。
----
-宇宙矿的经理照常醒来，在游廊上用了早餐，读了信件，只略觉奇怪：他等待的几个电话，总部没有打来。他正要摇铃叫秘书去接大旱原城，总工程师——一个叫瓦尔奈的得克萨斯人——上了游廊，接了一杯咖啡和一支雪茄。经理是新来者，总督亲自拣选的，一部高效能的机器，那讲求实际的灵魂主要住在图表和统计数字里。得克萨斯人瘦长，眼睛凹陷，平日的行头是脏帆布裤和衬衫袖子。今天他穿了马裤、马靴和斜纹布外衣，腰带上炫耀似的插着一支左轮。经理对这派头睁大了眼，等瓦尔奈开口。他正急着找秘书，开始一天的例行公事。
-得克萨斯人不急。他极从容地给自己倒了一杯咖啡，点上雪茄，吐着烟圈。
-“新一批劳工正午到。”经理说。今天是每月一批新劳力到达的日子，彼得斯所谓的“回空酒瓶”们，将开始他们回普韦布洛的凄惶旅程。
-“是呢，”得克萨斯人说，“走的那批昨夜走了，新的一伙一个钟头前到了。”
-经理跳了起来。“谁改了班次表？”他怒喝，“是哪个混蛋动了老子的计划？这班次表我定了整整一个月，宇宙矿就得照它办。谁把他那只笨蹄子伸进来，我剥了他的皮。”
-
-===Original===
-
-He was about to cross the veranda to the bell which would have brought his secretary when the quiet drawl of the other detained him. The Texan had stuck out his long legs, and was regarding with abstracted eyes a butterfly which had perched on his coffee-cup.
-“Sit down, mister,” he said. “Things have been happening this morning in this outfit, and I got to put you wise about them. The Universum is closed down till further notice.”
-“By whose order?” the manager barked.
-“By the Gobernador’s.”
-The manager cursed with vehemence and point. He was the boss, and any instructions from Headquarters came through him. What misbegotten son of a yellow dog had dared to usurp his authority? If this was a holdup﻿—
-“Say, this love-talk don’t cut no ice,” said the Texan without heat. “You haven’t been let in on this scheme, because you’re a newcomer and wouldn’t have got the hang of it. Say, listen. Things have been going crooked in this little old country, and his Excellency is going to straighten them out. Those dagos in Olifa are giving us a dirty deal, and we reckon it’s time a white man took charge. It ain’t sense. We’re using up these poor goldarned Indians and chucking them aside like old boots. That’s bad business, mister, and the pueblas won’t stand for it.”
-“You fool! What can the Indians do?”
-“You’d be surprised,” said Varnay gently. “But it ain’t the Indians only. There’s the Police, and there’s all of us white men who think the time has come for a cleanup.”
-“Man, that’s rebellion,” the manager cried, his orderly soul shocked to its roots.
-“Why, yes. I guess it’s rebellion. But you’ve no cause to get scared, for we’re not rebelling against the boss. It’s our boss rebelling against Olifa.”
-“You’re a liar. Headquarters would never be such God-forgotten idiots. They’re business men and know where their profit lies.”
-“I don’t say there mayn’t be some pikers at Headquarters and a bit of trouble, but I reckon that his Excellency Señor Castor is a mighty clever man, and it’s him we follow. Why, the vaqueros are all wearing medals with his face on them, and they look up to him as a God Almighty.”
-The shaken manager at last turned to the telephone. But there was no answer from Headquarters and the bell failed to bring his secretary.
-“The lines were cut last night,” said Varnay, “after our orders came through.﻿ ﻿… But see here, mister. We want to treat you on the square.
-
-===Chinese===
-
-他正要穿过游廊去摇铃唤秘书，对方那安静的拖腔又把他拉住了。得克萨斯人伸直了长腿，正出神地端详落在咖啡杯上的一只蝴蝶。
-“坐下吧，先生，”他说，“今天早上这摊子事出了不少，我得让你明白明白。宇宙矿无限期停工。”
-“谁的命令？”经理吼道。
-“总督的。”
-经理骂得又凶又到点子。他才是老板，总部任何指令都得经他传达。是哪条杂种的狗崽子，敢篡他的权？若这是打劫——
-“我说，这套甜话顶不了事，”得克萨斯人不温不火地说，“没有让你进这个局，因为你是新来的，摸不着门道。你听着。这个老国度里事情一直不正，总督阁下要把它们扳正。奥利法那帮南欧佬在给我们穿小鞋，我们看，该白人出来当家了。这没道理。我们把可怜的印第安人榨干，像旧靴子一样扔掉。这是坏买卖，先生，普韦布洛不会再忍了。”
-“你这蠢货！印第安人能干什么？”
-“你会吃一惊的。”瓦尔奈温和地说，“可不光是印第安人。还有警察，还有我们全体认为该清理门户的白人。”
-“老兄，那是叛乱。”经理喊道，他那秩序井然的灵魂被连根震撼了。
-“呢，是。我看是叛乱。可你不必害怕，因为我们不是反老板。是咱们的老板，反奥利法。”
-“你撒谎。总部绝不会昏到那步。他们是生意人，知道利润在哪儿。”
-“我不敢说总部没有几个缩头货，也不闹点麻烦，可我看卡斯特总督阁下是顶精明的人，我们跟的是他。喏，牧工们个个戴着铸他脸的像章，把他当万能上帝敬着呢。”
-动摇了的经理终于转向电话。可总部没有应答，铃也叫不来他的秘书。
-“线路昨夜断了，”瓦尔奈说，“我们的命令到了之后。……不过你听着，先生。我们想对你光明正大。
-
-===Original===
-
-You’ve not been let in on this deal, and you’ve no cause to mix yourself up in it if you don’t want to. We’re going to town presently, but there’s no reason why you shouldn’t get on ahead and judge things for yourself. There’s an automobile at your disposal whenever you like to start.”
-The manager took the hint, and departed with a box full of confidential papers and the balances left in the pay-chest. He was loyal to his employers, but it remained for him to find out who these employers were.
-At the Alhuema Mine things went with equal smoothness, for the manager there was in the plot. But at the San Tomé there was some unpleasantness and for an hour or two a difficult situation. The San Tomé manager had only just come, having been before in the Administration at Headquarters. He was a young American from Montana, who had had experience of copper-mining in half a dozen quarters of the globe, and had earned a reputation as a go-getter and a firm handler of coloured human material. He was set on making good, for there was a girl waiting for him at home, and he had the contempt of the youth of his country, scientifically trained and furiously ambitious, for all things which cannot be set out in graphs and figures. Also, having just come from the city and having heard for months the intimate talk of Headquarters, he was not easy to bluff.
-The situation was complicated by the fact that the white technical staff of the mine were not unanimous. Three of the engineers had refused to join in the plot, and had only refrained from prematurely exposing it on being assured that the thing had failed and had been abandoned. Moreover, when the ringleader, a Scotsman called Melville, received the message which was to fire the train, it was found impossible to cut the telephone line to Headquarters. The outgoing draft of labour was too slow in starting, and the incoming draft, which was to give the rebels their armed force, was unaccountably delayed. The night was spent anxiously by Melville and his colleagues in a vain attempt to get into touch with Peters and the police. But Peters had his own troubles, for his squadron also had its doubtful elements. Headquarters had taken alarm and had just drafted into it some of the more desperate characters in the Mines guard.
-
-===Chinese===
-
-你没有进这桩买卖，你也不必非搅进来不可，如果你不愿意。我们这就进城，但你完全可以先走一步，自己去判断。有一辆汽车听你用，什么时候走都行。”
-经理听懂了暗示，带着一箱密件和发饷箱里的余款走了。他对东家是忠的，只是有待查明：如今这些东家究竟是谁。
-阿尔韦马矿进行得同样顺当，因为那里的经理就是同谋。可圣托梅出了些不愉快，有那么一两个钟头，局面很僵。圣托梅的经理才来不久，先前在总部行政署任职。他是个蒙大拿来的美国青年，在地球上五六个角落采过铜，赢得过“闯将”和驾驭有色人等的好手的名声。他一心要干出名堂，因为家里有位姑娘在等他；他又怀着他那一代人——受过科学训练、野心勃勃——的傲气，看不起一切不能摆进图表和数字里的东西。而且，他刚从城里来，几个月来听惯了总署的贴心话，不是轻易唬得住的。
-局面又因矿上白人技术人员的不齐而复杂化。三名工程师拒绝入伙，只因得到保证说事已败露、业已作罢，才没有提前捯出去。更有甚者，当主谋——一个叫梅尔维尔的苏格兰人——收到点火的信号时，通往总部的电话线却怎么也切不断。外送的那批劳力动身太慢，预定给义军充当武装的那批新到劳力又莫名其妙地延误了。梅尔维尔和同伙提心吊胆地过了一夜，徒劳地想同彼得斯和警察接上头。可彼得斯有他自己的难处，他的骑兵中队里也有靠不住的分子。总部已生警觉，刚往里面补充了矿区卫队几个最亡命的角色。
-
-===Original===
-
-The consequence was that there was shooting, and at daybreak, when Peters had his force ready for the road, two dead men and three trussed-up prisoners were left behind.
-Early in the morning, when Melville played his hand, the young manager was beforehand with him. The manifesto of the malcontents infuriated him, and their use of Castor’s name did not convince, for he rang up Headquarters and thereby precipitated trouble in the city two hours before it was due. Believing that he had to deal with a piece of common brigandage, and having been promised immediate reinforcements, he resolved to hold the fort. He had the three malcontent engineers, his staff of Olifero clerks, his half-caste servants, and his own stout heart. He put his house into a state of defence, and he had one conspicuous asset, for in the same building was the magazine of explosives, and, with such perilous stuff about, his assailants must go circumspectly.
-About 10 a.m. Peters arrived with his police. The manager took them for his reinforcements, and Peters might have entered his house and taken peaceful possession, but for the fact that his greeting by Melville was observed from an upper window. A parley was attempted, and Peters and the manager sat opposite each other in chairs on the veranda, each with a revolver on his knee. The policeman was no diplomatist. His temper had been soured by his difficulties in the night watches, and he talked to the manager like a sergeant to a recruit, and was met by a stiff defiance. Did he imagine that a rising of Indians and a few mutinous police would worry the Gran Seco, much less the republic of Olifa with its potent army? The thing was moonshine. That the Gobernador was a party to it was an impudent lie. The manager knew the mind of the Administration better than any bush policeman. He would hold the place till succour arrived, and if there was any attempt to rush his defences, they would all go to glory﻿—and he nodded towards the magazine. Peters retired discomfited, for he read in the stiff chin and the frosty eyes that this man would be as good as his word.
-The impasse continued till noon, while Peters and Melville consulted anxiously, for this delay was dislocating the whole programme.
-
-===Chinese===
-
-结果开了枪。破晓时分，彼得斯把队伍拉上大路时，身后留下两具尸体和三个捆起的俘虏。
-清早，梅尔维尔出牌时，年轻的经理抢在了他前头。不满者的宣言激怒了他，他们抬出卡斯特的名字也说服不了他，因为他摇通了总部，反倒提前两个钟头促成了城里的乱子。他自认对付的是一场寻常的匪劫，又得了即刻增援的许诺，便决意固守。他手上有三名不满的工程师、他那一班奥利法文书、他的混血仆役，和他自己一颗壮胆。他把住宅布置成防御状态，还有一项显眼的本钱：同一座建筑里就是炸药库，有这样危险的家当在侧，来犯者不得不处处小心。
-上午十点来钟，彼得斯带着警察到了。经理把他们当成了自己的援军，彼得斯本来满可以进他的宅子和平接收，坏在梅尔维尔同他打招呼的一幕，被楼上窗口望见了。双方试着谈判，彼得斯和经理在游廊上对坐，膝上各搆一支左轮。警察不是外交家。夜里的难处窝了一肚子火，他拿腔拿调教训经理，像军士教训新兵，换来的是硬邦邦的抗拒。他当真以为，一场印第安人的起事加上几个喌变的警察，就撼得动大旱原？更别说拥有强大军队的奥利法共和国了？痴人说梦。说总督参与其中，是无耻的谎言。经理对行政署心思的了解，比哪个乡警都深。他要守到援兵到来，谁要硬冲他的防务，就大家一起去见上帝——说着朝炸药库那边点了点头。彼得斯悻悻而退，他从那绷紧的下巴和冷霜似的眼睛里读出，这人说到做到。
-僵局一直拖到正午，彼得斯和梅尔维尔焦急计议，因为这一耽搁，全盘的日程都乱了套。
-
-===Original===
-
-Then at long last the incoming Indian draft arrived, and with it a young man, the Olifero called Carlos Rivero, who had chaperoned Janet and Archie on their journey to the Gran Seco. When he heard of the trouble he proposed to interview the manager a second time, and under a flag of truce the two sat again on the veranda. But Rivero had no revolver on his knee.
-What he said can only be guessed. But as an Olifero of an ancient stock he must have spoken with an authority denied to Peters. It is probable that he told the manager quite frankly certain things of which Peters had no knowledge. At any rate, he seems to have impressed him, and to have shaken his obstinacy. But the faithful servant demanded proof. If he were to act without superior instruction, he must be convinced that he yielded to the strongest of all arguments.
-“Right,” said Rivero. “You shall have your proof, Señor. You are familiar with the sight of an incoming draft﻿—sullen, wolfish men herded by the police? Come and see what I have brought you. You have my word of honour that, if you are not convinced, you can return to this place to continue your defiance. More, Señor Melville shall be brought here and remain as a hostage.”
-The manager accompanied Rivero to the compound behind the Mines buildings which was reserved for the Indian labourers. And this is what he saw. A compact body of five hundred men, mounted on small wiry horses and each carrying a rifle at his saddlebow. These lithe figures were very unlike the weary, hopeless automata that had been accustomed to stumble into the compound. They held themselves erect, and, if their faces were sullen, it was the sullenness of a grim purpose. There were white officers and sergeants among them in the uniform of the Police, but the impressiveness of the spectacle was not in them, but in the solid, disciplined ranks of fighting men sprung out of an older age.
-“These,” said Rivero, “are the labourers whom the Gobernador is now calling to his side.”
-The manager stared, rubbed his eyes, and laughed.
-“I reckon the game’s with you,” he said at last. “I climb down. This is sure a business proposition.”
----
-The daily meeting of the heads of departments was held as usual in the Administration Headquarters at ten o’clock, with the Vice-President, the Mexican Rosas, in the chair.
-
-===Chinese===
-
-最后，新到的印第安劳力终于到了，随行的还有一位年轻人——那位护送珍妮特和阿奇来大旱原的奥利法人，卡洛斯·里维罗。他听说了麻烦，提议再同经理谈一次，两人打着白旗，再次在游廊上对坐。可里维罗膝上没有左轮。
-他说了什么，只能猜测。但作为古老世家的奥利法人，他说话自有一种彼得斯没有的分量。多半他把某些连彼得斯都不知道的事，相当坦白地告诉了经理。总之，他像是镇住了他，动摇了他的执拗。可这位忠仆要求证据。他若要在没有上级指令的情况下行动，就必须信服自己屈服的是一切论证中最强的一种。
-“好，”里维罗说，“您会得到您的证据，先生。新到劳力是什么光景，您熟——阴沉的、狼一样的人，被警察押着进来？来，看看我给您带来了什么。我以名誉担保：您若不信服，可以回到这里，继续顽抗。还有，梅尔维尔先生会被带到这儿，留下作人质。”
-经理随里维罗到了矿区建筑后面专拨给印第安劳工的营区。他看到的是：一支五百人的紧凑队伍，骑着矮小结实的马，每人的鞍鞒旁挂一支步枪。这些轻捷的身影，同平日跌跌撞撞进营的那些疲惫绝望的机器人毫无相似。他们腰背笔直，脸上若说阴沉，也是一种狠下决心的阴沉。队中有穿警察制服的白人军官和军士，可这景象的慑人处不在他们，而在那来自更古老时代的、坚实而纪律井然的战人行伍。
-“这些，”里维罗说，“就是总督此刻召到身边的劳工。”
-经理瞪着，揉揉眼，笑了。
-“我看棋在你们手里，”他终于说，“我认输。这确确实实是一桩买卖。”
----
-上午十点，各部门首脑的例会照常在行政署总部举行，由副行政长官、墨西哥人罗萨斯主持。
-
-===Original===
-
-The members met in a large room on the same floor as the Gobernador’s private office, but at the side of the building away from the main street. The Vice-President said a word to his private secretary, who sat in a little office behind the chair, and when the meeting began the doors were quietly locked, so that the only entrance lay through the secretary’s room. There was a vast amount of detail on the agenda that morning, to which the meeting duly bent its mind.
-During the night there had been odd happenings at the railway-station. The daily freight train, which should have left at 9 p.m., did not start; instead the freight train of the day before, which on its up-journey should have passed the other at the frontier station of Gabones, was ordered by telegraph to proceed without delay to the Gran Seco. Also the upcoming passenger train, which was not due to leave Santa Ana till noon, had been expedited, so that it arrived almost empty about daybreak, and intending travellers that day found themselves stranded at Santa Ana without a connection. The down-going train was due to leave at 10 a.m., but it did not start. Those who meant to travel by it found the station closed and under guard, and the yards full of rolling stock. By 10 a.m. on that morning the whole of the rolling stock of the Gran Seco line, with the exception of a few trucks delayed at Santa Ana, was concentrated at the Gran Seco terminus.
-If the doings at the railway-station were curious, still more remarkable was what took place elsewhere in the city. In the area of the smelting and refining works there had been since the early morning a great peace. Walkers in the Avenida Bolivar suddenly awoke to the fact that the hum of industry, which day and night sounded like breakers on a beach, had ceased. The previous night had been a busy time for a certain section of the white employers, perhaps three-fourths of the total. They had begun by isolating the works area from the city and guarding the approaches. Then they had set about the compulsory conversion of the remaining fourth, a rapid business, and not unattended by violence. Three men attempted to break away, and were shot before they crossed the barrier. After that came the dealing with the Indian and mestizo labourers.
-
-===Chinese===
-
-与会者聚在同一层的一间大屋里，同总督私人办公室同层，却在楼背街的一面。副行政长官对私人秘书交代了一句——秘书坐在主席身后一间小办公室里——会议一开始，门便悄悄锁上，唯一的入口就在秘书那间屋。那天早晨议程上有海量细节，与会者按部就班地把心思俯了上去。
-夜里，车站出了些古怪事。每晚九点该发的货运列车没有开；倒是前一天的那列货车——上行时本该在边境站加博内斯与它交会——奉电令毫不耽搁直开大旱原。还有那趟上行客车，正午才该离开圣安娜的，也被催了发，天亮前后几乎是空车到达，那天要出行的旅客发现被摃在圣安娜，接不上线。下行客车定于上午十点发车，也没有开。要乘它的人发现车站关了门，有人把守，车场里堆满车辆。到那天上午十点，大旱原线的全部车辆，除了几节耽搁在圣安娜的车皮，都集中在大旱原终点站。
-如果说车站的事古怪，城里别处发生的事就更可观。熔炼精炼厂区，从清晨起一片大平安。玻利瓦尔大道上散步的人，忽然醒悟到那昼夜不息、像海滩碎浪一样的工业嗡鸣，停了。前一夜对某一伙白人雇员——约占全数四分之三——是段忙碌时光。他们先把厂区同城市隔断，把守住各处路口。随后着手对剩下的四分之一强制归化，一桩快活，也未免动了粗。有三人想跑，没过警戒线就被打死了。接下来是对付印第安和混血劳工。
-
-===Original===
-
-Some were sent back to their pueblas under escort of a file of Mines Police, a few picked men were added to the white strength, but most remained in their compounds, which were put under guard. The furnaces were damped down, and by 6 a.m. the whole of the great works area was shuddering into quiet. The white employees, armed and disciplined, were waiting on the next stage.
-An hour later mutiny broke out in the barracks of the Town Police. It had been skilfully prepared, for many of the chief officers were implicated, and at first it moved swiftly and surely. The armoury was captured, those known to be recalcitrant were made prisoners in their beds, and in less than half an hour the mutineers held the barracks and had at any rate immobilised the opposition. But a certain part of the police was on duty in the city, and beside these was that special force, the Mines Bodyguard, which was responsible not to the Commissary of Police but directly to the Administration, and which was not concentrated in one place but scattered in many quarters.
-It was now that the ill-effect was felt of the failure to cut the line at the San Tomé Mine. For the manager of the San Tomé had rung up the Administration secretariat about eight o’clock, and, since he babbled of rebellion, had been put through to the officer in charge of the Bodyguard. This man, Kubek by name, had long been uneasy and alert﻿—indeed he had been the cause of the Gobernador’s suspicions. The appeal from San Tomé put him on his mettle, and he at once mobilised his force. He could rely on the fifty members of the Bodyguard who had not been tampered with, and, as soon as he found out what was happening at the barracks, he turned his attention to the members of the Town Police on outside duty. He informed the Administration of what was happening, a message received but not circulated by Señor Rosas’s private secretary.
-The consequence was that by 10 a.m. the situation was as follows: The works area was held by a force of foremen and engineers, who had cut it off from the city and were waiting for the arrival of the Mines Police.
-
-===Chinese===
-
-一部分由一小队矿区警察押回普韦布洛，少数挑出的加了白人一伙，大多数留在营区里，营区上了岗。高炉封了火，到早晨六点，整片大厂区颤巍巍地静了下来。武装而有了纪律的白人雇员，静候下一幕。
-一个钟头后，城市警察的营房里爆发了兵变。这是巧妙布置过的，许多主官都在局中，起初进展又快又稳。军械库被占领，知名顽抗的在床上就了囚，不到半个钟头，兵变者已据有营房，至少也瘫痰了对方。可警察有一部分在城里值勤，此外还有那支特别的队伍——矿区卫队，它不归警察总监管，直属行政署，也不驻在一处，而是散在好些地方。
-这时，圣托梅切线失败的后遗症显出来了。圣托梅的经理八点来钟摇通了行政署秘书处，因为他嚷嚷的是叛乱，电话被转给了卫队主管。这人名叫库贝克，久已不安而警觉——总督的疑心，其实就是他引起的。圣托梅的呼救提起了他的劲，他立刻动员了本部。他靠得住的，是卫队里没有被动过手脚的五十人；他一查明营房里的动静，便转而去对付在外面值勤的城市警察。他把发生的事呈报了行政署——这封消息被罗萨斯先生的私人秘书收到，却没有传阅。
-于是到上午十点，局面如下：厂区由一伙工头和工程师据守，同城市隔断，等候矿区警察到来。
-
-===Original===
-
-The Town Police were in the main on the side of the rebels and waited in barracks, but some of their members were with Kubek, who had about two hundred men under him and was holding what he regarded as the key positions﻿—a house at the corner of the Avenida Bolivar and the Calle of the Virgin, the Regina Hotel, and the house in the garden behind the Administration building which was the residence of the Vice-President. He believed that he had to deal only with the mutinous Town Police and with trouble at the Mines, and had no notion that the Mines Police were in the rising. The city as a whole knew nothing of what was happening. Promenaders in the Avenida Bolivar noted only the curious quiet and the absence of policemen on point duty.
-Meantime the meeting presided over by Señor Rosas pursued its decorous way. There were marketing reports from Europe which had to be discussed, and certain difficulties which had arisen with the shipping companies. Mr. Lariarty presented a report on the latter subject which required close consideration.
-At 11 a.m. the first contingent of the Mines Police under Peters arrived. They went straight to the works, where they found everything satisfactory, and gave directions to the forces assembled there. The latter had sent out scouts, who reported what had happened at the barracks of the Town Police. Peters was a cautious man, and, before effecting a junction, sent out patrols to discover if all was quiet in the city. His intention was to round up the Bodyguard man by man, for he knew all their lairs; but his patrols brought the disquieting news that the Bodyguard were forewarned and mobilised, and that they held the Regina Hotel and the corner house in the Calle of the Virgin. The third concentration, at the Vice-President’s residence, they had not discovered. Their news meant that the approaches to the Administration Building were blocked and must be cleared. Peters accordingly got in touch with the Town Police and made his plans.
-Just after noon, when the Board meeting had reached the question of a contract with Guggenheims, the noise of dropping fire began to be heard. A confused murmur penetrated too into the back chamber from the Avenida Bolivar. The Vice-President, who was frequently interrupted by the advent of his secretary with messages from the inner office, pushed his spectacles up on his brow and smiled benignly.
-
-===Chinese===
-
-城市警察大体站在义军一边，在营房里待命，可他们有些成员跟了库贝克。库贝克手下约两百人，守着他视为锁钥的几处——玻利瓦尔大道同圣女街转角的一座宅子、里贾纳旅馆，和行政署楼后园中那座副行政长官的住宅。他以为自己要对付的只是喌变的城市警察和矿区的乱子，全不知道矿区警察也在起事之中。全城对发生的事一无所知。玻利瓦尔大道上闲逛的人，只觉出古怪的安静，和指挥交通的警察不见了。
-与此同时，罗萨斯先生主持的会议循规蹈矩地进行。有欧洲市场的报告要讨论，还有同几家轮船公司起的纠纷。拉里亚蒂先生就后一题目提交了一份需要细酌的报告。
-上午十一点，彼得斯率领的矿区警察第一批到了。他们直奔厂区，见一切妥帖，便给聚集在那里的各路人马下了指示。那边已派出斥候，报告了城市警察营房的情形。彼得斯是个谨慎人，会合之前，先放出巡逻队探明城里是否平静。他的打算是把卫队一个一个收拾掉，因为他们的窝他全知道；可巡逻队带回叫人不安的消息：卫队已得风声、动了员，占着里贾纳旅馆和圣女街的角屋。第三处集结点，副行政长官住宅，他们没有发现。这消息意味着通往行政署大楼的路被封死了，必须打通。彼得斯于是同城市警察接上了头，定下计划。
-刚过正午，董事会正议到同古根海姆家的一份合同，零落的枪声开始听得见了。一阵嘈杂的低响也从玻利瓦尔大道渗进后间。副行政长官——他不时被秘书从内室递消息出来打断——把眼镜推上额头，慈祥地笑着。
-
-===Original===
-
-“There’s a little trouble, gentlemen,” he observed. “Some foreign matter has gotten into our machine, and the police are digging it out.”
-Before 1 p.m. there was fighting at three points in the city, for the garrison in the Vice-President’s house had revealed itself by sniping one of Peters’s contingents. The Bodyguard were all desperadoes, and very quick with their guns, but they were hopelessly outnumbered, and, for the matter of that, outgeneralled. The Regina fell about 2:30, for it had not been difficult to force a way in from the back and take the defence in the rear. Nine of the defenders were killed, and the Police had seven dead and fifteen wounded. The house in the Calle of the Virgin resisted longer, for, being a corner house with fronts on two streets, it was less open to attack from behind. Yet that nest was smoked out before 4 p.m. and Peters could concentrate all his forces on the Vice-President’s residence.
-The Board meeting after three o’clock sat to a continuous accompaniment of rifle fire. But Señor Rosas with a Roman fortitude held the attention of his colleagues to the business of the agenda. The members seemed sunk in bewilderment, and it is difficult to believe that their minds worked competently on their business. The Vice-President did most of the talking. “It is all right, gentlemen,” he would say, on receiving a message from his secretary: “the Police are managing this little affair very well.”
-At half past five the last defences of the Bodyguard fell. It was a bloody business, for Kubek, who had learned the art of street-fighting in Eastern Europe, put up a stout resistance till he got a bullet in his windpipe. Peters ruefully calculated that that day the Police had over sixty men dead and nearly a hundred wounded, but he consoled himself with the reflection that the Bodyguard could not have a dozen survivors. He himself was bleeding from two wounds, but they must go untended, for he had still much to do. He hastened to confer with a slight youngish man, who wore civilian clothes﻿—an old tweed jacket and riding breeches of the English cut﻿—and who had joined him at the smelting works on his arrival that morning.
-About 6 p.m. the Vice-President at last brought the Board meeting to an end. His secretary had just handed him a written message which seemed to give him satisfaction.
-
-===Chinese===
-
-“有点小麻烦，诸位先生，”他说，“一点外来的东西落进了我们的机器，警察正在把它挖出来。”
-下午一点前，城里三处开了火，因为副行政长官住宅里的守军狙击了彼得斯的一支队伍，暴露了自己。卫队个个亡命，枪又快，可人数悬殊得没指望，而且——就事论事——指挥也差着。里贾纳两点半陷落，从后头摸进去、兜守军的后路并不难。守方死了九个，警察死七人、伤十五。圣女街那座宅子抵抗得久些，因为它是角屋，两面临街，后面不易下手。可那窝到下午四点前也被熏了出来，彼得斯得以把全部兵力集中到副行政长官住宅。
-三点以后，董事会就在步枪声的持续伴奏下开会。可罗萨斯先生以罗马人的坚毅，把同事们的注意力拴在议程的公务上。与会者像是陷在迷惘里，很难相信他们的脑子还在称职地办公。副行政长官包搅了大部分谈话。“没事的，诸位先生，”每接秘书一纸消息，他便说，“警察把这桩小事办得很好。”
-五点半，卫队最后的防线垮了。那是一场血战，库贝克——他那套巷战的本事是在东欧学的——顽抗到一颗子弹打进他的气管。彼得斯痛心地盘算，这一天警察死了六十多个，伤近一百，但他安慰自己：卫队活下来的不会有一打。他自己也带着两处伤在流血，可顾不上裹，他还有许多事要做。他赶去同一位瘦削的年轻人会商——那人穿便衣，一件旧花呢上衣和英式马裤——当天早晨他一到熔炼厂就同他会合了。
-下午六点来钟，副行政长官终于收了会。秘书刚递给他一纸手书，看去叫他满意。
-
-===Original===
-
-“Gentlemen,” he said, “our labours are over for the day. I thank you for the attention you have given to the Company’s business under somewhat trying conditions. And now, I judge, we are all going to have a bit of a holiday. I ought to tell you that important events have just taken place in this city, and our activities have got to close down for a spell. There has been a revolution, gentlemen. The workers of the Gran Seco have risen against the Government of Olifa, and they are counting on our President being their leader. I have no authority to speak for his Excellency, but I guess it’s more than likely that he will consent. What I have got to say is that you gentlemen are free to do what you please. You can’t oppose the revolution in this township, for it has already succeeded, but there’s no call for you to take a part in it unless you like. You can stay on here, and”﻿—here there was a significant pause﻿—“I will make it my business to see that your comforts are attended to.”
-The members, hypnotised by the long tension of the afternoon, stared blankly at the speaker. Then slowly life seemed to waken in their opaque eyes. The man called Lariarty became their spokesman. He rose and bowed to the chair.
-“I think we will go down to Olifa,” he said.
-At that moment there came the sound of explosions one after another in a chain, which set the windows rattling.
-The Vice-President shook his head.
-“I reckon that’s impossible, gentlemen. What you hear is the blowing up of the rolling stock at the railway-station. There will be no facilities for travel to Olifa, till Olifa makes them afresh.”
-
-===Chinese===
-
-“诸位先生，”他说，“今天的劳作结束了。在相当考验人的境况下，诸位对公司事务的专注，我表示感谢。如今我判断，咱们大家要放一小段假了。我应当告诉诸位，本城刚刚发生了重大事件，我们的活动得停一个时期。发生了一场革命，诸位先生。大旱原的劳动者起而反抗奥利法政府，他们指望我们的总裁做他们的领袖。我无权替总督阁下说话，可我看，他多半会应允。我要说的是：诸位先生去留自便。在这座城里你们反不了这场革命，因为它已经成了；可你们也不必非入伙不可，除非自愿。你们可以留下，而且”——此处意味深长地一顿——“我会亲自过问，保证诸位的舒适得到照料。”
-与会者被下午漫长的紧张催眠了，茫然瞪着说话的人。随后，迟缓的生气仿佛在他们浑浊的眼睛里醒来。那位叫拉里亚蒂的做了他们的代言人。他起身向主席一躬。
-“我想，我们要下奥利法去。”他说。
-正在此时，传来一声接一声连成一串的爆炸，震得窗玻璃格格响。
-副行政长官摇了摇头。
-“我看这不可能了，诸位先生。你们听见的是车站上车辆的爆破。去奥利法的交通便利是没有了——除非奥利法自己重新造出来。”
-
-### XIII / 十三
-===Original===
-
-About 8 p.m., when the dark had fallen, two men groped their way into a room in the oldest quarter of the city, just above the dusty hollow which separated it from the works area. It was a hut in a yard, reached by a circuitous passage among sheds and the back premises of low-class taverns. The place was very quiet, for the inhabitants were out in the main streets, eager to catch what they could in the troubled waters. It was also very dark, till one of the men struck a light and revealed a dirty little cubbyhole which had once been an Indian cabin. Then he put his back to the door and listened, as if he were expecting others to join him.
-The man at the door bore the marks of hard usage. He was dirty and dishevelled, there was a long shallow cut on his left cheek, and he limped as if from a wound in the leg. His face was white, his air was weary and dejected, but his eyes were as quick and ugly as a mad hound’s. The other, who had seated himself on a barrel, was of a different type. He was neatly dressed in a dark suit, with a blue linen collar, a black tie, and a pearl pin. His face likewise was white, but it was with the pallor of settled habit and not of strain, and his eyes, opaque and expressionless, gave him an air of calm and self-possession.
-“How many’s left?” said the man at the door, as if in answer to a question. “God knows, and He won’t tell. Mollison got away from the last bloody show, and Snell was on the Regina roof and presumably escaped the roundup. Bechstein was never in the scrap at all, for he was in bed this morning with a touch of fever. Radin got off, I hear, and no one saw Molinoff after midday. Let’s put our salvage at half a dozen. Enough to do the job, say I, if there’s any luck left to us.”
-The man on the barrel said something in a low voice, and the other laughed angrily.
-“That blasted Mexican was at the bottom of it. Of course I know that, but how in hell can we touch him? He has gotten five thousand men to protect his fat carcase. Poor old Kubek! He never spotted that Rosas was in the game or there would have been one dago less in the world. It’s the other we’re laying for, the man that Kubek got on the trail of but couldn’t get up with. I don’t know his name, curse him, but I know the cut of his jib. If I can put it across him, I’ll die happy.
-
-===Chinese===
-
-晚上八点来钟，天黑透了，两个人摸进老城区一间屋子，就在隔开老城与厂区的那道满是尘土的洼地上方。那是院中一间棚屋，要穿过棚舍和低等酒馆后院之间一条绕来绕去的通道才到。这一带很静，居民都上大街去了，指望在浑水里捞点什么。屋里也很黑，直到其中一人划亮一根火柴，照出一间肮脏的小窝棚，从前是印第安人的住屋。随后他背靠门站定，听着动静，像在等别的人来会合。
-守门的人带着苦斗的痕迹。他浑身脏乱，左颊一道又长又浅的口子，走路一瘸一拐，像腿上有伤。他脸色惨白，神气疲惫颓丧，可一双眼睛又快又凶，像条疯狗。另一个已在一个桶上坐下，是另一路人物。他穿一身整洁的深色西装，蓝色亚麻领子，黑领带，别一枚珍珠别针。他的脸也白，却是积年的白，不是绷出来的，那双浑浊无表情的眼睛，给他一种安静自持的气派。
-“还剩几个？”守门的说，像在回答一个问题。“天知道，天也不肯讲。莫利森从最后那场血战里脱了身，斯内尔在里贾纳房顶上，多半躲过了大搜捕。贝希斯坦压根没上火线，他今早还发烧躺着呢。拉丁跑了，听说中午以后就没人见过莫利诺夫。咱们捞回的残数就算六个吧。要我说，只要还剩点运气，办这事够了。”
-桶上那人低声说了句什么，另一个愤怒地笑了。
-“根子在那该死的墨西哥人身上。这个我当然知道，可咱们怎么碰得了他？他有五千人护着他那身肥膘。可怜的老库贝克！他到死也没看出罗萨斯在这局里，不然世上早少一个南欧佬了。咱们埋伏的是另一个，库贝克追到踪迹却追不上的人。他叫什么我不知道，遭瘟的，可我认得他那副船型。要是能办了他，我死也瞑目。
-
-===Original===
-
-He’s been up here off and on for months, slipping about in the dark like a skunk, and leaving no trace but a stink.”
-“He will not come here,” said the man on the barrel.
-“I say he will. Mollison knew where to find him, for they used to drink together. Pete is the stricken penitent now, anxious to stand well with the new authorities, and that God-darned mystery man is the brain of the business. He wants to round up the remnant of us, and Pete’s going to help him. He’s coming here at half past eight to be put wise by Pete about certain little things that concern the public peace. I reckon he’ll find the peace of God.”
-There were steps in the alley, and the doorkeeper, looking through a chink in the boarding, was satisfied. He opened, and a man entered. It was a squat fellow with a muffler round his throat and the bright eyes of fever. “Snell’s dead,” he gasped as he dropped wearily on a heap of straw.
-A moment later there came the sound of double footsteps, and two men were admitted, one a tall man with high cheekbones and the other a handsome youth with a neat fair moustache. Both wore bandages, one on his left arm and one across the forehead. But they seemed less weary than the others, and they remained standing, each with a hand in a side-pocket and their eyes fixed on the doorway.
-Once again came double footsteps and the little party fell as silent as the grave. A hat was put over the lantern. The man at the door held up a warning hand and did not open it, but stood back a pace. There was a sound of fumbling with the latch, and the door opened slowly. Two men entered, one a bearded giant whose coat had been rent so that the left side flapped over his shoulder and whose lips were bleeding, the other a slim, youngish man in an old tweed jacket and breeches of an English cut.
-No sooner were they inside than the covering was removed from the lamp. The doorkeeper had his back to the door, the man on the straw got to his feet, and the giant caught his companion from behind and held his arms. Four pistol barrels glimmered in the scanty light.
-“Hullo,” said the newcomer. “There are more friends here than I expected. You have done me proud, Mollison.”
-It was a strange and macabre scene. The man with the dark suit and the pearl pin sat unmoved on the barrel, his opaque eyes stolidly regarding him who seemed to be a prisoner.
-
-===Chinese===
-
-他在这上头断断续续摸了好几个月，像只臭鼬在黑地里溜，不留痕迹，只留一股臭。”
-“他不会上这儿来。”桶上的人说。
-“我说他会。莫利森知道上哪儿找他，他们从前常一起喝酒。皮特如今是挨了打的悔罪人，急着同新当局搞好关系，而那位遭瘟的神秘人，正是全盘买卖的脑子。他要收拾我们这伙残渣，皮特就去帮忙。他八点半要到这儿来，让皮特给他讲讲几桩关乎公共治安的小事。我看他会找到上帝的平安的。”
-小巷里起了脚步声，守门人从板缝里张了一眼，放了心。他开门，进来一个人。是个矮胖子，脖子上围一条围巾，眼睛发着烧的亮。“斯内尔死了。”他喘着气，疲惫地跌坐到一堆稻草上。
-过了一刻，又响起成双的脚步声，放进两个人来：一个是高顋骨的高个子，一个是蓄着漂亮浅色小胡子的俊俏青年。两人都缠着绷带，一个在左臂，一个横过额头。可他们不像旁人那么疲惫，进来也不坐，一人一只手插在侧袋里，眼睛盯着门口。
-又是成双的脚步，这一小伙人顿时静得像坟墓。一只帽子罩上了提灯。守门人举起一只手示警，没有开门，退后一步。门闩上一阵摸索，门缓缓开了。进来两个人：一个是胡子拉碴的巨人，外套撕破了，左襟耷拉在肩上，嘴唇淌着血；另一个是瘦削的年轻男子，旧花呢上衣，英式马裤。
-两人刚进屋，灯罩便摘了。守门人背抵住门，稻草上那人爬起身，巨人从背后钳住同伴的双臂。四支枪管在微光里闪。
-“哟，”新来的人说，“这儿的朋友比我料想的多。你太给我面子了，莫利森。”
-那是一场古怪而阴森的戏。穿深色西装、别珍珠别针的人纹丝不动地坐在桶上，浑浊的眼睛呆呆地望着这个像是俘虏的人。
-
-===Original===
-
-Bechstein, the man with the fever, had his revolver laid over one arm, as if he were uncertain of his shaking limbs. The doorkeeper lolled against the doorpost grinning, Radin and Molinoff stood on each side like executioners, and the giant Mollison spat blood from his mouth, while his great face hung like a monstrous gargoyle over the slim figure of his captive.
-That captive seemed very little perturbed.
-“I owe you a good turn for this, Mollison,” he said pleasantly. “Hullo, Bechstein! I heard you were ill in bed. I’m afraid you are taking liberties with your health.﻿ ﻿… I can’t see very well, but can it be Radin, and, by Jove, Molinoff, too? The Devil has looked after his own today.”
-“He hasn’t looked after *you*, my friend,” said Mollison. “Your number’s up all right. You’re going to be a quiet little corpse within sixty seconds, as soon as we have tossed for who is to have the pleasure of sending you to hell.”
-“Well, let go my arm and let me draw my last breath in comfort. I haven’t a gun.”
-The giant ran one hand down the prisoner’s figure. “True enough,” he said, and relaxed his grip. “But don’t move, or you won’t have sixty seconds.”
-“It’s my right to kill the swine,” said the doorkeeper. “I was Kubek’s second-in-command and I owe him one for the chief.”
-The plea seemed to meet with general acceptance, and the prisoner saw his time of probation shortened by this unanimity. For a moment he seemed at a loss, and then he laughed with a fair pretence of merriment.
-“By the way, you haven’t told me what you have against me. Isn’t it right that I should hear the charge?”
-“Damn you, there’s no time to waste,” said the doorkeeper. “You have been the mainspring of this tomfool revolution, which has already done in our best pals and will make life a bloody hell for the rest of us. We are going to give ourselves the satisfaction of shooting you like a dog before we scatter.”
-“You don’t even know my name.”
-“We know your game and that’s enough for us.”
-The prisoner seemed to be anxious to continue the talk. He spoke slowly, and in a pleasant, soft voice. It might have been noticed that he held his head in the attitude of a man listening intently, as if he expected to hear more steps on the cobbles of the yard.
-“There’s one here who knows me,” he said. “Tim﻿—Tim Lariarty,” and he addressed the sphinx-like figure on the barrel. “You remember Arbuthnot.
-
-===Chinese===
-
-发烧的贝希斯坦把左轮搁在一条胳膊上，像是对自己发颤的四肢信不过。守门人倚着门柱斜立，琚着牙笑，拉丁和莫利诺夫一边一个站着，像刽子手，巨人莫利森吐掉嘴里的血，那张大脸像一尊狰狞的兽形滴水嘴，悬在他俘虏那瘦削的身形上。
-那俘虏却似乎毫不慌乱。
-“这回我欠你一个人情，莫利森。”他愉快地说。“喂，贝希斯坦！听说你卧病在床。恐怕你这样是糟蹋身体。……我看不太清，那可是拉丁么？好家伙，还有莫利诺夫？魔鬼今天照应了自己人。”
-“他可没照应*你*，我的朋友。”莫利森说。“你的气数到了。不出六十秒，你就是一具安安静静的小尸首——马上掷签，看谁有幸送你下地狱。”
-“那么松开我的胳膊，让我舒舒服服咽这口气。我可没带枪。”
-巨人一只手顺着俘虏的身形摸了一遍。“不假。”他说，松了钳制。“可不许动，不然六十秒也没有。”
-“宰这头猪是我的权利。”守门人说。“我是库贝克的副手，头儿这笔账我得替他讨。”
-这主张像是得到一致的认可，俘虏明白，这份齐心把他的考验期缩短了。他一时像是没了主意，随后装出相当像样的欢快，笑了。
-“对了，你们还没告诉我，你们拿住了我什么。让我听听罪名，不是应当的么？”
-“该死的，没工夫磨蹭。”守门人说。“这场荒唐革命，主发条就是你，它已经送了我们最好的弟兄，还要叫我们余下的人活受地狱。散伙之前，我们要赏自己一个痛快：像打狗一样毙了你。”
-“你们连我的名字都不知道。”
-“我们知道你的把戏，这就够了。”
-那俘虏像是急着把谈话延续下去。他说得慢，嗓音好听而柔和。可以注意到，他的头摆出一种凝神谛听的姿势，像在等院子里石板路上再响起脚步。
-“这儿有一位认得我。”他说。“蒂姆——蒂姆·拉里亚蒂。”他冲着桶上那位斯芬克斯似的人影说。“你记得阿巴思诺特。
-
-===Original===
-
-I was at Brodie’s when you were at Ridgeway’s. We got our twenty-two together, and we were elected to Pop the same day. You were a bit of a sap and got into the Sixth, while I never got beyond the First Hundred. You remember Sandy Arbuthnot?”
-The face of the man on the barrel did not change perceptibly, but there was a trifle more life in his voice when he spoke. “You are Arbuthnot? Of course you would be Arbuthnot. I might have guessed it.”
-“Then for God’s sake, Timmy, tell that blighter behind me to put down his gun. I’ll take my medicine when it comes, but I’d like to tell *you* something. You’re a clever chap with a future, and I’ve got something to say to you about the Gran Seco which you ought to hear. Give me five minutes.”
-There was a protest, but the sphinx nodded. “Give him five minutes,” he said and took out his watch.
-The prisoner began to talk in his compelling way, and unconsciously the interest of his executioners awakened. Being on the edge of death, he had no reticences. He divulged the whole tale of the revolution, and he made a good story of it. He told of Blenkiron’s coming to the Gran Seco, of the slow sapping of the loyalty of the Mines Police, of the successful propaganda among the technical staff, of the organising of the Indian pueblas, in which he claimed a modest share. The others dropped their pistol-hands and poked forward their heads to listen. The five minutes lengthened to six, to eight, to ten, and he still held his audience. He addressed himself to the man on the barrel, and sometimes he lowered his voice till the doorkeeper took a step nearer.
-Then he became more confidential, and his voice dropped further. “How do you think it was managed? A miracle? No, a very simple secret which none of you clever folk discovered. We had a base and you never knew it. Go into the pueblas and the old men will speak of a place which they call Uasini Maconoa. That means the Courts of the Morning﻿—Los Patios de la Mañana. Where do you think it is? Listen, and I will tell you.”
-They listened, but only for his words, while the speaker was listening for another sound which he seemed at last to have detected. He suddenly caught two of the heads bent forward, those of Radin and Molinoff, and brought them crashing together.
-
-===Chinese===
-
-我在布罗迪家时你在里奇韦家。我们一起进过二十二人队，同一天当选‘波普’。你有点书呆气，进了六年级；我呢，从没出过头一百名。你记得桑迪·阿巴思诺特么？”
-桶上那人的脸没有明显的变化，可他开口时，嗓音里多了一丝活气。“你是阿巴思诺特？当然，你只能是阿巴思诺特。我本该猜到的。”
-“那看在上帝分上，蒂米，叫身后那个家伙把枪放下。该来的药我认，可我想对*你*说件事。你是个有前程的聪明人，我有关大旱原的话，你该听一听。给我五分钟。”
-有人反对，可那位斯芬克斯点了头。“给他五分钟。”他说着掣出表。
-俘虏用他那不由人不听的口才讲起来，不知不觉间，刽子手们的兴味醒了。人已在死沿上，他没有任何讳言。他把革命的全本始末抖了出来，而且讲成了一个好故事。他讲布伦基伦怎样来到大旱原，矿区警察的忠心怎样被慢慢掏空，技术人员中间的宣传怎样得手，印第安普韦布洛怎样组织起来——这一件他给自己认了谦虚的一份。其余人垂下了枪口，伸长了脖子听。五分钟拖成六分、八分、十分，他仍旧攥着听众。他专门对着桶上那人讲，有时压低嗓音，压得守门人又凑近一步。
-随后他更加贴己，嗓音又降了下去。“你们猜这事是怎么办成的？奇迹？不，一个非常简单的秘密，你们这些聪明人一个也没发现。我们有一个基地，你们从来不知道。到普韦布洛去，老人们会说起一个地方，他们叫它瓦西尼·马科诺阿。意思是晨光苑——洛斯帕蒂奥斯·德拉马尼亚纳（Los Patios de la Mañana）。你们猜它在哪儿？听着，我告诉你们。”
-他们听着，可只听他的话，而说话的人却在等另一种声响，那声响他像是终于侦到了。他猛地抓住凑在前面的两颗头——拉丁的和莫利诺夫的——把它们狠狠撞在一起。
-
-===Original===
-
-The doorkeeper could not shoot, because Mollison was in his way, and in an instant the chance was gone, for a blow on the head felled him to the ground. Mollison with a shout swung the dazed Radin and Molinoff aside and had his pistol in the air, when a report rang out and he toppled like a great tree, shot through the brain. The hut had filled with men, and the two whose heads had crashed and the fever-stricken Bechstein were throttled from behind and promptly pinioned.
-Then the prisoner showed what the strain had been by fainting at the feet of the man on the barrel.
-He came to himself, and found Peters holding a brandy-flask to his mouth. Peters had a whitish face.
-“My God, sir,” he stammered, “you will never be nearer death.”
-The young man seemed to have recovered, for he had strength enough to laugh.
-“I cut it pretty fine, but there was no other way. I had to make myself ground-bait if we were to catch these pike. We’ve got them all now.﻿ ﻿… I think I could have held them for another five minutes, but I chose to precipitate things. You see, I saw by the flicker of the lantern that the door was opening, and that meant you. If I hadn’t thought of that head-crashing dodge, I think I might have stopped a bullet.”
-The man on the barrel had risen and was looking sombrely on. The policeman jerked his head towards him. “What about that fellow?” he asked.
-“Oh, let him alone,” was the answer. “He is free to go where he likes. He was at school with me, and I owe him a good turn for this evening.”
-
-===Chinese===
-
-守门人开不得枪，莫利森挡在他枪口上，一眨眼机会没了：一记重拳砸在头上，他栽倒在地。莫利森大吼一声，把晕头转向的拉丁和莫利诺夫抡开，手枪刚举到半空，一声枪响，他像一棵大树倾倒，子弹穿了脑。屋里顿时挤满了人，那两颗头相撞的，和发烧的贝希斯坦，都被人从背后锁喉，麻利地捆了。
-随后，那俘虏往桶上那人的脚边一倒，晕了过去，这才显出方才绷得多紧。
-他醒过来，发现彼得斯正把一只白兰地酒瓶凑在他嘴边。彼得斯脸煞白。
-“我的天，先生，”他结结巴巴地说，“您再没有比这更贴着死神的时候了。”
-年轻人像是缓过来了，因为他还有力气笑。
-“我掐得是紧了点，可没有别的法子。要钓这班狗鱼，我只好自己当打窝的食。如今一网打尽了。……我想我还能再稳他们五分钟，可我情愿提前发作。你们瞧，我从提灯的火苗里看见门在开，那就是说你们到了。要不是急中生智想起那招撞头，我看我多半要吃一颗子弹。”
-桶上那人已站起来，郁郁地在旁看着。警察朝他扬了扬下巴。“那位怎么办？”他问。
-“哦，随他去。”回答是。“他爱去哪儿去哪儿。他同我同过学，今晚这个人情我欠着他。”
-
-### XIV / 十四
-===Original===
-
-Janet looked out next morning on a new world. Hitherto her eyes had been turning inward, busy with her own grief. Now she was in a mood of confidence, almost of exhilaration, and the outer scene made a sharper impact upon her senses. She saw the strange beauty of this glen of sepulchre, the uncanny shafts of ghostly stone, the avenues white and crackling in the heat, the cincture of green forest, the sentinel and enveloping mountains. The sight of a far blue peak seen through a gap seemed a promise of liberty. Her youth had returned to her and she was almost in a mood for singing.﻿ ﻿… Then she remembered the part she had to play, and composed herself to a decent bewilderment.
-She soon found that she had no need to dissemble, for her new-gained cheerfulness evaporated during breakfast. Her hosts seemed overnight to have changed their attitude. Their formal politeness had gone, and they treated her roughly, like an embarrassing chattel. Behind their iron composure a deep restlessness was patent. Their schemes were going awry, they could not get in touch with their allies, the place which they had thought a strategic vantage-ground was in danger of becoming their prison.
-They talked freely before her, too, and, with what she had learned from Luis, she could follow the drift of it. They spoke of methods of access and egress. Now that the seaplane was useless, and Lossberg’s planes seemed unable to arrive, they discussed the land routes. Some had come by the País de Venenos, but that was a difficult road, and it would land them in that eastern part of the Tierra Caliente where the patrols of Peters and Escrick were too active for comfort. There was a way through the hills direct to the west, the way by which they had dispatched Magee, but that also was slow and difficult, and came out on to the plateau too near Pacheco. They spoke of a road to the south, the road their daily scouting parties had taken, and in that appeared to lie their chief hope. But it had clearly been no part of their plan to leave﻿—rather they expected Lossberg to make contact with them, and Janet knew the reason. They commanded the secret outlet to Olifa; they were the forward observation-post for Lossberg; but unless Lossberg received and acted on their intelligence, they would be more in the nature of a forlorn hope.
-They had other anxieties.
-
-===Chinese===
-
-第二天早晨，珍妮特望出去是一个新世界。此前她的眼睛一直向内看，忙着咀爵自己的悲伤。此刻她满怀信心，近乎振奋，外部景物在感官上留下的印迹便鲜明起来。她看见这处墓谷奇异的秀美，那些鬼影般石柱的骇人，那些在灼热中发白、噼啪作响的甬道，那圈绿林的束带，那些哨兵般环抱的群山。透过一处山口望见的一点远峰之蓝，像是自由的许诺。青春回到了她身上，她几乎想唱歌。……随后她记起自己还要扮演的角色，便敄容作出一副得体的惶惑。
-她很快发觉无须作假，因为新得的开朗在早餐桌上就蒸发了。主人们仿佛一夜之间改了态度。客套的礼数没有了，待她粗鲁，像待一件惹麻烦的家当。他们的铁般的镇定背后，深深的躁动一望可知。他们的盘算在走岔，联络不上同伙，这个他们原以为的战略要地，眼看要变成他们的牢笼。
-他们当她面也随便谈，凭着从路易斯那里听来的底细，她能听出话头。他们谈进路和退路。水上飞机既已无用，洛斯贝格的飞机又似乎到不了，他们便讨论陆路。有人是从毒乡（País de Venenos）来的，可那条路难走，而且落点在蒂耶拉·卡连特东部，彼得斯和埃斯里克的巡逻在那里活跃得叫人不安。有一条翻山直通西边的路，就是他们打发马吉走的那条，但也又慢又险，上到高原的地方离帕切科太近。他们还谈到一条南去的路，每天侦察队走的那条，看来那是他们最大的指望。但离开显然本不在他们的计划之内——他们等的是洛斯贝格来接头，而珍妮特知道缘故。他们握着通奥利法的秘密出口；他们是洛斯贝格的前方观察哨；可洛斯贝格若不接到并采信他们的情报，他们就成了一支孤注了。
-他们还有别的焦虑。
-
-===Original===
-
-Janet gathered that the Bodyguard was getting a little out of hand. It had been docile enough when it believed that it was being led back to Castor and its old life. But if it scented failure it would take its own road. She realised that the only tie between the two parties was a common interest; remove that, and there would remain only dislike and contempt. For the first time she heard a note of natural passion among these marionettes, when Lariarty spoke of a wrangle he had had with Judson. For the first time, too, she heard an oath on their discreet lips. Into the face of Romanes there had come a spark of human anger. “By God,” he said, “I’ll show these curs who is top dog.”
-Janet played well her game of an ailing and heartbroken prisoner, but she was unregarded. Presently she was to have a striking proof of her hosts’ suspicions. The day before in her loneliness she had had thoughts of throwing herself on the mercy of the Bodyguard, and had tried to enter into conversation with them, but had been surlily rebuffed. The most she had succeeded in was a halfhearted friendship with the mongrel terrier that belonged to Carreras. She passed a group of them who were playing cards in the shade of one of the towers, squatted in the white dust. The dog ran to her and she stopped to fondle it.
-Suddenly she felt her arms pinioned and looked into a grinning face.
-“Come and join our little party, dearie,” a voice said. “We’re better men than the deadheads up the way. We’re all of us free, white, twenty-one, and hairy chested, and we know how to be kind to a pretty girl.”
-She struggled to release her arms, but the man’s grip remained, while the card-party laughed. Even in her terror she noticed how curiously low the ears were set on his head. “Let her alone, Jake,” said one of them; “she ain’t yours. We’ve got to toss for her, and act on the square.”
-The man released her. “I guess that’s right. Run away, my beauty. We got a bond on you, and it’s soon goin’ to be cashed in.” As she hurried off, not daring to look behind, she heard again the ill-omened laughter.
-At the midday meal her fears were increased. She was curtly told by Romanes that she must prepare to change her quarters. That evening after sundown she would be sent with D’Ingraville to another place. He was perfectly frank. “It is for your own safety, madame,” he said.
-
-===Chinese===
-
-珍妮特听出，卫队渐渐有些管不住了。当初它相信这是要领他们回卡斯特、回旧日生活，还相当驯顺。可它一旦嗅出失败，就会走自己的路。她明白两伙人之间唯一的纽带是利害一致；这纽带一去，剩下的便只有厌恶和轻蔑。她头一回在这些提线木偶中间听到自然的火气，是拉里亚蒂说起他同贾德森的一场争吵。她也头一回在这些谨慎的嘴上听到咒骂。罗马内斯的脸上透出一点人的怒意。“天哪，”他说，“我要让这群狗东西看看谁是大爷。”
-珍妮特把病弱心碎的囚徒这出戏演得不错，可根本没人看她。不久她就要领教主人们的疑心了。前一天她孤单无聊，动过向卫队乞怜的念头，想同他们搭话，却被没好气地顶了回来。她最大的成功，是同卡雷拉斯那只杂种狸犬结了半心半意的友谊。此刻她经过一堆人，他们蹲在白土里，在一座塔的荫下打牌。狗朝她跑来，她停下抚弄它。
-忽然她觉出双臂被钳住，一张狞笑的脸凑到眼前。
-“来入咱们这一伙吧，宝贝，”一个声音说，“咱们比上头那班死脑筋更是汉子。咱们个个自由、白种、满二十一、胸口长毛，还懂得怎么疼一个俊姑娘。”
-她挣扎着想抽出胳膊，那人的手钳着不放，牌局的人哄笑。即便在恐惧里她也注意到，他的耳朵在头颅上生得出奇地低。“放了她吧，杰克，”其中一人说，“她不是你的。得掷硬币，照规矩来。”
-那人松了手。“这话在理。跑吧，小美人。你身上押着咱们的债券，眼看就要兑现了。”她疾步走开，不敢回头，身后又响起那不祥的哄笑。
-午饭时她的恐惧更重了。罗马内斯冷冷地通知她，必须准备挪地方。当晚日落后，她将被送往别处，由丹格拉维尔押送。他说得毫无遮掩。“这是为您自身的安全，夫人，”他说。
-
-===Original===
-
-“You are in danger here at the moment, for there are fools among us. It is not yet in our interest that you should come to any harm.”
-There was no need of acting now. With a face like a sheet she stammered that she was feeling too unwell to travel. “Tomorrow, I will be better,” she wailed. “But not today, please﻿—not today.”
-They talked among themselves. “There is no hurry,” said D’Ingraville. “If she is sick, I cannot carry her to Agua Secreta. It is the devil’s own road.”
-Romanes demurred, but in the end was persuaded. “A word of advice to you, madame,” he said at last. “Do not show yourself this afternoon. Keep in this vicinity, and above all do not go near the camp of those others. Do you understand me?”
-Janet understood only too well, for the leering faces of the cardplayers that morning had chilled her with a new and terrible fear.﻿ ﻿… What refuge could she find between now and sundown?﻿ ﻿… Could she get hold of Luis and tell him of this fresh peril? He alone would be able to protect her, for if it came to a fight she did not believe that the Conquistadors could stand up against the Bodyguard.﻿ ﻿… She was in terror of both parties, but she wondered if it would not have been wise to go with D’Ingraville. The Indians﻿—Luis﻿—would follow her, and could rescue her. But she remembered Luis’s strict injunction that she was to be in the great rotunda after nightfall and before moonrise. He had made his plans, and had told her that they were urgent.﻿ ﻿… If only she could find him!﻿ ﻿… She had seen two of the Indians at a distance that morning bringing in logs for the fires. But now there was not a sign of any Indian. She peered down the avenues, quiet in the blinding glare of the afternoon, and not a soul was to be seen. She felt very small and solitary and forlorn.
-Then she remembered the roof to which Luis had taken her. There she could hide herself and be at peace till sunset. At the thought her courage returned. She ran across the patch of sun which separated her from the rotunda, and plunged into its deep shadows.﻿ ﻿… At the entrance lay the blocks which every night were used to make a door. She longed to wall herself up like a condemned nun, but each block required two men to lift.﻿ ﻿…
-There was no light in the vast place except the shaft from the door, and a dimness far up which may have come from a crack in the roof.
-
-===Chinese===
-
-“眼下您在这儿有危险，我们中间有蠢货。您若出了事，暂时还不合我们的利益。”
-这回无须演戏了。她脸白得像纸，结结巴巴说自己病得走不动。“明天，明天我会好些，”她哀求道，“可别是今天，求你们——别是今天。”
-他们自行商议。“不必急，”丹格拉维尔说，“她若病着，我总不能把她背到阿瓜·塞克雷塔。那是魔鬼走的路。”
-罗马内斯犹疑，末了被说服。“给您一句忠告，夫人，”他最后说，“今天下午别露面。就在这一带待着，尤其别到那边那伙人的营地去。听懂了么？”
-珍妮特懂得再清楚不过，因为早晨那几张打牌的淫邪的脸，已用一种全新而可怕的恐惧浸透了她。……日落之前，她能在哪里找到庇护？……她能不能找到路易斯，把这个新的危险告诉他？唯有他能护住她，真要动起手来，她不信征服者敌得住卫队。……两伙人她都怕，可她在想，跟丹格拉维尔走会不会反倒聪明。印第安人——路易斯——会跟上她，能救她。可她记得路易斯严厉的叮嘱：入夜之后、月出之前，她必须在大圆厅里。他定好了计划，还告诉她十万火急。……要是能找到他就好了！……早晨她还远远望见两个印第安人在给火堆运木柴。此刻却一个印第安人的影子也没有。她顺着一条条甬道张望，午后炫目的白光里一片寂静，一个人影也没有。她觉得自己渺小、孤单、无援。
-随后她想起路易斯带她上去过的那处屋顶。在那儿她能藏身，能安生等到日落。想到这里，她的勇气回来了。她跑过一段隔开她和大圆厅的烈日，一头扎进那深深的幽暗。……入口处堆着那些每夜用来堵门的石块。她渴望像一名被处幽闭的修女那样把自己砌进去，可每块石头都得两个人才抬得动。……
-这座巨大的建筑里没有光，只有门口射进的一柱，还有高处一点朦胧，或许来自屋顶的裂缝。
-
-===Original===
-
-She groped in the far corner till she found the entrance to the tunnel.﻿ ﻿… She tried to remember what Luis had done. They had crawled in for some yards, and then he had found an opening on the left-hand side. She ran her hand along the wall, and found such an opening, but the next second her hand was in the void. It was a shaft, not a passage.﻿ ﻿… Very carefully she crawled a little farther along the main tunnel. Luis had said it was a trap, so she must not go too far. Again her hand found an opening in the left wall, and this time it touched solid floor and solid roof. She crept in, and to her joy found the first step of the staircase. Presently she could stand upright, and soon she was out on the barbican, with a fierce sun beating on her head, and the world at her feet, hot, intense, and coloured like blue steel.
-The trouble was to get out of the pitiless sun. She could only find shelter by lying flat under the parapet, and moving as the sun moved. She had eaten not a morsel at luncheon, and now that her immediate terror was abated, she began to wish she had. She was safe here﻿—she must be safe. She would stay till nightfall, and then slip down and meet Luis. Her confidence returned, and she felt herself almost free. But there were still dregs of fear in her mind, as she remembered the animal faces of the cardplayers, and the cold inhumanity of Romanes, to whom she was only a counter, to be protected until its usefulness was gone.﻿ ﻿… She looked every now and then over the parapet. She saw little figures cross and recross the avenue, but none had the slimness and the litheness of the Indians. Where were her deliverers? Luis had said that Archie would be there, but how in the name of all that was marvellous had Archie managed it? He must be somewhere within a mile or two, and she looked with a sudden friendliness at the circumference of forest. Yet the thought that Archie was near gave her a new nervousness. He too might be in danger.﻿ ﻿… She fixed her eyes on a distant blue mountain and told herself that she and Archie were not really far from home, for the other side of that peak must be visible to watchers from Pacheco.
-She must have dozed, for she suddenly realised that the sun was behind the peaks, and that the swift tropical twilight had fallen.
-
-===Chinese===
-
-她在远处的角落里摸索，找到了地道口。……她努力回想路易斯当时的动作。他们爬进去了几码，随后他在左手找到一处开口。她顺着墙摸过去，摸到了这样一处开口，可下一秒她的手悬进了虚空。那是口竖井，不是通道。……她万分小心地沿主隧道再往前爬了一小段。路易斯说过那是陷阱，所以不能走远。她的手又在左墙上找到一处开口，这一回触到的是实实的地面和实实的顶。她爬进去，欢喜地摸到了第一级台阶。不久她能直起身了，很快她便出了地道，站到外堡高台上，烈日当头打下来，世界在脚下，灼热、逼仄，颜色像蓝钢。
-麻烦是躲开那无情的太阳。她只有平躺在矮墙下才能寻得荫蔽，太阳移一步，她挪一步。午饭她一口没吃，眼下直接的恐惧退了，她开始懊悔没吃。这里安全——必定安全。她待到天黑，再溜下去见路易斯。她的信心回来了，自觉几乎是自由的。可恐惧的残渣还在心里，她想起牌局那几张兽性的脸，想起罗马内斯冰冷的非人的做派——在她，他只是一枚筹码，护到失去用处为止。……她不时朝矮墙外张望。她看见小小的人影在甬道上来来去去，可没有一个有印第安人的清瘦与轻捷。她的救星在哪里？路易斯说过阿奇也会到，可阿奇究竟施了什么天大的法术？他必定就在一两英里之内，她带着一阵突来的亲切，望着那圈林海。可想到阿奇就在近旁，她又添了一层紧张。他也会有危险。……她把眼睛盯住一座远处的青山，告诉自己，她和阿奇离家其实不远，因为从帕切科瞭望的人，望得见那座峰的另一面。
-她一定是打了个盹，因为她猛然发觉太阳已落到峰后，热带迅捷的暮色已经降临。
-
-===Original===
-
-It was now time to nerve herself for action, for presently the Conquistadors would be sitting down to supper in their mess, and the Indians would come to block up the door. She wondered if, when they missed her from the mess, they would send her food, as they had done previously. She hoped so, for she was very hungry.
-Down the staircase she groped her way, and crawled back into the tunnel. She only knew that she had reached the rotunda by seeing far off a slant of amber dusk. It showed her the way to her bed, and beside it, to her delight, she found that food had been placed. It was not an appetising meal, for the commissariat of the camp was running low, but she ate it ravenously, and emptied the tin pannikin of water.
-Then she saw that the men had come to block the door. That gave her comfort, for they were Indians, Luis’s people. She watched the oblong of pale amethyst slowly lessen, and as the blocks rose the remaining daylight seemed to take on a deeper tint, till it was almost crimson. When that had gone, she would light her candle and await her deliverers.
-Suddenly there seemed to be a scuffle at the entrance. She heard a voice, a thick angry voice, and then the narrow gap above the blocks seemed to be filled﻿—by a man’s body. Someone was clambering over﻿—she heard a thud as he fell on the inner side.﻿ ﻿… With a flash of dreadful illumination she knew who it was. The Bodyguard had cast lots for her, and this man had won.﻿ ﻿… She screamed for help to the Indians outside the door, but they took no notice. Instead, they went on with the last blocks, and the crimson segment disappeared in utter blackness.
-Panic drove Janet’s fainting limbs into motion. Her one hope was to reach the tunnel, but in the instant darkness she had lost her bearings and she fluttered blindly. The newcomer, too, seemed at a loss. She could hear his hard breathing. Suddenly he lit a match, and she saw the face of one of the cardplayers, a dreadful face, bestial and pitiless.
-The sight was too much for her nerves, and once again her despairing cry for help rang out. The match flickered and died, but her voice had given him a clue, and she heard him moving nearer. He came slowly and cautiously, for there was no need of haste. He had the whole night in which to find her.
-
-===Chinese===
-
-此刻该鼓起劲来行动了，因为不久征服者们就要在食堂围坐用晚饭，印第安人要来堵门。她猜想，他们在食堂发现缺了她，会不会像先前那样给她送饭来。她希望会，因为她饿极了。
-她摸索着下了楼梯，爬回地道里。直到望见远处一斜角琥珀色的暮光，她才知道已到了大圆厅。那光给她引路到床边，床边令她欢喜地放着饭食。那不是一顿开胃的饭，营地的给养快见底了，可她狼吞虎咽地吃光，又把铁缸子里的水喝干。
-随后她看见堵门的人来了。这给了她安慰，因为那是印第安人，路易斯的人。她望着那长方形的淡紫水晶慢慢缩小，石块一层层垒起，余下的日光仿佛染得越来越深，深到近乎猩红。等它灭了，她就点起蜡烛，等候她的救星。
-忽然入口处像是起了一阵扭打。她听见一个声音，含混而狂怒，随后石块上方那道窄缝像是被填满了——被一个男人的身体。有人在往上爬——她听见他跌在内侧的一声闷响。……一道可怕的闪光照彻她心，她知道那是谁。卫队为她掷了签，这个人赢了。……她朝门外印第安人呼救，他们却不理会，只顾垒最后的石块，那一线猩红在彻底的黑暗里消失了。
-恐慌驱动着珍妮特发软的四肢。她唯一的指望是摸到地道，可骤然的黑暗里她迷失了方向，盲目地扑腾。新来的那人似乎也茫然。她听得见他粗重的呼吸。忽然他划亮一根火柴，她看见一张打牌人的脸，一张可怕的脸，兽性而无怜悯。
-这一眼击溃了她的神经，绝望的呼救又一次冲出喉咙。火柴闪了闪灭了，可她的声音给了他线索，她听见他越摸越近。他走得慢而稳，因为无须匆忙。他有一整个长夜来找她。
-
-===Original===
-
-All power seemed to have gone from her body, her throat was dry so that she could not utter a word, her feet were like lead, she had lost all sense of direction. Hopeless now to find the tunnel; she could only struggle vainly like a fly till the spider reached her. Already she felt his clutch on her. And then from her palsied lips came one last gasp of terror, for she suddenly felt herself caught in a man’s arms.
-But it was not her pursuer. Even her confused senses could still hear him stumbling towards her. A voice spoke low in her ears: “Janet, darling, I’m here! Archie!”
-Then many things seemed to happen at once. A circle of light sprang into being from an electric torch. She saw her pursuer stop in his tracks and blink. Then she saw his hand go to his side, and be pinioned there, and a pistol neatly snatched from it by someone behind him. And then between him and her a figure appeared, no Indian, but a stocky figure with bandy legs, a figure that whistled through its teeth like a groom and addressed her enemy in a tongue which fell like music on her ears.
-“Sae it’s you, my mannie? I’ll learn ye to frichten a leddy.”
-There was a sound of a violent impact of fist on chin and then the rattle of a skull on hard stone.
-“That’ll keep him quiet till the morn,” said the same voice. “I’ve gi’en that wheasel the same as he got on the *Corinna*.”
----
-For a little time and space disappeared for Janet. Overpowering relief and the sense of Archie beside her brought a happy stupor. She was conscious of kissing and fondling the hand which guided her, and murmuring idiotic endearments. They seemed to be descending stone steps, and then following long winding passages. Somewhere there was a light, and she realised that they were a party of four, but more often they moved in profound darkness. Then it seemed to her that they ascended, not by steps, but in a long slanting tunnel. The close air freshened, and at last with a scramble they came out into the night under a sky ablaze with stars. Luis held up his hand to enjoin silence, but Janet had no wish to speak. She was hugging Archie’s arm as if to make sure that he was a bodily presence and not a dream.
-They were in a little stone courtyard, on the edge of the forest, and at the far southern end of the Tronos del Rey.
-
-===Chinese===
-
-力气仿佛全从她身上走了，喉咙干得发不出一个字，双脚像灌了铅，方向感荡然无存。找地道已是无望；她只能像一只苍蝇徒然挣扎，等蜘蛛摸近。她已经感到他攫住她了。随即她麻木的唇间迸出最后一口恐怖的喘息，因为她忽然觉得落进了一个男人的怀抱。
-可那不是追她的人。即便感觉混乱，她仍听得见他跌跌撞撞朝她摸来。一个声音低低响在她耳边：“珍妮特，亲爱的，我在这儿！阿奇！”
-随后许多事仿佛一齐发生。一圈电筒的光亮了起来。她看见追她的人猛地收步，眨着眼。随后她看见他的手往腰间摸，却被死死按住，一支手枪被人从背后利落地抽走。接着在他和她之间现出一个人影，不是印第安人，是个矮壮的罗圈腿身影，那人从牙缝里打出马夫一样的呼哨，用一种在她耳中如闻仙乐的口音向她的敌人发话。
-“原来是你这小子？俺来教教你咋吓唬一位太太。”
-拳头撞下巴的一声闷响，随后是脑壳磕在硬石上的咔啦声。
-“这一下够他安生到明早，”还是那个声音，“俺给这只黄鼠狼的，跟‘科琳娜’号上那回一样。”
----
-有一小会儿，时间与空间从珍妮特那里消失了。排山倒海的解脱，加上阿奇就在身旁的感觉，带来一种幸福的昏沉。她知觉到自己吻着、抚着那只引路的手，喃喃说着痴话。他们像是在下石阶，随后又走长长的弯曲甬道。某处有光，她看清他们是四人一伙，但更多时候他们在深不见五指的黑暗里走。再后来她觉得是在上坡，不是台阶，而是一条长长的斜隧道。闷浊的空气清新起来，末了他们手脚并用地爬出，到了夜里，满天星斗烧得正旺。路易斯举手示意噤声，可珍妮特本来就一个字也不想说。她紧搂着阿奇的胳膊，仿佛要确认他是血肉之躯，不是一场梦。
-他们在一座小小的石头天井里，林海边缘，特罗诺斯-德尔雷山的最南端。
-
-===Original===
-
-It was the frontier of the jungle and creepers had encroached upon the stone, completely hiding the tunnel’s mouth, and making the courtyard look like a subsidence in the ruins. They were close to the camp, for voices sounded not a hundred yards away, and against the starlight they could see the pale flicker of fires.
-Luis signed to them to follow, and they scrambled out of the hollow into the forest, which was thick as moss, except for an occasional trail. “We must go carefully,” he whispered. “Carreras went out this evening to shoot for the pot. He may not have returned. It would not do to meet him.”
-Luis moved first with Archie at his heels, then Janet, and Hamilton brought up the rear. It was painful going, for chips and slivers of stone were everywhere embedded in the lush herbage and the stones were as unyielding as adamant. Janet felt her stockings and the fringes of her dress being slowly shredded. Then they reached an opening which she judged to be a trail. Luis took one look and then ducked his head, and the others crouched flat to conform.
-Janet wondered what was coming next. There was still the glow of sunset in the sky, and it made the aisle through which the trail ran a slender cleft of opaque unrevealing light. What came next was a dog. To her horror she found Carreras’s terrier breathing heavily at her shoulder. He had been trained not to bark, but he showed his recognition by shaking himself and sending the dew flying like a shower-bath.
-She glared at him, she threatened him, but the beast stood wagging his imbecile tail. He had found a friend, and was determined to let his master come up and share in the discovery.
-Luis did not wait for the meeting. He doubled back and clutched Archie’s arm.
-“The fellow will be here in a second,” he whispered. “We must show ourselves.﻿ ﻿… You know the road.﻿ ﻿… Here, take the hatchet.﻿ ﻿… I will try to divert them. Once at Agua Secreta you are safe. Quick!”
-The next five minutes were not for Janet a period of very clear consciousness. She was dragged to her feet, pulled through what seemed to be a fine-meshed sieve of creepers, and landed in a narrow avenue cut as if with a knife between two walls of forest. Then she seemed to be made to halt, and she had the feeling as if alone she was exposed to someone’s gaze, while the rest were hidden.﻿ ﻿…
-
-===Chinese===
-
-这里是丛林的边疆，藤蔓爬满了石头，把隧道口遮得严严实实，天井看上去像废墟里的一处塌陷。他们离营地很近，不出一百码就有人声，衬着星光，还望得见火堆惨白的摇曳。
-路易斯招手让他们跟上，他们爬出洼地进了林子。林子密得像苔藓，只偶尔有一条兽径。“得小心走，”他低声说，“卡雷拉斯傍晚出去打野味了。说不定还没回来。撞上他可不行。”
-路易斯在前，阿奇紧随，然后珍妮特，汉密尔顿殿后。路走得苦，碎石断片嵌满丰草，石头硬得赛玄铁，处处碋脚。珍妮特觉出长袜和裙裾正被一点点撕成条。随后他们到了一处豁口，她判断是一条兽径。路易斯看了一眼便低下头，其余的人也伏倒。
-珍妮特不知接下来是什么。天边还留着落日的余光，把兽径穿行的那道林廊照成一线不透明的、什么也看不透的亮。接下来来的是一条狗。她惊恐地发现卡雷拉斯的狸犬正伏在她肩头喘气。它受过不叫的训练，可它抖了抖身子，露水洒得像一阵淋浴，表示认出了她。
-她瞪它，她吓它，那畜生只管摇着它那条蠢尾巴。它找到了朋友，拿定主意要等主人赶来分享这个发现。
-路易斯不肯等这场会面。他折回来，抓住阿奇的胳膊。
-“那家伙一秒钟就到，”他低语，“咱们必须现身。……路你认得。……拿着这把斧子。……我去引开他们。一到阿瓜·塞克雷塔你们就安全。快！”
-接下来的五分钟，珍妮特的意识不很清楚。她被拽起来，拖过一道仿佛细筛般的藤网，落进一条窄径，那路像用刀在两堵林墙之间裁出来的。随后她像是被叫停，只觉自己独自暴露在谁的目光下，其余的人都藏着。……
-
-===Original===
-
-She heard a cry, heard a shot fired, heard other pistol shots from the direction of the camp.﻿ ﻿… And then she found herself running faster than she had ever run before in her life.
-Luis was last and he was urging them on. They were being pursued﻿—she heard a distant crashing in the undergrowth﻿—perhaps the trail twisted and someone was trying to take a shortcut. Then Luis’s clear whisper followed them. “I leave you. You know the road.﻿ ﻿… Do not for the love of God stop to fight.﻿ ﻿… I do not think you will be followed.﻿ ﻿… Say that I will be at Pacheco in thirty-six hours, no more. Adios!”
-She had no time to look behind, for Archie’s hand was dragging her, Archie whose game leg seemed to be performing miracles, but she had the sensation that Luis was no longer there. He had swerved to the right down a subsidiary path and was making mighty heavy going. His movements sounded like those of a bull rhinoceros; he was giving tongue, too, babbling loudly to himself. He will betray us all, she thought in a panic, and then she realised that this was his purpose. He was there to be followed.﻿ ﻿… Far back she heard a different kind of cry, the shouting of angry men on a scent which they have missed and recovered.
-After that it seemed that for hours they struggled and plunged and slipped, always keeping to some sort of trail, but tripped up by creepers, or slithering on greasy earth, or edging painfully through acres of cruel thorn. She used to be famous for her good wind, and had been able to stride from Glenraden to the highest top of Carnmor without a halt. But that had been in clear hill air, with a bright world of salt and heather at her feet and no goad except her fancy. It was a different matter to run through this choking sodden forest, with life as the stake﻿—Archie’s life and her own﻿—maybe, too, the fortunes of the campaign. The girl kept her mind savagely upon a single purpose﻿—to keep up with Archie, and to give him as little trouble as possible, for she knew by his laboured breathing that the strain must be terrible for a lame man.
-Hamilton, the leader, stopped. He was panting like a dog, but he had voice enough left to whisper hoarsely, “I hear nothing. Maister Lewis maun hae got the hale pack at his heels. They’ll no catch him this side o’ Martinmas. We maun be better than half road. Tak your breath, mem.”
-
-===Chinese===
-
-她听见一声喊，听见一声枪响，听见营地方向另外几声手枪。……随后她发现自己跑了起来，比平生任何时候都快。
-路易斯在最后，催着他们。有人在追——她听见远处灌木里的哗啦声——也许兽径拐了弯，有人想抄近道。随后路易斯清晰的低语追上他们：“我在这儿别过。路你们认得。……看在上帝份上，千万别停下打。……我想他们不会追你们。……请转告，我三十六小时内到帕切科，只多不少。再会！”
-她无暇回头，因为阿奇的手拽着她——阿奇那条病腿正创造奇迹——可她有一种感觉，路易斯已不在了。他拐向右边一条岔路，走得惊天动地。那动静听来像头公犀牛；他还一路出声，大声自言自语。他要出卖我们全体了，她惊慌地想，随即明白这正是他的用意。他就是要人来追他。……远处她听见另一种喊声，是一群怒汉丢失又寻回嗅迹时的吼叫。
-此后仿佛有几个钟头，他们挣扎、跌撞、打滑，始终顺着某种径走，却被藤蔓绊倒，在滑腻的泥土上出溜，一英亩一英亩地蹭过残忍的荆棘丛。她素来以脚力著称，能从格伦雷登一口气跨上卡恩莫尔的最高顶。可那是在清朗的山风里，脚下是盐沼与石楠的明亮世界，驱策她的只有兴致。如今是另一回事了：在这片憋气的湿林子里跑，押上的是性命——阿奇的命和她的命——说不定还有整场战局的成败。姑娘狠狠地把心钉在一个念头上——跟住阿奇，尽量不给他添累赘，因为从他喘息的艰难她知道，这对一个瘸腿人是何等的酷刑。
-领路的汉密尔顿停住了。他像狗一样喘，可还剩着声音沙哑地低语：“俺啥也听不见。路易斯先生准把那一整群都兜到脚后跟了。赶不到圣马丁节，他们撵不上他。咱们怕是走过一半路了。喘口气，太太。”
-
-===Original===
-
-But the merciful respite seemed only to last for a second. Again they were off, and now they seemed to be ascending. The ground was harder. They passed over banks of dry gravelly soil, and in places the roots of the trees showed as in a pinewood, instead of being buried deep in rank verdure. Once even there was a shelf of layered rock, and she had to give Archie a hand. But the gain in elevation told them nothing of their position, for it was that murky mulberry dusk in which the foreground is just visible, but everything else an impenetrable blur.
-They seemed to reach a summit, where curiously enough it was darker than below. After that it was flat for a little, with thinner vegetation but many thorns﻿—Janet felt her hands ache from their attentions. She was feeling a little more at ease. They were on the right road﻿—Hamilton seemed to have no doubt about that﻿—they could not be very far from their goal, and there was no sign of pursuit. Luis must have lifted the enemy cleverly off the scent. She wondered if he were safe.﻿ ﻿…
-It was Archie who stopped suddenly and put his hand to his head. “Hamilton!” he panted. “Listen! Do you hear anything?”
-Janet pushed her hair away from her ears. Somewhere back in the forest there was a sound like a little wind. But the night was very still.﻿ ﻿… She listened again, and in the heart of it she heard the unmistakable note of human speech.﻿ ﻿… And then suddenly it sounded much nearer, not a hundred yards away: “Oh! Quick,” she cried. “They’re almost up on us.”
-She was not quite right, for the acoustics of the place were strange. Actually at the moment the nearest of the pursuers was at least a quarter of a mile off. But all three had felt the ominous proximity of the sound, and all in their different ways reacted to the spur of fear. Hamilton, being of a stocky build, could not quicken his pace, for he had come nearly to the end of his running resources; instead he slowed down, and his hand fiddled with his belt. He would have preferred to fight. Janet got her second wind, and felt an extraordinary lightness and vigour. It was she now who dragged Archie. Inevitably they passed Hamilton, so when they suddenly came to the brink of the gorge she was leading the party.
-It was the kind of spectacle which cuts short the breath for the sheer marvel of its beauty.
-
-===Chinese===
-
-可这仁慈的喘息仿佛只有一秒。他们又上了路，而且像是在爬坡。地面硬了些。他们越过一道道干砾土坡，有几处树根裸露着，像在松林里，不再深埋在疯长的草莽下。有一段甚至是层岩搭的小台，她还得拉阿奇一把。可是升高的地势一点也没告诉他们身在何处，因为那是昏暗的桑葚色薄暮，近处刚看得见，其余一切是一团透不进的模糊。
-他们像是到了一处山顶，奇怪的是这里反倒比下面更暗。随后有一小段平地，草木稀了，荆棘却多——珍妮特的两只手被它们伺候得生疼。她心里松了些。路走对了——汉密尔顿对此似乎毫无怀疑——离目的地不会太远，也没有追兵的迹象。路易斯准是把敌人利利索索地引下了嗅迹。他现在安全么？……
-是阿奇忽然停住，手按在头上。“汉密尔顿！”他喘着说，“听！你们听见什么没有？”
-珍妮特把头发从耳后撩开。林子深处某处有一种小风似的声音。可夜里静得很。……她又听，在风声的心口听出了人语，错不了的。……随即那声音忽然近了许多，就在百码之内：“哦！快，”她喊，“他们快撵上了。”
-她说得不全对，因为此地声学古怪。其实那一刻，最近的追兵至少还在四分之一英里外。可三个人都感到了那声音的不祥的迫近，又都以各自的方式应了恐惧的鞭策。汉密尔顿身量矮壮，加快不了，他的跑力已近枯竭；他索性放慢，手在腰带上摸索。他宁可打一仗。珍妮特来了第二口气，觉出一股异样的轻健。这回是她拽着阿奇了。他们不可避免地越过了汉密尔顿，所以当他们突然来到峡谷边上时，领队的是她。
-那是那种叫人屏息的景象，单为它的美。
-
-===Original===
-
-From her feet the ground broke into a cliff, but a cliff not of stone but of soil, for it was all forested. The trees were set on so steep a gradient that two yards from her she was looking into branches reached commonly only by high-flying birds. The angle was not less than sixty degrees, but some strange adhesive quality in the soil enabled it to cling to this difficult foundation and support life. But the miracle lay in the depth. In that luminous purple night it ran down from layer to layer of darkness, keeping an exact perspective, till it seemed that it had sunk for miles. The cleft must go to the centre of the globe, and yet a bottom could be detected, though not discerned. Somewhere at an infinite distance below there was water﻿—the so-called Agua Secreta﻿—strong water, too, for out of the deeps rose the murmur of a furious river.
-From Janet’s feet a bridge flung out into the void. It looked like a ship’s bowsprit hanging over dark oceans, for the eye could not see its further abutment. And such a bridge! It was made of slats and twined osiers and lianas, solidly made, and its making was not of yesterday. But there was no planking to hide the abyss. Between the slats showed the naked void, and the slats were each a pace apart.
-“On ye gang,” a hoarse voice spoke behind. “It’s the brig we maun cross. Haud fast by the side-ropes, mem, and ye’ll no fa’. Sir Erchibald will keep haud o’ ye.”
-But Janet had no fear for herself. This lath strung across immensity was a beautiful thing.﻿ ﻿… Suddenly one half of it seemed to become brightly gilt, and she realised that the rim of the moon had lifted above a corner of hill.﻿ ﻿… And it meant safety! It was Archie she feared for, Archie with his crippled leg. She stepped cheerfully out on the bridge. “Hold tight, Archie dear, and go very slow. Balance yourself by my shoulder.”
-The crossing of that bridge was a comment upon the character of each of the three. Janet was in a kind of ecstasy. To be islanded between sky and earth was an intoxication, and every step was nearer home. If only Archie﻿ ﻿… ! Archie, painfully groping his way, minded the vertigo of it not at all, but he realised, as she did not, how slowly they moved and how imperative was haste.
-
-===Chinese===
-
-脚下的地面塌成一道崖，但不是石崖，是土崖，因为整个崖壁覆满森林。树木生在那么陡的坡上，离她两码远，她已是在俯瞰枝头——寻常只有高飞的鸟才到得了的枝头。坡度不下六十度，可泥土里某种奇异的黏性使它抓住这艰难的根基，养得活生命。奇迹却在深度。在那明净的紫夜里，它一层暗过一层地陷下去，透视丝毫不乱，仿佛陷下去有几英里。这道裂谷必是通到地心的，居然还探得出底，虽然看不清。极深极深的某处有水——就是所谓的阿瓜·塞克雷塔——还是烈性的水，因为深底升起一条狂怒的河的吼声。
-从珍妮特脚下，一座桥扑进虚空。它像一根船首斜桁悬在黑色的洋面上，因为眼睛望不见它的彼岸。而且是这样一座桥！木板条、绞缠的柳条和藤索扎成，扎得结实，年头也绝不止昨天。可是没有铺板来遮掩深渊。板条之间露出赤裸裸的空，板条与板条相距各有一步宽。
-“上吧，”身后一个沙哑的声音说，“这桥咱们非过不可。抓紧边索，太太，摔不了。阿奇博尔德爵士会攥着您。”
-可珍妮特不为自己害怕。这根横跨万丈的木条是件美的东西。……忽然它的一半像镀了亮金，她明白月轮的边缘已从一角山头升起。……那意味着安全！她怕的是阿奇，是拖着残腿的阿奇。她轻快地踏上桥去。“抓稳了，亲爱的阿奇，走慢一点。扶着我的肩膀找平衡。”
-过这座桥，是对三人各自性情的评注。珍妮特在一种出神的状态里。悬在天与地之间做一座孤岛，是一种沉醉，而且每一步都更挨近家。只要阿奇无事就好！……阿奇艰难地摸索着，全不顾那晕眩，可他同她一样明白，他们走得多慢，而火速何等要紧。
-
-===Original===
-
-As for Hamilton, the thing was to him pure torment, he was terrified, half out of his senses, but he doggedly plugged along because there was nothing else to be done. He was praying fervently and blaspheming steadily, and prayer and blasphemy continued till the first shot was fired. After that he was more at his ease.
-They were in the middle of the bridge when the pursuers reached the edge. A cry followed them, heard as clearly in that funnel as if it had been spoken in their ear, to halt and come back or someone would shoot. The warning was followed by a shot, fired wide.
-The last part of the journey was a nightmare for all three. Speed was an urgent matter, yet a slip would send them whirling into unplumbed gulfs. For Janet all the exhilaration was gone, and her heart was fluttering wildly. She was terrified for Archie, who had had some ugly slips and was leaning heavily on her arm. Also the gulf was now lit with silver moonshine. Before it had merely been a sensation of dark space, felt but not realised; now she could see its shimmering infinity, and something of the old terror of the Abyss began to clutch at her.
-Before she knew she was off the bridge and had pulled Archie beside her on to a tussock of dwarf arbutus. A deadly faintness was on her, and her head swam. Dimly she saw Hamilton busy with his hatchet.﻿ ﻿… What was he doing?﻿ ﻿… There were men on the bridge. She saw them clearly. They were getting nearer.﻿ ﻿…
-Then she realised. The fear of the Abyss came back to her. It seemed an awful thing to sacrifice men to it, even enemies. “Stop!” she pleaded. “You can’t. Let’s go on.﻿ ﻿…”
-“It’s my orders, mem,” said the other, stolidly cutting through the twisted lianas. “Maister Lewis says﻿—at all costs ye maun destroy the brig ahint you.”
-The pursuit realised what was happening. They were more than halfway across, and the moonlight was so bright that the visibility was like day. Janet could see each of the four figures distinctly. They were all of the Bodyguard. One of them, the foremost, seemed to be the man who had pursued her in the rotunda.
-A pistol shot struck the earth a yard from Hamilton.
-“Ye’ll maybe get hurt, mem,” he observed between his strokes. “Get you and the Captain in ahint the buss. I’m near finished.”
-But apprehension and horror held both Archie and Janet motionless. There was one other pistol shot, which went wide.
-
-===Chinese===
-
-至于汉密尔顿，这事于他是纯粹的酷刑，他吓坏了，半个魂都没了，可他还是一步一挪地往前拱，因为不这样无路可走。他一面热切祷告，一面不住渎神，祷告和渎神一直持续到第一枪打响。此后他倒安心了。
-他们正走在桥心，追兵到了崖边。一声呼喊追上他们，在那漏斗里听得清清楚楚，像贴着耳朵说的：站住，回来，不然开枪。警告之后是一枪，打得偏。
-最后一段路对三人是一场噩梦。火速万分要紧，可一步踩空就会叫他们旋进无底的深渊。珍妮特身上，那点醉意全没了，心狂跳不止。她怕的是阿奇，他已打了几次险滑，重重倚在她臂上。峡谷此刻又洒满了银月。先前那只是一种黑暗空间的感应，感得到却想不真；此刻她看得见它粼粼的无穷，深渊的旧恐开始攫住她。
-不知不觉她已下了桥，把阿奇拉到身边一丛矮杨梅树上。一阵要命的虚弱罩住她，头直发晕。她恍忽看见汉密尔顿在忙他的斧子。……他在干什么？……桥上有人。她看得清楚。他们在逼近。……
-随后她明白了。对深渊的恐惧又回来。拿人去喂它，哪怕是敌人，也是可怕的事。“住手！”她哀求道，“不行。咱们走吧。…”
-“这是命令，太太，”对方一边一下一下剁着绞缠的藤索，一边说，“路易斯先生说的——不惜一切，身后的桥必须毁掉。”
-追兵明白了正在发生什么。他们已过桥心，月光亮得视同白昼。珍妮特看得清那四条身影的每一个。全是卫队的人。最前面的那个，似乎就是大圆厅里追她的那个。
-一粒子弹打在离汉密尔顿一码的地上。
-“您兴许会挂彩，太太，”他一斧一斧之间说，“您和上尉躲到树丛后头去。我快弄完了。”
-可是忧惧和恐怖把阿奇和珍妮特都钉在了原地。又是一枪，还是打偏。
-
-===Original===
-
-The men on the bridge had stopped shooting and were labouring grimly in the race with death.﻿ ﻿… Supposing they won, thought Janet.﻿ ﻿… But they did not win. Very gently, without any sag or jerk, the bridge swung out into the gulf like a silver pendulum, and several little black things were shaken from it.
----
-Two hours later four of Peters’s troopers, patrolling up the long moraine of shale in one of the tributary glens of the Catalpas stream, came upon three very weary travellers, who were staggering knee-deep in the shingle. To their amazement they found that they were English﻿—two men and a woman, who asked to be taken to Pacheco. One of the men was lame, and he and the woman were set on horseback.
-When after midnight they reached the camp in the valley bottom their captain, Carlos Rivero, received the travellers with excitement. He fed them, but they made only a hasty meal, demanding at once to be taken to headquarters. At the place which is called Maximoras, but in the old speech Hatuelpec, Captain Rivero, who himself conducted them, was again surprised to be met by a fresh troop from Pacheco, which contained a woman. But it was the commander of this troop who gave Rivero the third and most shattering surprise of the night. For he recognised in him the Gobernador of the Gran Seco.
-
-===Chinese===
-
-桥上的人停了射击，闷头在一场与死亡的赛跑里挣扎。……倘若他们赢了呢，珍妮特想。……可他们没有赢。非常轻缓地，不塌也不坠，那桥像一根银摆荡出峡谷，几粒小小的黑东西从它身上抖了下去。
----
-两小时后，彼得斯手下四名骑警，在卡塔尔帕溪一条支谷长长的页岩碛上巡逻，撞见三个疲惫不堪的旅人，正在没膝的碎石里深一脚浅一脚。他们惊讶地发现竟是英国人——两男一女，要求带他们去帕切科。其中一个男人瘸着腿，他和那女人被扶上了马。
-午夜过后他们到达谷底的营地，队长卡洛斯·里韦罗激动地接待了旅人。他给他们吃的，他们只匆匆吃了几口，立刻要求带去指挥部。到了那处名叫马克西莫拉斯——古语叫哈图埃尔佩克——的地方，亲自护送的里韦罗队长又一次吃了一惊：迎面遇上帕切科新开来的另一队人马里，也有一个女人。可给里韦罗带来当晚第三个、也是最惊心动魄一惊的，是这一队的指挥官。因为他认出，那人竟是大旱原的总督。

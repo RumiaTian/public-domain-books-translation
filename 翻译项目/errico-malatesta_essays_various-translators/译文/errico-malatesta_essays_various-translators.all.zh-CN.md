@@ -1,468 +1,3 @@
-## A Bit of Theory / 一点理论
-===Original===
-
-Rebellion is rumbling on all sides. Here, it is the expression of an idea; there, the result of need; more often it is the consequence of a network of needs and ideas which reciprocally give rise to and reinforce one another. It devotes its attention to the causes of social ills or it follows a side issue, it is conscious or instinctive, it is humane or brutal, generous or narrow and selfish, but it is steadily growing and spreading.
-This is history in the making, and it is useless to waste one’s time complaining of the course it takes, because this course has been laid out by all the evolution that went before.
-But history is made by men, and since we do not wish to be mere passive and indifferent spectators of the historic tragedy, since we wish to cooperate with all our strength in bringing about the circumstances which seem to us the most favourable to our cause, we must have some standard to guide us in judging the events that occur, and especially in choosing the position that we will occupy in the struggle.
-The end justifies the means. This maxim has been greatly slandered. As a matter of fact, it is the universal guide to conduct.
-One might better express it thus: each end carries with it its own means. The morality or immorality lies in the end sought; there is no option as to the means.
-Once one has decided upon the end in view, whether by choice or by necessity, the great problem of life is to find the means which, according to the circumstances, will lead most surely and economically to the desired end. The way in which this problem is solved determines, as far as human will can determine, whether a man or a party reaches the goal or not, is useful to the cause or﻿—without meaning to﻿—serves the opposite side. To have found the right means is the whole secret of the great men and great parties that have left their mark in history.
-The object of the Jesuits is, for the mystics, the glory of God, and for the others the power of the Company of Jesus. They must, therefore, endeavour to degrade the masses, terrorise them, and keep them in submission. The object of the Jacobins and all authoritarian parties, who believe themselves to be in possession of absolute truth, is to force their ideas upon the common herd and to bind humanity upon the Procrustean bed of their beliefs.
-
-===Chinese===
-
-反叛在四面八方轰然作响。在这里，它是一种观念的表达；在那里，它是需要的结果；而更多的时候，它是一张由种种需要与观念交织而成的网，二者相互引发、相互强化。它有时专注于社会弊病的根源，有时又纠缠于枝节问题；它有时是自觉的，有时是本能的；有时是仁慈的，有时是残暴的；有时慷慨，有时狭隘自私——但它正在稳步壮大、不断蔓延。
-这就是正在书写之中的历史，为它所走的路线而怨天尤人是徒劳的，因为这条路线是由此前全部的历史演进铺设而成的。
-但历史是由人创造的，既然我们不愿做这场历史悲剧中消极冷漠的旁观者，既然我们愿以全部力量促成在我们看来最有利于我们事业的条件，我们就必须有某种标准来指引我们评判所发生的事件，尤其是指引我们选择自己在斗争中将要占据的立场。
-目的证明手段正当。这句格言遭到了极大的诽谤。事实上，它是人们行为的普遍准则。
-或许可以更好地这样表述：每一个目的都自带其手段。道德或不道德在于所追求的目的；至于手段，则无从选择。
-一旦确定了所追求的目的——无论是出于选择还是出于必然——人生的重大问题就在于找到那些依具体情况而定、能最稳妥、最经济地导向预期目的的手段。这个问题解决得如何，就在人的意志所能决定的范围内，决定了一个人或一个政党能否达到目标，是有益于事业，还是——并非出于本意——反而为对方效了劳。找到正确的手段，正是那些在历史上留下印记的伟人和大党的全部秘诀。
-耶稣会士的目标，对神秘主义者而言是上帝的荣耀，对其他人而言则是耶稣会的权力。因此，他们必须竭力使民众堕落、恐吓民众、令民众屈服。雅各宾派以及所有自以为掌握绝对真理的权威主义政党，其目标则是把自己的观念强加于芸芸众生，把人类绑死在他们信条的普罗克拉斯提斯之床上。
-
-===Original===
-
-With us it is otherwise; entirely different is our goal and very different, therefore, must be our means.
-We are not fighting to put ourselves in the place of the exploiters and oppressors of today, nor are we fighting for the triumph of an abstract idea. We are not like that Italian patriot who said, “What matters it if all the Italians die of hunger, provided Italy be great and glorious.” Neither do we resemble that comrade who admitted that he would not care if three-fourths of the human beings were massacred, provided Humanity was free and happy.
-We wish men to be happy﻿—all men, without exception. We wish every human being to be free to develop and live as happily as possible. And we believe that this freedom, this happiness, cannot be given to men by any man or any party; but that all men must, by their own efforts, discover the conditions of happiness and win them. We believe that only the most thorough application of the principle of solidarity can put an end to struggle, oppression, and exploitation; and that solidarity can come only as a result of a voluntary agreement, an intentional and spontaneous harmonizing of interests.
-For us, therefore, everything that aims to destroy economic or political oppression, everything that helps to raise the moral and intellectual level of humanity, to make men conscious of their rights and their power and to get them to look after their interests themselves, everything that arouses hatred of oppression and promotes human brotherhood, brings us nearer to our goal and, therefore, is desirable﻿—subject only to a quantitative calculation as to how to secure, with the resources available, the maximum useful result.
-And, per contra, anything is undesirable, because opposed to our aim, which seeks to preserve the present state of things, or to sacrifice a man, against his will, to the triumph of a principle.
-What we desire is the triumph of love and freedom. But does that mean that we refrain from using violent means? Not at all. The means we employ are those that circumstances make possible or necessary. It is true that we would prefer not to hurt a hair of anybody’s head; we would like to wipe away all tears and not to cause any to be shed. But the fact is that we have to make our fight in the world as it is, or else be condemned to be nothing but fruitless dreamers.
-
-===Chinese===
-
-我们的情况则不然；我们的目标截然不同，因而我们的手段也必然大不相同。
-我们斗争不是为了取代今日的剥削者与压迫者，也不是为了某种抽象观念的胜利。我们不像那位意大利爱国者，他说过：“只要意大利伟大而光荣，哪怕所有意大利人都饿死又何妨。”我们也不像那位同志，他承认只要人类自由幸福，哪怕四分之三的人类遭到屠杀，他也毫不在意。
-我们希望人们幸福——所有的人，无一例外。我们希望每一个人都能自由地发展、尽可能幸福地生活。我们相信，这种自由、这种幸福，不是任何一个人或任何政党所能赐予的；一切人都必须通过自己的努力，去发现幸福的条件并赢得这些条件。我们相信，只有最彻底地贯彻团结互助的原则，才能终结斗争、压迫与剥削；而团结只能来自自愿的协议，来自各种利益之间有意的、自发的协调。
-因此，对我们而言，一切旨在摧毁经济或政治压迫的东西，一切有助于提高人类的道德与智识水平、使人意识到自身的权利与力量、促使人们自己照管自己利益的东西，一切唤起对压迫的仇恨、促进人类兄弟情谊的东西，都使我们更接近目标，因而都是可取的——只须在量的方面作一番权衡：如何以现有的力量获取最大的有益成果。
-反之，一切谋求维持现状的东西，或违背人的意愿把人牺牲于某种原则之胜利的东西，都是不可取的，因为它们与我们的目标相悖。
-我们渴望的是爱与自由的胜利。但这难道意味着我们拒绝使用暴力的手段吗？绝非如此。我们所采用的手段，是环境使之成为可能或必要的那些手段。诚然，我们宁愿不伤任何人一根毫发；我们愿拭去一切眼泪而不制造任何眼泪。但事实是，我们必须在现实世界中进行我们的斗争，否则就注定只能是徒劳的空想家。
-
-===Original===
-
-The day will come, we firmly believe, when it will be possible to work for men’s happiness without doing any harm either to oneself or to others. Today this is not possible. Even the purest and gentlest of martyrs, one who, for the triumph of the right, would let himself be dragged to the scaffold without resistance, blessing his persecutors like the Christ of the legend, even such a one would still be doing much harm. Apart from the harm that he would be doing to himself﻿—which, after all, counts for something﻿—he would cause all those who love him to shed bitter tears.
-The main problem always, therefore, in all the acts of our life, is to choose the lesser evil, to try to accomplish the largest possible total of good with the least possible harm.
-Humanity drags painfully along under the weight of political and economic oppression. It is stupefied, degraded, killed﻿—and not always slowly﻿—by poverty, slavery, ignorance, and their consequences. For the maintenance of this state of things there exist powerful military and police organisations which meet any serious attempt at a change with prison, hanging, and massacre. There is no peaceful, legal way of getting out of this situation﻿—and that is perfectly natural because the laws are made by the privileged class in order to protect their privileges. Against the physical force that blocks our way there is no appeal except to physical force﻿—there can be no revolution except a violent one.
-There is no doubt that the revolution will cause much misfortune, much suffering. But it might cause a hundred times more and it would still be a blessing compared to what we endure today.
-It is a well-known fact that in a single battle more people are killed than in the bloodiest of revolutions. It is a well-known fact that millions of children of tender age die every year for lack of care, that millions of workers die prematurely of the disease of poverty, that the immense majority of people lead stunted, joyless, and hopeless lives, that even the richest and most powerful are much less happy than they might be in a society of equals, and that this state of things has lasted from time immemorial. Without a revolution it would last indefinitely, whereas one single revolution which went right to the causes of the evil could put humanity for all time on the road to happiness.
-So let the revolution come!
-
-===Chinese===
-
-我们坚信，总有一天，人们将能够在既不伤害自己也不伤害他人的情况下为人类的幸福而工作。今天这还不可能。即使是最纯洁、最温和的殉道者——一个为了正义的胜利，愿意像传说中的基督那样祝福迫害者、不作任何抵抗地被拖上断头台的人——即便是这样的人，也仍在造成许多伤害。且不说他对自己造成的伤害——这毕竟也该算数——他还会使所有爱他的人流下痛苦的眼泪。
-因此，在我们一生的一切行为中，主要的问题始终是两害相权取其轻，是以尽可能小的伤害去成就尽可能大的善。
-人类在政治和经济压迫的重压下艰难前行。贫困、奴役、愚昧及其种种后果使它麻木、堕落、死亡——而且并不总是缓慢地死亡。为了维持这种状态，存在着强大的军事和警察组织，它们以监禁、绞刑和屠杀来对付任何认真的变革尝试。不存在和平的、合法的出路——这是完全自然的事，因为法律是由特权阶级制定的，目的在于保护他们的特权。面对挡住我们去路的物理力量，除了诉诸物理力量之外别无他途——革命只能是暴力的革命。
-毫无疑问，革命会造成许多不幸、许多苦难。但即使它造成的苦难再多上一百倍，与我们今日所忍受的相比，它仍然是一种福音。
-众所周知，单单一场战役中死去的人，就比最血腥的革命中被杀的人还要多。众所周知，每年有数百万年幼的儿童因缺乏照料而死去，有数百万工人因贫困这一疾病而早逝，绝大多数人过着畸形的、无欢乐、无希望的生活，即使是最富有、最有权势的人，其幸福也远不及他们在平等者的社会中本可能享有的那样，而且这种状态自古以来就一直延续着。没有革命，它将无限期地延续下去；而一场直捣祸根的革命，则能一劳永逸地把人类送上通往幸福的道路。
-所以，让革命到来吧！
-
-===Original===
-
-Every day that it delays means an enormous mass of suffering inflicted on mankind. Let us work so that it shall come quickly and shall be the kind of revolution we must have in order to put an end to all oppression and exploitation.
-It is through love of mankind that we are revolutionists; it is not our fault if history drives us to this painful necessity.
-Therefore, for us and for all those who look at things as we do, each piece of propaganda or of direct action, whether by word or deed, whether done by a group or by an individual, is good when it helps to bring the revolution nearer and make it easier, when it helps to gain for the revolution the conscious cooperation of the masses and to give it that character of universal liberation without which we might, indeed, have a revolution, but not the revolution that we desire. And it is specially in connection with a revolution that we must keep in mind the principle of using the most economical means, because here the cost is figured up in human lives.
-We know too well the terrible material and moral conditions in which the working class lives not to be able to understand the acts of hatred, vengeance, and even ferocity which may occur. We understand how there can be some of the oppressed who, having always been treated by the bourgeoisie with the most shameful cruelty, having always seen that anything is permitted to those who have the power, may say to themselves some fine day when they have the power, “Now we will do what the bourgeois used to do.” We understand how it can happen in the fever of battle that some people, naturally kindhearted but not prepared by long moral training﻿—very difficult under present conditions﻿—may lose sight of the goal to be reached and may regard violence as an end in itself and let themselves be swept along to savage excesses.
-But it is one thing to understand and excuse, and another thing to recommend. Those are not the kind of deeds that we can accept, encourage, and imitate. We must, indeed, be resolute and energetic, but we must try never to go beyond what is absolutely necessary. We must be like the surgeon, who cuts when he must but avoids causing needless suffering. In a word, we should be guided by love for mankind, for all mankind.
-
-===Chinese===
-
-革命每拖延一天，就意味着强加给人类的一大笔苦难。让我们努力使它尽快到来，并使它成为我们为终结一切压迫与剥削所必须有的那种革命。
-我们是因为热爱人类才成为革命者的；如果历史把我们逼到这一痛苦的必然境地，那不是我们的过错。
-因此，对我们以及所有与我们看法相同的人来说，每一次宣传或直接行动——无论以言语还是以行动，无论由团体还是由个人进行——只要它有助于使革命更临近、更易实现，只要它有助于为革命赢得大众的自觉合作，并赋予它那种普遍解放的性质（没有这种性质，我们或许也能有一场革命，但不会有我们所渴望的革命），它就是好的。而恰恰是在革命的问题上，我们必须牢记采用最经济手段的原则，因为在这里，代价是以人的生命来结算的。
-我们太清楚工人阶级生活于其中的可怕的物质与精神状况了，因此不会不理解那些出于仇恨、复仇、甚至残忍的行为。我们理解，为什么有些被压迫者——他们始终受到资产阶级最无耻的残酷对待，始终看到凡有权者皆可为所欲为——会在自己大权在握的某个美好日子里对自己说：“现在我们要干资产阶级过去所干的事了。”我们理解，在战斗的狂热之中，怎么会有人——天性善良，却未经长期的道德训练（在目前的条件下这种训练极为困难）——忘却了所要达到的目标，把暴力本身当作目的，任凭自己被裹挟着走向野蛮的过火行为。
-但是，理解并宽恕是一回事，推荐又是另一回事。那不是我们所能接受、鼓励和仿效的行为。我们固然必须坚决果断、雷厉风行，但我们必须力求决不超过绝对必要的限度。我们必须像外科医生那样，该下刀时下刀，却避免造成不必要的痛苦。一句话，我们应当以对人类——对全体人类——的爱为指引。
-
-===Original===
-
-We consider this love for mankind as the moral basis, the very seed of our social programme; we believe that only by conceiving of the revolution as the great human jubilee, as the liberation and fraternizing of all men, to whatever class or party they may have belonged﻿—only in this way can our ideal be made real.
-Brutal revolt will undoubtedly occur, and it may, indeed, help to give the last great blow which shall overthrow the present system; but if it is not steadied by revolutionists acting for an ideal, it will devour itself.
-Hate does not create love: with hatred one cannot rebuild the world. And a revolution inspired by hate either would fail completely or else would lead to fresh oppression, which might, indeed, be called “anarchist,” as the present Governments are called “liberal,” but which would nonetheless be oppression and would not fail to bring about all the conditions that oppression inevitably produces.
-
-===Chinese===
-
-我们把这种对人类的爱视为我们社会纲领的道德基础，视为它的真正种子；我们相信，只有把革命设想为人类的伟大庆典，设想为一切人的解放与亲如兄弟的团结——无论他们从前属于哪个阶级或政党——只有这样，我们的理想才能变为现实。
-残暴的反抗无疑会发生，它甚至可能有助于给现行制度以最后的致命一击；但如果没有为理想而行动的革命者对它加以稳固的引导，它将吞噬它自己。
-仇恨不能创造爱：怀着仇恨不可能重建世界。一场由仇恨所激励的革命，要么彻底失败，要么导致新的压迫——这种压迫或许也会被称为“无政府主义”的压迫，正如现今的各国政府被称为“自由主义的”政府一样，但它终究是压迫，而且不可避免地会带来压迫所必然产生的一切条件。
-
-## Anarchism and Syndicalism / 无政府主义与工团主义
-===Original===
-
-The question of the position to be taken in relation to the Labour movement is certainly one of the greatest importance to Anarchists.
-In spite of lengthy discussions and of varied experiences, a complete accord has not yet been reached﻿—perhaps because the question does not admit of a complete and permanent solution, owing to the different conditions and changing circumstances in which we carry on the struggle.
-I believe, however, that our aim may suggest to us a criterion of conduct applicable to the different contingencies.
-We desire the moral and material elevation of all men; we wish to achieve a revolution which will give to all liberty and well-being, and we are convinced that this cannot be done from above by force of law and decrees, but must be done by the conscious will and the direct action of those who desire it.
-We need, then, more than any the conscious and voluntary cooperation of those who, suffering the most by the present social organisation, have the greatest interest in the Revolution.
-It does not suffice for us﻿—though it is certainly useful and necessary﻿—to elaborate an ideal as perfect as possible, and to form groups for propaganda and for revolutionary action. We must convert as far as possible the mass of the workers, because without them we can neither overthrow the existing society nor reconstitute a new one. And since to rise from the submissive state in which the great majority of the proletarians now vegetate, to a conception of Anarchism and a desire for its realisation, is required an evolution which generally is not passed through under the sole influence of the propaganda; since the lessons derived from the facts of daily life are more efficacious than all doctrinaire preaching, it is for us to take an active part in the life of the masses, and to use all the means which circumstances permit to gradually awaken the spirit of revolt, and to show by these facts the path which leads to emancipation.
-Amongst these means the Labour movement stands first, and we should be wrong to neglect it. In this movement we find numbers of workers who struggle for the amelioration of their conditions. They may be mistaken as to the aim they have in view and as to the means of attaining it, and in our view they generally are. But at least they no longer resign themselves to oppression nor regard it as just﻿—they hope and they struggle.
-
-===Chinese===
-
-对劳工运动应采取何种立场的问题，对无政府主义者来说无疑是一个极其重大的问题。
-尽管经过长久的讨论和多样的实践，至今仍未达成完全的一致——也许是因为这个问题不容许一个完备而恒久的解决方案，因为我们进行斗争的条件各不相同、环境不断变化。
-然而我相信，我们的目标可以为我们提示一条适用于各种偶然事变的行动准则。
-我们希望全人类在道德和物质上都得到提升；我们希望实现一场给所有人带来自由与福祉的革命；我们坚信，这不可能依靠法律和法令的强制自上而下地完成，而必须由渴望它的人们以自觉的意志和直接的行动来完成。
-因此，我们比任何人都更需要那些在现行社会制度下受苦最深、对革命利害关系最大的人们的自觉自愿的合作。
-对我们来说，仅仅——尽管这当然是有用和必要的——阐发一种尽可能完善的理想，并为宣传和革命行动建立团体，是不够的。我们必须尽可能地转化工人群众，因为没有他们，我们既不能推翻现存社会，也不能重建一个新社会。而要从目前绝大多数无产者所处的那种逆来顺受的麻木状态，上升到对无政府主义的理解和对实现它的渴望，需要经历一个演化过程，这一过程通常不能单靠宣传的影响来完成；既然从日常生活的事实中得来的教训比一切教条式的说教都更有成效，我们就应当积极参与群众的生活，利用环境所允许的一切手段去逐步唤醒反抗精神，并通过这些事实指明通往解放的道路。
-在这些手段中，劳工运动居于首位，忽视它将是我们的错误。在这场运动中，我们见到成群的工人为改善自身境况而斗争。他们对自己所追求的目标和实现目标的手段可能有误解——在我们看来通常也确实如此——但至少他们不再屈从于压迫，不再把压迫视为理所当然了——他们怀有希望，并且进行斗争。
-
-===Original===
-
-We can more easily arouse in them that feeling of solidarity towards their exploited fellow-workers and of hatred against exploitation which must lead to a definitive struggle for the abolition of all domination of man over man. We can induce them to claim more and more, and by means more and more energetic; and so we can train ourselves and others to the struggle, profiting by victories in order to exalt the power of union and of direct action, and bring forward greater claims, and profiting also by reverses in order to learn the necessity for more powerful means and for more radical solutions.
-Again﻿—and this is not its least advantage﻿—the Labour movement can prepare those groups of technical workers who in the revolution will take upon themselves the organisation of production and exchange for the advantage of all, beyond and against all governmental power.
-But with all these advantages the Labour movement has its drawbacks and its dangers, of which we ought to take account when it is a question of the position that we as Anarchists should take in it.
----
-Constant experience in all countries shows that Labour movements, which always commence as movements of protest and revolt, and are animated at the beginning by a broad spirit of progress and human fraternity, tend very soon to degenerate; and in proportion as they acquire strength, they become egoistic, conservative, occupied exclusively with interests immediate and restricted, and develop within themselves a bureaucracy which, as in all such cases, has no other object than to strengthen and aggrandise itself.
-It is this condition of things that has induced many comrades to withdraw from the Trade Union movement, and even to combat it as something reactionary and injurious. But the result has been that our influence diminished accordingly, and the field was left free to those who wished to exploit the movement for personal or party interests that had nothing in common with the cause of the workers’ emancipation. Very soon there were only organisations with a narrow spirit and fundamentally conservative, of which the English Trade Unions are a type; or else Syndicates which, under the influence of politicians, most often “Socialist,” were only electoral machines for the elevation into power of particular individuals.
-
-===Chinese===
-
-我们能够更容易在他们心中唤起对受剥削的工友的团结之情和对剥削的仇恨，这种情感必将导向一场消灭一切人对人的统治的最终斗争。我们能够促使他们提出越来越多的要求，并采用越来越有力的手段；这样，我们就可以锻炼自己和他人进行斗争，利用胜利来弘扬联合与直接行动的力量、提出更高的要求，也利用挫折来认识更有力的手段和更彻底的解决方案的必要。
-再者——这并非劳工运动最不重要的好处——劳工运动能够培养出那些技术工人团体，在革命中，他们将承担起为全体人的利益而组织生产和交换的任务，超越并对抗一切政府权力。
-然而，劳工运动在具备这一切优点的同时，也有它的弊端和危险；当涉及我们无政府主义者应在其中采取何种立场时，我们必须把这些弊端和危险考虑在内。
----
-各国的一贯经验表明：劳工运动起初总是作为抗议和反抗的运动而兴起，最初怀着广泛的进步精神和人类博爱的精神，但很快便趋于蜕化；而且随着力量的增长，它们变得自私、保守，只关心眼前的、狭隘的利益，并在自身内部发展出一个官僚层，而正如一切此类情形一样，这个官僚层除了巩固和扩张自身之外别无其他目的。
-正是这种状况使许多同志退出了工会运动，甚至把它当作反动和有害的东西来反对。但其结果是，我们的影响随之减小，把地盘拱手让给了那些想要为个人或党派利益而利用这场运动的人——这些利益与工人解放事业毫无共同之处。很快，那里只剩下心胸狭隘、本质上保守的组织，英国式的工会便是其典型；否则就是一些在政客——多半是“社会主义者”——影响下的辛迪加，它们不过是把特定个人捧上权力宝座的选举机器。
-
-===Original===
-
-Happily, other comrades thought that the Labour movement always held in itself a sound principle, and that rather than abandon it to the politicians, it would be well to undertake the task of bringing them once more to the work of achieving their original aims, and of gaining from them all the advantages they offer to the Anarchist cause. And they have succeeded in creating, chiefly in France, a new movement which, under the name of “Revolutionary Syndicalism,” seeks to organise the workers, independently of all bourgeois and political influence, to win their emancipation by the direct action of the wage-slaves against the masters.
-That is a great step in advance; but we must not exaggerate its reach and imagine, as some comrades seem to do, that we shall realise Anarchism, as a matter of course, by the progressive development of Syndicalism.
-Every institution has a tendency to extend its functions, to perpetuate itself, and to become an end in itself. It is not surprising then, if those who have initiated the movement, and take the most prominent part therein, fall into the habit of regarding Syndicalism as the equivalent of Anarchism, or at least as the supreme means, that in itself replaces all other means, for its realisation. But that makes it the more necessary to avoid the danger and to define well our position.
-Syndicalism, in spite of all the declarations of its most ardent supporters, contains in itself, by the very nature of its function, all the elements of degeneration which have corrupted Labour movements in the past. In effect, being a movement which proposes to defend the present interests of the workers, it must necessarily adapt itself to existing conditions, and take into consideration interests which come to the fore in society as it exists today.
-Now, in so far as the interests of a section of the workers coincide with the interests of the whole class, Syndicalism is in itself a good school of solidarity; in so far as the interests of the workers of one country are the same as those of the workers in other countries, Syndicalism is a good means of furthering international brotherhood; in so far as the interests of the moment are not in contradiction with the interests of the future, Syndicalism is in itself a good preparation for the Revolution. But unfortunately this is not always so.
-
-===Chinese===
-
-所幸另一些同志认为，劳工运动本身始终包含着一个健全的原则，与其把它抛弃给政客们，不如承担起这样的任务：使劳工运动重新回到实现其原有目标的道路上来，并从中获取它们能为无政府主义事业提供的一切益处。他们成功地——主要是在法国——创立了一场新运动，这场运动以“革命工团主义”为名，力求使工人独立于一切资产阶级的和政治的影响之外组织起来，通过雇佣奴隶对雇主的直接行动去赢得自身的解放。
-这是一个巨大的进步；但我们不可夸大其意义，也不可像某些同志似乎做的那样，想象我们将随着工团主义的逐步发展自然而然地实现无政府主义。
-每一种机构都有扩大自身职能、使自己永存、把自身变成目的本身的倾向。因此，如果那些发起这场运动并在其中起最重要作用的人，习惯于把工团主义看作无政府主义的等同物，或至少看作一种自足的最高手段——它本身可以取代其他一切手段——来实现无政府主义，那就不足为奇了。但这恰恰更使我们有必要避开这种危险，明确地界定我们的立场。
-工团主义，尽管其最热烈的支持者有种种宣言，但就其职能的性质而言，其自身包含着过去曾使劳工运动腐化的一切蜕化因素。实际上，作为一场旨在捍卫工人眼前利益的运动，它必然要适应现存条件，必须考虑到在今日存在的社会中走到前台的种种利益。
-当然，只要一部分工人的利益与整个阶级的利益相一致，工团主义本身就是一所良好的团结学校；只要一国工人的利益与他国工人的利益相同，工团主义就是促进国际兄弟情谊的良好手段；只要眼前的利益与未来的利益不相矛盾，工团主义本身就是对革命的良好准备。但不幸的是，情况并非总是如此。
-
-===Original===
-
-Harmony of interests, solidarity amongst all men, is the ideal to which we aspire, is the aim for which we struggle; but that is not the actual condition, no more between men of the same class than between those of different classes. The role today is the antagonism and the interdependence of interests at the same time: the struggle of each against all and of all against each. And there can be no other condition in a society where, in consequence of the capitalist system of production﻿—that is to say, production founded on monopoly of the means of production and organised internationally for the profit of individual employers﻿—there are, as a rule, more hands than work to be done, and more mouths than bread to fill them.
-It is impossible to isolate oneself, whether as an individual, as a class, or as a nation, since the condition of each one depends more or less directly on the general conditions of the whole of humanity; and it is impossible to live in a true state of peace, because it is necessary to defend oneself, often even to attack, or perish.
-The interest of each one is to secure employment, and as a consequence one finds himself in antagonism﻿—i.e., in competition﻿—with the unemployed of one’s country and the immigrants from other countries. Each one desires to keep or to secure the best place against workers in the same trade; it is the interest of each one to sell dear and buy cheap, and consequently as a producer he finds himself in conflict with all consumers, and again as consumer finds himself in conflict with all producers.
-Union, agreement, the solidary struggle against the exploiters﻿—these things can only obtain today in so far as the workers, animated by the conception of a superior ideal, learn to sacrifice exclusive and personal interests to the common interest of all, the interests of the moment to the interests of the future; and this ideal of a society of solidarity, of justice, of brotherhood, can only be realised by the destruction, done in defiance of all legality, of existing institutions.
-
-===Chinese===
-
-利益的和谐、一切人之间的团结，是我们向往的理想，是我们为之奋斗的目标；但这不是现实状况，无论在同一阶级的人之间还是在不同阶级的人之间，都谈不上。今日的现实是利益的对立与相互依存并存：每个人对所有人的斗争和所有人对每个人的斗争。而且在这样一个社会里——由于资本主义生产体系，也就是说，建立在生产资料垄断之上、为个别雇主的利润而按国际规模组织起来的生产体系——人手通常比要做的工作多，吃饭的嘴通常比充饥的面包多，除此之外不可能有别的状况。
-无论作为个人、阶级还是民族，都不可能把自己孤立起来，因为每个人的处境都或多或少直接依赖于全人类的总体状况；也不可能生活在真正的和平状态之中，因为必须自卫，甚至常常必须进攻，否则就灭亡。
-每个人的利益都是保住工作，因此他发现自己与本国失业者和来自他国的移民处于对立——即竞争——之中。每个人都想保住或谋得最好的职位，而与同一行业的工人相争；每个人的利益都是卖得贵、买得便宜，因此作为生产者，他与全体消费者相冲突，而作为消费者，他又与全体生产者相冲突。
-联合、协议、针对剥削者的团结斗争——这些在今日只有在这种程度上才可能实现：工人们在一种更高理想的观念激励下，学会为所有人的共同利益牺牲排他的个人利益，为未来的利益牺牲眼前的利益；而这种团结、正义、博爱的社会理想，只有蔑视一切合法性、摧毁现存制度才能实现。
-
-===Original===
-
-To offer to the workers this ideal; to put the broader interests of the future before those narrower and immediate; to render the adaptation to present conditions impossible; to work always for the propaganda and for action that will lead to and will accomplish the Revolution﻿—these are the objects we as Anarchists should strive for both in and out of the Unions.
-Trade Unionism cannot do this, or can do but little of it; it has to reckon with present interests, and these interests are not always, alas! those of the Revolution. It must not too far exceed legal bounds, and it must at given moments treat with the masters and the authorities. It must concern itself with the interests of sections of the workers rather than the interests of the public, the interests of the Unions rather than the interests of the mass of the workers and the unemployed. If it does not do this, it has no specific reason for existence; it would then only include the Anarchists, or at most the Socialists, and would so lose its principal utility, which is to educate and habituate to the struggle the masses that lag behind.
-Besides, since the Unions must remain open to all those who desire to win from the masters better conditions of life, whatever their opinions may be on the general constitution of society, they are naturally led to moderate their aspirations, first so that they should not frighten away those they wish to have with them, and next because, in proportion as numbers increase, those with ideas who have initiated the movement remain buried in a majority that is only occupied with the petty interests of the moment.
-Thus one can see developing in all Unions, that have reached a certain position of influence, a tendency to assure, in accord with rather than against the masters, a privileged situation for themselves, and so create difficulties of entrance for new members, and for the admission of apprentices in the factories; a tendency to amass large funds that afterwards they are afraid of compromising; to seek the favour of public powers; to be absorbed, above all, in cooperation and mutual benefit schemes; and to become at last conservative elements in society.
-
-===Chinese===
-
-把这一理想献给工人；把未来更宽广的利益置于眼前狭隘的利益之上；使适应现状成为不可能；始终为宣传和那种将导向并完成革命的行动而工作——这些就是作为无政府主义者的我们在工会内外都应力求做到的目标。
-工会主义做不到这些，或者只能做到很少一点；它必须顾及眼前的利益，而这些利益，唉！并不总是革命的利者——并不总是与革命的利益相一致。它不能过分逾越法律的界限，它必须在特定的时刻与雇主和当局打交道。它必须关心工人中某些行业的利益甚于公众的利益，关心工会的利益甚于广大工人和失业者的利益。如果它不这样做，它就失去了存在的特殊理由；那样它就只会容纳无政府主义者，至多再加上社会主义者，从而失去它的主要功用——教育并训练那些落后的群众去进行斗争。
-此外，由于工会必须向所有渴望从雇主那里赢得更好的生活条件的人开放，无论他们对社会总体结构的看法如何，工会自然会被引向节制自己的抱负：首先是为了不吓跑那些它希望争取的人，其次是因为，随着人数增加，那些曾发起运动的、有思想的人便被埋没在只关心眼前琐细利益的多数之中。
-于是可以看到，在一切达到相当影响地位的工会里，都发展出一种倾向：与雇主协调而非对抗，为自己谋得一个特权地位，从而给新会员的加入、给工厂学徒的录用设置困难；一种囤积大笔基金、此后又怕使之陷入危险的倾向；一种讨公共权力欢心的倾向；尤其是沉浸于合作与互助保险方案之中；最终成为社会中的保守因素。
-
-===Original===
-
-After having stated this, it seems clear to me that the Syndicalist movement cannot replace the Anarchist movement, and that it can serve as a means of education and of revolutionary preparation only if it is acted on by the Anarchistic impulse, action, and criticism.
-Anarchists, then, ought to abstain from identifying themselves with the Syndicalist movement, and to consider as an aim that which is but one of the means of propaganda and of action that they can utilise. They should remain in the Syndicates as elements giving an onward impulse, and strive to make of them as much as possible instruments of combat in view of the Social Revolution. They should work to develop in the Syndicates all that which can augment its educative influence and its combativeness﻿—the propaganda of ideas, the forcible strike, the spirit of proselytism, the distrust and hatred of the authorities and of the politicians, the practice of solidarity towards individuals and groups in conflict with the masters. They should combat all that which tends to render them egoistic, pacific, conservative﻿—professional pride and the narrow spirit of the corporate body, heavy contributions and the accumulation of invested capital, the service of benefits and of assurance, confidence in the good offices of the State, good relationships with masters, the appointment of bureaucratic officials, paid and permanent.
-On these conditions the participation of Anarchists in the Labour movement will have good results, but only on these conditions.
-These tactics will sometimes appear to be, and even may really be, hurtful to the immediate interests of some groups; but that does not matter when it is a question of the Anarchist cause﻿—that is to say, of the general and permanent interests of humanity. We certainly wish, while waiting for the Revolution, to wrest from Governments and from employers as much liberty and well-being as possible; but we would not compromise the future for some momentary advantages, which besides are often illusory or gained at the expense of other workers.
-Let us beware of ourselves. The error of having abandoned the Labour movement has done an immense injury to Anarchism, but at least it leaves unaltered the distinctive character.
-The error of confounding the Anarchist movement with Trade Unionism would be still more grave.
-
-===Chinese===
-
-说明了这些之后，在我看来很清楚：工团主义运动不能取代无政府主义运动；它只有在无政府主义的推动、行动和批评的作用下，才能充当教育的手段和革命准备的手段。
-因此，无政府主义者应当避免把自己与工团主义运动等同起来，应当把后者只看作他们可以利用的宣传和行动手段之一，而不是目的。他们应当留在各辛迪加（工会）中，作为推动前进的因素，努力使工会尽可能多地成为社会革命视野中的战斗工具。他们应当努力在工会中发展一切能够增强其教育影响和战斗性的东西——思想的宣传、强力罢工、传道的精神、对当局和政客的不信任与仇恨、对与雇主冲突的个人和团体的团结实践。他们应当反对一切使工会变得自私、温和、保守的倾向——行业自尊和行会的狭隘精神、高额会费和投资基金的积累、救济与保险的服务、对国家善意的信赖、与雇主的良好关系、领取薪金且终身的官僚职员的任命。
-在这些条件下，无政府主义者参加劳工运动将会有良好的效果，但也只有在这些条件下。
-这些策略有时看起来会、甚至实际上也确实会有损于某些团体的眼前利益；但当问题涉及无政府主义事业——也就是涉及人类总体的、永久的利益——时，这就无关紧要了。在等待革命到来的期间，我们当然希望从政府和雇主那里夺取尽可能多的自由和福祉；但我们不会为了某些一时的好处而拿未来作抵押，何况这些好处往往是虚幻的，或是以牺牲其他工人为代价换来的。
-让我们警惕我们自己。放弃劳工运动这一错误已给无政府主义造成了巨大的伤害，但它至少没有改变无政府主义的独特品格。
-而无政府主义运动与工会主义相混淆的错误，则会更加严重。
-
-===Original===
-
-That will happen to us which happened to the Social Democrats as soon as they went into the Parliamentary struggle. They gained in numerical force, but by becoming each day less Socialistic. We also would become more numerous, but we should cease to be Anarchist.
-
-===Chinese===
-
-一旦进入议会斗争，社会民主党人的遭遇就会落到我们头上：他们赢得了数量上的力量，却一天天变得不那么社会主义。我们也会变得人数更多，但我们将不再是无政府主义者。
-
-## Anarchists and the Situation / 无政府主义者与当前形势
-===Original===
-
-The First of May having become a sort of annual review of the Labour forces, it is well on such an occasion for Anarchists to ask themselves what their action should be in view of the constantly changing position of the movement.
-This year also the First of May has passed very quietly, without anything exciting (in a revolutionary sense) happening. And yet never before has the situation been so full of promise and encouragement as in this year.
-It is especially France which, retaining the vantage conquered during the revolutions of the past century, gives a revolutionary character to the situation.
-The workers show clearly that they have at length lost all confidence in Governmental parties, even when these call themselves Socialist. They begin to understand that for emancipation they can count only on themselves, on direct action against Capitalism and against the State. Labour resistance becomes daily more intense, solidarity develops, strikes follow each other with increasing energy and combativeness. Already for the politicians﻿—so-called Labour or Socialist, who go forth to preach peace and arbitration, to promise beneficent laws, profiting by the occasion to climb into some place as Deputy or Municipal Councillor﻿—already for such there is no longer room on the field of strikes. Now, if “Socialists” wish to be elected, they must seek the support of some section of the bourgeoisie.
-Conscious workers act﻿—and already we begin to see blazing factories and fleeing masters. These are the first scenes of the great Revolution which will put towns and countryside in flames and produce a radical transformation in every social relation.
-The peasants also emerge from their passivity and begin to throw off that prejudice against town-workers which has for so long been a power for reaction.
-Again, the State employees who until recently boasted of their position as public functionaries, and held themselves aloof from the industrial proletariat﻿—these commence to understand their true interests and to test their capacity for paralysing the State by disorganising its services. The postmen’s strike and the meeting in the Paris Hippodrome, where thousands of State employees fraternised with workmen in private industries in the name of the Social Revolution to be accomplished, marked a decisive step forward along the road to emancipation.
-
-===Chinese===
-
-五一节既然已经成为一种对劳工力量的年度检阅，在这样的时刻，无政府主义者不妨问一问自己：面对运动的形势不断变化，我们的行动应当如何。
-今年的五一节同样过得很平静，没有发生任何（革命意义上的）激动人心的事件。然而，形势从来没有像今年这样充满希望和鼓舞。
-尤其是法国，它保有着上个历次革命中所赢得的优势，使当前形势带上了革命的色彩。
-工人们清楚地表明，他们终于对各种政府党派丧失了一切信心，即使这些党派自称社会主义党派也罢。他们开始明白，为了解放，他们只能依靠自己，依靠针对资本主义和国家的直接行动。劳工的抵抗日益激烈，团结不断发展，罢工一个接一个，力度和战斗性越来越强。对于政客们——那些所谓的劳工党人或社会党人，他们出去宣扬和平与仲裁，许诺造福的法律，并趁机爬上议员或市议员之类的位置——对于这种人，罢工的战场上已不再有他们的立足之地。如今，“社会主义者”们若想当选，就得去乞求资产阶级中某个派别的支持。
-自觉的工人们在行动——我们已经可以看到燃烧的工厂和逃亡的雇主。这些只是那场伟大革命的最初几幕，它将使城市和乡村陷入火海，并将使一切社会关系发生根本的变革。
-农民们也开始走出消极状态，开始抛弃那种对城市工人的偏见——这种偏见长期以来一直是反动势力的一张王牌。
-此外，国家雇员们——直到不久前还以公共官员的地位自诩、自外于产业无产阶级的那些人——也开始理解自己的真正利益，并检验自己通过瓦解国家职能来瘫痪国家的能力。邮政工人罢工和巴黎跑马场大会——在那次大会上，数千名国家雇员以即将实现的社会革命的名义与私营产业的工人称兄道弟——标志着在解放道路上迈出的决定性的一步。
-
-===Original===
-
-And whatever may be the immediate result (still uncertain at the moment I am writing) of the second postmen’s strike, it is indisputable henceforth that the revolt has penetrated amongst the employees of the State, and is bound to grow.
-On the other hand, the patriotic prejudice has been breached with success, and anti-militarism filtering through the ranks of the Army saps at the base a society which only maintains itself by the brutal strength of soldiers and police.
-And as in France, so more or less everywhere the spirit of revolt grows; direct action takes the place of a blind confidence in the elected and the protection of the law.
-The Revolution is advancing.
-Such are the Anarchistic ideas which force themselves even upon those who resist them. Anarchists, by their position as vanguard and their high ideals, have ever been unable to be more than a numerically small minority; they have been decried, calumniated, and persecuted in every way﻿—and yet the new outlook of the whole contemporaneous social movement is due to the infiltration of their ideas.
-Revolutionary Trade Unionism (Syndicalism), which sums up the new tendencies, is certainly not Anarchism; but the spirit that animates it is Anarchist, and all that it has of good is Anarchist.
-But this is matter of history. What is important at present is to see what should now be our actual conduct when rendering to the revolutionary cause the services we are prepared to render.
----
-It is evident that the dominant class will not permit the revolutionary tide to submerge them without making every possible effort to arrest it.
-The methods which the Governments and the bourgeoisie can employ in order to check the revolutionary movement may be summed up under four heads﻿—(1) persecutions, to smother the movement in the germ; (2) war, to evade the storm by provoking an outbreak of the atavistic savageness which still manifests itself in race and national hatreds; (3) corruption, in order to turn the movement aside from its emancipatory aims; (4) ferocious repression, the bloodshed which drains the best forces of a people and postpones the struggle for another fifty years.
-
-===Chinese===
-
-无论第二次邮政工人罢工的直接结果如何（在我写作时仍未可知），有一点已无可置疑：反抗已渗透到国家雇员之中，而且必将增长。
-另一方面，爱国主义偏见已被成功地突破，反军国主义思潮渗入军队行列，从根基上侵蚀着这个仅靠士兵和警察的暴力维持的社会。
-而且正如法国一样，世界各地或多或少都在增长着反抗的精神；直接行动正在取代对当选者和法律保护的盲目信赖。
-革命正在前进。
-这些无政府主义的思想，甚至强加于那些抗拒它们的人身上。无政府主义者由于其先锋队的地位和崇高的理想，从来只能是一个数量上的少数；他们遭到诋毁、诽谤和无所不用其极的迫害——然而整个当代社会运动的新面貌，正是他们的思想渗透的结果。
-革命工团主义概括了这些新趋势，它当然不是无政府主义；但激励着它的精神是无政府主义的，它所具有的一切好的东西都是无政府主义的。
-但这些都是历史问题了。现在重要的是看清：当我们准备为革命事业效力时，我们当前的实际行动应当怎样。
----
-显而易见，统治阶级不会任凭革命的潮流把自己淹没而不作一切可能的努力来阻止它。
-政府和资产阶级为遏制革命运动所能采用的手段，可以归结为四种：(一) 迫害，把运动扼杀在萌芽之中；(二) 战争，通过激发至今仍以种族仇恨和民族仇恨形式表现出来的返祖性野蛮，来躲避这场风暴；(三) 收买，使运动偏离其解放目标；(四) 残酷镇压，用流血来耗尽一个民族最优秀的力量，把斗争再推迟五十年。
-
-===Original===
-
-The ordinary persecutions of police and magistracy have failed; and although Governments, owing to the anti-freedom instinct which forms the basis of their nature, do not renounce these, it is evident that they now only serve to render the conflict more bitter and violent.
-War has become a little too dangerous, and could well precipitate rather than prevent the Revolution. War will not take place. In any case, we should simply have to intensify our antipatriotic and anti-militarist propaganda to render war less probable and ever more dangerous to the Government which had recourse to it.
-There remain, therefore, two principal dangers for us to guard against﻿—corruption and repression.
-Corruption has already completely succeeded with the Parliamentarian Socialists, in such wise that in every country where Socialism was somewhat of a real menace to the existing system there has arisen an aristocracy formed of Socialist Deputies or would-be Deputies, which has become one of the best forces at the disposition of the bourgeoisie to divert or strangle the popular movement.
-The same course will be tried with Revolutionary Trade Unionism.
-Revolutionary Trade Unionism is not safe from corruption and degeneration. Apart from the question of individuals, who are always subject to mistakes and weaknesses, Trade Unionism by its very nature is a movement which cannot remain stationary. It must advance, develop; and its development either will approach more and more to Anarchism and make the Revolution, or modify itself, assume a bureaucratic character, adapt itself to the claims of capitalism, and become a factor in social conservation. To endeavour to lead Trade Unionism in the latter direction is at present the effort of every intelligent Conservative.
-Old-age pensions, arbitration, the official recognition of Trade Union delegates, collective contracts, profit-sharing, cooperative societies, the recognised right of Trade Unions to hold property and to appear in a law court, are some of the methods employed by the bourgeoisie to arrest revolutionary impulse, and to stifle the growing desire for full emancipation and liberty by the ephemeral and illusory concession of some immediate ameliorations, and especially by the formation of a self-satisfied bureaucracy which will absorb the most intelligent and active elements among the proletariat.
-
-===Chinese===
-
-警察和司法部门的寻常迫害已经失败；尽管各国政府出于其本性基础上的反自由本能并未放弃这些手段，但显然它们现在只能使冲突更加激烈、更加暴力。
-战争已变得有点太危险了，很可能非但不能阻止革命，反而会加速革命的到来。战争不会发生。无论如何，我们只须加强我们的反爱国主义和反军国主义宣传，使战争更不可能发生，并使诉诸战争的政府面临越来越大的危险。
-因此，剩下两个我们必须防范的主要危险——收买和镇压。
-收买已经在议会派社会主义者身上完全得逞，以至于在每一个社会主义曾对现存制度构成某种真正威胁的国家，都兴起了一个由社会党议员或准议员构成的贵族集团，它已成为资产阶级手中转移或绞杀民众运动的最好力量之一。
-同样的手法也将被用于革命工团主义。
-革命工团主义并非不会腐败和蜕化。撇开个人总是难免错误和弱点这一点不谈，工团主义就其本性而言是一场不可能停滞的运动。它必须前进、发展；而它的发展，要么越来越接近无政府主义并实现革命，要么自我改变，染上官僚色彩，适应资本主义的要求，变成社会保守的一个因素。目前，每一个聪明的保守派都在努力把工团主义引向后一个方向。
-养老金、仲裁制度、对工会代表官方身份的承认、集体合同、利润分成、合作社、工会持有财产和出庭诉讼的法定权利——这些便是资产阶级用来遏制革命冲动的若干手段：以一些眼前的、转瞬即逝且虚幻的改良为让步，去窒息人们日益增长的对充分解放与自由的渴望，尤其是通过培养一个心满意得的官僚层，去吸收无产阶级中最聪明、最活跃的分子。
-
-===Original===
-
-It is, in the first place, against this danger that we must direct our forces. We must take a more and more active part in the Trade Union movement, strenuously oppose the formation in its midst of a bureaucracy of paid and permanent officials, propagate our tactics, fight against every idea of conciliation and compromise with the enemy, as well as against every tendency towards the pride and selfishness of individual Trade Unions. We must especially prevent the “workers secretaries” taking the place of Members of Parliament, and see that Direct Action does not in its turn become a lie like the so-called sovereignty of the people.
-In this way we can enable Syndicalism to retain its revolutionary character and become an increasingly powerful instrument of emancipation.
-But then we will be faced with a final crisis. Of itself, and driven by the alarmed bourgeoisie, the Government will wish to put an end to the movement. Repression will commence seriously, and the Army, not as yet sufficiently permeated with the anti-militarist propaganda to be inoffensive, will be called upon to play its murderous role.
-Will the revolutionists be in a position to successfully face military repression? This is the question upon which all depends: according to which way it is answered, it will be triumphant revolution and the inauguration of a new civilisation or rampant reaction for twenty years and more.
-We must, then, prepare ourselves for a struggle in arms.
-How is it to be done?
-It cannot be done in Trade Unions, nor in public groups open more or less to everybody. Neither can it be discussed in the newspapers. And yet it must be done.
-Let Anarchists, and all who foresee the coming Revolution and would have it triumphant, ponder over the matter.
----
-The above, having been written for Englishmen, may strike some as fantastic. England has not reached this point yet; but she will reach it, and sooner than is expected.
-Today, even if it would, a civilised country cannot remain separated from other civilised countries; and the French and Continental movement will not be without influence on the proletariat of this side of the Channel.
-Besides, English workers have the solid qualities of perseverance, the spirit of organisation, and personal independence, which will soon enable them to regain the time lost, once they escape from the noxious influence of politicians.
-
-===Chinese===
-
-首先，我们必须把力量对准这一危险。我们必须越来越积极地参加工会运动，坚决反对在其内部形成一个由领取薪金、终身任职的官员组成的官僚层，宣传我们的策略，反对一切与敌人调和妥协的想法，也反对各单个工会滋生骄傲自大和自私自利的一切倾向。我们必须特别防止“工人书记”们变成议员的翻版，必须确保直接行动不会像所谓的人民主权那样反过来也变成一句谎言。
-这样，我们就能使工团主义保持其革命性质，并成为日益强大的解放工具。
-但随后我们将面临最后的危机。政府出于自身的考虑，并在惊恐的资产阶级的驱使下，将会想要终结这场运动。镇压将真正开始，而军队——它尚未被反军国主义宣传充分渗透到无害的程度——将被召来扮演其杀人的角色。
-革命者届时能否顶住军事镇压？这是一切系于此的问题：答案如何，将决定是迎来胜利的革命和一个新文明的开端，还是二十多年甚或更久的嚣张的反动。
-因此，我们必须为武装斗争做好准备。
-怎么做呢？
-这件事不能在工会里做，也不能在多少向所有人开放的公开团体里做。也不能在报纸上讨论。然而这件事必须做。
-愿无政府主义者，以及所有预见到革命即将来临并希望它胜利的人，认真思考这个问题。
----
-上面这些话是为英国人写的，某些人可能觉得荒诞不经。英国还没有到达这一步；但它会到达的，而且比预想的更快。
-今天，一个文明国家即使想也无法与其他文明国家隔绝；法国和欧洲大陆的运动不会不影响海峡此岸的无产阶级。
-何况英国工人具有坚韧、组织精神和个人独立这些扎实的品质，一旦摆脱政客们的有害影响，这些品质将使他们很快把失去的时间补回来。
-
-## Anarchists Have Forgotten Their Principles / 无政府主义者忘记了自己的原则
-===Original===
-
-At the risk of passing as a simpleton, I confess that I would never have believed it possible that Socialists﻿—even Social Democrats﻿—would applaud and voluntarily take part, either on the side of the Germans or on the Allies, in a war like the one that is at present devastating Europe. But what is there to say when the same is done by Anarchists﻿—not numerous, it is true, but having amongst them comrades whom we love and respect most?
-It is said that the present situation shows the bankruptcy of “our formulas”﻿—i.e., of our principles﻿—and that it will be necessary to revise them.
-Generally speaking, every formula must be revised whenever it shows itself insufficient when coming into contact with fact; but it is not the case today, when the bankruptcy is not derived from the shortcoming of our formulas, but from the fact that these have been forgotten and betrayed.
-Let us return to our principles.
-I am not a “pacifist.” I fight, as we all do, for the triumph of peace and of fraternity amongst all human beings; but I know that a desire not to fight can only be fulfilled when neither side wants to, and that so long as men will be found who want to violate the liberties of others, it is incumbent on these others to defend themselves if they do not wish to be eternally beaten; and I also know that to attack is often the best, or the only, effective means of defending oneself. Besides, I think that the oppressed are always in a state of legitimate self-defense, and have always the right to attack the oppressors. I admit, therefore, that there are wars that are necessary, holy wars: and these are wars of liberation, such as are generally “civil wars”﻿—i.e., revolutions.
-But what has the present war in common with human emancipation, which is our cause?
-Today we hear Socialists peak, just like any bourgeois, of “France,” or “Germany,” and of other political and national agglomerations﻿—results of historical struggles﻿—as of homogenous ethnographic units, each having its proper interests, aspirations, and mission, in opposition to the interests, aspirations and a mission of rival units. This may be true relatively, so long as the oppressed, and chiefly the workers, have no self-consciousness, fail to recognize the injustice of their oppressors.
-
-===Chinese===
-
-冒着被视为傻瓜的风险，我承认：我从未相信社会主义者——甚至是社会民主党人——竟然会鼓掌欢呼，并且自愿地站在德国人或协约国一边，参加一场像目前这场正在蹂躏欧洲的战争。可是，当同样的事情竟出自无政府主义者之手时——人数虽不多，确属事实，但其中不乏我们最爱、最敬的同志——还有什么可说的呢？
-有人说，当前的形势暴露了“我们的公式”——也就是我们的原则——的破产，因此必须加以修正。
-一般来说，任何一个公式，只要在接触事实时被证明不充分，就必须修正；但今天的情况并非如此，因为破产并非源于我们公式的缺陷，而是源于这些公式被人遗忘和背叛。
-让我们回到我们的原则上来。
-我不是“和平主义者”。和我们大家一样，我为全人类之间的和平与博爱的胜利而斗争；但我知道，不希望打仗的愿望，只有当双方都不想打时才能实现；只要还有人想要侵犯他人的自由，受侵犯者如果不愿永远挨打，就有责任自卫。我也知道，进攻往往是最有效的、有时甚至是唯一有效的自卫手段。此外，我认为被压迫者永远处于正当自卫的状态，永远有权攻击压迫者。因此，我承认存在必要的战争、神圣的战争：那就是解放的战争，也就是通常意义上的“内战”——即革命。
-但目前的这场战争与我们的事业——人类的解放——有什么共同之处呢？
-今天，我们听到社会主义者们像任何一个资产者那样谈论“法国”或“德国”，谈论其他政治和民族的聚合体——它们是历史斗争的产物——仿佛它们是同质的种族单位，各自拥有与敌对单位相对立的利益、抱负和使命。只要被压迫者、主要是工人还没有自觉，还没有认清压迫者的不义，这种说法在相对意义上或许成立。
-
-===Original===
-
-There is, then, the dominating class only that counts; and this class, owing to its desire to conserve and to enlarge its power, even its prejudices and its own ideas, may find it convenient to excite racial ambitions and hatred, and send its nation, its flock, against “foreign” countries, with a view to releasing them from their present oppressors, and submitting them to its own political and economical domination.
-But the mission of those who, like us, wish the end of all oppression and of all exploitation of man by man, is to awaken a consciousness of the antagonism of interests between dominators and dominated, between exploiters and workers, and to develop the class struggle inside each country, and the solidarity among all workers across the frontiers, as against any prejudice and any passion of either race or nationality.
-And this we have always done. We have always preached that the workers of all countries are brothers, and that the enemy﻿—the “foreigner”﻿—is the exploiter, whether born near us or in a far-off country, whether speaking the same language or any other. We have always chosen our friends, our companions-in-arms, as well as our enemies, because of the ideas they profess and of the position they occupy in the social struggle, and never for reasons of race or nationality. We have always fought against patriotism, which is a survival of the past, and serves well the interest of the oppressors; and we were proud of being internationalists, not only in words, but by the deep feelings of our souls.
-And now that the most atrocious consequences of capitalist and State domination should indicate, even to the blind, that we were in the right, most of the Socialists and many Anarchists in the belligerent countries associate themselves with the Governments and the bourgeoisie of their respective countries, forgetting Socialism, the class struggle, international fraternity, and the rest.
-What a downfall!
-It is possible that the present events may have shown that national feelings are more alive, while feelings of international brotherhood are less rooted, than we thought; but this should be one more reason for intensifying, not abandoning, our antipatriotic propaganda. These events also show that in France, for example, religious sentiment is stronger, and the priests have a greater influence than we imagined.
-
-===Chinese===
-
-于是，算数的就只有统治阶级；而这个阶级出于维护和扩大其权力、甚至其偏见和私见的欲望，会觉得煽动种族野心和仇恨、驱使其国家——它的羊群——去攻打“外”国，以便把他们从当前的压迫者手中解放出来，再置于自己的政治和经济统治之下，是划算的事。
-但像我们这样希望终结一切压迫、终结一切人对人的剥削的人，其使命是唤醒人们对统治者与被统治者之间、剥削者与工人之间利益对立的自觉，发展各国内部的阶级斗争，以及各国工人跨越国界的团结，使之对抗任何种族或民族的偏见与激情。
-这正是我们一贯所做的。我们始终宣扬：各国工人是兄弟；敌人——“异邦人”——是剥削者，无论他生在我们身边还是遥远的国度，无论他说着同样的语言还是别的语言。我们始终依据人们所信奉的思想和他们在社会斗争中所处的立场来选择朋友、战友和敌人，而从不以种族或民族为理由。我们始终反对爱国主义——那是过去的残余，很好地服务于压迫者的利益；我们以做国际主义者而自豪，不仅是口头上的，而是出于灵魂深处的情感。
-而现在，正当资本主义和国家统治最残暴的后果本应连瞎子都能看出我们是对的的时候，交战各国的大多数社会主义者和许多无政府主义者却投靠了各自国家的政府和资产阶级，忘记了社会主义、阶级斗争、国际友爱，等等。
-这是何等的堕落！
-眼下的事件或许确实表明，民族情感比我们所想的更活跃，国际兄弟情谊的情感则不如我们所想的根深蒂固；但这应该成为我们加强而非放弃反爱国主义宣传的又一个理由。这些事件同样表明，比如在法国，宗教情感比我们想象的更强烈，教士的影响比我们想象的更大。
-
-===Original===
-
-Is this a reason for our conversion to Roman Catholicism?
-I understand that circumstances may arise owing to which the help of all is necessary for the general well-being: such as an epidemic, an earthquake, an invasion of barbarians, who kill and destroy all that comes under their hands. In such a case the class struggle, the differences of social standing must be forgotten, and common cause must be made against the common danger; but on the condition that these differences are forgotten on both sides. If anyone is in prison during an earthquake, and there is a danger of his being crushed to death, it is our duty to save everybody, even the gaolers﻿—on condition that the gaolers begin by opening the prison doors. But is the gaolers take all precautions for the safe custody of the prisoners during and after the catastrophe, it is then the duty of the prisoners towards themselves as well as towards their comrades in captivity to leave the gaolers to their troubles, and profit by the occasion to save themselves.
-If, when foreign soldiers invade the *sacred soil of the Fatherland*, the privileged class were to renounce their privileges, and would act so that the “Fatherland” really became the common property of all the inhabitants, it would then be right that all should fight against the invaders. But if kings wish to remain kings, and the landlords with to take care of *their* lands and of *their* houses, and the merchants wish to take care of *their* goods, and even sell them at a higher price, then the workers, the Socialists and Anarchists, should leave them to their own devices, while being themselves on the lookout for an opportunity to get rid of the oppressors inside the country, as well as of those coming from outside.
-In all circumstances, it is the duty of the Socialists, and especially of the Anarchists, to do everything that can weaken the State and the capitalist class, and to take as the only guide to their conduct the interest of Socialism; or, if they are materially powerless to act efficaciously for their own cause, at least to refuse any voluntary help to the cause of the enemy, and stand aside to save at least their principles﻿—which means to save the future.
----
-All I have just said is theory, and perhaps it is accepted, in theory, by most of those who, in practice, do just the reverse.
-
-===Chinese===
-
-难道这就是我们皈依罗马天主教的理由吗？
-我明白，可能出现这样一些情况：为了共同的福祉，需要所有人的帮助，例如瘟疫、地震、野蛮人的入侵——他们杀死并毁掉落到手中的一切。在这种情形下，阶级斗争、社会地位的差别都应被搁置，大家应共同应对共同的危险；但条件是，双方都搁置这些差别。如果地震时有一个人被关在监狱里，面临被压死的危险，我们有责任拯救每一个人，包括狱卒——但条件是狱卒先打开牢门。可如果狱卒在灾难期间和灾难过后都严加防范，以确保囚犯的安全看管，那么囚犯们对自己、对同狱的难友的责任，就是任狱卒自生自灭，并趁机自救。
-如果当外国士兵侵犯*祖国神圣的国土*时，特权阶级肯放弃他们的特权，并采取行动使“祖国”真正成为全体居民的共同财产，那么所有人共同抗击入侵者就是正当的。但如果国王们仍想当国王，地主们只顾照看*他们的*土地和*他们的*房屋，商人们只顾照看*他们的*货物、甚至还想卖个更高的价钱，那么工人、社会主义者和无政府主义者就应任他们自行其是，同时自己则伺机把国内的压迫者和外来的压迫者一并除掉。
-无论在什么情况下，社会主义者、尤其是无政府主义者的职责，就是做一切能削弱国家和资本主义阶级的事情，以社会主义的利益为行动的唯一准绳；或者，如果他们物质上无力为自己的事业有效地行动，那至少拒绝自愿帮助敌人，置身事外，以保全自己的原则——也就是保全未来。
----
-我刚才所说的一切都是理论；而大多数在实践中反其道而行之的人，在理论上或许也会接受这些理论。
-
-===Original===
-
-How, then, could it be applied to the present situation? What should we do, what should we wish, in the interests of our cause?
-It is said, on this side of the Rhine, that the victory of the Allies would be the end of militarism, the triumph of civilization, international justice, etc. The same is said on the other side of the frontier about a German victory.
-Personally, judging at their true value the “mad dog” of Berlin and the “old hangman” of Vienna, I have no greater confidence in the bloody Tsar, nor in the English diplomatists who oppress India, who betrayed Persia, who crushed the Boer Republics; nor in the French bourgeoisie, who massacred the natives of Morocco; nor in those of Belgium, who have allowed the Congo atrocities and have largely profited by them﻿—and I only recall some of their misdeeds, taken at random, not to mention what all Governments and all capitalist classes do against the workers and the rebels in their own countries.
-In my opinion, the victory of Germany would certainly mean the triumph of militarism and of reaction; but the triumph of the Allies would mean a Russo-English (i.e., a knouto-capitalist) domination in Europe and in Asia, conscription and the development of the militarist spirit in England, and a Clerical and perhaps Monarchist reaction in France.
-Besides, in my opinion, it is most probable that there will be no definite victory on either side. After a long war, an enormous loss of life and wealth, both sides being exhausted, some kind of peace will be patched up, leaving all questions open, thus preparing for a new war more murderous than the present.
-The only hope is revolution; and as I think that it is from vanquished Germany that in all probability, owing to the present state of things, the revolution would break out, it is for this reason﻿—and for this reason only﻿—that I wish the defeat of Germany.
-I may, of course, be mistaken in appreciating the true position. But what seems to be elementary and fundamental for all Socialists (Anarchists, or others) is that it is necessary to keep outside every kind of compromise with the Governments and the governing classes, so as to be able to profit by any opportunity that may present itself, and, in any case, to be able to restart and continue our revolutionary preparations and propaganda.
-
-===Chinese===
-
-那么，怎样才能把它应用于当前的形势呢？为了我们事业的利益，我们应当做什么、应当希望什么？
-在莱茵河的这一侧，人们说，协约国的胜利将意味着军国主义的终结、文明的胜利、国际的正义，等等。在边境的另一侧，人们对德国的胜利说着同样的话。
-就我个人而言，我对柏林的“疯狗”和维也纳的“老刽子手”有一个如其本分的估价，但我对血腥的沙皇也毫不更信任，对压迫印度、背叛波斯、摧残布尔人共和国的英国外交官们，对屠杀摩洛哥土著的法国资产阶级，以及对容忍刚果暴行并从中大获其利的比利时资产阶级，也毫不更信任——我这里只是随手举出他们的几桩罪行，遑论所有政府和所有资本主义阶级在各自国内对工人和反抗者所做的一切。
-依我看，德国的胜利当然意味着军国主义和反动的胜利；但协约国的胜利则意味着俄英（也就是皮鞭加资本主义）对欧洲和亚洲的统治、英国实行征兵制和军国主义精神的膨胀、以及法国的教权主义、或许还有君主主义的反动。
-此外，依我看，任何一方都极不可能取得决定性的胜利。经过漫长的战争、惨重的生命和财富损失之后，双方精疲力竭，将拼凑出某种和平，留下所有问题悬而未决，从而为一场比目前更血腥的新战争作好准备。
-唯一的希望是革命；而我认为，鉴于目前的形势，革命很有可能在战败的德国爆发，正是出于这个原因——并且仅仅出于这个原因——我希望德国战败。
-当然，我对形势的判断可能有误。但对所有社会主义者（无政府主义者以及其他社会主义者）来说，一条基本的、根本的东西是：必须置身于与各国政府和统治阶级的一切妥协之外，以便能够利用任何可能出现的机会，并且无论如何都能重新开始并继续我们的革命准备和宣传。
-
-## Anarchy and Violence / 无政府主义与暴力
-===Original===
-
-From their first manifestations Anarchists have been nearly unanimous as to the necessity of recourse to physical force in order to transform existing society; and while the other self-styled revolutionary parties have gone floundering into the parliamentary slough, the anarchist idea has in some sort identified itself with that of armed insurrection and violent revolution.
-But, perhaps, there has been no sufficient explanation as to the kind and the degree of violence to be employed; and here as in many other questions very dissimilar ideas and sentiments lurk under our common name.
-As a fact, the numerous outrages which have lately been perpetrated by Anarchists and in the name of Anarchy, have brought to the light of day profound differences which had formerly been ignored, or scarcely foreseen.
-Some comrades, disgusted at the atrocity and uselessness of certain of these acts, have declared themselves opposed to all violence whatever, except in cases of personal defence against direct and immediate attack. Which, in my opinion, would mean the renunciation of all revolutionary initiative, and the reserving of our blows for the petty, and often involuntary agents of the government, while leaving in peace the organizers of, and those chiefly benefited by, government and capitalist exploitation.
-Other comrades, on the contrary, carried away by the excitement of the struggle, embittered by the infamies of the ruling classes, and assuredly influenced by what has remained of the old Jacobin ideas permeating the political education of the present generation, have hastily accepted any and every kind of violence, provided only that it be committed in the name of Anarchy; and they have claimed hardly less than the right of life and death over those who are not Anarchists, or who are not Anarchists exactly according to their pattern.
-And the mass of the public, ignoring these polemics, and deceived by the capitalist press, see in Anarchy nothing but bombs and daggers, and habitually regard Anarchists as wild beasts thirsting for blood and ruin.
-
-===Chinese===
-
-从最初的表现开始，无政府主义者对于为了改造现存社会而必须诉诸物理力量这一点，就几乎是一致同意的；而当其他自称革命的政党深陷于议会泥潭之中时，无政府主义思想在某种程度上已经与武装起义和暴力革命的思想融为一体。
-但是，对于应采用的暴力的种类和程度，或许一直没有充分的说明；而且正如在许多其他问题上一样，在我们共同的名号之下，潜藏着迥然不同的思想和情感。
-事实上，近来以无政府主义者的名义、以无政府主义的名义犯下的诸多暴行，使从前被忽视或几乎未被预见的深刻分歧暴露在光天化日之下。
-一些同志对其中某些行为的残暴和无益感到厌恶，宣布自己反对一切暴力，仅留针对直接而当下的攻击进行个人防卫这一例外。依我看，这就意味着放弃一切革命的首创精神，意味着把我们的打击只留给政府的小角色们（他们往往还是身不由己的），而让政府和资本主义剥削的组织者与主要受益者安然无恙。
-另一些同志则相反，他们被斗争的激奋冲昏了头脑，被统治阶级的种种暴行激怒，并且确实受到了遇透在当代人政治教育中的老雅各宾主义残余思想的影响，只要是以无政府主义的名义犯下的暴力，便不问青红皂白一概接受；他们简直要求对那些不是无政府主义者、或不完全符合他们那种模式的无政府主义者行使生杀予夺之权。
-而广大公众无视这些论战，又被资本主义报刊所欺骗，在无政府主义中只看到炸弹和匕首，习惯于把无政府主义者视为渴望流血和毁灭的猛兽。
-
-===Original===
-
-It is therefore needful that we explain ourselves very clearly as regards this question of violence, and that each one of us should take a position accordingly: needful both in the interests of the relations of practical cooperation which may exist among all those who profess Anarchism, as well as in the interests of the general propaganda, and of our relations with the public.
-In my opinion, there can be no doubt that the Anarchist Idea, denying government, is by its very nature opposed to violence, which is the essence of every authoritarian system﻿—the mode of action of every government.
-Anarchy is freedom in solidarity. It is only through the harmonizing of interests, through voluntary cooperation, through love, respect, and reciprocal tolerance, by persuasion, by example, and by the contagion of benevolence, that it can and ought to triumph.
-We are Anarchists, because we believe that we can never achieve the combined well-being of all﻿—which is the aim of all our efforts﻿—except through a free understanding among men, and without forcibly imposing the will of any upon any others.
-In other parties there are certainly men who are as sincere and as devoted to the interests of the people as the best of us may be. But that which characterizes us Anarchists and distinguishes us from all others is that we do not believe ourselves in possession of absolute truth; we do not believe ourselves either infallible, or omniscient﻿—which is the implicit pretension of all legislators and political candidates whatever; and consequently we do not believe ourselves called for the direction and tutelage of the people.
-We are, *par excellence*, the party of freedom, the party of free development, the party of social experimentation.
-But against this very freedom which we claim for all, against the possibility of this experimental search after better forms of society, there are erected barriers of iron. Legions of soldiers and police are ready to massacre and imprison anyone who will not meekly submit to the laws which a handful of privileged persons have made in their own interests.
-
-===Chinese===
-
-因此，我们就暴力问题把话说得非常清楚，并且我们每个人都据此确定自己的立场，是有必要的：既为了所有信奉无政府主义的人之间可能存在的实际合作关系，也为了总体的宣传以及我们与公众的关系。
-依我之见，无政府主义思想否定政府，就其本性而言是反对暴力的，因为暴力是一切权威主义制度的本质——是一切政府的行为方式。
-无政府主义是团结中的自由。只有通过利益的协调、通过自愿的合作、通过爱、尊重和相互的宽容，通过说服、通过榜样、通过善意的感染，它才能够并且应当获胜。
-我们之所以是无政府主义者，是因为我们相信：若要通过强加任何人的意志于他人之上，就永远无法实现所有人共同的福祉——那是我们全部努力的目标；唯有通过人们之间的自由谅解才能实现它。
-在其他政党里，当然也有一些和我们中最优秀者一样真诚、一样献身于人民利益的人。但构成我们无政府主义者的特征、使我们与所有其他人区别开来的，是我们不认为自己掌握着绝对真理；我们不认为自己是一贯正确或全知全能的——而那正是一切立法者和政治候选人不管有意无意都在标榜的东西；因此，我们不认为自己负有领导和监护人民的使命。
-我们是名副其实的自由之党，是自由发展之党，是社会实验之党。
-然而，针对我们所要求的这种自由，针对这种对更美好社会形式的实验性探索，却筑起了铁的壁垒。大批的士兵和警察，随时准备屠杀和监禁任何不肯乖乖服从那一小撮特权者为其私利制定的法律的人。
-
-===Original===
-
-And even if soldiers and police did not exist, yet so long as the economic constitution of society remains what it is, freedom would still be impossible; because, since all the means of life are under the control of a minority, the great mass of mankind is obliged to labour for the others, and themselves wallow in poverty and degradation.
-The first thing to do, therefore, is to get rid of the armed force which defends existing institutions, and by means of the expropriation of the present holders, to place the land and the other means of production at the disposal of everybody. And this cannot possibly be done﻿—in our opinion﻿—without the employment of physical force. Moreover, the natural development of economic antagonisms, the waking consciousness of an important fraction of the proletariat, the constantly increasing number of unemployed, the blind resistance of the ruling classes, in short contemporary evolution as a whole, is conducting us inevitably towards the outbreak of a great revolution, which will overthrow everything by its violence, and the forerunning signs of which are already visible. This revolution will happen, with us or without us; and the existence of a revolutionary party, conscious of the end to be attained, will serve to give a useful direction to the violence, and to moderate its excesses by the influence of a lofty ideal.
-Thus it is that we are revolutionists. In this sense, and within these limits, violence is not in contradiction with Anarchist principles, since it is not the result of our free choice, but is imposed upon us by necessity in the defence of unrecognized human rights which are thwarted by brute force.
-I repeat here: as Anarchists, we cannot and we do not desire to employ violence, except in the defence of ourselves and others against oppression. But we claim this right of defence﻿—entire, real, and efficacious. That is, we wish to be able to go behind the material instrument which wounds us, and to attack the hand which wields the instrument, and the head which directs it. And we wish to choose our own hour and field of battle, so as to attack the enemy under conditions as favourable as possible: whether it be when he is actually provoking and attacking us, or at times when he slumbers, and relaxes his hand, counting on popular submission.
-
-===Chinese===
-
-而且，即使士兵和警察不存在，只要社会的经济结构依然如故，自由也仍然不可能；因为既然一切生存资料都控制在一小撮少数人手中，人类的绝大多数就只得为他人劳作，自己则陷于贫困和屈辱之中。
-因此，首先要做的就是除掉捍卫现存制度的武装力量，并通过剥夺当今占有者，把土地和其他生产资料置于所有人的支配之下。而依我们看，这件事不诉诸物理力量是不可能办到的。何况，经济对抗的自然发展、无产阶级中相当一部分人的觉醒、失业者人数的不断增加、统治阶级的顽固抵抗——总之，当代演进的全部进程，正把我们不可避免地引向一场大革命的爆发；这场革命将以它的暴力摧毁一切，其先兆已经显现。这场革命将发生，有我们参与也好，没有我们也好；而一个认清了目标所在的革命党的存在，将有助于给暴力一个有益的方向，并以崇高理想的影响来抑制其过火行为。
-我们就是这样成为革命者的。在这个意义上、在这个限度内，暴力与无政府主义原则并不矛盾，因为它不是我们自由选择的结果，而是必要性所强加的，是对被暴力所阻挠、得不到承认的人权的捍卫。
-我在这里重申：作为无政府主义者，除了捍卫我们自己和其他人免受压迫之外，我们不能也不愿使用暴力。但我们要求这种防卫的权利——完整的、实在的、有效的防卫权。也就是说，我们希望能够追到伤害我们的那件物质工具的背后，去打击挥舞工具的手和指挥这只手的头。我们希望能够自行选择作战的时机和战场，以便在尽可能有利的条件下攻击敌人：无论是他正在挑衅和攻击我们的时候，还是他打瞌睡、放松了手、指望民众驯服的时候。
-
-===Original===
-
-For as a fact, the bourgeoisie is in a permanent state of war against the proletariat, since it never for one moment ceases to exploit the latter, and grind it down.
-Unfortunately, among the acts which have been committed in the name of Anarchy, there have been some, which, though wholly lacking in Anarchist characteristics, have been wrongly confounded with other acts of obviously Anarchist inspiration.
-For my part, I protest against this confusion between acts wholly different in moral value, as well as in practical effects.
-Despite the excommunication and insults of certain people, I consider it an essential point to discriminate between the heroic act of a man who consciously sacrifices his life for that which he believes will do good, and the almost involuntary act of some unhappy man whom society has reduced to despair, or the savage act of a man who has been driven astray by suffering, and has caught the contagion of this civilised savagery which surrounds us all; between the intelligent act of the man who, before acting, weighs the probable good or evil that may result for his cause, and the thoughtless act of the man who strikes at random; between the generous act of one who exposes himself to danger in order to spare suffering to his fellows, and the bourgeois act of one who brings suffering upon others for his own advantage; between the anarchist act of one who desires to destroy the obstacles that stand in the way of the reconstitution of society on a basis of free agreement of all, and the authoritarian act of the man who intends to punish the crowd for its stupidity, to terrorise it (which makes it still more stupid) and to impose his own ideas upon it.
-Most assuredly the bourgeoisie has no right to complain of the violence of its foes, since its whole history, as a class, is a history of bloodshed, and since the system of exploitation, which is the law of its life, daily produces hecatombs of innocents.
-
-===Chinese===
-
-因为事实上，资产阶级对无产阶级处于永久的战争状态，因为它一刻也没有停止过剥削无产阶级、压榨无产阶级。
-不幸的是，在以无政府主义的名义犯下的行为中，有一些虽然完全不具备无政府主义的特征，却被错误地与另一些显然出于无政府主义灵感的行为混为一谈。
-就我而言，我抗议这种混淆——把这些在道德价值和实际效果上完全不同的行为混为一谈。
-尽管有某些人的绝罚和辱骂，我仍然认为，必须区分以下这些截然不同的行为：一个人为了他相信能带来善的事业而自觉牺牲生命的英雄行为，与某个被社会逼到绝境的不幸者的近乎身不由己的行为，或某个被苦难引入歧途、染上了包围着我们所有人的这种文明化的野蛮之疾的人的野蛮行为；一个人在行动之前掂量其事业可能因此得福或遭殃的明智之举，与一个人不分青红皂白乱打一气的鲁莽之举；一个人为了使同伴免受苦难而自蹈险地的慷慨之举，与一个人为一己之私而使他人遭受苦难的资产阶级式行为；一个人想要摧毁阻碍在自由协议基础上重建社会之障碍的无政府主义行为，与一个人想要因民众愚昧而惩罚民众、恐吓民众（这只会使民众更加愚昧）并把己见强加于民的权威主义行为。
-十分肯定的是，资产阶级无权抱怨其敌人的暴力，因为它的整个阶级史就是一部流血史，而作为其生存法则的剥削制度，每天都在制造成批的无辜牺牲者。
-
-===Original===
-
-Assuredly, too, it is not political parties who should complain of violence, for these are, one and all, red-handed with blood spilt unnecessarily, and wholly in their own interest; these, who have brought up the young, generation after generation, in the cult of force triumphant; these, who when they are not actual apologists of the Inquisition, are yet enthusiastic admirers of that Red Terror, which checked the splendid revolutionary impulse at the end of the last century, and prepared the way for the Empire, for the Restoration, and the White Terror.
-The fit of mildness which has come over certain of the bourgeois, now that their lives and their purses are menaced, is, in our opinion, extremely untrustworthy. But it is not for us to regulate our conduct by the amount of pleasure or vexation which it may occasion the bourgeois. We have to conduct ourselves according to our principles; and the interest of our cause, which in our view is the cause of all humanity.
-Since historical antecedents have driven us to the necessity of violence, let us employ violence; but let us never forget that it is a case of hard necessity, and in its essence contrary to our aspirations. Let us not forget that all history witnesses to this distressing fact﻿—whenever resistance to oppression has been victorious it has always engendered new oppression, and it warns us that it must ever be so until the bloody tradition of the past be forever broken with, and violence be limited to the strictest necessity.
-Violence begets violence; and authoritarianism begets oppression and slavery. The good intentions of individuals can in no way affect this sequence. The fanatic who tells himself that he will save people by force, and in his own manner, is always a sincere man, but a terrible agent of oppression and reaction. Robespierre, with horrible good faith and his conscience pure and cruel, was just as fatal for the Revolution as the personal ambition of Bonaparte. The ardent zeal of Torquemada for the salvation of souls did much more harm to freedom of thought and to the progress of the human mind than the scepticism and corruption of Leo X and his court.
-Theories, declarations of principle, or magnanimous words can do nothing against the natural filiation of facts.
-
-===Chinese===
-
-同样十分肯定的是，该抱怨暴力的也不是各政党，因为这些政党个个双手都沾着为私利而不必要地滥洒的鲜血；这些政党，一代又一代地把青年教养在对得胜的暴力的崇拜之中；这些政党，即便不是宗教裁判所的实际辩护士，也是那场红色恐怖的热情仰慕者——正是那场红色恐怖在上世纪末遏制了壮丽的革命冲劲，为帝制、为复辟、为白色恐怖开辟了道路。
-某些资产阶级人士如今生命和钱袋受到威胁，便突然发起慈悲来，依我们看，这种慈悲是极端不可信的。但我们并不是要根据资产阶级的高兴或不快来规范自己的行为。我们必须按我们的原则行事，按我们事业的利益——在我们看来也就是全人类的事业——行事。
-既然历史的先例把我们逼到了非用暴力不可的地步，那就让我们使用暴力吧；但让我们永远不要忘记，这是严酷的必要性使然，就其本质而言是违背我们的愿望的。让我们不要忘记，全部历史都见证着这个令人痛心的事实——对压迫的抵抗一旦获胜，总是孕育出新的压迫；历史并告诫我们：只有彻底斩断过去血腥的传统、把暴力限制在最严格的必要范围之内，才能打破这个循环。
-暴力滋生暴力；权威主义滋生压迫和奴役。个人的善良意愿丝毫改变不了这个链条。那个自以为要用武力、按自己的方式去拯救民众的狂热者，永远是真诚的人，但也是压迫与反动的可怕帮手。罗伯斯庇尔怀着可怕的赤诚和既纯粹又残忍的良心，对革命的致命程度丝毫不亚于波拿巴的个人野心。托尔克马达拯救灵魂的炽热狂热，对思想自由和人类心智进步的危害，远远超过利奥十世及其廷臣的怀疑主义和腐败。
-理论、原则宣言或宽厚的言辞，都无力对抗事实的自然接续。
-
-===Original===
-
-Many martyrs have died for freedom, many battles have been fought and won in the name of the welfare of all mankind, and yet the freedom has turned out after all to mean nothing but the unlimited oppression and exploitation of the poor by the rich.
-The Anarchist idea is no more secured from corruption than the Liberal idea has proved to be, yet the beginnings of corruption may be already observed if we note the contempt for the masses which is exhibited by certain Anarchists, their intolerance, and their desire to spread terror around them.
-Anarchists! let us save Anarchy! Our doctrine is a doctrine of love. We cannot, and we ought not to be either avengers, nor dispensers of justice. Our task, our ambition, our ideal is to be deliverers.
-
-===Chinese===
-
-许多殉道者为自由而死，许多战斗以全人类福祉的名义打响并赢得了胜利，然而到头来，自由竟不过意味着富人对穷人无限制的压迫和剥削。
-无政府主义思想并不比已经证明腐败了的自由主义思想更能免于腐败；然而，只要我们注意到某些无政府主义者表现出的对民众的蔑视、他们的不宽容、他们想在周围散布恐怖的欲望，就可以看出腐败的苗头已经出现了。
-无政府主义者们！让我们拯救无政府主义！我们的学说是爱的学说。我们不能、也不应当做复仇者，做法官。我们的任务、我们的抱负、我们的理想，是做解放者。
-
 ## Anarchy / 无政府主义
 ===Original===
 
@@ -1128,6 +663,516 @@ If today we fall without lowering our colors, our cause is certain of victory to
 无论发生什么，我们都将以我们的人数、我们的精力、我们的智慧和我们的坚定，对事变产生一些影响。而且，即使我们现在被征服，我们的工作也不会白费；因为我们越是坚决地以实现我们的全部要求为目标，新社会中的政府和私有财产就会越少。而我们将成就一项伟大的事业；因为人类的进步，正是以政府和私有财产受到削减节制的程度来衡量的。
 如果今天我们毫不降旗地倒下，明天我们的事业必获胜利。
 
+## A Bit of Theory / 一点理论
+===Original===
+
+Rebellion is rumbling on all sides. Here, it is the expression of an idea; there, the result of need; more often it is the consequence of a network of needs and ideas which reciprocally give rise to and reinforce one another. It devotes its attention to the causes of social ills or it follows a side issue, it is conscious or instinctive, it is humane or brutal, generous or narrow and selfish, but it is steadily growing and spreading.
+This is history in the making, and it is useless to waste one’s time complaining of the course it takes, because this course has been laid out by all the evolution that went before.
+But history is made by men, and since we do not wish to be mere passive and indifferent spectators of the historic tragedy, since we wish to cooperate with all our strength in bringing about the circumstances which seem to us the most favourable to our cause, we must have some standard to guide us in judging the events that occur, and especially in choosing the position that we will occupy in the struggle.
+The end justifies the means. This maxim has been greatly slandered. As a matter of fact, it is the universal guide to conduct.
+One might better express it thus: each end carries with it its own means. The morality or immorality lies in the end sought; there is no option as to the means.
+Once one has decided upon the end in view, whether by choice or by necessity, the great problem of life is to find the means which, according to the circumstances, will lead most surely and economically to the desired end. The way in which this problem is solved determines, as far as human will can determine, whether a man or a party reaches the goal or not, is useful to the cause or﻿—without meaning to﻿—serves the opposite side. To have found the right means is the whole secret of the great men and great parties that have left their mark in history.
+The object of the Jesuits is, for the mystics, the glory of God, and for the others the power of the Company of Jesus. They must, therefore, endeavour to degrade the masses, terrorise them, and keep them in submission. The object of the Jacobins and all authoritarian parties, who believe themselves to be in possession of absolute truth, is to force their ideas upon the common herd and to bind humanity upon the Procrustean bed of their beliefs.
+
+===Chinese===
+
+反叛在四面八方轰然作响。在这里，它是一种观念的表达；在那里，它是需要的结果；而更多的时候，它是一张由种种需要与观念交织而成的网，二者相互引发、相互强化。它有时专注于社会弊病的根源，有时又纠缠于枝节问题；它有时是自觉的，有时是本能的；有时是仁慈的，有时是残暴的；有时慷慨，有时狭隘自私——但它正在稳步壮大、不断蔓延。
+这就是正在书写之中的历史，为它所走的路线而怨天尤人是徒劳的，因为这条路线是由此前全部的历史演进铺设而成的。
+但历史是由人创造的，既然我们不愿做这场历史悲剧中消极冷漠的旁观者，既然我们愿以全部力量促成在我们看来最有利于我们事业的条件，我们就必须有某种标准来指引我们评判所发生的事件，尤其是指引我们选择自己在斗争中将要占据的立场。
+目的证明手段正当。这句格言遭到了极大的诽谤。事实上，它是人们行为的普遍准则。
+或许可以更好地这样表述：每一个目的都自带其手段。道德或不道德在于所追求的目的；至于手段，则无从选择。
+一旦确定了所追求的目的——无论是出于选择还是出于必然——人生的重大问题就在于找到那些依具体情况而定、能最稳妥、最经济地导向预期目的的手段。这个问题解决得如何，就在人的意志所能决定的范围内，决定了一个人或一个政党能否达到目标，是有益于事业，还是——并非出于本意——反而为对方效了劳。找到正确的手段，正是那些在历史上留下印记的伟人和大党的全部秘诀。
+耶稣会士的目标，对神秘主义者而言是上帝的荣耀，对其他人而言则是耶稣会的权力。因此，他们必须竭力使民众堕落、恐吓民众、令民众屈服。雅各宾派以及所有自以为掌握绝对真理的权威主义政党，其目标则是把自己的观念强加于芸芸众生，把人类绑死在他们信条的普罗克拉斯提斯之床上。
+
+===Original===
+
+With us it is otherwise; entirely different is our goal and very different, therefore, must be our means.
+We are not fighting to put ourselves in the place of the exploiters and oppressors of today, nor are we fighting for the triumph of an abstract idea. We are not like that Italian patriot who said, “What matters it if all the Italians die of hunger, provided Italy be great and glorious.” Neither do we resemble that comrade who admitted that he would not care if three-fourths of the human beings were massacred, provided Humanity was free and happy.
+We wish men to be happy﻿—all men, without exception. We wish every human being to be free to develop and live as happily as possible. And we believe that this freedom, this happiness, cannot be given to men by any man or any party; but that all men must, by their own efforts, discover the conditions of happiness and win them. We believe that only the most thorough application of the principle of solidarity can put an end to struggle, oppression, and exploitation; and that solidarity can come only as a result of a voluntary agreement, an intentional and spontaneous harmonizing of interests.
+For us, therefore, everything that aims to destroy economic or political oppression, everything that helps to raise the moral and intellectual level of humanity, to make men conscious of their rights and their power and to get them to look after their interests themselves, everything that arouses hatred of oppression and promotes human brotherhood, brings us nearer to our goal and, therefore, is desirable﻿—subject only to a quantitative calculation as to how to secure, with the resources available, the maximum useful result.
+And, per contra, anything is undesirable, because opposed to our aim, which seeks to preserve the present state of things, or to sacrifice a man, against his will, to the triumph of a principle.
+What we desire is the triumph of love and freedom. But does that mean that we refrain from using violent means? Not at all. The means we employ are those that circumstances make possible or necessary. It is true that we would prefer not to hurt a hair of anybody’s head; we would like to wipe away all tears and not to cause any to be shed. But the fact is that we have to make our fight in the world as it is, or else be condemned to be nothing but fruitless dreamers.
+
+===Chinese===
+
+我们的情况则不然；我们的目标截然不同，因而我们的手段也必然大不相同。
+我们斗争不是为了取代今日的剥削者与压迫者，也不是为了某种抽象观念的胜利。我们不像那位意大利爱国者，他说过：“只要意大利伟大而光荣，哪怕所有意大利人都饿死又何妨。”我们也不像那位同志，他承认只要人类自由幸福，哪怕四分之三的人类遭到屠杀，他也毫不在意。
+我们希望人们幸福——所有的人，无一例外。我们希望每一个人都能自由地发展、尽可能幸福地生活。我们相信，这种自由、这种幸福，不是任何一个人或任何政党所能赐予的；一切人都必须通过自己的努力，去发现幸福的条件并赢得这些条件。我们相信，只有最彻底地贯彻团结互助的原则，才能终结斗争、压迫与剥削；而团结只能来自自愿的协议，来自各种利益之间有意的、自发的协调。
+因此，对我们而言，一切旨在摧毁经济或政治压迫的东西，一切有助于提高人类的道德与智识水平、使人意识到自身的权利与力量、促使人们自己照管自己利益的东西，一切唤起对压迫的仇恨、促进人类兄弟情谊的东西，都使我们更接近目标，因而都是可取的——只须在量的方面作一番权衡：如何以现有的力量获取最大的有益成果。
+反之，一切谋求维持现状的东西，或违背人的意愿把人牺牲于某种原则之胜利的东西，都是不可取的，因为它们与我们的目标相悖。
+我们渴望的是爱与自由的胜利。但这难道意味着我们拒绝使用暴力的手段吗？绝非如此。我们所采用的手段，是环境使之成为可能或必要的那些手段。诚然，我们宁愿不伤任何人一根毫发；我们愿拭去一切眼泪而不制造任何眼泪。但事实是，我们必须在现实世界中进行我们的斗争，否则就注定只能是徒劳的空想家。
+
+===Original===
+
+The day will come, we firmly believe, when it will be possible to work for men’s happiness without doing any harm either to oneself or to others. Today this is not possible. Even the purest and gentlest of martyrs, one who, for the triumph of the right, would let himself be dragged to the scaffold without resistance, blessing his persecutors like the Christ of the legend, even such a one would still be doing much harm. Apart from the harm that he would be doing to himself﻿—which, after all, counts for something﻿—he would cause all those who love him to shed bitter tears.
+The main problem always, therefore, in all the acts of our life, is to choose the lesser evil, to try to accomplish the largest possible total of good with the least possible harm.
+Humanity drags painfully along under the weight of political and economic oppression. It is stupefied, degraded, killed﻿—and not always slowly﻿—by poverty, slavery, ignorance, and their consequences. For the maintenance of this state of things there exist powerful military and police organisations which meet any serious attempt at a change with prison, hanging, and massacre. There is no peaceful, legal way of getting out of this situation﻿—and that is perfectly natural because the laws are made by the privileged class in order to protect their privileges. Against the physical force that blocks our way there is no appeal except to physical force﻿—there can be no revolution except a violent one.
+There is no doubt that the revolution will cause much misfortune, much suffering. But it might cause a hundred times more and it would still be a blessing compared to what we endure today.
+It is a well-known fact that in a single battle more people are killed than in the bloodiest of revolutions. It is a well-known fact that millions of children of tender age die every year for lack of care, that millions of workers die prematurely of the disease of poverty, that the immense majority of people lead stunted, joyless, and hopeless lives, that even the richest and most powerful are much less happy than they might be in a society of equals, and that this state of things has lasted from time immemorial. Without a revolution it would last indefinitely, whereas one single revolution which went right to the causes of the evil could put humanity for all time on the road to happiness.
+So let the revolution come!
+
+===Chinese===
+
+我们坚信，总有一天，人们将能够在既不伤害自己也不伤害他人的情况下为人类的幸福而工作。今天这还不可能。即使是最纯洁、最温和的殉道者——一个为了正义的胜利，愿意像传说中的基督那样祝福迫害者、不作任何抵抗地被拖上断头台的人——即便是这样的人，也仍在造成许多伤害。且不说他对自己造成的伤害——这毕竟也该算数——他还会使所有爱他的人流下痛苦的眼泪。
+因此，在我们一生的一切行为中，主要的问题始终是两害相权取其轻，是以尽可能小的伤害去成就尽可能大的善。
+人类在政治和经济压迫的重压下艰难前行。贫困、奴役、愚昧及其种种后果使它麻木、堕落、死亡——而且并不总是缓慢地死亡。为了维持这种状态，存在着强大的军事和警察组织，它们以监禁、绞刑和屠杀来对付任何认真的变革尝试。不存在和平的、合法的出路——这是完全自然的事，因为法律是由特权阶级制定的，目的在于保护他们的特权。面对挡住我们去路的物理力量，除了诉诸物理力量之外别无他途——革命只能是暴力的革命。
+毫无疑问，革命会造成许多不幸、许多苦难。但即使它造成的苦难再多上一百倍，与我们今日所忍受的相比，它仍然是一种福音。
+众所周知，单单一场战役中死去的人，就比最血腥的革命中被杀的人还要多。众所周知，每年有数百万年幼的儿童因缺乏照料而死去，有数百万工人因贫困这一疾病而早逝，绝大多数人过着畸形的、无欢乐、无希望的生活，即使是最富有、最有权势的人，其幸福也远不及他们在平等者的社会中本可能享有的那样，而且这种状态自古以来就一直延续着。没有革命，它将无限期地延续下去；而一场直捣祸根的革命，则能一劳永逸地把人类送上通往幸福的道路。
+所以，让革命到来吧！
+
+===Original===
+
+Every day that it delays means an enormous mass of suffering inflicted on mankind. Let us work so that it shall come quickly and shall be the kind of revolution we must have in order to put an end to all oppression and exploitation.
+It is through love of mankind that we are revolutionists; it is not our fault if history drives us to this painful necessity.
+Therefore, for us and for all those who look at things as we do, each piece of propaganda or of direct action, whether by word or deed, whether done by a group or by an individual, is good when it helps to bring the revolution nearer and make it easier, when it helps to gain for the revolution the conscious cooperation of the masses and to give it that character of universal liberation without which we might, indeed, have a revolution, but not the revolution that we desire. And it is specially in connection with a revolution that we must keep in mind the principle of using the most economical means, because here the cost is figured up in human lives.
+We know too well the terrible material and moral conditions in which the working class lives not to be able to understand the acts of hatred, vengeance, and even ferocity which may occur. We understand how there can be some of the oppressed who, having always been treated by the bourgeoisie with the most shameful cruelty, having always seen that anything is permitted to those who have the power, may say to themselves some fine day when they have the power, “Now we will do what the bourgeois used to do.” We understand how it can happen in the fever of battle that some people, naturally kindhearted but not prepared by long moral training﻿—very difficult under present conditions﻿—may lose sight of the goal to be reached and may regard violence as an end in itself and let themselves be swept along to savage excesses.
+But it is one thing to understand and excuse, and another thing to recommend. Those are not the kind of deeds that we can accept, encourage, and imitate. We must, indeed, be resolute and energetic, but we must try never to go beyond what is absolutely necessary. We must be like the surgeon, who cuts when he must but avoids causing needless suffering. In a word, we should be guided by love for mankind, for all mankind.
+
+===Chinese===
+
+革命每拖延一天，就意味着强加给人类的一大笔苦难。让我们努力使它尽快到来，并使它成为我们为终结一切压迫与剥削所必须有的那种革命。
+我们是因为热爱人类才成为革命者的；如果历史把我们逼到这一痛苦的必然境地，那不是我们的过错。
+因此，对我们以及所有与我们看法相同的人来说，每一次宣传或直接行动——无论以言语还是以行动，无论由团体还是由个人进行——只要它有助于使革命更临近、更易实现，只要它有助于为革命赢得大众的自觉合作，并赋予它那种普遍解放的性质（没有这种性质，我们或许也能有一场革命，但不会有我们所渴望的革命），它就是好的。而恰恰是在革命的问题上，我们必须牢记采用最经济手段的原则，因为在这里，代价是以人的生命来结算的。
+我们太清楚工人阶级生活于其中的可怕的物质与精神状况了，因此不会不理解那些出于仇恨、复仇、甚至残忍的行为。我们理解，为什么有些被压迫者——他们始终受到资产阶级最无耻的残酷对待，始终看到凡有权者皆可为所欲为——会在自己大权在握的某个美好日子里对自己说：“现在我们要干资产阶级过去所干的事了。”我们理解，在战斗的狂热之中，怎么会有人——天性善良，却未经长期的道德训练（在目前的条件下这种训练极为困难）——忘却了所要达到的目标，把暴力本身当作目的，任凭自己被裹挟着走向野蛮的过火行为。
+但是，理解并宽恕是一回事，推荐又是另一回事。那不是我们所能接受、鼓励和仿效的行为。我们固然必须坚决果断、雷厉风行，但我们必须力求决不超过绝对必要的限度。我们必须像外科医生那样，该下刀时下刀，却避免造成不必要的痛苦。一句话，我们应当以对人类——对全体人类——的爱为指引。
+
+===Original===
+
+We consider this love for mankind as the moral basis, the very seed of our social programme; we believe that only by conceiving of the revolution as the great human jubilee, as the liberation and fraternizing of all men, to whatever class or party they may have belonged﻿—only in this way can our ideal be made real.
+Brutal revolt will undoubtedly occur, and it may, indeed, help to give the last great blow which shall overthrow the present system; but if it is not steadied by revolutionists acting for an ideal, it will devour itself.
+Hate does not create love: with hatred one cannot rebuild the world. And a revolution inspired by hate either would fail completely or else would lead to fresh oppression, which might, indeed, be called “anarchist,” as the present Governments are called “liberal,” but which would nonetheless be oppression and would not fail to bring about all the conditions that oppression inevitably produces.
+
+===Chinese===
+
+我们把这种对人类的爱视为我们社会纲领的道德基础，视为它的真正种子；我们相信，只有把革命设想为人类的伟大庆典，设想为一切人的解放与亲如兄弟的团结——无论他们从前属于哪个阶级或政党——只有这样，我们的理想才能变为现实。
+残暴的反抗无疑会发生，它甚至可能有助于给现行制度以最后的致命一击；但如果没有为理想而行动的革命者对它加以稳固的引导，它将吞噬它自己。
+仇恨不能创造爱：怀着仇恨不可能重建世界。一场由仇恨所激励的革命，要么彻底失败，要么导致新的压迫——这种压迫或许也会被称为“无政府主义”的压迫，正如现今的各国政府被称为“自由主义的”政府一样，但它终究是压迫，而且不可避免地会带来压迫所必然产生的一切条件。
+
+## The Duties of the Present Hour / 当前时局的职责
+===Original===
+
+Reaction is let loose upon us from all sides. The bourgeoisie, infuriated by the fear of losing her privileges, will use all means of repression to suppress not only the Anarchist and Socialist, but every progressive movement.
+It is quite certain that they will not be able to prevent these outrages which served as the pretext of this present reaction; on the contrary, the measures which bar all other outlets to the active temper of some seem expressly calculated to provoke and multiply them.
+But, unfortunately, it is not quite certain that they may not succeed in hampering our propaganda by rendering the circulation of our press very difficult, by imprisoning a great number of our comrades, and by leaving no other means of revolutionary activity open to us than secret meetings, which may be very useful for the actual execution of actions determined on, but which cannot make an idea enter into the mass of the proletariat.
+We would be wrong to console ourselves with the old illusion that persecutions are *always* useful to the development of the ideas which are persecuted. This is wrong, as almost all generalizations are. Persecutions may help or hinder the triumph of a cause, according to the relation existing between the power of persecution and the power of resistance of the persecuted; and past history contains examples of persecutions which stopped and destroyed a movement as well as of others which brought about a revolution.
+Hence we must face, without weakness or illusion, the situation into which the bourgeoisie has placed us today and study the means to resist the storm and to derive from it the greatest possible profit for our cause.
+There are comrades who expect the triumph of our ideas from the multiplication of acts of individual violence. Well, we may differ in our opinions on the moral value and the practical effect of individual acts in general, and of each act in particular, and there are in fact on this subject among Anarchists various divergent and even directly opposed currents of opinion; but one thing is certain, namely, that with a number of bombs and a number of blows of the knife, a society like bourgeois society cannot be overthrown, being based, as it is, on an enormous mass of private interests and prejudices, and sustained, more than it is by the force of arms, by the inertia of the masses and their habits of submission.
+
+===Chinese===
+
+反动正从四面八方降临到我们头上。资产阶级因害怕失去特权而狂怒，将使用一切镇压手段，不仅镇压无政府主义者和社会主义者，还要镇压一切进步运动。
+十分肯定的是，他们无法阻止那些被用作此次反动借口的暴行；相反，那些堵死一部分人激愤情绪一切其他出路的措施，倒像是经过精心算计、专为挑衅和增殖这类暴行而设。
+但不幸的是，他们可能成功地阻碍我们的宣传——使我们的报刊难以流传、把我们大批同志投入监狱、只给我们的革命活动留下秘密集会这一条路（秘密集会对既定行动的实际执行可能很有用，却无法使一种思想进入无产阶级群众之中）——这一点却不是完全不可能的。
+用迫害*总是*有利于受迫害思想的发展这个老幻觉来安慰自己，那就错了。这是错的，一如几乎所有的以偏概全。迫害可能有助于、也可能有害于一个事业的胜利，这取决于迫害的权力与被迫害者的抵抗力量之间的对比；以往的历史中，既有遏止并摧毁一场运动的迫害，也有引发一场革命的迫害。
+因此，我们必须毫不软弱、毫不幻想地面对资产阶级今天把我们置入的处境，研究抵抗风暴的办法，并从中为我们的事业获取尽可能大的收益。
+有些同志指望靠个人暴力行为的成倍增加来赢得我们思想的胜利。好吧，对于个人行为一般的道德价值和实际效果、以及每一具体行为的价值和效果，我们尽可以各持己见，而且事实上，在这个问题上，无政府主义者内部确实存在各种歧异甚至截然对立的思潮；但有一点是确定的：靠几颗炸弹和几刀，是推翻不了资产阶级社会这样的社会的，因为它建立在庞大的私人利益和偏见之上，支撑它的与其说是武力，不如说是群众的惰性和他们服从的习惯。
+
+===Original===
+
+Other things are necessary to bring about a revolution, and specially the Anarchist revolution. It is necessary that the people be conscious of their rights and their strength; it is necessary that they be ready to fight and ready to take the conduct of their affairs into their own hands. It must be the constant preoccupation of the revolutionists, the point towards which all their activity must aim, to bring about this state of mind among the masses. The brilliant acts of a few individuals may help in this work, but cannot replace it; and in reality, they are only useful if they are the result of a collective movement of spirit of the masses and if being accomplished under such circumstances that the masses understand them, sympathise with, and profit by them.
+Woe to us, woe to our cause if we remain in inactivity, waiting from time to time for men like Caserio and Vaillant, Pallas and Berkman to sacrifice their lives for the cause and be admired for their bravery! Who expects the emancipation of mankind to come, not from the persistent and harmonious cooperation of all men of progress, but from the accidental or providential happening of some acts of heroism, is not better advised than one who expects it from the intervention of an ingenious legislator or of a victorious general.
+After all, in any case, but a very limited number of individuals do really commit acts of this kind. And the others? What are we doing, we, the great majority of Anarchists, who throw no bombs and kill no tyrants? Must we content ourselves with praising the dead and wait with equanimity of conscience for others to come forward to get killed? It is important that we should agree as to the line of conduct fitted for the bulk of Anarchists: which would not prevent individuals of exceptional energy and devotion bringing to the struggle their personal audacity and sacrifice.
+What have we to do in the present situation?
+Before all, in my opinion, we must as much as possible resist the laws; I might almost say we must ignore them.
+The degree of freedom, as well as the degree of exploitation under which we live, is not at all, or only in a small measure, dependent upon the letter of the law: it depends before all upon the resistance offered to the laws.
+
+===Chinese===
+
+要促成一场革命，尤其是无政府主义的革命，还需要别的东西。需要人民意识到自己的权利和力量；需要他们准备好战斗、准备好把对自身事务的管理夺到自己手中。造成群众的这种心理状态，应当是革命者念兹不忘的事，是他们全部活动所指向的目标。少数个人的辉煌行为可能有助于这项工作，但不能取代它；而且实际上，只有当这些行为是群众集体精神运动的结果，只有当它们是在群众能够理解、同情并从中受益的情况下完成时，才是有用的。
+如果我们消极等待，只是不时等待像卡塞里奥和瓦扬、帕拉斯和伯克曼这样的人为事业牺牲生命、以他们的勇敢受人仰慕，那我们和我们的事业就完了！谁若指望人类的解放不来自一切进步人士持久而协调的合作，而来自某些英雄行为的偶然或天意的降临，那他不比指望聪明的立法者或百战将军的干预的人更明智。
+归根结底，无论如何，真正干出这类行为的只是极少数人。那其余的人呢？我们这些不扔炸弹、不刺杀暴君的、占无政府主义者绝大多数的人在做什么？难道我们只满足于赞美死者，然后心安理得地等着别人上前去送死吗？重要的是，我们应当就适合于大多数无政府主义者的行动方针达成一致；这并不妨碍具有非凡勇气和献身精神的个人为斗争带来他们的胆识与牺牲。
+在当前局势下，我们该做什么呢？
+依我看，首先，我们必须尽最大可能抵抗法律；我甚至可以说，我们必须无视它们。
+我们所享有的自由程度、我们所承受的剥削程度，根本不取决于、或只在很小的程度上取决于法律的条文：它首先取决于对法律的抵抗。
+
+===Original===
+
+One can be relatively free, notwithstanding the existence of draconian laws, provided custom is opposed to the government making use of them; while, on the other side, in spite of all guarantees granted by laws, one may be at the mercy of all the violence of the police, if they feel, that they can, without being punished, make short work of the liberty of the citizens.
+In Italy, the government used to dissolve, from time to time, such associations as they considered dangerous to the monarchical institutions. Protests, and cries of indignation were raised and, what is most important, the dissolved societies were forthwith reconstituted: and the government could not but let this pass, and is aims to suppress the right of association of its opponents were continually frustrated. After having several times used this method against the International Workingmen’s Association (which, in Italy, was from the beginning Anarchist) and not succeeding in making it disappear, the government hit upon prosecuting its members as persons affiliated to an association of criminals. But it was impossible to prosecute all. From time to time arrests were made, sentences passed; the accused openly vindicated their ideas and the right to associate for their propagation; the sections of the International continued their work, and in the end, whilst a number of individuals suffered personally﻿—and those who fight against the existing order of things must expect to suffer﻿—the aims of the government were frustrated and the propaganda profited by it ever so much. But then Anarchists began to say that to form associations meant giving an opportunity for prosecution of associations of criminals to the government; they caused the dissolution of the existing association, combated all efforts to reorganize it﻿ ﻿… and, in this way, voluntarily renounced the right of association. This did not, of course, prevent a single condemnation; on the contrary, at present Anarchists are accused of forming criminal associations if perchance they meet each other in a café﻿—they may even not know one another﻿—simply because they are Anarchists.
+The results of the new laws which are being forged against us will depend to a large degree, upon our own attitude.
+
+===Chinese===
+
+尽管存在着严苛的法律，只要习俗反对政府动用它们，一个人就仍然可以相对自由；相反，尽管法律给予了种种保障，如果警察觉得可以不受惩罚地随手剥夺公民的自由，那人人都在其暴力摆布之下。
+在意大利，政府过去时常解散那些它认为危及君主制度的社团。抗议和愤怒的呼声四起，而最重要的是，被解散的团体立即重新组建：政府只能听之任之，其压制反对者结社权的企图一再落空。在对国际工人协会（它在意大利从一开始就是无政府主义的）几次使用这一手段都未能使之消失之后，政府又想出新招：把它的成员作为犯罪团体成员来起诉。但不可能起诉所有人。不时有人被捕、被判刑；被告公开捍卫自己的思想和为传播思想而结社的权利；国际的各支部继续工作。到头来，虽然一些人个人吃了苦头——反抗现存秩序的人必须准备吃苦——政府的目的一再落空，而宣传却大获其益。可后来，无政府主义者们开始说，成立社团等于给政府提供以犯罪社团罪名起诉的机会；他们解散了已有的团体，反对一切重组的努力……就这样，自愿放弃了结社的权利。这当然没有能减少一项判决；相反，如今无政府主义者哪怕在咖啡馆彼此相遇——甚至可能彼此并不相识——也会被控结成犯罪团伙，仅仅因为他们是无政府主义者。
+正在为我们锻造的新法律将产生什么结果，很大程度上取决于我们自己的态度。
+
+===Original===
+
+If we offer energetic resistance, they will at once appear to public opinion as a shameless violation of all human right and will be condemned to speedy extinction or to remain a dead letter. If, on the contrary, we accommodate ourselves to them, they will rank with contemporary political customs, which will, later on, have the disastrous result of giving fresh importance to the struggle for political liberties (of speaking, writing, meeting, combining, and associating) and be the cause more or less of losing sight of the social question.
+We are to be prevented from expressing our ideas: let us do so nonetheless and that more than ever. They want to proscribe the very name of Anarchist: let us shout aloud that we are Anarchists. The right of association is to be denied us: let us associate as we can, and proclaim that we are associated, and mean to be. This kind of action, I am quite aware, is not without difficulty in the state things are in at present, and can only be pursued within the limits and in the way which common sense will dictate to everybody according to the different circumstances they live under. But let us always remember that the oppression of governments has no other limits than the resistance offered to it.
+Those Socialists who imagine to escape the reaction by severing their cause from that of the Anarchists, not only give proof of a narrowness of view which is incompatible with aims of radical reorganisation of the social system, but they betray stupidly their proper interest. If we should be crushed, their turn would come very soon.
+But before all we must go among the people: this is the way of salvation for our cause.
+Whilst our ideas oblige us to put all our hopes in the masses, because we do not believe in the possibility of imposing the good by force and we do not want to be commanded, we have despised and neglected all manifestations of popular life; we contented ourselves with simply preaching abstract theories or with acts of individual revolt, and we have become isolated. Hence the want of success of what I will call, the first period of the Anarchist movement.
+
+===Chinese===
+
+如果我们进行有力的抵抗，这些法律立刻就会在舆论面前显得是对一切人权的无耻侵犯，将注定迅速废止或沦为一纸空文。相反，如果我们顺从它们，它们就会与当代的政治惯例沆瀣一气，日后将产生灾难性的后果：使争取政治自由（言论、写作、集会、结社、联合的自由）的斗争重新变得事关重大，并在某种程度上使人忘记社会问题。
+不让我们表达思想：那我们偏要表达，而且比以往更甚。他们想取缔无政府主义者这个名号：那我们偏要高呼我们是无政府主义者。结社权将被剥夺：那我们就尽其所能地结社，并宣布我们已经联合、并决心继续联合。我很清楚，这种行动在当前的时局下并非没有困难，只能在常识根据每个人所处的不同境况所指示的界限和方式内进行。但让我们永远记住：政府的暴虐，除了对它的抵抗之外，没有别的界限。
+那些以为把社会主义事业同无政府主义者的事业切开就能逃避反动的社会主义者，不仅暴露出一种与彻底改造社会制度的目标不相容的眼界狭隘，而且愚蠢地背叛了自己的利益。如果我们被粉碎，很快就轮到他们。
+但首先，我们必须走到人民中间去：这是我们事业的救途。
+我们的思想迫使我们把一切希望寄托在群众身上，因为我们不相信可以靠强力强加善，我们也不愿意被别人统治；可我们却轻视并忽略了一切民众生活的表现形式；我们满足于宣讲抽象的理论，或者满足于个人反叛的行动，于是我们孤立了。这就是我所谓的无政府主义运动第一时期之所以失败的原因。
+
+===Original===
+
+After more than twenty years of propaganda and struggle, after so much devotion and so many martyrs, we are today nearly strangers to the great popular commotions which agitate Europe and America, and we find ourselves in a situation which permits the governments to foster, without plainly appearing absurd, hopes to suppress us by some police measures.
+Let us reconsider our position.
+Today, that which always ought to have been our duty, which was the logical outcome of our ideas, the condition which our conception of the revolution and reorganization of society imposes on us, namely, to live among the people and to win them over to our ideas by actively taking part in their struggles and sufferings, today this has become an absolute necessity imposed upon us by the situation which we have to live under. Our ordinary means of propaganda﻿—the press, meetings, groups of more or less convinced adherents of our ideas﻿—at any rate for a certain time, will become more and more difficult to be used. It is only in workingmen’s associations, strikes, collective revolt where we can find a waste field for exercising our influence and propagating our ideas. But if we want to succeed, let us remember that people do not become Anarchists in a single day, by hearing some violent speeches, and let us above all avoid falling into the error common to many comrades, who refuse to associate with working men who are not already perfect Anarchists, whilst it is absolutely necessary to associate with them in order to make them become Anarchists.
+
+===Chinese===
+
+经过二十多年的宣传和斗争，经过这么多的奉献和这么多的殉道者，今天，在震荡欧美的伟大民众风潮中，我们几乎仍是局外人，我们的处境竟使各国政府得以抱有希望——而且不显得公然荒谬——指望用几项警察措施把我们扑灭。
+让我们重新考虑我们的立场。
+今天，那件从来都应当是我们的本分、是我们思想的必然结论、是我们的革命和社会重建观念强加于我们的条件的事——生活在人民中间，通过积极参加他们的斗争和苦难而把他们争取到我们的思想上来——今天，这已经成为我们身处其中的局势强加给我们的绝对必需。我们通常的宣传手段——报刊、集会、或多或少先已被说服的拥护者团体——无论如何在一段时期内将越来越难以使用。只有在工人社团中，在罢工中，在集体反抗中，我们才能找到发挥影响、传播思想的广阔天地。但如果我们想成功，请记住：人们不会因为听了几场激烈的演讲就在一天之内变成无政府主义者；尤其要避免犯许多同志共有的错误——他们拒绝与还不是完美的无政府主义者的工人交往，而为了使他们成为无政府主义者，与他们交往恰恰是绝对必要的。
+
+## Anarchy and Violence / 无政府主义与暴力
+===Original===
+
+From their first manifestations Anarchists have been nearly unanimous as to the necessity of recourse to physical force in order to transform existing society; and while the other self-styled revolutionary parties have gone floundering into the parliamentary slough, the anarchist idea has in some sort identified itself with that of armed insurrection and violent revolution.
+But, perhaps, there has been no sufficient explanation as to the kind and the degree of violence to be employed; and here as in many other questions very dissimilar ideas and sentiments lurk under our common name.
+As a fact, the numerous outrages which have lately been perpetrated by Anarchists and in the name of Anarchy, have brought to the light of day profound differences which had formerly been ignored, or scarcely foreseen.
+Some comrades, disgusted at the atrocity and uselessness of certain of these acts, have declared themselves opposed to all violence whatever, except in cases of personal defence against direct and immediate attack. Which, in my opinion, would mean the renunciation of all revolutionary initiative, and the reserving of our blows for the petty, and often involuntary agents of the government, while leaving in peace the organizers of, and those chiefly benefited by, government and capitalist exploitation.
+Other comrades, on the contrary, carried away by the excitement of the struggle, embittered by the infamies of the ruling classes, and assuredly influenced by what has remained of the old Jacobin ideas permeating the political education of the present generation, have hastily accepted any and every kind of violence, provided only that it be committed in the name of Anarchy; and they have claimed hardly less than the right of life and death over those who are not Anarchists, or who are not Anarchists exactly according to their pattern.
+And the mass of the public, ignoring these polemics, and deceived by the capitalist press, see in Anarchy nothing but bombs and daggers, and habitually regard Anarchists as wild beasts thirsting for blood and ruin.
+
+===Chinese===
+
+从最初的表现开始，无政府主义者对于为了改造现存社会而必须诉诸物理力量这一点，就几乎是一致同意的；而当其他自称革命的政党深陷于议会泥潭之中时，无政府主义思想在某种程度上已经与武装起义和暴力革命的思想融为一体。
+但是，对于应采用的暴力的种类和程度，或许一直没有充分的说明；而且正如在许多其他问题上一样，在我们共同的名号之下，潜藏着迥然不同的思想和情感。
+事实上，近来以无政府主义者的名义、以无政府主义的名义犯下的诸多暴行，使从前被忽视或几乎未被预见的深刻分歧暴露在光天化日之下。
+一些同志对其中某些行为的残暴和无益感到厌恶，宣布自己反对一切暴力，仅留针对直接而当下的攻击进行个人防卫这一例外。依我看，这就意味着放弃一切革命的首创精神，意味着把我们的打击只留给政府的小角色们（他们往往还是身不由己的），而让政府和资本主义剥削的组织者与主要受益者安然无恙。
+另一些同志则相反，他们被斗争的激奋冲昏了头脑，被统治阶级的种种暴行激怒，并且确实受到了遇透在当代人政治教育中的老雅各宾主义残余思想的影响，只要是以无政府主义的名义犯下的暴力，便不问青红皂白一概接受；他们简直要求对那些不是无政府主义者、或不完全符合他们那种模式的无政府主义者行使生杀予夺之权。
+而广大公众无视这些论战，又被资本主义报刊所欺骗，在无政府主义中只看到炸弹和匕首，习惯于把无政府主义者视为渴望流血和毁灭的猛兽。
+
+===Original===
+
+It is therefore needful that we explain ourselves very clearly as regards this question of violence, and that each one of us should take a position accordingly: needful both in the interests of the relations of practical cooperation which may exist among all those who profess Anarchism, as well as in the interests of the general propaganda, and of our relations with the public.
+In my opinion, there can be no doubt that the Anarchist Idea, denying government, is by its very nature opposed to violence, which is the essence of every authoritarian system﻿—the mode of action of every government.
+Anarchy is freedom in solidarity. It is only through the harmonizing of interests, through voluntary cooperation, through love, respect, and reciprocal tolerance, by persuasion, by example, and by the contagion of benevolence, that it can and ought to triumph.
+We are Anarchists, because we believe that we can never achieve the combined well-being of all﻿—which is the aim of all our efforts﻿—except through a free understanding among men, and without forcibly imposing the will of any upon any others.
+In other parties there are certainly men who are as sincere and as devoted to the interests of the people as the best of us may be. But that which characterizes us Anarchists and distinguishes us from all others is that we do not believe ourselves in possession of absolute truth; we do not believe ourselves either infallible, or omniscient﻿—which is the implicit pretension of all legislators and political candidates whatever; and consequently we do not believe ourselves called for the direction and tutelage of the people.
+We are, *par excellence*, the party of freedom, the party of free development, the party of social experimentation.
+But against this very freedom which we claim for all, against the possibility of this experimental search after better forms of society, there are erected barriers of iron. Legions of soldiers and police are ready to massacre and imprison anyone who will not meekly submit to the laws which a handful of privileged persons have made in their own interests.
+
+===Chinese===
+
+因此，我们就暴力问题把话说得非常清楚，并且我们每个人都据此确定自己的立场，是有必要的：既为了所有信奉无政府主义的人之间可能存在的实际合作关系，也为了总体的宣传以及我们与公众的关系。
+依我之见，无政府主义思想否定政府，就其本性而言是反对暴力的，因为暴力是一切权威主义制度的本质——是一切政府的行为方式。
+无政府主义是团结中的自由。只有通过利益的协调、通过自愿的合作、通过爱、尊重和相互的宽容，通过说服、通过榜样、通过善意的感染，它才能够并且应当获胜。
+我们之所以是无政府主义者，是因为我们相信：若要通过强加任何人的意志于他人之上，就永远无法实现所有人共同的福祉——那是我们全部努力的目标；唯有通过人们之间的自由谅解才能实现它。
+在其他政党里，当然也有一些和我们中最优秀者一样真诚、一样献身于人民利益的人。但构成我们无政府主义者的特征、使我们与所有其他人区别开来的，是我们不认为自己掌握着绝对真理；我们不认为自己是一贯正确或全知全能的——而那正是一切立法者和政治候选人不管有意无意都在标榜的东西；因此，我们不认为自己负有领导和监护人民的使命。
+我们是名副其实的自由之党，是自由发展之党，是社会实验之党。
+然而，针对我们所要求的这种自由，针对这种对更美好社会形式的实验性探索，却筑起了铁的壁垒。大批的士兵和警察，随时准备屠杀和监禁任何不肯乖乖服从那一小撮特权者为其私利制定的法律的人。
+
+===Original===
+
+And even if soldiers and police did not exist, yet so long as the economic constitution of society remains what it is, freedom would still be impossible; because, since all the means of life are under the control of a minority, the great mass of mankind is obliged to labour for the others, and themselves wallow in poverty and degradation.
+The first thing to do, therefore, is to get rid of the armed force which defends existing institutions, and by means of the expropriation of the present holders, to place the land and the other means of production at the disposal of everybody. And this cannot possibly be done﻿—in our opinion﻿—without the employment of physical force. Moreover, the natural development of economic antagonisms, the waking consciousness of an important fraction of the proletariat, the constantly increasing number of unemployed, the blind resistance of the ruling classes, in short contemporary evolution as a whole, is conducting us inevitably towards the outbreak of a great revolution, which will overthrow everything by its violence, and the forerunning signs of which are already visible. This revolution will happen, with us or without us; and the existence of a revolutionary party, conscious of the end to be attained, will serve to give a useful direction to the violence, and to moderate its excesses by the influence of a lofty ideal.
+Thus it is that we are revolutionists. In this sense, and within these limits, violence is not in contradiction with Anarchist principles, since it is not the result of our free choice, but is imposed upon us by necessity in the defence of unrecognized human rights which are thwarted by brute force.
+I repeat here: as Anarchists, we cannot and we do not desire to employ violence, except in the defence of ourselves and others against oppression. But we claim this right of defence﻿—entire, real, and efficacious. That is, we wish to be able to go behind the material instrument which wounds us, and to attack the hand which wields the instrument, and the head which directs it. And we wish to choose our own hour and field of battle, so as to attack the enemy under conditions as favourable as possible: whether it be when he is actually provoking and attacking us, or at times when he slumbers, and relaxes his hand, counting on popular submission.
+
+===Chinese===
+
+而且，即使士兵和警察不存在，只要社会的经济结构依然如故，自由也仍然不可能；因为既然一切生存资料都控制在一小撮少数人手中，人类的绝大多数就只得为他人劳作，自己则陷于贫困和屈辱之中。
+因此，首先要做的就是除掉捍卫现存制度的武装力量，并通过剥夺当今占有者，把土地和其他生产资料置于所有人的支配之下。而依我们看，这件事不诉诸物理力量是不可能办到的。何况，经济对抗的自然发展、无产阶级中相当一部分人的觉醒、失业者人数的不断增加、统治阶级的顽固抵抗——总之，当代演进的全部进程，正把我们不可避免地引向一场大革命的爆发；这场革命将以它的暴力摧毁一切，其先兆已经显现。这场革命将发生，有我们参与也好，没有我们也好；而一个认清了目标所在的革命党的存在，将有助于给暴力一个有益的方向，并以崇高理想的影响来抑制其过火行为。
+我们就是这样成为革命者的。在这个意义上、在这个限度内，暴力与无政府主义原则并不矛盾，因为它不是我们自由选择的结果，而是必要性所强加的，是对被暴力所阻挠、得不到承认的人权的捍卫。
+我在这里重申：作为无政府主义者，除了捍卫我们自己和其他人免受压迫之外，我们不能也不愿使用暴力。但我们要求这种防卫的权利——完整的、实在的、有效的防卫权。也就是说，我们希望能够追到伤害我们的那件物质工具的背后，去打击挥舞工具的手和指挥这只手的头。我们希望能够自行选择作战的时机和战场，以便在尽可能有利的条件下攻击敌人：无论是他正在挑衅和攻击我们的时候，还是他打瞌睡、放松了手、指望民众驯服的时候。
+
+===Original===
+
+For as a fact, the bourgeoisie is in a permanent state of war against the proletariat, since it never for one moment ceases to exploit the latter, and grind it down.
+Unfortunately, among the acts which have been committed in the name of Anarchy, there have been some, which, though wholly lacking in Anarchist characteristics, have been wrongly confounded with other acts of obviously Anarchist inspiration.
+For my part, I protest against this confusion between acts wholly different in moral value, as well as in practical effects.
+Despite the excommunication and insults of certain people, I consider it an essential point to discriminate between the heroic act of a man who consciously sacrifices his life for that which he believes will do good, and the almost involuntary act of some unhappy man whom society has reduced to despair, or the savage act of a man who has been driven astray by suffering, and has caught the contagion of this civilised savagery which surrounds us all; between the intelligent act of the man who, before acting, weighs the probable good or evil that may result for his cause, and the thoughtless act of the man who strikes at random; between the generous act of one who exposes himself to danger in order to spare suffering to his fellows, and the bourgeois act of one who brings suffering upon others for his own advantage; between the anarchist act of one who desires to destroy the obstacles that stand in the way of the reconstitution of society on a basis of free agreement of all, and the authoritarian act of the man who intends to punish the crowd for its stupidity, to terrorise it (which makes it still more stupid) and to impose his own ideas upon it.
+Most assuredly the bourgeoisie has no right to complain of the violence of its foes, since its whole history, as a class, is a history of bloodshed, and since the system of exploitation, which is the law of its life, daily produces hecatombs of innocents.
+
+===Chinese===
+
+因为事实上，资产阶级对无产阶级处于永久的战争状态，因为它一刻也没有停止过剥削无产阶级、压榨无产阶级。
+不幸的是，在以无政府主义的名义犯下的行为中，有一些虽然完全不具备无政府主义的特征，却被错误地与另一些显然出于无政府主义灵感的行为混为一谈。
+就我而言，我抗议这种混淆——把这些在道德价值和实际效果上完全不同的行为混为一谈。
+尽管有某些人的绝罚和辱骂，我仍然认为，必须区分以下这些截然不同的行为：一个人为了他相信能带来善的事业而自觉牺牲生命的英雄行为，与某个被社会逼到绝境的不幸者的近乎身不由己的行为，或某个被苦难引入歧途、染上了包围着我们所有人的这种文明化的野蛮之疾的人的野蛮行为；一个人在行动之前掂量其事业可能因此得福或遭殃的明智之举，与一个人不分青红皂白乱打一气的鲁莽之举；一个人为了使同伴免受苦难而自蹈险地的慷慨之举，与一个人为一己之私而使他人遭受苦难的资产阶级式行为；一个人想要摧毁阻碍在自由协议基础上重建社会之障碍的无政府主义行为，与一个人想要因民众愚昧而惩罚民众、恐吓民众（这只会使民众更加愚昧）并把己见强加于民的权威主义行为。
+十分肯定的是，资产阶级无权抱怨其敌人的暴力，因为它的整个阶级史就是一部流血史，而作为其生存法则的剥削制度，每天都在制造成批的无辜牺牲者。
+
+===Original===
+
+Assuredly, too, it is not political parties who should complain of violence, for these are, one and all, red-handed with blood spilt unnecessarily, and wholly in their own interest; these, who have brought up the young, generation after generation, in the cult of force triumphant; these, who when they are not actual apologists of the Inquisition, are yet enthusiastic admirers of that Red Terror, which checked the splendid revolutionary impulse at the end of the last century, and prepared the way for the Empire, for the Restoration, and the White Terror.
+The fit of mildness which has come over certain of the bourgeois, now that their lives and their purses are menaced, is, in our opinion, extremely untrustworthy. But it is not for us to regulate our conduct by the amount of pleasure or vexation which it may occasion the bourgeois. We have to conduct ourselves according to our principles; and the interest of our cause, which in our view is the cause of all humanity.
+Since historical antecedents have driven us to the necessity of violence, let us employ violence; but let us never forget that it is a case of hard necessity, and in its essence contrary to our aspirations. Let us not forget that all history witnesses to this distressing fact﻿—whenever resistance to oppression has been victorious it has always engendered new oppression, and it warns us that it must ever be so until the bloody tradition of the past be forever broken with, and violence be limited to the strictest necessity.
+Violence begets violence; and authoritarianism begets oppression and slavery. The good intentions of individuals can in no way affect this sequence. The fanatic who tells himself that he will save people by force, and in his own manner, is always a sincere man, but a terrible agent of oppression and reaction. Robespierre, with horrible good faith and his conscience pure and cruel, was just as fatal for the Revolution as the personal ambition of Bonaparte. The ardent zeal of Torquemada for the salvation of souls did much more harm to freedom of thought and to the progress of the human mind than the scepticism and corruption of Leo X and his court.
+Theories, declarations of principle, or magnanimous words can do nothing against the natural filiation of facts.
+
+===Chinese===
+
+同样十分肯定的是，该抱怨暴力的也不是各政党，因为这些政党个个双手都沾着为私利而不必要地滥洒的鲜血；这些政党，一代又一代地把青年教养在对得胜的暴力的崇拜之中；这些政党，即便不是宗教裁判所的实际辩护士，也是那场红色恐怖的热情仰慕者——正是那场红色恐怖在上世纪末遏制了壮丽的革命冲劲，为帝制、为复辟、为白色恐怖开辟了道路。
+某些资产阶级人士如今生命和钱袋受到威胁，便突然发起慈悲来，依我们看，这种慈悲是极端不可信的。但我们并不是要根据资产阶级的高兴或不快来规范自己的行为。我们必须按我们的原则行事，按我们事业的利益——在我们看来也就是全人类的事业——行事。
+既然历史的先例把我们逼到了非用暴力不可的地步，那就让我们使用暴力吧；但让我们永远不要忘记，这是严酷的必要性使然，就其本质而言是违背我们的愿望的。让我们不要忘记，全部历史都见证着这个令人痛心的事实——对压迫的抵抗一旦获胜，总是孕育出新的压迫；历史并告诫我们：只有彻底斩断过去血腥的传统、把暴力限制在最严格的必要范围之内，才能打破这个循环。
+暴力滋生暴力；权威主义滋生压迫和奴役。个人的善良意愿丝毫改变不了这个链条。那个自以为要用武力、按自己的方式去拯救民众的狂热者，永远是真诚的人，但也是压迫与反动的可怕帮手。罗伯斯庇尔怀着可怕的赤诚和既纯粹又残忍的良心，对革命的致命程度丝毫不亚于波拿巴的个人野心。托尔克马达拯救灵魂的炽热狂热，对思想自由和人类心智进步的危害，远远超过利奥十世及其廷臣的怀疑主义和腐败。
+理论、原则宣言或宽厚的言辞，都无力对抗事实的自然接续。
+
+===Original===
+
+Many martyrs have died for freedom, many battles have been fought and won in the name of the welfare of all mankind, and yet the freedom has turned out after all to mean nothing but the unlimited oppression and exploitation of the poor by the rich.
+The Anarchist idea is no more secured from corruption than the Liberal idea has proved to be, yet the beginnings of corruption may be already observed if we note the contempt for the masses which is exhibited by certain Anarchists, their intolerance, and their desire to spread terror around them.
+Anarchists! let us save Anarchy! Our doctrine is a doctrine of love. We cannot, and we ought not to be either avengers, nor dispensers of justice. Our task, our ambition, our ideal is to be deliverers.
+
+===Chinese===
+
+许多殉道者为自由而死，许多战斗以全人类福祉的名义打响并赢得了胜利，然而到头来，自由竟不过意味着富人对穷人无限制的压迫和剥削。
+无政府主义思想并不比已经证明腐败了的自由主义思想更能免于腐败；然而，只要我们注意到某些无政府主义者表现出的对民众的蔑视、他们的不宽容、他们想在周围散布恐怖的欲望，就可以看出腐败的苗头已经出现了。
+无政府主义者们！让我们拯救无政府主义！我们的学说是爱的学说。我们不能、也不应当做复仇者，做法官。我们的任务、我们的抱负、我们的理想，是做解放者。
+
+## Should Anarchists Be Admitted to the Coming International Congress? / 无政府主义者应当被接纳参加即将举行的国际大会吗？
+===Original===
+
+Why not? Perhaps because, as they have said, we are not Socialists. Well, if there are any persons who delight in calling themselves Anarchists, and who are not Socialists, certainly they have nothing to do with a Socialist Congress, and they ought to have no desire to take part in it. But we Anarchist-Communists or Collectivists desire the abolition of monopolies of all kinds; we demand the complete abolition of classes and all domination and exploitation of man by man; we wish that the land and all the instruments of production and distribution, as well as the wealth accumulated by the labour of past generations, should become by the expropriation of its present holders the common property of all mankind, so that all that work shall be able to enjoy the full produce of their work, either in full Communism or by each man receiving according to his efforts, according to the will and agreement of those interested. We wish to substitute for competition and war among men fraternity and solidarity in work for the good of all. And we have spread this ideal, and have struggled and suffered for its realisation for long years, and in some countries﻿—Italy and Spain﻿—long before the birth of parliamentary Socialism. What honest and well-informed man will affirm that we are not Socialists?
+Perhaps we are not Socialists because we wish the workers should conquer their rights by their organised efforts, and not to trust to the hope which we think vain and chimerical﻿—that they will obtain them by concessions from any Government? Or because we believe that Parliament is not only a useless weapon for the workers, but that even without the resistance of the middle classes it will never, by the law of its nature, represent the interests and the will of all, and will always remain the instrument of the domination of a class or party?
+
+===Chinese===
+
+为什么不呢？也许是因为——如他们所说——我们不是社会主义者。好吧，如果真有以自称无政府主义者为乐、却不是社会主义者的人，他们当然与社会主义者大会无关，也不该有参加的念头。但我们这些无政府共产主义者或集体主义者，要求废除一切形式的垄断；我们要求彻底消灭阶级、消灭一切人对人的统治和剥削；我们希望土地和一切生产与分配工具，以及历代劳动积累起来的财富，都通过剥夺其现今占有者而成为全人类的公共财产，使一切劳动者都能享有自己劳动的全部产品——或者在完全的共产主义之下，或者按照利害相关者的意愿和协议按劳分配。我们希望以人们为共同福祉而劳动的兄弟情谊和团结，取代人与人之间的竞争和战争。多年来，我们传播这一理想，为实现它而斗争、而受苦；在一些国家——意大利和西班牙——早在议会社会主义诞生之前我们就这样做了。哪一个诚实而了解情况的人敢断言我们不是社会主义者？
+也许我们不是社会主义者，是因为我们希望工人靠自己的组织力量去赢得权利，而不去寄托那种我们认为虚妄而虚幻的希望——以为能靠政府的恩赐得到权利？或者是因为我们相信，议会不仅对工人是一件无用的武器，而且即使没有中间阶级的抵抗，它按其本性也永远不能代表一切人的利益和意志，永远只能是一个阶级或一个政党的统治工具？
+
+===Original===
+
+Or because we believe that the new society ought to be organised by the direct agreement of all concerned, from the circumference to the centre, freely, spontaneously, under the inspiration of the sentiment of solidarity and under the pressure of natural and social necessities, and because that if this organisation was made by means of decrees from a central body, either elected or a directorship, it will begin by being an artificial organisation, forcing and dissatisfying everybody, and it would end in the creation of a new class of professional politicians, who would seize for themselves all sorts of privileges and monopolies? It might easily be maintained with more justice that we are, if not the only Socialists, certainly the most thorough and logical, because we claim for every man, not only his entire portion of social wealth, but also his part in social power﻿—that is to say, the real faculty of making his influence felt equally with that of others in the management of public affairs.
+If we are Socialists then it is clear that a congress from which we are excluded cannot honestly call itself “The Socialist Workers’ Congress,” and that it ought to take the particular title of the party or parties admitted to its deliberations. For example, none of us would think of mixing with a congress which would be called a “Social Democratic Congress” or a “Congress of Parliamentary Socialists.”
+But let us leave alone this question of nomenclature, and neglect also the discussion of the question, if the London Committee has properly interpreted the resolutions of Zurich. Let us go to the root of the matter. It is to the interest of all the enemies of our capitalist society that the workmen should be united and solid in the struggle against capitalism, and that they should be conscious that this struggle is of necessity of an economic character. It is not because we ignore the importance of political questions. We believe not only that government﻿—the state﻿—is an evil in itself, but that it is the armed defence of capitalism, and that the people cannot take possession of their own property without passing over the bodies of its armed police﻿—really or figuratively, according to circumstances. Thus we ought necessarily to occupy ourselves in the political struggle against government.
+
+===Chinese===
+
+或者是因为我们相信，新社会应当由一切利害相关者直接协商来组织，从外围到中心，自由地、自发地，在团结情感的激励之下、在自然和社会需要的压力之下进行；因为我们相信，如果这种组织靠一个中心机构——无论是选举产生的还是指派的——颁布法令来完成，它从一开始就会是一种人为的、强制的、人人不满的组织，而最终会造就一个新的职业政客阶级，他们会为自己攫取各种特权和垄断？倒不如说，如果无政府主义者不是唯一的社会主义者，也显然是最彻底、最合乎逻辑的社会主义者：因为我们为每个人要求的不仅是社会财富的完整份额，还有社会权力中的一份——也就是说，在公共事务的管理中，使自己的影响与其他人的影响同样得到体现的真实能力。
+如果我们是社会主义者，那么很清楚：一个把我们排除在外的大会便不能诚实地自称“社会主义工人大会”，它应当采用被接纳参加其审议的一个或多个政党的具体名号。比如说，谁也不会想到去参加一个称为“社会民主大会”或“议会社会主义者大会”的大会。
+但且撇开这个名称问题，也不去讨论伦敦委员会是否正确解释了苏黎世决议。让我们直抵问题的根源。对我们资本主义社会的一切敌人来说，利害攸关的是：工人在反对资本主义的斗争中团结一致，并且认识到这场斗争必然具有经济的性质。这并不是因为我们无视政治问题的重要性。我们不仅认为政府——国家——本身就是一种恶，而且认为它是资本主义的武装保卫者，人民要收回自己的财产，就不能不跨过其武装警察的尸体——视情况而定，或真正如此，或象征性地如此。因此，我们必然要投身于反对政府的政治斗争。
+
+===Original===
+
+But it may be owing to the difference of conditions and of temperaments of the peoples of various countries, or the fact that the relations between the political constitution and the conditions of the masses are very complicated, hard to adapt and less capable of being treated in a way that seems good to everybody, that politics are in effect a great source of division, and the fact is that the conscious workers in the different countries whom it would be easy to solidly unite in the economic struggle, are by politics broken up into many fractions. Consequently an understanding between all the workers who fight for their emancipation is not possible, save on economic ground﻿—and it is this that is of most consequence, because political action of the proletariat, parliamentary or revolutionary, is equally futile so long as it does not form a conscious organised economic force. Every attempt to enforce a single political opinion upon the labour movement tends to its disintegration and stops the progress of its economic organisation.
+The Social Democrats evidently desire to force upon the workers their special programme. It might almost be said that they want to prevent those who do not accept the decisions of their party from fighting for human emancipation! They have had in this direction more or less success﻿—perhaps they will have more﻿—but that can only take place at the expense of a general understanding among the workers, and certainly without desiring it, serving the interests of the middle classes. If Socialists would only remember the history of the old International, which certainly the old among them know better than it is generally related. There were plenty of insults between Marxists and Bakunists. The truth is that both sections wished to make its special programme triumphant in the International, and in the struggle between Centralism and Federalism, between Statism and Anarchism, we neglected the class struggle and economic solidarity, and the International perished through it. Today the Anarchists, though we owe to them in many countries the first Socialist trade unions, by a series of circumstances and errors which there is no need at present to examine, have not much influence﻿—save in Spain﻿—in the Labour movement. But this will not last long, and the Social Democrats would do wrong to reckon upon it.
+
+===Chinese===
+
+但也许正是由于各国人民条件与秉性的差异，或者由于政治制度与群众状况之间的关系极为复杂、难以调适、不大可能按人人满意的方式处理，政治实际上成了分裂的一大根源。事实是：不同国家那些本来很容易在经济斗争中紧密团结的自觉工人，被政治撕裂成了许多派别。因此，一切为解放而斗争的工人之间的谅解，只有在经济基础上才可能达成——而这也正是最要紧的，因为无产阶级的政治行动，无论议会的还是革命的，只要不构成一支自觉的有组织的经济力量，同样都是徒劳的。每一种把单一政治见解强加于劳工运动的企图，都趋于使它瓦解，都阻碍它经济组织的进步。
+社会民主党人显然想把他们的特殊纲领强加给工人。几乎可以说，他们想阻止那些不接受他们党的决定的人为人类解放而战斗！他们在这方面已经取得了或大或小的成功——也许还会取得更多——但这只能以工人之间的普遍谅解为代价，而且无疑并非有意地，帮了中间阶级的忙。但愿社会主义者们还记得旧国际的历史——其中的老一辈对这段历史肯定比一般流传的叙述更了解。马克思主义者和巴枯宁主义者之间不乏相互辱骂。真相是：双方都想让自己的特殊纲领在国际中获胜；而在集权与联邦、国家主义与无政府主义的斗争中，我们忽略了阶级斗争和经济团结，国际也因此而覆亡。今天，无政府主义者——尽管许多国家的第一批社会主义工会要归功于他们——由于一系列目前无需考察的环境和错误，在劳工运动中已无多大影响——西班牙除外。但这不会持续很久，社会民主党人若指望这一点，那就错了。
+
+===Original===
+
+Certainly the Anarchists will soon be brought by the logic of their programme and by the necessities of the struggle to put their strength and their hope in the international organisation of the masses of the workers. Already eloquent signs of this can be seen. What will happen then? Will there be again *two* Internationals, wasting in internal quarrels the strength which ought to be employed against the capitalist middle classes, and will they again end in killing each other?
+We have no intention of demanding﻿—far from that﻿—that the different parties and schools should renounce their programme and their tactics. We hold to our own ideas, and we understand that the others will do the same. We only ask that division shall not be carried where it ought not to be; we demand the right for every worker to fight against capitalism hand in hand with his brothers, without distinction of political ideas; we ask that all shall fight as they think best, with those that believe as they believe, but that all shall be united in the economic struggle.
+Then, if the Social Democrats persist in their attempt at military despotism, and thus sow dissension among the workers, may the latter be able to understand and bring to a glorious triumph the noble words of Marx: “Workers of the world, unite!”
+
+===Chinese===
+
+可以肯定，无政府主义者很快就会被其纲领的逻辑和斗争的必然性引向把自己的力量和希望寄托在工人群众的国际组织上。这方面的明显征兆已经可以看到。到那时会怎样呢？会不会再次出现*两个*国际，把本该用来对付资本主义中间阶级的力量浪费在内部争吵上，并且再次以相互残杀而告终？
+我们无意要求——恰恰相反——各政党各学派放弃自己的纲领和策略。我们坚持自己的思想，也理解别人会同样坚持。我们只要求：不要把分裂带到不该有分裂的地方；我们要求每个工人都有权不分政治见解地与自己的兄弟并肩反对资本主义；我们请求每个人都与他见解相同的人一道、按自己认为最好的方式去战斗，但所有人都应在经济斗争中团结起来。
+那时，如果社会民主党人仍坚持他们那种军事专制主义的企图，从而在工人中播撒不和，愿工人们能够理解马克思那句高尚的话，并把它引向光荣的实现：“全世界无产者，联合起来！”
+
+## Anarchism and Syndicalism / 无政府主义与工团主义
+===Original===
+
+The question of the position to be taken in relation to the Labour movement is certainly one of the greatest importance to Anarchists.
+In spite of lengthy discussions and of varied experiences, a complete accord has not yet been reached﻿—perhaps because the question does not admit of a complete and permanent solution, owing to the different conditions and changing circumstances in which we carry on the struggle.
+I believe, however, that our aim may suggest to us a criterion of conduct applicable to the different contingencies.
+We desire the moral and material elevation of all men; we wish to achieve a revolution which will give to all liberty and well-being, and we are convinced that this cannot be done from above by force of law and decrees, but must be done by the conscious will and the direct action of those who desire it.
+We need, then, more than any the conscious and voluntary cooperation of those who, suffering the most by the present social organisation, have the greatest interest in the Revolution.
+It does not suffice for us﻿—though it is certainly useful and necessary﻿—to elaborate an ideal as perfect as possible, and to form groups for propaganda and for revolutionary action. We must convert as far as possible the mass of the workers, because without them we can neither overthrow the existing society nor reconstitute a new one. And since to rise from the submissive state in which the great majority of the proletarians now vegetate, to a conception of Anarchism and a desire for its realisation, is required an evolution which generally is not passed through under the sole influence of the propaganda; since the lessons derived from the facts of daily life are more efficacious than all doctrinaire preaching, it is for us to take an active part in the life of the masses, and to use all the means which circumstances permit to gradually awaken the spirit of revolt, and to show by these facts the path which leads to emancipation.
+Amongst these means the Labour movement stands first, and we should be wrong to neglect it. In this movement we find numbers of workers who struggle for the amelioration of their conditions. They may be mistaken as to the aim they have in view and as to the means of attaining it, and in our view they generally are. But at least they no longer resign themselves to oppression nor regard it as just﻿—they hope and they struggle.
+
+===Chinese===
+
+对劳工运动应采取何种立场的问题，对无政府主义者来说无疑是一个极其重大的问题。
+尽管经过长久的讨论和多样的实践，至今仍未达成完全的一致——也许是因为这个问题不容许一个完备而恒久的解决方案，因为我们进行斗争的条件各不相同、环境不断变化。
+然而我相信，我们的目标可以为我们提示一条适用于各种偶然事变的行动准则。
+我们希望全人类在道德和物质上都得到提升；我们希望实现一场给所有人带来自由与福祉的革命；我们坚信，这不可能依靠法律和法令的强制自上而下地完成，而必须由渴望它的人们以自觉的意志和直接的行动来完成。
+因此，我们比任何人都更需要那些在现行社会制度下受苦最深、对革命利害关系最大的人们的自觉自愿的合作。
+对我们来说，仅仅——尽管这当然是有用和必要的——阐发一种尽可能完善的理想，并为宣传和革命行动建立团体，是不够的。我们必须尽可能地转化工人群众，因为没有他们，我们既不能推翻现存社会，也不能重建一个新社会。而要从目前绝大多数无产者所处的那种逆来顺受的麻木状态，上升到对无政府主义的理解和对实现它的渴望，需要经历一个演化过程，这一过程通常不能单靠宣传的影响来完成；既然从日常生活的事实中得来的教训比一切教条式的说教都更有成效，我们就应当积极参与群众的生活，利用环境所允许的一切手段去逐步唤醒反抗精神，并通过这些事实指明通往解放的道路。
+在这些手段中，劳工运动居于首位，忽视它将是我们的错误。在这场运动中，我们见到成群的工人为改善自身境况而斗争。他们对自己所追求的目标和实现目标的手段可能有误解——在我们看来通常也确实如此——但至少他们不再屈从于压迫，不再把压迫视为理所当然了——他们怀有希望，并且进行斗争。
+
+===Original===
+
+We can more easily arouse in them that feeling of solidarity towards their exploited fellow-workers and of hatred against exploitation which must lead to a definitive struggle for the abolition of all domination of man over man. We can induce them to claim more and more, and by means more and more energetic; and so we can train ourselves and others to the struggle, profiting by victories in order to exalt the power of union and of direct action, and bring forward greater claims, and profiting also by reverses in order to learn the necessity for more powerful means and for more radical solutions.
+Again﻿—and this is not its least advantage﻿—the Labour movement can prepare those groups of technical workers who in the revolution will take upon themselves the organisation of production and exchange for the advantage of all, beyond and against all governmental power.
+But with all these advantages the Labour movement has its drawbacks and its dangers, of which we ought to take account when it is a question of the position that we as Anarchists should take in it.
+---
+Constant experience in all countries shows that Labour movements, which always commence as movements of protest and revolt, and are animated at the beginning by a broad spirit of progress and human fraternity, tend very soon to degenerate; and in proportion as they acquire strength, they become egoistic, conservative, occupied exclusively with interests immediate and restricted, and develop within themselves a bureaucracy which, as in all such cases, has no other object than to strengthen and aggrandise itself.
+It is this condition of things that has induced many comrades to withdraw from the Trade Union movement, and even to combat it as something reactionary and injurious. But the result has been that our influence diminished accordingly, and the field was left free to those who wished to exploit the movement for personal or party interests that had nothing in common with the cause of the workers’ emancipation. Very soon there were only organisations with a narrow spirit and fundamentally conservative, of which the English Trade Unions are a type; or else Syndicates which, under the influence of politicians, most often “Socialist,” were only electoral machines for the elevation into power of particular individuals.
+
+===Chinese===
+
+我们能够更容易在他们心中唤起对受剥削的工友的团结之情和对剥削的仇恨，这种情感必将导向一场消灭一切人对人的统治的最终斗争。我们能够促使他们提出越来越多的要求，并采用越来越有力的手段；这样，我们就可以锻炼自己和他人进行斗争，利用胜利来弘扬联合与直接行动的力量、提出更高的要求，也利用挫折来认识更有力的手段和更彻底的解决方案的必要。
+再者——这并非劳工运动最不重要的好处——劳工运动能够培养出那些技术工人团体，在革命中，他们将承担起为全体人的利益而组织生产和交换的任务，超越并对抗一切政府权力。
+然而，劳工运动在具备这一切优点的同时，也有它的弊端和危险；当涉及我们无政府主义者应在其中采取何种立场时，我们必须把这些弊端和危险考虑在内。
+---
+各国的一贯经验表明：劳工运动起初总是作为抗议和反抗的运动而兴起，最初怀着广泛的进步精神和人类博爱的精神，但很快便趋于蜕化；而且随着力量的增长，它们变得自私、保守，只关心眼前的、狭隘的利益，并在自身内部发展出一个官僚层，而正如一切此类情形一样，这个官僚层除了巩固和扩张自身之外别无其他目的。
+正是这种状况使许多同志退出了工会运动，甚至把它当作反动和有害的东西来反对。但其结果是，我们的影响随之减小，把地盘拱手让给了那些想要为个人或党派利益而利用这场运动的人——这些利益与工人解放事业毫无共同之处。很快，那里只剩下心胸狭隘、本质上保守的组织，英国式的工会便是其典型；否则就是一些在政客——多半是“社会主义者”——影响下的辛迪加，它们不过是把特定个人捧上权力宝座的选举机器。
+
+===Original===
+
+Happily, other comrades thought that the Labour movement always held in itself a sound principle, and that rather than abandon it to the politicians, it would be well to undertake the task of bringing them once more to the work of achieving their original aims, and of gaining from them all the advantages they offer to the Anarchist cause. And they have succeeded in creating, chiefly in France, a new movement which, under the name of “Revolutionary Syndicalism,” seeks to organise the workers, independently of all bourgeois and political influence, to win their emancipation by the direct action of the wage-slaves against the masters.
+That is a great step in advance; but we must not exaggerate its reach and imagine, as some comrades seem to do, that we shall realise Anarchism, as a matter of course, by the progressive development of Syndicalism.
+Every institution has a tendency to extend its functions, to perpetuate itself, and to become an end in itself. It is not surprising then, if those who have initiated the movement, and take the most prominent part therein, fall into the habit of regarding Syndicalism as the equivalent of Anarchism, or at least as the supreme means, that in itself replaces all other means, for its realisation. But that makes it the more necessary to avoid the danger and to define well our position.
+Syndicalism, in spite of all the declarations of its most ardent supporters, contains in itself, by the very nature of its function, all the elements of degeneration which have corrupted Labour movements in the past. In effect, being a movement which proposes to defend the present interests of the workers, it must necessarily adapt itself to existing conditions, and take into consideration interests which come to the fore in society as it exists today.
+Now, in so far as the interests of a section of the workers coincide with the interests of the whole class, Syndicalism is in itself a good school of solidarity; in so far as the interests of the workers of one country are the same as those of the workers in other countries, Syndicalism is a good means of furthering international brotherhood; in so far as the interests of the moment are not in contradiction with the interests of the future, Syndicalism is in itself a good preparation for the Revolution. But unfortunately this is not always so.
+
+===Chinese===
+
+所幸另一些同志认为，劳工运动本身始终包含着一个健全的原则，与其把它抛弃给政客们，不如承担起这样的任务：使劳工运动重新回到实现其原有目标的道路上来，并从中获取它们能为无政府主义事业提供的一切益处。他们成功地——主要是在法国——创立了一场新运动，这场运动以“革命工团主义”为名，力求使工人独立于一切资产阶级的和政治的影响之外组织起来，通过雇佣奴隶对雇主的直接行动去赢得自身的解放。
+这是一个巨大的进步；但我们不可夸大其意义，也不可像某些同志似乎做的那样，想象我们将随着工团主义的逐步发展自然而然地实现无政府主义。
+每一种机构都有扩大自身职能、使自己永存、把自身变成目的本身的倾向。因此，如果那些发起这场运动并在其中起最重要作用的人，习惯于把工团主义看作无政府主义的等同物，或至少看作一种自足的最高手段——它本身可以取代其他一切手段——来实现无政府主义，那就不足为奇了。但这恰恰更使我们有必要避开这种危险，明确地界定我们的立场。
+工团主义，尽管其最热烈的支持者有种种宣言，但就其职能的性质而言，其自身包含着过去曾使劳工运动腐化的一切蜕化因素。实际上，作为一场旨在捍卫工人眼前利益的运动，它必然要适应现存条件，必须考虑到在今日存在的社会中走到前台的种种利益。
+当然，只要一部分工人的利益与整个阶级的利益相一致，工团主义本身就是一所良好的团结学校；只要一国工人的利益与他国工人的利益相同，工团主义就是促进国际兄弟情谊的良好手段；只要眼前的利益与未来的利益不相矛盾，工团主义本身就是对革命的良好准备。但不幸的是，情况并非总是如此。
+
+===Original===
+
+Harmony of interests, solidarity amongst all men, is the ideal to which we aspire, is the aim for which we struggle; but that is not the actual condition, no more between men of the same class than between those of different classes. The role today is the antagonism and the interdependence of interests at the same time: the struggle of each against all and of all against each. And there can be no other condition in a society where, in consequence of the capitalist system of production﻿—that is to say, production founded on monopoly of the means of production and organised internationally for the profit of individual employers﻿—there are, as a rule, more hands than work to be done, and more mouths than bread to fill them.
+It is impossible to isolate oneself, whether as an individual, as a class, or as a nation, since the condition of each one depends more or less directly on the general conditions of the whole of humanity; and it is impossible to live in a true state of peace, because it is necessary to defend oneself, often even to attack, or perish.
+The interest of each one is to secure employment, and as a consequence one finds himself in antagonism﻿—i.e., in competition﻿—with the unemployed of one’s country and the immigrants from other countries. Each one desires to keep or to secure the best place against workers in the same trade; it is the interest of each one to sell dear and buy cheap, and consequently as a producer he finds himself in conflict with all consumers, and again as consumer finds himself in conflict with all producers.
+Union, agreement, the solidary struggle against the exploiters﻿—these things can only obtain today in so far as the workers, animated by the conception of a superior ideal, learn to sacrifice exclusive and personal interests to the common interest of all, the interests of the moment to the interests of the future; and this ideal of a society of solidarity, of justice, of brotherhood, can only be realised by the destruction, done in defiance of all legality, of existing institutions.
+
+===Chinese===
+
+利益的和谐、一切人之间的团结，是我们向往的理想，是我们为之奋斗的目标；但这不是现实状况，无论在同一阶级的人之间还是在不同阶级的人之间，都谈不上。今日的现实是利益的对立与相互依存并存：每个人对所有人的斗争和所有人对每个人的斗争。而且在这样一个社会里——由于资本主义生产体系，也就是说，建立在生产资料垄断之上、为个别雇主的利润而按国际规模组织起来的生产体系——人手通常比要做的工作多，吃饭的嘴通常比充饥的面包多，除此之外不可能有别的状况。
+无论作为个人、阶级还是民族，都不可能把自己孤立起来，因为每个人的处境都或多或少直接依赖于全人类的总体状况；也不可能生活在真正的和平状态之中，因为必须自卫，甚至常常必须进攻，否则就灭亡。
+每个人的利益都是保住工作，因此他发现自己与本国失业者和来自他国的移民处于对立——即竞争——之中。每个人都想保住或谋得最好的职位，而与同一行业的工人相争；每个人的利益都是卖得贵、买得便宜，因此作为生产者，他与全体消费者相冲突，而作为消费者，他又与全体生产者相冲突。
+联合、协议、针对剥削者的团结斗争——这些在今日只有在这种程度上才可能实现：工人们在一种更高理想的观念激励下，学会为所有人的共同利益牺牲排他的个人利益，为未来的利益牺牲眼前的利益；而这种团结、正义、博爱的社会理想，只有蔑视一切合法性、摧毁现存制度才能实现。
+
+===Original===
+
+To offer to the workers this ideal; to put the broader interests of the future before those narrower and immediate; to render the adaptation to present conditions impossible; to work always for the propaganda and for action that will lead to and will accomplish the Revolution﻿—these are the objects we as Anarchists should strive for both in and out of the Unions.
+Trade Unionism cannot do this, or can do but little of it; it has to reckon with present interests, and these interests are not always, alas! those of the Revolution. It must not too far exceed legal bounds, and it must at given moments treat with the masters and the authorities. It must concern itself with the interests of sections of the workers rather than the interests of the public, the interests of the Unions rather than the interests of the mass of the workers and the unemployed. If it does not do this, it has no specific reason for existence; it would then only include the Anarchists, or at most the Socialists, and would so lose its principal utility, which is to educate and habituate to the struggle the masses that lag behind.
+Besides, since the Unions must remain open to all those who desire to win from the masters better conditions of life, whatever their opinions may be on the general constitution of society, they are naturally led to moderate their aspirations, first so that they should not frighten away those they wish to have with them, and next because, in proportion as numbers increase, those with ideas who have initiated the movement remain buried in a majority that is only occupied with the petty interests of the moment.
+Thus one can see developing in all Unions, that have reached a certain position of influence, a tendency to assure, in accord with rather than against the masters, a privileged situation for themselves, and so create difficulties of entrance for new members, and for the admission of apprentices in the factories; a tendency to amass large funds that afterwards they are afraid of compromising; to seek the favour of public powers; to be absorbed, above all, in cooperation and mutual benefit schemes; and to become at last conservative elements in society.
+
+===Chinese===
+
+把这一理想献给工人；把未来更宽广的利益置于眼前狭隘的利益之上；使适应现状成为不可能；始终为宣传和那种将导向并完成革命的行动而工作——这些就是作为无政府主义者的我们在工会内外都应力求做到的目标。
+工会主义做不到这些，或者只能做到很少一点；它必须顾及眼前的利益，而这些利益，唉！并不总是革命的利者——并不总是与革命的利益相一致。它不能过分逾越法律的界限，它必须在特定的时刻与雇主和当局打交道。它必须关心工人中某些行业的利益甚于公众的利益，关心工会的利益甚于广大工人和失业者的利益。如果它不这样做，它就失去了存在的特殊理由；那样它就只会容纳无政府主义者，至多再加上社会主义者，从而失去它的主要功用——教育并训练那些落后的群众去进行斗争。
+此外，由于工会必须向所有渴望从雇主那里赢得更好的生活条件的人开放，无论他们对社会总体结构的看法如何，工会自然会被引向节制自己的抱负：首先是为了不吓跑那些它希望争取的人，其次是因为，随着人数增加，那些曾发起运动的、有思想的人便被埋没在只关心眼前琐细利益的多数之中。
+于是可以看到，在一切达到相当影响地位的工会里，都发展出一种倾向：与雇主协调而非对抗，为自己谋得一个特权地位，从而给新会员的加入、给工厂学徒的录用设置困难；一种囤积大笔基金、此后又怕使之陷入危险的倾向；一种讨公共权力欢心的倾向；尤其是沉浸于合作与互助保险方案之中；最终成为社会中的保守因素。
+
+===Original===
+
+After having stated this, it seems clear to me that the Syndicalist movement cannot replace the Anarchist movement, and that it can serve as a means of education and of revolutionary preparation only if it is acted on by the Anarchistic impulse, action, and criticism.
+Anarchists, then, ought to abstain from identifying themselves with the Syndicalist movement, and to consider as an aim that which is but one of the means of propaganda and of action that they can utilise. They should remain in the Syndicates as elements giving an onward impulse, and strive to make of them as much as possible instruments of combat in view of the Social Revolution. They should work to develop in the Syndicates all that which can augment its educative influence and its combativeness﻿—the propaganda of ideas, the forcible strike, the spirit of proselytism, the distrust and hatred of the authorities and of the politicians, the practice of solidarity towards individuals and groups in conflict with the masters. They should combat all that which tends to render them egoistic, pacific, conservative﻿—professional pride and the narrow spirit of the corporate body, heavy contributions and the accumulation of invested capital, the service of benefits and of assurance, confidence in the good offices of the State, good relationships with masters, the appointment of bureaucratic officials, paid and permanent.
+On these conditions the participation of Anarchists in the Labour movement will have good results, but only on these conditions.
+These tactics will sometimes appear to be, and even may really be, hurtful to the immediate interests of some groups; but that does not matter when it is a question of the Anarchist cause﻿—that is to say, of the general and permanent interests of humanity. We certainly wish, while waiting for the Revolution, to wrest from Governments and from employers as much liberty and well-being as possible; but we would not compromise the future for some momentary advantages, which besides are often illusory or gained at the expense of other workers.
+Let us beware of ourselves. The error of having abandoned the Labour movement has done an immense injury to Anarchism, but at least it leaves unaltered the distinctive character.
+The error of confounding the Anarchist movement with Trade Unionism would be still more grave.
+
+===Chinese===
+
+说明了这些之后，在我看来很清楚：工团主义运动不能取代无政府主义运动；它只有在无政府主义的推动、行动和批评的作用下，才能充当教育的手段和革命准备的手段。
+因此，无政府主义者应当避免把自己与工团主义运动等同起来，应当把后者只看作他们可以利用的宣传和行动手段之一，而不是目的。他们应当留在各辛迪加（工会）中，作为推动前进的因素，努力使工会尽可能多地成为社会革命视野中的战斗工具。他们应当努力在工会中发展一切能够增强其教育影响和战斗性的东西——思想的宣传、强力罢工、传道的精神、对当局和政客的不信任与仇恨、对与雇主冲突的个人和团体的团结实践。他们应当反对一切使工会变得自私、温和、保守的倾向——行业自尊和行会的狭隘精神、高额会费和投资基金的积累、救济与保险的服务、对国家善意的信赖、与雇主的良好关系、领取薪金且终身的官僚职员的任命。
+在这些条件下，无政府主义者参加劳工运动将会有良好的效果，但也只有在这些条件下。
+这些策略有时看起来会、甚至实际上也确实会有损于某些团体的眼前利益；但当问题涉及无政府主义事业——也就是涉及人类总体的、永久的利益——时，这就无关紧要了。在等待革命到来的期间，我们当然希望从政府和雇主那里夺取尽可能多的自由和福祉；但我们不会为了某些一时的好处而拿未来作抵押，何况这些好处往往是虚幻的，或是以牺牲其他工人为代价换来的。
+让我们警惕我们自己。放弃劳工运动这一错误已给无政府主义造成了巨大的伤害，但它至少没有改变无政府主义的独特品格。
+而无政府主义运动与工会主义相混淆的错误，则会更加严重。
+
+===Original===
+
+That will happen to us which happened to the Social Democrats as soon as they went into the Parliamentary struggle. They gained in numerical force, but by becoming each day less Socialistic. We also would become more numerous, but we should cease to be Anarchist.
+
+===Chinese===
+
+一旦进入议会斗争，社会民主党人的遭遇就会落到我们头上：他们赢得了数量上的力量，却一天天变得不那么社会主义。我们也会变得人数更多，但我们将不再是无政府主义者。
+
+## Anarchists and the Situation / 无政府主义者与当前形势
+===Original===
+
+The First of May having become a sort of annual review of the Labour forces, it is well on such an occasion for Anarchists to ask themselves what their action should be in view of the constantly changing position of the movement.
+This year also the First of May has passed very quietly, without anything exciting (in a revolutionary sense) happening. And yet never before has the situation been so full of promise and encouragement as in this year.
+It is especially France which, retaining the vantage conquered during the revolutions of the past century, gives a revolutionary character to the situation.
+The workers show clearly that they have at length lost all confidence in Governmental parties, even when these call themselves Socialist. They begin to understand that for emancipation they can count only on themselves, on direct action against Capitalism and against the State. Labour resistance becomes daily more intense, solidarity develops, strikes follow each other with increasing energy and combativeness. Already for the politicians﻿—so-called Labour or Socialist, who go forth to preach peace and arbitration, to promise beneficent laws, profiting by the occasion to climb into some place as Deputy or Municipal Councillor﻿—already for such there is no longer room on the field of strikes. Now, if “Socialists” wish to be elected, they must seek the support of some section of the bourgeoisie.
+Conscious workers act﻿—and already we begin to see blazing factories and fleeing masters. These are the first scenes of the great Revolution which will put towns and countryside in flames and produce a radical transformation in every social relation.
+The peasants also emerge from their passivity and begin to throw off that prejudice against town-workers which has for so long been a power for reaction.
+Again, the State employees who until recently boasted of their position as public functionaries, and held themselves aloof from the industrial proletariat﻿—these commence to understand their true interests and to test their capacity for paralysing the State by disorganising its services. The postmen’s strike and the meeting in the Paris Hippodrome, where thousands of State employees fraternised with workmen in private industries in the name of the Social Revolution to be accomplished, marked a decisive step forward along the road to emancipation.
+
+===Chinese===
+
+五一节既然已经成为一种对劳工力量的年度检阅，在这样的时刻，无政府主义者不妨问一问自己：面对运动的形势不断变化，我们的行动应当如何。
+今年的五一节同样过得很平静，没有发生任何（革命意义上的）激动人心的事件。然而，形势从来没有像今年这样充满希望和鼓舞。
+尤其是法国，它保有着上个历次革命中所赢得的优势，使当前形势带上了革命的色彩。
+工人们清楚地表明，他们终于对各种政府党派丧失了一切信心，即使这些党派自称社会主义党派也罢。他们开始明白，为了解放，他们只能依靠自己，依靠针对资本主义和国家的直接行动。劳工的抵抗日益激烈，团结不断发展，罢工一个接一个，力度和战斗性越来越强。对于政客们——那些所谓的劳工党人或社会党人，他们出去宣扬和平与仲裁，许诺造福的法律，并趁机爬上议员或市议员之类的位置——对于这种人，罢工的战场上已不再有他们的立足之地。如今，“社会主义者”们若想当选，就得去乞求资产阶级中某个派别的支持。
+自觉的工人们在行动——我们已经可以看到燃烧的工厂和逃亡的雇主。这些只是那场伟大革命的最初几幕，它将使城市和乡村陷入火海，并将使一切社会关系发生根本的变革。
+农民们也开始走出消极状态，开始抛弃那种对城市工人的偏见——这种偏见长期以来一直是反动势力的一张王牌。
+此外，国家雇员们——直到不久前还以公共官员的地位自诩、自外于产业无产阶级的那些人——也开始理解自己的真正利益，并检验自己通过瓦解国家职能来瘫痪国家的能力。邮政工人罢工和巴黎跑马场大会——在那次大会上，数千名国家雇员以即将实现的社会革命的名义与私营产业的工人称兄道弟——标志着在解放道路上迈出的决定性的一步。
+
+===Original===
+
+And whatever may be the immediate result (still uncertain at the moment I am writing) of the second postmen’s strike, it is indisputable henceforth that the revolt has penetrated amongst the employees of the State, and is bound to grow.
+On the other hand, the patriotic prejudice has been breached with success, and anti-militarism filtering through the ranks of the Army saps at the base a society which only maintains itself by the brutal strength of soldiers and police.
+And as in France, so more or less everywhere the spirit of revolt grows; direct action takes the place of a blind confidence in the elected and the protection of the law.
+The Revolution is advancing.
+Such are the Anarchistic ideas which force themselves even upon those who resist them. Anarchists, by their position as vanguard and their high ideals, have ever been unable to be more than a numerically small minority; they have been decried, calumniated, and persecuted in every way﻿—and yet the new outlook of the whole contemporaneous social movement is due to the infiltration of their ideas.
+Revolutionary Trade Unionism (Syndicalism), which sums up the new tendencies, is certainly not Anarchism; but the spirit that animates it is Anarchist, and all that it has of good is Anarchist.
+But this is matter of history. What is important at present is to see what should now be our actual conduct when rendering to the revolutionary cause the services we are prepared to render.
+---
+It is evident that the dominant class will not permit the revolutionary tide to submerge them without making every possible effort to arrest it.
+The methods which the Governments and the bourgeoisie can employ in order to check the revolutionary movement may be summed up under four heads﻿—(1) persecutions, to smother the movement in the germ; (2) war, to evade the storm by provoking an outbreak of the atavistic savageness which still manifests itself in race and national hatreds; (3) corruption, in order to turn the movement aside from its emancipatory aims; (4) ferocious repression, the bloodshed which drains the best forces of a people and postpones the struggle for another fifty years.
+
+===Chinese===
+
+无论第二次邮政工人罢工的直接结果如何（在我写作时仍未可知），有一点已无可置疑：反抗已渗透到国家雇员之中，而且必将增长。
+另一方面，爱国主义偏见已被成功地突破，反军国主义思潮渗入军队行列，从根基上侵蚀着这个仅靠士兵和警察的暴力维持的社会。
+而且正如法国一样，世界各地或多或少都在增长着反抗的精神；直接行动正在取代对当选者和法律保护的盲目信赖。
+革命正在前进。
+这些无政府主义的思想，甚至强加于那些抗拒它们的人身上。无政府主义者由于其先锋队的地位和崇高的理想，从来只能是一个数量上的少数；他们遭到诋毁、诽谤和无所不用其极的迫害——然而整个当代社会运动的新面貌，正是他们的思想渗透的结果。
+革命工团主义概括了这些新趋势，它当然不是无政府主义；但激励着它的精神是无政府主义的，它所具有的一切好的东西都是无政府主义的。
+但这些都是历史问题了。现在重要的是看清：当我们准备为革命事业效力时，我们当前的实际行动应当怎样。
+---
+显而易见，统治阶级不会任凭革命的潮流把自己淹没而不作一切可能的努力来阻止它。
+政府和资产阶级为遏制革命运动所能采用的手段，可以归结为四种：(一) 迫害，把运动扼杀在萌芽之中；(二) 战争，通过激发至今仍以种族仇恨和民族仇恨形式表现出来的返祖性野蛮，来躲避这场风暴；(三) 收买，使运动偏离其解放目标；(四) 残酷镇压，用流血来耗尽一个民族最优秀的力量，把斗争再推迟五十年。
+
+===Original===
+
+The ordinary persecutions of police and magistracy have failed; and although Governments, owing to the anti-freedom instinct which forms the basis of their nature, do not renounce these, it is evident that they now only serve to render the conflict more bitter and violent.
+War has become a little too dangerous, and could well precipitate rather than prevent the Revolution. War will not take place. In any case, we should simply have to intensify our antipatriotic and anti-militarist propaganda to render war less probable and ever more dangerous to the Government which had recourse to it.
+There remain, therefore, two principal dangers for us to guard against﻿—corruption and repression.
+Corruption has already completely succeeded with the Parliamentarian Socialists, in such wise that in every country where Socialism was somewhat of a real menace to the existing system there has arisen an aristocracy formed of Socialist Deputies or would-be Deputies, which has become one of the best forces at the disposition of the bourgeoisie to divert or strangle the popular movement.
+The same course will be tried with Revolutionary Trade Unionism.
+Revolutionary Trade Unionism is not safe from corruption and degeneration. Apart from the question of individuals, who are always subject to mistakes and weaknesses, Trade Unionism by its very nature is a movement which cannot remain stationary. It must advance, develop; and its development either will approach more and more to Anarchism and make the Revolution, or modify itself, assume a bureaucratic character, adapt itself to the claims of capitalism, and become a factor in social conservation. To endeavour to lead Trade Unionism in the latter direction is at present the effort of every intelligent Conservative.
+Old-age pensions, arbitration, the official recognition of Trade Union delegates, collective contracts, profit-sharing, cooperative societies, the recognised right of Trade Unions to hold property and to appear in a law court, are some of the methods employed by the bourgeoisie to arrest revolutionary impulse, and to stifle the growing desire for full emancipation and liberty by the ephemeral and illusory concession of some immediate ameliorations, and especially by the formation of a self-satisfied bureaucracy which will absorb the most intelligent and active elements among the proletariat.
+
+===Chinese===
+
+警察和司法部门的寻常迫害已经失败；尽管各国政府出于其本性基础上的反自由本能并未放弃这些手段，但显然它们现在只能使冲突更加激烈、更加暴力。
+战争已变得有点太危险了，很可能非但不能阻止革命，反而会加速革命的到来。战争不会发生。无论如何，我们只须加强我们的反爱国主义和反军国主义宣传，使战争更不可能发生，并使诉诸战争的政府面临越来越大的危险。
+因此，剩下两个我们必须防范的主要危险——收买和镇压。
+收买已经在议会派社会主义者身上完全得逞，以至于在每一个社会主义曾对现存制度构成某种真正威胁的国家，都兴起了一个由社会党议员或准议员构成的贵族集团，它已成为资产阶级手中转移或绞杀民众运动的最好力量之一。
+同样的手法也将被用于革命工团主义。
+革命工团主义并非不会腐败和蜕化。撇开个人总是难免错误和弱点这一点不谈，工团主义就其本性而言是一场不可能停滞的运动。它必须前进、发展；而它的发展，要么越来越接近无政府主义并实现革命，要么自我改变，染上官僚色彩，适应资本主义的要求，变成社会保守的一个因素。目前，每一个聪明的保守派都在努力把工团主义引向后一个方向。
+养老金、仲裁制度、对工会代表官方身份的承认、集体合同、利润分成、合作社、工会持有财产和出庭诉讼的法定权利——这些便是资产阶级用来遏制革命冲动的若干手段：以一些眼前的、转瞬即逝且虚幻的改良为让步，去窒息人们日益增长的对充分解放与自由的渴望，尤其是通过培养一个心满意得的官僚层，去吸收无产阶级中最聪明、最活跃的分子。
+
+===Original===
+
+It is, in the first place, against this danger that we must direct our forces. We must take a more and more active part in the Trade Union movement, strenuously oppose the formation in its midst of a bureaucracy of paid and permanent officials, propagate our tactics, fight against every idea of conciliation and compromise with the enemy, as well as against every tendency towards the pride and selfishness of individual Trade Unions. We must especially prevent the “workers secretaries” taking the place of Members of Parliament, and see that Direct Action does not in its turn become a lie like the so-called sovereignty of the people.
+In this way we can enable Syndicalism to retain its revolutionary character and become an increasingly powerful instrument of emancipation.
+But then we will be faced with a final crisis. Of itself, and driven by the alarmed bourgeoisie, the Government will wish to put an end to the movement. Repression will commence seriously, and the Army, not as yet sufficiently permeated with the anti-militarist propaganda to be inoffensive, will be called upon to play its murderous role.
+Will the revolutionists be in a position to successfully face military repression? This is the question upon which all depends: according to which way it is answered, it will be triumphant revolution and the inauguration of a new civilisation or rampant reaction for twenty years and more.
+We must, then, prepare ourselves for a struggle in arms.
+How is it to be done?
+It cannot be done in Trade Unions, nor in public groups open more or less to everybody. Neither can it be discussed in the newspapers. And yet it must be done.
+Let Anarchists, and all who foresee the coming Revolution and would have it triumphant, ponder over the matter.
+---
+The above, having been written for Englishmen, may strike some as fantastic. England has not reached this point yet; but she will reach it, and sooner than is expected.
+Today, even if it would, a civilised country cannot remain separated from other civilised countries; and the French and Continental movement will not be without influence on the proletariat of this side of the Channel.
+Besides, English workers have the solid qualities of perseverance, the spirit of organisation, and personal independence, which will soon enable them to regain the time lost, once they escape from the noxious influence of politicians.
+
+===Chinese===
+
+首先，我们必须把力量对准这一危险。我们必须越来越积极地参加工会运动，坚决反对在其内部形成一个由领取薪金、终身任职的官员组成的官僚层，宣传我们的策略，反对一切与敌人调和妥协的想法，也反对各单个工会滋生骄傲自大和自私自利的一切倾向。我们必须特别防止“工人书记”们变成议员的翻版，必须确保直接行动不会像所谓的人民主权那样反过来也变成一句谎言。
+这样，我们就能使工团主义保持其革命性质，并成为日益强大的解放工具。
+但随后我们将面临最后的危机。政府出于自身的考虑，并在惊恐的资产阶级的驱使下，将会想要终结这场运动。镇压将真正开始，而军队——它尚未被反军国主义宣传充分渗透到无害的程度——将被召来扮演其杀人的角色。
+革命者届时能否顶住军事镇压？这是一切系于此的问题：答案如何，将决定是迎来胜利的革命和一个新文明的开端，还是二十多年甚或更久的嚣张的反动。
+因此，我们必须为武装斗争做好准备。
+怎么做呢？
+这件事不能在工会里做，也不能在多少向所有人开放的公开团体里做。也不能在报纸上讨论。然而这件事必须做。
+愿无政府主义者，以及所有预见到革命即将来临并希望它胜利的人，认真思考这个问题。
+---
+上面这些话是为英国人写的，某些人可能觉得荒诞不经。英国还没有到达这一步；但它会到达的，而且比预想的更快。
+今天，一个文明国家即使想也无法与其他文明国家隔绝；法国和欧洲大陆的运动不会不影响海峡此岸的无产阶级。
+何况英国工人具有坚韧、组织精神和个人独立这些扎实的品质，一旦摆脱政客们的有害影响，这些品质将使他们很快把失去的时间补回来。
+
 ## Capitalists and Thieves / 资本家与窃贼
 ===Original===
 
@@ -1177,18 +1222,156 @@ Notwithstanding all this, the social midst being so strong and personal temperam
 恰恰相反，它给不满者们提供一个更高生活的理想和对集体解放的希望，使他们在当前环境中尽可能地远离所有那些合法或不合法的勾当——那些勾当不过是对资本主义制度的适应，只会使它永存。
 尽管如此，社会环境如此强大，个人秉性又各不相同，无政府主义者中或许也会有几个去干偷窃行当的，正如也会有几个人去经商或办工业；但在那种情况下，二者都是背离了——而不是因为——他们的无政府主义思想才那样做的。
 
-## Endnotes / 尾注
+## The General Strike and the Insurrection in Italy / 意大利的总罢工与起义
 ===Original===
 
-1. *Quadri governativi*﻿—governmental pictures, literally. ↩︎
-2. In Italy. ↩︎
-3. Phrase used in the Socialist paper *Avanti*. ↩︎
+The events which have taken place recently in Italy are of the greatest importance, not so much in themselves, but as an indication of the disposition of the Italian people and of what we can anticipate in the near future.
+The immediate cause of the outbreak was a massacre of unarmed demonstrators by the gendarmes of the town of Ancona.
+For over a year the revolutionary and Labour organisations of all political shades had been carrying on an agitation in favour of several victims of military despotism and for the abolition of *disciplinary battalions*, to which are sent all young soldiers known to hold anti-monarchical and anti-bourgeois opinions. The treatment is barbarous, and the unhappy young men are submitted to all kinds of moral and physical tortures.
+As the meetings and demonstrations were held all over Italy, but on different dates, they seemed to make but little impression on the Government; and the Trades Council of Ancona proposed, therefore, to organise manifestations in the whole country on the same day, that day to be the date of the official celebration of the establishment of Italian unity and the Monarchy. As on these occasions great military reviews are always held, the comrades thought that the Government would be obliged to postpone the review in order to hold the troops ready to preserve “order,” and the attention of the whole public would be drawn to the object of the demonstration.
+The idea put forward by the Ancona comrades was everywhere received with enthusiasm by all the opposition parties. The Minister ordered the police to prevent any public demonstrations. Of course, that did not deter us. In fact, we had counted on the police prohibition to give more publicity to the demonstration and to instigate the masses to resistance.
+To stop the people who were leaving a meeting-hall from going to the central square to demonstrate, the gendarmes fired on the unarmed crowd, killing three workers, and wounding twenty more. After this massacre, the gendarmes, frightened, rushed to the barracks for shelter, and the people were left masters of the town. Without anybody even mentioning the word, a general strike was soon complete, and the workers collected at the Trades Council to hold a meeting.
 
 ===Chinese===
 
-1. *Quadri governativi*——字面意思为“政府画作”。 ↩︎
-2. 指意大利。 ↩︎
-3. 社会主义报纸《前进报》（*Avanti*）中使用的说法。 ↩︎
+最近在意大利发生的事件极为重要，其重要性与其说在事件本身，不如说在于它显示了意大利人民的意向，预示了我们在不久的将来可以期待什么。
+爆发的直接起因，是安科纳市的宪兵对手无寸铁的示威者的一场屠杀。
+一年多来，各种政治色彩的革命组织和劳工组织一直在进行一场声援几位军国主义暴政受害者、要求废除*惩戒营*的鼓动——所有被认为持有反君主、反资产阶级观点的年轻士兵都被送进惩戒营。那里的待遇是野蛮的，不幸的青年们遭受着种种精神上和肉体上的折磨。
+由于集会和示威在意大利各地举行，但日期各不相同，似乎没有给政府留下什么印象；于是安科纳工会理事会提议，在全国各地同一天组织游行示威，这一天就定在官方庆祝意大利统一和君主制成立的纪念日。由于每逢这种场合总要举行大规模的阅兵，同志们认为，政府将不得不推迟阅兵、把军队留着维持“秩序”，而全体公众的注意力都将被引到示威的目标上来。
+安科纳同志们提出的这个倡议，得到了所有反对党的热烈响应。部长下令警察阻止一切公开示威。当然，这吓不住我们。实际上，我们正是指望着警察的禁令来给示威带来更大的声势，并激发群众起而抵抗。
+为了阻止离开会场的人们前往中心广场示威，宪兵向手无寸铁的人群开枪，打死三名工人，打伤二十余人。屠杀之后，宪兵们吓坏了，仓皇躲进兵营，人民成了全城的主人。甚至无需任何人提及，总罢工很快全面展开，工人们聚集到工会理事会开会。
+
+===Original===
+
+The Government tried to prevent the events of Ancona from being telegraphed to other parts of the country; but nevertheless by-and-by the news became known, and strikes broke out in all the towns of Italy. The two Federal Labour organisations of Italy, the General Confederation of Labour, which is reformist, and the Labour Union, with revolutionary tendencies, proclaimed a general strike, and the same was done by the Railwaymen’s Union.
+These strikes and demonstrations in several towns provoked new conflicts with the police, and new massacres. At once, without any common understanding, one place ignorant of what the other was doing, as communications were broken off, the movement assumed everywhere an insurrectional character, and in many places the Republic, which meant for the people the autonomous Commune, was proclaimed.
+All was going splendidly; the movement was developing, and the railway strike, spreading on all lines, paralysed the Government; the workers were beginning to take measures of practical Communism in view of reorganising social life on a new basis; when suddenly the Confederation of Labour, by an act which has been qualified as treachery, ordered the strike off, thereby throwing the workers into confusion and discouraging them.
+The Government was not slow to profit by this condition, and began to restore “order.”
+If it had not been for the betrayal of the Confederation, though we could not yet have made the revolution for lack of necessary preparation and understanding, the movement would certainly have assumed larger proportions and a much greater importance.
+In every way these events have proved that the mass of the people hate the present order; that the workers are disposed to make use of all opportunities to overthrow the Government; and that when the fight is directed against the common enemy﻿—that is to say, the Government and the bourgeoisie﻿—all are brothers, though the names of Socialist, Anarchist, Syndicalist, or Republican may seem to divide them.
+Now it is up to revolutionaries to profit by these good dispositions.
+
+===Chinese===
+
+政府试图阻止安科纳的事件被电传到全国各地；但消息还是渐渐传开，罢工在意大利各城市纷纷爆发。意大利两大劳工组织——主张改良的劳工总联合会和具有革命倾向的劳工联合会——宣布总罢工，铁路员工工会也照此办理。
+这些罢工和示威在若干城市引发了与警察的新冲突和新的屠杀。各地在没有任何共同商定、彼此不知对方动向（因为通讯已中断）的情况下，运动到处都带上了起义的性质，许多地方宣告成立共和国——在人民的心目中，共和国意味着自治的公社。
+一切进展顺利；运动在发展，铁路罢工蔓延到所有线路，瘫痪了政府；工人们开始采取实际共产主义的措施，以求在新的基础上重组社会生活；就在这时，劳工总联合会突然做出一个被定性为背叛的举动，下令停止罢工，使工人们陷入混乱和沮夹。
+政府没有错过利用这一局面的时机，开始恢复“秩序”。
+如果不是劳工总联合会的背叛——尽管由于缺乏必要的准备和默契我们还不能完成革命——运动本肯定会具有更大的规模和重要得多的意义。
+这些事件无论如何都证明了：广大群众憎恨现状；工人们愿意利用一切机会推翻政府；而当斗争指向共同的敌人——也就是政府和资产阶级——时，社会主义者、无政府主义者、工团主义者或共和主义者的名号看似把人们分开，实际上人人都是兄弟。
+现在，就看革命者们如何利用这些良好的意向了。
+
+## Anarchists Have Forgotten Their Principles / 无政府主义者忘记了自己的原则
+===Original===
+
+At the risk of passing as a simpleton, I confess that I would never have believed it possible that Socialists﻿—even Social Democrats﻿—would applaud and voluntarily take part, either on the side of the Germans or on the Allies, in a war like the one that is at present devastating Europe. But what is there to say when the same is done by Anarchists﻿—not numerous, it is true, but having amongst them comrades whom we love and respect most?
+It is said that the present situation shows the bankruptcy of “our formulas”﻿—i.e., of our principles﻿—and that it will be necessary to revise them.
+Generally speaking, every formula must be revised whenever it shows itself insufficient when coming into contact with fact; but it is not the case today, when the bankruptcy is not derived from the shortcoming of our formulas, but from the fact that these have been forgotten and betrayed.
+Let us return to our principles.
+I am not a “pacifist.” I fight, as we all do, for the triumph of peace and of fraternity amongst all human beings; but I know that a desire not to fight can only be fulfilled when neither side wants to, and that so long as men will be found who want to violate the liberties of others, it is incumbent on these others to defend themselves if they do not wish to be eternally beaten; and I also know that to attack is often the best, or the only, effective means of defending oneself. Besides, I think that the oppressed are always in a state of legitimate self-defense, and have always the right to attack the oppressors. I admit, therefore, that there are wars that are necessary, holy wars: and these are wars of liberation, such as are generally “civil wars”﻿—i.e., revolutions.
+But what has the present war in common with human emancipation, which is our cause?
+Today we hear Socialists peak, just like any bourgeois, of “France,” or “Germany,” and of other political and national agglomerations﻿—results of historical struggles﻿—as of homogenous ethnographic units, each having its proper interests, aspirations, and mission, in opposition to the interests, aspirations and a mission of rival units. This may be true relatively, so long as the oppressed, and chiefly the workers, have no self-consciousness, fail to recognize the injustice of their oppressors.
+
+===Chinese===
+
+冒着被视为傻瓜的风险，我承认：我从未相信社会主义者——甚至是社会民主党人——竟然会鼓掌欢呼，并且自愿地站在德国人或协约国一边，参加一场像目前这场正在蹂躏欧洲的战争。可是，当同样的事情竟出自无政府主义者之手时——人数虽不多，确属事实，但其中不乏我们最爱、最敬的同志——还有什么可说的呢？
+有人说，当前的形势暴露了“我们的公式”——也就是我们的原则——的破产，因此必须加以修正。
+一般来说，任何一个公式，只要在接触事实时被证明不充分，就必须修正；但今天的情况并非如此，因为破产并非源于我们公式的缺陷，而是源于这些公式被人遗忘和背叛。
+让我们回到我们的原则上来。
+我不是“和平主义者”。和我们大家一样，我为全人类之间的和平与博爱的胜利而斗争；但我知道，不希望打仗的愿望，只有当双方都不想打时才能实现；只要还有人想要侵犯他人的自由，受侵犯者如果不愿永远挨打，就有责任自卫。我也知道，进攻往往是最有效的、有时甚至是唯一有效的自卫手段。此外，我认为被压迫者永远处于正当自卫的状态，永远有权攻击压迫者。因此，我承认存在必要的战争、神圣的战争：那就是解放的战争，也就是通常意义上的“内战”——即革命。
+但目前的这场战争与我们的事业——人类的解放——有什么共同之处呢？
+今天，我们听到社会主义者们像任何一个资产者那样谈论“法国”或“德国”，谈论其他政治和民族的聚合体——它们是历史斗争的产物——仿佛它们是同质的种族单位，各自拥有与敌对单位相对立的利益、抱负和使命。只要被压迫者、主要是工人还没有自觉，还没有认清压迫者的不义，这种说法在相对意义上或许成立。
+
+===Original===
+
+There is, then, the dominating class only that counts; and this class, owing to its desire to conserve and to enlarge its power, even its prejudices and its own ideas, may find it convenient to excite racial ambitions and hatred, and send its nation, its flock, against “foreign” countries, with a view to releasing them from their present oppressors, and submitting them to its own political and economical domination.
+But the mission of those who, like us, wish the end of all oppression and of all exploitation of man by man, is to awaken a consciousness of the antagonism of interests between dominators and dominated, between exploiters and workers, and to develop the class struggle inside each country, and the solidarity among all workers across the frontiers, as against any prejudice and any passion of either race or nationality.
+And this we have always done. We have always preached that the workers of all countries are brothers, and that the enemy﻿—the “foreigner”﻿—is the exploiter, whether born near us or in a far-off country, whether speaking the same language or any other. We have always chosen our friends, our companions-in-arms, as well as our enemies, because of the ideas they profess and of the position they occupy in the social struggle, and never for reasons of race or nationality. We have always fought against patriotism, which is a survival of the past, and serves well the interest of the oppressors; and we were proud of being internationalists, not only in words, but by the deep feelings of our souls.
+And now that the most atrocious consequences of capitalist and State domination should indicate, even to the blind, that we were in the right, most of the Socialists and many Anarchists in the belligerent countries associate themselves with the Governments and the bourgeoisie of their respective countries, forgetting Socialism, the class struggle, international fraternity, and the rest.
+What a downfall!
+It is possible that the present events may have shown that national feelings are more alive, while feelings of international brotherhood are less rooted, than we thought; but this should be one more reason for intensifying, not abandoning, our antipatriotic propaganda. These events also show that in France, for example, religious sentiment is stronger, and the priests have a greater influence than we imagined.
+
+===Chinese===
+
+于是，算数的就只有统治阶级；而这个阶级出于维护和扩大其权力、甚至其偏见和私见的欲望，会觉得煽动种族野心和仇恨、驱使其国家——它的羊群——去攻打“外”国，以便把他们从当前的压迫者手中解放出来，再置于自己的政治和经济统治之下，是划算的事。
+但像我们这样希望终结一切压迫、终结一切人对人的剥削的人，其使命是唤醒人们对统治者与被统治者之间、剥削者与工人之间利益对立的自觉，发展各国内部的阶级斗争，以及各国工人跨越国界的团结，使之对抗任何种族或民族的偏见与激情。
+这正是我们一贯所做的。我们始终宣扬：各国工人是兄弟；敌人——“异邦人”——是剥削者，无论他生在我们身边还是遥远的国度，无论他说着同样的语言还是别的语言。我们始终依据人们所信奉的思想和他们在社会斗争中所处的立场来选择朋友、战友和敌人，而从不以种族或民族为理由。我们始终反对爱国主义——那是过去的残余，很好地服务于压迫者的利益；我们以做国际主义者而自豪，不仅是口头上的，而是出于灵魂深处的情感。
+而现在，正当资本主义和国家统治最残暴的后果本应连瞎子都能看出我们是对的的时候，交战各国的大多数社会主义者和许多无政府主义者却投靠了各自国家的政府和资产阶级，忘记了社会主义、阶级斗争、国际友爱，等等。
+这是何等的堕落！
+眼下的事件或许确实表明，民族情感比我们所想的更活跃，国际兄弟情谊的情感则不如我们所想的根深蒂固；但这应该成为我们加强而非放弃反爱国主义宣传的又一个理由。这些事件同样表明，比如在法国，宗教情感比我们想象的更强烈，教士的影响比我们想象的更大。
+
+===Original===
+
+Is this a reason for our conversion to Roman Catholicism?
+I understand that circumstances may arise owing to which the help of all is necessary for the general well-being: such as an epidemic, an earthquake, an invasion of barbarians, who kill and destroy all that comes under their hands. In such a case the class struggle, the differences of social standing must be forgotten, and common cause must be made against the common danger; but on the condition that these differences are forgotten on both sides. If anyone is in prison during an earthquake, and there is a danger of his being crushed to death, it is our duty to save everybody, even the gaolers﻿—on condition that the gaolers begin by opening the prison doors. But is the gaolers take all precautions for the safe custody of the prisoners during and after the catastrophe, it is then the duty of the prisoners towards themselves as well as towards their comrades in captivity to leave the gaolers to their troubles, and profit by the occasion to save themselves.
+If, when foreign soldiers invade the *sacred soil of the Fatherland*, the privileged class were to renounce their privileges, and would act so that the “Fatherland” really became the common property of all the inhabitants, it would then be right that all should fight against the invaders. But if kings wish to remain kings, and the landlords with to take care of *their* lands and of *their* houses, and the merchants wish to take care of *their* goods, and even sell them at a higher price, then the workers, the Socialists and Anarchists, should leave them to their own devices, while being themselves on the lookout for an opportunity to get rid of the oppressors inside the country, as well as of those coming from outside.
+In all circumstances, it is the duty of the Socialists, and especially of the Anarchists, to do everything that can weaken the State and the capitalist class, and to take as the only guide to their conduct the interest of Socialism; or, if they are materially powerless to act efficaciously for their own cause, at least to refuse any voluntary help to the cause of the enemy, and stand aside to save at least their principles﻿—which means to save the future.
+---
+All I have just said is theory, and perhaps it is accepted, in theory, by most of those who, in practice, do just the reverse.
+
+===Chinese===
+
+难道这就是我们皈依罗马天主教的理由吗？
+我明白，可能出现这样一些情况：为了共同的福祉，需要所有人的帮助，例如瘟疫、地震、野蛮人的入侵——他们杀死并毁掉落到手中的一切。在这种情形下，阶级斗争、社会地位的差别都应被搁置，大家应共同应对共同的危险；但条件是，双方都搁置这些差别。如果地震时有一个人被关在监狱里，面临被压死的危险，我们有责任拯救每一个人，包括狱卒——但条件是狱卒先打开牢门。可如果狱卒在灾难期间和灾难过后都严加防范，以确保囚犯的安全看管，那么囚犯们对自己、对同狱的难友的责任，就是任狱卒自生自灭，并趁机自救。
+如果当外国士兵侵犯*祖国神圣的国土*时，特权阶级肯放弃他们的特权，并采取行动使“祖国”真正成为全体居民的共同财产，那么所有人共同抗击入侵者就是正当的。但如果国王们仍想当国王，地主们只顾照看*他们的*土地和*他们的*房屋，商人们只顾照看*他们的*货物、甚至还想卖个更高的价钱，那么工人、社会主义者和无政府主义者就应任他们自行其是，同时自己则伺机把国内的压迫者和外来的压迫者一并除掉。
+无论在什么情况下，社会主义者、尤其是无政府主义者的职责，就是做一切能削弱国家和资本主义阶级的事情，以社会主义的利益为行动的唯一准绳；或者，如果他们物质上无力为自己的事业有效地行动，那至少拒绝自愿帮助敌人，置身事外，以保全自己的原则——也就是保全未来。
+---
+我刚才所说的一切都是理论；而大多数在实践中反其道而行之的人，在理论上或许也会接受这些理论。
+
+===Original===
+
+How, then, could it be applied to the present situation? What should we do, what should we wish, in the interests of our cause?
+It is said, on this side of the Rhine, that the victory of the Allies would be the end of militarism, the triumph of civilization, international justice, etc. The same is said on the other side of the frontier about a German victory.
+Personally, judging at their true value the “mad dog” of Berlin and the “old hangman” of Vienna, I have no greater confidence in the bloody Tsar, nor in the English diplomatists who oppress India, who betrayed Persia, who crushed the Boer Republics; nor in the French bourgeoisie, who massacred the natives of Morocco; nor in those of Belgium, who have allowed the Congo atrocities and have largely profited by them﻿—and I only recall some of their misdeeds, taken at random, not to mention what all Governments and all capitalist classes do against the workers and the rebels in their own countries.
+In my opinion, the victory of Germany would certainly mean the triumph of militarism and of reaction; but the triumph of the Allies would mean a Russo-English (i.e., a knouto-capitalist) domination in Europe and in Asia, conscription and the development of the militarist spirit in England, and a Clerical and perhaps Monarchist reaction in France.
+Besides, in my opinion, it is most probable that there will be no definite victory on either side. After a long war, an enormous loss of life and wealth, both sides being exhausted, some kind of peace will be patched up, leaving all questions open, thus preparing for a new war more murderous than the present.
+The only hope is revolution; and as I think that it is from vanquished Germany that in all probability, owing to the present state of things, the revolution would break out, it is for this reason﻿—and for this reason only﻿—that I wish the defeat of Germany.
+I may, of course, be mistaken in appreciating the true position. But what seems to be elementary and fundamental for all Socialists (Anarchists, or others) is that it is necessary to keep outside every kind of compromise with the Governments and the governing classes, so as to be able to profit by any opportunity that may present itself, and, in any case, to be able to restart and continue our revolutionary preparations and propaganda.
+
+===Chinese===
+
+那么，怎样才能把它应用于当前的形势呢？为了我们事业的利益，我们应当做什么、应当希望什么？
+在莱茵河的这一侧，人们说，协约国的胜利将意味着军国主义的终结、文明的胜利、国际的正义，等等。在边境的另一侧，人们对德国的胜利说着同样的话。
+就我个人而言，我对柏林的“疯狗”和维也纳的“老刽子手”有一个如其本分的估价，但我对血腥的沙皇也毫不更信任，对压迫印度、背叛波斯、摧残布尔人共和国的英国外交官们，对屠杀摩洛哥土著的法国资产阶级，以及对容忍刚果暴行并从中大获其利的比利时资产阶级，也毫不更信任——我这里只是随手举出他们的几桩罪行，遑论所有政府和所有资本主义阶级在各自国内对工人和反抗者所做的一切。
+依我看，德国的胜利当然意味着军国主义和反动的胜利；但协约国的胜利则意味着俄英（也就是皮鞭加资本主义）对欧洲和亚洲的统治、英国实行征兵制和军国主义精神的膨胀、以及法国的教权主义、或许还有君主主义的反动。
+此外，依我看，任何一方都极不可能取得决定性的胜利。经过漫长的战争、惨重的生命和财富损失之后，双方精疲力竭，将拼凑出某种和平，留下所有问题悬而未决，从而为一场比目前更血腥的新战争作好准备。
+唯一的希望是革命；而我认为，鉴于目前的形势，革命很有可能在战败的德国爆发，正是出于这个原因——并且仅仅出于这个原因——我希望德国战败。
+当然，我对形势的判断可能有误。但对所有社会主义者（无政府主义者以及其他社会主义者）来说，一条基本的、根本的东西是：必须置身于与各国政府和统治阶级的一切妥协之外，以便能够利用任何可能出现的机会，并且无论如何都能重新开始并继续我们的革命准备和宣传。
+
+## Anti-Militarism Was It Properly Understood? / 反军国主义：它曾被正确理解吗？
+===Original===
+
+(To the Editor of *Freedom*.)
+Dear Comrade﻿—Allow me to say a few words on Kropotkin’s article on Anti-militarism, published in your last issue. In my opinion, anti-militarism is the doctrine which affirms that military service is an abominable and murderous trade, and that a man ought never to consent to take up arms at the command of the masters, and never fight except for the Social Revolution.
+Is this to misunderstand anti-militarism?
+Kropotkin seems to have forgotten the antagonism of the classes, the necessity of economic emancipation, and all the Anarchist teachings; and says that an anti-militarist ought always to be ready, in case a war breaks out, to take arms in support of the “country that will be invaded”; which considering the impossibility, at least for the ordinary workman, of verifying in time who is the real aggressor, practically means that Kropotkin’s “anti-militarist” ought always to obey the orders of his government. What remains after that of anti-militarism, and, indeed, of Anarchism too?
+As a matter of fact, Kropotkin renounces anti-militarism because he thinks that the national questions must be solved before the social question. For us, national rivalries and hatreds are among the best means the masters have for perpetuating the slavery of the workers, and we must oppose them with all our strength. And so to the right of the small nationalities to preserve, if you like, their language and their customs, that is simply a question of liberty, and will have a real and final solution only when, the States being destroyed, every human group, nay, every individual, will have the right to associate with, and separate from, every other group.
+It is very painful for me to oppose a beloved friend like Kropotkin, who has done so much for the cause of Anarchism. But for the very reason that Kropotkin is so much esteemed and loved by us all, it is necessary to make known that we do not follow him in his utterances on the war.
+I know that this attitude of Kropotkin is not quite new, and that for more than ten years he has been preaching against the “German danger”; and I confess that we were in the wrong in not giving importance to his Franco-Russian patriotism, and in not foreseeing where his anti-German prejudices would land him.
+
+===Chinese===
+
+（致《自由》报编辑）
+亲爱的同志——请允许我就克鲁泡特金发表在你们上一期的反军国主义文章说几句话。在我看来，反军国主义是这样一种学说：它断言服兵役是一种卑劣而杀人的行当，人永远不应同意奉主人之命拿起武器，除了为社会革命之外永远不应作战。
+这样理解反军国主义难道是误解吗？
+克鲁泡特金似乎忘记了阶级对立、忘记了经济解放的必要、忘记无政府主义的全部教导，说反军国主义者应当随时准备在战争爆发时拿起武器保卫“将要被入侵的国家”；考虑到至少对普通工人来说不可能及时查证谁才是真正的侵略者，这实际上等于说克鲁泡特金的“反军国主义者”应当永远服从他的政府的命令。这样一来，反军国主义还剩下什么？无政府主义又还剩下什么？
+事实上，克鲁泡特金放弃了反军国主义，因为他认为民族问题必须先于社会问题得到解决。而在我们看来，民族对立和民族仇恨是主人们用来永续奴役工人的最好手段之一，我们必须全力反对它们。至于小民族保有——如果你愿意这样说——自己的语言和习俗的权利，那纯粹是一个自由问题；它只有等到国家被消灭之后，每个人类群体、乃至每个个人，都拥有与其他任何群体联合和分离的权利时，才会有真正而最终的解决。
+反对像克鲁泡特金这样一位为无政府主义事业做了这么多事情的挚爱的朋友，令我十分痛苦。但正因为克鲁泡特金受到我们大家如此的爱戴和敬重，所以更有必要让人知道：我们并不追随他关于战争的言论。
+我知道克鲁泡特金的这种态度并非全然新鲜，十多年来他一直在宣讲反对“德国危险”；我承认，我们错了——错在没有把他的法俄爱国主义当回事，没有预见到他的反德偏见会把能他带到什么地方。
+
+===Original===
+
+It was because we understood that he meant to invite the French workers to answer a possible German invasion by making a Social Revolution﻿—that is, by taking possession of the French soil, and trying to induce the German workers to fraternise with them in the struggle against French and German oppressors. Certainly we should never have dreamt that Kropotkin could invite the workers to make common cause with Governments and masters.
+I hope he will see his error, and be again on the side of the workers against all the Governments and all the bourgeois: German, English, French, Russian, Belgian, etc.
+Yours fraternally,
+E. Malatesta
+
+===Chinese===
+
+那是因为我们当时理解，他是想邀请法国工人以发动社会革命来回应可能到来的德国入侵——也就是夺取法国的土地，并努力诱导德国工人在反对法国和德国压迫者的斗争中与他们称兄道弟。当然，我们做梦也不会想到，克鲁泡特金会邀请工人们同政府和主人同流合污。
+我希望他会认识到自己的错误，重新站到工人一边，反对一切政府、一切资产阶级：德国的、英国的、法国的、俄国的、比利时的，等等。
+谨致兄弟的敬礼，
+埃·马拉泰斯塔
 
 ## Italy Also! / 意大利也卷入了！
 ===Original===
@@ -1302,51 +1485,6 @@ Long live the peoples, all the peoples!
 
 各民族万岁，一切民族万岁！
 
-## Should Anarchists Be Admitted to the Coming International Congress? / 无政府主义者应当被接纳参加即将举行的国际大会吗？
-===Original===
-
-Why not? Perhaps because, as they have said, we are not Socialists. Well, if there are any persons who delight in calling themselves Anarchists, and who are not Socialists, certainly they have nothing to do with a Socialist Congress, and they ought to have no desire to take part in it. But we Anarchist-Communists or Collectivists desire the abolition of monopolies of all kinds; we demand the complete abolition of classes and all domination and exploitation of man by man; we wish that the land and all the instruments of production and distribution, as well as the wealth accumulated by the labour of past generations, should become by the expropriation of its present holders the common property of all mankind, so that all that work shall be able to enjoy the full produce of their work, either in full Communism or by each man receiving according to his efforts, according to the will and agreement of those interested. We wish to substitute for competition and war among men fraternity and solidarity in work for the good of all. And we have spread this ideal, and have struggled and suffered for its realisation for long years, and in some countries﻿—Italy and Spain﻿—long before the birth of parliamentary Socialism. What honest and well-informed man will affirm that we are not Socialists?
-Perhaps we are not Socialists because we wish the workers should conquer their rights by their organised efforts, and not to trust to the hope which we think vain and chimerical﻿—that they will obtain them by concessions from any Government? Or because we believe that Parliament is not only a useless weapon for the workers, but that even without the resistance of the middle classes it will never, by the law of its nature, represent the interests and the will of all, and will always remain the instrument of the domination of a class or party?
-
-===Chinese===
-
-为什么不呢？也许是因为——如他们所说——我们不是社会主义者。好吧，如果真有以自称无政府主义者为乐、却不是社会主义者的人，他们当然与社会主义者大会无关，也不该有参加的念头。但我们这些无政府共产主义者或集体主义者，要求废除一切形式的垄断；我们要求彻底消灭阶级、消灭一切人对人的统治和剥削；我们希望土地和一切生产与分配工具，以及历代劳动积累起来的财富，都通过剥夺其现今占有者而成为全人类的公共财产，使一切劳动者都能享有自己劳动的全部产品——或者在完全的共产主义之下，或者按照利害相关者的意愿和协议按劳分配。我们希望以人们为共同福祉而劳动的兄弟情谊和团结，取代人与人之间的竞争和战争。多年来，我们传播这一理想，为实现它而斗争、而受苦；在一些国家——意大利和西班牙——早在议会社会主义诞生之前我们就这样做了。哪一个诚实而了解情况的人敢断言我们不是社会主义者？
-也许我们不是社会主义者，是因为我们希望工人靠自己的组织力量去赢得权利，而不去寄托那种我们认为虚妄而虚幻的希望——以为能靠政府的恩赐得到权利？或者是因为我们相信，议会不仅对工人是一件无用的武器，而且即使没有中间阶级的抵抗，它按其本性也永远不能代表一切人的利益和意志，永远只能是一个阶级或一个政党的统治工具？
-
-===Original===
-
-Or because we believe that the new society ought to be organised by the direct agreement of all concerned, from the circumference to the centre, freely, spontaneously, under the inspiration of the sentiment of solidarity and under the pressure of natural and social necessities, and because that if this organisation was made by means of decrees from a central body, either elected or a directorship, it will begin by being an artificial organisation, forcing and dissatisfying everybody, and it would end in the creation of a new class of professional politicians, who would seize for themselves all sorts of privileges and monopolies? It might easily be maintained with more justice that we are, if not the only Socialists, certainly the most thorough and logical, because we claim for every man, not only his entire portion of social wealth, but also his part in social power﻿—that is to say, the real faculty of making his influence felt equally with that of others in the management of public affairs.
-If we are Socialists then it is clear that a congress from which we are excluded cannot honestly call itself “The Socialist Workers’ Congress,” and that it ought to take the particular title of the party or parties admitted to its deliberations. For example, none of us would think of mixing with a congress which would be called a “Social Democratic Congress” or a “Congress of Parliamentary Socialists.”
-But let us leave alone this question of nomenclature, and neglect also the discussion of the question, if the London Committee has properly interpreted the resolutions of Zurich. Let us go to the root of the matter. It is to the interest of all the enemies of our capitalist society that the workmen should be united and solid in the struggle against capitalism, and that they should be conscious that this struggle is of necessity of an economic character. It is not because we ignore the importance of political questions. We believe not only that government﻿—the state﻿—is an evil in itself, but that it is the armed defence of capitalism, and that the people cannot take possession of their own property without passing over the bodies of its armed police﻿—really or figuratively, according to circumstances. Thus we ought necessarily to occupy ourselves in the political struggle against government.
-
-===Chinese===
-
-或者是因为我们相信，新社会应当由一切利害相关者直接协商来组织，从外围到中心，自由地、自发地，在团结情感的激励之下、在自然和社会需要的压力之下进行；因为我们相信，如果这种组织靠一个中心机构——无论是选举产生的还是指派的——颁布法令来完成，它从一开始就会是一种人为的、强制的、人人不满的组织，而最终会造就一个新的职业政客阶级，他们会为自己攫取各种特权和垄断？倒不如说，如果无政府主义者不是唯一的社会主义者，也显然是最彻底、最合乎逻辑的社会主义者：因为我们为每个人要求的不仅是社会财富的完整份额，还有社会权力中的一份——也就是说，在公共事务的管理中，使自己的影响与其他人的影响同样得到体现的真实能力。
-如果我们是社会主义者，那么很清楚：一个把我们排除在外的大会便不能诚实地自称“社会主义工人大会”，它应当采用被接纳参加其审议的一个或多个政党的具体名号。比如说，谁也不会想到去参加一个称为“社会民主大会”或“议会社会主义者大会”的大会。
-但且撇开这个名称问题，也不去讨论伦敦委员会是否正确解释了苏黎世决议。让我们直抵问题的根源。对我们资本主义社会的一切敌人来说，利害攸关的是：工人在反对资本主义的斗争中团结一致，并且认识到这场斗争必然具有经济的性质。这并不是因为我们无视政治问题的重要性。我们不仅认为政府——国家——本身就是一种恶，而且认为它是资本主义的武装保卫者，人民要收回自己的财产，就不能不跨过其武装警察的尸体——视情况而定，或真正如此，或象征性地如此。因此，我们必然要投身于反对政府的政治斗争。
-
-===Original===
-
-But it may be owing to the difference of conditions and of temperaments of the peoples of various countries, or the fact that the relations between the political constitution and the conditions of the masses are very complicated, hard to adapt and less capable of being treated in a way that seems good to everybody, that politics are in effect a great source of division, and the fact is that the conscious workers in the different countries whom it would be easy to solidly unite in the economic struggle, are by politics broken up into many fractions. Consequently an understanding between all the workers who fight for their emancipation is not possible, save on economic ground﻿—and it is this that is of most consequence, because political action of the proletariat, parliamentary or revolutionary, is equally futile so long as it does not form a conscious organised economic force. Every attempt to enforce a single political opinion upon the labour movement tends to its disintegration and stops the progress of its economic organisation.
-The Social Democrats evidently desire to force upon the workers their special programme. It might almost be said that they want to prevent those who do not accept the decisions of their party from fighting for human emancipation! They have had in this direction more or less success﻿—perhaps they will have more﻿—but that can only take place at the expense of a general understanding among the workers, and certainly without desiring it, serving the interests of the middle classes. If Socialists would only remember the history of the old International, which certainly the old among them know better than it is generally related. There were plenty of insults between Marxists and Bakunists. The truth is that both sections wished to make its special programme triumphant in the International, and in the struggle between Centralism and Federalism, between Statism and Anarchism, we neglected the class struggle and economic solidarity, and the International perished through it. Today the Anarchists, though we owe to them in many countries the first Socialist trade unions, by a series of circumstances and errors which there is no need at present to examine, have not much influence﻿—save in Spain﻿—in the Labour movement. But this will not last long, and the Social Democrats would do wrong to reckon upon it.
-
-===Chinese===
-
-但也许正是由于各国人民条件与秉性的差异，或者由于政治制度与群众状况之间的关系极为复杂、难以调适、不大可能按人人满意的方式处理，政治实际上成了分裂的一大根源。事实是：不同国家那些本来很容易在经济斗争中紧密团结的自觉工人，被政治撕裂成了许多派别。因此，一切为解放而斗争的工人之间的谅解，只有在经济基础上才可能达成——而这也正是最要紧的，因为无产阶级的政治行动，无论议会的还是革命的，只要不构成一支自觉的有组织的经济力量，同样都是徒劳的。每一种把单一政治见解强加于劳工运动的企图，都趋于使它瓦解，都阻碍它经济组织的进步。
-社会民主党人显然想把他们的特殊纲领强加给工人。几乎可以说，他们想阻止那些不接受他们党的决定的人为人类解放而战斗！他们在这方面已经取得了或大或小的成功——也许还会取得更多——但这只能以工人之间的普遍谅解为代价，而且无疑并非有意地，帮了中间阶级的忙。但愿社会主义者们还记得旧国际的历史——其中的老一辈对这段历史肯定比一般流传的叙述更了解。马克思主义者和巴枯宁主义者之间不乏相互辱骂。真相是：双方都想让自己的特殊纲领在国际中获胜；而在集权与联邦、国家主义与无政府主义的斗争中，我们忽略了阶级斗争和经济团结，国际也因此而覆亡。今天，无政府主义者——尽管许多国家的第一批社会主义工会要归功于他们——由于一系列目前无需考察的环境和错误，在劳工运动中已无多大影响——西班牙除外。但这不会持续很久，社会民主党人若指望这一点，那就错了。
-
-===Original===
-
-Certainly the Anarchists will soon be brought by the logic of their programme and by the necessities of the struggle to put their strength and their hope in the international organisation of the masses of the workers. Already eloquent signs of this can be seen. What will happen then? Will there be again *two* Internationals, wasting in internal quarrels the strength which ought to be employed against the capitalist middle classes, and will they again end in killing each other?
-We have no intention of demanding﻿—far from that﻿—that the different parties and schools should renounce their programme and their tactics. We hold to our own ideas, and we understand that the others will do the same. We only ask that division shall not be carried where it ought not to be; we demand the right for every worker to fight against capitalism hand in hand with his brothers, without distinction of political ideas; we ask that all shall fight as they think best, with those that believe as they believe, but that all shall be united in the economic struggle.
-Then, if the Social Democrats persist in their attempt at military despotism, and thus sow dissension among the workers, may the latter be able to understand and bring to a glorious triumph the noble words of Marx: “Workers of the world, unite!”
-
-===Chinese===
-
-可以肯定，无政府主义者很快就会被其纲领的逻辑和斗争的必然性引向把自己的力量和希望寄托在工人群众的国际组织上。这方面的明显征兆已经可以看到。到那时会怎样呢？会不会再次出现*两个*国际，把本该用来对付资本主义中间阶级的力量浪费在内部争吵上，并且再次以相互残杀而告终？
-我们无意要求——恰恰相反——各政党各学派放弃自己的纲领和策略。我们坚持自己的思想，也理解别人会同样坚持。我们只要求：不要把分裂带到不该有分裂的地方；我们要求每个工人都有权不分政治见解地与自己的兄弟并肩反对资本主义；我们请求每个人都与他见解相同的人一道、按自己认为最好的方式去战斗，但所有人都应在经济斗争中团结起来。
-那时，如果社会民主党人仍坚持他们那种军事专制主义的企图，从而在工人中播撒不和，愿工人们能够理解马克思那句高尚的话，并把它引向光荣的实现：“全世界无产者，联合起来！”
-
 ## The Dictatorship of the Proletariat and Anarchy / 无产阶级专政与无政府
 ===Original===
 
@@ -1387,122 +1525,6 @@ Errico Malatesta.
 这些就是我关于俄国局势的一般看法。由于我们从俄国得到的消息太过矛盾，不足以据此作出判断，很可能许多看来糟糕的事情乃是局势的产物，在俄国的特殊环境下不可能有别的做法。最好还是等待，尤其是因为我们无论说什么都不会影响俄国的事态发展，而且若显得像是在附和反动派别有用心的诽谤，也会被曲解。
 重要的是我们该做什么。我离得很远，无法尽自己的一份力。
 埃里科·马拉泰斯塔。
-
-## The Duties of the Present Hour / 当前时局的职责
-===Original===
-
-Reaction is let loose upon us from all sides. The bourgeoisie, infuriated by the fear of losing her privileges, will use all means of repression to suppress not only the Anarchist and Socialist, but every progressive movement.
-It is quite certain that they will not be able to prevent these outrages which served as the pretext of this present reaction; on the contrary, the measures which bar all other outlets to the active temper of some seem expressly calculated to provoke and multiply them.
-But, unfortunately, it is not quite certain that they may not succeed in hampering our propaganda by rendering the circulation of our press very difficult, by imprisoning a great number of our comrades, and by leaving no other means of revolutionary activity open to us than secret meetings, which may be very useful for the actual execution of actions determined on, but which cannot make an idea enter into the mass of the proletariat.
-We would be wrong to console ourselves with the old illusion that persecutions are *always* useful to the development of the ideas which are persecuted. This is wrong, as almost all generalizations are. Persecutions may help or hinder the triumph of a cause, according to the relation existing between the power of persecution and the power of resistance of the persecuted; and past history contains examples of persecutions which stopped and destroyed a movement as well as of others which brought about a revolution.
-Hence we must face, without weakness or illusion, the situation into which the bourgeoisie has placed us today and study the means to resist the storm and to derive from it the greatest possible profit for our cause.
-There are comrades who expect the triumph of our ideas from the multiplication of acts of individual violence. Well, we may differ in our opinions on the moral value and the practical effect of individual acts in general, and of each act in particular, and there are in fact on this subject among Anarchists various divergent and even directly opposed currents of opinion; but one thing is certain, namely, that with a number of bombs and a number of blows of the knife, a society like bourgeois society cannot be overthrown, being based, as it is, on an enormous mass of private interests and prejudices, and sustained, more than it is by the force of arms, by the inertia of the masses and their habits of submission.
-
-===Chinese===
-
-反动正从四面八方降临到我们头上。资产阶级因害怕失去特权而狂怒，将使用一切镇压手段，不仅镇压无政府主义者和社会主义者，还要镇压一切进步运动。
-十分肯定的是，他们无法阻止那些被用作此次反动借口的暴行；相反，那些堵死一部分人激愤情绪一切其他出路的措施，倒像是经过精心算计、专为挑衅和增殖这类暴行而设。
-但不幸的是，他们可能成功地阻碍我们的宣传——使我们的报刊难以流传、把我们大批同志投入监狱、只给我们的革命活动留下秘密集会这一条路（秘密集会对既定行动的实际执行可能很有用，却无法使一种思想进入无产阶级群众之中）——这一点却不是完全不可能的。
-用迫害*总是*有利于受迫害思想的发展这个老幻觉来安慰自己，那就错了。这是错的，一如几乎所有的以偏概全。迫害可能有助于、也可能有害于一个事业的胜利，这取决于迫害的权力与被迫害者的抵抗力量之间的对比；以往的历史中，既有遏止并摧毁一场运动的迫害，也有引发一场革命的迫害。
-因此，我们必须毫不软弱、毫不幻想地面对资产阶级今天把我们置入的处境，研究抵抗风暴的办法，并从中为我们的事业获取尽可能大的收益。
-有些同志指望靠个人暴力行为的成倍增加来赢得我们思想的胜利。好吧，对于个人行为一般的道德价值和实际效果、以及每一具体行为的价值和效果，我们尽可以各持己见，而且事实上，在这个问题上，无政府主义者内部确实存在各种歧异甚至截然对立的思潮；但有一点是确定的：靠几颗炸弹和几刀，是推翻不了资产阶级社会这样的社会的，因为它建立在庞大的私人利益和偏见之上，支撑它的与其说是武力，不如说是群众的惰性和他们服从的习惯。
-
-===Original===
-
-Other things are necessary to bring about a revolution, and specially the Anarchist revolution. It is necessary that the people be conscious of their rights and their strength; it is necessary that they be ready to fight and ready to take the conduct of their affairs into their own hands. It must be the constant preoccupation of the revolutionists, the point towards which all their activity must aim, to bring about this state of mind among the masses. The brilliant acts of a few individuals may help in this work, but cannot replace it; and in reality, they are only useful if they are the result of a collective movement of spirit of the masses and if being accomplished under such circumstances that the masses understand them, sympathise with, and profit by them.
-Woe to us, woe to our cause if we remain in inactivity, waiting from time to time for men like Caserio and Vaillant, Pallas and Berkman to sacrifice their lives for the cause and be admired for their bravery! Who expects the emancipation of mankind to come, not from the persistent and harmonious cooperation of all men of progress, but from the accidental or providential happening of some acts of heroism, is not better advised than one who expects it from the intervention of an ingenious legislator or of a victorious general.
-After all, in any case, but a very limited number of individuals do really commit acts of this kind. And the others? What are we doing, we, the great majority of Anarchists, who throw no bombs and kill no tyrants? Must we content ourselves with praising the dead and wait with equanimity of conscience for others to come forward to get killed? It is important that we should agree as to the line of conduct fitted for the bulk of Anarchists: which would not prevent individuals of exceptional energy and devotion bringing to the struggle their personal audacity and sacrifice.
-What have we to do in the present situation?
-Before all, in my opinion, we must as much as possible resist the laws; I might almost say we must ignore them.
-The degree of freedom, as well as the degree of exploitation under which we live, is not at all, or only in a small measure, dependent upon the letter of the law: it depends before all upon the resistance offered to the laws.
-
-===Chinese===
-
-要促成一场革命，尤其是无政府主义的革命，还需要别的东西。需要人民意识到自己的权利和力量；需要他们准备好战斗、准备好把对自身事务的管理夺到自己手中。造成群众的这种心理状态，应当是革命者念兹不忘的事，是他们全部活动所指向的目标。少数个人的辉煌行为可能有助于这项工作，但不能取代它；而且实际上，只有当这些行为是群众集体精神运动的结果，只有当它们是在群众能够理解、同情并从中受益的情况下完成时，才是有用的。
-如果我们消极等待，只是不时等待像卡塞里奥和瓦扬、帕拉斯和伯克曼这样的人为事业牺牲生命、以他们的勇敢受人仰慕，那我们和我们的事业就完了！谁若指望人类的解放不来自一切进步人士持久而协调的合作，而来自某些英雄行为的偶然或天意的降临，那他不比指望聪明的立法者或百战将军的干预的人更明智。
-归根结底，无论如何，真正干出这类行为的只是极少数人。那其余的人呢？我们这些不扔炸弹、不刺杀暴君的、占无政府主义者绝大多数的人在做什么？难道我们只满足于赞美死者，然后心安理得地等着别人上前去送死吗？重要的是，我们应当就适合于大多数无政府主义者的行动方针达成一致；这并不妨碍具有非凡勇气和献身精神的个人为斗争带来他们的胆识与牺牲。
-在当前局势下，我们该做什么呢？
-依我看，首先，我们必须尽最大可能抵抗法律；我甚至可以说，我们必须无视它们。
-我们所享有的自由程度、我们所承受的剥削程度，根本不取决于、或只在很小的程度上取决于法律的条文：它首先取决于对法律的抵抗。
-
-===Original===
-
-One can be relatively free, notwithstanding the existence of draconian laws, provided custom is opposed to the government making use of them; while, on the other side, in spite of all guarantees granted by laws, one may be at the mercy of all the violence of the police, if they feel, that they can, without being punished, make short work of the liberty of the citizens.
-In Italy, the government used to dissolve, from time to time, such associations as they considered dangerous to the monarchical institutions. Protests, and cries of indignation were raised and, what is most important, the dissolved societies were forthwith reconstituted: and the government could not but let this pass, and is aims to suppress the right of association of its opponents were continually frustrated. After having several times used this method against the International Workingmen’s Association (which, in Italy, was from the beginning Anarchist) and not succeeding in making it disappear, the government hit upon prosecuting its members as persons affiliated to an association of criminals. But it was impossible to prosecute all. From time to time arrests were made, sentences passed; the accused openly vindicated their ideas and the right to associate for their propagation; the sections of the International continued their work, and in the end, whilst a number of individuals suffered personally﻿—and those who fight against the existing order of things must expect to suffer﻿—the aims of the government were frustrated and the propaganda profited by it ever so much. But then Anarchists began to say that to form associations meant giving an opportunity for prosecution of associations of criminals to the government; they caused the dissolution of the existing association, combated all efforts to reorganize it﻿ ﻿… and, in this way, voluntarily renounced the right of association. This did not, of course, prevent a single condemnation; on the contrary, at present Anarchists are accused of forming criminal associations if perchance they meet each other in a café﻿—they may even not know one another﻿—simply because they are Anarchists.
-The results of the new laws which are being forged against us will depend to a large degree, upon our own attitude.
-
-===Chinese===
-
-尽管存在着严苛的法律，只要习俗反对政府动用它们，一个人就仍然可以相对自由；相反，尽管法律给予了种种保障，如果警察觉得可以不受惩罚地随手剥夺公民的自由，那人人都在其暴力摆布之下。
-在意大利，政府过去时常解散那些它认为危及君主制度的社团。抗议和愤怒的呼声四起，而最重要的是，被解散的团体立即重新组建：政府只能听之任之，其压制反对者结社权的企图一再落空。在对国际工人协会（它在意大利从一开始就是无政府主义的）几次使用这一手段都未能使之消失之后，政府又想出新招：把它的成员作为犯罪团体成员来起诉。但不可能起诉所有人。不时有人被捕、被判刑；被告公开捍卫自己的思想和为传播思想而结社的权利；国际的各支部继续工作。到头来，虽然一些人个人吃了苦头——反抗现存秩序的人必须准备吃苦——政府的目的一再落空，而宣传却大获其益。可后来，无政府主义者们开始说，成立社团等于给政府提供以犯罪社团罪名起诉的机会；他们解散了已有的团体，反对一切重组的努力……就这样，自愿放弃了结社的权利。这当然没有能减少一项判决；相反，如今无政府主义者哪怕在咖啡馆彼此相遇——甚至可能彼此并不相识——也会被控结成犯罪团伙，仅仅因为他们是无政府主义者。
-正在为我们锻造的新法律将产生什么结果，很大程度上取决于我们自己的态度。
-
-===Original===
-
-If we offer energetic resistance, they will at once appear to public opinion as a shameless violation of all human right and will be condemned to speedy extinction or to remain a dead letter. If, on the contrary, we accommodate ourselves to them, they will rank with contemporary political customs, which will, later on, have the disastrous result of giving fresh importance to the struggle for political liberties (of speaking, writing, meeting, combining, and associating) and be the cause more or less of losing sight of the social question.
-We are to be prevented from expressing our ideas: let us do so nonetheless and that more than ever. They want to proscribe the very name of Anarchist: let us shout aloud that we are Anarchists. The right of association is to be denied us: let us associate as we can, and proclaim that we are associated, and mean to be. This kind of action, I am quite aware, is not without difficulty in the state things are in at present, and can only be pursued within the limits and in the way which common sense will dictate to everybody according to the different circumstances they live under. But let us always remember that the oppression of governments has no other limits than the resistance offered to it.
-Those Socialists who imagine to escape the reaction by severing their cause from that of the Anarchists, not only give proof of a narrowness of view which is incompatible with aims of radical reorganisation of the social system, but they betray stupidly their proper interest. If we should be crushed, their turn would come very soon.
-But before all we must go among the people: this is the way of salvation for our cause.
-Whilst our ideas oblige us to put all our hopes in the masses, because we do not believe in the possibility of imposing the good by force and we do not want to be commanded, we have despised and neglected all manifestations of popular life; we contented ourselves with simply preaching abstract theories or with acts of individual revolt, and we have become isolated. Hence the want of success of what I will call, the first period of the Anarchist movement.
-
-===Chinese===
-
-如果我们进行有力的抵抗，这些法律立刻就会在舆论面前显得是对一切人权的无耻侵犯，将注定迅速废止或沦为一纸空文。相反，如果我们顺从它们，它们就会与当代的政治惯例沆瀣一气，日后将产生灾难性的后果：使争取政治自由（言论、写作、集会、结社、联合的自由）的斗争重新变得事关重大，并在某种程度上使人忘记社会问题。
-不让我们表达思想：那我们偏要表达，而且比以往更甚。他们想取缔无政府主义者这个名号：那我们偏要高呼我们是无政府主义者。结社权将被剥夺：那我们就尽其所能地结社，并宣布我们已经联合、并决心继续联合。我很清楚，这种行动在当前的时局下并非没有困难，只能在常识根据每个人所处的不同境况所指示的界限和方式内进行。但让我们永远记住：政府的暴虐，除了对它的抵抗之外，没有别的界限。
-那些以为把社会主义事业同无政府主义者的事业切开就能逃避反动的社会主义者，不仅暴露出一种与彻底改造社会制度的目标不相容的眼界狭隘，而且愚蠢地背叛了自己的利益。如果我们被粉碎，很快就轮到他们。
-但首先，我们必须走到人民中间去：这是我们事业的救途。
-我们的思想迫使我们把一切希望寄托在群众身上，因为我们不相信可以靠强力强加善，我们也不愿意被别人统治；可我们却轻视并忽略了一切民众生活的表现形式；我们满足于宣讲抽象的理论，或者满足于个人反叛的行动，于是我们孤立了。这就是我所谓的无政府主义运动第一时期之所以失败的原因。
-
-===Original===
-
-After more than twenty years of propaganda and struggle, after so much devotion and so many martyrs, we are today nearly strangers to the great popular commotions which agitate Europe and America, and we find ourselves in a situation which permits the governments to foster, without plainly appearing absurd, hopes to suppress us by some police measures.
-Let us reconsider our position.
-Today, that which always ought to have been our duty, which was the logical outcome of our ideas, the condition which our conception of the revolution and reorganization of society imposes on us, namely, to live among the people and to win them over to our ideas by actively taking part in their struggles and sufferings, today this has become an absolute necessity imposed upon us by the situation which we have to live under. Our ordinary means of propaganda﻿—the press, meetings, groups of more or less convinced adherents of our ideas﻿—at any rate for a certain time, will become more and more difficult to be used. It is only in workingmen’s associations, strikes, collective revolt where we can find a waste field for exercising our influence and propagating our ideas. But if we want to succeed, let us remember that people do not become Anarchists in a single day, by hearing some violent speeches, and let us above all avoid falling into the error common to many comrades, who refuse to associate with working men who are not already perfect Anarchists, whilst it is absolutely necessary to associate with them in order to make them become Anarchists.
-
-===Chinese===
-
-经过二十多年的宣传和斗争，经过这么多的奉献和这么多的殉道者，今天，在震荡欧美的伟大民众风潮中，我们几乎仍是局外人，我们的处境竟使各国政府得以抱有希望——而且不显得公然荒谬——指望用几项警察措施把我们扑灭。
-让我们重新考虑我们的立场。
-今天，那件从来都应当是我们的本分、是我们思想的必然结论、是我们的革命和社会重建观念强加于我们的条件的事——生活在人民中间，通过积极参加他们的斗争和苦难而把他们争取到我们的思想上来——今天，这已经成为我们身处其中的局势强加给我们的绝对必需。我们通常的宣传手段——报刊、集会、或多或少先已被说服的拥护者团体——无论如何在一段时期内将越来越难以使用。只有在工人社团中，在罢工中，在集体反抗中，我们才能找到发挥影响、传播思想的广阔天地。但如果我们想成功，请记住：人们不会因为听了几场激烈的演讲就在一天之内变成无政府主义者；尤其要避免犯许多同志共有的错误——他们拒绝与还不是完美的无政府主义者的工人交往，而为了使他们成为无政府主义者，与他们交往恰恰是绝对必要的。
-
-## The General Strike and the Insurrection in Italy / 意大利的总罢工与起义
-===Original===
-
-The events which have taken place recently in Italy are of the greatest importance, not so much in themselves, but as an indication of the disposition of the Italian people and of what we can anticipate in the near future.
-The immediate cause of the outbreak was a massacre of unarmed demonstrators by the gendarmes of the town of Ancona.
-For over a year the revolutionary and Labour organisations of all political shades had been carrying on an agitation in favour of several victims of military despotism and for the abolition of *disciplinary battalions*, to which are sent all young soldiers known to hold anti-monarchical and anti-bourgeois opinions. The treatment is barbarous, and the unhappy young men are submitted to all kinds of moral and physical tortures.
-As the meetings and demonstrations were held all over Italy, but on different dates, they seemed to make but little impression on the Government; and the Trades Council of Ancona proposed, therefore, to organise manifestations in the whole country on the same day, that day to be the date of the official celebration of the establishment of Italian unity and the Monarchy. As on these occasions great military reviews are always held, the comrades thought that the Government would be obliged to postpone the review in order to hold the troops ready to preserve “order,” and the attention of the whole public would be drawn to the object of the demonstration.
-The idea put forward by the Ancona comrades was everywhere received with enthusiasm by all the opposition parties. The Minister ordered the police to prevent any public demonstrations. Of course, that did not deter us. In fact, we had counted on the police prohibition to give more publicity to the demonstration and to instigate the masses to resistance.
-To stop the people who were leaving a meeting-hall from going to the central square to demonstrate, the gendarmes fired on the unarmed crowd, killing three workers, and wounding twenty more. After this massacre, the gendarmes, frightened, rushed to the barracks for shelter, and the people were left masters of the town. Without anybody even mentioning the word, a general strike was soon complete, and the workers collected at the Trades Council to hold a meeting.
-
-===Chinese===
-
-最近在意大利发生的事件极为重要，其重要性与其说在事件本身，不如说在于它显示了意大利人民的意向，预示了我们在不久的将来可以期待什么。
-爆发的直接起因，是安科纳市的宪兵对手无寸铁的示威者的一场屠杀。
-一年多来，各种政治色彩的革命组织和劳工组织一直在进行一场声援几位军国主义暴政受害者、要求废除*惩戒营*的鼓动——所有被认为持有反君主、反资产阶级观点的年轻士兵都被送进惩戒营。那里的待遇是野蛮的，不幸的青年们遭受着种种精神上和肉体上的折磨。
-由于集会和示威在意大利各地举行，但日期各不相同，似乎没有给政府留下什么印象；于是安科纳工会理事会提议，在全国各地同一天组织游行示威，这一天就定在官方庆祝意大利统一和君主制成立的纪念日。由于每逢这种场合总要举行大规模的阅兵，同志们认为，政府将不得不推迟阅兵、把军队留着维持“秩序”，而全体公众的注意力都将被引到示威的目标上来。
-安科纳同志们提出的这个倡议，得到了所有反对党的热烈响应。部长下令警察阻止一切公开示威。当然，这吓不住我们。实际上，我们正是指望着警察的禁令来给示威带来更大的声势，并激发群众起而抵抗。
-为了阻止离开会场的人们前往中心广场示威，宪兵向手无寸铁的人群开枪，打死三名工人，打伤二十余人。屠杀之后，宪兵们吓坏了，仓皇躲进兵营，人民成了全城的主人。甚至无需任何人提及，总罢工很快全面展开，工人们聚集到工会理事会开会。
-
-===Original===
-
-The Government tried to prevent the events of Ancona from being telegraphed to other parts of the country; but nevertheless by-and-by the news became known, and strikes broke out in all the towns of Italy. The two Federal Labour organisations of Italy, the General Confederation of Labour, which is reformist, and the Labour Union, with revolutionary tendencies, proclaimed a general strike, and the same was done by the Railwaymen’s Union.
-These strikes and demonstrations in several towns provoked new conflicts with the police, and new massacres. At once, without any common understanding, one place ignorant of what the other was doing, as communications were broken off, the movement assumed everywhere an insurrectional character, and in many places the Republic, which meant for the people the autonomous Commune, was proclaimed.
-All was going splendidly; the movement was developing, and the railway strike, spreading on all lines, paralysed the Government; the workers were beginning to take measures of practical Communism in view of reorganising social life on a new basis; when suddenly the Confederation of Labour, by an act which has been qualified as treachery, ordered the strike off, thereby throwing the workers into confusion and discouraging them.
-The Government was not slow to profit by this condition, and began to restore “order.”
-If it had not been for the betrayal of the Confederation, though we could not yet have made the revolution for lack of necessary preparation and understanding, the movement would certainly have assumed larger proportions and a much greater importance.
-In every way these events have proved that the mass of the people hate the present order; that the workers are disposed to make use of all opportunities to overthrow the Government; and that when the fight is directed against the common enemy﻿—that is to say, the Government and the bourgeoisie﻿—all are brothers, though the names of Socialist, Anarchist, Syndicalist, or Republican may seem to divide them.
-Now it is up to revolutionaries to profit by these good dispositions.
-
-===Chinese===
-
-政府试图阻止安科纳的事件被电传到全国各地；但消息还是渐渐传开，罢工在意大利各城市纷纷爆发。意大利两大劳工组织——主张改良的劳工总联合会和具有革命倾向的劳工联合会——宣布总罢工，铁路员工工会也照此办理。
-这些罢工和示威在若干城市引发了与警察的新冲突和新的屠杀。各地在没有任何共同商定、彼此不知对方动向（因为通讯已中断）的情况下，运动到处都带上了起义的性质，许多地方宣告成立共和国——在人民的心目中，共和国意味着自治的公社。
-一切进展顺利；运动在发展，铁路罢工蔓延到所有线路，瘫痪了政府；工人们开始采取实际共产主义的措施，以求在新的基础上重组社会生活；就在这时，劳工总联合会突然做出一个被定性为背叛的举动，下令停止罢工，使工人们陷入混乱和沮夹。
-政府没有错过利用这一局面的时机，开始恢复“秩序”。
-如果不是劳工总联合会的背叛——尽管由于缺乏必要的准备和默契我们还不能完成革命——运动本肯定会具有更大的规模和重要得多的意义。
-这些事件无论如何都证明了：广大群众憎恨现状；工人们愿意利用一切机会推翻政府；而当斗争指向共同的敌人——也就是政府和资产阶级——时，社会主义者、无政府主义者、工团主义者或共和主义者的名号看似把人们分开，实际上人人都是兄弟。
-现在，就看革命者们如何利用这些良好的意向了。
 
 ## The Two Roads / 两条道路
 ===Original===
@@ -1591,37 +1613,15 @@ There is only one possible way of salvation: Liberty.
 到那时，共产主义就永别了！
 只有一条可能的救途：自由。
 
-## Anti-Militarism Was It Properly Understood? / 反军国主义：它曾被正确理解吗？
+## Endnotes / 尾注
 ===Original===
 
-(To the Editor of *Freedom*.)
-Dear Comrade﻿—Allow me to say a few words on Kropotkin’s article on Anti-militarism, published in your last issue. In my opinion, anti-militarism is the doctrine which affirms that military service is an abominable and murderous trade, and that a man ought never to consent to take up arms at the command of the masters, and never fight except for the Social Revolution.
-Is this to misunderstand anti-militarism?
-Kropotkin seems to have forgotten the antagonism of the classes, the necessity of economic emancipation, and all the Anarchist teachings; and says that an anti-militarist ought always to be ready, in case a war breaks out, to take arms in support of the “country that will be invaded”; which considering the impossibility, at least for the ordinary workman, of verifying in time who is the real aggressor, practically means that Kropotkin’s “anti-militarist” ought always to obey the orders of his government. What remains after that of anti-militarism, and, indeed, of Anarchism too?
-As a matter of fact, Kropotkin renounces anti-militarism because he thinks that the national questions must be solved before the social question. For us, national rivalries and hatreds are among the best means the masters have for perpetuating the slavery of the workers, and we must oppose them with all our strength. And so to the right of the small nationalities to preserve, if you like, their language and their customs, that is simply a question of liberty, and will have a real and final solution only when, the States being destroyed, every human group, nay, every individual, will have the right to associate with, and separate from, every other group.
-It is very painful for me to oppose a beloved friend like Kropotkin, who has done so much for the cause of Anarchism. But for the very reason that Kropotkin is so much esteemed and loved by us all, it is necessary to make known that we do not follow him in his utterances on the war.
-I know that this attitude of Kropotkin is not quite new, and that for more than ten years he has been preaching against the “German danger”; and I confess that we were in the wrong in not giving importance to his Franco-Russian patriotism, and in not foreseeing where his anti-German prejudices would land him.
+1. *Quadri governativi*﻿—governmental pictures, literally. ↩︎
+2. In Italy. ↩︎
+3. Phrase used in the Socialist paper *Avanti*. ↩︎
 
 ===Chinese===
 
-（致《自由》报编辑）
-亲爱的同志——请允许我就克鲁泡特金发表在你们上一期的反军国主义文章说几句话。在我看来，反军国主义是这样一种学说：它断言服兵役是一种卑劣而杀人的行当，人永远不应同意奉主人之命拿起武器，除了为社会革命之外永远不应作战。
-这样理解反军国主义难道是误解吗？
-克鲁泡特金似乎忘记了阶级对立、忘记了经济解放的必要、忘记无政府主义的全部教导，说反军国主义者应当随时准备在战争爆发时拿起武器保卫“将要被入侵的国家”；考虑到至少对普通工人来说不可能及时查证谁才是真正的侵略者，这实际上等于说克鲁泡特金的“反军国主义者”应当永远服从他的政府的命令。这样一来，反军国主义还剩下什么？无政府主义又还剩下什么？
-事实上，克鲁泡特金放弃了反军国主义，因为他认为民族问题必须先于社会问题得到解决。而在我们看来，民族对立和民族仇恨是主人们用来永续奴役工人的最好手段之一，我们必须全力反对它们。至于小民族保有——如果你愿意这样说——自己的语言和习俗的权利，那纯粹是一个自由问题；它只有等到国家被消灭之后，每个人类群体、乃至每个个人，都拥有与其他任何群体联合和分离的权利时，才会有真正而最终的解决。
-反对像克鲁泡特金这样一位为无政府主义事业做了这么多事情的挚爱的朋友，令我十分痛苦。但正因为克鲁泡特金受到我们大家如此的爱戴和敬重，所以更有必要让人知道：我们并不追随他关于战争的言论。
-我知道克鲁泡特金的这种态度并非全然新鲜，十多年来他一直在宣讲反对“德国危险”；我承认，我们错了——错在没有把他的法俄爱国主义当回事，没有预见到他的反德偏见会把能他带到什么地方。
-
-===Original===
-
-It was because we understood that he meant to invite the French workers to answer a possible German invasion by making a Social Revolution﻿—that is, by taking possession of the French soil, and trying to induce the German workers to fraternise with them in the struggle against French and German oppressors. Certainly we should never have dreamt that Kropotkin could invite the workers to make common cause with Governments and masters.
-I hope he will see his error, and be again on the side of the workers against all the Governments and all the bourgeois: German, English, French, Russian, Belgian, etc.
-Yours fraternally,
-E. Malatesta
-
-===Chinese===
-
-那是因为我们当时理解，他是想邀请法国工人以发动社会革命来回应可能到来的德国入侵——也就是夺取法国的土地，并努力诱导德国工人在反对法国和德国压迫者的斗争中与他们称兄道弟。当然，我们做梦也不会想到，克鲁泡特金会邀请工人们同政府和主人同流合污。
-我希望他会认识到自己的错误，重新站到工人一边，反对一切政府、一切资产阶级：德国的、英国的、法国的、俄国的、比利时的，等等。
-谨致兄弟的敬礼，
-埃·马拉泰斯塔
+1. *Quadri governativi*——字面意思为“政府画作”。 ↩︎
+2. 指意大利。 ↩︎
+3. 社会主义报纸《前进报》（*Avanti*）中使用的说法。 ↩︎

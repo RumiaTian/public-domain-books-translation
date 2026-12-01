@@ -1,3 +1,15 @@
+===Original===
+
+To
+
+Dorothy
+
+===Chinese===
+
+献给
+
+多萝西
+
 ## I / 一
 ===Original===
 
@@ -13238,15 +13250,3 @@ He was, indeed, so confidently happy that he completely forgot Fran and he did n
 他怔了怔，想了想，忽然大笑起来；在那笑声里，他找到了一样他庄重的青年时代从不曾有过的年轻。
 
 他确实快活得那么笃定，以至于把弗兰忘了个干净，而且几乎整整两天，没有再为她揪心。
-
-===Original===
-
-To
-
-Dorothy
-
-===Chinese===
-
-献给
-
-多萝西

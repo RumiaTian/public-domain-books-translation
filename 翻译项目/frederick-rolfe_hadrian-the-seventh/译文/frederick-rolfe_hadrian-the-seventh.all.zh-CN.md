@@ -6,777 +6,6 @@ To Mother
 
 献给母亲
 
-## Endnotes / 尾注
-===Original===
-
-1. This onomatopoeia presents the English Catholic pronunciation of “His Eminency.” ↩︎
-2. This onomatopoeia presents the English Catholic pronunciation of “Your Eminency.” ↩︎
-
-===Chinese===
-
-1. 此拟声词呈现的是英格兰天主教徒对“His Eminency”（主教大人）一词的读法。 ↩︎
-2. 此拟声词呈现的是英格兰天主教徒对“Your Eminency”（主教大人）一词的读法。 ↩︎
-
-## I / 一
-===Original===
-
-What was causing the special correspondents in Rome to exude the subterfuges, with which (as a pis-aller) they are accustomed to gain their daily bread, was no such recondite matter after all.
-Just as Jews are less commercial, and Jesuits less cunning, so journalists are less capable than they are supposed to be. As a matter of fact, they are quite unscientific persons, in that they go about their business in a fortuitous manner trusting to the human element called “smartness” for producing their effects. They have not yet realized the instability of all human elements. The superhuman is a sealed book to them. They mean oh so well: but they have no knowledge of first principles. They invariably commit the unpardonable error of confounding universals with particulars: because the influence of fragile or unworthy authority, custom, the imperfection of undisciplined senses, and concealment of ignorance by ostentation of seeming wisdom, are as stumbling-blocks which obstruct their path to Truth. Add to this a lack of sympathetic intuition and of an historical knowledge of their subject. They take no end of pains to acquire a fluid style of writing; and it may be admitted that, within their limitations, they can describe the superficies of almost anything which may be shoved under their noses. But, as for giving a scientific description (under such heads, for example, as the Material, Formal, Efficient, and Final Causes,) so that one can derive a satisfactory understanding of the thing described﻿—that is beyond their power. And, as for proceeding in a scientific manner, whether by means of the liberal or the so-called occult arts, to what on the whole is the essence of their business, viz. the collection of news, why Sir Notyet Apeer’s young men, or Sir Uriah Tepeddle’s criminal-investigators, or the “yearnest” exoletes who fill the *Daily Anagraph* with food for literary lionlets and Roman Catholic clergy and nonconforming philanthropists, have no such adequate ideal of their branch of literature. Their aim is to please editors or proprietors; and, so, to earn an as-near-as-may-be-legally honest living. No more.
-
-===Chinese===
-
-让罗马（Rome）的特派记者们施展出那套下作手段（那是他们聊以糊口的权宜之计）的，说到底并不是什么高深莫测的事。
-正如犹太人并不那么精于生意，耶稣会士并不那么诡诈，记者们也远不像人们设想的那样能干。其实，他们是十足不科学的人：他们办事凭撞大运，指望一种唤作“机灵”的人的因素替他们造出效果。他们还不曾认识到一切人的因素皆不稳定。超人的东西对他们是一部天书。他们心眼是好得不得了的：可他们毫无第一原理的知识。他们总要犯那个不可饶恕的错：把共相当殊相。因为，脆弱或不配之权威的影响、习俗、未经纪律约束的感官的缺陷、以及拿貌似智慧的虚饰来遮掩无知——这些都成了绊脚石，堵在他们通往真理的路上。再加上缺乏同情的直觉，缺乏对本行当的历史知识。他们不惮其烦地练出一手流丽的文笔；可以承认，在他们限度之内，凡是塞到他们鼻子底下的东西，他们几乎都能描出个表面。可是，要给出一种科学的描述（例如按质料因、形式因、动力因、目的因分门别类），叫人对所描述的事物得出一个满意的了解——那就超出他们的能力了。至于说按科学的方式行事——无论借自由七艺还是所谓隐秘之术——去办他们这一行的正题，即采集新闻：为什么，“尚未比佩尔爵士”的青年们、“乌利亚·特佩德尔爵士”的刑事探员们，或那些给《每日实录》供应精神食粮、伺候文坛幼狮、罗马天主教神职人员和不奉国教的慈善家们的“最热忱”的老朽们，对他们这门文学分支压根没有这么个像样的理想。他们的目标是讨好主编或老板；如此，挣一份近乎合法的清白生计。仅此而已。
-
-===Original===
-
-Consequently, when (during March and April) a score or so of these good gentlemen found themselves in Rome, with the doors of the Conclave bricked-up in their faces, the windows boarded and canvas-covered, and even the chimneys (with one exception) capped, they knew no better than to curse quite quietly all to themselves, to say that nothing was happening because they could not see what was happening, and to write dicaculous descriptions of the crowd, and the seven puffs of smoke (which on seven separate occasions distracted the said crowd), in the square of St. Peter’s.
-For, if there be one place in all this orb of earth, where a secret is a Secret, that place is a Roman Conclave. It is due to the superlative incompetency of the spies. Ignorant of their subject, they cannot seize its saliencies: they cannot move a hair’s breadth out of their conventional groove, notwithstanding that common sense should teach them the imperative necessity for applying unconventional methods to unconventional cases. When once we have emerged from the banal blinding stifling paralysing obfuscation of the nineteenth century, (and that should be in about ten years’ time,) it will be obligatory for “Our Special Correspondent” to add two things to his professional apparatus. The first is the power of mind-projection, as well as that other power of will-projection which, already, up-to-date practical commonsense men-of-the-world like the Jesuits use to such advantage. The second is a round matter, of about two-pounds-ten-ounces’ avoirdupois weight including its black-velvet wrapper, which costs forty-two pounds-sterling at the mineralogists’ in Regent Street.
-
-===Chinese===
-
-于是，当（三四月间）这么二十来位好好先生发现自己在罗马，教宗选举秘密会议（Conclave）的门当面砌死、窗子钉板蒙帆布、连烟囱（只留一根例外）都加了帽，他们别无高招，只能各自闷声咒骂，说因为看不见里面在发生什么所以什么都没在发生，再写些促狭的速写：写广场上的人群，写圣彼得（Peter's）大教堂前广场上那七缕烟（那七缕烟在七个不同的时刻引得前述人群方寸大乱）。
-因为，倘使这地球之上还有一处地方，秘密配得上叫作秘密，那就是罗马的秘密会议。这要归功于密探们出类拔萃的无能。对本行无知，便抓不住事情的枢要；他们挪不出常规槽沟一根头发丝，全然不顾常识本该教给他们：非常之案必须行非常之法。待我们一旦走出十九世纪那庸俗、致盲、窒息、瘫人的迷障（那大约还需十年光景），“本报特派记者”就须给他的行头添上两样东西。头一样是心智投映之力，外加意志投映之力——后者已经让耶稣会士这样最新潮、务实、通晓世故的常识家运用得炉火纯青。第二样是一枚圆东西，连黑丝绒套算在内，常衡约两磅十盎司，摄政街的矿物学铺子里卖四十二英镑。
-
-## II / 二
-===Original===
-
-Well: this is what was happening in the Roman Conclave.
-Cursors had shouted “*Extra omnes*”: fifty-seven cardinals and three-hundred-and-eleven conclavists had been immured in three galleries of the Vatican. All the ceremonies ordained in 1274 at the Council of Lyons by the Bull of Gregory X had been observed.
-The Sacred College was divided into factions. There were five candidates for the paparchy:﻿—Orezzo, Serafino-Vagellaio, cardinal-bishops: Ragna, Gentilotto, Fiamma, cardinal-presbyters. Then came groups representing divers nationalities. The French were Desbiens, Coucheur, Lanifère, Goëland, Perron, Mâteur, Légat, Labeur, cardinal-presbyters; and Vaghemestre, cardinal-deacon. The Germans were Rugscha, Zarvasy, Popk, Niazk, cardinal-presbyters. The Spaniards were Nascha, Sañasca, Harrera, cardinal-presbyters. The Erse were O’Dromgoole, O’Tuohy, cardinal-presbyters. The Italians were Moccolo, Agnello, Vincenzo-Vagellaio, cardinal-bishops: Sarda, Ferraio, Saviolli, Manco, Ferita, Creta, Anziano, Cassia, Portolano, Respiro, Riciso, Zafferano, Mantenuti, Gennaio, Bosso, Conella, del Drudo, di Petra, di Bonti, cardinal-presbyters: Macca, Sega, Pietratta, Pepato, della Volta, cardinal-deacons. The English and American cardinal-presbyters Courtleigh and Grace agreed to vote together: so did the Benedictine cardinal-presbyter Cacciatore, and the Capuchin and Jesuit cardinal-deacons Vivole and Berstein. The Portuguese cardinal-prior-presbyter Mundo, and the Bohemian cardinal-presbyter Nefski (who was carried in a litter) posed as independent voters. Cardinal-presbyter Capacitato was absent through the infirmities of age; and, as common report (to say nothing of common knowledge) credited him with the possession of the Evil Eye, Their Eminencies were thankful to think that the fingers, which they would need for inscribing their suffrages, need not be employed in making perpetual horns.
-Once walled-up, and the conclavists having been satisfied about their comical constitutional privileges, the cardinals spent the evening in visiting one another in their cells, in discussing the prospects of the five candidates, in canvassing for and promising suffrages. The five themselves were divided into two parties which Ferraio, who was a bit of a wag, denominated in an abstruse jest the Snarlers and the Mewers.
-
-===Chinese===
-
-喏：罗马的秘密会议（Conclave）里正在发生的是这么一回事。
-司仪们已离呼“*Extra omnes*”（闲杂人等一概退出）：五十七位红衣主教和三百一十一名会议随员被封进了梵蒂冈的三条廊厅。1274年里昂大公会议上格列高利十世谕令所规定的仪式，一样不落，全部举行完毕。
-神圣枢机团分成了派系。教宗大位有五位候选人：——奥雷佐、塞拉菲诺-瓦格拉约，两位主教级红衣主教；拉尼亚、真蒂洛托、菲亚马，三位司铎级红衣主教。随后是按国籍结成的集团。法国人是德比安、库舍尔、拉尼费尔、戈埃朗、佩龙、马特尔、莱加、拉伯尔，皆司铎级；外加助祭级的瓦格梅斯特尔。德国人是鲁格沙、扎尔瓦西、波普克、尼亚兹克，皆司铎级。西班牙人是纳斯卡、萨尼亚斯卡、哈雷拉，皆司铎级。爱尔兰人是奥德罗姆古尔、奥图伊，皆司铎级。意大利人有主教级的莫科洛、阿涅洛、温琴佐-瓦格拉约；司铎级的萨尔达、费拉约、萨维奥利、曼科、费里塔、克雷塔、安齐亚诺、卡夏、波托拉诺、莱斯皮罗、里奇索、扎费拉诺、曼特努蒂、真纳约、博索、科内拉、德尔德鲁多、迪彼得拉、迪邦蒂；助祭级的马卡、塞加、彼特拉塔、佩帕托、德拉沃尔塔。英格兰与美国的司铎级红衣主教考特利和格雷斯商定共同进退：本笃会的司铎级红衣主教卡恰托雷，同嘉布遣会和耶稣会的助祭级红衣主教维沃莱与伯恩斯坦，也结成了一体。葡萄牙的司铎级红衣主教芒多，和被人用肩舆抬着的波希米亚司铎级红衣主教涅夫斯基（Nefski），摆出独立投票人的姿态。司铎级红衣主教卡帕奇塔托因老病缺席；又因坊间传闻（更不必说尽人皆知的内情）说他生着一双邪眼，诸位主教大人为此暗自庆幸：他们填写选票要用的手指，总算不必分神去捏那常备不停的避邪角了。
-一砌死墙，随员们又把那几项滑稽的宪制特权争到手之后，红衣主教们便用那一晚彼此串 cells，估量五位候选人的前景，拉票、许票。五位候选人自己又分成两党，被略带诙谐的费拉约用一个冷面笑话命名为“吠党”与“嘶党”。
-
-===Original===
-
-A Roman tradition alleges that the letter *R* (the *litera canina*) exercises an indefinable influence over an election, in that it occurs in the family names of alternate pontiffs. Others declared this tradition to be grounded upon no more sure warranty than old wives’ fables (*anicularum lucubrationes*), Serafino-Vagellaio, Gentilotto, Fiamma, gave expression to that theory. Circumlocution aside, there was little to choose between the five. Luigi Orezzo was Cardinal-Bishop, Dean of the Sacred College, Chamberlain of the Holy Roman Church. Mariano Ragna was Secretary of State. Serafino-Vagellaio had been the favourite of a pontiff who had had all the world from which to choose. Hieronimo Gentilotto, nicknamed “The Red Pope” because he was Prefect of the Society for the Propagation of the Gospel in Foreign Parts, only had the Successor of the Fisherman as his superior. Domenico Fiamma, Archbishop of Bologna, was in the prime of vigorous life and famous for his brilliant intellect and noble mind.
-A cardinal is prohibited from voting for himself. Orezzo promised his suffrage to Ragna: Ragna, his to Orezzo: Snarlers should snarl at each other. Serafino-Vagellaio also promised his suffrage to Ragna, having the idea that an official is worthy of observance. But Gentilotto supported Fiamma: and Fiamma, Gentilotto.
-Morning saw mass and communion in the Pauline Chapel, and Their Eminencies proceeding to their thrones in the Xystine Chapel. A long silence came to pass. Fat wax tapers glimmered on the altar, on the screen, on the desk before each throne. So the cardinals waited, smoothing violet robes and the white uncovered rochets which indicated that supreme spiritual authority was devolved into their hands. No one was moved to speak. Election was not to be accomplished by the Way of Inspiration.
-Masters-of-ceremonies placed, on the table before the altar, two silver basons containing little paper billets. The names of the fifty-seven cardinals were written each on a little snip of parchment. The snips, rolled up, were tucked in holes in fifty-seven lead balls. The balls were dropped into a huge violet burse, one by one, counted by the electors. The burse was well-shaken; and Vaghemestre drew out three. The first bore the name Moccolo: the second, Popk: the third Harrera. Thus were elected the Cardinal-Scrutators.
-
-===Chinese===
-
-罗马有一则旧说，称字母*R*（所谓“犬吠字母”）对选举有某种说不清的影响，因为它隔代出现在历届教宗的姓氏里。另一些人则断言，这传统所凭的不过是老婆婆的夜话（*anicularum lucubrationes*）——塞拉菲诺-瓦格拉约、真蒂洛托、菲亚马都持此论。绕开迂回不谈，五人之间实在难分高下。路易吉·奥雷佐是主教级红衣主教、枢机团团长、圣罗马教会总务枢机。马里亚诺·拉尼亚是国务卿。塞拉菲诺-瓦格拉约曾是一位有过全世界可选之人的教宗的宠臣。希罗尼莫·真蒂洛托绰号“红教皇”，因为他掌海外传信部，头上只剩渔人的继承人一位上峰。多梅尼科·菲亚马，博洛尼亚总主教，正当盛年，以才思焕发、胸怀高洁著称。
-红衣主教不得投自己的票。奥雷佐把票许给拉尼亚：拉尼亚把票许给奥雷佐：让吠党人对吠去吧。塞拉菲诺-瓦格拉约也把票许给了拉尼亚，他素来认为官方人选值得照办。可真蒂洛托支持菲亚马：菲亚马呢，支持真蒂洛托。
-清晨，保罗礼拜堂里举行了弥撒和领圣体，随后诸位主教大人鱼贯入西斯廷礼拜堂登座。一阵长长的静默。粗蜡炬在祭台上、在屏风上、在每张座前的小几上幽幽地亮。红衣主教们就这样等着，抚平紫袍和敞开的白色罗衣——那白色表明至高的神权已交付在他们手中。无人起立发言。看来教宗不会由“灵感之道”产生。
-司仪们把两只盛着小纸票的银盆放上祭台前的桌。五十七位红衣主教的名字，各写在一张小羊皮纸片上。纸片卷起，塞进五十七颗铅球的孔里。铅球一颗颗投进一只硕大的紫色票囊，由选举人当场点数。票囊摇了个透；瓦格梅斯特尔摸出三颗。头一颗写着莫科洛：第二颗，波普克：第三颗，哈雷拉。检票红衣主教就这样选了出来。
-
-===Original===
-
-In turn, each cardinal provided himself with a blank billet from the silver basons: retired to his desk: and set about recording his suffrage. At the top of the billet, he wrote “I, Cardinal” and his name: folded it over: sealed it at each side. At the bottom he wrote his motto: folded it over: sealed it at each side. In the middle, he wrote “elect to the Supreme Pontificate the Most Reverend Lord my Lord Cardinal” and the name of the candidate to whom he gave his suffrage. Scratching of quills, splashing of scattered pounce, punctuated momentous silence. In obedience to the Bull of Gregory X, some made efforts to disguise their script. The results were hideous. Last, all folded their billets to about the breadth of an inch; and, in turn, each cardinal approached the altar, alone, holding his suffrage at arms’ length between the index and middle fingers of his right hand: bent his knee: rising, swore “I attest, before Christ, Who is to be my judge, that I choose him whom I think fittest to be chosen if it be according to God’s will.” A great gold chalice covered by a paten stood on the altar. Each cardinal laid his suffrage on the paten: tipped it until the suffrage slid into the chalice: replaced the paten; and returned to his throne.
-Cardinal-Scrutator Moccolo took the chalice by the foot: placed one hand on the paten: and shook, thoroughly to mix the suffrages. The Cardinal-Dean, the Cardinal-Prior-Priest, and the Cardinal-Archdeacon brought down the chalice to the table from which the billet-basons now had been removed. A ciborium stood there. The three Scrutators sat at one side of the table in face of the Sacred College. Harrera counted the suffrages, one by one, from the chalice into the ciborium. There were fifty-seven. A grateful sigh went up. A hitch would have invalidated the scrutiny, giving Their Eminencies the pains of voting and sealing and swearing over again. Moccolo drew out one suffrage: unfolded it without violating the sealed ends: discovered the name of the candidate to whom the vote was given; and passed it to Popk, who also looked at the name; and passed it to Harrera, who read the name aloud.
-Each cardinal had on his desk a printed list of the Sacred College. The names ran down the middle of the sheets. To right and left were horizontal lines on which a tally of the votes was kept.
-
-===Chinese===
-
-红衣主教们依次从银盆里取一张空白票：回到各自的小几前：着手写下自己的选举。票端写“我，红衣主教”某某之名：折起：两侧加封。票尾写自己的座右铭：折起：两侧加封。中段写“选举某某大人、我主红衣主教登圣座”，并写他投予选票的候选人之名。羽笔的沙沙、吸墨粉的簌簌，给这要紧的静默打着拍子。依照格列高利十世的谕令，有人还设法把笔迹改头换面。改出来的东西不忍卒睹。最后，众人把票折成一指来宽；红衣主教们依次单独走近祭台，右手的食指与中指远远夹着自己的选票：屈膝：起立，宣誓“我作证，在将要审判我的基督面前，我推举我认为最配当选的人，若此乃上帝的旨意。”祭台上立着一只覆圣盘的大金爵。每位红衣主教把选票搁上圣盘：倾侧，让票滑进爵里：复位圣盘：回座。
-检票人莫科洛执爵足：一手按住圣盘：摇匀选票。团长红衣主教、首席司铎红衣主教、总助祭红衣主教把金爵捧到桌上——桌上银盆业已撤去。桌上立着一只圣体盒。三位检票人在桌的一侧落座，面对枢机团。哈雷拉把选票一张一张从金爵数进圣体盒。五十七张。一声如释重负的长叹。若数出一张差错，整个投票便告作废，诸位主教大人就得重新投票、加封、宣誓，再受一遍罪。莫科洛抽出一张：不启两端的封，展开：看清此票所投之人：递给波普克，也看：再递给哈雷拉，由他高声唱名。
-每位红衣主教的几上都有一份枢机团 printed 名单。名字印在纸页正中，两侧各有一行行横线，用来记票。
-
-===Original===
-
-As Harrera published the names, he filed each billet, piercing the word “elect” with a needle through which a skein of violet silk was threaded. When all were filed, he tied a knot in the silk; and laid the bunch of suffrages on the altar.
-The Way of Scrutiny at first produced the usual result. The fifty-seven suffrages were so evenly distributed among the five candidates that no one was elected. Orezzo had eight, viz. Ragna, Moccolo, Agnello, Manco, Sarda, Macca, Pepato, di Petra. Ragna had thirteen, viz. Orezzo, Serafino-Vagellaio, Cacciatore, Vivole, Berstein, Nascha, Sañasca, Harrera, Ferita, Pietratta, Bosso, Sega, Conella. Serafino-Vagellaio had eleven, viz. his brother Vincenzo, Rugscha, Zarvasy, Popk, Niazk, Gennaio, Cassia, Anziano, Portolano, Creta, di Bonti. Gentilotto had twelve, viz. Fiamma, Desbiens, Coucheur, Lanifère, Goëland, Mâteur, Légat, Perron, Labeur, Vaghemestre, Zafferano, Mantenuti. Fiamma had thirteen, viz. Gentilotto, Courtleigh, Grace, O’Dromgoole, O’Tuohy, Saviolli, della Volta, del Drudo, Respiro, Riciso, Nefski, Ferraio, Mundo. The Way of Access showed that all still were of the same opinion; and that each expected the others to change theirs. A bundle of straw in the stove, the files of pierced suffrages laid thereon, and fire applied, produced the puff of smoke from the chimney in the Square of St. Peter’s which announced that the Lord God had sent no Pope to Rome that morning.
-The cardinals went to dine in their separate cells. After siesta and before prayers those who could walk took exercise in the galleries: others read the “Daily Office” with their chaplains. There was conversation, canvassing. In the evening, they sang *Veni Creator* and went to work again. Orezzo gained Anziano and Portolano, raising his total to ten. The nine French and the two Erse, with Ferita, Bosso, Pietratta, Sega, Conella, acceded to Ragna, raising his total to twenty-four. Serafino-Vagellaio kept but five supporters, viz. his brother and the four Germans. Gentilotto lost the nine French: but gained Gennaio, di Bonti, Cassia, Creta, bringing his total to seven. The defection of the two Erse reduced Fiamma’s adherents to eleven. And once more the puff of smoke emptied the Square of St. Peter’s.
-Private conferences occupied time: candles burned late into the night. Violet silk robes susurrated between violet serge curtains everywhere.
-
-===Chinese===
-
-哈雷拉每唱一名，就用一枚穿着紫丝线的长针，从票上的“选举”一字穿过，把票串起。全部串完，他把丝线打上结；把这一東选票搁上祭台。
-“审查之道”头一轮照例毫无结果。五十七张选票在五位候选人之间摊得那么匀，谁也当不上。奥雷佐得八票，即拉尼亚、莫科洛、阿涅洛、曼科、萨尔达、马卡、佩帕托、迪彼得拉。拉尼亚得十三票，即奥雷佐、塞拉菲诺-瓦格拉约、卡恰托雷、维沃莱、伯恩斯坦、纳斯卡、萨尼亚斯卡、哈雷拉、费里塔、彼特拉塔、博索、塞加、科内拉。塞拉菲诺-瓦格拉约得十一票，即他的兄弟温琴佐、鲁格沙、扎尔瓦西、波普克、尼亚兹克、真纳约、卡夏、安齐亚诺、波托拉诺、克雷塔、迪邦蒂。真蒂洛托得十二票，即菲亚马、德比安、库舍尔、拉尼费尔、戈埃朗、马特尔、莱加、佩龙、拉伯尔、瓦格梅斯特尔、扎费拉诺、曼特努蒂。菲亚马得十三票，即真蒂洛托、考特利、格雷斯、奥德罗姆古尔、奥图伊、萨维奥利、德拉沃尔塔、德尔德鲁多、莱斯皮罗、里奇索、涅夫斯基、费拉约、芒多。“附议之道”表明众人主意未改；而人人都指望别人改主意。炉膛里塞上一東稻草，串好的选票搁上去，点火——圣彼得广场的烟囱里便腾起那股烟，昭告主上帝那天早晨没有给罗马送来教宗。
-红衣主教们各自回 cells 用饭。午憩之后、晚祷之前，走得动的沿廊厅遛弯：其余的同专职司铎念“每日课”。少不了寒暄与运动票。晚间，众人唱过《造物主圣神颂》，再度开工。奥雷佐拉来安齐亚诺和波托拉诺，票数升至十。九位法国人同两位爱尔兰人，携费里塔、博索、彼特拉塔、塞加、科内拉，附议拉尼亚，使其票数升至二十四。塞拉菲诺-瓦格拉约只剩五票，即他的兄弟和四位德国人。真蒂洛托丢了九个法国人：却收进真纳约、迪邦蒂、卡夏、克雷塔，凑足七票。两位爱尔兰人倒戈，菲亚马的人马剩了十一。于是又一股烟，清空了圣彼得广场。
-密谈占去了时日：蜡烛燃到深夜。紫绸袍在紫呢帷幔间处处簌籁。
-
-===Original===
-
-There were colloquies, hints, exhortations, arguments, promises, promises dictated, suggested, given. Ragna took the opinion of his friends concerning a commodious pontifical name. Vivole offered him “Formosus the Second” and a pinch of Capuchin snuff out of the pages of his breviary: but Berstein preferred “Aloysius the First.” The Secretary of State would bear both in mind. Cohesion in clots began. The French, Germans, Spaniards, and Erse, already were united in four groups. What the leader of each group would do, the nine, the four, the three, and the two would do. By demonstrating that cardinal-deacons occasionally were raised to Titles, or Suburban sees, by Popes Whom they had elected, Cardinal-Archdeacon Macca collected a little diaconal fraction of four, himself, Pietratti, Sega, and Pepato. Ten Italians, viz. Conella, Manco, di Petra, Ferita, Creta, Cassia, Gennaio, di Bonti, Sarda, Bosso, agreed to vote together. Mundo refused to join the Spaniards; and Nefski, the Germans, on account of sundry events in Poland. Ferraio, Archbishop of Milan, would stick to Fiamma under all circumstances, because they both had been raised to the cardinalature together. Saviolli threw in his lot with the Celtic and American cardinals. Della Volta was in sympathy with Saviolli and his friends. Del Drudo delivered himself of the cryptic sentence that one who had been a majordomo ought to know a fresh egg from a stale one. And Cardinal-Vicar Respiro, and Riciso, Archbishop of Turin, agreed with del Drudo.
-So in the morning the third capitular assembly revealed an extraordinary state of affairs. Orezzo lost all his supporters but four, viz. Moccolo, Agnello, Anziano, Portolano. Serafino-Vagellaio lost all votes except his brother’s. Gentilotto lost all but three, viz. Fiamma, Zafferano, Mantenuti. Fiamma retained his loyal eleven. And Ragna began to score. First, he kept Orezzo and Serafino-Vagellaio, the Benedictine, the Capuchin, the Jesuit, and the three Spaniards. The nine French (for a wonder) remained constant to him for two consecutive days. So did the two Erse: indeed O’Tuohy, who as a student had vowed that he never would look a woman in the face, (and kept his vow,) was as persistent as he had been when Leo XIII had tried to force him into the primacy of Eblana in the teeth of electors who rejected him.
-
-===Chinese===
-
-会谈、暗示、劝诫、争论、许诺，口授的、暗示的、给出的许诺，应有尽有。拉尼亚向朋友们征求意见，问起一个合用的教宗名号。维沃莱从日课经的书页里捻出一撮嘉布遣鼻烟奉上，附赠“福尔摩苏斯二世”一名：伯恩斯坦则属意“路易一世”。国务卿把两个都记下了。集团开始凝结。法国人、德国人、西班牙人、爱尔兰人，早已各自抱成四团。每团的头怎么做，那九票、四票、三票、两票便怎么做。总助祭红衣主教马卡引证说，助祭级红衣主教偶或蒙他们所选出的教宗擢升领衔司铎或城郊主教区，就此拢来一小撮助祭派四人：他自己、彼特拉塔、塞加、佩帕托。十位意大利人，即科内拉、曼科、迪彼得拉、费里塔、克雷塔、卡夏、真纳约、迪邦蒂、萨尔达、博索，约好一致投票。芒多拒绝并入西班牙人；涅夫斯基则因波兰的种种旧事，不并入德国人。米兰总主教费拉约无论如何力挺菲亚马，因为他们俩是同年升的枢机。萨维奥利把自己归入了凯尔特与美国红衣主教那一伙。德拉沃尔塔同萨维奥利及其朋友们声气相通。德尔德鲁多抛出一句玄语：当过大总管的人，总该分得清鸡蛋的新陈。代理主教雷斯皮罗和都灵总主教里奇索，都对德尔德鲁多深表赞同。
-于是到了早晨，第三场正式集会呈现出一番奇观。奥雷佐丢了全部票，只剩四张，即莫科洛、阿涅洛、安齐亚诺、波托拉诺。塞拉菲诺-瓦格拉约除兄弟一票外全军尽没。真蒂洛托只剩三票，即菲亚马、扎费拉诺、曼特努蒂。菲亚马保住了忠心的十一票。而拉尼亚开始得分了。首先，他留住奥雷佐与塞拉菲诺-瓦格拉约，留住本笃会士、嘉布遣会士、耶稣会士和三位西班牙人。九个法国人（稀军事）一连两天对他不离不弃。两位爱尔兰人也如此：奥图伊当年做学生时曾立誓永不直视女人面孔（誓言守住了），此刻的固执，一如当年利奥十三世硬要 he 上都柏林大座、而选举人们拒不从命时他的那副固执。
-
-===Original===
-
-The four Germans, the four deacons, and the decade of Italians also joined Ragna, whose tally went in jumps (so to speak) from two, to five, and eight, and seventeen, and nineteen, and twenty-three, and twenty-seven, and thirty-seven﻿—
-According to the Constitution of Alexander III, made at the Council of Lateran in the year of the Fructiferous Incarnation of the Son of God MCLXXX, and confirmed by subsequent Bulls of Gregory XV and Urban VIII, the votes of two-thirds of the cardinals present at the Scrutiny are required for the election of a Pope. Not one of Their Eminencies was ignorant of the fact that two-thirds of fifty-seven is thirty-eight. Wherefore, when the tallies showed thirty-seven votes for Ragna, and the Junior Scrutator stood up with just one more billet in his hand, some began stertorously to breathe through their noses: some went mauve and some magenta: while those of a phlegmatic habit of body reached for the cords of the canopies above their thrones, which descend at the manifestation of Christ’s Vicar.
-Harrera read the name “Ragna.”
-What happened next happened very quickly. The Scrutators broke the seals of the billets one by one; and Harrera read aloud the names of the electors as well as the name of the elected. At the thirteenth, he read, “I, Cardinal Mariano Ragna, elect to the Supreme Pontificate the Most Reverend Lord my Lord Cardinal Mariano Ragna.”
-This was a horrid example of the clever strong man, who loses control of his directive faculty, in the moment of excitement. No one could have done such a thing out of wilful wickedness: for the stringency of conclavial regulations effectually denies success to nefarious practices. Everyone knows that. The Secretary of State, by voting for himself just when he was on the verge of achieving the most tremendous of all ambitions, forfeited his own suffrage; and his election was nulled by defect of a single vote. What passions dilacerated his breast, God only knows. He shut-up himself in his cell during the rest of the day, horribly snarling. Orezzo, who injudiciously went to sympathize, suddenly came-away mouthing and tottering.
-The fourth Scrutiny began to show how unpardonable a mistake is. Ragna’s ten Italians and four Germans fled to the faction of Fiamma. Ragna himself voted for Serafino-Vagellaio.
-
-===Chinese===
-
-四个德国人、四位助祭、那一打意大利人也投奔了拉尼亚，他的票数便（不妨这么说）一路跳着涨——从两票到五票，到八票，到十七，到十九，到二十三，到二十七，到三十七——
-按亚历山大三世 1180 年（天主圣子丰产之年）拉特兰会议所定、复经格列高利十五世与乌尔班八世谕令确认的宪制，当选教宗须得与会红衣主教三分之二的票。五十七的三分之二是三十八，这一点诸位主教大人无人不晓。于是，当唱票计到拉尼亚三十七票、而初级检票员手里还捏着最后一张票站起来时，有人开始用鼻子发出鼾似的粗声：有人憋成绛紫，有人憋成品红：而体格偏黏液质的几位，已经伸手去够座顶华盖的绳索——基督代表一经显扬，华盖便要放落。
-哈雷拉唱出了“拉尼亚”。
-接下来的事来得飞快。检票人把选票的封一枚一枚拆开；哈雷拉把投票人和当选人的名字一一唱出。唱到第十三张，他念道：“我，红衣主教马里亚诺·拉尼亚，选举至敬大人、我主红衣主教马里亚诺·拉尼亚登圣座。”
-这是一个鲜活的例子：强者聪明一世，却在得意的一霎丢了方向感。存心作恶谁也干不出这种事：秘密会议规章之严，早把一切鬼蜮成功的路堵死。这一点人人皆知。国务卿在即将到手人间最大野望的一刻投了自己的票，就此 forfeit 了自己的那一票；他的当选因一票之缺而作废。那一刻撕扯他胸膛的是怎样一番激愤，只有上帝知道。当天余下的时辰他把自己锁在 cell 里，狺狺地低吠。奥雷佐不知深浅跑去慰问，出来时口吐白沫、脚下踉跄。
-第四轮投票开始显出这个错有多不可饶恕。拉尼亚的十个意大利人和四个德国人逃向菲亚马一党。拉尼亚自己投了塞拉菲诺-瓦格拉约。
-
-===Original===
-
-The tally gave Orezzo four: Ragna, twenty-three: Serafino-Vagellaio, two: Gentilotto, three: Fiamma, twenty-five.
-In the fifth Scrutiny, desertions from Ragna continued. The French nine voted for Orezzo: the three Spaniards for Gentilotto. The tally gave Orezzo thirteen: Ragna eleven: Serafino-Vagellaio, two: Gentilotto, six: Fiamma, twenty-five.
-And now the French began to be flighty. In the sixth Scrutiny, they were seen to have dashed from Orezzo to Gentilotto, making the tally of Orezzo four: of Ragna, eleven: of Serafino-Vagellaio, two: of Gentilotto, fifteen: of Fiamma, twenty-five.
-Little suburban boys formerly used to satiate their emotions with a phrenetic and turbulent pastime called General Post. The seventh Scrutiny indicated a conclavial propensity for a verisimilar species of energetic dissipation. The four cardinal-deacons, evidently despairing of Ragna, left him. So did the two Erse cardinal-presbyters. The diaconate went over to Gentilotto, who lost the French to Serafino-Vagellaio. The Erse voted for the Cardinal-Chamberlain. The seventh puff of smoke from the chimney in the Square of St. Peter’s was caused by the burning of fifty-seven suffrages allotted thus: Orezzo 6: Ragna 5: Serafino-Vagellaio 11: Gentilotto 10: Fiamma 25.
-Confabulations, to say naught of protocols, became the order of the day and night. No new candidate was forthcoming. The five candidates flatly refused to retire, or to alter the disposition of their suffrages. Moccolo, Agnello, Anziano, Portolano, refused to desert Orezzo. Zafferano and Mantenuti refused to abandon Gentilotto. Vincenzo-Vagellaio refused to be false to his brother. The Benedictine, the Capuchin, and the Jesuit, refused to forsake Ragna. Fiamma’s stalwart twenty-five excited disgust. Ringed and middle fingers were protruded at it. Although there was not a single clean-bred Englishman in its ranks, it was said to be getting “quite English”; and that is a very bitter taunt in the Vatican when the Quirinale is notoriously Anglophile. As for the Portugal Mundo, its leader﻿—well, everyone knows that Portugal has been in the King of England’s pocket since the Lisbon extravaganza, said Sañasca. As for the Germans﻿—well, everybody knows that Prussians are just as bestially cynical as Jonbulls, said Coucheur.
-
-===Chinese===
-
-计票结果：奥雷佐四票：拉尼亚二十三：塞拉菲诺-瓦格拉约两票：真蒂洛托三票：菲亚马二十五。
-第五轮，拉尼亚的人继续流失。法国九票改投奥雷佐：西班牙三票改投真蒂洛托。计票结果：奥雷佐十三：拉尼亚十一：塞拉菲诺-瓦格拉约两票：真蒂洛托六票：菲亚马二十五。
-如今法国人开始轻狂起来。第六轮里，只见他们从奥雷佐一跃扑向真蒂洛托，把票数变成：奥雷佐四票：拉尼亚十一：塞拉菲诺-瓦格拉约两票：真蒂洛托十五：菲亚马二十五。
-城郊的顽童从前有一种癫狂喧闹的游戏消遣他们的感情，名叫“换邮局”。第七轮投票显示，秘密会议里也颇有人好这一口类似的热闹。四位助祭级红衣主教眼看拉尼亚无望，弃他而去。两位爱尔兰司铎级红衣主教也走了。助祭们投奔真蒂洛托，而真蒂洛托丢了法国人，他们去了塞拉菲诺-瓦格拉约。爱尔兰人投了总务枢机。圣彼得广场烟囱里升起的第七股烟，由五十七张如此分派的选票烧成：奥雷佐六：拉尼亚五：塞拉菲诺-瓦格拉约十一：真蒂洛托十：菲亚马二十五。
-密谈自不消说，连议定书都成了昼夜的日课。新候选人无人出列。五位候选人死也不肯退，也不肯改动自己的票。莫科洛、阿涅洛、安齐亚诺、波托拉诺，不肯背弃奥雷佐。扎费拉诺和曼特努蒂不肯抛下真蒂洛托。温琴佐-瓦格拉约不肯对兄弟变心。本笃会士、嘉布遣会士和耶稣会士，不肯撇下拉尼亚。菲亚马那坚强的二十五票惹人厌恶。有人朝它伸出戴戒指的指头和中指。虽说那一伙里没有一个血统纯粹的英格兰人，却被说成“越来越英国”——在梵蒂冈，这是顶刻毒的骂名，尤其当奎里纳莱分明亲英的时候。至于葡萄牙的芒多是那伙人的头——哼，谁不知道自打里斯本那场闹剧之后，葡萄牙就一直揣在英王口袋里，萨尼亚斯卡说。至于德国人——哼，谁不知道普鲁士人同约翰牛一样畜生般刻毒，库舍尔说。
-
-===Original===
-
-The Franco-Hispano-Erse faction was quite ready to go anywhere and vote for anybody who was not “English.” The deacons, on the contrary, remembered that England was very much the fashion; and began to have respect unto the twenty-five. But the Way of Scrutiny failed, and the Way of Access also failed, to produce a pontiff. Fiamma’s tally rose to twenty-nine by the accession of the diaconate. The Franco-Hispano-Erse alliance attached itself by fits and starts to Orezzo, to Ragna, to Serafino-Vagellaio, to Gentilotto: but the indispensable two-thirds of fifty-seven never was attained. And, after a week of errancy, Their Eminencies thought that the whole affair was rather tiresome.
-Ragna’s massive prognathous jaw, the colour of porphyry, bulged in emitting a suggestion. As the College seemed unlikely to come to any agreement, why not elect an old man, who, in the course of nature, only could live a year or two, and whose demise would necessitate another Conclave at an early date? He unselfishly would designate Orezzo. There, for example, was a cardinal to whom the paparchy was by way of being owed since 1878, when he actually had lost it to Leo. Let Orezzo now be elected; and, during his brief pontificature, let the Most Eminent Lords devote their energies towards arrangements for giving him a generous glorious and enlightened successor, who, in this reactionary age, was experienced in all the devious subtleties of secular diplomacy, and who was under sixty-five years old.
-The Sacred College rejected the bare idea. What! Elect a Pope who, out of sheer personal antipathy, would make it his business to annul the policy of Leo? What! elect a Pope who had spent more than a quarter of a century in composing and reciting litanies of complaints against Leo’s management of the Church? What! Elect a Pope who had proved himself to be purely barbarian by the ferocity of his ritual tapping on the forehead of the dead Leo? *Di meliora!!*
-Ragna adroitly disclaimed a personal predilection for Orezzo. That idea was dismissed.
-“Then what?” was the general question.
-“The Way of Compromise,” cooed Vincenzo-Vagellaio.
-There was another capitular session in the Xystine Chapel. By means of the snips of parchment, the lead balls, the huge violet burse, nine cardinals were chosen by lot and appointed as Cardinal-Compromissaries.
-
-===Chinese===
-
-法国-西班牙-爱尔兰一党巴不得投给任何人，只要不“英国”。助祭们却相反，记着英国正大行其道；开始对那二十五票肃然起敬。可是审查之道败了，附议之道也败了，教宗仍产不出来。助祭们入伙，菲亚马的票数升到二十九。法西爱联盟忽而附奥雷佐，忽而附拉尼亚，忽而附塞拉菲诺-瓦格拉约，忽而附真蒂洛托：可五十七的三分之二那道必不可少的门槛，始终迈不过去。游荡了一个星期之后，诸位主教大人觉得整桩事情实在有点烦人了。
-拉尼亚那副斑岩颜色的巨颚一鼓一鼓，吐出一条建议。枢机团既然看不出团结的指望，何不选一位老人家？顺乎天理，老人家不过再活一两年，他一驾崩，早早再开一场秘密会议便是。他愿意无私地指定奥雷佐。瞧，那不就是一位自 1878 年起教宗大位便欠着他的人么——那一年他当真输给了利奥。如今就选奥雷佐；在他的短短任内，请至敬的列位大人把力气花在安排上，给他预备一位慷慨、光荣、开明的继任者——在这个反动年代里深谙世俗外交全部迂回机巧、年纪又不满六十五的那一种。
-神圣枢机团连这个主意本身都回绝了。什么！选一位教宗，纯出于私人积怨，专以推翻利奥的政策为务？什么！选一位教宗，四分之一个多世纪以来专事炮制并诵读控诉利奥治教无方的连祷？什么！选一位教宗，凭着他在亡故利奥额头上敲仪式叩首的那股狠劲，已自证是个纯粹的蛮子？*Di meliora!!*（愿神降福于更好的事吧！）
-拉尼亚机灵地撇清自己对奥雷佐的偏私。那个主意就算过去了。
-“那怎么办？”这是众口一词的问。
-“妥协之道，”温琴佐-瓦格拉约柔声道。
-西斯廷礼拜堂里又开了一回正式集会。照旧是羊皮纸片、铅球、大紫票囊，抽签选出九位红衣主教，任命为全权代表。
-
-===Original===
-
-Singularly enough they were Courtleigh, Mundo, Fiamma, Grace, Ferraio, Saviolli, Nefski, Gentilotto, and della Volta. The College executed a compromise in writing, no one contradicting or opposing it, whereby these nine were invested with absolute power and faculty to make provision of a pastor for the Holy Roman Church.
-The Compromissaries conferred. To begin with, they mutually protested that they would not be understood to give their consent by all sorts of words or expressions which might fall from them in the heat of debate, unless they expressly set the same down in writing. Then, they looked whole inquisitions one at another, saying nothing. And, after half-an-hour they adjourned till the morrow: gathered up their trains; and swept each to his separate cell. Stupid conclavists tried to read their expressions. As well try to find out his thoughts from the sole of his unworn shoe as from the face of a cardinal. The cardinalitial mask is as superior (in impenetrable pachydermatosity) to that of the proverbial public-schoolboy, as is the cuticle of a crocodile to that of *pulex irritans*.
-The task of the Compromissaries was too onerous to be begun until a chaos of ideas had been set in order. Gentilotto and Fiamma paced up and down the galleries together. Acceptance of their present office had nullified their chances of the triple crown. Either would have worn that gladly and well: neither was inclined to struggle for it. The Scrutinies dreadfully had annoyed their dignity, the pure and gentle dignity of Gentilotto, the radiant opulent dignity of Fiamma. To have escaped from the sweaty turmoil of competition satisfied them. Ferraio joined them in their perambulation: joined his ideas and sympathies to theirs. Mundo paid a visit to Courtleigh, and heard his confession: the Cardinal of Pimlico had no use for the conclavial confessor, who was a Jesuit. Nefski, pallid and wan, tried a little walk by the aid of the arm of della Volta: and afterwards, those two said mattins and lauds together. Saviolli sat-out the evening in Grace’s cell, chatting about the Monroe Doctrine. Courtleigh sat alone in his cell: his hands were on the arms of his chair: his gaze was fixed on the flame of the candle. His thoughts whirled: eddyed: and were still. He fell asleep. His brother, who was his chaplain, peered through the violet curtains, inquiring his needs.
-
-===Chinese===
-
-说来也怪，抽出的正是考特利、芒多、菲亚马、格雷斯、费拉约、萨维奥利、涅夫斯基、真蒂洛托和德拉沃尔塔。枢机团以书面形式立下妥协案，无人异议，无人反对：九人由此获得绝对的权柄与权能，为圣罗马教会安排一位牧者。
-全权代表们开始会商。开宗明义，他们彼此声明：辩论火热之际脱口的一切言辞，一概不作同意论，除非明文写定。然后，他们整场整场地互相打量，一言不发。半个钟头后休会，明日再议：各自拢起衣裾；分头奔回各自的 cell。愚蠢的随员们想从他们脸上读出点什么。想从一位红衣主教脸上读出心思，还不如从一只没上过脚的鞋底上去读。主教级的脸谱，其皮相之不可穿透，比那句名言里的公学学生高出一头，恰如鳄鱼的表皮高过跳蚤的表皮。
-全权代表们的担子太重，不先把混沌的念头理出个次序，便无从下手。真蒂洛托同菲亚马在廊厅里并肩踱步。接受了眼下这份差事，他俩的三重冠便算完了。两人谁都会戴得愉快而像样：谁也不打算去争。历轮投票狠狠地硌了他们的尊严——真蒂洛托那纯粹温文的尊严，菲亚马那光彩丰盈的尊严。能从竞逐的汗臭乱局里抽身，他们已然满足。费拉约加入他们的踱步：把他的主意与同情并入他们的一路。芒多拜访了考特利，听他告解：平利科的红衣主教用不着会议的告解司铎，那是个耶稣会士。涅夫斯基苍白孱弱，扶着德拉沃尔塔的胳膊小小走了几步：事后那两位一同念了夜课与晨赞。萨维奥利在格雷斯的 cell 里坐了一晚上，聊门罗主义。考特利独自坐在 cell 里：双手搭在椅臂上：目光钉在烛火上。他的思绪打着旋：打着旋：静了下来。他睡着了。他那位当专职司铎的弟弟隔着紫帷幔张望，问他需要什么。
-
-===Original===
-
-He needed nothing﻿—perhaps he would do a little writing before saying his night-prayers. Monsignor John placed a dispatch-box on the table, a couple of new candles on the prickets; and retired. Anon, His Eminency opened the box with a miniature gold key hinged to the underside of the bezel of his cameo ring; and meditatively turned over and over his archiepiscopal correspondence. One packet of letters seemed to fascinate him. He held it in his hands for a long time, fixedly regarding it. He untied the vermilion ribbon; and began to read. He had read these letters before, just before he entered the Conclave. He would read them again now: reading helps thought: it is as a strong arm supporting feeble steps: it is as the pinions upon which thought can fly: or it is inspiration. Cardinal Courtleigh read a dozen pages or so. Then he sat with his chin in his hand, gazing again at the candle-flame. His thoughts were flying. They were quite personal, quite unconnected with his present situation or his present office. Orezzo, Ragna, and Serafino-Vagellaio, engaged the Compromissaries in conversations wherever they met them, in doorways, on promenades: quite often they called to make perfectly certain that they lacked no conveniences in their cells.
-Morning and evening conferences were occupied by long discussions on the merits of the three remaining candidates, and of the other five-and-forty cardinals. The predilections of the Powers were passed in review. The ambassador of the Emperor had notified that Austria would look favourably upon Rugscha. But to think of that old man﻿—born in 1818﻿—nearly ninety years old﻿—oh, quite impossible. The Siege of Peter needed no more senility, but rather juvence. Old men were so obstinate, much more obstinate than headstrong youth. The ambassador of the Catholic King had urged the claims of the Archbishop of Compostella. True, that one was not so old﻿—but, threescore years and ten﻿—is it not the Psalmist’s limit?
-And did any of Their Eminencies desire to assist at another Conclave, (say) within the next five years? Their Eminencies had had enough of Conclaves to last them for the span of their mortal lives. The French ambassador had made no recommendation, seeing that the Commune had recalled him, torn him out of the train at Modane on the French frontier and sliced him in pieces.
-
-===Chinese===
-
-他什么都不需要——或者，念晚课之前他要写点东西。若望蒙席把一只公文箱放上桌，一对新蜡烛插上烛钉；退了出去。随后，主教大人用嵌在浮雕戒指底座背面的小金钥匙打开箱子；把他的总主教通信翻来覆去、若有所思地捻。其中一東信像是有魔力。他捧在手里很久，定定地看着。他解开朱红丝带；开始读。进秘密会议前夕他刚读过这些信。此刻他要再读一遍：阅读助人思考：它像一只有力的胳膊搀住虚浮的脚步：它像思想的翅羽：或者，它就是灵感。考特利红衣主教读了十几页。随后他手托下颏坐了半晌，重又凝望烛火。他的思绪在飞。全是私事，同他眼下的处境、眼下的职务毫不相干。奥雷佐、拉尼亚和塞拉菲诺-瓦格拉约，在廊厅里、在门口，一见这几位全权代表便缠住攀谈：还不时长趋他们的 cells，务求确证诸公起居无所欠缺。
-晨昏两会，尽在长谈三位余下候选人的优劣，兼及其他四十五位红衣主教。列强的好恶也被一一过目。皇帝的大使已照会：奥地利属意鲁格沙。可想想那位老人——生于1818年——年近九十——哦，万万不可。圣彼得的宗座不需要更多老态，倒需要少壮。老人固执，比任性的青年固执得多。天主教国王的大使则荐康波斯特拉总主教之贤。诚然，那位不算太老——可古稀之寿——不正是圣咏作者划下的限度？
-而诸位主教大人可有哪一位愿意（比如说）在今后五年之内再陪一场秘密会议？诸位主教大人此生此世的秘密会议已经开够了。法国大使没有荐任何人：因为公社已把他召回，在法国边境的莫达讷把他从火车上拖下来，剁成了几段。
-
-===Original===
-
-Portugal had plumped for Mundo, who declared himself unwilling to accept, and as Compromissary incapable of accepting, the paparchy.
-Italy﻿—m‑ym‑ym‑ym‑ym﻿—well, Italy? A geographical expression: no more. Now then the others. The German Emperor? His Majesty had nominated Courtleigh. Now why? The Cardinal of Pimlico, smiling, really did not know. He was much obliged, he was sure. Perhaps the young man thought that, by nominating one of his own uncle’s subjects (and a very unworthy one) he would induce his said uncle to return the compliment and nominate a German. And would the uncle so oblige? Courtleigh thought not. The aforesaid uncle was quite as self-willed as, and infinitely more tactful than, and the last person in the world to let his leg be pulled by, his imperial nephew. Well then what was the King of England’s attitude? Courtleigh did not know: but he believed﻿—indeed he had had it from Mr. Chamberlain﻿—Yes, and the Lord Chamberlain said?﻿—Not the Lord Chamberlain:﻿—Mister Chamberlain﻿—the Prime Minister﻿—had said that His Majesty was not by way of meddling with matters which did not concern him. The Compromissaries pronounced the King of England’s conduct to be most observable. And the Cardinal of Pimlico added that in any case he (as a Compromissary) was ineligible: while the Cardinal of Baltimore calculated that America also would stand out of this deal.
-A definite decision evaded capture. Satisfaction seemed to be such a very long way up in the air. Not one of the nine was sensible of an overwhelming irresistible impulse to select any particular individual as Pope. That is such an invidious undertaking: the spirit faints at its immensity. But the Compromissaries subconsciously were drawing near and nearer to each other, and away from the rest, who, in their turn cohered in curiosity. The fourth conference was an unusually futile one. Mundo frankly and abruptly stated his conviction that the Lord God was not intending Himself to take a Vicegerent out of the Sacred College: whereat Their Eminencies laughed; and adjourned, conversing of other and secular affairs.
-Courtleigh went out on della Volta’s arm. “Eminency,” he said, “I have known you now for nearly twenty years: and, whenever I see you, I always fancy that I have met you somewhere in other circumstances. You have never been in London? I thought not.
-
-===Chinese===
-
-葡萄牙一口咬定芒多，可芒多声明自己不愿受选，而且身为全权代表，依例不能受选教宗大位。
-意大利嘛——嗯-嗯-嗯-嗯-嗯——意大利怎么说？一个地理名词：仅此而已。再数旁人。德皇呢？陛下提名了考特利。何以见得？平利科红衣主教含笑，实在无从知晓。他很承情，这是当然的。也许那位年轻人想，提一位他伯父的臣民（而且是很不配的一位），可诱他那位伯父投桃报李，也提一位德国人。那伯父会这么卖面子吗？考特利认为不会。前述伯父同他那位皇帝侄儿一样刚愎，却圆通百倍，是天底下最不肯让人牵着鼻子走的人。那么英王态度如何？考特利不知道：但他相信——确实，这话他得自张伯伦先生——是吗，掌礼大臣怎么说？——不是掌礼大臣：——是张伯伦先生——首相——说过，陛下无意插手与他无干的事务。全权众公一致称英王此举深可玩味。平利科红衣主教补充说，无论如何，他本人（身为全权代表）不合受选；而巴尔的摩红衣主教则算定，美国也无意入局。
-一个明白的决定总抓不到手。满意像悬在天上很远的地方。九人中没有一个感到那股压不住、拗不过的冲动，要把某一位特定的人选为教宗。那是顶遭人忌的差事：事情太大，叫人心里发虚。可这九位全权代表在潜意识里彼此越靠越近，同其余的人越离越远；其余的人呢，也好奇地抱成了团。第四次会议开得格外没结果。芒多直统统地说，他认定主上帝并不打算从枢机团里给自己选一位代理人：诸位主教大人间哄然而笑；随即散会，扯起世俗闲篇。
-考特利挽着德拉沃尔塔出来。“大人，”他说，“我认识您快二十年了：每次见到您，我总觉得在别的什么场合见过您。您从没到过伦敦？我想也没有。
-
-===Original===
-
-And I suppose you haven’t what they call a Double? I don’t mean that your type is common. Far from it. But, at times, I seem﻿—You remind me of﻿—And yet I do not know of whom﻿—”
-And another night enshrouded the palace on the Vatican Hill.
-As Cardinal Courtleigh was trying to shave himself next morning, the phantom of his friend della Volta invaded his mental vision: suddenly, resemblance and remembrance clashed together striking a spark. By the light of it, he saw and knew﻿—something. He laughed shortly: and grew grave. He was deeply engrossed with his dispatch-box until the hour of conference. The matters which he laid before the other Compromissaries caused several precedents to be set aside and some to be created. And, at 9 p.m., forty-two cardinals, wearing the habits of ordinary priests, drove away in cabs towards the railway-station: while the Cardinal-Chamberlain unlocked the inside of the door of the Conclave. Hereditary-marshal Ghici, summoned from his watching chamber to unlock the outside, was flabbergasted by an invitation to declare whether the Vatican was a prison for cardinals as well as for popes? He did hate being mocked by a boiled lobster!
-Fifteen comparatively speechless Eminencies spent a few weeks there in quiet leisure, reading in the library, admiring the pictures and the sculptures, sometimes strolling in the gardens. One of them seriously began to study botany; and the Cardinal-Dean, with a view to a future Bull, composed a very scathing indictment of that hypocritical anomaly called Christian Socialism. And all the time the pontifical army guarded the inside of every entrance, fraternizing through the gratings with the national army outside. But special correspondents of the London newspapers in Rome munched vacuity and excreted fibs, after their kind.
-By twos and threes, plain (but very dignified) priests arrived: were admitted; and changed black for violet. One did not change. He was only Cardinal Courtleigh’s new chaplain. The door of the Conclave was locked on both sides and bricked-up again.
-Ensued another session of the Compromissaries, when their authentic act was put into prescribed form by apostolic prothonotaries. Ensued a final capitular assembly, in which the Act of the Compromise was published.
-
-===Chinese===
-
-我猜您也没有他们所谓的‘分身’？我不是说您这副长相寻常。远非如此。可时常，我似乎——您叫我想起——可我又想不起是谁——”
-又一个夜幕罩住了梵蒂冈岗上的宫阙。
-第二天早晨，考特利红衣主教正刮着胡子，他朋友德拉沃尔塔的身影撞进他的脑海：骤然间，相似与记忆碰在一处，迸出一粒火星。借着这点光，他看见并认出了——一件事。他短促地笑了一声：随即肃然。到开会时辰之前，他一直埋头在那只公文箱里。他摆在其余全权代表面前的事由，叫几项成例靠了边，又立起了几项新的。晚上九点，四十二位红衣主教穿起普通司铎的服装，分乘出租马车驶向车站：与此同时，总务枢机打开了秘密会议大门的里侧。奉召从守望室来开外侧门锁的世袭元帅吉奇，被一句问话问得目瞪口呆：梵蒂冈监禁红衣主教，是否也同监禁教宗一样？他顶恨让一只煮熟的龙虾揶揄！
-十五位相对无言的主教大人在那里安安静静消磨了几个星期，图书馆里读书，赏画观雕，偶尔在园中散步。有一位正正经经研究起植物学来；团长红衣主教则为一道未来的谕令打腹稿，撰写了一份痛斥那叫作基督教社会主义的伪善怪物的雄文。而这一切的全程，教廷军队守着每道入口的内侧，隔着栅栏同外面的国家军队称兄道弟。伦敦各家报纸驻罗马的特派记者们，则照着本行的老样子，咀嚼空虚，排遣谎话。
-三三两两，衣着朴素（却极有威仪）的司铎们陆续到达：被放进来；脱黑着紫。有一位没换。他只是考特利红衣主教的新任专职司铎。秘密会议的门重新两侧落锁、重新砌死。
-接着又开了一场全权代表会议，由宗座总书记官把他们的正式法案按规定的格式誊定。接着是最后一场正式集会，会上公布了《妥协法案》。
-
-===Original===
-
-Ensued a tempest of tongues and manners, dissolving (as storms do) in muttered thunders, less and less convulsive upheavals, a parcel of broken boughs and chimney-pots, stillness, peace, relief, and sun-bright April smiles.
-
-===Chinese===
-
-接着是一场唇舌与风度的风暴，同一切风暴一样，渐渐化入咕哝的雷、越来越弱的翻腾、几枝断枝和几只烟囱帽、寂静、安宁、如释重负，和四月阳光灿烂的笑脸。
-
-## III / 三
-===Original===
-
-When their lords had entered the Xystine Chapel for this last exercise, the conclavists went away about their own affairs; and the door was shut. The Reverend George Arthur Rose departed with the Bishop of Caerleon who was acting-chaplain to Cardinal Mundo. They walked in the royal gallery between the Xystine and the Pauline Chapels. George was in a mood of silence. His mind (as usual) was receiving impressions: the historic scene being enacted under his notice: the magnificent masks veiling the humanity of the actors: the mysterious gloom of the stage, its smallness, its air of cavernous confinement: the sour oppressive septic odour of architectural and waxen and human antiquity. He had been told that he would have to say mass before noon; and his head ached from fasting in that indescribably stifling effluvia. He remembered that, in former days necessity frequently had forced him to abstain from all food for a hundred hours at a time. Often, during four days in the week, he had eaten nothing: but that was in the open air, on the shore of a northern sea, or among the heather on moors and mountains, where the wind and the spray gave life. Here, the fast of less than twenty hours made him sick and sulky. However, it had to be tolerated. Semphill once had told him that a course in an ecclesiastical college, and the first few years of clerical life, were as disgusting as ten years’ penal servitude. He took it at that with his eyes open. It was part of the business. He determined to go through with it. Still, he was in a better position now than he ever had been before. He no longer was alone. Dr. Talacryn had seemed anxious for his company since that day in London; and George was inclined to value kindness. The Bishop of Caerleon appeared to be precisely what the new-fledged priest knew himself to need﻿—a sympathetic expert subintelligent walking-stick, honest and sturdy as oak. Oh, for the certainty of fidelity! Presently George took out his cherished edition of Theokritos by Estienne. In spare moments, he was introducing his companion to the melody of Greek; and together they read and analyzed the twelfth idyll.
-An hour later, the bishop suggested that they should go into the Pauline Chapel and say some prayers. George followed him. Prayer is a mind-cleanser﻿—the best: anyhow it is an effort always due.
-
-===Chinese===
-
-各位主教大人进西斯廷礼拜堂行这最后一课的时候，随员们各自散去办事；门关上了。可敬的乔治·阿瑟·罗斯同卡尔勒昂主教——他此刻代理芒多红衣主教的专职司铎——一起离开。他们走在西斯廷与保罗两礼拜堂之间的王家廊厅里。乔治一身静默。他的头脑（一如既往）在收纳印象：眼下上演的历史场景：遮住演员们人性的那一副副堂皇的脸谱：舞台神秘的幽暗，它的逼仄，它洞窟般的闭锁：还有建筑、蜂蜡与人身上那种陈年的酸腐逼人的气味。有人告诉过他，正午前他得举行弥撒；在这股难以形容的窒闷瘴气里禁食，他头都痛了。他记起，从前困顿常常逼得他一次绝食上百小时。一周里往往有四天，他粒米不进：可那是在露天，在北方大海的岸边，或在荒野和高山的石南丛里，风和浪花给人添命。在这里，不到二十小时的斋戒就叫他又恶心又阴沉。不过，也得忍。森普希尔从前对他说过：修院学院的一学期，加上神职生涯的头几年，其恶心不亚于十年苦役。他睁着眼认了这一笔。这是买卖的一部分。他决意走完它。况且，他如今的处境比从前任何时候都好。他不再孤单了。自伦敦那天起，塔拉克林博士像是巴望他作伴；而乔治是乐于珍视善意的。这位卡尔勒昂主教，恰恰是这位新晋司铎自知所需的那种人——一支善解人意的、次一等的智能手杖，诚实而坚韧如橡木。啊，但愿忠贞有凭！过了一会儿，乔治掏出他心爱的埃蒂安纳版忒奥克里托斯。得空的时候，他一直在领同伴入门希腊的音律；两人一同研读、剖析了第十二首牧歌。
-一个钟头后，主教提议去保罗礼拜堂祈祷。乔治随他去了。祷告是洗心剂——最好的：无论如何，它是一份永远该尽的功课。
-
-===Original===
-
-They looked for a clean four-feet-of-floor: kneeled side by side; and got into communication with the Unseen. George’s method was intellectual rather than formal. To him, with his keen and carefully cultivated sense of the ridiculous, the absurdity of a human individual composing complacent criticisms of Divine decrees, hashing up scriptural and liturgical tags with a proper and essentially sensuous pleasure in patchwork, seemed like gratuitous impertinence. “Dear Jesus, be not to me a Judge, but a Saviour,” was all the form of words which he used. It included everything, as far as he could see. He repeated it over and over again and again like a wonderful incantation; and anon it had its psychic effect. He became in direct communication with the Invisible Omniscient, to Whom all hearts are open, from Whom no secrets are hid. It was just his own method, compiled from bittersweet experience. In time, he began to finger his moonstone rosary, concentrating his meditation on the Mystery of the Annunciation: his mind strenuously went to work on that: his lips swiftly enunciated the prayers. After five decades he said *Salve Regina*: and examined his conscience. Was there any difference in him? He felt more clear: he felt that he had effected some kind of a difference. That was relief. But was it worth anything? Wasn’t it stained? Was he really strengthened by the exercise? For example, was he now filled and inflamed with pure Love? No. Was he any nearer to pure Love, fit to be thought of, even harshly, by pure Love? No. Well: he had done his best: it would come some day. God be merciful to us all poor sinners.
-He looked at the bishop, two weeks his junior in years, two centuries his senior in worth of every kind. The cheerful satisfied stolidity of that one, turning from his prayers and meeting George’s gaze with a homely smile, was something astounding. How different men are! Here was one envying the other his stolidity, and the other half afraid of the agility of the one. George realized that this bishop never had had embarrassments of any kind: nor could have. He saw the great gulf which is fixed between the simple and the complex.
-There was a stir at the door of the chapel. “I think perhaps we’d better be getting back,” said Dr. Talacryn.
-Two masters-of-ceremonies appeared in attendance upon Cardinal-Archdeacon Macca and Cardinal-Deacon Berstein.
-
-===Chinese===
-
-他们寻了一方干净的四英尺地面：并肩跪下；与不可见者接上了线。乔治的路数偏于心智而不拘形式。在他——凭着他那份精心培养的对荒谬的敏感——看来，一个人居然悠然自得地品评神旨、拿圣经和礼文的残句拼拼凑凑、并以一种本属感官的快感做针线活，这荒唐得近乎无端的僭越。“亲爱的耶稣，求祢别做我的审判者，做我的救主”——这是他唯一使用的祷文。在他看来，它包罗了一切。他一遍又一遍地诵它，像一道奇咒；不一会儿，它起了灵效。他与那无形的全知者直通了线——一切心向他敞开、无一隐秘能藏的那一位。这只是他自己的法子，从又苦又甜的经验里配出来的。过了一阵，他捻起月长石的念珠，把默想聚在圣母领报的奥迹上：他的心猛干这一桩：他的唇疾诵经文。五端之后他念《又圣母经》：省察良心。他身上起了变化吗？他觉得清亮了些：他觉得造成了某种不同。那是松快。可它值几分？它没有玷污吗？这番功课真坚固了他吗？比如说，他此刻被纯洁的爱充满、点燃了吗？没有。他离纯洁的爱近了一分、配得上——哪怕严苛地——被纯洁的爱想一想了吗？没有。那么：他尽力了：那一天总会来的。上帝怜悯我们这一切可怜的罪人。
-他看看主教——年岁小他两周，各种价值却高出他两个世纪。那一位祈祷完毕，带着家常的笑迎上乔治的目光，那份乐天知命的木然，真是叫人惊叹。人与人多不相同！这一个艳羡那一个的木然，那一个又惧怕这一个的敏捷。乔治明白了：这位主教从不曾有过任何一种尴尬：也不可能有。他看见了横在简单与复杂之间的那道鸿沟。
-礼拜堂门口起了一阵骚动。“我看咱们最好回去，”塔拉克林博士说。
-两位司仪随侍在总助祭红衣主教马卡和助祭级红衣主教伯恩斯坦身后进来了。
-
-===Original===
-
-As George and his companion approached them, they turned and retraced their steps. George wished them anywhere but there, impeding him when he ought to be running-off to the service of his diocesan. They completely blocked the path as they went before him with superb unconcern. “How stiff, how antipathetic the elder one looks!” he whispered with acerbity.
-“Sh‑h‑h!” the bishop sibilated.
-The door of the Xystine Chapel was open. Conclavists from all quarters hurried towards it. George and his friend found themselves impelled through the portals. Beyond the delicate marble screen, gleamed the six steady flamelets of the candles on the altar. The portentous figures in the Doom appeared to writhe. Inside the screen Macca and Berstein went; and paused; and faced the crowd which followed them.
-George was looking about him, vehemently alert. He had felt like this three times in his life before, at the exsequies of the Queen of England, at the incoronation of the King of England, at the foot of the first grave which had opened in his path through life. It was the feeling of the cognoscente who is permitted, during sixty seconds, to do his own pleasure in a treasure-chest filled to the brim with inestimable intagliate gems. It was the feeling of absolute acquisitiveness. Here was history in the making; and he was in the front rank of the spectators. There was no time to think of effects. This was a case of causes; and every detail must be seized and stored. Selection could come later: appreciation afterwards: but now he must collect. First, his glance flashed upward to the little square canopies: they all were in position. Then, to the occupants of the five and fifty thrones: they were sitting as still as the conscript-fathers sat in their curule chairs, turned-to and watching the crowd which oozed through the screen-gates. Unconsciously, George was urged further and further in. His demeanour was abstrusely unemotional: he continued violently absorbent of the spectacle. Presently, he whispered to the bishop, “What is it? What is happening?”
-“I think God has given us a Pope.”
-“Oh! Whom?”
-“Wait. We shall know in a minute.”
-The silence, the stillness, the dim light, where motionless forms of cardinals curved like the frozen crests of waves carven in white jade and old ivory on a sea of amethyst, were more than marvellous.
-
-===Chinese===
-
-乔治和同伴走近他们时，他们转身原路折回。乔治巴不得他们去任何地方，只别在这儿挡道——他本该跑去伺候他那位教区主教的。可他们带着十足的漠然走在前面，把路堵了个严实。“那位年长的看着多僵、多讨厌！”他刻薄地耳语。
-“嘘——”主教嘘他。
-西斯廷礼拜堂的门开着。四方的随员朝门口涌。乔治和朋友身不由己地被推进门里。精致的大理石屏风那边，祭台六支蜡烛的火苗静静地亮。《末日图》上那些可怖的人像仿佛在扭动。马卡和伯恩斯坦进了屏风内；停住；面对跟进的人群。
-乔治环顾四周，浑身警觉。他一生里有三次是这种感觉：英格兰女王的葬礼上，英格兰国王的加冕礼上，以及他人生路上第一座裂开的坟前。那是一种鉴藏家的感觉：获准六十秒钟，在一只满到边的、盛满无价凹雕宝石的宝箱里随心所欲。那是绝对的占有欲的感觉。历史正在此处制成；而他站在看客的最前排。没时间想效果。这一场要抓的是成因；每一个细节都必须攫取、储存。取舍可以后头再来：欣赏更在其后：此刻他只管收集。首先，他的目光扫向那些小小的方华盖：全都在位。再扫五十五张宝座上的就座者：他们端坐不动，一如古罗马的元老们端坐在象牙交椅上，侧身望着从屏风门里渗进来的人群。不知不觉间，乔治被越挤越进。他的神态深不可测地不动声色：他继续狂吞这出戏。过了一会儿，他低声问主教：“怎么了？出什么事了？”
-“我想，上帝给了我们一位教宗。”
-“哦！是谁？”
-“等着。一会儿就知道了。”
-那寂静，那纹丝不动，那昏暗的光——紫水晶的海面上，红衣主教们一动不动的人影弯出曲线，像白玉和老象牙雕成的冻结的浪峰——岂止是神奇。
-
-===Original===
-
-A voice came out of the gloom, an intense voice, reciting some formula.
-George did not take the Latin easily from an Italian tongue: he found himself translating, Reverend Lord, the Sacred College has elected thee to be the Successor of St. Peter. Wilt thou accept pontificality?
-“Reverend?” he thought. Why not “Most Eminent”? He instantly turned to the bishop, with another question on his tongue. The bishop was kneeling behind him. The crowd also was kneeling. Why in the world did not he kneel too? Why should he hesitate for a moment? He faced round once more, a single black figure with an alert weary white face, alone and erect in the splendour of violet. He glanced again at the canopies.
-It was on him, on him, that all eyes were. Why did he not kneel?
-Again the voice of the Cardinal-Archdeacon intoned, “Reverend Lord, the Sacred College has elected thee to be the Successor of St. Peter. Wilt thou accept pontificality?”
-There was no mistake. The awful tremendous question was addressed to him.
-A murmur from the bishop prompted him, “The response is *Volo*﻿—or *Nolo*.”
-The surging in his temples, the booming in his ears, miraculously ceased. He took one long slow breath: crossed right hand over left upon his breast: became like a piece of a pageant; and responded “I will.”
-Two hands clapped, and the canopies came down rustling and flapping. The Sacred College struggled to its feet, as God’s Vicegerent passed to the rear of the high altar.
-They offered Him three suits of pontifical white, large, medium, and small. The large was too large: the small, too small: but the medium would serve for the present. He began to undress, among the throng of assistants, with the noncurance of one accustomed to swim in Sandford Lasher. He forbade all help, refusing to be touched. When He had assumed the white hosen, cassock, sash, rochet, cape, and cap, the crimson shoes and stole, the great new gold Ring of The Fisherman, He went through His former pockets leaving nothing behind: tucked His handkerchief into His left sleeve; and asked for the Bishop of Caerleon. While masters-of-ceremonies and the Augustinian sacristan hurried to prepare altars for the episcopal consecration of the Pope, Dr. Talacryn was admitted to the Apostolic presence. He made obeisance: the moment was too enormous for words, but eyes spoke.
-“A glass of water,” then the Pontiff said.
-
-===Chinese===
-
-幽暗里传出一个声音，一个紧绷的声音，诵着某种套语。
-乔治听意大利口音的拉丁文吃力：他发现自己在一路心译：可敬的神长，枢机团已选立你为圣彼得的继承人。你愿接受教宗之职吗？
-“可敬的？”他想。怎么不是“至敬的”？他当即转向主教，舌头上顶着又一个问题。主教跪在他身后。人群也都跪着。他怎么偏偏还站着？他迟疑什么？他再度转过身去，一个孤零零的黑衣身影，一张警醒而疲惫的白脸，独自挺立在满堂的紫色华彩里。他又瞥了一眼那些华盖。
-所有的眼睛都盯在他，他，的身上。他怎么还不跪下？
-总助祭红衣主教的声音再次响起：“可敬的神长，枢机团已选立你为圣彼得的继承人。你愿接受教宗之职吗？”
-没有错。这个可怕而雷霆般的问题，是冲他来的。
-主教的一句低语提点了他：“答复是 *Volo*（我愿意）——或 *Nolo*（我不愿意）。”
-他太阳穴里的翻涌、耳中的轰鸣，奇迹般地停了。他缓缓长吸一口气：右手交叠左手按在胸前：化身为游行队列中的一景：答道“我愿意”。
-两掌一击，华盖窸窸窣窣、扑扑啦啦地放了下来。上帝的代理人走向高祭台后侧，神圣枢机团挣扎着起身。
-他们给祂奉上大、中、小三袭教宗的白衣。大则太大：小则太小：中的此刻将就。祂在成群的辅礼者中间更衣，那份坦然，像惯于泅渡桑福德深潭的人。祂谢绝一切搀扶，不许人碰。等祂穿上白袜、白袍、腰束、罗衣、披肩和小帽，穿上绯红的鞋和圣带，戴上崭新的渔夫金戒，祂把自己旧衣口袋翻检了一遍，一物不留：把手帕塞进左袖：然后要卡尔勒昂主教。司仪们和奥斯定会圣堂司务赶去为教宗的主教祝圣布置祭台之际，塔拉克林博士被召入宗座面前。他躬身行礼：这一刻太大，言语承不起，只有眼睛说话。
-“一杯水，”随后教宗说。
-
-===Original===
-
-“The fast, Holy Father﻿—”
-“Will not be broken. Remain always close at hand, please.” He felt as though the whole world suddenly had left Him. Not that He Himself had moved, or changed: but the world, the past, was entirely gone and blotted out: the future was obscure: the present was all strange. His unrelated idea was to steady Himself by this one link with the past. Water was brought. He dipped half His handkerchief: wrang it out: pressed it on His hot dry eyes.
-All through the long ceremony of consecration, He carried Himself with enigmatical equanimity. Though His eyes saw nothing but the matters of each moment, and though His bearing seemed to indicate an aloof indifference, yet, within, His sensibilities were at their tensest. Nothing escaped Him. And He was mobilizing His forces: planning His campaign. He was looking-down, He was surveying, the opening vista. Two or three moves on the apostolic chessboard He already could foresee.
-At the conferring of the episcopal ring, He drew-back His hand; and demanded an amethyst instead of the proffered emerald. The ceremony halted till the canonical stone came. Cardinals noted the first manifestation of pontifical will, with much concern, and with some annoyance. Ragna muttered of ignoble upstarts: Vivole, of boyish arrogance: Berstein, of beggars on horseback. “He, who is born of a hen, always scratches the ground,” asserted the Benedictine Cacciatore: and “He, who was a frog, is now a king,” Labeur quoted from the *Satyricon* of Petronius Arbiter.
-They brought Him before the altar; and set Him in a crimson-velvet chair, asking what pontifical name He would choose.
-“Hadrian the Seventh:” the response came unhesitatingly, undemonstratively.
-“Your Holiness would perhaps prefer to be called Leo, or Pius, or Gregory, as is the modern manner?” the Cardinal-Dean inquired with imperious suavity.
-“The previous English pontiff was Hadrian the Fourth: the present English pontiff is Hadrian the Seventh. It pleases Us; and so, by Our Own impulse, We command.”
-Then there was no more to be said. The election of Hadrian the Seventh was proclaimed in the Conclave. They came to the ceremony of adoration. One by one, Their Eminencies kissed the Supreme Pontiff’s foot and hand and cheek. Contact with senile humanity made His juvenile soul shudder. All the time he was saying in His mind “Not unto Us, O Lord, not unto Us.﻿ ﻿…”
-
-===Chinese===
-
-“斋戒，圣父——”
-“不会破的。请始终随侍在侧。”祂觉得整个世界骤然撇下了祂。不是祂自己动了、变了：而是世界，过去，整个没了、抹掉了：未来一片晦暗：现在全是陌生。祂唯一未断的念头，是借这一点过去的旧链稳住自己。水端来了。祂把半条手帕浸湿：拧出：敷在滚烫干燥的眼睛上。
-整个漫长的祝圣礼仪中，祂带着谜一样的镇定自持。祂的眼睛只看每一刻当下的事务，祂的仪态仿佛透着一种超然的淡漠，可内里，祂的感官绷到了极处。什么也逃不过祂。而祂在调集兵力：筹划战役。祂在俯瞰，在勘察，那展开的前景。宗座棋盘上往后的两三着，祂已能预见。
-授主教戒指时，祂缩回手；不要呈上的祖母绿，要一枚紫晶。仪式停摆，直等合乎教规的宝石送到。红衣主教们记下了教宗意志的第一次显扬，忧心忡忡，又颇为恼火。拉尼亚咕哝着“下贱的暴发户”：维沃莱说“孩子气的倨傲”：伯恩斯坦说“叫花子骑上马”。“母鸡生的，总要刨地，”本笃会士卡恰托雷断言：“原是青蛙的，如今成了王，”拉伯尔则从佩特罗尼乌斯的《萨蒂里孔》里引来一句。
-他们把祂领到祭台前；让祂坐进一张绯红天鹅绒的椅子，请问祂择何教宗名号。
-“哈德良第七：”答复脱口而出，不动声色。
-“圣下莫非更愿称利奥、庇护或格列高利，从今人之时尚？”团长红衣主教威而婉地问。
-“先前那一位英格兰教宗是哈德良第四：如今这位英格兰教宗是哈德良第七。吾等乐见于此；故此，凭吾等自己的意愿，吾等钦定。”
-那便再无多话。哈德良第七的当选在秘密会议中宣布了。接着行钦崇礼。诸位主教大人挨个亲吻至高教宗的脚、手和面颊。与老迈的人身相触，叫他年轻的心里一阵阵发寒。祂的心里一直念着“主啊，荣耀不要归与我们，不要归与我们。……”
-
-===Original===
-
-Yet that seemed such a silly inadequate thing to say. It was not humility, it was physical loathing which nauseated Him all secretly. Some had the breaths of bustards, and all but one were hot. He would have liked to tear off His Own cheek with clawed tongs. By a peculiar mental gymnastic, He vaulted to the verse, “Who sweeps an house as in Thy Sight makes that and th’ action fine.” He clutched the thought and clung to it. “Greatest and Best, or by what other Name Thou wishest to be called, I am only Thy means. This horrible osculation is no more than a chance for them to benefit themselves by honouring Thee through me. Let them. I will be the means﻿—Thy means to all men. Ouf! How it hurts!” His external serenity was unflinchingly feline. He just tolerated attention. The arrows of cardinalitial eyes impinged upon Him; and glanced off the ice of His mail. He withdrew His sensibilities from the surface; and concentrated them in the inmost recesses of his soul, foreseeing, forescheming. “One step’s enough for me” was another tag, which became detached from the bundles of His memory to float in the ocean of His counsels. He made sure of the one step: fearlessly strode and stood; and prepared for the next. He never looked behind. The amethyst, the pontifical name, and now﻿—? Yes! “Begin as you mean to go on,” He advised Himself.
-When the huge princes of the church bourgeoned in ermine and vermilion, Hadrian, mitred and coped in silver and gold, followed Macca who bore the triple cross. Tumultuous sumptuous splendour proceeded through the Conclave into the gallery of benediction over the porch of St. Peter’s. Masons were removing brickwork from a blocked window leading to a balcony on the right hand, halfway down the long gallery. The Supreme Pontiff beckoned Orezzo.
-“Lord Cardinal, this balcony looks-into the church?”
-“Into the church, Holiness.”
-“Which window looks-out over the City?”
-“The window on the left.”
-“Let the window on the left be opened.”
-The Sacred College swung together as to a scrum.
-Pressure never had influenced George Arthur Rose. He used to say that you might squash him to death, if you could: but you never should make him do what you were too lazy, or too proud, or too silly, to persuade him to do.
-
-===Chinese===
-
-可这话显得那么傻、那么不顶事。那不是谦卑，是生理上的憎恶在暗暗叫他作呕。有的口气像波鸨，除一人外个个热烘烘的。他真想用带钩的火钳把自己的脸颊撕下来。凭着一手奇特的心智体操，他一跃跳上那节诗：“谁在祢眼中打扫屋子，这举动连同做的人就都洁净了。”他抓住这个念头，牢牢攀住。“至大至善者，或祢愿意受称的任何名字，我只是祢的器皿。这可怕的亲吻，不过是个机会，让他们借尊崇祢——通过我——利益他们自己。随他们去。我愿做器皿——祢对众人的器皿。唉！多疼啊！”他外在的安详纹丝不动，猫一样。他只是勉强受着众人的注目。主教级的眼睛之箭纷纷钉来；又从他盔甲的冰面上滑落。他把感受力从表皮撤回；聚进灵魂最深的密室，预见着，预谋着。“一步于我足矣”是另一句套话，从记忆的捆束里脱出，浮在他谋略的洋面上。他站稳这一步：无畏地跨出、立定；再备下一步。他从不回头看。紫晶，教宗名号，如今——？对！“起手什么样，就一路什么样下去”，他这样忠告自己。
-当教会里那些庞大的亲王们裹着貂皮与朱红盛放出来时，哈德良戴着金银织就的主教冠、披着金银的斗篷，跟在捧三重十字的马卡身后。喧腾华贵的排场穿过秘密会议，走上圣彼得门廊上的降福廊厅。石匠们正在拆一扇砌死的窗——通向长廊中段右手一座阳台的那扇。至高教宗招了招奥雷佐。
-“主教大人，这座阳台望进教堂里面？”
-“望进教堂，圣父。”
-“哪扇窗望得见城外？”
-“左手那扇。”
-“把左手那扇窗打开。”
-神圣枢机团像争球似的一齐挤拢来。
-
-===Original===
-
-He would wait a century for his own way; and, unless you actually and literally had removed him from the face of the earth by the usual methods of assassination, you would find him still implacably persistent at the end of the said century. He had learned the trick from Flavio: observing that, if he would not open the door when the cat mewed to go out, the creature remained in the room, but would not come and sit on his friend’s neck, nor agree to anything except the opening of the door. And Hadrian the Seventh was quite prepared to be hustled and hullabaloed-at, as Leo the Thirteenth had been hullabaloed at and hustled in 1878: but no earthly power should extort Apostolic Benediction from His hand and lips, except at a place and a time of His Own choosing. They might push this Pope on to the inner balcony; and they might lead a horse to the water: but not even the College of Cardinals arrayed in all its glory could make the one drink, the other bless.
-“Holiness, that window was bricked-up in 1870; and has not been opened since.”
-“Let it now be opened.”
-Ragna snarled and burst out of the phalanx. There was a tinge of truculence about him. “Holiness, Pope Leo wished to have had it opened on the day of His Own election; but it was impossible. Impossible! Capisce? The rust of the stanchions, the solidity of the cement﻿—”
-“All that We know. The gentleness of Pope Leo was persuaded. We are not gentle; and We are not to be persuaded by violence.”
-Orezzo, though secretly inchanted that anyone should act differently to his one antipathy, Pope Leo, was rather shocked at the notion of blessing the City and the World while (what he held to be) the Piedmontese Usurper was occupying Peter’s so-called Patrimony and Intangible Rome. It is an ingrained idea with his school that peoples should excruciate for the petty spites of potentates. But he tried urbanity. “Holy Father have pity upon us; and deliver us as soon as possible from the miseries which afflict us in this Conclave. Deign blessings to the faithful in the church today; and we will see what can be done about the other affair tomorrow.”
-Hadrian looked a little amused. The Bishop of Caerleon thought that he never had seen more cruelly dispassionate inflexibility. At a sign from the Pope, the master-mason came forward and fell on his knees. Hadrian stooped.
-“Son, open that window.”
-
-===Chinese===
-
-压服从来左右不了乔治·阿瑟·罗斯。他常说：你尽可以把我压死，只要你压得死；可你永远别想叫我去做那些你懒得劝、懒得求、或者蠢得不会劝的事。他能为自己的道等上一百年；而且，除非你当真用寻常的暗杀手段把他从地面上除掉，你会发觉，一百年后他依然寸步不让。这一手他是跟弗拉维奥学的：他注意到，猫要出去而喵喵叫时，他若不去开门，那猫就待在屋里，却不肯过来卧在他朋友的脖子上，也不肯答应任何事，只答应开门。哈德良七世全准备好吃1878年利奥十三世吃过的那一套推搡与聒噪；但世上没有任何权力能逼祂的手和唇行宗座降福，除非在祂亲自择定的地点与时刻。他们尽可以把这位教宗推上里面的阳台；他们尽可以把马牵到水边：可就算枢机团全体披挂上阵，也没法叫这匹马喝水、叫那位降福。
-“圣父，那扇窗1870年就砌死了；此后再没开过。”
-“现在把它打开。”
-拉尼亚低吼一声，冲出人阵。他带着一股横劲。“圣父，教宗利奥当年也想在当选那天开它；可是办不到。办不到！Capisce（懂吗）？支柱锈死，水泥结实——”
-“这些我们都知道。教宗利奥性子温和，被劝住了。我们并不温和；我们也不会被暴力劝住。”
-奥雷佐虽然暗暗开心——总算有人对他独一的死对头教宗利奥另眼行事——可一想到在（他认定的）皮埃蒙特篡夺者占据着彼得的所谓世袭产和无形罗马之时降福城市与世界，就颇为骇然。他那一派有一个根深蒂固的信条：庶民应当为君王的闲气受苦。但他试着婉转。“圣父可怜我们；尽快救我们脱离这场秘密会议的苦难。今天屈尊降福堂内的信友；另一件事明天再从长计议。”
-哈德良显得有点被逗乐了。卡尔勒昂主教觉得他从没见过比这更冷酷的坚定的冷酷。教宗一示意，工头石匠上前来，双膝跪倒。哈德良俯身。
-“孩子，打开那扇窗。”
-
-===Original===
-
-Through and through vermilion billows the masons dived and thrust across the breadth of the gallery, conveying ladders, crowbars, hammers. Conclavial porters threw down rolls of carpet which they were about to spread, and sat upon them. Berstein squawked and expectorated. Hadrian winced: and marked the man. At the clang of hammers, masonry began to fall: a white dust hovered in the air: the vermilion college swept away with the white Pope. Some went to the end of the gallery, where loud voices became protestant: midway, the Germans halted with most of the Italians: they conversed more moderately. A few paces beyond the range of operations, the Pope remained quite still: by His side, He detained Macca with His cross: behind Him, congregated the Bishop of Caerleon and the nine Cardinal-Compromissaries.
-In a break of the clang of the hammers, Hadrian intoned “Kyrie eleēson.” Mundo gave prompt response. The assemblage at first failed to catch the idea: but, by degrees, voice acceded to voice; and the “Litanies of the Saints” magniloquently reverberated through the gallery.
-Outside, in the Square of St. Peter’s, only a few hundreds of people were collected. Interest in the proceedings of the Conclave was nearly dead; and several special correspondents were beginning to think seriously of the superior excitements of a murder-trial at New Bailey. But many old-fashioned Romans wished to be able to tell their grandchildren that they themselves had been in the square when the Pope was proclaimed in the church; and, again, on the morning of St. George’s Day, no smoke had been vomited from the Xystine chimney. The affair was very mysterious! What combinations behind those white walls!
-Inside the basilica, there were thousands of expectant people, officials of the Vatican, cardinalitial familiars, prelates, penitentiaries, beneficiaries, who had not been immured in the Conclave. Also there were lords and ladies of eminent quality belonging to the Black (or clerical) Party, who had been admitted with meticulous secrecy (in broad daylight and in face of all Rome) by a privy door. Every day for weeks, they had come and waited, hoping to be among the first to salute the Pope. To go to St.
-
-===Chinese===
-
-石匠们一头扎进朱红的浪涛，扛着梯子、撬棍、铁锤，横贯廊厅推搡开路。会议杂役扔下正要铺的地毯卷，坐了上去。伯恩斯坦尖叫一声，啐了一口。哈德良一缩：记下了这个人。铁锤叮当，砖石开始坠落：白尘浮在空气里：朱红的枢机团裹着白袍的教宗一扫而去。有的走到廊厅尽头，那里人声变成了抗议：中段，德国人同大多数意大利人停住：他们谈得还算克制。离工地几步远，教宗一动不动地站着：身边，祂留下捧十字的马卡：身后，聚着卡尔勒昂主教和九位全权红衣主教。
-在铁锤声的一个间歇，哈德良启诵“Kyrie eleēson”（上主求祢垂怜）。芒多应声接腔。众人起初没领会，可渐渐地，一声接一声，“诸圣连祷”的宏音在廊厅里回荡起来。
-外面，圣彼得广场上只聚了几百人。对秘密会议进程的兴趣几乎死绝；几位特派记者已开始认真考虑新贝利一桩凶杀案的庭审更要刺激些。可许多老派罗马人盼着将来能对孙辈说，教宗在教堂里宣布时，本人正在广场上；况且，圣乔治节的早晨，西斯廷的烟囱没有吐烟。事情玄得很！那些白墙后头是怎样的交易！
-大殿里面，几千人翘首以待：梵蒂冈的职员、主教级的亲随、高级神长、赎罪司铎、受益人——未被封进会议的都在。还有黑党（即教权党）的显贵男女，经由一道暗门被极其秘密地（光天化日、当着全罗马）放了进来。一连几个星期，他们天天来等，盼着跻身最先向教宗致意的人之列。饭前晨诣、饭前晚诣圣彼得，已成了这样一个上流社会的时兴——一个自家消遣既少且无谓、奎里纳莱与白党社交又是禁果的上流社会。
-
-===Original===
-
-Peter’s in the morning before dinner, and in the evening before supper, had become the mode in a society which has few and futile dissipations of its own and to which the comity of the Quirinale and White Society is forbidden fruit. Some, who were near the great doorway, thought they heard faint tappings in the gallery overhead. Rumour protruded her tongue: certainly there were tappings, more ponderous, more insistent. Certainly the balcony was being opened. Then the crashing ceased. In the hush, surmises were born; and stifled: or nurtured. A loose Benedictine with a face of a flesher, who was leaning against one of the great piers, suddenly asseverated that the tapping had begun again: but in another place﻿—further away, he said. An honorary decurial chamberlain-of-the-cloak-and-sword sniffed long-nosedly, picking a vandyke beardlet; and stuttered, “They’re n‑n‑never o‑opening the outer b‑b‑b‑b‑b‑b‑b‑b‑balcony.” That notion resembled the spark between negative and positive poles. It vibrated and glittered; and fell upon a heap of human combustibles.
-“Then what are we waiting here for?” shouted Prince Clenalotti; and he made a dash at the door by which he had entered. Naturally he led a stampede.
-The crowd in the Square stood obliquely to the church, with all its eyes directed to the Vatican: when, round from Via della Sagrestia poured a stream of half-wild creatures, shooting instant glances at the vacant balcony, and bringing amazing news. The two crowds flew together, thronging the wide stone steps and the open space beneath. The military rigesced to attention. The special correspondents (as one man) made for the obelisk in the centre, or the basins of the fountains, and set up portable pairs of steps. And, of course, motorcars and cabs, and Caio and Tizio and also Sempronio, not to mention Maria and Elena and Yolanda and also Margherita, began to issue from every Borgo avenue.
-There was nothing to be seen, except the empty balcony over the porch. It was neither canopied nor decorated: but someone said that there was movement behind the window. That was concisely true. More. The window itself was moving. The sun-flashed panes of glass turned dull, as it swung on its hinges, inward. The Italian army presented arms. Rome kneeled on the stones.
-
-===Chinese===
-
-靠近大门的一些人，觉得听见了头顶廊厅里隐约的敲击。流言吐出舌头：确实在敲，更沉、更急。确实在开阳台。敲击随即停了。寂静里，猜想纷纷出胎：或被掐死，或被养大。一个脸像屠户的散漫本笃会士倚着大柱，忽然咬定敲击又开始了：可换了个地方——他说，更远了。一位名誉十人组的佩剑披风侍从长鼻子一哼，捻着范戴克式小胡，结巴道：“他们、他们绝不会开外、外、外、外、外、外、外、外阳台。”这个念头像正负两极间的电花。它颤着，闪着；落在一堆人形的干柴上。
-“那我们还在这儿等什么？”克莱纳洛蒂亲王喊道；朝他进来时那扇门直冲过去。他自然带出一场奔逃。
-广场上的人群斜对着教堂站着，所有的眼睛都盯着梵蒂冈：这时，从萨格雷斯蒂亚街那头涌出一股半疯的人流，朝空荡的阳台飞快张一眼，带来惊人的消息。两股人潮合流，挤满宽阔的石阶和阶下的空场。军队立正。特派记者们（齐刷刷）奔向中央的方尖碑或喷泉的水盘，支起便携的双梯。当然，汽车与马车，凯奥、蒂齐奥，还有塞姆普罗尼奥，更不必说玛丽亚、埃莱娜、约兰达，还有玛尔盖丽塔，开始从每一条博尔戈的街口涌出。
-什么也看不见，只有门廊上空空的阳台。没有华盖，没有装点：可有人说，窗后有动静。这话千真万确。还有下文。窗子本身在动。阳光闪亮的玻璃黯下去，窗扇朝里旋开。意大利军队举枪敬礼。罗马跪在了石头上。
-
-===Original===
-
-The special correspondents ascended their pairs of steps: directed phonographic and kinematographic machines: pressed buttons and revolved wheels.
-A tiny figure splashed a web of cloth-of-gold over the balcony; and a tiny ermine and vermilion figure ascended, placing a tiny triple cross. Came in a stentorian megaphonic roar a proclamation by the Cardinal-Archdeacon,
-“I announce to you great joy. We have for a Pope the Lord George of the Roses of England, Who has imposed upon Himself the name of Hadrian the Seventh.”
-He gave place to another tiny figure, silver and gold, irradiant in the sun. A clear thin thread of a voice sang, “Our help is in the Name of the Lord.”
-Phonographs recorded the sonorous response, “Who hath made heaven and earth.”
-Hadrian the Seventh raised His hand and sang again, “May Almighty God, ✠﻿✠﻿✠ Father, ✠﻿✠﻿✠ Son, ✠﻿✠﻿✠ and Holy Ghost, bless you.”
-It was the Apostolic Benediction of the City and the World.
-
-===Chinese===
-
-特派记者们登上双梯：对准录音机和电影机：按下按钮，摇起手轮。
-一个小小的身影把一幅金锦的网披上阳台栏；一个小小的貂皮与朱红的身影登上栏来，安放一座小小的三重十字。总助祭红衣主教用扩音喇叭放声宣告：
-“我向你们宣告大喜的信息。我们的教宗，是英格兰的玫瑰之主乔治，祂给自己取名哈德良第七。”
-他让位给另一个小小的身影，银金两色，在太阳里生辉。一线清细的嗓音唱道：“我们的帮助在主之名。”
-留声机录下洪亮的应唱：“祂创造了天与地。”
-哈德良七世举起手，再唱：“愿全能的天主，✠✠✠圣父，✠✠✠圣子，✠✠✠及圣神，降福你们。”
-这就是赐予城市与世界的宗座降福。
-
-## IV / 四
-===Original===
-
-Now things went briskly. There was a brain which schemed and a will to be obeyed. The hands began to realize that they would have to act manually. Dear deliberate Rome simply gasped at a Pontiff Who said “Tomorrow” and meant it. The Sacred College found that it had no option. Naturally it looked as black as night. But the Cardinal-Archdeacon could not refuse point-blank to crown; and, when Hadrian announced that His incoronation would take place in the morning on the steps of St. Peter’s, futile effort suggested difficulty preventing possibility. That was the only course open to the opposition. Three cardinals in turn alleged that there would not be time to give notice of the ceremony, to arrange the church, to issue tickets of admission. Hadrian swept these ideas aside, as rubbish. Another courted catastrophe saying that there was no time to summon the proper officials. He heard that there were sixteen hours in which to summon those who actually were indispensable. A fifth said that, owing to the antichristian tendencies of the times, no representatives of the King of France, of the Holy Roman Emperor, of the First Conservator of the Roman people, were forthcoming; and he politely inquired how the quadruplex lavation could be performed in their absence? The Pope responded that He was capable of washing His hands four times without any assistance, in the absence of legitimate assistants: but the General of the Church was not to seek: the modern Syndic of Rome was the equivalent of the ancient First Conservator: the Austrian Ambassador could represent the Empire: while, as for wretched kingless unkingly France﻿—let someone instantly go out into the streets of Rome and catch the first Christian Frenchman there encountered. Anyhow, the quadruplex lavation was accidental. The essential was that the Supreme Pontiff should sing a pontifical mass at the high altar of St. Peter’s, and should receive the triple crown. These things would be done at eight o’clock on the following morning. All the doors of the basilica were to be fixed open at midnight; and so remain. No official notice need be published. And that was all. Then the Pope shut-up Himself in His predecessor’s gorgeous rooms, inspecting them till they gave him a pain in His eyes.
-
-===Chinese===
-
-于是诸事雷厉风行起来。有了一个出谋划策的头脑，和一个必须服从的意志。众手这才醒悟：它们得当真动手了。亲爱的慢性子罗马，被一位说“明天”就算数的教宗惊得直喘。神圣枢机团发觉自己没了退路。自然，它黑得像夜。可总助祭红衣主教无法断然拒绝加冕；而哈德良宣布祂的加冕礼明晨在圣彼得台阶上举行时，反对派只剩“费劲设阻以蔽可能”这一条徒劳的路了。三位红衣主教先后声言：来不及通知典礼、布置教堂、印发入场券。哈德良把这些主意像垃圾一样扫开。又一位自招祸事，说来不及召集合乎规程的官员。祂答说：召集不可或缺之人，现有十六个钟头。第五位说，时世背教，法兰西国王、神圣罗马皇帝、罗马人民首席执政官皆无代表到场；进而客气地请问：四重盥手礼缺了他们怎么行？教宗答：缺了正任辅礼者，祂完全能自己把手洗上四遍，不劳旁人：教会的将军却不难寻：现代的罗马执政官即古时的首席执政官：奥地利大使可代表帝国：至于那可怜的无王无王相的法兰西——派人即刻上罗马街头，捉住碰见的头一个信基督的法国人就是。总之，四重盥手是可省的枝节。要紧的是：至高教宗当在圣彼得高祭台唱一台教宗弥撒，并受三重冠。这些事定于明晨八点举行。大殿所有门户午夜起一律敞开；不再关闭。无需发布公告。就这样。随后教宗把自己关进前任那几间金碧辉煌的屋子里，看着看着，看得眼睛发疼。
-
-===Original===
-
-Luckily He had secured his pouch-full of tobacco and a book of cigarette-papers: He smoked, and thought, looking out of the windows over Rome.
-After sunset, He ate some cutlets and a salad: placed two chairs face to face near the right-hand window; and sent for the Bishop of Caerleon and a large jug of milk. His interior arrangements were as disreputably healthy as those of a schoolboy.
-Dr. Talacryn came, and observed the forms. Hadrian sent him to clear the antechambers and to close the doors. He returned and remained standing. The Pope was sitting in one of the splendidly uncomfortable red chairs.
-“We have sent for Your Lordship because We have occasion for your special services.”
-“I am at all times very ready and willing to serve Your Holiness.”
-Hadrian was attracted to this bishop. Lots of his acts He loathed: but He liked the man, and believed him honest. The bishop was attracted to the Pope. He liked Him: but he could not understand Him, and was a little frightened of Him: but still﻿—it was as well to know all that could be known and that might be useful.
-“We placed this chair for Your Lordship,” said Hadrian.
-Dr. Talacryn was astonished: but not more than much. His trained placid nature stood him in good stead at a mark of favour which would have abashed many, and rendered others presumptuous.
-“I thank Your Holiness,” he simply said. It appeared that the ship was cleared for action.
-The Pope continued in His usual concise monotone. He spoke in the key of E♭ minor, very quickly indeed, slurring the letter *r*, clipping some words and every final *g*, enunciating others with emphasis, in a manner curiously suggestive of fur and india-rubber and talons. As for His matter, He seemed to be arguing with Himself by the way in which He arrayed His ideas, disclosing His process of thought.
-“We have very much to do, and We are confronted by the physical impossibility of carrying out Our schemes. We find Ourself surprisingly placed at the head of affairs. We believe that We should not have been placed there unless the service, which We are able to do, had been deemed desirable. Therefore We feel bound to act. But, though We know (or shall know) what to do, yet We cannot do it with this one pair of hands. We must have assistants with whom we can be intimate, and who themselves can be sympathetic. First of all, We wish to have Your Lordship.”
-
-===Chinese===
-
-幸亏祂早已把那一荷包烟丝和一本卷烟纸抓到了手：祂一边抽烟，一边望着窗外罗马的灯火想事。
-日落后，祂吃了几片肉排和一份色拉：在右手窗边对摆了两把椅子；着人去请卡尔勒昂主教，外带一大壶牛奶。祂的内部运转，健康得像学堂里的小子一样不成体统。
-塔拉克林博士来了，行礼如仪。哈德良打发他去清空前厅、关好门户。他回来侍立。教宗坐在一把华贵而不舒服的红椅子里。
-“我们召请主教阁下，因为吾等有用得着阁下专长之处。”
-“我随时乐意为圣下效劳。”
-哈德良被这位主教吸引。他的许多行径祂厌恶：但祂喜欢这个人，相信他诚实。主教也被教宗吸引。他喜欢祂：可他看不透祂，还有点怕祂：不过——多知道一点能知道的、兴许有用的，总归是好的。
-“这把椅子是吾等为阁下设的，”哈德良说。
-塔拉克林博士吃了一惊：但不至于大惊。他素有的静定功夫，替他接下了这许多别人会受宠若惊、另一些人会忘乎所以的恩宠。
-“谢圣下，”他简单地说。看来，这条船已清舱待战。
-教宗继续用祂惯常的简促单调讲话。祂的嗓音是降E小调的调门，确实说得飞快，把字母*r*含糊带过，有的词掐头，一切词尾的*g*尽数砍去，另一些字又咬得极重，那味道古怪地叫人想起毛皮、橡皮和利爪。至于内容，祂陈列念头的架势，像在同自己辩论，把祂的思路摊给人看。
-“我们要做的事极多，而吾等面对着无法亲力亲为的物理不可能。吾等发觉自己出人意料地身居万事之首。吾等相信，若非吾等所能效的劳被认为可欲，吾等不会被安放在此。因此吾等觉得责无旁贷。可是，纵然吾等知道（或将知道）该做什么，仅凭这一双手也做不成。吾等必须有能与吾等贴心、而他们彼此又能同声同气的助手。头一个，吾等想要阁下。”
-
-===Original===
-
-The bishop was quite honest enough to get a little rosier with pleasure.
-“Very pleased, whatever,” he said.
-“Next, We need information. Do you know the circumstances which led to Our election?”
-“In the main they are known to me, Holiness. Indeed, I may say that they are generally known﻿—except to the Supreme Pontiff Himself,” the bishop added, with an episcopally roguish smile.
-Hadrian enjoyed the point. “Please bear this dogma carefully and continually in mind:﻿—the Pope well-informed is wiser than the Pope ill-informed. Remember also that Hadrian at all times desires to know everything. At present He wishes to know what you know about His election. Briefly: the details can be given later.”
-“Briefly, the Conclave found no Pope by the ordinary means; and committed the task to certain Cardinal-Compromissaries. These chose Your Holiness.”
-“But why?”
-“Cardinal Courtleigh﻿—”
-“Was he a Compromissary? How many were there?”
-“He was one of nine. The others were﻿—”
-“Never mind their names for the moment. Now We take it that these nine cardinals are well-disposed toward Us?”
-“Most assuredly, Holy Father.”
-“Good! Nine! The names please?”
-“Courtleigh, Grace﻿—”
-“Archbishop of Baltimore. Yes?”
-“Saviolli﻿—”
-“What is he? He formerly was nuncio or something in America, was he not? Please give the status of each.”
-“He was Archbishop of Lepanto and Pontifical Ablegate to the United States of America. Now he is one of the curia. Then came della Volta, formerly Majordomo, also of the curia: he, by the by, is Your Holiness’s Double, according to Cardinal Courtfield.”
-“How delicious!” Hadrian vivaciously put in.
-“Mundo, who led the Compromissaries, is Patriarch of Lisbon. Nefski is Archbishop of Prague, poor fellow﻿—”
-“Why ‘poor fellow’?”
-“Oh he was nearly killed by the anarchists.﻿—Well then, Ferraio is Archbishop of Milan: Gentilotto is Prefect-General of the Society for the Propagation of the Faith, and Fiamma is Archbishop of Bologna. The two last were candidates at first, but gave it up by consenting to become Compromissaries.”
-“These, you say, are well-disposed to Us?”
-“Yes, Holy Father.”
-“A Celt: an American: a Portugal: five Italians: and a Pole.”
-“No, a Bohemian, Holiness.”
-“Oh?” Hadrian directed the bishop to a writing-table. “Now, whether this be in accordance with regulations or not, We neither know nor care.
-
-===Chinese===
-
-主教为人够诚实，闻言泛起一点得意的红。
-“乐意之至，别的且不说，”他说。
-“其次，吾等需要情报。阁下知道吾等当选的原委吗？”
-“大略我知道，圣下。说实在的，这些原委已是尽人皆知——只除了至高教宗本人，”主教补上一句，带着主教式的促狭笑。
-哈德良赏识这个俏皮。“请把这条教义审审牢记、时时牢记：——教宗消息灵通，胜过教宗消息闭塞。还请记住：哈德良无时不欲知晓一切。此刻祂想知道阁下所知的祂当选始末。拣要紧的说：细节日后再详。”
-“拣要紧的说：秘密会议循常法选不出教宗；便把差事托付给了几位全权红衣主教。他们选出了圣下。”
-“可为什么？”
-“考特利红衣主教——”
-“他是全权代表？一共几位？”
-“九位之一。其余是——”
-“名字暂且不忙。那么吾等可以认定，这九位红衣主教对吾等怀有好意？”
-“万分确实，圣父。”
-“好！九位！请道名姓？”
-“考特利、格雷斯——”
-“巴尔的摩总主教。嗯。”
-“萨维奥利——”
-“他是做什么的？从前在美国当过教廷大使之类，是不是？请把各人的职位说来。”
-“他原是勒班陀总主教、驻美利坚合众国教廷特使。如今属教廷院内。其次是德拉沃尔塔，原任大总管，如今也属院内：顺带说一句，照考特菲尔德红衣主教的说法，他是圣下的‘分身’。”
-“妙极了！”哈德良活泼泼地插了一句。
-“芒多，全权代表们的领头人，是里斯本宗主教。涅夫斯基是布拉格总主教，可怜的人——”
-“为什么‘可怜的人’？”
-“哦，他险些叫无政府主义者杀了。——再说，费拉约是米兰总主教：真蒂洛托是传信部总长，菲亚马是博洛尼亚总主教。后两位起初是候选人，因允诺出任全权代表而退出了。”
-“这些人，你说，都对吾等怀有好意？”
-“是的，圣父。”
-“一位凯尔特人：一位美国人：一位葡萄牙人：五位意大利人：还有一位波兰人。”
-“不，是波希米亚人，圣下。”
-“哦？”哈德良指点主教到写字台前。“那么，这是否合乎规章，吾等既不知道，也不在意。
-
-===Original===
-
-Please write”﻿—He sipped a glass of milk; and began to dictate﻿—“ ‘Hadrian VII﻿—Bishop﻿—Servant of the servants of God﻿—wills that you immediately shall come﻿—to Him﻿—in the Vatican Palace﻿—at Rome. Nothing﻿—except the gravest physical inability﻿—or your duty to your family﻿—if such there be﻿—is to impede you. All Catholics﻿—are to afford you﻿—the comfort﻿—conveyance﻿—and assistance﻿—of which you may stand in need.’ Please sign it with your own name and make five copies of it.”
-The bishop, sighing for his typewriter, diligently wrote in an angular oblique almost illegible hand. Electric lights sprang up in the City. The Pope lighted candles, closed the curtains, and rolled a cigarette. Then He came and sat by the table, looking at the manuscripts﻿—considering the huge ring on His Own index-finger. Smiling to Himself, He took a taper and a stick of sealing-wax; and produced the Little-Peter-in-a-Boat at the foot of the six sheets.
-“Address them,” He continued, “to the Reverend George Semphill, St. Gowff’s, North Britain:﻿—Reverend James Sterling, Oakheath, Stafford:﻿—Reverend George Leighton, Shorham, Sussex:﻿—Reverend Gerald Whitehead, Wilton, Warwick:﻿—Reverend Robert Carvale, Duntellin, Ayrshire:﻿—and﻿—yes, do you know that eighteen years ago he had the most exquisitely beautiful face and the most exquisitely beautiful soul and the most exquisitely horrible voice of any boy in the college﻿—address the sixth to Percy Van Kristen, 2023 Madison Avenue, New York.”
-While Dr. Talacryn was closing the envelopes, the Pope Himself wrote on a sheet of paper which, also, He sealed:
-
-> Hadrianus P.M. VII dilectissimo filio Francisco Talacryni Caerleonis Episcopo.
-> Te in cardinalem Designamus et Approbamus: quod tamen sub silentio tenebis donec tempus idoneum aderit.
-> Datum Romae. Sub annulo Piscatoris. Anno pontificatus Nostri I, AD VIIII Kal. Mai.
-
-===Chinese===
-
-请写”——祂呷了一口牛奶；开始口授——“‘哈德良七世——主教——天主众仆之仆——意愿尔等即刻前来——到祂那里去——在罗马——梵蒂冈宫。除最严重的身体不能——或对家庭的责任——倘有此责——外，不得有任何阻碍。全体天主教徒——均应向你提供——你所需的——慰藉——运载——与协助。’请以你自己的名义签署，缮五份。”
-主教叹念着他的打字机，勤奋地用一手棱角歪斜、几不可辨的字写下。城里华灯次第亮起。教宗点起蜡烛，拉上帷幔，卷了一支烟。随后祂走回桌边坐下，看着那几页手稿——端详着自己食指上那枚硕大的戒指。祂对自己笑了笑，取过烛芯和一支封蜡；在六张纸的末端盖出“小彼得乘舟”的渔人印。
-“请寄往，”祂接着说，“北不列颠圣高夫堂可敬的乔治·森普希尔：斯坦福郡奥克希思可敬的詹姆斯·斯特林：苏塞克斯郡肖勒姆可敬的乔治·莱顿：沃里克郡威尔顿可敬的杰拉尔德·怀特黑德：艾尔郡邓特林可敬的罗伯特·卡维尔：还有——对了，你知道吗，十八年前，他是全学院里脸最美、灵魂最美、嗓音也最要命地美的男孩——第六封寄给珀西·范·克里斯坦，纽约麦迪逊大道2023号。”
-塔拉克林博士封信封的当儿，教宗亲笔在一张纸上写下（同样加了封印）：
-
-> 教宗哈德良七世，致爱子法兰西斯·塔拉克林，卡尔勒昂主教。
-> 兹定立尔为枢机，并予核准：然尔当缄默此事，以待相宜之时。
-> 发自罗马，盖渔人指环。吾等任教宗元年，五月初九日。
-
-===Original===
-
-“Now please come and kneel here,” He said.
-The bishop looked an inquiry: but he came round the table, and kneeled before the Pope, Who addressed him in these words:﻿—
-“Well-beloved son, Francis Talacryn, Bishop of Caerleon, We appoint thee to, and confirm thee in, the cardinalature. But thou shalt not disclose the fact until the proper time.”
-So saying, He lightly pinched-together the bishop’s lips, putting the breve into his hand.
-“Silence,” the Pontiff continued. “Now will you yourself go to San Silvestro﻿—not to the post-office here﻿—and stamp and post those letters. One thing more. There will be no hitch tomorrow? Right. Then, after leaving San Silvestro, will you find Prince Pilastro and Prince Orso, and tell them﻿—We certainly shall have the support of these nine? Good.﻿—Well, quite informally let those princes (as Princes-Assistant at the Pontifical Throne) know of Our insuing incoronation. When you have named that to Prince Pilastro, say, also informally, that the Supreme Pontiff wishes the Syndic of Rome to know that, when He has received the crowns, He intends to go to Lateran to take possession of His episcopal see. No. There is to be no fuss. We will go as simply as possible and on foot. Will you always be quite near? We name you trainbearer; and will make your office a sinecure. God bless you. *Da b’och a dibechod.*”
-Hadrian remained standing at the antechamber-door, watching the bishop’s big figure disappear along the corridor. He thought it a pity that a tendency to corpulency was not checked by healthy physical exercise. A detachment of the Swiss Guard stood armed and motionless at regular intervals. “For me,” was His plebeian thought. A small man appeared, bowing. He had a servile air. Hadrian’s second glance recognized him. “Is there an apartment on the top storey above this?” He inquired.
-“But yes, Holiness, a large apartment of smaller rooms not having the altitude of these.”
-“You will cause them to be emptied by noon tomorrow. Now you can go to bed. Please take care that no one comes inside this door until the morning.”
-The Pope closed the door: and returned through the antechambers and the throne-room to the table where He had been working. He sat on the edge of the table for about an hour, swinging a leg, thinking, and sipping milk. Then He took a candle, and went into a dressing-room with huge oak clothespresses.
-
-===Chinese===
-
-“现在请过来跪在这里，”祂说。
-主教投去疑问的一眼：但还是绕过桌来，跪在教宗面前。教宗对他说了这样一番话：——
-“爱子法兰西斯·塔拉克林，卡尔勒昂主教，吾等任命你进入枢机之位，并予核准。但在相宜的时辰到来之前，你不得泄露此事。”
-说罢，祂轻轻捏拢主教的双唇，把诏书放进他手里。
-“缄默，”教宗接着说。“现在请阁下亲自去圣西尔维斯特罗——不要去本地的邮局——把这些信贴票寄出。还有一件事。明天不会有变故吧？好。那么，出了圣西尔维斯特罗，请去找皮拉斯特罗亲王和奥尔索亲王，告诉他们——这九位吾等肯定可以倚仗了？好。——那么，请以完全非正式的方式，让那两位亲王（以宗座御前襄礼亲王的身份）知道吾等即将举行的加冕。对皮拉斯特罗亲王讲完这件事后，也顺带非正式地说一声：至高教宗愿罗马执政官知道，祂受冠之后，拟赴拉特兰，接管祂的主教座。不。不铺张。我们尽可能简朴地、徒步前往。阁下可愿始终随侍左右？吾等任你为袍摆司；这份差事将是有名无实的清职。上帝降福你。*Da b'och a dibechod.*（巴斯克语：白日与黑夜。）”
-哈德良立在前厅门口，望着主教高大的身影消失在走廊尽头。祂想，可惜纵胖之势没有用健康的体育锻炼加以遏制。一队瑞士卫兵持枪肃立，间隔匀称。“为我而设，”是祂那平民气的念头。一个小个子男人出现，鞠躬。一脸奴相。哈德良第二眼认出了他。“这上面顶层有套房吗？”祂问。
-“有的，圣下，一整套小间，不及这些层高。”
-“你让他们在明天正午前腾空。现在你可以去睡了。请留心，天亮之前任何人不得走进这扇门。”
-教宗关上门：穿过前厅和觐见厅，回到方才办公的桌前。他在桌沿上坐了约莫一个钟头，晃着一条腿，想事，呷牛奶。随后祂端起一支蜡烛，走进一间立着巨大橡木衣橱的更衣室。
-
-===Original===
-
-Opening their doors, He looked for a cloak among piles and festoons of new clothes. There were several of crimson velvet. After vainly searching for something plain, He put on one of these and proceeded to the outer door, taking a breviary from the table on the way. Out in the corridor, He signed to the nearest guard. The black-red-yellow-and-steel figure came and kneeled.
-“Do you know the way into St. Peter’s?” the Pope said.
-“But yes, Most Holy Father.”
-“Procure what keys are necessary and conduct Us thither, son.”
-“But securely, Most Holy Father.”
-The Swiss went on before. Hadrian followed, feeling annoyed by the salutes with which He was received along the way. He had been so long unnoted that notice irritated and abashed Him. Life would be unbearable if trumpets and quaint halberds greeted every movement. He had not the stolidity of born personages. Presently, He threw back His cloak and kept head and hand raised in a gesture which petrified. They passed through innumerable passages and descended stairs, emerging in a chapel where lights burned about a tabernacle of gilded bronze and lapis lazuli. Here He paused, while His escort unlocked the gates of the screen. Once through that, He sent-back the guard to his station: but He Himself went-on into the vast obscurity of the basilica. He walked very slowly: it was as though His eyes were wrapped in clear black velvet, so intense and so immense was the darkness. Then, very far away to the right, He saw as it were a coronal of dim stars glimmering﻿—on the floor, they seemed to be. He was in the mighty nave; and the stars were the ever-burning lamps surrounding the Confession. He slowly approached them. As He passed within them, He took one from its golden branch and descended the marble steps. Here, He spread the cloak on the floor; placed the lamp beside it: and fell to prayer. Outside, in the City and the World, men played, or worked, or sinned, or slept. Inside at the very tomb of the Apostle the Apostle prayed.
-At midnight, bolts of great doors clanged, and fell. A cool air crept in. Subsacristans set up iron candlesticks, huge, antique, here and there upon the marmoreal pavement. The burning torch of each made a little oasis of light in the immeasurable gloom.
-
-===Chinese===
-
-祂打开橱门，在一堆堆、一挂挂的新衣里找一件斗篷。绯红天鹅绒的有好几件。素净的找不着，祂便披上其中一件，往外门走去，顺手从桌上拿了日课经。走廊里，祂朝最近的卫兵一示意。那黑红黄三色配钢盔的身影走过来跪下。
-“你认得进圣彼得的路？”教宗说。
-“认得，至圣的圣父。”
-“去把必要的钥匙弄来，引吾等前往，孩子。”
-“包管稳妥，至圣的圣父。”
-瑞士人前头引路。哈德良随后，一路所受的敬礼叫祂心烦。祂太久无人注目，如今受人注目反叫祂气恼、窘迫。倘若每个动作都要迎来号角和古戟，日子就没法过了。祂没有天生贵人的那种木然。过了一会儿，祂把斗篷向后一撩，头和手一直高举着，一个把人钉住的手势。他们穿过数不尽的廊道，下了楼梯，进到一座小堂：镀金青铜与青金石的圣体柜四周燃着灯。祂在这里停步，随行的卫兵去开屏门的锁。一过屏门，祂便遣卫兵回哨：自己继续走进大殿浩瀚的幽暗里。祂走得很慢：黑暗那样浓、那样广，仿佛祂的双眼蒙上了清晰的黑天鹅绒。随后，极远的右方，祂看见仿佛一圈幽暗的星光在闪烁——在地上，看着像。祂已置身巍峨的中殿；那星光，是环着告解墓永远燃着的灯。祂缓缓走近。走进灯圈时，祂从金枝上取下一盏，步下大理石阶。在这里，祂把斗篷铺在地上：把灯放在旁边：俯首祈祷。外面，在城市与世界，人们玩耍，或劳作，或犯罪，或酣睡。里面，在宗徒的墓前，宗徒在祈祷。
-午夜，巨门的门闩哐啷落锁。一股凉气渗进来。副堂司务在斑岩似的地面上四处立起铁烛台，高大，古旧。每一支火炬的烈焰，都在无边的幽暗里燃出一小片光的绿洲。
-
-===Original===
-
-From far away, a slim white form which carried a crimson cloak swiftly came, shedding benedictions on the startled beholders; and disappeared in the chapel of the Sacrament.
-On returning to His apartment, Hadrian went straight to bed, invoking the souls in purgatory to awaken Him at six o’clock. He slept instantly and well.
-At seven o’clock He had paid His debt with the De Profundis; and was dressed and waiting in the throne-room. Entered to Him a dozen cardinals, two by two. Opening their ranks, they disclosed the Cardinal-Prior-Priest solemnly ostending the image of a cock in silver-gilt. Hadrian stood on the steps of the throne, still, erect, vivid. He seemed so brimming over with restrained energy that He resembled a white flame. Not a sound was uttered. In silence they came; and they went away in silence. When the Pontiff was alone again, He strode and stopped in the middle of the floor.
-“No, Lord, I never will deny Thee﻿—never!” He exclaimed with tremendous emphasis. “But keep me and teach me and govern me, that I may govern and teach and keep Thy Flock, O Thou Shepherd of the people.”
-When the Bishop of Caerleon conveyed the extraordinary news to the Syndic of Rome, Prince Pilastro at once inquired what arrangements were made.
-“No arrangements are made.”
-“But look here,” said Marcantonio, who affected English brusqueness, “of course we are very happy that the Holy Father should come among us: but, you know, we are bound by our own guarantees to give Him all the honours of a sovereign-regnant. We shall be shamed in the eyes of Europe if we omit those. What I mean by that is this is a state-progress; and we shall have to turn out the troops, and stop the traffic and line the streets﻿—”
-“I don’t think His Holiness expects you to do all that, Prince. I’m not speaking officially; and I’m not bringing you an official request for anything of the kind which you name. The Holy Father says He is going quite simply﻿—on foot, in fact.”
-“Now I should just like to know what the devil (if Your Splendour will excuse the French) that means.”
-“Perhaps His Holiness thinks that the movement of the *sedia gestatoria*, or of a litter, will make Him sick. It did with Leo, you know.”
-“What’s the matter with a white mule?”
-“I happen to know that He cannot ride.”
-“Peuh! No sportsman, then! And yet He’s English?”
-“Yes: but not the kind of sportsman you mean, Prince.”
-
-===Chinese===
-
-远远地，一个披着绯红斗篷的细白身影疾步而来，向惊愕的目击者频洒降福；隐入圣体小堂。
-回到套房，哈德良径直上床，求炼狱众魂六点钟唤醒祂。祂霎时睡去，睡得极沉。
-七点，祂以《自深渊》还清了债；已整装在觐见厅等候。十几位红衣主教鱼贯而入，两人一排。队列分开，露出首席司铎红衣主教，郑重托举着一尊镀金银鸡像。哈德良立在御座台阶上，静，直，神采焕然。祂满蓄着克制的精力，仿佛一团白色的火焰。没有一点声息。他们无声地来；又无声地去。教宗再度独处时，祂大步走到厅堂正中站定。
-“不，主，我永不会否认祢——永不！”祂斩钉截铁地呼喊。“只求祢保佑我、教导我、统御我，好叫我统御、教导、保佑祢的羊群，牧养万民者啊。”
-卡尔勒昂主教把这惊人的消息传给罗马执政官时，皮拉斯特罗亲王头一句便问：作何安排。
-“没有安排。”
-“可是听着，”马克安东尼奥说——他喜欢学英国式的直捅捅，“圣父肯莅临我们中间，我们自然高兴：可您知道，我们受自家承诺的约束，须以在位君王的全部仪礼相待。若缺了这些，我们在全欧洲面前就丢了脸。我的意思是：这是一趟国事巡游；我们得出动军队，断绝交通，沿街列队——”
-“我想圣下并不指望您做这一切，亲王。我不是以官方身份说话；也不是向您转达任何这一类的官方请求。圣父说祂要走得极简单——实际上是步行。”
-“那我倒真想知道，这他妈（阁下恕我用句法语）算什么意思。”
-“也许圣下觉得坐肩舆或轿子会晕。利奥就晕过，您知道。”
-“牵一匹白骡子不行吗？”
-“我碰巧知道祂不会骑马。”
-“呸！那算什么运动家！可祂居然是英国人？”
-“是英国人：但不是您说的那种运动家，亲王。”
-
-===Original===
-
-“Well: what does He want me to do?”
-“Let’s say that I am sent to warn you of His intention, in order that you may arrest Him for disturbing the traffic, if you choose.”
-“Of course we shan’t do that.”
-“No: of course you won’t. That’s only my way of putting it. I think He really means to advise you beforehand, so that it can never be said that He played you a trick, took you unawares, stole a march on you, so to speak.”
-“I see. Well, this is one of the amazing things which you English do as a matter of course. It’s either frantic madness, or﻿—Will His Holiness go in any sort of state?”
-“I think not. You see time is short; and (between ourselves) I’m not at all sure that we’re all of one mind over there.”
-“By rights, you know, I ought to walk with Orso, just before the ambassadors. Does Orso know about this walking business?”
-“No. Only of the incoronation.”
-“That means that there will be no formal procession. It is well. You see, as Pilastro, I walk with Orso in the Pope’s progress: while, as Syndic of Rome, I ought to walk at the head of the pontifical pages who precede His Blessedness. I can’t do both, can I? Well, I request Your Splendour to convey my respects to our Holy Father; and to say that Prince Pilastro will assist at the throne during the incoronation, and the Syndic of Rome will go before the Pope to Lateran.”
-“You will not take the chance of coming to blows with Prince Orso on the question of precedence then?” joked the bishop.
-“But no. During the incoronation I shall secure the right hand; and the Pope will be between us. Afterward, no question of precedence will arise, because Orso may or may not join in this promenade to Lateran; and in each case the Syndic will have the more honourable position. I may not be the rose: but at least I shall be near the Rose﻿—a great deal nearer than Orso,” punned the versatile Marcantonio.
-At eight in the morning, Hadrian descended to St. Peter’s. Miscellaneous multitudes paved the spaces with tumultuous eyes. He came down in ruddy vesture, gleaming with rubies and garnets and carbuncles like a fire borne high above the crowd, slowly, deliberately, dropping benedictions. His English phlegm was much admired. They roared at Him, “Long live the Pope-King.” Instantly He stopped His bearers; and the very air of Him struck sudden silence.
-
-===Chinese===
-
-“那么：祂要我做什么？”
-“这么说吧，我是奉命预告您祂的意图，好让您把祂当扰乱交通罪逮捕——如果您愿意的话。”
-“我们当然不会那么干。”
-“是：当然不会。那只是我的说法。我想祂的用意是事先知会您，免得日后有人说祂对您使了花招、打您个措手不及，这么说吧，抢了您的先。”
-“明白了。唉，这就是你们英国人当作家常便饭的奇事之一。不是疯狂透顶，就是——圣下会不会带任何仪仗？”
-“我想不会。您看时间紧；而且（这话只你我之间）我一点也拿不准我们那边是否全体一条心。”
-“照理说，我该同奥尔索一起走，就在大使们前面。奥尔索知道这步行的事吗？”
-“不知道。只知道加冕。”
-“那就是说不会有正式的巡游队列了。这样倒好。您瞧，作为皮拉斯特罗，我在教宗巡游时同奥尔索并走：而作为罗马执政官，我又该走在教宗陛下的仪仗童子之前。两样我不能兼顾，对不对？好吧，请阁下代我向圣父致敬；并转告：加冕礼上皮拉斯特罗亲王将在御前襄礼，而罗马执政官将为教宗前导，同赴拉特兰。”
-“那么您不想抓住机会，同奥尔索亲王为位次打一架了？”主教打趣。
-“才不呢。加冕时我占右手；教宗在我们中间。过后，位次问题不会再有，因为奥尔索去不去拉特兰散步未定；而无论哪一种情形，执政官都占更尊的位置。我未必是玫瑰：可至少我离玫瑰近——比奥尔索近得多，”多才多艺的马克安东尼奥一语双关。
-早晨八点，哈德良下到圣彼得。杂沓的人群以骚动的眼睛铺满了空场。祂穿着赤红的礼袍下来，红宝石、石榴石、红玉髓烁烁生光，像一簇高擎在人海之上的火，缓缓地、从容地洒着降福。祂那份英国式的冷峻大受赞赏。人们朝祂吼：“教宗王万岁。”祂即刻叫抬舆停住；祂周身的气势霎时压出一片寂静。
-
-===Original===
-
-People stared, and forgot to shout: the wave of acclamation ebbed in the great nave and transepts. He moved onward, sitting erect, godlike, with a frozen mien prohibiting personal homage. Mitred and enthroned, He was the servant of those who would serve Him: that was the import of His demeanour. A child acolyth of the lowest rank held up before him a salver containing flax: set it on fire; and shrilled,
-“Behold most Holy Father, how that the glory of this world passeth away.”
-His features showed no emotion. He well knew all about that. He was accepting, even insisting on, the observance of all rites to consolidate Him in the Supreme Pontificature: not that He cared for them, but that He might be free to act. It was not the glory of the world which He craved: but the combat, the combat﻿—because one rests so much more sweetly after strife.
-Slowly, and with all the unspeakable solemnity accumulated during centuries, the mass was sung. The Apostle elevated the Host to the four quarters of the globe. Cardinals ruffled like huge flamingoes round Him. He always was white and still. At the end, the Cardinal-Archpriest of St. Peter’s brought Him a damask purse containing twenty-five gold coins, honorarium for a mass well-sung. He bestowed it on della Volta and Sega, who had intoned the Gospel in Greek and Latin; and they passed it to their trainbearers. Down the nave, He went again toward the great porch. Out of the crowd a voice cried “*Christus regnat*.” As He sat enthroned amid the surging peoples, Macca crowned Him, saying,
-“Receive this tiara adorned with three crowns, and know Thyself to be the Ruler of the World, the Father of Princes and Kings, the earthly Vicar of Jesus Christ our Saviour.”
-Hadrian understood the formula in no metaphorical, but in the plain and literal, sense of the words. He neither minimised nor magnified their significance. He had an opportunity which was entirely grateful to Him. He was Ruler, Father, Vicar. And He was altogether unafraid. He stood up, and blessed the City and the World.
-In the Xystine Chapel, they relieved Him of the pontifical regalia, and the voluminous far-flowing petticoat of white taffetas, which is so sumptuous to the eye of the beholden and so ridiculously cumbersome to the legs of the wearer; and He ate some apples while Orezzo, on behalf of the Sacred College, recited time-honoured compliments.
-
-===Chinese===
-
-人们瞪着，忘了喊：欢呼的浪潮在中殿和耳堂里退了下去。祂继续前行，端坐如神，一脸凛然，禁止任何私人性质的致敬。戴冠升座，祂是那些愿侍奉祂之人的仆人：这是祂仪态的全部含义。一名品级最低的儿童辅祭在他面前托起一只盛着亚麻的银盘：点火烧了；尖声唱道：
-“看哪，至圣的圣父，今世的光荣就是这样逝去的。”
-祂面容不为所动。这个祂早就全知道了。祂接受、甚至坚持行全一切仪节，为的是把祂在至高教宗之位上安牢：并非祂看重仪节，而是祂要好放手行事。祂渴求的不是今世的光荣：而是战斗，战斗——因为斗争之后，歇息才格外甘甜。
-弥撒缓缓地唱起来，带着几个世纪积攒下的全部无可言说的庄严。宗徒把圣体举向大地的四方。红衣主教们像一群巨大的火烈鸟在祂四周翻羽。祂始终白而静。礼毕，圣彼得首席司铎红衣主教奉上一只锦缎钱袋，内装二十五枚金币——一台唱得圆满的弥撒的谢仪。祂转赐给德拉沃尔塔和塞加——他们分别以希腊文和拉丁文唱了福音；两人又传给了各自的袍摆司。祂沿着中殿，再次走向大门廊。人群中一个声音高呼“*Christus regnat*（基督为王）”。祂端坐于人海的涌动之中，马卡为祂加冠，诵道：
-“请接受这顶三重冠冕，并自知你是世界的统治者、诸王与诸侯之父、我等救主耶稣基督在世的代理人。”
-哈德良对这段套语的理解，不用比喻义，而用字面而直白的本义。祂既不贬损也不夸大这些字句的分量。祂得到了一个全然称心的机会。祂是统治者、是父、是代理人。而祂全然无惧。祂站起身，降福了城市与世界。
-在西斯廷小堂，人们卸下祂的教宗礼服，卸下那条白塔夫绸的、层层叠叠、远远流曳的衬裙——它在观者眼里那样华美，在穿着者的腿上又那样可笑地累赘；祂吃着苹果，听奥雷佐代表枢机团诵那些久经岁月的颂词。
-
-===Original===
-
-“Lord Cardinals,” said Hadrian, “We thank you for your service: and We invite those of you who are able and willing to attend Us, now, when We go to take possession of Our episcopal see.”
-He moved towards the door. The short train of His cassock trailed behind Him, and the Bishop of Caerleon stooped to it.
-Ragna had something to howl.
-“Holiness, this is suicide for You and murder for us. The City is full of Jews and Freemasons; and we shall most assuredly be stabbed, or shot, or shattered to pieces with bombs, or drenched with vitriol﻿—”
-“The Church wants a martyr badly. Your Eminency is invited, not commanded.”
-Berstein muttered to Vivole, in a scandalized tone, that the Pope was courting popularity. Pepato, with a note of admiration, commented on the mad English. Word of the invitation rushed on ahead. Of the crowd of officials, many began to arrange themselves in a certain order: others had pressing calls elsewhere. Masters-of-ceremonies, wracking their brains for long forgotten details, flew hither and thither with instructions and pushes. Poor old Grani sat down in a recess; and wept to think that there was no time to get out the white gennets annually presented by the King of Spain. Hadrian came on slowly, chatting with Caerleon, giving people a chance of making up their minds. When He emerged from the colonnade in the Square of St. Peter’s, the Syndic of Rome fell into the ranks just before the Pope; and a royal escort of the Praetorian Guard surrounded Him. Hadrian stopped; and beckoned Prince Pilastro.
-“Sir Syndic, are We free?” He mewed.
-“But free, Holy Father.”
-“Let your soldiers precede and not surround Us; and let no one come within ten paces of Us. We go by Via Giulia and Monte Celio.”
-The squadron moved to the head of the line. The Pope took His train from the Bishop: threw it over His left arm: and came-on alone. Acting as though the ideal were real, He made it real. If Jews and Freemasons would slay Him, well and good: it was part of the day’s work, no doubt. He was by no means anxious to be martyred; and He sincerely hoped that, if it should come to Him, it would not be very painful or distorting. But, as it was His Own affair, a piece of the part He was fulfilling, He displayed Himself alone. Ten paces before Him went Prince Pilastro, looking back from time to time.
-
-===Chinese===
-
-“主教大人们，”哈德良说，“吾等谢过诸位的辛劳：吾等并邀请诸位中能够且愿意者，即刻随吾等前往，去接管吾等的主教座堂。”
-祂向门口走去。身上那件短后摆的教宗袍曳在身后，卡尔勒昂主教俯身替祂提着。
-拉尼亚又有得嚎了。
-“圣父，这对您是自杀，对我们是谋杀。城里满是犹太人和共济会员；我们准会被捅、被枪、被炸弹炸得粉碎、或被泼一身镪水——”
-“教会正缺一位殉道者，急需。主教大人是被邀请，不是被命令。”
-伯恩斯坦愤然向维沃莱咕哝，说教宗在讨好民心。佩帕托则带着几分赞叹，评点这英格兰式的疯劲。邀请的话头飞跑在前。随行官员里，许多开始自排次序：另一些则在别处有了要紧的约。司仪们翻捡久已淡忘的细节，拿着指令和推搡满场飞。可怜的老格拉尼坐进一处壁龛，哭着想：来不及牵出西班牙国王每年进献的白骡子了。哈德良慢慢地往前走，同卡尔勒昂聊着，给人留出拿定主意的时间。当祂走出柱廊、踏上圣彼得广场时，罗马执政官插进队列、恰在教宗之前；一支禁卫军的王家卫队围拢上来。哈德良停住；朝皮拉斯特罗亲王一招手。
-“执政官先生，我们自由吗？”祂细声细气地问。
-“自由的，圣父。”
-“让你的士兵走在前面，不要围着吾等；任何人不得靠近吾等十步之内。我们走朱利亚大道和切利奥山。”
-骑兵队移到队伍前头。教宗从主教手里接过自己的袍摆：搭上左臂：独自前行。祂装作理想已然成真，于是理想成真。犹太人和共济会员若要杀祂，也好：那想必是这一天活计的一部分。祂绝无求殉道之心；祂诚心希望，倘若真轮到祂，别太疼、别太难看。可既然这是祂自己的事、祂所扮演的角色的一块，祂便独自亮身。皮拉斯特罗亲王在祂前头十步走，不时回头张望。
-
-===Original===
-
-Ten paces behind Him came the bishop, ruddy and strong in white and purple, wondering. The vermilion nine followed in a compact phalanx, very venerable and grand; and, after a great deal of bustle and noise, seventeen other cardinals added their magnificence. A motley of patriarchs, archbishops, bishops, prelates, and pontifical guards closed the rear.
-A tremendous shout greeted Hadrian’s first appearance in the square. It was quite incoherent: for the real significance of the pageant was not immediately realized. No Pope had set His foot in Rome since 1870: but here undoubtedly was the Pope, with a gentle inflexible face﻿—a lonely white figure Whose left hand lay on the little cross on His breast, Whose right hand gravely scattered the same sign. This crowd was not the even human parallels which authority is wont to describe on streets when the Great go by. It was a concurrence from sideways coalescing with loafers and ordinary passersby, suddenly dipping its knees, gazing, panting, and emitting howls of delirious onomatopes. Cabs and carts swept to the side of the road; and the drivers kneeled on the boxes. Here and there, some dowdy alien said “What mockery” and patronizingly explained that the Salvation Army did these things much more properly. Here and there, some sour sorry incapable stood spitting in praise of secret societies. Here and there some godless worldling scoffed in an undertone. But Hadrian went-on, walking at that deceptive pace of His, which seemed so leisurely and was so swift. His movements resembled the running of a perfectly-geared machine: they had the smooth and forceful grace of the athlete whose muscles are supple and strong: even the occasional impulse had no jerkiness. It was the manner with which He disguised His natural timidity. He sometimes glanced from side to side. Once He smiled at a bare-legged rascalt of brown boys who kneeled by one of Bernini’s angels on the parapet of the bridge. He adored children, although He was so desperately afraid of them. Going up the hill by the Church of Sts. John and Paul, a little girl dabbed an indescribable rag on her head: rushed into the road, dashing primroses; and remained transfixed by her own audacity. He led her by the hand to her mother; and blessed them both. All His life long He had yearned to be giving.
-
-===Chinese===
-
-祂身后十步，跟着主教，一身白紫，红光满面而健壮，满心纳罕。朱红的那九位结成紧凑的方阵随后，威仪赫赫；闹腾了一番之后，另有十七位红衣主教也来增其辉煌。主教长、总主教、主教、神长与教廷卫队杂沓殿后。
-哈德良初现广场，一声惊天动地的欢呼迎来。欢呼全然不成句：因为这一场巡游的真义一时无人领会。自1870年以来，没有教宗把脚踏进过罗马：可这分明是教宗，一张温和而不容置疑的脸——一个孤零零的白色身影，左手按着胸前的小十字，右手庄重地向四方撒着同样的圣号。这群人不是权威们描述大王过街时惯说的那种齐整人墙。这是几股人流从横里合拢，同闲汉与寻常路人搅作一处，骤然屈膝，瞪着眼，喘着气，迸出狂喜的拟声喊叫。马车板车纷纷扫向路边；赶车的跪在车座上。东一处，哪个邋遢的外邦人说“多滑稽”，还屈尊指点：救世军办这些事体面得多。东一处，哪个酸溜溜的废物站在那儿吐唾沫，赞秘密社团。东一处，哪个不敬神的老油子低声嘲骂。可哈德良一路走去，迈着祂那种骗人的步子——看着那样从容，实则那样迅疾。祂的动作像一台啮合完满的机器：有着运动员式的、筋肉柔韧有力才有的流畅遒劲的优雅：连偶发的冲刺也不带一点磕绊。那是祂用来遮掩天生腼腆的做派。祂不时左右张望。有一次，祂朝桥栏边贝尼尼天使旁跪着的一帮光腿棕皮小淘气笑了笑。祂酷爱孩子，尽管祂怕他们怕得要死。上圣若望保禄堂那段坡时，一个小丫头把一块没法形容的破布顶在头上：冲进路中，抛着樱草花：随即被自己的大胆吓僵在原地。祂牵起她的手，送回到她母亲身边；降福了她们两个。祂这一辈子，一直渴望着有所给予。
-
-===Original===
-
-Now, under any circumstances, He always had something to give, ten words and a gesture; and people seemed so thankful for it. He was glad.
-In the porch of the Mother and Mistress of All Churches in the City and the World, He sat on the low throne while canons made shift to intone, “He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill; that He may set Him with the Princes, even with the princes of His people.” They gave Him gold and silver keys. They attended Him to the throne of precious marbles in the centre of the apse. They intoned Te Deum. Ascending to the lodge of benediction, He blessed the mobile vulgar in the Square of St. John; and anon returned in the way by which He came, Bishop of Rome in act and deed, and Supreme Pontiff.
-
-===Chinese===
-
-如今，无论何时何地，祂总有东西可给，十个字加一个手势；而人们领受时似乎那样感激。祂高兴。
-在城市与世界诸圣堂之母、之师的门廊里，祂坐上低座，众咏礼司祭勉强启唱：“祂从尘埃里提拔贫寒人，从粪堆中抬举穷乏人；使祂与王子同坐，与百姓的王子同坐。”他们呈给祂金银钥匙。他们伴祂到半圆殿中央那座宝理石御座。他们唱起《感恩颂》。祂登上降福阁，降福圣若望广场上熙攘的众生；随即循原路而返——名实相副的罗马主教，至高的教宗。
-
-## IX / 九
-===Original===
-
-Hadrian knew that He was becoming confirmed in His pose of director. Not that He was inflated by His exaltation to the apostolature. He was conscious that people, except a few enthusiasts, were become indifferent to religion. He knew the danger of indifference to be so great that it was no time to strain at gnats. He could not trouble about rats in the ship’s hold while the torpedo was approaching. He was thought to share the abominable heresy of Tolstoy, whose works He never would touch with tongs. He saw that most men lived in mist; and preferred it: that most men durst not see clearly, because their business and their social interest would not stand it. He was not absolutely certain that He Himself could see the remedy: but He was certain that blindness was no remedy. So He put forth the evangelic counsels for obedience. “Strip; and obey those” appeared to be sufficient for the present; and He would not fiddle-faddle with human doctrines or empirical experiments. He had the big vision, the seeing eye, the hearing ear, wit, perverseness, daring, and the lonely heart, and the contempt of the world. The effect of His entire freedom of action was to inspire Him physically and mentally with the thrilling vigour of a pentathlete. He had the violent energy of the minute electron in the enormous atom. He felt Himself strong. He knew that His forces were tensely strung; and in their melody He was very glad. Sometimes He caught Himself wondering how long He could maintain the pitch: but from that thought He turned away. It was enough that He was able. He would not spare Himself. The night cometh when no man can work.
-“Let it come,” he said to Cardinal Sterling: “but, while day lasts, We work.”
-A splendid sentence of Mommsen’s bit into his brain. Caesar ruled as King of Rome for five years and a half﻿ ﻿… ; in the intervals of seven great campaigns, which allowed him to stay not more than fifteen months altogether in the capital of the empire, he regulated the destinies of the world for the present and the future.﻿ ﻿… Precisely because the building was an endless one, the master, as long as he lived, restlessly added stone to stone, with always the same dexterity and always the same elasticity busy at his work, without ever overturning or postponing, just as though there were for him merely today and no tomorrow.
-
-===Chinese===
-
-哈德良知道，自己那副主导者的姿态正在定型。倒不是升上宗座叫祂膨胀。祂心里明白，除寥寥几个热心人外，人们对宗教已经漠然。祂知道漠然之险已大到没功夫计较蚊子大的过了。鱼雷逼近时，祂顾不上船舱里的耗子。人家说祂与托尔斯泰那可憎的异端同流——那人的书祂连火钳都不肯夹。祂看得出，多数人活在雾里：而且宁要雾：多数人不敢看清，因为看清了，他们的营生与交游就撑不住。祂并不绝对确信自己看得见救药：可祂确信，瞎不是救药。于是祂把福音的劝谕当作服从之道端了出来。“剥光自己；服从这些”眼下似乎就够了；祂不愿在人间的教条和经验的试验上磨牙。祂有大视野、能看的眼睛、能听的耳朵、机智、执拗、胆气，还有孤独的心和对世界的轻蔑。行动上的全然自由，使祂身心两头都灌满了五项运动员那种令人战栗的劲道。祂有着巨大原子里那颗微小电子的暴烈能量。祂觉得自己强壮。祂知道自己的力绷得满满的；在它们的旋律里祂满心欢喜。有时祂发觉自己在想：这样的音高还能撑多久：可这念头祂扭头就撵走。能干就够了。祂不会饶过自己。黑夜将至，无人能做工。
-“让它来，”祂对斯特林红衣主教说：“可趁白昼还在，我们做工。”
-蒙森的一句煌煌之言咬进了祂的脑子。凯撒以罗马之王的名义统治了五年半……；在七大战役的间隙里——这些战役容他在帝国首都统共待不到十五个月——他调度了当世与来世的世界命运。……正因这座营造永无竣工，这位主人只要一息尚存，便不休止地一石一石往上垒，始终同样娴熟、始终同样轻盈地忙于其工，从不推翻、从不延宕，仿佛对他来说只有今天、没有明天。
-
-===Original===
-
-Thus he worked and created as never did any mortal before or after him; and, as a worker and creator, he still, after two thousand years, lives in the memory of the nations﻿—the first, and withal unique, Imperator Caesar.﻿—And Julius, also, had been Pontifex Maximus. Hadrian took a white umbrella for a walk as far as the black-lava fort on the Appian Way.
-He considered the horrible condition of France and Russia. It was a menace to the world. Of Russia, He could learn nothing new. Thews and Thought together had abolished authority and gone mad in butchery. The information, which He had obtained from the French Cardinals, was not of a rather useful nature. Elements of emotional sentiment and archaic conventionalism rendered their opinions well nigh worthless. They were tolutiloquent in expressing horror at the impiety of mob-rule which had deprived them of the right to military salutes ordained by the Concordat. They made the blood boil by their heartrending descriptions of holocausts of priests and nuns﻿—earnest heroic enthusiasts absolutely incapable of doing anything really practical in the way of eradicating that demoniality of which they became the victims. Nothing would please Their Eminencies better than to hasten to their distracted native-land, to offer up themselves as martyrs to the devils of their dioceses. They were no cowards﻿—if desire to rush on death be bravery:﻿—but they were picturesque, and dithyrambic﻿—mainly picturesque, with their long hair and their rabats edged with white beads. That would not do as an essential. Out of the mellay of matter laid before Him, the Pontiff extracted certain points. France, qua France, no longer was Christian. The Devil was in power. Christians who were able to cross frontiers, did so. Spain, Italy, Switzerland, Germany, received them. England, America, Japan, blockaded Toulon, Brest, Cherbourg. Their liners tapped the coasts; and carried thousands into freedom. Poverty afflicted the emigrants: those left behind were butchers, or subject to butchery. Dom Jaime de Bourbon having perished, the Pope sent for the Duke of Orleans;﻿—and dismissed him with austere disgust. He subsequently withered away. His Holiness gave audience to a score of the French nobility; and spent some days picking the brains of emigrants fortuitously collected.
-
-===Chinese===
-
-他这样劳作与创造，前无古人、后无来者；而作为劳动者与创造者，两千年后他仍活在万国的记忆里——第一位、也是绝无仅有的那位英白拉多·凯撒。——而尤利乌斯，也当过大祭司。哈德良撑一把白伞散步，一直走到阿庇亚大道那座黑熔岩的堡垒。
-祂斟酌法兰西与俄罗斯的惨状。那是对世界的威胁。俄罗斯方面，祂打探不出新东西。膂力与思想联手废了权威、又在屠戮中发了疯。从法国红衣主教们那里得来的情报，用处不大。感伤的情绪与古旧的成见，叫他们的意见几乎一文不值。他们滔滔不绝地控诉暴民夺去了政教协约规定的军礼之权，如何大不敬。他们声泪俱下地描绘神父修女被成批烧献，叫人血压飙升——而自己却全然干不成一件真正切实的事，去根除那害得他们成为祭品的魔鬼之政。叫诸位主教大人最痛快的，莫过于奔回那水深火热的故土，把自己作殉道的祭品献给各自教区的魔鬼。他们绝非懦夫——倘若抢着赴死算勇敢的话：——可他们好做一幅画，好发酒神颂——长发披肩，假领缀着白珠，主要就是好做一幅画。这当不得正事。教宗从摆在面前的这堆乱麻里抽出了几条要点。法兰西，作为法兰西，已不再是基督教的。魔鬼当权。能越境的基督徒都越了境。西班牙、意大利、瑞士、德国收留了他们。英国、美国、日本封锁了土伦、布雷斯特、瑟堡。她们的邮船沿各处海岸接人；成千上万运进了自由。贫困折磨着移民：留下来的，要么是屠夫，要么等着挨屠。堂海梅·德·波旁既死，教宗召奥尔良公爵来见；——带着冷峻的厌恶把他打发走了。此人随后日渐委顿。教宗又接见了二十来位法国贵族；花了几天工夫，向碰巧聚在罗马的移民们掏取见识。
-
-===Original===
-
-Then, He again convened the French cardinals, and declared the pontifical will. They all were deposed from their episcopal sees, and nominated Apostolic Missionaries. Their charge was the cure, first of the bodies, second of the souls, of Frenchmen everywhere. The Cardinal-Missionary of Paris would go to London with the Cardinal-Archbishop of Pimlico, having powers to draw one million sterling from the pontifical treasure in the Bank of England: which sum, in halves, was to be the nucleus of two funds, an English and a German, for French Christians in their need. Each cardinal-missionary also received a breve authorizing him, and persons delegated by him, to collect money in every Christian country for the said funds. It was not to be a clerical charity. The Lord Mayor of London and the German Emperor were willing to administer it, each independently. Further Their Eminencies were to use their own discretion about adventuring themselves in the diabolical dominion. If they best could serve God there, then in God’s Name, and with God’s Vicegerent’s benediction, let them go: but they most straitly were bidden to keep one only object before them, viz. the service of God through the relief and comfort of His servants. Nothing was to prevent them in that.
-The world began to concentrate the corner of its eye on Hadrian. Holland and Belgium fell into the arms of anarchical France. The vigorous bold brilliant young Sultan Ismail, having failed to win Morocco to his Pan-Islamic scheme, was intriguing for an alliance with the other great Muhammedan power, England. His Majesty’s murdered predecessor, by the aid of Germany, had formed an army of a million and a half, full of fanatical valour and the wonderful natural adaptability of the Turk, the rawest recruit of which had a greater fighting-value than was possessed by the conscripts of any other nation. This force was available for active service at fifteen minutes’ notice. The Turkish alliance was worth anyone’s while; and was coveted. Germany had trained the Ottoman squadrons: but was not to profit thereby. Teutonic stolidity had been outwitted by the wily Oriental. Islam could only and only would mate with Islam﻿—as might have been foreseen. The rest of the continent of Europe ringed frontiers under arms. Each nation feared the other; and all feared France and Russia.
-
-===Chinese===
-
-随后，祂再度召集法国红衣主教，宣示了宗座的意志。他们全被免去主教教区，改任宗座传教士。其职分是：医治普天下法国人的身体为先，灵魂为次。巴黎的传教红衣主教将偕平利科总主教同赴伦敦，有权从英格兰银行的宗座库中支取一百万镑：此款对半拆开，做两笔基金的母金，一英一德，济法国基督徒之急。每位传教红衣主教还领到一道诏书，授权他本人及其所委之人，在每一基督教国家为上述基金募捐。这不当是教会的慈善。伦敦市长与德皇都愿意各自独立经理其事。此外，诸位置身魔域与否，悉听己便。他们若在那边最能事奉上帝，那就奉上帝的名、领上帝代理人的降福，去：只是严令他们把唯一一个目标摆在眼前，即：借抚慰与救济上帝的仆人来事奉上帝。任何事不得拦阻这一点。
-世界开始把眼角聚向哈德良。荷兰与比利时落进了无政府的法兰西怀抱。年轻干练、光彩照人的伊斯梅尔苏丹，拉摩洛哥入泛伊斯兰阵线未成，正谋划与另一大穆斯林强权——英格兰——结盟。陛下的那位前任遇害之后，德国帮着练出了一支一百五十万人的大军，满是狂热的勇武和土耳其人天生的惊人适应力，其中最生的新兵，战斗力也胜过任何别国的征兵。这支力量十五分钟内即可投入现役。土耳其这个盟友谁都值得交；人人眼热。德国练出了奥斯曼的舰队：却不因此得利。条顿的木愣叫狡黠的东方人耍了。伊斯兰只肯、也只会同伊斯兰配偶——这本可预见。欧洲大陆其余各国沿边境布防。各国怕各国；而各国都怕法兰西和俄罗斯。
-
-===Original===
-
-Hadrian watched the diplomatic processes with interest. He knew that England was quite capable of taking care of Herself, with or without the Mussulman. He grasped the theory that Muhammedanism, arising six hundred years after Christ, justified the Wisdom of God in Judaism, proving that the Oriental mind could bear nothing more perfect; and He conceived a sort of sympathy with Islam. His conversations with ambassadors became known in courts, (the King of Prussia’s legate wrote amazing things to the German Emperor:) from courts, descriptions of opinions, tastes, habits, descended until they were discussed in clubs and miscellaneous congeries. Hadrian’s custom of walking about unattended, looking-at the excavations in the Forum, visiting the sick in hospitals, sensuously delighting Himself with the glories of sunset seen from the Pincian Hill, were the themes of common conversation. And when, one evening, He got-in a left hander (from the shoulder) on a socialist, who spat at Him in Borgo Nuovo; and then, (on the filthy beast’s bursting into tears and collapsing with the effects of the blow upon semi-starvation), pressing upon him His pectoral cross and chain, His gold spectacles, and all the coins left in His pocket after a couple of hours in Rome﻿—then the English race began to find the Pope observable; and English newspapers started columns called “Rome Day by Day.” How the special correspondents spread themselves! She of the *Pall Mall Gazette* got the usual exclusive information of the Borgo Nuovo affair; and split nine infinitives in describing the myopic Pontiff narrowing His eyes to slits, groping His way along the colonnades with His fainting assailant; His passionate denunciation of the farce of organized charity, which had let a man become so degraded; His agitation until Cardinal Carvale came running with His spare pair of spectacles; His strangely pathetic thankfulness for the gift of sight which they afforded; His anguish at the defilement of His garment; and His tender invitation to the starving socialist to be His guest in Vatican. All this suited the English temper to a T﻿—being English. But there was created a profound and perdurable impression. The King of Prussia’s legate wrote more amazing things to the German Emperor.
-
-===Chinese===
-
-哈德良饶有兴味地注视着外交的进程。祂知道，英格兰完全照管得了自己，有没有那个穆斯林都一样。祂领会这套理论：穆罕默德之教兴于基督后六百年，恰恰证成了上帝在犹太教中的智慧，证明东方的心智承受不起更完备的东西；于是祂对伊斯兰生出几分同情。祂同各国大使的谈话传进了各宫廷（普鲁士王的公使给德皇写了些骇人的东西：），从宫廷往下，关于祂的见解、趣味、习惯的描绘一路流布，直至俱乐部和各色人堆里议论纷纷。哈德良惯于独自步行，看看古罗马广场的发掘，去医院探望病人，从苹丘上感官地受用落日的辉煌——这些都成了街谈巷议的题目。等到某天晚上，祂在新堡街朝一个啐祂的社会主义者回敬了一记左勾拳（从肩上发力）；随后（那脏货眼泪迸涌、被那记拳打在半饥饿的身子上当场瘫倒），祂把自己的胸前十字和链子、金丝眼镜、以及祂在罗马城里逛了两个钟头后兜里剩下的全部硬币，一股脑塞给了他——英国人种这才开始觉得这位教宗值得注意；英国的报纸开出专栏，名曰“罗马日讯”。特派记者们可撒开了欢！《蓓尔美街报》的那位女将拿到了新堡街事件的独家；描写近视的教宗把眼睛眯成两条缝、扶着快晕的袭击者沿柱廊摸路的情状，一口气拆散了九个不定式；还有祂对有组织的慈善那场闹剧的痛斥——那闹剧竟容一个人堕落到这步田地；还有祂的焦灼，直到卡维尔红衣主教一路小跑送来祂的备用眼镜；还有祂戴上眼镜重见光明时那份古怪得叫人鼻酸的感激；还有祂为自己被玷污的衣袍痛心；还有祂请那饿瘪的社会主义者到梵蒂冈作客的殷殷之意。这一切对英国脾气正是一拍即合——因为够英国。可一种深远持久的印象就此铸成。普鲁士王的公使又给德皇写了些更骇人的东西。
-
-===Original===
-
-Hadrian became regarded in cabinets and chancelleries as one who cared or strove neither for loss nor gain, neither for life nor death﻿—as the one Potentate who rightly or wrongly knew his own mind﻿—as a Power with whom a reckoning might have to be made. After all, it merely was the effect of simplicity upon complexity, of felinity upon caninity.
-He was sitting alone, thinking, and carefully unravelling a woollen antimacassar. It had been crocheted in five bossy strips, three of orange hue and two of grey, alternately arranged. He had unravelled two orange and two grey strips; and had the wool neatly rolled in four balls beside Him. The next time He should go into the City, some little girl would be made happy with two nice balls of grey wool and a lira to buy knitting needles; and, the time after that, another little girl would have three balls of orange wool and a lira also; and pontifical eyes would not be scorched by ghastly antimacassars any more, nor would the kind heart of anyone be wounded. He finished the job; and went to talk to his socialist. That one turned out to be a goldsmith, with the ideals and the brains and the fingers of Cellini, but not the acquisitiveness. Hence straits, socialism, sophistries, starvation. They walked about the sculpture-galleries for coolness; and spoke of Beautiful Things. Hadrian revelled. His guest was a man of taste; and talked-on-a-trot with wonderful gestures, making and moulding ideal images which the mind’s eye could see. They came to the *Apoxyomenos*: stood: raved; and became dumb, feasting on the lithe majesty of perfect proportion. The artificer first spoke.
-“Holiness,” he said, “can You see that body and those limbs crucified?”
-Hadrian’s mind caught the idea. The splendid forms of the marble seemed to rearrange themselves in the new pose. His eyes came slowly round to His questioner.
-“Yes,” He answered: “but soaring and triumphing, ‘reigning from the tree,’ not drooping and dying﻿—and not the head and bust.” He took the goldsmith’s arm and hurried him to the *Antinous of the Belvedere*; and began to speak very quickly.
-“Sir,” He said, “you will be pleased to stay here; and, with the materials which will be provided, you will make a new cross for Us.
-
-===Chinese===
-
-各国内阁与总理府从此把哈德良看作一个不计得失、不争生死的人——看作唯一一位不管对错、自有主见的君主——看作一个说不定迟早要同他算账的势力。说到底，这不过是简单对复杂、猫对狗的功效罢了。
-祂正独坐着想事，细心地拆一条毛线椅披。那椅披钩成五条鼓凸的带子，三条橙色、两条灰色，相间排列。祂已拆下两条橙的、两条灰的；毛线绕得整整齐齐，四个线团搁在手边。下一次进城，哪个小女孩会得了两团上好的灰毛线外加一里拉买针，乐不可支；再下一次，另一个小女孩会有三团橙毛线，也有一里拉；而教宗的眼睛再不会被可怕的椅披灼伤，任何人的一片好心也不会再受伤。祂做完这件事；去看祂那位社会主义者。原来那人是位金匠，有切利尼的理想、头脑和手指，却没有切利尼的贪心。于是困顿、社会主义、诡辩、饥饿。他们在雕塑馆里溜达乘凉；谈美的事物。哈德良如鱼得水。他的客人是位有品味的人；连珠带比划地讲，用双手捏塑理想的形象，叫心灵的眼看得见。他们走到《拭垢者》像前：站住：激赏；随即哑然，饱餐那完美比例的柔韧威仪。匠人先开的口。
-“圣下，”他说，“您看得见那身体、那四肢被钉上十字架的样子吗？”
-哈德良的心抓住了这个意念。大理石那些辉煌的形体仿佛自行重排成新的姿势。祂的眼睛缓缓转回发问的人。
-“看得见，”祂答：“可是上腾、凯旋，‘从木头上为王’，不是垂首、死去——也不要那颗头和胸像。”祂挽起金匠的胳膊，急急领他到观景楼的《安提诺乌斯》前；开始说得飞快。
-“先生，”祂说，“请您留在这里；用即将备齐的材料，为我们造一座新的十字架。
-
-===Original===
-
-The cross will be of the kind called Potent, elongate: the Figure will combine the body and limbs of the *Apoxyomenos* with the head and bust of the *Antinous*, but posed as We have described. On the completion of this masterpiece, you will be offered an appointment as goldsmith in the pontifical household﻿—”
-“Ah, Padrone.”
-Hadrian returned to the secret chamber, happy in anticipation of an emblem which would not offend His taste. True, He was glad (in a way) that a tangled life so easily could be made straight: but it was the visionary ideal of Beauty which really inspired joy.
-
-===Chinese===
-
-十字架采用所谓“杖型”，加长：圣像以《拭垢者》的身体四肢，配《安提诺乌斯》的头与胸，姿势照我们方才所说的那样。这件杰作完工之日，将聘您为教廷御用金匠——”
-“啊，帕德罗内（师父）。”
-哈德良回到密室，满心欢喜地期待着一枚不再冒犯祂趣味的徽记。不错，一段乱麻般的人生竟这么容易就捋直了，祂（在某一方面）为此高兴：可真正点燃欢喜的，是那个幻视的理想——美。
-
 ===Original===
 
 In obedience to the decree of Urban P.M. VIII, I declare that I have no intention of attributing any other than a purely human authority to the miracles, revelations, favours, & particular cases, recorded in this book; & the same as regards the titles of saints & blessed applied to servants of God not yet canonized: except in those cases which have been confirmed by the Holy Catholic Apostolic Roman See, of which I declare myself to be an obedient son; & therefore I submit myself & all which I have written to her judgment.
@@ -1807,6 +1036,695 @@ George looked from the cardinal to the bishop; and back again. After storm, this
 “这是我筹谋已久的意向，大人：我所能行的，全在于此。”
 “我完全明白，罗斯先生。您愿安安静静、独自一人献您的首台弥撒。您可以在私人小堂里献。卡利恩主教愿做您的襄礼；而我——哈——您若肯容我伺候您，我将非常欢喜。”
 乔治的目光从枢机移到主教；又移回来。风暴之后，这竟是如此彻底的安宁与平静。
+
+## I / 一
+===Original===
+
+What was causing the special correspondents in Rome to exude the subterfuges, with which (as a pis-aller) they are accustomed to gain their daily bread, was no such recondite matter after all.
+Just as Jews are less commercial, and Jesuits less cunning, so journalists are less capable than they are supposed to be. As a matter of fact, they are quite unscientific persons, in that they go about their business in a fortuitous manner trusting to the human element called “smartness” for producing their effects. They have not yet realized the instability of all human elements. The superhuman is a sealed book to them. They mean oh so well: but they have no knowledge of first principles. They invariably commit the unpardonable error of confounding universals with particulars: because the influence of fragile or unworthy authority, custom, the imperfection of undisciplined senses, and concealment of ignorance by ostentation of seeming wisdom, are as stumbling-blocks which obstruct their path to Truth. Add to this a lack of sympathetic intuition and of an historical knowledge of their subject. They take no end of pains to acquire a fluid style of writing; and it may be admitted that, within their limitations, they can describe the superficies of almost anything which may be shoved under their noses. But, as for giving a scientific description (under such heads, for example, as the Material, Formal, Efficient, and Final Causes,) so that one can derive a satisfactory understanding of the thing described﻿—that is beyond their power. And, as for proceeding in a scientific manner, whether by means of the liberal or the so-called occult arts, to what on the whole is the essence of their business, viz. the collection of news, why Sir Notyet Apeer’s young men, or Sir Uriah Tepeddle’s criminal-investigators, or the “yearnest” exoletes who fill the *Daily Anagraph* with food for literary lionlets and Roman Catholic clergy and nonconforming philanthropists, have no such adequate ideal of their branch of literature. Their aim is to please editors or proprietors; and, so, to earn an as-near-as-may-be-legally honest living. No more.
+
+===Chinese===
+
+让罗马（Rome）的特派记者们施展出那套下作手段（那是他们聊以糊口的权宜之计）的，说到底并不是什么高深莫测的事。
+正如犹太人并不那么精于生意，耶稣会士并不那么诡诈，记者们也远不像人们设想的那样能干。其实，他们是十足不科学的人：他们办事凭撞大运，指望一种唤作“机灵”的人的因素替他们造出效果。他们还不曾认识到一切人的因素皆不稳定。超人的东西对他们是一部天书。他们心眼是好得不得了的：可他们毫无第一原理的知识。他们总要犯那个不可饶恕的错：把共相当殊相。因为，脆弱或不配之权威的影响、习俗、未经纪律约束的感官的缺陷、以及拿貌似智慧的虚饰来遮掩无知——这些都成了绊脚石，堵在他们通往真理的路上。再加上缺乏同情的直觉，缺乏对本行当的历史知识。他们不惮其烦地练出一手流丽的文笔；可以承认，在他们限度之内，凡是塞到他们鼻子底下的东西，他们几乎都能描出个表面。可是，要给出一种科学的描述（例如按质料因、形式因、动力因、目的因分门别类），叫人对所描述的事物得出一个满意的了解——那就超出他们的能力了。至于说按科学的方式行事——无论借自由七艺还是所谓隐秘之术——去办他们这一行的正题，即采集新闻：为什么，“尚未比佩尔爵士”的青年们、“乌利亚·特佩德尔爵士”的刑事探员们，或那些给《每日实录》供应精神食粮、伺候文坛幼狮、罗马天主教神职人员和不奉国教的慈善家们的“最热忱”的老朽们，对他们这门文学分支压根没有这么个像样的理想。他们的目标是讨好主编或老板；如此，挣一份近乎合法的清白生计。仅此而已。
+
+===Original===
+
+Consequently, when (during March and April) a score or so of these good gentlemen found themselves in Rome, with the doors of the Conclave bricked-up in their faces, the windows boarded and canvas-covered, and even the chimneys (with one exception) capped, they knew no better than to curse quite quietly all to themselves, to say that nothing was happening because they could not see what was happening, and to write dicaculous descriptions of the crowd, and the seven puffs of smoke (which on seven separate occasions distracted the said crowd), in the square of St. Peter’s.
+For, if there be one place in all this orb of earth, where a secret is a Secret, that place is a Roman Conclave. It is due to the superlative incompetency of the spies. Ignorant of their subject, they cannot seize its saliencies: they cannot move a hair’s breadth out of their conventional groove, notwithstanding that common sense should teach them the imperative necessity for applying unconventional methods to unconventional cases. When once we have emerged from the banal blinding stifling paralysing obfuscation of the nineteenth century, (and that should be in about ten years’ time,) it will be obligatory for “Our Special Correspondent” to add two things to his professional apparatus. The first is the power of mind-projection, as well as that other power of will-projection which, already, up-to-date practical commonsense men-of-the-world like the Jesuits use to such advantage. The second is a round matter, of about two-pounds-ten-ounces’ avoirdupois weight including its black-velvet wrapper, which costs forty-two pounds-sterling at the mineralogists’ in Regent Street.
+
+===Chinese===
+
+于是，当（三四月间）这么二十来位好好先生发现自己在罗马，教宗选举秘密会议（Conclave）的门当面砌死、窗子钉板蒙帆布、连烟囱（只留一根例外）都加了帽，他们别无高招，只能各自闷声咒骂，说因为看不见里面在发生什么所以什么都没在发生，再写些促狭的速写：写广场上的人群，写圣彼得（Peter's）大教堂前广场上那七缕烟（那七缕烟在七个不同的时刻引得前述人群方寸大乱）。
+因为，倘使这地球之上还有一处地方，秘密配得上叫作秘密，那就是罗马的秘密会议。这要归功于密探们出类拔萃的无能。对本行无知，便抓不住事情的枢要；他们挪不出常规槽沟一根头发丝，全然不顾常识本该教给他们：非常之案必须行非常之法。待我们一旦走出十九世纪那庸俗、致盲、窒息、瘫人的迷障（那大约还需十年光景），“本报特派记者”就须给他的行头添上两样东西。头一样是心智投映之力，外加意志投映之力——后者已经让耶稣会士这样最新潮、务实、通晓世故的常识家运用得炉火纯青。第二样是一枚圆东西，连黑丝绒套算在内，常衡约两磅十盎司，摄政街的矿物学铺子里卖四十二英镑。
+
+## II / 二
+===Original===
+
+Well: this is what was happening in the Roman Conclave.
+Cursors had shouted “*Extra omnes*”: fifty-seven cardinals and three-hundred-and-eleven conclavists had been immured in three galleries of the Vatican. All the ceremonies ordained in 1274 at the Council of Lyons by the Bull of Gregory X had been observed.
+The Sacred College was divided into factions. There were five candidates for the paparchy:﻿—Orezzo, Serafino-Vagellaio, cardinal-bishops: Ragna, Gentilotto, Fiamma, cardinal-presbyters. Then came groups representing divers nationalities. The French were Desbiens, Coucheur, Lanifère, Goëland, Perron, Mâteur, Légat, Labeur, cardinal-presbyters; and Vaghemestre, cardinal-deacon. The Germans were Rugscha, Zarvasy, Popk, Niazk, cardinal-presbyters. The Spaniards were Nascha, Sañasca, Harrera, cardinal-presbyters. The Erse were O’Dromgoole, O’Tuohy, cardinal-presbyters. The Italians were Moccolo, Agnello, Vincenzo-Vagellaio, cardinal-bishops: Sarda, Ferraio, Saviolli, Manco, Ferita, Creta, Anziano, Cassia, Portolano, Respiro, Riciso, Zafferano, Mantenuti, Gennaio, Bosso, Conella, del Drudo, di Petra, di Bonti, cardinal-presbyters: Macca, Sega, Pietratta, Pepato, della Volta, cardinal-deacons. The English and American cardinal-presbyters Courtleigh and Grace agreed to vote together: so did the Benedictine cardinal-presbyter Cacciatore, and the Capuchin and Jesuit cardinal-deacons Vivole and Berstein. The Portuguese cardinal-prior-presbyter Mundo, and the Bohemian cardinal-presbyter Nefski (who was carried in a litter) posed as independent voters. Cardinal-presbyter Capacitato was absent through the infirmities of age; and, as common report (to say nothing of common knowledge) credited him with the possession of the Evil Eye, Their Eminencies were thankful to think that the fingers, which they would need for inscribing their suffrages, need not be employed in making perpetual horns.
+Once walled-up, and the conclavists having been satisfied about their comical constitutional privileges, the cardinals spent the evening in visiting one another in their cells, in discussing the prospects of the five candidates, in canvassing for and promising suffrages. The five themselves were divided into two parties which Ferraio, who was a bit of a wag, denominated in an abstruse jest the Snarlers and the Mewers.
+
+===Chinese===
+
+喏：罗马的秘密会议（Conclave）里正在发生的是这么一回事。
+司仪们已离呼“*Extra omnes*”（闲杂人等一概退出）：五十七位红衣主教和三百一十一名会议随员被封进了梵蒂冈的三条廊厅。1274年里昂大公会议上格列高利十世谕令所规定的仪式，一样不落，全部举行完毕。
+神圣枢机团分成了派系。教宗大位有五位候选人：——奥雷佐、塞拉菲诺-瓦格拉约，两位主教级红衣主教；拉尼亚、真蒂洛托、菲亚马，三位司铎级红衣主教。随后是按国籍结成的集团。法国人是德比安、库舍尔、拉尼费尔、戈埃朗、佩龙、马特尔、莱加、拉伯尔，皆司铎级；外加助祭级的瓦格梅斯特尔。德国人是鲁格沙、扎尔瓦西、波普克、尼亚兹克，皆司铎级。西班牙人是纳斯卡、萨尼亚斯卡、哈雷拉，皆司铎级。爱尔兰人是奥德罗姆古尔、奥图伊，皆司铎级。意大利人有主教级的莫科洛、阿涅洛、温琴佐-瓦格拉约；司铎级的萨尔达、费拉约、萨维奥利、曼科、费里塔、克雷塔、安齐亚诺、卡夏、波托拉诺、莱斯皮罗、里奇索、扎费拉诺、曼特努蒂、真纳约、博索、科内拉、德尔德鲁多、迪彼得拉、迪邦蒂；助祭级的马卡、塞加、彼特拉塔、佩帕托、德拉沃尔塔。英格兰与美国的司铎级红衣主教考特利和格雷斯商定共同进退：本笃会的司铎级红衣主教卡恰托雷，同嘉布遣会和耶稣会的助祭级红衣主教维沃莱与伯恩斯坦，也结成了一体。葡萄牙的司铎级红衣主教芒多，和被人用肩舆抬着的波希米亚司铎级红衣主教涅夫斯基（Nefski），摆出独立投票人的姿态。司铎级红衣主教卡帕奇塔托因老病缺席；又因坊间传闻（更不必说尽人皆知的内情）说他生着一双邪眼，诸位主教大人为此暗自庆幸：他们填写选票要用的手指，总算不必分神去捏那常备不停的避邪角了。
+一砌死墙，随员们又把那几项滑稽的宪制特权争到手之后，红衣主教们便用那一晚彼此串 cells，估量五位候选人的前景，拉票、许票。五位候选人自己又分成两党，被略带诙谐的费拉约用一个冷面笑话命名为“吠党”与“嘶党”。
+
+===Original===
+
+A Roman tradition alleges that the letter *R* (the *litera canina*) exercises an indefinable influence over an election, in that it occurs in the family names of alternate pontiffs. Others declared this tradition to be grounded upon no more sure warranty than old wives’ fables (*anicularum lucubrationes*), Serafino-Vagellaio, Gentilotto, Fiamma, gave expression to that theory. Circumlocution aside, there was little to choose between the five. Luigi Orezzo was Cardinal-Bishop, Dean of the Sacred College, Chamberlain of the Holy Roman Church. Mariano Ragna was Secretary of State. Serafino-Vagellaio had been the favourite of a pontiff who had had all the world from which to choose. Hieronimo Gentilotto, nicknamed “The Red Pope” because he was Prefect of the Society for the Propagation of the Gospel in Foreign Parts, only had the Successor of the Fisherman as his superior. Domenico Fiamma, Archbishop of Bologna, was in the prime of vigorous life and famous for his brilliant intellect and noble mind.
+A cardinal is prohibited from voting for himself. Orezzo promised his suffrage to Ragna: Ragna, his to Orezzo: Snarlers should snarl at each other. Serafino-Vagellaio also promised his suffrage to Ragna, having the idea that an official is worthy of observance. But Gentilotto supported Fiamma: and Fiamma, Gentilotto.
+Morning saw mass and communion in the Pauline Chapel, and Their Eminencies proceeding to their thrones in the Xystine Chapel. A long silence came to pass. Fat wax tapers glimmered on the altar, on the screen, on the desk before each throne. So the cardinals waited, smoothing violet robes and the white uncovered rochets which indicated that supreme spiritual authority was devolved into their hands. No one was moved to speak. Election was not to be accomplished by the Way of Inspiration.
+Masters-of-ceremonies placed, on the table before the altar, two silver basons containing little paper billets. The names of the fifty-seven cardinals were written each on a little snip of parchment. The snips, rolled up, were tucked in holes in fifty-seven lead balls. The balls were dropped into a huge violet burse, one by one, counted by the electors. The burse was well-shaken; and Vaghemestre drew out three. The first bore the name Moccolo: the second, Popk: the third Harrera. Thus were elected the Cardinal-Scrutators.
+
+===Chinese===
+
+罗马有一则旧说，称字母*R*（所谓“犬吠字母”）对选举有某种说不清的影响，因为它隔代出现在历届教宗的姓氏里。另一些人则断言，这传统所凭的不过是老婆婆的夜话（*anicularum lucubrationes*）——塞拉菲诺-瓦格拉约、真蒂洛托、菲亚马都持此论。绕开迂回不谈，五人之间实在难分高下。路易吉·奥雷佐是主教级红衣主教、枢机团团长、圣罗马教会总务枢机。马里亚诺·拉尼亚是国务卿。塞拉菲诺-瓦格拉约曾是一位有过全世界可选之人的教宗的宠臣。希罗尼莫·真蒂洛托绰号“红教皇”，因为他掌海外传信部，头上只剩渔人的继承人一位上峰。多梅尼科·菲亚马，博洛尼亚总主教，正当盛年，以才思焕发、胸怀高洁著称。
+红衣主教不得投自己的票。奥雷佐把票许给拉尼亚：拉尼亚把票许给奥雷佐：让吠党人对吠去吧。塞拉菲诺-瓦格拉约也把票许给了拉尼亚，他素来认为官方人选值得照办。可真蒂洛托支持菲亚马：菲亚马呢，支持真蒂洛托。
+清晨，保罗礼拜堂里举行了弥撒和领圣体，随后诸位主教大人鱼贯入西斯廷礼拜堂登座。一阵长长的静默。粗蜡炬在祭台上、在屏风上、在每张座前的小几上幽幽地亮。红衣主教们就这样等着，抚平紫袍和敞开的白色罗衣——那白色表明至高的神权已交付在他们手中。无人起立发言。看来教宗不会由“灵感之道”产生。
+司仪们把两只盛着小纸票的银盆放上祭台前的桌。五十七位红衣主教的名字，各写在一张小羊皮纸片上。纸片卷起，塞进五十七颗铅球的孔里。铅球一颗颗投进一只硕大的紫色票囊，由选举人当场点数。票囊摇了个透；瓦格梅斯特尔摸出三颗。头一颗写着莫科洛：第二颗，波普克：第三颗，哈雷拉。检票红衣主教就这样选了出来。
+
+===Original===
+
+In turn, each cardinal provided himself with a blank billet from the silver basons: retired to his desk: and set about recording his suffrage. At the top of the billet, he wrote “I, Cardinal” and his name: folded it over: sealed it at each side. At the bottom he wrote his motto: folded it over: sealed it at each side. In the middle, he wrote “elect to the Supreme Pontificate the Most Reverend Lord my Lord Cardinal” and the name of the candidate to whom he gave his suffrage. Scratching of quills, splashing of scattered pounce, punctuated momentous silence. In obedience to the Bull of Gregory X, some made efforts to disguise their script. The results were hideous. Last, all folded their billets to about the breadth of an inch; and, in turn, each cardinal approached the altar, alone, holding his suffrage at arms’ length between the index and middle fingers of his right hand: bent his knee: rising, swore “I attest, before Christ, Who is to be my judge, that I choose him whom I think fittest to be chosen if it be according to God’s will.” A great gold chalice covered by a paten stood on the altar. Each cardinal laid his suffrage on the paten: tipped it until the suffrage slid into the chalice: replaced the paten; and returned to his throne.
+Cardinal-Scrutator Moccolo took the chalice by the foot: placed one hand on the paten: and shook, thoroughly to mix the suffrages. The Cardinal-Dean, the Cardinal-Prior-Priest, and the Cardinal-Archdeacon brought down the chalice to the table from which the billet-basons now had been removed. A ciborium stood there. The three Scrutators sat at one side of the table in face of the Sacred College. Harrera counted the suffrages, one by one, from the chalice into the ciborium. There were fifty-seven. A grateful sigh went up. A hitch would have invalidated the scrutiny, giving Their Eminencies the pains of voting and sealing and swearing over again. Moccolo drew out one suffrage: unfolded it without violating the sealed ends: discovered the name of the candidate to whom the vote was given; and passed it to Popk, who also looked at the name; and passed it to Harrera, who read the name aloud.
+Each cardinal had on his desk a printed list of the Sacred College. The names ran down the middle of the sheets. To right and left were horizontal lines on which a tally of the votes was kept.
+
+===Chinese===
+
+红衣主教们依次从银盆里取一张空白票：回到各自的小几前：着手写下自己的选举。票端写“我，红衣主教”某某之名：折起：两侧加封。票尾写自己的座右铭：折起：两侧加封。中段写“选举某某大人、我主红衣主教登圣座”，并写他投予选票的候选人之名。羽笔的沙沙、吸墨粉的簌簌，给这要紧的静默打着拍子。依照格列高利十世的谕令，有人还设法把笔迹改头换面。改出来的东西不忍卒睹。最后，众人把票折成一指来宽；红衣主教们依次单独走近祭台，右手的食指与中指远远夹着自己的选票：屈膝：起立，宣誓“我作证，在将要审判我的基督面前，我推举我认为最配当选的人，若此乃上帝的旨意。”祭台上立着一只覆圣盘的大金爵。每位红衣主教把选票搁上圣盘：倾侧，让票滑进爵里：复位圣盘：回座。
+检票人莫科洛执爵足：一手按住圣盘：摇匀选票。团长红衣主教、首席司铎红衣主教、总助祭红衣主教把金爵捧到桌上——桌上银盆业已撤去。桌上立着一只圣体盒。三位检票人在桌的一侧落座，面对枢机团。哈雷拉把选票一张一张从金爵数进圣体盒。五十七张。一声如释重负的长叹。若数出一张差错，整个投票便告作废，诸位主教大人就得重新投票、加封、宣誓，再受一遍罪。莫科洛抽出一张：不启两端的封，展开：看清此票所投之人：递给波普克，也看：再递给哈雷拉，由他高声唱名。
+每位红衣主教的几上都有一份枢机团 printed 名单。名字印在纸页正中，两侧各有一行行横线，用来记票。
+
+===Original===
+
+As Harrera published the names, he filed each billet, piercing the word “elect” with a needle through which a skein of violet silk was threaded. When all were filed, he tied a knot in the silk; and laid the bunch of suffrages on the altar.
+The Way of Scrutiny at first produced the usual result. The fifty-seven suffrages were so evenly distributed among the five candidates that no one was elected. Orezzo had eight, viz. Ragna, Moccolo, Agnello, Manco, Sarda, Macca, Pepato, di Petra. Ragna had thirteen, viz. Orezzo, Serafino-Vagellaio, Cacciatore, Vivole, Berstein, Nascha, Sañasca, Harrera, Ferita, Pietratta, Bosso, Sega, Conella. Serafino-Vagellaio had eleven, viz. his brother Vincenzo, Rugscha, Zarvasy, Popk, Niazk, Gennaio, Cassia, Anziano, Portolano, Creta, di Bonti. Gentilotto had twelve, viz. Fiamma, Desbiens, Coucheur, Lanifère, Goëland, Mâteur, Légat, Perron, Labeur, Vaghemestre, Zafferano, Mantenuti. Fiamma had thirteen, viz. Gentilotto, Courtleigh, Grace, O’Dromgoole, O’Tuohy, Saviolli, della Volta, del Drudo, Respiro, Riciso, Nefski, Ferraio, Mundo. The Way of Access showed that all still were of the same opinion; and that each expected the others to change theirs. A bundle of straw in the stove, the files of pierced suffrages laid thereon, and fire applied, produced the puff of smoke from the chimney in the Square of St. Peter’s which announced that the Lord God had sent no Pope to Rome that morning.
+The cardinals went to dine in their separate cells. After siesta and before prayers those who could walk took exercise in the galleries: others read the “Daily Office” with their chaplains. There was conversation, canvassing. In the evening, they sang *Veni Creator* and went to work again. Orezzo gained Anziano and Portolano, raising his total to ten. The nine French and the two Erse, with Ferita, Bosso, Pietratta, Sega, Conella, acceded to Ragna, raising his total to twenty-four. Serafino-Vagellaio kept but five supporters, viz. his brother and the four Germans. Gentilotto lost the nine French: but gained Gennaio, di Bonti, Cassia, Creta, bringing his total to seven. The defection of the two Erse reduced Fiamma’s adherents to eleven. And once more the puff of smoke emptied the Square of St. Peter’s.
+Private conferences occupied time: candles burned late into the night. Violet silk robes susurrated between violet serge curtains everywhere.
+
+===Chinese===
+
+哈雷拉每唱一名，就用一枚穿着紫丝线的长针，从票上的“选举”一字穿过，把票串起。全部串完，他把丝线打上结；把这一東选票搁上祭台。
+“审查之道”头一轮照例毫无结果。五十七张选票在五位候选人之间摊得那么匀，谁也当不上。奥雷佐得八票，即拉尼亚、莫科洛、阿涅洛、曼科、萨尔达、马卡、佩帕托、迪彼得拉。拉尼亚得十三票，即奥雷佐、塞拉菲诺-瓦格拉约、卡恰托雷、维沃莱、伯恩斯坦、纳斯卡、萨尼亚斯卡、哈雷拉、费里塔、彼特拉塔、博索、塞加、科内拉。塞拉菲诺-瓦格拉约得十一票，即他的兄弟温琴佐、鲁格沙、扎尔瓦西、波普克、尼亚兹克、真纳约、卡夏、安齐亚诺、波托拉诺、克雷塔、迪邦蒂。真蒂洛托得十二票，即菲亚马、德比安、库舍尔、拉尼费尔、戈埃朗、马特尔、莱加、佩龙、拉伯尔、瓦格梅斯特尔、扎费拉诺、曼特努蒂。菲亚马得十三票，即真蒂洛托、考特利、格雷斯、奥德罗姆古尔、奥图伊、萨维奥利、德拉沃尔塔、德尔德鲁多、莱斯皮罗、里奇索、涅夫斯基、费拉约、芒多。“附议之道”表明众人主意未改；而人人都指望别人改主意。炉膛里塞上一東稻草，串好的选票搁上去，点火——圣彼得广场的烟囱里便腾起那股烟，昭告主上帝那天早晨没有给罗马送来教宗。
+红衣主教们各自回 cells 用饭。午憩之后、晚祷之前，走得动的沿廊厅遛弯：其余的同专职司铎念“每日课”。少不了寒暄与运动票。晚间，众人唱过《造物主圣神颂》，再度开工。奥雷佐拉来安齐亚诺和波托拉诺，票数升至十。九位法国人同两位爱尔兰人，携费里塔、博索、彼特拉塔、塞加、科内拉，附议拉尼亚，使其票数升至二十四。塞拉菲诺-瓦格拉约只剩五票，即他的兄弟和四位德国人。真蒂洛托丢了九个法国人：却收进真纳约、迪邦蒂、卡夏、克雷塔，凑足七票。两位爱尔兰人倒戈，菲亚马的人马剩了十一。于是又一股烟，清空了圣彼得广场。
+密谈占去了时日：蜡烛燃到深夜。紫绸袍在紫呢帷幔间处处簌籁。
+
+===Original===
+
+There were colloquies, hints, exhortations, arguments, promises, promises dictated, suggested, given. Ragna took the opinion of his friends concerning a commodious pontifical name. Vivole offered him “Formosus the Second” and a pinch of Capuchin snuff out of the pages of his breviary: but Berstein preferred “Aloysius the First.” The Secretary of State would bear both in mind. Cohesion in clots began. The French, Germans, Spaniards, and Erse, already were united in four groups. What the leader of each group would do, the nine, the four, the three, and the two would do. By demonstrating that cardinal-deacons occasionally were raised to Titles, or Suburban sees, by Popes Whom they had elected, Cardinal-Archdeacon Macca collected a little diaconal fraction of four, himself, Pietratti, Sega, and Pepato. Ten Italians, viz. Conella, Manco, di Petra, Ferita, Creta, Cassia, Gennaio, di Bonti, Sarda, Bosso, agreed to vote together. Mundo refused to join the Spaniards; and Nefski, the Germans, on account of sundry events in Poland. Ferraio, Archbishop of Milan, would stick to Fiamma under all circumstances, because they both had been raised to the cardinalature together. Saviolli threw in his lot with the Celtic and American cardinals. Della Volta was in sympathy with Saviolli and his friends. Del Drudo delivered himself of the cryptic sentence that one who had been a majordomo ought to know a fresh egg from a stale one. And Cardinal-Vicar Respiro, and Riciso, Archbishop of Turin, agreed with del Drudo.
+So in the morning the third capitular assembly revealed an extraordinary state of affairs. Orezzo lost all his supporters but four, viz. Moccolo, Agnello, Anziano, Portolano. Serafino-Vagellaio lost all votes except his brother’s. Gentilotto lost all but three, viz. Fiamma, Zafferano, Mantenuti. Fiamma retained his loyal eleven. And Ragna began to score. First, he kept Orezzo and Serafino-Vagellaio, the Benedictine, the Capuchin, the Jesuit, and the three Spaniards. The nine French (for a wonder) remained constant to him for two consecutive days. So did the two Erse: indeed O’Tuohy, who as a student had vowed that he never would look a woman in the face, (and kept his vow,) was as persistent as he had been when Leo XIII had tried to force him into the primacy of Eblana in the teeth of electors who rejected him.
+
+===Chinese===
+
+会谈、暗示、劝诫、争论、许诺，口授的、暗示的、给出的许诺，应有尽有。拉尼亚向朋友们征求意见，问起一个合用的教宗名号。维沃莱从日课经的书页里捻出一撮嘉布遣鼻烟奉上，附赠“福尔摩苏斯二世”一名：伯恩斯坦则属意“路易一世”。国务卿把两个都记下了。集团开始凝结。法国人、德国人、西班牙人、爱尔兰人，早已各自抱成四团。每团的头怎么做，那九票、四票、三票、两票便怎么做。总助祭红衣主教马卡引证说，助祭级红衣主教偶或蒙他们所选出的教宗擢升领衔司铎或城郊主教区，就此拢来一小撮助祭派四人：他自己、彼特拉塔、塞加、佩帕托。十位意大利人，即科内拉、曼科、迪彼得拉、费里塔、克雷塔、卡夏、真纳约、迪邦蒂、萨尔达、博索，约好一致投票。芒多拒绝并入西班牙人；涅夫斯基则因波兰的种种旧事，不并入德国人。米兰总主教费拉约无论如何力挺菲亚马，因为他们俩是同年升的枢机。萨维奥利把自己归入了凯尔特与美国红衣主教那一伙。德拉沃尔塔同萨维奥利及其朋友们声气相通。德尔德鲁多抛出一句玄语：当过大总管的人，总该分得清鸡蛋的新陈。代理主教雷斯皮罗和都灵总主教里奇索，都对德尔德鲁多深表赞同。
+于是到了早晨，第三场正式集会呈现出一番奇观。奥雷佐丢了全部票，只剩四张，即莫科洛、阿涅洛、安齐亚诺、波托拉诺。塞拉菲诺-瓦格拉约除兄弟一票外全军尽没。真蒂洛托只剩三票，即菲亚马、扎费拉诺、曼特努蒂。菲亚马保住了忠心的十一票。而拉尼亚开始得分了。首先，他留住奥雷佐与塞拉菲诺-瓦格拉约，留住本笃会士、嘉布遣会士、耶稣会士和三位西班牙人。九个法国人（稀军事）一连两天对他不离不弃。两位爱尔兰人也如此：奥图伊当年做学生时曾立誓永不直视女人面孔（誓言守住了），此刻的固执，一如当年利奥十三世硬要 he 上都柏林大座、而选举人们拒不从命时他的那副固执。
+
+===Original===
+
+The four Germans, the four deacons, and the decade of Italians also joined Ragna, whose tally went in jumps (so to speak) from two, to five, and eight, and seventeen, and nineteen, and twenty-three, and twenty-seven, and thirty-seven﻿—
+According to the Constitution of Alexander III, made at the Council of Lateran in the year of the Fructiferous Incarnation of the Son of God MCLXXX, and confirmed by subsequent Bulls of Gregory XV and Urban VIII, the votes of two-thirds of the cardinals present at the Scrutiny are required for the election of a Pope. Not one of Their Eminencies was ignorant of the fact that two-thirds of fifty-seven is thirty-eight. Wherefore, when the tallies showed thirty-seven votes for Ragna, and the Junior Scrutator stood up with just one more billet in his hand, some began stertorously to breathe through their noses: some went mauve and some magenta: while those of a phlegmatic habit of body reached for the cords of the canopies above their thrones, which descend at the manifestation of Christ’s Vicar.
+Harrera read the name “Ragna.”
+What happened next happened very quickly. The Scrutators broke the seals of the billets one by one; and Harrera read aloud the names of the electors as well as the name of the elected. At the thirteenth, he read, “I, Cardinal Mariano Ragna, elect to the Supreme Pontificate the Most Reverend Lord my Lord Cardinal Mariano Ragna.”
+This was a horrid example of the clever strong man, who loses control of his directive faculty, in the moment of excitement. No one could have done such a thing out of wilful wickedness: for the stringency of conclavial regulations effectually denies success to nefarious practices. Everyone knows that. The Secretary of State, by voting for himself just when he was on the verge of achieving the most tremendous of all ambitions, forfeited his own suffrage; and his election was nulled by defect of a single vote. What passions dilacerated his breast, God only knows. He shut-up himself in his cell during the rest of the day, horribly snarling. Orezzo, who injudiciously went to sympathize, suddenly came-away mouthing and tottering.
+The fourth Scrutiny began to show how unpardonable a mistake is. Ragna’s ten Italians and four Germans fled to the faction of Fiamma. Ragna himself voted for Serafino-Vagellaio.
+
+===Chinese===
+
+四个德国人、四位助祭、那一打意大利人也投奔了拉尼亚，他的票数便（不妨这么说）一路跳着涨——从两票到五票，到八票，到十七，到十九，到二十三，到二十七，到三十七——
+按亚历山大三世 1180 年（天主圣子丰产之年）拉特兰会议所定、复经格列高利十五世与乌尔班八世谕令确认的宪制，当选教宗须得与会红衣主教三分之二的票。五十七的三分之二是三十八，这一点诸位主教大人无人不晓。于是，当唱票计到拉尼亚三十七票、而初级检票员手里还捏着最后一张票站起来时，有人开始用鼻子发出鼾似的粗声：有人憋成绛紫，有人憋成品红：而体格偏黏液质的几位，已经伸手去够座顶华盖的绳索——基督代表一经显扬，华盖便要放落。
+哈雷拉唱出了“拉尼亚”。
+接下来的事来得飞快。检票人把选票的封一枚一枚拆开；哈雷拉把投票人和当选人的名字一一唱出。唱到第十三张，他念道：“我，红衣主教马里亚诺·拉尼亚，选举至敬大人、我主红衣主教马里亚诺·拉尼亚登圣座。”
+这是一个鲜活的例子：强者聪明一世，却在得意的一霎丢了方向感。存心作恶谁也干不出这种事：秘密会议规章之严，早把一切鬼蜮成功的路堵死。这一点人人皆知。国务卿在即将到手人间最大野望的一刻投了自己的票，就此 forfeit 了自己的那一票；他的当选因一票之缺而作废。那一刻撕扯他胸膛的是怎样一番激愤，只有上帝知道。当天余下的时辰他把自己锁在 cell 里，狺狺地低吠。奥雷佐不知深浅跑去慰问，出来时口吐白沫、脚下踉跄。
+第四轮投票开始显出这个错有多不可饶恕。拉尼亚的十个意大利人和四个德国人逃向菲亚马一党。拉尼亚自己投了塞拉菲诺-瓦格拉约。
+
+===Original===
+
+The tally gave Orezzo four: Ragna, twenty-three: Serafino-Vagellaio, two: Gentilotto, three: Fiamma, twenty-five.
+In the fifth Scrutiny, desertions from Ragna continued. The French nine voted for Orezzo: the three Spaniards for Gentilotto. The tally gave Orezzo thirteen: Ragna eleven: Serafino-Vagellaio, two: Gentilotto, six: Fiamma, twenty-five.
+And now the French began to be flighty. In the sixth Scrutiny, they were seen to have dashed from Orezzo to Gentilotto, making the tally of Orezzo four: of Ragna, eleven: of Serafino-Vagellaio, two: of Gentilotto, fifteen: of Fiamma, twenty-five.
+Little suburban boys formerly used to satiate their emotions with a phrenetic and turbulent pastime called General Post. The seventh Scrutiny indicated a conclavial propensity for a verisimilar species of energetic dissipation. The four cardinal-deacons, evidently despairing of Ragna, left him. So did the two Erse cardinal-presbyters. The diaconate went over to Gentilotto, who lost the French to Serafino-Vagellaio. The Erse voted for the Cardinal-Chamberlain. The seventh puff of smoke from the chimney in the Square of St. Peter’s was caused by the burning of fifty-seven suffrages allotted thus: Orezzo 6: Ragna 5: Serafino-Vagellaio 11: Gentilotto 10: Fiamma 25.
+Confabulations, to say naught of protocols, became the order of the day and night. No new candidate was forthcoming. The five candidates flatly refused to retire, or to alter the disposition of their suffrages. Moccolo, Agnello, Anziano, Portolano, refused to desert Orezzo. Zafferano and Mantenuti refused to abandon Gentilotto. Vincenzo-Vagellaio refused to be false to his brother. The Benedictine, the Capuchin, and the Jesuit, refused to forsake Ragna. Fiamma’s stalwart twenty-five excited disgust. Ringed and middle fingers were protruded at it. Although there was not a single clean-bred Englishman in its ranks, it was said to be getting “quite English”; and that is a very bitter taunt in the Vatican when the Quirinale is notoriously Anglophile. As for the Portugal Mundo, its leader﻿—well, everyone knows that Portugal has been in the King of England’s pocket since the Lisbon extravaganza, said Sañasca. As for the Germans﻿—well, everybody knows that Prussians are just as bestially cynical as Jonbulls, said Coucheur.
+
+===Chinese===
+
+计票结果：奥雷佐四票：拉尼亚二十三：塞拉菲诺-瓦格拉约两票：真蒂洛托三票：菲亚马二十五。
+第五轮，拉尼亚的人继续流失。法国九票改投奥雷佐：西班牙三票改投真蒂洛托。计票结果：奥雷佐十三：拉尼亚十一：塞拉菲诺-瓦格拉约两票：真蒂洛托六票：菲亚马二十五。
+如今法国人开始轻狂起来。第六轮里，只见他们从奥雷佐一跃扑向真蒂洛托，把票数变成：奥雷佐四票：拉尼亚十一：塞拉菲诺-瓦格拉约两票：真蒂洛托十五：菲亚马二十五。
+城郊的顽童从前有一种癫狂喧闹的游戏消遣他们的感情，名叫“换邮局”。第七轮投票显示，秘密会议里也颇有人好这一口类似的热闹。四位助祭级红衣主教眼看拉尼亚无望，弃他而去。两位爱尔兰司铎级红衣主教也走了。助祭们投奔真蒂洛托，而真蒂洛托丢了法国人，他们去了塞拉菲诺-瓦格拉约。爱尔兰人投了总务枢机。圣彼得广场烟囱里升起的第七股烟，由五十七张如此分派的选票烧成：奥雷佐六：拉尼亚五：塞拉菲诺-瓦格拉约十一：真蒂洛托十：菲亚马二十五。
+密谈自不消说，连议定书都成了昼夜的日课。新候选人无人出列。五位候选人死也不肯退，也不肯改动自己的票。莫科洛、阿涅洛、安齐亚诺、波托拉诺，不肯背弃奥雷佐。扎费拉诺和曼特努蒂不肯抛下真蒂洛托。温琴佐-瓦格拉约不肯对兄弟变心。本笃会士、嘉布遣会士和耶稣会士，不肯撇下拉尼亚。菲亚马那坚强的二十五票惹人厌恶。有人朝它伸出戴戒指的指头和中指。虽说那一伙里没有一个血统纯粹的英格兰人，却被说成“越来越英国”——在梵蒂冈，这是顶刻毒的骂名，尤其当奎里纳莱分明亲英的时候。至于葡萄牙的芒多是那伙人的头——哼，谁不知道自打里斯本那场闹剧之后，葡萄牙就一直揣在英王口袋里，萨尼亚斯卡说。至于德国人——哼，谁不知道普鲁士人同约翰牛一样畜生般刻毒，库舍尔说。
+
+===Original===
+
+The Franco-Hispano-Erse faction was quite ready to go anywhere and vote for anybody who was not “English.” The deacons, on the contrary, remembered that England was very much the fashion; and began to have respect unto the twenty-five. But the Way of Scrutiny failed, and the Way of Access also failed, to produce a pontiff. Fiamma’s tally rose to twenty-nine by the accession of the diaconate. The Franco-Hispano-Erse alliance attached itself by fits and starts to Orezzo, to Ragna, to Serafino-Vagellaio, to Gentilotto: but the indispensable two-thirds of fifty-seven never was attained. And, after a week of errancy, Their Eminencies thought that the whole affair was rather tiresome.
+Ragna’s massive prognathous jaw, the colour of porphyry, bulged in emitting a suggestion. As the College seemed unlikely to come to any agreement, why not elect an old man, who, in the course of nature, only could live a year or two, and whose demise would necessitate another Conclave at an early date? He unselfishly would designate Orezzo. There, for example, was a cardinal to whom the paparchy was by way of being owed since 1878, when he actually had lost it to Leo. Let Orezzo now be elected; and, during his brief pontificature, let the Most Eminent Lords devote their energies towards arrangements for giving him a generous glorious and enlightened successor, who, in this reactionary age, was experienced in all the devious subtleties of secular diplomacy, and who was under sixty-five years old.
+The Sacred College rejected the bare idea. What! Elect a Pope who, out of sheer personal antipathy, would make it his business to annul the policy of Leo? What! elect a Pope who had spent more than a quarter of a century in composing and reciting litanies of complaints against Leo’s management of the Church? What! Elect a Pope who had proved himself to be purely barbarian by the ferocity of his ritual tapping on the forehead of the dead Leo? *Di meliora!!*
+Ragna adroitly disclaimed a personal predilection for Orezzo. That idea was dismissed.
+“Then what?” was the general question.
+“The Way of Compromise,” cooed Vincenzo-Vagellaio.
+There was another capitular session in the Xystine Chapel. By means of the snips of parchment, the lead balls, the huge violet burse, nine cardinals were chosen by lot and appointed as Cardinal-Compromissaries.
+
+===Chinese===
+
+法国-西班牙-爱尔兰一党巴不得投给任何人，只要不“英国”。助祭们却相反，记着英国正大行其道；开始对那二十五票肃然起敬。可是审查之道败了，附议之道也败了，教宗仍产不出来。助祭们入伙，菲亚马的票数升到二十九。法西爱联盟忽而附奥雷佐，忽而附拉尼亚，忽而附塞拉菲诺-瓦格拉约，忽而附真蒂洛托：可五十七的三分之二那道必不可少的门槛，始终迈不过去。游荡了一个星期之后，诸位主教大人觉得整桩事情实在有点烦人了。
+拉尼亚那副斑岩颜色的巨颚一鼓一鼓，吐出一条建议。枢机团既然看不出团结的指望，何不选一位老人家？顺乎天理，老人家不过再活一两年，他一驾崩，早早再开一场秘密会议便是。他愿意无私地指定奥雷佐。瞧，那不就是一位自 1878 年起教宗大位便欠着他的人么——那一年他当真输给了利奥。如今就选奥雷佐；在他的短短任内，请至敬的列位大人把力气花在安排上，给他预备一位慷慨、光荣、开明的继任者——在这个反动年代里深谙世俗外交全部迂回机巧、年纪又不满六十五的那一种。
+神圣枢机团连这个主意本身都回绝了。什么！选一位教宗，纯出于私人积怨，专以推翻利奥的政策为务？什么！选一位教宗，四分之一个多世纪以来专事炮制并诵读控诉利奥治教无方的连祷？什么！选一位教宗，凭着他在亡故利奥额头上敲仪式叩首的那股狠劲，已自证是个纯粹的蛮子？*Di meliora!!*（愿神降福于更好的事吧！）
+拉尼亚机灵地撇清自己对奥雷佐的偏私。那个主意就算过去了。
+“那怎么办？”这是众口一词的问。
+“妥协之道，”温琴佐-瓦格拉约柔声道。
+西斯廷礼拜堂里又开了一回正式集会。照旧是羊皮纸片、铅球、大紫票囊，抽签选出九位红衣主教，任命为全权代表。
+
+===Original===
+
+Singularly enough they were Courtleigh, Mundo, Fiamma, Grace, Ferraio, Saviolli, Nefski, Gentilotto, and della Volta. The College executed a compromise in writing, no one contradicting or opposing it, whereby these nine were invested with absolute power and faculty to make provision of a pastor for the Holy Roman Church.
+The Compromissaries conferred. To begin with, they mutually protested that they would not be understood to give their consent by all sorts of words or expressions which might fall from them in the heat of debate, unless they expressly set the same down in writing. Then, they looked whole inquisitions one at another, saying nothing. And, after half-an-hour they adjourned till the morrow: gathered up their trains; and swept each to his separate cell. Stupid conclavists tried to read their expressions. As well try to find out his thoughts from the sole of his unworn shoe as from the face of a cardinal. The cardinalitial mask is as superior (in impenetrable pachydermatosity) to that of the proverbial public-schoolboy, as is the cuticle of a crocodile to that of *pulex irritans*.
+The task of the Compromissaries was too onerous to be begun until a chaos of ideas had been set in order. Gentilotto and Fiamma paced up and down the galleries together. Acceptance of their present office had nullified their chances of the triple crown. Either would have worn that gladly and well: neither was inclined to struggle for it. The Scrutinies dreadfully had annoyed their dignity, the pure and gentle dignity of Gentilotto, the radiant opulent dignity of Fiamma. To have escaped from the sweaty turmoil of competition satisfied them. Ferraio joined them in their perambulation: joined his ideas and sympathies to theirs. Mundo paid a visit to Courtleigh, and heard his confession: the Cardinal of Pimlico had no use for the conclavial confessor, who was a Jesuit. Nefski, pallid and wan, tried a little walk by the aid of the arm of della Volta: and afterwards, those two said mattins and lauds together. Saviolli sat-out the evening in Grace’s cell, chatting about the Monroe Doctrine. Courtleigh sat alone in his cell: his hands were on the arms of his chair: his gaze was fixed on the flame of the candle. His thoughts whirled: eddyed: and were still. He fell asleep. His brother, who was his chaplain, peered through the violet curtains, inquiring his needs.
+
+===Chinese===
+
+说来也怪，抽出的正是考特利、芒多、菲亚马、格雷斯、费拉约、萨维奥利、涅夫斯基、真蒂洛托和德拉沃尔塔。枢机团以书面形式立下妥协案，无人异议，无人反对：九人由此获得绝对的权柄与权能，为圣罗马教会安排一位牧者。
+全权代表们开始会商。开宗明义，他们彼此声明：辩论火热之际脱口的一切言辞，一概不作同意论，除非明文写定。然后，他们整场整场地互相打量，一言不发。半个钟头后休会，明日再议：各自拢起衣裾；分头奔回各自的 cell。愚蠢的随员们想从他们脸上读出点什么。想从一位红衣主教脸上读出心思，还不如从一只没上过脚的鞋底上去读。主教级的脸谱，其皮相之不可穿透，比那句名言里的公学学生高出一头，恰如鳄鱼的表皮高过跳蚤的表皮。
+全权代表们的担子太重，不先把混沌的念头理出个次序，便无从下手。真蒂洛托同菲亚马在廊厅里并肩踱步。接受了眼下这份差事，他俩的三重冠便算完了。两人谁都会戴得愉快而像样：谁也不打算去争。历轮投票狠狠地硌了他们的尊严——真蒂洛托那纯粹温文的尊严，菲亚马那光彩丰盈的尊严。能从竞逐的汗臭乱局里抽身，他们已然满足。费拉约加入他们的踱步：把他的主意与同情并入他们的一路。芒多拜访了考特利，听他告解：平利科的红衣主教用不着会议的告解司铎，那是个耶稣会士。涅夫斯基苍白孱弱，扶着德拉沃尔塔的胳膊小小走了几步：事后那两位一同念了夜课与晨赞。萨维奥利在格雷斯的 cell 里坐了一晚上，聊门罗主义。考特利独自坐在 cell 里：双手搭在椅臂上：目光钉在烛火上。他的思绪打着旋：打着旋：静了下来。他睡着了。他那位当专职司铎的弟弟隔着紫帷幔张望，问他需要什么。
+
+===Original===
+
+He needed nothing﻿—perhaps he would do a little writing before saying his night-prayers. Monsignor John placed a dispatch-box on the table, a couple of new candles on the prickets; and retired. Anon, His Eminency opened the box with a miniature gold key hinged to the underside of the bezel of his cameo ring; and meditatively turned over and over his archiepiscopal correspondence. One packet of letters seemed to fascinate him. He held it in his hands for a long time, fixedly regarding it. He untied the vermilion ribbon; and began to read. He had read these letters before, just before he entered the Conclave. He would read them again now: reading helps thought: it is as a strong arm supporting feeble steps: it is as the pinions upon which thought can fly: or it is inspiration. Cardinal Courtleigh read a dozen pages or so. Then he sat with his chin in his hand, gazing again at the candle-flame. His thoughts were flying. They were quite personal, quite unconnected with his present situation or his present office. Orezzo, Ragna, and Serafino-Vagellaio, engaged the Compromissaries in conversations wherever they met them, in doorways, on promenades: quite often they called to make perfectly certain that they lacked no conveniences in their cells.
+Morning and evening conferences were occupied by long discussions on the merits of the three remaining candidates, and of the other five-and-forty cardinals. The predilections of the Powers were passed in review. The ambassador of the Emperor had notified that Austria would look favourably upon Rugscha. But to think of that old man﻿—born in 1818﻿—nearly ninety years old﻿—oh, quite impossible. The Siege of Peter needed no more senility, but rather juvence. Old men were so obstinate, much more obstinate than headstrong youth. The ambassador of the Catholic King had urged the claims of the Archbishop of Compostella. True, that one was not so old﻿—but, threescore years and ten﻿—is it not the Psalmist’s limit?
+And did any of Their Eminencies desire to assist at another Conclave, (say) within the next five years? Their Eminencies had had enough of Conclaves to last them for the span of their mortal lives. The French ambassador had made no recommendation, seeing that the Commune had recalled him, torn him out of the train at Modane on the French frontier and sliced him in pieces.
+
+===Chinese===
+
+他什么都不需要——或者，念晚课之前他要写点东西。若望蒙席把一只公文箱放上桌，一对新蜡烛插上烛钉；退了出去。随后，主教大人用嵌在浮雕戒指底座背面的小金钥匙打开箱子；把他的总主教通信翻来覆去、若有所思地捻。其中一東信像是有魔力。他捧在手里很久，定定地看着。他解开朱红丝带；开始读。进秘密会议前夕他刚读过这些信。此刻他要再读一遍：阅读助人思考：它像一只有力的胳膊搀住虚浮的脚步：它像思想的翅羽：或者，它就是灵感。考特利红衣主教读了十几页。随后他手托下颏坐了半晌，重又凝望烛火。他的思绪在飞。全是私事，同他眼下的处境、眼下的职务毫不相干。奥雷佐、拉尼亚和塞拉菲诺-瓦格拉约，在廊厅里、在门口，一见这几位全权代表便缠住攀谈：还不时长趋他们的 cells，务求确证诸公起居无所欠缺。
+晨昏两会，尽在长谈三位余下候选人的优劣，兼及其他四十五位红衣主教。列强的好恶也被一一过目。皇帝的大使已照会：奥地利属意鲁格沙。可想想那位老人——生于1818年——年近九十——哦，万万不可。圣彼得的宗座不需要更多老态，倒需要少壮。老人固执，比任性的青年固执得多。天主教国王的大使则荐康波斯特拉总主教之贤。诚然，那位不算太老——可古稀之寿——不正是圣咏作者划下的限度？
+而诸位主教大人可有哪一位愿意（比如说）在今后五年之内再陪一场秘密会议？诸位主教大人此生此世的秘密会议已经开够了。法国大使没有荐任何人：因为公社已把他召回，在法国边境的莫达讷把他从火车上拖下来，剁成了几段。
+
+===Original===
+
+Portugal had plumped for Mundo, who declared himself unwilling to accept, and as Compromissary incapable of accepting, the paparchy.
+Italy﻿—m‑ym‑ym‑ym‑ym﻿—well, Italy? A geographical expression: no more. Now then the others. The German Emperor? His Majesty had nominated Courtleigh. Now why? The Cardinal of Pimlico, smiling, really did not know. He was much obliged, he was sure. Perhaps the young man thought that, by nominating one of his own uncle’s subjects (and a very unworthy one) he would induce his said uncle to return the compliment and nominate a German. And would the uncle so oblige? Courtleigh thought not. The aforesaid uncle was quite as self-willed as, and infinitely more tactful than, and the last person in the world to let his leg be pulled by, his imperial nephew. Well then what was the King of England’s attitude? Courtleigh did not know: but he believed﻿—indeed he had had it from Mr. Chamberlain﻿—Yes, and the Lord Chamberlain said?﻿—Not the Lord Chamberlain:﻿—Mister Chamberlain﻿—the Prime Minister﻿—had said that His Majesty was not by way of meddling with matters which did not concern him. The Compromissaries pronounced the King of England’s conduct to be most observable. And the Cardinal of Pimlico added that in any case he (as a Compromissary) was ineligible: while the Cardinal of Baltimore calculated that America also would stand out of this deal.
+A definite decision evaded capture. Satisfaction seemed to be such a very long way up in the air. Not one of the nine was sensible of an overwhelming irresistible impulse to select any particular individual as Pope. That is such an invidious undertaking: the spirit faints at its immensity. But the Compromissaries subconsciously were drawing near and nearer to each other, and away from the rest, who, in their turn cohered in curiosity. The fourth conference was an unusually futile one. Mundo frankly and abruptly stated his conviction that the Lord God was not intending Himself to take a Vicegerent out of the Sacred College: whereat Their Eminencies laughed; and adjourned, conversing of other and secular affairs.
+Courtleigh went out on della Volta’s arm. “Eminency,” he said, “I have known you now for nearly twenty years: and, whenever I see you, I always fancy that I have met you somewhere in other circumstances. You have never been in London? I thought not.
+
+===Chinese===
+
+葡萄牙一口咬定芒多，可芒多声明自己不愿受选，而且身为全权代表，依例不能受选教宗大位。
+意大利嘛——嗯-嗯-嗯-嗯-嗯——意大利怎么说？一个地理名词：仅此而已。再数旁人。德皇呢？陛下提名了考特利。何以见得？平利科红衣主教含笑，实在无从知晓。他很承情，这是当然的。也许那位年轻人想，提一位他伯父的臣民（而且是很不配的一位），可诱他那位伯父投桃报李，也提一位德国人。那伯父会这么卖面子吗？考特利认为不会。前述伯父同他那位皇帝侄儿一样刚愎，却圆通百倍，是天底下最不肯让人牵着鼻子走的人。那么英王态度如何？考特利不知道：但他相信——确实，这话他得自张伯伦先生——是吗，掌礼大臣怎么说？——不是掌礼大臣：——是张伯伦先生——首相——说过，陛下无意插手与他无干的事务。全权众公一致称英王此举深可玩味。平利科红衣主教补充说，无论如何，他本人（身为全权代表）不合受选；而巴尔的摩红衣主教则算定，美国也无意入局。
+一个明白的决定总抓不到手。满意像悬在天上很远的地方。九人中没有一个感到那股压不住、拗不过的冲动，要把某一位特定的人选为教宗。那是顶遭人忌的差事：事情太大，叫人心里发虚。可这九位全权代表在潜意识里彼此越靠越近，同其余的人越离越远；其余的人呢，也好奇地抱成了团。第四次会议开得格外没结果。芒多直统统地说，他认定主上帝并不打算从枢机团里给自己选一位代理人：诸位主教大人间哄然而笑；随即散会，扯起世俗闲篇。
+考特利挽着德拉沃尔塔出来。“大人，”他说，“我认识您快二十年了：每次见到您，我总觉得在别的什么场合见过您。您从没到过伦敦？我想也没有。
+
+===Original===
+
+And I suppose you haven’t what they call a Double? I don’t mean that your type is common. Far from it. But, at times, I seem﻿—You remind me of﻿—And yet I do not know of whom﻿—”
+And another night enshrouded the palace on the Vatican Hill.
+As Cardinal Courtleigh was trying to shave himself next morning, the phantom of his friend della Volta invaded his mental vision: suddenly, resemblance and remembrance clashed together striking a spark. By the light of it, he saw and knew﻿—something. He laughed shortly: and grew grave. He was deeply engrossed with his dispatch-box until the hour of conference. The matters which he laid before the other Compromissaries caused several precedents to be set aside and some to be created. And, at 9 p.m., forty-two cardinals, wearing the habits of ordinary priests, drove away in cabs towards the railway-station: while the Cardinal-Chamberlain unlocked the inside of the door of the Conclave. Hereditary-marshal Ghici, summoned from his watching chamber to unlock the outside, was flabbergasted by an invitation to declare whether the Vatican was a prison for cardinals as well as for popes? He did hate being mocked by a boiled lobster!
+Fifteen comparatively speechless Eminencies spent a few weeks there in quiet leisure, reading in the library, admiring the pictures and the sculptures, sometimes strolling in the gardens. One of them seriously began to study botany; and the Cardinal-Dean, with a view to a future Bull, composed a very scathing indictment of that hypocritical anomaly called Christian Socialism. And all the time the pontifical army guarded the inside of every entrance, fraternizing through the gratings with the national army outside. But special correspondents of the London newspapers in Rome munched vacuity and excreted fibs, after their kind.
+By twos and threes, plain (but very dignified) priests arrived: were admitted; and changed black for violet. One did not change. He was only Cardinal Courtleigh’s new chaplain. The door of the Conclave was locked on both sides and bricked-up again.
+Ensued another session of the Compromissaries, when their authentic act was put into prescribed form by apostolic prothonotaries. Ensued a final capitular assembly, in which the Act of the Compromise was published.
+
+===Chinese===
+
+我猜您也没有他们所谓的‘分身’？我不是说您这副长相寻常。远非如此。可时常，我似乎——您叫我想起——可我又想不起是谁——”
+又一个夜幕罩住了梵蒂冈岗上的宫阙。
+第二天早晨，考特利红衣主教正刮着胡子，他朋友德拉沃尔塔的身影撞进他的脑海：骤然间，相似与记忆碰在一处，迸出一粒火星。借着这点光，他看见并认出了——一件事。他短促地笑了一声：随即肃然。到开会时辰之前，他一直埋头在那只公文箱里。他摆在其余全权代表面前的事由，叫几项成例靠了边，又立起了几项新的。晚上九点，四十二位红衣主教穿起普通司铎的服装，分乘出租马车驶向车站：与此同时，总务枢机打开了秘密会议大门的里侧。奉召从守望室来开外侧门锁的世袭元帅吉奇，被一句问话问得目瞪口呆：梵蒂冈监禁红衣主教，是否也同监禁教宗一样？他顶恨让一只煮熟的龙虾揶揄！
+十五位相对无言的主教大人在那里安安静静消磨了几个星期，图书馆里读书，赏画观雕，偶尔在园中散步。有一位正正经经研究起植物学来；团长红衣主教则为一道未来的谕令打腹稿，撰写了一份痛斥那叫作基督教社会主义的伪善怪物的雄文。而这一切的全程，教廷军队守着每道入口的内侧，隔着栅栏同外面的国家军队称兄道弟。伦敦各家报纸驻罗马的特派记者们，则照着本行的老样子，咀嚼空虚，排遣谎话。
+三三两两，衣着朴素（却极有威仪）的司铎们陆续到达：被放进来；脱黑着紫。有一位没换。他只是考特利红衣主教的新任专职司铎。秘密会议的门重新两侧落锁、重新砌死。
+接着又开了一场全权代表会议，由宗座总书记官把他们的正式法案按规定的格式誊定。接着是最后一场正式集会，会上公布了《妥协法案》。
+
+===Original===
+
+Ensued a tempest of tongues and manners, dissolving (as storms do) in muttered thunders, less and less convulsive upheavals, a parcel of broken boughs and chimney-pots, stillness, peace, relief, and sun-bright April smiles.
+
+===Chinese===
+
+接着是一场唇舌与风度的风暴，同一切风暴一样，渐渐化入咕哝的雷、越来越弱的翻腾、几枝断枝和几只烟囱帽、寂静、安宁、如释重负，和四月阳光灿烂的笑脸。
+
+## III / 三
+===Original===
+
+When their lords had entered the Xystine Chapel for this last exercise, the conclavists went away about their own affairs; and the door was shut. The Reverend George Arthur Rose departed with the Bishop of Caerleon who was acting-chaplain to Cardinal Mundo. They walked in the royal gallery between the Xystine and the Pauline Chapels. George was in a mood of silence. His mind (as usual) was receiving impressions: the historic scene being enacted under his notice: the magnificent masks veiling the humanity of the actors: the mysterious gloom of the stage, its smallness, its air of cavernous confinement: the sour oppressive septic odour of architectural and waxen and human antiquity. He had been told that he would have to say mass before noon; and his head ached from fasting in that indescribably stifling effluvia. He remembered that, in former days necessity frequently had forced him to abstain from all food for a hundred hours at a time. Often, during four days in the week, he had eaten nothing: but that was in the open air, on the shore of a northern sea, or among the heather on moors and mountains, where the wind and the spray gave life. Here, the fast of less than twenty hours made him sick and sulky. However, it had to be tolerated. Semphill once had told him that a course in an ecclesiastical college, and the first few years of clerical life, were as disgusting as ten years’ penal servitude. He took it at that with his eyes open. It was part of the business. He determined to go through with it. Still, he was in a better position now than he ever had been before. He no longer was alone. Dr. Talacryn had seemed anxious for his company since that day in London; and George was inclined to value kindness. The Bishop of Caerleon appeared to be precisely what the new-fledged priest knew himself to need﻿—a sympathetic expert subintelligent walking-stick, honest and sturdy as oak. Oh, for the certainty of fidelity! Presently George took out his cherished edition of Theokritos by Estienne. In spare moments, he was introducing his companion to the melody of Greek; and together they read and analyzed the twelfth idyll.
+An hour later, the bishop suggested that they should go into the Pauline Chapel and say some prayers. George followed him. Prayer is a mind-cleanser﻿—the best: anyhow it is an effort always due.
+
+===Chinese===
+
+各位主教大人进西斯廷礼拜堂行这最后一课的时候，随员们各自散去办事；门关上了。可敬的乔治·阿瑟·罗斯同卡尔勒昂主教——他此刻代理芒多红衣主教的专职司铎——一起离开。他们走在西斯廷与保罗两礼拜堂之间的王家廊厅里。乔治一身静默。他的头脑（一如既往）在收纳印象：眼下上演的历史场景：遮住演员们人性的那一副副堂皇的脸谱：舞台神秘的幽暗，它的逼仄，它洞窟般的闭锁：还有建筑、蜂蜡与人身上那种陈年的酸腐逼人的气味。有人告诉过他，正午前他得举行弥撒；在这股难以形容的窒闷瘴气里禁食，他头都痛了。他记起，从前困顿常常逼得他一次绝食上百小时。一周里往往有四天，他粒米不进：可那是在露天，在北方大海的岸边，或在荒野和高山的石南丛里，风和浪花给人添命。在这里，不到二十小时的斋戒就叫他又恶心又阴沉。不过，也得忍。森普希尔从前对他说过：修院学院的一学期，加上神职生涯的头几年，其恶心不亚于十年苦役。他睁着眼认了这一笔。这是买卖的一部分。他决意走完它。况且，他如今的处境比从前任何时候都好。他不再孤单了。自伦敦那天起，塔拉克林博士像是巴望他作伴；而乔治是乐于珍视善意的。这位卡尔勒昂主教，恰恰是这位新晋司铎自知所需的那种人——一支善解人意的、次一等的智能手杖，诚实而坚韧如橡木。啊，但愿忠贞有凭！过了一会儿，乔治掏出他心爱的埃蒂安纳版忒奥克里托斯。得空的时候，他一直在领同伴入门希腊的音律；两人一同研读、剖析了第十二首牧歌。
+一个钟头后，主教提议去保罗礼拜堂祈祷。乔治随他去了。祷告是洗心剂——最好的：无论如何，它是一份永远该尽的功课。
+
+===Original===
+
+They looked for a clean four-feet-of-floor: kneeled side by side; and got into communication with the Unseen. George’s method was intellectual rather than formal. To him, with his keen and carefully cultivated sense of the ridiculous, the absurdity of a human individual composing complacent criticisms of Divine decrees, hashing up scriptural and liturgical tags with a proper and essentially sensuous pleasure in patchwork, seemed like gratuitous impertinence. “Dear Jesus, be not to me a Judge, but a Saviour,” was all the form of words which he used. It included everything, as far as he could see. He repeated it over and over again and again like a wonderful incantation; and anon it had its psychic effect. He became in direct communication with the Invisible Omniscient, to Whom all hearts are open, from Whom no secrets are hid. It was just his own method, compiled from bittersweet experience. In time, he began to finger his moonstone rosary, concentrating his meditation on the Mystery of the Annunciation: his mind strenuously went to work on that: his lips swiftly enunciated the prayers. After five decades he said *Salve Regina*: and examined his conscience. Was there any difference in him? He felt more clear: he felt that he had effected some kind of a difference. That was relief. But was it worth anything? Wasn’t it stained? Was he really strengthened by the exercise? For example, was he now filled and inflamed with pure Love? No. Was he any nearer to pure Love, fit to be thought of, even harshly, by pure Love? No. Well: he had done his best: it would come some day. God be merciful to us all poor sinners.
+He looked at the bishop, two weeks his junior in years, two centuries his senior in worth of every kind. The cheerful satisfied stolidity of that one, turning from his prayers and meeting George’s gaze with a homely smile, was something astounding. How different men are! Here was one envying the other his stolidity, and the other half afraid of the agility of the one. George realized that this bishop never had had embarrassments of any kind: nor could have. He saw the great gulf which is fixed between the simple and the complex.
+There was a stir at the door of the chapel. “I think perhaps we’d better be getting back,” said Dr. Talacryn.
+Two masters-of-ceremonies appeared in attendance upon Cardinal-Archdeacon Macca and Cardinal-Deacon Berstein.
+
+===Chinese===
+
+他们寻了一方干净的四英尺地面：并肩跪下；与不可见者接上了线。乔治的路数偏于心智而不拘形式。在他——凭着他那份精心培养的对荒谬的敏感——看来，一个人居然悠然自得地品评神旨、拿圣经和礼文的残句拼拼凑凑、并以一种本属感官的快感做针线活，这荒唐得近乎无端的僭越。“亲爱的耶稣，求祢别做我的审判者，做我的救主”——这是他唯一使用的祷文。在他看来，它包罗了一切。他一遍又一遍地诵它，像一道奇咒；不一会儿，它起了灵效。他与那无形的全知者直通了线——一切心向他敞开、无一隐秘能藏的那一位。这只是他自己的法子，从又苦又甜的经验里配出来的。过了一阵，他捻起月长石的念珠，把默想聚在圣母领报的奥迹上：他的心猛干这一桩：他的唇疾诵经文。五端之后他念《又圣母经》：省察良心。他身上起了变化吗？他觉得清亮了些：他觉得造成了某种不同。那是松快。可它值几分？它没有玷污吗？这番功课真坚固了他吗？比如说，他此刻被纯洁的爱充满、点燃了吗？没有。他离纯洁的爱近了一分、配得上——哪怕严苛地——被纯洁的爱想一想了吗？没有。那么：他尽力了：那一天总会来的。上帝怜悯我们这一切可怜的罪人。
+他看看主教——年岁小他两周，各种价值却高出他两个世纪。那一位祈祷完毕，带着家常的笑迎上乔治的目光，那份乐天知命的木然，真是叫人惊叹。人与人多不相同！这一个艳羡那一个的木然，那一个又惧怕这一个的敏捷。乔治明白了：这位主教从不曾有过任何一种尴尬：也不可能有。他看见了横在简单与复杂之间的那道鸿沟。
+礼拜堂门口起了一阵骚动。“我看咱们最好回去，”塔拉克林博士说。
+两位司仪随侍在总助祭红衣主教马卡和助祭级红衣主教伯恩斯坦身后进来了。
+
+===Original===
+
+As George and his companion approached them, they turned and retraced their steps. George wished them anywhere but there, impeding him when he ought to be running-off to the service of his diocesan. They completely blocked the path as they went before him with superb unconcern. “How stiff, how antipathetic the elder one looks!” he whispered with acerbity.
+“Sh‑h‑h!” the bishop sibilated.
+The door of the Xystine Chapel was open. Conclavists from all quarters hurried towards it. George and his friend found themselves impelled through the portals. Beyond the delicate marble screen, gleamed the six steady flamelets of the candles on the altar. The portentous figures in the Doom appeared to writhe. Inside the screen Macca and Berstein went; and paused; and faced the crowd which followed them.
+George was looking about him, vehemently alert. He had felt like this three times in his life before, at the exsequies of the Queen of England, at the incoronation of the King of England, at the foot of the first grave which had opened in his path through life. It was the feeling of the cognoscente who is permitted, during sixty seconds, to do his own pleasure in a treasure-chest filled to the brim with inestimable intagliate gems. It was the feeling of absolute acquisitiveness. Here was history in the making; and he was in the front rank of the spectators. There was no time to think of effects. This was a case of causes; and every detail must be seized and stored. Selection could come later: appreciation afterwards: but now he must collect. First, his glance flashed upward to the little square canopies: they all were in position. Then, to the occupants of the five and fifty thrones: they were sitting as still as the conscript-fathers sat in their curule chairs, turned-to and watching the crowd which oozed through the screen-gates. Unconsciously, George was urged further and further in. His demeanour was abstrusely unemotional: he continued violently absorbent of the spectacle. Presently, he whispered to the bishop, “What is it? What is happening?”
+“I think God has given us a Pope.”
+“Oh! Whom?”
+“Wait. We shall know in a minute.”
+The silence, the stillness, the dim light, where motionless forms of cardinals curved like the frozen crests of waves carven in white jade and old ivory on a sea of amethyst, were more than marvellous.
+
+===Chinese===
+
+乔治和同伴走近他们时，他们转身原路折回。乔治巴不得他们去任何地方，只别在这儿挡道——他本该跑去伺候他那位教区主教的。可他们带着十足的漠然走在前面，把路堵了个严实。“那位年长的看着多僵、多讨厌！”他刻薄地耳语。
+“嘘——”主教嘘他。
+西斯廷礼拜堂的门开着。四方的随员朝门口涌。乔治和朋友身不由己地被推进门里。精致的大理石屏风那边，祭台六支蜡烛的火苗静静地亮。《末日图》上那些可怖的人像仿佛在扭动。马卡和伯恩斯坦进了屏风内；停住；面对跟进的人群。
+乔治环顾四周，浑身警觉。他一生里有三次是这种感觉：英格兰女王的葬礼上，英格兰国王的加冕礼上，以及他人生路上第一座裂开的坟前。那是一种鉴藏家的感觉：获准六十秒钟，在一只满到边的、盛满无价凹雕宝石的宝箱里随心所欲。那是绝对的占有欲的感觉。历史正在此处制成；而他站在看客的最前排。没时间想效果。这一场要抓的是成因；每一个细节都必须攫取、储存。取舍可以后头再来：欣赏更在其后：此刻他只管收集。首先，他的目光扫向那些小小的方华盖：全都在位。再扫五十五张宝座上的就座者：他们端坐不动，一如古罗马的元老们端坐在象牙交椅上，侧身望着从屏风门里渗进来的人群。不知不觉间，乔治被越挤越进。他的神态深不可测地不动声色：他继续狂吞这出戏。过了一会儿，他低声问主教：“怎么了？出什么事了？”
+“我想，上帝给了我们一位教宗。”
+“哦！是谁？”
+“等着。一会儿就知道了。”
+那寂静，那纹丝不动，那昏暗的光——紫水晶的海面上，红衣主教们一动不动的人影弯出曲线，像白玉和老象牙雕成的冻结的浪峰——岂止是神奇。
+
+===Original===
+
+A voice came out of the gloom, an intense voice, reciting some formula.
+George did not take the Latin easily from an Italian tongue: he found himself translating, Reverend Lord, the Sacred College has elected thee to be the Successor of St. Peter. Wilt thou accept pontificality?
+“Reverend?” he thought. Why not “Most Eminent”? He instantly turned to the bishop, with another question on his tongue. The bishop was kneeling behind him. The crowd also was kneeling. Why in the world did not he kneel too? Why should he hesitate for a moment? He faced round once more, a single black figure with an alert weary white face, alone and erect in the splendour of violet. He glanced again at the canopies.
+It was on him, on him, that all eyes were. Why did he not kneel?
+Again the voice of the Cardinal-Archdeacon intoned, “Reverend Lord, the Sacred College has elected thee to be the Successor of St. Peter. Wilt thou accept pontificality?”
+There was no mistake. The awful tremendous question was addressed to him.
+A murmur from the bishop prompted him, “The response is *Volo*﻿—or *Nolo*.”
+The surging in his temples, the booming in his ears, miraculously ceased. He took one long slow breath: crossed right hand over left upon his breast: became like a piece of a pageant; and responded “I will.”
+Two hands clapped, and the canopies came down rustling and flapping. The Sacred College struggled to its feet, as God’s Vicegerent passed to the rear of the high altar.
+They offered Him three suits of pontifical white, large, medium, and small. The large was too large: the small, too small: but the medium would serve for the present. He began to undress, among the throng of assistants, with the noncurance of one accustomed to swim in Sandford Lasher. He forbade all help, refusing to be touched. When He had assumed the white hosen, cassock, sash, rochet, cape, and cap, the crimson shoes and stole, the great new gold Ring of The Fisherman, He went through His former pockets leaving nothing behind: tucked His handkerchief into His left sleeve; and asked for the Bishop of Caerleon. While masters-of-ceremonies and the Augustinian sacristan hurried to prepare altars for the episcopal consecration of the Pope, Dr. Talacryn was admitted to the Apostolic presence. He made obeisance: the moment was too enormous for words, but eyes spoke.
+“A glass of water,” then the Pontiff said.
+
+===Chinese===
+
+幽暗里传出一个声音，一个紧绷的声音，诵着某种套语。
+乔治听意大利口音的拉丁文吃力：他发现自己在一路心译：可敬的神长，枢机团已选立你为圣彼得的继承人。你愿接受教宗之职吗？
+“可敬的？”他想。怎么不是“至敬的”？他当即转向主教，舌头上顶着又一个问题。主教跪在他身后。人群也都跪着。他怎么偏偏还站着？他迟疑什么？他再度转过身去，一个孤零零的黑衣身影，一张警醒而疲惫的白脸，独自挺立在满堂的紫色华彩里。他又瞥了一眼那些华盖。
+所有的眼睛都盯在他，他，的身上。他怎么还不跪下？
+总助祭红衣主教的声音再次响起：“可敬的神长，枢机团已选立你为圣彼得的继承人。你愿接受教宗之职吗？”
+没有错。这个可怕而雷霆般的问题，是冲他来的。
+主教的一句低语提点了他：“答复是 *Volo*（我愿意）——或 *Nolo*（我不愿意）。”
+他太阳穴里的翻涌、耳中的轰鸣，奇迹般地停了。他缓缓长吸一口气：右手交叠左手按在胸前：化身为游行队列中的一景：答道“我愿意”。
+两掌一击，华盖窸窸窣窣、扑扑啦啦地放了下来。上帝的代理人走向高祭台后侧，神圣枢机团挣扎着起身。
+他们给祂奉上大、中、小三袭教宗的白衣。大则太大：小则太小：中的此刻将就。祂在成群的辅礼者中间更衣，那份坦然，像惯于泅渡桑福德深潭的人。祂谢绝一切搀扶，不许人碰。等祂穿上白袜、白袍、腰束、罗衣、披肩和小帽，穿上绯红的鞋和圣带，戴上崭新的渔夫金戒，祂把自己旧衣口袋翻检了一遍，一物不留：把手帕塞进左袖：然后要卡尔勒昂主教。司仪们和奥斯定会圣堂司务赶去为教宗的主教祝圣布置祭台之际，塔拉克林博士被召入宗座面前。他躬身行礼：这一刻太大，言语承不起，只有眼睛说话。
+“一杯水，”随后教宗说。
+
+===Original===
+
+“The fast, Holy Father﻿—”
+“Will not be broken. Remain always close at hand, please.” He felt as though the whole world suddenly had left Him. Not that He Himself had moved, or changed: but the world, the past, was entirely gone and blotted out: the future was obscure: the present was all strange. His unrelated idea was to steady Himself by this one link with the past. Water was brought. He dipped half His handkerchief: wrang it out: pressed it on His hot dry eyes.
+All through the long ceremony of consecration, He carried Himself with enigmatical equanimity. Though His eyes saw nothing but the matters of each moment, and though His bearing seemed to indicate an aloof indifference, yet, within, His sensibilities were at their tensest. Nothing escaped Him. And He was mobilizing His forces: planning His campaign. He was looking-down, He was surveying, the opening vista. Two or three moves on the apostolic chessboard He already could foresee.
+At the conferring of the episcopal ring, He drew-back His hand; and demanded an amethyst instead of the proffered emerald. The ceremony halted till the canonical stone came. Cardinals noted the first manifestation of pontifical will, with much concern, and with some annoyance. Ragna muttered of ignoble upstarts: Vivole, of boyish arrogance: Berstein, of beggars on horseback. “He, who is born of a hen, always scratches the ground,” asserted the Benedictine Cacciatore: and “He, who was a frog, is now a king,” Labeur quoted from the *Satyricon* of Petronius Arbiter.
+They brought Him before the altar; and set Him in a crimson-velvet chair, asking what pontifical name He would choose.
+“Hadrian the Seventh:” the response came unhesitatingly, undemonstratively.
+“Your Holiness would perhaps prefer to be called Leo, or Pius, or Gregory, as is the modern manner?” the Cardinal-Dean inquired with imperious suavity.
+“The previous English pontiff was Hadrian the Fourth: the present English pontiff is Hadrian the Seventh. It pleases Us; and so, by Our Own impulse, We command.”
+Then there was no more to be said. The election of Hadrian the Seventh was proclaimed in the Conclave. They came to the ceremony of adoration. One by one, Their Eminencies kissed the Supreme Pontiff’s foot and hand and cheek. Contact with senile humanity made His juvenile soul shudder. All the time he was saying in His mind “Not unto Us, O Lord, not unto Us.﻿ ﻿…”
+
+===Chinese===
+
+“斋戒，圣父——”
+“不会破的。请始终随侍在侧。”祂觉得整个世界骤然撇下了祂。不是祂自己动了、变了：而是世界，过去，整个没了、抹掉了：未来一片晦暗：现在全是陌生。祂唯一未断的念头，是借这一点过去的旧链稳住自己。水端来了。祂把半条手帕浸湿：拧出：敷在滚烫干燥的眼睛上。
+整个漫长的祝圣礼仪中，祂带着谜一样的镇定自持。祂的眼睛只看每一刻当下的事务，祂的仪态仿佛透着一种超然的淡漠，可内里，祂的感官绷到了极处。什么也逃不过祂。而祂在调集兵力：筹划战役。祂在俯瞰，在勘察，那展开的前景。宗座棋盘上往后的两三着，祂已能预见。
+授主教戒指时，祂缩回手；不要呈上的祖母绿，要一枚紫晶。仪式停摆，直等合乎教规的宝石送到。红衣主教们记下了教宗意志的第一次显扬，忧心忡忡，又颇为恼火。拉尼亚咕哝着“下贱的暴发户”：维沃莱说“孩子气的倨傲”：伯恩斯坦说“叫花子骑上马”。“母鸡生的，总要刨地，”本笃会士卡恰托雷断言：“原是青蛙的，如今成了王，”拉伯尔则从佩特罗尼乌斯的《萨蒂里孔》里引来一句。
+他们把祂领到祭台前；让祂坐进一张绯红天鹅绒的椅子，请问祂择何教宗名号。
+“哈德良第七：”答复脱口而出，不动声色。
+“圣下莫非更愿称利奥、庇护或格列高利，从今人之时尚？”团长红衣主教威而婉地问。
+“先前那一位英格兰教宗是哈德良第四：如今这位英格兰教宗是哈德良第七。吾等乐见于此；故此，凭吾等自己的意愿，吾等钦定。”
+那便再无多话。哈德良第七的当选在秘密会议中宣布了。接着行钦崇礼。诸位主教大人挨个亲吻至高教宗的脚、手和面颊。与老迈的人身相触，叫他年轻的心里一阵阵发寒。祂的心里一直念着“主啊，荣耀不要归与我们，不要归与我们。……”
+
+===Original===
+
+Yet that seemed such a silly inadequate thing to say. It was not humility, it was physical loathing which nauseated Him all secretly. Some had the breaths of bustards, and all but one were hot. He would have liked to tear off His Own cheek with clawed tongs. By a peculiar mental gymnastic, He vaulted to the verse, “Who sweeps an house as in Thy Sight makes that and th’ action fine.” He clutched the thought and clung to it. “Greatest and Best, or by what other Name Thou wishest to be called, I am only Thy means. This horrible osculation is no more than a chance for them to benefit themselves by honouring Thee through me. Let them. I will be the means﻿—Thy means to all men. Ouf! How it hurts!” His external serenity was unflinchingly feline. He just tolerated attention. The arrows of cardinalitial eyes impinged upon Him; and glanced off the ice of His mail. He withdrew His sensibilities from the surface; and concentrated them in the inmost recesses of his soul, foreseeing, forescheming. “One step’s enough for me” was another tag, which became detached from the bundles of His memory to float in the ocean of His counsels. He made sure of the one step: fearlessly strode and stood; and prepared for the next. He never looked behind. The amethyst, the pontifical name, and now﻿—? Yes! “Begin as you mean to go on,” He advised Himself.
+When the huge princes of the church bourgeoned in ermine and vermilion, Hadrian, mitred and coped in silver and gold, followed Macca who bore the triple cross. Tumultuous sumptuous splendour proceeded through the Conclave into the gallery of benediction over the porch of St. Peter’s. Masons were removing brickwork from a blocked window leading to a balcony on the right hand, halfway down the long gallery. The Supreme Pontiff beckoned Orezzo.
+“Lord Cardinal, this balcony looks-into the church?”
+“Into the church, Holiness.”
+“Which window looks-out over the City?”
+“The window on the left.”
+“Let the window on the left be opened.”
+The Sacred College swung together as to a scrum.
+Pressure never had influenced George Arthur Rose. He used to say that you might squash him to death, if you could: but you never should make him do what you were too lazy, or too proud, or too silly, to persuade him to do.
+
+===Chinese===
+
+可这话显得那么傻、那么不顶事。那不是谦卑，是生理上的憎恶在暗暗叫他作呕。有的口气像波鸨，除一人外个个热烘烘的。他真想用带钩的火钳把自己的脸颊撕下来。凭着一手奇特的心智体操，他一跃跳上那节诗：“谁在祢眼中打扫屋子，这举动连同做的人就都洁净了。”他抓住这个念头，牢牢攀住。“至大至善者，或祢愿意受称的任何名字，我只是祢的器皿。这可怕的亲吻，不过是个机会，让他们借尊崇祢——通过我——利益他们自己。随他们去。我愿做器皿——祢对众人的器皿。唉！多疼啊！”他外在的安详纹丝不动，猫一样。他只是勉强受着众人的注目。主教级的眼睛之箭纷纷钉来；又从他盔甲的冰面上滑落。他把感受力从表皮撤回；聚进灵魂最深的密室，预见着，预谋着。“一步于我足矣”是另一句套话，从记忆的捆束里脱出，浮在他谋略的洋面上。他站稳这一步：无畏地跨出、立定；再备下一步。他从不回头看。紫晶，教宗名号，如今——？对！“起手什么样，就一路什么样下去”，他这样忠告自己。
+当教会里那些庞大的亲王们裹着貂皮与朱红盛放出来时，哈德良戴着金银织就的主教冠、披着金银的斗篷，跟在捧三重十字的马卡身后。喧腾华贵的排场穿过秘密会议，走上圣彼得门廊上的降福廊厅。石匠们正在拆一扇砌死的窗——通向长廊中段右手一座阳台的那扇。至高教宗招了招奥雷佐。
+“主教大人，这座阳台望进教堂里面？”
+“望进教堂，圣父。”
+“哪扇窗望得见城外？”
+“左手那扇。”
+“把左手那扇窗打开。”
+神圣枢机团像争球似的一齐挤拢来。
+
+===Original===
+
+He would wait a century for his own way; and, unless you actually and literally had removed him from the face of the earth by the usual methods of assassination, you would find him still implacably persistent at the end of the said century. He had learned the trick from Flavio: observing that, if he would not open the door when the cat mewed to go out, the creature remained in the room, but would not come and sit on his friend’s neck, nor agree to anything except the opening of the door. And Hadrian the Seventh was quite prepared to be hustled and hullabaloed-at, as Leo the Thirteenth had been hullabaloed at and hustled in 1878: but no earthly power should extort Apostolic Benediction from His hand and lips, except at a place and a time of His Own choosing. They might push this Pope on to the inner balcony; and they might lead a horse to the water: but not even the College of Cardinals arrayed in all its glory could make the one drink, the other bless.
+“Holiness, that window was bricked-up in 1870; and has not been opened since.”
+“Let it now be opened.”
+Ragna snarled and burst out of the phalanx. There was a tinge of truculence about him. “Holiness, Pope Leo wished to have had it opened on the day of His Own election; but it was impossible. Impossible! Capisce? The rust of the stanchions, the solidity of the cement﻿—”
+“All that We know. The gentleness of Pope Leo was persuaded. We are not gentle; and We are not to be persuaded by violence.”
+Orezzo, though secretly inchanted that anyone should act differently to his one antipathy, Pope Leo, was rather shocked at the notion of blessing the City and the World while (what he held to be) the Piedmontese Usurper was occupying Peter’s so-called Patrimony and Intangible Rome. It is an ingrained idea with his school that peoples should excruciate for the petty spites of potentates. But he tried urbanity. “Holy Father have pity upon us; and deliver us as soon as possible from the miseries which afflict us in this Conclave. Deign blessings to the faithful in the church today; and we will see what can be done about the other affair tomorrow.”
+Hadrian looked a little amused. The Bishop of Caerleon thought that he never had seen more cruelly dispassionate inflexibility. At a sign from the Pope, the master-mason came forward and fell on his knees. Hadrian stooped.
+“Son, open that window.”
+
+===Chinese===
+
+压服从来左右不了乔治·阿瑟·罗斯。他常说：你尽可以把我压死，只要你压得死；可你永远别想叫我去做那些你懒得劝、懒得求、或者蠢得不会劝的事。他能为自己的道等上一百年；而且，除非你当真用寻常的暗杀手段把他从地面上除掉，你会发觉，一百年后他依然寸步不让。这一手他是跟弗拉维奥学的：他注意到，猫要出去而喵喵叫时，他若不去开门，那猫就待在屋里，却不肯过来卧在他朋友的脖子上，也不肯答应任何事，只答应开门。哈德良七世全准备好吃1878年利奥十三世吃过的那一套推搡与聒噪；但世上没有任何权力能逼祂的手和唇行宗座降福，除非在祂亲自择定的地点与时刻。他们尽可以把这位教宗推上里面的阳台；他们尽可以把马牵到水边：可就算枢机团全体披挂上阵，也没法叫这匹马喝水、叫那位降福。
+“圣父，那扇窗1870年就砌死了；此后再没开过。”
+“现在把它打开。”
+拉尼亚低吼一声，冲出人阵。他带着一股横劲。“圣父，教宗利奥当年也想在当选那天开它；可是办不到。办不到！Capisce（懂吗）？支柱锈死，水泥结实——”
+“这些我们都知道。教宗利奥性子温和，被劝住了。我们并不温和；我们也不会被暴力劝住。”
+奥雷佐虽然暗暗开心——总算有人对他独一的死对头教宗利奥另眼行事——可一想到在（他认定的）皮埃蒙特篡夺者占据着彼得的所谓世袭产和无形罗马之时降福城市与世界，就颇为骇然。他那一派有一个根深蒂固的信条：庶民应当为君王的闲气受苦。但他试着婉转。“圣父可怜我们；尽快救我们脱离这场秘密会议的苦难。今天屈尊降福堂内的信友；另一件事明天再从长计议。”
+哈德良显得有点被逗乐了。卡尔勒昂主教觉得他从没见过比这更冷酷的坚定的冷酷。教宗一示意，工头石匠上前来，双膝跪倒。哈德良俯身。
+“孩子，打开那扇窗。”
+
+===Original===
+
+Through and through vermilion billows the masons dived and thrust across the breadth of the gallery, conveying ladders, crowbars, hammers. Conclavial porters threw down rolls of carpet which they were about to spread, and sat upon them. Berstein squawked and expectorated. Hadrian winced: and marked the man. At the clang of hammers, masonry began to fall: a white dust hovered in the air: the vermilion college swept away with the white Pope. Some went to the end of the gallery, where loud voices became protestant: midway, the Germans halted with most of the Italians: they conversed more moderately. A few paces beyond the range of operations, the Pope remained quite still: by His side, He detained Macca with His cross: behind Him, congregated the Bishop of Caerleon and the nine Cardinal-Compromissaries.
+In a break of the clang of the hammers, Hadrian intoned “Kyrie eleēson.” Mundo gave prompt response. The assemblage at first failed to catch the idea: but, by degrees, voice acceded to voice; and the “Litanies of the Saints” magniloquently reverberated through the gallery.
+Outside, in the Square of St. Peter’s, only a few hundreds of people were collected. Interest in the proceedings of the Conclave was nearly dead; and several special correspondents were beginning to think seriously of the superior excitements of a murder-trial at New Bailey. But many old-fashioned Romans wished to be able to tell their grandchildren that they themselves had been in the square when the Pope was proclaimed in the church; and, again, on the morning of St. George’s Day, no smoke had been vomited from the Xystine chimney. The affair was very mysterious! What combinations behind those white walls!
+Inside the basilica, there were thousands of expectant people, officials of the Vatican, cardinalitial familiars, prelates, penitentiaries, beneficiaries, who had not been immured in the Conclave. Also there were lords and ladies of eminent quality belonging to the Black (or clerical) Party, who had been admitted with meticulous secrecy (in broad daylight and in face of all Rome) by a privy door. Every day for weeks, they had come and waited, hoping to be among the first to salute the Pope. To go to St.
+
+===Chinese===
+
+石匠们一头扎进朱红的浪涛，扛着梯子、撬棍、铁锤，横贯廊厅推搡开路。会议杂役扔下正要铺的地毯卷，坐了上去。伯恩斯坦尖叫一声，啐了一口。哈德良一缩：记下了这个人。铁锤叮当，砖石开始坠落：白尘浮在空气里：朱红的枢机团裹着白袍的教宗一扫而去。有的走到廊厅尽头，那里人声变成了抗议：中段，德国人同大多数意大利人停住：他们谈得还算克制。离工地几步远，教宗一动不动地站着：身边，祂留下捧十字的马卡：身后，聚着卡尔勒昂主教和九位全权红衣主教。
+在铁锤声的一个间歇，哈德良启诵“Kyrie eleēson”（上主求祢垂怜）。芒多应声接腔。众人起初没领会，可渐渐地，一声接一声，“诸圣连祷”的宏音在廊厅里回荡起来。
+外面，圣彼得广场上只聚了几百人。对秘密会议进程的兴趣几乎死绝；几位特派记者已开始认真考虑新贝利一桩凶杀案的庭审更要刺激些。可许多老派罗马人盼着将来能对孙辈说，教宗在教堂里宣布时，本人正在广场上；况且，圣乔治节的早晨，西斯廷的烟囱没有吐烟。事情玄得很！那些白墙后头是怎样的交易！
+大殿里面，几千人翘首以待：梵蒂冈的职员、主教级的亲随、高级神长、赎罪司铎、受益人——未被封进会议的都在。还有黑党（即教权党）的显贵男女，经由一道暗门被极其秘密地（光天化日、当着全罗马）放了进来。一连几个星期，他们天天来等，盼着跻身最先向教宗致意的人之列。饭前晨诣、饭前晚诣圣彼得，已成了这样一个上流社会的时兴——一个自家消遣既少且无谓、奎里纳莱与白党社交又是禁果的上流社会。
+
+===Original===
+
+Peter’s in the morning before dinner, and in the evening before supper, had become the mode in a society which has few and futile dissipations of its own and to which the comity of the Quirinale and White Society is forbidden fruit. Some, who were near the great doorway, thought they heard faint tappings in the gallery overhead. Rumour protruded her tongue: certainly there were tappings, more ponderous, more insistent. Certainly the balcony was being opened. Then the crashing ceased. In the hush, surmises were born; and stifled: or nurtured. A loose Benedictine with a face of a flesher, who was leaning against one of the great piers, suddenly asseverated that the tapping had begun again: but in another place﻿—further away, he said. An honorary decurial chamberlain-of-the-cloak-and-sword sniffed long-nosedly, picking a vandyke beardlet; and stuttered, “They’re n‑n‑never o‑opening the outer b‑b‑b‑b‑b‑b‑b‑b‑balcony.” That notion resembled the spark between negative and positive poles. It vibrated and glittered; and fell upon a heap of human combustibles.
+“Then what are we waiting here for?” shouted Prince Clenalotti; and he made a dash at the door by which he had entered. Naturally he led a stampede.
+The crowd in the Square stood obliquely to the church, with all its eyes directed to the Vatican: when, round from Via della Sagrestia poured a stream of half-wild creatures, shooting instant glances at the vacant balcony, and bringing amazing news. The two crowds flew together, thronging the wide stone steps and the open space beneath. The military rigesced to attention. The special correspondents (as one man) made for the obelisk in the centre, or the basins of the fountains, and set up portable pairs of steps. And, of course, motorcars and cabs, and Caio and Tizio and also Sempronio, not to mention Maria and Elena and Yolanda and also Margherita, began to issue from every Borgo avenue.
+There was nothing to be seen, except the empty balcony over the porch. It was neither canopied nor decorated: but someone said that there was movement behind the window. That was concisely true. More. The window itself was moving. The sun-flashed panes of glass turned dull, as it swung on its hinges, inward. The Italian army presented arms. Rome kneeled on the stones.
+
+===Chinese===
+
+靠近大门的一些人，觉得听见了头顶廊厅里隐约的敲击。流言吐出舌头：确实在敲，更沉、更急。确实在开阳台。敲击随即停了。寂静里，猜想纷纷出胎：或被掐死，或被养大。一个脸像屠户的散漫本笃会士倚着大柱，忽然咬定敲击又开始了：可换了个地方——他说，更远了。一位名誉十人组的佩剑披风侍从长鼻子一哼，捻着范戴克式小胡，结巴道：“他们、他们绝不会开外、外、外、外、外、外、外、外阳台。”这个念头像正负两极间的电花。它颤着，闪着；落在一堆人形的干柴上。
+“那我们还在这儿等什么？”克莱纳洛蒂亲王喊道；朝他进来时那扇门直冲过去。他自然带出一场奔逃。
+广场上的人群斜对着教堂站着，所有的眼睛都盯着梵蒂冈：这时，从萨格雷斯蒂亚街那头涌出一股半疯的人流，朝空荡的阳台飞快张一眼，带来惊人的消息。两股人潮合流，挤满宽阔的石阶和阶下的空场。军队立正。特派记者们（齐刷刷）奔向中央的方尖碑或喷泉的水盘，支起便携的双梯。当然，汽车与马车，凯奥、蒂齐奥，还有塞姆普罗尼奥，更不必说玛丽亚、埃莱娜、约兰达，还有玛尔盖丽塔，开始从每一条博尔戈的街口涌出。
+什么也看不见，只有门廊上空空的阳台。没有华盖，没有装点：可有人说，窗后有动静。这话千真万确。还有下文。窗子本身在动。阳光闪亮的玻璃黯下去，窗扇朝里旋开。意大利军队举枪敬礼。罗马跪在了石头上。
+
+===Original===
+
+The special correspondents ascended their pairs of steps: directed phonographic and kinematographic machines: pressed buttons and revolved wheels.
+A tiny figure splashed a web of cloth-of-gold over the balcony; and a tiny ermine and vermilion figure ascended, placing a tiny triple cross. Came in a stentorian megaphonic roar a proclamation by the Cardinal-Archdeacon,
+“I announce to you great joy. We have for a Pope the Lord George of the Roses of England, Who has imposed upon Himself the name of Hadrian the Seventh.”
+He gave place to another tiny figure, silver and gold, irradiant in the sun. A clear thin thread of a voice sang, “Our help is in the Name of the Lord.”
+Phonographs recorded the sonorous response, “Who hath made heaven and earth.”
+Hadrian the Seventh raised His hand and sang again, “May Almighty God, ✠﻿✠﻿✠ Father, ✠﻿✠﻿✠ Son, ✠﻿✠﻿✠ and Holy Ghost, bless you.”
+It was the Apostolic Benediction of the City and the World.
+
+===Chinese===
+
+特派记者们登上双梯：对准录音机和电影机：按下按钮，摇起手轮。
+一个小小的身影把一幅金锦的网披上阳台栏；一个小小的貂皮与朱红的身影登上栏来，安放一座小小的三重十字。总助祭红衣主教用扩音喇叭放声宣告：
+“我向你们宣告大喜的信息。我们的教宗，是英格兰的玫瑰之主乔治，祂给自己取名哈德良第七。”
+他让位给另一个小小的身影，银金两色，在太阳里生辉。一线清细的嗓音唱道：“我们的帮助在主之名。”
+留声机录下洪亮的应唱：“祂创造了天与地。”
+哈德良七世举起手，再唱：“愿全能的天主，✠✠✠圣父，✠✠✠圣子，✠✠✠及圣神，降福你们。”
+这就是赐予城市与世界的宗座降福。
+
+## IV / 四
+===Original===
+
+Now things went briskly. There was a brain which schemed and a will to be obeyed. The hands began to realize that they would have to act manually. Dear deliberate Rome simply gasped at a Pontiff Who said “Tomorrow” and meant it. The Sacred College found that it had no option. Naturally it looked as black as night. But the Cardinal-Archdeacon could not refuse point-blank to crown; and, when Hadrian announced that His incoronation would take place in the morning on the steps of St. Peter’s, futile effort suggested difficulty preventing possibility. That was the only course open to the opposition. Three cardinals in turn alleged that there would not be time to give notice of the ceremony, to arrange the church, to issue tickets of admission. Hadrian swept these ideas aside, as rubbish. Another courted catastrophe saying that there was no time to summon the proper officials. He heard that there were sixteen hours in which to summon those who actually were indispensable. A fifth said that, owing to the antichristian tendencies of the times, no representatives of the King of France, of the Holy Roman Emperor, of the First Conservator of the Roman people, were forthcoming; and he politely inquired how the quadruplex lavation could be performed in their absence? The Pope responded that He was capable of washing His hands four times without any assistance, in the absence of legitimate assistants: but the General of the Church was not to seek: the modern Syndic of Rome was the equivalent of the ancient First Conservator: the Austrian Ambassador could represent the Empire: while, as for wretched kingless unkingly France﻿—let someone instantly go out into the streets of Rome and catch the first Christian Frenchman there encountered. Anyhow, the quadruplex lavation was accidental. The essential was that the Supreme Pontiff should sing a pontifical mass at the high altar of St. Peter’s, and should receive the triple crown. These things would be done at eight o’clock on the following morning. All the doors of the basilica were to be fixed open at midnight; and so remain. No official notice need be published. And that was all. Then the Pope shut-up Himself in His predecessor’s gorgeous rooms, inspecting them till they gave him a pain in His eyes.
+
+===Chinese===
+
+于是诸事雷厉风行起来。有了一个出谋划策的头脑，和一个必须服从的意志。众手这才醒悟：它们得当真动手了。亲爱的慢性子罗马，被一位说“明天”就算数的教宗惊得直喘。神圣枢机团发觉自己没了退路。自然，它黑得像夜。可总助祭红衣主教无法断然拒绝加冕；而哈德良宣布祂的加冕礼明晨在圣彼得台阶上举行时，反对派只剩“费劲设阻以蔽可能”这一条徒劳的路了。三位红衣主教先后声言：来不及通知典礼、布置教堂、印发入场券。哈德良把这些主意像垃圾一样扫开。又一位自招祸事，说来不及召集合乎规程的官员。祂答说：召集不可或缺之人，现有十六个钟头。第五位说，时世背教，法兰西国王、神圣罗马皇帝、罗马人民首席执政官皆无代表到场；进而客气地请问：四重盥手礼缺了他们怎么行？教宗答：缺了正任辅礼者，祂完全能自己把手洗上四遍，不劳旁人：教会的将军却不难寻：现代的罗马执政官即古时的首席执政官：奥地利大使可代表帝国：至于那可怜的无王无王相的法兰西——派人即刻上罗马街头，捉住碰见的头一个信基督的法国人就是。总之，四重盥手是可省的枝节。要紧的是：至高教宗当在圣彼得高祭台唱一台教宗弥撒，并受三重冠。这些事定于明晨八点举行。大殿所有门户午夜起一律敞开；不再关闭。无需发布公告。就这样。随后教宗把自己关进前任那几间金碧辉煌的屋子里，看着看着，看得眼睛发疼。
+
+===Original===
+
+Luckily He had secured his pouch-full of tobacco and a book of cigarette-papers: He smoked, and thought, looking out of the windows over Rome.
+After sunset, He ate some cutlets and a salad: placed two chairs face to face near the right-hand window; and sent for the Bishop of Caerleon and a large jug of milk. His interior arrangements were as disreputably healthy as those of a schoolboy.
+Dr. Talacryn came, and observed the forms. Hadrian sent him to clear the antechambers and to close the doors. He returned and remained standing. The Pope was sitting in one of the splendidly uncomfortable red chairs.
+“We have sent for Your Lordship because We have occasion for your special services.”
+“I am at all times very ready and willing to serve Your Holiness.”
+Hadrian was attracted to this bishop. Lots of his acts He loathed: but He liked the man, and believed him honest. The bishop was attracted to the Pope. He liked Him: but he could not understand Him, and was a little frightened of Him: but still﻿—it was as well to know all that could be known and that might be useful.
+“We placed this chair for Your Lordship,” said Hadrian.
+Dr. Talacryn was astonished: but not more than much. His trained placid nature stood him in good stead at a mark of favour which would have abashed many, and rendered others presumptuous.
+“I thank Your Holiness,” he simply said. It appeared that the ship was cleared for action.
+The Pope continued in His usual concise monotone. He spoke in the key of E♭ minor, very quickly indeed, slurring the letter *r*, clipping some words and every final *g*, enunciating others with emphasis, in a manner curiously suggestive of fur and india-rubber and talons. As for His matter, He seemed to be arguing with Himself by the way in which He arrayed His ideas, disclosing His process of thought.
+“We have very much to do, and We are confronted by the physical impossibility of carrying out Our schemes. We find Ourself surprisingly placed at the head of affairs. We believe that We should not have been placed there unless the service, which We are able to do, had been deemed desirable. Therefore We feel bound to act. But, though We know (or shall know) what to do, yet We cannot do it with this one pair of hands. We must have assistants with whom we can be intimate, and who themselves can be sympathetic. First of all, We wish to have Your Lordship.”
+
+===Chinese===
+
+幸亏祂早已把那一荷包烟丝和一本卷烟纸抓到了手：祂一边抽烟，一边望着窗外罗马的灯火想事。
+日落后，祂吃了几片肉排和一份色拉：在右手窗边对摆了两把椅子；着人去请卡尔勒昂主教，外带一大壶牛奶。祂的内部运转，健康得像学堂里的小子一样不成体统。
+塔拉克林博士来了，行礼如仪。哈德良打发他去清空前厅、关好门户。他回来侍立。教宗坐在一把华贵而不舒服的红椅子里。
+“我们召请主教阁下，因为吾等有用得着阁下专长之处。”
+“我随时乐意为圣下效劳。”
+哈德良被这位主教吸引。他的许多行径祂厌恶：但祂喜欢这个人，相信他诚实。主教也被教宗吸引。他喜欢祂：可他看不透祂，还有点怕祂：不过——多知道一点能知道的、兴许有用的，总归是好的。
+“这把椅子是吾等为阁下设的，”哈德良说。
+塔拉克林博士吃了一惊：但不至于大惊。他素有的静定功夫，替他接下了这许多别人会受宠若惊、另一些人会忘乎所以的恩宠。
+“谢圣下，”他简单地说。看来，这条船已清舱待战。
+教宗继续用祂惯常的简促单调讲话。祂的嗓音是降E小调的调门，确实说得飞快，把字母*r*含糊带过，有的词掐头，一切词尾的*g*尽数砍去，另一些字又咬得极重，那味道古怪地叫人想起毛皮、橡皮和利爪。至于内容，祂陈列念头的架势，像在同自己辩论，把祂的思路摊给人看。
+“我们要做的事极多，而吾等面对着无法亲力亲为的物理不可能。吾等发觉自己出人意料地身居万事之首。吾等相信，若非吾等所能效的劳被认为可欲，吾等不会被安放在此。因此吾等觉得责无旁贷。可是，纵然吾等知道（或将知道）该做什么，仅凭这一双手也做不成。吾等必须有能与吾等贴心、而他们彼此又能同声同气的助手。头一个，吾等想要阁下。”
+
+===Original===
+
+The bishop was quite honest enough to get a little rosier with pleasure.
+“Very pleased, whatever,” he said.
+“Next, We need information. Do you know the circumstances which led to Our election?”
+“In the main they are known to me, Holiness. Indeed, I may say that they are generally known﻿—except to the Supreme Pontiff Himself,” the bishop added, with an episcopally roguish smile.
+Hadrian enjoyed the point. “Please bear this dogma carefully and continually in mind:﻿—the Pope well-informed is wiser than the Pope ill-informed. Remember also that Hadrian at all times desires to know everything. At present He wishes to know what you know about His election. Briefly: the details can be given later.”
+“Briefly, the Conclave found no Pope by the ordinary means; and committed the task to certain Cardinal-Compromissaries. These chose Your Holiness.”
+“But why?”
+“Cardinal Courtleigh﻿—”
+“Was he a Compromissary? How many were there?”
+“He was one of nine. The others were﻿—”
+“Never mind their names for the moment. Now We take it that these nine cardinals are well-disposed toward Us?”
+“Most assuredly, Holy Father.”
+“Good! Nine! The names please?”
+“Courtleigh, Grace﻿—”
+“Archbishop of Baltimore. Yes?”
+“Saviolli﻿—”
+“What is he? He formerly was nuncio or something in America, was he not? Please give the status of each.”
+“He was Archbishop of Lepanto and Pontifical Ablegate to the United States of America. Now he is one of the curia. Then came della Volta, formerly Majordomo, also of the curia: he, by the by, is Your Holiness’s Double, according to Cardinal Courtfield.”
+“How delicious!” Hadrian vivaciously put in.
+“Mundo, who led the Compromissaries, is Patriarch of Lisbon. Nefski is Archbishop of Prague, poor fellow﻿—”
+“Why ‘poor fellow’?”
+“Oh he was nearly killed by the anarchists.﻿—Well then, Ferraio is Archbishop of Milan: Gentilotto is Prefect-General of the Society for the Propagation of the Faith, and Fiamma is Archbishop of Bologna. The two last were candidates at first, but gave it up by consenting to become Compromissaries.”
+“These, you say, are well-disposed to Us?”
+“Yes, Holy Father.”
+“A Celt: an American: a Portugal: five Italians: and a Pole.”
+“No, a Bohemian, Holiness.”
+“Oh?” Hadrian directed the bishop to a writing-table. “Now, whether this be in accordance with regulations or not, We neither know nor care.
+
+===Chinese===
+
+主教为人够诚实，闻言泛起一点得意的红。
+“乐意之至，别的且不说，”他说。
+“其次，吾等需要情报。阁下知道吾等当选的原委吗？”
+“大略我知道，圣下。说实在的，这些原委已是尽人皆知——只除了至高教宗本人，”主教补上一句，带着主教式的促狭笑。
+哈德良赏识这个俏皮。“请把这条教义审审牢记、时时牢记：——教宗消息灵通，胜过教宗消息闭塞。还请记住：哈德良无时不欲知晓一切。此刻祂想知道阁下所知的祂当选始末。拣要紧的说：细节日后再详。”
+“拣要紧的说：秘密会议循常法选不出教宗；便把差事托付给了几位全权红衣主教。他们选出了圣下。”
+“可为什么？”
+“考特利红衣主教——”
+“他是全权代表？一共几位？”
+“九位之一。其余是——”
+“名字暂且不忙。那么吾等可以认定，这九位红衣主教对吾等怀有好意？”
+“万分确实，圣父。”
+“好！九位！请道名姓？”
+“考特利、格雷斯——”
+“巴尔的摩总主教。嗯。”
+“萨维奥利——”
+“他是做什么的？从前在美国当过教廷大使之类，是不是？请把各人的职位说来。”
+“他原是勒班陀总主教、驻美利坚合众国教廷特使。如今属教廷院内。其次是德拉沃尔塔，原任大总管，如今也属院内：顺带说一句，照考特菲尔德红衣主教的说法，他是圣下的‘分身’。”
+“妙极了！”哈德良活泼泼地插了一句。
+“芒多，全权代表们的领头人，是里斯本宗主教。涅夫斯基是布拉格总主教，可怜的人——”
+“为什么‘可怜的人’？”
+“哦，他险些叫无政府主义者杀了。——再说，费拉约是米兰总主教：真蒂洛托是传信部总长，菲亚马是博洛尼亚总主教。后两位起初是候选人，因允诺出任全权代表而退出了。”
+“这些人，你说，都对吾等怀有好意？”
+“是的，圣父。”
+“一位凯尔特人：一位美国人：一位葡萄牙人：五位意大利人：还有一位波兰人。”
+“不，是波希米亚人，圣下。”
+“哦？”哈德良指点主教到写字台前。“那么，这是否合乎规章，吾等既不知道，也不在意。
+
+===Original===
+
+Please write”﻿—He sipped a glass of milk; and began to dictate﻿—“ ‘Hadrian VII﻿—Bishop﻿—Servant of the servants of God﻿—wills that you immediately shall come﻿—to Him﻿—in the Vatican Palace﻿—at Rome. Nothing﻿—except the gravest physical inability﻿—or your duty to your family﻿—if such there be﻿—is to impede you. All Catholics﻿—are to afford you﻿—the comfort﻿—conveyance﻿—and assistance﻿—of which you may stand in need.’ Please sign it with your own name and make five copies of it.”
+The bishop, sighing for his typewriter, diligently wrote in an angular oblique almost illegible hand. Electric lights sprang up in the City. The Pope lighted candles, closed the curtains, and rolled a cigarette. Then He came and sat by the table, looking at the manuscripts﻿—considering the huge ring on His Own index-finger. Smiling to Himself, He took a taper and a stick of sealing-wax; and produced the Little-Peter-in-a-Boat at the foot of the six sheets.
+“Address them,” He continued, “to the Reverend George Semphill, St. Gowff’s, North Britain:﻿—Reverend James Sterling, Oakheath, Stafford:﻿—Reverend George Leighton, Shorham, Sussex:﻿—Reverend Gerald Whitehead, Wilton, Warwick:﻿—Reverend Robert Carvale, Duntellin, Ayrshire:﻿—and﻿—yes, do you know that eighteen years ago he had the most exquisitely beautiful face and the most exquisitely beautiful soul and the most exquisitely horrible voice of any boy in the college﻿—address the sixth to Percy Van Kristen, 2023 Madison Avenue, New York.”
+While Dr. Talacryn was closing the envelopes, the Pope Himself wrote on a sheet of paper which, also, He sealed:
+
+> Hadrianus P.M. VII dilectissimo filio Francisco Talacryni Caerleonis Episcopo.
+> Te in cardinalem Designamus et Approbamus: quod tamen sub silentio tenebis donec tempus idoneum aderit.
+> Datum Romae. Sub annulo Piscatoris. Anno pontificatus Nostri I, AD VIIII Kal. Mai.
+
+===Chinese===
+
+请写”——祂呷了一口牛奶；开始口授——“‘哈德良七世——主教——天主众仆之仆——意愿尔等即刻前来——到祂那里去——在罗马——梵蒂冈宫。除最严重的身体不能——或对家庭的责任——倘有此责——外，不得有任何阻碍。全体天主教徒——均应向你提供——你所需的——慰藉——运载——与协助。’请以你自己的名义签署，缮五份。”
+主教叹念着他的打字机，勤奋地用一手棱角歪斜、几不可辨的字写下。城里华灯次第亮起。教宗点起蜡烛，拉上帷幔，卷了一支烟。随后祂走回桌边坐下，看着那几页手稿——端详着自己食指上那枚硕大的戒指。祂对自己笑了笑，取过烛芯和一支封蜡；在六张纸的末端盖出“小彼得乘舟”的渔人印。
+“请寄往，”祂接着说，“北不列颠圣高夫堂可敬的乔治·森普希尔：斯坦福郡奥克希思可敬的詹姆斯·斯特林：苏塞克斯郡肖勒姆可敬的乔治·莱顿：沃里克郡威尔顿可敬的杰拉尔德·怀特黑德：艾尔郡邓特林可敬的罗伯特·卡维尔：还有——对了，你知道吗，十八年前，他是全学院里脸最美、灵魂最美、嗓音也最要命地美的男孩——第六封寄给珀西·范·克里斯坦，纽约麦迪逊大道2023号。”
+塔拉克林博士封信封的当儿，教宗亲笔在一张纸上写下（同样加了封印）：
+
+> 教宗哈德良七世，致爱子法兰西斯·塔拉克林，卡尔勒昂主教。
+> 兹定立尔为枢机，并予核准：然尔当缄默此事，以待相宜之时。
+> 发自罗马，盖渔人指环。吾等任教宗元年，五月初九日。
+
+===Original===
+
+“Now please come and kneel here,” He said.
+The bishop looked an inquiry: but he came round the table, and kneeled before the Pope, Who addressed him in these words:﻿—
+“Well-beloved son, Francis Talacryn, Bishop of Caerleon, We appoint thee to, and confirm thee in, the cardinalature. But thou shalt not disclose the fact until the proper time.”
+So saying, He lightly pinched-together the bishop’s lips, putting the breve into his hand.
+“Silence,” the Pontiff continued. “Now will you yourself go to San Silvestro﻿—not to the post-office here﻿—and stamp and post those letters. One thing more. There will be no hitch tomorrow? Right. Then, after leaving San Silvestro, will you find Prince Pilastro and Prince Orso, and tell them﻿—We certainly shall have the support of these nine? Good.﻿—Well, quite informally let those princes (as Princes-Assistant at the Pontifical Throne) know of Our insuing incoronation. When you have named that to Prince Pilastro, say, also informally, that the Supreme Pontiff wishes the Syndic of Rome to know that, when He has received the crowns, He intends to go to Lateran to take possession of His episcopal see. No. There is to be no fuss. We will go as simply as possible and on foot. Will you always be quite near? We name you trainbearer; and will make your office a sinecure. God bless you. *Da b’och a dibechod.*”
+Hadrian remained standing at the antechamber-door, watching the bishop’s big figure disappear along the corridor. He thought it a pity that a tendency to corpulency was not checked by healthy physical exercise. A detachment of the Swiss Guard stood armed and motionless at regular intervals. “For me,” was His plebeian thought. A small man appeared, bowing. He had a servile air. Hadrian’s second glance recognized him. “Is there an apartment on the top storey above this?” He inquired.
+“But yes, Holiness, a large apartment of smaller rooms not having the altitude of these.”
+“You will cause them to be emptied by noon tomorrow. Now you can go to bed. Please take care that no one comes inside this door until the morning.”
+The Pope closed the door: and returned through the antechambers and the throne-room to the table where He had been working. He sat on the edge of the table for about an hour, swinging a leg, thinking, and sipping milk. Then He took a candle, and went into a dressing-room with huge oak clothespresses.
+
+===Chinese===
+
+“现在请过来跪在这里，”祂说。
+主教投去疑问的一眼：但还是绕过桌来，跪在教宗面前。教宗对他说了这样一番话：——
+“爱子法兰西斯·塔拉克林，卡尔勒昂主教，吾等任命你进入枢机之位，并予核准。但在相宜的时辰到来之前，你不得泄露此事。”
+说罢，祂轻轻捏拢主教的双唇，把诏书放进他手里。
+“缄默，”教宗接着说。“现在请阁下亲自去圣西尔维斯特罗——不要去本地的邮局——把这些信贴票寄出。还有一件事。明天不会有变故吧？好。那么，出了圣西尔维斯特罗，请去找皮拉斯特罗亲王和奥尔索亲王，告诉他们——这九位吾等肯定可以倚仗了？好。——那么，请以完全非正式的方式，让那两位亲王（以宗座御前襄礼亲王的身份）知道吾等即将举行的加冕。对皮拉斯特罗亲王讲完这件事后，也顺带非正式地说一声：至高教宗愿罗马执政官知道，祂受冠之后，拟赴拉特兰，接管祂的主教座。不。不铺张。我们尽可能简朴地、徒步前往。阁下可愿始终随侍左右？吾等任你为袍摆司；这份差事将是有名无实的清职。上帝降福你。*Da b'och a dibechod.*（巴斯克语：白日与黑夜。）”
+哈德良立在前厅门口，望着主教高大的身影消失在走廊尽头。祂想，可惜纵胖之势没有用健康的体育锻炼加以遏制。一队瑞士卫兵持枪肃立，间隔匀称。“为我而设，”是祂那平民气的念头。一个小个子男人出现，鞠躬。一脸奴相。哈德良第二眼认出了他。“这上面顶层有套房吗？”祂问。
+“有的，圣下，一整套小间，不及这些层高。”
+“你让他们在明天正午前腾空。现在你可以去睡了。请留心，天亮之前任何人不得走进这扇门。”
+教宗关上门：穿过前厅和觐见厅，回到方才办公的桌前。他在桌沿上坐了约莫一个钟头，晃着一条腿，想事，呷牛奶。随后祂端起一支蜡烛，走进一间立着巨大橡木衣橱的更衣室。
+
+===Original===
+
+Opening their doors, He looked for a cloak among piles and festoons of new clothes. There were several of crimson velvet. After vainly searching for something plain, He put on one of these and proceeded to the outer door, taking a breviary from the table on the way. Out in the corridor, He signed to the nearest guard. The black-red-yellow-and-steel figure came and kneeled.
+“Do you know the way into St. Peter’s?” the Pope said.
+“But yes, Most Holy Father.”
+“Procure what keys are necessary and conduct Us thither, son.”
+“But securely, Most Holy Father.”
+The Swiss went on before. Hadrian followed, feeling annoyed by the salutes with which He was received along the way. He had been so long unnoted that notice irritated and abashed Him. Life would be unbearable if trumpets and quaint halberds greeted every movement. He had not the stolidity of born personages. Presently, He threw back His cloak and kept head and hand raised in a gesture which petrified. They passed through innumerable passages and descended stairs, emerging in a chapel where lights burned about a tabernacle of gilded bronze and lapis lazuli. Here He paused, while His escort unlocked the gates of the screen. Once through that, He sent-back the guard to his station: but He Himself went-on into the vast obscurity of the basilica. He walked very slowly: it was as though His eyes were wrapped in clear black velvet, so intense and so immense was the darkness. Then, very far away to the right, He saw as it were a coronal of dim stars glimmering﻿—on the floor, they seemed to be. He was in the mighty nave; and the stars were the ever-burning lamps surrounding the Confession. He slowly approached them. As He passed within them, He took one from its golden branch and descended the marble steps. Here, He spread the cloak on the floor; placed the lamp beside it: and fell to prayer. Outside, in the City and the World, men played, or worked, or sinned, or slept. Inside at the very tomb of the Apostle the Apostle prayed.
+At midnight, bolts of great doors clanged, and fell. A cool air crept in. Subsacristans set up iron candlesticks, huge, antique, here and there upon the marmoreal pavement. The burning torch of each made a little oasis of light in the immeasurable gloom.
+
+===Chinese===
+
+祂打开橱门，在一堆堆、一挂挂的新衣里找一件斗篷。绯红天鹅绒的有好几件。素净的找不着，祂便披上其中一件，往外门走去，顺手从桌上拿了日课经。走廊里，祂朝最近的卫兵一示意。那黑红黄三色配钢盔的身影走过来跪下。
+“你认得进圣彼得的路？”教宗说。
+“认得，至圣的圣父。”
+“去把必要的钥匙弄来，引吾等前往，孩子。”
+“包管稳妥，至圣的圣父。”
+瑞士人前头引路。哈德良随后，一路所受的敬礼叫祂心烦。祂太久无人注目，如今受人注目反叫祂气恼、窘迫。倘若每个动作都要迎来号角和古戟，日子就没法过了。祂没有天生贵人的那种木然。过了一会儿，祂把斗篷向后一撩，头和手一直高举着，一个把人钉住的手势。他们穿过数不尽的廊道，下了楼梯，进到一座小堂：镀金青铜与青金石的圣体柜四周燃着灯。祂在这里停步，随行的卫兵去开屏门的锁。一过屏门，祂便遣卫兵回哨：自己继续走进大殿浩瀚的幽暗里。祂走得很慢：黑暗那样浓、那样广，仿佛祂的双眼蒙上了清晰的黑天鹅绒。随后，极远的右方，祂看见仿佛一圈幽暗的星光在闪烁——在地上，看着像。祂已置身巍峨的中殿；那星光，是环着告解墓永远燃着的灯。祂缓缓走近。走进灯圈时，祂从金枝上取下一盏，步下大理石阶。在这里，祂把斗篷铺在地上：把灯放在旁边：俯首祈祷。外面，在城市与世界，人们玩耍，或劳作，或犯罪，或酣睡。里面，在宗徒的墓前，宗徒在祈祷。
+午夜，巨门的门闩哐啷落锁。一股凉气渗进来。副堂司务在斑岩似的地面上四处立起铁烛台，高大，古旧。每一支火炬的烈焰，都在无边的幽暗里燃出一小片光的绿洲。
+
+===Original===
+
+From far away, a slim white form which carried a crimson cloak swiftly came, shedding benedictions on the startled beholders; and disappeared in the chapel of the Sacrament.
+On returning to His apartment, Hadrian went straight to bed, invoking the souls in purgatory to awaken Him at six o’clock. He slept instantly and well.
+At seven o’clock He had paid His debt with the De Profundis; and was dressed and waiting in the throne-room. Entered to Him a dozen cardinals, two by two. Opening their ranks, they disclosed the Cardinal-Prior-Priest solemnly ostending the image of a cock in silver-gilt. Hadrian stood on the steps of the throne, still, erect, vivid. He seemed so brimming over with restrained energy that He resembled a white flame. Not a sound was uttered. In silence they came; and they went away in silence. When the Pontiff was alone again, He strode and stopped in the middle of the floor.
+“No, Lord, I never will deny Thee﻿—never!” He exclaimed with tremendous emphasis. “But keep me and teach me and govern me, that I may govern and teach and keep Thy Flock, O Thou Shepherd of the people.”
+When the Bishop of Caerleon conveyed the extraordinary news to the Syndic of Rome, Prince Pilastro at once inquired what arrangements were made.
+“No arrangements are made.”
+“But look here,” said Marcantonio, who affected English brusqueness, “of course we are very happy that the Holy Father should come among us: but, you know, we are bound by our own guarantees to give Him all the honours of a sovereign-regnant. We shall be shamed in the eyes of Europe if we omit those. What I mean by that is this is a state-progress; and we shall have to turn out the troops, and stop the traffic and line the streets﻿—”
+“I don’t think His Holiness expects you to do all that, Prince. I’m not speaking officially; and I’m not bringing you an official request for anything of the kind which you name. The Holy Father says He is going quite simply﻿—on foot, in fact.”
+“Now I should just like to know what the devil (if Your Splendour will excuse the French) that means.”
+“Perhaps His Holiness thinks that the movement of the *sedia gestatoria*, or of a litter, will make Him sick. It did with Leo, you know.”
+“What’s the matter with a white mule?”
+“I happen to know that He cannot ride.”
+“Peuh! No sportsman, then! And yet He’s English?”
+“Yes: but not the kind of sportsman you mean, Prince.”
+
+===Chinese===
+
+远远地，一个披着绯红斗篷的细白身影疾步而来，向惊愕的目击者频洒降福；隐入圣体小堂。
+回到套房，哈德良径直上床，求炼狱众魂六点钟唤醒祂。祂霎时睡去，睡得极沉。
+七点，祂以《自深渊》还清了债；已整装在觐见厅等候。十几位红衣主教鱼贯而入，两人一排。队列分开，露出首席司铎红衣主教，郑重托举着一尊镀金银鸡像。哈德良立在御座台阶上，静，直，神采焕然。祂满蓄着克制的精力，仿佛一团白色的火焰。没有一点声息。他们无声地来；又无声地去。教宗再度独处时，祂大步走到厅堂正中站定。
+“不，主，我永不会否认祢——永不！”祂斩钉截铁地呼喊。“只求祢保佑我、教导我、统御我，好叫我统御、教导、保佑祢的羊群，牧养万民者啊。”
+卡尔勒昂主教把这惊人的消息传给罗马执政官时，皮拉斯特罗亲王头一句便问：作何安排。
+“没有安排。”
+“可是听着，”马克安东尼奥说——他喜欢学英国式的直捅捅，“圣父肯莅临我们中间，我们自然高兴：可您知道，我们受自家承诺的约束，须以在位君王的全部仪礼相待。若缺了这些，我们在全欧洲面前就丢了脸。我的意思是：这是一趟国事巡游；我们得出动军队，断绝交通，沿街列队——”
+“我想圣下并不指望您做这一切，亲王。我不是以官方身份说话；也不是向您转达任何这一类的官方请求。圣父说祂要走得极简单——实际上是步行。”
+“那我倒真想知道，这他妈（阁下恕我用句法语）算什么意思。”
+“也许圣下觉得坐肩舆或轿子会晕。利奥就晕过，您知道。”
+“牵一匹白骡子不行吗？”
+“我碰巧知道祂不会骑马。”
+“呸！那算什么运动家！可祂居然是英国人？”
+“是英国人：但不是您说的那种运动家，亲王。”
+
+===Original===
+
+“Well: what does He want me to do?”
+“Let’s say that I am sent to warn you of His intention, in order that you may arrest Him for disturbing the traffic, if you choose.”
+“Of course we shan’t do that.”
+“No: of course you won’t. That’s only my way of putting it. I think He really means to advise you beforehand, so that it can never be said that He played you a trick, took you unawares, stole a march on you, so to speak.”
+“I see. Well, this is one of the amazing things which you English do as a matter of course. It’s either frantic madness, or﻿—Will His Holiness go in any sort of state?”
+“I think not. You see time is short; and (between ourselves) I’m not at all sure that we’re all of one mind over there.”
+“By rights, you know, I ought to walk with Orso, just before the ambassadors. Does Orso know about this walking business?”
+“No. Only of the incoronation.”
+“That means that there will be no formal procession. It is well. You see, as Pilastro, I walk with Orso in the Pope’s progress: while, as Syndic of Rome, I ought to walk at the head of the pontifical pages who precede His Blessedness. I can’t do both, can I? Well, I request Your Splendour to convey my respects to our Holy Father; and to say that Prince Pilastro will assist at the throne during the incoronation, and the Syndic of Rome will go before the Pope to Lateran.”
+“You will not take the chance of coming to blows with Prince Orso on the question of precedence then?” joked the bishop.
+“But no. During the incoronation I shall secure the right hand; and the Pope will be between us. Afterward, no question of precedence will arise, because Orso may or may not join in this promenade to Lateran; and in each case the Syndic will have the more honourable position. I may not be the rose: but at least I shall be near the Rose﻿—a great deal nearer than Orso,” punned the versatile Marcantonio.
+At eight in the morning, Hadrian descended to St. Peter’s. Miscellaneous multitudes paved the spaces with tumultuous eyes. He came down in ruddy vesture, gleaming with rubies and garnets and carbuncles like a fire borne high above the crowd, slowly, deliberately, dropping benedictions. His English phlegm was much admired. They roared at Him, “Long live the Pope-King.” Instantly He stopped His bearers; and the very air of Him struck sudden silence.
+
+===Chinese===
+
+“那么：祂要我做什么？”
+“这么说吧，我是奉命预告您祂的意图，好让您把祂当扰乱交通罪逮捕——如果您愿意的话。”
+“我们当然不会那么干。”
+“是：当然不会。那只是我的说法。我想祂的用意是事先知会您，免得日后有人说祂对您使了花招、打您个措手不及，这么说吧，抢了您的先。”
+“明白了。唉，这就是你们英国人当作家常便饭的奇事之一。不是疯狂透顶，就是——圣下会不会带任何仪仗？”
+“我想不会。您看时间紧；而且（这话只你我之间）我一点也拿不准我们那边是否全体一条心。”
+“照理说，我该同奥尔索一起走，就在大使们前面。奥尔索知道这步行的事吗？”
+“不知道。只知道加冕。”
+“那就是说不会有正式的巡游队列了。这样倒好。您瞧，作为皮拉斯特罗，我在教宗巡游时同奥尔索并走：而作为罗马执政官，我又该走在教宗陛下的仪仗童子之前。两样我不能兼顾，对不对？好吧，请阁下代我向圣父致敬；并转告：加冕礼上皮拉斯特罗亲王将在御前襄礼，而罗马执政官将为教宗前导，同赴拉特兰。”
+“那么您不想抓住机会，同奥尔索亲王为位次打一架了？”主教打趣。
+“才不呢。加冕时我占右手；教宗在我们中间。过后，位次问题不会再有，因为奥尔索去不去拉特兰散步未定；而无论哪一种情形，执政官都占更尊的位置。我未必是玫瑰：可至少我离玫瑰近——比奥尔索近得多，”多才多艺的马克安东尼奥一语双关。
+早晨八点，哈德良下到圣彼得。杂沓的人群以骚动的眼睛铺满了空场。祂穿着赤红的礼袍下来，红宝石、石榴石、红玉髓烁烁生光，像一簇高擎在人海之上的火，缓缓地、从容地洒着降福。祂那份英国式的冷峻大受赞赏。人们朝祂吼：“教宗王万岁。”祂即刻叫抬舆停住；祂周身的气势霎时压出一片寂静。
+
+===Original===
+
+People stared, and forgot to shout: the wave of acclamation ebbed in the great nave and transepts. He moved onward, sitting erect, godlike, with a frozen mien prohibiting personal homage. Mitred and enthroned, He was the servant of those who would serve Him: that was the import of His demeanour. A child acolyth of the lowest rank held up before him a salver containing flax: set it on fire; and shrilled,
+“Behold most Holy Father, how that the glory of this world passeth away.”
+His features showed no emotion. He well knew all about that. He was accepting, even insisting on, the observance of all rites to consolidate Him in the Supreme Pontificature: not that He cared for them, but that He might be free to act. It was not the glory of the world which He craved: but the combat, the combat﻿—because one rests so much more sweetly after strife.
+Slowly, and with all the unspeakable solemnity accumulated during centuries, the mass was sung. The Apostle elevated the Host to the four quarters of the globe. Cardinals ruffled like huge flamingoes round Him. He always was white and still. At the end, the Cardinal-Archpriest of St. Peter’s brought Him a damask purse containing twenty-five gold coins, honorarium for a mass well-sung. He bestowed it on della Volta and Sega, who had intoned the Gospel in Greek and Latin; and they passed it to their trainbearers. Down the nave, He went again toward the great porch. Out of the crowd a voice cried “*Christus regnat*.” As He sat enthroned amid the surging peoples, Macca crowned Him, saying,
+“Receive this tiara adorned with three crowns, and know Thyself to be the Ruler of the World, the Father of Princes and Kings, the earthly Vicar of Jesus Christ our Saviour.”
+Hadrian understood the formula in no metaphorical, but in the plain and literal, sense of the words. He neither minimised nor magnified their significance. He had an opportunity which was entirely grateful to Him. He was Ruler, Father, Vicar. And He was altogether unafraid. He stood up, and blessed the City and the World.
+In the Xystine Chapel, they relieved Him of the pontifical regalia, and the voluminous far-flowing petticoat of white taffetas, which is so sumptuous to the eye of the beholden and so ridiculously cumbersome to the legs of the wearer; and He ate some apples while Orezzo, on behalf of the Sacred College, recited time-honoured compliments.
+
+===Chinese===
+
+人们瞪着，忘了喊：欢呼的浪潮在中殿和耳堂里退了下去。祂继续前行，端坐如神，一脸凛然，禁止任何私人性质的致敬。戴冠升座，祂是那些愿侍奉祂之人的仆人：这是祂仪态的全部含义。一名品级最低的儿童辅祭在他面前托起一只盛着亚麻的银盘：点火烧了；尖声唱道：
+“看哪，至圣的圣父，今世的光荣就是这样逝去的。”
+祂面容不为所动。这个祂早就全知道了。祂接受、甚至坚持行全一切仪节，为的是把祂在至高教宗之位上安牢：并非祂看重仪节，而是祂要好放手行事。祂渴求的不是今世的光荣：而是战斗，战斗——因为斗争之后，歇息才格外甘甜。
+弥撒缓缓地唱起来，带着几个世纪积攒下的全部无可言说的庄严。宗徒把圣体举向大地的四方。红衣主教们像一群巨大的火烈鸟在祂四周翻羽。祂始终白而静。礼毕，圣彼得首席司铎红衣主教奉上一只锦缎钱袋，内装二十五枚金币——一台唱得圆满的弥撒的谢仪。祂转赐给德拉沃尔塔和塞加——他们分别以希腊文和拉丁文唱了福音；两人又传给了各自的袍摆司。祂沿着中殿，再次走向大门廊。人群中一个声音高呼“*Christus regnat*（基督为王）”。祂端坐于人海的涌动之中，马卡为祂加冠，诵道：
+“请接受这顶三重冠冕，并自知你是世界的统治者、诸王与诸侯之父、我等救主耶稣基督在世的代理人。”
+哈德良对这段套语的理解，不用比喻义，而用字面而直白的本义。祂既不贬损也不夸大这些字句的分量。祂得到了一个全然称心的机会。祂是统治者、是父、是代理人。而祂全然无惧。祂站起身，降福了城市与世界。
+在西斯廷小堂，人们卸下祂的教宗礼服，卸下那条白塔夫绸的、层层叠叠、远远流曳的衬裙——它在观者眼里那样华美，在穿着者的腿上又那样可笑地累赘；祂吃着苹果，听奥雷佐代表枢机团诵那些久经岁月的颂词。
+
+===Original===
+
+“Lord Cardinals,” said Hadrian, “We thank you for your service: and We invite those of you who are able and willing to attend Us, now, when We go to take possession of Our episcopal see.”
+He moved towards the door. The short train of His cassock trailed behind Him, and the Bishop of Caerleon stooped to it.
+Ragna had something to howl.
+“Holiness, this is suicide for You and murder for us. The City is full of Jews and Freemasons; and we shall most assuredly be stabbed, or shot, or shattered to pieces with bombs, or drenched with vitriol﻿—”
+“The Church wants a martyr badly. Your Eminency is invited, not commanded.”
+Berstein muttered to Vivole, in a scandalized tone, that the Pope was courting popularity. Pepato, with a note of admiration, commented on the mad English. Word of the invitation rushed on ahead. Of the crowd of officials, many began to arrange themselves in a certain order: others had pressing calls elsewhere. Masters-of-ceremonies, wracking their brains for long forgotten details, flew hither and thither with instructions and pushes. Poor old Grani sat down in a recess; and wept to think that there was no time to get out the white gennets annually presented by the King of Spain. Hadrian came on slowly, chatting with Caerleon, giving people a chance of making up their minds. When He emerged from the colonnade in the Square of St. Peter’s, the Syndic of Rome fell into the ranks just before the Pope; and a royal escort of the Praetorian Guard surrounded Him. Hadrian stopped; and beckoned Prince Pilastro.
+“Sir Syndic, are We free?” He mewed.
+“But free, Holy Father.”
+“Let your soldiers precede and not surround Us; and let no one come within ten paces of Us. We go by Via Giulia and Monte Celio.”
+The squadron moved to the head of the line. The Pope took His train from the Bishop: threw it over His left arm: and came-on alone. Acting as though the ideal were real, He made it real. If Jews and Freemasons would slay Him, well and good: it was part of the day’s work, no doubt. He was by no means anxious to be martyred; and He sincerely hoped that, if it should come to Him, it would not be very painful or distorting. But, as it was His Own affair, a piece of the part He was fulfilling, He displayed Himself alone. Ten paces before Him went Prince Pilastro, looking back from time to time.
+
+===Chinese===
+
+“主教大人们，”哈德良说，“吾等谢过诸位的辛劳：吾等并邀请诸位中能够且愿意者，即刻随吾等前往，去接管吾等的主教座堂。”
+祂向门口走去。身上那件短后摆的教宗袍曳在身后，卡尔勒昂主教俯身替祂提着。
+拉尼亚又有得嚎了。
+“圣父，这对您是自杀，对我们是谋杀。城里满是犹太人和共济会员；我们准会被捅、被枪、被炸弹炸得粉碎、或被泼一身镪水——”
+“教会正缺一位殉道者，急需。主教大人是被邀请，不是被命令。”
+伯恩斯坦愤然向维沃莱咕哝，说教宗在讨好民心。佩帕托则带着几分赞叹，评点这英格兰式的疯劲。邀请的话头飞跑在前。随行官员里，许多开始自排次序：另一些则在别处有了要紧的约。司仪们翻捡久已淡忘的细节，拿着指令和推搡满场飞。可怜的老格拉尼坐进一处壁龛，哭着想：来不及牵出西班牙国王每年进献的白骡子了。哈德良慢慢地往前走，同卡尔勒昂聊着，给人留出拿定主意的时间。当祂走出柱廊、踏上圣彼得广场时，罗马执政官插进队列、恰在教宗之前；一支禁卫军的王家卫队围拢上来。哈德良停住；朝皮拉斯特罗亲王一招手。
+“执政官先生，我们自由吗？”祂细声细气地问。
+“自由的，圣父。”
+“让你的士兵走在前面，不要围着吾等；任何人不得靠近吾等十步之内。我们走朱利亚大道和切利奥山。”
+骑兵队移到队伍前头。教宗从主教手里接过自己的袍摆：搭上左臂：独自前行。祂装作理想已然成真，于是理想成真。犹太人和共济会员若要杀祂，也好：那想必是这一天活计的一部分。祂绝无求殉道之心；祂诚心希望，倘若真轮到祂，别太疼、别太难看。可既然这是祂自己的事、祂所扮演的角色的一块，祂便独自亮身。皮拉斯特罗亲王在祂前头十步走，不时回头张望。
+
+===Original===
+
+Ten paces behind Him came the bishop, ruddy and strong in white and purple, wondering. The vermilion nine followed in a compact phalanx, very venerable and grand; and, after a great deal of bustle and noise, seventeen other cardinals added their magnificence. A motley of patriarchs, archbishops, bishops, prelates, and pontifical guards closed the rear.
+A tremendous shout greeted Hadrian’s first appearance in the square. It was quite incoherent: for the real significance of the pageant was not immediately realized. No Pope had set His foot in Rome since 1870: but here undoubtedly was the Pope, with a gentle inflexible face﻿—a lonely white figure Whose left hand lay on the little cross on His breast, Whose right hand gravely scattered the same sign. This crowd was not the even human parallels which authority is wont to describe on streets when the Great go by. It was a concurrence from sideways coalescing with loafers and ordinary passersby, suddenly dipping its knees, gazing, panting, and emitting howls of delirious onomatopes. Cabs and carts swept to the side of the road; and the drivers kneeled on the boxes. Here and there, some dowdy alien said “What mockery” and patronizingly explained that the Salvation Army did these things much more properly. Here and there, some sour sorry incapable stood spitting in praise of secret societies. Here and there some godless worldling scoffed in an undertone. But Hadrian went-on, walking at that deceptive pace of His, which seemed so leisurely and was so swift. His movements resembled the running of a perfectly-geared machine: they had the smooth and forceful grace of the athlete whose muscles are supple and strong: even the occasional impulse had no jerkiness. It was the manner with which He disguised His natural timidity. He sometimes glanced from side to side. Once He smiled at a bare-legged rascalt of brown boys who kneeled by one of Bernini’s angels on the parapet of the bridge. He adored children, although He was so desperately afraid of them. Going up the hill by the Church of Sts. John and Paul, a little girl dabbed an indescribable rag on her head: rushed into the road, dashing primroses; and remained transfixed by her own audacity. He led her by the hand to her mother; and blessed them both. All His life long He had yearned to be giving.
+
+===Chinese===
+
+祂身后十步，跟着主教，一身白紫，红光满面而健壮，满心纳罕。朱红的那九位结成紧凑的方阵随后，威仪赫赫；闹腾了一番之后，另有十七位红衣主教也来增其辉煌。主教长、总主教、主教、神长与教廷卫队杂沓殿后。
+哈德良初现广场，一声惊天动地的欢呼迎来。欢呼全然不成句：因为这一场巡游的真义一时无人领会。自1870年以来，没有教宗把脚踏进过罗马：可这分明是教宗，一张温和而不容置疑的脸——一个孤零零的白色身影，左手按着胸前的小十字，右手庄重地向四方撒着同样的圣号。这群人不是权威们描述大王过街时惯说的那种齐整人墙。这是几股人流从横里合拢，同闲汉与寻常路人搅作一处，骤然屈膝，瞪着眼，喘着气，迸出狂喜的拟声喊叫。马车板车纷纷扫向路边；赶车的跪在车座上。东一处，哪个邋遢的外邦人说“多滑稽”，还屈尊指点：救世军办这些事体面得多。东一处，哪个酸溜溜的废物站在那儿吐唾沫，赞秘密社团。东一处，哪个不敬神的老油子低声嘲骂。可哈德良一路走去，迈着祂那种骗人的步子——看着那样从容，实则那样迅疾。祂的动作像一台啮合完满的机器：有着运动员式的、筋肉柔韧有力才有的流畅遒劲的优雅：连偶发的冲刺也不带一点磕绊。那是祂用来遮掩天生腼腆的做派。祂不时左右张望。有一次，祂朝桥栏边贝尼尼天使旁跪着的一帮光腿棕皮小淘气笑了笑。祂酷爱孩子，尽管祂怕他们怕得要死。上圣若望保禄堂那段坡时，一个小丫头把一块没法形容的破布顶在头上：冲进路中，抛着樱草花：随即被自己的大胆吓僵在原地。祂牵起她的手，送回到她母亲身边；降福了她们两个。祂这一辈子，一直渴望着有所给予。
+
+===Original===
+
+Now, under any circumstances, He always had something to give, ten words and a gesture; and people seemed so thankful for it. He was glad.
+In the porch of the Mother and Mistress of All Churches in the City and the World, He sat on the low throne while canons made shift to intone, “He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill; that He may set Him with the Princes, even with the princes of His people.” They gave Him gold and silver keys. They attended Him to the throne of precious marbles in the centre of the apse. They intoned Te Deum. Ascending to the lodge of benediction, He blessed the mobile vulgar in the Square of St. John; and anon returned in the way by which He came, Bishop of Rome in act and deed, and Supreme Pontiff.
+
+===Chinese===
+
+如今，无论何时何地，祂总有东西可给，十个字加一个手势；而人们领受时似乎那样感激。祂高兴。
+在城市与世界诸圣堂之母、之师的门廊里，祂坐上低座，众咏礼司祭勉强启唱：“祂从尘埃里提拔贫寒人，从粪堆中抬举穷乏人；使祂与王子同坐，与百姓的王子同坐。”他们呈给祂金银钥匙。他们伴祂到半圆殿中央那座宝理石御座。他们唱起《感恩颂》。祂登上降福阁，降福圣若望广场上熙攘的众生；随即循原路而返——名实相副的罗马主教，至高的教宗。
 
 ## V / 五
 ===Original===
@@ -3045,6 +2963,77 @@ The cardinal retired mumbling. In the first antechamber, Sir Iulo cut a caper. �
 ===Chinese===
 
 枢机嘟囔着退了出去。头一间前厅里，尤洛爵士蹦了一个高。“哎呀，俺竟交上这样一号人物！”他乐得直哼哼。约翰爵士回了自己屋：翻开一册行间对照的贺拉斯“夹带”；一个字母也认不进。
+
+## IX / 九
+===Original===
+
+Hadrian knew that He was becoming confirmed in His pose of director. Not that He was inflated by His exaltation to the apostolature. He was conscious that people, except a few enthusiasts, were become indifferent to religion. He knew the danger of indifference to be so great that it was no time to strain at gnats. He could not trouble about rats in the ship’s hold while the torpedo was approaching. He was thought to share the abominable heresy of Tolstoy, whose works He never would touch with tongs. He saw that most men lived in mist; and preferred it: that most men durst not see clearly, because their business and their social interest would not stand it. He was not absolutely certain that He Himself could see the remedy: but He was certain that blindness was no remedy. So He put forth the evangelic counsels for obedience. “Strip; and obey those” appeared to be sufficient for the present; and He would not fiddle-faddle with human doctrines or empirical experiments. He had the big vision, the seeing eye, the hearing ear, wit, perverseness, daring, and the lonely heart, and the contempt of the world. The effect of His entire freedom of action was to inspire Him physically and mentally with the thrilling vigour of a pentathlete. He had the violent energy of the minute electron in the enormous atom. He felt Himself strong. He knew that His forces were tensely strung; and in their melody He was very glad. Sometimes He caught Himself wondering how long He could maintain the pitch: but from that thought He turned away. It was enough that He was able. He would not spare Himself. The night cometh when no man can work.
+“Let it come,” he said to Cardinal Sterling: “but, while day lasts, We work.”
+A splendid sentence of Mommsen’s bit into his brain. Caesar ruled as King of Rome for five years and a half﻿ ﻿… ; in the intervals of seven great campaigns, which allowed him to stay not more than fifteen months altogether in the capital of the empire, he regulated the destinies of the world for the present and the future.﻿ ﻿… Precisely because the building was an endless one, the master, as long as he lived, restlessly added stone to stone, with always the same dexterity and always the same elasticity busy at his work, without ever overturning or postponing, just as though there were for him merely today and no tomorrow.
+
+===Chinese===
+
+哈德良知道，自己那副主导者的姿态正在定型。倒不是升上宗座叫祂膨胀。祂心里明白，除寥寥几个热心人外，人们对宗教已经漠然。祂知道漠然之险已大到没功夫计较蚊子大的过了。鱼雷逼近时，祂顾不上船舱里的耗子。人家说祂与托尔斯泰那可憎的异端同流——那人的书祂连火钳都不肯夹。祂看得出，多数人活在雾里：而且宁要雾：多数人不敢看清，因为看清了，他们的营生与交游就撑不住。祂并不绝对确信自己看得见救药：可祂确信，瞎不是救药。于是祂把福音的劝谕当作服从之道端了出来。“剥光自己；服从这些”眼下似乎就够了；祂不愿在人间的教条和经验的试验上磨牙。祂有大视野、能看的眼睛、能听的耳朵、机智、执拗、胆气，还有孤独的心和对世界的轻蔑。行动上的全然自由，使祂身心两头都灌满了五项运动员那种令人战栗的劲道。祂有着巨大原子里那颗微小电子的暴烈能量。祂觉得自己强壮。祂知道自己的力绷得满满的；在它们的旋律里祂满心欢喜。有时祂发觉自己在想：这样的音高还能撑多久：可这念头祂扭头就撵走。能干就够了。祂不会饶过自己。黑夜将至，无人能做工。
+“让它来，”祂对斯特林红衣主教说：“可趁白昼还在，我们做工。”
+蒙森的一句煌煌之言咬进了祂的脑子。凯撒以罗马之王的名义统治了五年半……；在七大战役的间隙里——这些战役容他在帝国首都统共待不到十五个月——他调度了当世与来世的世界命运。……正因这座营造永无竣工，这位主人只要一息尚存，便不休止地一石一石往上垒，始终同样娴熟、始终同样轻盈地忙于其工，从不推翻、从不延宕，仿佛对他来说只有今天、没有明天。
+
+===Original===
+
+Thus he worked and created as never did any mortal before or after him; and, as a worker and creator, he still, after two thousand years, lives in the memory of the nations﻿—the first, and withal unique, Imperator Caesar.﻿—And Julius, also, had been Pontifex Maximus. Hadrian took a white umbrella for a walk as far as the black-lava fort on the Appian Way.
+He considered the horrible condition of France and Russia. It was a menace to the world. Of Russia, He could learn nothing new. Thews and Thought together had abolished authority and gone mad in butchery. The information, which He had obtained from the French Cardinals, was not of a rather useful nature. Elements of emotional sentiment and archaic conventionalism rendered their opinions well nigh worthless. They were tolutiloquent in expressing horror at the impiety of mob-rule which had deprived them of the right to military salutes ordained by the Concordat. They made the blood boil by their heartrending descriptions of holocausts of priests and nuns﻿—earnest heroic enthusiasts absolutely incapable of doing anything really practical in the way of eradicating that demoniality of which they became the victims. Nothing would please Their Eminencies better than to hasten to their distracted native-land, to offer up themselves as martyrs to the devils of their dioceses. They were no cowards﻿—if desire to rush on death be bravery:﻿—but they were picturesque, and dithyrambic﻿—mainly picturesque, with their long hair and their rabats edged with white beads. That would not do as an essential. Out of the mellay of matter laid before Him, the Pontiff extracted certain points. France, qua France, no longer was Christian. The Devil was in power. Christians who were able to cross frontiers, did so. Spain, Italy, Switzerland, Germany, received them. England, America, Japan, blockaded Toulon, Brest, Cherbourg. Their liners tapped the coasts; and carried thousands into freedom. Poverty afflicted the emigrants: those left behind were butchers, or subject to butchery. Dom Jaime de Bourbon having perished, the Pope sent for the Duke of Orleans;﻿—and dismissed him with austere disgust. He subsequently withered away. His Holiness gave audience to a score of the French nobility; and spent some days picking the brains of emigrants fortuitously collected.
+
+===Chinese===
+
+他这样劳作与创造，前无古人、后无来者；而作为劳动者与创造者，两千年后他仍活在万国的记忆里——第一位、也是绝无仅有的那位英白拉多·凯撒。——而尤利乌斯，也当过大祭司。哈德良撑一把白伞散步，一直走到阿庇亚大道那座黑熔岩的堡垒。
+祂斟酌法兰西与俄罗斯的惨状。那是对世界的威胁。俄罗斯方面，祂打探不出新东西。膂力与思想联手废了权威、又在屠戮中发了疯。从法国红衣主教们那里得来的情报，用处不大。感伤的情绪与古旧的成见，叫他们的意见几乎一文不值。他们滔滔不绝地控诉暴民夺去了政教协约规定的军礼之权，如何大不敬。他们声泪俱下地描绘神父修女被成批烧献，叫人血压飙升——而自己却全然干不成一件真正切实的事，去根除那害得他们成为祭品的魔鬼之政。叫诸位主教大人最痛快的，莫过于奔回那水深火热的故土，把自己作殉道的祭品献给各自教区的魔鬼。他们绝非懦夫——倘若抢着赴死算勇敢的话：——可他们好做一幅画，好发酒神颂——长发披肩，假领缀着白珠，主要就是好做一幅画。这当不得正事。教宗从摆在面前的这堆乱麻里抽出了几条要点。法兰西，作为法兰西，已不再是基督教的。魔鬼当权。能越境的基督徒都越了境。西班牙、意大利、瑞士、德国收留了他们。英国、美国、日本封锁了土伦、布雷斯特、瑟堡。她们的邮船沿各处海岸接人；成千上万运进了自由。贫困折磨着移民：留下来的，要么是屠夫，要么等着挨屠。堂海梅·德·波旁既死，教宗召奥尔良公爵来见；——带着冷峻的厌恶把他打发走了。此人随后日渐委顿。教宗又接见了二十来位法国贵族；花了几天工夫，向碰巧聚在罗马的移民们掏取见识。
+
+===Original===
+
+Then, He again convened the French cardinals, and declared the pontifical will. They all were deposed from their episcopal sees, and nominated Apostolic Missionaries. Their charge was the cure, first of the bodies, second of the souls, of Frenchmen everywhere. The Cardinal-Missionary of Paris would go to London with the Cardinal-Archbishop of Pimlico, having powers to draw one million sterling from the pontifical treasure in the Bank of England: which sum, in halves, was to be the nucleus of two funds, an English and a German, for French Christians in their need. Each cardinal-missionary also received a breve authorizing him, and persons delegated by him, to collect money in every Christian country for the said funds. It was not to be a clerical charity. The Lord Mayor of London and the German Emperor were willing to administer it, each independently. Further Their Eminencies were to use their own discretion about adventuring themselves in the diabolical dominion. If they best could serve God there, then in God’s Name, and with God’s Vicegerent’s benediction, let them go: but they most straitly were bidden to keep one only object before them, viz. the service of God through the relief and comfort of His servants. Nothing was to prevent them in that.
+The world began to concentrate the corner of its eye on Hadrian. Holland and Belgium fell into the arms of anarchical France. The vigorous bold brilliant young Sultan Ismail, having failed to win Morocco to his Pan-Islamic scheme, was intriguing for an alliance with the other great Muhammedan power, England. His Majesty’s murdered predecessor, by the aid of Germany, had formed an army of a million and a half, full of fanatical valour and the wonderful natural adaptability of the Turk, the rawest recruit of which had a greater fighting-value than was possessed by the conscripts of any other nation. This force was available for active service at fifteen minutes’ notice. The Turkish alliance was worth anyone’s while; and was coveted. Germany had trained the Ottoman squadrons: but was not to profit thereby. Teutonic stolidity had been outwitted by the wily Oriental. Islam could only and only would mate with Islam﻿—as might have been foreseen. The rest of the continent of Europe ringed frontiers under arms. Each nation feared the other; and all feared France and Russia.
+
+===Chinese===
+
+随后，祂再度召集法国红衣主教，宣示了宗座的意志。他们全被免去主教教区，改任宗座传教士。其职分是：医治普天下法国人的身体为先，灵魂为次。巴黎的传教红衣主教将偕平利科总主教同赴伦敦，有权从英格兰银行的宗座库中支取一百万镑：此款对半拆开，做两笔基金的母金，一英一德，济法国基督徒之急。每位传教红衣主教还领到一道诏书，授权他本人及其所委之人，在每一基督教国家为上述基金募捐。这不当是教会的慈善。伦敦市长与德皇都愿意各自独立经理其事。此外，诸位置身魔域与否，悉听己便。他们若在那边最能事奉上帝，那就奉上帝的名、领上帝代理人的降福，去：只是严令他们把唯一一个目标摆在眼前，即：借抚慰与救济上帝的仆人来事奉上帝。任何事不得拦阻这一点。
+世界开始把眼角聚向哈德良。荷兰与比利时落进了无政府的法兰西怀抱。年轻干练、光彩照人的伊斯梅尔苏丹，拉摩洛哥入泛伊斯兰阵线未成，正谋划与另一大穆斯林强权——英格兰——结盟。陛下的那位前任遇害之后，德国帮着练出了一支一百五十万人的大军，满是狂热的勇武和土耳其人天生的惊人适应力，其中最生的新兵，战斗力也胜过任何别国的征兵。这支力量十五分钟内即可投入现役。土耳其这个盟友谁都值得交；人人眼热。德国练出了奥斯曼的舰队：却不因此得利。条顿的木愣叫狡黠的东方人耍了。伊斯兰只肯、也只会同伊斯兰配偶——这本可预见。欧洲大陆其余各国沿边境布防。各国怕各国；而各国都怕法兰西和俄罗斯。
+
+===Original===
+
+Hadrian watched the diplomatic processes with interest. He knew that England was quite capable of taking care of Herself, with or without the Mussulman. He grasped the theory that Muhammedanism, arising six hundred years after Christ, justified the Wisdom of God in Judaism, proving that the Oriental mind could bear nothing more perfect; and He conceived a sort of sympathy with Islam. His conversations with ambassadors became known in courts, (the King of Prussia’s legate wrote amazing things to the German Emperor:) from courts, descriptions of opinions, tastes, habits, descended until they were discussed in clubs and miscellaneous congeries. Hadrian’s custom of walking about unattended, looking-at the excavations in the Forum, visiting the sick in hospitals, sensuously delighting Himself with the glories of sunset seen from the Pincian Hill, were the themes of common conversation. And when, one evening, He got-in a left hander (from the shoulder) on a socialist, who spat at Him in Borgo Nuovo; and then, (on the filthy beast’s bursting into tears and collapsing with the effects of the blow upon semi-starvation), pressing upon him His pectoral cross and chain, His gold spectacles, and all the coins left in His pocket after a couple of hours in Rome﻿—then the English race began to find the Pope observable; and English newspapers started columns called “Rome Day by Day.” How the special correspondents spread themselves! She of the *Pall Mall Gazette* got the usual exclusive information of the Borgo Nuovo affair; and split nine infinitives in describing the myopic Pontiff narrowing His eyes to slits, groping His way along the colonnades with His fainting assailant; His passionate denunciation of the farce of organized charity, which had let a man become so degraded; His agitation until Cardinal Carvale came running with His spare pair of spectacles; His strangely pathetic thankfulness for the gift of sight which they afforded; His anguish at the defilement of His garment; and His tender invitation to the starving socialist to be His guest in Vatican. All this suited the English temper to a T﻿—being English. But there was created a profound and perdurable impression. The King of Prussia’s legate wrote more amazing things to the German Emperor.
+
+===Chinese===
+
+哈德良饶有兴味地注视着外交的进程。祂知道，英格兰完全照管得了自己，有没有那个穆斯林都一样。祂领会这套理论：穆罕默德之教兴于基督后六百年，恰恰证成了上帝在犹太教中的智慧，证明东方的心智承受不起更完备的东西；于是祂对伊斯兰生出几分同情。祂同各国大使的谈话传进了各宫廷（普鲁士王的公使给德皇写了些骇人的东西：），从宫廷往下，关于祂的见解、趣味、习惯的描绘一路流布，直至俱乐部和各色人堆里议论纷纷。哈德良惯于独自步行，看看古罗马广场的发掘，去医院探望病人，从苹丘上感官地受用落日的辉煌——这些都成了街谈巷议的题目。等到某天晚上，祂在新堡街朝一个啐祂的社会主义者回敬了一记左勾拳（从肩上发力）；随后（那脏货眼泪迸涌、被那记拳打在半饥饿的身子上当场瘫倒），祂把自己的胸前十字和链子、金丝眼镜、以及祂在罗马城里逛了两个钟头后兜里剩下的全部硬币，一股脑塞给了他——英国人种这才开始觉得这位教宗值得注意；英国的报纸开出专栏，名曰“罗马日讯”。特派记者们可撒开了欢！《蓓尔美街报》的那位女将拿到了新堡街事件的独家；描写近视的教宗把眼睛眯成两条缝、扶着快晕的袭击者沿柱廊摸路的情状，一口气拆散了九个不定式；还有祂对有组织的慈善那场闹剧的痛斥——那闹剧竟容一个人堕落到这步田地；还有祂的焦灼，直到卡维尔红衣主教一路小跑送来祂的备用眼镜；还有祂戴上眼镜重见光明时那份古怪得叫人鼻酸的感激；还有祂为自己被玷污的衣袍痛心；还有祂请那饿瘪的社会主义者到梵蒂冈作客的殷殷之意。这一切对英国脾气正是一拍即合——因为够英国。可一种深远持久的印象就此铸成。普鲁士王的公使又给德皇写了些更骇人的东西。
+
+===Original===
+
+Hadrian became regarded in cabinets and chancelleries as one who cared or strove neither for loss nor gain, neither for life nor death﻿—as the one Potentate who rightly or wrongly knew his own mind﻿—as a Power with whom a reckoning might have to be made. After all, it merely was the effect of simplicity upon complexity, of felinity upon caninity.
+He was sitting alone, thinking, and carefully unravelling a woollen antimacassar. It had been crocheted in five bossy strips, three of orange hue and two of grey, alternately arranged. He had unravelled two orange and two grey strips; and had the wool neatly rolled in four balls beside Him. The next time He should go into the City, some little girl would be made happy with two nice balls of grey wool and a lira to buy knitting needles; and, the time after that, another little girl would have three balls of orange wool and a lira also; and pontifical eyes would not be scorched by ghastly antimacassars any more, nor would the kind heart of anyone be wounded. He finished the job; and went to talk to his socialist. That one turned out to be a goldsmith, with the ideals and the brains and the fingers of Cellini, but not the acquisitiveness. Hence straits, socialism, sophistries, starvation. They walked about the sculpture-galleries for coolness; and spoke of Beautiful Things. Hadrian revelled. His guest was a man of taste; and talked-on-a-trot with wonderful gestures, making and moulding ideal images which the mind’s eye could see. They came to the *Apoxyomenos*: stood: raved; and became dumb, feasting on the lithe majesty of perfect proportion. The artificer first spoke.
+“Holiness,” he said, “can You see that body and those limbs crucified?”
+Hadrian’s mind caught the idea. The splendid forms of the marble seemed to rearrange themselves in the new pose. His eyes came slowly round to His questioner.
+“Yes,” He answered: “but soaring and triumphing, ‘reigning from the tree,’ not drooping and dying﻿—and not the head and bust.” He took the goldsmith’s arm and hurried him to the *Antinous of the Belvedere*; and began to speak very quickly.
+“Sir,” He said, “you will be pleased to stay here; and, with the materials which will be provided, you will make a new cross for Us.
+
+===Chinese===
+
+各国内阁与总理府从此把哈德良看作一个不计得失、不争生死的人——看作唯一一位不管对错、自有主见的君主——看作一个说不定迟早要同他算账的势力。说到底，这不过是简单对复杂、猫对狗的功效罢了。
+祂正独坐着想事，细心地拆一条毛线椅披。那椅披钩成五条鼓凸的带子，三条橙色、两条灰色，相间排列。祂已拆下两条橙的、两条灰的；毛线绕得整整齐齐，四个线团搁在手边。下一次进城，哪个小女孩会得了两团上好的灰毛线外加一里拉买针，乐不可支；再下一次，另一个小女孩会有三团橙毛线，也有一里拉；而教宗的眼睛再不会被可怕的椅披灼伤，任何人的一片好心也不会再受伤。祂做完这件事；去看祂那位社会主义者。原来那人是位金匠，有切利尼的理想、头脑和手指，却没有切利尼的贪心。于是困顿、社会主义、诡辩、饥饿。他们在雕塑馆里溜达乘凉；谈美的事物。哈德良如鱼得水。他的客人是位有品味的人；连珠带比划地讲，用双手捏塑理想的形象，叫心灵的眼看得见。他们走到《拭垢者》像前：站住：激赏；随即哑然，饱餐那完美比例的柔韧威仪。匠人先开的口。
+“圣下，”他说，“您看得见那身体、那四肢被钉上十字架的样子吗？”
+哈德良的心抓住了这个意念。大理石那些辉煌的形体仿佛自行重排成新的姿势。祂的眼睛缓缓转回发问的人。
+“看得见，”祂答：“可是上腾、凯旋，‘从木头上为王’，不是垂首、死去——也不要那颗头和胸像。”祂挽起金匠的胳膊，急急领他到观景楼的《安提诺乌斯》前；开始说得飞快。
+“先生，”祂说，“请您留在这里；用即将备齐的材料，为我们造一座新的十字架。
+
+===Original===
+
+The cross will be of the kind called Potent, elongate: the Figure will combine the body and limbs of the *Apoxyomenos* with the head and bust of the *Antinous*, but posed as We have described. On the completion of this masterpiece, you will be offered an appointment as goldsmith in the pontifical household﻿—”
+“Ah, Padrone.”
+Hadrian returned to the secret chamber, happy in anticipation of an emblem which would not offend His taste. True, He was glad (in a way) that a tangled life so easily could be made straight: but it was the visionary ideal of Beauty which really inspired joy.
+
+===Chinese===
+
+十字架采用所谓“杖型”，加长：圣像以《拭垢者》的身体四肢，配《安提诺乌斯》的头与胸，姿势照我们方才所说的那样。这件杰作完工之日，将聘您为教廷御用金匠——”
+“啊，帕德罗内（师父）。”
+哈德良回到密室，满心欢喜地期待着一枚不再冒犯祂趣味的徽记。不错，一段乱麻般的人生竟这么容易就捋直了，祂（在某一方面）为此高兴：可真正点燃欢喜的，是那个幻视的理想——美。
 
 ## X / 第十章
 ===Original===
@@ -4702,311 +4691,6 @@ Father St. Albans had got the door open. He looked like a flat female with chlo
 圣奥尔本斯神父已把门打开。他看上去像个害了萎黄病的平板女人。他面无人色，一句话也说不出。但当十人班的侍从上前引他穿过一间间前厅时，他深深鞠了一躬。
 “*Benedicat te Omnipotens Deus.*……去罢，平安，为我们祈祷。”至尊的教宗咕噜着说，一面用袋中手帕搓着左手，一面回到窗前。
 
-## XIX / 十九
-===Original===
-
-The Italian Socialists having been won for Italy, and the German Socialists by the German Emperor, the British Socialists began to wonder where they themselves came in. The predilection for forming societies which is to be met-with among all the degenerate and hysterical, may assume different forms. Criminals unite in bands, as Lombroso expressly establishes. Hence the British Socialists (in their quandary) held fatuous meetings hoping to generate a policy in an atmosphere of hot envious man. They really did want to know their exact position: for, in some indefinable way, they were beginning to feel that they were by no means as necessary to the universe as they had imagined themselves to be. It seemed as though this planet (for one) were moving quite easily without them, and (what was more annoying) on a path which was quite strange to them, a comfortable path and a desirable. They felt that they were being left out in the cold; and, as their nature was, they looked about for some safe person on whom to void their spleen. They began with the Roman Pontiff. That an archaic potentate of His calibre, should prove to be fresh and actual and vigorous, struck them as something of a nuisance. They had deemed Him hardly worth consideration, a decayed relic of antiquity, useful perhaps as a monument of the bad old days when the world was drowned in damnable idolatry: but nothing more. That any man whose reputation so publicly had been besmirched as His had been, should dare to hold up his head, to live and move and have his being, to dispose of millions of money and of the minds of nations, struck them as simply atrocious. He had refused the honour of their alliance, had scorned their overtures with contemptuous silence. They would return Him scorn for scorn: they would show Him what He had lost. If He flattered Himself that His so called “Epistles” to this that and the other would have any influence, the sooner He was undeceived the better. The Liblab Fellowship soon would let “an unhappy old drawler of platitudinous flapdoodle like Hadrian” know His place, quoth the blameless Comrade Bob Matchwood. All the same, amid all the rhapsodic rhodomontade of sound and fury signifying nothing, there remained among the fellowshippers just enough intellect to perceive one thing.
-
-===Chinese===
-
-意大利的社会党人被意大利赢了过去，德国的社会党人被德国皇帝赢了过去，英国的社会党人便开始纳闷：他们自己又算老几。结社的癖好，凡堕落者与歇斯底里者一概有之，形式可以千差万别。罪犯结成帮派，龙勃罗梭言之凿凿。于是英国社会党人（在窘境之中）开起愚蠢的大会，指望在一团火辣辣、酸溜溜的人味里生出一项政策来。他们倒真想知道自己的确切处境：因为，不知怎么的，他们开始觉得，自己对宇宙而言，远不像自己想象的那样必不可少。仿佛这颗行星（单说这一颗）缺了他们照样转得轻快，而且（更气人的是）走的竟是一条他们全然陌生的路——一条安稳的、可羡的路。他们觉得自己受了冷落；于是乎按本性四下里物色一个可以安全出气的对象。他们先拿罗马教宗开刀。祂这样一号古老的大君主，竟会是新鲜的、当令的、精壮的，在他们看来简直是桩祸害。他们本把祂看得不值一顾——一件古董的朽骨，至多可用作一块纪念碑，纪念世界沉沦于该死偶像崇拜的坏时光：如此而已。一个名声像祂那样被公开抹黑的人，竟敢昂起头来，竟敢生活、行动、存有，竟敢支配千百万的钱财和万国的人心，在他们看来简直是罪大恶极。祂拒绝过他们联盟的光荣，以轻蔑的冷落嗤笑了他们的示好。他们要以冷落还冷落：要叫祂看看祂输掉了什么。祂若自欺，以为祂写给张三李四的那些所谓《通谕》会有什么影响，那么越早叫祂醒悟越好。清白无辜的鲍勃·马奇伍德同志说，自由工党不久就会教“哈德良这样一个念陈腐滥调、拖长腔的老讨厌”认清自己的位置。尽管如此，在那一派响而不当、怒而无谓的狂言雄辩之中，会友们剩下的那点智力，还够看清一件事。
-
-===Original===
-
-Comrade Frank Conollan put on his pince-nez; and, with a spasm of jerks and twitches, was delivered of the opinion that the Liblab Fellowship could not hope to recover anything like a respectable position in the popular estimation as long as it remained where it was. He said that to blink the fact, that Liblabbery had taken a false step in approaching the Pope of Rome, was not a bit of good. Liblabbery had courted a snub; and had been smitten with the snubbiest of snubs. If he might use a metaphorical expression, he would say that Liblabbery had been enticed into a bog and made to look unspeakably silly. If he might use a poetical expression from Shakespeare, he would say “like unback’d colts they pricked their ears, advanced their eyelids, lifted up their noses, and calf-like follow’d through tooth’d briers, pricking goss, and thorns, which enter’d their frail skins, into the filthy mantled pool, where, dancing up to the chins, the foul lake o’er-stunk their feet.”
-(It began to dawn upon the Liblabs that the Comrade was doing the very thing desired. He was leading up to the customary denunciation of some traitor. He was about to provide them with the name of the usual scapegoat. They prolonged pleased ears in his direction.)
-He would go further. He would say, still using the expressions of the immortal bard of Avon, “Your fairy, which you say is a harmless fairy, has done little better than played the Jack with us.”
-(This was something like! The meeting’s ears positively flapped.)
-And then, being unable to keep-on his pince-nez any longer by reason of a steamed nose, he brought his climax to an abrupt term by demanding the instant and public expulsion of Comrade Jerry Sant. That was voted nem. con. The Liblab Fellowship shook-off the dust of its dirty feet at the traitor; and Comrade Mat Matchwood said some very slighting things about him in the *Salpinx*. No one is so facile and energetic about believing evil as a Pessimist, that is to say a Socialist; and, when one traitor is detected, what could be more natural than for others to be suspected. It happened so. The mutual jealousy, the flaring incompetency, the sordid selfishness, which always infected the socialist demagogues, and (of course) the essentially sandy foundation upon which the socialist system was based, led to further and more fatal dissensions. Suspicion mated with Baffled Purpose.
-
-===Chinese===
-
-弗兰克·科诺兰同志戴上夹鼻眼镜；一阵抽搐扭动之后，发表了如下意见：自由工党只要还停在当时的位置上，就休想重新赢得舆论对它差强人意的敬重。他说，对自由工党主义在凑近罗马教宗这件事上失了一着的事实装聋作哑，毫无益处。自由工党主义自讨了一场冷落；挨上的偏是最冷落不过的冷落。若许他用一个比喻说法，他要说，自由工党主义是被诱进了一片泥沼，落得说不出的荒唐。若许他从莎士比亚那里借一句诗，他要说：“像没人骑过的驹子，它们竖起耳朵，抬起眼皮，扬起鼻子，像牛犊般跟了过去，穿过带刺的荆棘、棘豆和山楂，扎进它们娇嫩的皮肉，蹚进那污浊的浮沫池，在齐下巴深的水里蹦跳，腥臭的湖水淹过它们的蹄子。”
-（自由工党诸公渐渐咂摸出来：这位同志干的正是大家盼望的事。他在往惯常那套对某个叛徒的声讨上引。他就要给他们献上惯常那只替罪羊的名字了。众人把称心的耳朵朝他拉长过去。）
-他还要进一步。他要说——仍旧借用埃文河畔那位不朽诗翁的词句——“你们说无害的那位仙子，干的勾当不过是对我们耍了一场把戏。”
-（这才像话！会众的耳朵当真扇动起来。）
-随后，因为鼻尖冒汗、夹不住夹鼻眼镜了，他把高潮草草收场：要求立即公开开除杰里·桑特同志。全场无异议通过。自由工党把脏脚上的尘土跺在叛徒身上；马特·马奇伍德同志在《号角报》上说了他许多难听话。论起轻信坏事来，谁也不如一个悲观主义者，也就是说一个社会主义者，那样手快心热；揪出一个叛徒之后，疑心别处还有，岂不是顺理成章。事实正是如此。向来侵蚀社会主义煽动家的互相猜忌、火辣辣的无能、龌龊的自私，再加上（当然）社会主义体系所立足的那份本质上的散沙地基，引出了愈演愈烈、愈发致命的分裂。疑心同受阻的宏图结成了配偶。
-
-===Original===
-
-Recrimination was the offspring of the match. The fellowshippers, who had connived at the scheme of Jerry Sant, found themselves accused as his accomplices, and denounced and expelled in turn. From dissension it was no more than one step to disunion. Each demagogue, fearful lest he should have to take up an honest trade for a livelihood, devoted persuasive loquacity to the attracting of personal supporters. Burnson battened on Battersea. West Ham went a-whoring after strange Bills. Glasgow got into the galley of Kerardy. And Devana succumbed to a split-thumb-nailed and anarchistic plumber. Schisms within schisms insued. Dens and caves received the remnants of the Liblab Fellowship. Mutual damnation was the order of the day. The Socialists were almost Christian. The ranks were thinned by internecine war. Then came desertions. Socialism didn’t pay; and socialists openly asked conservative agents for tory gold. When it was refused, they swore (after their kind). Labor (without the *u*) looked about for the patronage of Capital. And British Socialism was in a fair way to perish of its own radical fatuity, and instability.
-Hadrian watched the process of disintegration from His tower in Rome, watched the natural absorption of the more respectable socialists by the more respectable community; and He was glad. Very soon now the silly obscene heresy would die and disappear, with the obsolete delusions of Gymnosophists, Anabaptists, Picards, Adamites and Turlupins. Hadrian was glad. Then came the *Times*, announcing that Australia, Canada, and South Africa had armed all healthy males between the ages of 17 and 50; and that England was mobilizing the sea-and-land-forces of her Empire. Now the whole world was in battle array. He took out His pyx again, and prayed the prayer of the Danaides, “O King of kings, Most Blessed of the blessed, Most Perfect Mighty One of the perfect, be persuaded and let this come to pass﻿—avert from Thy race the insolence of men who (for a reason) hate it; and plunge the black-benched pest into the dark abyss.” It was a pagan enough prayer for a Pope to utter. It was a fierce enough sentiment for an altruist to express. It was an entirely comprehensible suggestion of a misanthrope and misogynist, tired by, impatient of, armed against, the tiresome divarication of little silly people.
-
-===Chinese===
-
-反咬是这场婚配的产儿。那些默许过杰里·桑特方案的会友，发觉自己被指控为他的同伙，挨个儿被声讨、被开除。从失和到分家，不过一步。每个煽动家——生怕自己得靠一门诚实的营生糊口——都把能言善辩用在拉拢个人党羽上。伯恩森靠巴特西养得脑满肠肥。西汉姆去追逐外道的比尔们。格拉斯哥上了凯拉尔迪的贼船。德瓦纳屈服于一个大拇指甲开裂的无政府主义水管工。分派里又生分派。贼窝与地穴收留了自由工党的残部。互相咒诅成了当日的功课。这些社会主义者几乎算得上基督徒了。队伍在内讧中稀疏下去。接着是叛逃。社会主义无利可图；社会主义者公然向保守党的经纪人讨托利的金子。讨不到，便（照他们的款式）赌咒大骂。劳方（拼法里没有 *u* 的那个）四下物色资方的庇护。英国的社会主义眼看要死于它自己的、根本性的愚蠢和不稳定了。
-哈德良在罗马的塔楼上看着这解体的过程，看着比较可敬的社会党人被比较可敬的社会自然吸收；祂很高兴。这愚蠢淫秽的异端很快就会死掉、消失，同裸智派、再洗礼派、皮卡派、亚当派、图尔卢潘派那些过了时的妄想一道。哈德良很高兴。随后《泰晤士报》来了，宣布澳大利亚、加拿大、南非已把十七至五十岁的健康男子统统武装起来；宣布英格兰正在动员她帝国的陆海两军。于是全世界都列开了战阵。祂又取出圣体盒，念了达那伊得斯的那篇祷文：“众王之王啊，蒙福者中的至福者，完全者中的全能至完全者，求祢垂听，容这事成就——把那班（自有缘故）憎恨祢子民的狂徒，从祢的子民身上驱开；把这黑船的祸害，沉入幽暗的深渊。”这话出自教宗之口，够异教的了。这情操出自一位利他主义者，够狠的了。这是一个厌人者兼厌女者的、完全可以理解的提议——他被那些小蠢人烦人的岔路折磨够了、等够了、防够了。
-
-===Original===
-
-The thing which troubled Him most was the irreconcilability of the King of Italy. He had tried hard to give Victor Emanuel to understand that, not rebuff but, welcome waited for him. He knew the benefits which cooperation of Pope and King would bring. Yet the expression of the Persian fatalist in Herodotus﻿—*ἐχθιστη ὀδυνη πολλα φρονεοντα μηδενοϛ κρατεειν*﻿—the bitterest of all griefs, to see clearly and yet to be unable to do anything, might have stood as the motto of His whole mind, as often before in His life, so most emphatically now. He recalled the Cardinal of Caerleon.
-The blameless Sant and his companion were in a pretty pickle. Expulsion from the Liblab Fellowship included, not only the withdrawal of funds but also, a threat of prosecution on a charge of obtaining money on false pretences. The last they could afford to laugh at. No English court of law could or would convict upon the evidence producible. The first was tiresome: but of course they had a little put by. And with regard to the future? Mrs. Crowe now was quite certain that Jerry had made a mess of things. She began to think with longing of her lodging-house. What was the good of staying on in Rome? Yes, and who was going to pay her expenses, she would like to know? She impatiently put that point before her paymaster. He did-on a forensic air; and asked for time to advise himself of the matter. She demanded how long he would require. He remarked on the feminine propensity for kicking a man who has been knocked down; and ramped and raved till he thoroughly frightened her. Your Pict is a truly awesome figure when he is red with damp rage. She shrank into a corner whimpering, for she thought he was going to strike her. Instead of that he cooled to sudden wheedling; and anon he cuddled her. She permitted. It was better than nothing; and she felt as though she really needed something of the sort. How could she so misunderstand him? Of course he was not going to desert her. They both were in the same boat; and must sink or swim together. For his part, he intended to swim. She might have known that he was not the man to give up when matters had proceeded so far. But, she urged, what could they do? Do? They could do a fair lot of things. To begin with, they could go and wait on a lot of they old cardinals and mak’ theirsels a nuisance. They went to Ragna, and told him very pretty stories.
-
-===Chinese===
-
-最叫祂为难的一件事，是意大利国王的不肯和解。祂极力想让维托里奥·埃马努埃莱明白：等着他的不是回绝，而是欢迎。祂知道教宗与国王合作会带来多少益处。然而希罗多德笔下波斯宿命论者的那句话——*ἐχθιστη ὀδυνη πολλα φρονεοντα μηδενοϛ κρατεειν*——一切悲哀中最苦的一种：看得清楚，却无能为力——尽可以充作祂整个心境的题词；从前一生中屡屡如此，此刻更是如此。祂想起了卡利恩的枢机。
-清白无辜的桑特和他的同伴陷入了窘境。被自由工党开除，非但断了经费，还带出一场以欺诈手段骗取钱财的控诉的威胁。后者他们尽可笑置。英国的法庭既不能、也不会凭拿得出的证据定罪。前者只是麻烦：当然他们自己也有一点积蓄。至于将来呢？克劳太太如今十分确信杰里把事情搞砸了。她开始怀着眷念想起她的供膳食公寓。赖在罗马还有什么好处？还有，她倒想知道，谁来付她的开销？她不耐烦地把这一点摆到她的账房面前。他摆出一副讼师的架子；请求给他时间考虑。她问他要考虑多久。他议论起女人爱踢倒地汉子的癖性；随即咆哮大闹，直到把她吓了个透。皮克特人气得又红又湿的时候，真是个怕人的角色。她缩到角落里呜咽，以为他要动手打她。谁知他忽然转成甜言哄骗；不多时又搂抱起她来。她由他去了。聊胜于无；她也自觉真有点需要这样的慰藉。她怎么会这样误会他呢？他当然不会丢下她。他们俩同在一条船上；要沉同沉，要浮同浮。至于他，是打算浮的。事情闹到这个地步，她本该知道他不是半途而废的人。可是，她追问，他们还能做什么呢？做什么？能做的事多着呢。头一件，他们可以去登门纠缠一班老枢机，叫他们不得安生。他们去了拉尼亚那里，讲了些很动听的故事。
-
-===Original===
-
-Their statements were as a treat of almonds to him; but he gave no sign of that. He was suave, polite: said that he would see what could be done; and bowed them away. They went to Whitehead and got no satisfaction. Caerleon thought that they had better let matters rest. Carvale denied himself to them. Sterling listened to them with judicial gravity and gave them no response. Semphill blazed at them; and dismissed them shattered as to their nerves. They returned to the Hotel Nike to wait for Ragna.
-The cardinals discussed them with the Pope. The Secretary of State was insinuatory. He spoke of the terrible scandal; and let it be understood that, in his opinion, payments should be made to stop it. He hinted at the impossibility of defending the indefensible. Better to use that million, the balance of the sale of the Vatican treasure. That million had paid the expenses of the sale and of the restoration of the sacristy; and had endowed St. George’s College of historical researchers under the presidency of Dr. Richard Barnett: it was accounted for in della Volta’s balance-sheet, Hadrian put in. Carvale added that payment never stopped scandal. Caerleon earnestly hoped that nothing would be done: it would rake up the past and involve so many people. Semphill yearned for the good old days, faggots, tongue-tearing, hand-chopping, ear-cropping, head-cutting, eye-gouging, maiming, and stoning, and the groaning with much wailing of those impaled by the spine, and all that sort of thing out of the Eymenides. He loudly said so; and was silenced by a look from the Pontiff’s scornful anguished face. Discussion languished. Then Hadrian said “Bring them here.”
-Sir Iulo pit-pit-pit-pitted across the City on a motor-bicycle, and burst into Via Due Macelli, a scarlet Hermes, with the annunciation, “You are summoned to attend our Most Holy Father in the Vatican.” Mrs. Crowe hiccuped “At last”; and bolted upstairs to put on her most fetching hat. Jerry Sant grinned spikily through a tattered moustache. The two got into a hired victoria; and followed the gentleman-of-the-secret-chamber.
-Hadrian received them in the throne-room. He did not occupy the throne, but the central chair of a semicircular group of five. Ragna, Sterling, Leighton, and Caerleon used the others. The latter had a pigskin portfolio on his knee. In front of the ecclesiastics were two chairs of equal importance.
-
-===Chinese===
-
-他们的陈述于他如奉上一碟杏仁；但他不动声色。他和婉、客气：说要看看有什么可办的；鞠躬送客。他们去怀特海那里，没讨到好处。卡利恩认为他们不如就此罢手。卡瓦尔拒不见他们。斯特林带着法官的持重听他们说完，不置一词。森普尔冲他们大发雷霆；把他们打发走时，两人神经都震坏了。他们回到奈基旅馆等拉尼亚的消息。
-枢机们向教宗议论起这两个人。国务卿的话里带着钩子。他大谈可怕的丑闻；并让人明白，依他之见，应该出钱堵住它。他暗示：辩护那无法辩护之事，是不可能的。不如动用那一百万——变卖梵蒂冈宝库的余款。那一百万已支付了变卖和圣器室修缮的开销，并资助了理查德·巴尼特博士主持的圣乔治学院史学研究：账目登在德拉沃尔塔的决算表上，哈德良插言道。卡瓦尔补充说，出钱从来堵不住丑闻。卡利恩恳切希望什么都别做：那会把旧事全部翻出来，牵连许许多多人。森普尔向往着往昔的好时光——柴捆、割舌、剁手、削耳、砍头、剜眼、致残、石刑，还有被穿了脊柱的人们的哀号恸哭，以及《欧盟尼得斯》里那一整套。他大声这样说；被教宗那张轻蔑而痛苦的脸一个眼色压了下去。讨论冷了下来。随后哈德良说：“把他们带来。”
-尤洛爵士驾着摩托自行车嗒嗒嗒嗒穿过全城，一头闯进双谢布尔斯街——一位朱红色的赫耳墨斯——带来了口谕：“你们被召觐见我们的至圣圣父于梵蒂冈。”克劳太太倒抽一口气：“可算来了”；一溜烟奔上楼去戴她最俏丽的帽子。杰里·桑特从破胡子茬里绽出满嘴刺人的笑。两人上了雇来的敞篷马车；跟着那位内廷先生。
-哈德良在觐见殿接见他们。祂不坐宝座，而坐五张椅子排成半圆的正中那张。拉尼亚、斯特林、莱顿和卡利恩坐其余四张。后者膝上放着一个猪皮文件夹。教士们面前摆着两张同样气派的椅子。
-
-===Original===
-
-The man and woman lounged there. It was quite a family gathering. But between the Church and the World, Sir John stood by a little table furnished with the pontifical phonographs.
-“We have summoned you, in order that ye may speak your minds to Us,” the Supreme Pontiff said: “but ye shall know that We will not hold any communication with you except Our utterances and yours be recorded by these instruments.” His voice was very frigid: but there was neither menace nor offence in it. His quiet tone totally was at variance with the furious defiance of the matter of His words. The paradox disconcerted his hearers. Sant went magenta with wrath: remembered how much he had at stake; and was canny enough not to demur. With an attempt at an easy laugh, he said that it was a little unusual, not quite what he expected, but he didn’t want to be unpleasant to His Lordship, and so he had no objection he was sure. And he lolled in his armchair, as who should say “A’m fair easy.” Mrs. Crowe bit her upper lip: but said that she had no objection either. Hadrian waved His hand; and the pontifical gentleman sat down and set the machines in motion.
-The Pope put the woman to the question: “Madam, what do you want?”
-Face to face with that she failed to put her want in words. It was an acrid pungent permanent want, not-to-be-named. She bit at her upper lip again; and looked at Jerry for a lead. He proceeded “I think, Reverend Sir, that it will be more advantageous for all parties if I was to speak for Mrs. Crowe.”
-“We will concede the point. Sir, what do you want?” the Pontiff said.
-Then the virtuous Jerry also began to flounder. Want? Eh, but he wanted several things.
-“Name them:” the Pope commanded.
-“Well:﻿—reparation﻿—damages.”
-“For what?” the Pope inquired.
-“For ma loss of time whiles I’ve had to be here and for ma business which Ye may say’s gone ta th dogs; and for the loss of ma Liblab Fellowship.”
-“To what extent have you suffered?”
-“To fhat extent? Well, I’ll let Ye know. I’ve been here since last July, say eight months, say forty weeks, say three hundred days; and I take ordinarily a pound-note per day on journeys for expenses: but it’s cost me a heap more than that this trip. Ye can call it five hundred pounds for out-of-pocket expenses.
-
-===Chinese===
-
-一男一女歪在椅子上。倒真是一场阖家聚会。只是教会与世界之间，立着约翰爵士，守着一张摆了教廷留声机的小桌。
-“我们召你们来，是要你们向我们直言，”至尊的教宗说：“但你们须知：除非我们的言语和你们的言语都由这些器械录下，我们不与你们作任何交谈。”祂的嗓音极冷：其中却既无威胁也无冒犯。祂那平静的语调，同祂话语的内容那狂怒的对抗全然相左。这悖论叫听的人发窘。桑特气得发紫：想起自己押了多少赌注；够精明，没有当场反驳。他装出一声轻松的笑，说这有点不寻常，不大出于他所料，但他不愿使主教阁下不快，所以他自然没有异议。说着他往扶手椅里一瘫，仿佛在说“俺自在得很”。克劳太太咬住上嘴唇：但也说她没有异议。哈德良一挥手；那位教廷先生坐下，开动了机器。
-教宗向那女人发问：“夫人，你要什么？”
-当面锣对面鼓，她却说不出口她要什么。那是一桩酸的、辣的、经久不去、说不出口的欲望。她又咬住上嘴唇；向杰里递眼色讨主意。他接了茬：“我想，可敬的先生，若由俺代克劳太太发言，于各方都更合算。”
-“我们容许这一点。先生，你要什么？”教宗说。
-于是清白的杰里也开始扑腾起来。要什么？呃，他要的可不止一样。
-“报出来：”教宗命令。
-“这个：——赔偿——损失。”
-“为何而赔？”教宗问。
-“赔俺耗掉的工夫——俺不得不待在这儿；赔俺的营生——您可以说全砸了；再赔俺的自由工党会籍。”
-“你受损几何？”
-“几何？好，俺告诉您。俺打去年七月就待在这儿，算八个月，算四十个礼拜，算三百天；俺出门办事，寻常每天开销总得一镑钞票一张；这一趟花的可远不止这个数。您就算俺垫付杂费五百镑。
-
-===Original===
-
-Then there’s ma business which I’ve had to neglect, eight months, better say a year at one-fifty for salary, and commissions﻿—say another fifty. There’s eight hundreds. Then they’ve had the cheek to expel me as a Fellowshipper, as I suppose Ye’ve heard. Of course that’s very damaging to ma prestige, say to the extent of a couple of thousands. Fhat’s that come to? Two thousands eight hundreds﻿—may as well call it three thousands. And of course there’s fhat old Krooger named moral and intellectual damage﻿—I don’t know fhat tae pit that at, I’m sure﻿—but Ye might tot it all up together and call it twenty thousands.”
-“And your companion?”
-“Aweel, Ye’d better double it and we’ll both ca’ quits. Forty thousands cash!”
-The Pope cast a slight look round upon his cardinals. They returned it. “You are demanding that We should pay you forty thousand pounds,” He said to the expectant Jerry.
-“That’s correct.”
-“Why do you demand this sum of Us?”
-“Why? Why because we’ve run into all these expenses on your account. If Ye hadna have been here, neither would we have come and have had all this fuss and bother. Who’s to indemnify us for that but Yersel’, I’m asking Ye. I’ll let Ye know we’ve fair ruined oursels﻿—”
-The Bald She interrupted. “If I could have a private word with Your Holiness.”
-The motive did not escape Hadrian’s notice. “Daughter, your conduct and your notorious proclivities debar you from a private interview with any clergyman, except in the open confessional.”
-“Then in the confessional.”
-The Pope rose and beckoned her to follow. He beckoned Sir John to stop the machines and remain: the others to follow. They descended into St. Peter’s. There, He turned out the English Confessor; and took his place, while the woman kneeled at the left side. Just out of earshot, the four cardinals stayed with Sant, who fumed in his inward parts. Fhat blathers was this going on under their very noses? The half-door and the window both were open: only the lateral partition divided the priest from the penitent. The grating was between their faces; and, though they were perfectly visible, they were visible apart and separate.
-Hadrian in a low tone recited “May the Lord be in thine heart and on thy lips”﻿—; and put Himself to listen.
-Through the grating there came a whine﻿—
-“Georgie!”
-“My child, there is no Georgie here, but only your Judge.
-
-===Chinese===
-
-再说俺撂下的营生，八个月，干脆算一年，薪水一百五十镑，另加佣金——再算五十。这就八百镑。他们还有脸把俺当会友开除，这您多半听说了。这自然大损俺的威望，算它两千来镑。一共多少？两千八百——干脆算三千。当然，还有那桩老玩意儿——名叫道德与智识的损失——俺实在说不好那该折多少——您不妨统统加在一起，算它两万。”
-“你的同伴呢？”
-“啊哈，您不如翻个倍，咱们两讫。四万现钱！”
-教宗向他的枢机们略一顾盼。他们也回望他。“你是在要求我们付你四万镑，”祂对眼巴巴的杰里说。
-“正是。”
-“你凭什么向我们索这笔款？”
-“凭什么？凭咱们全是为着您才背上这些开销的呀。您要是不在这儿，俺们也不会来，也不会有这一场场的吵闹纠缠。不找您找谁报销，俺倒要请问您。俺告诉您，俺们是实实在在破产了——”
-那秃婆娘插嘴了。“俺能不能同教宗陛下单独说一句话。”
-那动机逃不过哈德良的眼睛。“女儿，你的行径和你那出了名的癖性，使你不配与任何神父单独会面，除非在敞开的告解亭里。”
-“那就告解亭里。”
-教宗起身，示意她跟上。祂示意约翰爵士停住机器留下；其余人跟上。他们下到圣彼得大殿。祂在那里请英国听告解司铎让位；自己坐进去，那女人跪在左侧。刚刚听不见人声的地方，四位枢机陪着桑特待着，桑特肚子里直冒烟。他们鼻子底下搞的什么名堂？半截门和窗都敞着：只有一道旁板隔开神父与悔罪者。格栅隔在两张脸之间；两人虽然都看得清清楚楚，却是各自分开、彼此独立的。
-哈德良低声诵道：“愿主在你的心中、在你的唇上”——便静听。
-格栅那边传来一声哀叫——
-“乔吉！”
-“我的孩子，这里没有乔吉，只有你的审判者。
-
-===Original===
-
-Confess your sins, if you will﻿—only to Almighty God. Show contrition. And, by His authority committed to me His minister, I will absolve.”
-Then the Devil entered into her. She incoherently spluttered “I have no sins﻿—if I had, I wouldn’t tell You.﻿—You reject me?﻿—Oh I’ll make You regret it﻿—I’ll make You suffer as I have﻿—I’ll show you up for what You are﻿—” She stiffened and rushed across to Jerry “Now do your worst,” she said; and her face was livid.
-Sant gripped the lapels of his grotesque frock-coat and approached the white figure which emerged from the central compartment of the confessional.
-“I should like to mak’ an end of this matter,” he said.
-Hadrian led the way to the throne-room: the phonographs were set to work; and the conference was resumed.
-“Now,” said Jerry, “I’m thinking that Your Right Reverence had better let us know definitely fhat Ye intend to do.”
-The Pope spoke rather more slowly and with more singular mildness than before. “You demand that We should pay you forty thousand pounds in reparation for damage which, you say, We have caused.”
-“That’s so.”
-“It is useless to point out to you that We did not ask you to waste your time in Rome﻿—”
-“I should have been surprised if Ye had have.”
-“And that We did not force you, or induce you, to neglect your business﻿—”
-“Nae! Ye never thought I’d have dared to face Ye as I have.”
-“And that We were in no wise concerned with your expulsion from the Liblab Fellowship﻿—”
-“But Ye were! If Ye’d have had the civility to give the deputation a satisfactory answer, or even to have satisfied the fellowshippers afterwards, or to have made it all right with me so as I could have settled them, then there wouldn’t have been all this trouble and unpleasantness, my Lord.”
-“Some men are gifted with an abnormal capability for making the greatest possible fools of themselves. For the credit of the human race, it must be said that indecent exhibitions of this kind are rare. Mr. Sant, does it not occur to you that you are engaging in a very foolish and a very dirty business?”
-“Dirty business Yersel’! Who’re Ye talking to? Ma hands are as clean as Yours any day. Who owes twenty pound notes to this lady I’m brought with me?”
-“We do not know.”
-“Imphm. Well, suppose I was to say it was Yersel’?”
-“You would tell an officious lie, Mr. Sant.” The Pope turned to the woman. “Madam, do We owe you twenty pounds?”
-
-===Chinese===
-
-你若愿意，只向全能的天主告明你的罪。表示痛悔。凭祂授予我——祂的仆人——的权柄，我将赦免你。”
-于是魔鬼进了她的身。她语无伦次地喷出来：“我没有罪——有也不告诉您。——您拒绝我？——好啊，我要叫您后悔——我要叫您像我一样受苦——我要揭您的底，叫人看看您是什么东西——”她直挺挺地立起，冲到杰里跟前。“现下你有什么使什么罢，”她说；她的脸铁青。
-桑特攥住他那件古怪长礼服的翻领，向那正从告解亭中格间走出来的白色身影走去。
-“俺想把这件事了结，”他说。
-哈德良在前引路回觐见殿：留声机重新开动；会谈继续。
-“那么，”杰里说，“俺想您老最好明明白白告诉俺们，您打算怎么办。”
-教宗说得比先前更慢、更奇异地温和。“你要求我们付你四万镑，赔偿你声称由我们造成的损害。”
-“是这么回事。”
-“向你指出我们并未请你把时光虚耗在罗马——这是无用的——”
-“您要是请了，俺倒要奇怪了。”
-“——并未强迫你、诱使你荒疏你的营生——”
-“唔！您压根没想到俺敢像这样子来见您。”
-“——同你被自由工党开除一事也无任何干系——”
-“有干系！您当时若肯赏脸，给代表团一个满意的答复；或者事后肯把会友们打发满意；或者同俺把事情理顺，好叫俺去安顿他们，那就没有这一切的麻烦和不痛快了，主教大人。”
-“有些人得天独厚，能把最大可能的傻瓜做到家。为人类的名誉起见，必得说：这等不体面的表演实属罕见。桑特先生，你不觉得你正在做一桩极愚蠢、极肮脏的营生么？”
-“您才肮脏！您同谁说话？俺的手哪一天不比您的干净。是谁欠了俺带来的这位太太二十镑的钞票？”
-“我们不知情。”
-“哼。好，俺要是说，欠钱的正是您老自个儿呢？”
-“那你就是多管闲事地撒谎，桑特先生。”教宗转向那女人。“夫人，我们欠你二十镑么？”
-
-===Original===
-
-“You owe me a great deal more than that:” she barked.
-“Mr. Sant alludes to a specific sum of twenty pounds odd which was due to this lady’s deceased husband for books, newspapers, and stationery, supplied some years ago when he kept a shop:” the Pope explained to the cardinals, with a gesture to Talacryn. The Cardinal of Caerleon extracted a slip from the portfolio; and read a receipt for the amount named plus 5 percent interest. This document was dated the thirty-first of the previous March. The Pope continued, “You know, Madam, that We paid this bill the moment We were in a position to pay it. You also know that payment was long delayed solely because you yourself, by calumniating and libelling Us to Our employers and to those who called themselves Our friends, prevented Us from earning more than a bare sustenance﻿—”
-Jerry burst in, “Well, if Ye’ve paid her why shouldn’t Ye pay me?”
-“Because We do not owe you anything.”
-“Then Ye mean me ta pit some more about Ye in the papers?”
-“Listen, Mr. Sant. We look upon you as a deeply injured man﻿—”
-“Hech! Now that’s something like!”
-“We look upon you as a deeply injured man, injured by himself. You have been your own enemy. You have suffered loss and damage simply because you have allowed yourself to persist in doing silly things and wicked things. Now, is it useless to ask you to change all that? Will you turn over a new leaf and begin your life again? You shall not be left alone. You shall be helped.”
-“A want ma money.”
-“If you wish to do well for yourself, if you wish honestly to earn a better living than you ever have earned, you shall have the opportunity.”
-An appeal to a goodness which is not in him is, to a vain and sensitive soul, a stinging insult. Jerry’s face became wetter and redder. “And fhat about damages for the past?” he barked.
-“You shall have a chance for the future.”
-“Then Ye willna pay! Ye want me to show Ye up in the papers again?”
-“You may put what you please in the papers. We will not pay even a farthing to prevent you, Mr. Sant﻿—not one farthing.”
-“Then I’m not to get anything?”
-“At a threat? No. Nothing!” Defiance hurled denial at the brute.
-“Fhat are we waiting here for, wumman?” Sant snarled at Mrs. Crowe. “Here let’s get out of this. He makes me fair sick with His holy preaching!”
-
-===Chinese===
-
-“您欠我的远不止这个：”她狺狺地叫。
-“桑特先生所指，是这位女士的亡夫若干年前开店时供应书报文具、计二十镑挂零的一笔账款：”教宗向枢机们解释，向塔拉克林做了个手势。卡利恩枢机从文件夹里抽出一张单子；念了一张收据：如数，外加百分之五的利息。单子的日期是前一个三月的三十一日。教宗继续说：“你知道，夫人，这笔账，我们一有能力清偿，当即付讫。你也知道，付款之所以久拖，只因为你自己向我们的雇主、向那些自称我们朋友的人诽谤我们、诬蔑我们，弄得我们挣不出一份仅够糊口的生计——”
-杰里闯进来：“好，您既然赔了她，为什么不赔俺？”
-“因为我们不欠你什么。”
-“那么您是要俺往报上再添几笔您的料？”
-“听着，桑特先生。我们把你看作一个深受伤害的人——”
-“嘿！这才像句话！”
-“我们把你看作一个深受伤害的人——被他自己伤害的人。你一向是你自己的仇敌。你之所以受损失、受损害，只因为你自己任凭自己一味做蠢事、做恶事。那么，请你改了这一切，难道是白问么？你可愿意翻过新的一页、重新开始你的生活？你不会没人管。会有人帮助你。”
-“俺要俺的钱。”
-“你若想自己好，若想诚诚实实挣一份比以往任何时候都好的生计，你会得到这个机会。”
-向一个心中并无善处的人呼吁善，对一颗虚荣而敏感的灵魂，是刀割一般的侮辱。杰里的脸更湿更红了。“那过去的损失怎么算？”他狺狺地叫。
-“你会得到一个将来。”
-“那么您是不肯赔了！您是要俺再上报纸揭您？”
-“你往报上放什么都随你。哪怕一个铜板，我们也不会为堵你而付，桑特先生——一个铜板也不。”
-“那么俺一个子儿也拿不着？”
-“凭威胁？不。一个子儿也没有！”对抗把否决劈头砸向那畜生。
-“老娘们，咱们还在这儿等什么？”桑特朝克劳太太咆哮。“走，咱们离开这儿。祂这一套圣洁说教，真叫俺恶心！”
-
-===Original===
-
-At the door, he turned round, bragging boldly like a cock beside his partlet; and waved his bowler hat, “E‑e‑e‑h but A’ll mak’ Ye squirm, Ye﻿ ﻿… inseck!” he foamed.
-Ragna was furious. “Holiness, why don’t You shoot them at once? You are Sovereign within these walls. Give order for their arrest before they leave the palace, Holiness; and have them shot!”
-“It is Our will that they be left to the common executioner,” the Pope disdainfully ordained, sitting very hieratically in his chair, young, rigid, and terrific as the Flamen Virbialis. The audience had been a fresh phase of agony to Him: He had tried to merge His humanity in His apostolature, and had failed; and the failure was torment, physical, poignant. He was indignant; and He was dangerous. Their Eminencies inquiringly looked at Him. Leighton blinked; and thought it a dreadful pity. Talacryn was for running out and trying to persuade the blackmailers even at some cost﻿—anything was better than scandal, he said. The Pope told him not to be a stupid fool with his infernal hankerings after compromise. “Fancy paying for silence!” His Holiness scornfully adjoined.
-“No but Holy Father, I think if You were to leave them to me, I could find some way of silencing them. Silence is what we want indeed, whatever.”
-“Your Eminency is well skilled in the art of silencing people, bad and good. It is by no means an honourable art; and you are prohibited from practising it. We believed that you had ceased to practise it in 1899. Were We in error?”
-“No indeed no, indeed, Holiness. It was merely a suggestion of mine, indeed,” the cardinal burbled.
-“Drop it then!” the Pontiff slammed at him.
-“Indeed I do, Holiness, indeed I do, whatever.”
-“One would hardly have believed that such blatant wickedness could have existed in the world,” Sterling gravely meditated.
-“Holy Father, it will all begin again,” Leighton sadly sighed.
-“Let it begin again!” Hadrian challenged, white-flaming, irate, retiring to the secret chamber.
-Their Eminencies went out through the other door. They were not at all pleased with the Pope. In the first antechamber several cardinals were congregated anxious for news, Orezzo and Courtleigh each in a sedan-chair, Percy, Fiamma, della Volta, Semphill, Carvale, and Whitehead.
-
-===Chinese===
-
-到门口，他又转过身来，像母鸡群里的公鸡那样昂然神气；挥着他的圆顶帽。“咿——俺要叫您打滚，您这……虫子！”他口沫横飞。
-拉尼亚气疯了。“陛下，您为什么不立刻毙了他们？在这些墙内您是主权者。趁他们没出宫，下令逮捕，陛下；毙了他们！”
-“我们的旨意是：把他们留给世俗的刽子手，”教宗轻蔑地裁定，端坐椅中，礼仪庄严，年轻、僵硬、怕人，如同奉祀维尔比乌斯的那位弗拉门。这场觐见于祂是一场新的酷刑：祂曾试图把祂的人性消融于祂的使徒职分之中，失败了；这失败是折磨，是切身切肤的剧痛。祂在怒中；祂是危险的。枢机们探询地望着祂。莱顿眨着眼；心想这真是天大的憾事。塔拉克林主张追出去，哪怕出点血本也把这两个讹诈犯劝住——他说，什么都比丑闻强。教宗叫他别拿他那套该死的妥协调和癖当糊涂蛋。“想想看，花钱买沉默！”教宗陛下轻蔑地补上一句。
-“不，圣父，我想您若把他们交给我，我能想出叫他们闭嘴的法子。我们要的实在是沉默，不管怎么说。”
-“阁下精于叫人闭嘴的艺术，好坏一概精通。这决不是一门体面的艺术；你被禁止再行使它。我们本信你自一八九九年就已罢手。我们错了吗？”
-“不，确实不，确实，陛下。那不过是敝人的一点小小进言，确实，”枢机咕噜着。
-“那就丢开它！”教宗劈头喝住他。
-“敝人丢开了，陛下，敝人丢开了，一定。”
-“真难相信，世上竟会存在这样明目张胆的邪恶，”斯特林沉重地沉吟。
-“圣父，这一切还会重新开始的，”莱顿凄然叹道。
-“由它重新开始！”哈德良应战，白焰四冒，挟怒退入密室。
-枢机们从另一道门出去。他们对教宗全然不快。头一间前厅里聚着几位枢机，急于打听消息：奥雷佐和考特利各坐一乘肩舆，还有珀西、菲亚马、德拉沃尔塔、森普尔、卡瓦尔和怀特海。
-
-===Original===
-
-Ragna was of opinion that the charges ought publicly to be answered, that is to say if they could be answered: but﻿—Could the accusations satisfactorily be disposed of? No one put the question: but the aroma of the idea of it was in the air.
-“There was so much mystery about His Holiness:” Orezzo said.
-“There always has been. He is a most incomprehensible creature, indeed:” Talacryn pronounced.
-“One might expect anything, everything of Him: the height and depth of good and bad: extreme virtue, extreme vice: one almost could believe Him to be capable of anything:” Sterling adjudicated.
-“Oh yes, until you have heard Him explain,” little Carvale put in. “Did none of Your Eminencies ever watch Him in His talk? I have. Shall I tell you the difference between our Holy Father and ourselves? We see things from a single viewpoint. He sees things from several. We decide that the thing is as we see it. But He has seen it otherwise, and He presents it as a more or less complete coaction of its qualities. See this sapphire. Well, you see the face of it: underneath, if I take it off my finger, there are a number of facets to be seen and a number more which are hidden by the gold of the setting. Now my meaning is that our Holy Father has seen all the facets as well as the table of the sapphire, or the thing. Consequently He knows a great deal more about the sapphire, or the thing, than we do. You must have noted that in Him. You must have noted how that every now and then, when He deigns to explain, He makes mysteries appear most wonderfully lucid.”
-“But, if one might venture to ask, how often does He condescend to explain﻿—except to His cat?” Sterling interjected.
-“I’m bound to admit that He opened my eyes considerably during that fortnight we spent together in town just before His election,” Courtleigh threw out of his chair. Ragna went to him and spoke of the desirability of capital punishment.
-“Well, anyhow, I believe in Him,” Whitehead murmured.
-“Yes:” Leighton energetically blinked. “You’ll excuse me if I’m shoppy, but I say with St. Anselm, ‘*Neque enim quaero intelligere ut credam: sed credo ut intelligam. Nam et hoc credo quia nisi credidero non intelligam.*’ ”
-The gong in the secret chamber loudly and suddenly sounded. The scarlet limbs of Sir John and Sir Iulo darted towards it. Talacryn was shaking an unwilling dubious head.
-
-===Chinese===
-
-拉尼亚认为那些指控应该公开答复——就是说，若答得了的话：可是——这些指控能叫人满意地了结么？谁也没把这个问题说出口：但这念头的气味已浮在空气里。
-“教宗陛下身上神秘之处太多了：”奥雷佐说。
-“向来如此。他实在是个最不可解的造物：”塔拉克林断言。
-“对他，什么都可以料想，一切都可以料想：好与坏的极高与极深：极度的德，极度的恶：人几乎可以相信他无所不能：”斯特林裁断道。
-“哦是，直到你听他解释过，”小个子卡瓦尔插嘴。“诸位阁下难道从没有人留意过他谈话的样子？我留意过。要不要我说说我们的圣父同我们大家的分别？我们看东西，从一个观点看。他看东西，从好几个观点看。我们断定事情就是我们看到的那个样子。他可是从别处也看过了，于是把那件事当作它的诸性质多少完整的一次协力呈现出来。看这枚蓝宝石。你们看到的是它的面；底下呢，我若把它从手指上褪下来，还有好些切面看得到，还有好些切面被托座的黄金遮着。我的意思是：我们的圣父把一切切面连同蓝宝石的台面——也就是那件东西——都看过了。所以，关于这枚蓝宝石，也就是那件事，他知道的比我们多得多。这一点诸位在他身上必定留意到了。诸位必定留意到：每当他屈尊解释，他总能叫那些神秘显出最不可思议的清明。”
-“可是，恕我冒昧问一句：他多久才屈尊解释一回——除了对他的猫？”斯特林插进来说。
-“我不得不承认，就在选举前我们同他在城里共处的那两礼拜里，他叫我大开眼界，”考特利从肩舆里搭话。拉尼亚凑过去，同他谈起死刑的可取。
-“呃，不管怎样，我信他，”怀特海喃喃说。
-“是：”莱顿使劲眨眼。“恕我职业病发作，可我要同圣安瑟伦一起说：‘*Neque enim quaero intelligere ut credam: sed credo ut intelligam. Nam et hoc credo quia nisi credidero non intelligam.*’”
-密室里的铜锣蓦地大声响起。约翰爵士和尤洛爵士朱红的身影箭一般扑过去。塔拉克林正摇着一颗不情愿的、犹疑的头。
-
-===Original===
-
-Van Kristen gave him a tall look of disgust. “Well, I guess Your Eminency will feel pretty small some day if you don’t believe in Him too. There are no flies on Hadrian:” and he stalked away with the dignity of a grand boy honourably enraged.
-“No no, Percy,” said Talacryn, running after him. “Of course I believe in Him: but just for that reason I don’t want Him to defend Himself. I want to keep Him quiet. I think it unwise to rake up the past. There would be so many frightful scandals, whatever.”
-“Have you told Him that?”
-“Have I not indeed.”
-“And what did He say?”
-Talacryn once more shook his head.
-“Well then I advise Your Eminency to go ‘way back and sit down,’ as we say in the States.”
-Newspaper tirades did begin again. The previous attacks on the Pope almost were forgotten, (horribly pungently palate-tickling though they were,) at a time when men’s minds were filled with wars and rumours of wars. But the Fleet Street fishers, who knew their business, were aware that the public appetite is capricious and must be tempted with a variety of bait. Even wars and rumours of wars are apt to pall. One must not cry “Wolf” too often. Tired of Black-gnats, trout must be tried with Mayflies: for newspapers must be sold, or the soap-and-cocoa people will quake; and newspapers will not sell unless their news are new. So, when the editor of the *Daily Anagraph* received a couple of letters from Jerry Sant and Mrs. Crowe, proffering certain tasty information, and asking for an offer for same, he consulted his proprietors. The subject certainly was not entirely novel: but what had gone before merely had been so to speak an appetizer. This was the strong meat, the pièce de résistance in the banquet of garbage. Sant was in possession of exclusive information. The publication of it would mean a boom for the paper. Editors cannot afford to be curious about the morals of their contributors, or indeed of anything bar the quality of their contributions. Neither proprietors nor editor were actuated by any sort of malice, personal or professional, in defaming the Pope. Their motive was merely commercial. Therefore, they offered £4,000 apiece to Sant and his accomplice; and they invested a similar sum in amateur investigations.
-
-===Chinese===
-
-范·克里斯滕向他投去高高在上的厌恶一瞥。“好，我猜阁下哪天准会自惭形秽，要是您也不信他的话。哈德良身上可没有苍蝇叮：”说罢，他带着一个体面动怒的好男孩的尊严，大步走开了。
-“不不，珀西，”塔拉克林追着他说。“我自然信他：可正因为如此，我才不要他自辩。我要他安安静静。我以为翻旧账是不明智的。那要牵出多少吓人的丑闻，一定。”
-“您同他说过么？”
-“怎么没说过。”
-“他怎么说？”
-塔拉克林又摇头。
-“那么我劝阁下‘滚回去坐好’，像我们美国话说的那样。”
-报纸的连番谩骂果然重新开始了。先前对教宗的攻击几乎已被忘却（虽然它们辣得叫人舌头发麻），因为时人的心里装满了战争和战争的传闻。可是舰队街的渔夫们深谙本行，知道公众的口味反复无常，必须用多样的饵去逗。就连战争和战争的传闻也会吃腻。狼来了不能喊得太勤。黑蚊钓乏了，就得给鳟鱼换蜉蝣：报纸总得卖出去，不然卖肥皂可可的诸位就要发抖；而报纸若无新闻的新闻便卖不动。于是，《每日汇编报》的主编收到杰里·桑特和克劳太太的两封信——献上若干有滋味的情报，索价另议——便去请示他的东家。这题目自然不算全然新鲜：但先前那些，不过是开胃小菜。这才是硬菜，是这场秽宴上的主菜。桑特握有独家情报。刊出去，便意味着报纸的旺销。主编们对投稿人的德行——其实对任何东西的质量以外的事——是好奇不起的。东家和主编诽谤教宗，并无个人或职业的恶意可言。他们的动机纯是商业的。于是，他们给桑特和他的同伙各出四千镑；又拿出一笔同样的钱，投在业余侦查上。
-
-===Original===
-
-At intervals during the next few weeks, the *Daily Anagraph* published articles reflecting on the character of God’s Vicegerent; and two columns daily were set apart for anonymous ex-parte statements concerning His career. Oh, it all began again! The points insisted on were that He was, and never had been anything but, a lazy luxurious (the second intention was “debauched”) Jesuitical machiavellian and false-pretentious ignoramus.﻿—Oh it all indubitably began again. Mediocrities, entrusted with power over their fellow-creatures, invariably develop into tyrants. All history proves it: the tyranny of the clergy was bad enough: but it was as nothing in comparison with the sordid tyranny of the Press which we now complacently tolerate.
-Calumny culminated with a concoction of the calvous Crowe’s. It was admitted that the high-water mark was reached. Hitherto, the very virulence of the assaults had engendered a certain amount of unexpressed sympathy among stockbrokers, naval, Varsity, and other thoughtful men. “Our Representative” had called at Archbishop’s House, had interviewed Monsignor this and Monsignor Canon that, inviting the candid expression of opinion on the subject of Pontifical Infallibility, as viewed in the fight of recent journalistic enterprise and research. The distinction between infallibility and impeccability had been impressed upon “Our Representative”: but that was all. No defence was offered either by the Pope or by His poor benighted papists. Then, by slow degrees, the elect, the intelligent, began to persuade themselves that, after all, the early misdemeanours of George Arthur Rose, if they were as stated, were altogether apart from the pontifical acts of Hadrian the Seventh. The latter distinctly were admired throughout the world: the former﻿—well, they were a pity. So, public opinion was. And then came Mrs. Crowe. She had a song to sing (oh!) of secret debauchery on the part of Hadrian the Seventh. She was concise in the matter of names and dates and places. She alleged that, at dusk on a certain evening in September, the 29th, she herself had seen the Pope, disguised in black like an ordinary priest, taking tea﻿—He Who never ate in public﻿—with two nameless women (far too beautiful to be respectable in her opinion) in a house on Via Morino. She was in the street.
-
-===Chinese===
-
-其后几个礼拜里，《每日汇编报》隔三差五刊出有损天主副摄政人格的文章；每天辟出两栏，专载关于祂经历的匿名一面之词。哦，又全开始了！报上咬定的各点是：祂是一个懒惰、奢侈（第二层意思是“淫逸”）的、耶稣会气的、马基雅维利式的、假充有学问的无知之徒，一向如此，从来如此。——哦，一切确凿地重新开始了。庸才一旦被授以支配同类的权力，无不蜕变为暴君。全部历史都作证：教士的暴政够坏了：但比起我们如今安然容忍的报界的龌龊暴政，又算不得什么了。
-诽谤在秃头克劳太太的一篇编造上达到了顶点。公认高潮已至。此前，攻击之毒烈本身，反倒在证券商、海军、大学和其他有心人中间唤起了几分未曾道出的同情。“本报代表”曾造访总主教公署，访问这位蒙席、那位蒙席兼咏礼司铎，邀请他们就教宗无谬误这一问题——以近世报业奋斗与考据之光观之——发表坦率意见。“本报代表”被谆谆开导了无谬与无疵的分别：仅此而已。教宗不曾辩护，祂那可怜的、无明的教民们也不曾。于是，缓慢地、渐渐地，选民们，聪明人们，开始说服自己：乔治·亚瑟·罗斯早年的失行，即便属实，与哈德里安七世的教宗作为，终究是两码事。后者明明白白受着全世界的钦佩：前者呢——呃，可惜是有的。舆论如此。随后克劳太太登场了。她有一支歌要唱（哎呀！）唱的是哈德里安七世方面秘行的淫逸。人名、日期、地点，她交代得干净利落。她声称：九月某日黄昏——二十九日那天——她亲眼看见教宗扮作寻常神父、一身黑衣，在莫里诺街一所房子里，同两个不知名的女人（在她看来美得决不像正路货）共进茶点——祂可是从不当众进食的。她当时就在街上。
-
-===Original===
-
-His so-called Holiness and His female companions were by the lighted window. Presently the blinds were closed; and she knew not what went on behind them. She watched the house for an hour and a half; and then the Pope came out muffling His face, (a thing He never at any other time had been known to do, but necessary on this occasion to complete His disguise). He walked away; and she followed Him: saw Him stop at the Attendolo Palace, and (finally) enter the Vatican saluted by the guards at the bronze gates. She related the incident with such particularity and in such a manner, that a great many people fancied that they thoroughly understood. In a sort of way the good lady did more than most people have done towards effecting the Reunion of Christendom: for *The Cliff* deliriously discursed (from Revelations) of a great red dragon and seven heads and ten horns and seven crowns upon his heads, and of a beast rising out of the sea and seven heads and ten horns and ten crowns on his horns; and *The Catholic Hour* simultaneously washed its hands in innocency advertising unctuous rectitude in a leading article entitled “The Third Borgia.”
-
-===Chinese===
-
-祂那位所谓的圣下和祂的女伴们正对着灯窗。不多时百叶窗合上了；后面进行着什么，她就不得而知了。她盯了那房子一个半钟头；随后教宗出来，掩着脸（这是祂任何别的时候都从未有人见过的事，但这一次为补全祂的化装是必不可少的）。祂走开去；她跟上：看见祂在阿滕多洛宫前停了停，并且（终于）进了梵蒂冈，在铜门受到卫兵的敬礼。她把这件事讲得如此具体、如此有腔有调，以致许许多多人自觉彻底明白了。从某种意义上说，这位好太太为促成基督徒的重新合一，比大多数人做的都多：《绝壁》报（据《启示录》）如痴如醉地大讲一条大红龙、七头十角、头上七冠，又讲一兽从海中上来、七头十角、角上十冠；《天主教时刻报》则同时一尘不染地洗着手，在一篇题为《第三个博尔吉亚》的社论里标榜自己的虔诚刚正。
-
 ## XV / 十五
 ===Original===
 
@@ -5921,6 +5605,311 @@ The same day, the English newspapers announced that His Holiness had sent a card
 ===Chinese===
 
 同日，英格兰各报宣布：教宗陛下已派一位特使枢机，将金玫瑰——教宗献给贤德女王的礼物——安放在弗罗格莫尔陵寝王后的墓上。
+
+## XIX / 十九
+===Original===
+
+The Italian Socialists having been won for Italy, and the German Socialists by the German Emperor, the British Socialists began to wonder where they themselves came in. The predilection for forming societies which is to be met-with among all the degenerate and hysterical, may assume different forms. Criminals unite in bands, as Lombroso expressly establishes. Hence the British Socialists (in their quandary) held fatuous meetings hoping to generate a policy in an atmosphere of hot envious man. They really did want to know their exact position: for, in some indefinable way, they were beginning to feel that they were by no means as necessary to the universe as they had imagined themselves to be. It seemed as though this planet (for one) were moving quite easily without them, and (what was more annoying) on a path which was quite strange to them, a comfortable path and a desirable. They felt that they were being left out in the cold; and, as their nature was, they looked about for some safe person on whom to void their spleen. They began with the Roman Pontiff. That an archaic potentate of His calibre, should prove to be fresh and actual and vigorous, struck them as something of a nuisance. They had deemed Him hardly worth consideration, a decayed relic of antiquity, useful perhaps as a monument of the bad old days when the world was drowned in damnable idolatry: but nothing more. That any man whose reputation so publicly had been besmirched as His had been, should dare to hold up his head, to live and move and have his being, to dispose of millions of money and of the minds of nations, struck them as simply atrocious. He had refused the honour of their alliance, had scorned their overtures with contemptuous silence. They would return Him scorn for scorn: they would show Him what He had lost. If He flattered Himself that His so called “Epistles” to this that and the other would have any influence, the sooner He was undeceived the better. The Liblab Fellowship soon would let “an unhappy old drawler of platitudinous flapdoodle like Hadrian” know His place, quoth the blameless Comrade Bob Matchwood. All the same, amid all the rhapsodic rhodomontade of sound and fury signifying nothing, there remained among the fellowshippers just enough intellect to perceive one thing.
+
+===Chinese===
+
+意大利的社会党人被意大利赢了过去，德国的社会党人被德国皇帝赢了过去，英国的社会党人便开始纳闷：他们自己又算老几。结社的癖好，凡堕落者与歇斯底里者一概有之，形式可以千差万别。罪犯结成帮派，龙勃罗梭言之凿凿。于是英国社会党人（在窘境之中）开起愚蠢的大会，指望在一团火辣辣、酸溜溜的人味里生出一项政策来。他们倒真想知道自己的确切处境：因为，不知怎么的，他们开始觉得，自己对宇宙而言，远不像自己想象的那样必不可少。仿佛这颗行星（单说这一颗）缺了他们照样转得轻快，而且（更气人的是）走的竟是一条他们全然陌生的路——一条安稳的、可羡的路。他们觉得自己受了冷落；于是乎按本性四下里物色一个可以安全出气的对象。他们先拿罗马教宗开刀。祂这样一号古老的大君主，竟会是新鲜的、当令的、精壮的，在他们看来简直是桩祸害。他们本把祂看得不值一顾——一件古董的朽骨，至多可用作一块纪念碑，纪念世界沉沦于该死偶像崇拜的坏时光：如此而已。一个名声像祂那样被公开抹黑的人，竟敢昂起头来，竟敢生活、行动、存有，竟敢支配千百万的钱财和万国的人心，在他们看来简直是罪大恶极。祂拒绝过他们联盟的光荣，以轻蔑的冷落嗤笑了他们的示好。他们要以冷落还冷落：要叫祂看看祂输掉了什么。祂若自欺，以为祂写给张三李四的那些所谓《通谕》会有什么影响，那么越早叫祂醒悟越好。清白无辜的鲍勃·马奇伍德同志说，自由工党不久就会教“哈德良这样一个念陈腐滥调、拖长腔的老讨厌”认清自己的位置。尽管如此，在那一派响而不当、怒而无谓的狂言雄辩之中，会友们剩下的那点智力，还够看清一件事。
+
+===Original===
+
+Comrade Frank Conollan put on his pince-nez; and, with a spasm of jerks and twitches, was delivered of the opinion that the Liblab Fellowship could not hope to recover anything like a respectable position in the popular estimation as long as it remained where it was. He said that to blink the fact, that Liblabbery had taken a false step in approaching the Pope of Rome, was not a bit of good. Liblabbery had courted a snub; and had been smitten with the snubbiest of snubs. If he might use a metaphorical expression, he would say that Liblabbery had been enticed into a bog and made to look unspeakably silly. If he might use a poetical expression from Shakespeare, he would say “like unback’d colts they pricked their ears, advanced their eyelids, lifted up their noses, and calf-like follow’d through tooth’d briers, pricking goss, and thorns, which enter’d their frail skins, into the filthy mantled pool, where, dancing up to the chins, the foul lake o’er-stunk their feet.”
+(It began to dawn upon the Liblabs that the Comrade was doing the very thing desired. He was leading up to the customary denunciation of some traitor. He was about to provide them with the name of the usual scapegoat. They prolonged pleased ears in his direction.)
+He would go further. He would say, still using the expressions of the immortal bard of Avon, “Your fairy, which you say is a harmless fairy, has done little better than played the Jack with us.”
+(This was something like! The meeting’s ears positively flapped.)
+And then, being unable to keep-on his pince-nez any longer by reason of a steamed nose, he brought his climax to an abrupt term by demanding the instant and public expulsion of Comrade Jerry Sant. That was voted nem. con. The Liblab Fellowship shook-off the dust of its dirty feet at the traitor; and Comrade Mat Matchwood said some very slighting things about him in the *Salpinx*. No one is so facile and energetic about believing evil as a Pessimist, that is to say a Socialist; and, when one traitor is detected, what could be more natural than for others to be suspected. It happened so. The mutual jealousy, the flaring incompetency, the sordid selfishness, which always infected the socialist demagogues, and (of course) the essentially sandy foundation upon which the socialist system was based, led to further and more fatal dissensions. Suspicion mated with Baffled Purpose.
+
+===Chinese===
+
+弗兰克·科诺兰同志戴上夹鼻眼镜；一阵抽搐扭动之后，发表了如下意见：自由工党只要还停在当时的位置上，就休想重新赢得舆论对它差强人意的敬重。他说，对自由工党主义在凑近罗马教宗这件事上失了一着的事实装聋作哑，毫无益处。自由工党主义自讨了一场冷落；挨上的偏是最冷落不过的冷落。若许他用一个比喻说法，他要说，自由工党主义是被诱进了一片泥沼，落得说不出的荒唐。若许他从莎士比亚那里借一句诗，他要说：“像没人骑过的驹子，它们竖起耳朵，抬起眼皮，扬起鼻子，像牛犊般跟了过去，穿过带刺的荆棘、棘豆和山楂，扎进它们娇嫩的皮肉，蹚进那污浊的浮沫池，在齐下巴深的水里蹦跳，腥臭的湖水淹过它们的蹄子。”
+（自由工党诸公渐渐咂摸出来：这位同志干的正是大家盼望的事。他在往惯常那套对某个叛徒的声讨上引。他就要给他们献上惯常那只替罪羊的名字了。众人把称心的耳朵朝他拉长过去。）
+他还要进一步。他要说——仍旧借用埃文河畔那位不朽诗翁的词句——“你们说无害的那位仙子，干的勾当不过是对我们耍了一场把戏。”
+（这才像话！会众的耳朵当真扇动起来。）
+随后，因为鼻尖冒汗、夹不住夹鼻眼镜了，他把高潮草草收场：要求立即公开开除杰里·桑特同志。全场无异议通过。自由工党把脏脚上的尘土跺在叛徒身上；马特·马奇伍德同志在《号角报》上说了他许多难听话。论起轻信坏事来，谁也不如一个悲观主义者，也就是说一个社会主义者，那样手快心热；揪出一个叛徒之后，疑心别处还有，岂不是顺理成章。事实正是如此。向来侵蚀社会主义煽动家的互相猜忌、火辣辣的无能、龌龊的自私，再加上（当然）社会主义体系所立足的那份本质上的散沙地基，引出了愈演愈烈、愈发致命的分裂。疑心同受阻的宏图结成了配偶。
+
+===Original===
+
+Recrimination was the offspring of the match. The fellowshippers, who had connived at the scheme of Jerry Sant, found themselves accused as his accomplices, and denounced and expelled in turn. From dissension it was no more than one step to disunion. Each demagogue, fearful lest he should have to take up an honest trade for a livelihood, devoted persuasive loquacity to the attracting of personal supporters. Burnson battened on Battersea. West Ham went a-whoring after strange Bills. Glasgow got into the galley of Kerardy. And Devana succumbed to a split-thumb-nailed and anarchistic plumber. Schisms within schisms insued. Dens and caves received the remnants of the Liblab Fellowship. Mutual damnation was the order of the day. The Socialists were almost Christian. The ranks were thinned by internecine war. Then came desertions. Socialism didn’t pay; and socialists openly asked conservative agents for tory gold. When it was refused, they swore (after their kind). Labor (without the *u*) looked about for the patronage of Capital. And British Socialism was in a fair way to perish of its own radical fatuity, and instability.
+Hadrian watched the process of disintegration from His tower in Rome, watched the natural absorption of the more respectable socialists by the more respectable community; and He was glad. Very soon now the silly obscene heresy would die and disappear, with the obsolete delusions of Gymnosophists, Anabaptists, Picards, Adamites and Turlupins. Hadrian was glad. Then came the *Times*, announcing that Australia, Canada, and South Africa had armed all healthy males between the ages of 17 and 50; and that England was mobilizing the sea-and-land-forces of her Empire. Now the whole world was in battle array. He took out His pyx again, and prayed the prayer of the Danaides, “O King of kings, Most Blessed of the blessed, Most Perfect Mighty One of the perfect, be persuaded and let this come to pass﻿—avert from Thy race the insolence of men who (for a reason) hate it; and plunge the black-benched pest into the dark abyss.” It was a pagan enough prayer for a Pope to utter. It was a fierce enough sentiment for an altruist to express. It was an entirely comprehensible suggestion of a misanthrope and misogynist, tired by, impatient of, armed against, the tiresome divarication of little silly people.
+
+===Chinese===
+
+反咬是这场婚配的产儿。那些默许过杰里·桑特方案的会友，发觉自己被指控为他的同伙，挨个儿被声讨、被开除。从失和到分家，不过一步。每个煽动家——生怕自己得靠一门诚实的营生糊口——都把能言善辩用在拉拢个人党羽上。伯恩森靠巴特西养得脑满肠肥。西汉姆去追逐外道的比尔们。格拉斯哥上了凯拉尔迪的贼船。德瓦纳屈服于一个大拇指甲开裂的无政府主义水管工。分派里又生分派。贼窝与地穴收留了自由工党的残部。互相咒诅成了当日的功课。这些社会主义者几乎算得上基督徒了。队伍在内讧中稀疏下去。接着是叛逃。社会主义无利可图；社会主义者公然向保守党的经纪人讨托利的金子。讨不到，便（照他们的款式）赌咒大骂。劳方（拼法里没有 *u* 的那个）四下物色资方的庇护。英国的社会主义眼看要死于它自己的、根本性的愚蠢和不稳定了。
+哈德良在罗马的塔楼上看着这解体的过程，看着比较可敬的社会党人被比较可敬的社会自然吸收；祂很高兴。这愚蠢淫秽的异端很快就会死掉、消失，同裸智派、再洗礼派、皮卡派、亚当派、图尔卢潘派那些过了时的妄想一道。哈德良很高兴。随后《泰晤士报》来了，宣布澳大利亚、加拿大、南非已把十七至五十岁的健康男子统统武装起来；宣布英格兰正在动员她帝国的陆海两军。于是全世界都列开了战阵。祂又取出圣体盒，念了达那伊得斯的那篇祷文：“众王之王啊，蒙福者中的至福者，完全者中的全能至完全者，求祢垂听，容这事成就——把那班（自有缘故）憎恨祢子民的狂徒，从祢的子民身上驱开；把这黑船的祸害，沉入幽暗的深渊。”这话出自教宗之口，够异教的了。这情操出自一位利他主义者，够狠的了。这是一个厌人者兼厌女者的、完全可以理解的提议——他被那些小蠢人烦人的岔路折磨够了、等够了、防够了。
+
+===Original===
+
+The thing which troubled Him most was the irreconcilability of the King of Italy. He had tried hard to give Victor Emanuel to understand that, not rebuff but, welcome waited for him. He knew the benefits which cooperation of Pope and King would bring. Yet the expression of the Persian fatalist in Herodotus﻿—*ἐχθιστη ὀδυνη πολλα φρονεοντα μηδενοϛ κρατεειν*﻿—the bitterest of all griefs, to see clearly and yet to be unable to do anything, might have stood as the motto of His whole mind, as often before in His life, so most emphatically now. He recalled the Cardinal of Caerleon.
+The blameless Sant and his companion were in a pretty pickle. Expulsion from the Liblab Fellowship included, not only the withdrawal of funds but also, a threat of prosecution on a charge of obtaining money on false pretences. The last they could afford to laugh at. No English court of law could or would convict upon the evidence producible. The first was tiresome: but of course they had a little put by. And with regard to the future? Mrs. Crowe now was quite certain that Jerry had made a mess of things. She began to think with longing of her lodging-house. What was the good of staying on in Rome? Yes, and who was going to pay her expenses, she would like to know? She impatiently put that point before her paymaster. He did-on a forensic air; and asked for time to advise himself of the matter. She demanded how long he would require. He remarked on the feminine propensity for kicking a man who has been knocked down; and ramped and raved till he thoroughly frightened her. Your Pict is a truly awesome figure when he is red with damp rage. She shrank into a corner whimpering, for she thought he was going to strike her. Instead of that he cooled to sudden wheedling; and anon he cuddled her. She permitted. It was better than nothing; and she felt as though she really needed something of the sort. How could she so misunderstand him? Of course he was not going to desert her. They both were in the same boat; and must sink or swim together. For his part, he intended to swim. She might have known that he was not the man to give up when matters had proceeded so far. But, she urged, what could they do? Do? They could do a fair lot of things. To begin with, they could go and wait on a lot of they old cardinals and mak’ theirsels a nuisance. They went to Ragna, and told him very pretty stories.
+
+===Chinese===
+
+最叫祂为难的一件事，是意大利国王的不肯和解。祂极力想让维托里奥·埃马努埃莱明白：等着他的不是回绝，而是欢迎。祂知道教宗与国王合作会带来多少益处。然而希罗多德笔下波斯宿命论者的那句话——*ἐχθιστη ὀδυνη πολλα φρονεοντα μηδενοϛ κρατεειν*——一切悲哀中最苦的一种：看得清楚，却无能为力——尽可以充作祂整个心境的题词；从前一生中屡屡如此，此刻更是如此。祂想起了卡利恩的枢机。
+清白无辜的桑特和他的同伴陷入了窘境。被自由工党开除，非但断了经费，还带出一场以欺诈手段骗取钱财的控诉的威胁。后者他们尽可笑置。英国的法庭既不能、也不会凭拿得出的证据定罪。前者只是麻烦：当然他们自己也有一点积蓄。至于将来呢？克劳太太如今十分确信杰里把事情搞砸了。她开始怀着眷念想起她的供膳食公寓。赖在罗马还有什么好处？还有，她倒想知道，谁来付她的开销？她不耐烦地把这一点摆到她的账房面前。他摆出一副讼师的架子；请求给他时间考虑。她问他要考虑多久。他议论起女人爱踢倒地汉子的癖性；随即咆哮大闹，直到把她吓了个透。皮克特人气得又红又湿的时候，真是个怕人的角色。她缩到角落里呜咽，以为他要动手打她。谁知他忽然转成甜言哄骗；不多时又搂抱起她来。她由他去了。聊胜于无；她也自觉真有点需要这样的慰藉。她怎么会这样误会他呢？他当然不会丢下她。他们俩同在一条船上；要沉同沉，要浮同浮。至于他，是打算浮的。事情闹到这个地步，她本该知道他不是半途而废的人。可是，她追问，他们还能做什么呢？做什么？能做的事多着呢。头一件，他们可以去登门纠缠一班老枢机，叫他们不得安生。他们去了拉尼亚那里，讲了些很动听的故事。
+
+===Original===
+
+Their statements were as a treat of almonds to him; but he gave no sign of that. He was suave, polite: said that he would see what could be done; and bowed them away. They went to Whitehead and got no satisfaction. Caerleon thought that they had better let matters rest. Carvale denied himself to them. Sterling listened to them with judicial gravity and gave them no response. Semphill blazed at them; and dismissed them shattered as to their nerves. They returned to the Hotel Nike to wait for Ragna.
+The cardinals discussed them with the Pope. The Secretary of State was insinuatory. He spoke of the terrible scandal; and let it be understood that, in his opinion, payments should be made to stop it. He hinted at the impossibility of defending the indefensible. Better to use that million, the balance of the sale of the Vatican treasure. That million had paid the expenses of the sale and of the restoration of the sacristy; and had endowed St. George’s College of historical researchers under the presidency of Dr. Richard Barnett: it was accounted for in della Volta’s balance-sheet, Hadrian put in. Carvale added that payment never stopped scandal. Caerleon earnestly hoped that nothing would be done: it would rake up the past and involve so many people. Semphill yearned for the good old days, faggots, tongue-tearing, hand-chopping, ear-cropping, head-cutting, eye-gouging, maiming, and stoning, and the groaning with much wailing of those impaled by the spine, and all that sort of thing out of the Eymenides. He loudly said so; and was silenced by a look from the Pontiff’s scornful anguished face. Discussion languished. Then Hadrian said “Bring them here.”
+Sir Iulo pit-pit-pit-pitted across the City on a motor-bicycle, and burst into Via Due Macelli, a scarlet Hermes, with the annunciation, “You are summoned to attend our Most Holy Father in the Vatican.” Mrs. Crowe hiccuped “At last”; and bolted upstairs to put on her most fetching hat. Jerry Sant grinned spikily through a tattered moustache. The two got into a hired victoria; and followed the gentleman-of-the-secret-chamber.
+Hadrian received them in the throne-room. He did not occupy the throne, but the central chair of a semicircular group of five. Ragna, Sterling, Leighton, and Caerleon used the others. The latter had a pigskin portfolio on his knee. In front of the ecclesiastics were two chairs of equal importance.
+
+===Chinese===
+
+他们的陈述于他如奉上一碟杏仁；但他不动声色。他和婉、客气：说要看看有什么可办的；鞠躬送客。他们去怀特海那里，没讨到好处。卡利恩认为他们不如就此罢手。卡瓦尔拒不见他们。斯特林带着法官的持重听他们说完，不置一词。森普尔冲他们大发雷霆；把他们打发走时，两人神经都震坏了。他们回到奈基旅馆等拉尼亚的消息。
+枢机们向教宗议论起这两个人。国务卿的话里带着钩子。他大谈可怕的丑闻；并让人明白，依他之见，应该出钱堵住它。他暗示：辩护那无法辩护之事，是不可能的。不如动用那一百万——变卖梵蒂冈宝库的余款。那一百万已支付了变卖和圣器室修缮的开销，并资助了理查德·巴尼特博士主持的圣乔治学院史学研究：账目登在德拉沃尔塔的决算表上，哈德良插言道。卡瓦尔补充说，出钱从来堵不住丑闻。卡利恩恳切希望什么都别做：那会把旧事全部翻出来，牵连许许多多人。森普尔向往着往昔的好时光——柴捆、割舌、剁手、削耳、砍头、剜眼、致残、石刑，还有被穿了脊柱的人们的哀号恸哭，以及《欧盟尼得斯》里那一整套。他大声这样说；被教宗那张轻蔑而痛苦的脸一个眼色压了下去。讨论冷了下来。随后哈德良说：“把他们带来。”
+尤洛爵士驾着摩托自行车嗒嗒嗒嗒穿过全城，一头闯进双谢布尔斯街——一位朱红色的赫耳墨斯——带来了口谕：“你们被召觐见我们的至圣圣父于梵蒂冈。”克劳太太倒抽一口气：“可算来了”；一溜烟奔上楼去戴她最俏丽的帽子。杰里·桑特从破胡子茬里绽出满嘴刺人的笑。两人上了雇来的敞篷马车；跟着那位内廷先生。
+哈德良在觐见殿接见他们。祂不坐宝座，而坐五张椅子排成半圆的正中那张。拉尼亚、斯特林、莱顿和卡利恩坐其余四张。后者膝上放着一个猪皮文件夹。教士们面前摆着两张同样气派的椅子。
+
+===Original===
+
+The man and woman lounged there. It was quite a family gathering. But between the Church and the World, Sir John stood by a little table furnished with the pontifical phonographs.
+“We have summoned you, in order that ye may speak your minds to Us,” the Supreme Pontiff said: “but ye shall know that We will not hold any communication with you except Our utterances and yours be recorded by these instruments.” His voice was very frigid: but there was neither menace nor offence in it. His quiet tone totally was at variance with the furious defiance of the matter of His words. The paradox disconcerted his hearers. Sant went magenta with wrath: remembered how much he had at stake; and was canny enough not to demur. With an attempt at an easy laugh, he said that it was a little unusual, not quite what he expected, but he didn’t want to be unpleasant to His Lordship, and so he had no objection he was sure. And he lolled in his armchair, as who should say “A’m fair easy.” Mrs. Crowe bit her upper lip: but said that she had no objection either. Hadrian waved His hand; and the pontifical gentleman sat down and set the machines in motion.
+The Pope put the woman to the question: “Madam, what do you want?”
+Face to face with that she failed to put her want in words. It was an acrid pungent permanent want, not-to-be-named. She bit at her upper lip again; and looked at Jerry for a lead. He proceeded “I think, Reverend Sir, that it will be more advantageous for all parties if I was to speak for Mrs. Crowe.”
+“We will concede the point. Sir, what do you want?” the Pontiff said.
+Then the virtuous Jerry also began to flounder. Want? Eh, but he wanted several things.
+“Name them:” the Pope commanded.
+“Well:﻿—reparation﻿—damages.”
+“For what?” the Pope inquired.
+“For ma loss of time whiles I’ve had to be here and for ma business which Ye may say’s gone ta th dogs; and for the loss of ma Liblab Fellowship.”
+“To what extent have you suffered?”
+“To fhat extent? Well, I’ll let Ye know. I’ve been here since last July, say eight months, say forty weeks, say three hundred days; and I take ordinarily a pound-note per day on journeys for expenses: but it’s cost me a heap more than that this trip. Ye can call it five hundred pounds for out-of-pocket expenses.
+
+===Chinese===
+
+一男一女歪在椅子上。倒真是一场阖家聚会。只是教会与世界之间，立着约翰爵士，守着一张摆了教廷留声机的小桌。
+“我们召你们来，是要你们向我们直言，”至尊的教宗说：“但你们须知：除非我们的言语和你们的言语都由这些器械录下，我们不与你们作任何交谈。”祂的嗓音极冷：其中却既无威胁也无冒犯。祂那平静的语调，同祂话语的内容那狂怒的对抗全然相左。这悖论叫听的人发窘。桑特气得发紫：想起自己押了多少赌注；够精明，没有当场反驳。他装出一声轻松的笑，说这有点不寻常，不大出于他所料，但他不愿使主教阁下不快，所以他自然没有异议。说着他往扶手椅里一瘫，仿佛在说“俺自在得很”。克劳太太咬住上嘴唇：但也说她没有异议。哈德良一挥手；那位教廷先生坐下，开动了机器。
+教宗向那女人发问：“夫人，你要什么？”
+当面锣对面鼓，她却说不出口她要什么。那是一桩酸的、辣的、经久不去、说不出口的欲望。她又咬住上嘴唇；向杰里递眼色讨主意。他接了茬：“我想，可敬的先生，若由俺代克劳太太发言，于各方都更合算。”
+“我们容许这一点。先生，你要什么？”教宗说。
+于是清白的杰里也开始扑腾起来。要什么？呃，他要的可不止一样。
+“报出来：”教宗命令。
+“这个：——赔偿——损失。”
+“为何而赔？”教宗问。
+“赔俺耗掉的工夫——俺不得不待在这儿；赔俺的营生——您可以说全砸了；再赔俺的自由工党会籍。”
+“你受损几何？”
+“几何？好，俺告诉您。俺打去年七月就待在这儿，算八个月，算四十个礼拜，算三百天；俺出门办事，寻常每天开销总得一镑钞票一张；这一趟花的可远不止这个数。您就算俺垫付杂费五百镑。
+
+===Original===
+
+Then there’s ma business which I’ve had to neglect, eight months, better say a year at one-fifty for salary, and commissions﻿—say another fifty. There’s eight hundreds. Then they’ve had the cheek to expel me as a Fellowshipper, as I suppose Ye’ve heard. Of course that’s very damaging to ma prestige, say to the extent of a couple of thousands. Fhat’s that come to? Two thousands eight hundreds﻿—may as well call it three thousands. And of course there’s fhat old Krooger named moral and intellectual damage﻿—I don’t know fhat tae pit that at, I’m sure﻿—but Ye might tot it all up together and call it twenty thousands.”
+“And your companion?”
+“Aweel, Ye’d better double it and we’ll both ca’ quits. Forty thousands cash!”
+The Pope cast a slight look round upon his cardinals. They returned it. “You are demanding that We should pay you forty thousand pounds,” He said to the expectant Jerry.
+“That’s correct.”
+“Why do you demand this sum of Us?”
+“Why? Why because we’ve run into all these expenses on your account. If Ye hadna have been here, neither would we have come and have had all this fuss and bother. Who’s to indemnify us for that but Yersel’, I’m asking Ye. I’ll let Ye know we’ve fair ruined oursels﻿—”
+The Bald She interrupted. “If I could have a private word with Your Holiness.”
+The motive did not escape Hadrian’s notice. “Daughter, your conduct and your notorious proclivities debar you from a private interview with any clergyman, except in the open confessional.”
+“Then in the confessional.”
+The Pope rose and beckoned her to follow. He beckoned Sir John to stop the machines and remain: the others to follow. They descended into St. Peter’s. There, He turned out the English Confessor; and took his place, while the woman kneeled at the left side. Just out of earshot, the four cardinals stayed with Sant, who fumed in his inward parts. Fhat blathers was this going on under their very noses? The half-door and the window both were open: only the lateral partition divided the priest from the penitent. The grating was between their faces; and, though they were perfectly visible, they were visible apart and separate.
+Hadrian in a low tone recited “May the Lord be in thine heart and on thy lips”﻿—; and put Himself to listen.
+Through the grating there came a whine﻿—
+“Georgie!”
+“My child, there is no Georgie here, but only your Judge.
+
+===Chinese===
+
+再说俺撂下的营生，八个月，干脆算一年，薪水一百五十镑，另加佣金——再算五十。这就八百镑。他们还有脸把俺当会友开除，这您多半听说了。这自然大损俺的威望，算它两千来镑。一共多少？两千八百——干脆算三千。当然，还有那桩老玩意儿——名叫道德与智识的损失——俺实在说不好那该折多少——您不妨统统加在一起，算它两万。”
+“你的同伴呢？”
+“啊哈，您不如翻个倍，咱们两讫。四万现钱！”
+教宗向他的枢机们略一顾盼。他们也回望他。“你是在要求我们付你四万镑，”祂对眼巴巴的杰里说。
+“正是。”
+“你凭什么向我们索这笔款？”
+“凭什么？凭咱们全是为着您才背上这些开销的呀。您要是不在这儿，俺们也不会来，也不会有这一场场的吵闹纠缠。不找您找谁报销，俺倒要请问您。俺告诉您，俺们是实实在在破产了——”
+那秃婆娘插嘴了。“俺能不能同教宗陛下单独说一句话。”
+那动机逃不过哈德良的眼睛。“女儿，你的行径和你那出了名的癖性，使你不配与任何神父单独会面，除非在敞开的告解亭里。”
+“那就告解亭里。”
+教宗起身，示意她跟上。祂示意约翰爵士停住机器留下；其余人跟上。他们下到圣彼得大殿。祂在那里请英国听告解司铎让位；自己坐进去，那女人跪在左侧。刚刚听不见人声的地方，四位枢机陪着桑特待着，桑特肚子里直冒烟。他们鼻子底下搞的什么名堂？半截门和窗都敞着：只有一道旁板隔开神父与悔罪者。格栅隔在两张脸之间；两人虽然都看得清清楚楚，却是各自分开、彼此独立的。
+哈德良低声诵道：“愿主在你的心中、在你的唇上”——便静听。
+格栅那边传来一声哀叫——
+“乔吉！”
+“我的孩子，这里没有乔吉，只有你的审判者。
+
+===Original===
+
+Confess your sins, if you will﻿—only to Almighty God. Show contrition. And, by His authority committed to me His minister, I will absolve.”
+Then the Devil entered into her. She incoherently spluttered “I have no sins﻿—if I had, I wouldn’t tell You.﻿—You reject me?﻿—Oh I’ll make You regret it﻿—I’ll make You suffer as I have﻿—I’ll show you up for what You are﻿—” She stiffened and rushed across to Jerry “Now do your worst,” she said; and her face was livid.
+Sant gripped the lapels of his grotesque frock-coat and approached the white figure which emerged from the central compartment of the confessional.
+“I should like to mak’ an end of this matter,” he said.
+Hadrian led the way to the throne-room: the phonographs were set to work; and the conference was resumed.
+“Now,” said Jerry, “I’m thinking that Your Right Reverence had better let us know definitely fhat Ye intend to do.”
+The Pope spoke rather more slowly and with more singular mildness than before. “You demand that We should pay you forty thousand pounds in reparation for damage which, you say, We have caused.”
+“That’s so.”
+“It is useless to point out to you that We did not ask you to waste your time in Rome﻿—”
+“I should have been surprised if Ye had have.”
+“And that We did not force you, or induce you, to neglect your business﻿—”
+“Nae! Ye never thought I’d have dared to face Ye as I have.”
+“And that We were in no wise concerned with your expulsion from the Liblab Fellowship﻿—”
+“But Ye were! If Ye’d have had the civility to give the deputation a satisfactory answer, or even to have satisfied the fellowshippers afterwards, or to have made it all right with me so as I could have settled them, then there wouldn’t have been all this trouble and unpleasantness, my Lord.”
+“Some men are gifted with an abnormal capability for making the greatest possible fools of themselves. For the credit of the human race, it must be said that indecent exhibitions of this kind are rare. Mr. Sant, does it not occur to you that you are engaging in a very foolish and a very dirty business?”
+“Dirty business Yersel’! Who’re Ye talking to? Ma hands are as clean as Yours any day. Who owes twenty pound notes to this lady I’m brought with me?”
+“We do not know.”
+“Imphm. Well, suppose I was to say it was Yersel’?”
+“You would tell an officious lie, Mr. Sant.” The Pope turned to the woman. “Madam, do We owe you twenty pounds?”
+
+===Chinese===
+
+你若愿意，只向全能的天主告明你的罪。表示痛悔。凭祂授予我——祂的仆人——的权柄，我将赦免你。”
+于是魔鬼进了她的身。她语无伦次地喷出来：“我没有罪——有也不告诉您。——您拒绝我？——好啊，我要叫您后悔——我要叫您像我一样受苦——我要揭您的底，叫人看看您是什么东西——”她直挺挺地立起，冲到杰里跟前。“现下你有什么使什么罢，”她说；她的脸铁青。
+桑特攥住他那件古怪长礼服的翻领，向那正从告解亭中格间走出来的白色身影走去。
+“俺想把这件事了结，”他说。
+哈德良在前引路回觐见殿：留声机重新开动；会谈继续。
+“那么，”杰里说，“俺想您老最好明明白白告诉俺们，您打算怎么办。”
+教宗说得比先前更慢、更奇异地温和。“你要求我们付你四万镑，赔偿你声称由我们造成的损害。”
+“是这么回事。”
+“向你指出我们并未请你把时光虚耗在罗马——这是无用的——”
+“您要是请了，俺倒要奇怪了。”
+“——并未强迫你、诱使你荒疏你的营生——”
+“唔！您压根没想到俺敢像这样子来见您。”
+“——同你被自由工党开除一事也无任何干系——”
+“有干系！您当时若肯赏脸，给代表团一个满意的答复；或者事后肯把会友们打发满意；或者同俺把事情理顺，好叫俺去安顿他们，那就没有这一切的麻烦和不痛快了，主教大人。”
+“有些人得天独厚，能把最大可能的傻瓜做到家。为人类的名誉起见，必得说：这等不体面的表演实属罕见。桑特先生，你不觉得你正在做一桩极愚蠢、极肮脏的营生么？”
+“您才肮脏！您同谁说话？俺的手哪一天不比您的干净。是谁欠了俺带来的这位太太二十镑的钞票？”
+“我们不知情。”
+“哼。好，俺要是说，欠钱的正是您老自个儿呢？”
+“那你就是多管闲事地撒谎，桑特先生。”教宗转向那女人。“夫人，我们欠你二十镑么？”
+
+===Original===
+
+“You owe me a great deal more than that:” she barked.
+“Mr. Sant alludes to a specific sum of twenty pounds odd which was due to this lady’s deceased husband for books, newspapers, and stationery, supplied some years ago when he kept a shop:” the Pope explained to the cardinals, with a gesture to Talacryn. The Cardinal of Caerleon extracted a slip from the portfolio; and read a receipt for the amount named plus 5 percent interest. This document was dated the thirty-first of the previous March. The Pope continued, “You know, Madam, that We paid this bill the moment We were in a position to pay it. You also know that payment was long delayed solely because you yourself, by calumniating and libelling Us to Our employers and to those who called themselves Our friends, prevented Us from earning more than a bare sustenance﻿—”
+Jerry burst in, “Well, if Ye’ve paid her why shouldn’t Ye pay me?”
+“Because We do not owe you anything.”
+“Then Ye mean me ta pit some more about Ye in the papers?”
+“Listen, Mr. Sant. We look upon you as a deeply injured man﻿—”
+“Hech! Now that’s something like!”
+“We look upon you as a deeply injured man, injured by himself. You have been your own enemy. You have suffered loss and damage simply because you have allowed yourself to persist in doing silly things and wicked things. Now, is it useless to ask you to change all that? Will you turn over a new leaf and begin your life again? You shall not be left alone. You shall be helped.”
+“A want ma money.”
+“If you wish to do well for yourself, if you wish honestly to earn a better living than you ever have earned, you shall have the opportunity.”
+An appeal to a goodness which is not in him is, to a vain and sensitive soul, a stinging insult. Jerry’s face became wetter and redder. “And fhat about damages for the past?” he barked.
+“You shall have a chance for the future.”
+“Then Ye willna pay! Ye want me to show Ye up in the papers again?”
+“You may put what you please in the papers. We will not pay even a farthing to prevent you, Mr. Sant﻿—not one farthing.”
+“Then I’m not to get anything?”
+“At a threat? No. Nothing!” Defiance hurled denial at the brute.
+“Fhat are we waiting here for, wumman?” Sant snarled at Mrs. Crowe. “Here let’s get out of this. He makes me fair sick with His holy preaching!”
+
+===Chinese===
+
+“您欠我的远不止这个：”她狺狺地叫。
+“桑特先生所指，是这位女士的亡夫若干年前开店时供应书报文具、计二十镑挂零的一笔账款：”教宗向枢机们解释，向塔拉克林做了个手势。卡利恩枢机从文件夹里抽出一张单子；念了一张收据：如数，外加百分之五的利息。单子的日期是前一个三月的三十一日。教宗继续说：“你知道，夫人，这笔账，我们一有能力清偿，当即付讫。你也知道，付款之所以久拖，只因为你自己向我们的雇主、向那些自称我们朋友的人诽谤我们、诬蔑我们，弄得我们挣不出一份仅够糊口的生计——”
+杰里闯进来：“好，您既然赔了她，为什么不赔俺？”
+“因为我们不欠你什么。”
+“那么您是要俺往报上再添几笔您的料？”
+“听着，桑特先生。我们把你看作一个深受伤害的人——”
+“嘿！这才像句话！”
+“我们把你看作一个深受伤害的人——被他自己伤害的人。你一向是你自己的仇敌。你之所以受损失、受损害，只因为你自己任凭自己一味做蠢事、做恶事。那么，请你改了这一切，难道是白问么？你可愿意翻过新的一页、重新开始你的生活？你不会没人管。会有人帮助你。”
+“俺要俺的钱。”
+“你若想自己好，若想诚诚实实挣一份比以往任何时候都好的生计，你会得到这个机会。”
+向一个心中并无善处的人呼吁善，对一颗虚荣而敏感的灵魂，是刀割一般的侮辱。杰里的脸更湿更红了。“那过去的损失怎么算？”他狺狺地叫。
+“你会得到一个将来。”
+“那么您是不肯赔了！您是要俺再上报纸揭您？”
+“你往报上放什么都随你。哪怕一个铜板，我们也不会为堵你而付，桑特先生——一个铜板也不。”
+“那么俺一个子儿也拿不着？”
+“凭威胁？不。一个子儿也没有！”对抗把否决劈头砸向那畜生。
+“老娘们，咱们还在这儿等什么？”桑特朝克劳太太咆哮。“走，咱们离开这儿。祂这一套圣洁说教，真叫俺恶心！”
+
+===Original===
+
+At the door, he turned round, bragging boldly like a cock beside his partlet; and waved his bowler hat, “E‑e‑e‑h but A’ll mak’ Ye squirm, Ye﻿ ﻿… inseck!” he foamed.
+Ragna was furious. “Holiness, why don’t You shoot them at once? You are Sovereign within these walls. Give order for their arrest before they leave the palace, Holiness; and have them shot!”
+“It is Our will that they be left to the common executioner,” the Pope disdainfully ordained, sitting very hieratically in his chair, young, rigid, and terrific as the Flamen Virbialis. The audience had been a fresh phase of agony to Him: He had tried to merge His humanity in His apostolature, and had failed; and the failure was torment, physical, poignant. He was indignant; and He was dangerous. Their Eminencies inquiringly looked at Him. Leighton blinked; and thought it a dreadful pity. Talacryn was for running out and trying to persuade the blackmailers even at some cost﻿—anything was better than scandal, he said. The Pope told him not to be a stupid fool with his infernal hankerings after compromise. “Fancy paying for silence!” His Holiness scornfully adjoined.
+“No but Holy Father, I think if You were to leave them to me, I could find some way of silencing them. Silence is what we want indeed, whatever.”
+“Your Eminency is well skilled in the art of silencing people, bad and good. It is by no means an honourable art; and you are prohibited from practising it. We believed that you had ceased to practise it in 1899. Were We in error?”
+“No indeed no, indeed, Holiness. It was merely a suggestion of mine, indeed,” the cardinal burbled.
+“Drop it then!” the Pontiff slammed at him.
+“Indeed I do, Holiness, indeed I do, whatever.”
+“One would hardly have believed that such blatant wickedness could have existed in the world,” Sterling gravely meditated.
+“Holy Father, it will all begin again,” Leighton sadly sighed.
+“Let it begin again!” Hadrian challenged, white-flaming, irate, retiring to the secret chamber.
+Their Eminencies went out through the other door. They were not at all pleased with the Pope. In the first antechamber several cardinals were congregated anxious for news, Orezzo and Courtleigh each in a sedan-chair, Percy, Fiamma, della Volta, Semphill, Carvale, and Whitehead.
+
+===Chinese===
+
+到门口，他又转过身来，像母鸡群里的公鸡那样昂然神气；挥着他的圆顶帽。“咿——俺要叫您打滚，您这……虫子！”他口沫横飞。
+拉尼亚气疯了。“陛下，您为什么不立刻毙了他们？在这些墙内您是主权者。趁他们没出宫，下令逮捕，陛下；毙了他们！”
+“我们的旨意是：把他们留给世俗的刽子手，”教宗轻蔑地裁定，端坐椅中，礼仪庄严，年轻、僵硬、怕人，如同奉祀维尔比乌斯的那位弗拉门。这场觐见于祂是一场新的酷刑：祂曾试图把祂的人性消融于祂的使徒职分之中，失败了；这失败是折磨，是切身切肤的剧痛。祂在怒中；祂是危险的。枢机们探询地望着祂。莱顿眨着眼；心想这真是天大的憾事。塔拉克林主张追出去，哪怕出点血本也把这两个讹诈犯劝住——他说，什么都比丑闻强。教宗叫他别拿他那套该死的妥协调和癖当糊涂蛋。“想想看，花钱买沉默！”教宗陛下轻蔑地补上一句。
+“不，圣父，我想您若把他们交给我，我能想出叫他们闭嘴的法子。我们要的实在是沉默，不管怎么说。”
+“阁下精于叫人闭嘴的艺术，好坏一概精通。这决不是一门体面的艺术；你被禁止再行使它。我们本信你自一八九九年就已罢手。我们错了吗？”
+“不，确实不，确实，陛下。那不过是敝人的一点小小进言，确实，”枢机咕噜着。
+“那就丢开它！”教宗劈头喝住他。
+“敝人丢开了，陛下，敝人丢开了，一定。”
+“真难相信，世上竟会存在这样明目张胆的邪恶，”斯特林沉重地沉吟。
+“圣父，这一切还会重新开始的，”莱顿凄然叹道。
+“由它重新开始！”哈德良应战，白焰四冒，挟怒退入密室。
+枢机们从另一道门出去。他们对教宗全然不快。头一间前厅里聚着几位枢机，急于打听消息：奥雷佐和考特利各坐一乘肩舆，还有珀西、菲亚马、德拉沃尔塔、森普尔、卡瓦尔和怀特海。
+
+===Original===
+
+Ragna was of opinion that the charges ought publicly to be answered, that is to say if they could be answered: but﻿—Could the accusations satisfactorily be disposed of? No one put the question: but the aroma of the idea of it was in the air.
+“There was so much mystery about His Holiness:” Orezzo said.
+“There always has been. He is a most incomprehensible creature, indeed:” Talacryn pronounced.
+“One might expect anything, everything of Him: the height and depth of good and bad: extreme virtue, extreme vice: one almost could believe Him to be capable of anything:” Sterling adjudicated.
+“Oh yes, until you have heard Him explain,” little Carvale put in. “Did none of Your Eminencies ever watch Him in His talk? I have. Shall I tell you the difference between our Holy Father and ourselves? We see things from a single viewpoint. He sees things from several. We decide that the thing is as we see it. But He has seen it otherwise, and He presents it as a more or less complete coaction of its qualities. See this sapphire. Well, you see the face of it: underneath, if I take it off my finger, there are a number of facets to be seen and a number more which are hidden by the gold of the setting. Now my meaning is that our Holy Father has seen all the facets as well as the table of the sapphire, or the thing. Consequently He knows a great deal more about the sapphire, or the thing, than we do. You must have noted that in Him. You must have noted how that every now and then, when He deigns to explain, He makes mysteries appear most wonderfully lucid.”
+“But, if one might venture to ask, how often does He condescend to explain﻿—except to His cat?” Sterling interjected.
+“I’m bound to admit that He opened my eyes considerably during that fortnight we spent together in town just before His election,” Courtleigh threw out of his chair. Ragna went to him and spoke of the desirability of capital punishment.
+“Well, anyhow, I believe in Him,” Whitehead murmured.
+“Yes:” Leighton energetically blinked. “You’ll excuse me if I’m shoppy, but I say with St. Anselm, ‘*Neque enim quaero intelligere ut credam: sed credo ut intelligam. Nam et hoc credo quia nisi credidero non intelligam.*’ ”
+The gong in the secret chamber loudly and suddenly sounded. The scarlet limbs of Sir John and Sir Iulo darted towards it. Talacryn was shaking an unwilling dubious head.
+
+===Chinese===
+
+拉尼亚认为那些指控应该公开答复——就是说，若答得了的话：可是——这些指控能叫人满意地了结么？谁也没把这个问题说出口：但这念头的气味已浮在空气里。
+“教宗陛下身上神秘之处太多了：”奥雷佐说。
+“向来如此。他实在是个最不可解的造物：”塔拉克林断言。
+“对他，什么都可以料想，一切都可以料想：好与坏的极高与极深：极度的德，极度的恶：人几乎可以相信他无所不能：”斯特林裁断道。
+“哦是，直到你听他解释过，”小个子卡瓦尔插嘴。“诸位阁下难道从没有人留意过他谈话的样子？我留意过。要不要我说说我们的圣父同我们大家的分别？我们看东西，从一个观点看。他看东西，从好几个观点看。我们断定事情就是我们看到的那个样子。他可是从别处也看过了，于是把那件事当作它的诸性质多少完整的一次协力呈现出来。看这枚蓝宝石。你们看到的是它的面；底下呢，我若把它从手指上褪下来，还有好些切面看得到，还有好些切面被托座的黄金遮着。我的意思是：我们的圣父把一切切面连同蓝宝石的台面——也就是那件东西——都看过了。所以，关于这枚蓝宝石，也就是那件事，他知道的比我们多得多。这一点诸位在他身上必定留意到了。诸位必定留意到：每当他屈尊解释，他总能叫那些神秘显出最不可思议的清明。”
+“可是，恕我冒昧问一句：他多久才屈尊解释一回——除了对他的猫？”斯特林插进来说。
+“我不得不承认，就在选举前我们同他在城里共处的那两礼拜里，他叫我大开眼界，”考特利从肩舆里搭话。拉尼亚凑过去，同他谈起死刑的可取。
+“呃，不管怎样，我信他，”怀特海喃喃说。
+“是：”莱顿使劲眨眼。“恕我职业病发作，可我要同圣安瑟伦一起说：‘*Neque enim quaero intelligere ut credam: sed credo ut intelligam. Nam et hoc credo quia nisi credidero non intelligam.*’”
+密室里的铜锣蓦地大声响起。约翰爵士和尤洛爵士朱红的身影箭一般扑过去。塔拉克林正摇着一颗不情愿的、犹疑的头。
+
+===Original===
+
+Van Kristen gave him a tall look of disgust. “Well, I guess Your Eminency will feel pretty small some day if you don’t believe in Him too. There are no flies on Hadrian:” and he stalked away with the dignity of a grand boy honourably enraged.
+“No no, Percy,” said Talacryn, running after him. “Of course I believe in Him: but just for that reason I don’t want Him to defend Himself. I want to keep Him quiet. I think it unwise to rake up the past. There would be so many frightful scandals, whatever.”
+“Have you told Him that?”
+“Have I not indeed.”
+“And what did He say?”
+Talacryn once more shook his head.
+“Well then I advise Your Eminency to go ‘way back and sit down,’ as we say in the States.”
+Newspaper tirades did begin again. The previous attacks on the Pope almost were forgotten, (horribly pungently palate-tickling though they were,) at a time when men’s minds were filled with wars and rumours of wars. But the Fleet Street fishers, who knew their business, were aware that the public appetite is capricious and must be tempted with a variety of bait. Even wars and rumours of wars are apt to pall. One must not cry “Wolf” too often. Tired of Black-gnats, trout must be tried with Mayflies: for newspapers must be sold, or the soap-and-cocoa people will quake; and newspapers will not sell unless their news are new. So, when the editor of the *Daily Anagraph* received a couple of letters from Jerry Sant and Mrs. Crowe, proffering certain tasty information, and asking for an offer for same, he consulted his proprietors. The subject certainly was not entirely novel: but what had gone before merely had been so to speak an appetizer. This was the strong meat, the pièce de résistance in the banquet of garbage. Sant was in possession of exclusive information. The publication of it would mean a boom for the paper. Editors cannot afford to be curious about the morals of their contributors, or indeed of anything bar the quality of their contributions. Neither proprietors nor editor were actuated by any sort of malice, personal or professional, in defaming the Pope. Their motive was merely commercial. Therefore, they offered £4,000 apiece to Sant and his accomplice; and they invested a similar sum in amateur investigations.
+
+===Chinese===
+
+范·克里斯滕向他投去高高在上的厌恶一瞥。“好，我猜阁下哪天准会自惭形秽，要是您也不信他的话。哈德良身上可没有苍蝇叮：”说罢，他带着一个体面动怒的好男孩的尊严，大步走开了。
+“不不，珀西，”塔拉克林追着他说。“我自然信他：可正因为如此，我才不要他自辩。我要他安安静静。我以为翻旧账是不明智的。那要牵出多少吓人的丑闻，一定。”
+“您同他说过么？”
+“怎么没说过。”
+“他怎么说？”
+塔拉克林又摇头。
+“那么我劝阁下‘滚回去坐好’，像我们美国话说的那样。”
+报纸的连番谩骂果然重新开始了。先前对教宗的攻击几乎已被忘却（虽然它们辣得叫人舌头发麻），因为时人的心里装满了战争和战争的传闻。可是舰队街的渔夫们深谙本行，知道公众的口味反复无常，必须用多样的饵去逗。就连战争和战争的传闻也会吃腻。狼来了不能喊得太勤。黑蚊钓乏了，就得给鳟鱼换蜉蝣：报纸总得卖出去，不然卖肥皂可可的诸位就要发抖；而报纸若无新闻的新闻便卖不动。于是，《每日汇编报》的主编收到杰里·桑特和克劳太太的两封信——献上若干有滋味的情报，索价另议——便去请示他的东家。这题目自然不算全然新鲜：但先前那些，不过是开胃小菜。这才是硬菜，是这场秽宴上的主菜。桑特握有独家情报。刊出去，便意味着报纸的旺销。主编们对投稿人的德行——其实对任何东西的质量以外的事——是好奇不起的。东家和主编诽谤教宗，并无个人或职业的恶意可言。他们的动机纯是商业的。于是，他们给桑特和他的同伙各出四千镑；又拿出一笔同样的钱，投在业余侦查上。
+
+===Original===
+
+At intervals during the next few weeks, the *Daily Anagraph* published articles reflecting on the character of God’s Vicegerent; and two columns daily were set apart for anonymous ex-parte statements concerning His career. Oh, it all began again! The points insisted on were that He was, and never had been anything but, a lazy luxurious (the second intention was “debauched”) Jesuitical machiavellian and false-pretentious ignoramus.﻿—Oh it all indubitably began again. Mediocrities, entrusted with power over their fellow-creatures, invariably develop into tyrants. All history proves it: the tyranny of the clergy was bad enough: but it was as nothing in comparison with the sordid tyranny of the Press which we now complacently tolerate.
+Calumny culminated with a concoction of the calvous Crowe’s. It was admitted that the high-water mark was reached. Hitherto, the very virulence of the assaults had engendered a certain amount of unexpressed sympathy among stockbrokers, naval, Varsity, and other thoughtful men. “Our Representative” had called at Archbishop’s House, had interviewed Monsignor this and Monsignor Canon that, inviting the candid expression of opinion on the subject of Pontifical Infallibility, as viewed in the fight of recent journalistic enterprise and research. The distinction between infallibility and impeccability had been impressed upon “Our Representative”: but that was all. No defence was offered either by the Pope or by His poor benighted papists. Then, by slow degrees, the elect, the intelligent, began to persuade themselves that, after all, the early misdemeanours of George Arthur Rose, if they were as stated, were altogether apart from the pontifical acts of Hadrian the Seventh. The latter distinctly were admired throughout the world: the former﻿—well, they were a pity. So, public opinion was. And then came Mrs. Crowe. She had a song to sing (oh!) of secret debauchery on the part of Hadrian the Seventh. She was concise in the matter of names and dates and places. She alleged that, at dusk on a certain evening in September, the 29th, she herself had seen the Pope, disguised in black like an ordinary priest, taking tea﻿—He Who never ate in public﻿—with two nameless women (far too beautiful to be respectable in her opinion) in a house on Via Morino. She was in the street.
+
+===Chinese===
+
+其后几个礼拜里，《每日汇编报》隔三差五刊出有损天主副摄政人格的文章；每天辟出两栏，专载关于祂经历的匿名一面之词。哦，又全开始了！报上咬定的各点是：祂是一个懒惰、奢侈（第二层意思是“淫逸”）的、耶稣会气的、马基雅维利式的、假充有学问的无知之徒，一向如此，从来如此。——哦，一切确凿地重新开始了。庸才一旦被授以支配同类的权力，无不蜕变为暴君。全部历史都作证：教士的暴政够坏了：但比起我们如今安然容忍的报界的龌龊暴政，又算不得什么了。
+诽谤在秃头克劳太太的一篇编造上达到了顶点。公认高潮已至。此前，攻击之毒烈本身，反倒在证券商、海军、大学和其他有心人中间唤起了几分未曾道出的同情。“本报代表”曾造访总主教公署，访问这位蒙席、那位蒙席兼咏礼司铎，邀请他们就教宗无谬误这一问题——以近世报业奋斗与考据之光观之——发表坦率意见。“本报代表”被谆谆开导了无谬与无疵的分别：仅此而已。教宗不曾辩护，祂那可怜的、无明的教民们也不曾。于是，缓慢地、渐渐地，选民们，聪明人们，开始说服自己：乔治·亚瑟·罗斯早年的失行，即便属实，与哈德里安七世的教宗作为，终究是两码事。后者明明白白受着全世界的钦佩：前者呢——呃，可惜是有的。舆论如此。随后克劳太太登场了。她有一支歌要唱（哎呀！）唱的是哈德里安七世方面秘行的淫逸。人名、日期、地点，她交代得干净利落。她声称：九月某日黄昏——二十九日那天——她亲眼看见教宗扮作寻常神父、一身黑衣，在莫里诺街一所房子里，同两个不知名的女人（在她看来美得决不像正路货）共进茶点——祂可是从不当众进食的。她当时就在街上。
+
+===Original===
+
+His so-called Holiness and His female companions were by the lighted window. Presently the blinds were closed; and she knew not what went on behind them. She watched the house for an hour and a half; and then the Pope came out muffling His face, (a thing He never at any other time had been known to do, but necessary on this occasion to complete His disguise). He walked away; and she followed Him: saw Him stop at the Attendolo Palace, and (finally) enter the Vatican saluted by the guards at the bronze gates. She related the incident with such particularity and in such a manner, that a great many people fancied that they thoroughly understood. In a sort of way the good lady did more than most people have done towards effecting the Reunion of Christendom: for *The Cliff* deliriously discursed (from Revelations) of a great red dragon and seven heads and ten horns and seven crowns upon his heads, and of a beast rising out of the sea and seven heads and ten horns and ten crowns on his horns; and *The Catholic Hour* simultaneously washed its hands in innocency advertising unctuous rectitude in a leading article entitled “The Third Borgia.”
+
+===Chinese===
+
+祂那位所谓的圣下和祂的女伴们正对着灯窗。不多时百叶窗合上了；后面进行着什么，她就不得而知了。她盯了那房子一个半钟头；随后教宗出来，掩着脸（这是祂任何别的时候都从未有人见过的事，但这一次为补全祂的化装是必不可少的）。祂走开去；她跟上：看见祂在阿滕多洛宫前停了停，并且（终于）进了梵蒂冈，在铜门受到卫兵的敬礼。她把这件事讲得如此具体、如此有腔有调，以致许许多多人自觉彻底明白了。从某种意义上说，这位好太太为促成基督徒的重新合一，比大多数人做的都多：《绝壁》报（据《启示录》）如痴如醉地大讲一条大红龙、七头十角、头上七冠，又讲一兽从海中上来、七头十角、角上十冠；《天主教时刻报》则同时一尘不染地洗着手，在一篇题为《第三个博尔吉亚》的社论里标榜自己的虔诚刚正。
 
 ## XX / 二十
 ===Original===
@@ -6960,3 +6949,14 @@ Pray for the repose of His soul. He was so tired.
 宗教界人士说，祂是一个不可解的造物。而摩托车上那人说：车速确实是快了些。
 请为祂灵魂的安息祈祷。祂太累了。
 **Feliciter**（功德圆满）
+
+## Endnotes / 尾注
+===Original===
+
+1. This onomatopoeia presents the English Catholic pronunciation of “His Eminency.” ↩︎
+2. This onomatopoeia presents the English Catholic pronunciation of “Your Eminency.” ↩︎
+
+===Chinese===
+
+1. 此拟声词呈现的是英格兰天主教徒对“His Eminency”（主教大人）一词的读法。 ↩︎
+2. 此拟声词呈现的是英格兰天主教徒对“Your Eminency”（主教大人）一词的读法。 ↩︎

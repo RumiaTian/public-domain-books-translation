@@ -12,8 +12,10 @@ reorder_queues.py — 把未完结书目的 translation_queue.csv 重排为真�
   不重命名、不删除 原文/ 与 译文/ 下任何文件。
 
 用法：
-    python scripts/reorder_queues.py                # dry-run：只输出计划，不写盘
+    python scripts/reorder_queues.py                # dry-run：只输出计划，不写盘（仅未完结书）
     python scripts/reorder_queues.py --apply        # 落地写入
+    python scripts/reorder_queues.py --finished     # 只处理完结书目（默认只处理未完结书）
+    python scripts/reorder_queues.py --all          # 完结+未完结都处理
     python scripts/reorder_queues.py --only lardner # 只处理项目名含该子串的书
 """
 import csv
@@ -249,12 +251,24 @@ def main():
     only = None
     if "--only" in sys.argv:
         only = sys.argv[sys.argv.index("--only") + 1]
+    # 默认只排未完结书；--finished 只排完结书（历史打包产物按字母序成书，需回补）；
+    # --all 两者都排。
+    scope = "unfinished"
+    if "--finished" in sys.argv:
+        scope = "finished"
+    elif "--all" in sys.argv:
+        scope = "all"
     names = sorted(d for d in os.listdir(PROJ_DIR)
                    if os.path.isdir(os.path.join(PROJ_DIR, d)) and not d.startswith("_"))
-    todo_books = [n for n in names if is_unfinished(os.path.join(PROJ_DIR, n))]
+    if scope == "finished":
+        todo_books = [n for n in names if not is_unfinished(os.path.join(PROJ_DIR, n))]
+    elif scope == "all":
+        todo_books = names
+    else:
+        todo_books = [n for n in names if is_unfinished(os.path.join(PROJ_DIR, n))]
     if only:
         todo_books = [n for n in todo_books if only in n]
-    print(f"未完结书目 {len(todo_books)} 本；模式={'APPLY 落地' if apply else 'DRY-RUN 预览'}\n")
+    print(f"书目 {len(todo_books)} 本（范围={scope}）；模式={'APPLY 落地' if apply else 'DRY-RUN 预览'}\n")
 
     n_ok = n_noop = n_skip = 0
     skips = []

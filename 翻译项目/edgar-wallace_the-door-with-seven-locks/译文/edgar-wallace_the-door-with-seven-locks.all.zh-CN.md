@@ -1,3 +1,29 @@
+===Original===
+To
+
+			My Friend
+
+			H. B. Lawford, Esq.
+
+			(“A Just Man”)
+
+			Worshipful Master of the Drapers Company,
+
+			1925﻿–﻿1926
+
+===Chinese===
+献给
+
+			我的朋友
+
+			H. B. 劳福德（H. B. Lawford）先生
+
+			（“一位正直的人”）
+
+			尊贵的绸布商人公会会长，
+
+			1925–1926
+
 ## I / 一
 
 
@@ -9904,29 +9930,3 @@ For answer she took him by the arm, led him into the sitting-room and, closing t
 “我不知道。”他讪讪地承认。随即他灵机一动。“愿不愿意让我告诉你，我是怎么看待你的？”
 作为回答，她挽起他的手臂，把他领进起居室，关上门，又轻轻把他按进一把椅子里。
 “我非常愿意。”她低声呢喃着，满含期待地在椅子扶手上坐了下来。
-
-===Original===
-To
-
-			My Friend
-
-			H. B. Lawford, Esq.
-
-			(“A Just Man”)
-
-			Worshipful Master of the Drapers Company,
-
-			1925﻿–﻿1926
-
-===Chinese===
-献给
-
-			我的朋友
-
-			H. B. 劳福德（H. B. Lawford）先生
-
-			（“一位正直的人”）
-
-			尊贵的绸布商人公会会长，
-
-			1925–1926

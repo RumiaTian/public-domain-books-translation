@@ -1,4 +1,7 @@
 file,size_kb,status
+introduction.md,24.7,done
+preface.md,15.9,done
+epigraph.md,0.5,done
 book-1.md,46.6,done
 book-2.md,37.1,done
 book-3.md,49.4,done
@@ -10,6 +13,3 @@ book-8.md,40.8,done
 book-9.md,41.5,done
 book-10.md,36.8,done
 endnotes.md,129.6,done
-epigraph.md,0.5,done
-introduction.md,24.7,done
-preface.md,15.9,done

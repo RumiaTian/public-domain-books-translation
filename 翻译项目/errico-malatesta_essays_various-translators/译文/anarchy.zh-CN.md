@@ -197,10 +197,6 @@ This law is the law of *solidarity*.
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -323,8 +319,6 @@ This society of *free men*, this society of *friends* would be *Anarchy*.
 这个*自由人*的社会，这个*朋友*的社会，就是*无政府*（Anarchy）。
 
 ### II / 二
-
-### II /
 
 ### II /
 

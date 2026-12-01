@@ -1,3 +1,771 @@
+## The Truth About George / 乔治的真相
+
+===Original===
+Two men were sitting in the bar-parlour of the Anglers’ Rest as I entered it; and one of them, I gathered from his low, excited voice and wide gestures, was telling the other a story. I could hear nothing but an occasional “Biggest I ever saw in my life!” and “Fully as large as that!” but in such a place it was not difficult to imagine the rest; and when the second man, catching my eye, winked at me with a sort of humorous misery, I smiled sympathetically back at him.
+
+===Chinese===
+我走进垂钓者客栈的酒吧间时，里面已经坐着两个人；从其中一个那压低的、兴奋的嗓音和夸张的手势判断，他正在给另一个讲故事。我只听得见偶尔飘来几句「我这辈子见过顶大的！」和「足足有那么大！」，不过在这种地方，其余的内容不难想象；等到第二个人觑住我的目光、带着几分滑稽的苦恼朝我挤了挤眼，我便同情地朝他回以一笑。
+
+===Original===
+The action had the effect of establishing a bond between us; and when the storyteller finished his tale and left, he came over to my table as if answering a formal invitation.
+
+“Dreadful liars some men are,” he said genially.
+
+“Fishermen,” I suggested, “are traditionally careless of the truth.”
+
+“He wasn’t a fisherman,” said my companion. “That was our local doctor. He was telling me about his latest case of dropsy. Besides”—he tapped me earnestly on the knee—“you must not fall into the popular error about fishermen. Tradition has maligned them. I am a fisherman myself, and I have never told a lie in my life.”
+
+===Chinese===
+这一挤眼在我们之间结下了一条情谊的纽带；讲故事的人讲完离座而去之后，他便朝我的桌子走了过来，仿佛应了一份正式的邀请。
+
+「有些人呐，可是了不得的说谎精。」他和气地说。
+
+「钓鱼的人嘛，」我试着说，「照传统是不大把实话放在心上的。」
+
+「他不是钓鱼的，」我的同伴说。「他是我们本地的大夫。他方才跟我讲的，是他最近接诊的一例水肿病。再说了，」——他诚恳地拍了拍我的膝盖——「你可不能随大流，对钓鱼的人抱那种流行的错见。传统把他们抹黑了。我自己就是个钓鱼的，这辈子还从没说过一句谎话。」
+
+===Original===
+I could well believe it. He was a short, stout, comfortable man of middle age, and the thing that struck me first about him was the extraordinary childlike candour of his eyes. They were large and round and honest. I would have bought oil stock from him without a tremor.
+
+===Chinese===
+我完全乐意相信。他是位个子矮矮、体态胖胖、一团和气的中年人；他身上头一样打动我的，便是那双眼睛里异乎寻常的、孩子般的坦率。它们又大又圆，又诚实。哪怕他向我推销石油股票，我也会毫不含糊地买下来。
+
+===Original===
+The door leading into the white dusty road opened, and a small man with rimless pince-nez and an anxious expression shot in like a rabbit and had consumed a gin and ginger-beer almost before we knew he was there. Having thus refreshed himself, he stood looking at us, seemingly ill at ease.
+
+“N-n-n-n-n-n—” he said.
+
+We looked at him inquiringly.
+
+“N-n-n-n-n-n-ice d-d-d-d—”
+
+His nerve appeared to fail him, and he vanished as abruptly as he had come.
+
+===Chinese===
+通向白晃晃尘土路的那扇门开了，一个戴无框夹鼻眼镜、满面焦急的小个子男人像兔子般蹿了进来，我们还没弄清他人在哪儿，他已经把一杯杜松子酒兑姜汁啤酒灌下了肚。如此提神一番之后，他站在那里望着我们，看样子局促不安。
+
+「今-今-今-今-今-今——」他说。
+
+我们询问地望着他。
+
+「今-今-今-今-今-今天天气真-真-真-真——」
+
+他似乎胆气告竭，又像来时一样倏地消失了。
+
+===Original===
+“I think he was leading up to telling us that it was a nice day,” hazarded my companion.
+
+“It must be very embarrassing,” I said, “for a man with such a painful impediment in his speech to open conversation with strangers.”
+
+“Probably trying to cure himself. Like my nephew George. Have I ever told you about my nephew George?”
+
+I reminded him that we had only just met, and that this was the first time I had learned that he had a nephew George.
+
+“Young George Mulliner. My name is Mulliner. I will tell you about George’s case—in many ways a rather remarkable one.”
+
+===Chinese===
+「我猜他是想引到正题，跟我们说今天天气不错。」我的同伴斗胆猜道。
+
+「说话有这样痛苦的障碍，还要跟陌生人开腔搭话，」我说，「一定尴尬得很。」
+
+「多半是在试着治自己的毛病。就像我的侄子乔治。我跟你讲过我侄子乔治的事吗？」
+
+我提醒他，我们不过刚刚认识，这也是我头一回得知他有个叫乔治的侄子。
+
+「年轻人乔治·穆勒（George Mulliner）。敝姓穆勒。我就来给你讲讲乔治的病例——从许多方面看，都是相当不同寻常的一例。」
+
+---
+
+===Original===
+My nephew George (said Mr. Mulliner) was as nice a young fellow as you would ever wish to meet, but from childhood up he had been cursed with a terrible stammer. If he had had to earn his living, he would undoubtedly have found this affliction a great handicap, but fortunately his father had left him a comfortable income; and George spent a not unhappy life, residing in the village where he had been born and passing his days in the usual country sports and his evenings in doing crossword puzzles. By the time he was thirty he knew more about Eli, the prophet, Ra, the Sun God, and the bird Emu than anybody else in the county except Susan Blake, the vicar’s daughter, who had also taken up the solving of crossword puzzles and was the first girl in Worcestershire to find out the meaning of “stearine” and “crepuscular.”
+
+===Chinese===
+我的侄子乔治（穆勒先生说）是你所能希望见到的最讨人喜欢的年轻人，可是从孩提时代起，他就被一样可怕的口吃咒住了。倘若他必须自谋生计，这毛病无疑会成为极大的障碍；所幸他父亲给他留下了一笔宽裕的收入，乔治的日子过得不算不快活：他住在自己出生的村子里，白天照例搞些乡间运动，晚上则做填字游戏。到三十岁那年，论起对先知以利亚（Eli）、太阳神拉（Ra）和鸸鹋（Emu）这种鸟的了解，全郡已无人能出其右——只有一个人例外：教区牧师的女儿苏珊·布莱克（Susan Blake）。她也做起了填字游戏，而且是伍斯特郡头一个弄明白「硬脂精」（stearine）与「薄暮的」（crepuscular）词义的姑娘。
+
+===Original===
+It was his association with Miss Blake that first turned George’s thoughts to a serious endeavour to cure himself of his stammer. Naturally, with this hobby in common, the young people saw a great deal of one another: for George was always looking in at the vicarage to ask her if she knew a word of seven letters meaning “appertaining to the profession of plumbing,” and Susan was just as constant a caller at George’s cosy little cottage, being frequently stumped, as girls will be, by words of eight letters signifying “largely used in the manufacture of poppet-valves.” The consequence was that one evening, just after she had helped him out of a tight place with the word “disestablishmentarianism,” the boy suddenly awoke to the truth and realized that she was all the world to him—or, as he put it to himself from force of habit, precious, beloved, darling, much-loved, highly esteemed or valued.
+
+===Chinese===
+正是与布莱克小姐的交往，才头一回让乔治动了念头，要认真把口吃治好。有了这项共同的癖好，两个年轻人自然过从甚密：乔治总往牧师住宅跑，问她知不知道一个七个字母的词，意思是「属于管道匠这一行当的」；苏珊也一样，是乔治那座舒适小屋的常客——姑娘家嘛，常常被一些八个字母的词难倒，比如那种「大量用于制造提升阀的」。结果是，一天晚上，就在她帮他解出「政教分离主义」（disestablishmentarianism）这个难题之后，小伙子突然大彻大悟，认识到她就是他的整个世界——或者，出于习惯成自然的力量，他在心里对自己是这么表述的：宝贵的、心爱的、亲爱的、深爱的、极其敬重或看重的。
+
+===Original===
+And yet, every time he tried to tell her so, he could get no further than a sibilant gurgle which was no more practical use than a hiccup.
+
+Something obviously had to be done, and George went to London to see a specialist.
+
+===Chinese===
+然而，每当他想对她这般诉说，都只能发出咝咝的一串咕噜，其功用与打嗝相差无几。
+
+眼见得非采取行动不可了，乔治便到伦敦去看一位专科医生。
+
+===Original===
+“Yes?” said the specialist.
+
+“I-I-I-I-I-I-I—” said George.
+
+“You were saying—?”
+
+“Woo-woo-woo-woo-woo-woo—”
+
+“Sing it,” said the specialist.
+
+“S-s-s-s-s-s-s-s—?” said George, puzzled.
+
+The specialist explained. He was a kindly man with moth-eaten whiskers and an eye like a meditative codfish.
+
+“Many people,” he said, “who are unable to articulate clearly in ordinary speech find themselves lucid and bell-like when they burst into song.”
+
+===Chinese===
+「嗯？」专科医生说。
+
+「我-我-我-我-我-我-我——」乔治说。
+
+「您要说——？」
+
+「呜-呜-呜-呜-呜-呜——」
+
+「唱出来。」专科医生说。
+
+「唱-唱-唱-唱-唱-唱——？」乔治困惑地问。
+
+专科医生做了解释。他是个和气的人，颊边的连鬓胡子蛀蚀得斑斑驳驳，一只眼睛像条沉思的鳕鱼。
+
+「许多人，」他说，「平常说话咬字不清，可一旦放声唱起歌来，便发现自己口齿清明，声如银铃。」
+
+===Original===
+It seemed a good idea to George. He thought for a moment; then threw his head back, shut his eyes, and let it go in a musical baritone.
+
+“I love a lassie, a bonny, bonny lassie,” sang George. “She’s as pure as the lily in the dell.”
+
+“No doubt,” said the specialist, wincing a little.
+
+“She’s as sweet as the heather, the bonny purple heather—Susan, my Worcestershire bluebell.”
+
+“Ah!” said the specialist. “Sounds a nice girl. Is this she?” he asked, adjusting his glasses and peering at the photograph which George had extracted from the interior of the left side of his under-vest.
+
+===Chinese===
+这主意在乔治听来不错。他想了片刻，随后头往后一仰，闭上眼睛，用一副音乐性的男中音放声唱了出来。
+
+「我爱一位姑娘，一位俊俏、俊俏的姑娘，」乔治唱道，「她像幽谷里的百合一般纯洁。」
+
+「毋庸置疑。」专科医生说，微微畏缩了一下。
+
+「她像石楠一般甜美，俊俏的紫石楠——苏珊，我的伍斯特郡蓝铃花。」
+
+「啊！」专科医生说。「听上去是位好姑娘。就是这一位吗？」他一面问，一面扶正眼镜，端详乔治从贴身汗衫左襟内侧掏出来的那张照片。
+
+===Original===
+George nodded, and drew in breath.
+
+“Yes, sir,” he carolled, “that’s my baby. No, sir, don’t mean maybe. Yes, sir, that’s my baby now. And, by the way, by the way, when I meet that preacher I shall say—‘Yes, sir, that’s my—’”
+
+“Quite,” said the specialist, hurriedly. He had a sensitive ear. “Quite, quite.”
+
+“If you knew Susie like I know Susie,” George was beginning, but the other stopped him.
+
+“Quite. Exactly. I shouldn’t wonder. And now,” said the specialist, “what precisely is the trouble? No,” he added, hastily, as George inflated his lungs, “don’t sing it. Write the particulars on this piece of paper.”
+
+George did so.
+
+===Chinese===
+乔治点了点头，吸足一口气。
+
+「是的，先生，」他引吭欢唱，「那是我的宝贝。不，先生，可别说是也许。是的，先生，现在那就是我的宝贝。还有，顺便一句，顺便一句，等我见着那位传道人，我要说——『是的，先生，那是我的——』」
+
+「好了，」专科医生急忙说道。他有一副敏感的耳朵。「好了，好了。」
+
+「假如你认识苏茜，像我这样认识苏茜，」乔治刚起了个头，对方便拦住了他。
+
+「好了。正是。我不奇怪。那么现在，」专科医生说，「究竟是什么毛病？别，」见乔治鼓起胸腔，他赶紧补充，「别唱。把详情写在这张纸上。」
+
+乔治照办了。
+
+===Original===
+“H’m!” said the specialist, examining the screed. “You wish to woo, court, and become betrothed, engaged, affianced to this girl, but you find yourself unable, incapable, incompetent, impotent, and powerless. Every time you attempt it, your vocal cords fail, fall short, are insufficient, wanting, deficient, and go blooey.”
+
+George nodded.
+
+“A not unusual case. I have had to deal with this sort of thing before. The effect of love on the vocal cords of even a normally eloquent subject is frequently deleterious. As regards the habitual stammerer, tests have shown that in ninety-seven point five six nine recurring of cases the divine passion reduces him to a condition where he sounds like a soda-water siphon trying to recite *Gunga Din*. There is only one cure.”
+
+“W-w-w-w-w—?” asked George.
+
+“I will tell you. Stammering,” proceeded the specialist, putting the tips of his fingers together and eyeing George benevolently, “is mainly mental and is caused by shyness, which is caused by the inferiority complex, which in its turn is caused by suppressed desires or introverted inhibitions or something. The advice I give to all young men who come in here behaving like soda-water siphons is to go out and make a point of speaking to at least three perfect strangers every day. Engage these strangers in conversation, persevering no matter how priceless a chump you may feel, and before many weeks are out you will find that the little daily dose has had its effect. Shyness will wear off, and with it the stammer.”
+
+===Chinese===
+「唔！」专科医生看着那张涂鸦似的字条说道。「你想向这位姑娘求爱、献殷勤、订婚、订亲、缔结婚约，却发现自己办不到、做不到、无能为力、不顶事、使不上劲。每次尝试，你的声带便失灵、掉链子、不够用、欠火候、成事不足，末了噗的一声泄了气。」
+
+乔治点了点头。
+
+「这不算罕见的病例。这类情况，我以前就得处理过。爱情对声带的影响，即便在平日能言善辩的对象身上，也往往是有害的。至于习惯性口吃者，实验表明，在百分之九十七点五六九、六九循环的病例中，这种神圣的情欲会把他折腾到一种境地——听上去像一只苏打水虹吸瓶在背诵《冈加·丁》（*Gunga Din*）。良方只有一个。」
+
+「什-什-什-什-什——？」乔治问。
+
+「我这就告诉你。口吃，」专科医生接着说，指尖对指尖地拢起双手，和蔼地端详着乔治，「主要是心理问题，成因是羞怯；羞怯的成因是自卑情结；自卑情结的成因，又在于受压抑的欲望，或者内倾的抑制，或者随便什么。对所有到我这里来、举止像苏打水虹吸瓶的年轻人，我给的忠告都是：走出去，每天务必跟至少三个彻头彻尾的陌生人说话。跟这些陌生人攀谈，不管自觉像个多么千金难买的大傻瓜，也要锲而不舍，不出几个星期，你就会发现这每日一剂的小剂量已见成效。羞怯会磨掉，口吃也随之消散。」
+
+===Original===
+And, having requested the young man—in a voice of the clearest timbre, free from all trace of impediment—to hand over a fee of five guineas, the specialist sent George out into the world.
+
+===Chinese===
+随后，专科医生以一副清亮至极、不带丝毫障碍痕迹的嗓音，请年轻人缴付五畿尼（guinea，合二十一先令的英国旧金币）的诊金，便把乔治打发上了闯荡人世的路。
+
+---
+
+===Original===
+The more George thought about the advice he had been given, the less he liked it. He shivered in the cab that took him to the station to catch the train back to East Wobsley. Like all shy young men, he had never hitherto looked upon himself as shy—preferring to attribute his distaste for the society of his fellows to some subtle rareness of soul. But now that the thing had been put squarely up to him, he was compelled to realize that in all essentials he was a perfect rabbit. The thought of accosting perfect strangers and forcing his conversation upon them sickened him.
+
+===Chinese===
+那忠告乔治越琢磨越不喜欢。坐在赶往车站、搭回东沃布斯利（East Wobsley）那班火车的出租马车里，他一阵阵打寒战。跟所有羞怯的年轻人一样，他此前从不把自己看成羞怯——宁可把他对跟同伴交往的厌烦，归因于自己灵魂里某种微妙的珍稀气质。可如今这事被直截了当地摆到了他面前，他不得不承认：从一切本质上看，他就是一只十足的兔子。一想到要跟素昧平生的陌生人搭话、硬把自己的交谈塞给他们，他就恶心欲呕。
+
+===Original===
+But no Mulliner has ever shirked an unpleasant duty. As he reached the platform and strode along it to the train, his teeth were set, his eyes shone with an almost fanatical light of determination, and he intended before his journey was over to conduct three heart-to-heart chats if he had to sing every bar of them.
+
+===Chinese===
+但从来没有哪个穆勒家的人逃避过不愉快的义务。他走上站台、沿着站台大步走向火车时，牙关紧咬，双眼闪耀着近乎狂热的决心之光；他打定主意，这趟旅程结束之前，务必完成三场推心置腹的交谈——哪怕每一小节都得用唱的。
+
+===Original===
+The compartment into which he had made his way was empty at the moment, but just before the train started a very large, fierce-looking man got in. George would have preferred somebody a little less formidable for his first subject, but he braced himself and bent forward. And, as he did so, the man spoke.
+
+“The wur-wur-wur-wur-weather,” he said, “sus-sus-seems to be ter-ter-taking a tur-tur-turn for the ber-ber-better, der-doesn’t it?”
+
+===Chinese===
+他落座的那节车厢眼下还空着，可就在火车开动之前，一个块头极大、面相凶恶的男人走了进来。乔治本希望头一位对象别这么唬人，但还是振作精神，俯身向前。而就在此时，那男人开口了。
+
+「今-今-今-今-今天的天-天-天气，」他说，「看-看-看来要转-转-转好-好-好了，对-对-对不对？」
+
+===Original===
+George sank back as if he had been hit between the eyes. The train had moved out of the dimness of the station by now, and the sun was shining brightly on the speaker, illuminating his knobbly shoulders, his craggy jaw, and, above all, the shockingly choleric look in his eyes. The reply “Y-y-y-y-y-y-y-yes” to such a man would obviously be madness.
+
+===Chinese===
+乔治向后一瘫，仿佛眉心正中挨了一记重击。此刻火车已驶出车站的昏暗，阳光正明亮地照在这位说话人身上，照亮他疙疙瘩瘩的肩膀、岩崖般峻峭的下巴，尤其是他眼中那骇人的暴怒之色。对这样一个人回答「是-是-是-是-是-是-是-是的」，无异于丧心病狂。
+
+===Original===
+But to abstain from speech did not seem to be much better as a policy. George’s silence appeared to arouse this man’s worst passions. His face had turned purple and he glared painfully.
+
+“I uk-uk-asked you a sus-sus-civil quk-quk-quk,” he said, irascibly. “Are you d-d-d-d-deaf?”
+
+===Chinese===
+可是一言不发，作为一条对策，似乎也好不到哪里去。乔治的沉默似乎激起了此人最恶劣的激情。他的脸已涨成紫色，瞪着眼，瞪得痛苦万分。
+
+「我-我-我问了你一个客-客-客气的问-问-问题，」他暴躁地说，「你聋-聋-聋-聋了吗？」
+
+===Original===
+All we Mulliners have been noted for our presence of mind. To open his mouth, point to his tonsils, and utter a strangled gurgle was with George the work of a moment.
+
+The tension relaxed. The man’s annoyance abated.
+
+“D-d-d-dumb?” he said, commiseratingly. “I beg your p-p-p-p-pup. I t-t-trust I have not caused you p-p-p-p-pup. It m-must be tut-tut-tut-tut-tut not to be able to sus-sus-speak fuf-fuf-fuf-fuf-fluently.”
+
+He then buried himself in his paper, and George sank back in his corner, quivering in every limb.
+
+===Chinese===
+我们穆勒家的人向来以临危不乱著称。张开嘴、指指扁桃体、发出一声憋在喉咙里的咕噜，这套动作乔治一眨眼便完成了。
+
+紧张缓和了下来。那男人的火气消退了。
+
+「哑-哑-哑-哑巴？」他怜悯地说。「请-请-请-请-请恕罪。希-希-希望我没有让您受-受-受-受惊。不能流-流-流-流-流利地说-说-说话，一-一-定糟-糟-糟-糟-糟透了。」
+
+随后他埋头看起报来，乔治缩回自己的角落里，四肢百骸无一处不发颤。
+
+---
+
+===Original===
+To get to East Wobsley, as you doubtless know, you have to change at Ippleton and take the branch-line. By the time the train reached this junction, George’s composure was somewhat restored. He deposited his belongings in a compartment of the East Wobsley train, which was waiting in a glued manner on the other side of the platform, and, finding that it would not start for some ten minutes, decided to pass the time by strolling up and down in the pleasant air.
+
+===Chinese===
+去东沃布斯利，诸位想必知道，得在伊普尔顿（Ippleton）换车，改搭支线火车。火车抵达这个换乘站时，乔治的心神已恢复了若干。他把随身物件安顿进东沃布斯利列车的一节车厢——那车正一动不动地「粘」在站台另一侧候着——发现还有十来分钟才发车，便决定到宜人的空气里来回遛遛，消磨这段时光。
+
+===Original===
+It was a lovely afternoon. The sun was gilding the platform with its rays, and a gentle breeze blew from the west. A little brook ran tinkling at the side of the road; birds were singing in the hedgerows; and through the trees could be discerned dimly the noble façade of the County Lunatic Asylum. Soothed by his surroundings, George began to feel so refreshed that he regretted that in this wayside station there was no one present whom he could engage in talk.
+
+===Chinese===
+那是个可人的下午。太阳的光辉给站台镀了层金，一阵微风从西边吹来。一条小溪在路边叮咚流淌，树篱间鸟儿啁啾，透过树木，还能隐约辨认出郡立疯人院（County Lunatic Asylum）气派的门面。四下的景致抚慰着他，乔治渐觉神清气爽，甚至遗憾这路边小站上竟没有一个可供他攀谈的人。
+
+===Original===
+It was at this moment that the distinguished-looking stranger entered the platform.
+
+The newcomer was a man of imposing physique, simply dressed in pyjamas, brown boots, and a mackintosh. In his hand he carried a top-hat, and into this he was dipping his fingers, taking them out, and then waving them in a curious manner to right and left. He nodded so affably to George that the latter, though a little surprised at the other’s costume, decided to speak. After all, he reflected, clothes do not make the man, and, judging from the other’s smile, a warm heart appeared to beat beneath that orange-and-mauve striped pyjama jacket.
+
+===Chinese===
+恰在此刻，那位仪表堂堂的陌生人走上了站台。
+
+来者是个体格威严的男人，衣着简便至极：睡衣裤一套、棕色靴子一双，外加一件胶布雨衣。他手里托着一顶大礼帽，手指伸进帽里蘸了蘸，抽出来，再以一种古怪的姿势左右挥动。他朝乔治点头点得那样和蔼，以致后者虽对这身行头略感惊诧，还是决定开口。毕竟，他想，衣装造不出人；况且从对方的笑容判断，在那件橙紫条纹的睡衣上衣底下，跳动的是一颗热乎乎的心。
+
+===Original===
+“N-n-n-n-nice weather,” he said.
+
+“Glad you like it,” said the stranger. “I ordered it specially.”
+
+George was a little puzzled by this remark, but he persevered.
+
+“M-might I ask wur-wur-what you are dud-doing?”
+
+“Doing?”
+
+“With that her-her-her-her-hat?”
+
+“Oh, with this hat? I see what you mean. Just scattering largesse to the multitude,” replied the stranger, dipping his fingers once more and waving them with a generous gesture. “Devil of a bore, but it’s expected of a man in my position. The fact is,” he said, linking his arm in George’s and speaking in a confidential undertone, “I’m the Emperor of Abyssinia. That’s my palace over there,” he said, pointing through the trees. “Don’t let it go any further. It’s not supposed to be generally known.”
+
+===Chinese===
+「今-今-今-今-今天天气真好。」他说。
+
+「您喜欢就好，」陌生人说，「这天气是我特意订做的。」
+
+这话让乔治有点犯迷糊，但他锲而不舍。
+
+「能-能-能问一句您在-在-在做什么吗？」
+
+「做什么？」
+
+「用那-那-那-那顶帽子？」
+
+「哦，这顶帽子？我明白您的意思了。不过是向芸芸众生广施恩泽罢了。」陌生人答道，又蘸了蘸手指，以慷慨的姿态挥动。「无聊得要死，可处在我这个位置上的人，这是众望所归。实不相瞒，」他说着，挽住乔治的胳膊，用推心置腹的低声讲道，「我是阿比西尼亚皇帝（Emperor of Abyssinia）。那边就是我的宫殿。」他指着树林那边说。「可别外传。这事按说不该人尽皆知。」
+
+===Original===
+It was with a rather sickly smile that George now endeavoured to withdraw his arm from that of his companion, but the other would have none of this aloofness. He seemed to be in complete agreement with Shakespeare’s dictum that a friend, when found, should be grappled to you with hooks of steel. He held George in a vise-like grip and drew him into a recess of the platform. He looked about him, and seemed satisfied.
+
+===Chinese===
+乔治此刻带着一副颇为勉强的惨笑，竭力想把胳膊从同伴的臂弯里抽出来，对方却全然不容这种冷淡。他似乎完全赞同莎士比亚的格言：朋友一经寻得，便当用钢钩钩牢在你身上。他像老虎钳似的钳住乔治，把他拖进站台的一处凹角。他环顾四周，似乎颇为满意。
+
+===Original===
+“We are alone at last,” he said.
+
+This fact had already impressed itself with sickening clearness on the young man. There are few spots in the civilized world more deserted than the platform of a small country station. The sun shone on the smooth asphalt, on the gleaming rails, and on the machine which, in exchange for a penny placed in the slot marked “Matches,” would supply a package of wholesome butterscotch—but on nothing else.
+
+What George could have done with at the moment was a posse of police armed with stout clubs, and there was not even a dog in sight.
+
+===Chinese===
+「咱们总算单独在一起了。」他说。
+
+这一事实，早已以令人作呕的清晰度烙在了小伙子心上。文明世界里，很少有比乡村小站的站台更荒凉的去处。阳光照着平整的柏油、锃亮的钢轨，还有那台机器——往标着「火柴」的投币口里投进一便士，它便会奉上一包有益健康的奶油太妃糖——除这三样以外，再无别物。
+
+乔治此刻真正用得上的，是一队手持粗木棍的警察；可放眼望去，连条狗都没有。
+
+===Original===
+“I’ve been wanting to talk to you for a long time,” said the stranger, genially.
+
+“Huh-huh-have you?” said George.
+
+“Yes. I want your opinion of human sacrifices.”
+
+George said he didn’t like them.
+
+“Why not?” asked the other, surprised.
+
+George said it was hard to explain. He just didn’t.
+
+“Well, I think you’re wrong,” said the Emperor. “I know there’s a school of thought growing up that holds your views, but I disapprove of it. I hate all this modern advanced thought. Human sacrifices have always been good enough for the Emperors of Abyssinia, and they’re good enough for me. Kindly step in here, if you please.”
+
+===Chinese===
+「许久以来，我一直想跟你谈谈。」陌生人和气地说。
+
+「是-是-是吗？」乔治说。
+
+「是的。我想听听你对活人祭祀的高见。」
+
+乔治说他不喜欢。
+
+「为什么不喜欢？」对方讶异地问。
+
+乔治说这难以解释。反正就是不喜欢。
+
+「这个嘛，我认为你错了，」皇帝说。「我知道有一派新兴的思潮抱持你这种见解，但我不赞成它。我痛恨这一切的现代先进思想。活人祭祀，向来对历代阿比西尼亚皇帝都足够好了，对我也就足够好了。那么，劳驾，请进这里面来。」
+
+===Original===
+He indicated the lamp-and-mop room, at which they had now arrived. It was a dark and sinister apartment, smelling strongly of oil and porters, and was probably the last place on earth in which George would have wished to be closeted with a man of such peculiar views. He shrank back.
+
+===Chinese===
+他指的是灯帚间（lamp-and-mop room）——两人此刻已到了它跟前。那是一间昏暗阴森的屋子，散发着浓烈的灯油味和搬运工味；而普天之下，乔治最不愿意同一位见解如此奇特的人关起门来单独共处的地方，多半就是这里了。他向后缩去。
+
+===Original===
+“You go in first,” he said.
+
+“No larks,” said the other, suspiciously.
+
+“L-l-l-l-larks?”
+
+“Yes. No pushing a fellow in and locking the door and squirting water at him through the window. I’ve had that happen to me before.”
+
+“Sus-certainly not.”
+
+“Right!” said the Emperor. “You’re a gentleman and I’m a gentleman. Both gentlemen. Have you a knife, by the way? We shall need a knife.”
+
+“No. No knife.”
+
+“Ah, well,” said the Emperor, “then we’ll have to look about for something else. No doubt we shall manage somehow.”
+
+And with the debonair manner which so became him, he scattered another handful of largesse and walked into the lamp-room.
+
+===Chinese===
+「您先请。」他说。
+
+「不许胡闹。」对方疑心地说。
+
+「胡-胡-胡-胡闹？」
+
+「对。不许把人往里一推、锁上门、再隔着窗户朝他滋水。这种事，我以前就亲身遭遇过。」
+
+「当-当-当然不会。」
+
+「这就对了！」皇帝说。「你是绅士，我也是绅士。两个绅士。对了，你带刀子没有？咱们会需要一把刀子。」
+
+「没有。没有刀子。」
+
+「啊，也罢，」皇帝说，「那咱们只好另寻别的家伙了。毫无疑问，我们总能想出法子的。」
+
+说罢，他以那般与他相称的温文潇洒，又撒出一把恩泽，走进灯帚间去了。
+
+===Original===
+It was not the fact that he had given his word as a gentleman that kept George from locking the door. There is probably no family on earth more nicely scrupulous as regards keeping its promises than the Mulliners, but I am compelled to admit that, had George been able to find the key, he would have locked that door without hesitation. Not being able to find the key, he had to be satisfied with banging it. This done, he leaped back and raced away down the platform. A confused noise within seemed to indicate that the Emperor had become involved with some lamps.
+
+===Chinese===
+阻止乔治锁门的，并不是他以绅士身份许下的那句诺言。论起恪守承诺时的那份一丝不苟，普天之下大概没有哪个家族比得过穆勒家；可是我不得不承认，倘若乔治当时找得到钥匙，他会毫不犹豫地把那扇门锁上。找不到钥匙，他只好退而求其次，把门砰地一声狠狠带上。此事办完，他向后一跃，顺着站台一路飞奔而去。门里传出一阵乱七八糟的声响，似乎表明皇帝陛下已同几盏灯纠缠上了。
+
+===Original===
+George made the best of the respite. Covering the ground at a high rate of speed, he flung himself into the train and took refuge under the seat.
+
+===Chinese===
+乔治充分利用了这段喘息。他以极高的速度掠过地面，纵身扑进火车，在座位底下藏身避难。
+
+===Original===
+There he remained, quaking. At one time he thought that his uncongenial acquaintance had got upon his track, for the door of the compartment opened and a cool wind blew in upon him. Then, glancing along the floor, he perceived feminine ankles. The relief was enormous, but even in his relief George, who was the soul of modesty, did not forget his manners. He closed his eyes.
+
+===Chinese===
+他在那里待着，浑身发颤。有一阵子，他以为那位话不投机的相识已经循迹追来，因为车厢门开了，一股凉风灌到他身上。随后，他顺着地板一扫眼，瞧见了一双女性的脚踝。宽慰之情无以复加，但即便身在宽慰之中，身为矜持羞怯之化身的乔治也没有忘记礼数。他把眼睛闭上了。
+
+===Original===
+A voice spoke.
+
+“Porter!”
+
+“Yes, ma’am?”
+
+“What was all that disturbance as I came into the station?”
+
+“Patient escaped from the asylum, ma’am.”
+
+“Good gracious!”
+
+The voice would undoubtedly have spoken further, but at this moment the train began to move. There came the sound of a body descending upon a cushioned seat, and some little time later the rustling of a paper. The train gathered speed and jolted on.
+
+===Chinese===
+一个声音开了口。
+
+「搬运工！」
+
+「什么事，夫人？」
+
+「我进站的时候，那一阵骚乱是怎么回事？」
+
+「有个病人从疯人院里跑出来了，夫人。」
+
+「天哪！」
+
+那个声音无疑还要继续说下去，可就在此刻，火车开动了。先传来一副身躯落上软垫座位的声响，过了不大工夫，又是报纸的窸窣声。火车加快速度，哐当哐当地一路前行。
+
+---
+
+===Original===
+George had never before travelled under the seat of a railway carriage; and, though he belonged to the younger generation, which is supposed to be so avid of new experiences, he had no desire to do so now. He decided to emerge, and, if possible, to emerge with the minimum of ostentation. Little as he knew of women, he was aware that as a sex they are apt to be startled by the sight of men crawling out from under the seats of compartments. He began his manoeuvres by poking out his head and surveying the terrain.
+
+===Chinese===
+乔治此前从没在火车车厢的座位底下旅行过；虽说他是号称对新鲜经历如饥似渴的年轻一代，眼下却无意再体验一回。他决定爬出去，而且，可能的话，以最低限度的招摇爬出去。他对女人知之甚少，却也明白：作为一种性别，她们见到男人从车厢座位底下爬出来，是很容易受惊的。他先探出脑袋，侦察地形，以此开始行动。
+
+===Original===
+All was well. The woman, in her seat across the way, was engrossed in her paper. Moving in a series of noiseless wriggles, George extricated himself from his hiding-place and, with a twist which would have been impossible to a man not in the habit of doing Swedish exercises daily before breakfast, heaved himself into the corner seat. The woman continued reading her paper.
+
+===Chinese===
+一切平安。那女人坐在对面的座位上，正专心致志地读报。乔治以一连串无声的扭动从藏身之所脱身，又凭一个拧转——这拧转，对于一个不习惯每天早饭前做瑞典体操的人绝无可能——把自己挪进了角落的座位。那女人继续读她的报。
+
+===Original===
+The events of the past quarter of an hour had tended rather to drive from George’s mind the mission which he had undertaken on leaving the specialist’s office. But now, having leisure for reflection, he realized that, if he meant to complete his first day of the cure, he was allowing himself to run sadly behind schedule. Speak to three strangers, the specialist had told him, and up to the present he had spoken to only one. True, this one had been a pretty considerable stranger, and a less conscientious young man than George Mulliner might have considered himself justified in chalking him up on the scoreboard as one and a half or even two. But George had the dogged, honest Mulliner streak in him, and he refused to quibble.
+
+===Chinese===
+过去这一刻钟的种种变故，多少把乔治离开专科医生诊所时领受的那项使命从他脑子里赶跑了。可现在有了从容思索的工夫，他意识到：倘若他打算完成治疗的第一天，眼下的进度实在是大大落后于日程了。跟三个陌生人说话——专科医生是这么吩咐的——而时至今日，他只跟一个说过。诚然，这一个已堪称相当够分量的陌生人，换个良心不如乔治·穆勒的年轻人，也许就觉得自己有理由在记分牌上把他记作一个半、甚至两个了。可乔治骨子里有穆勒家那种执拗诚实的脾性，他不肯这样斤斤计较。
+
+===Original===
+He nerved himself for action, and cleared his throat.
+
+“Ah-h’rm!” said George.
+
+And, having opened the ball, he smiled a winning smile and waited for his companion to make the next move.
+
+===Chinese===
+他鼓起勇气准备行动，清了清喉咙。
+
+「啊-咳！」乔治说。
+
+开场的一球既已发出，他便绽出一个动人的微笑，等着同伴走下一步。
+
+===Original===
+The move which his companion made was in an upwards direction, and measured from six to eight inches. She dropped her paper and regarded George with a pale-eyed horror. One pictures her a little in the position of Robinson Crusoe when he saw the footprint in the sand. She had been convinced that she was completely alone, and lo! out of space a voice had spoken to her. Her face worked, but she made no remark.
+
+===Chinese===
+他的同伴走出的那一步是朝上的方向，量起来足有六到八英寸。她的报纸脱了手，用一双失色的眼睛惊恐地瞪着乔治。那光景，多少可以比作鲁滨逊·克鲁索在沙地上看见脚印时的处境。她原本笃信车厢里只有自己孤身一人，岂料！半空里竟有个声音朝她开了口。她的脸抽搐着，却没有出声。
+
+===Original===
+George, on his side, was also feeling a little ill at ease. Women always increased his natural shyness. He never knew what to say to them.
+
+Then a happy thought struck him. He had just glanced at his watch and found the hour to be nearly four-thirty. Women, he knew, loved a drop of tea at about this time, and fortunately there was in his suitcase a full thermos-flask.
+
+===Chinese===
+乔治这边也觉得有几分局促。女人总会加重他天生的羞怯。对着她们，他从来不知道说什么好。
+
+这时他灵机一动。他刚看了看表，发现时刻已近四点半。他知道，女人在这个钟点都爱喝上一口茶，而所幸他的手提箱里有一只满满的热水壶。
+
+===Original===
+“Pardon me, but I wonder if you would care for a cup of tea?” was what he wanted to say, but, as so often happened with him when in the presence of the opposite sex, he could get no further than a sort of sizzling sound like a cockroach calling to its young.
+
+===Chinese===
+他想说的是「恕我冒昧，不知您可愿来一杯茶？」可是，正如他在异性面前常常遭遇的那样，他只发出了一种咝咝啦啦的声响，活像一只蟑螂在呼唤自家的幼儿。
+
+===Original===
+The woman continued to stare at him. Her eyes were now about the size of regulation standard golf-balls, and her breathing suggested the last stages of asthma. And it was at this point that George, struggling for speech, had one of those inspirations which frequently come to Mulliners. There flashed into his mind what the specialist had told him about singing. Say it with music—that was the thing to do.
+
+===Chinese===
+那女人继续盯着他。她的眼睛如今约有标准规格的高尔夫球那么大，呼吸声听着像哮喘的最后阶段。正是在这个节骨眼上，乔治在苦苦挣扎着说话的当口，得了一种穆勒家人常有的灵光一闪。专科医生关于唱歌的那番话在他脑中电光般掠过。用音乐说出来——正该这么办。
+
+===Original===
+He delayed no longer.
+
+“Tea for two and two for tea and me for you and you for me—”
+
+He was shocked to observe his companion turning Nile-green. He decided to make his meaning clearer.
+
+===Chinese===
+他不再耽搁。
+
+「鸳鸯茶，鸳鸯茶，你一杯来我一杯，我为着你呀你为着我——」
+
+他惊恐地看到，同伴的脸色正转向尼罗河般的绿。他决定把意思表达得更清楚些。
+
+===Original===
+“I have a nice thermos. I have a full thermos. Won’t you share my thermos, too? When skies are grey and you feel you are blue, tea sends the sun smiling through. I have a nice thermos. I have a full thermos. May I pour out some for you?”
+
+===Chinese===
+「我有一只好看的热水壶。我有一只满满的热水壶。你可愿也来共享我的壶？当天空灰暗你心头发愁，一杯热茶让太阳笑着探头。我有一只好看的热水壶。我有一只满满的热水壶。可否容我给你倒上一口？」
+
+===Original===
+You will agree with me, I think, that no invitation could have been more happily put, but his companion was not responsive. With one last agonized look at him, she closed her eyes and sank back in her seat. Her lips had now turned a curious grey-blue colour, and they were moving feebly. She reminded George, who, like myself, was a keen fisherman, of a newly-gaffed salmon.
+
+===Chinese===
+我想诸位会同意我的看法：再没有哪份邀请能措辞得比这更得体了，可他的同伴毫无反应。她朝他投去最后痛苦的一瞥，闭上眼睛，瘫回了座位。她的嘴唇此刻已变成一种古怪的灰蓝色，正微微翕动。她让乔治想起——他跟我一样，是个热忱的钓鱼人——一条刚中了搭钩的鲑鱼。
+
+---
+
+===Original===
+George sat back in his corner, brooding. Rack his brain as he might, he could think of no topic which could be guaranteed to interest, elevate, and amuse. He looked out of the window with a sigh.
+
+===Chinese===
+乔治缩回自己的角落坐着，闷头寻思。任他绞尽脑汁，也想不出一个有把握令人感到兴趣、受到启迪、又觉好玩的话题。他叹了口气，望向窗外。
+
+===Original===
+The train was now approaching the dear old familiar East Wobsley country. He began to recognize landmarks. A wave of sentiment poured over George as he thought of Susan, and he reached for the bag of buns which he had bought at the refreshment room at Ippleton. Sentiment always made him hungry.
+
+===Chinese===
+火车此刻正驶近那亲爱而熟悉的老家东沃布斯利一带。他开始认出一个个地标。想到苏珊，一股柔情漫过乔治周身，他伸手去够在伊普尔顿餐室买的那袋小圆面包。多愁善感总是让他肚子饿。
+
+===Original===
+He took his thermos out of the suitcase, and, unscrewing the top, poured himself out a cup of tea. Then, placing the thermos on the seat, he drank.
+
+===Chinese===
+他从手提箱里取出热水壶，拧开盖子，给自己倒了一杯茶。然后，把热水壶搁在座位上，喝了起来。
+
+===Original===
+He looked across at his companion. Her eyes were still closed, and she uttered little sighing noises. George was half-inclined to renew his offer of tea, but the only tune he could remember was “Hard-hearted Hanna, the Vamp from Savannah,” and it was difficult to fit suitable words to it. He ate his bun and gazed out at the familiar scenery.
+
+===Chinese===
+他望向对面的同伴。她的眼睛依旧闭着，发出些细微的叹息声。乔治有点想重提喝茶的邀请，可他记得起来的唯一曲调是《硬心肠的汉娜——萨凡纳来的妖女》（Hard-hearted Hanna, the Vamp from Savannah），很难往里面填进合适的词句。他吃着面包，凝望熟悉的风景。
+
+===Original===
+Now, as you approach East Wobsley, the train, I must mention, has to pass over some points; and so violent is the sudden jerking that strong men have been known to spill their beer. George, forgetting this in his preoccupation, had placed the thermos only a few inches from the edge of the seat. The result was that, as the train reached the points, the flask leaped like a live thing, dived to the floor, and exploded.
+
+===Chinese===
+顺便提一句，临近东沃布斯利时，火车得驶过几处道岔；那猛然一挫一颠之势之烈，据说连壮汉都曾洒掉过手中的啤酒。乔治心事重重，忘了这一茬，把热水壶搁在了离座位边缘只有几英寸的地方。结果是，火车一上道岔，那壶便像活物一般跳起，一头扎到地板上，爆炸了。
+
+===Original===
+Even George was distinctly upset by the sudden sharpness of the report. His bun sprang from his hand and was dashed to fragments. He blinked thrice in rapid succession. His heart tried to jump out of his mouth and loosened a front tooth.
+
+===Chinese===
+连乔治也被这声爆响的尖锐惊得方寸大乱。他手里的面包蹦了出去，摔了个粉碎。他急促地连眨了三次眼。他的心试图从嘴里蹦出去，还顺带震松了一颗门牙。
+
+===Original===
+But on the woman opposite the effect of the untoward occurrence was still more marked. With a single piercing shriek, she rose from her seat straight into the air like a rocketing pheasant; and, having clutched the communication-cord, fell back again. Impressive as her previous leap had been, she excelled it now by several inches. I do not know what the existing record for the Sitting High-Jump is, but she undoubtedly lowered it; and if George had been a member of the Olympic Games Selection Committee, he would have signed this woman up immediately.
+
+===Chinese===
+而这场飞来横祸对对面那位女士的影响，更是显著得多。随着一声刺耳的尖叫，她从座位上笔直腾空而起，像一只轰然惊飞的野鸡；揪住警报索之后，又跌落回来。她先前那一跃已够惊人了，此刻更胜出好几英寸。我不知道坐式跳高的现行纪录是多少，但毫无疑问，她把这纪录压低了；倘若乔治是奥运会选拔委员会的委员，他会立刻把这位女士签下来。
+
+---
+
+===Original===
+It is a curious thing that, in spite of the railway companies’ sporting willingness to let their patrons have a tug at the extremely moderate price of five pounds a go, very few people have ever either pulled a communication-cord or seen one pulled. There is, thus, a widespread ignorance as to what precisely happens on such occasions.
+
+===Chinese===
+有件怪事：尽管铁路公司一片运动家式的慷慨，乐意让主顾们以每拉一次区区五英镑的公道价钱过一把拉索的瘾，真正拉过警报索、或亲眼见过拉警报索的人却寥寥无几。于是，关于这类场合究竟会发生什么，世间存在着普遍的无知。
+
+===Original===
+The procedure, George tells me, is as follows: First there comes a grinding noise, as the brakes are applied. Then the train stops. And finally, from every point of the compass, a seething mob of interested onlookers begins to appear.
+
+===Chinese===
+据乔治告诉我，程序如下：先是刹车闸咬紧时一阵刺耳的摩擦声。然后火车停下。最后，从四面八方，一大群兴致勃勃的看客开始沸沸扬扬地涌现。
+
+===Original===
+It was about a mile and a half from East Wobsley that the affair had taken place, and as far as the eye could reach the countryside was totally devoid of humanity. A moment before nothing had been visible but smiling cornfields and broad pasture-lands; but now from east, west, north, and south running figures began to appear. We must remember that George at the time was in a somewhat overwrought frame of mind, and his statements should therefore be accepted with caution; but he tells me that out of the middle of a single empty meadow, entirely devoid of cover, no fewer than twenty-seven distinct rustics suddenly appeared, having undoubtedly shot up through the ground.
+
+===Chinese===
+事发地点离东沃布斯利约一英里半；此前放眼所及，整片乡野绝无人迹。方才还只见笑吟吟的麦田和开阔的牧场，转眼间，东、西、南、北，奔跑的人影开始浮现。我们必须记住，乔治当时的心神相当亢奋，因此他的说法应当谨慎采信；但他告诉我，在一片空空荡荡、毫无遮拦的草地正中央，足足二十七个活生生的乡下人凭空冒了出来，毫无疑问是从地底下射出来的。
+
+===Original===
+The rails, which had been completely unoccupied, were now thronged with so dense a crowd of navvies that it seemed to George absurd to pretend that there was any unemployment in England. Every member of the labouring classes throughout the country was so palpably present. Moreover, the train, which at Ippleton had seemed sparsely occupied, was disgorging passengers from every door. It was the sort of mob-scene which would have made David W. Griffith scream with delight; and it looked, George says, like Guest Night at the Royal Automobile Club. But, as I say, we must remember that he was overwrought.
+
+===Chinese===
+方才还空无一人的铁轨，此刻挤满了密密麻麻的一大群筑路工，多到让乔治觉得，再假装英国存在什么失业问题未免荒唐——全国的劳动阶级，显然全都到场了。再者，那趟在伊普尔顿时看着没几个人的火车，正从每一扇车门里往外倾泻乘客。那是能让大卫·W·格里菲斯（David W. Griffith）狂喜尖叫的群众场面；照乔治的说法，那景象就像皇家汽车俱乐部的来宾之夜。不过，如我所说，我们得记住，他当时心神亢奋。
+
+---
+
+===Original===
+It is difficult to say what precisely would have been the correct behaviour of your polished man of the world in such a situation. I think myself that a great deal of sangfroid and address would be required even by the most self-possessed in order to pass off such a contretemps. To George, I may say at once, the crisis revealed itself immediately as one which he was totally incapable of handling. The one clear thought that stood out from the welter of his emotions was the reflection that it was advisable to remove himself, and to do so without delay. Drawing a deep breath, he shot swiftly off the mark.
+
+===Chinese===
+很难说，一位久经世面、打磨圆熟的人物处在此等境地，怎样举动才算得体。依我之见，哪怕是最镇定自若的人，要把这样一场尴尬变故遮掩过去，也少不得极度的冷静与手腕。至于乔治，我可以直说，这场危机当即向他表明：这局面他是断断应付不来的。从翻腾的情感乱麻之中凸显出来的唯一清晰念头，便是走为上策，且宜早不宜迟。他深吸一口气，倏然蹿离了起跑点。
+
+===Original===
+All we Mulliners have been athletes; and George, when at the University, had been noted for his speed of foot. He ran now as he had never run before. His statement, however, that as he sprinted across the first field he distinctly saw a rabbit shoot an envious glance at him as he passed and shrug its shoulders hopelessly, I am inclined to discount. George, as I have said before, was a little overexcited.
+
+===Chinese===
+我们穆勒家的人个个都当过运动员；乔治在上大学时，便以足下功夫的速度著称。他此刻跑得前所未有地卖力。尽管如此，他说自己疾冲过第一块田时，分明看见一只兔子在他经过的当口朝他投来艳羡的一瞥，还绝望地耸了耸肩——这说法，我倾向于打个折扣。正如我说过的，乔治有点兴奋过头了。
+
+===Original===
+Nevertheless, it is not to be questioned that he made good going. And he had need to, for after the first instant of surprise, which had enabled him to secure a lead, the whole mob was pouring across country after him; and dimly, as he ran, he could hear voices in the throng informally discussing the advisability of lynching him. Moreover, the field through which he was running, a moment before a bare expanse of green, was now black with figures, headed by a man with a beard who carried a pitchfork. George swerved sharply to the right, casting a swift glance over his shoulder at his pursuers. He disliked them all, but especially the man with the pitchfork.
+
+===Chinese===
+话说回来，他跑得确实不赖，他也必须跑得不赖：因为在那段让他抢得先机的初时错愕过后，整个人群正漫山遍野地朝他倾泻追来；奔跑间，他隐约听得人群里的声音，正在非正式地讨论对他动私刑是否可取。再者，他正跑着穿越的那块田，方才还是一片光秃秃的绿，此刻已黑压压布满人影，为首的是个扛着干草叉的大胡子。乔治猛地向右一拐，回头朝追赶者们飞快瞥了一眼。他们他个个不喜欢，尤其是那个扛干草叉的。
+
+===Original===
+It is impossible for one who was not an eyewitness to say how long the chase continued and how much ground was covered by the interested parties. I know the East Wobsley country well, and I have checked George’s statements; and, if it is true that he travelled east as far as Little Wigmarsh-in-the-Dell and as far west as Higgleford-cum-Wortlebury-beneath-the-Hill, he must undoubtedly have done a lot of running.
+
+===Chinese===
+不是目击者，便无从断言这场追逐持续了多久、诸位热心人士又跑过了多少地面。东沃布斯利一带我熟得很，也核对过乔治的说法；倘若他真的一路向东跑到了谷中小威格马什（Little Wigmarsh-in-the-Dell），又向西远达山下希格尔福德-兼-沃特尔伯里（Higgleford-cum-Wortlebury-beneath-the-Hill），那他无疑是跑了相当多的路。
+
+===Original===
+But a point which must not be forgotten is that, to a man not in a condition to observe closely, the village of Higgleford-cum-Wortlebury-beneath-the-Hill might easily not have been Higgleford-cum-Wortlebury-beneath-the-Hill at all, but another hamlet which in many respects closely resembles it. I need scarcely say that I allude to Lesser-Snodsbury-in-the-Vale.
+
+===Chinese===
+但有一点不容忘记：对于一个处于不便细看之状态的人，山下希格尔福德-兼-沃特尔伯里这村子，很可能压根儿就不是山下希格尔福德-兼-沃特尔伯里，而是另一个在诸多方面与之酷似的村子。毋庸赘言，我指的是谷地小斯诺兹伯里（Lesser-Snodsbury-in-the-Vale）。
+
+===Original===
+Let us assume, therefore, that George, having touched Little-Wigmarsh-in-the-Dell, shot off at a tangent and reached Lesser-Snodsbury-in-the-Vale. This would be a considerable run. And, as he remembers flitting past Farmer Higgins’s pigsty and the Dog and Duck at Pondlebury Parva and splashing through the brook Wipple at the point where it joins the River Wopple, we can safely assume that, wherever else he went, he got plenty of exercise.
+
+===Chinese===
+那么，让我们假定：乔治在踏过谷中小威格马什之后，斜刺里一拐，跑到了谷地小斯诺兹伯里。这一趟可算跑得不近。而且，既然他还记得自己掠过希金斯（Higgins）农夫家的猪圈、小庞德尔伯里（Pondlebury Parva）的「狗与鸭」酒馆（the Dog and Duck），又蹚水冲过威普尔溪汇入沃普尔河（River Wopple）的交汇处，那么我们可以放心假定：不管他还去了哪儿，反正锻炼是十足了。
+
+===Original===
+But the pleasantest of functions must end, and, just as the setting sun was gilding the spire of the ivy-covered church of St. Barnabas the Resilient, where George as a child had sat so often, enlivening the tedium of the sermon by making faces at the choirboys, a damp and bedraggled figure might have been observed crawling painfully along the High Street of East Wobsley in the direction of the cosy little cottage known to its builder as Chatsworth and to the village tradesmen as “Mulliner’s.”
+
+===Chinese===
+然而，再惬意的盛会也终有散场之时。正当落日给常春藤满覆的坚韧的圣巴拿巴教堂（St. Barnabas the Resilient）的塔尖镀金——乔治小时候常坐在那教堂里，靠朝唱诗班的男童做鬼脸来活跃布道的沉闷——人们本可以看见一个湿漉漉、邋里邋遢的身影，正艰难地沿着东沃布斯利的大街匍匐前行，朝那座舒适的小屋而去：建造者称它为「查茨沃斯」（Chatsworth），村里的商贩们则叫它「穆勒家」。
+
+===Original===
+It was George, home from the hunting-field.
+
+===Chinese===
+那是乔治，从猎场上归来。
+
+---
+
+===Original===
+Slowly George Mulliner made his way to the familiar door, and, passing through it, flung himself into his favourite chair. But a moment later a more imperious need than the desire to rest forced itself upon his attention. Rising stiffly, he tottered to the kitchen and mixed himself a revivifying whisky-and-soda. Then, refilling his glass, he returned to the sitting-room, to find that it was no longer empty. A slim, fair girl, tastefully attired in tailor-made tweeds, was leaning over the desk on which he kept his *Dictionary of English Synonyms*.
+
+===Chinese===
+乔治·穆勒缓缓挪到那扇熟悉的门前，穿门而入，一头栽进他最心爱的椅子。可是不多时，一股比休息之欲更专横的需求，强行攫住了他的注意力。他僵硬地起身，踉踉跄跄挪进厨房，给自己调了一杯还魂的威士忌苏打。然后，续满杯子，他回到客厅，却发现里面不再是空的了。一位苗条的金发姑娘，一身定做的粗花呢套装，穿戴雅致，正俯身在那张书桌上——桌上摆着他那部《英语同义词词典》（*Dictionary of English Synonyms*）。
+
+===Original===
+She looked up as he entered, startled.
+
+“Why, Mr. Mulliner!” she exclaimed. “What has been happening? Your clothes are torn, rent, ragged, tattered, and your hair is all dishevelled, untrimmed, hanging loose or negligently, at loose ends!”
+
+===Chinese===
+他进来时，她吓了一跳，抬起头来。
+
+「哎呀，穆勒先生！」她惊呼道。「出什么事了？您的衣服破了、绽了、碎了、烂了，头发也全乱了：蓬乱、未修、披散、疏于梳理、乱作一团！」
+
+===Original===
+George smiled a wan smile.
+
+“You are right,” he said. “And, what is more, I am suffering from extreme fatigue, weariness, lassitude, exhaustion, prostration, and languor.”
+
+The girl gazed at him, a divine pity in her soft eyes.
+
+“I’m so sorry,” she murmured. “So very sorry, grieved, distressed, afflicted, pained, mortified, dejected, and upset.”
+
+===Chinese===
+乔治惨然一笑。
+
+「您说得对，」他说。「不但如此，我正忍受着极度的疲乏、疲倦、劳顿、疲惫、虚脱与困乏。」
+
+姑娘凝视着他，温柔的眼里含着一片神圣的怜悯。
+
+「我真难过，」她喃喃地说。「非常地难过、伤心、悲戚、痛心、难受、懊丧、委顿与不安。」
+
+===Original===
+George took her hand. Her sweet sympathy had effected the cure for which he had been seeking so long. Coming on top of the violent emotions through which he had been passing all day, it seemed to work on him like some healing spell, charm, or incantation. Suddenly, in a flash, he realized that he was no longer a stammerer. Had he wished at that moment to say, “Peter Piper picked a peck of pickled peppers,” he could have done it without a second thought.
+
+===Chinese===
+乔治握住她的手。她甜美的同情，竟成就了他寻求已久的治疗。它叠加在乔治一整天经受的激烈情绪之上，像某种有疗效的符咒、魔法或咒语一般，在他身上起了作用。刹那之间，他恍然醒悟：自己不再是口吃之人了。此刻哪怕他想说「彼得·派珀挑了一配克腌胡椒」，也能不假思索、脱口而出。
+
+===Original===
+But he had better things to say than that.
+
+“Miss Blake—Susan—Susie.” He took her other hand in his. His voice rang out clear and unimpeded. It seemed to him incredible that he had ever yammered at this girl like an overheated steam-radiator. “It cannot have escaped your notice that I have long entertained towards you sentiments warmer and deeper than those of ordinary friendship. It is love, Susan, that has been animating my bosom. Love, first a tiny seed, has burgeoned in my heart till, blazing into flame, it has swept away on the crest of its wave my diffidence, my doubt, my fears, and my foreboding, and now, like the topmost topaz of some ancient tower, it cries to all the world in a voice of thunder: ‘You are mine! My mate! Predestined to me since Time first began!’ As the star guides the mariner when, battered by boiling billows, he hies him home to the haven of hope and happiness, so do you gleam upon me along life’s rough road and seem to say, ‘Have courage, George! I am here!’ Susan, I am not an eloquent man—I cannot speak fluently as I could wish—but these simple words which you have just heard come from the heart, from the unspotted heart of an English gentleman. Susan, I love you. Will you be my wife, married woman, matron, spouse, helpmeet, consort, partner, or better half?”
+
+===Chinese===
+不过，他有比这更好的话要说。
+
+「布莱克小姐——苏珊——苏茜。」他把她另一只手也握进自己手中。他的嗓音清朗鸣响，畅通无阻。在他看来简直难以置信：自己竟曾像一只过热的蒸汽暖气片似的，对着这位姑娘嗝嗝乱响过。「你一定早已察觉，我长期以来对你怀抱着比寻常友谊更温暖、更深切的情意。苏珊，是爱情在激荡着我的胸膛。爱，起初只是一粒小小的种子，已在我心中萌发滋长，直至烈焰腾腾，把我的羞怯、我的疑虑、我的恐惧和我的不祥预感，尽皆卷上浪尖、一扫而空；而今，它像某座古塔顶上那颗至高的黄玉，以雷霆之声向全世界高呼：『你是我的！我的佳偶！自开天辟地之时，便已命定于我！』正如明星指引着航海人——任沸腾的怒涛拍打，他也要奔回那希望与幸福的港湾——你也在人生的崎岖路上照耀着我，仿佛在说：『鼓起勇气，乔治！有我在！』苏珊，我不是个能言善辩之人——说话不能如我所愿地流利——但你方才听到的这些朴素字句，句句发自内心，发自一位英国绅士那颗纯洁无瑕的心。苏珊，我爱你。你可愿做我的妻子、妻室、夫人、配偶、内助、终身伴侣、搭档，或者另一半？」
+
+===Original===
+“Oh, George!” said Susan. “Yes, yea, ay, aye! Decidedly, unquestionably, indubitably, incontrovertibly, and past all dispute!”
+
+===Chinese===
+「哦，乔治！」苏珊说。「愿意，肯，成，依！断然、毫无疑问、不容置疑、无可辩驳，更无可争辩！」
+
+===Original===
+He folded her in his arms. And, as he did so, there came from the street outside—faintly, as from a distance—the sound of feet and voices. George leaped to the window. Rounding the corner, just by the Cow and Wheelbarrow public-house, licensed to sell ales, wines, and spirits, was the man with the pitchfork, and behind him followed a vast crowd.
+
+===Chinese===
+他把她拥入怀中。就在这时，外面街上——隐隐约约，仿佛来自远处——传来了脚步声和人声。乔治跃到窗前。正拐过街角、紧挨着「母牛与手推车」酒馆（the Cow and Wheelbarrow）——那家馆子领有售卖啤酒、葡萄酒与烈酒的执照——的，正是那个扛干草叉的男人，他身后还跟着一大群人。
+
+===Original===
+“My darling,” said George, “for purely personal and private reasons, into which I need not enter, I must now leave you. Will you join me later?”
+
+“I will follow you to the ends of the earth,” replied Susan, passionately.
+
+“It will not be necessary,” said George. “I am only going down to the coal-cellar. I shall spend the next half-hour or so there. If anybody calls and asks for me, perhaps you would not mind telling them that I am out.”
+
+===Chinese===
+「亲爱的，」乔治说，「出于纯粹个人而且私密的原因——内情我就不必细说了——我现在必须离开你。稍后你可愿来与我会合？」
+
+「你走到天涯海角，我也跟到天涯海角。」苏珊热烈地回答。
+
+「那倒不必，」乔治说。「我不过是下趟煤窖。接下来的半个钟头左右，我打算在那里度过。倘若有谁登门找我，劳驾您就说我出门了。」
+
+===Original===
+“I will, I will,” said Susan. “And, George, by the way. What I really came here for was to ask you if you knew a hyphenated word of nine letters, ending in *k* and signifying an implement employed in the pursuit of agriculture.”
+
+“Pitchfork, sweetheart,” said George. “But you may take it from me, as one who knows, that agriculture isn’t the only thing it is used in pursuit of.”
+
+===Chinese===
+「我会的，我会的，」苏珊说。「还有，乔治，顺便提一句。我真正上这儿来，是想问你认不认识一个带连字符的九字母单词，以字母 *k* 结尾，意指一种在务农行当中使用的工具。」
+
+「干草叉（pitch-fork），亲爱的，」乔治说。「不过，你可以信我这个过来人的话：拿它来追的东西，可不只务农一桩。」
+
+---
+
+===Original===
+And since that day (concluded Mr. Mulliner) George, believe me or believe me not, has not had the slightest trace of an impediment in his speech. He is now the chosen orator at all political rallies for miles around; and so offensively self-confident has his manner become that only last Friday he had his eye blacked by a hay-corn-and-feed merchant of the name of Stubbs. It just shows you, doesn’t it?
+
+===Chinese===
+而自那天起（穆勒先生总结道），乔治——信我也罢，不信我也罢——口吃的毛病连一丝一毫的踪迹都不曾再有。如今，方圆数英里之内的一切政治集会，都选他做御用演说家；而他的做派变得那样咄咄逼人地自负，就在上星期五，一个名叫斯塔布斯（Stubbs）的干草谷物饲料商还揍青了他一只眼睛。这不是很能说明问题吗？
+
 ## A Slice of Life / 生活切片
 
 ===Original===
@@ -842,6 +1610,2218 @@ It seemed to sum up the situation.
 
 这似乎把眼下的局面总结得恰到好处。
 
+## Mulliner’s Buck-U-Uppo / 穆勒家的Buck-U-Uppo（巴克-尤-阿波）
+
+===Original===
+The village Choral Society had been giving a performance of Gilbert and Sullivan’s *Sorcerer* in aid of the Church Organ Fund; and, as we sat in the window of the Anglers’ Rest, smoking our pipes, the audience came streaming past us down the little street. Snatches of song floated to our ears, and Mr. Mulliner began to croon in unison.
+
+“ ‘Ah me! I was a pa-ale you-oung curate then!’ ” chanted Mr. Mulliner in the rather snuffling voice in which the amateur singer seems to find it necessary to render the old songs.
+
+“Remarkable,” he said, resuming his natural tones, “how fashions change, even in clergymen. There are very few pale young curates nowadays.”
+
+“True,” I agreed. “Most of them are beefy young fellows who rowed for their colleges. I don’t believe I have ever seen a pale young curate.”
+
+“You never met my nephew Augustine, I think?”
+
+“Never.”
+
+“The description in the song would have fitted him perfectly. You will want to hear all about my nephew Augustine.”
+
+===Chinese===
+村庄合唱协会为筹募教堂管风琴基金，刚演出完吉尔伯特与沙利文的《巫师》（*The Sorcerer*）；我们坐在垂钓者客栈的窗边抽着烟斗，观众们川流不息地打我们面前涌过小街。断续的歌声飘进我们耳中，穆勒先生便跟着低声应和起来。
+
+「唉！想-想当年，我是个面-面-面色苍白的年-年-年轻副牧师呀！」穆勒先生吟唱道，用的正是业余歌手们演绎老歌时似乎觉得非用不可的那种带点鼻音的嗓音。
+
+「真了不起，」他恢复了自然的嗓音说道，「时尚竟会变迁，连神职人员圈里也不例外。如今脸色苍白的小副牧师已经很少见了。」
+
+「不错，」我表示同意，「他们多半是体格壮硕、替学院赛过艇的小伙子。我看我自己就从没见过脸色苍白的副牧师。」
+
+「我想，你还没见过我侄子奥古斯丁（Augustine）吧？」
+
+「没见过。」
+
+「歌里那副模样跟他简直严丝合缝。你一定是想听听我侄子奥古斯丁的种种了。」
+
+---
+
+===Original===
+At the time of which I am speaking (said Mr. Mulliner) my nephew Augustine was a curate, and very young and extremely pale. As a boy he had completely outgrown his strength, and I rather think at his Theological College some of the wilder spirits must have bullied him; for when he went to Lower Briskett-in-the-Midden to assist the vicar, the Rev. Stanley Brandon, in his cure of souls, he was as meek and mild a young man as you could meet in a day’s journey. He had flaxen hair, weak blue eyes, and the general demeanour of a saintly but timid codfish. Precisely, in short, the sort of young curate who seems to have been so common in the eighties, or whenever it was that Gilbert wrote *The Sorcerer*.
+
+The personality of his immediate superior did little or nothing to help him to overcome his native diffidence. The Rev. Stanley Brandon was a huge and sinewy man of violent temper, whose red face and glittering eyes might well have intimidated the toughest curate. The Rev. Stanley had been a heavyweight boxer at Cambridge, and I gather from Augustine that he seemed to be always on the point of introducing into debates on parish matters the methods which had made him so successful in the roped ring. I remember Augustine telling me that once, on the occasion when he had ventured to oppose the other’s views in the matter of decorating the church for the Harvest Festival, he thought for a moment that the vicar was going to drop him with a right hook to the chin. It was some quite trivial point that had come up—a question as to whether the pumpkin would look better in the apse or the clerestory, if I recollect rightly—but for several seconds it seemed as if blood was about to be shed.
+
+===Chinese===
+在我所讲的那个年月（穆勒先生说），我侄子奥古斯丁还是个副牧师，年纪很轻，脸色苍白到极点。少年时代他发育过了头，体力全然没有跟上；我颇疑心在神学院里，那些胆子更野的同学必定欺负过他；因为等他去米登的下布里斯基特（Lower Briskett-in-the-Midden），协助教区牧师斯坦利·布兰登牧师（Rev. Stanley Brandon）料理牧灵事务的时候，他已经是你在一天路程之内所能遇见的最温顺谦和的年轻人了。他一头淡黄头发，一双无神的蓝眼睛，整个风度做派，活像一条圣洁而胆怯的鳕鱼。简而言之，恰恰是那种似乎在八十年代——或者管他吉尔伯特写《巫师》究竟是哪个年代——遍地皆是的小副牧师。
+
+他那位顶头上司的为人，对他克服天生的怯懦几乎毫无助益。斯坦利·布兰登牧师是个筋腱虬结的彪形大汉，脾气火爆，那张红脸和那双灼灼放光的眼睛，足以吓住最硬朗的副牧师。斯坦利牧师当年在剑桥是重量级拳手，据我从奥古斯丁那里了解，他似乎总打算把令他在围绳拳台上大获成功的那一套手法，引进到教区事务的讨论中来。我记得奥古斯丁告诉过我：有一回，就收获节装饰教堂一事，他斗胆表示了异议，有一瞬间他真以为教区牧师要用一记右勾拳把他下巴打趴下。起因不过是一桩顶琐碎的小事——如果我没记错，是南瓜摆在后殿好看还是摆在高侧窗好看的问题——可是有那么几秒钟，眼见得就要见血了。
+
+===Original===
+Such was the Rev. Stanley Brandon. And yet it was to the daughter of this formidable man that Augustine Mulliner had permitted himself to lose his heart. Truly, Cupid makes heroes of us all.
+
+Jane was a very nice girl, and just as fond of Augustine as he was of her. But, as each lacked the nerve to go to the girl’s father and put him abreast of the position of affairs, they were forced to meet surreptitiously. This jarred upon Augustine, who, like all the Mulliners, loved the truth and hated any form of deception. And one evening, as they paced beside the laurels at the bottom of the vicarage garden, he rebelled.
+
+===Chinese===
+斯坦利·布兰登牧师就是这么一号人。然而，奥古斯丁·穆勒偏偏听任自己把一颗心丢在了这个可怕人物的女儿身上。诚哉斯言：丘比特能让我们个个都成了英雄。
+
+简（Jane）是个很好的姑娘，爱奥古斯丁的心也恰如奥古斯丁爱她一般。只是，两人都缺那点胆量去见姑娘的父亲，把事态摊到桌面上讲，便只得偷偷摸摸地相会。这叫奥古斯丁心里很不受用——他和所有穆勒家的人一样热爱真理，憎恶任何形式的欺瞒。于是，一天傍晚，当两人在牧师住宅花园尽头的月桂树丛旁散步时，他反抗了。
+
+===Original===
+“My dearest,” said Augustine, “I can no longer brook this secrecy. I shall go into the house immediately and ask your father for your hand.”
+
+Jane paled and clung to his arm. She knew so well that it was not her hand but her father’s foot which he would receive if he carried out this mad scheme.
+
+“No, no, Augustine! You must not!”
+
+“But, darling, it is the only straightforward course.”
+
+“But not tonight. I beg of you, not tonight.”
+
+“Why not?”
+
+“Because father is in a very bad temper. He has just had a letter from the bishop, rebuking him for wearing too many orphreys on his chasuble, and it has upset him terribly. You see, he and the bishop were at school together, and father can never forget it. He said at dinner that if old Boko Bickerton thought he was going to order him about he would jolly well show him.”
+
+“And the bishop comes here tomorrow for the Confirmation services!” gasped Augustine.
+
+“Yes. And I’m so afraid they will quarrel. It’s such a pity father hasn’t some other bishop over him. He always remembers that he once hit this one in the eye for pouring ink on his collar, and this lowers his respect for his spiritual authority. So you won’t go in and tell him tonight, will you?”
+
+“I will not,” Augustine assured her with a slight shiver.
+
+“And you will be sure to put your feet in hot mustard and water when you get home? The dew has made the grass so wet.”
+
+“I will indeed, dearest.”
+
+“You are not strong, you know.”
+
+“No, I am not strong.”
+
+“You ought to take some really good tonic.”
+
+“Perhaps I ought. Good night, Jane.”
+
+“Good night, Augustine.”
+
+===Chinese===
+「我最亲爱的，」奥古斯丁说，「我再也无法忍受这种遮遮掩掩了。我这就进屋去，向你父亲求娶你。」
+
+简脸色发白，紧紧挽住他的胳膊。她心里雪亮：他若当真实施这疯狂的计划，领到的不会是她的手，而是她父亲的一只脚。
+
+「不，不，奥古斯丁！你可不能去！」
+
+「可是，亲爱的，这是唯一光明正大的办法呀。」
+
+「可不能今晚去。我求你，别今晚去。」
+
+「为什么？」
+
+「因为父亲的脾气坏透了。他刚收到主教的一封信，责备他祭披（chasuble）上的锦带（orphreys）缀得太多，把他气得够呛。你是知道的，他跟主教从前同过学，父亲永远忘不了这一层。他在晚饭桌上说，要是老博科·比克顿（Boko Bickerton）以为能对他发号施令，他准得让那人好好见识见识。」
+
+「而主教明天就要到这儿来主持坚信礼！」奥古斯丁倒抽一口气。
+
+「是啊。所以我真怕他们吵起来。可惜父亲上头管着他的不是别位主教。他总记得自己当年曾因为这人往他领子上泼墨水，一拳打过这家伙的眼睛，这就折损了他对其属灵权威的敬意。所以你今晚不进去说，好不好？」
+
+「不进去，」奥古斯丁微微打了个寒噤，向她保证。
+
+「还有，你回家后千万记着用热芥末水泡脚，好吗？露水把草打得那么湿。」
+
+「我一定泡，最亲爱的。」
+
+「你身子骨不强，你是知道的。」
+
+「是的，我身子骨不强。」
+
+「你该服一点真正好的滋补药了。」
+
+「也许该服了。晚安，简。」
+
+「晚安，奥古斯丁。」
+
+===Original===
+The lovers parted. Jane slipped back into the vicarage, and Augustine made his way to his cosy rooms in the High Street. And the first thing he noticed on entering was a parcel on the table, and beside it a letter.
+
+He opened it listlessly, his thoughts far away.
+
+“My dear Augustine.”
+
+He turned to the last page and glanced at the signature. The letter was from his Aunt Angela, the wife of my brother, Wilfred Mulliner. You may remember that I once told you the story of how these two came together. If so, you will recall that my brother Wilfred was the eminent chemical researcher who had invented, among other specifics, such world-famous preparations as Mulliner’s Raven Gipsy Face-Cream and the Mulliner Snow of the Mountains Lotion. He and Augustine had never been particularly intimate, but between Augustine and his aunt there had always existed a warm friendship.
+
+===Chinese===
+一对恋人就此分手。简溜回了牧师住宅，奥古斯丁则走向大街上他那套舒适的寓所。进门头一件留意到的东西，是桌上的一个包裹，旁边搁着一封信。
+
+他心不在焉地拆开信，思绪早已飘到了别处。
+
+「亲爱的奥古斯丁。」
+
+他翻到末页，扫了一眼署名。信是他婶婶安杰拉（Aunt Angela）写来的——她是我兄弟威尔弗雷德·穆勒的妻子。诸位也许记得，我曾给你们讲过这两位如何走到一起的故事。若是记得，便该想起我兄弟威尔弗雷德就是那位杰出的化学研究者，在诸多特效制剂之中，发明过渡鸦吉普赛面霜、山巅白雪润肤液这般举世闻名的产品。他和奥古斯丁素来算不上特别亲密，但奥古斯丁与这位婶婶之间，却始终维系着一份温暖的情谊。
+
+===Original===
+> **My dear Augustine** (wrote Angela Mulliner),
+> I have been thinking so much about you lately, and I cannot forget that, when I saw you last, you seemed very fragile and deficient in vitamins. I do hope you take care of yourself.
+> I have been feeling for some time that you ought to take a tonic, and by a lucky chance Wilfred has just invented one which he tells me is the finest thing he has ever done. It is called Buck-U-Uppo, and acts directly on the red corpuscles. It is not yet on the market, but I have managed to smuggle a sample bottle from Wilfred’s laboratory, and I want you to try it at once. I am sure it is just what you need.
+> Your affectionate aunt,
+> Angela Mulliner
+> P.S.—You take a tablespoonful before going to bed, and another just before breakfast.
+
+===Chinese===
+> **亲爱的奥古斯丁**（安杰拉·穆勒写）：
+> 我近来时常惦念你，而且怎么也忘不了：上次见到你时，你看上去十分孱弱，缺维生素缺得厉害。千万望你保重身体。
+> 我一直觉得你该服些补剂了，而碰上好运气，威尔弗雷德刚刚发明了一种，他告诉我，这是他平生最得意的杰作。药名叫Buck-U-Uppo（巴克-尤-阿波），直接作用于红血球。此药尚未上市，但我设法从威尔弗雷德的实验室里偷偷弄出了一瓶样品，我要你立刻试服。我确信，这正是你需要的。
+> 爱你的婶婶，
+> 安杰拉·穆勒
+> 又及——睡前服一汤匙，早饭前再服一汤匙。
+
+===Original===
+Augustine was not an unduly superstitious young man, but the coincidence of this tonic arriving so soon after Jane had told him that a tonic was what he needed affected him deeply. It seemed to him that this thing must have been meant. He shook the bottle, uncorked it, and, pouring out a liberal tablespoonful, shut his eyes and swallowed it.
+
+The medicine, he was glad to find, was not unpleasant to the taste. It had a slightly pungent flavour, rather like old boot-soles beaten up in sherry. Having taken the dose, he read for a while in a book of theological essays, and then went to bed.
+
+And as his feet slipped between the sheets, he was annoyed to find that Mrs. Wardle, his housekeeper, had once more forgotten his hot-water bottle.
+
+===Chinese===
+奥古斯丁并不是个过分迷信的年轻人，可是简刚说完他需要的就是补剂，补剂便应声而至，这份巧合深深打动了他。在他看来，此事必定自有天意。他摇了摇瓶子，拔掉软木塞，倒出满满一汤匙，闭上眼睛，一饮而尽。
+
+他欣慰地发现，这药的味道并不难受。它带一点微微的辛辣，颇像用雪利酒打发出来的旧鞋底。服完药，他读了一阵神学论文集，随后上床就寝。
+
+而当他把双脚滑进被窝时，懊恼地发现，他的女管家沃德尔太太（Mrs. Wardle）又忘了放他的热水袋。
+
+===Original===
+“Oh, dash!” said Augustine.
+
+He was thoroughly upset. He had told the woman over and over again that he suffered from cold feet and could not get to sleep unless the dogs were properly warmed up. He sprang out of bed and went to the head of the stairs.
+
+“Mrs. Wardle!” he cried.
+
+There was no reply.
+
+“Mrs. Wardle!” bellowed Augustine in a voice that rattled the windowpanes like a strong nor’-easter. Until tonight he had always been very much afraid of his housekeeper and had both walked and talked softly in her presence. But now he was conscious of a strange new fortitude. His head was singing a little, and he felt equal to a dozen Mrs. Wardles.
+
+===Chinese===
+「哦，搞什么呀！」奥古斯丁说。
+
+他心绪大乱。他跟这女人说过一遍又一遍：他两脚冰凉，脚丫子不焐热就没法入睡。他一跃下床，走到楼梯口。
+
+「沃德尔太太！」他喊道。
+
+没有回应。
+
+「沃德尔太太！」奥古斯丁大吼一声，震得窗玻璃咯咯作响，赛过一场强劲的东北大风。直到今晚，他一向对这位女管家怕得厉害，在她面前走路蹑手蹑脚，说话细声细气。可现在，他自觉有了一种陌生的新胆气。他脑袋微微嗡嗡作响，觉得对付一打沃德尔太太也绰绰有余。
+
+===Original===
+Shuffling footsteps made themselves heard.
+
+“Well, what is it now?” asked a querulous voice.
+
+Augustine snorted.
+
+“I’ll tell you what it is now,” he roared. “How many times have I told you always to put a hot-water bottle in my bed? You’ve forgotten it again, you old cloth-head!”
+
+Mrs. Wardle peered up, astounded and militant.
+
+“Mr. Mulliner, I am not accustomed—”
+
+“Shut up!” thundered Augustine. “What I want from you is less backchat and more hot-water bottles. Bring it up at once, or I leave tomorrow. Let me endeavour to get it into your concrete skull that you aren’t the only person letting rooms in this village. Any more lip and I walk straight round the corner, where I’ll be appreciated. Hot-water bottle ho! And look slippy about it.”
+
+“Yes, Mr. Mulliner. Certainly, Mr. Mulliner. In one moment, Mr. Mulliner.”
+
+“Action! Action!” boomed Augustine. “Show some speed. Put a little snap into it.”
+
+“Yes, yes, most decidedly, Mr. Mulliner,” replied the chastened voice from below.
+
+===Chinese===
+楼梯上传来趿拉趿拉的脚步声。
+
+「怎么，这又是要干什么？」一个含愠的声音问。
+
+奥古斯丁哼了一声。
+
+「我告诉你这是要干什么，」他吼道。「我跟你说过多少回，要一直在我被窝里放热水袋？你又忘了，你这个布脑袋的老糊涂！」
+
+沃德尔太太抬头张望，又惊又愤，摆出一副寸步不让的架势。
+
+「穆勒先生，我可不习惯——」
+
+「闭嘴！」奥古斯丁雷霆般喝道。「我要你少顶嘴，多放热水袋。马上送上来，不然我明天就走。让我尽力往你那混凝土脑壳里灌一样东西：村里出租房间的，可不是你独一份。再敢多一句嘴，我直接就拐过街角去住，那儿自有识货的人。热水袋，嗨！给我麻利点儿。」
+
+「是，穆勒先生。马上，穆勒先生。一会儿就到，穆勒先生。」
+
+「行动！行动！」奥古斯丁瓮声喝道。「拿出点速度。带点干脆劲儿。」
+
+「是，是，一定照办，穆勒先生。」楼下那个被整治得服服帖帖的声音答道。
+
+===Original===
+An hour later, as he was dropping off to sleep, a thought crept into Augustine’s mind. Had he not been a little brusque with Mrs. Wardle? Had there not been in his manner something a shade abrupt—almost rude? Yes, he decided regretfully, there had. He lit a candle and reached for the diary which lay on the table at his bedside.
+
+He made an entry.
+
+> The meek shall inherit the earth. Am I sufficiently meek? I wonder. This evening, when reproaching Mrs. Wardle, my worthy housekeeper, for omitting to place a hot-water bottle in my bed, I spoke quite crossly. The provocation was severe, but still I was surely to blame for allowing my passions to run riot. Mem: Must guard agst this.
+
+But when he woke next morning, different feelings prevailed. He took his ante-breakfast dose of Buck-U-Uppo: and looking at the entry in the diary, could scarcely believe that it was he who had written it. “Quite cross?” Of course he had been quite cross. Wouldn’t anybody be quite cross who was forever being persecuted by beetle-wits who forgot hot-water bottles?
+
+Erasing the words with one strong dash of a thick-leaded pencil, he scribbled in the margin a hasty “Mashed potatoes! Served the old idiot right!” and went down to breakfast.
+
+===Chinese===
+一小时后，他正朦朦胧胧睡去，一个念头爬进奥古斯丁的脑海。他方才对沃德尔太太，是不是有点太粗暴了？他的做派里是不是有几分生硬——近乎失礼了？是的，他遗憾地断定，确实有。他点起一支蜡烛，伸手去拿床边桌上放着的日记本。
+
+他写下一则日记。
+
+> 温柔的人必承受地土。我够不够温柔？未可知也。今晚，我因女管家沃德尔太太忘记在我被窝里放热水袋而申斥她时，说话相当凶。挑逗固然严重，但我任凭怒火撒野，理应受责的终究是我。备忘：务须防范此节。
+
+可是第二天早晨醒来，心境已截然不同。他服下早饭前的那一剂Buck-U-Uppo：再看日记里的那则记录，几乎不能相信出自他本人手笔。「相当凶」？他当然是相当凶了。谁要是日日夜夜被这种忘了放热水袋的甲虫脑子纠缠，能不相当凶吗？
+
+他用粗铅芯铅笔重重一横抹掉那些字，在页边潦草涂上一句「土豆泥！这老糊涂活该！」，便下楼吃早饭去了。
+
+===Original===
+He felt most amazingly fit. Undoubtedly, in asserting that this tonic of his acted forcefully upon the red corpuscles, his Uncle Wilfred had been right. Until that moment Augustine had never supposed that he had any red corpuscles; but now, as he sat waiting for Mrs. Wardle to bring him his fried egg, he could feel them dancing about all over him. They seemed to be forming rowdy parties and sliding down his spine. His eyes sparkled, and from sheer joy of living he sang a few bars from the hymn for those of riper years at sea.
+
+He was still singing when Mrs. Wardle entered with a dish.
+
+“What’s this?” demanded Augustine, eyeing it dangerously.
+
+“A nice fried egg, sir.”
+
+“And what, pray, do you mean by nice? It may be an amiable egg. It may be a civil, well-meaning egg. But if you think it is fit for human consumption, adjust that impression. Go back to your kitchen, woman; select another; and remember this time that you are a cook, not an incinerating machine. Between an egg that is fried and an egg that is cremated there is a wide and substantial difference. This difference, if you wish to retain me as a lodger in these far too expensive rooms, you will endeavour to appreciate.”
+
+===Chinese===
+他只觉浑身舒泰，状态好得惊人。毫无疑问，他叔叔威尔弗雷德宣称这药对红血球有强力作用，此言不虚。直到那一刻，奥古斯丁从来不曾想到自己身上还有红血球这么个东西；可现在，他坐着等沃德尔太太端煎蛋来的当儿，能觉出它们正在他浑身上下蹦蹦跳跳。它们似乎正结成一伙伙闹哄哄的团体，顺着他的脊椎往下滑。他两眼放光，出于对生活的纯粹喜悦，唱起了那首为海上高龄长者们祈福的赞美诗的几小节。
+
+沃德尔太太端着碟子进来时，他还在唱。
+
+「这是什么？」奥古斯丁问，目光凶险地打量着它。
+
+「一份好好的煎蛋，先生。」
+
+「那么请问，你说的『好好』是什么意思？它或许是一枚和气的蛋。或许是一枚知书达礼、心存善意的蛋。可你若认为它适合人类食用，请修正这一印象。回你的厨房去，婆娘；另挑一枚来；并且这一次要记住：你是个厨子，不是一台火化炉。煎的蛋与烧成灰的蛋之间，存在着一道宽阔而实质的分野。这道分野——倘若你希望我继续做这几间贵得离谱的房间的房客——你有必要努力领会。」
+
+===Original===
+The glowing sense of well-being with which Augustine had begun the day did not diminish with the passage of time. It seemed, indeed, to increase. So full of effervescing energy did the young man feel that, departing from his usual custom of spending the morning crouched over the fire, he picked up his hat, stuck it at a rakish angle on his head, and sallied out for a healthy tramp across the fields.
+
+It was while he was returning, flushed and rosy, that he observed a sight which is rare in the country districts of England—the spectacle of a bishop running. It is not often in a place like Lower Briskett-in-the-Midden that you see a bishop at all; and when you do he is either riding in a stately car or pacing at a dignified walk. This one was sprinting like a Derby winner, and Augustine paused to drink in the sight.
+
+The bishop was a large, burly bishop, built for endurance rather than speed; but he was making excellent going. He flashed past Augustine in a whirl of flying gaiters: and then, proving himself thereby no mere specialist but a versatile all-round athlete, suddenly dived for a tree and climbed rapidly into its branches. His motive, Augustine readily divined, was to elude a rough, hairy dog which was toiling in his wake. The dog reached the tree a moment after his quarry had climbed it, and stood there, barking.
+
+===Chinese===
+奥古斯丁这一天开局时的那股通体舒泰之感，并未随时间流逝而稍减。非但如此，似乎还愈发高涨。这位年轻人满腔沸腾的精力，索性一改往常蹲在炉火边消磨上午的老习惯，抓起帽子，歪出一个俏皮的角度扣在头上，出门往田野间作了一趟有益健康的徒步。
+
+正当他红光满面地往回走时，他目睹了英格兰乡间地区罕见的一幕——一位主教在奔跑的奇观。在米登的下布里斯基特这种地方，主教本来就难得一见；即便见到，他要么端坐在气派的车里，要么迈着庄严的方步徐行。这一位却正像德比赛马的冠军马一样飞奔，奥古斯丁不由驻足，饱览这一奇景。
+
+这位主教是位高大魁伟的主教，体格为耐力而非速度而生；但他跑得相当出色。他裹着一团飞舞的绑腿旋风，从奥古斯丁身边掠过：随即，以此证明自己不是单打一的专才，而是多才多艺的全能运动员，猛地朝一棵树扑去，迅速爬上了枝杈。他的动机，奥古斯丁一猜便中：躲避一条正在他身后苦苦追赶的粗毛狗。猎物上树片刻之后，狗也赶到了树下，站在那里狂吠。
+
+===Original===
+Augustine strolled up.
+
+“Having a little trouble with the dumb friend, bish?” he asked, genially.
+
+The bishop peered down from his eyrie.
+
+“Young man,” he said, “save me!”
+
+“Right most indubitably ho!” replied Augustine. “Leave it to me.”
+
+Until today he had always been terrified of dogs, but now he did not hesitate. Almost quicker than words can tell, he picked up a stone, discharged it at the animal, and whooped cheerily as it got home with a thud. The dog, knowing when he had had enough, removed himself at some forty-five m.p.h.; and the bishop, descending cautiously, clasped Augustine’s hand in his.
+
+“My preserver!” said the bishop.
+
+“Don’t give it another thought,” said Augustine, cheerily. “Always glad to do a pal a good turn. We clergymen must stick together.”
+
+“I thought he had me for a minute.”
+
+“Quite a nasty customer. Full of rude energy.”
+
+The bishop nodded.
+
+“His eye was not dim, nor his natural force abated. Deuteronomy 34:7,” he agreed. “I wonder if you can direct me to the vicarage? I fear I have come a little out of my way.”
+
+“I’ll take you there.”
+
+“Thank you. Perhaps it would be as well if you did not come in. I have a serious matter to discuss with old Pieface—I mean, with the Rev. Stanley Brandon.”
+
+“I have a serious matter to discuss with his daughter. I’ll just hang about the garden.”
+
+“You are a very excellent young man,” said the bishop, as they walked along. “You are a curate, eh?”
+
+“At present. But,” said Augustine, tapping his companion on the chest, “just watch my smoke. That’s all I ask you to do—just watch my smoke.”
+
+“I will. You should rise to great heights—to the very top of the tree.”
+
+“Like you did just now, eh? Ha, ha!”
+
+“Ha, ha!” said the bishop. “You young rogue!”
+
+He poked Augustine in the ribs.
+
+“Ha, ha, ha!” said Augustine.
+
+He slapped the bishop on the back.
+
+“But all joking aside,” said the bishop as they entered the vicarage grounds, “I really shall keep my eye on you and see that you receive the swift preferment which your talents and character deserve. I say to you, my dear young friend, speaking seriously and weighing my words, that the way you picked that dog off with that stone was the smoothest thing I ever saw. And I am a man who always tells the strict truth.”
+
+“Great is truth and mighty above all things. Esdras 4:41,” said Augustine.
+
+He turned away and strolled towards the laurel bushes, which were his customary meeting-place with Jane. The bishop went on to the front door and rang the bell.
+
+===Chinese===
+奥古斯丁踅了过去。
+
+「跟这位不会说话的小朋友有点小麻烦吧，老主教（bish）？」他和气地问。
+
+主教从他高枝上的鹰巢里往下瞧。
+
+「年轻人，」他说，「救救我！」
+
+「好——好嘞，千真万确，喂！」奥古斯丁答道。「包在我身上。」
+
+直到今天，他一向怕狗怕得要死，可此刻他毫不迟疑。快得言语几乎来不及描述，他捡起一块石头，朝那畜生掷去，石头噗的一声正中目标，他快活地欢呼一声。那狗深谙适可而止的道理，以大约每小时四十五英里的速度自行撤离；主教小心翼翼地爬下树来，双手把奥古斯丁的手攥在自己手里。
+
+「我的救命恩人！」主教说。
+
+「别放在心上，」奥古斯丁愉快地说。「能帮哥们儿一个忙，总是乐意的。我们神职人员必须抱成团。」
+
+「有一阵子我以为他可逮住我了。」
+
+「相当难缠的主儿。一身没教养的蛮劲。」
+
+主教点了点头。
+
+「他的眼目没有昏花，精神没有衰败。《申命记》34:7。」他附和道。「不知道你能否给我指个路，去牧师住宅怎么走？恐怕我走岔了一点。」
+
+「我带您去。」
+
+「谢谢。也许你不进来为好。我有一件正经事要和老馅饼脸（Pieface）商量——我是说，和斯坦利·布兰登牧师。」
+
+「我有一件正经事要和他的女儿商量。我就在花园里溜达溜达。」
+
+「你是个非常出色的年轻人，」两人一路走时，主教说道。「你是个副牧师，嗯？」
+
+「眼下是。不过，」奥古斯丁说着，在同伴胸口拍了拍，「只管瞧我的好戏。我对你别无所求——只管瞧我的好戏。」
+
+「我会的。你日后必升至高位——直上那树的最顶梢。」
+
+「就像您方才那样，嗯？哈哈！」
+
+「哈哈！」主教说。「你这小坏蛋！」
+
+他戳了戳奥古斯丁的肋骨。
+
+「哈哈哈！」奥古斯丁说。
+
+他拍了拍主教的后背。
+
+「不过玩笑归玩笑，」走进牧师住宅的场地时，主教说，「我真的会留心着你，确保你得到你的才干与人品应得的飞速晋升。我告诉你，我亲爱的年轻朋友，我这是字斟句酌的严肃话：你用那块石头把那条狗打退的手法，是我平生所见最干净利落的一桩。而我这个人，向来只讲严格的实话。」
+
+「真理至大，力冠万物。《以斯拉续篇》（Esdras）4:41。」奥古斯丁说。
+
+他转身走开，朝月桂树丛踱去——那是他与简惯常会面的地方。主教则继续走向正门，按响了门铃。
+
+---
+
+===Original===
+Although they had made no definite appointment, Augustine was surprised when the minutes passed and no Jane appeared. He did not know that she had been told off by her father to entertain the bishop’s wife that morning, and show her the sights of Lower Briskett-in-the-Midden. He waited some quarter of an hour with growing impatience, and was about to leave when suddenly from the house there came to his ears the sound of voices raised angrily.
+
+He stopped. The voices appeared to proceed from a room on the ground floor facing the garden.
+
+Running lightly over the turf, Augustine paused outside the window and listened. The window was open at the bottom, and he could hear quite distinctly.
+
+The vicar was speaking in a voice that vibrated through the room.
+
+“Is that so?” said the vicar.
+
+“Yes, it is!” said the bishop.
+
+“Ha, ha!”
+
+“Ha, ha! to you, and see how you like it!” rejoined the bishop with spirit.
+
+Augustine drew a step closer. It was plain that Jane’s fears had been justified and that there was serious trouble afoot between these two old schoolfellows. He peeped in. The vicar, his hands behind his coattails, was striding up and down the carpet, while the bishop, his back to the fireplace, glared defiance at him from the hearthrug.
+
+===Chinese===
+两人虽未约定确切的时刻，但时间一分一秒过去仍不见简露面，奥古斯丁不由诧异。他并不知道，那天早晨她被父亲派了差，去招待主教夫人，带她游览米登的下布里斯基特的名胜。他等了一刻钟光景，越来越不耐烦，正要离开，忽然从宅子里传到他耳中一阵怒气冲冲的话音。
+
+他停住了。话音似乎出自底楼一间朝花园的屋子。
+
+奥古斯丁轻快地掠过草地，在那扇窗子外停下脚步，侧耳倾听。窗子下半扇开着，他听得一清二楚。
+
+教区牧师正以一个震彻满屋的嗓音说着话。
+
+「是吗？」教区牧师说。
+
+「是的，正是！」主教说。
+
+「哈，哈！」
+
+「哈，哈！回敬给你，看你受不受得住！」主教抖擞精神地回敬道。
+
+奥古斯丁又凑近一步。显然，简的担忧应验了，这两位老同学之间正酝酿着大大的风波。他朝里窥望。教区牧师双手拢在燕尾后，在地毯上来回大步踱着；主教则背对壁炉，站在炉前地毯上向他怒目而视。
+
+===Original===
+“Who ever told you you were an authority on chasubles?” demanded the vicar.
+
+“That’s all right who told me,” rejoined the bishop.
+
+“I don’t believe you know what a chasuble is.”
+
+“Is that so?”
+
+“Well, what is it, then?”
+
+“It’s a circular cloak hanging from the shoulders, elaborately embroidered with a pattern and with orphreys. And you can argue as much as you like, young Pieface, but you can’t get away from the fact that there are too many orphreys on yours. And what I’m telling you is that you’ve jolly well got to switch off a few of these orphreys or you’ll get it in the neck.”
+
+The vicar’s eyes glittered furiously.
+
+“Is that so?” he said. “Well, I just won’t, so there! And it’s like your cheek coming here and trying to high-hat me. You seem to have forgotten that I knew you when you were an inky-faced kid at school, and that, if I liked, I could tell the world one or two things about you which would probably amuse it.”
+
+“My past is an open book.”
+
+“Is it?” The vicar laughed malevolently. “Who put the white mouse in the French master’s desk?”
+
+The bishop started.
+
+“Who put jam in the dormitory prefect’s bed?” he retorted.
+
+“Who couldn’t keep his collar clean?”
+
+“Who used to wear a dickey?” The bishop’s wonderful organ-like voice, whose softest whisper could be heard throughout a vast cathedral, rang out in tone of thunder. “Who was sick at the house supper?”
+
+The vicar quivered from head to foot. His rubicund face turned a deeper crimson.
+
+“You know jolly well,” he said, in shaking accents, “that there was something wrong with the turkey. Might have upset anyone.”
+
+“The only thing wrong with the turkey was that you ate too much of it. If you had paid as much attention to developing your soul as you did to developing your tummy, you might by now,” said the bishop, “have risen to my own eminence.”
+
+“Oh, might I?”
+
+“No, perhaps I am wrong. You never had the brain.”
+
+The vicar uttered another discordant laugh.
+
+“Brain is good! We know all about your eminence, as you call it, and how you rose to that eminence.”
+
+“What do you mean?”
+
+“You are a bishop. How you became one we will not inquire.”
+
+“What do you mean?”
+
+“What I say. We will not inquire.”
+
+“Why don’t you inquire?”
+
+“Because,” said the vicar, “it is better not!”
+
+===Chinese===
+「到底是谁封你当了祭披权威？」教区牧师质问。
+
+「谁封的无关紧要。」主教回敬。
+
+「我不信你知道祭披是什么东西。」
+
+「是吗？」
+
+「好啊，那它是什么？」
+
+「是一件从双肩垂下的圆形罩袍，上面以花纹精心刺绣，并缀有锦带。你爱怎么争都随你，小馅饼脸，可你逃不开这个事实：你的祭披上锦带太多了。我要告诉你的是：你非得痛痛快快撤掉几条锦带不可，不然有你好看的。」
+
+教区牧师的眼睛狂怒地放光。
+
+「是吗？」他说。「好啊，我偏不，就这么着！亏你好意思跑到这儿来对我摆高架子。你似乎忘了，你在学校还是个满脸墨水渍的小鬼时我就认识你，而且只要我乐意，我可以向全世界讲出一两件你的事，多半还能逗全世界一乐。」
+
+「我的过去是一本摊开的书。」
+
+「是吗？」教区牧师恶毒地笑了。「是谁把白老鼠放进法语教员的书桌里的？」
+
+主教猛然一惊。
+
+「是谁往宿舍舍长的床上抹果酱的？」他反唇相讥。
+
+「是谁当年老保不住领子干净？」
+
+「是谁从前老戴假胸衬？」主教那副风琴般的美妙嗓音——连他最轻的耳语都能传遍整座大教堂——以雷霆之调轰然鸣响。「是谁在宿舍晚餐上吐了？」
+
+教区牧师从头到脚直打哆嗦。他那张红润的脸涨成了更深的猪肝色。
+
+「你心里一清二楚，」他声音发颤地说，「那只火鸡有问题。谁吃了都得闹肚子。」
+
+「那只火鸡唯一的问题，就是你吃得太多。你要是把发展肚子的那股劲头匀一半去发展灵魂，」主教说，「如今说不定已经升到我这份高位了。」
+
+「哦，是吗？」
+
+「不，也许我说错了。你压根儿就没那个脑子。」
+
+教区牧师又发出一声刺耳的怪笑。
+
+「『脑子』，亏你说得出口！你那个所谓的高位，我们知根知底，也知道你是怎么爬上那个高位的。」
+
+「你什么意思？」
+
+「你是个主教。你怎么当上的，我们不去查究。」
+
+「你什么意思？」
+
+「我说的意思。我们不去查究。」
+
+「那你们怎么不查究？」
+
+「因为，」教区牧师说，「不查究为妙！」
+
+===Original===
+The bishop’s self-control left him. His face contorted with fury, he took a step forward. And simultaneously Augustine sprang lightly into the room.
+
+“Now, now, now!” said Augustine. “Now, now, now, now, now!”
+
+The two men stood transfixed. They stared at the intruder dumbly.
+
+“Come, come!” said Augustine.
+
+The vicar was the first to recover. He glowered at Augustine.
+
+“What do you mean by jumping through my window?” he thundered. “Are you a curate or a harlequin?”
+
+Augustine met his gaze with an unfaltering eye.
+
+“I am a curate,” he replied, with a dignity that well became him. “And, as a curate, I cannot stand by and see two superiors of the cloth, who are moreover old schoolfellows, forgetting themselves. It isn’t right. Absolutely not right, my old superiors of the cloth.”
+
+The vicar bit his lip. The bishop bowed his head.
+
+“Listen,” proceeded Augustine, placing a hand on the shoulder of each. “I hate to see you two dear good chaps quarrelling like this.”
+
+“He started it,” said the vicar, sullenly.
+
+“Never mind who started it.” Augustine silenced the bishop with a curt gesture as he made to speak. “Be sensible, my dear fellows. Respect the decencies of debate. Exercise a little good-humoured give-and-take. You say,” he went on, turning to the bishop, “that our good friend here has too many orphreys on his chasuble?”
+
+“I do. And I stick to it.”
+
+“Yes, yes, yes. But what,” said Augustine, soothingly, “are a few orphreys between friends? Reflect! You and our worthy vicar here were at school together. You are bound by the sacred ties of the old Alma Mater. With him you sported on the green. With him you shared a crib and threw inked darts in the hour supposed to be devoted to the study of French. Do these things mean nothing to you? Do these memories touch no chord?” He turned appealingly from one to the other. “Vicar! Bish!”
+
+The vicar had moved away and was wiping his eyes. The bishop fumbled for a pocket-handkerchief. There was a silence.
+
+“Sorry, Pieface,” said the bishop, in a choking voice.
+
+“Shouldn’t have spoken as I did, Boko,” mumbled the vicar.
+
+“If you want to know what I think,” said the bishop, “you are right in attributing your indisposition at the house supper to something wrong with the turkey. I recollect saying at the time that the bird should never have been served in such a condition.”
+
+“And when you put that white mouse in the French master’s desk,” said the vicar, “you performed one of the noblest services to humanity of which there is any record. They ought to have made you a bishop on the spot.”
+
+“Pieface!”
+
+“Boko!”
+
+The two men clasped hands.
+
+“Splendid!” said Augustine. “Everything hotsy-totsy now?”
+
+“Quite, quite,” said the vicar.
+
+“As far as I am concerned, completely hotsy-totsy,” said the bishop. He turned to his old friend solicitously. “You will continue to wear all the orphreys you want—will you not, Pieface?”
+
+“No, no. I see now that I was wrong. From now on, Boko, I abandon orphreys altogether.”
+
+“But, Pieface—”
+
+“It’s all right,” the vicar assured him. “I can take them or leave them alone.”
+
+===Chinese===
+主教的自制力终于荡然无存。他面孔因狂怒而扭曲，向前跨出一步。而就在同一瞬间，奥古斯丁轻捷地跃进了房间。
+
+「好了，好了，好了！」奥古斯丁说。「好了，好了，好了，好了，好了！」
+
+两个男人僵在原地，哑然瞪着这位闯入者。
+
+「嗳，嗳！」奥古斯丁说。
+
+教区牧师第一个回过神来。他恶狠狠地瞪着奥古斯丁。
+
+「你从我的窗户里跳进来，算什么意思？」他雷霆大怒。「你到底是副牧师还是丑角？」
+
+奥古斯丁目光毫不畏缩地迎着他。
+
+「我是副牧师，」他答道，带着一副与他甚为相称的威仪。「而身为副牧师，我不能袖手旁观，眼看着两位教界的上司——况且还是老同学——忘乎所以。这不像话。绝对不像话，我教界的老上司们。」
+
+教区牧师咬住了嘴唇。主教垂下了头。
+
+「听着，」奥古斯丁继续说，一只手各按上一人的肩膀。「我不忍心看你们两位亲爱的好好先生这样吵架。」
+
+「是他先起的头。」教区牧师悻悻地说。
+
+「谁先起的头不要紧。」主教正要开口，奥古斯丁一个简截的手势把他噤住了。「理智些，亲爱的伙计们。要尊重辩论的体统。来一点儿心平气和的互谅互让。你方才说，」他转向主教，继续道，「我们这位好朋友的祭披上锦带太多了？」
+
+「我说了。而且我坚持。」
+
+「是，是，是。可是，」奥古斯丁劝解道，「朋友之间，几条锦带算得了什么？想一想！你和我们这位可敬的教区牧师从前同窗共读。你们被母校神圣的纽带联结着。你曾与他在草坪上嬉戏。你曾与他同挤一张小床、在本该研习法语的时辰里互掷蘸墨的纸镖。这些事对你就毫无意义吗？这些回忆就拨不动你一根心弦吗？」他恳切地从这一个看到那一个。「教区牧师！老主教！」
+
+教区牧师已走到一旁，正在拭眼睛。主教摸索着找手帕。一片沉默。
+
+「对不住，馅饼脸。」主教声音哽咽地说。
+
+「我不该那么说话的，博科。」教区牧师咕哝道。
+
+「你要是想知道我的看法，」主教说，「你把宿舍晚餐上的不适归咎于火鸡有问题，归咎得对。我记得当时就说过，那只禽鸟根本不该以那种状态端上桌。」
+
+「而你把白老鼠放进法语教员书桌里的时候，」教区牧师说，「你完成了一桩有史可考的人类最崇高的功业之一。他们本该当场就封你当主教。」
+
+「馅饼脸！」
+
+「博科！」
+
+两人紧紧握住了手。
+
+「太好了！」奥古斯丁说。「现在一切都圆圆满满了吧？」
+
+「圆满，圆满。」教区牧师说。
+
+「就我这方面而言，彻底圆满。」主教说。他关切地转向老友。「你想缀多少锦带，只管继续缀——好不好，馅饼脸？」
+
+「不，不。我现在明白是我错了。从今往后，博科，我彻底戒掉锦带。」
+
+「可是，馅饼脸——」
+
+「没关系的，」教区牧师向他保证。「有没有它们，我都过得去。」
+
+===Original===
+“Splendid fellow!” The bishop coughed to hide his emotion, and there was another silence. “I think, perhaps,” he went on, after a pause, “I should be leaving you now, my dear chap, and going in search of my wife. She is with your daughter, I believe, somewhere in the village.”
+
+“They are coming up the drive now.”
+
+“Ah, yes, I see them. A charming girl, your daughter.”
+
+Augustine clapped him on the shoulder.
+
+“Bish,” he exclaimed, “you said a mouthful. She is the dearest, sweetest girl in the whole world. And I should be glad, vicar, if you would give your consent to our immediate union. I love Jane with a good man’s fervour, and I am happy to inform you that my sentiments are returned. Assure us, therefore, of your approval, and I will go at once and have the banns put up.”
+
+===Chinese===
+「好极了的人！」主教咳嗽一声以掩饰激动，接着又是一阵沉默。「我想，也许，」停顿片刻后他接着说，「我此刻该向你告辞了，亲爱的伙计，去找我的太太。她正和令嫒在一起吧，就在村里什么地方。」
+
+「她们这就从车道那边走过来了。」
+
+「啊，是的，我看见了。令嫒真是个可人的姑娘。」
+
+奥古斯丁在他肩上拍了一下。
+
+「老主教，」他朗声道，「您这话可说到家了。她是全世界最亲爱、最甜美的姑娘。还有，教区牧师，倘若您肯首肯我们即刻成婚，我将不胜欣慰。我以一个好人的炽热真情爱着简，并且欣然奉告：我的情意得到了回应。因此，请赐予我们您的赞许，我这就去把结婚预告张挂出来。」
+
+===Original===
+The vicar leaped as though he had been stung. Like so many vicars, he had a poor opinion of curates, and he had always regarded Augustine as rather below than above the general norm or level of the despised class.
+
+“What!” he cried.
+
+“A most excellent idea,” said the bishop, beaming. “A very happy notion, I call it.”
+
+“My daughter!” The vicar seemed dazed. “My daughter marry a curate!”
+
+“You were a curate once yourself, Pieface.”
+
+“Yes, but not a curate like that.”
+
+“No!” said the bishop. “You were not. Nor was I. Better for us both had we been. This young man, I would have you know, is the most outstandingly excellent young man I have ever encountered. Are you aware that scarcely an hour ago he saved me with the most consummate address from a large shaggy dog with black spots and a kink in his tail? I was sorely pressed, Pieface, when this young man came up and, with a readiness of resource and an accuracy of aim which it would be impossible to overpraise, got that dog in the short ribs with a rock and sent him flying.”
+
+===Chinese===
+教区牧师像被蜇了似的跳了起来。他和许许多多教区牧师一样，素来不大看得起副牧师，而且一向把奥古斯丁看作低于、而非高于这个受轻视阶层的普遍水准。
+
+「什么！」他喊道。
+
+「一个再好不过的主意，」主教喜形于色地说。「依我看，这是个非常可喜的想法。」
+
+「我的女儿！」教区牧师像是懵了。「我的女儿嫁给一个副牧师！」
+
+「你自己从前也当过副牧师，馅饼脸。」
+
+「当过是当过，可不是那样的副牧师。」
+
+「可不是！」主教说。「你确实不是。我也不是。可惜我们俩若是那样的，倒好了。我愿你知晓，这位年轻人是我平生所遇最出类拔萃的一位青年。你可知道，就在不到一个钟头之前，他以最炉火纯青的手腕，把我从一条黑斑点、尾巴打弯的大粗毛狗爪下救了出来？我当时岌岌可危，馅饼脸，这位年轻人赶到跟前，以无法褒扬过甚的机变与准头，一块石头正中那狗的软肋，把它打得落荒而逃。」
+
+===Original===
+The vicar seemed to be struggling with some powerful emotion. His eyes had widened.
+
+“A dog with black spots?”
+
+“Very black spots. But no blacker, I fear, than the heart they hid.”
+
+“And he really plugged him in the short ribs?”
+
+“As far as I could see, squarely in the short ribs.”
+
+The vicar held out his hand.
+
+“Mulliner,” he said, “I was not aware of this. In the light of the facts which have just been drawn to my attention, I have no hesitation in saying that my objections are removed. I have had it in for that dog since the second Sunday before Septuagesima, when he pinned me by the ankle as I paced beside the river composing a sermon on Certain Alarming Manifestations of the So-called Modern Spirit. Take Jane. I give my consent freely. And may she be as happy as any girl with such a husband ought to be.”
+
+===Chinese===
+教区牧师似乎正与某种强烈的情感搏斗。他的眼睛瞪大了。
+
+「一条有黑斑点的狗？」
+
+「非常黑的斑点。不过我怕，再黑也黑不过它们遮着的那颗心。」
+
+「他真的一石头砸中了它的软肋？」
+
+「据我所见，不偏不倚正中软肋。」
+
+教区牧师伸出了手。
+
+「穆勒，」他说，「这些我此前一无所知。鉴于方才引起我注意的这些事实，我可以毫不犹豫地说，我的异议尽数撤销。自七旬主日（Septuagesima）前第二个星期天起，我就跟那条狗记下了仇：那天我正沿着河边踱步，构思一篇题为《论所谓现代精神的若干骇人征象》的布道词，它一口钳住了我的脚踝。娶简去吧。我毫无保留地应允。愿她的幸福，不输给任何一位嫁得如此夫婿的姑娘所应得的幸福。」
+
+===Original===
+A few more affecting words were exchanged, and then the bishop and Augustine left the house. The bishop was silent and thoughtful.
+
+“I owe you a great deal, Mulliner,” he said at length.
+
+“Oh, I don’t know,” said Augustine. “Would you say that?”
+
+“A very great deal. You saved me from a terrible disaster. Had you not leaped through that window at that precise juncture and intervened, I really believe I should have pasted my dear old friend Brandon in the eye. I was sorely exasperated.”
+
+“Our good vicar can be trying at times,” agreed Augustine.
+
+“My fist was already clenched, and I was just hauling off for the swing when you checked me. What the result would have been, had you not exhibited a tact and discretion beyond your years, I do not like to think. I might have been unfrocked.” He shivered at the thought, though the weather was mild. “I could never have shown my face at the Athenaeum again. But, tut, tut!” went on the bishop, patting Augustine on the shoulder, “let us not dwell on what might have been. Speak to me of yourself. The vicar’s charming daughter—you really love her?”
+
+===Chinese===
+又互诉了几句动情的话，然后主教和奥古斯丁离开了宅子。主教沉默着，若有所思。
+
+「我欠你良多，穆勒。」他终于开口。
+
+「哦，那倒未必，」奥古斯丁说。「您真会这么说？」
+
+「良多良多。你使我免于一场可怕的灾祸。倘若不是你在那千钧一发之际跃窗而入、出面干预，我真的相信，我多半会给我亲爱的老朋友布兰登的眼上来一拳。我当时实在忍无可忍了。」
+
+「我们这位好教区牧师，有时确实叫人不好受。」奥古斯丁附和道。
+
+「我的拳头都已攥紧，正抡开膀子要挥出去，恰在那时你拦住了我。倘若不是你展现出一份远超你年龄的机变与分寸，后果会怎样，我不敢想。我说不定会被褫夺圣职。」想到这一层，他打了个寒战，虽说天气和煦。「那我就再也没脸在雅典娜俱乐部（the Athenaeum）露面了。不过，啧啧！」主教接着说，在奥古斯丁肩上拍了拍，「咱们别再想那些假如了。跟我讲讲你自己吧。教区牧师那位迷人的女儿——你真爱她？」
+
+===Original===
+“I do, indeed.”
+
+The bishop’s face had grown grave.
+
+“Think well, Mulliner,” he said. “Marriage is a serious affair. Do not plunge into it without due reflection. I myself am a husband, and, though singularly blessed in the possession of a devoted helpmeet, cannot but feel sometimes that a man is better off as a bachelor. Women, Mulliner, are odd.”
+
+“True,” said Augustine.
+
+“My own dear wife is the best of women. And, as I never weary of saying, a good woman is a wondrous creature, cleaving to the right and the good under all change; lovely in youthful comeliness, lovely all her life in comeliness of heart. And yet—”
+
+“And yet?” said Augustine.
+
+The bishop mused for a moment. He wriggled a little with an expression of pain, and scratched himself between the shoulder-blades.
+
+“Well, I’ll tell you,” said the bishop. “It is a warm and pleasant day today, is it not?”
+
+“Exceptionally clement,” said Augustine.
+
+===Chinese===
+「我真爱她。」
+
+主教的神色变得凝重起来。
+
+「你要三思，穆勒，」他说。「婚姻是件严肃的事。不可未经深思熟虑便一头栽进去。我自己就是个有妇之夫，而且虽蒙上天特别眷顾，得了一位忠心耿耿的贤内助，却仍不免有时觉得，男人做单身汉反倒更好过些。女人呐，穆勒，是种奇怪的东西。」
+
+「不错。」奥古斯丁说。
+
+「我自己亲爱的太太是女人中最好的。而且，正如我说得从不厌倦的那样，好女人是一种奇妙的造物，历经万般变迁仍坚守正道与善；青春韶颜固然可爱，一生一世更以心地之美而可爱。然而——」
+
+「然而？」奥古斯丁说。
+
+主教沉吟了片刻。他脸上带着痛苦的表情，微微扭动身子，在两块肩胛骨之间搔了搔。
+
+「好吧，我告诉你，」主教说。「今天是个温暖宜人的日子，对不对？」
+
+「暖和得非同寻常。」奥古斯丁说。
+
+===Original===
+“A fair, sunny day, made gracious by a temperate westerly breeze. And yet, Mulliner, if you will credit my statement, my wife insisted on my putting on my thick winter woollies this morning. Truly,” sighed the bishop, “as a jewel of gold in a swine’s snout, so is a fair woman which is without discretion. Proverbs 11:21.”
+
+“Twenty-two,” corrected Augustine.
+
+“I should have said twenty-two. They are made of thick flannel, and I have an exceptionally sensitive skin. Oblige me, my dear fellow, by rubbing me in the small of the back with the ferrule of your stick. I think it will ease the irritation.”
+
+===Chinese===
+「一个晴朗明媚的日子，一阵温和的西风更添其可亲。然而，穆勒，你若肯信我这话——今天早晨，我太太偏偏非要我穿上厚厚的冬季绒线内衣不可。诚哉，」主教叹道，「妇女美貌而无见识，如同金环带在猪鼻上。《箴言》11:21。」
+
+「22节。」奥古斯丁纠正道。
+
+「我本该说22节的。那内衣是厚法兰绒做的，而我的皮肤又异常敏感。劳驾，亲爱的伙计，用你手杖的杖箍替我蹭一蹭后腰。我想这能解一解痒。」
+
+===Original===
+“But, my poor dear old bish,” said Augustine, sympathetically, “this must not be.”
+
+The bishop shook his head ruefully.
+
+“You would not speak so hardily, Mulliner, if you knew my wife. There is no appeal from her decrees.”
+
+“Nonsense,” cried Augustine, cheerily. He looked through the trees to where the lady bishopess, escorted by Jane, was examining a lobelia through her lorgnette with just the right blend of cordiality and condescension. “I’ll fix that for you in a second.”
+
+The bishop clutched at his arm.
+
+“My boy! What are you going to do?”
+
+“I’m just going to have a word with your wife and put the matter up to her as a reasonable woman. Thick winter woollies on a day like this! Absurd!” said Augustine. “Preposterous! I never heard such rot.”
+
+===Chinese===
+「可是，我可怜的亲爱的老主教，」奥古斯丁同情地说，「这可万万使不得。」
+
+主教懊丧地摇了摇头。
+
+「你要是认识我太太，就不会说得这么胆大了，穆勒。她的裁定从无上诉一说。」
+
+「胡说，」奥古斯丁欢快地喊道。他透过树丛望去，主教夫人正由简陪伴着，用长柄眼镜端详一株半边莲，那份热络与居高临下兼施的火候拿捏得恰到好处。「这事我一眨眼就给您办好。」
+
+主教一把抓住他的胳膊。
+
+「孩子！你要干什么去？」
+
+「我就是去跟您太太说句话，以一个讲理的女性的身份，同她把这件事摆一摆。这样的天儿还穿厚冬季绒线衣！荒唐！」奥古斯丁说。「岂有此理！我从没听过这种混账话。」
+
+===Original===
+The bishop gazed after him with a laden heart. Already he had come to love this young man like a son: and to see him charging so light-heartedly into the very jaws of destruction afflicted him with a deep and poignant sadness. He knew what his wife was like when even the highest in the land attempted to thwart her; and this brave lad was but a curate. In another moment she would be looking at him through her lorgnette: and England was littered with the shrivelled remains of curates at whom the lady bishopess had looked through her lorgnette. He had seen them wilt like salted slugs at the episcopal breakfast-table.
+
+He held his breath. Augustine had reached the lady bishopess, and the lady bishopess was even now raising her lorgnette.
+
+The bishop shut his eyes and turned away. And then—years afterwards, it seemed to him—a cheery voice hailed him: and, turning, he perceived Augustine bounding back through the trees.
+
+“It’s all right, bish,” said Augustine.
+
+“All—all right?” faltered the bishop.
+
+“Yes. She says you can go and change into the thin cashmere.”
+
+The bishop reeled.
+
+“But—but—but what did you say to her? What arguments did you employ?”
+
+“Oh, I just pointed out what a warm day it was and jollied her along a bit—”
+
+“Jollied her along a bit!”
+
+“And she agreed in the most friendly and cordial manner. She has asked me to call at the Palace one of these days.”
+
+===Chinese===
+主教怀着一颗沉重的心，目送他离去。他已把这位年轻人爱得如同己出：眼看他这样轻飘飘地冲进毁灭的虎口，只觉一阵深切而锥心的悲哀。他深知，即便是全国最有头脸的人物想违逆他太太，会落得什么下场；而这位勇敢的小伙子不过是个副牧师。再过一刻，她就要举起长柄眼镜打量他了：英格兰的国土上，到处散落着曾被主教夫人用长柄眼镜打量过的副牧师们干瘪的残骸。他亲眼见过他们在主教的早餐桌上，像撒了盐的蛞蝓一般蔫萎下去。
+
+他屏住了呼吸。奥古斯丁已走到主教夫人跟前，而主教夫人此刻正举起长柄眼镜。
+
+主教闭上眼睛，转过身去。随后——在他感觉中恍如隔了多年——一个欢快的声音向他招呼：一回头，他看见奥古斯丁正从树丛间连蹦带跳地跑回来。
+
+「没事了，老主教。」奥古斯丁说。
+
+「没——没事了？」主教结结巴巴地问。
+
+「没了。她说您可以回去换那身薄开司米了。」
+
+主教身子一个趔趄。
+
+「可——可——可是你跟她说了什么？你用了什么论证？」
+
+「哦，我只是指出了今天天气有多热，又顺着她奉承了几句——」
+
+「顺着她奉承了几句！」
+
+「然后她就以最友好、最热忱的方式同意了。她还请我这两天到主教府去坐坐呢。」
+
+===Original===
+The bishop seized Augustine’s hand.
+
+“My boy,” he said in a broken voice, “you shall do more than call at the Palace. You shall come and live at the Palace. Become my secretary, Mulliner, and name your own salary. If you intend to marry, you will require an increased stipend. Become my secretary, boy, and never leave my side. I have needed somebody like you for years.”
+
+===Chinese===
+主教一把攥住奥古斯丁的手。
+
+「我的孩子，」他哽咽着说，「你要做的可不止是到主教府做客。你要来住进主教府。来做我的秘书吧，穆勒，薪俸你自己开。你既然打算成婚，就需要一份加增的俸禄。来做我的秘书，孩子，永远别离开我身边。像你这样的人，我已寻觅多年。」
+
+---
+
+===Original===
+It was late in the afternoon when Augustine returned to his rooms, for he had been invited to lunch at the vicarage and had been the life and soul of the cheery little party.
+
+“A letter for you, sir,” said Mrs. Wardle, obsequiously.
+
+Augustine took the letter.
+
+“I am sorry to say I shall be leaving you shortly, Mrs. Wardle.”
+
+“Oh, sir! If there’s anything I can do—”
+
+“Oh, it’s not that. The fact is, the bishop has made me his secretary, and I shall have to shift my toothbrush and spats to the Palace, you see.”
+
+“Well, fancy that, sir! Why, you’ll be a bishop yourself one of these days.”
+
+“Possibly,” said Augustine. “Possibly. And now let me read this.”
+
+He opened the letter. A thoughtful frown appeared on his face as he read.
+
+===Chinese===
+奥古斯丁回到住处时已是下午很晚，因为他受邀在牧师住宅用了午餐，而且是那场欢乐小聚会里的灵魂人物。
+
+「有您一封信，先生。」沃德尔太太毕恭毕敬地说。
+
+奥古斯丁接过信。
+
+「很遗憾，我不久就要离开您了，沃德尔太太。」
+
+「哎呀，先生！要是有什么我能效劳的——」
+
+「哦，不是那么回事。实情是，主教已任命我做他的秘书，您瞧，我得把牙刷和鞋罩搬到主教府去了。」
+
+「哎哟，了不得，先生！这么说着说着，不定哪天您自己就当上主教了呢。」
+
+「也许吧，」奥古斯丁说。「也许。现在让我看看这封信。」
+
+他拆开信。读着读着，一道思索的皱纹在他脸上现了出来。
+
+===Original===
+> My dear Augustine,
+> I am writing in some haste to tell you that the impulsiveness of your aunt has led to a rather serious mistake.
+> She tells me that she dispatched to you yesterday by parcels post a sample bottle of my new Buck-U-Uppo, which she obtained without my knowledge from my laboratory. Had she mentioned what she was intending to do, I could have prevented a very unfortunate occurrence.
+> Mulliner’s Buck-U-Uppo is of two grades or qualities—the A and the B. The A is a mild, but strengthening, tonic designed for human invalids. The B, on the other hand, is purely for circulation in the animal kingdom, and was invented to fill a long-felt want throughout our Indian possessions.
+> As you are doubtless aware, the favourite pastime of the Indian Maharajahs is the hunting of the tiger of the jungle from the backs of elephants; and it has happened frequently in the past that hunts have been spoiled by the failure of the elephant to see eye to eye with its owner in the matter of what constitutes sport.
+> Too often elephants, on sighting the tiger, have turned and galloped home: and it was to correct this tendency on their part that I invented Mulliner’s Buck-U-Uppo “B.” One teaspoonful of the Buck-U-Uppo “B” administered in its morning bran-mash will cause the most timid elephant to trumpet loudly and charge the fiercest tiger without a qualm.
+> Abstain, therefore, from taking any of the contents of the bottle you now possess,
+> And believe me, 
+
+ Your affectionate uncle,
+> Wilfred Mulliner
+
+===Chinese===
+> 亲爱的奥古斯丁：
+> 我匆匆函告你：你婶婶的行事冲动，已导致一个相当严重的错误。
+> 她告诉我，她昨天以邮政包裹给你寄了一瓶我的新药Buck-U-Uppo的样品，那是不为我所知、从我的实验室里取走的。她若事先说明过她的打算，我本可防止这桩非常不幸的事件。
+> 穆勒的Buck-U-Uppo分两个等级，或曰两种成色——A等与B等。A等是一种药性温和、却有强壮之效的补剂，专为人类病家设计。B等则纯属兽类流通之用，其发明是为了满足我们印度属地上的一项由来已久的需求。
+> 你想必知道，印度土邦王公们最心爱的消遣，便是骑在大象背上猎取丛林之虎；而往昔屡见不鲜的是，猎兴常因大象与主人就何谓猎趣一事意见相左而败坏。
+> 太多的场合里，大象一见老虎，便掉头一路狂奔回家：正是为矫正它们这一倾向，我发明了穆勒Buck-U-Uppo「B」等。晨间的麸皮糊里掺上一茶匙Buck-U-Uppo「B」等，最怯懦的大象也会放声高鸣，毫不心虚地直冲最凶猛的老虎而去。
+> 因此，切勿服用你现持瓶中的任何内容物，
+> 并请相信我，
+
+ 你亲爱的叔父，
+> 威尔弗雷德·穆勒
+
+===Original===
+Augustine remained for some time in deep thought after perusing this communication. Then, rising, he whistled a few bars of the psalm appointed for the twenty-sixth of June and left the room.
+
+Half an hour later a telegraphic message was speeding over the wires.
+
+It ran as follows:
+
+> Letter received. Send immediately, C.O.D., three cases of the “B.” “Blessed shall be thy basket and thy store.” Deuteronomy 28:5.
+> Augustine
+
+===Chinese===
+奥古斯丁细读完这封函件，久久沉入深思。随后他站起身，吹着口哨哼了几小节六月二十六日指定诵念的诗篇，离开了房间。
+
+半小时后，一封电报正沿电报线飞驰而去。
+
+电文如下：
+
+> 信已收讫。速寄「B」等三箱，货到付款（C.O.D.）。「你的筐子和你的抟面盆都必蒙福。」《申命记》28:5。
+> 奥古斯丁
+
+## The Bishop’s Move / 主教的一着棋
+
+===Original===
+Another Sunday was drawing to a close, and Mr. Mulliner had come into the bar-parlour of the Anglers’ Rest wearing on his head, in place of the seedy old wideawake which usually adorned it, a glistening top-hat. From this, combined with the sober black of his costume and the rather devout voice in which he ordered hot Scotch and lemon, I deduced that he had been attending Evensong.
+
+“Good sermon?” I asked.
+
+“Quite good. The new curate preached. He seems a nice young fellow.”
+
+“Speaking of curates,” I said, “I have often wondered what became of your nephew﻿—the one you were telling me about the other day.”
+
+“Augustine?”
+
+“The fellow who took the Buck-U-Uppo.”
+
+“That was Augustine. And I am pleased and not a little touched,” said Mr. Mulliner, beaming, “that you should have remembered the trivial anecdote which I related. In this self-centred world one does not always find such a sympathetic listener to one’s stories. Let me see, where did we leave Augustine?”
+
+“He had just become the bishop’s secretary and gone to live at the Palace.”
+
+“Ah, yes. We will take up his career, then, some six months after the date which you have indicated.”
+
+===Chinese===
+又一个礼拜天已近尾声。穆勒先生走进垂钓者客栈的酒吧间，头上戴着一顶亮闪闪的大礼帽，不是平素装点他那颗头颅的那顶寒酸的旧阔檐毡帽。由此，再配上他一身素净的黑衣裳，以及他叫热苏格兰威士忌加柠檬时那副颇为虔敬的嗓音，我推断他是刚做完晚祷回来。
+
+「讲道讲得如何？」我问。
+
+「挺好。新来的副牧师讲的。看着是个不错的年轻人。」
+
+「说起副牧师，」我说，「我一直好奇你那位侄子后来怎么样了——前几天你还同我讲起过的那位。」
+
+「奥古斯丁？」
+
+「就是服过 Buck-U-Uppo（巴克-尤-阿波）的那位。」
+
+「正是奥古斯丁。而您居然还记得我讲过的那段无足重轻的轶事，」穆勒先生满面生辉地说，「我既高兴，又不止一点点感动。在这个自我为中心的世界上，肯如此富有同情心地听人讲故事的可心人，可不是总碰得上的。让我想想，咱们上次把奥古斯丁讲到哪儿了？」
+
+「他刚当上主教的秘书，搬进主教府（the Palace）去住了。」
+
+「啊，对了。那么，我们就从您指明的那个日子再往后约莫六个月，接续讲他的经历。」
+
+---
+
+===Original===
+It was the custom of the good Bishop of Stortford﻿—for, like all the prelates of our Church, he loved his labours﻿—to embark upon the duties of the day (said Mr. Mulliner) in a cheerful and jocund spirit. Usually, as he entered his study to dispatch such business as might have arisen from the correspondence which had reached the Palace by the first post, there was a smile upon his face and possibly upon his lips a snatch of some gay psalm. But on the morning on which this story begins an observer would have noted that he wore a preoccupied, even a sombre, look. Reaching the study door, he hesitated as if reluctant to enter; then, pulling himself together with a visible effort, he turned the handle.
+
+“Good morning, Mulliner, my boy,” he said. His manner was noticeably embarrassed.
+
+Augustine glanced brightly up from the pile of letters which he was opening.
+
+“Cheerio, Bish. How’s the lumbago today?”
+
+“I find the pain sensibly diminished, thank you, Mulliner﻿—in fact, almost nonexistent. This pleasant weather seems to do me good. For lo! the winter is past, the rain is over and gone; the flowers appear on the earth; the time of the singing birds is come, and the voice of the turtle is heard in the land. Song of Solomon 2:11﻿–﻿12.”
+
+===Chinese===
+斯托特福德那位好主教——因为，同我们教会的全体高级教士一样，他热爱自己的劳作——习惯于以欢欣愉悦的心情着手一天的职责（穆勒先生说）。往常，他走进书房，处理头一班邮送到主教府的函件所生出的种种事务时，脸上总挂着笑意，唇边说不定还哼着一段欢快的诗篇。然而在本故事开始的那天早晨，观察者便会注意到，他面带心事重重、甚至阴郁的神色。走到书房门口，他踌躇不前，仿佛不愿进去；随后，明显地鼓了一把劲，才转动门把。
+
+「早上好，穆勒，我的孩子，」他说。他的态度显然局促不安。
+
+奥古斯丁正拆着一摞信，闻言明快地抬起眼来。
+
+「好啊，老主教。今天腰痛如何？」
+
+「我觉得疼痛已明显减轻，谢谢你，穆勒——事实上，几乎不存在了。这晴暖的天气似乎对我大有裨益。看哪，冬天已往，雨水止住过去了；地上百花开放，百鸟鸣叫的时候已经来到，斑鸠的声音在我们境内也听见了。《雅歌》2:11–12。」
+
+===Original===
+“Good work,” said Augustine. “Well, there’s nothing much of interest in these letters so far. The Vicar of St. Beowulf’s in the West wants to know, How about incense?”
+
+“Tell him he mustn’t.”
+
+“Right ho.”
+
+The bishop stroked his chin uneasily. He seemed to be nerving himself for some unpleasant task.
+
+“Mulliner,” he said.
+
+“Hullo?”
+
+“Your mention of the word ‘vicar’ provides a cue, which I must not ignore, for alluding to a matter which you and I had under advisement yesterday﻿—the matter of the vacant living of Steeple Mummery.”
+
+“Yes?” said Augustine eagerly. “Do I click?”
+
+A spasm of pain passed across the bishop’s face. He shook his head sadly.
+
+“Mulliner, my boy,” he said. “You know that I look upon you as a son and that, left to my own initiative, I would bestow this vacant living on you without a moment’s hesitation. But an unforeseen complication has arisen. Unhappy lad, my wife has instructed me to give the post to a cousin of hers. A fellow,” said the bishop bitterly, “who bleats like a sheep and doesn’t know an alb from a reredos.”
+
+===Chinese===
+「好极了，」奥古斯丁说。「嗯，这些信到眼下为止没什么有意思的。西部圣贝奥武甫堂（St. Beowulf’s）的教区牧师想知道：熏香一事，究竟如何看待？」
+
+「告诉他，不许用。」
+
+「好嘞。」
+
+主教不安地抚着下巴。他似乎正在给自己打气，去应付一件不痛快的差事。
+
+「穆勒。」他说。
+
+「嗯？」
+
+「你提到『教区牧师』这个词，正好给了我一个不容忽视的话头，可以提起一件你我昨日曾斟酌过的事——斯蒂普尔马默里（Steeple Mummery）那个空缺圣职的事。」
+
+「哦？」奥古斯丁急切地说。「有我的份儿吗？」
+
+一阵痛苦的痉挛掠过主教的脸。他悲哀地摇了摇头。
+
+「穆勒，我的孩子，」他说。「你知道，我是把你当儿子看待的；倘若由我自作主张，我会毫不犹豫地把这个空缺圣职授予你。可是半路里杀出个始料未及的变故。不幸的孩子啊，内人吩咐我把这个职位给她的一位表亲。此君，」主教辛酸地说，「说起话来像羊叫，连白祭袍和祭坛后屏都分不清。」
+
+===Original===
+Augustine, as was only natural, was conscious of a momentary pang of disappointment. But he was a Mulliner and a sportsman.
+
+“Don’t give it another thought, Bish,” he said cordially. “I quite understand. I don’t say I hadn’t hopes, but no doubt there will be another along in a minute.”
+
+“You know how it is,” said the bishop, looking cautiously round to see that the door was closed. “It is better to dwell in a corner of the housetop than with a brawling woman in a wide house. Proverbs 21:9.”
+
+“A continual dropping in a very rainy day and a contentious woman are alike. Proverbs 27:15,” agreed Augustine.
+
+“Exactly. How well you understand me, Mulliner.”
+
+===Chinese===
+奥古斯丁自不免感到一阵失望的刺痛。但他是穆勒家的人，也是个拿得起放得下的运动家。
+
+「别再往心里去了，老主教，」他由衷地说。「我完全理解。我不是说我没抱过指望，不过毫无疑问，过一会儿准还会再来一个的。」
+
+「你是知道那种滋味的，」主教说着，谨慎地环顾四周，确认房门已经关严。「宁可住在房顶的角上，不在宽阔的房屋与争吵的妇人同住。《箴言》21:9。」
+
+「大雨之日连连滴漏，和争吵的妇人一样。《箴言》27:15。」奥古斯丁深表赞同。
+
+「正是。你真是我的知己，穆勒。」
+
+===Original===
+“Meanwhile,” said Augustine, holding up a letter, “here’s something that calls for attention. It’s from a bird of the name of Trevor Entwhistle.”
+
+“Indeed? An old schoolfellow of mine. He is now Headmaster of Harchester, the foundation at which we both received our early education. What does he say?”
+
+“He wants to know if you will run down for a few days and unveil a statue which they have just put up to Lord Hemel of Hempstead.”
+
+“Another old schoolfellow. We called him Fatty.”
+
+“There’s a postscript over the page. He says he still has a dozen of the ’87 port.”
+
+The bishop pursed his lips.
+
+“These earthly considerations do not weigh with me so much as old Catsmeat﻿—as the Reverend Trevor Entwhistle seems to suppose. However, one must not neglect the call of the dear old school. We will certainly go.”
+
+“We?”
+
+“I shall require your company. I think you will like Harchester, Mulliner. A noble pile, founded by the seventh Henry.”
+
+“I know it well. A young brother of mine is there.”
+
+===Chinese===
+「话说眼前，」奥古斯丁举起一封信说，「这儿有件事需要留意。是个名叫特雷弗·恩特威斯尔（Trevor Entwhistle）的家伙写来的。」
+
+「是吗？我的老同学。他如今是哈彻斯特（Harchester）的校长，我们俩早年受的启蒙教育，都在那座学府。他说什么？」
+
+「他想请您能不能过去小住几日，为他们刚给汉普斯特德的海默尔勋爵（Lord Hemel of Hempstead）竖起的雕像揭幕。」
+
+「又是一位老同学。我们当年管他叫『胖子』（Fatty）。」
+
+「信翻过页去还有一句附言。他说他还存着一打 ’87 年的波尔图酒。」
+
+主教抿了抿嘴唇。
+
+「尘世的这些考量，可不像老猫食（Catsmeat）——正式些说，特雷弗·恩特威斯尔牧师——似乎以为的那样，在我心里有偌大的分量。不过，亲爱的母校发出召唤，是万万怠慢不得的。我们一定去。」
+
+「我们？」
+
+「我需要你随行。我想你会喜欢哈彻斯特的，穆勒。一座气派的宏伟建筑，亨利七世所创办。」
+
+「那儿我很熟。我的一个弟弟就在那儿念书。」
+
+===Original===
+“Indeed? Dear me,” mused the bishop, “it must be twenty years and more since I last visited Harchester. I shall enjoy seeing the old, familiar scenes once again. After all, Mulliner, to whatever eminence we may soar, howsoever great may be the prizes which life has bestowed upon us, we never wholly lose our sentiment for the dear old school. It is our Alma Mater, Mulliner, the gentle mother that has set our hesitating footsteps on the﻿—”
+
+“Absolutely,” said Augustine.
+
+“And, as we grow older, we see that never can we recapture the old, careless gaiety of our school days. Life was not complex then, Mulliner. Life in that halcyon period was free from problems. We were not faced with the necessity of disappointing our friends.”
+
+“Now listen, Bish,” said Augustine cheerily, “if you’re still worrying about that living, forget it. Look at me. I’m quite chirpy, aren’t I?”
+
+The bishop sighed.
+
+“I wish I had your sunny resilience, Mulliner. How do you manage it?”
+
+“Oh, I keep smiling, and take the Buck-U-Uppo daily.”
+
+“The Buck-U-Uppo?”
+
+“It’s a tonic my uncle Wilfred invented. Works like magic.”
+
+“I must ask you to let me try it one of these days. For somehow, Mulliner, I am finding life a little grey. What on earth,” said the bishop, half to himself and speaking peevishly, “they wanted to put up a statue to old Fatty for, I can’t imagine. A fellow who used to throw inked darts at people. However,” he continued, abruptly abandoning this train of thought, “that is neither here nor there. If the Board of Governors of Harchester College has decided that Lord Hemel of Hempstead has by his services in the public weal earned a statue, it is not for us to cavil. Write to Mr. Entwhistle, Mulliner, and say that I shall be delighted.”
+
+===Chinese===
+「是吗？哎呀，」主教沉吟道，「我上一回造访哈彻斯特，总得有二十多年了。故地重游，再见那些熟悉的老景致，定是一桩乐事。说到底，穆勒，无论我们日后飞得多高，无论生活赐给我们的奖赏多么丰厚，我们对亲爱的母校的那份情愫，是永远不会消散殆尽的。她是我们的母校（Alma Mater）啊，穆勒，是那位温柔的母亲，把我们迟疑的脚步引上了——」
+
+「完全同意。」奥古斯丁说。
+
+「而且，随着年岁渐长，我们才明白，学生时代那种无忧无虑的欢乐，是永远追不回来了。那时候生活并不复杂，穆勒。那段太平岁月里的生活没有难题。我们不至于非让朋友失望不可。」
+
+「好了，听我说，老主教，」奥古斯丁快活地说，「你要是还在为那个圣职烦心，就把它忘掉吧。瞧瞧我。我这不是挺乐呵的吗？」
+
+主教叹了口气。
+
+「但愿我有你这份阳光灿烂的恢复力，穆勒。你是怎么做到的？」
+
+「哦，我嘛，常保微笑，每天服 Buck-U-Uppo。」
+
+「Buck-U-Uppo？」
+
+「我叔叔威尔弗雷德发明的一种补力剂。灵得像魔法。」
+
+「哪天我一定请你让我试上一试。因为不知怎的，穆勒，我近来觉得生活有点灰暗。他们究竟为什么，」主教半是自言自语，语气懊恼地说，「要给老胖子立雕像，我实在想不通。一个当年专拿蘸了墨水的纸镖掷人的家伙。不过，」他接着说，猛然撇开了这股思绪，「这且不谈。倘若哈彻斯特学院的校董会已经议定，汉普斯特德的海默尔勋爵凭其为公益建立的功勋挣得了一座雕像，那也轮不到我们来说三道四。给恩特威斯尔先生写信吧，穆勒，就说我会欣然前往。」
+
+---
+
+===Original===
+Although, as he had told Augustine, fully twenty years had passed since his last visit to Harchester, the bishop found, somewhat to his surprise, that little or no alteration had taken place in the grounds, buildings, and personnel of the school. It seemed to him almost precisely the same as it had been on the day, forty-three years before, when he had first come there as a new boy.
+
+There was the tuck-shop where, a lissom stripling with bony elbows, he had shoved and pushed so often in order to get near the counter and snaffle a jam-sandwich in the eleven o’clock recess. There were the baths, the fives courts, the football fields, the library, the gymnasium, the gravel, the chestnut trees, all just as they had been when the only thing he knew about bishops was that they wore bootlaces in their hats.
+
+===Chinese===
+正如他跟奥古斯丁说过的，距他上一回造访哈彻斯特已足足过去二十多年，主教却颇为惊讶地发现，学校的园地、楼宇和人员，几乎没起什么变化。在他眼里，它几乎同四十三年前、他初来乍到做新生的那一天一模一样。
+
+点心铺还在老地方——当年他还是个瘦长条、胳膊肘尖尖的少年，十一点课间常在铺子里推推搡搡，只为挤到柜台跟前，抢一份果酱三明治下肚。还有澡堂、墙手球场、足球场、图书馆、健身房、砂石场地和栗子树，全都一如旧观——那时他对主教的全部了解，不过是他们帽子上系着靴带。
+
+===Original===
+The sole change that he could see was that on the triangle of turf in front of the library there had been erected a granite pedestal surmounted by a shapeless something swathed in a large sheet﻿—the statue to Lord Hemel of Hempstead which he had come down to unveil.
+
+And gradually, as his visit proceeded, there began to steal over him an emotion which defied analysis.
+
+At first he supposed it to be a natural sentimentality. But, had it been that, would it not have been a more pleasurable emotion? For his feelings had begun to be far from unmixedly agreeable. Once, when rounding a corner, he came upon the captain of football in all his majesty, there had swept over him a hideous blend of fear and shame which had made his gaitered legs wobble like jellies. The captain of football doffed his cap respectfully, and the feeling passed as quickly as it had come: but not so soon that the bishop had not recognized it. It was exactly the feeling he had been wont to have forty-odd years ago when, sneaking softly away from football practice, he had encountered one in authority.
+
+===Chinese===
+他能看出的唯一变化，是图书馆前那块三角形草地上立起了一座花岗岩基座，座顶上有个裹在大床单里的、不成形状的什么玩意儿——他此番专程前来揭幕的，正是这座汉普斯特德海默尔勋爵的雕像。
+
+而随着做客的日子一天天过去，一种无可名状的情绪，开始悄悄爬上他的心头。
+
+起初他以为，那不过是一种自然而然的感伤。可若真如此，这情绪不该更叫人愉快些吗？因为他的感受，已经开始远远谈不上纯粹惬意了。有一回，他转过一处墙角，迎面撞上威风凛凛的足球队长，一阵恐惧与羞惭交织的可怕感受顿时席卷全身，害他那双裹着绑腿的腿抖得像两块果冻。足球队长恭恭敬敬地脱帽行礼，那感受也来得快去得快：但主教已认出了它。这正是四十多年前、他趁足球训练悄悄开溜、偏偏迎头撞上某位权威人士时惯有的那种感受。
+
+===Original===
+The bishop was puzzled. It was as if some fairy had touched him with her wand, sweeping away the years and making him an inky-faced boy again. Day by day this illusion grew, the constant society of the Rev. Trevor Entwhistle doing much to foster it. For young Catsmeat Entwhistle had been the bishop’s particular crony at Harchester, and he seemed to have altered his appearance since those days in no way whatsoever. The bishop had had a nasty shock when, entering the headmaster’s study on the third morning of his visit, he found him sitting in the headmaster’s chair with the headmaster’s cap and gown on. It seemed to him that young Catsmeat, in order to indulge his distorted sense of humour, was taking the most frightful risk. Suppose the Old Man were to come in and cop him!
+
+Altogether, it was a relief to the bishop when the day of the unveiling arrived.
+
+===Chinese===
+主教纳闷了。这情形就像哪位仙女用魔杖点了他一下，把岁月一扫而光，又把他变回了一张墨渍斑斑的娃娃脸。这错觉一天浓似一天，而特雷弗·恩特威斯尔牧师的朝夕相伴，更大大助长了它。因为年轻的猫食·恩特威斯尔当年在哈彻斯特，正是主教莫逆的伙伴，而且自那些日子以来，他的外表似乎没有起过一丝一毫的变化。做客的第三个早晨，主教走进校长书房，发现他坐在校长的椅子上，头戴校长的方帽，身披校长的长袍，不由得大大吃了一惊。在他看来，年轻的猫食为了放纵他那副歪曲的幽默感，正在冒一桩天大的风险。万一老家伙进来，逮他个正着可怎么好！
+
+总而言之，揭幕之日到来时，主教总算能松一口气了。
+
+---
+
+===Original===
+The actual ceremony, however, he found both tedious and irritating. Lord Hemel of Hempstead had not been a favourite of his in their school days, and there was something extremely disagreeable to him in being obliged to roll out sonorous periods in his praise.
+
+In addition to this, he had suffered from the very start of the proceedings from a bad attack of stage fright. He could not help thinking that he must look the most awful chump standing up there in front of all those people and spouting. He half expected one of the prefects in the audience to step up and clout his head and tell him not to be a funny young swine.
+
+However, no disaster of this nature occurred. Indeed, his speech was notably successful.
+
+“My dear Bishop,” said old General Bloodenough, the Chairman of the College Board of Governors, shaking his hand at the conclusion of the unveiling, “your magnificent oration put my own feeble efforts to shame, put them to shame, to shame. You were astounding!”
+
+“Thanks awfully,” mumbled the bishop, blushing and shuffling his feet.
+
+===Chinese===
+然而揭幕仪式本身，他却觉得既冗长又恼人。学生时代，汉普斯特德的海默尔勋爵就不曾讨他喜欢，如今竟不得不朗声铺陈出一套抑扬顿挫的宏论去赞颂此人，这叫他极不痛快。
+
+除此之外，仪式一开场，他就害了一场严重的怯场病。他不由得想，自己站在那许多人跟前高谈阔论，一定活脱脱是天下第一号大傻瓜。他简直半等着观众席里哪位级长走上前来，敲他的脑袋，叫他别耍活宝。
+
+不过，这一类灾祸并未发生。事实上，他的演说出奇地成功。
+
+「亲爱的主教，」揭幕结束时，校董会主席、老布拉德纳夫将军（General Bloodenough）握着他的手说，「您那篇气势恢宏的演说，把我这点微末的努力比得无地自容，无地自容，无地自容。您真是叫人叹为观止！」
+
+「多谢夸奖，」主教含含糊糊地咕哝道，脸红了，两脚蹭来蹭去。
+
+===Original===
+The weariness which had come upon the bishop as the result of the prolonged ceremony seemed to grow as the day wore on. By the time he was seated in the headmaster’s study after dinner he was in the grip of a severe headache.
+
+The Rev. Trevor Entwhistle also appeared jaded.
+
+“These affairs are somewhat fatiguing, bishop,” he said, stifling a yawn.
+
+“They are, indeed, Headmaster.”
+
+“Even the ’87 port seems an inefficient restorative.”
+
+“Markedly inefficient. I wonder,” said the bishop, struck with an idea, “if a little Buck-U-Uppo might not alleviate our exhaustion. It is a tonic of some kind which my secretary is in the habit of taking. It certainly appears to do him good. A livelier, more vigorous young fellow I have never seen. Suppose we ask your butler to go to his room and borrow the bottle? I am sure he will be delighted to give it to us.”
+
+“By all means.”
+
+The butler, dispatched to Augustine’s room, returned with a bottle half full of a thick, dark-coloured liquid. The bishop examined it thoughtfully.
+
+“I see there are no directions given as to the requisite dose,” he said. “However, I do not like to keep disturbing your butler, who has now doubtless returned to his pantry and is once more settling down to the enjoyment of a well-earned rest after a day more than ordinarily fraught with toil and anxiety. Suppose we use our own judgement?”
+
+“Certainly. Is it nasty?”
+
+The bishop licked the cork warily.
+
+“No. I should not call it nasty. The taste, while individual and distinctive and even striking, is by no means disagreeable.”
+
+“Then let us take a glassful apiece.”
+
+===Chinese===
+冗长的仪式给主教带来的倦意，似乎随着白昼的消磨愈发深重。到晚饭后坐进校长书房时，他已头疼得厉害。
+
+特雷弗·恩特威斯尔牧师也显出一副疲态。
+
+「这类活动是挺累人的，主教，」他说着，忍住一个哈欠。
+
+「的确如此，校长。」
+
+「就连 ’87 年的波尔图酒，似乎也成了不大管用的提神剂。」
+
+「明显不管用。我倒琢磨，」主教灵机一动，说，「来一点儿 Buck-U-Uppo，能不能解一解我们的疲乏。那是我的秘书素来服用的一种补力剂。它显然对他大有好处。比他更活泼、更生龙活虎的年轻人，我还从未见过。要不要请你的管家到他房里去，把那瓶药借来？我敢肯定，他定会欣然奉上。」
+
+「尽管去借。」
+
+管家奉命去了奥古斯丁的房间，带回一只瓶子，里头半瓶深色的浓稠液体。主教若有所思地端详着它。
+
+「我看瓶上没有标明必需的剂量，」他说。「不过，我不愿一再惊动你的管家——他此刻想必已回到配膳室，重新安顿下来，享受这格外充满劳苦与焦虑的一天之后那份理所应得的休息。咱们就凭自己的判断力行不行？」
+
+「行啊。味道难吃吗？」
+
+主教小心翼翼地舔了舔瓶塞。
+
+「不难吃。我不会说它难吃。这味道虽然独树一帜、别具一格，甚至相当扎眼，却绝不令人反感。」
+
+「那咱们就一人来上一杯吧。」
+
+===Original===
+The bishop filled two portly wineglasses with the fluid, and they sat sipping gravely.
+
+“It’s rather good,” said the bishop.
+
+“Distinctly good,” said the headmaster.
+
+“It sort of sends a kind of glow over you.”
+
+“A noticeable glow.”
+
+“A little more, Headmaster?”
+
+“No, I thank you.”
+
+“Oh, come.”
+
+“Well, just a spot, bishop, if you insist.”
+
+“It’s rather good,” said the bishop.
+
+“Distinctly good,” said the headmaster.
+
+===Chinese===
+主教往两只圆胖的葡萄酒杯里斟满药液，两人坐下来，郑重其事地细细啜饮。
+
+「味道还不错，」主教说。
+
+「相当不错，」校长说。
+
+「它有点叫人浑身泛起一股暖意。」
+
+「可感可知的暖意。」
+
+「再来一点儿吗，校长？」
+
+「不，谢谢你了。」
+
+「哦，来嘛。」
+
+「好吧，既然你坚持，那就一小口，主教。」
+
+「味道还不错，」主教说。
+
+「相当不错，」校长说。
+
+===Original===
+Now you, who have listened to the story of Augustine’s previous adventures with the Buck-U-Uppo, are aware that my brother Wilfred invented it primarily with the object of providing Indian Rajahs with a specific which would encourage their elephants to face the tiger of the jungle with a jaunty sangfroid: and he had advocated as a medium dose for an adult elephant a teaspoonful stirred up with its morning bran-mash. It is not surprising, therefore, that after they had drunk two wineglassfuls apiece of the mixture the outlook on life of both the bishop and the headmaster began to undergo a marked change.
+
+Their fatigue had left them, and with it the depression which a few moments before had been weighing on them so heavily. Both were conscious of an extraordinary feeling of good cheer, and the odd illusion of extreme youth which had been upon the bishop since his arrival at Harchester was now more pronounced than ever. He felt a youngish and rather rowdy fifteen.
+
+“Where does your butler sleep, Catsmeat?” he asked, after a thoughtful pause.
+
+“I don’t know. Why?”
+
+“I was only thinking that it would be a lark to go and put a booby-trap on his door.”
+
+The headmaster’s eyes glistened.
+
+“Yes, wouldn’t it!” he said.
+
+They mused for a while. Then the headmaster uttered a deep chuckle.
+
+“What are you giggling about?” asked the bishop.
+
+“I was only thinking what a priceless ass you looked this afternoon, talking all that rot about old Fatty.”
+
+In spite of his cheerfulness, a frown passed over the bishop’s fine forehead.
+
+“It went very much against the grain to speak in terms of eulogy﻿—yes, fulsome eulogy﻿—of one whom we both know to have been a blighter of the worst description. Where does Fatty get off, having statues put up to him?”
+
+===Chinese===
+诸位听过奥古斯丁先前那段与 Buck-U-Uppo 有关的奇遇，已经知道我的兄弟威尔弗雷德当初发明它，本意是为印度的王公们提供一种特效药，好让他们的象群面对丛林猛虎时，依旧昂首从容、镇定自若：而他为成年大象建议的中等剂量，是一茶匙，掺进清晨的麸糊里搅匀。因此，两人各下肚两葡萄酒杯药液之后，主教和校长的人生观开始发生显著变化，也就不足为奇了。
+
+疲惫离他们而去了，片刻之前还沉沉压在心头的那份抑郁，也随之一扫而空。两人都觉出心头涌起一股异乎寻常的欢畅，而主教自抵达哈彻斯特便缠身的那种年少轻狂的古怪错觉，此刻比以往任何时候都更强烈。他觉得自己是个相当年轻、而且颇好闹事的十五岁。
+
+「你的管家睡在哪儿，猫食？」他沉吟半晌之后问道。
+
+「不知道。怎么了？」
+
+「我只是在想，要是去他门上安一个恶作剧机关，定是一桩妙事。」
+
+校长的眼睛亮了。
+
+「可不是嘛！」他说。
+
+两人默默想了一阵。随后校长发出一声低沉的窃笑。
+
+「你偷着乐什么呢？」主教问。
+
+「我只是在想，你今天下午满嘴胡话地吹捧老胖子的时候，那副蠢相简直是无价之宝。」
+
+尽管兴致高昂，主教那漂亮的额头仍不禁皱了一皱。
+
+「用赞颂的言辞——是的，溢美的赞颂——去称道一个你我都知道的无耻之尤，实在大大违背我的本性。胖子算老几，也配有人给他立雕像？」
+
+===Original===
+“Oh well, he’s an Empire builder, I suppose,” said the headmaster, who was a fair-minded man.
+
+“Just the sort of thing he would be,” grumbled the bishop. “Shoving himself forward! If ever there was a chap I barred, it was Fatty.”
+
+“Me, too,” agreed the headmaster. “Beastly laugh he’d got. Like glue pouring out of a jug.”
+
+“Greedy little beast, if you remember. A fellow in his house told me he once ate three slices of brown boot-polish spread on bread after he had finished the potted meat.”
+
+“Between you and me, I always suspected him of swiping buns at the school shop. I don’t wish to make rash charges unsupported by true evidence, but it always seemed to me extremely odd that, whatever time of the term it was, and however hard up everybody else might be, you never saw Fatty without his bun.”
+
+“Catsmeat,” said the bishop, “I’ll tell you something about Fatty that isn’t generally known. In a scrum in the final House Match in the year 1888 he deliberately hoofed me on the shin.”
+
+“You don’t mean that?”
+
+“I do.”
+
+“Great Scott!”
+
+“An ordinary hack on the shin,” said the bishop coldly, “no fellow minds. It is part of the give and take of normal social life. But when a bounder deliberately hauls off and lets drive at you with the sole intention of laying you out, it﻿—well, it’s a bit thick.”
+
+“And those chumps of Governors have put up a statue to him!”
+
+===Chinese===
+「哦，他好歹是位建设帝国的功臣嘛，」校长说，他是个讲道理的人。
+
+「他就干得出这种事，」主教嘟囔道。「总往前凑！要说我这辈子最看不上谁，头一个就是胖子。」
+
+「我也一样，」校长深表赞同。「他那笑声讨厌透了。像胶水从壶嘴里往外倒。」
+
+「还是个小馋鬼呢，你要是记得的话。他宿舍里有个人告诉我，说有一回他吃完了罐头肉酱，又吃了三片抹着棕色鞋油的面包。」
+
+「咱们私下里说，我一直疑心他在学校小卖部偷圆面包。我不愿在没有真凭实据的情况下乱加指控，但有一件事在我看来自始至终极其蹊跷：无论学期到了什么时候，也无论别人手头多么拮据，你从没见过胖子手里没有圆面包。」
+
+「猫食，」主教说，「我告诉你一件世人不知的胖子旧事。1888 年舍际决赛的一次争球里，他存心一脚踹在我的胫骨上。」
+
+「你不会是当真的吧？」
+
+「千真万确。」
+
+「天哪！」
+
+「寻常在胫骨上磕一下碰一下，」主教冷冷地说，「没有谁会介意。那是正常社交生活有来有往的一部分。可当一个恶棍存心抡圆了照你踹来，唯一的目的就是把你撂倒，那就——嗯，那就有点过分了。」
+
+「而那帮蠢货校董，居然给他立了雕像！」
+
+===Original===
+The bishop leaned forward and lowered his voice.
+
+“Catsmeat.”
+
+“What?”
+
+“Do you know what?”
+
+“No, what?”
+
+“What we ought to do is to wait till twelve o’clock or so, till there’s no one about, and then beetle out and paint that statue blue.”
+
+“Why not pink?”
+
+“Pink, if you prefer it.”
+
+“Pink’s a nice colour.”
+
+“It is. Very nice.”
+
+“Besides, I know where I can lay my hands on some pink paint.”
+
+“You do?”
+
+“Gobs of it.”
+
+“Peace be on thy walls, Catsmeat, and prosperity within thy palaces,” said the bishop. “Proverbs 121:6.”
+
+===Chinese===
+主教俯身向前，压低了嗓音。
+
+「猫食。」
+
+「怎么？」
+
+「你猜怎么着？」
+
+「怎么着？」
+
+「咱们该干的，是等到十二点来钟，等到四下无人，然后溜出去，把那座雕像漆成蓝的。」
+
+「为什么不漆粉的？」
+
+「粉的也行，要是你更喜欢粉的。」
+
+「粉色是个好看的颜色。」
+
+「是啊。非常好看。」
+
+「再说了，我知道上哪儿能弄到粉漆。」
+
+「当真？」
+
+「有的是。」
+
+「愿平安临到你的城墙，猫食，愿兴旺临到你的宫内。」主教说。「《箴言》121:6。」
+
+---
+
+===Original===
+It seemed to the bishop, as he closed the front door noiselessly behind him two hours later, that providence, always on the side of the just, was extending itself in its efforts to make this little enterprise of his a success. All the conditions were admirable for statue-painting. The rain which had been falling during the evening had stopped: and a moon, which might have proved an embarrassment, was conveniently hidden behind a bank of clouds.
+
+As regarded human interference, they had nothing to alarm them. No place in the world is so deserted as the ground of a school after midnight. Fatty’s statue might have been in the middle of the Sahara. They climbed the pedestal, and, taking turns fairly with the brush, soon accomplished the task which their sense of duty had indicated to them. It was only when, treading warily lest their steps should be heard on the gravel drive, they again reached the front door that anything occurred to mar the harmony of the proceedings.
+
+===Chinese===
+两个钟头后，主教把前门轻轻掩上，那一刻他只觉得，上天素来偏帮正义之人，此刻更是加倍尽力，要使他这桩小小的事业马到成功。漆像的条件好得无以复加。傍晚一直下着的雨停了：本可能惹麻烦的一轮明月，也识趣地藏进了一大片云后面。
+
+至于人为的干扰，他们全无可虑。天底下再没有比午夜之后的校园更荒凉的地方了。胖子的雕像简直像立在撒哈拉大沙漠的正中央。两人爬上基座，轮流执刷，公平有序，不多时便完成了他们那份责任感指派给他们的任务。直到两人蹑手蹑脚踏上砂石车道、生怕脚步声被人听见、重新走回前门口时，才头一回出了岔子，损了这桩美事的圆满。
+
+===Original===
+“What are you waiting for?” whispered the bishop, as his companion lingered on the top step.
+
+“Half a second,” said the headmaster in a muffled voice. “It may be in another pocket.”
+
+“What?”
+
+“My key.”
+
+“Have you lost your key?”
+
+“I believe I have.”
+
+“Catsmeat,” said the bishop, with grave censure, “this is the last time I come out painting statues with you.”
+
+“I must have dropped it somewhere.”
+
+“What shall we do?”
+
+“There’s just a chance the scullery window may be open.”
+
+But the scullery window was not open. Careful, vigilant, and faithful to his trust, the butler, on retiring to rest, had fastened it and closed the shutters. They were locked out.
+
+But it has been well said that it is the lessons which we learn in our boyhood days at school that prepare us for the problems of life in the larger world outside. Stealing back from the mists of the past, there came to the bishop a sudden memory.
+
+“Catsmeat!”
+
+“Hullo?”
+
+“If you haven’t been mucking the place up with alterations and improvements, there should be a water-pipe round at the back, leading to one of the upstairs windows.”
+
+Memory had not played him false. There, nestling in the ivy, was the pipe up and down which he had been wont to climb when, a pie-faced lad in the summer of ’86, he had broken out of this house in order to take nocturnal swims in the river.
+
+“Up you go,” he said briefly.
+
+The headmaster required no further urging. And presently the two were making good time up the side of the house.
+
+===Chinese===
+「你磨蹭什么呢？」主教悄声问，他的同伴在台阶顶上迟迟不动。
+
+「稍等半秒，」校长压着嗓子说。「兴许在另一个口袋里。」
+
+「什么？」
+
+「我的钥匙。」
+
+「你把钥匙丢了？」
+
+「恐怕是丢了。」
+
+「猫食，」主教厉声责备道，「这是最后一回我跟你出来漆雕像了。」
+
+「准是半道儿掉在哪儿了。」
+
+「那可怎么办？」
+
+「洗碗间的窗户没准儿还开着，只剩这一线指望了。」
+
+可洗碗间的窗户没开着。管家细心、警觉、忠于职守，就寝前把窗户扣牢，还放下了百叶窗。他们被锁在了门外。
+
+不过有句话说得好：正是少年时代在学校里学下的那些本事，日后才使我们有能力应付外面大千世界的人生难题。一段记忆从往昔的雾霭中悄然潜回，蓦地浮上主教心头。
+
+「猫食！」
+
+「嗯？」
+
+「要是你没有把这儿翻修改建、大兴土木弄个一团糟，房子后面应该有一根水管，直通楼上一扇窗户。」
+
+记忆没有骗他。水管就卧在常春藤里——想当年，’86 年夏天，他还是个胖脸蛋的小子，为了去河里夜泳，翻出这所宅子，上上下下爬的就是这根管子。
+
+「你上。」他言简意赅地说。
+
+校长无须再多催促。不消片刻，两人已沿着房子的侧墙爬得正欢。
+
+===Original===
+It was just as they reached the window and just after the bishop had informed his old friend that, if he kicked him on the head again, he’d hear of it, that the window was suddenly flung open.
+
+“Who’s that?” said a clear young voice.
+
+The headmaster was frankly taken aback. Dim though the light was, he could see that the man leaning out of the window was poising in readiness a very nasty-looking golf-club: and his first impulse was to reveal his identity and so clear himself of the suspicion of being the marauder for whom he gathered the other had mistaken him. Then there presented themselves to him certain objections to revealing his identity, and he hung there in silence, unable to think of a suitable next move.
+
+The bishop was a man of readier resource.
+
+“Tell him we’re a couple of cats belonging to the cook,” he whispered.
+
+It was painful for one of the headmaster’s scrupulous rectitude and honesty to stoop to such a falsehood, but it seemed the only course to pursue.
+
+“It’s all right,” he said, forcing a note of easy geniality into his voice. “We’re a couple of cats.”
+
+“Cat-burglars?”
+
+“No. Just ordinary cats.”
+
+“Belonging to the cook,” prompted the bishop from below.
+
+“Belonging to the cook,” added the headmaster.
+
+“I see,” said the man at the window. “Well, in that case, right ho!”
+
+He stood aside to allow them to enter. The bishop, an artist at heart, mewed gratefully as he passed, to add verisimilitude to the deception: and then made for his bedroom, accompanied by the headmaster. The episode was apparently closed.
+
+===Chinese===
+恰恰就在他们够着窗户的当口，恰恰就在主教知会过老友、他要是再踢他的脑袋就有他好受的之后，那扇窗猛地推开了。
+
+「是谁？」一个清亮的年轻嗓音问道。
+
+校长可是明明白白地吃了一惊。光线虽说昏暗，他仍能看见那探出窗来的人手里擎着一根模样很凶的高尔夫球杆，端端正正摆好架势，随时准备挥将下来：他的第一个冲动是亮明身份，好洗清嫌疑——他估摸对方是把自己错当成了来行窃的歹人。可紧接着，反对亮明身份的种种理由又一一浮上心头，他便悬在那里一言不发，想不出下一步的得体招数。
+
+主教的急智可就快得多了。
+
+「跟他说，我们是厨娘养的两只猫。」他悄声道。
+
+以校长那般一丝不苟的正直与诚实，竟要自贬身份撒这种谎，实在痛苦，但看来这是唯一的出路。
+
+「没事儿，」他说，硬往嗓音里挤出一股轻松和气的调子。「我们是两只猫。」
+
+「猫贼？」
+
+「不是。就是两只寻常的猫。」
+
+「厨娘养的，」主教在下面提词。
+
+「厨娘养的，」校长跟着补上一句。
+
+「明白了。」窗口那人说。「好吧，既然这样，好嘞！」
+
+他闪身让开，放他们进屋。主教骨子里是位艺术家，经过时感激地「喵」了一声，为这骗局再添几分逼真：随后便在校长陪同下，径直回自己卧室去了。这段插曲似乎就此收场。
+
+===Original===
+Nevertheless, the headmaster was disturbed by a certain uneasiness.
+
+“Do you suppose he thought we really were cats?” he asked anxiously.
+
+“I am not sure,” said the bishop. “But I think we deceived him by the nonchalance of our demeanour.”
+
+“Yes, I think we did. Who was he?”
+
+“My secretary. The young fellow I was speaking of, who lent us that capital tonic.”
+
+“Oh, then that’s all right. He wouldn’t give you away.”
+
+“No. And there is nothing else that can possibly lead to our being suspected. We left no clue whatsoever.”
+
+“All the same,” said the headmaster thoughtfully, “I’m beginning to wonder whether it was in the best sense of the word judicious to have painted that statue.”
+
+“Somebody had to,” said the bishop stoutly.
+
+“Yes, that’s true,” said the headmaster, brightening.
+
+===Chinese===
+尽管如此，校长心里仍有一丝不安。
+
+「你看他当真以为我们是猫了吗？」他忧心忡忡地问。
+
+「说不准，」主教说。「不过我想，我们凭举止的那份从容不迫，把他骗过去了。」
+
+「是啊，我也觉得骗过去了。他是谁？」
+
+「我的秘书。就是我方才说起的那个年轻人，借给我们那种上好补力剂的便是他。」
+
+「哦，那就没事了。他不会出卖你的。」
+
+「不会。而且再没有什么别的能叫人疑到我们头上。我们没留下半点蛛丝马迹。」
+
+「话虽如此，」校长若有所思地说，「我却开始怀疑，把那座雕像漆了这件事，用『明智』二字最严格的意义来说，究竟明不明智。」
+
+「总得有人来干。」主教理直气壮地说。
+
+「是啊，这话不假。」校长说，脸上开朗起来。
+
+---
+
+===Original===
+The bishop slept late on the following morning, and partook of his frugal breakfast in bed. The day, which so often brings remorse, brought none to him. Something attempted, something done had earned a night’s repose: and he had no regrets﻿—except that, now that it was all over, he was not sure that blue paint would not have been more effective. However, his old friend had pleaded so strongly for the pink that it would have been difficult for himself, as a guest, to override the wishes of his host. Still, blue would undoubtedly have been very striking.
+
+There was a knock on the door, and Augustine entered.
+
+“Morning, Bish.”
+
+“Good morning, Mulliner,” said the bishop affably. “I have lain somewhat late today.”
+
+“I say, Bish,” asked Augustine, a little anxiously. “Did you take a very big dose of the Buck-U-Uppo last night?”
+
+“Big? No. As I recollect, quite small. Barely two ordinary wineglasses full.”
+
+“Great Scott!”
+
+“Why do you ask, my dear fellow?”
+
+“Oh, nothing. No particular reason. I just thought your manner seemed a little strange on the water-pipe, that’s all.”
+
+===Chinese===
+第二天早晨，主教睡了个懒觉，在床上用了他那顿俭朴的早餐。白昼惯常带来悔恨，这一天却没给他带来半点儿。有所尝试，有所完成，便已挣得了一夜安眠：他毫无悔意——只有一条：如今事已办完，他倒拿不准，倘若用的是蓝漆，效果会不会更好。不过，老朋友当初如此激烈地主张用粉漆，他身为客人，也实在难以驳主人的面子。话虽如此，蓝色无疑会非常醒目。
+
+门上响起敲击声，奥古斯丁走了进来。
+
+「早啊，老主教。」
+
+「早上好，穆勒，」主教和蔼可亲地说。「今天我起得略迟了些。」
+
+「我说，老主教，」奥古斯丁有点儿不放心地问，「昨晚您 Buck-U-Uppo 服的剂量很大吗？」
+
+「大？不大。据我回忆，相当小。满打满算不过两普通葡萄酒杯。」
+
+「天哪！」
+
+「你为什么这么问，亲爱的朋友？」
+
+「哦，没什么。没有特别的缘故。我只是觉得您在水管上那会儿，举止似乎有点儿古怪，就这么回事。」
+
+===Original===
+The bishop was conscious of a touch of chagrin.
+
+“Then you saw through our﻿—er﻿—innocent deception?”
+
+“Yes.”
+
+“I had been taking a little stroll with the headmaster,” explained the bishop, “and he had mislaid his key. How beautiful is Nature at night, Mulliner! The dark, fathomless skies, the little winds that seem to whisper secrets in one’s ear, the scent of growing things.”
+
+“Yes,” said Augustine. He paused. “Rather a row on this morning. Somebody appears to have painted Lord Hemel of Hempstead’s statue last night.”
+
+“Indeed?”
+
+“Yes.”
+
+“Ah, well,” said the bishop tolerantly, “boys will be boys.”
+
+“It’s a most mysterious business.”
+
+“No doubt, no doubt. But, after all, Mulliner, is not all Life a mystery?”
+
+“And what makes it still more mysterious is that they found your shovel-hat on the statue’s head.”
+
+The bishop started up.
+
+“What!”
+
+“Absolutely.”
+
+“Mulliner,” said the bishop, “leave me. I have one or two matters on which I wish to meditate.”
+
+===Chinese===
+主教觉出了一丝懊恼。
+
+「那么，你识破了我们那——呃——无伤大雅的小骗局？」
+
+「识破了。」
+
+「我本是同校长出去散了会儿步，」主教解释道，「他把钥匙放丢了地方。夜色中的自然何其美啊，穆勒！幽暗莫测的天空，仿佛贴着耳朵低语秘密的习习微风，草木生长的芬芳。」
+
+「是啊。」奥古斯丁说。他顿了顿。「今天早上可闹翻天了。昨夜似乎有人把汉普斯特德海默尔勋爵的雕像给漆了。」
+
+「是吗？」
+
+「是啊。」
+
+「唉，也是，」主教宽厚地说，「男孩子终归是男孩子嘛。」
+
+「这可是桩顶顶神秘的事件。」
+
+「无疑，无疑。不过话说回来，穆勒，整个人生，难道不也是一场神秘吗？」
+
+「而使这事愈发神秘的是，他们在雕像头上发现了您的铲形帽。」
+
+主教霍地坐起。
+
+「什么！」
+
+「千真万确。」
+
+「穆勒，」主教说，「你先去吧。我有一两件事情，需要静静参详。」
+
+===Original===
+He dressed hastily, his numbed fingers fumbling with his gaiters. It all came back to him now. Yes, he could remember putting the hat on the statue’s head. It had seemed a good thing to do at the time, and he had done it. How little we guess at the moment how far-reaching our most trivial actions may be!
+
+The headmaster was over at the school, instructing the Sixth Form in Greek Composition: and he was obliged to wait, chafing, until twelve-thirty, when the bell rang for the halfway halt in the day’s work. He stood at the study window, watching with ill-controlled impatience, and presently the headmaster appeared, walking heavily like one on whose mind there is a weight.
+
+“Well?” cried the bishop, as he entered the study.
+
+The headmaster doffed his cap and gown, and sank limply into a chair.
+
+“I cannot conceive,” he groaned, “what madness had me in its grip last night.”
+
+The bishop was shaken, but he could not countenance such an attitude as this.
+
+“I do not understand you, Headmaster,” he said stiffly. “It was our simple duty, as a protest against the undue exaltation of one whom we both know to have been a most unpleasant schoolmate, to paint that statue.”
+
+“And I suppose it was your duty to leave your hat on its head?”
+
+“Now there,” said the bishop, “I may possibly have gone a little too far.” He coughed. “Has that perhaps somewhat ill-considered action led to the harbouring of suspicions by those in authority?”
+
+“They don’t know what to think.”
+
+“What is the view of the Board of Governors?”
+
+“They insist on my finding the culprit. Should I fail to do so, they hint at the gravest consequences.”
+
+“You mean they will deprive you of your headmastership?”
+
+“That is what they imply. I shall be asked to hand in my resignation. And, if that happens, bim goes my chance of ever being a bishop.”
+
+“Well, it’s not all jam being a bishop. You wouldn’t enjoy it, Catsmeat.”
+
+“All very well for you to talk, Boko. You got me into this, you silly ass.”
+
+“I like that! You were just as keen on it as I was.”
+
+“You suggested it.”
+
+“Well, you jumped at the suggestion.”
+
+===Chinese===
+他仓促穿衣，麻木的手指笨拙地摆弄着绑腿。此刻他全想起来了。不错，他记得自己把帽子扣在了雕像头上。当时看来的确是件好事，他也就做了。我们当下何曾料到，自己最微不足道的举动，竟会有多么深远的影响！
+
+校长到学校那头上希腊文写作课去了：他只得心焦地干等，一直等到十二点半，日课中途休息的铃声才响。他站在书房窗前，以难以按捺的不耐烦望出去，不久，校长来了，脚步沉重，像心头压着一块重物的人。
+
+「怎么样？」他一进书房，主教便喊道。
+
+校长摘下方帽，褪下长袍，瘫坐进一把椅子里。
+
+「我实在想不明白，」他呻吟道，「昨夜究竟是种什么疯狂攫住了我。」
+
+主教为之一震，但他不能容忍这样一种态度。
+
+「我不明白你的意思，校长，」他板起面孔说。「把那座雕像漆了，本是我们起码的职责，为的是抗议世人过分抬举一个你我都知道当年极不可爱的同学。」
+
+「那么把您的帽子扣在它头上，想必也是您的职责喽？」
+
+「那一点嘛，」主教说，「我或许稍稍过了头。」他咳嗽了一声。「那个多少有欠考虑的举动，是不是已经招得当权者起了疑心？」
+
+「他们不知道该怎么想。」
+
+「校董会的意见如何？」
+
+「他们坚持要我查出肇事者。倘若我查不出来，他们暗示会有极其严重的后果。」
+
+「你是说，他们会摘掉你的校长职位？」
+
+「他们是这个意思。会要我递交辞呈。而一旦如此，我这辈子当主教的机会就『砰』地一声完蛋了。」
+
+「唉，当主教也不全是甜头。你不会喜欢那份差事的，猫食。」
+
+「你倒说得轻巧，博科（Boko）。是你把我拽进这摊子事里来的，你这头蠢驴。」
+
+「这话说的！你当时跟我一样起劲。」
+
+「是你先提议的。」
+
+「可你一听这主意就抢着应承。」
+
+===Original===
+The two men had faced each other heatedly, and for a moment it seemed as if there was to be a serious falling-out. Then the bishop recovered himself.
+
+“Catsmeat,” he said, with that wonderful smile of his, taking the other’s hand, “this is unworthy of us. We must not quarrel. We must put our heads together and see if there is not some avenue of escape from the unfortunate position in which, however creditable our motives, we appear to have placed ourselves. How would it be﻿—?”
+
+“I thought of that,” said the headmaster. “It wouldn’t do a bit of good. Of course, we might﻿—”
+
+“No, that’s no use, either,” said the bishop.
+
+They sat for a while in meditative silence. And, as they sat, the door opened.
+
+“General Bloodenough,” announced the butler.
+
+“Oh, that I had wings like a dove. Psalm 45:6,” muttered the bishop.
+
+===Chinese===
+两人面红耳赤地对峙了片刻，一时似乎真要大闹一场。随后主教回过神来。
+
+「猫食，」他说，脸上挂着那副妙不可言的微笑，握住了对方的手，「这可有失我们的体面。我们不能吵架。我们得把两颗脑袋凑在一起，看看能不能从不体面的处境中寻出一条脱身之路——尽管我们的动机无可指摘，我们眼下显然已把自己放进了这困境。要不这样——？」
+
+「那招我想过了，」校长说。「一点儿用也不管。当然，我们倒可以——」
+
+「不，那招也不行。」主教说。
+
+两人默坐着冥想了一阵。正坐着，门开了。
+
+「布拉德纳夫将军到。」管家通报。
+
+「但愿我有鸽子一般的翅膀啊。《诗篇》45:6。」主教喃喃道。
+
+===Original===
+His desire to be wafted from that spot with all available speed could hardly be considered unreasonable. General Sir Hector Bloodenough, V.C., K.C.I.E., M.V.O., on retiring from the army, had been for many years, until his final return to England, in charge of the Secret Service in Western Africa, where his unerring acumen had won for him from the natives the sobriquet of Wah-nah-B’gosh-B’jingo﻿—which, freely translated, means Big Chief Who Can See Through The Hole In A Doughnut.
+
+A man impossible to deceive. The last man the bishop would have wished to be conducting the present investigations.
+
+The general stalked into the room. He had keen blue eyes, topped by bushy white eyebrows: and the bishop found his gaze far too piercing to be agreeable.
+
+“Bad business, this,” he said. “Bad business. Bad business.”
+
+“It is, indeed,” faltered the bishop.
+
+“Shocking bad business. Shocking. Shocking. Do you know what we found on the head of that statue, eh? that statue, that statue? Your hat, bishop. Your hat. Your hat.”
+
+===Chinese===
+他巴不得即刻从那个所在腾空而去，这份心情实在情有可原。赫克托·布拉德纳夫爵士将军（General Sir Hector Bloodenough）——维多利亚十字勋章、印度帝国爵级司令勋章、皇家维多利亚勋章的获得者——自陆军退役后，多年在西非主持特工工作，直至最终返英。在那边，他料事如神的敏锐，为他赢得了土人奉上的一个诨号：瓦-纳-巴戈什-巴金戈（Wah-nah-B’gosh-B’jingo）——意译过来，便是「能看穿甜甜圈上那个孔的大首领」。
+
+一个休想骗过的人。主教最最不愿意的，就是由他来主持眼下的调查。
+
+将军大步流星走进屋里。他有一双锐利的蓝眼睛，上面压着两道浓密的白眉毛：主教只觉得他的目光太扎人，很不自在。
+
+「这事不妙啊。」他说。「不妙。不妙。」
+
+「确实不妙。」主教声音发颤地说。
+
+「糟透了的糟心事。糟心。糟心。你知道我们在那座雕像的头上发现了什么吗，嗯？那座雕像，那座雕像？你的帽子，主教。你的帽子。你的帽子。」
+
+===Original===
+The bishop made an attempt to rally. His mind was in a whirl, for the general’s habit of repeating everything three times had the effect on him of making his last night’s escapade seem three times as bad. He now saw himself on the verge of standing convicted of having painted three statues with three pots of pink paint, and of having placed on the head of each one of a trio of shovel-hats. But he was a strong man, and he did his best.
+
+“You say my hat?” he retorted with spirit. “How do you know it was my hat? There may have been hundreds of bishops dodging about the school grounds last night.”
+
+“Got your name in it. Your name. Your name.”
+
+The bishop clutched at the arm of the chair in which he sat. The general’s eyes were piercing him through and through, and every moment he felt more like a sheep that has had the misfortune to encounter a potted meat manufacturer. He was on the point of protesting that the writing in the hat was probably a forgery, when there was a tap at the door.
+
+“Come in,” cried the headmaster, who had been cowering in his seat.
+
+===Chinese===
+主教振作精神，试图稳住阵脚。他脑子里一团乱麻，因为将军凡事必说三遍的习惯，对他产生的作用，是使他昨夜的荒唐行径看起来也严重了三倍。他此刻眼见自己就要被定罪：用三罐粉漆漆了三座雕像，并且给那一溜三座雕像的每一座头上，都扣了一顶铲形帽——三顶。但他是个坚强的人，他竭尽了全力。
+
+「你说那是我的帽子？」他抖擞精神反驳道。「你怎么知道那是我的帽子？昨儿夜里在校园里鬼鬼祟祟乱窜的主教，说不定有成百位呢。」
+
+「帽子里面写着你的名字。你的名字。你的名字。」
+
+主教一把抓住所坐椅子的扶手。将军的目光把他从头到脚扎了个通透，他只觉得自己每时每刻都越来越像一只不幸撞上了罐头肉制造商的绵羊。他正要抗议，说帽子里的字迹多半是伪造的，门上响起了一下轻敲。
+
+「进来。」一直缩在座位里的校长喊道。
+
+===Original===
+There entered a small boy in an Eton suit, whose face seemed to the bishop vaguely familiar. It was a face that closely resembled a ripe tomato with a nose stuck on it, but that was not what had struck the bishop. It was of something other than tomatoes that this lad reminded him.
+
+“Sir, please, sir,” said the boy.
+
+“Yes, yes, yes,” said General Bloodenough testily. “Run away, my boy, run away, run away. Can’t you see we’re busy?”
+
+“But, sir, please, sir, it’s about the statue.”
+
+“What about the statue? What about it? What about it?”
+
+“Sir, please, sir, it was me.”
+
+“What! What! What! What! What!”
+
+The bishop, the general, and the headmaster had spoken simultaneously: and the “Whats’ had been distributed as follows:
+
+making five in all. Having uttered these ejaculations, they sat staring at the boy, who turned a brighter vermilion.
+
+===Chinese===
+进来一个身穿伊顿装的小男孩，主教觉得这张脸隐约有些眼熟。那张脸活像一个熟透的西红柿上安了个鼻子，但打动主教的还不是这个。这少年让他想起的，是西红柿以外的什么东西。
+
+「报告，先生，求您了，先生。」男孩说。
+
+「行了，行了，行了，」布拉德纳夫将军不耐烦地说。「走开走开，孩子，走开，走开。没看见我们正忙着吗？」
+
+「可是，先生，求您了，先生，是关于雕像的事。」
+
+「雕像是怎么了？怎么了？怎么了？」
+
+「报告先生，是我干的。」
+
+「什么！什么！什么！什么！什么！」
+
+主教、将军和校长异口同声地开了口：那几声「什么」的分配情形如下：
+
+共计五声。这几声惊呼喊完，三人坐在那里瞪着那男孩，男孩的脸红成了更亮的朱红色。
+
+===Original===
+“What are you saying?” cried the headmaster. “You painted that statue?”
+
+“Sir, yes, sir.”
+
+“You?” said the bishop.
+
+“Sir, yes, sir.”
+
+“You? You? You?” said the general.
+
+“Sir, yes, sir.”
+
+There was a quivering pause. The bishop looked at the headmaster. The headmaster looked at the bishop. The general looked at the boy. The boy looked at the floor.
+
+The general was the first to speak.
+
+“Monstrous!” he exclaimed. “Monstrous. Monstrous. Never heard of such a thing. This boy must be expelled, Headmaster. Expelled. Ex﻿—”
+
+“No!” said the headmaster in a ringing voice.
+
+“Then flogged within an inch of his life. Within an inch. An inch.”
+
+“No!” A strange, new dignity seemed to have descended upon the Rev. Trevor Entwhistle. He was breathing a little quickly through his nose, and his eyes had assumed a somewhat prawn-like aspect. “In matters of school discipline, general, I must with all deference claim to be paramount. I will deal with this case as I think best. In my opinion this is not an occasion for severity. You agree with me, bishop?”
+
+The bishop came to himself with a start. He had been thinking of an article which he had just completed for a leading review on the subject of Miracles, and was regretting that the tone he had taken, though in keeping with the trend of Modern Thought, had been tinged with something approaching scepticism.
+
+“Oh, entirely,” he said.
+
+===Chinese===
+「你在说什么？」校长喊道。「那座雕像，是你漆的？」
+
+「报告先生，是，先生。」
+
+「你？」主教说。
+
+「报告先生，是，先生。」
+
+「你？你？你？」将军说。
+
+「报告先生，是，先生。」
+
+一阵颤巍巍的静默。主教看看校长。校长看看主教。将军看看男孩。男孩看看地板。
+
+将军第一个开口。
+
+「岂有此理！」他嚷道。「岂有此理。岂有此理。从未听说过这种事。这孩子必须开除，校长。开除。开——」
+
+「不行！」校长声音铿锵地说。
+
+「那就鞭打他，打到离丧命只差一寸。只差一寸。一寸。」
+
+「不行！」一种陌生的新威严，似乎降临到了特雷弗·恩特威斯尔牧师身上。他的鼻息有些急促，眼睛显出一种近乎对虾的神情。「在校规惩戒的事务上，将军，恕我冒昧，我必须主张至高无上之权。这个案子，我要按我认为最妥善的方式处理。依我之见，这可不是施行严惩的场合。您同意我的看法吧，主教？」
+
+主教一惊，回过神来。他方才正在想他刚为一家一流评论刊物写完的一篇论神迹的文章，正后悔自己行文的笔调虽与近代思想的潮流相合，却沾染了几分近乎怀疑主义的色彩。
+
+「哦，完全同意。」他说。
+
+===Original===
+“Then all I can say,” fumed the general, “is that I wash my hands of the whole business, the whole business, the whole business. And if this is the way our boys are being brought up nowadays, no wonder the country is going to the dogs, the dogs, going to the dogs.”
+
+The door slammed behind him. The headmaster turned to the boy, a kindly, winning smile upon his face.
+
+“No doubt,” he said, “you now regret this rash act?”
+
+“Sir, yes, sir.”
+
+“And you would not do it again?”
+
+“Sir, no, sir.”
+
+“Then I think,” said the headmaster cheerily, “that we may deal leniently with what, after all, was but a boyish prank, eh, bishop?”
+
+“Oh, decidedly, Headmaster.”
+
+“Quite the sort of thing﻿—ha, ha!﻿—that you or I might have done﻿—er﻿—at his age?”
+
+“Oh, quite.”
+
+“Then you shall write me twenty lines of Virgil, Mulliner, and we will say no more about it.”
+
+The bishop sprang from his chair.
+
+“Mulliner! Did you say Mulliner?”
+
+“Yes.”
+
+“I have a secretary of that name. Are you, by any chance, a relation of his, my lad?”
+
+“Sir, yes, sir. Brother.”
+
+“Oh!” said the bishop.
+
+===Chinese===
+「那么我只能说，」将军怒气冲冲地说，「这整桩事我概不过问了，概不过问，概不过问。要是我们的男孩子如今就是这样教养出来的，那就难怪这个国家要完蛋，要完蛋，要完蛋喽。」
+
+门在他身后砰地关上。校长转向那男孩，脸上挂着一副和蔼动人的微笑。
+
+「毫无疑问，」他说，「你现在后悔这桩鲁莽的行为了吧？」
+
+「报告先生，是，先生。」
+
+「以后再也不干了吧？」
+
+「报告先生，不干了，先生。」
+
+「那么我想，」校长愉快地说，「这终究不过是一桩孩子气的恶作剧，我们可以从宽发落，是吧，主教？」
+
+「哦，极其应该，校长。」
+
+「很像你我——哈哈！——在他那个年纪——呃——也可能干出来的那种事，对吧？」
+
+「哦，很像。」
+
+「那你就给我抄二十行维吉尔吧，穆勒，这事咱们就不再提了。」
+
+主教从椅子里蹦了起来。
+
+「穆勒！你说的是穆勒？」
+
+「是的。」
+
+「我有个秘书就姓这个姓。小伙子，你该不会恰巧是他的亲戚吧？」
+
+「报告先生，是，先生。弟弟。」
+
+「哦！」主教说。
+
+---
+
+===Original===
+The bishop found Augustine in the garden, squirting whale-oil solution on the rosebushes, for he was an enthusiastic horticulturist. He placed an affectionate hand on his shoulder.
+
+“Mulliner,” he said, “do not think that I have not detected your hidden hand behind this astonishing occurrence.”
+
+“Eh?” said Augustine. “What astonishing occurrence?”
+
+“As you are aware, Mulliner, last night, from motives which I can assure you were honourable and in accord with the truest spirit of sound Churchmanship, the Rev. Trevor Entwhistle and I were compelled to go out and paint old Fatty Hemel’s statue pink. Just now, in the headmaster’s study, a boy confessed that he had done it. That boy, Mulliner, was your brother.
+
+“Oh yes?”
+
+“It was you who, in order to save me, inspired him to that confession. Do not deny it, Mulliner.”
+
+===Chinese===
+主教在花园里找到了奥古斯丁，他正往玫瑰丛上喷洒鲸油溶液——他是个满腔热忱的园艺爱好者。主教慈爱地把一只手搭在他肩上。
+
+「穆勒，」他说，「可别以为我没有察觉，这桩惊人事变的幕后，藏着你的手。」
+
+「嗯？」奥古斯丁说。「什么惊人事变？」
+
+「你是知道的，穆勒，昨夜我出于我向你保证绝对正大光明、绝对合乎健全教会精神之最高真髓的动机，与特雷弗·恩特威斯尔牧师迫不得已出门去，把老胖子·海默尔的雕像漆成了粉色。方才在校长书房里，一个男孩招认这事是他干的。那男孩，穆勒，是你的弟弟。」
+
+「哦，是吗？」
+
+「正是你，为了救我，指点他做出了那番招认。不要抵赖，穆勒。」
+
+===Original===
+Augustine smiled an embarrassed smile.
+
+“It was nothing, Bish, nothing at all.”
+
+“I trust the matter did not involve you in any too great expense. From what I know of brothers, the lad was scarcely likely to have carried through this benevolent ruse for nothing.”
+
+“Oh, just a couple of quid. He wanted three, but I beat him down. Preposterous, I mean to say,” said Augustine warmly. “Three quid for a perfectly simple, easy job like that? And so I told him.”
+
+“It shall be returned to you, Mulliner.”
+
+“No, no, Bish.”
+
+“Yes, Mulliner, it shall be returned to you. I have not the sum on my person, but I will forward you a cheque to your new address, The Vicarage, Steeple Mummery, Hants.”
+
+===Chinese===
+奥古斯丁窘迫地笑了笑。
+
+「不值一提，老主教，压根儿不值一提。」
+
+「我相信这事没有让你破费太多。就我对兄弟们的了解，这孩子不大可能分文不取地演完这场侠义的双簧。」
+
+「哦，不过两英镑（quid）。他要三英镑，叫我砍下来了。老实说，简直是岂有此理，」奥古斯丁愤然道。「那么简单轻松的一桩活计，张口要三英镑？我就是这么跟他说的。」
+
+「这笔钱会退还给你的，穆勒。」
+
+「别，别，老主教。」
+
+「要退，穆勒，一定会退给你。我身上没带着这笔款子，但我会把支票寄往你的新地址：汉普郡（Hants.）斯蒂普尔马默里，牧师住宅（The Vicarage）。」
+
+===Original===
+Augustine’s eyes filled with sudden tears. He grasped the other’s hand.
+
+“Bish,” he said in a choking voice, “I don’t know how to thank you. But﻿—have you considered?”
+
+“Considered?”
+
+“The wife of thy bosom. Deuteronomy 13:6. What will she say when you tell her?”
+
+The bishop’s eyes gleamed with a resolute light.
+
+“Mulliner,” he said, “the point you raise had not escaped me. But I have the situation well in hand. A bird of the air shall carry the voice, and that which hath wings shall tell the matter. Ecclesiastes 10:20. I shall inform her of my decision on the long-distance telephone.”
+
+===Chinese===
+奥古斯丁的眼中蓦地噙满泪水。他紧紧握住对方的手。
+
+「老主教，」他声音哽咽地说，「我不知道该怎么谢您。可是——您考虑周全了吗？」
+
+「考虑什么？」
+
+「您怀中的妻。《申命记》13:6。您去告诉她的时候，她会怎么说？」
+
+主教的眼中闪出一道决然的光。
+
+「穆勒，」他说，「你提出的这一点，并未逃过我的注意。但整个局面，我已稳稳掌握。空中的飞鸟必传扬声音，有翅膀的也必述说这事。《传道书》10:20。我将用长途电话，把我的决定通知她。」
+
 ## Came the Dawn / 黎明到来
 
 ===Original===
@@ -1355,6 +4335,2848 @@ He paused. His uncle’s eyes were protruding rather like those of a nameless cr
 他停了下来。他舅父的两只眼睛凸了出来，颇像一只无名爬行青蛙的眼睛。
 
 <!-- NEXT: “What’s all this?” said Mr. Briggs. -->
+
+## The Story of William / 威廉的故事
+
+===Original===
+Miss Postlethwaite, our able and vigilant barmaid, had whispered to us that the gentleman sitting over there in the corner was an American gentleman.
+
+“Comes from America,” added Miss Postlethwaite, making her meaning clearer.
+
+“From America?” echoed we.
+
+“From America,” said Miss Postlethwaite. “He’s an American.”
+
+Mr. Mulliner rose with an old-world grace. We do not often get Americans in the bar-parlour of the Anglers’ Rest. When we do, we welcome them. We make them realize that Hands Across the Sea is no mere phrase.
+
+===Chinese===
+我们那位能干机警的酒吧女侍波斯特尔思韦特小姐，早已悄悄知会我们：坐在那边角落里的那位先生，是一位美国先生。
+
+「从美国来的，」波斯特尔思韦特小姐补充道，把意思说得更清楚了些。
+
+「从美国来的？」我们齐声应道。
+
+「从美国来的，」波斯特尔思韦特小姐说。「他是位美国人。」
+
+穆勒先生带着旧式的儒雅起身相迎。垂钓者客栈的酒吧间里不常见到美国人。一旦来了，我们必热情欢迎，务必要让他们体会到：「越过海洋的握手」（Hands Across the Sea）绝不是一句空话。
+
+===Original===
+“Good evening, sir,” said Mr. Mulliner. “I wonder if you would care to join my friend and myself in a little refreshment?”
+
+“Very kind of you, sir.”
+
+“Miss Postlethwaite, the usual. I understand you are from the other side, sir. Do you find our English countryside pleasant?”
+
+“Delightful. Though, of course, if I may say so, scarcely to be compared with the scenery of my home State.”
+
+“What State is that?”
+
+“California,” replied the other, baring his head. “California, the Jewel State of the Union. With its azure sea, its noble hills, its eternal sunshine, and its fragrant flowers, California stands alone. Peopled by stalwart men and womanly women. …”
+
+===Chinese===
+「晚上好，先生，」穆勒先生说。「不知您可愿赏光，陪我和我的朋友小酌一番？」
+
+「多谢您的好意，先生。」
+
+「波斯特尔思韦特小姐，老规矩。我听说您是从大洋彼岸来的，先生。您觉得我们英国的乡间可还宜人？」
+
+「宜人得很。不过，当然啦，恕我直言，那是没法跟我家乡那个州的风景相比的。」
+
+「那是哪个州？」
+
+「加利福尼亚，」对方答道，一面摘帽致意。「加利福尼亚，联邦的宝石之州。蔚蓝的海洋，壮丽的群山，永恒的阳光，芬芳的花朵——加利福尼亚独步天下。那里生息着魁伟的男子汉和十足女人味的女人。……」
+
+===Original===
+“California would be all right,” said Mr. Mulliner, “if it wasn’t for the earthquakes.”
+
+Our guest started as though some venomous snake had bitten him.
+
+“Earthquakes are absolutely unknown in California,” he said, hoarsely.
+
+“What about the one in 1906?”
+
+“That was not an earthquake. It was a fire.”
+
+“An earthquake, I always understood,” said Mr. Mulliner. “My Uncle William was out there during it, and many a time has he said to me, ‘My boy, it was the San Francisco earthquake that won me a bride.’ ”
+
+===Chinese===
+「加利福尼亚倒也不错，」穆勒先生说，「可惜有地震。」
+
+我们这位客人猛然一惊，仿佛被什么毒蛇咬了一口。
+
+「加利福尼亚根本不知道地震为何物，」他声音嘶哑地说。
+
+「那 1906 年那一场呢？」
+
+「那不是地震。是火灾。」
+
+「据我一向的了解，是地震，」穆勒先生说。「我叔叔威廉当时正在那边，他不知多少次对我说过：『孩子，正是旧金山那场地震，替我赢来了一位新娘。』」
+
+===Original===
+“Couldn’t have been the earthquake. May have been the fire.”
+
+“Well, I will tell you the story, and you shall judge for yourself.”
+
+“I shall be glad to hear your story about the San Francisco fire,” said the Californian, courteously.
+
+===Chinese===
+「不可能是地震。兴许是那场大火。」
+
+「好吧，我把故事讲给你听，是非曲直，你自己评判。」
+
+「我很乐意听听您这个关于旧金山大火的故事，」那位加利福尼亚人彬彬有礼地说。
+
+---
+
+===Original===
+My Uncle William (said Mr. Mulliner) was returning from the East at the time. The commercial interests of the Mulliners had always been far-flung: and he had been over in China looking into the workings of a tea-exporting business in which he held a number of shares. It was his intention to get off the boat at San Francisco and cross the continent by rail. He particularly wanted to see the Grand Canyon of Arizona. And when he found that Myrtle Banks had for years cherished the same desire, it seemed to him so plain a proof that they were twin souls that he decided to offer her his hand and heart without delay.
+
+This Miss Banks had been a fellow-traveller on the boat all the way from Hong Kong; and day by day William Mulliner had fallen more and more deeply in love with her. So on the last day of the voyage, as they were steaming in at the Golden Gate, he proposed.
+
+I have never been informed of the exact words which he employed, but no doubt they were eloquent. All the Mulliners have been able speakers, and on such an occasion, he would, of course, have extended himself. When at length he finished, it seemed to him that the girl’s attitude was distinctly promising. She stood gazing over the rail into the water below in a sort of rapt way. Then she turned.
+
+===Chinese===
+我叔叔威廉（穆勒先生说）当时正从东方归来。穆勒家的生意素来铺得很远：他刚在中国盘桓，考察一家他握有不少股份的茶叶出口行的经营情形。他打算在旧金山下船，再乘火车横穿大陆。他特别想去看看亚利桑那大峡谷（Grand Canyon of Arizona）。而当他发现默特尔·班克斯（Myrtle Banks）多年来也怀着同样的夙愿时，他觉得这是两人灵魂相通的铁证，再明白不过，于是决定毫不迟延地向她奉上自己的手与心。
+
+这位班克斯小姐从香港起便一路与他同船；一天又一天，威廉·穆勒爱她爱得越来越深。于是在航程的最后一天，轮船正开进金门（the Golden Gate）的时候，他求了婚。
+
+他当时用的确切字句，始终无人向我转述，不过想必讲得颇为雄辩。穆勒家个个是能言之人，这种场合，他自然更是使出了浑身解数。待他终于说完，他觉得姑娘的态度分明颇有希望。她倚着栏杆，出神地俯望脚下的海水。随后她转过身来。
+
+===Original===
+“Mr. Mulliner,” she said, “I am greatly flattered and honoured by what you have just told me.” These things happened, you will remember, in the days when girls talked like that. “You have paid me the greatest compliment a man can bestow on a woman. And yet …”
+
+William Mulliner’s heart stood still. He did not like that “And yet—”
+
+“Is there another?” he muttered.
+
+“Well, yes, there is. Mr. Franklyn proposed to me this morning. I told him I would think it over.”
+
+There was a silence. William was telling himself that he had been afraid of that bounder Franklyn all along. He might have known, he felt, that Desmond Franklyn would be a menace. The man was one of those lean, keen, hawk-faced, Empire-building sort of chaps you find out East—the kind of fellow who stands on deck chewing his moustache with a faraway look in his eyes, and then, when the girl asks him what he is thinking about, draws a short, quick breath and says he is sorry to be so absentminded, but a sunset like that always reminds him of the day when he killed the four pirates with his bare hands and saved dear old Tuppy Smithers in the nick of time.
+
+===Chinese===
+「穆勒先生，」她说，「您刚才的一番话，令我深感荣幸、深受抬举。」诸位想必记得，这些事发生在姑娘们还那样说话的年代。「您给了我为男人所能给予女人的最大的恭维。可是……」
+
+威廉·穆勒的心停住了。他不喜欢这个「可是——」。
+
+「另有别人？」他喃喃道。
+
+「呃，是的，另有。弗兰克林先生今天早晨向我求婚了。我告诉他，我要考虑考虑。」
+
+一阵沉默。威廉心里正暗想，那个无赖弗兰克林，他早就一直提防着呢。他本该料到，他对自己说，德斯蒙德·弗兰克林（Desmond Franklyn）注定是个祸害。此人是你在东方常见的那种精瘦、锐利、鹰脸孔、建设帝国型的家伙——那种站在甲板上嚼着小胡子、眼里一片恍惚望远方的家伙；待到姑娘问他想什么，他便短促而急速地吸一口气，说抱歉自己如此心不在焉，只是那样的落日总会让他想起当年赤手空拳杀死四个海盗、千钧一发之际救下亲爱的老塔皮·史密瑟斯（Tuppy Smithers）的日子。
+
+===Original===
+“There is a great glamour about Mr. Franklyn,” said Myrtle Banks. “We women admire men who do things. A girl cannot help but respect a man who once killed three sharks with a Boy Scout pocketknife.”
+
+“So he says,” growled William.
+
+“He showed me the pocketknife,” said the girl, simply. “And on another occasion he brought down two lions with one shot.”
+
+William Mulliner’s heart was heavy, but he struggled on.
+
+“Very possibly he may have done these things,” he said, “but surely marriage means more than this. Personally, if I were a girl, I would go rather for a certain steadiness and stability of character. To illustrate what I mean, did you happen to see me win the Egg-and-Spoon race at the ship’s sports? Now there, it seems to me, in what I might call microcosm, was an exhibition of all the qualities a married man most requires—intense coolness, iron resolution, and a quiet, unassuming courage. The man who under test conditions has carried an egg once and a half times round a deck in a small spoon is a man who can be trusted.”
+
+===Chinese===
+「弗兰克林先生身上有一种了不起的魅力，」默特尔·班克斯说。「我们女人钦佩做大事的男人。一个曾用一把童子军小刀杀死三条鲨鱼的男人，姑娘家不由得不敬重。」
+
+「他是这么说的罢了，」威廉咕哝道。
+
+「他把那把小刀拿给我看过，」姑娘坦率地说。「还有一回，他一枪放倒了两头狮子。」
+
+威廉·穆勒心头沉重，但他挣扎着说下去。
+
+「这些事他也许真做过，」他说，「可婚姻的意义，想必远不止于此。依我个人之见，我若是个姑娘，宁可看重一种沉稳坚牢的性格。举个例说明我的意思：船上运动会那场运蛋赛跑（Egg-and-Spoon race），您可碰巧看见我夺魁了？在我看来，那可算得上一个缩影，把已婚男子最需要的全部品质展览无遗——极度的冷静，钢铁般的决断，和一种安静而不事张扬的勇气。一个在测验条件下用小勺托着鸡蛋绕甲板一周半的男人，是靠得住的男人。」
+
+===Original===
+She seemed to waver, but only for a moment.
+
+“I must think,” she said. “I must think.”
+
+“Certainly,” said William. “You will let me see something of you at the hotel, after we have landed?”
+
+“Of course. And if—I mean to say, whatever happens, I shall always look on you as a dear, dear friend.”
+
+“M’yes,” said William Mulliner.
+
+===Chinese===
+她似乎动摇了，但只动摇了一瞬。
+
+「我得想想，」她说。「我得想想。」
+
+「当然，」威廉说。「上了岸之后，在旅馆里，你能容我常常见见你吗？」
+
+「当然。而且如果——我是说，无论发生什么，我永远把你当作一位亲爱的、亲爱的朋友。」
+
+「唔——是啊，」威廉·穆勒说。
+
+---
+
+===Original===
+For three days my Uncle William’s stay in San Francisco was as pleasant as could reasonably be expected, considering that Desmond Franklyn was also stopping at his and Miss Banks’s hotel. He contrived to get the girl to himself to quite a satisfactory extent; and they spent many happy hours together in the Golden Gate Park and at the Cliff House, watching the seals basking on the rocks. But on the evening of the third day the blow fell.
+
+“Mr. Mulliner,” said Myrtle Banks, “I want to tell you something.”
+
+“Anything,” breathed William tenderly, “except that you are going to marry that perisher Franklyn.”
+
+“But that is exactly what I was going to tell you, and I must not let you call him a perisher, for he is a very brave, intrepid man.”
+
+“When did you decide on this rash act?” asked William dully.
+
+“Scarcely an hour ago. We were talking in the garden, and somehow or other we got on to the subject of rhinoceroses. He then told me how he had once been chased up a tree by a rhinoceros in Africa and escaped by throwing pepper in the brute’s eyes. He most fortunately chanced to be eating his lunch when the animal arrived, and he had a hard-boiled egg and the pepper-pot in his hands. When I heard this story, like Desdemona, I loved him for the dangers he had passed, and he loved me that I did pity them. The wedding is to be in June.”
+
+===Chinese===
+我叔叔威廉在旧金山盘桓的头三天，日子过得算得上如意——考虑到德斯蒙德·弗兰克林也下榻在他和班克斯小姐同住的那家旅馆。他想方设法把姑娘独占到了相当令人满意的程度；两人在金门公园（Golden Gate Park）和悬崖屋（Cliff House）共度了许多快活时辰，看海豹在礁石上晒太阳。可是第三天傍晚，打击落了下来。
+
+「穆勒先生，」默特尔·班克斯说，「我有件事要告诉你。」
+
+「什么都行，」威廉温柔地低声道，「只要不是你要嫁给那个讨厌鬼弗兰克林。」
+
+「可我正要告诉你的就是这个。而且我不能听你叫他讨厌鬼，因为他是个非常勇敢无畏的人。」
+
+「这件鲁莽事，你是什么时候定下的？」威廉木然问。
+
+「还不到一个钟头。我们正在花园里说话，不知怎么就谈到了犀牛。他于是告诉我，他有一次在非洲被一头犀牛追上了树，靠往那畜生的眼睛里撒胡椒才逃了出来。那动物赶到时，他恰好正在吃午饭，手里正拿着一枚白煮蛋和一只胡椒瓶，真是万幸。听了这个故事，我就像苔丝狄蒙娜（Desdemona）一样，为了他所经历的患难而爱他，他也为了我对这些患难的怜惜而爱我。婚礼定在六月。」
+
+===Original===
+William Mulliner ground his teeth in a sudden access of jealous rage.
+
+“Personally,” he said, “I consider that the story you have just related reveals this man Franklyn in a very dubious—I might almost say sinister—light. On his own showing, the leading trait in his character appears to be cruelty to animals. The fellow seems totally incapable of meeting a shark or a rhinoceros or any other of our dumb friends without instantly going out of his way to inflict bodily injury on it. The last thing I would wish is to be indelicate, but I cannot refrain from pointing out that, if your union is blessed, your children will probably be the sort of children who kick cats and tie tin cans to dogs’ tails. If you take my advice, you will write the man a little note, saying that you are sorry but you have changed your mind.”
+
+The girl rose in a marked manner.
+
+“I do not require your advice, Mr. Mulliner,” she said, coldly. “And I have not changed my mind.”
+
+Instantly William Mulliner was all contrition. There is a certain stage in the progress of a man’s love when he feels like curling up in a ball and making little bleating noises if the object of his affections so much as looks squiggle-eyed at him; and this stage my Uncle William had reached. He followed her as she paced proudly away through the hotel lobby, and stammered incoherent apologies. But Myrtle Banks was adamant.
+
+===Chinese===
+威廉·穆勒妒火攻心，猛地咬起牙来。
+
+「依我看，」他说，「你刚才讲的这个故事，把这位弗兰克林照得十分可疑——简直可以说阴森。照他自己的陈述，他性格里的头号特点似乎是对动物施暴。这家伙碰上一条鲨鱼、一头犀牛，或我们任何别的一位哑巴朋友，似乎都非要特意绕道加以肉体伤害不可。我最不愿失礼，可我不由得不指出：倘若你们的结合蒙受祝福，你们的孩子多半会是那种踢猫、往狗尾巴上拴铁皮罐的孩子。你要是听我的劝，就给那人写一张小字条，说你很抱歉，可你改了主意。」
+
+姑娘以一种引人注目的方式站起身来。
+
+「我不需要你的忠告，穆勒先生，」她冷冷地说。「我也没有改主意。」
+
+威廉·穆勒霎时悔恨交加。男人的爱情进展到某个阶段，意中人哪怕只是斜眼瞟他一下，他都想蜷成一个球，发出小羊似的咩咩声；我叔叔威廉此刻正到了这个阶段。她昂首阔步穿过旅馆大堂而去，他一路跟随，结结巴巴地道歉，语无伦次。可默特尔·班克斯毫不动摇。
+
+===Original===
+“Leave me, Mr. Mulliner,” she said, pointing at the revolving door that led into the street. “You have maligned a better man than yourself, and I wish to have nothing more to do with you. Go!”
+
+William went, as directed. And so great was the confusion of his mind that he got stuck in the revolving door and had gone round in it no fewer than eleven times before the hall-porter came to extricate him.
+
+“I would have removed you from the machinery earlier, sir,” said the hall-porter deferentially, having deposited him safely in the street, “but my bet with my mate in there called for ten laps. I waited till you had completed eleven so that there should be no argument.”
+
+===Chinese===
+「离开我，穆勒先生，」她指着通向大街的旋转门说。「你诽谤了一个比你自己高尚的人，我不愿再与你有什么瓜葛。去吧！」
+
+威廉遵命去了。他的心绪乱到了那步田地，以至于卡在了旋转门里，在里面转了不下十一圈，门房才来把他解脱出去。
+
+「我本想早些把您从这部机器里弄出来的，先生，」门房把他安然安置到街上之后，恭恭敬敬地说，「可是我和里头我的伙计打的赌，赌的是十圈。我等您转满十一圈，免得起争执。」
+
+===Original===
+William looked at him dazedly.
+
+“Hall-porter,” he said.
+
+“Sir?”
+
+“Tell me, hall-porter,” said William, “suppose the only girl you have ever loved had gone and got engaged to another, what would you do?”
+
+The hall-porter considered.
+
+===Chinese===
+威廉茫然地望着他。
+
+「门房，」他说。
+
+「先生？」
+
+「告诉我，门房，」威廉说，「假如你此生唯一爱过的姑娘跟别人跑了、订了婚，你会怎么办？」
+
+门房思索起来。
+
+===Original===
+“Let me get this right,” he said. “The proposition is, if I have followed you correctly, what would I do supposing the Jane on whom I had always looked as a steady mamma had handed me the old skimmer and told me to take all the air I needed because she had gotten another sweetie?”
+
+“Precisely.”
+
+“Your question is easily answered,” said the hall-porter. “I would go around the corner and get me a nice stiff drink at Mike’s Place.”
+
+“A drink?”
+
+“Yes, sir. A nice stiff one.”
+
+“At where did you say?”
+
+“Mike’s Place, sir. Just round the corner. You can’t miss it.”
+
+William thanked him and walked away. The man’s words had started a new, and in many ways interesting, train of thought. A drink? And a nice stiff one? There might be something in it.
+
+===Chinese===
+「让我把这问题理清楚，」他说。「依我的理解，您的命题是：假如我一直当作固定相好的那位姑娘塞给我一顶旧草帽，叫我爱吸多少空气就吸多少，因为她另外找了个甜心——我会怎么办？」
+
+「正是。」
+
+「您这问题好答得很，」门房说。「我会转过街角，到迈克酒馆（Mike’s Place）去给自己来一杯够劲的烈酒。」
+
+「烈酒？」
+
+「是的，先生。一杯够劲的。」
+
+「你说是在哪儿来着？」
+
+「迈克酒馆，先生。就在拐角上。您不会错过的。」
+
+威廉谢过他，走开了。此人的话启动了一串崭新的、从多方面看都耐人寻味的思路。一杯烈酒？还是够劲的？这里头说不定有些名堂。
+
+===Original===
+William Mulliner had never tasted alcohol in his life. He had promised his late mother that he would not do so until he was either twenty-one or forty-one—he could never remember which. He was at present twenty-nine; but wishing to be on the safe side in case he had got his figures wrong, he had remained a teetotaller. But now, as he walked listlessly along the street towards the corner, it seemed to him that his mother in the special circumstances could not reasonably object if he took a slight snort. He raised his eyes to heaven, as though to ask her if a couple of quick ones might not be permitted; and he fancied that a faint, far-off voice whispered, “Go to it!”
+
+And at this moment he found himself standing outside a brightly-lighted saloon.
+
+For an instant he hesitated. Then, as a twinge of anguish in the region of his broken heart reminded him of the necessity for immediate remedies, he pushed open the swing doors and went in.
+
+The principal feature of the cheerful, brightly-lit room in which he found himself was a long counter, at which were standing a number of the citizenry, each with an elbow on the woodwork and a foot upon the neat brass rail which ran below. Behind the counter appeared the upper section of one of the most benevolent and kindly-looking men that William had ever seen. He had a large smooth face, and he wore a white coat, and he eyed William, as he advanced, with a sort of reverent joy.
+
+===Chinese===
+威廉·穆勒平生从未尝过酒。他向已故的母亲许诺过，不满二十一岁——或是四十一岁——绝不沾杯，两个数目他永远记不清是哪一个。他今年二十九岁；但为了保险起见，以防自己记错了数字，他一直是滴酒不沾。可此刻，他无精打采地沿着街道朝拐角走去，只觉处此特殊情形，母亲若不许他小小来上一口，未免不近情理。他抬眼望天，仿佛在问她，速饮两杯可否获准；他恍惚觉得一个轻微而遥远的声音在低语：「去吧！」
+
+而就在这时，他发现自己正站在一家灯火通明的酒馆门外。
+
+他迟疑了片刻。随后，碎心一带一阵剧痛，提醒他必须立即施治，他便推开弹簧门，走了进去。
+
+他置身其间的这间欢快明亮的屋子，主要特色是一条长长的柜台，柜台前站着若干位市民，人人一只胳膊肘支在台面上，一只脚踩在台下那根整洁的黄铜横档上。柜台后面，露出威廉平生所见过的最慈眉善目的男子之一的上半截。此人有一张光滑的大脸，穿一件白外套；威廉往前走时，他以一种近乎虔诚的喜悦打量着威廉。
+
+===Original===
+“Is this Mike’s Place?” asked William.
+
+“Yes, sir,” replied the white-coated man.
+
+“Are you Mike?”
+
+“No, sir. But I am his representative, and have full authority to act on his behalf. What can I have the pleasure of doing for you?”
+
+The man’s whole attitude made him seem so like a large-hearted elder brother that William felt no diffidence about confiding in him. He placed an elbow on the counter and a foot on the rail, and spoke with a sob in his voice.
+
+“Suppose the only girl you had ever loved had gone and got engaged to another, what in your view would best meet the case?”
+
+The gentlemanly bartender pondered for some moments.
+
+“Well,” he replied at length, “I advance it, you understand, as a purely personal opinion, and I shall not be in the least offended if you decide not to act upon it; but my suggestion—for what it is worth—is that you try a Dynamite Dewdrop.”
+
+===Chinese===
+「这里是迈克酒馆吗？」威廉问。
+
+「是的，先生，」白衣人答道。
+
+「你是迈克吗？」
+
+「不是，先生。但我是他的代表，拥有全权，代他行事。能有幸为您效什么劳呢？」
+
+此人的整个做派像极了一位宅心仁厚的大哥，威廉便毫无顾虑地向他吐露心事。他一只胳膊肘支上柜台，一只脚踩上铜横档，开口时嗓音里带着呜咽。
+
+「假如你此生唯一爱过的姑娘跟别人订了婚，依您看，怎样处置最对症？」
+
+这位绅士派头的酒保沉吟片刻。
+
+「好吧，」他终于答道，「您要明白，我提出的纯属个人意见，您若决定不予采纳，我丝毫不会见怪；不过我的建议——值多少听凭掂量——是您来一杯『炸药露珠』（Dynamite Dewdrop）。」
+
+===Original===
+One of the crowd that had gathered sympathetically round shook his head. He was a charming man with a black eye, who had shaved on the preceding Thursday.
+
+“Much better give him a Dreamland Special.”
+
+A second man, in a sweater and a cloth cap, had yet another theory.
+
+“You can’t beat an Undertaker’s Joy.”
+
+They were all so perfectly delightful and appeared to have his interests so unselfishly at heart that William could not bring himself to choose between them. He solved the problem in diplomatic fashion by playing no favourites and ordering all three of the beverages recommended.
+
+The effect was instantaneous and gratifying. As he drained the first glass, it seemed to him that a torchlight procession, of whose existence he had hitherto not been aware, had begun to march down his throat and explore the recesses of his stomach. The second glass, though slightly too heavily charged with molten lava, was extremely palatable. It helped the torchlight procession along by adding to it a brass band of singular power and sweetness of tone. And with the third somebody began to touch off fireworks inside his head.
+
+===Chinese===
+同情地围拢过来的人堆里，有一位摇了摇头。他是位可爱的先生，一只眼眶乌青，上回刮脸还是上星期四的事。
+
+「不如给他一杯『梦乡特饮』（Dreamland Special）。」
+
+第二位是个穿运动衫、戴布帽子的，另有一套理论。
+
+「什么也敌不过一杯『送葬人之乐』（Undertaker’s Joy）。」
+
+他们个个那么招人喜欢，又似乎那样不谋私利地把他的利益放在心上，威廉实在无法在他们中间取舍。他以外交方式解决了难题：不偏袒任何一方，把推荐的三种酒全都点了。
+
+效果立竿见影，令人满意。第一杯饮尽，他便觉得一列火把游行的队伍——他此前全然不知其存在——已开始沿他的喉咙进发，去勘察他胃里的犄角旮旯。第二杯虽则熔岩的含量略微偏高，口味却极其甘美。它给火把游行队伍添了一支音量非凡、音色甜美的铜管乐队，为之助行。到第三杯，有人开始在他脑袋里点烟火了。
+
+===Original===
+William felt better—not only spiritually but physically. He seemed to himself to be a bigger, finer man, and the loss of Myrtle Banks had somehow in a flash lost nearly all its importance. After all, as he said to the man with the black eye, Myrtle Banks wasn’t everybody.
+
+“Now what do you recommend?” he asked the man with the sweater, having turned the last glass upside down.
+
+The other mused, one forefinger thoughtfully pressed against the side of his face.
+
+“Well, I’ll tell you,” he said. “When my brother Elmer lost his girl, he drank straight rye. Yes, sir. That’s what he drank—straight rye. ‘I’ve lost my girl,’ he said, ‘and I’m going to drink straight rye.’ That’s what he said. Yes, sir, straight rye.”
+
+“And was your brother Elmer,” asked William, anxiously, “a man whose example in your opinion should be followed? Was he a man you could trust?”
+
+“He owned the biggest duck-farm in the southern half of Illinois.”
+
+“That settles it,” said William. “What was good enough for a duck who owned half Illinois is good enough for me. Oblige me,” he said to the gentlemanly bartender, “by asking these gentlemen what they will have, and start pouring.”
+
+===Chinese===
+威廉觉得好受多了——不但精神上，连肉体上也是。他自觉是个更高大、更出色的男人，而失去默特尔·班克斯这件事，不知怎的，一霎时几乎全失了分量。毕竟，正如他对那位乌眼青先生所说，默特尔·班克斯又不是什么天下无双的人物。
+
+「现在你推荐什么？」他把最后一只杯子倒转过来，问那位穿运动衫的。
+
+对方沉吟起来，一根食指若有所思地抵着脸侧。
+
+「好吧，我告诉你，」他说。「我兄弟埃尔默（Elmer）丢了姑娘那阵子，他喝纯黑麦威士忌（straight rye）。是的，先生。他喝的就是这个——纯黑麦威士忌。『我丢了姑娘，』他说，『所以我要喝纯黑麦威士忌。』他就是这么说的。是的，先生，纯黑麦威士忌。」
+
+「那你兄弟埃尔默，」威廉急切地问，「依你看是个值得效法的人吗？是个靠得住的人吗？」
+
+「他拥有伊利诺伊州南半部最大的养鸭场。」
+
+「这就定了，」威廉说。「对一只拥有半个伊利诺伊的鸭子够好的东西，对我也就够好了。劳驾，」他对那位绅士派头的酒保说，「问问这几位先生喝什么，然后就开始斟。」
+
+===Original===
+The bartender obeyed, and William, having tried a pint or two of the strange liquid just to see if he liked it, found that he did, and ordered some. He then began to move about among his new friends, patting one on the shoulder, slapping another affably on the back, and asking a third what his Christian name was.
+
+“I want you all,” he said, climbing on to the counter so that his voice should carry better, “to come and stay with me in England. Never in my life have I met men whose faces I liked so much. More like brothers than anything is the way I regard you. So just you pack up a few things and come along and put up at my little place for as long as you can manage. You particularly, my dear old chap,” he added, beaming at the man in the sweater.
+
+“Thanks,” said the man with the sweater.
+
+“What did you say?” said William.
+
+“I said, ‘Thanks.’ ”
+
+William slowly removed his coat and rolled up his shirtsleeves.
+
+===Chinese===
+酒保照办。威廉先试饮了一两品脱那陌生的液体，只为看看自己喜欢不喜欢，结果发现喜欢，便又点了一些。随后他开始在新朋友中间走动，拍拍这位的肩，亲亲热热捶捶那位背，再问问第三位的教名叫什么。
+
+「我希望你们大家，」他说着爬上柜台，好让声音传得更远，「都到英国来，住到我家去。我平生从没见过这么合我心意的面孔。在我眼里，你们与其说像别的，不如说更像兄弟。所以尽管收拾几件行李，来我那小地方住下，能住多久住多久。尤其是你，亲爱的老伙计，」他喜滋滋地望着那个穿运动衫的，补了一句。
+
+「多谢，」穿运动衫的说。
+
+「你说什么？」威廉说。
+
+「我说，『多谢。』」
+
+威廉慢条斯理地脱下外衣，卷起衬衫袖子。
+
+===Original===
+“I call you gentlemen to witness,” he said, quietly, “that I have been grossly insulted by this gentleman who has just grossly insulted me. I am not a quarrelsome man, but if anybody wants a row they can have it. And when it comes to being cursed and sworn at by an ugly bounder in a sweater and a cloth cap, it is time to take steps.”
+
+And with these spirited words William Mulliner sprang from the counter, grasped the other by the throat, and bit him sharply on the right ear. There was a confused interval, during which somebody attached himself to the collar of William’s waistcoat and the seat of William’s trousers, and then a sense of swift movement and rush of cool air.
+
+William discovered that he was seated on the pavement outside the saloon. A hand emerged from the swing door and threw his hat out. And he was alone with the night and his meditations.
+
+===Chinese===
+「我请诸位先生做证，」他不动声色地说，「我遭到了这位先生的粗暴侮辱，就是刚才粗暴侮辱了我的这位。我不是好斗的人，可谁想吵架，尽管来。至于被一个穿运动衫、戴布帽子的丑八怪无赖破口咒骂，那就该采取措施了。」
+
+说完这番豪气干云的话，威廉·穆勒从柜台上一跃而下，掐住对方的喉咙，照他右耳狠狠咬了一口。接下来是一阵乱糟糟的光景，其间有人攀上了威廉马甲的领子和威廉裤子的后裆，再往后便是一阵疾速的移动和一股清凉的气流。
+
+威廉发觉自己坐在了酒馆外的人行道上。一只手从弹簧门里探出来，把他的帽子扔了出来。他独自与黑夜和满腹心事相对。
+
+===Original===
+These were, as you may suppose, of a singularly bitter nature. Sorrow and disillusionment racked William Mulliner like a physical pain. That his friends inside there, in spite of the fact that he had been all sweetness and light and had not done a thing to them, should have thrown him out into the hard street was the saddest thing he had ever heard of; and for some minutes he sat there, weeping silently.
+
+Presently he heaved himself to his feet and, placing one foot with infinite delicacy in front of the other, and then drawing the other one up and placing it with infinite delicacy in front of that, he began to walk back to his hotel.
+
+At the corner he paused. There were some railings on his right. He clung to them and rested awhile.
+
+===Chinese===
+诸位可以想见，这心事苦涩透顶。悲伤与幻灭像肉体的疼痛一样折磨着威廉·穆勒。里头那些朋友，尽管他对他们一向和和气气、光明磊落，一件事也没对他们做过，竟把他扔到了坚硬的大街上——这是他生平所闻最悲惨的事；有那么几分钟，他坐在那里，无声地垂泪。
+
+过了一会儿，他撑着站起身来，先把一只脚无限小心地放到另一只脚前面，再把另一只脚收上来、无限小心地放到那只脚前面，如此这般，开始走回他的旅馆去。
+
+到拐角处他停了下来。右手边有一道铁栏杆。他攀住栏杆，歇息了片刻。
+
+===Original===
+The railings to which William Mulliner had attached himself belonged to a brownstone house of the kind that seems destined from the first moment of its building to receive guests, both resident and transient, at a moderate weekly rental. It was, in fact, as he would have discovered had he been clear-sighted enough to read the card over the door, Mrs. Beulah O’Brien’s Theatrical Boardinghouse (“A Home From Home—No Cheques Cashed—This Means You”).
+
+But William was not in the best of shape for reading cards. A sort of mist had obscured the world, and he was finding it difficult to keep his eyes open. And presently, his chin wedged into the railings, he fell into a dreamless sleep.
+
+He was awakened by light flashing in his eyes; and, opening them, saw that a window opposite where he was standing had become brightly illuminated. His slumbers had cleared his vision; and he was able to observe that the room into which he was looking was a dining-room. The long table was set for the evening meal; and to William, as he gazed, the sight of that cosy apartment, with the gaslight falling on the knives and forks and spoons, seemed the most pathetic and poignant that he had ever beheld.
+
+===Chinese===
+威廉·穆勒攀住的这道栏杆，属于一幢褐石宅子——那种从落成之初便似乎命中注定要以适中的周租金接待房客（常住的、暂住的都收）的房子。实际上，倘若他当时眼力够好，看得清门上那张卡片，就会发现这是比尤拉·奥布赖恩太太（Mrs. Beulah O’Brien）的戏剧界寄宿公寓（「家外之家——本店不兑现支票——说的就是你」）。
+
+可威廉当时的状态，实在不适宜读卡片。一层雾似的东西遮蔽了世界，他连把眼睛睁着都觉得吃力。不多时，下巴嵌进栏杆缝里，他坠入了无梦的酣睡。
+
+一道亮光晃进眼睛，把他弄醒了；他睁开眼，看见自己站处对面的一扇窗子已变得灯火通明。这一觉涤清了他的视力；他能看清自己望进的那间屋子是间餐室。长桌上摆好了晚饭；在凝望的威廉眼里，那温馨居室的景象——煤气灯光落在刀叉汤匙上——是他平生所见最凄楚、最锥心的一幕。
+
+===Original===
+A mood of the most extreme sentimentality now had him in its grip. The thought that he would never own a little home like that racked him from stem to stern with an almost unbearable torment. What, argued William, clinging to the railings and crying weakly, could compare, when you came right down to it, with a little home? A man with a little home is all right, whereas a man without a little home is just a bit of flotsam on the ocean of life. If Myrtle Banks had only consented to marry him, he would have had a little home. But she had refused to marry him, so he would never have a little home. What Myrtle Banks wanted, felt William, was a good swift clout on the side of the head.
+
+The thought pleased him. He was feeling physically perfect again now, and seemed to have shaken off completely the slight indisposition from which he had been suffering. His legs had lost their tendency to act independently of the rest of his body. His head felt clearer, and he had a sense of overwhelming strength. If ever, in short, there was a moment when he could administer that clout on the side of the head to Myrtle Banks as it should be administered, that moment was now.
+
+He was on the point of moving off to find her and teach her what it meant to stop a man like himself from having a little home, when someone entered the room into which he was looking, and he paused to make further inspection.
+
+===Chinese===
+此刻，一种登峰造极的多愁善感把他攥在手心。一想到自己永远不能拥有一座那样的小小的家，他便从头到尾受着近乎难忍的煎熬。威廉攀着栏杆，虚弱地哭着，论证道：归根结底，还有什么能同一个小小的家相比呢？有小小家的男人样样都好，没有小小家的男人不过是人生汪洋上的一小片浮木。倘若默特尔·班克斯肯嫁给他，他就会有一座小小的家。可她拒绝嫁给他，所以他永远不会有小小的家了。威廉觉得，默特尔·班克斯想要的，就是在脑袋侧面挨一记又快又狠的巴掌。
+
+这念头使他心花怒放。他此刻自觉体魄完好如初，先前那点小小不适似乎已彻底抖落。双腿不再有脱离全身各自为政的倾向。头脑清明，他浑身涌起一股压倒性的力气。简而言之，倘若世上真有一个时刻，能让他把那记巴掌照应有的力度赏到默特尔·班克斯的脑袋侧面，此时便是。
+
+他正要动身去找她，教一教她：拦着一个像他这样的男人置办小小的家，是什么下场——忽见有人走进他望着的那间屋子，他便停下来进一步察看。
+
+===Original===
+The new arrival was a coloured maidservant. She staggered to the head of the table beneath the weight of a large tureen containing, so William suspected, hash. A moment later a stout woman with bright golden hair came in and sat down opposite the tureen.
+
+The instinct to watch other people eat is one of the most deeply implanted in the human bosom, and William lingered, intent. There was, he told himself, no need to hurry. He knew which was Myrtle’s room in the hotel. It was just across the corridor from his own. He could pop in any time, during the night, and give her that clout. Meanwhile, he wanted to watch these people eat hash.
+
+And then the door opened again, and there filed into the room a little procession. And William, clutching the railings, watched it with bulging eyes.
+
+===Chinese===
+新来的是个黑人女仆。她被一大盆沉甸甸的东西压得摇摇晃晃，走到桌子首位——盆里盛的是什么，威廉猜是杂烩肉丁（hash）。片刻之后，一位满头亮金色头发的胖太太走进来，在大盆对面落了座。
+
+看别人吃饭的本能，是人类胸中根植最深的本能之一，威廉凝神留驻，不忍离去。犯不着忙，他对自己说。他知道默特尔在旅馆里住的是哪间房。就在他自己房间的走廊对面。夜里无论何时他都可以摸进去，赏她那记巴掌。眼下嘛，他要看这些人吃杂烩肉丁。
+
+接着门又开了，一小队人鱼贯走进屋来。威廉紧抓栏杆，瞪圆眼睛望着。
+
+===Original===
+The procession was headed by an elderly man in a check suit with a carnation in his buttonhole. He was about three feet six in height, though the military jauntiness with which he carried himself made him seem fully three feet seven. He was followed by a younger man who wore spectacles and whose height was perhaps three feet four. And behind these two came, in single file, six others, scaling down by degrees until, bringing up the rear of the procession, there entered a rather stout man in tweeds and bedroom slippers who could not have measured more than two feet eight.
+
+They took their places at the table. Hash was distributed to all. And the man in tweeds, having inspected his plate with obvious relish, removed his slippers and, picking up his knife and fork with his toes, fell to with a keen appetite.
+
+William Mulliner uttered a soft moan, and tottered away.
+
+It was a black moment for my Uncle William. Only an instant before he had been congratulating himself on having shaken off the effects of his first indulgence in alcohol after an abstinence of twenty-nine years; but now he perceived that he was still intoxicated.
+
+Intoxicated? The word did not express it by a mile. He was oiled, boiled, fried, plastered, whiffled, sozzled, and blotto. Only by the exercise of the most consummate caution and address could he hope to get back to his hotel and reach his bedroom without causing an open scandal.
+
+===Chinese===
+队伍打头的是位上年纪的先生，穿格子西装，扣眼里插一朵康乃馨。他身高约莫三英尺六，不过那股军人的飒爽劲儿让他显得足有三英尺七。跟在他后面的是位戴眼镜的较年轻男子，身高大约三英尺四。这两位身后又单列跟着六位，个头逐级递减，直到给队伍殿后进场的——一位穿粗花呢衣服和卧室拖鞋的微胖先生，其身高怎么量也量不过二英尺八。
+
+众人在桌旁各就各位。杂烩肉丁分发到每个人手上。那位穿粗花呢的先生把盘中之餐津津有味地端详一番，脱掉拖鞋，用脚趾拿起刀叉，胃口极好地大吃起来。
+
+威廉·穆勒发出一声轻轻的呻吟，踉踉跄跄地走开了。
+
+这对我叔叔威廉来说，是一个黑暗的时刻。就在片刻之前，他还庆幸自己摆脱了戒酒二十九年后初次纵酒的后果；可现在他看清了：他仍然醉着。
+
+醉着？这个词差了何止十万八千里。他是醺了、煮了、煎了、糊了、飘了、泡烂了、不省人事了。唯有使出炉火纯青的谨慎与手腕，他才有望回到旅馆、进得卧房，而不闹出一场公开的丑闻。
+
+===Original===
+Of course, if his walk that night had taken him a few yards farther down the street than the door of Mike’s Place, he would have seen that there was a very simple explanation of the spectacle which he had just witnessed. A walk so extended would have brought him to the San Francisco Palace of Varieties, outside which large posters proclaimed the exclusive engagement for two weeks of
+
+> **Murphy’s Midgets 
+
+ Bigger and Better Than Ever**
+
+But of the existence of these posters he was not aware; and it is not too much to say that the iron entered into William Mulliner’s soul.
+
+That his legs should have become temporarily unscrewed at the joints was a phenomenon which he had been able to bear with fortitude. That his head should be feeling as if a good many bees had decided to use it as a hive was unpleasant, but not unbearably so. But that his brain should have gone off its castors and be causing him to see visions was the end of all things.
+
+William had always prided himself on the keenness of his mental powers. All through the long voyage on the ship, when Desmond Franklyn had related anecdotes illustrative of his prowess as a man of Action, William Mulliner had always consoled himself by feeling that in the matter of brain he could give Franklyn three bisques and a beating any time he chose to start. And now, it seemed, he had lost even this advantage over his rival. For Franklyn, dull-witted clod though he might be, was not such an absolute minus quantity that he would imagine he had seen a man of two feet eight cutting up hash with his toes. That hideous depth of mental decay had been reserved for William Mulliner.
+
+===Chinese===
+当然了，倘若那天夜里他的脚步再往街那头多走几码、越过迈克酒馆的大门，他就会明白，方才目睹的景象有个再简单不过的解释。多走这么一段路，他就会走到旧金山杂耍剧场（San Francisco Palace of Varieties）门前，那里的巨幅海报宣告着为期两周的独家演出：
+
+> **墨菲家的小矮人（Murphy’s Midgets）
+
+ 比以往任何时候更大更好**
+
+可他并不知道这些海报的存在；可以毫不夸张地说，忧愤的铁，就此刺进了威廉·穆勒的灵魂。
+
+腿脚一时从关节处松了螺丝，这现象他还扛得住。脑袋觉得仿佛有一大群蜜蜂决定拿它当蜂箱，不好受，但并非忍无可忍。可大脑竟脱了脚轮、害他看见幻象，那就是万事皆休了。
+
+威廉一向自负心智敏锐。海上漫漫航程中，每当德斯蒙德·弗兰克林讲起他身为行动派男子汉的赫赫逸事，威廉·穆勒总是这样宽慰自己：论脑子，他哪天高兴开局，都能让弗兰克林三个让分，再把他痛打一顿。可如今，看来连这一项优势，他也输给了对手。因为弗兰克林虽然是个榆木脑袋，却还不至于是个绝对的负数，不至于以为自己看见了一个二英尺八的男人用脚趾切杂烩肉丁。那等骇人的心智朽坏的深度，是专门留给威廉·穆勒的。
+
+===Original===
+Moodily he made his way back to his hotel. In a corner of the Palm Room he saw Myrtle Banks deep in conversation with Franklyn, but all desire to give her a clout on the side of the head had now left him. With his chin sunk on his breast, he entered the elevator and was carried up to his room.
+
+Here as rapidly as his quivering fingers would permit, he undressed; and, climbing into the bed as it came round for the second time, lay for a space with wide-open eyes. He had been too shaken to switch his light off, and the rays of the lamp shone on the handsome ceiling which undulated above him. He gave himself up to thought once more.
+
+No doubt, he felt, thinking it over now, his mother had had some very urgent reason for withholding him from alcoholic drink. She must have known of some family secret, sedulously guarded from his infant ears—some dark tale of a fatal Mulliner taint. “William must never learn of this!” she had probably said when they told her the old legend of how every Mulliner for centuries back had died a maniac, victim at last to the fatal fluid. And tonight, despite her gentle care, he had found out for himself.
+
+He saw now that this derangement of his eyesight was only the first step in the gradual dissolution which was the Mulliner Curse. Soon his sense of hearing would go, then his sense of touch.
+
+===Chinese===
+他悻悻地走回旅馆。在棕榈厅（Palm Room）的一角，他看见默特尔·班克斯正与弗兰克林深谈，可赏她脑袋侧面一记巴掌的愿望，此刻已离他而去。他下巴抵在胸口，走进电梯，被送上了他的房间。
+
+进了房，他以颤抖的手指所能容许的最快速度脱了衣服；等那张床转悠到第二圈经过跟前时，他爬了进去，睁着眼睛躺了一会儿。他震得连灯也忘了关，灯光照着头顶那张波浪起伏的漂亮天花板。他再度沉入思索。
+
+如今细细想来，他觉得母亲当年不许他沾酒，必有一个万分紧迫的理由。她一定知道某桩家秘，从小便对他稚嫩的耳朵严加防范——某段穆勒家致命污点的黑故事。「千万不能让威廉知道！」当年有人向她讲起那则古老的传说——数百年来的历代穆勒，个个疯癫而死，到头来都做了这夺命液体的牺牲品——她多半是这样说的。而今晚，尽管有她温柔的呵护，他还是亲身发现了。
+
+他现在明白了，这次视力的错乱，不过是那逐步瓦解的「穆勒诅咒」的第一步。很快他的听觉就要失灵，然后是触觉。
+
+===Original===
+He sat up in bed. It seemed to him that, as he gazed at the ceiling, a considerable section of it had parted from the parent body and fallen with a crash to the floor.
+
+William Mulliner stared dumbly. He knew, of course, that it was an illusion. But what a perfect illusion! If he had not had the special knowledge which he possessed, he would have stated without fear of contradiction that there was a gap six feet wide above him and a mass of dust and plaster on the carpet below.
+
+And even as his eyes deceived him, so did his ears. He seemed to be conscious of a babel of screams and shouts. The corridor, he could have sworn, was full of flying feet. The world appeared to be all bangs and crashes and thuds. A cold fear gripped at William’s heart. His sense of hearing was playing tricks with him already.
+
+His whole being recoiled from making the final experiment, but he forced himself out of bed. He reached a finger towards the nearest heap of plaster and drew it back with a groan. Yes, it was as he feared, his sense of touch had gone wrong too. That heap of plaster, though purely a figment of his disordered brain, had felt solid.
+
+===Chinese===
+他在床上坐起来。他望着天花板，只见颇大的一块似乎脱离了母体，轰然砸落在地板上。
+
+威廉·穆勒呆呆地瞪着。他当然知道这是错觉。可多么完美的错觉！若非身怀他那份特别的知识，他准会毫无惧色地断言：头顶破着一个六英尺宽的窟窿，底下的地毯上积着一大摊灰土和石膏。
+
+眼睛骗他，耳朵也不甘落后。他仿佛听见一片尖叫与呐喊的鼎沸。走廊里——他可以起誓——满是飞奔的脚。整个世界似乎满是轰隆、哐当、砰砰。一阵冰冷的恐惧攫住了威廉的心。他的听觉已经开始捉弄他了。
+
+做最后一项试验，他的全身上下都在退缩，可他强迫自己下了床。他伸出一根手指，探向最近的一堆石膏，又呻吟着缩了回来。不错，正如他所惧，触觉也出了岔子。那堆石膏虽纯属他错乱头脑的虚构，摸上去却结结实实。
+
+===Original===
+So there it was. One little moderately festive evening at Mike’s Place, and the Curse of the Mulliners had got him. Within an hour of absorbing the first drink of his life, it had deprived him of his sight, his hearing, and his sense of touch. Quick service, felt William Mulliner.
+
+As he climbed back into bed, it appeared to him that two of the walls fell out. He shut his eyes, and presently sleep, which has been well called Tired Nature’s Sweet Restorer, brought oblivion. His last waking thought was that he imagined he had heard another wall go.
+
+William Mulliner was a sound sleeper, and it was many hours before consciousness returned to him. When he awoke, he looked about him in astonishment. The haunting horror of the night had passed; and now, though conscious of a rather severe headache, he knew that he was seeing things as they were.
+
+And yet it seemed odd to think that what he beheld was not the remains of some nightmare. Not only was the world slightly yellow and a bit blurred about the edges, but it had changed in its very essentials overnight. Where eight hours before there had been a wall, only an open space appeared, with bright sunlight streaming through it. The ceiling was on the floor, and almost the only thing remaining of what had been an expensive bedroom in a first-class hotel was the bed. Very strange, he thought, and very irregular.
+
+===Chinese===
+事情就这样成了。在迈克酒馆稍微快活了那么一个小小的夜晚，穆勒家的诅咒便逮住了他。平生第一杯酒下肚不出一个钟头，它已剥夺了他的视觉、听觉和触觉。服务真快捷，威廉·穆勒想。
+
+他爬回床上时，仿佛看见又有两面墙倒了出去。他闭上眼，不多时，那被人妙称为「疲惫天性的甜蜜修复师」的睡眠，带来了遗忘。他入睡前的最后一个念头是，他恍惚听见又一面墙倒了。
+
+威廉·穆勒睡觉一向沉实，过了好几个钟头，神志才回到他身上。醒来时，他诧异地环顾四周。昨夜那纠缠不去的恐怖已然过去；此刻，尽管意识到头相当痛，他知道自己是照事物的原样看东西了。
+
+然而，想到眼前所见并非某场噩梦的残迹，又未免古怪。这个世界不但微微发黄、四边有点模糊，还在一夜之间改了根本。八小时前立着墙的地方，如今只见一个豁口，明亮的阳光从那里流泻进来。天花板躺在了地板上，这间一流旅馆的昂贵卧房里，几乎硕果仅存的只剩那张床。好生古怪，他想，好生不合章法。
+
+===Original===
+A voice broke in upon his meditations.
+
+“Why, Mr. Mulliner!”
+
+William turned, and being, like all the Mulliners, the soul of modesty, dived abruptly beneath the bedclothes. For the voice was the voice of Myrtle Banks. And she was in his room!
+
+“Mr. Mulliner!”
+
+William poked his head out cautiously. And then he perceived that the proprieties had not been outraged as he had imagined. Miss Banks was not in his room, but in the corridor. The intervening wall had disappeared. Shaken, but relieved, he sat up in bed, the sheet drawn round his shoulders.
+
+===Chinese===
+一个声音打断了他的冥想。
+
+「哎呀，穆勒先生！」
+
+威廉转过身来，随即——像所有穆勒家的人一样，是谦逊的化身——一头扎进了被窝。因为那是默特尔·班克斯的声音。而她竟在他的房间里！
+
+「穆勒先生！」
+
+威廉小心翼翼地探出头来。这才看清，体统并未如他想象的那样遭到冒犯。班克斯小姐并不在他房里，而在走廊上。隔在中间的那面墙不见了。他心有余悸而又如释重负地在床上坐起，把床单拢在肩头。
+
+===Original===
+“You don’t mean to say you’re still in bed?” gasped the girl.
+
+“Why, is it awfully late?” said William.
+
+“Did you actually stay up here all through it?”
+
+“Through what?”
+
+“The earthquake.”
+
+“What earthquake?”
+
+“The earthquake last night.”
+
+“Oh, that earthquake?” said William, carelessly. “I did notice some sort of an earthquake. I remember seeing the ceiling come down and saying to myself, ‘I shouldn’t wonder if that wasn’t an earthquake.’ And then the walls fell out, and I said, ‘Yes, I believe it *is* an earthquake.’ And then I turned over and went to sleep.”
+
+===Chinese===
+「你该不会是说，你还躺在床上吧？」姑娘倒吸一口气道。
+
+「怎么，已经很晚了吗？」威廉说。
+
+「你当真就待在上头，从头到尾经历了整场？」
+
+「经历什么？」
+
+「地震。」
+
+「什么地震？」
+
+「昨天夜里的地震。」
+
+「哦，那场地震？」威廉漫不经心地说。「我确实觉察到某种地震。我记得看见天花板塌下来，还对自己说：『瞧这架势，搞不好就是地震。』接着墙倒了出去，我说：『不错，我相信*确实*是地震。』然后我翻了个身，睡着了。」
+
+===Original===
+Myrtle Banks was staring at him with eyes that reminded him partly of twin stars and partly of a snail’s.
+
+“You must be the bravest man in the world!”
+
+William gave a curt laugh.
+
+“Oh, well,” he said, “I may not spend my whole life persecuting unfortunate sharks with pocketknives, but I find I generally manage to keep my head fairly well in a crisis. We Mulliners are like that. We do not say much, but we have the right stuff in us.”
+
+He clutched his head. A sharp spasm had reminded him how much of the right stuff he had in him at that moment.
+
+“My hero!” breathed the girl, almost inaudibly.
+
+===Chinese===
+默特尔·班克斯直勾勾盯着他，那双眼睛一半让他想起孪生的星星，一半让他想起蜗牛的眼。
+
+「你准是天下最勇敢的人！」
+
+威廉短促地笑了一声。
+
+「哦，这个嘛，」他说，「我或许不曾把一辈子都花在拿小刀迫害倒霉的鲨鱼上，可我发觉，危机当头，我大体总能保持相当的镇定。我们穆勒家的人就是这样。话不多，可肚里有的是真货。」
+
+他一把抱住脑袋。一阵尖锐的抽痛提醒他，此刻他肚里又装着多少「真货」。
+
+「我的英雄！」姑娘几不可闻地低语道。
+
+===Original===
+“And how is your fiancé this bright, sunny morning?” asked William, nonchalantly. It was torture to refer to the man, but he must show her that a Mulliner knew how to take his medicine.
+
+She gave a little shudder.
+
+“I have no fiancé,” she said.
+
+“But I thought you told me you and Franklyn. …”
+
+“I am no longer engaged to Mr. Franklyn. Last night, when the earthquake started, I cried to him to help me; and he with a hasty ‘Some other time!’ over his shoulder, disappeared into the open like something shot out of a gun. I never saw a man run so fast. This morning I broke off the engagement.” She uttered a scornful laugh.
+
+===Chinese===
+「这个明媚晴朗的早晨，你的未婚夫可安好？」威廉漫不经意地问。提起那人形同酷刑，可他必须让她看看，穆勒家的人拿得起也放得下。
+
+她微微打了个寒噤。
+
+「我没有未婚夫了。」她说。
+
+「可我记得你跟我说过，你跟弗兰克林……」
+
+「我与弗兰克林先生的婚约已经解除了。昨夜地震来的时候，我呼喊他救我；他却撂下一句急匆匆的『改天再说！』，便像出膛的炮弹一样消失在了空地上。我从没见过跑得这么快的男人。今天早晨，我解除了婚约。」她发出一声轻蔑的笑。
+
+===Original===
+“Sharks and pocketknives! I don’t believe he ever killed a shark in his life.”
+
+“And even if he did,” said William, “what of it? I mean to say, how infrequently in married life must the necessity for killing sharks with pocketknives arise! What a husband needs is not some purely adventitious gift like that—a parlour trick, you might almost call it—but a steady character, a warm and generous disposition, and a loving heart.”
+
+“How true!” she murmured, dreamily.
+
+“Myrtle,” said William, “I would be a husband like that. The steady character, the warm and generous disposition, and the loving heart to which I have alluded are at your disposal. Will you accept them?”
+
+“I will,” said Myrtle Banks.
+
+===Chinese===
+「什么鲨鱼和小刀！我看他这辈子就没杀死过一条鲨鱼。」
+
+「就算杀死过，」威廉说，「又怎样？我是说，婚后生活里，需要用小刀杀鲨鱼的场合，得多么少之又少！做丈夫所需要的，不是那种纯属偶然得来的本事——那几乎可以叫作客厅戏法——而是沉稳的性格，温暖慷慨的性情，和一颗有爱的心。」
+
+「说得太对了！」她如梦如痴地喃喃道。
+
+「默特尔，」威廉说，「我愿做那样一个丈夫。我方才提到的那种沉稳性格、温暖慷慨的性情，和那颗有爱的心，悉数任你取用。你可愿意收下？」
+
+「我愿意。」默特尔·班克斯说。
+
+---
+
+===Original===
+And that (concluded Mr. Mulliner) is the story of my Uncle William’s romance. And you will readily understand, having heard it, how his eldest son, my cousin, J. S. F. E. Mulliner, got his name.
+
+“J. S. F. E.?” I said.
+
+“John San Francisco Earthquake Mulliner,” explained my friend.
+
+“There never was a San Francisco earthquake,” said the Californian. “Only a fire.”
+
+===Chinese===
+这就是（穆勒先生收尾道）我叔叔威廉那段罗曼史的故事。诸位听了自然明白，他的长子、我的堂弟 J. S. F. E. 穆勒，这名字是怎么来的。
+
+「J. S. F. E.？」我说。
+
+「约翰·旧金山·地震·穆勒（John San Francisco Earthquake Mulliner），」我的朋友解释道。
+
+「压根儿就没有过什么旧金山地震，」那位加利福尼亚人说。「只有一场大火。」
+
+## Portrait of a Disciplinarian / 一位严师的画像
+
+===Original===
+It was with something of the relief of fogbound city-dwellers who at last behold the sun that we perceived, on entering the bar-parlour of the Anglers’ Rest, that Mr. Mulliner was seated once more in the familiar chair. For some days he had been away, paying a visit to an old nurse of his down in Devonshire: and there was no doubt that in his absence the tide of intellectual conversation had run very low.
+
+“No,” said Mr. Mulliner, in answer to a question as to whether he had enjoyed himself, “I cannot pretend that it was an altogether agreeable experience. I was conscious throughout of a sense of strain. The poor old thing is almost completely deaf, and her memory is not what it was. Moreover, it is a moot point whether a man of sensibility can ever be entirely at his ease in the presence of a woman who has frequently spanked him with the flat side of a hairbrush.”
+
+Mr. Mulliner winced slightly, as if the old wound still troubled him.
+
+“It is curious,” he went on, after a thoughtful pause, “how little change the years bring about in the attitude of a real, genuine, crusted old family nurse towards one who in the early knickerbocker stage of his career has been a charge of hers. He may grow grey or bald and be looked up to by the rest of his world as a warm performer on the Stock Exchange or a devil of a fellow in the sphere of Politics or the Arts, but to his old Nanna he will still be the Master James or Master Percival who had to be hounded by threats to keep his face clean. Shakespeare would have cringed before his old nurse. So would Herbert Spencer, Attila the Hun, and the Emperor Nero. My nephew Frederick… but I must not bore you with my family gossip.”
+
+We reassured him.
+
+“Oh well, if you wish to hear the story. There is nothing much in it as a story, but it bears out the truth of what I have just been saying.”
+
+===Chinese===
+我们走进垂钓者客栈的酒吧间，一眼望见穆勒先生又坐回了他惯常的那把椅子，心里那份宽慰，不亚于久困浓雾的城里人终于见到了太阳。前些天他出门去了，到德文郡乡下看望他家的一位老奶妈：毫无疑问，在他缺席的日子里，知性谈话的潮水一直落得很低。
+
+“不怎么样，”穆勒先生回答有人问他玩得是否尽兴，“我不能假装那是一回全然愉快的经历。我自始至终都感到一种紧张。这可怜的老人耳朵几乎全聋了，记性也不比从前。再说，一个心思敏感的男人，面对一位曾屡次用发刷的平面揍过他屁股的女人，究竟还能不能做到全然自在，这实在是个说不清的问题。”
+
+穆勒先生微微一个哆嗦，仿佛旧伤仍在作痛。
+
+“说来也怪，”他沉吟片刻，接着说道，“在一个真正的、道地的、积年老资格的世家奶妈对人的态度上，岁月能带来的改变竟是何等之少——哪怕那个人在人生早穿灯笼裤的阶段曾是她的看管对象。任凭他头发白了、秃了，任凭世人尊他为证券交易所里业绩红火的人物、政界或艺术界叱咤风云的豪杰，在他老奶妈眼里，他仍然是那个不吓唬几声就不肯把脸洗干净的詹姆斯少爷或珀西瓦尔少爷。莎士比亚站在自己的老奶妈面前也会发怵。赫伯特·斯宾塞、匈奴王阿提拉和罗马皇帝尼禄，同样都得发怵。我的侄子弗雷德里克（Frederick）……不过，我可不该拿家里的闲话来烦你们。”
+
+我们向他再三保证，绝无此意。
+
+“哦，好吧，既然你们想听这个故事。就故事而论，它实在算不得什么，倒是可以印证我方才说的这番道理。”
+
+---
+
+===Original===
+I will begin (said Mr. Mulliner) at the moment when Frederick, having come down from London in response to an urgent summons from his brother, Dr. George Mulliner, stood in the latter’s consulting-room, looking out upon the Esplanade of that quiet little watering-place, Bingley-on-Sea.
+
+George’s consulting-room, facing west, had the advantage of getting the afternoon sun: and this afternoon it needed all the sun it could get, to counteract Frederick’s extraordinary gloom. The young man’s expression, as he confronted his brother, was that which a miasmic pool in some dismal swamp in the Bad Lands might have worn if it had had a face.
+
+===Chinese===
+我就从这样一个时刻讲起（穆勒先生说）：弗雷德里克应他的弟弟乔治·穆勒医生（Dr. George Mulliner）的紧急召唤，从伦敦赶了下来，此刻正站在后者的诊室里，眺望着那座宁静的海滨浴场小镇——滨海宾利（Bingley-on-Sea）——的海滨大道。
+
+乔治的诊室朝西，占着能晒到下午太阳的便宜：而这个下午，它需要使出全部能晒到的太阳，才抵消得了弗雷德里克那非同寻常的阴郁。这个年轻人面对弟弟时的那副表情，倘若恶地中某片阴惨沼泽里的一潭瘴气死水也长有一张脸，那副表情大抵便是如此。
+
+===Original===
+“Then the position, as I see it,” he said in a low, toneless voice, “is this. On the pretext of wishing to discuss urgent business with me, you have dragged me down to this foul spot—seventy miles by rail in a compartment containing three distinct infants sucking sweets—merely to have tea with a nurse whom I have disliked since I was a child.”
+
+“You have contributed to her support for many years,” George reminded him.
+
+“Naturally, when the family were clubbing together to pension off the old blister, I chipped in with my little bit,” said Frederick. “Noblesse oblige.”
+
+“Well, noblesse obliges you to go and have tea with her when she invites you. Wilks must be humoured. She is not so young as she was.”
+
+“She must be a hundred.”
+
+“Eighty-five.”
+
+“Good heavens! And it seems only yesterday that she shut me up in a cupboard for stealing jam.”
+
+“She was a great disciplinarian,” agreed George. “You may find her a little on the autocratic side still. And I want to impress upon you, as her medical man, that you must not thwart her lightest whim. She will probably offer you boiled eggs and homemade cake. Eat them.”
+
+“I will not eat boiled eggs at five o’clock in the afternoon,” said Frederick, with a strong man’s menacing calm, “for any woman on earth.”
+
+“You will. And with relish. Her heart is weak. If you don’t humour her, I won’t answer for the consequences.”
+
+“If I eat boiled eggs at five in the afternoon, I won’t answer for the consequences. And why boiled eggs, dash it? I’m not a schoolboy.”
+
+“To her you are. She looks on all of us as children still. Last Christmas she gave me a copy of *Eric, or Little by Little*.”
+
+===Chinese===
+“那么，据我理解，眼下的局面是这样，”他用低沉而毫无起伏的声音说，“你借口要同我商谈急事，把我拖到这个龌龊地方——坐了七十英里的火车，车厢里还有三个清清楚楚、各自咂着糖果的小娃娃——就为了让我陪一位我从孩提时代就不喜欢的奶妈喝茶。”
+
+“多年来你可一直在出钱供养她。”乔治提醒他。
+
+“那是自然，全家人凑份子送这老怪物退养的时候，我也出了自己那一份。”弗雷德里克说，“贵族有贵族的体面嘛。”
+
+“那么好，这份贵族体面如今就责成你：她一请，你就得去陪她喝茶。威尔克斯（Wilks）这个人必须顺着。她不比从前年轻了。”
+
+“她准有一百岁了。”
+
+“八十五。”
+
+“天哪！她因为偷果酱把我关进碗柜，仿佛还是昨天的事呢。”
+
+“她当年可是位了不起的严师。”乔治深表赞同，“你也许会发现她至今仍有点专断的味道。而且我要以她医生的身份郑重叮嘱你：哪怕是她最细微的一念，你也万万不可违逆。她多半会请你吃煮鸡蛋和自家做的蛋糕。吃掉。”
+
+“下午五点钟的煮鸡蛋，我坚决不吃，”弗雷德里克说，带着一条硬汉咄咄逼人的平静，“天底下随便哪个女人来说情都不行。”
+
+“你会吃的。还会吃得津津有味。她心脏不好。你要是不顺着她，后果我可概不负责。”
+
+“我要是下午五点吃煮鸡蛋，后果才没人负责呢。再说了，见鬼，为什么偏偏是煮鸡蛋？我又不是个小学生。”
+
+“在她眼里你就是。她至今把我们个个都当孩子。去年圣诞节她还送了我一本《埃里克，或曰循序渐进》（Eric, or Little by Little）呢。”
+
+===Original===
+Frederick turned to the window, and scowled down upon the noxious and depressing scene below. Sparing neither age nor sex in his detestation, he regarded the old ladies reading their library novels on the seats with precisely the same dislike and contempt which he bestowed on the boys’ school clattering past on its way to the bathing-houses.
+
+“Then, checking up your statements,” he said, “I find that I am expected to go to tea with a woman who, in addition, apparently, to being a blend of Lucretia Borgia and a Prussian sergeant-major, is a physical wreck and practically potty. Why? That is what I ask. Why? As a child, I objected strongly to Nurse Wilks: and now, grown to riper years, the thought of meeting her again gives me the heeby-jeebies. Why should I be victimized? Why me particularly?”
+
+===Chinese===
+弗雷德里克转过脸对着窗户，阴沉沉地俯瞰楼下那乌烟瘴气、愁云惨雾的景象。他的憎恶不分老幼男女：坐在长椅上读流通图书馆小说的老太太们，和哗啦啦列队走过、正往海滨浴场去的男生队伍，在他这里领受的是分毫不差同样的嫌恶与鄙夷。
+
+“那么，把你方才的话归拢起来一核对，”他说，“我发现我竟被指望去陪一位女士喝茶：这位女士，明摆着不仅是卢克蕾齐娅·博尔吉亚和普鲁士军士长的合体，还是个身子骨垮掉的、几乎彻底犯糊涂的人。为什么？我要问的就是这个。为什么？小时候我就强烈反对威尔克斯保姆：如今我年岁渐长，重见她一面的念头仍让我浑身发毛。凭什么让我受这份罪？为什么偏偏是我？”
+
+===Original===
+“It isn’t you particularly. We’ve all been to see her at intervals, and so have the Oliphants.”
+
+“The Oliphants!”
+
+The name seemed to affect Frederick oddly. He winced, as if his brother had been a dentist instead of a general practitioner and had just drawn one of his back teeth.
+
+“She was their nurse after she left us. You can’t have forgotten the Oliphants. I remember you at the age of twelve climbing that old elm at the bottom of the paddock to get Jane Oliphant a rook’s egg.”
+
+Frederick laughed bitterly.
+
+“I must have been a perfect ass. Fancy risking my life for a girl like that! Not,” he went on, “that life’s worth much. An absolute washout, that’s what life is. However, it will soon be over. And then the silence and peace of the grave. That,” said Frederick, “is the thought that sustains me.”
+
+===Chinese===
+“并不是偏偏是你。我们隔三差五都去看过她，奥利芬特（Oliphant）一家也去。”
+
+“奥利芬特一家！”
+
+这个名字对弗雷德里克似乎有种奇效。他龇牙咧嘴了一下，仿佛他弟弟不是个通科医生，而是个牙医，刚拔了他一颗后牙。
+
+“她离开我们家之后，就去照看他们家了。你总不至于忘了奥利芬特一家吧。我还记得你十二岁那年，爬上围场尽头那棵老榆树，就为给简·奥利芬特（Jane Oliphant）掏一枚白嘴鸦蛋。”
+
+弗雷德里克苦笑了一声。
+
+“我准是头十足的蠢驴。想想看，竟为那样一个姑娘去玩命！不过，”他接着说，“命也不值几个钱。彻头彻尾的失败，生活就是这么回事。好在它很快就会完蛋。然后就是坟墓的静默与安宁。这个念头，”弗雷德里克说，“一直在支撑着我。”
+
+===Original===
+“A pretty kid, Jane. Someone told me she had grown up quite a beauty.”
+
+“Without a heart.”
+
+“What do you know about it?”
+
+“Merely this. She pretended to love me, and then a few months ago she went off to the country to stay with some people named Ponderby and wrote me a letter breaking off the engagement. She gave no reasons, and I have not seen her since. She is now engaged to a man named Dillingwater, and I hope it chokes her.”
+
+“I never heard about this. I’m sorry.”
+
+“I’m not. Merciful release is the way I look at it.”
+
+“Would he be one of the Sussex Dillingwaters?”
+
+“I don’t know what county the family infests. If I did, I would avoid it.”
+
+“Well, I’m sorry. No wonder you’re depressed.”
+
+“Depressed?” said Frederick, outraged. “Me? You don’t suppose I’m worrying myself about a girl like that, do you? I’ve never been so happy in my life. I’m just bubbling over with cheerfulness.”
+
+===Chinese===
+“简小时候是个漂亮的小丫头。有人告诉我，她长大后出落得相当标致。”
+
+“就是没有心。”
+
+“你对此有何高见？”
+
+“就这么点高见。她假装爱我，随后几个月前，她跑到乡下去跟一户姓庞德比（Ponderby）的人家同住，写了封信给我解除婚约。理由一个字没有，打那以后我再没见过她。她如今跟一个姓迪灵沃特（Dillingwater）的男人订了婚，我巴不得这桩婚事把她噎死。”
+
+“这事我从没听说过。我很遗憾。”
+
+“我可不遗憾。在我看来，这是仁慈的解脱。”
+
+“他是苏塞克斯（Sussex）那一支的迪灵沃特家的人吗？”
+
+“这一家子滋扰的是哪个郡，我不知道。若是知道，我定然绕着走。”
+
+“唉，我很遗憾。难怪你这么消沉。”
+
+“消沉？”弗雷德里克勃然大怒，“我？你总不至于以为我还在为那样一个姑娘自寻烦恼吧？我这辈子从没这么快活过。我简直浑身冒着快活的泡。”
+
+===Original===
+“Oh, is that what it is?” George looked at his watch. “Well, you’d better be pushing along. It’ll take you about ten minutes to get to Marazion Road.”
+
+“How do I find the blasted house?”
+
+“The name’s on the door.”
+
+“What is the name?”
+
+“Wee Holme.”
+
+“My God!” said Frederick Mulliner. “It only needed that!”
+
+===Chinese===
+“哦，原来那是快活的泡啊？”乔治看了看表，“好了，你最好这就动身。到马拉齐恩路（Marazion Road）大概要走十分钟。”
+
+“那栋该死的房子怎么找？”
+
+“门上挂着名字牌呢。”
+
+“什么名字？”
+
+“小霍尔姆（Wee Holme）。”
+
+“我的天哪！”弗雷德里克·穆勒说，“就差这一下了！”
+
+===Original===
+The view which he had had of it from his brother’s window should, no doubt, have prepared Frederick for the hideous loathsomeness of Bingley-on-Sea: but, as he walked along, he found it coming on him as a complete surprise. Until now he had never imagined that a small town could possess so many soul-searing features. He passed little boys, and thought how repulsive little boys were. He met tradesmen’s carts, and his gorge rose at the sight of them. He hated the houses. And, most of all, he objected to the sun. It shone down with a cheeriness which was not only offensive but, it seemed to Frederick Mulliner, deliberately offensive. What he wanted was wailing winds and driving rain: not a beastly expanse of vivid blue. It was not that the perfidy of Jane Oliphant had affected him in any way: it was simply that he disliked blue skies and sunshine. He had a temperamental antipathy for them, just as he had a temperamental fondness for tombs and sleet and hurricanes and earthquakes and famines and pestilences and. …
+
+===Chinese===
+从弟弟窗口先领略过的那一眼风景，按理早该让弗雷德里克对滨海宾利的丑恶可憎有所准备：可是走着走着，他发现这一切扑面而来时依旧全然是个意外。直到此刻，他还从未想到过，一座小镇竟能拥有这么多灼痛灵魂的景致。他走过几个小男孩，心想小男孩们真是面目可憎。他迎面遇上商贩的送货车，一见便一阵反胃。他恨那些房子。而最恨的是太阳。它欢天喜地照下来，那股喜气不仅无礼，而且在弗雷德里克·穆勒看来简直是蓄意无礼。他要的是哀号的狂风、抽打的大雨：而不是一大片该死的鲜蓝。这倒不是简·奥利芬特的背信弃义对他有什么影响：他就是单纯地不喜欢蓝天和阳光。他对它们怀有一种天性里的反感，正如他对坟墓、冻雨、飓风、地震、饥荒和瘟疫怀有一种天性里的偏爱，还有……
+
+===Original===
+He found that he had arrived in Marazion Road.
+
+Marazion Road was made up of two spotless pavements stretching into the middle distance and flanked by two rows of neat little redbrick villas. It smote Frederick like a blow. He felt as he looked at those houses, with their little brass knockers and little white curtains, that they were occupied by people who knew nothing of Frederick Mulliner and were content to know nothing; people who were simply not caring a whoop that only a few short months before the girl to whom he had been engaged had sent back his letters and gone and madly got herself betrothed to a man named Dillingwater.
+
+He found Wee Holme, and hit it a nasty slap with its knocker. Footsteps sounded in the passage, and the door opened.
+
+===Chinese===
+他发觉自己已经到了马拉齐恩路。
+
+马拉齐恩路由两条一尘不染的人行道构成，一路伸展到视野尽头，两侧夹着两排齐齐整整的小红砖别墅。它像一记闷棍敲在弗雷德里克身上。他望着那些房子——那小小的黄铜门环、小小的白窗帘——只觉得住在里面的人压根不知道世上有弗雷德里克·穆勒这个人，而且安于不知道；这些人压根不在乎，就在短短几个月前，他订过婚的姑娘退回了他的信，转身疯疯癫癫地跟一个姓迪灵沃特的男人订了婚。
+
+他找到了小霍尔姆，抡起门环恶狠狠给了它一家伙。门厅里响起脚步声，门开了。
+
+===Original===
+“Why, Master Frederick!” said Nurse Wilks. “I should hardly have known you.”
+
+Frederick, in spite of the natural gloom caused by the blue sky and the warm sunshine, found his mood lightening somewhat. Something that might almost have been a spasm of tenderness passed through him. He was not a bad-hearted young man—he ranked in that respect, he supposed, somewhere midway between his brother George, who had a heart of gold, and people like the future Mrs. Dillingwater, who had no heart at all—and there was a fragility about Nurse Wilks that first astonished and then touched him.
+
+The images which we form in childhood are slow to fade: and Frederick had been under the impression that Nurse Wilks was fully six feet tall, with the shoulders of a weightlifter and eyes that glittered cruelly beneath beetling brows. What he saw now was a little old woman with a wrinkled face, who looked as if a puff of wind would blow her away.
+
+He was oddly stirred. He felt large and protective. He saw his brother’s point now. Most certainly this frail old thing must be humoured. Only a brute would refuse to humour her—yes, felt Frederick Mulliner, even if it meant boiled eggs at five o’clock in the afternoon.
+
+“Well, you are getting a big boy!” said Nurse Wilks, beaming.
+
+===Chinese===
+“哎呀，弗雷德里克少爷！”威尔克斯保姆说，“我差点认不出你来了。”
+
+虽说蓝天暖阳天然地叫他心情阴郁，弗雷德里克却发觉自己的情绪略有好转。一样几乎可以算作柔情痉挛的东西从他心头掠过。他不是个心肠坏的年轻人——论心肠，他自忖排在弟弟乔治与未来的迪灵沃特太太那类人之间的某处：前者有一颗金子般的心，后者压根没有心——而威尔克斯保姆周身那股弱不禁风的劲头，先是令他惊讶，继而令他心软。
+
+我们童年时代形成的印象总是迟迟不肯消退：弗雷德里克一直以为威尔克斯保姆足有六英尺高，长着举重运动员的肩膀，一双眼睛在突出的眉骨底下凶光毕露。而此刻他看到的是一位满脸皱纹的小个子老妇人，看上去一阵风就能把她刮跑。
+
+他心中异样地一颤。他觉得自己高大而负有守护之责。他现在明白弟弟的用意了。这样一位衰弱的老妇人当然必须顺着。只有畜生才会拒绝顺着她——是的，弗雷德里克·穆勒觉得，哪怕这意味着下午五点钟吃煮鸡蛋。
+
+“哎呀，你都快长成大小伙子啦！”威尔克斯保姆眉开眼笑地说。
+
+===Original===
+“Do you think so?” said Frederick, with equal amiability.
+
+“Quite the little man! And all dressed up. Go into the parlour, dear, and sit down. I’m getting the tea.”
+
+“Thanks.”
+
+**Wipe your boots!**
+
+The voice, thundering from a quarter whence hitherto only soft cooings had proceeded, affected Frederick Mulliner a little like the touching off of a mine beneath his feet. Spinning round he perceived a different person altogether from the mild and kindly hostess of a moment back. It was plain that there yet lingered in Nurse Wilks not a little of the ancient fire. Her mouth was tightly compressed and her eyes gleamed dangerously.
+
+===Chinese===
+“您真这么觉得？”弗雷德里克同样和颜悦色地说。
+
+“真是个小大人！还穿戴得这么齐整。进客厅去吧，宝贝儿，坐下。我这就去沏茶。”
+
+“谢谢。”
+
+**把靴子擦了！**
+
+这一嗓子雷霆般地从方才只闻柔声细语的方位炸响，震得弗雷德里克·穆勒脚下像是触了雷。他猛地转身，看到的已全然不是片刻前那位温良和善的女主人了。显而易见，威尔克斯保姆身上至今仍残留着不少昔日的威火。她的嘴抿得紧紧的，眼睛里闪着危险的光。
+
+===Original===
+“Theideaofyourbringingyournastydirtybootsintomynicecleanhousewithoutwipingthem!” said Nurse Wilks.
+
+“Sorry!” said Frederick humbly.
+
+He burnished the criticized shoes on the mat, and tottered to the parlour. He felt much smaller, much younger, and much feebler than he had felt a minute ago. His morale had been shattered into fragments.
+
+And it was not pieced together by the sight, as he entered the parlour, of Miss Jane Oliphant sitting in an armchair by the window.
+
+===Chinese===
+“你把你那双脏兮兮的臭靴子踩进我干干净净的家里居然连擦都不擦！”威尔克斯保姆说。
+
+“对不起！”弗雷德里克谦卑地说。
+
+他在蹭鞋垫上把那双挨了训斥的鞋擦得锃亮，然后一步三晃地进了客厅。他觉得自己比一分钟前矮小了许多、年幼了许多、窝囊了许多。他的士气已被击得粉碎。
+
+而这一地碎片也并没有因为接下来的一幕重新拼拢——他一进客厅，就看见简·奥利芬特小姐坐在窗边的扶手椅里。
+
+===Original===
+It is hardly to be supposed that the reader will be interested in the appearance of a girl of the stamp of Jane Oliphant—a girl capable of wantonly returning a good man’s letters and going off and getting engaged to a Dillingwater: but one may as well describe her and get it over. She had golden-brown hair; golden-brown eyes; golden-brown eyebrows; a nice nose with one freckle on the tip; a mouth which, when it parted in a smile, disclosed pretty teeth; and a resolute little chin.
+
+At the present moment, the mouth was not parted in a smile. It was closed up tight, and the chin was more than resolute. It looked like the ram of a very small battleship. She gazed at Frederick as if he were the smell of onions, and she did not say a word.
+
+Nor did Frederick say very much. Nothing is more difficult for a young man than to find exactly the right remark with which to open conversation with a girl who has recently returned his letters. (Darned good letters, too. Reading them over after opening the package, he had been amazed at their charm and eloquence.)
+
+Frederick, then, confined his observations to the single word “Guk!” Having uttered this, he sank into a chair and stared at the carpet. The girl stared out of the window: and complete silence reigned in the room till from the interior of a clock which was ticking on the mantelpiece a small wooden bird suddenly emerged, said “Cuckoo,” and withdrew.
+
+The abruptness of this bird’s appearance and the oddly staccato nature of its diction could not but have their effect on a man whose nerves were not what they had been. Frederick Mulliner, rising some eighteen inches from his chair, uttered a hasty exclamation.
+
+===Chinese===
+读者想必不会对简·奥利芬特这一路数的姑娘的容貌感兴趣——一个能肆意退回正人君子的书信、转身就跟什么迪灵沃特订婚的姑娘：不过索性描述一番、赶快交代过去也好。她有金褐色的头发；金褐色的眼睛；金褐色的眉毛；一只俊俏的鼻子，鼻尖上有一颗雀斑；一张嘴，微笑绽开时露出漂亮的牙齿；还有一副倔强的小下巴。
+
+此刻，那张嘴并没有绽开微笑。它抿得死紧，那下巴也不止是倔强了。它看上去像一艘小型战舰的撞角。她盯着弗雷德里克，仿佛他就是一股洋葱味，一句话也不说。
+
+弗雷德里克也说不出多少话来。对一个年轻人来说，最难的莫过于找到一句恰到好处的话，来同一位新近退回过他信件的姑娘开场寒暄。（而且都是呱呱叫的好信。拆开包裹后重读一遍，他对这些信的魅力与雄辩惊异不已。）
+
+于是，弗雷德里克把他的高见压缩成了一个字：“呃！”说完这个字，他便陷进椅子里，盯着地毯。姑娘盯着窗外：屋里鸦雀无声，直到壁炉台上一只滴答作响的挂钟里忽然钻出一只小木鸟，叫了声“布谷”，又缩了回去。
+
+这鸟出场的唐突，加上它措辞古怪的断奏腔，不可能不在一个神经已大不如昔的人身上产生效应。弗雷德里克·穆勒从椅子上弹起约莫十八英寸，发出一声仓皇的惊呼。
+
+===Original===
+“I beg your pardon?” said Jane Oliphant, raising her eyebrows.
+
+“Well, how was I to know it was going to do that?” said Frederick defensively.
+
+Jane Oliphant shrugged her shoulders. The gesture seemed to imply supreme indifference to what the sweepings of the Underworld knew or did not know.
+
+But Frederick, the ice being now in a manner broken, refused to return to the silence.
+
+“What are you doing here?” he said.
+
+“I have come to have tea with Nanna.”
+
+===Chinese===
+“你说什么？”简·奥利芬特扬起眉毛说。
+
+“唉，我怎么知道它要来这一手？”弗雷德里克辩解道。
+
+简·奥利芬特耸了耸肩。这姿态似乎意味着，对阴曹地府扫出来的渣滓知道些什么、不知道些什么，她报以极致的漠不关心。
+
+不过坚冰既已以某种方式打破，弗雷德里克便拒绝重返沉默。
+
+“你在这儿干什么？”他说。
+
+“我来陪奶妈喝茶。”
+
+===Original===
+“I didn’t know you were going to be here.”
+
+“Oh?”
+
+“If I’d known that you were going to be here. …”
+
+“You’ve got a large smut on your nose.”
+
+Frederick gritted his teeth and reached for his handkerchief.
+
+“Perhaps I’d better go,” he said.
+
+“You will do nothing of the kind,” said Miss Oliphant sharply. “She is looking forward to seeing you. Though why. …”
+
+“Why?” prompted Frederick coldly.
+
+“Oh, nothing.”
+
+In the unpleasant silence which followed, broken only by the deep breathing of a man who was trying to choose the rudest out of the three retorts which had presented themselves to him, Nurse Wilks entered.
+
+===Chinese===
+“我可不知道你也要来。”
+
+“哦？”
+
+“我要是早知道你会在这儿……”
+
+“你鼻子上有一大块黑灰。”
+
+弗雷德里克咬了咬牙，伸手去掏手帕。
+
+“我看我还是走吧。”他说。
+
+“你可不许来这一套，”奥利芬特小姐尖声说，“她正盼着见你呢。虽说是为什么盼……”
+
+“为什么？”弗雷德里克冷冷地追问。
+
+“哦，没什么。”
+
+随后的沉默令人不快，只被一个男人的深呼吸打破——他正试图从自己冒出来的三句反驳里挑出最刻毒的一句——威尔克斯保姆走了进来。
+
+===Original===
+“It’s just a suggestion,” said Miss Oliphant aloofly, “but don’t you think you might help Nanna with that heavy tray?”
+
+Frederick, roused from his preoccupation, sprang to his feet, blushing the blush of shame.
+
+“You might have strained yourself, Nanna,” the girl went on, in a voice dripping with indignant sympathy.
+
+“I was going to help her,” mumbled Frederick.
+
+“Yes, after she had put the tray down on the table. Poor Nanna! How very heavy it must have been.”
+
+Not for the first time since their acquaintance had begun, Frederick felt a sort of wistful wonder at his erstwhile fiancée’s uncanny ability to put him in the wrong. His emotions now were rather what they would have been if he had been detected striking his hostess with some blunt instrument.
+
+“He always was a thoughtless boy,” said Nurse Wilks tolerantly. “Do sit down, Master Frederick, and have your tea. I’ve boiled some eggs for you. I know what a boy you always are for eggs.”
+
+===Chinese===
+“不过是个提议罢了，”奥利芬特小姐冷冷地说，“可你不觉得你该帮奶妈端一端那只沉甸甸的托盘吗？”
+
+弗雷德里克从出神中惊醒，一跃而起，涨起了羞惭的红晕。
+
+“您没闪了腰吧，奶妈，”姑娘接着说，声音里滴着义愤填膺的同情。
+
+“我正要去帮她。”弗雷德里克咕哝道。
+
+“是啊，在她把托盘放到桌上之后。可怜的奶妈！它想必沉得很吧。”
+
+自两人相识以来，弗雷德里克不是第一次对他旧日的未婚妻那手把理亏安到他头上的神奇本领感到怅然惊叹了。他此刻的心情，大致相当于被人当场撞见他正用一件钝器殴打女主人。
+
+“他向来是个粗心的孩子。”威尔克斯保姆宽厚地说，“快坐好，弗雷德里克少爷，喝你的茶。我给你煮了些鸡蛋。我知道你这孩子见了鸡蛋就从来没了够。”
+
+===Original===
+Frederick, starting, directed a swift glance at the tray. Yes, his worst fears had been realized. Eggs—and large ones. A stomach which he had fallen rather into the habit of pampering of late years gave a little whimper of apprehension.
+
+“Yes,” proceeded Nurse Wilks, pursuing the subject, “you never could have enough eggs. Nor cake. Dear me, how sick you made yourself with cake that day at Miss Jane’s birthday party.”
+
+“Please!” said Miss Oliphant, with a slight shiver.
+
+She looked coldly at her fermenting fellow-guest, as he sat plumbing the deepest abysses of self-loathing.
+
+===Chinese===
+弗雷德里克一个激灵，朝托盘飞快瞥了一眼。果然，他最深的恐惧应验了。鸡蛋——而且是个大的。近年来颇被他娇养惯了的那只胃，发出了一声忧惧的呜咽。
+
+“是啊，”威尔克斯保姆接着这个话题往下说，“你从前吃鸡蛋从来吃不腻。蛋糕也是。哎呀，简小姐生日会那天，你吃蛋糕把自己吃得多难受哟。”
+
+“别说了！”奥利芬特小姐说着，微微打了个寒战。
+
+她冷冷地望着她那位正在发酵的同席客人——他正坐在那里向自厌自弃的最深处潜探。
+
+===Original===
+“No eggs for me, thank you,” he said.
+
+“Master Frederick, you will eat your nice boiled eggs,” said Nurse Wilks. Her voice was still amiable, but there was a hint of dynamite behind it.
+
+“I don’t want any eggs.”
+
+“Master Frederick!” The dynamite exploded. Once again that amazing transformation had taken place, and a frail little old woman had become an intimidating force with which only a Napoleon could have reckoned. “I will not have this sulking.”
+
+Frederick gulped.
+
+“I’m sorry,” he said, meekly. “I should enjoy an egg.”
+
+“Two eggs,” corrected Nurse Wilks.
+
+“Two eggs,” said Frederick.
+
+===Chinese===
+“我不吃鸡蛋，谢谢您。”他说。
+
+“弗雷德里克少爷，你会把你好吃的煮鸡蛋吃掉的。”威尔克斯保姆说。她的声音依然和气，只是话音后头藏着炸药味儿。
+
+“我不想吃鸡蛋。”
+
+“弗雷德里克少爷！”炸药爆炸了。那场惊人的变身再度上演，一位弱不禁风的小个子老妇人变成了一股威慑力量，唯有拿破仑之流才抗衡得了。“我容不得你这样赌气。”
+
+弗雷德里克咽了口唾沫。
+
+“对不起，”他温顺地说，“我很乐意吃一个鸡蛋。”
+
+“两个鸡蛋。”威尔克斯保姆纠正道。
+
+“两个鸡蛋。”弗雷德里克说。
+
+===Original===
+Miss Oliphant twisted the knife in the wound.
+
+“There seems to be plenty of cake, too. How nice for you! Still, I should be careful, if I were you. It looks rather rich. I never could understand,” she went on, addressing Nurse Wilks in a voice which Frederick, who was now about seven years old, considered insufferably grown-up and affected, “why people should find any enjoyment in stuffing and gorging and making pigs of themselves.”
+
+“Boys will be boys,” argued Nurse Wilks.
+
+“I suppose so,” sighed Miss Oliphant. “Still, it’s all rather unpleasant.”
+
+A slight but well-defined glitter appeared in Nurse Wilks’s eyes. She detected a tendency to hoighty-toightiness in her young guest’s manner, and hoighty-toightiness was a thing to be checked.
+
+“Girls,” she said, “are by no means perfect.”
+
+“Ah!” breathed Frederick, in rapturous adhesion to the sentiment.
+
+===Chinese===
+奥利芬特小姐朝伤口里又拧了拧刀子。
+
+“蛋糕好像也很充裕。你多有口福啊！不过，我要是你就会当心着点儿。那糕瞧着相当腻人。我向来无法理解，”她接着对威尔克斯保姆说，用的是一种弗雷德里克——他此刻约莫七岁——认为世故做作得令人无法忍受的声音，“怎么会有人从暴饮暴食、把自己塞成猪猡里寻得出乐趣来。”
+
+“男孩子终归是男孩子嘛。”威尔克斯保姆据理力争。
+
+“大概吧。”奥利芬特小姐叹道，“不过，这一切总归相当不雅。”
+
+威尔克斯保姆的眼睛里浮起一线微弱却轮廓分明的凶光。她察觉出这位年轻客人举止中有股自命不凡的苗头，而自命不凡这种东西，是要被及时扼制的。
+
+“女孩子嘛，”她说，“也绝非十全十美。”
+
+“啊！”弗雷德里克屏息说道，狂喜地拥护这一见解。
+
+===Original===
+“Girls have their little faults. Girls are sometimes inclined to be vain. I know a little girl not a hundred miles from this room who was so proud of her new panties that she ran out in the street in them.”
+
+“Nanna!” cried Miss Oliphant pinkly.
+
+“Disgusting!” said Frederick.
+
+He uttered a short laugh: and so full was this laugh, though short, of scorn, disdain, and a certain hideous masculine superiority, that Jane Oliphant’s proud spirit writhed beneath the infliction. She turned on him with blazing eyes.
+
+“What did you say?”
+
+“I said ‘Disgusting!’”
+
+“Indeed?”
+
+===Chinese===
+“女孩子有小毛病。女孩子有时爱虚荣。我就认识一个小姑娘，离这间屋子不出一百英里，她得意自己那条新裤衩，得意得穿着它就跑到大街上去了。”
+
+“奶妈！”奥利芬特小姐红着脸叫道。
+
+“恶心！”弗雷德里克说。
+
+他发出一声短笑：这一声笑虽短，却盛满了轻蔑、鄙夷和一种可憎的男人式优越感，简·奥利芬特高傲的灵魂在这番刑罚下备受煎熬。她怒目灼灼，猛地转向他。
+
+“你说什么？”
+
+“我说‘恶心！’”
+
+“是吗？”
+
+===Original===
+“I cannot,” said Frederick judicially, “imagine a more deplorable exhibition, and I hope you were sent to bed without any supper.”
+
+“If you ever had to go without your supper,” said Miss Oliphant, who believed in attack as the best form of defence, “it would kill you.”
+
+“Is that so?” said Frederick.
+
+“You’re a beast, and I hate you,” said Miss Oliphant.
+
+“Is that so?”
+
+“Yes, that is so.”
+
+“Now, now, now,” said Nurse Wilks. “Come, come, come!”
+
+===Chinese===
+“我无法，”弗雷德里克以法官裁断的口吻说，“想象出比这更不堪的表现了，而且我希望人家罚你不许吃晚饭就上床。”
+
+“你要是哪天被罚不许吃晚饭，”奥利芬特小姐说——她信奉进攻乃最佳防御——“准会要了你的命。”
+
+“是吗？”弗雷德里克说。
+
+“你是个畜生，我恨你。”奥利芬特小姐说。
+
+“是吗？”
+
+“对，就是如此。”
+
+“好了，好了，好了。”威尔克斯保姆说。“行了，行了，行了！”
+
+===Original===
+She eyed the two with that comfortable look of power and capability which comes naturally to women who have spent half a century in dealing with the young and fractious.
+
+“We will have no quarrelling,” she said. “Make it up at once. Master Frederick, give Miss Jane a nice kiss.”
+
+The room rocked before Frederick’s bulging eyes.
+
+“A what?” he gasped.
+
+“Give her a nice big kiss and tell her you’re sorry you quarrelled with her.”
+
+“She quarrelled with me.”
+
+“Never mind. A little gentleman must always take the blame.”
+
+Frederick, working desperately, dragged to the surface a sketchy smile.
+
+===Chinese===
+她打量着这一对，带着那种气定神闲、大权在握又干练可靠的神情——与年幼任性的孩子们打了半个世纪交道的女人，自然会有这样的神情。
+
+“我们不许吵架。”她说，“立刻和好。弗雷德里克少爷，好好亲简小姐一口。”
+
+弗雷德里克眼睛瞪得溜圆，只觉屋子在眼前摇晃。
+
+“亲……什么？”他倒抽一口气。
+
+“给她好好亲上一大口，再告诉她，你后悔跟她吵架了。”
+
+“是她跟我吵架。”
+
+“不要紧。小绅士必须永远担下过错。”
+
+弗雷德里克拼死使劲，才从心底捞起一个潦草的微笑。
+
+===Original===
+“I apologize,” he said.
+
+“Don’t mention it,” said Miss Oliphant.
+
+“Kiss her,” said Nurse Wilks.
+
+“I won’t!” said Frederick.
+
+“What!”
+
+“I won’t.”
+
+“Master Frederick,” said Nurse Wilks, rising and pointing a menacing finger, “you march straight into that cupboard in the passage and stay there till you are good.”
+
+Frederick hesitated. He came of a proud family. A Mulliner had once received the thanks of his Sovereign for services rendered on the field of Crécy. But the recollection of what his brother George had said decided him. *Infra dig.* as it might be to allow himself to be shoved away in cupboards, it was better than being responsible for a woman’s heart-failure. With bowed head he passed through the door, and a key clicked behind him.
+
+===Chinese===
+“我道歉。”他说。
+
+“没关系。”奥利芬特小姐说。
+
+“亲她。”威尔克斯保姆说。
+
+“我不亲！”弗雷德里克说。
+
+“什么！”
+
+“我不亲。”
+
+“弗雷德里克少爷，”威尔克斯保姆站起身来，伸出一根威吓的手指，“你直接给我进过道里那口碗柜，待到变乖为止。”
+
+弗雷德里克犹豫了。他出身于一个高傲的家族。穆勒家曾有一位先人，因在克雷西（Crécy）战场上效劳有功而蒙君主致谢。但弟弟乔治说过的话在他耳边响起，替他拿定了主意。任凭自己让人塞进碗柜，固然未免有失身份，可总好过对一位女士的心脏病发作负责。他垂着头走出了门，身后钥匙咔哒一响。
+
+===Original===
+All alone in a dark world that smelt of mice, Frederick Mulliner gave himself up to gloomy reflection. He had just put in about two minutes’ intense thought of a kind which would have made the meditations of Schopenhauer on one of his bad mornings seem like the daydreams of Pollyanna, when a voice spoke through the crack in the door.
+
+“Freddie. I mean Mr. Mulliner.”
+
+“Well?”
+
+“She’s gone into the kitchen to get the jam,” proceeded the voice rapidly. “Shall I let you out?”
+
+“Pray do not trouble,” said Frederick coldly. “I am perfectly comfortable.”
+
+Silence followed. Frederick returned to his reverie. About now, he thought, but for his brother George’s treachery in luring him down to this plague-spot by a misleading telegram, he would have been on the twelfth green at Squashy Hollow, trying out that new putter. Instead of which. …
+
+The door opened abruptly, and as abruptly closed again. And Frederick Mulliner, who had been looking forward to an unbroken solitude, discovered with a good deal of astonishment that he had started taking in lodgers.
+
+===Chinese===
+弗雷德里克·穆勒独自置身于一个散发着耗子味儿的黑暗世界，索性沉入阴郁的沉思。他刚进行了大约两分钟高强度沉思——那类沉思，足以让叔本华在心情最糟的早晨所做的冥想显得像波丽安娜的白日梦——门缝里忽然传来了一个声音。
+
+“弗雷迪（Freddie）。我是说，穆勒先生。”
+
+“什么事？”
+
+“她进厨房拿果酱去了，”那声音急促地继续说，“要我放你出来吗？”
+
+“请不必费心，”弗雷德里克冷冷地说，“我在这儿舒服得很。”
+
+接下来是一片沉默。弗雷德里克回到了他的冥想之中。他想，若不是弟弟乔治背信弃义，用一封瞒天过海的电报把他诱到这个疫疠之地，此刻他本该在软泥谷（Squashy Hollow）高尔夫球场的第十二洞果岭上，试他那只新推杆。然而现实却是……
+
+门猛地开了，又猛地关上了。弗雷德里克·穆勒本指望能独处到底，这时相当吃惊地发现，自己居然开始收房客了。
+
+===Original===
+“What are you doing here?” he demanded, with a touch of proprietorial disapproval.
+
+The girl did not answer. But presently muffled sounds came to him through the darkness. In spite of himself, a certain tenderness crept upon Frederick.
+
+“I say,” he said awkwardly. “There’s nothing to cry about.”
+
+“I’m not crying. I’m laughing.”
+
+“Oh?” The tenderness waned. “You think it’s amusing, do you, being shut up in this damned cupboard. …”
+
+“There is no need to use bad language.”
+
+“I entirely disagree with you. There is every need to use bad language. It’s ghastly enough being at Bingley-on-Sea at all, but when it comes to being shut up in Bingley cupboards. …”
+
+“… with a girl you hate?”
+
+===Chinese===
+“你在这儿干什么？”他质问道，带着几分房东式的不满。
+
+姑娘没有作声。但不一会儿，一阵压低的声响穿过黑暗传了过来。弗雷德里克不由自主地生出几分柔情。
+
+“我说，”他局促地说，“没什么好哭的。”
+
+“我没哭。我在笑。”
+
+“哦？”柔情退了下去，“你觉得有趣，是吗，被关在这口该死的碗柜里……”
+
+“没有必要说脏话。”
+
+“我完全不能同意你的看法。这里非常需要说脏话。光是待在滨海宾利就已经够惨了，更不用说还被关在滨海宾利的碗柜里……”
+
+“……还跟一个你恨的姑娘一起？”
+
+===Original===
+“We will not go into that aspect of the matter,” said Frederick with dignity. “The important point is that here I am in a cupboard at Bingley-on-Sea when, if there were any justice or right-thinking in the world, I should be out at Squashy Hollow. …”
+
+“Oh? Do you still play golf?”
+
+“Certainly I still play golf. Why not?”
+
+“I don’t know why not. I’m glad you are still able to amuse yourself.”
+
+“How do you mean, still? Do you think that just because. …”
+
+“I don’t think anything.”
+
+“I suppose you imagined I would be creeping about the place, a brokenhearted wreck?”
+
+“Oh no. I knew you would find it easy to console yourself.”
+
+===Chinese===
+“此事的这一层面，我们姑且不论，”弗雷德里克端着尊严说，“要害在于，我如今身在滨海宾利的一口碗柜里，而倘若这世上还有半点公道和正经思维，我本该人在软泥谷……”
+
+“哦？你还打高尔夫球？”
+
+“我当然还打高尔夫球。为什么不？”
+
+“我不知道为什么不。我很高兴你还有本事自娱自乐。”
+
+“你说‘还’是什么意思？你以为就因为……”
+
+“我什么也没以为。”
+
+“我猜你八成以为，我会变成一具心碎的残骸，在那地方失魂落魄地到处爬吧？”
+
+“哦，不。我早知道你安慰起自己来毫不费事。”
+
+===Original===
+“What do you mean by that?”
+
+“Never mind.”
+
+“Are you insinuating that I am the sort of man who turns lightly from one woman to another—a mere butterfly who flits from flower to flower, sipping…?”
+
+“Yes, if you want to know, I think you are a born sipper.”
+
+Frederick started. The charge was monstrous.
+
+“I have never sipped. And, what’s more, I have never flitted.”
+
+“That’s funny.”
+
+“What’s funny?”
+
+“What you said.”
+
+===Chinese===
+“你这话什么意思？”
+
+“没什么。”
+
+“你是在影射我属于那种从这个女人轻飘飘转向那个女人的男人——一只纯纯粹粹的蝴蝶，在花丛间飞来飞去，东嘬一口西嘬一口……？”
+
+“对，既然你想知道，我就直说了：我觉得你天生就是到处嘬一口的料。”
+
+弗雷德里克霍然一惊。这项罪名荒谬绝伦。
+
+“我从来不曾嘬过。而且，说得再进一步，我从来不曾飞来飞去。”
+
+“那可真有意思。”
+
+“什么有意思？”
+
+“你说的话呗。”
+
+===Original===
+“You appear to have a very keen sense of humour,” said Frederick weightily. “It amuses you to be shut up in cupboards. It amuses you to hear me say. …”
+
+“Well, it’s nice to be able to get some amusement out of life, isn’t it? Do you want to know why she shut me up in here?”
+
+“I haven’t the slightest curiosity. Why?”
+
+“I forgot where I was and lighted a cigarette. Oh, my goodness!”
+
+“Now what?”
+
+“I thought I heard a mouse. Do you think there are mice in this cupboard?”
+
+“Certainly,” said Frederick. “Dozens of them.”
+
+===Chinese===
+“你的幽默感看来相当敏锐，”弗雷德里克郑重其事地说，“被关进碗柜，你觉得好玩。听我说……你也觉得好玩。”
+
+“是啊，能从生活里找点乐子总是好事，不是吗？你想不想知道她为什么把我关进来？”
+
+“我没有半点好奇心。为什么？”
+
+“我一时忘了自己身在何处，点了支烟。哎呀，我的天！”
+
+“这回又怎么了？”
+
+“我好像听见有耗子。你觉得这碗柜里有耗子吗？”
+
+“当然有，”弗雷德里克说，“成打成打的。”
+
+===Original===
+He would have gone on to specify the kind of mice—large, fat, slithery, active mice: but at this juncture something hard and sharp took him agonizingly on the ankle.
+
+“Ouch!” cried Frederick.
+
+“Oh, I’m sorry. Was that you?”
+
+“It was.”
+
+“I was kicking about to discourage the mice.”
+
+“I see.”
+
+“Did it hurt much?”
+
+“Only a trifle more than blazes, thank you for inquiring.”
+
+“I’m sorry.”
+
+“So am I.”
+
+===Chinese===
+他本可以继续细说耗子的品种——又大又肥、滑腻溜光、上蹿下跳的耗子：但就在这个节骨眼上，一样又硬又尖的东西狠狠磕在了他的脚踝上。
+
+“哎哟！”弗雷德里克叫道。
+
+“哦，对不起。刚那是你的脚吗？”
+
+“正是。”
+
+“我乱踢了几脚，想吓退耗子。”
+
+“明白了。”
+
+“疼得厉害吗？”
+
+“也就是比疼得要命再疼那么一丁点儿，多谢垂询。”
+
+“对不起。”
+
+“我也很遗憾。”
+
+===Original===
+“Anyway, it would have given a mouse a nasty jar, if it had been one, wouldn’t it?”
+
+“The shock, I should imagine, of a lifetime.”
+
+“Well, I’m sorry.”
+
+“Don’t mention it. Why should I worry about a broken ankle, when. …”
+
+“When what?”
+
+“I forgot what I was going to say.”
+
+“When your heart is broken?”
+
+“My heart is not broken.” It was a point which Frederick wished to make luminously clear. “I am gay… happy.… Who the devil is this man Dillingwater?” he concluded abruptly.
+
+===Chinese===
+“不管怎么说，要真是耗子，这一下也够它吓一大跳的了，对吧？”
+
+“我估摸着，是它一辈子最大的一场惊吓。”
+
+“好了，对不起。”
+
+“没关系。何必为一只断掉的脚踝操心呢，既然……”
+
+“既然什么？”
+
+“我忘了我要说什么了。”
+
+“既然碎的是你的心？”
+
+“我的心没有碎。”这一点，弗雷德里克希望说得清清楚楚、掷地有声。“我很快活……很幸福……这个叫迪灵沃特的家伙究竟是何方神圣？”他陡然收住话头。
+
+===Original===
+There was a momentary pause.
+
+“Oh, just a man.”
+
+“Where did you meet him?”
+
+“At the Ponderbys’.”
+
+“Where did you get engaged to him?”
+
+“At the Ponderbys’.”
+
+“Did you pay another visit to the Ponderbys’, then?”
+
+“No.”
+
+Frederick choked.
+
+“When you went to stay with the Ponderbys, you were engaged to me. Do you mean to say you broke off your engagement to me, met this Dillingwater, and got engaged to him all in the course of a single visit lasting barely two weeks?”
+
+“Yes.”
+
+===Chinese===
+片刻的停顿。
+
+“哦，不过是个男人罢了。”
+
+“你在哪儿认识他的？”
+
+“在庞德比家。”
+
+“你在哪儿跟他订的婚？”
+
+“在庞德比家。”
+
+“那么，你又去庞德比家住了一趟？”
+
+“没有。”
+
+弗雷德里克气结。
+
+“你去庞德比家小住的时候，还同我订着婚。你是想说，你解除了同我的婚约，认识了这个迪灵沃特，又同他订了婚，统统发生在一趟前后不满两星期的做客期间？”
+
+“是的。”
+
+===Original===
+Frederick said nothing. It struck him later that he should have said “Oh, Woman, Woman!” but at the moment it did not occur to him.
+
+“I don’t see what right you have to criticize me,” said Jane.
+
+“Who criticized you?”
+
+“You did.”
+
+“When?”
+
+“Just then.”
+
+“I call Heaven to witness,” cried Frederick Mulliner, “that not by so much as a single word have I hinted at my opinion that your conduct is the vilest and most revolting that has ever been drawn to my attention. I never so much as suggested that your revelation had shocked me to the depths of my soul.”
+
+“Yes, you did. You sniffed.”
+
+===Chinese===
+弗雷德里克一言不发。事后他才想到，自己当时本该说一句“哦，女人啊，女人！”可是那一刻他没想起来。
+
+“我不明白你有什么权利批评我。”简说。
+
+“谁批评你了？”
+
+“你。”
+
+“什么时候？”
+
+“刚才。”
+
+“我请上天作证，”弗雷德里克·穆勒高声道，“我从始至终不曾用一个字暗示过如下意见：你的行径是我平生所注意到的行为里最卑劣、最令人作呕的一种。我也从不曾有过半点表示，说你的这番自曝让我震惊至灵魂深处。”
+
+“你有。你哼鼻子了。”
+
+===Original===
+“If Bingley-on-Sea is not open for being sniffed in at this season,” said Frederick coldly, “I should have been informed earlier.”
+
+“I had a perfect right to get engaged to anyone I liked and as quick as I liked, after the abominable way you behaved.”
+
+“Abominable way I behaved? What do you mean?”
+
+“You know.”
+
+“Pardon me, I do not know. If you are alluding to my refusal to wear the tie you bought for me on my last birthday, I can but repeat my statement, made to you at the time, that, apart from being the sort of tie no upright man would be seen dead in a ditch with, its colours were those of a Cycling, Angling, and Dart-Throwing club of which I am not a member.”
+
+“I am not alluding to that. I mean the day I was going to the Ponderbys’ and you promised to see me off at Paddington, and then you phoned and said you couldn’t as you were detained by important business, and I thought, well, I think I’ll go by the later train after all because that will give me time to lunch quietly at the Berkeley, and I went and lunched quietly at the Berkeley, and when I was there who should I see but you at a table at the other end of the room gorging yourself in the company of a beastly creature in a pink frock and henna’d hair. That’s what I mean.”
+
+Frederick clutched at his forehead.
+
+“Repeat that,” he exclaimed.
+
+Jane did so.
+
+“Ye gods!” said Frederick.
+
+===Chinese===
+“倘若滨海宾利这个地方本季节尚未开放‘供人哼鼻子’这项业务，”弗雷德里克冷冷地说，“别人早该预先通知我一声。”
+
+“在你做出那副下作行径之后，我有十足的权利，想跟谁订婚就跟谁订婚，想多快就多快。”
+
+“下作行径？你什么意思？”
+
+“你知道的。”
+
+“恕我直言，我并不知道。如果你指的是我拒绝戴你上次生日送我的那条领带，那我只能重复我当时对你发表的声明：且不说那是任何一个正直的男人连死在阴沟里都不愿让人看见自己打着的那种领带，单论配色，它也是一家自行车、垂钓兼掷镖俱乐部的会色，而我并非该会会员。”
+
+“我不是指那个。我指的是我要动身去庞德比家那天，你答应到帕丁顿（Paddington）车站送我，结果你打电话来说来不了，说是有要事缠身，于是我寻思，好吧，我想我干脆搭晚一班车，这样正好来得及从从容容地在伯克利（the Berkeley）吃顿午饭，于是我就去伯克利从从容容地吃了顿午饭，正吃着，我一抬眼看见了谁？你，在店堂另一头的桌子边，正跟一个穿粉裙、头发染成红褐色的讨厌女人大吃大嚼。我指的就是这个。”
+
+弗雷德里克一把捂住了额头。
+
+“把这话再说一遍。”他叫道。
+
+简便照说了一遍。
+
+“诸神哪！”弗雷德里克说。
+
+===Original===
+“It was like a blow over the head. Something seemed to snap inside me, and…”
+
+“I can explain all,” said Frederick.
+
+Jane’s voice in the darkness was cold.
+
+“Explain?” she said.
+
+“Explain,” said Frederick.
+
+“All?”
+
+“All.”
+
+Jane coughed.
+
+===Chinese===
+“那就像当头挨了一棒。我心里有什么东西啪地一声断了，于是……”
+
+“我可以解释这一切。”弗雷德里克说。
+
+黑暗中，简的声音冷冰冰的。
+
+“解释？”她说。
+
+“解释。”弗雷德里克说。
+
+“全部？”
+
+“全部。”
+
+简咳了一声。
+
+===Original===
+“Before beginning,” she said, “do not forget that I know every one of your female relatives by sight.”
+
+“I don’t want to talk about my female relatives.”
+
+“I thought you were going to say that she was one of them—an aunt or something.”
+
+“Nothing of the kind. She was a revue star. You probably saw her in a piece called *Toot-Toot*.”
+
+“And that is your idea of an explanation!”
+
+Frederick raised his hand for silence. Realizing that she could not see it, he lowered it again.
+
+===Chinese===
+“开始之前，”她说，“别忘了，你们家的女眷，我一位一位都认得脸。”
+
+“我不想谈论我的女眷。”
+
+“我还以为你要说，她就是她们中的一位——哪位姨妈之类。”
+
+“绝非此列。她是一位歌舞剧明星。你多半看过她演的一出叫《嘟嘟》（Toot-Toot）的戏。”
+
+“这就算你的解释！”
+
+弗雷德里克举手示意肃静。随即意识到她根本看不见，又把手放了下去。
+
+===Original===
+“Jane,” he said in a low, throbbing voice, “can you cast your mind back to a morning in the spring when we walked, you and I, in Kensington Gardens? The sun shone brightly, the sky was a limpid blue flecked with fleecy clouds, and from the west there blew a gentle breeze. …”
+
+“If you think you can melt me with that sort of. …”
+
+“Nothing of the kind. What I was leading up to was this. As we walked, you and I, there came snuffling up to us a small Pekinese dog. It left me, I admit, quite cold, but you went into ecstasies: and from that moment I had but one mission in life, to discover who that Peke belonged to and buy it for you. And after the most exhaustive inquiries, I tracked the animal down. It was the property of the lady in whose company you saw me lunching—lightly, not gorging—at the Berkeley that day. I managed to get an introduction to her, and immediately began to make offers to her for the dog. Money was no object to me. All I wished was to put the little beast in your arms and see your face light up. It was to be a surprise. That morning the woman phoned, and said that she had practically decided to close with my latest bid, and would I take her to lunch and discuss the matter? It was agony to have to ring you up and tell you that I could not see you off at Paddington, but it had to be done. It was anguish having to sit for two hours listening to that highly-coloured female telling me how the comedian had ruined her big number in her last show by standing upstage and pretending to drink ink, but that had to be done too. I bit the bullet and saw it through and I got the dog that afternoon. And next morning I received your letter breaking off the engagement.”
+
+===Chinese===
+“简，”他用低沉而颤动的声音说，“你可还记得春天的一个早晨，你和我，我们在肯辛顿花园（Kensington Gardens）里散步？阳光明媚，天空是澄净的蓝，点缀着絮絮白云，西边吹来一阵和风……”
+
+“你若以为凭这种手段就能把我融化……”
+
+“绝无此意。我铺垫的是这件事。我们散步的时候，你和我，有一只小狮子狗呼哧呼哧地朝我们跑来。我承认，它于我全然无感，你却欢喜得如痴如狂：从那一刻起，我此生只剩一桩使命，就是查明那只狮子狗的主人是谁，再把它买来送你。经过最彻底的查访，我终于追到了那只畜生的下落。它的主人，正是那天你瞧见陪我共进午餐——是斯文小酌，不是大吃大嚼——的那位女士。我设法经人引见了她，随即开始向她出价买狗。钱在我眼里不成问题。我唯一的心愿，就是把那只小畜生放进你怀里，看你脸上焕发光彩。这本是要给你一个惊喜。那天早上，那位女士来了电话，说她基本上决定接受我最近的一次出价，问我可否请她共进午餐、当面商谈？不得不打电话告诉你，我没法到帕丁顿送你，这对我是酷刑，但非做不可。不得不枯坐两个钟头，听那位浓妆艳抹的女人絮叨那个喜剧演员如何在她的上一出戏里站到舞台后部、假装喝墨水，从而毁掉了她的重头唱段，这对我是苦刑，但也非做不可。我咬紧牙关硬撑到底，当天下午就拿到了狗。而第二天早上，我收到了你解除婚约的信。”
+
+===Original===
+There was a long silence.
+
+“Is this true?” said Jane.
+
+“Quite true.”
+
+“It sounds too—how shall I put it?—too frightfully probable. Look me in the face!”
+
+“What’s the good of looking you in the face when I can’t see an inch in front of me?”
+
+“Well, is it true?”
+
+“Certainly it is true.”
+
+“Can you produce the Peke?”
+
+“I have not got it on my person,” said Frederick stiffly. “But it is at my flat, probably chewing up a valuable rug. I will give it you for a wedding present.”
+
+===Chinese===
+长久的沉默。
+
+“这是真的吗？”简说。
+
+“千真万确。”
+
+“这听上去太——怎么说呢？——太可信得吓人了。看着我的脸！”
+
+“我眼前一寸远都看不见，看着你的脸又有什么用？”
+
+“那么，是真的吗？”
+
+“当然是真的。”
+
+“你能把那只狮子狗拿出来吗？”
+
+“我可没把它揣在身上，”弗雷德里克生硬地说，“不过它在我的公寓里，多半正啃着一张值钱的地毯。我愿意把它送给你做结婚礼物。”
+
+===Original===
+“Oh, Freddie!”
+
+“A wedding present,” repeated Frederick, though the words stuck in his throat like patent American health-cereal.
+
+“But I’m not going to be married.”
+
+“You’re—what did you say?”
+
+“I’m not going to be married.”
+
+“But what of Dillingwater?”
+
+“That’s off.”
+
+“Off?”
+
+“Off,” said Jane firmly. “I only got engaged to him out of pique. I thought I could go through with it, buoying myself up by thinking what a score it would be off you, but one morning I saw him eating a peach and I began to waver. He splashed himself to the eyebrows. And just after that I found that he had a trick of making a sort of funny noise when he drank coffee. I would sit on the other side of the breakfast table, looking at him and saying to myself ‘Now comes the funny noise!’ and when I thought of doing that all the rest of my life I saw that the scheme was impossible. So I broke off the engagement.”
+
+===Chinese===
+“哦，弗雷迪！”
+
+“结婚礼物。”弗雷德里克重复道，尽管这几个字哽在喉咙里，活像美国专利健身麦片。
+
+“可我不打算结婚了。”
+
+“你说——你说什么？”
+
+“我不打算结婚了。”
+
+“那迪灵沃特怎么办？”
+
+“吹了。”
+
+“吹了？”
+
+“吹了。”简斩钉截铁地说，“我跟他订婚，纯粹是出于赌气。我原以为自己撑得下去，靠的是想想这下能多么气你、多么扳回一城，可是有一天早晨，我看见他吃桃子，我就开始动摇了。桃子汁溅了他满脸，一直溅到眉毛上。紧接着我又发现，他喝咖啡的时候有个毛病，会发出一种古怪的声响。我就坐在早餐桌对面看着他，心里对自己说‘怪声要来啦！’——一想到往后一辈子都得这么过，我就明白这计划行不通了。于是我解除了婚约。”
+
+===Original===
+Frederick gasped.
+
+“Jane!”
+
+He groped out, found her, and drew her into his arms.
+
+“Freddie!”
+
+“Jane!”
+
+“Freddie!”
+
+“Jane!”
+
+“Freddie!”
+
+“Jane!”
+
+===Chinese===
+弗雷德里克倒抽一口气。
+
+“简！”
+
+他摸索着伸手出去，找到了她，把她搂进怀里。
+
+“弗雷迪！”
+
+“简！”
+
+“弗雷迪！”
+
+“简！”
+
+“弗雷迪！”
+
+“简！”
+
+===Original===
+On the panel of the door there sounded an authoritative rap. Through it there spoke an authoritative voice, slightly cracked by age but full, nevertheless, of the spirit that will stand no nonsense.
+
+“Master Frederick.”
+
+“Hullo?”
+
+“Are you good now?”
+
+“You bet I’m good.”
+
+“Will you give Miss Jane a nice kiss?”
+
+“I will do,” said Frederick Mulliner, enthusiasm ringing in every syllable, “just that little thing!”
+
+“Then you may come out,” said Nurse Wilks. “I have boiled you two more eggs.”
+
+Frederick paled, but only for an instant. What did anything matter now? His lips were set in a firm line, and his voice, when he spoke, was calm and steady.
+
+“Lead me to them,” he said.
+
+===Chinese===
+门板上响起威严的叩击声。门后传来一个威严的声音，因年迈而微带沙哑，却依然充满那股容不得半点胡闹的气概。
+
+“弗雷德里克少爷。”
+
+“哎？”
+
+“你现在乖了吗？”
+
+“那还用说，乖着呢。”
+
+“你愿意好好亲简小姐一口吗？”
+
+“我一定办，”弗雷德里克·穆勒说，每个音节都铿锵着热情，“就这区区小事！”
+
+“那你可以出来了。”威尔克斯保姆说，“我又给你煮了两个鸡蛋。”
+
+弗雷德里克脸上一白，但只白了一瞬。事到如今，还有什么要紧？他的双唇抿成坚定的一条线，开口时，声音沉着而平稳。
+
+“领我去见它们吧。”他说。
+
+## The Romance of a Bulb-Squeezer / 挤灯泡者的罗曼史
+
+===Original===
+Somebody had left a copy of an illustrated weekly paper in the bar-parlour of the Anglers’ Rest; and, glancing through it, I came upon the ninth full-page photograph of a celebrated musical-comedy actress that I had seen since the preceding Wednesday. This one showed her looking archly over her shoulder with a rose between her teeth, and I flung the periodical from me with a stifled cry.
+
+“Tut, tut!” said Mr. Mulliner, reprovingly. “You must not allow these things to affect you so deeply. Remember, it is not actresses’ photographs that matter, but the courage which we bring to them.”
+
+He sipped his hot Scotch.
+
+===Chinese===
+有人把一份画报周刊落在了垂钓者客栈的酒吧间里；我随手翻阅，迎头撞见一位著名音乐喜剧女演员的整版照片——自上周三以来，这已是我见到的第九张。这一张上，她齿间衔着一朵玫瑰，俏皮地回头顾盼。我把那期画报一把掷开，发出一声压抑的惊呼。
+
+「啧啧！」穆勒先生责备道。「你可不能让这种东西搅得你如此失态。记住，要紧的不是女演员的照片，而是我们面对它们时拿出的勇气。」
+
+他啜了一口他的热苏格兰威士忌。
+
+---
+
+===Original===
+I wonder if you have ever reflected (he said gravely) what life must be like for the men whose trade it is to make these pictures? Statistics show that the two classes of the community which least often marry are milkmen and fashionable photographers—milkmen because they see women too early in the morning, and fashionable photographers because their days are spent in an atmosphere of feminine loveliness so monotonous that they become surfeited and morose. I know of none of the world’s workers whom I pity more sincerely than the fashionable photographer; and yet—by one of those strokes of irony which make the thoughtful man waver between sardonic laughter and sympathetic tears—it is the ambition of every youngster who enters the profession some day to become one.
+
+At the outset of his career, you see, a young photographer is sorely oppressed by human gargoyles: and gradually this begins to prey upon his nerves.
+
+===Chinese===
+不知你们可曾细细想过（他正色说道），以拍这些照片为业的人们，过的究竟是怎样的日子？统计数字表明，全社会最不常结婚的两类人，是送奶工和时髦摄影师——送奶工是因为他们清早见着女人的时辰太早，时髦摄影师则是因为他们终日泡在女性美的氛围里，这氛围单调得令他们大倒胃口、变得阴郁乖戾。世间的从业者当中，再没有谁比我更真心怜悯时髦摄影师的了；然而——命运偏偏爱开这种讽刺的玩笑，教善思之士在冷嘲的大笑与同情的泪水之间摇摆不定——每一个踏入这一行的年轻人，偏都巴望着有朝一日成为其中一员。
+
+要知道，年轻摄影师入行之初，要惨遭各路「人形怪兽滴水嘴」（gargoyle）的蹂躏；久而久之，这便开始啮噬他的神经。
+
+===Original===
+“Why is it,” I remember my cousin Clarence saying, after he had been about a year in the business, “that all these misfits want to be photographed? Why do men with faces which you would have thought they would be anxious to hush up wish to be strewn about the country on whatnots and in albums? I started out full of ardour and enthusiasm, and my eager soul is being crushed. This morning the Mayor of Tooting East came to make an appointment. He is coming tomorrow afternoon to be taken in his cocked hat and robes of office; and there is absolutely no excuse for a man with a face like that perpetuating his features. I wish to goodness I was one of those fellows who only take camera-portraits of beautiful women.”
+
+===Chinese===
+我记得我的堂侄克拉伦斯（Clarence）入行大约一年之后曾这样说：「为什么偏偏是这些歪瓜裂枣都想着来拍照？为什么那些男人——你本以为他们巴不得把自己的脸遮掩起来——却盼着把尊容撒遍全国，摆上家家户户的什物架、贴进一本本相册？我入行时满腔热忱，我那颗热切的心灵正在被碾碎。今天上午，东图廷（Tooting East）市长来预约，明天下午要来拍头戴三角帽、身着官袍的礼服照。长他那样一张脸的人还要把五官传之永远，实在找不出半点借口。老天在上，我真希望自己是那种只给美人拍肖像的家伙。」
+
+===Original===
+His dream was to come true sooner than he had imagined. Within a week the great test-case of *Biggs v. Mulliner* had raised my cousin Clarence from an obscure studio in West Kensington to the position of London’s most famous photographer.
+
+You possibly remember the case? The events that led up to it were, briefly, as follows:
+
+Jno. Horatio Biggs, O.B.E., the newly-elected Mayor of Tooting East, alighted from a cab at the door of Clarence Mulliner’s studio at four-ten on the afternoon of June the seventeenth. At four-eleven he went in. And at four-sixteen and a half he was observed shooting out of a first-floor window, vigorously assisted by my cousin, who was prodding him in the seat of the trousers with the sharp end of a photographic tripod. Those who were in a position to see stated that Clarence’s face was distorted by a fury scarcely human.
+
+Naturally the matter could not be expected to rest there. A week later the case of *Biggs v. Mulliner* had begun, the plaintiff claiming damages to the extent of ten thousand pounds and a new pair of trousers. And at first things looked very black for Clarence.
+
+===Chinese===
+他的梦想成真的速度，超出了他自己的想象。不到一周，比格斯诉穆勒案（*Biggs v. Mulliner*）这一轰动判例，便把我的堂侄克拉伦斯从西肯辛顿一间默默无闻的照相馆，捧上了伦敦最著名摄影师的宝座。
+
+这桩案子诸位也许还记得？其来龙去脉，简述如下：
+
+6 月 17 日下午四点十分，新当选的东图廷市长、大英帝国官佐勋章（O.B.E.）得主约翰·霍雷肖·比格斯（Jno. Horatio Biggs），在克拉伦斯·穆勒照相馆门口下了出租车。四点十一分，他走了进去。而到四点十六分半，已有人目睹他从二楼的窗户里飞射而出，我堂侄在一旁卖力地协助——正用照相三脚架的尖头捅他的裤子后裆。处于目击位置的人士声称，克拉伦斯的脸因一股几乎非人的狂怒而扭曲着。
+
+这种事情自然休想就此了结。一周后，比格斯诉穆勒案开庭，原告索取高达一万英镑的损害赔偿，外加一条新裤子。起初，局势对克拉伦斯来说一片漆黑。
+
+===Original===
+It was the speech of Sir Joseph Bodger, K.C., briefed for the defence, that turned the scale.
+
+“I do not,” said Sir Joseph, addressing the jury on the second day, “propose to deny the charges which have been brought against my client. We freely admit that on the seventeenth inst. we did jab the defendant with our tripod in a manner calculated to cause alarm and despondency. But, gentlemen, we plead justification. The whole case turns upon one question. Is a photographer entitled to assault—either with or, as the case may be, without a tripod—a sitter who, after being warned that his face is not up to the minimum standard requirements, insists upon remaining in the chair and moistening the lips with the tip of the tongue? Gentlemen, I say Yes!
+
+“Unless you decide in favour of my client, gentlemen of the jury, photographers—debarred by law from the privilege of rejecting sitters—will be at the mercy of anyone who comes along with the price of a dozen photographs in his pocket. You have seen the plaintiff, Biggs. You have noted his broad, slab-like face, intolerable to any man of refinement and sensibility. You have observed his walrus moustache, his double chin, his protruding eyes. Take another look at him, and then tell me if my client was not justified in chasing him with a tripod out of that sacred temple of Art and Beauty, his studio.
+
+“Gentlemen, I have finished. I leave my client’s fate in your hands with every confidence that you will return the only verdict that can conceivably issue from twelve men of your obvious intelligence, your manifest sympathy, and your superb breadth of vision.”
+
+===Chinese===
+扭转乾坤的，是受聘为被告出庭的御用大律师（K.C.）约瑟夫·博杰爵士（Sir Joseph Bodger）的一篇演说。
+
+第二天，约瑟夫爵士对陪审团说道：「我不打算否认对我委托人提出的各项指控。我们坦率承认，本月 17 日，我们确实用我们的三脚架捅了被告，其方式足以造成惊慌与沮丧。但是，诸位先生，我们的抗辩是事出正当。全案系于一个问题：一位摄影师，在警告某位顾客其容貌未达最低标准要求之后，此人仍执意赖在照相椅上，还要用舌尖舔湿嘴唇——那么，无论使用三脚架，或视情形而定不使用三脚架，摄影师是否有权对这样的人施加人身攻击？诸位先生，我的回答是：有权！
+
+「各位陪审先生，除非你们裁定我的委托人胜诉，否则摄影师们——他们被法律剥夺了拒绝顾客的特权——将任凭任何一个兜里揣着一打照片价钱的过路人摆布。你们都看见了原告比格斯。你们都注意到了他那张又宽又平、如同石板的脸，任何有教养、有感性的人都无法容忍。你们也都观察到了他的海象胡子、他的双下巴、他暴凸的双眼。请再看他一眼，然后告诉我：我的委托人用三脚架把他从艺术与美的圣殿——他的照相室——里追打出去，难道不是天经地义？
+
+「诸位先生，我的话完了。我将委托人的命运交到你们手中，并满怀信心：你们这十二位先生，显然如此聪慧、明显如此富有同情心、眼界如此超凡开阔，必将带回唯一可能做出的裁决。」
+
+===Original===
+Of course, after that there was nothing to it. The jury decided in Clarence’s favour without leaving the box; and the crowd waiting outside to hear the verdict carried him shoulder-high to his house, refusing to disperse until he had made a speech and sung *Photographers never, never, never shall be slaves*. And next morning every paper in England came out with a leading article commending him for having so courageously established, as it had not been established since the days of Magna Carta, the fundamental principle of the Liberty of the Subject.
+
+===Chinese===
+当然，此后便再无悬念。陪审团连合议室都没有进，当场裁定克拉伦斯胜诉；在外面等候裁决的人群把他扛上肩头，一路抬到他家，直到他发表了一篇演说、唱罢一曲《摄影师永远、永远、永远不做奴隶》（仿《统治吧，不列颠尼亚》「不列颠人永不为奴」句式），方才肯散去。次日清晨，英格兰的每一家报纸都登出社论，称赞他勇敢地确立了「臣民自由」这一基本原则——其确立之彻底，自《大宪章》时代以来还不曾有过。
+
+---
+
+===Original===
+The effect of this publicity on Clarence’s fortunes was naturally stupendous. He had become in a flash the best-known photographer in the United Kingdom, and was now in a position to realize that vision which he had of taking the pictures of none but the beaming and the beautiful. Every day the loveliest ornaments of Society and the Stage flocked to his studio; and it was with the utmost astonishment, therefore, that, calling upon him one morning on my return to England after an absence of two years in the East, I learned that Fame and Wealth had not brought him happiness.
+
+I found him sitting moodily in his studio, staring with dull eyes at a camera-portrait of a well-known actress in a bathing-suit. He looked up listlessly as I entered.
+
+===Chinese===
+这番风头对克拉伦斯前程的影响，自然是石破天惊。他转眼间成了联合王国最负盛名的摄影师，如今总算有能力实现他那个梦想：只拍笑靥盈盈、容貌美丽之人。上流社会与舞台界最可爱的点缀们天天涌进他的照相馆。因此，当我在东方客居两年后返回英国，一天早晨去拜访他，却得知名与利都不曾给他带来幸福时，不禁惊讶到了极点。
+
+只见他郁郁地坐在照相馆里，两眼无神地盯着一张摄影肖像——某位名女演员的泳装照。我进门时，他没精打采地抬了抬眼。
+
+===Original===
+“Clarence!” I cried, shocked at his appearance, for there were hard lines about his mouth and wrinkles on a forehead that once had been smooth as alabaster. “What is wrong?”
+
+“Everything,” he replied, “I’m fed up.”
+
+“What with?”
+
+“Life. Beautiful women. This beastly photography business.”
+
+===Chinese===
+「克拉伦斯！」我为他这副模样大吃一惊，喊了出来——他的嘴角刻上了冷硬的纹路，那曾经光滑如雪花石膏的前额已起了皱纹。「你怎么了？」
+
+「一切，」他答道，「我烦透了。」
+
+「被什么烦的？」
+
+「生活。美人。这该死的照相行当。」
+
+===Original===
+I was amazed. Even in the East rumours of his success had reached me, and on my return to London I found that they had not been exaggerated. In every photographers’ club in the Metropolis, from the Negative and Solution in Pall Mall to the humble public-houses frequented by the men who do your pictures while you wait on the sands at seaside resorts, he was being freely spoken of as the logical successor to the Presidency of the Amalgamated Guild of Bulb-Squeezers.
+
+===Chinese===
+我大为惊讶。即便远在东方，他功成名就的传闻也已飘到我耳中；回到伦敦后，我发现这些传闻并无夸大。从蓓尔美尔街的「负片与显影液」（the Negative and Solution）俱乐部，到海滨浴场沙滩上「立等可取」照相师傅们光顾的那些不起眼的小酒馆，首都每一家摄影师俱乐部里，人们都顺理成章地把他称作挤灯泡者联合公会（Amalgamated Guild of Bulb-Squeezers）会长的当然继任人。
+
+===Original===
+“I can’t stick it much longer,” said Clarence, tearing the camera-portrait into a dozen pieces with a dry sob and burying his face in his hands. “Actresses nursing their dolls! Countesses simpering over kittens! Film stars among their books! In ten minutes I go to catch a train at Waterloo. I have been sent for by the Duchess of Hampshire to take some studies of Lady Monica Southbourne in the castle grounds.”
+
+A shudder ran through him. I patted him on the shoulder. I understood now.
+
+===Chinese===
+「我撑不了多久了。」克拉伦斯说着，发出一声干哑的呜咽，把那张肖像撕成十几片，将脸埋进双手。「抱着洋娃娃摆造型的女演员！对着小猫咪痴笑的伯爵夫人！在书堆里顾盼生姿的影星！十分钟后我就得去滑铁卢车站赶火车。汉普郡公爵夫人（Duchess of Hampshire）召我去，要我到城堡园地里给莫妮卡·索斯伯恩小姐（Lady Monica Southbourne）拍几组造型照。」
+
+一阵战栗传遍他的全身。我拍了拍他的肩头。我如今明白了。
+
+===Original===
+“She has the most brilliant smile in England,” he whispered.
+
+“Come, come!”
+
+“Coy yet roguish, they tell me.”
+
+“It may not be true.”
+
+“And I bet she will want to be taken offering a lump of sugar to her dog, and the picture will appear in the *Sketch* and *Tatler* as ‘Lady Monica Southbourne and Friend.’ ”
+
+“Clarence, this is morbid.”
+
+He was silent for a moment.
+
+“Ah, well,” he said, pulling himself together with a visible effort, “I have made my sodium sulphite, and I must lie in it.”
+
+===Chinese===
+「她拥有全英格兰最灿烂的笑容。」他喃喃地说。
+
+「好啦，好啦！」
+
+「人家告诉我，又娇羞又淘气。」
+
+「传闻未必作得真。」
+
+「而且我敢打赌，她准会要拍一张给她的狗递方糖的造型，照片还会登上《素描报》（the *Sketch*）和《闲谈者报》（the *Tatler*），标题就叫『莫妮卡·索斯伯恩小姐与朋友』。」
+
+「克拉伦斯，这是病态。」
+
+他沉默了片刻。
+
+「唉，也罢，」他说，显然费了好大的劲才振作起来，「这盆亚硫酸钠显影液既然是我自己配的，我也就只好自己躺进去了。」
+
+===Original===
+I saw him off in a cab. The last view I had of him was of his pale, drawn profile. He looked, I thought, like an aristocrat of the French Revolution being borne off to his doom on a tumbril. How little he guessed that the only girl in the world lay waiting for him round the corner.
+
+===Chinese===
+我送他上了出租车。我见到的最后一眼，是他那苍白紧绷的侧影。我当时想，他活像一个被押上囚车、载往厄运的法国大革命贵族。他哪里猜得到，世上独一无二的姑娘，正在拐角处等着他。
+
+---
+
+===Original===
+No, you are wrong. Lady Monica did not turn out to be the only girl in the world. If what I said caused you to expect that, I misled you. Lady Monica proved to be all his fancy had pictured her. In fact even more. Not only was her smile coy yet roguish, but she had a sort of coquettish droop of the left eyelid of which no one had warned him. And, in addition to her two dogs, which she was portrayed in the act of feeding with two lumps of sugar, she possessed a totally unforeseen pet monkey, of which he was compelled to take no fewer than eleven studies.
+
+No, it was not Lady Monica who captured Clarence’s heart, but a girl in a taxi whom he met on his way to the station.
+
+===Chinese===
+不，你们猜错了。莫妮卡小姐结果并不是那世上独一无二的姑娘。倘若我的话使你们生出了这种指望，那是我把你们引上了歧途。莫妮卡小姐被证明全然符合他的想象，甚至犹有过之。她不仅笑容又娇羞又淘气，左眼皮上还有一种没人提醒过他的、卖弄风情的微微下垂。而且，除了那两条狗——照片里她正一手一块方糖喂着它们——她还养了一只全然出乎预料的宠物猴，害得他不得不为它拍了不下十一个镜头。
+
+不，俘获克拉伦斯之心的并不是莫妮卡小姐，而是他去车站途中在一辆出租车里遇到的一位姑娘。
+
+===Original===
+It was in a traffic jam at the top of Whitehall that he first observed this girl. His cab had become becalmed in a sea of omnibuses, and, chancing to look to the right, he perceived within a few feet of him another taxi, which had been heading for Trafalgar Square. There was a face at its window. It turned towards him, and their eyes met.
+
+To most men it would have seemed an unattractive face. To Clarence, surfeited with the coy, the beaming, and the delicately-chiselled, it was the most wonderful thing he had ever looked at. All his life, he felt, he had been searching for something on these lines. That snub-nose—those freckles—that breadth of cheekbone—the squareness of that chin. And not a dimple in sight. He told me afterwards that his only feeling at first was one of incredulity. He had not believed that the world contained women like this. And then the traffic jam loosened up and he was carried away.
+
+===Chinese===
+他初次注意到这位姑娘，是在白厅街口的交通堵塞之中。他的出租车在公共汽车的汪洋里搁了浅，他碰巧朝右边一望，看见离自己几英尺外还停着一辆出租车，本来是往特拉法加广场去的。车窗边有一张脸。那张脸转向他，四目相接。
+
+在大多数男人眼里，这大约算不上什么动人的脸。可在克拉伦斯眼里——娇羞的、笑靥盈盈的、轮廓精致的脸早已让他倒足了胃口——这是他平生所见最美妙的事物。他觉得，自己这辈子苦苦寻觅的，正是这样一张脸。那只狮子鼻——那些雀斑——那样宽的颧骨——那样方方正正的下巴。而且放眼望去，一个酒窝也没有。他后来告诉我，他起初唯一的感觉是不敢相信。他原不曾料到，这世上竟还有这样的女人。随后，堵塞的交通松动了，车载着他走远了。
+
+===Original===
+It was as he was passing the Houses of Parliament that the realization came to him that the strange bubbly sensation that seemed to start from just above the lower left side-pocket of his waistcoat was not, as he had at first supposed, dyspepsia, but love. Yes, love had come at long last to Clarence Mulliner; and for all the good it was likely to do him, he reflected bitterly, it might just as well have been the dyspepsia for which he had mistaken it. He loved a girl whom he would probably never see again. He did not know her name or where she lived or anything about her. All he knew was that he would cherish her image in his heart forever, and that the thought of going on with the old dreary round of photographing lovely women with coy yet roguish smiles was almost more than he could bear.
+
+===Chinese===
+车过议会大厦时，他恍然大悟：那种仿佛从马甲左下口袋上方一点冒出来的、咕嘟咕嘟的奇妙感觉，并不是他起初以为的消化不良，而是爱情。是的，爱情终于降临到了克拉伦斯·穆勒身上；可他苦涩地想，它对他能有什么好处，倒不如真是一场被他误认的消化不良。他爱上了一位姑娘，一位他多半永远不会再见的姑娘。他不知道她的名字，不知道她住在哪里，对她一无所知。他只知道，他要把她的形象珍藏于心，直到永远；而一想到还要继续那套沉闷的老营生——给笑容又娇羞又淘气的美丽女人们拍照——他就几乎无法忍受。
+
+===Original===
+However, custom is strong; and a man who has once allowed the bulb-squeezing habit to get a grip on him cannot cast it off in a moment. Next day Clarence was back in his studio, diving into the velvet nosebag as of yore and telling peeresses to watch the little birdie just as if nothing had happened. And if there was now a strange, haunting look of pain in his eyes, nobody objected to that. Indeed, inasmuch as the grief which gnawed at his heart had the effect of deepening and mellowing his camera-side manner to an almost sacerdotal unctuousness, his private sorrows actually helped his professional prestige. Women told one another that being photographed by Clarence Mulliner was like undergoing some wonderful spiritual experience in a noble cathedral; and his appointment-book became fuller than ever.
+
+===Chinese===
+不过，习惯的力量是强大的；一个让挤灯泡的瘾头攥住了的人，不可能说扔就扔。第二天，克拉伦斯照旧回到照相馆，照旧一头扎进那块马料袋似的天鹅绒遮光布里，照旧吩咐各位贵妇「瞧那只小鸟儿」，仿佛什么都不曾发生。如果说他的眼中如今添了一种挥之不去的痛楚，也没有人介意。的确，由于啃噬他心的悲愁使他镜头前的那套做派——正如医生的病榻态度——变得愈发深沉醇厚，几乎带上了祭司般的慈和，他的私痛反倒抬升了他的职业声望。太太小姐们奔走相告：让克拉伦斯·穆勒拍照，就像在一座宏伟的教堂里经历一场奇妙的灵性体验。于是他的预约簿比以往任何时候都更满了。
+
+===Original===
+So great now was his reputation that to anyone who had had the privilege of being taken by him, either full face or in profile, the doors of Society opened automatically. It was whispered that his name was to appear in the next Birthday Honours List; and at the annual banquet of the Amalgamated Bulb-Squeezers, when Sir Godfrey Stooge, the retiring President, in proposing his health, concluded a glowingly eulogistic speech with the words, “Gentlemen, I give you my destined successor, Mulliner the Liberator!” five hundred frantic photographers almost shivered the glasses on the table with their applause.
+
+And yet he was not happy. He had lost the only girl he had ever loved, and without her what was Fame? What was Affluence? What were the Highest Honours in the Land?
+
+===Chinese===
+如今他的名望已大到这般地步：凡有幸让他拍过照的——无论正面像还是侧面像——上流社会的大门都为之自动敞开。有风声说，他的名字将出现在下一期英王诞辰授勋名单上。在挤灯泡者联合公会的年度宴会上，即将卸任的会长戈弗雷·斯托奇爵士（Sir Godfrey Stooge）在为他祝酒时，以一句「诸位先生，请为我的天定继任者、解放者穆勒干杯！」收束了那篇热烈颂扬的演说，五百名狂热的摄影师掌声雷动，几乎把桌上的玻璃杯震得嗡嗡作响。
+
+然而他并不幸福。他已经失去了他唯一爱过的姑娘；没有了她，名望算什么？富足算什么？这国度里最高的荣衔又算什么？
+
+===Original===
+These were the questions he was asking himself one night as he sat in his library, sombrely sipping a final whisky-and-soda before retiring. He had asked them once and was going to ask them again, when he was interrupted by the sound of someone ringing at the front-door bell.
+
+He rose, surprised. It was late for callers. The domestic staff had gone to bed, so he went to the door and opened it. A shadowy figure was standing on the steps.
+
+===Chinese===
+一天夜里，他坐在书房里，阴郁地啜着睡前的最后一杯威士忌苏打，在心里翻来覆去地问着这些问题。他问过一遍，正要再问一遍，却被一阵前门门铃声打断了。
+
+他惊讶地起身。这个钟点来客未免太晚。仆人们都已就寝，于是他亲自走到门前，拉开门。台阶上立着一个影影绰绰的身影。
+
+===Original===
+“Mr. Mulliner?”
+
+“I am Mr. Mulliner.”
+
+The man stepped past him into the hall. And, as he did so, Clarence saw that he was wearing over the upper half of his face a black velvet mask.
+
+“I must apologize for hiding my face, Mr. Mulliner,” the visitor said, as Clarence led him to the library.
+
+“Not at all,” replied Clarence, courteously. “No doubt it is all for the best.”
+
+“Indeed?” said the other, with a touch of asperity. “If you really want to know, I am probably as handsome a man as there is in London. But my mission is one of such extraordinary secrecy that I dare not run the risk of being recognized.” He paused, and Clarence saw his eyes glint through the holes in the mask as he directed a rapid gaze into each corner of the library, “Mr. Mulliner, have you any acquaintance with the ramifications of international secret politics?”
+
+===Chinese===
+「是穆勒先生吗？」
+
+「我正是穆勒先生。」
+
+那人从他身旁擦过，走进门厅。就在这一擦之间，克拉伦斯看见他的上半张脸罩着一只黑天鹅绒面罩。
+
+「我必须为遮住脸向您道歉，穆勒先生。」克拉伦斯领他往书房走时，来客说道。
+
+「一点也不，」克拉伦斯彬彬有礼地答道。「毫无疑问，这样再好不过。」
+
+「是吗？」对方话里带上了几分尖刻。「您若真想知道，我大概是伦敦数得着的美男子。但我的使命机密到了非同寻常的地步，我不敢冒被认出来的风险。」他顿了顿；克拉伦斯看见他的双眼在面罩的眼孔后闪着光，飞快地朝书房的每个角落各扫了一眼。「穆勒先生，国际秘密政治的千头万绪，您可有所了解？」
+
+===Original===
+“I have.”
+
+“And you are a patriot?”
+
+“I am.”
+
+“Then I can speak freely. No doubt you are aware, Mr. Mulliner, that for some time past this country and a certain rival Power have been competing for the friendship and alliance of a certain other Power?”
+
+===Chinese===
+「略有了解。」
+
+「那么，您是爱国者吗？」
+
+「我是。」
+
+「那我就可以直言不讳了。穆勒先生，您想必知道，一段时间以来，本国与某一个敌对大国，一直在争夺另一个大国的友谊与同盟吧？」
+
+===Original===
+“No,” said Clarence, “they didn’t tell me that.”
+
+“Such is the case. And the President of this Power—”
+
+“Which one?”
+
+“The second one.”
+
+“Call it B.”
+
+===Chinese===
+「不知道，」克拉伦斯说，「这件事他们没有通知我。」
+
+「事实如此。而这个大国的总统——」
+
+「哪一个？」
+
+「第二个。」
+
+「那就称它乙国吧。」
+
+===Original===
+“The President of Power B is now in London. He arrived incognito, travelling under the assumed name of J. J. Shubert: and the representatives of Power A, to the best of our knowledge, are not yet aware of his presence. This gives us just the few hours necessary to clinch this treaty with Power B before Power A can interfere. I ought to tell you, Mr. Mulliner, that if Power B forms an alliance with this country, the supremacy of the Anglo-Saxon race will be secured for hundreds of years. Whereas if Power A gets hold of Power B, civilization will be thrown into the melting-pot. In the eyes of all Europe—and when I say all Europe I refer particularly to Powers C, D, and E—this nation would sink to the rank of a fourth-class Power.”
+
+“Call it Power F,” said Clarence.
+
+===Chinese===
+「乙国总统眼下正在伦敦。他微服而来，化名 J·J·舒伯特（J. J. Shubert）旅行；而据我们所知，甲国（Power A）的代表们尚未察觉他的行踪。这就给了我们恰到好处的几个钟头，趁甲国来得及插手之前，与乙国把条约敲定。穆勒先生，我应当告诉您：倘若乙国与本国缔盟，盎格鲁-撒克逊种族的霸业便可稳保数百年；反之，倘若甲国把乙国抓到手里，文明就要被扔进熔炉里重铸。在全欧洲的眼中——我说全欧洲，特指丙国、丁国和戊国——本国将沦落为四等国家的地位。」
+
+「这个国家就称己国吧。」克拉伦斯说。
+
+===Original===
+“It rests with you, Mr. Mulliner, to save England.”
+
+“Great Britain,” corrected Clarence. He was half Scotch on his mother’s side. “But how? What can I do about it?”
+
+“The position is this. The President of Power B has an overwhelming desire to have his photograph taken by Clarence Mulliner. Consent to take it, and our difficulties will be at an end. Overcome with gratitude, he will sign the treaty, and the Anglo-Saxon race will be safe.”
+
+Clarence did not hesitate. Apart from the natural gratification of feeling that he was doing the Anglo-Saxon race a bit of good, business was business; and if the President took a dozen of the large size finished in silver wash it would mean a nice profit.
+
+===Chinese===
+「拯救英格兰的重任，穆勒先生，如今就系于您一身了。」
+
+「是大不列颠，」克拉伦斯纠正道。他母亲一方有一半苏格兰血统。「可是怎么救？我又能做些什么？」
+
+「情况是这样的。乙国总统有一个压倒一切的愿望：让克拉伦斯·穆勒给他拍照。您若肯接下，我们的难题便告终结。他将在感激涕零之中签署条约，盎格鲁-撒克逊种族也就安然无恙了。」
+
+克拉伦斯没有犹豫。且不说一想到自己能为盎格鲁-撒克逊种族略尽绵薄而自然生出的快慰，生意终归是生意；倘若总统打一打大尺寸、银色装裱的成品，那可是一笔可观的进账。
+
+===Original===
+“I shall be delighted,” he said.
+
+“Your patriotism,” said the visitor, “will not go unrewarded. It will be gratefully noted in the Very Highest Circles.”
+
+Clarence reached for his appointment-book.
+
+“Now, let me see. Wednesday?—No, I’m full up Wednesday. Thursday?—No. Suppose the President looks in at my studio between four and five on Friday?”
+
+The visitor uttered a gasp.
+
+===Chinese===
+「我十分乐意。」他说。
+
+「您的爱国热忱，」来客说，「绝不会没有报偿。最高层的圈子将感恩铭记。」
+
+克拉伦斯伸手去取预约簿。
+
+「我来看看。星期三？——不行，星期三约满了。星期四？——也不行。要不这样，请总统星期五四点到五点之间，到敝馆来坐一坐？」
+
+来客倒抽了一口冷气。
+
+===Original===
+“Good heavens, Mr. Mulliner,” he exclaimed, “surely you do not imagine that, with the vast issues at stake, these things can be done openly and in daylight? If the devils in the pay of Power A were to learn that the President intended to have his photograph taken by you, I would not give a straw for your chances of living an hour.”
+
+“Then what do you suggest?”
+
+“You must accompany me now to the President’s suite at the Milan Hotel. We shall travel in a closed car, and God send that these fiends did not recognize me as I came here. If they did, we shall never reach that car alive. Have you, by any chance, while we have been talking, heard the hoot of an owl?”
+
+===Chinese===
+「天哪，穆勒先生，」他失声叫道，「您总不见得以为，在干系如此重大的事情上，这类事可以在光天化日之下公开进行吧？倘若甲国豢养的魔鬼们得知总统打算请您拍照，那您还能活过一个钟头的指望，在我看来连根稻草都不值。」
+
+「那您有何高见？」
+
+「您必须现在就随我前往米兰旅馆（Milan Hotel）总统下榻的套房。我们乘一辆封闭轿车走。求上帝保佑，那帮恶魔在我来的路上没有把我认出来。若是认了出来，我们就休想活着走到那辆车跟前。对了，我们谈话这当儿，您可巧听见过猫头鹰叫吗？」
+
+===Original===
+“No,” said Clarence. “No owls.”
+
+“Then perhaps they are nowhere near. The fiends always imitate the hoot of an owl.”
+
+“A thing,” said Clarence, “which I tried to do when I was a small boy and never seemed able to manage. The popular idea that owls say ‘Tu-whit, tu-whoo’ is all wrong. The actual noise they make is something far more difficult and complex, and it was beyond me.”
+
+“Quite so.” The visitor looked at his watch. “However, absorbing as these reminiscences of your boyhood days are, time is flying. Shall we be making a start?”
+
+===Chinese===
+「没有，」克拉伦斯说，「没有猫头鹰。」
+
+「那他们或许还离得远。那些恶魔向来学猫头鹰叫。」
+
+「这个玩意儿，」克拉伦斯说，「我小时候学过，怎么也学不像。世人以为猫头鹰叫起来是『图-惠特、图-呼』（tu-whit, tu-whoo），全弄错了。它们实际的叫声要难学得多、繁复得多，超出我力所能及。」
+
+「正是这样。」来客看了看表。「不过，您童年时光的这些追忆固然引人入胜，时间却在飞逝。我们是不是该动身了？」
+
+===Original===
+“Certainly.”
+
+“Then follow me.”
+
+It appeared to be holiday-time for fiends, or else the night-shift had not yet come on, for they reached the car without being molested. Clarence stepped in, and his masked visitor, after a keen look up and down the street, followed him.
+
+“Talking of my boyhood—” began Clarence.
+
+The sentence was never completed. A soft wet pad was pressed over his nostrils: the air became a-reek with the sickly fumes of chloroform: and Clarence knew no more.
+
+===Chinese===
+「当然。」
+
+「那就随我来。」
+
+看来那晚是恶魔们的假日，再不然就是夜班还没有上岗——他们一路未受骚扰，走到了车前。克拉伦斯上了车；那位蒙面来客朝街的上下游目扫了一遍，跟着钻了进来。
+
+「说起我的童年——」克拉伦斯开了腔。
+
+这句话永远没能说完。一块柔软的湿布捂上了他的鼻孔：空气里弥漫开氯仿那股甜腻刺鼻的气味：克拉伦斯便人事不省了。
+
+---
+
+===Original===
+When he came to, he was no longer in the car. He found himself lying on a bed in a room in a strange house. It was a medium-sized room with scarlet wallpaper, simply furnished with a wash-hand stand, a chest of drawers, two cane-bottomed chairs, and a “God Bless Our Home” motto framed in oak. He was conscious of a severe headache, and was about to rise and make for the water-bottle on the washstand when, to his consternation, he discovered that his arms and legs were shackled with stout cord.
+
+As a family, the Mulliners have always been noted for their reckless courage; and Clarence was no exception to the rule. But for an instant his heart undeniably beat a little faster. He saw now that his masked visitor had tricked him. Instead of being a representative of His Majesty’s Diplomatic Service (a most respectable class of men), he had really been all along a fiend in the pay of Power A.
+
+No doubt he and his vile associates were even now chuckling at the ease with which their victim had been duped. Clarence gritted his teeth and struggled vainly to loose the knots which secured his wrists. He had fallen back exhausted when he heard the sound of a key turning and the door opened. Somebody crossed the room and stood by the bed, looking down on him.
+
+===Chinese===
+等他醒过来时，人已不在车里。他发现自己躺在陌生宅子里一间屋子的床上。那是一间中等大小的屋子，贴着猩红色墙纸，陈设简朴：一个洗脸架，一口五斗柜，两把藤座椅子，还有一条装在橡木框里的「上帝保佑我们家」的格言。他只觉头痛欲裂，正要起身去够洗脸架上的水瓶，却惊愕地发现，自己的胳膊和双腿已被粗绳捆了个结实。
+
+我们穆勒家族向来以胆大包天的勇气著称；克拉伦斯也概莫能外。但有一瞬间，他的心不由分说地跳快了几拍。他如今看清了：那位蒙面来客诓骗了他。此人根本不是国王陛下外交部门的人员（那可是最体面的一类人），从头到尾都是受雇于甲国的恶魔。
+
+无疑，他和他那伙恶棍此刻正为猎物如此轻易上钩而窃笑不已。克拉伦斯咬紧牙关，拼命想解开腕上的绳结，终归徒劳。他精疲力竭地瘫倒回去，这时听见了钥匙转动的声音，门开了。有人穿过房间，在床边站定，低头看他。
+
+===Original===
+The newcomer was a stout man with a complexion that matched the wallpaper. He was puffing slightly, as if he had found the stairs trying. He had broad, slab-like features; and his face was split in the middle by a walrus moustache. Somewhere and in some place, Clarence was convinced, he had seen this man before.
+
+And then it all came back to him. An open window with a pleasant summer breeze blowing in; a stout man in a cocked hat trying to climb through this window; and he, Clarence, doing his best to help him with the sharp end of a tripod. It was Jno. Horatio Biggs, the Mayor of Tooting East.
+
+A shudder of loathing ran through Clarence.
+
+===Chinese===
+来人是个胖子，脸色同那墙纸正是一路。他微微喘着气，仿佛一段楼梯已把他折腾得够呛。他生着一张又宽又平、如同门板的脸，中间让一部海象胡子一分为二。克拉伦斯确信，自己在某时某地，见过这个人。
+
+接着，往事一齐涌了回来。一扇敞开的窗户，一阵宜人的夏日清风从窗外吹进来；一个戴三角帽的胖子正拼命想从这扇窗户里爬出去；而他克拉伦斯，正拿三脚架的尖头竭力助他一臂之力。此人正是约翰·霍雷肖·比格斯，东图廷市长。
+
+一阵憎恶的战栗传遍克拉伦斯全身。
+
+===Original===
+“Traitor!” he cried.
+
+“Eh?” said the Mayor.
+
+“If anybody had told me that a son of Tooting, nursed in the keen air of freedom which blows across the Common, would sell himself for gold to the enemies of his country, I would never have believed it. Well, you may tell your employers—”
+
+===Chinese===
+「叛徒！」他喊道。
+
+「嗯？」市长说。
+
+「倘若有人告诉我，一个图廷之子，一个在吹过公共草地的凛冽自由空气中长大的人，竟会为了金子把自己出卖给祖国的仇敌，我是无论如何不会相信的。好吧，你可以转告你的主子们——」
+
+===Original===
+“What employers?”
+
+“Power A.”
+
+“Oh, that?” said the Mayor. “I am afraid my secretary, whom I instructed to bring you to this house, was obliged to romance a little in order to ensure your accompanying him, Mr. Mulliner. All that about Power A and Power B was just his little joke. If you want to know why you were brought here—”
+
+Clarence uttered a low groan.
+
+“I have guessed your ghastly object, you ghastly object,” he said quietly. “You want me to photograph you.”
+
+===Chinese===
+「什么主子们？」
+
+「甲国。」
+
+「哦，那个呀？」市长说。「恐怕是我那位奉命把您请到这宅子里来的秘书，为了确保您肯随他同来，不得不信口编派了几句，穆勒先生。什么甲国乙国，不过是他的小玩笑罢了。您若真想知道您为何被请到这儿来——」
+
+克拉伦斯发出一声低低的呻吟。
+
+「你那骇人的图谋我已猜到了，你这骇人的货色，」他平心静气地说。「你想让我给你拍照。」
+
+===Original===
+The Mayor shook his head.
+
+“Not myself. I realize that that can never be. My daughter.”
+
+“Your daughter?”
+
+“My daughter.”
+
+“Does she take after you?”
+
+“People tell me there is a resemblance.”
+
+===Chinese===
+市长摇了摇头。
+
+「不是我本人。我明白那永远办不到。是我女儿。」
+
+「你女儿？」
+
+「我女儿。」
+
+「她长得像你吗？」
+
+「人家告诉我，确有几分相像。」
+
+===Original===
+“I refuse,” said Clarence.
+
+“Think well, Mr. Mulliner.”
+
+“I have done all the thinking that is necessary. England—or, rather, Great Britain—looks to me to photograph only her fairest and loveliest; and though, as a man, I admit that I loathe beautiful women, as a photographer I have a duty to consider that is higher than any personal feelings. History has yet to record an instance of a photographer playing his country false, and Clarence Mulliner is not the man to supply the first one. I decline your offer.”
+
+“I wasn’t looking on it exactly as an offer,” said the Mayor, thoughtfully. “More as a command, if you get my meaning.”
+
+“You imagine that you can bend a lens-artist to your will and make him false to his professional reputation?”
+
+“I was thinking of having a try.”
+
+===Chinese===
+「我拒绝。」克拉伦斯说。
+
+「三思，穆勒先生。」
+
+「该想的我都想完了。英格兰——不，应当说大不列颠——指望我只拍她最秀美、最可爱的人物；而且，虽然作为一个人，我承认我厌恶美人，但作为一名摄影师，我有一份高于一切个人情感的天职须得顾全。历史上还从未记载过哪位摄影师背叛祖国，克拉伦斯·穆勒也不是去开这个先例的人。你的提议，我拒绝。」
+
+「我倒没怎么把它当成提议，」市长若有所思地说，「更接近一道命令，不知您可听得出我的意思。」
+
+「你以为，你能叫一位镜头艺术家屈从你的意志，教他背叛自己的职业声誉吗？」
+
+「我正想着试上一试。」
+
+===Original===
+“Do you realize that, if my incarceration here were known, ten thousand photographers would tear this house brick from brick and you limb from limb?”
+
+“But it isn’t,” the Mayor pointed out. “And that, if you follow me, is the whole point. You came here by night in a closed car. You could stay here for the rest of your life, and no one would be any the wiser. I really think you had better reconsider, Mr. Mulliner.”
+
+“You have had my answer.”
+
+“Well, I’ll leave you to think it over. Dinner will be served at seven-thirty. Don’t bother to dress.” At half past seven precisely the door opened again and the Mayor reappeared, followed by a butler bearing on a silver salver a glass of water and a small slice of bread. Pride urged Clarence to reject the refreshment, but hunger overcame pride. He swallowed the bread which the butler offered him in small bits in a spoon, and drank the water.
+
+===Chinese===
+「你可意识到，倘若我被囚禁在此的事传扬出去，一万名摄影师会把这座房子拆得一块砖挨不着一块砖，把你撕得一条胳膊找不到一条腿？」
+
+「可它没有传扬出去，」市长指出。「而这一点，您若跟得上我的思路，正是全部的关键。您是深夜乘封闭轿车来的。您尽可以在这宅子里住到寿终正寝，谁也不会多明白半分。我真觉得，您最好还是再考虑考虑，穆勒先生。」
+
+「我的答复，你已经得到过了。」
+
+「好吧，我留您自个儿慢慢想。晚饭七点半开。不必费神更衣。」七点半整，房门再度打开，市长去而复返，身后跟着一名管家，银托盘上端着一杯清水和一小片面包。自尊心怂恿克拉伦斯拒领这份「茶点」，可饥饿压倒了自尊心。管家把面包掰成小碎块、用茶匙一勺勺递将过来，他一一咽下，又喝了水。
+
+===Original===
+“At what hour would the gentleman desire breakfast, sir?” asked the butler.
+
+“Now,” said Clarence, for his appetite, always healthy, seemed to have been sharpened by the trials which he had undergone.
+
+“Let us say nine o’clock,” suggested the Mayor. “Put aside another slice of that bread, Meadows. And no doubt Mr. Mulliner would enjoy a glass of this excellent water.”
+
+===Chinese===
+「这位先生想几点用早餐，先生？」管家问道。
+
+「现在就用。」克拉伦斯说——他的胃口素来健旺，经过这番磨难，似乎更被磨砺得锋利了。
+
+「就定九点吧。」市长建议道。「梅多斯（Meadows），再留一片那种面包。想必穆勒先生还乐意再来一杯这种上好的清水。」
+
+---
+
+===Original===
+For perhaps half an hour after his host had left him, Clarence’s mind was obsessed to the exclusion of all other thoughts by a vision of the dinner he would have liked to be enjoying. All we Mulliners have been good trenchermen, and to put a bit of bread into it after it had been unoccupied for a whole day was to offer to Clarence’s stomach an insult which it resented with an indescribable bitterness. Clarence’s only emotion for some considerable time, then, was that of hunger. His thoughts centred themselves on food. And it was to this fact, oddly enough, that he owed his release.
+
+===Chinese===
+主人走后约莫半个钟头里，克拉伦斯的头脑被一个念头盘踞到排除其余一切的地步：一顿他恨不得立刻享用的晚餐。我们穆勒家的人个个都是餐桌上的健者，而让空了一整天的肚子只得到一小片面包，这对克拉伦斯的胃不啻一场侮辱，它正以难以言喻的悲愤提出抗议。于是，在那相当长的一段时间里，克拉伦斯唯一的情绪便是饥饿。他的心思全聚在吃食上。而说来也怪，他的获救，恰恰要归功于这一事实。
+
+===Original===
+For, as he lay there in a sort of delirium, picturing himself getting outside a medium-cooked steak smothered in onions, with grilled tomatoes and floury potatoes on the side, it was suddenly borne in upon him that this steak did not taste quite so good as other steaks which he had eaten in the past. It was tough and lacked juiciness. It tasted just like rope.
+
+And then, his mind clearing, he saw that it actually was rope. Carried away by the anguish of hunger, he had been chewing the cord which bound his hands; and he now discovered that he had bitten into it quite deeply.
+
+A sudden flood of hope poured over Clarence Mulliner. Carrying on at this rate, he perceived, he would be able ere long to free himself. It only needed a little imagination. After a brief interval to rest his aching jaws, he put himself deliberately into that state of relaxation which is recommended by the apostles of Suggestion.
+
+===Chinese===
+只因他躺在那里，神思恍惚，正想象自己在放开手脚消灭一块五分熟、洋葱铺顶的牛排，边上配着烤番茄和粉糯土豆——忽然间，他猛然醒悟：这块牛排的滋味，似乎不及他往日吃过的别块牛排。又老又柴，缺汁少水。吃起来活像绳子。
+
+接着，他的头脑清明起来，看清了那果然就是绳子。他被饥饿的苦楚冲昏了头，方才一直在咀嚼捆手的绳索；此刻他发现，自己已把它咬得相当深了。
+
+一股希望的洪流漫过克拉伦斯·穆勒全身。他看得分明：照这个速度啃下去，不需多久他便能脱身。所需的只是一点想象力。他先歇了片刻，让酸痛的腮帮缓一缓，随后刻意进入「暗示法」传道士们极力推荐的那种放松状态。
+
+===Original===
+“I am entering the dining-room of my club,” murmured Clarence. “I am sitting down. The waiter is handing me the bill of fare. I have selected roast duck with green peas and new potatoes, lamb cutlets with brussels sprouts, fricassee of chicken, porterhouse steak, boiled beef and carrots, leg of mutton, haunch of mutton, mutton chops, curried mutton, veal, kidneys sauté, spaghetti Caruso, and eggs and bacon, fried on both sides. The waiter is now bringing my order. I have taken up my knife and fork. I am beginning to eat.”
+
+===Chinese===
+「我正走进俱乐部的餐厅，」克拉伦斯喃喃道。「我落座了。侍者正把菜单递给我。我已点定：青豌豆新土豆烤鸭、抱子甘蓝煎羊排、白汁烩鸡、上等腰肉牛排、胡萝卜炖牛肉、羊腿、羊后腿、羊排、咖喱羊肉、小牛肉、煎腰子、卡鲁索意面，外加两面煎透的鸡蛋咸肉。侍者正端上我点的菜。我拿起了刀叉。我要开始吃了。」
+
+===Original===
+And, murmuring a brief grace, Clarence flung himself on the rope and set to.
+
+Twenty minutes later he was hobbling about the room, restoring the circulation to his cramped limbs.
+
+Just as he had succeeded in getting himself nicely limbered up, he heard the key turning in the door.
+
+===Chinese===
+于是，克拉伦斯低声诵了一句简短的饭前祝谢，便向那根绳子扑去，大嚼特嚼起来。
+
+二十分钟后，他已在屋里一瘸一拐地踱步，让蜷麻僵硬的四肢恢复血脉流通。
+
+他刚把自己活动得筋骨舒展，便听见钥匙在锁孔里转动。
+
+===Original===
+Clarence crouched for the spring. The room was quite dark now, and he was glad of it, for darkness well fitted the work which lay before him. His plans, conceived on the spur of the moment, were necessarily sketchy, but they included jumping on the Mayor’s shoulders and pulling his head off. After that, no doubt, other modes of self-expression would suggest themselves.
+
+The door opened. Clarence made his leap. And he was just about to start on the programme as arranged, when he discovered with a shock of horror that this was no O.B.E. that he was being rough with, but a woman. And no photographer worthy of the name will ever lay a hand upon a woman, save to raise her chin and tilt it a little more to the left.
+
+===Chinese===
+克拉伦斯蹲身蓄势，准备扑击。屋里此刻已一片漆黑，他正求之不得，因为黑暗与眼前这份工作正相般配。他的计划是灵机一动想出来的，难免粗疏，但其中已包含跳上市长的双肩、把他的脑袋拧下来这两项。在那之后，无疑还会有别的自我表达方式自行浮现。
+
+门开了。克拉伦斯一跃而前。他正要按既定方案开工，却惊骇交加地发现，遭他下重手对付的这位并不是什么 O.B.E. 勋衔的市长，而是一个女人。而凡配得上摄影师这一名号的人，是绝不对女人伸手的——除非是托起她的下巴，叫它再往左偏一点。
+
+===Original===
+“I beg your pardon!” he cried.
+
+“Don’t mention it,” said his visitor, in a low voice. “I hope I didn’t disturb you.”
+
+“Not at all,” said Clarence.
+
+There was a pause.
+
+“Rotten weather,” said Clarence, feeling that it was for him, as the male member of the sketch, to keep the conversation going.
+
+“Yes, isn’t it?”
+
+===Chinese===
+「恕我冒犯！」他喊道。
+
+「不必挂怀，」来客低声说。「但愿我没有搅扰了您。」
+
+「一点也不。」克拉伦斯说。
+
+出现了一阵沉默。
+
+「天气真够呛，」克拉伦斯说。他觉得，身为这场小小局面里的男方，把谈话维持下去是他的本分。
+
+「可不是嘛。」
+
+===Original===
+“A lot of rain we’ve had this summer.”
+
+“Yes. It seems to get worse every year.”
+
+“Doesn’t it?”
+
+“So bad for tennis.”
+
+“And cricket.”
+
+“And polo.”
+
+“And garden parties.”
+
+“I hate rain.”
+
+“So do I.”
+
+“Of course, we may have a fine August.”
+
+“Yes, there’s always that.”
+
+===Chinese===
+「今年夏天雨水真多。」
+
+「是啊，一年比一年不像话。」
+
+「谁说不是？」
+
+「打网球最遭殃了。」
+
+「还有板球。」
+
+「还有马球。」
+
+「还有游园会。」
+
+「我恨死下雨了。」
+
+「我也是。」
+
+「当然，八月说不定会天晴。」
+
+「是啊，总还有这个盼头。」
+
+===Original===
+The ice was broken, and the girl seemed to become more at her ease.
+
+“I came to let you out,” she said. “I must apologize for my father. He loves me foolishly and has no scruples where my happiness is concerned. He has always yearned to have me photographed by you, but I cannot consent to allow a photographer to be coerced into abandoning his principles. If you will follow me, I will let you out by the front door.”
+
+“It’s awfully good of you,” said Clarence, awkwardly. As any man of nice sentiment would have been, he was embarrassed. He wished that he could have obliged this kindhearted girl by taking her picture, but a natural delicacy restrained him from touching on this subject. They went down the stairs in silence.
+
+===Chinese===
+坚冰既破，姑娘似乎自在了几分。
+
+「我是来放您出去的，」她说。「我必须替我父亲道歉。他溺爱我溺爱得没了分寸，凡关涉到我的幸福，他便再无半点顾忌。他一直巴望着能由您来给我拍照，可我不能容许一位摄影师被人胁迫着背弃自己的原则。您若肯随我来，我送您走正门。」
+
+「你真是太好了，」克拉伦斯局促地说。但凡情感细腻的男子处此境地都会如此，他觉得难为情。他本想给这位好心的姑娘拍一张照，成全她的心愿，可一种天生的分寸感让他不便启齿。两人默默地下了楼梯。
+
+===Original===
+On the first landing a hand was placed on his in the darkness and the girl’s voice whispered in his ear.
+
+“We are just outside father’s study,” he heard her say. “We must be as quiet as mice.”
+
+“As what?” said Clarence.
+
+“Mice.”
+
+“Oh, rather,” said Clarence, and immediately bumped into what appeared to be a pedestal of some sort.
+
+These pedestals usually have vases on top of them, and it was revealed to Clarence a moment later that this one was no exception. There was a noise like ten simultaneous dinner-services coming apart in the hands of ten simultaneous parlour-maids; and then the door was flung open, the landing became flooded with light, and the Mayor of Tooting East stood before them. He was carrying a revolver and his face was dark with menace.
+
+===Chinese===
+在第一段楼梯的平台上，黑暗中一只手轻轻搭上了他的手，姑娘的声音在他耳边低语。
+
+「我们此刻正走到父亲书房门外，」他听见她说，「我们必须安静得像老鼠一样。」
+
+「像什么？」克拉伦斯问。
+
+「像老鼠。」
+
+「哦，那是自然。」克拉伦斯话音未落，随即便撞上了什么，像是一尊底座之类的东西。
+
+这种底座顶上照例都供着花瓶；片刻之后，克拉伦斯便领教了这一尊也绝不例外。一声脆响，仿佛十套餐具同时在十位客厅女佣的手里散了架；紧接着，书房门被猛地拉开，平台上灯火通明，东图廷市长站在了他们面前。他手里握着一把左轮手枪，脸上阴云密布，满是威胁。
+
+===Original===
+“Ha!” said the Mayor.
+
+But Clarence was paying no attention to him. He was staring open-mouthed at the girl. She had shrunk back against the wall, and the light fell full upon her.
+
+“You!” cried Clarence.
+
+“This—” began the Mayor.
+
+“You! At last!”
+
+“This is a pretty—”
+
+“Am I dreaming?”
+
+“This is a pretty state of af—”
+
+“Ever since that day I saw you in the cab I have been scouring London for you. To think that I have found you at last!”
+
+===Chinese===
+「哈！」市长说。
+
+可克拉伦斯根本无暇理会他。他正张着嘴，怔怔地盯着那姑娘。她缩身退到墙边，灯光不偏不倚，正正落满她一身。
+
+「是你！」克拉伦斯喊道。
+
+「好一个——」市长开口道。
+
+「是你！可算找着了！」
+
+「好一个体面的——」
+
+「我是在做梦吗？」
+
+「好一个体面的局——」
+
+「自打那天在出租车里见了你，我把整个伦敦都翻了个遍。想不到，我到底还是找着了你！」
+
+===Original===
+“This is a pretty state of affairs,” said the Mayor, breathing on the barrel of his revolver and polishing it on the sleeve of his coat. “My daughter helping the foe of her family to fly—”
+
+“Flee, father,” corrected the girl, faintly.
+
+“Flea or fly—this is no time for arguing about insects. Let me tell you—”
+
+===Chinese===
+「好一个体面的局面，」市长说着，朝左轮手枪的枪管呵了口气，用衣袖擦了擦。「我的女儿，帮着本家的仇敌飞——」
+
+「是『逃走』，父亲。」姑娘轻声纠正道。
+
+「飞也好，跳蚤也好——现在不是争论昆虫的时候。你听我说——」（原文谐音双关：fly／flee／flea——飞走／逃走／跳蚤。）
+
+===Original===
+Clarence interrupted him indignantly.
+
+“What do you mean,” he cried, “by saying that she took after you?”
+
+“She does.”
+
+“She does not. She is the loveliest girl in the world, while you look like Lon Chaney made up for something. See for yourself.” Clarence led them to the large mirror at the head of the stairs. “Your face—if you can call it that—is one of those beastly blobby squashy sort of faces—”
+
+“Here!” said the Mayor.
+
+“—whereas hers is simply divine. Your eyes are bulbous and goofy—”
+
+“Hey!” said the Mayor.
+
+“—while hers are sweet and soft and intelligent. Your ears—”
+
+“Yes, yes,” said the Mayor, petulantly. “Some other time, some other time. Then am I to take it, Mr. Mulliner—”
+
+===Chinese===
+克拉伦斯愤然打断了他。
+
+「你是什么意思，」他喊道，「说什么她长得像你？」
+
+「就是像。」
+
+「才不像。她是全世界最可爱的姑娘，而你呢，活像朗·钱尼（Lon Chaney）化好妆要去演什么怪物。你自己瞧瞧。」克拉伦斯领着他们走到楼梯口的大镜子前。「你的脸——如果那也配称作脸的话——就是那种讨厌的、软塌塌、一摊糨糊似的脸——」
+
+「喂！」市长说。
+
+「——而她的脸简直神圣。你的眼睛又暴凸又呆滞——」
+
+「嘿！」市长说。
+
+「——而她的眼睛又甜美、又温柔、又聪慧。你的耳朵——」
+
+「行了，行了，」市长烦躁地说，「改天再数落，改天再数落。那么，我是否可以理解为，穆勒先生——」
+
+===Original===
+“Call me Clarence.”
+
+“I refuse to call you Clarence.”
+
+“You will have to very shortly, when I am your son-in-law.”
+
+The girl uttered a cry. The Mayor uttered a louder cry.
+
+“My son-in-law!”
+
+“That,” said Clarence, firmly, “is what I intend to be—and speedily.” He turned to the girl. “I am a man of volcanic passions, and now that love has come to me there is no power in heaven or earth that can keep me from the object of my love. It will be my never-ceasing task—er—”
+
+===Chinese===
+「叫我克拉伦斯。」
+
+「我拒绝叫你克拉伦斯。」
+
+「用不了多久，你就不得不叫了——等我做了你的女婿。」
+
+姑娘发出一声惊呼。市长发出一声更响的惊呼。
+
+「我的女婿！」
+
+「那，」克拉伦斯斩钉截铁地说，「正是我打算做的——而且要快。」他转向姑娘。「我是个火山般炽烈的人；如今爱情既已降临我身，天上地下，再没有任何力量能把我同我心爱的人分开。我将永不停歇地致力于——呃——」
+
+===Original===
+“Gladys,” prompted the girl.
+
+“Thank you. It will be my never-ceasing task, Gladys, to strive daily to make you return that love—”
+
+“You need not strive, Clarence,” she whispered, softly. “It is already returned.”
+
+Clarence reeled.
+
+“Already?” he gasped.
+
+===Chinese===
+「格拉迪斯（Gladys），」姑娘提词道。
+
+「谢谢。我将永不停歇地致力于，格拉迪斯，天天努力，好教你也回报这份爱——」
+
+「你不必努力了，克拉伦斯，」她柔声低语。「它早已得到了回报。」
+
+克拉伦斯踉跄了一晃。
+
+「早已？」他喘着气问。
+
+===Original===
+“I have loved you since I saw you in that cab. When we were torn asunder, I felt quite faint.”
+
+“So did I. I was in a daze. I tipped my cabman at Waterloo three half-crowns. I was aflame with love.”
+
+“I can hardly believe it.”
+
+“Nor could I, when I found out. I thought it was threepence. And ever since that day—”
+
+The Mayor coughed.
+
+===Chinese===
+「自打在那辆出租车里见到你，我就爱上你了。我们被生生拆散的时候，我简直要晕过去。」
+
+「我也是。我整个人都懵了。在滑铁卢车站，我出手就给了车夫三枚半克朗（half-crown，每枚合两先令六便士）的小费。我浑身燃烧着爱情。」
+
+「我简直不敢相信。」
+
+「我发觉的时候也不敢相信。我还以为给的是三便士呢。而且自那一天起——」
+
+市长咳嗽了一声。
+
+===Original===
+“Then am I to take it—er—Clarence,” he said, “that your objections to photographing my daughter are removed?”
+
+Clarence laughed happily.
+
+“Listen,” he said, “and I’ll show you the sort of son-in-law I am. Ruin my professional reputation though it may, I will take a photograph of you too!”
+
+“Me!”
+
+“Absolutely. Standing beside her with the tips of your fingers on her shoulder. And what’s more, you can wear your cocked hat.”
+
+Tears had begun to trickle down the Mayor’s cheeks.
+
+“My boy!” he sobbed, brokenly. “My boy!”
+
+===Chinese===
+「那么我是否可以理解为——呃——克拉伦斯，」他说，「你对我女儿拍照一事的异议，已经撤销了？」
+
+克拉伦斯幸福地笑了。
+
+「听着，」他说，「我这就让你瞧瞧，我要做一个什么样的女婿。哪怕这会毁了我的职业声誉，我也要给你也拍一张！」
+
+「我！」
+
+「正是你。就站在她身旁，指尖搭在她的肩头。而且还有一样——你还可以戴上你的三角帽。」
+
+泪水已顺着市长的两颊淌了下来。
+
+「好孩子！」他哽咽着说。「好孩子！」
+
+---
+
+===Original===
+And so happiness came to Clarence Mulliner at last. He never became President of the Bulb-Squeezers, for he retired from business the next day, declaring that the hand that had snapped the shutter when taking the photograph of his dear wife should never snap it again for sordid profit. The wedding, which took place some six weeks later, was attended by almost everybody of any note in Society or on the Stage; and was the first occasion on which a bride and bridegroom had ever walked out of church beneath an arch of crossed tripods.
+
+===Chinese===
+就这样，幸福终于降临到克拉伦斯·穆勒头上。他终究没有当上挤灯泡者公会的会长，因为第二天他便宣布歇业，声明那只为我爱妻按下过快门的手，从此再不为腌臜的利润按动快门。婚礼于约六周后举行，上流社会与舞台界几乎每一位有名有望的人物都到场观礼；新郎新娘从教堂里走出来时，头顶是一道三脚架交叉搭成的拱门——这可是破天荒头一遭。
 
 ## Honeysuckle Cottage / 忍冬小屋
 
@@ -2605,5825 +8427,3 @@ And yet James walks daily with him in Piccadilly. It is surely significant.
 这层防备也绝非多余。威廉身上有一种对阶级差别无耻的漠视，令人想起法国大革命最恶劣的暴行。我亲眼见过它把一条博美犬——主人是一位凭自身爵衔的男爵夫人——从阿喀琉斯像（Achilles Statue）附近，一路追撵到离大理石拱门（Marble Arch）只有几码的地方。
 
 然而詹姆斯却天天带着它走在皮卡迪利（Piccadilly）大街上。这无疑意味深长。
-
-## Mulliner’s Buck-U-Uppo / 穆勒家的Buck-U-Uppo（巴克-尤-阿波）
-
-===Original===
-The village Choral Society had been giving a performance of Gilbert and Sullivan’s *Sorcerer* in aid of the Church Organ Fund; and, as we sat in the window of the Anglers’ Rest, smoking our pipes, the audience came streaming past us down the little street. Snatches of song floated to our ears, and Mr. Mulliner began to croon in unison.
-
-“ ‘Ah me! I was a pa-ale you-oung curate then!’ ” chanted Mr. Mulliner in the rather snuffling voice in which the amateur singer seems to find it necessary to render the old songs.
-
-“Remarkable,” he said, resuming his natural tones, “how fashions change, even in clergymen. There are very few pale young curates nowadays.”
-
-“True,” I agreed. “Most of them are beefy young fellows who rowed for their colleges. I don’t believe I have ever seen a pale young curate.”
-
-“You never met my nephew Augustine, I think?”
-
-“Never.”
-
-“The description in the song would have fitted him perfectly. You will want to hear all about my nephew Augustine.”
-
-===Chinese===
-村庄合唱协会为筹募教堂管风琴基金，刚演出完吉尔伯特与沙利文的《巫师》（*The Sorcerer*）；我们坐在垂钓者客栈的窗边抽着烟斗，观众们川流不息地打我们面前涌过小街。断续的歌声飘进我们耳中，穆勒先生便跟着低声应和起来。
-
-「唉！想-想当年，我是个面-面-面色苍白的年-年-年轻副牧师呀！」穆勒先生吟唱道，用的正是业余歌手们演绎老歌时似乎觉得非用不可的那种带点鼻音的嗓音。
-
-「真了不起，」他恢复了自然的嗓音说道，「时尚竟会变迁，连神职人员圈里也不例外。如今脸色苍白的小副牧师已经很少见了。」
-
-「不错，」我表示同意，「他们多半是体格壮硕、替学院赛过艇的小伙子。我看我自己就从没见过脸色苍白的副牧师。」
-
-「我想，你还没见过我侄子奥古斯丁（Augustine）吧？」
-
-「没见过。」
-
-「歌里那副模样跟他简直严丝合缝。你一定是想听听我侄子奥古斯丁的种种了。」
-
----
-
-===Original===
-At the time of which I am speaking (said Mr. Mulliner) my nephew Augustine was a curate, and very young and extremely pale. As a boy he had completely outgrown his strength, and I rather think at his Theological College some of the wilder spirits must have bullied him; for when he went to Lower Briskett-in-the-Midden to assist the vicar, the Rev. Stanley Brandon, in his cure of souls, he was as meek and mild a young man as you could meet in a day’s journey. He had flaxen hair, weak blue eyes, and the general demeanour of a saintly but timid codfish. Precisely, in short, the sort of young curate who seems to have been so common in the eighties, or whenever it was that Gilbert wrote *The Sorcerer*.
-
-The personality of his immediate superior did little or nothing to help him to overcome his native diffidence. The Rev. Stanley Brandon was a huge and sinewy man of violent temper, whose red face and glittering eyes might well have intimidated the toughest curate. The Rev. Stanley had been a heavyweight boxer at Cambridge, and I gather from Augustine that he seemed to be always on the point of introducing into debates on parish matters the methods which had made him so successful in the roped ring. I remember Augustine telling me that once, on the occasion when he had ventured to oppose the other’s views in the matter of decorating the church for the Harvest Festival, he thought for a moment that the vicar was going to drop him with a right hook to the chin. It was some quite trivial point that had come up—a question as to whether the pumpkin would look better in the apse or the clerestory, if I recollect rightly—but for several seconds it seemed as if blood was about to be shed.
-
-===Chinese===
-在我所讲的那个年月（穆勒先生说），我侄子奥古斯丁还是个副牧师，年纪很轻，脸色苍白到极点。少年时代他发育过了头，体力全然没有跟上；我颇疑心在神学院里，那些胆子更野的同学必定欺负过他；因为等他去米登的下布里斯基特（Lower Briskett-in-the-Midden），协助教区牧师斯坦利·布兰登牧师（Rev. Stanley Brandon）料理牧灵事务的时候，他已经是你在一天路程之内所能遇见的最温顺谦和的年轻人了。他一头淡黄头发，一双无神的蓝眼睛，整个风度做派，活像一条圣洁而胆怯的鳕鱼。简而言之，恰恰是那种似乎在八十年代——或者管他吉尔伯特写《巫师》究竟是哪个年代——遍地皆是的小副牧师。
-
-他那位顶头上司的为人，对他克服天生的怯懦几乎毫无助益。斯坦利·布兰登牧师是个筋腱虬结的彪形大汉，脾气火爆，那张红脸和那双灼灼放光的眼睛，足以吓住最硬朗的副牧师。斯坦利牧师当年在剑桥是重量级拳手，据我从奥古斯丁那里了解，他似乎总打算把令他在围绳拳台上大获成功的那一套手法，引进到教区事务的讨论中来。我记得奥古斯丁告诉过我：有一回，就收获节装饰教堂一事，他斗胆表示了异议，有一瞬间他真以为教区牧师要用一记右勾拳把他下巴打趴下。起因不过是一桩顶琐碎的小事——如果我没记错，是南瓜摆在后殿好看还是摆在高侧窗好看的问题——可是有那么几秒钟，眼见得就要见血了。
-
-===Original===
-Such was the Rev. Stanley Brandon. And yet it was to the daughter of this formidable man that Augustine Mulliner had permitted himself to lose his heart. Truly, Cupid makes heroes of us all.
-
-Jane was a very nice girl, and just as fond of Augustine as he was of her. But, as each lacked the nerve to go to the girl’s father and put him abreast of the position of affairs, they were forced to meet surreptitiously. This jarred upon Augustine, who, like all the Mulliners, loved the truth and hated any form of deception. And one evening, as they paced beside the laurels at the bottom of the vicarage garden, he rebelled.
-
-===Chinese===
-斯坦利·布兰登牧师就是这么一号人。然而，奥古斯丁·穆勒偏偏听任自己把一颗心丢在了这个可怕人物的女儿身上。诚哉斯言：丘比特能让我们个个都成了英雄。
-
-简（Jane）是个很好的姑娘，爱奥古斯丁的心也恰如奥古斯丁爱她一般。只是，两人都缺那点胆量去见姑娘的父亲，把事态摊到桌面上讲，便只得偷偷摸摸地相会。这叫奥古斯丁心里很不受用——他和所有穆勒家的人一样热爱真理，憎恶任何形式的欺瞒。于是，一天傍晚，当两人在牧师住宅花园尽头的月桂树丛旁散步时，他反抗了。
-
-===Original===
-“My dearest,” said Augustine, “I can no longer brook this secrecy. I shall go into the house immediately and ask your father for your hand.”
-
-Jane paled and clung to his arm. She knew so well that it was not her hand but her father’s foot which he would receive if he carried out this mad scheme.
-
-“No, no, Augustine! You must not!”
-
-“But, darling, it is the only straightforward course.”
-
-“But not tonight. I beg of you, not tonight.”
-
-“Why not?”
-
-“Because father is in a very bad temper. He has just had a letter from the bishop, rebuking him for wearing too many orphreys on his chasuble, and it has upset him terribly. You see, he and the bishop were at school together, and father can never forget it. He said at dinner that if old Boko Bickerton thought he was going to order him about he would jolly well show him.”
-
-“And the bishop comes here tomorrow for the Confirmation services!” gasped Augustine.
-
-“Yes. And I’m so afraid they will quarrel. It’s such a pity father hasn’t some other bishop over him. He always remembers that he once hit this one in the eye for pouring ink on his collar, and this lowers his respect for his spiritual authority. So you won’t go in and tell him tonight, will you?”
-
-“I will not,” Augustine assured her with a slight shiver.
-
-“And you will be sure to put your feet in hot mustard and water when you get home? The dew has made the grass so wet.”
-
-“I will indeed, dearest.”
-
-“You are not strong, you know.”
-
-“No, I am not strong.”
-
-“You ought to take some really good tonic.”
-
-“Perhaps I ought. Good night, Jane.”
-
-“Good night, Augustine.”
-
-===Chinese===
-「我最亲爱的，」奥古斯丁说，「我再也无法忍受这种遮遮掩掩了。我这就进屋去，向你父亲求娶你。」
-
-简脸色发白，紧紧挽住他的胳膊。她心里雪亮：他若当真实施这疯狂的计划，领到的不会是她的手，而是她父亲的一只脚。
-
-「不，不，奥古斯丁！你可不能去！」
-
-「可是，亲爱的，这是唯一光明正大的办法呀。」
-
-「可不能今晚去。我求你，别今晚去。」
-
-「为什么？」
-
-「因为父亲的脾气坏透了。他刚收到主教的一封信，责备他祭披（chasuble）上的锦带（orphreys）缀得太多，把他气得够呛。你是知道的，他跟主教从前同过学，父亲永远忘不了这一层。他在晚饭桌上说，要是老博科·比克顿（Boko Bickerton）以为能对他发号施令，他准得让那人好好见识见识。」
-
-「而主教明天就要到这儿来主持坚信礼！」奥古斯丁倒抽一口气。
-
-「是啊。所以我真怕他们吵起来。可惜父亲上头管着他的不是别位主教。他总记得自己当年曾因为这人往他领子上泼墨水，一拳打过这家伙的眼睛，这就折损了他对其属灵权威的敬意。所以你今晚不进去说，好不好？」
-
-「不进去，」奥古斯丁微微打了个寒噤，向她保证。
-
-「还有，你回家后千万记着用热芥末水泡脚，好吗？露水把草打得那么湿。」
-
-「我一定泡，最亲爱的。」
-
-「你身子骨不强，你是知道的。」
-
-「是的，我身子骨不强。」
-
-「你该服一点真正好的滋补药了。」
-
-「也许该服了。晚安，简。」
-
-「晚安，奥古斯丁。」
-
-===Original===
-The lovers parted. Jane slipped back into the vicarage, and Augustine made his way to his cosy rooms in the High Street. And the first thing he noticed on entering was a parcel on the table, and beside it a letter.
-
-He opened it listlessly, his thoughts far away.
-
-“My dear Augustine.”
-
-He turned to the last page and glanced at the signature. The letter was from his Aunt Angela, the wife of my brother, Wilfred Mulliner. You may remember that I once told you the story of how these two came together. If so, you will recall that my brother Wilfred was the eminent chemical researcher who had invented, among other specifics, such world-famous preparations as Mulliner’s Raven Gipsy Face-Cream and the Mulliner Snow of the Mountains Lotion. He and Augustine had never been particularly intimate, but between Augustine and his aunt there had always existed a warm friendship.
-
-===Chinese===
-一对恋人就此分手。简溜回了牧师住宅，奥古斯丁则走向大街上他那套舒适的寓所。进门头一件留意到的东西，是桌上的一个包裹，旁边搁着一封信。
-
-他心不在焉地拆开信，思绪早已飘到了别处。
-
-「亲爱的奥古斯丁。」
-
-他翻到末页，扫了一眼署名。信是他婶婶安杰拉（Aunt Angela）写来的——她是我兄弟威尔弗雷德·穆勒的妻子。诸位也许记得，我曾给你们讲过这两位如何走到一起的故事。若是记得，便该想起我兄弟威尔弗雷德就是那位杰出的化学研究者，在诸多特效制剂之中，发明过渡鸦吉普赛面霜、山巅白雪润肤液这般举世闻名的产品。他和奥古斯丁素来算不上特别亲密，但奥古斯丁与这位婶婶之间，却始终维系着一份温暖的情谊。
-
-===Original===
-> **My dear Augustine** (wrote Angela Mulliner),
-> I have been thinking so much about you lately, and I cannot forget that, when I saw you last, you seemed very fragile and deficient in vitamins. I do hope you take care of yourself.
-> I have been feeling for some time that you ought to take a tonic, and by a lucky chance Wilfred has just invented one which he tells me is the finest thing he has ever done. It is called Buck-U-Uppo, and acts directly on the red corpuscles. It is not yet on the market, but I have managed to smuggle a sample bottle from Wilfred’s laboratory, and I want you to try it at once. I am sure it is just what you need.
-> Your affectionate aunt,
-> Angela Mulliner
-> P.S.—You take a tablespoonful before going to bed, and another just before breakfast.
-
-===Chinese===
-> **亲爱的奥古斯丁**（安杰拉·穆勒写）：
-> 我近来时常惦念你，而且怎么也忘不了：上次见到你时，你看上去十分孱弱，缺维生素缺得厉害。千万望你保重身体。
-> 我一直觉得你该服些补剂了，而碰上好运气，威尔弗雷德刚刚发明了一种，他告诉我，这是他平生最得意的杰作。药名叫Buck-U-Uppo（巴克-尤-阿波），直接作用于红血球。此药尚未上市，但我设法从威尔弗雷德的实验室里偷偷弄出了一瓶样品，我要你立刻试服。我确信，这正是你需要的。
-> 爱你的婶婶，
-> 安杰拉·穆勒
-> 又及——睡前服一汤匙，早饭前再服一汤匙。
-
-===Original===
-Augustine was not an unduly superstitious young man, but the coincidence of this tonic arriving so soon after Jane had told him that a tonic was what he needed affected him deeply. It seemed to him that this thing must have been meant. He shook the bottle, uncorked it, and, pouring out a liberal tablespoonful, shut his eyes and swallowed it.
-
-The medicine, he was glad to find, was not unpleasant to the taste. It had a slightly pungent flavour, rather like old boot-soles beaten up in sherry. Having taken the dose, he read for a while in a book of theological essays, and then went to bed.
-
-And as his feet slipped between the sheets, he was annoyed to find that Mrs. Wardle, his housekeeper, had once more forgotten his hot-water bottle.
-
-===Chinese===
-奥古斯丁并不是个过分迷信的年轻人，可是简刚说完他需要的就是补剂，补剂便应声而至，这份巧合深深打动了他。在他看来，此事必定自有天意。他摇了摇瓶子，拔掉软木塞，倒出满满一汤匙，闭上眼睛，一饮而尽。
-
-他欣慰地发现，这药的味道并不难受。它带一点微微的辛辣，颇像用雪利酒打发出来的旧鞋底。服完药，他读了一阵神学论文集，随后上床就寝。
-
-而当他把双脚滑进被窝时，懊恼地发现，他的女管家沃德尔太太（Mrs. Wardle）又忘了放他的热水袋。
-
-===Original===
-“Oh, dash!” said Augustine.
-
-He was thoroughly upset. He had told the woman over and over again that he suffered from cold feet and could not get to sleep unless the dogs were properly warmed up. He sprang out of bed and went to the head of the stairs.
-
-“Mrs. Wardle!” he cried.
-
-There was no reply.
-
-“Mrs. Wardle!” bellowed Augustine in a voice that rattled the windowpanes like a strong nor’-easter. Until tonight he had always been very much afraid of his housekeeper and had both walked and talked softly in her presence. But now he was conscious of a strange new fortitude. His head was singing a little, and he felt equal to a dozen Mrs. Wardles.
-
-===Chinese===
-「哦，搞什么呀！」奥古斯丁说。
-
-他心绪大乱。他跟这女人说过一遍又一遍：他两脚冰凉，脚丫子不焐热就没法入睡。他一跃下床，走到楼梯口。
-
-「沃德尔太太！」他喊道。
-
-没有回应。
-
-「沃德尔太太！」奥古斯丁大吼一声，震得窗玻璃咯咯作响，赛过一场强劲的东北大风。直到今晚，他一向对这位女管家怕得厉害，在她面前走路蹑手蹑脚，说话细声细气。可现在，他自觉有了一种陌生的新胆气。他脑袋微微嗡嗡作响，觉得对付一打沃德尔太太也绰绰有余。
-
-===Original===
-Shuffling footsteps made themselves heard.
-
-“Well, what is it now?” asked a querulous voice.
-
-Augustine snorted.
-
-“I’ll tell you what it is now,” he roared. “How many times have I told you always to put a hot-water bottle in my bed? You’ve forgotten it again, you old cloth-head!”
-
-Mrs. Wardle peered up, astounded and militant.
-
-“Mr. Mulliner, I am not accustomed—”
-
-“Shut up!” thundered Augustine. “What I want from you is less backchat and more hot-water bottles. Bring it up at once, or I leave tomorrow. Let me endeavour to get it into your concrete skull that you aren’t the only person letting rooms in this village. Any more lip and I walk straight round the corner, where I’ll be appreciated. Hot-water bottle ho! And look slippy about it.”
-
-“Yes, Mr. Mulliner. Certainly, Mr. Mulliner. In one moment, Mr. Mulliner.”
-
-“Action! Action!” boomed Augustine. “Show some speed. Put a little snap into it.”
-
-“Yes, yes, most decidedly, Mr. Mulliner,” replied the chastened voice from below.
-
-===Chinese===
-楼梯上传来趿拉趿拉的脚步声。
-
-「怎么，这又是要干什么？」一个含愠的声音问。
-
-奥古斯丁哼了一声。
-
-「我告诉你这是要干什么，」他吼道。「我跟你说过多少回，要一直在我被窝里放热水袋？你又忘了，你这个布脑袋的老糊涂！」
-
-沃德尔太太抬头张望，又惊又愤，摆出一副寸步不让的架势。
-
-「穆勒先生，我可不习惯——」
-
-「闭嘴！」奥古斯丁雷霆般喝道。「我要你少顶嘴，多放热水袋。马上送上来，不然我明天就走。让我尽力往你那混凝土脑壳里灌一样东西：村里出租房间的，可不是你独一份。再敢多一句嘴，我直接就拐过街角去住，那儿自有识货的人。热水袋，嗨！给我麻利点儿。」
-
-「是，穆勒先生。马上，穆勒先生。一会儿就到，穆勒先生。」
-
-「行动！行动！」奥古斯丁瓮声喝道。「拿出点速度。带点干脆劲儿。」
-
-「是，是，一定照办，穆勒先生。」楼下那个被整治得服服帖帖的声音答道。
-
-===Original===
-An hour later, as he was dropping off to sleep, a thought crept into Augustine’s mind. Had he not been a little brusque with Mrs. Wardle? Had there not been in his manner something a shade abrupt—almost rude? Yes, he decided regretfully, there had. He lit a candle and reached for the diary which lay on the table at his bedside.
-
-He made an entry.
-
-> The meek shall inherit the earth. Am I sufficiently meek? I wonder. This evening, when reproaching Mrs. Wardle, my worthy housekeeper, for omitting to place a hot-water bottle in my bed, I spoke quite crossly. The provocation was severe, but still I was surely to blame for allowing my passions to run riot. Mem: Must guard agst this.
-
-But when he woke next morning, different feelings prevailed. He took his ante-breakfast dose of Buck-U-Uppo: and looking at the entry in the diary, could scarcely believe that it was he who had written it. “Quite cross?” Of course he had been quite cross. Wouldn’t anybody be quite cross who was forever being persecuted by beetle-wits who forgot hot-water bottles?
-
-Erasing the words with one strong dash of a thick-leaded pencil, he scribbled in the margin a hasty “Mashed potatoes! Served the old idiot right!” and went down to breakfast.
-
-===Chinese===
-一小时后，他正朦朦胧胧睡去，一个念头爬进奥古斯丁的脑海。他方才对沃德尔太太，是不是有点太粗暴了？他的做派里是不是有几分生硬——近乎失礼了？是的，他遗憾地断定，确实有。他点起一支蜡烛，伸手去拿床边桌上放着的日记本。
-
-他写下一则日记。
-
-> 温柔的人必承受地土。我够不够温柔？未可知也。今晚，我因女管家沃德尔太太忘记在我被窝里放热水袋而申斥她时，说话相当凶。挑逗固然严重，但我任凭怒火撒野，理应受责的终究是我。备忘：务须防范此节。
-
-可是第二天早晨醒来，心境已截然不同。他服下早饭前的那一剂Buck-U-Uppo：再看日记里的那则记录，几乎不能相信出自他本人手笔。「相当凶」？他当然是相当凶了。谁要是日日夜夜被这种忘了放热水袋的甲虫脑子纠缠，能不相当凶吗？
-
-他用粗铅芯铅笔重重一横抹掉那些字，在页边潦草涂上一句「土豆泥！这老糊涂活该！」，便下楼吃早饭去了。
-
-===Original===
-He felt most amazingly fit. Undoubtedly, in asserting that this tonic of his acted forcefully upon the red corpuscles, his Uncle Wilfred had been right. Until that moment Augustine had never supposed that he had any red corpuscles; but now, as he sat waiting for Mrs. Wardle to bring him his fried egg, he could feel them dancing about all over him. They seemed to be forming rowdy parties and sliding down his spine. His eyes sparkled, and from sheer joy of living he sang a few bars from the hymn for those of riper years at sea.
-
-He was still singing when Mrs. Wardle entered with a dish.
-
-“What’s this?” demanded Augustine, eyeing it dangerously.
-
-“A nice fried egg, sir.”
-
-“And what, pray, do you mean by nice? It may be an amiable egg. It may be a civil, well-meaning egg. But if you think it is fit for human consumption, adjust that impression. Go back to your kitchen, woman; select another; and remember this time that you are a cook, not an incinerating machine. Between an egg that is fried and an egg that is cremated there is a wide and substantial difference. This difference, if you wish to retain me as a lodger in these far too expensive rooms, you will endeavour to appreciate.”
-
-===Chinese===
-他只觉浑身舒泰，状态好得惊人。毫无疑问，他叔叔威尔弗雷德宣称这药对红血球有强力作用，此言不虚。直到那一刻，奥古斯丁从来不曾想到自己身上还有红血球这么个东西；可现在，他坐着等沃德尔太太端煎蛋来的当儿，能觉出它们正在他浑身上下蹦蹦跳跳。它们似乎正结成一伙伙闹哄哄的团体，顺着他的脊椎往下滑。他两眼放光，出于对生活的纯粹喜悦，唱起了那首为海上高龄长者们祈福的赞美诗的几小节。
-
-沃德尔太太端着碟子进来时，他还在唱。
-
-「这是什么？」奥古斯丁问，目光凶险地打量着它。
-
-「一份好好的煎蛋，先生。」
-
-「那么请问，你说的『好好』是什么意思？它或许是一枚和气的蛋。或许是一枚知书达礼、心存善意的蛋。可你若认为它适合人类食用，请修正这一印象。回你的厨房去，婆娘；另挑一枚来；并且这一次要记住：你是个厨子，不是一台火化炉。煎的蛋与烧成灰的蛋之间，存在着一道宽阔而实质的分野。这道分野——倘若你希望我继续做这几间贵得离谱的房间的房客——你有必要努力领会。」
-
-===Original===
-The glowing sense of well-being with which Augustine had begun the day did not diminish with the passage of time. It seemed, indeed, to increase. So full of effervescing energy did the young man feel that, departing from his usual custom of spending the morning crouched over the fire, he picked up his hat, stuck it at a rakish angle on his head, and sallied out for a healthy tramp across the fields.
-
-It was while he was returning, flushed and rosy, that he observed a sight which is rare in the country districts of England—the spectacle of a bishop running. It is not often in a place like Lower Briskett-in-the-Midden that you see a bishop at all; and when you do he is either riding in a stately car or pacing at a dignified walk. This one was sprinting like a Derby winner, and Augustine paused to drink in the sight.
-
-The bishop was a large, burly bishop, built for endurance rather than speed; but he was making excellent going. He flashed past Augustine in a whirl of flying gaiters: and then, proving himself thereby no mere specialist but a versatile all-round athlete, suddenly dived for a tree and climbed rapidly into its branches. His motive, Augustine readily divined, was to elude a rough, hairy dog which was toiling in his wake. The dog reached the tree a moment after his quarry had climbed it, and stood there, barking.
-
-===Chinese===
-奥古斯丁这一天开局时的那股通体舒泰之感，并未随时间流逝而稍减。非但如此，似乎还愈发高涨。这位年轻人满腔沸腾的精力，索性一改往常蹲在炉火边消磨上午的老习惯，抓起帽子，歪出一个俏皮的角度扣在头上，出门往田野间作了一趟有益健康的徒步。
-
-正当他红光满面地往回走时，他目睹了英格兰乡间地区罕见的一幕——一位主教在奔跑的奇观。在米登的下布里斯基特这种地方，主教本来就难得一见；即便见到，他要么端坐在气派的车里，要么迈着庄严的方步徐行。这一位却正像德比赛马的冠军马一样飞奔，奥古斯丁不由驻足，饱览这一奇景。
-
-这位主教是位高大魁伟的主教，体格为耐力而非速度而生；但他跑得相当出色。他裹着一团飞舞的绑腿旋风，从奥古斯丁身边掠过：随即，以此证明自己不是单打一的专才，而是多才多艺的全能运动员，猛地朝一棵树扑去，迅速爬上了枝杈。他的动机，奥古斯丁一猜便中：躲避一条正在他身后苦苦追赶的粗毛狗。猎物上树片刻之后，狗也赶到了树下，站在那里狂吠。
-
-===Original===
-Augustine strolled up.
-
-“Having a little trouble with the dumb friend, bish?” he asked, genially.
-
-The bishop peered down from his eyrie.
-
-“Young man,” he said, “save me!”
-
-“Right most indubitably ho!” replied Augustine. “Leave it to me.”
-
-Until today he had always been terrified of dogs, but now he did not hesitate. Almost quicker than words can tell, he picked up a stone, discharged it at the animal, and whooped cheerily as it got home with a thud. The dog, knowing when he had had enough, removed himself at some forty-five m.p.h.; and the bishop, descending cautiously, clasped Augustine’s hand in his.
-
-“My preserver!” said the bishop.
-
-“Don’t give it another thought,” said Augustine, cheerily. “Always glad to do a pal a good turn. We clergymen must stick together.”
-
-“I thought he had me for a minute.”
-
-“Quite a nasty customer. Full of rude energy.”
-
-The bishop nodded.
-
-“His eye was not dim, nor his natural force abated. Deuteronomy 34:7,” he agreed. “I wonder if you can direct me to the vicarage? I fear I have come a little out of my way.”
-
-“I’ll take you there.”
-
-“Thank you. Perhaps it would be as well if you did not come in. I have a serious matter to discuss with old Pieface—I mean, with the Rev. Stanley Brandon.”
-
-“I have a serious matter to discuss with his daughter. I’ll just hang about the garden.”
-
-“You are a very excellent young man,” said the bishop, as they walked along. “You are a curate, eh?”
-
-“At present. But,” said Augustine, tapping his companion on the chest, “just watch my smoke. That’s all I ask you to do—just watch my smoke.”
-
-“I will. You should rise to great heights—to the very top of the tree.”
-
-“Like you did just now, eh? Ha, ha!”
-
-“Ha, ha!” said the bishop. “You young rogue!”
-
-He poked Augustine in the ribs.
-
-“Ha, ha, ha!” said Augustine.
-
-He slapped the bishop on the back.
-
-“But all joking aside,” said the bishop as they entered the vicarage grounds, “I really shall keep my eye on you and see that you receive the swift preferment which your talents and character deserve. I say to you, my dear young friend, speaking seriously and weighing my words, that the way you picked that dog off with that stone was the smoothest thing I ever saw. And I am a man who always tells the strict truth.”
-
-“Great is truth and mighty above all things. Esdras 4:41,” said Augustine.
-
-He turned away and strolled towards the laurel bushes, which were his customary meeting-place with Jane. The bishop went on to the front door and rang the bell.
-
-===Chinese===
-奥古斯丁踅了过去。
-
-「跟这位不会说话的小朋友有点小麻烦吧，老主教（bish）？」他和气地问。
-
-主教从他高枝上的鹰巢里往下瞧。
-
-「年轻人，」他说，「救救我！」
-
-「好——好嘞，千真万确，喂！」奥古斯丁答道。「包在我身上。」
-
-直到今天，他一向怕狗怕得要死，可此刻他毫不迟疑。快得言语几乎来不及描述，他捡起一块石头，朝那畜生掷去，石头噗的一声正中目标，他快活地欢呼一声。那狗深谙适可而止的道理，以大约每小时四十五英里的速度自行撤离；主教小心翼翼地爬下树来，双手把奥古斯丁的手攥在自己手里。
-
-「我的救命恩人！」主教说。
-
-「别放在心上，」奥古斯丁愉快地说。「能帮哥们儿一个忙，总是乐意的。我们神职人员必须抱成团。」
-
-「有一阵子我以为他可逮住我了。」
-
-「相当难缠的主儿。一身没教养的蛮劲。」
-
-主教点了点头。
-
-「他的眼目没有昏花，精神没有衰败。《申命记》34:7。」他附和道。「不知道你能否给我指个路，去牧师住宅怎么走？恐怕我走岔了一点。」
-
-「我带您去。」
-
-「谢谢。也许你不进来为好。我有一件正经事要和老馅饼脸（Pieface）商量——我是说，和斯坦利·布兰登牧师。」
-
-「我有一件正经事要和他的女儿商量。我就在花园里溜达溜达。」
-
-「你是个非常出色的年轻人，」两人一路走时，主教说道。「你是个副牧师，嗯？」
-
-「眼下是。不过，」奥古斯丁说着，在同伴胸口拍了拍，「只管瞧我的好戏。我对你别无所求——只管瞧我的好戏。」
-
-「我会的。你日后必升至高位——直上那树的最顶梢。」
-
-「就像您方才那样，嗯？哈哈！」
-
-「哈哈！」主教说。「你这小坏蛋！」
-
-他戳了戳奥古斯丁的肋骨。
-
-「哈哈哈！」奥古斯丁说。
-
-他拍了拍主教的后背。
-
-「不过玩笑归玩笑，」走进牧师住宅的场地时，主教说，「我真的会留心着你，确保你得到你的才干与人品应得的飞速晋升。我告诉你，我亲爱的年轻朋友，我这是字斟句酌的严肃话：你用那块石头把那条狗打退的手法，是我平生所见最干净利落的一桩。而我这个人，向来只讲严格的实话。」
-
-「真理至大，力冠万物。《以斯拉续篇》（Esdras）4:41。」奥古斯丁说。
-
-他转身走开，朝月桂树丛踱去——那是他与简惯常会面的地方。主教则继续走向正门，按响了门铃。
-
----
-
-===Original===
-Although they had made no definite appointment, Augustine was surprised when the minutes passed and no Jane appeared. He did not know that she had been told off by her father to entertain the bishop’s wife that morning, and show her the sights of Lower Briskett-in-the-Midden. He waited some quarter of an hour with growing impatience, and was about to leave when suddenly from the house there came to his ears the sound of voices raised angrily.
-
-He stopped. The voices appeared to proceed from a room on the ground floor facing the garden.
-
-Running lightly over the turf, Augustine paused outside the window and listened. The window was open at the bottom, and he could hear quite distinctly.
-
-The vicar was speaking in a voice that vibrated through the room.
-
-“Is that so?” said the vicar.
-
-“Yes, it is!” said the bishop.
-
-“Ha, ha!”
-
-“Ha, ha! to you, and see how you like it!” rejoined the bishop with spirit.
-
-Augustine drew a step closer. It was plain that Jane’s fears had been justified and that there was serious trouble afoot between these two old schoolfellows. He peeped in. The vicar, his hands behind his coattails, was striding up and down the carpet, while the bishop, his back to the fireplace, glared defiance at him from the hearthrug.
-
-===Chinese===
-两人虽未约定确切的时刻，但时间一分一秒过去仍不见简露面，奥古斯丁不由诧异。他并不知道，那天早晨她被父亲派了差，去招待主教夫人，带她游览米登的下布里斯基特的名胜。他等了一刻钟光景，越来越不耐烦，正要离开，忽然从宅子里传到他耳中一阵怒气冲冲的话音。
-
-他停住了。话音似乎出自底楼一间朝花园的屋子。
-
-奥古斯丁轻快地掠过草地，在那扇窗子外停下脚步，侧耳倾听。窗子下半扇开着，他听得一清二楚。
-
-教区牧师正以一个震彻满屋的嗓音说着话。
-
-「是吗？」教区牧师说。
-
-「是的，正是！」主教说。
-
-「哈，哈！」
-
-「哈，哈！回敬给你，看你受不受得住！」主教抖擞精神地回敬道。
-
-奥古斯丁又凑近一步。显然，简的担忧应验了，这两位老同学之间正酝酿着大大的风波。他朝里窥望。教区牧师双手拢在燕尾后，在地毯上来回大步踱着；主教则背对壁炉，站在炉前地毯上向他怒目而视。
-
-===Original===
-“Who ever told you you were an authority on chasubles?” demanded the vicar.
-
-“That’s all right who told me,” rejoined the bishop.
-
-“I don’t believe you know what a chasuble is.”
-
-“Is that so?”
-
-“Well, what is it, then?”
-
-“It’s a circular cloak hanging from the shoulders, elaborately embroidered with a pattern and with orphreys. And you can argue as much as you like, young Pieface, but you can’t get away from the fact that there are too many orphreys on yours. And what I’m telling you is that you’ve jolly well got to switch off a few of these orphreys or you’ll get it in the neck.”
-
-The vicar’s eyes glittered furiously.
-
-“Is that so?” he said. “Well, I just won’t, so there! And it’s like your cheek coming here and trying to high-hat me. You seem to have forgotten that I knew you when you were an inky-faced kid at school, and that, if I liked, I could tell the world one or two things about you which would probably amuse it.”
-
-“My past is an open book.”
-
-“Is it?” The vicar laughed malevolently. “Who put the white mouse in the French master’s desk?”
-
-The bishop started.
-
-“Who put jam in the dormitory prefect’s bed?” he retorted.
-
-“Who couldn’t keep his collar clean?”
-
-“Who used to wear a dickey?” The bishop’s wonderful organ-like voice, whose softest whisper could be heard throughout a vast cathedral, rang out in tone of thunder. “Who was sick at the house supper?”
-
-The vicar quivered from head to foot. His rubicund face turned a deeper crimson.
-
-“You know jolly well,” he said, in shaking accents, “that there was something wrong with the turkey. Might have upset anyone.”
-
-“The only thing wrong with the turkey was that you ate too much of it. If you had paid as much attention to developing your soul as you did to developing your tummy, you might by now,” said the bishop, “have risen to my own eminence.”
-
-“Oh, might I?”
-
-“No, perhaps I am wrong. You never had the brain.”
-
-The vicar uttered another discordant laugh.
-
-“Brain is good! We know all about your eminence, as you call it, and how you rose to that eminence.”
-
-“What do you mean?”
-
-“You are a bishop. How you became one we will not inquire.”
-
-“What do you mean?”
-
-“What I say. We will not inquire.”
-
-“Why don’t you inquire?”
-
-“Because,” said the vicar, “it is better not!”
-
-===Chinese===
-「到底是谁封你当了祭披权威？」教区牧师质问。
-
-「谁封的无关紧要。」主教回敬。
-
-「我不信你知道祭披是什么东西。」
-
-「是吗？」
-
-「好啊，那它是什么？」
-
-「是一件从双肩垂下的圆形罩袍，上面以花纹精心刺绣，并缀有锦带。你爱怎么争都随你，小馅饼脸，可你逃不开这个事实：你的祭披上锦带太多了。我要告诉你的是：你非得痛痛快快撤掉几条锦带不可，不然有你好看的。」
-
-教区牧师的眼睛狂怒地放光。
-
-「是吗？」他说。「好啊，我偏不，就这么着！亏你好意思跑到这儿来对我摆高架子。你似乎忘了，你在学校还是个满脸墨水渍的小鬼时我就认识你，而且只要我乐意，我可以向全世界讲出一两件你的事，多半还能逗全世界一乐。」
-
-「我的过去是一本摊开的书。」
-
-「是吗？」教区牧师恶毒地笑了。「是谁把白老鼠放进法语教员的书桌里的？」
-
-主教猛然一惊。
-
-「是谁往宿舍舍长的床上抹果酱的？」他反唇相讥。
-
-「是谁当年老保不住领子干净？」
-
-「是谁从前老戴假胸衬？」主教那副风琴般的美妙嗓音——连他最轻的耳语都能传遍整座大教堂——以雷霆之调轰然鸣响。「是谁在宿舍晚餐上吐了？」
-
-教区牧师从头到脚直打哆嗦。他那张红润的脸涨成了更深的猪肝色。
-
-「你心里一清二楚，」他声音发颤地说，「那只火鸡有问题。谁吃了都得闹肚子。」
-
-「那只火鸡唯一的问题，就是你吃得太多。你要是把发展肚子的那股劲头匀一半去发展灵魂，」主教说，「如今说不定已经升到我这份高位了。」
-
-「哦，是吗？」
-
-「不，也许我说错了。你压根儿就没那个脑子。」
-
-教区牧师又发出一声刺耳的怪笑。
-
-「『脑子』，亏你说得出口！你那个所谓的高位，我们知根知底，也知道你是怎么爬上那个高位的。」
-
-「你什么意思？」
-
-「你是个主教。你怎么当上的，我们不去查究。」
-
-「你什么意思？」
-
-「我说的意思。我们不去查究。」
-
-「那你们怎么不查究？」
-
-「因为，」教区牧师说，「不查究为妙！」
-
-===Original===
-The bishop’s self-control left him. His face contorted with fury, he took a step forward. And simultaneously Augustine sprang lightly into the room.
-
-“Now, now, now!” said Augustine. “Now, now, now, now, now!”
-
-The two men stood transfixed. They stared at the intruder dumbly.
-
-“Come, come!” said Augustine.
-
-The vicar was the first to recover. He glowered at Augustine.
-
-“What do you mean by jumping through my window?” he thundered. “Are you a curate or a harlequin?”
-
-Augustine met his gaze with an unfaltering eye.
-
-“I am a curate,” he replied, with a dignity that well became him. “And, as a curate, I cannot stand by and see two superiors of the cloth, who are moreover old schoolfellows, forgetting themselves. It isn’t right. Absolutely not right, my old superiors of the cloth.”
-
-The vicar bit his lip. The bishop bowed his head.
-
-“Listen,” proceeded Augustine, placing a hand on the shoulder of each. “I hate to see you two dear good chaps quarrelling like this.”
-
-“He started it,” said the vicar, sullenly.
-
-“Never mind who started it.” Augustine silenced the bishop with a curt gesture as he made to speak. “Be sensible, my dear fellows. Respect the decencies of debate. Exercise a little good-humoured give-and-take. You say,” he went on, turning to the bishop, “that our good friend here has too many orphreys on his chasuble?”
-
-“I do. And I stick to it.”
-
-“Yes, yes, yes. But what,” said Augustine, soothingly, “are a few orphreys between friends? Reflect! You and our worthy vicar here were at school together. You are bound by the sacred ties of the old Alma Mater. With him you sported on the green. With him you shared a crib and threw inked darts in the hour supposed to be devoted to the study of French. Do these things mean nothing to you? Do these memories touch no chord?” He turned appealingly from one to the other. “Vicar! Bish!”
-
-The vicar had moved away and was wiping his eyes. The bishop fumbled for a pocket-handkerchief. There was a silence.
-
-“Sorry, Pieface,” said the bishop, in a choking voice.
-
-“Shouldn’t have spoken as I did, Boko,” mumbled the vicar.
-
-“If you want to know what I think,” said the bishop, “you are right in attributing your indisposition at the house supper to something wrong with the turkey. I recollect saying at the time that the bird should never have been served in such a condition.”
-
-“And when you put that white mouse in the French master’s desk,” said the vicar, “you performed one of the noblest services to humanity of which there is any record. They ought to have made you a bishop on the spot.”
-
-“Pieface!”
-
-“Boko!”
-
-The two men clasped hands.
-
-“Splendid!” said Augustine. “Everything hotsy-totsy now?”
-
-“Quite, quite,” said the vicar.
-
-“As far as I am concerned, completely hotsy-totsy,” said the bishop. He turned to his old friend solicitously. “You will continue to wear all the orphreys you want—will you not, Pieface?”
-
-“No, no. I see now that I was wrong. From now on, Boko, I abandon orphreys altogether.”
-
-“But, Pieface—”
-
-“It’s all right,” the vicar assured him. “I can take them or leave them alone.”
-
-===Chinese===
-主教的自制力终于荡然无存。他面孔因狂怒而扭曲，向前跨出一步。而就在同一瞬间，奥古斯丁轻捷地跃进了房间。
-
-「好了，好了，好了！」奥古斯丁说。「好了，好了，好了，好了，好了！」
-
-两个男人僵在原地，哑然瞪着这位闯入者。
-
-「嗳，嗳！」奥古斯丁说。
-
-教区牧师第一个回过神来。他恶狠狠地瞪着奥古斯丁。
-
-「你从我的窗户里跳进来，算什么意思？」他雷霆大怒。「你到底是副牧师还是丑角？」
-
-奥古斯丁目光毫不畏缩地迎着他。
-
-「我是副牧师，」他答道，带着一副与他甚为相称的威仪。「而身为副牧师，我不能袖手旁观，眼看着两位教界的上司——况且还是老同学——忘乎所以。这不像话。绝对不像话，我教界的老上司们。」
-
-教区牧师咬住了嘴唇。主教垂下了头。
-
-「听着，」奥古斯丁继续说，一只手各按上一人的肩膀。「我不忍心看你们两位亲爱的好好先生这样吵架。」
-
-「是他先起的头。」教区牧师悻悻地说。
-
-「谁先起的头不要紧。」主教正要开口，奥古斯丁一个简截的手势把他噤住了。「理智些，亲爱的伙计们。要尊重辩论的体统。来一点儿心平气和的互谅互让。你方才说，」他转向主教，继续道，「我们这位好朋友的祭披上锦带太多了？」
-
-「我说了。而且我坚持。」
-
-「是，是，是。可是，」奥古斯丁劝解道，「朋友之间，几条锦带算得了什么？想一想！你和我们这位可敬的教区牧师从前同窗共读。你们被母校神圣的纽带联结着。你曾与他在草坪上嬉戏。你曾与他同挤一张小床、在本该研习法语的时辰里互掷蘸墨的纸镖。这些事对你就毫无意义吗？这些回忆就拨不动你一根心弦吗？」他恳切地从这一个看到那一个。「教区牧师！老主教！」
-
-教区牧师已走到一旁，正在拭眼睛。主教摸索着找手帕。一片沉默。
-
-「对不住，馅饼脸。」主教声音哽咽地说。
-
-「我不该那么说话的，博科。」教区牧师咕哝道。
-
-「你要是想知道我的看法，」主教说，「你把宿舍晚餐上的不适归咎于火鸡有问题，归咎得对。我记得当时就说过，那只禽鸟根本不该以那种状态端上桌。」
-
-「而你把白老鼠放进法语教员书桌里的时候，」教区牧师说，「你完成了一桩有史可考的人类最崇高的功业之一。他们本该当场就封你当主教。」
-
-「馅饼脸！」
-
-「博科！」
-
-两人紧紧握住了手。
-
-「太好了！」奥古斯丁说。「现在一切都圆圆满满了吧？」
-
-「圆满，圆满。」教区牧师说。
-
-「就我这方面而言，彻底圆满。」主教说。他关切地转向老友。「你想缀多少锦带，只管继续缀——好不好，馅饼脸？」
-
-「不，不。我现在明白是我错了。从今往后，博科，我彻底戒掉锦带。」
-
-「可是，馅饼脸——」
-
-「没关系的，」教区牧师向他保证。「有没有它们，我都过得去。」
-
-===Original===
-“Splendid fellow!” The bishop coughed to hide his emotion, and there was another silence. “I think, perhaps,” he went on, after a pause, “I should be leaving you now, my dear chap, and going in search of my wife. She is with your daughter, I believe, somewhere in the village.”
-
-“They are coming up the drive now.”
-
-“Ah, yes, I see them. A charming girl, your daughter.”
-
-Augustine clapped him on the shoulder.
-
-“Bish,” he exclaimed, “you said a mouthful. She is the dearest, sweetest girl in the whole world. And I should be glad, vicar, if you would give your consent to our immediate union. I love Jane with a good man’s fervour, and I am happy to inform you that my sentiments are returned. Assure us, therefore, of your approval, and I will go at once and have the banns put up.”
-
-===Chinese===
-「好极了的人！」主教咳嗽一声以掩饰激动，接着又是一阵沉默。「我想，也许，」停顿片刻后他接着说，「我此刻该向你告辞了，亲爱的伙计，去找我的太太。她正和令嫒在一起吧，就在村里什么地方。」
-
-「她们这就从车道那边走过来了。」
-
-「啊，是的，我看见了。令嫒真是个可人的姑娘。」
-
-奥古斯丁在他肩上拍了一下。
-
-「老主教，」他朗声道，「您这话可说到家了。她是全世界最亲爱、最甜美的姑娘。还有，教区牧师，倘若您肯首肯我们即刻成婚，我将不胜欣慰。我以一个好人的炽热真情爱着简，并且欣然奉告：我的情意得到了回应。因此，请赐予我们您的赞许，我这就去把结婚预告张挂出来。」
-
-===Original===
-The vicar leaped as though he had been stung. Like so many vicars, he had a poor opinion of curates, and he had always regarded Augustine as rather below than above the general norm or level of the despised class.
-
-“What!” he cried.
-
-“A most excellent idea,” said the bishop, beaming. “A very happy notion, I call it.”
-
-“My daughter!” The vicar seemed dazed. “My daughter marry a curate!”
-
-“You were a curate once yourself, Pieface.”
-
-“Yes, but not a curate like that.”
-
-“No!” said the bishop. “You were not. Nor was I. Better for us both had we been. This young man, I would have you know, is the most outstandingly excellent young man I have ever encountered. Are you aware that scarcely an hour ago he saved me with the most consummate address from a large shaggy dog with black spots and a kink in his tail? I was sorely pressed, Pieface, when this young man came up and, with a readiness of resource and an accuracy of aim which it would be impossible to overpraise, got that dog in the short ribs with a rock and sent him flying.”
-
-===Chinese===
-教区牧师像被蜇了似的跳了起来。他和许许多多教区牧师一样，素来不大看得起副牧师，而且一向把奥古斯丁看作低于、而非高于这个受轻视阶层的普遍水准。
-
-「什么！」他喊道。
-
-「一个再好不过的主意，」主教喜形于色地说。「依我看，这是个非常可喜的想法。」
-
-「我的女儿！」教区牧师像是懵了。「我的女儿嫁给一个副牧师！」
-
-「你自己从前也当过副牧师，馅饼脸。」
-
-「当过是当过，可不是那样的副牧师。」
-
-「可不是！」主教说。「你确实不是。我也不是。可惜我们俩若是那样的，倒好了。我愿你知晓，这位年轻人是我平生所遇最出类拔萃的一位青年。你可知道，就在不到一个钟头之前，他以最炉火纯青的手腕，把我从一条黑斑点、尾巴打弯的大粗毛狗爪下救了出来？我当时岌岌可危，馅饼脸，这位年轻人赶到跟前，以无法褒扬过甚的机变与准头，一块石头正中那狗的软肋，把它打得落荒而逃。」
-
-===Original===
-The vicar seemed to be struggling with some powerful emotion. His eyes had widened.
-
-“A dog with black spots?”
-
-“Very black spots. But no blacker, I fear, than the heart they hid.”
-
-“And he really plugged him in the short ribs?”
-
-“As far as I could see, squarely in the short ribs.”
-
-The vicar held out his hand.
-
-“Mulliner,” he said, “I was not aware of this. In the light of the facts which have just been drawn to my attention, I have no hesitation in saying that my objections are removed. I have had it in for that dog since the second Sunday before Septuagesima, when he pinned me by the ankle as I paced beside the river composing a sermon on Certain Alarming Manifestations of the So-called Modern Spirit. Take Jane. I give my consent freely. And may she be as happy as any girl with such a husband ought to be.”
-
-===Chinese===
-教区牧师似乎正与某种强烈的情感搏斗。他的眼睛瞪大了。
-
-「一条有黑斑点的狗？」
-
-「非常黑的斑点。不过我怕，再黑也黑不过它们遮着的那颗心。」
-
-「他真的一石头砸中了它的软肋？」
-
-「据我所见，不偏不倚正中软肋。」
-
-教区牧师伸出了手。
-
-「穆勒，」他说，「这些我此前一无所知。鉴于方才引起我注意的这些事实，我可以毫不犹豫地说，我的异议尽数撤销。自七旬主日（Septuagesima）前第二个星期天起，我就跟那条狗记下了仇：那天我正沿着河边踱步，构思一篇题为《论所谓现代精神的若干骇人征象》的布道词，它一口钳住了我的脚踝。娶简去吧。我毫无保留地应允。愿她的幸福，不输给任何一位嫁得如此夫婿的姑娘所应得的幸福。」
-
-===Original===
-A few more affecting words were exchanged, and then the bishop and Augustine left the house. The bishop was silent and thoughtful.
-
-“I owe you a great deal, Mulliner,” he said at length.
-
-“Oh, I don’t know,” said Augustine. “Would you say that?”
-
-“A very great deal. You saved me from a terrible disaster. Had you not leaped through that window at that precise juncture and intervened, I really believe I should have pasted my dear old friend Brandon in the eye. I was sorely exasperated.”
-
-“Our good vicar can be trying at times,” agreed Augustine.
-
-“My fist was already clenched, and I was just hauling off for the swing when you checked me. What the result would have been, had you not exhibited a tact and discretion beyond your years, I do not like to think. I might have been unfrocked.” He shivered at the thought, though the weather was mild. “I could never have shown my face at the Athenaeum again. But, tut, tut!” went on the bishop, patting Augustine on the shoulder, “let us not dwell on what might have been. Speak to me of yourself. The vicar’s charming daughter—you really love her?”
-
-===Chinese===
-又互诉了几句动情的话，然后主教和奥古斯丁离开了宅子。主教沉默着，若有所思。
-
-「我欠你良多，穆勒。」他终于开口。
-
-「哦，那倒未必，」奥古斯丁说。「您真会这么说？」
-
-「良多良多。你使我免于一场可怕的灾祸。倘若不是你在那千钧一发之际跃窗而入、出面干预，我真的相信，我多半会给我亲爱的老朋友布兰登的眼上来一拳。我当时实在忍无可忍了。」
-
-「我们这位好教区牧师，有时确实叫人不好受。」奥古斯丁附和道。
-
-「我的拳头都已攥紧，正抡开膀子要挥出去，恰在那时你拦住了我。倘若不是你展现出一份远超你年龄的机变与分寸，后果会怎样，我不敢想。我说不定会被褫夺圣职。」想到这一层，他打了个寒战，虽说天气和煦。「那我就再也没脸在雅典娜俱乐部（the Athenaeum）露面了。不过，啧啧！」主教接着说，在奥古斯丁肩上拍了拍，「咱们别再想那些假如了。跟我讲讲你自己吧。教区牧师那位迷人的女儿——你真爱她？」
-
-===Original===
-“I do, indeed.”
-
-The bishop’s face had grown grave.
-
-“Think well, Mulliner,” he said. “Marriage is a serious affair. Do not plunge into it without due reflection. I myself am a husband, and, though singularly blessed in the possession of a devoted helpmeet, cannot but feel sometimes that a man is better off as a bachelor. Women, Mulliner, are odd.”
-
-“True,” said Augustine.
-
-“My own dear wife is the best of women. And, as I never weary of saying, a good woman is a wondrous creature, cleaving to the right and the good under all change; lovely in youthful comeliness, lovely all her life in comeliness of heart. And yet—”
-
-“And yet?” said Augustine.
-
-The bishop mused for a moment. He wriggled a little with an expression of pain, and scratched himself between the shoulder-blades.
-
-“Well, I’ll tell you,” said the bishop. “It is a warm and pleasant day today, is it not?”
-
-“Exceptionally clement,” said Augustine.
-
-===Chinese===
-「我真爱她。」
-
-主教的神色变得凝重起来。
-
-「你要三思，穆勒，」他说。「婚姻是件严肃的事。不可未经深思熟虑便一头栽进去。我自己就是个有妇之夫，而且虽蒙上天特别眷顾，得了一位忠心耿耿的贤内助，却仍不免有时觉得，男人做单身汉反倒更好过些。女人呐，穆勒，是种奇怪的东西。」
-
-「不错。」奥古斯丁说。
-
-「我自己亲爱的太太是女人中最好的。而且，正如我说得从不厌倦的那样，好女人是一种奇妙的造物，历经万般变迁仍坚守正道与善；青春韶颜固然可爱，一生一世更以心地之美而可爱。然而——」
-
-「然而？」奥古斯丁说。
-
-主教沉吟了片刻。他脸上带着痛苦的表情，微微扭动身子，在两块肩胛骨之间搔了搔。
-
-「好吧，我告诉你，」主教说。「今天是个温暖宜人的日子，对不对？」
-
-「暖和得非同寻常。」奥古斯丁说。
-
-===Original===
-“A fair, sunny day, made gracious by a temperate westerly breeze. And yet, Mulliner, if you will credit my statement, my wife insisted on my putting on my thick winter woollies this morning. Truly,” sighed the bishop, “as a jewel of gold in a swine’s snout, so is a fair woman which is without discretion. Proverbs 11:21.”
-
-“Twenty-two,” corrected Augustine.
-
-“I should have said twenty-two. They are made of thick flannel, and I have an exceptionally sensitive skin. Oblige me, my dear fellow, by rubbing me in the small of the back with the ferrule of your stick. I think it will ease the irritation.”
-
-===Chinese===
-「一个晴朗明媚的日子，一阵温和的西风更添其可亲。然而，穆勒，你若肯信我这话——今天早晨，我太太偏偏非要我穿上厚厚的冬季绒线内衣不可。诚哉，」主教叹道，「妇女美貌而无见识，如同金环带在猪鼻上。《箴言》11:21。」
-
-「22节。」奥古斯丁纠正道。
-
-「我本该说22节的。那内衣是厚法兰绒做的，而我的皮肤又异常敏感。劳驾，亲爱的伙计，用你手杖的杖箍替我蹭一蹭后腰。我想这能解一解痒。」
-
-===Original===
-“But, my poor dear old bish,” said Augustine, sympathetically, “this must not be.”
-
-The bishop shook his head ruefully.
-
-“You would not speak so hardily, Mulliner, if you knew my wife. There is no appeal from her decrees.”
-
-“Nonsense,” cried Augustine, cheerily. He looked through the trees to where the lady bishopess, escorted by Jane, was examining a lobelia through her lorgnette with just the right blend of cordiality and condescension. “I’ll fix that for you in a second.”
-
-The bishop clutched at his arm.
-
-“My boy! What are you going to do?”
-
-“I’m just going to have a word with your wife and put the matter up to her as a reasonable woman. Thick winter woollies on a day like this! Absurd!” said Augustine. “Preposterous! I never heard such rot.”
-
-===Chinese===
-「可是，我可怜的亲爱的老主教，」奥古斯丁同情地说，「这可万万使不得。」
-
-主教懊丧地摇了摇头。
-
-「你要是认识我太太，就不会说得这么胆大了，穆勒。她的裁定从无上诉一说。」
-
-「胡说，」奥古斯丁欢快地喊道。他透过树丛望去，主教夫人正由简陪伴着，用长柄眼镜端详一株半边莲，那份热络与居高临下兼施的火候拿捏得恰到好处。「这事我一眨眼就给您办好。」
-
-主教一把抓住他的胳膊。
-
-「孩子！你要干什么去？」
-
-「我就是去跟您太太说句话，以一个讲理的女性的身份，同她把这件事摆一摆。这样的天儿还穿厚冬季绒线衣！荒唐！」奥古斯丁说。「岂有此理！我从没听过这种混账话。」
-
-===Original===
-The bishop gazed after him with a laden heart. Already he had come to love this young man like a son: and to see him charging so light-heartedly into the very jaws of destruction afflicted him with a deep and poignant sadness. He knew what his wife was like when even the highest in the land attempted to thwart her; and this brave lad was but a curate. In another moment she would be looking at him through her lorgnette: and England was littered with the shrivelled remains of curates at whom the lady bishopess had looked through her lorgnette. He had seen them wilt like salted slugs at the episcopal breakfast-table.
-
-He held his breath. Augustine had reached the lady bishopess, and the lady bishopess was even now raising her lorgnette.
-
-The bishop shut his eyes and turned away. And then—years afterwards, it seemed to him—a cheery voice hailed him: and, turning, he perceived Augustine bounding back through the trees.
-
-“It’s all right, bish,” said Augustine.
-
-“All—all right?” faltered the bishop.
-
-“Yes. She says you can go and change into the thin cashmere.”
-
-The bishop reeled.
-
-“But—but—but what did you say to her? What arguments did you employ?”
-
-“Oh, I just pointed out what a warm day it was and jollied her along a bit—”
-
-“Jollied her along a bit!”
-
-“And she agreed in the most friendly and cordial manner. She has asked me to call at the Palace one of these days.”
-
-===Chinese===
-主教怀着一颗沉重的心，目送他离去。他已把这位年轻人爱得如同己出：眼看他这样轻飘飘地冲进毁灭的虎口，只觉一阵深切而锥心的悲哀。他深知，即便是全国最有头脸的人物想违逆他太太，会落得什么下场；而这位勇敢的小伙子不过是个副牧师。再过一刻，她就要举起长柄眼镜打量他了：英格兰的国土上，到处散落着曾被主教夫人用长柄眼镜打量过的副牧师们干瘪的残骸。他亲眼见过他们在主教的早餐桌上，像撒了盐的蛞蝓一般蔫萎下去。
-
-他屏住了呼吸。奥古斯丁已走到主教夫人跟前，而主教夫人此刻正举起长柄眼镜。
-
-主教闭上眼睛，转过身去。随后——在他感觉中恍如隔了多年——一个欢快的声音向他招呼：一回头，他看见奥古斯丁正从树丛间连蹦带跳地跑回来。
-
-「没事了，老主教。」奥古斯丁说。
-
-「没——没事了？」主教结结巴巴地问。
-
-「没了。她说您可以回去换那身薄开司米了。」
-
-主教身子一个趔趄。
-
-「可——可——可是你跟她说了什么？你用了什么论证？」
-
-「哦，我只是指出了今天天气有多热，又顺着她奉承了几句——」
-
-「顺着她奉承了几句！」
-
-「然后她就以最友好、最热忱的方式同意了。她还请我这两天到主教府去坐坐呢。」
-
-===Original===
-The bishop seized Augustine’s hand.
-
-“My boy,” he said in a broken voice, “you shall do more than call at the Palace. You shall come and live at the Palace. Become my secretary, Mulliner, and name your own salary. If you intend to marry, you will require an increased stipend. Become my secretary, boy, and never leave my side. I have needed somebody like you for years.”
-
-===Chinese===
-主教一把攥住奥古斯丁的手。
-
-「我的孩子，」他哽咽着说，「你要做的可不止是到主教府做客。你要来住进主教府。来做我的秘书吧，穆勒，薪俸你自己开。你既然打算成婚，就需要一份加增的俸禄。来做我的秘书，孩子，永远别离开我身边。像你这样的人，我已寻觅多年。」
-
----
-
-===Original===
-It was late in the afternoon when Augustine returned to his rooms, for he had been invited to lunch at the vicarage and had been the life and soul of the cheery little party.
-
-“A letter for you, sir,” said Mrs. Wardle, obsequiously.
-
-Augustine took the letter.
-
-“I am sorry to say I shall be leaving you shortly, Mrs. Wardle.”
-
-“Oh, sir! If there’s anything I can do—”
-
-“Oh, it’s not that. The fact is, the bishop has made me his secretary, and I shall have to shift my toothbrush and spats to the Palace, you see.”
-
-“Well, fancy that, sir! Why, you’ll be a bishop yourself one of these days.”
-
-“Possibly,” said Augustine. “Possibly. And now let me read this.”
-
-He opened the letter. A thoughtful frown appeared on his face as he read.
-
-===Chinese===
-奥古斯丁回到住处时已是下午很晚，因为他受邀在牧师住宅用了午餐，而且是那场欢乐小聚会里的灵魂人物。
-
-「有您一封信，先生。」沃德尔太太毕恭毕敬地说。
-
-奥古斯丁接过信。
-
-「很遗憾，我不久就要离开您了，沃德尔太太。」
-
-「哎呀，先生！要是有什么我能效劳的——」
-
-「哦，不是那么回事。实情是，主教已任命我做他的秘书，您瞧，我得把牙刷和鞋罩搬到主教府去了。」
-
-「哎哟，了不得，先生！这么说着说着，不定哪天您自己就当上主教了呢。」
-
-「也许吧，」奥古斯丁说。「也许。现在让我看看这封信。」
-
-他拆开信。读着读着，一道思索的皱纹在他脸上现了出来。
-
-===Original===
-> My dear Augustine,
-> I am writing in some haste to tell you that the impulsiveness of your aunt has led to a rather serious mistake.
-> She tells me that she dispatched to you yesterday by parcels post a sample bottle of my new Buck-U-Uppo, which she obtained without my knowledge from my laboratory. Had she mentioned what she was intending to do, I could have prevented a very unfortunate occurrence.
-> Mulliner’s Buck-U-Uppo is of two grades or qualities—the A and the B. The A is a mild, but strengthening, tonic designed for human invalids. The B, on the other hand, is purely for circulation in the animal kingdom, and was invented to fill a long-felt want throughout our Indian possessions.
-> As you are doubtless aware, the favourite pastime of the Indian Maharajahs is the hunting of the tiger of the jungle from the backs of elephants; and it has happened frequently in the past that hunts have been spoiled by the failure of the elephant to see eye to eye with its owner in the matter of what constitutes sport.
-> Too often elephants, on sighting the tiger, have turned and galloped home: and it was to correct this tendency on their part that I invented Mulliner’s Buck-U-Uppo “B.” One teaspoonful of the Buck-U-Uppo “B” administered in its morning bran-mash will cause the most timid elephant to trumpet loudly and charge the fiercest tiger without a qualm.
-> Abstain, therefore, from taking any of the contents of the bottle you now possess,
-> And believe me, 
-
- Your affectionate uncle,
-> Wilfred Mulliner
-
-===Chinese===
-> 亲爱的奥古斯丁：
-> 我匆匆函告你：你婶婶的行事冲动，已导致一个相当严重的错误。
-> 她告诉我，她昨天以邮政包裹给你寄了一瓶我的新药Buck-U-Uppo的样品，那是不为我所知、从我的实验室里取走的。她若事先说明过她的打算，我本可防止这桩非常不幸的事件。
-> 穆勒的Buck-U-Uppo分两个等级，或曰两种成色——A等与B等。A等是一种药性温和、却有强壮之效的补剂，专为人类病家设计。B等则纯属兽类流通之用，其发明是为了满足我们印度属地上的一项由来已久的需求。
-> 你想必知道，印度土邦王公们最心爱的消遣，便是骑在大象背上猎取丛林之虎；而往昔屡见不鲜的是，猎兴常因大象与主人就何谓猎趣一事意见相左而败坏。
-> 太多的场合里，大象一见老虎，便掉头一路狂奔回家：正是为矫正它们这一倾向，我发明了穆勒Buck-U-Uppo「B」等。晨间的麸皮糊里掺上一茶匙Buck-U-Uppo「B」等，最怯懦的大象也会放声高鸣，毫不心虚地直冲最凶猛的老虎而去。
-> 因此，切勿服用你现持瓶中的任何内容物，
-> 并请相信我，
-
- 你亲爱的叔父，
-> 威尔弗雷德·穆勒
-
-===Original===
-Augustine remained for some time in deep thought after perusing this communication. Then, rising, he whistled a few bars of the psalm appointed for the twenty-sixth of June and left the room.
-
-Half an hour later a telegraphic message was speeding over the wires.
-
-It ran as follows:
-
-> Letter received. Send immediately, C.O.D., three cases of the “B.” “Blessed shall be thy basket and thy store.” Deuteronomy 28:5.
-> Augustine
-
-===Chinese===
-奥古斯丁细读完这封函件，久久沉入深思。随后他站起身，吹着口哨哼了几小节六月二十六日指定诵念的诗篇，离开了房间。
-
-半小时后，一封电报正沿电报线飞驰而去。
-
-电文如下：
-
-> 信已收讫。速寄「B」等三箱，货到付款（C.O.D.）。「你的筐子和你的抟面盆都必蒙福。」《申命记》28:5。
-> 奥古斯丁
-
-## Portrait of a Disciplinarian / 一位严师的画像
-
-===Original===
-It was with something of the relief of fogbound city-dwellers who at last behold the sun that we perceived, on entering the bar-parlour of the Anglers’ Rest, that Mr. Mulliner was seated once more in the familiar chair. For some days he had been away, paying a visit to an old nurse of his down in Devonshire: and there was no doubt that in his absence the tide of intellectual conversation had run very low.
-
-“No,” said Mr. Mulliner, in answer to a question as to whether he had enjoyed himself, “I cannot pretend that it was an altogether agreeable experience. I was conscious throughout of a sense of strain. The poor old thing is almost completely deaf, and her memory is not what it was. Moreover, it is a moot point whether a man of sensibility can ever be entirely at his ease in the presence of a woman who has frequently spanked him with the flat side of a hairbrush.”
-
-Mr. Mulliner winced slightly, as if the old wound still troubled him.
-
-“It is curious,” he went on, after a thoughtful pause, “how little change the years bring about in the attitude of a real, genuine, crusted old family nurse towards one who in the early knickerbocker stage of his career has been a charge of hers. He may grow grey or bald and be looked up to by the rest of his world as a warm performer on the Stock Exchange or a devil of a fellow in the sphere of Politics or the Arts, but to his old Nanna he will still be the Master James or Master Percival who had to be hounded by threats to keep his face clean. Shakespeare would have cringed before his old nurse. So would Herbert Spencer, Attila the Hun, and the Emperor Nero. My nephew Frederick… but I must not bore you with my family gossip.”
-
-We reassured him.
-
-“Oh well, if you wish to hear the story. There is nothing much in it as a story, but it bears out the truth of what I have just been saying.”
-
-===Chinese===
-我们走进垂钓者客栈的酒吧间，一眼望见穆勒先生又坐回了他惯常的那把椅子，心里那份宽慰，不亚于久困浓雾的城里人终于见到了太阳。前些天他出门去了，到德文郡乡下看望他家的一位老奶妈：毫无疑问，在他缺席的日子里，知性谈话的潮水一直落得很低。
-
-“不怎么样，”穆勒先生回答有人问他玩得是否尽兴，“我不能假装那是一回全然愉快的经历。我自始至终都感到一种紧张。这可怜的老人耳朵几乎全聋了，记性也不比从前。再说，一个心思敏感的男人，面对一位曾屡次用发刷的平面揍过他屁股的女人，究竟还能不能做到全然自在，这实在是个说不清的问题。”
-
-穆勒先生微微一个哆嗦，仿佛旧伤仍在作痛。
-
-“说来也怪，”他沉吟片刻，接着说道，“在一个真正的、道地的、积年老资格的世家奶妈对人的态度上，岁月能带来的改变竟是何等之少——哪怕那个人在人生早穿灯笼裤的阶段曾是她的看管对象。任凭他头发白了、秃了，任凭世人尊他为证券交易所里业绩红火的人物、政界或艺术界叱咤风云的豪杰，在他老奶妈眼里，他仍然是那个不吓唬几声就不肯把脸洗干净的詹姆斯少爷或珀西瓦尔少爷。莎士比亚站在自己的老奶妈面前也会发怵。赫伯特·斯宾塞、匈奴王阿提拉和罗马皇帝尼禄，同样都得发怵。我的侄子弗雷德里克（Frederick）……不过，我可不该拿家里的闲话来烦你们。”
-
-我们向他再三保证，绝无此意。
-
-“哦，好吧，既然你们想听这个故事。就故事而论，它实在算不得什么，倒是可以印证我方才说的这番道理。”
-
----
-
-===Original===
-I will begin (said Mr. Mulliner) at the moment when Frederick, having come down from London in response to an urgent summons from his brother, Dr. George Mulliner, stood in the latter’s consulting-room, looking out upon the Esplanade of that quiet little watering-place, Bingley-on-Sea.
-
-George’s consulting-room, facing west, had the advantage of getting the afternoon sun: and this afternoon it needed all the sun it could get, to counteract Frederick’s extraordinary gloom. The young man’s expression, as he confronted his brother, was that which a miasmic pool in some dismal swamp in the Bad Lands might have worn if it had had a face.
-
-===Chinese===
-我就从这样一个时刻讲起（穆勒先生说）：弗雷德里克应他的弟弟乔治·穆勒医生（Dr. George Mulliner）的紧急召唤，从伦敦赶了下来，此刻正站在后者的诊室里，眺望着那座宁静的海滨浴场小镇——滨海宾利（Bingley-on-Sea）——的海滨大道。
-
-乔治的诊室朝西，占着能晒到下午太阳的便宜：而这个下午，它需要使出全部能晒到的太阳，才抵消得了弗雷德里克那非同寻常的阴郁。这个年轻人面对弟弟时的那副表情，倘若恶地中某片阴惨沼泽里的一潭瘴气死水也长有一张脸，那副表情大抵便是如此。
-
-===Original===
-“Then the position, as I see it,” he said in a low, toneless voice, “is this. On the pretext of wishing to discuss urgent business with me, you have dragged me down to this foul spot—seventy miles by rail in a compartment containing three distinct infants sucking sweets—merely to have tea with a nurse whom I have disliked since I was a child.”
-
-“You have contributed to her support for many years,” George reminded him.
-
-“Naturally, when the family were clubbing together to pension off the old blister, I chipped in with my little bit,” said Frederick. “Noblesse oblige.”
-
-“Well, noblesse obliges you to go and have tea with her when she invites you. Wilks must be humoured. She is not so young as she was.”
-
-“She must be a hundred.”
-
-“Eighty-five.”
-
-“Good heavens! And it seems only yesterday that she shut me up in a cupboard for stealing jam.”
-
-“She was a great disciplinarian,” agreed George. “You may find her a little on the autocratic side still. And I want to impress upon you, as her medical man, that you must not thwart her lightest whim. She will probably offer you boiled eggs and homemade cake. Eat them.”
-
-“I will not eat boiled eggs at five o’clock in the afternoon,” said Frederick, with a strong man’s menacing calm, “for any woman on earth.”
-
-“You will. And with relish. Her heart is weak. If you don’t humour her, I won’t answer for the consequences.”
-
-“If I eat boiled eggs at five in the afternoon, I won’t answer for the consequences. And why boiled eggs, dash it? I’m not a schoolboy.”
-
-“To her you are. She looks on all of us as children still. Last Christmas she gave me a copy of *Eric, or Little by Little*.”
-
-===Chinese===
-“那么，据我理解，眼下的局面是这样，”他用低沉而毫无起伏的声音说，“你借口要同我商谈急事，把我拖到这个龌龊地方——坐了七十英里的火车，车厢里还有三个清清楚楚、各自咂着糖果的小娃娃——就为了让我陪一位我从孩提时代就不喜欢的奶妈喝茶。”
-
-“多年来你可一直在出钱供养她。”乔治提醒他。
-
-“那是自然，全家人凑份子送这老怪物退养的时候，我也出了自己那一份。”弗雷德里克说，“贵族有贵族的体面嘛。”
-
-“那么好，这份贵族体面如今就责成你：她一请，你就得去陪她喝茶。威尔克斯（Wilks）这个人必须顺着。她不比从前年轻了。”
-
-“她准有一百岁了。”
-
-“八十五。”
-
-“天哪！她因为偷果酱把我关进碗柜，仿佛还是昨天的事呢。”
-
-“她当年可是位了不起的严师。”乔治深表赞同，“你也许会发现她至今仍有点专断的味道。而且我要以她医生的身份郑重叮嘱你：哪怕是她最细微的一念，你也万万不可违逆。她多半会请你吃煮鸡蛋和自家做的蛋糕。吃掉。”
-
-“下午五点钟的煮鸡蛋，我坚决不吃，”弗雷德里克说，带着一条硬汉咄咄逼人的平静，“天底下随便哪个女人来说情都不行。”
-
-“你会吃的。还会吃得津津有味。她心脏不好。你要是不顺着她，后果我可概不负责。”
-
-“我要是下午五点吃煮鸡蛋，后果才没人负责呢。再说了，见鬼，为什么偏偏是煮鸡蛋？我又不是个小学生。”
-
-“在她眼里你就是。她至今把我们个个都当孩子。去年圣诞节她还送了我一本《埃里克，或曰循序渐进》（Eric, or Little by Little）呢。”
-
-===Original===
-Frederick turned to the window, and scowled down upon the noxious and depressing scene below. Sparing neither age nor sex in his detestation, he regarded the old ladies reading their library novels on the seats with precisely the same dislike and contempt which he bestowed on the boys’ school clattering past on its way to the bathing-houses.
-
-“Then, checking up your statements,” he said, “I find that I am expected to go to tea with a woman who, in addition, apparently, to being a blend of Lucretia Borgia and a Prussian sergeant-major, is a physical wreck and practically potty. Why? That is what I ask. Why? As a child, I objected strongly to Nurse Wilks: and now, grown to riper years, the thought of meeting her again gives me the heeby-jeebies. Why should I be victimized? Why me particularly?”
-
-===Chinese===
-弗雷德里克转过脸对着窗户，阴沉沉地俯瞰楼下那乌烟瘴气、愁云惨雾的景象。他的憎恶不分老幼男女：坐在长椅上读流通图书馆小说的老太太们，和哗啦啦列队走过、正往海滨浴场去的男生队伍，在他这里领受的是分毫不差同样的嫌恶与鄙夷。
-
-“那么，把你方才的话归拢起来一核对，”他说，“我发现我竟被指望去陪一位女士喝茶：这位女士，明摆着不仅是卢克蕾齐娅·博尔吉亚和普鲁士军士长的合体，还是个身子骨垮掉的、几乎彻底犯糊涂的人。为什么？我要问的就是这个。为什么？小时候我就强烈反对威尔克斯保姆：如今我年岁渐长，重见她一面的念头仍让我浑身发毛。凭什么让我受这份罪？为什么偏偏是我？”
-
-===Original===
-“It isn’t you particularly. We’ve all been to see her at intervals, and so have the Oliphants.”
-
-“The Oliphants!”
-
-The name seemed to affect Frederick oddly. He winced, as if his brother had been a dentist instead of a general practitioner and had just drawn one of his back teeth.
-
-“She was their nurse after she left us. You can’t have forgotten the Oliphants. I remember you at the age of twelve climbing that old elm at the bottom of the paddock to get Jane Oliphant a rook’s egg.”
-
-Frederick laughed bitterly.
-
-“I must have been a perfect ass. Fancy risking my life for a girl like that! Not,” he went on, “that life’s worth much. An absolute washout, that’s what life is. However, it will soon be over. And then the silence and peace of the grave. That,” said Frederick, “is the thought that sustains me.”
-
-===Chinese===
-“并不是偏偏是你。我们隔三差五都去看过她，奥利芬特（Oliphant）一家也去。”
-
-“奥利芬特一家！”
-
-这个名字对弗雷德里克似乎有种奇效。他龇牙咧嘴了一下，仿佛他弟弟不是个通科医生，而是个牙医，刚拔了他一颗后牙。
-
-“她离开我们家之后，就去照看他们家了。你总不至于忘了奥利芬特一家吧。我还记得你十二岁那年，爬上围场尽头那棵老榆树，就为给简·奥利芬特（Jane Oliphant）掏一枚白嘴鸦蛋。”
-
-弗雷德里克苦笑了一声。
-
-“我准是头十足的蠢驴。想想看，竟为那样一个姑娘去玩命！不过，”他接着说，“命也不值几个钱。彻头彻尾的失败，生活就是这么回事。好在它很快就会完蛋。然后就是坟墓的静默与安宁。这个念头，”弗雷德里克说，“一直在支撑着我。”
-
-===Original===
-“A pretty kid, Jane. Someone told me she had grown up quite a beauty.”
-
-“Without a heart.”
-
-“What do you know about it?”
-
-“Merely this. She pretended to love me, and then a few months ago she went off to the country to stay with some people named Ponderby and wrote me a letter breaking off the engagement. She gave no reasons, and I have not seen her since. She is now engaged to a man named Dillingwater, and I hope it chokes her.”
-
-“I never heard about this. I’m sorry.”
-
-“I’m not. Merciful release is the way I look at it.”
-
-“Would he be one of the Sussex Dillingwaters?”
-
-“I don’t know what county the family infests. If I did, I would avoid it.”
-
-“Well, I’m sorry. No wonder you’re depressed.”
-
-“Depressed?” said Frederick, outraged. “Me? You don’t suppose I’m worrying myself about a girl like that, do you? I’ve never been so happy in my life. I’m just bubbling over with cheerfulness.”
-
-===Chinese===
-“简小时候是个漂亮的小丫头。有人告诉我，她长大后出落得相当标致。”
-
-“就是没有心。”
-
-“你对此有何高见？”
-
-“就这么点高见。她假装爱我，随后几个月前，她跑到乡下去跟一户姓庞德比（Ponderby）的人家同住，写了封信给我解除婚约。理由一个字没有，打那以后我再没见过她。她如今跟一个姓迪灵沃特（Dillingwater）的男人订了婚，我巴不得这桩婚事把她噎死。”
-
-“这事我从没听说过。我很遗憾。”
-
-“我可不遗憾。在我看来，这是仁慈的解脱。”
-
-“他是苏塞克斯（Sussex）那一支的迪灵沃特家的人吗？”
-
-“这一家子滋扰的是哪个郡，我不知道。若是知道，我定然绕着走。”
-
-“唉，我很遗憾。难怪你这么消沉。”
-
-“消沉？”弗雷德里克勃然大怒，“我？你总不至于以为我还在为那样一个姑娘自寻烦恼吧？我这辈子从没这么快活过。我简直浑身冒着快活的泡。”
-
-===Original===
-“Oh, is that what it is?” George looked at his watch. “Well, you’d better be pushing along. It’ll take you about ten minutes to get to Marazion Road.”
-
-“How do I find the blasted house?”
-
-“The name’s on the door.”
-
-“What is the name?”
-
-“Wee Holme.”
-
-“My God!” said Frederick Mulliner. “It only needed that!”
-
-===Chinese===
-“哦，原来那是快活的泡啊？”乔治看了看表，“好了，你最好这就动身。到马拉齐恩路（Marazion Road）大概要走十分钟。”
-
-“那栋该死的房子怎么找？”
-
-“门上挂着名字牌呢。”
-
-“什么名字？”
-
-“小霍尔姆（Wee Holme）。”
-
-“我的天哪！”弗雷德里克·穆勒说，“就差这一下了！”
-
-===Original===
-The view which he had had of it from his brother’s window should, no doubt, have prepared Frederick for the hideous loathsomeness of Bingley-on-Sea: but, as he walked along, he found it coming on him as a complete surprise. Until now he had never imagined that a small town could possess so many soul-searing features. He passed little boys, and thought how repulsive little boys were. He met tradesmen’s carts, and his gorge rose at the sight of them. He hated the houses. And, most of all, he objected to the sun. It shone down with a cheeriness which was not only offensive but, it seemed to Frederick Mulliner, deliberately offensive. What he wanted was wailing winds and driving rain: not a beastly expanse of vivid blue. It was not that the perfidy of Jane Oliphant had affected him in any way: it was simply that he disliked blue skies and sunshine. He had a temperamental antipathy for them, just as he had a temperamental fondness for tombs and sleet and hurricanes and earthquakes and famines and pestilences and. …
-
-===Chinese===
-从弟弟窗口先领略过的那一眼风景，按理早该让弗雷德里克对滨海宾利的丑恶可憎有所准备：可是走着走着，他发现这一切扑面而来时依旧全然是个意外。直到此刻，他还从未想到过，一座小镇竟能拥有这么多灼痛灵魂的景致。他走过几个小男孩，心想小男孩们真是面目可憎。他迎面遇上商贩的送货车，一见便一阵反胃。他恨那些房子。而最恨的是太阳。它欢天喜地照下来，那股喜气不仅无礼，而且在弗雷德里克·穆勒看来简直是蓄意无礼。他要的是哀号的狂风、抽打的大雨：而不是一大片该死的鲜蓝。这倒不是简·奥利芬特的背信弃义对他有什么影响：他就是单纯地不喜欢蓝天和阳光。他对它们怀有一种天性里的反感，正如他对坟墓、冻雨、飓风、地震、饥荒和瘟疫怀有一种天性里的偏爱，还有……
-
-===Original===
-He found that he had arrived in Marazion Road.
-
-Marazion Road was made up of two spotless pavements stretching into the middle distance and flanked by two rows of neat little redbrick villas. It smote Frederick like a blow. He felt as he looked at those houses, with their little brass knockers and little white curtains, that they were occupied by people who knew nothing of Frederick Mulliner and were content to know nothing; people who were simply not caring a whoop that only a few short months before the girl to whom he had been engaged had sent back his letters and gone and madly got herself betrothed to a man named Dillingwater.
-
-He found Wee Holme, and hit it a nasty slap with its knocker. Footsteps sounded in the passage, and the door opened.
-
-===Chinese===
-他发觉自己已经到了马拉齐恩路。
-
-马拉齐恩路由两条一尘不染的人行道构成，一路伸展到视野尽头，两侧夹着两排齐齐整整的小红砖别墅。它像一记闷棍敲在弗雷德里克身上。他望着那些房子——那小小的黄铜门环、小小的白窗帘——只觉得住在里面的人压根不知道世上有弗雷德里克·穆勒这个人，而且安于不知道；这些人压根不在乎，就在短短几个月前，他订过婚的姑娘退回了他的信，转身疯疯癫癫地跟一个姓迪灵沃特的男人订了婚。
-
-他找到了小霍尔姆，抡起门环恶狠狠给了它一家伙。门厅里响起脚步声，门开了。
-
-===Original===
-“Why, Master Frederick!” said Nurse Wilks. “I should hardly have known you.”
-
-Frederick, in spite of the natural gloom caused by the blue sky and the warm sunshine, found his mood lightening somewhat. Something that might almost have been a spasm of tenderness passed through him. He was not a bad-hearted young man—he ranked in that respect, he supposed, somewhere midway between his brother George, who had a heart of gold, and people like the future Mrs. Dillingwater, who had no heart at all—and there was a fragility about Nurse Wilks that first astonished and then touched him.
-
-The images which we form in childhood are slow to fade: and Frederick had been under the impression that Nurse Wilks was fully six feet tall, with the shoulders of a weightlifter and eyes that glittered cruelly beneath beetling brows. What he saw now was a little old woman with a wrinkled face, who looked as if a puff of wind would blow her away.
-
-He was oddly stirred. He felt large and protective. He saw his brother’s point now. Most certainly this frail old thing must be humoured. Only a brute would refuse to humour her—yes, felt Frederick Mulliner, even if it meant boiled eggs at five o’clock in the afternoon.
-
-“Well, you are getting a big boy!” said Nurse Wilks, beaming.
-
-===Chinese===
-“哎呀，弗雷德里克少爷！”威尔克斯保姆说，“我差点认不出你来了。”
-
-虽说蓝天暖阳天然地叫他心情阴郁，弗雷德里克却发觉自己的情绪略有好转。一样几乎可以算作柔情痉挛的东西从他心头掠过。他不是个心肠坏的年轻人——论心肠，他自忖排在弟弟乔治与未来的迪灵沃特太太那类人之间的某处：前者有一颗金子般的心，后者压根没有心——而威尔克斯保姆周身那股弱不禁风的劲头，先是令他惊讶，继而令他心软。
-
-我们童年时代形成的印象总是迟迟不肯消退：弗雷德里克一直以为威尔克斯保姆足有六英尺高，长着举重运动员的肩膀，一双眼睛在突出的眉骨底下凶光毕露。而此刻他看到的是一位满脸皱纹的小个子老妇人，看上去一阵风就能把她刮跑。
-
-他心中异样地一颤。他觉得自己高大而负有守护之责。他现在明白弟弟的用意了。这样一位衰弱的老妇人当然必须顺着。只有畜生才会拒绝顺着她——是的，弗雷德里克·穆勒觉得，哪怕这意味着下午五点钟吃煮鸡蛋。
-
-“哎呀，你都快长成大小伙子啦！”威尔克斯保姆眉开眼笑地说。
-
-===Original===
-“Do you think so?” said Frederick, with equal amiability.
-
-“Quite the little man! And all dressed up. Go into the parlour, dear, and sit down. I’m getting the tea.”
-
-“Thanks.”
-
-**Wipe your boots!**
-
-The voice, thundering from a quarter whence hitherto only soft cooings had proceeded, affected Frederick Mulliner a little like the touching off of a mine beneath his feet. Spinning round he perceived a different person altogether from the mild and kindly hostess of a moment back. It was plain that there yet lingered in Nurse Wilks not a little of the ancient fire. Her mouth was tightly compressed and her eyes gleamed dangerously.
-
-===Chinese===
-“您真这么觉得？”弗雷德里克同样和颜悦色地说。
-
-“真是个小大人！还穿戴得这么齐整。进客厅去吧，宝贝儿，坐下。我这就去沏茶。”
-
-“谢谢。”
-
-**把靴子擦了！**
-
-这一嗓子雷霆般地从方才只闻柔声细语的方位炸响，震得弗雷德里克·穆勒脚下像是触了雷。他猛地转身，看到的已全然不是片刻前那位温良和善的女主人了。显而易见，威尔克斯保姆身上至今仍残留着不少昔日的威火。她的嘴抿得紧紧的，眼睛里闪着危险的光。
-
-===Original===
-“Theideaofyourbringingyournastydirtybootsintomynicecleanhousewithoutwipingthem!” said Nurse Wilks.
-
-“Sorry!” said Frederick humbly.
-
-He burnished the criticized shoes on the mat, and tottered to the parlour. He felt much smaller, much younger, and much feebler than he had felt a minute ago. His morale had been shattered into fragments.
-
-And it was not pieced together by the sight, as he entered the parlour, of Miss Jane Oliphant sitting in an armchair by the window.
-
-===Chinese===
-“你把你那双脏兮兮的臭靴子踩进我干干净净的家里居然连擦都不擦！”威尔克斯保姆说。
-
-“对不起！”弗雷德里克谦卑地说。
-
-他在蹭鞋垫上把那双挨了训斥的鞋擦得锃亮，然后一步三晃地进了客厅。他觉得自己比一分钟前矮小了许多、年幼了许多、窝囊了许多。他的士气已被击得粉碎。
-
-而这一地碎片也并没有因为接下来的一幕重新拼拢——他一进客厅，就看见简·奥利芬特小姐坐在窗边的扶手椅里。
-
-===Original===
-It is hardly to be supposed that the reader will be interested in the appearance of a girl of the stamp of Jane Oliphant—a girl capable of wantonly returning a good man’s letters and going off and getting engaged to a Dillingwater: but one may as well describe her and get it over. She had golden-brown hair; golden-brown eyes; golden-brown eyebrows; a nice nose with one freckle on the tip; a mouth which, when it parted in a smile, disclosed pretty teeth; and a resolute little chin.
-
-At the present moment, the mouth was not parted in a smile. It was closed up tight, and the chin was more than resolute. It looked like the ram of a very small battleship. She gazed at Frederick as if he were the smell of onions, and she did not say a word.
-
-Nor did Frederick say very much. Nothing is more difficult for a young man than to find exactly the right remark with which to open conversation with a girl who has recently returned his letters. (Darned good letters, too. Reading them over after opening the package, he had been amazed at their charm and eloquence.)
-
-Frederick, then, confined his observations to the single word “Guk!” Having uttered this, he sank into a chair and stared at the carpet. The girl stared out of the window: and complete silence reigned in the room till from the interior of a clock which was ticking on the mantelpiece a small wooden bird suddenly emerged, said “Cuckoo,” and withdrew.
-
-The abruptness of this bird’s appearance and the oddly staccato nature of its diction could not but have their effect on a man whose nerves were not what they had been. Frederick Mulliner, rising some eighteen inches from his chair, uttered a hasty exclamation.
-
-===Chinese===
-读者想必不会对简·奥利芬特这一路数的姑娘的容貌感兴趣——一个能肆意退回正人君子的书信、转身就跟什么迪灵沃特订婚的姑娘：不过索性描述一番、赶快交代过去也好。她有金褐色的头发；金褐色的眼睛；金褐色的眉毛；一只俊俏的鼻子，鼻尖上有一颗雀斑；一张嘴，微笑绽开时露出漂亮的牙齿；还有一副倔强的小下巴。
-
-此刻，那张嘴并没有绽开微笑。它抿得死紧，那下巴也不止是倔强了。它看上去像一艘小型战舰的撞角。她盯着弗雷德里克，仿佛他就是一股洋葱味，一句话也不说。
-
-弗雷德里克也说不出多少话来。对一个年轻人来说，最难的莫过于找到一句恰到好处的话，来同一位新近退回过他信件的姑娘开场寒暄。（而且都是呱呱叫的好信。拆开包裹后重读一遍，他对这些信的魅力与雄辩惊异不已。）
-
-于是，弗雷德里克把他的高见压缩成了一个字：“呃！”说完这个字，他便陷进椅子里，盯着地毯。姑娘盯着窗外：屋里鸦雀无声，直到壁炉台上一只滴答作响的挂钟里忽然钻出一只小木鸟，叫了声“布谷”，又缩了回去。
-
-这鸟出场的唐突，加上它措辞古怪的断奏腔，不可能不在一个神经已大不如昔的人身上产生效应。弗雷德里克·穆勒从椅子上弹起约莫十八英寸，发出一声仓皇的惊呼。
-
-===Original===
-“I beg your pardon?” said Jane Oliphant, raising her eyebrows.
-
-“Well, how was I to know it was going to do that?” said Frederick defensively.
-
-Jane Oliphant shrugged her shoulders. The gesture seemed to imply supreme indifference to what the sweepings of the Underworld knew or did not know.
-
-But Frederick, the ice being now in a manner broken, refused to return to the silence.
-
-“What are you doing here?” he said.
-
-“I have come to have tea with Nanna.”
-
-===Chinese===
-“你说什么？”简·奥利芬特扬起眉毛说。
-
-“唉，我怎么知道它要来这一手？”弗雷德里克辩解道。
-
-简·奥利芬特耸了耸肩。这姿态似乎意味着，对阴曹地府扫出来的渣滓知道些什么、不知道些什么，她报以极致的漠不关心。
-
-不过坚冰既已以某种方式打破，弗雷德里克便拒绝重返沉默。
-
-“你在这儿干什么？”他说。
-
-“我来陪奶妈喝茶。”
-
-===Original===
-“I didn’t know you were going to be here.”
-
-“Oh?”
-
-“If I’d known that you were going to be here. …”
-
-“You’ve got a large smut on your nose.”
-
-Frederick gritted his teeth and reached for his handkerchief.
-
-“Perhaps I’d better go,” he said.
-
-“You will do nothing of the kind,” said Miss Oliphant sharply. “She is looking forward to seeing you. Though why. …”
-
-“Why?” prompted Frederick coldly.
-
-“Oh, nothing.”
-
-In the unpleasant silence which followed, broken only by the deep breathing of a man who was trying to choose the rudest out of the three retorts which had presented themselves to him, Nurse Wilks entered.
-
-===Chinese===
-“我可不知道你也要来。”
-
-“哦？”
-
-“我要是早知道你会在这儿……”
-
-“你鼻子上有一大块黑灰。”
-
-弗雷德里克咬了咬牙，伸手去掏手帕。
-
-“我看我还是走吧。”他说。
-
-“你可不许来这一套，”奥利芬特小姐尖声说，“她正盼着见你呢。虽说是为什么盼……”
-
-“为什么？”弗雷德里克冷冷地追问。
-
-“哦，没什么。”
-
-随后的沉默令人不快，只被一个男人的深呼吸打破——他正试图从自己冒出来的三句反驳里挑出最刻毒的一句——威尔克斯保姆走了进来。
-
-===Original===
-“It’s just a suggestion,” said Miss Oliphant aloofly, “but don’t you think you might help Nanna with that heavy tray?”
-
-Frederick, roused from his preoccupation, sprang to his feet, blushing the blush of shame.
-
-“You might have strained yourself, Nanna,” the girl went on, in a voice dripping with indignant sympathy.
-
-“I was going to help her,” mumbled Frederick.
-
-“Yes, after she had put the tray down on the table. Poor Nanna! How very heavy it must have been.”
-
-Not for the first time since their acquaintance had begun, Frederick felt a sort of wistful wonder at his erstwhile fiancée’s uncanny ability to put him in the wrong. His emotions now were rather what they would have been if he had been detected striking his hostess with some blunt instrument.
-
-“He always was a thoughtless boy,” said Nurse Wilks tolerantly. “Do sit down, Master Frederick, and have your tea. I’ve boiled some eggs for you. I know what a boy you always are for eggs.”
-
-===Chinese===
-“不过是个提议罢了，”奥利芬特小姐冷冷地说，“可你不觉得你该帮奶妈端一端那只沉甸甸的托盘吗？”
-
-弗雷德里克从出神中惊醒，一跃而起，涨起了羞惭的红晕。
-
-“您没闪了腰吧，奶妈，”姑娘接着说，声音里滴着义愤填膺的同情。
-
-“我正要去帮她。”弗雷德里克咕哝道。
-
-“是啊，在她把托盘放到桌上之后。可怜的奶妈！它想必沉得很吧。”
-
-自两人相识以来，弗雷德里克不是第一次对他旧日的未婚妻那手把理亏安到他头上的神奇本领感到怅然惊叹了。他此刻的心情，大致相当于被人当场撞见他正用一件钝器殴打女主人。
-
-“他向来是个粗心的孩子。”威尔克斯保姆宽厚地说，“快坐好，弗雷德里克少爷，喝你的茶。我给你煮了些鸡蛋。我知道你这孩子见了鸡蛋就从来没了够。”
-
-===Original===
-Frederick, starting, directed a swift glance at the tray. Yes, his worst fears had been realized. Eggs—and large ones. A stomach which he had fallen rather into the habit of pampering of late years gave a little whimper of apprehension.
-
-“Yes,” proceeded Nurse Wilks, pursuing the subject, “you never could have enough eggs. Nor cake. Dear me, how sick you made yourself with cake that day at Miss Jane’s birthday party.”
-
-“Please!” said Miss Oliphant, with a slight shiver.
-
-She looked coldly at her fermenting fellow-guest, as he sat plumbing the deepest abysses of self-loathing.
-
-===Chinese===
-弗雷德里克一个激灵，朝托盘飞快瞥了一眼。果然，他最深的恐惧应验了。鸡蛋——而且是个大的。近年来颇被他娇养惯了的那只胃，发出了一声忧惧的呜咽。
-
-“是啊，”威尔克斯保姆接着这个话题往下说，“你从前吃鸡蛋从来吃不腻。蛋糕也是。哎呀，简小姐生日会那天，你吃蛋糕把自己吃得多难受哟。”
-
-“别说了！”奥利芬特小姐说着，微微打了个寒战。
-
-她冷冷地望着她那位正在发酵的同席客人——他正坐在那里向自厌自弃的最深处潜探。
-
-===Original===
-“No eggs for me, thank you,” he said.
-
-“Master Frederick, you will eat your nice boiled eggs,” said Nurse Wilks. Her voice was still amiable, but there was a hint of dynamite behind it.
-
-“I don’t want any eggs.”
-
-“Master Frederick!” The dynamite exploded. Once again that amazing transformation had taken place, and a frail little old woman had become an intimidating force with which only a Napoleon could have reckoned. “I will not have this sulking.”
-
-Frederick gulped.
-
-“I’m sorry,” he said, meekly. “I should enjoy an egg.”
-
-“Two eggs,” corrected Nurse Wilks.
-
-“Two eggs,” said Frederick.
-
-===Chinese===
-“我不吃鸡蛋，谢谢您。”他说。
-
-“弗雷德里克少爷，你会把你好吃的煮鸡蛋吃掉的。”威尔克斯保姆说。她的声音依然和气，只是话音后头藏着炸药味儿。
-
-“我不想吃鸡蛋。”
-
-“弗雷德里克少爷！”炸药爆炸了。那场惊人的变身再度上演，一位弱不禁风的小个子老妇人变成了一股威慑力量，唯有拿破仑之流才抗衡得了。“我容不得你这样赌气。”
-
-弗雷德里克咽了口唾沫。
-
-“对不起，”他温顺地说，“我很乐意吃一个鸡蛋。”
-
-“两个鸡蛋。”威尔克斯保姆纠正道。
-
-“两个鸡蛋。”弗雷德里克说。
-
-===Original===
-Miss Oliphant twisted the knife in the wound.
-
-“There seems to be plenty of cake, too. How nice for you! Still, I should be careful, if I were you. It looks rather rich. I never could understand,” she went on, addressing Nurse Wilks in a voice which Frederick, who was now about seven years old, considered insufferably grown-up and affected, “why people should find any enjoyment in stuffing and gorging and making pigs of themselves.”
-
-“Boys will be boys,” argued Nurse Wilks.
-
-“I suppose so,” sighed Miss Oliphant. “Still, it’s all rather unpleasant.”
-
-A slight but well-defined glitter appeared in Nurse Wilks’s eyes. She detected a tendency to hoighty-toightiness in her young guest’s manner, and hoighty-toightiness was a thing to be checked.
-
-“Girls,” she said, “are by no means perfect.”
-
-“Ah!” breathed Frederick, in rapturous adhesion to the sentiment.
-
-===Chinese===
-奥利芬特小姐朝伤口里又拧了拧刀子。
-
-“蛋糕好像也很充裕。你多有口福啊！不过，我要是你就会当心着点儿。那糕瞧着相当腻人。我向来无法理解，”她接着对威尔克斯保姆说，用的是一种弗雷德里克——他此刻约莫七岁——认为世故做作得令人无法忍受的声音，“怎么会有人从暴饮暴食、把自己塞成猪猡里寻得出乐趣来。”
-
-“男孩子终归是男孩子嘛。”威尔克斯保姆据理力争。
-
-“大概吧。”奥利芬特小姐叹道，“不过，这一切总归相当不雅。”
-
-威尔克斯保姆的眼睛里浮起一线微弱却轮廓分明的凶光。她察觉出这位年轻客人举止中有股自命不凡的苗头，而自命不凡这种东西，是要被及时扼制的。
-
-“女孩子嘛，”她说，“也绝非十全十美。”
-
-“啊！”弗雷德里克屏息说道，狂喜地拥护这一见解。
-
-===Original===
-“Girls have their little faults. Girls are sometimes inclined to be vain. I know a little girl not a hundred miles from this room who was so proud of her new panties that she ran out in the street in them.”
-
-“Nanna!” cried Miss Oliphant pinkly.
-
-“Disgusting!” said Frederick.
-
-He uttered a short laugh: and so full was this laugh, though short, of scorn, disdain, and a certain hideous masculine superiority, that Jane Oliphant’s proud spirit writhed beneath the infliction. She turned on him with blazing eyes.
-
-“What did you say?”
-
-“I said ‘Disgusting!’”
-
-“Indeed?”
-
-===Chinese===
-“女孩子有小毛病。女孩子有时爱虚荣。我就认识一个小姑娘，离这间屋子不出一百英里，她得意自己那条新裤衩，得意得穿着它就跑到大街上去了。”
-
-“奶妈！”奥利芬特小姐红着脸叫道。
-
-“恶心！”弗雷德里克说。
-
-他发出一声短笑：这一声笑虽短，却盛满了轻蔑、鄙夷和一种可憎的男人式优越感，简·奥利芬特高傲的灵魂在这番刑罚下备受煎熬。她怒目灼灼，猛地转向他。
-
-“你说什么？”
-
-“我说‘恶心！’”
-
-“是吗？”
-
-===Original===
-“I cannot,” said Frederick judicially, “imagine a more deplorable exhibition, and I hope you were sent to bed without any supper.”
-
-“If you ever had to go without your supper,” said Miss Oliphant, who believed in attack as the best form of defence, “it would kill you.”
-
-“Is that so?” said Frederick.
-
-“You’re a beast, and I hate you,” said Miss Oliphant.
-
-“Is that so?”
-
-“Yes, that is so.”
-
-“Now, now, now,” said Nurse Wilks. “Come, come, come!”
-
-===Chinese===
-“我无法，”弗雷德里克以法官裁断的口吻说，“想象出比这更不堪的表现了，而且我希望人家罚你不许吃晚饭就上床。”
-
-“你要是哪天被罚不许吃晚饭，”奥利芬特小姐说——她信奉进攻乃最佳防御——“准会要了你的命。”
-
-“是吗？”弗雷德里克说。
-
-“你是个畜生，我恨你。”奥利芬特小姐说。
-
-“是吗？”
-
-“对，就是如此。”
-
-“好了，好了，好了。”威尔克斯保姆说。“行了，行了，行了！”
-
-===Original===
-She eyed the two with that comfortable look of power and capability which comes naturally to women who have spent half a century in dealing with the young and fractious.
-
-“We will have no quarrelling,” she said. “Make it up at once. Master Frederick, give Miss Jane a nice kiss.”
-
-The room rocked before Frederick’s bulging eyes.
-
-“A what?” he gasped.
-
-“Give her a nice big kiss and tell her you’re sorry you quarrelled with her.”
-
-“She quarrelled with me.”
-
-“Never mind. A little gentleman must always take the blame.”
-
-Frederick, working desperately, dragged to the surface a sketchy smile.
-
-===Chinese===
-她打量着这一对，带着那种气定神闲、大权在握又干练可靠的神情——与年幼任性的孩子们打了半个世纪交道的女人，自然会有这样的神情。
-
-“我们不许吵架。”她说，“立刻和好。弗雷德里克少爷，好好亲简小姐一口。”
-
-弗雷德里克眼睛瞪得溜圆，只觉屋子在眼前摇晃。
-
-“亲……什么？”他倒抽一口气。
-
-“给她好好亲上一大口，再告诉她，你后悔跟她吵架了。”
-
-“是她跟我吵架。”
-
-“不要紧。小绅士必须永远担下过错。”
-
-弗雷德里克拼死使劲，才从心底捞起一个潦草的微笑。
-
-===Original===
-“I apologize,” he said.
-
-“Don’t mention it,” said Miss Oliphant.
-
-“Kiss her,” said Nurse Wilks.
-
-“I won’t!” said Frederick.
-
-“What!”
-
-“I won’t.”
-
-“Master Frederick,” said Nurse Wilks, rising and pointing a menacing finger, “you march straight into that cupboard in the passage and stay there till you are good.”
-
-Frederick hesitated. He came of a proud family. A Mulliner had once received the thanks of his Sovereign for services rendered on the field of Crécy. But the recollection of what his brother George had said decided him. *Infra dig.* as it might be to allow himself to be shoved away in cupboards, it was better than being responsible for a woman’s heart-failure. With bowed head he passed through the door, and a key clicked behind him.
-
-===Chinese===
-“我道歉。”他说。
-
-“没关系。”奥利芬特小姐说。
-
-“亲她。”威尔克斯保姆说。
-
-“我不亲！”弗雷德里克说。
-
-“什么！”
-
-“我不亲。”
-
-“弗雷德里克少爷，”威尔克斯保姆站起身来，伸出一根威吓的手指，“你直接给我进过道里那口碗柜，待到变乖为止。”
-
-弗雷德里克犹豫了。他出身于一个高傲的家族。穆勒家曾有一位先人，因在克雷西（Crécy）战场上效劳有功而蒙君主致谢。但弟弟乔治说过的话在他耳边响起，替他拿定了主意。任凭自己让人塞进碗柜，固然未免有失身份，可总好过对一位女士的心脏病发作负责。他垂着头走出了门，身后钥匙咔哒一响。
-
-===Original===
-All alone in a dark world that smelt of mice, Frederick Mulliner gave himself up to gloomy reflection. He had just put in about two minutes’ intense thought of a kind which would have made the meditations of Schopenhauer on one of his bad mornings seem like the daydreams of Pollyanna, when a voice spoke through the crack in the door.
-
-“Freddie. I mean Mr. Mulliner.”
-
-“Well?”
-
-“She’s gone into the kitchen to get the jam,” proceeded the voice rapidly. “Shall I let you out?”
-
-“Pray do not trouble,” said Frederick coldly. “I am perfectly comfortable.”
-
-Silence followed. Frederick returned to his reverie. About now, he thought, but for his brother George’s treachery in luring him down to this plague-spot by a misleading telegram, he would have been on the twelfth green at Squashy Hollow, trying out that new putter. Instead of which. …
-
-The door opened abruptly, and as abruptly closed again. And Frederick Mulliner, who had been looking forward to an unbroken solitude, discovered with a good deal of astonishment that he had started taking in lodgers.
-
-===Chinese===
-弗雷德里克·穆勒独自置身于一个散发着耗子味儿的黑暗世界，索性沉入阴郁的沉思。他刚进行了大约两分钟高强度沉思——那类沉思，足以让叔本华在心情最糟的早晨所做的冥想显得像波丽安娜的白日梦——门缝里忽然传来了一个声音。
-
-“弗雷迪（Freddie）。我是说，穆勒先生。”
-
-“什么事？”
-
-“她进厨房拿果酱去了，”那声音急促地继续说，“要我放你出来吗？”
-
-“请不必费心，”弗雷德里克冷冷地说，“我在这儿舒服得很。”
-
-接下来是一片沉默。弗雷德里克回到了他的冥想之中。他想，若不是弟弟乔治背信弃义，用一封瞒天过海的电报把他诱到这个疫疠之地，此刻他本该在软泥谷（Squashy Hollow）高尔夫球场的第十二洞果岭上，试他那只新推杆。然而现实却是……
-
-门猛地开了，又猛地关上了。弗雷德里克·穆勒本指望能独处到底，这时相当吃惊地发现，自己居然开始收房客了。
-
-===Original===
-“What are you doing here?” he demanded, with a touch of proprietorial disapproval.
-
-The girl did not answer. But presently muffled sounds came to him through the darkness. In spite of himself, a certain tenderness crept upon Frederick.
-
-“I say,” he said awkwardly. “There’s nothing to cry about.”
-
-“I’m not crying. I’m laughing.”
-
-“Oh?” The tenderness waned. “You think it’s amusing, do you, being shut up in this damned cupboard. …”
-
-“There is no need to use bad language.”
-
-“I entirely disagree with you. There is every need to use bad language. It’s ghastly enough being at Bingley-on-Sea at all, but when it comes to being shut up in Bingley cupboards. …”
-
-“… with a girl you hate?”
-
-===Chinese===
-“你在这儿干什么？”他质问道，带着几分房东式的不满。
-
-姑娘没有作声。但不一会儿，一阵压低的声响穿过黑暗传了过来。弗雷德里克不由自主地生出几分柔情。
-
-“我说，”他局促地说，“没什么好哭的。”
-
-“我没哭。我在笑。”
-
-“哦？”柔情退了下去，“你觉得有趣，是吗，被关在这口该死的碗柜里……”
-
-“没有必要说脏话。”
-
-“我完全不能同意你的看法。这里非常需要说脏话。光是待在滨海宾利就已经够惨了，更不用说还被关在滨海宾利的碗柜里……”
-
-“……还跟一个你恨的姑娘一起？”
-
-===Original===
-“We will not go into that aspect of the matter,” said Frederick with dignity. “The important point is that here I am in a cupboard at Bingley-on-Sea when, if there were any justice or right-thinking in the world, I should be out at Squashy Hollow. …”
-
-“Oh? Do you still play golf?”
-
-“Certainly I still play golf. Why not?”
-
-“I don’t know why not. I’m glad you are still able to amuse yourself.”
-
-“How do you mean, still? Do you think that just because. …”
-
-“I don’t think anything.”
-
-“I suppose you imagined I would be creeping about the place, a brokenhearted wreck?”
-
-“Oh no. I knew you would find it easy to console yourself.”
-
-===Chinese===
-“此事的这一层面，我们姑且不论，”弗雷德里克端着尊严说，“要害在于，我如今身在滨海宾利的一口碗柜里，而倘若这世上还有半点公道和正经思维，我本该人在软泥谷……”
-
-“哦？你还打高尔夫球？”
-
-“我当然还打高尔夫球。为什么不？”
-
-“我不知道为什么不。我很高兴你还有本事自娱自乐。”
-
-“你说‘还’是什么意思？你以为就因为……”
-
-“我什么也没以为。”
-
-“我猜你八成以为，我会变成一具心碎的残骸，在那地方失魂落魄地到处爬吧？”
-
-“哦，不。我早知道你安慰起自己来毫不费事。”
-
-===Original===
-“What do you mean by that?”
-
-“Never mind.”
-
-“Are you insinuating that I am the sort of man who turns lightly from one woman to another—a mere butterfly who flits from flower to flower, sipping…?”
-
-“Yes, if you want to know, I think you are a born sipper.”
-
-Frederick started. The charge was monstrous.
-
-“I have never sipped. And, what’s more, I have never flitted.”
-
-“That’s funny.”
-
-“What’s funny?”
-
-“What you said.”
-
-===Chinese===
-“你这话什么意思？”
-
-“没什么。”
-
-“你是在影射我属于那种从这个女人轻飘飘转向那个女人的男人——一只纯纯粹粹的蝴蝶，在花丛间飞来飞去，东嘬一口西嘬一口……？”
-
-“对，既然你想知道，我就直说了：我觉得你天生就是到处嘬一口的料。”
-
-弗雷德里克霍然一惊。这项罪名荒谬绝伦。
-
-“我从来不曾嘬过。而且，说得再进一步，我从来不曾飞来飞去。”
-
-“那可真有意思。”
-
-“什么有意思？”
-
-“你说的话呗。”
-
-===Original===
-“You appear to have a very keen sense of humour,” said Frederick weightily. “It amuses you to be shut up in cupboards. It amuses you to hear me say. …”
-
-“Well, it’s nice to be able to get some amusement out of life, isn’t it? Do you want to know why she shut me up in here?”
-
-“I haven’t the slightest curiosity. Why?”
-
-“I forgot where I was and lighted a cigarette. Oh, my goodness!”
-
-“Now what?”
-
-“I thought I heard a mouse. Do you think there are mice in this cupboard?”
-
-“Certainly,” said Frederick. “Dozens of them.”
-
-===Chinese===
-“你的幽默感看来相当敏锐，”弗雷德里克郑重其事地说，“被关进碗柜，你觉得好玩。听我说……你也觉得好玩。”
-
-“是啊，能从生活里找点乐子总是好事，不是吗？你想不想知道她为什么把我关进来？”
-
-“我没有半点好奇心。为什么？”
-
-“我一时忘了自己身在何处，点了支烟。哎呀，我的天！”
-
-“这回又怎么了？”
-
-“我好像听见有耗子。你觉得这碗柜里有耗子吗？”
-
-“当然有，”弗雷德里克说，“成打成打的。”
-
-===Original===
-He would have gone on to specify the kind of mice—large, fat, slithery, active mice: but at this juncture something hard and sharp took him agonizingly on the ankle.
-
-“Ouch!” cried Frederick.
-
-“Oh, I’m sorry. Was that you?”
-
-“It was.”
-
-“I was kicking about to discourage the mice.”
-
-“I see.”
-
-“Did it hurt much?”
-
-“Only a trifle more than blazes, thank you for inquiring.”
-
-“I’m sorry.”
-
-“So am I.”
-
-===Chinese===
-他本可以继续细说耗子的品种——又大又肥、滑腻溜光、上蹿下跳的耗子：但就在这个节骨眼上，一样又硬又尖的东西狠狠磕在了他的脚踝上。
-
-“哎哟！”弗雷德里克叫道。
-
-“哦，对不起。刚那是你的脚吗？”
-
-“正是。”
-
-“我乱踢了几脚，想吓退耗子。”
-
-“明白了。”
-
-“疼得厉害吗？”
-
-“也就是比疼得要命再疼那么一丁点儿，多谢垂询。”
-
-“对不起。”
-
-“我也很遗憾。”
-
-===Original===
-“Anyway, it would have given a mouse a nasty jar, if it had been one, wouldn’t it?”
-
-“The shock, I should imagine, of a lifetime.”
-
-“Well, I’m sorry.”
-
-“Don’t mention it. Why should I worry about a broken ankle, when. …”
-
-“When what?”
-
-“I forgot what I was going to say.”
-
-“When your heart is broken?”
-
-“My heart is not broken.” It was a point which Frederick wished to make luminously clear. “I am gay… happy.… Who the devil is this man Dillingwater?” he concluded abruptly.
-
-===Chinese===
-“不管怎么说，要真是耗子，这一下也够它吓一大跳的了，对吧？”
-
-“我估摸着，是它一辈子最大的一场惊吓。”
-
-“好了，对不起。”
-
-“没关系。何必为一只断掉的脚踝操心呢，既然……”
-
-“既然什么？”
-
-“我忘了我要说什么了。”
-
-“既然碎的是你的心？”
-
-“我的心没有碎。”这一点，弗雷德里克希望说得清清楚楚、掷地有声。“我很快活……很幸福……这个叫迪灵沃特的家伙究竟是何方神圣？”他陡然收住话头。
-
-===Original===
-There was a momentary pause.
-
-“Oh, just a man.”
-
-“Where did you meet him?”
-
-“At the Ponderbys’.”
-
-“Where did you get engaged to him?”
-
-“At the Ponderbys’.”
-
-“Did you pay another visit to the Ponderbys’, then?”
-
-“No.”
-
-Frederick choked.
-
-“When you went to stay with the Ponderbys, you were engaged to me. Do you mean to say you broke off your engagement to me, met this Dillingwater, and got engaged to him all in the course of a single visit lasting barely two weeks?”
-
-“Yes.”
-
-===Chinese===
-片刻的停顿。
-
-“哦，不过是个男人罢了。”
-
-“你在哪儿认识他的？”
-
-“在庞德比家。”
-
-“你在哪儿跟他订的婚？”
-
-“在庞德比家。”
-
-“那么，你又去庞德比家住了一趟？”
-
-“没有。”
-
-弗雷德里克气结。
-
-“你去庞德比家小住的时候，还同我订着婚。你是想说，你解除了同我的婚约，认识了这个迪灵沃特，又同他订了婚，统统发生在一趟前后不满两星期的做客期间？”
-
-“是的。”
-
-===Original===
-Frederick said nothing. It struck him later that he should have said “Oh, Woman, Woman!” but at the moment it did not occur to him.
-
-“I don’t see what right you have to criticize me,” said Jane.
-
-“Who criticized you?”
-
-“You did.”
-
-“When?”
-
-“Just then.”
-
-“I call Heaven to witness,” cried Frederick Mulliner, “that not by so much as a single word have I hinted at my opinion that your conduct is the vilest and most revolting that has ever been drawn to my attention. I never so much as suggested that your revelation had shocked me to the depths of my soul.”
-
-“Yes, you did. You sniffed.”
-
-===Chinese===
-弗雷德里克一言不发。事后他才想到，自己当时本该说一句“哦，女人啊，女人！”可是那一刻他没想起来。
-
-“我不明白你有什么权利批评我。”简说。
-
-“谁批评你了？”
-
-“你。”
-
-“什么时候？”
-
-“刚才。”
-
-“我请上天作证，”弗雷德里克·穆勒高声道，“我从始至终不曾用一个字暗示过如下意见：你的行径是我平生所注意到的行为里最卑劣、最令人作呕的一种。我也从不曾有过半点表示，说你的这番自曝让我震惊至灵魂深处。”
-
-“你有。你哼鼻子了。”
-
-===Original===
-“If Bingley-on-Sea is not open for being sniffed in at this season,” said Frederick coldly, “I should have been informed earlier.”
-
-“I had a perfect right to get engaged to anyone I liked and as quick as I liked, after the abominable way you behaved.”
-
-“Abominable way I behaved? What do you mean?”
-
-“You know.”
-
-“Pardon me, I do not know. If you are alluding to my refusal to wear the tie you bought for me on my last birthday, I can but repeat my statement, made to you at the time, that, apart from being the sort of tie no upright man would be seen dead in a ditch with, its colours were those of a Cycling, Angling, and Dart-Throwing club of which I am not a member.”
-
-“I am not alluding to that. I mean the day I was going to the Ponderbys’ and you promised to see me off at Paddington, and then you phoned and said you couldn’t as you were detained by important business, and I thought, well, I think I’ll go by the later train after all because that will give me time to lunch quietly at the Berkeley, and I went and lunched quietly at the Berkeley, and when I was there who should I see but you at a table at the other end of the room gorging yourself in the company of a beastly creature in a pink frock and henna’d hair. That’s what I mean.”
-
-Frederick clutched at his forehead.
-
-“Repeat that,” he exclaimed.
-
-Jane did so.
-
-“Ye gods!” said Frederick.
-
-===Chinese===
-“倘若滨海宾利这个地方本季节尚未开放‘供人哼鼻子’这项业务，”弗雷德里克冷冷地说，“别人早该预先通知我一声。”
-
-“在你做出那副下作行径之后，我有十足的权利，想跟谁订婚就跟谁订婚，想多快就多快。”
-
-“下作行径？你什么意思？”
-
-“你知道的。”
-
-“恕我直言，我并不知道。如果你指的是我拒绝戴你上次生日送我的那条领带，那我只能重复我当时对你发表的声明：且不说那是任何一个正直的男人连死在阴沟里都不愿让人看见自己打着的那种领带，单论配色，它也是一家自行车、垂钓兼掷镖俱乐部的会色，而我并非该会会员。”
-
-“我不是指那个。我指的是我要动身去庞德比家那天，你答应到帕丁顿（Paddington）车站送我，结果你打电话来说来不了，说是有要事缠身，于是我寻思，好吧，我想我干脆搭晚一班车，这样正好来得及从从容容地在伯克利（the Berkeley）吃顿午饭，于是我就去伯克利从从容容地吃了顿午饭，正吃着，我一抬眼看见了谁？你，在店堂另一头的桌子边，正跟一个穿粉裙、头发染成红褐色的讨厌女人大吃大嚼。我指的就是这个。”
-
-弗雷德里克一把捂住了额头。
-
-“把这话再说一遍。”他叫道。
-
-简便照说了一遍。
-
-“诸神哪！”弗雷德里克说。
-
-===Original===
-“It was like a blow over the head. Something seemed to snap inside me, and…”
-
-“I can explain all,” said Frederick.
-
-Jane’s voice in the darkness was cold.
-
-“Explain?” she said.
-
-“Explain,” said Frederick.
-
-“All?”
-
-“All.”
-
-Jane coughed.
-
-===Chinese===
-“那就像当头挨了一棒。我心里有什么东西啪地一声断了，于是……”
-
-“我可以解释这一切。”弗雷德里克说。
-
-黑暗中，简的声音冷冰冰的。
-
-“解释？”她说。
-
-“解释。”弗雷德里克说。
-
-“全部？”
-
-“全部。”
-
-简咳了一声。
-
-===Original===
-“Before beginning,” she said, “do not forget that I know every one of your female relatives by sight.”
-
-“I don’t want to talk about my female relatives.”
-
-“I thought you were going to say that she was one of them—an aunt or something.”
-
-“Nothing of the kind. She was a revue star. You probably saw her in a piece called *Toot-Toot*.”
-
-“And that is your idea of an explanation!”
-
-Frederick raised his hand for silence. Realizing that she could not see it, he lowered it again.
-
-===Chinese===
-“开始之前，”她说，“别忘了，你们家的女眷，我一位一位都认得脸。”
-
-“我不想谈论我的女眷。”
-
-“我还以为你要说，她就是她们中的一位——哪位姨妈之类。”
-
-“绝非此列。她是一位歌舞剧明星。你多半看过她演的一出叫《嘟嘟》（Toot-Toot）的戏。”
-
-“这就算你的解释！”
-
-弗雷德里克举手示意肃静。随即意识到她根本看不见，又把手放了下去。
-
-===Original===
-“Jane,” he said in a low, throbbing voice, “can you cast your mind back to a morning in the spring when we walked, you and I, in Kensington Gardens? The sun shone brightly, the sky was a limpid blue flecked with fleecy clouds, and from the west there blew a gentle breeze. …”
-
-“If you think you can melt me with that sort of. …”
-
-“Nothing of the kind. What I was leading up to was this. As we walked, you and I, there came snuffling up to us a small Pekinese dog. It left me, I admit, quite cold, but you went into ecstasies: and from that moment I had but one mission in life, to discover who that Peke belonged to and buy it for you. And after the most exhaustive inquiries, I tracked the animal down. It was the property of the lady in whose company you saw me lunching—lightly, not gorging—at the Berkeley that day. I managed to get an introduction to her, and immediately began to make offers to her for the dog. Money was no object to me. All I wished was to put the little beast in your arms and see your face light up. It was to be a surprise. That morning the woman phoned, and said that she had practically decided to close with my latest bid, and would I take her to lunch and discuss the matter? It was agony to have to ring you up and tell you that I could not see you off at Paddington, but it had to be done. It was anguish having to sit for two hours listening to that highly-coloured female telling me how the comedian had ruined her big number in her last show by standing upstage and pretending to drink ink, but that had to be done too. I bit the bullet and saw it through and I got the dog that afternoon. And next morning I received your letter breaking off the engagement.”
-
-===Chinese===
-“简，”他用低沉而颤动的声音说，“你可还记得春天的一个早晨，你和我，我们在肯辛顿花园（Kensington Gardens）里散步？阳光明媚，天空是澄净的蓝，点缀着絮絮白云，西边吹来一阵和风……”
-
-“你若以为凭这种手段就能把我融化……”
-
-“绝无此意。我铺垫的是这件事。我们散步的时候，你和我，有一只小狮子狗呼哧呼哧地朝我们跑来。我承认，它于我全然无感，你却欢喜得如痴如狂：从那一刻起，我此生只剩一桩使命，就是查明那只狮子狗的主人是谁，再把它买来送你。经过最彻底的查访，我终于追到了那只畜生的下落。它的主人，正是那天你瞧见陪我共进午餐——是斯文小酌，不是大吃大嚼——的那位女士。我设法经人引见了她，随即开始向她出价买狗。钱在我眼里不成问题。我唯一的心愿，就是把那只小畜生放进你怀里，看你脸上焕发光彩。这本是要给你一个惊喜。那天早上，那位女士来了电话，说她基本上决定接受我最近的一次出价，问我可否请她共进午餐、当面商谈？不得不打电话告诉你，我没法到帕丁顿送你，这对我是酷刑，但非做不可。不得不枯坐两个钟头，听那位浓妆艳抹的女人絮叨那个喜剧演员如何在她的上一出戏里站到舞台后部、假装喝墨水，从而毁掉了她的重头唱段，这对我是苦刑，但也非做不可。我咬紧牙关硬撑到底，当天下午就拿到了狗。而第二天早上，我收到了你解除婚约的信。”
-
-===Original===
-There was a long silence.
-
-“Is this true?” said Jane.
-
-“Quite true.”
-
-“It sounds too—how shall I put it?—too frightfully probable. Look me in the face!”
-
-“What’s the good of looking you in the face when I can’t see an inch in front of me?”
-
-“Well, is it true?”
-
-“Certainly it is true.”
-
-“Can you produce the Peke?”
-
-“I have not got it on my person,” said Frederick stiffly. “But it is at my flat, probably chewing up a valuable rug. I will give it you for a wedding present.”
-
-===Chinese===
-长久的沉默。
-
-“这是真的吗？”简说。
-
-“千真万确。”
-
-“这听上去太——怎么说呢？——太可信得吓人了。看着我的脸！”
-
-“我眼前一寸远都看不见，看着你的脸又有什么用？”
-
-“那么，是真的吗？”
-
-“当然是真的。”
-
-“你能把那只狮子狗拿出来吗？”
-
-“我可没把它揣在身上，”弗雷德里克生硬地说，“不过它在我的公寓里，多半正啃着一张值钱的地毯。我愿意把它送给你做结婚礼物。”
-
-===Original===
-“Oh, Freddie!”
-
-“A wedding present,” repeated Frederick, though the words stuck in his throat like patent American health-cereal.
-
-“But I’m not going to be married.”
-
-“You’re—what did you say?”
-
-“I’m not going to be married.”
-
-“But what of Dillingwater?”
-
-“That’s off.”
-
-“Off?”
-
-“Off,” said Jane firmly. “I only got engaged to him out of pique. I thought I could go through with it, buoying myself up by thinking what a score it would be off you, but one morning I saw him eating a peach and I began to waver. He splashed himself to the eyebrows. And just after that I found that he had a trick of making a sort of funny noise when he drank coffee. I would sit on the other side of the breakfast table, looking at him and saying to myself ‘Now comes the funny noise!’ and when I thought of doing that all the rest of my life I saw that the scheme was impossible. So I broke off the engagement.”
-
-===Chinese===
-“哦，弗雷迪！”
-
-“结婚礼物。”弗雷德里克重复道，尽管这几个字哽在喉咙里，活像美国专利健身麦片。
-
-“可我不打算结婚了。”
-
-“你说——你说什么？”
-
-“我不打算结婚了。”
-
-“那迪灵沃特怎么办？”
-
-“吹了。”
-
-“吹了？”
-
-“吹了。”简斩钉截铁地说，“我跟他订婚，纯粹是出于赌气。我原以为自己撑得下去，靠的是想想这下能多么气你、多么扳回一城，可是有一天早晨，我看见他吃桃子，我就开始动摇了。桃子汁溅了他满脸，一直溅到眉毛上。紧接着我又发现，他喝咖啡的时候有个毛病，会发出一种古怪的声响。我就坐在早餐桌对面看着他，心里对自己说‘怪声要来啦！’——一想到往后一辈子都得这么过，我就明白这计划行不通了。于是我解除了婚约。”
-
-===Original===
-Frederick gasped.
-
-“Jane!”
-
-He groped out, found her, and drew her into his arms.
-
-“Freddie!”
-
-“Jane!”
-
-“Freddie!”
-
-“Jane!”
-
-“Freddie!”
-
-“Jane!”
-
-===Chinese===
-弗雷德里克倒抽一口气。
-
-“简！”
-
-他摸索着伸手出去，找到了她，把她搂进怀里。
-
-“弗雷迪！”
-
-“简！”
-
-“弗雷迪！”
-
-“简！”
-
-“弗雷迪！”
-
-“简！”
-
-===Original===
-On the panel of the door there sounded an authoritative rap. Through it there spoke an authoritative voice, slightly cracked by age but full, nevertheless, of the spirit that will stand no nonsense.
-
-“Master Frederick.”
-
-“Hullo?”
-
-“Are you good now?”
-
-“You bet I’m good.”
-
-“Will you give Miss Jane a nice kiss?”
-
-“I will do,” said Frederick Mulliner, enthusiasm ringing in every syllable, “just that little thing!”
-
-“Then you may come out,” said Nurse Wilks. “I have boiled you two more eggs.”
-
-Frederick paled, but only for an instant. What did anything matter now? His lips were set in a firm line, and his voice, when he spoke, was calm and steady.
-
-“Lead me to them,” he said.
-
-===Chinese===
-门板上响起威严的叩击声。门后传来一个威严的声音，因年迈而微带沙哑，却依然充满那股容不得半点胡闹的气概。
-
-“弗雷德里克少爷。”
-
-“哎？”
-
-“你现在乖了吗？”
-
-“那还用说，乖着呢。”
-
-“你愿意好好亲简小姐一口吗？”
-
-“我一定办，”弗雷德里克·穆勒说，每个音节都铿锵着热情，“就这区区小事！”
-
-“那你可以出来了。”威尔克斯保姆说，“我又给你煮了两个鸡蛋。”
-
-弗雷德里克脸上一白，但只白了一瞬。事到如今，还有什么要紧？他的双唇抿成坚定的一条线，开口时，声音沉着而平稳。
-
-“领我去见它们吧。”他说。
-
-## The Bishop’s Move / 主教的一着棋
-
-===Original===
-Another Sunday was drawing to a close, and Mr. Mulliner had come into the bar-parlour of the Anglers’ Rest wearing on his head, in place of the seedy old wideawake which usually adorned it, a glistening top-hat. From this, combined with the sober black of his costume and the rather devout voice in which he ordered hot Scotch and lemon, I deduced that he had been attending Evensong.
-
-“Good sermon?” I asked.
-
-“Quite good. The new curate preached. He seems a nice young fellow.”
-
-“Speaking of curates,” I said, “I have often wondered what became of your nephew﻿—the one you were telling me about the other day.”
-
-“Augustine?”
-
-“The fellow who took the Buck-U-Uppo.”
-
-“That was Augustine. And I am pleased and not a little touched,” said Mr. Mulliner, beaming, “that you should have remembered the trivial anecdote which I related. In this self-centred world one does not always find such a sympathetic listener to one’s stories. Let me see, where did we leave Augustine?”
-
-“He had just become the bishop’s secretary and gone to live at the Palace.”
-
-“Ah, yes. We will take up his career, then, some six months after the date which you have indicated.”
-
-===Chinese===
-又一个礼拜天已近尾声。穆勒先生走进垂钓者客栈的酒吧间，头上戴着一顶亮闪闪的大礼帽，不是平素装点他那颗头颅的那顶寒酸的旧阔檐毡帽。由此，再配上他一身素净的黑衣裳，以及他叫热苏格兰威士忌加柠檬时那副颇为虔敬的嗓音，我推断他是刚做完晚祷回来。
-
-「讲道讲得如何？」我问。
-
-「挺好。新来的副牧师讲的。看着是个不错的年轻人。」
-
-「说起副牧师，」我说，「我一直好奇你那位侄子后来怎么样了——前几天你还同我讲起过的那位。」
-
-「奥古斯丁？」
-
-「就是服过 Buck-U-Uppo（巴克-尤-阿波）的那位。」
-
-「正是奥古斯丁。而您居然还记得我讲过的那段无足重轻的轶事，」穆勒先生满面生辉地说，「我既高兴，又不止一点点感动。在这个自我为中心的世界上，肯如此富有同情心地听人讲故事的可心人，可不是总碰得上的。让我想想，咱们上次把奥古斯丁讲到哪儿了？」
-
-「他刚当上主教的秘书，搬进主教府（the Palace）去住了。」
-
-「啊，对了。那么，我们就从您指明的那个日子再往后约莫六个月，接续讲他的经历。」
-
----
-
-===Original===
-It was the custom of the good Bishop of Stortford﻿—for, like all the prelates of our Church, he loved his labours﻿—to embark upon the duties of the day (said Mr. Mulliner) in a cheerful and jocund spirit. Usually, as he entered his study to dispatch such business as might have arisen from the correspondence which had reached the Palace by the first post, there was a smile upon his face and possibly upon his lips a snatch of some gay psalm. But on the morning on which this story begins an observer would have noted that he wore a preoccupied, even a sombre, look. Reaching the study door, he hesitated as if reluctant to enter; then, pulling himself together with a visible effort, he turned the handle.
-
-“Good morning, Mulliner, my boy,” he said. His manner was noticeably embarrassed.
-
-Augustine glanced brightly up from the pile of letters which he was opening.
-
-“Cheerio, Bish. How’s the lumbago today?”
-
-“I find the pain sensibly diminished, thank you, Mulliner﻿—in fact, almost nonexistent. This pleasant weather seems to do me good. For lo! the winter is past, the rain is over and gone; the flowers appear on the earth; the time of the singing birds is come, and the voice of the turtle is heard in the land. Song of Solomon 2:11﻿–﻿12.”
-
-===Chinese===
-斯托特福德那位好主教——因为，同我们教会的全体高级教士一样，他热爱自己的劳作——习惯于以欢欣愉悦的心情着手一天的职责（穆勒先生说）。往常，他走进书房，处理头一班邮送到主教府的函件所生出的种种事务时，脸上总挂着笑意，唇边说不定还哼着一段欢快的诗篇。然而在本故事开始的那天早晨，观察者便会注意到，他面带心事重重、甚至阴郁的神色。走到书房门口，他踌躇不前，仿佛不愿进去；随后，明显地鼓了一把劲，才转动门把。
-
-「早上好，穆勒，我的孩子，」他说。他的态度显然局促不安。
-
-奥古斯丁正拆着一摞信，闻言明快地抬起眼来。
-
-「好啊，老主教。今天腰痛如何？」
-
-「我觉得疼痛已明显减轻，谢谢你，穆勒——事实上，几乎不存在了。这晴暖的天气似乎对我大有裨益。看哪，冬天已往，雨水止住过去了；地上百花开放，百鸟鸣叫的时候已经来到，斑鸠的声音在我们境内也听见了。《雅歌》2:11–12。」
-
-===Original===
-“Good work,” said Augustine. “Well, there’s nothing much of interest in these letters so far. The Vicar of St. Beowulf’s in the West wants to know, How about incense?”
-
-“Tell him he mustn’t.”
-
-“Right ho.”
-
-The bishop stroked his chin uneasily. He seemed to be nerving himself for some unpleasant task.
-
-“Mulliner,” he said.
-
-“Hullo?”
-
-“Your mention of the word ‘vicar’ provides a cue, which I must not ignore, for alluding to a matter which you and I had under advisement yesterday﻿—the matter of the vacant living of Steeple Mummery.”
-
-“Yes?” said Augustine eagerly. “Do I click?”
-
-A spasm of pain passed across the bishop’s face. He shook his head sadly.
-
-“Mulliner, my boy,” he said. “You know that I look upon you as a son and that, left to my own initiative, I would bestow this vacant living on you without a moment’s hesitation. But an unforeseen complication has arisen. Unhappy lad, my wife has instructed me to give the post to a cousin of hers. A fellow,” said the bishop bitterly, “who bleats like a sheep and doesn’t know an alb from a reredos.”
-
-===Chinese===
-「好极了，」奥古斯丁说。「嗯，这些信到眼下为止没什么有意思的。西部圣贝奥武甫堂（St. Beowulf’s）的教区牧师想知道：熏香一事，究竟如何看待？」
-
-「告诉他，不许用。」
-
-「好嘞。」
-
-主教不安地抚着下巴。他似乎正在给自己打气，去应付一件不痛快的差事。
-
-「穆勒。」他说。
-
-「嗯？」
-
-「你提到『教区牧师』这个词，正好给了我一个不容忽视的话头，可以提起一件你我昨日曾斟酌过的事——斯蒂普尔马默里（Steeple Mummery）那个空缺圣职的事。」
-
-「哦？」奥古斯丁急切地说。「有我的份儿吗？」
-
-一阵痛苦的痉挛掠过主教的脸。他悲哀地摇了摇头。
-
-「穆勒，我的孩子，」他说。「你知道，我是把你当儿子看待的；倘若由我自作主张，我会毫不犹豫地把这个空缺圣职授予你。可是半路里杀出个始料未及的变故。不幸的孩子啊，内人吩咐我把这个职位给她的一位表亲。此君，」主教辛酸地说，「说起话来像羊叫，连白祭袍和祭坛后屏都分不清。」
-
-===Original===
-Augustine, as was only natural, was conscious of a momentary pang of disappointment. But he was a Mulliner and a sportsman.
-
-“Don’t give it another thought, Bish,” he said cordially. “I quite understand. I don’t say I hadn’t hopes, but no doubt there will be another along in a minute.”
-
-“You know how it is,” said the bishop, looking cautiously round to see that the door was closed. “It is better to dwell in a corner of the housetop than with a brawling woman in a wide house. Proverbs 21:9.”
-
-“A continual dropping in a very rainy day and a contentious woman are alike. Proverbs 27:15,” agreed Augustine.
-
-“Exactly. How well you understand me, Mulliner.”
-
-===Chinese===
-奥古斯丁自不免感到一阵失望的刺痛。但他是穆勒家的人，也是个拿得起放得下的运动家。
-
-「别再往心里去了，老主教，」他由衷地说。「我完全理解。我不是说我没抱过指望，不过毫无疑问，过一会儿准还会再来一个的。」
-
-「你是知道那种滋味的，」主教说着，谨慎地环顾四周，确认房门已经关严。「宁可住在房顶的角上，不在宽阔的房屋与争吵的妇人同住。《箴言》21:9。」
-
-「大雨之日连连滴漏，和争吵的妇人一样。《箴言》27:15。」奥古斯丁深表赞同。
-
-「正是。你真是我的知己，穆勒。」
-
-===Original===
-“Meanwhile,” said Augustine, holding up a letter, “here’s something that calls for attention. It’s from a bird of the name of Trevor Entwhistle.”
-
-“Indeed? An old schoolfellow of mine. He is now Headmaster of Harchester, the foundation at which we both received our early education. What does he say?”
-
-“He wants to know if you will run down for a few days and unveil a statue which they have just put up to Lord Hemel of Hempstead.”
-
-“Another old schoolfellow. We called him Fatty.”
-
-“There’s a postscript over the page. He says he still has a dozen of the ’87 port.”
-
-The bishop pursed his lips.
-
-“These earthly considerations do not weigh with me so much as old Catsmeat﻿—as the Reverend Trevor Entwhistle seems to suppose. However, one must not neglect the call of the dear old school. We will certainly go.”
-
-“We?”
-
-“I shall require your company. I think you will like Harchester, Mulliner. A noble pile, founded by the seventh Henry.”
-
-“I know it well. A young brother of mine is there.”
-
-===Chinese===
-「话说眼前，」奥古斯丁举起一封信说，「这儿有件事需要留意。是个名叫特雷弗·恩特威斯尔（Trevor Entwhistle）的家伙写来的。」
-
-「是吗？我的老同学。他如今是哈彻斯特（Harchester）的校长，我们俩早年受的启蒙教育，都在那座学府。他说什么？」
-
-「他想请您能不能过去小住几日，为他们刚给汉普斯特德的海默尔勋爵（Lord Hemel of Hempstead）竖起的雕像揭幕。」
-
-「又是一位老同学。我们当年管他叫『胖子』（Fatty）。」
-
-「信翻过页去还有一句附言。他说他还存着一打 ’87 年的波尔图酒。」
-
-主教抿了抿嘴唇。
-
-「尘世的这些考量，可不像老猫食（Catsmeat）——正式些说，特雷弗·恩特威斯尔牧师——似乎以为的那样，在我心里有偌大的分量。不过，亲爱的母校发出召唤，是万万怠慢不得的。我们一定去。」
-
-「我们？」
-
-「我需要你随行。我想你会喜欢哈彻斯特的，穆勒。一座气派的宏伟建筑，亨利七世所创办。」
-
-「那儿我很熟。我的一个弟弟就在那儿念书。」
-
-===Original===
-“Indeed? Dear me,” mused the bishop, “it must be twenty years and more since I last visited Harchester. I shall enjoy seeing the old, familiar scenes once again. After all, Mulliner, to whatever eminence we may soar, howsoever great may be the prizes which life has bestowed upon us, we never wholly lose our sentiment for the dear old school. It is our Alma Mater, Mulliner, the gentle mother that has set our hesitating footsteps on the﻿—”
-
-“Absolutely,” said Augustine.
-
-“And, as we grow older, we see that never can we recapture the old, careless gaiety of our school days. Life was not complex then, Mulliner. Life in that halcyon period was free from problems. We were not faced with the necessity of disappointing our friends.”
-
-“Now listen, Bish,” said Augustine cheerily, “if you’re still worrying about that living, forget it. Look at me. I’m quite chirpy, aren’t I?”
-
-The bishop sighed.
-
-“I wish I had your sunny resilience, Mulliner. How do you manage it?”
-
-“Oh, I keep smiling, and take the Buck-U-Uppo daily.”
-
-“The Buck-U-Uppo?”
-
-“It’s a tonic my uncle Wilfred invented. Works like magic.”
-
-“I must ask you to let me try it one of these days. For somehow, Mulliner, I am finding life a little grey. What on earth,” said the bishop, half to himself and speaking peevishly, “they wanted to put up a statue to old Fatty for, I can’t imagine. A fellow who used to throw inked darts at people. However,” he continued, abruptly abandoning this train of thought, “that is neither here nor there. If the Board of Governors of Harchester College has decided that Lord Hemel of Hempstead has by his services in the public weal earned a statue, it is not for us to cavil. Write to Mr. Entwhistle, Mulliner, and say that I shall be delighted.”
-
-===Chinese===
-「是吗？哎呀，」主教沉吟道，「我上一回造访哈彻斯特，总得有二十多年了。故地重游，再见那些熟悉的老景致，定是一桩乐事。说到底，穆勒，无论我们日后飞得多高，无论生活赐给我们的奖赏多么丰厚，我们对亲爱的母校的那份情愫，是永远不会消散殆尽的。她是我们的母校（Alma Mater）啊，穆勒，是那位温柔的母亲，把我们迟疑的脚步引上了——」
-
-「完全同意。」奥古斯丁说。
-
-「而且，随着年岁渐长，我们才明白，学生时代那种无忧无虑的欢乐，是永远追不回来了。那时候生活并不复杂，穆勒。那段太平岁月里的生活没有难题。我们不至于非让朋友失望不可。」
-
-「好了，听我说，老主教，」奥古斯丁快活地说，「你要是还在为那个圣职烦心，就把它忘掉吧。瞧瞧我。我这不是挺乐呵的吗？」
-
-主教叹了口气。
-
-「但愿我有你这份阳光灿烂的恢复力，穆勒。你是怎么做到的？」
-
-「哦，我嘛，常保微笑，每天服 Buck-U-Uppo。」
-
-「Buck-U-Uppo？」
-
-「我叔叔威尔弗雷德发明的一种补力剂。灵得像魔法。」
-
-「哪天我一定请你让我试上一试。因为不知怎的，穆勒，我近来觉得生活有点灰暗。他们究竟为什么，」主教半是自言自语，语气懊恼地说，「要给老胖子立雕像，我实在想不通。一个当年专拿蘸了墨水的纸镖掷人的家伙。不过，」他接着说，猛然撇开了这股思绪，「这且不谈。倘若哈彻斯特学院的校董会已经议定，汉普斯特德的海默尔勋爵凭其为公益建立的功勋挣得了一座雕像，那也轮不到我们来说三道四。给恩特威斯尔先生写信吧，穆勒，就说我会欣然前往。」
-
----
-
-===Original===
-Although, as he had told Augustine, fully twenty years had passed since his last visit to Harchester, the bishop found, somewhat to his surprise, that little or no alteration had taken place in the grounds, buildings, and personnel of the school. It seemed to him almost precisely the same as it had been on the day, forty-three years before, when he had first come there as a new boy.
-
-There was the tuck-shop where, a lissom stripling with bony elbows, he had shoved and pushed so often in order to get near the counter and snaffle a jam-sandwich in the eleven o’clock recess. There were the baths, the fives courts, the football fields, the library, the gymnasium, the gravel, the chestnut trees, all just as they had been when the only thing he knew about bishops was that they wore bootlaces in their hats.
-
-===Chinese===
-正如他跟奥古斯丁说过的，距他上一回造访哈彻斯特已足足过去二十多年，主教却颇为惊讶地发现，学校的园地、楼宇和人员，几乎没起什么变化。在他眼里，它几乎同四十三年前、他初来乍到做新生的那一天一模一样。
-
-点心铺还在老地方——当年他还是个瘦长条、胳膊肘尖尖的少年，十一点课间常在铺子里推推搡搡，只为挤到柜台跟前，抢一份果酱三明治下肚。还有澡堂、墙手球场、足球场、图书馆、健身房、砂石场地和栗子树，全都一如旧观——那时他对主教的全部了解，不过是他们帽子上系着靴带。
-
-===Original===
-The sole change that he could see was that on the triangle of turf in front of the library there had been erected a granite pedestal surmounted by a shapeless something swathed in a large sheet﻿—the statue to Lord Hemel of Hempstead which he had come down to unveil.
-
-And gradually, as his visit proceeded, there began to steal over him an emotion which defied analysis.
-
-At first he supposed it to be a natural sentimentality. But, had it been that, would it not have been a more pleasurable emotion? For his feelings had begun to be far from unmixedly agreeable. Once, when rounding a corner, he came upon the captain of football in all his majesty, there had swept over him a hideous blend of fear and shame which had made his gaitered legs wobble like jellies. The captain of football doffed his cap respectfully, and the feeling passed as quickly as it had come: but not so soon that the bishop had not recognized it. It was exactly the feeling he had been wont to have forty-odd years ago when, sneaking softly away from football practice, he had encountered one in authority.
-
-===Chinese===
-他能看出的唯一变化，是图书馆前那块三角形草地上立起了一座花岗岩基座，座顶上有个裹在大床单里的、不成形状的什么玩意儿——他此番专程前来揭幕的，正是这座汉普斯特德海默尔勋爵的雕像。
-
-而随着做客的日子一天天过去，一种无可名状的情绪，开始悄悄爬上他的心头。
-
-起初他以为，那不过是一种自然而然的感伤。可若真如此，这情绪不该更叫人愉快些吗？因为他的感受，已经开始远远谈不上纯粹惬意了。有一回，他转过一处墙角，迎面撞上威风凛凛的足球队长，一阵恐惧与羞惭交织的可怕感受顿时席卷全身，害他那双裹着绑腿的腿抖得像两块果冻。足球队长恭恭敬敬地脱帽行礼，那感受也来得快去得快：但主教已认出了它。这正是四十多年前、他趁足球训练悄悄开溜、偏偏迎头撞上某位权威人士时惯有的那种感受。
-
-===Original===
-The bishop was puzzled. It was as if some fairy had touched him with her wand, sweeping away the years and making him an inky-faced boy again. Day by day this illusion grew, the constant society of the Rev. Trevor Entwhistle doing much to foster it. For young Catsmeat Entwhistle had been the bishop’s particular crony at Harchester, and he seemed to have altered his appearance since those days in no way whatsoever. The bishop had had a nasty shock when, entering the headmaster’s study on the third morning of his visit, he found him sitting in the headmaster’s chair with the headmaster’s cap and gown on. It seemed to him that young Catsmeat, in order to indulge his distorted sense of humour, was taking the most frightful risk. Suppose the Old Man were to come in and cop him!
-
-Altogether, it was a relief to the bishop when the day of the unveiling arrived.
-
-===Chinese===
-主教纳闷了。这情形就像哪位仙女用魔杖点了他一下，把岁月一扫而光，又把他变回了一张墨渍斑斑的娃娃脸。这错觉一天浓似一天，而特雷弗·恩特威斯尔牧师的朝夕相伴，更大大助长了它。因为年轻的猫食·恩特威斯尔当年在哈彻斯特，正是主教莫逆的伙伴，而且自那些日子以来，他的外表似乎没有起过一丝一毫的变化。做客的第三个早晨，主教走进校长书房，发现他坐在校长的椅子上，头戴校长的方帽，身披校长的长袍，不由得大大吃了一惊。在他看来，年轻的猫食为了放纵他那副歪曲的幽默感，正在冒一桩天大的风险。万一老家伙进来，逮他个正着可怎么好！
-
-总而言之，揭幕之日到来时，主教总算能松一口气了。
-
----
-
-===Original===
-The actual ceremony, however, he found both tedious and irritating. Lord Hemel of Hempstead had not been a favourite of his in their school days, and there was something extremely disagreeable to him in being obliged to roll out sonorous periods in his praise.
-
-In addition to this, he had suffered from the very start of the proceedings from a bad attack of stage fright. He could not help thinking that he must look the most awful chump standing up there in front of all those people and spouting. He half expected one of the prefects in the audience to step up and clout his head and tell him not to be a funny young swine.
-
-However, no disaster of this nature occurred. Indeed, his speech was notably successful.
-
-“My dear Bishop,” said old General Bloodenough, the Chairman of the College Board of Governors, shaking his hand at the conclusion of the unveiling, “your magnificent oration put my own feeble efforts to shame, put them to shame, to shame. You were astounding!”
-
-“Thanks awfully,” mumbled the bishop, blushing and shuffling his feet.
-
-===Chinese===
-然而揭幕仪式本身，他却觉得既冗长又恼人。学生时代，汉普斯特德的海默尔勋爵就不曾讨他喜欢，如今竟不得不朗声铺陈出一套抑扬顿挫的宏论去赞颂此人，这叫他极不痛快。
-
-除此之外，仪式一开场，他就害了一场严重的怯场病。他不由得想，自己站在那许多人跟前高谈阔论，一定活脱脱是天下第一号大傻瓜。他简直半等着观众席里哪位级长走上前来，敲他的脑袋，叫他别耍活宝。
-
-不过，这一类灾祸并未发生。事实上，他的演说出奇地成功。
-
-「亲爱的主教，」揭幕结束时，校董会主席、老布拉德纳夫将军（General Bloodenough）握着他的手说，「您那篇气势恢宏的演说，把我这点微末的努力比得无地自容，无地自容，无地自容。您真是叫人叹为观止！」
-
-「多谢夸奖，」主教含含糊糊地咕哝道，脸红了，两脚蹭来蹭去。
-
-===Original===
-The weariness which had come upon the bishop as the result of the prolonged ceremony seemed to grow as the day wore on. By the time he was seated in the headmaster’s study after dinner he was in the grip of a severe headache.
-
-The Rev. Trevor Entwhistle also appeared jaded.
-
-“These affairs are somewhat fatiguing, bishop,” he said, stifling a yawn.
-
-“They are, indeed, Headmaster.”
-
-“Even the ’87 port seems an inefficient restorative.”
-
-“Markedly inefficient. I wonder,” said the bishop, struck with an idea, “if a little Buck-U-Uppo might not alleviate our exhaustion. It is a tonic of some kind which my secretary is in the habit of taking. It certainly appears to do him good. A livelier, more vigorous young fellow I have never seen. Suppose we ask your butler to go to his room and borrow the bottle? I am sure he will be delighted to give it to us.”
-
-“By all means.”
-
-The butler, dispatched to Augustine’s room, returned with a bottle half full of a thick, dark-coloured liquid. The bishop examined it thoughtfully.
-
-“I see there are no directions given as to the requisite dose,” he said. “However, I do not like to keep disturbing your butler, who has now doubtless returned to his pantry and is once more settling down to the enjoyment of a well-earned rest after a day more than ordinarily fraught with toil and anxiety. Suppose we use our own judgement?”
-
-“Certainly. Is it nasty?”
-
-The bishop licked the cork warily.
-
-“No. I should not call it nasty. The taste, while individual and distinctive and even striking, is by no means disagreeable.”
-
-“Then let us take a glassful apiece.”
-
-===Chinese===
-冗长的仪式给主教带来的倦意，似乎随着白昼的消磨愈发深重。到晚饭后坐进校长书房时，他已头疼得厉害。
-
-特雷弗·恩特威斯尔牧师也显出一副疲态。
-
-「这类活动是挺累人的，主教，」他说着，忍住一个哈欠。
-
-「的确如此，校长。」
-
-「就连 ’87 年的波尔图酒，似乎也成了不大管用的提神剂。」
-
-「明显不管用。我倒琢磨，」主教灵机一动，说，「来一点儿 Buck-U-Uppo，能不能解一解我们的疲乏。那是我的秘书素来服用的一种补力剂。它显然对他大有好处。比他更活泼、更生龙活虎的年轻人，我还从未见过。要不要请你的管家到他房里去，把那瓶药借来？我敢肯定，他定会欣然奉上。」
-
-「尽管去借。」
-
-管家奉命去了奥古斯丁的房间，带回一只瓶子，里头半瓶深色的浓稠液体。主教若有所思地端详着它。
-
-「我看瓶上没有标明必需的剂量，」他说。「不过，我不愿一再惊动你的管家——他此刻想必已回到配膳室，重新安顿下来，享受这格外充满劳苦与焦虑的一天之后那份理所应得的休息。咱们就凭自己的判断力行不行？」
-
-「行啊。味道难吃吗？」
-
-主教小心翼翼地舔了舔瓶塞。
-
-「不难吃。我不会说它难吃。这味道虽然独树一帜、别具一格，甚至相当扎眼，却绝不令人反感。」
-
-「那咱们就一人来上一杯吧。」
-
-===Original===
-The bishop filled two portly wineglasses with the fluid, and they sat sipping gravely.
-
-“It’s rather good,” said the bishop.
-
-“Distinctly good,” said the headmaster.
-
-“It sort of sends a kind of glow over you.”
-
-“A noticeable glow.”
-
-“A little more, Headmaster?”
-
-“No, I thank you.”
-
-“Oh, come.”
-
-“Well, just a spot, bishop, if you insist.”
-
-“It’s rather good,” said the bishop.
-
-“Distinctly good,” said the headmaster.
-
-===Chinese===
-主教往两只圆胖的葡萄酒杯里斟满药液，两人坐下来，郑重其事地细细啜饮。
-
-「味道还不错，」主教说。
-
-「相当不错，」校长说。
-
-「它有点叫人浑身泛起一股暖意。」
-
-「可感可知的暖意。」
-
-「再来一点儿吗，校长？」
-
-「不，谢谢你了。」
-
-「哦，来嘛。」
-
-「好吧，既然你坚持，那就一小口，主教。」
-
-「味道还不错，」主教说。
-
-「相当不错，」校长说。
-
-===Original===
-Now you, who have listened to the story of Augustine’s previous adventures with the Buck-U-Uppo, are aware that my brother Wilfred invented it primarily with the object of providing Indian Rajahs with a specific which would encourage their elephants to face the tiger of the jungle with a jaunty sangfroid: and he had advocated as a medium dose for an adult elephant a teaspoonful stirred up with its morning bran-mash. It is not surprising, therefore, that after they had drunk two wineglassfuls apiece of the mixture the outlook on life of both the bishop and the headmaster began to undergo a marked change.
-
-Their fatigue had left them, and with it the depression which a few moments before had been weighing on them so heavily. Both were conscious of an extraordinary feeling of good cheer, and the odd illusion of extreme youth which had been upon the bishop since his arrival at Harchester was now more pronounced than ever. He felt a youngish and rather rowdy fifteen.
-
-“Where does your butler sleep, Catsmeat?” he asked, after a thoughtful pause.
-
-“I don’t know. Why?”
-
-“I was only thinking that it would be a lark to go and put a booby-trap on his door.”
-
-The headmaster’s eyes glistened.
-
-“Yes, wouldn’t it!” he said.
-
-They mused for a while. Then the headmaster uttered a deep chuckle.
-
-“What are you giggling about?” asked the bishop.
-
-“I was only thinking what a priceless ass you looked this afternoon, talking all that rot about old Fatty.”
-
-In spite of his cheerfulness, a frown passed over the bishop’s fine forehead.
-
-“It went very much against the grain to speak in terms of eulogy﻿—yes, fulsome eulogy﻿—of one whom we both know to have been a blighter of the worst description. Where does Fatty get off, having statues put up to him?”
-
-===Chinese===
-诸位听过奥古斯丁先前那段与 Buck-U-Uppo 有关的奇遇，已经知道我的兄弟威尔弗雷德当初发明它，本意是为印度的王公们提供一种特效药，好让他们的象群面对丛林猛虎时，依旧昂首从容、镇定自若：而他为成年大象建议的中等剂量，是一茶匙，掺进清晨的麸糊里搅匀。因此，两人各下肚两葡萄酒杯药液之后，主教和校长的人生观开始发生显著变化，也就不足为奇了。
-
-疲惫离他们而去了，片刻之前还沉沉压在心头的那份抑郁，也随之一扫而空。两人都觉出心头涌起一股异乎寻常的欢畅，而主教自抵达哈彻斯特便缠身的那种年少轻狂的古怪错觉，此刻比以往任何时候都更强烈。他觉得自己是个相当年轻、而且颇好闹事的十五岁。
-
-「你的管家睡在哪儿，猫食？」他沉吟半晌之后问道。
-
-「不知道。怎么了？」
-
-「我只是在想，要是去他门上安一个恶作剧机关，定是一桩妙事。」
-
-校长的眼睛亮了。
-
-「可不是嘛！」他说。
-
-两人默默想了一阵。随后校长发出一声低沉的窃笑。
-
-「你偷着乐什么呢？」主教问。
-
-「我只是在想，你今天下午满嘴胡话地吹捧老胖子的时候，那副蠢相简直是无价之宝。」
-
-尽管兴致高昂，主教那漂亮的额头仍不禁皱了一皱。
-
-「用赞颂的言辞——是的，溢美的赞颂——去称道一个你我都知道的无耻之尤，实在大大违背我的本性。胖子算老几，也配有人给他立雕像？」
-
-===Original===
-“Oh well, he’s an Empire builder, I suppose,” said the headmaster, who was a fair-minded man.
-
-“Just the sort of thing he would be,” grumbled the bishop. “Shoving himself forward! If ever there was a chap I barred, it was Fatty.”
-
-“Me, too,” agreed the headmaster. “Beastly laugh he’d got. Like glue pouring out of a jug.”
-
-“Greedy little beast, if you remember. A fellow in his house told me he once ate three slices of brown boot-polish spread on bread after he had finished the potted meat.”
-
-“Between you and me, I always suspected him of swiping buns at the school shop. I don’t wish to make rash charges unsupported by true evidence, but it always seemed to me extremely odd that, whatever time of the term it was, and however hard up everybody else might be, you never saw Fatty without his bun.”
-
-“Catsmeat,” said the bishop, “I’ll tell you something about Fatty that isn’t generally known. In a scrum in the final House Match in the year 1888 he deliberately hoofed me on the shin.”
-
-“You don’t mean that?”
-
-“I do.”
-
-“Great Scott!”
-
-“An ordinary hack on the shin,” said the bishop coldly, “no fellow minds. It is part of the give and take of normal social life. But when a bounder deliberately hauls off and lets drive at you with the sole intention of laying you out, it﻿—well, it’s a bit thick.”
-
-“And those chumps of Governors have put up a statue to him!”
-
-===Chinese===
-「哦，他好歹是位建设帝国的功臣嘛，」校长说，他是个讲道理的人。
-
-「他就干得出这种事，」主教嘟囔道。「总往前凑！要说我这辈子最看不上谁，头一个就是胖子。」
-
-「我也一样，」校长深表赞同。「他那笑声讨厌透了。像胶水从壶嘴里往外倒。」
-
-「还是个小馋鬼呢，你要是记得的话。他宿舍里有个人告诉我，说有一回他吃完了罐头肉酱，又吃了三片抹着棕色鞋油的面包。」
-
-「咱们私下里说，我一直疑心他在学校小卖部偷圆面包。我不愿在没有真凭实据的情况下乱加指控，但有一件事在我看来自始至终极其蹊跷：无论学期到了什么时候，也无论别人手头多么拮据，你从没见过胖子手里没有圆面包。」
-
-「猫食，」主教说，「我告诉你一件世人不知的胖子旧事。1888 年舍际决赛的一次争球里，他存心一脚踹在我的胫骨上。」
-
-「你不会是当真的吧？」
-
-「千真万确。」
-
-「天哪！」
-
-「寻常在胫骨上磕一下碰一下，」主教冷冷地说，「没有谁会介意。那是正常社交生活有来有往的一部分。可当一个恶棍存心抡圆了照你踹来，唯一的目的就是把你撂倒，那就——嗯，那就有点过分了。」
-
-「而那帮蠢货校董，居然给他立了雕像！」
-
-===Original===
-The bishop leaned forward and lowered his voice.
-
-“Catsmeat.”
-
-“What?”
-
-“Do you know what?”
-
-“No, what?”
-
-“What we ought to do is to wait till twelve o’clock or so, till there’s no one about, and then beetle out and paint that statue blue.”
-
-“Why not pink?”
-
-“Pink, if you prefer it.”
-
-“Pink’s a nice colour.”
-
-“It is. Very nice.”
-
-“Besides, I know where I can lay my hands on some pink paint.”
-
-“You do?”
-
-“Gobs of it.”
-
-“Peace be on thy walls, Catsmeat, and prosperity within thy palaces,” said the bishop. “Proverbs 121:6.”
-
-===Chinese===
-主教俯身向前，压低了嗓音。
-
-「猫食。」
-
-「怎么？」
-
-「你猜怎么着？」
-
-「怎么着？」
-
-「咱们该干的，是等到十二点来钟，等到四下无人，然后溜出去，把那座雕像漆成蓝的。」
-
-「为什么不漆粉的？」
-
-「粉的也行，要是你更喜欢粉的。」
-
-「粉色是个好看的颜色。」
-
-「是啊。非常好看。」
-
-「再说了，我知道上哪儿能弄到粉漆。」
-
-「当真？」
-
-「有的是。」
-
-「愿平安临到你的城墙，猫食，愿兴旺临到你的宫内。」主教说。「《箴言》121:6。」
-
----
-
-===Original===
-It seemed to the bishop, as he closed the front door noiselessly behind him two hours later, that providence, always on the side of the just, was extending itself in its efforts to make this little enterprise of his a success. All the conditions were admirable for statue-painting. The rain which had been falling during the evening had stopped: and a moon, which might have proved an embarrassment, was conveniently hidden behind a bank of clouds.
-
-As regarded human interference, they had nothing to alarm them. No place in the world is so deserted as the ground of a school after midnight. Fatty’s statue might have been in the middle of the Sahara. They climbed the pedestal, and, taking turns fairly with the brush, soon accomplished the task which their sense of duty had indicated to them. It was only when, treading warily lest their steps should be heard on the gravel drive, they again reached the front door that anything occurred to mar the harmony of the proceedings.
-
-===Chinese===
-两个钟头后，主教把前门轻轻掩上，那一刻他只觉得，上天素来偏帮正义之人，此刻更是加倍尽力，要使他这桩小小的事业马到成功。漆像的条件好得无以复加。傍晚一直下着的雨停了：本可能惹麻烦的一轮明月，也识趣地藏进了一大片云后面。
-
-至于人为的干扰，他们全无可虑。天底下再没有比午夜之后的校园更荒凉的地方了。胖子的雕像简直像立在撒哈拉大沙漠的正中央。两人爬上基座，轮流执刷，公平有序，不多时便完成了他们那份责任感指派给他们的任务。直到两人蹑手蹑脚踏上砂石车道、生怕脚步声被人听见、重新走回前门口时，才头一回出了岔子，损了这桩美事的圆满。
-
-===Original===
-“What are you waiting for?” whispered the bishop, as his companion lingered on the top step.
-
-“Half a second,” said the headmaster in a muffled voice. “It may be in another pocket.”
-
-“What?”
-
-“My key.”
-
-“Have you lost your key?”
-
-“I believe I have.”
-
-“Catsmeat,” said the bishop, with grave censure, “this is the last time I come out painting statues with you.”
-
-“I must have dropped it somewhere.”
-
-“What shall we do?”
-
-“There’s just a chance the scullery window may be open.”
-
-But the scullery window was not open. Careful, vigilant, and faithful to his trust, the butler, on retiring to rest, had fastened it and closed the shutters. They were locked out.
-
-But it has been well said that it is the lessons which we learn in our boyhood days at school that prepare us for the problems of life in the larger world outside. Stealing back from the mists of the past, there came to the bishop a sudden memory.
-
-“Catsmeat!”
-
-“Hullo?”
-
-“If you haven’t been mucking the place up with alterations and improvements, there should be a water-pipe round at the back, leading to one of the upstairs windows.”
-
-Memory had not played him false. There, nestling in the ivy, was the pipe up and down which he had been wont to climb when, a pie-faced lad in the summer of ’86, he had broken out of this house in order to take nocturnal swims in the river.
-
-“Up you go,” he said briefly.
-
-The headmaster required no further urging. And presently the two were making good time up the side of the house.
-
-===Chinese===
-「你磨蹭什么呢？」主教悄声问，他的同伴在台阶顶上迟迟不动。
-
-「稍等半秒，」校长压着嗓子说。「兴许在另一个口袋里。」
-
-「什么？」
-
-「我的钥匙。」
-
-「你把钥匙丢了？」
-
-「恐怕是丢了。」
-
-「猫食，」主教厉声责备道，「这是最后一回我跟你出来漆雕像了。」
-
-「准是半道儿掉在哪儿了。」
-
-「那可怎么办？」
-
-「洗碗间的窗户没准儿还开着，只剩这一线指望了。」
-
-可洗碗间的窗户没开着。管家细心、警觉、忠于职守，就寝前把窗户扣牢，还放下了百叶窗。他们被锁在了门外。
-
-不过有句话说得好：正是少年时代在学校里学下的那些本事，日后才使我们有能力应付外面大千世界的人生难题。一段记忆从往昔的雾霭中悄然潜回，蓦地浮上主教心头。
-
-「猫食！」
-
-「嗯？」
-
-「要是你没有把这儿翻修改建、大兴土木弄个一团糟，房子后面应该有一根水管，直通楼上一扇窗户。」
-
-记忆没有骗他。水管就卧在常春藤里——想当年，’86 年夏天，他还是个胖脸蛋的小子，为了去河里夜泳，翻出这所宅子，上上下下爬的就是这根管子。
-
-「你上。」他言简意赅地说。
-
-校长无须再多催促。不消片刻，两人已沿着房子的侧墙爬得正欢。
-
-===Original===
-It was just as they reached the window and just after the bishop had informed his old friend that, if he kicked him on the head again, he’d hear of it, that the window was suddenly flung open.
-
-“Who’s that?” said a clear young voice.
-
-The headmaster was frankly taken aback. Dim though the light was, he could see that the man leaning out of the window was poising in readiness a very nasty-looking golf-club: and his first impulse was to reveal his identity and so clear himself of the suspicion of being the marauder for whom he gathered the other had mistaken him. Then there presented themselves to him certain objections to revealing his identity, and he hung there in silence, unable to think of a suitable next move.
-
-The bishop was a man of readier resource.
-
-“Tell him we’re a couple of cats belonging to the cook,” he whispered.
-
-It was painful for one of the headmaster’s scrupulous rectitude and honesty to stoop to such a falsehood, but it seemed the only course to pursue.
-
-“It’s all right,” he said, forcing a note of easy geniality into his voice. “We’re a couple of cats.”
-
-“Cat-burglars?”
-
-“No. Just ordinary cats.”
-
-“Belonging to the cook,” prompted the bishop from below.
-
-“Belonging to the cook,” added the headmaster.
-
-“I see,” said the man at the window. “Well, in that case, right ho!”
-
-He stood aside to allow them to enter. The bishop, an artist at heart, mewed gratefully as he passed, to add verisimilitude to the deception: and then made for his bedroom, accompanied by the headmaster. The episode was apparently closed.
-
-===Chinese===
-恰恰就在他们够着窗户的当口，恰恰就在主教知会过老友、他要是再踢他的脑袋就有他好受的之后，那扇窗猛地推开了。
-
-「是谁？」一个清亮的年轻嗓音问道。
-
-校长可是明明白白地吃了一惊。光线虽说昏暗，他仍能看见那探出窗来的人手里擎着一根模样很凶的高尔夫球杆，端端正正摆好架势，随时准备挥将下来：他的第一个冲动是亮明身份，好洗清嫌疑——他估摸对方是把自己错当成了来行窃的歹人。可紧接着，反对亮明身份的种种理由又一一浮上心头，他便悬在那里一言不发，想不出下一步的得体招数。
-
-主教的急智可就快得多了。
-
-「跟他说，我们是厨娘养的两只猫。」他悄声道。
-
-以校长那般一丝不苟的正直与诚实，竟要自贬身份撒这种谎，实在痛苦，但看来这是唯一的出路。
-
-「没事儿，」他说，硬往嗓音里挤出一股轻松和气的调子。「我们是两只猫。」
-
-「猫贼？」
-
-「不是。就是两只寻常的猫。」
-
-「厨娘养的，」主教在下面提词。
-
-「厨娘养的，」校长跟着补上一句。
-
-「明白了。」窗口那人说。「好吧，既然这样，好嘞！」
-
-他闪身让开，放他们进屋。主教骨子里是位艺术家，经过时感激地「喵」了一声，为这骗局再添几分逼真：随后便在校长陪同下，径直回自己卧室去了。这段插曲似乎就此收场。
-
-===Original===
-Nevertheless, the headmaster was disturbed by a certain uneasiness.
-
-“Do you suppose he thought we really were cats?” he asked anxiously.
-
-“I am not sure,” said the bishop. “But I think we deceived him by the nonchalance of our demeanour.”
-
-“Yes, I think we did. Who was he?”
-
-“My secretary. The young fellow I was speaking of, who lent us that capital tonic.”
-
-“Oh, then that’s all right. He wouldn’t give you away.”
-
-“No. And there is nothing else that can possibly lead to our being suspected. We left no clue whatsoever.”
-
-“All the same,” said the headmaster thoughtfully, “I’m beginning to wonder whether it was in the best sense of the word judicious to have painted that statue.”
-
-“Somebody had to,” said the bishop stoutly.
-
-“Yes, that’s true,” said the headmaster, brightening.
-
-===Chinese===
-尽管如此，校长心里仍有一丝不安。
-
-「你看他当真以为我们是猫了吗？」他忧心忡忡地问。
-
-「说不准，」主教说。「不过我想，我们凭举止的那份从容不迫，把他骗过去了。」
-
-「是啊，我也觉得骗过去了。他是谁？」
-
-「我的秘书。就是我方才说起的那个年轻人，借给我们那种上好补力剂的便是他。」
-
-「哦，那就没事了。他不会出卖你的。」
-
-「不会。而且再没有什么别的能叫人疑到我们头上。我们没留下半点蛛丝马迹。」
-
-「话虽如此，」校长若有所思地说，「我却开始怀疑，把那座雕像漆了这件事，用『明智』二字最严格的意义来说，究竟明不明智。」
-
-「总得有人来干。」主教理直气壮地说。
-
-「是啊，这话不假。」校长说，脸上开朗起来。
-
----
-
-===Original===
-The bishop slept late on the following morning, and partook of his frugal breakfast in bed. The day, which so often brings remorse, brought none to him. Something attempted, something done had earned a night’s repose: and he had no regrets﻿—except that, now that it was all over, he was not sure that blue paint would not have been more effective. However, his old friend had pleaded so strongly for the pink that it would have been difficult for himself, as a guest, to override the wishes of his host. Still, blue would undoubtedly have been very striking.
-
-There was a knock on the door, and Augustine entered.
-
-“Morning, Bish.”
-
-“Good morning, Mulliner,” said the bishop affably. “I have lain somewhat late today.”
-
-“I say, Bish,” asked Augustine, a little anxiously. “Did you take a very big dose of the Buck-U-Uppo last night?”
-
-“Big? No. As I recollect, quite small. Barely two ordinary wineglasses full.”
-
-“Great Scott!”
-
-“Why do you ask, my dear fellow?”
-
-“Oh, nothing. No particular reason. I just thought your manner seemed a little strange on the water-pipe, that’s all.”
-
-===Chinese===
-第二天早晨，主教睡了个懒觉，在床上用了他那顿俭朴的早餐。白昼惯常带来悔恨，这一天却没给他带来半点儿。有所尝试，有所完成，便已挣得了一夜安眠：他毫无悔意——只有一条：如今事已办完，他倒拿不准，倘若用的是蓝漆，效果会不会更好。不过，老朋友当初如此激烈地主张用粉漆，他身为客人，也实在难以驳主人的面子。话虽如此，蓝色无疑会非常醒目。
-
-门上响起敲击声，奥古斯丁走了进来。
-
-「早啊，老主教。」
-
-「早上好，穆勒，」主教和蔼可亲地说。「今天我起得略迟了些。」
-
-「我说，老主教，」奥古斯丁有点儿不放心地问，「昨晚您 Buck-U-Uppo 服的剂量很大吗？」
-
-「大？不大。据我回忆，相当小。满打满算不过两普通葡萄酒杯。」
-
-「天哪！」
-
-「你为什么这么问，亲爱的朋友？」
-
-「哦，没什么。没有特别的缘故。我只是觉得您在水管上那会儿，举止似乎有点儿古怪，就这么回事。」
-
-===Original===
-The bishop was conscious of a touch of chagrin.
-
-“Then you saw through our﻿—er﻿—innocent deception?”
-
-“Yes.”
-
-“I had been taking a little stroll with the headmaster,” explained the bishop, “and he had mislaid his key. How beautiful is Nature at night, Mulliner! The dark, fathomless skies, the little winds that seem to whisper secrets in one’s ear, the scent of growing things.”
-
-“Yes,” said Augustine. He paused. “Rather a row on this morning. Somebody appears to have painted Lord Hemel of Hempstead’s statue last night.”
-
-“Indeed?”
-
-“Yes.”
-
-“Ah, well,” said the bishop tolerantly, “boys will be boys.”
-
-“It’s a most mysterious business.”
-
-“No doubt, no doubt. But, after all, Mulliner, is not all Life a mystery?”
-
-“And what makes it still more mysterious is that they found your shovel-hat on the statue’s head.”
-
-The bishop started up.
-
-“What!”
-
-“Absolutely.”
-
-“Mulliner,” said the bishop, “leave me. I have one or two matters on which I wish to meditate.”
-
-===Chinese===
-主教觉出了一丝懊恼。
-
-「那么，你识破了我们那——呃——无伤大雅的小骗局？」
-
-「识破了。」
-
-「我本是同校长出去散了会儿步，」主教解释道，「他把钥匙放丢了地方。夜色中的自然何其美啊，穆勒！幽暗莫测的天空，仿佛贴着耳朵低语秘密的习习微风，草木生长的芬芳。」
-
-「是啊。」奥古斯丁说。他顿了顿。「今天早上可闹翻天了。昨夜似乎有人把汉普斯特德海默尔勋爵的雕像给漆了。」
-
-「是吗？」
-
-「是啊。」
-
-「唉，也是，」主教宽厚地说，「男孩子终归是男孩子嘛。」
-
-「这可是桩顶顶神秘的事件。」
-
-「无疑，无疑。不过话说回来，穆勒，整个人生，难道不也是一场神秘吗？」
-
-「而使这事愈发神秘的是，他们在雕像头上发现了您的铲形帽。」
-
-主教霍地坐起。
-
-「什么！」
-
-「千真万确。」
-
-「穆勒，」主教说，「你先去吧。我有一两件事情，需要静静参详。」
-
-===Original===
-He dressed hastily, his numbed fingers fumbling with his gaiters. It all came back to him now. Yes, he could remember putting the hat on the statue’s head. It had seemed a good thing to do at the time, and he had done it. How little we guess at the moment how far-reaching our most trivial actions may be!
-
-The headmaster was over at the school, instructing the Sixth Form in Greek Composition: and he was obliged to wait, chafing, until twelve-thirty, when the bell rang for the halfway halt in the day’s work. He stood at the study window, watching with ill-controlled impatience, and presently the headmaster appeared, walking heavily like one on whose mind there is a weight.
-
-“Well?” cried the bishop, as he entered the study.
-
-The headmaster doffed his cap and gown, and sank limply into a chair.
-
-“I cannot conceive,” he groaned, “what madness had me in its grip last night.”
-
-The bishop was shaken, but he could not countenance such an attitude as this.
-
-“I do not understand you, Headmaster,” he said stiffly. “It was our simple duty, as a protest against the undue exaltation of one whom we both know to have been a most unpleasant schoolmate, to paint that statue.”
-
-“And I suppose it was your duty to leave your hat on its head?”
-
-“Now there,” said the bishop, “I may possibly have gone a little too far.” He coughed. “Has that perhaps somewhat ill-considered action led to the harbouring of suspicions by those in authority?”
-
-“They don’t know what to think.”
-
-“What is the view of the Board of Governors?”
-
-“They insist on my finding the culprit. Should I fail to do so, they hint at the gravest consequences.”
-
-“You mean they will deprive you of your headmastership?”
-
-“That is what they imply. I shall be asked to hand in my resignation. And, if that happens, bim goes my chance of ever being a bishop.”
-
-“Well, it’s not all jam being a bishop. You wouldn’t enjoy it, Catsmeat.”
-
-“All very well for you to talk, Boko. You got me into this, you silly ass.”
-
-“I like that! You were just as keen on it as I was.”
-
-“You suggested it.”
-
-“Well, you jumped at the suggestion.”
-
-===Chinese===
-他仓促穿衣，麻木的手指笨拙地摆弄着绑腿。此刻他全想起来了。不错，他记得自己把帽子扣在了雕像头上。当时看来的确是件好事，他也就做了。我们当下何曾料到，自己最微不足道的举动，竟会有多么深远的影响！
-
-校长到学校那头上希腊文写作课去了：他只得心焦地干等，一直等到十二点半，日课中途休息的铃声才响。他站在书房窗前，以难以按捺的不耐烦望出去，不久，校长来了，脚步沉重，像心头压着一块重物的人。
-
-「怎么样？」他一进书房，主教便喊道。
-
-校长摘下方帽，褪下长袍，瘫坐进一把椅子里。
-
-「我实在想不明白，」他呻吟道，「昨夜究竟是种什么疯狂攫住了我。」
-
-主教为之一震，但他不能容忍这样一种态度。
-
-「我不明白你的意思，校长，」他板起面孔说。「把那座雕像漆了，本是我们起码的职责，为的是抗议世人过分抬举一个你我都知道当年极不可爱的同学。」
-
-「那么把您的帽子扣在它头上，想必也是您的职责喽？」
-
-「那一点嘛，」主教说，「我或许稍稍过了头。」他咳嗽了一声。「那个多少有欠考虑的举动，是不是已经招得当权者起了疑心？」
-
-「他们不知道该怎么想。」
-
-「校董会的意见如何？」
-
-「他们坚持要我查出肇事者。倘若我查不出来，他们暗示会有极其严重的后果。」
-
-「你是说，他们会摘掉你的校长职位？」
-
-「他们是这个意思。会要我递交辞呈。而一旦如此，我这辈子当主教的机会就『砰』地一声完蛋了。」
-
-「唉，当主教也不全是甜头。你不会喜欢那份差事的，猫食。」
-
-「你倒说得轻巧，博科（Boko）。是你把我拽进这摊子事里来的，你这头蠢驴。」
-
-「这话说的！你当时跟我一样起劲。」
-
-「是你先提议的。」
-
-「可你一听这主意就抢着应承。」
-
-===Original===
-The two men had faced each other heatedly, and for a moment it seemed as if there was to be a serious falling-out. Then the bishop recovered himself.
-
-“Catsmeat,” he said, with that wonderful smile of his, taking the other’s hand, “this is unworthy of us. We must not quarrel. We must put our heads together and see if there is not some avenue of escape from the unfortunate position in which, however creditable our motives, we appear to have placed ourselves. How would it be﻿—?”
-
-“I thought of that,” said the headmaster. “It wouldn’t do a bit of good. Of course, we might﻿—”
-
-“No, that’s no use, either,” said the bishop.
-
-They sat for a while in meditative silence. And, as they sat, the door opened.
-
-“General Bloodenough,” announced the butler.
-
-“Oh, that I had wings like a dove. Psalm 45:6,” muttered the bishop.
-
-===Chinese===
-两人面红耳赤地对峙了片刻，一时似乎真要大闹一场。随后主教回过神来。
-
-「猫食，」他说，脸上挂着那副妙不可言的微笑，握住了对方的手，「这可有失我们的体面。我们不能吵架。我们得把两颗脑袋凑在一起，看看能不能从不体面的处境中寻出一条脱身之路——尽管我们的动机无可指摘，我们眼下显然已把自己放进了这困境。要不这样——？」
-
-「那招我想过了，」校长说。「一点儿用也不管。当然，我们倒可以——」
-
-「不，那招也不行。」主教说。
-
-两人默坐着冥想了一阵。正坐着，门开了。
-
-「布拉德纳夫将军到。」管家通报。
-
-「但愿我有鸽子一般的翅膀啊。《诗篇》45:6。」主教喃喃道。
-
-===Original===
-His desire to be wafted from that spot with all available speed could hardly be considered unreasonable. General Sir Hector Bloodenough, V.C., K.C.I.E., M.V.O., on retiring from the army, had been for many years, until his final return to England, in charge of the Secret Service in Western Africa, where his unerring acumen had won for him from the natives the sobriquet of Wah-nah-B’gosh-B’jingo﻿—which, freely translated, means Big Chief Who Can See Through The Hole In A Doughnut.
-
-A man impossible to deceive. The last man the bishop would have wished to be conducting the present investigations.
-
-The general stalked into the room. He had keen blue eyes, topped by bushy white eyebrows: and the bishop found his gaze far too piercing to be agreeable.
-
-“Bad business, this,” he said. “Bad business. Bad business.”
-
-“It is, indeed,” faltered the bishop.
-
-“Shocking bad business. Shocking. Shocking. Do you know what we found on the head of that statue, eh? that statue, that statue? Your hat, bishop. Your hat. Your hat.”
-
-===Chinese===
-他巴不得即刻从那个所在腾空而去，这份心情实在情有可原。赫克托·布拉德纳夫爵士将军（General Sir Hector Bloodenough）——维多利亚十字勋章、印度帝国爵级司令勋章、皇家维多利亚勋章的获得者——自陆军退役后，多年在西非主持特工工作，直至最终返英。在那边，他料事如神的敏锐，为他赢得了土人奉上的一个诨号：瓦-纳-巴戈什-巴金戈（Wah-nah-B’gosh-B’jingo）——意译过来，便是「能看穿甜甜圈上那个孔的大首领」。
-
-一个休想骗过的人。主教最最不愿意的，就是由他来主持眼下的调查。
-
-将军大步流星走进屋里。他有一双锐利的蓝眼睛，上面压着两道浓密的白眉毛：主教只觉得他的目光太扎人，很不自在。
-
-「这事不妙啊。」他说。「不妙。不妙。」
-
-「确实不妙。」主教声音发颤地说。
-
-「糟透了的糟心事。糟心。糟心。你知道我们在那座雕像的头上发现了什么吗，嗯？那座雕像，那座雕像？你的帽子，主教。你的帽子。你的帽子。」
-
-===Original===
-The bishop made an attempt to rally. His mind was in a whirl, for the general’s habit of repeating everything three times had the effect on him of making his last night’s escapade seem three times as bad. He now saw himself on the verge of standing convicted of having painted three statues with three pots of pink paint, and of having placed on the head of each one of a trio of shovel-hats. But he was a strong man, and he did his best.
-
-“You say my hat?” he retorted with spirit. “How do you know it was my hat? There may have been hundreds of bishops dodging about the school grounds last night.”
-
-“Got your name in it. Your name. Your name.”
-
-The bishop clutched at the arm of the chair in which he sat. The general’s eyes were piercing him through and through, and every moment he felt more like a sheep that has had the misfortune to encounter a potted meat manufacturer. He was on the point of protesting that the writing in the hat was probably a forgery, when there was a tap at the door.
-
-“Come in,” cried the headmaster, who had been cowering in his seat.
-
-===Chinese===
-主教振作精神，试图稳住阵脚。他脑子里一团乱麻，因为将军凡事必说三遍的习惯，对他产生的作用，是使他昨夜的荒唐行径看起来也严重了三倍。他此刻眼见自己就要被定罪：用三罐粉漆漆了三座雕像，并且给那一溜三座雕像的每一座头上，都扣了一顶铲形帽——三顶。但他是个坚强的人，他竭尽了全力。
-
-「你说那是我的帽子？」他抖擞精神反驳道。「你怎么知道那是我的帽子？昨儿夜里在校园里鬼鬼祟祟乱窜的主教，说不定有成百位呢。」
-
-「帽子里面写着你的名字。你的名字。你的名字。」
-
-主教一把抓住所坐椅子的扶手。将军的目光把他从头到脚扎了个通透，他只觉得自己每时每刻都越来越像一只不幸撞上了罐头肉制造商的绵羊。他正要抗议，说帽子里的字迹多半是伪造的，门上响起了一下轻敲。
-
-「进来。」一直缩在座位里的校长喊道。
-
-===Original===
-There entered a small boy in an Eton suit, whose face seemed to the bishop vaguely familiar. It was a face that closely resembled a ripe tomato with a nose stuck on it, but that was not what had struck the bishop. It was of something other than tomatoes that this lad reminded him.
-
-“Sir, please, sir,” said the boy.
-
-“Yes, yes, yes,” said General Bloodenough testily. “Run away, my boy, run away, run away. Can’t you see we’re busy?”
-
-“But, sir, please, sir, it’s about the statue.”
-
-“What about the statue? What about it? What about it?”
-
-“Sir, please, sir, it was me.”
-
-“What! What! What! What! What!”
-
-The bishop, the general, and the headmaster had spoken simultaneously: and the “Whats’ had been distributed as follows:
-
-making five in all. Having uttered these ejaculations, they sat staring at the boy, who turned a brighter vermilion.
-
-===Chinese===
-进来一个身穿伊顿装的小男孩，主教觉得这张脸隐约有些眼熟。那张脸活像一个熟透的西红柿上安了个鼻子，但打动主教的还不是这个。这少年让他想起的，是西红柿以外的什么东西。
-
-「报告，先生，求您了，先生。」男孩说。
-
-「行了，行了，行了，」布拉德纳夫将军不耐烦地说。「走开走开，孩子，走开，走开。没看见我们正忙着吗？」
-
-「可是，先生，求您了，先生，是关于雕像的事。」
-
-「雕像是怎么了？怎么了？怎么了？」
-
-「报告先生，是我干的。」
-
-「什么！什么！什么！什么！什么！」
-
-主教、将军和校长异口同声地开了口：那几声「什么」的分配情形如下：
-
-共计五声。这几声惊呼喊完，三人坐在那里瞪着那男孩，男孩的脸红成了更亮的朱红色。
-
-===Original===
-“What are you saying?” cried the headmaster. “You painted that statue?”
-
-“Sir, yes, sir.”
-
-“You?” said the bishop.
-
-“Sir, yes, sir.”
-
-“You? You? You?” said the general.
-
-“Sir, yes, sir.”
-
-There was a quivering pause. The bishop looked at the headmaster. The headmaster looked at the bishop. The general looked at the boy. The boy looked at the floor.
-
-The general was the first to speak.
-
-“Monstrous!” he exclaimed. “Monstrous. Monstrous. Never heard of such a thing. This boy must be expelled, Headmaster. Expelled. Ex﻿—”
-
-“No!” said the headmaster in a ringing voice.
-
-“Then flogged within an inch of his life. Within an inch. An inch.”
-
-“No!” A strange, new dignity seemed to have descended upon the Rev. Trevor Entwhistle. He was breathing a little quickly through his nose, and his eyes had assumed a somewhat prawn-like aspect. “In matters of school discipline, general, I must with all deference claim to be paramount. I will deal with this case as I think best. In my opinion this is not an occasion for severity. You agree with me, bishop?”
-
-The bishop came to himself with a start. He had been thinking of an article which he had just completed for a leading review on the subject of Miracles, and was regretting that the tone he had taken, though in keeping with the trend of Modern Thought, had been tinged with something approaching scepticism.
-
-“Oh, entirely,” he said.
-
-===Chinese===
-「你在说什么？」校长喊道。「那座雕像，是你漆的？」
-
-「报告先生，是，先生。」
-
-「你？」主教说。
-
-「报告先生，是，先生。」
-
-「你？你？你？」将军说。
-
-「报告先生，是，先生。」
-
-一阵颤巍巍的静默。主教看看校长。校长看看主教。将军看看男孩。男孩看看地板。
-
-将军第一个开口。
-
-「岂有此理！」他嚷道。「岂有此理。岂有此理。从未听说过这种事。这孩子必须开除，校长。开除。开——」
-
-「不行！」校长声音铿锵地说。
-
-「那就鞭打他，打到离丧命只差一寸。只差一寸。一寸。」
-
-「不行！」一种陌生的新威严，似乎降临到了特雷弗·恩特威斯尔牧师身上。他的鼻息有些急促，眼睛显出一种近乎对虾的神情。「在校规惩戒的事务上，将军，恕我冒昧，我必须主张至高无上之权。这个案子，我要按我认为最妥善的方式处理。依我之见，这可不是施行严惩的场合。您同意我的看法吧，主教？」
-
-主教一惊，回过神来。他方才正在想他刚为一家一流评论刊物写完的一篇论神迹的文章，正后悔自己行文的笔调虽与近代思想的潮流相合，却沾染了几分近乎怀疑主义的色彩。
-
-「哦，完全同意。」他说。
-
-===Original===
-“Then all I can say,” fumed the general, “is that I wash my hands of the whole business, the whole business, the whole business. And if this is the way our boys are being brought up nowadays, no wonder the country is going to the dogs, the dogs, going to the dogs.”
-
-The door slammed behind him. The headmaster turned to the boy, a kindly, winning smile upon his face.
-
-“No doubt,” he said, “you now regret this rash act?”
-
-“Sir, yes, sir.”
-
-“And you would not do it again?”
-
-“Sir, no, sir.”
-
-“Then I think,” said the headmaster cheerily, “that we may deal leniently with what, after all, was but a boyish prank, eh, bishop?”
-
-“Oh, decidedly, Headmaster.”
-
-“Quite the sort of thing﻿—ha, ha!﻿—that you or I might have done﻿—er﻿—at his age?”
-
-“Oh, quite.”
-
-“Then you shall write me twenty lines of Virgil, Mulliner, and we will say no more about it.”
-
-The bishop sprang from his chair.
-
-“Mulliner! Did you say Mulliner?”
-
-“Yes.”
-
-“I have a secretary of that name. Are you, by any chance, a relation of his, my lad?”
-
-“Sir, yes, sir. Brother.”
-
-“Oh!” said the bishop.
-
-===Chinese===
-「那么我只能说，」将军怒气冲冲地说，「这整桩事我概不过问了，概不过问，概不过问。要是我们的男孩子如今就是这样教养出来的，那就难怪这个国家要完蛋，要完蛋，要完蛋喽。」
-
-门在他身后砰地关上。校长转向那男孩，脸上挂着一副和蔼动人的微笑。
-
-「毫无疑问，」他说，「你现在后悔这桩鲁莽的行为了吧？」
-
-「报告先生，是，先生。」
-
-「以后再也不干了吧？」
-
-「报告先生，不干了，先生。」
-
-「那么我想，」校长愉快地说，「这终究不过是一桩孩子气的恶作剧，我们可以从宽发落，是吧，主教？」
-
-「哦，极其应该，校长。」
-
-「很像你我——哈哈！——在他那个年纪——呃——也可能干出来的那种事，对吧？」
-
-「哦，很像。」
-
-「那你就给我抄二十行维吉尔吧，穆勒，这事咱们就不再提了。」
-
-主教从椅子里蹦了起来。
-
-「穆勒！你说的是穆勒？」
-
-「是的。」
-
-「我有个秘书就姓这个姓。小伙子，你该不会恰巧是他的亲戚吧？」
-
-「报告先生，是，先生。弟弟。」
-
-「哦！」主教说。
-
----
-
-===Original===
-The bishop found Augustine in the garden, squirting whale-oil solution on the rosebushes, for he was an enthusiastic horticulturist. He placed an affectionate hand on his shoulder.
-
-“Mulliner,” he said, “do not think that I have not detected your hidden hand behind this astonishing occurrence.”
-
-“Eh?” said Augustine. “What astonishing occurrence?”
-
-“As you are aware, Mulliner, last night, from motives which I can assure you were honourable and in accord with the truest spirit of sound Churchmanship, the Rev. Trevor Entwhistle and I were compelled to go out and paint old Fatty Hemel’s statue pink. Just now, in the headmaster’s study, a boy confessed that he had done it. That boy, Mulliner, was your brother.
-
-“Oh yes?”
-
-“It was you who, in order to save me, inspired him to that confession. Do not deny it, Mulliner.”
-
-===Chinese===
-主教在花园里找到了奥古斯丁，他正往玫瑰丛上喷洒鲸油溶液——他是个满腔热忱的园艺爱好者。主教慈爱地把一只手搭在他肩上。
-
-「穆勒，」他说，「可别以为我没有察觉，这桩惊人事变的幕后，藏着你的手。」
-
-「嗯？」奥古斯丁说。「什么惊人事变？」
-
-「你是知道的，穆勒，昨夜我出于我向你保证绝对正大光明、绝对合乎健全教会精神之最高真髓的动机，与特雷弗·恩特威斯尔牧师迫不得已出门去，把老胖子·海默尔的雕像漆成了粉色。方才在校长书房里，一个男孩招认这事是他干的。那男孩，穆勒，是你的弟弟。」
-
-「哦，是吗？」
-
-「正是你，为了救我，指点他做出了那番招认。不要抵赖，穆勒。」
-
-===Original===
-Augustine smiled an embarrassed smile.
-
-“It was nothing, Bish, nothing at all.”
-
-“I trust the matter did not involve you in any too great expense. From what I know of brothers, the lad was scarcely likely to have carried through this benevolent ruse for nothing.”
-
-“Oh, just a couple of quid. He wanted three, but I beat him down. Preposterous, I mean to say,” said Augustine warmly. “Three quid for a perfectly simple, easy job like that? And so I told him.”
-
-“It shall be returned to you, Mulliner.”
-
-“No, no, Bish.”
-
-“Yes, Mulliner, it shall be returned to you. I have not the sum on my person, but I will forward you a cheque to your new address, The Vicarage, Steeple Mummery, Hants.”
-
-===Chinese===
-奥古斯丁窘迫地笑了笑。
-
-「不值一提，老主教，压根儿不值一提。」
-
-「我相信这事没有让你破费太多。就我对兄弟们的了解，这孩子不大可能分文不取地演完这场侠义的双簧。」
-
-「哦，不过两英镑（quid）。他要三英镑，叫我砍下来了。老实说，简直是岂有此理，」奥古斯丁愤然道。「那么简单轻松的一桩活计，张口要三英镑？我就是这么跟他说的。」
-
-「这笔钱会退还给你的，穆勒。」
-
-「别，别，老主教。」
-
-「要退，穆勒，一定会退给你。我身上没带着这笔款子，但我会把支票寄往你的新地址：汉普郡（Hants.）斯蒂普尔马默里，牧师住宅（The Vicarage）。」
-
-===Original===
-Augustine’s eyes filled with sudden tears. He grasped the other’s hand.
-
-“Bish,” he said in a choking voice, “I don’t know how to thank you. But﻿—have you considered?”
-
-“Considered?”
-
-“The wife of thy bosom. Deuteronomy 13:6. What will she say when you tell her?”
-
-The bishop’s eyes gleamed with a resolute light.
-
-“Mulliner,” he said, “the point you raise had not escaped me. But I have the situation well in hand. A bird of the air shall carry the voice, and that which hath wings shall tell the matter. Ecclesiastes 10:20. I shall inform her of my decision on the long-distance telephone.”
-
-===Chinese===
-奥古斯丁的眼中蓦地噙满泪水。他紧紧握住对方的手。
-
-「老主教，」他声音哽咽地说，「我不知道该怎么谢您。可是——您考虑周全了吗？」
-
-「考虑什么？」
-
-「您怀中的妻。《申命记》13:6。您去告诉她的时候，她会怎么说？」
-
-主教的眼中闪出一道决然的光。
-
-「穆勒，」他说，「你提出的这一点，并未逃过我的注意。但整个局面，我已稳稳掌握。空中的飞鸟必传扬声音，有翅膀的也必述说这事。《传道书》10:20。我将用长途电话，把我的决定通知她。」
-
-## The Romance of a Bulb-Squeezer / 挤灯泡者的罗曼史
-
-===Original===
-Somebody had left a copy of an illustrated weekly paper in the bar-parlour of the Anglers’ Rest; and, glancing through it, I came upon the ninth full-page photograph of a celebrated musical-comedy actress that I had seen since the preceding Wednesday. This one showed her looking archly over her shoulder with a rose between her teeth, and I flung the periodical from me with a stifled cry.
-
-“Tut, tut!” said Mr. Mulliner, reprovingly. “You must not allow these things to affect you so deeply. Remember, it is not actresses’ photographs that matter, but the courage which we bring to them.”
-
-He sipped his hot Scotch.
-
-===Chinese===
-有人把一份画报周刊落在了垂钓者客栈的酒吧间里；我随手翻阅，迎头撞见一位著名音乐喜剧女演员的整版照片——自上周三以来，这已是我见到的第九张。这一张上，她齿间衔着一朵玫瑰，俏皮地回头顾盼。我把那期画报一把掷开，发出一声压抑的惊呼。
-
-「啧啧！」穆勒先生责备道。「你可不能让这种东西搅得你如此失态。记住，要紧的不是女演员的照片，而是我们面对它们时拿出的勇气。」
-
-他啜了一口他的热苏格兰威士忌。
-
----
-
-===Original===
-I wonder if you have ever reflected (he said gravely) what life must be like for the men whose trade it is to make these pictures? Statistics show that the two classes of the community which least often marry are milkmen and fashionable photographers—milkmen because they see women too early in the morning, and fashionable photographers because their days are spent in an atmosphere of feminine loveliness so monotonous that they become surfeited and morose. I know of none of the world’s workers whom I pity more sincerely than the fashionable photographer; and yet—by one of those strokes of irony which make the thoughtful man waver between sardonic laughter and sympathetic tears—it is the ambition of every youngster who enters the profession some day to become one.
-
-At the outset of his career, you see, a young photographer is sorely oppressed by human gargoyles: and gradually this begins to prey upon his nerves.
-
-===Chinese===
-不知你们可曾细细想过（他正色说道），以拍这些照片为业的人们，过的究竟是怎样的日子？统计数字表明，全社会最不常结婚的两类人，是送奶工和时髦摄影师——送奶工是因为他们清早见着女人的时辰太早，时髦摄影师则是因为他们终日泡在女性美的氛围里，这氛围单调得令他们大倒胃口、变得阴郁乖戾。世间的从业者当中，再没有谁比我更真心怜悯时髦摄影师的了；然而——命运偏偏爱开这种讽刺的玩笑，教善思之士在冷嘲的大笑与同情的泪水之间摇摆不定——每一个踏入这一行的年轻人，偏都巴望着有朝一日成为其中一员。
-
-要知道，年轻摄影师入行之初，要惨遭各路「人形怪兽滴水嘴」（gargoyle）的蹂躏；久而久之，这便开始啮噬他的神经。
-
-===Original===
-“Why is it,” I remember my cousin Clarence saying, after he had been about a year in the business, “that all these misfits want to be photographed? Why do men with faces which you would have thought they would be anxious to hush up wish to be strewn about the country on whatnots and in albums? I started out full of ardour and enthusiasm, and my eager soul is being crushed. This morning the Mayor of Tooting East came to make an appointment. He is coming tomorrow afternoon to be taken in his cocked hat and robes of office; and there is absolutely no excuse for a man with a face like that perpetuating his features. I wish to goodness I was one of those fellows who only take camera-portraits of beautiful women.”
-
-===Chinese===
-我记得我的堂侄克拉伦斯（Clarence）入行大约一年之后曾这样说：「为什么偏偏是这些歪瓜裂枣都想着来拍照？为什么那些男人——你本以为他们巴不得把自己的脸遮掩起来——却盼着把尊容撒遍全国，摆上家家户户的什物架、贴进一本本相册？我入行时满腔热忱，我那颗热切的心灵正在被碾碎。今天上午，东图廷（Tooting East）市长来预约，明天下午要来拍头戴三角帽、身着官袍的礼服照。长他那样一张脸的人还要把五官传之永远，实在找不出半点借口。老天在上，我真希望自己是那种只给美人拍肖像的家伙。」
-
-===Original===
-His dream was to come true sooner than he had imagined. Within a week the great test-case of *Biggs v. Mulliner* had raised my cousin Clarence from an obscure studio in West Kensington to the position of London’s most famous photographer.
-
-You possibly remember the case? The events that led up to it were, briefly, as follows:
-
-Jno. Horatio Biggs, O.B.E., the newly-elected Mayor of Tooting East, alighted from a cab at the door of Clarence Mulliner’s studio at four-ten on the afternoon of June the seventeenth. At four-eleven he went in. And at four-sixteen and a half he was observed shooting out of a first-floor window, vigorously assisted by my cousin, who was prodding him in the seat of the trousers with the sharp end of a photographic tripod. Those who were in a position to see stated that Clarence’s face was distorted by a fury scarcely human.
-
-Naturally the matter could not be expected to rest there. A week later the case of *Biggs v. Mulliner* had begun, the plaintiff claiming damages to the extent of ten thousand pounds and a new pair of trousers. And at first things looked very black for Clarence.
-
-===Chinese===
-他的梦想成真的速度，超出了他自己的想象。不到一周，比格斯诉穆勒案（*Biggs v. Mulliner*）这一轰动判例，便把我的堂侄克拉伦斯从西肯辛顿一间默默无闻的照相馆，捧上了伦敦最著名摄影师的宝座。
-
-这桩案子诸位也许还记得？其来龙去脉，简述如下：
-
-6 月 17 日下午四点十分，新当选的东图廷市长、大英帝国官佐勋章（O.B.E.）得主约翰·霍雷肖·比格斯（Jno. Horatio Biggs），在克拉伦斯·穆勒照相馆门口下了出租车。四点十一分，他走了进去。而到四点十六分半，已有人目睹他从二楼的窗户里飞射而出，我堂侄在一旁卖力地协助——正用照相三脚架的尖头捅他的裤子后裆。处于目击位置的人士声称，克拉伦斯的脸因一股几乎非人的狂怒而扭曲着。
-
-这种事情自然休想就此了结。一周后，比格斯诉穆勒案开庭，原告索取高达一万英镑的损害赔偿，外加一条新裤子。起初，局势对克拉伦斯来说一片漆黑。
-
-===Original===
-It was the speech of Sir Joseph Bodger, K.C., briefed for the defence, that turned the scale.
-
-“I do not,” said Sir Joseph, addressing the jury on the second day, “propose to deny the charges which have been brought against my client. We freely admit that on the seventeenth inst. we did jab the defendant with our tripod in a manner calculated to cause alarm and despondency. But, gentlemen, we plead justification. The whole case turns upon one question. Is a photographer entitled to assault—either with or, as the case may be, without a tripod—a sitter who, after being warned that his face is not up to the minimum standard requirements, insists upon remaining in the chair and moistening the lips with the tip of the tongue? Gentlemen, I say Yes!
-
-“Unless you decide in favour of my client, gentlemen of the jury, photographers—debarred by law from the privilege of rejecting sitters—will be at the mercy of anyone who comes along with the price of a dozen photographs in his pocket. You have seen the plaintiff, Biggs. You have noted his broad, slab-like face, intolerable to any man of refinement and sensibility. You have observed his walrus moustache, his double chin, his protruding eyes. Take another look at him, and then tell me if my client was not justified in chasing him with a tripod out of that sacred temple of Art and Beauty, his studio.
-
-“Gentlemen, I have finished. I leave my client’s fate in your hands with every confidence that you will return the only verdict that can conceivably issue from twelve men of your obvious intelligence, your manifest sympathy, and your superb breadth of vision.”
-
-===Chinese===
-扭转乾坤的，是受聘为被告出庭的御用大律师（K.C.）约瑟夫·博杰爵士（Sir Joseph Bodger）的一篇演说。
-
-第二天，约瑟夫爵士对陪审团说道：「我不打算否认对我委托人提出的各项指控。我们坦率承认，本月 17 日，我们确实用我们的三脚架捅了被告，其方式足以造成惊慌与沮丧。但是，诸位先生，我们的抗辩是事出正当。全案系于一个问题：一位摄影师，在警告某位顾客其容貌未达最低标准要求之后，此人仍执意赖在照相椅上，还要用舌尖舔湿嘴唇——那么，无论使用三脚架，或视情形而定不使用三脚架，摄影师是否有权对这样的人施加人身攻击？诸位先生，我的回答是：有权！
-
-「各位陪审先生，除非你们裁定我的委托人胜诉，否则摄影师们——他们被法律剥夺了拒绝顾客的特权——将任凭任何一个兜里揣着一打照片价钱的过路人摆布。你们都看见了原告比格斯。你们都注意到了他那张又宽又平、如同石板的脸，任何有教养、有感性的人都无法容忍。你们也都观察到了他的海象胡子、他的双下巴、他暴凸的双眼。请再看他一眼，然后告诉我：我的委托人用三脚架把他从艺术与美的圣殿——他的照相室——里追打出去，难道不是天经地义？
-
-「诸位先生，我的话完了。我将委托人的命运交到你们手中，并满怀信心：你们这十二位先生，显然如此聪慧、明显如此富有同情心、眼界如此超凡开阔，必将带回唯一可能做出的裁决。」
-
-===Original===
-Of course, after that there was nothing to it. The jury decided in Clarence’s favour without leaving the box; and the crowd waiting outside to hear the verdict carried him shoulder-high to his house, refusing to disperse until he had made a speech and sung *Photographers never, never, never shall be slaves*. And next morning every paper in England came out with a leading article commending him for having so courageously established, as it had not been established since the days of Magna Carta, the fundamental principle of the Liberty of the Subject.
-
-===Chinese===
-当然，此后便再无悬念。陪审团连合议室都没有进，当场裁定克拉伦斯胜诉；在外面等候裁决的人群把他扛上肩头，一路抬到他家，直到他发表了一篇演说、唱罢一曲《摄影师永远、永远、永远不做奴隶》（仿《统治吧，不列颠尼亚》「不列颠人永不为奴」句式），方才肯散去。次日清晨，英格兰的每一家报纸都登出社论，称赞他勇敢地确立了「臣民自由」这一基本原则——其确立之彻底，自《大宪章》时代以来还不曾有过。
-
----
-
-===Original===
-The effect of this publicity on Clarence’s fortunes was naturally stupendous. He had become in a flash the best-known photographer in the United Kingdom, and was now in a position to realize that vision which he had of taking the pictures of none but the beaming and the beautiful. Every day the loveliest ornaments of Society and the Stage flocked to his studio; and it was with the utmost astonishment, therefore, that, calling upon him one morning on my return to England after an absence of two years in the East, I learned that Fame and Wealth had not brought him happiness.
-
-I found him sitting moodily in his studio, staring with dull eyes at a camera-portrait of a well-known actress in a bathing-suit. He looked up listlessly as I entered.
-
-===Chinese===
-这番风头对克拉伦斯前程的影响，自然是石破天惊。他转眼间成了联合王国最负盛名的摄影师，如今总算有能力实现他那个梦想：只拍笑靥盈盈、容貌美丽之人。上流社会与舞台界最可爱的点缀们天天涌进他的照相馆。因此，当我在东方客居两年后返回英国，一天早晨去拜访他，却得知名与利都不曾给他带来幸福时，不禁惊讶到了极点。
-
-只见他郁郁地坐在照相馆里，两眼无神地盯着一张摄影肖像——某位名女演员的泳装照。我进门时，他没精打采地抬了抬眼。
-
-===Original===
-“Clarence!” I cried, shocked at his appearance, for there were hard lines about his mouth and wrinkles on a forehead that once had been smooth as alabaster. “What is wrong?”
-
-“Everything,” he replied, “I’m fed up.”
-
-“What with?”
-
-“Life. Beautiful women. This beastly photography business.”
-
-===Chinese===
-「克拉伦斯！」我为他这副模样大吃一惊，喊了出来——他的嘴角刻上了冷硬的纹路，那曾经光滑如雪花石膏的前额已起了皱纹。「你怎么了？」
-
-「一切，」他答道，「我烦透了。」
-
-「被什么烦的？」
-
-「生活。美人。这该死的照相行当。」
-
-===Original===
-I was amazed. Even in the East rumours of his success had reached me, and on my return to London I found that they had not been exaggerated. In every photographers’ club in the Metropolis, from the Negative and Solution in Pall Mall to the humble public-houses frequented by the men who do your pictures while you wait on the sands at seaside resorts, he was being freely spoken of as the logical successor to the Presidency of the Amalgamated Guild of Bulb-Squeezers.
-
-===Chinese===
-我大为惊讶。即便远在东方，他功成名就的传闻也已飘到我耳中；回到伦敦后，我发现这些传闻并无夸大。从蓓尔美尔街的「负片与显影液」（the Negative and Solution）俱乐部，到海滨浴场沙滩上「立等可取」照相师傅们光顾的那些不起眼的小酒馆，首都每一家摄影师俱乐部里，人们都顺理成章地把他称作挤灯泡者联合公会（Amalgamated Guild of Bulb-Squeezers）会长的当然继任人。
-
-===Original===
-“I can’t stick it much longer,” said Clarence, tearing the camera-portrait into a dozen pieces with a dry sob and burying his face in his hands. “Actresses nursing their dolls! Countesses simpering over kittens! Film stars among their books! In ten minutes I go to catch a train at Waterloo. I have been sent for by the Duchess of Hampshire to take some studies of Lady Monica Southbourne in the castle grounds.”
-
-A shudder ran through him. I patted him on the shoulder. I understood now.
-
-===Chinese===
-「我撑不了多久了。」克拉伦斯说着，发出一声干哑的呜咽，把那张肖像撕成十几片，将脸埋进双手。「抱着洋娃娃摆造型的女演员！对着小猫咪痴笑的伯爵夫人！在书堆里顾盼生姿的影星！十分钟后我就得去滑铁卢车站赶火车。汉普郡公爵夫人（Duchess of Hampshire）召我去，要我到城堡园地里给莫妮卡·索斯伯恩小姐（Lady Monica Southbourne）拍几组造型照。」
-
-一阵战栗传遍他的全身。我拍了拍他的肩头。我如今明白了。
-
-===Original===
-“She has the most brilliant smile in England,” he whispered.
-
-“Come, come!”
-
-“Coy yet roguish, they tell me.”
-
-“It may not be true.”
-
-“And I bet she will want to be taken offering a lump of sugar to her dog, and the picture will appear in the *Sketch* and *Tatler* as ‘Lady Monica Southbourne and Friend.’ ”
-
-“Clarence, this is morbid.”
-
-He was silent for a moment.
-
-“Ah, well,” he said, pulling himself together with a visible effort, “I have made my sodium sulphite, and I must lie in it.”
-
-===Chinese===
-「她拥有全英格兰最灿烂的笑容。」他喃喃地说。
-
-「好啦，好啦！」
-
-「人家告诉我，又娇羞又淘气。」
-
-「传闻未必作得真。」
-
-「而且我敢打赌，她准会要拍一张给她的狗递方糖的造型，照片还会登上《素描报》（the *Sketch*）和《闲谈者报》（the *Tatler*），标题就叫『莫妮卡·索斯伯恩小姐与朋友』。」
-
-「克拉伦斯，这是病态。」
-
-他沉默了片刻。
-
-「唉，也罢，」他说，显然费了好大的劲才振作起来，「这盆亚硫酸钠显影液既然是我自己配的，我也就只好自己躺进去了。」
-
-===Original===
-I saw him off in a cab. The last view I had of him was of his pale, drawn profile. He looked, I thought, like an aristocrat of the French Revolution being borne off to his doom on a tumbril. How little he guessed that the only girl in the world lay waiting for him round the corner.
-
-===Chinese===
-我送他上了出租车。我见到的最后一眼，是他那苍白紧绷的侧影。我当时想，他活像一个被押上囚车、载往厄运的法国大革命贵族。他哪里猜得到，世上独一无二的姑娘，正在拐角处等着他。
-
----
-
-===Original===
-No, you are wrong. Lady Monica did not turn out to be the only girl in the world. If what I said caused you to expect that, I misled you. Lady Monica proved to be all his fancy had pictured her. In fact even more. Not only was her smile coy yet roguish, but she had a sort of coquettish droop of the left eyelid of which no one had warned him. And, in addition to her two dogs, which she was portrayed in the act of feeding with two lumps of sugar, she possessed a totally unforeseen pet monkey, of which he was compelled to take no fewer than eleven studies.
-
-No, it was not Lady Monica who captured Clarence’s heart, but a girl in a taxi whom he met on his way to the station.
-
-===Chinese===
-不，你们猜错了。莫妮卡小姐结果并不是那世上独一无二的姑娘。倘若我的话使你们生出了这种指望，那是我把你们引上了歧途。莫妮卡小姐被证明全然符合他的想象，甚至犹有过之。她不仅笑容又娇羞又淘气，左眼皮上还有一种没人提醒过他的、卖弄风情的微微下垂。而且，除了那两条狗——照片里她正一手一块方糖喂着它们——她还养了一只全然出乎预料的宠物猴，害得他不得不为它拍了不下十一个镜头。
-
-不，俘获克拉伦斯之心的并不是莫妮卡小姐，而是他去车站途中在一辆出租车里遇到的一位姑娘。
-
-===Original===
-It was in a traffic jam at the top of Whitehall that he first observed this girl. His cab had become becalmed in a sea of omnibuses, and, chancing to look to the right, he perceived within a few feet of him another taxi, which had been heading for Trafalgar Square. There was a face at its window. It turned towards him, and their eyes met.
-
-To most men it would have seemed an unattractive face. To Clarence, surfeited with the coy, the beaming, and the delicately-chiselled, it was the most wonderful thing he had ever looked at. All his life, he felt, he had been searching for something on these lines. That snub-nose—those freckles—that breadth of cheekbone—the squareness of that chin. And not a dimple in sight. He told me afterwards that his only feeling at first was one of incredulity. He had not believed that the world contained women like this. And then the traffic jam loosened up and he was carried away.
-
-===Chinese===
-他初次注意到这位姑娘，是在白厅街口的交通堵塞之中。他的出租车在公共汽车的汪洋里搁了浅，他碰巧朝右边一望，看见离自己几英尺外还停着一辆出租车，本来是往特拉法加广场去的。车窗边有一张脸。那张脸转向他，四目相接。
-
-在大多数男人眼里，这大约算不上什么动人的脸。可在克拉伦斯眼里——娇羞的、笑靥盈盈的、轮廓精致的脸早已让他倒足了胃口——这是他平生所见最美妙的事物。他觉得，自己这辈子苦苦寻觅的，正是这样一张脸。那只狮子鼻——那些雀斑——那样宽的颧骨——那样方方正正的下巴。而且放眼望去，一个酒窝也没有。他后来告诉我，他起初唯一的感觉是不敢相信。他原不曾料到，这世上竟还有这样的女人。随后，堵塞的交通松动了，车载着他走远了。
-
-===Original===
-It was as he was passing the Houses of Parliament that the realization came to him that the strange bubbly sensation that seemed to start from just above the lower left side-pocket of his waistcoat was not, as he had at first supposed, dyspepsia, but love. Yes, love had come at long last to Clarence Mulliner; and for all the good it was likely to do him, he reflected bitterly, it might just as well have been the dyspepsia for which he had mistaken it. He loved a girl whom he would probably never see again. He did not know her name or where she lived or anything about her. All he knew was that he would cherish her image in his heart forever, and that the thought of going on with the old dreary round of photographing lovely women with coy yet roguish smiles was almost more than he could bear.
-
-===Chinese===
-车过议会大厦时，他恍然大悟：那种仿佛从马甲左下口袋上方一点冒出来的、咕嘟咕嘟的奇妙感觉，并不是他起初以为的消化不良，而是爱情。是的，爱情终于降临到了克拉伦斯·穆勒身上；可他苦涩地想，它对他能有什么好处，倒不如真是一场被他误认的消化不良。他爱上了一位姑娘，一位他多半永远不会再见的姑娘。他不知道她的名字，不知道她住在哪里，对她一无所知。他只知道，他要把她的形象珍藏于心，直到永远；而一想到还要继续那套沉闷的老营生——给笑容又娇羞又淘气的美丽女人们拍照——他就几乎无法忍受。
-
-===Original===
-However, custom is strong; and a man who has once allowed the bulb-squeezing habit to get a grip on him cannot cast it off in a moment. Next day Clarence was back in his studio, diving into the velvet nosebag as of yore and telling peeresses to watch the little birdie just as if nothing had happened. And if there was now a strange, haunting look of pain in his eyes, nobody objected to that. Indeed, inasmuch as the grief which gnawed at his heart had the effect of deepening and mellowing his camera-side manner to an almost sacerdotal unctuousness, his private sorrows actually helped his professional prestige. Women told one another that being photographed by Clarence Mulliner was like undergoing some wonderful spiritual experience in a noble cathedral; and his appointment-book became fuller than ever.
-
-===Chinese===
-不过，习惯的力量是强大的；一个让挤灯泡的瘾头攥住了的人，不可能说扔就扔。第二天，克拉伦斯照旧回到照相馆，照旧一头扎进那块马料袋似的天鹅绒遮光布里，照旧吩咐各位贵妇「瞧那只小鸟儿」，仿佛什么都不曾发生。如果说他的眼中如今添了一种挥之不去的痛楚，也没有人介意。的确，由于啃噬他心的悲愁使他镜头前的那套做派——正如医生的病榻态度——变得愈发深沉醇厚，几乎带上了祭司般的慈和，他的私痛反倒抬升了他的职业声望。太太小姐们奔走相告：让克拉伦斯·穆勒拍照，就像在一座宏伟的教堂里经历一场奇妙的灵性体验。于是他的预约簿比以往任何时候都更满了。
-
-===Original===
-So great now was his reputation that to anyone who had had the privilege of being taken by him, either full face or in profile, the doors of Society opened automatically. It was whispered that his name was to appear in the next Birthday Honours List; and at the annual banquet of the Amalgamated Bulb-Squeezers, when Sir Godfrey Stooge, the retiring President, in proposing his health, concluded a glowingly eulogistic speech with the words, “Gentlemen, I give you my destined successor, Mulliner the Liberator!” five hundred frantic photographers almost shivered the glasses on the table with their applause.
-
-And yet he was not happy. He had lost the only girl he had ever loved, and without her what was Fame? What was Affluence? What were the Highest Honours in the Land?
-
-===Chinese===
-如今他的名望已大到这般地步：凡有幸让他拍过照的——无论正面像还是侧面像——上流社会的大门都为之自动敞开。有风声说，他的名字将出现在下一期英王诞辰授勋名单上。在挤灯泡者联合公会的年度宴会上，即将卸任的会长戈弗雷·斯托奇爵士（Sir Godfrey Stooge）在为他祝酒时，以一句「诸位先生，请为我的天定继任者、解放者穆勒干杯！」收束了那篇热烈颂扬的演说，五百名狂热的摄影师掌声雷动，几乎把桌上的玻璃杯震得嗡嗡作响。
-
-然而他并不幸福。他已经失去了他唯一爱过的姑娘；没有了她，名望算什么？富足算什么？这国度里最高的荣衔又算什么？
-
-===Original===
-These were the questions he was asking himself one night as he sat in his library, sombrely sipping a final whisky-and-soda before retiring. He had asked them once and was going to ask them again, when he was interrupted by the sound of someone ringing at the front-door bell.
-
-He rose, surprised. It was late for callers. The domestic staff had gone to bed, so he went to the door and opened it. A shadowy figure was standing on the steps.
-
-===Chinese===
-一天夜里，他坐在书房里，阴郁地啜着睡前的最后一杯威士忌苏打，在心里翻来覆去地问着这些问题。他问过一遍，正要再问一遍，却被一阵前门门铃声打断了。
-
-他惊讶地起身。这个钟点来客未免太晚。仆人们都已就寝，于是他亲自走到门前，拉开门。台阶上立着一个影影绰绰的身影。
-
-===Original===
-“Mr. Mulliner?”
-
-“I am Mr. Mulliner.”
-
-The man stepped past him into the hall. And, as he did so, Clarence saw that he was wearing over the upper half of his face a black velvet mask.
-
-“I must apologize for hiding my face, Mr. Mulliner,” the visitor said, as Clarence led him to the library.
-
-“Not at all,” replied Clarence, courteously. “No doubt it is all for the best.”
-
-“Indeed?” said the other, with a touch of asperity. “If you really want to know, I am probably as handsome a man as there is in London. But my mission is one of such extraordinary secrecy that I dare not run the risk of being recognized.” He paused, and Clarence saw his eyes glint through the holes in the mask as he directed a rapid gaze into each corner of the library, “Mr. Mulliner, have you any acquaintance with the ramifications of international secret politics?”
-
-===Chinese===
-「是穆勒先生吗？」
-
-「我正是穆勒先生。」
-
-那人从他身旁擦过，走进门厅。就在这一擦之间，克拉伦斯看见他的上半张脸罩着一只黑天鹅绒面罩。
-
-「我必须为遮住脸向您道歉，穆勒先生。」克拉伦斯领他往书房走时，来客说道。
-
-「一点也不，」克拉伦斯彬彬有礼地答道。「毫无疑问，这样再好不过。」
-
-「是吗？」对方话里带上了几分尖刻。「您若真想知道，我大概是伦敦数得着的美男子。但我的使命机密到了非同寻常的地步，我不敢冒被认出来的风险。」他顿了顿；克拉伦斯看见他的双眼在面罩的眼孔后闪着光，飞快地朝书房的每个角落各扫了一眼。「穆勒先生，国际秘密政治的千头万绪，您可有所了解？」
-
-===Original===
-“I have.”
-
-“And you are a patriot?”
-
-“I am.”
-
-“Then I can speak freely. No doubt you are aware, Mr. Mulliner, that for some time past this country and a certain rival Power have been competing for the friendship and alliance of a certain other Power?”
-
-===Chinese===
-「略有了解。」
-
-「那么，您是爱国者吗？」
-
-「我是。」
-
-「那我就可以直言不讳了。穆勒先生，您想必知道，一段时间以来，本国与某一个敌对大国，一直在争夺另一个大国的友谊与同盟吧？」
-
-===Original===
-“No,” said Clarence, “they didn’t tell me that.”
-
-“Such is the case. And the President of this Power—”
-
-“Which one?”
-
-“The second one.”
-
-“Call it B.”
-
-===Chinese===
-「不知道，」克拉伦斯说，「这件事他们没有通知我。」
-
-「事实如此。而这个大国的总统——」
-
-「哪一个？」
-
-「第二个。」
-
-「那就称它乙国吧。」
-
-===Original===
-“The President of Power B is now in London. He arrived incognito, travelling under the assumed name of J. J. Shubert: and the representatives of Power A, to the best of our knowledge, are not yet aware of his presence. This gives us just the few hours necessary to clinch this treaty with Power B before Power A can interfere. I ought to tell you, Mr. Mulliner, that if Power B forms an alliance with this country, the supremacy of the Anglo-Saxon race will be secured for hundreds of years. Whereas if Power A gets hold of Power B, civilization will be thrown into the melting-pot. In the eyes of all Europe—and when I say all Europe I refer particularly to Powers C, D, and E—this nation would sink to the rank of a fourth-class Power.”
-
-“Call it Power F,” said Clarence.
-
-===Chinese===
-「乙国总统眼下正在伦敦。他微服而来，化名 J·J·舒伯特（J. J. Shubert）旅行；而据我们所知，甲国（Power A）的代表们尚未察觉他的行踪。这就给了我们恰到好处的几个钟头，趁甲国来得及插手之前，与乙国把条约敲定。穆勒先生，我应当告诉您：倘若乙国与本国缔盟，盎格鲁-撒克逊种族的霸业便可稳保数百年；反之，倘若甲国把乙国抓到手里，文明就要被扔进熔炉里重铸。在全欧洲的眼中——我说全欧洲，特指丙国、丁国和戊国——本国将沦落为四等国家的地位。」
-
-「这个国家就称己国吧。」克拉伦斯说。
-
-===Original===
-“It rests with you, Mr. Mulliner, to save England.”
-
-“Great Britain,” corrected Clarence. He was half Scotch on his mother’s side. “But how? What can I do about it?”
-
-“The position is this. The President of Power B has an overwhelming desire to have his photograph taken by Clarence Mulliner. Consent to take it, and our difficulties will be at an end. Overcome with gratitude, he will sign the treaty, and the Anglo-Saxon race will be safe.”
-
-Clarence did not hesitate. Apart from the natural gratification of feeling that he was doing the Anglo-Saxon race a bit of good, business was business; and if the President took a dozen of the large size finished in silver wash it would mean a nice profit.
-
-===Chinese===
-「拯救英格兰的重任，穆勒先生，如今就系于您一身了。」
-
-「是大不列颠，」克拉伦斯纠正道。他母亲一方有一半苏格兰血统。「可是怎么救？我又能做些什么？」
-
-「情况是这样的。乙国总统有一个压倒一切的愿望：让克拉伦斯·穆勒给他拍照。您若肯接下，我们的难题便告终结。他将在感激涕零之中签署条约，盎格鲁-撒克逊种族也就安然无恙了。」
-
-克拉伦斯没有犹豫。且不说一想到自己能为盎格鲁-撒克逊种族略尽绵薄而自然生出的快慰，生意终归是生意；倘若总统打一打大尺寸、银色装裱的成品，那可是一笔可观的进账。
-
-===Original===
-“I shall be delighted,” he said.
-
-“Your patriotism,” said the visitor, “will not go unrewarded. It will be gratefully noted in the Very Highest Circles.”
-
-Clarence reached for his appointment-book.
-
-“Now, let me see. Wednesday?—No, I’m full up Wednesday. Thursday?—No. Suppose the President looks in at my studio between four and five on Friday?”
-
-The visitor uttered a gasp.
-
-===Chinese===
-「我十分乐意。」他说。
-
-「您的爱国热忱，」来客说，「绝不会没有报偿。最高层的圈子将感恩铭记。」
-
-克拉伦斯伸手去取预约簿。
-
-「我来看看。星期三？——不行，星期三约满了。星期四？——也不行。要不这样，请总统星期五四点到五点之间，到敝馆来坐一坐？」
-
-来客倒抽了一口冷气。
-
-===Original===
-“Good heavens, Mr. Mulliner,” he exclaimed, “surely you do not imagine that, with the vast issues at stake, these things can be done openly and in daylight? If the devils in the pay of Power A were to learn that the President intended to have his photograph taken by you, I would not give a straw for your chances of living an hour.”
-
-“Then what do you suggest?”
-
-“You must accompany me now to the President’s suite at the Milan Hotel. We shall travel in a closed car, and God send that these fiends did not recognize me as I came here. If they did, we shall never reach that car alive. Have you, by any chance, while we have been talking, heard the hoot of an owl?”
-
-===Chinese===
-「天哪，穆勒先生，」他失声叫道，「您总不见得以为，在干系如此重大的事情上，这类事可以在光天化日之下公开进行吧？倘若甲国豢养的魔鬼们得知总统打算请您拍照，那您还能活过一个钟头的指望，在我看来连根稻草都不值。」
-
-「那您有何高见？」
-
-「您必须现在就随我前往米兰旅馆（Milan Hotel）总统下榻的套房。我们乘一辆封闭轿车走。求上帝保佑，那帮恶魔在我来的路上没有把我认出来。若是认了出来，我们就休想活着走到那辆车跟前。对了，我们谈话这当儿，您可巧听见过猫头鹰叫吗？」
-
-===Original===
-“No,” said Clarence. “No owls.”
-
-“Then perhaps they are nowhere near. The fiends always imitate the hoot of an owl.”
-
-“A thing,” said Clarence, “which I tried to do when I was a small boy and never seemed able to manage. The popular idea that owls say ‘Tu-whit, tu-whoo’ is all wrong. The actual noise they make is something far more difficult and complex, and it was beyond me.”
-
-“Quite so.” The visitor looked at his watch. “However, absorbing as these reminiscences of your boyhood days are, time is flying. Shall we be making a start?”
-
-===Chinese===
-「没有，」克拉伦斯说，「没有猫头鹰。」
-
-「那他们或许还离得远。那些恶魔向来学猫头鹰叫。」
-
-「这个玩意儿，」克拉伦斯说，「我小时候学过，怎么也学不像。世人以为猫头鹰叫起来是『图-惠特、图-呼』（tu-whit, tu-whoo），全弄错了。它们实际的叫声要难学得多、繁复得多，超出我力所能及。」
-
-「正是这样。」来客看了看表。「不过，您童年时光的这些追忆固然引人入胜，时间却在飞逝。我们是不是该动身了？」
-
-===Original===
-“Certainly.”
-
-“Then follow me.”
-
-It appeared to be holiday-time for fiends, or else the night-shift had not yet come on, for they reached the car without being molested. Clarence stepped in, and his masked visitor, after a keen look up and down the street, followed him.
-
-“Talking of my boyhood—” began Clarence.
-
-The sentence was never completed. A soft wet pad was pressed over his nostrils: the air became a-reek with the sickly fumes of chloroform: and Clarence knew no more.
-
-===Chinese===
-「当然。」
-
-「那就随我来。」
-
-看来那晚是恶魔们的假日，再不然就是夜班还没有上岗——他们一路未受骚扰，走到了车前。克拉伦斯上了车；那位蒙面来客朝街的上下游目扫了一遍，跟着钻了进来。
-
-「说起我的童年——」克拉伦斯开了腔。
-
-这句话永远没能说完。一块柔软的湿布捂上了他的鼻孔：空气里弥漫开氯仿那股甜腻刺鼻的气味：克拉伦斯便人事不省了。
-
----
-
-===Original===
-When he came to, he was no longer in the car. He found himself lying on a bed in a room in a strange house. It was a medium-sized room with scarlet wallpaper, simply furnished with a wash-hand stand, a chest of drawers, two cane-bottomed chairs, and a “God Bless Our Home” motto framed in oak. He was conscious of a severe headache, and was about to rise and make for the water-bottle on the washstand when, to his consternation, he discovered that his arms and legs were shackled with stout cord.
-
-As a family, the Mulliners have always been noted for their reckless courage; and Clarence was no exception to the rule. But for an instant his heart undeniably beat a little faster. He saw now that his masked visitor had tricked him. Instead of being a representative of His Majesty’s Diplomatic Service (a most respectable class of men), he had really been all along a fiend in the pay of Power A.
-
-No doubt he and his vile associates were even now chuckling at the ease with which their victim had been duped. Clarence gritted his teeth and struggled vainly to loose the knots which secured his wrists. He had fallen back exhausted when he heard the sound of a key turning and the door opened. Somebody crossed the room and stood by the bed, looking down on him.
-
-===Chinese===
-等他醒过来时，人已不在车里。他发现自己躺在陌生宅子里一间屋子的床上。那是一间中等大小的屋子，贴着猩红色墙纸，陈设简朴：一个洗脸架，一口五斗柜，两把藤座椅子，还有一条装在橡木框里的「上帝保佑我们家」的格言。他只觉头痛欲裂，正要起身去够洗脸架上的水瓶，却惊愕地发现，自己的胳膊和双腿已被粗绳捆了个结实。
-
-我们穆勒家族向来以胆大包天的勇气著称；克拉伦斯也概莫能外。但有一瞬间，他的心不由分说地跳快了几拍。他如今看清了：那位蒙面来客诓骗了他。此人根本不是国王陛下外交部门的人员（那可是最体面的一类人），从头到尾都是受雇于甲国的恶魔。
-
-无疑，他和他那伙恶棍此刻正为猎物如此轻易上钩而窃笑不已。克拉伦斯咬紧牙关，拼命想解开腕上的绳结，终归徒劳。他精疲力竭地瘫倒回去，这时听见了钥匙转动的声音，门开了。有人穿过房间，在床边站定，低头看他。
-
-===Original===
-The newcomer was a stout man with a complexion that matched the wallpaper. He was puffing slightly, as if he had found the stairs trying. He had broad, slab-like features; and his face was split in the middle by a walrus moustache. Somewhere and in some place, Clarence was convinced, he had seen this man before.
-
-And then it all came back to him. An open window with a pleasant summer breeze blowing in; a stout man in a cocked hat trying to climb through this window; and he, Clarence, doing his best to help him with the sharp end of a tripod. It was Jno. Horatio Biggs, the Mayor of Tooting East.
-
-A shudder of loathing ran through Clarence.
-
-===Chinese===
-来人是个胖子，脸色同那墙纸正是一路。他微微喘着气，仿佛一段楼梯已把他折腾得够呛。他生着一张又宽又平、如同门板的脸，中间让一部海象胡子一分为二。克拉伦斯确信，自己在某时某地，见过这个人。
-
-接着，往事一齐涌了回来。一扇敞开的窗户，一阵宜人的夏日清风从窗外吹进来；一个戴三角帽的胖子正拼命想从这扇窗户里爬出去；而他克拉伦斯，正拿三脚架的尖头竭力助他一臂之力。此人正是约翰·霍雷肖·比格斯，东图廷市长。
-
-一阵憎恶的战栗传遍克拉伦斯全身。
-
-===Original===
-“Traitor!” he cried.
-
-“Eh?” said the Mayor.
-
-“If anybody had told me that a son of Tooting, nursed in the keen air of freedom which blows across the Common, would sell himself for gold to the enemies of his country, I would never have believed it. Well, you may tell your employers—”
-
-===Chinese===
-「叛徒！」他喊道。
-
-「嗯？」市长说。
-
-「倘若有人告诉我，一个图廷之子，一个在吹过公共草地的凛冽自由空气中长大的人，竟会为了金子把自己出卖给祖国的仇敌，我是无论如何不会相信的。好吧，你可以转告你的主子们——」
-
-===Original===
-“What employers?”
-
-“Power A.”
-
-“Oh, that?” said the Mayor. “I am afraid my secretary, whom I instructed to bring you to this house, was obliged to romance a little in order to ensure your accompanying him, Mr. Mulliner. All that about Power A and Power B was just his little joke. If you want to know why you were brought here—”
-
-Clarence uttered a low groan.
-
-“I have guessed your ghastly object, you ghastly object,” he said quietly. “You want me to photograph you.”
-
-===Chinese===
-「什么主子们？」
-
-「甲国。」
-
-「哦，那个呀？」市长说。「恐怕是我那位奉命把您请到这宅子里来的秘书，为了确保您肯随他同来，不得不信口编派了几句，穆勒先生。什么甲国乙国，不过是他的小玩笑罢了。您若真想知道您为何被请到这儿来——」
-
-克拉伦斯发出一声低低的呻吟。
-
-「你那骇人的图谋我已猜到了，你这骇人的货色，」他平心静气地说。「你想让我给你拍照。」
-
-===Original===
-The Mayor shook his head.
-
-“Not myself. I realize that that can never be. My daughter.”
-
-“Your daughter?”
-
-“My daughter.”
-
-“Does she take after you?”
-
-“People tell me there is a resemblance.”
-
-===Chinese===
-市长摇了摇头。
-
-「不是我本人。我明白那永远办不到。是我女儿。」
-
-「你女儿？」
-
-「我女儿。」
-
-「她长得像你吗？」
-
-「人家告诉我，确有几分相像。」
-
-===Original===
-“I refuse,” said Clarence.
-
-“Think well, Mr. Mulliner.”
-
-“I have done all the thinking that is necessary. England—or, rather, Great Britain—looks to me to photograph only her fairest and loveliest; and though, as a man, I admit that I loathe beautiful women, as a photographer I have a duty to consider that is higher than any personal feelings. History has yet to record an instance of a photographer playing his country false, and Clarence Mulliner is not the man to supply the first one. I decline your offer.”
-
-“I wasn’t looking on it exactly as an offer,” said the Mayor, thoughtfully. “More as a command, if you get my meaning.”
-
-“You imagine that you can bend a lens-artist to your will and make him false to his professional reputation?”
-
-“I was thinking of having a try.”
-
-===Chinese===
-「我拒绝。」克拉伦斯说。
-
-「三思，穆勒先生。」
-
-「该想的我都想完了。英格兰——不，应当说大不列颠——指望我只拍她最秀美、最可爱的人物；而且，虽然作为一个人，我承认我厌恶美人，但作为一名摄影师，我有一份高于一切个人情感的天职须得顾全。历史上还从未记载过哪位摄影师背叛祖国，克拉伦斯·穆勒也不是去开这个先例的人。你的提议，我拒绝。」
-
-「我倒没怎么把它当成提议，」市长若有所思地说，「更接近一道命令，不知您可听得出我的意思。」
-
-「你以为，你能叫一位镜头艺术家屈从你的意志，教他背叛自己的职业声誉吗？」
-
-「我正想着试上一试。」
-
-===Original===
-“Do you realize that, if my incarceration here were known, ten thousand photographers would tear this house brick from brick and you limb from limb?”
-
-“But it isn’t,” the Mayor pointed out. “And that, if you follow me, is the whole point. You came here by night in a closed car. You could stay here for the rest of your life, and no one would be any the wiser. I really think you had better reconsider, Mr. Mulliner.”
-
-“You have had my answer.”
-
-“Well, I’ll leave you to think it over. Dinner will be served at seven-thirty. Don’t bother to dress.” At half past seven precisely the door opened again and the Mayor reappeared, followed by a butler bearing on a silver salver a glass of water and a small slice of bread. Pride urged Clarence to reject the refreshment, but hunger overcame pride. He swallowed the bread which the butler offered him in small bits in a spoon, and drank the water.
-
-===Chinese===
-「你可意识到，倘若我被囚禁在此的事传扬出去，一万名摄影师会把这座房子拆得一块砖挨不着一块砖，把你撕得一条胳膊找不到一条腿？」
-
-「可它没有传扬出去，」市长指出。「而这一点，您若跟得上我的思路，正是全部的关键。您是深夜乘封闭轿车来的。您尽可以在这宅子里住到寿终正寝，谁也不会多明白半分。我真觉得，您最好还是再考虑考虑，穆勒先生。」
-
-「我的答复，你已经得到过了。」
-
-「好吧，我留您自个儿慢慢想。晚饭七点半开。不必费神更衣。」七点半整，房门再度打开，市长去而复返，身后跟着一名管家，银托盘上端着一杯清水和一小片面包。自尊心怂恿克拉伦斯拒领这份「茶点」，可饥饿压倒了自尊心。管家把面包掰成小碎块、用茶匙一勺勺递将过来，他一一咽下，又喝了水。
-
-===Original===
-“At what hour would the gentleman desire breakfast, sir?” asked the butler.
-
-“Now,” said Clarence, for his appetite, always healthy, seemed to have been sharpened by the trials which he had undergone.
-
-“Let us say nine o’clock,” suggested the Mayor. “Put aside another slice of that bread, Meadows. And no doubt Mr. Mulliner would enjoy a glass of this excellent water.”
-
-===Chinese===
-「这位先生想几点用早餐，先生？」管家问道。
-
-「现在就用。」克拉伦斯说——他的胃口素来健旺，经过这番磨难，似乎更被磨砺得锋利了。
-
-「就定九点吧。」市长建议道。「梅多斯（Meadows），再留一片那种面包。想必穆勒先生还乐意再来一杯这种上好的清水。」
-
----
-
-===Original===
-For perhaps half an hour after his host had left him, Clarence’s mind was obsessed to the exclusion of all other thoughts by a vision of the dinner he would have liked to be enjoying. All we Mulliners have been good trenchermen, and to put a bit of bread into it after it had been unoccupied for a whole day was to offer to Clarence’s stomach an insult which it resented with an indescribable bitterness. Clarence’s only emotion for some considerable time, then, was that of hunger. His thoughts centred themselves on food. And it was to this fact, oddly enough, that he owed his release.
-
-===Chinese===
-主人走后约莫半个钟头里，克拉伦斯的头脑被一个念头盘踞到排除其余一切的地步：一顿他恨不得立刻享用的晚餐。我们穆勒家的人个个都是餐桌上的健者，而让空了一整天的肚子只得到一小片面包，这对克拉伦斯的胃不啻一场侮辱，它正以难以言喻的悲愤提出抗议。于是，在那相当长的一段时间里，克拉伦斯唯一的情绪便是饥饿。他的心思全聚在吃食上。而说来也怪，他的获救，恰恰要归功于这一事实。
-
-===Original===
-For, as he lay there in a sort of delirium, picturing himself getting outside a medium-cooked steak smothered in onions, with grilled tomatoes and floury potatoes on the side, it was suddenly borne in upon him that this steak did not taste quite so good as other steaks which he had eaten in the past. It was tough and lacked juiciness. It tasted just like rope.
-
-And then, his mind clearing, he saw that it actually was rope. Carried away by the anguish of hunger, he had been chewing the cord which bound his hands; and he now discovered that he had bitten into it quite deeply.
-
-A sudden flood of hope poured over Clarence Mulliner. Carrying on at this rate, he perceived, he would be able ere long to free himself. It only needed a little imagination. After a brief interval to rest his aching jaws, he put himself deliberately into that state of relaxation which is recommended by the apostles of Suggestion.
-
-===Chinese===
-只因他躺在那里，神思恍惚，正想象自己在放开手脚消灭一块五分熟、洋葱铺顶的牛排，边上配着烤番茄和粉糯土豆——忽然间，他猛然醒悟：这块牛排的滋味，似乎不及他往日吃过的别块牛排。又老又柴，缺汁少水。吃起来活像绳子。
-
-接着，他的头脑清明起来，看清了那果然就是绳子。他被饥饿的苦楚冲昏了头，方才一直在咀嚼捆手的绳索；此刻他发现，自己已把它咬得相当深了。
-
-一股希望的洪流漫过克拉伦斯·穆勒全身。他看得分明：照这个速度啃下去，不需多久他便能脱身。所需的只是一点想象力。他先歇了片刻，让酸痛的腮帮缓一缓，随后刻意进入「暗示法」传道士们极力推荐的那种放松状态。
-
-===Original===
-“I am entering the dining-room of my club,” murmured Clarence. “I am sitting down. The waiter is handing me the bill of fare. I have selected roast duck with green peas and new potatoes, lamb cutlets with brussels sprouts, fricassee of chicken, porterhouse steak, boiled beef and carrots, leg of mutton, haunch of mutton, mutton chops, curried mutton, veal, kidneys sauté, spaghetti Caruso, and eggs and bacon, fried on both sides. The waiter is now bringing my order. I have taken up my knife and fork. I am beginning to eat.”
-
-===Chinese===
-「我正走进俱乐部的餐厅，」克拉伦斯喃喃道。「我落座了。侍者正把菜单递给我。我已点定：青豌豆新土豆烤鸭、抱子甘蓝煎羊排、白汁烩鸡、上等腰肉牛排、胡萝卜炖牛肉、羊腿、羊后腿、羊排、咖喱羊肉、小牛肉、煎腰子、卡鲁索意面，外加两面煎透的鸡蛋咸肉。侍者正端上我点的菜。我拿起了刀叉。我要开始吃了。」
-
-===Original===
-And, murmuring a brief grace, Clarence flung himself on the rope and set to.
-
-Twenty minutes later he was hobbling about the room, restoring the circulation to his cramped limbs.
-
-Just as he had succeeded in getting himself nicely limbered up, he heard the key turning in the door.
-
-===Chinese===
-于是，克拉伦斯低声诵了一句简短的饭前祝谢，便向那根绳子扑去，大嚼特嚼起来。
-
-二十分钟后，他已在屋里一瘸一拐地踱步，让蜷麻僵硬的四肢恢复血脉流通。
-
-他刚把自己活动得筋骨舒展，便听见钥匙在锁孔里转动。
-
-===Original===
-Clarence crouched for the spring. The room was quite dark now, and he was glad of it, for darkness well fitted the work which lay before him. His plans, conceived on the spur of the moment, were necessarily sketchy, but they included jumping on the Mayor’s shoulders and pulling his head off. After that, no doubt, other modes of self-expression would suggest themselves.
-
-The door opened. Clarence made his leap. And he was just about to start on the programme as arranged, when he discovered with a shock of horror that this was no O.B.E. that he was being rough with, but a woman. And no photographer worthy of the name will ever lay a hand upon a woman, save to raise her chin and tilt it a little more to the left.
-
-===Chinese===
-克拉伦斯蹲身蓄势，准备扑击。屋里此刻已一片漆黑，他正求之不得，因为黑暗与眼前这份工作正相般配。他的计划是灵机一动想出来的，难免粗疏，但其中已包含跳上市长的双肩、把他的脑袋拧下来这两项。在那之后，无疑还会有别的自我表达方式自行浮现。
-
-门开了。克拉伦斯一跃而前。他正要按既定方案开工，却惊骇交加地发现，遭他下重手对付的这位并不是什么 O.B.E. 勋衔的市长，而是一个女人。而凡配得上摄影师这一名号的人，是绝不对女人伸手的——除非是托起她的下巴，叫它再往左偏一点。
-
-===Original===
-“I beg your pardon!” he cried.
-
-“Don’t mention it,” said his visitor, in a low voice. “I hope I didn’t disturb you.”
-
-“Not at all,” said Clarence.
-
-There was a pause.
-
-“Rotten weather,” said Clarence, feeling that it was for him, as the male member of the sketch, to keep the conversation going.
-
-“Yes, isn’t it?”
-
-===Chinese===
-「恕我冒犯！」他喊道。
-
-「不必挂怀，」来客低声说。「但愿我没有搅扰了您。」
-
-「一点也不。」克拉伦斯说。
-
-出现了一阵沉默。
-
-「天气真够呛，」克拉伦斯说。他觉得，身为这场小小局面里的男方，把谈话维持下去是他的本分。
-
-「可不是嘛。」
-
-===Original===
-“A lot of rain we’ve had this summer.”
-
-“Yes. It seems to get worse every year.”
-
-“Doesn’t it?”
-
-“So bad for tennis.”
-
-“And cricket.”
-
-“And polo.”
-
-“And garden parties.”
-
-“I hate rain.”
-
-“So do I.”
-
-“Of course, we may have a fine August.”
-
-“Yes, there’s always that.”
-
-===Chinese===
-「今年夏天雨水真多。」
-
-「是啊，一年比一年不像话。」
-
-「谁说不是？」
-
-「打网球最遭殃了。」
-
-「还有板球。」
-
-「还有马球。」
-
-「还有游园会。」
-
-「我恨死下雨了。」
-
-「我也是。」
-
-「当然，八月说不定会天晴。」
-
-「是啊，总还有这个盼头。」
-
-===Original===
-The ice was broken, and the girl seemed to become more at her ease.
-
-“I came to let you out,” she said. “I must apologize for my father. He loves me foolishly and has no scruples where my happiness is concerned. He has always yearned to have me photographed by you, but I cannot consent to allow a photographer to be coerced into abandoning his principles. If you will follow me, I will let you out by the front door.”
-
-“It’s awfully good of you,” said Clarence, awkwardly. As any man of nice sentiment would have been, he was embarrassed. He wished that he could have obliged this kindhearted girl by taking her picture, but a natural delicacy restrained him from touching on this subject. They went down the stairs in silence.
-
-===Chinese===
-坚冰既破，姑娘似乎自在了几分。
-
-「我是来放您出去的，」她说。「我必须替我父亲道歉。他溺爱我溺爱得没了分寸，凡关涉到我的幸福，他便再无半点顾忌。他一直巴望着能由您来给我拍照，可我不能容许一位摄影师被人胁迫着背弃自己的原则。您若肯随我来，我送您走正门。」
-
-「你真是太好了，」克拉伦斯局促地说。但凡情感细腻的男子处此境地都会如此，他觉得难为情。他本想给这位好心的姑娘拍一张照，成全她的心愿，可一种天生的分寸感让他不便启齿。两人默默地下了楼梯。
-
-===Original===
-On the first landing a hand was placed on his in the darkness and the girl’s voice whispered in his ear.
-
-“We are just outside father’s study,” he heard her say. “We must be as quiet as mice.”
-
-“As what?” said Clarence.
-
-“Mice.”
-
-“Oh, rather,” said Clarence, and immediately bumped into what appeared to be a pedestal of some sort.
-
-These pedestals usually have vases on top of them, and it was revealed to Clarence a moment later that this one was no exception. There was a noise like ten simultaneous dinner-services coming apart in the hands of ten simultaneous parlour-maids; and then the door was flung open, the landing became flooded with light, and the Mayor of Tooting East stood before them. He was carrying a revolver and his face was dark with menace.
-
-===Chinese===
-在第一段楼梯的平台上，黑暗中一只手轻轻搭上了他的手，姑娘的声音在他耳边低语。
-
-「我们此刻正走到父亲书房门外，」他听见她说，「我们必须安静得像老鼠一样。」
-
-「像什么？」克拉伦斯问。
-
-「像老鼠。」
-
-「哦，那是自然。」克拉伦斯话音未落，随即便撞上了什么，像是一尊底座之类的东西。
-
-这种底座顶上照例都供着花瓶；片刻之后，克拉伦斯便领教了这一尊也绝不例外。一声脆响，仿佛十套餐具同时在十位客厅女佣的手里散了架；紧接着，书房门被猛地拉开，平台上灯火通明，东图廷市长站在了他们面前。他手里握着一把左轮手枪，脸上阴云密布，满是威胁。
-
-===Original===
-“Ha!” said the Mayor.
-
-But Clarence was paying no attention to him. He was staring open-mouthed at the girl. She had shrunk back against the wall, and the light fell full upon her.
-
-“You!” cried Clarence.
-
-“This—” began the Mayor.
-
-“You! At last!”
-
-“This is a pretty—”
-
-“Am I dreaming?”
-
-“This is a pretty state of af—”
-
-“Ever since that day I saw you in the cab I have been scouring London for you. To think that I have found you at last!”
-
-===Chinese===
-「哈！」市长说。
-
-可克拉伦斯根本无暇理会他。他正张着嘴，怔怔地盯着那姑娘。她缩身退到墙边，灯光不偏不倚，正正落满她一身。
-
-「是你！」克拉伦斯喊道。
-
-「好一个——」市长开口道。
-
-「是你！可算找着了！」
-
-「好一个体面的——」
-
-「我是在做梦吗？」
-
-「好一个体面的局——」
-
-「自打那天在出租车里见了你，我把整个伦敦都翻了个遍。想不到，我到底还是找着了你！」
-
-===Original===
-“This is a pretty state of affairs,” said the Mayor, breathing on the barrel of his revolver and polishing it on the sleeve of his coat. “My daughter helping the foe of her family to fly—”
-
-“Flee, father,” corrected the girl, faintly.
-
-“Flea or fly—this is no time for arguing about insects. Let me tell you—”
-
-===Chinese===
-「好一个体面的局面，」市长说着，朝左轮手枪的枪管呵了口气，用衣袖擦了擦。「我的女儿，帮着本家的仇敌飞——」
-
-「是『逃走』，父亲。」姑娘轻声纠正道。
-
-「飞也好，跳蚤也好——现在不是争论昆虫的时候。你听我说——」（原文谐音双关：fly／flee／flea——飞走／逃走／跳蚤。）
-
-===Original===
-Clarence interrupted him indignantly.
-
-“What do you mean,” he cried, “by saying that she took after you?”
-
-“She does.”
-
-“She does not. She is the loveliest girl in the world, while you look like Lon Chaney made up for something. See for yourself.” Clarence led them to the large mirror at the head of the stairs. “Your face—if you can call it that—is one of those beastly blobby squashy sort of faces—”
-
-“Here!” said the Mayor.
-
-“—whereas hers is simply divine. Your eyes are bulbous and goofy—”
-
-“Hey!” said the Mayor.
-
-“—while hers are sweet and soft and intelligent. Your ears—”
-
-“Yes, yes,” said the Mayor, petulantly. “Some other time, some other time. Then am I to take it, Mr. Mulliner—”
-
-===Chinese===
-克拉伦斯愤然打断了他。
-
-「你是什么意思，」他喊道，「说什么她长得像你？」
-
-「就是像。」
-
-「才不像。她是全世界最可爱的姑娘，而你呢，活像朗·钱尼（Lon Chaney）化好妆要去演什么怪物。你自己瞧瞧。」克拉伦斯领着他们走到楼梯口的大镜子前。「你的脸——如果那也配称作脸的话——就是那种讨厌的、软塌塌、一摊糨糊似的脸——」
-
-「喂！」市长说。
-
-「——而她的脸简直神圣。你的眼睛又暴凸又呆滞——」
-
-「嘿！」市长说。
-
-「——而她的眼睛又甜美、又温柔、又聪慧。你的耳朵——」
-
-「行了，行了，」市长烦躁地说，「改天再数落，改天再数落。那么，我是否可以理解为，穆勒先生——」
-
-===Original===
-“Call me Clarence.”
-
-“I refuse to call you Clarence.”
-
-“You will have to very shortly, when I am your son-in-law.”
-
-The girl uttered a cry. The Mayor uttered a louder cry.
-
-“My son-in-law!”
-
-“That,” said Clarence, firmly, “is what I intend to be—and speedily.” He turned to the girl. “I am a man of volcanic passions, and now that love has come to me there is no power in heaven or earth that can keep me from the object of my love. It will be my never-ceasing task—er—”
-
-===Chinese===
-「叫我克拉伦斯。」
-
-「我拒绝叫你克拉伦斯。」
-
-「用不了多久，你就不得不叫了——等我做了你的女婿。」
-
-姑娘发出一声惊呼。市长发出一声更响的惊呼。
-
-「我的女婿！」
-
-「那，」克拉伦斯斩钉截铁地说，「正是我打算做的——而且要快。」他转向姑娘。「我是个火山般炽烈的人；如今爱情既已降临我身，天上地下，再没有任何力量能把我同我心爱的人分开。我将永不停歇地致力于——呃——」
-
-===Original===
-“Gladys,” prompted the girl.
-
-“Thank you. It will be my never-ceasing task, Gladys, to strive daily to make you return that love—”
-
-“You need not strive, Clarence,” she whispered, softly. “It is already returned.”
-
-Clarence reeled.
-
-“Already?” he gasped.
-
-===Chinese===
-「格拉迪斯（Gladys），」姑娘提词道。
-
-「谢谢。我将永不停歇地致力于，格拉迪斯，天天努力，好教你也回报这份爱——」
-
-「你不必努力了，克拉伦斯，」她柔声低语。「它早已得到了回报。」
-
-克拉伦斯踉跄了一晃。
-
-「早已？」他喘着气问。
-
-===Original===
-“I have loved you since I saw you in that cab. When we were torn asunder, I felt quite faint.”
-
-“So did I. I was in a daze. I tipped my cabman at Waterloo three half-crowns. I was aflame with love.”
-
-“I can hardly believe it.”
-
-“Nor could I, when I found out. I thought it was threepence. And ever since that day—”
-
-The Mayor coughed.
-
-===Chinese===
-「自打在那辆出租车里见到你，我就爱上你了。我们被生生拆散的时候，我简直要晕过去。」
-
-「我也是。我整个人都懵了。在滑铁卢车站，我出手就给了车夫三枚半克朗（half-crown，每枚合两先令六便士）的小费。我浑身燃烧着爱情。」
-
-「我简直不敢相信。」
-
-「我发觉的时候也不敢相信。我还以为给的是三便士呢。而且自那一天起——」
-
-市长咳嗽了一声。
-
-===Original===
-“Then am I to take it—er—Clarence,” he said, “that your objections to photographing my daughter are removed?”
-
-Clarence laughed happily.
-
-“Listen,” he said, “and I’ll show you the sort of son-in-law I am. Ruin my professional reputation though it may, I will take a photograph of you too!”
-
-“Me!”
-
-“Absolutely. Standing beside her with the tips of your fingers on her shoulder. And what’s more, you can wear your cocked hat.”
-
-Tears had begun to trickle down the Mayor’s cheeks.
-
-“My boy!” he sobbed, brokenly. “My boy!”
-
-===Chinese===
-「那么我是否可以理解为——呃——克拉伦斯，」他说，「你对我女儿拍照一事的异议，已经撤销了？」
-
-克拉伦斯幸福地笑了。
-
-「听着，」他说，「我这就让你瞧瞧，我要做一个什么样的女婿。哪怕这会毁了我的职业声誉，我也要给你也拍一张！」
-
-「我！」
-
-「正是你。就站在她身旁，指尖搭在她的肩头。而且还有一样——你还可以戴上你的三角帽。」
-
-泪水已顺着市长的两颊淌了下来。
-
-「好孩子！」他哽咽着说。「好孩子！」
-
----
-
-===Original===
-And so happiness came to Clarence Mulliner at last. He never became President of the Bulb-Squeezers, for he retired from business the next day, declaring that the hand that had snapped the shutter when taking the photograph of his dear wife should never snap it again for sordid profit. The wedding, which took place some six weeks later, was attended by almost everybody of any note in Society or on the Stage; and was the first occasion on which a bride and bridegroom had ever walked out of church beneath an arch of crossed tripods.
-
-===Chinese===
-就这样，幸福终于降临到克拉伦斯·穆勒头上。他终究没有当上挤灯泡者公会的会长，因为第二天他便宣布歇业，声明那只为我爱妻按下过快门的手，从此再不为腌臜的利润按动快门。婚礼于约六周后举行，上流社会与舞台界几乎每一位有名有望的人物都到场观礼；新郎新娘从教堂里走出来时，头顶是一道三脚架交叉搭成的拱门——这可是破天荒头一遭。
-
-## The Story of William / 威廉的故事
-
-===Original===
-Miss Postlethwaite, our able and vigilant barmaid, had whispered to us that the gentleman sitting over there in the corner was an American gentleman.
-
-“Comes from America,” added Miss Postlethwaite, making her meaning clearer.
-
-“From America?” echoed we.
-
-“From America,” said Miss Postlethwaite. “He’s an American.”
-
-Mr. Mulliner rose with an old-world grace. We do not often get Americans in the bar-parlour of the Anglers’ Rest. When we do, we welcome them. We make them realize that Hands Across the Sea is no mere phrase.
-
-===Chinese===
-我们那位能干机警的酒吧女侍波斯特尔思韦特小姐，早已悄悄知会我们：坐在那边角落里的那位先生，是一位美国先生。
-
-「从美国来的，」波斯特尔思韦特小姐补充道，把意思说得更清楚了些。
-
-「从美国来的？」我们齐声应道。
-
-「从美国来的，」波斯特尔思韦特小姐说。「他是位美国人。」
-
-穆勒先生带着旧式的儒雅起身相迎。垂钓者客栈的酒吧间里不常见到美国人。一旦来了，我们必热情欢迎，务必要让他们体会到：「越过海洋的握手」（Hands Across the Sea）绝不是一句空话。
-
-===Original===
-“Good evening, sir,” said Mr. Mulliner. “I wonder if you would care to join my friend and myself in a little refreshment?”
-
-“Very kind of you, sir.”
-
-“Miss Postlethwaite, the usual. I understand you are from the other side, sir. Do you find our English countryside pleasant?”
-
-“Delightful. Though, of course, if I may say so, scarcely to be compared with the scenery of my home State.”
-
-“What State is that?”
-
-“California,” replied the other, baring his head. “California, the Jewel State of the Union. With its azure sea, its noble hills, its eternal sunshine, and its fragrant flowers, California stands alone. Peopled by stalwart men and womanly women. …”
-
-===Chinese===
-「晚上好，先生，」穆勒先生说。「不知您可愿赏光，陪我和我的朋友小酌一番？」
-
-「多谢您的好意，先生。」
-
-「波斯特尔思韦特小姐，老规矩。我听说您是从大洋彼岸来的，先生。您觉得我们英国的乡间可还宜人？」
-
-「宜人得很。不过，当然啦，恕我直言，那是没法跟我家乡那个州的风景相比的。」
-
-「那是哪个州？」
-
-「加利福尼亚，」对方答道，一面摘帽致意。「加利福尼亚，联邦的宝石之州。蔚蓝的海洋，壮丽的群山，永恒的阳光，芬芳的花朵——加利福尼亚独步天下。那里生息着魁伟的男子汉和十足女人味的女人。……」
-
-===Original===
-“California would be all right,” said Mr. Mulliner, “if it wasn’t for the earthquakes.”
-
-Our guest started as though some venomous snake had bitten him.
-
-“Earthquakes are absolutely unknown in California,” he said, hoarsely.
-
-“What about the one in 1906?”
-
-“That was not an earthquake. It was a fire.”
-
-“An earthquake, I always understood,” said Mr. Mulliner. “My Uncle William was out there during it, and many a time has he said to me, ‘My boy, it was the San Francisco earthquake that won me a bride.’ ”
-
-===Chinese===
-「加利福尼亚倒也不错，」穆勒先生说，「可惜有地震。」
-
-我们这位客人猛然一惊，仿佛被什么毒蛇咬了一口。
-
-「加利福尼亚根本不知道地震为何物，」他声音嘶哑地说。
-
-「那 1906 年那一场呢？」
-
-「那不是地震。是火灾。」
-
-「据我一向的了解，是地震，」穆勒先生说。「我叔叔威廉当时正在那边，他不知多少次对我说过：『孩子，正是旧金山那场地震，替我赢来了一位新娘。』」
-
-===Original===
-“Couldn’t have been the earthquake. May have been the fire.”
-
-“Well, I will tell you the story, and you shall judge for yourself.”
-
-“I shall be glad to hear your story about the San Francisco fire,” said the Californian, courteously.
-
-===Chinese===
-「不可能是地震。兴许是那场大火。」
-
-「好吧，我把故事讲给你听，是非曲直，你自己评判。」
-
-「我很乐意听听您这个关于旧金山大火的故事，」那位加利福尼亚人彬彬有礼地说。
-
----
-
-===Original===
-My Uncle William (said Mr. Mulliner) was returning from the East at the time. The commercial interests of the Mulliners had always been far-flung: and he had been over in China looking into the workings of a tea-exporting business in which he held a number of shares. It was his intention to get off the boat at San Francisco and cross the continent by rail. He particularly wanted to see the Grand Canyon of Arizona. And when he found that Myrtle Banks had for years cherished the same desire, it seemed to him so plain a proof that they were twin souls that he decided to offer her his hand and heart without delay.
-
-This Miss Banks had been a fellow-traveller on the boat all the way from Hong Kong; and day by day William Mulliner had fallen more and more deeply in love with her. So on the last day of the voyage, as they were steaming in at the Golden Gate, he proposed.
-
-I have never been informed of the exact words which he employed, but no doubt they were eloquent. All the Mulliners have been able speakers, and on such an occasion, he would, of course, have extended himself. When at length he finished, it seemed to him that the girl’s attitude was distinctly promising. She stood gazing over the rail into the water below in a sort of rapt way. Then she turned.
-
-===Chinese===
-我叔叔威廉（穆勒先生说）当时正从东方归来。穆勒家的生意素来铺得很远：他刚在中国盘桓，考察一家他握有不少股份的茶叶出口行的经营情形。他打算在旧金山下船，再乘火车横穿大陆。他特别想去看看亚利桑那大峡谷（Grand Canyon of Arizona）。而当他发现默特尔·班克斯（Myrtle Banks）多年来也怀着同样的夙愿时，他觉得这是两人灵魂相通的铁证，再明白不过，于是决定毫不迟延地向她奉上自己的手与心。
-
-这位班克斯小姐从香港起便一路与他同船；一天又一天，威廉·穆勒爱她爱得越来越深。于是在航程的最后一天，轮船正开进金门（the Golden Gate）的时候，他求了婚。
-
-他当时用的确切字句，始终无人向我转述，不过想必讲得颇为雄辩。穆勒家个个是能言之人，这种场合，他自然更是使出了浑身解数。待他终于说完，他觉得姑娘的态度分明颇有希望。她倚着栏杆，出神地俯望脚下的海水。随后她转过身来。
-
-===Original===
-“Mr. Mulliner,” she said, “I am greatly flattered and honoured by what you have just told me.” These things happened, you will remember, in the days when girls talked like that. “You have paid me the greatest compliment a man can bestow on a woman. And yet …”
-
-William Mulliner’s heart stood still. He did not like that “And yet—”
-
-“Is there another?” he muttered.
-
-“Well, yes, there is. Mr. Franklyn proposed to me this morning. I told him I would think it over.”
-
-There was a silence. William was telling himself that he had been afraid of that bounder Franklyn all along. He might have known, he felt, that Desmond Franklyn would be a menace. The man was one of those lean, keen, hawk-faced, Empire-building sort of chaps you find out East—the kind of fellow who stands on deck chewing his moustache with a faraway look in his eyes, and then, when the girl asks him what he is thinking about, draws a short, quick breath and says he is sorry to be so absentminded, but a sunset like that always reminds him of the day when he killed the four pirates with his bare hands and saved dear old Tuppy Smithers in the nick of time.
-
-===Chinese===
-「穆勒先生，」她说，「您刚才的一番话，令我深感荣幸、深受抬举。」诸位想必记得，这些事发生在姑娘们还那样说话的年代。「您给了我为男人所能给予女人的最大的恭维。可是……」
-
-威廉·穆勒的心停住了。他不喜欢这个「可是——」。
-
-「另有别人？」他喃喃道。
-
-「呃，是的，另有。弗兰克林先生今天早晨向我求婚了。我告诉他，我要考虑考虑。」
-
-一阵沉默。威廉心里正暗想，那个无赖弗兰克林，他早就一直提防着呢。他本该料到，他对自己说，德斯蒙德·弗兰克林（Desmond Franklyn）注定是个祸害。此人是你在东方常见的那种精瘦、锐利、鹰脸孔、建设帝国型的家伙——那种站在甲板上嚼着小胡子、眼里一片恍惚望远方的家伙；待到姑娘问他想什么，他便短促而急速地吸一口气，说抱歉自己如此心不在焉，只是那样的落日总会让他想起当年赤手空拳杀死四个海盗、千钧一发之际救下亲爱的老塔皮·史密瑟斯（Tuppy Smithers）的日子。
-
-===Original===
-“There is a great glamour about Mr. Franklyn,” said Myrtle Banks. “We women admire men who do things. A girl cannot help but respect a man who once killed three sharks with a Boy Scout pocketknife.”
-
-“So he says,” growled William.
-
-“He showed me the pocketknife,” said the girl, simply. “And on another occasion he brought down two lions with one shot.”
-
-William Mulliner’s heart was heavy, but he struggled on.
-
-“Very possibly he may have done these things,” he said, “but surely marriage means more than this. Personally, if I were a girl, I would go rather for a certain steadiness and stability of character. To illustrate what I mean, did you happen to see me win the Egg-and-Spoon race at the ship’s sports? Now there, it seems to me, in what I might call microcosm, was an exhibition of all the qualities a married man most requires—intense coolness, iron resolution, and a quiet, unassuming courage. The man who under test conditions has carried an egg once and a half times round a deck in a small spoon is a man who can be trusted.”
-
-===Chinese===
-「弗兰克林先生身上有一种了不起的魅力，」默特尔·班克斯说。「我们女人钦佩做大事的男人。一个曾用一把童子军小刀杀死三条鲨鱼的男人，姑娘家不由得不敬重。」
-
-「他是这么说的罢了，」威廉咕哝道。
-
-「他把那把小刀拿给我看过，」姑娘坦率地说。「还有一回，他一枪放倒了两头狮子。」
-
-威廉·穆勒心头沉重，但他挣扎着说下去。
-
-「这些事他也许真做过，」他说，「可婚姻的意义，想必远不止于此。依我个人之见，我若是个姑娘，宁可看重一种沉稳坚牢的性格。举个例说明我的意思：船上运动会那场运蛋赛跑（Egg-and-Spoon race），您可碰巧看见我夺魁了？在我看来，那可算得上一个缩影，把已婚男子最需要的全部品质展览无遗——极度的冷静，钢铁般的决断，和一种安静而不事张扬的勇气。一个在测验条件下用小勺托着鸡蛋绕甲板一周半的男人，是靠得住的男人。」
-
-===Original===
-She seemed to waver, but only for a moment.
-
-“I must think,” she said. “I must think.”
-
-“Certainly,” said William. “You will let me see something of you at the hotel, after we have landed?”
-
-“Of course. And if—I mean to say, whatever happens, I shall always look on you as a dear, dear friend.”
-
-“M’yes,” said William Mulliner.
-
-===Chinese===
-她似乎动摇了，但只动摇了一瞬。
-
-「我得想想，」她说。「我得想想。」
-
-「当然，」威廉说。「上了岸之后，在旅馆里，你能容我常常见见你吗？」
-
-「当然。而且如果——我是说，无论发生什么，我永远把你当作一位亲爱的、亲爱的朋友。」
-
-「唔——是啊，」威廉·穆勒说。
-
----
-
-===Original===
-For three days my Uncle William’s stay in San Francisco was as pleasant as could reasonably be expected, considering that Desmond Franklyn was also stopping at his and Miss Banks’s hotel. He contrived to get the girl to himself to quite a satisfactory extent; and they spent many happy hours together in the Golden Gate Park and at the Cliff House, watching the seals basking on the rocks. But on the evening of the third day the blow fell.
-
-“Mr. Mulliner,” said Myrtle Banks, “I want to tell you something.”
-
-“Anything,” breathed William tenderly, “except that you are going to marry that perisher Franklyn.”
-
-“But that is exactly what I was going to tell you, and I must not let you call him a perisher, for he is a very brave, intrepid man.”
-
-“When did you decide on this rash act?” asked William dully.
-
-“Scarcely an hour ago. We were talking in the garden, and somehow or other we got on to the subject of rhinoceroses. He then told me how he had once been chased up a tree by a rhinoceros in Africa and escaped by throwing pepper in the brute’s eyes. He most fortunately chanced to be eating his lunch when the animal arrived, and he had a hard-boiled egg and the pepper-pot in his hands. When I heard this story, like Desdemona, I loved him for the dangers he had passed, and he loved me that I did pity them. The wedding is to be in June.”
-
-===Chinese===
-我叔叔威廉在旧金山盘桓的头三天，日子过得算得上如意——考虑到德斯蒙德·弗兰克林也下榻在他和班克斯小姐同住的那家旅馆。他想方设法把姑娘独占到了相当令人满意的程度；两人在金门公园（Golden Gate Park）和悬崖屋（Cliff House）共度了许多快活时辰，看海豹在礁石上晒太阳。可是第三天傍晚，打击落了下来。
-
-「穆勒先生，」默特尔·班克斯说，「我有件事要告诉你。」
-
-「什么都行，」威廉温柔地低声道，「只要不是你要嫁给那个讨厌鬼弗兰克林。」
-
-「可我正要告诉你的就是这个。而且我不能听你叫他讨厌鬼，因为他是个非常勇敢无畏的人。」
-
-「这件鲁莽事，你是什么时候定下的？」威廉木然问。
-
-「还不到一个钟头。我们正在花园里说话，不知怎么就谈到了犀牛。他于是告诉我，他有一次在非洲被一头犀牛追上了树，靠往那畜生的眼睛里撒胡椒才逃了出来。那动物赶到时，他恰好正在吃午饭，手里正拿着一枚白煮蛋和一只胡椒瓶，真是万幸。听了这个故事，我就像苔丝狄蒙娜（Desdemona）一样，为了他所经历的患难而爱他，他也为了我对这些患难的怜惜而爱我。婚礼定在六月。」
-
-===Original===
-William Mulliner ground his teeth in a sudden access of jealous rage.
-
-“Personally,” he said, “I consider that the story you have just related reveals this man Franklyn in a very dubious—I might almost say sinister—light. On his own showing, the leading trait in his character appears to be cruelty to animals. The fellow seems totally incapable of meeting a shark or a rhinoceros or any other of our dumb friends without instantly going out of his way to inflict bodily injury on it. The last thing I would wish is to be indelicate, but I cannot refrain from pointing out that, if your union is blessed, your children will probably be the sort of children who kick cats and tie tin cans to dogs’ tails. If you take my advice, you will write the man a little note, saying that you are sorry but you have changed your mind.”
-
-The girl rose in a marked manner.
-
-“I do not require your advice, Mr. Mulliner,” she said, coldly. “And I have not changed my mind.”
-
-Instantly William Mulliner was all contrition. There is a certain stage in the progress of a man’s love when he feels like curling up in a ball and making little bleating noises if the object of his affections so much as looks squiggle-eyed at him; and this stage my Uncle William had reached. He followed her as she paced proudly away through the hotel lobby, and stammered incoherent apologies. But Myrtle Banks was adamant.
-
-===Chinese===
-威廉·穆勒妒火攻心，猛地咬起牙来。
-
-「依我看，」他说，「你刚才讲的这个故事，把这位弗兰克林照得十分可疑——简直可以说阴森。照他自己的陈述，他性格里的头号特点似乎是对动物施暴。这家伙碰上一条鲨鱼、一头犀牛，或我们任何别的一位哑巴朋友，似乎都非要特意绕道加以肉体伤害不可。我最不愿失礼，可我不由得不指出：倘若你们的结合蒙受祝福，你们的孩子多半会是那种踢猫、往狗尾巴上拴铁皮罐的孩子。你要是听我的劝，就给那人写一张小字条，说你很抱歉，可你改了主意。」
-
-姑娘以一种引人注目的方式站起身来。
-
-「我不需要你的忠告，穆勒先生，」她冷冷地说。「我也没有改主意。」
-
-威廉·穆勒霎时悔恨交加。男人的爱情进展到某个阶段，意中人哪怕只是斜眼瞟他一下，他都想蜷成一个球，发出小羊似的咩咩声；我叔叔威廉此刻正到了这个阶段。她昂首阔步穿过旅馆大堂而去，他一路跟随，结结巴巴地道歉，语无伦次。可默特尔·班克斯毫不动摇。
-
-===Original===
-“Leave me, Mr. Mulliner,” she said, pointing at the revolving door that led into the street. “You have maligned a better man than yourself, and I wish to have nothing more to do with you. Go!”
-
-William went, as directed. And so great was the confusion of his mind that he got stuck in the revolving door and had gone round in it no fewer than eleven times before the hall-porter came to extricate him.
-
-“I would have removed you from the machinery earlier, sir,” said the hall-porter deferentially, having deposited him safely in the street, “but my bet with my mate in there called for ten laps. I waited till you had completed eleven so that there should be no argument.”
-
-===Chinese===
-「离开我，穆勒先生，」她指着通向大街的旋转门说。「你诽谤了一个比你自己高尚的人，我不愿再与你有什么瓜葛。去吧！」
-
-威廉遵命去了。他的心绪乱到了那步田地，以至于卡在了旋转门里，在里面转了不下十一圈，门房才来把他解脱出去。
-
-「我本想早些把您从这部机器里弄出来的，先生，」门房把他安然安置到街上之后，恭恭敬敬地说，「可是我和里头我的伙计打的赌，赌的是十圈。我等您转满十一圈，免得起争执。」
-
-===Original===
-William looked at him dazedly.
-
-“Hall-porter,” he said.
-
-“Sir?”
-
-“Tell me, hall-porter,” said William, “suppose the only girl you have ever loved had gone and got engaged to another, what would you do?”
-
-The hall-porter considered.
-
-===Chinese===
-威廉茫然地望着他。
-
-「门房，」他说。
-
-「先生？」
-
-「告诉我，门房，」威廉说，「假如你此生唯一爱过的姑娘跟别人跑了、订了婚，你会怎么办？」
-
-门房思索起来。
-
-===Original===
-“Let me get this right,” he said. “The proposition is, if I have followed you correctly, what would I do supposing the Jane on whom I had always looked as a steady mamma had handed me the old skimmer and told me to take all the air I needed because she had gotten another sweetie?”
-
-“Precisely.”
-
-“Your question is easily answered,” said the hall-porter. “I would go around the corner and get me a nice stiff drink at Mike’s Place.”
-
-“A drink?”
-
-“Yes, sir. A nice stiff one.”
-
-“At where did you say?”
-
-“Mike’s Place, sir. Just round the corner. You can’t miss it.”
-
-William thanked him and walked away. The man’s words had started a new, and in many ways interesting, train of thought. A drink? And a nice stiff one? There might be something in it.
-
-===Chinese===
-「让我把这问题理清楚，」他说。「依我的理解，您的命题是：假如我一直当作固定相好的那位姑娘塞给我一顶旧草帽，叫我爱吸多少空气就吸多少，因为她另外找了个甜心——我会怎么办？」
-
-「正是。」
-
-「您这问题好答得很，」门房说。「我会转过街角，到迈克酒馆（Mike’s Place）去给自己来一杯够劲的烈酒。」
-
-「烈酒？」
-
-「是的，先生。一杯够劲的。」
-
-「你说是在哪儿来着？」
-
-「迈克酒馆，先生。就在拐角上。您不会错过的。」
-
-威廉谢过他，走开了。此人的话启动了一串崭新的、从多方面看都耐人寻味的思路。一杯烈酒？还是够劲的？这里头说不定有些名堂。
-
-===Original===
-William Mulliner had never tasted alcohol in his life. He had promised his late mother that he would not do so until he was either twenty-one or forty-one—he could never remember which. He was at present twenty-nine; but wishing to be on the safe side in case he had got his figures wrong, he had remained a teetotaller. But now, as he walked listlessly along the street towards the corner, it seemed to him that his mother in the special circumstances could not reasonably object if he took a slight snort. He raised his eyes to heaven, as though to ask her if a couple of quick ones might not be permitted; and he fancied that a faint, far-off voice whispered, “Go to it!”
-
-And at this moment he found himself standing outside a brightly-lighted saloon.
-
-For an instant he hesitated. Then, as a twinge of anguish in the region of his broken heart reminded him of the necessity for immediate remedies, he pushed open the swing doors and went in.
-
-The principal feature of the cheerful, brightly-lit room in which he found himself was a long counter, at which were standing a number of the citizenry, each with an elbow on the woodwork and a foot upon the neat brass rail which ran below. Behind the counter appeared the upper section of one of the most benevolent and kindly-looking men that William had ever seen. He had a large smooth face, and he wore a white coat, and he eyed William, as he advanced, with a sort of reverent joy.
-
-===Chinese===
-威廉·穆勒平生从未尝过酒。他向已故的母亲许诺过，不满二十一岁——或是四十一岁——绝不沾杯，两个数目他永远记不清是哪一个。他今年二十九岁；但为了保险起见，以防自己记错了数字，他一直是滴酒不沾。可此刻，他无精打采地沿着街道朝拐角走去，只觉处此特殊情形，母亲若不许他小小来上一口，未免不近情理。他抬眼望天，仿佛在问她，速饮两杯可否获准；他恍惚觉得一个轻微而遥远的声音在低语：「去吧！」
-
-而就在这时，他发现自己正站在一家灯火通明的酒馆门外。
-
-他迟疑了片刻。随后，碎心一带一阵剧痛，提醒他必须立即施治，他便推开弹簧门，走了进去。
-
-他置身其间的这间欢快明亮的屋子，主要特色是一条长长的柜台，柜台前站着若干位市民，人人一只胳膊肘支在台面上，一只脚踩在台下那根整洁的黄铜横档上。柜台后面，露出威廉平生所见过的最慈眉善目的男子之一的上半截。此人有一张光滑的大脸，穿一件白外套；威廉往前走时，他以一种近乎虔诚的喜悦打量着威廉。
-
-===Original===
-“Is this Mike’s Place?” asked William.
-
-“Yes, sir,” replied the white-coated man.
-
-“Are you Mike?”
-
-“No, sir. But I am his representative, and have full authority to act on his behalf. What can I have the pleasure of doing for you?”
-
-The man’s whole attitude made him seem so like a large-hearted elder brother that William felt no diffidence about confiding in him. He placed an elbow on the counter and a foot on the rail, and spoke with a sob in his voice.
-
-“Suppose the only girl you had ever loved had gone and got engaged to another, what in your view would best meet the case?”
-
-The gentlemanly bartender pondered for some moments.
-
-“Well,” he replied at length, “I advance it, you understand, as a purely personal opinion, and I shall not be in the least offended if you decide not to act upon it; but my suggestion—for what it is worth—is that you try a Dynamite Dewdrop.”
-
-===Chinese===
-「这里是迈克酒馆吗？」威廉问。
-
-「是的，先生，」白衣人答道。
-
-「你是迈克吗？」
-
-「不是，先生。但我是他的代表，拥有全权，代他行事。能有幸为您效什么劳呢？」
-
-此人的整个做派像极了一位宅心仁厚的大哥，威廉便毫无顾虑地向他吐露心事。他一只胳膊肘支上柜台，一只脚踩上铜横档，开口时嗓音里带着呜咽。
-
-「假如你此生唯一爱过的姑娘跟别人订了婚，依您看，怎样处置最对症？」
-
-这位绅士派头的酒保沉吟片刻。
-
-「好吧，」他终于答道，「您要明白，我提出的纯属个人意见，您若决定不予采纳，我丝毫不会见怪；不过我的建议——值多少听凭掂量——是您来一杯『炸药露珠』（Dynamite Dewdrop）。」
-
-===Original===
-One of the crowd that had gathered sympathetically round shook his head. He was a charming man with a black eye, who had shaved on the preceding Thursday.
-
-“Much better give him a Dreamland Special.”
-
-A second man, in a sweater and a cloth cap, had yet another theory.
-
-“You can’t beat an Undertaker’s Joy.”
-
-They were all so perfectly delightful and appeared to have his interests so unselfishly at heart that William could not bring himself to choose between them. He solved the problem in diplomatic fashion by playing no favourites and ordering all three of the beverages recommended.
-
-The effect was instantaneous and gratifying. As he drained the first glass, it seemed to him that a torchlight procession, of whose existence he had hitherto not been aware, had begun to march down his throat and explore the recesses of his stomach. The second glass, though slightly too heavily charged with molten lava, was extremely palatable. It helped the torchlight procession along by adding to it a brass band of singular power and sweetness of tone. And with the third somebody began to touch off fireworks inside his head.
-
-===Chinese===
-同情地围拢过来的人堆里，有一位摇了摇头。他是位可爱的先生，一只眼眶乌青，上回刮脸还是上星期四的事。
-
-「不如给他一杯『梦乡特饮』（Dreamland Special）。」
-
-第二位是个穿运动衫、戴布帽子的，另有一套理论。
-
-「什么也敌不过一杯『送葬人之乐』（Undertaker’s Joy）。」
-
-他们个个那么招人喜欢，又似乎那样不谋私利地把他的利益放在心上，威廉实在无法在他们中间取舍。他以外交方式解决了难题：不偏袒任何一方，把推荐的三种酒全都点了。
-
-效果立竿见影，令人满意。第一杯饮尽，他便觉得一列火把游行的队伍——他此前全然不知其存在——已开始沿他的喉咙进发，去勘察他胃里的犄角旮旯。第二杯虽则熔岩的含量略微偏高，口味却极其甘美。它给火把游行队伍添了一支音量非凡、音色甜美的铜管乐队，为之助行。到第三杯，有人开始在他脑袋里点烟火了。
-
-===Original===
-William felt better—not only spiritually but physically. He seemed to himself to be a bigger, finer man, and the loss of Myrtle Banks had somehow in a flash lost nearly all its importance. After all, as he said to the man with the black eye, Myrtle Banks wasn’t everybody.
-
-“Now what do you recommend?” he asked the man with the sweater, having turned the last glass upside down.
-
-The other mused, one forefinger thoughtfully pressed against the side of his face.
-
-“Well, I’ll tell you,” he said. “When my brother Elmer lost his girl, he drank straight rye. Yes, sir. That’s what he drank—straight rye. ‘I’ve lost my girl,’ he said, ‘and I’m going to drink straight rye.’ That’s what he said. Yes, sir, straight rye.”
-
-“And was your brother Elmer,” asked William, anxiously, “a man whose example in your opinion should be followed? Was he a man you could trust?”
-
-“He owned the biggest duck-farm in the southern half of Illinois.”
-
-“That settles it,” said William. “What was good enough for a duck who owned half Illinois is good enough for me. Oblige me,” he said to the gentlemanly bartender, “by asking these gentlemen what they will have, and start pouring.”
-
-===Chinese===
-威廉觉得好受多了——不但精神上，连肉体上也是。他自觉是个更高大、更出色的男人，而失去默特尔·班克斯这件事，不知怎的，一霎时几乎全失了分量。毕竟，正如他对那位乌眼青先生所说，默特尔·班克斯又不是什么天下无双的人物。
-
-「现在你推荐什么？」他把最后一只杯子倒转过来，问那位穿运动衫的。
-
-对方沉吟起来，一根食指若有所思地抵着脸侧。
-
-「好吧，我告诉你，」他说。「我兄弟埃尔默（Elmer）丢了姑娘那阵子，他喝纯黑麦威士忌（straight rye）。是的，先生。他喝的就是这个——纯黑麦威士忌。『我丢了姑娘，』他说，『所以我要喝纯黑麦威士忌。』他就是这么说的。是的，先生，纯黑麦威士忌。」
-
-「那你兄弟埃尔默，」威廉急切地问，「依你看是个值得效法的人吗？是个靠得住的人吗？」
-
-「他拥有伊利诺伊州南半部最大的养鸭场。」
-
-「这就定了，」威廉说。「对一只拥有半个伊利诺伊的鸭子够好的东西，对我也就够好了。劳驾，」他对那位绅士派头的酒保说，「问问这几位先生喝什么，然后就开始斟。」
-
-===Original===
-The bartender obeyed, and William, having tried a pint or two of the strange liquid just to see if he liked it, found that he did, and ordered some. He then began to move about among his new friends, patting one on the shoulder, slapping another affably on the back, and asking a third what his Christian name was.
-
-“I want you all,” he said, climbing on to the counter so that his voice should carry better, “to come and stay with me in England. Never in my life have I met men whose faces I liked so much. More like brothers than anything is the way I regard you. So just you pack up a few things and come along and put up at my little place for as long as you can manage. You particularly, my dear old chap,” he added, beaming at the man in the sweater.
-
-“Thanks,” said the man with the sweater.
-
-“What did you say?” said William.
-
-“I said, ‘Thanks.’ ”
-
-William slowly removed his coat and rolled up his shirtsleeves.
-
-===Chinese===
-酒保照办。威廉先试饮了一两品脱那陌生的液体，只为看看自己喜欢不喜欢，结果发现喜欢，便又点了一些。随后他开始在新朋友中间走动，拍拍这位的肩，亲亲热热捶捶那位背，再问问第三位的教名叫什么。
-
-「我希望你们大家，」他说着爬上柜台，好让声音传得更远，「都到英国来，住到我家去。我平生从没见过这么合我心意的面孔。在我眼里，你们与其说像别的，不如说更像兄弟。所以尽管收拾几件行李，来我那小地方住下，能住多久住多久。尤其是你，亲爱的老伙计，」他喜滋滋地望着那个穿运动衫的，补了一句。
-
-「多谢，」穿运动衫的说。
-
-「你说什么？」威廉说。
-
-「我说，『多谢。』」
-
-威廉慢条斯理地脱下外衣，卷起衬衫袖子。
-
-===Original===
-“I call you gentlemen to witness,” he said, quietly, “that I have been grossly insulted by this gentleman who has just grossly insulted me. I am not a quarrelsome man, but if anybody wants a row they can have it. And when it comes to being cursed and sworn at by an ugly bounder in a sweater and a cloth cap, it is time to take steps.”
-
-And with these spirited words William Mulliner sprang from the counter, grasped the other by the throat, and bit him sharply on the right ear. There was a confused interval, during which somebody attached himself to the collar of William’s waistcoat and the seat of William’s trousers, and then a sense of swift movement and rush of cool air.
-
-William discovered that he was seated on the pavement outside the saloon. A hand emerged from the swing door and threw his hat out. And he was alone with the night and his meditations.
-
-===Chinese===
-「我请诸位先生做证，」他不动声色地说，「我遭到了这位先生的粗暴侮辱，就是刚才粗暴侮辱了我的这位。我不是好斗的人，可谁想吵架，尽管来。至于被一个穿运动衫、戴布帽子的丑八怪无赖破口咒骂，那就该采取措施了。」
-
-说完这番豪气干云的话，威廉·穆勒从柜台上一跃而下，掐住对方的喉咙，照他右耳狠狠咬了一口。接下来是一阵乱糟糟的光景，其间有人攀上了威廉马甲的领子和威廉裤子的后裆，再往后便是一阵疾速的移动和一股清凉的气流。
-
-威廉发觉自己坐在了酒馆外的人行道上。一只手从弹簧门里探出来，把他的帽子扔了出来。他独自与黑夜和满腹心事相对。
-
-===Original===
-These were, as you may suppose, of a singularly bitter nature. Sorrow and disillusionment racked William Mulliner like a physical pain. That his friends inside there, in spite of the fact that he had been all sweetness and light and had not done a thing to them, should have thrown him out into the hard street was the saddest thing he had ever heard of; and for some minutes he sat there, weeping silently.
-
-Presently he heaved himself to his feet and, placing one foot with infinite delicacy in front of the other, and then drawing the other one up and placing it with infinite delicacy in front of that, he began to walk back to his hotel.
-
-At the corner he paused. There were some railings on his right. He clung to them and rested awhile.
-
-===Chinese===
-诸位可以想见，这心事苦涩透顶。悲伤与幻灭像肉体的疼痛一样折磨着威廉·穆勒。里头那些朋友，尽管他对他们一向和和气气、光明磊落，一件事也没对他们做过，竟把他扔到了坚硬的大街上——这是他生平所闻最悲惨的事；有那么几分钟，他坐在那里，无声地垂泪。
-
-过了一会儿，他撑着站起身来，先把一只脚无限小心地放到另一只脚前面，再把另一只脚收上来、无限小心地放到那只脚前面，如此这般，开始走回他的旅馆去。
-
-到拐角处他停了下来。右手边有一道铁栏杆。他攀住栏杆，歇息了片刻。
-
-===Original===
-The railings to which William Mulliner had attached himself belonged to a brownstone house of the kind that seems destined from the first moment of its building to receive guests, both resident and transient, at a moderate weekly rental. It was, in fact, as he would have discovered had he been clear-sighted enough to read the card over the door, Mrs. Beulah O’Brien’s Theatrical Boardinghouse (“A Home From Home—No Cheques Cashed—This Means You”).
-
-But William was not in the best of shape for reading cards. A sort of mist had obscured the world, and he was finding it difficult to keep his eyes open. And presently, his chin wedged into the railings, he fell into a dreamless sleep.
-
-He was awakened by light flashing in his eyes; and, opening them, saw that a window opposite where he was standing had become brightly illuminated. His slumbers had cleared his vision; and he was able to observe that the room into which he was looking was a dining-room. The long table was set for the evening meal; and to William, as he gazed, the sight of that cosy apartment, with the gaslight falling on the knives and forks and spoons, seemed the most pathetic and poignant that he had ever beheld.
-
-===Chinese===
-威廉·穆勒攀住的这道栏杆，属于一幢褐石宅子——那种从落成之初便似乎命中注定要以适中的周租金接待房客（常住的、暂住的都收）的房子。实际上，倘若他当时眼力够好，看得清门上那张卡片，就会发现这是比尤拉·奥布赖恩太太（Mrs. Beulah O’Brien）的戏剧界寄宿公寓（「家外之家——本店不兑现支票——说的就是你」）。
-
-可威廉当时的状态，实在不适宜读卡片。一层雾似的东西遮蔽了世界，他连把眼睛睁着都觉得吃力。不多时，下巴嵌进栏杆缝里，他坠入了无梦的酣睡。
-
-一道亮光晃进眼睛，把他弄醒了；他睁开眼，看见自己站处对面的一扇窗子已变得灯火通明。这一觉涤清了他的视力；他能看清自己望进的那间屋子是间餐室。长桌上摆好了晚饭；在凝望的威廉眼里，那温馨居室的景象——煤气灯光落在刀叉汤匙上——是他平生所见最凄楚、最锥心的一幕。
-
-===Original===
-A mood of the most extreme sentimentality now had him in its grip. The thought that he would never own a little home like that racked him from stem to stern with an almost unbearable torment. What, argued William, clinging to the railings and crying weakly, could compare, when you came right down to it, with a little home? A man with a little home is all right, whereas a man without a little home is just a bit of flotsam on the ocean of life. If Myrtle Banks had only consented to marry him, he would have had a little home. But she had refused to marry him, so he would never have a little home. What Myrtle Banks wanted, felt William, was a good swift clout on the side of the head.
-
-The thought pleased him. He was feeling physically perfect again now, and seemed to have shaken off completely the slight indisposition from which he had been suffering. His legs had lost their tendency to act independently of the rest of his body. His head felt clearer, and he had a sense of overwhelming strength. If ever, in short, there was a moment when he could administer that clout on the side of the head to Myrtle Banks as it should be administered, that moment was now.
-
-He was on the point of moving off to find her and teach her what it meant to stop a man like himself from having a little home, when someone entered the room into which he was looking, and he paused to make further inspection.
-
-===Chinese===
-此刻，一种登峰造极的多愁善感把他攥在手心。一想到自己永远不能拥有一座那样的小小的家，他便从头到尾受着近乎难忍的煎熬。威廉攀着栏杆，虚弱地哭着，论证道：归根结底，还有什么能同一个小小的家相比呢？有小小家的男人样样都好，没有小小家的男人不过是人生汪洋上的一小片浮木。倘若默特尔·班克斯肯嫁给他，他就会有一座小小的家。可她拒绝嫁给他，所以他永远不会有小小的家了。威廉觉得，默特尔·班克斯想要的，就是在脑袋侧面挨一记又快又狠的巴掌。
-
-这念头使他心花怒放。他此刻自觉体魄完好如初，先前那点小小不适似乎已彻底抖落。双腿不再有脱离全身各自为政的倾向。头脑清明，他浑身涌起一股压倒性的力气。简而言之，倘若世上真有一个时刻，能让他把那记巴掌照应有的力度赏到默特尔·班克斯的脑袋侧面，此时便是。
-
-他正要动身去找她，教一教她：拦着一个像他这样的男人置办小小的家，是什么下场——忽见有人走进他望着的那间屋子，他便停下来进一步察看。
-
-===Original===
-The new arrival was a coloured maidservant. She staggered to the head of the table beneath the weight of a large tureen containing, so William suspected, hash. A moment later a stout woman with bright golden hair came in and sat down opposite the tureen.
-
-The instinct to watch other people eat is one of the most deeply implanted in the human bosom, and William lingered, intent. There was, he told himself, no need to hurry. He knew which was Myrtle’s room in the hotel. It was just across the corridor from his own. He could pop in any time, during the night, and give her that clout. Meanwhile, he wanted to watch these people eat hash.
-
-And then the door opened again, and there filed into the room a little procession. And William, clutching the railings, watched it with bulging eyes.
-
-===Chinese===
-新来的是个黑人女仆。她被一大盆沉甸甸的东西压得摇摇晃晃，走到桌子首位——盆里盛的是什么，威廉猜是杂烩肉丁（hash）。片刻之后，一位满头亮金色头发的胖太太走进来，在大盆对面落了座。
-
-看别人吃饭的本能，是人类胸中根植最深的本能之一，威廉凝神留驻，不忍离去。犯不着忙，他对自己说。他知道默特尔在旅馆里住的是哪间房。就在他自己房间的走廊对面。夜里无论何时他都可以摸进去，赏她那记巴掌。眼下嘛，他要看这些人吃杂烩肉丁。
-
-接着门又开了，一小队人鱼贯走进屋来。威廉紧抓栏杆，瞪圆眼睛望着。
-
-===Original===
-The procession was headed by an elderly man in a check suit with a carnation in his buttonhole. He was about three feet six in height, though the military jauntiness with which he carried himself made him seem fully three feet seven. He was followed by a younger man who wore spectacles and whose height was perhaps three feet four. And behind these two came, in single file, six others, scaling down by degrees until, bringing up the rear of the procession, there entered a rather stout man in tweeds and bedroom slippers who could not have measured more than two feet eight.
-
-They took their places at the table. Hash was distributed to all. And the man in tweeds, having inspected his plate with obvious relish, removed his slippers and, picking up his knife and fork with his toes, fell to with a keen appetite.
-
-William Mulliner uttered a soft moan, and tottered away.
-
-It was a black moment for my Uncle William. Only an instant before he had been congratulating himself on having shaken off the effects of his first indulgence in alcohol after an abstinence of twenty-nine years; but now he perceived that he was still intoxicated.
-
-Intoxicated? The word did not express it by a mile. He was oiled, boiled, fried, plastered, whiffled, sozzled, and blotto. Only by the exercise of the most consummate caution and address could he hope to get back to his hotel and reach his bedroom without causing an open scandal.
-
-===Chinese===
-队伍打头的是位上年纪的先生，穿格子西装，扣眼里插一朵康乃馨。他身高约莫三英尺六，不过那股军人的飒爽劲儿让他显得足有三英尺七。跟在他后面的是位戴眼镜的较年轻男子，身高大约三英尺四。这两位身后又单列跟着六位，个头逐级递减，直到给队伍殿后进场的——一位穿粗花呢衣服和卧室拖鞋的微胖先生，其身高怎么量也量不过二英尺八。
-
-众人在桌旁各就各位。杂烩肉丁分发到每个人手上。那位穿粗花呢的先生把盘中之餐津津有味地端详一番，脱掉拖鞋，用脚趾拿起刀叉，胃口极好地大吃起来。
-
-威廉·穆勒发出一声轻轻的呻吟，踉踉跄跄地走开了。
-
-这对我叔叔威廉来说，是一个黑暗的时刻。就在片刻之前，他还庆幸自己摆脱了戒酒二十九年后初次纵酒的后果；可现在他看清了：他仍然醉着。
-
-醉着？这个词差了何止十万八千里。他是醺了、煮了、煎了、糊了、飘了、泡烂了、不省人事了。唯有使出炉火纯青的谨慎与手腕，他才有望回到旅馆、进得卧房，而不闹出一场公开的丑闻。
-
-===Original===
-Of course, if his walk that night had taken him a few yards farther down the street than the door of Mike’s Place, he would have seen that there was a very simple explanation of the spectacle which he had just witnessed. A walk so extended would have brought him to the San Francisco Palace of Varieties, outside which large posters proclaimed the exclusive engagement for two weeks of
-
-> **Murphy’s Midgets 
-
- Bigger and Better Than Ever**
-
-But of the existence of these posters he was not aware; and it is not too much to say that the iron entered into William Mulliner’s soul.
-
-That his legs should have become temporarily unscrewed at the joints was a phenomenon which he had been able to bear with fortitude. That his head should be feeling as if a good many bees had decided to use it as a hive was unpleasant, but not unbearably so. But that his brain should have gone off its castors and be causing him to see visions was the end of all things.
-
-William had always prided himself on the keenness of his mental powers. All through the long voyage on the ship, when Desmond Franklyn had related anecdotes illustrative of his prowess as a man of Action, William Mulliner had always consoled himself by feeling that in the matter of brain he could give Franklyn three bisques and a beating any time he chose to start. And now, it seemed, he had lost even this advantage over his rival. For Franklyn, dull-witted clod though he might be, was not such an absolute minus quantity that he would imagine he had seen a man of two feet eight cutting up hash with his toes. That hideous depth of mental decay had been reserved for William Mulliner.
-
-===Chinese===
-当然了，倘若那天夜里他的脚步再往街那头多走几码、越过迈克酒馆的大门，他就会明白，方才目睹的景象有个再简单不过的解释。多走这么一段路，他就会走到旧金山杂耍剧场（San Francisco Palace of Varieties）门前，那里的巨幅海报宣告着为期两周的独家演出：
-
-> **墨菲家的小矮人（Murphy’s Midgets）
-
- 比以往任何时候更大更好**
-
-可他并不知道这些海报的存在；可以毫不夸张地说，忧愤的铁，就此刺进了威廉·穆勒的灵魂。
-
-腿脚一时从关节处松了螺丝，这现象他还扛得住。脑袋觉得仿佛有一大群蜜蜂决定拿它当蜂箱，不好受，但并非忍无可忍。可大脑竟脱了脚轮、害他看见幻象，那就是万事皆休了。
-
-威廉一向自负心智敏锐。海上漫漫航程中，每当德斯蒙德·弗兰克林讲起他身为行动派男子汉的赫赫逸事，威廉·穆勒总是这样宽慰自己：论脑子，他哪天高兴开局，都能让弗兰克林三个让分，再把他痛打一顿。可如今，看来连这一项优势，他也输给了对手。因为弗兰克林虽然是个榆木脑袋，却还不至于是个绝对的负数，不至于以为自己看见了一个二英尺八的男人用脚趾切杂烩肉丁。那等骇人的心智朽坏的深度，是专门留给威廉·穆勒的。
-
-===Original===
-Moodily he made his way back to his hotel. In a corner of the Palm Room he saw Myrtle Banks deep in conversation with Franklyn, but all desire to give her a clout on the side of the head had now left him. With his chin sunk on his breast, he entered the elevator and was carried up to his room.
-
-Here as rapidly as his quivering fingers would permit, he undressed; and, climbing into the bed as it came round for the second time, lay for a space with wide-open eyes. He had been too shaken to switch his light off, and the rays of the lamp shone on the handsome ceiling which undulated above him. He gave himself up to thought once more.
-
-No doubt, he felt, thinking it over now, his mother had had some very urgent reason for withholding him from alcoholic drink. She must have known of some family secret, sedulously guarded from his infant ears—some dark tale of a fatal Mulliner taint. “William must never learn of this!” she had probably said when they told her the old legend of how every Mulliner for centuries back had died a maniac, victim at last to the fatal fluid. And tonight, despite her gentle care, he had found out for himself.
-
-He saw now that this derangement of his eyesight was only the first step in the gradual dissolution which was the Mulliner Curse. Soon his sense of hearing would go, then his sense of touch.
-
-===Chinese===
-他悻悻地走回旅馆。在棕榈厅（Palm Room）的一角，他看见默特尔·班克斯正与弗兰克林深谈，可赏她脑袋侧面一记巴掌的愿望，此刻已离他而去。他下巴抵在胸口，走进电梯，被送上了他的房间。
-
-进了房，他以颤抖的手指所能容许的最快速度脱了衣服；等那张床转悠到第二圈经过跟前时，他爬了进去，睁着眼睛躺了一会儿。他震得连灯也忘了关，灯光照着头顶那张波浪起伏的漂亮天花板。他再度沉入思索。
-
-如今细细想来，他觉得母亲当年不许他沾酒，必有一个万分紧迫的理由。她一定知道某桩家秘，从小便对他稚嫩的耳朵严加防范——某段穆勒家致命污点的黑故事。「千万不能让威廉知道！」当年有人向她讲起那则古老的传说——数百年来的历代穆勒，个个疯癫而死，到头来都做了这夺命液体的牺牲品——她多半是这样说的。而今晚，尽管有她温柔的呵护，他还是亲身发现了。
-
-他现在明白了，这次视力的错乱，不过是那逐步瓦解的「穆勒诅咒」的第一步。很快他的听觉就要失灵，然后是触觉。
-
-===Original===
-He sat up in bed. It seemed to him that, as he gazed at the ceiling, a considerable section of it had parted from the parent body and fallen with a crash to the floor.
-
-William Mulliner stared dumbly. He knew, of course, that it was an illusion. But what a perfect illusion! If he had not had the special knowledge which he possessed, he would have stated without fear of contradiction that there was a gap six feet wide above him and a mass of dust and plaster on the carpet below.
-
-And even as his eyes deceived him, so did his ears. He seemed to be conscious of a babel of screams and shouts. The corridor, he could have sworn, was full of flying feet. The world appeared to be all bangs and crashes and thuds. A cold fear gripped at William’s heart. His sense of hearing was playing tricks with him already.
-
-His whole being recoiled from making the final experiment, but he forced himself out of bed. He reached a finger towards the nearest heap of plaster and drew it back with a groan. Yes, it was as he feared, his sense of touch had gone wrong too. That heap of plaster, though purely a figment of his disordered brain, had felt solid.
-
-===Chinese===
-他在床上坐起来。他望着天花板，只见颇大的一块似乎脱离了母体，轰然砸落在地板上。
-
-威廉·穆勒呆呆地瞪着。他当然知道这是错觉。可多么完美的错觉！若非身怀他那份特别的知识，他准会毫无惧色地断言：头顶破着一个六英尺宽的窟窿，底下的地毯上积着一大摊灰土和石膏。
-
-眼睛骗他，耳朵也不甘落后。他仿佛听见一片尖叫与呐喊的鼎沸。走廊里——他可以起誓——满是飞奔的脚。整个世界似乎满是轰隆、哐当、砰砰。一阵冰冷的恐惧攫住了威廉的心。他的听觉已经开始捉弄他了。
-
-做最后一项试验，他的全身上下都在退缩，可他强迫自己下了床。他伸出一根手指，探向最近的一堆石膏，又呻吟着缩了回来。不错，正如他所惧，触觉也出了岔子。那堆石膏虽纯属他错乱头脑的虚构，摸上去却结结实实。
-
-===Original===
-So there it was. One little moderately festive evening at Mike’s Place, and the Curse of the Mulliners had got him. Within an hour of absorbing the first drink of his life, it had deprived him of his sight, his hearing, and his sense of touch. Quick service, felt William Mulliner.
-
-As he climbed back into bed, it appeared to him that two of the walls fell out. He shut his eyes, and presently sleep, which has been well called Tired Nature’s Sweet Restorer, brought oblivion. His last waking thought was that he imagined he had heard another wall go.
-
-William Mulliner was a sound sleeper, and it was many hours before consciousness returned to him. When he awoke, he looked about him in astonishment. The haunting horror of the night had passed; and now, though conscious of a rather severe headache, he knew that he was seeing things as they were.
-
-And yet it seemed odd to think that what he beheld was not the remains of some nightmare. Not only was the world slightly yellow and a bit blurred about the edges, but it had changed in its very essentials overnight. Where eight hours before there had been a wall, only an open space appeared, with bright sunlight streaming through it. The ceiling was on the floor, and almost the only thing remaining of what had been an expensive bedroom in a first-class hotel was the bed. Very strange, he thought, and very irregular.
-
-===Chinese===
-事情就这样成了。在迈克酒馆稍微快活了那么一个小小的夜晚，穆勒家的诅咒便逮住了他。平生第一杯酒下肚不出一个钟头，它已剥夺了他的视觉、听觉和触觉。服务真快捷，威廉·穆勒想。
-
-他爬回床上时，仿佛看见又有两面墙倒了出去。他闭上眼，不多时，那被人妙称为「疲惫天性的甜蜜修复师」的睡眠，带来了遗忘。他入睡前的最后一个念头是，他恍惚听见又一面墙倒了。
-
-威廉·穆勒睡觉一向沉实，过了好几个钟头，神志才回到他身上。醒来时，他诧异地环顾四周。昨夜那纠缠不去的恐怖已然过去；此刻，尽管意识到头相当痛，他知道自己是照事物的原样看东西了。
-
-然而，想到眼前所见并非某场噩梦的残迹，又未免古怪。这个世界不但微微发黄、四边有点模糊，还在一夜之间改了根本。八小时前立着墙的地方，如今只见一个豁口，明亮的阳光从那里流泻进来。天花板躺在了地板上，这间一流旅馆的昂贵卧房里，几乎硕果仅存的只剩那张床。好生古怪，他想，好生不合章法。
-
-===Original===
-A voice broke in upon his meditations.
-
-“Why, Mr. Mulliner!”
-
-William turned, and being, like all the Mulliners, the soul of modesty, dived abruptly beneath the bedclothes. For the voice was the voice of Myrtle Banks. And she was in his room!
-
-“Mr. Mulliner!”
-
-William poked his head out cautiously. And then he perceived that the proprieties had not been outraged as he had imagined. Miss Banks was not in his room, but in the corridor. The intervening wall had disappeared. Shaken, but relieved, he sat up in bed, the sheet drawn round his shoulders.
-
-===Chinese===
-一个声音打断了他的冥想。
-
-「哎呀，穆勒先生！」
-
-威廉转过身来，随即——像所有穆勒家的人一样，是谦逊的化身——一头扎进了被窝。因为那是默特尔·班克斯的声音。而她竟在他的房间里！
-
-「穆勒先生！」
-
-威廉小心翼翼地探出头来。这才看清，体统并未如他想象的那样遭到冒犯。班克斯小姐并不在他房里，而在走廊上。隔在中间的那面墙不见了。他心有余悸而又如释重负地在床上坐起，把床单拢在肩头。
-
-===Original===
-“You don’t mean to say you’re still in bed?” gasped the girl.
-
-“Why, is it awfully late?” said William.
-
-“Did you actually stay up here all through it?”
-
-“Through what?”
-
-“The earthquake.”
-
-“What earthquake?”
-
-“The earthquake last night.”
-
-“Oh, that earthquake?” said William, carelessly. “I did notice some sort of an earthquake. I remember seeing the ceiling come down and saying to myself, ‘I shouldn’t wonder if that wasn’t an earthquake.’ And then the walls fell out, and I said, ‘Yes, I believe it *is* an earthquake.’ And then I turned over and went to sleep.”
-
-===Chinese===
-「你该不会是说，你还躺在床上吧？」姑娘倒吸一口气道。
-
-「怎么，已经很晚了吗？」威廉说。
-
-「你当真就待在上头，从头到尾经历了整场？」
-
-「经历什么？」
-
-「地震。」
-
-「什么地震？」
-
-「昨天夜里的地震。」
-
-「哦，那场地震？」威廉漫不经心地说。「我确实觉察到某种地震。我记得看见天花板塌下来，还对自己说：『瞧这架势，搞不好就是地震。』接着墙倒了出去，我说：『不错，我相信*确实*是地震。』然后我翻了个身，睡着了。」
-
-===Original===
-Myrtle Banks was staring at him with eyes that reminded him partly of twin stars and partly of a snail’s.
-
-“You must be the bravest man in the world!”
-
-William gave a curt laugh.
-
-“Oh, well,” he said, “I may not spend my whole life persecuting unfortunate sharks with pocketknives, but I find I generally manage to keep my head fairly well in a crisis. We Mulliners are like that. We do not say much, but we have the right stuff in us.”
-
-He clutched his head. A sharp spasm had reminded him how much of the right stuff he had in him at that moment.
-
-“My hero!” breathed the girl, almost inaudibly.
-
-===Chinese===
-默特尔·班克斯直勾勾盯着他，那双眼睛一半让他想起孪生的星星，一半让他想起蜗牛的眼。
-
-「你准是天下最勇敢的人！」
-
-威廉短促地笑了一声。
-
-「哦，这个嘛，」他说，「我或许不曾把一辈子都花在拿小刀迫害倒霉的鲨鱼上，可我发觉，危机当头，我大体总能保持相当的镇定。我们穆勒家的人就是这样。话不多，可肚里有的是真货。」
-
-他一把抱住脑袋。一阵尖锐的抽痛提醒他，此刻他肚里又装着多少「真货」。
-
-「我的英雄！」姑娘几不可闻地低语道。
-
-===Original===
-“And how is your fiancé this bright, sunny morning?” asked William, nonchalantly. It was torture to refer to the man, but he must show her that a Mulliner knew how to take his medicine.
-
-She gave a little shudder.
-
-“I have no fiancé,” she said.
-
-“But I thought you told me you and Franklyn. …”
-
-“I am no longer engaged to Mr. Franklyn. Last night, when the earthquake started, I cried to him to help me; and he with a hasty ‘Some other time!’ over his shoulder, disappeared into the open like something shot out of a gun. I never saw a man run so fast. This morning I broke off the engagement.” She uttered a scornful laugh.
-
-===Chinese===
-「这个明媚晴朗的早晨，你的未婚夫可安好？」威廉漫不经意地问。提起那人形同酷刑，可他必须让她看看，穆勒家的人拿得起也放得下。
-
-她微微打了个寒噤。
-
-「我没有未婚夫了。」她说。
-
-「可我记得你跟我说过，你跟弗兰克林……」
-
-「我与弗兰克林先生的婚约已经解除了。昨夜地震来的时候，我呼喊他救我；他却撂下一句急匆匆的『改天再说！』，便像出膛的炮弹一样消失在了空地上。我从没见过跑得这么快的男人。今天早晨，我解除了婚约。」她发出一声轻蔑的笑。
-
-===Original===
-“Sharks and pocketknives! I don’t believe he ever killed a shark in his life.”
-
-“And even if he did,” said William, “what of it? I mean to say, how infrequently in married life must the necessity for killing sharks with pocketknives arise! What a husband needs is not some purely adventitious gift like that—a parlour trick, you might almost call it—but a steady character, a warm and generous disposition, and a loving heart.”
-
-“How true!” she murmured, dreamily.
-
-“Myrtle,” said William, “I would be a husband like that. The steady character, the warm and generous disposition, and the loving heart to which I have alluded are at your disposal. Will you accept them?”
-
-“I will,” said Myrtle Banks.
-
-===Chinese===
-「什么鲨鱼和小刀！我看他这辈子就没杀死过一条鲨鱼。」
-
-「就算杀死过，」威廉说，「又怎样？我是说，婚后生活里，需要用小刀杀鲨鱼的场合，得多么少之又少！做丈夫所需要的，不是那种纯属偶然得来的本事——那几乎可以叫作客厅戏法——而是沉稳的性格，温暖慷慨的性情，和一颗有爱的心。」
-
-「说得太对了！」她如梦如痴地喃喃道。
-
-「默特尔，」威廉说，「我愿做那样一个丈夫。我方才提到的那种沉稳性格、温暖慷慨的性情，和那颗有爱的心，悉数任你取用。你可愿意收下？」
-
-「我愿意。」默特尔·班克斯说。
-
----
-
-===Original===
-And that (concluded Mr. Mulliner) is the story of my Uncle William’s romance. And you will readily understand, having heard it, how his eldest son, my cousin, J. S. F. E. Mulliner, got his name.
-
-“J. S. F. E.?” I said.
-
-“John San Francisco Earthquake Mulliner,” explained my friend.
-
-“There never was a San Francisco earthquake,” said the Californian. “Only a fire.”
-
-===Chinese===
-这就是（穆勒先生收尾道）我叔叔威廉那段罗曼史的故事。诸位听了自然明白，他的长子、我的堂弟 J. S. F. E. 穆勒，这名字是怎么来的。
-
-「J. S. F. E.？」我说。
-
-「约翰·旧金山·地震·穆勒（John San Francisco Earthquake Mulliner），」我的朋友解释道。
-
-「压根儿就没有过什么旧金山地震，」那位加利福尼亚人说。「只有一场大火。」
-
-## The Truth About George / 乔治的真相
-
-===Original===
-Two men were sitting in the bar-parlour of the Anglers’ Rest as I entered it; and one of them, I gathered from his low, excited voice and wide gestures, was telling the other a story. I could hear nothing but an occasional “Biggest I ever saw in my life!” and “Fully as large as that!” but in such a place it was not difficult to imagine the rest; and when the second man, catching my eye, winked at me with a sort of humorous misery, I smiled sympathetically back at him.
-
-===Chinese===
-我走进垂钓者客栈的酒吧间时，里面已经坐着两个人；从其中一个那压低的、兴奋的嗓音和夸张的手势判断，他正在给另一个讲故事。我只听得见偶尔飘来几句「我这辈子见过顶大的！」和「足足有那么大！」，不过在这种地方，其余的内容不难想象；等到第二个人觑住我的目光、带着几分滑稽的苦恼朝我挤了挤眼，我便同情地朝他回以一笑。
-
-===Original===
-The action had the effect of establishing a bond between us; and when the storyteller finished his tale and left, he came over to my table as if answering a formal invitation.
-
-“Dreadful liars some men are,” he said genially.
-
-“Fishermen,” I suggested, “are traditionally careless of the truth.”
-
-“He wasn’t a fisherman,” said my companion. “That was our local doctor. He was telling me about his latest case of dropsy. Besides”—he tapped me earnestly on the knee—“you must not fall into the popular error about fishermen. Tradition has maligned them. I am a fisherman myself, and I have never told a lie in my life.”
-
-===Chinese===
-这一挤眼在我们之间结下了一条情谊的纽带；讲故事的人讲完离座而去之后，他便朝我的桌子走了过来，仿佛应了一份正式的邀请。
-
-「有些人呐，可是了不得的说谎精。」他和气地说。
-
-「钓鱼的人嘛，」我试着说，「照传统是不大把实话放在心上的。」
-
-「他不是钓鱼的，」我的同伴说。「他是我们本地的大夫。他方才跟我讲的，是他最近接诊的一例水肿病。再说了，」——他诚恳地拍了拍我的膝盖——「你可不能随大流，对钓鱼的人抱那种流行的错见。传统把他们抹黑了。我自己就是个钓鱼的，这辈子还从没说过一句谎话。」
-
-===Original===
-I could well believe it. He was a short, stout, comfortable man of middle age, and the thing that struck me first about him was the extraordinary childlike candour of his eyes. They were large and round and honest. I would have bought oil stock from him without a tremor.
-
-===Chinese===
-我完全乐意相信。他是位个子矮矮、体态胖胖、一团和气的中年人；他身上头一样打动我的，便是那双眼睛里异乎寻常的、孩子般的坦率。它们又大又圆，又诚实。哪怕他向我推销石油股票，我也会毫不含糊地买下来。
-
-===Original===
-The door leading into the white dusty road opened, and a small man with rimless pince-nez and an anxious expression shot in like a rabbit and had consumed a gin and ginger-beer almost before we knew he was there. Having thus refreshed himself, he stood looking at us, seemingly ill at ease.
-
-“N-n-n-n-n-n—” he said.
-
-We looked at him inquiringly.
-
-“N-n-n-n-n-n-ice d-d-d-d—”
-
-His nerve appeared to fail him, and he vanished as abruptly as he had come.
-
-===Chinese===
-通向白晃晃尘土路的那扇门开了，一个戴无框夹鼻眼镜、满面焦急的小个子男人像兔子般蹿了进来，我们还没弄清他人在哪儿，他已经把一杯杜松子酒兑姜汁啤酒灌下了肚。如此提神一番之后，他站在那里望着我们，看样子局促不安。
-
-「今-今-今-今-今-今——」他说。
-
-我们询问地望着他。
-
-「今-今-今-今-今-今天天气真-真-真-真——」
-
-他似乎胆气告竭，又像来时一样倏地消失了。
-
-===Original===
-“I think he was leading up to telling us that it was a nice day,” hazarded my companion.
-
-“It must be very embarrassing,” I said, “for a man with such a painful impediment in his speech to open conversation with strangers.”
-
-“Probably trying to cure himself. Like my nephew George. Have I ever told you about my nephew George?”
-
-I reminded him that we had only just met, and that this was the first time I had learned that he had a nephew George.
-
-“Young George Mulliner. My name is Mulliner. I will tell you about George’s case—in many ways a rather remarkable one.”
-
-===Chinese===
-「我猜他是想引到正题，跟我们说今天天气不错。」我的同伴斗胆猜道。
-
-「说话有这样痛苦的障碍，还要跟陌生人开腔搭话，」我说，「一定尴尬得很。」
-
-「多半是在试着治自己的毛病。就像我的侄子乔治。我跟你讲过我侄子乔治的事吗？」
-
-我提醒他，我们不过刚刚认识，这也是我头一回得知他有个叫乔治的侄子。
-
-「年轻人乔治·穆勒（George Mulliner）。敝姓穆勒。我就来给你讲讲乔治的病例——从许多方面看，都是相当不同寻常的一例。」
-
----
-
-===Original===
-My nephew George (said Mr. Mulliner) was as nice a young fellow as you would ever wish to meet, but from childhood up he had been cursed with a terrible stammer. If he had had to earn his living, he would undoubtedly have found this affliction a great handicap, but fortunately his father had left him a comfortable income; and George spent a not unhappy life, residing in the village where he had been born and passing his days in the usual country sports and his evenings in doing crossword puzzles. By the time he was thirty he knew more about Eli, the prophet, Ra, the Sun God, and the bird Emu than anybody else in the county except Susan Blake, the vicar’s daughter, who had also taken up the solving of crossword puzzles and was the first girl in Worcestershire to find out the meaning of “stearine” and “crepuscular.”
-
-===Chinese===
-我的侄子乔治（穆勒先生说）是你所能希望见到的最讨人喜欢的年轻人，可是从孩提时代起，他就被一样可怕的口吃咒住了。倘若他必须自谋生计，这毛病无疑会成为极大的障碍；所幸他父亲给他留下了一笔宽裕的收入，乔治的日子过得不算不快活：他住在自己出生的村子里，白天照例搞些乡间运动，晚上则做填字游戏。到三十岁那年，论起对先知以利亚（Eli）、太阳神拉（Ra）和鸸鹋（Emu）这种鸟的了解，全郡已无人能出其右——只有一个人例外：教区牧师的女儿苏珊·布莱克（Susan Blake）。她也做起了填字游戏，而且是伍斯特郡头一个弄明白「硬脂精」（stearine）与「薄暮的」（crepuscular）词义的姑娘。
-
-===Original===
-It was his association with Miss Blake that first turned George’s thoughts to a serious endeavour to cure himself of his stammer. Naturally, with this hobby in common, the young people saw a great deal of one another: for George was always looking in at the vicarage to ask her if she knew a word of seven letters meaning “appertaining to the profession of plumbing,” and Susan was just as constant a caller at George’s cosy little cottage, being frequently stumped, as girls will be, by words of eight letters signifying “largely used in the manufacture of poppet-valves.” The consequence was that one evening, just after she had helped him out of a tight place with the word “disestablishmentarianism,” the boy suddenly awoke to the truth and realized that she was all the world to him—or, as he put it to himself from force of habit, precious, beloved, darling, much-loved, highly esteemed or valued.
-
-===Chinese===
-正是与布莱克小姐的交往，才头一回让乔治动了念头，要认真把口吃治好。有了这项共同的癖好，两个年轻人自然过从甚密：乔治总往牧师住宅跑，问她知不知道一个七个字母的词，意思是「属于管道匠这一行当的」；苏珊也一样，是乔治那座舒适小屋的常客——姑娘家嘛，常常被一些八个字母的词难倒，比如那种「大量用于制造提升阀的」。结果是，一天晚上，就在她帮他解出「政教分离主义」（disestablishmentarianism）这个难题之后，小伙子突然大彻大悟，认识到她就是他的整个世界——或者，出于习惯成自然的力量，他在心里对自己是这么表述的：宝贵的、心爱的、亲爱的、深爱的、极其敬重或看重的。
-
-===Original===
-And yet, every time he tried to tell her so, he could get no further than a sibilant gurgle which was no more practical use than a hiccup.
-
-Something obviously had to be done, and George went to London to see a specialist.
-
-===Chinese===
-然而，每当他想对她这般诉说，都只能发出咝咝的一串咕噜，其功用与打嗝相差无几。
-
-眼见得非采取行动不可了，乔治便到伦敦去看一位专科医生。
-
-===Original===
-“Yes?” said the specialist.
-
-“I-I-I-I-I-I-I—” said George.
-
-“You were saying—?”
-
-“Woo-woo-woo-woo-woo-woo—”
-
-“Sing it,” said the specialist.
-
-“S-s-s-s-s-s-s-s—?” said George, puzzled.
-
-The specialist explained. He was a kindly man with moth-eaten whiskers and an eye like a meditative codfish.
-
-“Many people,” he said, “who are unable to articulate clearly in ordinary speech find themselves lucid and bell-like when they burst into song.”
-
-===Chinese===
-「嗯？」专科医生说。
-
-「我-我-我-我-我-我-我——」乔治说。
-
-「您要说——？」
-
-「呜-呜-呜-呜-呜-呜——」
-
-「唱出来。」专科医生说。
-
-「唱-唱-唱-唱-唱-唱——？」乔治困惑地问。
-
-专科医生做了解释。他是个和气的人，颊边的连鬓胡子蛀蚀得斑斑驳驳，一只眼睛像条沉思的鳕鱼。
-
-「许多人，」他说，「平常说话咬字不清，可一旦放声唱起歌来，便发现自己口齿清明，声如银铃。」
-
-===Original===
-It seemed a good idea to George. He thought for a moment; then threw his head back, shut his eyes, and let it go in a musical baritone.
-
-“I love a lassie, a bonny, bonny lassie,” sang George. “She’s as pure as the lily in the dell.”
-
-“No doubt,” said the specialist, wincing a little.
-
-“She’s as sweet as the heather, the bonny purple heather—Susan, my Worcestershire bluebell.”
-
-“Ah!” said the specialist. “Sounds a nice girl. Is this she?” he asked, adjusting his glasses and peering at the photograph which George had extracted from the interior of the left side of his under-vest.
-
-===Chinese===
-这主意在乔治听来不错。他想了片刻，随后头往后一仰，闭上眼睛，用一副音乐性的男中音放声唱了出来。
-
-「我爱一位姑娘，一位俊俏、俊俏的姑娘，」乔治唱道，「她像幽谷里的百合一般纯洁。」
-
-「毋庸置疑。」专科医生说，微微畏缩了一下。
-
-「她像石楠一般甜美，俊俏的紫石楠——苏珊，我的伍斯特郡蓝铃花。」
-
-「啊！」专科医生说。「听上去是位好姑娘。就是这一位吗？」他一面问，一面扶正眼镜，端详乔治从贴身汗衫左襟内侧掏出来的那张照片。
-
-===Original===
-George nodded, and drew in breath.
-
-“Yes, sir,” he carolled, “that’s my baby. No, sir, don’t mean maybe. Yes, sir, that’s my baby now. And, by the way, by the way, when I meet that preacher I shall say—‘Yes, sir, that’s my—’”
-
-“Quite,” said the specialist, hurriedly. He had a sensitive ear. “Quite, quite.”
-
-“If you knew Susie like I know Susie,” George was beginning, but the other stopped him.
-
-“Quite. Exactly. I shouldn’t wonder. And now,” said the specialist, “what precisely is the trouble? No,” he added, hastily, as George inflated his lungs, “don’t sing it. Write the particulars on this piece of paper.”
-
-George did so.
-
-===Chinese===
-乔治点了点头，吸足一口气。
-
-「是的，先生，」他引吭欢唱，「那是我的宝贝。不，先生，可别说是也许。是的，先生，现在那就是我的宝贝。还有，顺便一句，顺便一句，等我见着那位传道人，我要说——『是的，先生，那是我的——』」
-
-「好了，」专科医生急忙说道。他有一副敏感的耳朵。「好了，好了。」
-
-「假如你认识苏茜，像我这样认识苏茜，」乔治刚起了个头，对方便拦住了他。
-
-「好了。正是。我不奇怪。那么现在，」专科医生说，「究竟是什么毛病？别，」见乔治鼓起胸腔，他赶紧补充，「别唱。把详情写在这张纸上。」
-
-乔治照办了。
-
-===Original===
-“H’m!” said the specialist, examining the screed. “You wish to woo, court, and become betrothed, engaged, affianced to this girl, but you find yourself unable, incapable, incompetent, impotent, and powerless. Every time you attempt it, your vocal cords fail, fall short, are insufficient, wanting, deficient, and go blooey.”
-
-George nodded.
-
-“A not unusual case. I have had to deal with this sort of thing before. The effect of love on the vocal cords of even a normally eloquent subject is frequently deleterious. As regards the habitual stammerer, tests have shown that in ninety-seven point five six nine recurring of cases the divine passion reduces him to a condition where he sounds like a soda-water siphon trying to recite *Gunga Din*. There is only one cure.”
-
-“W-w-w-w-w—?” asked George.
-
-“I will tell you. Stammering,” proceeded the specialist, putting the tips of his fingers together and eyeing George benevolently, “is mainly mental and is caused by shyness, which is caused by the inferiority complex, which in its turn is caused by suppressed desires or introverted inhibitions or something. The advice I give to all young men who come in here behaving like soda-water siphons is to go out and make a point of speaking to at least three perfect strangers every day. Engage these strangers in conversation, persevering no matter how priceless a chump you may feel, and before many weeks are out you will find that the little daily dose has had its effect. Shyness will wear off, and with it the stammer.”
-
-===Chinese===
-「唔！」专科医生看着那张涂鸦似的字条说道。「你想向这位姑娘求爱、献殷勤、订婚、订亲、缔结婚约，却发现自己办不到、做不到、无能为力、不顶事、使不上劲。每次尝试，你的声带便失灵、掉链子、不够用、欠火候、成事不足，末了噗的一声泄了气。」
-
-乔治点了点头。
-
-「这不算罕见的病例。这类情况，我以前就得处理过。爱情对声带的影响，即便在平日能言善辩的对象身上，也往往是有害的。至于习惯性口吃者，实验表明，在百分之九十七点五六九、六九循环的病例中，这种神圣的情欲会把他折腾到一种境地——听上去像一只苏打水虹吸瓶在背诵《冈加·丁》（*Gunga Din*）。良方只有一个。」
-
-「什-什-什-什-什——？」乔治问。
-
-「我这就告诉你。口吃，」专科医生接着说，指尖对指尖地拢起双手，和蔼地端详着乔治，「主要是心理问题，成因是羞怯；羞怯的成因是自卑情结；自卑情结的成因，又在于受压抑的欲望，或者内倾的抑制，或者随便什么。对所有到我这里来、举止像苏打水虹吸瓶的年轻人，我给的忠告都是：走出去，每天务必跟至少三个彻头彻尾的陌生人说话。跟这些陌生人攀谈，不管自觉像个多么千金难买的大傻瓜，也要锲而不舍，不出几个星期，你就会发现这每日一剂的小剂量已见成效。羞怯会磨掉，口吃也随之消散。」
-
-===Original===
-And, having requested the young man—in a voice of the clearest timbre, free from all trace of impediment—to hand over a fee of five guineas, the specialist sent George out into the world.
-
-===Chinese===
-随后，专科医生以一副清亮至极、不带丝毫障碍痕迹的嗓音，请年轻人缴付五畿尼（guinea，合二十一先令的英国旧金币）的诊金，便把乔治打发上了闯荡人世的路。
-
----
-
-===Original===
-The more George thought about the advice he had been given, the less he liked it. He shivered in the cab that took him to the station to catch the train back to East Wobsley. Like all shy young men, he had never hitherto looked upon himself as shy—preferring to attribute his distaste for the society of his fellows to some subtle rareness of soul. But now that the thing had been put squarely up to him, he was compelled to realize that in all essentials he was a perfect rabbit. The thought of accosting perfect strangers and forcing his conversation upon them sickened him.
-
-===Chinese===
-那忠告乔治越琢磨越不喜欢。坐在赶往车站、搭回东沃布斯利（East Wobsley）那班火车的出租马车里，他一阵阵打寒战。跟所有羞怯的年轻人一样，他此前从不把自己看成羞怯——宁可把他对跟同伴交往的厌烦，归因于自己灵魂里某种微妙的珍稀气质。可如今这事被直截了当地摆到了他面前，他不得不承认：从一切本质上看，他就是一只十足的兔子。一想到要跟素昧平生的陌生人搭话、硬把自己的交谈塞给他们，他就恶心欲呕。
-
-===Original===
-But no Mulliner has ever shirked an unpleasant duty. As he reached the platform and strode along it to the train, his teeth were set, his eyes shone with an almost fanatical light of determination, and he intended before his journey was over to conduct three heart-to-heart chats if he had to sing every bar of them.
-
-===Chinese===
-但从来没有哪个穆勒家的人逃避过不愉快的义务。他走上站台、沿着站台大步走向火车时，牙关紧咬，双眼闪耀着近乎狂热的决心之光；他打定主意，这趟旅程结束之前，务必完成三场推心置腹的交谈——哪怕每一小节都得用唱的。
-
-===Original===
-The compartment into which he had made his way was empty at the moment, but just before the train started a very large, fierce-looking man got in. George would have preferred somebody a little less formidable for his first subject, but he braced himself and bent forward. And, as he did so, the man spoke.
-
-“The wur-wur-wur-wur-weather,” he said, “sus-sus-seems to be ter-ter-taking a tur-tur-turn for the ber-ber-better, der-doesn’t it?”
-
-===Chinese===
-他落座的那节车厢眼下还空着，可就在火车开动之前，一个块头极大、面相凶恶的男人走了进来。乔治本希望头一位对象别这么唬人，但还是振作精神，俯身向前。而就在此时，那男人开口了。
-
-「今-今-今-今-今天的天-天-天气，」他说，「看-看-看来要转-转-转好-好-好了，对-对-对不对？」
-
-===Original===
-George sank back as if he had been hit between the eyes. The train had moved out of the dimness of the station by now, and the sun was shining brightly on the speaker, illuminating his knobbly shoulders, his craggy jaw, and, above all, the shockingly choleric look in his eyes. The reply “Y-y-y-y-y-y-y-yes” to such a man would obviously be madness.
-
-===Chinese===
-乔治向后一瘫，仿佛眉心正中挨了一记重击。此刻火车已驶出车站的昏暗，阳光正明亮地照在这位说话人身上，照亮他疙疙瘩瘩的肩膀、岩崖般峻峭的下巴，尤其是他眼中那骇人的暴怒之色。对这样一个人回答「是-是-是-是-是-是-是-是的」，无异于丧心病狂。
-
-===Original===
-But to abstain from speech did not seem to be much better as a policy. George’s silence appeared to arouse this man’s worst passions. His face had turned purple and he glared painfully.
-
-“I uk-uk-asked you a sus-sus-civil quk-quk-quk,” he said, irascibly. “Are you d-d-d-d-deaf?”
-
-===Chinese===
-可是一言不发，作为一条对策，似乎也好不到哪里去。乔治的沉默似乎激起了此人最恶劣的激情。他的脸已涨成紫色，瞪着眼，瞪得痛苦万分。
-
-「我-我-我问了你一个客-客-客气的问-问-问题，」他暴躁地说，「你聋-聋-聋-聋了吗？」
-
-===Original===
-All we Mulliners have been noted for our presence of mind. To open his mouth, point to his tonsils, and utter a strangled gurgle was with George the work of a moment.
-
-The tension relaxed. The man’s annoyance abated.
-
-“D-d-d-dumb?” he said, commiseratingly. “I beg your p-p-p-p-pup. I t-t-trust I have not caused you p-p-p-p-pup. It m-must be tut-tut-tut-tut-tut not to be able to sus-sus-speak fuf-fuf-fuf-fuf-fluently.”
-
-He then buried himself in his paper, and George sank back in his corner, quivering in every limb.
-
-===Chinese===
-我们穆勒家的人向来以临危不乱著称。张开嘴、指指扁桃体、发出一声憋在喉咙里的咕噜，这套动作乔治一眨眼便完成了。
-
-紧张缓和了下来。那男人的火气消退了。
-
-「哑-哑-哑-哑巴？」他怜悯地说。「请-请-请-请-请恕罪。希-希-希望我没有让您受-受-受-受惊。不能流-流-流-流-流利地说-说-说话，一-一-定糟-糟-糟-糟-糟透了。」
-
-随后他埋头看起报来，乔治缩回自己的角落里，四肢百骸无一处不发颤。
-
----
-
-===Original===
-To get to East Wobsley, as you doubtless know, you have to change at Ippleton and take the branch-line. By the time the train reached this junction, George’s composure was somewhat restored. He deposited his belongings in a compartment of the East Wobsley train, which was waiting in a glued manner on the other side of the platform, and, finding that it would not start for some ten minutes, decided to pass the time by strolling up and down in the pleasant air.
-
-===Chinese===
-去东沃布斯利，诸位想必知道，得在伊普尔顿（Ippleton）换车，改搭支线火车。火车抵达这个换乘站时，乔治的心神已恢复了若干。他把随身物件安顿进东沃布斯利列车的一节车厢——那车正一动不动地「粘」在站台另一侧候着——发现还有十来分钟才发车，便决定到宜人的空气里来回遛遛，消磨这段时光。
-
-===Original===
-It was a lovely afternoon. The sun was gilding the platform with its rays, and a gentle breeze blew from the west. A little brook ran tinkling at the side of the road; birds were singing in the hedgerows; and through the trees could be discerned dimly the noble façade of the County Lunatic Asylum. Soothed by his surroundings, George began to feel so refreshed that he regretted that in this wayside station there was no one present whom he could engage in talk.
-
-===Chinese===
-那是个可人的下午。太阳的光辉给站台镀了层金，一阵微风从西边吹来。一条小溪在路边叮咚流淌，树篱间鸟儿啁啾，透过树木，还能隐约辨认出郡立疯人院（County Lunatic Asylum）气派的门面。四下的景致抚慰着他，乔治渐觉神清气爽，甚至遗憾这路边小站上竟没有一个可供他攀谈的人。
-
-===Original===
-It was at this moment that the distinguished-looking stranger entered the platform.
-
-The newcomer was a man of imposing physique, simply dressed in pyjamas, brown boots, and a mackintosh. In his hand he carried a top-hat, and into this he was dipping his fingers, taking them out, and then waving them in a curious manner to right and left. He nodded so affably to George that the latter, though a little surprised at the other’s costume, decided to speak. After all, he reflected, clothes do not make the man, and, judging from the other’s smile, a warm heart appeared to beat beneath that orange-and-mauve striped pyjama jacket.
-
-===Chinese===
-恰在此刻，那位仪表堂堂的陌生人走上了站台。
-
-来者是个体格威严的男人，衣着简便至极：睡衣裤一套、棕色靴子一双，外加一件胶布雨衣。他手里托着一顶大礼帽，手指伸进帽里蘸了蘸，抽出来，再以一种古怪的姿势左右挥动。他朝乔治点头点得那样和蔼，以致后者虽对这身行头略感惊诧，还是决定开口。毕竟，他想，衣装造不出人；况且从对方的笑容判断，在那件橙紫条纹的睡衣上衣底下，跳动的是一颗热乎乎的心。
-
-===Original===
-“N-n-n-n-nice weather,” he said.
-
-“Glad you like it,” said the stranger. “I ordered it specially.”
-
-George was a little puzzled by this remark, but he persevered.
-
-“M-might I ask wur-wur-what you are dud-doing?”
-
-“Doing?”
-
-“With that her-her-her-her-hat?”
-
-“Oh, with this hat? I see what you mean. Just scattering largesse to the multitude,” replied the stranger, dipping his fingers once more and waving them with a generous gesture. “Devil of a bore, but it’s expected of a man in my position. The fact is,” he said, linking his arm in George’s and speaking in a confidential undertone, “I’m the Emperor of Abyssinia. That’s my palace over there,” he said, pointing through the trees. “Don’t let it go any further. It’s not supposed to be generally known.”
-
-===Chinese===
-「今-今-今-今-今天天气真好。」他说。
-
-「您喜欢就好，」陌生人说，「这天气是我特意订做的。」
-
-这话让乔治有点犯迷糊，但他锲而不舍。
-
-「能-能-能问一句您在-在-在做什么吗？」
-
-「做什么？」
-
-「用那-那-那-那顶帽子？」
-
-「哦，这顶帽子？我明白您的意思了。不过是向芸芸众生广施恩泽罢了。」陌生人答道，又蘸了蘸手指，以慷慨的姿态挥动。「无聊得要死，可处在我这个位置上的人，这是众望所归。实不相瞒，」他说着，挽住乔治的胳膊，用推心置腹的低声讲道，「我是阿比西尼亚皇帝（Emperor of Abyssinia）。那边就是我的宫殿。」他指着树林那边说。「可别外传。这事按说不该人尽皆知。」
-
-===Original===
-It was with a rather sickly smile that George now endeavoured to withdraw his arm from that of his companion, but the other would have none of this aloofness. He seemed to be in complete agreement with Shakespeare’s dictum that a friend, when found, should be grappled to you with hooks of steel. He held George in a vise-like grip and drew him into a recess of the platform. He looked about him, and seemed satisfied.
-
-===Chinese===
-乔治此刻带着一副颇为勉强的惨笑，竭力想把胳膊从同伴的臂弯里抽出来，对方却全然不容这种冷淡。他似乎完全赞同莎士比亚的格言：朋友一经寻得，便当用钢钩钩牢在你身上。他像老虎钳似的钳住乔治，把他拖进站台的一处凹角。他环顾四周，似乎颇为满意。
-
-===Original===
-“We are alone at last,” he said.
-
-This fact had already impressed itself with sickening clearness on the young man. There are few spots in the civilized world more deserted than the platform of a small country station. The sun shone on the smooth asphalt, on the gleaming rails, and on the machine which, in exchange for a penny placed in the slot marked “Matches,” would supply a package of wholesome butterscotch—but on nothing else.
-
-What George could have done with at the moment was a posse of police armed with stout clubs, and there was not even a dog in sight.
-
-===Chinese===
-「咱们总算单独在一起了。」他说。
-
-这一事实，早已以令人作呕的清晰度烙在了小伙子心上。文明世界里，很少有比乡村小站的站台更荒凉的去处。阳光照着平整的柏油、锃亮的钢轨，还有那台机器——往标着「火柴」的投币口里投进一便士，它便会奉上一包有益健康的奶油太妃糖——除这三样以外，再无别物。
-
-乔治此刻真正用得上的，是一队手持粗木棍的警察；可放眼望去，连条狗都没有。
-
-===Original===
-“I’ve been wanting to talk to you for a long time,” said the stranger, genially.
-
-“Huh-huh-have you?” said George.
-
-“Yes. I want your opinion of human sacrifices.”
-
-George said he didn’t like them.
-
-“Why not?” asked the other, surprised.
-
-George said it was hard to explain. He just didn’t.
-
-“Well, I think you’re wrong,” said the Emperor. “I know there’s a school of thought growing up that holds your views, but I disapprove of it. I hate all this modern advanced thought. Human sacrifices have always been good enough for the Emperors of Abyssinia, and they’re good enough for me. Kindly step in here, if you please.”
-
-===Chinese===
-「许久以来，我一直想跟你谈谈。」陌生人和气地说。
-
-「是-是-是吗？」乔治说。
-
-「是的。我想听听你对活人祭祀的高见。」
-
-乔治说他不喜欢。
-
-「为什么不喜欢？」对方讶异地问。
-
-乔治说这难以解释。反正就是不喜欢。
-
-「这个嘛，我认为你错了，」皇帝说。「我知道有一派新兴的思潮抱持你这种见解，但我不赞成它。我痛恨这一切的现代先进思想。活人祭祀，向来对历代阿比西尼亚皇帝都足够好了，对我也就足够好了。那么，劳驾，请进这里面来。」
-
-===Original===
-He indicated the lamp-and-mop room, at which they had now arrived. It was a dark and sinister apartment, smelling strongly of oil and porters, and was probably the last place on earth in which George would have wished to be closeted with a man of such peculiar views. He shrank back.
-
-===Chinese===
-他指的是灯帚间（lamp-and-mop room）——两人此刻已到了它跟前。那是一间昏暗阴森的屋子，散发着浓烈的灯油味和搬运工味；而普天之下，乔治最不愿意同一位见解如此奇特的人关起门来单独共处的地方，多半就是这里了。他向后缩去。
-
-===Original===
-“You go in first,” he said.
-
-“No larks,” said the other, suspiciously.
-
-“L-l-l-l-larks?”
-
-“Yes. No pushing a fellow in and locking the door and squirting water at him through the window. I’ve had that happen to me before.”
-
-“Sus-certainly not.”
-
-“Right!” said the Emperor. “You’re a gentleman and I’m a gentleman. Both gentlemen. Have you a knife, by the way? We shall need a knife.”
-
-“No. No knife.”
-
-“Ah, well,” said the Emperor, “then we’ll have to look about for something else. No doubt we shall manage somehow.”
-
-And with the debonair manner which so became him, he scattered another handful of largesse and walked into the lamp-room.
-
-===Chinese===
-「您先请。」他说。
-
-「不许胡闹。」对方疑心地说。
-
-「胡-胡-胡-胡闹？」
-
-「对。不许把人往里一推、锁上门、再隔着窗户朝他滋水。这种事，我以前就亲身遭遇过。」
-
-「当-当-当然不会。」
-
-「这就对了！」皇帝说。「你是绅士，我也是绅士。两个绅士。对了，你带刀子没有？咱们会需要一把刀子。」
-
-「没有。没有刀子。」
-
-「啊，也罢，」皇帝说，「那咱们只好另寻别的家伙了。毫无疑问，我们总能想出法子的。」
-
-说罢，他以那般与他相称的温文潇洒，又撒出一把恩泽，走进灯帚间去了。
-
-===Original===
-It was not the fact that he had given his word as a gentleman that kept George from locking the door. There is probably no family on earth more nicely scrupulous as regards keeping its promises than the Mulliners, but I am compelled to admit that, had George been able to find the key, he would have locked that door without hesitation. Not being able to find the key, he had to be satisfied with banging it. This done, he leaped back and raced away down the platform. A confused noise within seemed to indicate that the Emperor had become involved with some lamps.
-
-===Chinese===
-阻止乔治锁门的，并不是他以绅士身份许下的那句诺言。论起恪守承诺时的那份一丝不苟，普天之下大概没有哪个家族比得过穆勒家；可是我不得不承认，倘若乔治当时找得到钥匙，他会毫不犹豫地把那扇门锁上。找不到钥匙，他只好退而求其次，把门砰地一声狠狠带上。此事办完，他向后一跃，顺着站台一路飞奔而去。门里传出一阵乱七八糟的声响，似乎表明皇帝陛下已同几盏灯纠缠上了。
-
-===Original===
-George made the best of the respite. Covering the ground at a high rate of speed, he flung himself into the train and took refuge under the seat.
-
-===Chinese===
-乔治充分利用了这段喘息。他以极高的速度掠过地面，纵身扑进火车，在座位底下藏身避难。
-
-===Original===
-There he remained, quaking. At one time he thought that his uncongenial acquaintance had got upon his track, for the door of the compartment opened and a cool wind blew in upon him. Then, glancing along the floor, he perceived feminine ankles. The relief was enormous, but even in his relief George, who was the soul of modesty, did not forget his manners. He closed his eyes.
-
-===Chinese===
-他在那里待着，浑身发颤。有一阵子，他以为那位话不投机的相识已经循迹追来，因为车厢门开了，一股凉风灌到他身上。随后，他顺着地板一扫眼，瞧见了一双女性的脚踝。宽慰之情无以复加，但即便身在宽慰之中，身为矜持羞怯之化身的乔治也没有忘记礼数。他把眼睛闭上了。
-
-===Original===
-A voice spoke.
-
-“Porter!”
-
-“Yes, ma’am?”
-
-“What was all that disturbance as I came into the station?”
-
-“Patient escaped from the asylum, ma’am.”
-
-“Good gracious!”
-
-The voice would undoubtedly have spoken further, but at this moment the train began to move. There came the sound of a body descending upon a cushioned seat, and some little time later the rustling of a paper. The train gathered speed and jolted on.
-
-===Chinese===
-一个声音开了口。
-
-「搬运工！」
-
-「什么事，夫人？」
-
-「我进站的时候，那一阵骚乱是怎么回事？」
-
-「有个病人从疯人院里跑出来了，夫人。」
-
-「天哪！」
-
-那个声音无疑还要继续说下去，可就在此刻，火车开动了。先传来一副身躯落上软垫座位的声响，过了不大工夫，又是报纸的窸窣声。火车加快速度，哐当哐当地一路前行。
-
----
-
-===Original===
-George had never before travelled under the seat of a railway carriage; and, though he belonged to the younger generation, which is supposed to be so avid of new experiences, he had no desire to do so now. He decided to emerge, and, if possible, to emerge with the minimum of ostentation. Little as he knew of women, he was aware that as a sex they are apt to be startled by the sight of men crawling out from under the seats of compartments. He began his manoeuvres by poking out his head and surveying the terrain.
-
-===Chinese===
-乔治此前从没在火车车厢的座位底下旅行过；虽说他是号称对新鲜经历如饥似渴的年轻一代，眼下却无意再体验一回。他决定爬出去，而且，可能的话，以最低限度的招摇爬出去。他对女人知之甚少，却也明白：作为一种性别，她们见到男人从车厢座位底下爬出来，是很容易受惊的。他先探出脑袋，侦察地形，以此开始行动。
-
-===Original===
-All was well. The woman, in her seat across the way, was engrossed in her paper. Moving in a series of noiseless wriggles, George extricated himself from his hiding-place and, with a twist which would have been impossible to a man not in the habit of doing Swedish exercises daily before breakfast, heaved himself into the corner seat. The woman continued reading her paper.
-
-===Chinese===
-一切平安。那女人坐在对面的座位上，正专心致志地读报。乔治以一连串无声的扭动从藏身之所脱身，又凭一个拧转——这拧转，对于一个不习惯每天早饭前做瑞典体操的人绝无可能——把自己挪进了角落的座位。那女人继续读她的报。
-
-===Original===
-The events of the past quarter of an hour had tended rather to drive from George’s mind the mission which he had undertaken on leaving the specialist’s office. But now, having leisure for reflection, he realized that, if he meant to complete his first day of the cure, he was allowing himself to run sadly behind schedule. Speak to three strangers, the specialist had told him, and up to the present he had spoken to only one. True, this one had been a pretty considerable stranger, and a less conscientious young man than George Mulliner might have considered himself justified in chalking him up on the scoreboard as one and a half or even two. But George had the dogged, honest Mulliner streak in him, and he refused to quibble.
-
-===Chinese===
-过去这一刻钟的种种变故，多少把乔治离开专科医生诊所时领受的那项使命从他脑子里赶跑了。可现在有了从容思索的工夫，他意识到：倘若他打算完成治疗的第一天，眼下的进度实在是大大落后于日程了。跟三个陌生人说话——专科医生是这么吩咐的——而时至今日，他只跟一个说过。诚然，这一个已堪称相当够分量的陌生人，换个良心不如乔治·穆勒的年轻人，也许就觉得自己有理由在记分牌上把他记作一个半、甚至两个了。可乔治骨子里有穆勒家那种执拗诚实的脾性，他不肯这样斤斤计较。
-
-===Original===
-He nerved himself for action, and cleared his throat.
-
-“Ah-h’rm!” said George.
-
-And, having opened the ball, he smiled a winning smile and waited for his companion to make the next move.
-
-===Chinese===
-他鼓起勇气准备行动，清了清喉咙。
-
-「啊-咳！」乔治说。
-
-开场的一球既已发出，他便绽出一个动人的微笑，等着同伴走下一步。
-
-===Original===
-The move which his companion made was in an upwards direction, and measured from six to eight inches. She dropped her paper and regarded George with a pale-eyed horror. One pictures her a little in the position of Robinson Crusoe when he saw the footprint in the sand. She had been convinced that she was completely alone, and lo! out of space a voice had spoken to her. Her face worked, but she made no remark.
-
-===Chinese===
-他的同伴走出的那一步是朝上的方向，量起来足有六到八英寸。她的报纸脱了手，用一双失色的眼睛惊恐地瞪着乔治。那光景，多少可以比作鲁滨逊·克鲁索在沙地上看见脚印时的处境。她原本笃信车厢里只有自己孤身一人，岂料！半空里竟有个声音朝她开了口。她的脸抽搐着，却没有出声。
-
-===Original===
-George, on his side, was also feeling a little ill at ease. Women always increased his natural shyness. He never knew what to say to them.
-
-Then a happy thought struck him. He had just glanced at his watch and found the hour to be nearly four-thirty. Women, he knew, loved a drop of tea at about this time, and fortunately there was in his suitcase a full thermos-flask.
-
-===Chinese===
-乔治这边也觉得有几分局促。女人总会加重他天生的羞怯。对着她们，他从来不知道说什么好。
-
-这时他灵机一动。他刚看了看表，发现时刻已近四点半。他知道，女人在这个钟点都爱喝上一口茶，而所幸他的手提箱里有一只满满的热水壶。
-
-===Original===
-“Pardon me, but I wonder if you would care for a cup of tea?” was what he wanted to say, but, as so often happened with him when in the presence of the opposite sex, he could get no further than a sort of sizzling sound like a cockroach calling to its young.
-
-===Chinese===
-他想说的是「恕我冒昧，不知您可愿来一杯茶？」可是，正如他在异性面前常常遭遇的那样，他只发出了一种咝咝啦啦的声响，活像一只蟑螂在呼唤自家的幼儿。
-
-===Original===
-The woman continued to stare at him. Her eyes were now about the size of regulation standard golf-balls, and her breathing suggested the last stages of asthma. And it was at this point that George, struggling for speech, had one of those inspirations which frequently come to Mulliners. There flashed into his mind what the specialist had told him about singing. Say it with music—that was the thing to do.
-
-===Chinese===
-那女人继续盯着他。她的眼睛如今约有标准规格的高尔夫球那么大，呼吸声听着像哮喘的最后阶段。正是在这个节骨眼上，乔治在苦苦挣扎着说话的当口，得了一种穆勒家人常有的灵光一闪。专科医生关于唱歌的那番话在他脑中电光般掠过。用音乐说出来——正该这么办。
-
-===Original===
-He delayed no longer.
-
-“Tea for two and two for tea and me for you and you for me—”
-
-He was shocked to observe his companion turning Nile-green. He decided to make his meaning clearer.
-
-===Chinese===
-他不再耽搁。
-
-「鸳鸯茶，鸳鸯茶，你一杯来我一杯，我为着你呀你为着我——」
-
-他惊恐地看到，同伴的脸色正转向尼罗河般的绿。他决定把意思表达得更清楚些。
-
-===Original===
-“I have a nice thermos. I have a full thermos. Won’t you share my thermos, too? When skies are grey and you feel you are blue, tea sends the sun smiling through. I have a nice thermos. I have a full thermos. May I pour out some for you?”
-
-===Chinese===
-「我有一只好看的热水壶。我有一只满满的热水壶。你可愿也来共享我的壶？当天空灰暗你心头发愁，一杯热茶让太阳笑着探头。我有一只好看的热水壶。我有一只满满的热水壶。可否容我给你倒上一口？」
-
-===Original===
-You will agree with me, I think, that no invitation could have been more happily put, but his companion was not responsive. With one last agonized look at him, she closed her eyes and sank back in her seat. Her lips had now turned a curious grey-blue colour, and they were moving feebly. She reminded George, who, like myself, was a keen fisherman, of a newly-gaffed salmon.
-
-===Chinese===
-我想诸位会同意我的看法：再没有哪份邀请能措辞得比这更得体了，可他的同伴毫无反应。她朝他投去最后痛苦的一瞥，闭上眼睛，瘫回了座位。她的嘴唇此刻已变成一种古怪的灰蓝色，正微微翕动。她让乔治想起——他跟我一样，是个热忱的钓鱼人——一条刚中了搭钩的鲑鱼。
-
----
-
-===Original===
-George sat back in his corner, brooding. Rack his brain as he might, he could think of no topic which could be guaranteed to interest, elevate, and amuse. He looked out of the window with a sigh.
-
-===Chinese===
-乔治缩回自己的角落坐着，闷头寻思。任他绞尽脑汁，也想不出一个有把握令人感到兴趣、受到启迪、又觉好玩的话题。他叹了口气，望向窗外。
-
-===Original===
-The train was now approaching the dear old familiar East Wobsley country. He began to recognize landmarks. A wave of sentiment poured over George as he thought of Susan, and he reached for the bag of buns which he had bought at the refreshment room at Ippleton. Sentiment always made him hungry.
-
-===Chinese===
-火车此刻正驶近那亲爱而熟悉的老家东沃布斯利一带。他开始认出一个个地标。想到苏珊，一股柔情漫过乔治周身，他伸手去够在伊普尔顿餐室买的那袋小圆面包。多愁善感总是让他肚子饿。
-
-===Original===
-He took his thermos out of the suitcase, and, unscrewing the top, poured himself out a cup of tea. Then, placing the thermos on the seat, he drank.
-
-===Chinese===
-他从手提箱里取出热水壶，拧开盖子，给自己倒了一杯茶。然后，把热水壶搁在座位上，喝了起来。
-
-===Original===
-He looked across at his companion. Her eyes were still closed, and she uttered little sighing noises. George was half-inclined to renew his offer of tea, but the only tune he could remember was “Hard-hearted Hanna, the Vamp from Savannah,” and it was difficult to fit suitable words to it. He ate his bun and gazed out at the familiar scenery.
-
-===Chinese===
-他望向对面的同伴。她的眼睛依旧闭着，发出些细微的叹息声。乔治有点想重提喝茶的邀请，可他记得起来的唯一曲调是《硬心肠的汉娜——萨凡纳来的妖女》（Hard-hearted Hanna, the Vamp from Savannah），很难往里面填进合适的词句。他吃着面包，凝望熟悉的风景。
-
-===Original===
-Now, as you approach East Wobsley, the train, I must mention, has to pass over some points; and so violent is the sudden jerking that strong men have been known to spill their beer. George, forgetting this in his preoccupation, had placed the thermos only a few inches from the edge of the seat. The result was that, as the train reached the points, the flask leaped like a live thing, dived to the floor, and exploded.
-
-===Chinese===
-顺便提一句，临近东沃布斯利时，火车得驶过几处道岔；那猛然一挫一颠之势之烈，据说连壮汉都曾洒掉过手中的啤酒。乔治心事重重，忘了这一茬，把热水壶搁在了离座位边缘只有几英寸的地方。结果是，火车一上道岔，那壶便像活物一般跳起，一头扎到地板上，爆炸了。
-
-===Original===
-Even George was distinctly upset by the sudden sharpness of the report. His bun sprang from his hand and was dashed to fragments. He blinked thrice in rapid succession. His heart tried to jump out of his mouth and loosened a front tooth.
-
-===Chinese===
-连乔治也被这声爆响的尖锐惊得方寸大乱。他手里的面包蹦了出去，摔了个粉碎。他急促地连眨了三次眼。他的心试图从嘴里蹦出去，还顺带震松了一颗门牙。
-
-===Original===
-But on the woman opposite the effect of the untoward occurrence was still more marked. With a single piercing shriek, she rose from her seat straight into the air like a rocketing pheasant; and, having clutched the communication-cord, fell back again. Impressive as her previous leap had been, she excelled it now by several inches. I do not know what the existing record for the Sitting High-Jump is, but she undoubtedly lowered it; and if George had been a member of the Olympic Games Selection Committee, he would have signed this woman up immediately.
-
-===Chinese===
-而这场飞来横祸对对面那位女士的影响，更是显著得多。随着一声刺耳的尖叫，她从座位上笔直腾空而起，像一只轰然惊飞的野鸡；揪住警报索之后，又跌落回来。她先前那一跃已够惊人了，此刻更胜出好几英寸。我不知道坐式跳高的现行纪录是多少，但毫无疑问，她把这纪录压低了；倘若乔治是奥运会选拔委员会的委员，他会立刻把这位女士签下来。
-
----
-
-===Original===
-It is a curious thing that, in spite of the railway companies’ sporting willingness to let their patrons have a tug at the extremely moderate price of five pounds a go, very few people have ever either pulled a communication-cord or seen one pulled. There is, thus, a widespread ignorance as to what precisely happens on such occasions.
-
-===Chinese===
-有件怪事：尽管铁路公司一片运动家式的慷慨，乐意让主顾们以每拉一次区区五英镑的公道价钱过一把拉索的瘾，真正拉过警报索、或亲眼见过拉警报索的人却寥寥无几。于是，关于这类场合究竟会发生什么，世间存在着普遍的无知。
-
-===Original===
-The procedure, George tells me, is as follows: First there comes a grinding noise, as the brakes are applied. Then the train stops. And finally, from every point of the compass, a seething mob of interested onlookers begins to appear.
-
-===Chinese===
-据乔治告诉我，程序如下：先是刹车闸咬紧时一阵刺耳的摩擦声。然后火车停下。最后，从四面八方，一大群兴致勃勃的看客开始沸沸扬扬地涌现。
-
-===Original===
-It was about a mile and a half from East Wobsley that the affair had taken place, and as far as the eye could reach the countryside was totally devoid of humanity. A moment before nothing had been visible but smiling cornfields and broad pasture-lands; but now from east, west, north, and south running figures began to appear. We must remember that George at the time was in a somewhat overwrought frame of mind, and his statements should therefore be accepted with caution; but he tells me that out of the middle of a single empty meadow, entirely devoid of cover, no fewer than twenty-seven distinct rustics suddenly appeared, having undoubtedly shot up through the ground.
-
-===Chinese===
-事发地点离东沃布斯利约一英里半；此前放眼所及，整片乡野绝无人迹。方才还只见笑吟吟的麦田和开阔的牧场，转眼间，东、西、南、北，奔跑的人影开始浮现。我们必须记住，乔治当时的心神相当亢奋，因此他的说法应当谨慎采信；但他告诉我，在一片空空荡荡、毫无遮拦的草地正中央，足足二十七个活生生的乡下人凭空冒了出来，毫无疑问是从地底下射出来的。
-
-===Original===
-The rails, which had been completely unoccupied, were now thronged with so dense a crowd of navvies that it seemed to George absurd to pretend that there was any unemployment in England. Every member of the labouring classes throughout the country was so palpably present. Moreover, the train, which at Ippleton had seemed sparsely occupied, was disgorging passengers from every door. It was the sort of mob-scene which would have made David W. Griffith scream with delight; and it looked, George says, like Guest Night at the Royal Automobile Club. But, as I say, we must remember that he was overwrought.
-
-===Chinese===
-方才还空无一人的铁轨，此刻挤满了密密麻麻的一大群筑路工，多到让乔治觉得，再假装英国存在什么失业问题未免荒唐——全国的劳动阶级，显然全都到场了。再者，那趟在伊普尔顿时看着没几个人的火车，正从每一扇车门里往外倾泻乘客。那是能让大卫·W·格里菲斯（David W. Griffith）狂喜尖叫的群众场面；照乔治的说法，那景象就像皇家汽车俱乐部的来宾之夜。不过，如我所说，我们得记住，他当时心神亢奋。
-
----
-
-===Original===
-It is difficult to say what precisely would have been the correct behaviour of your polished man of the world in such a situation. I think myself that a great deal of sangfroid and address would be required even by the most self-possessed in order to pass off such a contretemps. To George, I may say at once, the crisis revealed itself immediately as one which he was totally incapable of handling. The one clear thought that stood out from the welter of his emotions was the reflection that it was advisable to remove himself, and to do so without delay. Drawing a deep breath, he shot swiftly off the mark.
-
-===Chinese===
-很难说，一位久经世面、打磨圆熟的人物处在此等境地，怎样举动才算得体。依我之见，哪怕是最镇定自若的人，要把这样一场尴尬变故遮掩过去，也少不得极度的冷静与手腕。至于乔治，我可以直说，这场危机当即向他表明：这局面他是断断应付不来的。从翻腾的情感乱麻之中凸显出来的唯一清晰念头，便是走为上策，且宜早不宜迟。他深吸一口气，倏然蹿离了起跑点。
-
-===Original===
-All we Mulliners have been athletes; and George, when at the University, had been noted for his speed of foot. He ran now as he had never run before. His statement, however, that as he sprinted across the first field he distinctly saw a rabbit shoot an envious glance at him as he passed and shrug its shoulders hopelessly, I am inclined to discount. George, as I have said before, was a little overexcited.
-
-===Chinese===
-我们穆勒家的人个个都当过运动员；乔治在上大学时，便以足下功夫的速度著称。他此刻跑得前所未有地卖力。尽管如此，他说自己疾冲过第一块田时，分明看见一只兔子在他经过的当口朝他投来艳羡的一瞥，还绝望地耸了耸肩——这说法，我倾向于打个折扣。正如我说过的，乔治有点兴奋过头了。
-
-===Original===
-Nevertheless, it is not to be questioned that he made good going. And he had need to, for after the first instant of surprise, which had enabled him to secure a lead, the whole mob was pouring across country after him; and dimly, as he ran, he could hear voices in the throng informally discussing the advisability of lynching him. Moreover, the field through which he was running, a moment before a bare expanse of green, was now black with figures, headed by a man with a beard who carried a pitchfork. George swerved sharply to the right, casting a swift glance over his shoulder at his pursuers. He disliked them all, but especially the man with the pitchfork.
-
-===Chinese===
-话说回来，他跑得确实不赖，他也必须跑得不赖：因为在那段让他抢得先机的初时错愕过后，整个人群正漫山遍野地朝他倾泻追来；奔跑间，他隐约听得人群里的声音，正在非正式地讨论对他动私刑是否可取。再者，他正跑着穿越的那块田，方才还是一片光秃秃的绿，此刻已黑压压布满人影，为首的是个扛着干草叉的大胡子。乔治猛地向右一拐，回头朝追赶者们飞快瞥了一眼。他们他个个不喜欢，尤其是那个扛干草叉的。
-
-===Original===
-It is impossible for one who was not an eyewitness to say how long the chase continued and how much ground was covered by the interested parties. I know the East Wobsley country well, and I have checked George’s statements; and, if it is true that he travelled east as far as Little Wigmarsh-in-the-Dell and as far west as Higgleford-cum-Wortlebury-beneath-the-Hill, he must undoubtedly have done a lot of running.
-
-===Chinese===
-不是目击者，便无从断言这场追逐持续了多久、诸位热心人士又跑过了多少地面。东沃布斯利一带我熟得很，也核对过乔治的说法；倘若他真的一路向东跑到了谷中小威格马什（Little Wigmarsh-in-the-Dell），又向西远达山下希格尔福德-兼-沃特尔伯里（Higgleford-cum-Wortlebury-beneath-the-Hill），那他无疑是跑了相当多的路。
-
-===Original===
-But a point which must not be forgotten is that, to a man not in a condition to observe closely, the village of Higgleford-cum-Wortlebury-beneath-the-Hill might easily not have been Higgleford-cum-Wortlebury-beneath-the-Hill at all, but another hamlet which in many respects closely resembles it. I need scarcely say that I allude to Lesser-Snodsbury-in-the-Vale.
-
-===Chinese===
-但有一点不容忘记：对于一个处于不便细看之状态的人，山下希格尔福德-兼-沃特尔伯里这村子，很可能压根儿就不是山下希格尔福德-兼-沃特尔伯里，而是另一个在诸多方面与之酷似的村子。毋庸赘言，我指的是谷地小斯诺兹伯里（Lesser-Snodsbury-in-the-Vale）。
-
-===Original===
-Let us assume, therefore, that George, having touched Little-Wigmarsh-in-the-Dell, shot off at a tangent and reached Lesser-Snodsbury-in-the-Vale. This would be a considerable run. And, as he remembers flitting past Farmer Higgins’s pigsty and the Dog and Duck at Pondlebury Parva and splashing through the brook Wipple at the point where it joins the River Wopple, we can safely assume that, wherever else he went, he got plenty of exercise.
-
-===Chinese===
-那么，让我们假定：乔治在踏过谷中小威格马什之后，斜刺里一拐，跑到了谷地小斯诺兹伯里。这一趟可算跑得不近。而且，既然他还记得自己掠过希金斯（Higgins）农夫家的猪圈、小庞德尔伯里（Pondlebury Parva）的「狗与鸭」酒馆（the Dog and Duck），又蹚水冲过威普尔溪汇入沃普尔河（River Wopple）的交汇处，那么我们可以放心假定：不管他还去了哪儿，反正锻炼是十足了。
-
-===Original===
-But the pleasantest of functions must end, and, just as the setting sun was gilding the spire of the ivy-covered church of St. Barnabas the Resilient, where George as a child had sat so often, enlivening the tedium of the sermon by making faces at the choirboys, a damp and bedraggled figure might have been observed crawling painfully along the High Street of East Wobsley in the direction of the cosy little cottage known to its builder as Chatsworth and to the village tradesmen as “Mulliner’s.”
-
-===Chinese===
-然而，再惬意的盛会也终有散场之时。正当落日给常春藤满覆的坚韧的圣巴拿巴教堂（St. Barnabas the Resilient）的塔尖镀金——乔治小时候常坐在那教堂里，靠朝唱诗班的男童做鬼脸来活跃布道的沉闷——人们本可以看见一个湿漉漉、邋里邋遢的身影，正艰难地沿着东沃布斯利的大街匍匐前行，朝那座舒适的小屋而去：建造者称它为「查茨沃斯」（Chatsworth），村里的商贩们则叫它「穆勒家」。
-
-===Original===
-It was George, home from the hunting-field.
-
-===Chinese===
-那是乔治，从猎场上归来。
-
----
-
-===Original===
-Slowly George Mulliner made his way to the familiar door, and, passing through it, flung himself into his favourite chair. But a moment later a more imperious need than the desire to rest forced itself upon his attention. Rising stiffly, he tottered to the kitchen and mixed himself a revivifying whisky-and-soda. Then, refilling his glass, he returned to the sitting-room, to find that it was no longer empty. A slim, fair girl, tastefully attired in tailor-made tweeds, was leaning over the desk on which he kept his *Dictionary of English Synonyms*.
-
-===Chinese===
-乔治·穆勒缓缓挪到那扇熟悉的门前，穿门而入，一头栽进他最心爱的椅子。可是不多时，一股比休息之欲更专横的需求，强行攫住了他的注意力。他僵硬地起身，踉踉跄跄挪进厨房，给自己调了一杯还魂的威士忌苏打。然后，续满杯子，他回到客厅，却发现里面不再是空的了。一位苗条的金发姑娘，一身定做的粗花呢套装，穿戴雅致，正俯身在那张书桌上——桌上摆着他那部《英语同义词词典》（*Dictionary of English Synonyms*）。
-
-===Original===
-She looked up as he entered, startled.
-
-“Why, Mr. Mulliner!” she exclaimed. “What has been happening? Your clothes are torn, rent, ragged, tattered, and your hair is all dishevelled, untrimmed, hanging loose or negligently, at loose ends!”
-
-===Chinese===
-他进来时，她吓了一跳，抬起头来。
-
-「哎呀，穆勒先生！」她惊呼道。「出什么事了？您的衣服破了、绽了、碎了、烂了，头发也全乱了：蓬乱、未修、披散、疏于梳理、乱作一团！」
-
-===Original===
-George smiled a wan smile.
-
-“You are right,” he said. “And, what is more, I am suffering from extreme fatigue, weariness, lassitude, exhaustion, prostration, and languor.”
-
-The girl gazed at him, a divine pity in her soft eyes.
-
-“I’m so sorry,” she murmured. “So very sorry, grieved, distressed, afflicted, pained, mortified, dejected, and upset.”
-
-===Chinese===
-乔治惨然一笑。
-
-「您说得对，」他说。「不但如此，我正忍受着极度的疲乏、疲倦、劳顿、疲惫、虚脱与困乏。」
-
-姑娘凝视着他，温柔的眼里含着一片神圣的怜悯。
-
-「我真难过，」她喃喃地说。「非常地难过、伤心、悲戚、痛心、难受、懊丧、委顿与不安。」
-
-===Original===
-George took her hand. Her sweet sympathy had effected the cure for which he had been seeking so long. Coming on top of the violent emotions through which he had been passing all day, it seemed to work on him like some healing spell, charm, or incantation. Suddenly, in a flash, he realized that he was no longer a stammerer. Had he wished at that moment to say, “Peter Piper picked a peck of pickled peppers,” he could have done it without a second thought.
-
-===Chinese===
-乔治握住她的手。她甜美的同情，竟成就了他寻求已久的治疗。它叠加在乔治一整天经受的激烈情绪之上，像某种有疗效的符咒、魔法或咒语一般，在他身上起了作用。刹那之间，他恍然醒悟：自己不再是口吃之人了。此刻哪怕他想说「彼得·派珀挑了一配克腌胡椒」，也能不假思索、脱口而出。
-
-===Original===
-But he had better things to say than that.
-
-“Miss Blake—Susan—Susie.” He took her other hand in his. His voice rang out clear and unimpeded. It seemed to him incredible that he had ever yammered at this girl like an overheated steam-radiator. “It cannot have escaped your notice that I have long entertained towards you sentiments warmer and deeper than those of ordinary friendship. It is love, Susan, that has been animating my bosom. Love, first a tiny seed, has burgeoned in my heart till, blazing into flame, it has swept away on the crest of its wave my diffidence, my doubt, my fears, and my foreboding, and now, like the topmost topaz of some ancient tower, it cries to all the world in a voice of thunder: ‘You are mine! My mate! Predestined to me since Time first began!’ As the star guides the mariner when, battered by boiling billows, he hies him home to the haven of hope and happiness, so do you gleam upon me along life’s rough road and seem to say, ‘Have courage, George! I am here!’ Susan, I am not an eloquent man—I cannot speak fluently as I could wish—but these simple words which you have just heard come from the heart, from the unspotted heart of an English gentleman. Susan, I love you. Will you be my wife, married woman, matron, spouse, helpmeet, consort, partner, or better half?”
-
-===Chinese===
-不过，他有比这更好的话要说。
-
-「布莱克小姐——苏珊——苏茜。」他把她另一只手也握进自己手中。他的嗓音清朗鸣响，畅通无阻。在他看来简直难以置信：自己竟曾像一只过热的蒸汽暖气片似的，对着这位姑娘嗝嗝乱响过。「你一定早已察觉，我长期以来对你怀抱着比寻常友谊更温暖、更深切的情意。苏珊，是爱情在激荡着我的胸膛。爱，起初只是一粒小小的种子，已在我心中萌发滋长，直至烈焰腾腾，把我的羞怯、我的疑虑、我的恐惧和我的不祥预感，尽皆卷上浪尖、一扫而空；而今，它像某座古塔顶上那颗至高的黄玉，以雷霆之声向全世界高呼：『你是我的！我的佳偶！自开天辟地之时，便已命定于我！』正如明星指引着航海人——任沸腾的怒涛拍打，他也要奔回那希望与幸福的港湾——你也在人生的崎岖路上照耀着我，仿佛在说：『鼓起勇气，乔治！有我在！』苏珊，我不是个能言善辩之人——说话不能如我所愿地流利——但你方才听到的这些朴素字句，句句发自内心，发自一位英国绅士那颗纯洁无瑕的心。苏珊，我爱你。你可愿做我的妻子、妻室、夫人、配偶、内助、终身伴侣、搭档，或者另一半？」
-
-===Original===
-“Oh, George!” said Susan. “Yes, yea, ay, aye! Decidedly, unquestionably, indubitably, incontrovertibly, and past all dispute!”
-
-===Chinese===
-「哦，乔治！」苏珊说。「愿意，肯，成，依！断然、毫无疑问、不容置疑、无可辩驳，更无可争辩！」
-
-===Original===
-He folded her in his arms. And, as he did so, there came from the street outside—faintly, as from a distance—the sound of feet and voices. George leaped to the window. Rounding the corner, just by the Cow and Wheelbarrow public-house, licensed to sell ales, wines, and spirits, was the man with the pitchfork, and behind him followed a vast crowd.
-
-===Chinese===
-他把她拥入怀中。就在这时，外面街上——隐隐约约，仿佛来自远处——传来了脚步声和人声。乔治跃到窗前。正拐过街角、紧挨着「母牛与手推车」酒馆（the Cow and Wheelbarrow）——那家馆子领有售卖啤酒、葡萄酒与烈酒的执照——的，正是那个扛干草叉的男人，他身后还跟着一大群人。
-
-===Original===
-“My darling,” said George, “for purely personal and private reasons, into which I need not enter, I must now leave you. Will you join me later?”
-
-“I will follow you to the ends of the earth,” replied Susan, passionately.
-
-“It will not be necessary,” said George. “I am only going down to the coal-cellar. I shall spend the next half-hour or so there. If anybody calls and asks for me, perhaps you would not mind telling them that I am out.”
-
-===Chinese===
-「亲爱的，」乔治说，「出于纯粹个人而且私密的原因——内情我就不必细说了——我现在必须离开你。稍后你可愿来与我会合？」
-
-「你走到天涯海角，我也跟到天涯海角。」苏珊热烈地回答。
-
-「那倒不必，」乔治说。「我不过是下趟煤窖。接下来的半个钟头左右，我打算在那里度过。倘若有谁登门找我，劳驾您就说我出门了。」
-
-===Original===
-“I will, I will,” said Susan. “And, George, by the way. What I really came here for was to ask you if you knew a hyphenated word of nine letters, ending in *k* and signifying an implement employed in the pursuit of agriculture.”
-
-“Pitchfork, sweetheart,” said George. “But you may take it from me, as one who knows, that agriculture isn’t the only thing it is used in pursuit of.”
-
-===Chinese===
-「我会的，我会的，」苏珊说。「还有，乔治，顺便提一句。我真正上这儿来，是想问你认不认识一个带连字符的九字母单词，以字母 *k* 结尾，意指一种在务农行当中使用的工具。」
-
-「干草叉（pitch-fork），亲爱的，」乔治说。「不过，你可以信我这个过来人的话：拿它来追的东西，可不只务农一桩。」
-
----
-
-===Original===
-And since that day (concluded Mr. Mulliner) George, believe me or believe me not, has not had the slightest trace of an impediment in his speech. He is now the chosen orator at all political rallies for miles around; and so offensively self-confident has his manner become that only last Friday he had his eye blacked by a hay-corn-and-feed merchant of the name of Stubbs. It just shows you, doesn’t it?
-
-===Chinese===
-而自那天起（穆勒先生总结道），乔治——信我也罢，不信我也罢——口吃的毛病连一丝一毫的踪迹都不曾再有。如今，方圆数英里之内的一切政治集会，都选他做御用演说家；而他的做派变得那样咄咄逼人地自负，就在上星期五，一个名叫斯塔布斯（Stubbs）的干草谷物饲料商还揍青了他一只眼睛。这不是很能说明问题吗？

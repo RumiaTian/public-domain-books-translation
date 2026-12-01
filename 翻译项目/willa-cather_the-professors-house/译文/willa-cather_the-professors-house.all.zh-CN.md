@@ -1,3 +1,17 @@
+===Original===
+For Jan, because he likes narrative
+
+===Chinese===
+致简，因为他喜欢故事
+
+===Original===
+> "A turquoise set in silver; wasn't it? … Yes, a turquoise set in dull silver."
+
+===Chinese===
+> 「一块镶嵌在银子里的绿松石；是不是？……是的，一块镶嵌在暗银里的绿松石。」
+
+## Book I The Family / 卷一 家庭
+
 ### I / I
 
 ===Original===
@@ -2254,6 +2268,8 @@ It was on one of those rainy nights, before the fire in the dining-room, that To
 
 就是在那样一个雨夜，在餐室的炉火前，汤姆终于讲出了那个他一直藏着的故事。那并不是什么足以定罪的勾当，也没什么了不起；不过是一桩少年时的败绩，是那种男孩子会为之敏感的事——直到他长大一些。
 
+## Book II Tom Outland's Story / 卷二 汤姆·奥特兰的故事
+
 ### I / I
 
 ===Original===
@@ -3156,6 +3172,8 @@ In the spring, just a year after I quarrelled with Roddy, I landed here and walk
 ===Chinese===
 到了春天，就在我和罗迪闹翻的整整一年之后，我到了这儿，走进了你家的花园，往后的事你都知道了。
 
+## Book III The Professor / 卷三 教授
+
 ### I / I
 
 ===Original===
@@ -3627,21 +3645,3 @@ His temporary release from consciousness seemed to have been beneficial. He had 
 
 ===Chinese===
 那一时的失去知觉，似乎反倒对他有益。他放走了某样东西——而它确已离他而去：某样极珍贵的东西，多半是他若有意识便绝不肯撒手的东西。他怀疑他的家人究竟会不会意识到，他已不是他们道别时的那个人了；他们只会太快乐地忙着各自的事情。纵使他的冷淡伤了他们的心，他们所受的伤也绝不可能比他已经受过的更深。至少，他感到了脚下有实地。他觉得自己知道身在何处，知道自己能够以坚忍去面对那艘「伯伦加丽亚号」和它所带来的未来。
-
-===Original===
-For Jan, because he likes narrative
-
-===Chinese===
-致简，因为他喜欢故事
-
-===Original===
-> "A turquoise set in silver; wasn't it? … Yes, a turquoise set in dull silver."
-
-===Chinese===
-> 「一块镶嵌在银子里的绿松石；是不是？……是的，一块镶嵌在暗银里的绿松石。」
-
-## Book I The Family / 卷一 家庭
-
-## Book III The Professor / 卷三 教授
-
-## Book II Tom Outland's Story / 卷二 汤姆·奥特兰的故事

@@ -1,3 +1,2511 @@
+## Book I Facts / 第一卷：事实
+
+## I / 第一章
+
+===Original===
+It is not generally known that the mighty city of Stirmingham owes its existence to a water-rat. Stirmingham has a population of half a million, and is the workshop of the earth. It is a proud city, and its pressmen have traced its origin back into the dim vista of the past, far before Alfred the Great’s time, somewhere in the days of those monarchs who came from Troy, and whose deeds Holinshed so minutely chronicles.
+
+But this is all trash and nonsense, and is a cunning device of the able editors aforesaid, who confound﻿—for their own purposes﻿—the city proper with the tiny hamlet of Wolf’s Glow. This little village or cluster of houses, which now forms a part, and the dirtiest part, of the city, can indeed be traced through Hundred Rolls, Domesday Book, and Saxon Charters, almost down to the time of the Romans. But Stirmingham, the prosperous and proud Stirmingham, which thinks that the world could not exist without its watches and guns, its plated goods, its monster factories and mills, which sends cargoes to Timbuktu, and supplies Java and Malabar with idols﻿—this vast place, whose nickname is a byword for cheating, for fair outward show and no real solidity, owes its existence to a water-rat. This is a fact. And it happened in this way.
+
+Once upon a time there was a wide expanse of utterly useless land, flat as this sheet of paper, without a trace of subsoil or any kind of earth in which so much as a blade of grass could grow. It was utterly dry and sterile﻿—not a tree nor a shrub to shelter a cow or a horse, and all men avoided it as a waste and desolate place. It was the very abomination of desolation, and no one would have been surprised to have seen satyrs and other strange creatures diverting themselves thereon. Around one edge of this plain there flowed a brook, so small that one could hardly call it by that name. A dainty lady from Belgravia could have easily stepped across it without soiling the sole of her boot.
+
+===Chinese===
+鲜有人知的是，斯脱明翰（Stirmingham）这座巍然巨邑的肇建与存续，竟源于一只水鼠。斯脱明翰坐拥五十万人口，号称“世界工场”。这座城市向来不可一世，城里的报人更将其起源一路溯回渺远昏暗的悠悠往昔，远至阿尔弗雷德大帝（Alfred the Great）之前，直抵那些远自特洛伊（Troy）渡海而来的君王在位的岁月——关于那些君王的赫赫事迹，霍林谢德（Holinshed）的《编年史》中曾有详尽无遗的记载。
+
+但这全然是一派胡言与鬼话，不过是前述那些精明的主编们耍弄的狡黠伎俩；他们为了自身不可告人的盘算，故意将城市本体与“狼辉地”（Wolf’s Glow）这个弹丸村落混为一谈。这一小片如今沦为该市一部分、且是最肮脏地带的村落屋舍，其渊源确可循着《百户册》（Hundred Rolls）、《末日审判书》（Domesday Book）与《撒克逊特许状》（Saxon Charters），一路追溯至几乎近乎罗马统治的时代。但斯脱明翰——那座繁华煊赫、不可一世的斯脱明翰，自以为若少了它的钟表与枪械、镀银器皿、庞然耸立的工厂与作坊，世界便无法运转；它将一船船货物远销廷巴克图（Timbuktu），为爪哇（Java）和马拉巴尔（Malabar）供应各色神像偶像——这处绰号成了招摇撞骗、金玉其外而全无实物之代名词的庞然之地，其发端确实全拜一只水鼠所赐。此乃无可辩驳的史实。而事情的原委是这样的。
+
+从前，这里曾是一大片毫无用处的荒地，如这张纸面般平坦，既无半点底土，也没有任何能长出哪怕一根草的土壤。这里干旱贫瘠到了极点——没有一棵树，也没有一丛能为牛马遮阳避风的灌木，人人皆视其为荒芜不毛之地而避之唯恐不及。此地堪称彻头彻尾的“荒凉之可憎”，即便有人看见萨堤尔（satyrs）或其他怪异精怪在上面嬉戏欢闹，也绝不会感到惊奇。沿着这片平原的一侧边缘，流淌着一条细微得让人几乎不配唤作小溪的涓流。来自贝尔格拉维亚（Belgravia）的娇贵淑女，甚至无需弄脏靴底，便能毫不费力地一步跨过。
+
+===Original===
+At one spot beside this brook there grew a willow tree. This tree was a picture in itself, and would have made the fortune of any artist who would have condescended to make a loving study of it. The trunk had been of very large size, but now resembled a canoe standing upon end, for nearly one half had decayed, and the crumbling wood had disappeared, leaving a hollow stem. The stem was itself dead and decaying, except one thin streak of green, up which the golden sap of life still ran, and invigorated the ancient head of the tree to send forth yellow buds and pointed leaves. Up one side of the hollow trunk an ivy creeper had climbed to the top, and was fast hanging festoons from bough to bough.
+
+In the vast mass of decaying wood at the top or head of the tree a briar had taken root﻿—its seed no doubt dropped by some thrush﻿—and its prickly shoots hung over and drooped to the ground in luxuriance of growth. The hardy fern had also found a lodging here, and its dull green leaves, which they say grow most by moonlight, formed a species of crown to the dying tree.
+
+This willow was the paradise of such birds as live upon insects, for they abounded in the decaying wood; and at the top a wild pigeon had built its nest. As years went by, the willow bent more and more over the brook. The water washing the soil out from between its roots formed a hollow space, where a slight eddy scooped out a deeper hole, in which the vermillion-throated stickleback or minnow disported and watched the mouth of its nest. This eddy also weakened the tree by undermining it at its foundation. The ivy grew thicker till it formed a perfect bush upon the top, and this in the winter afforded a hold for the wind to shake the tree by. The wind would have passed harmlessly through the slender branches, but the ivy, even in winter, the season of storms, left something against which it could rage with effect. Finally came the water-rat.
+
+===Chinese===
+在这条小溪旁的某处，生长着一棵柳树。这棵树本身便如一幅绝妙的图画，倘若有哪位画家肯纡尊降贵、饱含深情地为它细细作一幅习作，定能借此名利双收。树干从前甚是粗壮，如今却像一艘竖立起来的独木舟，因为将近一半的树身已经腐朽，碎裂的朽木早已化去，只留下一副空心树干。树干本身早已枯槁败坏，唯独残留着一缕纤细的绿纹，金黄的生命汁液仍循着它向上流淌，滋养着老树苍迈的树冠，抽吐出嫩黄的芽苞与尖细的柳叶。一株常春藤顺着空心树干的一侧攀援直上树梢，转眼已在枝柯之间垂挂起一道道翠绿的花环彩绦。
+
+在树梢或树冠那一大堆朽木之中，一丛野蔷薇生下了根——它的种子无疑是某只鸫鸟落下的——带刺的枝条蓬勃繁茂，垂挂下来，直拖到地面。坚韧的野蕨也在这里觅得了一处安身之所，相传在月光下生长最盛的暗绿色蕨叶，宛如一顶王冠，覆在这棵垂死的古木之上。
+
+这棵柳树是以昆虫为食之鸟雀的天堂，因朽木中滋生着无数虫豸；而在树顶，一只野鸽筑起了巢穴。岁月流转，柳树越来越向小溪倾斜。溪水冲刷淘尽了根须间的泥土，冲出一个凹陷的空隙，一圈微弱的回流又淘挖出一个更深的水洼，红喉刺鱼或鲦鱼在其中嬉戏游弋，守望着自己的巢口。这股回流掏空了树底根基，令古树愈发衰弱。常春藤越长越密，在树顶汇成了一大蓬茂密的绿丛；到了冬日，这丛藤蔓恰好成了狂风撼动大树的着力点。原本朔风只会穿过纤细光秃的枝柯，造不成什么损伤，但常春藤纵在风暴肆虐的严冬依旧枝叶繁密，恰好让狂风有了肆虐发威的着力处。最终，水鼠登场了。
+
+===Original===
+If Stirmingham objects to owe its origin to a water-rat, it may at least congratulate itself upon the fact that it was a good old English rat﻿—none of your modern parvenu, grey Hanoverian rascals. It was, in fact, before the Norwegian rat, which had been imported in the holds of vessels, had obtained undisputed sway over the country. It had, however, already driven the darker aboriginal inhabitants away from the cultivated places to take refuge in the woods and streams. It is odd that in the animal kingdom also, even in the rat economy, the darker hued race should give way to the lighter. However, as in Stirmingham the smoke is so great that the ladies when they walk abroad carry parasols up to keep the blacks from falling on and disfiguring their complexion, there can after all be no disgrace in the water-rat ancestry.
+
+This dark coloured water-rat, finding his position less and less secure at the adjacent barn on account of the attacks of the grey invaders, one fine day migrated, with Mrs. Rat and all the Master and Missy rats, down to the stream. Peeping and sniffing about for a pleasant retreat, he chose the neighbourhood of the willow tree. I cannot stay here to discuss whether or no he was led to the tree by some mystic beckoning hand﻿—some supernatural presentiment; but to the tree he went, and Stirmingham was founded. Two or three burrows﻿—small round holes﻿—sufficed to house Mr. Rat and his family, but these ran right under the willow, and of course still further weakened it.
+
+In course of time the family flourished exceedingly, and Mr. Rat became a great-great-great-grandpapa to ever so many minor Frisky Tails. These Frisky Tails finding the ancient quarter too much straightened for comfort, began to scratch further tunnels, and succeeded pretty well in opening additional honeycombs, till presently progress was stayed by a root of the tree. Now they had gnawed through and scratched away half a dozen other roots, and never paused to sniff more particularly at this than the others. But it so happened that this root was the one which supplied the green streak up the trunk of the tree with the golden sap of life drawn by mysterious chemical processes from the earth. Frisky Tails gnawed this root asunder, and cut off the supply of sap. The green streak up the trunk withered and died, and the last stay of the willow was gone. It only remained for the first savage southwester of winter to finish the mischief.
+
+===Chinese===
+倘若斯脱明翰不甘心将自己的发端归咎于一只水鼠，它至少大可自我宽慰：那可是地地道道的古老英格兰耗子——绝非如今那些暴发户般的汉诺威（Hanoverian）灰鼠无赖。事实上，那是在外来货船船舱里随船载入的挪威鼠（Norwegian rat）尚未在全国取得无可争议之统治地位的时代。然而，这些灰鼠当时已经将毛色较暗的本土土著鼠类逐出了耕作熟地，迫使它们逃入树林和溪流间避难。说来古怪，在动物王国之中，甚至在耗子社会的生息繁衍里，毛色较深的一族竟也须让位给较浅的一族。不过，鉴于斯脱明翰城内烟尘遮天蔽日，夫人们出门时都得撑着阳伞，以免煤灰黑斑落下来毁了容颜面色，认一只水鼠作始祖，终究也算不得什么丢人现眼的事。
+
+这只毛色暗黑的水鼠，由于灰鼠入侵者的频频侵扰，发觉自己在邻近谷仓的处境日渐堪忧，于是在一个风和日丽的日子，带着耗子太太以及所有的小少爷、小千金耗子们，举家迁徙到了溪边。它探头探脑、四处嗅探，想寻一处称心合意的避风港，最终选定了那棵柳树近旁。我在此无暇细论它是否受到了某只神秘之手的冥冥指引，抑或领悟了某种超自然的预兆；但它确实奔着那棵树去了，而斯脱明翰便就此奠定了基石。两三个地洞——小巧的圆形窟窿——便足以容纳耗子先生一家老小；但这些洞穴径直穿凿在柳树根部下方，自然而然地让老树的根基愈加动摇脆弱。
+
+岁月推移，耗子一家人丁兴旺、极度繁衍，耗子先生也成了无数条小“欢尾鼠”（Frisky Tails）的高高高祖父。这些欢尾鼠发觉祖传的老窝过于逼仄狭窄、住着憋屈，便开始向更深处刨挖地道，颇为顺当地开辟出一片片如蜂窝般的连环新穴，直到前路被大树的一道根须挡住。在此之前，它们早已咬断并刨开了半打其他的根须，对眼前这根也并未格外凑近嗅一嗅、另眼相看。可偏偏正是这截树根，通过玄妙的化学机理自大地吸取生命的金色汁液，供给着树干上那缕仅存的绿纹。欢尾鼠一口气将这根树根啃噬咬断，彻底断绝了汁液的供给。树干上的那缕绿纹随之枯萎凋亡，柳树最后的生机与依凭荡然无存。眼下万事俱备，只消入冬后第一场凶猛暴烈的西南大风，便能让大祸彻底落定。
+
+===Original===
+The southwester came, and over went the trunk, crash across the brook. At first this was very awkward for the rats, as thereby most of their subterranean dwellings became torn up and exposed. But very soon a geological change occurred.
+
+The tree had fallen obliquely across the stream, and its ponderous head, or top, choked up the bed, or very nearly. The sand and small sticks, leaves, and so on, brought down by the current, filled up the crevices left by the tree, and a perfect dam was formed.
+
+Now, as stated before, the ground thereabout was nearly level, and so worthless in character that no man ever troubled his head about it. No one came to see the dam or remove it. The result was the brook overflowed, and then finding this level plateau, instead of eating out a new channel, it spread abroad, and formed first a good-sized puddle, then a pond, then something like a flood, and, as time went by, a marsh. This marsh extended over a space of ground fully a mile long, and altogether covered some nine hundred acres.
+
+The rats, sagacious creatures, instead of deserting their colony, showed that they possessed that species of wisdom which the Greek sage said was superior to all other knowledge﻿—namely, the knowledge how to turn an evil to a good. Exploring this shallow lake which their carelessness had caused, they found several places still unsubmerged﻿—islands, in fact. To one of these they swam, dug out new catacombs, and being now quite safe from interruption, and protected upon all sides, the Malthusian laws of population had full play, and soon proved its force, for the whole place swarmed with them. The axiom, however, that at the very point when empires are apparently most prosperous, their destruction is near at hand, to some extent applied even to the dominion of the water-rat. They were no longer to be the sole undisturbed possessors.
+
+===Chinese===
+西南风咆哮而至，树干轰然倾倒，哗啦一声横截在小溪之上。起初，这让水鼠们狼狈不堪，因为它们大部分地下巢穴因此被生生掀翻撕裂，暴露无遗。但很快，一场地貌巨变悄然降临。
+
+倒下的树木斜横跨过溪流，其沉重庞大的树梢冠顶将河床彻底堵死，或者说几乎完全壅塞。水流挟带而下的泥沙、细枝、枯叶等杂物，填塞了树身留下的道道缝隙，一道天然完备的拦水坝就此筑成。
+
+前文已述，那一带的地势平坦齐整，且性质极为低劣不毛，根本无人愿意费心思去理睬。没人前来查看这道拦水坝，更没人去动手清除它。结果溪水泛滥漫溢，在这平缓的原野上，水流并未冲刷出新的河道，而是向四野漫溢开去，先是形成了一处颇具规模的水洼，继而化为池塘，接着宛若洪泛，随着岁月流逝，演变成了一片沼泽。这片沼泽绵延足有一英里之长，总计吞没了约九百英亩的土地。
+
+水鼠这种精明聪慧的生灵，不仅没有弃聚落而逃，反而展现出古希腊贤哲所言超越一切知识的绝高智慧——即化祸为福的本领。它们四下勘探起自己粗心大意所造成的这片浅水湖泊，发觉尚有数处未被水淹没的高地——实则就是一座座小岛。它们游向其中一座小岛，挖掘出崭新的地下迷宫；如今它们四面受水环护，彻底免受外界惊扰，马尔萨斯人口论（Malthusian laws of population）得以毫无保留地施展其效力，并迅速显现出其巨大威力——不多时，整片天地便全被密密麻麻的水鼠所占据。然而，正如那句古老格言所云：凡帝国表面上最为鼎盛之时，其衰亡覆灭便已迫在眉睫；这一定律在某种程度上甚至也应验在了水鼠的王国之上。它们注定无法再做此地独一无二、高枕无忧的主人了。
+
+===Original===
+Arguing *a priori*, one would have concluded that if this waste land was worthless before, now it was a marsh, and miasmatic vapours arose from it, it would be still more avoided. But the facts were exactly opposite. So soon as ever the water had spread over the level plain, and had well soaked into the sterile soil, there began to spring up tough aquatic grasses, commonly called bull-polls, from a supposed resemblance between their tangled appearance and the rough hair that hangs over the poll of a bull.
+
+These grasses are gregarious﻿—that is to say, they prefer to grow in huge bunches. Each bunch increasing year after year, forms in time a small hillock or tuft, and, the roots spreading and spreading, these hillocks of grass almost covered the lake, leaving only narrow channels of water between. Upon these innumerable frogs and toads crawled up out of the water, and they were the chosen resorts of newts.
+
+In summer time the blue dragonfly wheeled in mazes over them, or, while settled on the stiff blades of grass, looked like a species of blossom. The current of the brook brought down seeds, and soon the tall reed began to rear its slender stem, and rustle its feathery head in the breeze. The sedges came also, and fringed the marsh with a border of green.
+
+Meantime, the root which the rats had gnawed asunder beneath the ancient willow tree, felt the power of spring, and made one more effort. Freed from the incubus of the dead trunk, it threw out a shoot of its own. From this shoot there proceeded other shoots; and, in short, after a while the islands in the marsh became covered with willow trees and osier-beds. The reeds grew apace, and by the time the islands were clothed with willow, the rest of the marsh was occupied by them, saving only the fringe of sedge, and the almost immortal bull-polls, which were as tough as leather, and which nothing could kill.
+
+Now, also, animal life began to people the once-deserted waste. With the sedges came the sedge-warblers; with the willows came the brook-sparrows; and above all, came the wildfowl. The heron stalked to and fro between the bull-polls; the ducks swam in and out; the moorhens took up their residence; and in winter the widgeons and snipes visited the place in myriads.
+
+===Chinese===
+依*先验*（*a priori*）之理推断，人们本会断定：若这片荒地先前尚属毫无价值之所，那么如今化为沼泽、瘴气蒸腾弥漫，理当更加为人所避忌。然而事实却截然相反。水流一旦漫过平旷的原野，将贫瘠的泥土彻底浸透，地里便开始萌生出一种坚韧的水生野草，俗称“牛头草”（bull-polls），因其纠结蓬乱的外观酷似公牛头顶披散的粗硬毛发而得名。
+
+这种水草喜群生——也就是说，它们惯于成大簇大丛地生长。每一丛水草年复一年地扩张滋长，日久便隆起成一座小小的草丘或草墩，加之根须不断向外蔓延延展，这一座座草墩几乎布满了整片水面，仅在中间留下一道道狭窄的水道。无数蛙类与蟾蜍从水中爬将上来盘踞其上，这里也成了蝾螈绝佳的聚集乐土。
+
+到了夏季，蓝色的蜻蜓在草丛上方宛若迷宫般盘旋穿梭，停歇在挺拔坚硬的草叶上时，恍如一朵朵盛开的花葩。溪流冲刷带来各种草籽，不久，高耸的芦苇便昂起修长的茎秆，在微风中沙沙摇曳着羽毛般的花穗。苔草也接踵而至，为这片沼泽镶上了一圈碧绿的花边。
+
+与此同时，古老柳树下方那截被水鼠咬断的残根，感应到了春回大地的生机，做出了最后一次奋力拼搏。摆脱了枯死树干的沉重重压，它萌发出了自己的新芽。由这一根幼芽又衍生出无数分枝；总而言之，未消多时，沼泽中的一座座岛屿便全被柳树与杞柳丛所覆蔽。芦苇飞速生长，待到诸岛尽被柳林掩映之时，沼泽的其余水域也已全被芦苇占领，唯独留下了外缘的一圈苔草，以及那坚韧如皮革、任凭何物都无法磨灭、近乎不死不灭的牛头草。
+
+此刻，飞禽走兽也开始在这片一度荒僻的废土上繁衍栖居。伴随着苔草的滋生，水蒲苇莺翩跹而至；伴随着柳树的繁茂，溪雀如影随形；最引人注目的，则是各类水禽野鸟的大举迁临。苍鹭在牛头草墩间来回踱步；野鸭在水面进出游弋；黑水鸡在此安家落户；到了严冬，赤颈鸭与沙锥鸟更是不计其数、成群结队地光临此地。
+
+===Original===
+It was now time for man. And man came. He came first in the person of here and there a cotter, who cut himself a huge bundle of reeds for fuel, to mend his thatch, or litter his pig; then in the person of the poacher﻿—if it could be called poaching to hunt where no one preserved﻿—who, with long-barrelled gun, brass-fitted and flint-locked, brought down half a dozen ducks at once, and then waded in after them.
+
+One day a travelling gypsy tribe came by, and encamped for the night close to the marsh. In this tribe there was a man who, in his way, possessed the genius of Alexander the Great. Alexander chancing to pass a landlocked harbour utterly neglected, saw at a glance its capabilities, and built a city which is renowned to this day.
+
+This gypsy fellow, who was only a gypsy by marriage, saw this unoccupied marsh, with its wildfowl, its fish, and, above all, its willows, and at once fixed upon it as a promising spot.
+
+===Chinese===
+此时此刻，该轮到人类登场了。于是人类如期而至。最先现身的是散居各处的贫农茅舍汉，他们割上一大捆芦苇带回去充当柴薪、修补茅屋屋顶，或铺在猪圈里当垫草；继而现身的是偷猎者——倘若在无人管辖圈护的无主荒野打猎也能算作偷猎的话——他们端着镶铜的长筒燧发枪，一枪便能轰落半打野鸭，然后蹚水过去将其拾起。
+
+有一天，一支四处流浪的吉普赛部落途经此地，在沼泽近旁露营过夜。在这群流浪汉中，有一位男子以其独特的方式，展现出了堪比历史伟人亚历山大大帝（Alexander the Great）的卓越天赋。当年亚历山大偶然路过一处完全被废弃的内陆天然良港，一眼便洞悉了它的无穷潜力，遂在此建起一座名垂青史、至今依然闻名遐迩的名城。
+
+这个吉普赛汉子其实只是靠入赘通婚才成了吉普赛人，他瞧见这片无主的沼泽，水禽群集，游鱼嬉戏，最要紧的是有满泽的柳树，便立刻认定这是一处大有前途的风水宝地。
+
+===Original===
+He was a basket-maker by trade.
+
+He waded in to one of the islets, carrying his infant in his arms, and followed by his wife, who carried his tools. He set up his tent-pole, and in time superseded it with a cottage of sod, roofed with reeds. All day he made baskets of willow and flags, in the evening he shot ducks and widgeon. The baskets he sold in the towns, the ducks he ate. One or two others followed his example.
+
+The gypsy tribe made it a rule to come that way twice a year to purchase the baskets and retail them all over the country. The original settlers had sons, and the sons took possession of other islets, built sod cottages, of wattle-and-daub, and married wives, till there were ten or twelve settlements upon the islands; and these ten or twelve, all in a rude sort of way, gave the chieftainship to the original basket-maker, whose name happened to be Baskette.
+
+These people, in the heart of a midland county, lived almost exactly the life that was led at the same period by the dwellers in the fen countries to the eastward. It was a rude existence, but it was free and independent, and not without a charm to those who had been born and bred in it. Even this unenviable life was, however, to be disturbed. Two mighty giants were preparing, like the ogres in the fairy tales, to eat up the defenceless population. The lid of a certain teakettle had puffed up and down, and Steam had been born. The other ogre was called Legal Rights, and began to bite first.
+
+===Chinese===
+他以编筐为业。
+
+他怀抱着自己的婴儿，在扛着工具的妻子尾随下，涉水登上了其中一座小岛。他竖起帐篷支柱，日后又改建为一间覆以芦苇屋顶的草皮小屋。白天他用柳条与菖蒲叶编织各色柳筐篮子，傍晚便放枪打野鸭和赤颈鸭。编成的筐子运到城里变卖，打落的野鸭留给自己享用。有一两个人也纷纷效仿他的做法。
+
+那支吉普赛部落自此定下规矩，每年两次路经此地收购这些柳筐，再转手分销到全国各地。最初的拓荒者生了儿子，儿子们又占据了其他小岛，建起柴编抹灰的草皮屋，娶妻生子，直至岛上出现了十到十二处定居聚落；而这十来处聚落的人家，全以朴野粗率的方式，推举最初那位编筐匠人为首领——而那匠人的姓氏，恰好就叫巴斯克特（Baskette）。
+
+这群生活在英格兰中部郡腹地的人们，其度日的方式与彼时东部沼泽地带的居民几乎如出一辙。那是一种粗砺原始的生涯，却自由自在、自立自主，对于那些生于斯长于斯的人而言，倒也不乏独有的魅力。然而，纵是这般算不上令人艳羡的生活，也注定要被打破。两位强大的巨人正磨刀霍霍，如童话中的食人魔怪一般，准备将这群毫无自卫能力的苍生吞噬殆尽。某只茶壶的盖子曾上下扑哧扑哧地掀动，蒸汽（Steam）便应运而生。而另一头魔怪的名号则唤作“法定权利”（Legal Rights），且已迫不及待地率先张嘴撕咬起来。
+
+## II / 第二章
+
+===Original===
+So long as this waste land was tenanted only by the “owl and the bittern,” Legal Rights slumbered. The moment man put his foot upon it the ogre woke up, for it is not permitted to that miserable two-legged creature to rest in peace anywhere in this realm.
+
+The village of Wolf’s Glow was distant about a mile and a quarter from the old willow tree whose fall had dammed up the brook and caused the marsh. The brook, in fact, ran past the village, and supplied more than one farmhouse with water. These farms were of the poorest class﻿—mere stretches of pastureland, and such pasture which a well-fed donkey would despise!
+
+The poorest farm, in appearance at all events, was Wick﻿—a large but tumbledown place, roofed with grey slates, which stood apart from the village. It was the largest house in the place, and yet seemed the most poverty-stricken. The grey slates were falling off. The rooftree had cracked and bent, the lattice windows were broken, and the holes stuffed up with bundles of hay and straw. The garden was choked with weeds, and the very apple trees in the orchard were withering away.
+
+Old Sibbold, the owner and occupier, was detested by the entire village, and by no one more than his two sons. He was a miser, and yet nothing seemed to prosper with him; and pare and save as much as he would he could make no accumulation. His sons were the only labourers he employed, though his farm was the largest thereabouts, and he paid them only in lodging and food, and not much of the latter.
+
+===Chinese===
+只要这片荒野上栖居的还只有“猫头鹰与麻鳽”，法定权利（Legal Rights）这位魔怪便仍在沉睡。可一旦人类涉足其上，这个食人魔便霍然惊醒——因为在这片王土之中的任何角落，那种可怜的两足生灵都是不得安享宁日的。
+
+狼辉地（Wolf’s Glow）村落距离那棵倒伏截断溪水、酿成沼泽的老柳树约有一又四分之一英里。实际上，溪水正是流经村畔，为不止一家农庄供水。这些农庄皆属赤贫之列——不过是几片牧场，而且还是连饱食的毛驴都会嗤之以鼻的劣等草场！
+
+至少从表象来看，最穷困的农庄当属威克（Wick）——这是一处规模颇大却破败不堪的宅院，覆着灰石板屋顶，孤零零地矗立在村外。它是当地最大的宅子，然而看上去却最显赤贫。灰石板一片片剥落。屋脊横梁开裂弯曲，格子窗碎裂残破，破洞里塞满了干草与稻草把子。园子里荒草丛生，就连果园里的苹果树也在日渐枯萎。
+
+庄主兼住户老西博尔德（Old Sibbold）遭到了全村人的深恶痛绝，其中最痛恨他的莫过于他的两个儿子。他是个守财奴，可偏偏诸事不顺，毫无起色；任凭他怎样锱铢必较、克扣搜刮，也聚敛不起半分积蓄。他的农庄虽是方圆一带规模最大的，但他雇佣的劳力却只有自己的两个儿子，给他们的报酬不过是食宿，而且口粮还少得可怜。
+
+===Original===
+The eldest, Arthur, chafed bitterly under this treatment, for he appears, from the scanty records that remain of him, to have been a lad of spirit and energy.
+
+The second son, James, was of a grosser nature, and his mind was chiefly occupied with eating and drinking. He had an implicit faith in the wealth of his father, and submitted patiently to all these hardships and rough treatment in the hope of ingratiating himself with the old man, and perhaps supplanting Arthur in his will﻿—that is, so far as his money was concerned, for the land, as the villagers said, “went by heirship”﻿—i.e. was entailed﻿—but who would care for such land?
+
+Arthur saw the game and did nothing to prevent it; on the contrary, he took a certain pleasure in irritating the savage and morose old man, whom he thoroughly despised. Perhaps what happened in the future was a punishment for this unfilial conduct, however much it was provoked.
+
+The mother, it must be understood, had long been dead, and there was no mediator between the stern old man and his fiery-tempered son. Old Sibbold was descended of a good family﻿—one that had once held a position, not only in the county but in the country﻿—and he dwelt much on the past, recalling the time when a Sibbold had held a bishop a prisoner for King John.
+
+===Chinese===
+长子阿瑟（Arthur）在这种待遇下愤懑难平；从流传下来的关于他的只言片语记录来看，他当年显然是一个心高气傲、精力充沛的年轻人。
+
+次子詹姆斯（James）则生性粗鄙庸俗，满脑子想的尽是吃喝二字。他对父亲腰缠万贯深信不疑，百般顺从忍受这一切艰辛与粗暴对待，只为讨得老人的欢心，指望有朝一日能在遗嘱中取代阿瑟——当然，这仅限于钱财方面，因为正如村民们所言，田产土地“全凭宗祧世袭”——亦即属于限嗣继承之产——可是，又有谁会稀罕这等烂地呢？
+
+阿瑟将这套把戏看在眼里，却丝毫没有出手阻拦；恰恰相反，他发自内心地鄙夷那个暴戾阴沉的老头，甚至以激怒他为乐。或许日后降临的种种厄运，正是对这种不孝行径的惩罚，尽管这份不孝实乃事出有因。
+
+读者应当明白，母亲早已撒手人寰，在那严苛的老人和他那火爆脾气的儿子之间，再也没有人能够从中斡旋调解。老西博尔德本是名门望族之后——其家族不仅在郡中，甚至在整个王国都曾显赫一时——他成日沉湎于昔日荣光，总念叨着当年某位西博尔德曾替约翰王（King John）将一位主教软禁为囚的赫赫往事。
+
+===Original===
+He pored over the deeds in his old oak chest﻿—a press, which stood on four carved legs, and was closed with a ponderous padlock. That chest, if it could be found now, would be worth its weight, not in gold merely, but in diamonds. At that time these deeds and parchments were of little value; they related mostly to bygone days, and Arthur ridiculed his father’s patient study of their crabbed handwriting.
+
+What was the use of dwelling on the past?﻿—up and speculate on the present!
+
+Irritated beyond measure, old Sibbold would reply that half the county belonged to him, and he could prove it. All that they could see from that window was his.
+
+“Why,” said Arthur, “all we can see is the Lea, which is as barren as the crown of my hat, except in weeds and bulrushes!”
+
+“Barren or not, they’re mine,” said Sibbold, closing his chest; “and I will make those squatters pay!”
+
+For the Lea was that piece of waste ground which the brook had overflowed, and in a sense rendered fertile.
+
+===Chinese===
+他整日埋头翻阅那只老橡木箱里的契据——那是一座立在四条雕花腿上、锁着一把沉甸甸大挂锁的柜橱。那只箱柜若是留存到今日，其价值恐怕抵得上同等重量的钻石，何止是黄金！但在当时，这些契据与羊皮纸文书却毫无价值；它们记录的大抵是昔日旧事，阿瑟对父亲耐着性子钻研那些晦涩难辨的潦草字迹嗤之以鼻。
+
+沉溺于过去又有何用？——振作起来，着眼当下谋划投机才是正道！
+
+老西博尔德被激怒得不可开交，总会反唇相讥，声称大半个郡的地皮都属于他，而且他拿得出凭证。从那扇窗户望出去的所有土地，统统都是他的。
+
+“得了罢，”阿瑟说，“咱们能看见的无非就是莉亚荒滩（the Lea），除了野草和蒲苇，那里简直跟我这顶帽子的顶儿一样寸草不生！”
+
+“寸草不生也好，长草也罢，那都是老子的！”西博尔德阖上箱子吼道，“我非叫那帮占地棚户交钱不可！”
+
+原来，这所谓的“莉亚荒滩”，正是小溪溢水漫过、并在某种意义上变得肥沃的那片荒原沼泽。
+
+===Original===
+From that hour began a persecution of the basket-makers who had settled on the little islets in the marsh. Sibbold had an undoubted parchment right﻿—whether he had a moral and true right to a place he had never touched with spade or plough is a different matter. He claimed a rent. The cotters refused to pay. Their chieftain, old Will Baskette, wanted to compromise matters, and offered a small quit-rent.
+
+Now everyone knows that quit-rent and rent are very different things in a legal point of view. A man who pays rent can be served with notice to quit. A man who pays quit-rent has a claim upon the soil, and cannot be ejected. Sibbold refused the quit-rent, and had the squatters served with a notice. They went on cutting reeds, weaving baskets, and shooting wildfowl, just the same; till one day old Sibbold, accompanied with a posse of constables (there were no police in those days), walked into the marsh with his jackboots on; and, while one of the cotters was absent selling his baskets, began to tear the little hut down, despite the curses of the women and the wailing of the children. But the hut, as it happened, was stronger in reality than appearance, and resisted the attack, till one of the constables suggested fire.
+
+A burning brand from the cottage hearth was applied by old Sibbold himself to the reed thatch, and in a moment up shot a fierce blaze which left nothing but ashes, and sod walls two feet high. One can imagine the temper a man of gypsy blood would be in when, on returning home, he found his children crying and the women silent, sitting among the ruins. From that hour a spirit of revenge took possession of the dwellers in this Dismal Swamp of hostility to the village.
+
+===Chinese===
+自那一刻起，定居在沼泽诸小岛上的编筐匠人们便开始遭受迫害。西博尔德确实握有毋庸置疑的羊皮纸文契权利——至于一块他从未用铁锹或铁犁触碰过的土地，他是否拥有道义上真正的权利，则另当别论。他索要地租。茅舍棚户们拒绝缴纳。他们的首领老威尔·巴斯克特（Will Baskette）试图折中妥协，提出愿意象征性支付一小笔代役租（quit-rent）。
+
+众所周知，从法律角度而言，代役租与普通地租是截然不同的两回事。缴纳普通地租的人，随时可能收到限期搬离的驱逐通知；而缴纳代役租的人则对土地拥有主张权，不可被强行驱逐。西博尔德断然拒绝了代役租，并命人向那些占地棚户送达了搬离通知。棚户们却依旧我行我素，照常割苇、编筐、打野禽；直到有一天，老西博尔德在一队地方差役（彼时乡间尚无现代警察制度）的簇拥下，蹬着一双粗皮大筒靴大摇大摆迈进沼泽；趁着一名棚户外出卖筐未归之际，他不顾妇女们的咒骂与孩子们的啼哭，动手开始拆毁那座简陋的小屋。然而，那屋子实际结构倒比外表结实得多，硬是抗住了破坏，直到一名差役提议用火烧。
+
+老西博尔德亲手从茅屋的壁炉里抽出一截燃烧的柴炭，怼上了芦苇屋顶，霎时间烈焰腾空，眨眼便只剩下一片灰烬，以及两英尺高的残缺草皮墙脚。任谁都能想象，一个流淌着吉普赛人血液的汉子归家时，目睹自己的孩子啼哭不止、女人们默默呆坐在废墟残垣之中，会迸发出怎样的滔天怒火。从那一刻起，复仇的怨念便主宰了“凄凉泽地”（Dismal Swamp）的居民，对整个村庄燃起了深仇大恨。
+
+===Original===
+Hitherto these half savage people had paid of their own free will a kind of tribute to the regular house-folk of Wolf’s Glow. The farmers’ wives received useful presents of baskets and clothes-pegs, and every now and then half a dozen wild ducks were found on the threshold in the morning. The clergyman was treated in a similar manner; and being known to have a penchant for snipes and woodcocks, his table was well supplied in the season. Sometimes there were other things left in a mysterious way at the door﻿—such as a bladder full of the finest brandy or Hollands gin, or a packet of tobacco or snuff.
+
+This was generally after the visit of the gypsy tribe, who were smugglers to a considerable extent. No farmer ever missed a lamb or a horse: such property was far safer since the settlement of the Dismal Swamp.
+
+But now the village had attacked the Swamp, the Swamp retaliated on the village, and a regular war commenced. The farmers’ sheep began to disappear﻿—none so often as old Sibbold’s. Once a valuable horse of his was lost. This drove him to the verge of frenzy. He went down to the Swamp, and presently returned swearing and vowing vengeance﻿—he had been shot at. This aroused the clergyman into action. He went to the Swamp, and was received with respect. He talked of conciliation, and reproved them, especially speaking of the sin of murder. They listened, but utterly scouted the idea.
+
+===Chinese===
+在此之前，这帮半野蛮的人群一直自愿向狼辉地的正规住户纳贡示好。农夫的妻子们总能收到实用的竹篮柳筐和木衣夹作为礼物，时不时在清晨的门槛上还能发现半打野鸭。牧师也受到同样的礼遇；由于大家都知道他偏爱沙锥鸟与丘鹬，一到季节，他的餐桌上总少不了这类野味。有时门前还会神不知鬼不觉地留下些别样物件——比如装在兽膀皮袋里最上等的白兰地或荷兰杜松子酒（Hollands gin），抑或是一包烟丝或鼻烟。
+
+这通常发生在吉普赛流浪部落路过之后，因为那帮吉普赛人在很大程度上兼做走私营生。以往从未有哪位农夫丢过羊羔或马匹；事实上，自从凄凉泽地有了这处聚落，乡民的牲畜财产反而安全得多。
+
+可如今村子既然对泽地动了手，泽地便对村子展开报复，一场真正的战争爆发了。农夫们的羊只开始频频失窃——其中丢得最频繁的莫过于老西博尔德。有一次，他一匹价值不菲的骏马也不翼而飞。这彻底将他逼向了狂怒的边缘。他冲进泽地，不多时便骂骂咧咧、赌咒发誓要复仇而归——他说自己遭人放了冷枪。这促使牧师不得不出面干预。牧师亲赴泽地，受到了礼貌的接待。他好言相劝，规劝他们和解，尤其痛陈杀生谋命的罪孽。他们虽然洗耳恭听，却对这一指责断然嗤之以鼻。
+
+===Original===
+“We steal,” they said, openly. “It is our revenge; but we do not murder. Sibbold was not fired at. One of our young men was seeking ducks﻿—he did not know that Sibbold at the same moment was creeping noiselessly through the reeds to fire our huts. He shot at the ducks, and some of the pellets glanced off Sibbold’s jackboots. That’s the truth.”
+
+And it was the truth. But Sibbold vowed vengeance, and was heard to say that he would have their blood. He refused to see the clergyman who came to mediate and explain. He accused him of complicity, and reviled him.
+
+James, as usual, agreed with and seconded him. Arthur sided with the squatters, and said so openly. Sibbold cursed him. Arthur said pointedly that when he inherited the land the squatters should be unmolested. Sibbold struck him with an ash stick.
+
+Arthur left the house and went to the Swamp. He called on old Will Baskette, and expressed his hatred of his father’s tyranny. He asked to be taught to make baskets, and to be initiated into the gypsy mysteries. He was a quick lad, and they took an interest in teaching him. He soon knew how to make two or three kinds of baskets, learnt the gypsy language, and imbibed their singular traditions.
+
+===Chinese===
+“我们偷东西，”他们坦然承认，“那是我们的报复；但我们绝不杀人。压根儿没人朝西博尔德开枪。当时我们有个年轻人正在打鸭子——他哪晓得西博尔德正悄悄猫着腰穿过芦苇丛，企图纵火烧毁我们的屋子。他是朝鸭子开的枪，有几颗铁砂散弹擦过了西博尔德的大筒靴。事情的真相就是这样。”
+
+而这确是实情。但西博尔德依然咬定要报复，有人听见他叫嚣非要让他们血债血偿不可。他拒不接见前来调停说和的牧师，甚至反咬一口指责牧师暗通款曲、包庇凶手，并对他破口大骂。
+
+詹姆斯一如既往地随声附和，为父亲撑腰。阿瑟则站在棚户一边，并把话挑明。西博尔德对他破口痛骂。阿瑟针锋相对地放话道，等他继承了这片田产，决不许任何人去惊扰那些棚户。西博尔德抓起一根白蜡木棍狠狠揍了他。
+
+阿瑟愤然离家，径直奔赴泽地。他拜访了老威尔·巴斯克特，痛陈自己对父亲暴虐专横的痛恨。他恳请对方传授编筐的手艺，并引介他探习吉普赛人的隐秘技艺。他是个悟性极高的小伙子，大家也乐于倾囊相授。没过多久，他便学会了编织两三种款式的篮筐，掌握了吉普赛语，并深深吸收了他们奇异独特的风俗传统。
+
+===Original===
+Meantime the war continued. At first the farmers and villagers put up with patience with their thefts, considering that it was Sibbold’s fault. But repeated losses exasperated them. If one of the Dismal Swamp people was seen abroad he was set upon and maltreated, beaten black and blue. Savage dogs were hounded at them. Sibbold was encouraged to eject them. He tried to get a posse of constables to do so, but the constables hung back. They had heard the story of the shooting at Sibbold; they knew these men to be desperate characters; and most of them had had presents of brandy and tobacco, and ribbons for their wives.
+
+They could not be got to move. That was a lawless age in outlying places. Finding this, the village began to contemplate a raid en masse upon the Swamp. Nothing was talked of in the alehouse but fighting. Men compared the length of their gun-barrels, and put up marks to prove the range of their shot. The younger men were ready for the fray, the elders hesitated. They looked at their thatched houses, at their barns and ricks. The insurance companies had not then penetrated into the most obscure nooks and corners.
+
+After all, the Swamp people were not unsupported: they were a branch of a tribe. If they were seriously injured the tribe might return, and no one could calculate the consequences.
+
+So the foray was put off from day to day. But the news that it was meditated soon reached the Swamp, and made the dwellers there more desperate than ever. Their thefts grew to such a height that nothing was safe. The geese and turkeys disappeared; wheat was stolen from the barns; sheep were taken by the dozen, and no trace could be found. Now and then a horse disappeared. It came to such a pitch that the very beer in the barrels, the cider in the cellar, was not safe, but was taken nightly.
+
+===Chinese===
+与此同时，战火仍在蔓延。起初，农夫与村民们尚能耐着性子容忍那些偷盗，念及祸端皆由西博尔德挑起。然而接连不断的损失终究激怒了众人。凄凉泽地的人一旦在村外露面，便会遭到围攻虐打，被打得遍体鳞伤。乡民们甚至放恶犬去追咬他们。众人鼓动西博尔德将这群人驱逐出境。他试图再次组织一队差役前去弹压，但差役们却畏缩不前。他们听说了有人朝西博尔德开枪的传闻，深知这帮家伙全是要命的亡命之徒；更何况，大多数差役平日里都收过人家送的白兰地、烟草，以及送给自家婆娘的缎带。
+
+差役们谁也使唤不动。在那样的偏远地界，彼时当真是无法无天的岁月。见此情形，村里人开始谋划对泽地发起一场全村倾巢而出的大突袭。麦酒馆里谈论的无非就是抄家伙打仗。汉子们互相攀比猎枪枪筒的长短，立起靶子测试枪砂的射程。年轻一辈跃跃欲试准备干上一仗，上了年纪的人却犹豫不决。他们瞅了瞅自家的茅草屋，望了望粮仓与草垛。在那个年代，保险公司的赔付还远未普及到这等偏僻幽暗的角落。
+
+退一步说，泽地的人并非孤立无援：他们背后是一个庞大部落的支系。倘若将他们逼上绝路或造成重创，那支流浪大部族一旦折返回来报复，后果任谁也无法预料。
+
+于是突袭行动便一天天地拖延下来。然而，村里密谋突击的风声很快传到了泽地，令那里的居民变得愈发亡命孤注。他们的盗窃活动猖獗到了极点，任何财物都无法保全。鹅和火鸡不翼而飞；谷仓里的小麦屡屡被盗；羊群一打一打地消失，且不留半点踪迹。时不时还有马匹失踪。局势演变到这般地步，就连桶里的啤酒、地窖里的苹果酒也难以幸免，夜夜都被人偷舀。
+
+===Original===
+Old Sibbold, of course, suffered most. Tapping a cider barrel, he found it quite empty. The old man was beside himself with rage; but he said nothing. He studied retaliation. He watched his barns﻿—the wheat seemed to disappear under his very eyes. One night as he was returning from his barn, carrying his long-barrelled flintlock under his arm, he fancied he saw a gleam of light in the ivy, which almost hid the cellar window. Stealthily he peeped through. There was a man stooping down, drawing off the cider from a barrel into a bucket.
+
+Old Sibbold’s lips compressed; a fire came into his eyes. He grasped his gun. Just then the thief held up the candle in his left hand, and revealed the features of old Will Baskette, the very chief of the Swamp. Sibbold hated him more particularly because he knew that Arthur frequented his hut. Up went the long gun. The gleam of light from the candle guided the aim. The muzzle was close to the lattice window. A cruel eye glanced along the barrel, a finger was on the trigger. The flint struck the steel with a sharp snick﻿—a spark flew out﻿—an explosion﻿—the window-glass smashed﻿—a cloud of smoke﻿—one groan, and all was still.
+
+Sibbold rushed round the house, opened the door gently, locked it behind him, and stole upstairs. On the landing he met his youngest son James. For a moment they looked at one another. The young man spoke first.
+
+===Chinese===
+损失最惨重的自然是老西博尔德。有一次他拧开一只苹果酒桶，发现里面早已涓滴皆无。老人气得七窍生烟，却一言不发。他暗自琢磨着如何报复。他日夜监视着自己的粮仓——可小麦仿佛就在他眼皮子底下平白蒸发。一天夜里，他夹着长筒燧发枪从谷仓返回，恍惚间瞧见几乎遮蔽了地窖窗户的常春藤丛中闪过一抹亮光。他蹑手蹑脚地凑近偷瞧。只见一个汉子正弓着身子，把酒桶里的苹果酒汩汩舀进一只木桶中。
+
+老西博尔德双唇紧抿，眼中喷射出怒火。他攥紧了猎枪。恰在此刻，那贼人左手举起了蜡烛，露出了老威尔·巴斯克特的脸孔——正是那泽地的魁首。西博尔德对他更是恨之入骨，因他深知阿瑟平日里总往他的棚屋里跑。修长的枪管倏地抬起。烛光的微芒指引了瞄准的方向。枪口紧贴着格子窗。一只阴鸷残忍的眼睛顺着枪管瞄了过去，食指扣上了扳机。燧石与击砧脆生生相击，发出一声锐响——火星迸射——轰然巨响——窗玻璃粉碎——青烟弥漫——一声痛苦的呻吟，随即万籁俱寂。
+
+西博尔德绕到屋前，轻轻推开房门，回身反锁，蹑足溜上了楼。在楼梯拐弯平台上，他撞见了小儿子詹姆斯。父子俩面面相觑，僵立了片刻。年轻人率先开了口。
+
+===Original===
+“Quick, and load your gun,” he said. “Then put it in the rack and get into bed. Give me your breeches.”
+
+They wore breeches and gaiters in those days.
+
+The old man did as he was bid. The gun was put in the rack; old Sibbold got into bed. James took his breeches, poured a bucket of water on them, and hung them up in the wide chimney﻿—the embers still glowed on the hearth. Then he stole upstairs.
+
+“Arthur is out,” he whispered, as he passed the old man’s bedroom.
+
+Ten minutes passed. Then there arose clatter of feet and a shouting.
+
+===Chinese===
+“快把枪装上子弹，”他说，“然后放回枪架上，上床躺着。把你的裤子脱给我。”
+
+在那个年代，人们穿的都是及膝短马裤与绑腿。
+
+老人照吩咐办了。猎枪放回了枪架；老西博尔德钻进了被窝。詹姆斯抓起老人的马裤，浇上一整桶凉水，挂进了宽敞的壁炉烟道里——炉膛里的炭火余烬仍在泛红。随后他也蹑足上了楼。
+
+“阿瑟不在家，”他经过老人的卧室门前时压低声音耳语道。
+
+十分钟过去了。外面随即传来一阵杂乱急促的脚步声与呼喊声。
+
+===Original===
+“Farmer! farmer! your house is afire. The thatch be caught alight.”
+
+James opened the window, yawned, and asked what was the matter.
+
+“Father’s asleep,” he said, as if not comprehending them. “He got wet in the brook, and went to bed early. Can’t ye come in the morning?”
+
+But the others soon roused the house.
+
+The thatch had indeed caught over the cellar window; but fortunately it was nearly covered with moss and weeds, and was easily put out.
+
+===Chinese===
+“老庄主！老庄主！你家走水啦！屋顶茅草烧着啦！”
+
+詹姆斯推开窗户，打了个哈欠，装模作样地问出了什么事。
+
+“我爹睡熟了，”他一脸茫然地说道，“他在溪水里弄湿了身子，早早就上床歇息了。你们明儿一早再来不行么？”
+
+但门外的人很快便把整座宅子的人全都吵醒了。
+
+地窖窗户上方的茅草屋顶确实着了火；不过万幸的是，那里几乎覆满了厚厚的青苔与野草，火势轻易便被扑灭了。
+
+===Original===
+Then someone noticed the smashed window. “Who was it fired?” they asked. “We heard a shot, and thought it was the swampers. We were watching our sheep and barns. Then we saw this fire in your thatch, and ran. Who was it fired? How came the window smashed like this? How came the thatch alight?” James answered, “He really did not know. He had heard no shot, he slept sound, knew nothing of the thatch being on fire, and they would have been burnt in their beds if it had not been for their kind neighbours.” Old Sibbold stood and shivered in his shirt, his breeches were wet. The neighbours came in.
+
+“I’ll go upstairs and fetch father a blanket to wrap his knees in,” said James. “Father, thee blow the embers up; John Andrews, thee knows where the cellar is: give ’em the key, father, and do you go, John, and draw some cider.”
+
+Away went John Andrews with the lantern, and came back with a face white as a sheet, just as James got downstairs. There was a dead man in the cellar, in a flood of gore and cider!
+
+===Chinese===
+这时有人注意到了那面破碎的窗户。“刚才谁开的枪？”他们追问，“我们听见一声枪响，还以为是泽地那帮家伙。我们本来正在看守自家的羊群和谷仓。接着就瞧见你家屋顶起火，便赶紧奔了过来。到底是谁放的枪？窗户怎么碎成这副模样？屋顶又是怎么着起来的？”詹姆斯回答说：“他实在一无所知。他根本没听见枪声，自个儿睡得极沉，对屋顶起火的事全然不知，若非好心邻居相助，他们父子俩怕是要在睡梦中被活活烧死了。”老西博尔德只穿了件单衣衬衫立在当场瑟瑟发抖，他的裤子湿漉漉的。邻居们纷纷涌进了屋。
+
+“我上楼去给爹拿床毛毯裹裹膝盖，”詹姆斯说，“爹，你把炉膛里的炭火吹吹旺；约翰·安德鲁斯（John Andrews），你晓得地窖在哪儿：爹，把钥匙给他们，约翰，劳你走一趟，打些苹果酒来给大伙儿润润喉。”
+
+约翰·安德鲁斯提着提灯去了，正当詹姆斯走下楼来时，约翰跌跌撞撞地跑了回来，一张脸惨白如纸。地窖里躺着一个死人，浸泡在一片鲜血与苹果酒交混的血泊之中！
+
+===Original===
+The result was a coroner’s inquiry; the thefts and so forth might have gone on forever, but death could not be disregarded. Even in that lawless age, death was attended to. An inquest was held, and the jury was composed of the farmers of the village. Suspicion fell very strongly upon old Sibbold. The Swamp people openly denounced him as the murderer. His neighbours, much as they hated the Swamp, believed in their hearts that they were right; and not all their class prejudice could overcome the innate horror they felt in his presence. More than one had heard him say he would have blood. Now there was blood enough.
+
+Still there was not enough evidence to arrest Sibbold. The Swamp people said he would run away, and if he did they would watch him and bring him back. But Sibbold did nothing of the kind. He faced the inquiry with a stern dignity which imposed on some.
+
+First came the medical evidence. The doctor proved that the shot had entered the left side, just below the heart, and had passed downwards. It had entered all together﻿—the pellets not spread about, but close together, like a bullet, which proved that the gun had been fired very close. Death must have been absolutely instantaneous. Deceased was in a stooping posture when he received the charge.
+
+===Chinese===
+其结果便是一场验尸官死因审讯；偷鸡摸狗之事或许可以一直糊涂下去，但闹出人命却决不能等闲视之。即便在那个无法无天的年代，人命案也是要严加追究的。当局召开了一场验尸调查听证，陪审团全由村里的农夫组成。嫌疑极重地落在了老西博尔德身上。泽地的人公开声讨他就是杀人凶手。他的邻居们尽管仇恨泽地，心底里却相信泽地人说得没错；任凭阶层偏见如何根深蒂固，也压制不住他们在西博尔德面前由衷感受到的那种恐惧与厌恶。不止一个人曾听他亲口发誓非要见血不可。如今，这血流得委实够多了。
+
+然而，依然缺乏足够的证据逮捕西博尔德。泽地的人坚称他必定会畏罪潜逃，并扬言他若敢逃，他们就会日夜盯梢将他捉拿归案。但西博尔德根本没有逃跑。他以一种冷峻倨傲的威仪从容应对审讯，倒叫某些人心生敬畏与狐疑。
+
+首先出具的是法医证词。医生证实，枪弹是从左胁、恰在心脏稍下方的位置射入，并呈向下贯穿之势。弹砂是一并射入体内的——铁丸并未四散迸散，而是紧紧聚成一团，犹如一颗独头子弹，这证明开枪的距离极近。死者必然当场毙命。死者中弹时正保持着俯身弯腰的姿势。
+
+===Original===
+The constable who had examined the premises, declared it as his belief﻿—as, indeed, it was the belief of everyone present﻿—that the shot had been fired from without the window. The shot itself could not have smashed every pane﻿—that was the concussion. The thatch had been doubtless set on fire by a piece of the paper which had been used as wadding.
+
+When this had been said there was nothing more to be done, at least so the jury thought. Suspect Sibbold as much as they would, they were determined to protect him if possible. This was partly class-feeling, and partly remembrance of the provocation.
+
+But the Coroner was not to be put off so easily. He had Sibbold called, and questioned him closely. He called James also, but they both stuck to their tale; they had never heard the shot, etc. The Coroner sent for Sibbold’s gun, keeping Sibbold and James at the inn where the inquest was held meantime. It was brought. It told no tales: it was loaded. Finally, the Coroner, still dissatisfied and vaguely suspicious, called *Arthur* Sibbold, who, white as a sheet, was sitting near on a bench watching the proceedings.
+
+===Chinese===
+勘验过现场的差役陈述了他的推断——实际上也是在场所有人的共同推断——即枪弹是从窗外射入的。枪弹本身不可能打碎每一块玻璃——那显然是火药爆燃的气浪冲击所致。而茅草屋顶无疑是被充当装药填纸的一片燃烧纸屑引燃的。
+
+这些证词交代完毕后，便无甚可审了，至少陪审团是这般认为的。任凭他们对西博尔德如何怀疑，他们仍下定决心只要可能便竭力庇护他。这其中一部分源于自保的阶层偏私，另一部分也是念及昔日受到泽地偷盗挑衅的前因。
+
+然而验尸官却没那么容易被打发。他传唤西博尔德，对其进行了严词盘诘。他又传唤了詹姆斯，但两人都一口咬定先前的说辞，声称压根儿没听见枪声等等。验尸官派人去取西博尔德的猎枪，其间将西博尔德父子羁留在举办听证的旅店里。枪被取来了。但枪支没有泄露半分破绽：枪膛里是满填弹药的。最后，验尸官仍不甘心，心头疑云未消，便传讯了阿瑟·西博尔德（Arthur Sibbold）——此时他面如白纸，正坐在近旁的一张长凳上注视着审理的进展。
+
+===Original===
+He started at his name and looked round, but finally came forward. Where had he been that night? He was at Bassett, a small town six miles distant. What was his business there? what time did he leave? and so on. Arthur answered, but not so clearly as was desired. He contradicted himself as to the time at which he left Bassett, and got confused.
+
+The Coroner’s suspicions shifted upon him. He must have arrived about the time the shot was heard, yet he did not go indoors, did not show himself till breakfast-time next morning. James vouched for that, unasked. What was he doing all night?
+
+Suspicion fell very strong on Arthur. But at this moment the wife of the deceased started forward and declared her belief in his innocence, recounting how he had learnt basket-making, etc., of the dead man, and they had been on the most friendly terms.
+
+Still, said the Coroner, he might have mistaken his man in the uncertain light. Had he a gun? It was shown that the three Sibbolds had but one gun; that Arthur never used a gun, being of a tender nature, and often expressing his dislike to see birds wantonly slaughtered.
+
+The Sibbolds were then, with the other witnesses, ordered out, and the Coroner addressed the jury.
+
+===Chinese===
+听到叫自己的名字，他浑身一颤，环顾四周，但最终还是走上前去。那一晚他在何处？他说自己在巴塞特（Bassett）——那是相距六英里外的一座小镇。他在那里有何公干？几点离开的？诸如此类。阿瑟一一作答，但回答得并不如人意。在离开巴塞特的确切时间上，他前后自相矛盾，显得慌乱困惑。
+
+验尸官的怀疑立时转移到了他的身上。推算起来，他恰好是在枪响前后赶回村里的，然而他却并未进屋，直到次日早饭时分才露面。詹姆斯甚至不请自来地为此作证。那一整夜他究竟在干什么？
+
+嫌疑登时重重落在了阿瑟身上。然而正在此时，死者的遗孀猛地冲上前来，坚称相信阿瑟是无辜的；她细数阿瑟如何向死者求教编筐技艺等等，说明两人生前交情极深。
+
+尽管如此，验尸官仍表示，在昏暗不明的光线下，他完全可能误认了目标。他手头有枪吗？证据表明，西博尔德家父子三人总共只有一杆猎枪；而阿瑟生性温和仁慈，素来不碰枪械，且屡屡表示厌恶看到鸟雀遭到滥肆杀戮。
+
+随后，西博尔德一家连同其他证人皆被责令退堂回避，验尸官开始向陪审团做结案陈词。
+
+===Original===
+He told them plainly where his suspicions lay: one of the Sibbolds, he was certain, did the deed, but which? Two were in bed, or at least were to all appearance in bed, and one point in their favour was that the thatch was alight. Now, if they had known that, they would hardly have lain till the neighbours came up. The third was out that night, and, according to his own showing, must have returned about the time the murder was committed. But in his favour it was urged that he was on the best of terms with the deceased; that he had no gun of his own; that he disliked the use of a gun. He said much more, but these were the chief points, and particularly he laid down the law. They must not imagine because a man was stealing that thereby his life was at anyone’s mercy. If a struggle took place, and the thief was killed in the struggle, there were then several loopholes of escape from the penalty of the law. First, it might be called chance-medley; next, there would be a doubt whether the stab or shot was not given in self-defence, and was not intended to kill. But in this case there was every appearance of deliberate murder. The thief had been spied at the cask; the murderer had coolly aimed along his gun and fired, hitting his man in a vital part, evidently of design and aforethought.
+
+He then left the jury to their deliberations. They talked it over half an hour in a sullen manner, and then *returned an open verdict*﻿—“Found dead.” The Coroner remonstrated, and recommended that at least it should be “Wilful murder against persons unknown,” but they were obstinate.
+
+That verdict stands to this day. The dread spectre of the gallows vanished from Wolf’s Glow. Old Will Baskette was buried in the churchyard, and his funeral was attended by the whole of the Swamp people and half the village. And over their ale the farmers whispered that it served the old thief right, but they avoided old Sibbold. The work of the rats had already brought fruit in bloodshed.
+
+===Chinese===
+他坦率地向陪审团陈明了自己的怀疑所在：他确信，凶手必是西博尔德家中的一人，但究竟是哪一个？其中两人当时已然就寝，或者至少表面看来是躺在床上的，而且对他们有利的一点是屋顶茅草当时已经起火。倘若他们知晓着火之事，断不可能一直安卧在床直至邻人赶到。第三个人当夜身在屋外，按他自己的口供推断，返家之时恰值谋杀案发前后。然而对他有利的抗辩在于，他与死者生前交情甚笃；他自身并无枪械；且素来厌恶动用枪支。验尸官还讲了许多，但这几点是核心要害，他尤其向陪审团阐明了法律适用原则：切不可以为一人行窃，其性命便可任由他人随意处置。倘若案发时双方曾发生搏斗，而窃贼在搏斗中丧生，那么在法律层面尚有若干脱罪免刑的转圜余地。其一，这可定性为“偶发斗殴致死”（chance-medley）；其二，亦可存疑那一刀或一枪是否出于正当防卫，且并非存心致命。然而在本案中，一切迹象皆表明这是一桩蓄意谋杀。窃贼在酒桶旁被人窥伺监视；凶手从容不迫地顺着枪管瞄准击发，正中受害人要害致命之处，显然属于预谋蓄意行凶。
+
+言毕，他让陪审团退席闭门评议。陪审员们闷声闷气地商议了半个钟头，随后作出了开放式裁决（open verdict）——“发现死尸”。验尸官提出了异议抗辩，建议裁决结论至少应当定为“遭不明身份者蓄意谋杀”，但陪审团态度异常顽固，坚持不改。
+
+这一裁决至今仍未更改。绞刑架的可怖阴影自狼辉地烟消云散。老威尔·巴斯克特被安葬在教堂墓园之中，凄凉泽地的全部居民与半数村夫均参加了他的葬礼。而在麦酒杯盏之间，农夫们交头接耳窃窃私语，说那老贼罪有应得、死不足惜，可他们从此也对老西博尔德敬而远之。当年水鼠所造就的孽缘，终究在这场血光之灾中结出了第一颗恶果。
+
+## III / 第三章
+
+===Original===
+In these days such a verdict and such an ending to a tragedy would be out of the question; but there were no police in those times to take up a case if it chanced to slip by the Coroner. Once past the Coroner, and the criminal was practically safe. The county officers were never in a hurry for such prosecutions, for a gallows cost at least £300. They wanted a public prosecutor then ten times more than we do now. Sibbold was shunned by the very men who had acquitted him; but there is no reason to suppose he ever felt remorse. He was made of that kind of stuff of which the men in armour, his ancestors, were composed, who thought little or nothing of human life. But one day he met Arthur, his eldest son, face to face upon the stairs. It was the first time they had met since the inquest﻿—Arthur had avoided the place, and wandered about a good deal by himself, till some simple folk began to think that it was he who had committed the deed, and that his conscience was troubling him.
+
+This meeting on the stairs took place by accident one morning﻿—Sibbold was going to pass, but Arthur put his hand on his shoulder, “I saw you do it,” he said. He had just entered the rick yard when the shot was fired. He had held his peace, but his mind could not rest. “I cannot stay here,” he said, “I am going. I shall never see you again.”
+
+Old Sibbold stood like a stone; but presently put his hand in his pocket and held out his purse.
+
+“No,” said Arthur; “not a penny of that, it would be blood money.”
+
+He went, and evil report went after him. Perhaps it was James who fanned the flame, but for years afterwards it was always believed that Arthur had shot the basket-maker. Only the Swamp people combated the notion. Arthur was one of them, and understood their language﻿—it was impossible. Not to have to return to these times, it will be, perhaps, best to at once finish with old Sibbold; though the event did not really happen till some time after Arthur’s departure.
+
+===Chinese===
+换作当今，这样一份裁决、这样一场悲剧的收尾，自是断无可能；但在那个年月，倘若案子侥幸从验尸官（Coroner）眼皮底下漏过，并无警察会重新立案追查。罪犯只要过了验尸官这一关，便算得上平安无虞。郡里的司法长官向来对这类公诉毫无急切之意，因为单是造一座绞刑架就得花费至少 300 英镑（£300）。彼时需要一位公诉人之迫切，比之当今更甚十倍。当初裁定西博尔德无罪的那些人，转头便将他视若瘟神避之不及；然而毫无理由以为他曾生出过半点悔意。他本就是用他那些身披铁甲的先祖同样的质料铸成的——在那些老祖宗眼里，人命根本如草芥般微不足道。然而有一天，他与长子阿瑟在楼梯上狭路相逢。那是死因听证会以来的头一遭碰面——阿瑟一直避着宅子，常常独自在外面四处游荡，以至有些头脑简单的乡民竟开始疑心凶案是他所为，是良心不安在折磨着他。
+
+那一日清晨，二人在楼梯上的相遇纯属偶然——西博尔德正欲擦身而过，阿瑟却一把按住了他的肩膀。“我亲眼看着你动的手，”阿瑟说道。枪声响起的那一刻，他恰好踏入柴草场。他虽守口如瓶，内心却片刻不得安宁。“我不能再留在这儿了，”他说，“我要走了。我再也不会见你。”
+
+老西博尔德僵立如石雕；但片刻后，他把手探入口袋，掏出钱包递了过去。
+
+“不，”阿瑟说，“那里面的一文一厘我都不要，那是沾血的人命钱。”
+
+他一走了之，流言蜚语却如影随形。或许正是詹姆斯在暗中煽风点火，但在此后许多年里，人们始终坚信是阿瑟开枪打死了那个编筐匠人。唯有泽地人奋力驳斥这等谰言。阿瑟是他们当中的一员，通晓他们的言语——绝不可能是他。为了不再折返赘述那些前尘往事，不妨在此一并将老西博尔德的结局交代清楚；尽管那桩变故实际上是在阿瑟离去好一段时日后才发生的。
+
+===Original===
+Sibbold went to a fair at some twenty miles distance﻿—a yearly custom of his; and returning home in the evening, he was met by highwaymen, it is supposed, and refusing to give up his money bag, was shot. At all events his horse came home riderless, and the body of the old man was found on the heath divested of every article of value. Suspicion at once fell on his known enemies, the Swamp people. Their cottages were searched and nothing found. Their men were interrogated, but had all been either at home or in another direction. Calm reason put down Sibbold’s death to misadventure with highwaymen, common enough in those times; but there were those who always held that it was done in revenge, as it was believed that the gypsies retained the old vendetta creed.
+
+As Arthur did not return, James took possession, and went on as usual; but he did not disturb the Swamp settlement. He avoided them, and they avoided him.
+
+When Will Baskette was shot he left a widow and two sons, one of them was strong and hardy, the other, about sixteen, was delicate and unfit for rough outdoor life. This fact was well-known to the clergyman at Wolf’s Glow, the Rev. Ralph Boteler, who was really a benevolently-minded man.
+
+===Chinese===
+西博尔德前往大约二十英里外的一个集市——那是他经年不改的例行旧习；据推测，在傍晚归家途中他遭遇了拦路劫匪，因执意不肯交出钱袋而遭枪击身亡。无论如何，他的坐骑独自空鞍归来，而老人的尸首被人在荒原上寻获时，身上值钱之物已被洗劫一空。嫌疑顿时落在他积怨甚深的仇家——泽地人身上。官差搜查了他们的茅舍，却一无所获；盘问了他们的男丁，但众人当时要么安居家中，要么身处他方。冷静理智之人将西博尔德之死归咎于拦路强盗的意外劫杀——在彼时那原是司空见惯之事；然而始终有人坚信此乃寻仇索命，因人们认定吉普赛人骨子里依然笃守着血亲复仇的古老信条。
+
+鉴于阿瑟一去不返，詹姆斯便顺理成章接管了家业，照常过活；但他并未去侵扰泽地定居点。他对他们敬而远之，他们对他亦视若路人。
+
+当年威尔·巴斯克特遭枪击毙命时，遗下一个寡妇和两个儿子；其中一个生得结实强壮，另一个年方十六岁上下，体质孱弱，不堪忍受粗重的户外风霜劳作。狼辉地（Wolf’s Glow）的本堂牧师拉尔夫·博特勒牧师（Rev. Ralph Boteler）对这一实情洞若观火，而他委实是一位心存仁慈的善人。
+
+===Original===
+The widow and her eldest son joined the gypsy tribe and abandoned the Swamp. The Rev. Ralph Boteler took the delicate Romy Baskette into his service as man of all work, meaning to help in the garden and clean the parson’s nag. Romy could not read, and the parson taught him﻿—also to write. Being quiet and good-looking, the lad won on the vicar, who after a time found himself taking a deep interest in the friendless orphan. It ended in Romy leaving the garden and the stable, and being domiciled in the studio, where the parson filled his head with learning, not forgetting Latin and Greek.
+
+The vicar was a single man, middle-aged, with very little thought beyond his own personal comfort, except that he liked to see the hounds throw off, being too stout to follow them. He had, however, one hobby; and, like other men who are moderate enough upon other topics, he was violence itself upon this. Of all the hobbies in the world, this parson’s fancy was geology﻿—then just beginning to emerge as a real science.
+
+The neighbours thought the vicar was as mad as a March hare on this one point. He grubbed up the earth in forty places with a small mattock he had made on purpose at the village blacksmith’s. He broke every stone in the district with a hammer which the same artisan made for him.
+
+His craze was that the neighbourhood of Wolf’s Glow was rich in the two great stores of nature which make countries powerful﻿—i.e. in Coal and Iron. He proved it in twenty ways. First, the very taste of the water, and the colour of the earth in the streams; by the nodules of dark, heavy stone which abounded; by the oily substance often found floating on the surface of ponds﻿—rock oil; by the strata and the character of the fossils; by actual analysis of materials picked up by himself; lastly, by archaeology.
+
+===Chinese===
+遗孀与其长子归入了吉普赛部族，弃离了那片泽地。拉尔夫·博特勒牧师收留了体弱的罗米·巴斯克特（Romy Baskette）当杂工，原本只是打算让他打理菜园、照料刷洗牧师的小马。罗米目不识丁，牧师便悉心教他识字认句——还教他习字书写。少年生性沉静，相貌堂堂，渐渐深得牧师欢心，不久牧师便发觉自己对这个无依无靠的孤儿倾注了莫大的心血。到头来，罗米彻底告别了庭院和马厩，住进了牧师的书斋画室，牧师将满腹学识悉数灌输进他的脑海，更未漏下拉丁语与希腊语。
+
+这位本堂牧师是个独身汉，人届中年，除了因身躯过于富态骑不得烈马，只爱在一旁瞧瞧猎犬开跑纵跃之外，平日里除却自身的安逸享乐几乎不操心旁事。然而，他却有一项癖好；与那些在其他事体上平和中庸、独独在某件事上狂热入骨的人一样，他对此嗜好执迷得近乎发狂。世间万千癖好之中，这位牧师痴迷的偏偏是地质学——彼时这门学问才刚开始作为一门真正的科学崭露头角。
+
+邻里乡亲皆以为牧师在这一节上疯癫得宛如三月的野兔。他特意让村里的铁匠打制了一把小鹤嘴锄，拿着它在足足四十处地方掘土刨地。他又用同一位铁匠为他打造的铁锤，将方圆地界的每一块石头都砸了个遍。
+
+他的痴念在于：认定狼辉地一带富含大自然赐予的两大造化宝藏——即令国势强盛的煤与铁。他以二十种方式予以佐证：首先，从水质的滋味与溪流泥土的色泽探知；其次，凭借此地俯拾皆是的暗黑沉重结核石；再次，依凭池塘水面上屡屡浮泛的油质物——即岩石沥青油；复次，根据地层构造与化石的性状特征；还有他亲自采集材料进行的切实化验分析；最后，则是借助于考古之据。
+
+===Original===
+Wolf’s Glow! What was the meaning of that singular name? The only Glow in the county. Wolf was, perhaps, a man’s name in the centuries since. But Glow? Glow was, without a doubt, the ancient British for *coal*.
+
+The people who argued against him﻿—and they were all he met﻿—ridiculed the idea of the ancient Britons knowing anything of coal. Boteler produced his authorities to show that they, and their conquerors the Romans, were perfectly familiar with that mineral. Wolf’s Glow was, in fact, Wolf’s Coal Pit. “Very well,” said the Objectors, “show us the coal pit, and we’ll believe.” This the vicar could not do, and was held to be mad accordingly.
+
+But all this talking, and searching, and analysing made a deep impression upon the mind of young Romy Baskette, who was now hard upon twenty years of age. Boteler, really desirous of pushing the lad on, sent him to London, whither Arthur Sibbold had preceded him, and placed him, at a high premium, in the care of a friend of his, who was in the iron trade. Romy grew and prospered, and being of a serious disposition saved all the money he could lay hands on. Presently old Boteler died, and left him, not all, but a great share of his worldly wealth. With this he bought a share in the iron business, and became a partner. Wealth rolled in upon him, and at an early period of life he retired from active labour, married, and bought an estate a few miles from Wolf’s Glow.
+
+In his leisure hours the memory of the old days with the vicar returned. He resolved to test the vicar’s theory. He purchased a small piece of land in Wolf’s Glow parish, sank a shaft, and sure enough came upon *coal*.
+
+===Chinese===
+狼辉地（Wolf’s Glow）！这古怪地名究竟寓意何在？全郡独此一家唤作“辉地”（Glow）。“狼”（Wolf）一字，或许是数百年前某位先人的姓名。然而“辉”（Glow）又作何解？那“Glow”毫无疑问正是古不列颠语里指称“煤”（*coal*）的字眼！
+
+那些同他争辩的人——凡他撞见者无一例外——皆嗤笑古不列颠人哪懂什么煤炭。博特勒搬出权威典籍以资佐证，力陈古不列颠人及其征服者罗马人对这等矿物早已了如指掌。所谓“狼辉地”，追根溯源实则是“沃尔夫的煤坑”（Wolf’s Coal Pit）。“那好哇，”反对者们讥讽道，“且指给我们瞧瞧煤坑在哪儿，我们便信你。”这却是牧师无能为力的，众人因而越发认定他是个不折不扣的疯子。
+
+然而，这一切滔滔雄辩、遍地勘测与精细化验，却在年轻的罗米·巴斯克特心头留下了不可磨灭的深印，彼时他已快满二十岁了。博特勒真心巴望提携这个青年立身成才，便将他送往伦敦——阿瑟·西博尔德先他一步去了那里；牧师还支付了一大笔丰厚的拜师学徒费，将他托付给自己一位经营铁器生意的故友照应。罗米日渐精明能干、事业有成，因生性持重内敛，凡过手的银钱他都竭力积攒留存。不久老博特勒与世长辞，将自己的现世财产分出大半遗赠给他，虽非全数，亦颇为可观。罗米凭此在铁器商行购入股权，晋升为合伙人。财富如滚雪球般纷至沓来，在人生尚属早年之际，他便退隐脱身、不再躬亲劳作，成了家，并在距狼辉地数英里之外购置了一座庄园田产。
+
+闲暇岁月里，昔日与牧师朝夕相处的时光历历重现。他决心亲手检验牧师当年的学说。他在狼辉地教区买下一小块地皮，开凿了一口竖井，果不其然，赫然挖出了*煤炭*。
+
+===Original===
+This discovery revivified the whole man. He cast off sloth, forgot all about retirement, and plunged into business again. Another search, conducted by practical hands, proved the existence of iron.
+
+There was a furore. Collieries were started; iron furnaces set going. It was just at the dawn of the great iron and coal trade. The railways had been started, and the demand was greater than the supply. Romy Baskette and Company soon employed two thousand hands coal-digging and iron-smelting. The man, in fact, wore himself out at the trade of moneymaking. He could not rest. Night and day his brain was at work: An accidental conversation with one of his workmen suggested to him a new idea. The smiths of the time could not make nails fast enough for all the building that was going on. This workman had been a sailor in his day, and had seen nails abroad which were made in batches by machinery, instead of slowly and laboriously, one by one, by hand.
+
+Baskette caught at the idea. He studied and learnt what he could. He made a voyage himself abroad, and soon mastered the secret. He erected machinery, and *cut* nails were first made. The consumption was enormous. The business of this Baskette and Company became so large that it almost passed out of control. Meantime other firms had come and settled, bought land, dug up coal, and set up smelting furnaces. In ten years the population from being absolutely nil rose to thirty-five thousand people. By this time Romy had killed himself. But that mattered little, for he had left a son, and a son who inherited all his genius, and was﻿—if anything still “harder in the mouth.” He was named, from his mother’s family, Sternhold Baskette.
+
+===Chinese===
+这一发现令他整个人脱胎换骨、精神大振。他摒弃了闲散怠惰，将悠然隐退之事抛诸脑后，重新全力杀入商海。由行家里手主持的另一轮勘探，又证实了铁矿的存在。
+
+一时间轰动全境，举世沸腾。煤矿纷纷破土开采，炼铁熔炉昼夜不熄。正值铁与煤大工业狂飙初起之晨曦。铁道初兴，天下对煤铁之需求远超供给。罗米·巴斯克特公司（Romy Baskette and Company）麾下不多时便雇佣了两千名工手从事掘煤与炼铁。实则，这个人在逐利聚财的苦役中生生耗尽了自身心血。他无法停歇。夜以继日，他的脑子都在飞速运转：与手下一名工匠的偶然交谈，又为他撞出一道崭新的灵感。彼时的铁匠即便日夜赶工，打制铁钉的速度也远远赶不上四方浩大营建工地的急需。这名工匠早年曾出海当过水手，曾在海外见识过借助机械成批冲压切割制成的铁钉，无须再靠手工慢条斯理、费力吃劲地一颗颗锻打。
+
+巴斯克特如获至宝紧抓不放。他穷尽一切渠道钻研探求。他甚至亲自扬帆渡海远赴异邦，很快便勘破了其中的关窍秘诀。他运回并架设起机器设备，开创了有史以来最早的*机制切削铁钉*（*cut* nails）。市场消耗吞吐之巨令人咋舌。这间巴斯克特公司的产业版图扩张得如此庞大，乃至几乎到了难以驾驭的境地。在此期间，其他商号也接踵而至在此扎根，置买土地，采掘煤炭，筑炉冶炼。短短十年间，当地人口便从原本的荒芜死寂、空无一人，暴增至三万五千人。至此，罗米已然将自己活活累死。然而这并无大碍，因他膝下留有一子；这个儿子不仅承袭了他全部的绝世天赋，而且若论脾性心志，甚至还要更加“铁齿铜牙、执拗刚愎”。他随母系家族之姓氏，定名为斯特恩霍尔德·巴斯克特（Sternhold Baskette）。
+
+===Original===
+Sternhold picked up the plough-handle which had dropped from his father’s grasp, and continued the good work, never once looking back. But although equally clever, the bent of his genius was different from that of old Romy. Romy was at heart a speculator, and believed in personal property. Sternhold was a Conservative, and put his faith in real property, houses, and land. He kept up the old forges and collieries, but he started no new ones. He invested the money in land and houses, particularly the latter. His life may be summed up in two strokes of genius﻿—the first was bringing the iron horse to Stirmingham, as the new town was called; the second was the building lease investment.
+
+It is hard to give the preeminence to either. They were both profound schemes﻿—neither would have been complete without the other. He did not originate the idea of the railway﻿—that was done for him﻿—but he put it on its legs, and he brought it to the centre of the town.
+
+The original scheme almost omitted Stirmingham. Railways were not then fully understood; their projectors had such vast ideas in their heads, they aimed at long trunk lines, and so this railroad was to connect London, the sea, and a certain large town﻿—larger than Stirmingham then, but now nothing beside the modern city.
+
+Sternhold, as the largest shareholder, and as finding the capital to get through Parliament, prevailed to have the course altered so as to sweep by Stirmingham. He knew that this would improve his property there at least fifty percent. But he had other ideas in his head. The line could not be finished under three years, and in those three years it was his intention to become possessed of the whole ground upon which the town of Stirmingham stood. He foresaw that it would become a mighty centre. He braced up his nerves, and prepared to spend his darling hoards like water.
+
+===Chinese===
+斯特恩霍尔德接过了从亡父手中滑落的犁柄，继续奋力耕耘这番宏图伟业，矢志不渝，绝不回顾。然而，尽管父子二人同样精明过人，其才智禀赋的向背却大相径庭。老罗米骨子里是个投机客，笃信动产与流动资金；斯特恩霍尔德则是个保守派，将全部信条寄托于不动产——房屋与土地之上。他维持着旧有的锻铁炉与煤矿的运转，却不再另辟新灶。他将赚得的真金白银倾注于土地与房产投资，尤以购置房产为最。他的一生功业可归纳为两手神来之笔：其一，是将呼啸的“铁马”（iron horse）引向了这座初具雏形、被称为斯脱明翰（Stirmingham）的新兴市镇；其二，则是开展建筑土地租赁投资（building lease investment）。
+
+两项谋略难分轩轾，实难评定孰高孰低。两者皆系高瞻远瞩的深谋远虑——二者唇齿相依，缺一不可。修建铁路的构想并非由他首倡——自有旁人代劳——但他却凭一己之力让这项事业扎下坚实根基，并硬生生将其牵引至城镇的核心腹地。
+
+最初的铁路规划几乎把斯脱明翰完全遗漏在外。彼时世人对铁路尚未了然通透；发起人脑海里尽是宏大无边的构想，一心直奔绵长的主干干线而去，因而这条铁路原本旨在贯通伦敦、海港与某座大城镇——那座城镇当时诚然比斯脱明翰更为浩大，但与今日崛起的现代都市相比已算不得什么。
+
+斯特恩霍尔德作为最大股东，又出资筹措了促使议会法案得以通行的关键资本，遂成功促成路线改道，使其如雷霆之势横贯斯脱明翰。他心知肚明，此举至少能让他在当地的资产升值百分之五十（50%）。但他胸中尚有更为宏大的算盘。铁路线工程绝非三年之内所能告竣，而在这三年光阴里，他的野心是要将斯脱明翰全城脚下的每一寸土地悉数收归囊中。他早已预见到这里必将化作一座煊赫强盛的枢纽中心。他咬紧牙关，横下一条心，准备将自己视若性命的私藏积蓄如流水般挥霍倾注。
+
+===Original===
+One by one the fields, the plots, the houses, became his; and the greed growing on him, he cast longing eyes on the adjacent marsh, now called Glow’s Lea.
+
+The solicitors he employed tried to restrain his infatuation. They represented to him that even his vast wealth could not sustain this more than kingly expenditure, and as to the marsh, it was sheer madness to purchase it. In vain. Perhaps a tinge of pride had something to do with it. He would buy up the rotten old Swamp where his progenitor had dwelt, drain it, and cover it with mansions.
+
+But now came a difficulty﻿—the title to the ground was not all that could be wished. James had been dead some years, but it was well-known that had Arthur returned﻿—if Arthur still lived, or his heirs﻿—that James had no right. He had enjoyed the farm and the land, such as it was, unmolested, all his life. He had married, and had eight sons. Six of these had married since, and most of them had children.
+
+As none could claim the property, they all found a miserable livelihood upon it, somehow or other. They had degenerated into a condition little better than that of the squatters in the Swamp.
+
+===Chinese===
+田野、地块、屋宇，一处接一处相继归入他的名下；随着贪欲日炽，他又把垂涎欲滴的目光投向了邻近那片如今被唤作“辉地莉亚荒滩”（Glow’s Lea）的沼泽泽地。
+
+他雇佣的事务律师们竭力劝阻他这般近乎痴狂的执念。律师们向他力陈：纵使他坐拥金山银海，也断然经不起这等超越帝王般的靡费挥霍；至于买下那片沼泽，更纯属无理取闹的癫狂之举。然而规劝尽属徒劳。或许，心底隐隐作祟的几分傲骨与虚荣在推波助澜：他非要把当年始祖寄居的那片腐臭荒凉的老泽地悉数买断，将水排干，在上面盖满巍峨豪宅不可。
+
+然而，棘手难题随之浮现——该片土地的产权归属并非尽如人意。詹姆斯业已谢世数年，但人尽皆知的是：倘若阿瑟有朝一日归来——或者倘若阿瑟或其嗣子尚在人世——詹姆斯实则全无合法的产权资格。詹姆斯平生虽未受任何惊扰，安然享用了这座农场与那些鄙陋田地一辈子；他娶妻生子，膝下育有八个儿子。其中六个日后皆已婚配，大多儿女成群。
+
+鉴于谁也无权名正言顺地主张整份家产的独占产权，众人便稀里糊涂、各显其能地寄生在这片土地上勉强度日。他们的境况日渐堕落退化，与当年沼泽里的那些棚户草民相比，简直好不到哪里去。
+
+===Original===
+Three families lived in the farmhouse, constantly quarrelling; two made their dwelling in the cowsheds, slightly improved; one boiled the pot in the great carthouse, and the two single men slept in the barn. Such a condition of slovenliness and dirt it would be hard to equal. And the language, the fighting, and the immorality are better left undescribed! The clergyman of Wolfs Glow wished them further.
+
+To these wretches the offers of Sternhold Baskette came like the promised land. He held out £300 apiece, on condition that they would jointly sign the deed and then go to America. They jumped at it. The solicitor warned Baskette that the contract was not sound. He asked, in reply, if anyone could produce the deed under which the property descended by “heirship.” No one could. Somehow or other it had been lost.
+
+In less than a month eight Sibbolds, with their wives and families, were en route to the United States, and Sternhold took possession. Then came the Swamp settlement difficulty.
+
+At first Baskette thought of carrying matters with a high hand. The squatters said they had lived there for two generations, or nearly so, and had paid no rent. They had a right. Sternhold remembered that they were of his clan. He gave them the same terms as the Sibbolds﻿—and they took them. Three hundred pounds to such miserable wretches seemed an El Dorado.
+
+===Chinese===
+三大家子挤在农舍主屋里，无日不吵；两家在略加修葺的牛棚里安家安歇；一家在宽大的大车棚里支锅造饭；剩下的两个单身汉则蜷缩在谷仓草堆里过夜。其邋遢肮脏之状，世间实难找出第二处堪与匹敌。至于他们口吐的污言秽语、日常的拳脚斗殴与道德败坏之行径，更是笔墨难以尽述！狼辉地的本堂牧师巴不得这群祸害滚得越远越好。
+
+对于这群穷愁潦倒的无赖而言，斯特恩霍尔德·巴斯克特的开价犹如天降的应许之地。他开出每人 300 英镑（£300）的重金，条件是他们必须共同在地契文书上签字画押，随后远走高飞迁往美洲。他们当场欣喜若狂、求之不得。事务律师警告巴斯克特，此等契约在法律上并不稳固。巴斯克特反诘道，是否有人能拿出证明该财产依凭“世袭限定继承权”（heirship）下传的原始契据？无人能够出示。那份地契不知何故早已湮灭遗失。
+
+不出一个月，西博尔德家族八房人马携同妻儿眷属，便已悉数登程取道远赴美利坚合众国，斯特恩霍尔德顺理成章接管了产业。紧接着摆在面前的，则是泽地棚户定居点的棘手难题。
+
+起初，巴斯克特本打算以雷霆手段强硬弹压。然而那些棚民咬定自己已在当地繁衍生息了两代人，或相差无几，且历来分文未付租金。他们自有一份生存公理。斯特恩霍尔德猛然忆起那些人原是自己的同族宗亲。他遂向他们开出了与西博尔德家一模一样的宽厚条件——他们亦欣然全盘笑纳。三百镑（300 镑 / £300）对于这群困顿不堪的赤贫穷民而言，简直不啻为一座取之不竭的黄金国（El Dorado）。
+
+===Original===
+They signed a deed, and went to America, filling up half a vessel, for there were seventeen heads of families, and children *ad libitum*.
+
+Thus Sternhold bought the farm and the Swamp for £7,500. His aim in getting them to America was that no question of right might crop up﻿—for the Cunard line was not then what it is now, and the passage was expensive and protracted. He reckoned that they would spend the money soon after landing, and never have a chance of returning.
+
+Meantime the railway came to a standstill. There had been inflation﻿—vast sums of promotion money had been squandered in the usual reckless manner, and ruin stared the shareholders in the face. To Sternhold it meant absolute loss of all, and above everything, of prestige.
+
+Already the keen business men of the place began to sneer at him. At any cost the railway must be kept on its legs. He sacrificed a large share of his wealth, and the works recommenced. The old swamp, or marsh, was drained.
+
+===Chinese===
+他们在契据上画了押，动身远赴美洲，足足挤满了半艘大船，因阖族共有十七户家主，膝下子嗣更是随意繁衍，不计其数（*ad libitum*）。
+
+就这样，斯特恩霍尔德总计耗资 7,500 英镑（£7,500），将整座农场与整片泽地彻底买断。他千方百计诱使他们远渡美洲，纯为斩草除根、防范日后冒出任何产权纠葛——因彼时的冠达邮轮（Cunard line）绝非当今这般便捷畅达，横渡大洋既靡费昂贵又漫长难耐。他料定这群人踏上彼岸不久便会将钱财挥霍一空，此生再无资财返归故土。
+
+在此期间，铁路建设却骤然陷入停滞泥潭。市面上通货虚掷膨胀——巨额的发起筹备资金照例被肆意挥霍殆尽，破产灭顶之灾直逼股东眼前。对于斯特恩霍尔德而言，这不仅意味着倾家荡产、满盘皆输，更致命的是声誉威望的荡然无存。
+
+当地那些嗅觉敏锐的精明商贾，早在一旁冷嘲热讽、嗤之以鼻。无论付出何等沉重代价，铁路工程都必须死死挺立运转。他咬牙割舍了自身绝大部分资财，工程终于重整旗鼓、再度复工。昔日那片老泽地或沼泽，亦被彻底排干沥尽。
+
+===Original===
+Sternhold had determined to make this the Belgravia of Stirmingham, and had the plans prepared accordingly. They were something gigantic in costliness and magnificence. His best friends warned and begged him to desist. No; he would go on. Stirmingham would become the finest city in England, and he should be the richest man in Europe. Up rose palatial mansions, broad streets, splendid clubhouses﻿—even the foundations of a theatre were laid. And all this was begun at once. Otherwise, Sternhold was afraid that the compass of an ordinary life would not enable him to see these vast designs finished. So that one might walk through streets with whole blocks of houses only one story high.
+
+Everything went on swimmingly, till suddenly the mania for speculation which had taken possession of all the kingdom received a sudden check by the failure of a certain famous railway king.
+
+As if by magic, all the mighty works at Stirmingham ceased, and Sternhold grew sombre, and wandered about with dejected step. His friends, men of business, reminded him of their former warnings. He bent his head, bit his lip, and said only, “Wait!”
+
+Meantime the line had been constructed, but was not opened. The metals were down, but the stations were not built, and the locomotives had not arrived. Everybody was going smash. Several collieries failed; land and houses became cheap. Sternhold invested his uttermost in the same property﻿—bought houses, till he had barely enough to keep him in bread and cheese. Still they laughed and jeered at him, and still he said only, “Wait!”
+
+This place, this swamp, seemed to be fated to demonstrate over and over again at one time the futility of human calculation, and at another what enormous things can be accomplished by the efforts of a clever man.
+
+===Chinese===
+斯特恩霍尔德立誓要将此地打造成斯脱明翰的贝尔格拉维亚（Belgravia of Stirmingham），并依此延聘名家绘制了规划蓝图。诸般设想之奢华瑰丽、开销用度之浩繁庞大，委实令人瞠目结舌。至交好友纷纷苦口婆心规劝哀求他适可而止。绝不；他非要一意孤行到底。斯脱明翰必将跃居全英格兰最首屈一指的煊赫都市，而他也将一跃成为全欧洲最富可敌国的巨贾豪强。一座座宛如宫殿般的巍峨府邸、一条条宽敞宏阔的大道、一幢幢金碧辉煌的会社大楼拔地而起——甚至连一座大剧院的坚实地基都已动工奠定。这一切工程皆在同一时刻齐头并进。盖因斯特恩霍尔德深恐仅凭凡人寻常寿数的短暂光阴，根本来不及亲眼目睹这一幅幅宏图霸业最终告竣。以至游人信步穿行街市之间，举目皆见整条整街的连绵华宅不过只盖起了一层楼高。
+
+万事皆进展得顺风顺水，孰料席卷全英王国的投机狂潮，因某位赫赫有名的“铁路大王”（railway king）轰然破产垮台，而骤然遭受当头一棒。
+
+宛若着了魔咒一般，斯脱明翰的一切宏大浩瀚工程刹那间戛然而止，斯特恩霍尔德面色阴郁冷峻，步履颓唐地在四下徘徊漫步。那些在商海打滚的故旧友人，纷纷搬出昔日的告诫当面数落。他只是低垂着头，紧咬嘴唇，吐出的唯有一字：“等！”
+
+在此期间，铁路线路虽已铺设完工，却未能通车营运。铁轨钢轨业已铺就，各处车站却未及落成，机车车头亦迟迟未见踪影。满城上下人人濒临破产倒闭。数家煤矿相继倒闭关门；土地与房屋跌成白菜价。斯特恩霍尔德却将全部身家搜刮殆尽，倾注于同类地产之上——不断扫荡吃进房产，直至手头剩下的银钱仅够糊口买些面包与奶酪度日。众人依旧对他冷嘲热讽、百般嗤笑，而他自始至终唯有一声冷语：“等！”
+
+这方土地，这片昔日的沼泽，冥冥中仿佛命中注定要一次又一次向世人昭示：时而印证人类机关算尽的苍白徒劳，时而又昭示凭一介智者的奋力拼搏，究竟能在人间创下何等惊天动地的伟业奇迹。
+
+## IV / 第四章
+
+===Original===
+The owner of three parts of Stirmingham﻿—now a monstrous overgrown city, just building a cathedral﻿—actually had nothing but a little bread and cheese for supper. There were people who condoled with him, and offered to lend him sums of money﻿—not large, but very useful to a starving man, one would have thought. He shrugged his shoulders and said, “Thank you; I’ll wait.”
+
+Certain keen speculators tried to come round him in twenty different ways. They represented that all this mass of bricks and mortar﻿—this unfinished Belgravia﻿—really was not worth owning; no one could ever find the coin to finish the plans, and house property had depreciated ninety percent.
+
+“Very true,” said Sternhold. “Good morning, gentlemen.”
+
+He held on like grim death. Men of genius always do﻿—mark Caesar, and all of them. ’Tis the bulldog that wins.
+
+===Chinese===
+斯脱明翰（Stirmingham）绝大部分产业的主人——此时该市已是一座庞大臃肿、野蛮扩张的巨邑，眼下正筹建一座主教座堂——晚饭居然除了一点干面包和奶酪之外别无他物。有些人对他表示同情慰问，并主动提出借给他几笔钱财——数额虽不大，但人们本以为这对于一个忍饥挨饿的人来说，自是大有裨益。他耸了耸肩，只道：“多谢，我等得起。”
+
+某些精明的投机客使尽二十种（20种）百般花样，企图将他笼络劝服。他们向他力陈，眼前这一大片砖瓦灰浆——这片半途而废的贝尔格拉维亚（Belgravia）——着实毫无保有之价值；绝不可能有人筹措得出足以竣工这些规划的真金白银，况且房产早已贬值了百分之九十（90%）。
+
+“所言极是，”斯特恩霍尔德说，“诸位先生，早安，请便罢。”
+
+他像死神索命般死死硬撑到底。天才之辈莫不如此——瞧瞧凯撒（Caesar），以及古往今来的所有英豪便知。唯有死咬不放的牛头犬才能最终制胜。
+
+===Original===
+By-and-by things began to take a turn. The markets looked up. Iron and coal got brisker. The first locomotive was put on the line, then another, and another; London could be reached in two hours, goods could be transmitted in six, instead of thirty by the old canal or turnpike.
+
+The Stock Exchange got busy again. You could hear the masons and bricklayers﻿—chink, tink, tinkle, as their trowels chipped off the edges﻿—singing away in chorus. The whistle of the engines was never silent. Vast clouds of smoke hung over the country from the factories and furnaces. Two or three new trades were introduced﻿—among others, the placed goods, cheap jewellery, and idol-making businesses, and trade-guns for Africa. Rents began to rise; in two years they went up forty percent. The place got a name throughout the length and breadth of the kingdom, and a Name is everything to a town as well as to an individual.
+
+But by a curious contradiction, just as his property began to rise in value, and his investment looked promising, Sternhold grew melancholy and walked about more wretched than ever. The truth soon leaked out﻿—he had no money to complete his half-finished streets and blocks of houses. Nothing could induce him to borrow; not a halfpenny would he take from any man.
+
+There the streets and houses, the theatres, clubhouses, magnificent mansions, huge hotels, languished, half-finished, some a story, some two stories high, exposed to wind and weather. In the midst of a great city there was all this desolation, as if an enemy had wreaked his vengeance on this quarter only.
+
+===Chinese===
+渐渐地，时局开始迎来了转机。行市行情日渐抬头。生铁与煤炭交易重新活跃起来。第一台蒸汽机车驶上了铁轨，随后是第二台、第三台；如今前往伦敦仅需两个小时（2小时），货物送达只需六个小时（6小时），而在以往循着老运河或收费公路，则需要整整三十个小时（30小时）。
+
+证券交易所再度喧嚣繁忙起来。你可以听见石匠和瓦工们——瓦刀敲削石棱发出铿锵丁当的清脆声响——齐声放开嗓子引吭高歌。火车机车的汽笛声终日不绝于耳。工厂与熔炉喷吐出的滚滚浓烟笼罩在乡野上空。两三门新兴行当被引入城中——其中便有镀层器皿、廉价首饰、神像制造，以及销往非洲的贸易火枪。地租与房租开始飙升；短短两年（2年）间就上涨了百分之四十（40%）。这座城邑的大名传遍了王国的每一个角落，而名声对于一座城镇、正如对于一个凡人一样，便是立身的一切。
+
+然而出于一种奇特的矛盾，正当其地产价值水涨船高、投资前景一片大好之际，斯特恩霍尔德却愈发郁郁寡欢，形销骨立地四处踯躅，比以往任何时候都更显得落魄凄惶。实情很快便泄露出来——他根本没有现钱来竣工那些修筑了一半的街道与连排楼宇。没有任何缘由能劝诱他去借贷分文；无论何人的哪怕半个便士，他也断不肯借取。
+
+街道与房舍、剧院、会所、宏伟府邸、巍峨饭店，全都半途而废地荒弃在那里，有的仅有一层，有的高两层，任由凄风苦雨摧残剥蚀。在这座巍峨巨邑的腹心，竟弥漫着这般满目荒凉，宛如某个死敌单单挑选了这一街区肆意倾泄报复之怒火。
+
+===Original===
+Large as were the sums derived from his other properties﻿—houses and shops and land, which were occupied﻿—it was all eaten up in the attempt to finish this *marble* Rome in the middle of a brick Babylon. Heavy amounts too had to be disbursed to keep the railway going, for it did not pay a fraction of dividend yet. Men of business pressed on Sternhold. “Let us complete the place,” they said. “Sell it to us on building leases; no one man can do the whole. Then we will form three or four companies or syndicates, lease it of you, complete the buildings, and after seventy years the whole will revert to you or your heirs.”
+
+Still Sternhold hesitated. At last he did lease a street or two in this way to a company, who went to work like mad, paid the masons and bricklayers double wages, kept them at it day and night, and speedily were paying twenty percent, dividends on their shares out of the rents of the completed buildings. This caused a rush. Company after company was formed. They gave Sternhold heavy premiums for the privilege to buy of him; even then it was difficult to get him to grant the leases. When he did accept the terms and the ready cash, every halfpenny of it went to complete streets on his own account; and so he lived, as it were, from hand to mouth.
+
+After all this excitement and rush, after some thousands of workmen were put at it, they did not seem to make much impression upon the huge desolation of brick and mortar. Streets and squares rose up, and still there were acres upon acres of wilderness, foundations half-dug out and full of dirty water, walls three feet high, cellars extending heaven only knew where.
+
+===Chinese===
+尽管他从其他已入驻租用的产业——房产、商铺与土地——中获取的收益数额颇丰，但全都被投入到在这座砖造巴比伦正中修筑一座*大理石*罗马的企图中，吞噬得干干净净。为了维持铁路运转，他还必须支付巨额开销，因为铁路迄今尚未派发分文红利。精明商人纷纷向斯特恩霍尔德进言施压：“交由我们来竣工这片地方罢，”他们说，“以营造租约（building leases）的形式将其租售给我们；单凭一己之力，绝不可能独揽全局。届时我们将组建三四家公司或辛迪加联合体，向您承租土地，完成全部建筑营造，待七十年（70年）租期届满，整座产业便将悉数归还给您或您的后嗣。”
+
+斯特恩霍尔德依旧迟疑不决。最终，他确乎以此种方式将一两条街租给了一家公司，该公司如痴如狂地投入营建，给石匠与瓦工开出双倍工钱，驱使他们日夜连轴赶工，不久便从已竣工建筑的地租收入中，为其股份派发高达百分之二十（20%）的股息分红。这引发了一阵疯狂的抢购狂潮。一家又一家公司如雨后春笋般接连成立。他们为了争夺向他承租购买的特权，向斯特恩霍尔德奉上巨额权利金（premiums）；然而即便是这样，想要说动他批出批租契约仍是千难万难。而每当他应允了条件、收下了现银，每一文半便士又全都被他投入到由自己名下继续营造街道的无底洞里；如此一来，他本人的生活可以说依旧过得朝不保夕、捉襟见肘。
+
+历经这番狂热轰烈与喧嚣竞逐，在数以千计的工匠劳力投入营建之后，对于那片由砖石灰浆构筑的浩瀚荒芜废墟，似乎并未造成多么显著的改观。一条条街道与广场拔地而起，然而四周依然横亘着连绵数英亩的荒蛮旷野，地基只挖了一半便积满了肮脏污浊的污水，残垣断壁不过三英尺（3英尺）高，纵横交错的地窖深不可测，唯有老天爷才晓得通向何方。
+
+===Original===
+People came for miles to see it, and called it “Baskette’s Folly.” After a while, however, they carefully avoided it, and called it something worse﻿—i.e. “The Rookery;” for all the scum and ruffianism of an exceptionally scummy and ruffianly residuum chose it as their stronghold. Thieves and worse﻿—ill-conditioned women﻿—crowds of lads, gypsies, pedlars﻿—the catalogue would be as long as Homer’s﻿—took up their residence in these foundations and cellars. They seized on the planks which were lying about in enormous piles, and roofed over the low walls; and where planks would not do they got canvas.
+
+Now, it is well-known that this class of people do not do much harm when they are scattered about and separated here, there, and everywhere over a city; but as soon as they are concentrated in one spot, then it becomes serious. Gangs are formed, they increase in boldness; the police are defied, and not a house is safe.
+
+This place became a crying evil. The papers raved about it, the police (there were police now) complained and reported it to headquarters. There was a universal clamour. By this time Stirmingham had got a corporation, aldermen, and mayor, who met in a gorgeous Guildhall, and were all sharp men of business. Now the corporation began to move in this matter of “Baskette’s Folly.” Outside people gave them the credit of being good citizens, animated by patriotic motives, anxious for the honour of their town, and desirous of repressing crime. Keen thinkers knew better﻿—the Corporation was not above a good stroke of business. However, what they did was this: After a great deal of talk and palaver, and passing resolutions, and consulting attorneys, and goodness knows what, one morning a deputation waited upon Sternhold Baskette, Esq., at his hotel (he always lived at an hotel), and laid before him a handsome proposition. It was to the effect that he should lease them the said “Folly,” or incomplete embryo city, for a term of years, in consideration whereof they would pay down a certain sum, and contract to erect buildings according to plans and specifications agreed upon, the whole to revert in seventy years to Sternhold or his heirs.
+
+===Chinese===
+人们从数英里外纷至沓来一睹奇观，将其戏称为“巴斯克特的蠢事”（Baskette’s Folly）。然而过了一阵子，人们便小心翼翼地绕道而行，改以更恶劣的字眼唤它——亦即“群鸦巢”（The Rookery）；盖因在一群格外下流凶顽的社会渣滓之中，一切败类恶棍皆选定此地作为盘踞的大本营。盗贼以及较盗贼犹有过之之辈——品行恶劣的娼妇、成群结伙的市井浪子、吉普赛人、行商小贩——若要一一罗列，名册恐怕能同荷马史诗里的战船表一般漫长——统统在这片残存地基与深邃地窖里安营扎寨、栖身定居。他们肆意强占堆积如山的散落木板，搭在矮墙上充作屋顶；若是木板不够用，他们便扯来帆布遮风挡雨。
+
+众所周知，此等市井莠民若散居在城市各处、东一撮西一簇地零落分流，倒也造不成多大危害；然而他们一旦扎堆盘踞在一处，局势便立时变得不可收拾。帮派由此纠集成势，行径愈发猖狂胆大；他们公然蔑视警宪，致使全城没有哪一户人家能够安枕无忧。
+
+此地演变成了一处万民痛斥的罪恶毒瘤。各家报纸口诛笔伐、大张挞伐，警察（如今城里已有警队设立）怨声载道，屡屡向总署呈递告急报告。全城舆论一片哗然。此时斯脱明翰已然组建了市政法团（Corporation），设立了市府参事（aldermen）与市长（mayor），他们齐聚在金碧辉煌的市政厅（Guildhall）共商政务，人人皆是精明过人的生意好手。如今市政当局开始在“巴斯克特的蠢事”这一事端上采取动作了。外界民众盛赞他们是恪尽职守的优良市民，出于热忱的爱乡爱城动机，既关切本镇的声誉，又一心除恶禁暴、压制罪行。然而洞若观火之辈心如明镜——市政法团绝不介意顺手捞上一笔绝妙的商业巨利。无论如何，他们的行事手腕如下：历经连篇累牍的高谈阔论与空洞套话，通过了一道道决议，咨询了事务律师，以及经历了只有天晓得的繁文缛节之后，一天清晨，一支代表团前往斯特恩霍尔德·巴斯克特老爷（Sternhold Baskette, Esq.）下榻的旅店拜会（他素来在旅店寓居），并向他呈递了一份优厚体面的方案。方案的大致内容是：由他将所谓的“狂想楼”或曰未竣工的雏形新城，批租给当局若干年期；作为对价，当局将当场支付一笔定金款项，并签约承诺按照双方议定的规划与工程规程建造楼宇，整座新城在七十年（70年）后悉数归还给斯特恩霍尔德或其法定继承人。
+
+===Original===
+Sternhold fought hard﻿—he asked for extravagant terms, and had to be brought to reason by a threat of an appeal by the Corporation to Parliament for a private Act.
+
+This sobered him, for he was never quite happy in his secret mind about his title. Terms were agreed upon, the earnest money paid, and the masons began to work. Then suddenly there was an uproar. The companies or syndicates who had leased portions of the estate grew alarmed lest this enormous undertaking should, when finished, depreciate their property. They cast about for means of opposing it. It is said﻿—but I cannot believe it﻿—that they gave secret pay to the thieves and ruffians in the cellars to fight the masons and bricklayers, and drive them off.
+
+At all events serious collisions occurred. But the Corporation was too strong. They telegraphed to London and got reinforcements, and carried the entrenchments by storm.
+
+Then, so goes the discreditable rumour, the companies bribed the masons and bricklayers, who built so badly that every now and then houses fell in, and there was a fine loss! Finally they got up an agitation, cried down the Corporation for wasting public funds, and, what was far more serious, brought high legal authority to prove that *as a Corporation* they had no power to pledge themselves to such terms as they had, or indeed to enter into such a contract without polling the whole city.
+
+===Chinese===
+斯特恩霍尔德寸步不让、锱铢必争——他狮子大开口索要离谱的苛刻条件，直到市政法团威胁要向议会提请颁布特别私法案（private Act）予以强制征用，才迫使他恢复了理智。
+
+这一招让他彻底清醒下来，因为在内心深处，他对自己对这片土地的产权权属始终耿耿于怀、心怀不安。双方最终达成了协议条款，定金付讫，石匠们随即破土动工。然而刹那间平地起风波。早前承租了该地产若干街区的各家公司或辛迪加联合体登时惊恐万分，唯恐这一庞然工程一旦大功告成，反倒会使他们手中的产业大幅贬值。他们开始四处钻营罗织阻挠对抗之策。坊间传闻——尽管我委实难以置信——声称他们暗中塞钱给地窖里的群贼恶棍，雇佣他们聚众围攻石匠与泥瓦工，并将其暴力驱逐。
+
+无论如何，现场确乎爆发了极其严重的流血冲突。然而市政法团的势力太过雄厚。他们向伦敦拍发加急电报调集增援警力，最终以雷霆万钧之势强攻攻克了暴徒盘踞的堡垒工事。
+
+随后，据那条极不光彩的传闻所述，各大公司又暗中收买行贿石匠与瓦工，教他们偷工减料粗制滥造，致使房屋时不时发生坍塌，造成了惨重的损失！最终，他们掀起了一场舆论风暴，大肆抨击痛斥市政法团挥霍公帑，更有甚者，他们还搬出了最高级别的法律权威人士，以证明市政当局*以法团身份*，根本无权许下如此这般的承诺条款，甚至在未获全城市民公投表决之前，压根儿无权缔结此类合同契约。
+
+===Original===
+This alarmed the Corporation. There were secret meetings and long faces. But if one lawyer discovers a difficulty, another can always suggest a way round the corner. The Corporation went to Parliament, and got a private Act; but they did not go as a body. They went through Sternhold, who was persuaded; and indeed it looked plausible, that by so doing, and by getting the sanction of the House of Commons, he improved his own title.
+
+Then the Corporation smiled, and built away faster than ever. In the course of an almost incredibly short time the vast plans of Sternhold were completed by the various companies, by the Corporation, and by himself; for every penny he got as premium, every penny of ground-rent, every penny from his collieries, iron furnaces, and cut-nail factories, went in bricks and mortar. It was the most magnificent scheme, perhaps, ever started by a single man. The city was proud of it. Like Augustus, he had found it brick, and left it marble.
+
+Yet, in reality, he was no richer. The largest owner, probably, of house property in the world, he could but just pay his way at his hotel. Although he had a fine country house (which old Romy had purchased) in the suburbs, he never used it﻿—it was let. He preferred a hotel as a single man because there was no trouble to look after servants, etc. He lived in the most economical manner﻿—being obliged to, in fact.
+
+Yet this very economy increased the popular belief in his riches. He was a miser. Give a man that name, let it once stick to him, and there is no limit to the fables that will be eagerly received as truth. Give a dog a bad name and hang him. Call a man a miser, and, if he is so inclined, he can roll in borrowed money, dine every day on presents of game and fish, and marry anyone he chooses. I only wish I had the reputation.
+
+===Chinese===
+这着实让市政法团惊慌失措。密谋会议接连召开，人人面如土色、愁眉不展。然而倘若一个律师寻出一处刁难症结，另一个律师便总能出谋划策绕过弯子。市政法团向议会请愿，成功获准了一道特别私法案；但他们并非以法团集体名义出面，而是假借斯特恩霍尔德之名提请。后者被说服并深信不疑；而且听上去确也合情合理——通过借此路径获取下议院（House of Commons）的法定背书，他自身对那片地产的产权凭证亦将得以巩固与确权。
+
+于是市政法团喜笑颜开，以前所未有的速度加紧营建。在一段短得近乎令人难以置信的岁月里，斯特恩霍尔德那宏伟壮阔的宏图大略，经由各家公司、市政法团以及他本人的合力推展，终于大告功成；盖因他所斩获的每一文权利金、每一文地皮租金，以及来自煤矿、炼铁高炉和机制切钉作坊的每一枚便士，统统全数倾注进了砖瓦灰浆之中。这堪称有史以来由区区一介凡人独自肇启的最为宏伟浩瀚的规划。全城皆引以为傲。正如奥古斯都大帝（Augustus）当年所言，他接手的是一座砖造的城池，留下的却是一座大理石的巨都。
+
+然而在骨感现实中，他并未因此变得更加富有。他很可能是这世间坐拥房产规模至巨的地主，但他手中的进项却仅仅勉强够支付他在旅店里的起居食宿账单。尽管他在城郊拥有一处典雅优美的乡间府邸（当年由老罗米·巴斯克特所购置），但他却从未踏足安居——那座宅子早已招租外赁。作为一个单身汉，他更乐意寄居旅馆，因为这样便省去了料理仆役雇工等繁琐杂务。他过着极尽节俭的生活——实际上，乃是迫于生计不得不尔。
+
+然而恰恰是这份寒酸节俭，反倒加深了民间凡夫对他腰缠万贯的执念。他成了人们口诛笔伐的守财奴。一旦给一个人扣上这顶名号、一旦这个恶名被粘在身上，民间便会争先恐后地将无数荒诞不经的流言神话当作真凭实据来奉若神明。欲加之罪，何患无辞；若唤作恶犬，便可缢之于树。叫一个男人为守财奴罢——只要他乐意，他便能在借贷而来的如山金银中肆意打滚，日日享用他人奉上的珍禽鲜鱼厚礼，迎娶这世间他所相中的任何意中人。我惟愿自己也能坐拥这等声名！
+
+===Original===
+No one listened to Sternhold’s constant reiteration of what was true﻿—that he was really poor. It was looked upon as the usual stock-in-trade language of a miser. His fame spread. Popular rumour magnified and magnified the tale till it became like a chapter from the Arabian Nights.
+
+After all, there was some grain of truth in it. If he could have grasped all that was his, he would have surpassed all that was said about his riches.
+
+At last the *Stirmingham Daily News* hit upon a good idea to outdistance its great rival the *Stirmingham Daily Post*. This idea was a “Life of Sternhold Baskette, the Miser of Stirmingham.” After the editor had considered a little, he struck out “miser,” and wrote “capitalist”﻿—it had a bigger sound.
+
+The manuscript was carefully got up in secret by the able editor and two of his staff, who watched Sternhold like detectives, and noted all his peculiarities of physiognomy and manner. They knew﻿—these able editors know everything﻿—that the public are particularly curious how much salt and pepper their heroes use, what colour necktie they wear, and so on. As the editor said, they wanted to make Sternhold the one grand central figure﻿—perfect, complete in every detail. And they did it.
+
+===Chinese===
+对于斯特恩霍尔德一遍又一遍反复重申的大实话——即他其实家无余财、赤贫如洗——却根本无人理睬信服。这反倒被世人视作守财奴惯用的陈词滥调与装穷遮羞布。他的赫赫威名四处传扬。民间街谈巷议对这一神话添油加醋、层层放大，直至将其渲染得犹如《一千零一夜》（Arabian Nights）中的玄奇篇章。
+
+平心而论，这流言倒也并非全无半点真实依据。倘若他真能将名下所有产业的变现价值尽数攥入掌心，其巨富程度甚至足以超越世人关于其泼天身家的一切夸张传闻。
+
+终于，《斯脱明翰每日新闻》（*Stirmingham Daily News*）想出了一个绝妙点子，用以在发行竞争中彻底击溃甩开它的宿命劲敌《斯脱明翰每日邮报》（*Stirmingham Daily Post*）。这一奇思妙想便是撰写出版一部《斯脱明翰守财奴斯特恩霍尔德·巴斯克特传》（*Life of Sternhold Baskette, the Miser of Stirmingham*）。主编略作沉吟盘算后，提笔划去了“守财奴”，改写为“资本巨擘”（capitalist）——听起来排场更为宏大气派。
+
+书稿由这位干练的主编与他手下的两名（2名）撰稿干将暗中精心罗织而成；他们如同盯梢密探一般紧紧盯住斯特恩霍尔德的一举一动，巨细靡遗地记录下他相貌举止的一切怪癖特征。他们心知肚明——这些精明能干的主编对世事无所不知——普罗大众对于其心目中的英雄人物平日撒多少盐巴和胡椒、佩戴何种颜色的领带等等细枝末节，往往抱有超乎寻常的窥探狂热。正如主编所言，他们要将斯特恩霍尔德塑造成独一无二、巍然矗立的中心风云巨擘——无懈可击，每一个细节皆丰满圆润。而他们确乎做到了这一点。
+
+===Original===
+They traced his origin and pedigree﻿—this last was not quite accurate, but near enough. They devoted 150 pages to a mere catalogue of his houses, his streets, his squares, clubhouses, theatres, hotels, railways, collieries, ironworks, nail factories, estates, country mansions, etc. They wrote 200 pages of speculations as to the actual value of this enormous property; and modestly put the total figure at “something under twenty millions, and will be worth half as much again in ten years.” They did not forget the building leases; when these fell in, said the memoir, he or his heirs would have an income of £750,000 per annum.
+
+They carefully chronicled the fact that the capitalist had never married, that he had no son or daughter, that he was growing old, or, at least, past middle age, and had never been known to recognise anyone as his relation (having, in fact, shipped the whole family to America). What a glorious thing this would be for some lucky fellow! They finished up with a photograph of Sternhold himself. This was difficult to obtain. He was a morose, retiring man﻿—he had never, so far as was known, had his portrait taken. It was quite certain that no persuasion would induce him to sit for it. The able editor, however, was not to be done. On some pretext or other Sternhold was got to the office of the paper, and while he sat conversing with the editor, the photographer “took him” through a hole made for the purpose in the wooden partition between the editor’s and subeditor’s room. As Sternhold was quite unconscious, the portrait was really a very good one. Suddenly the world was taken by storm with a “Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.”
+
+The able editor did not confine himself to Stirmingham. Before the book was announced he made his London arrangements, also with the lessees of the railway bookstalls. At one and the same moment of time, one morning Stirmingham woke up to find itself placarded with huge yellow bills (the *News* was Liberal then﻿—it turned its coat later on﻿—and boasted that John Bright had been to the office), boys ran about distributing handbills at every door, men stood at the street corners handing them to everybody who passed.
+
+===Chinese===
+他们细细考索了他的身世起源与家世谱系——虽说这后者考据得并不十分精确，却也八九不离十。他们单单为了罗列其名下房舍、街道、广场、会所、剧院、饭店、铁路线路、煤矿、铁厂、制钉厂、庄园地皮、乡间府邸等等财产目录，便耗费了整整 150 页（150 pages）篇幅。他们又挥洒了整整 200 页（200 pages），深入推算这笔滔天产业的实际资产总值；并“谦逊克制”地将最终估值定在“略低于两千万英镑（20,000,000镑），且在十年（10年）之内价值将再翻半番”。他们亦未曾遗漏营造租约；传略声称，一旦这批租约期满收回，他或其法定继承人每年将坐收高达 750,000 英镑（£750,000）的年息地租收入。
+
+他们极其详尽地载明了一桩事实：这位资本巨擘终身未娶，膝下无儿无女，如今已渐趋风烛残年，或者至少已年逾半百，且生平从未承认过任何亲眷族人（实际上，他早已将整个家族全部遣送放逐至美洲）。对于某位幸运儿而言，这该是何等天降洪福的无上荣光！作为全书压轴，他们附上了一张斯特恩霍尔德本人的亲笔肖像照。此物实乃千难万险方才求得。他生性阴郁孤僻、深居简出——据外界所知，他平生从未拍摄过肖像。毫无疑问，任凭如何巧舌如簧，也休想劝诱他端坐照相。然而这位神通广大的主编岂是轻易甘休之辈。他借故找了个由头将斯特恩霍尔德诱至报馆编辑室，趁他坐着同主编交谈之际，摄影师透过主编室与副主编室之间木板隔墙上特意凿出的暗孔，神不知鬼不觉地为他“偷拍”下了尊容。因斯特恩霍尔德浑然不觉，拍出的肖像神态自然、惟妙惟肖，端的是一张上乘之作。霎时间，天下读者皆为一则轰动通告所震撼——《斯脱明翰资本巨擘斯特恩霍尔德·巴斯克特传：其滔天财富、家世谱系考等，全书 500 页，大八开，附插图，售价 7 先令 6 便士》（*Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.*）。
+
+这位干练的主编并未将眼界局限于斯脱明翰一隅。在本书正式宣发前，他便妥善办妥了伦敦方面的发行联络，并与各大铁路书摊的承租商订立了契约。在同一时分，一天清晨，斯脱明翰市民一觉醒来，赫然发现全城上下贴满了巨幅黄色海报宣传单（《新闻报》彼时乃属自由党阵营——日后它才倒戈反水变节——当年还曾吹嘘约翰·布莱特〔John Bright〕曾亲临报馆视察指导），报童们满街飞奔向家家户户门缝里塞送传单，壮汉们则驻足于大街小巷的十字街头，向每一位过往行人手中递塞传单。
+
+===Original===
+Flaring posters were stuck up at every railway station in the kingdom; ditto in London. The dead walls and hoardings were covered with yellow paper printed in letters a foot long. Three hundred agents, boys, girls, and men, walked all over the metropolis crying incessantly “Twenty Millions of Money,” and handing bills and cards to everyone. The *Athenaeum, Saturday Review, Spectator*, and *Times*; every paper, magazine, review; every large paper in the country had an advertisement. The result was something extraordinary.
+
+The name of Sternhold Baskette was on everybody’s lips. His “Twenty Millions of Money” echoed from mouth to mouth, from Land’s End to John o’ Groats. It crossed the Channel, it crossed the Alps, it crossed the Atlantic and the Pacific. It was heard on the Peak of Teneriffe, and in the cities of India.
+
+The New York firms seized on it as a mine of wealth. The book, reprinted, was sold from the Hudson River to the Rocky Mountains, and to the mouth of the Mississippi for twenty cents. The circulation was even larger in the United States than in Britain, for there everybody worshipped the dollar. The able editor made his fortune. The book ran through thirty editions, and wore out two printing machines and three sets of type. The two gentlemen of the staff who had assisted in the compilation had a fair share, and speedily put on airs. They claimed the authorship, though the idea had certainly originated with the editor. There was a quarrel. They left, being offered higher salaries in this way:﻿—The other paper, the *Post*, though blue in principles, grew green with envy, and tried to disparage as much as possible. They offered these respectable gentlemen large incomes to cut the book to pieces that they themselves had written. No one could do it better﻿—no one understood the weak points, and the humbug of the thing so well. The fellows went to work with a will. The upshot was a little warfare between the Sternholders and the anti-Sternholders. The *News* upheld Sternhold, stuck to everything it had stated, and added more. The *Post* disparaged him in every possible way. This newspaper war had its results, as we shall presently see. For the present these two noble principled young men, who first wrote a book for pay and then engaged to chop it into mincemeat for pay, may be left to search and search into the Baskette bygone history for fresh foul matter to pour forth on the hero of Stirmingham.
+
+===Chinese===
+格外醒目惹眼的巨幅招贴画被张贴在全王国境内的每一座火车站；伦敦各处亦复如是。沿街实墙与施工围挡上糊满了印有一英尺（1英尺）见方赫赫大字的黄纸招贴。三百名（300名）男女老幼雇员与承销代理人走遍了伦敦大都会的街巷，沿途片刻不停地扯着嗓子高呼“两千万巨资！”（Twenty Millions of Money），将传单与宣传卡塞到每一位行人的手中。《雅典娜神殿》（*Athenaeum*）、《星期六评论》（*Saturday Review*）、《观察家》（*Spectator*）与《泰晤士报》（*Times*）；全英格兰的每一份报章、每一册杂志、每一本评论刊物、每一家全国大报，皆刊载了通栏广告。其引发的轰动效应堪称史无前例、不同凡响。
+
+斯特恩霍尔德·巴斯克特的大名在每个人的舌尖上传扬。他的“两千万巨资”在普罗大众口耳相传之间回荡，从天南的兰兹角（Land’s End）一路传响至海北的约翰奥格罗茨（John o’ Groats）。这声浪跨越了英吉利海峡，翻越了阿尔卑斯山脉，横渡了大西洋与太平洋。人们在特内里费峰（Peak of Teneriffe）顶听闻其名，在远东印度的重镇都会里亦交相议论。
+
+纽约的各大出版商如获至宝，视其为无尽的金矿财源。重印盗版书籍以二十美分（20美分）的廉价，从哈得孙河（Hudson River）畅销至落基山脉（Rocky Mountains），直抵密西西比河（Mississippi）出海口。该书在合众国的发行量甚至远超不列颠本土，盖因在大洋彼岸，人人皆顶礼膜拜美元金钱。那位精明能干的主编由此大发横财、腰缠万贯。全书一连加印了三十版（30版），生生磨损报废了两台印刷机与三套铅字字模。协助编纂书稿的报馆两名撰稿绅士亦分得了一大笔可观红利，随即目空一切、摆起大谱来。他们声称自己才是正牌作者，尽管全书的构思创意毋庸置疑全拜主编所赐。争执旋即爆发。他们拂袖离职而去，因另一家报社向他们抛出了更高的薪饷橄榄枝：——那家竞争对手《邮报》（*Post*）尽管在政治立场上恪守保守阵营之“蓝”（blue），此刻却嫉妒得面色发“青”（green with envy），正千方百计企图对其极尽贬损诋毁之能事。他们向这两位体面绅士开出高额酬金，让他们亲自执笔，将他们自己一手炮制的著作批得体无完肤、粉身碎骨。没有人能比他们做得更出色——没有人比他们更谙熟这桩勾当的破绽软肋与欺诈噱头所在。这两个家伙干劲十足地扑上了这桩买卖。其结果便是引发了一场“挺斯特恩霍尔德派”与“倒斯特恩霍尔德派”之间的小小鏖战。《新闻报》坚定力挺斯特恩霍尔德，不仅对先前所言坚守不移，更添枝加叶大书特书；《邮报》则施展浑身解数对其极尽攻讦贬损之能事。正如我们稍后所见，这场报界大战自会结出它的果实。眼下，且由得这两位“品行高洁、原则坚定”的年轻才俊——起初为受雇酬金撰写了捧场奇书，继而又为受雇厚金投身将其剁成肉酱齑粉——去深挖穷究巴斯克特家族的陈年旧账，搜罗出更多新鲜污秽的黑料，向这位斯脱明翰的当红英雄倾盆泼洒罢。
+
+## V / 第五章
+
+===Original===
+“The Hero of Stirmingham;” so the *News* dubbed him; so it became the fashion, either in ridicule or in earnest, to call him. People came from all parts to see him. Everyone who, on business or pleasure, came to the city, tried to lodge at the hotel where he lived, or at least called there on the chance of meeting the mortal representative of Twenty Millions Sterling. The hotel proprietor, who had previously lost money by him, and execrated his economy, now reaped a golden harvest, and found his business so large that he set about building a monster place at one side of the original premises, for he was afraid to pull it down lest the capitalist should leave.
+
+Now a curious psychological change was wrought by all this in old Sternhold’s character. Up till this period of his life he had been one of the most retiring and reserved of men, morose, self-absorbed, shrinking from observation. He now became devoured with an insatiable vanity. He could not shake off the habit of economy, the frugal manner of living, which, he had so long practised; but his mind underwent a complete revolution.
+
+It has often been observed that when a man makes one particular subject his study, in course of time that which was once clear grows obscure, and instead of acquiring extraordinary insight, he loses all method, and wanders.
+
+Something of the kind was the case with Sternhold. All his life had been devoted to the one great object of owning a city, of being the largest proprietor of houses and streets in the world. His whole thought, energy, strength, patience﻿—his entire being﻿—had been concentrated upon this end. In actual fact, it was not attained yet, for he was practically only the nominal owner; but the publication of this book acted in a singular manner upon his brain. He grew to believe that he really was all that the “Life” represented him to be﻿—i.e. the most extraordinary man the world had ever seen.
+
+===Chinese===
+“斯脱明翰的英雄”（The Hero of Stirmingham）——《新闻报》（*News*）便是这般尊奉他的；无论出于讥诮戏谑还是由衷敬仰，以这等头衔相称在城中俨然蔚然成风。天南海北的人们争相涌来一睹其尊容。凡是因公出差或游山玩水莅临此城的外客，无不挖空心思想要投宿在他常年落脚的那家小客栈，或者至少去那里登门拜谒，期冀着能有幸撞见这位“两千万英镑巨资（20,000,000英镑 / Twenty Millions Sterling）”的肉身化身。昔日曾在他身上倒贴亏本、对其刻薄抠门做派咬牙切齿的客栈掌柜，如今却坐收滚滚财源、大发横财；其客栈生意兴隆红火到了这般地步，以至于他着手在原宅邸的一侧动工兴建起一座规模骇人的庞然巨厦，盖因他生怕拆除旧舍会导致这位大资本家迁席别处。
+
+然而，凡此种种却在老斯特恩霍尔德（Sternhold）的心性之中催生出了一场奇特的心智蜕变。截至其毕生这一转折期之前，他素来是世间最为孤僻内敛、阴郁寡言、深居简出之辈，成日沉湎于自我的执念之中，对外界的注视唯恐避之不及。如今的他，却被一种贪得无厌、永难餍足的虚荣狂热吞噬殆尽。尽管他仍旧改不掉经年累月习以为常的节俭习性，以及那般寒酸寡淡的度日方式；然而他的思想观念却经历了一场彻头彻尾的翻天覆地的大剧变。
+
+世人屡有发见：当一个人倾尽心力钻研某一特定主题时，假以时日，昔日原本清晰分明之理反倒渐趋模糊昏晦；他不仅未能获取超凡绝伦的真知灼见，反倒丧失了一切章法条理，在迷途中心神涣散、不知所终。
+
+斯特恩霍尔德的光景大抵便是如此。他的一生全奉献给了那个唯一而宏伟的宿愿——坐拥一整座城邑，成为世上保有最多房舍与街道的头号大业主。他的全副心思、精力、体力、坚忍——他整个人的身心性命——全凝聚于此一夙愿之上。而在客观事实上，这一目标尚未真正企及，因他在实际上充其量不过是个挂名的挂牌业主；然而这部传记著作的面世，却在他的脑髓心智中激荡起一种不可思议的奇特反应。他渐渐深信不疑，自己当真便如那部《传记》（“Life”）所极力渲染的那般完美神圣——换言之，即成了世间有史以来见所未见的最不可思议的千古奇人。
+
+===Original===
+He attempted no state, he set up no carriage; he stuck to his old confined apartments at the hotel he had always frequented; but he lived in an ideal life of sovereign grandeur. He talked as though he were a monarch﻿—an absolute autocrat﻿—as if all the inhabitants of Stirmingham were his subjects; and boasted that he could turn two hundred thousand people out of doors by a single word.
+
+In plain language, he lost his head; in still plainer language, he went harmlessly mad﻿—not so mad that anyone even hinted at such a thing. There was no lunacy in his appearance or daily life; but the great chords of the mind were undoubtedly at this period of his existence quite deranged.
+
+He really was getting rich now. The houses he had himself completed, with the premiums paid for building leases, began to return a considerable profit. The income from his collieries and factories was so large, that even bricks and mortar could not altogether absorb it. Perhaps he was in receipt of three thousand pounds per annum, or more. But now, unfortunately, just as the fruits of his labour were fast ripening, this abominable book upset it all.
+
+There can be no doubt that the editor of the *Stirmingham Daily News*, with the best intentions in the world, dealt his Hero two mortal wounds. In the first place, he drove him mad. Sternhold spent days and nights studying how he could exceed what he had already done.
+
+===Chinese===
+他并不讲求排场威仪，亦未曾添置四轮马车；他仍旧死守在他常年落脚的小客栈里逼仄狭窄的老套间内；然而在臆想的虚空世界里，他却过着唯我独尊的帝王般的奢豪生活。他言谈举止间俨然以一国之君自居——仿佛自己便是一位独断专行的绝对专制君主，斯脱明翰的全城庶民皆为其治下臣民；他甚至夸下海口妄言，只要自己一声令下，便能教二十万人（200,000人 / two hundred thousand people）倾刻间流离失所、扫地出门。
+
+说白了，他被利令智昏、冲昏了头脑；再直白些说，他陷入了一种人畜无害的轻度疯癫——倒也未曾疯癫到教身旁任何人胆敢对此哪怕稍加微词的地步。在他的形容面貌与日常起居中，看不出分毫精神失常的癫态；然而在他此生的这一光景里，其精神世界赖以维系的宏大中枢琴弦，毋庸置疑已然全盘错乱崩析。
+
+此时此刻，他确乎是在日进斗金、真正富裕起来了。由他亲手竣工的那些房舍，连同出让营造租约（building leases）所获缴的权利金（premiums），开始带来丰厚可观的滚滚红利。源自其名下煤矿与工厂的进项是如此巨额，即便全数投入砖瓦泥灰的营造无底洞中，也无法将其消耗殆尽。他每年坐收的年息年金或许已有三千英镑（3,000英镑 / three thousand pounds），甚至犹有过之。可如今，不幸的是，正当他毕生辛劳的果实日渐熟透之际，这部作呕可憎的书卷却将这一切全盘搅成齑粉。
+
+毫无疑问，《斯脱明翰每日新闻》（*Stirmingham Daily News*）的主编纵有普天之下最为良善的由衷初衷，却实实在在地给了他心目中的这位“英雄”两记致命的重创。这其一，便是逼得他发了疯。斯特恩霍尔德成日成夜地冥思苦想，煞费心机地琢磨着该如何超越自己此前创下的伟业。
+
+===Original===
+Dressed in a workman’s garb for disguise, he explored the whole neighbourhood of Stirmingham, seeking fresh land to purchase. His object was to get it cheap, for he knew that if there was the slightest suspicion that he was after it, a high price would be asked. In some instances he succeeded. One or two cases are known where he bought, with singular judgment and remarkable shrewdness, large tracts for very small sums. He paid only one-fifth on completion, leaving the remainder on mortgage. This enabled him to buy five times as much at once as would have otherwise been possible.
+
+But there were sharp fellows in Stirmingham, who watched the capitalist like hawks, and soon spied out what was going on. Their game was to first discover in what direction Sternhold was buying in secret, then to forestall him, and nearly double the price when he arrived.
+
+In this way Sternhold got rid of every shilling of his income. Even then he might have prospered; but, as bad luck would have it, the railway, after two millions of money had been sunk on it, actually began to pay dividends of three and a half percent, then four, then six; for a clever fellow had got at the helm, and was forcing up the market so as to make hay while the sun shone.
+
+Sternhold was in raptures with railways. Some sharp young men of forty-five and fifty immediately laid their heads together, and projected a second railway at almost right angles﻿—not such a bad idea, but one likely to cause enormous outlay. They represented to Sternhold that this new line would treble the value of the property he had recently bought, extending for some miles beyond the city. He jumped at it. The Bill was got through Parliament. One half of these sharp young men were lawyers, the other half engineers and contractors.
+
+===Chinese===
+他乔装改扮成一副苦力工匠的装束，踏勘了斯脱明翰周遭的全部近郊乡野，物色可供兼并购置的崭新地皮。他的盘算便是以低廉贱价将其收入囊中，盖因他深知，一旦走漏哪怕一丝风声让人察觉是他有意染指，对方必会漫天要价。在某些地段他确乎得手了。坊间熟知的一两桩实例表明，他凭借着罕见的独到眼光与极其过人的精明老辣，仅用微不足道的微薄银钱便拿下了大片大片的地段。在交易交割结算时他仅预付五分之一（1/5 / one-fifth）现款，余款则办理抵押贷款（mortgage）。这使他能在顷刻之间购置下倘若不然绝无可能拿下的五倍（5倍 / five times）之多的宏大地界。
+
+然而斯脱明翰城中却有一批刁钻精明之徒，如苍鹰猛禽般死死盯住这位大资本家，旋即便窥探出了其中的猫腻勾当。他们的把戏便是先摸清斯特恩霍尔德正在暗中购置哪一个方位的土地，随即抢先一步捷足先登，待他闻讯赶至时，便将地价几乎翻上一番（double the price）。
+
+靠着这般折腾，斯特恩霍尔德把自己名下的每一先令（every shilling）进项全赔贴得精光。即便如此，他本仍有望飞黄腾达；然而倒霉透顶的是，那条耗费了整整两百万巨资（2,000,000镑 / two millions of money）深陷其中的铁路，竟当真开始派发股息红利了，先是百分之三点五（3.5% / three and a half percent），接着是百分之四（4% / four percent），再接着是百分之六（6% / six percent）；原来是有个手腕通天的能人执掌了舵盘大权，正竭力哄抬行情市价，以便趁着艳阳高照抓紧捞上一把（make hay while the sun shone）。
+
+斯特恩霍尔德对铁路的前景欣喜若狂、如醉如痴。城中几名四十五至五十岁（45至50岁 / forty-five and fifty）的“精明少壮之士”立刻聚首密谋，策划修建第二条与原干线几乎成直角相交的铁路支线——这构想倒不算拙劣，但却极可能引发极其浩大的开支耗费。他们向斯特恩霍尔德力陈，这条新修线路能使他近期在城郊延伸数英里范围内购置下的产业价值翻上整整三倍（3倍 / treble the value）。他对此求之不得、一口应承。法案（Bill）在议会（Parliament）顺利通过。这帮精明干练的钻营之徒，半数是诉讼律师，另一半则是工程营造师与承包商。
+
+===Original===
+Sternhold deposited the money, and they shared it between them. When the money was exhausted the railway languished. This exasperated old Baskette. For the first time in his life he borrowed money, and did it on a royal scale;﻿—I am almost afraid to say how much, and certainly it seems odd how people could advance so much knowing his circumstances.
+
+However, he got it. He bought up all the shares, and became practically owner of the new line. He completed it, and rode on the first locomotive in triumph, surrounded by his parasites. For alas! he had yielded to parasites at last, who flattered and fooled him to perfection. This was the state of affairs when the second mortal wound was given.
+
+It happened in this way. The “Life of Sternhold Baskette, Esq.,” had, as was stated, got abroad, and penetrated even to the Rocky Mountains. It was quoted, and long extracts made from it in the cheap press﻿—they had a cheap press in the United States thirty years before we had, which accounts for the larger proportion of educated or partly educated people, and the wider spread of intelligence. After a while, somehow or other, the marvellous story reached the ears of one or two persons who happened to sign their names Baskette, and they began to say to themselves, “What the deuce is this? We rather guess we come from Stirmingham or somewhere thereabouts. Now, why shouldn’t we share in this mine of wealth?”
+
+The sharp Yankee intellect began to have “idees.” Most of the cotters whom Sternhold had transhipped to America thirty years or more previous, were dead and buried﻿—that is to say, the old people were.
+
+===Chinese===
+斯特恩霍尔德把股本现银存入账户，而他们便将其瓜分殆尽。待到银钱挥霍一空，铁路工程便陷入停滞瘫痪。这教老巴斯克特（Baskette）暴跳如雷。平生头一遭，他破例举债借钱，且举债规模惊人、气派堪比帝王豪掷；——其数额之巨我甚至不敢妄加揣测，而世人在深知其虚实底细的境况下竟肯预支垫借如此庞大的巨资，亦着实令人称奇不解。
+
+然而，他终究是将这笔巨款借到了手。他将全数股份一扫而空地买断，实际上成了这条新铁路线的真正东家。他将工程修筑完工，在一众趋炎附势的寄生虫奴颜婢膝的簇拥之下，洋洋得意地乘坐在第一台试运行机车上耀武扬威。盖因——呜呼哀哉！——他终究还是向这帮寄生恶徒缴械投降了，他们极尽阿谀逢迎、阿附谄媚之能事，将他彻底玩弄于股掌之间。恰在此等局势之下，第二记致命的创伤接踵而至。
+
+其肇因原委乃是如此：正如前文所叙，那部《斯特恩霍尔德·巴斯克特阁下传》（“Life of Sternhold Baskette, Esq.”）早已流传海外，甚至远渡重洋渗透到了大洋彼岸的落基山脉（Rocky Mountains）。各大廉价报刊竞相转引摘抄、连篇累牍地大段刊载——合众国兴起廉价报业比我们足足早了三十年（30年 / thirty years），这正解释了为何彼邦受过教育或粗通文墨之人比例更高，国民开化心智的普及程度亦更为宽广。过了一些时日，不知怎的，这桩荒诞离奇的传奇逸事传到了那么一两个恰巧亦姓巴斯克特（Baskette）之人的耳朵里，他们便自言自语嘀咕起来：“见鬼，这究竟是怎么回事？我猜咱们老家多半就是斯脱明翰或者近旁那一带。既然如此，咱们凭啥不能从这座金矿富窟里分上一杯羹？”
+
+精明老辣的扬基（Yankee）心窍开始冒出了各式各样的“主意”（“idees”）。三十多年前（30多年前 / thirty years or more previous）被斯特恩霍尔德远洋遣送发配至美洲的绝大多数贫民农户，如今早已入土为安、长眠地下——换句话说，老一辈人是尽数死绝了。
+
+===Original===
+The air of America is too thin and fine, and the life too fast, for middle-aged men who have been accustomed to the foggy atmosphere and the slow passage of events in the Old Country. But it is a tremendous place for increase of population.
+
+The United States are only just a century old, and they have a population larger than Great Britain, which has a history of twenty centuries, or nearly so.
+
+So it happened that, although the old people were dead, the tribe had marvellously increased. Half who were transhipped had borne the name of Baskette. This same question was asked in forty or fifty places at once﻿—“My name is Baskette; why should not I share?”
+
+These people had, of course, little or no recollection of the deed signed by their forefathers: and if they had had a perfect knowledge, such a trifling difficulty as that was not one calculated to appal a Yankee’s ingenuity. When once the question had been asked it was repeated, and grew and grew, and passed from man to man, made its appearance in the newspapers, who even went so far as to say that the finest city in England, the very workshop of the Britishers, belonged to United States citizens.
+
+===Chinese===
+对于那些在故土旧邦（Old Country）早已习惯了浓雾重锁的阴郁气候与慢条斯理的悠缓光阴的中年人而言，美洲的空气未免太显清稀干燥，生活节奏亦过于疾风骤雨。然而，那里委实是一块繁衍人丁的绝佳宝地。
+
+美利坚合众国建国至今不过区区一个世纪（1个世纪 / a century），其人口总量却已然超越了坐拥近二十个世纪（20个世纪 / twenty centuries）悠久历史的大不列颠（Great Britain）。
+
+于是乎，尽管老一辈人已然撒手人寰，这一宗族的丁口却如奇迹般繁茂滋生。当年被远渡遣送的族人中，半数皆顶着巴斯克特（Baskette）之姓氏。在同时有四十或五十处（40或50处 / forty or fifty places）地方，人们异口同声地发出了同样的质问——“老子也姓巴斯克特；老子凭啥不能分上一份？”
+
+这帮人对于先祖当年签署的那份出让契约，自然早已抛诸脑后、毫无印象；哪怕他们对此知根知底、一清二楚，这等微不足道的区区枝节障碍，也断然吓不倒一个满腹鬼胎的扬基人（Yankee）的刁钻心窍。这疑问一旦被抛出，便被人们口耳相传、一再重申，且声势愈滚愈大，在人际间如野火般蔓延相传，继而堂而皇之地见诸报端；各大报章甚至言之凿凿、大放厥词，宣称英格兰最为繁盛壮丽的名城、英国佬（Britishers）名副其实的核心大工坊，理应悉数归属于美利坚合众国的合法公民！
+
+===Original===
+Some editor keener than the rest, or who had read the book more carefully, pointed out that the capitalist had no heirs living, that he had never been married, and no one knew to whom all this vast wealth would descend.
+
+Twenty millions sterling begging a heir! This was enough to set the American mind aflame. It was just like applying a lighted match to one of their petroleum wells.
+
+The paragraph flew from paper to paper, was quoted, conned, and talked over. Men grew excited. Presently, here and there one who considered that he had some claim began to steal off to England to make inquiries. The Cunard were running now, though they had not yet invented the “ocean highway,” by keeping to a course nothing to the north or south of a certain line. Passage was very quick, and not dear. In a little time the fact that one or two had started oozed out, then others followed, and were joined by a lawyer or so, till at last fourteen or fifteen keen fellows reached Stirmingham.
+
+Now mark the acuteness of the American mind! Instead of announcing their arrival, every one of these fellows kept quiet, and said not a word! When they met each other in the streets they only smiled. They were not going to alarm the game.
+
+===Chinese===
+某位比同侪更为机敏老练、抑或更为细致推敲过原书的主编尖锐指出：这位资本巨擘在世间并无半个后嗣活口，他平生从未成婚娶妻，谁也道不清这笔泼天的滔天财富最终将由何人承嗣继承。
+
+两千万英镑巨资（20,000,000英镑 / Twenty millions sterling）无人承祧、苦求继承人！这一惊天新闻足以点燃整个美利坚举国上下的狂热心智。这简直犹如将一根燃着的火柴径直掷入了他们本土喷涌的石油油井。
+
+这一段按语短评在各大报刊间争相疯传，被广泛引用、反复研读、街谈巷议。人们的情绪日益高涨亢奋。未几，四处便有些自认为握有承嗣资格的家伙，开始偷偷潜赴英格兰打探虚实。冠达邮轮（Cunard）彼时已开通航线，尽管他们尚未发明那条严格限定在特定航线纬度以内、不偏北亦不偏南的“远洋直航公路”（ocean highway）。航程极其迅捷，票价亦不昂贵。没过多久，有一两个人动身赴英的消息便走漏了风声，其余人旋即闻风跟进，中途又有一两个投机律师入伙加盟，直至最终足足有十四五名（14或15名 / fourteen or fifteen）精明能干的狡黠之徒浩浩荡荡抵至了斯脱明翰。
+
+且瞧瞧美利坚人的心窍是何等深沉机敏！这帮家伙非但没有大张旗鼓地宣扬抵埠，反而人人守口如瓶、不露半点声色！即便他们在街头巷尾狭路相逢，亦不过相视诡秘一笑。他们断不肯打草惊蛇、惊扰了猎物。
+
+===Original===
+These gentlemen were not long in Stirmingham before they found out that the *Stirmingham Daily Post* was a deadly enemy of old Sternhold. To the office of the second able editor they tramped accordingly.
+
+There they learnt a good deal; but in return the editor pumped something out of them, and, being well up in the matter, sniffed out their objects. He chuckled and rubbed his hands together. Here was a chance for an awful smash at the *News*.
+
+One fine morning out came a leading article referring also to several columns of other matter on the same subject, headed “The Heirs of Stirmingham.”
+
+Being Blue, you see, the *Post* affected to abominate United States’ Republicanism and all the American institutions. This article recounted the visit of the dozen or so of possible claimants, described them so minutely that no one could help recognising them, and wound up with a tremendous peroration calling upon all good citizens to do their best to prevent the renowned city of Stirmingham falling into the hands of the Yankees!
+
+===Chinese===
+这几位体面先生在斯脱明翰盘桓未久，便探知《斯脱明翰每日邮报》（*Stirmingham Daily Post*）乃是老斯特恩霍尔德的死敌对头。于是乎，他们便成群结队地径直迈向了第二位精明主编的报馆编辑部。
+
+在那里他们打探到了大批底细；然而投桃报李，主编亦从他们嘴里套出了不少口风，且因他对这桩掌故了如指掌，当即嗅探出了这帮人的图谋企图。他窃笑连连，搓动着双手。这可是给予《新闻报》（*News*）迎头痛击、叫其彻底溃败的天赐良机。
+
+一个晴朗的清晨，报纸赫然刊发了一篇社论通栏，并连带刊登了整整好几个通栏版面围绕同一主题的详细报道，大标题赫然题作：“斯脱明翰的继承人们”（The Heirs of Stirmingham）。
+
+正如诸君所知，因其政治底色属托利保守党阵营之“蓝”（Blue），《邮报》素来装出一副对美利坚合众国的共和政体及其全套美式典章制度深恶痛绝之姿态。此篇长文详尽披露了那十几名（十余名 / dozen or so）潜入城中的潜在索赔承嗣者的到访行程，对其相貌特征描写得入木三分、细致入微，教人一目了然便能将其认出；文末更以一段气势磅礴、慷慨激昂的总结陈词作结，大声疾呼全城良善顺民齐心竭力，誓死阻止名震遐迩的斯脱明翰名城沦入扬基佬（Yankees）之手！
+
+===Original===
+Such property as Sternhold’s, the article argued, was of national importance; and although the individual should not be interfered with, the nation should see that its rights were not tampered with. There was danger of such tampering, for who knew what an *infirm, old* man like Sternhold might not be led to sign by interested parties? At his age he could not be expected to possess the decision and mental firmness of earlier years. This was a cruel hit at Sternhold’s mental weakness, which had begun to grow apparent.
+
+An endeavour should be made to find an English heir, and that there was such an heir they (the staff of the *Post*) firmly believed. Two gentlemen of the staff (meaning thereby the late writers for the *News*), who had devoted some time to the matter, had made a certain important discovery. This was nothing less than the fact that Sternhold had had an uncle! This in big capital letters.
+
+An Uncle. Then followed a little bit of genealogy, in approved fashion, with dashes, lines, etc.﻿—the meaning of which was that Sternhold’s father, old Romy Baskette, had had a brother, who, when the original Will Baskette was shot, had departed into the unknown with his mother.
+
+What had become of Romy’s brother? The probability was that by this time he was dead and buried. But there was also the probability that he had married and had children. Those children, if they existed, were undoubtedly the nearest heirs of Sternhold Baskette, Esq., now residing at Dodd’s Hotel, South Street. As an earnest of the anxiety of the *Post* to preserve the good city of Stirmingham from Yankee contamination, they now offered three rewards:﻿—First, fifty pounds for proof of Romy’s brother’s death; secondly, one hundred pounds for proof of Romy’s brother’s marriage, if he had married; thirdly, one hundred and fifty pounds for the identification of his child or children. This was repeated as an advertisement in the outer sheet, and was kept in type for months.
+
+===Chinese===
+该文论证道，像斯特恩霍尔德这般庞大的滔天产业，关乎国家根本大计；尽管私人财产不应横加干预，但国家必须严加防范，确保自身合法权益不受丝毫侵蚀篡夺。而此种篡夺之险绝非危言耸听，盖因有谁能料定，似斯特恩霍尔德这般一位*年迈体衰*的老叟，会在利欲熏心的居心叵测之徒的威逼利诱下签署何等文书？以他目前的悬殊高龄，自难奢求他仍保有往昔岁月的果决魄力与沉稳心智。这是对斯特恩霍尔德已然初显端倪的心智衰朽极尽残忍刻毒的一记重击。
+
+报端呼吁，举国应当全力寻觅一位英格兰本土的合法继承人，而他们（《邮报》报馆同仁）坚信世间确有这般一位承祧之人。报馆麾下的两位先生（指的正是早先从《新闻报》倒戈叛逃的那两名撰稿人）在此事上花费了诸多心血，终于取得了一项重大发现。这惊天秘辛非同小可——原来斯特恩霍尔德当年竟有一位叔父！报端特意用特大号黑体大写字母赫然印出。
+
+一位叔父。紧接着便是按正统考据体例罗列的一小段家系谱系图，穿插着破折号、谱系引线等等——其内涵便是：斯特恩霍尔德之父、老罗米·巴斯克特（Romy Baskette），早年曾有一位亲兄弟，当年元祖威尔·巴斯克特（Will Baskette）中弹毙命之际，此人便随同其母遁入了茫茫人海、下落不明。
+
+罗米的兄弟究竟沦落何方？十有八九，此人时至今日早已作古入土。然而同样大有可能的是，他当年业已娶妻成家并育有子嗣。那些骨肉后人倘若尚在人世，毋庸置疑便是如今寄居在南街（South Street）多德旅店（Dodd’s Hotel）的斯特恩霍尔德·巴斯克特阁下无可争议的最亲近合法继承人。为昭示《邮报》竭诚捍卫斯脱明翰名城免遭扬基佬玷污侵蚀之赤忱焦灼，报馆当即开出三项重金悬赏：——其一，提供罗米之兄弟身故真凭实据者，赏银五十镑（50镑 / fifty pounds）；其二，证实罗米之兄弟确曾婚配者，赏银一百镑（100镑 / one hundred pounds）；其三，查明指认其遗腹子嗣身份者，赏银一百五十镑（150镑 / one hundred and fifty pounds）。这则告示随后作为启事刊载于外版副刊，且一连数月保留字模、连篇累牍反复刊发。
+
+===Original===
+It deserves notice as being the first advertisement which appeared in the Great Baskette Claim Case﻿—the first of a crop of advertisements which in time became a regular source of income to newspaper proprietors.
+
+When this leading article and advertisement, supported by several columns of descriptive matter and genealogies was laid on the breakfast tables of half Stirmingham, it caused a sensation. The city suddenly woke up to the fact that as soon as old Sternhold died half the place would have no owner.
+
+The Yankee visitors now had no further reason for concealment. They went about openly making inquiries. They were fêted at hotel bars and in billiard rooms. They called upon Sternhold bodily﻿—en masse﻿—forced themselves into his apartment, though, he shut the door with his own hands in their faces, shook him by the hand, patted him on the shoulder, called him “Colonel,” and asked him what he would take to drink!
+
+They walked round him, admired him from every point of view, stuck their fingers in his ribs, and really meant no harm, though their manners were not quite of the drawing-room order.
+
+===Chinese===
+这则悬赏告示值得格外予以瞩目，盖因它是举世瞩目的“巴斯克特巨额索赔案”（Great Baskette Claim Case）中见诸报端的第一则寻人广告——亦是日后如雨后春笋般涌现的大批连环广告中的先声第一炮，在日后岁月中更成了各大报社老板们旱涝保收的进项常俸。
+
+当这篇社论与悬赏通告，连同好几个版面的详尽陈述与家世谱系图，在一清早被呈递上斯脱明翰半数人家的早餐桌时，全城瞬间掀起了一阵惊涛骇浪般的轰动。整座巨邑蓦然警醒过来：原来一旦老斯特恩霍尔德两腿一蹬撒手西归，全城半壁江山的浩大产业竟将沦为无主荒产。
+
+至此，那些远道而来的扬基造访客再无遮遮掩掩、隐匿行迹之必要。他们在大街小巷公然四处寻访打听。他们在各大饭店酒吧与台球室里备受宾客奉迎款待。他们甚至结伙成群、全体出动直奔斯特恩霍尔德门下——一拥而上——尽管老头当着他们的面亲手把房门狠狠摔上，他们仍硬生生强行闯入他的居室套间，抓起他的手拼命猛握，用力拍打着他的肩膀，亲热地唤他作“上校”（Colonel），还大咧咧地嚷嚷着问他想喝点什么杯中物！
+
+他们围着他前前后后打转，从各个方位角细细端详瞻仰他的尊容，拿手指戳捅他的肋巴骨；平心而论他们倒真无半点恶意，只不过这等粗野做派实在算不上体面上流客厅里的斯文礼数。
+
+===Original===
+They cut up the old man’s favourite armchair, whittled it up, to carry away as souvenirs. They appropriated his books﻿—his own particular penholder, with which he had written every letter and signed every deed for fifty years, disappeared, and was afterwards advertised as on show at Barnum’s in New York City, as the Pen which could sign a cheque for Twenty Millions!
+
+When at last they did leave, one popped back, and asked if the “Colonel” believed this story about his *Uncle*? He was sure he had never had an uncle, wasn’t he? The old man sat silent, which the inquirer took for once as a negative, and wrote a letter to the *News*, denying the existence of Romy’s brother.
+
+Poor old Sternhold was found by the landlord, old Dodd, sitting in his chair, which was all cut and slashed, two hours afterwards, staring straight at the wall.
+
+Dodd feared he had an attack of paralysis, and ran for the nearest doctor; but it was nothing but literally speechless indignation. After a while he got up and walked about the room, and took a little dry sherry﻿—his favourite wine. But the mortal wound Number 2 had been given. Henceforth the one great question in Sternhold’s mind was his heir.
+
+===Chinese===
+他们竟抄起刀子将老头心爱的扶手靠背椅大卸八块、削下一片片碎木条，当作旅途纪念品瓜分兜走。他们擅自顺走了他的藏书——连他那支用了整整五十年（50年 / fifty years）、写下每一封亲笔信函、签署过每一桩产业契据的专属老笔杆，亦是不翼而飞；日后该物更是见诸广告，赫然陈列在纽约市的巴纳姆（Barnum’s in New York City）奇境展馆公开展示，冠名为“足以签发两千万巨资（20,000,000巨资 / Twenty Millions）支票的神笔”！
+
+待到这帮人终于闹哄哄地抽身离去时，其中一个家伙又冷不丁折返回来，探头探脑地追问这位“上校”究竟信不信关于其*叔父*的鬼话传闻？他料定自己平生压根就没什么叔父，对是不对？老人木雕泥塑般僵坐着一言不发，而这名好事之徒便擅自将其权当是一声断然否认，随即提笔给《新闻报》（*News*）投书去信一封，公然宣称老罗米的兄弟绝非实有。
+
+整整两个小时（2小时 / two hours）过后，旅店掌柜老多德（Dodd）进屋巡视，赫然发现可怜的老斯特恩霍尔德依旧呆坐在他那张被划得千疮百孔、遍体鳞伤的扶手椅上，两眼发直、死死瞪着面前光秃秃的墙壁。
+
+多德唯恐他是突发中风偏瘫，慌忙拔腿飞奔去延请最近的郎中大夫；然而这实则纯粹是气得彻头彻尾目瞪口呆、万念俱灰的无言之怒。过了好一阵子，他才挣扎着起身在屋中蹒跚踱步，抿了一小口干雪利酒（dry sherry）——这是他生平最为钟爱的琼浆。然而，第二记致命创伤（2号致命创伤 / mortal wound Number 2）已然不可逆转地深深刻下。打这往后，盘踞在斯特恩霍尔德心头挥之不去的头号心病，便唯有承嗣后嗣这一桩大事了。
+
+## VI / 第六章
+
+===Original===
+His heir! Sternhold seriously believed that he had no living relations. It is often said that poor people have plenty of children, while the rich, to whom they would be welcome, have few or none. This was certainly a case in point. The poor Baskettes, who had been shipped to America, had a whole tribe of descendants. Here was a man who, nominally at least, was the largest owner of property known, who was childless, and had already reached and exceeded the allotted age of man.
+
+Sternhold was seventy-two. He looked back and ransacked his memory. He had never heard anything of this uncle, his father’s brother; his mother’s friends were all dead. There was not a soul for whom he cared a snap of his fingers. Firstly, he had no relations; secondly, he had no friends, for Sternhold, wide as was his circle of acquaintances, had never been known to visit anyone. His life had been solitary and self-absorbed.
+
+Now, for the first time, he felt his loneliness, and understood that he was a solitary being. Who should be his heir? Who should succeed to that mighty edifice he had slowly built up? The architect had been obliged to be content with gazing upon the outside of his work only; but the successor, if he only lived the usual time, would revel in realised magnificence unsurpassed. The old man was quite staggered, and went about as in a dream.
+
+===Chinese===
+他的继承人！斯特恩霍尔德（Sternhold）确凿深信，自己在世上已无任何活着的亲眷。常言道，贫寒之家儿女成群，而求子若渴的富贵门户却往往子嗣单薄，甚至断子绝孙。此情此景委实正中其说。当年被成批运往美洲的穷巴斯克特一族（Baskettes），如今已繁衍出庞大的一整支族裔。而眼前这个名义上至少称得上天下屈指可数的头号地产巨擘，却膝下无子，且早已跨越乃至超出了常人应享的古稀天年。
+
+斯特恩霍尔德已是七十二岁（72岁）高龄。他回首前尘，搜肠刮肚地翻检着记忆。关于父亲的胞弟、这位所谓的叔父，他平生从未耳闻分毫；母亲当年的旧识亲友亦早已尽数谢世。世上没有一个活人能教他在意哪怕弹指之微。其一，他没有亲族骨肉；其二，他没有知心朋友，因为斯特恩霍尔德的泛泛之交虽广，却素来从未登门探访过任何人。他这一生孤僻独处、唯我自闭。
+
+如今，他生平头一遭感受到了彻骨的孤独，真切体认到自己不过是个形单影只的孑然孤人。该由谁来作他的继承人？又有谁能承继他苦心孤诣、步步筑起的巍峨基业大厦？这座基业的缔造构筑者，本已不得不满足于仅仅远观瞻仰其宏构的外观表象；然而那后继之人，只要能得享寻常天年寿数，便将沉醉畅享于无与伦比的实业荣华之中。这位老者委实心神大震，恍恍惚惚、浑如游走在梦幻之中。
+
+===Original===
+The idea once started, there were plenty who improved upon it. The Corporation at their meetings incidentally alluded to the matter, and it was delicately suggested that Sternhold would crown his memory with ineffable glory if he devised his vast estate to the city. Such a bequest in a few years would make the place absolutely free from taxation. The rents would meet poor’s-rates, gas-rates, water-rates, sanitary-rates, and all. One gentleman read an elaborate series of statistics, proving that the income from the property, when once the building leases fell in, would not only free the city from local, but almost, if not quite, from imperial taxation. There were many instances in history of kings, as rewards for great services, issuing an order that certain towns should be exempt from the payment of taxes for a series of years. Sternhold had it thus in his power to display really regal munificence.
+
+Other gentlemen of more radical leanings cried “Shame!” on the mere fact of one man being permitted to attain such powers. It was absurd for one man to possess such gigantic wealth, and for several hundred thousand to live from hand to mouth. The people should share it, not as a gift, but as a right; it should be seized for the benefit of the community.
+
+The Corporation people were much too knowing to talk like this. They went to work in a clever way. First, they contrived various great banquets, to which Sternhold was invited, and at which he was put in the seat of honour and lauded to the skies. Next, they formed a committee and erected a statue in a prominent place to the founder of Stirmingham, and unveiled it with immense ceremony. Certain funds had been previously set apart for the building of a public library; this being completed about that time, was named the Sternhold Institute. An open space or “park,” which the Corporation had been obliged to provide for the seething multitudes who were so closely crowded together, was called the Sternhold Public Park. Yet Sternhold never subscribed a farthing to either of these.
+
+Nothing was left undone to turn his head. His portrait, life-size, painted in oil, was hung up in the Council-hall; medals were struck to commemorate his birthday. The Corporation were not alone in their endeavours; other disinterested parties were hard at work. Most energetic of all were the religious people. Chapel projectors, preachers, church extension societies, missionary associations, flew at his throat. His letter-box was flooded; his door was forever resounding with knocking and ringing. The sound of the true clerical nasal twang was never silent in his anteroom. The hospitals came down on him flat in one lump, more particularly those establishments which publicly boast that they never solicit assistance, and are supported by voluntary contributions caused by prayer.
+
+===Chinese===
+这个念头一旦挑起，便有大批人顺水推舟、借题发挥。市政法团（Corporation）在例会上顺带提及此事，并委婉含蓄地暗示道：倘若斯特恩霍尔德能立遗嘱将自己的浩瀚地产尽数捐赠给本市，必将为其流芳千古之名冠上无上殊荣。这般一份遗赠不出数年，便能使整座市镇彻底免除一切赋税。仅凭地租房租收益，便足以充抵济贫税（poor’s-rates）、煤气费税、自来水捐、环卫捐税等一应杂捐。一位绅士朗读了一连串精详详尽的统计数据，论证道：有朝一日营造租约（building leases）期满收回，该项产业的丰厚收益不仅能使全城免除地方捐税，甚至足可免去大半乃至全部的帝国国税。历史上君王为褒奖勋劳，下诏特准某些市镇连年免纳钱粮捐税的先例不胜枚举。如此一来，斯特恩霍尔德大可展现出真正堪比帝王至尊的浩荡恩典与慷慨气度。
+
+另一些立场更为激进的绅士则高呼“可耻！”，怒斥单凭一人竟能攫取如此滔天权柄的事实本身。一个人坐拥如此骇人巨富，而数十万（数百千）黎民百姓却过着朝不保夕、饥寒交迫的日子，实乃荒谬绝伦。人民理应共享这笔财富，且绝非出于恩赐，而是基于神圣不可侵犯的权利；理当将其征收没收，以造福整个社群公社。
+
+市政法团的头面人物个个精明老练，绝不至于吐露这般言辞。他们自有一套巧妙圆滑的行事手腕。起初，他们处心积虑筹办了一场场盛大宴会，力邀斯特恩霍尔德出席，并将他奉为首席上宾，谀词如潮，将他捧上了九霄云外。接着，他们成立了一个筹备委员会，在城中最显赫的地段为这位斯脱明翰（Stirmingham）之奠基人塑立了一尊铜像，并举行了隆重繁复的揭幕盛典。早先曾有一笔专款被拨出用于筹建公共图书馆；恰在此际该馆竣工落成，便顺势冠名为“斯特恩霍尔德学院”（Sternhold Institute）。而市政法团因城内群氓摩肩接踵、拥挤不堪而不得不拨出的一块开阔空地或曰“公园”，亦被定名为“斯特恩霍尔德市立公园”（Sternhold Public Park）。然而斯特恩霍尔德对这两处举措，哪怕一文法新（farthing）也从未捐认过。
+
+为了教他忘乎所以、晕头转向，种种手腕真是无所不用其极。他那幅等身大的油画肖像被庄严悬挂于市议会大厅（Council-hall）中；当局还特意铸造纪念章以庆贺他的生辰。竭尽全力的远非仅有市政法团一家；其他看似“公允无私”的各方人马亦在紧锣密鼓地四处钻营。其中最是不遗余力、上蹿下跳的当属各色宗教界人士。小教堂策划人、布道传教士、教会拓展公会、海外传教会，如饿虎扑食般直扑他的咽喉。他的信箱被各色信函彻底淹没；他的房门终日回荡着叩门与拉铃的刺耳声响。他前厅里那股如假包换的神职特有鼻音腔调，从无一刻消停。各家慈善医院亦是一哄而上、倾巢而至，尤其是那些公开吹嘘自己从不主动募捐、全凭祈祷感召而仰赖自愿布施维持的慈善机构，更是蜂拥而至。
+
+===Original===
+The dodge is to publish the *fact* as loudly as possible. To proclaim that the institution urgently wants a few thousands is not begging. A list of all the charities that recommended themselves to his notice would fill three chapters: then the patentees﻿—the literary people who were prepared to write memoirs, biographies, etc.﻿—would have to be omitted.
+
+Now here is a singular paradox. If a poor wretched mortal, barely clothed in rags, his shoes off his feet, starring with hunger, houseless, homeless, who hath not where to lay his head, asks you for a copper, it means seven days’ imprisonment as a rogue. If all the clergymen and ministers, the secretaries, and so forth, come in crowds begging for hundreds and thousands, it is meritorious, and is applauded.
+
+Now this is worthy of study as a phenomenon of society. But these were not all. Sternhold had another class of applicants, whom we will not call ladies, or even women, but *females* (what a hateful word female is), who approached him pretty much as the Shah was approached by every post while in London and Paris.
+
+He was deluged with photographs of females. Not disreputable characters either﻿—not of Drury Lane or Haymarket distinction, but of that class who use the columns of the newspapers to advertise their matrimonial propensities. Tall, short, dark, light, stout, thin, they poured in upon him by hundreds; all ready, willing, and waiting.
+
+===Chinese===
+其中的鬼祟伎俩无非是极尽喧嚣地宣扬这一“*客观事实*”。对外大张旗鼓地宣称该机构亟需几千镑款项（数千镑），那可万万算不得乞讨。倘若要将那些拼命自荐、企图博取他青睐的慈善机构名册悉数开列出来，足可写满整整三个章节（3个章节）；而那些专利掮客、以及时刻准备替他撰写回忆录、传记等等的文人墨客，恐怕还根本轮不上列入其间。
+
+此间展现出一桩何其奇特的荒诞悖论。若是一个衣衫褴褛、赤脚无鞋、饥肠辘辘、居无定所、乃至无处枕首安歇的可怜贫民，向你讨要一枚铜子，其下场便是作为流民无赖被判处七天监禁（7天监禁）。可若是成群结队的神职教士、牧师、干事秘书之流，蜂拥而来乞求成百上千乃至数以千计的巨款，反倒成了功德无量的善举，赢得万众喝彩。
+
+这作为一种社会世相，委实值得深思体味。但这还远非全部。斯特恩霍尔德还引来了另一类请谒者——我们不愿称其为女士（ladies），甚至不愿称其为妇人（women），而只能唤作“*雌性物类*”（*females*，female 这个词是何等令人憎厌）——她们接近他的狂热架势，简直同波斯国王（the Shah）巡幸伦敦与巴黎时每趟邮班送来的各色纠缠如出一辙。
+
+各种雌性物类的小照像雪片般将他淹没。她们倒也不是什么声名狼藉的下流之流——并非出自德鲁里巷（Drury Lane）或干草市场（Haymarket）那等烟花之地的货色，而是惯于借报刊栏目刊登征婚广告以兜售其成家心愿的那一路阶层。高的、矮的、肤色黧黑的、白皙的、丰腴的、纤瘦的，成百上千（数百张小照）地朝他纷至沓来；个个准备就绪、心甘情愿、翘首以盼。
+
+===Original===
+Most were “thoroughly domesticated and musical;” some were penetrated with the serious responsibilities of the position of a wife; others were filled with hopes of the life to come (having failed in this).
+
+Some men would have enjoyed all this; some would have smiled; others would have flung the lot into the wastebasket. Sternhold was too methodical and too much imbued with business habits to take anything as a good joke. He read every letter, looked at every photograph, numbered and docketed them, and carefully put them away.
+
+Other efforts were made to get at him. He had parasites﻿—men who hung on him﻿—lickspittles. To a certain extent he yielded to the titillation of incessant laudation; and, if he did not encourage, did not repel them. They never ceased to fan his now predominant vanity. They argued that the Corporation and all the rest were influenced by selfish motives (which was true). They begged him not to forget what was due to himself﻿—not to annihilate and obliterate himself. It was true he was aged; but aged men﻿—especially men who had led temperate lives like himself﻿—frequently had children. In plain words, they one and all persuaded him to marry; and they one and all had a petticoated friend who would just suit him.
+
+Sternhold seemed very impassive and immoveable; but the fact was that all this had stirred him deeply. He began to seriously contemplate marriage. He brooded over the idea. He was not a sentimental man; he had not even a spark of what is called human nature in the sense of desiring to see merry children playing around him. But he looked upon himself as a mighty monarch; and as a mighty monarch he wished more and more every day to found not only a kingdom, but a dynasty.
+
+===Chinese===
+多数自诩“极富持家妇德且精通音律”；有的深知人妻之职分责任重大、满怀肃穆；亦有的因在今生屡遭挫败，便寄厚望于来世的天国福泽。
+
+换作旁人，有的或许会乐在其中；有的或许付之一哂；亦有的会把这一堆乱七八糟全掷入废纸篓里。然而斯特恩霍尔德行事过于严谨刻板，且早已深受商贾习惯浸染，断不肯将任何事务当作玩笑等闲视之。他拆阅了每一封来信，端详了每一帧小照，逐一编号归档，并在封签上注明摘要，仔仔细细地妥为收藏。
+
+还有人通过其他门道企图钻营接近他。他身边聚拢着一批寄生虫——死乞白赖附庸于他的帮闲——谄媚逢迎的阿谀之徒。在某种程度上，他沉湎于绵延不绝的阿谀奉承带来的虚荣快感；即便他并未刻意纵容，却也并不加以摒拒。他们无休止地煽动着他眼下已占居支配地位的虚荣心。他们辩称，市政法团以及其余诸人无一不是包藏自私图谋（事实确乎如此）。他们恳请他切莫罔顾自己应得的体面与尊严——切莫自行自绝抹煞己身的存在。他固然已届高龄，但年迈长者——尤其是如他一般素来清心寡欲、节制自律之士——老来得子者屡见不鲜。说得坦白些，他们异口同声竭力劝他续弦婚娶；而且他们人人身后，都有一位恰好极合他心意的裙钗密友。
+
+斯特恩霍尔德表面看似木然漠然、岿然不动；但实情却是，这一切早已在他心头激起了惊涛骇浪。他开始郑重其事地盘算起成婚大计。他对着这个念头反复冥思苦想。他绝非多愁善感之人；在渴望儿孙绕膝、目睹欢畅孩童嬉戏的寻常人情世故层面上，他甚至连一丝所谓的人性温情都不曾具备。然而他自视若一尊威加海内的显赫君主；而作为一国之君，他日益渴望创设的不仅是一座巍巍王国，更是一支千秋万代的帝统王朝。
+
+===Original===
+This appears to be a weakness from which even the greatest of men are not exempt. Napoleon the Great could not resist the idea. It is the one sole object of almost all such men whose history is recorded. Occasionally they succeed; more often it destroys them. Some say Cromwell had hopes in that direction.
+
+So far the parasites, the photographs, the stir that was made about it, affected Sternhold. But if he was mad, he was mad in his own way. He was not to be led by the nose; but those who knew him best could see that he was meditating action.
+
+Dodd, the landlord of the hotel, was constantly bothered and worried for his opinion on the subject. At last, said Dodd, “I think the Corporation have wasted their money.” And they had.
+
+In this unromantic country the human form divine has not that opportunity to display itself which was graciously afforded to the youth of both sexes in the classic days of Greece, when the virgins of Sparta, their lovely limbs anointed with oil, wrestled nude in the arena.
+
+===Chinese===
+这似乎是连人世间最雄才大略之士亦难以免俗的软肋。拿破仑大帝（Napoleon the Great）便抵挡不住这等执念。这几乎是青史留名的所有此类枭雄巨擘唯一汲汲以求的终极鹄的。有时他们侥幸如愿；但更多时候，这反倒招致了他们自身的覆亡毁灭。亦有人言，克伦威尔（Cromwell）当年亦曾怀有这般野心宿愿。
+
+帮闲寄生虫的巧舌、飞雪般的小照、坊间掀起的轩然大波，至此确乎深深触动了斯特恩霍尔德。然而他纵然是疯了，亦是依循他自己独断独行的方式发疯。他绝不是那种任人牵着鼻子走的角色；然而最为了解他的人已然看出，他正在暗自沉思谋划着付诸行动。
+
+旅店东家老多德（Dodd）常被人缠磨探问，纠缠不休地逼他对这一事端发表高见。最终，多德答道：“依我看，市政法团（Corporation）这回是把银钱打了水漂。”而事情确乎正是如此。
+
+在这毫无浪漫诗意的国度里，天赐如神的人体形态，断无机缘如古希腊黄金时代那般，宽仁慷慨地向青年男女展露无遗——彼时的斯巴达（Sparta）处子，娇美肢体涂抹着香油，在角力场上赤身裸体竞相搏击较量。
+
+===Original===
+The nearest approach to those “good old times” which our modern prudery admits, is the short skirts and the “tights” of the ballet.
+
+Sternhold, deeply pondering, arrived at the notion, true or false, that the wife for him must possess physical development.
+
+This is a delicate subject to dwell on; but I think he was mistaken when he visited the theatres seeking such a person. He might have found ladies, not *females* nor women, but ladies in a rank of life nearer or above his own, who exulted in the beauty of their form, and were endowed with Nature’s richest gifts of shape. But he was a child in such a search: his ideas were rude and primitive to the last degree. At all events, the fact remains.
+
+It was found out afterwards that he had visited every theatre in London, but finally was suited on the boards of a fourth-rate “gaff” in Stirmingham itself.
+
+===Chinese===
+至于我们现代这般拘泥迂腐的道貌岸然所能容忍的最接近昔日“淳朴古风”之物，莫过于芭蕾舞团（ballet）的短裙与紧身连衣裤（“tights”）。
+
+斯特恩霍尔德在深思熟虑之后，得出了一条无论真伪虚实的执念：适合他作妻室之人，体格骨相必须极其健硕丰盈、发育健全。
+
+这本是一桩难以启齿、不便细表的微妙话题；但我以为，他出入各处剧场寻觅此等佳人，委实是打错了算盘。他本可在身家地位与他相仿乃至凌驾于他之上的阶层中，物色到真正的名媛淑媛——既非“*雌性物类*”，亦非庸碌凡妇，而是身怀造化所赐的最曼妙体态、以自身形体之健美为荣的高贵女士。然而在这等求索搜寻上，他懵懂宛若稚童：其念头委实粗鄙原始到了极点。但无论如何，事实已然铸定。
+
+事后人们才查明，他曾将伦敦的各大剧场悉数踏遍，但最终让他称心如意的，却是在斯脱明翰（Stirmingham）本地一家四等廉价杂耍小剧场（fourth-rate “gaff”）的舞台板木上。
+
+===Original===
+There was a girl there﻿—or rather a woman, for she was all five-and-twenty﻿—who was certainly as fine a specimen of *female* humanity as ever walked. Tall, but not too tall, she presented a splendid development of bust, torso, and limbs. Her skin was of that peculiar dusky hue﻿—not dark, but dusky﻿—which gives the idea of intense vitality. Her eyes were as coals of fire﻿—large, black, deep-set, under heavy eyebrows. Her hair at a distance was superb﻿—like night in hue, and glossy, curling in rich masses. Examined closer it was coarse, like wire. Her nose was the worse feature; it wanted shape, definition. It was a decided retroussé, and *thick*; but in the flush of her brilliant colour, her really grand carriage, this was passed over. Her lips were scarlet, and pouted with a tempting impudence.
+
+This was the very woman Sternhold sought. She was vitality itself impersonified. He saw her, offered his hand, and was instantly accepted. He wished her to keep it quiet; and notwithstanding her feminine triumph she managed to do so, and not a soul in Stirmingham guessed what was in the wind.
+
+Sternhold went to London, got a special licence, and the pair were married in Sternhold’s private apartments at his hotel in the presence of three people only, one of whom was the astounded Dodd. They left by the next train for London, where the bride went to Regent Street to choose her trousseau, with her husband at her side.
+
+===Chinese===
+那里有一个姑娘——或者更确切地说是位妇人，因为她足有二十五岁（25岁）年纪——委实称得上人世间行走的最绝妙的一具“*雌性*”人类标本。她身材颀长而不失适度，胸脯、腰肢与四肢展现出极其惊人的丰腴健硕。她的肌肤呈现出一种独特的微暗蜜色——并非黧黑，而是那种透着勃勃蓬勃生命力的暗沉光泽。她的双眸宛如灼灼燃烧的炭火——在浓黑粗重的双眉之下，乌黑硕大、深邃逼人。远远望去，她的一头秀发堪称绝美——色泽如黑夜般深邃，油光水滑，卷曲成丰盈浓密的瀑布。走近细瞧，发丝却粗糙生硬，粗粝宛若铁丝铜线。她的鼻子是容貌上最逊色的败笔；缺乏清晰的轮廓线条。那鼻梁显见是朝天翘鼻（retroussé），且生得*粗拙肥大*；但在她那明艳照人的瑰丽气色与委实威严大气的仪态风姿映衬下，这一缺憾倒也教人忽略不计了。她的双唇猩红鲜艳，微微嘟起，透着一股撩人勾魄的放肆与泼辣。
+
+这正是斯特恩霍尔德梦寐以求的女人。她简直是蓬勃旺盛的生命力本尊的化身。他见到了她，当面向她求婚，立时便得到了首肯应允。他嘱咐她务必守口如瓶、秘而不宣；尽管她难掩身为女人的狂喜得意，却终究按捺克制住了，致使整个斯脱明翰（Stirmingham）竟无一人能察觉出究竟起了一场怎样的风云变故。
+
+斯特恩霍尔德亲赴伦敦，取得了一份特别结婚许可证（special licence）；两人就在斯特恩霍尔德所居旅店的私宅套间里喜结连理，当场见证的仅仅只有三人（3人），其中之一便是目瞪口呆的老多德（Dodd）。随后他们搭乘下一趟列车赶往伦敦；新娘在丈夫的陪伴下前往摄政街（Regent Street），精心挑选采办她的新婚嫁衣与行头（trousseau）。
+
+===Original===
+Not a bell was rung in Stirmingham. The news spread like wildfire, and confounded the city. People gathered at the corners of the streets.
+
+“He is certainly mad,” they said. Most of them were in some way disappointed.
+
+“He may be,” said a keener one than the rest; “he may be﻿—but *she* is not.”
+
+===Chinese===
+斯脱明翰（Stirmingham）没有敲响哪怕一声婚庆钟声。消息却如野火燎原般迅疾传开，令全城上下瞠目结舌、陷入一片混乱愕然。人们三五成群聚在街头巷尾议论纷纷。
+
+“他当真是疯透了，”人们说道。他们当中的绝大多数人心中都或多或少感到了失望与沮丧。
+
+“他或许是疯了，”人群中一个比旁人更为老辣精明的人说道，“他或许真疯了——可*她*却精明清醒得很哩。”
+
+## VII / 第七章
+
+===Original===
+Lucia Marese, now Mrs. Sternhold Baskette, was the daughter of an Italian father and an English mother, and had a tolerably accurate acquaintance with Leicester Square and Soho. She was not an absolutely bad woman in the coarsest sense of the term﻿—at least not at that time, she had far too much ambition to destroy her chance so early in life. Physiologists may here discuss the question as to whether any latent trace of the old gypsy blood of the Baskettes had in any way influenced Sternhold in his choice. Ambitious as she was, and possessed of that species of beauty which always takes with the multitude, Lucia had hitherto been a failure. Just as in literature and in art, the greatest genius has to wait till opportunity offers, and often eats its own heart in the misery of waiting, so she had striven and fought to get to the front, and yet was still a stroller when Sternhold saw her. She knew that if only once she could have made her appearance on the London boards, with her gorgeous beauty fully displayed, and assisted by dress and music, that she should certainly triumph. But she could not get there.
+
+Other girls less favoured by Nature, but more by circumstance, and by the fickle and unaccountable tastes of certain wealthy individuals, had forestalled her, and she stored up in her mind bitter hatred of several of these who had snubbed and sneered at her.
+
+The fairy prince of her dream, however, came at last in the person of an old man of three score years and ten, and she snapped him up in a trice. No doubt, like all Stirmingham, she entertained the most fabulous ideas of Sternhold’s wealth.
+
+===Chinese===
+露西娅·马雷斯（Lucia Marese），如今已成为斯特恩霍尔德·巴斯克特夫人（Mrs. Sternhold Baskette），其父是意大利人，其母是英格兰人，她对莱斯特广场（Leicester Square）与苏豪区（Soho）可谓了如指掌。若从最粗鄙的字面涵义而言，她倒也算不上一个彻头彻尾的坏女人——至少在彼时彼刻还算不上，她野心勃勃，绝不至于在年华正盛之时便早早断送自己的大好机缘。生理学者或可于此探讨一番：巴斯克特家族昔日那缕潜藏的吉普赛（gypsy）血脉，是否在冥冥中左右了斯特恩霍尔德的择妇之选。尽管她野心勃勃，且兼具一种在庸常大众中极具蛊惑与倾倒之力的姿色，但在此之前，露西娅的人生却始终是一场彻头彻尾的失败。正如在文学与艺术的殿堂里，即便是不世出的绝顶天才，亦须苦候良机降临，且往往在焦灼难熬的苦待中噬咬煎熬着自己的心扉；她同样苦苦挣扎拼搏，力求出人头地、跻身前列，然而直至斯特恩霍尔德撞见她时，她却依旧不过是个江湖流浪艺人（stroller）。她深知，哪怕只要有那么一回，自己得以登上伦敦的舞台板木，在她那艳光四射的瑰丽姿色展露无遗、且得益于华服锦衣与曼妙乐韵的烘托加持之下，她必能一举功成、名动四方。然而，她却始终无法跨进那道门槛。
+
+其他姿容远逊于她、却蒙际遇青睐有加的姑娘们，得益于某些富豪大贾那反复无常、不可捉摸的癖好偏心，早已抢占先机、捷足先登；而对于其中几位曾对她冷眼相待、冷嘲热讽之人，她心底积郁着刻骨铭心的怨毒仇恨。
+
+然而，她梦境中的童话王子（fairy prince），最终降临时却化作了一位已届古稀之年（七十岁 / 70岁）的古稀老朽，而她转瞬之间便将他一口咬定、一把攥入了手心。毫无疑问，正如整个斯脱明翰（Stirmingham）的寻常百姓一样，她对斯特恩霍尔德那富可敌国的身家资财，同样抱有着荒诞玄奇、宛若天方夜谭般的无限遐想。
+
+===Original===
+These dreams were destined to be rudely shattered. She seems to have had pretty much her own way at first. Doubtless the old man was as wax in her hands, till his former habits began to pull at him. She had one good trait at all events, if it could be called good﻿—the first use she made of her new position was to provide for her family, or rather for the only member of it in England.
+
+This was Aurelian Marese, her brother, who must have been a man of some talent and energy, for despite all obstacles of poverty he contrived to pass his examination and obtain a diploma from the College of Surgeons. He came to Stirmingham, and with the assistance of Sternhold’s purse set up as a mad doctor, in plain parlance, or in softer language, established a private lunatic asylum. Oddly enough, it would seem that notwithstanding the immense population of the city, there was not till that time any establishment of the kind in the place, and the result was that Aurelian prospered. He certainly was a clever fellow, as will be presently seen, though some fancy he overreached himself. When at last Sternhold, worn out with the unwonted gaieties into which Lucia plunged him, showed unmistakable signs of weariness, and desired to return to Stirmingham, she yielded with a good grace. She reckoned that he could not last long, and it was her game to keep him in good temper; for she had learnt by this time that he had the power to dispose of his property just as he chose.
+
+We can easily imagine the restlessness of this creature confined in the dull atmosphere of three or four rooms at Dodd’s Hotel, South Street. But she bore it, and to her it was a species of martyrdom﻿—the very reverse of what she had pictured.
+
+===Chinese===
+这等迷梦注定要被无情击得粉碎。起初，一切似乎完全由着她随心所欲、予取予求。毫无疑问，在老头子昔日根深蒂固的宿习重新发作拉扯之前，他在她手里软如揉面蜡丸、任凭摆布捏弄。但无论如何，她身上至少尚存一桩美德——倘若那亦可称之为美德的话——她利用自身崭新地位所做的头一桩事，便是扶持顾念自己的骨肉至亲，或者更确切地说，是顾念她在英格兰仅有的唯一骨肉。
+
+此人便是她的胞兄奥勒利安·马雷斯（Aurelian Marese），他显见颇具才干与魄力，因其冲破赤贫的重重阻碍，设法通过了严苛考核，并从外科医师学院（College of Surgeons）斩获了行医文凭。他来到了斯脱明翰，在斯特恩霍尔德金囊钱袋的鼎力资助下，说得粗白些，当起了一名专治疯癫的“疯医”（mad doctor）；或者换句更为委婉雅致的说辞，创办了一所私立疯人院（private lunatic asylum）。颇为离奇的是，尽管全城市民人口浩瀚繁盛，直至彼时城中竟从未设立过任何同类机构，结果奥勒利安自然财源广进、大发横财。他委实是个精明过人的狠角色，后文便可分晓，尽管亦有人认定他最终聪明反被聪明误。当斯特恩霍尔德终于被露西娅拖入的连番反常狂欢折腾得精疲力竭、显露出无可掩饰的厌倦倦态并渴望重返斯脱明翰时，她通情达理地顺承了下来。她盘算着老头子命不久矣、撑不了多久，而哄得他心平气和正是她眼下的算盘手腕；因为此时她已然探明：斯特恩霍尔德全权拥有按照自身意愿随意处置、支配遗产的绝对权柄。
+
+不难想见，将这样一尊尤物幽闭禁锢在南街（South Street）多德旅店（Dodd’s Hotel）那三四间（3-4间）沉闷窒息的居室套间之内，她是何等的心浮气躁、坐立难安。然而她却硬生生忍耐了下来；对她而言，这无异于一种饱受折磨的受难殉道——与她昔日勾勒的锦绣图景委实天差地别、南辕北辙。
+
+===Original===
+After a while, as time went on, whispers began to fly about﻿—people elevated their eyebrows and asked questions under their breath, exchanged nods and winks. The fact was apparent; Sternhold could scarce contain himself for joy. There was an undoubted prospect of The Heir. The old man got madder than ever﻿—that is, in the sense of self-laudation. He could not admire himself sufficiently. The artful woman played upon him, you may be sure; at all events there was a deed of gift executed at this time conveying to her certain valuable estates lying outside the city, and tolerably unencumbered. Why she came to select those particular estates which were not half so valuable as others she might have had, was known only to herself then; but doubtless Aurelian had heard about the Yankee claims, and advised her to take what was safe. These estates were, in fact, bought with old Romy’s money made by the nail factory, and were quite apart from the rest.
+
+About this time, also, Sternhold left Dodd’s Hotel. This was another evidence of her power over him. The best joke was, that although there was old Romy’s country mansion about five miles from Stirmingham, although Sternhold had since purchased four other mansions, and had nominally street upon street of houses in the town, he had not a place to take his wife to. He was obliged to rent one of his own houses of the company who had built it on a building lease.
+
+Mrs. Sternhold now had her great wish gratified to some extent. She was the observed of all observers. They tell you tales now in Stirmingham of her extravagance, and the lengths she went. Her carriages, her horses, her servants, her dinners, parties, and whatnot, were the one topic of conversation. Even old-fashioned, straitlaced people found their objections overcome by curiosity, and accepted her invitations.
+
+===Chinese===
+随着光阴流转，没过多久，私语流言便四下暗暗传开——人们挑起眉毛，压低嗓门私下探问，彼此频频点头递眼色。事实已然昭然若揭；斯特恩霍尔德欣喜若狂，简直难以自持。盼来“*继承人*”（The Heir）的前景已确凿无疑。老头子比以往任何时候都更加发疯——自然是指在自吹自擂、自命不凡的层面上。他对自身的赞叹与崇拜委实无以复加。你尽可笃信，那个诡计多端的妇人自然趁机极尽玩弄摆布之能事；无论如何，正是在此时期，一份赠予契据（deed of gift）正式签署生效，将坐落于城郊外的若干处价值不菲、且几乎无抵押债务纠葛（unencumbered）的产业正式转让至她名下。至于她当初何以偏偏挑中那几处价值不及她唾手可得的其他产业一半的庄产，彼时除她自己之外无人知晓内情；但毫无疑问，奥勒利安必定早已耳闻美洲佬索赔（Yankee claims）的风声，因而力劝她稳扎稳打、专挑万无一失之产。事实上，这几处地产乃是用老罗米（old Romy）昔日开办制钉厂（nail factory）积攒下的家底购置的，与其他所有产业彻底分割独立。
+
+亦大致在此际，斯特恩霍尔德迁出了多德旅店。这无疑是她彻底掌控驾驭他的又一铁证。最为讽刺荒唐的笑话在于：尽管城外约五英里（5英里）处便坐落着老罗米的那座乡间宅邸，尽管斯特恩霍尔德此后又接连购下了另外四座宅邸（4座宅邸），且名义上更坐拥城内一条又一条街巷的鳞次屋舍，他却竟找不出一处现成宅院可以安顿自己的娇妻。他反倒不得不从一家凭借营造租约（building lease）承建该处的营造公司手里，转租下一栋原本属于他自己的房产。
+
+斯特恩霍尔德夫人（Mrs. Sternhold）眼下在相当程度上终于遂了心愿。她成了众目睽睽、万众瞩目的焦点风云人物（the observed of all observers）。直至今日，斯脱明翰城中仍流传着关于她当年穷奢极欲、肆意妄为的各色掌故。她的驷马华车、高头骏马、成群仆役，她的豪门盛宴、社交派对以及林林总总的排场，成了满城茶余饭后唯一的谈资话柄。甚至连那些抱残守缺、拘谨严苛的守旧古板之辈，内心的成见亦全被难耐的猎奇好奇心所压倒，纷纷欣然领受了她的盛宴邀约。
+
+===Original===
+Old Sternhold was never visible at these gatherings; but he rejoiced in them. He was proud of his wife. He looked upon her as a prodigy. He gave her the reins. But personally he practically returned to his old habits. He still retained his old apartments at Dodd’s; and there he might be found, at almost all hours, sitting at his desk, and eagerly, joyously receiving every visitor who came to tell him of some fresh extravagance, some fresh frolic of his wife’s!
+
+How was all this expenditure supported, since his actual income was so small? By a series of loans, which there were always men ready to offer, and whose terms Sternhold always signed. Once or twice he did remonstrate, but darling Lucia went into tears, and her brother Aurelian assured him that, in her state of health, any vexation was dangerous, etc. Aurelian, through the Sternhold connection, was now a fashionable physician.
+
+At last the event happened, and a son was born. The memory of the week succeeding that day will not soon pass away in Stirmingham.
+
+===Chinese===
+老斯特恩霍尔德在这些奢华盛会中从未露面；但他却为此由衷欢欣鼓舞。他以自己的娇妻为荣。他将她视若世间奇才神物（prodigy）。他将缰绳全盘交到了她手心里。然而就他个人而言，实际上却完完全全回归到了往昔的旧日习气之中。他依然保留着多德旅店里的旧日寓所套房；在几乎任何时刻，人们都能见他枯坐在书桌前，满怀热切、欢天喜地迎接着每一位登门来访者——只为听他们津津乐道地讲述爱妻又添了哪桩惊世骇俗的挥霍、又闹出了什么新奇放纵的胡闹！
+
+既然他的实际进项现银如此微薄拮据，这般滔天开销究竟从何维系支应？纯凭一笔接一笔的高利借贷——而世上总不乏急不可耐奉上巨款的金主，且无论对方开出何等严苛条款，斯特恩霍尔德一概照签不误。他曾有一两回出言劝阻规谏，可心肝宝贝露西娅立时便泪如雨下，而其胞兄奥勒利安更信誓旦旦向他保证：以妹妹眼下的身孕贵体，哪怕丝毫烦忧抑郁皆危及母子性命云云。凭借同斯特恩霍尔德的这层裙带姻亲关系，奥勒利安如今已摇身一变，跃升为名噪一时的顶流名医（fashionable physician）。
+
+翘首以盼的盛事终于破土降临，一名男婴呱呱坠地。紧随诞辰之后的那整整一周（1周）疯狂记忆，在斯脱明翰（Stirmingham）漫长岁月中久久难以磨灭。
+
+===Original===
+Old Sternhold, himself a most temperate man, declared that he would make everyone in the city tipsy; and he practically succeeded. He had barrels of ale and gallons of spirits and wine offered free to all comers at every public-house and tavern. He had booths erected in an open field just outside the town, for dancing and other amusements, and here refreshments of all kinds were served out gratis.
+
+The police were in despair. The cells overflowed, and would hold no more, and the streets reeled with drunken men, and still more drunken women.
+
+This saturnalia reigned for four days, and would soon have culminated﻿—at least, so the police declared﻿—in a general sack of the city by the congregated ruffians. A detachment of dragoons was actually sent for, and encamped in Saint George’s Square, with their horses and arms ready at a moment’s notice. But it all passed off quietly; and from that hour Sternhold, and more particularly the infant son, became the idol of the populace.
+
+They still look back with regret to those four days of unlimited licence, and swear by the son of Sternhold.
+
+===Chinese===
+老斯特恩霍尔德本人素来清心寡欲、节制自律，此际却对天宣告：他要让全城每一个活人都酩酊大醉；而事实上他几乎当真办到了。他在城中每一处酒肆客栈与酒馆里，备足成桶的麦芽浓啤与数不尽加仑（加仑 / gallons）的烈酒美酿，向所有登门过客一概无偿免费倾囊供饮。他还在城郊紧挨的一片开阔旷野上搭建起连绵篷摊棚舍，专供市民歌舞狂欢与嬉戏游乐，场内各色茶点酒馔同样一律免费随意享用。
+
+治安巡警个个陷入绝望。巡捕房班房牢房彻底人满为患、挤得水泄不通，街头巷尾尽是东倒西歪的醉汉，以及醉态更甚、疯癫失仪的醉妇。
+
+这场仿若古代农神节（saturnalia）的滔天狂欢整整肆虐了四天（4天）；且据警署巡捕房笃称，若再任其演变下去，必将不可收拾地演化为聚啸恶徒对整座城镇的一场大劫掠。当局甚至紧急调遣来一队龙骑兵（dragoons），进驻扎营在圣乔治广场（Saint George’s Square），战马全副披挂、刀枪利刃在手，随时准备受命出击。然而狂欢终究风平浪静地散场收束；自那一刻起，斯特恩霍尔德——尤其是那刚落草的娇儿男嗣——便一跃化作全城万千黎民心目中顶礼膜拜的偶像。
+
+岁月迁流，人们追忆起那肆无忌惮、无法无天的四天（4天）黄金岁月，至今仍满怀唏嘘眷恋，并以斯特恩霍尔德之子的名号赌咒起誓。
+
+===Original===
+This boy was named John Marese Baskette, but was always called Marese. Singularly enough, the birth of this child, which one would have prophesied would have completed the hold Lucia had over the father, was the beginning of the difficulties between them. It began in his very nursery. Proud of her handsome figure, and still looking forward to popular triumphs, Lucia flatly refused to nurse the infant herself.
+
+This caused a terrible quarrel. Old Sternhold had old-fashioned ideas. But there is no need to linger on this. Lucia, of course, had her own way, and Sternhold retired to sulk at Dodd’s Hotel. From that time the chink widened, and the mutual distrust strengthened.
+
+There never was any real doubt that the boy was legitimate; but some devil whispered the question in Sternhold’s mind, and, he brooded over it. I say some devil, but, in actual fact, it was one of those parasites who have been once or twice alluded to. Is there anything that class will stop at in the hope of a few formal lines in a rich man’s will?
+
+===Chinese===
+这名男童取名约翰·马雷斯·巴斯克特（John Marese Baskette），但平日里人人始终唤他马雷斯（Marese）。颇为诡谲的是，世人本料定这孩子的降生必将彻底坐实露西娅对老父的绝对掌控，然而它却恰恰成了两人之间嫌隙龃龉的开端。纷争最初竟是在育婴房（nursery）里爆发的。露西娅对自身婀娜健美的曼妙体态顾惜自矜，且心底仍痴心妄想重返舞台博取万人欢呼喝彩，因而断然拒绝亲自给婴儿哺乳喂奶。
+
+此事挑起了一场惊心动魄的大争吵。老斯特恩霍尔德秉持的是保守正统的陈腐旧念。但对此等腌臜琐细无须过多赘述。露西娅自然独断专行、得偿所愿，而斯特恩霍尔德则愤懑退避回多德旅店（Dodd’s Hotel）暗自生闷气。从那一刻起，两人之间的裂痕愈扯愈深，彼此的猜忌防范与不信任亦与日俱增。
+
+这男童系老夫亲生骨肉、明媒正娶之嫡嗣，原本确凿无疑、无可置疑；然而却有某个恶魔悄悄在斯特恩霍尔德心头吹风起疑，而他竟当真对此暗自翻覆盘算、郁结于心。虽云恶魔作祟，但实则不过是前文曾一两度提及的那些逢迎谄媚的帮闲寄生虫之一。为了能教那大富巨贾在遗嘱上为自己哪怕草草添上几行冠冕堂皇的遗赠字句，这帮市侩小人又有什么伤天害理的勾当做不出来？
+
+===Original===
+It was their game to destroy Lucia. The plan was cunningly formed. As if by accident, passages in Lucia’s previous life, when she was a stroller, were alluded to in Sternhold’s presence.
+
+He grew excited, and eager to hear more; to probe her supposed dishonour. The parasites distinctly refused; it was too serious a matter. Still, if he wished to hear﻿—it was common talk﻿—all he had to do was to go into the billiard rooms. Some of the fellows there did not know him by sight, and they were sure to talk about it.
+
+Sternhold went. Of all the sights in the world, to see that old man making a miserable attempt to play billiards while his ears were acutely listening to the infamous tales purposely started to inflame him, nothing could be more deplorable. The upshot was he grew downright mad, but not so mad that anything could be done with him. He watched over Lucia like a hawk. She could not move; her life became really burdensome.
+
+===Chinese===
+毁掉露西娅乃是他们处心积虑的如意算盘。这条毒计构思得不可谓不奸刁诡秘。他们看似漫不经心、随口偶提，屡屡当着斯特恩霍尔德的面，闪烁其词地影射露西娅早年身为江湖戏子流浪街头时的风流过往。
+
+他心神大乱、焦虑若狂，急不可耐想要探听更多隐情内幕；直欲刨根问底彻查爱妻所谓的不贞污名。那些帮闲之徒却摆出一副决绝推脱的姿态，推说此事关乎体面名节，干系委实过于重大。不管怎样，倘若老东家执意想探个究竟——反正坊间早已传得沸沸扬扬——他只需屈驾踱进弹子房（billiard rooms）坐坐便知。那里的某些家伙并不识得他的尊容相貌，彼此聚在一起必定少不了闲言碎语。
+
+斯特恩霍尔德当真去了。普天之下的一切可悲光景之中，目睹一位行将就木的古稀老朽，一边笨拙不堪、滑稽可怜地装模作样摆弄着弹子球杆，一边侧耳屏息、全神贯注偷听着旁人专为挑拨激怒他而故意编造散播的秽语丑闻——再没有比这更加令人心酸扼腕、悲哀凄怆的惨象了。其结局便是他彻底被逼得走火入魔、狂乱发疯，但又并未疯到足以令人将他强行依法管束或送医收容的地步。他如鹰隼捕食般对露西娅严密盯梢、寸步不离。她简直动弹不得、插翅难飞；她的日子变得真真切切苦不堪言、重负难当。
+
+===Original===
+It must be remembered that at that time she really was, though wild enough in blood, perfectly stainless in fact. The temper in the woman was long restrained. In the first place, she wanted his money; in the next place, there was her son, whom she loved with all the vigour of her nature. She bore it for a year or two, then the devil in her began to stir.
+
+Old Sternhold, who had watched and inquired hour by hour all this time, had found nothing wrong; but this very fact was turned against her by those devils, his lickspittles. They represented that this was part of her cunning﻿—that she had determined he should have no hold upon her, in order that her son might inherit. They reminded Sternhold that, although he could not divorce her, he could alter his will. Here they rather overshot the mark, because he began to reflect that if he cut off his son the old question would arise﻿—To whom should he leave his city, as he called it?
+
+The miserable dilemma haunted and worried his already weakened brain and body till he grew a shadow, and Lucia had hopes that he would die. But he did not; in a month or two the natural strength of his constitution brought him round.
+
+===Chinese===
+必须谨记的是，在彼时彼刻，她骨子里流淌的血液纵然野性难驯，在实情上却委实冰清玉洁、毫无污点瑕疵。这妇人内心的烈性脾气隐忍按捺了许久。其一，她图谋他的万贯家产；其二，她膝下尚有稚子，她正以造化赋予她的全部炽烈本性倾心疼爱着这个儿子。她这般硬生生熬过了一两年（1-2年）；随后，潜藏在她心底的恶魔终于按捺不住、蠢蠢欲动起来。
+
+在这期间，老斯特恩霍尔德终日每时每刻严密窥伺、四处暗查，却始终查不出半点纰漏蛛丝马迹；然而这无可挑剔的铁证事实，反倒被那帮恶魔化身的阿谀小人转变为反戈一击的构陷借口。他们进谗言道，这恰恰彰显了此妇的心机狡狯——她打定主意绝不教老头子抓住哪怕一丝把柄，为的便是教她的宝贝儿子能顺理成章承袭万贯家财。他们提醒斯特恩霍尔德道：即便他无法休妻下堂、解除婚约，但他却握有全权随意修改遗嘱。这一回小人们未免有些聪明过度、弄巧成拙；因为他转念一想：若是自己当真将亲生骨肉一笔勾销、剥夺其继承权，那昔日的梦魇死结便将卷土重来——他这所谓的整座宏伟“城市”，究竟该托付留给何人？
+
+这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽赢弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
+
+===Original===
+All this time Lucia was in dread about his will. Aurelian astute and cunning as he was hardly knew what to advise or how to act. He had his spies﻿—for he was wealthy now to a certain degree, and could afford it. He had his strong suspicions that some of the companies who had leased the property for building had a hand in the persecution of Lucia, and in the inflammation of Sternhold’s jealousy. It was certainly their interest to get the boy disinherited. Aurelian began to grow seriously alarmed. Sternhold was stronger and better﻿—perhaps if he had had Aurelian for physician he would not have recovered so fast; but with his distrust of Lucia, came an equal distrust of her brother, and he would not acknowledge him.
+
+Aurelian looked at it like this: Sternhold was now about seventy-five, and had no organic disease. His father, Romy, had lived to a ripe old age; his grandfather, the basket-maker, though shot in the prime of life, came of a hardy, half-gypsy stock. The chances were that Sternhold, with all the comforts that money could buy, would live another ten years. This very worry, this jealousy, by keeping his mental faculties alive, might contribute to longevity. In ten years, in a year, in a month, what might not happen?
+
+His greatest fear was in Lucia herself, who had shown signs of late that she must burst forth. If she did, and without his being near her, there was no knowing what indiscretion she might not commit. It was even suspicious that Sternhold had recovered. It looked as if he had made up his mind, and had signed a will averse to Lucia’s interest and his son’s﻿—had settled it and dismissed it. This was a terrible thought, this last. When he suggested the possibility of it to Lucia, you should have seen her. She raved; her features swelled up and grew inflamed; her frame dilated; her blood seemed as if it would burst the veins: till at last she hissed out, “I’ll kill him!” and fell fainting.
+
+Aurelian determined one point at once. There must be no more delay; action was the order. But what? Suppose the worst. Suppose the will already made, and against Lucia’s interests, what was the course to be taken? Why, to accumulate evidence to invalidate it. *Prove him mad!*
+
+===Chinese===
+在此期间，露西娅始终对老头的遗嘱提心吊胆、惶惶不可终日。胞兄奥勒利安（Aurelian）纵然深谋远虑、狡黠机敏，一时亦不知该作何谋划、如何行事。他暗中布下了自己的耳目斥候——因为他如今亦积攒下了颇为丰厚的身家产业，完全有财力供养这些爪牙。他深切怀疑，某些凭营造租约租下地皮营建的营造公司，在暗中参与了对露西娅的构陷迫害，并在蓄意煽动浇灌斯特恩霍尔德心头的妒火狂澜。设法剥夺那幼童的继承权，无疑极符合这些公司的切身图谋与暴利。奥勒利安不由得大感惊惧警惕。斯特恩霍尔德的身子骨日渐硬朗康健——倘若他当年延请奥勒利安充当其随侍医生，或许病情绝不至好转得这般神速；然而伴随着他对露西娅的猜忌防范，他对她的胞兄亦同样疑虑重重、戒备万分，根本不屑与其往来照面。
+
+奥勒利安暗自盘算剖析：斯特恩霍尔德如今已是约莫七十五岁（75岁）高龄，身上并无任何器质性痼疾。他的生父老罗米（Romy）当年便得享耄耋高寿；而他的祖父、那位编筐匠人（the basket-maker），尽管盛年遭枪击横死，亦出身于筋骨极健壮剽悍的半吉普赛血统（half-gypsy stock）。极大的可能是，斯特恩霍尔德坐拥金钱所能买到的一切优裕养生享乐，足可再延寿十年（10年）。甚至连这份心焦焦虑、这份妒火猜忌，因其时刻维系着脑力心智的高度亢奋警觉，反倒可能大有裨益于延年益寿。可在这十年（10年）之中、一年（1年）之内、乃至一月（1个月）之间，又有何等天翻地覆的变故不会陡然降临？
+
+他最深重的忧惧反倒在于露西娅本人，她近来已然显露出即将彻底爆发决裂的种种征兆。倘若她当真悍然发作，而他又未能伴随在侧照应弹压，天晓得她会做出怎样狂悖不智的莽撞蠢事来。甚至连斯特恩霍尔德的迅速康复，亦显得疑云重重、破绽百出。这情形宛若他已然下定决断，暗中签署了一份严重不利于露西娅与幼子切身利益的遗嘱——将后事一举落定、从此弃诸脑后一般。这后一种揣度，委实是耸人听闻的可怖梦魇。当他向露西娅吐露这层凶险可能时，你真该亲眼见识一番她那骇人形容。她狂乱咆哮，五官扭曲浮肿、暴涨得猩红如血；身躯剧烈起伏震颤；浑身气血直欲胀破血管筋络——直至最终从齿缝间嘶嘶吐出一声：“我要宰了他！”（“I’ll kill him!”）便一头栽倒在地，昏厥了过去。
+
+奥勒利安立时便笃定了一桩要着。绝不能再行拖延迟疑；当务之急唯有付诸行动。然而是何等行动？且作最坏的设想与盘算。假使这份不利于露西娅权益的遗嘱已然立下订立，究竟该采取何等策应方略？那还用说——搜集罗织足以推翻废黜该遗嘱的确凿铁证。*坐实他是个疯子！*（*Prove him mad!*）
+
+## VIII / 第八章
+
+===Original===
+The idea having been once entertained, grew and grew, till it overshadowed everything else. The singular circumstance then happened of one man slowly and carefully collecting evidence during another’s lifetime to prove him insane the moment he died.
+
+Aurelian placed his principal reliance upon the violent jealousy Sternhold had exhibited. So vehement and irregulated a passion founded upon mere phantasms of the imagination, was in itself strong presumptive proof of an unsound mind. He had no difficulty in finding witnesses to Sternhold’s outrageous conduct. The old man had been seen walking up and down the street, on the opposite side of the pavement to the house in which Lucia lived, for hours and hours at a time, simply watching. He had been heard to use violent and threatening language. He had made himself ill. The mind was so overwrought by excitement that it reacted upon the body, and it was some time before the balance was restored﻿—if indeed it could ever be restored.
+
+There were many trifling little things of manner﻿—of fidgetiness﻿—absurd personal habits﻿—which, taken in conjunction with the bad temper he had displayed, went to make up the case. Aurelian added to this the vanity Sternhold had of late openly indulged in. This was notorious, and had become a byword.
+
+But when Aurelian had written all this out upon paper﻿—when he had, as it were, prepared his brief﻿—his shrewd sense told him that in truth it was very weak evidence. Any lawyer employed for the defence could easily find arguments to upset the whole.
+
+===Chinese===
+这个念头一旦萌生，便愈演愈烈、疯长蔓延，直至遮蔽了其余的一切。随之便出现了这样一桩奇事：一个人在另一个人尚且健在人世之时，便开始从容细致地搜集证据，只为待其咽气归西的那一刻，便能立时证明其精神失常、神志昏乱。
+
+奥勒利安（Aurelian）将主要指望寄托在斯特恩霍尔德（Sternhold）所表露出的狂暴嫉妒之上。这股由捕风捉影的虚妄臆想所滋生的激情狂乱暴烈、毫无节制，其本身便是断定其心智失常的有力推定证据。要想寻得见证斯特恩霍尔德种种荒唐暴行的目击证人，对他而言毫不费力。人们曾亲眼目睹这位老者在露西娅（Lucia）寓所对街的人行道上来回逡巡，一连数小时驻足窥伺，仅仅是在死死盯梢。也曾有人听见他口出狂言暴语、极尽恐吓威胁之能事。他甚至将自己折腾得病倒在床。狂躁亢奋的情绪教其心神耗竭过度，乃至反噬病体，过了好些时日身心才稍得平复——倘若那神志真正还能彻底复原的话。
+
+举止情态间更有数不清的琐碎细节——坐立不安的焦虑烦躁、荒谬乖张的怪癖陋习——凡此种种，与其先前显露的暴躁脾性交织在一起，皆成了罗织指控的凭据。奥勒利安更将斯特恩霍尔德近来公然沉溺其中的虚荣狂妄一并罗列在内。那份狂妄人尽皆知，早已沦为街谈巷议的笑柄谈资。
+
+然而，当奥勒利安将这洋洋洒洒的一切落诸纸面——宛如已备齐诉讼辩状（brief）之时——他那敏锐精明的直觉却告诫自己：平心而论，这些证据委实过于单薄脆弱。被告聘请的任何一位辩护律师，都能轻而易举找出破绽驳论，将这一整套托词击得粉碎。
+
+===Original===
+Day by day, as he thought it over, his reliance upon the insanity resource grew less and less﻿—and yet he could not see what else there was to do. He racked his brain. The man, like others, was in fact fascinated by the enormous property at stake: he could not get it out of his mind. It haunted him day and night. He ransacked his memory, called up all his reading, all his observation, all that he had heard﻿—every expedient and plan that had come under his notice for gaining an end.
+
+For a time, however, it was in vain. It is often the case that when we seek an idea it flies from us, and will not be constrained, not even by weeks of the deeply-pondering state. Often the more we think upon a subject, the less we seem to see our way clear. And so it was with him.
+
+Sometimes a little change of scene, even a little manual exercise, will stimulate the imagination. So it was with him.
+
+He had an important and serious case to attend﻿—a rich patient underwent an operation at his hands, and the physician grew so absorbed with his delicate manipulation and in genuine delight in his own skill, that Lucia and the property passed for a day or two completely out of his memory. This was followed by profound slumber, and next morning he awoke with the answer to the great question staring him in the face.
+
+===Chinese===
+日复一日，随着他反复深思推敲，对这套精神失常策略的指望便愈发渺茫动摇——然而除此以外，他委实不知尚有何计可施。他绞尽脑汁、搜肠刮肚。说到底，他同旁人一样，深为那悬于一线的滔天巨额财产所勾摄魅惑：那笔财富在他脑海中挥之不去，令他日夜悬心、魂牵梦萦。他翻检着毕生记忆，搜求生平所读之书、躬历之见闻、耳闻之一切——凡是他曾留心过用于达成图谋的权宜计策与机巧盘算，尽数在心头过了一遍。
+
+然而在一段时日里，凡此种种皆是徒劳无功。世情往往如此：当我们苦苦索求某个灵感机谋时，它反倒翩然遁走、不受羁绊，纵使陷入数周冥思苦想的境地亦难将其捕获。常常是我们在某一题目上钻研得越深，眼前的道路反倒越发晦暗不明。于他而言，境况正是如此。
+
+有时换一换周遭景象，乃至稍事活动筋骨手脚，倒能激发想象心智。于他而言，正是这般转机暗合。
+
+他手头恰有一桩凶险而重大的医案亟待处置——一位富贾患者要经他主刀接受一场外科手术。这位医者全然沉浸在自己精妙绝伦的手法操持与对其高超技艺的由衷自得之中，以致一连两日，露西娅与那笔浩瀚家产竟被他彻底抛诸脑后。手术告竣后，他酣然沉入深沉梦乡；待到次日清晨悠悠醒转之时，解答那一重大悬案的灵感已然赫然呈现在眼前。
+
+===Original===
+If Sternhold was not mad enough now, why not drive him mad? If he was driven frantic and shut up in an asylum, Lucia’s son would to a certainty inherit the property. Possibly he (Aurelian) might be appointed trustee﻿—he, as uncle, would be a guardian, and probably the only one. He might also have the pleasure of receiving Sternhold into his own retreat for lunatics; and so, while furthering the interests of his sister and nephew, do himself a good turn. The idea enraptured him.
+
+Aurelian possessed the true scientific mind which is incapable of feeling. Some thinkers believe that the true artistic mind, the highest artistic mind, is also incapable of feeling. It is so absorbed in its own realisation of one idea, that it loses all consciousness of possible suffering in others. He never doubted for an instant that it was in his power to attain the proposed object﻿—it was only to *let Lucia loose*. Let her loose﻿—a little way. Let her loose under strict supervision﻿—under the constant surveillance of himself, his son, a youth of twenty whom he was training up in the right road, and perhaps of other witnesses.
+
+There was such a thing as divorce﻿—this might not destroy the child’s right, but it would place him out of Lucia’s hands. There must be no handle for Lucia’s enemies to grasp at. She must be manoeuvred so as to make Sternhold frantic without committing herself.
+
+Lucia was aflame for such a course. She had restrained herself for years. She was burning to be free, on fire for “life” and excitement; above all, for admiration, for praise﻿—the intoxicating breath of the multitude that cheers to the echo! The Stage! the dance﻿—music﻿—the fiery gaze of a thousand eyes following each motion! There must have been something of the true artist in her. The grandest position, the most unlimited wealth, would not have satisfied her without the stage.
+
+===Chinese===
+倘若斯特恩霍尔德眼下尚不够疯癫疯狂，何不索性将他逼疯？只要将他逼得狂暴发狂、幽禁进疯人院里，露西娅的幼子便十拿九稳能继承这笔浩荡产业。届时他（奥勒利安）极可能被指派为财产受托人——凭着舅父的身份，他将顺理成章成为监护人，且极可能是独一无二的监护人。他甚至还能心满意足地将斯特恩霍尔德收入自己经营的疯人收容所中；如此一来，在替胞妹与外甥谋取滔天利益的同时，亦能顺带狠狠成全自己一番。这个念头令他心花怒放、如醉如痴。
+
+奥勒利安具备一种纯粹的科学心智，一种浑然不知情感为何物的心智。有些思想家认为，真正至臻纯粹的艺术心智，亦是毫无温情知觉可言的。它过于全神贯注于自身意念的践行彰显，以致对旁人可能遭受的苦痛完全麻木不仁、视若无睹。他自始至终未曾有一瞬怀疑过自己达成这一目标的能耐手段——所需要的，不过是*将露西娅放开羁绊*。将她放任出去——稍加松绑。在森严严密的看管监视之下将她放开——由他自己、由他那年方二十岁（20岁）且正由他引导步入正途的儿子，或许再辅以其他耳目证人，对其进行寸步不离的严密盯防。
+
+世间终究还有离婚这等事——离婚虽未必会剥夺那孩儿的法定权利，却会令孩子脱离露西娅的掌心。绝不能留下任何把柄落入露西娅的仇敌手中。必须对她从容调遣操盘，既要逼得斯特恩霍尔德狂躁发疯，又绝不可教她自身留下半点逾矩败德的实据。
+
+露西娅对这般谋划早已按捺不住、满腔炽热。她隐忍压抑自身已有数载春秋。她迫不及待地渴望挣脱枷锁、重获自由，对所谓的“生活”与刺激渴望若狂；而尤为甚者，是对于万众的仰慕、倾倒与赞叹的渴求——那教人如痴如醉、响彻云霄的万人喝彩声浪！舞台！曼舞——乐声——千百双炽热目光伴随着她每一记身段步态紧紧追随！在她骨子里，定然涌动着某种纯粹艺术家的天性。若是没有了舞台，纵然身处至尊显赫的高位、坐拥无边无际的巨富，亦断难填平她内心的荒芜与渴望。
+
+===Original===
+She had married Sternhold in the hope of appearing as other women did in the theatres owned by their lovers. She had tried to broach the subject to Sternhold; he had held up his hands in horror, and she constrained herself and bided her time.
+
+Nearly four years now﻿—four years! The coarse jests, the loud laughter, the shouts and screams and catcalls of the low threepenny gaff or music hall from which she had been snatched﻿—even such a life as that seemed to her far, far superior to this irksome confinement, this slavery which was not even gilded. Aurelian was right in his conjecture that she could not be much longer held in﻿—she must burst out.
+
+Half-formed schemes had been working themselves into shape in her mind for months past. She would leave her boy with Aurelian, take her jewels and sables, sell them, borrow money upon the estate which Sternhold had made hers by deed of gift, go to London or Paris, and plunge headlong into “life,” paying any price for the one grand ambition of her existence.
+
+The craving﻿—the *fury*, it might almost be called﻿—the furious desire for admiration from men which seized upon her at times, would certainly, sooner or later, have hurled her on to a desperate step.
+
+===Chinese===
+她当年下嫁斯特恩霍尔德，本指望着能像其他女子那般，登台亮相于自家情郎恩主购置的剧院戏楼之上。她曾试图向斯特恩霍尔德试探着提起这一话头；后者却惊骇得双手连连高举直呼荒唐，于是她只得强自隐忍、静候时机。
+
+如今已近四年（4年）光景了——整整四年！当年将她收纳拔擢而出的下等三便士廉价歌舞小剧场（threepenny gaff）或是歌舞杂耍音乐厅里，那些粗鄙的噱头调笑、肆意的喧声大笑、呼喝尖叫与刺耳的嘘声倒彩——哪怕是昔日那般混迹市井的日子，在她看来，亦远远胜过眼前这令人窒息的幽闭软禁，胜过这连一丝金玉其外都称不上的屈辱奴役。奥勒利安的推断半点不错：她再也无法被禁锢羁绊多久了——她必将如火山般猛烈爆发开来。
+
+数月以来，种种初具雏形的盘算已在她心头悄然成形。她本打算将幼子托付给奥勒利安照料，带走自己的珠宝玉器与貂皮华服变卖折现，再以斯特恩霍尔德立下赠与契据过户给她的庄园产业作抵押借贷巨款，径奔伦敦（London）或巴黎（Paris），一头扎进所谓的“花花世界”之中，哪怕倾家荡产、付出任何代价，也要成全她此生唯一的宏愿野心。
+
+那份渴求——简直堪称一股*狂暴的狂热*——那股时而将她彻底攫住的、渴望博得男人们狂热仰慕的凶猛欲念，迟早定会将她推向孤注一掷的绝路险境。
+
+===Original===
+At this moment Aurelian came with his carefully-considered plan. She met him open-armed. With one blow she could avenge herself upon Sternhold, with one blow gratify herself and destroy him﻿—destroy him body and soul. This moment﻿—this hour!
+
+But not so fast. First, Aurelian obtained the money﻿—no small sum. Next, said he, this thing must not be done by halves. It was useless for her to appear on some small stage; she must at one bound become the talk of all the town. This required care, thought, and organisation. Those great successes that seemed so suddenly attained without an effort, as by a wave of the hand, had really been preceded by months and months of preparation, and depended in great part upon the matured judgment and clever advice of men who had watched the public for years.
+
+Impatient as she was, Lucia again controlled herself, and did as she was bid. Aurelian made it his business first to discover where she could appear with most effect. He soon selected the place, Paris! he obtained an interview with the proper authorities, and confided to them a part of his secret. They saw their way to profit, and agreed.
+
+The next thing was the character she should take, and the second, the season. This last the manager, or rather owner, who was in raptures with the thing, easily decided. It must be at the height of the Paris season. He was a popular man, who could gather together a mighty crowd of his own acquaintances.
+
+===Chinese===
+恰在此刻，奥勒利安带着他那深思熟虑的周密全盘计策登门而来。她张开双臂、如获至宝地迎候着他。一记重击之下，她既能向斯特恩霍尔德快意复仇，又能成全自身私欲，并将他彻底毁于一旦——令他在肉体与灵魂上尽数归于寂灭。就在当下——就在此刻！
+
+然而且慢操之过急。首先，奥勒利安筹措得了一大笔银钱——绝非小数。其次，他告诫道，此事决不可半途而废、小打小闹。教她在什么三流小戏台上露脸毫无用处；她必须一举成名、一夜之间轰动全城。这需要细致周详的谋划、斟酌与筹备排布。那些看似轻描淡写挥挥衣袖便唾手而得、横空出世的辉煌盛举，背后实则无不经历着数月甚至更久的深谋密计，且极大程度上有赖于那些常年洞察世态人心的老练之士的成熟断制与高明指点。
+
+露西娅心急如焚，却再度克制住自身性情，唯命是从地照计行事。奥勒利安首先亲自着手打探：究竟在何处登台方能收到至深至巨的轰动效应。他很快选定了这处舞台——巴黎！他设法同剧院的主管主事人会面相商，并向他们吐露了自己机密的一部分底细。对方窥见了其中暗藏的滚滚财路暴利，当即欣然首肯应允。
+
+紧随其后的关目，便是她所应扮演的剧目角色，其次则是演出的时令档期。关于这后者，那位对整桩安排赞不绝口、喜出望外的剧院经理——抑或更准确地说是剧院东主——轻而易举便拿定了主意。演出务必选在巴黎社交季的极盛巅峰时节。他是个八面玲珑的红人名流，振臂一呼便能聚拢起一大批熟稔交好的名流拥趸。
+
+===Original===
+If poor Sternhold, sitting in his apartment at Dodd’s Hotel, could have heard these “fast” young men discussing the approaching appearance of his wife, Aurelian would have gone no further.
+
+The choice of character Aurelian insisted upon deciding, and he chose Lady Godiva. As has been stated, Lucia had extraordinary hair, both for length and abundance, and, unlike long hair generally, it was curly. Had it been fine and delicate hair she could have boasted that few women in Europe could equal her. The coarseness of its texture would not be visible upon the stage.
+
+She had really a magnificent figure. The character of Lady Godiva was one exactly fitted for her. It is needless to say that there was little or no acting﻿—no study of parts, no insight into the meaning required, as in the case of Shakespeare’s heroines. The piece was simply a spectacle devised to bring out one central figure into the boldest relief.
+
+The greatest difficulty the conspirators﻿—for so they may be fairly called﻿—had to contend with was the necessity of keeping Sternhold completely in the dark, and yet at the same time getting together a large audience, which could only be done by advertising. But Aurelian was capable of dealing with more difficult dilemmas than this. His plan was very simple and yet effective. The manager had a piece in his repertoire which, owing to the fame or infamy of a certain fascinating lady, was the rage of the town. Suddenly this creature disappeared﻿—went off to Vienna with a titled gentleman﻿—and after blazing as a meteor of the first water there for a short time, as suddenly dropped out of sight altogether.
+
+===Chinese===
+倘若可怜的斯特恩霍尔德独自坐在多德旅店（Dodd’s Hotel）的寓所里，能亲耳听见这群放浪轻浮的“风流浪荡”纨绔子弟是如何肆无忌惮地议论着他夫人行将登台演出的种种私密，奥勒利安的图谋便休想再往前推进半步。
+
+至于登台角色的定夺，奥勒利安坚持由自己一人独断，而他所挑中的，乃是戈黛娃夫人（Lady Godiva）。正如前文所述，露西娅生就一头惊世骇俗的秀发，长可垂地且浓密非凡；更为难得的是，迥异于寻常长发的笔直垂坠，她的发丝天然带着卷曲。倘若这发质生得再柔细精巧几分，她大可傲然夸口全欧罗巴鲜有妇人堪与媲美。所幸发丝质地的稍显粗硬，在戏台之上是断然瞧不出来的。
+
+她的身段委实曼妙丰腴、绝代风华。戈黛娃夫人这等角色，恰恰是为她量身定制的天作之合。自不必说，这几乎毫无任何演技可言——既无需像揣摩莎士比亚（Shakespeare）笔下的巾帼女杰那般研读台词剧本，亦不必探求什么深奥的言外之意。这出戏本就纯粹是一场精心炮制的视觉奇观壮景，旨在将这一核心尤物烘托凸显至最登峰造极、夺人眼目的境地。
+
+这一众密谋者——平心而论，如此称呼他们实属恰如其分——所必须克服的最大难关，莫过于既要将斯特恩霍尔德彻底蒙在鼓里，同时又必须招徕聚拢起庞大的满堂观众，而这等阵仗唯有大张旗鼓登报张贴宣扬方能奏效。然而对于奥勒利安而言，比这棘手百倍的险境难题他亦能应对自如。他的算计简朴利落，却神效非凡。剧院经理常演剧目库中恰有一出戏，此前全仗着一位妖冶迷人名伶的艳名——抑或说是恶名——风靡倾倒了全城上下。冷不丁这位尤物却突然人间蒸发——随同一位贵族勋爵私奔远遁维也纳（Vienna）——在维也纳宛如头等璀璨流星般极尽耀目了一阵之后，又猝然销声匿迹、彻底不辨踪迹。
+
+===Original===
+The manager, at Aurelian’s suggestion, gave out that this lady had turned up, and was going to again act at his house on a certain night.
+
+The excitement was intense. It was an awful falsehood, for the poor girl was in reality dead. (She met with her death under some strange and suspicious circumstances, which were, by influence, suppressed.) Her beauty, great as it was, had lost its charm in the tomb; yet her name, in flaring letters, was prominent all over Paris.
+
+The deception was kept up to the very end; and the company of the theatre, by dint of double pay, were got to carry it out to perfection. An exceptional number of waiters were, however, hired, and no one but the manager and Aurelian had any idea what the object of this troop of apparently idle fellows could be.
+
+The house filled to the last seat. The poor dead girl’s name was on every lip﻿—her frailties were discussed with horrid flippancy; the orchestra began, and Lucia Marese Baskette robed, or rather unrobed, as Lady Godiva.
+
+===Chinese===
+在奥勒利安的授意策动下，剧院经理对外宣称放风：这位失踪的名伶已然重现人间，并将于特定的某一良宵再度登临其戏院一展芳姿。
+
+满城上下顿时狂喜喧腾、沸反盈天。这实则是一桩骇人听闻的弥天大谎，皆因那可怜的女子实则早已命丧九泉。（她是在某些离奇可疑的境况下暴毙身亡的，相关内情在强权势力的干预弹压下被彻底掩盖压下。）她昔日纵有倾国倾城之貌，如今在荒冢黄土之下亦早已化作虚无；然而她那芳名却以硕大醒目的朱墨大字，赫然高悬招贴于巴黎各处街巷。
+
+这场瞒天过海的骗局一直天衣无缝地维持到最后一刻；戏班剧团上下人等在双倍酬劳的重赏之下，将戏码演得滴水不漏、臻于化境。然而剧院却异乎寻常地雇佣了一大群侍者杂役，除了经理与奥勒利安本人之外，无人知晓这支看似游手好闲、无所事事的仆役队伍究竟所为何来。
+
+剧场内座无虚席、盛况空前。那位早已谢世的薄命女子之名挂在每一个人的唇齿之间——看客们以令人齿冷的轻佻口吻肆意品评着她生前的风流旧事与斑斑劣迹；管弦乐团奏响了序曲，而露西娅·马雷斯·巴斯克特（Lucia Marese Baskette）则披戴严整——抑或更准确地说是解褪罗裳——化身为戈黛娃夫人（Lady Godiva）。
+
+===Original===
+The owner of the theatre was there, and with him a whole host of men about town, most of whom were partly in the secret, but not quite.
+
+Just before the time arrived for the curtain to rise, this troop of idle waiters entered the arena, swarmed into the boxes, into the galleries and pit, distributing to every single individual who had entered a handbill, announcing that, instead of Miss, “Mrs. Sternhold Baskette, the beautiful wife of Sternhold Baskette, Esq., the richest man in the world, the owner of twenty millions sterling worth of property, would appear as Lady Godiva; a part for which her splendid physique and magnificent hair peculiarly fitted her.” At the same moment a large poster was put out in front of the curtain, bearing the same announcement.
+
+The effect was singular. The house, which had been full of noise before, became as still as death. People were astounded. They could not believe it possible; yet, at the same time, they knew that the manager dared not play a trick. Theatres had been wrecked before now by indignant audiences. They waited in silence.
+
+The curtain rose. I cannot pause to describe the gradual enthusiasm which arose, nor to draw a picture of the grand tableau. But there are many living who remember that memorable night, who declare that anything equal to it has never been seen upon the stage.
+
+===Chinese===
+剧院东主亲临现场，簇拥在他身旁的乃是浩浩荡荡的一众城中阔少浪子，其中绝大多数人对内幕隐情略知一二，却又未能洞悉全貌。
+
+就在大幕行将拉开的前一刹那，那队游手好闲的侍者涌入了场内，蜂拥穿梭于各处包厢、楼座与池座之间，向入场的每一位看客手中塞入一纸传单，赫然昭告道：今晚登台的并非那位小姐，而是“斯特恩霍尔德·巴斯克特夫人（Mrs. Sternhold Baskette）——乃是世间头号巨富、坐拥两千万英镑（20,000,000英镑）产业的斯特恩霍尔德·巴斯克特先生（Sternhold Baskette, Esq.）的绝美爱妻。她将化身戈黛娃夫人登台亮相；其曼妙绝伦的体态与华美无双的秀发，恰是赋予此角色的无上天赐”。与此同时，一帧巨幅海报在舞台大幕前赫然亮出，上面同样张贴着这道惊天布告。
+
+全场反响奇诡惊人。方才尚是一片人声鼎沸、喧闹嘈杂的戏院，顿时陷入了死一般的沉寂。在场之人无不瞠目结舌、惊骇欲绝。他们简直不敢相信天下竟有这等奇事；然而与此同时，他们亦深知剧院经理绝不敢开这般弥天玩笑。毕竟此前激愤的观众将剧院砸成废墟瓦砾的前例可并非未曾有过。满堂看客屏息静气，在死寂中翘首以待。
+
+大幕徐徐升起。我无暇在此细细描摹那节节攀升、席卷全场的狂热浪潮，亦难以用笔墨勾勒那壮丽如画的巨幅场面（grand tableau）。然而今朝仍有许多在世之人铭记着那个难忘良宵，他们断言此生在此戏台之上，从未目睹过任何足以与那一幕相提并论的空前胜景。
+
+===Original===
+Lucia rode on a milk-white palfrey, and looked extraordinarily handsome. The house rose﻿—the audience went mad. Recalled and recalled, again and again that white palfrey paced to and fro, and the mighty multitude would not allow the scene to pass.
+
+The mesmeric influence of the excitement filled Lucia with a glowing beauty; with a brilliance which made her seem a goddess﻿—of her order. No one remarked whether the piece was properly gone through after this. I think it was not. From all that I can learn, I believe the audience watched Godiva to and fro till the palfrey or its rider grew exhausted, and then left en masse.
+
+Paris was aflame next day. The papers said nothing﻿—they were wise. There is, however, something more powerful even than the newspaper﻿—it is conversation. Lucia had got conversation﻿—her name was heard everywhere. It was not only the acting, or show﻿—it could not be called acting﻿—it was the fact of her position as Sternhold’s wife. She stood upon the pinnacle of his fame for wealth, brazen and shameless in the eyes of the world. Brazen and shameless, yet secure; for Aurelian never left her. He watched her himself. His son﻿—his paid servants﻿—did the same; not from fear of her indiscretion, but in order to appear as witnesses if any proceedings should take place.
+
+Next night and next night, and again on the third night, this extraordinary spectacle was repeated. The crowds that came to the doors could not be admitted. But by this time the leading papers had felt the pulse of the people﻿—not the excitable populace, but the steady *people*. With one consent they rushed at the exhibition with lance in rest. Improper was the softest insinuation. They were undoubtedly right. The moment they took this tone all the press followed, and before the week was over those who had the power had prohibited the performance.
+
+===Chinese===
+露西娅跨骑在一匹通体乳白如雪的走马之上，容貌艳丽绝伦、美得令人窒息。全场观众齐刷刷起立——满堂看客陷入狂乱癫狂。喝彩返场之声此起彼伏、连绵不绝，那匹白马一次又一次在台上来回缓步踱过，而那汹涌浩瀚的万千人群无论如何也不肯让这一幕就此落幕。
+
+狂乱喧腾所带来的摄人心魄的催眠般魔力，教露西娅通身焕发出炽热夺目的明艳光彩；那份逼人的光华令她宛如一位女神下凡——属于她那个品类的绝代女神。在此之后这出戏究竟有无有板有眼地依序演完，竟无一人留心在意。依我看来多半是没有的。据我所能探知的一切，我深信观众只是痴痴望着戈黛娃（Godiva）在台上走马逡巡，直到那白马或其马背上的丽人筋疲力竭为止，随后众人方才成群结队一拥而散。
+
+翌日，整个巴黎为之轰动沸腾。报纸上对此只字未提——报馆倒算明智知趣。然而，世上终有一种较之报纸更为势不可挡的伟力——那便是街谈巷议、口耳相传。露西娅赢得了人人的口耳相传——她的芳名在街头巷尾无处不在、无人不晓。这绝非单单凭借演出或排场——那根本谈不上是什么演艺——而是全仗着她贵为斯特恩霍尔德之妻这一尊贵地位。她傲立在他那富可敌国的赫赫声势之巅，在世人眼中显得厚颜放荡、不知羞耻。虽是厚颜放荡，却又固若金汤、安如泰山；皆因奥勒利安寸步不离其身侧。他亲自严加盯防看护着她。他的儿子、他花钱雇佣的仆役——亦是一般无二；此举绝非担忧她行差踏错、不守妇道，而是为了有朝一日对簿公堂涉讼之时，能够随时出庭作证。
+
+次夜、再次夜，及至第三个良宵，这桩耸人听闻的旷世奇观一再重演。涌向剧院大门的汹涌人潮已拥挤得无法尽数放入。然而到了此时，各大主流报刊已然把准了民众的脉搏——并非那群容易冲动起哄的乌合之众，而是那些持重稳健的*正派国民*。各家报纸异口同声，横刀跃马、矛头直指这场伤风败俗的登台展览。“有伤风化”已是其中最轻描淡写的讥刺弹劾之语。他们无疑是理直气壮的。各家报纸一旦定下这等基调，全城报界顿时群起响应声讨；未及一周光景，当局执掌大权者便已明令查禁了这场演出。
+
+## IX / 第九章
+
+===Original===
+The exhibition was stopped, but the end had been attained﻿—Lucia was famous. The manager and Aurelian had foreseen the inevitable official veto, and had prepared for it. They had arranged for her to appear as Cleopatra; it was a part which could be made to suit her admirably by leaving Shakespeare’s text out of the question, and studying spectacle instead.
+
+It is a singular fact that Sternhold had no idea of what was going on until the fourth or fifth day. He was told that Lucia had left Stirmingham with her brother for a short visit to Paris, and paid little or no attention to it. For the first day or two the papers had been silent. At last the news reached him.
+
+What Dodd had previously feared now happened﻿—he was struck down with a slight attack of paralysis, which affected one side. Some persons said it was a merciful infliction, as it prevented him from witnessing his wife’s disgrace with his own eyes. They were wrong. His body was bent, but his mind was torn with contending and frenzied passions. The sense of outrage﻿—of outrage upon his dignity﻿—was perhaps the strongest. That after all his labour and self-denial, after long, long years of slowly building up a property such as his, which rendered him in his own estimation not one whit inferior to a king; that he should be insulted, his name dragged in the dirt, his wife a spectacle for all Paris!
+
+Sternhold had the vaguest ideas of stage proprieties and theatrical morality. He had not a doubt but that Lucia was already an abandoned woman. There were plenty who urged upon him to commence a suit for divorce, though in reality it was extremely doubtful whether there were sufficient grounds for anything beyond a judicial separation.
+
+But Sternhold was filled with one consuming desire﻿—to see her with his own eyes. Whether it was this passion, or whether it was the natural strength of his constitution, certain it is that in a marvellously short time after the attack, he had himself conveyed to Paris, and sat, a miserable, haggard, broken-down old man, in a box at the theatre the same night, watching his wife upon the stage. He did this night after night. A species of fascination seemed to carry him there to sit silent, brooding over the utter wreck of his great schemes.
+
+===Chinese===
+演出虽被查禁叫停，但预期的目的却已然达到——露西娅（Lucia）一举成名天下知。剧院经理与奥勒利安（Aurelian）早先便料到了官方势必会出面下达禁令，且对此早已成竹在胸、早有防备。他们早已筹划安排由她登台出演克娄巴特拉（Cleopatra）；只要把莎士比亚（Shakespeare）的原著台词全然抛诸脑后、转而一门心思在舞台奇观排场上下足功夫，这个角色便能被雕琢得与她严丝合缝、相得益彰。
+
+说来也奇，斯特恩霍尔德对这闹得满城风雨的诸般事态，直到第四或第五天（第4或第5天）竟仍浑然不知、毫无察觉。旁人只对他说，露西娅随其兄长动身离开了斯脱明翰（Stirmingham），去巴黎（Paris）作一次短途盘桓，他对此亦未曾放在心上，几乎未予理会。在最初一两天（1、2天）里，各大报纸皆是一片缄默。然而，风声最终还是传到了他的耳中。
+
+多德（Dodd）早先所担忧之事如今终于应验了——他中风偏瘫猝然倒下，半边身子动弹不得。有人说这番病痛折磨实乃上苍慈悲降下的福祉，因其免得他亲眼目睹发妻的奇耻大辱。这些人全想错了。他的身躯虽已佝偻瘫软，他的心智却被交相冲撞、狂暴撕扯的激愤烈焰烧得痛不欲生。那种遭受凌辱的屈辱感——对他尊严肆意践踏的愤懑——或许最为强烈彻骨。想他历经毕生茹苦含辛与克己禁欲，历经漫长、漫长岁月一砖一瓦积攒起眼前这片滔天产业，使他在自我期许中自认绝不逊色于哪怕一位人间帝王；到头来竟沦落到这般受尽侮辱、声名被拖入烂泥肆意践踏的地步，自己的明媒正娶之妻竟沦为全巴黎供人观瞻取乐的西洋景！
+
+斯特恩霍尔德对于伶人舞台规矩与梨园风尚操守向来概念极其模糊。他笃信不疑的是，露西娅此刻定已沦为寡廉鲜耻的堕落荡妇。身边大批好事之徒纷纷怂恿力劝他提起离婚诉讼，尽管实际上除了换来一纸司法分居（judicial separation）判决之外，是否具备哪怕一丝一毫足以准予离婚的充分法定事由，端的是大存疑问。
+
+然而斯特恩霍尔德的心头唯独充塞着一股销魂蚀骨的焦灼欲望——他要亲眼目睹她的真容。究竟是这股狂暴激情的驱使，抑或是他天生体魄底子素来坚韧，无可争辩的是，在中风发作之后极其短暂得令人惊愕的时日里，他便令人将自己护送乘车运抵了巴黎；就在抵埠当晚，他便化作一个凄惶可悲、形容枯槁、老态龙钟的破落残年老翁，端坐在剧院包厢之内，眼睁睁凝视着舞台之上的发妻。他一连数夜皆是如此。仿佛有一种莫名的魔力魅惑死死牵引着他端坐于彼，一声不吭地默默枯坐，在心头反复咀嚼沉吟着自己宏伟伟业的彻底覆灭坍塌。
+
+===Original===
+After a while he went suddenly back to Stirmingham without a word, without so much as seeking an interview with Lucia, or issuing any instructions as to what was to be done. He went back to his old apartments at Dodd’s Hotel. He shut himself up, refusing to see even the wretched parasites who had sown the seed of this mischief. It was an instinctive attempt to return to the old, old habit, the ancient self-concentration, apart from the world. But it failed. So soon as ever he began to read his letters, to look into his accounts, every figure, every transaction reminded him of Lucia and her extravagance; the follies she had been guilty of, and the no less greater folly he had himself yielded to in granting her every wish, thereby involving his affairs in the most hopeless confusion. The attempt failed. He rushed again from his retreat to seek her. Then he heard that she was in Vienna performing. He got there, supported by his attendants. Doubtless the physical fatigue of the journey irritated his nerves; at all events, there seems no doubt that when he reached Vienna he was for the time absolutely mad.
+
+He went to the theatre. He saw Lucia as Godiva, just as she had been seen in Paris. He was alone in his box. Deliberately he levelled a pistol, resting the barrel upon the edge of the balustrade. As the incense of praise and adulation rose up, as the pageant moved to and fro, the deadly weapon was aimed at the central figure. He fired, and the house was in commotion.
+
+Those who know what happens when a full theatre is alarmed and excited will require no description; those who have not seen it cannot imagine it.
+
+A second report, and the curling smoke caused a rush to the box, and the occupant was found upon the floor, as was thought, dead. Lucia alone was calm and cool. The bullet had not passed even near her; the distance was great and the aim unsteady; the ball had struck a screen, and did no injury. She dismounted and advanced to the footlights, extended her hands, and in a few words begged the audience to be calm. Speedily they saw her thus, as it were, in their very arms.
+
+The theatre rang with acclamation. If it had been a scene prepared it could not have succeeded better.
+
+===Chinese===
+过了一些时日，他未留一言半语，骤然折返了斯脱明翰；他既未曾尝试去求见露西娅一面，亦未对善后事宜作下哪怕半句交代。他回到了自己在多德旅店（Dodd’s Hotel）的老寓所。他闭门谢客、深居简出，甚至连当初播下这桩祸端种子的那伙卑劣寄生虫也一概拒之门外。这本是他出于本能的一种挣扎企图，渴望重归昔日经年累月习以为常的故态，重温那份与世隔绝、摒除杂念的闭门冥思。然而这一企图彻底落了空。他方一展阅书信、翻查账目，每一笔数字、每一桩往来勾当，无不刺痛着他联想起露西娅与她的挥金如土；联想起她所犯下的种种荒唐愚行，以及他自己听任她予取予求、百依百顺所犯下的同样深重的愚蠢，从而将自己的满盘家业拖入了万劫不复的混乱深渊。这番遁世尝试彻底破灭了。他再次仓皇冲出隐修寓所，动身前去寻觅她的踪迹。随后他风闻她正在维也纳（Vienna）登台献艺。他在随从侍者的搀扶支撑下赶赴当地。旅途跋涉的肉体劳顿无疑进一步激化了他高度紧绷的神经；无论如何，确凿无疑的是，当他抵达维也纳之时，他整个人在彼时彼刻已然彻底疯癫发狂。
+
+他走进了剧院。他眼睁睁看见露西娅化身为戈黛娃（Godiva），一如她在巴黎登台亮相时的那般妖娆景致。包厢之内唯有他形单影只。他神色阴鸷从容地平举起一把手枪，将冰冷的枪管平架在包厢雕栏边缘之上。正当满堂颂扬与逢迎谄媚的狂热馨香腾空而起、正当盛大仪仗在台上穿梭巡游之际，那支致命凶器已然稳稳瞄准了台中央的核心身影。他扣动了扳机，剧院全场霎时间乱作一团、一片大哗。
+
+凡是深谙整座满座剧院在猝然陷入恐慌与骚动时是何等惊险光景之人，自无需任何多余描摹；而那些未曾亲历其境之辈，纵使穷尽想象亦断难揣度其万一。
+
+又一声枪响炸裂开来，伴随着袅袅升腾的青烟，众人蜂拥冲向包厢，赫然发现包厢里的那位看客倒卧在冰冷的地板上，人们皆以为他已一命呜呼。唯独舞台上的露西娅神色自若、沉着冷静。子弹甚至未曾掠过她的身侧；包厢与戏台相距甚远，且枪手准星不稳；铅弹击中了一面屏风，并未造成丝毫伤损。她从容翻身下马，款步迎向脚灯边缘，平伸出双臂，轻启朱唇道出寥寥数语，恳请全场观众切莫慌乱、保持镇定。顷刻间，众人眼见她这般姿态，便宛若她已然投身投入了他们每个人的怀抱之中一般。
+
+剧院上下响起了响彻云霄的欢呼喝彩。倘若这是一出事先排演周密的舞台好戏，其轰动收效恐亦难出其右。
+
+===Original===
+There were threats and loud cries of rage against the man who had fired at her.
+
+“Do not injure him,” she said, at the top of her full, deep voice; “he is mad!” For she guessed in a moment who it was.
+
+In a few minutes the whole thing was understood. Continental people are quick at comprehending﻿—an old husband, a young wife﻿—bah! An attempt first at murder, then at suicide﻿—bah! What could he have done better calculated to put Lucia upon the pedestal of fame?
+
+Sternhold was not dead; not even injured. The ball he had fired at himself had not touched him. He had fallen exhausted. When he became physically conscious, he was raving mad.
+
+There was no doubt about it this time. It was a pitiable sight.
+
+===Chinese===
+人群中爆发出阵阵怒不可遏的咆哮与威吓咒骂，直指那个胆敢朝她放枪行凶的狂徒。
+
+“切莫伤他性命，”她亮开浑厚而深沉的嗓门高声喊道，“他已疯了！”只因她在转瞬之间便猜出了那人究竟是谁。
+
+不过短短数分钟之内，整桩事端的原委便已被全场心领神会。欧陆各国民众在此类风月秘辛上向来心领神会、反应极快——老朽丈夫、娇艳少妻——哈！先是图谋弑妻行凶，继而畏罪举枪自戕——哈！试问老头子还能做出什么比这更能将露西娅稳稳捧上声名之神坛的绝妙盘算呢？
+
+斯特恩霍尔德并未毙命，甚至连油皮都未曾擦破半点。他朝自己射出的铅弹根本未曾击中身躯。他只不过是气力耗竭、晕厥倒地罢了。及至他肉体神智苏醒过来之时，整个人已然陷入了胡言乱语的癫狂谵妄之中。
+
+这一回，他的发疯已然确凿无疑、无可争辩。那委实是一幅凄惨可怜、不忍卒睹的惨景。
+
+===Original===
+Aurelian insisted upon seeing him: even he shuddered. The old man was muttering gibberish to himself. Half his grey hair was gone, for before he could be stayed he had dragged it out. His arms and limbs were pinioned, but his body shook with a trembling convulsive movement. The deed was done.
+
+Aurelian braced himself up, and hastened at once to Lucia. He knew he should have a struggle with her, and hoped that in the conflict he should forget the sight he had left. He had determined to at once withdraw her from the stage. The victory was won; there must be no more risk.
+
+The conflict between the brother and sister was terrible. She raged, her frame swelled; she had tasted triumph, and the draught is more intoxicating even than the taste of blood. She would go on.
+
+But he was resolute, and he won. That very day he took her to England﻿—took is the right word, for it was necessary to use physical force at times. He got her to her house at Stirmingham, and never left her till she had grown more composed.
+
+Sternhold was in an asylum. Aurelian thought that he would surely die; but he did not.
+
+===Chinese===
+奥勒利安执意要去探视他：哪怕是他这般心如铁石之人，见状亦不由得倒抽一口凉气、浑身战栗。老头子正对着虚空喃喃自语，吐出一串串不知所云的胡话。他满头花白头发已稀疏脱落了大半，因在众人上前将他制止约束之前，他便已发狂地将头发一把把硬生生连根扯下。他的双臂与四肢虽已被五花大绑死死捆缚，然而整个身躯仍旧伴随着阵阵痉挛抽搐而剧烈颤抖。木已成舟，大局已定。
+
+奥勒利安强打起精神定下心神，旋即飞奔赶往露西娅处。他深知自己势必将同胞妹展开一场恶斗，并寄望能在这番激烈交锋中，彻底忘却方才身后所目睹的那幅惊心动魄之惨象。他已铁了心要立时将她从舞台戏班中抽身撤回。胜局既已底定，断不容再冒哪怕一丝风险。
+
+兄妹二人之间的冲突酷烈骇人。她暴跳如雷，胸脯剧烈起伏膨胀；她已然尝到了万众瞩目与胜利的甘醇滋味，而这琼浆之醉人，甚至比猛兽舐血更为令人癫狂痴迷。她执意要在台上继续演将下去。
+
+然而他态度决绝、寸步不让，且终究占了上风。就在当天，他便强行将她裹挟带回了英格兰——“强行带回”委实是再贴切不过的字眼，盖因其间不得不屡屡施加肢体硬力强加弹压。他将她妥善送回了她在斯脱明翰的府邸，寸步不离地守在身侧，直至她渐渐恢复了心平气和方才罢休。
+
+斯特恩霍尔德被幽禁在了一座疯人院中。奥勒利安原以为他此番必定难逃一死、命不久矣；然而他却并未就此咽气。
+
+===Original===
+Aurelian then began to scheme to get him in his own “retreat.” Possession was nine points of the law. He went to Vienna at once before anyone guessed his object, obtained the proper permit, and in six days deposited the wretched being in his asylum in the suburbs of Stirmingham. Once there, thought Aurelian, let them get him out if they can.
+
+The fact was soon known; and there was an excitement. The parasites, disappointed and raging, did their best to inflame the populace. There was a growl, and the police began to prepare for an attack upon the asylum; but, after all, the moment any of them reflected, they said, “Why, it’s all right; the poor fellow is mad. He could not be in better hands.” The plan of a popular tumult fell through.
+
+The parasites next tried the law, but found that Aurelian had been before them: he had all the proper documents; he could not be touched.
+
+Next the companies began to stir. They were uncertain what to do, and whether it was better for their interests that Sternhold should be in his brother-in-law’s custody or not.
+
+That astute gentleman very soon learnt what was passing in their minds, and he had a very good conception of what could be effected by powerful combination.
+
+===Chinese===
+奥勒利安随后便打起了盘算，密谋将他转押进自己名下的那所“静养院”（retreat）。毕竟俗语有云，实际占有便是十分之九的法权（Possession was nine points of the law）。抢在任何人猜透其真实图谋之前，他便马不停蹄地径直赶赴维也纳，顺遂办妥了各项合法律令许可，在短短六天（6天）之内便将这个可怜万状的疯汉运抵了自己坐落于斯脱明翰郊外的疯人院安顿下来。奥勒利安暗自思忖：一旦进了这里，且看这帮人有无天大的本事能将他救出虎口！
+
+实情很快便不胫而走；市面上一时掀起了轩然大波。那伙大失所望、气急败坏的寄生虫之流竭尽浑身解数挑拨煽动市井平民。城中响起了一阵隐隐咆哮的怨声，连治安警署亦开始严阵以待防范疯人院遭遇暴徒冲击；然而说到底，众人一旦冷静回过味来盘算一番，便纷纷改口道：“嗨，这原也合情合理嘛；那个可怜虫本就已发了疯。交到他手里监护，断没有比这更稳妥的去处了。”一场企图煽动民众暴乱闹事的图谋就此化作了泡影。
+
+这伙寄生虫紧接着又妄图诉诸律法公堂，却赫然发现奥勒利安早已抢在他们前头占尽了先机：他手头各类公文凭证一应俱全、滴水不漏；任谁也奈何他不得。
+
+紧接着，各大营造开发公司亦开始蠢蠢欲动起来。他们举棋不定、不知该如何进退，亦吃不准斯特恩霍尔德落入其内兄（妻舅）的监护掌控之中，究竟于自身切身利益是有利还是有弊。
+
+那位精明老练的绅士（奥勒利安）旋即便洞悉了他们心中的诸般盘算，且对于借助强强联手究竟能谋取何等翻云覆雨之伟力，他心中更是洞若观火、成竹在胸。
+
+===Original===
+He opened negotiations with them. He pointed out to them privately that the real point at issue was not Sternhold, but the boy﻿—the heir﻿—for no one doubted the legitimacy. Who was to have the custody of the heir?
+
+Clever Aurelian hoped that by making friends with the companies who held the building leases that there would be no opposition to his holding the boy﻿—to his guardianship of the estate. He had strong grounds to go upon. To all intents and purposes he was the nearest relation. If the boy died, and no son of the phantom brother of Romy turned up, *perhaps* he might have a claim to the estate.
+
+He gave the companies to understand that if he had the guardianship of the boy their interests should be most carefully studied.
+
+They appeared favourable. The step was taken. The boy remained with his mother; his mother remained in her house, seeing Aurelian daily, and indeed watched by his *employees*.
+
+No change took place. Aurelian congratulated himself that all was going on favourably. The boy, who had little or no idea of the meaning of the word “father,” was constantly at Aurelian’s residence﻿—the asylum where his parent was confined﻿—playing with Aurelian’s son, who was carefully instructed to please him, and indeed was sharp enough already to require little instruction.
+
+===Chinese===
+他主动同他们开启了暗中交涉。他在私下向他们剖析指明，眼前纷争的真正症结根本不在于斯特恩霍尔德本人，而在于那个男童——那位法定继承人——盖因对其婚生正统地位，当世断无一人胆敢心存质疑。究竟该由谁来执掌对这位继承人的监护抚养大权？
+
+机警老谋的奥勒利安寄望于通过与持有营造租约（building leases）的各大公司结成同盟友好干系，便能确保自己在牢牢把控那幼童——进而由自己独揽对产业的监护托管权一事上——断不会遭遇任何阻力。他手握极其充分坚实的抗辩立足依据。就各方面实质而言，他都是其最为至近的骨肉至亲。倘若有朝一日这男孩不幸夭亡，且罗米（Romy）那个犹如幽灵般下落不明的兄弟又始终无子嗣现身，那么*或许*连他自己亦能顺理成章地对这份万贯家财提出一份索赔声索权呢。
+
+他向各大公司明确透底示意：只要由他出任那男童的法定监护人，各大公司的切身利益便势必将得到最为悉心关照的周全庇护。
+
+各大公司对此颇表赞许赞同。这关键一步就此落定。男孩继续留居在其生母身旁；他的生母则安居于自家府邸之中，每日与奥勒利安相见，且实际上自始至终皆处于其手下*雇员*（*employees*）的严密监视守望之下。
+
+一切皆风平浪静、未生变故。奥勒利安暗自庆幸万事皆顺遂心意、稳步推进。那个男孩对于“父亲”一词的含义几乎毫无概念，终日流连盘桓在奥勒利安的私邸宅院里——亦即其生父被幽禁深锁的那所疯人院——同奥勒利安的儿子打闹嬉戏；那孩子早已受过父亲的周密提点教导要百般讨得他的欢心，且生性本就精明乖觉，压根无需过多耳提面命。
+
+===Original===
+Sternhold lingered in his melancholy state. He was no longer violent﻿—simply dejected. He did not seem able to answer the simplest question. If asked if he was hungry, he would stare, and say something relating to his schooldays.
+
+And this was the man who had built Stirmingham. For five years he remained in this state, and then suddenly brightened up; and it was thought and *feared* that he would recover the use of his faculties. It lasted but three days. In that short time he wrote three important documents.
+
+The first was a statement to the effect that he had wronged Lucia. He now saw his folly﻿—he had been led into his persecution of her by designing people, and blamed himself for his subsequent conduct. He earnestly entreated her forgiveness. The second was a species of family history, short but complete, refuting the claims of the American Baskettes. They were indeed of the same name, he wrote, but not of the same blood. The truth was that the cotters who had lived in the Swamp, now covered with mansions, had no name. They were half gypsies; they had no registered or baptismal name.
+
+Will Baskette, who had been shot, was the chief man among them, and gradually they came by the country people to be called by his name. They were not blood relations in any sense of the term. This paper also gave the writer’s views of his transactions with the Sibbolds and the cotters or “Baskettes,” and concluded with the firmly expressed conviction﻿—the honest statement of a man near his end﻿—that his title was irrefutable, and he knew of no genuine claim.
+
+The third document was his Will. For now it appeared that hitherto he had never made a will at all. It was extremely short, but terse and unmistakable. It left the whole of his property, real and personal (with the single exception of the gift to Lucia), to his son, John Marese Baskette.
+
+The will Aurelian took care was properly attested, and by independent witnesses whom he sent for.
+
+===Chinese===
+斯特恩霍尔德在形销骨立的凄郁沉沦中苟延残喘。他已不再狂暴发难——唯独显得神情萧索、意气全消。他似乎已无法回应哪怕最简单浅显的问话。若是问他是否饥肠辘辘，他便只会双目圆睁呆呆凝视，嘴里嘟囔念叨起某些早年蒙童求学时节的琐碎旧事。
+
+而眼前这人，便是当年一手缔造营建了斯脱明翰的旷世巨擘。整整五年（5年）间他始终深陷于这等浑噩境况之中，随后神智却骤然放晴复苏；人们一度揣测且*唯恐*他将重获神智清明与决断心力。这份回光返照仅仅维系了短短三天（3天）。就在这极其短暂的余晖中，他亲笔写就了三份（3份）至关重要的文卷。
+
+其第一份乃是一篇陈情自白，大意是承认自己当年委屈亏待了露西娅。他如今方才看清了自己的愚昧昏聩——自己当初完全是被别有用心的奸佞之徒蛊惑挑唆，才走上了对她百般迫害的歧途，他对自身后来的诸般行径痛心疾首、深自悔恨。他恳切万分地祈求她的宽恕见谅。其第二份则是一部简短而详备的家族源流秘史，断然驳斥了美洲巴斯克特一族（American Baskettes）的索赔声索。他笔下写道，美洲那帮人虽确乎同冠此姓，却绝非同宗同源之同宗骨血。实情乃是当年聚居在那片泽地（Swamp）——如今已然广厦连云之地——之上的佃户棚民根本全无姓氏。他们不过是半吉普赛流民；他们既无户籍造册之大名，亦无洗礼受洗之教名。
+
+当年中枪毙命的威尔·巴斯克特（Will Baskette）乃是这帮人中的首领头目，乡民邻里久而久之便顺口以他的名姓来泛指称呼整个棚民聚落。就字面与实质的任何意义而言，他们都绝非骨肉血亲。此卷文书亦详述了著者本人对当年与西博尔德家族（Sibbolds）以及那帮佃农棚民或称“巴斯克特一伙”（“Baskettes”）诸般交易过往的亲身见解，并以极其坚定坚决的确凿信念收笔——一位大限将至之人在弥留之际的坦荡真言——坚称名下产权合法确凿、无懈可击，生平从未听闻世间存在任何合理合法的真正声索要求。
+
+其第三份文卷便是他的正式遗嘱（Will）。直到此时世人才赫然得知，在此之前他竟从未立过哪怕片言遗嘱。遗嘱行文极短，却言简意赅、字字千钧且无可争议。他将自己名下全部的不动产与动产（除赠予露西娅的一份赠产这一孤例外），悉数归属于其幼子约翰·马雷斯·巴斯克特（John Marese Baskette）继承。
+
+奥勒利安百般费尽心机，确保该遗嘱依律妥帖完成了见证签署程序，且见证人皆是由他亲自差人特意延请而来的独立中立见证人。
+
+===Original===
+On the fourth day old Sternhold died, quietly and without a word. He was buried, and hardly was he in the tomb before the battle began. The companies at once cut off all connection with Aurelian. They had reckoned upon his managing to get their terms at all events extended, as he had promised. The Corporation refused any honours to the dead king, and all eagerly sought about for the means of dividing the spoil.
+
+After all their consultations, not all the subtlety of twenty solicitors could suggest any feasible plan﻿—the old man had baffled them at last. It was useless to plead that he was insane, and actually in an asylum at the moment of executing the will. What was the good even if such a plea was successful﻿—if the will was upset, the property would descend to the boy just the same. There seemed no way of getting at it.
+
+But at last a weak point was found. It was a time when a great deal of commotion was made about the Roman Catholic question and the religious education of minors. Now Lucia was certainly half a foreigner, and it was believed she was a Catholic. Aurelian was certainly a Catholic. With all his cunning he had not foreseen this, and he had allowed himself to become a somewhat prominent member of the Catholic community in Stirmingham. He had no religion, but it paid him. Catholics are rich people, and when rich people go insane they are profitable. So he was caught in his own trap.
+
+There was an agitation got up among the ultra-Protestant community. Funds were started to release the heir from the clasp of Rome. The companies, the Corporation, all joined in the outcry. The question was made a national one by the newspapers. But there was one difficulty: the law required that there should be a person to sue. After much trouble this person was selected in one of the Baskettes of American origin, who had settled in Stirmingham, and claimed to be a nearer relation than Aurelian.
+
+The battle was long and furious, and cost heavy sums. No expense was spared on either side, and the estate got still further encumbered. It promised to be a drawn battle; but at last, having passed all the tribunals, it began to approach the place of power, and to be discussed in the Ministerial Cabinet. There was a man there who desired to obtain the Catholic vote of Ireland, and the Aurelian party began to boast already of success. But this very boasting spoilt their game. The Ministry lost the confidence of the people, the House followed suit, a new Ministry came into place, and the final decision was against the Catholic, or, as they termed themselves, legitimate party﻿—for they said the uncle and the mother were the legitimate guardians.
+
+The result was in truth disappointing to all the parties. The boy was made a ward of Chancery, proper receivers of the estate were appointed, and the companies who had begun to exult were entrapped. The lad was taken from his mother and uncle, and sent to Eton to prepare for college.
+
+Thus a new element of complexity was added to the already chaotic state of this vast estate.
+
+===Chinese===
+到了第四天（第4天），老斯特恩霍尔德溘然长逝，安详平静，未留片言只语。他被下葬入土，而遗体甫入幽冥墓穴，一场血雨腥风的大战便已轰然拉开帷幕。各大营造公司立时斩断了同奥勒利安的一切往来牵连。他们早先完全指望着他能履行诺言，无论如何都要设法将其租约条款予以展期顺延。市政自治会（The Corporation）断然拒绝向这位死去的城邑巨擘国王致以任何追思荣典，人人皆如饥似渴、两眼放光地四处窥伺，企图寻觅瓜分这具庞大尸身残羹分肥的门道手段。
+
+在一轮又一轮闭门密商之后，任凭整整二十名（20名）事务律师（solicitors）机关算尽、使尽全身解数机变，亦未能勾勒构想出任何切实可行的盘算——老头子在弥留终局之际，终究将这帮人彻底挫败戏耍了一番。辩称他在立定遗嘱那一刻神志丧失、且彼时确凿身处于疯人院之中，根本是白费心机的徒劳之举。退一步讲，纵然此类诉求真能侥幸得逞又有何益处——遗嘱一旦被推翻作废，整座滔天产业按照继承律例依旧将由那个男孩原原本本全盘承袭。看来外界当真毫无半点插足染指的缝隙可钻。
+
+然而千虑之下，终于有人觅得了一处致命软肋。彼时举国正因罗马天主教（Roman Catholic）问题以及未成年人的宗教培育教养而闹得沸沸扬扬、骚动四起。偏偏露西娅确有一半外邦血统，且世人皆笃信她是个天主教徒。奥勒利安则更是个确凿无疑的天主教徒。任凭他平日如何老奸巨猾，却百密一疏未曾料算到这一节，且早年他还由着自己成了斯脱明翰天主教群体中一位颇具威望声面的显赫人物。他本人其实毫无宗教信仰可言，只因这顶门面能带来滚滚实利。天主教徒多为豪门巨富，而豪门巨富一旦精神错乱发起疯来，便最是油水丰厚、有利可图。如此一来，他反倒作茧自缚，结结实实栽进了自己亲手挖掘的圈套之中。
+
+极端新教徒（ultra-Protestant）社群立时掀起了一场雷霆般的抗议骚动。民间设立了专项筹募基金，誓要将法定继承人从“罗马教廷的铁爪羁绊”中解救出来。各大营造公司、市政自治会尽数加入了这场声嘶力竭的声讨浪潮。经各大报章推波助澜，这一纷争骤然升格为撼动全国的公众焦点议题。然而横亘在眼前的唯有一大难关：律法明文规定必须由具备法定诉讼资格之人具名提起诉讼。历经百般周折挑选之后，此一人选终于落定在定居于斯脱明翰的一名美洲血裔巴斯克特族人身上，此人声称自己与死者的血亲干系比奥勒利安更为切近。
+
+这场鏖战漫长而酷烈惨烈，消耗了难以计数的万两白银巨资。交锋双方皆不惜血本一掷千金，致使整座庞大产业被套上了更为沉重的债务抵押枷锁。这场缠斗眼看便要演变为旷日持久的不分胜负之局；然而在层层闯过各级审判法庭之后，争端终于逐步逼近了最高权力的枢纽中枢，并被列入了内阁大臣会议（Ministerial Cabinet）的议题案头。阁臣之中恰有一人急欲招揽笼络爱尔兰的天主教选民选票，奥勒利安一党见状便已得意忘形、提前大肆吹嘘胜券在握。然而正是这份狂妄吹嘘彻底断送了他们的大好前程。内阁丧失了民众的信任，下议院（the House）亦起而效尤倒戈，新一届内阁走马上任组阁，最终的裁决彻底不利于天主教派——或者按他们自封的雅号，“正统派”（legitimate party）——因为他们坚称胞舅与生母才是理所当然的法定正统监护人。
+
+这一结局说到底着实令所有涉案各方大失所望、尽皆落空。这个男童被裁定为大法官法院的受监护人（ward of Chancery），产业亦指定了合规的法定官方财产接管人（receivers），而那些早先已然按捺不住喜上眉梢的各大营造公司反倒彻底落入了法律罗网与圈套。少年被硬生生从生母与舅父身旁带走，被送往伊顿公学（Eton）寄宿就读，为日后考入大学做预备操持。
+
+如此这般，在这座广袤滔天产业原本便已盘根错节、乱成一团的混沌乱局之上，又凭空平添了一重新生的错综复杂之纠葛。
+
+## X / 第十章
+
+===Original===
+If ever there was a life that illustrated the oft-quoted phrase “poor humanity,” it was that of Sternhold Baskette. But this is not the place to moralise﻿—we must hasten on. The orchestra has nearly finished the overture; the play will soon begin.
+
+Lucia had now no longer any reason for restraint. Her boy was safe﻿—safe as the laws of a great country could make him﻿—certain to inherit a property which by the time he was forty would be of value surpassing calculation. She rejoiced in it, gloried in it. To her it was more welcome than the confirmed guardianship of Aurelian would have been, because it left her free.
+
+The lad was at Eton, and happy﻿—far happier than he could have been elsewhere. His mother immediately commenced a course which led her by a rapid descent to the lowest degradation.
+
+She returned to Paris. Aurelian felt it was useless now to interfere, neither could he afford more expense.
+
+She easily got upon the stage again, and became more popular than ever. At the age of forty she was even more handsome than in her youth. Her features had been refined by the passage of time and by the restraint to which she had been subjected. Her form was more fully developed.
+
+It is unpleasant to linger on this woman’s disgrace. She formed a *liaison* with a rich foreign gentleman, retired with him from Paris after a time, and the *Stirmingham Daily Post*, which pursued the Baskettes with unmitigated hatred year after year, did not fail to chronicle the birth of a son.
+
+===Chinese===
+倘若世间曾有哪段人生能给那句常被人援引的“可怜的人性”作最透彻的注脚，那便莫过于斯特恩霍尔德·巴斯克特（Sternhold Baskette）的一生了。然而此地并非说教布道之所——我们必须快马加鞭赶路。管弦乐队的前奏曲已近尾声，正戏即将开场。
+
+露西娅（Lucia）此刻再也没有任何克己自持的由头了。她的孩子安然无恙——在这泱泱大国的律法庇护下已是稳如磐石——注定要继承一份等他年满四十岁（40岁）时价值便将超乎估量的庞大家业。她为此由衷欢喜，引以为傲。对她而言，这番结局甚至远比将法定监护权彻底判归奥勒利安（Aurelian）更教她称心惬意，因这彻底还了她自由之身。
+
+那少年寄读于伊顿公学（Eton），过得欢欣惬意——远比在世间任何别处都要快活得多。而他的生母却旋即踏上了一条急转直下、直坠道德最底层深渊的放浪途程。
+
+她重返巴黎（Paris）。奥勒利安深知此刻出面干预已属徒劳，况且他也再负担不起更多的开销花销了。
+
+她轻而易举地再度重登红毡舞台，且比以往任何时候都更加声名大噪、备受追捧。年届四十岁（40岁）的她，甚至比青春韶华时更显美艳动人。岁月的淘洗沉淀以及昔日所蒙受的拘束管束，反而使她的五官容貌愈发精致端丽；她的身段亦出落得更加丰腴绰约。
+
+流连于这个女人的堕落丑闻实非赏心乐事。她同一位富有的外邦绅士暗结私情（*liaison*），未几便随同其隐退离开了巴黎；而常年以来对巴斯克特一家怀着刻骨仇恨百般穷追猛打的《斯脱明翰每日邮报》（*Stirmingham Daily Post*），自是没有放过大肆登载她诞下一个儿子的消息。
+
+===Original===
+Aurelian, baffled, was not beaten. He was a resolute and patient man. Like the famous Carthaginian father, he brought up his son and educated him to consider the Baskette estates as the one object of his attention﻿—only in this case it was not for destruction, but for preservation.
+
+When young John Marese Baskette, the heir, after distinguishing himself at Eton, was sent higher up the Thames to Oxford, Aurelian immediately placed his son, Theodore Marese, at the same college.
+
+The result was exactly as he had foreseen. The heir formed a bond of friendship﻿—such as it is in these days﻿—with Theodore. Their one topic of conversation was the estate.
+
+John was full of the most romantic notions. He was in youth a really exemplary lad﻿—clever, hardworking, winning to himself the good will of all men. Theodore had a genuine liking for his cousin﻿—then, at all events, though probably in after life the attachment he professed was chiefly caused by self interest.
+
+John was full of ambitious dreams. His vivid imagination had been worked upon by the talk among his companions about the famous owner of twenty millions sterling﻿—his father. Upon an old bookstall he obtained a copy of *The Life of Sternhold Baskette*, now out of print. It inflamed him to the uttermost. There was good metal in the boy if he had only had friends and parents to put it to proper use. He formed the most extraordinary schemes as to what he would do with this wealth when he became of age, and stepped at one bound into the full enjoyment of it, as he supposed he should.
+
+It was all to be used for the alleviation of the misery of the world, for the relief of the poor, for the succouring of the afflicted, the advancement of all means that could mitigate the penalties attaching to human existence.
+
+As time wore on, however, these benevolent intentions received their first check.
+
+===Chinese===
+奥勒利安虽遭重挫，却绝未认输。他是个心志坚毅且极具耐性之人。宛如那位名垂青史的迦太基名将之父（the famous Carthaginian father），他悉心抚养并训育自己的儿子，教他将巴斯克特产业（Baskette estates）视作毕生全神贯注的唯一目标——只不过程度恰好相反，在此非为毁灭，而是为了守护据为己有。
+
+当年少的法定继承人约翰·马雷斯·巴斯克特（John Marese Baskette）在伊顿公学出类拔萃崭露头角、被顺着泰晤士河（Thames）溯流送往牛津（Oxford）深造之时，奥勒利安旋即将自己的儿子西奥多·马雷斯（Theodore Marese）安置进了同一所学院。
+
+结果正如他所逆料的那般严丝合缝。这位继承人同西奥多结下了——照当今世风所见的那种——深厚同侪友谊。他们朝夕交谈的唯一话题，便始终是那片滔天产业。
+
+约翰满脑子皆是最为浪漫不经的奇思妙想。在少年时节，他着实是个无可挑剔的模范少年——聪颖过人、勤勉笃学，赢得了举座人等的由衷好感。西奥多对这位表弟亦怀有一份真诚的喜爱——至少彼时彼刻确乎如此，尽管在往后的岁月里，他所宣称的深情厚谊大抵多半是由自私图谋催生而来的。
+
+约翰满怀雄心勃勃的壮志幻梦。同窗伴读们口中关于那位坐拥两千万英镑（20,000,000英镑 / 2000万英镑）巨富的生父的诸般闲谈，彻底点燃了他极其活跃的想象力。在一家旧书摊上，他偶得了一册如今早已绝版的《斯特恩霍尔德·巴斯克特传》（*The Life of Sternhold Baskette*）。此书令他心潮澎湃、热血沸腾到了极点。这少年身上原本怀有不可多得的良材质地，只消有良友与高堂加以善诱正道。他勾勒构想出种种匪夷所思的旷世宏图，盘算着待到自己行完成年礼、照自己所料想的那样一步登天尽情坐享这份万贯家财之际，究竟该当如何挥斥方遒。
+
+这一切资财皆当用于消弭人世间的苦难，用于救济颠沛流离的贫弱，用于扶危济困抚慰罹难生灵，并竭力推进一切得以减免人类生存原罪苦痛的善举良策。
+
+然而光阴茬苒，这些仁慈宽厚的宏愿初初付诸尘世，便迎头撞上了第一道冷酷挫折（第1次碰壁）。
+
+===Original===
+He reached his twenty-first birthday. He claimed his birthright, and was refused. Briefly, the reason was because the companies and the American claimants had entered pleas, and because also the property was terribly encumbered, and would require long years of nursing yet before it could be cleared, and this nursing the higher Courts insisted upon.
+
+Instead of the magnificent income he expected, the young man received two thousand pounds per annum only. It struck his nature a heavy blow, and did much to pervert it, for he looked upon it in the sense of a shameful injustice. With Theodore he left college; at all events he was now his own master, and entered “life.”
+
+Everyone knows what “life” is to a young man of twenty-one with two thousand a year certain﻿—the power of borrowing to a wide margin, and no monitor to check and retard the inevitable course.
+
+Theodore was much older﻿—fully thirty at this time; but he was as eager for enjoyment, and perhaps more so.
+
+To make the story short, they ran through every species of extravagance﻿—visited Paris, Vienna, and all the continental centres of dissipation.
+
+===Chinese===
+他迎来了自己的二十一岁（21岁）生辰。他正式声索依律归属自身的继承长子权，却遭到了断然回绝。简而言之，缘由在于各大营造公司以及来自美洲的索赔人群体（American claimants）皆已呈递了抗辩状书；加之整座产业债台高筑、抵押重重，尚需历经旷日持久的数年培植休养方能彻底理清产权债务，而这一休养整饬程序乃是各级高等法院（higher Courts）所严加坚持的硬性法令。
+
+这名年轻人不仅未能如愿领受所期盼的那笔富丽堂皇的滔天进项，反倒每年仅获发区区两千镑（2,000镑）年金。这记闷棍给了他的天性以沉重一击，且在极大程度上扭曲了他的秉性心智，因在他看来，这无异于一场蒙羞受辱的不义掠夺。他同西奥多一道离开了大学；无论如何，他此刻终究成了自己的主宰，昂首跨入了所谓的“大千尘世”（“life”）。
+
+人尽皆知，对于一个坐拥每年两千镑（2,000镑）旱涝保收进项、年方二十一岁（21岁）的青年男子而言，“入世”究竟意味着什么——那意味着拥有能够大肆举债借贷的巨额信用额度，且身旁再无半个规诫提点的师长来约束减缓那条不可避免的堕落轨迹。
+
+西奥多年长得多——彼时已是整整三十岁（30岁）开外；但他对于声色犬马的渴求却丝毫不让分毫，甚或比表弟尤有过之。
+
+长话短说，他们将凡人所能想见的诸般奢靡挥霍尝了个遍——游历巴黎、维也纳（Vienna），以及欧洲大陆所有声色犬马、纸醉金迷的销金窟。
+
+===Original===
+Ten whole years passed away. John Marese Baskette was by this time a thorough man of the world, deeply in debt, brilliant and fascinating in manner, false and selfish to the backbone. He inherited his mother’s beauty. A tall, broad, well-made man, dark curling hair, large dark eyes, and large eyelashes, bronzed complexion, which, when he was excited, glowed with almost womanly brilliance; strong as a lion, gentle in manner, and fierce as a tiger under the velvet glove. Polished and plausible, there were those who deemed him shallow and wholly concerned with the pleasure of the hour; but they were mistaken.
+
+John Marese Baskette had rubbed off all the soft and good aspirations of his boyhood; but the ambition which was at the bottom of those schemes remained, and had intensified tenfold. He was burning with ambition. The hereditary mind of the Baskettes, their brain power, had descended to him in full vigour (though hitherto he had wasted it), and he also inherited their thirst for wealth. But his idea of obtaining it was totally opposed to the family tradition. The family tradition was a private life devoted with the patience and self-denial of a martyr to the accumulation of gold.
+
+Marese’s one absorbing idea was power. To be a ruler, a statesman, a leader, was his one consuming desire. As a ruler he thought, as a member of the Cabinet, it would be easy for him to affect the market in his favour, for Marese was a gambler already upon a gigantic scale. The Stock Exchange and the Bourse were his arena.
+
+The intense vanity of the man, which led him to seriously hope even for the English Premiership, was, doubtless, a *trait* derived from his mother. “If I had my rights,” he was accustomed to say to Theodore, “I should be not only the wealthiest man in England, but in Europe and America. My father’s property has more than doubled in value. In England the wealthiest man at once takes a position above crowds of clever people who have nothing but their talents. Without any conceit, I can safely say that I am clever. A clever, wealthy man is so great a rarity that my elevation is a certainty. But nothing can be done without money. At present my wealth is a shadow only. The one thing, Theodore, is money. Our Stock Exchange labour is, in a sense, wasted; our operations are not large enough. What we make is barely sufficient to provide us with common luxuries (he did not pretend to say necessities) and to keep our creditors quiet. Nothing remains for bolder actions. I am thirty, and I have not yet entered the House.”
+
+===Chinese===
+整整十年（10年）光阴悄然流逝。约翰·马雷斯·巴斯克特（John Marese Baskette）此时已然出落成一个彻头彻尾的老练世故之徒：债务缠身、举止从容璀璨而极富魅惑，骨子里却虚伪透顶、自私入骨。他承袭了生母的绝伦美貌。身形高大魁梧、体态匀称健美，一头乌黑卷发，生着一双硕大深邃的黑眸与浓密修长的睫毛，古铜色的肤色在情绪激昂兴奋之际，甚至泛起一股近乎女色般的艳丽光泽；他气力壮硕如雄狮，举止温文尔雅，而在那副天鹅绒手套掩映之下，却藏着如恶虎般的凶残狠戾。他圆滑得体、辞令动听，世人多有将其视作浮华浅薄、唯知及时行乐之辈；然而这帮人全然看走了眼。
+
+约翰·马雷斯·巴斯克特早已将少年时节那些柔软良善的宏愿磨砺殆尽；然而沉淀在那些宏图底部的野心却岿然不动，反倒暴涨了十倍（10倍）。他浑身奔涌着熊熊野心之火。巴斯克特家族世代相传的心智韬略与大脑才智，以充沛丰盈的劲头原原本本遗传到了他的身上（尽管迄今为止他一概将其付诸挥霍荒废），且他亦同样承袭了家族对财富那股贪得无厌的饥渴。然而，他关于攫取财富的盘算，却同家族祖传的传统彻底背道而驰。巴斯克特家族的门风传统，乃是怀着殉道者般的隐忍耐力与苦行克己，终身避世蛰居、一门心思聚敛真金白银。
+
+马雷斯（Marese）心头唯一盘桓占据的念头乃是权力。成为一位统治者、一名国务政治家、一位领袖巨擘，乃是他销魂蚀骨的吞噬性欲望。他心想，一旦身居统治高位，一旦跻身内阁大臣（Cabinet）之列，自己便能易如反掌地操纵波弄市场走向以牟取私利，盖因马雷斯此刻已然是一位呼风唤雨的超级巨赌之徒。伦敦证券交易所（The Stock Exchange）与巴黎证券交易所（the Bourse）便是他鏖战搏杀的角斗竞技场。
+
+此人那股炽烈至极的虚荣心，甚至驱使他煞有介事地希冀觊觎起英国首相（English Premiership）的至尊宝座，而这无疑是承袭自其母的一项*特质*（*trait*）。“倘若我能拿回应得的权益，”他惯常对西奥多念叨道，“我不仅将成为全英格兰首富，更将问鼎全欧罗巴与美洲之冠。我父亲遗下的产业估值早已翻了一倍以上。在英格兰，首屈一指的首富地位立时便能凌驾于成群结队除了一腔才华便一无所有的机巧文士之上。平心而论绝非我狂妄自大，我大可断言自己才智绝伦。一个既聪颖绝顶又富可敌国的男子在世间实属凤毛麟角，我的飞黄腾达势在必然。然而没有金钱便万事皆休。眼下我的财富不过是一抹虚幻泡影。唯一紧要的关键，西奥多，唯有金钱。我们在证券交易所的一番苦心经营，在某种意义上简直是白费心机；我们的盘口操盘手笔还远远不够宏大。我们所赚得的进项，仅够维系日常寻常的奢靡享乐（他压根懒得提什么基本生计用度），并勉强稳住那些债主讨债之口。手头根本未曾留有余裕以施展更宏大决绝的魄力手笔。我已经三十岁（30岁）了，却至今仍未踏入下议院（the House）的大门。”
+
+===Original===
+This last remark was always the conclusion of his reflections. In a sense, it was like Caesar lamenting upon seeing a statue of Alexander﻿—that he had done nothing at an age when Alexander had conquered the world. He had not even the means to fight the enemies who withheld his birthright from him. The bitterness engendered of these wrongs, the constant brooding over the career that was lost to him, obscured what little moral sense had been left in him after the course of life he had been through; and the once gentle boy was now ripe for any guilt. The verse so often upon the lips of the tyrant was forever in his mind, and perpetually escaped him unconsciously﻿—
+
+> Be just, unless a kingdom tempt to break the laws,
+ 
+
+ For sovereign power alone can justify the cause.
+
+Like his father Sternhold, he looked upon the undisputed possession of such an estate as conferring powers and position nothing inferior to that of a monarch. His dislike to all things American﻿—in consequence of the claims, now more loudly proclaimed than ever, of the Baskettes from the States﻿—grew to be almost a monomania. He wished that the United States people had but one neck, that he might destroy them all at once﻿—applying the Roman emperor’s saying to his own affairs.
+
+His especially favourite study was *The Prince* of Machiavelli, which he always carried with him. His copy was annotated with a scheme for applying the instructions therein given to modern times﻿—the outline of the original requiring much modification to suit the changes in the constitution of society. Some day he hoped to utilise the labours of the man whose name has become the familiar sobriquet of the Devil.
+
+===Chinese===
+这最后一句慨叹，向来是他长吁短叹收尾的定调之语。在某种意义上，这恰如恺撒（Caesar）瞻仰亚历山大（Alexander）雕像时的扼腕痛惜——慨叹自己在亚历山大早已征服世界的年纪，却仍旧一事无成。他甚至连同那些肆意剥夺自己长子继承权的仇敌决一死战的本钱都没有。这些屈辱不义所孕育的刻骨怨愤，以及对他所痛失前程的日夜反复咀嚼沉吟，彻底蒙蔽了他在历经沧桑沉沦后心头仅存的丁点道德良知；而当年那个温文尔雅的少年，如今已彻底蜕变熟透，随时甘冒天下之大不韪去犯下任何罪孽。暴君常年挂在唇齿间的那两句诗篇，时刻在他脑海中挥之不去，且总在不经意间从他口中脱口而出——
+
+> 恪守正道，除非王权相诱引；
+ 
+
+ 盖因唯有至尊大权，方能成就大谋名分。
+
+如同其父斯特恩霍尔德那般，他亦将对这片浩瀚产业拥有无可争议的绝对产权，视作赋予了自己丝毫不逊于哪怕一位人间君王的权柄与显赫地位。因着那些来自美利坚合众国的巴斯克特一伙（Baskettes from the States）如今愈发甚嚣尘上的喧嚣声索索赔，他对关于美国的一切事物皆产生了刻骨嫌恶，这股厌恶甚至日渐演变为一种近乎偏执狂热的病态执念。他真恨不得全体美利坚合众国民众只有一条脖颈，好教他能够手起刀落一举斩尽杀绝——将那位古罗马皇帝（Roman emperor）的残暴名言生搬硬套用在了自家的宿怨私务之上。
+
+他尤为钟爱研读的典籍乃是马基雅维利（Machiavelli）的《君王论》（*The Prince*），此书他向来随身携行。他所藏的书卷旁批注着一套将书中训诫机略灵活运用于当今现代世道的周密构想——原书的大纲框架需作大量审慎修正，以切合社会政治体制结构的翻覆变迁。他满心期冀着有朝一日能够亲自践行施展这位智士的心血大成；而那人的名姓，在民间早已化作魔鬼（the Devil）人尽皆知的戏谑代称。
+
+===Original===
+Theodore, whom Aurelian had made qualify as a surgeon, was imbued with an inherited taste for recondite research. He would return from a wild scene of debauchery at early dawn, and drawing the curtains and lighting his lamp to exclude daylight, plunge into the devious paths of forbidden science. Keen and shrewd as he was, he did not disdain even alchemy, bringing to the crude ideas of the ancients all the knowledge of the moderns. Cruel by nature, he excelled in the manipulation of the dissecting knife, and in the cities upon the Continent where their wanderings led them, lost no opportunity of practising with the resident medical men, or of studying those wonderful museums which are concealed in certain places abroad. Marese was the fiery charger, ready to dash at every obstacle Theodore was the charioteer﻿—the head which guided and suggested. Yet all their concentrated thought could not devise a method by which Marese might obtain the full enjoyment of his estate. Briefly, this was the condition of Marese’s mind and his position, when the death of Aurelian took place, and a letter reached them written by him in his last hours, entreating their return to Stirmingham for reasons connected with the estate. They went, and a woman went with them as far as London﻿—a woman whom we must meet hereafter, but who shall be avoided as much as possible.
+
+They arrived at Stirmingham unannounced, and examined the papers which the deceased had particularly recommended to their study. Aurelian, as has been said, was baffled but not beaten. The fascination of the vast estate held his mind, as it held so many others, in an iron vice. The whole of his life was devoted to it. He had searched and searched back into the past, groping from point to point, and he had accumulated such a mass of evidence as had never been suspected.
+
+He knew far more even than poor Sternhold, who had occupied himself exclusively with the future.
+
+===Chinese===
+西奥多在奥勒利安的刻意栽培下早已取得了外科医师（surgeon）从业资格，骨子里亦浸润着一份遗传自家族的对玄奥僻异研究的嗜好。他往往会在拂晓破晓时分从狂暴浪荡的寻欢作乐风月场抽身归来，拉拢窗帘、点燃孤灯以隔绝天光晨曦，一头扎进禁忌科学的幽微诡秘蹊径之中。凭着他的敏锐机警与深沉算计，他甚至对炼金术（alchemy）亦毫不鄙弃，反而将现代人的全盘新知悉数倾注融入古人的粗糙臆想之中。他天性残酷冷血，操弄起解剖手术刀来技艺超群神乎其技；而在两人流连漫游的欧洲大陆各大城邑间，他从不放过任何同当地驻地医者切磋切磋、或是深入探究欧陆某些隐秘角落所藏那些匪夷所思怪异博物馆的良机。马雷斯乃是那匹桀骜不驯、随时准备冲撞一切羁绊阻碍的烈马战骑；西奥多则是那位驭手驾驭者——在幕后指引航向、出谋划策的中枢头脑。然而，任凭两人如何绞尽脑汁、搜肠刮肚，却始终未能谋划出一条得以教马雷斯彻底坐享全盘产业的万全良策。简而言之，当奥勒利安溘然长逝之时，马雷斯的心境与处境便是这般光景；彼时，一封奥勒利安在弥留之际亲笔书就的遗信送抵了他们手中，信中因涉产业重大干系恳请他们速速返回斯脱明翰（Stirmingham）。他们动身启程了，随行的还有一名女子，一路相伴直至伦敦（London）——这位女子我们在后文自会相逢，但眼下自当尽量避而不谈。
+
+他们悄无声息地抵埠斯脱明翰，并未惊动外界分毫，随即仔细检阅了亡人特意叮嘱举荐他们潜心研读的案卷文书。诚如前文所述，奥勒利安虽曾碰壁受挫，却绝未被彻底击垮。那座庞大产业的致命魔力宛如一道沉重铁钳，死死桎梏着他的心智心魂，正如它同样牢牢钳制住了世间诸多痴汉一般。他的一生尽皆倾注交付于此。他不断向历史幽微深处抽丝剥茧穷搜冥索，步步为营寸步不离，搜集积攒下了一整批外界做梦亦未曾料想到的如山铁证卷宗。
+
+他所洞悉探知的内幕玄机，甚至远胜于那位可怜的、毕生唯独一门心思钻营谋划未来的斯特恩霍尔德。
+
+===Original===
+Marese and Theodore, living quietly in the residence attached to the asylum for the insane, which Aurelian had continued to keep, carefully studied these papers by the light of the lucid commentary the dead man had left. It is needless to recount the whole of the contents﻿—most of them are known already to the reader. But the substance of it all was that three great dangers menaced the estate. The first was the claims of the Baskettes from America.
+
+The evidence which Aurelian had collected was clear that the land they had occupied in the Swamp had been practically theirs, since they had paid no rent; but as to their power of handing it over to Sternhold, it was extremely questionable. The second great danger was the claim of a new tribe that had recently started up﻿—the descendants of James Sibbold, who had also expatriated themselves.
+
+It was doubtful if the transfer made by their ancestors could be maintained, and for this simple reason﻿—it was doubtful whether James Sibbold himself had any right to the property his sons sold to Sternhold. He was not the eldest son. The eldest son, Arthur, had disappeared for a number of years; but there was not the slightest proof that he had died childless. Far from it. Aurelian, incessantly searching, had found out what no one else yet knew﻿—that Arthur had married, had had children, and that one at least of his descendants was living but a short time since.
+
+===Chinese===
+马雷斯与西奥多深居简出，悄然蛰居在附属于那所疯人院的私邸寓所之中——这所疯人院此前一直由奥勒利安操持打理——借着亡人留下的清晰详尽批注阐释，逐卷审读着这批卷宗文书。个中全部始末大可不必一一赘述——其绝大部分读者诸君早已了然于胸。然而诸般卷册之核心要义，概括起来无外乎三大危险（3大危险）正虎视眈眈危及着整座产业。其第一大危险，便是来自美洲的巴斯克特一伙（the Baskettes from America）所提出的产权声索。
+
+奥勒利安所搜罗排查的确凿证据确凿指明，当年他们在那片泽地（the Swamp）中所占据盘踞的地皮，由于从未缴纳过半分地租租金，在实质意义上确已归其所有；然而至于他们究竟是否握有将该地盘转让交托给斯特恩霍尔德的法定权柄，端的是大存疑问。其第二大危险，则是近来半路杀出的一个新兴宗族所提出的声索要求——亦即同样早已远走异国他乡的詹姆斯·西博尔德（James Sibbold）的后裔子嗣。
+
+他们先祖当年所达成的产权转让协议是否能够依律维持立足，着实大存疑窦，其缘由浅显不过——詹姆斯·西博尔德本人对于其众子转让变卖予斯特恩霍尔德的那份产业，究竟是否享有合法权利，本身便大成问题。他并非家族长子。长子阿瑟（Arthur）虽已杳无音信下落不明长达多年，然而世间却断无半分真凭实据足以证明他殁时膝下无子。实情远非如此。奥勒利安凭借不知疲倦的穷追查究，赫然探知了彼时世人尚浑然不晓的惊天秘辛——阿瑟当年明媒正娶成家立室，诞育了子女后嗣，且其血脉子嗣中至少有一位在不久之前仍旧安然在世。
+
+===Original===
+When Marese had read thus far his countenance turned livid, and Theodore feared he would have fallen in a fit. The savage passions inherited from his mother surged up in his frame, and overmastered him. He was ill for days, almost unconscious﻿—the shock was so great, his passion so fierce﻿—but presently recovering, read on.
+
+Aurelian had traced Arthur in his wanderings, had traced his marriage﻿—but there was one loophole. Do what he might, Aurelian could not discover *where* Arthur had married. It was in London, but a minute search failed to discover the church, and the register could not be found.
+
+This fact, and the fact of the long silence, the absence of any claim being put forward, led Aurelian to believe that there really was no legal marriage﻿—that it was only reputed. He hoped as much, at all events.
+
+There was another loophole﻿—the deed which old Sibbold had so treasured in his padlocked oaken chest﻿—the deed which settled the inheritance (on the female as well as the male)﻿—had disappeared. Sternhold had searched for it and failed. It was lost. If the marriage could not be proved, and if the deed was really lost, then there was no danger from Arthur Sibbold’s descendants; but there remained those “ifs.” Also, if Arthur’s claim was put aside, then the succession would of course belong to his brother James Sibbold’s descendants: but then again came in the question﻿—Could these Sibbolds sign away (to Sternhold) an inheritance which at the time was *entailed*?
+
+===Chinese===
+当马雷斯读到此处时，他的面庞顿时煞白铁青、面如死灰，西奥多一度唯恐他会痉挛抽搐昏厥过去。遗传自其母的那股野蛮暴戾狂怒在他胸膛中翻江倒海般奔涌狂窜，彻底压垮制服了他的理智心神。他一连数日缠绵病榻，几近不省人事——那番震恐骇然委实太过剧烈，其激愤狂暴委实太过酷烈——然而未几他终于缓过气来，继续展卷读了下去。
+
+奥勒利安顺着阿瑟颠沛流离的行迹一路追踪查究，查明了他当年的婚娶大礼——然而其间却横亘着一处致命漏洞。任凭奥勒利安如何使尽浑身解数，却始终未能查明阿瑟当年究竟是在*何处*举行的婚礼。那场婚礼确是在伦敦（London）举行，然而翻箱倒柜的详备搜寻却未能查出究竟是在哪座教堂完婚，且当年的婚姻登记造册卷宗亦是下落不明、杳无踪迹。
+
+这一事实，加之漫长岁月里的寂然无声、以及自始至终未曾有哪怕一丝一毫声索诉求正式提出，促使奥勒利安不由笃信世间根本未曾有过合法缔结的婚姻——所谓婚盟不过是坊间讹传的名义挂名罢了。无论如何，他心头巴不得实情确凿如此。
+
+除此而外尚有另一重漏洞——当年被老西博尔德（old Sibbold）珍而重之深锁在挂锁橡木箱柜之中的那份地契契据——那份确立了财产继承限定权（传男亦传女）的关键契卷——早已不翼而飞。斯特恩霍尔德当年穷搜苦寻亦无功而返。契据彻底失落了。倘若那桩婚配根本无法出具合法证明，且那份地契亦确凿遗失无踪，那么阿瑟·西博尔德（Arthur Sibbold）的子嗣后人便构不成任何实质威胁；然而横亘在眼前的终究脱不开那些“倘若”。再者，即便将阿瑟一系的声索权全然撇在一旁，继承权理所当然便将落入其胞弟詹姆斯·西博尔德的后嗣之手；然而如此一来便又卷入了一个死结疑问——当年这帮西博尔德后人，究竟有没有法定资格将一份彼时设立了*限定继承*（*entailed*）的祖传产业，大笔一挥签字画押转让（给斯特恩霍尔德）？
+
+===Original===
+Aurelian finished with several hints and schemes which need not be gone into here, and indeed were never carried out. But his one great point throughout was a warning against the living descendant of Arthur Sibbold, whose name and present address he had discovered and left for Marese, and against the companies who held the leases. “For,” said he, “these companies would foster any and every claim against the estate; anything to bar the succession of Marese, the heir, in order to obtain a grant or extension of time from the courts of law, to enable them to hold the property till the succession to the estate was established.” These companies were so rich and powerful that it was difficult to contend against them. Their strength was money, their weapons were the various claimants.
+
+“Therefore,” wrote Aurelian, “the first thing is money, and I wish my property to be used freely for this end, convinced that you will do Theodore full justice; and I bid you, if possible, to take the *weapons* of the companies out of their hands. Without the claimants they are powerless.”
+
+These papers, and the facts and reflections they contained, made the deepest impression upon Marese and Theodore. In secret they walked through the city of Stirmingham, and marked its wealth, its vastness, its trade and population.
+
+“And nearly all this is mine,” whispered Marese, pale as death in his subdued excitement. He had to hold Theodore’s arm to sustain his body, for, strong as he was, he trembled.
+
+Next day they left for London, for Marese could not bear the Tantalus-like view of the wealth which was and was not his. In London they thought and planned as only such men seeking such an end can think and plan.
+
+===Chinese===
+奥勒利安在卷末留下了若干点拨提点与机变方略，在此自无需详加赘述，且实际上后人亦从未将其付诸施行。但他贯穿始终的至关重要核心要点，乃是对那位尚在人世的阿瑟·西博尔德（Arthur Sibbold）直系后嗣的高度戒备预警——其姓名大名与眼下现住址早已被他查实起底，特意留存交付给马雷斯——同时亦严加戒备那些把持着租约的各大营造公司。“盖因，”他在手书中写道，“这些营造公司势必会极力挑唆扶植针对该产业的一切索赔声索，哪怕任何微不足道的枝节；凡是能够阻挠继承人马雷斯顺理成章承袭大统的绊脚石，他们皆会百般利用，借此从司法审判法庭求得一纸特许令状或展期延期裁决，从而得以名正言顺继续把持霸占该产业，直至其继承权最终确立定谳为止。”这些营造公司财雄势大、盘根错节，要同其分庭抗礼正面交锋实属难如登天。金钱乃是他们的坚固底气，而形形色色的声索原告则是他们手中最称手的兵刃武器。
+
+“故而，”奥勒利安笔下叮嘱道，“头等第一要务唯有金钱，我愿将自己名下全部私产悉数倾囊相授任凭挥洒以成就此番大业，盖因我深信你定会公平周全照拂西奥多；此外我切切叮嘱你，只要有一线可能，务必将各大营造公司手中的*兵刃武器*（*weapons*）给夺将过来。一旦斩断了这帮索赔声索人，他们便将沦为拔牙之虎，彻底无能为力。”
+
+这批卷宗文书，以及个中所包孕的铁骨事实与深沉思量，在马雷斯与西奥多的心底烙下了不可磨灭的极深印记。他们暗中漫步踱步穿行于斯脱明翰（Stirmingham）全城的大街小巷，暗暗打量丈量着它的滚滚财源、广袤疆界、喧嚣市面以及如织人潮。
+
+“而这一切几乎尽皆属于我，”马雷斯极力压抑着心头的狂喜骚动低声耳语，面色煞白如死人一般。他不得不死死攀拽住西奥多的臂膀以支撑起自己的身躯，盖因纵然他生来体魄强健如牛，此刻亦不由自主地浑身瑟瑟发抖。
+
+翌日，他们启程动身赶赴伦敦（London），因马雷斯实在无法忍受眼前这等宛如受罚的坦塔罗斯（Tantalus）般、隔着咫尺天涯凝望那既属于自己却又未曾真正归属自身的万贯家财之煎熬折磨。在伦敦，他们冥思苦索、紧锣密鼓谋划盘算，其阴鸷缜密唯有抱着这等野心企图的不世之徒方能思索谋划得出。
+
+## XI / 第十一章
+
+===Original===
+While Marese and Theodore are maturing their plans, it will conduce to the easier comprehension of the horrible, complicated events which followed, if the past history of the estate be briefly summed up in such a manner that this chapter can be used for reference.
+
+In the commencement, nearly a century previous to the present time, we have seen old Sibbold, the morose miser, gloating over his money, and studying his title-deeds. These gave him an unquestioned right to the farm he occupied, and to the Swamp, or waste land, which had been squatted on by Will Baskette and his companions. This right mainly depended, though not entirely, upon a certain deed of entail. Without that deed Sibbold had still sufficient evidence to prove his right to his farm, but not to the Swamp; without that deed there was no fixed succession﻿—that is to say, he could have devised it to anyone he chose.
+
+There was, therefore, just the possibility that, hating his eldest son Arthur, he had himself destroyed this deed, in order to prepare the way for his second son, James. But against this supposition there was the known character of the man, which led one to imagine that he would rather have died than give up the smallest fraction of his possessions. At all events, this deed was missing, as were several others of little or no value, such as expired leases of fields to tenants, which had once been kept in Sibbold’s oaken press, under padlock and key.
+
+When Sibbold met with his death at the hands of highwaymen, the farm and waste lands, in the natural course of things, would have passed to his eldest son, Arthur, but he having disappeared, and not appearing to make a claim, James Sibbold, the younger son, took the property. The majority of people always thought, from the fact of Arthur’s not returning to claim his birthright, that he had had a hand in the slaughter of old Will Baskette, and that his conscience drove him away.
+
+===Chinese===
+正当马雷斯（Marese）与西奥多（Theodore）暗中推敲筹划其全盘机谋之际，若能将这片庞大产业的前尘旧事简明扼要地综述一番，使本章可供日后按图索骥、随时查考，势必大有裨益于读者诸君，以便更易理解随后接踵而至的那一系列骇人听闻且错综复杂之变故。
+
+溯本穷源，在距今将近一个世纪（近100年）的往昔之初，我们曾目睹那阴鸷孤僻的守财奴老西博尔德（Sibbold）贪婪地摩挲赏玩着自己的资财，并反复审视钻研其名下的地契文书。这些文卷赋予了他对自己所占据农场的无可置疑之产权，亦赋予了他对那片泽地（Swamp）——即被威尔·巴斯克特（Will Baskette）及其同伙非法强占开垦的荒滩旷野——的无可争辩之所有权。这一权益主要取决于（尽管并非全然依赖于）一份特定的限定继承地契契据（deed of entail）。若无这份契据，西博尔德虽仍握有充分确凿的凭据来证实自己对其农场的产业权，却断难证明其对泽地享有合法产权；若无这份契据，亦即不存在任何法定的固定继承顺位——换言之，他本可随心所欲将其遗赠给所中意的任何旁人。
+
+因此，世间确曾存在过这么一丝微茫的可能性：因其对长子阿瑟（Arthur）深恶痛绝，他或许曾亲手将这份契据付之一炬、销毁殆尽，以便为次子詹姆斯（James）铺平继承之途。然而与这一推测截然相悖的，乃是此人妇孺皆知的乖戾本性——其为人秉性足以令人断定，纵使教他身首异处，他也绝不肯拱手舍弃名下哪怕丝毫微末之财产。无论如何，这份关键契据终究下落不明、荡然无存；与其一同不翼而飞的，还有数份无甚价值或形同废纸的文书，诸如原本锁在西博尔德挂锁加闩的橡木柜里、早已期满作废的佃农田亩租约。
+
+及至西博尔德惨死于拦路强盗之手后，按照常理天道，那座农场与荒滩泽地本该顺理成章归由长子阿瑟承袭；然而阿瑟早已不知所终、音讯全无，且始终未曾现身声索继承，次子詹姆斯·西博尔德（James Sibbold）遂顺势将整座家产据为己有。坊间绝大多数乡民始终笃信，鉴于阿瑟终生未曾折返认领祖产这一确凿事实，他当年定然参与了屠戮老威尔·巴斯克特的凶残血案，正是内心的负罪良谴将他逼得远遁他乡。
+
+===Original===
+James Sibbold, after a while, married, and had several sons. In time he died, and these sons, though married, still all remained living on the farmstead, or in the outhouses; for as it was known that James’ right was doubtful, they could not agree about the succession, and preferred to live like pigs rather than go to law and have it settled, since the result was so uncertain. At the same time the squatters, basket-makers, reed-cutters, clothes-peg makers, etc., who resided in the Swamp which the rat had caused, had considerably increased in numbers, and were always called, after their former chief, by the name of Baskette.
+
+This chief at the date of his death had two sons. The eldest went off with his mother, and joined the original gypsy tribe; the youngest, whose name or nickname was Romy, entered the service of the clergyman. The eldest was never heard of more; but Romy prospered, and in early middle age bought an estate and country mansion, not far from his birthplace.
+
+It was he who opened up the concealed mineral wealth of coal and iron, and thus, as everything goes by contradiction in this world, it happened that the descendant of gypsies, notorious for their wandering habits and dislike of houses, was the founder of one of the largest cities in the world.
+
+He married with every legal formality, and his son, Sternhold Baskette, imbued with the firmest convictions that in the future the young city would prosper to an unprecedented extent, employed the whole of the wealth he inherited in purchasing land and erecting houses.
+
+In the course of his transactions he desired to purchase the Wick Farm, where old Sibbold had dwelt, and the Swamp where the Baskette tribe flourished. Finding the title of the vendors imperfect, he devised the strongest safeguard he could think of, which was to make all the Sibbolds then living or known, to sign one document, and all the reputed Baskettes to sign another. He then transhipped them all to America﻿—first, to get complete possession; secondly, in the hope that they would never return to trouble him.
+
+===Chinese===
+过了一些时日，詹姆斯·西博尔德成了家，膝下育有数子。后来他撒手人寰，诸子虽已各自娶妻生子，却依然一窝蜂挤在农庄主屋或外围偏厦附属厢房里苟居；盖因人尽皆知詹姆斯当年的产权立足不稳、大存疑问，兄弟几人就产业继承始终争执不下、莫衷一是，兼之诉讼前景凶吉难卜、胜负极难预料，他们宁可如猪狗般蓬头垢面挤作一团混吃等死，也决不肯对簿公堂请法官来公断裁决。与此同际，那些寄居在由那只水鼠引发横祸的泽地之上的流民棚户、编筐匠、割苇人、晾衣木夹手艺人等杂流人等，繁衍滋生、丁口骤增，且因袭其昔日旧首领的姓号，被外人一概统称为“巴斯克特”（Baskette）。
+
+这位老首领撒手归西之际留有二子（2子）。长子随生母一同离去，重新归入了最先的原初吉普赛（gypsy）部落；幼子大名或浑名叫作罗米（Romy），投奔到了本堂牧师门下充当仆役差役。长子自此如泥牛入海，再无半点下落风声；而罗米却时来运转、发迹亨通，及至人到中年之初，便在距其出生地不远之处购置下了一处庄园田产与乡间大宅。
+
+正是他一手勘探开发出了地底深埋不露的煤铁矿藏宝藏；于是乎，正如世间百事无不充满着荒诞相悖的讽刺那般，这位向来以四海漂泊、憎恶广厦定居而臭名昭著的吉普赛流民后裔，竟鬼使神差地成了举世首屈一指的最大都会城邑之一的缔造鼻祖。
+
+他依循完备的法定程序明媒正娶缔结良缘；其子斯特恩霍尔德·巴斯克特（Sternhold Baskette）深心笃信这座初生都会在来日必将迎来空前未有的繁荣兴盛，遂将承袭而来的全副身家资财悉数倾注于大肆圈地置产与大兴土木起造楼宇之中。
+
+在这一连串盘根错节的商业兼并经营中，他意欲一举将老西博尔德昔日栖身的威克农场（Wick Farm），以及巴斯克特一族开枝散叶的泽地全盘收入囊中。在察觉出出让方的产权证书存在瑕疵破绽之后，他殚精竭虑想出了一条自认万无一失的铁壁防线：那便是教彼时所有尚在人世或登记在册的西博尔德族人在一份契约文书上具名画押，再教所有名义上的巴斯克特族人在另一份文书上签字认准。随后，他将这两大家族人口统统用海船押解转运发配去了美洲（America）——其一，是为了彻彻底底全权霸占产业；其二，则是指望他们从此远隔重洋，永世不再折返生事、寻衅纠缠。
+
+===Original===
+He proceeded to drain the Swamp, and to convert it into the Belgravia of Stirmingham. But this project required an enormous expenditure, and just at that moment the first railway to the place, which he had largely supported, came to a standstill, and ate up all his available capital. When, therefore, a return of commercial prosperity took place, he found it impossible alone to complete the vast scheme of streets, squares, etc., which had been commenced.
+
+Then the building lease plan was resorted to﻿—the very keystone of all this curious history. First, the Corporation of the city took a large slice of the uncompleted property of him on a building lease for a term of years, on the expiration of which the whole reverted to him or his heirs (practically his heirs, as he was not likely to live to the age of 120 years).
+
+After they had commenced building some uncertainty arose as to whether or no they had the power to enter into such an agreement; they could bind themselves, but could they bind their successors in office? This took place, it must be remembered, long, long before the recent sanitary legislation, which gives such extensive powers to local bodies.
+
+In order to confirm their proceedings they obtained a private Act of Parliament, which, when it was drawn up, seemed to be worded clearly enough. But everyone knows that after the lapse of thirty years or less, words in an inexplicable manner seem to lose their meaning, and to become capable of more than one interpretation. This is perhaps because the persons who read them are influenced unconsciously by a series of circumstances which did not exist at the time the document was composed.
+
+At any rate, at the date when Marese and Theodore were thinking and scheming, there had already been a great deal of contention over the precise scope of several sentences in this Act: a part of which arose over the question of repairs to the buildings, and partly as to whether, by a little straining, the seventy years of the lease might not be construed to mean practically forever.
+
+This little straining was managed in this way. When did the lease commence? Had not each successive Mayor got the right to say, “This lease, as interpreted by the Private Act, means, not seventy years from the days of my predecessor, but seventy years from the commencement of my term of office.” By this way of looking at it, so long as there was a Mayor the Corporation would always have seventy years to look forward to.
+
+Of course all such reasoning was nothing but pure sophistry; but then most law is sophistry, and sophistry when supported by a rich body of men and called Vested Interest, is often much stronger than the highly belauded and really feeble truth.
+
+===Chinese===
+紧接着，他着手排干泽地积水，企图将其蜕变营建为斯脱明翰（Stirmingham）首屈一指的显贵富人区——“贝尔格莱维亚”（Belgravia）。然而这项宏图巨构耗资浩繁无度，恰在彼时，由他斥巨资大力扶持的通往该地的首条铁路（第一条铁路）工程猝然陷入停滞搁浅，将他手头所有的周转本钱吞噬殆尽。因此，当后来的商贸景气重现生机回暖之际，他却赫然发现单凭一己之力，已无论如何也无力独自竣成那幅已然破土动工、纵横交错的连绵街区与广场之宏大版图。
+
+于是，营建批租方案（building lease）便应运而生了——此举实乃通篇离奇曲折历史的真正核心基石所在。首先，该市的市政自治会（Corporation of the city）以附带年限的营建批租租约形式，从他手中盘下了大片未竣产业；待到租期届满之时，全部地产将无条件归还给他本人或其法定继承人（实际上注定归其继承人所有，因他断不可能长生不死活到 120 岁的高龄）。
+
+在市政当局大兴土木动工营建之后，局中却滋生出了一层疑虑存结：市政官员究竟有无合法权柄签署缔结这等契约合同；当值官员固然足以约束自身任期，但他们是否有权画地为牢去羁绊束缚后任继任者的公职行政权力？且莫忘记，这桩事端的发生年代，远在近代公共卫生立法（sanitary legislation）出台之前漫长岁月，彼时的地方行政建制机构远未被赋予如今这般庞大宽泛的法定权柄。
+
+为使其行径确立合法依据并赋予法定追认效力，他们特地通过斡旋谋取了一道议会私人法案（private Act of Parliament）。在该法案起草拟定之初，其措辞文句看似清晰严整、无可挑剔。然而世人皆心知肚明，在短短三十年（30年）或更短光景的流转推移之后，字句文意总会以一种匪夷所思的诡谲方式悄然蜕变失真，蜕变得模棱两可、滋生出多种各执一词的法律诠释。这或许正因后世阅览法卷之人，在不知不觉中深受法案起草伊始根本未曾料想出现的一连串现实环境与利害机变所左右摆布。
+
+无论如何，在马雷斯与西奥多闭门密谋、挖空心思运筹盘算的当口，围绕该法案中数个特定条款句子的确切管辖权限与适用边界，早已演变成了一场经年累月的大肆纷争：其中一部分纠葛源于楼宇修缮维护费用的权责归属，另一部分则纠结于能否通过牵强附会、歪曲字面的法律巧辩手段，将租约中白纸黑字写明的七十年（70年）租期，在司法实践中被生拉硬拽地曲解演化为“实质上的永久租用”。
+
+这套巧立名目、强词夺理的曲解伎俩是这般炮制出来的：这份租约究竟自何日起算生效？每一任新上任的市长（Mayor）岂非皆有权大放厥词宣称：“按照这部私人法案的权宜诠释，此项租约绝非指自我前任履职之日起算七十年（70年），而是自本市长登临公职宝座履任当日起算七十年！”依循这套荒诞透顶的强盗逻辑推演开去，只要斯脱明翰一息尚存、尚有市长在位，市政自治会便将永远坐拥一个接一个望不到尽头的七十年（70年）使用期权。
+
+显而易见，这等颠倒黑白的诡辩推论纯属自欺欺人的无耻诡辩；然而纵观天下法律条文，大半亦不过是这般刀笔吏的诡辩巧计而已；况且，一旦这套诡辩得到了富可敌国的显贵利益团体的鼎力撑腰背书，并被堂而皇之地冠以“既得利益”（Vested Interest）的堂皇门面，其凶悍顽固之力，往往便远胜于那屡遭虚名交口称颂、实则不堪一击的孱弱真理。
+
+===Original===
+Here was a tough Gordian knot, to add to the already difficult question of original title. But this was only the preface to the complications to follow. There still remained, after the Corporation had taken a part, a huge howling wilderness of streets with walls two feet high. Companies or syndicates were formed (eight companies in all)﻿—perhaps they had better be called in modern parlance building societies﻿—who took this howling wilderness on the same system of building leases, to fall in at a certain date.
+
+Apparently in this case it was all plain, straightforward sailing; but not so. Sternhold Baskette got into difficulties over Railway Number 2, and had to borrow money. He also had to borrow money to complete portions of the estate which he had kept in his own hands, and to acquire lands just outside the city. Lastly, he had to borrow money to support the extravagance of his wife. In the aggregate these sums were something enormous.
+
+At the moment of borrowing he was under the impression that he had dealt with independent persons﻿—with financiers, in fact, of London, being so assured by his solicitors. These solicitors had had a pretty picking out of his railways and estates; they had grown fat and prosperous upon him, and might, one would have thought, have been trusted to serve him honestly.
+
+But no﻿—whenever was there a friendship formed in business? Ostensibly, the financiers who advanced the cash were independent; in reality, they acted for certain of these very aforesaid building societies who had taken the building leases! Four at least of them had their money thus out upon good security; and Sternhold, unknowingly at first, owed them a large fortune.
+
+For their own interest they had proved easy creditors. They had not called in the loans; not a fraction of the original sums borrowed from them to complete Railway Number 2, to finish houses, buy fresh lands, to pay for Lucia’s extravagance, had been repaid. Very little of the interest had been cleared off; none while Sternhold lived. They knew that they were safe. The railway was now paying a fair dividend, the houses and lands had trebled in value; as for Lucia’s waste it was small in comparison﻿—when they chose to call in their money they could seize upon property to twice the amount due, even with added interest.
+
+But they did not choose to call in their money. The leases were now approaching the day of expiration. They knew that the trustees of Sternhold’s estate had not one tithe of the cash required to meet their demands: they would be compelled to submit to one of two things﻿—first, they must yield up a good part of the estate, or they must grant an extension of the leases﻿—either of which would suit the societies exactly.
+
+They intended to push matters in such a way as to compel the trustees to extend the term, in order to retain both halves, as it were, of the estate under their control. This was Gordian knot Number 3. How was the heir to come by his own through all this? It was impossible, unless he could scrape together sufficient money to pay off the loans which had been contracted by his father. He would then be in a position to claim the property held by the trustees at the expiration of the leases, which was now fast approaching.
+
+===Chinese===
+这端的是一只棘手凶险的戈耳狄俄斯之结（Gordian knot），在原始产权本就错综复杂的困局之上，又横生枝节套上了一重死结。然而，这不过是随后接踵而至的诸般乱象之引子序幕罢了。在市政自治会划走其中一部分地盘之后，余下的依然是一片连绵浩瀚、唯见仅两英尺（2英尺）高断壁残垣的凄凉荒野街区。各路投机营造公司或辛迪加财团相继粉墨登场组建成立（前后共计八家公司，8家公司）——以现代时髦行话称之，或许直呼其为营造协会（building societies）更为妥帖——他们亦依循同样的营建批租制度，将这片破败荒野尽数揽入手中，约定在特定日期租约届满归还。
+
+乍看之下，此番交易似乎顺理成章、平稳顺遂；实则全然不然。斯特恩霍尔德·巴斯克特在二号铁路（Railway Number 2）项目上深陷财务泥潭，不得不四处举债借贷。为竣成由他本人亲自留存掌管的部分地产工程，并为吞并市郊接壤的外部地皮，他同样只得借贷筹资。加之最后，为填补其娇妻挥金如土的奢靡开销，他更是一再借债告贷。将这诸般窟窿巨款累加汇总起来，其总额端的是天文数字、惊心动魄。
+
+在告贷借款的那一刻，他一门心思笃信自己是在同毫不相干的独立外人打交道——其委托的事务律师（solicitors）拍着胸脯向他担保，对方确系清白中立的伦敦金融财阀巨子。这帮事务律师早年从他的铁路和产业兼并中狠捞油水、狠狠饱揽私囊，靠着吮吸他的骨髓早已个个养得脑满肠肥、家资巨万，常人任谁都会以为，这帮奴才理当尽忠职守、对他老老实实赤诚效力。
+
+岂料商海险恶——这世上何曾有过立足于利益勾当之上的交情情义？表面上看来，垫付借出真金白银的伦敦金主皆是独立行事的金融资本家；背地里，这帮人却完全是代表着上述那批吃下营建批租地皮的营造协会在暗度陈仓、幕后操盘！其中至少有四家营造协会（4家），早已借由此番暗盘操作将巨额本金稳稳当当地投放出去并换取了坚不可摧的优质资产抵押担保；而斯特恩霍尔德起初蒙在鼓里、浑然不知，竟反倒欠下了这帮心腹大患一笔难以计数的泼天债务。
+
+出于其包藏的深谋远虑之私利算盘，这帮债主摆出了一副菩萨心肠般宽容仁慈的姿态。他们从不登门逼债催讨欠款；当年从他们手中借出用以竣成二号铁路、修筑连排楼宇、吞并兼并新地皮以及挥霍于露西娅奢靡享乐的本金，竟连分文毫厘也未曾偿还收回。历年累积的利息本就偿付得寥寥无几；在斯特恩霍尔德生前更是分文未曾结清。这帮债主深谙自身稳操胜券、万无一失。如今铁路已然能够派发丰厚的投资股息，房产地皮价值暴涨了整整两倍（暴增为原值的3倍）；至于露西娅败掉的银钱相比之下不过是九牛一毛——一旦他们决意收网逼债，即便将滚雪球般的高额复利悉数加算在内，他们亦足以将逾期未还债务本息两倍（2倍）以上的滔天产业一口吞并侵占、扣押查封。
+
+然而他们偏偏按兵不动，决不肯轻易收缩银根催讨借款。如今营造租约已然日渐逼近大限届满之期。他们深知斯特恩霍尔德产业信托受托人（trustees）囊中羞涩，手头可动用的现银连清偿其索赔欠款的十分之一（1/10）都拿不出来：受托人势必只得在两条任人宰割的绝路中屈从二选其一——其一，乖乖割肉交出整座产业的泰半大好江山；其二，不得不准予将其营建租约强行顺延展期——无论哪一种下场，都正中这帮营造协会的下怀，与他们的全盘阴谋严丝合缝。
+
+他们的如意算盘便是借此逼宫施压，迫使信托受托人准予延长租约期限，从而将整座产业的前后两半版图悉数牢牢控扼在自己掌心之中。这便是所谓的第三号戈耳狄俄斯之结（3号死结）。身处如此重重绝境包围之中，法定继承人又怎能收回属于自己的祖业？除非他能东拼西凑搜刮聚拢起足以将亡父生前所欠下的巨债一口气全盘还清的滔天巨款，否则断无哪怕一线生机。唯有如此，他方能有资格在已然迫在眉睫的租约届满之日，堂堂正正向信托受托人交涉收回这片庞大产业。
+
+===Original===
+The other four companies had got wind of this nice little arrangement, and it upset them extremely. They had not been half so shrewd as their fellows, and that was a bitter reflection. They foresaw their valuable properties passing away from them, while the other societies held fast to their share. It was gall and wormwood.
+
+But they were not to be outdone in the Art of Entanglement. Sternhold was dead; they could not lend him money. But the heir, our friend Marese, was living, and living “fast;” and not only that, he was speculating heavily upon the Stock Exchange. Here was a fine opening. With careful and judicious management they bought up all Marese’s debts; they lent him money to a large amount through their agents, keeping themselves in the background out of sight; and they had gentlemen always on the watch on the Exchange, whose business it was to tempt Marese into apparently good bargains with floating paper.
+
+Not content with this, they had still further secured themselves. They had allied themselves with a certain powerful and enterprising railway company. This company had hitherto been shut out of Stirmingham, and were extremely desirous of getting access to it. These second four societies combined, and declared that in the interests of the properties committed to their charge (save the mark!) it was essential that there should be more direct railway communication with a certain district which it is immaterial to name, and that there should be a station close to their portion of the estate, the other stations being at some distance. The enterprising railway company would guarantee good terms if the trustees of the estate would enter into agreement with them.
+
+The upshot was that another Act of Parliament was obtained by the influence of the said powerful railway company, authorising this line, station, and agreement. It was now argued that this Act and agreement would override the original building leases; especially as the railway company were prepared to prove that they had not yet reaped any reasonable benefit, and, unless the leases were extended, would be serious losers. As they had immense interest in the House, they were likely enough to gain their point. Here were two more Gordian knots, Numbers 4 and 5!
+
+Then there was the list of claimants to the estate, which had now been swelled from all parts of the world, and the series of suits and pleas, and Heaven knows what other litigation threatened by them, making Gordian knot Number 6. Finally, the estate was in Chancery. Knot Number 7.
+
+===Chinese===
+余下的另外四家营造公司（4家公司）辗转听闻了这出天衣无缝的如意暗盘，登时气急败坏、焦躁万状。只怪自家当初精明手腕不及同行的一半，每思及此，真教人痛心疾首、懊丧不已。他们眼睁睁预见到名下价值连城的宝贵产业行将从手中悄然溜走飞脱，而别家营造协会却能凭一纸抵押借据死死攥住属于他们那份肥肉不放。这当真是如嚼苦胆、痛彻肺腑。
+
+然而论起在“请君入瓮、罗织罗网的构陷艺术”上的造诣，这帮人也绝非甘拜下风之辈。斯特恩霍尔德既已入土为安，他们自然无法再向死人放债生息。但眼前这位合法的财产继承人——咱们的老相识马雷斯——可还活得好端端的，且日子过得骄奢淫逸、极尽风流快活（“放荡飞扬”）；非特如此，他此刻正在证券交易所（Stock Exchange）里深陷泥潭、大肆进行巨额豪赌投机。这当真是一个绝妙的天赐良机。通过周密审慎、环环相扣的暗中运作，他们悄悄收购包揽了马雷斯名下的全副外债；并通过隐蔽在幕后的中间代理人，暗中向他大笔出借巨额现银，自家却始终潜伏在暗影之中不露蛛丝马迹；与此同时，他们还在证券交易所里常年安插布置了专职盯梢的绅士掮客，此辈的差事便是抛出种种看似暴利稳赚的浮动商业期票票据（floating paper），引诱撩拨马雷斯一步步上钩买单。
+
+单凭这些他们犹嫌不够稳妥，还要进一步为自身织就双重保险。他们同某家权势熏天、野心勃勃的铁路公司暗中结成了利益同盟。这家铁路公司此前始终被排斥在斯脱明翰枢纽大门之外，做梦都渴望能杀入该城分一杯羹。这后起的四家营造协会（4家营造协会）遂联袂合谋，煞有介事地公开放话宣称：为了托付交由他们代管照料的产业利益着想（呸！真是荒唐可笑、莫大讽刺！），极有必要同某个无足挂齿命名的特定区域建立起更为直达便捷的铁路联络通道；且鉴于其他既有火车站皆路途遥远，必须紧挨着他们所承租把持的那方产业地界专门设立一座车站。这家野心勃勃的铁路巨头拍胸脯保证，只要该产业的信托受托人肯同他们坐下来签署协议，他们必将开出极其优渥的丰厚条件。
+
+这桩合谋的最终收场，便是在上述强权铁路公司的通天手腕运作之下，朝廷破例颁布了另一道议会法案（Act of Parliament），正式批准许可了这一铁路线路、配套车站以及双边协议。彼时舆论与司法界大造声势，宣称这部新法案及配套协议的法定效力足以压倒凌驾于早先的原初营建租约之上；更兼这家铁路公司早已准备就绪、随时能够出具铁证证明其尚未收回任何合理的投资回报，且除非营建租约强行顺延展期，否则必将沦为血本无归的惨重受害者。鉴于他们在下议院（the House）里盘根错节、坐拥滔天的政商利益背景，要想如愿以偿达成此项目标自是十拿九稳。如此一来，眼前便又凭空平添了第四号与第五号戈耳狄俄斯之结（第4号与第5号死结）！
+
+随后，更有从五湖四海、全球各地如蝇附膻般蜂拥而至的产业索赔人名册清单，以及由这帮索赔之徒提起的层出不穷、如山堆积的诉讼告状、起诉申辩，以及天晓得还有何等防不胜防的恶意诉讼狂潮相威胁，从而铸就了第六号戈耳狄俄斯之结（第6号死结）。最后，整座庞大产业早已被扣押卷入大法官法院（Chancery）的漫长诉讼拉锯泥潭之中——此乃第七号死结（第7号死结）。
+
+===Original===
+Here was a pleasant prospect for the heir! To put all the rest on one side, on the day that the building leases expired, and he stepped forward to claim his rights, the building societies would present him with the following neat little bill:﻿—
+
+> To loans advanced for completion of Railway
+> £123,000
+> To Interest on same at 4 percent
+> 50,000
+> To Loans advanced for completion of Houses, and Purchase of Estates
+> 240,000
+> To Interest on same at 3 percent
+> 38,000
+> To Private Loans on Bills [to Sternhold Baskette] at 5 percent
+> 20,000
+> To Interest on same at 5 percent
+> 3,000
+> £474,000
+> To Private Loans on Bills [to Marese Baskette] at 8 and 10 percent
+> £65,000
+> To Interest on same
+> 11,000
+> To Paper Transactions as per Bill of Particulars, due
+> 80,000
+> To Advance on Railway Extension, as per Parliamentary Act
+> 118,000
+> £304,000
+> Total of Bills to meet before taking possession of property on expiration of leases, £778,000.
+
+“After all,” said Marese to Theodore, as they planned and schemed, and smoked cigars at 120 shillings the hundred, “after all, old fellow, this is but one year’s income if I could only get possession. And I believe we could finance the thing and raise the money without difficulty, if it were not for those cursed, hateful claimants from America and elsewhere. The Jews fight shy on account of the title difficulty. If we could but get rid of those claimants!”
+
+===Chinese===
+展现在这位继承人眼前的，便是这般一幅“令人心旷神怡”的锦绣前景！且将旁的一切纠葛尽数搁置一旁不提，单单到了营建租约期满届结的那一天，当他昂首挺胸阔步上前主张自身合法权益之时，各大营造协会便将当面呈递奉上如下这一纸“眉目清爽”的精美小巧账单：——
+
+> 垫付用于竣成铁路之借款：
+> £123,000（123,000英镑）
+> 上述借款按年息4%计算之利息：
+> 50,000（50,000英镑）
+> 垫付用于竣成楼宇及购置地产之借款：
+> 240,000（240,000英镑）
+> 上述借款按年息3%计算之利息：
+> 38,000（38,000英镑）
+> 出借予【斯特恩霍尔德·巴斯克特】之年息5%期票私人借款：
+> 20,000（20,000英镑）
+> 上述借款按年息5%计算之利息：
+> 3,000（3,000英镑）
+> £474,000（474,000英镑）
+> 出借予【马雷斯·巴斯克特】之年息8%及10%期票私人借款：
+> £65,000（65,000英镑）
+> 上述借款之利息：
+> 11,000（11,000英镑）
+> 依明细清单所列到期之商业期票交易款项：
+> 80,000（80,000英镑）
+> 依据议会法案为铁路延伸线垫付之款项：
+> 118,000（118,000英镑）
+> £304,000（304,000英镑）
+> 租约届满接管产业前须结清之账单总额：£778,000（778,000英镑）。
+
+“说到底，”正当两人吞云吐雾抽着每百支120先令（120先令/百支）的高档雪茄、苦心孤诣筹谋机变之际，马雷斯对西奥多开言道，“说到底，老兄，只要我能把产业真正弄到手，这笔钱不过是区区一年的收益进项罢了。而且我坚信，要不是那帮该死透顶、可恶至极的美洲及其他各地的索赔恶棍，我们完全能不费吹灰之力搞定这笔融资、筹集到这笔现银。犹太借贷商就是因为产权悬而未决、疑云重重才畏首畏尾、避之唯恐不及。要是我们能把那帮索赔之徒彻底除掉该有多好！”
+
+## XII / 第十二章
+
+===Original===
+There was once a very wise man who invented what was considered a saying almost inspired, which was afterwards inculcated as a most important lesson by mighty princes upon their sons, and continues to be constantly quoted in our day with approval﻿—it is, that “Unity is strength.” But the strength of the claimants to the Baskette estate consisted in the number of their scattered forces.
+
+All that Marese, the heir, could have desired was that by some means they could be condensed into one person, and thus destroyed at a blow. They had increased as the years went by in a geometrical ratio, till the total formed a small battalion.
+
+When the idea of making claims upon the estate first arose in America, there were already quite fifty families who in one way or another thought they had “rights.” About a dozen visited Stirmingham, and all but drove poor old Sternhold frantic. That was a generation ago, and the tribe had nearly trebled. Mothers of children who had the remotest possible chance of a share in the prize took care to have them christened Baskette or Sternhold. There were Sternhold Baskette Browns, Baskette Johnsons, Baskette Stirmingham Slicks, English Baskette Williamsons, and every possible combination of Baskette.
+
+Those who, either by the male or female side, really could show some species of proof that they were descended from the seventeen squatters who were transhipped to the States now numbered no less than one hundred and forty-three individuals﻿—men, women, and children. To distinguish themselves from other claimants, they called themselves “The True Swampers.”
+
+But in addition to these, there was a host of other Baskettes, who in one way or another foisted in their names. There were Baskets, Bascots, Buscots, Biscuits, Buschcotts, Bosquettes﻿—every conceivable variation of spelling from every State and territory, who declared that they were related to the parent stem of Will Baskette, the squatter, who was shot by old Sibbold. These might be called for distinction the pseudo-Baskettes.
+
+===Chinese===
+从前有位绝顶聪明的大智者，曾道出过一句被奉为神启般的警世格言；此后，列国赫赫显赫的诸侯君王无不以此奉为至理名言教诲其子嗣，时至今日，这句箴言在世间依然屡屡被人们赞许称颂并奉为圭臬——那便是：“团结即力量”（Unity is strength）。然而，那些向巴斯克特庄园（Baskette estate）产业提出索赔之人，其力量之所在，却恰恰在于他们那散落各方、散漫繁多的庞杂人马。
+
+身为合法继承人的马雷斯（Marese），唯一朝思暮想的奢望，便是能通过某种手段将这伙人凝缩成区区一人，好教他一击即中、一举将其彻底歼灭。然而随着岁月流转，这帮人竟以几何级数（geometrical ratio）疯狂繁衍暴增，直至总人数集结成了一支不折不扣的小型营队（small battalion）。
+
+当向这片庞大产业声索索赔的念头最初在美洲（America）萌生发端之时，便已然有足足五十个（50个）家族各执一词，自以为握有某种“合法权益”。彼时有十数人（约十二三人）远渡重洋造访了斯脱明翰（Stirmingham），险些将可怜的老斯特恩霍尔德（Sternhold）逼得彻底发疯。那已是一代人之前（约三十年前）的旧事了，而如今这一支庞大宗族的人丁已然几乎翻了整整两倍（增殖至近三倍）。只要膝下子女哪怕有极其渺茫的一丝机会分润这块诱人肥肉，当母亲的便务必处心积虑、煞费苦心地教孩子在受洗时取名为“巴斯克特”或“斯特恩霍尔德”。于是乎，坊间冒出了斯特恩霍尔德·巴斯克特·布朗（Sternhold Baskette Brown）、巴斯克特·约翰逊（Baskette Johnson）、巴斯克特·斯脱明翰·斯里克（Baskette Stirmingham Slick）、英格兰·巴斯克特·威廉森（English Baskette Williamson），以及凡是能想得到的与“巴斯克特”的各种五花八门的拼凑组合。
+
+至于那些无论通过父系还是母系血统，确实能够拿出某种证据证明自己系当年被海船转运发配至美洲合众国（the States）的那十七名（17名）原初棚户流民后裔之人，如今男男女女连同老幼孩童在内，已然不下整整一百四十三人（143人）。为了同其余冒领索赔之徒划清界限，他们自封为“真泽地派”（The True Swampers）。
+
+然而除却这批人之外，另有一大群形形色色的“巴斯克特”，想方设法、百般钻营着将自己的姓氏硬生生塞了进来。其中有叫巴斯克茨（Baskets）、巴斯科茨（Bascots）、布斯科茨（Buscots）、比斯基茨（Biscuits，甚至拼同“饼干”）、布施科茨（Buschcotts）、博斯克茨（Bosquettes）——来自各个州与准州的每一种凡能想象得出的拼写变体应有尽有，全都言之凿凿宣称自己与当年惨遭老西博尔德开枪射杀的流民老祖威尔·巴斯克特（Will Baskette）的主干血脉同气连枝。为了便于区分，大可将这一干人等统称为“伪巴斯克特派”（pseudo-Baskettes）。
+
+===Original===
+Then among the True Swampers there was an inner circle, who professed to have prominent “rights” on account of their progenitors having been more nearly related to the original Will Baskette. They argued that the others were not true Baskettes, and had only adopted that name from the chief, while they were real blood Baskettes.
+
+In addition, there was another host of people who made a virtue of proclaiming that they were not named Baskette. They did not profess to be named Baskette﻿—they did not take a name which was not theirs! They were Washingtons, Curries, Bolters, Gregorys, Jamesons, and so on. But they had claims because their father’s wives were of the Baskette blood.
+
+Finally, there was another subdivision who loudly maintained that half of the original cotters who landed in New York were not Baskettes, but Gibbs, Webbes, Colborns, and so on, and that they were the descendants of these people. And there were some who went the length of declaring that they were descended from two alleged illegitimate sons of old Romy Baskette!
+
+The Baskette Battalion was therefore made up of﻿—1st. The Pure Blood Baskettes; 2nd. The True Swampers; 3rd. Demi-Baskettes, who had that name added to another; 4th. Nominal Baskettes, whose names had an accidental resemblance; 5th. The Feminine Baskettes, descended from women of Baskette strain; 6th. Independent Squatters, not Baskettes, but companions; 7th. Illegitimate Baskettes!
+
+Then there were the Sibbolds﻿—such a catalogue! These had been slower to wake up to their “rights” than the Baskettes, but when they did discover them they came in crowds. First, there were the descendants, in a straight line, of the eight sons of James Sibbold, shipped (six with families) to New York. They had multiplied exceedingly, and there was no end to them. The simply Sibbolds, as we may call them, numbered no less than two hundred and eighteen, all told﻿—men, women, and children. Every one of these had some register, some old book﻿—many of these books were worm-eaten copies of Tom Paine’s *Rights of Man*﻿—some piece of paper or other to prove that they had the blood of James Sibbold in their veins.
+
+Then there were all the ramifications, pretty much like the Baskette branches; innumerable cadets distantly related, innumerable people whose wife’s uncle’s mother or cousin’s name was Sibbold; and all the various Sibbolde, Sibboldes, Sibald, Sigbeld, Sybels, Sibils, Sibelus, Sibilsons, *ad libitum*. Illegitimate Sibbolds were as plentiful as blackberries, and all ready to argue the merits of the case with revolver and bowie. If the Baskettes made up a battalion, the Sibbolds formed an army!
+
+===Chinese===
+在“真泽地派”内部，尚且存在着一个核心圈子（inner circle），他们坚称因自己的直系先祖同原初的威尔·巴斯克特血缘更为亲近，因而享有高人一等的首要“权利”。他们极力辩称，其余人等根本不是真正的巴斯克特，只不过是当年因袭了首领的名号而已，唯独他们自己才是真正流淌着巴斯克特骨血的嫡系。
+
+除此之外，另有浩浩荡荡的一伙人，反倒以高调宣称自己并不姓巴斯克特为美德。他们既不自诩姓巴斯克特——也绝不冒领不属于自己的姓号！他们姓华盛顿（Washington）、柯里（Currie）、博尔特（Bolter）、格雷戈里（Gregory）、詹姆森（Jameson）等等，不一而足。然而他们之所以提出索赔权利，盖因他们父亲的元配或继室流着巴斯克特的血统。
+
+最后，尚有一个分支派别大声疾呼地坚称，当年在纽约（New York）登岸的那批原初棚农流民中，足足有一半（1/2）根本不姓巴斯克特，而是姓吉布斯（Gibbs）、韦布（Webbes）、科尔伯恩（Colborns）等等，而他们正是这批人的血脉传人。更有甚者，竟公然声称自己是老罗米·巴斯克特（Romy Baskette）传闻中两个（2个）私生子的后裔！
+
+于是乎，这支巴斯克特大营（Baskette Battalion）便由如下各色人马拼凑而成：——第一（1st.），纯血巴斯克特派（The Pure Blood Baskettes）；第二（2nd.），真泽地派（The True Swampers）；第三（3rd.），半巴斯克特派（Demi-Baskettes），即在原有姓氏上缀加巴斯克特名号者；第四（4th.），名义巴斯克特派（Nominal Baskettes），即姓氏拼写偶有相似者；第五（5th.），母系巴斯克特派（The Feminine Baskettes），即出自巴斯克特血统女性门下者；第六（6th.），独立棚户派（Independent Squatters），虽非巴斯克特族人，却是当年同甘共苦的流民同伴；第七（7th.），私生巴斯克特派（Illegitimate Baskettes）！
+
+紧接着便是西博尔德家族（Sibbolds）——那才叫一本洋洋大观的庞杂名册！这帮人虽说比巴斯克特族人较迟才觉察出自身的“权利”，可一旦他们如梦初醒，便如潮水般蜂拥而至。首先，是詹姆斯·西博尔德当年被押送至纽约的八个儿子（8子，其中6人携家带眷）的直系后裔。他们生息繁衍得极为旺盛，人数漫无止境。单单这些纯粹西博尔德人（simply Sibbolds），若我们可这般称呼的话，男女老幼总计便不下整整二百一十八人（218人）。他们人人手中都揣着某种登记簿、某种发黄古籍——其中许多是虫蛀残破的托马斯·潘恩（Tom Paine）所著《人的权利》（*Rights of Man*）——或是随身携带某张破纸残页，以此证明自己体内奔淌着詹姆斯·西博尔德的血脉。
+
+随后便是盘根错节的旁系分支，同巴斯克特一族的门系如出一辙；数不胜数的远亲支系、数不清的那些舅母的姑妈或表亲姓西博尔德的人；以及五花八门的西博尔德拼写变体：Sibbolde、Sibboldes、Sibald、Sigbeld、Sybels、Sibils、Sibelus、Sibilsons等等，随心所欲、漫无节制（ad libitum）。私生西博尔德人更是多如过江之鲫、俯拾皆是（如黑莓般多），且个个随时准备拔出左轮手枪（revolver）和鲍伊猎刀（bowie knife）来辩争这桩产权的是非曲直。倘若说巴斯克特族人凑成了一个营队（battalion），那么西博尔德族人简直组建起了一整支大军（army）！
+
+===Original===
+Between these two great divisions there was the bitterest enmity. The Baskettes derided the claims of the Sibbolds; the Sibbolds derided those of the Baskettes. The Sibbolds told the Baskettes that they were an ill-conditioned lot; if they had been respectable people, and really his relations, old Sternhold would never have shipped them to America out of his sight. The Baskettes retorted that the Sibbolds were ashamed to stay in England, for they were the sons of a murderer; they were the descendants of a dastardly coward, who shot a man through a window. The Sibbolds snarled, and pointed out that the great chief of the Baskettes was nothing but a thief, caught in the act and deservedly punished; a lot of semi-gypsies, rogues, and vagabonds. Their very name showed that they were but basket-makers; they were not even pure gypsy blood﻿—miserable squatters on another man’s property.
+
+Blows were not unfrequently exchanged in the saloons and drinking-stores over these quarrels. The result was the formation of two distinct societies, each determined to prosecute its own claim and to oust the other at all hazards. The Baskette battalion relied upon the admitted nonpayment of rent by their forefathers to upset all subsequent agreements, and they agreed also that this agreement which their forefathers had signed was not binding on the remote descendants. The document was obtained by trickery, and the land was not put to the use the vendors had understood it was to be put, as the representatives now alleged, to simple agricultural purposes. Further, each of those who signed the document only gave up his cottage and the small plot of garden round it; they did not sell the waste land between the islands.
+
+The Sibbolds principal argument was that their forefathers could not sign away an entailed estate without previously cutting off the entail, and it was acknowledged that this had not been done. But, said the Baskettes, there was a question if the land ever was entailed; let the Sibbolds produce the deed, and if it was not entailed, where was their claim?
+
+Each of these divisions formed itself into a society, with a regular committee and place of meeting, a minute-book to record accumulated evidence, legal gentlemen to advise, corresponding secretaries, and Heaven knows what. They actually issued gazettes﻿—printed sheets of intelligence. There was the *Baskette Gazette* and the *Sibbold Gazette*, which papers carefully recorded all deaths, marriages, and new claims. There was a complete organisation, and a﻿—fine thing it was for the lawyers and some few sharp young men.
+
+Of late these societies had received more or less cordial overtures from the eight building societies at Stirmingham who held the leases. The first four societies encouraged the Baskette battalion, the second held out hopes to the Sibbolds. The cunning building societies, without committing themselves, desired nothing better than protracted litigation between these claimants and the heir, in the certainty that meantime they should reap the benefit.
+
+===Chinese===
+在这两大阵营之间，结下了不共戴天的刻骨仇怨。巴斯克特人对西博尔德人的索赔冷嘲热讽；西博尔德人则对巴斯克特人的权利嗤之以鼻。西博尔德人辱骂巴斯克特人是一帮品行恶劣的下贱胚子；倘若他们当真是体面人家、真真确确是老斯特恩霍尔德的至亲骨肉，当年老爷子断不会把他们远远放逐押解到美洲，免得碍眼。巴斯克特人则反唇相讥，痛斥西博尔德人根本是羞于在英格兰苟活，因为他们全都是杀人犯的孽种；他们是一个卑鄙无耻的胆小鬼的后代，当年正是那恶贼透过窗户开黑枪射杀了人。西博尔德人则龇牙咧嘴地怒吼反击，指责巴斯克特人的伟大领袖不过是个现行被抓、罪有应得的小偷盗贼；充其量是一伙半吉普赛流民、无赖与流浪汉。单凭他们的姓氏便可看出他们不过是编筐匠（basket-makers）出身；甚至连纯正吉普赛血统都算不上——不过是一帮强占霸居旁人家业的落魄流民。
+
+因了这些无休无止的争执骂阵，在各处酒馆与饮酒铺舍内大打出手、拳脚相向乃是家常便饭。这般水火不容的仇视，最终导致了两个截然对立的社团组织的建立，双方皆横下一条心要全力推进自身索赔主张，并不惜一切代价将对方排挤出局。巴斯克特大营倚仗着其先祖向来拒缴地租这一公认事实，企图推翻其后达成的一切协议，同时他们一致认定，当年先祖签署的那份文契对远代子孙根本不具约束力。况且那份文书纯属欺诈诱骗所得，土地亦未曾按照出让人当初所理解的用途进行开发——正如其如今的法权代表所声称的那样，当初说定仅用于单纯的农业用途。更有甚者，当年在文书上画押的每一个人，仅仅是出让了自己的窝棚茅舍及其周围那一小块菜园苗圃；他们决未出让各座沙洲小岛之间的那大片荒滩荒地。
+
+西博尔德一派的核心抗辩则是：其先祖在预先解除限定继承（cutting off the entail）之前，根本无权通过签字放弃一项限定继承产业（entailed estate），而众所周知，当年此节程序从未履行。然而巴斯克特人反驳道，这片土地究竟是否曾被确立为限定继承产业尚存疑问；且教西博尔德人出示那份地契契据来，倘若原本就未曾限定继承，他们的索赔主张又立足于何处？
+
+这两大阵营各自分化组成了一个规制齐备的社团协会，设有正规委员会与固定会所，置备了专门记录累积呈堂证供的会议纪要簿（minute-book），聘请了指点迷津的律师绅士，配备了通联文书秘书，以及天晓得还有多少五花八门的头衔差使。他们甚至俨然印行起了公报——刊印各种情报讯息的报纸散页。坊间应运而生了《巴斯克特公报》（*Baskette Gazette*）与《西博尔德公报》（*Sibbold Gazette*），这两份报纸详尽无遗地刊载着所有的讣告、婚讯以及全新涌现的索赔主张。整套组织架构可谓完备严密，而这——对于律师们以及少数几个精明透顶的年轻小伙来说，不啻为一桩大发横财的美事。
+
+近来，这两个协会均从斯脱明翰掌握着营建租约的八家营造协会（eight building societies，8家营造协会）那里，收到了或多或少显得殷勤备至的接触示好。前四家营造协会暗中给巴斯克特大营鼓劲撑腰，后四家（第二组）则向西博尔德一派抛出希望的橄榄枝。这帮老奸巨猾的营造协会绝不轻易给自身招揽半点法律干系，它们求之不得的，莫过于看到这些索赔之徒与合法继承人之间陷入旷日持久的泥潭诉讼，因它们深信在此期间自身必能渔翁得利、坐收渔利。
+
+===Original===
+Among the American corps of claimants there were men of all classes﻿—from common labourers, saloon-keepers, etc., up to judges, editors, financiers, merchants; and many of them were clever, farseeing persons, who, without putting any weight upon the somewhat strained “rights” they professed to believe in, still thought that there was “something in it, you know,” and money might be got by persistent agitation, if it was only hush-money.
+
+Throughout many turbulent States there was at one time quite a feeling aroused against England (which added its venom to the unfortunate Alabama business), as having unjustly kept what was due to American citizens. These societies had their regular agents in Stirmingham and London, whose duty it was to report every change that took place, every variation of the case, and to accumulate evidence and transmit it. These bulletins were received by the “caucuses,” and sometimes printed in the *Gazettes*.
+
+Besides these regular organisations, who had money at disposal and were really formidable, there were several free lances careering over the country, representing themselves as the sons of the elder brother of Romy Baskette, the brother who had disappeared with the gypsies. These were downright impostors, and yet got a living out of the case. Several lecturers also promenaded the States, who made a good thing of it by giving a popular version of the story, illustrated by a diorama of incidents in the lives of the principal actors, from the shooting of Will Baskette to the appearance of Lucia Marese as Lady Godiva. It was singular that no one presented himself as a descendant of Arthur Sibbold; he seemed to have been quite forgotten. So much for America.
+
+From Australia there came, time after time, the most startling reports, as is usual when any cause célèbre is proceeding in the Old World. Now, it was a miner at the diggings who had made extraordinary disclosures; now, some shepherd on a sheep-run, after a fit of illness, found his memory returned, and recollected where important deeds were deposited.
+
+Nothing, however, came of it. The principal seats of disturbance were America and England; for England produced a crop of what we may call Provisional, or Partial Claimants. Here and there, scattered all over the country﻿—from Kent to Cornwall, from Hampshire to Northumberland﻿—were people of the name of Baskette, which is a very ancient English cognomen, and to be found in every collection of surnames.
+
+===Chinese===
+在美洲这支索赔大军之中，汇聚着三教九流、各个社会阶层之徒——下至粗工苦力、酒馆老板等等，上至法官、主编、金融家、富商巨贾；其中不乏精明过人、目光远大之辈，他们对自身嘴上信誓旦旦声称的那些颇为牵强的所谓“权利”其实毫不当真，却始终笃信“这里头大有油水可捞，你懂的”，只要持之以恒地煽风点火、大肆鼓噪，哪怕最终仅仅捞到一笔封口费（hush-money），也能大赚一笔现银。
+
+在民风剽悍激荡的众多州份之中，一度掀起了针对英格兰（England）的极其强烈的敌对情绪（此情绪更为那桩令人不快的“阿拉巴马号”赔偿纠纷案[Alabama business]平添了几分怨毒敌意），斥责英国不公地侵吞霸占了理应归属美洲合众国公民的正当权益。这些协会在斯脱明翰与伦敦（London）均派驻有固定代理人，其职责便是随时通报事态的每一丝风吹草动、案情的每一次微妙变化，并不遗余力地搜集呈堂证供予以传寄汇报。这些情报公报由各处的“党团核心会议”（caucuses）接收审议，有时亦刊载于两派的《公报》（*Gazettes*）之上。
+
+除了这些坐拥充裕活动资金、着实不容小觑的正式正规组织之外，全美各地还活跃着数名独往独来的江湖游侠客（free lances），他们四处招摇撞骗，自诩为当年随吉普赛人远走高飞、下落不明的老罗米·巴斯克特胞兄之子嗣。这伙人是不折不扣的冒牌骗徒，却凭着这桩官司混得风生水起、衣食无忧。另有几位巡回演说家周游各州，通过向市井大众通俗演义这桩传奇故事而大获其利，席间还配有全景移轴画箱（diorama），生动展出各位主要人物生平的精彩变故——从当年威尔·巴斯克特中弹倒地，一直讲到露西娅·马雷斯（Lucia Marese）化身戈黛娃夫人（Lady Godiva）赤身登台。颇为古怪的是，竟无一人出面自称是阿瑟·西博尔德（Arthur Sibbold）的子嗣；此人似乎已被世人彻底遗忘到了九霄云外。美洲的情形便大致如此。
+
+从澳大利亚（Australia）方面，亦接二连三传来耸人听闻的奇闻秘报，正如旧大陆（the Old World）每逢发生轰动一时的大案要案（cause célèbre）时所惯常出现的那般。一会儿传言淘金采矿场的一名矿工做出了惊天爆料；一会儿又道牧羊场上的某位羊倌在大病一场后突然神智苏醒、记忆复原，记起了某份至关重要的关键地契文书深藏于何方。
+
+然而，这一切传闻终究如过眼云烟、毫无下文。这场风波的核心震源始终还是美洲与英格兰；盖因英格兰本土亦滋生冒出了一大茬我们或可称之为“临时索赔者”或“局部索赔者”的人等。在全境各处星罗棋布散布着——从肯特郡（Kent）到康沃尔郡（Cornwall），从汉普郡（Hampshire）到诺森伯兰郡（Northumberland）——诸多姓氏为巴斯克特的人，盖因这乃是一个极其古老的英格兰姓氏（cognomen），在任何一本姓氏渊源辞书中皆俯拾皆是。
+
+===Original===
+Most of these were of little or no consequence, but one or two held good positions as gentlemen or merchants. None of these latter made the shadow of a pretence to the estate, but they were fond of speculating as to their possible remote connection with the now famous Baskette stock; and some said that if anything did turn up, if any practical results followed the American attempt, it would be as well to be prepared to take a share in the spoil.
+
+There were also at least three impostors﻿—utter scoundrels, who obtained a profusion of drink and some sustenance from credulous fools in taprooms by pretending that they were descendants of the elder brother of Romy Baskette. They had not the shadow of a proof, and ought to have been treated to a dose of “cell.”
+
+A gypsy tribe, a travelling clan which went about the country with shooting galleries, merry-go-rounds, peepshows, and so on, were in the habit of proclaiming that they were the very identical tribe from whom offshoots settled in the historical swamp at Wolf’s Glow, in order to attract custom.
+
+Certain persons in and around Stirmingham, whose fathers or ancestors had sold lands to Sternhold Baskette﻿—lands now worth ten, and in some cases a thousand, times the price he had given for them﻿—had a fallacious idea that if the title of the heir was upset, they would have a chance of regaining possession, or at least of an additional payment for the property.
+
+They formed themselves into a loosely-compacted society to protect their interest. It was remarkable that in England, as in America, no one set up a claim to be the descendant of Arthur Sibbold. The real danger was from America, the land of organisation.
+
+===Chinese===
+这批人中的绝大多数皆微不足道、无足轻重，但亦有一两位身为绅士或商贾、身居不错体面的社会地位。后一类人体面自持，对这片遗产并无半点非分之想的妄求索要，却极喜好揣测推度自己与名噪一时的巴斯克特显赫世系之间可能存在的微茫远亲渊源；更有甚者声称，倘若当真出现某种峰回路转的转机、倘若美洲那帮人的折腾当真结出了切实战果，那就不妨枕戈待旦，好随时准备从中分得一杯羹。
+
+此外，英格兰本土亦至少有三名（3名）冒名顶替的骗徒——皆是不折不扣的市井无赖，借口自称是老罗米·巴斯克特兄长的嫡系子嗣，在各处小酒馆里把那些轻信愚钝的蠢汉哄得团团转，骗得了大碗大碗的美酒与果腹吃食。这伙人手中没有半点捕风捉影的凭据，本该被关进班房牢狱（cell）好好尝尝铁窗滋味。
+
+更有某个吉普赛流浪部落——一支携带着打靶射击棚、旋转木马、西洋镜箱（peepshows）等杂耍行头走南闯北、游历四方的流民家族，为了招揽市井生意、吸引看客光顾，惯于沿途大肆吹嘘宣扬自己正是当年在名噪一时的狼辉地（Wolf’s Glow）历史泽地中定居开埠的那一支部落的亲身同源宗支。
+
+在斯脱明翰及其郊畿周边，亦有若干人士——其父辈或先祖昔日曾将大片地皮出让售予老斯特恩霍尔德·巴斯克特，而今这些地皮的身价已然翻了十倍（10倍），有的甚至较当年出让价暴涨了一千倍（1000倍）——心头存着一种荒唐虚妄的念头：误以为只要继承人的产权被一举推翻，他们便有机可乘重新收回地产所有权，抑或至少能逼得对方为这笔地产额外追加补偿巨款。
+
+他们遂联合组织成了一个结构松散的同盟协会，以图维护自身切身利益。值得玩味的是，无论在英格兰还是在美洲，竟然没有一个人站出来出面主张自己是阿瑟·西博尔德的子嗣。真正的致命威胁，终究来自大洋彼岸的美洲——那个精于严密组织与结社行动的国度。
+
+===Original===
+But in England there was a class of persons who, without possessing any personal interest in the matter, made it their especial business to collect all the “ana” that could be discovered, and gained a livelihood out of their study of the case. More than one private inquiry office in London received large fees from New York clients to make special investigations. The credulity of mankind is exhibited in a striking manner in the support given to these offices. How should they be supposed to be so devotedly attached to the cause of one client? What is to prevent them having fifty, all with the same end, and from selling the information gained from one to the other?
+
+There were men who made it a speciality of their trade to collect all books, pamphlets, pictures, lectures, genealogies, deeds, documents, letters, papers, souvenirs﻿—anything and everything, from Sternhold Baskette’s old hat upwards, that could be twisted into relation with the case.
+
+Those who have never had any leaning towards antiquarian research have no idea of the enormous business done in this way﻿—not only in reference to great cases of this kind, but in reference to matters that would appear to an outsider as absolutely not worth a thought. There is scarcely a scrap of written or printed paper of the last century, or up to within fifty years of the present date, which has not got its value to such a collector, for he knows there will be fools to buy them. Sometimes it happens that an apparently worthless piece of paper or parchment, bought as waste, turns out, under his sharp eye, to be a really awkward thing for some owner of property unless he purchases it.
+
+There were lawyers in a peculiar way of business who did not disdain this species of work, and presently they may cross our path. Such men were in constant communication with people on the other side of the Atlantic, where there is, year by year, an increasing desire manifested to trace out genealogies.
+
+===Chinese===
+然而在英格兰，另有一类特殊人群，自身在这桩遗产中并无半点私人利害牵涉，却专门以搜集这桩案件凡能挖掘出的一切“轶闻遗物”（ana）为能事，靠着潜心钻研该案的细枝末节而谋取生计。伦敦有好几家私家侦探调查所（private inquiry office）收受了纽约客户开出的巨额酬金，专门负责开展专项机密调查。世人之蒙昧轻信，在此类侦探行号所获得的慷慨资助中展露无遗。人们怎能指望他们会对某一个单方主顾竭忠尽智、赤胆相照呢？又有何等力量能阻拦他们同时暗中接纳五十个（50个）抱持同一诉求的委托人，并顺理成章地将从一家手中探听得来的情报转手高价倒卖给另一家呢？
+
+有一批营生之人，将搜集与这桩案件凡能生拉硬扯上干系的古籍、小册子、版画画像、讲座底稿、家谱宗谱、地契契据、法律文书、信札私函、报刊散页、遗存旧物——小至老斯特恩霍尔德·巴斯克特戴过的一顶旧毡帽，大至凡能想见的一切什物——视作其行当的看家行头与专精本领。
+
+那些生平从未涉猎过金石古物考据之风的人，根本无法想象在这类偏门行当中竟能做成何等庞大惊人的买卖——不仅针对此类举世瞩目的大案要案，即便对于在局外人看来根本不值一哂的琐细微末之事亦复如是。上一个世纪（18世纪）乃至距今五十年（50年）以内留下来的片纸只字或印刷散页，在这类古董搜集商眼中几乎没有哪一样是不值钱的宝贝，因为他深知世间绝不乏趋之若鹜的蠢才肯掏大钱收购。有时甚至会出现这等奇事：某张看似一文不值、当作废纸打包收购的残纸或羊皮纸残卷，在这等人毒辣的法眼之下，竟成了一件足以令某位产业主如芒在背、除非自掏腰包花大价钱买下否则寝食难安的要命凶器。
+
+在律师行当里，亦有若干走偏门歪道的法曹人士决不屑于排斥此类见不得光的勾当，过不了多久，他们便会在我们叙述的故事中粉墨登场。这批人同大西洋彼岸（the other side of the Atlantic）的人士保持着密不透风的频繁往来；而在大洋对岸，近年来追根溯源、考订族谱谱系的狂热欲望，正年复一年地与日俱增。
+
+===Original===
+The year in which, in the ordinary course of events, the building societies and the Corporation must relinquish their expired leases was now fast approaching. Some such person as has been described was seized with a brilliant idea, and made haste to advertise it. Why should not all the claimants to the estate meet on the disputed spot at this critical moment? Why should there not be a regular family council, the largest and most important that had ever taken place? The idea was a good one, and spread like wildfire. The newspapers took it up; the American societies thought highly of it. Nothing like a grand demonstration.
+
+The upshot was that Stirmingham began to look forward to the assembling of these would-be monarchs of the city, which was finally, after much discussion, fixed for the next New Year’s Day.
+
+This New Year’s Day was fast approaching, while Marese and Theodore planned.
+
+===Chinese===
+依循天道常理与契约年限，各大营造协会（building societies）与市政当局（the Corporation）依法必须交割放弃其期满届结租约的决定性年份，此刻正步步逼近。前文所述的那类市井能人之中，不知有哪一位突然福至心灵、灵光一现冒出了一个绝妙点子，并急不可耐地大肆登报宣扬。在这一千钧一发的紧要关头，何不召集这片庞大产业的所有各路索赔之徒，齐聚于那片争议纷纭的土地原址之上？何不顺理成章举行一场史无前例、规模最宏阔且至关紧要的正规家族宗亲大会（family council）？此计一出堪称神来之笔，瞬间如野火燎原般传遍四海。各大报章争相转载鼓吹；美洲各社团协会对此推崇备至。世间再没有什么比一场声势浩大的盛大示威（grand demonstration）更能造势扬威的了。
+
+最终的结果便是，整座斯脱明翰城邑开始翘首以盼、静候着这群自命不凡的“准城主”（would-be monarchs）齐聚一堂；经过多番磋商研判，这一盛举最终被一锤定音，择定于来年的元旦（New Year’s Day）隆重举行。
+
+正当马雷斯与西奥多暗中机关算尽之际，这一天元旦佳节已然飞速逼近。
+
+## XIII / 第十三章
+
+===Original===
+The grand family council was to be held at Stirmingham on the coming New Year’s Day. How difficult it is to trace the genesis of an idea! It does not seem to have any regular growth﻿—to begin with a seed and cast out roots, a stem, branches, leaves; it shoots now one way, now this, like those curious creatures revealed by the microscope, or like the germs of fungi. Upon the original thought odd branches are engrafted, accidental circumstances suggest new developments, till at last the full completed idea bears no sort of resemblance to what might have been expected from the embryo.
+
+How the idea was first started neither Marese nor Theodore could tell, nor how it was communicated from one to the other. There is a method of communication which is not dependent upon direct speech; there is a way of talking at a subject without mentioning it. When two clever men’s minds are full of one absorbing topic it does not require formal sentences to convey their conceptions. They did not seem even to actually talk of it, and yet it grew and grew, till it overshadowed them like a vast gloomy mountain.
+
+It would not be just to so much as hint at a latent insanity in these men’s minds, for it would partly absolve them from responsibility, and would dispose their judges to regard their crimes leniently. Certainly no one, if asked to do so, could have pointed out two keener men of the world than these. Yet, somehow, despite one’s reluctance to afford them the shadow of an excuse, there does creep in the conviction that such a ghastly conception could only be formed in a brain lacking the moral organs, if such an expression may be used, in a brain unbalanced with natural human sympathy.
+
+Marese’s father, old Sternhold, had certainly been mad at one period of his career. His mother, Lucia, had exhibited a vanity so overweening, and a temper so intense, that at times it resembled lunacy. It may have been that, along with the mental powers of calculation and invention which distinguished old Romy and Sternhold, Marese had also inherited the mental weakness of Sternhold and Lucia.
+
+===Chinese===
+那场盛大的家族全族大会定于即将来临的元旦在斯脱明翰（Stirmingham）举行。要追溯一个念头的萌生始末，何其艰难！心念的滋生似乎毫无规矩常理可循——它绝非如草木那般由一粒种子破土，而后抽根拔茎、枝繁叶茂；它忽而窜向这一方，忽而探向那一隅，恰似显微镜下显形的奇诡微生物，又如真菌萌发的孢子菌丝。在最初的起心动念之上，又被横生接插上种种离奇的枝桠，机缘巧合的遭际催生出意想不到的新端倪；及至最后，那全然成型的念头，竟与最初胚芽形态所预示的模样大相径庭，浑无半分相似之处。
+
+这个念头最初究竟因何而起，马雷斯（Marese）与西奥多（Theodore）两人谁也说不上来；它又是如何在两人之间心意相通的，同样无人能够道明。世间本就有一种不落言诠的交流方式；有一种毋庸指涉题旨、便已心照不宣的谈话机锋。当两个工于心计之人的脑海都被同一桩令人沉溺入迷的事由彻底占据时，要想传递彼此的意旨，根本毋须藉由整肃规整的言辞。他们甚至似乎从未在嘴边真真切切提及过它半字，然而这念头却在暗中滋长蔓延，直至如同一座庞大阴郁的崇山峻岭，将他们二人笼罩在沉沉阴霾之下。
+
+若是哪怕稍稍影射暗示这两个人脑中潜伏着神智失常之疾，都是有失公允的——盖因这无异于在一定程度上开脱赦免其罪责，并诱使评判他们罪愆的判官对其恶行心生姑息宽宥之念。平心而论，若教人举荐品评，断无任何人能指出比他们二人更精明练达、通晓世故的乱世枭雄。然而不知怎的，尽管人们万般不愿为他们提供哪怕一丝一毫推脱借口，心头却仍不由自主地油然生出一种笃念：如此骇人听闻的阴毒构想，唯有一具缺失了“道德器官”的大脑——倘若允许使用这般字眼的话——唯有一具彻底被剥离了天然人性同情、失去天良平衡的心窍，方能酝酿孕育得出。
+
+马雷斯的生父老斯特恩霍尔德（Sternhold），在其一生的某一时期确曾陷入过疯癫狂乱。他的生母露西娅（Lucia），生前所表露出的虚荣心是如此狂妄膨胀，其性情脾气又是如此偏执暴烈，以致时常与疯魔无异。或许，在承袭了老罗米（Romy）与斯特恩霍尔德那出类拔萃的缜密心计与算计发明之才智禀赋的同时，马雷斯亦不可避免地承袭了斯特恩霍尔德与露西娅身上那隐秘的心智宿疾与精神缺陷。
+
+===Original===
+Theodore had shown a taste for extraordinary studies usually avoided by healthy-minded men. His father, Aurelian, had passed the whole of his time with insane patients, and it is said that too much contact with mad people reacts upon the sane. He had early initiated his son into the mysteries of that sad science of the mind which deals with its deficiencies. The son’s youth had been passed in constant intercourse with those harmless and, so to say, *reasonable* lunatics who are to be met with in the homes and at the dinner-tables of medical men, and whose partial sanity and occasional singular flashes of unnatural intelligence are perhaps more calculated to affect the minds of others than the vagaries of the downright mad.
+
+In one short sentence, this terrible crime, which was looming over Marese and Theodore, was nothing less than the deliberate intention to destroy the whole of the claimants to the estate at once. How it originated it is difficult to imagine, but it did. It might perhaps be partly traced to the injunction in Aurelian’s papers to take the weapons out of the hands of the companies; or partly to the oft-expressed wish of Marese’s, after the Roman emperor, that all the claimants had but one neck, so that he might cut it. The said emperor has much to answer for.
+
+The announced gathering of the claimants at Stirmingham certainly seemed to bring them all within the reach of the fowler’s net, if he could but cast it aright. Marese and Theodore had half-formed ideas of blowing the whole company into the air as they sat at council in the Sternhold Hall on New Year’s Day, something after the fashion of Guy Fawkes, but with a deadlier compound than he had at his disposal﻿—nitroglycerine or dynamite; especially the first might be trusted to do the work much more effectually than gunpowder, which was also more difficult to conceal on account of its bulk.
+
+It will barely be believed that these two men, in the height of the nineteenth century, calmly examined the vault under that famous hall, in order to see if it was fitted for the purpose. This hall or assembly-room had been finished about the time that the agitation commenced over the heir to the estate, just before Sternhold had married, when the Corporation heaped flattery upon him. It had been named after him.
+
+===Chinese===
+西奥多自幼便展现出对种种离经叛道之古怪学问的癖好，而凡心智健全之人向来对这类偏狭异类之学避之唯恐不及。他的父亲奥勒利安（Aurelian）毕生都在与精神错乱的疯癫病患打交道，而坊间向来有云：同疯子过从甚密，终将反噬波及心智健全者的神思。他早早便将儿子领入了那门专门剖析心智缺陷、令人心碎悲凉的精魂之学之奥秘殿堂。这位年轻人的少年青葱岁月，都是在同那些栖身于医家府邸、围坐于医师餐桌旁的无害疯人——或谓之“通情达理”的疯汉（*reasonable* lunatics）——朝夕相处打交道中度过的；这些病患残存的半截理智，以及偶尔自眼底迸射出的非同寻常之乖戾才智火花，相比于彻头彻尾彻底发狂之徒的狂暴怪行，或许更易在潜移默化中撼动侵蚀旁人的神智。
+
+一言以蔽之，那笼罩在马雷斯与西奥多头顶的滔天罪行，绝非旁的事物，而正是处心积虑企图毕其功于一役，将这片庞大产业的所有索赔人悉数一举消灭干净。这一阴谋究竟由何而生实难凭空臆测，但它确确实实萌生了。它或许部分可追溯至奥勒利安生前遗稿手记中那句“务必剥夺各大营造公司手中武器”的训诫；抑或部分源自马雷斯效仿那位罗马皇帝（Roman emperor）屡屡挂在嘴边的阴鸷毒愿——巴不得全天下的索赔人共长着一个脖子，好教他一刀尽数斩断。那位荒淫暴虐的古罗马皇帝，当真种下了深重难赎的罪孽遗祸！
+
+索赔人群体即将在斯脱明翰聚首集结的通告，委实仿若将猎物全数送入了捕鸟人的罗网笼罩范围之内——端看猎手能否将大网撒得妥帖得当。马雷斯与西奥多脑中曾隐约勾勒出一个大致的雏形设想：待到元旦那天全体索赔人在斯特恩霍尔德大厅（Sternhold Hall）安坐开会之际，将整座大厅内的一干人等一并炸上半空，其作派颇有些效仿当年盖伊·福克斯（Guy Fawkes）刺杀阴谋的遗风，只是换用了威力远比当年福克斯所掌握的更加致命之烈性混合物——硝化甘油（nitroglycerine）或达纳炸药（dynamite）；特别是前者，其破坏效力被寄予厚望，远较笨重膨大、因体积极难隐匿掩藏的传统黑火药来得迅猛凌厉。
+
+令人难以置信的是，在十九世纪（19世纪）文明鼎盛的高峰期，这两个人（2人）竟然面不改色、气定神闲地亲自前去细细踏勘那座名闻遐迩的大厅底下的地窖暗室，以查验其结构是否合乎爆破之用。这座宏伟的大厅兼集会礼堂，竣工落成于围绕庄园产业继承人掀起轩然大波的那段岁月，恰在斯特恩霍尔德迎娶娇妻之前、斯脱明翰市政公会（Corporation）对他百般谄媚奉承之时；它亦顺理成章以他的大名冠名命名。
+
+===Original===
+It was a fine room, not too large, and yet of sufficient size to seat an audience. The object was to afford a concert-room for dramatic and theatrical performances, and also for balls. As the site was valuable, and every particle of space had to be utilised in the centre of this mighty city, it had been built over vaults, which were intended for bonded warehouses; but partly on account of the high rent asked, and partly because of the dampness of the cellars﻿—the site was the very centre of the old Swamp﻿—had never been occupied. The access was bad, and there was no place for a display or advertisement, which was another reason why the cellars had not let. There was a certain amount of propriety in holding what was to be called “The Grand Centennial Family Council” in this hall, built upon the centre of the ancient Swamp, and named after the founder of the city.
+
+Marese and Theodore, in disguise, examined the vaults, under the pretence of being agents for London merchants desirous of opening business in Stirmingham. There was hardly any necessity for this precaution, for it was so many years since they had openly resided in the place that few would have recognised them.
+
+To their great surprise, these vaults, whose gloomy darkness they explored by the light of lanterns, extended in one vast cavern, under the whole of the hall. Instead of a series of cellars, there was one huge cavern. This was occasioned by the flooring not being supported upon brick arches, as would have been architecturally preferable, but upon timber posts, or pillars. The place had, in fact, been put up hastily, and the vaults were never completed. The timber pillars were placed in regular order, and it had been intended to build brick partitions; but as no one seemed to care to occupy the cellars, this had never been done. The floor was extremely damp, and the whole appearance of the place repulsive. Snails, toads, and slimy reptiles crawled about, and this under the very stage above, upon which music, song, and dance were wont to enliven the gay hearts of the audiences.
+
+One great obstacle to the idea of blowing up the place was the height of these timber posts, which was full eighteen feet, so that the roof of the vault was high over head, and any explosives, to produce the full effect, would have to be piled up on casks or stands. Then the hall was larger than they had supposed, and it was apparent that the coming council would occupy but a portion of it, and perhaps change that portion now and then, so that it would be uncertain where to place the nitroglycerine.
+
+The idea, looked at from a distance and in the abstract, seemed feasible enough; but when they came to face the physical difficulties, it was found to be hard of realisation. There was the danger of getting the explosives into the place, the danger of detection, and, finally, the chance of an accident hoisting the engineer with his own petard, especially at that time of the year when nitroglycerine was notoriously dangerous on account of the crystals which cold formed upon its surface, and the least jar or shake was sufficient to cause an explosion. Obviously, the plan was a cumbrous one, and without hesitation it was abandoned.
+
+===Chinese===
+那是一座体面讲究的大厅，格局既不过分庞大，又足以容纳可观的满堂听众坐席。其营建初衷乃是充当举办戏剧演艺的音乐礼堂，同时亦可承办华丽舞会。鉴于地皮寸土寸金，在这座庞大都会的核心繁华腹地，每一寸方寸之地都必须利用殆尽，整座大厦遂起造在成片的地窖拱顶暗室之上，原本意图用作保税仓库；然而一方面因其租金索价过昂，另一方面则由于地窖潮气过甚——盖因其地基恰好正处于昔日老泽地（Swamp）的最核心腹地——这些地下储室竟自始至终未曾有人承租进驻过。出入通道闭塞险仄，外围又全无陈列招徕或张贴广告之所，此乃地窖长年无法招租出赁的另一重由头。在这座起造在古老泽地核心、以城市鼻祖名讳冠名的大厅之中，举办这场所谓“百年家族全族大会”（The Grand Centennial Family Council），倒也颇具某种冥冥契合的历史戏剧性与得体意味。
+
+马雷斯与西奥多乔装改扮，谎称是受托于急欲在斯脱明翰拓展商务的伦敦商贾掮客，深入地下暗室实地踏勘。其实这般防备周章实属多此一举，盖因距他们公开在此地抛头露面定居已有数十年载，满城上下能辨识出他们真容面目者早已寥寥无几。
+
+然而令他们大为惊愕的是，借着提灯的幽微光晕摸索探查，这片阴森幽暗的地下暗室，竟在整座大厅底部绵延贯通成一整片巨大的深邃洞窟。映入眼帘的并非错落排布的一间间单体地窖，而是一整座庞然巨窟。造成这一景象的根由，在于其承重地板并未如建筑规范所推崇的那般由坚实砖石拱券支撑，反倒全凭一根根粗大木柱立柱撑起。实际上，整处建筑当年系匆促草草抢建而成，地下暗室工程自始至终未曾真正竣成。木柱排布尚算井然有序，原先的图纸亦曾设想砌起砖石隔墙；然而由于从无任何主顾乐意问津入驻地窖，这项隔断工序便被长久搁置、从未付诸实施。地表极度泥泞潮湿，整座地窟的气象景象令人作呕生厌。蜗牛、癞蛤蟆以及黏糊糊的爬虫在阴湿角落四处蠕动爬行——而这一切偏偏就发生在上层正上方那座平日里丝竹歌管回荡、曼舞翩跹、供台下欢宴看客怡情悦性的华美舞台正下方。
+
+将整座大厅炸为齑粉的设想所面临的一大棘手障碍，正是那些粗大木柱的惊人高度——足足有整整十八英尺（18英尺）之巨，以致地窖顶部的楼板穹顶高悬在头顶极高之处；若要使爆破物发挥出万全摧毁之威力，便必须将炸药堆叠高置于木桶或支架托台之上。况且大厅实际规制远比他们预想的空旷宽阔，显而易见，即将召开的全族大会顶多只能占据其中的一部分地界，甚至在议程中还可能随时挪移更动会场落座方位，这便使得硝化甘油究竟安放于何处方位变得悬而未决、难以拿捏。
+
+炸毁大厅的设想，若是远远观望、仅凭抽象悬想揣摩，看似甚为切实可行；然而一旦正面直视具体的物理现实障碍，便立时发觉其极难落到实处。这里不仅横亘着将巨量爆炸物暗中偷运潜入地窟的凶险，存在着被人撞破察觉的败露危机，更有可能在操作不慎时导致工匠作法自毙、引火烧身——特别是正值一年之中隆冬岁末的时节，硝化甘油在严寒低温下表面会凝结出析出晶体，其极度敏感危险乃是人尽皆知，哪怕最微小的震动磕碰或轻微颠簸，都足以骤然引爆一场毁天灭地的毁灭性大爆炸。显而易见，此计委实笨重拙劣、后患无穷，两人遂毫不犹豫将其断然摒弃。
+
+===Original===
+But the main idea, that of getting rid of the claimants at one blow, was not abandoned; it grew and grew, and occupied their minds day and night. At last the thought of transferring the Guy Fawkes expedient from the land to the ocean, which, once the deed was successfully accomplished, would tell no tale, occurred to them.
+
+The claimants must come over on shipboard, if only they could be got into one or even two ships; and if these vessels sank upon the voyage suddenly without a warning! This was certainly much safer for the conspirators, as no trace would be left, and it was surer of success, because in the hall some of the victims might escape﻿—at sea they could scarcely do so. They ran over in their minds the various methods of scuttling ships which have been invented from time to time.
+
+There was the good old simple plan of boring holes in the bottom with augurs. There was the devilish coal-shell. A box painted to resemble coal, but really containing powder, was thrown among the coal, and when placed in the furnace blew up the boiler, and destroyed the ship. There was the ship-rat﻿—a contrivance by which the very motion of the vessel caused an augur in a box to bore its way through, and so cause a leak. Some benevolent socialists, anxious for the welfare of man, had also promulgated a notion of exploding nitroglycerine by clockwork, arranged to go so long, and set to act just as the vessel was farthest from land.
+
+But all these seemed to Marese and Theodore clumsy, risky, and, what was worse, uncertain of operation. It was reserved for Marese to suggest the deadliest of all destructive engines, and he arrived at its conception in this way. He had, as it were, a double mind. He was liable to flashes of inspiration﻿—such as it was﻿—to sudden ideas which shot through him without endeavour. He had also the power of concentrating his thoughts, and bringing the regular forms of logic to his assistance. But this latter method he could only practise with the aid of pen and ink; and it was his constant habit, whenever contemplating an important step, such as a coup upon the Exchange, to write out his plans in a regular sequence, just as he wished them to take place.
+
+This written guide he corrected and enlarged until it seemed beyond any further improvement; and then shutting his eyes to all consequences, resolutely avoiding those secret promptings which suggest that something has been left undone, he was accustomed to rush at the matter in hand, and dispose of it with bold, unhesitating strokes. This method certainly had its advantages, but it had also the disadvantage that if by any accident his notes fell into other hands, he was lost.
+
+===Chinese===
+然而那根本的核心图谋——将全体索赔人一网打尽、一举斩草除根之意图——却绝未被放弃；这恶念反而愈演愈烈、日益膨胀，昼夜不息地萦绕纠缠在他们心头。终于，将盖伊·福克斯（Guy Fawkes）式的阴谋毒计从陆地乾坤挪移至浩瀚汪洋之上的奇想，猝然浮现在他们的脑际——盖因在怒海狂涛之上，一旦得手成事，大洋便将吞没一切，死无对证，绝不会走漏半点风声。
+
+这帮索赔人必得远涉重洋搭乘轮船归来，只要能把他们集中驱赶上一艘乃至两艘海船；倘若这些轮船在航程之中，毫无征兆、猝不及防地突然沉没海底！对密谋策划者而言，这委实要安全稳妥得多，因其绝不会在世间遗留任何蛛丝马迹；且此计的得手把握更是万无一失——盖因若在大厅爆破，受害者尚有侥幸夺门脱逃之可能，而一旦置身茫茫大海，他们便插翅难飞、断无生还幸免之理。他们在脑海中迅速盘点梳理着古往今来所发明出的种种弄沉凿沉船只的手段伎俩。
+
+其一，乃是沿用老一套的朴素法子：用螺旋钻在船底暗中钻凿大窟窿。其二，则有那恶毒的“煤块炸弹”（coal-shell）——将一只伪装涂绘成黑煤块模样的铁盒，内里实则装满火药，混杂抛掷在燃煤堆中，一旦被司炉工铲入焚火熔炉，便会瞬间引爆蒸汽锅炉，将整艘轮船炸得粉身碎骨。其三，还有所谓的“破船鼠”（ship-rat）机关装置——利用船身在波涛中的自身晃动颠簸作为动力，驱使暗盒中的钻头一点点钻透船壳，从而引发渗水漏水。某些满口忧国忧民、声称时刻挂怀人类福祉的“仁爱”社会主义狂徒（benevolent socialists），亦曾大肆鼓吹宣扬过一套利用定时发条钟表机关引爆硝化甘油的设想：精密设定其走时运转周长，专候海船航行至距大陆陆地最遥远偏僻的海域时，恰好触发猛烈爆炸。
+
+然而在马雷斯与西奥多看来，凡此种种手段无不显得笨拙拖沓、行险侥幸，更要命的是，其实际成效变数极大、吉凶难卜。冥冥之中注定要由马雷斯来提出那最具毁灭性、最致命的杀戮机关；而他是透过如下这番心路历程，最终酝酿参透出这一构想的。可以说，他生就一具双重特质的心智：一方面，他极易萌发某种所谓的灵光乍现——那些不假思索、毫无征兆便洞穿其脑海的突兀奇想；另一方面，他亦具备高度凝聚意念、借助严密正统的逻辑程式来为自己运筹帷幄的过人本领。然而后一种功夫，他唯有在纸笔墨水的铺陈襄助之下方能挥洒自如；每逢他在脑海中酝酿某项重大机谋——诸如在证券交易所（Exchange）翻云覆雨策划一场吞并突袭之际——他向来习惯按部就班将自己的全盘图谋按照心中预期的演进秩序，逐条逐款写成明细规程。
+
+对这份亲笔落墨的行动纲领，他会反复推敲修正、添枝加叶，直至自认臻于至善、再无任何完善余地；随后，他便会对其引发的全部恶果闭目塞听，坚决压抑排斥心头泛起的种种暗示犹有缺漏的隐秘悸动，以一往无前的决绝姿态扑向眼前的实务，以大刀阔斧、毫不迟疑的雷霆手段将事情料理干净。这种做派固然有其无可比拟的得力之处，却亦隐藏着致命的软肋弊端——倘若偶有闪失、致使他的手稿笔录不幸落入他人之手，他便必将万劫不复。
+
+===Original===
+Nevertheless, after thinking and thinking in vain over this great problem, and failing of any very brilliant flash of intelligence, Marese at last resorted to his favourite system, and sought the solution by the aid of pen and ink. First he wrote at the top of his rough draft﻿—
+
+“What is it that I desire? Define it. Definition: to destroy the claimants. Who are the claimants? A body of men. How is a body of men to be destroyed? In the same way as a single person. How is man destroyed? By the knife, by bullets, by explosives, by garotting, by fire, by water, by poison, narcotics.”
+
+Such were his rough premises. Then he laid the pen down and thought. Why not set the vessels these men were coming over in on fire? That at first seemed to him a most feasible plan, far superior to the uncertain action of explosives. It required some arrangement, which he felt confident the scientific knowledge of Theodore could easily supply, to cause the flames to break out at the proper moment.
+
+===Chinese===
+然而，在就这一天大难题苦思冥想却劳而无功、迟迟未见任何惊艳绝伦的智巧灵光破空而至之后，马雷斯终于再度求助于自己平生最心仪的行事套路，试图借助笔墨之助探求破局之道。首先，他在草案底稿的顶端落笔写道——
+
+“我所企求者为何？下定义。定义：除尽索赔人。索赔人为何？一群肉体凡胎。一群肉体凡胎当如何消灭？与消灭孤身一人之法别无二致。凡人当如何被毁灭？藉由利刃，藉由枪弹，藉由爆炸，藉由绞杀，藉由烈火，藉由溺水，藉由剧毒、麻醉之剂。”
+
+此乃他初步勾勒的大致前提纲目。随后他搁下鹅毛笔，陷入沉思。何不干脆将这帮贼子渡海搭乘的船只付之一炬？初看起来，这在他心中似乎算得上一条最为切实可行的妙计，远比成败悬于一线、效力莫测的爆炸机关胜强百倍。此计唯独需要某种巧妙安排，以便教烈焰在恰当的既定时刻骤然爆发展开，而他深信以西奥多的渊博格致科学造诣，要想谋划出这等机关自是探囊取物。
+
+===Original===
+He began to grow enraptured with it. It seemed so easy and sure. Then, picturing in his mind the vessel sinking, the thought occurred to him that if the risk was to be run, something might as well be got out of it. Why not put a cargo on board insured far beyond its value, and so kill two birds with one stone?
+
+At one blow to destroy his enemies and fill his own pockets was superb triumph! He called Theodore and explained the idea to him. Theodore was struck with it﻿—especially with the notion of making a profit out of the risk. He was, however, considerably opposed to the insurance dodge, on the ground that it had been tried so often, and people had got so keen that it was ten to one if some suspicion did not arise, especially when it was seen what an object it would be to Marese to secure the destruction of the passengers. Some other plan must be adopted. Suppose, for instance, they took Marese’s yacht and followed the vessel, and after its partial destruction, if they could secure only partial destruction, put in a claim for salvage. To do this they must encounter serious difficulties, but it would be far less risky.
+
+Marese wished to know what substances they could employ to produce a fire which could not be extinguished without some special chemical composition. Theodore produced a series of manuscript volumes containing the notes which he had accumulated during his long and curious studies. He turned them over one by one, extracting such information as appeared applicable to their purpose, while Marese, waiting for his friend’s reply, amused himself by reading pieces here and there. It was while thus employed that the devilish means by which their end could be obtained occurred to him.
+
+===Chinese===
+他渐渐对此计如痴如醉、心醉神迷。这看起来是如此轻而易举、稳操胜券。紧接着，当脑海中浮现出轮船缓缓沉入汪洋的惨烈图景时，他又猝然闪过一个念头：既然横竖要冒这等泼天大险，何不顺手牵羊从中大捞一笔好处？何不在船上暗中装载一批投保保额远远凌驾于实际货值之上的虚高货物，从而落得个一石二鸟的美事？
+
+一举除尽心头大患宿敌，同时又教自家腰包鼓鼓囊囊，委实堪称无上辉煌的完胜大捷！他当即将西奥多唤至跟前，将全盘打算和盘托出。西奥多闻之亦大受触动——尤其对在这等奇险中大发横财的构想拍案叫绝。然而，他却对那套骗保的花招深表异议与反对，盖因这类骗保伎俩已被世人玩弄过滥，承保人与公众的嗅觉早已变得敏锐如鹰，十有八九（十之八九）必会招致严查生疑，尤其是一旦外人察觉出确保船上乘客同归于尽对马雷斯而言具有何等巨大的切身利益动机时，更是欲盖弥彰。因此，必须另辟蹊径采纳旁策。比方说，倘若他们驾驶马雷斯的私人游艇一路尾随该船，待其遭受部分损毁之后——前提是他们能确保其仅仅遭受局部破坏——便以施救者的身份登船主张海难救助打捞酬金（salvage）。实行此策虽说必须克服种种棘手难题，但其招致败露的风险却要微乎其微得多。
+
+马雷斯意欲探明，他们究竟能动用何种特异物质来引燃一场非有特殊化学配方制剂便断难扑灭的熊熊烈火。西奥多随即捧出了一整套厚重的卷帙手稿，内里尽数收录着他在漫长而古怪的涉猎研习中日积月累积攒下的心得笔记。他逐卷逐页翻阅检视，从中摘录出看似合乎他们图谋的门道信息；而马雷斯在一旁静候友人的回音之际，亦百无聊赖地随手翻阅着零碎篇章自娱消遣。正是在这般漫不经心的翻阅之间，那足以教他们如愿以偿达成阴险目的之恶魔伎俩，猝然如毒蛇般窜入了他的心坎。
+
+## XIV / 第十四章
+
+===Original===
+He happened to light on a volume of notes made upon the remarkable properties of gases. They began with a description of those curious caves and even meadows abroad wherein no animal can live, and the place is strewn with the bones of birds and beasts who have incautiously entered the infected circle. This effect was proved to proceed from a vapour which rose up from the earth, and was no sooner breathed than it produced asphyxiation. Animals who inhaled it fell as if shot, so sudden was the action.
+
+Gases as deleterious were often generated in wells, caves, and confined places, such as the huge tuns or casks used by brewers to keep their beer in, and which had often proved fatal to the men who attempted to scour them out.
+
+Theodore believed that the cold shiver which some persons affected to feel upon entering a churchyard and passing over the graves of the dead, was caused by the presence of a gas in small quantities, evolved from the decaying remains beneath the feet. Then there were gases which upon inhalation caused a profound slumber; others which had precisely an opposite result, and made the patient lively and brisk; and others which rendered the person who took them perfectly insensible to surgical operations.
+
+===Chinese===
+他恰巧翻到了一册专记各类气体奇异特性的笔记。开篇便描述了异邦那些奇诡的溶洞乃至草甸——在那等地方，没有任何飞禽走兽能够存活，但凡有禽兽不慎踏入那受毒气笼罩的禁区，周遭便会遍布它们的累累白骨。事实证明，这种致命的现象源自地底蒸腾升起的一种毒雾，呼吸之间便能令人窒息而亡。吸入这毒气的牲畜动物宛如中弹一般应声倒地，其发作之迅猛暴烈，实是匪夷所思。
+
+性质同样阴险恶劣的气体，亦往往滋生于水井、地穴以及逼仄封闭之处；诸如酿酒商用来贮存啤酒的巨型大桶与酒桶内部，往往就潜藏着这种毒气，那些试图钻入桶中洗刷清理的雇工，便屡屡因此命丧黄泉。
+
+西奥多（Theodore）向来坚信，某些人在步入教堂墓园、踏过死者坟茔时自称感受到的那种透骨寒战，实际上正是由于脚下腐烂遗骸释放出的微量气体所致。此外，书中还记载了另一些气体：有的吸入后会令人陷入深沉沉眠；有的功效恰恰相反，能使人顿感精神抖擞、兴奋异常；更有一些气体，能让人在接受外科手术时全然失去知觉，感觉不到丝毫痛楚。
+
+===Original===
+Marese, a man who had never paid the least regard to science, was deeply struck with these facts, with which the veriest tyro in chemistry is well acquainted. But he did what no tyro or even advanced student would perhaps have done﻿—he applied his discovery﻿—for so it was to him﻿—to his own circumstances.
+
+There are, says Bacon, three modes of reading﻿—one to pass away an idle hour, one to acquire a knowledge of a subject, and the third and the most advantageous method is always to keep your own ends in view, and to apply everything to your object.
+
+In these gases Marese found his desideratum. His engine of destruction burst upon his mind, as it were, complete in a moment. Some such poisonous gas should be shipped on board these vessels, closely confined in a box or other receptacle, and at the proper moment liberated, to spread throughout the steamer a subtle vapour which no man could see coming, and against which strength, skill, and discipline would be perfectly powerless.
+
+===Chinese===
+马雷斯（Marese）向来对科学不屑一顾、从未投以半点关注，如今面对这些即便在化学初学者眼中也不过是常识的事实，却深受震撼。然而，他却做出了任何初学者乃至高阶门生都绝不会去想的举动——他将自己的这项“新发现”（对他而言确如石破天惊的创见）直接套用到了自身的现实处境之中。
+
+培根（Bacon）曾言，读书之法有三（3 种读书之法）：其一为消磨闲暇时光，其二为获取一门学问之知，而第三种亦是最具实效的法门，乃是时刻紧扣自身的图谋，将所读所见的一切皆化为达成目的之利器。
+
+马雷斯在这些毒气中找到了自己梦寐以求的利器。他的毁灭性机关仿佛在一瞬间便完整地在他脑海中成型了。只要将某种这等毒性气体装上那些轮船，严密封闭在木箱或其他容器之中，并在恰当的关头将其释放，使这一股隐秘无形的毒烟弥漫整艘蒸汽客轮；面对这种来无影去无踪的剧毒蒸汽，任凭船员孔武有力、技艺精湛还是纪律森严，都将全然无能为力。
+
+===Original===
+Theodore, looking up, saw a change upon Marese’s countenance, and immediately knew that something had occurred to him. The heir was pale as death; his own conception, so ghastly and treacherous, filled him with a nameless horror at the same moment that he never hesitated in his purpose.
+
+After a while he took up a pen and added to his already written premises the conclusion﻿—his idea in a few brief sentences﻿—and handed it to Theodore. He left it to Theodore to select the gas, and to arrange the mechanical details. He had sown the seed, the other must patiently tend it. And the other did patiently tend it; and this is what it grew to.
+
+The name of the gas which Theodore at last, after much thought, fixed upon shall not be here disclosed; for although it is well-known to chemists, and anyone who can read could easily find it, there is no knowing what imitations might not spring up if they were aware of the means being so ready at hand.
+
+===Chinese===
+西奥多抬起头来，瞥见马雷斯脸上的神色陡变，立时明白他定是心生毒计。这位继承人的面色惨白如纸；他自己构想出的阴谋是如此阴森险恶，以至于在让他内心涌起一股无名惊骇的同时，却丝毫未曾动摇他那势在必得的决意。
+
+过了片刻，他提笔在先前写下的前提推导之下添补了结论——用几句简短的话勾勒出了他的构想——随后递给了西奥多。至于具体选用何种气体、如何安排机械结构等细节，他全权交由西奥多去定夺操办。他已然播下了罪恶的种子，后者则须耐心地悉心培植。而后者也确实耐着性子精心照料了；这颗种子最终竟演变成了如下的恶果。
+
+西奥多在几经深思熟虑后最终选定的那种气体的名称，在此恕不披露；盖因该物虽为化学家所熟知，凡识文断字之人亦唾手可寻，然而一旦世人得知这等杀人手段竟如此唾手可得，谁也难以预料会引发何等可怕的效尤之风。
+
+===Original===
+Though suicide is such a simple and obvious expedient in difficulties, yet there are scores who do not commit it because they never think of it. If some kind friend suggested the pistol or the knife they would at once employ it.
+
+Gas had one property which rendered it peculiarly fitted for the purpose in view. Being elastic, it could be compressed to a great extent, and thus an immense volume might be contained in a small compass. Therefore the case or receptacle to hold the vapour poison need not be of large dimensions; and this was a matter of some importance.
+
+The gas chosen was not in any way explosive; on the contrary, it had the property of extinguishing any light which was placed in it﻿—there was thus no danger of any accidental circumstance causing an explosion at an awkward moment. It was absolutely safe﻿—the operator ran no risk, provided always that he did not inhale the vapour.
+
+===Chinese===
+尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人（数十乃至成百之人）未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
+
+气体具备一种特性，使其极其切合眼下的图谋。因其具有膨胀弹性，能够被极度压缩，从而得以将极其庞大体积的气体容纳进极狭小的空间内。因此，盛装毒气的箱匣或容器全然无需做得体积庞大；而在这一计谋中，这一点可谓至关重要。
+
+所选定的这种气体绝无丝毫爆炸危险；恰恰相反，它甚至具有扑灭置于其中的一切明火的特性——如此一来，便断无因意外变故而在尴尬节骨眼上引发走火爆炸的风险。它安全绝顶——操弄之人只要始终确保自己不吸入该毒气，便绝无任何凶险可言。
+
+===Original===
+Theodore sketched out a case about three feet square, which was to be formed of an outer box of deal, and an inner skin of thin iron. Into this case, which would be tolerably strong, he proposed to pump a vast volume of gas, taking care that the pressure should not exceed the power of the box to withstand. The aperture through which it had been pumped was then to be hermetically sealed with molten lead.
+
+The greatest difficulty was to provide for the escape of the devilish vapour at the proper moment; and this caused the projectors much reflection. Clockwork was objectionable; it was liable to injury from jars and shakes. Cases of this character, which looked strong and substantial, and would be placed in the hold, would be certain to receive the roughest of usage.
+
+At one time he conceived the idea of relying upon the cupidity of the seamen. It was suspected that many of the accidents which had taken place at sea, and caused the destruction of hundreds by fire, had arisen through dishonest seamen or employees on board going at night with a candle into the compartment where valuable goods were stowed, and dropping sparks.
+
+===Chinese===
+西奥多草拟出了一个约三英尺见方（约 3 英尺见方）的木箱草图，外层采用松木板制成，内衬一层薄铁皮。他打算向这只坚固度尚称可观的箱体内泵入大量压缩毒气，同时严密把控气压，确保其不超过箱体所能承受的极限。待毒气充注完毕后，充气孔将用熔融的铅液进行严密的气密熔封。
+
+最棘手的难处，在于如何确保这股魔鬼般的毒烟能在恰当的时机自动逸出；这一难题令两位阴谋策划者煞费苦心。钟表发条机械装置并不可取，盖因其极易受颠簸与震荡而损坏。像这等外观坚实沉重、注定要置于船舱底部的箱匣，在装卸运输中必然会遭受最为粗暴野蛮的磕碰颠簸。
+
+他曾一度萌生过利用船员贪婪之心的念头。人们向来怀疑，海上屡屡发生的许多重大海难事故、并导致数以百计之人（数百人）葬身火海的惨剧，皆因船上那些心术不正的水手或雇工在深夜私携蜡烛潜入贵重货物存放舱室窃密、不慎掉落火星所致。
+
+===Original===
+Why not utilise this propensity? Mark the case “watches,” “jewellery,” or “bullion,” cause it to be surrounded with a certain amount of mystery and precaution enough to engender suspicion; and leave the rest to the chisel and drill of the would-be thief.
+
+But this, though clever, was too uncertain. Another idea which occurred to him was to have a wooden case only, but a strong one, and to confine in a small hole prepared for the purpose one of the boring insects, which in a certain time would be sure to eat its way through and leave an aperture.
+
+This, too, was more ingenious than practicable. He was delayed for a time. Accident solved the difficulty. Passing through the streets, he was stopped by a crowd which had collected around a quack doctor.
+
+===Chinese===
+何不善加利用这种劣根性？只需在箱体上赫然标上“钟表”、“珠宝”或“金条”字样，并故意营造出某种神秘戒备的氛围以诱发疑窦，剩下的勾当便尽可交给那心怀叵测的窃贼手中的凿子与手钻了。
+
+然而此计虽称精巧，变数却实在太大。随后他又生一计，打算单用一只坚实的纯木箱，并在预先特制的狭小孔穴内囚入一只钻木害虫，料定它在特定时限内必定能蛀穿木板，留下一处通气孔洞。
+
+然而此计同样是机巧有余而行之不易。他的研制由此一度搁浅。最终却是一场偶遇化解了僵局。一日穿行于街市时，他被聚集在一个江湖郎中周围的喧闹人群拦住了去路。
+
+===Original===
+“See,” cried the vendor of patent vegetable pills, “here is the horrid stuff the allopathists, the doctors and physicians sell to you at high prices. Here is a common drug used by them in this phial. I will pour some of the liquid upon the hard stone pavement﻿—just see how it acts upon the granite, and then guess how your wretched stomachs must be abused.”
+
+He poured it on the stone﻿—the crowd pressed forward, and saw it eat a hole. “Aquafortis,” thought Theodore, and the idea was his﻿—aquafortis was the agent he wanted.
+
+He passed on, and left the crowd thoroughly convinced of the tricks played by the medical faculty, and purchasing largely of the vegetable pills. Theodore had found a substance which would eat through his iron and wood cases, and leave an aperture﻿—a substance, too, whose action was equal, and could be regulated to a sufficiently accurate extent.
+
+===Chinese===
+“诸位且看！”兜售秘方草药丸的小贩高声叫嚷道，“这便是那些自命正统的对抗疗法大夫、名医郎中们高价兜售给你们的腌臜毒物！这小药瓶里装的，就是他们惯用的一种寻常药物。我且将少许药水倾倒在这坚硬的石阶路面上——大伙儿且瞧瞧它是如何腐蚀花岗岩的，然后再想想你们那可怜的肠胃该遭受何等摧残折磨吧！”
+
+他将药液倒在石面上——人群争相涌上前去，眼睁睁看着石面被蚀穿了一个窟窿。“强水（Aquafortis，硝酸）！”西奥多心中暗道，刹那间灵光一闪——强水正正是他苦苦寻觅的绝佳媒介。
+
+他随即抽身前行，撇下那群对正统医界骗术深信不疑、正争先恐后大量抢购草药丸的愚民。西奥多终于找到了一种既能蚀穿铁皮又能咬透木箱、留下逸气孔口的物质——而且这种物质的腐蚀速率稳定均匀，完全能够被调控得相当精确。
+
+===Original===
+Upon reflection, however, and after making several experiments, he did not employ ordinary aquafortis, but another acid equally powerful, and which was still more regular in its action. He tried the experiment time after time, till at last he obtained the proper strength, and fixed the requisite amount of acid to eat through a given thickness of iron and wood in a certain time. He repeated the experiment till he was absolutely certain of the result.
+
+The plan had now grown delightfully clear and well-defined﻿—the infernal machine became of the simplest construction. All that had to be done was to place the acid in the case confined in a small and very thin copper vessel (lined with an enamel to resist it), which was to be screwed to one side of the case, then pump the gas in, hermetically seal it, heave the whole thing on board the steamer, and leave it to work its way. Delightfully simple!
+
+===Chinese===
+然而在深思熟虑并经过数度试验之后，他并未采用普通的强水（硝酸），而是选用了另一种同样烈性且腐蚀作用更为平稳匀速的强酸。他一次又一次地反复试验，直至最终调配出了恰当的浓度，并精确厘定了在特定时限内蚀穿既定厚度的铁皮与木板所需的酸液分量。他反反复复验证这一实验，直到对预期结果拥有了百分之百的绝对把握。
+
+如今整个计划已然变得清晰剔透、纲举目张——这具阴险绝伦的地狱机器在构造上也变得极其简洁明了。所需做的全部工序，不过是将强酸注入装于箱内的一只极薄的微型铜制容器中（内壁涂有一层耐酸搪瓷保护），将其用螺丝紧固在箱壁一侧，随后泵入高压毒气，严密熔封，合力搬上轮船，任由其自行发挥销蚀作用。简直简便得令人拍案叫绝！
+
+===Original===
+He called Marese to look over his drawings, and to witness his experiments with the acid. Marese was enchanted; his confidence in Theodore’s scientific resources was confirmed. There was, however, one question he asked﻿—Was the gas so strong and so poisonous that the small quantity confined in a case three feet square would destroy a whole ship’s company? Would not the gas escape, rise up, and dissipate itself through the portholes, up the hatchways, and be further weakened by the breezes that blew and caused draught in various places between decks? These ocean steamers were very roomy.
+
+Theodore was delighted to have an opportunity of explaining the properties and nature of the vapour to his friend. The peculiarity of this gas was that, although an invisible fluid, it was extremely heavy﻿—it was heavier far than atmospheric air. He easily proved that a gas might be heavier than air by a well-known experiment with a vapour (not the one to be used in this case) which he poured out of a glass phial over a candle. The invisible gas descended and extinguished the candle; There was not the slightest chance of the poison-vapour escaping quickly through ports or up hatchways. It would, as it were, cling to the vessel. The pressure inside the case would cause it to issue rapidly from the aperture eaten out by the acid. It would then diffuse itself laterally, and gradually penetrate into every crevice and corner of the ship. The effect would be that one by one every person on board would inhale it, and in an instant, let the quantity breathed be never so small, down he would drop, or grow rigid as he sat﻿—unconscious was the word Theodore used as an euphemism for death. He did not mention another effect it would have, lest the horror of it should cause even Marese to falter.
+
+===Chinese===
+他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧烈猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
+
+西奥多十分欣喜能有此良机向友人阐述这股毒烟的物理特质与本性。这种气体的奇特之处在于，它虽是一种肉眼难辨的流体，比重却异乎寻常之大——远远重于周围的大气。他借用一项众所周知的实验，轻而易举地证明了气体确实可以重于空气：他将玻璃小药瓶中的某种气体（并非实战中准备使用的那种）倾倒在点燃的蜡烛上方。只见那股看不见的气体沉沉下坠，瞬间扑灭了烛火；因此，毒气决无可能通过舷窗或沿着舱口迅速逃逸。它会如附骨之疽般紧紧依附在船体内部。箱内的巨大气压会驱使它从被强酸蚀穿的孔穴中急剧喷涌而出。随后，它将沿水平方向徐徐扩散，逐步渗透进全船的每一个缝隙与角落。其结果便是，全船人员将一个接一个地吸入毒气，哪怕吸入的分量微乎其微，也会在刹那之间应声倒地，或是当场僵死在座椅之上——西奥多在措辞时委婉地用了“失去知觉”一词，来代指死亡。他并未提及该毒气所附带的另一种可怖效应，以免那等毛骨悚然的惨状连马雷斯听了都会心生犹疑。
+
+===Original===
+Theodore traced out the probable course of events on board the fated vessel. First, the persons working or living in the cabins and places nearest the case would feel the effect and succumb. Then there would be alarm and excitement﻿—others would rush to the spot, and they would immediately fall, just as the birds and beast did who entered those fatal caves abroad. One man on board, perhaps, might detect the cause﻿—the surgeon, or any doctor who chanced to be a passenger﻿—and might cry out to man the boats and escape; but who, in the hurry and excitement, would heed him?﻿—he would not have time to escape himself, much less to explain the danger to others. It was doubtful whether even so much as a signal of distress would be hoisted. The crew, the officers, the passengers would be so completely puzzled, so utterly at their wit’s end, that no course would suggest itself to them before it was too late.
+
+In this respect the gas had an immense advantage over any apparatus which would set the ship on fire. Let the fire be never so rapid, one boat at least might get away, and on that boat the very person whom it was most desirable should seek the floor of the ocean. Moreover, fire could be seen from a vast distance, and might attract attention from other vessels, who by day would observe the smoke, and by night the glare of the flames.
+
+But in this case probably not so much as a flag would be hoisted. One by one the seamen and passengers, the captain and officers, would succumb to the invisible vapour, first becoming weak and helpless, and next “unconscious.” The steersman would fall at the wheel. The engineer would drop at his engine; the stoker as he shovelled up the coal; the passenger would lie in his berth. And the steamer, so long as the fuel in the furnace lasted, would pursue her way unguided over the waves; finally, after a few hours, to float a derelict at the mercy of the wind.
+
+===Chinese===
+西奥多推演勾勒出了那艘宿命之船上可能发生的事态进程。起初，那些在距离箱子最近的舱室与角落里劳作或歇息之人，便会率先察觉异样并不支倒地。随即船上必然陷入恐慌与骚动——其余人等必定会闻声奔赴现场，接着便会如异邦那些致命魔窟前的飞禽走兽一般，相继颓然倒毙。船上或许会有一人能识破其中端倪——随船的外科医官，或是恰好搭乘该船的哪位医生——并可能声嘶力竭地呼喊众人登艇逃生；然而在仓皇慌乱与极度惊骇之中，又有谁会听从他的号令？——他自己甚至都来不及逃脱生天，更遑论向旁人解释其中凶险了。整条船甚至连一道求救信号都未必来得及升起。全体船员、各级高级船官以及一众乘客皆会陷入彻底的惊愕与茫然不知所措之中，在为时已晚之前，断然想不出任何自救的应对之策。
+
+在这一层面上，毒气相比任何纵火焚船的装置都拥有压倒性的巨大优势。纵使火势蔓延得再迅猛，至少也可能有一艘救生艇（1 艘救生艇）侥幸脱险，而那艘小艇上很可能恰恰就坐着他们最渴望葬身大洋之底的死对头。况且，冲天大火在极远的海面上便能被眺望发现，极易引来其他过往舟楫的注意——白昼能望见滚滚浓烟，入夜更能窥见耀目火光。
+
+然而若依此毒气之计，恐怕连一面求救旗帜都来不及升挂。水手与乘客、船长与各级官佐，都将在这股无形毒烟的侵袭下一个接一个地倒下；他们会先是感到浑身乏力、软弱无助，继而陷入“失去知觉”。舵手会仆倒在舵轮旁。轮机长会瘫倒在蒸汽机畔；司炉工会在挥铲添煤的瞬间颓然仆地；乘客则会悄无声息地长眠在各自的卧铺上。只要锅炉里的燃煤尚未燃尽，这艘蒸汽客轮便会在无人掌舵的情形下，任凭巨浪冲刷在波涛间盲目疾驰；最终，在几个小时（数小时）之后，彻底化作一艘在怒海狂风中随波逐流的漂流死船。
+
+===Original===
+There was a completeness, a finish, an elaboration of detail about this scheme which fascinated the conspirators. It was so novel, daring, and yet safe, it enchanted them. When at last the great horror was discovered, what risk would there be? Nothing on board would excite suspicion. The gas had actually no smell; besides, long before anything was discovered, it would have dissipated itself.
+
+Even if the whole of the cargo was examined, the case itself would offer, no handle to an inquirer. The powerful acid would have eaten its way out, and nothing would be left but a small empty case with a hole in it. Nothing need show who consigned the case. Better still: Marese’s yacht would follow the doomed steamer, keeping close on pretence of the safety of having company in a voyage across the Atlantic.
+
+They would easily know when the desired result was obtained by the view of the steamer rolling helplessly in the trough of the waves. By the time that was the case some hours would have elapsed after the catastrophe, and various pretences could be arranged to avoid immediately proceeding on board﻿—especially as from a distance nothing would look the matter﻿—and by then the poisonous vapour would have dissipated itself, or so mixed with the air as to have lost its fatal power. They would then take charge of the vessel and bring it into port, and claim the salvage.
+
+===Chinese===
+这套阴谋在完整性、缜密度以及各处细节的精雕细琢上，无不令这两名密谋者心醉神迷。此计是如此新颖、大胆，却又万无一失，着实令他们如痴如醉。即便最终这桩旷古骇闻的惨剧大白于天下，他们又能承担何等风险？船上绝无任何痕迹会引人生疑。这种毒气本身全然无味；况且早在惨剧被世人察觉之前的漫长时间里，毒气便早已自行消散殆尽了。
+
+即便全船的货物受到彻底搜查，箱子本身也不会给调查者留下任何可资推究的把柄。烈性强酸早已自行蚀穿向外逸尽，最终留下的不过是一只带有穿孔的微小空木箱罢了。没有任何凭证能揭示出究竟是何人托运了这只箱子。尤为妙绝的是：马雷斯的游艇大可尾随在注定沉沦的客轮身后，借口横渡大西洋（the Atlantic）结伴航行以策安全，从而得以近距离紧密尾随。
+
+只要望见那艘客轮在波峰浪谷间无助地剧烈颠簸摇晃，他们便能轻而易举地知晓预期的成效已然达成。而待到这一景象出现之时，大祸临头已然过去了数个小时（数小时），他们尽可巧立名目拖延登船的时机——尤其从远处眺望，全船看似一切如常——届时毒烟必定早已消散殆尽，或是因与空气彻底混合而丧失了致命剧毒。随后，他们便能名正言顺地接管该船，将其拖航引泊驶入港口，并向法庭索取巨额海难救助酬金（salvage）。
+
+===Original===
+If they contrived to select a vessel which carried a valuable cargo, that salvage money would be something extremely large in amount, added to the value of the steamer itself. They might manoeuvre to get such a cargo stored. This would be far superior to the clumsy dodge of sinking the ship and claiming the insurance money.
+
+As to getting the case on board, it was as easy as could be. Having proceeded to New York in Marese’s yacht, taking with them the necessary apparatus for producing the gas (which was very simple), and pumping it into the case, they could ascertain the hour of the steamer’s departure, fill the case, regulate the acid for say four, or perhaps three days, and send it on board only a little while before she started. They would then, on board the yacht, proceed to sea on a cruise and keep the steamer in sight.
+
+Delightfully simple! Perfectly complete and scientific in every detail!
+
+===Chinese===
+倘若他们设法挑中一艘装载贵重货物的轮船，那么这笔救助赏金加上蒸汽轮船本身的折价，数额将庞大得令人咋舌。他们甚至可以暗中施展手腕，促成该批贵重货物的承运与装载。此计比起凿沉船只骗取保险赔偿金那种笨拙拙劣的伎俩，不知高明出多少倍。
+
+至于如何将木箱运送上船，那更是易如反掌。他们大可搭乘马雷斯的私人游艇直奔纽约（New York），随身携带着制造这种毒气所需的一切简易设备，并将其高压泵入箱体内；随后查明该蒸汽客轮起航的确切时辰，充填满木箱，调校好强酸的侵蚀速率——定在四天，或许三天（3 至 4 天）之后——并在客轮启锚前夕方始送交托运。紧接着，他们便可乘坐游艇扬帆出海游弋，将目标客轮始终锁定在视野范围之内。
+
+简便得令人击节赞叹！每一个细节皆尽善尽美、无可挑剔，全然立足于严谨的科学之上！
+
+===Original===
+Marese once again asked if the gas was really so powerful? Theodore referred to his notebooks, and showed him an extract from a newspaper not of so very remote a date, wherein it was stated that at a conference of the various leading European Powers it had been resolved not to employ certain implements in warfare, such as explosive shells or bullets under a certain size, and poisonous gases or vapours which could be thrown into a fortress or town in shells. Marese was convinced, and regarded the engine as perfect.
+
+Thus did two men deliberately plan out the destruction of several hundreds of their fellow-beings without one single thought or reflection upon the misery and suffering they would cause, or upon the intrinsic villainy of the act.
+
+Well was it suggested by a French thinker that certain natures are incapable of feeling, incapable of remorse so long as they remain “faithful to the logic of their type”﻿—i.e. faithful to their own selfish interests and passions.
+
+===Chinese===
+马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记薄，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
+
+就这样，两个男人处心积虑地策划着对数百名（数百同胞，近几百人）同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
+
+正如一位法国思想家曾精辟指出的那样：某些天性本就麻木不仁、毫无感知之能，只要他们仍旧“忠于自身类型的逻辑”——亦即死心塌地忠于自身的私利与欲壑——他们便决不可能萌生出半点悔罪之心。
+
+## XV / 第十五章
+
+===Original===
+With his own hands Theodore constructed the infernal machine and prepared the materials for generating the deadly vapour at the shortest notice. This, the first part of the scheme, having been settled, there remained two great difficulties to overcome. The first was to get the claimants on board one vessel﻿—travelling in a body; and the second was to secure their passage by a steamer carrying a valuable cargo, so as to increase the gain of salvage money to the utmost.
+
+It was not easy to manage the first matter; the latter Marese thought he saw his way through. It happened just then that the payment of the war indemnity to Germany caused a great drain of gold from this country; the value of the precious metals consequently rose, and the imports increased to meet the demand. Gold and silver came in large quantities from New York, both in coin and bullion﻿—especially silver.
+
+Marese intended to take advantage of this fact. By means of certain Stock Exchange operations, with which he was perfectly familiar, having employed them previously on several occasions, he arranged that a very large amount of bullion should be transmitted to London from New York by the splendid steamer *Lucca*, due to start on December 3rd.
+
+It must be understood that this bullion was not to be despatched to Marese, and that he did not appear in the transaction as having any direct connection with it. He had, in fact, arranged to lose a small sum of money, in order to render the importation of bullion particularly profitable in the week ending December 17th﻿—profitable not to him, but to those speculators who deal in precious metal just as others do in corn or calico. Marese omitted no precaution, Spared no pains, and used the whole of his natural and acquired cunning to render this operation a certainty.
+
+===Chinese===
+西奥多（Theodore）亲自动手制作了这具地狱机器（infernal machine），并备齐了在最短时间内生成致命毒烟所需的全部物料。这第一阶段的阴谋既已妥帖就绪，摆在面前的却仍有两大棘手的难关（2 大难关）有待攻克。其一，是设法诱使全体索赔人集中搭乘同一艘轮船——结成一个整体群体集体成行；其二，则是务必确保他们搭乘的是一艘满载巨额贵重货物的远洋客轮，从而将事后索取的海难救助酬金（salvage money）推向极致。
+
+摆平前一桩事端自非易事；但后一桩难题，马雷斯（Marese）自忖已然胸有成竹。恰逢此时，向德国（Germany）支付战争赔款一事导致大量黄金从本国（英国）外流；贵金属的身价随之暴涨，进口量亦随需求激增而水涨船高。大批金银源源不断地从纽约（New York）运抵而来，既有铸币，亦有金银铤块（bullion）——尤其是白银，数额尤为惊人。
+
+马雷斯正打算善加利用这一契机。凭借他早年曾数度操弄、熟稔于心的某些证券交易所（Stock Exchange）投机运作，他暗中斡旋安排，使得一笔数额极其庞大的金银条块定于12月3日（12 月 3 日）由纽约启航，搭乘那艘气派豪华的“卢卡”号（*Lucca*）蒸汽客轮运往伦敦（London）。
+
+须得明白，这批金银条块并非发运给马雷斯本人，而且在整场交易的明面上，他并未以任何直接关联人的身份露面。事实上，他甚至预先布局甘愿亏蚀一小笔钱财，好让在截至12月17日（12 月 17 日）的那一个星期里，调运进口金银显得利润分外丰厚——当然，这笔暴利并非落入他的腰包，而是赏给那些倒腾贵金属犹如常人倒腾谷物或印花布的投机商贩。马雷斯可谓防微杜渐，不惜代价，倾尽了他浑然天成又经后天历练而成的全部狡黠奸诈，务求令这番运作万无一失。
+
+===Original===
+The next thing was to tempt the claimants to travel by the steamer *Lucca*. After considerable hesitation, Marese at last determined to open negotiations with the leading men amongst them. He did not do this in his own person, but through his solicitors. It was represented to the managers of the Baskette and Sibbold Lodges that really their claims and the interests of the heir﻿—i.e. Marese﻿—were not so divergent as had been supposed. The heir was quite as much excluded from the enjoyment of the property as they were, and finding the building societies determined, by every means in their power, to put off the day when they must yield up possession, he wished to make common cause against these companies.
+
+Nor was this statement altogether fictitious. The idea of strengthening the hands of the claimants, and making common cause with them, had often occurred to Marese, for the sole purpose of taking the weapons of the companies out of their hands, as Aurelian had advised.
+
+No sooner was this overture on the part of the heir received in America than both Lodges at once responded, and without a moment’s hesitation fell into the snare laid for them. To us, who are acquainted with the infamous designs of Marese, such conduct seems almost senile; but it must be remembered that these men on the other side of the Atlantic had not the slightest suspicion of the deadly engine which had been preparing.
+
+===Chinese===
+接下来的勾当，便是要诱使索赔人们全数搭乘“卢卡”号（*Lucca*）蒸汽客轮启程。在几经犹豫权衡之后，马雷斯最终决意与索赔人当中的领头人物展开谈判接触。他并未亲自抛头露面，而是经由自己的代理事务律师出面打点。律师向巴斯克特与西博尔德分会（Baskette and Sibbold Lodges）的掌事骨干们进言陈词：声称索赔人的诉求与继承人——亦即马雷斯——的切身利益，实则并不像外人所以为的那般势不两立。事实上，继承人本人同他们一样，皆被彻底剥夺了坐享这份庞大家业的权益；眼见那些房屋互助协会（building societies）正竭尽所能、无所不用其极地百般拖延移交产权的日期，马雷斯深感唯有联手同袍，与这些公司决一死战。
+
+这番说辞倒也并非全然虚妄捏造。壮大索赔人的声势并与他们结成同盟的念头，此前便屡屡在马雷斯的脑海中闪现，其唯一的图谋，正如奥勒利安（Aurelian）生前所指点的那样，无非是借此缴械解除那些互助公司手中的对抗利器。
+
+这位继承人的主动示好甫一传抵美洲大陆（America），两大分会便立时做出了回应，未加半点迟疑便一头扎进了为他们精心设下的陷阱圈套之中。对我们这些洞悉马雷斯凶残阴谋的旁观者而言，索赔人此番行径几近昏聩痴愚；但切莫忘记，远在大西洋彼岸的这群人，对于那具早已暗中研制停当的致命杀人利器，实是未曾起过哪怕一丝一毫的疑窦。
+
+===Original===
+To some extent the sudden overture of the heir caused a cessation of hostilities between the two Lodges, and when Marese’s second offer arrived they held a species of jubilee. This offer was nothing less than to convey the whole of the claimants at his own expense, and added that he had already notified to the owners of the *Lucca* that he might require the entire passage accommodation, or nearly, of that vessel. To the Americans this came as an immense boon. There were many of them comparatively poor men, to whom the cost of the voyage was a serious matter, and who had already begun to hesitate at the prospect before them.
+
+The diabolical foresight of Marese and Theodore had guessed as much. They said to each other, “Half the claimants will not come﻿—only those who are tolerably well off. Then what will be the use of our scheme? We shall destroy only a few, and from the remaining individuals a new crop will spring up to vex us. We must get them all﻿—all!”
+
+This offer was accepted with a fanfaronade of gratitude. It had one inestimable advantage﻿—it secured the passage of the claimants by the vessel Marese had chosen. The enthusiasm on the other side of the Atlantic was raised to its highest pitch when the heir announced his intention of coming to New York in his yacht, to see that the arrangements, for his friends were properly carried out.
+
+Preparations were at once made to give him an ovation. The authorities of New York city gave orders to do him honour. The papers published biographies of “this distinguished man, upon whom the eyes of all the world were fixed,” and who had lately “covered himself with glory by displaying a grand generosity towards the offshoots of the parent stem.”
+
+===Chinese===
+在某种程度上，继承人这突如其来的示好甚至促成了两大分会之间敌意纷争的暂告平息；而当马雷斯的第二项提议送达之际，他们更是欢声雷动，仿若迎来了一场盛大的狂欢庆典。这项新提议实是非同小可——他竟自掏腰包承担全体索赔人的全部航运船资，并附带言明，自己早已正式照会了“卢卡”号（*Lucca*）的轮船船东，包揽下该船全部或绝大部分的客舱铺位。对于这帮美国人而言，这无异于天降鸿福。他们当中有许多人境况寒酸困窘，横渡大洋的巨额旅费对他们来说委实是一笔沉重难支的巨款，面对前途甚至早已心生退缩迟疑。
+
+马雷斯与西奥多那魔鬼般的深谋远虑，早已预料到了这一节。他们私下里互通声气道：“索赔人怕是有一半都来不了——顶多只有那些家境尚称殷实之人能动身。果真如此，咱们的万全大计又有何用？咱们顶多只能除掉一小撮，剩下的漏网之鱼还会繁衍出新的一茬后患来跟咱们纠缠不休。咱们必须把他们一网打尽——一个不留，统统除掉！”
+
+这项提议在一片感恩戴德的狂热喧嚣声中被欣然全盘接纳。它带来了一个难以估量的至关重要好处——彻底锁定了这群索赔人必将搭乘马雷斯预先钦定的这艘客轮启程。而当这位继承人进而宣布，他将亲自驾乘自己的私人豪华游艇跨海奔赴纽约（New York），好亲眼监督为“诸位挚友”所作的各项登船照料是否落实得体时，大西洋彼岸的狂热激情被推向了最顶峰。
+
+美方当即紧锣密鼓地筹备起迎候他的盛大欢庆仪式。纽约市政府的高层政要亦郑重下达指令，务必以最高礼遇向其致敬。各大报纸争相刊载起关于“这位举世瞩目的杰出名流”的长篇生平传略，盛赞他近来“对源自同一祖脉的远方宗亲施以无上慷慨之举，从而令自己沐浴在崇高的荣光之中”。
+
+===Original===
+It often happens that in America the descendants of particular families are gathered in and around certain districts, where they form the main part of the population. This was the case with the Baskettes and Sibbolds. The Baskettes chiefly inhabited Caben, a small township west of Philadelphia, and the Sibbolds were mostly to be found at Tandanap, near the shores of Lake Michigan. Numbers of both tribes of course were scattered over the whole country, but these were the strongholds. To suit both parties, and to tend to remove the jealousies which had so long raged, it was arranged that all should meet at Imola, a place about midway and within a hundred and twenty miles of New York, about a week previous to the embarkation.
+
+At Imola (named after a Continental town) there resided perhaps the wealthiest member of the Baskette and Sibbold tribes, for he could claim relationship with both﻿—he offered hospitality to them all; and in return it was agreed that this Reginald Bunker Sibbold Baskette, Esq., should be instituted the leader or president of the expedition. After the mobilisation of the forces at Imola, the army was to move on New York on the 2nd December, and embark the same evening on board the *Lucca* steamship.
+
+The whole scheme was now complete, and extremely promising it looked; everything had turned out well. Marese had ascertained by secret inquiries that the bullion had been ordered, and that the owners of the *Lucca* had contracted, under a heavy bond, to deliver it at a certain date. The Lodges had, for a time at least, fused their differences. The engine of destruction was finished, together with a duplicate in case of accident. How extremely simple it looked! Nothing in the world but a strong deal box, apparently nailed together in the usual manner, about a yard square, or a little less. Just such a box as a seaman or passenger, if it chanced to lie about, would choose to sit down on and smoke a pipe. The rough deal planks of which it was made were not even planed smooth﻿—simply a strong packing-case. The conspirators congratulated themselves upon the approaching execution of their schemes, and the success which seemed certain to attend them.
+
+===Chinese===
+在美洲大陆，某一家族的同宗子嗣聚居在特定的一方水土并构成当地人口的主要族群，往往是司空见惯的常事。巴斯克特与西博尔德两大部族便正当其列。巴斯克特家族大多聚居在卡本（Caben）——那是费城（Philadelphia）以西的一处小小集镇；而西博尔德家族则多半定居在坦达纳普（Tandanap），紧邻密歇根湖（Lake Michigan）的浩瀚湖岸。当然，两大部族的许多族人亦散布在全国各地，但这两处无疑是各自最为盘根错节的根据地大本营。为了兼顾两造利益，亦为了抚平两派宿怨中那久燃不息的嫉恨与嫌隙，双方协商决议：在登船启锚前约一周左右，全体索赔人统统集结于伊莫拉（Imola）——此地恰好处于两方的折中地带，且距纽约仅有一百二十英里（120 英里）之遥。
+
+在伊莫拉（得名于欧洲大陆的一座历史古城），定居着恐怕算得上是巴斯克特与西博尔德两大宗族中身家最为显赫的一位巨擘，盖因他与两边皆沾亲带故——他主动向所有族人慷慨提供食宿款待；作为回报，众人一致推举这位雷金纳德·邦克·西博尔德·巴斯克特先生（Reginald Bunker Sibbold Baskette, Esq.）出任这支远征大队的首领兼会长。在伊莫拉完成全体人马的动员集结之后，这支大军定于12月2日（12 月 2 日）向纽约开拔进发，并于当晚全员登上海上巨轮“卢卡”号（*Lucca*）。
+
+整套毒谋至此已然严丝合缝、大功告成，其前景望去一片大好；万事皆在按部就班地平稳推进。马雷斯通过密查打探已然确信，那笔金银条块的货单已然敲定，而“卢卡”号的船东亦已立下重誓并签署了违约赔偿巨额抵押金，保证在特定日期前如约交割。两大分会至少在眼下已然冰释前嫌、消融了分歧。那具毁灭性机关亦已打造停当，甚至还特意备下了一具备份机件，以防偶发变故。整桩物什瞧上去是何等的朴素无华！这天下间绝无任何东西比它更像一只寻常普通、用铁钉钉合而成的坚固松木箱了，周身大约一码见方（约 1 码见方，不到 3 英尺见方）。但凡有水手或乘客瞧见它随手横在甲板一角，只当是一处可供落座歇息、抽上一斗烟草的木凳。拼合箱体的粗糙松木板甚至都不曾经过刨光打磨——纯然就是一只结结实实的货物包装箱。密谋者们为阴谋即将付诸实施而弹冠相庆，在他们眼中，胜利似乎已如探囊取物。
+
+===Original===
+But now Theodore discovered a serious oversight. Reading through Aurelian’s papers a second time, he came upon that passage which detailed all that could be learnt of the descendants of Arthur Sibbold. This Arthur, Aurelian wrote, or his descendants, was the most dangerous of all. He was the man who ought to have succeeded to the farm which James Sibbold took possession of. James, or James’s sons, had not the slightest right to dispose of the farm to Sternhold Baskette; they were selling what did not belong to them. Arthur was of course dead, but Arthur’s heirs still lived; and then followed the address and further particulars.
+
+These heirs were at present quiet; but if they discovered the register of Arthur’s marriage, Aurelian could not see what was to prevent them from putting in a claim far superior either to Marese’s or to that of any other person. Even if they could not get possession, the Courts would certainly order an immense sum to be paid to them, as compensation; and Aurelian thought himself that nothing in the world could prevent them taking the property which stood on the site of the farm, if not the Swamp. The property on the site of the farm, he thought, must go.
+
+“Now,” said Theodore, “what is the use of destroying the American claimants en masse if this even greater danger is to be allowed to remain close at home, within easy reach of the estate, ready at any moment to burst upon us and render nugatory all our risk and labour?”
+
+Marese was thunderstruck. For a time it seemed that their enemies were hydra-headed﻿—no sooner was one head cut off than three sprouted up in the place. But the man was not one to be daunted. This also must be done, he said. They had not much time now to lose. It was already the middle of September, and a fortnight must be reckoned for the passage of the yacht to New York. They spent anxious days and nights considering a variety of plans. There is not time to unravel the strange mazes of the mind and trace the genesis of the idea which at last suggested itself to Theodore. It was only one degree less ingenious, and if anything still more horrible, than the infernal machine of Marese.
+
+===Chinese===
+然而恰在此时，西奥多却骤然发现了一处极为致命的重大疏漏。当他把奥勒利安留下的秘密手卷卷宗重新通读第二遍（第 2 遍）时，赫然翻到了详细记载阿瑟·西博尔德（Arthur Sibbold）一脉子嗣详实底细的一段文字。奥勒利安在信中明文写道：这位阿瑟，或者说其嫡亲后嗣，乃是所有人当中最为凶险可怖的死敌。此人原本才是那座被詹姆斯·西博尔德（James Sibbold）非法强占的农场的正统继承人。詹姆斯或其子嗣根本没有丝毫半点合法权力将该农场私自转卖割让给斯特恩霍尔德·巴斯克特（Sternhold Baskette）；他们当年完全是在倒卖根本不属于自己的产业。阿瑟本人固然早已作古，但阿瑟的法定继承人却依然活在人世；紧随其后附有其确切居所地址与详尽细则。
+
+这帮继承人如今虽尚安分守己、未见声息；然而他们一旦查出阿瑟当年的结婚登记底册，奥勒利安实在想不出还有什么能阻拦他们提出一项在法理上远远压倒马雷斯乃至世上任何其他人的强力索赔诉求。即便他们最终未能争得土地的实际占有权，法庭也必将判决勒令赔付一笔巨额补偿金；奥勒利安私下里更是认定，倘若连凄凉泽地（the Swamp）都未必保得住，世上绝无任何力量能阻挠他们夺回那片坐落在昔日农场原址之上的繁华产业。在他看来，那座旧农场原址上的万千物业，注定要拱手让人。
+
+“如今瞧瞧吧，”西奥多沉声道，“倘若任由这个更为致命的巨大隐患近在眼皮底下安然潜伏，盘踞在那片触手可及的庄园地产之侧，时刻准备着破土杀出、将咱们冒着天大风险所付出的全副心血化作泡影，那咱们兴师动众把美洲那帮索赔人一网打尽（en masse）又有何意义？”
+
+马雷斯闻言如遭五雷轰顶。在一时间，他们的仇敌仿佛化作了九头蛇妖（hydra-headed）——刚刚斩去一颗头颅，原地竟又恶狠狠地窜出了三颗（3 个头颅）。然而此人向来不是轻易退缩之辈。他断然道，这一桩也必须一并办妥。眼下他们已无多余的光阴可供蹉跎。时令已然步入了九月中旬（9 月中旬），而游艇远航横渡至纽约还须预留出整整两周（14 天）的航程。他们通宵达旦、焦虑不安地权衡斟酌着形形色色的对策。此地已无暇去细细抽丝剥茧其幽暗复杂的脑回路，探寻西奥多最终灵光乍现的那道毒计究竟是如何萌生的。那一计谋比起马雷斯的地狱机器，其精巧机变不过稍逊半筹，若论阴森可怖与丧心病狂，则犹有过之。
+
+===Original===
+Theodore still continued the asylum at Stirmingham. It was an important source of income, in fact. In that asylum there were confined lunatics of all degrees of insanity, most of them having wealthy friends, and some the representatives of large properties. Among these was one more remarkable than the rest. He was the representative of a long line of lunatics, or semi-lunatics. Popular tradition accused a progenitor living two centuries before of a crime too dark to be mentioned, and believed that the lunacy of his descendants was a special punishment from heaven. This particular individual had seemed tolerably sane till he was permitted to marry﻿—a cruel thing. He then rapidly developed his inherited tendencies, living as a married man, left more free from restraint by friends and others.
+
+Though the owner of broad acres and lovely woodlands, he delighted in the society of tinkers, and was himself a clever hand at mending pots and kettles. He had such a fancy for tinkering that he actually promenaded the country for miles in company with gypsies, calling at the farmhouses﻿—on his own tenants﻿—asking for things to mend.
+
+He was also absurdly fond of dogs, and filled the house with them﻿—especially the large mastiff breed, of which he was particularly enraptured, till no one could approach it, and his poor wife was frightened out of her senses. Tinkering, fondling these dogs, and playing the tin whistle occupied his time. His money he scattered far and wide among the gypsies, pedlars, and tinkers, and gave enormous sums for the purebred mastiffs.
+
+The countenance of the man expressed the most intense melancholy﻿—that hopeless incurable vacancy of look which is seen on the features of some monkeys while in captivity. His face, and the shape of his head, in fact, much resembled a monkey’s; and the ears protruding from the side of the skull, very large and ill-formed, completed the resemblance. He had a favourite resort in one of the woods surrounding the family mansion. Through this wood there ran a stream, and a tree had fallen across it, making a natural bridge.
+
+===Chinese===
+西奥多在斯脱明翰（Stirmingham）的那所私人疯人院依然在照常营运。事实上，那本就是他一笔不可或缺的重要进项来源。在那所疯人院深处，幽禁着患有各等疯癫病症的狂人，他们大多出身豪门、有阔绰亲朋作保，其中几人甚至是巨额产业的合法继承代表人。而在这些病患当中，有一人尤为引人瞩目。他是某桩源远流长的疯人乃至半疯世家的正统子嗣。乡野民间传说纷纷指认，他那位生活在两个世纪之前（2 个世纪前，200 年前）的祖先曾犯下过一桩天理难容、隐晦得不可言说的滔天孽罪，世人因而坚信其后裔子孙所罹患的世代疯癫，实乃上苍降下的特异天谴。唯独眼前这位男子，在获准完婚娶妻之前，言行举止瞧上去尚算颇为清醒体面——然而允许他成家完婚，实是一桩残忍至极的造孽。婚后，由于亲友等人放松了对他的管束警戒，他那份隐伏于血脉之中的遗传宿疾便如脱缰野马般急剧爆发了。
+
+尽管坐拥万顷良田与如画山林，他却甘与补锅匠（tinkers）为伍，乐此不疲，自身更练就了一手修补锅碗壶盆的精湛手艺。他对这等补锅打铁的营生痴迷到了病态的地步，竟当真与成群的吉卜赛人（gypsies）结伴，在方圆数英里（数英里）的乡野间招摇过市，挨家挨户敲开沿途农舍的大门——登门造访他自己的佃户——四处讨要破旧器皿予以修补。
+
+他同样荒诞不经地痴迷于饲养犬类，整座大宅被他塞得狗影幢幢——尤其是那种体型庞硕的大獒（mastiff），更是令他神魂颠倒、如痴如醉；宅中猛犬凶悍到生人根本无法近前的地步，他那可怜的妻子整日被吓得魂不附体、神志恍惚。整日价修补破锅、抚弄犬群以及吹奏锡哨（tin whistle），成了他消磨全部岁月的营生。他将大把银钱漫天挥洒给吉卜赛人、游方货郎（pedlars）以及补锅匠，更是不惜斥出令人咋舌的万贯巨资抢购纯种良种大獒。
+
+此人的容貌神态流露出一股最为深沉彻骨的阴郁——那是唯有在某些被幽禁囚笼中的灵长类猿猴面孔上才能窥见的绝望、无救且空洞死寂的眼神。他的面容轮廓乃至整个头颅的骨相，实则与猴子别无二致；而从头颅两侧支棱突出的双耳硕大而畸形丑怪，更将这种动物般的酷肖勾勒到了极致。在家族宅第周遭的一片林苑深处，有一处他最为流连忘返的幽僻之所。穿过那片林莽奔流着一条小溪，一株古木横卧倾倒在水面之上，天然架成了一座独木桥梁。
+
+===Original===
+On this tree, over the stream, he would perch himself astride, his feet nearly in the water, and play for hours upon the tin whistle, while his troop of dogs disported in the woods around. He had a wonderful instinct of music, and really played in a marvellous manner upon this simple instrument, exhibiting skill even in the choice of the whistle﻿—for it is difficult to find one that has a mellow tone.
+
+The spectacle of this being, sitting on the tree trunk in the gloom of the woods, his long legs dangling down to the water, with his melancholy baboon face, performing extraordinary fantasias upon a tin whistle, could hardly be matched.
+
+But he was as cunning as he was mad. Probably from his companions, the gypsies, he had learnt that his ancestors had all been confined in the madhouse. He had sufficient sense to foresee that the moment a son was born to his wife he would himself be confined. But, with the inherent insanity of his nature, he thought that by killing the wife or the son he should escape this danger.
+
+So soon as ever the wretched wife’s confinement approached he slew her﻿—and slew her in true fantastic fashion. With his tinker’s hammer he drove a nail into her head as she slept. He fled from the place, but was captured; and that was the last time Odo Lechester used his tinker’s hammer for some time to come. The dreadful deed, the sight of blood, had developed in him the homicidal tendency﻿—he tried hard to stab his captors. In Aurelian’s asylum at Stirmingham he desperately wounded a warder.
+
+===Chinese===
+在这株横跨溪流的倒木之上，他往往一连数个小时（数小时）跨坐其间，双脚悬垂几乎浸入溪流之中，怡然自得地吹奏着那柄铁皮锡哨（tin whistle）；与此同时，他豢养的一大群恶犬则在周遭林间嬉戏撒欢。他在音律上拥有一种惊人的天赋本能，操弄这件简陋至极的乐器竟能吹奏出令人叹为观止的神妙曲调，甚至在挑选锡哨的眼力上亦彰显出精深造诣——盖因若想觅得一柄音色醇厚圆润的锡哨，向来是难乎其难的事。
+
+试想这等异人，孤身蜷坐于密林深处幽暗的倒木树干之上，一双长腿在水面上晃悠悬荡，顶着那张酷似狒狒的阴郁面孔，用一柄廉价锡哨吹奏出光怪陆离的绝妙狂想曲（fantasias）——世间怕是再难寻出第二幅（第 2 幅）能与之比肩的奇诡画卷了。
+
+然而，此人的奸狡诡谲与他的疯癫暴虐完全不相上下。多半是从他的吉卜赛同伙口中，他得知了自己的列祖列宗无一例外最终全被关进了疯人院。他那残存的理智足以预见到：一旦妻子替他诞下麟儿，他自己便会大难临头、立时被锁拿幽禁。然而，出于骨子里不可救药的疯狂秉性，他却荒唐地断定：只要提前斩草除根诛杀妻子或腹中骨肉，自己便能彻底消弭这场灭顶之灾。
+
+因此，就在他那可怜凄惨的妻子临盆分娩的产期悄然逼近之际，他痛下杀手弑灭了发妻——而且是以一种真正匪夷所思的怪诞伎俩下的毒手。趁妻子沉睡之际，他抡起那把补锅锤，硬生生将一枚铁钉楔入了她的头颅。他随即潜逃亡命，却最终落网成擒；那也是奥多·莱切斯特（Odo Lechester）在此后相当长一段时日里最后一次抡起他的补锅匠铁锤。这桩惨绝人寰的凶案与刺目的殷红鲜血，彻底诱发了他体内残忍嗜杀的疯狂倾向——在被缉拿捕获时，他曾发狂似地企图用利刃刺杀抓捕他的捕快看守。而在斯脱明翰那所奥勒利安掌管的疯人院里，他更是曾拼死将一名护工看守刺成重伤。
+
+===Original===
+This was the being Theodore selected for his purpose. The man had made many violent attempts to escape﻿—he was like a wild beast in a cage, pacing to and fro.
+
+Theodore went down to Stirmingham to his private residence, which adjoined the asylum, to prepare his tool for the deed. It was easy for him, as a physician and the owner of the establishment, to have full and private access to Odo Lechester. He had a fortnight for his task. In that time he succeeded in impressing upon Odo’s mind that the persons whose name and address he gave him were those who were responsible for his confinement.
+
+It was not his (Theodore’s) fault that he was confined﻿—it was the fault of these persons, and upon them the punishment should fall. The man imbibed the idea thoroughly: he brooded over revenge if ever he should get free. His one-sided mind became absorbed in two great overmastering passions﻿—to revenge his captivity, and to recover his favourite dogs.
+
+Theodore assured him that if ever these persons were out of the way he would be at once reinstalled in his position, and might wander at his sweet will, tinkering and playing his whistle.
+
+Theodore’s plan was to let this irresponsible murderer out at large upon the world. The obnoxious persons would be removed, and no one could be punished. He arranged for the escape of Odo Lechester at about the date he and Marese would start for New York.
+
+Their plans were now complete. Theodore, in order to obtain the lunatic’s goodwill, had restored to him his whistle; and he roamed to and fro in the court of the asylum, examining the high walls, stone by stone, for a crevice of escape, while his rapid fingers manipulated interminable airs of the merriest kind.
+
+===Chinese===
+这便正正是西奥多精挑细选出来充当凶器的人选。此人曾屡屡发起暴烈的越狱逃遁企图——他宛如一头被囚禁在铁笼中的凶猛困兽，整日价焦躁地来回踱步。
+
+西奥多亲赴斯脱明翰，进驻紧邻疯人院的那座私人宅邸，着手调教驯化他这一行凶工具。身为堂堂医者兼该机构的大东家，他得以名正言顺、随心所欲地私下单独提审接见奥多·莱切斯特。他拥有整整两周（14 天）的宽裕时限来操办此事。在此期间，他成功地将一套歪理强行灌输进了奥多的脑海：声称自己向其出示的姓名与地址上的那帮人，正正是导致他惨遭幽禁深牢的罪魁祸首。
+
+他被幽禁于此全然不是他西奥多的过错——纯粹是那帮恶徒一手造成的罪孽，而天谴惩罚自当全数倾泻在那帮人头上。这个疯汉对这番蛊惑深信不疑、全盘照收：他时刻苦思冥想，一旦脱困生天，定要向仇人施以血腥报复。他那偏执狭隘的心智彻底被两大压倒一切的狂烈欲念（2 大执念）所牢牢占据——其一为报囚禁之仇，其二为夺回他挚爱的大群猛犬。
+
+西奥多向他信誓旦旦地担保，只要那帮仇人被彻底除掉，他立时便能官复原职、重归昔日崇高显赫的家主之位，到那时他大可随心所欲、自由自在地游历四海，尽情去补锅打铁、吹奏他的锡哨。
+
+西奥多的毒计，便是要将这个毋须承担法律刑责的嗜血凶徒纵虎归山、放归人间。如此一来，眼中钉肉中刺的眼中恶敌自会被剪除消灭，而法律却根本无法惩处定罪任何人。他精心安排好了奥多·莱切斯特越狱潜逃的时机——恰恰就定在他与马雷斯启锚远赴纽约的那一天前后。
+
+他们的全套阴谋至此全盘周全停当。西奥多为了笼络讨好这个疯汉的欢心，已然将那柄铁皮锡哨奉还交到了他的手上；只见他在疯人院的天井庭院里来回乱转游荡，一块石头挨着一块石头地仔仔细细摩挲审视着高耸的院墙，苦苦搜寻着可供遁逃的裂隙，而他那一双翻飞的快手，却在哨孔上指法翻飞，不知疲倦地吹奏出一支又一支欢快至极的无休止曲调。
+
+===Original===
+When the engineer approached the ancient Swamp with his level and theodolite, and was followed by an army of workmen in short corduroys and slops, who cleared away the rushes and bull-polls, swept off the willow-beds and watercress, drove the waterfowl away and plucked up the reeds and sedges, then the water-rat knew that his time was come. The teeth that had nibbled away at the willow-tree root till it fell and blocked up the stream, would nibble no more. The nimble feet and black eyes would be seen no more biding among the flags, or plunging out of sight into the water as a footstep was heard.
+
+The lake which the water-rat had made, with its islands and its cotters, was in its way useful, and not altogether despicable. The poor basket-makers, humble as they were, made good and useful baskets, mended pots and pans, split good clothes-pegs, and injured no man till Sibbold fired that fatal shot.
+
+From that hour a curse seemed to hang over the place. A vast city, full of seething human life, had taken the place of the swamp and the bullrushes; the hearths of the poor cotters were gone, and huge hotels, clubhouses, theatres, were there instead. Progress and development﻿—yes; but with development came crime.
+
+===Chinese===
+遥想当年，当土木工程师手持水准仪与经纬仪踏入这片古老的泽地（the ancient Swamp），身后尾随着成群结队身着灯芯绒短裤与粗布工装的劳工大军，他们大肆铲除灯心草与粗粝坚韧的牛头草（bull-polls），荡平了依依丛生的柳林与豆瓣菜丛，驱散了野鸭水禽，拔光了漫滩的芦苇与苔草，就在那一刻，栖居此地的水鼠（water-rat）便已然明白，自己的末日已然降临。那曾日复一日啃啮老柳树根、直至巨木倾倒截断溪流的利齿，再也无处啃咬了。那曾经穿梭敏捷的小巧足爪与乌黑圆溜的眸子，再也不会潜伏守候在水菖蒲草丛（flags）之中，亦再不会在闻听人类脚步声的刹那如潜水般倏忽隐没入清波深处。
+
+当年由那只水鼠截流所蓄积而成的湖泊沼泽，连同其间星罗棋布的绿洲沙洲与贫苦茅舍佃农（cotters），自有其独特的造化之功，绝非全然一无是处、卑贱可鄙。那些一贫如洗的编筐匠人（basket-makers），身份纵然卑微低下，却能编织出结实耐用的柳条筐篮，能补锅修盆，能削制出精良称手的晾衣竹夹（clothes-pegs）；在西博尔德扣动扳机射出那记致命绝杀的枪声之前，他们从未伤及过天下任何一人。
+
+自那一刻起，一记恶毒的诅咒便如阴魂不散般死死笼罩在这片土地上空。一座翻滚蒸腾着无数红尘俗世生灵的庞大巨城，取代了昔日的泥淖沼泽与水草芦花；贫苦茅舍佃农那微温的柴扉灶膛荡然无存，取而代之的是拔地而起的摩天旅舍、巨型会所与奢华剧院。这固然是社会的进步与文明的发展——然而随这番繁华演进一同滋生的，却是滔天的罪恶。
+
+===Original===
+Under that overgrown city there extended a system of tunnels, sewers﻿—some large enough to drive a horse and cart down them, others hardly large enough to admit the band. But they extended everywhere. Under the busy street, under the quiet office where the only sound was the scratching of the pen, or the buzz of a fly “in th’ pane;” under the gay theatre and the gossiping clubhouse there was not a spot that was not undermined.
+
+And in these subterranean catacombs there dwelt a race nearly as numerous as the human hive above, who worked and gnawed in the dark; they were the domains of the successors of the little furred creatures which nibbled down the ancient willow tree. The grey sewer-rat worked and multiplied exceedingly beneath this mighty city. The grey rat was worse than the water-rat.
+
+He had his human prototypes. What were Marese and Theodore but sewer-rats working in secret, in the dark underground, out of sight, whose presence could hardly be detected by a faint occasional scratching or rustle?
+
+Beside these there were a numerous company of lesser men and masculine brutes, and female fiends, burrowing, fighting in the dark places of this mighty city, whose presence was made known at times by faint sounds of shrieking or devilish glee which rose up, as it were, from the bowels of the earth. The reign of the harmless water-rat was over. The rule of the sewer-rat was now in full force.
+
+End of Volume One.
+
+===Chinese===
+在这座畸形疯长的庞大巨城地表之下，盘根错节地延伸着一套暗无天日的隧道与地下排污涵渠系统——其中某些宽阔得足以容纳一辆四轮马车并在其中驱驰，另一些则逼仄得仅堪容纳修渠工人的手腕管道。然而它们却无孔不入、四通八达。在车水马龙的繁华街市之下，在唯有鹅毛笔划过纸张的沙沙声或苍蝇撞击“窗玻璃”的嗡鸣声依稀可闻的幽静写字楼之下，在夜夜笙歌的欢畅剧院与高谈阔论的绅士俱乐部之下，整座城市几乎没有任何一寸立足之地未曾被深掘掏空、千疮百孔。
+
+而在这些阴森的地底墓穴般的迷宫涵洞之中，繁衍生息着一个数量几乎与地表上方熙熙攘攘的人类蜂巢不相上下的庞大族群；它们在不见天日的幽暗中疯狂劳作、四处啃噬；这里已然沦为了当年啃倒古老柳树的那批毛茸茸生灵之后裔的新王国。这种灰色的下水道沟鼠（sewer-rat）在这座巍峨巨城的深渊地底日夜打洞繁衍，数量繁盛暴增到了极点。这种灰色的恶鼠比起昔日的水鼠，不知凶残恶毒了多少倍。
+
+而这种暗渠沟鼠，在人类世界中正有着其惟妙惟肖的现世化身。马雷斯与西奥多这等恶棍，若不是那在幽暗不见天日的地底深处暗中穿凿运作、隐于世人视线之外，其行踪唯有偶尔发出的微弱抓挠或悉索骚动才略露端倪的阴沟恶鼠，又能是什么呢？
+
+除却他们两人之外，在这座巍峨巨城的幽暗深处，还潜伏盘踞着一大群道行稍逊的小人恶徒、粗野残暴的禽兽恶棍以及心如蛇蝎的毒妇魔女，他们在黑暗中相互撕咬倾轧、穿凿营私；他们的存在，唯有时不时仿佛从地心深渊直窜而上的凄厉哀嚎或魔鬼般的狰狞欢呼，才偶向人世泄露出一星半点。那无害本分的水鼠所统治的纯真纪元已然彻底寿终正寝。如今在这片大地上君临天下的，已是下水道恶鼠那全盛暴虐的黑暗统治。
+
+第一卷完（全书第一卷终）。
+
+## Book II Persons / 第二卷：人物
+
 ## I / 第一章
 
 ===Original===
@@ -853,156 +3361,6 @@ Bang! clang! shout, and hurrah! The band from Barnham struck up. “See the Conq
 砰！锵！呐喊，欢呼！巴纳姆（Barnham）雇来的管乐队轰然奏响了《看，得胜的英雄归来！》（“See the Conquering Hero comes!”）。无论此前还是此后，“世界尽头”都再未有过如此风光荣耀的良辰吉日。
 
 “外甥，”老马丁身上已微微泛起酒意，一巴掌拍在埃默背上，“外甥，我的好小子！你算是全英格兰（Inglandt）最走运的家伙啦——香槟配珍珠（purls）——哈！哈！哈！”
-
-## IX / 第九章
-
-===Original===
-I own to one firm faith in this day of scepticism and cynicism. It may be a despicable weakness﻿—that cannot be helped﻿—but nothing will ever overthrow it. My faith is firm in the good which is possible in woman.
-
-There is much vice, much evil, much folly; but, after all, these faults are chiefly caused by weakness, therefore they are more or less excusable. It is difficult for women to do good﻿—so many and so complex are the restraints which surround them as in a net﻿—yet they do it. Were I in sorrow, in trouble, or in fear, to them I should go, as hundreds﻿—ay, countless numbers﻿—have previously gone, certain of assistance if assistance were possible, and of compassion and sympathy, even if my crimes were too evil to speak of.
-
-There was heard one afternoon at The Place the roll of carriage-wheels﻿—a sound that had not been heard since the fatal bridal day. It was a damp, cold day, and Violet had been unable to go out. A fog hung over the fields, creeping slowly along the fallows, clinging in shapeless clouds upon the hill tops. There was no rain, but the bare hedges were dripping large drops of water condensed from the mist, and the dead leaves upon the ground were soddened with damp. On such days as these, when she could not walk out and dispel her gloom by exercise, Violet naturally felt the loss of poor Jason the more.
-
-Aymer could not be always with her. Although their intercourse was little, if at all, fettered by the etiquette which would have barred it in more civilised neighbourhoods, yet he could not be always at The Place, and of late he had been working hard at sketches and literary matters, which occupied time and kept him from her side.
-
-She was very lonely, longing for the evening, when he would be certain to come. The roll of these carriage-wheels was therefore an event. Looking from the window upstairs﻿—that very window whence, in all the splendour of her beauty and her wedding-dress, she had timidly glanced forth to watch the approach of the greys﻿—she saw a stylish brougham rapidly nearing the house, and as it came nearer recognised the horses, and knew it was Lady Lechester’s.
-
-===Chinese===
-在这怀疑与冷嘲盛行的时代，我仍恪守着一份坚定不移的信念。这或许是一种受人鄙薄的软弱——但这无可奈何——却决没有任何力量能将其动摇。我深信，在女性的灵魂深处，蕴藏着无限可能绽放的至善。
-
-世间固然充斥着诸多恶习、诸多罪愆与诸多愚行；但归根结底，这些过失泰半源自脆弱，因而多少情有可原。对女性而言，行善绝非易事——束缚她们的条条框框繁复重重，直如蛛网般将她们紧紧罗织——然而她们依然在行善。倘若我深陷悲苦、困厄或惊惧之中，我定会投奔她们而去，正如以往成百上千——不，数不胜数的人们所做的那样；只要尚有一丝施援的可能，便笃定能得到援手，哪怕我犯下的罪愆深重得难以启齿，也定能获得怜悯与同情。
-
-一个午后，普莱斯庄园（The Place）传来了辘辘的车轮声——自那场灾难性的婚礼之日起，这里便再未听闻过这等声响。那是个阴冷潮湿的日子，维奥莱特（Violet）一直未能踏出户外。浓雾笼罩着田野，沿着休耕地缓缓蔓延，化作不成形状的团团云雾依附在山头。天上虽未下雨，但光秃秃的树篱上凝结着大滴大滴的雾水，不住往下滴落，地上的枯叶也被湿气彻底浸透。在这样的日子里，既无法步出户外借散步驱散心头的阴郁，维奥莱特心中自然更平添了几分痛失可怜杰森（Jason）的哀戚。
-
-埃默（Aymer）无法时时刻刻陪伴在她身边。尽管在更文明教化的地界本会将男女往来严加阻隔的繁文缛节，对他们二人的接触几乎全无羁绊，但他终究不能终日盘桓在普莱斯庄园；加之近来他正埋头苦干于画稿与写作，耗费了大量时光，也使他无法长伴她左右。
-
-她形单影只，苦苦盼望着黄昏的降临，因为那时埃默必定会来。因此，这阵辘辘的车轮声委实是一桩大事。她从楼上的窗前向外望去——正是那扇窗户，昔日她身披华美嫁衣、容光焕发之时，曾带着几分羞怯倚窗探望那对灰斑骏马徐徐行近——此刻只见一辆雅致气派的布鲁厄姆轻便马车（brougham）正疾速驶向宅邸，随着马车渐近，她认出了拉车的骏马，知道那是莱切斯特夫人（Lady Lechester）的座驾。
-
-===Original===
-Agnes, not waiting for the footman to announce her visit, sprang out, and walked at once to the front door. Once more there came a tapping at that dread portal.
-
-Conquering her fluttering heart, Violet, in a maze of bewilderment, opened it herself. Agnes held out her hand, and kissed her twice upon the cheek and forehead.
-
-“Forgive me!” she said. “Forgive me for coming so soon after﻿—. But I wanted to see you; I had much to say to you.”
-
-Violet began to thank her in a confused way for the pearl necklace. Agnes stopped her; it was not that﻿—it was about Violet herself that she had come to talk. Even in her surprise and confusion, Violet could not help thinking that Agnes was very beautiful. It was a species of beauty that was precisely the opposite of Violet’s. Both gained by the contrast of the other’s style.
-
-Agnes Lechester was at least thirty﻿—she might have been a year or two older﻿—and there hovered over her countenance an indefinable air of melancholy, as if the memory of a past sorrow was forever before her mind. There was not a wrinkle, not a groove upon her pale brow, but the impress of pain was none the less unmistakable upon her features. Her hair was very dark, as near as possible to the raven’s hue, so often spoken of, so rarely seen. Her eyes were large and grey, deep-set under delicate eyebrows, well-marked, and slightly arching. Her forehead high and intellectual. The features, the nose and mouth, were small and well-made, the ears especially delicate. High blood and long descent spoke out clearly in her every aspect, down even to the quiet subdued manner﻿—the exquisite tact, and consideration for others, which distinguished her in conversation and in daily life.
-
-She was about the same height as Violet, but appeared taller, being more slightly made. She wore a simple black-silk, extremely plain, and one mourning-ring﻿—no other jewellery.
-
-===Chinese===
-艾格尼丝（Agnes）不等侍从通报拜访，便轻盈跃下马车，径直朝着正门走去。那扇令人心悸生畏的大门上，再次响起了叩门声。
-
-维奥莱特强按捺住狂跳的心，在满心惶惑困顿中亲自拉开了门。艾格尼丝伸出手来，在她的脸颊与额头上各吻了一下。
-
-“请原谅我！”她说道，“原谅我在发生那事之后这么快就贸然登门……但我很想见见你；我有一肚子话想同你说。”
-
-维奥莱特神色慌乱地向她致谢，提起那条珍珠项链的事。艾格尼丝打断了她；并非为了那桩事——她此番前来，谈的是维奥莱特自己。即便在惊讶与无措之中，维奥莱特仍由衷觉得艾格尼丝美艳不可方物。那是一种与维奥莱特截然相反的美丽。在彼此风格的反衬之下，两人的丽色皆愈显夺目。
-
-艾格尼丝·莱切斯特（Agnes Lechester）至少有三十岁（30 岁）上下——或许还长个一两岁——她的容颜间萦绕着一股难以言喻的忧郁神采，宛如一段往昔的哀伤常驻心头、挥之不去。她那苍白的额际虽无一丝皱纹、毫无半点沟壑，但痛楚的印记在她眉目间依然清晰可辨。她的秀发乌黑浓密，极近人们常挂在嘴边却罕得一见的乌鸦羽翼般的纯黑。她生着一双灰色的大眼睛，深陷于精致秀丽、轮廓分明而微微挑起的眉毛之下。额头高阔而透着睿智。面庞的五官，鼻梁与唇线小巧秀气，双耳尤为娇巧精致。高贵的血统与源远流长的家世在她的一举一动中昭然若揭，直至那静穆谦和的仪态——乃至在谈吐与日常交往中处处流露出的敏锐得体与体贴入微，皆令她超逸绝伦。
-
-她的个头与维奥莱特不相上下，但因身段更为纤细苗条，瞧上去反倒显得高挑些。她身上穿着一袭简朴至极的黑绸长裙，只戴着一枚悼念指环——别无其余首饰珠宝。
-
-===Original===
-Violet, whose position was not a little embarrassing, found herself in a few moments entirely at her ease, and conversing as with an old friend. Agnes did not in a direct manner recall the terrible past, but she had a way of asking what may be called sympathising questions, which quickly drew forth Violet’s confidence.
-
-For the first time she found a sister to whom she could express her feelings unrestrainedly; and even that brief hour of companionship did her much good. Not till all trace of distant formality had been removed, not till there had been a certain degree of familiarity established between them, did Agnes allude to the real object of her visit. She had come to ask Violet as a favour﻿—so she put it﻿—to spend a little time with her. The Towers were so very, very lonely﻿—she said this in a tone that was evidently sincere﻿—she had so few visitors, practically none, and she should be so glad if Violet would come. Violet saw in an instant that it was really out of kindness to her that the invitation was given; she wished to accept it, and yet hesitated. Agnes pressed her. Then she remembered Aymer﻿—what would he say? If she went, he would be alone﻿—he would not see her, and she would not see him. Thinking of him, a slight blush rose to her cheek. Perhaps Agnes guessed what was passing in her mind, for she said﻿—
-
-“Mr. Malet will, of course, come and see us﻿—often. You must ask his permission, you know. I will come again tomorrow and fetch you in the brougham.”
-
-So it was practically settled, and Agnes, after a warm farewell, departed. Violet waited for Aymer, almost fearing he would upbraid her; but then the separation would only be for a little time. A little time!
-
-When Agnes Lechester came to ask her to The Towers, she came with a full knowledge of Violet’s position﻿—of her monetary loss, and of the noble self-sacrifice she had made.
-
-===Chinese===
-维奥莱特起初的处境颇有些局促尴尬，不过片刻工夫，她便感到释然自在，宛如正同昔日旧友促膝长谈一般。艾格尼丝并未径直提及那场可怕的往事，但她自有问话的法子，言辞间满含悲悯体恤，教维奥莱特很快便卸下心防，吐露心声。
-
-她有生以来头一次觅得一位能让自己毫无保留倾吐心曲的姐妹；哪怕仅仅一个时辰的短暂相伴，也令她大获抚慰。直到两人之间所有疏离的客套皆消弭殆尽、彼此建立起某种亲近的默契之后，艾格尼丝方才道出此番造访的真正意图。她此来是恳请维奥莱特帮个忙——她是这么说的——来陪她小住一段时日。塔楼庄园（The Towers）实在太过凄清冷落了——她说这话时的语气显然发自肺腑——她那里极少有宾客登门，几乎可以说是门可罗雀，若维奥莱特肯赏光前去，她将不胜欣喜。维奥莱特刹那间便心领神会，这份邀请全然是出于对自己的体恤与善意；她本想应承下来，心中却又踌躇不决。艾格尼丝再三劝请。这时她想起了埃默——他会怎么说呢？如果自己去了，他便要形单影只了——他见不着她，她也见不着他。一念及他，一抹淡淡的红晕飞上了她的双颊。艾格尼丝或许猜透了她心底的念头，便说道——
-
-“马利特先生（Mr. Malet）自然可以来看我们——常来便是。你得去征求他的许可，你知道的。我明天会再来，坐轻便马车来接你。”
-
-事情就这么大抵敲定了，艾格尼丝殷切道别后便离去了。维奥莱特等待着埃默，心里几乎有些害怕他会责怪自己；但转念一想，分离不过是短短的一段时日罢了。短短的一段时日！
-
-艾格尼丝·莱切斯特前来邀请她前往塔楼庄园时，对维奥莱特的处境早已了如指掌——深知她在钱财上的惨重折损，以及她所做出的那份崇高自我牺牲。
-
-===Original===
-It chanced﻿—“circumstances over which we have no control” again﻿—that Mr. Broughton, to whom Violet had transferred her affairs, had succeeded to the business of an uncle, an elder Mr. Broughton, who was almost the hereditary solicitor of the Lechester family. The position was one of great emolument, and gave some social precedence; hence, perhaps, part of the jealousy exhibited towards him by Mr. Merton﻿—an older man, and not so fortunate. From him Agnes learnt the whole of the details. The frightful catastrophe﻿—the mystery of the murder of poor Waldron﻿—had greatly impressed her, and the sad circumstances of the interrupted bridal trebled the interest she had taken in Violet and Aymer. She had instructed Broughton to inform her of everything, and especially of how matters stood with Violet now her father was no more. As he had now the charge of Violet’s affairs, it was easy for him to do this; and being a comparatively young man, and with a heart not yet quite dead to feeling, he was himself much interested in the woman who could so willingly give up the last fragment of her fortune.
-
-Agnes Lechester was deeply impressed by Violet’s generosity and abrogation of self﻿—she felt the warmest sympathy and desire to assist her﻿—she really was anxious to make her acquaintance, and the result was her visit to The Place. Ostensibly the invitation was for a little time only; but Agnes knew that the house, which alone was left to Violet, could not support her, and intended to prolong the invitation indefinitely. She really was lonely, and really did look forward to a companion in whom she could trust.
-
-Aymer was overjoyed when he heard what had happened, and insisted upon Violet accepting the invitation. Violet’s isolation, and the daily increasing awkwardness of her position, troubled him greatly. He knew not what to do for her. Here was a resource﻿—a haven of safety for a while at least. Never mind about himself﻿—doubtless he could see her sometimes; so long as she was safe and comfortable he should be happy, much happier even than in their present unrestricted intercourse﻿—though this was said with a sigh.
-
-He lingered long with her that evening, longer than he had ever done before; it was the last, perhaps, they should ever spend together in that house, which was still very dear to them, notwithstanding the tragedy it had witnessed. The time came at last when they must separate. It was the saddest walk that night that he had ever had across the Downs. They were enveloped in a thick mist﻿—only instinct and long use kept him in the path﻿—an impenetrable gloom hung over him. Even the fir trees were silent; there was no breeze to stir them, to produce that low sighing sound that seems to mean so much to those who will pause and listen.
-
-===Chinese===
-说来也巧——又是那“非人力所能掌控的造化境遇”——维奥莱特将事务托付予的布劳顿先生（Mr. Broughton），恰好继承了一位叔父的事业；那位老布劳顿先生几乎可算是莱切斯特家族的世袭代理律师。这个职位酬金极为丰厚，且享有相当的社会体面；这也正是年纪较长、运数稍逊的默顿先生（Mr. Merton）对他心怀妒恨的部分根由。艾格尼丝正是从他口中获悉了全盘原委。那场骇人听闻的灾祸——可怜的沃尔德隆（Waldron）惨遭杀害的悬案——曾令她大为震动，而婚礼猝然中断的凄惨境遇，更令她对维奥莱特与埃默的关切平添了三倍。她曾叮嘱布劳顿随时向她通报一切事态，尤其是如今父亲亡故之后维奥莱特的境况。既然布劳顿如今全权接手了维奥莱特的产业事务，打探并回禀此事自然易如反掌；而他年纪尚轻，一颗心尚未对世态人情彻底麻木冷酷，对于这位竟甘愿舍弃最后分文家财的女子，他自己亦怀着由衷的钦佩与关切。
-
-艾格尼丝·莱切斯特被维奥莱特的慷慨与克己牺牲深深打动——她满怀最诚挚的悲悯，迫切渴望伸出援手——她是真心渴盼结识维奥莱特，其结果便是亲临普莱斯庄园造访。表面上，这番邀请不过是小住些许时日；但艾格尼丝心知，仅留给维奥莱特的这栋孤宅根本无法供养她的生计，因而暗自打算将这番留宿无限期延宕下去。她是真的形单影只，也真的切盼能有一位值得推心置腹的伴侣。
-
-埃默听闻事情的来龙去脉后喜出望外，坚决主张维奥莱特接受这份邀请。维奥莱特的孤立无援，以及她日渐尴尬窘迫的处境，曾令他忧心如焚。他不知该如何为她排忧解难。如今总算有了一条出路——至少是一处暂时的避风港湾。顾不得他自己了——想必他时常还能见上她一面；只要她平安顺遂、起居舒适，他便心满意足了，甚至远比他们眼下这般无拘无束的幽会要快慰得多——尽管说出这话时，他禁不住轻叹了一声。
-
-那一晚，他长久地流连在她身边，比以往任何时候都要缠绵长久；这或许是他们在这栋老宅里共度的最后一个夜晚了；尽管这里曾见证过惨烈的惨剧，但对他们而言依然无比珍贵。分别的时刻终究还是到来了。那一夜横穿唐斯丘陵（Downs）的归途，是他有生以来走得最凄楚的一程。山峦笼罩在浓重的雾霭之中——全凭本能与长年的熟稔，他才勉强辨认出小径——难以驱散的阴郁沉沉压在他心头。连冷杉树都陷入了死寂；没有一丝微风拂动树梢，发出那在驻足倾听者耳中意味深长的低低叹息。
-
-===Original===
-The morrow was brighter; there was a little sunshine, clouded and feeble, but still there was a little. It would be difficult to explain the process by which it came about. There are means of communication between persons without direct words. Thus it happened that almost by a species of volition, Agnes Lechester, Violet, and Aymer, before the hour to depart arrived, walked slowly and mournfully to the old, old church, across the meadows by the well-worn path, which the morning’s frost had left hard and dry. Since that terrible day Violet had never been﻿—she could not. But now, somehow, with this newly-found companion, strengthened by two loving hearts, one on either side, it seemed to her as if a holy peace might perhaps descend upon her if she could visit her father’s tomb.
-
-With her face hidden by a thick veil, the tears standing in her eyes, the poor girl walked between them. Few words passed﻿—silence was more natural and fitting than speech. They met two or three persons, all of whom knew Violet and Aymer; but these paid the homage to sorrow which the rudest tender, and went by silently, raising their hats. No one interrupted them; no one stared with vulgar curiosity. These three were alone﻿—alone with the memory of the dead. And strangely enough, all three were orphans. It was Agnes Lechester who reminded them of that fact as they stood before the tomb; it was, she said in a low voice, another bond of union between them.
-
-The inscription had not yet been put up; the slab was plain. Their visit was very short; it was more than Violet could bear. The tomb was just without the church. Agnes motioned to Aymer to leave them; he walked away a few paces. Together the two women entered the church; they were alone in the sacred edifice. With slow steps poor Violet, leaning on Agnes’s arm and sobbing bitterly, walked up that very aisle, over that very figure of the ancient knight in brass, past the antique font﻿—the very aisle where she had gone in all her wedding splendour amid the admiration of the gathered crowd. And now she came again﻿—came with a stranger﻿—in silence and sorrow, to kneel on the steps that led up to the chancel to pray as best her throbbing heart would permit. Was that prayer more for the living, or the dead?
-
-Violet had been reared a Protestant in the Articles of the Church of England, yet I question whether in that supreme moment her soul was not fuller of prayer for him who had gone before, than for herself and those who still lingered on earth. Those among us who can remember bitter hours of agony, say truly for whom have *they* prayed? Let us not penetrate further into the sanctuary of sorrow.
-
-===Chinese===
-翌日的天色略显明朗；透出了一缕阳光，虽有云遮雾绕、微弱无力，但终究是有了一点光亮。很难说清这一切是如何促成的。人与人之间自有无声的心领神会。就这样，仿佛全凭着某种共同的意愿，在启程的时辰到来之前，艾格尼丝·莱切斯特、维奥莱特与埃默缓步踏上那条被踩得平整的小径，穿过草甸，步履沉重地向那座古老古老的教堂走去；清晨的霜冻已使泥径变得坚硬干燥。自那可怕的一天起，维奥莱特便再也未曾涉足此处——她无法面对。但如今，不知怎地，有了这位新结识的挚友相伴，左右两旁皆有一颗关切的心为她撑持鼓劲，她仿佛觉得，倘若自己能去拜祭父亲的坟茔，或许会有一份神圣的宁谧降临心头。
-
-可怜的姑娘面遮厚厚的黑纱，眼中蓄满泪水，行在他们二人之间。彼此言语寥寥——此时此刻，沉默比言语更为自然得体。他们迎面撞见了三两路人，这些人都认得维奥莱特与埃默；但即便最粗鲁之徒亦知向悲痛致哀，他们默默脱帽致意，擦肩而过。无人上前打扰；无人以鄙俗的好奇目光窥视。这三人孑然独行——独自与对亡者的追思相伴。而奇特的是，他们三人皆是孤儿。正是艾格尼丝·莱切斯特在他们肃立墓前时提起了这一点；她低声说道，这是维系在他们之间的又一重羁绊。
-
-墓碑上的铭文尚未镌刻；石板一片素白。他们的凭吊十分短暂；此情此景已超出维奥莱特的承受之限。墓穴就在教堂门外。艾格尼丝示意埃默退避片刻；他便走开数步。两位女士一同走进了教堂；整座神圣的殿堂里唯余她们二人。可怜的维奥莱特倚靠着艾格尼丝的手臂，痛哭失声，步履蹒跚地踱上那同一条走道，踏过地砖上那位古老骑士的青铜雕像，经过那口古旧的洗礼盆——正是这条走道，昔日她曾在聚集的人群赞叹仰慕之中，身披华美嫁衣走过。如今她故地重游——却伴着一位萍水相逢的知己——在死寂与悲戚中，跪倒在通往圣坛（chancel）的台阶前，在狂跳悸动的心绪中竭力祈祷。那祈祷究竟更多是为生者，还是为亡魂？
-
-维奥莱特自幼依照《英国国教会三十九条信纲》（Articles of the Church of England）受教，被培养为一名新教徒（Protestant），然而我却怀疑，在那极致悲恸的一瞬，她的灵魂中为那位先逝之人所做的祈祷，是否远胜于为她自己和仍留驻人世的生者所作的祈求。我们当中凡是经历过锥心刺骨苦难时刻的人，且扪心自问，他们当年究竟是为谁祈祷？且让我们莫要再擅自探入这悲痛的圣所深处吧。
-
-===Original===
-The carriage rolled away, and Aymer was alone. He watched it go down into the valley out of sight. He turned and ascended the Downs, not daring to look back upon the old, old house. At the summit he could command an extended view. Far away the white road ran up over a hill, and he could see a black dot crawling slowly up it. He knew it was the carriage; he watched it reach the top and disappear over the brow﻿—then she was gone.
-
-For the first time since love had arisen in his heart he was separated from her. It was true that it was not total separation. They were bound together by ties which nothing could sever, and yet﻿—the happy past was gone, to return no more. He was at liberty to see her at The Towers; Agnes Lechester had done her best to impress upon him that he could come whenever he chose, and would be always welcome. But Aymer had the vaguest ideas of what life with the upper ranks was like; he had a vague shrinking from entering this house; he felt that he should be restrained and at a loss. There could never be that free intercourse between him and Violet that had existed. He felt in his heart that she would never more return to The Place. The house was to be closed that evening; would it ever be opened again?
-
-He crushed back his despair as best he could, and went home to his cold, lonely room at the Wick Farm. Martin grudged him a fire even. Aymer crushed back his heart, and tried to work. It was very difficult. When the hand and the body are numbed with physical cold, when the heart is chilled with grief, it is hard indeed to call the fancy into play and to amuse others. Was it not Goldsmith who wrote the “Vicar of Wakefield” to pay the expenses of his parent’s funeral?
-
-Perhaps no greater proof of his wonderful genius could be given than is presented by that oft-repeated and simple anecdote. Only a transcendant genius could have forced itself out under such miserable circumstances. Aymer certainly had talent, perhaps even genius, but he had not yet found his opportunity﻿—he was not quite certain wherein his ability really lay. All his efforts were tentative. They failed one and all﻿—failed just at the moment when what he most wanted was a little encouragement. He did not spare himself; he worked the whole day, saving only an hour put aside to walk upon the Downs for health’s sake.
-
-===Chinese===
-马车辘辘远去，只剩下埃默孤身一人。他目送着它驶入山谷，直至消失在视线之外。他转过身，登上唐斯丘陵，不敢回头再看那栋古老古老的老宅一眼。站在丘陵顶峰，他放眼远眺，视野广阔无垠。远远望去，一道白花花的道路蜿蜒盘上一座山冈，隐约可见一个小黑点正沿坡缓缓蠕动。他知道那是马车；他眼睁睁看着它爬到坡顶，翻过山脊消失不见——至此，她已离他而去了。
-
-自情愫在他心底萌生以来，这还是他头一次同她分别。固然，这并非彻底的永诀。他们被坚不可摧的羁绊紧紧连结在一起，然而——欢乐的往昔已一去不返。他自可以随时前往塔楼庄园探望她；艾格尼丝·莱切斯特曾竭力向他表明，他尽可随心所欲登门，且永远备受欢迎。然而埃默对上流阶层的生活境况所知极浅；踏入这等豪门深宅，他心底总难免泛起一股莫名的畏缩；他觉得自己在那里必会局促拘谨、不知所措。他与维奥莱特之间昔日那种无拘无束的交游，自此再难复现。他在心底深知，她决不会再重返普莱斯庄园了。这栋老宅今晚便要彻底封门；它有朝一日还会再度敞开吗？
-
-他竭力压制住心头的绝望，回到威克农场（Wick Farm）那间阴冷孤寂的屋子里。马丁（Martin）甚至舍不得为他生一炉火。埃默按捺住绞痛的心，试图伏案劳作。这谈何容易。当双手与身躯在严寒中冻得麻木，当心房被悲痛浸得冰凉，要唤起文思才情去取悦世人，实是难如登天。当年写出《威克菲尔德的牧师》（*Vicar of Wakefield*）来筹措父母丧葬费用的，不正是哥尔斯密（Goldsmith）吗？
-
-比起那则为人津津乐道的质朴轶事来，恐怕再无更能彰显其惊世奇才的明证了。唯有超凡脱俗的天才，方能在如此凄惨绝望的境遇中迸发出这般力量。埃默固然身负才华，甚至不乏天赋，但他尚未觅得良机——他甚至尚未笃定自己的才干究竟何在。他的一切努力皆是摸索尝试。那些尝试无一例外尽告碰壁——偏偏在他最需要一丝鼓励的关头全数落空。他毫不怜惜自己的身躯；整日通宵达旦地劳作，仅留出一个钟头到唐斯丘陵上散步以调理身心。
-
-===Original===
-He had still fifteen pounds remaining of the munificent, and anonymous present he had received. This he husbanded with the utmost care; it was his capital, his all. With it he formed schemes of reaching London, and finding employment. He only waited till a work upon which he was now engaged was finished before he started. Now Violet was gone, there was no inducement to remain at World’s End; far better to go out and face hard facts, and conquer them.
-
-But as the days went by, and the work was half finished, a deadly despair seemed to seize him. Of what use was it? Every slow post that reached that almost forgotten spot returned to him work rejected and despised. His sketches, he was told, “wanted spirit;” his literary labours “wanted finish, and bore marks of haste.”
-
-If these were useless, of what good was it to complete this book he was writing? It would only end in another disappointment. He ceased to open his letters; he flung them on one side. For a day or two he did nothing﻿—he wandered about on the open Downs, seeking consolation from Nature, and finding none. At last, accusing himself of a lack of energy and fortitude, he set to work again. So it was not till two days after date that he read the following letter, which had been cast upon one side with the rest:﻿—
-
-> “Dear Sir﻿—I am requested by Mr. Broughton to ask you to call upon him at your earliest convenience. He has some employment to offer you.
-> “With esteem, etc., etc.”
-
-He went. Broughton received him kindly, and explained that he wanted a clerk, not so much for technical work as for correspondence, and to give general assistance. Aymer being a novice and completely ignorant of such duties, could not of course expect much salary. However, he would have thirty-five shillings per week. This offer was made partly through Lady Lechester’s influence, partly out of the interest he himself took in Aymer. But a true lawyer, he could not help doing even good as cheaply as possible. Aymer thanked him, and accepted the post.
-
-===Chinese===
-在先前那笔匿名馈赠的丰厚赠金中，他手头还剩下十五英镑（15 磅）。对此他节俭至极；这是他的本钱，是他的一切。他盘算着用这笔钱前往伦敦（London）谋个差事。他只等眼下正在着手的一部作品完工便启程动身。如今维奥莱特已去，“世界尽头”（World’s End）再无任何留恋之处；莫如毅然走出去直面严酷的现实，将其彻底征服。
-
-然而随着日子一天天过去，当书稿完成过半之时，一股致命的绝望仿佛攫住了他。这一切究竟有何用处？每逢那姗姗来迟的邮差抵达这处几乎被世人遗忘的角落，送回来的无一不是被退回、被鄙弃的文稿。人家对他说，他的素描画稿“欠缺神韵”；他的文字作品“不够精到，满是仓促草就的痕迹”。
-
-倘若那些心血皆化作泡影，把手头这部正在写的书稿写完又有何益处？到头来不过又添一桩令人心碎的失望罢了。他不再拆阅来信；随手将其撇在一旁。有一两天工夫他什么也不做——只是在空旷辽阔的唐斯丘陵上漫无目的地游荡，试图从大自然中寻觅藉慰，却一无所获。最后，他自责缺少毅力与气魄，才又重新坐下来伏案工作。因此，直到信函送达两天之后，他才从与其他信件一道被抛置一旁的信堆里，读到了下面这封信函：——
-
-> “尊敬的先生——受布劳顿先生所托，请您在方便之时尽早前去拜会。他手头有一份差事可提供给您。
-> “此致，敬礼，等等。”
-
-他去了。布劳顿和蔼地接待了他，解释说自己需要一名办事文书，与其说是处理专门的法律业务，倒不如说是负责书信往来并料理日常杂务。埃默是个初涉此道的新手，对此类职责一无所知，自然不能奢望高薪。不过，他每周可拿到三十五先令（35 先令）。布劳顿开出这份差事，一半是碍于莱切斯特夫人的情面，一半也是出于他本人对埃默的赏识。但他终究是个道地的律师，哪怕是行善，也忍不住要精打细算、能省则省。埃默向他致谢，接受了这份职务。
 
 ## V / 第五章
 
@@ -1895,6 +4253,156 @@ But the inevitable approached﻿—“the circumstances over which we have no co
 视他为一个彻头彻尾的失败者，对待他的态度亦是如此。不过平心而论，早先那些曾挖苦奚落他的年轻小伙子们，如今倒从不放过任何机会向他表达惋惜与关切。可怜的埃默只觉这种怜悯比冷嘲热讽更加难以下咽。他骨子里有着自尊自傲的脾性，平日里却又习惯于自我轻贱贬损。为了那段转瞬即逝的志得意满，他如今遭到了残酷的惩罚。最重创他心扉的，是他无力向维奥莱特施以援手的彻骨无助。而维奥莱特，这位高贵的姑娘！在她的信赖中沉静、隐忍、无所畏惧——在对埃默的挚爱里坚韧如磐石。
 
 然而，那不可避免的终局已然迫近——那些“非人力所能控制的客观境遇”。她必须离去的那一日终将降临，而离去——又将去往何方？
+
+## IX / 第九章
+
+===Original===
+I own to one firm faith in this day of scepticism and cynicism. It may be a despicable weakness﻿—that cannot be helped﻿—but nothing will ever overthrow it. My faith is firm in the good which is possible in woman.
+
+There is much vice, much evil, much folly; but, after all, these faults are chiefly caused by weakness, therefore they are more or less excusable. It is difficult for women to do good﻿—so many and so complex are the restraints which surround them as in a net﻿—yet they do it. Were I in sorrow, in trouble, or in fear, to them I should go, as hundreds﻿—ay, countless numbers﻿—have previously gone, certain of assistance if assistance were possible, and of compassion and sympathy, even if my crimes were too evil to speak of.
+
+There was heard one afternoon at The Place the roll of carriage-wheels﻿—a sound that had not been heard since the fatal bridal day. It was a damp, cold day, and Violet had been unable to go out. A fog hung over the fields, creeping slowly along the fallows, clinging in shapeless clouds upon the hill tops. There was no rain, but the bare hedges were dripping large drops of water condensed from the mist, and the dead leaves upon the ground were soddened with damp. On such days as these, when she could not walk out and dispel her gloom by exercise, Violet naturally felt the loss of poor Jason the more.
+
+Aymer could not be always with her. Although their intercourse was little, if at all, fettered by the etiquette which would have barred it in more civilised neighbourhoods, yet he could not be always at The Place, and of late he had been working hard at sketches and literary matters, which occupied time and kept him from her side.
+
+She was very lonely, longing for the evening, when he would be certain to come. The roll of these carriage-wheels was therefore an event. Looking from the window upstairs﻿—that very window whence, in all the splendour of her beauty and her wedding-dress, she had timidly glanced forth to watch the approach of the greys﻿—she saw a stylish brougham rapidly nearing the house, and as it came nearer recognised the horses, and knew it was Lady Lechester’s.
+
+===Chinese===
+在这怀疑与冷嘲盛行的时代，我仍恪守着一份坚定不移的信念。这或许是一种受人鄙薄的软弱——但这无可奈何——却决没有任何力量能将其动摇。我深信，在女性的灵魂深处，蕴藏着无限可能绽放的至善。
+
+世间固然充斥着诸多恶习、诸多罪愆与诸多愚行；但归根结底，这些过失泰半源自脆弱，因而多少情有可原。对女性而言，行善绝非易事——束缚她们的条条框框繁复重重，直如蛛网般将她们紧紧罗织——然而她们依然在行善。倘若我深陷悲苦、困厄或惊惧之中，我定会投奔她们而去，正如以往成百上千——不，数不胜数的人们所做的那样；只要尚有一丝施援的可能，便笃定能得到援手，哪怕我犯下的罪愆深重得难以启齿，也定能获得怜悯与同情。
+
+一个午后，普莱斯庄园（The Place）传来了辘辘的车轮声——自那场灾难性的婚礼之日起，这里便再未听闻过这等声响。那是个阴冷潮湿的日子，维奥莱特（Violet）一直未能踏出户外。浓雾笼罩着田野，沿着休耕地缓缓蔓延，化作不成形状的团团云雾依附在山头。天上虽未下雨，但光秃秃的树篱上凝结着大滴大滴的雾水，不住往下滴落，地上的枯叶也被湿气彻底浸透。在这样的日子里，既无法步出户外借散步驱散心头的阴郁，维奥莱特心中自然更平添了几分痛失可怜杰森（Jason）的哀戚。
+
+埃默（Aymer）无法时时刻刻陪伴在她身边。尽管在更文明教化的地界本会将男女往来严加阻隔的繁文缛节，对他们二人的接触几乎全无羁绊，但他终究不能终日盘桓在普莱斯庄园；加之近来他正埋头苦干于画稿与写作，耗费了大量时光，也使他无法长伴她左右。
+
+她形单影只，苦苦盼望着黄昏的降临，因为那时埃默必定会来。因此，这阵辘辘的车轮声委实是一桩大事。她从楼上的窗前向外望去——正是那扇窗户，昔日她身披华美嫁衣、容光焕发之时，曾带着几分羞怯倚窗探望那对灰斑骏马徐徐行近——此刻只见一辆雅致气派的布鲁厄姆轻便马车（brougham）正疾速驶向宅邸，随着马车渐近，她认出了拉车的骏马，知道那是莱切斯特夫人（Lady Lechester）的座驾。
+
+===Original===
+Agnes, not waiting for the footman to announce her visit, sprang out, and walked at once to the front door. Once more there came a tapping at that dread portal.
+
+Conquering her fluttering heart, Violet, in a maze of bewilderment, opened it herself. Agnes held out her hand, and kissed her twice upon the cheek and forehead.
+
+“Forgive me!” she said. “Forgive me for coming so soon after﻿—. But I wanted to see you; I had much to say to you.”
+
+Violet began to thank her in a confused way for the pearl necklace. Agnes stopped her; it was not that﻿—it was about Violet herself that she had come to talk. Even in her surprise and confusion, Violet could not help thinking that Agnes was very beautiful. It was a species of beauty that was precisely the opposite of Violet’s. Both gained by the contrast of the other’s style.
+
+Agnes Lechester was at least thirty﻿—she might have been a year or two older﻿—and there hovered over her countenance an indefinable air of melancholy, as if the memory of a past sorrow was forever before her mind. There was not a wrinkle, not a groove upon her pale brow, but the impress of pain was none the less unmistakable upon her features. Her hair was very dark, as near as possible to the raven’s hue, so often spoken of, so rarely seen. Her eyes were large and grey, deep-set under delicate eyebrows, well-marked, and slightly arching. Her forehead high and intellectual. The features, the nose and mouth, were small and well-made, the ears especially delicate. High blood and long descent spoke out clearly in her every aspect, down even to the quiet subdued manner﻿—the exquisite tact, and consideration for others, which distinguished her in conversation and in daily life.
+
+She was about the same height as Violet, but appeared taller, being more slightly made. She wore a simple black-silk, extremely plain, and one mourning-ring﻿—no other jewellery.
+
+===Chinese===
+艾格尼丝（Agnes）不等侍从通报拜访，便轻盈跃下马车，径直朝着正门走去。那扇令人心悸生畏的大门上，再次响起了叩门声。
+
+维奥莱特强按捺住狂跳的心，在满心惶惑困顿中亲自拉开了门。艾格尼丝伸出手来，在她的脸颊与额头上各吻了一下。
+
+“请原谅我！”她说道，“原谅我在发生那事之后这么快就贸然登门……但我很想见见你；我有一肚子话想同你说。”
+
+维奥莱特神色慌乱地向她致谢，提起那条珍珠项链的事。艾格尼丝打断了她；并非为了那桩事——她此番前来，谈的是维奥莱特自己。即便在惊讶与无措之中，维奥莱特仍由衷觉得艾格尼丝美艳不可方物。那是一种与维奥莱特截然相反的美丽。在彼此风格的反衬之下，两人的丽色皆愈显夺目。
+
+艾格尼丝·莱切斯特（Agnes Lechester）至少有三十岁（30 岁）上下——或许还长个一两岁——她的容颜间萦绕着一股难以言喻的忧郁神采，宛如一段往昔的哀伤常驻心头、挥之不去。她那苍白的额际虽无一丝皱纹、毫无半点沟壑，但痛楚的印记在她眉目间依然清晰可辨。她的秀发乌黑浓密，极近人们常挂在嘴边却罕得一见的乌鸦羽翼般的纯黑。她生着一双灰色的大眼睛，深陷于精致秀丽、轮廓分明而微微挑起的眉毛之下。额头高阔而透着睿智。面庞的五官，鼻梁与唇线小巧秀气，双耳尤为娇巧精致。高贵的血统与源远流长的家世在她的一举一动中昭然若揭，直至那静穆谦和的仪态——乃至在谈吐与日常交往中处处流露出的敏锐得体与体贴入微，皆令她超逸绝伦。
+
+她的个头与维奥莱特不相上下，但因身段更为纤细苗条，瞧上去反倒显得高挑些。她身上穿着一袭简朴至极的黑绸长裙，只戴着一枚悼念指环——别无其余首饰珠宝。
+
+===Original===
+Violet, whose position was not a little embarrassing, found herself in a few moments entirely at her ease, and conversing as with an old friend. Agnes did not in a direct manner recall the terrible past, but she had a way of asking what may be called sympathising questions, which quickly drew forth Violet’s confidence.
+
+For the first time she found a sister to whom she could express her feelings unrestrainedly; and even that brief hour of companionship did her much good. Not till all trace of distant formality had been removed, not till there had been a certain degree of familiarity established between them, did Agnes allude to the real object of her visit. She had come to ask Violet as a favour﻿—so she put it﻿—to spend a little time with her. The Towers were so very, very lonely﻿—she said this in a tone that was evidently sincere﻿—she had so few visitors, practically none, and she should be so glad if Violet would come. Violet saw in an instant that it was really out of kindness to her that the invitation was given; she wished to accept it, and yet hesitated. Agnes pressed her. Then she remembered Aymer﻿—what would he say? If she went, he would be alone﻿—he would not see her, and she would not see him. Thinking of him, a slight blush rose to her cheek. Perhaps Agnes guessed what was passing in her mind, for she said﻿—
+
+“Mr. Malet will, of course, come and see us﻿—often. You must ask his permission, you know. I will come again tomorrow and fetch you in the brougham.”
+
+So it was practically settled, and Agnes, after a warm farewell, departed. Violet waited for Aymer, almost fearing he would upbraid her; but then the separation would only be for a little time. A little time!
+
+When Agnes Lechester came to ask her to The Towers, she came with a full knowledge of Violet’s position﻿—of her monetary loss, and of the noble self-sacrifice she had made.
+
+===Chinese===
+维奥莱特起初的处境颇有些局促尴尬，不过片刻工夫，她便感到释然自在，宛如正同昔日旧友促膝长谈一般。艾格尼丝并未径直提及那场可怕的往事，但她自有问话的法子，言辞间满含悲悯体恤，教维奥莱特很快便卸下心防，吐露心声。
+
+她有生以来头一次觅得一位能让自己毫无保留倾吐心曲的姐妹；哪怕仅仅一个时辰的短暂相伴，也令她大获抚慰。直到两人之间所有疏离的客套皆消弭殆尽、彼此建立起某种亲近的默契之后，艾格尼丝方才道出此番造访的真正意图。她此来是恳请维奥莱特帮个忙——她是这么说的——来陪她小住一段时日。塔楼庄园（The Towers）实在太过凄清冷落了——她说这话时的语气显然发自肺腑——她那里极少有宾客登门，几乎可以说是门可罗雀，若维奥莱特肯赏光前去，她将不胜欣喜。维奥莱特刹那间便心领神会，这份邀请全然是出于对自己的体恤与善意；她本想应承下来，心中却又踌躇不决。艾格尼丝再三劝请。这时她想起了埃默——他会怎么说呢？如果自己去了，他便要形单影只了——他见不着她，她也见不着他。一念及他，一抹淡淡的红晕飞上了她的双颊。艾格尼丝或许猜透了她心底的念头，便说道——
+
+“马利特先生（Mr. Malet）自然可以来看我们——常来便是。你得去征求他的许可，你知道的。我明天会再来，坐轻便马车来接你。”
+
+事情就这么大抵敲定了，艾格尼丝殷切道别后便离去了。维奥莱特等待着埃默，心里几乎有些害怕他会责怪自己；但转念一想，分离不过是短短的一段时日罢了。短短的一段时日！
+
+艾格尼丝·莱切斯特前来邀请她前往塔楼庄园时，对维奥莱特的处境早已了如指掌——深知她在钱财上的惨重折损，以及她所做出的那份崇高自我牺牲。
+
+===Original===
+It chanced﻿—“circumstances over which we have no control” again﻿—that Mr. Broughton, to whom Violet had transferred her affairs, had succeeded to the business of an uncle, an elder Mr. Broughton, who was almost the hereditary solicitor of the Lechester family. The position was one of great emolument, and gave some social precedence; hence, perhaps, part of the jealousy exhibited towards him by Mr. Merton﻿—an older man, and not so fortunate. From him Agnes learnt the whole of the details. The frightful catastrophe﻿—the mystery of the murder of poor Waldron﻿—had greatly impressed her, and the sad circumstances of the interrupted bridal trebled the interest she had taken in Violet and Aymer. She had instructed Broughton to inform her of everything, and especially of how matters stood with Violet now her father was no more. As he had now the charge of Violet’s affairs, it was easy for him to do this; and being a comparatively young man, and with a heart not yet quite dead to feeling, he was himself much interested in the woman who could so willingly give up the last fragment of her fortune.
+
+Agnes Lechester was deeply impressed by Violet’s generosity and abrogation of self﻿—she felt the warmest sympathy and desire to assist her﻿—she really was anxious to make her acquaintance, and the result was her visit to The Place. Ostensibly the invitation was for a little time only; but Agnes knew that the house, which alone was left to Violet, could not support her, and intended to prolong the invitation indefinitely. She really was lonely, and really did look forward to a companion in whom she could trust.
+
+Aymer was overjoyed when he heard what had happened, and insisted upon Violet accepting the invitation. Violet’s isolation, and the daily increasing awkwardness of her position, troubled him greatly. He knew not what to do for her. Here was a resource﻿—a haven of safety for a while at least. Never mind about himself﻿—doubtless he could see her sometimes; so long as she was safe and comfortable he should be happy, much happier even than in their present unrestricted intercourse﻿—though this was said with a sigh.
+
+He lingered long with her that evening, longer than he had ever done before; it was the last, perhaps, they should ever spend together in that house, which was still very dear to them, notwithstanding the tragedy it had witnessed. The time came at last when they must separate. It was the saddest walk that night that he had ever had across the Downs. They were enveloped in a thick mist﻿—only instinct and long use kept him in the path﻿—an impenetrable gloom hung over him. Even the fir trees were silent; there was no breeze to stir them, to produce that low sighing sound that seems to mean so much to those who will pause and listen.
+
+===Chinese===
+说来也巧——又是那“非人力所能掌控的造化境遇”——维奥莱特将事务托付予的布劳顿先生（Mr. Broughton），恰好继承了一位叔父的事业；那位老布劳顿先生几乎可算是莱切斯特家族的世袭代理律师。这个职位酬金极为丰厚，且享有相当的社会体面；这也正是年纪较长、运数稍逊的默顿先生（Mr. Merton）对他心怀妒恨的部分根由。艾格尼丝正是从他口中获悉了全盘原委。那场骇人听闻的灾祸——可怜的沃尔德隆（Waldron）惨遭杀害的悬案——曾令她大为震动，而婚礼猝然中断的凄惨境遇，更令她对维奥莱特与埃默的关切平添了三倍。她曾叮嘱布劳顿随时向她通报一切事态，尤其是如今父亲亡故之后维奥莱特的境况。既然布劳顿如今全权接手了维奥莱特的产业事务，打探并回禀此事自然易如反掌；而他年纪尚轻，一颗心尚未对世态人情彻底麻木冷酷，对于这位竟甘愿舍弃最后分文家财的女子，他自己亦怀着由衷的钦佩与关切。
+
+艾格尼丝·莱切斯特被维奥莱特的慷慨与克己牺牲深深打动——她满怀最诚挚的悲悯，迫切渴望伸出援手——她是真心渴盼结识维奥莱特，其结果便是亲临普莱斯庄园造访。表面上，这番邀请不过是小住些许时日；但艾格尼丝心知，仅留给维奥莱特的这栋孤宅根本无法供养她的生计，因而暗自打算将这番留宿无限期延宕下去。她是真的形单影只，也真的切盼能有一位值得推心置腹的伴侣。
+
+埃默听闻事情的来龙去脉后喜出望外，坚决主张维奥莱特接受这份邀请。维奥莱特的孤立无援，以及她日渐尴尬窘迫的处境，曾令他忧心如焚。他不知该如何为她排忧解难。如今总算有了一条出路——至少是一处暂时的避风港湾。顾不得他自己了——想必他时常还能见上她一面；只要她平安顺遂、起居舒适，他便心满意足了，甚至远比他们眼下这般无拘无束的幽会要快慰得多——尽管说出这话时，他禁不住轻叹了一声。
+
+那一晚，他长久地流连在她身边，比以往任何时候都要缠绵长久；这或许是他们在这栋老宅里共度的最后一个夜晚了；尽管这里曾见证过惨烈的惨剧，但对他们而言依然无比珍贵。分别的时刻终究还是到来了。那一夜横穿唐斯丘陵（Downs）的归途，是他有生以来走得最凄楚的一程。山峦笼罩在浓重的雾霭之中——全凭本能与长年的熟稔，他才勉强辨认出小径——难以驱散的阴郁沉沉压在他心头。连冷杉树都陷入了死寂；没有一丝微风拂动树梢，发出那在驻足倾听者耳中意味深长的低低叹息。
+
+===Original===
+The morrow was brighter; there was a little sunshine, clouded and feeble, but still there was a little. It would be difficult to explain the process by which it came about. There are means of communication between persons without direct words. Thus it happened that almost by a species of volition, Agnes Lechester, Violet, and Aymer, before the hour to depart arrived, walked slowly and mournfully to the old, old church, across the meadows by the well-worn path, which the morning’s frost had left hard and dry. Since that terrible day Violet had never been﻿—she could not. But now, somehow, with this newly-found companion, strengthened by two loving hearts, one on either side, it seemed to her as if a holy peace might perhaps descend upon her if she could visit her father’s tomb.
+
+With her face hidden by a thick veil, the tears standing in her eyes, the poor girl walked between them. Few words passed﻿—silence was more natural and fitting than speech. They met two or three persons, all of whom knew Violet and Aymer; but these paid the homage to sorrow which the rudest tender, and went by silently, raising their hats. No one interrupted them; no one stared with vulgar curiosity. These three were alone﻿—alone with the memory of the dead. And strangely enough, all three were orphans. It was Agnes Lechester who reminded them of that fact as they stood before the tomb; it was, she said in a low voice, another bond of union between them.
+
+The inscription had not yet been put up; the slab was plain. Their visit was very short; it was more than Violet could bear. The tomb was just without the church. Agnes motioned to Aymer to leave them; he walked away a few paces. Together the two women entered the church; they were alone in the sacred edifice. With slow steps poor Violet, leaning on Agnes’s arm and sobbing bitterly, walked up that very aisle, over that very figure of the ancient knight in brass, past the antique font﻿—the very aisle where she had gone in all her wedding splendour amid the admiration of the gathered crowd. And now she came again﻿—came with a stranger﻿—in silence and sorrow, to kneel on the steps that led up to the chancel to pray as best her throbbing heart would permit. Was that prayer more for the living, or the dead?
+
+Violet had been reared a Protestant in the Articles of the Church of England, yet I question whether in that supreme moment her soul was not fuller of prayer for him who had gone before, than for herself and those who still lingered on earth. Those among us who can remember bitter hours of agony, say truly for whom have *they* prayed? Let us not penetrate further into the sanctuary of sorrow.
+
+===Chinese===
+翌日的天色略显明朗；透出了一缕阳光，虽有云遮雾绕、微弱无力，但终究是有了一点光亮。很难说清这一切是如何促成的。人与人之间自有无声的心领神会。就这样，仿佛全凭着某种共同的意愿，在启程的时辰到来之前，艾格尼丝·莱切斯特、维奥莱特与埃默缓步踏上那条被踩得平整的小径，穿过草甸，步履沉重地向那座古老古老的教堂走去；清晨的霜冻已使泥径变得坚硬干燥。自那可怕的一天起，维奥莱特便再也未曾涉足此处——她无法面对。但如今，不知怎地，有了这位新结识的挚友相伴，左右两旁皆有一颗关切的心为她撑持鼓劲，她仿佛觉得，倘若自己能去拜祭父亲的坟茔，或许会有一份神圣的宁谧降临心头。
+
+可怜的姑娘面遮厚厚的黑纱，眼中蓄满泪水，行在他们二人之间。彼此言语寥寥——此时此刻，沉默比言语更为自然得体。他们迎面撞见了三两路人，这些人都认得维奥莱特与埃默；但即便最粗鲁之徒亦知向悲痛致哀，他们默默脱帽致意，擦肩而过。无人上前打扰；无人以鄙俗的好奇目光窥视。这三人孑然独行——独自与对亡者的追思相伴。而奇特的是，他们三人皆是孤儿。正是艾格尼丝·莱切斯特在他们肃立墓前时提起了这一点；她低声说道，这是维系在他们之间的又一重羁绊。
+
+墓碑上的铭文尚未镌刻；石板一片素白。他们的凭吊十分短暂；此情此景已超出维奥莱特的承受之限。墓穴就在教堂门外。艾格尼丝示意埃默退避片刻；他便走开数步。两位女士一同走进了教堂；整座神圣的殿堂里唯余她们二人。可怜的维奥莱特倚靠着艾格尼丝的手臂，痛哭失声，步履蹒跚地踱上那同一条走道，踏过地砖上那位古老骑士的青铜雕像，经过那口古旧的洗礼盆——正是这条走道，昔日她曾在聚集的人群赞叹仰慕之中，身披华美嫁衣走过。如今她故地重游——却伴着一位萍水相逢的知己——在死寂与悲戚中，跪倒在通往圣坛（chancel）的台阶前，在狂跳悸动的心绪中竭力祈祷。那祈祷究竟更多是为生者，还是为亡魂？
+
+维奥莱特自幼依照《英国国教会三十九条信纲》（Articles of the Church of England）受教，被培养为一名新教徒（Protestant），然而我却怀疑，在那极致悲恸的一瞬，她的灵魂中为那位先逝之人所做的祈祷，是否远胜于为她自己和仍留驻人世的生者所作的祈求。我们当中凡是经历过锥心刺骨苦难时刻的人，且扪心自问，他们当年究竟是为谁祈祷？且让我们莫要再擅自探入这悲痛的圣所深处吧。
+
+===Original===
+The carriage rolled away, and Aymer was alone. He watched it go down into the valley out of sight. He turned and ascended the Downs, not daring to look back upon the old, old house. At the summit he could command an extended view. Far away the white road ran up over a hill, and he could see a black dot crawling slowly up it. He knew it was the carriage; he watched it reach the top and disappear over the brow﻿—then she was gone.
+
+For the first time since love had arisen in his heart he was separated from her. It was true that it was not total separation. They were bound together by ties which nothing could sever, and yet﻿—the happy past was gone, to return no more. He was at liberty to see her at The Towers; Agnes Lechester had done her best to impress upon him that he could come whenever he chose, and would be always welcome. But Aymer had the vaguest ideas of what life with the upper ranks was like; he had a vague shrinking from entering this house; he felt that he should be restrained and at a loss. There could never be that free intercourse between him and Violet that had existed. He felt in his heart that she would never more return to The Place. The house was to be closed that evening; would it ever be opened again?
+
+He crushed back his despair as best he could, and went home to his cold, lonely room at the Wick Farm. Martin grudged him a fire even. Aymer crushed back his heart, and tried to work. It was very difficult. When the hand and the body are numbed with physical cold, when the heart is chilled with grief, it is hard indeed to call the fancy into play and to amuse others. Was it not Goldsmith who wrote the “Vicar of Wakefield” to pay the expenses of his parent’s funeral?
+
+Perhaps no greater proof of his wonderful genius could be given than is presented by that oft-repeated and simple anecdote. Only a transcendant genius could have forced itself out under such miserable circumstances. Aymer certainly had talent, perhaps even genius, but he had not yet found his opportunity﻿—he was not quite certain wherein his ability really lay. All his efforts were tentative. They failed one and all﻿—failed just at the moment when what he most wanted was a little encouragement. He did not spare himself; he worked the whole day, saving only an hour put aside to walk upon the Downs for health’s sake.
+
+===Chinese===
+马车辘辘远去，只剩下埃默孤身一人。他目送着它驶入山谷，直至消失在视线之外。他转过身，登上唐斯丘陵，不敢回头再看那栋古老古老的老宅一眼。站在丘陵顶峰，他放眼远眺，视野广阔无垠。远远望去，一道白花花的道路蜿蜒盘上一座山冈，隐约可见一个小黑点正沿坡缓缓蠕动。他知道那是马车；他眼睁睁看着它爬到坡顶，翻过山脊消失不见——至此，她已离他而去了。
+
+自情愫在他心底萌生以来，这还是他头一次同她分别。固然，这并非彻底的永诀。他们被坚不可摧的羁绊紧紧连结在一起，然而——欢乐的往昔已一去不返。他自可以随时前往塔楼庄园探望她；艾格尼丝·莱切斯特曾竭力向他表明，他尽可随心所欲登门，且永远备受欢迎。然而埃默对上流阶层的生活境况所知极浅；踏入这等豪门深宅，他心底总难免泛起一股莫名的畏缩；他觉得自己在那里必会局促拘谨、不知所措。他与维奥莱特之间昔日那种无拘无束的交游，自此再难复现。他在心底深知，她决不会再重返普莱斯庄园了。这栋老宅今晚便要彻底封门；它有朝一日还会再度敞开吗？
+
+他竭力压制住心头的绝望，回到威克农场（Wick Farm）那间阴冷孤寂的屋子里。马丁（Martin）甚至舍不得为他生一炉火。埃默按捺住绞痛的心，试图伏案劳作。这谈何容易。当双手与身躯在严寒中冻得麻木，当心房被悲痛浸得冰凉，要唤起文思才情去取悦世人，实是难如登天。当年写出《威克菲尔德的牧师》（*Vicar of Wakefield*）来筹措父母丧葬费用的，不正是哥尔斯密（Goldsmith）吗？
+
+比起那则为人津津乐道的质朴轶事来，恐怕再无更能彰显其惊世奇才的明证了。唯有超凡脱俗的天才，方能在如此凄惨绝望的境遇中迸发出这般力量。埃默固然身负才华，甚至不乏天赋，但他尚未觅得良机——他甚至尚未笃定自己的才干究竟何在。他的一切努力皆是摸索尝试。那些尝试无一例外尽告碰壁——偏偏在他最需要一丝鼓励的关头全数落空。他毫不怜惜自己的身躯；整日通宵达旦地劳作，仅留出一个钟头到唐斯丘陵上散步以调理身心。
+
+===Original===
+He had still fifteen pounds remaining of the munificent, and anonymous present he had received. This he husbanded with the utmost care; it was his capital, his all. With it he formed schemes of reaching London, and finding employment. He only waited till a work upon which he was now engaged was finished before he started. Now Violet was gone, there was no inducement to remain at World’s End; far better to go out and face hard facts, and conquer them.
+
+But as the days went by, and the work was half finished, a deadly despair seemed to seize him. Of what use was it? Every slow post that reached that almost forgotten spot returned to him work rejected and despised. His sketches, he was told, “wanted spirit;” his literary labours “wanted finish, and bore marks of haste.”
+
+If these were useless, of what good was it to complete this book he was writing? It would only end in another disappointment. He ceased to open his letters; he flung them on one side. For a day or two he did nothing﻿—he wandered about on the open Downs, seeking consolation from Nature, and finding none. At last, accusing himself of a lack of energy and fortitude, he set to work again. So it was not till two days after date that he read the following letter, which had been cast upon one side with the rest:﻿—
+
+> “Dear Sir﻿—I am requested by Mr. Broughton to ask you to call upon him at your earliest convenience. He has some employment to offer you.
+> “With esteem, etc., etc.”
+
+He went. Broughton received him kindly, and explained that he wanted a clerk, not so much for technical work as for correspondence, and to give general assistance. Aymer being a novice and completely ignorant of such duties, could not of course expect much salary. However, he would have thirty-five shillings per week. This offer was made partly through Lady Lechester’s influence, partly out of the interest he himself took in Aymer. But a true lawyer, he could not help doing even good as cheaply as possible. Aymer thanked him, and accepted the post.
+
+===Chinese===
+在先前那笔匿名馈赠的丰厚赠金中，他手头还剩下十五英镑（15 磅）。对此他节俭至极；这是他的本钱，是他的一切。他盘算着用这笔钱前往伦敦（London）谋个差事。他只等眼下正在着手的一部作品完工便启程动身。如今维奥莱特已去，“世界尽头”（World’s End）再无任何留恋之处；莫如毅然走出去直面严酷的现实，将其彻底征服。
+
+然而随着日子一天天过去，当书稿完成过半之时，一股致命的绝望仿佛攫住了他。这一切究竟有何用处？每逢那姗姗来迟的邮差抵达这处几乎被世人遗忘的角落，送回来的无一不是被退回、被鄙弃的文稿。人家对他说，他的素描画稿“欠缺神韵”；他的文字作品“不够精到，满是仓促草就的痕迹”。
+
+倘若那些心血皆化作泡影，把手头这部正在写的书稿写完又有何益处？到头来不过又添一桩令人心碎的失望罢了。他不再拆阅来信；随手将其撇在一旁。有一两天工夫他什么也不做——只是在空旷辽阔的唐斯丘陵上漫无目的地游荡，试图从大自然中寻觅藉慰，却一无所获。最后，他自责缺少毅力与气魄，才又重新坐下来伏案工作。因此，直到信函送达两天之后，他才从与其他信件一道被抛置一旁的信堆里，读到了下面这封信函：——
+
+> “尊敬的先生——受布劳顿先生所托，请您在方便之时尽早前去拜会。他手头有一份差事可提供给您。
+> “此致，敬礼，等等。”
+
+他去了。布劳顿和蔼地接待了他，解释说自己需要一名办事文书，与其说是处理专门的法律业务，倒不如说是负责书信往来并料理日常杂务。埃默是个初涉此道的新手，对此类职责一无所知，自然不能奢望高薪。不过，他每周可拿到三十五先令（35 先令）。布劳顿开出这份差事，一半是碍于莱切斯特夫人的情面，一半也是出于他本人对埃默的赏识。但他终究是个道地的律师，哪怕是行善，也忍不住要精打细算、能省则省。埃默向他致谢，接受了这份职务。
 
 ## X / 第十章
 
@@ -2924,6 +5432,8 @@ The grey rats were triumphant.
 
 那些灰鼠最终大获全胜。
 
+## Book III Results / 第三卷：结局
+
 ## I / 第一章
 
 ===Original===
@@ -3441,150 +5951,6 @@ As Violet had hoped, Agnes took a great fancy to him, and the dog returning it, 
 一周之后，丹多被护送抵达，并一眼认出了维奥莱特。它身形长得壮硕了许多，已然是一头俊美英武的良犬。
 
 正如维奥莱特所期盼的那样，艾格尼丝对它钟爱有加，而猎犬亦对她投桃报李、依恋备至，两者日渐成为形影不离的伴侣。这令维奥莱特心头的焦虑大为*纾解*。
-
-## IX / 第九章
-
-===Original===
-A fashionable London newspaper came out one morning with the statement that a marriage had been arranged in high life, and that preparations were already in progress. J. Marese Baskette, Esq., of Stirmingham, and Lady Agnes Lechester were to be shortly united in holy matrimony. This announcement was of the very greatest value to Marese. Not all the wealth, or reputed wealth he possessed﻿—not even the honour of representing so important a city, could obtain for him the position in society which was secured by an alliance with the blue blood of Lechester. His money affairs wore at once a more roseate aspect.
-
-It was well known that Lady Lechester owned large estates, and they were naturally reported to be even larger than they were. It was whispered abroad that, under careful nursing, certain incumbrances had been paid off, and that the rent-roll was now something extremely heavy even for England, the land of long rent-rolls.
-
-People who had previously fought a little shy of the handsome heir, and asked hard terms to discount his paper, now pressed forward, and were anxious to obtrude their services. At the clubs, persons who had affected to ignore the richest man in the world as a matter of principle, on account of his ignoble descent, now began to acknowledge his existence, and to extend the tips of their aristocratic fingers. It was remembered that the doubts and difficulties which had beset his claim to the vast Stirmingham estate like a dark cloud, had of late in great part cleared away. The family council had “burst up,” and there were really no competitors in the field. Marese Baskette, Esq., in the course of a year or two, so soon as the law affairs could be settled, would be the richest man in the world.
-
-===Chinese===
-一天清晨，一家伦敦（London）上流社交报纸刊出一则启事，宣称上流阶层已促成一桩联姻，且筹备事宜已在紧锣密鼓地进行之中。斯脱明翰（Stirmingham）的J·马雷斯·巴斯克特老爷（J. Marese Baskette, Esq.）与艾格尼丝·莱切斯特夫人（Lady Agnes Lechester）不久便将在神圣的婚礼中喜结连理。这则通告对马雷斯而言委实价值连城。即便倾尽他所拥有的一切财富或传闻中的万贯家资——乃至代表如此一座重镇当选议员的殊荣，都无法为他在上流社会中博得那份唯有与莱切斯特家的蓝血贵胄联姻方能坐稳的尊崇地位。他的财政状况登时呈现出更为乐观向好的气象。
-
-莱切斯特夫人坐拥广袤地产乃是人尽皆知之事，而在坊间传闻中，那些庄园产业自然被夸耀得比实情更为辽阔。外界私下传言，在悉心打理之下，某些债务与抵押负担早已偿清，而如今那份地租名册上的收益之丰厚，即便在英国（England）这片以巨额地租名册著称的国度，亦堪称极其惊人。
-
-先前那些对这位英俊继承人略带避忌、在为其票据贴现时开出苛刻条件之辈，如今皆纷纷趋之若鹜，唯恐不能主动效劳。在各大会所俱乐部里，那些原本自诩出于原则、因其出身微贱而对其视若无睹的阔绰绅士，如今也开始认可这位“世界首富”的存在，并纡尊降贵地伸出他们贵族的指尖。人们纷纷忆起，那曾如乌云般笼罩着他对斯脱明翰庞大地产索赔要求的重重疑虑与障碍，近来大半已烟消云散。家族委员会早已“分崩离析”，放眼四周，已然全无竞争对手。不出这一两年，只要法律纠纷一经了结，马雷斯·巴斯克特老爷便将跃居为全天下最富有的人。
-
-===Original===
-At the clubs they freely discussed his wealth. When realised it would put the Rothschilds, and Coutts, and Barings, and all the other famous names﻿—the Astors of New York and even the princes of India﻿—into the shade.
-
-Stirmingham, the busiest city in England, surrounded with a triple belt of iron furnaces, undermined with hundreds of miles of coal galleries, was it possible to estimate the value of that wonderful place? Why, the estate in the time of old Sternhold Baskette was roughly put at twenty millions sterling﻿—that was thirty years ago or more﻿—what must it be worth now? There really was no calculating it. Suppose he got but one quarter of what he was entitled to﻿—say property worth only five millions﻿—there was a fine thing. What on earth had the ladies been thinking of all these years that they had not secured so rich a prize?
-
-Lady Lechester was not a little envied. County families and others, from whom she had kept aloof for years, overlooked the disrespect, and called upon her with their congratulations. Invitations poured in upon her; the whole county talked of nothing else but Lady Lechester’s wedding; even the great fire was forgotten.
-
-In London circles the name of Agnes Lechester, which from long retirement had almost dropped out of memory, was revived, and the old story of the attachment to the dragoon and his untimely end in the East, was dug up and sent on its way from mansion to mansion. It was nothing but pride that made her refuse poor De Warren who was a handsomer man than Baskette, and came of quite as good a family as her own. However, fortune seemed to favour these creatures﻿—why, she must be five-and-thirty; five-and-thirty, ay, closer on forty; older than Marese﻿—much older.
-
-===Chinese===
-在各家俱乐部里，人们肆无忌惮地评议着他的万贯家财。这笔财富一旦兑现，势必令罗斯柴尔德家族（Rothschilds）、库茨家族（Coutts）、巴林家族（Barings）以及所有其他声名赫赫的巨贾名门——纽约的阿斯特家族（Astors of New York）甚至连印度王公们（princes of India）都黯然失色。
-
-斯脱明翰，全英格兰最繁华忙碌的工业巨邑，四周围绕着三重铁炉火带，地底纵横交错着数百英里长的煤矿坑道，谁又能估量出那方奇迹宝地的真正价值？想当年在老斯特恩霍尔德·巴斯克特（Sternhold Baskette）在世时，那份产业便粗估达两千万英镑之巨——那还是三十余年前的光景——如今又该值多少身价？当真已是无可估量。退一步讲，哪怕他最终只能拿到名下应得份额的四分之一——哪怕仅仅是区区五百万镑的产业——那也已是泼天的富贵了。这些年那些闺秀贵妇们究竟在想些什么，竟让这么一块肥肉旁落至此？
-
-莱切斯特夫人引来了不少人的艳羡。那些被她经年疏远孤立的郡内望族与名门，皆不计前嫌，纷纷登门向她道喜。请柬如雪片般向她飞来；全郡上下茶余饭后除了莱切斯特夫人的大婚之外再无旁的话题；就连先前那场滔天大火也被人们抛到了九霄云外。
-
-在伦敦社交圈里，艾格尼丝·莱切斯特（Agnes Lechester）的名字因长年隐居而早已淡出人们的记忆，如今却再度为人津津乐道；当年她倾心于那位龙骑兵（dragoon）以及对方在东方不幸夭亡的旧事，也被重新翻掘出来，在一座座豪门宅邸间广为流传。当初全因傲慢自负，她才拒绝了可怜的德·沃伦（De Warren）——那人可比巴斯克特英俊得多，门第也丝毫不逊于她自家。然而，造化似乎偏偏眷顾这等尤物——哎呀，她少说也该有三十五岁了；三十五岁，对，都快奔四十了；比马雷斯年长——要年长得多呢。
-
-===Original===
-To Agnes, all the conversation that went on around, and the echo of which reached her, was happiness itself. The intense pride and ambition of her nature, which had partly kept her in retirement, blazed out in all its native vigour. Her step was slow and stately; her manner grew cold and haughty; her conversation distant. When poor old Jenkins’s wife came with the ancient Bible, she bought it, indeed, and put it on the library table, but barely looked at it. Six months before she would have criticised it carefully, and entered a descriptive record of it in the catalogue which she kept with her own hand. Now it was disdainfully tossed upon one side.
-
-A point that was sometimes discussed between these formal and distant lovers was the place of their future residence, and as Lady Lechester hated The Towers, and Marese said that the country house near Stirmingham had of late been closely approached by the coal mines, it was finally settled that they should reside in a mansion near Regent’s Park, which belonged to Lady Lechester, until Marese could build a suitable place. This he announced his intention of doing upon a magnificent scale.
-
-It was singular that old Sternhold, whose life was spent in adding stone to stone and brick to brick, had never contemplated the idea of building himself a palace.
-
-His son determined to surpass all the mansions of England; and the plans, when once they had been decided upon, were sent down to Lady Lechester for her approval. They were placed upon a table in the reception room, so that every visitor who called could not avoid seeing them; and it became one of the pleasures of Agnes’ daily life to point out the beauties of the new mansion, and to show her own sketches for improvements. To such littleness did this once noble and generous nature descend. The Stirmingham estate seemed to be endowed with the power of degrading every character that came into contact with it.
-
-===Chinese===
-对艾格尼丝而言，周遭所议论的一切，以及传入她耳畔的种种回响，本身便是莫大的幸福。她生性中那股强烈的骄傲与野心——昔日正是这股心性在一定程度上促使她避世索居——如今宛如原初的烈焰般炽热喷薄。她的步履从容而威仪；神态愈发冷峻而倨傲；谈吐亦透着疏离。当可怜的老詹金斯（Jenkins）的妻子送来那部古旧的《圣经》时，她固然买下了它，将其搁在书房桌上，却连正眼都未瞧上一眼。若在六个月之前，她定会细致品评考证，并亲笔将详尽的编目记录抄入她珍藏的目录簿中。如今，它却被轻蔑地撇在一旁。
-
-在这对拘谨疏离的情侣之间，有时会商议起日后定居的住所问题；鉴于莱切斯特夫人厌恶塔楼庄园（The Towers），而马雷斯又称斯脱明翰附近的那处乡间宅邸近来已被煤矿坑道步步逼近，两人最终议定，他们暂且定居在莱切斯特夫人名下一处紧邻摄政公园（Regent’s Park）的府邸，直至马雷斯建起一处体面的新居。他宣称打算以宏大奢华的规模营建此宅。
-
-颇为奇特的是，老斯特恩霍尔德穷其一生都在添砖加瓦、聚敛营建，却从未动过为自己构筑一座王宫府邸的念头。
-
-他的儿子却立誓要凌驾于全英格兰所有的宏伟大厦之上；营建图纸一旦敲定，便立即呈送给莱切斯特夫人过目恩准。图纸被摊放在会客室的案几上，教每一位登门拜访的宾客都无法视而不见；向来客指点新邸的精妙绝伦之处，并炫示自己亲手勾勒的改良草图，成了艾格尼丝日常生活中不可或缺的赏心乐事。昔日那般崇高慷慨的性情，竟堕落至这等浅薄狭隘的境地。斯脱明翰的产业仿佛被赋予了某种魔咒，凡与其有所沾染之人，无不心性堕落。
-
-===Original===
-It was understood that Lady Lechester was to lay the first stone of this grand mansion when they returned from the wedding trip. They were to go to Italy, and make excursions in the Mediterranean in Marese’s yacht *Gloire de Dijon*, the name of which he now altered to *Agnes*.
-
-Marese’s life at this time was one long continued triumph. The only danger that had threatened him was crushed; both Aymer and Violet were in safe keeping.
-
-Theodore was still at Stirmingham watching them; perhaps a sterner keeper than Theodore might turn the key upon one or both ere long. He set his teeth firmly with a frown as he thought of that possibility. Marese was not the man to be threatened with impunity. At all events they were quite safe for a good length of time﻿—till long after his marriage. The marriage once over and he feared nothing. No scandal could seriously injure him after that. He should be secured with a triple wall of brass﻿—of wealth, power, position.
-
-===Chinese===
-按照商定，待蜜月旅行归来，便由莱切斯特夫人为这座豪邸奠下第一块基石。他们将前往意大利（Italy），并乘坐马雷斯的“第戎之荣光号”（*Gloire de Dijon*）游艇在地中海（Mediterranean）巡游，马雷斯如今已将这艘游艇更名为“艾格尼丝号”（*Agnes*）。
-
-此时此刻，马雷斯的人生堪称一曲接连不断的胜利凯歌。那唯一的威胁隐患已被彻底碾碎；埃默（Aymer）与维奥莱特（Violet）双双都在万无一失的看管之下。
-
-西奥多（Theodore）仍留在斯脱明翰监视着他们；也许不久之后，一位比西奥多更为冷酷严厉的看守便会将他们中的一人或两人彻底反锁在铁门之后。一念及此，他紧蹙双眉，咬紧了牙关。马雷斯绝非任人威胁而不知报复之辈。无论如何，他们在相当长的一段时期内都是安分可控的——足可撑到大婚之后许久。只要婚礼一过，他便再无所畏惧。自那之后，任何丑闻都无法伤及他分毫。他将受到财富、权力与地位这三重黄铜壁垒的万全庇护。
-
-===Original===
-The property at Stirmingham was falling into his hands like an overripe pear. Let the companies strive how they might, they could no longer discover any pretext to delay its surrender. The American claimants had vanished into the distance﻿—that great dread had departed. He had paid off in hard cash a large share of the claims the building societies made upon him, for expenses they had incurred in improving the property. He had obtained a rule that the remainder of the claims should be discharged by instalments; and as now in a short time he should enjoy almost unlimited credit, there would be no difficulty in raising the necessary sums.
-
-With other societies he had corresponded; with the Corporation he was on the best of terms, having used his influence in Parliament already to pass a private bill of theirs, and they had no legal power to prevent his seizure of his rights. With the rest of his creditors he was not only on good terms﻿—he was pressed to borrow more. Literally he felt himself, as he surveyed his monetary affairs, the richest man in the world.
-
-Another success came to him. He had delivered his maiden speech in the House, and whether it really was clever or appropriate, or whether people were predisposed in his favour, certain it was that it had produced an impression. The papers were full of it; the reviewers considered it an omen of an honourable parliamentary career. It was quoted from one end of the kingdom to the other. His party begun to cast an eye upon him. Here was that rare combination﻿—a rich man with talent. Could they not turn him to account?
-
-Then came the announcement of the engagement with Lechester, and they went a step further, and said something must be done. Something was forthwith done. An office was offered to him﻿—not a high office, nor very remunerative, but still an office; and one only a degree beneath that of a Minister. It was well understood that no man ever filled that post without subsequently becoming a Minister. It was a kind of political cadetship. Marese accepted the office, and wrote to Lady Lechester, who saw in this a new proof of the career in store for her; and he received in reply the warmest note he had hitherto had.
-
-===Chinese===
-斯脱明翰的产业宛如熟透的梨子，正稳稳落入他的掌心。任凭那些公司如何挣扎，也再找不出任何推迟移交的托词。来自美国的索赔人早已烟消云散于虚无之中——那一桩心头巨患已彻底荡平。针对建房互助协会因改良地块而向他索赔的款项，他已用真金白银的现款结清了相当大一部分。他已获准法庭裁定，余下的索赔款项可分期偿付；而眼下用不了多久，他便将坐享几乎无限的信贷额度，筹措所需款项绝非难事。
-
-他与其他协会互通款曲；与市政当局（Corporation）的关系更是如鱼得水，因他早已利用自己在议会（Parliament）的影响力促成了他们的一项私人提案，当局在法律上全无权力阻挠他攫取自身权益。至于其余的债权人，他不仅同他们交情匪浅——对方更是苦苦恳请他多借些款项。当他审视自己的财务账目时，实实在在地感到自己已然是全天下最富有的人。
-
-又一桩捷报纷至沓来。他在下议院（the House）发表了自己的首次演说（maiden speech），且不论这番演说究竟是确有真才实学、恰如其分，还是众人早已对他心存偏爱，可以肯定的是，它在政坛引起了不小的轰动。报章上连篇累牍尽是报道；评论家们将其视为他在议会飞黄腾达的吉兆。从王国的这一端到那一端，他的言论被四处援引。他所属的党派开始对他另眼相看。这实乃世间罕见的珠联璧合——一个兼具才具的巨富之人。他们难道不能好好利用他一番吗？
-
-紧接着便是与莱切斯特结亲的通告出炉，党内高层遂更进一步，认定必须有所动作。动作随即雷厉风行地落实了。朝廷向他授予了一项官职——官阶算不得显赫，薪俸亦不甚丰厚，但终究是一方要职；其地位仅比内阁大臣（Minister）低上一级。众所周知，凡出任过此职之人，无一例外日后皆荣登大臣宝座。这实乃一种通向仕途显达的见习官衔。马雷斯欣然拜领了官职，并修书致莱切斯特夫人，后者从中看到了等待着自己的锦绣前程的又一明证；马雷斯也收到了迄今为止她措辞最为温存热烈的一封回信。
-
-===Original===
-Lastly, he was about to marry into one of the oldest families in England. This marriage was the sure and certain prelude to a coronet; not that he would take it till he had exhausted his powers, and felt it time to retire to the House of Lords. Yet it was this marriage that alone caused any anxiety to Marese. He grew, for him, nervously anxious as the time approached. It certainly was not affection for her personally; it was the extraordinary good fortune which now smiled upon him. Once a gamester﻿—still largely gambling upon the Stock Exchange﻿—he had imbibed a little of the superstition of the race. Hard as he was﻿—cool, self-possessed, and equal to any emergency﻿—there arose in his mind a certain feverish eagerness to get it over; not sufficient to curtail his rest, or cause him to exhibit any outward sign, or even to diminish his glory in his success; but there was just this dash of uncertain bitter in the cup that was rising to his lip. He dared not hurry on the ceremony, knowing Lady Lechester’s temperament too well: he must await the arrival of the date that she herself had fixed.
-
-There was some little difficulty at The Towers as to where the marriage should take place. The church at Bury Wick was the natural resort, easiest of access, and nearest; but Agnes, even in her pride and self-will, could not altogether make up her mind to be married in that church. The memory of the wedding-party so strangely and fearfully interrupted there, had not yet died away. It would seem like a bad omen to be married there.
-
-Barnham was so far, and the vicar a Low Churchman, and not to her taste. Marese suggested Stirmingham: but no, that would not do. My lady would be married from her own ancestral Towers; and finally hit upon the plan of resuscitating the ancient family chapel at The Towers, and having the ceremony performed in it. This could be done by a special licence: which, of course, was no obstacle. It was true that she disliked and even hated The Towers; but the pride of family and long descent overcame that feeling. She would be married in the old chapel. Accordingly, workmen were sent for, and the sound of hammer and plane resounded through the place. The chapel, disused ever since the Lechesters left the Church of Rome﻿—about a century ago﻿—was completely renovated, cleaned, painted, gilded, and adorned in every possible manner.
-
-===Chinese===
-最后，他即将迎娶全英格兰最古老的贵族门第之一。这桩婚事毫无疑问正是获封贵族冠冕（coronet）的确凿前奏；倒不是说他会在竭尽所能之前接受爵位，唯有待到功成名就、适宜退居上议院（House of Lords）之时方会受封。然而，正是这桩婚姻，成了唯一能让马雷斯心生焦虑的隐忧。随着佳期临近，向来沉得住气的他也破天荒地焦虑不安起来。这自然绝非出于对她个人的倾心爱慕；而是由于眼前垂青于他的好运实在太过非同寻常。他曾是个赌徒——如今依然在证券交易所（Stock Exchange）大肆投机下注——不免沾染了赌徒一族特有的迷信心理。尽管他为人冷酷绝情、沉着自若，且足以应付任何突发变故，心底仍油然升起一种期盼早早了结此事的狂热急迫；这倒不至于剥夺他的安歇，亦未教他流露出半点蛛丝马迹，甚至丝毫不曾折损他在辉煌胜利中的荣耀；然而在举至唇边的美酒佳酿中，偏偏掺杂了这么一抹难以名状的苦涩。他深知莱切斯特夫人的脾性，不敢擅自催促婚礼提速：他唯有静候由她亲自择定的吉日来临。
-
-在塔楼庄园，关于大婚究竟该在何处举行，曾引发过一番小小的龃龉。伯里威克（Bury Wick）的教堂本是最顺理成章的选择，道路最为平坦，路程也最近；然而艾格尼丝即便生性骄傲执拗，也终究下不定决心在那座教堂完婚。昔日那场婚礼盛典在那里遭遇如此离奇可怖的中断，阴影至今尚未消散。若在那里举行婚礼，未免显得像是一个不祥的凶兆。
-
-巴纳姆（Barnham）路途遥远，且当地的主任牧师是个低教会派（Low Churchman），殊不合她的心意。马雷斯提议在斯脱明翰成婚：然而不行，这万万不可。夫人执意要从自己祖传的塔楼庄园出阁成婚；最终，她想出了一个法子：重新启用塔楼庄园内那座古老的家族小礼拜堂，并在其中举行大礼。这只需申领一份特许结婚证（special licence）即可办到：这自然构不成任何阻碍。固然她厌嫌甚至痛恨塔楼庄园；但家族的骄傲与渊源久远的门第压倒了这层嫌恶。她定要在老礼拜堂里完婚。于是，工匠们被延请而来，铁锤与木刨的声响回荡在庄园各处。自莱切斯特家族脱离罗马教会（Church of Rome）以来——大约在一个世纪前——便一直荒废的小礼拜堂，如今被彻头彻尾地翻修一新、洒扫除尘、粉刷油漆、镀上金箔，极尽一切所能装点得富丽堂皇。
-
-===Original===
-Time flew, and Agnes’ pen was busy in marking the list of names of those who were eligible to receive an invitation to the marriage. The dresses were ordered. Agnes was very hard to please﻿—even a simple village maiden likes to exercise her choice for that once in her life. Judge, then, of the difficulty of pleasing the mistress of The Towers, soon to be the richest lady in the world. Nothing was good enough: the orders were countermanded day after day, and nothing but the enormous sums that were to be expended could have reconciled the tradesmen to her incessant caprices.
-
-Yet through all this loud sound of preparation, through all this silk and satin, through everything that could be devised to make the heart content, there penetrated a trouble. Agnes would at times retire to her private room, and remain secluded for hours. After these solitary fits her step was slower, and her countenance pale and melancholy, till she gradually recovered herself. She had broken off her habit of visiting the Kickwell Pot. It had been a great trial to her to do so; but she had at last firmly made up her mind, and had conquered the singular fascination which drew her thither. She had decided upon the earthly career: she would close her eyes to the immortal one. But the memory of the spirit was not so easily effaced: she mused on its shape, its graceful, swaying elegance of motion, the glow in its wonderful eyes, and felt at times the thrill of its electric touch. It required immense strength of mind to resist the temptation to converse once more with her phantom-lover.
-
-Who that had for a moment contemplated the proud and happy position of Lady Lechester, the observed of all observers, would have credited that such a hankering, such an extraordinary belief, still possessed her mind?
-
-===Chinese===
-光阴飞逝，艾格尼丝手执笔端，忙于在名册上勾画圈点那些有资格获赠婚礼请柬的人选。礼服早已订购妥当。艾格尼丝极其挑剔苛求——哪怕是个纯朴的乡野村姑，一生中也总盼着能由自己做主挑剔这么一回。那么，试想一下要取悦这位塔楼庄园的女主人、不久即将晋身为世上最富有贵妇之人，该是何其艰难。在她眼中无一物堪称尽善尽美：订单一日复一日地被撤换推翻，若非看在那笔即将砸下的滔天巨资面上，那些客商掌柜是断断无法容忍她这般没完没了的任性反复的。
-
-然而，在这一片喧嚣沸腾的筹备声浪中，在这一袭袭绫罗绸缎的光彩间，在这为博欢心而费尽心机安排的一切底下，却悄然潜入了一丝隐忧。艾格尼丝有时会独自退避到自己的私室，一连幽闭数个钟头。每当这般孤处消沉过后，她的步履便愈发沉缓，面容苍白忧悒，直至慢慢恢复常态。她已经戒绝了前往基克韦尔壶（Kickwell Pot）的旧习。做出这般割舍对她而言曾是一场莫大的煎熬考验；但她最终还是痛下决心，克制住了那股将她诱引向该处的奇异魔力。她已决意投身人世间的功名利禄：她要对那超凡不朽的存在阖上双眼。然而那幽灵的身影岂是这般容易磨灭的：她沉思着它的形貌，它那优雅飘逸、轻盈摇曳的举止姿态，它那双神异眼眸中的灼灼光彩，有时甚至仿佛仍能体会到它那如电击般战栗的触碰。要抵御住与她的幽灵情人再度相晤交谈的诱惑，需要何等坚不可摧的心力。
-
-凡是对莱切斯特夫人这般万众瞩目、集尊崇与得意于一身的显赫地位稍作打量之人，谁又能料想得到，这样一种魂牵梦萦的执念、这样一份不可思议的迷信，竟依然牢牢盘踞在她的心头？
-
-===Original===
-Time flew, and there remained but one brief week till the marriage day. Marese was to come to The Towers on the morrow, and stay till the day previous to the ceremony when he was, in obedience to the old etiquette, to sleep at Barnham. For one day only would she be alone at The Towers. Marese came; the hours flew; some little warmth infused itself even into their cold intercourse. Just before dinner he left The Towers for Barnham. After dark, Lady Agnes went out alone, wrapped in her plaid shawl, and made her way to “The Pot.”
-
-The morrow was her wedding-day, yet the old fascination had conquered﻿—she could not resist it. Once more, for the last time, she would look upon the face of that glorious being, and beg his forgiveness. It was May now﻿—beautiful May. The beech trees were covered with foliage, the air was soft and warm, and there was a delicate odour at times of the hawthorn blossom borne upon the gentle breeze. Only in places there was a low white mist, a dew hanging like a light cloud a few feet above the earth. A thin column of such a mist hung over the mouth of “The Pot,” spectral, ghostlike. There had been heavy rains previously, and the river was swollen and turbid. Its roar came up in a sullen hoarse murmur through the narrow tunnel. Over the steep down or cliff there shone one lucent planet﻿—the evening star.
-
-Agnes stole out from among the fern and beech trees, and stood beside the great decaying oak trunk, leaning lightly against it. Before her but two steps was the mouth of “The Pot,” and over it hovered the thin mist.
-
-===Chinese===
-光阴飞逝，距大婚之日仅剩下短短一周。马雷斯定于翌日前来塔楼庄园，盘桓至大典前夕，届时依照古老礼制，他须宿于巴纳姆。唯独那一天，她将独自留在塔楼庄园。马雷斯如期而至；时光飞逝；即便在他们冰冷的往来之间，也不免注入了一丝微妙的暖意。就在晚宴前夕，他离开塔楼庄园前往巴纳姆。夜幕降临之后，艾格尼丝夫人裹着一条苏格兰格子呢披肩，独自走出宅门，径直向“深壶”（The Pot）走去。
-
-明日便是她的大喜之日，然而昔日的魔力终究占了上风——她无法抗拒它的诱惑。再一次，最后一次，她要去瞻仰那位光彩照人的存在的容颜，恳求他的宽恕。时值五月（May）——明媚秀丽的五月。山毛榉郁郁葱葱，空气柔和温煦，和煦的微风中时而送来山楂花清幽淡雅的暗香。唯在某些低洼处，笼罩着一层贴地的白雾，宛如轻盈的云团悬浮在离地数尺之上的露气。在“深壶”的洞口之上，便悬浮着这么一缕纤细的薄雾，若明若暗，恍如鬼魅。先前曾下过几场暴雨，河水暴涨浑浊。它的咆哮穿透狭窄的隧洞，化作沉闷嘶哑的隆隆低鸣回荡而上。在险峻的丘陵绝壁之上，高悬着一颗清辉熠熠的行星——长庚星（the evening star）。
-
-艾格尼丝从羊齿草丛与山毛榉树林中悄然闪出，伫立在那棵巨大的朽坏橡树树干旁，身躯轻轻倚靠着它。距她面前不过两步之遥，便是“深壶”的洞口，洞口上方正缭绕着那一抹轻柔的薄雾。
-
-===Original===
-The old, old fascination fell upon her, the same half unconsciousness of all surrounding things. The star grew dim, the roar of the river receded to an immense distance, and then arose the spirit. What intercourse they had cannot be told: whether she half yielded to the desire to soar above this earthly ball, and stepped forward to his embrace﻿—whether she eagerly implored for pardon for her weakness, dazzled by worldly glory.
-
-The dog Dando had followed her unchidden. He alone of all that had pertained to Aymer and Violet, Agnes had retained. He knew the old path so well. He crouched so still at the foot of the great oak trunk. So quietly, so heedlessly, taking no heed of the figure, the shadow that stole onward in the dark beneath the beech trees﻿—stole forward from trunk to trunk, from bunch of fern to hawthorn bush.
-
-A grey shadow in the form of a man﻿—a crouching, stealthy, gliding approach﻿—yet the dog Dando made no sign. And Agnes stood with arms extended almost over the mouth of “The Pot.” And the grey shadow reached the hollow oak trunk.
-
-In the left hand of this shadow was a *tin whistle*.
-
-===Chinese===
-那古老而久远的魔力再次笼罩了她，她陷入了对周遭一切事物半昏沉的恍惚之中。繁星渐显黯淡，河水的咆哮隐退至辽远的天际，随后，那幽灵冉冉升起。他们之间究竟有何等对话幽会，世人无从知晓：究竟是她半推半就地顺从了超脱尘寰、高飞远举的渴望，迎步向前投向它的怀抱——抑或是因被世俗荣耀晃花了双眼，而急切地为自己的软弱哀求宽恕。
-
-猎犬丹多（Dando）未受斥责，悄然尾随在她身后。在昔日属于埃默与维奥莱特的所有遗存之中，艾格尼丝唯独留下了它。它对这条老路再熟悉不过了。它静静地蜷卧在巨大橡树干的脚下。如此安详，如此漠不关心，全然未曾察觉树丛间的那个人影——那个在山毛榉树下的幽暗中潜行前移的暗影——从一棵树干潜向另一棵树干，从一丛羊齿草潜向一处山楂树丛。
-
-一道人形的灰暗阴影——佝偻着身子，鬼鬼祟祟、无声无息地滑行逼近——然而猎犬丹多却未发出丝毫警示。而艾格尼丝双臂微展，身姿几乎已探悬在“深壶”洞口之上。那道灰暗阴影终于逼近了那棵空心橡树的树干。
-
-在这道阴影的左手里，赫然握着一支*锡哨*（tin whistle）。
 
 ## V / 第五章
 
@@ -4333,6 +6699,150 @@ Meantime Violet was met by Theodore Marese at the railway station; and a message
 一名仆役应铃而入，死死盯着他，脸上浮起一丝冷笑说道：“呵，您的疯病总算发作了。”埃默残存的最后一丝神智，只觉自己嘴里语无伦次、语速飞快地说着什么，却完全辨不清自己吐出的字句。此后，眼前便只剩下一片虚无空白。
 
 与此同刻，维奥莱特在火车站迎候到来的却是西奥多·马雷斯；一则密码电报随即顺着电线电波飞驰传向伦敦的某家会所。马雷斯·巴斯克特终于长舒了一口恶气，盖因那密电译文唯有寥寥数字——“俱已在掌中。”简简单单一句话，却已足矣。
+
+## IX / 第九章
+
+===Original===
+A fashionable London newspaper came out one morning with the statement that a marriage had been arranged in high life, and that preparations were already in progress. J. Marese Baskette, Esq., of Stirmingham, and Lady Agnes Lechester were to be shortly united in holy matrimony. This announcement was of the very greatest value to Marese. Not all the wealth, or reputed wealth he possessed﻿—not even the honour of representing so important a city, could obtain for him the position in society which was secured by an alliance with the blue blood of Lechester. His money affairs wore at once a more roseate aspect.
+
+It was well known that Lady Lechester owned large estates, and they were naturally reported to be even larger than they were. It was whispered abroad that, under careful nursing, certain incumbrances had been paid off, and that the rent-roll was now something extremely heavy even for England, the land of long rent-rolls.
+
+People who had previously fought a little shy of the handsome heir, and asked hard terms to discount his paper, now pressed forward, and were anxious to obtrude their services. At the clubs, persons who had affected to ignore the richest man in the world as a matter of principle, on account of his ignoble descent, now began to acknowledge his existence, and to extend the tips of their aristocratic fingers. It was remembered that the doubts and difficulties which had beset his claim to the vast Stirmingham estate like a dark cloud, had of late in great part cleared away. The family council had “burst up,” and there were really no competitors in the field. Marese Baskette, Esq., in the course of a year or two, so soon as the law affairs could be settled, would be the richest man in the world.
+
+===Chinese===
+一天清晨，一家伦敦（London）上流社交报纸刊出一则启事，宣称上流阶层已促成一桩联姻，且筹备事宜已在紧锣密鼓地进行之中。斯脱明翰（Stirmingham）的J·马雷斯·巴斯克特老爷（J. Marese Baskette, Esq.）与艾格尼丝·莱切斯特夫人（Lady Agnes Lechester）不久便将在神圣的婚礼中喜结连理。这则通告对马雷斯而言委实价值连城。即便倾尽他所拥有的一切财富或传闻中的万贯家资——乃至代表如此一座重镇当选议员的殊荣，都无法为他在上流社会中博得那份唯有与莱切斯特家的蓝血贵胄联姻方能坐稳的尊崇地位。他的财政状况登时呈现出更为乐观向好的气象。
+
+莱切斯特夫人坐拥广袤地产乃是人尽皆知之事，而在坊间传闻中，那些庄园产业自然被夸耀得比实情更为辽阔。外界私下传言，在悉心打理之下，某些债务与抵押负担早已偿清，而如今那份地租名册上的收益之丰厚，即便在英国（England）这片以巨额地租名册著称的国度，亦堪称极其惊人。
+
+先前那些对这位英俊继承人略带避忌、在为其票据贴现时开出苛刻条件之辈，如今皆纷纷趋之若鹜，唯恐不能主动效劳。在各大会所俱乐部里，那些原本自诩出于原则、因其出身微贱而对其视若无睹的阔绰绅士，如今也开始认可这位“世界首富”的存在，并纡尊降贵地伸出他们贵族的指尖。人们纷纷忆起，那曾如乌云般笼罩着他对斯脱明翰庞大地产索赔要求的重重疑虑与障碍，近来大半已烟消云散。家族委员会早已“分崩离析”，放眼四周，已然全无竞争对手。不出这一两年，只要法律纠纷一经了结，马雷斯·巴斯克特老爷便将跃居为全天下最富有的人。
+
+===Original===
+At the clubs they freely discussed his wealth. When realised it would put the Rothschilds, and Coutts, and Barings, and all the other famous names﻿—the Astors of New York and even the princes of India﻿—into the shade.
+
+Stirmingham, the busiest city in England, surrounded with a triple belt of iron furnaces, undermined with hundreds of miles of coal galleries, was it possible to estimate the value of that wonderful place? Why, the estate in the time of old Sternhold Baskette was roughly put at twenty millions sterling﻿—that was thirty years ago or more﻿—what must it be worth now? There really was no calculating it. Suppose he got but one quarter of what he was entitled to﻿—say property worth only five millions﻿—there was a fine thing. What on earth had the ladies been thinking of all these years that they had not secured so rich a prize?
+
+Lady Lechester was not a little envied. County families and others, from whom she had kept aloof for years, overlooked the disrespect, and called upon her with their congratulations. Invitations poured in upon her; the whole county talked of nothing else but Lady Lechester’s wedding; even the great fire was forgotten.
+
+In London circles the name of Agnes Lechester, which from long retirement had almost dropped out of memory, was revived, and the old story of the attachment to the dragoon and his untimely end in the East, was dug up and sent on its way from mansion to mansion. It was nothing but pride that made her refuse poor De Warren who was a handsomer man than Baskette, and came of quite as good a family as her own. However, fortune seemed to favour these creatures﻿—why, she must be five-and-thirty; five-and-thirty, ay, closer on forty; older than Marese﻿—much older.
+
+===Chinese===
+在各家俱乐部里，人们肆无忌惮地评议着他的万贯家财。这笔财富一旦兑现，势必令罗斯柴尔德家族（Rothschilds）、库茨家族（Coutts）、巴林家族（Barings）以及所有其他声名赫赫的巨贾名门——纽约的阿斯特家族（Astors of New York）甚至连印度王公们（princes of India）都黯然失色。
+
+斯脱明翰，全英格兰最繁华忙碌的工业巨邑，四周围绕着三重铁炉火带，地底纵横交错着数百英里长的煤矿坑道，谁又能估量出那方奇迹宝地的真正价值？想当年在老斯特恩霍尔德·巴斯克特（Sternhold Baskette）在世时，那份产业便粗估达两千万英镑之巨——那还是三十余年前的光景——如今又该值多少身价？当真已是无可估量。退一步讲，哪怕他最终只能拿到名下应得份额的四分之一——哪怕仅仅是区区五百万镑的产业——那也已是泼天的富贵了。这些年那些闺秀贵妇们究竟在想些什么，竟让这么一块肥肉旁落至此？
+
+莱切斯特夫人引来了不少人的艳羡。那些被她经年疏远孤立的郡内望族与名门，皆不计前嫌，纷纷登门向她道喜。请柬如雪片般向她飞来；全郡上下茶余饭后除了莱切斯特夫人的大婚之外再无旁的话题；就连先前那场滔天大火也被人们抛到了九霄云外。
+
+在伦敦社交圈里，艾格尼丝·莱切斯特（Agnes Lechester）的名字因长年隐居而早已淡出人们的记忆，如今却再度为人津津乐道；当年她倾心于那位龙骑兵（dragoon）以及对方在东方不幸夭亡的旧事，也被重新翻掘出来，在一座座豪门宅邸间广为流传。当初全因傲慢自负，她才拒绝了可怜的德·沃伦（De Warren）——那人可比巴斯克特英俊得多，门第也丝毫不逊于她自家。然而，造化似乎偏偏眷顾这等尤物——哎呀，她少说也该有三十五岁了；三十五岁，对，都快奔四十了；比马雷斯年长——要年长得多呢。
+
+===Original===
+To Agnes, all the conversation that went on around, and the echo of which reached her, was happiness itself. The intense pride and ambition of her nature, which had partly kept her in retirement, blazed out in all its native vigour. Her step was slow and stately; her manner grew cold and haughty; her conversation distant. When poor old Jenkins’s wife came with the ancient Bible, she bought it, indeed, and put it on the library table, but barely looked at it. Six months before she would have criticised it carefully, and entered a descriptive record of it in the catalogue which she kept with her own hand. Now it was disdainfully tossed upon one side.
+
+A point that was sometimes discussed between these formal and distant lovers was the place of their future residence, and as Lady Lechester hated The Towers, and Marese said that the country house near Stirmingham had of late been closely approached by the coal mines, it was finally settled that they should reside in a mansion near Regent’s Park, which belonged to Lady Lechester, until Marese could build a suitable place. This he announced his intention of doing upon a magnificent scale.
+
+It was singular that old Sternhold, whose life was spent in adding stone to stone and brick to brick, had never contemplated the idea of building himself a palace.
+
+His son determined to surpass all the mansions of England; and the plans, when once they had been decided upon, were sent down to Lady Lechester for her approval. They were placed upon a table in the reception room, so that every visitor who called could not avoid seeing them; and it became one of the pleasures of Agnes’ daily life to point out the beauties of the new mansion, and to show her own sketches for improvements. To such littleness did this once noble and generous nature descend. The Stirmingham estate seemed to be endowed with the power of degrading every character that came into contact with it.
+
+===Chinese===
+对艾格尼丝而言，周遭所议论的一切，以及传入她耳畔的种种回响，本身便是莫大的幸福。她生性中那股强烈的骄傲与野心——昔日正是这股心性在一定程度上促使她避世索居——如今宛如原初的烈焰般炽热喷薄。她的步履从容而威仪；神态愈发冷峻而倨傲；谈吐亦透着疏离。当可怜的老詹金斯（Jenkins）的妻子送来那部古旧的《圣经》时，她固然买下了它，将其搁在书房桌上，却连正眼都未瞧上一眼。若在六个月之前，她定会细致品评考证，并亲笔将详尽的编目记录抄入她珍藏的目录簿中。如今，它却被轻蔑地撇在一旁。
+
+在这对拘谨疏离的情侣之间，有时会商议起日后定居的住所问题；鉴于莱切斯特夫人厌恶塔楼庄园（The Towers），而马雷斯又称斯脱明翰附近的那处乡间宅邸近来已被煤矿坑道步步逼近，两人最终议定，他们暂且定居在莱切斯特夫人名下一处紧邻摄政公园（Regent’s Park）的府邸，直至马雷斯建起一处体面的新居。他宣称打算以宏大奢华的规模营建此宅。
+
+颇为奇特的是，老斯特恩霍尔德穷其一生都在添砖加瓦、聚敛营建，却从未动过为自己构筑一座王宫府邸的念头。
+
+他的儿子却立誓要凌驾于全英格兰所有的宏伟大厦之上；营建图纸一旦敲定，便立即呈送给莱切斯特夫人过目恩准。图纸被摊放在会客室的案几上，教每一位登门拜访的宾客都无法视而不见；向来客指点新邸的精妙绝伦之处，并炫示自己亲手勾勒的改良草图，成了艾格尼丝日常生活中不可或缺的赏心乐事。昔日那般崇高慷慨的性情，竟堕落至这等浅薄狭隘的境地。斯脱明翰的产业仿佛被赋予了某种魔咒，凡与其有所沾染之人，无不心性堕落。
+
+===Original===
+It was understood that Lady Lechester was to lay the first stone of this grand mansion when they returned from the wedding trip. They were to go to Italy, and make excursions in the Mediterranean in Marese’s yacht *Gloire de Dijon*, the name of which he now altered to *Agnes*.
+
+Marese’s life at this time was one long continued triumph. The only danger that had threatened him was crushed; both Aymer and Violet were in safe keeping.
+
+Theodore was still at Stirmingham watching them; perhaps a sterner keeper than Theodore might turn the key upon one or both ere long. He set his teeth firmly with a frown as he thought of that possibility. Marese was not the man to be threatened with impunity. At all events they were quite safe for a good length of time﻿—till long after his marriage. The marriage once over and he feared nothing. No scandal could seriously injure him after that. He should be secured with a triple wall of brass﻿—of wealth, power, position.
+
+===Chinese===
+按照商定，待蜜月旅行归来，便由莱切斯特夫人为这座豪邸奠下第一块基石。他们将前往意大利（Italy），并乘坐马雷斯的“第戎之荣光号”（*Gloire de Dijon*）游艇在地中海（Mediterranean）巡游，马雷斯如今已将这艘游艇更名为“艾格尼丝号”（*Agnes*）。
+
+此时此刻，马雷斯的人生堪称一曲接连不断的胜利凯歌。那唯一的威胁隐患已被彻底碾碎；埃默（Aymer）与维奥莱特（Violet）双双都在万无一失的看管之下。
+
+西奥多（Theodore）仍留在斯脱明翰监视着他们；也许不久之后，一位比西奥多更为冷酷严厉的看守便会将他们中的一人或两人彻底反锁在铁门之后。一念及此，他紧蹙双眉，咬紧了牙关。马雷斯绝非任人威胁而不知报复之辈。无论如何，他们在相当长的一段时期内都是安分可控的——足可撑到大婚之后许久。只要婚礼一过，他便再无所畏惧。自那之后，任何丑闻都无法伤及他分毫。他将受到财富、权力与地位这三重黄铜壁垒的万全庇护。
+
+===Original===
+The property at Stirmingham was falling into his hands like an overripe pear. Let the companies strive how they might, they could no longer discover any pretext to delay its surrender. The American claimants had vanished into the distance﻿—that great dread had departed. He had paid off in hard cash a large share of the claims the building societies made upon him, for expenses they had incurred in improving the property. He had obtained a rule that the remainder of the claims should be discharged by instalments; and as now in a short time he should enjoy almost unlimited credit, there would be no difficulty in raising the necessary sums.
+
+With other societies he had corresponded; with the Corporation he was on the best of terms, having used his influence in Parliament already to pass a private bill of theirs, and they had no legal power to prevent his seizure of his rights. With the rest of his creditors he was not only on good terms﻿—he was pressed to borrow more. Literally he felt himself, as he surveyed his monetary affairs, the richest man in the world.
+
+Another success came to him. He had delivered his maiden speech in the House, and whether it really was clever or appropriate, or whether people were predisposed in his favour, certain it was that it had produced an impression. The papers were full of it; the reviewers considered it an omen of an honourable parliamentary career. It was quoted from one end of the kingdom to the other. His party begun to cast an eye upon him. Here was that rare combination﻿—a rich man with talent. Could they not turn him to account?
+
+Then came the announcement of the engagement with Lechester, and they went a step further, and said something must be done. Something was forthwith done. An office was offered to him﻿—not a high office, nor very remunerative, but still an office; and one only a degree beneath that of a Minister. It was well understood that no man ever filled that post without subsequently becoming a Minister. It was a kind of political cadetship. Marese accepted the office, and wrote to Lady Lechester, who saw in this a new proof of the career in store for her; and he received in reply the warmest note he had hitherto had.
+
+===Chinese===
+斯脱明翰的产业宛如熟透的梨子，正稳稳落入他的掌心。任凭那些公司如何挣扎，也再找不出任何推迟移交的托词。来自美国的索赔人早已烟消云散于虚无之中——那一桩心头巨患已彻底荡平。针对建房互助协会因改良地块而向他索赔的款项，他已用真金白银的现款结清了相当大一部分。他已获准法庭裁定，余下的索赔款项可分期偿付；而眼下用不了多久，他便将坐享几乎无限的信贷额度，筹措所需款项绝非难事。
+
+他与其他协会互通款曲；与市政当局（Corporation）的关系更是如鱼得水，因他早已利用自己在议会（Parliament）的影响力促成了他们的一项私人提案，当局在法律上全无权力阻挠他攫取自身权益。至于其余的债权人，他不仅同他们交情匪浅——对方更是苦苦恳请他多借些款项。当他审视自己的财务账目时，实实在在地感到自己已然是全天下最富有的人。
+
+又一桩捷报纷至沓来。他在下议院（the House）发表了自己的首次演说（maiden speech），且不论这番演说究竟是确有真才实学、恰如其分，还是众人早已对他心存偏爱，可以肯定的是，它在政坛引起了不小的轰动。报章上连篇累牍尽是报道；评论家们将其视为他在议会飞黄腾达的吉兆。从王国的这一端到那一端，他的言论被四处援引。他所属的党派开始对他另眼相看。这实乃世间罕见的珠联璧合——一个兼具才具的巨富之人。他们难道不能好好利用他一番吗？
+
+紧接着便是与莱切斯特结亲的通告出炉，党内高层遂更进一步，认定必须有所动作。动作随即雷厉风行地落实了。朝廷向他授予了一项官职——官阶算不得显赫，薪俸亦不甚丰厚，但终究是一方要职；其地位仅比内阁大臣（Minister）低上一级。众所周知，凡出任过此职之人，无一例外日后皆荣登大臣宝座。这实乃一种通向仕途显达的见习官衔。马雷斯欣然拜领了官职，并修书致莱切斯特夫人，后者从中看到了等待着自己的锦绣前程的又一明证；马雷斯也收到了迄今为止她措辞最为温存热烈的一封回信。
+
+===Original===
+Lastly, he was about to marry into one of the oldest families in England. This marriage was the sure and certain prelude to a coronet; not that he would take it till he had exhausted his powers, and felt it time to retire to the House of Lords. Yet it was this marriage that alone caused any anxiety to Marese. He grew, for him, nervously anxious as the time approached. It certainly was not affection for her personally; it was the extraordinary good fortune which now smiled upon him. Once a gamester﻿—still largely gambling upon the Stock Exchange﻿—he had imbibed a little of the superstition of the race. Hard as he was﻿—cool, self-possessed, and equal to any emergency﻿—there arose in his mind a certain feverish eagerness to get it over; not sufficient to curtail his rest, or cause him to exhibit any outward sign, or even to diminish his glory in his success; but there was just this dash of uncertain bitter in the cup that was rising to his lip. He dared not hurry on the ceremony, knowing Lady Lechester’s temperament too well: he must await the arrival of the date that she herself had fixed.
+
+There was some little difficulty at The Towers as to where the marriage should take place. The church at Bury Wick was the natural resort, easiest of access, and nearest; but Agnes, even in her pride and self-will, could not altogether make up her mind to be married in that church. The memory of the wedding-party so strangely and fearfully interrupted there, had not yet died away. It would seem like a bad omen to be married there.
+
+Barnham was so far, and the vicar a Low Churchman, and not to her taste. Marese suggested Stirmingham: but no, that would not do. My lady would be married from her own ancestral Towers; and finally hit upon the plan of resuscitating the ancient family chapel at The Towers, and having the ceremony performed in it. This could be done by a special licence: which, of course, was no obstacle. It was true that she disliked and even hated The Towers; but the pride of family and long descent overcame that feeling. She would be married in the old chapel. Accordingly, workmen were sent for, and the sound of hammer and plane resounded through the place. The chapel, disused ever since the Lechesters left the Church of Rome﻿—about a century ago﻿—was completely renovated, cleaned, painted, gilded, and adorned in every possible manner.
+
+===Chinese===
+最后，他即将迎娶全英格兰最古老的贵族门第之一。这桩婚事毫无疑问正是获封贵族冠冕（coronet）的确凿前奏；倒不是说他会在竭尽所能之前接受爵位，唯有待到功成名就、适宜退居上议院（House of Lords）之时方会受封。然而，正是这桩婚姻，成了唯一能让马雷斯心生焦虑的隐忧。随着佳期临近，向来沉得住气的他也破天荒地焦虑不安起来。这自然绝非出于对她个人的倾心爱慕；而是由于眼前垂青于他的好运实在太过非同寻常。他曾是个赌徒——如今依然在证券交易所（Stock Exchange）大肆投机下注——不免沾染了赌徒一族特有的迷信心理。尽管他为人冷酷绝情、沉着自若，且足以应付任何突发变故，心底仍油然升起一种期盼早早了结此事的狂热急迫；这倒不至于剥夺他的安歇，亦未教他流露出半点蛛丝马迹，甚至丝毫不曾折损他在辉煌胜利中的荣耀；然而在举至唇边的美酒佳酿中，偏偏掺杂了这么一抹难以名状的苦涩。他深知莱切斯特夫人的脾性，不敢擅自催促婚礼提速：他唯有静候由她亲自择定的吉日来临。
+
+在塔楼庄园，关于大婚究竟该在何处举行，曾引发过一番小小的龃龉。伯里威克（Bury Wick）的教堂本是最顺理成章的选择，道路最为平坦，路程也最近；然而艾格尼丝即便生性骄傲执拗，也终究下不定决心在那座教堂完婚。昔日那场婚礼盛典在那里遭遇如此离奇可怖的中断，阴影至今尚未消散。若在那里举行婚礼，未免显得像是一个不祥的凶兆。
+
+巴纳姆（Barnham）路途遥远，且当地的主任牧师是个低教会派（Low Churchman），殊不合她的心意。马雷斯提议在斯脱明翰成婚：然而不行，这万万不可。夫人执意要从自己祖传的塔楼庄园出阁成婚；最终，她想出了一个法子：重新启用塔楼庄园内那座古老的家族小礼拜堂，并在其中举行大礼。这只需申领一份特许结婚证（special licence）即可办到：这自然构不成任何阻碍。固然她厌嫌甚至痛恨塔楼庄园；但家族的骄傲与渊源久远的门第压倒了这层嫌恶。她定要在老礼拜堂里完婚。于是，工匠们被延请而来，铁锤与木刨的声响回荡在庄园各处。自莱切斯特家族脱离罗马教会（Church of Rome）以来——大约在一个世纪前——便一直荒废的小礼拜堂，如今被彻头彻尾地翻修一新、洒扫除尘、粉刷油漆、镀上金箔，极尽一切所能装点得富丽堂皇。
+
+===Original===
+Time flew, and Agnes’ pen was busy in marking the list of names of those who were eligible to receive an invitation to the marriage. The dresses were ordered. Agnes was very hard to please﻿—even a simple village maiden likes to exercise her choice for that once in her life. Judge, then, of the difficulty of pleasing the mistress of The Towers, soon to be the richest lady in the world. Nothing was good enough: the orders were countermanded day after day, and nothing but the enormous sums that were to be expended could have reconciled the tradesmen to her incessant caprices.
+
+Yet through all this loud sound of preparation, through all this silk and satin, through everything that could be devised to make the heart content, there penetrated a trouble. Agnes would at times retire to her private room, and remain secluded for hours. After these solitary fits her step was slower, and her countenance pale and melancholy, till she gradually recovered herself. She had broken off her habit of visiting the Kickwell Pot. It had been a great trial to her to do so; but she had at last firmly made up her mind, and had conquered the singular fascination which drew her thither. She had decided upon the earthly career: she would close her eyes to the immortal one. But the memory of the spirit was not so easily effaced: she mused on its shape, its graceful, swaying elegance of motion, the glow in its wonderful eyes, and felt at times the thrill of its electric touch. It required immense strength of mind to resist the temptation to converse once more with her phantom-lover.
+
+Who that had for a moment contemplated the proud and happy position of Lady Lechester, the observed of all observers, would have credited that such a hankering, such an extraordinary belief, still possessed her mind?
+
+===Chinese===
+光阴飞逝，艾格尼丝手执笔端，忙于在名册上勾画圈点那些有资格获赠婚礼请柬的人选。礼服早已订购妥当。艾格尼丝极其挑剔苛求——哪怕是个纯朴的乡野村姑，一生中也总盼着能由自己做主挑剔这么一回。那么，试想一下要取悦这位塔楼庄园的女主人、不久即将晋身为世上最富有贵妇之人，该是何其艰难。在她眼中无一物堪称尽善尽美：订单一日复一日地被撤换推翻，若非看在那笔即将砸下的滔天巨资面上，那些客商掌柜是断断无法容忍她这般没完没了的任性反复的。
+
+然而，在这一片喧嚣沸腾的筹备声浪中，在这一袭袭绫罗绸缎的光彩间，在这为博欢心而费尽心机安排的一切底下，却悄然潜入了一丝隐忧。艾格尼丝有时会独自退避到自己的私室，一连幽闭数个钟头。每当这般孤处消沉过后，她的步履便愈发沉缓，面容苍白忧悒，直至慢慢恢复常态。她已经戒绝了前往基克韦尔壶（Kickwell Pot）的旧习。做出这般割舍对她而言曾是一场莫大的煎熬考验；但她最终还是痛下决心，克制住了那股将她诱引向该处的奇异魔力。她已决意投身人世间的功名利禄：她要对那超凡不朽的存在阖上双眼。然而那幽灵的身影岂是这般容易磨灭的：她沉思着它的形貌，它那优雅飘逸、轻盈摇曳的举止姿态，它那双神异眼眸中的灼灼光彩，有时甚至仿佛仍能体会到它那如电击般战栗的触碰。要抵御住与她的幽灵情人再度相晤交谈的诱惑，需要何等坚不可摧的心力。
+
+凡是对莱切斯特夫人这般万众瞩目、集尊崇与得意于一身的显赫地位稍作打量之人，谁又能料想得到，这样一种魂牵梦萦的执念、这样一份不可思议的迷信，竟依然牢牢盘踞在她的心头？
+
+===Original===
+Time flew, and there remained but one brief week till the marriage day. Marese was to come to The Towers on the morrow, and stay till the day previous to the ceremony when he was, in obedience to the old etiquette, to sleep at Barnham. For one day only would she be alone at The Towers. Marese came; the hours flew; some little warmth infused itself even into their cold intercourse. Just before dinner he left The Towers for Barnham. After dark, Lady Agnes went out alone, wrapped in her plaid shawl, and made her way to “The Pot.”
+
+The morrow was her wedding-day, yet the old fascination had conquered﻿—she could not resist it. Once more, for the last time, she would look upon the face of that glorious being, and beg his forgiveness. It was May now﻿—beautiful May. The beech trees were covered with foliage, the air was soft and warm, and there was a delicate odour at times of the hawthorn blossom borne upon the gentle breeze. Only in places there was a low white mist, a dew hanging like a light cloud a few feet above the earth. A thin column of such a mist hung over the mouth of “The Pot,” spectral, ghostlike. There had been heavy rains previously, and the river was swollen and turbid. Its roar came up in a sullen hoarse murmur through the narrow tunnel. Over the steep down or cliff there shone one lucent planet﻿—the evening star.
+
+Agnes stole out from among the fern and beech trees, and stood beside the great decaying oak trunk, leaning lightly against it. Before her but two steps was the mouth of “The Pot,” and over it hovered the thin mist.
+
+===Chinese===
+光阴飞逝，距大婚之日仅剩下短短一周。马雷斯定于翌日前来塔楼庄园，盘桓至大典前夕，届时依照古老礼制，他须宿于巴纳姆。唯独那一天，她将独自留在塔楼庄园。马雷斯如期而至；时光飞逝；即便在他们冰冷的往来之间，也不免注入了一丝微妙的暖意。就在晚宴前夕，他离开塔楼庄园前往巴纳姆。夜幕降临之后，艾格尼丝夫人裹着一条苏格兰格子呢披肩，独自走出宅门，径直向“深壶”（The Pot）走去。
+
+明日便是她的大喜之日，然而昔日的魔力终究占了上风——她无法抗拒它的诱惑。再一次，最后一次，她要去瞻仰那位光彩照人的存在的容颜，恳求他的宽恕。时值五月（May）——明媚秀丽的五月。山毛榉郁郁葱葱，空气柔和温煦，和煦的微风中时而送来山楂花清幽淡雅的暗香。唯在某些低洼处，笼罩着一层贴地的白雾，宛如轻盈的云团悬浮在离地数尺之上的露气。在“深壶”的洞口之上，便悬浮着这么一缕纤细的薄雾，若明若暗，恍如鬼魅。先前曾下过几场暴雨，河水暴涨浑浊。它的咆哮穿透狭窄的隧洞，化作沉闷嘶哑的隆隆低鸣回荡而上。在险峻的丘陵绝壁之上，高悬着一颗清辉熠熠的行星——长庚星（the evening star）。
+
+艾格尼丝从羊齿草丛与山毛榉树林中悄然闪出，伫立在那棵巨大的朽坏橡树树干旁，身躯轻轻倚靠着它。距她面前不过两步之遥，便是“深壶”的洞口，洞口上方正缭绕着那一抹轻柔的薄雾。
+
+===Original===
+The old, old fascination fell upon her, the same half unconsciousness of all surrounding things. The star grew dim, the roar of the river receded to an immense distance, and then arose the spirit. What intercourse they had cannot be told: whether she half yielded to the desire to soar above this earthly ball, and stepped forward to his embrace﻿—whether she eagerly implored for pardon for her weakness, dazzled by worldly glory.
+
+The dog Dando had followed her unchidden. He alone of all that had pertained to Aymer and Violet, Agnes had retained. He knew the old path so well. He crouched so still at the foot of the great oak trunk. So quietly, so heedlessly, taking no heed of the figure, the shadow that stole onward in the dark beneath the beech trees﻿—stole forward from trunk to trunk, from bunch of fern to hawthorn bush.
+
+A grey shadow in the form of a man﻿—a crouching, stealthy, gliding approach﻿—yet the dog Dando made no sign. And Agnes stood with arms extended almost over the mouth of “The Pot.” And the grey shadow reached the hollow oak trunk.
+
+In the left hand of this shadow was a *tin whistle*.
+
+===Chinese===
+那古老而久远的魔力再次笼罩了她，她陷入了对周遭一切事物半昏沉的恍惚之中。繁星渐显黯淡，河水的咆哮隐退至辽远的天际，随后，那幽灵冉冉升起。他们之间究竟有何等对话幽会，世人无从知晓：究竟是她半推半就地顺从了超脱尘寰、高飞远举的渴望，迎步向前投向它的怀抱——抑或是因被世俗荣耀晃花了双眼，而急切地为自己的软弱哀求宽恕。
+
+猎犬丹多（Dando）未受斥责，悄然尾随在她身后。在昔日属于埃默与维奥莱特的所有遗存之中，艾格尼丝唯独留下了它。它对这条老路再熟悉不过了。它静静地蜷卧在巨大橡树干的脚下。如此安详，如此漠不关心，全然未曾察觉树丛间的那个人影——那个在山毛榉树下的幽暗中潜行前移的暗影——从一棵树干潜向另一棵树干，从一丛羊齿草潜向一处山楂树丛。
+
+一道人形的灰暗阴影——佝偻着身子，鬼鬼祟祟、无声无息地滑行逼近——然而猎犬丹多却未发出丝毫警示。而艾格尼丝双臂微展，身姿几乎已探悬在“深壶”洞口之上。那道灰暗阴影终于逼近了那棵空心橡树的树干。
+
+在这道阴影的左手里，赫然握着一支*锡哨*（tin whistle）。
 
 ## X / 第十章
 
@@ -5775,2513 +8285,3 @@ Violet and Aymer once a year visit The Place and the tomb of poor Jason. They ha
 斯脱明翰市政法团（Corporation of Stirmingham）在经历了无数轮法庭交锋与唇枪舌剑之后，最终不得不被迫正式承认了她的继承产权。经由权威仲裁裁决，市政法团须在十年期限内（10 年），每年向维奥莱特支付八千镑款项（每年 8000 镑）；待十年期满之后，则须按永久地租（perpetual ground rent）的形式，每年向她本人及其法定继承人永久给付一万镑（每年 10000 镑）。各大公司如今尚在负隅顽抗、僵持不下，但争执的焦点不过是它们依照同等方式所需分摊的具体数额而已；它们最终必将乖乖妥协达成和解协议。维奥莱特由此得以坐享一笔极为可观的丰厚年金，而其在法律上特别声明保留的全部产权权益亦丝毫不受削弱妥协。她从未忘却可怜的老园丁詹金斯（Jenkins），正是老人的那部《圣经》为阿瑟·西博尔德的完婚登记册提供了至关重要的铁证线索。这位饱经沧桑的老人经年累月所受的苦难终于得到了丰厚补偿——他的牢狱刑期在届满之日如期结束。他与妻子如今安居在普莱斯庄园的那间旧农舍里，像往昔岁月那样精心侍弄着满园的花木，在维奥莱特所赐予的优渥年金与丰饶给养中安度舒心惬意的晚年。
 
 维奥莱特与埃默每年都会重返普莱斯庄园一次（每年 1 次），专程祭扫凭吊可怜的杰森之墓。他们如今在坦布里奇韦尔斯（Tunbridge Wells）置办了一座优雅的府邸宅第，但更多时候则是同福尔克一道，流连客居在埃默魂牵梦萦的挚爱之城佛罗伦萨（Florence）。他们深深眷恋着普莱斯庄园那栋历经沧桑的老宅，却终究不愿长居在一处处处都能勾起那般凄风苦雨与阴森回忆的伤心地。
-
-## Book I Facts / 第一卷：事实
-
-## I / 第一章
-
-===Original===
-It is not generally known that the mighty city of Stirmingham owes its existence to a water-rat. Stirmingham has a population of half a million, and is the workshop of the earth. It is a proud city, and its pressmen have traced its origin back into the dim vista of the past, far before Alfred the Great’s time, somewhere in the days of those monarchs who came from Troy, and whose deeds Holinshed so minutely chronicles.
-
-But this is all trash and nonsense, and is a cunning device of the able editors aforesaid, who confound﻿—for their own purposes﻿—the city proper with the tiny hamlet of Wolf’s Glow. This little village or cluster of houses, which now forms a part, and the dirtiest part, of the city, can indeed be traced through Hundred Rolls, Domesday Book, and Saxon Charters, almost down to the time of the Romans. But Stirmingham, the prosperous and proud Stirmingham, which thinks that the world could not exist without its watches and guns, its plated goods, its monster factories and mills, which sends cargoes to Timbuktu, and supplies Java and Malabar with idols﻿—this vast place, whose nickname is a byword for cheating, for fair outward show and no real solidity, owes its existence to a water-rat. This is a fact. And it happened in this way.
-
-Once upon a time there was a wide expanse of utterly useless land, flat as this sheet of paper, without a trace of subsoil or any kind of earth in which so much as a blade of grass could grow. It was utterly dry and sterile﻿—not a tree nor a shrub to shelter a cow or a horse, and all men avoided it as a waste and desolate place. It was the very abomination of desolation, and no one would have been surprised to have seen satyrs and other strange creatures diverting themselves thereon. Around one edge of this plain there flowed a brook, so small that one could hardly call it by that name. A dainty lady from Belgravia could have easily stepped across it without soiling the sole of her boot.
-
-===Chinese===
-鲜有人知的是，斯脱明翰（Stirmingham）这座巍然巨邑的肇建与存续，竟源于一只水鼠。斯脱明翰坐拥五十万人口，号称“世界工场”。这座城市向来不可一世，城里的报人更将其起源一路溯回渺远昏暗的悠悠往昔，远至阿尔弗雷德大帝（Alfred the Great）之前，直抵那些远自特洛伊（Troy）渡海而来的君王在位的岁月——关于那些君王的赫赫事迹，霍林谢德（Holinshed）的《编年史》中曾有详尽无遗的记载。
-
-但这全然是一派胡言与鬼话，不过是前述那些精明的主编们耍弄的狡黠伎俩；他们为了自身不可告人的盘算，故意将城市本体与“狼辉地”（Wolf’s Glow）这个弹丸村落混为一谈。这一小片如今沦为该市一部分、且是最肮脏地带的村落屋舍，其渊源确可循着《百户册》（Hundred Rolls）、《末日审判书》（Domesday Book）与《撒克逊特许状》（Saxon Charters），一路追溯至几乎近乎罗马统治的时代。但斯脱明翰——那座繁华煊赫、不可一世的斯脱明翰，自以为若少了它的钟表与枪械、镀银器皿、庞然耸立的工厂与作坊，世界便无法运转；它将一船船货物远销廷巴克图（Timbuktu），为爪哇（Java）和马拉巴尔（Malabar）供应各色神像偶像——这处绰号成了招摇撞骗、金玉其外而全无实物之代名词的庞然之地，其发端确实全拜一只水鼠所赐。此乃无可辩驳的史实。而事情的原委是这样的。
-
-从前，这里曾是一大片毫无用处的荒地，如这张纸面般平坦，既无半点底土，也没有任何能长出哪怕一根草的土壤。这里干旱贫瘠到了极点——没有一棵树，也没有一丛能为牛马遮阳避风的灌木，人人皆视其为荒芜不毛之地而避之唯恐不及。此地堪称彻头彻尾的“荒凉之可憎”，即便有人看见萨堤尔（satyrs）或其他怪异精怪在上面嬉戏欢闹，也绝不会感到惊奇。沿着这片平原的一侧边缘，流淌着一条细微得让人几乎不配唤作小溪的涓流。来自贝尔格拉维亚（Belgravia）的娇贵淑女，甚至无需弄脏靴底，便能毫不费力地一步跨过。
-
-===Original===
-At one spot beside this brook there grew a willow tree. This tree was a picture in itself, and would have made the fortune of any artist who would have condescended to make a loving study of it. The trunk had been of very large size, but now resembled a canoe standing upon end, for nearly one half had decayed, and the crumbling wood had disappeared, leaving a hollow stem. The stem was itself dead and decaying, except one thin streak of green, up which the golden sap of life still ran, and invigorated the ancient head of the tree to send forth yellow buds and pointed leaves. Up one side of the hollow trunk an ivy creeper had climbed to the top, and was fast hanging festoons from bough to bough.
-
-In the vast mass of decaying wood at the top or head of the tree a briar had taken root﻿—its seed no doubt dropped by some thrush﻿—and its prickly shoots hung over and drooped to the ground in luxuriance of growth. The hardy fern had also found a lodging here, and its dull green leaves, which they say grow most by moonlight, formed a species of crown to the dying tree.
-
-This willow was the paradise of such birds as live upon insects, for they abounded in the decaying wood; and at the top a wild pigeon had built its nest. As years went by, the willow bent more and more over the brook. The water washing the soil out from between its roots formed a hollow space, where a slight eddy scooped out a deeper hole, in which the vermillion-throated stickleback or minnow disported and watched the mouth of its nest. This eddy also weakened the tree by undermining it at its foundation. The ivy grew thicker till it formed a perfect bush upon the top, and this in the winter afforded a hold for the wind to shake the tree by. The wind would have passed harmlessly through the slender branches, but the ivy, even in winter, the season of storms, left something against which it could rage with effect. Finally came the water-rat.
-
-===Chinese===
-在这条小溪旁的某处，生长着一棵柳树。这棵树本身便如一幅绝妙的图画，倘若有哪位画家肯纡尊降贵、饱含深情地为它细细作一幅习作，定能借此名利双收。树干从前甚是粗壮，如今却像一艘竖立起来的独木舟，因为将近一半的树身已经腐朽，碎裂的朽木早已化去，只留下一副空心树干。树干本身早已枯槁败坏，唯独残留着一缕纤细的绿纹，金黄的生命汁液仍循着它向上流淌，滋养着老树苍迈的树冠，抽吐出嫩黄的芽苞与尖细的柳叶。一株常春藤顺着空心树干的一侧攀援直上树梢，转眼已在枝柯之间垂挂起一道道翠绿的花环彩绦。
-
-在树梢或树冠那一大堆朽木之中，一丛野蔷薇生下了根——它的种子无疑是某只鸫鸟落下的——带刺的枝条蓬勃繁茂，垂挂下来，直拖到地面。坚韧的野蕨也在这里觅得了一处安身之所，相传在月光下生长最盛的暗绿色蕨叶，宛如一顶王冠，覆在这棵垂死的古木之上。
-
-这棵柳树是以昆虫为食之鸟雀的天堂，因朽木中滋生着无数虫豸；而在树顶，一只野鸽筑起了巢穴。岁月流转，柳树越来越向小溪倾斜。溪水冲刷淘尽了根须间的泥土，冲出一个凹陷的空隙，一圈微弱的回流又淘挖出一个更深的水洼，红喉刺鱼或鲦鱼在其中嬉戏游弋，守望着自己的巢口。这股回流掏空了树底根基，令古树愈发衰弱。常春藤越长越密，在树顶汇成了一大蓬茂密的绿丛；到了冬日，这丛藤蔓恰好成了狂风撼动大树的着力点。原本朔风只会穿过纤细光秃的枝柯，造不成什么损伤，但常春藤纵在风暴肆虐的严冬依旧枝叶繁密，恰好让狂风有了肆虐发威的着力处。最终，水鼠登场了。
-
-===Original===
-If Stirmingham objects to owe its origin to a water-rat, it may at least congratulate itself upon the fact that it was a good old English rat﻿—none of your modern parvenu, grey Hanoverian rascals. It was, in fact, before the Norwegian rat, which had been imported in the holds of vessels, had obtained undisputed sway over the country. It had, however, already driven the darker aboriginal inhabitants away from the cultivated places to take refuge in the woods and streams. It is odd that in the animal kingdom also, even in the rat economy, the darker hued race should give way to the lighter. However, as in Stirmingham the smoke is so great that the ladies when they walk abroad carry parasols up to keep the blacks from falling on and disfiguring their complexion, there can after all be no disgrace in the water-rat ancestry.
-
-This dark coloured water-rat, finding his position less and less secure at the adjacent barn on account of the attacks of the grey invaders, one fine day migrated, with Mrs. Rat and all the Master and Missy rats, down to the stream. Peeping and sniffing about for a pleasant retreat, he chose the neighbourhood of the willow tree. I cannot stay here to discuss whether or no he was led to the tree by some mystic beckoning hand﻿—some supernatural presentiment; but to the tree he went, and Stirmingham was founded. Two or three burrows﻿—small round holes﻿—sufficed to house Mr. Rat and his family, but these ran right under the willow, and of course still further weakened it.
-
-In course of time the family flourished exceedingly, and Mr. Rat became a great-great-great-grandpapa to ever so many minor Frisky Tails. These Frisky Tails finding the ancient quarter too much straightened for comfort, began to scratch further tunnels, and succeeded pretty well in opening additional honeycombs, till presently progress was stayed by a root of the tree. Now they had gnawed through and scratched away half a dozen other roots, and never paused to sniff more particularly at this than the others. But it so happened that this root was the one which supplied the green streak up the trunk of the tree with the golden sap of life drawn by mysterious chemical processes from the earth. Frisky Tails gnawed this root asunder, and cut off the supply of sap. The green streak up the trunk withered and died, and the last stay of the willow was gone. It only remained for the first savage southwester of winter to finish the mischief.
-
-===Chinese===
-倘若斯脱明翰不甘心将自己的发端归咎于一只水鼠，它至少大可自我宽慰：那可是地地道道的古老英格兰耗子——绝非如今那些暴发户般的汉诺威（Hanoverian）灰鼠无赖。事实上，那是在外来货船船舱里随船载入的挪威鼠（Norwegian rat）尚未在全国取得无可争议之统治地位的时代。然而，这些灰鼠当时已经将毛色较暗的本土土著鼠类逐出了耕作熟地，迫使它们逃入树林和溪流间避难。说来古怪，在动物王国之中，甚至在耗子社会的生息繁衍里，毛色较深的一族竟也须让位给较浅的一族。不过，鉴于斯脱明翰城内烟尘遮天蔽日，夫人们出门时都得撑着阳伞，以免煤灰黑斑落下来毁了容颜面色，认一只水鼠作始祖，终究也算不得什么丢人现眼的事。
-
-这只毛色暗黑的水鼠，由于灰鼠入侵者的频频侵扰，发觉自己在邻近谷仓的处境日渐堪忧，于是在一个风和日丽的日子，带着耗子太太以及所有的小少爷、小千金耗子们，举家迁徙到了溪边。它探头探脑、四处嗅探，想寻一处称心合意的避风港，最终选定了那棵柳树近旁。我在此无暇细论它是否受到了某只神秘之手的冥冥指引，抑或领悟了某种超自然的预兆；但它确实奔着那棵树去了，而斯脱明翰便就此奠定了基石。两三个地洞——小巧的圆形窟窿——便足以容纳耗子先生一家老小；但这些洞穴径直穿凿在柳树根部下方，自然而然地让老树的根基愈加动摇脆弱。
-
-岁月推移，耗子一家人丁兴旺、极度繁衍，耗子先生也成了无数条小“欢尾鼠”（Frisky Tails）的高高高祖父。这些欢尾鼠发觉祖传的老窝过于逼仄狭窄、住着憋屈，便开始向更深处刨挖地道，颇为顺当地开辟出一片片如蜂窝般的连环新穴，直到前路被大树的一道根须挡住。在此之前，它们早已咬断并刨开了半打其他的根须，对眼前这根也并未格外凑近嗅一嗅、另眼相看。可偏偏正是这截树根，通过玄妙的化学机理自大地吸取生命的金色汁液，供给着树干上那缕仅存的绿纹。欢尾鼠一口气将这根树根啃噬咬断，彻底断绝了汁液的供给。树干上的那缕绿纹随之枯萎凋亡，柳树最后的生机与依凭荡然无存。眼下万事俱备，只消入冬后第一场凶猛暴烈的西南大风，便能让大祸彻底落定。
-
-===Original===
-The southwester came, and over went the trunk, crash across the brook. At first this was very awkward for the rats, as thereby most of their subterranean dwellings became torn up and exposed. But very soon a geological change occurred.
-
-The tree had fallen obliquely across the stream, and its ponderous head, or top, choked up the bed, or very nearly. The sand and small sticks, leaves, and so on, brought down by the current, filled up the crevices left by the tree, and a perfect dam was formed.
-
-Now, as stated before, the ground thereabout was nearly level, and so worthless in character that no man ever troubled his head about it. No one came to see the dam or remove it. The result was the brook overflowed, and then finding this level plateau, instead of eating out a new channel, it spread abroad, and formed first a good-sized puddle, then a pond, then something like a flood, and, as time went by, a marsh. This marsh extended over a space of ground fully a mile long, and altogether covered some nine hundred acres.
-
-The rats, sagacious creatures, instead of deserting their colony, showed that they possessed that species of wisdom which the Greek sage said was superior to all other knowledge﻿—namely, the knowledge how to turn an evil to a good. Exploring this shallow lake which their carelessness had caused, they found several places still unsubmerged﻿—islands, in fact. To one of these they swam, dug out new catacombs, and being now quite safe from interruption, and protected upon all sides, the Malthusian laws of population had full play, and soon proved its force, for the whole place swarmed with them. The axiom, however, that at the very point when empires are apparently most prosperous, their destruction is near at hand, to some extent applied even to the dominion of the water-rat. They were no longer to be the sole undisturbed possessors.
-
-===Chinese===
-西南风咆哮而至，树干轰然倾倒，哗啦一声横截在小溪之上。起初，这让水鼠们狼狈不堪，因为它们大部分地下巢穴因此被生生掀翻撕裂，暴露无遗。但很快，一场地貌巨变悄然降临。
-
-倒下的树木斜横跨过溪流，其沉重庞大的树梢冠顶将河床彻底堵死，或者说几乎完全壅塞。水流挟带而下的泥沙、细枝、枯叶等杂物，填塞了树身留下的道道缝隙，一道天然完备的拦水坝就此筑成。
-
-前文已述，那一带的地势平坦齐整，且性质极为低劣不毛，根本无人愿意费心思去理睬。没人前来查看这道拦水坝，更没人去动手清除它。结果溪水泛滥漫溢，在这平缓的原野上，水流并未冲刷出新的河道，而是向四野漫溢开去，先是形成了一处颇具规模的水洼，继而化为池塘，接着宛若洪泛，随着岁月流逝，演变成了一片沼泽。这片沼泽绵延足有一英里之长，总计吞没了约九百英亩的土地。
-
-水鼠这种精明聪慧的生灵，不仅没有弃聚落而逃，反而展现出古希腊贤哲所言超越一切知识的绝高智慧——即化祸为福的本领。它们四下勘探起自己粗心大意所造成的这片浅水湖泊，发觉尚有数处未被水淹没的高地——实则就是一座座小岛。它们游向其中一座小岛，挖掘出崭新的地下迷宫；如今它们四面受水环护，彻底免受外界惊扰，马尔萨斯人口论（Malthusian laws of population）得以毫无保留地施展其效力，并迅速显现出其巨大威力——不多时，整片天地便全被密密麻麻的水鼠所占据。然而，正如那句古老格言所云：凡帝国表面上最为鼎盛之时，其衰亡覆灭便已迫在眉睫；这一定律在某种程度上甚至也应验在了水鼠的王国之上。它们注定无法再做此地独一无二、高枕无忧的主人了。
-
-===Original===
-Arguing *a priori*, one would have concluded that if this waste land was worthless before, now it was a marsh, and miasmatic vapours arose from it, it would be still more avoided. But the facts were exactly opposite. So soon as ever the water had spread over the level plain, and had well soaked into the sterile soil, there began to spring up tough aquatic grasses, commonly called bull-polls, from a supposed resemblance between their tangled appearance and the rough hair that hangs over the poll of a bull.
-
-These grasses are gregarious﻿—that is to say, they prefer to grow in huge bunches. Each bunch increasing year after year, forms in time a small hillock or tuft, and, the roots spreading and spreading, these hillocks of grass almost covered the lake, leaving only narrow channels of water between. Upon these innumerable frogs and toads crawled up out of the water, and they were the chosen resorts of newts.
-
-In summer time the blue dragonfly wheeled in mazes over them, or, while settled on the stiff blades of grass, looked like a species of blossom. The current of the brook brought down seeds, and soon the tall reed began to rear its slender stem, and rustle its feathery head in the breeze. The sedges came also, and fringed the marsh with a border of green.
-
-Meantime, the root which the rats had gnawed asunder beneath the ancient willow tree, felt the power of spring, and made one more effort. Freed from the incubus of the dead trunk, it threw out a shoot of its own. From this shoot there proceeded other shoots; and, in short, after a while the islands in the marsh became covered with willow trees and osier-beds. The reeds grew apace, and by the time the islands were clothed with willow, the rest of the marsh was occupied by them, saving only the fringe of sedge, and the almost immortal bull-polls, which were as tough as leather, and which nothing could kill.
-
-Now, also, animal life began to people the once-deserted waste. With the sedges came the sedge-warblers; with the willows came the brook-sparrows; and above all, came the wildfowl. The heron stalked to and fro between the bull-polls; the ducks swam in and out; the moorhens took up their residence; and in winter the widgeons and snipes visited the place in myriads.
-
-===Chinese===
-依*先验*（*a priori*）之理推断，人们本会断定：若这片荒地先前尚属毫无价值之所，那么如今化为沼泽、瘴气蒸腾弥漫，理当更加为人所避忌。然而事实却截然相反。水流一旦漫过平旷的原野，将贫瘠的泥土彻底浸透，地里便开始萌生出一种坚韧的水生野草，俗称“牛头草”（bull-polls），因其纠结蓬乱的外观酷似公牛头顶披散的粗硬毛发而得名。
-
-这种水草喜群生——也就是说，它们惯于成大簇大丛地生长。每一丛水草年复一年地扩张滋长，日久便隆起成一座小小的草丘或草墩，加之根须不断向外蔓延延展，这一座座草墩几乎布满了整片水面，仅在中间留下一道道狭窄的水道。无数蛙类与蟾蜍从水中爬将上来盘踞其上，这里也成了蝾螈绝佳的聚集乐土。
-
-到了夏季，蓝色的蜻蜓在草丛上方宛若迷宫般盘旋穿梭，停歇在挺拔坚硬的草叶上时，恍如一朵朵盛开的花葩。溪流冲刷带来各种草籽，不久，高耸的芦苇便昂起修长的茎秆，在微风中沙沙摇曳着羽毛般的花穗。苔草也接踵而至，为这片沼泽镶上了一圈碧绿的花边。
-
-与此同时，古老柳树下方那截被水鼠咬断的残根，感应到了春回大地的生机，做出了最后一次奋力拼搏。摆脱了枯死树干的沉重重压，它萌发出了自己的新芽。由这一根幼芽又衍生出无数分枝；总而言之，未消多时，沼泽中的一座座岛屿便全被柳树与杞柳丛所覆蔽。芦苇飞速生长，待到诸岛尽被柳林掩映之时，沼泽的其余水域也已全被芦苇占领，唯独留下了外缘的一圈苔草，以及那坚韧如皮革、任凭何物都无法磨灭、近乎不死不灭的牛头草。
-
-此刻，飞禽走兽也开始在这片一度荒僻的废土上繁衍栖居。伴随着苔草的滋生，水蒲苇莺翩跹而至；伴随着柳树的繁茂，溪雀如影随形；最引人注目的，则是各类水禽野鸟的大举迁临。苍鹭在牛头草墩间来回踱步；野鸭在水面进出游弋；黑水鸡在此安家落户；到了严冬，赤颈鸭与沙锥鸟更是不计其数、成群结队地光临此地。
-
-===Original===
-It was now time for man. And man came. He came first in the person of here and there a cotter, who cut himself a huge bundle of reeds for fuel, to mend his thatch, or litter his pig; then in the person of the poacher﻿—if it could be called poaching to hunt where no one preserved﻿—who, with long-barrelled gun, brass-fitted and flint-locked, brought down half a dozen ducks at once, and then waded in after them.
-
-One day a travelling gypsy tribe came by, and encamped for the night close to the marsh. In this tribe there was a man who, in his way, possessed the genius of Alexander the Great. Alexander chancing to pass a landlocked harbour utterly neglected, saw at a glance its capabilities, and built a city which is renowned to this day.
-
-This gypsy fellow, who was only a gypsy by marriage, saw this unoccupied marsh, with its wildfowl, its fish, and, above all, its willows, and at once fixed upon it as a promising spot.
-
-===Chinese===
-此时此刻，该轮到人类登场了。于是人类如期而至。最先现身的是散居各处的贫农茅舍汉，他们割上一大捆芦苇带回去充当柴薪、修补茅屋屋顶，或铺在猪圈里当垫草；继而现身的是偷猎者——倘若在无人管辖圈护的无主荒野打猎也能算作偷猎的话——他们端着镶铜的长筒燧发枪，一枪便能轰落半打野鸭，然后蹚水过去将其拾起。
-
-有一天，一支四处流浪的吉普赛部落途经此地，在沼泽近旁露营过夜。在这群流浪汉中，有一位男子以其独特的方式，展现出了堪比历史伟人亚历山大大帝（Alexander the Great）的卓越天赋。当年亚历山大偶然路过一处完全被废弃的内陆天然良港，一眼便洞悉了它的无穷潜力，遂在此建起一座名垂青史、至今依然闻名遐迩的名城。
-
-这个吉普赛汉子其实只是靠入赘通婚才成了吉普赛人，他瞧见这片无主的沼泽，水禽群集，游鱼嬉戏，最要紧的是有满泽的柳树，便立刻认定这是一处大有前途的风水宝地。
-
-===Original===
-He was a basket-maker by trade.
-
-He waded in to one of the islets, carrying his infant in his arms, and followed by his wife, who carried his tools. He set up his tent-pole, and in time superseded it with a cottage of sod, roofed with reeds. All day he made baskets of willow and flags, in the evening he shot ducks and widgeon. The baskets he sold in the towns, the ducks he ate. One or two others followed his example.
-
-The gypsy tribe made it a rule to come that way twice a year to purchase the baskets and retail them all over the country. The original settlers had sons, and the sons took possession of other islets, built sod cottages, of wattle-and-daub, and married wives, till there were ten or twelve settlements upon the islands; and these ten or twelve, all in a rude sort of way, gave the chieftainship to the original basket-maker, whose name happened to be Baskette.
-
-These people, in the heart of a midland county, lived almost exactly the life that was led at the same period by the dwellers in the fen countries to the eastward. It was a rude existence, but it was free and independent, and not without a charm to those who had been born and bred in it. Even this unenviable life was, however, to be disturbed. Two mighty giants were preparing, like the ogres in the fairy tales, to eat up the defenceless population. The lid of a certain teakettle had puffed up and down, and Steam had been born. The other ogre was called Legal Rights, and began to bite first.
-
-===Chinese===
-他以编筐为业。
-
-他怀抱着自己的婴儿，在扛着工具的妻子尾随下，涉水登上了其中一座小岛。他竖起帐篷支柱，日后又改建为一间覆以芦苇屋顶的草皮小屋。白天他用柳条与菖蒲叶编织各色柳筐篮子，傍晚便放枪打野鸭和赤颈鸭。编成的筐子运到城里变卖，打落的野鸭留给自己享用。有一两个人也纷纷效仿他的做法。
-
-那支吉普赛部落自此定下规矩，每年两次路经此地收购这些柳筐，再转手分销到全国各地。最初的拓荒者生了儿子，儿子们又占据了其他小岛，建起柴编抹灰的草皮屋，娶妻生子，直至岛上出现了十到十二处定居聚落；而这十来处聚落的人家，全以朴野粗率的方式，推举最初那位编筐匠人为首领——而那匠人的姓氏，恰好就叫巴斯克特（Baskette）。
-
-这群生活在英格兰中部郡腹地的人们，其度日的方式与彼时东部沼泽地带的居民几乎如出一辙。那是一种粗砺原始的生涯，却自由自在、自立自主，对于那些生于斯长于斯的人而言，倒也不乏独有的魅力。然而，纵是这般算不上令人艳羡的生活，也注定要被打破。两位强大的巨人正磨刀霍霍，如童话中的食人魔怪一般，准备将这群毫无自卫能力的苍生吞噬殆尽。某只茶壶的盖子曾上下扑哧扑哧地掀动，蒸汽（Steam）便应运而生。而另一头魔怪的名号则唤作“法定权利”（Legal Rights），且已迫不及待地率先张嘴撕咬起来。
-
-## II / 第二章
-
-===Original===
-So long as this waste land was tenanted only by the “owl and the bittern,” Legal Rights slumbered. The moment man put his foot upon it the ogre woke up, for it is not permitted to that miserable two-legged creature to rest in peace anywhere in this realm.
-
-The village of Wolf’s Glow was distant about a mile and a quarter from the old willow tree whose fall had dammed up the brook and caused the marsh. The brook, in fact, ran past the village, and supplied more than one farmhouse with water. These farms were of the poorest class﻿—mere stretches of pastureland, and such pasture which a well-fed donkey would despise!
-
-The poorest farm, in appearance at all events, was Wick﻿—a large but tumbledown place, roofed with grey slates, which stood apart from the village. It was the largest house in the place, and yet seemed the most poverty-stricken. The grey slates were falling off. The rooftree had cracked and bent, the lattice windows were broken, and the holes stuffed up with bundles of hay and straw. The garden was choked with weeds, and the very apple trees in the orchard were withering away.
-
-Old Sibbold, the owner and occupier, was detested by the entire village, and by no one more than his two sons. He was a miser, and yet nothing seemed to prosper with him; and pare and save as much as he would he could make no accumulation. His sons were the only labourers he employed, though his farm was the largest thereabouts, and he paid them only in lodging and food, and not much of the latter.
-
-===Chinese===
-只要这片荒野上栖居的还只有“猫头鹰与麻鳽”，法定权利（Legal Rights）这位魔怪便仍在沉睡。可一旦人类涉足其上，这个食人魔便霍然惊醒——因为在这片王土之中的任何角落，那种可怜的两足生灵都是不得安享宁日的。
-
-狼辉地（Wolf’s Glow）村落距离那棵倒伏截断溪水、酿成沼泽的老柳树约有一又四分之一英里。实际上，溪水正是流经村畔，为不止一家农庄供水。这些农庄皆属赤贫之列——不过是几片牧场，而且还是连饱食的毛驴都会嗤之以鼻的劣等草场！
-
-至少从表象来看，最穷困的农庄当属威克（Wick）——这是一处规模颇大却破败不堪的宅院，覆着灰石板屋顶，孤零零地矗立在村外。它是当地最大的宅子，然而看上去却最显赤贫。灰石板一片片剥落。屋脊横梁开裂弯曲，格子窗碎裂残破，破洞里塞满了干草与稻草把子。园子里荒草丛生，就连果园里的苹果树也在日渐枯萎。
-
-庄主兼住户老西博尔德（Old Sibbold）遭到了全村人的深恶痛绝，其中最痛恨他的莫过于他的两个儿子。他是个守财奴，可偏偏诸事不顺，毫无起色；任凭他怎样锱铢必较、克扣搜刮，也聚敛不起半分积蓄。他的农庄虽是方圆一带规模最大的，但他雇佣的劳力却只有自己的两个儿子，给他们的报酬不过是食宿，而且口粮还少得可怜。
-
-===Original===
-The eldest, Arthur, chafed bitterly under this treatment, for he appears, from the scanty records that remain of him, to have been a lad of spirit and energy.
-
-The second son, James, was of a grosser nature, and his mind was chiefly occupied with eating and drinking. He had an implicit faith in the wealth of his father, and submitted patiently to all these hardships and rough treatment in the hope of ingratiating himself with the old man, and perhaps supplanting Arthur in his will﻿—that is, so far as his money was concerned, for the land, as the villagers said, “went by heirship”﻿—i.e. was entailed﻿—but who would care for such land?
-
-Arthur saw the game and did nothing to prevent it; on the contrary, he took a certain pleasure in irritating the savage and morose old man, whom he thoroughly despised. Perhaps what happened in the future was a punishment for this unfilial conduct, however much it was provoked.
-
-The mother, it must be understood, had long been dead, and there was no mediator between the stern old man and his fiery-tempered son. Old Sibbold was descended of a good family﻿—one that had once held a position, not only in the county but in the country﻿—and he dwelt much on the past, recalling the time when a Sibbold had held a bishop a prisoner for King John.
-
-===Chinese===
-长子阿瑟（Arthur）在这种待遇下愤懑难平；从流传下来的关于他的只言片语记录来看，他当年显然是一个心高气傲、精力充沛的年轻人。
-
-次子詹姆斯（James）则生性粗鄙庸俗，满脑子想的尽是吃喝二字。他对父亲腰缠万贯深信不疑，百般顺从忍受这一切艰辛与粗暴对待，只为讨得老人的欢心，指望有朝一日能在遗嘱中取代阿瑟——当然，这仅限于钱财方面，因为正如村民们所言，田产土地“全凭宗祧世袭”——亦即属于限嗣继承之产——可是，又有谁会稀罕这等烂地呢？
-
-阿瑟将这套把戏看在眼里，却丝毫没有出手阻拦；恰恰相反，他发自内心地鄙夷那个暴戾阴沉的老头，甚至以激怒他为乐。或许日后降临的种种厄运，正是对这种不孝行径的惩罚，尽管这份不孝实乃事出有因。
-
-读者应当明白，母亲早已撒手人寰，在那严苛的老人和他那火爆脾气的儿子之间，再也没有人能够从中斡旋调解。老西博尔德本是名门望族之后——其家族不仅在郡中，甚至在整个王国都曾显赫一时——他成日沉湎于昔日荣光，总念叨着当年某位西博尔德曾替约翰王（King John）将一位主教软禁为囚的赫赫往事。
-
-===Original===
-He pored over the deeds in his old oak chest﻿—a press, which stood on four carved legs, and was closed with a ponderous padlock. That chest, if it could be found now, would be worth its weight, not in gold merely, but in diamonds. At that time these deeds and parchments were of little value; they related mostly to bygone days, and Arthur ridiculed his father’s patient study of their crabbed handwriting.
-
-What was the use of dwelling on the past?﻿—up and speculate on the present!
-
-Irritated beyond measure, old Sibbold would reply that half the county belonged to him, and he could prove it. All that they could see from that window was his.
-
-“Why,” said Arthur, “all we can see is the Lea, which is as barren as the crown of my hat, except in weeds and bulrushes!”
-
-“Barren or not, they’re mine,” said Sibbold, closing his chest; “and I will make those squatters pay!”
-
-For the Lea was that piece of waste ground which the brook had overflowed, and in a sense rendered fertile.
-
-===Chinese===
-他整日埋头翻阅那只老橡木箱里的契据——那是一座立在四条雕花腿上、锁着一把沉甸甸大挂锁的柜橱。那只箱柜若是留存到今日，其价值恐怕抵得上同等重量的钻石，何止是黄金！但在当时，这些契据与羊皮纸文书却毫无价值；它们记录的大抵是昔日旧事，阿瑟对父亲耐着性子钻研那些晦涩难辨的潦草字迹嗤之以鼻。
-
-沉溺于过去又有何用？——振作起来，着眼当下谋划投机才是正道！
-
-老西博尔德被激怒得不可开交，总会反唇相讥，声称大半个郡的地皮都属于他，而且他拿得出凭证。从那扇窗户望出去的所有土地，统统都是他的。
-
-“得了罢，”阿瑟说，“咱们能看见的无非就是莉亚荒滩（the Lea），除了野草和蒲苇，那里简直跟我这顶帽子的顶儿一样寸草不生！”
-
-“寸草不生也好，长草也罢，那都是老子的！”西博尔德阖上箱子吼道，“我非叫那帮占地棚户交钱不可！”
-
-原来，这所谓的“莉亚荒滩”，正是小溪溢水漫过、并在某种意义上变得肥沃的那片荒原沼泽。
-
-===Original===
-From that hour began a persecution of the basket-makers who had settled on the little islets in the marsh. Sibbold had an undoubted parchment right﻿—whether he had a moral and true right to a place he had never touched with spade or plough is a different matter. He claimed a rent. The cotters refused to pay. Their chieftain, old Will Baskette, wanted to compromise matters, and offered a small quit-rent.
-
-Now everyone knows that quit-rent and rent are very different things in a legal point of view. A man who pays rent can be served with notice to quit. A man who pays quit-rent has a claim upon the soil, and cannot be ejected. Sibbold refused the quit-rent, and had the squatters served with a notice. They went on cutting reeds, weaving baskets, and shooting wildfowl, just the same; till one day old Sibbold, accompanied with a posse of constables (there were no police in those days), walked into the marsh with his jackboots on; and, while one of the cotters was absent selling his baskets, began to tear the little hut down, despite the curses of the women and the wailing of the children. But the hut, as it happened, was stronger in reality than appearance, and resisted the attack, till one of the constables suggested fire.
-
-A burning brand from the cottage hearth was applied by old Sibbold himself to the reed thatch, and in a moment up shot a fierce blaze which left nothing but ashes, and sod walls two feet high. One can imagine the temper a man of gypsy blood would be in when, on returning home, he found his children crying and the women silent, sitting among the ruins. From that hour a spirit of revenge took possession of the dwellers in this Dismal Swamp of hostility to the village.
-
-===Chinese===
-自那一刻起，定居在沼泽诸小岛上的编筐匠人们便开始遭受迫害。西博尔德确实握有毋庸置疑的羊皮纸文契权利——至于一块他从未用铁锹或铁犁触碰过的土地，他是否拥有道义上真正的权利，则另当别论。他索要地租。茅舍棚户们拒绝缴纳。他们的首领老威尔·巴斯克特（Will Baskette）试图折中妥协，提出愿意象征性支付一小笔代役租（quit-rent）。
-
-众所周知，从法律角度而言，代役租与普通地租是截然不同的两回事。缴纳普通地租的人，随时可能收到限期搬离的驱逐通知；而缴纳代役租的人则对土地拥有主张权，不可被强行驱逐。西博尔德断然拒绝了代役租，并命人向那些占地棚户送达了搬离通知。棚户们却依旧我行我素，照常割苇、编筐、打野禽；直到有一天，老西博尔德在一队地方差役（彼时乡间尚无现代警察制度）的簇拥下，蹬着一双粗皮大筒靴大摇大摆迈进沼泽；趁着一名棚户外出卖筐未归之际，他不顾妇女们的咒骂与孩子们的啼哭，动手开始拆毁那座简陋的小屋。然而，那屋子实际结构倒比外表结实得多，硬是抗住了破坏，直到一名差役提议用火烧。
-
-老西博尔德亲手从茅屋的壁炉里抽出一截燃烧的柴炭，怼上了芦苇屋顶，霎时间烈焰腾空，眨眼便只剩下一片灰烬，以及两英尺高的残缺草皮墙脚。任谁都能想象，一个流淌着吉普赛人血液的汉子归家时，目睹自己的孩子啼哭不止、女人们默默呆坐在废墟残垣之中，会迸发出怎样的滔天怒火。从那一刻起，复仇的怨念便主宰了“凄凉泽地”（Dismal Swamp）的居民，对整个村庄燃起了深仇大恨。
-
-===Original===
-Hitherto these half savage people had paid of their own free will a kind of tribute to the regular house-folk of Wolf’s Glow. The farmers’ wives received useful presents of baskets and clothes-pegs, and every now and then half a dozen wild ducks were found on the threshold in the morning. The clergyman was treated in a similar manner; and being known to have a penchant for snipes and woodcocks, his table was well supplied in the season. Sometimes there were other things left in a mysterious way at the door﻿—such as a bladder full of the finest brandy or Hollands gin, or a packet of tobacco or snuff.
-
-This was generally after the visit of the gypsy tribe, who were smugglers to a considerable extent. No farmer ever missed a lamb or a horse: such property was far safer since the settlement of the Dismal Swamp.
-
-But now the village had attacked the Swamp, the Swamp retaliated on the village, and a regular war commenced. The farmers’ sheep began to disappear﻿—none so often as old Sibbold’s. Once a valuable horse of his was lost. This drove him to the verge of frenzy. He went down to the Swamp, and presently returned swearing and vowing vengeance﻿—he had been shot at. This aroused the clergyman into action. He went to the Swamp, and was received with respect. He talked of conciliation, and reproved them, especially speaking of the sin of murder. They listened, but utterly scouted the idea.
-
-===Chinese===
-在此之前，这帮半野蛮的人群一直自愿向狼辉地的正规住户纳贡示好。农夫的妻子们总能收到实用的竹篮柳筐和木衣夹作为礼物，时不时在清晨的门槛上还能发现半打野鸭。牧师也受到同样的礼遇；由于大家都知道他偏爱沙锥鸟与丘鹬，一到季节，他的餐桌上总少不了这类野味。有时门前还会神不知鬼不觉地留下些别样物件——比如装在兽膀皮袋里最上等的白兰地或荷兰杜松子酒（Hollands gin），抑或是一包烟丝或鼻烟。
-
-这通常发生在吉普赛流浪部落路过之后，因为那帮吉普赛人在很大程度上兼做走私营生。以往从未有哪位农夫丢过羊羔或马匹；事实上，自从凄凉泽地有了这处聚落，乡民的牲畜财产反而安全得多。
-
-可如今村子既然对泽地动了手，泽地便对村子展开报复，一场真正的战争爆发了。农夫们的羊只开始频频失窃——其中丢得最频繁的莫过于老西博尔德。有一次，他一匹价值不菲的骏马也不翼而飞。这彻底将他逼向了狂怒的边缘。他冲进泽地，不多时便骂骂咧咧、赌咒发誓要复仇而归——他说自己遭人放了冷枪。这促使牧师不得不出面干预。牧师亲赴泽地，受到了礼貌的接待。他好言相劝，规劝他们和解，尤其痛陈杀生谋命的罪孽。他们虽然洗耳恭听，却对这一指责断然嗤之以鼻。
-
-===Original===
-“We steal,” they said, openly. “It is our revenge; but we do not murder. Sibbold was not fired at. One of our young men was seeking ducks﻿—he did not know that Sibbold at the same moment was creeping noiselessly through the reeds to fire our huts. He shot at the ducks, and some of the pellets glanced off Sibbold’s jackboots. That’s the truth.”
-
-And it was the truth. But Sibbold vowed vengeance, and was heard to say that he would have their blood. He refused to see the clergyman who came to mediate and explain. He accused him of complicity, and reviled him.
-
-James, as usual, agreed with and seconded him. Arthur sided with the squatters, and said so openly. Sibbold cursed him. Arthur said pointedly that when he inherited the land the squatters should be unmolested. Sibbold struck him with an ash stick.
-
-Arthur left the house and went to the Swamp. He called on old Will Baskette, and expressed his hatred of his father’s tyranny. He asked to be taught to make baskets, and to be initiated into the gypsy mysteries. He was a quick lad, and they took an interest in teaching him. He soon knew how to make two or three kinds of baskets, learnt the gypsy language, and imbibed their singular traditions.
-
-===Chinese===
-“我们偷东西，”他们坦然承认，“那是我们的报复；但我们绝不杀人。压根儿没人朝西博尔德开枪。当时我们有个年轻人正在打鸭子——他哪晓得西博尔德正悄悄猫着腰穿过芦苇丛，企图纵火烧毁我们的屋子。他是朝鸭子开的枪，有几颗铁砂散弹擦过了西博尔德的大筒靴。事情的真相就是这样。”
-
-而这确是实情。但西博尔德依然咬定要报复，有人听见他叫嚣非要让他们血债血偿不可。他拒不接见前来调停说和的牧师，甚至反咬一口指责牧师暗通款曲、包庇凶手，并对他破口大骂。
-
-詹姆斯一如既往地随声附和，为父亲撑腰。阿瑟则站在棚户一边，并把话挑明。西博尔德对他破口痛骂。阿瑟针锋相对地放话道，等他继承了这片田产，决不许任何人去惊扰那些棚户。西博尔德抓起一根白蜡木棍狠狠揍了他。
-
-阿瑟愤然离家，径直奔赴泽地。他拜访了老威尔·巴斯克特，痛陈自己对父亲暴虐专横的痛恨。他恳请对方传授编筐的手艺，并引介他探习吉普赛人的隐秘技艺。他是个悟性极高的小伙子，大家也乐于倾囊相授。没过多久，他便学会了编织两三种款式的篮筐，掌握了吉普赛语，并深深吸收了他们奇异独特的风俗传统。
-
-===Original===
-Meantime the war continued. At first the farmers and villagers put up with patience with their thefts, considering that it was Sibbold’s fault. But repeated losses exasperated them. If one of the Dismal Swamp people was seen abroad he was set upon and maltreated, beaten black and blue. Savage dogs were hounded at them. Sibbold was encouraged to eject them. He tried to get a posse of constables to do so, but the constables hung back. They had heard the story of the shooting at Sibbold; they knew these men to be desperate characters; and most of them had had presents of brandy and tobacco, and ribbons for their wives.
-
-They could not be got to move. That was a lawless age in outlying places. Finding this, the village began to contemplate a raid en masse upon the Swamp. Nothing was talked of in the alehouse but fighting. Men compared the length of their gun-barrels, and put up marks to prove the range of their shot. The younger men were ready for the fray, the elders hesitated. They looked at their thatched houses, at their barns and ricks. The insurance companies had not then penetrated into the most obscure nooks and corners.
-
-After all, the Swamp people were not unsupported: they were a branch of a tribe. If they were seriously injured the tribe might return, and no one could calculate the consequences.
-
-So the foray was put off from day to day. But the news that it was meditated soon reached the Swamp, and made the dwellers there more desperate than ever. Their thefts grew to such a height that nothing was safe. The geese and turkeys disappeared; wheat was stolen from the barns; sheep were taken by the dozen, and no trace could be found. Now and then a horse disappeared. It came to such a pitch that the very beer in the barrels, the cider in the cellar, was not safe, but was taken nightly.
-
-===Chinese===
-与此同时，战火仍在蔓延。起初，农夫与村民们尚能耐着性子容忍那些偷盗，念及祸端皆由西博尔德挑起。然而接连不断的损失终究激怒了众人。凄凉泽地的人一旦在村外露面，便会遭到围攻虐打，被打得遍体鳞伤。乡民们甚至放恶犬去追咬他们。众人鼓动西博尔德将这群人驱逐出境。他试图再次组织一队差役前去弹压，但差役们却畏缩不前。他们听说了有人朝西博尔德开枪的传闻，深知这帮家伙全是要命的亡命之徒；更何况，大多数差役平日里都收过人家送的白兰地、烟草，以及送给自家婆娘的缎带。
-
-差役们谁也使唤不动。在那样的偏远地界，彼时当真是无法无天的岁月。见此情形，村里人开始谋划对泽地发起一场全村倾巢而出的大突袭。麦酒馆里谈论的无非就是抄家伙打仗。汉子们互相攀比猎枪枪筒的长短，立起靶子测试枪砂的射程。年轻一辈跃跃欲试准备干上一仗，上了年纪的人却犹豫不决。他们瞅了瞅自家的茅草屋，望了望粮仓与草垛。在那个年代，保险公司的赔付还远未普及到这等偏僻幽暗的角落。
-
-退一步说，泽地的人并非孤立无援：他们背后是一个庞大部落的支系。倘若将他们逼上绝路或造成重创，那支流浪大部族一旦折返回来报复，后果任谁也无法预料。
-
-于是突袭行动便一天天地拖延下来。然而，村里密谋突击的风声很快传到了泽地，令那里的居民变得愈发亡命孤注。他们的盗窃活动猖獗到了极点，任何财物都无法保全。鹅和火鸡不翼而飞；谷仓里的小麦屡屡被盗；羊群一打一打地消失，且不留半点踪迹。时不时还有马匹失踪。局势演变到这般地步，就连桶里的啤酒、地窖里的苹果酒也难以幸免，夜夜都被人偷舀。
-
-===Original===
-Old Sibbold, of course, suffered most. Tapping a cider barrel, he found it quite empty. The old man was beside himself with rage; but he said nothing. He studied retaliation. He watched his barns﻿—the wheat seemed to disappear under his very eyes. One night as he was returning from his barn, carrying his long-barrelled flintlock under his arm, he fancied he saw a gleam of light in the ivy, which almost hid the cellar window. Stealthily he peeped through. There was a man stooping down, drawing off the cider from a barrel into a bucket.
-
-Old Sibbold’s lips compressed; a fire came into his eyes. He grasped his gun. Just then the thief held up the candle in his left hand, and revealed the features of old Will Baskette, the very chief of the Swamp. Sibbold hated him more particularly because he knew that Arthur frequented his hut. Up went the long gun. The gleam of light from the candle guided the aim. The muzzle was close to the lattice window. A cruel eye glanced along the barrel, a finger was on the trigger. The flint struck the steel with a sharp snick﻿—a spark flew out﻿—an explosion﻿—the window-glass smashed﻿—a cloud of smoke﻿—one groan, and all was still.
-
-Sibbold rushed round the house, opened the door gently, locked it behind him, and stole upstairs. On the landing he met his youngest son James. For a moment they looked at one another. The young man spoke first.
-
-===Chinese===
-损失最惨重的自然是老西博尔德。有一次他拧开一只苹果酒桶，发现里面早已涓滴皆无。老人气得七窍生烟，却一言不发。他暗自琢磨着如何报复。他日夜监视着自己的粮仓——可小麦仿佛就在他眼皮子底下平白蒸发。一天夜里，他夹着长筒燧发枪从谷仓返回，恍惚间瞧见几乎遮蔽了地窖窗户的常春藤丛中闪过一抹亮光。他蹑手蹑脚地凑近偷瞧。只见一个汉子正弓着身子，把酒桶里的苹果酒汩汩舀进一只木桶中。
-
-老西博尔德双唇紧抿，眼中喷射出怒火。他攥紧了猎枪。恰在此刻，那贼人左手举起了蜡烛，露出了老威尔·巴斯克特的脸孔——正是那泽地的魁首。西博尔德对他更是恨之入骨，因他深知阿瑟平日里总往他的棚屋里跑。修长的枪管倏地抬起。烛光的微芒指引了瞄准的方向。枪口紧贴着格子窗。一只阴鸷残忍的眼睛顺着枪管瞄了过去，食指扣上了扳机。燧石与击砧脆生生相击，发出一声锐响——火星迸射——轰然巨响——窗玻璃粉碎——青烟弥漫——一声痛苦的呻吟，随即万籁俱寂。
-
-西博尔德绕到屋前，轻轻推开房门，回身反锁，蹑足溜上了楼。在楼梯拐弯平台上，他撞见了小儿子詹姆斯。父子俩面面相觑，僵立了片刻。年轻人率先开了口。
-
-===Original===
-“Quick, and load your gun,” he said. “Then put it in the rack and get into bed. Give me your breeches.”
-
-They wore breeches and gaiters in those days.
-
-The old man did as he was bid. The gun was put in the rack; old Sibbold got into bed. James took his breeches, poured a bucket of water on them, and hung them up in the wide chimney﻿—the embers still glowed on the hearth. Then he stole upstairs.
-
-“Arthur is out,” he whispered, as he passed the old man’s bedroom.
-
-Ten minutes passed. Then there arose clatter of feet and a shouting.
-
-===Chinese===
-“快把枪装上子弹，”他说，“然后放回枪架上，上床躺着。把你的裤子脱给我。”
-
-在那个年代，人们穿的都是及膝短马裤与绑腿。
-
-老人照吩咐办了。猎枪放回了枪架；老西博尔德钻进了被窝。詹姆斯抓起老人的马裤，浇上一整桶凉水，挂进了宽敞的壁炉烟道里——炉膛里的炭火余烬仍在泛红。随后他也蹑足上了楼。
-
-“阿瑟不在家，”他经过老人的卧室门前时压低声音耳语道。
-
-十分钟过去了。外面随即传来一阵杂乱急促的脚步声与呼喊声。
-
-===Original===
-“Farmer! farmer! your house is afire. The thatch be caught alight.”
-
-James opened the window, yawned, and asked what was the matter.
-
-“Father’s asleep,” he said, as if not comprehending them. “He got wet in the brook, and went to bed early. Can’t ye come in the morning?”
-
-But the others soon roused the house.
-
-The thatch had indeed caught over the cellar window; but fortunately it was nearly covered with moss and weeds, and was easily put out.
-
-===Chinese===
-“老庄主！老庄主！你家走水啦！屋顶茅草烧着啦！”
-
-詹姆斯推开窗户，打了个哈欠，装模作样地问出了什么事。
-
-“我爹睡熟了，”他一脸茫然地说道，“他在溪水里弄湿了身子，早早就上床歇息了。你们明儿一早再来不行么？”
-
-但门外的人很快便把整座宅子的人全都吵醒了。
-
-地窖窗户上方的茅草屋顶确实着了火；不过万幸的是，那里几乎覆满了厚厚的青苔与野草，火势轻易便被扑灭了。
-
-===Original===
-Then someone noticed the smashed window. “Who was it fired?” they asked. “We heard a shot, and thought it was the swampers. We were watching our sheep and barns. Then we saw this fire in your thatch, and ran. Who was it fired? How came the window smashed like this? How came the thatch alight?” James answered, “He really did not know. He had heard no shot, he slept sound, knew nothing of the thatch being on fire, and they would have been burnt in their beds if it had not been for their kind neighbours.” Old Sibbold stood and shivered in his shirt, his breeches were wet. The neighbours came in.
-
-“I’ll go upstairs and fetch father a blanket to wrap his knees in,” said James. “Father, thee blow the embers up; John Andrews, thee knows where the cellar is: give ’em the key, father, and do you go, John, and draw some cider.”
-
-Away went John Andrews with the lantern, and came back with a face white as a sheet, just as James got downstairs. There was a dead man in the cellar, in a flood of gore and cider!
-
-===Chinese===
-这时有人注意到了那面破碎的窗户。“刚才谁开的枪？”他们追问，“我们听见一声枪响，还以为是泽地那帮家伙。我们本来正在看守自家的羊群和谷仓。接着就瞧见你家屋顶起火，便赶紧奔了过来。到底是谁放的枪？窗户怎么碎成这副模样？屋顶又是怎么着起来的？”詹姆斯回答说：“他实在一无所知。他根本没听见枪声，自个儿睡得极沉，对屋顶起火的事全然不知，若非好心邻居相助，他们父子俩怕是要在睡梦中被活活烧死了。”老西博尔德只穿了件单衣衬衫立在当场瑟瑟发抖，他的裤子湿漉漉的。邻居们纷纷涌进了屋。
-
-“我上楼去给爹拿床毛毯裹裹膝盖，”詹姆斯说，“爹，你把炉膛里的炭火吹吹旺；约翰·安德鲁斯（John Andrews），你晓得地窖在哪儿：爹，把钥匙给他们，约翰，劳你走一趟，打些苹果酒来给大伙儿润润喉。”
-
-约翰·安德鲁斯提着提灯去了，正当詹姆斯走下楼来时，约翰跌跌撞撞地跑了回来，一张脸惨白如纸。地窖里躺着一个死人，浸泡在一片鲜血与苹果酒交混的血泊之中！
-
-===Original===
-The result was a coroner’s inquiry; the thefts and so forth might have gone on forever, but death could not be disregarded. Even in that lawless age, death was attended to. An inquest was held, and the jury was composed of the farmers of the village. Suspicion fell very strongly upon old Sibbold. The Swamp people openly denounced him as the murderer. His neighbours, much as they hated the Swamp, believed in their hearts that they were right; and not all their class prejudice could overcome the innate horror they felt in his presence. More than one had heard him say he would have blood. Now there was blood enough.
-
-Still there was not enough evidence to arrest Sibbold. The Swamp people said he would run away, and if he did they would watch him and bring him back. But Sibbold did nothing of the kind. He faced the inquiry with a stern dignity which imposed on some.
-
-First came the medical evidence. The doctor proved that the shot had entered the left side, just below the heart, and had passed downwards. It had entered all together﻿—the pellets not spread about, but close together, like a bullet, which proved that the gun had been fired very close. Death must have been absolutely instantaneous. Deceased was in a stooping posture when he received the charge.
-
-===Chinese===
-其结果便是一场验尸官死因审讯；偷鸡摸狗之事或许可以一直糊涂下去，但闹出人命却决不能等闲视之。即便在那个无法无天的年代，人命案也是要严加追究的。当局召开了一场验尸调查听证，陪审团全由村里的农夫组成。嫌疑极重地落在了老西博尔德身上。泽地的人公开声讨他就是杀人凶手。他的邻居们尽管仇恨泽地，心底里却相信泽地人说得没错；任凭阶层偏见如何根深蒂固，也压制不住他们在西博尔德面前由衷感受到的那种恐惧与厌恶。不止一个人曾听他亲口发誓非要见血不可。如今，这血流得委实够多了。
-
-然而，依然缺乏足够的证据逮捕西博尔德。泽地的人坚称他必定会畏罪潜逃，并扬言他若敢逃，他们就会日夜盯梢将他捉拿归案。但西博尔德根本没有逃跑。他以一种冷峻倨傲的威仪从容应对审讯，倒叫某些人心生敬畏与狐疑。
-
-首先出具的是法医证词。医生证实，枪弹是从左胁、恰在心脏稍下方的位置射入，并呈向下贯穿之势。弹砂是一并射入体内的——铁丸并未四散迸散，而是紧紧聚成一团，犹如一颗独头子弹，这证明开枪的距离极近。死者必然当场毙命。死者中弹时正保持着俯身弯腰的姿势。
-
-===Original===
-The constable who had examined the premises, declared it as his belief﻿—as, indeed, it was the belief of everyone present﻿—that the shot had been fired from without the window. The shot itself could not have smashed every pane﻿—that was the concussion. The thatch had been doubtless set on fire by a piece of the paper which had been used as wadding.
-
-When this had been said there was nothing more to be done, at least so the jury thought. Suspect Sibbold as much as they would, they were determined to protect him if possible. This was partly class-feeling, and partly remembrance of the provocation.
-
-But the Coroner was not to be put off so easily. He had Sibbold called, and questioned him closely. He called James also, but they both stuck to their tale; they had never heard the shot, etc. The Coroner sent for Sibbold’s gun, keeping Sibbold and James at the inn where the inquest was held meantime. It was brought. It told no tales: it was loaded. Finally, the Coroner, still dissatisfied and vaguely suspicious, called *Arthur* Sibbold, who, white as a sheet, was sitting near on a bench watching the proceedings.
-
-===Chinese===
-勘验过现场的差役陈述了他的推断——实际上也是在场所有人的共同推断——即枪弹是从窗外射入的。枪弹本身不可能打碎每一块玻璃——那显然是火药爆燃的气浪冲击所致。而茅草屋顶无疑是被充当装药填纸的一片燃烧纸屑引燃的。
-
-这些证词交代完毕后，便无甚可审了，至少陪审团是这般认为的。任凭他们对西博尔德如何怀疑，他们仍下定决心只要可能便竭力庇护他。这其中一部分源于自保的阶层偏私，另一部分也是念及昔日受到泽地偷盗挑衅的前因。
-
-然而验尸官却没那么容易被打发。他传唤西博尔德，对其进行了严词盘诘。他又传唤了詹姆斯，但两人都一口咬定先前的说辞，声称压根儿没听见枪声等等。验尸官派人去取西博尔德的猎枪，其间将西博尔德父子羁留在举办听证的旅店里。枪被取来了。但枪支没有泄露半分破绽：枪膛里是满填弹药的。最后，验尸官仍不甘心，心头疑云未消，便传讯了阿瑟·西博尔德（Arthur Sibbold）——此时他面如白纸，正坐在近旁的一张长凳上注视着审理的进展。
-
-===Original===
-He started at his name and looked round, but finally came forward. Where had he been that night? He was at Bassett, a small town six miles distant. What was his business there? what time did he leave? and so on. Arthur answered, but not so clearly as was desired. He contradicted himself as to the time at which he left Bassett, and got confused.
-
-The Coroner’s suspicions shifted upon him. He must have arrived about the time the shot was heard, yet he did not go indoors, did not show himself till breakfast-time next morning. James vouched for that, unasked. What was he doing all night?
-
-Suspicion fell very strong on Arthur. But at this moment the wife of the deceased started forward and declared her belief in his innocence, recounting how he had learnt basket-making, etc., of the dead man, and they had been on the most friendly terms.
-
-Still, said the Coroner, he might have mistaken his man in the uncertain light. Had he a gun? It was shown that the three Sibbolds had but one gun; that Arthur never used a gun, being of a tender nature, and often expressing his dislike to see birds wantonly slaughtered.
-
-The Sibbolds were then, with the other witnesses, ordered out, and the Coroner addressed the jury.
-
-===Chinese===
-听到叫自己的名字，他浑身一颤，环顾四周，但最终还是走上前去。那一晚他在何处？他说自己在巴塞特（Bassett）——那是相距六英里外的一座小镇。他在那里有何公干？几点离开的？诸如此类。阿瑟一一作答，但回答得并不如人意。在离开巴塞特的确切时间上，他前后自相矛盾，显得慌乱困惑。
-
-验尸官的怀疑立时转移到了他的身上。推算起来，他恰好是在枪响前后赶回村里的，然而他却并未进屋，直到次日早饭时分才露面。詹姆斯甚至不请自来地为此作证。那一整夜他究竟在干什么？
-
-嫌疑登时重重落在了阿瑟身上。然而正在此时，死者的遗孀猛地冲上前来，坚称相信阿瑟是无辜的；她细数阿瑟如何向死者求教编筐技艺等等，说明两人生前交情极深。
-
-尽管如此，验尸官仍表示，在昏暗不明的光线下，他完全可能误认了目标。他手头有枪吗？证据表明，西博尔德家父子三人总共只有一杆猎枪；而阿瑟生性温和仁慈，素来不碰枪械，且屡屡表示厌恶看到鸟雀遭到滥肆杀戮。
-
-随后，西博尔德一家连同其他证人皆被责令退堂回避，验尸官开始向陪审团做结案陈词。
-
-===Original===
-He told them plainly where his suspicions lay: one of the Sibbolds, he was certain, did the deed, but which? Two were in bed, or at least were to all appearance in bed, and one point in their favour was that the thatch was alight. Now, if they had known that, they would hardly have lain till the neighbours came up. The third was out that night, and, according to his own showing, must have returned about the time the murder was committed. But in his favour it was urged that he was on the best of terms with the deceased; that he had no gun of his own; that he disliked the use of a gun. He said much more, but these were the chief points, and particularly he laid down the law. They must not imagine because a man was stealing that thereby his life was at anyone’s mercy. If a struggle took place, and the thief was killed in the struggle, there were then several loopholes of escape from the penalty of the law. First, it might be called chance-medley; next, there would be a doubt whether the stab or shot was not given in self-defence, and was not intended to kill. But in this case there was every appearance of deliberate murder. The thief had been spied at the cask; the murderer had coolly aimed along his gun and fired, hitting his man in a vital part, evidently of design and aforethought.
-
-He then left the jury to their deliberations. They talked it over half an hour in a sullen manner, and then *returned an open verdict*﻿—“Found dead.” The Coroner remonstrated, and recommended that at least it should be “Wilful murder against persons unknown,” but they were obstinate.
-
-That verdict stands to this day. The dread spectre of the gallows vanished from Wolf’s Glow. Old Will Baskette was buried in the churchyard, and his funeral was attended by the whole of the Swamp people and half the village. And over their ale the farmers whispered that it served the old thief right, but they avoided old Sibbold. The work of the rats had already brought fruit in bloodshed.
-
-===Chinese===
-他坦率地向陪审团陈明了自己的怀疑所在：他确信，凶手必是西博尔德家中的一人，但究竟是哪一个？其中两人当时已然就寝，或者至少表面看来是躺在床上的，而且对他们有利的一点是屋顶茅草当时已经起火。倘若他们知晓着火之事，断不可能一直安卧在床直至邻人赶到。第三个人当夜身在屋外，按他自己的口供推断，返家之时恰值谋杀案发前后。然而对他有利的抗辩在于，他与死者生前交情甚笃；他自身并无枪械；且素来厌恶动用枪支。验尸官还讲了许多，但这几点是核心要害，他尤其向陪审团阐明了法律适用原则：切不可以为一人行窃，其性命便可任由他人随意处置。倘若案发时双方曾发生搏斗，而窃贼在搏斗中丧生，那么在法律层面尚有若干脱罪免刑的转圜余地。其一，这可定性为“偶发斗殴致死”（chance-medley）；其二，亦可存疑那一刀或一枪是否出于正当防卫，且并非存心致命。然而在本案中，一切迹象皆表明这是一桩蓄意谋杀。窃贼在酒桶旁被人窥伺监视；凶手从容不迫地顺着枪管瞄准击发，正中受害人要害致命之处，显然属于预谋蓄意行凶。
-
-言毕，他让陪审团退席闭门评议。陪审员们闷声闷气地商议了半个钟头，随后作出了开放式裁决（open verdict）——“发现死尸”。验尸官提出了异议抗辩，建议裁决结论至少应当定为“遭不明身份者蓄意谋杀”，但陪审团态度异常顽固，坚持不改。
-
-这一裁决至今仍未更改。绞刑架的可怖阴影自狼辉地烟消云散。老威尔·巴斯克特被安葬在教堂墓园之中，凄凉泽地的全部居民与半数村夫均参加了他的葬礼。而在麦酒杯盏之间，农夫们交头接耳窃窃私语，说那老贼罪有应得、死不足惜，可他们从此也对老西博尔德敬而远之。当年水鼠所造就的孽缘，终究在这场血光之灾中结出了第一颗恶果。
-
-## III / 第三章
-
-===Original===
-In these days such a verdict and such an ending to a tragedy would be out of the question; but there were no police in those times to take up a case if it chanced to slip by the Coroner. Once past the Coroner, and the criminal was practically safe. The county officers were never in a hurry for such prosecutions, for a gallows cost at least £300. They wanted a public prosecutor then ten times more than we do now. Sibbold was shunned by the very men who had acquitted him; but there is no reason to suppose he ever felt remorse. He was made of that kind of stuff of which the men in armour, his ancestors, were composed, who thought little or nothing of human life. But one day he met Arthur, his eldest son, face to face upon the stairs. It was the first time they had met since the inquest﻿—Arthur had avoided the place, and wandered about a good deal by himself, till some simple folk began to think that it was he who had committed the deed, and that his conscience was troubling him.
-
-This meeting on the stairs took place by accident one morning﻿—Sibbold was going to pass, but Arthur put his hand on his shoulder, “I saw you do it,” he said. He had just entered the rick yard when the shot was fired. He had held his peace, but his mind could not rest. “I cannot stay here,” he said, “I am going. I shall never see you again.”
-
-Old Sibbold stood like a stone; but presently put his hand in his pocket and held out his purse.
-
-“No,” said Arthur; “not a penny of that, it would be blood money.”
-
-He went, and evil report went after him. Perhaps it was James who fanned the flame, but for years afterwards it was always believed that Arthur had shot the basket-maker. Only the Swamp people combated the notion. Arthur was one of them, and understood their language﻿—it was impossible. Not to have to return to these times, it will be, perhaps, best to at once finish with old Sibbold; though the event did not really happen till some time after Arthur’s departure.
-
-===Chinese===
-换作当今，这样一份裁决、这样一场悲剧的收尾，自是断无可能；但在那个年月，倘若案子侥幸从验尸官（Coroner）眼皮底下漏过，并无警察会重新立案追查。罪犯只要过了验尸官这一关，便算得上平安无虞。郡里的司法长官向来对这类公诉毫无急切之意，因为单是造一座绞刑架就得花费至少 300 英镑（£300）。彼时需要一位公诉人之迫切，比之当今更甚十倍。当初裁定西博尔德无罪的那些人，转头便将他视若瘟神避之不及；然而毫无理由以为他曾生出过半点悔意。他本就是用他那些身披铁甲的先祖同样的质料铸成的——在那些老祖宗眼里，人命根本如草芥般微不足道。然而有一天，他与长子阿瑟在楼梯上狭路相逢。那是死因听证会以来的头一遭碰面——阿瑟一直避着宅子，常常独自在外面四处游荡，以至有些头脑简单的乡民竟开始疑心凶案是他所为，是良心不安在折磨着他。
-
-那一日清晨，二人在楼梯上的相遇纯属偶然——西博尔德正欲擦身而过，阿瑟却一把按住了他的肩膀。“我亲眼看着你动的手，”阿瑟说道。枪声响起的那一刻，他恰好踏入柴草场。他虽守口如瓶，内心却片刻不得安宁。“我不能再留在这儿了，”他说，“我要走了。我再也不会见你。”
-
-老西博尔德僵立如石雕；但片刻后，他把手探入口袋，掏出钱包递了过去。
-
-“不，”阿瑟说，“那里面的一文一厘我都不要，那是沾血的人命钱。”
-
-他一走了之，流言蜚语却如影随形。或许正是詹姆斯在暗中煽风点火，但在此后许多年里，人们始终坚信是阿瑟开枪打死了那个编筐匠人。唯有泽地人奋力驳斥这等谰言。阿瑟是他们当中的一员，通晓他们的言语——绝不可能是他。为了不再折返赘述那些前尘往事，不妨在此一并将老西博尔德的结局交代清楚；尽管那桩变故实际上是在阿瑟离去好一段时日后才发生的。
-
-===Original===
-Sibbold went to a fair at some twenty miles distance﻿—a yearly custom of his; and returning home in the evening, he was met by highwaymen, it is supposed, and refusing to give up his money bag, was shot. At all events his horse came home riderless, and the body of the old man was found on the heath divested of every article of value. Suspicion at once fell on his known enemies, the Swamp people. Their cottages were searched and nothing found. Their men were interrogated, but had all been either at home or in another direction. Calm reason put down Sibbold’s death to misadventure with highwaymen, common enough in those times; but there were those who always held that it was done in revenge, as it was believed that the gypsies retained the old vendetta creed.
-
-As Arthur did not return, James took possession, and went on as usual; but he did not disturb the Swamp settlement. He avoided them, and they avoided him.
-
-When Will Baskette was shot he left a widow and two sons, one of them was strong and hardy, the other, about sixteen, was delicate and unfit for rough outdoor life. This fact was well-known to the clergyman at Wolf’s Glow, the Rev. Ralph Boteler, who was really a benevolently-minded man.
-
-===Chinese===
-西博尔德前往大约二十英里外的一个集市——那是他经年不改的例行旧习；据推测，在傍晚归家途中他遭遇了拦路劫匪，因执意不肯交出钱袋而遭枪击身亡。无论如何，他的坐骑独自空鞍归来，而老人的尸首被人在荒原上寻获时，身上值钱之物已被洗劫一空。嫌疑顿时落在他积怨甚深的仇家——泽地人身上。官差搜查了他们的茅舍，却一无所获；盘问了他们的男丁，但众人当时要么安居家中，要么身处他方。冷静理智之人将西博尔德之死归咎于拦路强盗的意外劫杀——在彼时那原是司空见惯之事；然而始终有人坚信此乃寻仇索命，因人们认定吉普赛人骨子里依然笃守着血亲复仇的古老信条。
-
-鉴于阿瑟一去不返，詹姆斯便顺理成章接管了家业，照常过活；但他并未去侵扰泽地定居点。他对他们敬而远之，他们对他亦视若路人。
-
-当年威尔·巴斯克特遭枪击毙命时，遗下一个寡妇和两个儿子；其中一个生得结实强壮，另一个年方十六岁上下，体质孱弱，不堪忍受粗重的户外风霜劳作。狼辉地（Wolf’s Glow）的本堂牧师拉尔夫·博特勒牧师（Rev. Ralph Boteler）对这一实情洞若观火，而他委实是一位心存仁慈的善人。
-
-===Original===
-The widow and her eldest son joined the gypsy tribe and abandoned the Swamp. The Rev. Ralph Boteler took the delicate Romy Baskette into his service as man of all work, meaning to help in the garden and clean the parson’s nag. Romy could not read, and the parson taught him﻿—also to write. Being quiet and good-looking, the lad won on the vicar, who after a time found himself taking a deep interest in the friendless orphan. It ended in Romy leaving the garden and the stable, and being domiciled in the studio, where the parson filled his head with learning, not forgetting Latin and Greek.
-
-The vicar was a single man, middle-aged, with very little thought beyond his own personal comfort, except that he liked to see the hounds throw off, being too stout to follow them. He had, however, one hobby; and, like other men who are moderate enough upon other topics, he was violence itself upon this. Of all the hobbies in the world, this parson’s fancy was geology﻿—then just beginning to emerge as a real science.
-
-The neighbours thought the vicar was as mad as a March hare on this one point. He grubbed up the earth in forty places with a small mattock he had made on purpose at the village blacksmith’s. He broke every stone in the district with a hammer which the same artisan made for him.
-
-His craze was that the neighbourhood of Wolf’s Glow was rich in the two great stores of nature which make countries powerful﻿—i.e. in Coal and Iron. He proved it in twenty ways. First, the very taste of the water, and the colour of the earth in the streams; by the nodules of dark, heavy stone which abounded; by the oily substance often found floating on the surface of ponds﻿—rock oil; by the strata and the character of the fossils; by actual analysis of materials picked up by himself; lastly, by archaeology.
-
-===Chinese===
-遗孀与其长子归入了吉普赛部族，弃离了那片泽地。拉尔夫·博特勒牧师收留了体弱的罗米·巴斯克特（Romy Baskette）当杂工，原本只是打算让他打理菜园、照料刷洗牧师的小马。罗米目不识丁，牧师便悉心教他识字认句——还教他习字书写。少年生性沉静，相貌堂堂，渐渐深得牧师欢心，不久牧师便发觉自己对这个无依无靠的孤儿倾注了莫大的心血。到头来，罗米彻底告别了庭院和马厩，住进了牧师的书斋画室，牧师将满腹学识悉数灌输进他的脑海，更未漏下拉丁语与希腊语。
-
-这位本堂牧师是个独身汉，人届中年，除了因身躯过于富态骑不得烈马，只爱在一旁瞧瞧猎犬开跑纵跃之外，平日里除却自身的安逸享乐几乎不操心旁事。然而，他却有一项癖好；与那些在其他事体上平和中庸、独独在某件事上狂热入骨的人一样，他对此嗜好执迷得近乎发狂。世间万千癖好之中，这位牧师痴迷的偏偏是地质学——彼时这门学问才刚开始作为一门真正的科学崭露头角。
-
-邻里乡亲皆以为牧师在这一节上疯癫得宛如三月的野兔。他特意让村里的铁匠打制了一把小鹤嘴锄，拿着它在足足四十处地方掘土刨地。他又用同一位铁匠为他打造的铁锤，将方圆地界的每一块石头都砸了个遍。
-
-他的痴念在于：认定狼辉地一带富含大自然赐予的两大造化宝藏——即令国势强盛的煤与铁。他以二十种方式予以佐证：首先，从水质的滋味与溪流泥土的色泽探知；其次，凭借此地俯拾皆是的暗黑沉重结核石；再次，依凭池塘水面上屡屡浮泛的油质物——即岩石沥青油；复次，根据地层构造与化石的性状特征；还有他亲自采集材料进行的切实化验分析；最后，则是借助于考古之据。
-
-===Original===
-Wolf’s Glow! What was the meaning of that singular name? The only Glow in the county. Wolf was, perhaps, a man’s name in the centuries since. But Glow? Glow was, without a doubt, the ancient British for *coal*.
-
-The people who argued against him﻿—and they were all he met﻿—ridiculed the idea of the ancient Britons knowing anything of coal. Boteler produced his authorities to show that they, and their conquerors the Romans, were perfectly familiar with that mineral. Wolf’s Glow was, in fact, Wolf’s Coal Pit. “Very well,” said the Objectors, “show us the coal pit, and we’ll believe.” This the vicar could not do, and was held to be mad accordingly.
-
-But all this talking, and searching, and analysing made a deep impression upon the mind of young Romy Baskette, who was now hard upon twenty years of age. Boteler, really desirous of pushing the lad on, sent him to London, whither Arthur Sibbold had preceded him, and placed him, at a high premium, in the care of a friend of his, who was in the iron trade. Romy grew and prospered, and being of a serious disposition saved all the money he could lay hands on. Presently old Boteler died, and left him, not all, but a great share of his worldly wealth. With this he bought a share in the iron business, and became a partner. Wealth rolled in upon him, and at an early period of life he retired from active labour, married, and bought an estate a few miles from Wolf’s Glow.
-
-In his leisure hours the memory of the old days with the vicar returned. He resolved to test the vicar’s theory. He purchased a small piece of land in Wolf’s Glow parish, sank a shaft, and sure enough came upon *coal*.
-
-===Chinese===
-狼辉地（Wolf’s Glow）！这古怪地名究竟寓意何在？全郡独此一家唤作“辉地”（Glow）。“狼”（Wolf）一字，或许是数百年前某位先人的姓名。然而“辉”（Glow）又作何解？那“Glow”毫无疑问正是古不列颠语里指称“煤”（*coal*）的字眼！
-
-那些同他争辩的人——凡他撞见者无一例外——皆嗤笑古不列颠人哪懂什么煤炭。博特勒搬出权威典籍以资佐证，力陈古不列颠人及其征服者罗马人对这等矿物早已了如指掌。所谓“狼辉地”，追根溯源实则是“沃尔夫的煤坑”（Wolf’s Coal Pit）。“那好哇，”反对者们讥讽道，“且指给我们瞧瞧煤坑在哪儿，我们便信你。”这却是牧师无能为力的，众人因而越发认定他是个不折不扣的疯子。
-
-然而，这一切滔滔雄辩、遍地勘测与精细化验，却在年轻的罗米·巴斯克特心头留下了不可磨灭的深印，彼时他已快满二十岁了。博特勒真心巴望提携这个青年立身成才，便将他送往伦敦——阿瑟·西博尔德先他一步去了那里；牧师还支付了一大笔丰厚的拜师学徒费，将他托付给自己一位经营铁器生意的故友照应。罗米日渐精明能干、事业有成，因生性持重内敛，凡过手的银钱他都竭力积攒留存。不久老博特勒与世长辞，将自己的现世财产分出大半遗赠给他，虽非全数，亦颇为可观。罗米凭此在铁器商行购入股权，晋升为合伙人。财富如滚雪球般纷至沓来，在人生尚属早年之际，他便退隐脱身、不再躬亲劳作，成了家，并在距狼辉地数英里之外购置了一座庄园田产。
-
-闲暇岁月里，昔日与牧师朝夕相处的时光历历重现。他决心亲手检验牧师当年的学说。他在狼辉地教区买下一小块地皮，开凿了一口竖井，果不其然，赫然挖出了*煤炭*。
-
-===Original===
-This discovery revivified the whole man. He cast off sloth, forgot all about retirement, and plunged into business again. Another search, conducted by practical hands, proved the existence of iron.
-
-There was a furore. Collieries were started; iron furnaces set going. It was just at the dawn of the great iron and coal trade. The railways had been started, and the demand was greater than the supply. Romy Baskette and Company soon employed two thousand hands coal-digging and iron-smelting. The man, in fact, wore himself out at the trade of moneymaking. He could not rest. Night and day his brain was at work: An accidental conversation with one of his workmen suggested to him a new idea. The smiths of the time could not make nails fast enough for all the building that was going on. This workman had been a sailor in his day, and had seen nails abroad which were made in batches by machinery, instead of slowly and laboriously, one by one, by hand.
-
-Baskette caught at the idea. He studied and learnt what he could. He made a voyage himself abroad, and soon mastered the secret. He erected machinery, and *cut* nails were first made. The consumption was enormous. The business of this Baskette and Company became so large that it almost passed out of control. Meantime other firms had come and settled, bought land, dug up coal, and set up smelting furnaces. In ten years the population from being absolutely nil rose to thirty-five thousand people. By this time Romy had killed himself. But that mattered little, for he had left a son, and a son who inherited all his genius, and was﻿—if anything still “harder in the mouth.” He was named, from his mother’s family, Sternhold Baskette.
-
-===Chinese===
-这一发现令他整个人脱胎换骨、精神大振。他摒弃了闲散怠惰，将悠然隐退之事抛诸脑后，重新全力杀入商海。由行家里手主持的另一轮勘探，又证实了铁矿的存在。
-
-一时间轰动全境，举世沸腾。煤矿纷纷破土开采，炼铁熔炉昼夜不熄。正值铁与煤大工业狂飙初起之晨曦。铁道初兴，天下对煤铁之需求远超供给。罗米·巴斯克特公司（Romy Baskette and Company）麾下不多时便雇佣了两千名工手从事掘煤与炼铁。实则，这个人在逐利聚财的苦役中生生耗尽了自身心血。他无法停歇。夜以继日，他的脑子都在飞速运转：与手下一名工匠的偶然交谈，又为他撞出一道崭新的灵感。彼时的铁匠即便日夜赶工，打制铁钉的速度也远远赶不上四方浩大营建工地的急需。这名工匠早年曾出海当过水手，曾在海外见识过借助机械成批冲压切割制成的铁钉，无须再靠手工慢条斯理、费力吃劲地一颗颗锻打。
-
-巴斯克特如获至宝紧抓不放。他穷尽一切渠道钻研探求。他甚至亲自扬帆渡海远赴异邦，很快便勘破了其中的关窍秘诀。他运回并架设起机器设备，开创了有史以来最早的*机制切削铁钉*（*cut* nails）。市场消耗吞吐之巨令人咋舌。这间巴斯克特公司的产业版图扩张得如此庞大，乃至几乎到了难以驾驭的境地。在此期间，其他商号也接踵而至在此扎根，置买土地，采掘煤炭，筑炉冶炼。短短十年间，当地人口便从原本的荒芜死寂、空无一人，暴增至三万五千人。至此，罗米已然将自己活活累死。然而这并无大碍，因他膝下留有一子；这个儿子不仅承袭了他全部的绝世天赋，而且若论脾性心志，甚至还要更加“铁齿铜牙、执拗刚愎”。他随母系家族之姓氏，定名为斯特恩霍尔德·巴斯克特（Sternhold Baskette）。
-
-===Original===
-Sternhold picked up the plough-handle which had dropped from his father’s grasp, and continued the good work, never once looking back. But although equally clever, the bent of his genius was different from that of old Romy. Romy was at heart a speculator, and believed in personal property. Sternhold was a Conservative, and put his faith in real property, houses, and land. He kept up the old forges and collieries, but he started no new ones. He invested the money in land and houses, particularly the latter. His life may be summed up in two strokes of genius﻿—the first was bringing the iron horse to Stirmingham, as the new town was called; the second was the building lease investment.
-
-It is hard to give the preeminence to either. They were both profound schemes﻿—neither would have been complete without the other. He did not originate the idea of the railway﻿—that was done for him﻿—but he put it on its legs, and he brought it to the centre of the town.
-
-The original scheme almost omitted Stirmingham. Railways were not then fully understood; their projectors had such vast ideas in their heads, they aimed at long trunk lines, and so this railroad was to connect London, the sea, and a certain large town﻿—larger than Stirmingham then, but now nothing beside the modern city.
-
-Sternhold, as the largest shareholder, and as finding the capital to get through Parliament, prevailed to have the course altered so as to sweep by Stirmingham. He knew that this would improve his property there at least fifty percent. But he had other ideas in his head. The line could not be finished under three years, and in those three years it was his intention to become possessed of the whole ground upon which the town of Stirmingham stood. He foresaw that it would become a mighty centre. He braced up his nerves, and prepared to spend his darling hoards like water.
-
-===Chinese===
-斯特恩霍尔德接过了从亡父手中滑落的犁柄，继续奋力耕耘这番宏图伟业，矢志不渝，绝不回顾。然而，尽管父子二人同样精明过人，其才智禀赋的向背却大相径庭。老罗米骨子里是个投机客，笃信动产与流动资金；斯特恩霍尔德则是个保守派，将全部信条寄托于不动产——房屋与土地之上。他维持着旧有的锻铁炉与煤矿的运转，却不再另辟新灶。他将赚得的真金白银倾注于土地与房产投资，尤以购置房产为最。他的一生功业可归纳为两手神来之笔：其一，是将呼啸的“铁马”（iron horse）引向了这座初具雏形、被称为斯脱明翰（Stirmingham）的新兴市镇；其二，则是开展建筑土地租赁投资（building lease investment）。
-
-两项谋略难分轩轾，实难评定孰高孰低。两者皆系高瞻远瞩的深谋远虑——二者唇齿相依，缺一不可。修建铁路的构想并非由他首倡——自有旁人代劳——但他却凭一己之力让这项事业扎下坚实根基，并硬生生将其牵引至城镇的核心腹地。
-
-最初的铁路规划几乎把斯脱明翰完全遗漏在外。彼时世人对铁路尚未了然通透；发起人脑海里尽是宏大无边的构想，一心直奔绵长的主干干线而去，因而这条铁路原本旨在贯通伦敦、海港与某座大城镇——那座城镇当时诚然比斯脱明翰更为浩大，但与今日崛起的现代都市相比已算不得什么。
-
-斯特恩霍尔德作为最大股东，又出资筹措了促使议会法案得以通行的关键资本，遂成功促成路线改道，使其如雷霆之势横贯斯脱明翰。他心知肚明，此举至少能让他在当地的资产升值百分之五十（50%）。但他胸中尚有更为宏大的算盘。铁路线工程绝非三年之内所能告竣，而在这三年光阴里，他的野心是要将斯脱明翰全城脚下的每一寸土地悉数收归囊中。他早已预见到这里必将化作一座煊赫强盛的枢纽中心。他咬紧牙关，横下一条心，准备将自己视若性命的私藏积蓄如流水般挥霍倾注。
-
-===Original===
-One by one the fields, the plots, the houses, became his; and the greed growing on him, he cast longing eyes on the adjacent marsh, now called Glow’s Lea.
-
-The solicitors he employed tried to restrain his infatuation. They represented to him that even his vast wealth could not sustain this more than kingly expenditure, and as to the marsh, it was sheer madness to purchase it. In vain. Perhaps a tinge of pride had something to do with it. He would buy up the rotten old Swamp where his progenitor had dwelt, drain it, and cover it with mansions.
-
-But now came a difficulty﻿—the title to the ground was not all that could be wished. James had been dead some years, but it was well-known that had Arthur returned﻿—if Arthur still lived, or his heirs﻿—that James had no right. He had enjoyed the farm and the land, such as it was, unmolested, all his life. He had married, and had eight sons. Six of these had married since, and most of them had children.
-
-As none could claim the property, they all found a miserable livelihood upon it, somehow or other. They had degenerated into a condition little better than that of the squatters in the Swamp.
-
-===Chinese===
-田野、地块、屋宇，一处接一处相继归入他的名下；随着贪欲日炽，他又把垂涎欲滴的目光投向了邻近那片如今被唤作“辉地莉亚荒滩”（Glow’s Lea）的沼泽泽地。
-
-他雇佣的事务律师们竭力劝阻他这般近乎痴狂的执念。律师们向他力陈：纵使他坐拥金山银海，也断然经不起这等超越帝王般的靡费挥霍；至于买下那片沼泽，更纯属无理取闹的癫狂之举。然而规劝尽属徒劳。或许，心底隐隐作祟的几分傲骨与虚荣在推波助澜：他非要把当年始祖寄居的那片腐臭荒凉的老泽地悉数买断，将水排干，在上面盖满巍峨豪宅不可。
-
-然而，棘手难题随之浮现——该片土地的产权归属并非尽如人意。詹姆斯业已谢世数年，但人尽皆知的是：倘若阿瑟有朝一日归来——或者倘若阿瑟或其嗣子尚在人世——詹姆斯实则全无合法的产权资格。詹姆斯平生虽未受任何惊扰，安然享用了这座农场与那些鄙陋田地一辈子；他娶妻生子，膝下育有八个儿子。其中六个日后皆已婚配，大多儿女成群。
-
-鉴于谁也无权名正言顺地主张整份家产的独占产权，众人便稀里糊涂、各显其能地寄生在这片土地上勉强度日。他们的境况日渐堕落退化，与当年沼泽里的那些棚户草民相比，简直好不到哪里去。
-
-===Original===
-Three families lived in the farmhouse, constantly quarrelling; two made their dwelling in the cowsheds, slightly improved; one boiled the pot in the great carthouse, and the two single men slept in the barn. Such a condition of slovenliness and dirt it would be hard to equal. And the language, the fighting, and the immorality are better left undescribed! The clergyman of Wolfs Glow wished them further.
-
-To these wretches the offers of Sternhold Baskette came like the promised land. He held out £300 apiece, on condition that they would jointly sign the deed and then go to America. They jumped at it. The solicitor warned Baskette that the contract was not sound. He asked, in reply, if anyone could produce the deed under which the property descended by “heirship.” No one could. Somehow or other it had been lost.
-
-In less than a month eight Sibbolds, with their wives and families, were en route to the United States, and Sternhold took possession. Then came the Swamp settlement difficulty.
-
-At first Baskette thought of carrying matters with a high hand. The squatters said they had lived there for two generations, or nearly so, and had paid no rent. They had a right. Sternhold remembered that they were of his clan. He gave them the same terms as the Sibbolds﻿—and they took them. Three hundred pounds to such miserable wretches seemed an El Dorado.
-
-===Chinese===
-三大家子挤在农舍主屋里，无日不吵；两家在略加修葺的牛棚里安家安歇；一家在宽大的大车棚里支锅造饭；剩下的两个单身汉则蜷缩在谷仓草堆里过夜。其邋遢肮脏之状，世间实难找出第二处堪与匹敌。至于他们口吐的污言秽语、日常的拳脚斗殴与道德败坏之行径，更是笔墨难以尽述！狼辉地的本堂牧师巴不得这群祸害滚得越远越好。
-
-对于这群穷愁潦倒的无赖而言，斯特恩霍尔德·巴斯克特的开价犹如天降的应许之地。他开出每人 300 英镑（£300）的重金，条件是他们必须共同在地契文书上签字画押，随后远走高飞迁往美洲。他们当场欣喜若狂、求之不得。事务律师警告巴斯克特，此等契约在法律上并不稳固。巴斯克特反诘道，是否有人能拿出证明该财产依凭“世袭限定继承权”（heirship）下传的原始契据？无人能够出示。那份地契不知何故早已湮灭遗失。
-
-不出一个月，西博尔德家族八房人马携同妻儿眷属，便已悉数登程取道远赴美利坚合众国，斯特恩霍尔德顺理成章接管了产业。紧接着摆在面前的，则是泽地棚户定居点的棘手难题。
-
-起初，巴斯克特本打算以雷霆手段强硬弹压。然而那些棚民咬定自己已在当地繁衍生息了两代人，或相差无几，且历来分文未付租金。他们自有一份生存公理。斯特恩霍尔德猛然忆起那些人原是自己的同族宗亲。他遂向他们开出了与西博尔德家一模一样的宽厚条件——他们亦欣然全盘笑纳。三百镑（300 镑 / £300）对于这群困顿不堪的赤贫穷民而言，简直不啻为一座取之不竭的黄金国（El Dorado）。
-
-===Original===
-They signed a deed, and went to America, filling up half a vessel, for there were seventeen heads of families, and children *ad libitum*.
-
-Thus Sternhold bought the farm and the Swamp for £7,500. His aim in getting them to America was that no question of right might crop up﻿—for the Cunard line was not then what it is now, and the passage was expensive and protracted. He reckoned that they would spend the money soon after landing, and never have a chance of returning.
-
-Meantime the railway came to a standstill. There had been inflation﻿—vast sums of promotion money had been squandered in the usual reckless manner, and ruin stared the shareholders in the face. To Sternhold it meant absolute loss of all, and above everything, of prestige.
-
-Already the keen business men of the place began to sneer at him. At any cost the railway must be kept on its legs. He sacrificed a large share of his wealth, and the works recommenced. The old swamp, or marsh, was drained.
-
-===Chinese===
-他们在契据上画了押，动身远赴美洲，足足挤满了半艘大船，因阖族共有十七户家主，膝下子嗣更是随意繁衍，不计其数（*ad libitum*）。
-
-就这样，斯特恩霍尔德总计耗资 7,500 英镑（£7,500），将整座农场与整片泽地彻底买断。他千方百计诱使他们远渡美洲，纯为斩草除根、防范日后冒出任何产权纠葛——因彼时的冠达邮轮（Cunard line）绝非当今这般便捷畅达，横渡大洋既靡费昂贵又漫长难耐。他料定这群人踏上彼岸不久便会将钱财挥霍一空，此生再无资财返归故土。
-
-在此期间，铁路建设却骤然陷入停滞泥潭。市面上通货虚掷膨胀——巨额的发起筹备资金照例被肆意挥霍殆尽，破产灭顶之灾直逼股东眼前。对于斯特恩霍尔德而言，这不仅意味着倾家荡产、满盘皆输，更致命的是声誉威望的荡然无存。
-
-当地那些嗅觉敏锐的精明商贾，早在一旁冷嘲热讽、嗤之以鼻。无论付出何等沉重代价，铁路工程都必须死死挺立运转。他咬牙割舍了自身绝大部分资财，工程终于重整旗鼓、再度复工。昔日那片老泽地或沼泽，亦被彻底排干沥尽。
-
-===Original===
-Sternhold had determined to make this the Belgravia of Stirmingham, and had the plans prepared accordingly. They were something gigantic in costliness and magnificence. His best friends warned and begged him to desist. No; he would go on. Stirmingham would become the finest city in England, and he should be the richest man in Europe. Up rose palatial mansions, broad streets, splendid clubhouses﻿—even the foundations of a theatre were laid. And all this was begun at once. Otherwise, Sternhold was afraid that the compass of an ordinary life would not enable him to see these vast designs finished. So that one might walk through streets with whole blocks of houses only one story high.
-
-Everything went on swimmingly, till suddenly the mania for speculation which had taken possession of all the kingdom received a sudden check by the failure of a certain famous railway king.
-
-As if by magic, all the mighty works at Stirmingham ceased, and Sternhold grew sombre, and wandered about with dejected step. His friends, men of business, reminded him of their former warnings. He bent his head, bit his lip, and said only, “Wait!”
-
-Meantime the line had been constructed, but was not opened. The metals were down, but the stations were not built, and the locomotives had not arrived. Everybody was going smash. Several collieries failed; land and houses became cheap. Sternhold invested his uttermost in the same property﻿—bought houses, till he had barely enough to keep him in bread and cheese. Still they laughed and jeered at him, and still he said only, “Wait!”
-
-This place, this swamp, seemed to be fated to demonstrate over and over again at one time the futility of human calculation, and at another what enormous things can be accomplished by the efforts of a clever man.
-
-===Chinese===
-斯特恩霍尔德立誓要将此地打造成斯脱明翰的贝尔格拉维亚（Belgravia of Stirmingham），并依此延聘名家绘制了规划蓝图。诸般设想之奢华瑰丽、开销用度之浩繁庞大，委实令人瞠目结舌。至交好友纷纷苦口婆心规劝哀求他适可而止。绝不；他非要一意孤行到底。斯脱明翰必将跃居全英格兰最首屈一指的煊赫都市，而他也将一跃成为全欧洲最富可敌国的巨贾豪强。一座座宛如宫殿般的巍峨府邸、一条条宽敞宏阔的大道、一幢幢金碧辉煌的会社大楼拔地而起——甚至连一座大剧院的坚实地基都已动工奠定。这一切工程皆在同一时刻齐头并进。盖因斯特恩霍尔德深恐仅凭凡人寻常寿数的短暂光阴，根本来不及亲眼目睹这一幅幅宏图霸业最终告竣。以至游人信步穿行街市之间，举目皆见整条整街的连绵华宅不过只盖起了一层楼高。
-
-万事皆进展得顺风顺水，孰料席卷全英王国的投机狂潮，因某位赫赫有名的“铁路大王”（railway king）轰然破产垮台，而骤然遭受当头一棒。
-
-宛若着了魔咒一般，斯脱明翰的一切宏大浩瀚工程刹那间戛然而止，斯特恩霍尔德面色阴郁冷峻，步履颓唐地在四下徘徊漫步。那些在商海打滚的故旧友人，纷纷搬出昔日的告诫当面数落。他只是低垂着头，紧咬嘴唇，吐出的唯有一字：“等！”
-
-在此期间，铁路线路虽已铺设完工，却未能通车营运。铁轨钢轨业已铺就，各处车站却未及落成，机车车头亦迟迟未见踪影。满城上下人人濒临破产倒闭。数家煤矿相继倒闭关门；土地与房屋跌成白菜价。斯特恩霍尔德却将全部身家搜刮殆尽，倾注于同类地产之上——不断扫荡吃进房产，直至手头剩下的银钱仅够糊口买些面包与奶酪度日。众人依旧对他冷嘲热讽、百般嗤笑，而他自始至终唯有一声冷语：“等！”
-
-这方土地，这片昔日的沼泽，冥冥中仿佛命中注定要一次又一次向世人昭示：时而印证人类机关算尽的苍白徒劳，时而又昭示凭一介智者的奋力拼搏，究竟能在人间创下何等惊天动地的伟业奇迹。
-
-## IV / 第四章
-
-===Original===
-The owner of three parts of Stirmingham﻿—now a monstrous overgrown city, just building a cathedral﻿—actually had nothing but a little bread and cheese for supper. There were people who condoled with him, and offered to lend him sums of money﻿—not large, but very useful to a starving man, one would have thought. He shrugged his shoulders and said, “Thank you; I’ll wait.”
-
-Certain keen speculators tried to come round him in twenty different ways. They represented that all this mass of bricks and mortar﻿—this unfinished Belgravia﻿—really was not worth owning; no one could ever find the coin to finish the plans, and house property had depreciated ninety percent.
-
-“Very true,” said Sternhold. “Good morning, gentlemen.”
-
-He held on like grim death. Men of genius always do﻿—mark Caesar, and all of them. ’Tis the bulldog that wins.
-
-===Chinese===
-斯脱明翰（Stirmingham）绝大部分产业的主人——此时该市已是一座庞大臃肿、野蛮扩张的巨邑，眼下正筹建一座主教座堂——晚饭居然除了一点干面包和奶酪之外别无他物。有些人对他表示同情慰问，并主动提出借给他几笔钱财——数额虽不大，但人们本以为这对于一个忍饥挨饿的人来说，自是大有裨益。他耸了耸肩，只道：“多谢，我等得起。”
-
-某些精明的投机客使尽二十种（20种）百般花样，企图将他笼络劝服。他们向他力陈，眼前这一大片砖瓦灰浆——这片半途而废的贝尔格拉维亚（Belgravia）——着实毫无保有之价值；绝不可能有人筹措得出足以竣工这些规划的真金白银，况且房产早已贬值了百分之九十（90%）。
-
-“所言极是，”斯特恩霍尔德说，“诸位先生，早安，请便罢。”
-
-他像死神索命般死死硬撑到底。天才之辈莫不如此——瞧瞧凯撒（Caesar），以及古往今来的所有英豪便知。唯有死咬不放的牛头犬才能最终制胜。
-
-===Original===
-By-and-by things began to take a turn. The markets looked up. Iron and coal got brisker. The first locomotive was put on the line, then another, and another; London could be reached in two hours, goods could be transmitted in six, instead of thirty by the old canal or turnpike.
-
-The Stock Exchange got busy again. You could hear the masons and bricklayers﻿—chink, tink, tinkle, as their trowels chipped off the edges﻿—singing away in chorus. The whistle of the engines was never silent. Vast clouds of smoke hung over the country from the factories and furnaces. Two or three new trades were introduced﻿—among others, the placed goods, cheap jewellery, and idol-making businesses, and trade-guns for Africa. Rents began to rise; in two years they went up forty percent. The place got a name throughout the length and breadth of the kingdom, and a Name is everything to a town as well as to an individual.
-
-But by a curious contradiction, just as his property began to rise in value, and his investment looked promising, Sternhold grew melancholy and walked about more wretched than ever. The truth soon leaked out﻿—he had no money to complete his half-finished streets and blocks of houses. Nothing could induce him to borrow; not a halfpenny would he take from any man.
-
-There the streets and houses, the theatres, clubhouses, magnificent mansions, huge hotels, languished, half-finished, some a story, some two stories high, exposed to wind and weather. In the midst of a great city there was all this desolation, as if an enemy had wreaked his vengeance on this quarter only.
-
-===Chinese===
-渐渐地，时局开始迎来了转机。行市行情日渐抬头。生铁与煤炭交易重新活跃起来。第一台蒸汽机车驶上了铁轨，随后是第二台、第三台；如今前往伦敦仅需两个小时（2小时），货物送达只需六个小时（6小时），而在以往循着老运河或收费公路，则需要整整三十个小时（30小时）。
-
-证券交易所再度喧嚣繁忙起来。你可以听见石匠和瓦工们——瓦刀敲削石棱发出铿锵丁当的清脆声响——齐声放开嗓子引吭高歌。火车机车的汽笛声终日不绝于耳。工厂与熔炉喷吐出的滚滚浓烟笼罩在乡野上空。两三门新兴行当被引入城中——其中便有镀层器皿、廉价首饰、神像制造，以及销往非洲的贸易火枪。地租与房租开始飙升；短短两年（2年）间就上涨了百分之四十（40%）。这座城邑的大名传遍了王国的每一个角落，而名声对于一座城镇、正如对于一个凡人一样，便是立身的一切。
-
-然而出于一种奇特的矛盾，正当其地产价值水涨船高、投资前景一片大好之际，斯特恩霍尔德却愈发郁郁寡欢，形销骨立地四处踯躅，比以往任何时候都更显得落魄凄惶。实情很快便泄露出来——他根本没有现钱来竣工那些修筑了一半的街道与连排楼宇。没有任何缘由能劝诱他去借贷分文；无论何人的哪怕半个便士，他也断不肯借取。
-
-街道与房舍、剧院、会所、宏伟府邸、巍峨饭店，全都半途而废地荒弃在那里，有的仅有一层，有的高两层，任由凄风苦雨摧残剥蚀。在这座巍峨巨邑的腹心，竟弥漫着这般满目荒凉，宛如某个死敌单单挑选了这一街区肆意倾泄报复之怒火。
-
-===Original===
-Large as were the sums derived from his other properties﻿—houses and shops and land, which were occupied﻿—it was all eaten up in the attempt to finish this *marble* Rome in the middle of a brick Babylon. Heavy amounts too had to be disbursed to keep the railway going, for it did not pay a fraction of dividend yet. Men of business pressed on Sternhold. “Let us complete the place,” they said. “Sell it to us on building leases; no one man can do the whole. Then we will form three or four companies or syndicates, lease it of you, complete the buildings, and after seventy years the whole will revert to you or your heirs.”
-
-Still Sternhold hesitated. At last he did lease a street or two in this way to a company, who went to work like mad, paid the masons and bricklayers double wages, kept them at it day and night, and speedily were paying twenty percent, dividends on their shares out of the rents of the completed buildings. This caused a rush. Company after company was formed. They gave Sternhold heavy premiums for the privilege to buy of him; even then it was difficult to get him to grant the leases. When he did accept the terms and the ready cash, every halfpenny of it went to complete streets on his own account; and so he lived, as it were, from hand to mouth.
-
-After all this excitement and rush, after some thousands of workmen were put at it, they did not seem to make much impression upon the huge desolation of brick and mortar. Streets and squares rose up, and still there were acres upon acres of wilderness, foundations half-dug out and full of dirty water, walls three feet high, cellars extending heaven only knew where.
-
-===Chinese===
-尽管他从其他已入驻租用的产业——房产、商铺与土地——中获取的收益数额颇丰，但全都被投入到在这座砖造巴比伦正中修筑一座*大理石*罗马的企图中，吞噬得干干净净。为了维持铁路运转，他还必须支付巨额开销，因为铁路迄今尚未派发分文红利。精明商人纷纷向斯特恩霍尔德进言施压：“交由我们来竣工这片地方罢，”他们说，“以营造租约（building leases）的形式将其租售给我们；单凭一己之力，绝不可能独揽全局。届时我们将组建三四家公司或辛迪加联合体，向您承租土地，完成全部建筑营造，待七十年（70年）租期届满，整座产业便将悉数归还给您或您的后嗣。”
-
-斯特恩霍尔德依旧迟疑不决。最终，他确乎以此种方式将一两条街租给了一家公司，该公司如痴如狂地投入营建，给石匠与瓦工开出双倍工钱，驱使他们日夜连轴赶工，不久便从已竣工建筑的地租收入中，为其股份派发高达百分之二十（20%）的股息分红。这引发了一阵疯狂的抢购狂潮。一家又一家公司如雨后春笋般接连成立。他们为了争夺向他承租购买的特权，向斯特恩霍尔德奉上巨额权利金（premiums）；然而即便是这样，想要说动他批出批租契约仍是千难万难。而每当他应允了条件、收下了现银，每一文半便士又全都被他投入到由自己名下继续营造街道的无底洞里；如此一来，他本人的生活可以说依旧过得朝不保夕、捉襟见肘。
-
-历经这番狂热轰烈与喧嚣竞逐，在数以千计的工匠劳力投入营建之后，对于那片由砖石灰浆构筑的浩瀚荒芜废墟，似乎并未造成多么显著的改观。一条条街道与广场拔地而起，然而四周依然横亘着连绵数英亩的荒蛮旷野，地基只挖了一半便积满了肮脏污浊的污水，残垣断壁不过三英尺（3英尺）高，纵横交错的地窖深不可测，唯有老天爷才晓得通向何方。
-
-===Original===
-People came for miles to see it, and called it “Baskette’s Folly.” After a while, however, they carefully avoided it, and called it something worse﻿—i.e. “The Rookery;” for all the scum and ruffianism of an exceptionally scummy and ruffianly residuum chose it as their stronghold. Thieves and worse﻿—ill-conditioned women﻿—crowds of lads, gypsies, pedlars﻿—the catalogue would be as long as Homer’s﻿—took up their residence in these foundations and cellars. They seized on the planks which were lying about in enormous piles, and roofed over the low walls; and where planks would not do they got canvas.
-
-Now, it is well-known that this class of people do not do much harm when they are scattered about and separated here, there, and everywhere over a city; but as soon as they are concentrated in one spot, then it becomes serious. Gangs are formed, they increase in boldness; the police are defied, and not a house is safe.
-
-This place became a crying evil. The papers raved about it, the police (there were police now) complained and reported it to headquarters. There was a universal clamour. By this time Stirmingham had got a corporation, aldermen, and mayor, who met in a gorgeous Guildhall, and were all sharp men of business. Now the corporation began to move in this matter of “Baskette’s Folly.” Outside people gave them the credit of being good citizens, animated by patriotic motives, anxious for the honour of their town, and desirous of repressing crime. Keen thinkers knew better﻿—the Corporation was not above a good stroke of business. However, what they did was this: After a great deal of talk and palaver, and passing resolutions, and consulting attorneys, and goodness knows what, one morning a deputation waited upon Sternhold Baskette, Esq., at his hotel (he always lived at an hotel), and laid before him a handsome proposition. It was to the effect that he should lease them the said “Folly,” or incomplete embryo city, for a term of years, in consideration whereof they would pay down a certain sum, and contract to erect buildings according to plans and specifications agreed upon, the whole to revert in seventy years to Sternhold or his heirs.
-
-===Chinese===
-人们从数英里外纷至沓来一睹奇观，将其戏称为“巴斯克特的蠢事”（Baskette’s Folly）。然而过了一阵子，人们便小心翼翼地绕道而行，改以更恶劣的字眼唤它——亦即“群鸦巢”（The Rookery）；盖因在一群格外下流凶顽的社会渣滓之中，一切败类恶棍皆选定此地作为盘踞的大本营。盗贼以及较盗贼犹有过之之辈——品行恶劣的娼妇、成群结伙的市井浪子、吉普赛人、行商小贩——若要一一罗列，名册恐怕能同荷马史诗里的战船表一般漫长——统统在这片残存地基与深邃地窖里安营扎寨、栖身定居。他们肆意强占堆积如山的散落木板，搭在矮墙上充作屋顶；若是木板不够用，他们便扯来帆布遮风挡雨。
-
-众所周知，此等市井莠民若散居在城市各处、东一撮西一簇地零落分流，倒也造不成多大危害；然而他们一旦扎堆盘踞在一处，局势便立时变得不可收拾。帮派由此纠集成势，行径愈发猖狂胆大；他们公然蔑视警宪，致使全城没有哪一户人家能够安枕无忧。
-
-此地演变成了一处万民痛斥的罪恶毒瘤。各家报纸口诛笔伐、大张挞伐，警察（如今城里已有警队设立）怨声载道，屡屡向总署呈递告急报告。全城舆论一片哗然。此时斯脱明翰已然组建了市政法团（Corporation），设立了市府参事（aldermen）与市长（mayor），他们齐聚在金碧辉煌的市政厅（Guildhall）共商政务，人人皆是精明过人的生意好手。如今市政当局开始在“巴斯克特的蠢事”这一事端上采取动作了。外界民众盛赞他们是恪尽职守的优良市民，出于热忱的爱乡爱城动机，既关切本镇的声誉，又一心除恶禁暴、压制罪行。然而洞若观火之辈心如明镜——市政法团绝不介意顺手捞上一笔绝妙的商业巨利。无论如何，他们的行事手腕如下：历经连篇累牍的高谈阔论与空洞套话，通过了一道道决议，咨询了事务律师，以及经历了只有天晓得的繁文缛节之后，一天清晨，一支代表团前往斯特恩霍尔德·巴斯克特老爷（Sternhold Baskette, Esq.）下榻的旅店拜会（他素来在旅店寓居），并向他呈递了一份优厚体面的方案。方案的大致内容是：由他将所谓的“狂想楼”或曰未竣工的雏形新城，批租给当局若干年期；作为对价，当局将当场支付一笔定金款项，并签约承诺按照双方议定的规划与工程规程建造楼宇，整座新城在七十年（70年）后悉数归还给斯特恩霍尔德或其法定继承人。
-
-===Original===
-Sternhold fought hard﻿—he asked for extravagant terms, and had to be brought to reason by a threat of an appeal by the Corporation to Parliament for a private Act.
-
-This sobered him, for he was never quite happy in his secret mind about his title. Terms were agreed upon, the earnest money paid, and the masons began to work. Then suddenly there was an uproar. The companies or syndicates who had leased portions of the estate grew alarmed lest this enormous undertaking should, when finished, depreciate their property. They cast about for means of opposing it. It is said﻿—but I cannot believe it﻿—that they gave secret pay to the thieves and ruffians in the cellars to fight the masons and bricklayers, and drive them off.
-
-At all events serious collisions occurred. But the Corporation was too strong. They telegraphed to London and got reinforcements, and carried the entrenchments by storm.
-
-Then, so goes the discreditable rumour, the companies bribed the masons and bricklayers, who built so badly that every now and then houses fell in, and there was a fine loss! Finally they got up an agitation, cried down the Corporation for wasting public funds, and, what was far more serious, brought high legal authority to prove that *as a Corporation* they had no power to pledge themselves to such terms as they had, or indeed to enter into such a contract without polling the whole city.
-
-===Chinese===
-斯特恩霍尔德寸步不让、锱铢必争——他狮子大开口索要离谱的苛刻条件，直到市政法团威胁要向议会提请颁布特别私法案（private Act）予以强制征用，才迫使他恢复了理智。
-
-这一招让他彻底清醒下来，因为在内心深处，他对自己对这片土地的产权权属始终耿耿于怀、心怀不安。双方最终达成了协议条款，定金付讫，石匠们随即破土动工。然而刹那间平地起风波。早前承租了该地产若干街区的各家公司或辛迪加联合体登时惊恐万分，唯恐这一庞然工程一旦大功告成，反倒会使他们手中的产业大幅贬值。他们开始四处钻营罗织阻挠对抗之策。坊间传闻——尽管我委实难以置信——声称他们暗中塞钱给地窖里的群贼恶棍，雇佣他们聚众围攻石匠与泥瓦工，并将其暴力驱逐。
-
-无论如何，现场确乎爆发了极其严重的流血冲突。然而市政法团的势力太过雄厚。他们向伦敦拍发加急电报调集增援警力，最终以雷霆万钧之势强攻攻克了暴徒盘踞的堡垒工事。
-
-随后，据那条极不光彩的传闻所述，各大公司又暗中收买行贿石匠与瓦工，教他们偷工减料粗制滥造，致使房屋时不时发生坍塌，造成了惨重的损失！最终，他们掀起了一场舆论风暴，大肆抨击痛斥市政法团挥霍公帑，更有甚者，他们还搬出了最高级别的法律权威人士，以证明市政当局*以法团身份*，根本无权许下如此这般的承诺条款，甚至在未获全城市民公投表决之前，压根儿无权缔结此类合同契约。
-
-===Original===
-This alarmed the Corporation. There were secret meetings and long faces. But if one lawyer discovers a difficulty, another can always suggest a way round the corner. The Corporation went to Parliament, and got a private Act; but they did not go as a body. They went through Sternhold, who was persuaded; and indeed it looked plausible, that by so doing, and by getting the sanction of the House of Commons, he improved his own title.
-
-Then the Corporation smiled, and built away faster than ever. In the course of an almost incredibly short time the vast plans of Sternhold were completed by the various companies, by the Corporation, and by himself; for every penny he got as premium, every penny of ground-rent, every penny from his collieries, iron furnaces, and cut-nail factories, went in bricks and mortar. It was the most magnificent scheme, perhaps, ever started by a single man. The city was proud of it. Like Augustus, he had found it brick, and left it marble.
-
-Yet, in reality, he was no richer. The largest owner, probably, of house property in the world, he could but just pay his way at his hotel. Although he had a fine country house (which old Romy had purchased) in the suburbs, he never used it﻿—it was let. He preferred a hotel as a single man because there was no trouble to look after servants, etc. He lived in the most economical manner﻿—being obliged to, in fact.
-
-Yet this very economy increased the popular belief in his riches. He was a miser. Give a man that name, let it once stick to him, and there is no limit to the fables that will be eagerly received as truth. Give a dog a bad name and hang him. Call a man a miser, and, if he is so inclined, he can roll in borrowed money, dine every day on presents of game and fish, and marry anyone he chooses. I only wish I had the reputation.
-
-===Chinese===
-这着实让市政法团惊慌失措。密谋会议接连召开，人人面如土色、愁眉不展。然而倘若一个律师寻出一处刁难症结，另一个律师便总能出谋划策绕过弯子。市政法团向议会请愿，成功获准了一道特别私法案；但他们并非以法团集体名义出面，而是假借斯特恩霍尔德之名提请。后者被说服并深信不疑；而且听上去确也合情合理——通过借此路径获取下议院（House of Commons）的法定背书，他自身对那片地产的产权凭证亦将得以巩固与确权。
-
-于是市政法团喜笑颜开，以前所未有的速度加紧营建。在一段短得近乎令人难以置信的岁月里，斯特恩霍尔德那宏伟壮阔的宏图大略，经由各家公司、市政法团以及他本人的合力推展，终于大告功成；盖因他所斩获的每一文权利金、每一文地皮租金，以及来自煤矿、炼铁高炉和机制切钉作坊的每一枚便士，统统全数倾注进了砖瓦灰浆之中。这堪称有史以来由区区一介凡人独自肇启的最为宏伟浩瀚的规划。全城皆引以为傲。正如奥古斯都大帝（Augustus）当年所言，他接手的是一座砖造的城池，留下的却是一座大理石的巨都。
-
-然而在骨感现实中，他并未因此变得更加富有。他很可能是这世间坐拥房产规模至巨的地主，但他手中的进项却仅仅勉强够支付他在旅店里的起居食宿账单。尽管他在城郊拥有一处典雅优美的乡间府邸（当年由老罗米·巴斯克特所购置），但他却从未踏足安居——那座宅子早已招租外赁。作为一个单身汉，他更乐意寄居旅馆，因为这样便省去了料理仆役雇工等繁琐杂务。他过着极尽节俭的生活——实际上，乃是迫于生计不得不尔。
-
-然而恰恰是这份寒酸节俭，反倒加深了民间凡夫对他腰缠万贯的执念。他成了人们口诛笔伐的守财奴。一旦给一个人扣上这顶名号、一旦这个恶名被粘在身上，民间便会争先恐后地将无数荒诞不经的流言神话当作真凭实据来奉若神明。欲加之罪，何患无辞；若唤作恶犬，便可缢之于树。叫一个男人为守财奴罢——只要他乐意，他便能在借贷而来的如山金银中肆意打滚，日日享用他人奉上的珍禽鲜鱼厚礼，迎娶这世间他所相中的任何意中人。我惟愿自己也能坐拥这等声名！
-
-===Original===
-No one listened to Sternhold’s constant reiteration of what was true﻿—that he was really poor. It was looked upon as the usual stock-in-trade language of a miser. His fame spread. Popular rumour magnified and magnified the tale till it became like a chapter from the Arabian Nights.
-
-After all, there was some grain of truth in it. If he could have grasped all that was his, he would have surpassed all that was said about his riches.
-
-At last the *Stirmingham Daily News* hit upon a good idea to outdistance its great rival the *Stirmingham Daily Post*. This idea was a “Life of Sternhold Baskette, the Miser of Stirmingham.” After the editor had considered a little, he struck out “miser,” and wrote “capitalist”﻿—it had a bigger sound.
-
-The manuscript was carefully got up in secret by the able editor and two of his staff, who watched Sternhold like detectives, and noted all his peculiarities of physiognomy and manner. They knew﻿—these able editors know everything﻿—that the public are particularly curious how much salt and pepper their heroes use, what colour necktie they wear, and so on. As the editor said, they wanted to make Sternhold the one grand central figure﻿—perfect, complete in every detail. And they did it.
-
-===Chinese===
-对于斯特恩霍尔德一遍又一遍反复重申的大实话——即他其实家无余财、赤贫如洗——却根本无人理睬信服。这反倒被世人视作守财奴惯用的陈词滥调与装穷遮羞布。他的赫赫威名四处传扬。民间街谈巷议对这一神话添油加醋、层层放大，直至将其渲染得犹如《一千零一夜》（Arabian Nights）中的玄奇篇章。
-
-平心而论，这流言倒也并非全无半点真实依据。倘若他真能将名下所有产业的变现价值尽数攥入掌心，其巨富程度甚至足以超越世人关于其泼天身家的一切夸张传闻。
-
-终于，《斯脱明翰每日新闻》（*Stirmingham Daily News*）想出了一个绝妙点子，用以在发行竞争中彻底击溃甩开它的宿命劲敌《斯脱明翰每日邮报》（*Stirmingham Daily Post*）。这一奇思妙想便是撰写出版一部《斯脱明翰守财奴斯特恩霍尔德·巴斯克特传》（*Life of Sternhold Baskette, the Miser of Stirmingham*）。主编略作沉吟盘算后，提笔划去了“守财奴”，改写为“资本巨擘”（capitalist）——听起来排场更为宏大气派。
-
-书稿由这位干练的主编与他手下的两名（2名）撰稿干将暗中精心罗织而成；他们如同盯梢密探一般紧紧盯住斯特恩霍尔德的一举一动，巨细靡遗地记录下他相貌举止的一切怪癖特征。他们心知肚明——这些精明能干的主编对世事无所不知——普罗大众对于其心目中的英雄人物平日撒多少盐巴和胡椒、佩戴何种颜色的领带等等细枝末节，往往抱有超乎寻常的窥探狂热。正如主编所言，他们要将斯特恩霍尔德塑造成独一无二、巍然矗立的中心风云巨擘——无懈可击，每一个细节皆丰满圆润。而他们确乎做到了这一点。
-
-===Original===
-They traced his origin and pedigree﻿—this last was not quite accurate, but near enough. They devoted 150 pages to a mere catalogue of his houses, his streets, his squares, clubhouses, theatres, hotels, railways, collieries, ironworks, nail factories, estates, country mansions, etc. They wrote 200 pages of speculations as to the actual value of this enormous property; and modestly put the total figure at “something under twenty millions, and will be worth half as much again in ten years.” They did not forget the building leases; when these fell in, said the memoir, he or his heirs would have an income of £750,000 per annum.
-
-They carefully chronicled the fact that the capitalist had never married, that he had no son or daughter, that he was growing old, or, at least, past middle age, and had never been known to recognise anyone as his relation (having, in fact, shipped the whole family to America). What a glorious thing this would be for some lucky fellow! They finished up with a photograph of Sternhold himself. This was difficult to obtain. He was a morose, retiring man﻿—he had never, so far as was known, had his portrait taken. It was quite certain that no persuasion would induce him to sit for it. The able editor, however, was not to be done. On some pretext or other Sternhold was got to the office of the paper, and while he sat conversing with the editor, the photographer “took him” through a hole made for the purpose in the wooden partition between the editor’s and subeditor’s room. As Sternhold was quite unconscious, the portrait was really a very good one. Suddenly the world was taken by storm with a “Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.”
-
-The able editor did not confine himself to Stirmingham. Before the book was announced he made his London arrangements, also with the lessees of the railway bookstalls. At one and the same moment of time, one morning Stirmingham woke up to find itself placarded with huge yellow bills (the *News* was Liberal then﻿—it turned its coat later on﻿—and boasted that John Bright had been to the office), boys ran about distributing handbills at every door, men stood at the street corners handing them to everybody who passed.
-
-===Chinese===
-他们细细考索了他的身世起源与家世谱系——虽说这后者考据得并不十分精确，却也八九不离十。他们单单为了罗列其名下房舍、街道、广场、会所、剧院、饭店、铁路线路、煤矿、铁厂、制钉厂、庄园地皮、乡间府邸等等财产目录，便耗费了整整 150 页（150 pages）篇幅。他们又挥洒了整整 200 页（200 pages），深入推算这笔滔天产业的实际资产总值；并“谦逊克制”地将最终估值定在“略低于两千万英镑（20,000,000镑），且在十年（10年）之内价值将再翻半番”。他们亦未曾遗漏营造租约；传略声称，一旦这批租约期满收回，他或其法定继承人每年将坐收高达 750,000 英镑（£750,000）的年息地租收入。
-
-他们极其详尽地载明了一桩事实：这位资本巨擘终身未娶，膝下无儿无女，如今已渐趋风烛残年，或者至少已年逾半百，且生平从未承认过任何亲眷族人（实际上，他早已将整个家族全部遣送放逐至美洲）。对于某位幸运儿而言，这该是何等天降洪福的无上荣光！作为全书压轴，他们附上了一张斯特恩霍尔德本人的亲笔肖像照。此物实乃千难万险方才求得。他生性阴郁孤僻、深居简出——据外界所知，他平生从未拍摄过肖像。毫无疑问，任凭如何巧舌如簧，也休想劝诱他端坐照相。然而这位神通广大的主编岂是轻易甘休之辈。他借故找了个由头将斯特恩霍尔德诱至报馆编辑室，趁他坐着同主编交谈之际，摄影师透过主编室与副主编室之间木板隔墙上特意凿出的暗孔，神不知鬼不觉地为他“偷拍”下了尊容。因斯特恩霍尔德浑然不觉，拍出的肖像神态自然、惟妙惟肖，端的是一张上乘之作。霎时间，天下读者皆为一则轰动通告所震撼——《斯脱明翰资本巨擘斯特恩霍尔德·巴斯克特传：其滔天财富、家世谱系考等，全书 500 页，大八开，附插图，售价 7 先令 6 便士》（*Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.*）。
-
-这位干练的主编并未将眼界局限于斯脱明翰一隅。在本书正式宣发前，他便妥善办妥了伦敦方面的发行联络，并与各大铁路书摊的承租商订立了契约。在同一时分，一天清晨，斯脱明翰市民一觉醒来，赫然发现全城上下贴满了巨幅黄色海报宣传单（《新闻报》彼时乃属自由党阵营——日后它才倒戈反水变节——当年还曾吹嘘约翰·布莱特〔John Bright〕曾亲临报馆视察指导），报童们满街飞奔向家家户户门缝里塞送传单，壮汉们则驻足于大街小巷的十字街头，向每一位过往行人手中递塞传单。
-
-===Original===
-Flaring posters were stuck up at every railway station in the kingdom; ditto in London. The dead walls and hoardings were covered with yellow paper printed in letters a foot long. Three hundred agents, boys, girls, and men, walked all over the metropolis crying incessantly “Twenty Millions of Money,” and handing bills and cards to everyone. The *Athenaeum, Saturday Review, Spectator*, and *Times*; every paper, magazine, review; every large paper in the country had an advertisement. The result was something extraordinary.
-
-The name of Sternhold Baskette was on everybody’s lips. His “Twenty Millions of Money” echoed from mouth to mouth, from Land’s End to John o’ Groats. It crossed the Channel, it crossed the Alps, it crossed the Atlantic and the Pacific. It was heard on the Peak of Teneriffe, and in the cities of India.
-
-The New York firms seized on it as a mine of wealth. The book, reprinted, was sold from the Hudson River to the Rocky Mountains, and to the mouth of the Mississippi for twenty cents. The circulation was even larger in the United States than in Britain, for there everybody worshipped the dollar. The able editor made his fortune. The book ran through thirty editions, and wore out two printing machines and three sets of type. The two gentlemen of the staff who had assisted in the compilation had a fair share, and speedily put on airs. They claimed the authorship, though the idea had certainly originated with the editor. There was a quarrel. They left, being offered higher salaries in this way:﻿—The other paper, the *Post*, though blue in principles, grew green with envy, and tried to disparage as much as possible. They offered these respectable gentlemen large incomes to cut the book to pieces that they themselves had written. No one could do it better﻿—no one understood the weak points, and the humbug of the thing so well. The fellows went to work with a will. The upshot was a little warfare between the Sternholders and the anti-Sternholders. The *News* upheld Sternhold, stuck to everything it had stated, and added more. The *Post* disparaged him in every possible way. This newspaper war had its results, as we shall presently see. For the present these two noble principled young men, who first wrote a book for pay and then engaged to chop it into mincemeat for pay, may be left to search and search into the Baskette bygone history for fresh foul matter to pour forth on the hero of Stirmingham.
-
-===Chinese===
-格外醒目惹眼的巨幅招贴画被张贴在全王国境内的每一座火车站；伦敦各处亦复如是。沿街实墙与施工围挡上糊满了印有一英尺（1英尺）见方赫赫大字的黄纸招贴。三百名（300名）男女老幼雇员与承销代理人走遍了伦敦大都会的街巷，沿途片刻不停地扯着嗓子高呼“两千万巨资！”（Twenty Millions of Money），将传单与宣传卡塞到每一位行人的手中。《雅典娜神殿》（*Athenaeum*）、《星期六评论》（*Saturday Review*）、《观察家》（*Spectator*）与《泰晤士报》（*Times*）；全英格兰的每一份报章、每一册杂志、每一本评论刊物、每一家全国大报，皆刊载了通栏广告。其引发的轰动效应堪称史无前例、不同凡响。
-
-斯特恩霍尔德·巴斯克特的大名在每个人的舌尖上传扬。他的“两千万巨资”在普罗大众口耳相传之间回荡，从天南的兰兹角（Land’s End）一路传响至海北的约翰奥格罗茨（John o’ Groats）。这声浪跨越了英吉利海峡，翻越了阿尔卑斯山脉，横渡了大西洋与太平洋。人们在特内里费峰（Peak of Teneriffe）顶听闻其名，在远东印度的重镇都会里亦交相议论。
-
-纽约的各大出版商如获至宝，视其为无尽的金矿财源。重印盗版书籍以二十美分（20美分）的廉价，从哈得孙河（Hudson River）畅销至落基山脉（Rocky Mountains），直抵密西西比河（Mississippi）出海口。该书在合众国的发行量甚至远超不列颠本土，盖因在大洋彼岸，人人皆顶礼膜拜美元金钱。那位精明能干的主编由此大发横财、腰缠万贯。全书一连加印了三十版（30版），生生磨损报废了两台印刷机与三套铅字字模。协助编纂书稿的报馆两名撰稿绅士亦分得了一大笔可观红利，随即目空一切、摆起大谱来。他们声称自己才是正牌作者，尽管全书的构思创意毋庸置疑全拜主编所赐。争执旋即爆发。他们拂袖离职而去，因另一家报社向他们抛出了更高的薪饷橄榄枝：——那家竞争对手《邮报》（*Post*）尽管在政治立场上恪守保守阵营之“蓝”（blue），此刻却嫉妒得面色发“青”（green with envy），正千方百计企图对其极尽贬损诋毁之能事。他们向这两位体面绅士开出高额酬金，让他们亲自执笔，将他们自己一手炮制的著作批得体无完肤、粉身碎骨。没有人能比他们做得更出色——没有人比他们更谙熟这桩勾当的破绽软肋与欺诈噱头所在。这两个家伙干劲十足地扑上了这桩买卖。其结果便是引发了一场“挺斯特恩霍尔德派”与“倒斯特恩霍尔德派”之间的小小鏖战。《新闻报》坚定力挺斯特恩霍尔德，不仅对先前所言坚守不移，更添枝加叶大书特书；《邮报》则施展浑身解数对其极尽攻讦贬损之能事。正如我们稍后所见，这场报界大战自会结出它的果实。眼下，且由得这两位“品行高洁、原则坚定”的年轻才俊——起初为受雇酬金撰写了捧场奇书，继而又为受雇厚金投身将其剁成肉酱齑粉——去深挖穷究巴斯克特家族的陈年旧账，搜罗出更多新鲜污秽的黑料，向这位斯脱明翰的当红英雄倾盆泼洒罢。
-
-## IX / 第九章
-
-===Original===
-The exhibition was stopped, but the end had been attained﻿—Lucia was famous. The manager and Aurelian had foreseen the inevitable official veto, and had prepared for it. They had arranged for her to appear as Cleopatra; it was a part which could be made to suit her admirably by leaving Shakespeare’s text out of the question, and studying spectacle instead.
-
-It is a singular fact that Sternhold had no idea of what was going on until the fourth or fifth day. He was told that Lucia had left Stirmingham with her brother for a short visit to Paris, and paid little or no attention to it. For the first day or two the papers had been silent. At last the news reached him.
-
-What Dodd had previously feared now happened﻿—he was struck down with a slight attack of paralysis, which affected one side. Some persons said it was a merciful infliction, as it prevented him from witnessing his wife’s disgrace with his own eyes. They were wrong. His body was bent, but his mind was torn with contending and frenzied passions. The sense of outrage﻿—of outrage upon his dignity﻿—was perhaps the strongest. That after all his labour and self-denial, after long, long years of slowly building up a property such as his, which rendered him in his own estimation not one whit inferior to a king; that he should be insulted, his name dragged in the dirt, his wife a spectacle for all Paris!
-
-Sternhold had the vaguest ideas of stage proprieties and theatrical morality. He had not a doubt but that Lucia was already an abandoned woman. There were plenty who urged upon him to commence a suit for divorce, though in reality it was extremely doubtful whether there were sufficient grounds for anything beyond a judicial separation.
-
-But Sternhold was filled with one consuming desire﻿—to see her with his own eyes. Whether it was this passion, or whether it was the natural strength of his constitution, certain it is that in a marvellously short time after the attack, he had himself conveyed to Paris, and sat, a miserable, haggard, broken-down old man, in a box at the theatre the same night, watching his wife upon the stage. He did this night after night. A species of fascination seemed to carry him there to sit silent, brooding over the utter wreck of his great schemes.
-
-===Chinese===
-演出虽被查禁叫停，但预期的目的却已然达到——露西娅（Lucia）一举成名天下知。剧院经理与奥勒利安（Aurelian）早先便料到了官方势必会出面下达禁令，且对此早已成竹在胸、早有防备。他们早已筹划安排由她登台出演克娄巴特拉（Cleopatra）；只要把莎士比亚（Shakespeare）的原著台词全然抛诸脑后、转而一门心思在舞台奇观排场上下足功夫，这个角色便能被雕琢得与她严丝合缝、相得益彰。
-
-说来也奇，斯特恩霍尔德对这闹得满城风雨的诸般事态，直到第四或第五天（第4或第5天）竟仍浑然不知、毫无察觉。旁人只对他说，露西娅随其兄长动身离开了斯脱明翰（Stirmingham），去巴黎（Paris）作一次短途盘桓，他对此亦未曾放在心上，几乎未予理会。在最初一两天（1、2天）里，各大报纸皆是一片缄默。然而，风声最终还是传到了他的耳中。
-
-多德（Dodd）早先所担忧之事如今终于应验了——他中风偏瘫猝然倒下，半边身子动弹不得。有人说这番病痛折磨实乃上苍慈悲降下的福祉，因其免得他亲眼目睹发妻的奇耻大辱。这些人全想错了。他的身躯虽已佝偻瘫软，他的心智却被交相冲撞、狂暴撕扯的激愤烈焰烧得痛不欲生。那种遭受凌辱的屈辱感——对他尊严肆意践踏的愤懑——或许最为强烈彻骨。想他历经毕生茹苦含辛与克己禁欲，历经漫长、漫长岁月一砖一瓦积攒起眼前这片滔天产业，使他在自我期许中自认绝不逊色于哪怕一位人间帝王；到头来竟沦落到这般受尽侮辱、声名被拖入烂泥肆意践踏的地步，自己的明媒正娶之妻竟沦为全巴黎供人观瞻取乐的西洋景！
-
-斯特恩霍尔德对于伶人舞台规矩与梨园风尚操守向来概念极其模糊。他笃信不疑的是，露西娅此刻定已沦为寡廉鲜耻的堕落荡妇。身边大批好事之徒纷纷怂恿力劝他提起离婚诉讼，尽管实际上除了换来一纸司法分居（judicial separation）判决之外，是否具备哪怕一丝一毫足以准予离婚的充分法定事由，端的是大存疑问。
-
-然而斯特恩霍尔德的心头唯独充塞着一股销魂蚀骨的焦灼欲望——他要亲眼目睹她的真容。究竟是这股狂暴激情的驱使，抑或是他天生体魄底子素来坚韧，无可争辩的是，在中风发作之后极其短暂得令人惊愕的时日里，他便令人将自己护送乘车运抵了巴黎；就在抵埠当晚，他便化作一个凄惶可悲、形容枯槁、老态龙钟的破落残年老翁，端坐在剧院包厢之内，眼睁睁凝视着舞台之上的发妻。他一连数夜皆是如此。仿佛有一种莫名的魔力魅惑死死牵引着他端坐于彼，一声不吭地默默枯坐，在心头反复咀嚼沉吟着自己宏伟伟业的彻底覆灭坍塌。
-
-===Original===
-After a while he went suddenly back to Stirmingham without a word, without so much as seeking an interview with Lucia, or issuing any instructions as to what was to be done. He went back to his old apartments at Dodd’s Hotel. He shut himself up, refusing to see even the wretched parasites who had sown the seed of this mischief. It was an instinctive attempt to return to the old, old habit, the ancient self-concentration, apart from the world. But it failed. So soon as ever he began to read his letters, to look into his accounts, every figure, every transaction reminded him of Lucia and her extravagance; the follies she had been guilty of, and the no less greater folly he had himself yielded to in granting her every wish, thereby involving his affairs in the most hopeless confusion. The attempt failed. He rushed again from his retreat to seek her. Then he heard that she was in Vienna performing. He got there, supported by his attendants. Doubtless the physical fatigue of the journey irritated his nerves; at all events, there seems no doubt that when he reached Vienna he was for the time absolutely mad.
-
-He went to the theatre. He saw Lucia as Godiva, just as she had been seen in Paris. He was alone in his box. Deliberately he levelled a pistol, resting the barrel upon the edge of the balustrade. As the incense of praise and adulation rose up, as the pageant moved to and fro, the deadly weapon was aimed at the central figure. He fired, and the house was in commotion.
-
-Those who know what happens when a full theatre is alarmed and excited will require no description; those who have not seen it cannot imagine it.
-
-A second report, and the curling smoke caused a rush to the box, and the occupant was found upon the floor, as was thought, dead. Lucia alone was calm and cool. The bullet had not passed even near her; the distance was great and the aim unsteady; the ball had struck a screen, and did no injury. She dismounted and advanced to the footlights, extended her hands, and in a few words begged the audience to be calm. Speedily they saw her thus, as it were, in their very arms.
-
-The theatre rang with acclamation. If it had been a scene prepared it could not have succeeded better.
-
-===Chinese===
-过了一些时日，他未留一言半语，骤然折返了斯脱明翰；他既未曾尝试去求见露西娅一面，亦未对善后事宜作下哪怕半句交代。他回到了自己在多德旅店（Dodd’s Hotel）的老寓所。他闭门谢客、深居简出，甚至连当初播下这桩祸端种子的那伙卑劣寄生虫也一概拒之门外。这本是他出于本能的一种挣扎企图，渴望重归昔日经年累月习以为常的故态，重温那份与世隔绝、摒除杂念的闭门冥思。然而这一企图彻底落了空。他方一展阅书信、翻查账目，每一笔数字、每一桩往来勾当，无不刺痛着他联想起露西娅与她的挥金如土；联想起她所犯下的种种荒唐愚行，以及他自己听任她予取予求、百依百顺所犯下的同样深重的愚蠢，从而将自己的满盘家业拖入了万劫不复的混乱深渊。这番遁世尝试彻底破灭了。他再次仓皇冲出隐修寓所，动身前去寻觅她的踪迹。随后他风闻她正在维也纳（Vienna）登台献艺。他在随从侍者的搀扶支撑下赶赴当地。旅途跋涉的肉体劳顿无疑进一步激化了他高度紧绷的神经；无论如何，确凿无疑的是，当他抵达维也纳之时，他整个人在彼时彼刻已然彻底疯癫发狂。
-
-他走进了剧院。他眼睁睁看见露西娅化身为戈黛娃（Godiva），一如她在巴黎登台亮相时的那般妖娆景致。包厢之内唯有他形单影只。他神色阴鸷从容地平举起一把手枪，将冰冷的枪管平架在包厢雕栏边缘之上。正当满堂颂扬与逢迎谄媚的狂热馨香腾空而起、正当盛大仪仗在台上穿梭巡游之际，那支致命凶器已然稳稳瞄准了台中央的核心身影。他扣动了扳机，剧院全场霎时间乱作一团、一片大哗。
-
-凡是深谙整座满座剧院在猝然陷入恐慌与骚动时是何等惊险光景之人，自无需任何多余描摹；而那些未曾亲历其境之辈，纵使穷尽想象亦断难揣度其万一。
-
-又一声枪响炸裂开来，伴随着袅袅升腾的青烟，众人蜂拥冲向包厢，赫然发现包厢里的那位看客倒卧在冰冷的地板上，人们皆以为他已一命呜呼。唯独舞台上的露西娅神色自若、沉着冷静。子弹甚至未曾掠过她的身侧；包厢与戏台相距甚远，且枪手准星不稳；铅弹击中了一面屏风，并未造成丝毫伤损。她从容翻身下马，款步迎向脚灯边缘，平伸出双臂，轻启朱唇道出寥寥数语，恳请全场观众切莫慌乱、保持镇定。顷刻间，众人眼见她这般姿态，便宛若她已然投身投入了他们每个人的怀抱之中一般。
-
-剧院上下响起了响彻云霄的欢呼喝彩。倘若这是一出事先排演周密的舞台好戏，其轰动收效恐亦难出其右。
-
-===Original===
-There were threats and loud cries of rage against the man who had fired at her.
-
-“Do not injure him,” she said, at the top of her full, deep voice; “he is mad!” For she guessed in a moment who it was.
-
-In a few minutes the whole thing was understood. Continental people are quick at comprehending﻿—an old husband, a young wife﻿—bah! An attempt first at murder, then at suicide﻿—bah! What could he have done better calculated to put Lucia upon the pedestal of fame?
-
-Sternhold was not dead; not even injured. The ball he had fired at himself had not touched him. He had fallen exhausted. When he became physically conscious, he was raving mad.
-
-There was no doubt about it this time. It was a pitiable sight.
-
-===Chinese===
-人群中爆发出阵阵怒不可遏的咆哮与威吓咒骂，直指那个胆敢朝她放枪行凶的狂徒。
-
-“切莫伤他性命，”她亮开浑厚而深沉的嗓门高声喊道，“他已疯了！”只因她在转瞬之间便猜出了那人究竟是谁。
-
-不过短短数分钟之内，整桩事端的原委便已被全场心领神会。欧陆各国民众在此类风月秘辛上向来心领神会、反应极快——老朽丈夫、娇艳少妻——哈！先是图谋弑妻行凶，继而畏罪举枪自戕——哈！试问老头子还能做出什么比这更能将露西娅稳稳捧上声名之神坛的绝妙盘算呢？
-
-斯特恩霍尔德并未毙命，甚至连油皮都未曾擦破半点。他朝自己射出的铅弹根本未曾击中身躯。他只不过是气力耗竭、晕厥倒地罢了。及至他肉体神智苏醒过来之时，整个人已然陷入了胡言乱语的癫狂谵妄之中。
-
-这一回，他的发疯已然确凿无疑、无可争辩。那委实是一幅凄惨可怜、不忍卒睹的惨景。
-
-===Original===
-Aurelian insisted upon seeing him: even he shuddered. The old man was muttering gibberish to himself. Half his grey hair was gone, for before he could be stayed he had dragged it out. His arms and limbs were pinioned, but his body shook with a trembling convulsive movement. The deed was done.
-
-Aurelian braced himself up, and hastened at once to Lucia. He knew he should have a struggle with her, and hoped that in the conflict he should forget the sight he had left. He had determined to at once withdraw her from the stage. The victory was won; there must be no more risk.
-
-The conflict between the brother and sister was terrible. She raged, her frame swelled; she had tasted triumph, and the draught is more intoxicating even than the taste of blood. She would go on.
-
-But he was resolute, and he won. That very day he took her to England﻿—took is the right word, for it was necessary to use physical force at times. He got her to her house at Stirmingham, and never left her till she had grown more composed.
-
-Sternhold was in an asylum. Aurelian thought that he would surely die; but he did not.
-
-===Chinese===
-奥勒利安执意要去探视他：哪怕是他这般心如铁石之人，见状亦不由得倒抽一口凉气、浑身战栗。老头子正对着虚空喃喃自语，吐出一串串不知所云的胡话。他满头花白头发已稀疏脱落了大半，因在众人上前将他制止约束之前，他便已发狂地将头发一把把硬生生连根扯下。他的双臂与四肢虽已被五花大绑死死捆缚，然而整个身躯仍旧伴随着阵阵痉挛抽搐而剧烈颤抖。木已成舟，大局已定。
-
-奥勒利安强打起精神定下心神，旋即飞奔赶往露西娅处。他深知自己势必将同胞妹展开一场恶斗，并寄望能在这番激烈交锋中，彻底忘却方才身后所目睹的那幅惊心动魄之惨象。他已铁了心要立时将她从舞台戏班中抽身撤回。胜局既已底定，断不容再冒哪怕一丝风险。
-
-兄妹二人之间的冲突酷烈骇人。她暴跳如雷，胸脯剧烈起伏膨胀；她已然尝到了万众瞩目与胜利的甘醇滋味，而这琼浆之醉人，甚至比猛兽舐血更为令人癫狂痴迷。她执意要在台上继续演将下去。
-
-然而他态度决绝、寸步不让，且终究占了上风。就在当天，他便强行将她裹挟带回了英格兰——“强行带回”委实是再贴切不过的字眼，盖因其间不得不屡屡施加肢体硬力强加弹压。他将她妥善送回了她在斯脱明翰的府邸，寸步不离地守在身侧，直至她渐渐恢复了心平气和方才罢休。
-
-斯特恩霍尔德被幽禁在了一座疯人院中。奥勒利安原以为他此番必定难逃一死、命不久矣；然而他却并未就此咽气。
-
-===Original===
-Aurelian then began to scheme to get him in his own “retreat.” Possession was nine points of the law. He went to Vienna at once before anyone guessed his object, obtained the proper permit, and in six days deposited the wretched being in his asylum in the suburbs of Stirmingham. Once there, thought Aurelian, let them get him out if they can.
-
-The fact was soon known; and there was an excitement. The parasites, disappointed and raging, did their best to inflame the populace. There was a growl, and the police began to prepare for an attack upon the asylum; but, after all, the moment any of them reflected, they said, “Why, it’s all right; the poor fellow is mad. He could not be in better hands.” The plan of a popular tumult fell through.
-
-The parasites next tried the law, but found that Aurelian had been before them: he had all the proper documents; he could not be touched.
-
-Next the companies began to stir. They were uncertain what to do, and whether it was better for their interests that Sternhold should be in his brother-in-law’s custody or not.
-
-That astute gentleman very soon learnt what was passing in their minds, and he had a very good conception of what could be effected by powerful combination.
-
-===Chinese===
-奥勒利安随后便打起了盘算，密谋将他转押进自己名下的那所“静养院”（retreat）。毕竟俗语有云，实际占有便是十分之九的法权（Possession was nine points of the law）。抢在任何人猜透其真实图谋之前，他便马不停蹄地径直赶赴维也纳，顺遂办妥了各项合法律令许可，在短短六天（6天）之内便将这个可怜万状的疯汉运抵了自己坐落于斯脱明翰郊外的疯人院安顿下来。奥勒利安暗自思忖：一旦进了这里，且看这帮人有无天大的本事能将他救出虎口！
-
-实情很快便不胫而走；市面上一时掀起了轩然大波。那伙大失所望、气急败坏的寄生虫之流竭尽浑身解数挑拨煽动市井平民。城中响起了一阵隐隐咆哮的怨声，连治安警署亦开始严阵以待防范疯人院遭遇暴徒冲击；然而说到底，众人一旦冷静回过味来盘算一番，便纷纷改口道：“嗨，这原也合情合理嘛；那个可怜虫本就已发了疯。交到他手里监护，断没有比这更稳妥的去处了。”一场企图煽动民众暴乱闹事的图谋就此化作了泡影。
-
-这伙寄生虫紧接着又妄图诉诸律法公堂，却赫然发现奥勒利安早已抢在他们前头占尽了先机：他手头各类公文凭证一应俱全、滴水不漏；任谁也奈何他不得。
-
-紧接着，各大营造开发公司亦开始蠢蠢欲动起来。他们举棋不定、不知该如何进退，亦吃不准斯特恩霍尔德落入其内兄（妻舅）的监护掌控之中，究竟于自身切身利益是有利还是有弊。
-
-那位精明老练的绅士（奥勒利安）旋即便洞悉了他们心中的诸般盘算，且对于借助强强联手究竟能谋取何等翻云覆雨之伟力，他心中更是洞若观火、成竹在胸。
-
-===Original===
-He opened negotiations with them. He pointed out to them privately that the real point at issue was not Sternhold, but the boy﻿—the heir﻿—for no one doubted the legitimacy. Who was to have the custody of the heir?
-
-Clever Aurelian hoped that by making friends with the companies who held the building leases that there would be no opposition to his holding the boy﻿—to his guardianship of the estate. He had strong grounds to go upon. To all intents and purposes he was the nearest relation. If the boy died, and no son of the phantom brother of Romy turned up, *perhaps* he might have a claim to the estate.
-
-He gave the companies to understand that if he had the guardianship of the boy their interests should be most carefully studied.
-
-They appeared favourable. The step was taken. The boy remained with his mother; his mother remained in her house, seeing Aurelian daily, and indeed watched by his *employees*.
-
-No change took place. Aurelian congratulated himself that all was going on favourably. The boy, who had little or no idea of the meaning of the word “father,” was constantly at Aurelian’s residence﻿—the asylum where his parent was confined﻿—playing with Aurelian’s son, who was carefully instructed to please him, and indeed was sharp enough already to require little instruction.
-
-===Chinese===
-他主动同他们开启了暗中交涉。他在私下向他们剖析指明，眼前纷争的真正症结根本不在于斯特恩霍尔德本人，而在于那个男童——那位法定继承人——盖因对其婚生正统地位，当世断无一人胆敢心存质疑。究竟该由谁来执掌对这位继承人的监护抚养大权？
-
-机警老谋的奥勒利安寄望于通过与持有营造租约（building leases）的各大公司结成同盟友好干系，便能确保自己在牢牢把控那幼童——进而由自己独揽对产业的监护托管权一事上——断不会遭遇任何阻力。他手握极其充分坚实的抗辩立足依据。就各方面实质而言，他都是其最为至近的骨肉至亲。倘若有朝一日这男孩不幸夭亡，且罗米（Romy）那个犹如幽灵般下落不明的兄弟又始终无子嗣现身，那么*或许*连他自己亦能顺理成章地对这份万贯家财提出一份索赔声索权呢。
-
-他向各大公司明确透底示意：只要由他出任那男童的法定监护人，各大公司的切身利益便势必将得到最为悉心关照的周全庇护。
-
-各大公司对此颇表赞许赞同。这关键一步就此落定。男孩继续留居在其生母身旁；他的生母则安居于自家府邸之中，每日与奥勒利安相见，且实际上自始至终皆处于其手下*雇员*（*employees*）的严密监视守望之下。
-
-一切皆风平浪静、未生变故。奥勒利安暗自庆幸万事皆顺遂心意、稳步推进。那个男孩对于“父亲”一词的含义几乎毫无概念，终日流连盘桓在奥勒利安的私邸宅院里——亦即其生父被幽禁深锁的那所疯人院——同奥勒利安的儿子打闹嬉戏；那孩子早已受过父亲的周密提点教导要百般讨得他的欢心，且生性本就精明乖觉，压根无需过多耳提面命。
-
-===Original===
-Sternhold lingered in his melancholy state. He was no longer violent﻿—simply dejected. He did not seem able to answer the simplest question. If asked if he was hungry, he would stare, and say something relating to his schooldays.
-
-And this was the man who had built Stirmingham. For five years he remained in this state, and then suddenly brightened up; and it was thought and *feared* that he would recover the use of his faculties. It lasted but three days. In that short time he wrote three important documents.
-
-The first was a statement to the effect that he had wronged Lucia. He now saw his folly﻿—he had been led into his persecution of her by designing people, and blamed himself for his subsequent conduct. He earnestly entreated her forgiveness. The second was a species of family history, short but complete, refuting the claims of the American Baskettes. They were indeed of the same name, he wrote, but not of the same blood. The truth was that the cotters who had lived in the Swamp, now covered with mansions, had no name. They were half gypsies; they had no registered or baptismal name.
-
-Will Baskette, who had been shot, was the chief man among them, and gradually they came by the country people to be called by his name. They were not blood relations in any sense of the term. This paper also gave the writer’s views of his transactions with the Sibbolds and the cotters or “Baskettes,” and concluded with the firmly expressed conviction﻿—the honest statement of a man near his end﻿—that his title was irrefutable, and he knew of no genuine claim.
-
-The third document was his Will. For now it appeared that hitherto he had never made a will at all. It was extremely short, but terse and unmistakable. It left the whole of his property, real and personal (with the single exception of the gift to Lucia), to his son, John Marese Baskette.
-
-The will Aurelian took care was properly attested, and by independent witnesses whom he sent for.
-
-===Chinese===
-斯特恩霍尔德在形销骨立的凄郁沉沦中苟延残喘。他已不再狂暴发难——唯独显得神情萧索、意气全消。他似乎已无法回应哪怕最简单浅显的问话。若是问他是否饥肠辘辘，他便只会双目圆睁呆呆凝视，嘴里嘟囔念叨起某些早年蒙童求学时节的琐碎旧事。
-
-而眼前这人，便是当年一手缔造营建了斯脱明翰的旷世巨擘。整整五年（5年）间他始终深陷于这等浑噩境况之中，随后神智却骤然放晴复苏；人们一度揣测且*唯恐*他将重获神智清明与决断心力。这份回光返照仅仅维系了短短三天（3天）。就在这极其短暂的余晖中，他亲笔写就了三份（3份）至关重要的文卷。
-
-其第一份乃是一篇陈情自白，大意是承认自己当年委屈亏待了露西娅。他如今方才看清了自己的愚昧昏聩——自己当初完全是被别有用心的奸佞之徒蛊惑挑唆，才走上了对她百般迫害的歧途，他对自身后来的诸般行径痛心疾首、深自悔恨。他恳切万分地祈求她的宽恕见谅。其第二份则是一部简短而详备的家族源流秘史，断然驳斥了美洲巴斯克特一族（American Baskettes）的索赔声索。他笔下写道，美洲那帮人虽确乎同冠此姓，却绝非同宗同源之同宗骨血。实情乃是当年聚居在那片泽地（Swamp）——如今已然广厦连云之地——之上的佃户棚民根本全无姓氏。他们不过是半吉普赛流民；他们既无户籍造册之大名，亦无洗礼受洗之教名。
-
-当年中枪毙命的威尔·巴斯克特（Will Baskette）乃是这帮人中的首领头目，乡民邻里久而久之便顺口以他的名姓来泛指称呼整个棚民聚落。就字面与实质的任何意义而言，他们都绝非骨肉血亲。此卷文书亦详述了著者本人对当年与西博尔德家族（Sibbolds）以及那帮佃农棚民或称“巴斯克特一伙”（“Baskettes”）诸般交易过往的亲身见解，并以极其坚定坚决的确凿信念收笔——一位大限将至之人在弥留之际的坦荡真言——坚称名下产权合法确凿、无懈可击，生平从未听闻世间存在任何合理合法的真正声索要求。
-
-其第三份文卷便是他的正式遗嘱（Will）。直到此时世人才赫然得知，在此之前他竟从未立过哪怕片言遗嘱。遗嘱行文极短，却言简意赅、字字千钧且无可争议。他将自己名下全部的不动产与动产（除赠予露西娅的一份赠产这一孤例外），悉数归属于其幼子约翰·马雷斯·巴斯克特（John Marese Baskette）继承。
-
-奥勒利安百般费尽心机，确保该遗嘱依律妥帖完成了见证签署程序，且见证人皆是由他亲自差人特意延请而来的独立中立见证人。
-
-===Original===
-On the fourth day old Sternhold died, quietly and without a word. He was buried, and hardly was he in the tomb before the battle began. The companies at once cut off all connection with Aurelian. They had reckoned upon his managing to get their terms at all events extended, as he had promised. The Corporation refused any honours to the dead king, and all eagerly sought about for the means of dividing the spoil.
-
-After all their consultations, not all the subtlety of twenty solicitors could suggest any feasible plan﻿—the old man had baffled them at last. It was useless to plead that he was insane, and actually in an asylum at the moment of executing the will. What was the good even if such a plea was successful﻿—if the will was upset, the property would descend to the boy just the same. There seemed no way of getting at it.
-
-But at last a weak point was found. It was a time when a great deal of commotion was made about the Roman Catholic question and the religious education of minors. Now Lucia was certainly half a foreigner, and it was believed she was a Catholic. Aurelian was certainly a Catholic. With all his cunning he had not foreseen this, and he had allowed himself to become a somewhat prominent member of the Catholic community in Stirmingham. He had no religion, but it paid him. Catholics are rich people, and when rich people go insane they are profitable. So he was caught in his own trap.
-
-There was an agitation got up among the ultra-Protestant community. Funds were started to release the heir from the clasp of Rome. The companies, the Corporation, all joined in the outcry. The question was made a national one by the newspapers. But there was one difficulty: the law required that there should be a person to sue. After much trouble this person was selected in one of the Baskettes of American origin, who had settled in Stirmingham, and claimed to be a nearer relation than Aurelian.
-
-The battle was long and furious, and cost heavy sums. No expense was spared on either side, and the estate got still further encumbered. It promised to be a drawn battle; but at last, having passed all the tribunals, it began to approach the place of power, and to be discussed in the Ministerial Cabinet. There was a man there who desired to obtain the Catholic vote of Ireland, and the Aurelian party began to boast already of success. But this very boasting spoilt their game. The Ministry lost the confidence of the people, the House followed suit, a new Ministry came into place, and the final decision was against the Catholic, or, as they termed themselves, legitimate party﻿—for they said the uncle and the mother were the legitimate guardians.
-
-The result was in truth disappointing to all the parties. The boy was made a ward of Chancery, proper receivers of the estate were appointed, and the companies who had begun to exult were entrapped. The lad was taken from his mother and uncle, and sent to Eton to prepare for college.
-
-Thus a new element of complexity was added to the already chaotic state of this vast estate.
-
-===Chinese===
-到了第四天（第4天），老斯特恩霍尔德溘然长逝，安详平静，未留片言只语。他被下葬入土，而遗体甫入幽冥墓穴，一场血雨腥风的大战便已轰然拉开帷幕。各大营造公司立时斩断了同奥勒利安的一切往来牵连。他们早先完全指望着他能履行诺言，无论如何都要设法将其租约条款予以展期顺延。市政自治会（The Corporation）断然拒绝向这位死去的城邑巨擘国王致以任何追思荣典，人人皆如饥似渴、两眼放光地四处窥伺，企图寻觅瓜分这具庞大尸身残羹分肥的门道手段。
-
-在一轮又一轮闭门密商之后，任凭整整二十名（20名）事务律师（solicitors）机关算尽、使尽全身解数机变，亦未能勾勒构想出任何切实可行的盘算——老头子在弥留终局之际，终究将这帮人彻底挫败戏耍了一番。辩称他在立定遗嘱那一刻神志丧失、且彼时确凿身处于疯人院之中，根本是白费心机的徒劳之举。退一步讲，纵然此类诉求真能侥幸得逞又有何益处——遗嘱一旦被推翻作废，整座滔天产业按照继承律例依旧将由那个男孩原原本本全盘承袭。看来外界当真毫无半点插足染指的缝隙可钻。
-
-然而千虑之下，终于有人觅得了一处致命软肋。彼时举国正因罗马天主教（Roman Catholic）问题以及未成年人的宗教培育教养而闹得沸沸扬扬、骚动四起。偏偏露西娅确有一半外邦血统，且世人皆笃信她是个天主教徒。奥勒利安则更是个确凿无疑的天主教徒。任凭他平日如何老奸巨猾，却百密一疏未曾料算到这一节，且早年他还由着自己成了斯脱明翰天主教群体中一位颇具威望声面的显赫人物。他本人其实毫无宗教信仰可言，只因这顶门面能带来滚滚实利。天主教徒多为豪门巨富，而豪门巨富一旦精神错乱发起疯来，便最是油水丰厚、有利可图。如此一来，他反倒作茧自缚，结结实实栽进了自己亲手挖掘的圈套之中。
-
-极端新教徒（ultra-Protestant）社群立时掀起了一场雷霆般的抗议骚动。民间设立了专项筹募基金，誓要将法定继承人从“罗马教廷的铁爪羁绊”中解救出来。各大营造公司、市政自治会尽数加入了这场声嘶力竭的声讨浪潮。经各大报章推波助澜，这一纷争骤然升格为撼动全国的公众焦点议题。然而横亘在眼前的唯有一大难关：律法明文规定必须由具备法定诉讼资格之人具名提起诉讼。历经百般周折挑选之后，此一人选终于落定在定居于斯脱明翰的一名美洲血裔巴斯克特族人身上，此人声称自己与死者的血亲干系比奥勒利安更为切近。
-
-这场鏖战漫长而酷烈惨烈，消耗了难以计数的万两白银巨资。交锋双方皆不惜血本一掷千金，致使整座庞大产业被套上了更为沉重的债务抵押枷锁。这场缠斗眼看便要演变为旷日持久的不分胜负之局；然而在层层闯过各级审判法庭之后，争端终于逐步逼近了最高权力的枢纽中枢，并被列入了内阁大臣会议（Ministerial Cabinet）的议题案头。阁臣之中恰有一人急欲招揽笼络爱尔兰的天主教选民选票，奥勒利安一党见状便已得意忘形、提前大肆吹嘘胜券在握。然而正是这份狂妄吹嘘彻底断送了他们的大好前程。内阁丧失了民众的信任，下议院（the House）亦起而效尤倒戈，新一届内阁走马上任组阁，最终的裁决彻底不利于天主教派——或者按他们自封的雅号，“正统派”（legitimate party）——因为他们坚称胞舅与生母才是理所当然的法定正统监护人。
-
-这一结局说到底着实令所有涉案各方大失所望、尽皆落空。这个男童被裁定为大法官法院的受监护人（ward of Chancery），产业亦指定了合规的法定官方财产接管人（receivers），而那些早先已然按捺不住喜上眉梢的各大营造公司反倒彻底落入了法律罗网与圈套。少年被硬生生从生母与舅父身旁带走，被送往伊顿公学（Eton）寄宿就读，为日后考入大学做预备操持。
-
-如此这般，在这座广袤滔天产业原本便已盘根错节、乱成一团的混沌乱局之上，又凭空平添了一重新生的错综复杂之纠葛。
-
-## Book II Persons / 第二卷：人物
-
-## Book III Results / 第三卷：结局
-
-## V / 第五章
-
-===Original===
-“The Hero of Stirmingham;” so the *News* dubbed him; so it became the fashion, either in ridicule or in earnest, to call him. People came from all parts to see him. Everyone who, on business or pleasure, came to the city, tried to lodge at the hotel where he lived, or at least called there on the chance of meeting the mortal representative of Twenty Millions Sterling. The hotel proprietor, who had previously lost money by him, and execrated his economy, now reaped a golden harvest, and found his business so large that he set about building a monster place at one side of the original premises, for he was afraid to pull it down lest the capitalist should leave.
-
-Now a curious psychological change was wrought by all this in old Sternhold’s character. Up till this period of his life he had been one of the most retiring and reserved of men, morose, self-absorbed, shrinking from observation. He now became devoured with an insatiable vanity. He could not shake off the habit of economy, the frugal manner of living, which, he had so long practised; but his mind underwent a complete revolution.
-
-It has often been observed that when a man makes one particular subject his study, in course of time that which was once clear grows obscure, and instead of acquiring extraordinary insight, he loses all method, and wanders.
-
-Something of the kind was the case with Sternhold. All his life had been devoted to the one great object of owning a city, of being the largest proprietor of houses and streets in the world. His whole thought, energy, strength, patience﻿—his entire being﻿—had been concentrated upon this end. In actual fact, it was not attained yet, for he was practically only the nominal owner; but the publication of this book acted in a singular manner upon his brain. He grew to believe that he really was all that the “Life” represented him to be﻿—i.e. the most extraordinary man the world had ever seen.
-
-===Chinese===
-“斯脱明翰的英雄”（The Hero of Stirmingham）——《新闻报》（*News*）便是这般尊奉他的；无论出于讥诮戏谑还是由衷敬仰，以这等头衔相称在城中俨然蔚然成风。天南海北的人们争相涌来一睹其尊容。凡是因公出差或游山玩水莅临此城的外客，无不挖空心思想要投宿在他常年落脚的那家小客栈，或者至少去那里登门拜谒，期冀着能有幸撞见这位“两千万英镑巨资（20,000,000英镑 / Twenty Millions Sterling）”的肉身化身。昔日曾在他身上倒贴亏本、对其刻薄抠门做派咬牙切齿的客栈掌柜，如今却坐收滚滚财源、大发横财；其客栈生意兴隆红火到了这般地步，以至于他着手在原宅邸的一侧动工兴建起一座规模骇人的庞然巨厦，盖因他生怕拆除旧舍会导致这位大资本家迁席别处。
-
-然而，凡此种种却在老斯特恩霍尔德（Sternhold）的心性之中催生出了一场奇特的心智蜕变。截至其毕生这一转折期之前，他素来是世间最为孤僻内敛、阴郁寡言、深居简出之辈，成日沉湎于自我的执念之中，对外界的注视唯恐避之不及。如今的他，却被一种贪得无厌、永难餍足的虚荣狂热吞噬殆尽。尽管他仍旧改不掉经年累月习以为常的节俭习性，以及那般寒酸寡淡的度日方式；然而他的思想观念却经历了一场彻头彻尾的翻天覆地的大剧变。
-
-世人屡有发见：当一个人倾尽心力钻研某一特定主题时，假以时日，昔日原本清晰分明之理反倒渐趋模糊昏晦；他不仅未能获取超凡绝伦的真知灼见，反倒丧失了一切章法条理，在迷途中心神涣散、不知所终。
-
-斯特恩霍尔德的光景大抵便是如此。他的一生全奉献给了那个唯一而宏伟的宿愿——坐拥一整座城邑，成为世上保有最多房舍与街道的头号大业主。他的全副心思、精力、体力、坚忍——他整个人的身心性命——全凝聚于此一夙愿之上。而在客观事实上，这一目标尚未真正企及，因他在实际上充其量不过是个挂名的挂牌业主；然而这部传记著作的面世，却在他的脑髓心智中激荡起一种不可思议的奇特反应。他渐渐深信不疑，自己当真便如那部《传记》（“Life”）所极力渲染的那般完美神圣——换言之，即成了世间有史以来见所未见的最不可思议的千古奇人。
-
-===Original===
-He attempted no state, he set up no carriage; he stuck to his old confined apartments at the hotel he had always frequented; but he lived in an ideal life of sovereign grandeur. He talked as though he were a monarch﻿—an absolute autocrat﻿—as if all the inhabitants of Stirmingham were his subjects; and boasted that he could turn two hundred thousand people out of doors by a single word.
-
-In plain language, he lost his head; in still plainer language, he went harmlessly mad﻿—not so mad that anyone even hinted at such a thing. There was no lunacy in his appearance or daily life; but the great chords of the mind were undoubtedly at this period of his existence quite deranged.
-
-He really was getting rich now. The houses he had himself completed, with the premiums paid for building leases, began to return a considerable profit. The income from his collieries and factories was so large, that even bricks and mortar could not altogether absorb it. Perhaps he was in receipt of three thousand pounds per annum, or more. But now, unfortunately, just as the fruits of his labour were fast ripening, this abominable book upset it all.
-
-There can be no doubt that the editor of the *Stirmingham Daily News*, with the best intentions in the world, dealt his Hero two mortal wounds. In the first place, he drove him mad. Sternhold spent days and nights studying how he could exceed what he had already done.
-
-===Chinese===
-他并不讲求排场威仪，亦未曾添置四轮马车；他仍旧死守在他常年落脚的小客栈里逼仄狭窄的老套间内；然而在臆想的虚空世界里，他却过着唯我独尊的帝王般的奢豪生活。他言谈举止间俨然以一国之君自居——仿佛自己便是一位独断专行的绝对专制君主，斯脱明翰的全城庶民皆为其治下臣民；他甚至夸下海口妄言，只要自己一声令下，便能教二十万人（200,000人 / two hundred thousand people）倾刻间流离失所、扫地出门。
-
-说白了，他被利令智昏、冲昏了头脑；再直白些说，他陷入了一种人畜无害的轻度疯癫——倒也未曾疯癫到教身旁任何人胆敢对此哪怕稍加微词的地步。在他的形容面貌与日常起居中，看不出分毫精神失常的癫态；然而在他此生的这一光景里，其精神世界赖以维系的宏大中枢琴弦，毋庸置疑已然全盘错乱崩析。
-
-此时此刻，他确乎是在日进斗金、真正富裕起来了。由他亲手竣工的那些房舍，连同出让营造租约（building leases）所获缴的权利金（premiums），开始带来丰厚可观的滚滚红利。源自其名下煤矿与工厂的进项是如此巨额，即便全数投入砖瓦泥灰的营造无底洞中，也无法将其消耗殆尽。他每年坐收的年息年金或许已有三千英镑（3,000英镑 / three thousand pounds），甚至犹有过之。可如今，不幸的是，正当他毕生辛劳的果实日渐熟透之际，这部作呕可憎的书卷却将这一切全盘搅成齑粉。
-
-毫无疑问，《斯脱明翰每日新闻》（*Stirmingham Daily News*）的主编纵有普天之下最为良善的由衷初衷，却实实在在地给了他心目中的这位“英雄”两记致命的重创。这其一，便是逼得他发了疯。斯特恩霍尔德成日成夜地冥思苦想，煞费心机地琢磨着该如何超越自己此前创下的伟业。
-
-===Original===
-Dressed in a workman’s garb for disguise, he explored the whole neighbourhood of Stirmingham, seeking fresh land to purchase. His object was to get it cheap, for he knew that if there was the slightest suspicion that he was after it, a high price would be asked. In some instances he succeeded. One or two cases are known where he bought, with singular judgment and remarkable shrewdness, large tracts for very small sums. He paid only one-fifth on completion, leaving the remainder on mortgage. This enabled him to buy five times as much at once as would have otherwise been possible.
-
-But there were sharp fellows in Stirmingham, who watched the capitalist like hawks, and soon spied out what was going on. Their game was to first discover in what direction Sternhold was buying in secret, then to forestall him, and nearly double the price when he arrived.
-
-In this way Sternhold got rid of every shilling of his income. Even then he might have prospered; but, as bad luck would have it, the railway, after two millions of money had been sunk on it, actually began to pay dividends of three and a half percent, then four, then six; for a clever fellow had got at the helm, and was forcing up the market so as to make hay while the sun shone.
-
-Sternhold was in raptures with railways. Some sharp young men of forty-five and fifty immediately laid their heads together, and projected a second railway at almost right angles﻿—not such a bad idea, but one likely to cause enormous outlay. They represented to Sternhold that this new line would treble the value of the property he had recently bought, extending for some miles beyond the city. He jumped at it. The Bill was got through Parliament. One half of these sharp young men were lawyers, the other half engineers and contractors.
-
-===Chinese===
-他乔装改扮成一副苦力工匠的装束，踏勘了斯脱明翰周遭的全部近郊乡野，物色可供兼并购置的崭新地皮。他的盘算便是以低廉贱价将其收入囊中，盖因他深知，一旦走漏哪怕一丝风声让人察觉是他有意染指，对方必会漫天要价。在某些地段他确乎得手了。坊间熟知的一两桩实例表明，他凭借着罕见的独到眼光与极其过人的精明老辣，仅用微不足道的微薄银钱便拿下了大片大片的地段。在交易交割结算时他仅预付五分之一（1/5 / one-fifth）现款，余款则办理抵押贷款（mortgage）。这使他能在顷刻之间购置下倘若不然绝无可能拿下的五倍（5倍 / five times）之多的宏大地界。
-
-然而斯脱明翰城中却有一批刁钻精明之徒，如苍鹰猛禽般死死盯住这位大资本家，旋即便窥探出了其中的猫腻勾当。他们的把戏便是先摸清斯特恩霍尔德正在暗中购置哪一个方位的土地，随即抢先一步捷足先登，待他闻讯赶至时，便将地价几乎翻上一番（double the price）。
-
-靠着这般折腾，斯特恩霍尔德把自己名下的每一先令（every shilling）进项全赔贴得精光。即便如此，他本仍有望飞黄腾达；然而倒霉透顶的是，那条耗费了整整两百万巨资（2,000,000镑 / two millions of money）深陷其中的铁路，竟当真开始派发股息红利了，先是百分之三点五（3.5% / three and a half percent），接着是百分之四（4% / four percent），再接着是百分之六（6% / six percent）；原来是有个手腕通天的能人执掌了舵盘大权，正竭力哄抬行情市价，以便趁着艳阳高照抓紧捞上一把（make hay while the sun shone）。
-
-斯特恩霍尔德对铁路的前景欣喜若狂、如醉如痴。城中几名四十五至五十岁（45至50岁 / forty-five and fifty）的“精明少壮之士”立刻聚首密谋，策划修建第二条与原干线几乎成直角相交的铁路支线——这构想倒不算拙劣，但却极可能引发极其浩大的开支耗费。他们向斯特恩霍尔德力陈，这条新修线路能使他近期在城郊延伸数英里范围内购置下的产业价值翻上整整三倍（3倍 / treble the value）。他对此求之不得、一口应承。法案（Bill）在议会（Parliament）顺利通过。这帮精明干练的钻营之徒，半数是诉讼律师，另一半则是工程营造师与承包商。
-
-===Original===
-Sternhold deposited the money, and they shared it between them. When the money was exhausted the railway languished. This exasperated old Baskette. For the first time in his life he borrowed money, and did it on a royal scale;﻿—I am almost afraid to say how much, and certainly it seems odd how people could advance so much knowing his circumstances.
-
-However, he got it. He bought up all the shares, and became practically owner of the new line. He completed it, and rode on the first locomotive in triumph, surrounded by his parasites. For alas! he had yielded to parasites at last, who flattered and fooled him to perfection. This was the state of affairs when the second mortal wound was given.
-
-It happened in this way. The “Life of Sternhold Baskette, Esq.,” had, as was stated, got abroad, and penetrated even to the Rocky Mountains. It was quoted, and long extracts made from it in the cheap press﻿—they had a cheap press in the United States thirty years before we had, which accounts for the larger proportion of educated or partly educated people, and the wider spread of intelligence. After a while, somehow or other, the marvellous story reached the ears of one or two persons who happened to sign their names Baskette, and they began to say to themselves, “What the deuce is this? We rather guess we come from Stirmingham or somewhere thereabouts. Now, why shouldn’t we share in this mine of wealth?”
-
-The sharp Yankee intellect began to have “idees.” Most of the cotters whom Sternhold had transhipped to America thirty years or more previous, were dead and buried﻿—that is to say, the old people were.
-
-===Chinese===
-斯特恩霍尔德把股本现银存入账户，而他们便将其瓜分殆尽。待到银钱挥霍一空，铁路工程便陷入停滞瘫痪。这教老巴斯克特（Baskette）暴跳如雷。平生头一遭，他破例举债借钱，且举债规模惊人、气派堪比帝王豪掷；——其数额之巨我甚至不敢妄加揣测，而世人在深知其虚实底细的境况下竟肯预支垫借如此庞大的巨资，亦着实令人称奇不解。
-
-然而，他终究是将这笔巨款借到了手。他将全数股份一扫而空地买断，实际上成了这条新铁路线的真正东家。他将工程修筑完工，在一众趋炎附势的寄生虫奴颜婢膝的簇拥之下，洋洋得意地乘坐在第一台试运行机车上耀武扬威。盖因——呜呼哀哉！——他终究还是向这帮寄生恶徒缴械投降了，他们极尽阿谀逢迎、阿附谄媚之能事，将他彻底玩弄于股掌之间。恰在此等局势之下，第二记致命的创伤接踵而至。
-
-其肇因原委乃是如此：正如前文所叙，那部《斯特恩霍尔德·巴斯克特阁下传》（“Life of Sternhold Baskette, Esq.”）早已流传海外，甚至远渡重洋渗透到了大洋彼岸的落基山脉（Rocky Mountains）。各大廉价报刊竞相转引摘抄、连篇累牍地大段刊载——合众国兴起廉价报业比我们足足早了三十年（30年 / thirty years），这正解释了为何彼邦受过教育或粗通文墨之人比例更高，国民开化心智的普及程度亦更为宽广。过了一些时日，不知怎的，这桩荒诞离奇的传奇逸事传到了那么一两个恰巧亦姓巴斯克特（Baskette）之人的耳朵里，他们便自言自语嘀咕起来：“见鬼，这究竟是怎么回事？我猜咱们老家多半就是斯脱明翰或者近旁那一带。既然如此，咱们凭啥不能从这座金矿富窟里分上一杯羹？”
-
-精明老辣的扬基（Yankee）心窍开始冒出了各式各样的“主意”（“idees”）。三十多年前（30多年前 / thirty years or more previous）被斯特恩霍尔德远洋遣送发配至美洲的绝大多数贫民农户，如今早已入土为安、长眠地下——换句话说，老一辈人是尽数死绝了。
-
-===Original===
-The air of America is too thin and fine, and the life too fast, for middle-aged men who have been accustomed to the foggy atmosphere and the slow passage of events in the Old Country. But it is a tremendous place for increase of population.
-
-The United States are only just a century old, and they have a population larger than Great Britain, which has a history of twenty centuries, or nearly so.
-
-So it happened that, although the old people were dead, the tribe had marvellously increased. Half who were transhipped had borne the name of Baskette. This same question was asked in forty or fifty places at once﻿—“My name is Baskette; why should not I share?”
-
-These people had, of course, little or no recollection of the deed signed by their forefathers: and if they had had a perfect knowledge, such a trifling difficulty as that was not one calculated to appal a Yankee’s ingenuity. When once the question had been asked it was repeated, and grew and grew, and passed from man to man, made its appearance in the newspapers, who even went so far as to say that the finest city in England, the very workshop of the Britishers, belonged to United States citizens.
-
-===Chinese===
-对于那些在故土旧邦（Old Country）早已习惯了浓雾重锁的阴郁气候与慢条斯理的悠缓光阴的中年人而言，美洲的空气未免太显清稀干燥，生活节奏亦过于疾风骤雨。然而，那里委实是一块繁衍人丁的绝佳宝地。
-
-美利坚合众国建国至今不过区区一个世纪（1个世纪 / a century），其人口总量却已然超越了坐拥近二十个世纪（20个世纪 / twenty centuries）悠久历史的大不列颠（Great Britain）。
-
-于是乎，尽管老一辈人已然撒手人寰，这一宗族的丁口却如奇迹般繁茂滋生。当年被远渡遣送的族人中，半数皆顶着巴斯克特（Baskette）之姓氏。在同时有四十或五十处（40或50处 / forty or fifty places）地方，人们异口同声地发出了同样的质问——“老子也姓巴斯克特；老子凭啥不能分上一份？”
-
-这帮人对于先祖当年签署的那份出让契约，自然早已抛诸脑后、毫无印象；哪怕他们对此知根知底、一清二楚，这等微不足道的区区枝节障碍，也断然吓不倒一个满腹鬼胎的扬基人（Yankee）的刁钻心窍。这疑问一旦被抛出，便被人们口耳相传、一再重申，且声势愈滚愈大，在人际间如野火般蔓延相传，继而堂而皇之地见诸报端；各大报章甚至言之凿凿、大放厥词，宣称英格兰最为繁盛壮丽的名城、英国佬（Britishers）名副其实的核心大工坊，理应悉数归属于美利坚合众国的合法公民！
-
-===Original===
-Some editor keener than the rest, or who had read the book more carefully, pointed out that the capitalist had no heirs living, that he had never been married, and no one knew to whom all this vast wealth would descend.
-
-Twenty millions sterling begging a heir! This was enough to set the American mind aflame. It was just like applying a lighted match to one of their petroleum wells.
-
-The paragraph flew from paper to paper, was quoted, conned, and talked over. Men grew excited. Presently, here and there one who considered that he had some claim began to steal off to England to make inquiries. The Cunard were running now, though they had not yet invented the “ocean highway,” by keeping to a course nothing to the north or south of a certain line. Passage was very quick, and not dear. In a little time the fact that one or two had started oozed out, then others followed, and were joined by a lawyer or so, till at last fourteen or fifteen keen fellows reached Stirmingham.
-
-Now mark the acuteness of the American mind! Instead of announcing their arrival, every one of these fellows kept quiet, and said not a word! When they met each other in the streets they only smiled. They were not going to alarm the game.
-
-===Chinese===
-某位比同侪更为机敏老练、抑或更为细致推敲过原书的主编尖锐指出：这位资本巨擘在世间并无半个后嗣活口，他平生从未成婚娶妻，谁也道不清这笔泼天的滔天财富最终将由何人承嗣继承。
-
-两千万英镑巨资（20,000,000英镑 / Twenty millions sterling）无人承祧、苦求继承人！这一惊天新闻足以点燃整个美利坚举国上下的狂热心智。这简直犹如将一根燃着的火柴径直掷入了他们本土喷涌的石油油井。
-
-这一段按语短评在各大报刊间争相疯传，被广泛引用、反复研读、街谈巷议。人们的情绪日益高涨亢奋。未几，四处便有些自认为握有承嗣资格的家伙，开始偷偷潜赴英格兰打探虚实。冠达邮轮（Cunard）彼时已开通航线，尽管他们尚未发明那条严格限定在特定航线纬度以内、不偏北亦不偏南的“远洋直航公路”（ocean highway）。航程极其迅捷，票价亦不昂贵。没过多久，有一两个人动身赴英的消息便走漏了风声，其余人旋即闻风跟进，中途又有一两个投机律师入伙加盟，直至最终足足有十四五名（14或15名 / fourteen or fifteen）精明能干的狡黠之徒浩浩荡荡抵至了斯脱明翰。
-
-且瞧瞧美利坚人的心窍是何等深沉机敏！这帮家伙非但没有大张旗鼓地宣扬抵埠，反而人人守口如瓶、不露半点声色！即便他们在街头巷尾狭路相逢，亦不过相视诡秘一笑。他们断不肯打草惊蛇、惊扰了猎物。
-
-===Original===
-These gentlemen were not long in Stirmingham before they found out that the *Stirmingham Daily Post* was a deadly enemy of old Sternhold. To the office of the second able editor they tramped accordingly.
-
-There they learnt a good deal; but in return the editor pumped something out of them, and, being well up in the matter, sniffed out their objects. He chuckled and rubbed his hands together. Here was a chance for an awful smash at the *News*.
-
-One fine morning out came a leading article referring also to several columns of other matter on the same subject, headed “The Heirs of Stirmingham.”
-
-Being Blue, you see, the *Post* affected to abominate United States’ Republicanism and all the American institutions. This article recounted the visit of the dozen or so of possible claimants, described them so minutely that no one could help recognising them, and wound up with a tremendous peroration calling upon all good citizens to do their best to prevent the renowned city of Stirmingham falling into the hands of the Yankees!
-
-===Chinese===
-这几位体面先生在斯脱明翰盘桓未久，便探知《斯脱明翰每日邮报》（*Stirmingham Daily Post*）乃是老斯特恩霍尔德的死敌对头。于是乎，他们便成群结队地径直迈向了第二位精明主编的报馆编辑部。
-
-在那里他们打探到了大批底细；然而投桃报李，主编亦从他们嘴里套出了不少口风，且因他对这桩掌故了如指掌，当即嗅探出了这帮人的图谋企图。他窃笑连连，搓动着双手。这可是给予《新闻报》（*News*）迎头痛击、叫其彻底溃败的天赐良机。
-
-一个晴朗的清晨，报纸赫然刊发了一篇社论通栏，并连带刊登了整整好几个通栏版面围绕同一主题的详细报道，大标题赫然题作：“斯脱明翰的继承人们”（The Heirs of Stirmingham）。
-
-正如诸君所知，因其政治底色属托利保守党阵营之“蓝”（Blue），《邮报》素来装出一副对美利坚合众国的共和政体及其全套美式典章制度深恶痛绝之姿态。此篇长文详尽披露了那十几名（十余名 / dozen or so）潜入城中的潜在索赔承嗣者的到访行程，对其相貌特征描写得入木三分、细致入微，教人一目了然便能将其认出；文末更以一段气势磅礴、慷慨激昂的总结陈词作结，大声疾呼全城良善顺民齐心竭力，誓死阻止名震遐迩的斯脱明翰名城沦入扬基佬（Yankees）之手！
-
-===Original===
-Such property as Sternhold’s, the article argued, was of national importance; and although the individual should not be interfered with, the nation should see that its rights were not tampered with. There was danger of such tampering, for who knew what an *infirm, old* man like Sternhold might not be led to sign by interested parties? At his age he could not be expected to possess the decision and mental firmness of earlier years. This was a cruel hit at Sternhold’s mental weakness, which had begun to grow apparent.
-
-An endeavour should be made to find an English heir, and that there was such an heir they (the staff of the *Post*) firmly believed. Two gentlemen of the staff (meaning thereby the late writers for the *News*), who had devoted some time to the matter, had made a certain important discovery. This was nothing less than the fact that Sternhold had had an uncle! This in big capital letters.
-
-An Uncle. Then followed a little bit of genealogy, in approved fashion, with dashes, lines, etc.﻿—the meaning of which was that Sternhold’s father, old Romy Baskette, had had a brother, who, when the original Will Baskette was shot, had departed into the unknown with his mother.
-
-What had become of Romy’s brother? The probability was that by this time he was dead and buried. But there was also the probability that he had married and had children. Those children, if they existed, were undoubtedly the nearest heirs of Sternhold Baskette, Esq., now residing at Dodd’s Hotel, South Street. As an earnest of the anxiety of the *Post* to preserve the good city of Stirmingham from Yankee contamination, they now offered three rewards:﻿—First, fifty pounds for proof of Romy’s brother’s death; secondly, one hundred pounds for proof of Romy’s brother’s marriage, if he had married; thirdly, one hundred and fifty pounds for the identification of his child or children. This was repeated as an advertisement in the outer sheet, and was kept in type for months.
-
-===Chinese===
-该文论证道，像斯特恩霍尔德这般庞大的滔天产业，关乎国家根本大计；尽管私人财产不应横加干预，但国家必须严加防范，确保自身合法权益不受丝毫侵蚀篡夺。而此种篡夺之险绝非危言耸听，盖因有谁能料定，似斯特恩霍尔德这般一位*年迈体衰*的老叟，会在利欲熏心的居心叵测之徒的威逼利诱下签署何等文书？以他目前的悬殊高龄，自难奢求他仍保有往昔岁月的果决魄力与沉稳心智。这是对斯特恩霍尔德已然初显端倪的心智衰朽极尽残忍刻毒的一记重击。
-
-报端呼吁，举国应当全力寻觅一位英格兰本土的合法继承人，而他们（《邮报》报馆同仁）坚信世间确有这般一位承祧之人。报馆麾下的两位先生（指的正是早先从《新闻报》倒戈叛逃的那两名撰稿人）在此事上花费了诸多心血，终于取得了一项重大发现。这惊天秘辛非同小可——原来斯特恩霍尔德当年竟有一位叔父！报端特意用特大号黑体大写字母赫然印出。
-
-一位叔父。紧接着便是按正统考据体例罗列的一小段家系谱系图，穿插着破折号、谱系引线等等——其内涵便是：斯特恩霍尔德之父、老罗米·巴斯克特（Romy Baskette），早年曾有一位亲兄弟，当年元祖威尔·巴斯克特（Will Baskette）中弹毙命之际，此人便随同其母遁入了茫茫人海、下落不明。
-
-罗米的兄弟究竟沦落何方？十有八九，此人时至今日早已作古入土。然而同样大有可能的是，他当年业已娶妻成家并育有子嗣。那些骨肉后人倘若尚在人世，毋庸置疑便是如今寄居在南街（South Street）多德旅店（Dodd’s Hotel）的斯特恩霍尔德·巴斯克特阁下无可争议的最亲近合法继承人。为昭示《邮报》竭诚捍卫斯脱明翰名城免遭扬基佬玷污侵蚀之赤忱焦灼，报馆当即开出三项重金悬赏：——其一，提供罗米之兄弟身故真凭实据者，赏银五十镑（50镑 / fifty pounds）；其二，证实罗米之兄弟确曾婚配者，赏银一百镑（100镑 / one hundred pounds）；其三，查明指认其遗腹子嗣身份者，赏银一百五十镑（150镑 / one hundred and fifty pounds）。这则告示随后作为启事刊载于外版副刊，且一连数月保留字模、连篇累牍反复刊发。
-
-===Original===
-It deserves notice as being the first advertisement which appeared in the Great Baskette Claim Case﻿—the first of a crop of advertisements which in time became a regular source of income to newspaper proprietors.
-
-When this leading article and advertisement, supported by several columns of descriptive matter and genealogies was laid on the breakfast tables of half Stirmingham, it caused a sensation. The city suddenly woke up to the fact that as soon as old Sternhold died half the place would have no owner.
-
-The Yankee visitors now had no further reason for concealment. They went about openly making inquiries. They were fêted at hotel bars and in billiard rooms. They called upon Sternhold bodily﻿—en masse﻿—forced themselves into his apartment, though, he shut the door with his own hands in their faces, shook him by the hand, patted him on the shoulder, called him “Colonel,” and asked him what he would take to drink!
-
-They walked round him, admired him from every point of view, stuck their fingers in his ribs, and really meant no harm, though their manners were not quite of the drawing-room order.
-
-===Chinese===
-这则悬赏告示值得格外予以瞩目，盖因它是举世瞩目的“巴斯克特巨额索赔案”（Great Baskette Claim Case）中见诸报端的第一则寻人广告——亦是日后如雨后春笋般涌现的大批连环广告中的先声第一炮，在日后岁月中更成了各大报社老板们旱涝保收的进项常俸。
-
-当这篇社论与悬赏通告，连同好几个版面的详尽陈述与家世谱系图，在一清早被呈递上斯脱明翰半数人家的早餐桌时，全城瞬间掀起了一阵惊涛骇浪般的轰动。整座巨邑蓦然警醒过来：原来一旦老斯特恩霍尔德两腿一蹬撒手西归，全城半壁江山的浩大产业竟将沦为无主荒产。
-
-至此，那些远道而来的扬基造访客再无遮遮掩掩、隐匿行迹之必要。他们在大街小巷公然四处寻访打听。他们在各大饭店酒吧与台球室里备受宾客奉迎款待。他们甚至结伙成群、全体出动直奔斯特恩霍尔德门下——一拥而上——尽管老头当着他们的面亲手把房门狠狠摔上，他们仍硬生生强行闯入他的居室套间，抓起他的手拼命猛握，用力拍打着他的肩膀，亲热地唤他作“上校”（Colonel），还大咧咧地嚷嚷着问他想喝点什么杯中物！
-
-他们围着他前前后后打转，从各个方位角细细端详瞻仰他的尊容，拿手指戳捅他的肋巴骨；平心而论他们倒真无半点恶意，只不过这等粗野做派实在算不上体面上流客厅里的斯文礼数。
-
-===Original===
-They cut up the old man’s favourite armchair, whittled it up, to carry away as souvenirs. They appropriated his books﻿—his own particular penholder, with which he had written every letter and signed every deed for fifty years, disappeared, and was afterwards advertised as on show at Barnum’s in New York City, as the Pen which could sign a cheque for Twenty Millions!
-
-When at last they did leave, one popped back, and asked if the “Colonel” believed this story about his *Uncle*? He was sure he had never had an uncle, wasn’t he? The old man sat silent, which the inquirer took for once as a negative, and wrote a letter to the *News*, denying the existence of Romy’s brother.
-
-Poor old Sternhold was found by the landlord, old Dodd, sitting in his chair, which was all cut and slashed, two hours afterwards, staring straight at the wall.
-
-Dodd feared he had an attack of paralysis, and ran for the nearest doctor; but it was nothing but literally speechless indignation. After a while he got up and walked about the room, and took a little dry sherry﻿—his favourite wine. But the mortal wound Number 2 had been given. Henceforth the one great question in Sternhold’s mind was his heir.
-
-===Chinese===
-他们竟抄起刀子将老头心爱的扶手靠背椅大卸八块、削下一片片碎木条，当作旅途纪念品瓜分兜走。他们擅自顺走了他的藏书——连他那支用了整整五十年（50年 / fifty years）、写下每一封亲笔信函、签署过每一桩产业契据的专属老笔杆，亦是不翼而飞；日后该物更是见诸广告，赫然陈列在纽约市的巴纳姆（Barnum’s in New York City）奇境展馆公开展示，冠名为“足以签发两千万巨资（20,000,000巨资 / Twenty Millions）支票的神笔”！
-
-待到这帮人终于闹哄哄地抽身离去时，其中一个家伙又冷不丁折返回来，探头探脑地追问这位“上校”究竟信不信关于其*叔父*的鬼话传闻？他料定自己平生压根就没什么叔父，对是不对？老人木雕泥塑般僵坐着一言不发，而这名好事之徒便擅自将其权当是一声断然否认，随即提笔给《新闻报》（*News*）投书去信一封，公然宣称老罗米的兄弟绝非实有。
-
-整整两个小时（2小时 / two hours）过后，旅店掌柜老多德（Dodd）进屋巡视，赫然发现可怜的老斯特恩霍尔德依旧呆坐在他那张被划得千疮百孔、遍体鳞伤的扶手椅上，两眼发直、死死瞪着面前光秃秃的墙壁。
-
-多德唯恐他是突发中风偏瘫，慌忙拔腿飞奔去延请最近的郎中大夫；然而这实则纯粹是气得彻头彻尾目瞪口呆、万念俱灰的无言之怒。过了好一阵子，他才挣扎着起身在屋中蹒跚踱步，抿了一小口干雪利酒（dry sherry）——这是他生平最为钟爱的琼浆。然而，第二记致命创伤（2号致命创伤 / mortal wound Number 2）已然不可逆转地深深刻下。打这往后，盘踞在斯特恩霍尔德心头挥之不去的头号心病，便唯有承嗣后嗣这一桩大事了。
-
-## VI / 第六章
-
-===Original===
-His heir! Sternhold seriously believed that he had no living relations. It is often said that poor people have plenty of children, while the rich, to whom they would be welcome, have few or none. This was certainly a case in point. The poor Baskettes, who had been shipped to America, had a whole tribe of descendants. Here was a man who, nominally at least, was the largest owner of property known, who was childless, and had already reached and exceeded the allotted age of man.
-
-Sternhold was seventy-two. He looked back and ransacked his memory. He had never heard anything of this uncle, his father’s brother; his mother’s friends were all dead. There was not a soul for whom he cared a snap of his fingers. Firstly, he had no relations; secondly, he had no friends, for Sternhold, wide as was his circle of acquaintances, had never been known to visit anyone. His life had been solitary and self-absorbed.
-
-Now, for the first time, he felt his loneliness, and understood that he was a solitary being. Who should be his heir? Who should succeed to that mighty edifice he had slowly built up? The architect had been obliged to be content with gazing upon the outside of his work only; but the successor, if he only lived the usual time, would revel in realised magnificence unsurpassed. The old man was quite staggered, and went about as in a dream.
-
-===Chinese===
-他的继承人！斯特恩霍尔德（Sternhold）确凿深信，自己在世上已无任何活着的亲眷。常言道，贫寒之家儿女成群，而求子若渴的富贵门户却往往子嗣单薄，甚至断子绝孙。此情此景委实正中其说。当年被成批运往美洲的穷巴斯克特一族（Baskettes），如今已繁衍出庞大的一整支族裔。而眼前这个名义上至少称得上天下屈指可数的头号地产巨擘，却膝下无子，且早已跨越乃至超出了常人应享的古稀天年。
-
-斯特恩霍尔德已是七十二岁（72岁）高龄。他回首前尘，搜肠刮肚地翻检着记忆。关于父亲的胞弟、这位所谓的叔父，他平生从未耳闻分毫；母亲当年的旧识亲友亦早已尽数谢世。世上没有一个活人能教他在意哪怕弹指之微。其一，他没有亲族骨肉；其二，他没有知心朋友，因为斯特恩霍尔德的泛泛之交虽广，却素来从未登门探访过任何人。他这一生孤僻独处、唯我自闭。
-
-如今，他生平头一遭感受到了彻骨的孤独，真切体认到自己不过是个形单影只的孑然孤人。该由谁来作他的继承人？又有谁能承继他苦心孤诣、步步筑起的巍峨基业大厦？这座基业的缔造构筑者，本已不得不满足于仅仅远观瞻仰其宏构的外观表象；然而那后继之人，只要能得享寻常天年寿数，便将沉醉畅享于无与伦比的实业荣华之中。这位老者委实心神大震，恍恍惚惚、浑如游走在梦幻之中。
-
-===Original===
-The idea once started, there were plenty who improved upon it. The Corporation at their meetings incidentally alluded to the matter, and it was delicately suggested that Sternhold would crown his memory with ineffable glory if he devised his vast estate to the city. Such a bequest in a few years would make the place absolutely free from taxation. The rents would meet poor’s-rates, gas-rates, water-rates, sanitary-rates, and all. One gentleman read an elaborate series of statistics, proving that the income from the property, when once the building leases fell in, would not only free the city from local, but almost, if not quite, from imperial taxation. There were many instances in history of kings, as rewards for great services, issuing an order that certain towns should be exempt from the payment of taxes for a series of years. Sternhold had it thus in his power to display really regal munificence.
-
-Other gentlemen of more radical leanings cried “Shame!” on the mere fact of one man being permitted to attain such powers. It was absurd for one man to possess such gigantic wealth, and for several hundred thousand to live from hand to mouth. The people should share it, not as a gift, but as a right; it should be seized for the benefit of the community.
-
-The Corporation people were much too knowing to talk like this. They went to work in a clever way. First, they contrived various great banquets, to which Sternhold was invited, and at which he was put in the seat of honour and lauded to the skies. Next, they formed a committee and erected a statue in a prominent place to the founder of Stirmingham, and unveiled it with immense ceremony. Certain funds had been previously set apart for the building of a public library; this being completed about that time, was named the Sternhold Institute. An open space or “park,” which the Corporation had been obliged to provide for the seething multitudes who were so closely crowded together, was called the Sternhold Public Park. Yet Sternhold never subscribed a farthing to either of these.
-
-Nothing was left undone to turn his head. His portrait, life-size, painted in oil, was hung up in the Council-hall; medals were struck to commemorate his birthday. The Corporation were not alone in their endeavours; other disinterested parties were hard at work. Most energetic of all were the religious people. Chapel projectors, preachers, church extension societies, missionary associations, flew at his throat. His letter-box was flooded; his door was forever resounding with knocking and ringing. The sound of the true clerical nasal twang was never silent in his anteroom. The hospitals came down on him flat in one lump, more particularly those establishments which publicly boast that they never solicit assistance, and are supported by voluntary contributions caused by prayer.
-
-===Chinese===
-这个念头一旦挑起，便有大批人顺水推舟、借题发挥。市政法团（Corporation）在例会上顺带提及此事，并委婉含蓄地暗示道：倘若斯特恩霍尔德能立遗嘱将自己的浩瀚地产尽数捐赠给本市，必将为其流芳千古之名冠上无上殊荣。这般一份遗赠不出数年，便能使整座市镇彻底免除一切赋税。仅凭地租房租收益，便足以充抵济贫税（poor’s-rates）、煤气费税、自来水捐、环卫捐税等一应杂捐。一位绅士朗读了一连串精详详尽的统计数据，论证道：有朝一日营造租约（building leases）期满收回，该项产业的丰厚收益不仅能使全城免除地方捐税，甚至足可免去大半乃至全部的帝国国税。历史上君王为褒奖勋劳，下诏特准某些市镇连年免纳钱粮捐税的先例不胜枚举。如此一来，斯特恩霍尔德大可展现出真正堪比帝王至尊的浩荡恩典与慷慨气度。
-
-另一些立场更为激进的绅士则高呼“可耻！”，怒斥单凭一人竟能攫取如此滔天权柄的事实本身。一个人坐拥如此骇人巨富，而数十万（数百千）黎民百姓却过着朝不保夕、饥寒交迫的日子，实乃荒谬绝伦。人民理应共享这笔财富，且绝非出于恩赐，而是基于神圣不可侵犯的权利；理当将其征收没收，以造福整个社群公社。
-
-市政法团的头面人物个个精明老练，绝不至于吐露这般言辞。他们自有一套巧妙圆滑的行事手腕。起初，他们处心积虑筹办了一场场盛大宴会，力邀斯特恩霍尔德出席，并将他奉为首席上宾，谀词如潮，将他捧上了九霄云外。接着，他们成立了一个筹备委员会，在城中最显赫的地段为这位斯脱明翰（Stirmingham）之奠基人塑立了一尊铜像，并举行了隆重繁复的揭幕盛典。早先曾有一笔专款被拨出用于筹建公共图书馆；恰在此际该馆竣工落成，便顺势冠名为“斯特恩霍尔德学院”（Sternhold Institute）。而市政法团因城内群氓摩肩接踵、拥挤不堪而不得不拨出的一块开阔空地或曰“公园”，亦被定名为“斯特恩霍尔德市立公园”（Sternhold Public Park）。然而斯特恩霍尔德对这两处举措，哪怕一文法新（farthing）也从未捐认过。
-
-为了教他忘乎所以、晕头转向，种种手腕真是无所不用其极。他那幅等身大的油画肖像被庄严悬挂于市议会大厅（Council-hall）中；当局还特意铸造纪念章以庆贺他的生辰。竭尽全力的远非仅有市政法团一家；其他看似“公允无私”的各方人马亦在紧锣密鼓地四处钻营。其中最是不遗余力、上蹿下跳的当属各色宗教界人士。小教堂策划人、布道传教士、教会拓展公会、海外传教会，如饿虎扑食般直扑他的咽喉。他的信箱被各色信函彻底淹没；他的房门终日回荡着叩门与拉铃的刺耳声响。他前厅里那股如假包换的神职特有鼻音腔调，从无一刻消停。各家慈善医院亦是一哄而上、倾巢而至，尤其是那些公开吹嘘自己从不主动募捐、全凭祈祷感召而仰赖自愿布施维持的慈善机构，更是蜂拥而至。
-
-===Original===
-The dodge is to publish the *fact* as loudly as possible. To proclaim that the institution urgently wants a few thousands is not begging. A list of all the charities that recommended themselves to his notice would fill three chapters: then the patentees﻿—the literary people who were prepared to write memoirs, biographies, etc.﻿—would have to be omitted.
-
-Now here is a singular paradox. If a poor wretched mortal, barely clothed in rags, his shoes off his feet, starring with hunger, houseless, homeless, who hath not where to lay his head, asks you for a copper, it means seven days’ imprisonment as a rogue. If all the clergymen and ministers, the secretaries, and so forth, come in crowds begging for hundreds and thousands, it is meritorious, and is applauded.
-
-Now this is worthy of study as a phenomenon of society. But these were not all. Sternhold had another class of applicants, whom we will not call ladies, or even women, but *females* (what a hateful word female is), who approached him pretty much as the Shah was approached by every post while in London and Paris.
-
-He was deluged with photographs of females. Not disreputable characters either﻿—not of Drury Lane or Haymarket distinction, but of that class who use the columns of the newspapers to advertise their matrimonial propensities. Tall, short, dark, light, stout, thin, they poured in upon him by hundreds; all ready, willing, and waiting.
-
-===Chinese===
-其中的鬼祟伎俩无非是极尽喧嚣地宣扬这一“*客观事实*”。对外大张旗鼓地宣称该机构亟需几千镑款项（数千镑），那可万万算不得乞讨。倘若要将那些拼命自荐、企图博取他青睐的慈善机构名册悉数开列出来，足可写满整整三个章节（3个章节）；而那些专利掮客、以及时刻准备替他撰写回忆录、传记等等的文人墨客，恐怕还根本轮不上列入其间。
-
-此间展现出一桩何其奇特的荒诞悖论。若是一个衣衫褴褛、赤脚无鞋、饥肠辘辘、居无定所、乃至无处枕首安歇的可怜贫民，向你讨要一枚铜子，其下场便是作为流民无赖被判处七天监禁（7天监禁）。可若是成群结队的神职教士、牧师、干事秘书之流，蜂拥而来乞求成百上千乃至数以千计的巨款，反倒成了功德无量的善举，赢得万众喝彩。
-
-这作为一种社会世相，委实值得深思体味。但这还远非全部。斯特恩霍尔德还引来了另一类请谒者——我们不愿称其为女士（ladies），甚至不愿称其为妇人（women），而只能唤作“*雌性物类*”（*females*，female 这个词是何等令人憎厌）——她们接近他的狂热架势，简直同波斯国王（the Shah）巡幸伦敦与巴黎时每趟邮班送来的各色纠缠如出一辙。
-
-各种雌性物类的小照像雪片般将他淹没。她们倒也不是什么声名狼藉的下流之流——并非出自德鲁里巷（Drury Lane）或干草市场（Haymarket）那等烟花之地的货色，而是惯于借报刊栏目刊登征婚广告以兜售其成家心愿的那一路阶层。高的、矮的、肤色黧黑的、白皙的、丰腴的、纤瘦的，成百上千（数百张小照）地朝他纷至沓来；个个准备就绪、心甘情愿、翘首以盼。
-
-===Original===
-Most were “thoroughly domesticated and musical;” some were penetrated with the serious responsibilities of the position of a wife; others were filled with hopes of the life to come (having failed in this).
-
-Some men would have enjoyed all this; some would have smiled; others would have flung the lot into the wastebasket. Sternhold was too methodical and too much imbued with business habits to take anything as a good joke. He read every letter, looked at every photograph, numbered and docketed them, and carefully put them away.
-
-Other efforts were made to get at him. He had parasites﻿—men who hung on him﻿—lickspittles. To a certain extent he yielded to the titillation of incessant laudation; and, if he did not encourage, did not repel them. They never ceased to fan his now predominant vanity. They argued that the Corporation and all the rest were influenced by selfish motives (which was true). They begged him not to forget what was due to himself﻿—not to annihilate and obliterate himself. It was true he was aged; but aged men﻿—especially men who had led temperate lives like himself﻿—frequently had children. In plain words, they one and all persuaded him to marry; and they one and all had a petticoated friend who would just suit him.
-
-Sternhold seemed very impassive and immoveable; but the fact was that all this had stirred him deeply. He began to seriously contemplate marriage. He brooded over the idea. He was not a sentimental man; he had not even a spark of what is called human nature in the sense of desiring to see merry children playing around him. But he looked upon himself as a mighty monarch; and as a mighty monarch he wished more and more every day to found not only a kingdom, but a dynasty.
-
-===Chinese===
-多数自诩“极富持家妇德且精通音律”；有的深知人妻之职分责任重大、满怀肃穆；亦有的因在今生屡遭挫败，便寄厚望于来世的天国福泽。
-
-换作旁人，有的或许会乐在其中；有的或许付之一哂；亦有的会把这一堆乱七八糟全掷入废纸篓里。然而斯特恩霍尔德行事过于严谨刻板，且早已深受商贾习惯浸染，断不肯将任何事务当作玩笑等闲视之。他拆阅了每一封来信，端详了每一帧小照，逐一编号归档，并在封签上注明摘要，仔仔细细地妥为收藏。
-
-还有人通过其他门道企图钻营接近他。他身边聚拢着一批寄生虫——死乞白赖附庸于他的帮闲——谄媚逢迎的阿谀之徒。在某种程度上，他沉湎于绵延不绝的阿谀奉承带来的虚荣快感；即便他并未刻意纵容，却也并不加以摒拒。他们无休止地煽动着他眼下已占居支配地位的虚荣心。他们辩称，市政法团以及其余诸人无一不是包藏自私图谋（事实确乎如此）。他们恳请他切莫罔顾自己应得的体面与尊严——切莫自行自绝抹煞己身的存在。他固然已届高龄，但年迈长者——尤其是如他一般素来清心寡欲、节制自律之士——老来得子者屡见不鲜。说得坦白些，他们异口同声竭力劝他续弦婚娶；而且他们人人身后，都有一位恰好极合他心意的裙钗密友。
-
-斯特恩霍尔德表面看似木然漠然、岿然不动；但实情却是，这一切早已在他心头激起了惊涛骇浪。他开始郑重其事地盘算起成婚大计。他对着这个念头反复冥思苦想。他绝非多愁善感之人；在渴望儿孙绕膝、目睹欢畅孩童嬉戏的寻常人情世故层面上，他甚至连一丝所谓的人性温情都不曾具备。然而他自视若一尊威加海内的显赫君主；而作为一国之君，他日益渴望创设的不仅是一座巍巍王国，更是一支千秋万代的帝统王朝。
-
-===Original===
-This appears to be a weakness from which even the greatest of men are not exempt. Napoleon the Great could not resist the idea. It is the one sole object of almost all such men whose history is recorded. Occasionally they succeed; more often it destroys them. Some say Cromwell had hopes in that direction.
-
-So far the parasites, the photographs, the stir that was made about it, affected Sternhold. But if he was mad, he was mad in his own way. He was not to be led by the nose; but those who knew him best could see that he was meditating action.
-
-Dodd, the landlord of the hotel, was constantly bothered and worried for his opinion on the subject. At last, said Dodd, “I think the Corporation have wasted their money.” And they had.
-
-In this unromantic country the human form divine has not that opportunity to display itself which was graciously afforded to the youth of both sexes in the classic days of Greece, when the virgins of Sparta, their lovely limbs anointed with oil, wrestled nude in the arena.
-
-===Chinese===
-这似乎是连人世间最雄才大略之士亦难以免俗的软肋。拿破仑大帝（Napoleon the Great）便抵挡不住这等执念。这几乎是青史留名的所有此类枭雄巨擘唯一汲汲以求的终极鹄的。有时他们侥幸如愿；但更多时候，这反倒招致了他们自身的覆亡毁灭。亦有人言，克伦威尔（Cromwell）当年亦曾怀有这般野心宿愿。
-
-帮闲寄生虫的巧舌、飞雪般的小照、坊间掀起的轩然大波，至此确乎深深触动了斯特恩霍尔德。然而他纵然是疯了，亦是依循他自己独断独行的方式发疯。他绝不是那种任人牵着鼻子走的角色；然而最为了解他的人已然看出，他正在暗自沉思谋划着付诸行动。
-
-旅店东家老多德（Dodd）常被人缠磨探问，纠缠不休地逼他对这一事端发表高见。最终，多德答道：“依我看，市政法团（Corporation）这回是把银钱打了水漂。”而事情确乎正是如此。
-
-在这毫无浪漫诗意的国度里，天赐如神的人体形态，断无机缘如古希腊黄金时代那般，宽仁慷慨地向青年男女展露无遗——彼时的斯巴达（Sparta）处子，娇美肢体涂抹着香油，在角力场上赤身裸体竞相搏击较量。
-
-===Original===
-The nearest approach to those “good old times” which our modern prudery admits, is the short skirts and the “tights” of the ballet.
-
-Sternhold, deeply pondering, arrived at the notion, true or false, that the wife for him must possess physical development.
-
-This is a delicate subject to dwell on; but I think he was mistaken when he visited the theatres seeking such a person. He might have found ladies, not *females* nor women, but ladies in a rank of life nearer or above his own, who exulted in the beauty of their form, and were endowed with Nature’s richest gifts of shape. But he was a child in such a search: his ideas were rude and primitive to the last degree. At all events, the fact remains.
-
-It was found out afterwards that he had visited every theatre in London, but finally was suited on the boards of a fourth-rate “gaff” in Stirmingham itself.
-
-===Chinese===
-至于我们现代这般拘泥迂腐的道貌岸然所能容忍的最接近昔日“淳朴古风”之物，莫过于芭蕾舞团（ballet）的短裙与紧身连衣裤（“tights”）。
-
-斯特恩霍尔德在深思熟虑之后，得出了一条无论真伪虚实的执念：适合他作妻室之人，体格骨相必须极其健硕丰盈、发育健全。
-
-这本是一桩难以启齿、不便细表的微妙话题；但我以为，他出入各处剧场寻觅此等佳人，委实是打错了算盘。他本可在身家地位与他相仿乃至凌驾于他之上的阶层中，物色到真正的名媛淑媛——既非“*雌性物类*”，亦非庸碌凡妇，而是身怀造化所赐的最曼妙体态、以自身形体之健美为荣的高贵女士。然而在这等求索搜寻上，他懵懂宛若稚童：其念头委实粗鄙原始到了极点。但无论如何，事实已然铸定。
-
-事后人们才查明，他曾将伦敦的各大剧场悉数踏遍，但最终让他称心如意的，却是在斯脱明翰（Stirmingham）本地一家四等廉价杂耍小剧场（fourth-rate “gaff”）的舞台板木上。
-
-===Original===
-There was a girl there﻿—or rather a woman, for she was all five-and-twenty﻿—who was certainly as fine a specimen of *female* humanity as ever walked. Tall, but not too tall, she presented a splendid development of bust, torso, and limbs. Her skin was of that peculiar dusky hue﻿—not dark, but dusky﻿—which gives the idea of intense vitality. Her eyes were as coals of fire﻿—large, black, deep-set, under heavy eyebrows. Her hair at a distance was superb﻿—like night in hue, and glossy, curling in rich masses. Examined closer it was coarse, like wire. Her nose was the worse feature; it wanted shape, definition. It was a decided retroussé, and *thick*; but in the flush of her brilliant colour, her really grand carriage, this was passed over. Her lips were scarlet, and pouted with a tempting impudence.
-
-This was the very woman Sternhold sought. She was vitality itself impersonified. He saw her, offered his hand, and was instantly accepted. He wished her to keep it quiet; and notwithstanding her feminine triumph she managed to do so, and not a soul in Stirmingham guessed what was in the wind.
-
-Sternhold went to London, got a special licence, and the pair were married in Sternhold’s private apartments at his hotel in the presence of three people only, one of whom was the astounded Dodd. They left by the next train for London, where the bride went to Regent Street to choose her trousseau, with her husband at her side.
-
-===Chinese===
-那里有一个姑娘——或者更确切地说是位妇人，因为她足有二十五岁（25岁）年纪——委实称得上人世间行走的最绝妙的一具“*雌性*”人类标本。她身材颀长而不失适度，胸脯、腰肢与四肢展现出极其惊人的丰腴健硕。她的肌肤呈现出一种独特的微暗蜜色——并非黧黑，而是那种透着勃勃蓬勃生命力的暗沉光泽。她的双眸宛如灼灼燃烧的炭火——在浓黑粗重的双眉之下，乌黑硕大、深邃逼人。远远望去，她的一头秀发堪称绝美——色泽如黑夜般深邃，油光水滑，卷曲成丰盈浓密的瀑布。走近细瞧，发丝却粗糙生硬，粗粝宛若铁丝铜线。她的鼻子是容貌上最逊色的败笔；缺乏清晰的轮廓线条。那鼻梁显见是朝天翘鼻（retroussé），且生得*粗拙肥大*；但在她那明艳照人的瑰丽气色与委实威严大气的仪态风姿映衬下，这一缺憾倒也教人忽略不计了。她的双唇猩红鲜艳，微微嘟起，透着一股撩人勾魄的放肆与泼辣。
-
-这正是斯特恩霍尔德梦寐以求的女人。她简直是蓬勃旺盛的生命力本尊的化身。他见到了她，当面向她求婚，立时便得到了首肯应允。他嘱咐她务必守口如瓶、秘而不宣；尽管她难掩身为女人的狂喜得意，却终究按捺克制住了，致使整个斯脱明翰（Stirmingham）竟无一人能察觉出究竟起了一场怎样的风云变故。
-
-斯特恩霍尔德亲赴伦敦，取得了一份特别结婚许可证（special licence）；两人就在斯特恩霍尔德所居旅店的私宅套间里喜结连理，当场见证的仅仅只有三人（3人），其中之一便是目瞪口呆的老多德（Dodd）。随后他们搭乘下一趟列车赶往伦敦；新娘在丈夫的陪伴下前往摄政街（Regent Street），精心挑选采办她的新婚嫁衣与行头（trousseau）。
-
-===Original===
-Not a bell was rung in Stirmingham. The news spread like wildfire, and confounded the city. People gathered at the corners of the streets.
-
-“He is certainly mad,” they said. Most of them were in some way disappointed.
-
-“He may be,” said a keener one than the rest; “he may be﻿—but *she* is not.”
-
-===Chinese===
-斯脱明翰（Stirmingham）没有敲响哪怕一声婚庆钟声。消息却如野火燎原般迅疾传开，令全城上下瞠目结舌、陷入一片混乱愕然。人们三五成群聚在街头巷尾议论纷纷。
-
-“他当真是疯透了，”人们说道。他们当中的绝大多数人心中都或多或少感到了失望与沮丧。
-
-“他或许是疯了，”人群中一个比旁人更为老辣精明的人说道，“他或许真疯了——可*她*却精明清醒得很哩。”
-
-## VII / 第七章
-
-===Original===
-Lucia Marese, now Mrs. Sternhold Baskette, was the daughter of an Italian father and an English mother, and had a tolerably accurate acquaintance with Leicester Square and Soho. She was not an absolutely bad woman in the coarsest sense of the term﻿—at least not at that time, she had far too much ambition to destroy her chance so early in life. Physiologists may here discuss the question as to whether any latent trace of the old gypsy blood of the Baskettes had in any way influenced Sternhold in his choice. Ambitious as she was, and possessed of that species of beauty which always takes with the multitude, Lucia had hitherto been a failure. Just as in literature and in art, the greatest genius has to wait till opportunity offers, and often eats its own heart in the misery of waiting, so she had striven and fought to get to the front, and yet was still a stroller when Sternhold saw her. She knew that if only once she could have made her appearance on the London boards, with her gorgeous beauty fully displayed, and assisted by dress and music, that she should certainly triumph. But she could not get there.
-
-Other girls less favoured by Nature, but more by circumstance, and by the fickle and unaccountable tastes of certain wealthy individuals, had forestalled her, and she stored up in her mind bitter hatred of several of these who had snubbed and sneered at her.
-
-The fairy prince of her dream, however, came at last in the person of an old man of three score years and ten, and she snapped him up in a trice. No doubt, like all Stirmingham, she entertained the most fabulous ideas of Sternhold’s wealth.
-
-===Chinese===
-露西娅·马雷斯（Lucia Marese），如今已成为斯特恩霍尔德·巴斯克特夫人（Mrs. Sternhold Baskette），其父是意大利人，其母是英格兰人，她对莱斯特广场（Leicester Square）与苏豪区（Soho）可谓了如指掌。若从最粗鄙的字面涵义而言，她倒也算不上一个彻头彻尾的坏女人——至少在彼时彼刻还算不上，她野心勃勃，绝不至于在年华正盛之时便早早断送自己的大好机缘。生理学者或可于此探讨一番：巴斯克特家族昔日那缕潜藏的吉普赛（gypsy）血脉，是否在冥冥中左右了斯特恩霍尔德的择妇之选。尽管她野心勃勃，且兼具一种在庸常大众中极具蛊惑与倾倒之力的姿色，但在此之前，露西娅的人生却始终是一场彻头彻尾的失败。正如在文学与艺术的殿堂里，即便是不世出的绝顶天才，亦须苦候良机降临，且往往在焦灼难熬的苦待中噬咬煎熬着自己的心扉；她同样苦苦挣扎拼搏，力求出人头地、跻身前列，然而直至斯特恩霍尔德撞见她时，她却依旧不过是个江湖流浪艺人（stroller）。她深知，哪怕只要有那么一回，自己得以登上伦敦的舞台板木，在她那艳光四射的瑰丽姿色展露无遗、且得益于华服锦衣与曼妙乐韵的烘托加持之下，她必能一举功成、名动四方。然而，她却始终无法跨进那道门槛。
-
-其他姿容远逊于她、却蒙际遇青睐有加的姑娘们，得益于某些富豪大贾那反复无常、不可捉摸的癖好偏心，早已抢占先机、捷足先登；而对于其中几位曾对她冷眼相待、冷嘲热讽之人，她心底积郁着刻骨铭心的怨毒仇恨。
-
-然而，她梦境中的童话王子（fairy prince），最终降临时却化作了一位已届古稀之年（七十岁 / 70岁）的古稀老朽，而她转瞬之间便将他一口咬定、一把攥入了手心。毫无疑问，正如整个斯脱明翰（Stirmingham）的寻常百姓一样，她对斯特恩霍尔德那富可敌国的身家资财，同样抱有着荒诞玄奇、宛若天方夜谭般的无限遐想。
-
-===Original===
-These dreams were destined to be rudely shattered. She seems to have had pretty much her own way at first. Doubtless the old man was as wax in her hands, till his former habits began to pull at him. She had one good trait at all events, if it could be called good﻿—the first use she made of her new position was to provide for her family, or rather for the only member of it in England.
-
-This was Aurelian Marese, her brother, who must have been a man of some talent and energy, for despite all obstacles of poverty he contrived to pass his examination and obtain a diploma from the College of Surgeons. He came to Stirmingham, and with the assistance of Sternhold’s purse set up as a mad doctor, in plain parlance, or in softer language, established a private lunatic asylum. Oddly enough, it would seem that notwithstanding the immense population of the city, there was not till that time any establishment of the kind in the place, and the result was that Aurelian prospered. He certainly was a clever fellow, as will be presently seen, though some fancy he overreached himself. When at last Sternhold, worn out with the unwonted gaieties into which Lucia plunged him, showed unmistakable signs of weariness, and desired to return to Stirmingham, she yielded with a good grace. She reckoned that he could not last long, and it was her game to keep him in good temper; for she had learnt by this time that he had the power to dispose of his property just as he chose.
-
-We can easily imagine the restlessness of this creature confined in the dull atmosphere of three or four rooms at Dodd’s Hotel, South Street. But she bore it, and to her it was a species of martyrdom﻿—the very reverse of what she had pictured.
-
-===Chinese===
-这等迷梦注定要被无情击得粉碎。起初，一切似乎完全由着她随心所欲、予取予求。毫无疑问，在老头子昔日根深蒂固的宿习重新发作拉扯之前，他在她手里软如揉面蜡丸、任凭摆布捏弄。但无论如何，她身上至少尚存一桩美德——倘若那亦可称之为美德的话——她利用自身崭新地位所做的头一桩事，便是扶持顾念自己的骨肉至亲，或者更确切地说，是顾念她在英格兰仅有的唯一骨肉。
-
-此人便是她的胞兄奥勒利安·马雷斯（Aurelian Marese），他显见颇具才干与魄力，因其冲破赤贫的重重阻碍，设法通过了严苛考核，并从外科医师学院（College of Surgeons）斩获了行医文凭。他来到了斯脱明翰，在斯特恩霍尔德金囊钱袋的鼎力资助下，说得粗白些，当起了一名专治疯癫的“疯医”（mad doctor）；或者换句更为委婉雅致的说辞，创办了一所私立疯人院（private lunatic asylum）。颇为离奇的是，尽管全城市民人口浩瀚繁盛，直至彼时城中竟从未设立过任何同类机构，结果奥勒利安自然财源广进、大发横财。他委实是个精明过人的狠角色，后文便可分晓，尽管亦有人认定他最终聪明反被聪明误。当斯特恩霍尔德终于被露西娅拖入的连番反常狂欢折腾得精疲力竭、显露出无可掩饰的厌倦倦态并渴望重返斯脱明翰时，她通情达理地顺承了下来。她盘算着老头子命不久矣、撑不了多久，而哄得他心平气和正是她眼下的算盘手腕；因为此时她已然探明：斯特恩霍尔德全权拥有按照自身意愿随意处置、支配遗产的绝对权柄。
-
-不难想见，将这样一尊尤物幽闭禁锢在南街（South Street）多德旅店（Dodd’s Hotel）那三四间（3-4间）沉闷窒息的居室套间之内，她是何等的心浮气躁、坐立难安。然而她却硬生生忍耐了下来；对她而言，这无异于一种饱受折磨的受难殉道——与她昔日勾勒的锦绣图景委实天差地别、南辕北辙。
-
-===Original===
-After a while, as time went on, whispers began to fly about﻿—people elevated their eyebrows and asked questions under their breath, exchanged nods and winks. The fact was apparent; Sternhold could scarce contain himself for joy. There was an undoubted prospect of The Heir. The old man got madder than ever﻿—that is, in the sense of self-laudation. He could not admire himself sufficiently. The artful woman played upon him, you may be sure; at all events there was a deed of gift executed at this time conveying to her certain valuable estates lying outside the city, and tolerably unencumbered. Why she came to select those particular estates which were not half so valuable as others she might have had, was known only to herself then; but doubtless Aurelian had heard about the Yankee claims, and advised her to take what was safe. These estates were, in fact, bought with old Romy’s money made by the nail factory, and were quite apart from the rest.
-
-About this time, also, Sternhold left Dodd’s Hotel. This was another evidence of her power over him. The best joke was, that although there was old Romy’s country mansion about five miles from Stirmingham, although Sternhold had since purchased four other mansions, and had nominally street upon street of houses in the town, he had not a place to take his wife to. He was obliged to rent one of his own houses of the company who had built it on a building lease.
-
-Mrs. Sternhold now had her great wish gratified to some extent. She was the observed of all observers. They tell you tales now in Stirmingham of her extravagance, and the lengths she went. Her carriages, her horses, her servants, her dinners, parties, and whatnot, were the one topic of conversation. Even old-fashioned, straitlaced people found their objections overcome by curiosity, and accepted her invitations.
-
-===Chinese===
-随着光阴流转，没过多久，私语流言便四下暗暗传开——人们挑起眉毛，压低嗓门私下探问，彼此频频点头递眼色。事实已然昭然若揭；斯特恩霍尔德欣喜若狂，简直难以自持。盼来“*继承人*”（The Heir）的前景已确凿无疑。老头子比以往任何时候都更加发疯——自然是指在自吹自擂、自命不凡的层面上。他对自身的赞叹与崇拜委实无以复加。你尽可笃信，那个诡计多端的妇人自然趁机极尽玩弄摆布之能事；无论如何，正是在此时期，一份赠予契据（deed of gift）正式签署生效，将坐落于城郊外的若干处价值不菲、且几乎无抵押债务纠葛（unencumbered）的产业正式转让至她名下。至于她当初何以偏偏挑中那几处价值不及她唾手可得的其他产业一半的庄产，彼时除她自己之外无人知晓内情；但毫无疑问，奥勒利安必定早已耳闻美洲佬索赔（Yankee claims）的风声，因而力劝她稳扎稳打、专挑万无一失之产。事实上，这几处地产乃是用老罗米（old Romy）昔日开办制钉厂（nail factory）积攒下的家底购置的，与其他所有产业彻底分割独立。
-
-亦大致在此际，斯特恩霍尔德迁出了多德旅店。这无疑是她彻底掌控驾驭他的又一铁证。最为讽刺荒唐的笑话在于：尽管城外约五英里（5英里）处便坐落着老罗米的那座乡间宅邸，尽管斯特恩霍尔德此后又接连购下了另外四座宅邸（4座宅邸），且名义上更坐拥城内一条又一条街巷的鳞次屋舍，他却竟找不出一处现成宅院可以安顿自己的娇妻。他反倒不得不从一家凭借营造租约（building lease）承建该处的营造公司手里，转租下一栋原本属于他自己的房产。
-
-斯特恩霍尔德夫人（Mrs. Sternhold）眼下在相当程度上终于遂了心愿。她成了众目睽睽、万众瞩目的焦点风云人物（the observed of all observers）。直至今日，斯脱明翰城中仍流传着关于她当年穷奢极欲、肆意妄为的各色掌故。她的驷马华车、高头骏马、成群仆役，她的豪门盛宴、社交派对以及林林总总的排场，成了满城茶余饭后唯一的谈资话柄。甚至连那些抱残守缺、拘谨严苛的守旧古板之辈，内心的成见亦全被难耐的猎奇好奇心所压倒，纷纷欣然领受了她的盛宴邀约。
-
-===Original===
-Old Sternhold was never visible at these gatherings; but he rejoiced in them. He was proud of his wife. He looked upon her as a prodigy. He gave her the reins. But personally he practically returned to his old habits. He still retained his old apartments at Dodd’s; and there he might be found, at almost all hours, sitting at his desk, and eagerly, joyously receiving every visitor who came to tell him of some fresh extravagance, some fresh frolic of his wife’s!
-
-How was all this expenditure supported, since his actual income was so small? By a series of loans, which there were always men ready to offer, and whose terms Sternhold always signed. Once or twice he did remonstrate, but darling Lucia went into tears, and her brother Aurelian assured him that, in her state of health, any vexation was dangerous, etc. Aurelian, through the Sternhold connection, was now a fashionable physician.
-
-At last the event happened, and a son was born. The memory of the week succeeding that day will not soon pass away in Stirmingham.
-
-===Chinese===
-老斯特恩霍尔德在这些奢华盛会中从未露面；但他却为此由衷欢欣鼓舞。他以自己的娇妻为荣。他将她视若世间奇才神物（prodigy）。他将缰绳全盘交到了她手心里。然而就他个人而言，实际上却完完全全回归到了往昔的旧日习气之中。他依然保留着多德旅店里的旧日寓所套房；在几乎任何时刻，人们都能见他枯坐在书桌前，满怀热切、欢天喜地迎接着每一位登门来访者——只为听他们津津乐道地讲述爱妻又添了哪桩惊世骇俗的挥霍、又闹出了什么新奇放纵的胡闹！
-
-既然他的实际进项现银如此微薄拮据，这般滔天开销究竟从何维系支应？纯凭一笔接一笔的高利借贷——而世上总不乏急不可耐奉上巨款的金主，且无论对方开出何等严苛条款，斯特恩霍尔德一概照签不误。他曾有一两回出言劝阻规谏，可心肝宝贝露西娅立时便泪如雨下，而其胞兄奥勒利安更信誓旦旦向他保证：以妹妹眼下的身孕贵体，哪怕丝毫烦忧抑郁皆危及母子性命云云。凭借同斯特恩霍尔德的这层裙带姻亲关系，奥勒利安如今已摇身一变，跃升为名噪一时的顶流名医（fashionable physician）。
-
-翘首以盼的盛事终于破土降临，一名男婴呱呱坠地。紧随诞辰之后的那整整一周（1周）疯狂记忆，在斯脱明翰（Stirmingham）漫长岁月中久久难以磨灭。
-
-===Original===
-Old Sternhold, himself a most temperate man, declared that he would make everyone in the city tipsy; and he practically succeeded. He had barrels of ale and gallons of spirits and wine offered free to all comers at every public-house and tavern. He had booths erected in an open field just outside the town, for dancing and other amusements, and here refreshments of all kinds were served out gratis.
-
-The police were in despair. The cells overflowed, and would hold no more, and the streets reeled with drunken men, and still more drunken women.
-
-This saturnalia reigned for four days, and would soon have culminated﻿—at least, so the police declared﻿—in a general sack of the city by the congregated ruffians. A detachment of dragoons was actually sent for, and encamped in Saint George’s Square, with their horses and arms ready at a moment’s notice. But it all passed off quietly; and from that hour Sternhold, and more particularly the infant son, became the idol of the populace.
-
-They still look back with regret to those four days of unlimited licence, and swear by the son of Sternhold.
-
-===Chinese===
-老斯特恩霍尔德本人素来清心寡欲、节制自律，此际却对天宣告：他要让全城每一个活人都酩酊大醉；而事实上他几乎当真办到了。他在城中每一处酒肆客栈与酒馆里，备足成桶的麦芽浓啤与数不尽加仑（加仑 / gallons）的烈酒美酿，向所有登门过客一概无偿免费倾囊供饮。他还在城郊紧挨的一片开阔旷野上搭建起连绵篷摊棚舍，专供市民歌舞狂欢与嬉戏游乐，场内各色茶点酒馔同样一律免费随意享用。
-
-治安巡警个个陷入绝望。巡捕房班房牢房彻底人满为患、挤得水泄不通，街头巷尾尽是东倒西歪的醉汉，以及醉态更甚、疯癫失仪的醉妇。
-
-这场仿若古代农神节（saturnalia）的滔天狂欢整整肆虐了四天（4天）；且据警署巡捕房笃称，若再任其演变下去，必将不可收拾地演化为聚啸恶徒对整座城镇的一场大劫掠。当局甚至紧急调遣来一队龙骑兵（dragoons），进驻扎营在圣乔治广场（Saint George’s Square），战马全副披挂、刀枪利刃在手，随时准备受命出击。然而狂欢终究风平浪静地散场收束；自那一刻起，斯特恩霍尔德——尤其是那刚落草的娇儿男嗣——便一跃化作全城万千黎民心目中顶礼膜拜的偶像。
-
-岁月迁流，人们追忆起那肆无忌惮、无法无天的四天（4天）黄金岁月，至今仍满怀唏嘘眷恋，并以斯特恩霍尔德之子的名号赌咒起誓。
-
-===Original===
-This boy was named John Marese Baskette, but was always called Marese. Singularly enough, the birth of this child, which one would have prophesied would have completed the hold Lucia had over the father, was the beginning of the difficulties between them. It began in his very nursery. Proud of her handsome figure, and still looking forward to popular triumphs, Lucia flatly refused to nurse the infant herself.
-
-This caused a terrible quarrel. Old Sternhold had old-fashioned ideas. But there is no need to linger on this. Lucia, of course, had her own way, and Sternhold retired to sulk at Dodd’s Hotel. From that time the chink widened, and the mutual distrust strengthened.
-
-There never was any real doubt that the boy was legitimate; but some devil whispered the question in Sternhold’s mind, and, he brooded over it. I say some devil, but, in actual fact, it was one of those parasites who have been once or twice alluded to. Is there anything that class will stop at in the hope of a few formal lines in a rich man’s will?
-
-===Chinese===
-这名男童取名约翰·马雷斯·巴斯克特（John Marese Baskette），但平日里人人始终唤他马雷斯（Marese）。颇为诡谲的是，世人本料定这孩子的降生必将彻底坐实露西娅对老父的绝对掌控，然而它却恰恰成了两人之间嫌隙龃龉的开端。纷争最初竟是在育婴房（nursery）里爆发的。露西娅对自身婀娜健美的曼妙体态顾惜自矜，且心底仍痴心妄想重返舞台博取万人欢呼喝彩，因而断然拒绝亲自给婴儿哺乳喂奶。
-
-此事挑起了一场惊心动魄的大争吵。老斯特恩霍尔德秉持的是保守正统的陈腐旧念。但对此等腌臜琐细无须过多赘述。露西娅自然独断专行、得偿所愿，而斯特恩霍尔德则愤懑退避回多德旅店（Dodd’s Hotel）暗自生闷气。从那一刻起，两人之间的裂痕愈扯愈深，彼此的猜忌防范与不信任亦与日俱增。
-
-这男童系老夫亲生骨肉、明媒正娶之嫡嗣，原本确凿无疑、无可置疑；然而却有某个恶魔悄悄在斯特恩霍尔德心头吹风起疑，而他竟当真对此暗自翻覆盘算、郁结于心。虽云恶魔作祟，但实则不过是前文曾一两度提及的那些逢迎谄媚的帮闲寄生虫之一。为了能教那大富巨贾在遗嘱上为自己哪怕草草添上几行冠冕堂皇的遗赠字句，这帮市侩小人又有什么伤天害理的勾当做不出来？
-
-===Original===
-It was their game to destroy Lucia. The plan was cunningly formed. As if by accident, passages in Lucia’s previous life, when she was a stroller, were alluded to in Sternhold’s presence.
-
-He grew excited, and eager to hear more; to probe her supposed dishonour. The parasites distinctly refused; it was too serious a matter. Still, if he wished to hear﻿—it was common talk﻿—all he had to do was to go into the billiard rooms. Some of the fellows there did not know him by sight, and they were sure to talk about it.
-
-Sternhold went. Of all the sights in the world, to see that old man making a miserable attempt to play billiards while his ears were acutely listening to the infamous tales purposely started to inflame him, nothing could be more deplorable. The upshot was he grew downright mad, but not so mad that anything could be done with him. He watched over Lucia like a hawk. She could not move; her life became really burdensome.
-
-===Chinese===
-毁掉露西娅乃是他们处心积虑的如意算盘。这条毒计构思得不可谓不奸刁诡秘。他们看似漫不经心、随口偶提，屡屡当着斯特恩霍尔德的面，闪烁其词地影射露西娅早年身为江湖戏子流浪街头时的风流过往。
-
-他心神大乱、焦虑若狂，急不可耐想要探听更多隐情内幕；直欲刨根问底彻查爱妻所谓的不贞污名。那些帮闲之徒却摆出一副决绝推脱的姿态，推说此事关乎体面名节，干系委实过于重大。不管怎样，倘若老东家执意想探个究竟——反正坊间早已传得沸沸扬扬——他只需屈驾踱进弹子房（billiard rooms）坐坐便知。那里的某些家伙并不识得他的尊容相貌，彼此聚在一起必定少不了闲言碎语。
-
-斯特恩霍尔德当真去了。普天之下的一切可悲光景之中，目睹一位行将就木的古稀老朽，一边笨拙不堪、滑稽可怜地装模作样摆弄着弹子球杆，一边侧耳屏息、全神贯注偷听着旁人专为挑拨激怒他而故意编造散播的秽语丑闻——再没有比这更加令人心酸扼腕、悲哀凄怆的惨象了。其结局便是他彻底被逼得走火入魔、狂乱发疯，但又并未疯到足以令人将他强行依法管束或送医收容的地步。他如鹰隼捕食般对露西娅严密盯梢、寸步不离。她简直动弹不得、插翅难飞；她的日子变得真真切切苦不堪言、重负难当。
-
-===Original===
-It must be remembered that at that time she really was, though wild enough in blood, perfectly stainless in fact. The temper in the woman was long restrained. In the first place, she wanted his money; in the next place, there was her son, whom she loved with all the vigour of her nature. She bore it for a year or two, then the devil in her began to stir.
-
-Old Sternhold, who had watched and inquired hour by hour all this time, had found nothing wrong; but this very fact was turned against her by those devils, his lickspittles. They represented that this was part of her cunning﻿—that she had determined he should have no hold upon her, in order that her son might inherit. They reminded Sternhold that, although he could not divorce her, he could alter his will. Here they rather overshot the mark, because he began to reflect that if he cut off his son the old question would arise﻿—To whom should he leave his city, as he called it?
-
-The miserable dilemma haunted and worried his already weakened brain and body till he grew a shadow, and Lucia had hopes that he would die. But he did not; in a month or two the natural strength of his constitution brought him round.
-
-===Chinese===
-必须谨记的是，在彼时彼刻，她骨子里流淌的血液纵然野性难驯，在实情上却委实冰清玉洁、毫无污点瑕疵。这妇人内心的烈性脾气隐忍按捺了许久。其一，她图谋他的万贯家产；其二，她膝下尚有稚子，她正以造化赋予她的全部炽烈本性倾心疼爱着这个儿子。她这般硬生生熬过了一两年（1-2年）；随后，潜藏在她心底的恶魔终于按捺不住、蠢蠢欲动起来。
-
-在这期间，老斯特恩霍尔德终日每时每刻严密窥伺、四处暗查，却始终查不出半点纰漏蛛丝马迹；然而这无可挑剔的铁证事实，反倒被那帮恶魔化身的阿谀小人转变为反戈一击的构陷借口。他们进谗言道，这恰恰彰显了此妇的心机狡狯——她打定主意绝不教老头子抓住哪怕一丝把柄，为的便是教她的宝贝儿子能顺理成章承袭万贯家财。他们提醒斯特恩霍尔德道：即便他无法休妻下堂、解除婚约，但他却握有全权随意修改遗嘱。这一回小人们未免有些聪明过度、弄巧成拙；因为他转念一想：若是自己当真将亲生骨肉一笔勾销、剥夺其继承权，那昔日的梦魇死结便将卷土重来——他这所谓的整座宏伟“城市”，究竟该托付留给何人？
-
-这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽赢弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
-
-===Original===
-All this time Lucia was in dread about his will. Aurelian astute and cunning as he was hardly knew what to advise or how to act. He had his spies﻿—for he was wealthy now to a certain degree, and could afford it. He had his strong suspicions that some of the companies who had leased the property for building had a hand in the persecution of Lucia, and in the inflammation of Sternhold’s jealousy. It was certainly their interest to get the boy disinherited. Aurelian began to grow seriously alarmed. Sternhold was stronger and better﻿—perhaps if he had had Aurelian for physician he would not have recovered so fast; but with his distrust of Lucia, came an equal distrust of her brother, and he would not acknowledge him.
-
-Aurelian looked at it like this: Sternhold was now about seventy-five, and had no organic disease. His father, Romy, had lived to a ripe old age; his grandfather, the basket-maker, though shot in the prime of life, came of a hardy, half-gypsy stock. The chances were that Sternhold, with all the comforts that money could buy, would live another ten years. This very worry, this jealousy, by keeping his mental faculties alive, might contribute to longevity. In ten years, in a year, in a month, what might not happen?
-
-His greatest fear was in Lucia herself, who had shown signs of late that she must burst forth. If she did, and without his being near her, there was no knowing what indiscretion she might not commit. It was even suspicious that Sternhold had recovered. It looked as if he had made up his mind, and had signed a will averse to Lucia’s interest and his son’s﻿—had settled it and dismissed it. This was a terrible thought, this last. When he suggested the possibility of it to Lucia, you should have seen her. She raved; her features swelled up and grew inflamed; her frame dilated; her blood seemed as if it would burst the veins: till at last she hissed out, “I’ll kill him!” and fell fainting.
-
-Aurelian determined one point at once. There must be no more delay; action was the order. But what? Suppose the worst. Suppose the will already made, and against Lucia’s interests, what was the course to be taken? Why, to accumulate evidence to invalidate it. *Prove him mad!*
-
-===Chinese===
-在此期间，露西娅始终对老头的遗嘱提心吊胆、惶惶不可终日。胞兄奥勒利安（Aurelian）纵然深谋远虑、狡黠机敏，一时亦不知该作何谋划、如何行事。他暗中布下了自己的耳目斥候——因为他如今亦积攒下了颇为丰厚的身家产业，完全有财力供养这些爪牙。他深切怀疑，某些凭营造租约租下地皮营建的营造公司，在暗中参与了对露西娅的构陷迫害，并在蓄意煽动浇灌斯特恩霍尔德心头的妒火狂澜。设法剥夺那幼童的继承权，无疑极符合这些公司的切身图谋与暴利。奥勒利安不由得大感惊惧警惕。斯特恩霍尔德的身子骨日渐硬朗康健——倘若他当年延请奥勒利安充当其随侍医生，或许病情绝不至好转得这般神速；然而伴随着他对露西娅的猜忌防范，他对她的胞兄亦同样疑虑重重、戒备万分，根本不屑与其往来照面。
-
-奥勒利安暗自盘算剖析：斯特恩霍尔德如今已是约莫七十五岁（75岁）高龄，身上并无任何器质性痼疾。他的生父老罗米（Romy）当年便得享耄耋高寿；而他的祖父、那位编筐匠人（the basket-maker），尽管盛年遭枪击横死，亦出身于筋骨极健壮剽悍的半吉普赛血统（half-gypsy stock）。极大的可能是，斯特恩霍尔德坐拥金钱所能买到的一切优裕养生享乐，足可再延寿十年（10年）。甚至连这份心焦焦虑、这份妒火猜忌，因其时刻维系着脑力心智的高度亢奋警觉，反倒可能大有裨益于延年益寿。可在这十年（10年）之中、一年（1年）之内、乃至一月（1个月）之间，又有何等天翻地覆的变故不会陡然降临？
-
-他最深重的忧惧反倒在于露西娅本人，她近来已然显露出即将彻底爆发决裂的种种征兆。倘若她当真悍然发作，而他又未能伴随在侧照应弹压，天晓得她会做出怎样狂悖不智的莽撞蠢事来。甚至连斯特恩霍尔德的迅速康复，亦显得疑云重重、破绽百出。这情形宛若他已然下定决断，暗中签署了一份严重不利于露西娅与幼子切身利益的遗嘱——将后事一举落定、从此弃诸脑后一般。这后一种揣度，委实是耸人听闻的可怖梦魇。当他向露西娅吐露这层凶险可能时，你真该亲眼见识一番她那骇人形容。她狂乱咆哮，五官扭曲浮肿、暴涨得猩红如血；身躯剧烈起伏震颤；浑身气血直欲胀破血管筋络——直至最终从齿缝间嘶嘶吐出一声：“我要宰了他！”（“I’ll kill him!”）便一头栽倒在地，昏厥了过去。
-
-奥勒利安立时便笃定了一桩要着。绝不能再行拖延迟疑；当务之急唯有付诸行动。然而是何等行动？且作最坏的设想与盘算。假使这份不利于露西娅权益的遗嘱已然立下订立，究竟该采取何等策应方略？那还用说——搜集罗织足以推翻废黜该遗嘱的确凿铁证。*坐实他是个疯子！*（*Prove him mad!*）
-
-## VIII / 第八章
-
-===Original===
-The idea having been once entertained, grew and grew, till it overshadowed everything else. The singular circumstance then happened of one man slowly and carefully collecting evidence during another’s lifetime to prove him insane the moment he died.
-
-Aurelian placed his principal reliance upon the violent jealousy Sternhold had exhibited. So vehement and irregulated a passion founded upon mere phantasms of the imagination, was in itself strong presumptive proof of an unsound mind. He had no difficulty in finding witnesses to Sternhold’s outrageous conduct. The old man had been seen walking up and down the street, on the opposite side of the pavement to the house in which Lucia lived, for hours and hours at a time, simply watching. He had been heard to use violent and threatening language. He had made himself ill. The mind was so overwrought by excitement that it reacted upon the body, and it was some time before the balance was restored﻿—if indeed it could ever be restored.
-
-There were many trifling little things of manner﻿—of fidgetiness﻿—absurd personal habits﻿—which, taken in conjunction with the bad temper he had displayed, went to make up the case. Aurelian added to this the vanity Sternhold had of late openly indulged in. This was notorious, and had become a byword.
-
-But when Aurelian had written all this out upon paper﻿—when he had, as it were, prepared his brief﻿—his shrewd sense told him that in truth it was very weak evidence. Any lawyer employed for the defence could easily find arguments to upset the whole.
-
-===Chinese===
-这个念头一旦萌生，便愈演愈烈、疯长蔓延，直至遮蔽了其余的一切。随之便出现了这样一桩奇事：一个人在另一个人尚且健在人世之时，便开始从容细致地搜集证据，只为待其咽气归西的那一刻，便能立时证明其精神失常、神志昏乱。
-
-奥勒利安（Aurelian）将主要指望寄托在斯特恩霍尔德（Sternhold）所表露出的狂暴嫉妒之上。这股由捕风捉影的虚妄臆想所滋生的激情狂乱暴烈、毫无节制，其本身便是断定其心智失常的有力推定证据。要想寻得见证斯特恩霍尔德种种荒唐暴行的目击证人，对他而言毫不费力。人们曾亲眼目睹这位老者在露西娅（Lucia）寓所对街的人行道上来回逡巡，一连数小时驻足窥伺，仅仅是在死死盯梢。也曾有人听见他口出狂言暴语、极尽恐吓威胁之能事。他甚至将自己折腾得病倒在床。狂躁亢奋的情绪教其心神耗竭过度，乃至反噬病体，过了好些时日身心才稍得平复——倘若那神志真正还能彻底复原的话。
-
-举止情态间更有数不清的琐碎细节——坐立不安的焦虑烦躁、荒谬乖张的怪癖陋习——凡此种种，与其先前显露的暴躁脾性交织在一起，皆成了罗织指控的凭据。奥勒利安更将斯特恩霍尔德近来公然沉溺其中的虚荣狂妄一并罗列在内。那份狂妄人尽皆知，早已沦为街谈巷议的笑柄谈资。
-
-然而，当奥勒利安将这洋洋洒洒的一切落诸纸面——宛如已备齐诉讼辩状（brief）之时——他那敏锐精明的直觉却告诫自己：平心而论，这些证据委实过于单薄脆弱。被告聘请的任何一位辩护律师，都能轻而易举找出破绽驳论，将这一整套托词击得粉碎。
-
-===Original===
-Day by day, as he thought it over, his reliance upon the insanity resource grew less and less﻿—and yet he could not see what else there was to do. He racked his brain. The man, like others, was in fact fascinated by the enormous property at stake: he could not get it out of his mind. It haunted him day and night. He ransacked his memory, called up all his reading, all his observation, all that he had heard﻿—every expedient and plan that had come under his notice for gaining an end.
-
-For a time, however, it was in vain. It is often the case that when we seek an idea it flies from us, and will not be constrained, not even by weeks of the deeply-pondering state. Often the more we think upon a subject, the less we seem to see our way clear. And so it was with him.
-
-Sometimes a little change of scene, even a little manual exercise, will stimulate the imagination. So it was with him.
-
-He had an important and serious case to attend﻿—a rich patient underwent an operation at his hands, and the physician grew so absorbed with his delicate manipulation and in genuine delight in his own skill, that Lucia and the property passed for a day or two completely out of his memory. This was followed by profound slumber, and next morning he awoke with the answer to the great question staring him in the face.
-
-===Chinese===
-日复一日，随着他反复深思推敲，对这套精神失常策略的指望便愈发渺茫动摇——然而除此以外，他委实不知尚有何计可施。他绞尽脑汁、搜肠刮肚。说到底，他同旁人一样，深为那悬于一线的滔天巨额财产所勾摄魅惑：那笔财富在他脑海中挥之不去，令他日夜悬心、魂牵梦萦。他翻检着毕生记忆，搜求生平所读之书、躬历之见闻、耳闻之一切——凡是他曾留心过用于达成图谋的权宜计策与机巧盘算，尽数在心头过了一遍。
-
-然而在一段时日里，凡此种种皆是徒劳无功。世情往往如此：当我们苦苦索求某个灵感机谋时，它反倒翩然遁走、不受羁绊，纵使陷入数周冥思苦想的境地亦难将其捕获。常常是我们在某一题目上钻研得越深，眼前的道路反倒越发晦暗不明。于他而言，境况正是如此。
-
-有时换一换周遭景象，乃至稍事活动筋骨手脚，倒能激发想象心智。于他而言，正是这般转机暗合。
-
-他手头恰有一桩凶险而重大的医案亟待处置——一位富贾患者要经他主刀接受一场外科手术。这位医者全然沉浸在自己精妙绝伦的手法操持与对其高超技艺的由衷自得之中，以致一连两日，露西娅与那笔浩瀚家产竟被他彻底抛诸脑后。手术告竣后，他酣然沉入深沉梦乡；待到次日清晨悠悠醒转之时，解答那一重大悬案的灵感已然赫然呈现在眼前。
-
-===Original===
-If Sternhold was not mad enough now, why not drive him mad? If he was driven frantic and shut up in an asylum, Lucia’s son would to a certainty inherit the property. Possibly he (Aurelian) might be appointed trustee﻿—he, as uncle, would be a guardian, and probably the only one. He might also have the pleasure of receiving Sternhold into his own retreat for lunatics; and so, while furthering the interests of his sister and nephew, do himself a good turn. The idea enraptured him.
-
-Aurelian possessed the true scientific mind which is incapable of feeling. Some thinkers believe that the true artistic mind, the highest artistic mind, is also incapable of feeling. It is so absorbed in its own realisation of one idea, that it loses all consciousness of possible suffering in others. He never doubted for an instant that it was in his power to attain the proposed object﻿—it was only to *let Lucia loose*. Let her loose﻿—a little way. Let her loose under strict supervision﻿—under the constant surveillance of himself, his son, a youth of twenty whom he was training up in the right road, and perhaps of other witnesses.
-
-There was such a thing as divorce﻿—this might not destroy the child’s right, but it would place him out of Lucia’s hands. There must be no handle for Lucia’s enemies to grasp at. She must be manoeuvred so as to make Sternhold frantic without committing herself.
-
-Lucia was aflame for such a course. She had restrained herself for years. She was burning to be free, on fire for “life” and excitement; above all, for admiration, for praise﻿—the intoxicating breath of the multitude that cheers to the echo! The Stage! the dance﻿—music﻿—the fiery gaze of a thousand eyes following each motion! There must have been something of the true artist in her. The grandest position, the most unlimited wealth, would not have satisfied her without the stage.
-
-===Chinese===
-倘若斯特恩霍尔德眼下尚不够疯癫疯狂，何不索性将他逼疯？只要将他逼得狂暴发狂、幽禁进疯人院里，露西娅的幼子便十拿九稳能继承这笔浩荡产业。届时他（奥勒利安）极可能被指派为财产受托人——凭着舅父的身份，他将顺理成章成为监护人，且极可能是独一无二的监护人。他甚至还能心满意足地将斯特恩霍尔德收入自己经营的疯人收容所中；如此一来，在替胞妹与外甥谋取滔天利益的同时，亦能顺带狠狠成全自己一番。这个念头令他心花怒放、如醉如痴。
-
-奥勒利安具备一种纯粹的科学心智，一种浑然不知情感为何物的心智。有些思想家认为，真正至臻纯粹的艺术心智，亦是毫无温情知觉可言的。它过于全神贯注于自身意念的践行彰显，以致对旁人可能遭受的苦痛完全麻木不仁、视若无睹。他自始至终未曾有一瞬怀疑过自己达成这一目标的能耐手段——所需要的，不过是*将露西娅放开羁绊*。将她放任出去——稍加松绑。在森严严密的看管监视之下将她放开——由他自己、由他那年方二十岁（20岁）且正由他引导步入正途的儿子，或许再辅以其他耳目证人，对其进行寸步不离的严密盯防。
-
-世间终究还有离婚这等事——离婚虽未必会剥夺那孩儿的法定权利，却会令孩子脱离露西娅的掌心。绝不能留下任何把柄落入露西娅的仇敌手中。必须对她从容调遣操盘，既要逼得斯特恩霍尔德狂躁发疯，又绝不可教她自身留下半点逾矩败德的实据。
-
-露西娅对这般谋划早已按捺不住、满腔炽热。她隐忍压抑自身已有数载春秋。她迫不及待地渴望挣脱枷锁、重获自由，对所谓的“生活”与刺激渴望若狂；而尤为甚者，是对于万众的仰慕、倾倒与赞叹的渴求——那教人如痴如醉、响彻云霄的万人喝彩声浪！舞台！曼舞——乐声——千百双炽热目光伴随着她每一记身段步态紧紧追随！在她骨子里，定然涌动着某种纯粹艺术家的天性。若是没有了舞台，纵然身处至尊显赫的高位、坐拥无边无际的巨富，亦断难填平她内心的荒芜与渴望。
-
-===Original===
-She had married Sternhold in the hope of appearing as other women did in the theatres owned by their lovers. She had tried to broach the subject to Sternhold; he had held up his hands in horror, and she constrained herself and bided her time.
-
-Nearly four years now﻿—four years! The coarse jests, the loud laughter, the shouts and screams and catcalls of the low threepenny gaff or music hall from which she had been snatched﻿—even such a life as that seemed to her far, far superior to this irksome confinement, this slavery which was not even gilded. Aurelian was right in his conjecture that she could not be much longer held in﻿—she must burst out.
-
-Half-formed schemes had been working themselves into shape in her mind for months past. She would leave her boy with Aurelian, take her jewels and sables, sell them, borrow money upon the estate which Sternhold had made hers by deed of gift, go to London or Paris, and plunge headlong into “life,” paying any price for the one grand ambition of her existence.
-
-The craving﻿—the *fury*, it might almost be called﻿—the furious desire for admiration from men which seized upon her at times, would certainly, sooner or later, have hurled her on to a desperate step.
-
-===Chinese===
-她当年下嫁斯特恩霍尔德，本指望着能像其他女子那般，登台亮相于自家情郎恩主购置的剧院戏楼之上。她曾试图向斯特恩霍尔德试探着提起这一话头；后者却惊骇得双手连连高举直呼荒唐，于是她只得强自隐忍、静候时机。
-
-如今已近四年（4年）光景了——整整四年！当年将她收纳拔擢而出的下等三便士廉价歌舞小剧场（threepenny gaff）或是歌舞杂耍音乐厅里，那些粗鄙的噱头调笑、肆意的喧声大笑、呼喝尖叫与刺耳的嘘声倒彩——哪怕是昔日那般混迹市井的日子，在她看来，亦远远胜过眼前这令人窒息的幽闭软禁，胜过这连一丝金玉其外都称不上的屈辱奴役。奥勒利安的推断半点不错：她再也无法被禁锢羁绊多久了——她必将如火山般猛烈爆发开来。
-
-数月以来，种种初具雏形的盘算已在她心头悄然成形。她本打算将幼子托付给奥勒利安照料，带走自己的珠宝玉器与貂皮华服变卖折现，再以斯特恩霍尔德立下赠与契据过户给她的庄园产业作抵押借贷巨款，径奔伦敦（London）或巴黎（Paris），一头扎进所谓的“花花世界”之中，哪怕倾家荡产、付出任何代价，也要成全她此生唯一的宏愿野心。
-
-那份渴求——简直堪称一股*狂暴的狂热*——那股时而将她彻底攫住的、渴望博得男人们狂热仰慕的凶猛欲念，迟早定会将她推向孤注一掷的绝路险境。
-
-===Original===
-At this moment Aurelian came with his carefully-considered plan. She met him open-armed. With one blow she could avenge herself upon Sternhold, with one blow gratify herself and destroy him﻿—destroy him body and soul. This moment﻿—this hour!
-
-But not so fast. First, Aurelian obtained the money﻿—no small sum. Next, said he, this thing must not be done by halves. It was useless for her to appear on some small stage; she must at one bound become the talk of all the town. This required care, thought, and organisation. Those great successes that seemed so suddenly attained without an effort, as by a wave of the hand, had really been preceded by months and months of preparation, and depended in great part upon the matured judgment and clever advice of men who had watched the public for years.
-
-Impatient as she was, Lucia again controlled herself, and did as she was bid. Aurelian made it his business first to discover where she could appear with most effect. He soon selected the place, Paris! he obtained an interview with the proper authorities, and confided to them a part of his secret. They saw their way to profit, and agreed.
-
-The next thing was the character she should take, and the second, the season. This last the manager, or rather owner, who was in raptures with the thing, easily decided. It must be at the height of the Paris season. He was a popular man, who could gather together a mighty crowd of his own acquaintances.
-
-===Chinese===
-恰在此刻，奥勒利安带着他那深思熟虑的周密全盘计策登门而来。她张开双臂、如获至宝地迎候着他。一记重击之下，她既能向斯特恩霍尔德快意复仇，又能成全自身私欲，并将他彻底毁于一旦——令他在肉体与灵魂上尽数归于寂灭。就在当下——就在此刻！
-
-然而且慢操之过急。首先，奥勒利安筹措得了一大笔银钱——绝非小数。其次，他告诫道，此事决不可半途而废、小打小闹。教她在什么三流小戏台上露脸毫无用处；她必须一举成名、一夜之间轰动全城。这需要细致周详的谋划、斟酌与筹备排布。那些看似轻描淡写挥挥衣袖便唾手而得、横空出世的辉煌盛举，背后实则无不经历着数月甚至更久的深谋密计，且极大程度上有赖于那些常年洞察世态人心的老练之士的成熟断制与高明指点。
-
-露西娅心急如焚，却再度克制住自身性情，唯命是从地照计行事。奥勒利安首先亲自着手打探：究竟在何处登台方能收到至深至巨的轰动效应。他很快选定了这处舞台——巴黎！他设法同剧院的主管主事人会面相商，并向他们吐露了自己机密的一部分底细。对方窥见了其中暗藏的滚滚财路暴利，当即欣然首肯应允。
-
-紧随其后的关目，便是她所应扮演的剧目角色，其次则是演出的时令档期。关于这后者，那位对整桩安排赞不绝口、喜出望外的剧院经理——抑或更准确地说是剧院东主——轻而易举便拿定了主意。演出务必选在巴黎社交季的极盛巅峰时节。他是个八面玲珑的红人名流，振臂一呼便能聚拢起一大批熟稔交好的名流拥趸。
-
-===Original===
-If poor Sternhold, sitting in his apartment at Dodd’s Hotel, could have heard these “fast” young men discussing the approaching appearance of his wife, Aurelian would have gone no further.
-
-The choice of character Aurelian insisted upon deciding, and he chose Lady Godiva. As has been stated, Lucia had extraordinary hair, both for length and abundance, and, unlike long hair generally, it was curly. Had it been fine and delicate hair she could have boasted that few women in Europe could equal her. The coarseness of its texture would not be visible upon the stage.
-
-She had really a magnificent figure. The character of Lady Godiva was one exactly fitted for her. It is needless to say that there was little or no acting﻿—no study of parts, no insight into the meaning required, as in the case of Shakespeare’s heroines. The piece was simply a spectacle devised to bring out one central figure into the boldest relief.
-
-The greatest difficulty the conspirators﻿—for so they may be fairly called﻿—had to contend with was the necessity of keeping Sternhold completely in the dark, and yet at the same time getting together a large audience, which could only be done by advertising. But Aurelian was capable of dealing with more difficult dilemmas than this. His plan was very simple and yet effective. The manager had a piece in his repertoire which, owing to the fame or infamy of a certain fascinating lady, was the rage of the town. Suddenly this creature disappeared﻿—went off to Vienna with a titled gentleman﻿—and after blazing as a meteor of the first water there for a short time, as suddenly dropped out of sight altogether.
-
-===Chinese===
-倘若可怜的斯特恩霍尔德独自坐在多德旅店（Dodd’s Hotel）的寓所里，能亲耳听见这群放浪轻浮的“风流浪荡”纨绔子弟是如何肆无忌惮地议论着他夫人行将登台演出的种种私密，奥勒利安的图谋便休想再往前推进半步。
-
-至于登台角色的定夺，奥勒利安坚持由自己一人独断，而他所挑中的，乃是戈黛娃夫人（Lady Godiva）。正如前文所述，露西娅生就一头惊世骇俗的秀发，长可垂地且浓密非凡；更为难得的是，迥异于寻常长发的笔直垂坠，她的发丝天然带着卷曲。倘若这发质生得再柔细精巧几分，她大可傲然夸口全欧罗巴鲜有妇人堪与媲美。所幸发丝质地的稍显粗硬，在戏台之上是断然瞧不出来的。
-
-她的身段委实曼妙丰腴、绝代风华。戈黛娃夫人这等角色，恰恰是为她量身定制的天作之合。自不必说，这几乎毫无任何演技可言——既无需像揣摩莎士比亚（Shakespeare）笔下的巾帼女杰那般研读台词剧本，亦不必探求什么深奥的言外之意。这出戏本就纯粹是一场精心炮制的视觉奇观壮景，旨在将这一核心尤物烘托凸显至最登峰造极、夺人眼目的境地。
-
-这一众密谋者——平心而论，如此称呼他们实属恰如其分——所必须克服的最大难关，莫过于既要将斯特恩霍尔德彻底蒙在鼓里，同时又必须招徕聚拢起庞大的满堂观众，而这等阵仗唯有大张旗鼓登报张贴宣扬方能奏效。然而对于奥勒利安而言，比这棘手百倍的险境难题他亦能应对自如。他的算计简朴利落，却神效非凡。剧院经理常演剧目库中恰有一出戏，此前全仗着一位妖冶迷人名伶的艳名——抑或说是恶名——风靡倾倒了全城上下。冷不丁这位尤物却突然人间蒸发——随同一位贵族勋爵私奔远遁维也纳（Vienna）——在维也纳宛如头等璀璨流星般极尽耀目了一阵之后，又猝然销声匿迹、彻底不辨踪迹。
-
-===Original===
-The manager, at Aurelian’s suggestion, gave out that this lady had turned up, and was going to again act at his house on a certain night.
-
-The excitement was intense. It was an awful falsehood, for the poor girl was in reality dead. (She met with her death under some strange and suspicious circumstances, which were, by influence, suppressed.) Her beauty, great as it was, had lost its charm in the tomb; yet her name, in flaring letters, was prominent all over Paris.
-
-The deception was kept up to the very end; and the company of the theatre, by dint of double pay, were got to carry it out to perfection. An exceptional number of waiters were, however, hired, and no one but the manager and Aurelian had any idea what the object of this troop of apparently idle fellows could be.
-
-The house filled to the last seat. The poor dead girl’s name was on every lip﻿—her frailties were discussed with horrid flippancy; the orchestra began, and Lucia Marese Baskette robed, or rather unrobed, as Lady Godiva.
-
-===Chinese===
-在奥勒利安的授意策动下，剧院经理对外宣称放风：这位失踪的名伶已然重现人间，并将于特定的某一良宵再度登临其戏院一展芳姿。
-
-满城上下顿时狂喜喧腾、沸反盈天。这实则是一桩骇人听闻的弥天大谎，皆因那可怜的女子实则早已命丧九泉。（她是在某些离奇可疑的境况下暴毙身亡的，相关内情在强权势力的干预弹压下被彻底掩盖压下。）她昔日纵有倾国倾城之貌，如今在荒冢黄土之下亦早已化作虚无；然而她那芳名却以硕大醒目的朱墨大字，赫然高悬招贴于巴黎各处街巷。
-
-这场瞒天过海的骗局一直天衣无缝地维持到最后一刻；戏班剧团上下人等在双倍酬劳的重赏之下，将戏码演得滴水不漏、臻于化境。然而剧院却异乎寻常地雇佣了一大群侍者杂役，除了经理与奥勒利安本人之外，无人知晓这支看似游手好闲、无所事事的仆役队伍究竟所为何来。
-
-剧场内座无虚席、盛况空前。那位早已谢世的薄命女子之名挂在每一个人的唇齿之间——看客们以令人齿冷的轻佻口吻肆意品评着她生前的风流旧事与斑斑劣迹；管弦乐团奏响了序曲，而露西娅·马雷斯·巴斯克特（Lucia Marese Baskette）则披戴严整——抑或更准确地说是解褪罗裳——化身为戈黛娃夫人（Lady Godiva）。
-
-===Original===
-The owner of the theatre was there, and with him a whole host of men about town, most of whom were partly in the secret, but not quite.
-
-Just before the time arrived for the curtain to rise, this troop of idle waiters entered the arena, swarmed into the boxes, into the galleries and pit, distributing to every single individual who had entered a handbill, announcing that, instead of Miss, “Mrs. Sternhold Baskette, the beautiful wife of Sternhold Baskette, Esq., the richest man in the world, the owner of twenty millions sterling worth of property, would appear as Lady Godiva; a part for which her splendid physique and magnificent hair peculiarly fitted her.” At the same moment a large poster was put out in front of the curtain, bearing the same announcement.
-
-The effect was singular. The house, which had been full of noise before, became as still as death. People were astounded. They could not believe it possible; yet, at the same time, they knew that the manager dared not play a trick. Theatres had been wrecked before now by indignant audiences. They waited in silence.
-
-The curtain rose. I cannot pause to describe the gradual enthusiasm which arose, nor to draw a picture of the grand tableau. But there are many living who remember that memorable night, who declare that anything equal to it has never been seen upon the stage.
-
-===Chinese===
-剧院东主亲临现场，簇拥在他身旁的乃是浩浩荡荡的一众城中阔少浪子，其中绝大多数人对内幕隐情略知一二，却又未能洞悉全貌。
-
-就在大幕行将拉开的前一刹那，那队游手好闲的侍者涌入了场内，蜂拥穿梭于各处包厢、楼座与池座之间，向入场的每一位看客手中塞入一纸传单，赫然昭告道：今晚登台的并非那位小姐，而是“斯特恩霍尔德·巴斯克特夫人（Mrs. Sternhold Baskette）——乃是世间头号巨富、坐拥两千万英镑（20,000,000英镑）产业的斯特恩霍尔德·巴斯克特先生（Sternhold Baskette, Esq.）的绝美爱妻。她将化身戈黛娃夫人登台亮相；其曼妙绝伦的体态与华美无双的秀发，恰是赋予此角色的无上天赐”。与此同时，一帧巨幅海报在舞台大幕前赫然亮出，上面同样张贴着这道惊天布告。
-
-全场反响奇诡惊人。方才尚是一片人声鼎沸、喧闹嘈杂的戏院，顿时陷入了死一般的沉寂。在场之人无不瞠目结舌、惊骇欲绝。他们简直不敢相信天下竟有这等奇事；然而与此同时，他们亦深知剧院经理绝不敢开这般弥天玩笑。毕竟此前激愤的观众将剧院砸成废墟瓦砾的前例可并非未曾有过。满堂看客屏息静气，在死寂中翘首以待。
-
-大幕徐徐升起。我无暇在此细细描摹那节节攀升、席卷全场的狂热浪潮，亦难以用笔墨勾勒那壮丽如画的巨幅场面（grand tableau）。然而今朝仍有许多在世之人铭记着那个难忘良宵，他们断言此生在此戏台之上，从未目睹过任何足以与那一幕相提并论的空前胜景。
-
-===Original===
-Lucia rode on a milk-white palfrey, and looked extraordinarily handsome. The house rose﻿—the audience went mad. Recalled and recalled, again and again that white palfrey paced to and fro, and the mighty multitude would not allow the scene to pass.
-
-The mesmeric influence of the excitement filled Lucia with a glowing beauty; with a brilliance which made her seem a goddess﻿—of her order. No one remarked whether the piece was properly gone through after this. I think it was not. From all that I can learn, I believe the audience watched Godiva to and fro till the palfrey or its rider grew exhausted, and then left en masse.
-
-Paris was aflame next day. The papers said nothing﻿—they were wise. There is, however, something more powerful even than the newspaper﻿—it is conversation. Lucia had got conversation﻿—her name was heard everywhere. It was not only the acting, or show﻿—it could not be called acting﻿—it was the fact of her position as Sternhold’s wife. She stood upon the pinnacle of his fame for wealth, brazen and shameless in the eyes of the world. Brazen and shameless, yet secure; for Aurelian never left her. He watched her himself. His son﻿—his paid servants﻿—did the same; not from fear of her indiscretion, but in order to appear as witnesses if any proceedings should take place.
-
-Next night and next night, and again on the third night, this extraordinary spectacle was repeated. The crowds that came to the doors could not be admitted. But by this time the leading papers had felt the pulse of the people﻿—not the excitable populace, but the steady *people*. With one consent they rushed at the exhibition with lance in rest. Improper was the softest insinuation. They were undoubtedly right. The moment they took this tone all the press followed, and before the week was over those who had the power had prohibited the performance.
-
-===Chinese===
-露西娅跨骑在一匹通体乳白如雪的走马之上，容貌艳丽绝伦、美得令人窒息。全场观众齐刷刷起立——满堂看客陷入狂乱癫狂。喝彩返场之声此起彼伏、连绵不绝，那匹白马一次又一次在台上来回缓步踱过，而那汹涌浩瀚的万千人群无论如何也不肯让这一幕就此落幕。
-
-狂乱喧腾所带来的摄人心魄的催眠般魔力，教露西娅通身焕发出炽热夺目的明艳光彩；那份逼人的光华令她宛如一位女神下凡——属于她那个品类的绝代女神。在此之后这出戏究竟有无有板有眼地依序演完，竟无一人留心在意。依我看来多半是没有的。据我所能探知的一切，我深信观众只是痴痴望着戈黛娃（Godiva）在台上走马逡巡，直到那白马或其马背上的丽人筋疲力竭为止，随后众人方才成群结队一拥而散。
-
-翌日，整个巴黎为之轰动沸腾。报纸上对此只字未提——报馆倒算明智知趣。然而，世上终有一种较之报纸更为势不可挡的伟力——那便是街谈巷议、口耳相传。露西娅赢得了人人的口耳相传——她的芳名在街头巷尾无处不在、无人不晓。这绝非单单凭借演出或排场——那根本谈不上是什么演艺——而是全仗着她贵为斯特恩霍尔德之妻这一尊贵地位。她傲立在他那富可敌国的赫赫声势之巅，在世人眼中显得厚颜放荡、不知羞耻。虽是厚颜放荡，却又固若金汤、安如泰山；皆因奥勒利安寸步不离其身侧。他亲自严加盯防看护着她。他的儿子、他花钱雇佣的仆役——亦是一般无二；此举绝非担忧她行差踏错、不守妇道，而是为了有朝一日对簿公堂涉讼之时，能够随时出庭作证。
-
-次夜、再次夜，及至第三个良宵，这桩耸人听闻的旷世奇观一再重演。涌向剧院大门的汹涌人潮已拥挤得无法尽数放入。然而到了此时，各大主流报刊已然把准了民众的脉搏——并非那群容易冲动起哄的乌合之众，而是那些持重稳健的*正派国民*。各家报纸异口同声，横刀跃马、矛头直指这场伤风败俗的登台展览。“有伤风化”已是其中最轻描淡写的讥刺弹劾之语。他们无疑是理直气壮的。各家报纸一旦定下这等基调，全城报界顿时群起响应声讨；未及一周光景，当局执掌大权者便已明令查禁了这场演出。
-
-## X / 第十章
-
-===Original===
-If ever there was a life that illustrated the oft-quoted phrase “poor humanity,” it was that of Sternhold Baskette. But this is not the place to moralise﻿—we must hasten on. The orchestra has nearly finished the overture; the play will soon begin.
-
-Lucia had now no longer any reason for restraint. Her boy was safe﻿—safe as the laws of a great country could make him﻿—certain to inherit a property which by the time he was forty would be of value surpassing calculation. She rejoiced in it, gloried in it. To her it was more welcome than the confirmed guardianship of Aurelian would have been, because it left her free.
-
-The lad was at Eton, and happy﻿—far happier than he could have been elsewhere. His mother immediately commenced a course which led her by a rapid descent to the lowest degradation.
-
-She returned to Paris. Aurelian felt it was useless now to interfere, neither could he afford more expense.
-
-She easily got upon the stage again, and became more popular than ever. At the age of forty she was even more handsome than in her youth. Her features had been refined by the passage of time and by the restraint to which she had been subjected. Her form was more fully developed.
-
-It is unpleasant to linger on this woman’s disgrace. She formed a *liaison* with a rich foreign gentleman, retired with him from Paris after a time, and the *Stirmingham Daily Post*, which pursued the Baskettes with unmitigated hatred year after year, did not fail to chronicle the birth of a son.
-
-===Chinese===
-倘若世间曾有哪段人生能给那句常被人援引的“可怜的人性”作最透彻的注脚，那便莫过于斯特恩霍尔德·巴斯克特（Sternhold Baskette）的一生了。然而此地并非说教布道之所——我们必须快马加鞭赶路。管弦乐队的前奏曲已近尾声，正戏即将开场。
-
-露西娅（Lucia）此刻再也没有任何克己自持的由头了。她的孩子安然无恙——在这泱泱大国的律法庇护下已是稳如磐石——注定要继承一份等他年满四十岁（40岁）时价值便将超乎估量的庞大家业。她为此由衷欢喜，引以为傲。对她而言，这番结局甚至远比将法定监护权彻底判归奥勒利安（Aurelian）更教她称心惬意，因这彻底还了她自由之身。
-
-那少年寄读于伊顿公学（Eton），过得欢欣惬意——远比在世间任何别处都要快活得多。而他的生母却旋即踏上了一条急转直下、直坠道德最底层深渊的放浪途程。
-
-她重返巴黎（Paris）。奥勒利安深知此刻出面干预已属徒劳，况且他也再负担不起更多的开销花销了。
-
-她轻而易举地再度重登红毡舞台，且比以往任何时候都更加声名大噪、备受追捧。年届四十岁（40岁）的她，甚至比青春韶华时更显美艳动人。岁月的淘洗沉淀以及昔日所蒙受的拘束管束，反而使她的五官容貌愈发精致端丽；她的身段亦出落得更加丰腴绰约。
-
-流连于这个女人的堕落丑闻实非赏心乐事。她同一位富有的外邦绅士暗结私情（*liaison*），未几便随同其隐退离开了巴黎；而常年以来对巴斯克特一家怀着刻骨仇恨百般穷追猛打的《斯脱明翰每日邮报》（*Stirmingham Daily Post*），自是没有放过大肆登载她诞下一个儿子的消息。
-
-===Original===
-Aurelian, baffled, was not beaten. He was a resolute and patient man. Like the famous Carthaginian father, he brought up his son and educated him to consider the Baskette estates as the one object of his attention﻿—only in this case it was not for destruction, but for preservation.
-
-When young John Marese Baskette, the heir, after distinguishing himself at Eton, was sent higher up the Thames to Oxford, Aurelian immediately placed his son, Theodore Marese, at the same college.
-
-The result was exactly as he had foreseen. The heir formed a bond of friendship﻿—such as it is in these days﻿—with Theodore. Their one topic of conversation was the estate.
-
-John was full of the most romantic notions. He was in youth a really exemplary lad﻿—clever, hardworking, winning to himself the good will of all men. Theodore had a genuine liking for his cousin﻿—then, at all events, though probably in after life the attachment he professed was chiefly caused by self interest.
-
-John was full of ambitious dreams. His vivid imagination had been worked upon by the talk among his companions about the famous owner of twenty millions sterling﻿—his father. Upon an old bookstall he obtained a copy of *The Life of Sternhold Baskette*, now out of print. It inflamed him to the uttermost. There was good metal in the boy if he had only had friends and parents to put it to proper use. He formed the most extraordinary schemes as to what he would do with this wealth when he became of age, and stepped at one bound into the full enjoyment of it, as he supposed he should.
-
-It was all to be used for the alleviation of the misery of the world, for the relief of the poor, for the succouring of the afflicted, the advancement of all means that could mitigate the penalties attaching to human existence.
-
-As time wore on, however, these benevolent intentions received their first check.
-
-===Chinese===
-奥勒利安虽遭重挫，却绝未认输。他是个心志坚毅且极具耐性之人。宛如那位名垂青史的迦太基名将之父（the famous Carthaginian father），他悉心抚养并训育自己的儿子，教他将巴斯克特产业（Baskette estates）视作毕生全神贯注的唯一目标——只不过程度恰好相反，在此非为毁灭，而是为了守护据为己有。
-
-当年少的法定继承人约翰·马雷斯·巴斯克特（John Marese Baskette）在伊顿公学出类拔萃崭露头角、被顺着泰晤士河（Thames）溯流送往牛津（Oxford）深造之时，奥勒利安旋即将自己的儿子西奥多·马雷斯（Theodore Marese）安置进了同一所学院。
-
-结果正如他所逆料的那般严丝合缝。这位继承人同西奥多结下了——照当今世风所见的那种——深厚同侪友谊。他们朝夕交谈的唯一话题，便始终是那片滔天产业。
-
-约翰满脑子皆是最为浪漫不经的奇思妙想。在少年时节，他着实是个无可挑剔的模范少年——聪颖过人、勤勉笃学，赢得了举座人等的由衷好感。西奥多对这位表弟亦怀有一份真诚的喜爱——至少彼时彼刻确乎如此，尽管在往后的岁月里，他所宣称的深情厚谊大抵多半是由自私图谋催生而来的。
-
-约翰满怀雄心勃勃的壮志幻梦。同窗伴读们口中关于那位坐拥两千万英镑（20,000,000英镑 / 2000万英镑）巨富的生父的诸般闲谈，彻底点燃了他极其活跃的想象力。在一家旧书摊上，他偶得了一册如今早已绝版的《斯特恩霍尔德·巴斯克特传》（*The Life of Sternhold Baskette*）。此书令他心潮澎湃、热血沸腾到了极点。这少年身上原本怀有不可多得的良材质地，只消有良友与高堂加以善诱正道。他勾勒构想出种种匪夷所思的旷世宏图，盘算着待到自己行完成年礼、照自己所料想的那样一步登天尽情坐享这份万贯家财之际，究竟该当如何挥斥方遒。
-
-这一切资财皆当用于消弭人世间的苦难，用于救济颠沛流离的贫弱，用于扶危济困抚慰罹难生灵，并竭力推进一切得以减免人类生存原罪苦痛的善举良策。
-
-然而光阴茬苒，这些仁慈宽厚的宏愿初初付诸尘世，便迎头撞上了第一道冷酷挫折（第1次碰壁）。
-
-===Original===
-He reached his twenty-first birthday. He claimed his birthright, and was refused. Briefly, the reason was because the companies and the American claimants had entered pleas, and because also the property was terribly encumbered, and would require long years of nursing yet before it could be cleared, and this nursing the higher Courts insisted upon.
-
-Instead of the magnificent income he expected, the young man received two thousand pounds per annum only. It struck his nature a heavy blow, and did much to pervert it, for he looked upon it in the sense of a shameful injustice. With Theodore he left college; at all events he was now his own master, and entered “life.”
-
-Everyone knows what “life” is to a young man of twenty-one with two thousand a year certain﻿—the power of borrowing to a wide margin, and no monitor to check and retard the inevitable course.
-
-Theodore was much older﻿—fully thirty at this time; but he was as eager for enjoyment, and perhaps more so.
-
-To make the story short, they ran through every species of extravagance﻿—visited Paris, Vienna, and all the continental centres of dissipation.
-
-===Chinese===
-他迎来了自己的二十一岁（21岁）生辰。他正式声索依律归属自身的继承长子权，却遭到了断然回绝。简而言之，缘由在于各大营造公司以及来自美洲的索赔人群体（American claimants）皆已呈递了抗辩状书；加之整座产业债台高筑、抵押重重，尚需历经旷日持久的数年培植休养方能彻底理清产权债务，而这一休养整饬程序乃是各级高等法院（higher Courts）所严加坚持的硬性法令。
-
-这名年轻人不仅未能如愿领受所期盼的那笔富丽堂皇的滔天进项，反倒每年仅获发区区两千镑（2,000镑）年金。这记闷棍给了他的天性以沉重一击，且在极大程度上扭曲了他的秉性心智，因在他看来，这无异于一场蒙羞受辱的不义掠夺。他同西奥多一道离开了大学；无论如何，他此刻终究成了自己的主宰，昂首跨入了所谓的“大千尘世”（“life”）。
-
-人尽皆知，对于一个坐拥每年两千镑（2,000镑）旱涝保收进项、年方二十一岁（21岁）的青年男子而言，“入世”究竟意味着什么——那意味着拥有能够大肆举债借贷的巨额信用额度，且身旁再无半个规诫提点的师长来约束减缓那条不可避免的堕落轨迹。
-
-西奥多年长得多——彼时已是整整三十岁（30岁）开外；但他对于声色犬马的渴求却丝毫不让分毫，甚或比表弟尤有过之。
-
-长话短说，他们将凡人所能想见的诸般奢靡挥霍尝了个遍——游历巴黎、维也纳（Vienna），以及欧洲大陆所有声色犬马、纸醉金迷的销金窟。
-
-===Original===
-Ten whole years passed away. John Marese Baskette was by this time a thorough man of the world, deeply in debt, brilliant and fascinating in manner, false and selfish to the backbone. He inherited his mother’s beauty. A tall, broad, well-made man, dark curling hair, large dark eyes, and large eyelashes, bronzed complexion, which, when he was excited, glowed with almost womanly brilliance; strong as a lion, gentle in manner, and fierce as a tiger under the velvet glove. Polished and plausible, there were those who deemed him shallow and wholly concerned with the pleasure of the hour; but they were mistaken.
-
-John Marese Baskette had rubbed off all the soft and good aspirations of his boyhood; but the ambition which was at the bottom of those schemes remained, and had intensified tenfold. He was burning with ambition. The hereditary mind of the Baskettes, their brain power, had descended to him in full vigour (though hitherto he had wasted it), and he also inherited their thirst for wealth. But his idea of obtaining it was totally opposed to the family tradition. The family tradition was a private life devoted with the patience and self-denial of a martyr to the accumulation of gold.
-
-Marese’s one absorbing idea was power. To be a ruler, a statesman, a leader, was his one consuming desire. As a ruler he thought, as a member of the Cabinet, it would be easy for him to affect the market in his favour, for Marese was a gambler already upon a gigantic scale. The Stock Exchange and the Bourse were his arena.
-
-The intense vanity of the man, which led him to seriously hope even for the English Premiership, was, doubtless, a *trait* derived from his mother. “If I had my rights,” he was accustomed to say to Theodore, “I should be not only the wealthiest man in England, but in Europe and America. My father’s property has more than doubled in value. In England the wealthiest man at once takes a position above crowds of clever people who have nothing but their talents. Without any conceit, I can safely say that I am clever. A clever, wealthy man is so great a rarity that my elevation is a certainty. But nothing can be done without money. At present my wealth is a shadow only. The one thing, Theodore, is money. Our Stock Exchange labour is, in a sense, wasted; our operations are not large enough. What we make is barely sufficient to provide us with common luxuries (he did not pretend to say necessities) and to keep our creditors quiet. Nothing remains for bolder actions. I am thirty, and I have not yet entered the House.”
-
-===Chinese===
-整整十年（10年）光阴悄然流逝。约翰·马雷斯·巴斯克特（John Marese Baskette）此时已然出落成一个彻头彻尾的老练世故之徒：债务缠身、举止从容璀璨而极富魅惑，骨子里却虚伪透顶、自私入骨。他承袭了生母的绝伦美貌。身形高大魁梧、体态匀称健美，一头乌黑卷发，生着一双硕大深邃的黑眸与浓密修长的睫毛，古铜色的肤色在情绪激昂兴奋之际，甚至泛起一股近乎女色般的艳丽光泽；他气力壮硕如雄狮，举止温文尔雅，而在那副天鹅绒手套掩映之下，却藏着如恶虎般的凶残狠戾。他圆滑得体、辞令动听，世人多有将其视作浮华浅薄、唯知及时行乐之辈；然而这帮人全然看走了眼。
-
-约翰·马雷斯·巴斯克特早已将少年时节那些柔软良善的宏愿磨砺殆尽；然而沉淀在那些宏图底部的野心却岿然不动，反倒暴涨了十倍（10倍）。他浑身奔涌着熊熊野心之火。巴斯克特家族世代相传的心智韬略与大脑才智，以充沛丰盈的劲头原原本本遗传到了他的身上（尽管迄今为止他一概将其付诸挥霍荒废），且他亦同样承袭了家族对财富那股贪得无厌的饥渴。然而，他关于攫取财富的盘算，却同家族祖传的传统彻底背道而驰。巴斯克特家族的门风传统，乃是怀着殉道者般的隐忍耐力与苦行克己，终身避世蛰居、一门心思聚敛真金白银。
-
-马雷斯（Marese）心头唯一盘桓占据的念头乃是权力。成为一位统治者、一名国务政治家、一位领袖巨擘，乃是他销魂蚀骨的吞噬性欲望。他心想，一旦身居统治高位，一旦跻身内阁大臣（Cabinet）之列，自己便能易如反掌地操纵波弄市场走向以牟取私利，盖因马雷斯此刻已然是一位呼风唤雨的超级巨赌之徒。伦敦证券交易所（The Stock Exchange）与巴黎证券交易所（the Bourse）便是他鏖战搏杀的角斗竞技场。
-
-此人那股炽烈至极的虚荣心，甚至驱使他煞有介事地希冀觊觎起英国首相（English Premiership）的至尊宝座，而这无疑是承袭自其母的一项*特质*（*trait*）。“倘若我能拿回应得的权益，”他惯常对西奥多念叨道，“我不仅将成为全英格兰首富，更将问鼎全欧罗巴与美洲之冠。我父亲遗下的产业估值早已翻了一倍以上。在英格兰，首屈一指的首富地位立时便能凌驾于成群结队除了一腔才华便一无所有的机巧文士之上。平心而论绝非我狂妄自大，我大可断言自己才智绝伦。一个既聪颖绝顶又富可敌国的男子在世间实属凤毛麟角，我的飞黄腾达势在必然。然而没有金钱便万事皆休。眼下我的财富不过是一抹虚幻泡影。唯一紧要的关键，西奥多，唯有金钱。我们在证券交易所的一番苦心经营，在某种意义上简直是白费心机；我们的盘口操盘手笔还远远不够宏大。我们所赚得的进项，仅够维系日常寻常的奢靡享乐（他压根懒得提什么基本生计用度），并勉强稳住那些债主讨债之口。手头根本未曾留有余裕以施展更宏大决绝的魄力手笔。我已经三十岁（30岁）了，却至今仍未踏入下议院（the House）的大门。”
-
-===Original===
-This last remark was always the conclusion of his reflections. In a sense, it was like Caesar lamenting upon seeing a statue of Alexander﻿—that he had done nothing at an age when Alexander had conquered the world. He had not even the means to fight the enemies who withheld his birthright from him. The bitterness engendered of these wrongs, the constant brooding over the career that was lost to him, obscured what little moral sense had been left in him after the course of life he had been through; and the once gentle boy was now ripe for any guilt. The verse so often upon the lips of the tyrant was forever in his mind, and perpetually escaped him unconsciously﻿—
-
-> Be just, unless a kingdom tempt to break the laws,
- 
-
- For sovereign power alone can justify the cause.
-
-Like his father Sternhold, he looked upon the undisputed possession of such an estate as conferring powers and position nothing inferior to that of a monarch. His dislike to all things American﻿—in consequence of the claims, now more loudly proclaimed than ever, of the Baskettes from the States﻿—grew to be almost a monomania. He wished that the United States people had but one neck, that he might destroy them all at once﻿—applying the Roman emperor’s saying to his own affairs.
-
-His especially favourite study was *The Prince* of Machiavelli, which he always carried with him. His copy was annotated with a scheme for applying the instructions therein given to modern times﻿—the outline of the original requiring much modification to suit the changes in the constitution of society. Some day he hoped to utilise the labours of the man whose name has become the familiar sobriquet of the Devil.
-
-===Chinese===
-这最后一句慨叹，向来是他长吁短叹收尾的定调之语。在某种意义上，这恰如恺撒（Caesar）瞻仰亚历山大（Alexander）雕像时的扼腕痛惜——慨叹自己在亚历山大早已征服世界的年纪，却仍旧一事无成。他甚至连同那些肆意剥夺自己长子继承权的仇敌决一死战的本钱都没有。这些屈辱不义所孕育的刻骨怨愤，以及对他所痛失前程的日夜反复咀嚼沉吟，彻底蒙蔽了他在历经沧桑沉沦后心头仅存的丁点道德良知；而当年那个温文尔雅的少年，如今已彻底蜕变熟透，随时甘冒天下之大不韪去犯下任何罪孽。暴君常年挂在唇齿间的那两句诗篇，时刻在他脑海中挥之不去，且总在不经意间从他口中脱口而出——
-
-> 恪守正道，除非王权相诱引；
- 
-
- 盖因唯有至尊大权，方能成就大谋名分。
-
-如同其父斯特恩霍尔德那般，他亦将对这片浩瀚产业拥有无可争议的绝对产权，视作赋予了自己丝毫不逊于哪怕一位人间君王的权柄与显赫地位。因着那些来自美利坚合众国的巴斯克特一伙（Baskettes from the States）如今愈发甚嚣尘上的喧嚣声索索赔，他对关于美国的一切事物皆产生了刻骨嫌恶，这股厌恶甚至日渐演变为一种近乎偏执狂热的病态执念。他真恨不得全体美利坚合众国民众只有一条脖颈，好教他能够手起刀落一举斩尽杀绝——将那位古罗马皇帝（Roman emperor）的残暴名言生搬硬套用在了自家的宿怨私务之上。
-
-他尤为钟爱研读的典籍乃是马基雅维利（Machiavelli）的《君王论》（*The Prince*），此书他向来随身携行。他所藏的书卷旁批注着一套将书中训诫机略灵活运用于当今现代世道的周密构想——原书的大纲框架需作大量审慎修正，以切合社会政治体制结构的翻覆变迁。他满心期冀着有朝一日能够亲自践行施展这位智士的心血大成；而那人的名姓，在民间早已化作魔鬼（the Devil）人尽皆知的戏谑代称。
-
-===Original===
-Theodore, whom Aurelian had made qualify as a surgeon, was imbued with an inherited taste for recondite research. He would return from a wild scene of debauchery at early dawn, and drawing the curtains and lighting his lamp to exclude daylight, plunge into the devious paths of forbidden science. Keen and shrewd as he was, he did not disdain even alchemy, bringing to the crude ideas of the ancients all the knowledge of the moderns. Cruel by nature, he excelled in the manipulation of the dissecting knife, and in the cities upon the Continent where their wanderings led them, lost no opportunity of practising with the resident medical men, or of studying those wonderful museums which are concealed in certain places abroad. Marese was the fiery charger, ready to dash at every obstacle Theodore was the charioteer﻿—the head which guided and suggested. Yet all their concentrated thought could not devise a method by which Marese might obtain the full enjoyment of his estate. Briefly, this was the condition of Marese’s mind and his position, when the death of Aurelian took place, and a letter reached them written by him in his last hours, entreating their return to Stirmingham for reasons connected with the estate. They went, and a woman went with them as far as London﻿—a woman whom we must meet hereafter, but who shall be avoided as much as possible.
-
-They arrived at Stirmingham unannounced, and examined the papers which the deceased had particularly recommended to their study. Aurelian, as has been said, was baffled but not beaten. The fascination of the vast estate held his mind, as it held so many others, in an iron vice. The whole of his life was devoted to it. He had searched and searched back into the past, groping from point to point, and he had accumulated such a mass of evidence as had never been suspected.
-
-He knew far more even than poor Sternhold, who had occupied himself exclusively with the future.
-
-===Chinese===
-西奥多在奥勒利安的刻意栽培下早已取得了外科医师（surgeon）从业资格，骨子里亦浸润着一份遗传自家族的对玄奥僻异研究的嗜好。他往往会在拂晓破晓时分从狂暴浪荡的寻欢作乐风月场抽身归来，拉拢窗帘、点燃孤灯以隔绝天光晨曦，一头扎进禁忌科学的幽微诡秘蹊径之中。凭着他的敏锐机警与深沉算计，他甚至对炼金术（alchemy）亦毫不鄙弃，反而将现代人的全盘新知悉数倾注融入古人的粗糙臆想之中。他天性残酷冷血，操弄起解剖手术刀来技艺超群神乎其技；而在两人流连漫游的欧洲大陆各大城邑间，他从不放过任何同当地驻地医者切磋切磋、或是深入探究欧陆某些隐秘角落所藏那些匪夷所思怪异博物馆的良机。马雷斯乃是那匹桀骜不驯、随时准备冲撞一切羁绊阻碍的烈马战骑；西奥多则是那位驭手驾驭者——在幕后指引航向、出谋划策的中枢头脑。然而，任凭两人如何绞尽脑汁、搜肠刮肚，却始终未能谋划出一条得以教马雷斯彻底坐享全盘产业的万全良策。简而言之，当奥勒利安溘然长逝之时，马雷斯的心境与处境便是这般光景；彼时，一封奥勒利安在弥留之际亲笔书就的遗信送抵了他们手中，信中因涉产业重大干系恳请他们速速返回斯脱明翰（Stirmingham）。他们动身启程了，随行的还有一名女子，一路相伴直至伦敦（London）——这位女子我们在后文自会相逢，但眼下自当尽量避而不谈。
-
-他们悄无声息地抵埠斯脱明翰，并未惊动外界分毫，随即仔细检阅了亡人特意叮嘱举荐他们潜心研读的案卷文书。诚如前文所述，奥勒利安虽曾碰壁受挫，却绝未被彻底击垮。那座庞大产业的致命魔力宛如一道沉重铁钳，死死桎梏着他的心智心魂，正如它同样牢牢钳制住了世间诸多痴汉一般。他的一生尽皆倾注交付于此。他不断向历史幽微深处抽丝剥茧穷搜冥索，步步为营寸步不离，搜集积攒下了一整批外界做梦亦未曾料想到的如山铁证卷宗。
-
-他所洞悉探知的内幕玄机，甚至远胜于那位可怜的、毕生唯独一门心思钻营谋划未来的斯特恩霍尔德。
-
-===Original===
-Marese and Theodore, living quietly in the residence attached to the asylum for the insane, which Aurelian had continued to keep, carefully studied these papers by the light of the lucid commentary the dead man had left. It is needless to recount the whole of the contents﻿—most of them are known already to the reader. But the substance of it all was that three great dangers menaced the estate. The first was the claims of the Baskettes from America.
-
-The evidence which Aurelian had collected was clear that the land they had occupied in the Swamp had been practically theirs, since they had paid no rent; but as to their power of handing it over to Sternhold, it was extremely questionable. The second great danger was the claim of a new tribe that had recently started up﻿—the descendants of James Sibbold, who had also expatriated themselves.
-
-It was doubtful if the transfer made by their ancestors could be maintained, and for this simple reason﻿—it was doubtful whether James Sibbold himself had any right to the property his sons sold to Sternhold. He was not the eldest son. The eldest son, Arthur, had disappeared for a number of years; but there was not the slightest proof that he had died childless. Far from it. Aurelian, incessantly searching, had found out what no one else yet knew﻿—that Arthur had married, had had children, and that one at least of his descendants was living but a short time since.
-
-===Chinese===
-马雷斯与西奥多深居简出，悄然蛰居在附属于那所疯人院的私邸寓所之中——这所疯人院此前一直由奥勒利安操持打理——借着亡人留下的清晰详尽批注阐释，逐卷审读着这批卷宗文书。个中全部始末大可不必一一赘述——其绝大部分读者诸君早已了然于胸。然而诸般卷册之核心要义，概括起来无外乎三大危险（3大危险）正虎视眈眈危及着整座产业。其第一大危险，便是来自美洲的巴斯克特一伙（the Baskettes from America）所提出的产权声索。
-
-奥勒利安所搜罗排查的确凿证据确凿指明，当年他们在那片泽地（the Swamp）中所占据盘踞的地皮，由于从未缴纳过半分地租租金，在实质意义上确已归其所有；然而至于他们究竟是否握有将该地盘转让交托给斯特恩霍尔德的法定权柄，端的是大存疑问。其第二大危险，则是近来半路杀出的一个新兴宗族所提出的声索要求——亦即同样早已远走异国他乡的詹姆斯·西博尔德（James Sibbold）的后裔子嗣。
-
-他们先祖当年所达成的产权转让协议是否能够依律维持立足，着实大存疑窦，其缘由浅显不过——詹姆斯·西博尔德本人对于其众子转让变卖予斯特恩霍尔德的那份产业，究竟是否享有合法权利，本身便大成问题。他并非家族长子。长子阿瑟（Arthur）虽已杳无音信下落不明长达多年，然而世间却断无半分真凭实据足以证明他殁时膝下无子。实情远非如此。奥勒利安凭借不知疲倦的穷追查究，赫然探知了彼时世人尚浑然不晓的惊天秘辛——阿瑟当年明媒正娶成家立室，诞育了子女后嗣，且其血脉子嗣中至少有一位在不久之前仍旧安然在世。
-
-===Original===
-When Marese had read thus far his countenance turned livid, and Theodore feared he would have fallen in a fit. The savage passions inherited from his mother surged up in his frame, and overmastered him. He was ill for days, almost unconscious﻿—the shock was so great, his passion so fierce﻿—but presently recovering, read on.
-
-Aurelian had traced Arthur in his wanderings, had traced his marriage﻿—but there was one loophole. Do what he might, Aurelian could not discover *where* Arthur had married. It was in London, but a minute search failed to discover the church, and the register could not be found.
-
-This fact, and the fact of the long silence, the absence of any claim being put forward, led Aurelian to believe that there really was no legal marriage﻿—that it was only reputed. He hoped as much, at all events.
-
-There was another loophole﻿—the deed which old Sibbold had so treasured in his padlocked oaken chest﻿—the deed which settled the inheritance (on the female as well as the male)﻿—had disappeared. Sternhold had searched for it and failed. It was lost. If the marriage could not be proved, and if the deed was really lost, then there was no danger from Arthur Sibbold’s descendants; but there remained those “ifs.” Also, if Arthur’s claim was put aside, then the succession would of course belong to his brother James Sibbold’s descendants: but then again came in the question﻿—Could these Sibbolds sign away (to Sternhold) an inheritance which at the time was *entailed*?
-
-===Chinese===
-当马雷斯读到此处时，他的面庞顿时煞白铁青、面如死灰，西奥多一度唯恐他会痉挛抽搐昏厥过去。遗传自其母的那股野蛮暴戾狂怒在他胸膛中翻江倒海般奔涌狂窜，彻底压垮制服了他的理智心神。他一连数日缠绵病榻，几近不省人事——那番震恐骇然委实太过剧烈，其激愤狂暴委实太过酷烈——然而未几他终于缓过气来，继续展卷读了下去。
-
-奥勒利安顺着阿瑟颠沛流离的行迹一路追踪查究，查明了他当年的婚娶大礼——然而其间却横亘着一处致命漏洞。任凭奥勒利安如何使尽浑身解数，却始终未能查明阿瑟当年究竟是在*何处*举行的婚礼。那场婚礼确是在伦敦（London）举行，然而翻箱倒柜的详备搜寻却未能查出究竟是在哪座教堂完婚，且当年的婚姻登记造册卷宗亦是下落不明、杳无踪迹。
-
-这一事实，加之漫长岁月里的寂然无声、以及自始至终未曾有哪怕一丝一毫声索诉求正式提出，促使奥勒利安不由笃信世间根本未曾有过合法缔结的婚姻——所谓婚盟不过是坊间讹传的名义挂名罢了。无论如何，他心头巴不得实情确凿如此。
-
-除此而外尚有另一重漏洞——当年被老西博尔德（old Sibbold）珍而重之深锁在挂锁橡木箱柜之中的那份地契契据——那份确立了财产继承限定权（传男亦传女）的关键契卷——早已不翼而飞。斯特恩霍尔德当年穷搜苦寻亦无功而返。契据彻底失落了。倘若那桩婚配根本无法出具合法证明，且那份地契亦确凿遗失无踪，那么阿瑟·西博尔德（Arthur Sibbold）的子嗣后人便构不成任何实质威胁；然而横亘在眼前的终究脱不开那些“倘若”。再者，即便将阿瑟一系的声索权全然撇在一旁，继承权理所当然便将落入其胞弟詹姆斯·西博尔德的后嗣之手；然而如此一来便又卷入了一个死结疑问——当年这帮西博尔德后人，究竟有没有法定资格将一份彼时设立了*限定继承*（*entailed*）的祖传产业，大笔一挥签字画押转让（给斯特恩霍尔德）？
-
-===Original===
-Aurelian finished with several hints and schemes which need not be gone into here, and indeed were never carried out. But his one great point throughout was a warning against the living descendant of Arthur Sibbold, whose name and present address he had discovered and left for Marese, and against the companies who held the leases. “For,” said he, “these companies would foster any and every claim against the estate; anything to bar the succession of Marese, the heir, in order to obtain a grant or extension of time from the courts of law, to enable them to hold the property till the succession to the estate was established.” These companies were so rich and powerful that it was difficult to contend against them. Their strength was money, their weapons were the various claimants.
-
-“Therefore,” wrote Aurelian, “the first thing is money, and I wish my property to be used freely for this end, convinced that you will do Theodore full justice; and I bid you, if possible, to take the *weapons* of the companies out of their hands. Without the claimants they are powerless.”
-
-These papers, and the facts and reflections they contained, made the deepest impression upon Marese and Theodore. In secret they walked through the city of Stirmingham, and marked its wealth, its vastness, its trade and population.
-
-“And nearly all this is mine,” whispered Marese, pale as death in his subdued excitement. He had to hold Theodore’s arm to sustain his body, for, strong as he was, he trembled.
-
-Next day they left for London, for Marese could not bear the Tantalus-like view of the wealth which was and was not his. In London they thought and planned as only such men seeking such an end can think and plan.
-
-===Chinese===
-奥勒利安在卷末留下了若干点拨提点与机变方略，在此自无需详加赘述，且实际上后人亦从未将其付诸施行。但他贯穿始终的至关重要核心要点，乃是对那位尚在人世的阿瑟·西博尔德（Arthur Sibbold）直系后嗣的高度戒备预警——其姓名大名与眼下现住址早已被他查实起底，特意留存交付给马雷斯——同时亦严加戒备那些把持着租约的各大营造公司。“盖因，”他在手书中写道，“这些营造公司势必会极力挑唆扶植针对该产业的一切索赔声索，哪怕任何微不足道的枝节；凡是能够阻挠继承人马雷斯顺理成章承袭大统的绊脚石，他们皆会百般利用，借此从司法审判法庭求得一纸特许令状或展期延期裁决，从而得以名正言顺继续把持霸占该产业，直至其继承权最终确立定谳为止。”这些营造公司财雄势大、盘根错节，要同其分庭抗礼正面交锋实属难如登天。金钱乃是他们的坚固底气，而形形色色的声索原告则是他们手中最称手的兵刃武器。
-
-“故而，”奥勒利安笔下叮嘱道，“头等第一要务唯有金钱，我愿将自己名下全部私产悉数倾囊相授任凭挥洒以成就此番大业，盖因我深信你定会公平周全照拂西奥多；此外我切切叮嘱你，只要有一线可能，务必将各大营造公司手中的*兵刃武器*（*weapons*）给夺将过来。一旦斩断了这帮索赔声索人，他们便将沦为拔牙之虎，彻底无能为力。”
-
-这批卷宗文书，以及个中所包孕的铁骨事实与深沉思量，在马雷斯与西奥多的心底烙下了不可磨灭的极深印记。他们暗中漫步踱步穿行于斯脱明翰（Stirmingham）全城的大街小巷，暗暗打量丈量着它的滚滚财源、广袤疆界、喧嚣市面以及如织人潮。
-
-“而这一切几乎尽皆属于我，”马雷斯极力压抑着心头的狂喜骚动低声耳语，面色煞白如死人一般。他不得不死死攀拽住西奥多的臂膀以支撑起自己的身躯，盖因纵然他生来体魄强健如牛，此刻亦不由自主地浑身瑟瑟发抖。
-
-翌日，他们启程动身赶赴伦敦（London），因马雷斯实在无法忍受眼前这等宛如受罚的坦塔罗斯（Tantalus）般、隔着咫尺天涯凝望那既属于自己却又未曾真正归属自身的万贯家财之煎熬折磨。在伦敦，他们冥思苦索、紧锣密鼓谋划盘算，其阴鸷缜密唯有抱着这等野心企图的不世之徒方能思索谋划得出。
-
-## XI / 第十一章
-
-===Original===
-While Marese and Theodore are maturing their plans, it will conduce to the easier comprehension of the horrible, complicated events which followed, if the past history of the estate be briefly summed up in such a manner that this chapter can be used for reference.
-
-In the commencement, nearly a century previous to the present time, we have seen old Sibbold, the morose miser, gloating over his money, and studying his title-deeds. These gave him an unquestioned right to the farm he occupied, and to the Swamp, or waste land, which had been squatted on by Will Baskette and his companions. This right mainly depended, though not entirely, upon a certain deed of entail. Without that deed Sibbold had still sufficient evidence to prove his right to his farm, but not to the Swamp; without that deed there was no fixed succession﻿—that is to say, he could have devised it to anyone he chose.
-
-There was, therefore, just the possibility that, hating his eldest son Arthur, he had himself destroyed this deed, in order to prepare the way for his second son, James. But against this supposition there was the known character of the man, which led one to imagine that he would rather have died than give up the smallest fraction of his possessions. At all events, this deed was missing, as were several others of little or no value, such as expired leases of fields to tenants, which had once been kept in Sibbold’s oaken press, under padlock and key.
-
-When Sibbold met with his death at the hands of highwaymen, the farm and waste lands, in the natural course of things, would have passed to his eldest son, Arthur, but he having disappeared, and not appearing to make a claim, James Sibbold, the younger son, took the property. The majority of people always thought, from the fact of Arthur’s not returning to claim his birthright, that he had had a hand in the slaughter of old Will Baskette, and that his conscience drove him away.
-
-===Chinese===
-正当马雷斯（Marese）与西奥多（Theodore）暗中推敲筹划其全盘机谋之际，若能将这片庞大产业的前尘旧事简明扼要地综述一番，使本章可供日后按图索骥、随时查考，势必大有裨益于读者诸君，以便更易理解随后接踵而至的那一系列骇人听闻且错综复杂之变故。
-
-溯本穷源，在距今将近一个世纪（近100年）的往昔之初，我们曾目睹那阴鸷孤僻的守财奴老西博尔德（Sibbold）贪婪地摩挲赏玩着自己的资财，并反复审视钻研其名下的地契文书。这些文卷赋予了他对自己所占据农场的无可置疑之产权，亦赋予了他对那片泽地（Swamp）——即被威尔·巴斯克特（Will Baskette）及其同伙非法强占开垦的荒滩旷野——的无可争辩之所有权。这一权益主要取决于（尽管并非全然依赖于）一份特定的限定继承地契契据（deed of entail）。若无这份契据，西博尔德虽仍握有充分确凿的凭据来证实自己对其农场的产业权，却断难证明其对泽地享有合法产权；若无这份契据，亦即不存在任何法定的固定继承顺位——换言之，他本可随心所欲将其遗赠给所中意的任何旁人。
-
-因此，世间确曾存在过这么一丝微茫的可能性：因其对长子阿瑟（Arthur）深恶痛绝，他或许曾亲手将这份契据付之一炬、销毁殆尽，以便为次子詹姆斯（James）铺平继承之途。然而与这一推测截然相悖的，乃是此人妇孺皆知的乖戾本性——其为人秉性足以令人断定，纵使教他身首异处，他也绝不肯拱手舍弃名下哪怕丝毫微末之财产。无论如何，这份关键契据终究下落不明、荡然无存；与其一同不翼而飞的，还有数份无甚价值或形同废纸的文书，诸如原本锁在西博尔德挂锁加闩的橡木柜里、早已期满作废的佃农田亩租约。
-
-及至西博尔德惨死于拦路强盗之手后，按照常理天道，那座农场与荒滩泽地本该顺理成章归由长子阿瑟承袭；然而阿瑟早已不知所终、音讯全无，且始终未曾现身声索继承，次子詹姆斯·西博尔德（James Sibbold）遂顺势将整座家产据为己有。坊间绝大多数乡民始终笃信，鉴于阿瑟终生未曾折返认领祖产这一确凿事实，他当年定然参与了屠戮老威尔·巴斯克特的凶残血案，正是内心的负罪良谴将他逼得远遁他乡。
-
-===Original===
-James Sibbold, after a while, married, and had several sons. In time he died, and these sons, though married, still all remained living on the farmstead, or in the outhouses; for as it was known that James’ right was doubtful, they could not agree about the succession, and preferred to live like pigs rather than go to law and have it settled, since the result was so uncertain. At the same time the squatters, basket-makers, reed-cutters, clothes-peg makers, etc., who resided in the Swamp which the rat had caused, had considerably increased in numbers, and were always called, after their former chief, by the name of Baskette.
-
-This chief at the date of his death had two sons. The eldest went off with his mother, and joined the original gypsy tribe; the youngest, whose name or nickname was Romy, entered the service of the clergyman. The eldest was never heard of more; but Romy prospered, and in early middle age bought an estate and country mansion, not far from his birthplace.
-
-It was he who opened up the concealed mineral wealth of coal and iron, and thus, as everything goes by contradiction in this world, it happened that the descendant of gypsies, notorious for their wandering habits and dislike of houses, was the founder of one of the largest cities in the world.
-
-He married with every legal formality, and his son, Sternhold Baskette, imbued with the firmest convictions that in the future the young city would prosper to an unprecedented extent, employed the whole of the wealth he inherited in purchasing land and erecting houses.
-
-In the course of his transactions he desired to purchase the Wick Farm, where old Sibbold had dwelt, and the Swamp where the Baskette tribe flourished. Finding the title of the vendors imperfect, he devised the strongest safeguard he could think of, which was to make all the Sibbolds then living or known, to sign one document, and all the reputed Baskettes to sign another. He then transhipped them all to America﻿—first, to get complete possession; secondly, in the hope that they would never return to trouble him.
-
-===Chinese===
-过了一些时日，詹姆斯·西博尔德成了家，膝下育有数子。后来他撒手人寰，诸子虽已各自娶妻生子，却依然一窝蜂挤在农庄主屋或外围偏厦附属厢房里苟居；盖因人尽皆知詹姆斯当年的产权立足不稳、大存疑问，兄弟几人就产业继承始终争执不下、莫衷一是，兼之诉讼前景凶吉难卜、胜负极难预料，他们宁可如猪狗般蓬头垢面挤作一团混吃等死，也决不肯对簿公堂请法官来公断裁决。与此同际，那些寄居在由那只水鼠引发横祸的泽地之上的流民棚户、编筐匠、割苇人、晾衣木夹手艺人等杂流人等，繁衍滋生、丁口骤增，且因袭其昔日旧首领的姓号，被外人一概统称为“巴斯克特”（Baskette）。
-
-这位老首领撒手归西之际留有二子（2子）。长子随生母一同离去，重新归入了最先的原初吉普赛（gypsy）部落；幼子大名或浑名叫作罗米（Romy），投奔到了本堂牧师门下充当仆役差役。长子自此如泥牛入海，再无半点下落风声；而罗米却时来运转、发迹亨通，及至人到中年之初，便在距其出生地不远之处购置下了一处庄园田产与乡间大宅。
-
-正是他一手勘探开发出了地底深埋不露的煤铁矿藏宝藏；于是乎，正如世间百事无不充满着荒诞相悖的讽刺那般，这位向来以四海漂泊、憎恶广厦定居而臭名昭著的吉普赛流民后裔，竟鬼使神差地成了举世首屈一指的最大都会城邑之一的缔造鼻祖。
-
-他依循完备的法定程序明媒正娶缔结良缘；其子斯特恩霍尔德·巴斯克特（Sternhold Baskette）深心笃信这座初生都会在来日必将迎来空前未有的繁荣兴盛，遂将承袭而来的全副身家资财悉数倾注于大肆圈地置产与大兴土木起造楼宇之中。
-
-在这一连串盘根错节的商业兼并经营中，他意欲一举将老西博尔德昔日栖身的威克农场（Wick Farm），以及巴斯克特一族开枝散叶的泽地全盘收入囊中。在察觉出出让方的产权证书存在瑕疵破绽之后，他殚精竭虑想出了一条自认万无一失的铁壁防线：那便是教彼时所有尚在人世或登记在册的西博尔德族人在一份契约文书上具名画押，再教所有名义上的巴斯克特族人在另一份文书上签字认准。随后，他将这两大家族人口统统用海船押解转运发配去了美洲（America）——其一，是为了彻彻底底全权霸占产业；其二，则是指望他们从此远隔重洋，永世不再折返生事、寻衅纠缠。
-
-===Original===
-He proceeded to drain the Swamp, and to convert it into the Belgravia of Stirmingham. But this project required an enormous expenditure, and just at that moment the first railway to the place, which he had largely supported, came to a standstill, and ate up all his available capital. When, therefore, a return of commercial prosperity took place, he found it impossible alone to complete the vast scheme of streets, squares, etc., which had been commenced.
-
-Then the building lease plan was resorted to﻿—the very keystone of all this curious history. First, the Corporation of the city took a large slice of the uncompleted property of him on a building lease for a term of years, on the expiration of which the whole reverted to him or his heirs (practically his heirs, as he was not likely to live to the age of 120 years).
-
-After they had commenced building some uncertainty arose as to whether or no they had the power to enter into such an agreement; they could bind themselves, but could they bind their successors in office? This took place, it must be remembered, long, long before the recent sanitary legislation, which gives such extensive powers to local bodies.
-
-In order to confirm their proceedings they obtained a private Act of Parliament, which, when it was drawn up, seemed to be worded clearly enough. But everyone knows that after the lapse of thirty years or less, words in an inexplicable manner seem to lose their meaning, and to become capable of more than one interpretation. This is perhaps because the persons who read them are influenced unconsciously by a series of circumstances which did not exist at the time the document was composed.
-
-At any rate, at the date when Marese and Theodore were thinking and scheming, there had already been a great deal of contention over the precise scope of several sentences in this Act: a part of which arose over the question of repairs to the buildings, and partly as to whether, by a little straining, the seventy years of the lease might not be construed to mean practically forever.
-
-This little straining was managed in this way. When did the lease commence? Had not each successive Mayor got the right to say, “This lease, as interpreted by the Private Act, means, not seventy years from the days of my predecessor, but seventy years from the commencement of my term of office.” By this way of looking at it, so long as there was a Mayor the Corporation would always have seventy years to look forward to.
-
-Of course all such reasoning was nothing but pure sophistry; but then most law is sophistry, and sophistry when supported by a rich body of men and called Vested Interest, is often much stronger than the highly belauded and really feeble truth.
-
-===Chinese===
-紧接着，他着手排干泽地积水，企图将其蜕变营建为斯脱明翰（Stirmingham）首屈一指的显贵富人区——“贝尔格莱维亚”（Belgravia）。然而这项宏图巨构耗资浩繁无度，恰在彼时，由他斥巨资大力扶持的通往该地的首条铁路（第一条铁路）工程猝然陷入停滞搁浅，将他手头所有的周转本钱吞噬殆尽。因此，当后来的商贸景气重现生机回暖之际，他却赫然发现单凭一己之力，已无论如何也无力独自竣成那幅已然破土动工、纵横交错的连绵街区与广场之宏大版图。
-
-于是，营建批租方案（building lease）便应运而生了——此举实乃通篇离奇曲折历史的真正核心基石所在。首先，该市的市政自治会（Corporation of the city）以附带年限的营建批租租约形式，从他手中盘下了大片未竣产业；待到租期届满之时，全部地产将无条件归还给他本人或其法定继承人（实际上注定归其继承人所有，因他断不可能长生不死活到 120 岁的高龄）。
-
-在市政当局大兴土木动工营建之后，局中却滋生出了一层疑虑存结：市政官员究竟有无合法权柄签署缔结这等契约合同；当值官员固然足以约束自身任期，但他们是否有权画地为牢去羁绊束缚后任继任者的公职行政权力？且莫忘记，这桩事端的发生年代，远在近代公共卫生立法（sanitary legislation）出台之前漫长岁月，彼时的地方行政建制机构远未被赋予如今这般庞大宽泛的法定权柄。
-
-为使其行径确立合法依据并赋予法定追认效力，他们特地通过斡旋谋取了一道议会私人法案（private Act of Parliament）。在该法案起草拟定之初，其措辞文句看似清晰严整、无可挑剔。然而世人皆心知肚明，在短短三十年（30年）或更短光景的流转推移之后，字句文意总会以一种匪夷所思的诡谲方式悄然蜕变失真，蜕变得模棱两可、滋生出多种各执一词的法律诠释。这或许正因后世阅览法卷之人，在不知不觉中深受法案起草伊始根本未曾料想出现的一连串现实环境与利害机变所左右摆布。
-
-无论如何，在马雷斯与西奥多闭门密谋、挖空心思运筹盘算的当口，围绕该法案中数个特定条款句子的确切管辖权限与适用边界，早已演变成了一场经年累月的大肆纷争：其中一部分纠葛源于楼宇修缮维护费用的权责归属，另一部分则纠结于能否通过牵强附会、歪曲字面的法律巧辩手段，将租约中白纸黑字写明的七十年（70年）租期，在司法实践中被生拉硬拽地曲解演化为“实质上的永久租用”。
-
-这套巧立名目、强词夺理的曲解伎俩是这般炮制出来的：这份租约究竟自何日起算生效？每一任新上任的市长（Mayor）岂非皆有权大放厥词宣称：“按照这部私人法案的权宜诠释，此项租约绝非指自我前任履职之日起算七十年（70年），而是自本市长登临公职宝座履任当日起算七十年！”依循这套荒诞透顶的强盗逻辑推演开去，只要斯脱明翰一息尚存、尚有市长在位，市政自治会便将永远坐拥一个接一个望不到尽头的七十年（70年）使用期权。
-
-显而易见，这等颠倒黑白的诡辩推论纯属自欺欺人的无耻诡辩；然而纵观天下法律条文，大半亦不过是这般刀笔吏的诡辩巧计而已；况且，一旦这套诡辩得到了富可敌国的显贵利益团体的鼎力撑腰背书，并被堂而皇之地冠以“既得利益”（Vested Interest）的堂皇门面，其凶悍顽固之力，往往便远胜于那屡遭虚名交口称颂、实则不堪一击的孱弱真理。
-
-===Original===
-Here was a tough Gordian knot, to add to the already difficult question of original title. But this was only the preface to the complications to follow. There still remained, after the Corporation had taken a part, a huge howling wilderness of streets with walls two feet high. Companies or syndicates were formed (eight companies in all)﻿—perhaps they had better be called in modern parlance building societies﻿—who took this howling wilderness on the same system of building leases, to fall in at a certain date.
-
-Apparently in this case it was all plain, straightforward sailing; but not so. Sternhold Baskette got into difficulties over Railway Number 2, and had to borrow money. He also had to borrow money to complete portions of the estate which he had kept in his own hands, and to acquire lands just outside the city. Lastly, he had to borrow money to support the extravagance of his wife. In the aggregate these sums were something enormous.
-
-At the moment of borrowing he was under the impression that he had dealt with independent persons﻿—with financiers, in fact, of London, being so assured by his solicitors. These solicitors had had a pretty picking out of his railways and estates; they had grown fat and prosperous upon him, and might, one would have thought, have been trusted to serve him honestly.
-
-But no﻿—whenever was there a friendship formed in business? Ostensibly, the financiers who advanced the cash were independent; in reality, they acted for certain of these very aforesaid building societies who had taken the building leases! Four at least of them had their money thus out upon good security; and Sternhold, unknowingly at first, owed them a large fortune.
-
-For their own interest they had proved easy creditors. They had not called in the loans; not a fraction of the original sums borrowed from them to complete Railway Number 2, to finish houses, buy fresh lands, to pay for Lucia’s extravagance, had been repaid. Very little of the interest had been cleared off; none while Sternhold lived. They knew that they were safe. The railway was now paying a fair dividend, the houses and lands had trebled in value; as for Lucia’s waste it was small in comparison﻿—when they chose to call in their money they could seize upon property to twice the amount due, even with added interest.
-
-But they did not choose to call in their money. The leases were now approaching the day of expiration. They knew that the trustees of Sternhold’s estate had not one tithe of the cash required to meet their demands: they would be compelled to submit to one of two things﻿—first, they must yield up a good part of the estate, or they must grant an extension of the leases﻿—either of which would suit the societies exactly.
-
-They intended to push matters in such a way as to compel the trustees to extend the term, in order to retain both halves, as it were, of the estate under their control. This was Gordian knot Number 3. How was the heir to come by his own through all this? It was impossible, unless he could scrape together sufficient money to pay off the loans which had been contracted by his father. He would then be in a position to claim the property held by the trustees at the expiration of the leases, which was now fast approaching.
-
-===Chinese===
-这端的是一只棘手凶险的戈耳狄俄斯之结（Gordian knot），在原始产权本就错综复杂的困局之上，又横生枝节套上了一重死结。然而，这不过是随后接踵而至的诸般乱象之引子序幕罢了。在市政自治会划走其中一部分地盘之后，余下的依然是一片连绵浩瀚、唯见仅两英尺（2英尺）高断壁残垣的凄凉荒野街区。各路投机营造公司或辛迪加财团相继粉墨登场组建成立（前后共计八家公司，8家公司）——以现代时髦行话称之，或许直呼其为营造协会（building societies）更为妥帖——他们亦依循同样的营建批租制度，将这片破败荒野尽数揽入手中，约定在特定日期租约届满归还。
-
-乍看之下，此番交易似乎顺理成章、平稳顺遂；实则全然不然。斯特恩霍尔德·巴斯克特在二号铁路（Railway Number 2）项目上深陷财务泥潭，不得不四处举债借贷。为竣成由他本人亲自留存掌管的部分地产工程，并为吞并市郊接壤的外部地皮，他同样只得借贷筹资。加之最后，为填补其娇妻挥金如土的奢靡开销，他更是一再借债告贷。将这诸般窟窿巨款累加汇总起来，其总额端的是天文数字、惊心动魄。
-
-在告贷借款的那一刻，他一门心思笃信自己是在同毫不相干的独立外人打交道——其委托的事务律师（solicitors）拍着胸脯向他担保，对方确系清白中立的伦敦金融财阀巨子。这帮事务律师早年从他的铁路和产业兼并中狠捞油水、狠狠饱揽私囊，靠着吮吸他的骨髓早已个个养得脑满肠肥、家资巨万，常人任谁都会以为，这帮奴才理当尽忠职守、对他老老实实赤诚效力。
-
-岂料商海险恶——这世上何曾有过立足于利益勾当之上的交情情义？表面上看来，垫付借出真金白银的伦敦金主皆是独立行事的金融资本家；背地里，这帮人却完全是代表着上述那批吃下营建批租地皮的营造协会在暗度陈仓、幕后操盘！其中至少有四家营造协会（4家），早已借由此番暗盘操作将巨额本金稳稳当当地投放出去并换取了坚不可摧的优质资产抵押担保；而斯特恩霍尔德起初蒙在鼓里、浑然不知，竟反倒欠下了这帮心腹大患一笔难以计数的泼天债务。
-
-出于其包藏的深谋远虑之私利算盘，这帮债主摆出了一副菩萨心肠般宽容仁慈的姿态。他们从不登门逼债催讨欠款；当年从他们手中借出用以竣成二号铁路、修筑连排楼宇、吞并兼并新地皮以及挥霍于露西娅奢靡享乐的本金，竟连分文毫厘也未曾偿还收回。历年累积的利息本就偿付得寥寥无几；在斯特恩霍尔德生前更是分文未曾结清。这帮债主深谙自身稳操胜券、万无一失。如今铁路已然能够派发丰厚的投资股息，房产地皮价值暴涨了整整两倍（暴增为原值的3倍）；至于露西娅败掉的银钱相比之下不过是九牛一毛——一旦他们决意收网逼债，即便将滚雪球般的高额复利悉数加算在内，他们亦足以将逾期未还债务本息两倍（2倍）以上的滔天产业一口吞并侵占、扣押查封。
-
-然而他们偏偏按兵不动，决不肯轻易收缩银根催讨借款。如今营造租约已然日渐逼近大限届满之期。他们深知斯特恩霍尔德产业信托受托人（trustees）囊中羞涩，手头可动用的现银连清偿其索赔欠款的十分之一（1/10）都拿不出来：受托人势必只得在两条任人宰割的绝路中屈从二选其一——其一，乖乖割肉交出整座产业的泰半大好江山；其二，不得不准予将其营建租约强行顺延展期——无论哪一种下场，都正中这帮营造协会的下怀，与他们的全盘阴谋严丝合缝。
-
-他们的如意算盘便是借此逼宫施压，迫使信托受托人准予延长租约期限，从而将整座产业的前后两半版图悉数牢牢控扼在自己掌心之中。这便是所谓的第三号戈耳狄俄斯之结（3号死结）。身处如此重重绝境包围之中，法定继承人又怎能收回属于自己的祖业？除非他能东拼西凑搜刮聚拢起足以将亡父生前所欠下的巨债一口气全盘还清的滔天巨款，否则断无哪怕一线生机。唯有如此，他方能有资格在已然迫在眉睫的租约届满之日，堂堂正正向信托受托人交涉收回这片庞大产业。
-
-===Original===
-The other four companies had got wind of this nice little arrangement, and it upset them extremely. They had not been half so shrewd as their fellows, and that was a bitter reflection. They foresaw their valuable properties passing away from them, while the other societies held fast to their share. It was gall and wormwood.
-
-But they were not to be outdone in the Art of Entanglement. Sternhold was dead; they could not lend him money. But the heir, our friend Marese, was living, and living “fast;” and not only that, he was speculating heavily upon the Stock Exchange. Here was a fine opening. With careful and judicious management they bought up all Marese’s debts; they lent him money to a large amount through their agents, keeping themselves in the background out of sight; and they had gentlemen always on the watch on the Exchange, whose business it was to tempt Marese into apparently good bargains with floating paper.
-
-Not content with this, they had still further secured themselves. They had allied themselves with a certain powerful and enterprising railway company. This company had hitherto been shut out of Stirmingham, and were extremely desirous of getting access to it. These second four societies combined, and declared that in the interests of the properties committed to their charge (save the mark!) it was essential that there should be more direct railway communication with a certain district which it is immaterial to name, and that there should be a station close to their portion of the estate, the other stations being at some distance. The enterprising railway company would guarantee good terms if the trustees of the estate would enter into agreement with them.
-
-The upshot was that another Act of Parliament was obtained by the influence of the said powerful railway company, authorising this line, station, and agreement. It was now argued that this Act and agreement would override the original building leases; especially as the railway company were prepared to prove that they had not yet reaped any reasonable benefit, and, unless the leases were extended, would be serious losers. As they had immense interest in the House, they were likely enough to gain their point. Here were two more Gordian knots, Numbers 4 and 5!
-
-Then there was the list of claimants to the estate, which had now been swelled from all parts of the world, and the series of suits and pleas, and Heaven knows what other litigation threatened by them, making Gordian knot Number 6. Finally, the estate was in Chancery. Knot Number 7.
-
-===Chinese===
-余下的另外四家营造公司（4家公司）辗转听闻了这出天衣无缝的如意暗盘，登时气急败坏、焦躁万状。只怪自家当初精明手腕不及同行的一半，每思及此，真教人痛心疾首、懊丧不已。他们眼睁睁预见到名下价值连城的宝贵产业行将从手中悄然溜走飞脱，而别家营造协会却能凭一纸抵押借据死死攥住属于他们那份肥肉不放。这当真是如嚼苦胆、痛彻肺腑。
-
-然而论起在“请君入瓮、罗织罗网的构陷艺术”上的造诣，这帮人也绝非甘拜下风之辈。斯特恩霍尔德既已入土为安，他们自然无法再向死人放债生息。但眼前这位合法的财产继承人——咱们的老相识马雷斯——可还活得好端端的，且日子过得骄奢淫逸、极尽风流快活（“放荡飞扬”）；非特如此，他此刻正在证券交易所（Stock Exchange）里深陷泥潭、大肆进行巨额豪赌投机。这当真是一个绝妙的天赐良机。通过周密审慎、环环相扣的暗中运作，他们悄悄收购包揽了马雷斯名下的全副外债；并通过隐蔽在幕后的中间代理人，暗中向他大笔出借巨额现银，自家却始终潜伏在暗影之中不露蛛丝马迹；与此同时，他们还在证券交易所里常年安插布置了专职盯梢的绅士掮客，此辈的差事便是抛出种种看似暴利稳赚的浮动商业期票票据（floating paper），引诱撩拨马雷斯一步步上钩买单。
-
-单凭这些他们犹嫌不够稳妥，还要进一步为自身织就双重保险。他们同某家权势熏天、野心勃勃的铁路公司暗中结成了利益同盟。这家铁路公司此前始终被排斥在斯脱明翰枢纽大门之外，做梦都渴望能杀入该城分一杯羹。这后起的四家营造协会（4家营造协会）遂联袂合谋，煞有介事地公开放话宣称：为了托付交由他们代管照料的产业利益着想（呸！真是荒唐可笑、莫大讽刺！），极有必要同某个无足挂齿命名的特定区域建立起更为直达便捷的铁路联络通道；且鉴于其他既有火车站皆路途遥远，必须紧挨着他们所承租把持的那方产业地界专门设立一座车站。这家野心勃勃的铁路巨头拍胸脯保证，只要该产业的信托受托人肯同他们坐下来签署协议，他们必将开出极其优渥的丰厚条件。
-
-这桩合谋的最终收场，便是在上述强权铁路公司的通天手腕运作之下，朝廷破例颁布了另一道议会法案（Act of Parliament），正式批准许可了这一铁路线路、配套车站以及双边协议。彼时舆论与司法界大造声势，宣称这部新法案及配套协议的法定效力足以压倒凌驾于早先的原初营建租约之上；更兼这家铁路公司早已准备就绪、随时能够出具铁证证明其尚未收回任何合理的投资回报，且除非营建租约强行顺延展期，否则必将沦为血本无归的惨重受害者。鉴于他们在下议院（the House）里盘根错节、坐拥滔天的政商利益背景，要想如愿以偿达成此项目标自是十拿九稳。如此一来，眼前便又凭空平添了第四号与第五号戈耳狄俄斯之结（第4号与第5号死结）！
-
-随后，更有从五湖四海、全球各地如蝇附膻般蜂拥而至的产业索赔人名册清单，以及由这帮索赔之徒提起的层出不穷、如山堆积的诉讼告状、起诉申辩，以及天晓得还有何等防不胜防的恶意诉讼狂潮相威胁，从而铸就了第六号戈耳狄俄斯之结（第6号死结）。最后，整座庞大产业早已被扣押卷入大法官法院（Chancery）的漫长诉讼拉锯泥潭之中——此乃第七号死结（第7号死结）。
-
-===Original===
-Here was a pleasant prospect for the heir! To put all the rest on one side, on the day that the building leases expired, and he stepped forward to claim his rights, the building societies would present him with the following neat little bill:﻿—
-
-> To loans advanced for completion of Railway
-> £123,000
-> To Interest on same at 4 percent
-> 50,000
-> To Loans advanced for completion of Houses, and Purchase of Estates
-> 240,000
-> To Interest on same at 3 percent
-> 38,000
-> To Private Loans on Bills [to Sternhold Baskette] at 5 percent
-> 20,000
-> To Interest on same at 5 percent
-> 3,000
-> £474,000
-> To Private Loans on Bills [to Marese Baskette] at 8 and 10 percent
-> £65,000
-> To Interest on same
-> 11,000
-> To Paper Transactions as per Bill of Particulars, due
-> 80,000
-> To Advance on Railway Extension, as per Parliamentary Act
-> 118,000
-> £304,000
-> Total of Bills to meet before taking possession of property on expiration of leases, £778,000.
-
-“After all,” said Marese to Theodore, as they planned and schemed, and smoked cigars at 120 shillings the hundred, “after all, old fellow, this is but one year’s income if I could only get possession. And I believe we could finance the thing and raise the money without difficulty, if it were not for those cursed, hateful claimants from America and elsewhere. The Jews fight shy on account of the title difficulty. If we could but get rid of those claimants!”
-
-===Chinese===
-展现在这位继承人眼前的，便是这般一幅“令人心旷神怡”的锦绣前景！且将旁的一切纠葛尽数搁置一旁不提，单单到了营建租约期满届结的那一天，当他昂首挺胸阔步上前主张自身合法权益之时，各大营造协会便将当面呈递奉上如下这一纸“眉目清爽”的精美小巧账单：——
-
-> 垫付用于竣成铁路之借款：
-> £123,000（123,000英镑）
-> 上述借款按年息4%计算之利息：
-> 50,000（50,000英镑）
-> 垫付用于竣成楼宇及购置地产之借款：
-> 240,000（240,000英镑）
-> 上述借款按年息3%计算之利息：
-> 38,000（38,000英镑）
-> 出借予【斯特恩霍尔德·巴斯克特】之年息5%期票私人借款：
-> 20,000（20,000英镑）
-> 上述借款按年息5%计算之利息：
-> 3,000（3,000英镑）
-> £474,000（474,000英镑）
-> 出借予【马雷斯·巴斯克特】之年息8%及10%期票私人借款：
-> £65,000（65,000英镑）
-> 上述借款之利息：
-> 11,000（11,000英镑）
-> 依明细清单所列到期之商业期票交易款项：
-> 80,000（80,000英镑）
-> 依据议会法案为铁路延伸线垫付之款项：
-> 118,000（118,000英镑）
-> £304,000（304,000英镑）
-> 租约届满接管产业前须结清之账单总额：£778,000（778,000英镑）。
-
-“说到底，”正当两人吞云吐雾抽着每百支120先令（120先令/百支）的高档雪茄、苦心孤诣筹谋机变之际，马雷斯对西奥多开言道，“说到底，老兄，只要我能把产业真正弄到手，这笔钱不过是区区一年的收益进项罢了。而且我坚信，要不是那帮该死透顶、可恶至极的美洲及其他各地的索赔恶棍，我们完全能不费吹灰之力搞定这笔融资、筹集到这笔现银。犹太借贷商就是因为产权悬而未决、疑云重重才畏首畏尾、避之唯恐不及。要是我们能把那帮索赔之徒彻底除掉该有多好！”
-
-## XII / 第十二章
-
-===Original===
-There was once a very wise man who invented what was considered a saying almost inspired, which was afterwards inculcated as a most important lesson by mighty princes upon their sons, and continues to be constantly quoted in our day with approval﻿—it is, that “Unity is strength.” But the strength of the claimants to the Baskette estate consisted in the number of their scattered forces.
-
-All that Marese, the heir, could have desired was that by some means they could be condensed into one person, and thus destroyed at a blow. They had increased as the years went by in a geometrical ratio, till the total formed a small battalion.
-
-When the idea of making claims upon the estate first arose in America, there were already quite fifty families who in one way or another thought they had “rights.” About a dozen visited Stirmingham, and all but drove poor old Sternhold frantic. That was a generation ago, and the tribe had nearly trebled. Mothers of children who had the remotest possible chance of a share in the prize took care to have them christened Baskette or Sternhold. There were Sternhold Baskette Browns, Baskette Johnsons, Baskette Stirmingham Slicks, English Baskette Williamsons, and every possible combination of Baskette.
-
-Those who, either by the male or female side, really could show some species of proof that they were descended from the seventeen squatters who were transhipped to the States now numbered no less than one hundred and forty-three individuals﻿—men, women, and children. To distinguish themselves from other claimants, they called themselves “The True Swampers.”
-
-But in addition to these, there was a host of other Baskettes, who in one way or another foisted in their names. There were Baskets, Bascots, Buscots, Biscuits, Buschcotts, Bosquettes﻿—every conceivable variation of spelling from every State and territory, who declared that they were related to the parent stem of Will Baskette, the squatter, who was shot by old Sibbold. These might be called for distinction the pseudo-Baskettes.
-
-===Chinese===
-从前有位绝顶聪明的大智者，曾道出过一句被奉为神启般的警世格言；此后，列国赫赫显赫的诸侯君王无不以此奉为至理名言教诲其子嗣，时至今日，这句箴言在世间依然屡屡被人们赞许称颂并奉为圭臬——那便是：“团结即力量”（Unity is strength）。然而，那些向巴斯克特庄园（Baskette estate）产业提出索赔之人，其力量之所在，却恰恰在于他们那散落各方、散漫繁多的庞杂人马。
-
-身为合法继承人的马雷斯（Marese），唯一朝思暮想的奢望，便是能通过某种手段将这伙人凝缩成区区一人，好教他一击即中、一举将其彻底歼灭。然而随着岁月流转，这帮人竟以几何级数（geometrical ratio）疯狂繁衍暴增，直至总人数集结成了一支不折不扣的小型营队（small battalion）。
-
-当向这片庞大产业声索索赔的念头最初在美洲（America）萌生发端之时，便已然有足足五十个（50个）家族各执一词，自以为握有某种“合法权益”。彼时有十数人（约十二三人）远渡重洋造访了斯脱明翰（Stirmingham），险些将可怜的老斯特恩霍尔德（Sternhold）逼得彻底发疯。那已是一代人之前（约三十年前）的旧事了，而如今这一支庞大宗族的人丁已然几乎翻了整整两倍（增殖至近三倍）。只要膝下子女哪怕有极其渺茫的一丝机会分润这块诱人肥肉，当母亲的便务必处心积虑、煞费苦心地教孩子在受洗时取名为“巴斯克特”或“斯特恩霍尔德”。于是乎，坊间冒出了斯特恩霍尔德·巴斯克特·布朗（Sternhold Baskette Brown）、巴斯克特·约翰逊（Baskette Johnson）、巴斯克特·斯脱明翰·斯里克（Baskette Stirmingham Slick）、英格兰·巴斯克特·威廉森（English Baskette Williamson），以及凡是能想得到的与“巴斯克特”的各种五花八门的拼凑组合。
-
-至于那些无论通过父系还是母系血统，确实能够拿出某种证据证明自己系当年被海船转运发配至美洲合众国（the States）的那十七名（17名）原初棚户流民后裔之人，如今男男女女连同老幼孩童在内，已然不下整整一百四十三人（143人）。为了同其余冒领索赔之徒划清界限，他们自封为“真泽地派”（The True Swampers）。
-
-然而除却这批人之外，另有一大群形形色色的“巴斯克特”，想方设法、百般钻营着将自己的姓氏硬生生塞了进来。其中有叫巴斯克茨（Baskets）、巴斯科茨（Bascots）、布斯科茨（Buscots）、比斯基茨（Biscuits，甚至拼同“饼干”）、布施科茨（Buschcotts）、博斯克茨（Bosquettes）——来自各个州与准州的每一种凡能想象得出的拼写变体应有尽有，全都言之凿凿宣称自己与当年惨遭老西博尔德开枪射杀的流民老祖威尔·巴斯克特（Will Baskette）的主干血脉同气连枝。为了便于区分，大可将这一干人等统称为“伪巴斯克特派”（pseudo-Baskettes）。
-
-===Original===
-Then among the True Swampers there was an inner circle, who professed to have prominent “rights” on account of their progenitors having been more nearly related to the original Will Baskette. They argued that the others were not true Baskettes, and had only adopted that name from the chief, while they were real blood Baskettes.
-
-In addition, there was another host of people who made a virtue of proclaiming that they were not named Baskette. They did not profess to be named Baskette﻿—they did not take a name which was not theirs! They were Washingtons, Curries, Bolters, Gregorys, Jamesons, and so on. But they had claims because their father’s wives were of the Baskette blood.
-
-Finally, there was another subdivision who loudly maintained that half of the original cotters who landed in New York were not Baskettes, but Gibbs, Webbes, Colborns, and so on, and that they were the descendants of these people. And there were some who went the length of declaring that they were descended from two alleged illegitimate sons of old Romy Baskette!
-
-The Baskette Battalion was therefore made up of﻿—1st. The Pure Blood Baskettes; 2nd. The True Swampers; 3rd. Demi-Baskettes, who had that name added to another; 4th. Nominal Baskettes, whose names had an accidental resemblance; 5th. The Feminine Baskettes, descended from women of Baskette strain; 6th. Independent Squatters, not Baskettes, but companions; 7th. Illegitimate Baskettes!
-
-Then there were the Sibbolds﻿—such a catalogue! These had been slower to wake up to their “rights” than the Baskettes, but when they did discover them they came in crowds. First, there were the descendants, in a straight line, of the eight sons of James Sibbold, shipped (six with families) to New York. They had multiplied exceedingly, and there was no end to them. The simply Sibbolds, as we may call them, numbered no less than two hundred and eighteen, all told﻿—men, women, and children. Every one of these had some register, some old book﻿—many of these books were worm-eaten copies of Tom Paine’s *Rights of Man*﻿—some piece of paper or other to prove that they had the blood of James Sibbold in their veins.
-
-Then there were all the ramifications, pretty much like the Baskette branches; innumerable cadets distantly related, innumerable people whose wife’s uncle’s mother or cousin’s name was Sibbold; and all the various Sibbolde, Sibboldes, Sibald, Sigbeld, Sybels, Sibils, Sibelus, Sibilsons, *ad libitum*. Illegitimate Sibbolds were as plentiful as blackberries, and all ready to argue the merits of the case with revolver and bowie. If the Baskettes made up a battalion, the Sibbolds formed an army!
-
-===Chinese===
-在“真泽地派”内部，尚且存在着一个核心圈子（inner circle），他们坚称因自己的直系先祖同原初的威尔·巴斯克特血缘更为亲近，因而享有高人一等的首要“权利”。他们极力辩称，其余人等根本不是真正的巴斯克特，只不过是当年因袭了首领的名号而已，唯独他们自己才是真正流淌着巴斯克特骨血的嫡系。
-
-除此之外，另有浩浩荡荡的一伙人，反倒以高调宣称自己并不姓巴斯克特为美德。他们既不自诩姓巴斯克特——也绝不冒领不属于自己的姓号！他们姓华盛顿（Washington）、柯里（Currie）、博尔特（Bolter）、格雷戈里（Gregory）、詹姆森（Jameson）等等，不一而足。然而他们之所以提出索赔权利，盖因他们父亲的元配或继室流着巴斯克特的血统。
-
-最后，尚有一个分支派别大声疾呼地坚称，当年在纽约（New York）登岸的那批原初棚农流民中，足足有一半（1/2）根本不姓巴斯克特，而是姓吉布斯（Gibbs）、韦布（Webbes）、科尔伯恩（Colborns）等等，而他们正是这批人的血脉传人。更有甚者，竟公然声称自己是老罗米·巴斯克特（Romy Baskette）传闻中两个（2个）私生子的后裔！
-
-于是乎，这支巴斯克特大营（Baskette Battalion）便由如下各色人马拼凑而成：——第一（1st.），纯血巴斯克特派（The Pure Blood Baskettes）；第二（2nd.），真泽地派（The True Swampers）；第三（3rd.），半巴斯克特派（Demi-Baskettes），即在原有姓氏上缀加巴斯克特名号者；第四（4th.），名义巴斯克特派（Nominal Baskettes），即姓氏拼写偶有相似者；第五（5th.），母系巴斯克特派（The Feminine Baskettes），即出自巴斯克特血统女性门下者；第六（6th.），独立棚户派（Independent Squatters），虽非巴斯克特族人，却是当年同甘共苦的流民同伴；第七（7th.），私生巴斯克特派（Illegitimate Baskettes）！
-
-紧接着便是西博尔德家族（Sibbolds）——那才叫一本洋洋大观的庞杂名册！这帮人虽说比巴斯克特族人较迟才觉察出自身的“权利”，可一旦他们如梦初醒，便如潮水般蜂拥而至。首先，是詹姆斯·西博尔德当年被押送至纽约的八个儿子（8子，其中6人携家带眷）的直系后裔。他们生息繁衍得极为旺盛，人数漫无止境。单单这些纯粹西博尔德人（simply Sibbolds），若我们可这般称呼的话，男女老幼总计便不下整整二百一十八人（218人）。他们人人手中都揣着某种登记簿、某种发黄古籍——其中许多是虫蛀残破的托马斯·潘恩（Tom Paine）所著《人的权利》（*Rights of Man*）——或是随身携带某张破纸残页，以此证明自己体内奔淌着詹姆斯·西博尔德的血脉。
-
-随后便是盘根错节的旁系分支，同巴斯克特一族的门系如出一辙；数不胜数的远亲支系、数不清的那些舅母的姑妈或表亲姓西博尔德的人；以及五花八门的西博尔德拼写变体：Sibbolde、Sibboldes、Sibald、Sigbeld、Sybels、Sibils、Sibelus、Sibilsons等等，随心所欲、漫无节制（ad libitum）。私生西博尔德人更是多如过江之鲫、俯拾皆是（如黑莓般多），且个个随时准备拔出左轮手枪（revolver）和鲍伊猎刀（bowie knife）来辩争这桩产权的是非曲直。倘若说巴斯克特族人凑成了一个营队（battalion），那么西博尔德族人简直组建起了一整支大军（army）！
-
-===Original===
-Between these two great divisions there was the bitterest enmity. The Baskettes derided the claims of the Sibbolds; the Sibbolds derided those of the Baskettes. The Sibbolds told the Baskettes that they were an ill-conditioned lot; if they had been respectable people, and really his relations, old Sternhold would never have shipped them to America out of his sight. The Baskettes retorted that the Sibbolds were ashamed to stay in England, for they were the sons of a murderer; they were the descendants of a dastardly coward, who shot a man through a window. The Sibbolds snarled, and pointed out that the great chief of the Baskettes was nothing but a thief, caught in the act and deservedly punished; a lot of semi-gypsies, rogues, and vagabonds. Their very name showed that they were but basket-makers; they were not even pure gypsy blood﻿—miserable squatters on another man’s property.
-
-Blows were not unfrequently exchanged in the saloons and drinking-stores over these quarrels. The result was the formation of two distinct societies, each determined to prosecute its own claim and to oust the other at all hazards. The Baskette battalion relied upon the admitted nonpayment of rent by their forefathers to upset all subsequent agreements, and they agreed also that this agreement which their forefathers had signed was not binding on the remote descendants. The document was obtained by trickery, and the land was not put to the use the vendors had understood it was to be put, as the representatives now alleged, to simple agricultural purposes. Further, each of those who signed the document only gave up his cottage and the small plot of garden round it; they did not sell the waste land between the islands.
-
-The Sibbolds principal argument was that their forefathers could not sign away an entailed estate without previously cutting off the entail, and it was acknowledged that this had not been done. But, said the Baskettes, there was a question if the land ever was entailed; let the Sibbolds produce the deed, and if it was not entailed, where was their claim?
-
-Each of these divisions formed itself into a society, with a regular committee and place of meeting, a minute-book to record accumulated evidence, legal gentlemen to advise, corresponding secretaries, and Heaven knows what. They actually issued gazettes﻿—printed sheets of intelligence. There was the *Baskette Gazette* and the *Sibbold Gazette*, which papers carefully recorded all deaths, marriages, and new claims. There was a complete organisation, and a﻿—fine thing it was for the lawyers and some few sharp young men.
-
-Of late these societies had received more or less cordial overtures from the eight building societies at Stirmingham who held the leases. The first four societies encouraged the Baskette battalion, the second held out hopes to the Sibbolds. The cunning building societies, without committing themselves, desired nothing better than protracted litigation between these claimants and the heir, in the certainty that meantime they should reap the benefit.
-
-===Chinese===
-在这两大阵营之间，结下了不共戴天的刻骨仇怨。巴斯克特人对西博尔德人的索赔冷嘲热讽；西博尔德人则对巴斯克特人的权利嗤之以鼻。西博尔德人辱骂巴斯克特人是一帮品行恶劣的下贱胚子；倘若他们当真是体面人家、真真确确是老斯特恩霍尔德的至亲骨肉，当年老爷子断不会把他们远远放逐押解到美洲，免得碍眼。巴斯克特人则反唇相讥，痛斥西博尔德人根本是羞于在英格兰苟活，因为他们全都是杀人犯的孽种；他们是一个卑鄙无耻的胆小鬼的后代，当年正是那恶贼透过窗户开黑枪射杀了人。西博尔德人则龇牙咧嘴地怒吼反击，指责巴斯克特人的伟大领袖不过是个现行被抓、罪有应得的小偷盗贼；充其量是一伙半吉普赛流民、无赖与流浪汉。单凭他们的姓氏便可看出他们不过是编筐匠（basket-makers）出身；甚至连纯正吉普赛血统都算不上——不过是一帮强占霸居旁人家业的落魄流民。
-
-因了这些无休无止的争执骂阵，在各处酒馆与饮酒铺舍内大打出手、拳脚相向乃是家常便饭。这般水火不容的仇视，最终导致了两个截然对立的社团组织的建立，双方皆横下一条心要全力推进自身索赔主张，并不惜一切代价将对方排挤出局。巴斯克特大营倚仗着其先祖向来拒缴地租这一公认事实，企图推翻其后达成的一切协议，同时他们一致认定，当年先祖签署的那份文契对远代子孙根本不具约束力。况且那份文书纯属欺诈诱骗所得，土地亦未曾按照出让人当初所理解的用途进行开发——正如其如今的法权代表所声称的那样，当初说定仅用于单纯的农业用途。更有甚者，当年在文书上画押的每一个人，仅仅是出让了自己的窝棚茅舍及其周围那一小块菜园苗圃；他们决未出让各座沙洲小岛之间的那大片荒滩荒地。
-
-西博尔德一派的核心抗辩则是：其先祖在预先解除限定继承（cutting off the entail）之前，根本无权通过签字放弃一项限定继承产业（entailed estate），而众所周知，当年此节程序从未履行。然而巴斯克特人反驳道，这片土地究竟是否曾被确立为限定继承产业尚存疑问；且教西博尔德人出示那份地契契据来，倘若原本就未曾限定继承，他们的索赔主张又立足于何处？
-
-这两大阵营各自分化组成了一个规制齐备的社团协会，设有正规委员会与固定会所，置备了专门记录累积呈堂证供的会议纪要簿（minute-book），聘请了指点迷津的律师绅士，配备了通联文书秘书，以及天晓得还有多少五花八门的头衔差使。他们甚至俨然印行起了公报——刊印各种情报讯息的报纸散页。坊间应运而生了《巴斯克特公报》（*Baskette Gazette*）与《西博尔德公报》（*Sibbold Gazette*），这两份报纸详尽无遗地刊载着所有的讣告、婚讯以及全新涌现的索赔主张。整套组织架构可谓完备严密，而这——对于律师们以及少数几个精明透顶的年轻小伙来说，不啻为一桩大发横财的美事。
-
-近来，这两个协会均从斯脱明翰掌握着营建租约的八家营造协会（eight building societies，8家营造协会）那里，收到了或多或少显得殷勤备至的接触示好。前四家营造协会暗中给巴斯克特大营鼓劲撑腰，后四家（第二组）则向西博尔德一派抛出希望的橄榄枝。这帮老奸巨猾的营造协会绝不轻易给自身招揽半点法律干系，它们求之不得的，莫过于看到这些索赔之徒与合法继承人之间陷入旷日持久的泥潭诉讼，因它们深信在此期间自身必能渔翁得利、坐收渔利。
-
-===Original===
-Among the American corps of claimants there were men of all classes﻿—from common labourers, saloon-keepers, etc., up to judges, editors, financiers, merchants; and many of them were clever, farseeing persons, who, without putting any weight upon the somewhat strained “rights” they professed to believe in, still thought that there was “something in it, you know,” and money might be got by persistent agitation, if it was only hush-money.
-
-Throughout many turbulent States there was at one time quite a feeling aroused against England (which added its venom to the unfortunate Alabama business), as having unjustly kept what was due to American citizens. These societies had their regular agents in Stirmingham and London, whose duty it was to report every change that took place, every variation of the case, and to accumulate evidence and transmit it. These bulletins were received by the “caucuses,” and sometimes printed in the *Gazettes*.
-
-Besides these regular organisations, who had money at disposal and were really formidable, there were several free lances careering over the country, representing themselves as the sons of the elder brother of Romy Baskette, the brother who had disappeared with the gypsies. These were downright impostors, and yet got a living out of the case. Several lecturers also promenaded the States, who made a good thing of it by giving a popular version of the story, illustrated by a diorama of incidents in the lives of the principal actors, from the shooting of Will Baskette to the appearance of Lucia Marese as Lady Godiva. It was singular that no one presented himself as a descendant of Arthur Sibbold; he seemed to have been quite forgotten. So much for America.
-
-From Australia there came, time after time, the most startling reports, as is usual when any cause célèbre is proceeding in the Old World. Now, it was a miner at the diggings who had made extraordinary disclosures; now, some shepherd on a sheep-run, after a fit of illness, found his memory returned, and recollected where important deeds were deposited.
-
-Nothing, however, came of it. The principal seats of disturbance were America and England; for England produced a crop of what we may call Provisional, or Partial Claimants. Here and there, scattered all over the country﻿—from Kent to Cornwall, from Hampshire to Northumberland﻿—were people of the name of Baskette, which is a very ancient English cognomen, and to be found in every collection of surnames.
-
-===Chinese===
-在美洲这支索赔大军之中，汇聚着三教九流、各个社会阶层之徒——下至粗工苦力、酒馆老板等等，上至法官、主编、金融家、富商巨贾；其中不乏精明过人、目光远大之辈，他们对自身嘴上信誓旦旦声称的那些颇为牵强的所谓“权利”其实毫不当真，却始终笃信“这里头大有油水可捞，你懂的”，只要持之以恒地煽风点火、大肆鼓噪，哪怕最终仅仅捞到一笔封口费（hush-money），也能大赚一笔现银。
-
-在民风剽悍激荡的众多州份之中，一度掀起了针对英格兰（England）的极其强烈的敌对情绪（此情绪更为那桩令人不快的“阿拉巴马号”赔偿纠纷案[Alabama business]平添了几分怨毒敌意），斥责英国不公地侵吞霸占了理应归属美洲合众国公民的正当权益。这些协会在斯脱明翰与伦敦（London）均派驻有固定代理人，其职责便是随时通报事态的每一丝风吹草动、案情的每一次微妙变化，并不遗余力地搜集呈堂证供予以传寄汇报。这些情报公报由各处的“党团核心会议”（caucuses）接收审议，有时亦刊载于两派的《公报》（*Gazettes*）之上。
-
-除了这些坐拥充裕活动资金、着实不容小觑的正式正规组织之外，全美各地还活跃着数名独往独来的江湖游侠客（free lances），他们四处招摇撞骗，自诩为当年随吉普赛人远走高飞、下落不明的老罗米·巴斯克特胞兄之子嗣。这伙人是不折不扣的冒牌骗徒，却凭着这桩官司混得风生水起、衣食无忧。另有几位巡回演说家周游各州，通过向市井大众通俗演义这桩传奇故事而大获其利，席间还配有全景移轴画箱（diorama），生动展出各位主要人物生平的精彩变故——从当年威尔·巴斯克特中弹倒地，一直讲到露西娅·马雷斯（Lucia Marese）化身戈黛娃夫人（Lady Godiva）赤身登台。颇为古怪的是，竟无一人出面自称是阿瑟·西博尔德（Arthur Sibbold）的子嗣；此人似乎已被世人彻底遗忘到了九霄云外。美洲的情形便大致如此。
-
-从澳大利亚（Australia）方面，亦接二连三传来耸人听闻的奇闻秘报，正如旧大陆（the Old World）每逢发生轰动一时的大案要案（cause célèbre）时所惯常出现的那般。一会儿传言淘金采矿场的一名矿工做出了惊天爆料；一会儿又道牧羊场上的某位羊倌在大病一场后突然神智苏醒、记忆复原，记起了某份至关重要的关键地契文书深藏于何方。
-
-然而，这一切传闻终究如过眼云烟、毫无下文。这场风波的核心震源始终还是美洲与英格兰；盖因英格兰本土亦滋生冒出了一大茬我们或可称之为“临时索赔者”或“局部索赔者”的人等。在全境各处星罗棋布散布着——从肯特郡（Kent）到康沃尔郡（Cornwall），从汉普郡（Hampshire）到诺森伯兰郡（Northumberland）——诸多姓氏为巴斯克特的人，盖因这乃是一个极其古老的英格兰姓氏（cognomen），在任何一本姓氏渊源辞书中皆俯拾皆是。
-
-===Original===
-Most of these were of little or no consequence, but one or two held good positions as gentlemen or merchants. None of these latter made the shadow of a pretence to the estate, but they were fond of speculating as to their possible remote connection with the now famous Baskette stock; and some said that if anything did turn up, if any practical results followed the American attempt, it would be as well to be prepared to take a share in the spoil.
-
-There were also at least three impostors﻿—utter scoundrels, who obtained a profusion of drink and some sustenance from credulous fools in taprooms by pretending that they were descendants of the elder brother of Romy Baskette. They had not the shadow of a proof, and ought to have been treated to a dose of “cell.”
-
-A gypsy tribe, a travelling clan which went about the country with shooting galleries, merry-go-rounds, peepshows, and so on, were in the habit of proclaiming that they were the very identical tribe from whom offshoots settled in the historical swamp at Wolf’s Glow, in order to attract custom.
-
-Certain persons in and around Stirmingham, whose fathers or ancestors had sold lands to Sternhold Baskette﻿—lands now worth ten, and in some cases a thousand, times the price he had given for them﻿—had a fallacious idea that if the title of the heir was upset, they would have a chance of regaining possession, or at least of an additional payment for the property.
-
-They formed themselves into a loosely-compacted society to protect their interest. It was remarkable that in England, as in America, no one set up a claim to be the descendant of Arthur Sibbold. The real danger was from America, the land of organisation.
-
-===Chinese===
-这批人中的绝大多数皆微不足道、无足轻重，但亦有一两位身为绅士或商贾、身居不错体面的社会地位。后一类人体面自持，对这片遗产并无半点非分之想的妄求索要，却极喜好揣测推度自己与名噪一时的巴斯克特显赫世系之间可能存在的微茫远亲渊源；更有甚者声称，倘若当真出现某种峰回路转的转机、倘若美洲那帮人的折腾当真结出了切实战果，那就不妨枕戈待旦，好随时准备从中分得一杯羹。
-
-此外，英格兰本土亦至少有三名（3名）冒名顶替的骗徒——皆是不折不扣的市井无赖，借口自称是老罗米·巴斯克特兄长的嫡系子嗣，在各处小酒馆里把那些轻信愚钝的蠢汉哄得团团转，骗得了大碗大碗的美酒与果腹吃食。这伙人手中没有半点捕风捉影的凭据，本该被关进班房牢狱（cell）好好尝尝铁窗滋味。
-
-更有某个吉普赛流浪部落——一支携带着打靶射击棚、旋转木马、西洋镜箱（peepshows）等杂耍行头走南闯北、游历四方的流民家族，为了招揽市井生意、吸引看客光顾，惯于沿途大肆吹嘘宣扬自己正是当年在名噪一时的狼辉地（Wolf’s Glow）历史泽地中定居开埠的那一支部落的亲身同源宗支。
-
-在斯脱明翰及其郊畿周边，亦有若干人士——其父辈或先祖昔日曾将大片地皮出让售予老斯特恩霍尔德·巴斯克特，而今这些地皮的身价已然翻了十倍（10倍），有的甚至较当年出让价暴涨了一千倍（1000倍）——心头存着一种荒唐虚妄的念头：误以为只要继承人的产权被一举推翻，他们便有机可乘重新收回地产所有权，抑或至少能逼得对方为这笔地产额外追加补偿巨款。
-
-他们遂联合组织成了一个结构松散的同盟协会，以图维护自身切身利益。值得玩味的是，无论在英格兰还是在美洲，竟然没有一个人站出来出面主张自己是阿瑟·西博尔德的子嗣。真正的致命威胁，终究来自大洋彼岸的美洲——那个精于严密组织与结社行动的国度。
-
-===Original===
-But in England there was a class of persons who, without possessing any personal interest in the matter, made it their especial business to collect all the “ana” that could be discovered, and gained a livelihood out of their study of the case. More than one private inquiry office in London received large fees from New York clients to make special investigations. The credulity of mankind is exhibited in a striking manner in the support given to these offices. How should they be supposed to be so devotedly attached to the cause of one client? What is to prevent them having fifty, all with the same end, and from selling the information gained from one to the other?
-
-There were men who made it a speciality of their trade to collect all books, pamphlets, pictures, lectures, genealogies, deeds, documents, letters, papers, souvenirs﻿—anything and everything, from Sternhold Baskette’s old hat upwards, that could be twisted into relation with the case.
-
-Those who have never had any leaning towards antiquarian research have no idea of the enormous business done in this way﻿—not only in reference to great cases of this kind, but in reference to matters that would appear to an outsider as absolutely not worth a thought. There is scarcely a scrap of written or printed paper of the last century, or up to within fifty years of the present date, which has not got its value to such a collector, for he knows there will be fools to buy them. Sometimes it happens that an apparently worthless piece of paper or parchment, bought as waste, turns out, under his sharp eye, to be a really awkward thing for some owner of property unless he purchases it.
-
-There were lawyers in a peculiar way of business who did not disdain this species of work, and presently they may cross our path. Such men were in constant communication with people on the other side of the Atlantic, where there is, year by year, an increasing desire manifested to trace out genealogies.
-
-===Chinese===
-然而在英格兰，另有一类特殊人群，自身在这桩遗产中并无半点私人利害牵涉，却专门以搜集这桩案件凡能挖掘出的一切“轶闻遗物”（ana）为能事，靠着潜心钻研该案的细枝末节而谋取生计。伦敦有好几家私家侦探调查所（private inquiry office）收受了纽约客户开出的巨额酬金，专门负责开展专项机密调查。世人之蒙昧轻信，在此类侦探行号所获得的慷慨资助中展露无遗。人们怎能指望他们会对某一个单方主顾竭忠尽智、赤胆相照呢？又有何等力量能阻拦他们同时暗中接纳五十个（50个）抱持同一诉求的委托人，并顺理成章地将从一家手中探听得来的情报转手高价倒卖给另一家呢？
-
-有一批营生之人，将搜集与这桩案件凡能生拉硬扯上干系的古籍、小册子、版画画像、讲座底稿、家谱宗谱、地契契据、法律文书、信札私函、报刊散页、遗存旧物——小至老斯特恩霍尔德·巴斯克特戴过的一顶旧毡帽，大至凡能想见的一切什物——视作其行当的看家行头与专精本领。
-
-那些生平从未涉猎过金石古物考据之风的人，根本无法想象在这类偏门行当中竟能做成何等庞大惊人的买卖——不仅针对此类举世瞩目的大案要案，即便对于在局外人看来根本不值一哂的琐细微末之事亦复如是。上一个世纪（18世纪）乃至距今五十年（50年）以内留下来的片纸只字或印刷散页，在这类古董搜集商眼中几乎没有哪一样是不值钱的宝贝，因为他深知世间绝不乏趋之若鹜的蠢才肯掏大钱收购。有时甚至会出现这等奇事：某张看似一文不值、当作废纸打包收购的残纸或羊皮纸残卷，在这等人毒辣的法眼之下，竟成了一件足以令某位产业主如芒在背、除非自掏腰包花大价钱买下否则寝食难安的要命凶器。
-
-在律师行当里，亦有若干走偏门歪道的法曹人士决不屑于排斥此类见不得光的勾当，过不了多久，他们便会在我们叙述的故事中粉墨登场。这批人同大西洋彼岸（the other side of the Atlantic）的人士保持着密不透风的频繁往来；而在大洋对岸，近年来追根溯源、考订族谱谱系的狂热欲望，正年复一年地与日俱增。
-
-===Original===
-The year in which, in the ordinary course of events, the building societies and the Corporation must relinquish their expired leases was now fast approaching. Some such person as has been described was seized with a brilliant idea, and made haste to advertise it. Why should not all the claimants to the estate meet on the disputed spot at this critical moment? Why should there not be a regular family council, the largest and most important that had ever taken place? The idea was a good one, and spread like wildfire. The newspapers took it up; the American societies thought highly of it. Nothing like a grand demonstration.
-
-The upshot was that Stirmingham began to look forward to the assembling of these would-be monarchs of the city, which was finally, after much discussion, fixed for the next New Year’s Day.
-
-This New Year’s Day was fast approaching, while Marese and Theodore planned.
-
-===Chinese===
-依循天道常理与契约年限，各大营造协会（building societies）与市政当局（the Corporation）依法必须交割放弃其期满届结租约的决定性年份，此刻正步步逼近。前文所述的那类市井能人之中，不知有哪一位突然福至心灵、灵光一现冒出了一个绝妙点子，并急不可耐地大肆登报宣扬。在这一千钧一发的紧要关头，何不召集这片庞大产业的所有各路索赔之徒，齐聚于那片争议纷纭的土地原址之上？何不顺理成章举行一场史无前例、规模最宏阔且至关紧要的正规家族宗亲大会（family council）？此计一出堪称神来之笔，瞬间如野火燎原般传遍四海。各大报章争相转载鼓吹；美洲各社团协会对此推崇备至。世间再没有什么比一场声势浩大的盛大示威（grand demonstration）更能造势扬威的了。
-
-最终的结果便是，整座斯脱明翰城邑开始翘首以盼、静候着这群自命不凡的“准城主”（would-be monarchs）齐聚一堂；经过多番磋商研判，这一盛举最终被一锤定音，择定于来年的元旦（New Year’s Day）隆重举行。
-
-正当马雷斯与西奥多暗中机关算尽之际，这一天元旦佳节已然飞速逼近。
-
-## XIII / 第十三章
-
-===Original===
-The grand family council was to be held at Stirmingham on the coming New Year’s Day. How difficult it is to trace the genesis of an idea! It does not seem to have any regular growth﻿—to begin with a seed and cast out roots, a stem, branches, leaves; it shoots now one way, now this, like those curious creatures revealed by the microscope, or like the germs of fungi. Upon the original thought odd branches are engrafted, accidental circumstances suggest new developments, till at last the full completed idea bears no sort of resemblance to what might have been expected from the embryo.
-
-How the idea was first started neither Marese nor Theodore could tell, nor how it was communicated from one to the other. There is a method of communication which is not dependent upon direct speech; there is a way of talking at a subject without mentioning it. When two clever men’s minds are full of one absorbing topic it does not require formal sentences to convey their conceptions. They did not seem even to actually talk of it, and yet it grew and grew, till it overshadowed them like a vast gloomy mountain.
-
-It would not be just to so much as hint at a latent insanity in these men’s minds, for it would partly absolve them from responsibility, and would dispose their judges to regard their crimes leniently. Certainly no one, if asked to do so, could have pointed out two keener men of the world than these. Yet, somehow, despite one’s reluctance to afford them the shadow of an excuse, there does creep in the conviction that such a ghastly conception could only be formed in a brain lacking the moral organs, if such an expression may be used, in a brain unbalanced with natural human sympathy.
-
-Marese’s father, old Sternhold, had certainly been mad at one period of his career. His mother, Lucia, had exhibited a vanity so overweening, and a temper so intense, that at times it resembled lunacy. It may have been that, along with the mental powers of calculation and invention which distinguished old Romy and Sternhold, Marese had also inherited the mental weakness of Sternhold and Lucia.
-
-===Chinese===
-那场盛大的家族全族大会定于即将来临的元旦在斯脱明翰（Stirmingham）举行。要追溯一个念头的萌生始末，何其艰难！心念的滋生似乎毫无规矩常理可循——它绝非如草木那般由一粒种子破土，而后抽根拔茎、枝繁叶茂；它忽而窜向这一方，忽而探向那一隅，恰似显微镜下显形的奇诡微生物，又如真菌萌发的孢子菌丝。在最初的起心动念之上，又被横生接插上种种离奇的枝桠，机缘巧合的遭际催生出意想不到的新端倪；及至最后，那全然成型的念头，竟与最初胚芽形态所预示的模样大相径庭，浑无半分相似之处。
-
-这个念头最初究竟因何而起，马雷斯（Marese）与西奥多（Theodore）两人谁也说不上来；它又是如何在两人之间心意相通的，同样无人能够道明。世间本就有一种不落言诠的交流方式；有一种毋庸指涉题旨、便已心照不宣的谈话机锋。当两个工于心计之人的脑海都被同一桩令人沉溺入迷的事由彻底占据时，要想传递彼此的意旨，根本毋须藉由整肃规整的言辞。他们甚至似乎从未在嘴边真真切切提及过它半字，然而这念头却在暗中滋长蔓延，直至如同一座庞大阴郁的崇山峻岭，将他们二人笼罩在沉沉阴霾之下。
-
-若是哪怕稍稍影射暗示这两个人脑中潜伏着神智失常之疾，都是有失公允的——盖因这无异于在一定程度上开脱赦免其罪责，并诱使评判他们罪愆的判官对其恶行心生姑息宽宥之念。平心而论，若教人举荐品评，断无任何人能指出比他们二人更精明练达、通晓世故的乱世枭雄。然而不知怎的，尽管人们万般不愿为他们提供哪怕一丝一毫推脱借口，心头却仍不由自主地油然生出一种笃念：如此骇人听闻的阴毒构想，唯有一具缺失了“道德器官”的大脑——倘若允许使用这般字眼的话——唯有一具彻底被剥离了天然人性同情、失去天良平衡的心窍，方能酝酿孕育得出。
-
-马雷斯的生父老斯特恩霍尔德（Sternhold），在其一生的某一时期确曾陷入过疯癫狂乱。他的生母露西娅（Lucia），生前所表露出的虚荣心是如此狂妄膨胀，其性情脾气又是如此偏执暴烈，以致时常与疯魔无异。或许，在承袭了老罗米（Romy）与斯特恩霍尔德那出类拔萃的缜密心计与算计发明之才智禀赋的同时，马雷斯亦不可避免地承袭了斯特恩霍尔德与露西娅身上那隐秘的心智宿疾与精神缺陷。
-
-===Original===
-Theodore had shown a taste for extraordinary studies usually avoided by healthy-minded men. His father, Aurelian, had passed the whole of his time with insane patients, and it is said that too much contact with mad people reacts upon the sane. He had early initiated his son into the mysteries of that sad science of the mind which deals with its deficiencies. The son’s youth had been passed in constant intercourse with those harmless and, so to say, *reasonable* lunatics who are to be met with in the homes and at the dinner-tables of medical men, and whose partial sanity and occasional singular flashes of unnatural intelligence are perhaps more calculated to affect the minds of others than the vagaries of the downright mad.
-
-In one short sentence, this terrible crime, which was looming over Marese and Theodore, was nothing less than the deliberate intention to destroy the whole of the claimants to the estate at once. How it originated it is difficult to imagine, but it did. It might perhaps be partly traced to the injunction in Aurelian’s papers to take the weapons out of the hands of the companies; or partly to the oft-expressed wish of Marese’s, after the Roman emperor, that all the claimants had but one neck, so that he might cut it. The said emperor has much to answer for.
-
-The announced gathering of the claimants at Stirmingham certainly seemed to bring them all within the reach of the fowler’s net, if he could but cast it aright. Marese and Theodore had half-formed ideas of blowing the whole company into the air as they sat at council in the Sternhold Hall on New Year’s Day, something after the fashion of Guy Fawkes, but with a deadlier compound than he had at his disposal﻿—nitroglycerine or dynamite; especially the first might be trusted to do the work much more effectually than gunpowder, which was also more difficult to conceal on account of its bulk.
-
-It will barely be believed that these two men, in the height of the nineteenth century, calmly examined the vault under that famous hall, in order to see if it was fitted for the purpose. This hall or assembly-room had been finished about the time that the agitation commenced over the heir to the estate, just before Sternhold had married, when the Corporation heaped flattery upon him. It had been named after him.
-
-===Chinese===
-西奥多自幼便展现出对种种离经叛道之古怪学问的癖好，而凡心智健全之人向来对这类偏狭异类之学避之唯恐不及。他的父亲奥勒利安（Aurelian）毕生都在与精神错乱的疯癫病患打交道，而坊间向来有云：同疯子过从甚密，终将反噬波及心智健全者的神思。他早早便将儿子领入了那门专门剖析心智缺陷、令人心碎悲凉的精魂之学之奥秘殿堂。这位年轻人的少年青葱岁月，都是在同那些栖身于医家府邸、围坐于医师餐桌旁的无害疯人——或谓之“通情达理”的疯汉（*reasonable* lunatics）——朝夕相处打交道中度过的；这些病患残存的半截理智，以及偶尔自眼底迸射出的非同寻常之乖戾才智火花，相比于彻头彻尾彻底发狂之徒的狂暴怪行，或许更易在潜移默化中撼动侵蚀旁人的神智。
-
-一言以蔽之，那笼罩在马雷斯与西奥多头顶的滔天罪行，绝非旁的事物，而正是处心积虑企图毕其功于一役，将这片庞大产业的所有索赔人悉数一举消灭干净。这一阴谋究竟由何而生实难凭空臆测，但它确确实实萌生了。它或许部分可追溯至奥勒利安生前遗稿手记中那句“务必剥夺各大营造公司手中武器”的训诫；抑或部分源自马雷斯效仿那位罗马皇帝（Roman emperor）屡屡挂在嘴边的阴鸷毒愿——巴不得全天下的索赔人共长着一个脖子，好教他一刀尽数斩断。那位荒淫暴虐的古罗马皇帝，当真种下了深重难赎的罪孽遗祸！
-
-索赔人群体即将在斯脱明翰聚首集结的通告，委实仿若将猎物全数送入了捕鸟人的罗网笼罩范围之内——端看猎手能否将大网撒得妥帖得当。马雷斯与西奥多脑中曾隐约勾勒出一个大致的雏形设想：待到元旦那天全体索赔人在斯特恩霍尔德大厅（Sternhold Hall）安坐开会之际，将整座大厅内的一干人等一并炸上半空，其作派颇有些效仿当年盖伊·福克斯（Guy Fawkes）刺杀阴谋的遗风，只是换用了威力远比当年福克斯所掌握的更加致命之烈性混合物——硝化甘油（nitroglycerine）或达纳炸药（dynamite）；特别是前者，其破坏效力被寄予厚望，远较笨重膨大、因体积极难隐匿掩藏的传统黑火药来得迅猛凌厉。
-
-令人难以置信的是，在十九世纪（19世纪）文明鼎盛的高峰期，这两个人（2人）竟然面不改色、气定神闲地亲自前去细细踏勘那座名闻遐迩的大厅底下的地窖暗室，以查验其结构是否合乎爆破之用。这座宏伟的大厅兼集会礼堂，竣工落成于围绕庄园产业继承人掀起轩然大波的那段岁月，恰在斯特恩霍尔德迎娶娇妻之前、斯脱明翰市政公会（Corporation）对他百般谄媚奉承之时；它亦顺理成章以他的大名冠名命名。
-
-===Original===
-It was a fine room, not too large, and yet of sufficient size to seat an audience. The object was to afford a concert-room for dramatic and theatrical performances, and also for balls. As the site was valuable, and every particle of space had to be utilised in the centre of this mighty city, it had been built over vaults, which were intended for bonded warehouses; but partly on account of the high rent asked, and partly because of the dampness of the cellars﻿—the site was the very centre of the old Swamp﻿—had never been occupied. The access was bad, and there was no place for a display or advertisement, which was another reason why the cellars had not let. There was a certain amount of propriety in holding what was to be called “The Grand Centennial Family Council” in this hall, built upon the centre of the ancient Swamp, and named after the founder of the city.
-
-Marese and Theodore, in disguise, examined the vaults, under the pretence of being agents for London merchants desirous of opening business in Stirmingham. There was hardly any necessity for this precaution, for it was so many years since they had openly resided in the place that few would have recognised them.
-
-To their great surprise, these vaults, whose gloomy darkness they explored by the light of lanterns, extended in one vast cavern, under the whole of the hall. Instead of a series of cellars, there was one huge cavern. This was occasioned by the flooring not being supported upon brick arches, as would have been architecturally preferable, but upon timber posts, or pillars. The place had, in fact, been put up hastily, and the vaults were never completed. The timber pillars were placed in regular order, and it had been intended to build brick partitions; but as no one seemed to care to occupy the cellars, this had never been done. The floor was extremely damp, and the whole appearance of the place repulsive. Snails, toads, and slimy reptiles crawled about, and this under the very stage above, upon which music, song, and dance were wont to enliven the gay hearts of the audiences.
-
-One great obstacle to the idea of blowing up the place was the height of these timber posts, which was full eighteen feet, so that the roof of the vault was high over head, and any explosives, to produce the full effect, would have to be piled up on casks or stands. Then the hall was larger than they had supposed, and it was apparent that the coming council would occupy but a portion of it, and perhaps change that portion now and then, so that it would be uncertain where to place the nitroglycerine.
-
-The idea, looked at from a distance and in the abstract, seemed feasible enough; but when they came to face the physical difficulties, it was found to be hard of realisation. There was the danger of getting the explosives into the place, the danger of detection, and, finally, the chance of an accident hoisting the engineer with his own petard, especially at that time of the year when nitroglycerine was notoriously dangerous on account of the crystals which cold formed upon its surface, and the least jar or shake was sufficient to cause an explosion. Obviously, the plan was a cumbrous one, and without hesitation it was abandoned.
-
-===Chinese===
-那是一座体面讲究的大厅，格局既不过分庞大，又足以容纳可观的满堂听众坐席。其营建初衷乃是充当举办戏剧演艺的音乐礼堂，同时亦可承办华丽舞会。鉴于地皮寸土寸金，在这座庞大都会的核心繁华腹地，每一寸方寸之地都必须利用殆尽，整座大厦遂起造在成片的地窖拱顶暗室之上，原本意图用作保税仓库；然而一方面因其租金索价过昂，另一方面则由于地窖潮气过甚——盖因其地基恰好正处于昔日老泽地（Swamp）的最核心腹地——这些地下储室竟自始至终未曾有人承租进驻过。出入通道闭塞险仄，外围又全无陈列招徕或张贴广告之所，此乃地窖长年无法招租出赁的另一重由头。在这座起造在古老泽地核心、以城市鼻祖名讳冠名的大厅之中，举办这场所谓“百年家族全族大会”（The Grand Centennial Family Council），倒也颇具某种冥冥契合的历史戏剧性与得体意味。
-
-马雷斯与西奥多乔装改扮，谎称是受托于急欲在斯脱明翰拓展商务的伦敦商贾掮客，深入地下暗室实地踏勘。其实这般防备周章实属多此一举，盖因距他们公开在此地抛头露面定居已有数十年载，满城上下能辨识出他们真容面目者早已寥寥无几。
-
-然而令他们大为惊愕的是，借着提灯的幽微光晕摸索探查，这片阴森幽暗的地下暗室，竟在整座大厅底部绵延贯通成一整片巨大的深邃洞窟。映入眼帘的并非错落排布的一间间单体地窖，而是一整座庞然巨窟。造成这一景象的根由，在于其承重地板并未如建筑规范所推崇的那般由坚实砖石拱券支撑，反倒全凭一根根粗大木柱立柱撑起。实际上，整处建筑当年系匆促草草抢建而成，地下暗室工程自始至终未曾真正竣成。木柱排布尚算井然有序，原先的图纸亦曾设想砌起砖石隔墙；然而由于从无任何主顾乐意问津入驻地窖，这项隔断工序便被长久搁置、从未付诸实施。地表极度泥泞潮湿，整座地窟的气象景象令人作呕生厌。蜗牛、癞蛤蟆以及黏糊糊的爬虫在阴湿角落四处蠕动爬行——而这一切偏偏就发生在上层正上方那座平日里丝竹歌管回荡、曼舞翩跹、供台下欢宴看客怡情悦性的华美舞台正下方。
-
-将整座大厅炸为齑粉的设想所面临的一大棘手障碍，正是那些粗大木柱的惊人高度——足足有整整十八英尺（18英尺）之巨，以致地窖顶部的楼板穹顶高悬在头顶极高之处；若要使爆破物发挥出万全摧毁之威力，便必须将炸药堆叠高置于木桶或支架托台之上。况且大厅实际规制远比他们预想的空旷宽阔，显而易见，即将召开的全族大会顶多只能占据其中的一部分地界，甚至在议程中还可能随时挪移更动会场落座方位，这便使得硝化甘油究竟安放于何处方位变得悬而未决、难以拿捏。
-
-炸毁大厅的设想，若是远远观望、仅凭抽象悬想揣摩，看似甚为切实可行；然而一旦正面直视具体的物理现实障碍，便立时发觉其极难落到实处。这里不仅横亘着将巨量爆炸物暗中偷运潜入地窟的凶险，存在着被人撞破察觉的败露危机，更有可能在操作不慎时导致工匠作法自毙、引火烧身——特别是正值一年之中隆冬岁末的时节，硝化甘油在严寒低温下表面会凝结出析出晶体，其极度敏感危险乃是人尽皆知，哪怕最微小的震动磕碰或轻微颠簸，都足以骤然引爆一场毁天灭地的毁灭性大爆炸。显而易见，此计委实笨重拙劣、后患无穷，两人遂毫不犹豫将其断然摒弃。
-
-===Original===
-But the main idea, that of getting rid of the claimants at one blow, was not abandoned; it grew and grew, and occupied their minds day and night. At last the thought of transferring the Guy Fawkes expedient from the land to the ocean, which, once the deed was successfully accomplished, would tell no tale, occurred to them.
-
-The claimants must come over on shipboard, if only they could be got into one or even two ships; and if these vessels sank upon the voyage suddenly without a warning! This was certainly much safer for the conspirators, as no trace would be left, and it was surer of success, because in the hall some of the victims might escape﻿—at sea they could scarcely do so. They ran over in their minds the various methods of scuttling ships which have been invented from time to time.
-
-There was the good old simple plan of boring holes in the bottom with augurs. There was the devilish coal-shell. A box painted to resemble coal, but really containing powder, was thrown among the coal, and when placed in the furnace blew up the boiler, and destroyed the ship. There was the ship-rat﻿—a contrivance by which the very motion of the vessel caused an augur in a box to bore its way through, and so cause a leak. Some benevolent socialists, anxious for the welfare of man, had also promulgated a notion of exploding nitroglycerine by clockwork, arranged to go so long, and set to act just as the vessel was farthest from land.
-
-But all these seemed to Marese and Theodore clumsy, risky, and, what was worse, uncertain of operation. It was reserved for Marese to suggest the deadliest of all destructive engines, and he arrived at its conception in this way. He had, as it were, a double mind. He was liable to flashes of inspiration﻿—such as it was﻿—to sudden ideas which shot through him without endeavour. He had also the power of concentrating his thoughts, and bringing the regular forms of logic to his assistance. But this latter method he could only practise with the aid of pen and ink; and it was his constant habit, whenever contemplating an important step, such as a coup upon the Exchange, to write out his plans in a regular sequence, just as he wished them to take place.
-
-This written guide he corrected and enlarged until it seemed beyond any further improvement; and then shutting his eyes to all consequences, resolutely avoiding those secret promptings which suggest that something has been left undone, he was accustomed to rush at the matter in hand, and dispose of it with bold, unhesitating strokes. This method certainly had its advantages, but it had also the disadvantage that if by any accident his notes fell into other hands, he was lost.
-
-===Chinese===
-然而那根本的核心图谋——将全体索赔人一网打尽、一举斩草除根之意图——却绝未被放弃；这恶念反而愈演愈烈、日益膨胀，昼夜不息地萦绕纠缠在他们心头。终于，将盖伊·福克斯（Guy Fawkes）式的阴谋毒计从陆地乾坤挪移至浩瀚汪洋之上的奇想，猝然浮现在他们的脑际——盖因在怒海狂涛之上，一旦得手成事，大洋便将吞没一切，死无对证，绝不会走漏半点风声。
-
-这帮索赔人必得远涉重洋搭乘轮船归来，只要能把他们集中驱赶上一艘乃至两艘海船；倘若这些轮船在航程之中，毫无征兆、猝不及防地突然沉没海底！对密谋策划者而言，这委实要安全稳妥得多，因其绝不会在世间遗留任何蛛丝马迹；且此计的得手把握更是万无一失——盖因若在大厅爆破，受害者尚有侥幸夺门脱逃之可能，而一旦置身茫茫大海，他们便插翅难飞、断无生还幸免之理。他们在脑海中迅速盘点梳理着古往今来所发明出的种种弄沉凿沉船只的手段伎俩。
-
-其一，乃是沿用老一套的朴素法子：用螺旋钻在船底暗中钻凿大窟窿。其二，则有那恶毒的“煤块炸弹”（coal-shell）——将一只伪装涂绘成黑煤块模样的铁盒，内里实则装满火药，混杂抛掷在燃煤堆中，一旦被司炉工铲入焚火熔炉，便会瞬间引爆蒸汽锅炉，将整艘轮船炸得粉身碎骨。其三，还有所谓的“破船鼠”（ship-rat）机关装置——利用船身在波涛中的自身晃动颠簸作为动力，驱使暗盒中的钻头一点点钻透船壳，从而引发渗水漏水。某些满口忧国忧民、声称时刻挂怀人类福祉的“仁爱”社会主义狂徒（benevolent socialists），亦曾大肆鼓吹宣扬过一套利用定时发条钟表机关引爆硝化甘油的设想：精密设定其走时运转周长，专候海船航行至距大陆陆地最遥远偏僻的海域时，恰好触发猛烈爆炸。
-
-然而在马雷斯与西奥多看来，凡此种种手段无不显得笨拙拖沓、行险侥幸，更要命的是，其实际成效变数极大、吉凶难卜。冥冥之中注定要由马雷斯来提出那最具毁灭性、最致命的杀戮机关；而他是透过如下这番心路历程，最终酝酿参透出这一构想的。可以说，他生就一具双重特质的心智：一方面，他极易萌发某种所谓的灵光乍现——那些不假思索、毫无征兆便洞穿其脑海的突兀奇想；另一方面，他亦具备高度凝聚意念、借助严密正统的逻辑程式来为自己运筹帷幄的过人本领。然而后一种功夫，他唯有在纸笔墨水的铺陈襄助之下方能挥洒自如；每逢他在脑海中酝酿某项重大机谋——诸如在证券交易所（Exchange）翻云覆雨策划一场吞并突袭之际——他向来习惯按部就班将自己的全盘图谋按照心中预期的演进秩序，逐条逐款写成明细规程。
-
-对这份亲笔落墨的行动纲领，他会反复推敲修正、添枝加叶，直至自认臻于至善、再无任何完善余地；随后，他便会对其引发的全部恶果闭目塞听，坚决压抑排斥心头泛起的种种暗示犹有缺漏的隐秘悸动，以一往无前的决绝姿态扑向眼前的实务，以大刀阔斧、毫不迟疑的雷霆手段将事情料理干净。这种做派固然有其无可比拟的得力之处，却亦隐藏着致命的软肋弊端——倘若偶有闪失、致使他的手稿笔录不幸落入他人之手，他便必将万劫不复。
-
-===Original===
-Nevertheless, after thinking and thinking in vain over this great problem, and failing of any very brilliant flash of intelligence, Marese at last resorted to his favourite system, and sought the solution by the aid of pen and ink. First he wrote at the top of his rough draft﻿—
-
-“What is it that I desire? Define it. Definition: to destroy the claimants. Who are the claimants? A body of men. How is a body of men to be destroyed? In the same way as a single person. How is man destroyed? By the knife, by bullets, by explosives, by garotting, by fire, by water, by poison, narcotics.”
-
-Such were his rough premises. Then he laid the pen down and thought. Why not set the vessels these men were coming over in on fire? That at first seemed to him a most feasible plan, far superior to the uncertain action of explosives. It required some arrangement, which he felt confident the scientific knowledge of Theodore could easily supply, to cause the flames to break out at the proper moment.
-
-===Chinese===
-然而，在就这一天大难题苦思冥想却劳而无功、迟迟未见任何惊艳绝伦的智巧灵光破空而至之后，马雷斯终于再度求助于自己平生最心仪的行事套路，试图借助笔墨之助探求破局之道。首先，他在草案底稿的顶端落笔写道——
-
-“我所企求者为何？下定义。定义：除尽索赔人。索赔人为何？一群肉体凡胎。一群肉体凡胎当如何消灭？与消灭孤身一人之法别无二致。凡人当如何被毁灭？藉由利刃，藉由枪弹，藉由爆炸，藉由绞杀，藉由烈火，藉由溺水，藉由剧毒、麻醉之剂。”
-
-此乃他初步勾勒的大致前提纲目。随后他搁下鹅毛笔，陷入沉思。何不干脆将这帮贼子渡海搭乘的船只付之一炬？初看起来，这在他心中似乎算得上一条最为切实可行的妙计，远比成败悬于一线、效力莫测的爆炸机关胜强百倍。此计唯独需要某种巧妙安排，以便教烈焰在恰当的既定时刻骤然爆发展开，而他深信以西奥多的渊博格致科学造诣，要想谋划出这等机关自是探囊取物。
-
-===Original===
-He began to grow enraptured with it. It seemed so easy and sure. Then, picturing in his mind the vessel sinking, the thought occurred to him that if the risk was to be run, something might as well be got out of it. Why not put a cargo on board insured far beyond its value, and so kill two birds with one stone?
-
-At one blow to destroy his enemies and fill his own pockets was superb triumph! He called Theodore and explained the idea to him. Theodore was struck with it﻿—especially with the notion of making a profit out of the risk. He was, however, considerably opposed to the insurance dodge, on the ground that it had been tried so often, and people had got so keen that it was ten to one if some suspicion did not arise, especially when it was seen what an object it would be to Marese to secure the destruction of the passengers. Some other plan must be adopted. Suppose, for instance, they took Marese’s yacht and followed the vessel, and after its partial destruction, if they could secure only partial destruction, put in a claim for salvage. To do this they must encounter serious difficulties, but it would be far less risky.
-
-Marese wished to know what substances they could employ to produce a fire which could not be extinguished without some special chemical composition. Theodore produced a series of manuscript volumes containing the notes which he had accumulated during his long and curious studies. He turned them over one by one, extracting such information as appeared applicable to their purpose, while Marese, waiting for his friend’s reply, amused himself by reading pieces here and there. It was while thus employed that the devilish means by which their end could be obtained occurred to him.
-
-===Chinese===
-他渐渐对此计如痴如醉、心醉神迷。这看起来是如此轻而易举、稳操胜券。紧接着，当脑海中浮现出轮船缓缓沉入汪洋的惨烈图景时，他又猝然闪过一个念头：既然横竖要冒这等泼天大险，何不顺手牵羊从中大捞一笔好处？何不在船上暗中装载一批投保保额远远凌驾于实际货值之上的虚高货物，从而落得个一石二鸟的美事？
-
-一举除尽心头大患宿敌，同时又教自家腰包鼓鼓囊囊，委实堪称无上辉煌的完胜大捷！他当即将西奥多唤至跟前，将全盘打算和盘托出。西奥多闻之亦大受触动——尤其对在这等奇险中大发横财的构想拍案叫绝。然而，他却对那套骗保的花招深表异议与反对，盖因这类骗保伎俩已被世人玩弄过滥，承保人与公众的嗅觉早已变得敏锐如鹰，十有八九（十之八九）必会招致严查生疑，尤其是一旦外人察觉出确保船上乘客同归于尽对马雷斯而言具有何等巨大的切身利益动机时，更是欲盖弥彰。因此，必须另辟蹊径采纳旁策。比方说，倘若他们驾驶马雷斯的私人游艇一路尾随该船，待其遭受部分损毁之后——前提是他们能确保其仅仅遭受局部破坏——便以施救者的身份登船主张海难救助打捞酬金（salvage）。实行此策虽说必须克服种种棘手难题，但其招致败露的风险却要微乎其微得多。
-
-马雷斯意欲探明，他们究竟能动用何种特异物质来引燃一场非有特殊化学配方制剂便断难扑灭的熊熊烈火。西奥多随即捧出了一整套厚重的卷帙手稿，内里尽数收录着他在漫长而古怪的涉猎研习中日积月累积攒下的心得笔记。他逐卷逐页翻阅检视，从中摘录出看似合乎他们图谋的门道信息；而马雷斯在一旁静候友人的回音之际，亦百无聊赖地随手翻阅着零碎篇章自娱消遣。正是在这般漫不经心的翻阅之间，那足以教他们如愿以偿达成阴险目的之恶魔伎俩，猝然如毒蛇般窜入了他的心坎。
-
-## XIV / 第十四章
-
-===Original===
-He happened to light on a volume of notes made upon the remarkable properties of gases. They began with a description of those curious caves and even meadows abroad wherein no animal can live, and the place is strewn with the bones of birds and beasts who have incautiously entered the infected circle. This effect was proved to proceed from a vapour which rose up from the earth, and was no sooner breathed than it produced asphyxiation. Animals who inhaled it fell as if shot, so sudden was the action.
-
-Gases as deleterious were often generated in wells, caves, and confined places, such as the huge tuns or casks used by brewers to keep their beer in, and which had often proved fatal to the men who attempted to scour them out.
-
-Theodore believed that the cold shiver which some persons affected to feel upon entering a churchyard and passing over the graves of the dead, was caused by the presence of a gas in small quantities, evolved from the decaying remains beneath the feet. Then there were gases which upon inhalation caused a profound slumber; others which had precisely an opposite result, and made the patient lively and brisk; and others which rendered the person who took them perfectly insensible to surgical operations.
-
-===Chinese===
-他恰巧翻到了一册专记各类气体奇异特性的笔记。开篇便描述了异邦那些奇诡的溶洞乃至草甸——在那等地方，没有任何飞禽走兽能够存活，但凡有禽兽不慎踏入那受毒气笼罩的禁区，周遭便会遍布它们的累累白骨。事实证明，这种致命的现象源自地底蒸腾升起的一种毒雾，呼吸之间便能令人窒息而亡。吸入这毒气的牲畜动物宛如中弹一般应声倒地，其发作之迅猛暴烈，实是匪夷所思。
-
-性质同样阴险恶劣的气体，亦往往滋生于水井、地穴以及逼仄封闭之处；诸如酿酒商用来贮存啤酒的巨型大桶与酒桶内部，往往就潜藏着这种毒气，那些试图钻入桶中洗刷清理的雇工，便屡屡因此命丧黄泉。
-
-西奥多（Theodore）向来坚信，某些人在步入教堂墓园、踏过死者坟茔时自称感受到的那种透骨寒战，实际上正是由于脚下腐烂遗骸释放出的微量气体所致。此外，书中还记载了另一些气体：有的吸入后会令人陷入深沉沉眠；有的功效恰恰相反，能使人顿感精神抖擞、兴奋异常；更有一些气体，能让人在接受外科手术时全然失去知觉，感觉不到丝毫痛楚。
-
-===Original===
-Marese, a man who had never paid the least regard to science, was deeply struck with these facts, with which the veriest tyro in chemistry is well acquainted. But he did what no tyro or even advanced student would perhaps have done﻿—he applied his discovery﻿—for so it was to him﻿—to his own circumstances.
-
-There are, says Bacon, three modes of reading﻿—one to pass away an idle hour, one to acquire a knowledge of a subject, and the third and the most advantageous method is always to keep your own ends in view, and to apply everything to your object.
-
-In these gases Marese found his desideratum. His engine of destruction burst upon his mind, as it were, complete in a moment. Some such poisonous gas should be shipped on board these vessels, closely confined in a box or other receptacle, and at the proper moment liberated, to spread throughout the steamer a subtle vapour which no man could see coming, and against which strength, skill, and discipline would be perfectly powerless.
-
-===Chinese===
-马雷斯（Marese）向来对科学不屑一顾、从未投以半点关注，如今面对这些即便在化学初学者眼中也不过是常识的事实，却深受震撼。然而，他却做出了任何初学者乃至高阶门生都绝不会去想的举动——他将自己的这项“新发现”（对他而言确如石破天惊的创见）直接套用到了自身的现实处境之中。
-
-培根（Bacon）曾言，读书之法有三（3 种读书之法）：其一为消磨闲暇时光，其二为获取一门学问之知，而第三种亦是最具实效的法门，乃是时刻紧扣自身的图谋，将所读所见的一切皆化为达成目的之利器。
-
-马雷斯在这些毒气中找到了自己梦寐以求的利器。他的毁灭性机关仿佛在一瞬间便完整地在他脑海中成型了。只要将某种这等毒性气体装上那些轮船，严密封闭在木箱或其他容器之中，并在恰当的关头将其释放，使这一股隐秘无形的毒烟弥漫整艘蒸汽客轮；面对这种来无影去无踪的剧毒蒸汽，任凭船员孔武有力、技艺精湛还是纪律森严，都将全然无能为力。
-
-===Original===
-Theodore, looking up, saw a change upon Marese’s countenance, and immediately knew that something had occurred to him. The heir was pale as death; his own conception, so ghastly and treacherous, filled him with a nameless horror at the same moment that he never hesitated in his purpose.
-
-After a while he took up a pen and added to his already written premises the conclusion﻿—his idea in a few brief sentences﻿—and handed it to Theodore. He left it to Theodore to select the gas, and to arrange the mechanical details. He had sown the seed, the other must patiently tend it. And the other did patiently tend it; and this is what it grew to.
-
-The name of the gas which Theodore at last, after much thought, fixed upon shall not be here disclosed; for although it is well-known to chemists, and anyone who can read could easily find it, there is no knowing what imitations might not spring up if they were aware of the means being so ready at hand.
-
-===Chinese===
-西奥多抬起头来，瞥见马雷斯脸上的神色陡变，立时明白他定是心生毒计。这位继承人的面色惨白如纸；他自己构想出的阴谋是如此阴森险恶，以至于在让他内心涌起一股无名惊骇的同时，却丝毫未曾动摇他那势在必得的决意。
-
-过了片刻，他提笔在先前写下的前提推导之下添补了结论——用几句简短的话勾勒出了他的构想——随后递给了西奥多。至于具体选用何种气体、如何安排机械结构等细节，他全权交由西奥多去定夺操办。他已然播下了罪恶的种子，后者则须耐心地悉心培植。而后者也确实耐着性子精心照料了；这颗种子最终竟演变成了如下的恶果。
-
-西奥多在几经深思熟虑后最终选定的那种气体的名称，在此恕不披露；盖因该物虽为化学家所熟知，凡识文断字之人亦唾手可寻，然而一旦世人得知这等杀人手段竟如此唾手可得，谁也难以预料会引发何等可怕的效尤之风。
-
-===Original===
-Though suicide is such a simple and obvious expedient in difficulties, yet there are scores who do not commit it because they never think of it. If some kind friend suggested the pistol or the knife they would at once employ it.
-
-Gas had one property which rendered it peculiarly fitted for the purpose in view. Being elastic, it could be compressed to a great extent, and thus an immense volume might be contained in a small compass. Therefore the case or receptacle to hold the vapour poison need not be of large dimensions; and this was a matter of some importance.
-
-The gas chosen was not in any way explosive; on the contrary, it had the property of extinguishing any light which was placed in it﻿—there was thus no danger of any accidental circumstance causing an explosion at an awkward moment. It was absolutely safe﻿—the operator ran no risk, provided always that he did not inhale the vapour.
-
-===Chinese===
-尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人（数十乃至成百之人）未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
-
-气体具备一种特性，使其极其切合眼下的图谋。因其具有膨胀弹性，能够被极度压缩，从而得以将极其庞大体积的气体容纳进极狭小的空间内。因此，盛装毒气的箱匣或容器全然无需做得体积庞大；而在这一计谋中，这一点可谓至关重要。
-
-所选定的这种气体绝无丝毫爆炸危险；恰恰相反，它甚至具有扑灭置于其中的一切明火的特性——如此一来，便断无因意外变故而在尴尬节骨眼上引发走火爆炸的风险。它安全绝顶——操弄之人只要始终确保自己不吸入该毒气，便绝无任何凶险可言。
-
-===Original===
-Theodore sketched out a case about three feet square, which was to be formed of an outer box of deal, and an inner skin of thin iron. Into this case, which would be tolerably strong, he proposed to pump a vast volume of gas, taking care that the pressure should not exceed the power of the box to withstand. The aperture through which it had been pumped was then to be hermetically sealed with molten lead.
-
-The greatest difficulty was to provide for the escape of the devilish vapour at the proper moment; and this caused the projectors much reflection. Clockwork was objectionable; it was liable to injury from jars and shakes. Cases of this character, which looked strong and substantial, and would be placed in the hold, would be certain to receive the roughest of usage.
-
-At one time he conceived the idea of relying upon the cupidity of the seamen. It was suspected that many of the accidents which had taken place at sea, and caused the destruction of hundreds by fire, had arisen through dishonest seamen or employees on board going at night with a candle into the compartment where valuable goods were stowed, and dropping sparks.
-
-===Chinese===
-西奥多草拟出了一个约三英尺见方（约 3 英尺见方）的木箱草图，外层采用松木板制成，内衬一层薄铁皮。他打算向这只坚固度尚称可观的箱体内泵入大量压缩毒气，同时严密把控气压，确保其不超过箱体所能承受的极限。待毒气充注完毕后，充气孔将用熔融的铅液进行严密的气密熔封。
-
-最棘手的难处，在于如何确保这股魔鬼般的毒烟能在恰当的时机自动逸出；这一难题令两位阴谋策划者煞费苦心。钟表发条机械装置并不可取，盖因其极易受颠簸与震荡而损坏。像这等外观坚实沉重、注定要置于船舱底部的箱匣，在装卸运输中必然会遭受最为粗暴野蛮的磕碰颠簸。
-
-他曾一度萌生过利用船员贪婪之心的念头。人们向来怀疑，海上屡屡发生的许多重大海难事故、并导致数以百计之人（数百人）葬身火海的惨剧，皆因船上那些心术不正的水手或雇工在深夜私携蜡烛潜入贵重货物存放舱室窃密、不慎掉落火星所致。
-
-===Original===
-Why not utilise this propensity? Mark the case “watches,” “jewellery,” or “bullion,” cause it to be surrounded with a certain amount of mystery and precaution enough to engender suspicion; and leave the rest to the chisel and drill of the would-be thief.
-
-But this, though clever, was too uncertain. Another idea which occurred to him was to have a wooden case only, but a strong one, and to confine in a small hole prepared for the purpose one of the boring insects, which in a certain time would be sure to eat its way through and leave an aperture.
-
-This, too, was more ingenious than practicable. He was delayed for a time. Accident solved the difficulty. Passing through the streets, he was stopped by a crowd which had collected around a quack doctor.
-
-===Chinese===
-何不善加利用这种劣根性？只需在箱体上赫然标上“钟表”、“珠宝”或“金条”字样，并故意营造出某种神秘戒备的氛围以诱发疑窦，剩下的勾当便尽可交给那心怀叵测的窃贼手中的凿子与手钻了。
-
-然而此计虽称精巧，变数却实在太大。随后他又生一计，打算单用一只坚实的纯木箱，并在预先特制的狭小孔穴内囚入一只钻木害虫，料定它在特定时限内必定能蛀穿木板，留下一处通气孔洞。
-
-然而此计同样是机巧有余而行之不易。他的研制由此一度搁浅。最终却是一场偶遇化解了僵局。一日穿行于街市时，他被聚集在一个江湖郎中周围的喧闹人群拦住了去路。
-
-===Original===
-“See,” cried the vendor of patent vegetable pills, “here is the horrid stuff the allopathists, the doctors and physicians sell to you at high prices. Here is a common drug used by them in this phial. I will pour some of the liquid upon the hard stone pavement﻿—just see how it acts upon the granite, and then guess how your wretched stomachs must be abused.”
-
-He poured it on the stone﻿—the crowd pressed forward, and saw it eat a hole. “Aquafortis,” thought Theodore, and the idea was his﻿—aquafortis was the agent he wanted.
-
-He passed on, and left the crowd thoroughly convinced of the tricks played by the medical faculty, and purchasing largely of the vegetable pills. Theodore had found a substance which would eat through his iron and wood cases, and leave an aperture﻿—a substance, too, whose action was equal, and could be regulated to a sufficiently accurate extent.
-
-===Chinese===
-“诸位且看！”兜售秘方草药丸的小贩高声叫嚷道，“这便是那些自命正统的对抗疗法大夫、名医郎中们高价兜售给你们的腌臜毒物！这小药瓶里装的，就是他们惯用的一种寻常药物。我且将少许药水倾倒在这坚硬的石阶路面上——大伙儿且瞧瞧它是如何腐蚀花岗岩的，然后再想想你们那可怜的肠胃该遭受何等摧残折磨吧！”
-
-他将药液倒在石面上——人群争相涌上前去，眼睁睁看着石面被蚀穿了一个窟窿。“强水（Aquafortis，硝酸）！”西奥多心中暗道，刹那间灵光一闪——强水正正是他苦苦寻觅的绝佳媒介。
-
-他随即抽身前行，撇下那群对正统医界骗术深信不疑、正争先恐后大量抢购草药丸的愚民。西奥多终于找到了一种既能蚀穿铁皮又能咬透木箱、留下逸气孔口的物质——而且这种物质的腐蚀速率稳定均匀，完全能够被调控得相当精确。
-
-===Original===
-Upon reflection, however, and after making several experiments, he did not employ ordinary aquafortis, but another acid equally powerful, and which was still more regular in its action. He tried the experiment time after time, till at last he obtained the proper strength, and fixed the requisite amount of acid to eat through a given thickness of iron and wood in a certain time. He repeated the experiment till he was absolutely certain of the result.
-
-The plan had now grown delightfully clear and well-defined﻿—the infernal machine became of the simplest construction. All that had to be done was to place the acid in the case confined in a small and very thin copper vessel (lined with an enamel to resist it), which was to be screwed to one side of the case, then pump the gas in, hermetically seal it, heave the whole thing on board the steamer, and leave it to work its way. Delightfully simple!
-
-===Chinese===
-然而在深思熟虑并经过数度试验之后，他并未采用普通的强水（硝酸），而是选用了另一种同样烈性且腐蚀作用更为平稳匀速的强酸。他一次又一次地反复试验，直至最终调配出了恰当的浓度，并精确厘定了在特定时限内蚀穿既定厚度的铁皮与木板所需的酸液分量。他反反复复验证这一实验，直到对预期结果拥有了百分之百的绝对把握。
-
-如今整个计划已然变得清晰剔透、纲举目张——这具阴险绝伦的地狱机器在构造上也变得极其简洁明了。所需做的全部工序，不过是将强酸注入装于箱内的一只极薄的微型铜制容器中（内壁涂有一层耐酸搪瓷保护），将其用螺丝紧固在箱壁一侧，随后泵入高压毒气，严密熔封，合力搬上轮船，任由其自行发挥销蚀作用。简直简便得令人拍案叫绝！
-
-===Original===
-He called Marese to look over his drawings, and to witness his experiments with the acid. Marese was enchanted; his confidence in Theodore’s scientific resources was confirmed. There was, however, one question he asked﻿—Was the gas so strong and so poisonous that the small quantity confined in a case three feet square would destroy a whole ship’s company? Would not the gas escape, rise up, and dissipate itself through the portholes, up the hatchways, and be further weakened by the breezes that blew and caused draught in various places between decks? These ocean steamers were very roomy.
-
-Theodore was delighted to have an opportunity of explaining the properties and nature of the vapour to his friend. The peculiarity of this gas was that, although an invisible fluid, it was extremely heavy﻿—it was heavier far than atmospheric air. He easily proved that a gas might be heavier than air by a well-known experiment with a vapour (not the one to be used in this case) which he poured out of a glass phial over a candle. The invisible gas descended and extinguished the candle; There was not the slightest chance of the poison-vapour escaping quickly through ports or up hatchways. It would, as it were, cling to the vessel. The pressure inside the case would cause it to issue rapidly from the aperture eaten out by the acid. It would then diffuse itself laterally, and gradually penetrate into every crevice and corner of the ship. The effect would be that one by one every person on board would inhale it, and in an instant, let the quantity breathed be never so small, down he would drop, or grow rigid as he sat﻿—unconscious was the word Theodore used as an euphemism for death. He did not mention another effect it would have, lest the horror of it should cause even Marese to falter.
-
-===Chinese===
-他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧烈猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
-
-西奥多十分欣喜能有此良机向友人阐述这股毒烟的物理特质与本性。这种气体的奇特之处在于，它虽是一种肉眼难辨的流体，比重却异乎寻常之大——远远重于周围的大气。他借用一项众所周知的实验，轻而易举地证明了气体确实可以重于空气：他将玻璃小药瓶中的某种气体（并非实战中准备使用的那种）倾倒在点燃的蜡烛上方。只见那股看不见的气体沉沉下坠，瞬间扑灭了烛火；因此，毒气决无可能通过舷窗或沿着舱口迅速逃逸。它会如附骨之疽般紧紧依附在船体内部。箱内的巨大气压会驱使它从被强酸蚀穿的孔穴中急剧喷涌而出。随后，它将沿水平方向徐徐扩散，逐步渗透进全船的每一个缝隙与角落。其结果便是，全船人员将一个接一个地吸入毒气，哪怕吸入的分量微乎其微，也会在刹那之间应声倒地，或是当场僵死在座椅之上——西奥多在措辞时委婉地用了“失去知觉”一词，来代指死亡。他并未提及该毒气所附带的另一种可怖效应，以免那等毛骨悚然的惨状连马雷斯听了都会心生犹疑。
-
-===Original===
-Theodore traced out the probable course of events on board the fated vessel. First, the persons working or living in the cabins and places nearest the case would feel the effect and succumb. Then there would be alarm and excitement﻿—others would rush to the spot, and they would immediately fall, just as the birds and beast did who entered those fatal caves abroad. One man on board, perhaps, might detect the cause﻿—the surgeon, or any doctor who chanced to be a passenger﻿—and might cry out to man the boats and escape; but who, in the hurry and excitement, would heed him?﻿—he would not have time to escape himself, much less to explain the danger to others. It was doubtful whether even so much as a signal of distress would be hoisted. The crew, the officers, the passengers would be so completely puzzled, so utterly at their wit’s end, that no course would suggest itself to them before it was too late.
-
-In this respect the gas had an immense advantage over any apparatus which would set the ship on fire. Let the fire be never so rapid, one boat at least might get away, and on that boat the very person whom it was most desirable should seek the floor of the ocean. Moreover, fire could be seen from a vast distance, and might attract attention from other vessels, who by day would observe the smoke, and by night the glare of the flames.
-
-But in this case probably not so much as a flag would be hoisted. One by one the seamen and passengers, the captain and officers, would succumb to the invisible vapour, first becoming weak and helpless, and next “unconscious.” The steersman would fall at the wheel. The engineer would drop at his engine; the stoker as he shovelled up the coal; the passenger would lie in his berth. And the steamer, so long as the fuel in the furnace lasted, would pursue her way unguided over the waves; finally, after a few hours, to float a derelict at the mercy of the wind.
-
-===Chinese===
-西奥多推演勾勒出了那艘宿命之船上可能发生的事态进程。起初，那些在距离箱子最近的舱室与角落里劳作或歇息之人，便会率先察觉异样并不支倒地。随即船上必然陷入恐慌与骚动——其余人等必定会闻声奔赴现场，接着便会如异邦那些致命魔窟前的飞禽走兽一般，相继颓然倒毙。船上或许会有一人能识破其中端倪——随船的外科医官，或是恰好搭乘该船的哪位医生——并可能声嘶力竭地呼喊众人登艇逃生；然而在仓皇慌乱与极度惊骇之中，又有谁会听从他的号令？——他自己甚至都来不及逃脱生天，更遑论向旁人解释其中凶险了。整条船甚至连一道求救信号都未必来得及升起。全体船员、各级高级船官以及一众乘客皆会陷入彻底的惊愕与茫然不知所措之中，在为时已晚之前，断然想不出任何自救的应对之策。
-
-在这一层面上，毒气相比任何纵火焚船的装置都拥有压倒性的巨大优势。纵使火势蔓延得再迅猛，至少也可能有一艘救生艇（1 艘救生艇）侥幸脱险，而那艘小艇上很可能恰恰就坐着他们最渴望葬身大洋之底的死对头。况且，冲天大火在极远的海面上便能被眺望发现，极易引来其他过往舟楫的注意——白昼能望见滚滚浓烟，入夜更能窥见耀目火光。
-
-然而若依此毒气之计，恐怕连一面求救旗帜都来不及升挂。水手与乘客、船长与各级官佐，都将在这股无形毒烟的侵袭下一个接一个地倒下；他们会先是感到浑身乏力、软弱无助，继而陷入“失去知觉”。舵手会仆倒在舵轮旁。轮机长会瘫倒在蒸汽机畔；司炉工会在挥铲添煤的瞬间颓然仆地；乘客则会悄无声息地长眠在各自的卧铺上。只要锅炉里的燃煤尚未燃尽，这艘蒸汽客轮便会在无人掌舵的情形下，任凭巨浪冲刷在波涛间盲目疾驰；最终，在几个小时（数小时）之后，彻底化作一艘在怒海狂风中随波逐流的漂流死船。
-
-===Original===
-There was a completeness, a finish, an elaboration of detail about this scheme which fascinated the conspirators. It was so novel, daring, and yet safe, it enchanted them. When at last the great horror was discovered, what risk would there be? Nothing on board would excite suspicion. The gas had actually no smell; besides, long before anything was discovered, it would have dissipated itself.
-
-Even if the whole of the cargo was examined, the case itself would offer, no handle to an inquirer. The powerful acid would have eaten its way out, and nothing would be left but a small empty case with a hole in it. Nothing need show who consigned the case. Better still: Marese’s yacht would follow the doomed steamer, keeping close on pretence of the safety of having company in a voyage across the Atlantic.
-
-They would easily know when the desired result was obtained by the view of the steamer rolling helplessly in the trough of the waves. By the time that was the case some hours would have elapsed after the catastrophe, and various pretences could be arranged to avoid immediately proceeding on board﻿—especially as from a distance nothing would look the matter﻿—and by then the poisonous vapour would have dissipated itself, or so mixed with the air as to have lost its fatal power. They would then take charge of the vessel and bring it into port, and claim the salvage.
-
-===Chinese===
-这套阴谋在完整性、缜密度以及各处细节的精雕细琢上，无不令这两名密谋者心醉神迷。此计是如此新颖、大胆，却又万无一失，着实令他们如痴如醉。即便最终这桩旷古骇闻的惨剧大白于天下，他们又能承担何等风险？船上绝无任何痕迹会引人生疑。这种毒气本身全然无味；况且早在惨剧被世人察觉之前的漫长时间里，毒气便早已自行消散殆尽了。
-
-即便全船的货物受到彻底搜查，箱子本身也不会给调查者留下任何可资推究的把柄。烈性强酸早已自行蚀穿向外逸尽，最终留下的不过是一只带有穿孔的微小空木箱罢了。没有任何凭证能揭示出究竟是何人托运了这只箱子。尤为妙绝的是：马雷斯的游艇大可尾随在注定沉沦的客轮身后，借口横渡大西洋（the Atlantic）结伴航行以策安全，从而得以近距离紧密尾随。
-
-只要望见那艘客轮在波峰浪谷间无助地剧烈颠簸摇晃，他们便能轻而易举地知晓预期的成效已然达成。而待到这一景象出现之时，大祸临头已然过去了数个小时（数小时），他们尽可巧立名目拖延登船的时机——尤其从远处眺望，全船看似一切如常——届时毒烟必定早已消散殆尽，或是因与空气彻底混合而丧失了致命剧毒。随后，他们便能名正言顺地接管该船，将其拖航引泊驶入港口，并向法庭索取巨额海难救助酬金（salvage）。
-
-===Original===
-If they contrived to select a vessel which carried a valuable cargo, that salvage money would be something extremely large in amount, added to the value of the steamer itself. They might manoeuvre to get such a cargo stored. This would be far superior to the clumsy dodge of sinking the ship and claiming the insurance money.
-
-As to getting the case on board, it was as easy as could be. Having proceeded to New York in Marese’s yacht, taking with them the necessary apparatus for producing the gas (which was very simple), and pumping it into the case, they could ascertain the hour of the steamer’s departure, fill the case, regulate the acid for say four, or perhaps three days, and send it on board only a little while before she started. They would then, on board the yacht, proceed to sea on a cruise and keep the steamer in sight.
-
-Delightfully simple! Perfectly complete and scientific in every detail!
-
-===Chinese===
-倘若他们设法挑中一艘装载贵重货物的轮船，那么这笔救助赏金加上蒸汽轮船本身的折价，数额将庞大得令人咋舌。他们甚至可以暗中施展手腕，促成该批贵重货物的承运与装载。此计比起凿沉船只骗取保险赔偿金那种笨拙拙劣的伎俩，不知高明出多少倍。
-
-至于如何将木箱运送上船，那更是易如反掌。他们大可搭乘马雷斯的私人游艇直奔纽约（New York），随身携带着制造这种毒气所需的一切简易设备，并将其高压泵入箱体内；随后查明该蒸汽客轮起航的确切时辰，充填满木箱，调校好强酸的侵蚀速率——定在四天，或许三天（3 至 4 天）之后——并在客轮启锚前夕方始送交托运。紧接着，他们便可乘坐游艇扬帆出海游弋，将目标客轮始终锁定在视野范围之内。
-
-简便得令人击节赞叹！每一个细节皆尽善尽美、无可挑剔，全然立足于严谨的科学之上！
-
-===Original===
-Marese once again asked if the gas was really so powerful? Theodore referred to his notebooks, and showed him an extract from a newspaper not of so very remote a date, wherein it was stated that at a conference of the various leading European Powers it had been resolved not to employ certain implements in warfare, such as explosive shells or bullets under a certain size, and poisonous gases or vapours which could be thrown into a fortress or town in shells. Marese was convinced, and regarded the engine as perfect.
-
-Thus did two men deliberately plan out the destruction of several hundreds of their fellow-beings without one single thought or reflection upon the misery and suffering they would cause, or upon the intrinsic villainy of the act.
-
-Well was it suggested by a French thinker that certain natures are incapable of feeling, incapable of remorse so long as they remain “faithful to the logic of their type”﻿—i.e. faithful to their own selfish interests and passions.
-
-===Chinese===
-马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记薄，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
-
-就这样，两个男人处心积虑地策划着对数百名（数百同胞，近几百人）同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
-
-正如一位法国思想家曾精辟指出的那样：某些天性本就麻木不仁、毫无感知之能，只要他们仍旧“忠于自身类型的逻辑”——亦即死心塌地忠于自身的私利与欲壑——他们便决不可能萌生出半点悔罪之心。
-
-## XV / 第十五章
-
-===Original===
-With his own hands Theodore constructed the infernal machine and prepared the materials for generating the deadly vapour at the shortest notice. This, the first part of the scheme, having been settled, there remained two great difficulties to overcome. The first was to get the claimants on board one vessel﻿—travelling in a body; and the second was to secure their passage by a steamer carrying a valuable cargo, so as to increase the gain of salvage money to the utmost.
-
-It was not easy to manage the first matter; the latter Marese thought he saw his way through. It happened just then that the payment of the war indemnity to Germany caused a great drain of gold from this country; the value of the precious metals consequently rose, and the imports increased to meet the demand. Gold and silver came in large quantities from New York, both in coin and bullion﻿—especially silver.
-
-Marese intended to take advantage of this fact. By means of certain Stock Exchange operations, with which he was perfectly familiar, having employed them previously on several occasions, he arranged that a very large amount of bullion should be transmitted to London from New York by the splendid steamer *Lucca*, due to start on December 3rd.
-
-It must be understood that this bullion was not to be despatched to Marese, and that he did not appear in the transaction as having any direct connection with it. He had, in fact, arranged to lose a small sum of money, in order to render the importation of bullion particularly profitable in the week ending December 17th﻿—profitable not to him, but to those speculators who deal in precious metal just as others do in corn or calico. Marese omitted no precaution, Spared no pains, and used the whole of his natural and acquired cunning to render this operation a certainty.
-
-===Chinese===
-西奥多（Theodore）亲自动手制作了这具地狱机器（infernal machine），并备齐了在最短时间内生成致命毒烟所需的全部物料。这第一阶段的阴谋既已妥帖就绪，摆在面前的却仍有两大棘手的难关（2 大难关）有待攻克。其一，是设法诱使全体索赔人集中搭乘同一艘轮船——结成一个整体群体集体成行；其二，则是务必确保他们搭乘的是一艘满载巨额贵重货物的远洋客轮，从而将事后索取的海难救助酬金（salvage money）推向极致。
-
-摆平前一桩事端自非易事；但后一桩难题，马雷斯（Marese）自忖已然胸有成竹。恰逢此时，向德国（Germany）支付战争赔款一事导致大量黄金从本国（英国）外流；贵金属的身价随之暴涨，进口量亦随需求激增而水涨船高。大批金银源源不断地从纽约（New York）运抵而来，既有铸币，亦有金银铤块（bullion）——尤其是白银，数额尤为惊人。
-
-马雷斯正打算善加利用这一契机。凭借他早年曾数度操弄、熟稔于心的某些证券交易所（Stock Exchange）投机运作，他暗中斡旋安排，使得一笔数额极其庞大的金银条块定于12月3日（12 月 3 日）由纽约启航，搭乘那艘气派豪华的“卢卡”号（*Lucca*）蒸汽客轮运往伦敦（London）。
-
-须得明白，这批金银条块并非发运给马雷斯本人，而且在整场交易的明面上，他并未以任何直接关联人的身份露面。事实上，他甚至预先布局甘愿亏蚀一小笔钱财，好让在截至12月17日（12 月 17 日）的那一个星期里，调运进口金银显得利润分外丰厚——当然，这笔暴利并非落入他的腰包，而是赏给那些倒腾贵金属犹如常人倒腾谷物或印花布的投机商贩。马雷斯可谓防微杜渐，不惜代价，倾尽了他浑然天成又经后天历练而成的全部狡黠奸诈，务求令这番运作万无一失。
-
-===Original===
-The next thing was to tempt the claimants to travel by the steamer *Lucca*. After considerable hesitation, Marese at last determined to open negotiations with the leading men amongst them. He did not do this in his own person, but through his solicitors. It was represented to the managers of the Baskette and Sibbold Lodges that really their claims and the interests of the heir﻿—i.e. Marese﻿—were not so divergent as had been supposed. The heir was quite as much excluded from the enjoyment of the property as they were, and finding the building societies determined, by every means in their power, to put off the day when they must yield up possession, he wished to make common cause against these companies.
-
-Nor was this statement altogether fictitious. The idea of strengthening the hands of the claimants, and making common cause with them, had often occurred to Marese, for the sole purpose of taking the weapons of the companies out of their hands, as Aurelian had advised.
-
-No sooner was this overture on the part of the heir received in America than both Lodges at once responded, and without a moment’s hesitation fell into the snare laid for them. To us, who are acquainted with the infamous designs of Marese, such conduct seems almost senile; but it must be remembered that these men on the other side of the Atlantic had not the slightest suspicion of the deadly engine which had been preparing.
-
-===Chinese===
-接下来的勾当，便是要诱使索赔人们全数搭乘“卢卡”号（*Lucca*）蒸汽客轮启程。在几经犹豫权衡之后，马雷斯最终决意与索赔人当中的领头人物展开谈判接触。他并未亲自抛头露面，而是经由自己的代理事务律师出面打点。律师向巴斯克特与西博尔德分会（Baskette and Sibbold Lodges）的掌事骨干们进言陈词：声称索赔人的诉求与继承人——亦即马雷斯——的切身利益，实则并不像外人所以为的那般势不两立。事实上，继承人本人同他们一样，皆被彻底剥夺了坐享这份庞大家业的权益；眼见那些房屋互助协会（building societies）正竭尽所能、无所不用其极地百般拖延移交产权的日期，马雷斯深感唯有联手同袍，与这些公司决一死战。
-
-这番说辞倒也并非全然虚妄捏造。壮大索赔人的声势并与他们结成同盟的念头，此前便屡屡在马雷斯的脑海中闪现，其唯一的图谋，正如奥勒利安（Aurelian）生前所指点的那样，无非是借此缴械解除那些互助公司手中的对抗利器。
-
-这位继承人的主动示好甫一传抵美洲大陆（America），两大分会便立时做出了回应，未加半点迟疑便一头扎进了为他们精心设下的陷阱圈套之中。对我们这些洞悉马雷斯凶残阴谋的旁观者而言，索赔人此番行径几近昏聩痴愚；但切莫忘记，远在大西洋彼岸的这群人，对于那具早已暗中研制停当的致命杀人利器，实是未曾起过哪怕一丝一毫的疑窦。
-
-===Original===
-To some extent the sudden overture of the heir caused a cessation of hostilities between the two Lodges, and when Marese’s second offer arrived they held a species of jubilee. This offer was nothing less than to convey the whole of the claimants at his own expense, and added that he had already notified to the owners of the *Lucca* that he might require the entire passage accommodation, or nearly, of that vessel. To the Americans this came as an immense boon. There were many of them comparatively poor men, to whom the cost of the voyage was a serious matter, and who had already begun to hesitate at the prospect before them.
-
-The diabolical foresight of Marese and Theodore had guessed as much. They said to each other, “Half the claimants will not come﻿—only those who are tolerably well off. Then what will be the use of our scheme? We shall destroy only a few, and from the remaining individuals a new crop will spring up to vex us. We must get them all﻿—all!”
-
-This offer was accepted with a fanfaronade of gratitude. It had one inestimable advantage﻿—it secured the passage of the claimants by the vessel Marese had chosen. The enthusiasm on the other side of the Atlantic was raised to its highest pitch when the heir announced his intention of coming to New York in his yacht, to see that the arrangements, for his friends were properly carried out.
-
-Preparations were at once made to give him an ovation. The authorities of New York city gave orders to do him honour. The papers published biographies of “this distinguished man, upon whom the eyes of all the world were fixed,” and who had lately “covered himself with glory by displaying a grand generosity towards the offshoots of the parent stem.”
-
-===Chinese===
-在某种程度上，继承人这突如其来的示好甚至促成了两大分会之间敌意纷争的暂告平息；而当马雷斯的第二项提议送达之际，他们更是欢声雷动，仿若迎来了一场盛大的狂欢庆典。这项新提议实是非同小可——他竟自掏腰包承担全体索赔人的全部航运船资，并附带言明，自己早已正式照会了“卢卡”号（*Lucca*）的轮船船东，包揽下该船全部或绝大部分的客舱铺位。对于这帮美国人而言，这无异于天降鸿福。他们当中有许多人境况寒酸困窘，横渡大洋的巨额旅费对他们来说委实是一笔沉重难支的巨款，面对前途甚至早已心生退缩迟疑。
-
-马雷斯与西奥多那魔鬼般的深谋远虑，早已预料到了这一节。他们私下里互通声气道：“索赔人怕是有一半都来不了——顶多只有那些家境尚称殷实之人能动身。果真如此，咱们的万全大计又有何用？咱们顶多只能除掉一小撮，剩下的漏网之鱼还会繁衍出新的一茬后患来跟咱们纠缠不休。咱们必须把他们一网打尽——一个不留，统统除掉！”
-
-这项提议在一片感恩戴德的狂热喧嚣声中被欣然全盘接纳。它带来了一个难以估量的至关重要好处——彻底锁定了这群索赔人必将搭乘马雷斯预先钦定的这艘客轮启程。而当这位继承人进而宣布，他将亲自驾乘自己的私人豪华游艇跨海奔赴纽约（New York），好亲眼监督为“诸位挚友”所作的各项登船照料是否落实得体时，大西洋彼岸的狂热激情被推向了最顶峰。
-
-美方当即紧锣密鼓地筹备起迎候他的盛大欢庆仪式。纽约市政府的高层政要亦郑重下达指令，务必以最高礼遇向其致敬。各大报纸争相刊载起关于“这位举世瞩目的杰出名流”的长篇生平传略，盛赞他近来“对源自同一祖脉的远方宗亲施以无上慷慨之举，从而令自己沐浴在崇高的荣光之中”。
-
-===Original===
-It often happens that in America the descendants of particular families are gathered in and around certain districts, where they form the main part of the population. This was the case with the Baskettes and Sibbolds. The Baskettes chiefly inhabited Caben, a small township west of Philadelphia, and the Sibbolds were mostly to be found at Tandanap, near the shores of Lake Michigan. Numbers of both tribes of course were scattered over the whole country, but these were the strongholds. To suit both parties, and to tend to remove the jealousies which had so long raged, it was arranged that all should meet at Imola, a place about midway and within a hundred and twenty miles of New York, about a week previous to the embarkation.
-
-At Imola (named after a Continental town) there resided perhaps the wealthiest member of the Baskette and Sibbold tribes, for he could claim relationship with both﻿—he offered hospitality to them all; and in return it was agreed that this Reginald Bunker Sibbold Baskette, Esq., should be instituted the leader or president of the expedition. After the mobilisation of the forces at Imola, the army was to move on New York on the 2nd December, and embark the same evening on board the *Lucca* steamship.
-
-The whole scheme was now complete, and extremely promising it looked; everything had turned out well. Marese had ascertained by secret inquiries that the bullion had been ordered, and that the owners of the *Lucca* had contracted, under a heavy bond, to deliver it at a certain date. The Lodges had, for a time at least, fused their differences. The engine of destruction was finished, together with a duplicate in case of accident. How extremely simple it looked! Nothing in the world but a strong deal box, apparently nailed together in the usual manner, about a yard square, or a little less. Just such a box as a seaman or passenger, if it chanced to lie about, would choose to sit down on and smoke a pipe. The rough deal planks of which it was made were not even planed smooth﻿—simply a strong packing-case. The conspirators congratulated themselves upon the approaching execution of their schemes, and the success which seemed certain to attend them.
-
-===Chinese===
-在美洲大陆，某一家族的同宗子嗣聚居在特定的一方水土并构成当地人口的主要族群，往往是司空见惯的常事。巴斯克特与西博尔德两大部族便正当其列。巴斯克特家族大多聚居在卡本（Caben）——那是费城（Philadelphia）以西的一处小小集镇；而西博尔德家族则多半定居在坦达纳普（Tandanap），紧邻密歇根湖（Lake Michigan）的浩瀚湖岸。当然，两大部族的许多族人亦散布在全国各地，但这两处无疑是各自最为盘根错节的根据地大本营。为了兼顾两造利益，亦为了抚平两派宿怨中那久燃不息的嫉恨与嫌隙，双方协商决议：在登船启锚前约一周左右，全体索赔人统统集结于伊莫拉（Imola）——此地恰好处于两方的折中地带，且距纽约仅有一百二十英里（120 英里）之遥。
-
-在伊莫拉（得名于欧洲大陆的一座历史古城），定居着恐怕算得上是巴斯克特与西博尔德两大宗族中身家最为显赫的一位巨擘，盖因他与两边皆沾亲带故——他主动向所有族人慷慨提供食宿款待；作为回报，众人一致推举这位雷金纳德·邦克·西博尔德·巴斯克特先生（Reginald Bunker Sibbold Baskette, Esq.）出任这支远征大队的首领兼会长。在伊莫拉完成全体人马的动员集结之后，这支大军定于12月2日（12 月 2 日）向纽约开拔进发，并于当晚全员登上海上巨轮“卢卡”号（*Lucca*）。
-
-整套毒谋至此已然严丝合缝、大功告成，其前景望去一片大好；万事皆在按部就班地平稳推进。马雷斯通过密查打探已然确信，那笔金银条块的货单已然敲定，而“卢卡”号的船东亦已立下重誓并签署了违约赔偿巨额抵押金，保证在特定日期前如约交割。两大分会至少在眼下已然冰释前嫌、消融了分歧。那具毁灭性机关亦已打造停当，甚至还特意备下了一具备份机件，以防偶发变故。整桩物什瞧上去是何等的朴素无华！这天下间绝无任何东西比它更像一只寻常普通、用铁钉钉合而成的坚固松木箱了，周身大约一码见方（约 1 码见方，不到 3 英尺见方）。但凡有水手或乘客瞧见它随手横在甲板一角，只当是一处可供落座歇息、抽上一斗烟草的木凳。拼合箱体的粗糙松木板甚至都不曾经过刨光打磨——纯然就是一只结结实实的货物包装箱。密谋者们为阴谋即将付诸实施而弹冠相庆，在他们眼中，胜利似乎已如探囊取物。
-
-===Original===
-But now Theodore discovered a serious oversight. Reading through Aurelian’s papers a second time, he came upon that passage which detailed all that could be learnt of the descendants of Arthur Sibbold. This Arthur, Aurelian wrote, or his descendants, was the most dangerous of all. He was the man who ought to have succeeded to the farm which James Sibbold took possession of. James, or James’s sons, had not the slightest right to dispose of the farm to Sternhold Baskette; they were selling what did not belong to them. Arthur was of course dead, but Arthur’s heirs still lived; and then followed the address and further particulars.
-
-These heirs were at present quiet; but if they discovered the register of Arthur’s marriage, Aurelian could not see what was to prevent them from putting in a claim far superior either to Marese’s or to that of any other person. Even if they could not get possession, the Courts would certainly order an immense sum to be paid to them, as compensation; and Aurelian thought himself that nothing in the world could prevent them taking the property which stood on the site of the farm, if not the Swamp. The property on the site of the farm, he thought, must go.
-
-“Now,” said Theodore, “what is the use of destroying the American claimants en masse if this even greater danger is to be allowed to remain close at home, within easy reach of the estate, ready at any moment to burst upon us and render nugatory all our risk and labour?”
-
-Marese was thunderstruck. For a time it seemed that their enemies were hydra-headed﻿—no sooner was one head cut off than three sprouted up in the place. But the man was not one to be daunted. This also must be done, he said. They had not much time now to lose. It was already the middle of September, and a fortnight must be reckoned for the passage of the yacht to New York. They spent anxious days and nights considering a variety of plans. There is not time to unravel the strange mazes of the mind and trace the genesis of the idea which at last suggested itself to Theodore. It was only one degree less ingenious, and if anything still more horrible, than the infernal machine of Marese.
-
-===Chinese===
-然而恰在此时，西奥多却骤然发现了一处极为致命的重大疏漏。当他把奥勒利安留下的秘密手卷卷宗重新通读第二遍（第 2 遍）时，赫然翻到了详细记载阿瑟·西博尔德（Arthur Sibbold）一脉子嗣详实底细的一段文字。奥勒利安在信中明文写道：这位阿瑟，或者说其嫡亲后嗣，乃是所有人当中最为凶险可怖的死敌。此人原本才是那座被詹姆斯·西博尔德（James Sibbold）非法强占的农场的正统继承人。詹姆斯或其子嗣根本没有丝毫半点合法权力将该农场私自转卖割让给斯特恩霍尔德·巴斯克特（Sternhold Baskette）；他们当年完全是在倒卖根本不属于自己的产业。阿瑟本人固然早已作古，但阿瑟的法定继承人却依然活在人世；紧随其后附有其确切居所地址与详尽细则。
-
-这帮继承人如今虽尚安分守己、未见声息；然而他们一旦查出阿瑟当年的结婚登记底册，奥勒利安实在想不出还有什么能阻拦他们提出一项在法理上远远压倒马雷斯乃至世上任何其他人的强力索赔诉求。即便他们最终未能争得土地的实际占有权，法庭也必将判决勒令赔付一笔巨额补偿金；奥勒利安私下里更是认定，倘若连凄凉泽地（the Swamp）都未必保得住，世上绝无任何力量能阻挠他们夺回那片坐落在昔日农场原址之上的繁华产业。在他看来，那座旧农场原址上的万千物业，注定要拱手让人。
-
-“如今瞧瞧吧，”西奥多沉声道，“倘若任由这个更为致命的巨大隐患近在眼皮底下安然潜伏，盘踞在那片触手可及的庄园地产之侧，时刻准备着破土杀出、将咱们冒着天大风险所付出的全副心血化作泡影，那咱们兴师动众把美洲那帮索赔人一网打尽（en masse）又有何意义？”
-
-马雷斯闻言如遭五雷轰顶。在一时间，他们的仇敌仿佛化作了九头蛇妖（hydra-headed）——刚刚斩去一颗头颅，原地竟又恶狠狠地窜出了三颗（3 个头颅）。然而此人向来不是轻易退缩之辈。他断然道，这一桩也必须一并办妥。眼下他们已无多余的光阴可供蹉跎。时令已然步入了九月中旬（9 月中旬），而游艇远航横渡至纽约还须预留出整整两周（14 天）的航程。他们通宵达旦、焦虑不安地权衡斟酌着形形色色的对策。此地已无暇去细细抽丝剥茧其幽暗复杂的脑回路，探寻西奥多最终灵光乍现的那道毒计究竟是如何萌生的。那一计谋比起马雷斯的地狱机器，其精巧机变不过稍逊半筹，若论阴森可怖与丧心病狂，则犹有过之。
-
-===Original===
-Theodore still continued the asylum at Stirmingham. It was an important source of income, in fact. In that asylum there were confined lunatics of all degrees of insanity, most of them having wealthy friends, and some the representatives of large properties. Among these was one more remarkable than the rest. He was the representative of a long line of lunatics, or semi-lunatics. Popular tradition accused a progenitor living two centuries before of a crime too dark to be mentioned, and believed that the lunacy of his descendants was a special punishment from heaven. This particular individual had seemed tolerably sane till he was permitted to marry﻿—a cruel thing. He then rapidly developed his inherited tendencies, living as a married man, left more free from restraint by friends and others.
-
-Though the owner of broad acres and lovely woodlands, he delighted in the society of tinkers, and was himself a clever hand at mending pots and kettles. He had such a fancy for tinkering that he actually promenaded the country for miles in company with gypsies, calling at the farmhouses﻿—on his own tenants﻿—asking for things to mend.
-
-He was also absurdly fond of dogs, and filled the house with them﻿—especially the large mastiff breed, of which he was particularly enraptured, till no one could approach it, and his poor wife was frightened out of her senses. Tinkering, fondling these dogs, and playing the tin whistle occupied his time. His money he scattered far and wide among the gypsies, pedlars, and tinkers, and gave enormous sums for the purebred mastiffs.
-
-The countenance of the man expressed the most intense melancholy﻿—that hopeless incurable vacancy of look which is seen on the features of some monkeys while in captivity. His face, and the shape of his head, in fact, much resembled a monkey’s; and the ears protruding from the side of the skull, very large and ill-formed, completed the resemblance. He had a favourite resort in one of the woods surrounding the family mansion. Through this wood there ran a stream, and a tree had fallen across it, making a natural bridge.
-
-===Chinese===
-西奥多在斯脱明翰（Stirmingham）的那所私人疯人院依然在照常营运。事实上，那本就是他一笔不可或缺的重要进项来源。在那所疯人院深处，幽禁着患有各等疯癫病症的狂人，他们大多出身豪门、有阔绰亲朋作保，其中几人甚至是巨额产业的合法继承代表人。而在这些病患当中，有一人尤为引人瞩目。他是某桩源远流长的疯人乃至半疯世家的正统子嗣。乡野民间传说纷纷指认，他那位生活在两个世纪之前（2 个世纪前，200 年前）的祖先曾犯下过一桩天理难容、隐晦得不可言说的滔天孽罪，世人因而坚信其后裔子孙所罹患的世代疯癫，实乃上苍降下的特异天谴。唯独眼前这位男子，在获准完婚娶妻之前，言行举止瞧上去尚算颇为清醒体面——然而允许他成家完婚，实是一桩残忍至极的造孽。婚后，由于亲友等人放松了对他的管束警戒，他那份隐伏于血脉之中的遗传宿疾便如脱缰野马般急剧爆发了。
-
-尽管坐拥万顷良田与如画山林，他却甘与补锅匠（tinkers）为伍，乐此不疲，自身更练就了一手修补锅碗壶盆的精湛手艺。他对这等补锅打铁的营生痴迷到了病态的地步，竟当真与成群的吉卜赛人（gypsies）结伴，在方圆数英里（数英里）的乡野间招摇过市，挨家挨户敲开沿途农舍的大门——登门造访他自己的佃户——四处讨要破旧器皿予以修补。
-
-他同样荒诞不经地痴迷于饲养犬类，整座大宅被他塞得狗影幢幢——尤其是那种体型庞硕的大獒（mastiff），更是令他神魂颠倒、如痴如醉；宅中猛犬凶悍到生人根本无法近前的地步，他那可怜的妻子整日被吓得魂不附体、神志恍惚。整日价修补破锅、抚弄犬群以及吹奏锡哨（tin whistle），成了他消磨全部岁月的营生。他将大把银钱漫天挥洒给吉卜赛人、游方货郎（pedlars）以及补锅匠，更是不惜斥出令人咋舌的万贯巨资抢购纯种良种大獒。
-
-此人的容貌神态流露出一股最为深沉彻骨的阴郁——那是唯有在某些被幽禁囚笼中的灵长类猿猴面孔上才能窥见的绝望、无救且空洞死寂的眼神。他的面容轮廓乃至整个头颅的骨相，实则与猴子别无二致；而从头颅两侧支棱突出的双耳硕大而畸形丑怪，更将这种动物般的酷肖勾勒到了极致。在家族宅第周遭的一片林苑深处，有一处他最为流连忘返的幽僻之所。穿过那片林莽奔流着一条小溪，一株古木横卧倾倒在水面之上，天然架成了一座独木桥梁。
-
-===Original===
-On this tree, over the stream, he would perch himself astride, his feet nearly in the water, and play for hours upon the tin whistle, while his troop of dogs disported in the woods around. He had a wonderful instinct of music, and really played in a marvellous manner upon this simple instrument, exhibiting skill even in the choice of the whistle﻿—for it is difficult to find one that has a mellow tone.
-
-The spectacle of this being, sitting on the tree trunk in the gloom of the woods, his long legs dangling down to the water, with his melancholy baboon face, performing extraordinary fantasias upon a tin whistle, could hardly be matched.
-
-But he was as cunning as he was mad. Probably from his companions, the gypsies, he had learnt that his ancestors had all been confined in the madhouse. He had sufficient sense to foresee that the moment a son was born to his wife he would himself be confined. But, with the inherent insanity of his nature, he thought that by killing the wife or the son he should escape this danger.
-
-So soon as ever the wretched wife’s confinement approached he slew her﻿—and slew her in true fantastic fashion. With his tinker’s hammer he drove a nail into her head as she slept. He fled from the place, but was captured; and that was the last time Odo Lechester used his tinker’s hammer for some time to come. The dreadful deed, the sight of blood, had developed in him the homicidal tendency﻿—he tried hard to stab his captors. In Aurelian’s asylum at Stirmingham he desperately wounded a warder.
-
-===Chinese===
-在这株横跨溪流的倒木之上，他往往一连数个小时（数小时）跨坐其间，双脚悬垂几乎浸入溪流之中，怡然自得地吹奏着那柄铁皮锡哨（tin whistle）；与此同时，他豢养的一大群恶犬则在周遭林间嬉戏撒欢。他在音律上拥有一种惊人的天赋本能，操弄这件简陋至极的乐器竟能吹奏出令人叹为观止的神妙曲调，甚至在挑选锡哨的眼力上亦彰显出精深造诣——盖因若想觅得一柄音色醇厚圆润的锡哨，向来是难乎其难的事。
-
-试想这等异人，孤身蜷坐于密林深处幽暗的倒木树干之上，一双长腿在水面上晃悠悬荡，顶着那张酷似狒狒的阴郁面孔，用一柄廉价锡哨吹奏出光怪陆离的绝妙狂想曲（fantasias）——世间怕是再难寻出第二幅（第 2 幅）能与之比肩的奇诡画卷了。
-
-然而，此人的奸狡诡谲与他的疯癫暴虐完全不相上下。多半是从他的吉卜赛同伙口中，他得知了自己的列祖列宗无一例外最终全被关进了疯人院。他那残存的理智足以预见到：一旦妻子替他诞下麟儿，他自己便会大难临头、立时被锁拿幽禁。然而，出于骨子里不可救药的疯狂秉性，他却荒唐地断定：只要提前斩草除根诛杀妻子或腹中骨肉，自己便能彻底消弭这场灭顶之灾。
-
-因此，就在他那可怜凄惨的妻子临盆分娩的产期悄然逼近之际，他痛下杀手弑灭了发妻——而且是以一种真正匪夷所思的怪诞伎俩下的毒手。趁妻子沉睡之际，他抡起那把补锅锤，硬生生将一枚铁钉楔入了她的头颅。他随即潜逃亡命，却最终落网成擒；那也是奥多·莱切斯特（Odo Lechester）在此后相当长一段时日里最后一次抡起他的补锅匠铁锤。这桩惨绝人寰的凶案与刺目的殷红鲜血，彻底诱发了他体内残忍嗜杀的疯狂倾向——在被缉拿捕获时，他曾发狂似地企图用利刃刺杀抓捕他的捕快看守。而在斯脱明翰那所奥勒利安掌管的疯人院里，他更是曾拼死将一名护工看守刺成重伤。
-
-===Original===
-This was the being Theodore selected for his purpose. The man had made many violent attempts to escape﻿—he was like a wild beast in a cage, pacing to and fro.
-
-Theodore went down to Stirmingham to his private residence, which adjoined the asylum, to prepare his tool for the deed. It was easy for him, as a physician and the owner of the establishment, to have full and private access to Odo Lechester. He had a fortnight for his task. In that time he succeeded in impressing upon Odo’s mind that the persons whose name and address he gave him were those who were responsible for his confinement.
-
-It was not his (Theodore’s) fault that he was confined﻿—it was the fault of these persons, and upon them the punishment should fall. The man imbibed the idea thoroughly: he brooded over revenge if ever he should get free. His one-sided mind became absorbed in two great overmastering passions﻿—to revenge his captivity, and to recover his favourite dogs.
-
-Theodore assured him that if ever these persons were out of the way he would be at once reinstalled in his position, and might wander at his sweet will, tinkering and playing his whistle.
-
-Theodore’s plan was to let this irresponsible murderer out at large upon the world. The obnoxious persons would be removed, and no one could be punished. He arranged for the escape of Odo Lechester at about the date he and Marese would start for New York.
-
-Their plans were now complete. Theodore, in order to obtain the lunatic’s goodwill, had restored to him his whistle; and he roamed to and fro in the court of the asylum, examining the high walls, stone by stone, for a crevice of escape, while his rapid fingers manipulated interminable airs of the merriest kind.
-
-===Chinese===
-这便正正是西奥多精挑细选出来充当凶器的人选。此人曾屡屡发起暴烈的越狱逃遁企图——他宛如一头被囚禁在铁笼中的凶猛困兽，整日价焦躁地来回踱步。
-
-西奥多亲赴斯脱明翰，进驻紧邻疯人院的那座私人宅邸，着手调教驯化他这一行凶工具。身为堂堂医者兼该机构的大东家，他得以名正言顺、随心所欲地私下单独提审接见奥多·莱切斯特。他拥有整整两周（14 天）的宽裕时限来操办此事。在此期间，他成功地将一套歪理强行灌输进了奥多的脑海：声称自己向其出示的姓名与地址上的那帮人，正正是导致他惨遭幽禁深牢的罪魁祸首。
-
-他被幽禁于此全然不是他西奥多的过错——纯粹是那帮恶徒一手造成的罪孽，而天谴惩罚自当全数倾泻在那帮人头上。这个疯汉对这番蛊惑深信不疑、全盘照收：他时刻苦思冥想，一旦脱困生天，定要向仇人施以血腥报复。他那偏执狭隘的心智彻底被两大压倒一切的狂烈欲念（2 大执念）所牢牢占据——其一为报囚禁之仇，其二为夺回他挚爱的大群猛犬。
-
-西奥多向他信誓旦旦地担保，只要那帮仇人被彻底除掉，他立时便能官复原职、重归昔日崇高显赫的家主之位，到那时他大可随心所欲、自由自在地游历四海，尽情去补锅打铁、吹奏他的锡哨。
-
-西奥多的毒计，便是要将这个毋须承担法律刑责的嗜血凶徒纵虎归山、放归人间。如此一来，眼中钉肉中刺的眼中恶敌自会被剪除消灭，而法律却根本无法惩处定罪任何人。他精心安排好了奥多·莱切斯特越狱潜逃的时机——恰恰就定在他与马雷斯启锚远赴纽约的那一天前后。
-
-他们的全套阴谋至此全盘周全停当。西奥多为了笼络讨好这个疯汉的欢心，已然将那柄铁皮锡哨奉还交到了他的手上；只见他在疯人院的天井庭院里来回乱转游荡，一块石头挨着一块石头地仔仔细细摩挲审视着高耸的院墙，苦苦搜寻着可供遁逃的裂隙，而他那一双翻飞的快手，却在哨孔上指法翻飞，不知疲倦地吹奏出一支又一支欢快至极的无休止曲调。
-
-===Original===
-When the engineer approached the ancient Swamp with his level and theodolite, and was followed by an army of workmen in short corduroys and slops, who cleared away the rushes and bull-polls, swept off the willow-beds and watercress, drove the waterfowl away and plucked up the reeds and sedges, then the water-rat knew that his time was come. The teeth that had nibbled away at the willow-tree root till it fell and blocked up the stream, would nibble no more. The nimble feet and black eyes would be seen no more biding among the flags, or plunging out of sight into the water as a footstep was heard.
-
-The lake which the water-rat had made, with its islands and its cotters, was in its way useful, and not altogether despicable. The poor basket-makers, humble as they were, made good and useful baskets, mended pots and pans, split good clothes-pegs, and injured no man till Sibbold fired that fatal shot.
-
-From that hour a curse seemed to hang over the place. A vast city, full of seething human life, had taken the place of the swamp and the bullrushes; the hearths of the poor cotters were gone, and huge hotels, clubhouses, theatres, were there instead. Progress and development﻿—yes; but with development came crime.
-
-===Chinese===
-遥想当年，当土木工程师手持水准仪与经纬仪踏入这片古老的泽地（the ancient Swamp），身后尾随着成群结队身着灯芯绒短裤与粗布工装的劳工大军，他们大肆铲除灯心草与粗粝坚韧的牛头草（bull-polls），荡平了依依丛生的柳林与豆瓣菜丛，驱散了野鸭水禽，拔光了漫滩的芦苇与苔草，就在那一刻，栖居此地的水鼠（water-rat）便已然明白，自己的末日已然降临。那曾日复一日啃啮老柳树根、直至巨木倾倒截断溪流的利齿，再也无处啃咬了。那曾经穿梭敏捷的小巧足爪与乌黑圆溜的眸子，再也不会潜伏守候在水菖蒲草丛（flags）之中，亦再不会在闻听人类脚步声的刹那如潜水般倏忽隐没入清波深处。
-
-当年由那只水鼠截流所蓄积而成的湖泊沼泽，连同其间星罗棋布的绿洲沙洲与贫苦茅舍佃农（cotters），自有其独特的造化之功，绝非全然一无是处、卑贱可鄙。那些一贫如洗的编筐匠人（basket-makers），身份纵然卑微低下，却能编织出结实耐用的柳条筐篮，能补锅修盆，能削制出精良称手的晾衣竹夹（clothes-pegs）；在西博尔德扣动扳机射出那记致命绝杀的枪声之前，他们从未伤及过天下任何一人。
-
-自那一刻起，一记恶毒的诅咒便如阴魂不散般死死笼罩在这片土地上空。一座翻滚蒸腾着无数红尘俗世生灵的庞大巨城，取代了昔日的泥淖沼泽与水草芦花；贫苦茅舍佃农那微温的柴扉灶膛荡然无存，取而代之的是拔地而起的摩天旅舍、巨型会所与奢华剧院。这固然是社会的进步与文明的发展——然而随这番繁华演进一同滋生的，却是滔天的罪恶。
-
-===Original===
-Under that overgrown city there extended a system of tunnels, sewers﻿—some large enough to drive a horse and cart down them, others hardly large enough to admit the band. But they extended everywhere. Under the busy street, under the quiet office where the only sound was the scratching of the pen, or the buzz of a fly “in th’ pane;” under the gay theatre and the gossiping clubhouse there was not a spot that was not undermined.
-
-And in these subterranean catacombs there dwelt a race nearly as numerous as the human hive above, who worked and gnawed in the dark; they were the domains of the successors of the little furred creatures which nibbled down the ancient willow tree. The grey sewer-rat worked and multiplied exceedingly beneath this mighty city. The grey rat was worse than the water-rat.
-
-He had his human prototypes. What were Marese and Theodore but sewer-rats working in secret, in the dark underground, out of sight, whose presence could hardly be detected by a faint occasional scratching or rustle?
-
-Beside these there were a numerous company of lesser men and masculine brutes, and female fiends, burrowing, fighting in the dark places of this mighty city, whose presence was made known at times by faint sounds of shrieking or devilish glee which rose up, as it were, from the bowels of the earth. The reign of the harmless water-rat was over. The rule of the sewer-rat was now in full force.
-
-End of Volume One.
-
-===Chinese===
-在这座畸形疯长的庞大巨城地表之下，盘根错节地延伸着一套暗无天日的隧道与地下排污涵渠系统——其中某些宽阔得足以容纳一辆四轮马车并在其中驱驰，另一些则逼仄得仅堪容纳修渠工人的手腕管道。然而它们却无孔不入、四通八达。在车水马龙的繁华街市之下，在唯有鹅毛笔划过纸张的沙沙声或苍蝇撞击“窗玻璃”的嗡鸣声依稀可闻的幽静写字楼之下，在夜夜笙歌的欢畅剧院与高谈阔论的绅士俱乐部之下，整座城市几乎没有任何一寸立足之地未曾被深掘掏空、千疮百孔。
-
-而在这些阴森的地底墓穴般的迷宫涵洞之中，繁衍生息着一个数量几乎与地表上方熙熙攘攘的人类蜂巢不相上下的庞大族群；它们在不见天日的幽暗中疯狂劳作、四处啃噬；这里已然沦为了当年啃倒古老柳树的那批毛茸茸生灵之后裔的新王国。这种灰色的下水道沟鼠（sewer-rat）在这座巍峨巨城的深渊地底日夜打洞繁衍，数量繁盛暴增到了极点。这种灰色的恶鼠比起昔日的水鼠，不知凶残恶毒了多少倍。
-
-而这种暗渠沟鼠，在人类世界中正有着其惟妙惟肖的现世化身。马雷斯与西奥多这等恶棍，若不是那在幽暗不见天日的地底深处暗中穿凿运作、隐于世人视线之外，其行踪唯有偶尔发出的微弱抓挠或悉索骚动才略露端倪的阴沟恶鼠，又能是什么呢？
-
-除却他们两人之外，在这座巍峨巨城的幽暗深处，还潜伏盘踞着一大群道行稍逊的小人恶徒、粗野残暴的禽兽恶棍以及心如蛇蝎的毒妇魔女，他们在黑暗中相互撕咬倾轧、穿凿营私；他们的存在，唯有时不时仿佛从地心深渊直窜而上的凄厉哀嚎或魔鬼般的狰狞欢呼，才偶向人世泄露出一星半点。那无害本分的水鼠所统治的纯真纪元已然彻底寿终正寝。如今在这片大地上君临天下的，已是下水道恶鼠那全盛暴虐的黑暗统治。
-
-第一卷完（全书第一卷终）。

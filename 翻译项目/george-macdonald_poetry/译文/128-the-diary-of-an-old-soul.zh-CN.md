@@ -11,40 +11,6 @@
 
 ### Dedication /
 
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
-### Dedication /
-
 ### Dedication / 
 ===Original===
 
@@ -74,37 +40,7 @@ Your old soul.
 
 ### January /
 
-### January /
-
-### January /
-
-### January /
-
-### January /
-
 ### January / 一月
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
-
-### January /
 
 ### January /
 
@@ -753,37 +689,7 @@ From my weak heart the swelling emptiness.
 
 ### February /
 
-### February /
-
-### February /
-
-### February /
-
 ### February / 二月
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
-
-### February /
 
 ### February /
 
@@ -1391,37 +1297,7 @@ But make it a whole, with light in every part.
 
 ### March /
 
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
 ### March / 三月
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
-
-### March /
 
 ### March /
 
@@ -2068,31 +1944,7 @@ Delivered, glorified eternally.
 
 ### April /
 
-### April /
-
-### April /
-
-### April /
-
-### April /
-
 ### April / 四月
-
-### April /
-
-### April /
-
-### April /
-
-### April /
-
-### April /
-
-### April /
-
-### April /
-
-### April /
 
 ### April /
 
@@ -2721,33 +2573,7 @@ That where the Lamb goes ever followeth.
 
 ### May /
 
-### May /
-
-### May /
-
-### May /
-
-### May /
-
-### May /
-
-### May /
-
 ### May / 五月
-
-### May /
-
-### May /
-
-### May /
-
-### May /
-
-### May /
-
-### May /
-
-### May /
 
 ### May /
 
@@ -3396,16 +3222,6 @@ When all shall love, and all be loved again.
 
 ### June /
 
-### June /
-
-### June /
-
-### June /
-
-### June /
-
-### June /
-
 ### June / 
 ===Original===
 
@@ -4028,14 +3844,6 @@ When thou hast had thy very will with me.
 那时你的旨意已完全成就在我身上。
 
 ### July / 七月
-
-### July /
-
-### July /
-
-### July /
-
-### July /
 
 ### July /
 
@@ -4684,10 +4492,6 @@ Who does thy will, O God, he lives upon thy air.
 
 ### August /
 
-### August /
-
-### August /
-
 ### August / 
 ===Original===
 
@@ -5330,8 +5134,6 @@ Oh thou who livest, call, then answer dying me.
 哦，永活的你，请呼召，然后回答这垂死的我。
 
 ### September / 九月
-
-### September /
 
 ### September /
 

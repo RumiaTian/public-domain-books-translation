@@ -1,3 +1,1882 @@
+===Original===
+This book is affectionately dedicated to H. N., to J. K., to a girl whose initials I cannot remember, and although it is not customary to include oneself in dedications, to myself; according to agreement.
+
+===Chinese===
+谨以此书深情地献给 H. N.，献给 J. K.，献给一位我已记不起姓名缩写的姑娘；而且，尽管献词中把自己列入并非惯例，也献给我自己——依照约定。
+
+## Part I Adolescent / 第一部分 青春期
+
+### I / 一
+
+===Original===
+Every few months Mother Grace and the children’s father had a house party and that meant the horse-chestnut tree in the back garden would have an outcropping of nickels and dimes. They grew in the branches and were hidden among the leaves and twigs around the trunk. The boys could climb for them, but June had to burrow around the roots of the tree. She was only four then…
+
+There was a convenient ledge all around underneath the kitchen table where the children ate supper and they hid their crusts there. Sometimes they were able to slip away unsuspected from the supper table and sometimes Mary Milady, the “girl,” went around and scooped up the crusts and made them eat them before they went out to play “run, sheepy, run.” The disadvantage of that was that the crusts got mixed up and one had to eat them indiscriminately. June being a finicky child much preferred to eat her own…
+
+Sadie Spielberger, whose mother kept a grocery store at the end of the block, used to lure June into the little corn field at the back of the house and while the two of them hid among the sweet smelling cornstalks, told June things which were very interesting but which June felt that she ought not to know. There was an agreeable excitement in listening to Sadie, excitement akin to that stomach-aching thrill when one was going to the circus.
+
+But Sadie died from eating an Easter egg which had served as a parlor ornament for ten years. It was made of sugar and by squinting through one end, June could see a cow and a milkmaid and green trees. Sadie’s death, June felt, was the result of delving too deeply into life’s secrets…
+
+There was a brook running through the vacant lot across the street, and June and her sister Adele used to sit on the stones and try to turn hairs from a horse’s tail into water-snakes, holding the long hairs patiently in the water, waiting for the heads to grow on them as you were told they did. Concentration made Adele dizzy and she fell in the water and went home howling. June was whipped for it because, as Mother Grace argued, June was two years older and should have known better. That was one of the disadvantages of playing with one’s sister.
+
+===Chinese===
+每隔几个月，格蕾丝妈妈（Mother Grace）和孩子们的父亲就要办一次家庭宴会，这就意味着后园那棵马栗树会露出一茬五分镍币和一角银币的“矿苗”。它们长在枝桠间，藏在树干四周的枝叶和细梢里。男孩子们能爬上去摘，琼（June）却只能在树根周围刨啊刨。那时她才四岁……
+
+孩子们吃晚饭的那张厨房饭桌，桌底下四周正好有一圈现成的搁沿，他们把面包皮藏在里头。有时他们能神不知鬼不觉地从饭桌上溜走；有时家里的“女仆”玛丽·米拉迪（Mary Milady）会转上一圈，把面包皮兜个干净，逼他们在出门玩“跑吧，羊儿，快跑”（run, sheepy, run）之前吃下去。这么办的坏处是面包皮混作了一堆，只好不分你我地吃。琼是个嘴刁的孩子，宁可吃自己那几块……
+
+萨迪·施皮尔伯格（Sadie Spielberger）的母亲在街尾开了家杂货铺，她常把琼诱到屋后那片小玉米地里，两人藏在那甜香扑鼻的玉米秆间，她给琼讲些非常有意思、可琼又觉得自己不该知道的事情。听萨迪讲话有一种惬意的兴奋，近似眼看要逛马戏时那种肚子发疼的激动。
+
+可是萨迪死了，吃了一只当客厅摆设摆了十年的复活节彩蛋。那蛋是糖做的，眯起一只眼从一端望进去，琼能看见一头奶牛、一个挤奶姑娘，还有绿树。萨迪的死，琼觉得，是过分深究人生奥秘的结果……
+
+街对面那块空地上有一条小溪流过，琼和妹妹阿黛尔（Adele）常坐在石头上，想把马尾巴上的长毛变成水蛇——把长毛耐心地浸在水里，等着蛇头长出来，人家可是说会长出来的。阿黛尔一心一意得发了晕，掉进水里，嚎着回家去了。琼为这事挨了一顿鞭子，因为照格蕾丝妈妈的道理，琼大两岁，理应更懂事。这就是同自家妹妹一起玩的坏处之一。
+
+===Original===
+June was slapped for many things. For going to the icebox and dipping her fingers into the condensed milk can. Two fingers could scoop up a lot…
+
+At the end of the summer the weeds in the lot grew so high that June could tunnel her way through them, making large green-roofed caves here and there. One of the boys let her share his cave with him and some afternoons when the others weren’t around, he took her in his arms and kissed her, pressing himself up against her. He was one of the big boys, fourteen, and when June was allowed to play with a boy of his age who was captain of the “run, sheepy, run” team which always won, she felt that she should be glad that he wanted to hug her. But there was wickedness in it. It was exciting.
+
+June was eight then, and at school, during recess, the girls joined hands and formed a circle and sang:
+
+> “Water, water wine-flower,
+ 
+
+ Growing up so high.
+ 
+
+ We are all young ladies
+ 
+
+ And we are sure to die.
+> All excepting Ju-une,
+ 
+
+ She is the fairest flower.
+ 
+
+ Fie for shame, fie for shame,
+ 
+
+ Turn around and tell your beau’s name.”
+
+===Chinese===
+琼为许多事挨过耳光。为跑到冰箱跟前、把手指头伸进炼乳罐里。两根手指能舀起好些呢……
+
+夏末，空地上的野草长得老高，琼能在里头钻出一条条地道，随处搭起一座座绿顶的大洞穴。有个男孩子让她分享自己的洞穴，有几天下午，趁别人不在跟前，他把她搂进怀里亲吻，把身子紧紧贴着她。他是个大孩子了，十四岁；琼能同这样年纪的男孩一起玩——他又是那支常胜的“跑吧，羊儿，快跑”队的队长——她觉得自己本该为他愿意搂抱她而高兴才是。可这事里头有邪气。真叫人激动。
+
+琼那年八岁。在学校里，课间休息的时候，女孩子们手拉着手围成一圈，唱道：
+
+> “水呀，水呀，酒花儿，
+ 
+
+ 长得这样高。
+ 
+
+ 我们都是小姑娘，
+ 
+
+ 迟早都要死掉。
+> 只有琼——恩是例外，
+ 
+
+ 她是最美的花儿。
+ 
+
+ 羞呀羞，羞呀羞，
+ 
+
+ 转过身去，说出你情郎的名字。”
+
+===Original===
+It wasn’t always June of course who was the “fairest flower.” Sometimes whole days passed before she was called upon to be one. It gave her a secret thrill to name the captain of the “run, sheepy, run” team. His name was Harvey. Then the girls joined hands again and sang:
+
+> “Harvey—Harvey’s a nice young man,
+ 
+
+ Comes to the door with his hat in his hand.
+ 
+
+ Takes off his gloves and shows her the ring,
+ 
+
+ Tomorrow, tomorrow the wedding will begin.
+> “Harvey’s sick and ready to die,
+ 
+
+ That will make poor Ju-une cry,
+ 
+
+ Oh June, Oh June, don’t you cry,
+ 
+
+ He’ll be better by and by.”
+
+Not long after this was a great upheaval. The Henreddy family moved to the city where there were no vacant lots and brooks and houses with wide lawns around them. Instead there was a long tenement which stretched the entire length of a block. There were stores downstairs and above there were five-room flats and back of each flat there was a porch as big as a room. Each porch had a gate to it, and when June went outside the gate, there was a long passageway down which she could walk, staring in at the other porches—some of them with geraniums, and nasturtiums in boxes nailed to the railing, and swings hanging in the middle of the porches…
+
+===Chinese===
+当然，“最美的花儿”并不总是琼。有时一连过去好几天，才轮到她当一回。轮到她叫出“跑吧，羊儿，快跑”队长的名字时，她心里有一阵隐秘的激动。他名叫哈维（Harvey）。于是女孩子们又手拉着手唱起来：
+
+> “哈维——哈维是个好青年，
+ 
+
+ 手里擎着帽子来到门前。
+ 
+
+ 摘下手套，亮出戒指，
+ 
+
+ 明天呀明天，婚礼就要办。
+> “哈维病了，眼看要不济，
+ 
+
+ 可怜的琼——恩要哭泣，
+ 
+
+ 噢琼，噢琼，你别哭，
+ 
+
+ 他呀，慢慢就会好起来。”
+
+此后不久，一场大变动来了。亨雷迪一家（Henreddy）搬进了城里，那里没有空地、没有小溪，也没有四周围着宽草坪的房子。取而代之的是一长排廉租公寓（tenement），整整占了一个街区。楼下是铺面，楼上是五居室的套间，每套套间后面有一座凉廊，大得像一间屋子。每座凉廊有一道栅门，琼走出栅门，便有一条长长的过道，她可以顺着它一路走，盯着别家的凉廊瞧——有的凉廊上，钉在栏杆上的木箱里开着天竺葵和旱金莲，廊子正中还吊着秋千……
+
+===Original===
+For lunch there was always potato soup and for supper there were bananas, bread and butter and jelly and tea. June didn’t like tea and she didn’t like jelly. And she didn’t like being sent after the bananas. “Get dead ripe ones,” her mother always said. “They ought to be only ten cents a dozen.” And Mother Grace told her if she couldn’t get them for ten cents in one place to go on to the next…
+
+There was housework to do. Wiping dishes and sometimes washing. Wiping up the floor, and worst of all, dusting. After June and Adele read the story of Polly Pepper from the Sunday School library, there was more fascination in housework. June even polished the faucets of the kitchen sink.
+
+Once there was a terrible scene. Mother Grace picked up dishes one by one and slammed them on the floor. Mr. Henreddy got behind her and tried to hold her and kept saying, “Grace, now Grace dear.”
+
+===Chinese===
+午饭永远是土豆汤，晚饭永远是香蕉、黄油面包加果酱，还有茶。琼不喜欢茶，也不喜欢果酱。她还不喜欢被打发去买香蕉。“要挑熟透了的买，”她母亲总是这么说。“一打就该只卖一毛钱。”格蕾丝妈妈还嘱咐她，要是这一家一毛钱买不着，就接着再走一家……
+
+家里有活儿要干。擦碗碟，有时也洗碗碟。擦地板，最要命的是掸灰尘。自从琼和阿黛尔读了主日学校图书馆里波莉·佩珀（Polly Pepper）的故事，干家务便多了几分迷人。琼连厨房水槽的水龙头都擦得锃亮。
+
+有一次闹了一场可怕的乱子。格蕾丝妈妈把碟子一只一只拿起来，狠狠摔在地上。亨雷迪先生（Mr. Henreddy）绕到她身后，想把她抱住，嘴里一个劲儿地说：“格蕾丝，好了，亲爱的格蕾丝。”
+
+===Original===
+June and Adele were making valentines—the next day they were going to get up early and distribute them to the other children around the porches—and they sat with gaudy bits of paper in their hands and whimpered as the smashing continued. Dan hustled them into the bedroom and made them go down on their knees and pray. Dave wouldn’t pray. He just sat with white lips and pretended to go on reading.
+
+Afterwards when it was over and Mother Grace was weak and shaking on the bed, Mr. Henreddy sent out for ice cream for the children, but June refused to eat hers. It was too terrible an evening to think of eating ice cream. She sat and wept. Wept for her mother, and for her father because he was so pathetic in his efforts to comfort them. And because ice cream, generally considered a treat, made the tragedy more poignant.
+
+The next day Mother Grace made a terse remark about losing her nerve and no more was said about it. June had a hideous feeling of shame and bitterness in her heart, but she did not blame her mother for a minute. Mother Grace was brave as a general rule. She had a sweet habit of “dressing up” in the afternoon. Not that she wasn’t neat and tidy in her pleasant house dresses in the morning. But on cleaning days when the floors had to be scrubbed or after a hard morning in the common laundry in the basement of the tenement, Mother Grace was exceptionally dainty.
+
+===Chinese===
+琼和阿黛尔正在做情人节贺卡——第二天她们要起个大早，把卡片分送给凉廊四周的其他孩子——摔碎声不断，她们手里攥着花花绿绿的纸片，坐在那里抽抽噎噎。丹（Dan）把她们赶紧推进卧室，叫她们跪下祷告。大卫（Dave）不肯祷告，只是嘴唇发白地坐着，装作接着看书。
+
+后来风波过去，格蕾丝妈妈虚脱了，躺在床上发抖，亨雷迪先生打发人出去给孩子们买冰淇淋，琼却不肯吃她那份。这么可怕的一个晚上，哪里还想得到吃冰淇淋。她坐在那里哭。为母亲哭，也为父亲哭——他那样百般抚慰她们，显得那么可怜。还因为冰淇淋——人人当作款待的东西——反倒叫这场悲剧更加锥心。
+
+第二天，格蕾丝妈妈只干巴巴提了一句自己“沉不住气”，这事便再没有人提起。琼心里有一种难堪的羞耻和苦涩，可她一刻也没有怪罪过母亲。格蕾丝妈妈平常是勇敢的。她有个可爱的习惯：下午“盛装打扮”一番。倒不是说她上午穿着那身舒服的家常衣裙不够整洁利落。可到了擦洗地板的大扫除日，或在廉租公寓地下层的公共洗衣房里苦干了一上午之后，格蕾丝妈妈会格外地娇雅起来。
+
+===Original===
+June loved to watch and help; to prepare the hot bath with just a drop of cologne, for Mother Grace couldn’t afford bath salts; to lay out the towels and the treasured silk kimono with storks and flowers embroidered on it. And afterwards to keep Adele quietly amused on the back porch while Mother Grace napped for fifteen minutes. She seldom allowed herself more for there was always sewing and mending to do in the afternoon.
+
+It was a special treat to be allowed to help at the dressing, to brush out the long twist of hair.
+
+“Oh dear, oh dear, won’t it *ever* get all grey,” she often said. It was beautifully white around her face and she was proud of it, for she was only thirty. “I’ve heard say that you could have your hair whitened, but I doubt it. There—that’s enough for the brushing of it. Just see if I get all the little hairs tucked-in in back, dear. The hand-glass, please. If it won’t curl, it’s got to stay tucked. Women who let their hair straggle on the back of their necks, add ten years to their age—” this denunciation of the careless woman coming through several hairpins which Mother Grace kept in readiness in her mouth to tuck some more.
+
+===Chinese===
+琼爱在旁边看着、搭把手；爱替她备好热水澡，滴上一滴花露水——格蕾丝妈妈买不起浴盐；爱把毛巾和那件心爱的、绣着仙鹤和花的丝绸和服（kimono）摆出来。过后再哄着阿黛尔在后凉廊上安安静静地玩，好让格蕾丝妈妈打上十五分钟的盹。她很少容许自己多睡，因为下午总有针线活和缝缝补补要做。
+
+能获准在梳妆时帮上一手，替她梳开那一头盘起的长发，更是一种特别的恩宠。
+
+“哎呀，哎呀，这头发到底能不能全白呀，”她常常说。她脸庞四周的头发已经白得很漂亮，她为之得意，因为她才三十岁。“听说有法子叫头发变白，我可有点儿不信。好了——梳到这儿就够了。亲爱的，瞧瞧我后脑勺的小碎头发都掖进去了没有。请把手镜递给我。它不肯打卷，那就只好掖着。任凭头发披散在后颈上的女人，等于给自己添上十岁——”这番对马虎女人的声讨，是从好几枚发夹缝里说出来的——格蕾丝妈妈嘴里预先含着发夹，好随时再掖上几枚。
+
+===Original===
+It was fun to powder her round neck and dimpled shoulder blades and still more fun to watch her with the pinkish, smelly powder for her face and the little dabs of rouge for cheeks and the lobes of her ears.
+
+There was a deep sigh of pleasure for her improved appearance and always the emphatic statement that she felt a hundred times better already.
+
+The toilet was completed when violet perfume was applied delicately to eyebrows and behind the ears, and as a reward for services rendered, to the flat bosom of June’s frock.
+
+This afternoon’s toilet always brought back the smiley corners to Mother Grace’s lips and eyes.
+
+===Chinese===
+替她圆圆的后颈和带着酒窝的肩胛扑粉，是一件乐事；看她往脸上扑那微微泛红、香喷喷的香粉，往两颊和耳垂上点那一小点一小点的胭脂，更是乐事。
+
+打扮一新之后，她要深深舒一口愉快的气，还总要斩钉截铁地宣布，自己已经舒坦了一百倍。
+
+梳妆的最后一道，是把紫罗兰香水轻轻点上眉梢、抹上耳后；作为对效劳的犒赏，也点上琼连衣裙那平平的胸前。
+
+这一番午后的梳妆，总能把笑意重新带回格蕾丝妈妈的嘴角和眼角。
+
+===Original===
+But in times of unusual stress, when the rent had to be paid and there was no money to pay it, or when Mr. Henreddy had been hypercritical about the breakfast set before him and had stamped around and made the atmosphere blue, there was relief to be found in what Mother Grace termed “dissipation.”
+
+June was sent down the street to spend fifteen cents on a bottle of ginger ale and the sewing that afternoon would be accompanied by sips of ginger ale highball.
+
+“Will you have just a taste of ‘oh-be-joyful’ in your ginger ale?” Mother would say gayly, and June would have a thimbleful added, not because she liked the taste, but because she liked to feel grown-up and companionable. And the warm feeling produced was very pleasant, too.
+
+Whenever Mother Grace referred to whiskey as “oh-be-joyful” she’d sigh, “dear old Uncle Charlie,” and there would follow stories about him and his whaling vessel and his iceboat on the Hudson and when Mother was a little girl. To which little June listened with absorbed attention—so absorbed, indeed, that she could not darn more than two holes in the afternoon.
+
+===Chinese===
+可到了格外艰窘的时节——房租该付了，却拿不出钱来付；或是亨雷迪先生对摆在面前的早餐百般挑剔，跺着脚走来走去，把气氛弄得乌烟瘴气——在格蕾丝妈妈所谓的“纵乐”里，总找得到宽解。
+
+琼被打发到街口去，花一毛五买一瓶姜汁汽水回来，那天下午的针线活，便有姜汁汽水兑成的海波酒，一口一口地啜着作陪。
+
+“你的姜汁汽水里，要不要来一点儿‘欢喜水’（oh-be-joyful）？”妈妈会快活地说。琼便让往里添上一顶针盖儿的量——不是贪那味道，而是喜欢那种长大成人、能同大人做伴的感觉。何况喝下去那股暖意，也实在叫人受用。
+
+每当格蕾丝妈妈把威士忌唤作“欢喜水”，她都要叹一声“亲爱的老查理舅舅（Uncle Charlie）”，接着便讲起他的故事——讲他的捕鲸船，讲他在哈德逊河（Hudson）上的冰船，讲母亲还是个小姑娘时候的事。小琼听得全神贯注——专注到一下午的工夫，袜子上的洞补不满两个。
+
+===Original===
+One of the little girls whom June played with was called “Cathern” and was a most intimate friend. She had ten dolls “up in the closet” and that phrase typified everything delightful to June. Once she wistfully asked Mother Grace if she didn’t have a doll “up in the closet” for her. “Damn that stingy Hall woman,” said her mother, and then scolded June for letting Mrs. Hall know that she wanted a doll by looking wistfully at Catherine’s.
+
+But she took two towels nevertheless and in some miraculous way with cotton and clothespins and crayons and scraps, made dolls of fascinating character and expression. And for mouths there were buttonholed slits, very conveniently opened for “nippy bottles” which you could buy at the store for two cents. “Cathern” had nothing like them.
+
+There were other things that Mother Grace did. When she noticed that “Cathern” and her sister “Gwadys” often had tea-parties in the afternoon (exclusive tea-parties to which no one was invited) she scrubbed the sooty back porch and put out a carpet and table and chairs and there suddenly appeared a surprise party of oatmeal cookies and cocoa molasses candy. And this was an exceptional party, for she invited not only Cathern and Gwadys (with intent to heap coals of fire perhaps) but six others beside.
+
+===Chinese===
+同琼一起玩的小姑娘里，有一个名叫“凯瑟琳”（Cathern）的，是她顶顶要好的朋友。她有十个娃娃“收在柜子里”——这几个字在琼心里，就是一切美妙事物的化身。有一回她眼巴巴地问格蕾丝妈妈，有没有一个娃娃也替她“收在柜子里”。“该死的霍家那个小气女人，”她母亲骂道，随即又训琼，怪她眼巴巴地望着凯瑟琳的娃娃，让霍尔太太（Mrs. Hall）知道了她想要娃娃。
+
+可她还是拿了两条毛巾，用棉花、衣夹、蜡笔和碎布头，变戏法似的做出了几个娃娃，神态个性个个迷人。娃娃的嘴巴是锁边缝的一道口子，张开正好可以塞“小奶瓶”（nippy bottles）——店里两分钱就能买到。“凯瑟琳”可没有这样的好东西。
+
+格蕾丝妈妈还有别的手笔。她注意到“凯瑟琳”和她妹妹“格瓦迪丝”（Gwadys）常常在下午开茶会（排外的茶会，谁也不请），便把烟熏得黑黢黢的后凉廊刷洗干净，铺出一块地毯，摆上桌椅，一场突如其来的惊喜茶会凭空出现了——有燕麦饼干，有可可糖蜜糖。这还是一场破例的茶会，因为她请的不止凯瑟琳和格瓦迪丝两个（也许是存心以德报怨，好叫人惭愧），另外还请了六个。
+
+===Original===
+And when Dave and Dan joined the choir and went away for a week’s vacation in a camp there was an evening treat for the girls every night. Sometimes it was ice cream and sometimes it was moving pictures and when it was ice cream, Mother Grace divided the pitcherful (it was now ten cents worth) into three equal parts, but somehow she could never finish hers.
+
+“A little goes a long way,” she assured them, and then there was an extra portion to divide.
+
+Mary was one of the porch children and the eldest of nine. She was a Catholic, and she told June of the mysteries of her religion and her saints one evening after the supper dishes were done, and before the smaller children had to be put to bed. The gleaming stars glimpsed through the network of porches, the soft warm night, and the dusky odorous alley made her disclosures all the more impressive. She also gave June the story of a saint to read, with the result that thereafter June prayed to Pelagia, her birthday saint, every time a whipping threatened. It didn’t avert the punishment, but her faith remained unshaken. Were the saints ever saved from the cauldrons of boiling oil by their prayers?
+
+===Chinese===
+待到大卫和丹进了唱诗班、去营地里度一个礼拜假的那阵子，姑娘们每晚都有一份晚间的款待。有时是冰淇淋，有时是看电影。轮到冰淇淋的时候，格蕾丝妈妈就把那一大罐（如今值一毛钱了）分成均等的三份，可不知怎么，她自己那份总吃不完。
+
+“一点儿就够受用老半天了，”她向她们担保，于是又多出一份来分。
+
+玛丽（Mary）是凉廊孩子里的一个，九个孩子中的老大。她是个天主教徒。一天晚上，晚饭的碗碟收拾停当、小的们还没被赶上床的当口，她给琼讲了她那宗教的种种奥义和她的圣徒们。从层层叠叠的凉廊间漏下的闪烁星光，温暖柔和的夜，昏暗而气味浓重的巷子，都叫她吐露的那些事格外深入人心。她还给了琼一篇圣徒的故事去读，结果是：从此以后，每当鞭子眼看要落下来，琼就向她生日的主保圣人佩拉吉亚（Pelagia）祈祷。祈祷并不曾叫惩罚落空，可她的信仰毫不动摇。圣徒们靠祈祷，从滚油的锅里被救出来过吗？
+
+===Original===
+One hot night, when the hurdy-gurdies were playing in the street, and the call of the “hot tamale” man and the voices of the passersby kept the night alive, Adele stuck her elbow in June’s ribs.
+
+“Tell me a story so’s I kin get to sleep,” she demanded.
+
+“Won’t!” June replied. “I’m thinkin’.”
+
+“All right for you. I’ll tell Mother how you went swimmin’ again with the boys after she told you not to.”
+
+“All right, then, I’ll make an old witch’s face at you and scare you.”
+
+“I’ll tell Mother on you for that too. Are y’gonna tell me a story?” she asked threateningly.
+
+===Chinese===
+一个炎热的夜晚，街头的手摇风琴咿咿呀呀奏着，卖“热玉米粽”（hot tamale）的小贩的吆喝和过路人的话语让这个夜晚活泛着，阿黛尔用胳膊肘顶了顶琼的肋骨。
+
+“给我讲个故事，好叫我睡着。”她要求道。
+
+“不讲！”琼回答。“人家在想事情呢。”
+
+“好啊，你等着。我要告诉妈妈，她叫你别跟男孩子去游泳，你又去了。”
+
+“那好，我就冲你做老巫婆的鬼脸，吓死你。”
+
+“这个我也要告妈妈。你到底讲不讲？”她威胁着问。
+
+===Original===
+A whipping had lost its novelties and much of its terror for June. She was about to pull her sister’s hair when she thought of St. Pelagia and a new game they hadn’t played. Adele snuggled her hot face against her shoulder and breathed on her neck while June narrated the trials and struggles of the early saints.
+
+“So you see,” she mumbled in conclusion, “if you ever expect to get to heaven, we’ve got to begin trying that stuff now. They all slept on the floor and hard boards and the stone floors of prison cells and ate nothing but bread and water. I don’t know what you’re going to do, but I’m going to sleep on the floor tonight.”
+
+“You ain’t gonna be the only martyr. Me too.”
+
+For weeks after that their bedroom at night was transformed into a bare cell, and to their glowing imaginations, visions of St. Pelagia and the Virgin with her little Christ child hovered around. And every night the smell of beer and whiskey came up in waves from the saloon below, and the Drunken Lady who lived in the flat above fell into bed and snorted and groaned with the heat all night.
+
+And then they moved away from the tenement and for a time life lost its poignancy.
+
+===Chinese===
+鞭子对琼来说早已不新鲜，恐惧也磨去了大半。她正要伸手揪妹妹的头发，忽然想起了圣佩拉吉亚，想起了她们还没玩过的一个新游戏。阿黛尔把滚烫的脸贴上她的肩膀，呵气在她的脖颈上，琼便讲起早期圣徒们的受难与挣扎。
+
+“所以你瞧，”她含含糊糊地收尾道，“你要是指望将来上天堂，咱们现在就得开始练这些苦功夫。他们全睡在地板上、硬木板上、牢房的石头地上，除了面包和水，什么都不吃。我不知道你打算怎么办，反正我今晚就要睡地板。”
+
+“殉道可不能让你一个人当了。也算我一个。”
+
+打那以后的几个星期，她们的卧室一到夜里就变成一间光秃秃的牢房；在她们炽热的想象里，圣佩拉吉亚和抱着小圣婴的圣母的幻影四下萦绕。而每天夜里，楼下酒馆的啤酒和威士忌气味一阵阵涌上来，住在楼上那套屋子里的醉婆娘一头栽到床上，带着一身的燥热，整夜打着鼾、哼哼着。
+
+后来他们从廉租公寓搬走了，有一段日子，生活失了它那尖利的滋味。
+
+### II / 二
+
+===Original===
+Life was becoming very difficult for June. There was nothing to do but read and go to school and help with the housework. Reading, in itself, might have been a pleasure, save for the fact that it was always interrupted to help prepare meals, to set tables, to make beds. Reading, moreover, seemed to make life even more of a problem.
+
+For instance, there was the question of her soul and where she was before she was born and what would be come of her afterward. In reading *Martin Eden*, she came across references to Herbert Spencer, and she borrowed *First Principles* from the library and was unhappy that she could not understand it. In reading Edgar Allan Poe, she found references to metempsychosis which was easier to understand and believe, after consulting works of reference. The word led to research in ancient religion. She bumped into Kant and Spinoza afterwards and found them insurmountable. Coming across Darwin, she was slightly encouraged at finding him relatively understandable, and Darwin led her to Huxley and Huxley to Fabre.
+
+She was learning a good deal, she reflected, not in the curriculum at the high school where she had to translate twenty lines each of French, Latin and Greek, write a theme, and read ten pages of dull history a day.
+
+She was studying continually, but in her reading, she had not found any references to adolescence, nor anything to explain why life was so unreasonably difficult and why she was so unhappy.
+
+In a sudden reaction from Zoroastrianism June became interested in the Episcopal church which her mother had attended as a child and her grandmother before her. But enjoyment of the elaborate services was at best a mournful one, nor did the pleasurable conviction of sin come to her until she fell in love. This happened when she was fifteen.
+
+---
+
+===Chinese===
+日子对琼来说变得非常难熬。除了读书、上学、帮着做家务，无事可干。读书本身原可以是一桩乐事，只可惜总要被打断——去帮着做饭、摆桌子、铺床。不但如此，读书似乎反倒让生活更成了一道难题。
+
+比方说，灵魂的问题：她出生之前在哪里，死后又将怎样。读《马丁·伊登》（Martin Eden）时，她碰到提起赫伯特·斯宾塞（Herbert Spencer）的地方，便从图书馆借来《第一原理》（First Principles），却读不懂，心里闷闷不乐。读埃德加·爱伦·坡（Edgar Allan Poe）时，她发现了灵魂转世的说法，查过工具书之后，这个说法倒既好懂又好信。这个词引着她去研究古代宗教。随后她一头撞上康德（Kant）和斯宾诺莎（Spinoza），发觉他们高不可攀。碰到达尔文（Darwin）时，见他相对好懂，她稍稍受了鼓舞，达尔文又把她引到赫胥黎（Huxley），赫胥黎引到法布尔（Fabre）。
+
+她琢磨着，自己学到的这许多东西，可不是在中学的课程表里学的——在学校，她每天得各翻译二十行法文、拉丁文和希腊文，写一篇作文，读十页乏味的历史。
+
+她不停地在学，可在读过的书里，她没有找到任何一处提到青春期，也没有什么能解释，为什么生活这么不讲道理地艰难，为什么她这么不快活。
+
+从琐罗亚斯德教（Zoroastrianism）猛然回过头来，琼对圣公会（Episcopal church）起了兴致——母亲小时候常去的那座教堂，外祖母在她之前也常去。可那繁复礼拜的享用，往好里说也只是哀愁的一种；至于那种甜滋滋的罪愆自觉，更是直到她坠入情网才姗姗而来。那是她十五岁上的事。
+
+---
+
+===Original===
+She was terribly sensitive about this new passion which gripped her and left her hot and cold and on the verge of tears, morning, noon and night. She was afraid that her brothers would get possession of the diary which she kept and read about it, and quote some passage to enrage her.
+
+They had done so often enough before—quoted little things, bits of religious ecstasy, scraps about her friends. And she used to become frightfully angry and chase them around the house with the bread knife until they were afraid and told Mother Grace that she was a wild cat. June never would have touched them with it, but she used to pummel them with her fists and bite them and pull their hair till they lost their tempers and fought back.
+
+For a while it had seemed that no hiding-place was safe. If she put the diary under her mattress and locked the door of her bedroom, they would climb on the shed above the kitchen and in at the window, or they would pry open the door of the bedroom with a knife. Then they would read it, with their heads together over the fire, and giggle and learn passages of it by heart, to recite later. As furious as June became, however, she never ceased keeping it, because she was lonesome and the little red book was her only comfort. Finally a place was found for it underneath the carpet of the back stairs and then she felt safe.
+
+This was an emotion more sacred than God and the little Jesus. It must be concealed from everyone, even from herself; only when she was alone, out under the trees in the park with her face pressed to the grass and her body clutching the warm throbbing earth or when she was in her room at night with all the lights out—only then, could she let the hurrying thoughts and desires swarm through her mind, leaving her body aching and trembling.
+
+---
+
+===Chinese===
+对这攫住她的新激情，她敏感得要命——它害她忽冷忽热，从早到晚动不动就到了流泪的边上。她怕兄弟们把她记的日记弄到手，读到它，再挑出一段来气她。
+
+这种事他们从前干得多了——引些只言片语，什么宗教狂喜的片段啦，关于她朋友的碎语啦。她于是火冒三丈，抄起切面包刀满屋子追他们，追到他们害了怕，跑到格蕾丝妈妈（Mother Grace）跟前告状，说她是一只野猫。琼从不会真拿刀碰他们，可她会抡拳头捶他们、咬他们、揪他们的头发，直到他们也动了火，还起手来。
+
+有一阵子，似乎哪儿藏都不保险。她把日记压在褥子底下、锁上卧室的门，他们就爬上厨房顶上的棚屋，从窗户翻进去；要不然，就用刀把卧室的门撬开。然后他们凑着火炉、头挨着头读它，一面咯咯地笑，把一些段落背熟，留着日后朗诵。可是琼无论气成什么样，从来没有停过笔——她孤寂，那本红色小册子是她唯一的安慰。后来终于在后楼梯的地毯底下寻着一个藏处，她这才觉得安稳了。
+
+这是一种比上帝和小小的耶稣更神圣的情感。它必须瞒过所有人，甚至瞒过她自己；只有当她独自一人，在公园的树下，脸贴着青草、身子搂着温暖悸动的大地，或是夜里在自己房中、灯全熄了——只有那时，她才能放那些匆匆的思想和欲望蜂拥着漫过心头，留下她的身子又酸又颤。
+
+---
+
+===Original===
+She had had attachments before, but in retrospect they seemed dully insipid. There was none of the early companionship which she had enjoyed with her mother. Mother Grace no longer called her a comfort. Instead she wondered what had “gotten into” her three eldest children. Relatives were strangers who were familiar with June and could take liberties with her and her emotions. She would have loved her brothers—but they were ashamed of being fond of their sister, and would suffer no expression of love from her. They were cold and aloof to each other, except when drawn together in times of storm; the poverty-stricken tenement on the South Side, and the time Mother Grace became hysterical and broke everything in sight—these colossal things made them run together and clutch each other. They had each other and everything else in the world was terrible and mysterious. For brief hours they showed their love and were not ashamed.
+
+June had loved Georgie Spielberger because when Mary Milady punished her for getting wet in a storm, he sympathized with her and consoled her. She had loved Adam Sunquist although he had protruding teeth, because he had said that she could go in swimming with the crowd if she wished, even if they did go in naked. June was six and he was eight, and although his freckles and his teeth prevented him from being just the one she would have chosen for her lover, she was grateful for his attentions. Feminine delicacy interfered on this occasion, so they took a “hitch” on the back of the mail-carrier’s wagon and rode up the mountain to get apricots. But June ate so many of them that she became ill and from that time on hated the apricots and the boy who led her to them.
+
+Then there was a fair-haired boy who sat two seats behind her in Miss Davis’ room at school. In a fit of boredom on a hot day, she sent him a shy little note—“I love you.” The reply was not at all gallant. Pursued, he fled. His note read, “Well, I hate you. You think that you’re the smartest in the room.” June replied, “I hate you, too.” That was all. But at the close of school when they had sung “Now the day is over,” and Miss Davis asked all those who had not whispered during the day to rise, and June rose and he rose, a tragedy occurred. The little telltale across the aisle raised her hand and said, “Miss Davis, June and Roy have been passing notes.” And they had to stay in after school, both of them. The teacher was very anxious to hear what the notes contained, but June would not tell, nor he. She stood at the teacher’s desk and wept and the boy stood sullen and obstinate. They would not tell her although she kept them for two hours.
+
+In spite of the fact that the boy carried June’s books home from school and told her that he did not mean what he said in his note, she hated him forever after.
+
+When she was twelve, she loved Jim Pickering because he also paid attention to her when no one else did. Jim was a man; he was eighteen and worked on a ten-twenty-thirty cent stage as a hypnotist and wrote poetry. All the girls on the block were crazy about him. His attentions appealed to June’s sense of vanity. Mr. Henreddy, in one of his recurrent moods of superiority, would not let his daughter play with the girls of the neighborhood nor join in their good times—Mother Grace assisting him in carrying out his idea of exclusiveness—and June envied them and tried to get even with them by inciting their jealousy. Every evening she sat on the front porch and listened to Jim’s poetry. Then one day Mother Grace accused her, laughing lightly, of having a “case” on him which shamed and disgusted June so that she fled whenever he was around.
+
+---
+
+===Chinese===
+在这之前她也有过几段依恋，可回头想来，都淡而无味。她同母亲早年享有的那份亲密陪伴，已荡然无存。格蕾丝妈妈不再唤她作“小安慰”了，反倒纳闷她那三个最大的孩子到底“中了什么邪”。亲戚们成了熟人般的陌生人，同琼熟不拘礼，随意打趣她和她的感情。她本会爱她的兄弟们——可他们羞于对姊妹亲热，也受不了她流露半点爱意。彼此之间冷冷的、疏远的，只有风波临头才被拽到一处：城南（South Side）那栋穷困的公寓楼，格蕾丝妈妈歇斯底里发作、见什么砸什么的那一回——这些天大的事让他们跑到一处，紧紧抓住彼此。他们还有彼此，世上其余的一切都可怕而神秘。短短几个钟头里，他们显出爱来，且不以为耻。
+
+琼爱过乔治·施皮尔伯格（Georgie Spielberger），因为玛丽·米拉迪（Mary Milady）罚她暴雨天淋湿了身子的时候，他向着她，安慰她。她也爱过亚当·桑奎斯特（Adam Sunquist），尽管他门牙外暴——因为他说过，她要是愿意，尽可以跟大伙儿一起去游泳，哪怕他们都是光着身子下的水。那年琼六岁，他八岁；他的雀斑和牙齿使他够不上她挑情人时会挑的那一个，可对他的殷勤，她心存感激。只是这回女儿家的娇羞从中作梗，于是他们扒着邮差马车的后板搭了一段车，坐上山去摘杏子。谁知琼吃得太多，吃病了，从此恨透了杏子，也恨透了引她去吃杏子的那个男孩。
+
+后来还有一个金头发的男孩，在学校戴维斯小姐（Miss Davis）的教室里坐在她后面隔两个位子。一个热得发慌的日子，一阵烦闷上来，她递给他一张怯生生的小条子——“我爱你。”回信一点也不殷勤。被人追着，他逃了。他的条子上写着：“哼，我恨你。你以为你是全教室最聪明的。”琼回敬：“我也恨你。”就这么完了。可是放学前唱完《白日已尽》（Now the day is over），戴维斯小姐请白天没交头接耳的人起立，琼站了起来，他也站了起来，一桩惨剧发生了。过道那头那个多嘴的小丫头举手说：“戴维斯小姐，琼和罗伊（Roy）传纸条了。”于是两个人都得放学后留堂。老师极想知道纸条上写了什么，可琼不肯说，他也不肯。她站在讲台边哭，男孩绷着脸、犟着脖子站在一旁。老师留了他们两个钟头，他们还是不肯说。
+
+尽管那男孩放学替琼把书背回家，还告诉她纸条上写的不是真心话，她从此还是恨他，恨到底。
+
+十二岁上，她爱过吉姆·皮克林（Jim Pickering），因为也是在没人理睬她的时候，他向她献殷勤。吉姆是个男人了；他十八岁，在一家十、二十、三十美分票价的戏园子里当催眠师，还写诗。街坊上的姑娘个个为他痴狂。他的殷勤满足了琼的虚荣心。亨雷迪先生（Mr. Henreddy）那股高人一等的脾气一阵阵发作，不许女儿同街坊的姑娘们玩，也不许加入她们的乐子——格蕾丝妈妈帮着他把这份孤高的做派贯彻到底——琼羡慕她们，便想法子挑起她们的醋意，好扳回一城。每天傍晚她坐在前廊上，听吉姆念诗。后来有一天，格蕾丝妈妈轻声笑着打趣，说她跟吉姆“有了意思”，臊得琼又羞又恶心，打那以后，只要他在跟前，她就躲开。
+
+---
+
+===Original===
+But she had never before been troubled by thoughts of a man’s arms and lips. Her mind had never seemed to be connected with her body and it was strange and wonderful that a thought, a glance, could make a little shiver of delight run through her.
+
+The day June fell in love, Mother Grace was in the hospital. June had just received word from Mr. Henreddy that she had a little brother and that he hoped she was glad. She was glad, but not in the way he thought. Tension was relieved; a subject was no longer avoided in the house; Mother Grace would no longer look out of haunted eyes, and now she could wear some sensible clothes again instead of loose, unheard-of garments. And she wouldn’t walk around the house any more at night like a silent, dusky ghost.
+
+The baby—June couldn’t realize. She hadn’t seen him yet. And she had other things to think of. Something had just happened to her and she was not yet sure what it was. From all the novels she had read, she suspected that she had fallen in love. She had fallen in love at first sight even. It was a remarkable thing, a joyous thing, and in a peculiar way, she was happy. She was happy but she wanted to cry. And she was sure that she didn’t want to cry because of this new feeling, but because “Miserere” was being played on a hurdy-gurdy down the street. She always wanted to cry when she heard it.
+
+It had happened at two o’clock in the afternoon. June was sitting on the porch crocheting some wash rags for the family.
+
+===Chinese===
+可是，从一个男人的臂膀和嘴唇生出的念头，从前可从来没有搅扰过她。她的头脑从前仿佛同她的身子不相干似的，如今一个念头、一记眼风，就能让一阵快乐的轻颤窜遍全身——这又古怪，又奇妙。
+
+琼坠入情网的那一天，格蕾丝妈妈正住在医院里。琼刚收到亨雷迪先生的信，说她有了一个小弟弟，他希望她听了高兴。她是高兴的，只是不是他料想的那种高兴。绷紧的弦松了；家里有一桩话题再不用避着了；格蕾丝妈妈再不用一双惶惶的眼睛看人了，如今又能穿上些像样的衣裳，不必再穿那些宽松得没听说过的家伙。她夜里也不会再像一无声息、黑黢黢的幽灵似的，在屋子里走来走去了。
+
+那个婴儿——琼还认识不到。她还没见过他呢，她也有别的事要想。有件事刚刚在她身上发生，她还拿不准是什么。凭她读过的一切小说，她疑心自己是恋爱了。甚至还是一见钟情。这是桩了不得的事，桩欢喜的事，而且用一种古怪的方式，她是快活的。她快活，可她想哭。而且她拿得准，她想哭不是因为这份新感情，而是因为街那头的手摇风琴正奏着《怜悯经》（Miserere）。每逢听见它，她总想哭。
+
+事情发生在下午两点钟。琼坐在廊子上，给全家钩织洗脸巾。
+
+===Original===
+Half an hour before, she had found a four leaf clover—the first that she had ever seen. She was thrilled in a curious way by it. With the sweet superstition of adolescence, she felt that something was going to happen to her, and that something was not connected in any way with the new baby.
+
+The afternoon sun was filtering through the trees and the pavements were hot. There were some lilac bushes in the next yard and the fresh sweet smell swirled around her like a host of silent bees. She was stung with beauty.
+
+Suddenly she heard steps on the porch next door. She glanced up casually to find a pair of keen blue eyes looking at her. The house had been empty for a long while, and June knew that someone had moved in from down the street. This was the first she had seen of the new family. She had heard a baby crying, heard a woman’s voice sighing once in a while, “Oh Gawd” or “Oh that brat,” from the room which faced the Henreddy dining-room and opened on an air shaft and she heard a violin whining and exulting now and then, late in the afternoon.
+
+This man who caused such a shudder to shoot through her was Mr. Armand, as she found out afterward, who played in the symphony orchestra. Neighbors on the other side of the street knew him and his family because they had lived there for fifteen years. His wife had sung as a soloist before he married her, they said. He had fallen in love with her three summers before. She didn’t ever sing anymore. All she did was wheel the baby up and down the street and sew some tiny garments which were far too small for the child which she held in her arms. Mother Grace had seen her and said succinctly, “Another coming? Oh Lord, three small children in two adjoining houses!”
+
+===Chinese===
+半个钟头之前，她找到了一株四叶草——她见过的头一株。它让她生出一种奇异的激动。怀着青春期甜甜的迷信，她觉得有什么事要落到她头上了，而那件事同新生的婴儿毫不相干。
+
+午后的太阳筛过树影，人行道晒得发烫。隔壁院子里有几丛丁香，新鲜甜润的香气绕着她打旋，像一群无声的蜜蜂。她被美蜇了一下。
+
+忽然她听见隔壁廊子上有脚步声。她随随便便抬眼一望，正撞上一双锐利的蓝眼睛在瞧她。那栋房子空了许久，琼知道有人从街那头搬了进来。这家人她还是头一回见着。她听见过婴儿啼哭，听见过一个女人的声音不时叹气——“哎，老天爷”或是“哎，那小讨债鬼”——从那间正对亨雷迪家饭厅、开向通风井的屋子里传出来；她还在傍晚很晚的时候，不时听见一把小提琴呜咽着、欢唱着。
+
+这个让她浑身掠过一阵战栗的男人，是她后来才知道的，阿尔芒先生（Mr. Armand），在交响乐团里演奏。街对面的邻居认识他和他一家，因为他们在那边住了十五年。据说他妻子嫁他之前当过独唱演员。他是在三个夏天之前爱上她的。如今她再也不唱了。她成天做的事，就是推着婴儿在街上走来走去，缝些小衣裳——比起她怀里抱的那个孩子，那些衣裳小得远远穿不上。格蕾丝妈妈见过她，一针见血地说：“又有了？天哪，紧挨着的两栋房子，三个小娃娃！”
+
+===Original===
+The man stood there for a long moment, fumbling for a key and piercing June with his sharp eyes. His hair was cropped short and brushed straight off his forehead which was high on each side of his temples. His nose was long and sharp and his chin was square with a deep dimple in it and he kept it in the air as though he were laughing contemptuously at the whole world. He was well groomed and he held his shoulders haughtily, and June noticed afterward that he swaggered as he walked.
+
+She liked the interested look in his eyes; there was something personal about it that made her feel grown up. She felt her face flushing but she couldn’t turn away till he found the key and entered the house. Then she looked at her hands which were trembling in her lap and which had turned cold although she felt hot all over.
+
+June got up quickly and went into the house for her hat, throwing her crocheting on the dining-room table.
+
+“Where you going?” Adele asked. She was dusting the books on the open shelves and she looked worn and tired. “Let me come too, please, June,” and although her sister didn’t answer her, she flung the duster behind the door and came with her, hatless and with a smudge on her cheek.
+
+===Chinese===
+那男人在那里站了好一阵，摸索着找钥匙，一双锐利的眼睛把琼钉在原地。他的头发剪得短短的，从额前直直向后梳去，额角两边高高的。鼻子又长又尖，下巴方方的，中间一道深陷的酒涡，而他把下巴翘得高高的，仿佛正冷冷地讥笑整个世界。他衣饰整洁，肩膀傲然端着，琼后来还留意到，他走起路来大摇大摆。
+
+她喜欢他眼睛里那副兴致勃勃的注视；那里面有某种专对着她来的东西，让她觉得自己长大了。她感到脸上一阵发烧，却怎么也转不开眼，直到他摸出钥匙，进了屋。她这才低头看自己搁在膝上的那双手——手在抖，而且冰凉，尽管她浑身发着热。
+
+琼霍地站起身，进屋去拿帽子，把钩了一半的活计往饭桌上一扔。
+
+“上哪儿去？”阿黛尔（Adele）问。她正在给敞开式书架上的书掸灰，一脸倦怠。“带上我一块儿去，好么，琼。”姐姐虽没有答她，她还是把掸子往门后一扔，跟着来了——没戴帽子，腮帮上还蹭着一道灰。
+
+===Original===
+“I hate that house,” she said. “And I hate Mrs. Cummins.” Mrs. Cummins was temporary housekeeper during their mother’s absence. “And I hate to dust and wash dishes. I hate the new baby too. It only means that we’ll be tied down all afternoon so that we can’t run away together for picnics as we used to. We’ll always have him whimpering around. Do you remember how all day long the Weiss girls had to take care of their baby brother?”
+
+“And mother’ll be more cranky and particular about things and there’ll be more work around the house with a kid. Oh, damn!” She bit her lips to keep from crying.
+
+“Well,” she said at last with a resignation which seemed very sweet to June—“well, there’s one comfort. You and I’ll get noble, just like *Beulah*, wheeling a carriage up and down the street and walking the floor with him and taking care of him while he’s sick. Do you mind awfully having this baby come?”
+
+===Chinese===
+“我恨那栋房子，”她说。“我恨卡明斯太太（Mrs. Cummins）。”卡明斯太太是母亲不在家期间临时请的管家。“我恨掸灰，恨洗碗。我也恨那个新生的小子。他一来，无非是叫咱们整个下午拴在家，再不能像从前那样一块儿溜出去野餐。他还要整天黏在身边哼哼唧唧。你记不记得，韦斯家的姑娘们成天成天地看护她们的小弟弟？”
+
+“母亲的脾气也会更坏，事事更挑剔，家里添个孩子，活计还得更多。唉，该死！”她咬住嘴唇，免得哭出来。
+
+“唉，”她终于说道，那认命的口气在琼听来甜得很——“唉，也有一样安慰。你我也会变得高尚起来，就跟《比尤拉》（Beulah）里似的，推着婴儿车在街上走过来走过去，抱着他在屋里踱步，他病了咱们守着他。这个小的来了，你心里是不是烦得很？”
+
+===Original===
+“No!” June snapped at her, more from the intensity of emotion than from actual ill-temper. “That’s just one little worry.”
+
+“What’s the matter then?”
+
+“Everything.” And June began to run wildly through the short grass till she was completely out of breath and Adele gasped as she caught up.
+
+Arriving at the lake front, they clambered out on the breakwater which jutted like a pointed finger in the deadly calm water. Far out, on the very end, they sat among the rocks and listened to the water sobbing softly around the rotten wood. In a tiny patch of dirt which had settled there, a dandelion was growing, smiling up at the sky lonesomely. Its gay color stabbed the air. Every once in a while, a little wave leaped and sparkled with another splash of color which greeted the flower. A breeze sprang up as the sun settled on the skyline, and stirred the wisps of hair around their hot faces. It was like a caress and June thought of Mr. Armand’s long fingers.
+
+===Chinese===
+“不烦！”琼冲她嚷了一句，倒不是真发脾气，是感情太满了。“那不过是桩小小的烦恼。”
+
+“那你是怎么了？”
+
+“什么都烦。”琼说完就疯也似的在矮草地上跑起来，跑到上气不接下气，阿黛尔追上她时，也喘作一团。
+
+到了湖边，她们爬上防波堤——它像一根手指，直直戳向死寂的湖水。远远的，在堤的最尽头，她们坐在乱石间，听水在朽木四周轻轻地啜泣。在一小块沉积下来的泥土里，长着一株蒲公英，孤零零地仰着小脸朝天空微笑。它那欢快的颜色刺破了空气。隔不多时，一个小浪跳起来，闪出另一片色彩的泼溅，向那花儿致意。太阳落到天际线上时，一阵微风起了，撩动她们发烫的脸庞边丝丝的碎发。那像是一次爱抚，琼想起了阿尔芒先生修长的手指。
+
+===Original===
+“Why don’t you say something?” Adele burst in on her thoughts. “You haven’t spoken to me for days, and you’ve got that silent look I don’t like. What are you thinking about?”
+
+“I was thinking of the hate we have inside of us,” June lied. “You hate everything and so do I. I hate the springtime. It’s so restless and uncomfortable. You never want to do what you ought to be doing. You can’t sit still and read and if you have to dust a room or wash dishes you have an awful ache in your heart. I tell you I hate it.”
+
+But really June didn’t hate it. She loved to be bitten by fierce emotion. This steady restlessness had suddenly become a torment but she would not have given it up now that she knew what it was.
+
+They sat there for a long time, Adele pulling out a tattered copy of *Jane Eyre* from the blouse of her dress and devouring it with an absorbed expression on her lean little face.
+
+June stretched out on the rocks and let the wind kiss her lips and listened to the gurgling of the water around.
+
+It was twilight when they reached home.
+
+===Chinese===
+“你怎么不说话？”阿黛尔打断了她的思绪。“你几天没同我说话了，脸上带着那副我不爱看的沉默相。你在想什么？”
+
+“我在想咱们心里装的恨，”琼撒了个谎。“你恨一切，我也恨一切。我恨春天。它那么躁，那么不自在。你从不想做你该做的事。你坐不住，看不进书，要是非叫你掸屋子、洗碗，你心里就疼得厉害。我告诉你，我恨透它了。”
+
+其实琼并不恨它。她爱让凶猛的情感咬啮。这一份持续不断的躁动骤然成了苦刑，可如今既已知道它是什么，她断不肯撒手了。
+
+她们在那里坐了许久，阿黛尔从衣襟里掏出一本破烂的《简·爱》（Jane Eyre），瘦瘦的小脸上带着全神贯注的神情，狼吞虎咽地读。
+
+琼在岩石上舒展开身子，任风吻她的嘴唇，听四周的水汩汩作响。
+
+她们到家时，已是黄昏。
+
+===Original===
+June discovered before the week was over that Mr. Armand, during the spring and summer months, led band concerts in the park a block away from her home. All through the summer the year before, she used to lie in bed and thrill at the little wisps of melody that floated in on the fragrant night. Often she begged her mother to let her go. There was little enough melody in their regular and placid lives. Her existence for the last six years had been so calm and restrained that now some little thing like a strain of music, the glance of a man’s eye as he passed and the scent of a summer night aroused her strangely. There were no adventures to make her realize that life was joyful. When Adele and June were younger and their parents had been engrossed in making ends meet, there had been opportunities to run away and mingle with the crowds of children in playgrounds and play in the dirty streets with strange little girls and tell them wild, imaginative tales. Even the boys that June used to play with who now came to the house were distant and different. It was a humdrum life of lonesomeness and she was fifteen.
+
+Adele and June made up their minds that while Mother was in the hospital and Mr. Henreddy was working nights they would take advantage of the freedom and go to the concert. Adele was by nature more cautious and conscientious than June but she longed so to get away from the house that she was easily persuaded to do what she considered a wicked and thrilling thing.
+
+“Suppose the boys tell?” she whispered.
+
+“I know they won’t.” June was very confident of that. “I’ve got something on both of them, and they don’t dare. You didn’t know and you mustn’t tell, but Dan broke a window on the next block and got arrested for it. He made me promise not to tell, but I will if he starts snitching on us. And Dave is fighting—real prize fights—in the back room of the Emery Street saloon. Mother doesn’t know that either. One day he broke a thumb. I promised I wouldn’t tell her, so they won’t dare tell anything that we do.”
+
+===Chinese===
+不出一个礼拜，琼便发现，春夏两季，阿尔芒先生在离家一个街区远的公园里指挥露天乐队音乐会。前一年整个夏天，她常躺在床上，为芳香的夜里飘进来的几缕旋律而颤栗。她常常恳求母亲让她去。她们那种刻板平静的生活里，旋律本来就少得可怜。这六年她的日子过得如此安稳、如此收敛，以至于如今一点小小的事——一节乐曲、一个走过男人的一瞥、一个夏夜的气息——都会离奇地撩动她。没有奇遇让她明白生活是快乐的。阿黛尔和琼更小的时候，父母埋头挣钱、维持生计，她们还有机会溜出去，混进操场上一群群的孩子中间，在肮脏的街上同陌生的小姑娘玩，给她们讲天花乱坠的故事。连琼从前一起玩、如今上门来的那些男孩，也疏远、变样了。这是一种寂寞的、单调乏味的生活，而她十五岁。
+
+阿黛尔和琼打定了主意：趁母亲住院、亨雷迪先生上夜班的当口，占一占这份自由，去听一场音乐会。阿黛尔生性比琼谨慎、比琼有责任心，可她实在太想逃离那个家，所以一劝就通，去干那件她认定又罪过又刺激的事。
+
+“要是男孩们说出去呢？”她悄悄问。
+
+“我知道他们不敢。”琼对此满有把握。“他们俩的把柄都在我手里，量他们不敢。你原先不知道，也千万别说出去：丹（Dan）打破了下一个街区的窗户，为这个被抓过一回。他逼我发誓不说，可他要是敢告我们的状，我就说出去。还有大卫（Dave）在打拳——真刀真枪的职业拳——在埃默里街（Emery Street）酒馆的后屋里打。这件事母亲也不知道。有一天他还打断了一根拇指。我答应过她不说出去，所以他们也不敢讲我们干的任何事。”
+
+===Original===
+It had showered that afternoon, and all the park was cool and moist. People were hurrying to the concert to get seats. A slight breeze stirred the women’s clothes and wafted faint perfumes to June as the children passed them. Every now and then a little toad hopped across the path.
+
+“Everything smells so good!” and Adele sniffed ecstatically.
+
+They arrived at the concert ground early and found seats in the second row of the benches where they faced the bandmaster and could watch his every movement. They waited and waited. There was a continual babble of voices, but Adele and June were silent.
+
+Then Mr. Armand strode through the crowd, and there was a ripple of applause as he came which swelled and swelled. He was tall and lithe. June noticed again with a thrill the aggressive way he carried his shoulders.
+
+===Chinese===
+那天下午下过一场阵雨，整座公园又凉又湿。人们赶着去音乐会占座。微微的风掀动妇女们的衣裙，孩子们从身边跑过时，把淡淡的香气一阵阵送到琼的鼻端。时不时有一只小癞蛤蟆蹦过小路。
+
+“什么都这么香！”阿黛尔如醉如痴地嗅着。
+
+她们早早到了音乐会场，在长凳第二排寻到位子，正对着乐队指挥，他的一举一动都看得见。她们等啊，等啊。人声嗡嗡不断，阿黛尔和琼却沉默着。
+
+随后阿尔芒先生大步穿过人群，他一路走来，掌声的涟漪一浪高过一浪。他高挑而矫健。他肩膀那副咄咄逼人的架势，琼又怦然心动地注意到了。
+
+===Original===
+Adele nudged her sister as he passed. “He lives next door to us now,” she whispered. “I’ve seen him pass a couple of times. He knows father because he always speaks to him.”
+
+June kicked her under the bench to make her keep quiet. She was irritated that Adele should break the sensuous stillness that enveloped her and she was angry and jealous that her sister should have seen him more often than she. And it was then too, that he passed her seat, which was on the outside by the aisle, and his hand brushed hers. The contact made her catch her breath and an agreeable quiver came to her heart.
+
+For the rest of the evening June gazed at him with an intensity which he must have felt, she reasoned, because every now and then he’d look her way and smile. And all the while the spell grew and grew.
+
+---
+
+===Chinese===
+他走过时，阿黛尔用胳膊肘碰了碰姐姐。“他如今就住在我们隔壁，”她悄声说。“我见过他几回。他认识爸爸，因为他回回都同爸爸打招呼。”
+
+琼在长凳底下踢了她一脚，叫她闭嘴。阿黛尔搅破了裹着她的那层官能的静谧，她心头火起；妹妹见他的次数竟比她还多，她又气又妒。也正在那时，他打她的座位边走过——她的座位在外侧靠过道——他的手擦到了她的手。这一触让她屏住了呼吸，一阵快意的震颤涌上心头。
+
+那晚余下的时光，琼目不转睛地望着他，那份专注，她推想，他一定感觉到了——因为他时不时朝她这边望过来，微微一笑。而那魔咒自始至终越结越深。
+
+---
+
+===Original===
+A week later, Mother Grace came home from the hospital with a tiny atom in her arms which she put in a clothes basket on the floor. The family bulldog smelled at it for an instant and woofed joyously. The tip of his tongue stood out as though he would like to give it a mighty and slobbery kiss that would engulf it. But he looked at Mother and slunk away.
+
+Mother seemed tired. She showed no pride in her new possession. All day long she sat at the window with her brows puckered. Although Mr. Henreddy wanted her to go to bed, she stubbornly refused.
+
+A feeling of awe swept over June every time she looked at her mother. Once in a great while when she managed to play with any of the children in the neighborhood, she had caught fragments of conversation which recalled Sadie Spielberger and her revelations. Also, in the tenement on Twenty-second Street, Mrs. Cleary had had a baby and June remembered how she had hidden her head under the covers and strangled the sobs in her throat as sounds came down the airshaft.
+
+June wanted to question Mother Grace about it, but it took more courage than she possessed. It was only when the library grew dusky and the baby, whom father called “Glubb” was being nursed preparatory for bed that she could ask her—“Mother Grace, did it hurt?” and clutch her hand.
+
+===Chinese===
+一个礼拜后，格蕾丝妈妈从医院回了家，怀里抱着一个小不点儿，把他放在地板上的衣篮里。家里的斗牛犬过来嗅了一嗅，欢快地呜了一声。它的舌尖伸在外头，仿佛想给那小东西一个湿漉漉的大大的吻，大得能把他整个吞没。可它看了看母亲，灰溜溜地走开了。
+
+母亲显得疲惫。对这个新到手的小东西，她没有显出一点得意。她整天坐在窗前，眉头蹙着。亨雷迪先生要她上床歇着，她执意不肯。
+
+每回望着母亲，一种敬畏便掠过琼的心头。偶尔她设法同街坊的孩子玩上一玩时，也曾捕捉到谈话的碎片，叫她想起萨迪·施皮尔伯格（Sadie Spielberger）和她泄露的那些天机。还有，在二十二街的公寓楼里，克利里太太（Mrs. Cleary）生过一个孩子，琼记得，那些声音顺着通风井传下来时，她把头蒙在被子里，把喉咙里的呜咽硬生生掐死。
+
+琼想就这个问问格蕾丝妈妈，可那需要的胆量，比她的多。直到书房暗下来、父亲唤作“格拉布”（Glubb）的婴儿被喂着奶准备睡下的时候，她才能问出口——“格蕾丝妈妈，疼吗？”——一面攥紧她的手。
+
+===Original===
+“Who’s been saying things to you, or what have you been reading?” Her tone was brusque. “It was nothing much. Wore me out somewhat. Have you got the dishes washed?”
+
+The children had never known what it was to have Mother sick before, so her irritability, added to increased household duties made their lives seem dark. Adele and June used to cry in bed at night. June’s only relief during that long hard summer were the moments when her blood ran fire at Mr. Armand’s glance.
+
+She saw him three times a day regularly. At ten in the morning he left the house; at three in the afternoon he returned; at quarter of eight in the evening he left again for the concert.
+
+===Chinese===
+“是谁跟你嚼了舌头，还是你读了什么书？”她口气生硬。“没什么大不了的。就是把我累垮了些。碗洗好了没有？”
+
+孩子们从前从不知道母亲生病是什么滋味，于是她的烦躁，加上添了的家务，使他们的日子显得黑沉沉的。阿黛尔和琼常在夜里躺在床上哭。那个漫长难熬的夏天，琼唯一的宽解，就是阿尔芒先生的一瞥让她血里蹿火的那些时刻。
+
+她一天规规矩矩能见着他三回。早晨十点他出门；下午三点他回来；晚上七点三刻，他又出门去音乐会。
+
+===Original===
+All day she thought of him, and she found herself unconsciously imitating his walk, and when she caught herself at it, she felt a hot wave spread over her. Mother Grace used to say he swaggered and June would agree indifferently, although she became acutely self-conscious at the sound of his name. And because the neighbors talked about him behind his back, Mother Grace called him worthless too and said that he went around with other women. June didn’t blame him when she knew his wife.
+
+She was a tall woman—though he was taller—and her hair was shot with grey. The baby was two years old, and once when June and Adele were walking and wheeling Glubb and she passed, she turned to June and said, “Gawd, these brats make me tired.”
+
+In June’s heart she agreed with her, because she was hot and tired and unhappy. But she condemned her for saying what she did because she was his wife. She condemned her big floppy hat too, and her clothes were what Mother Grace called “in bad taste.”
+
+---
+
+===Chinese===
+她整天想着他，发觉自己不知不觉学起他走路的样子，一旦察觉，一股热浪便漫上身来。格蕾丝妈妈常说他走路大摇大摆，琼总淡淡地附和，尽管一听到他的名字，她便浑身不自在起来。又因为邻居们背地里讲他，格蕾丝妈妈也说他不中用，说他同别的女人厮混。等琼见了他妻子，她就不怪他了。
+
+她是个高个子女人——虽说他比她还高——头发里已夹了灰白。那孩子两岁了；有一回琼和阿黛尔推着格拉布散步，她迎面走过，扭头对琼说：“老天爷，这些小讨债鬼真把我烦死了。”
+
+在琼心里，她是赞同她的，因为她又热、又累、又不快活。可她责怪她说出这样的话来，因为她是他的妻子。她连她那顶松垮垮的大帽子也一并责怪，她的衣裳，用格蕾丝妈妈的话说，“品味恶劣”。
+
+---
+
+===Original===
+On some golden afternoons June saw Mr. Armand oftener. In the afternoon when he returned, sometimes he took the baby to the park with him and sauntered down the steps and past with his pugnacious chin in the air; and June would look at him defiantly, angry with him for the feelings he evoked, yet loving him all the while.
+
+On the days that he did not send her that sympathetic and exciting glance, she was miserable and sad and when she was alone at night, wallowed in melancholy.
+
+Being at the Tennysonian age, the lines kept coming to her, increasing her mood—
+
+> “Dear as remembered kisses after death
+ 
+
+ Or sweet as those by hopeless fancy feigned
+
+ On lips that are for others—
+
+ Deep as love, deep as first love,
+
+ And wild with all regret…”
+
+===Chinese===
+在那些金子般的午后，琼见着阿尔芒先生的时候更多。下午他回来，有时带上婴儿一起去公园，闲闲地步下台阶、走过门前，好斗的下巴翘在半空；琼便挑衅地望着他，为他撩起的那种种感觉生他的气，却自始至终爱着他。
+
+赶上他没送来那含情又撩人的眼风的日子，她就愁苦悲哀，夜里独自一人时，便在忧郁里打滚。
+
+正当着丁尼生（Tennyson）诗行的年纪，那些句子源源涌上心头，把她的愁绪越添越浓——
+
+> “亲爱，如死后犹被记起的吻，
+ 
+
+ 又甜蜜，如无望的遐想所虚构、
+
+ 印在属于他人的唇上的那些——
+
+ 深如爱，深如初恋，
+
+ 带着全部的悔恨而狂野……”
+
+===Original===
+One violet evening his baby was ill. From June’s dusky seat on the porch she could see him pacing up and down the path in front of the house. Every now and then when the baby began to moan, he bent his head and a soft murmur reached her.
+
+It was only occasionally that he played the violin at home and because of this, she had a queer feeling that what he played was for her. Sometimes for a breathless hour or so, she could hear wild, quivering notes that ate her heart out.
+
+He must have seen the worship in her eyes, but she did not mind. She wanted him to know, though she concealed from everyone else how she adored him. She never imagined herself speaking to him, holding a casual, conventional conversation before the house about the babies, the weather or the last concert. But adventures crowded into her mind; his baby toddling out into the street, an automobile swiftly upon it, and June rushing out to save it just in time, but at the cost of her own life. Of course this didn’t happen while Mr. Armand was away. It happened when he could only rush forward, too late to save his child—that June had already done—but in time to hold her in his arms while she died.
+
+===Chinese===
+一个紫罗兰色的黄昏，他的婴儿病了。琼坐在昏暗的廊子上，看得见他在屋前小径上来回踱步。婴儿一开始呻吟，他就低下头去，一阵低低的呢喃便传到她耳边。
+
+他只是偶尔在家拉小提琴，正因为稀罕，她有一种古怪的感觉：他拉的，是为她而拉的。有时约莫一个令人屏息的钟头，她听得见那些狂乱、颤抖的音符，把她的心一点点啃空。
+
+他必定看见了她眼中的崇拜，可她并不在意。她要他知道——尽管她对其他所有人遮掩着自己怎样倾慕他。她从没想象过自己同他说话，在屋前就着婴儿、天气或上一次音乐会，来一场随随便便的客套寒暄。可种种奇遇挤满了她的脑海：他的婴儿摇摇晃晃走上街，一辆汽车疾驰而来，琼飞奔出去，恰恰赶上救下孩子，代价是自己的性命。这自然不能发生在阿尔芒先生外出的时候。它得发生在这样一个当口：他只能冲上前去，救孩子已经太迟——那一手琼已经做完了——却还来得及在她咽气之前，把她抱进怀里。
+
+===Original===
+There was also the adventure of his wife disappearing with another man and the baby falling ill and June being called in to nurse it back to health and thereby gaining Mr. Armand’s love.
+
+When she realized her thoughts, the absurdity of them rushed over her so that she blushed with shame. Such situations were crude and melodramatic.
+
+The summer faded away; autumn came and with it long walks, sweet-smelling days in the park with Glubb. There were fires from faded leaves on every street and the delicate spirals of smoke were a melancholy incense. The sweet clover in the fields down by the lake where June walked made the air heavy. The soft waves whispered at the breakwater all the day long.
+
+===Chinese===
+还有那样一段奇遇：他妻子同另一个男人跑了，婴儿病倒，琼被请去护理，把他护理痊愈，也因此赢得了阿尔芒先生的爱。
+
+待她省悟过来自己在想些什么，那荒唐劲儿涌上来，臊得她满脸通红。这样的局面，又粗俗，又像闹剧。
+
+夏天淡去了；秋天来了，随之而来的有长长的散步，有同格拉布一起在公园里度过的芳香的日子。每条街上都有烧枯叶的火堆，细细袅袅的烟螺，是一炷忧郁的香。湖边田野里的草木犀——琼常在那里走——把空气熏得沉沉的。柔软的浪整日在防波堤边低语。
+
+===Original===
+But with the late autumn, school came again and band concerts ceased and she no longer saw Mr. Armand. The sky was muddy, there was no brightness in it. Music had fled with all the little breezes that aroused the soft emotions in her heart.
+
+Long hours of study, the constant struggle in the family, housework and the baby occupied her time and her imagination. There was no more romance.
+
+===Chinese===
+可是到了深秋，学校又开了学，露天音乐会停了，她再也见不着阿尔芒先生。天空浑浊，里头没有一点亮色。音乐同那些撩动她心头柔情的微风，一道逃走了。
+
+长长时辰的学习、家里无休无止的争斗、家务和婴儿，占满了她的时间，也占满了她的想象。再没有罗曼史了。
+
+### III / 三
+
+===Original===
+It was a gloomy Sunday. The Henreddy family had just finished dinner and Sunday dinner was a dark spot in the uniformly grey week. Mr. Henreddy must hate his children, June often thought. As long as she could remember, the only time they ever sat at the table with him was on Sunday at the midday meal. Even when the boys had started to work nights as telegraphers, getting up at ten when he also arose, he would not eat breakfast with them but insisted that Mother Grace serve his meals separately. He wished, twenty meals a week, to eat with Mother Grace alone. If he wanted to read in the parlor, he sent his sons and daughters into the dining-room, although they were no longer prattling children. It didn’t matter if the dining-room fire was out and the room cold and draughty. They had to allow him “to read in peace.”
+
+Sunday noon, however, he insisted on a family meal. No engagement was important enough to keep anyone away. It was a solemn institution in the family life.
+
+None spoke; all ate in gloomy silence. They could hear each other swallow and the strain to eat quietly was so great that by the time the dessert was brought on, appetites had fled.
+
+===Chinese===
+那是一个阴沉沉的星期天。亨雷迪一家刚吃过正餐，而星期天的正餐，是通体灰蒙蒙的一星期里的一块黑斑。亨雷迪先生准是恨他的孩子们，琼常这样想。打她记事起，他们同他一起上桌吃饭，只有星期天这顿午饭。即便后来男孩子们夜里当上了报务员，上午十点才起——他也正那个时候起身——他也不肯同他们一起吃早饭，还非要格蕾丝妈妈把他的饭食单独伺候。一星期二十顿饭，他只想同格蕾丝妈妈两个人吃。他要想在客厅里读书，就把儿子女儿统统打发进饭厅，哪怕他们早已不是牙牙学语的小孩子。饭厅的炉火灭了、屋子又冷又灌风，都不要紧。他们得由着他“清清静静地读书”。
+
+然而一到星期天正午，他偏要全家聚餐。什么约会都重要不过它，谁也不许缺席。这是家庭生活里一项庄严的典制。
+
+谁也不开口，全都阴沉沉地闷头吃。彼此咽东西的声响都听得见；安安静静吃饭的那份紧张劲儿实在太大，等甜点端上桌，胃口早逃得无影无踪了。
+
+===Original===
+June used to sit and look at her father eating in this curious, abject way and feel sorry for him. Did he feel as shy and embarrassed and miserable as they did? She was sure of it, and her self-consciousness and resultant anger relaxed and she gulped less. At moments like these she felt a curious sympathy for him. She suddenly realized that she and her father looked very much alike﻿—their eyes and the shape of their mouths. The same blood ran in their veins and probably the same feelings in their hearts.
+
+All father wanted was mother, and here was a group of children sitting around the table, restrained and uncomfortable. Where did they all come from? They were his. Well, he had performed a family duty by dining with them on Sunday﻿ ﻿… His meals for a week hence would be with mother﻿ ﻿… Damn it! He always wanted to be alone with her, and here were five children come between them﻿ ﻿…
+
+These, it seemed to June, must have been his thoughts.
+
+---
+
+===Chinese===
+琼常常坐在那儿，瞧着父亲这么一副古怪、狼狈相地吃着，心里替他难受。他是不是也同他们一样，又怯生、又尴尬、又苦不堪言呢？她断定是的，于是她的忸怩和随之而来的火气松了下来，吞咽也轻缓了。每逢这样的时刻，她对他生出一种说不清的怜惜。她忽然明白过来：她同父亲生得多么相像——那双眼睛，还有嘴的形状。一样的血在两人血管里流，心里流着的，多半也是一样的感情。
+
+父亲要的只是母亲，可桌子四周偏偏围了一圈孩子，个个拘谨，个个不自在。这一群孩子都是从哪儿来的？是他的呀。好吧，星期天同他们吃顿饭，家庭义务算是尽到了……往后一星期的饭，又是同母亲两个人吃了……该死！他一心想同她单独在一块儿，偏偏有五个孩子横在中间……
+
+这些，琼想，想必就是他心里转的念头。
+
+---
+
+===Original===
+Adele and June found it an unpleasant duty after dinner to wash the dishes. They could not sing while they worked as they usually did, because Mr. Henreddy would send Mother Grace out to silence them.
+
+While Adele cleared the table, June piled the dishes in neat stacks in the kitchen. And sometimes they forgot to maintain their enforced silence and as soon as the doors were closed between the two rooms, they burst into soft song.
+
+One hymn was June’s favorite:
+
+> “In that cou-untry﻿—
+ 
+
+ To which I jour-er-ny
+ 
+
+ My Redeemer, my Redeemer
+ 
+
+ Is its King.
+ 
+
+ There is no sorrow
+ 
+
+ Nor any si-ighing
+ 
+
+ Nor any tears there,
+ 
+
+ Nor any cry-y-ing.
+ 
+
+ I’m a pilgrim,
+ 
+
+ I’m a stra-anger,
+ 
+
+ I can tarry, I can tarry
+ 
+
+ But an hour.”
+
+===Chinese===
+饭后洗碗，是阿黛尔和琼的一桩苦差。干活时不能像平常那样唱歌，因为亨雷迪先生会打发格蕾丝妈妈出来叫她们闭嘴。
+
+阿黛尔收拾饭桌，琼把碗碟在厨房里码成整整齐齐的一摞摞。有时她们忘了维持那份强加的沉默，两屋之间的门一关上，便轻轻柔柔地唱开了。
+
+有一首圣歌是琼的心爱：
+
+> “在那个国——度——
+ 
+
+ 我一路旅——行
+ 
+
+ 我的救赎主，我的救赎主
+ 
+
+ 在那里为王。
+ 
+
+ 那里没有忧伤
+ 
+
+ 也没有叹——息
+ 
+
+ 没有眼泪，
+ 
+
+ 也没有哭——泣。
+ 
+
+ 我是客旅，
+ 
+
+ 我是异——乡人，
+ 
+
+ 我能停留，我只能停留
+ 
+
+ 一个时辰。”
+
+===Original===
+“Huh,” Adele said. “Feeling religious?”
+
+“Is that a nice way to talk?”
+
+“Just because you went to church this morning, you get holy!”
+
+> “Jesus, Lover of my soul,
+ 
+
+ Let me to Thy bosom fly﻿—”
+
+“Hypercrite! Singing songs like that when you’re in love with a married man.” It seemed Adele had been reading her sister’s diary.
+
+“You’re a liar,” June told her trembling.
+
+“ ‘He who calleth his brother or sister a fool or a liar is in danger of hell fire.’ ” It was her turn.
+
+“Now don’t *you* get holy. Besides you’re quoting wrong.”
+
+“I’m not trying to be holy. You’re the one. You’re always pretending to mother that you’ve got religion. You’re always spouting the Bible to the boys and me. I don’t pretend to be religious the way you do.” All this with a self-righteous air, in spite of which June felt that she was right.
+
+---
+
+===Chinese===
+“哼，”阿黛尔说。“虔诚劲儿上来了？”
+
+“你这话像话吗？”
+
+“不就是今儿早上去了趟教堂，就圣洁起来了！”
+
+> “耶稣，我灵魂的爱人，
+ 
+
+ 容我飞向你怀中——”
+
+“伪君子！跟有妇之夫谈着恋爱，还唱这种歌。”看来阿黛尔偷看过姐姐的日记。
+
+“你胡说，”琼对她说，声音发颤。
+
+“‘凡骂弟兄或姊妹是傻瓜、是骗子的，难免地狱的火。’”这回可轮到她了。
+
+“这会儿倒别轮到你装圣洁。再说，你引也引错了。”
+
+“我才没想装圣洁。装的是你。你总在妈妈面前装作信了教，总对男孩子们和我大段大段掉圣经书袋。我可不像你那样假装虔诚。”这一番话说得一脸自以为是的神气，尽管如此，琼心里还是觉得她说得对。
+
+---
+
+===Original===
+After that fervent summer, fall had come drearily. Lessons were dull and unprofitable, and although for a time the Virgil class was made interesting by a boy in the next row whose Irish eyes were blue-lidded and strangely appealing, that charm faded soon. For he came to school one day with his hair cut too short and the visible scalp offset the appeal of his eyelids.
+
+There were no teachers offering opportunities for distant worship and, at first, no girl in the class sufficiently attractive to write notes to.
+
+Then a new boy appeared in the choir of the little church and offered a sufficient reason for being baptized and confirmed, taking communion and attending church regularly.
+
+===Chinese===
+那个炽热的夏天过后，秋天凄凄凉凉地来了。功课又乏味又无益。维吉尔（Virgil）课有一阵子倒因为邻排一个男孩子而有了趣味——他那爱尔兰人的眼睛，眼皮泛蓝，出奇地动人——可这点魅力不久就褪了。因为有一天他来上学，头发剪得太短，露出的头皮把眼皮那点动人处抵消掉了。
+
+再没有哪位教师提供让人远远倾慕的机会了，起初班里也没有哪个姑娘俊得叫人想给她写纸条。
+
+后来，小教堂的唱诗班里出现了一个新男孩，为受洗、行坚信礼、领圣餐、按时上教堂提供了一个充足的理由。
+
+===Original===
+It was a fragile and ephemeral attachment, hardly enduring till Monday morning. But part of its charm lay in its contrast to the fervid emotions of the summer, and the boy’s ascetic and rather tubercular face gave to the music a sad charm.
+
+June read the Bible with interest, but exaltation was obtained only through the sermons of Wesley and the little books of Jonathan Edwards and Thomas á Kempis. The Church of England prayer book had a quaintness and beauty about it. Diligent translation of a Greek New Testament, attractively dog-eared and ancient (one hundred and fifty years old) and picked up in a secondhand bookshop for ten cents, served, if not to increase her religious zeal, to gain for her a high mark in Greek for the term.
+
+---
+
+===Chinese===
+这是一段脆弱而朝生暮死的依恋，几乎没能挨到星期一早上。可它的魅力，一部分恰恰在于同夏天那阵炽烈情感的对照，况且那男孩一副苦行相、略带痨病气的脸，给音乐平添了一种哀愁的风致。
+
+琼读圣经读得津津有味，可昂扬的意气，只有从韦斯利（Wesley）的讲道集和乔纳森·爱德华兹（Jonathan Edwards）、托马斯·厄·肯培（Thomas à Kempis）的小册子里才能获得。英国国教的祈祷书自有一种古雅的美。再就是勤勤恳恳地翻译一部希腊文新约——卷角斑斑、古旧得可爱（已经一百五十岁了），从旧书店一毛钱淘来的——即便没能增添她的宗教热忱，也替她挣来了这学期的希腊文高分。
+
+---
+
+===Original===
+Then came Henrietta, June’s first intimate friend. Her sincere and wholesomely cheerful piety gave a vigor to religion which it had lacked before, and also provided reasons for scrubbing the bathroom, say, Wednesday instead of putting it off till Thursday; reasons for not slapping Adele; reasons for looking for happiness in life instead of rebelling against it.
+
+Though it is true Henrietta’s attitude toward life was self-conscious and she dramatized her sins and her virtues, her emotions were far more healthy than those of June. Her mother and two older sisters shared her religious convictions. They went to church together, sang hymns together, visited hospitals, and strove to outdo each other in self-sacrifice to help needy neighbors and friends.
+
+On the other hand, June’s family, although really no more self-centered than Henrietta’s, was entirely worldly.
+
+===Chinese===
+接着来了亨利埃塔（Henrietta），琼第一个知心朋友。她那份真诚而健全明快的虔敬，给了宗教一种从前没有的生气，还提供了种种理由：比如把刷洗浴室挪到星期三，不再拖到星期四；不打阿黛尔耳光；在生活里寻找幸福，而不是同生活怄气。
+
+虽说亨利埃塔对生活的态度确实带着自觉的做戏气，她把自己的罪和德行都戏剧化了，她的感情却比琼的健康得多。她的母亲和两个姐姐同她信着一样的教。她们一起上教堂，一起唱圣歌，一起去探访医院，还争相牺牲自己，去帮助穷困的邻人和朋友，唯恐落在人后。
+
+反观琼的家，虽说实际上并不比亨利埃塔家更自私自利，却彻头彻尾是世俗的。
+
+===Original===
+On three occasions, to June’s remembrance and to her mother’s despair, Mr. Henreddy had brought home friends who needed help﻿—once a broken-down newspaper man, then an actor and his wife, and finally one poor wreck who had just served a few years in the penitentiary (for being a “promoter” June gathered) and kept them for visits of weeks at a time.
+
+Mother Grace, in spite of occasional bitter asides to June that charity began at home and that she was tired of skimping and saving and going without things﻿—always kept her delightful air of pleased hostess.
+
+Mr. Henreddy and Mother Grace had no Christ-like attitude about such things. One came across an old friend, or a friend of an old friend in distress, and it was a matter of course to help him out.
+
+June had little consciousness either of these guests of her parents’ magnanimity. They ate their meals with Mr. Henreddy and Mother Grace and were away all day just as Mr. Henreddy was. They were looking for “openings.”
+
+===Chinese===
+有三回——琼记得真切，她母亲却为之绝望——亨雷迪先生把需要帮扶的朋友带回家来：一回是个潦倒的报人，一回是个演员和他的妻子，末一回是个可怜的落魄鬼，刚在监狱里蹲了几年出来（琼揣想，是当“发起人”栽的跟头），而且一住就是好几个星期。
+
+格蕾丝妈妈尽管偶尔向琼刻薄地嘀咕，说仁爱先从自家做起，说省吃俭用、缺这少那的日子她过腻了——却始终保持着那副快快活活、殷勤待客的女主人气派。
+
+对这类事情，亨雷迪先生和格蕾丝妈妈并没有什么效法基督的态度。碰上个老朋友，或是老朋友的朋友遭了难，拉人家一把，原是天经地义的事。
+
+这些客人也罢，父母的宽宏大量也罢，琼都没有多少体会。他们同亨雷迪先生和格蕾丝妈妈一处用饭，白天整日外出，同亨雷迪先生一样。他们在找“门路”。
+
+===Original===
+So naturally June’s religion took a morbid and secretive tinge. Because of it she was scoffed at by her brothers and Adele. Mother Grace had no sympathy with churchgoing, regarding it as an easy way of avoiding the elaborate preparation of the formal Sunday meal, and rather a disagreeable pose on the part of June. Of course it was a pose. June would admit it. But didn’t everyone have poses, and why was one more objectionable than another?
+
+There was another aspect of her religion which June caught a glimpse of once after long and consecutive thought on the subject. She had been reading of early Christian saints and took note of the fact that most of them indulged in trances. Not that she put it that way. It was hours of meditation, fasting, prayer and vigil, on which emphasis was laid, not only in the lives of the saints, but in the exhortations of á Kempis, and Wesley. And it occurred to June that some English poet had tried to induce the same ecstasy, according to some essay she had read, by sitting on a hilltop and trying either to think of nothing or to concentrate on a bluebell (she could not remember which). But she did remember that the poet quoted Indian philosophers as inspiration to his endeavor. Further reading discovered to her sages sitting on the banks of streams, grass growing from their toes, baked and wedged and stiffened into a perpetual pose, by the sun, the wind and the rain.
+
+(With no early knowledge of Indian philosophers, had not June and Adele tried to outdo each other in seeing who could pray the longest, and had not stubbornness and cramp given way to a drowsy pleasure and feeling of blessedness﻿—which was dispelled when they awoke hours later still and cold?)
+
+It was after long ruminations to the above effect that June, startled, had a sudden thought, as she lay in bed one night.
+
+===Chinese===
+于是乎，琼的宗教自然而然染上了一层病态的、偷偷摸摸的色彩。为这个，她挨兄弟们和阿黛尔的嘲笑。格蕾丝妈妈对上教堂毫无同情，认定那不过是躲开星期天正餐那套繁复准备的好法子，也是琼一种相当讨嫌的做派。当然是做派。琼也肯承认。可谁没有几分做派呢，凭什么这一种就比那一种更招人嫌？
+
+她的宗教还有另一副面目，是琼就这个问题连日苦想之后，有一回瞥见的。她那时读的是早期基督教圣徒的行传，注意到一个事实：他们大多耽于出神之境。她自己自然不这么说。人家强调的是经年累月的冥想、斋戒、祈祷和守夜——不但在圣徒行传里，在厄·肯培和韦斯利的劝勉文里也是。琼又想起，照她读过的一篇文章说，有位英国诗人为了唤起同样的狂喜，坐在山顶上，尽力什么也不想，或者专心致志想一朵风铃草（是哪一样，她记不清了）。可她记得分明，那诗人引印度哲人作自己这番努力的激励。再往下读，她又读到一些圣哲坐在河岸边，脚趾头里长出了草，被太阳、风和雨烘烤楔入，僵成了永久的姿势。
+
+（那时还全然不知道有印度哲人这回事，可琼和阿黛尔不也曾比赛过谁祷告得长久？那股倔劲儿和腿脚的酸麻，不也曾让位给一种昏昏欲睡的快意和蒙福之感么——只消几个钟头后一觉醒来，人还又僵又冷，那福感便散了？）
+
+一天夜里躺在床上，顺着这个路子反刍了许久，琼忽然一惊，冒出一个念头来。
+
+===Original===
+“It’s all because we are too small to know how to be happy. Some people take whiskey to be happy﻿—father usually has the smell of it about him, and then there are Mother Grace’s highballs when she’s feeling low. It’s because they want to escape from reality. Religion, or whiskey, or dope﻿ ﻿…
+
+“I suppose I’m always worrying about my unhappiness because I’m introspective.” (It was a new word to June and she liked it.) “To be happy you’ve got to be retrospective and quit worrying about your relation to things.
+
+“Somehow, I believe that Fabre is happy.” With this sudden leap from the general to the specific, she fell asleep.
+
+And then, with the coming of Henrietta, she forgot about her conclusions, and religion became more of a pose than ever.
+
+---
+
+===Chinese===
+“这全是因为我们太渺小，还不知道怎样快活。有些人靠威士忌求快活——爸爸身上通常就带着那股气味，还有格蕾丝妈妈心绪低落时喝的海波酒。那是因为他们想逃避现实。宗教也罢，威士忌也罢，麻醉品也罢……
+
+“我想，我之所以总为自己的不快活发愁，就因为我好内省。”（“内省”对琼是个新词，她喜欢它。）“要快活，就得往后看，别再操心自己同万事万物的关系。
+
+“不知怎么，我相信法布尔是快活的。”念头这样从大道理猛地一跳，跳到一个具体的人身上，她睡着了。
+
+随后，亨利埃塔来了，她把这些结论忘了个干净，宗教变得比先前更像做戏了。
+
+---
+
+===Original===
+That Sunday afternoon, by the time the dishes were washed and dried and put away, and Adele had brushed out the dining-room to equalize her share of the work with that of June who had the pots and pans to wash and dry, June was looking forward with pleasurable anticipation to her Sunday religious letter to Henrietta which the two girls had pledged themselves to write.
+
+She had forgotten about Adele and her accusations and smooth sounding phrases were rolling in the mind when Adele burst out.
+
+“I don’t care, I want some fudge! Mother Grace always makes the Sunday desserts for father, regardless of what *we* like, so I don’t see why we can’t make fudge.”
+
+“If we ask her, she’ll just say no. She can’t say yes in front of father. He’d just begin to talk about pampering.”
+
+===Chinese===
+那个星期天下午，等到碗碟洗好、擦干、归了位，阿黛尔也把饭厅打扫干净——好同琼均摊活计，琼负责的是洗刷擦干锅锅罐罐——琼便怀着甜滋滋的期待，盼着写她给亨利埃塔的星期天宗教信，这是两个姑娘约定彼此要写的。
+
+她把阿黛尔、把她的那些指责忘在了脑后，心里正滚动着一句句圆润动听的话，阿黛尔突然发作了。
+
+“我不管，我要吃法奇糖（fudge）！格蕾丝妈妈做星期天的甜点，永远是照爸爸的口味，从来不管我们爱吃什么，那我就不明白，为什么咱们不能自己做点法奇糖。”
+
+“要是去问她，她只会说不成。当着爸爸的面，她说不出成。他立刻就要谈娇惯了。”
+
+===Original===
+June finished the last pan and stood considering. Fudge was extremely desirable that stormy afternoon.
+
+“There’s two doors in between the kitchen and the library, so I don’t see how she can smell it,” she declared. “Let’s make it anyway!”
+
+With great daring, they started to make the candy, extravagantly using two cups of sugar. This was one of the periods of skimp and save in the Henreddy household. After it had boiled for a few minutes, and the smell began to permeate the house and fill the girls with apprehension, Mother Grace came out, clad in the loose, yet tidy negligee which she affected around the house, and asked them coldly what they were doing. She seemed, on Sundays and the mornings Mr. Henreddy was home, infected by his formal attitude towards his offspring; or perhaps she was afraid of incurring his wrath against her and them, by her usual show of affection. (For instance, if she drew Dan’s bath for him in the morning, she was accused of spoiling her son, and Dan, in turn, was accused of being spoiled and selfish).
+
+===Chinese===
+琼洗完最后一只锅，站在那里盘算。那个风雨交加的下午，法奇糖实在馋人。
+
+“厨房和书房中间隔着两道门呢，我不明白她怎么会闻得见，”她宣布道。“不管它，做！”
+
+两人壮起大胆子动起手来熬糖，大手大脚下了两杯糖。这正是亨雷迪家克扣节省的一个时期。糖浆滚了几分钟，香味开始在屋子里弥漫，叫两个姑娘心里发慌，格蕾丝妈妈出来了——身上穿着她居家偏爱的那件宽松而齐整的晨衣——冷冷地问她们在干什么。每逢星期天，或是亨雷迪先生上午在家的日子，她仿佛就被他对儿女的那副端架子作风感染了；又或许是怕自己平日那些亲热的表示，惹得他把火气发到她和孩子们头上。（比方说，她要是早上替丹放好洗澡水，就要落个惯儿子的罪名，而丹呢，回过头来又要挨一顿被惯坏了、自私自利的数落。）
+
+===Original===
+“Making fudge,” June answered her, rather brazenly, considering her usual Sunday piety. “We didn’t like the dessert we had for dinner anyway, and we wanted something sweet.”
+
+Mother Grace surveyed them with the stony look of displeasure in her eyes which the girls detested. “You can stop making that candy right now and go upstairs to your room.” And with that she sailed away, leaving a faint odor of lavender and violets behind her.
+
+Adele and June looked at each other blankly. Whenever things went smoothly in the house they were inclined to quarrel. But whenever Mother Grace leagued herself against them on the side of Mr. Henreddy they immediately were drawn together.
+
+As soon as she left the room, they took as much of the soft candy as they could carry on a plate and went upstairs.
+
+===Chinese===
+“做法奇糖，”琼答道，就她平日星期天的虔诚而论，这答话相当放肆。“反正午饭那道甜点我们不爱吃，我们想要点甜的东西。”
+
+格蕾丝妈妈拿眼睛打量她们，目光里含着两个姑娘最厌恶的那种铁石般的不悦。“你们马上停了那锅糖，上楼回自己屋里去。”说罢她翩然而去，身后留下一缕淡淡的薰衣草和紫罗兰的香气。
+
+阿黛尔和琼面面相觑。家里诸事顺遂的时候，她们俩动不动就拌嘴。可只要格蕾丝妈妈同亨雷迪先生联成一气对付她们，两人立刻就抱作一团。
+
+她一出了屋，两人就往盘子里盛了满满一层软糖，能端多少端多少，端上楼去了。
+
+===Original===
+The grate fire was burning downstairs, and it was warm and cozy there. The bedroom was cold and there was nothing to read but the Bible. The soft candy would have been good and comforting if Mother Grace had allowed them to finish it. June’s writing materials were in the room, however, and her diary in which she had continued to write all winter.
+
+Curling up in her bathrobe by the window, she began her letter to Henrietta. Adele took the Bible and the plate of fudge and crouched against the pillows on the bed.
+
+“We went to the amusement park Friday after school,” the letter began, “and Adele and I went on every ride. We each had fifty cents and it was with regret that I saw the money go. It seemed a shameless waste, but then I realized that there was more for God’s children and it will come to them when they need it. ‘Be careful for nothing.’ ‘Take no thought for the morrow.’ So I just spent it with the others and enjoyed myself very much. Today Dan gave me fifty cents to go downtown with. I shall go to the library and the secondhand bookstore, some day next week after school.
+
+===Chinese===
+楼下壁炉里的火正旺，那儿又暖和又安适。卧室里冷冰冰的，除了圣经没有别的可读。倘若格蕾丝妈妈容她们把糖熬完，那软糖本该又香甜又慰帖。好在琼的纸笔就在屋里，还有她写了一冬天的日记本。
+
+她裹着晨衣蜷在窗前，动手给亨利埃塔写信。阿黛尔拿了圣经和那盘法奇糖，缩到床上的枕头堆里。
+
+“星期五放学以后，我们去了游乐园，”信是这样开头的，“阿黛尔和我每一样游艺都坐了个遍。我们每人带着五毛钱，眼看钱花出去，我心里怪舍不得的。这仿佛是无耻的浪费，可后来我想明白了：上帝的儿女还会有的，等他们需要的时候，自会来到他们手里。‘应当一无挂虑。’‘不要为明天忧虑。’于是我就同大家一块儿把钱花了，玩得非常痛快。今天丹给了我五毛钱进城用。下星期哪天放了学，我要去图书馆和旧书店。
+
+===Original===
+“Yesterday afternoon I rode home on the lake boat from downtown and afterwards had to take the baby to the park. Glubb was sweet and good and the sky was dark, deep blue, all flecked with purplish clouds. The trees were rustling and the sun flickered on my book. I was happy, but not in the right way. I did not have the spiritual happiness that I crave, only a wicked thrilly feeling at my heart﻿ ﻿…
+
+“But I couldn’t give way to my sinful thoughts because Glubb yelled for candy, soda, sandwich, and to see the animals and my thoughts were taken away from myself. It’s a good thing. Such a foolish unhappiness and such foolish pining. I forgot all about ‘Bog’s silent messengers, the winged thoughts of love,’ and just wanted to think of my troubles. How weak I am! My pride forbids me to write this and to put it down on paper makes me blush, but all the old love comes back to me. It is a lust of the flesh and I know that unless I forsake all sin, I will not gain the kingdom of heaven.”
+
+(June had confessed her summer passion to her friend and was the recipient of similar confidences.)
+
+===Chinese===
+“昨天下午我从城里搭湖上轮船回家，随后又得带宝宝上公园去。格拉布乖得很，天色是深浓的蓝，布满泛紫的云朵。树沙沙作响，太阳在我的书页上闪烁。我很快活，可快活得不对头。我没有那种我渴求的灵里的福乐，只有一种邪乎的、颤巍巍的滋味在心头……
+
+“可我没法儿沉溺进那些罪的念头里去，因为格拉布嚷着要糖、要汽水、要三明治、要看动物，我的心思便从自己身上给引开了。这是好事。这么傻的不快活，这么傻的顾影自怜。我把‘上帝那些沉默的信使、生着翅膀的爱之思绪’忘了个干净，一心只想自己的烦恼。我多么软弱呀！我的自尊不许我写下这些，落到纸面叫我脸红，可旧日的爱恋又一齐涌上心头。这是肉体的情欲，我知道，我若不舍弃一切的罪，就不能进上帝的国。”
+
+（琼已向她的朋友吐露过那个夏天的痴情，也同样领受过对方的秘密。）
+
+===Original===
+“Adele and I have been following an exciting serial in the movies and father usually lets us go on Sunday afternoon, but not any other time during the week. My ideas have changed about Sunday. I have learned that it is rather hypocritical to be so strict on the Sabbath and not on every other day. Every day belongs to God and every day we are to serve him, doing his pleasure. And as ‘every good thing is prepared for them that love God’ and my moving pictures are a good thing, if you stop to think of the educational advantages of them, therefore I can see no wrong in going to the show and pleasing Adele (for she cannot go alone) and incidentally myself.
+
+“This afternoon it took two hours to do the dishes and now that they’re done I suppose I’ll have to take the baby for a long walk in the park. How I love the park in winter! So solitary and awful in the truest meaning of the word. God is there. Of course He is everywhere, but under the trees and looking over the wide expanse of lake, He communicates himself to me and fills me with a deep quiet peace. I need those hours alone in the afternoon with Glubb, and I feel as though the troubles of life are lifted until I return to the house and it comes back to me.
+
+“Maybe if I stayed out more and kept away from the books I am reading this restlessness would pass. Last night I sat up late over Dostoevsky and today my soul is like lead. During the last few weeks I’ve read all of Ibsen but he doesn’t make me sad. His plays are less depressing and the unhappiness that comes afterward is nothing more than a pleasant melancholy.
+
+“I am sitting in my bedroom in my comfortable chair by the window. The wind is cold and seeps in through the glass so that I have to wrap my bathrobe about me while I write. I should be reading my Bible because it is Sunday afternoon, but I don’t want to. I’d rather write. I’m still in Acts. I never went over it so thoroughly before and now I find much more in it. Isn’t it queer how the same verse will strike you at different times? ‘We must through much tribulation enter into the kingdom of God.’ How true that is! Only after a hard, bitter struggle with sin and only after we have overcome it, do we experience blessed joy and peace. The tears come to my eyes when I think how often I have gone through the bitter struggles and then succumbed to some small sin while peace was in sight. And after I fell, how far away it fled. Poor weak creatures we are, yet God is our Father and God is love, ever-present, ready to enfold us and comfort us and hold us up.”
+
+===Chinese===
+“阿黛尔和我一直在追电影院里一部扣人心弦的连本戏，父亲通常准我们星期天下午去看，一星期里别的日子都不行。我对星期天的看法变了。我明白了：单单在安息日这样严苛，别的日子却不然，未免虚伪。每一天都属于上帝，每一天我们都该事奉他，行他所喜悦的。既然‘上帝为爱他的人预备了各样美善的东西’，而我的电影又是好东西——只要想想它的教育好处——那么我实在看不出，去看戏、让阿黛尔高兴（因为她不能一个人去）、顺便也让自己高兴，有什么罪过。
+
+“今天下午洗碗花去了两个钟头，如今洗完了，我想我还得带宝宝去公园里走一大圈。我多么爱冬天的公园呀！那么孤寂，那么庄严可畏——取这个词最真切的意义。上帝在那里。当然，他无所不在，可是在树下、在眺望开阔湖面的当儿，他把自己传达给我，用一种深沉安静的平安充满我。我需要下午同格拉布一起度过的那些独处时辰，那时我觉得人生的烦恼都卸下了，直到我回到家里，它才又扑回我身上。
+
+“也许，要是我在外面多待待，离我正读的这些书远一点，这种心神不定就会过去。昨夜我熬夜读陀思妥耶夫斯基（Dostoevsky），今天我的灵魂像灌了铅。最近几个星期我把易卜生（Ibsen）读了个遍，可他不叫我难过。他的戏不那么压抑，读后留下的那点不快，不过是一种惬意的忧郁。
+
+“我正坐在自己卧室里、窗边那把舒服的椅子上。风冷，从玻璃缝里渗进来，害得我一边写一边把晨衣裹紧。今天是星期天下午，我本该读圣经，可我不愿意。我宁愿写信。我还停在《使徒行传》里。从前我从没这样细细读过它，如今才发现里头多出那么多东西。同一节经文，会在不同的时刻打中你，这不是很奇怪吗？‘我们进入上帝的国，必须经历许多艰难。’这话多么真切呀！只有经过一场同罪的惨烈苦斗、只有战胜了它之后，我们才尝到有福的喜乐与平安。一想到我多少回熬过了那些苦战、却在平安在望时向某个小小的罪屈服，眼泪就涌上我的眼睛。而我跌倒之后，平安逃得多么远呀。我们是多么可怜、软弱的受造物，然而上帝是我们的父，上帝就是爱，无处不在，随时预备着拥抱我们、安慰我们、把我们扶起来。”
+
+===Original===
+June paused here having reached a climax of righteousness and looked at Adele apprehensively. She didn’t care to have her sister read over her shoulder or jump suddenly and snatch what she had been writing as she sometimes did. Gripping the paper tightly, June went on.
+
+“I have so much work to do to overcome my sins. I am working always﻿—always on guard, praying without ceasing to overcome all physical sensations and be purely spiritual.
+
+“It is wrong to think so much about human love. All those feeling and craving that come to us are sexual desires. We are prone to have them at this age, I suppose. But I think that they are impure. It is sensual and God is spiritual. We must harden ourselves to these feelings, for God is love and God is all, so the only love is of God and is spiritual without taint of earthliness. I am afraid I have never really experienced this love or I would never desire the sensual love or the thrill that comes with the meeting of lips.
+
+“I know it seems foolish to try to be so Christ-like﻿—but God says we can﻿—why else His command, ‘Be ye therefore perfect.’
+
+“Oh, it surely is a continual strife and my spirit is weary.”
+
+---
+
+===Chinese===
+写到这里，自义的正气达到了顶点，琼停住笔，提心吊胆地看了阿黛尔一眼。她可不愿意妹妹趴在背后念，也不愿意她像有时候那样猛地跳起来，一把抢走她正写着的东西。琼把纸攥得紧紧的，接着往下写。
+
+“我有那么多功课要做，来胜过我的罪。我总在努力——总在警惕，不住地祷告，要胜过一切肉体的感觉，做一个纯粹属灵的人。
+
+“这样念念不忘人的爱，是错的。那些临到我们的感觉和渴求，都是情欲。我想，我们这个年纪容易生出这些。可我认为它们是不洁的。它是属肉体的，而上帝是属灵的。我们必须对这些感觉硬起心肠，因为上帝就是爱，上帝就是一切，所以唯一的爱是属上帝的爱，是属灵的，不沾一丝尘世的渣滓。我怕我从来不曾真正体验过这种爱，否则我绝不会渴望那属肉体的爱，绝不会渴望唇与唇相触时那一阵颤栗。
+
+“我知道，想学得这样像基督，看上去很傻——可上帝说我们能够——不然他为什么吩咐：‘所以你们要完全。’
+
+“唉，这真是一场没完没了的争战，我的灵疲乏了。”
+
+---
+
+===Original===
+Finger cramp at this point put a check to the enthusiasm of self-expression, and June paused to survey a line of roofs whose dirty covering of snow was being replaced by a blue-white layer of fresh flakes, sifting slowly from a soft sky which hung low over the houses.
+
+As she watched the scene, a desolate one and lifeless, as it seems the backs of houses always are on Sunday afternoons﻿—lifeless save for the animation of the falling snow, June reflected how dingy is the backyard aspect of things. Dimly, for she wasn’t able to reason about all her feelings as she had tried to do in figuring out the need for religion, she felt that her attitude in the letter to Henrietta was a backyard and dingy attitude, strangely lacking in beauty.
+
+She could not have put it in words, but she realized that the conviction of sin which is so vital a part of religious feeling was ignoble, and that it was wicked to spend an hour on one’s knees in contemplation and repentance of one moment’s ecstasies which had to the girl’s budding womanhood the aesthetic value of a symphony or a beautiful poem.
+
+What June could have put in words and what she did think was that it was really better for the soul to bask in the sun on a warm spring day, or walk in a snowy park when the twilight made deep blue shadows behind the trees, or to read beautiful poetry than to go to church.
+
+===Chinese===
+写到这儿手指抽了筋，自我倾诉的热劲被煞住，琼停下来，眺望一排屋顶：原先覆在上面的脏雪，正被一层蓝白色的新雪片慢慢替换，雪片从低低压在房顶上空的柔和的天上，缓缓筛落下来。
+
+她望着这景致——一片荒凉，死气沉沉，星期天下午的房屋背面似乎总是这样死寂，若不是落雪还有几分生气——琼心里想：事物的后院一面，是多么灰暗呀。她隐隐约约地感到——她已不能像剖析宗教的必要那样，把自己所有的感觉都理出个道理——她在给亨利埃塔的信里拿出的那副态度，也是一种后院式的、灰暗的态度，出奇地缺少美。
+
+这话她说不出口，可她意识到：罪愆的自觉——宗教感情里那么要命的一分子——是卑琐的；为了一刻的销魂而跪上一个钟头冥想忏悔，是作孽——那一刻的销魂，在姑娘初绽的青春里，原有着一部交响乐、一首美丽的诗那样的审美价值。
+
+琼说得出口、也确实这么想的，是：在暖和的春日里晒着太阳，或在暮色给树后投下深蓝阴影的落雪公园里散步，或读美丽的诗，实在都比上教堂更养灵魂。
+
+===Original===
+And when she thought of poetry she thought of Swinburne’s *Tristram* which she had been reading and which was hidden back of the bookcase for safe keeping.
+
+With the thought she picked up her diary and defiantly wrote:
+
+“I should like to lie on the grass in the woods with a lover all night just like Tristram and Iseult. And I expect Adele feels the same way, so if she snoops for my diary and reads this, I don’t care. And I know she was in love all last summer, just as I was, otherwise why did she suddenly stop writing a diary after keeping one for two years, and then start again in the fall, unless she was afraid I’d find out about it?”
+
+===Chinese===
+一想到诗，她就想起斯温伯恩（Swinburne）的《特里斯特拉姆》（Tristram）——她近来正读着的、藏在书柜后面妥为保存的那一本。
+
+想到这里，她拿起日记本，存心挑衅地写道：
+
+“我但愿同一个情人整夜躺在林中的草地上，就像特里斯特拉姆和伊索尔德（Iseult）那样。我料想阿黛尔也是一样的心思，所以她要是窥探我的日记、读到了这一条，我也不在乎。而且我知道，去年整个夏天她也在恋爱，同我一模一样；不然的话，记了两年日记忽然停了不写，到秋天又重新写起来，若不是怕我发现，又是为了什么呢？”
+
+===Original===
+This protest against suppressions, suppressions which led only to an increase in her desire for beauty and excitement, satisfied her far more than her previous attempt at self-expression.
+
+And so content both with the plate of fudge which she and Adele had consumed and with the temporary solution of her problems, she jumped up briskly.
+
+“Come on, Adele,” she said, “I’m sick and tired of religion. I promise not to lecture you anymore, nor make you go to Wednesday night prayer-meetings. I’m going to the movies down the street and we’ve got to climb out the window over the shed. I begged the money from Dave. Mother’d have a fit rather than let us go. Glubb is so cranky today she’ll want us to take care of him when he wakes up from his nap. Wanna come?”
+
+Adele hesitated a moment. Then she came over and hugged June tightly. “I’m glad you’re through with it. If you really meant it, it would have been all right, but you were playing a game and it made me so mad, we could only fight. Come on, let’s go. What do we care if we get a scolding when we get back?”
+
+===Chinese===
+这一番对压制的抗议——压制只会叫她愈发渴望美与刺激——远比先前那次自我表白更叫她心满意足。
+
+她同阿黛尔把一盘法奇糖吃了个精光，难题也得了一个暂时的解决，两样都称心，于是她一骨碌跳了起来。
+
+“走吧，阿黛尔，”她说，“宗教这一套我可受够了。我保证再不训你，也不逼你去星期三晚上的祷告会了。我要去街口那家电影院，咱们得从窗子里翻出去，踩着棚顶下。钱是我跟大卫讨的。妈妈要知道了，非犯一场歇斯底里不可，才不会放咱们去。格拉布今天脾气坏得很，他午觉一醒，她准要咱们看孩子去。去不去？”
+
+阿黛尔迟疑了片刻，随即走过来，紧紧搂住琼。“你能了结这一套，我真高兴。你要是真心信，倒也罢了，可你是在做戏，气得我呀，咱们俩只剩下打架了。走吧，去。回头回家挨顿骂，管它呢？”
+
+### IV / 四
+
+===Original===
+After the loneliness which preceded her early love affair, and love affair June still thought it, and after her strife with things religious, she attained a state of happy melancholy. Life was unexciting, it is true. Henrietta passed out of it to attend business college, and so far, June’s friendships had not been serious enough for her to go out of her way either to make new ones or continue old ones which had been interrupted. There was a feeling of dependence, more household duties on account of Mother Grace’s ill health, the distaste for which was a large extent mitigated by the intensity they imparted to everyday pleasures.
+
+There were the early morning hours which gradually became pleasant through their very hardship. Glubb, that little imp with the dimple in one cheek, and a devil in his eye, felt that since he was always put to bed just when the clatter of the supper dishes reminded him of how much fun it was to play with the pans and potatoes and apples (it was easier to bite the potatoes which were pleasantly gritty﻿—his teeth slid on the apples) and took his revenge by awakening before the birds. And in winter this was very early. For a while he would lie there, content to make earthquake changes in the mountains and valleys of his bedclothes. Toes were fascinating if he could extricate them from the jungle and there were mouth noises to make at the flicker of the street lamp on the ceiling and the corner brass knob on his crib. Steadfast gaze at the knob reminded him that here was another noise, and in making his way down the crib in pursuit of his object, there was always the discovery, new every morning it would seem from the surprised way he stopped, of a singsong creaking of the spring. For a moment there were a few little songs to make by jumping up and down, songs interspersed with delicious chuckles and crowings﻿—it was easy to chuckle but it was harder to crow. You had to stop, throw back your chin, clench your fists, draw in a deep breath and hold it back in your throat to gurgle with. Quite a strain on the chest, but a great accomplishment. The creaking of the spring was only temporarily satisfying, however. With a last dash to attain his original object, Glubb reached the loose post with the brass knob.
+
+===Chinese===
+在先于她那场早来的恋情的孤独之后——那到底是一段恋情，琼至今仍这样看——又在同宗教诸事的争斗之后，她抵达了一种快活的忧郁。诚然，生活没什么波澜。亨利埃塔从这生活里退了出去，上商业学校去了；而到目前为止，琼的种种交情都还没深到让她特意去结新交、或续上那些中断了的旧谊。生活里有一种倚赖着什么的感觉；由于格蕾丝妈妈身子不好，家务也添了许多——这份差事固然叫人腻烦，可它给日常的种种乐趣添上的那股浓烈劲儿，倒把腻烦冲淡了大半。
+
+还有清早那几个钟头，那份苦楚本身，渐渐竟变得叫人愉快了。格拉布——那个一边腮帮上有个酒窝、眼睛里藏着个小恶魔的小鬼头——觉得，每回晚饭碗碟哗啦一响，恰恰就是他被打发上床的时候，那响动偏又提醒他，摆弄锅子、土豆和苹果多么好玩（土豆好咬，咬着沙沙的挺舒服——牙齿在苹果上可要打滑），于是他报复：赶在鸟儿前头醒来。冬天里，这可是很早很早。有一阵子他就那么躺着，心满意足地把被褥的山峦沟壑翻出地震般的变化。脚趾头要是能从那片丛林里挣脱出来，也是顶好玩的东西；天花板上闪烁的路灯光，小床角上那颗黄铜圆头，都值得对着它们弄出些嘴巴里的响声。一心一意盯着那颗铜头看，便提醒了他：这儿又是一样能出声的东西；顺着小床朝目标一路挪下去，总有一桩发现——瞧他停下时那副吃惊的样子，仿佛每天早晨都是头一回——弹簧会发出唱曲儿似的吱嘎声。随后便有一小会儿，蹦跳着编出几支小小的歌，歌里夹着甜滋滋的咯咯笑和喔喔啼——咯咯笑容易，喔喔啼可就难了。你得停下，仰起下巴，攥紧拳头，深深吸一口气，憋在喉咙里好打咕噜。挺费胸口，却是了不起的成就。不过弹簧的吱嘎只能痛快一时。末了猛冲一把去够最初的目标，格拉布抓住了那根松动的、顶着黄铜圆头的床柱。
+
+===Original===
+Here was real bliss, to be enjoyed only for a moment. So instead of beginning softly and leading up to a climax of banging, as he could do in the daytime when put in his crib for safekeeping, Glubb put aside artistic finish and threw into his work all the energy he could.
+
+As always happened, the girl in the bed sighed, stirred, turned over, and before she could put her warm feet out into the cold, there was time for another loud rattle of the bedpost. It was a lovely clamor.
+
+As always, the girl lifted him up, in spite of protesting legs kept in the sitting posture, flattened him out, tucking firmly the while to keep him in that position, and to forestall the usual whimper, gave him a rubber thing to play with. Rubber toys offended his aesthetic taste in daylight hours, but they were comforting to feel and chew on when the gloom of dawn hid their ugliness.
+
+===Chinese===
+这才是货真价实的极乐，只是只能消受片刻。于是，不同于白天被搁进小床里看管起来时那套从轻轻敲起、层层推向敲打高潮的路数，格拉布撇下了艺术性的收梢，把能使出的力气一股脑儿砸进活计里。
+
+同往常一样，床上的姑娘叹口气，动了动，翻个身；不等她把暖烘烘的双脚伸进冷里去，就又容出工夫，让床柱再哗啦啦大声响上一通。好一场可爱的喧闹。
+
+同往常一样，姑娘把他抱起来，不顾他那两条赖着要坐起来的腿表示抗议，把他放平，一面结结实实地掖紧被子，好叫他保持那个姿势；又为了先发制人堵住照例要来的呜咽，塞给他一件橡胶玩意儿抓着玩。橡胶玩具在大白天里冒犯他的审美，可等到黎明的昏暗把它们的丑遮住了，摸一摸、咬一咬倒很慰帖。
+
+===Original===
+Well, he could get even with the girl in the bed at any time by lifting his voice in a howl, and the crib was warm. He might as well be good a little longer, especially since it was chilly downstairs and June fussed over him before she gave him the bottle of warm milk.
+
+He remembered it was time for the outside noises to begin and began summoning them with peeps in different degrees of loudness. He could imitate the birds but not the noise of the milk wagon. That rattle over the cobbles of the alley, the clink of footsteps, punctuated by a metallic sound of depositing bottles, gradually coming nearer, and humanly interspersed with calls of the milkman to his horse﻿—these noises were hailed with delight by Glubb. The answering peep of birds outside was as nothing, and after so intense a joy, it was too insufferably dull to remain an instant longer in bed. When there were possibilities in life for such noise and stir, how impossible to remain tucked in!
+
+Glubb never could understand why his loudest clatter during the day among pantry pans made so little racket in the scheme of things. It was seldom rewarded even by a reprimand from his mother. He had yet to learn the value of contrast.
+
+===Chinese===
+唔，反正他随时可以放开嗓子一嚎，同床上的姑娘算账，何况小床里暖暖和和。他不妨再乖一阵子，尤其楼下冷得很，琼总要先围着他忙叨一阵，才给他那瓶温牛奶。
+
+他记起来，外头的响动该开场了，便开始用或轻或响的啾啾声召唤它们。鸟叫他学得来，送奶车的响动他学不来。那辚辚声碾过巷子里的鹅卵石，脚步的脆响，间或让一声放奶瓶的金属磕碰打着标点，渐渐近来，中间还夹着送奶人吆喝他的马，很有人情味儿——这些响动，格拉布一概欢天喜地地迎接。外头鸟儿应答的啾啾就算不得什么了；经过这样浓烈的欢喜，再在床上多待一刻都闷得叫人受不了。生活里既有这样闹腾骚动的盼头，怎么可能还被掖在被窝里！
+
+格拉布永远闹不明白，白天他在食品间的锅碗瓢盆中间弄出的顶大的响动，怎么到了万事万物的格局里就那么没声没息。连他母亲的一句呵斥都很少挣得。对比的价值，他还有待学习呢。
+
+===Original===
+There was a first quavering cry. Glubb knew how pathetic it was, knew its sufficiency. There was a more determined hopping out of bed from the other side of the room and June was awake.
+
+The transition from the languorous drowsiness of the bed, where she too under Glubb’s tutelage was beginning to enjoy the first sounds of the day, to the chill in a large house where the fires are low, was equally hard every winter morning.
+
+Every morning when she peered at the alarm clock by the light of the street lamp﻿—no dawn yet﻿—it was four o’clock. Catching her clothes under one arm, Glubb under the other, she made her way down the stairs. And if by any chance she could see from the turning a tiny gleam of the grate fire, she felt an anticipatory warmth steal over her. She always banked it carefully the night before, but the draught was too strong. Most often she found only black coals which were still too hot to touch.
+
+===Chinese===
+第一声颤巍巍的哭喊起来了。格拉布知道它有多可怜见儿，也知道它有多够用。屋子那头，一骨碌跳下床的声音来得更坚决，琼醒了。
+
+从床上那种懒洋洋的困倦里出来——在格拉布的调教下，她也渐渐开始领略一天里最初的声音了——转进一座炉火低低的大宅子的寒气里，每个冬天的早晨都一样地难。
+
+每天早晨，她就着街灯的光眯眼看闹钟——天还没亮——四点钟。一边胳膊底下夹着自己的衣裳，另一边夹着格拉布，摸索着下楼。要是赶得巧，从楼梯拐角望得见壁炉里一星火光，她便觉得一股期待的暖意悄悄爬上身来。头天夜里她总把火仔细封好，可穿堂风太硬。多半时候她找到的只是一炉黑煤，还烫得没法碰。
+
+===Original===
+But once out of bed and her duties under way, it was an easy matter to start the blaze again﻿—to tip out the ashes, scoop them up, lay the crumpled balls of paper, then wood, cinders and soft coal. That done, a match applied and the blower adjusted, the cheerful roar began immediately. It was another noise that Glubb enjoyed.
+
+To heat his milk and leave him ensconced in warm dryness, while she made coffee and found some breakfast for herself﻿—these things took but little time. She was left free to snuggle her own toes against the fire and over a history or Latin book to sip her coffee. June often thought that these early morning breakfasts with Glubb were the most tasty she had ever eaten.
+
+Glubb was quite willing to play in the morning and leave her to her Virgil and Xenophon. And when it was time to call Adele for school and the boys, who had turned to working in the daytime, Glubb had fallen to sleep and her lessons were done.
+
+===Chinese===
+可一旦下了床、活计上了手，重新生起火来是件容易事——倒空炉灰，舀起来，铺上揉成团的纸，再架木头、煤渣和烟煤。这些弄完，划根火柴，安上吹火板，欢快的吼声立刻就起来了。这又是格拉布爱听的一种响动。
+
+热好他的牛奶，把他安顿得暖暖和和、干干爽爽，自己再煮上咖啡、寻点早饭——这些事费不了多少工夫。她便得了空，把自己的脚趾偎向炉火，就着一本历史书或拉丁文书，小口小口地呷咖啡。琼常想，同格拉布一起吃的这几顿清早的饭，是她吃过的最香的了。
+
+格拉布早晨倒很情愿自己玩，让她去攻她的维吉尔和色诺芬（Xenophon）。等到该叫阿黛尔上学、叫那几个已经改在白天做工的男孩子起床时，格拉布已经睡着了，她的功课也做完了。
+
+===Original===
+The consciousness of virtue, the result of work well done, always carried her through the preparation for breakfast, a task which up to the arrival of Glubb had been despised and slightingly accomplished.
+
+Now it was more carefully prepared and although perhaps Dave and Dan took no notice, June herself appreciated the improvement﻿—the smooth linen and a little pot of fern placed in the center of the table. On it, the boiled eggs, sliced oranges and toast made an attractive color scheme.
+
+In retrospection, the school day beginning at nine and ending at two-thirty, passed quickly if the lessons were well prepared﻿—slowly if they were not. No period stood out, save the lunch period or two study periods when June could read and chew unobtrusively on a piece of candy which was not too scrunchy, yet lasted a long time. It occasionally surprised her when she realized how little she knew of her school fellows who sat together at lunch and giggled and gossiped, or passed notes during other periods. But books, usually romances, continued to absorb her and to play more vital a part in her life than the talk of the boys and girls around her.
+
+===Chinese===
+德行的自觉——活计干得漂亮的果实——总能撑着她把备早饭这一关闯过去；这桩差事，在格拉布来到之前，一向遭人看轻，被敷衍了事。
+
+如今这顿早饭备得经心多了。也许大卫和丹并没有留意，琼自己却赏识这份长进——平滑的亚麻桌布，桌子正中摆一小盆蕨草。桌布上，煮鸡蛋、橘子瓣和烤面包拼出一套悦目的配色。
+
+回想起来，九点上课、两点半放学的上学日，功课备得好就过得快——备不好就过得慢。没有哪一节课出挑，除了午饭那节，或者哪两节自习——那时候琼可以一边看书，一边不声不响地嚼一块糖，那糖不太咔嚓作响，却很经嚼。偶尔她会吃惊地发觉，对于那些同坐一桌吃午饭、咯咯笑着嚼舌根、或在别的课上递纸条的同学，自己知道得竟那么少。可书本——多半是言情小说——依旧把她牢牢吸住，在她的生活里占着比身边少男少女的闲谈更要紧的位置。
+
+===Original===
+Then duties began again at three when she arrived home an hour earlier than Adele, who was still in grammar school. Mother Grace was glad to be relieved of Glubb. Six hours of his alternating exuberance and complainings were a strain on her nerves and two hours were always needed for her recovery. So on clear days there were long walks in the park or an exploration of side and back streets; or if it were too cold and stormy a short brisk walk. Then with red noses and cold hands, in before the fire to make chocolate with melted marshmallows on top﻿—a treat which made Adele and June spend the afternoon in pleasant intercourse. All that remained of the day was supper which Adele helped prepare while June put Glubb to bed; and dishwashing﻿—Adele assisted even though she did make beds and run errands after school. Dishwashing was nice on winter nights because the hot water with the opalescent tints was so comfortable to cold hands.
+
+Best of all were the long evenings curled up on the sofa while the hands of the clock neared twelve, reading Poe, or Stevenson or Rider Haggard, any author whose imagination carried her on strange adventures; and then the hurried going to bed, up the stairs through the library, peering down into the room she had just left where things haunted the corners and the fire glowed quietly; the cold bedroom with its immense windows, rattling in the winter wind; the bed with the sheets so icy that she could never stretch out but had to curl up in a warm ball. So passed each day of her last winter at home.
+
+===Chinese===
+到了三点钟，她比还在上小学的阿黛尔早一个钟头到家，活计又开始了。能把格拉布卸下来，格蕾丝妈妈很高兴。他那六个钟头里兴头和哼唧轮番交替，磨她的神经；缓过劲来总得两个钟头。于是晴天里，要么去公园里长走，要么去探一探横街背巷；天太冷、风雪太大，就快步走一小段。然后红着鼻子、揣着凉手，回到火前做巧克力，面上浮一层融化的棉花糖——这一样享受，让阿黛尔和琼和和美美地消磨掉一下午。一天剩下的只有晚饭——琼安顿格拉布睡觉，阿黛尔帮着做；还有洗碗——虽说放学后她又要铺床又要跑腿，也还是来搭把手。冬夜里洗碗是桩美差，因为那泛着珠光的热水，偎着凉手实在舒服。
+
+最妙的是那些长长的夜晚：蜷在沙发上，眼看钟针挨近十二点，读爱伦·坡（Poe），读史蒂文森（Stevenson），读赖德·哈格德（Rider Haggard）——随便哪一位，只要想象力能驮着她去奇异的历险；然后匆匆上床，上楼穿过书房，回头俯望她刚离开的那间屋子——东西藏在角落里作祟，炉火静静发着光；冷冰冰的卧室，巨大的窗子在冬风里哐啷作响；床单凉得她从来没法把身子伸直，只好蜷成一个暖和的团。她在家的最后一个冬天，每一天都是这么过去的。
+
+### V / 五
+
+===Original===
+Thanks to the fact that one had to pay only ten dollars matriculation fee and twelve dollars a semester, June was able to spend the next two years at the state university.
+
+One of the boys she went with there told her one time after he had read some of the short stories she had written for her English class, “what you need is perspective, my dear.” And when June looked back on those two years in after life, it was always with what she thought of as perspective.
+
+Of her studies, she remembered very little. She flunked in a course in biology because she skipped most of the classes and when her examination papers were set in front of her, the only thing she could remember was the definition of the word “sport.”
+
+She took a bird course because it consisted of two trips a week through the fields and woods about the little town and because a boy she liked was taking it with her.
+
+The thing which impressed her most in the course in American literature was the professor’s futile attempts to implant in the minds of his students the love for the poetic phrase. She could still hear that class of sixty, yelling in every pitch:
+
+“**The desert and the illimitable air.**”
+
+“Do you get the beauty and swing of that? Say it again!”
+
+“**The desert and the illimitable air.**”
+
+===Chinese===
+幸而入学只消交十美元的注册费、一学期十二美元的学费，琼（June）才得以在州立大学度过之后的两年。
+
+同她来往的男生里，有一个读过她在英语课上写的几篇短篇小说后，对她说过一句：“亲爱的，你缺的是透视（perspective）。”日后琼回顾那两年，用的也正是她自认为的那种“透视”。
+
+功课她记得的很少。生物学那门她挂了科，因为大半的课都逃了，等到试卷摆到面前，她脑子里唯一记得的，只有“sport”（突变）这个词的定义。
+
+她还选了一门观鸟的课——也就是人人嘴上那种轻松好混的“水课”（bird course）——因为这门课每周有两次远足，穿过小镇四周的田野与树林，还因为她喜欢的一个男生同她一起选了它。
+
+美国文学课上给她印象最深的，是教授往学生脑子里栽种对诗意词句的热爱时那副徒劳劲儿。她至今还听得见那个六十人的班，用各种声调齐声吼叫：
+
+“**沙漠，和无边无际的天空。**”
+
+“听出这里头的美和韵律了没有？再念一遍！”
+
+“**沙漠，和无边无际的天空。**”
+
+===Original===
+The most valuable bit of information she received in rhetoric 3a was the fact that if you pressed the length of your forefinger to your upper lip every time a sneeze threatened, the spasm would be averted.
+
+June often had the occasion to do this in after years, and since it was always efficacious she sometimes wondered why people who were plagued with hay fever had never heard of it.
+
+The Latin professor was always quoting a line which he said came from one of Dickens’ novels. June didn’t know which one for she hadn’t read them all. “When found, make a note of it!” Fifteen or twenty times a day, this remark would be the signal for notebooks and pencils. She liked the Latin class because her seat was next to the window which looked out over the south campus to the forest where the pines were blue black. Every now and then a meadowlark threw her into a trance out of which it was hard to awaken.
+
+What stood out most clearly in her university life were the jobs she held in order to earn board and room and pocket-money.
+
+At the home of one professor where June washed dishes for her lunch and supper, it was necessary to say grace before eating. The three children said it, the old grandmother said it, the professor said it, his wife said it, and June had to say it too. Its simplicity made it very hard to say.
+
+===Chinese===
+修辞学3a课上她得到的最有价值的一条知识是：每逢喷嚏将临，把食指指身贴住上唇，那阵痉挛便可化解。
+
+日后琼常有机会用到这一招，又因为它回回灵验，她有时不免纳闷，那些被花粉热折磨的人怎么从来没听说过。
+
+拉丁文教授总爱引用一句话，说是出自狄更斯的某部小说。琼不知道是哪一部，因为她没有读全。“一旦发现，就记下来！”一天十几二十回，这句话便是掏本子和铅笔的号令。她喜欢拉丁文课，因为她的座位挨着窗，望得见南校园那边的树林，松树蓝黑蓝黑的。时不时有一只草地百灵把她唱得出神，半天回不过魂来。
+
+大学生活里她记得最清楚的，是为了挣饭钱、房钱和零用钱而打的那一份份工。
+
+在一位教授家里，琼靠洗盘子换午饭和晚饭，而那家饭前必须做祷告。三个孩子做，老祖母做，教授做，太太做，琼也得做。那祷告词简单得反而难以出口。
+
+===Original===
+> “Be present at our table, Lord.
+ 
+
+ Be here and every where, Adored.
+ 
+
+ Bless Thou this food and grant that we
+ 
+
+ May feast in Paradise with Thee.”
+
+===Chinese===
+> “愿主来到我们席上，
+ 
+
+ 又在此地、又在各处，受我们敬仰。
+ 
+
+ 求祢赐福这一餐，恩准我们有朝一日
+ 
+
+ 在乐园里与祢同席共享。”
+
+===Original===
+There was the job of the four babies, all under five years of age, and when one of them went to sleep, another would awaken it by crying. (Their sex was hard to determine.) And when June went into another room looking for a dry diaper for this one, still another would take the opportunity to fall off the couch. At one time, all of them were howling together and then June had to gather them up in her arms which were long enough to go around, fortunately, and finding an upholstered rocking-chair big enough to swallow them all, sang them to sleep. It was smothering work.
+
+Occasionally she had to scrub floors and beat rugs, and once she had to wash baby clothes and all the skin peeled off her knuckles. She swore over such work, but having accepted the job she could not turn it down when she found out what it was.
+
+Working for the Y.W.C.A. was difficult. For a while June set the tables and changed the linen for one hundred and fifty students and in return received her board. For several months she washed dishes after the one hundred and fifty (with two girls to help her dry them) and realized how simple a thing it was to wash dishes for a family of six.
+
+===Chinese===
+还有那份看四个婴儿的活儿，全都不满五岁，这个刚睡着，那个就一嗓子哭醒它。（连他们是男是女都难分辨。）琼到隔壁屋里给这个找块干尿布，第三个便趁机会从沙发上栽下去。有一回，四个一齐嚎啕，琼只好把他们统统搂进怀里——亏得她的胳膊够长，围得过来——又寻到一把大得能把他们全吞下去的软垫摇椅，唱着哄睡了他们。那真是叫人透不过气的活儿。
+
+偶尔她还得刷地板、拍地毯，有一回洗了一堆婴儿衣裳，指节上的皮整个儿蜕了下来。干这种活儿她少不了咒骂，可活儿既然应下了，等弄清内情也就没法推掉。
+
+在基督教女青年会（Y.W.C.A.）做工也难。有一阵子琼给一百五十个学生摆餐桌、换桌布，换来一份伙食。又有几个月，她跟在这一百五十人后头洗盘子（有两个姑娘帮她擦干），这才明白给一家六口洗碗是何等轻省的事。
+
+===Original===
+After that she moved her belongings into the home of a bootlegger to assist his wife in the care of the children and in return received board and room. June didn’t know she was working for a bootlegger and probably wouldn’t have minded. What forced her to leave was the evident amorous intention of her employer.
+
+Then there was Mrs. Wittle who was expecting her second baby in July. She was “three months gone” as she explained to June. And every afternoon at four when June came in from her last class, Mrs. Wittle gave her some flannels or diapers to hem and told her how it felt to be a prospective mother.
+
+“It’s so long since I had Edwin,” she told the girl, “that I’ve forgotten all about it and I’m absolutely terrified. And haven’t you always heard it was dangerous to have a baby at my age? I’m thirty-eight, you know.”
+
+“Mother was forty when she had her last baby,” June comforted her, “and it didn’t bother her a bit. She told me it was nothing at all and women made entirely too much fuss about such things.”
+
+“Some women have an easier time than others,” Mrs. Wittle said gloomily.
+
+June found her in tears one afternoon over a book of Upton Sinclair’s. “Just listen to *this*, June,” she almost wailed, and between the snuffles read an elaborately detailed scene of the birth of a child.
+
+“Now isn’t that horrible? I had forgotten it was as bad as all that. Oh, oh, oh!”
+
+===Chinese===
+打那以后，她把自己的行李搬进一个私酒贩子家里，帮他太太照看孩子，换来食宿。琼并不知道雇主是个私酒贩子，知道了多半也不在意。逼她离开的，是雇主那明摆着的觊觎之心。
+
+后来就是威特尔太太（Mrs. Wittle），七月里要生第二胎了。照她向琼解释的说法，她“有了三个月了”。每天下午四点，琼上完最后一堂课进来，威特尔太太便递给她几块法兰绒襁褓布或尿布让缝边，再对她讲讲做准妈妈的滋味。
+
+“自打生埃德温（Edwin）到现在，年头太久了，”她对姑娘说，“我都忘得一干二净，心里怕得要命。你不老听人说，我这个年纪生孩子危险么？我都三十八了，你知道。”
+
+“母亲生最后一个孩子的时候四十岁，”琼安慰她，“一点儿没受罪。她跟我说那根本不算什么，女人们在这种事上小题大做得太厉害了。”
+
+“有的女人就是比别的女人好过些。”威特尔太太阴郁地说。
+
+一天下午，琼发现她捧着厄普顿·辛克莱（Upton Sinclair）的一本书直掉眼泪。“你听听*这一段*，琼，”她差不多是哭喊着，抽抽搭搭地念了一段细到不能再细的生孩子场面。
+
+“这不吓死人吗？我都忘了竟有那么可怕。哎哟，哎哟，哎哟！”
+
+===Original===
+“I think it’s disgusting—I mean for a man to write stuff like that. It would be different if it were a woman. I suppose he hung over his wife’s bed while she was having a baby, carefully observing in order to make copy of it.”
+
+“He might have gone to a hospital,” Mrs. Wittle suggested, in the writer’s defense.
+
+“But they don’t let young authors in the maternity wards of hospitals to watch the birth of children.”
+
+“It is a rather disgusting idea, isn’t it,” Mrs. Wittle agreed, “a man watching his wife with scientific interest while she was in such agony. It’s humiliating enough to have to lie still and holler while you’re performing such an important piece of work.”
+
+“It does take away some of the dignity of motherhood, I should think. When a woman has to lie still and protest at the top of her voice, it makes her seem such a passive instrument instead of an active one—a child-bearer.”
+
+“I’ve been thinking of it all afternoon,” and Mrs. Wittle almost began to weep again, “and I think it’s outrageous that women should have to suffer so. Here they’ve been bringing children into the world for thousands of years, and they’re doing it in the same prehistoric way—a little chloroform maybe, but a lot of good that does! If it was men who had to bear children, you can bet doctors and scientists would find an easier way of doing it.”
+
+“Yes, and they glorify it and put a halo around motherhood, I suppose, so that we’ll keep on doing it,” June put in, becoming ardently feminist. “It would be much better if it could be regulated. First the woman should have a baby, then the man. The discomfort would be more evenly divided that way.”
+
+That night at supper the subject was rehashed, somewhat to June’s embarrassment, for Mrs. Wittle insisted on reading aloud the most gruesome bits of the story and commenting on them, every minute remembering more of her early agony. The cause of it sat very still in his chair, lest attention be called to him and he be sent out of the room. It was the custom of the Wittles to speak freely before Edwin, Mr. Wittle being something of a modern educationist, but occasionally in the midst of a most interesting discussion, Edwin found himself suddenly sent on an errand.
+
+===Chinese===
+“我看这叫人恶心——我是说，一个男人写这种东西。要是女人写的就不一样了。我猜他准是悬在他太太生孩子的床边，细细观察，好拿去当写作材料。”
+
+“他满可以上医院去看嘛。”威特尔太太替作家辩护道。
+
+“可医院产房不让年轻作家进去看生孩子呀。”
+
+“这主意是够恶心的，不是吗，”威特尔太太附和道，“男人带着科学的兴味，看着太太受那样的罪。你干着这么要紧的一件大事，却得直挺挺躺着、扯着嗓子喊叫，这已经够丢人的了。”
+
+“我看这确实夺走了几分母性的尊严。一个女人不得不直挺挺躺着，放开了嗓子叫唤，倒像是一件被动的工具，而不是主动的——一台生孩子的机器。”
+
+“我想了一下午，”威特尔太太差点又要哭了，“女人得受这样的罪，我认为简直岂有此理。她们把孩子带到这世上都几千年了，到今天还是用那一套史前的法子——兴许给点氯仿，可那顶得了什么用！要是生孩子的是男人，你放心，医生和科学家早就想出个省事的法子了。”
+
+“可不是，他们还把母性捧得神圣，头上画一圈光轮，我猜，就是好叫我们一直生下去，”琼插嘴，一股女权的热忱直往上冒。“真能规定一下才好。先让女人生一个，再让男人生一个。这样苦头才分得匀。”
+
+当晚吃晚饭时，这个题目又翻出来炒了一遍，弄得琼怪不好意思的——威特尔太太非要挑那故事里最骇人的段落高声念出来，一句句评点，每分钟都想起更多她当年的苦楚。那场苦难的祸根在椅子上坐得纹丝不动，生怕引来了注意，被打发出屋去。威特尔家向来当着埃德温的面无话不谈，威特尔先生多少算个新派教育家，可偶尔正谈到最有趣处，埃德温会发现自己忽然被打发出门办事去了。
+
+===Original===
+The next afternoon Mrs. Wittle remembered that in her distress she had forgotten to tell June about the rape which had occurred earlier in the book, and unable to convey all the excitement, turned to reading it aloud.
+
+“For my part,” Mrs. Wittle said as she put the book down, “I don’t see why it didn’t happen long before. It seems to me the physical side of marriage is the most important one and how these two people lived together so long!—why it’s contrary to human nature.”
+
+“My instructor said that the American race were as a rule so reticent about sex that they laid too much stress on the frankness of French literature. That applies not only to the people who read, but to the people who write. When they are frank, they go to such extremes,” June said.
+
+Not yet having read enough of Dr. Wittle’s library (he was professor of psychology) June could not give expression to her ideas as to suppressions. But Mrs. Wittle was not interested in generalities. She preferred debating whether or not rape was possible; cited cases in the newspapers, the opinions of her friends; told of things that had happened in her town when she was a girl; things that she had heard had happened in other towns.
+
+She hated to have June leave her to prepare supper.
+
+===Chinese===
+第二天下午，威特尔太太想起头天慌乱之中忘了告诉琼书前头那桩强暴的事，光靠讲又传不尽那份惊心动魄，索性又高声念了起来。
+
+“要叫我说，”威特尔太太放下书道，“我不明白怎么没早出这种事。依我看，婚姻里肉体那一面才是顶要紧的，这两个人居然同居了这么久！——这简直有悖人性。”
+
+“我们的老师说，美国人这个种族照例对性事讳莫如深，所以对法国文学的坦白又看得过重。这不但适用于读的人，也适用于写的人。他们一坦白起来，就走极端。”琼说。
+
+威特尔博士的书房（他是心理学教授）琼还没读够量，关于「压抑」还摆不出自己的见解。可威特尔太太对大道理不感兴趣。她爱争的是强暴到底可不可能；引报纸上的案子、朋友们的议论；讲她做姑娘时镇上出过的事，讲她听说别镇上出过的事。
+
+她最舍不得琼离开她去预备晚饭。
+
+===Original===
+For a month breakfasts were embarrassing meals to June. At that time investigations were being made in the city into the activities of midwives and every morning the most lurid of the newspapers was delivered at the Wittle door.
+
+After the editorial page had been torn out for Dr. Wittle, the rest of the paper was Mrs. Wittle’s in which to scavenge for news of salacious interest.
+
+The most interesting bits were read aloud and were greeted with noncommittal grunts by Dr. Wittle who had his sheets propped up before him.
+
+“What different ways are there for performing abortions? Have you ever heard, June? I must ask Mrs. Bigley when she comes over this afternoon.”
+
+“Oh, here’s a sad case. Young girl, eighteen, consulted Dr. S—— and told him that—”
+
+It wasn’t only from Mrs. Wittle that June was beginning to learn of sexual problems. Dr. Wittle’s library was an extensive one and contained not only some valuable works on psychology and education which June availed herself of, but also books on sexual pathology by Havelock Ellis, Forel, Krafft-Ebing, Brill and Freud. For the most part, she was repelled by what she read. She preferred her early glamorous idea of life and blotted out of her mind, as much as she could, the glimpse into the abnormal which her reading had given her.
+
+===Chinese===
+有一个月，早饭对琼来说是难堪的一顿。那时城里正在调查接生婆们的行当，每天早晨，最黄色耸动的那份报纸便准时送到威特尔家门口。
+
+社论版撕下来归威特尔博士，剩下的归威特尔太太，供她在里头刨食淫艳的新闻。
+
+顶有意思的段落会念出声来，威特尔博士把报纸支在面前，哼哼哈哈地不置可否。
+
+“堕胎都有几种法子？你听说过吗，琼？下午比格利太太（Mrs. Bigley）来，我一定得问问她。”
+
+“哦，这儿有个惨案子。年轻姑娘，十八岁，找S——大夫看病，跟他说——”
+
+琼开始接触性问题，还不光是打威特尔太太这儿来的。威特尔博士的藏书甚富，不但有心理学与教育学的若干珍贵著作供琼取用，还有霭理士（Havelock Ellis）、福雷尔（Forel）、克拉夫特-埃宾（Krafft-Ebing）、布里尔（Brill）和弗洛伊德（Freud）这些人谈性病理学的书。她读到的东西，大半叫她起反感。她更珍爱自己早年那套光艳的生活观，读书让她窥见的反常景象，她能从心里抹掉多少就抹掉多少。
+
+===Original===
+Even though June didn’t remember what she learned in classes, she would always remember the instructors. There was one group especially which afforded her a great deal of delight. And once she and her roommate were invited to tea by Mr. Lord, their instructor in rhetoric that semester.
+
+He was a very blonde, enthusiastic young man who tried to hide his enthusiasm by a drawl, rendered more effective by a Harvard accent (he had graduated from a western college). In the heat of discussion he almost lost his drawl and recovered it with a gasp, and as this was often, his discourses were punctuated with abrupt intakings of breath. He was one of a little group of English instructors who professed themselves modern and unfettered. It was rumored about the campus that indeed some of them were living together, perhaps Miss Hubbard and Mr. Lord, or maybe Miss Hubbard and Mr. Fenton. Nobody knew. Although there were other women in the group, everybody suspected Miss Hubbard because she read Oscar Wilde’s poetry aloud to her classes. An ephemeral flavor of sex hovered around her, and young men were drawn to her classes and held there.
+
+What clinched the matter was the report that she had read those verses of Swinburne in which the lines occur
+
+===Chinese===
+课堂上学了什么琼虽记不得，教员们她却一辈子忘不了。有一小拨人尤其给她添了无穷的乐子。有一回，她和同屋被洛德先生（Mr. Lord）请去喝茶——洛德先生是她们那一学期修辞课的教员。
+
+他是个头发很黄的热情青年，想用一种拖腔掩住自己的热情，一口哈佛腔又给这拖腔添了分量（他其实是西部一所学院毕业的）。讨论到热闹处，拖腔险些丢掉，他倒抽一口气又捡回来；这种情形既然常有，他的高谈阔论便时时被猛然的吸气声截断。他是英语教员里自命现代、自命无拘无束的那一小撮人之一。校园里传言，他们中间有的确实同居了，或许是哈伯德小姐（Miss Hubbard）和洛德先生，也或许是哈伯德小姐和芬顿先生（Mr. Fenton）。谁也说不清。这一拨里虽还有别的女教员，人人怀疑的偏是哈伯德小姐，因为她给班上高声念奥斯卡·王尔德（Oscar Wilde）的诗。一层转瞬即逝的性的气息萦绕着她，年轻学子被吸到她的课上，便被留在那儿。
+
+把这事钉死了的，是又一桩传闻：她念过斯温伯恩（Swinburne）的那几节诗，其中有这么几行
+
+===Original===
+> “Curled snakes that are fed from my breast
+ 
+
+ Bite hard lest remembrance come after
+ 
+
+ And press with new lips where you pressed.”
+
+===Chinese===
+> “从我心口得食的蜷曲的蛇
+ 
+
+ 咬紧了，只怕旧忆随后追来，
+ 
+
+ 再用新的唇，贴上你贴过的地方。”
+
+===Original===
+It was decided then once and for all that she was living with someone—not exactly immoral, but unmoral, it is true. Lots of literary people were like that and it was understood she was writing a book.
+
+So her angularity of form and feature was endowed with a decadent grace in the eyes of her students and the gasping blondness of Mr. Lord and the stentorian triteness of Mr. Fenton were disregarded in the awe they aroused as possible inspirers of passion.
+
+There were a few other young men and women in the same group—all instructors and all taking postgraduate courses, but these three stood out by their enthusiasm for things literary.
+
+It was rumored about the campus that at a picnic given by this group, some students came upon them engaged in theatricals. Mr. Lord was said to have been clothed only in his B.V.D.’s and a tiger skin (Miss Hubbard had one on her library floor) and was declaiming George Bernard Shaw while his blond shock of hair waved over his face. This report served only to turn the students of English to Shaw.
+
+===Chinese===
+于是事情就此论定：她果然同什么人同居着——说真的，谈不上「不道德」（immoral），只是「非道德」（unmoral）。文人里这样的多的是，何况大家还都知道她在写一本书。
+
+于是在学生们眼里，她那棱角分明的身段与眉目便平添了一种颓废的风致；而洛德先生那透不过气来的一头金发、芬顿先生那洪亮的平庸，倒没人计较了——他们作为情热的可能点燃者，激起的敬畏压倒了一切。
+
+同属这一拨的还有几对年轻男女——全是教员，也全在修研究生的课，可就数这三位对文学的热衷出挑。
+
+校园里还传言，这拨人有一次野餐，几个学生撞见他们在演戏。据说洛德先生身上只穿一套B.V.D.内衣裤（B.V.D.’s），肩上再披一张虎皮（哈伯德小姐书房地板上就铺着一张），一头乱金发飘在脸前，正高声朗诵萧伯纳（George Bernard Shaw）。这传闻的唯一后果，是学英语的学生都转向了萧伯纳。
+
+===Original===
+Mr. Fenton had an apartment in one of the large new apartment houses which had been built overlooking the campus and in which the more wealthy students had furnished flats.
+
+When the girls arrived, the tea-party was in full progress. Mr. Lord and Miss Hubbard were sitting side by side on a couch and leading the conversation.
+
+“But how can one really *know* without a trial marriage?” Miss Hubbard was saying languidly, while her bright sharp eyes sparkled around the group. And perhaps there was no answer because of the general rustle, attendant on the arrival of June and her roommate Regina. Then when Miss Hubbard assured June that there was plenty of room on the couch and Mr. Fenton had placed another chair for Regina, Mr. Lord brought back the conversation to where it was when the girls entered.
+
+===Chinese===
+芬顿先生在一栋新建的大公寓里有个套间——那片公寓楼就盖在俯瞰校园的坡上，家境宽裕些的学生都在里面置了带家具的住处。
+
+姑娘们到的时候，茶会正开在兴头上。洛德先生和哈伯德小姐并排坐在一张长沙发上，主持着谈话。
+
+“可不经试婚（trial marriage），一个人又怎么真能*了解*呢？”哈伯德小姐懒洋洋地说着，一双又亮又尖的眼睛在满屋人身上打转。之所以没人答话，也许是因为琼和同屋瑞吉娜（Regina）一进门带来的一阵窸窣。等哈伯德小姐招呼琼说沙发上尽有地方、芬顿先生也给瑞吉娜安了一把椅子，洛德先生便把谈话领回到姑娘们进门时的那一句。
+
+===Original===
+“How can one really know,” repeated Miss Hubbard, full of the italics of earnestness.
+
+“Know what?” Regina startled them all by asking.
+
+But such a question could never be answered directly and Miss Hubbard went on, “The only true mating is a complete harmony of the spiritual, mental and physical—and preferably in that order, my dear.”
+
+“But surely that’s the usual order. We usually get acquainted with a man before we marry him,” Regina put in matter-of-factly.
+
+“Not at all,” boomed Mr. Fenton. “Too many young things are attracted by mere physical passion.” A slight stir passed over the room. “They know little or nothing of their mate’s intellectual or spiritual life and care even less. In fact,” he went on in his best classroom manner, “it is by the sublimation of passion, or rather, the directing of it into higher channels that we arrive at the basis of an understanding.”
+
+===Chinese===
+“一个人怎么真能了解，”哈伯德小姐重复道，字字句句都带着加重语气的恳切。
+
+“了解什么？”瑞吉娜一开口，满座皆惊。
+
+可这样的问题从来不能直截了当地回答，哈伯德小姐接着说：“唯一真正的结合，是心灵、头脑与肉体的完全和谐——而且，亲爱的，最好就按这个次序。”
+
+“可这明明就是通常的次序嘛。我们嫁人之前，照例先跟那男人认识。”瑞吉娜就事论事地插了一句。
+
+“根本不是。”芬顿先生瓮声瓮气地说。“太多的小年轻儿，光叫肉体的情欲勾住了。”屋里轻轻骚动了一下。“他们对配偶的智识生活、精神生活懂得极少，甚至压根儿不放在心上。事实上，”他拿出课堂上最道地的派头接着说，“正是靠情欲的升华——或者不如说，靠把它导入更高的渠道——我们才达到理解的基础。”
+
+===Original===
+The ladies nodded in agreement. Somehow it was more fitting for a man to speak of passion than a woman.
+
+“But how long should a trial marriage last before one can really know?” spoke up Miss Smythe, English 2b, sitting on the edge of her chair and twitching with interest.
+
+This question, couched in her own italics, was a little too direct for Miss Hubbard, who went on, “I don’t know that I wouldn’t advise a rather full experience for women before marriage. How else can we get into direct contact with the intricate nature of man?”
+
+Another little stir, this time masculine. Mr. Lord *haw*ed rather loudly, settling himself more firmly between June and Miss Hubbard, and as the *haw* was understood to be the preface to a speech, everyone kept silent.
+
+===Chinese===
+女士们点头称是。不知怎么，情欲这题目由男人来讲，总比由女人来讲更得体。
+
+“可试婚得试多久，人才算真的了解呢？”斯迈思小姐（Miss Smythe）——英语2b的——开了口，人坐在椅子边上，好奇得直发颤。
+
+这个问题也带着她自己那套加重语气，对哈伯德小姐来说未免太直白了些，她接着说：“说不定我正要劝女人婚前把阅历攒得相当充分呢。不这样，我们怎能同男人那曲折复杂的本性直接打交道？”
+
+又一阵轻轻的骚动，这回是男士那边的。洛德先生“咳”了一声，相当响，把自己在琼和哈伯德小姐中间坐得更稳了些；这一声“咳”大家都明白是发言的开场白，于是人人屏息。
+
+===Original===
+“And when you speak of full experience, I presume you are thinking of a single standard for men and women—”
+
+“Yes, yes! That women should be allowed the freedom from condemnation that man enjoys, since in having freedom, it is generally understood that they will exercise it with the moderation natural to their sensibilities.”
+
+“But isn’t that presupposing”—June unconsciously fell into the didactic tone of the others. “But isn’t that presupposing that the mental and spiritual can only be reached through the physical?”
+
+“Or do you mean Platonic trial marriages?” Regina contributed.
+
+“You have to take into consideration the nature of the man and woman involved,” Miss Hubbard said gently, as from a height.
+
+===Chinese===
+“您说阅历充分，我想您指的是男女共守同一标准——”
+
+“正是，正是！女人也应当享有男人所享有的、不受谴责的自由；既然给了自由，一般也就认定，她们自会本着感受力天然所有的分寸去行使。”
+
+“可这岂不是预设了”——琼不知不觉也落进了旁人那种教训人的调门。“可这岂不是预设了，头脑的和心灵的东西，只有经过肉体才够得着么？”
+
+“还是说您指的是柏拉图式的试婚？”瑞吉娜贡献了一句。
+
+“那得看当事的男女各是什么性情。”哈伯德小姐温和地说，像是从高处俯视着说的。
+
+===Original===
+“Then too,” Miss Smythe reminded them, “one must remember the emotional wave line of women which stands in contradistinction to the steady even flow of that of man. After all, one cannot ignore the physiological basis of existence. According to recent tests made by Dr. Peraugh,” then remembering that the explanation of the tests was couched in language perhaps not fit for the ears of undergraduates and mixed company, she paused.
+
+“You mean those published in *Eros*?” Mr. Fenton helped her out.
+
+“Quite so,” Miss Hubbard agreed. “And do you remember those in an earlier issue which proved that woman’s brain is fully equal to a man’s and quite as capable of grappling with problems of state. There can be no doubt therefore that Pompadour and du Barry swayed the rulers of France, not through physical charm, but through their mental and spiritual qualities.”
+
+===Chinese===
+“还有呢，”斯迈思小姐提醒大家，“千万别忘了女人那波浪形的情绪曲线，同男人平稳均匀的流动恰成对照。归根结底，存在的生理基础是无法无视的。根据佩罗博士（Dr. Peraugh）近来的测验——”话到这儿她想起那些测验的说明所用的字眼，未必宜于本科生和男女混杂的场合入耳，便停住了。
+
+“您是指《厄洛斯》（*Eros*）上登的那些？”芬顿先生替她解了围。
+
+“正是。”哈伯德小姐附和。“更早一期上那几篇你们还记得吗——证明女人的头脑完全比得上男人，对付起国政大事来也绰绰有余。因此毫无疑问，蓬巴杜夫人（Pompadour）和杜巴里夫人（du Barry）左右法兰西的君主，靠的不是肉体魅力，而是她们的智识与心灵。”
+
+===Original===
+“But I can’t see that their physical qualities weren’t the basis,” June protested. “If du Barry hadn’t been beautiful she would have always been a milliner’s apprentice. As it was, she attracted men, and they were the ones who educated her till she passed out of their hands and became Louis XV’s mistress.”
+
+“You are getting down to specific cases, my dear,” Miss Hubbard reminded her, but before she could raise the conversation to generalities again, Regina had pitched in.
+
+“I liked du Barry,” she assured them. “She was so beautifully frank. When she discovered in her footman an old lover of hers, she honestly confessed in her memoirs to falling a victim to his charms and being faithless to the king and didn’t try to excuse herself. All she did was to admit she was a flighty creature and dismiss him from her service for fear she’d fall again.”
+
+“You must remember that French literature,” said Mr. Lord, succeeding where Miss Hubbard had failed, “is not restricted in the sense that English literature is. This freedom is apt to lead us to lay undue emphasis on that frankness and our reticence.”
+
+===Chinese===
+“可我看不出她们肉体上的长处就不是根基。”琼不服。“杜巴里若不是生得美，一辈子就是个女帽店学徒。她事实上就是靠美貌吸引了男人，男人们教育了她，直到她从他们手里转出去，成了路易十五（Louis XV）的情妇。”
+
+“你这是往具体个案上落了，亲爱的。”哈伯德小姐提醒她。可她还没来得及把谈话重新拔高到一般原理上去，瑞吉娜已经插了进来。
+
+“我喜欢杜巴里。”她向大家担保。“她坦白得那样漂亮。她在自己的男仆里发现一个旧情人，便老老实实在回忆录里供认自己又抵不住他的魅力、对国王不忠，并不替自己开脱。她所做的，只是承认自己是个轻浮性子，把他辞退出府，只怕自己再栽一回。”
+
+“你们得记住，法国文学，”洛德先生说，在哈伯德小姐失手之处旗开得胜，“不像英国文学那样处处受限。这种自由倒容易叫我们把人家的坦白、把我们自己的缄默都看得过重。”
+
+===Original===
+“But then there is always the implication,” Miss Smythe hastened to say, “of character in our sublimest moments. You must remember those lines of Henley—
+
+> “‘Some starlit garden grey with dew
+ 
+
+ Some chamber flushed with wine and fire
+ 
+
+ What matters so that I and you
+ 
+
+ Are worthy of our desire.’”
+
+“Ah! ‘Worthy’! That is the point,” said Miss Hubbard softly. “And those other lines—
+
+> “Some moment that will magnify the universal soul,
+ 
+
+ And quicken and control.”
+
+===Chinese===
+“可我们最庄严崇高的时刻里，总还含着品格的意味。”斯迈思小姐忙说。“亨利（Henley）那几行诗你们一定记得——
+
+> “‘任凭是星光下露水灰白的园子，
+ 
+
+ 还是酒与炉火映红的内室，
+ 
+
+ 有什么要紧——只要你和我
+ 
+
+ 当得起我们的欲望。’”
+
+“啊！‘当得起’！要害正在这里。”哈伯德小姐轻声说。“还有那几行——
+
+> “某一个将把这普世灵魂放大、
+ 
+
+ 令它奋起、又加以节制的时刻。”
+
+===Original===
+The usual pause that separates a quotation from the rest of the conversation fell and the guests began to deposit their empty cups and saucers on the center table and to brush the crumbs from their knees. And in the pause Regina jumped up.
+
+“Lordy, an editorial conference at five, and we’re late,” she reminded June.
+
+“You *must* come again,” Mr. Fenton assured them.
+
+“Yes, it has been very interesting,” was all the girls could say and as they went out they could hear Miss Hubbard italicizing—“‘Youth shows but half. See all. Be not afraid,’” and Mr. Lord’s “Quite so!”
+
+===Chinese===
+引文同谈话其余部分之间惯常的那截静默落了下来，客人们开始把空杯空碟送回中间的桌上，掸去膝上的碎屑。就在这静默里，瑞吉娜跳了起来。
+
+“老天，五点钟还有个编务会，咱们迟到了。”她提醒琼。
+
+“你们*一定*要再来。”芬顿先生向她们担保。
+
+“是啊，很有意思。”姑娘们只说得出这一句；出门时还听得见哈伯德小姐拖着强调的重音——“‘青春只显露一半。要看全部，莫要惊惶。’”——和洛德先生那句“正是如此！”
+
+===Original===
+“Do you suppose they hang over their teacups and worry about sex every afternoon?” June asked Regina as they were getting into bed that night to read history for an hour before going to sleep.
+
+“I wonder why they don’t live a full life as Miss Hubbard called it. Then they wouldn’t spend so much time gabbling about it.”
+
+“I don’t believe for one minute that she’s living with anybody, Regina. You know the rumors that go around the campus. This is the way it looks to me. Mr. Lord, probably, is urging her to take the fatal step and she feels she is in danger of doing it. That gives her a feeling of superiority over the other old maid instructors and she speaks with authority. But if she had taken it, she wouldn’t talk so much about it, or if she did talk, what she’d say would have made more sense.
+
+“Do you know, I’d like to write a theme for Mr. Lord only it would get me in a mess—”
+
+===Chinese===
+“你说，他们是不是每天下午都悬在茶杯上头，操心性的问题？”当夜上床时琼问瑞吉娜——两人照例要读上一个钟头历史再睡。
+
+“我不明白，他们干吗不去过哈伯德小姐所谓的充实生活。那就用不着花这么多工夫瞎聊它了。”
+
+“她跟什么人同居，我一分钟也不信，瑞吉娜。校园里那些闲话你也听见了。照我看是这样：多半是洛德先生在撺掇她迈出那致命的一步，她也觉得自己有迈出去的危险。这让她在其他老姑娘教员面前生出一种优越感，说起话来便带着权威。可她真要迈过了，就不会这么成天挂在嘴上；就算还说，说出来的话也该更有道理些。”
+
+“你知道吗，我倒想给洛德先生写一篇作文，只是那会给我惹一身麻烦——”
+
+===Original===
+“What sort of theme? Your brain is entirely too active, June.” Regina settled back, glad to postpone the history reading for a time.
+
+“On those things they were talking about this afternoon.” June pondered deeply. “Well in the first place, you know by all sorts of ways whether you like a man physically or not. You can tell without living with him first, I should think. And you can tell whether a man keeps himself clean and what sort of table manners he has, so you get an idea of what breakfast with him would be like in the morning. That’s the physical side of it.
+
+“On the other side, the mental and spiritual, all the men we know and talk to try to impress us with their mentality and they put their best mental clothes on for us just as a male bird displays all its beauty of coloring for the sake of the female. Not that they want to marry us. They just want our admiration, the same as we like theirs.”
+
+===Chinese===
+“什么作文？你的脑子实在太活跃了，琼。”瑞吉娜往后一靠，巴不得把读历史往后推一推。
+
+“就写他们今天下午谈的那些。”琼深深地思量起来。“首先，一个男人肉体上合不合你的意，你自有种种法子知道。我看不必先同居也说得出来。男人爱不爱干净、吃饭是什么做派，你也看得出，这样他早晨那顿早饭会是什么光景，你心里就有了个谱。这是肉体的一面。
+
+“另一面，头脑的和心灵的，凡是同我们认识、同我们说话的男人，个个都想拿他的智识折服我们，把智识上最好的衣裳穿给我们看，正如雄鸟为了雌鸟炫出自己全部羽色的美。倒不是他们想娶我们。他们要的只是我们的叹服，跟我们爱他们的叹服一样。”
+
+===Original===
+“That disposes of trial marriages, in a superficial way,” Regina agreed.
+
+“Unless a trial marriage lasted for several years,” June went on very seriously, “it wouldn’t do any good. For any shorter time, a man would feel that he’s on his good behavior and just show off all the time—put his best foot first. Of course on a desert island the time could be shorter, but not in our present civilization when a man is away all day working and sometimes the woman, too.
+
+“Then if you lived with one man for a year or so and got tired of him, physically and mentally—and found he hadn’t any depths to discover, then I should think you’d lack the courage to change and take another mate for fear you’d tire again.
+
+“Such a course would just lead to promiscuity, I should think, even though it deserves a more dignified name than promiscuity.”
+
+===Chinese===
+“这么一来，试婚就算叫你三言两语打发掉了。”瑞吉娜表示同意。
+
+“试婚除非一试好几年，”琼极其正经地说下去，“否则毫无用处。短于这个时日，男人只觉得自己在客气期里，从头到尾光是卖弄——拣最好看的一只脚朝前放。当然，在荒岛上时日可以短些，可在咱们眼前这个文明里不成——男人成天在外头做工，有时连女人也一样。
+
+“再说，你要是同一个男人过了一年上下，肉体上、精神上都腻了——又发现他没有什么深水可供你探——那我想你再要换个配偶，就没了胆量，生怕再腻一回。
+
+“这样一套做法，我看只会引到滥交上去，哪怕它配得上一个比‘滥交’体面些的名目。”
+
+===Original===
+“Promiscuity wouldn’t be so bad,” Regina said thoughtfully. “There’s Madame du Barry. Think of the education you’d get by living with one man after another. That is, if you have a receptive mind and pick out intelligent men.”
+
+“But couldn’t you get it without the physical side entering in?” June protested, a little shocked.
+
+“No,” Regina decided. “You’d get just the smattering of an education. If you want to make an intensive study, you’d have to live with the man who knew all you wanted to know. You see with women of brains, an intelligent man uses his mental charms rather than physical to captivate her.”
+
+“Yes, and when the personal equation enters in, you learn much more than when you’re studying by yourself. I was slumping in history till you joined the class in January. Then I felt I had to go you one better, so I’ve been studying like mad ever since.”
+
+“I want a thorough knowledge of biology,” Regina went on dreamily.
+
+===Chinese===
+“滥交也没什么不好。”瑞吉娜若有所思。“杜巴里夫人不就是。想想看，一个男人接一个男人地同住下来，你能受多大的教育。当然啦，得你脑子肯接纳，还得会挑聪明男人。”
+
+“可这些不掺肉体那一面，难道就学不来？”琼不服，有点惊骇。
+
+“学不来。”瑞吉娜断定。“那至多学个皮毛。你要做精深的研究，就得同那个你想知道的他全知道的男人才行。你要明白，对有头脑的女人，聪明的男人靠的是智识的魅力而不是肉体去俘获她。”
+
+“对，而且一旦加进个人的那个变数，你学到的东西比独自一个人啃多得多。一月份你插班进来之前，我历史正走下坡路呢。打那以后我觉得非压你一头不可，就发疯似的用起功来。”
+
+“我要把生物学彻头彻尾学个透。”瑞吉娜做梦似的接着说。
+
+===Original===
+“But who would want to live with a man like Professor Hawkins”—June interrupted her practically.
+
+Regina made a wry face. “That’s the trouble. You’ve got to have a mental and physical combination and I suppose it’s rare. No, I couldn’t ever live with Professor Hawkins.”
+
+“Even if we were immoral—”
+
+“No, unmoral,” Regina corrected.
+
+“Either way. As long as you’re independent about it, you don’t care whether people call you the one or the other. Anyway, even if we were immoral we couldn’t—we wouldn’t have any opportunity—we probably wouldn’t even be asked if we did have the opportunity of knowing them—to live with the men we wanted to; Anatole France, for instance, or Fritz Kreisler, or H. G. Wells. But think what we’d learn if we could!”
+
+The girls sighed.
+
+===Chinese===
+“可谁愿意同霍金斯教授（Professor Hawkins）那样的男人过日子呢”——琼实际得很，打断了她的梦。
+
+瑞吉娜做了个苦脸。“麻烦就在这儿。又得有头脑又得有肉体，两样合在一起，我看是少有。不，霍金斯教授我是万万不能同住的。”
+
+“就算我们不道德——”
+
+“不，是非道德。”瑞吉娜纠正她。
+
+“随便哪个。只要你自立，人家叫你哪个你都不在乎。反正，就算我们不道德，我们也办不到——我们不会有那样的机会——就算真有机会结识他们，人家也多半不会来问我们——同我们想同住的男人去同住；比如阿纳托尔·法朗士（Anatole France），比如弗里茨·克莱斯勒（Fritz Kreisler），比如H·G·威尔斯（H. G. Wells）。可想想看，要是办得到，我们能学到多少东西！”
+
+姑娘俩叹了口气。
+
+===Original===
+And there were the other conversations that would always be remembered. One morning Regina cut a class to interview Mrs. Rose Pastor Stokes who was lecturing at the university on socialism. The girls took turns getting stories for the school paper and the well known radical had fallen to Regina, much to her delight. She was still blazing with enthusiasm that afternoon at tea, and her eyes had red lights in them. Tomorrow she would talk with equal fire of Benvenuto Cellini but today radicalism, as expressed by Mrs. Stokes, flowed through her veins.
+
+“What a wonder she is! Didn’t you think she was stunning, June? Tall and distinguished and just as poised!” (Poised was one of Regina’s favorite words at the time.)
+
+“And she was so lovely to me. She said she had red hair the color of mine and that I reminded her of herself when she was a girl. That was a real compliment, I think. She told me how she worked in a factory on the East Side of New York when she was a girl and how she struggled for an education in the university settlement there. And this New York millionaire came along and married her. There’s romance for you. It’ll make a ripping story for tomorrow morning’s paper. I’ll write it after tea.”
+
+Socialism as a creed did not appeal to Regina. Perhaps it was because on the only occasions she had attended the Socialist local in the town, two of her instructors had been there, and held positions as executives in the branch. This was sufficient evidence that socialists were not persecuted, as she had imagined, and that free speech was not merely a phrase in the constitution. She could learn all she wanted on the subject from her economics professor, who was a well-read and nonpartisan teacher. “I am an instructor,” he once told them, “not a politician.” So Regina, partly as a result of American indifference to politics and partly through a Nietzschean conviction that the mob wasn’t worth assisting, learned just enough about socialism to pass her term examinations in political economy, and no more.
+
+===Chinese===
+还有些别的谈话，也是一辈子忘不了的。一天上午，瑞吉娜逃了课去采访来校讲社会主义的罗斯·帕斯特·斯托克斯夫人（Rose Pastor Stokes）。姑娘们轮着替校报跑新闻，这位鼎鼎大名的激进分子恰好落到瑞吉娜头上，喜得她不行。当天下午喝茶时她还在燃烧，眼睛里透着红光。明天她谈起本韦努托·切利尼（Benvenuto Cellini）来也会是同样的火头，可今天，流在她血管里的是斯托克斯夫人口中的激进主义。
+
+“她这个人多了不起！琼，你不觉得她风头十足吗？高高的个子，气度出众，又那样沉得住气！”（“沉得住气”是瑞吉娜当时最爱用的词之一。）
+
+“她对我可爱护了。她说自己从前也长一头我这种颜色的红头发，说我让她想起做姑娘时的自己。我想这才真是句恭维话。她给我讲她小时候在纽约东区一家工厂做工，又怎样在当地的大学社区服务所（university settlement）里挣扎着求学。后来这位纽约百万富翁出现了，娶了她。这才叫传奇。明天早晨的报纸有顶呱呱的报道好写了。喝完茶我就动笔。”
+
+社会主义作为一种信条，打动不了瑞吉娜。也许是因为她仅有的几回出席镇上社会党支部的场合，就有两位她的教员在场，还在支部里担任着干事。这足以证明社会主义者并不像她想的那样受迫害，言论自由也不光是宪法里的一个空词。这个题目她想学多少，从她的经济学教授那儿就能学多少——那位教授博览群书，不带党派色彩。“我是教员，”他有一回跟她们说，“不是政客。”于是瑞吉娜，一半出于美国人对政治的漠不关心，一半出于尼采式的信念——群氓不值得搭救——把社会主义学到刚刚够通过政治经济学学期考试的地步，多一点也不肯学。
+
+===Original===
+“I told Mrs. Stokes why I wasn’t interested in Socialism and she laughed at me and said I was very young.” Regina dimpled ruefully. “So I told her I would like to hear about her activities in the birth control movement, since they didn’t teach that in Economics 1b and didn’t have a society in the town.”
+
+“You’re not going to say anything about that in the *Mirror*,” Regina’s fiancé Ray broke in. “We’d be suppressed and probably we’d be canned.”
+
+“There you are—there’s your free speech,” pointed out Jim, who had his astute moments.
+
+“Here is part of the feminist movement which people don’t know about except when they pick up their papers and find out Mrs. Stokes has gone to jail for a month for distributing pamphlets on the subject. What wouldn’t tenement mothers give to have one of those pamphlets. But they haven’t any chance to learn until the newspapers agitate for it and the legislature changes the laws. It’s up to the press.”
+
+===Chinese===
+“我告诉斯托克斯夫人我为什么对社会主义没兴趣，她笑我，说我年纪太小。”瑞吉娜懊恼地现出酒窝。“于是我就告诉她，我倒想听听她在节育运动里做的事，因为经济学1b课上不教这个，镇上连这么个团体也没有。”
+
+“这件事你可别往《镜报》（*Mirror*）上写。”瑞吉娜的未婚夫雷（Ray）插进来。“报要被封的，咱们多半也得给开除。”
+
+“瞧——这就是你们的言论自由。”吉姆（Jim）点破道，他也有精明的时候。
+
+“女权运动里有一块，人们全然不知，直到拿起报纸，才发现斯托克斯夫人因为散发这个题目的传单坐了一个月牢。那些廉租公寓（tenement）里的母亲们，为了得到一张那样的传单，什么不肯拿出来。可她们没有任何机会知道，除非报界造起舆论、立法机构改了法律。这就得看报界的了。”
+
+===Original===
+“You’re editor, Jim. If Regina or I wrote an article on the history of the birth control movement, would you print it?” June asked.
+
+“Nope.”
+
+“Of course not. You haven’t the guts. But this is what would happen. The article would be printed and you and the person who wrote it would be called up before the dean and expelled. The rest of the staff would stand back of you, print a farewell edition of the paper, shouting for liberty and free speech, and they also would get kicked out. An uproar in a university of five thousand students wouldn’t go unnoticed and just because Regina’s father was President of the Board of Trade and Jim’s father owns railroads, the big papers would make a stir. And in all the fuss, people would hear about birth control—it would be advertised, so to speak, and mothers would cry for it. And demand is always followed by supply—so there you are.”
+
+“I love the way we sit around and talk about what we could do,” Regina sniffed. “Get a couple of people like Mrs. Stokes on the staff and something would be done.”
+
+“Bah! placed in the same situation we are, she’d do just what we do—nothing! Besides,” Jim suddenly remembered, “I thought we decided last week we were Nietzscheans.”
+
+“That’s one way of getting away from responsibilities,” Regina protested, still under the influence of Mrs. Stokes.
+
+“I’ll stick to Nietzsche,” June decided consistently. “Why give up several years of good fun and education and incur the wrath of the worthy Mr. Henreddy by fighting for a mob of stupid, dirty people. They haven’t gumption enough to lift up their voices and complain. I’ll fight for myself and for what I want and that will keep me busy, I guess. I’m not in danger of having babies yet a while, so why worry? And I want another sandwich!”
+
+===Chinese===
+“你是主编，吉姆。要是瑞吉娜或者我写一篇节育运动历史的文章，你登不登？”琼问。
+
+“不登。”
+
+“当然不登。你没这个胆子。可真要登了，事情会是这样的：文章印出来，你同写文章的人被叫到院长跟前，开除出校。报馆其余的人给你撑腰，出一期告别专号，大喊自由和言论自由，于是他们也被撵出去。一所五千名学生的大学里闹出这么一场风波，不会没人理会；又单凭瑞吉娜的父亲是商会主席、吉姆的父亲拥有铁路这两条，大报就会掀起一阵动静。闹哄哄之中，人们就听说了节育——等于给它做了广告——母亲们就要哭着喊着要它。而有需求必有供给——瞧，就这么回事。”
+
+“我就爱看咱们这副坐着空谈的样子。”瑞吉娜嗤了一声。“报馆里放进几个斯托克斯夫人那样的人，事情才办得成。”
+
+“呸！把她搁在咱们这步田地，她也只能干咱们干的事——什么也不干！再说，”吉姆忽然想起来，“我记得上礼拜咱们就说定了，咱们是尼采主义者。”
+
+“这是甩脱责任的一个法子罢了。”瑞吉娜抗议，她还在斯托克斯夫人的影响之下。
+
+“我还是守着我的尼采。”琼一以贯之地拿定了主意。“干吗去为一群又蠢又脏的人打抱不平，赔上几年好玩的时光和学业，还惹得可敬的亨雷迪先生（Mr. Henreddy）动怒。他们连抬起嗓子抱怨一声的志气都没有。我要为我自个儿、为我要的东西去拼，我看这就够我忙的了。眼下我还远没有生孩子的危险，操哪门子心？我还要一块三明治！”
+
+---
+===Original===
+There were three poets who visited the university that year, and caused much discussion—John Masefield, Edgar Lee Masters and Vachel Lindsay.
+
+Before the first arrived June cut all her classes, spent the day in the library, gloating over *The Everlasting Mercy*, *The Widow in the Bye Street*, *The Daffodil Fields* and *Dauber*. Regina, Ray and Jim followed her example and there were energetic discussions of Masefield, Masters and Lindsay.
+
+“It’s a good thing we read Masefield’s stuff before he got here,” Regina said over the inevitable cup of tea. “In that huge auditorium he was the hardest man to hear! But I think he’s a wonder.”
+
+“I think he was bashful, he sounded so muffled; but I’d much rather have a poet act that way. Lindsay was too flamboyant. As a matter of fact,” June continued, “Masefield acted as though he were shy and unwilling. He probably needed the money. Books of poetry are never best sellers.”
+
+“I was all prepared not to like him,” Ray confessed. “I have a prejudice against English writers coming over to America to be hailed as geniuses. We pay too little attention to our own product to know whether it’s any good or not. We take English writers for granted. But Masefield’s all right and I think his poetry’s great stuff.”
+
+===Chinese===
+那一年有三位诗人来过这所大学，掀起过许多议论——约翰·梅斯菲尔德（John Masefield）、埃德加·李·马斯特斯（Edgar Lee Masters）和韦切尔·林赛（Vachel Lindsay）。
+
+头一位到之前，琼逃了全天的课，在图书馆里泡了一整天，把《永恒的仁慈》（*The Everlasting Mercy*）、《小街寡妇》（*The Widow in the Bye Street*）、《水仙花田》（*The Daffodil Fields*）和《涂抹匠》（*Dauber*）贪婪地咂摸了个够。瑞吉娜、雷和吉姆有样学样，于是梅斯菲尔德、马斯特斯和林赛成了他们激烈谈论的题目。
+
+“幸亏他来之前咱们就读了梅斯菲尔德的东西。”瑞吉娜就着那杯少不了的茶说。“在那座大礼堂里，就数他的话最难听清！不过我认为他是个奇才。”
+
+“我看他是怯场，声音才那样发闷；可我倒宁可诗人是这副样子。林赛就太花哨了。其实，”琼接着说，“梅斯菲尔德那副样子，又是羞怯，又是不情愿。他多半是缺钱。诗集从来成不了畅销书。”
+
+“我原本一门心思准备不喜欢他。”雷坦白道。“我对英国作家跑来美国、被捧作天才这件事存着偏见。咱们对自家的东西注意得太少，连它好坏都不知道。对英国作家，咱们照单全收。不过梅斯菲尔德确实不错，他的诗是好东西。”
+
+===Original===
+It was an opinion that was echoed by the several thousand students who went to hear him. And when it was rumored that Masefield had actually been a sailor, and had acted as assistant bartender in a New York saloon, there was a run on the library for his books. He was a man who had “lived,” it was decided.
+
+Whether free verse was really poetry was a much debated question for a time. Vachel Lindsay had declaimed verse of the open road, immaculately dressed in an evening suit.
+
+“The incongruity of his dress and the roughness of his poetry sets me against him,” Regina insisted. “Let him wander around the Middle West dressed in corduroys and recite in the wheat fields if he wants to. The farmers and field hands probably looked on him as a lunatic, that is, unless he composed and chanted as he worked, pitching hay, for instance. He’d be like sailors with their chanteys in that case and in establishing a precedent all sorts of songs of the fields would crop up.”
+
+“I understand that’s what he did do,” June put in. “He worked in the fields, living the life of the people, and writing a poetry of the people. His songs are like the negro melodies in the south—they have real beauty—or like the cowboy songs which have never been well done.
+
+“What I object to about the man is his misplaced enthusiasm in appearing before two or three thousand students who have little appreciation of art or beauty. If he’d blackened his face to recite ‘General Booth Enters Heaven’ they might have enjoyed his recitation as they would a minstrel show. As it was, his way of reciting was unprecedented and therefore ridiculous and they didn’t catch at all the lilting music of it. I didn’t myself until I read it the next day and got away from the spirit of the crowd in judging it.”
+
+===Chinese===
+去听他演讲的几千名学生也同声这样认为。等传言说梅斯菲尔德真的当过水手、还在纽约一家酒馆里当过助理酒保，图书馆里他的书立刻被抢借一空。大家论定：这是个“经历过生活”的人。
+
+自由体诗算不算真正的诗，一度是争得很凶的问题。韦切尔·林赛朗诵过大路之歌，身上却穿着一尘不染的晚礼服。
+
+“他那身行头同他诗里的粗粝这样不搭调，叫我先就存了反感。”瑞吉娜一口咬定。“他要乐意，就叫他穿着灯芯绒裤子满中西部流浪，到麦田里去朗诵好了。农场主和庄稼汉们多半当他是个疯子——除非他是边干活边编边唱的，比方说垛干草的时候。真那样，他就像唱着号子的水手，而且既开下这个先例，各色各样的田庄歌谣都会冒出来。”
+
+“我了解到的正是这么回事。”琼插话。“他在田里干过活，过着老百姓的日子，写着老百姓的诗。他的歌就像南方的黑人歌谣——真有美——又像牛仔歌谣，只是牛仔歌谣从来没有搞好过。
+
+“我反感这人的地方，是他那份热忱用错了地方，跑到两三千个对艺术和美没多少鉴赏力的学生面前去朗诵。他要是把脸涂黑了朗诵《布斯将军进天堂》（‘General Booth Enters Heaven’），他们没准儿倒能欣赏，就像看一场黑脸滑稽剧（minstrel show）似的。照当时那样，他那一套朗诵前无古人，于是便显得可笑，里头轻快跳荡的音乐他们一点儿也没听出来。连我自己也没听出来——直到第二天读了原诗，避开人群的情绪再来评判，才听出来。”
+
+===Original===
+Then came Edgar Lee Masters, not in person, but in the shape of a small green volume from which Mr. Lord read short “vitriolic” epitaphs. The adjective was Mr. Lord’s.
+
+Immediately rhetoric instructors were deluged with themes in free verse, and a free verse column appeared in the *Mirror*.
+
+“It’s a marvelous piece of work,” Jim decreed. “Anybody who has lived in a small Middle Western town would know that. It’s real poetry because it has a languorous, sad rhythm in it, a desolate undercurrent note that you feel in an ugly little town on a summer afternoon.”
+
+“You’re inspired,” June laughed. “I distrust it as poetry because everyone is so enthusiastic and is trying so hard to imitate it. They think it’s easy. I’m something of a snob, I suppose, but I think true poetry is like true music, not to be appreciated by the multitude. Look at Germany. It produces Wagner, and people only accept him under protest and are bored to death if they have to sit through a Wagnerian opera. Most German music is sickly sentimental stuff—waltzes played by fat beery men on huge horns. That’s what makes the multitude thrill.
+
+“And look at us. We produce an Edgar Allan Poe—a great poet—and he dies of starvation. The crowd has never raved about him. But look at the furor about Masters. It’s a vulgar enthusiasm in which I refuse to join.”
+
+===Chinese===
+随后来的是埃德加·李·马斯特斯，不是本人到场，而是化身为绿色小书一册，洛德先生从里头挑短的“刻毒”墓志铭念给大家听。这形容词是洛德先生的原话。
+
+修辞课教员们立刻被自由体诗的作文淹了顶，《镜报》上也开出了自由体诗专栏。
+
+“这是一部了不起的作品。”吉姆下裁断似的说。“在中西部小镇住过的人都看得出来。这是真正的诗，因为里头有一种慵懒、忧伤的节奏，一股荒凉的底音——正是丑陋小镇的夏日午后你感觉到的那种。”
+
+“你来神了。”琼笑。“我信不过它是诗，因为人人都这么狂热，人人这么起劲地模仿。他们以为它容易。我大概多少算个势利眼，可我认为真正的诗同真正的音乐一样，不该指望大众来欣赏。看德国。德国出了个瓦格纳，人们还老大不情愿地才接受他，要是非坐到底听完一部瓦格纳歌剧，能腻烦死。德国音乐大半是病态感伤的货色——满身啤酒气的胖子们吹着大号奏出的圆舞曲。叫大众心头发颤的正是这个。
+
+“再看咱们。咱们出了个埃德加·爱伦·坡（Edgar Allan Poe）——一位大诗人——他活活饿死。大众从来没为他疯狂过。再看看马斯特斯激起的热闹。那是种庸俗的狂热，我拒绝加入。”
+
+===Original===
+Then, just as the free verse mood was beginning to dissolve, Scott Nearing, another socialist lecturer arrived, and wild political articles and dissertations on free speech filled the columns of the *Mirror* and there was something else to talk of at tea.
+
+“That’s American democracy for you,” sniffed Regina, “a man is kicked out of one state university for expressing himself too freely, and is allowed to lecture at another. Why won’t the people in authority be consistent? That’s another reason why I can’t believe in socialism—capitalists are never consistently oppressive.”
+
+And so the teatime debates went on—whether capitalists did more harm than good, whether state control had ever been successful, the possibility of a brotherhood of man—and usually concluded each day with a realization that all discussion was futile.
+
+“No use talking, I’m going into the railroad business when I’ve finished my course and no socialistic ideas will keep me from becoming the president of a railroad.”
+
+“And I’m going to write novels that are best sellers just to make a living,” Ray decided, “and all my desire to devote myself to art and perfection won’t keep me from doing it.”
+
+“I’d like to get a job on a big daily paper and my fun in going out after stories or running a woman’s page will keep me from worrying because the press is governed by its advertisers.”
+
+“Me too,” Regina agreed, then—“I’m afraid we’re awfully lacking in ideals.”
+
+===Chinese===
+随后，就在自由体诗的热劲将要散去的时候，又一位社会主义演说家斯科特·尼尔林（Scott Nearing）到了，火辣辣的政论和论言论自由的宏文填满了《镜报》的栏页，茶会上又有了新的谈资。
+
+“这就是给你们的美式民主。”瑞吉娜嗤之以鼻，“一个人因为言论太自由被一所州立大学撵走，另一所却容他登台演讲。掌权的人怎么就不肯前后一贯呢？这也是我没法信社会主义的又一条理由——资本家们压迫起来从来不彻底。”
+
+茶会上的辩论就这样继续着——资本家是害多于利还是利多于害，国家统制可曾有过成功的先例，人类手足之情有无可能——而每天照例以发现一切讨论皆属徒劳而收场。
+
+“没什么可说的，我一读完课程就进铁路界，什么社会主义思想也拦不住我当上铁路公司的总裁。”
+
+“我要专写畅销小说谋生。”雷拿定了主意，“我对艺术和完美的全部向往，也拦不住我这么干。”
+
+“我想在一家大日报找个差事，出去跑新闻、编妇女版的那点乐趣，会叫我不去操心报界受广告商摆布这件事。”
+
+“我也是。”瑞吉娜同意，接着——“恐怕咱们太缺理想了。”
+
+## Part II Still Adolescent / 第二部分 依然年少
+
 ### I / 一
 
 ===Original===
@@ -2532,349 +4411,7 @@ That was how the jail experience ended and when it was over June and Billy haste
 
 “不管怎么说，这是我平生吃过的最好的烤鸭，”比利安慰她，“咱们今晚就动身回纽约。”
 
-### IV / 四
-
-===Original===
-And then June discovered that she was about to become a mother.
-
-There were a few days of uncertainty—“Could I have miscalculated?” and then she lay crying and sobbing on the bed. She was caught!
-
-“Don’t get caught!” her mother had said. “Whatever you do, don’t get caught.”
-
-Well—she had.
-
-Hideous phrases flashed through her mind. The first was supposed to be a humorous one and she had heard it many times in burlesque shows. People would always laugh at the tragedies that had happened to them in the past, it would seem. She lay there and gulped as she thought about it.
-
-Where had she heard the second phrase? It must have been at Miss Prince’s home. To the girls up there, nothing was so bad as being knocked up.
-
-===Chinese===
-接着，琼发觉自己就要做母亲了。
-
-有那么几天拿不准——“莫非是我算错了日子？”随后她趴在床上哭了起来，抽抽噎噎。她出事了！
-
-“千万别出事！”母亲从前说过。“不管你怎么样，千万别出事。”
-
-好嘛——她偏偏出事了。
-
-一些丑恶的说法从她脑子里闪过。头一句算是句玩笑话，她在滑稽歌舞剧（burlesque shows）里听过不知多少回。人们对自己身上发生过的悲剧，事过境迁，到时候总能拿来笑的——看起来就是这样。她躺在那里，一想到这个，喉咙里便一阵阵发哽。
-
-第二句是在哪儿听来的？多半是在普林斯小姐（Miss Prince）家里。对那儿的姑娘们来说，天底下再没有比大了肚子更惨的事。
-
-===Original===
-“About to become—” That was an idiotic phrase anyway. Just as though it happened instantaneously. One realized that one was about to become and then one became. It followed right after. But it didn’t. There was the long wait of nine months. Plenty of time to worry and fret.
-
-In the first place, Dick would never consent to have one. He had impressed that on her mind many times. If she insisted on having it, he would leave her—leave her as soon as it began to show. Then, how could she go ahead and have it?
-
-She thought of Dis-audrey and the long story she had told in the saloon down on the waterfront. There were homes, it seems, where you could wait for babies to arrive. Of course—there was Miss Prince’s home. Lots of babies were born there. But to go to Miss Prince and say, “I have fallen. I’m going to have a baby. Will you take me in?” and feign repentance. That was impossible. She wasn’t repentant. She was not sorry she had fallen. Only sorry that she was going to have a baby. Sorry because she had been caught.
-
-But a home was the only way open to her if she was going to have one. She could not go to her mother.
-
-===Chinese===
-“就要当上——”不管怎么说，这都是个蠢说法。说得好像事情一瞬间就发生似的。一个人发觉自己“就要当上”了，跟着便“当上了”。一步接着一步。可其实不然。前头还有九个月的漫长等待。有的是工夫发愁、焦心。
-
-首先，迪克（Dick）绝不会答应要一个。这话他跟她敲打过不知多少遍。她要是执意要生，他就走——肚子一开始显形就走。这样，她还怎么生得下去？
-
-她想起迪斯-奥黛丽（Dis-audrey），想起她在码头边那家酒馆里讲过的长长的故事。看来世上有那么一些收容所，可以让人住进去等孩子降生。对了——普林斯小姐家就是。那儿出生过好多婴儿。可是走到普林斯小姐跟前说：“我堕落了。我要生孩子了。您肯收下我吗？”再装出一副悔罪的样子。那可办不到。她不悔罪。她不为自己堕落难过。只为自己要生孩子难过。难过自己出了事。
-
-可她要是真要生，收容所便是她唯一走得通的路。她不能回头去找母亲。
-
-===Original===
-“You were willing enough to live with the man. What are you crying about now?”
-
-“Whatever disasters my actions lead me into, I’ll have to take the consequences. I’ll be the one who will suffer, so don’t worry about me.” She had made that remark herself to Mother Grace a few years before. And now should she go whimpering home and ask her mother to share the consequences of what she had insisted on doing?
-
-She could not sacrifice her pride and go to a home to have a baby. She could sacrifice every vestige of pride—throw it all into the flames to keep her love burning. Her love for a man. But not her love for the child that was beginning to form in her.
-
-She could not go to her mother for either help or sympathy. She had to stand alone. The same pride kept her from doing that.
-
-===Chinese===
-“当初你不是很情愿跟那个男人过吗？这会儿又哭的哪一门？”
-
-“我的行动招来什么灾祸，后果就得由我来担。受苦的是我自己，您不用替我操心。”这话还是几年前她自己说给格蕾丝妈妈（Mother Grace）听的。如今难道要她哭哭啼啼地回家，求母亲来分担她执意要做的事的后果么？
-
-要她压下自尊、进收容所去生孩子，她做不到。可要是把自尊牺牲个干净——统统丢进火里，好叫她的爱情烧下去——她做得到。那是对一个男人的爱。可对她腹中那个正在成形的孩子，却生不出那样的爱。
-
-帮助也好，怜恤也好，她都不能向母亲去讨。她只能独自站着。拦住她的，还是那点自尊。
-
-===Original===
-Why should she expect any help from Dick anyway? He hadn’t wanted to love her or live with her. She had started the whole thing. She had told him she loved his broken nose. That he looked like Amenemhat III. That she was going to live with him no matter how much he protested. That she would follow him all over the world so that he couldn’t get away from her.
-
-God knows he hadn’t wanted to live with her. She had clung to him knowing that sooner or later the affair (as he himself called it) would have to come to an end.
-
-She continued excusing him for the brutality she expected he would show her in the near future.
-
-She loved him for his irresponsibility—for the happy-go-lucky way he slid through life. The way he “got out from under.” So there was no use expecting him to accept responsibility now.
-
-===Chinese===
-说到底，凭什么指望迪克帮忙？他本不想爱她，也不想同她一起生活。这一切从头是她挑起来的。她说过，她喜欢他那打断的鼻梁。说他长得像阿蒙涅姆赫特三世（Amenemhat III）。说不管他怎么推拒，她都要同他一起生活。说她要满世界跟着他，叫他休想脱开身。
-
-天知道，他本不想同她一起生活。她死死粘着他，心里明白这段关系（他本人就这么叫它）早晚总有了局。
-
-她料定不久他便要对她露出狠心，却依旧一遍遍替他开脱。
-
-她爱的正是他那份没有担当——爱他顺水顺风、得过且过地滑过一生的做派，爱他那套“脱身有术”的本事。所以如今指望他担起责任，是白指望。
-
-===Original===
-It was all her fault anyway. Day after day, those long summer afternoons, she had sat in the window and watched the two little girls from the floor above, playing in the yard. One was two years old and the other five. The elder held up her skirts and pointed her toe at the lilac bush and sang the Missouri Waltz falteringly. The littlest one toddled around and got the seat of her pants filthy and ate dirt from a tablespoon that her mother had given her to play with. She was cross-eyed and chuckled ecstatically when you spoke to her. And every now and then she’d sit perfectly still and lifting up her little round face to the sky, fall into a perfect trance of happiness.
-
-===Chinese===
-说来说去，全是她自己的错。一个又一个长长的夏日午后，她坐在窗口，看楼上人家的两个小姑娘在院子里玩。一个两岁，一个五岁。大的撩起裙子，朝丁香丛踮起脚尖，磕磕绊绊地唱着《密苏里圆舞曲》（Missouri Waltz）。小的满地蹒跚，裤子的屁股部位坐得脏兮兮的，拿着母亲给她玩的一把大汤勺吃泥。她有点对眼，你一跟她说话，她就乐得咯咯直笑。时不时地，她会一动不动地坐住，仰起那张圆圆的小脸望着天，整个人沉浸进十足的、出神一般的幸福里。
-
-===Original===
-They never cried, they never fretted their mother at all. They just were alive and chortling and gleeful.
-
-It was all their fault. It was because of them that she had found herself stopping by the side of baby buggies in the grocery store and beaming at the occupants.
-
-Damn this mother instinct anyway.
-
-Maybe she just wanted what she couldn’t have. That was human nature. Dick had told her that she would want a husband and babies someday and she had denied it vehemently.
-
-Her theory had been that women only wanted children when they weren’t satisfied with their lovers. That a perfect love precluded the idea of children. She had said that she wanted only him and that she would not be satisfied with a substitute no matter how little happiness came to her through her love for him.
-
-===Chinese===
-她们从来不哭，从来半点不磨人。她们只是活着，咯咯地笑，欢天喜地。
-
-全是她们的错。就是因为她们，她才发觉自己会在杂货店里凑到婴儿车旁，冲车里的小家伙咧开嘴笑。
-
-这该死的母性本能。
-
-也许她不过是想要自己得不到的东西。人性就是如此。迪克说过，她早晚有一天会想要丈夫和孩子的，她当时还斩钉截铁地不认。
-
-她的一套理论是：女人只有对情郎不满足了，才会想要孩子。完美的爱情容不下孩子这个念头。她说过，她要的只是他，什么也替代不了；哪怕她从对他的爱情里得到的幸福再少，她也不会拿别的来将就。
-
-===Original===
-No, she wanted only Dick, she decided, and what was at the bottom of her desire for a child was the desire to bind Dick to her. As if that was any way to do it!
-
-It was not a baby that she wanted. She wanted more of Dick. And she would lose Dick altogether unless she went to a doctor immediately and said nothing at all to him about it.
-
-===Chinese===
-不，她要的只是迪克——她拿定了主意——她想要孩子，根底里不过是想把迪克拴在自己身上。好像这算是个办法似的！
-
-她要的并不是孩子。她要的是更多的迪克。而她就要把迪克整个儿失去了——除非她马上去看医生，并且对他半个字也不提。
-
-===Original===
-The thought of Mrs. Wittle flashed into her mind with her breakfast talk of operations so many years ago. If the Chicago paper had not carried detailed accounts of the investigations then being carried on into illegal operations, June would not know so much about it now. Mrs. Wittle had certainly given her detailed information too. She almost screamed as she thought of it. She jerked her mind away from the subject. It was as bad to think of as the dentist’s grinding machine which always set her mentally on edge days before she made an appointment with him and days afterward.
-
-===Chinese===
-威特尔太太（Mrs. Wittle）连同她多年前早饭桌上讲的那些动手术的话，倏地闪进她脑海。若不是芝加哥的报纸详详细细登过当时对非法手术的调查，琼如今也不会懂得这么多。威特尔太太自然也给她上过详尽的一课。一想到这个，她险些叫出声来。她猛地把心思从这题目上扯开。想它，就跟想牙医那台磨牙的机器一样难受——每次同牙医约了日子之前那几天、看完之后那几天，那台机器总叫她心里发毛。
-
-===Original===
-“Why in the world don’t you have it, June?” Billy was saying. Billy was the only one June could talk to in her hour of trouble.
-
-“Because I’d lose Dick if I did, and because we couldn’t support it if I didn’t lose him. (But I know I would.) And because Dick and I aren’t married. He’s never once suggested it. Oh, for lots of reasons. Anyway, don’t let’s talk about it. What I want to know is, can you lend me any money and do you know the name of any doctor I can go to?”
-
-“June, you are a fool, in every way. First because you’re so damn virtuous; then because when you do lose your virtue you pick out such a man. The last man in the world to fall for so seriously. Men like that are made for light affairs. I’m surprised that it’s lasted as long as it has.
-
-===Chinese===
-“我说，你到底为什么不生下来，琼？”比利正说着的这个话头。琼有了难处，能说上话的，也只有比利一个。
-
-“因为一生下来，我就会失去迪克；就算不失去他，我们也养不起。（可我知道，横竖我是会失去他的。）还因为迪克和我没有结婚。他连提都没提过一回。唉，缘由多着呢。算了，咱们不说这个了。我只想知道，你能不能借我点钱，还有，你认不认得哪个医生的名字，是我可以去找的？”
-
-“琼，你是个傻瓜，彻头彻尾的傻瓜。第一，你贞洁得要命；第二，等你真丢了贞洁，又挑上这么一个男人。天底下最不该认真对待的人，偏叫你爱得这么认真。那种男人天生是逢场作戏的料。这段关系居然拖了这么久，我都奇怪。
-
-===Original===
-“And gee, I’d give anything in the world to have a baby, but I can’t. I’m not made that way. I’m the most incapable sort of a person.”
-
-===Chinese===
-“还有，天哪，要我有个孩子，拿世上什么都来换我都肯，可我不成。我天生不是那块料。我是天底下最不中用的那种人。”
-
-===Original===
-“It’s the height of selfishness to bring children into the world anyway unless they’re going to have a fair chance at happiness,” June said seriously. “What do you want anyway? Just some helpless thing to share your misfortunes. You manage to have a good enough time, but the kid wouldn’t. Kids are the most conventional thing in the world anyway. We don’t mind not having a husband, but they’d probably mind not having a father. Why, I remember when I was seven years old and we were living in an awful hole in one of the worst neighborhoods in Chicago—and when I walked home from school with one of the girls who lived on a decent street over by the lake, I’d always walk by the saloon—we lived above it—and pretend that I didn’t live there. There was a nice apartment house down the street and I’d always go in there as though I lived there, and wait in the hallway until my friends passed by. And it made me mad that we were always moving around from one place to another so that we never had any friends. I thought it would be wonderful if we could live in one house all our lives the way most of the children of the neighborhood did. And I wanted to go to dancing school when I got older, and I wanted to go to the school dances and wear pretty clothes. Children aren’t born with a radical scorn for the bourgeois class and the bourgeois things of life.”
-
-===Chinese===
-“不给孩子一个像样的幸福机会就把他们生到世上，实在是自私透顶，”琼正色道。“你到底图什么呢？不过是弄个没依没靠的小东西来分摊你的不幸。你自己倒是总能过得挺快活，孩子可不能。再说，孩子是天底下最随俗的东西。咱们没有丈夫不觉得什么，他们多半要在乎没有父亲。喏，我记得我七岁那年，我们住在芝加哥顶糟的一个街区里一个破得可以的地方——放学同住在湖边一条体面街上的姑娘一道回家时，走到那家酒馆门口——我们就住在酒馆楼上——我总要装出不是住在那儿的样子。街那头有一栋挺体面的公寓楼，我总装作住在那里的样子走进去，在门厅里一直等到朋友们走过去。还有，我们老是搬来搬去，从没交上过朋友，这也叫我憋气。我想，要是能像街坊大多数孩子那样，一辈子住在一栋房子里，该多好。我还想着长大了去上舞蹈学校，去参加学校的舞会，穿漂亮的衣裳。孩子可不是生下来就带着对资产阶级、对资产阶级生活的那副激进蔑视的。”
-
-===Original===
-It was four months later. June lay on a single cot bed in the home of Dr. Jane Pringle, a six-room flat in a huge apartment house on the upper East Side. Pretty soon it would be all over with. It ought not to take but a few hours more the doctor had said. Just to lie there and endure. Three hours seemed an eternity, but the minutes sped by very fast. One pain every three minutes. How fast they came! It seemed that the moments of respite could be counted in seconds. The pain came in a huge wave and she lay there writhing and tortured under it. Just when she thought she could endure it no longer, the wave passed and she could gather up her strength to endure the next one.
-
-===Chinese===
-四个月以后。琼躺在简·普林格尔医生（Dr. Jane Pringle）家里的一张单人小床上——上东区一座大公寓楼里一套六间的公寓。很快这一切就要完结了。医生说过，再花不了几个钟头了。只消躺在那里熬。三个钟头像是永恒，分分秒秒却又过得飞快。每三分钟疼一阵。来得多快啊！喘息的空当仿佛用秒就数得过来。疼痛像巨浪打来，她在浪头底下躺着，扭动、受刑。就在她以为自己再也熬不住的那一瞬，浪头过去了，她便重新攒起力气，去熬下一阵。
-
-===Original===
-The door of the little hall bedroom where June lay was closed. Just before nine o’clock she heard the doctor’s small boy stamp past on his way to school. It was because of him that Dr. Pringle accepted such patients as she. She had lost her husband when he was a baby and her practice brought in very little money. Occasionally she took the case of a friend or the friend of a friend she told June.
-
-The small boy was gone and now her door was open to the silent flat. Dr. Pringle was gone too to make several morning calls. She would be home at noon to see how June was and to make lunch for her son. Until then, June had the flat to herself. She could lie there and groan. It helped a great deal to groan every now and then. After twelve she must keep very quiet for the small boy would be back then.
-
-There was an old singsong clock ticking in the next room, the living-room. There was a parrot there, too, and every now and then he called in to June, “Stop that noise!” and sometimes, “Poor dear, poor dear!” It took June a long time to recognize the remarks flung in at her.
-
-A fat old bull terrier waddled into the room occasionally to look at her sympathetically. Downstairs in a room on the airshaft someone was practicing “Mimi, tu piu,” on the piano, playing it over and over again.
-
-“A nice set for the last act,” June thought wryly. “I’m being given a chance to dramatize my misery.”
-
-===Chinese===
-琼躺着的那间小过道卧室，门关着。九点差一点，她听见医生家的小男孩踩着重重的脚步跑过，上学去了。普林格尔医生肯收她这样的病人，正是为了这孩子。孩子还在襁褓里时她就死了丈夫，行医的进项寥寥。偶尔她会接下一桩朋友的、或朋友的朋友的案子——她是这么告诉琼的。
-
-小男孩走了，她的门便朝这套寂静的公寓敞着。普林格尔医生也出门了，要跑上午出诊的几家。中午她会回来看看琼怎么样，再给儿子做午饭。在那之前，这套公寓归琼一个人。她可以躺在那里呻吟。时不时呻吟一阵，好处大得很。十二点以后她就得非常安静，因为那时候小男孩就回来了。
-
-隔壁的起居室里，一座报时声咿咿呀呀的老钟滴答走着。那儿还养着一只鹦鹉，时不时朝琼这边喊一嗓子：“别嚷了！”有时是：“可怜见的，可怜见的！”隔了好久，琼才听明白，这些话是冲她甩过来的。
-
-一条上了年纪的胖牛头梗，偶尔摇摆着踱进屋来，同情地看她一眼。楼下通风井旁的一间屋子里，有人在钢琴上练《咪咪，你不再回来》（Mimi, tu piu），弹了一遍又一遍。
-
-“末一幕的布景倒是配得齐整，”琼自嘲地想。“人家这是给我个机会，把我的苦楚搬成一出戏呢。”
-
-===Original===
-In the next interval she noticed a thick book on the table by the side of her, the story of some doctor in China. She would read that, she thought, when she got through with the business on hand. For the last couple of nights she had dreamed that she was a nurse back in the hospital again. She would have to go back there, she thought, and the idea was not disagreeable to her.
-
-Dick was going away at the end of the week. It did not matter. Nothing mattered. Twelve hours of work a day, and no time to think, no time to be unhappy. Adele was there, in her last year now. She would have to hold open the doors for her and let her pass through first. Little Adele! She even might be head nurse on whatever ward to which June was assigned and give June orders to do this and that.
-
-Mother Grace had arranged it so that June could go back any time. The hospital authorities thought that she had gone west to help take care of a delicate aunt. Mother Grace and Adele and June had fixed up the story between them. Without saying anything about it, it was tacitly understood that June would return to her work someday.
-
-No use making any fuss about Dick’s going away. No use trying to follow him wherever he went. Ridiculous idea! Where would she get the money? It had been hard enough to raise money for the doctor. Dick was out of work. That was why he was going away. She was too tired to fight for him, tired of being precariously poised on the edge of an abyss of unhappiness. She had fallen into that abyss now. No one had reached out a hand to keep her from falling.
-
-She stopped thinking then because a deep unconsciousness had overtaken her. She was sleeping the complete and dreamless sleep of exhaustion.
-
-===Chinese===
-下一个间歇里，她注意到手边桌上有一本厚书，讲的是中国某位医生的故事。等手头这桩事了结了，她要把那本书读一读，她想。最近这两夜，她都梦见自己又回到了医院里当护士。她总得回那儿去，她想，这个念头并不叫她反感。
-
-迪克周末就要走了。不要紧。什么都不要紧。一天做十二个钟头的工，没有工夫想事，没有工夫不快活。阿黛尔（Adele）在那儿，如今也到最后一年了。琼得替她拉住门，让她先行通过。小小的阿黛尔！说不定琼被分到哪个病房，当护士长的正是她，还要支使琼做这做那。
-
-格蕾丝妈妈早把事情安排妥了，琼随时可以回去。医院当局只当她到西部去照看一位孱弱的姨母了。这个说法是格蕾丝妈妈、阿黛尔和琼三个人一起编圆的。谁也不挑明，但大家心照不宣：琼总有一天会回去接着做事。
-
-迪克要走，闹一场也没用。他走到哪儿就跟到哪儿，也没用。可笑的念头！钱从哪儿来？凑钱付医生的账已经够难的了。迪克失了业。他就是要为这个走。她太累了，懒得再为他争，也腻了——腻了战战兢兢地悬在不幸的深渊边上。如今她跌进深渊里去了。跌下去的时候，没有一只手伸出来拉她。
-
-随后她便不再想了，一阵深深的昏沉攫住了她。她睡着——力竭之后那种酣畅无梦的睡眠。
-
-===Original===
-It had been agreed between them that Dick would call for her the following night and take her home. For she had not been able to keep her ordeal a secret after all. She would have, had it not been for the fact that Dick casually announced his departure one morning, showing her a telegram from a firm offering to pay his expenses back to Caracas. That had been a week ago and he had planned to leave at once. It had been a concession for him when he offered to remain with her two weeks longer.
-
-“Dearest little sweetheart,” he had comforted her and had held her close and rocked her back and forth in his arms as though she were a child. And the moment had been a very bitter one for June. He could be tender to her; and she wept at the thought of the child she could not have.
-
-She no longer thought of the child. That was over and done with. Although it was amazing how weak she was, she felt curiously clear and lighthearted. Whatever happened to her, she could stand alone and face it now.
-
-Eight o’clock came and she was dressed and ready for Dick. Dr. Pringle had gone to a moving picture show with her son and had left June alone in the flat. In the front room was a lounge and she lay there, tired with her effort at dressing, her heart beating with expectancy. Perhaps that was his step on the stair! But it passed the door and went quickly up another flight and upstairs she heard a door open and shut.
-
-===Chinese===
-两人讲定了，第二天晚上迪克来接她回家。因为她这场劫难，到底没能瞒住他。本是可以瞒住的，要不是一天早晨迪克随口宣布了他要走的消息，还把一封电报拿给她看——一家商行打来的，愿意出钱送他回加拉加斯（Caracas）。那是一个礼拜前的事，他原打算即刻动身。后来他提出再陪她两个礼拜，在他已经算得是让步了。
-
-“最亲爱的小心肝，”他是这样安慰她的，把她紧紧搂在怀里，前后摇着，好像她是个孩子。而那一刻，对琼是苦涩得很的。他待她也能这样温柔；她哭了，哭她那再也得不到的孩子。
-
-她不再想那个孩子了。事情完了，过去了。虽然她虚弱得吓人，心里却出奇地清爽、松快。往后不管出什么事，她都能独自站着，迎上去了。
-
-八点钟到了，她穿戴停当，专等迪克来。普林格尔医生带着儿子看电影去了，公寓里只留下琼一个。前屋里有一张躺椅，她躺在上面——穿衣裳这一番折腾叫她乏透了——心口怀着盼望怦怦地跳。楼梯上那也许是他脚步声吧！可那脚步经过门口，飞快又上了一层楼，楼上她听见一扇门开了，又关上。
-
-===Original===
-Every now and then a taxi slowed up in front of the house, and June rushed to the window to watch for Dick to step out. But strange people descended and entered the apartment house or one of the neighboring flat buildings; or other strange people came out of the house and entered the taxi.
-
-She got tired of jumping up to go to the window to look out. Soon the clock struck nine.
-
-The telephone always gave a preliminary buzz before it began to ring. She had become acquainted with it while she had been lying in the little hall bedroom. She listened for it now with straining ears. Twice when it rang, the rush of hope almost suffocated her, but it was only patients calling for Dr. Pringle.
-
-When the clock struck ten, she gave up hope, and putting on the scarf and hat, she left the house and waited on the corner for a taxi. She would rather go home alone than have Dr. Pringle find out that Dick had not called for her. If anyone pitied her, she would find it very easy to begin pitying herself. She could keep from being miserable as long as she was not sorry for herself.
-
-===Chinese===
-隔不多时，就有一辆出租汽车在楼前放慢，琼便抢到窗口，等着看迪克下车。可下来的尽是些生人，走进这座公寓楼，或是隔壁哪一栋楼；再不就是另一些生人从楼里出来，钻进汽车。
-
-跳起来跑到窗口张望，她也乏了。不多时，钟敲了九点。
-
-电话铃响之前，总先咔哒嗡上一声。躺在小过道卧室里的那些天，她同这声响混熟了。此刻她竖起耳朵听着。有两回铃响，一股希望涌上来，险些把她憋死，可打来的不过是找普林格尔医生的病人。
-
-钟敲十点，她死了心，围上围巾，戴上帽子，出了门，在街角等一辆出租汽车。她宁可独自回家，也不愿叫普林格尔医生发现迪克没有来接她。只要有谁可怜她，她就很容易开始自怜自伤。只要不自怜，她就能撑着不垮。
-
----
-
-===Original===
-“I suppose I should pin this on the pincushion,” the note which she found read, “but unfortunately you haven’t any pincushion. Why didn’t you have a pincushion for me? I go away with a grievance against you.
-
-“I received another telegram yesterday telling me that if I wanted the job I would have to start out immediately. And to tell the truth, I was glad to do so. I have entirely too much imagination anyway. By nine o’clock yesterday morning, I was suffering the torments of the damned—losing my perspective completely. After all, you are only one of God knows how many millions of women who go through the same thing, and why I should so far forget myself as to suffer the commonplace emotion of a man who is about to become a father, I don’t see. It is entirely against my principles and you would not respect me if I did not live up to my principles.
-
-“When I return, and I hope it won’t be for several years, I shall expect to see you comfortably married to a rich man. It will be one of your patients, I suppose, if you stick to your noble resolution and go back into the hospital. And be sure it is a rich one, for it is quite likely that I shall want to borrow money from you.
-
-“Romantic adventures must come to an end or they would not be romantic adventures.
-
-===Chinese===
-她找到的那张字条上写道：“按说我该把这个别在针插上，可惜你没有针插。为什么不给我备一个针插呢？我走的时候，心里对你存着一桩委屈。
-
-“昨天我又接到一封电报，说是想要这份差事，就得即刻动身。说实话，我正乐意呢。反正我的想象力实在过剩。昨天早上到九点钟，我已经在受地狱之刑了——完全乱了分寸。说到底，天知道世上有几百万女人都在经历同样的事，你不过是其中之一；我怎么会忘乎所以，去尝一个即将做父亲的男人那种庸俗的感情，我自己也不明白。这完全违背我的原则；我要是不恪守原则，你也就不会敬重我了。
-
-“等我回来——但愿那是好几年以后的事——我指望看见你舒舒服服地嫁了个有钱人。我想，多半是你哪个病人，倘若你守着你那高尚的决心、回医院去的话。千万挑个有钱的，因为十有八九，我要回来向你借钱。
-
-“风流韵事总得有个了局，不然就算不得风流韵事。
-
-===Original===
-“If you dream of me every night as you threaten to do, you will probably haunt me as you say you would like to. In all likelihood you will anyway. Habit is a strong thing, and I shall awake in the night and miss you from my arms.
-
-“In thinking it all over, this is as good a time as any to split up. I should probably detect subconscious resentments in your attitude toward me which would build up serious counter-resentments in me.
-
-“We could not have continued living on nothing anyway.
-
-“Before I left I committed a last little crime. I cashed a check on a bank where I had no account for the money you will find in the enclosed envelope. This is the case where you must not let your conscience be your guide. I have spent at least five times as much in the saloon where I cashed the check, and they are acquainted with me only through the theatre where I worked last summer. The money will take care of you for a couple of weeks until you return to the hospital.
-
-===Chinese===
-“你要真像你威胁的那样夜夜梦见我，多半会像你说的那样来缠住我。其实无论如何你都会缠住我的。习惯是个厉害东西，夜里我会醒来，觉出臂弯里没有了你。
-
-“把这一切前前后后想过，眼下正是分手的好时候。往后你对我的态度里，说不定会露出些潜意识的怨怼，我多半察觉得出来，于是我心里便会积起顶认真的反怨怼。
-
-“再说了，我们也总不能靠喝西北风过下去。
-
-“动身之前，我犯了最后一桩小小的罪。我开了一张支票，在一家我并没有户头的银行支取——钱就在随附的信封里，你会看到的。这一回你可不能听凭良心的指引。我兑现支票的那家酒馆，我在那里花的钱至少也有这数目的五倍，况且他们认得我，不过是因为去年夏天我做事的那家戏院。这些钱够你对付两个礼拜，等你回医院。
-
-===Original===
-“Child, don’t be unhappy. Who knows. Perhaps my heart, scarred with the shackles of a hopeless passion will creep back someday like a frightened convict to the scene of its serfdom. Bleeding, torn from contact with an unsympathetic world, it may ask, who knows, that it be permitted once more to take its place in that least anchoritic of cells which you have provided it.
-
-“But don’t build up any hopes. It is best, in fact, that you forget me.
-
-“Your ever devoted swain.”
-
-===Chinese===
-“孩子，别不快活。谁知道呢。也许我这颗心——带着无望情狱的镣铐磨出的疤——有一天会像个惊惶的苦役犯，爬回它服苦役的老地方。流着血，被这无情的世界磨得皮开肉绽，它或许会请求——谁知道呢——求你许它重新住进你给它备下的那间斗室，那间最不似隐士苦修之所的斗室。
-
-“可你千万别抱什么指望。其实顶好，你把我忘了。
-
-“你永远痴心的情郎。”
-
-===Original===
-The next morning a final note came—the last she received from him. It was mailed from the boat.
-
-===Chinese===
-第二天早晨又来了一封短简——她收到他的最后一张字条。是从船上寄出的。
-
-===Original===
-> “When you were here and I was there,
-> The world did not a feather care,
-> Now you are there and I am here,
-> The world is just as cavalier.
-
-> “Ah, I had thought the world would fly
-> Apart, if either you or I
-> Had left the other; yet it sticks
-> As though all hearts were made of bricks.
-
-> “Strange world, yet I had also thought
-> That when to each we were as naught,
-> It would have torn its poles apart,
-> To mold us in a single heart.
-
-> “It didn’t then, it doesn’t now;
-> The world in fact, I must allow
-> Is so impervious to us
-> You’d think it didn’t give a cuss.”
-
-===Chinese===
-> “当初你在这里，我在那里，
-> 世界毫不在意，轻如一根羽毛；
-> 如今你在那里，我在这里，
-> 世界还是那副满不在乎的轻佻。
-
-> “唉，我原以为世界会就此散架，
-> 只要你或我把对方抛下；
-> 可它偏偏黏合得牢不可破，
-> 仿佛人心都是砖石，一块一块砌妥。
-
-> “奇怪的世界，我还曾这样想：
-> 当你我于彼此已等于零，
-> 它合该把自己的两极生生扯分，
-> 好把咱们熔铸成同一颗心。
-
-> “当初不曾，如今也不曾；
-> 说实在的，我必须承认，
-> 这世界对咱们油盐不进，
-> 你会以为它压根儿不肯上心。”
-
-===Original===
-“These thoughts are very helpful, dearest one. Goodbye.”
-
-===Chinese===
-“这些念头大有好处，最亲爱的人。再见。”
+## Part III Not So Much So / 第三部分 不再那么年少
 
 ### I / 一
 
@@ -4441,1203 +5978,349 @@ June often rebelled against it and there were afternoons when she walked the str
 
 琼时常起而反抗这种处境。有些下午，她在街上走，或者坐公共汽车兜风，看第五大道上买东西的女人们，看那些把恒久当作生活底流的人家的宅邸。那些女人买着东西，要带回家给丈夫——多半还有给孩子的。为什么她就不能也有一个家、一个丈夫、几个孩子？一股沉沉的怨怼在她胸中闷烧。她们能有而她被剥夺的那份安宁，她既嫉妒，又憎恨。
 
-## Part I Adolescent / 第一部分 青春期
-
-===Original===
-This book is affectionately dedicated to H. N., to J. K., to a girl whose initials I cannot remember, and although it is not customary to include oneself in dedications, to myself; according to agreement.
-
-===Chinese===
-谨以此书深情地献给 H. N.，献给 J. K.，献给一位我已记不起姓名缩写的姑娘；而且，尽管献词中把自己列入并非惯例，也献给我自己——依照约定。
-
-## Endnotes / 尾注
-
-===Original===
-1. This paragraph is abruptly cut off in the original printing. —﻿S.E. Editor ↩︎
-
-===Chinese===
-1. 本段在原版初印中截然而止。——编者 S.E. ↩︎
-
-### I / 一
-
-===Original===
-Every few months Mother Grace and the children’s father had a house party and that meant the horse-chestnut tree in the back garden would have an outcropping of nickels and dimes. They grew in the branches and were hidden among the leaves and twigs around the trunk. The boys could climb for them, but June had to burrow around the roots of the tree. She was only four then…
-
-There was a convenient ledge all around underneath the kitchen table where the children ate supper and they hid their crusts there. Sometimes they were able to slip away unsuspected from the supper table and sometimes Mary Milady, the “girl,” went around and scooped up the crusts and made them eat them before they went out to play “run, sheepy, run.” The disadvantage of that was that the crusts got mixed up and one had to eat them indiscriminately. June being a finicky child much preferred to eat her own…
-
-Sadie Spielberger, whose mother kept a grocery store at the end of the block, used to lure June into the little corn field at the back of the house and while the two of them hid among the sweet smelling cornstalks, told June things which were very interesting but which June felt that she ought not to know. There was an agreeable excitement in listening to Sadie, excitement akin to that stomach-aching thrill when one was going to the circus.
-
-But Sadie died from eating an Easter egg which had served as a parlor ornament for ten years. It was made of sugar and by squinting through one end, June could see a cow and a milkmaid and green trees. Sadie’s death, June felt, was the result of delving too deeply into life’s secrets…
-
-There was a brook running through the vacant lot across the street, and June and her sister Adele used to sit on the stones and try to turn hairs from a horse’s tail into water-snakes, holding the long hairs patiently in the water, waiting for the heads to grow on them as you were told they did. Concentration made Adele dizzy and she fell in the water and went home howling. June was whipped for it because, as Mother Grace argued, June was two years older and should have known better. That was one of the disadvantages of playing with one’s sister.
-
-===Chinese===
-每隔几个月，格蕾丝妈妈（Mother Grace）和孩子们的父亲就要办一次家庭宴会，这就意味着后园那棵马栗树会露出一茬五分镍币和一角银币的“矿苗”。它们长在枝桠间，藏在树干四周的枝叶和细梢里。男孩子们能爬上去摘，琼（June）却只能在树根周围刨啊刨。那时她才四岁……
-
-孩子们吃晚饭的那张厨房饭桌，桌底下四周正好有一圈现成的搁沿，他们把面包皮藏在里头。有时他们能神不知鬼不觉地从饭桌上溜走；有时家里的“女仆”玛丽·米拉迪（Mary Milady）会转上一圈，把面包皮兜个干净，逼他们在出门玩“跑吧，羊儿，快跑”（run, sheepy, run）之前吃下去。这么办的坏处是面包皮混作了一堆，只好不分你我地吃。琼是个嘴刁的孩子，宁可吃自己那几块……
-
-萨迪·施皮尔伯格（Sadie Spielberger）的母亲在街尾开了家杂货铺，她常把琼诱到屋后那片小玉米地里，两人藏在那甜香扑鼻的玉米秆间，她给琼讲些非常有意思、可琼又觉得自己不该知道的事情。听萨迪讲话有一种惬意的兴奋，近似眼看要逛马戏时那种肚子发疼的激动。
-
-可是萨迪死了，吃了一只当客厅摆设摆了十年的复活节彩蛋。那蛋是糖做的，眯起一只眼从一端望进去，琼能看见一头奶牛、一个挤奶姑娘，还有绿树。萨迪的死，琼觉得，是过分深究人生奥秘的结果……
-
-街对面那块空地上有一条小溪流过，琼和妹妹阿黛尔（Adele）常坐在石头上，想把马尾巴上的长毛变成水蛇——把长毛耐心地浸在水里，等着蛇头长出来，人家可是说会长出来的。阿黛尔一心一意得发了晕，掉进水里，嚎着回家去了。琼为这事挨了一顿鞭子，因为照格蕾丝妈妈的道理，琼大两岁，理应更懂事。这就是同自家妹妹一起玩的坏处之一。
-
-===Original===
-June was slapped for many things. For going to the icebox and dipping her fingers into the condensed milk can. Two fingers could scoop up a lot…
-
-At the end of the summer the weeds in the lot grew so high that June could tunnel her way through them, making large green-roofed caves here and there. One of the boys let her share his cave with him and some afternoons when the others weren’t around, he took her in his arms and kissed her, pressing himself up against her. He was one of the big boys, fourteen, and when June was allowed to play with a boy of his age who was captain of the “run, sheepy, run” team which always won, she felt that she should be glad that he wanted to hug her. But there was wickedness in it. It was exciting.
-
-June was eight then, and at school, during recess, the girls joined hands and formed a circle and sang:
-
-> “Water, water wine-flower,
- 
-
- Growing up so high.
- 
-
- We are all young ladies
- 
-
- And we are sure to die.
-> All excepting Ju-une,
- 
-
- She is the fairest flower.
- 
-
- Fie for shame, fie for shame,
- 
-
- Turn around and tell your beau’s name.”
-
-===Chinese===
-琼为许多事挨过耳光。为跑到冰箱跟前、把手指头伸进炼乳罐里。两根手指能舀起好些呢……
-
-夏末，空地上的野草长得老高，琼能在里头钻出一条条地道，随处搭起一座座绿顶的大洞穴。有个男孩子让她分享自己的洞穴，有几天下午，趁别人不在跟前，他把她搂进怀里亲吻，把身子紧紧贴着她。他是个大孩子了，十四岁；琼能同这样年纪的男孩一起玩——他又是那支常胜的“跑吧，羊儿，快跑”队的队长——她觉得自己本该为他愿意搂抱她而高兴才是。可这事里头有邪气。真叫人激动。
-
-琼那年八岁。在学校里，课间休息的时候，女孩子们手拉着手围成一圈，唱道：
-
-> “水呀，水呀，酒花儿，
- 
-
- 长得这样高。
- 
-
- 我们都是小姑娘，
- 
-
- 迟早都要死掉。
-> 只有琼——恩是例外，
- 
-
- 她是最美的花儿。
- 
-
- 羞呀羞，羞呀羞，
- 
-
- 转过身去，说出你情郎的名字。”
-
-===Original===
-It wasn’t always June of course who was the “fairest flower.” Sometimes whole days passed before she was called upon to be one. It gave her a secret thrill to name the captain of the “run, sheepy, run” team. His name was Harvey. Then the girls joined hands again and sang:
-
-> “Harvey—Harvey’s a nice young man,
- 
-
- Comes to the door with his hat in his hand.
- 
-
- Takes off his gloves and shows her the ring,
- 
-
- Tomorrow, tomorrow the wedding will begin.
-> “Harvey’s sick and ready to die,
- 
-
- That will make poor Ju-une cry,
- 
-
- Oh June, Oh June, don’t you cry,
- 
-
- He’ll be better by and by.”
-
-Not long after this was a great upheaval. The Henreddy family moved to the city where there were no vacant lots and brooks and houses with wide lawns around them. Instead there was a long tenement which stretched the entire length of a block. There were stores downstairs and above there were five-room flats and back of each flat there was a porch as big as a room. Each porch had a gate to it, and when June went outside the gate, there was a long passageway down which she could walk, staring in at the other porches—some of them with geraniums, and nasturtiums in boxes nailed to the railing, and swings hanging in the middle of the porches…
-
-===Chinese===
-当然，“最美的花儿”并不总是琼。有时一连过去好几天，才轮到她当一回。轮到她叫出“跑吧，羊儿，快跑”队长的名字时，她心里有一阵隐秘的激动。他名叫哈维（Harvey）。于是女孩子们又手拉着手唱起来：
-
-> “哈维——哈维是个好青年，
- 
-
- 手里擎着帽子来到门前。
- 
-
- 摘下手套，亮出戒指，
- 
-
- 明天呀明天，婚礼就要办。
-> “哈维病了，眼看要不济，
- 
-
- 可怜的琼——恩要哭泣，
- 
-
- 噢琼，噢琼，你别哭，
- 
-
- 他呀，慢慢就会好起来。”
-
-此后不久，一场大变动来了。亨雷迪一家（Henreddy）搬进了城里，那里没有空地、没有小溪，也没有四周围着宽草坪的房子。取而代之的是一长排廉租公寓（tenement），整整占了一个街区。楼下是铺面，楼上是五居室的套间，每套套间后面有一座凉廊，大得像一间屋子。每座凉廊有一道栅门，琼走出栅门，便有一条长长的过道，她可以顺着它一路走，盯着别家的凉廊瞧——有的凉廊上，钉在栏杆上的木箱里开着天竺葵和旱金莲，廊子正中还吊着秋千……
-
-===Original===
-For lunch there was always potato soup and for supper there were bananas, bread and butter and jelly and tea. June didn’t like tea and she didn’t like jelly. And she didn’t like being sent after the bananas. “Get dead ripe ones,” her mother always said. “They ought to be only ten cents a dozen.” And Mother Grace told her if she couldn’t get them for ten cents in one place to go on to the next…
-
-There was housework to do. Wiping dishes and sometimes washing. Wiping up the floor, and worst of all, dusting. After June and Adele read the story of Polly Pepper from the Sunday School library, there was more fascination in housework. June even polished the faucets of the kitchen sink.
-
-Once there was a terrible scene. Mother Grace picked up dishes one by one and slammed them on the floor. Mr. Henreddy got behind her and tried to hold her and kept saying, “Grace, now Grace dear.”
-
-===Chinese===
-午饭永远是土豆汤，晚饭永远是香蕉、黄油面包加果酱，还有茶。琼不喜欢茶，也不喜欢果酱。她还不喜欢被打发去买香蕉。“要挑熟透了的买，”她母亲总是这么说。“一打就该只卖一毛钱。”格蕾丝妈妈还嘱咐她，要是这一家一毛钱买不着，就接着再走一家……
-
-家里有活儿要干。擦碗碟，有时也洗碗碟。擦地板，最要命的是掸灰尘。自从琼和阿黛尔读了主日学校图书馆里波莉·佩珀（Polly Pepper）的故事，干家务便多了几分迷人。琼连厨房水槽的水龙头都擦得锃亮。
-
-有一次闹了一场可怕的乱子。格蕾丝妈妈把碟子一只一只拿起来，狠狠摔在地上。亨雷迪先生（Mr. Henreddy）绕到她身后，想把她抱住，嘴里一个劲儿地说：“格蕾丝，好了，亲爱的格蕾丝。”
-
-===Original===
-June and Adele were making valentines—the next day they were going to get up early and distribute them to the other children around the porches—and they sat with gaudy bits of paper in their hands and whimpered as the smashing continued. Dan hustled them into the bedroom and made them go down on their knees and pray. Dave wouldn’t pray. He just sat with white lips and pretended to go on reading.
-
-Afterwards when it was over and Mother Grace was weak and shaking on the bed, Mr. Henreddy sent out for ice cream for the children, but June refused to eat hers. It was too terrible an evening to think of eating ice cream. She sat and wept. Wept for her mother, and for her father because he was so pathetic in his efforts to comfort them. And because ice cream, generally considered a treat, made the tragedy more poignant.
-
-The next day Mother Grace made a terse remark about losing her nerve and no more was said about it. June had a hideous feeling of shame and bitterness in her heart, but she did not blame her mother for a minute. Mother Grace was brave as a general rule. She had a sweet habit of “dressing up” in the afternoon. Not that she wasn’t neat and tidy in her pleasant house dresses in the morning. But on cleaning days when the floors had to be scrubbed or after a hard morning in the common laundry in the basement of the tenement, Mother Grace was exceptionally dainty.
-
-===Chinese===
-琼和阿黛尔正在做情人节贺卡——第二天她们要起个大早，把卡片分送给凉廊四周的其他孩子——摔碎声不断，她们手里攥着花花绿绿的纸片，坐在那里抽抽噎噎。丹（Dan）把她们赶紧推进卧室，叫她们跪下祷告。大卫（Dave）不肯祷告，只是嘴唇发白地坐着，装作接着看书。
-
-后来风波过去，格蕾丝妈妈虚脱了，躺在床上发抖，亨雷迪先生打发人出去给孩子们买冰淇淋，琼却不肯吃她那份。这么可怕的一个晚上，哪里还想得到吃冰淇淋。她坐在那里哭。为母亲哭，也为父亲哭——他那样百般抚慰她们，显得那么可怜。还因为冰淇淋——人人当作款待的东西——反倒叫这场悲剧更加锥心。
-
-第二天，格蕾丝妈妈只干巴巴提了一句自己“沉不住气”，这事便再没有人提起。琼心里有一种难堪的羞耻和苦涩，可她一刻也没有怪罪过母亲。格蕾丝妈妈平常是勇敢的。她有个可爱的习惯：下午“盛装打扮”一番。倒不是说她上午穿着那身舒服的家常衣裙不够整洁利落。可到了擦洗地板的大扫除日，或在廉租公寓地下层的公共洗衣房里苦干了一上午之后，格蕾丝妈妈会格外地娇雅起来。
-
-===Original===
-June loved to watch and help; to prepare the hot bath with just a drop of cologne, for Mother Grace couldn’t afford bath salts; to lay out the towels and the treasured silk kimono with storks and flowers embroidered on it. And afterwards to keep Adele quietly amused on the back porch while Mother Grace napped for fifteen minutes. She seldom allowed herself more for there was always sewing and mending to do in the afternoon.
-
-It was a special treat to be allowed to help at the dressing, to brush out the long twist of hair.
-
-“Oh dear, oh dear, won’t it *ever* get all grey,” she often said. It was beautifully white around her face and she was proud of it, for she was only thirty. “I’ve heard say that you could have your hair whitened, but I doubt it. There—that’s enough for the brushing of it. Just see if I get all the little hairs tucked-in in back, dear. The hand-glass, please. If it won’t curl, it’s got to stay tucked. Women who let their hair straggle on the back of their necks, add ten years to their age—” this denunciation of the careless woman coming through several hairpins which Mother Grace kept in readiness in her mouth to tuck some more.
-
-===Chinese===
-琼爱在旁边看着、搭把手；爱替她备好热水澡，滴上一滴花露水——格蕾丝妈妈买不起浴盐；爱把毛巾和那件心爱的、绣着仙鹤和花的丝绸和服（kimono）摆出来。过后再哄着阿黛尔在后凉廊上安安静静地玩，好让格蕾丝妈妈打上十五分钟的盹。她很少容许自己多睡，因为下午总有针线活和缝缝补补要做。
-
-能获准在梳妆时帮上一手，替她梳开那一头盘起的长发，更是一种特别的恩宠。
-
-“哎呀，哎呀，这头发到底能不能全白呀，”她常常说。她脸庞四周的头发已经白得很漂亮，她为之得意，因为她才三十岁。“听说有法子叫头发变白，我可有点儿不信。好了——梳到这儿就够了。亲爱的，瞧瞧我后脑勺的小碎头发都掖进去了没有。请把手镜递给我。它不肯打卷，那就只好掖着。任凭头发披散在后颈上的女人，等于给自己添上十岁——”这番对马虎女人的声讨，是从好几枚发夹缝里说出来的——格蕾丝妈妈嘴里预先含着发夹，好随时再掖上几枚。
-
-===Original===
-It was fun to powder her round neck and dimpled shoulder blades and still more fun to watch her with the pinkish, smelly powder for her face and the little dabs of rouge for cheeks and the lobes of her ears.
-
-There was a deep sigh of pleasure for her improved appearance and always the emphatic statement that she felt a hundred times better already.
-
-The toilet was completed when violet perfume was applied delicately to eyebrows and behind the ears, and as a reward for services rendered, to the flat bosom of June’s frock.
-
-This afternoon’s toilet always brought back the smiley corners to Mother Grace’s lips and eyes.
-
-===Chinese===
-替她圆圆的后颈和带着酒窝的肩胛扑粉，是一件乐事；看她往脸上扑那微微泛红、香喷喷的香粉，往两颊和耳垂上点那一小点一小点的胭脂，更是乐事。
-
-打扮一新之后，她要深深舒一口愉快的气，还总要斩钉截铁地宣布，自己已经舒坦了一百倍。
-
-梳妆的最后一道，是把紫罗兰香水轻轻点上眉梢、抹上耳后；作为对效劳的犒赏，也点上琼连衣裙那平平的胸前。
-
-这一番午后的梳妆，总能把笑意重新带回格蕾丝妈妈的嘴角和眼角。
-
-===Original===
-But in times of unusual stress, when the rent had to be paid and there was no money to pay it, or when Mr. Henreddy had been hypercritical about the breakfast set before him and had stamped around and made the atmosphere blue, there was relief to be found in what Mother Grace termed “dissipation.”
-
-June was sent down the street to spend fifteen cents on a bottle of ginger ale and the sewing that afternoon would be accompanied by sips of ginger ale highball.
-
-“Will you have just a taste of ‘oh-be-joyful’ in your ginger ale?” Mother would say gayly, and June would have a thimbleful added, not because she liked the taste, but because she liked to feel grown-up and companionable. And the warm feeling produced was very pleasant, too.
-
-Whenever Mother Grace referred to whiskey as “oh-be-joyful” she’d sigh, “dear old Uncle Charlie,” and there would follow stories about him and his whaling vessel and his iceboat on the Hudson and when Mother was a little girl. To which little June listened with absorbed attention—so absorbed, indeed, that she could not darn more than two holes in the afternoon.
-
-===Chinese===
-可到了格外艰窘的时节——房租该付了，却拿不出钱来付；或是亨雷迪先生对摆在面前的早餐百般挑剔，跺着脚走来走去，把气氛弄得乌烟瘴气——在格蕾丝妈妈所谓的“纵乐”里，总找得到宽解。
-
-琼被打发到街口去，花一毛五买一瓶姜汁汽水回来，那天下午的针线活，便有姜汁汽水兑成的海波酒，一口一口地啜着作陪。
-
-“你的姜汁汽水里，要不要来一点儿‘欢喜水’（oh-be-joyful）？”妈妈会快活地说。琼便让往里添上一顶针盖儿的量——不是贪那味道，而是喜欢那种长大成人、能同大人做伴的感觉。何况喝下去那股暖意，也实在叫人受用。
-
-每当格蕾丝妈妈把威士忌唤作“欢喜水”，她都要叹一声“亲爱的老查理舅舅（Uncle Charlie）”，接着便讲起他的故事——讲他的捕鲸船，讲他在哈德逊河（Hudson）上的冰船，讲母亲还是个小姑娘时候的事。小琼听得全神贯注——专注到一下午的工夫，袜子上的洞补不满两个。
-
-===Original===
-One of the little girls whom June played with was called “Cathern” and was a most intimate friend. She had ten dolls “up in the closet” and that phrase typified everything delightful to June. Once she wistfully asked Mother Grace if she didn’t have a doll “up in the closet” for her. “Damn that stingy Hall woman,” said her mother, and then scolded June for letting Mrs. Hall know that she wanted a doll by looking wistfully at Catherine’s.
-
-But she took two towels nevertheless and in some miraculous way with cotton and clothespins and crayons and scraps, made dolls of fascinating character and expression. And for mouths there were buttonholed slits, very conveniently opened for “nippy bottles” which you could buy at the store for two cents. “Cathern” had nothing like them.
-
-There were other things that Mother Grace did. When she noticed that “Cathern” and her sister “Gwadys” often had tea-parties in the afternoon (exclusive tea-parties to which no one was invited) she scrubbed the sooty back porch and put out a carpet and table and chairs and there suddenly appeared a surprise party of oatmeal cookies and cocoa molasses candy. And this was an exceptional party, for she invited not only Cathern and Gwadys (with intent to heap coals of fire perhaps) but six others beside.
-
-===Chinese===
-同琼一起玩的小姑娘里，有一个名叫“凯瑟琳”（Cathern）的，是她顶顶要好的朋友。她有十个娃娃“收在柜子里”——这几个字在琼心里，就是一切美妙事物的化身。有一回她眼巴巴地问格蕾丝妈妈，有没有一个娃娃也替她“收在柜子里”。“该死的霍家那个小气女人，”她母亲骂道，随即又训琼，怪她眼巴巴地望着凯瑟琳的娃娃，让霍尔太太（Mrs. Hall）知道了她想要娃娃。
-
-可她还是拿了两条毛巾，用棉花、衣夹、蜡笔和碎布头，变戏法似的做出了几个娃娃，神态个性个个迷人。娃娃的嘴巴是锁边缝的一道口子，张开正好可以塞“小奶瓶”（nippy bottles）——店里两分钱就能买到。“凯瑟琳”可没有这样的好东西。
-
-格蕾丝妈妈还有别的手笔。她注意到“凯瑟琳”和她妹妹“格瓦迪丝”（Gwadys）常常在下午开茶会（排外的茶会，谁也不请），便把烟熏得黑黢黢的后凉廊刷洗干净，铺出一块地毯，摆上桌椅，一场突如其来的惊喜茶会凭空出现了——有燕麦饼干，有可可糖蜜糖。这还是一场破例的茶会，因为她请的不止凯瑟琳和格瓦迪丝两个（也许是存心以德报怨，好叫人惭愧），另外还请了六个。
-
-===Original===
-And when Dave and Dan joined the choir and went away for a week’s vacation in a camp there was an evening treat for the girls every night. Sometimes it was ice cream and sometimes it was moving pictures and when it was ice cream, Mother Grace divided the pitcherful (it was now ten cents worth) into three equal parts, but somehow she could never finish hers.
-
-“A little goes a long way,” she assured them, and then there was an extra portion to divide.
-
-Mary was one of the porch children and the eldest of nine. She was a Catholic, and she told June of the mysteries of her religion and her saints one evening after the supper dishes were done, and before the smaller children had to be put to bed. The gleaming stars glimpsed through the network of porches, the soft warm night, and the dusky odorous alley made her disclosures all the more impressive. She also gave June the story of a saint to read, with the result that thereafter June prayed to Pelagia, her birthday saint, every time a whipping threatened. It didn’t avert the punishment, but her faith remained unshaken. Were the saints ever saved from the cauldrons of boiling oil by their prayers?
-
-===Chinese===
-待到大卫和丹进了唱诗班、去营地里度一个礼拜假的那阵子，姑娘们每晚都有一份晚间的款待。有时是冰淇淋，有时是看电影。轮到冰淇淋的时候，格蕾丝妈妈就把那一大罐（如今值一毛钱了）分成均等的三份，可不知怎么，她自己那份总吃不完。
-
-“一点儿就够受用老半天了，”她向她们担保，于是又多出一份来分。
-
-玛丽（Mary）是凉廊孩子里的一个，九个孩子中的老大。她是个天主教徒。一天晚上，晚饭的碗碟收拾停当、小的们还没被赶上床的当口，她给琼讲了她那宗教的种种奥义和她的圣徒们。从层层叠叠的凉廊间漏下的闪烁星光，温暖柔和的夜，昏暗而气味浓重的巷子，都叫她吐露的那些事格外深入人心。她还给了琼一篇圣徒的故事去读，结果是：从此以后，每当鞭子眼看要落下来，琼就向她生日的主保圣人佩拉吉亚（Pelagia）祈祷。祈祷并不曾叫惩罚落空，可她的信仰毫不动摇。圣徒们靠祈祷，从滚油的锅里被救出来过吗？
-
-===Original===
-One hot night, when the hurdy-gurdies were playing in the street, and the call of the “hot tamale” man and the voices of the passersby kept the night alive, Adele stuck her elbow in June’s ribs.
-
-“Tell me a story so’s I kin get to sleep,” she demanded.
-
-“Won’t!” June replied. “I’m thinkin’.”
-
-“All right for you. I’ll tell Mother how you went swimmin’ again with the boys after she told you not to.”
-
-“All right, then, I’ll make an old witch’s face at you and scare you.”
-
-“I’ll tell Mother on you for that too. Are y’gonna tell me a story?” she asked threateningly.
-
-===Chinese===
-一个炎热的夜晚，街头的手摇风琴咿咿呀呀奏着，卖“热玉米粽”（hot tamale）的小贩的吆喝和过路人的话语让这个夜晚活泛着，阿黛尔用胳膊肘顶了顶琼的肋骨。
-
-“给我讲个故事，好叫我睡着。”她要求道。
-
-“不讲！”琼回答。“人家在想事情呢。”
-
-“好啊，你等着。我要告诉妈妈，她叫你别跟男孩子去游泳，你又去了。”
-
-“那好，我就冲你做老巫婆的鬼脸，吓死你。”
-
-“这个我也要告妈妈。你到底讲不讲？”她威胁着问。
-
-===Original===
-A whipping had lost its novelties and much of its terror for June. She was about to pull her sister’s hair when she thought of St. Pelagia and a new game they hadn’t played. Adele snuggled her hot face against her shoulder and breathed on her neck while June narrated the trials and struggles of the early saints.
-
-“So you see,” she mumbled in conclusion, “if you ever expect to get to heaven, we’ve got to begin trying that stuff now. They all slept on the floor and hard boards and the stone floors of prison cells and ate nothing but bread and water. I don’t know what you’re going to do, but I’m going to sleep on the floor tonight.”
-
-“You ain’t gonna be the only martyr. Me too.”
-
-For weeks after that their bedroom at night was transformed into a bare cell, and to their glowing imaginations, visions of St. Pelagia and the Virgin with her little Christ child hovered around. And every night the smell of beer and whiskey came up in waves from the saloon below, and the Drunken Lady who lived in the flat above fell into bed and snorted and groaned with the heat all night.
-
-And then they moved away from the tenement and for a time life lost its poignancy.
-
-===Chinese===
-鞭子对琼来说早已不新鲜，恐惧也磨去了大半。她正要伸手揪妹妹的头发，忽然想起了圣佩拉吉亚，想起了她们还没玩过的一个新游戏。阿黛尔把滚烫的脸贴上她的肩膀，呵气在她的脖颈上，琼便讲起早期圣徒们的受难与挣扎。
-
-“所以你瞧，”她含含糊糊地收尾道，“你要是指望将来上天堂，咱们现在就得开始练这些苦功夫。他们全睡在地板上、硬木板上、牢房的石头地上，除了面包和水，什么都不吃。我不知道你打算怎么办，反正我今晚就要睡地板。”
-
-“殉道可不能让你一个人当了。也算我一个。”
-
-打那以后的几个星期，她们的卧室一到夜里就变成一间光秃秃的牢房；在她们炽热的想象里，圣佩拉吉亚和抱着小圣婴的圣母的幻影四下萦绕。而每天夜里，楼下酒馆的啤酒和威士忌气味一阵阵涌上来，住在楼上那套屋子里的醉婆娘一头栽到床上，带着一身的燥热，整夜打着鼾、哼哼着。
-
-后来他们从廉租公寓搬走了，有一段日子，生活失了它那尖利的滋味。
-
-### II / 二
-
-===Original===
-Life was becoming very difficult for June. There was nothing to do but read and go to school and help with the housework. Reading, in itself, might have been a pleasure, save for the fact that it was always interrupted to help prepare meals, to set tables, to make beds. Reading, moreover, seemed to make life even more of a problem.
-
-For instance, there was the question of her soul and where she was before she was born and what would be come of her afterward. In reading *Martin Eden*, she came across references to Herbert Spencer, and she borrowed *First Principles* from the library and was unhappy that she could not understand it. In reading Edgar Allan Poe, she found references to metempsychosis which was easier to understand and believe, after consulting works of reference. The word led to research in ancient religion. She bumped into Kant and Spinoza afterwards and found them insurmountable. Coming across Darwin, she was slightly encouraged at finding him relatively understandable, and Darwin led her to Huxley and Huxley to Fabre.
-
-She was learning a good deal, she reflected, not in the curriculum at the high school where she had to translate twenty lines each of French, Latin and Greek, write a theme, and read ten pages of dull history a day.
-
-She was studying continually, but in her reading, she had not found any references to adolescence, nor anything to explain why life was so unreasonably difficult and why she was so unhappy.
-
-In a sudden reaction from Zoroastrianism June became interested in the Episcopal church which her mother had attended as a child and her grandmother before her. But enjoyment of the elaborate services was at best a mournful one, nor did the pleasurable conviction of sin come to her until she fell in love. This happened when she was fifteen.
-
----
-
-===Chinese===
-日子对琼来说变得非常难熬。除了读书、上学、帮着做家务，无事可干。读书本身原可以是一桩乐事，只可惜总要被打断——去帮着做饭、摆桌子、铺床。不但如此，读书似乎反倒让生活更成了一道难题。
-
-比方说，灵魂的问题：她出生之前在哪里，死后又将怎样。读《马丁·伊登》（Martin Eden）时，她碰到提起赫伯特·斯宾塞（Herbert Spencer）的地方，便从图书馆借来《第一原理》（First Principles），却读不懂，心里闷闷不乐。读埃德加·爱伦·坡（Edgar Allan Poe）时，她发现了灵魂转世的说法，查过工具书之后，这个说法倒既好懂又好信。这个词引着她去研究古代宗教。随后她一头撞上康德（Kant）和斯宾诺莎（Spinoza），发觉他们高不可攀。碰到达尔文（Darwin）时，见他相对好懂，她稍稍受了鼓舞，达尔文又把她引到赫胥黎（Huxley），赫胥黎引到法布尔（Fabre）。
-
-她琢磨着，自己学到的这许多东西，可不是在中学的课程表里学的——在学校，她每天得各翻译二十行法文、拉丁文和希腊文，写一篇作文，读十页乏味的历史。
-
-她不停地在学，可在读过的书里，她没有找到任何一处提到青春期，也没有什么能解释，为什么生活这么不讲道理地艰难，为什么她这么不快活。
-
-从琐罗亚斯德教（Zoroastrianism）猛然回过头来，琼对圣公会（Episcopal church）起了兴致——母亲小时候常去的那座教堂，外祖母在她之前也常去。可那繁复礼拜的享用，往好里说也只是哀愁的一种；至于那种甜滋滋的罪愆自觉，更是直到她坠入情网才姗姗而来。那是她十五岁上的事。
-
----
-
-===Original===
-She was terribly sensitive about this new passion which gripped her and left her hot and cold and on the verge of tears, morning, noon and night. She was afraid that her brothers would get possession of the diary which she kept and read about it, and quote some passage to enrage her.
-
-They had done so often enough before—quoted little things, bits of religious ecstasy, scraps about her friends. And she used to become frightfully angry and chase them around the house with the bread knife until they were afraid and told Mother Grace that she was a wild cat. June never would have touched them with it, but she used to pummel them with her fists and bite them and pull their hair till they lost their tempers and fought back.
-
-For a while it had seemed that no hiding-place was safe. If she put the diary under her mattress and locked the door of her bedroom, they would climb on the shed above the kitchen and in at the window, or they would pry open the door of the bedroom with a knife. Then they would read it, with their heads together over the fire, and giggle and learn passages of it by heart, to recite later. As furious as June became, however, she never ceased keeping it, because she was lonesome and the little red book was her only comfort. Finally a place was found for it underneath the carpet of the back stairs and then she felt safe.
-
-This was an emotion more sacred than God and the little Jesus. It must be concealed from everyone, even from herself; only when she was alone, out under the trees in the park with her face pressed to the grass and her body clutching the warm throbbing earth or when she was in her room at night with all the lights out—only then, could she let the hurrying thoughts and desires swarm through her mind, leaving her body aching and trembling.
-
----
-
-===Chinese===
-对这攫住她的新激情，她敏感得要命——它害她忽冷忽热，从早到晚动不动就到了流泪的边上。她怕兄弟们把她记的日记弄到手，读到它，再挑出一段来气她。
-
-这种事他们从前干得多了——引些只言片语，什么宗教狂喜的片段啦，关于她朋友的碎语啦。她于是火冒三丈，抄起切面包刀满屋子追他们，追到他们害了怕，跑到格蕾丝妈妈（Mother Grace）跟前告状，说她是一只野猫。琼从不会真拿刀碰他们，可她会抡拳头捶他们、咬他们、揪他们的头发，直到他们也动了火，还起手来。
-
-有一阵子，似乎哪儿藏都不保险。她把日记压在褥子底下、锁上卧室的门，他们就爬上厨房顶上的棚屋，从窗户翻进去；要不然，就用刀把卧室的门撬开。然后他们凑着火炉、头挨着头读它，一面咯咯地笑，把一些段落背熟，留着日后朗诵。可是琼无论气成什么样，从来没有停过笔——她孤寂，那本红色小册子是她唯一的安慰。后来终于在后楼梯的地毯底下寻着一个藏处，她这才觉得安稳了。
-
-这是一种比上帝和小小的耶稣更神圣的情感。它必须瞒过所有人，甚至瞒过她自己；只有当她独自一人，在公园的树下，脸贴着青草、身子搂着温暖悸动的大地，或是夜里在自己房中、灯全熄了——只有那时，她才能放那些匆匆的思想和欲望蜂拥着漫过心头，留下她的身子又酸又颤。
-
----
-
-===Original===
-She had had attachments before, but in retrospect they seemed dully insipid. There was none of the early companionship which she had enjoyed with her mother. Mother Grace no longer called her a comfort. Instead she wondered what had “gotten into” her three eldest children. Relatives were strangers who were familiar with June and could take liberties with her and her emotions. She would have loved her brothers—but they were ashamed of being fond of their sister, and would suffer no expression of love from her. They were cold and aloof to each other, except when drawn together in times of storm; the poverty-stricken tenement on the South Side, and the time Mother Grace became hysterical and broke everything in sight—these colossal things made them run together and clutch each other. They had each other and everything else in the world was terrible and mysterious. For brief hours they showed their love and were not ashamed.
-
-June had loved Georgie Spielberger because when Mary Milady punished her for getting wet in a storm, he sympathized with her and consoled her. She had loved Adam Sunquist although he had protruding teeth, because he had said that she could go in swimming with the crowd if she wished, even if they did go in naked. June was six and he was eight, and although his freckles and his teeth prevented him from being just the one she would have chosen for her lover, she was grateful for his attentions. Feminine delicacy interfered on this occasion, so they took a “hitch” on the back of the mail-carrier’s wagon and rode up the mountain to get apricots. But June ate so many of them that she became ill and from that time on hated the apricots and the boy who led her to them.
-
-Then there was a fair-haired boy who sat two seats behind her in Miss Davis’ room at school. In a fit of boredom on a hot day, she sent him a shy little note—“I love you.” The reply was not at all gallant. Pursued, he fled. His note read, “Well, I hate you. You think that you’re the smartest in the room.” June replied, “I hate you, too.” That was all. But at the close of school when they had sung “Now the day is over,” and Miss Davis asked all those who had not whispered during the day to rise, and June rose and he rose, a tragedy occurred. The little telltale across the aisle raised her hand and said, “Miss Davis, June and Roy have been passing notes.” And they had to stay in after school, both of them. The teacher was very anxious to hear what the notes contained, but June would not tell, nor he. She stood at the teacher’s desk and wept and the boy stood sullen and obstinate. They would not tell her although she kept them for two hours.
-
-In spite of the fact that the boy carried June’s books home from school and told her that he did not mean what he said in his note, she hated him forever after.
-
-When she was twelve, she loved Jim Pickering because he also paid attention to her when no one else did. Jim was a man; he was eighteen and worked on a ten-twenty-thirty cent stage as a hypnotist and wrote poetry. All the girls on the block were crazy about him. His attentions appealed to June’s sense of vanity. Mr. Henreddy, in one of his recurrent moods of superiority, would not let his daughter play with the girls of the neighborhood nor join in their good times—Mother Grace assisting him in carrying out his idea of exclusiveness—and June envied them and tried to get even with them by inciting their jealousy. Every evening she sat on the front porch and listened to Jim’s poetry. Then one day Mother Grace accused her, laughing lightly, of having a “case” on him which shamed and disgusted June so that she fled whenever he was around.
-
----
-
-===Chinese===
-在这之前她也有过几段依恋，可回头想来，都淡而无味。她同母亲早年享有的那份亲密陪伴，已荡然无存。格蕾丝妈妈不再唤她作“小安慰”了，反倒纳闷她那三个最大的孩子到底“中了什么邪”。亲戚们成了熟人般的陌生人，同琼熟不拘礼，随意打趣她和她的感情。她本会爱她的兄弟们——可他们羞于对姊妹亲热，也受不了她流露半点爱意。彼此之间冷冷的、疏远的，只有风波临头才被拽到一处：城南（South Side）那栋穷困的公寓楼，格蕾丝妈妈歇斯底里发作、见什么砸什么的那一回——这些天大的事让他们跑到一处，紧紧抓住彼此。他们还有彼此，世上其余的一切都可怕而神秘。短短几个钟头里，他们显出爱来，且不以为耻。
-
-琼爱过乔治·施皮尔伯格（Georgie Spielberger），因为玛丽·米拉迪（Mary Milady）罚她暴雨天淋湿了身子的时候，他向着她，安慰她。她也爱过亚当·桑奎斯特（Adam Sunquist），尽管他门牙外暴——因为他说过，她要是愿意，尽可以跟大伙儿一起去游泳，哪怕他们都是光着身子下的水。那年琼六岁，他八岁；他的雀斑和牙齿使他够不上她挑情人时会挑的那一个，可对他的殷勤，她心存感激。只是这回女儿家的娇羞从中作梗，于是他们扒着邮差马车的后板搭了一段车，坐上山去摘杏子。谁知琼吃得太多，吃病了，从此恨透了杏子，也恨透了引她去吃杏子的那个男孩。
-
-后来还有一个金头发的男孩，在学校戴维斯小姐（Miss Davis）的教室里坐在她后面隔两个位子。一个热得发慌的日子，一阵烦闷上来，她递给他一张怯生生的小条子——“我爱你。”回信一点也不殷勤。被人追着，他逃了。他的条子上写着：“哼，我恨你。你以为你是全教室最聪明的。”琼回敬：“我也恨你。”就这么完了。可是放学前唱完《白日已尽》（Now the day is over），戴维斯小姐请白天没交头接耳的人起立，琼站了起来，他也站了起来，一桩惨剧发生了。过道那头那个多嘴的小丫头举手说：“戴维斯小姐，琼和罗伊（Roy）传纸条了。”于是两个人都得放学后留堂。老师极想知道纸条上写了什么，可琼不肯说，他也不肯。她站在讲台边哭，男孩绷着脸、犟着脖子站在一旁。老师留了他们两个钟头，他们还是不肯说。
-
-尽管那男孩放学替琼把书背回家，还告诉她纸条上写的不是真心话，她从此还是恨他，恨到底。
-
-十二岁上，她爱过吉姆·皮克林（Jim Pickering），因为也是在没人理睬她的时候，他向她献殷勤。吉姆是个男人了；他十八岁，在一家十、二十、三十美分票价的戏园子里当催眠师，还写诗。街坊上的姑娘个个为他痴狂。他的殷勤满足了琼的虚荣心。亨雷迪先生（Mr. Henreddy）那股高人一等的脾气一阵阵发作，不许女儿同街坊的姑娘们玩，也不许加入她们的乐子——格蕾丝妈妈帮着他把这份孤高的做派贯彻到底——琼羡慕她们，便想法子挑起她们的醋意，好扳回一城。每天傍晚她坐在前廊上，听吉姆念诗。后来有一天，格蕾丝妈妈轻声笑着打趣，说她跟吉姆“有了意思”，臊得琼又羞又恶心，打那以后，只要他在跟前，她就躲开。
-
----
-
-===Original===
-But she had never before been troubled by thoughts of a man’s arms and lips. Her mind had never seemed to be connected with her body and it was strange and wonderful that a thought, a glance, could make a little shiver of delight run through her.
-
-The day June fell in love, Mother Grace was in the hospital. June had just received word from Mr. Henreddy that she had a little brother and that he hoped she was glad. She was glad, but not in the way he thought. Tension was relieved; a subject was no longer avoided in the house; Mother Grace would no longer look out of haunted eyes, and now she could wear some sensible clothes again instead of loose, unheard-of garments. And she wouldn’t walk around the house any more at night like a silent, dusky ghost.
-
-The baby—June couldn’t realize. She hadn’t seen him yet. And she had other things to think of. Something had just happened to her and she was not yet sure what it was. From all the novels she had read, she suspected that she had fallen in love. She had fallen in love at first sight even. It was a remarkable thing, a joyous thing, and in a peculiar way, she was happy. She was happy but she wanted to cry. And she was sure that she didn’t want to cry because of this new feeling, but because “Miserere” was being played on a hurdy-gurdy down the street. She always wanted to cry when she heard it.
-
-It had happened at two o’clock in the afternoon. June was sitting on the porch crocheting some wash rags for the family.
-
-===Chinese===
-可是，从一个男人的臂膀和嘴唇生出的念头，从前可从来没有搅扰过她。她的头脑从前仿佛同她的身子不相干似的，如今一个念头、一记眼风，就能让一阵快乐的轻颤窜遍全身——这又古怪，又奇妙。
-
-琼坠入情网的那一天，格蕾丝妈妈正住在医院里。琼刚收到亨雷迪先生的信，说她有了一个小弟弟，他希望她听了高兴。她是高兴的，只是不是他料想的那种高兴。绷紧的弦松了；家里有一桩话题再不用避着了；格蕾丝妈妈再不用一双惶惶的眼睛看人了，如今又能穿上些像样的衣裳，不必再穿那些宽松得没听说过的家伙。她夜里也不会再像一无声息、黑黢黢的幽灵似的，在屋子里走来走去了。
-
-那个婴儿——琼还认识不到。她还没见过他呢，她也有别的事要想。有件事刚刚在她身上发生，她还拿不准是什么。凭她读过的一切小说，她疑心自己是恋爱了。甚至还是一见钟情。这是桩了不得的事，桩欢喜的事，而且用一种古怪的方式，她是快活的。她快活，可她想哭。而且她拿得准，她想哭不是因为这份新感情，而是因为街那头的手摇风琴正奏着《怜悯经》（Miserere）。每逢听见它，她总想哭。
-
-事情发生在下午两点钟。琼坐在廊子上，给全家钩织洗脸巾。
-
-===Original===
-Half an hour before, she had found a four leaf clover—the first that she had ever seen. She was thrilled in a curious way by it. With the sweet superstition of adolescence, she felt that something was going to happen to her, and that something was not connected in any way with the new baby.
-
-The afternoon sun was filtering through the trees and the pavements were hot. There were some lilac bushes in the next yard and the fresh sweet smell swirled around her like a host of silent bees. She was stung with beauty.
-
-Suddenly she heard steps on the porch next door. She glanced up casually to find a pair of keen blue eyes looking at her. The house had been empty for a long while, and June knew that someone had moved in from down the street. This was the first she had seen of the new family. She had heard a baby crying, heard a woman’s voice sighing once in a while, “Oh Gawd” or “Oh that brat,” from the room which faced the Henreddy dining-room and opened on an air shaft and she heard a violin whining and exulting now and then, late in the afternoon.
-
-This man who caused such a shudder to shoot through her was Mr. Armand, as she found out afterward, who played in the symphony orchestra. Neighbors on the other side of the street knew him and his family because they had lived there for fifteen years. His wife had sung as a soloist before he married her, they said. He had fallen in love with her three summers before. She didn’t ever sing anymore. All she did was wheel the baby up and down the street and sew some tiny garments which were far too small for the child which she held in her arms. Mother Grace had seen her and said succinctly, “Another coming? Oh Lord, three small children in two adjoining houses!”
-
-===Chinese===
-半个钟头之前，她找到了一株四叶草——她见过的头一株。它让她生出一种奇异的激动。怀着青春期甜甜的迷信，她觉得有什么事要落到她头上了，而那件事同新生的婴儿毫不相干。
-
-午后的太阳筛过树影，人行道晒得发烫。隔壁院子里有几丛丁香，新鲜甜润的香气绕着她打旋，像一群无声的蜜蜂。她被美蜇了一下。
-
-忽然她听见隔壁廊子上有脚步声。她随随便便抬眼一望，正撞上一双锐利的蓝眼睛在瞧她。那栋房子空了许久，琼知道有人从街那头搬了进来。这家人她还是头一回见着。她听见过婴儿啼哭，听见过一个女人的声音不时叹气——“哎，老天爷”或是“哎，那小讨债鬼”——从那间正对亨雷迪家饭厅、开向通风井的屋子里传出来；她还在傍晚很晚的时候，不时听见一把小提琴呜咽着、欢唱着。
-
-这个让她浑身掠过一阵战栗的男人，是她后来才知道的，阿尔芒先生（Mr. Armand），在交响乐团里演奏。街对面的邻居认识他和他一家，因为他们在那边住了十五年。据说他妻子嫁他之前当过独唱演员。他是在三个夏天之前爱上她的。如今她再也不唱了。她成天做的事，就是推着婴儿在街上走来走去，缝些小衣裳——比起她怀里抱的那个孩子，那些衣裳小得远远穿不上。格蕾丝妈妈见过她，一针见血地说：“又有了？天哪，紧挨着的两栋房子，三个小娃娃！”
-
-===Original===
-The man stood there for a long moment, fumbling for a key and piercing June with his sharp eyes. His hair was cropped short and brushed straight off his forehead which was high on each side of his temples. His nose was long and sharp and his chin was square with a deep dimple in it and he kept it in the air as though he were laughing contemptuously at the whole world. He was well groomed and he held his shoulders haughtily, and June noticed afterward that he swaggered as he walked.
-
-She liked the interested look in his eyes; there was something personal about it that made her feel grown up. She felt her face flushing but she couldn’t turn away till he found the key and entered the house. Then she looked at her hands which were trembling in her lap and which had turned cold although she felt hot all over.
-
-June got up quickly and went into the house for her hat, throwing her crocheting on the dining-room table.
-
-“Where you going?” Adele asked. She was dusting the books on the open shelves and she looked worn and tired. “Let me come too, please, June,” and although her sister didn’t answer her, she flung the duster behind the door and came with her, hatless and with a smudge on her cheek.
-
-===Chinese===
-那男人在那里站了好一阵，摸索着找钥匙，一双锐利的眼睛把琼钉在原地。他的头发剪得短短的，从额前直直向后梳去，额角两边高高的。鼻子又长又尖，下巴方方的，中间一道深陷的酒涡，而他把下巴翘得高高的，仿佛正冷冷地讥笑整个世界。他衣饰整洁，肩膀傲然端着，琼后来还留意到，他走起路来大摇大摆。
-
-她喜欢他眼睛里那副兴致勃勃的注视；那里面有某种专对着她来的东西，让她觉得自己长大了。她感到脸上一阵发烧，却怎么也转不开眼，直到他摸出钥匙，进了屋。她这才低头看自己搁在膝上的那双手——手在抖，而且冰凉，尽管她浑身发着热。
-
-琼霍地站起身，进屋去拿帽子，把钩了一半的活计往饭桌上一扔。
-
-“上哪儿去？”阿黛尔（Adele）问。她正在给敞开式书架上的书掸灰，一脸倦怠。“带上我一块儿去，好么，琼。”姐姐虽没有答她，她还是把掸子往门后一扔，跟着来了——没戴帽子，腮帮上还蹭着一道灰。
-
-===Original===
-“I hate that house,” she said. “And I hate Mrs. Cummins.” Mrs. Cummins was temporary housekeeper during their mother’s absence. “And I hate to dust and wash dishes. I hate the new baby too. It only means that we’ll be tied down all afternoon so that we can’t run away together for picnics as we used to. We’ll always have him whimpering around. Do you remember how all day long the Weiss girls had to take care of their baby brother?”
-
-“And mother’ll be more cranky and particular about things and there’ll be more work around the house with a kid. Oh, damn!” She bit her lips to keep from crying.
-
-“Well,” she said at last with a resignation which seemed very sweet to June—“well, there’s one comfort. You and I’ll get noble, just like *Beulah*, wheeling a carriage up and down the street and walking the floor with him and taking care of him while he’s sick. Do you mind awfully having this baby come?”
-
-===Chinese===
-“我恨那栋房子，”她说。“我恨卡明斯太太（Mrs. Cummins）。”卡明斯太太是母亲不在家期间临时请的管家。“我恨掸灰，恨洗碗。我也恨那个新生的小子。他一来，无非是叫咱们整个下午拴在家，再不能像从前那样一块儿溜出去野餐。他还要整天黏在身边哼哼唧唧。你记不记得，韦斯家的姑娘们成天成天地看护她们的小弟弟？”
-
-“母亲的脾气也会更坏，事事更挑剔，家里添个孩子，活计还得更多。唉，该死！”她咬住嘴唇，免得哭出来。
-
-“唉，”她终于说道，那认命的口气在琼听来甜得很——“唉，也有一样安慰。你我也会变得高尚起来，就跟《比尤拉》（Beulah）里似的，推着婴儿车在街上走过来走过去，抱着他在屋里踱步，他病了咱们守着他。这个小的来了，你心里是不是烦得很？”
-
-===Original===
-“No!” June snapped at her, more from the intensity of emotion than from actual ill-temper. “That’s just one little worry.”
-
-“What’s the matter then?”
-
-“Everything.” And June began to run wildly through the short grass till she was completely out of breath and Adele gasped as she caught up.
-
-Arriving at the lake front, they clambered out on the breakwater which jutted like a pointed finger in the deadly calm water. Far out, on the very end, they sat among the rocks and listened to the water sobbing softly around the rotten wood. In a tiny patch of dirt which had settled there, a dandelion was growing, smiling up at the sky lonesomely. Its gay color stabbed the air. Every once in a while, a little wave leaped and sparkled with another splash of color which greeted the flower. A breeze sprang up as the sun settled on the skyline, and stirred the wisps of hair around their hot faces. It was like a caress and June thought of Mr. Armand’s long fingers.
-
-===Chinese===
-“不烦！”琼冲她嚷了一句，倒不是真发脾气，是感情太满了。“那不过是桩小小的烦恼。”
-
-“那你是怎么了？”
-
-“什么都烦。”琼说完就疯也似的在矮草地上跑起来，跑到上气不接下气，阿黛尔追上她时，也喘作一团。
-
-到了湖边，她们爬上防波堤——它像一根手指，直直戳向死寂的湖水。远远的，在堤的最尽头，她们坐在乱石间，听水在朽木四周轻轻地啜泣。在一小块沉积下来的泥土里，长着一株蒲公英，孤零零地仰着小脸朝天空微笑。它那欢快的颜色刺破了空气。隔不多时，一个小浪跳起来，闪出另一片色彩的泼溅，向那花儿致意。太阳落到天际线上时，一阵微风起了，撩动她们发烫的脸庞边丝丝的碎发。那像是一次爱抚，琼想起了阿尔芒先生修长的手指。
-
-===Original===
-“Why don’t you say something?” Adele burst in on her thoughts. “You haven’t spoken to me for days, and you’ve got that silent look I don’t like. What are you thinking about?”
-
-“I was thinking of the hate we have inside of us,” June lied. “You hate everything and so do I. I hate the springtime. It’s so restless and uncomfortable. You never want to do what you ought to be doing. You can’t sit still and read and if you have to dust a room or wash dishes you have an awful ache in your heart. I tell you I hate it.”
-
-But really June didn’t hate it. She loved to be bitten by fierce emotion. This steady restlessness had suddenly become a torment but she would not have given it up now that she knew what it was.
-
-They sat there for a long time, Adele pulling out a tattered copy of *Jane Eyre* from the blouse of her dress and devouring it with an absorbed expression on her lean little face.
-
-June stretched out on the rocks and let the wind kiss her lips and listened to the gurgling of the water around.
-
-It was twilight when they reached home.
-
-===Chinese===
-“你怎么不说话？”阿黛尔打断了她的思绪。“你几天没同我说话了，脸上带着那副我不爱看的沉默相。你在想什么？”
-
-“我在想咱们心里装的恨，”琼撒了个谎。“你恨一切，我也恨一切。我恨春天。它那么躁，那么不自在。你从不想做你该做的事。你坐不住，看不进书，要是非叫你掸屋子、洗碗，你心里就疼得厉害。我告诉你，我恨透它了。”
-
-其实琼并不恨它。她爱让凶猛的情感咬啮。这一份持续不断的躁动骤然成了苦刑，可如今既已知道它是什么，她断不肯撒手了。
-
-她们在那里坐了许久，阿黛尔从衣襟里掏出一本破烂的《简·爱》（Jane Eyre），瘦瘦的小脸上带着全神贯注的神情，狼吞虎咽地读。
-
-琼在岩石上舒展开身子，任风吻她的嘴唇，听四周的水汩汩作响。
-
-她们到家时，已是黄昏。
-
-===Original===
-June discovered before the week was over that Mr. Armand, during the spring and summer months, led band concerts in the park a block away from her home. All through the summer the year before, she used to lie in bed and thrill at the little wisps of melody that floated in on the fragrant night. Often she begged her mother to let her go. There was little enough melody in their regular and placid lives. Her existence for the last six years had been so calm and restrained that now some little thing like a strain of music, the glance of a man’s eye as he passed and the scent of a summer night aroused her strangely. There were no adventures to make her realize that life was joyful. When Adele and June were younger and their parents had been engrossed in making ends meet, there had been opportunities to run away and mingle with the crowds of children in playgrounds and play in the dirty streets with strange little girls and tell them wild, imaginative tales. Even the boys that June used to play with who now came to the house were distant and different. It was a humdrum life of lonesomeness and she was fifteen.
-
-Adele and June made up their minds that while Mother was in the hospital and Mr. Henreddy was working nights they would take advantage of the freedom and go to the concert. Adele was by nature more cautious and conscientious than June but she longed so to get away from the house that she was easily persuaded to do what she considered a wicked and thrilling thing.
-
-“Suppose the boys tell?” she whispered.
-
-“I know they won’t.” June was very confident of that. “I’ve got something on both of them, and they don’t dare. You didn’t know and you mustn’t tell, but Dan broke a window on the next block and got arrested for it. He made me promise not to tell, but I will if he starts snitching on us. And Dave is fighting—real prize fights—in the back room of the Emery Street saloon. Mother doesn’t know that either. One day he broke a thumb. I promised I wouldn’t tell her, so they won’t dare tell anything that we do.”
-
-===Chinese===
-不出一个礼拜，琼便发现，春夏两季，阿尔芒先生在离家一个街区远的公园里指挥露天乐队音乐会。前一年整个夏天，她常躺在床上，为芳香的夜里飘进来的几缕旋律而颤栗。她常常恳求母亲让她去。她们那种刻板平静的生活里，旋律本来就少得可怜。这六年她的日子过得如此安稳、如此收敛，以至于如今一点小小的事——一节乐曲、一个走过男人的一瞥、一个夏夜的气息——都会离奇地撩动她。没有奇遇让她明白生活是快乐的。阿黛尔和琼更小的时候，父母埋头挣钱、维持生计，她们还有机会溜出去，混进操场上一群群的孩子中间，在肮脏的街上同陌生的小姑娘玩，给她们讲天花乱坠的故事。连琼从前一起玩、如今上门来的那些男孩，也疏远、变样了。这是一种寂寞的、单调乏味的生活，而她十五岁。
-
-阿黛尔和琼打定了主意：趁母亲住院、亨雷迪先生上夜班的当口，占一占这份自由，去听一场音乐会。阿黛尔生性比琼谨慎、比琼有责任心，可她实在太想逃离那个家，所以一劝就通，去干那件她认定又罪过又刺激的事。
-
-“要是男孩们说出去呢？”她悄悄问。
-
-“我知道他们不敢。”琼对此满有把握。“他们俩的把柄都在我手里，量他们不敢。你原先不知道，也千万别说出去：丹（Dan）打破了下一个街区的窗户，为这个被抓过一回。他逼我发誓不说，可他要是敢告我们的状，我就说出去。还有大卫（Dave）在打拳——真刀真枪的职业拳——在埃默里街（Emery Street）酒馆的后屋里打。这件事母亲也不知道。有一天他还打断了一根拇指。我答应过她不说出去，所以他们也不敢讲我们干的任何事。”
-
-===Original===
-It had showered that afternoon, and all the park was cool and moist. People were hurrying to the concert to get seats. A slight breeze stirred the women’s clothes and wafted faint perfumes to June as the children passed them. Every now and then a little toad hopped across the path.
-
-“Everything smells so good!” and Adele sniffed ecstatically.
-
-They arrived at the concert ground early and found seats in the second row of the benches where they faced the bandmaster and could watch his every movement. They waited and waited. There was a continual babble of voices, but Adele and June were silent.
-
-Then Mr. Armand strode through the crowd, and there was a ripple of applause as he came which swelled and swelled. He was tall and lithe. June noticed again with a thrill the aggressive way he carried his shoulders.
-
-===Chinese===
-那天下午下过一场阵雨，整座公园又凉又湿。人们赶着去音乐会占座。微微的风掀动妇女们的衣裙，孩子们从身边跑过时，把淡淡的香气一阵阵送到琼的鼻端。时不时有一只小癞蛤蟆蹦过小路。
-
-“什么都这么香！”阿黛尔如醉如痴地嗅着。
-
-她们早早到了音乐会场，在长凳第二排寻到位子，正对着乐队指挥，他的一举一动都看得见。她们等啊，等啊。人声嗡嗡不断，阿黛尔和琼却沉默着。
-
-随后阿尔芒先生大步穿过人群，他一路走来，掌声的涟漪一浪高过一浪。他高挑而矫健。他肩膀那副咄咄逼人的架势，琼又怦然心动地注意到了。
-
-===Original===
-Adele nudged her sister as he passed. “He lives next door to us now,” she whispered. “I’ve seen him pass a couple of times. He knows father because he always speaks to him.”
-
-June kicked her under the bench to make her keep quiet. She was irritated that Adele should break the sensuous stillness that enveloped her and she was angry and jealous that her sister should have seen him more often than she. And it was then too, that he passed her seat, which was on the outside by the aisle, and his hand brushed hers. The contact made her catch her breath and an agreeable quiver came to her heart.
-
-For the rest of the evening June gazed at him with an intensity which he must have felt, she reasoned, because every now and then he’d look her way and smile. And all the while the spell grew and grew.
-
----
-
-===Chinese===
-他走过时，阿黛尔用胳膊肘碰了碰姐姐。“他如今就住在我们隔壁，”她悄声说。“我见过他几回。他认识爸爸，因为他回回都同爸爸打招呼。”
-
-琼在长凳底下踢了她一脚，叫她闭嘴。阿黛尔搅破了裹着她的那层官能的静谧，她心头火起；妹妹见他的次数竟比她还多，她又气又妒。也正在那时，他打她的座位边走过——她的座位在外侧靠过道——他的手擦到了她的手。这一触让她屏住了呼吸，一阵快意的震颤涌上心头。
-
-那晚余下的时光，琼目不转睛地望着他，那份专注，她推想，他一定感觉到了——因为他时不时朝她这边望过来，微微一笑。而那魔咒自始至终越结越深。
-
----
-
-===Original===
-A week later, Mother Grace came home from the hospital with a tiny atom in her arms which she put in a clothes basket on the floor. The family bulldog smelled at it for an instant and woofed joyously. The tip of his tongue stood out as though he would like to give it a mighty and slobbery kiss that would engulf it. But he looked at Mother and slunk away.
-
-Mother seemed tired. She showed no pride in her new possession. All day long she sat at the window with her brows puckered. Although Mr. Henreddy wanted her to go to bed, she stubbornly refused.
-
-A feeling of awe swept over June every time she looked at her mother. Once in a great while when she managed to play with any of the children in the neighborhood, she had caught fragments of conversation which recalled Sadie Spielberger and her revelations. Also, in the tenement on Twenty-second Street, Mrs. Cleary had had a baby and June remembered how she had hidden her head under the covers and strangled the sobs in her throat as sounds came down the airshaft.
-
-June wanted to question Mother Grace about it, but it took more courage than she possessed. It was only when the library grew dusky and the baby, whom father called “Glubb” was being nursed preparatory for bed that she could ask her—“Mother Grace, did it hurt?” and clutch her hand.
-
-===Chinese===
-一个礼拜后，格蕾丝妈妈从医院回了家，怀里抱着一个小不点儿，把他放在地板上的衣篮里。家里的斗牛犬过来嗅了一嗅，欢快地呜了一声。它的舌尖伸在外头，仿佛想给那小东西一个湿漉漉的大大的吻，大得能把他整个吞没。可它看了看母亲，灰溜溜地走开了。
-
-母亲显得疲惫。对这个新到手的小东西，她没有显出一点得意。她整天坐在窗前，眉头蹙着。亨雷迪先生要她上床歇着，她执意不肯。
-
-每回望着母亲，一种敬畏便掠过琼的心头。偶尔她设法同街坊的孩子玩上一玩时，也曾捕捉到谈话的碎片，叫她想起萨迪·施皮尔伯格（Sadie Spielberger）和她泄露的那些天机。还有，在二十二街的公寓楼里，克利里太太（Mrs. Cleary）生过一个孩子，琼记得，那些声音顺着通风井传下来时，她把头蒙在被子里，把喉咙里的呜咽硬生生掐死。
-
-琼想就这个问问格蕾丝妈妈，可那需要的胆量，比她的多。直到书房暗下来、父亲唤作“格拉布”（Glubb）的婴儿被喂着奶准备睡下的时候，她才能问出口——“格蕾丝妈妈，疼吗？”——一面攥紧她的手。
-
-===Original===
-“Who’s been saying things to you, or what have you been reading?” Her tone was brusque. “It was nothing much. Wore me out somewhat. Have you got the dishes washed?”
-
-The children had never known what it was to have Mother sick before, so her irritability, added to increased household duties made their lives seem dark. Adele and June used to cry in bed at night. June’s only relief during that long hard summer were the moments when her blood ran fire at Mr. Armand’s glance.
-
-She saw him three times a day regularly. At ten in the morning he left the house; at three in the afternoon he returned; at quarter of eight in the evening he left again for the concert.
-
-===Chinese===
-“是谁跟你嚼了舌头，还是你读了什么书？”她口气生硬。“没什么大不了的。就是把我累垮了些。碗洗好了没有？”
-
-孩子们从前从不知道母亲生病是什么滋味，于是她的烦躁，加上添了的家务，使他们的日子显得黑沉沉的。阿黛尔和琼常在夜里躺在床上哭。那个漫长难熬的夏天，琼唯一的宽解，就是阿尔芒先生的一瞥让她血里蹿火的那些时刻。
-
-她一天规规矩矩能见着他三回。早晨十点他出门；下午三点他回来；晚上七点三刻，他又出门去音乐会。
-
-===Original===
-All day she thought of him, and she found herself unconsciously imitating his walk, and when she caught herself at it, she felt a hot wave spread over her. Mother Grace used to say he swaggered and June would agree indifferently, although she became acutely self-conscious at the sound of his name. And because the neighbors talked about him behind his back, Mother Grace called him worthless too and said that he went around with other women. June didn’t blame him when she knew his wife.
-
-She was a tall woman—though he was taller—and her hair was shot with grey. The baby was two years old, and once when June and Adele were walking and wheeling Glubb and she passed, she turned to June and said, “Gawd, these brats make me tired.”
-
-In June’s heart she agreed with her, because she was hot and tired and unhappy. But she condemned her for saying what she did because she was his wife. She condemned her big floppy hat too, and her clothes were what Mother Grace called “in bad taste.”
-
----
-
-===Chinese===
-她整天想着他，发觉自己不知不觉学起他走路的样子，一旦察觉，一股热浪便漫上身来。格蕾丝妈妈常说他走路大摇大摆，琼总淡淡地附和，尽管一听到他的名字，她便浑身不自在起来。又因为邻居们背地里讲他，格蕾丝妈妈也说他不中用，说他同别的女人厮混。等琼见了他妻子，她就不怪他了。
-
-她是个高个子女人——虽说他比她还高——头发里已夹了灰白。那孩子两岁了；有一回琼和阿黛尔推着格拉布散步，她迎面走过，扭头对琼说：“老天爷，这些小讨债鬼真把我烦死了。”
-
-在琼心里，她是赞同她的，因为她又热、又累、又不快活。可她责怪她说出这样的话来，因为她是他的妻子。她连她那顶松垮垮的大帽子也一并责怪，她的衣裳，用格蕾丝妈妈的话说，“品味恶劣”。
-
----
-
-===Original===
-On some golden afternoons June saw Mr. Armand oftener. In the afternoon when he returned, sometimes he took the baby to the park with him and sauntered down the steps and past with his pugnacious chin in the air; and June would look at him defiantly, angry with him for the feelings he evoked, yet loving him all the while.
-
-On the days that he did not send her that sympathetic and exciting glance, she was miserable and sad and when she was alone at night, wallowed in melancholy.
-
-Being at the Tennysonian age, the lines kept coming to her, increasing her mood—
-
-> “Dear as remembered kisses after death
- 
-
- Or sweet as those by hopeless fancy feigned
-
- On lips that are for others—
-
- Deep as love, deep as first love,
-
- And wild with all regret…”
-
-===Chinese===
-在那些金子般的午后，琼见着阿尔芒先生的时候更多。下午他回来，有时带上婴儿一起去公园，闲闲地步下台阶、走过门前，好斗的下巴翘在半空；琼便挑衅地望着他，为他撩起的那种种感觉生他的气，却自始至终爱着他。
-
-赶上他没送来那含情又撩人的眼风的日子，她就愁苦悲哀，夜里独自一人时，便在忧郁里打滚。
-
-正当着丁尼生（Tennyson）诗行的年纪，那些句子源源涌上心头，把她的愁绪越添越浓——
-
-> “亲爱，如死后犹被记起的吻，
- 
-
- 又甜蜜，如无望的遐想所虚构、
-
- 印在属于他人的唇上的那些——
-
- 深如爱，深如初恋，
-
- 带着全部的悔恨而狂野……”
-
-===Original===
-One violet evening his baby was ill. From June’s dusky seat on the porch she could see him pacing up and down the path in front of the house. Every now and then when the baby began to moan, he bent his head and a soft murmur reached her.
-
-It was only occasionally that he played the violin at home and because of this, she had a queer feeling that what he played was for her. Sometimes for a breathless hour or so, she could hear wild, quivering notes that ate her heart out.
-
-He must have seen the worship in her eyes, but she did not mind. She wanted him to know, though she concealed from everyone else how she adored him. She never imagined herself speaking to him, holding a casual, conventional conversation before the house about the babies, the weather or the last concert. But adventures crowded into her mind; his baby toddling out into the street, an automobile swiftly upon it, and June rushing out to save it just in time, but at the cost of her own life. Of course this didn’t happen while Mr. Armand was away. It happened when he could only rush forward, too late to save his child—that June had already done—but in time to hold her in his arms while she died.
-
-===Chinese===
-一个紫罗兰色的黄昏，他的婴儿病了。琼坐在昏暗的廊子上，看得见他在屋前小径上来回踱步。婴儿一开始呻吟，他就低下头去，一阵低低的呢喃便传到她耳边。
-
-他只是偶尔在家拉小提琴，正因为稀罕，她有一种古怪的感觉：他拉的，是为她而拉的。有时约莫一个令人屏息的钟头，她听得见那些狂乱、颤抖的音符，把她的心一点点啃空。
-
-他必定看见了她眼中的崇拜，可她并不在意。她要他知道——尽管她对其他所有人遮掩着自己怎样倾慕他。她从没想象过自己同他说话，在屋前就着婴儿、天气或上一次音乐会，来一场随随便便的客套寒暄。可种种奇遇挤满了她的脑海：他的婴儿摇摇晃晃走上街，一辆汽车疾驰而来，琼飞奔出去，恰恰赶上救下孩子，代价是自己的性命。这自然不能发生在阿尔芒先生外出的时候。它得发生在这样一个当口：他只能冲上前去，救孩子已经太迟——那一手琼已经做完了——却还来得及在她咽气之前，把她抱进怀里。
-
-===Original===
-There was also the adventure of his wife disappearing with another man and the baby falling ill and June being called in to nurse it back to health and thereby gaining Mr. Armand’s love.
-
-When she realized her thoughts, the absurdity of them rushed over her so that she blushed with shame. Such situations were crude and melodramatic.
-
-The summer faded away; autumn came and with it long walks, sweet-smelling days in the park with Glubb. There were fires from faded leaves on every street and the delicate spirals of smoke were a melancholy incense. The sweet clover in the fields down by the lake where June walked made the air heavy. The soft waves whispered at the breakwater all the day long.
-
-===Chinese===
-还有那样一段奇遇：他妻子同另一个男人跑了，婴儿病倒，琼被请去护理，把他护理痊愈，也因此赢得了阿尔芒先生的爱。
-
-待她省悟过来自己在想些什么，那荒唐劲儿涌上来，臊得她满脸通红。这样的局面，又粗俗，又像闹剧。
-
-夏天淡去了；秋天来了，随之而来的有长长的散步，有同格拉布一起在公园里度过的芳香的日子。每条街上都有烧枯叶的火堆，细细袅袅的烟螺，是一炷忧郁的香。湖边田野里的草木犀——琼常在那里走——把空气熏得沉沉的。柔软的浪整日在防波堤边低语。
-
-===Original===
-But with the late autumn, school came again and band concerts ceased and she no longer saw Mr. Armand. The sky was muddy, there was no brightness in it. Music had fled with all the little breezes that aroused the soft emotions in her heart.
-
-Long hours of study, the constant struggle in the family, housework and the baby occupied her time and her imagination. There was no more romance.
-
-===Chinese===
-可是到了深秋，学校又开了学，露天音乐会停了，她再也见不着阿尔芒先生。天空浑浊，里头没有一点亮色。音乐同那些撩动她心头柔情的微风，一道逃走了。
-
-长长时辰的学习、家里无休无止的争斗、家务和婴儿，占满了她的时间，也占满了她的想象。再没有罗曼史了。
-
-### III / 三
-
-===Original===
-It was a gloomy Sunday. The Henreddy family had just finished dinner and Sunday dinner was a dark spot in the uniformly grey week. Mr. Henreddy must hate his children, June often thought. As long as she could remember, the only time they ever sat at the table with him was on Sunday at the midday meal. Even when the boys had started to work nights as telegraphers, getting up at ten when he also arose, he would not eat breakfast with them but insisted that Mother Grace serve his meals separately. He wished, twenty meals a week, to eat with Mother Grace alone. If he wanted to read in the parlor, he sent his sons and daughters into the dining-room, although they were no longer prattling children. It didn’t matter if the dining-room fire was out and the room cold and draughty. They had to allow him “to read in peace.”
-
-Sunday noon, however, he insisted on a family meal. No engagement was important enough to keep anyone away. It was a solemn institution in the family life.
-
-None spoke; all ate in gloomy silence. They could hear each other swallow and the strain to eat quietly was so great that by the time the dessert was brought on, appetites had fled.
-
-===Chinese===
-那是一个阴沉沉的星期天。亨雷迪一家刚吃过正餐，而星期天的正餐，是通体灰蒙蒙的一星期里的一块黑斑。亨雷迪先生准是恨他的孩子们，琼常这样想。打她记事起，他们同他一起上桌吃饭，只有星期天这顿午饭。即便后来男孩子们夜里当上了报务员，上午十点才起——他也正那个时候起身——他也不肯同他们一起吃早饭，还非要格蕾丝妈妈把他的饭食单独伺候。一星期二十顿饭，他只想同格蕾丝妈妈两个人吃。他要想在客厅里读书，就把儿子女儿统统打发进饭厅，哪怕他们早已不是牙牙学语的小孩子。饭厅的炉火灭了、屋子又冷又灌风，都不要紧。他们得由着他“清清静静地读书”。
-
-然而一到星期天正午，他偏要全家聚餐。什么约会都重要不过它，谁也不许缺席。这是家庭生活里一项庄严的典制。
-
-谁也不开口，全都阴沉沉地闷头吃。彼此咽东西的声响都听得见；安安静静吃饭的那份紧张劲儿实在太大，等甜点端上桌，胃口早逃得无影无踪了。
-
-===Original===
-June used to sit and look at her father eating in this curious, abject way and feel sorry for him. Did he feel as shy and embarrassed and miserable as they did? She was sure of it, and her self-consciousness and resultant anger relaxed and she gulped less. At moments like these she felt a curious sympathy for him. She suddenly realized that she and her father looked very much alike﻿—their eyes and the shape of their mouths. The same blood ran in their veins and probably the same feelings in their hearts.
-
-All father wanted was mother, and here was a group of children sitting around the table, restrained and uncomfortable. Where did they all come from? They were his. Well, he had performed a family duty by dining with them on Sunday﻿ ﻿… His meals for a week hence would be with mother﻿ ﻿… Damn it! He always wanted to be alone with her, and here were five children come between them﻿ ﻿…
-
-These, it seemed to June, must have been his thoughts.
-
----
-
-===Chinese===
-琼常常坐在那儿，瞧着父亲这么一副古怪、狼狈相地吃着，心里替他难受。他是不是也同他们一样，又怯生、又尴尬、又苦不堪言呢？她断定是的，于是她的忸怩和随之而来的火气松了下来，吞咽也轻缓了。每逢这样的时刻，她对他生出一种说不清的怜惜。她忽然明白过来：她同父亲生得多么相像——那双眼睛，还有嘴的形状。一样的血在两人血管里流，心里流着的，多半也是一样的感情。
-
-父亲要的只是母亲，可桌子四周偏偏围了一圈孩子，个个拘谨，个个不自在。这一群孩子都是从哪儿来的？是他的呀。好吧，星期天同他们吃顿饭，家庭义务算是尽到了……往后一星期的饭，又是同母亲两个人吃了……该死！他一心想同她单独在一块儿，偏偏有五个孩子横在中间……
-
-这些，琼想，想必就是他心里转的念头。
-
----
-
-===Original===
-Adele and June found it an unpleasant duty after dinner to wash the dishes. They could not sing while they worked as they usually did, because Mr. Henreddy would send Mother Grace out to silence them.
-
-While Adele cleared the table, June piled the dishes in neat stacks in the kitchen. And sometimes they forgot to maintain their enforced silence and as soon as the doors were closed between the two rooms, they burst into soft song.
-
-One hymn was June’s favorite:
-
-> “In that cou-untry﻿—
- 
-
- To which I jour-er-ny
- 
-
- My Redeemer, my Redeemer
- 
-
- Is its King.
- 
-
- There is no sorrow
- 
-
- Nor any si-ighing
- 
-
- Nor any tears there,
- 
-
- Nor any cry-y-ing.
- 
-
- I’m a pilgrim,
- 
-
- I’m a stra-anger,
- 
-
- I can tarry, I can tarry
- 
-
- But an hour.”
-
-===Chinese===
-饭后洗碗，是阿黛尔和琼的一桩苦差。干活时不能像平常那样唱歌，因为亨雷迪先生会打发格蕾丝妈妈出来叫她们闭嘴。
-
-阿黛尔收拾饭桌，琼把碗碟在厨房里码成整整齐齐的一摞摞。有时她们忘了维持那份强加的沉默，两屋之间的门一关上，便轻轻柔柔地唱开了。
-
-有一首圣歌是琼的心爱：
-
-> “在那个国——度——
- 
-
- 我一路旅——行
- 
-
- 我的救赎主，我的救赎主
- 
-
- 在那里为王。
- 
-
- 那里没有忧伤
- 
-
- 也没有叹——息
- 
-
- 没有眼泪，
- 
-
- 也没有哭——泣。
- 
-
- 我是客旅，
- 
-
- 我是异——乡人，
- 
-
- 我能停留，我只能停留
- 
-
- 一个时辰。”
-
-===Original===
-“Huh,” Adele said. “Feeling religious?”
-
-“Is that a nice way to talk?”
-
-“Just because you went to church this morning, you get holy!”
-
-> “Jesus, Lover of my soul,
- 
-
- Let me to Thy bosom fly﻿—”
-
-“Hypercrite! Singing songs like that when you’re in love with a married man.” It seemed Adele had been reading her sister’s diary.
-
-“You’re a liar,” June told her trembling.
-
-“ ‘He who calleth his brother or sister a fool or a liar is in danger of hell fire.’ ” It was her turn.
-
-“Now don’t *you* get holy. Besides you’re quoting wrong.”
-
-“I’m not trying to be holy. You’re the one. You’re always pretending to mother that you’ve got religion. You’re always spouting the Bible to the boys and me. I don’t pretend to be religious the way you do.” All this with a self-righteous air, in spite of which June felt that she was right.
-
----
-
-===Chinese===
-“哼，”阿黛尔说。“虔诚劲儿上来了？”
-
-“你这话像话吗？”
-
-“不就是今儿早上去了趟教堂，就圣洁起来了！”
-
-> “耶稣，我灵魂的爱人，
- 
-
- 容我飞向你怀中——”
-
-“伪君子！跟有妇之夫谈着恋爱，还唱这种歌。”看来阿黛尔偷看过姐姐的日记。
-
-“你胡说，”琼对她说，声音发颤。
-
-“‘凡骂弟兄或姊妹是傻瓜、是骗子的，难免地狱的火。’”这回可轮到她了。
-
-“这会儿倒别轮到你装圣洁。再说，你引也引错了。”
-
-“我才没想装圣洁。装的是你。你总在妈妈面前装作信了教，总对男孩子们和我大段大段掉圣经书袋。我可不像你那样假装虔诚。”这一番话说得一脸自以为是的神气，尽管如此，琼心里还是觉得她说得对。
-
----
-
-===Original===
-After that fervent summer, fall had come drearily. Lessons were dull and unprofitable, and although for a time the Virgil class was made interesting by a boy in the next row whose Irish eyes were blue-lidded and strangely appealing, that charm faded soon. For he came to school one day with his hair cut too short and the visible scalp offset the appeal of his eyelids.
-
-There were no teachers offering opportunities for distant worship and, at first, no girl in the class sufficiently attractive to write notes to.
-
-Then a new boy appeared in the choir of the little church and offered a sufficient reason for being baptized and confirmed, taking communion and attending church regularly.
-
-===Chinese===
-那个炽热的夏天过后，秋天凄凄凉凉地来了。功课又乏味又无益。维吉尔（Virgil）课有一阵子倒因为邻排一个男孩子而有了趣味——他那爱尔兰人的眼睛，眼皮泛蓝，出奇地动人——可这点魅力不久就褪了。因为有一天他来上学，头发剪得太短，露出的头皮把眼皮那点动人处抵消掉了。
-
-再没有哪位教师提供让人远远倾慕的机会了，起初班里也没有哪个姑娘俊得叫人想给她写纸条。
-
-后来，小教堂的唱诗班里出现了一个新男孩，为受洗、行坚信礼、领圣餐、按时上教堂提供了一个充足的理由。
-
-===Original===
-It was a fragile and ephemeral attachment, hardly enduring till Monday morning. But part of its charm lay in its contrast to the fervid emotions of the summer, and the boy’s ascetic and rather tubercular face gave to the music a sad charm.
-
-June read the Bible with interest, but exaltation was obtained only through the sermons of Wesley and the little books of Jonathan Edwards and Thomas á Kempis. The Church of England prayer book had a quaintness and beauty about it. Diligent translation of a Greek New Testament, attractively dog-eared and ancient (one hundred and fifty years old) and picked up in a secondhand bookshop for ten cents, served, if not to increase her religious zeal, to gain for her a high mark in Greek for the term.
-
----
-
-===Chinese===
-这是一段脆弱而朝生暮死的依恋，几乎没能挨到星期一早上。可它的魅力，一部分恰恰在于同夏天那阵炽烈情感的对照，况且那男孩一副苦行相、略带痨病气的脸，给音乐平添了一种哀愁的风致。
-
-琼读圣经读得津津有味，可昂扬的意气，只有从韦斯利（Wesley）的讲道集和乔纳森·爱德华兹（Jonathan Edwards）、托马斯·厄·肯培（Thomas à Kempis）的小册子里才能获得。英国国教的祈祷书自有一种古雅的美。再就是勤勤恳恳地翻译一部希腊文新约——卷角斑斑、古旧得可爱（已经一百五十岁了），从旧书店一毛钱淘来的——即便没能增添她的宗教热忱，也替她挣来了这学期的希腊文高分。
-
----
-
-===Original===
-Then came Henrietta, June’s first intimate friend. Her sincere and wholesomely cheerful piety gave a vigor to religion which it had lacked before, and also provided reasons for scrubbing the bathroom, say, Wednesday instead of putting it off till Thursday; reasons for not slapping Adele; reasons for looking for happiness in life instead of rebelling against it.
-
-Though it is true Henrietta’s attitude toward life was self-conscious and she dramatized her sins and her virtues, her emotions were far more healthy than those of June. Her mother and two older sisters shared her religious convictions. They went to church together, sang hymns together, visited hospitals, and strove to outdo each other in self-sacrifice to help needy neighbors and friends.
-
-On the other hand, June’s family, although really no more self-centered than Henrietta’s, was entirely worldly.
-
-===Chinese===
-接着来了亨利埃塔（Henrietta），琼第一个知心朋友。她那份真诚而健全明快的虔敬，给了宗教一种从前没有的生气，还提供了种种理由：比如把刷洗浴室挪到星期三，不再拖到星期四；不打阿黛尔耳光；在生活里寻找幸福，而不是同生活怄气。
-
-虽说亨利埃塔对生活的态度确实带着自觉的做戏气，她把自己的罪和德行都戏剧化了，她的感情却比琼的健康得多。她的母亲和两个姐姐同她信着一样的教。她们一起上教堂，一起唱圣歌，一起去探访医院，还争相牺牲自己，去帮助穷困的邻人和朋友，唯恐落在人后。
-
-反观琼的家，虽说实际上并不比亨利埃塔家更自私自利，却彻头彻尾是世俗的。
-
-===Original===
-On three occasions, to June’s remembrance and to her mother’s despair, Mr. Henreddy had brought home friends who needed help﻿—once a broken-down newspaper man, then an actor and his wife, and finally one poor wreck who had just served a few years in the penitentiary (for being a “promoter” June gathered) and kept them for visits of weeks at a time.
-
-Mother Grace, in spite of occasional bitter asides to June that charity began at home and that she was tired of skimping and saving and going without things﻿—always kept her delightful air of pleased hostess.
-
-Mr. Henreddy and Mother Grace had no Christ-like attitude about such things. One came across an old friend, or a friend of an old friend in distress, and it was a matter of course to help him out.
-
-June had little consciousness either of these guests of her parents’ magnanimity. They ate their meals with Mr. Henreddy and Mother Grace and were away all day just as Mr. Henreddy was. They were looking for “openings.”
-
-===Chinese===
-有三回——琼记得真切，她母亲却为之绝望——亨雷迪先生把需要帮扶的朋友带回家来：一回是个潦倒的报人，一回是个演员和他的妻子，末一回是个可怜的落魄鬼，刚在监狱里蹲了几年出来（琼揣想，是当“发起人”栽的跟头），而且一住就是好几个星期。
-
-格蕾丝妈妈尽管偶尔向琼刻薄地嘀咕，说仁爱先从自家做起，说省吃俭用、缺这少那的日子她过腻了——却始终保持着那副快快活活、殷勤待客的女主人气派。
-
-对这类事情，亨雷迪先生和格蕾丝妈妈并没有什么效法基督的态度。碰上个老朋友，或是老朋友的朋友遭了难，拉人家一把，原是天经地义的事。
-
-这些客人也罢，父母的宽宏大量也罢，琼都没有多少体会。他们同亨雷迪先生和格蕾丝妈妈一处用饭，白天整日外出，同亨雷迪先生一样。他们在找“门路”。
-
-===Original===
-So naturally June’s religion took a morbid and secretive tinge. Because of it she was scoffed at by her brothers and Adele. Mother Grace had no sympathy with churchgoing, regarding it as an easy way of avoiding the elaborate preparation of the formal Sunday meal, and rather a disagreeable pose on the part of June. Of course it was a pose. June would admit it. But didn’t everyone have poses, and why was one more objectionable than another?
-
-There was another aspect of her religion which June caught a glimpse of once after long and consecutive thought on the subject. She had been reading of early Christian saints and took note of the fact that most of them indulged in trances. Not that she put it that way. It was hours of meditation, fasting, prayer and vigil, on which emphasis was laid, not only in the lives of the saints, but in the exhortations of á Kempis, and Wesley. And it occurred to June that some English poet had tried to induce the same ecstasy, according to some essay she had read, by sitting on a hilltop and trying either to think of nothing or to concentrate on a bluebell (she could not remember which). But she did remember that the poet quoted Indian philosophers as inspiration to his endeavor. Further reading discovered to her sages sitting on the banks of streams, grass growing from their toes, baked and wedged and stiffened into a perpetual pose, by the sun, the wind and the rain.
-
-(With no early knowledge of Indian philosophers, had not June and Adele tried to outdo each other in seeing who could pray the longest, and had not stubbornness and cramp given way to a drowsy pleasure and feeling of blessedness﻿—which was dispelled when they awoke hours later still and cold?)
-
-It was after long ruminations to the above effect that June, startled, had a sudden thought, as she lay in bed one night.
-
-===Chinese===
-于是乎，琼的宗教自然而然染上了一层病态的、偷偷摸摸的色彩。为这个，她挨兄弟们和阿黛尔的嘲笑。格蕾丝妈妈对上教堂毫无同情，认定那不过是躲开星期天正餐那套繁复准备的好法子，也是琼一种相当讨嫌的做派。当然是做派。琼也肯承认。可谁没有几分做派呢，凭什么这一种就比那一种更招人嫌？
-
-她的宗教还有另一副面目，是琼就这个问题连日苦想之后，有一回瞥见的。她那时读的是早期基督教圣徒的行传，注意到一个事实：他们大多耽于出神之境。她自己自然不这么说。人家强调的是经年累月的冥想、斋戒、祈祷和守夜——不但在圣徒行传里，在厄·肯培和韦斯利的劝勉文里也是。琼又想起，照她读过的一篇文章说，有位英国诗人为了唤起同样的狂喜，坐在山顶上，尽力什么也不想，或者专心致志想一朵风铃草（是哪一样，她记不清了）。可她记得分明，那诗人引印度哲人作自己这番努力的激励。再往下读，她又读到一些圣哲坐在河岸边，脚趾头里长出了草，被太阳、风和雨烘烤楔入，僵成了永久的姿势。
-
-（那时还全然不知道有印度哲人这回事，可琼和阿黛尔不也曾比赛过谁祷告得长久？那股倔劲儿和腿脚的酸麻，不也曾让位给一种昏昏欲睡的快意和蒙福之感么——只消几个钟头后一觉醒来，人还又僵又冷，那福感便散了？）
-
-一天夜里躺在床上，顺着这个路子反刍了许久，琼忽然一惊，冒出一个念头来。
-
-===Original===
-“It’s all because we are too small to know how to be happy. Some people take whiskey to be happy﻿—father usually has the smell of it about him, and then there are Mother Grace’s highballs when she’s feeling low. It’s because they want to escape from reality. Religion, or whiskey, or dope﻿ ﻿…
-
-“I suppose I’m always worrying about my unhappiness because I’m introspective.” (It was a new word to June and she liked it.) “To be happy you’ve got to be retrospective and quit worrying about your relation to things.
-
-“Somehow, I believe that Fabre is happy.” With this sudden leap from the general to the specific, she fell asleep.
-
-And then, with the coming of Henrietta, she forgot about her conclusions, and religion became more of a pose than ever.
-
----
-
-===Chinese===
-“这全是因为我们太渺小，还不知道怎样快活。有些人靠威士忌求快活——爸爸身上通常就带着那股气味，还有格蕾丝妈妈心绪低落时喝的海波酒。那是因为他们想逃避现实。宗教也罢，威士忌也罢，麻醉品也罢……
-
-“我想，我之所以总为自己的不快活发愁，就因为我好内省。”（“内省”对琼是个新词，她喜欢它。）“要快活，就得往后看，别再操心自己同万事万物的关系。
-
-“不知怎么，我相信法布尔是快活的。”念头这样从大道理猛地一跳，跳到一个具体的人身上，她睡着了。
-
-随后，亨利埃塔来了，她把这些结论忘了个干净，宗教变得比先前更像做戏了。
-
----
-
-===Original===
-That Sunday afternoon, by the time the dishes were washed and dried and put away, and Adele had brushed out the dining-room to equalize her share of the work with that of June who had the pots and pans to wash and dry, June was looking forward with pleasurable anticipation to her Sunday religious letter to Henrietta which the two girls had pledged themselves to write.
-
-She had forgotten about Adele and her accusations and smooth sounding phrases were rolling in the mind when Adele burst out.
-
-“I don’t care, I want some fudge! Mother Grace always makes the Sunday desserts for father, regardless of what *we* like, so I don’t see why we can’t make fudge.”
-
-“If we ask her, she’ll just say no. She can’t say yes in front of father. He’d just begin to talk about pampering.”
-
-===Chinese===
-那个星期天下午，等到碗碟洗好、擦干、归了位，阿黛尔也把饭厅打扫干净——好同琼均摊活计，琼负责的是洗刷擦干锅锅罐罐——琼便怀着甜滋滋的期待，盼着写她给亨利埃塔的星期天宗教信，这是两个姑娘约定彼此要写的。
-
-她把阿黛尔、把她的那些指责忘在了脑后，心里正滚动着一句句圆润动听的话，阿黛尔突然发作了。
-
-“我不管，我要吃法奇糖（fudge）！格蕾丝妈妈做星期天的甜点，永远是照爸爸的口味，从来不管我们爱吃什么，那我就不明白，为什么咱们不能自己做点法奇糖。”
-
-“要是去问她，她只会说不成。当着爸爸的面，她说不出成。他立刻就要谈娇惯了。”
-
-===Original===
-June finished the last pan and stood considering. Fudge was extremely desirable that stormy afternoon.
-
-“There’s two doors in between the kitchen and the library, so I don’t see how she can smell it,” she declared. “Let’s make it anyway!”
-
-With great daring, they started to make the candy, extravagantly using two cups of sugar. This was one of the periods of skimp and save in the Henreddy household. After it had boiled for a few minutes, and the smell began to permeate the house and fill the girls with apprehension, Mother Grace came out, clad in the loose, yet tidy negligee which she affected around the house, and asked them coldly what they were doing. She seemed, on Sundays and the mornings Mr. Henreddy was home, infected by his formal attitude towards his offspring; or perhaps she was afraid of incurring his wrath against her and them, by her usual show of affection. (For instance, if she drew Dan’s bath for him in the morning, she was accused of spoiling her son, and Dan, in turn, was accused of being spoiled and selfish).
-
-===Chinese===
-琼洗完最后一只锅，站在那里盘算。那个风雨交加的下午，法奇糖实在馋人。
-
-“厨房和书房中间隔着两道门呢，我不明白她怎么会闻得见，”她宣布道。“不管它，做！”
-
-两人壮起大胆子动起手来熬糖，大手大脚下了两杯糖。这正是亨雷迪家克扣节省的一个时期。糖浆滚了几分钟，香味开始在屋子里弥漫，叫两个姑娘心里发慌，格蕾丝妈妈出来了——身上穿着她居家偏爱的那件宽松而齐整的晨衣——冷冷地问她们在干什么。每逢星期天，或是亨雷迪先生上午在家的日子，她仿佛就被他对儿女的那副端架子作风感染了；又或许是怕自己平日那些亲热的表示，惹得他把火气发到她和孩子们头上。（比方说，她要是早上替丹放好洗澡水，就要落个惯儿子的罪名，而丹呢，回过头来又要挨一顿被惯坏了、自私自利的数落。）
-
-===Original===
-“Making fudge,” June answered her, rather brazenly, considering her usual Sunday piety. “We didn’t like the dessert we had for dinner anyway, and we wanted something sweet.”
-
-Mother Grace surveyed them with the stony look of displeasure in her eyes which the girls detested. “You can stop making that candy right now and go upstairs to your room.” And with that she sailed away, leaving a faint odor of lavender and violets behind her.
-
-Adele and June looked at each other blankly. Whenever things went smoothly in the house they were inclined to quarrel. But whenever Mother Grace leagued herself against them on the side of Mr. Henreddy they immediately were drawn together.
-
-As soon as she left the room, they took as much of the soft candy as they could carry on a plate and went upstairs.
-
-===Chinese===
-“做法奇糖，”琼答道，就她平日星期天的虔诚而论，这答话相当放肆。“反正午饭那道甜点我们不爱吃，我们想要点甜的东西。”
-
-格蕾丝妈妈拿眼睛打量她们，目光里含着两个姑娘最厌恶的那种铁石般的不悦。“你们马上停了那锅糖，上楼回自己屋里去。”说罢她翩然而去，身后留下一缕淡淡的薰衣草和紫罗兰的香气。
-
-阿黛尔和琼面面相觑。家里诸事顺遂的时候，她们俩动不动就拌嘴。可只要格蕾丝妈妈同亨雷迪先生联成一气对付她们，两人立刻就抱作一团。
-
-她一出了屋，两人就往盘子里盛了满满一层软糖，能端多少端多少，端上楼去了。
-
-===Original===
-The grate fire was burning downstairs, and it was warm and cozy there. The bedroom was cold and there was nothing to read but the Bible. The soft candy would have been good and comforting if Mother Grace had allowed them to finish it. June’s writing materials were in the room, however, and her diary in which she had continued to write all winter.
-
-Curling up in her bathrobe by the window, she began her letter to Henrietta. Adele took the Bible and the plate of fudge and crouched against the pillows on the bed.
-
-“We went to the amusement park Friday after school,” the letter began, “and Adele and I went on every ride. We each had fifty cents and it was with regret that I saw the money go. It seemed a shameless waste, but then I realized that there was more for God’s children and it will come to them when they need it. ‘Be careful for nothing.’ ‘Take no thought for the morrow.’ So I just spent it with the others and enjoyed myself very much. Today Dan gave me fifty cents to go downtown with. I shall go to the library and the secondhand bookstore, some day next week after school.
-
-===Chinese===
-楼下壁炉里的火正旺，那儿又暖和又安适。卧室里冷冰冰的，除了圣经没有别的可读。倘若格蕾丝妈妈容她们把糖熬完，那软糖本该又香甜又慰帖。好在琼的纸笔就在屋里，还有她写了一冬天的日记本。
-
-她裹着晨衣蜷在窗前，动手给亨利埃塔写信。阿黛尔拿了圣经和那盘法奇糖，缩到床上的枕头堆里。
-
-“星期五放学以后，我们去了游乐园，”信是这样开头的，“阿黛尔和我每一样游艺都坐了个遍。我们每人带着五毛钱，眼看钱花出去，我心里怪舍不得的。这仿佛是无耻的浪费，可后来我想明白了：上帝的儿女还会有的，等他们需要的时候，自会来到他们手里。‘应当一无挂虑。’‘不要为明天忧虑。’于是我就同大家一块儿把钱花了，玩得非常痛快。今天丹给了我五毛钱进城用。下星期哪天放了学，我要去图书馆和旧书店。
-
-===Original===
-“Yesterday afternoon I rode home on the lake boat from downtown and afterwards had to take the baby to the park. Glubb was sweet and good and the sky was dark, deep blue, all flecked with purplish clouds. The trees were rustling and the sun flickered on my book. I was happy, but not in the right way. I did not have the spiritual happiness that I crave, only a wicked thrilly feeling at my heart﻿ ﻿…
-
-“But I couldn’t give way to my sinful thoughts because Glubb yelled for candy, soda, sandwich, and to see the animals and my thoughts were taken away from myself. It’s a good thing. Such a foolish unhappiness and such foolish pining. I forgot all about ‘Bog’s silent messengers, the winged thoughts of love,’ and just wanted to think of my troubles. How weak I am! My pride forbids me to write this and to put it down on paper makes me blush, but all the old love comes back to me. It is a lust of the flesh and I know that unless I forsake all sin, I will not gain the kingdom of heaven.”
-
-(June had confessed her summer passion to her friend and was the recipient of similar confidences.)
-
-===Chinese===
-“昨天下午我从城里搭湖上轮船回家，随后又得带宝宝上公园去。格拉布乖得很，天色是深浓的蓝，布满泛紫的云朵。树沙沙作响，太阳在我的书页上闪烁。我很快活，可快活得不对头。我没有那种我渴求的灵里的福乐，只有一种邪乎的、颤巍巍的滋味在心头……
-
-“可我没法儿沉溺进那些罪的念头里去，因为格拉布嚷着要糖、要汽水、要三明治、要看动物，我的心思便从自己身上给引开了。这是好事。这么傻的不快活，这么傻的顾影自怜。我把‘上帝那些沉默的信使、生着翅膀的爱之思绪’忘了个干净，一心只想自己的烦恼。我多么软弱呀！我的自尊不许我写下这些，落到纸面叫我脸红，可旧日的爱恋又一齐涌上心头。这是肉体的情欲，我知道，我若不舍弃一切的罪，就不能进上帝的国。”
-
-（琼已向她的朋友吐露过那个夏天的痴情，也同样领受过对方的秘密。）
-
-===Original===
-“Adele and I have been following an exciting serial in the movies and father usually lets us go on Sunday afternoon, but not any other time during the week. My ideas have changed about Sunday. I have learned that it is rather hypocritical to be so strict on the Sabbath and not on every other day. Every day belongs to God and every day we are to serve him, doing his pleasure. And as ‘every good thing is prepared for them that love God’ and my moving pictures are a good thing, if you stop to think of the educational advantages of them, therefore I can see no wrong in going to the show and pleasing Adele (for she cannot go alone) and incidentally myself.
-
-“This afternoon it took two hours to do the dishes and now that they’re done I suppose I’ll have to take the baby for a long walk in the park. How I love the park in winter! So solitary and awful in the truest meaning of the word. God is there. Of course He is everywhere, but under the trees and looking over the wide expanse of lake, He communicates himself to me and fills me with a deep quiet peace. I need those hours alone in the afternoon with Glubb, and I feel as though the troubles of life are lifted until I return to the house and it comes back to me.
-
-“Maybe if I stayed out more and kept away from the books I am reading this restlessness would pass. Last night I sat up late over Dostoevsky and today my soul is like lead. During the last few weeks I’ve read all of Ibsen but he doesn’t make me sad. His plays are less depressing and the unhappiness that comes afterward is nothing more than a pleasant melancholy.
-
-“I am sitting in my bedroom in my comfortable chair by the window. The wind is cold and seeps in through the glass so that I have to wrap my bathrobe about me while I write. I should be reading my Bible because it is Sunday afternoon, but I don’t want to. I’d rather write. I’m still in Acts. I never went over it so thoroughly before and now I find much more in it. Isn’t it queer how the same verse will strike you at different times? ‘We must through much tribulation enter into the kingdom of God.’ How true that is! Only after a hard, bitter struggle with sin and only after we have overcome it, do we experience blessed joy and peace. The tears come to my eyes when I think how often I have gone through the bitter struggles and then succumbed to some small sin while peace was in sight. And after I fell, how far away it fled. Poor weak creatures we are, yet God is our Father and God is love, ever-present, ready to enfold us and comfort us and hold us up.”
-
-===Chinese===
-“阿黛尔和我一直在追电影院里一部扣人心弦的连本戏，父亲通常准我们星期天下午去看，一星期里别的日子都不行。我对星期天的看法变了。我明白了：单单在安息日这样严苛，别的日子却不然，未免虚伪。每一天都属于上帝，每一天我们都该事奉他，行他所喜悦的。既然‘上帝为爱他的人预备了各样美善的东西’，而我的电影又是好东西——只要想想它的教育好处——那么我实在看不出，去看戏、让阿黛尔高兴（因为她不能一个人去）、顺便也让自己高兴，有什么罪过。
-
-“今天下午洗碗花去了两个钟头，如今洗完了，我想我还得带宝宝去公园里走一大圈。我多么爱冬天的公园呀！那么孤寂，那么庄严可畏——取这个词最真切的意义。上帝在那里。当然，他无所不在，可是在树下、在眺望开阔湖面的当儿，他把自己传达给我，用一种深沉安静的平安充满我。我需要下午同格拉布一起度过的那些独处时辰，那时我觉得人生的烦恼都卸下了，直到我回到家里，它才又扑回我身上。
-
-“也许，要是我在外面多待待，离我正读的这些书远一点，这种心神不定就会过去。昨夜我熬夜读陀思妥耶夫斯基（Dostoevsky），今天我的灵魂像灌了铅。最近几个星期我把易卜生（Ibsen）读了个遍，可他不叫我难过。他的戏不那么压抑，读后留下的那点不快，不过是一种惬意的忧郁。
-
-“我正坐在自己卧室里、窗边那把舒服的椅子上。风冷，从玻璃缝里渗进来，害得我一边写一边把晨衣裹紧。今天是星期天下午，我本该读圣经，可我不愿意。我宁愿写信。我还停在《使徒行传》里。从前我从没这样细细读过它，如今才发现里头多出那么多东西。同一节经文，会在不同的时刻打中你，这不是很奇怪吗？‘我们进入上帝的国，必须经历许多艰难。’这话多么真切呀！只有经过一场同罪的惨烈苦斗、只有战胜了它之后，我们才尝到有福的喜乐与平安。一想到我多少回熬过了那些苦战、却在平安在望时向某个小小的罪屈服，眼泪就涌上我的眼睛。而我跌倒之后，平安逃得多么远呀。我们是多么可怜、软弱的受造物，然而上帝是我们的父，上帝就是爱，无处不在，随时预备着拥抱我们、安慰我们、把我们扶起来。”
-
-===Original===
-June paused here having reached a climax of righteousness and looked at Adele apprehensively. She didn’t care to have her sister read over her shoulder or jump suddenly and snatch what she had been writing as she sometimes did. Gripping the paper tightly, June went on.
-
-“I have so much work to do to overcome my sins. I am working always﻿—always on guard, praying without ceasing to overcome all physical sensations and be purely spiritual.
-
-“It is wrong to think so much about human love. All those feeling and craving that come to us are sexual desires. We are prone to have them at this age, I suppose. But I think that they are impure. It is sensual and God is spiritual. We must harden ourselves to these feelings, for God is love and God is all, so the only love is of God and is spiritual without taint of earthliness. I am afraid I have never really experienced this love or I would never desire the sensual love or the thrill that comes with the meeting of lips.
-
-“I know it seems foolish to try to be so Christ-like﻿—but God says we can﻿—why else His command, ‘Be ye therefore perfect.’
-
-“Oh, it surely is a continual strife and my spirit is weary.”
-
----
-
-===Chinese===
-写到这里，自义的正气达到了顶点，琼停住笔，提心吊胆地看了阿黛尔一眼。她可不愿意妹妹趴在背后念，也不愿意她像有时候那样猛地跳起来，一把抢走她正写着的东西。琼把纸攥得紧紧的，接着往下写。
-
-“我有那么多功课要做，来胜过我的罪。我总在努力——总在警惕，不住地祷告，要胜过一切肉体的感觉，做一个纯粹属灵的人。
-
-“这样念念不忘人的爱，是错的。那些临到我们的感觉和渴求，都是情欲。我想，我们这个年纪容易生出这些。可我认为它们是不洁的。它是属肉体的，而上帝是属灵的。我们必须对这些感觉硬起心肠，因为上帝就是爱，上帝就是一切，所以唯一的爱是属上帝的爱，是属灵的，不沾一丝尘世的渣滓。我怕我从来不曾真正体验过这种爱，否则我绝不会渴望那属肉体的爱，绝不会渴望唇与唇相触时那一阵颤栗。
-
-“我知道，想学得这样像基督，看上去很傻——可上帝说我们能够——不然他为什么吩咐：‘所以你们要完全。’
-
-“唉，这真是一场没完没了的争战，我的灵疲乏了。”
-
----
-
-===Original===
-Finger cramp at this point put a check to the enthusiasm of self-expression, and June paused to survey a line of roofs whose dirty covering of snow was being replaced by a blue-white layer of fresh flakes, sifting slowly from a soft sky which hung low over the houses.
-
-As she watched the scene, a desolate one and lifeless, as it seems the backs of houses always are on Sunday afternoons﻿—lifeless save for the animation of the falling snow, June reflected how dingy is the backyard aspect of things. Dimly, for she wasn’t able to reason about all her feelings as she had tried to do in figuring out the need for religion, she felt that her attitude in the letter to Henrietta was a backyard and dingy attitude, strangely lacking in beauty.
-
-She could not have put it in words, but she realized that the conviction of sin which is so vital a part of religious feeling was ignoble, and that it was wicked to spend an hour on one’s knees in contemplation and repentance of one moment’s ecstasies which had to the girl’s budding womanhood the aesthetic value of a symphony or a beautiful poem.
-
-What June could have put in words and what she did think was that it was really better for the soul to bask in the sun on a warm spring day, or walk in a snowy park when the twilight made deep blue shadows behind the trees, or to read beautiful poetry than to go to church.
-
-===Chinese===
-写到这儿手指抽了筋，自我倾诉的热劲被煞住，琼停下来，眺望一排屋顶：原先覆在上面的脏雪，正被一层蓝白色的新雪片慢慢替换，雪片从低低压在房顶上空的柔和的天上，缓缓筛落下来。
-
-她望着这景致——一片荒凉，死气沉沉，星期天下午的房屋背面似乎总是这样死寂，若不是落雪还有几分生气——琼心里想：事物的后院一面，是多么灰暗呀。她隐隐约约地感到——她已不能像剖析宗教的必要那样，把自己所有的感觉都理出个道理——她在给亨利埃塔的信里拿出的那副态度，也是一种后院式的、灰暗的态度，出奇地缺少美。
-
-这话她说不出口，可她意识到：罪愆的自觉——宗教感情里那么要命的一分子——是卑琐的；为了一刻的销魂而跪上一个钟头冥想忏悔，是作孽——那一刻的销魂，在姑娘初绽的青春里，原有着一部交响乐、一首美丽的诗那样的审美价值。
-
-琼说得出口、也确实这么想的，是：在暖和的春日里晒着太阳，或在暮色给树后投下深蓝阴影的落雪公园里散步，或读美丽的诗，实在都比上教堂更养灵魂。
-
-===Original===
-And when she thought of poetry she thought of Swinburne’s *Tristram* which she had been reading and which was hidden back of the bookcase for safe keeping.
-
-With the thought she picked up her diary and defiantly wrote:
-
-“I should like to lie on the grass in the woods with a lover all night just like Tristram and Iseult. And I expect Adele feels the same way, so if she snoops for my diary and reads this, I don’t care. And I know she was in love all last summer, just as I was, otherwise why did she suddenly stop writing a diary after keeping one for two years, and then start again in the fall, unless she was afraid I’d find out about it?”
-
-===Chinese===
-一想到诗，她就想起斯温伯恩（Swinburne）的《特里斯特拉姆》（Tristram）——她近来正读着的、藏在书柜后面妥为保存的那一本。
-
-想到这里，她拿起日记本，存心挑衅地写道：
-
-“我但愿同一个情人整夜躺在林中的草地上，就像特里斯特拉姆和伊索尔德（Iseult）那样。我料想阿黛尔也是一样的心思，所以她要是窥探我的日记、读到了这一条，我也不在乎。而且我知道，去年整个夏天她也在恋爱，同我一模一样；不然的话，记了两年日记忽然停了不写，到秋天又重新写起来，若不是怕我发现，又是为了什么呢？”
-
-===Original===
-This protest against suppressions, suppressions which led only to an increase in her desire for beauty and excitement, satisfied her far more than her previous attempt at self-expression.
-
-And so content both with the plate of fudge which she and Adele had consumed and with the temporary solution of her problems, she jumped up briskly.
-
-“Come on, Adele,” she said, “I’m sick and tired of religion. I promise not to lecture you anymore, nor make you go to Wednesday night prayer-meetings. I’m going to the movies down the street and we’ve got to climb out the window over the shed. I begged the money from Dave. Mother’d have a fit rather than let us go. Glubb is so cranky today she’ll want us to take care of him when he wakes up from his nap. Wanna come?”
-
-Adele hesitated a moment. Then she came over and hugged June tightly. “I’m glad you’re through with it. If you really meant it, it would have been all right, but you were playing a game and it made me so mad, we could only fight. Come on, let’s go. What do we care if we get a scolding when we get back?”
-
-===Chinese===
-这一番对压制的抗议——压制只会叫她愈发渴望美与刺激——远比先前那次自我表白更叫她心满意足。
-
-她同阿黛尔把一盘法奇糖吃了个精光，难题也得了一个暂时的解决，两样都称心，于是她一骨碌跳了起来。
-
-“走吧，阿黛尔，”她说，“宗教这一套我可受够了。我保证再不训你，也不逼你去星期三晚上的祷告会了。我要去街口那家电影院，咱们得从窗子里翻出去，踩着棚顶下。钱是我跟大卫讨的。妈妈要知道了，非犯一场歇斯底里不可，才不会放咱们去。格拉布今天脾气坏得很，他午觉一醒，她准要咱们看孩子去。去不去？”
-
-阿黛尔迟疑了片刻，随即走过来，紧紧搂住琼。“你能了结这一套，我真高兴。你要是真心信，倒也罢了，可你是在做戏，气得我呀，咱们俩只剩下打架了。走吧，去。回头回家挨顿骂，管它呢？”
-
 ### IV / 四
 
 ===Original===
-After the loneliness which preceded her early love affair, and love affair June still thought it, and after her strife with things religious, she attained a state of happy melancholy. Life was unexciting, it is true. Henrietta passed out of it to attend business college, and so far, June’s friendships had not been serious enough for her to go out of her way either to make new ones or continue old ones which had been interrupted. There was a feeling of dependence, more household duties on account of Mother Grace’s ill health, the distaste for which was a large extent mitigated by the intensity they imparted to everyday pleasures.
+And then June discovered that she was about to become a mother.
 
-There were the early morning hours which gradually became pleasant through their very hardship. Glubb, that little imp with the dimple in one cheek, and a devil in his eye, felt that since he was always put to bed just when the clatter of the supper dishes reminded him of how much fun it was to play with the pans and potatoes and apples (it was easier to bite the potatoes which were pleasantly gritty﻿—his teeth slid on the apples) and took his revenge by awakening before the birds. And in winter this was very early. For a while he would lie there, content to make earthquake changes in the mountains and valleys of his bedclothes. Toes were fascinating if he could extricate them from the jungle and there were mouth noises to make at the flicker of the street lamp on the ceiling and the corner brass knob on his crib. Steadfast gaze at the knob reminded him that here was another noise, and in making his way down the crib in pursuit of his object, there was always the discovery, new every morning it would seem from the surprised way he stopped, of a singsong creaking of the spring. For a moment there were a few little songs to make by jumping up and down, songs interspersed with delicious chuckles and crowings﻿—it was easy to chuckle but it was harder to crow. You had to stop, throw back your chin, clench your fists, draw in a deep breath and hold it back in your throat to gurgle with. Quite a strain on the chest, but a great accomplishment. The creaking of the spring was only temporarily satisfying, however. With a last dash to attain his original object, Glubb reached the loose post with the brass knob.
+There were a few days of uncertainty—“Could I have miscalculated?” and then she lay crying and sobbing on the bed. She was caught!
+
+“Don’t get caught!” her mother had said. “Whatever you do, don’t get caught.”
+
+Well—she had.
+
+Hideous phrases flashed through her mind. The first was supposed to be a humorous one and she had heard it many times in burlesque shows. People would always laugh at the tragedies that had happened to them in the past, it would seem. She lay there and gulped as she thought about it.
+
+Where had she heard the second phrase? It must have been at Miss Prince’s home. To the girls up there, nothing was so bad as being knocked up.
 
 ===Chinese===
-在先于她那场早来的恋情的孤独之后——那到底是一段恋情，琼至今仍这样看——又在同宗教诸事的争斗之后，她抵达了一种快活的忧郁。诚然，生活没什么波澜。亨利埃塔从这生活里退了出去，上商业学校去了；而到目前为止，琼的种种交情都还没深到让她特意去结新交、或续上那些中断了的旧谊。生活里有一种倚赖着什么的感觉；由于格蕾丝妈妈身子不好，家务也添了许多——这份差事固然叫人腻烦，可它给日常的种种乐趣添上的那股浓烈劲儿，倒把腻烦冲淡了大半。
+接着，琼发觉自己就要做母亲了。
 
-还有清早那几个钟头，那份苦楚本身，渐渐竟变得叫人愉快了。格拉布——那个一边腮帮上有个酒窝、眼睛里藏着个小恶魔的小鬼头——觉得，每回晚饭碗碟哗啦一响，恰恰就是他被打发上床的时候，那响动偏又提醒他，摆弄锅子、土豆和苹果多么好玩（土豆好咬，咬着沙沙的挺舒服——牙齿在苹果上可要打滑），于是他报复：赶在鸟儿前头醒来。冬天里，这可是很早很早。有一阵子他就那么躺着，心满意足地把被褥的山峦沟壑翻出地震般的变化。脚趾头要是能从那片丛林里挣脱出来，也是顶好玩的东西；天花板上闪烁的路灯光，小床角上那颗黄铜圆头，都值得对着它们弄出些嘴巴里的响声。一心一意盯着那颗铜头看，便提醒了他：这儿又是一样能出声的东西；顺着小床朝目标一路挪下去，总有一桩发现——瞧他停下时那副吃惊的样子，仿佛每天早晨都是头一回——弹簧会发出唱曲儿似的吱嘎声。随后便有一小会儿，蹦跳着编出几支小小的歌，歌里夹着甜滋滋的咯咯笑和喔喔啼——咯咯笑容易，喔喔啼可就难了。你得停下，仰起下巴，攥紧拳头，深深吸一口气，憋在喉咙里好打咕噜。挺费胸口，却是了不起的成就。不过弹簧的吱嘎只能痛快一时。末了猛冲一把去够最初的目标，格拉布抓住了那根松动的、顶着黄铜圆头的床柱。
+有那么几天拿不准——“莫非是我算错了日子？”随后她趴在床上哭了起来，抽抽噎噎。她出事了！
+
+“千万别出事！”母亲从前说过。“不管你怎么样，千万别出事。”
+
+好嘛——她偏偏出事了。
+
+一些丑恶的说法从她脑子里闪过。头一句算是句玩笑话，她在滑稽歌舞剧（burlesque shows）里听过不知多少回。人们对自己身上发生过的悲剧，事过境迁，到时候总能拿来笑的——看起来就是这样。她躺在那里，一想到这个，喉咙里便一阵阵发哽。
+
+第二句是在哪儿听来的？多半是在普林斯小姐（Miss Prince）家里。对那儿的姑娘们来说，天底下再没有比大了肚子更惨的事。
 
 ===Original===
-Here was real bliss, to be enjoyed only for a moment. So instead of beginning softly and leading up to a climax of banging, as he could do in the daytime when put in his crib for safekeeping, Glubb put aside artistic finish and threw into his work all the energy he could.
+“About to become—” That was an idiotic phrase anyway. Just as though it happened instantaneously. One realized that one was about to become and then one became. It followed right after. But it didn’t. There was the long wait of nine months. Plenty of time to worry and fret.
 
-As always happened, the girl in the bed sighed, stirred, turned over, and before she could put her warm feet out into the cold, there was time for another loud rattle of the bedpost. It was a lovely clamor.
+In the first place, Dick would never consent to have one. He had impressed that on her mind many times. If she insisted on having it, he would leave her—leave her as soon as it began to show. Then, how could she go ahead and have it?
 
-As always, the girl lifted him up, in spite of protesting legs kept in the sitting posture, flattened him out, tucking firmly the while to keep him in that position, and to forestall the usual whimper, gave him a rubber thing to play with. Rubber toys offended his aesthetic taste in daylight hours, but they were comforting to feel and chew on when the gloom of dawn hid their ugliness.
+She thought of Dis-audrey and the long story she had told in the saloon down on the waterfront. There were homes, it seems, where you could wait for babies to arrive. Of course—there was Miss Prince’s home. Lots of babies were born there. But to go to Miss Prince and say, “I have fallen. I’m going to have a baby. Will you take me in?” and feign repentance. That was impossible. She wasn’t repentant. She was not sorry she had fallen. Only sorry that she was going to have a baby. Sorry because she had been caught.
+
+But a home was the only way open to her if she was going to have one. She could not go to her mother.
 
 ===Chinese===
-这才是货真价实的极乐，只是只能消受片刻。于是，不同于白天被搁进小床里看管起来时那套从轻轻敲起、层层推向敲打高潮的路数，格拉布撇下了艺术性的收梢，把能使出的力气一股脑儿砸进活计里。
+“就要当上——”不管怎么说，这都是个蠢说法。说得好像事情一瞬间就发生似的。一个人发觉自己“就要当上”了，跟着便“当上了”。一步接着一步。可其实不然。前头还有九个月的漫长等待。有的是工夫发愁、焦心。
 
-同往常一样，床上的姑娘叹口气，动了动，翻个身；不等她把暖烘烘的双脚伸进冷里去，就又容出工夫，让床柱再哗啦啦大声响上一通。好一场可爱的喧闹。
+首先，迪克（Dick）绝不会答应要一个。这话他跟她敲打过不知多少遍。她要是执意要生，他就走——肚子一开始显形就走。这样，她还怎么生得下去？
 
-同往常一样，姑娘把他抱起来，不顾他那两条赖着要坐起来的腿表示抗议，把他放平，一面结结实实地掖紧被子，好叫他保持那个姿势；又为了先发制人堵住照例要来的呜咽，塞给他一件橡胶玩意儿抓着玩。橡胶玩具在大白天里冒犯他的审美，可等到黎明的昏暗把它们的丑遮住了，摸一摸、咬一咬倒很慰帖。
+她想起迪斯-奥黛丽（Dis-audrey），想起她在码头边那家酒馆里讲过的长长的故事。看来世上有那么一些收容所，可以让人住进去等孩子降生。对了——普林斯小姐家就是。那儿出生过好多婴儿。可是走到普林斯小姐跟前说：“我堕落了。我要生孩子了。您肯收下我吗？”再装出一副悔罪的样子。那可办不到。她不悔罪。她不为自己堕落难过。只为自己要生孩子难过。难过自己出了事。
+
+可她要是真要生，收容所便是她唯一走得通的路。她不能回头去找母亲。
 
 ===Original===
-Well, he could get even with the girl in the bed at any time by lifting his voice in a howl, and the crib was warm. He might as well be good a little longer, especially since it was chilly downstairs and June fussed over him before she gave him the bottle of warm milk.
+“You were willing enough to live with the man. What are you crying about now?”
 
-He remembered it was time for the outside noises to begin and began summoning them with peeps in different degrees of loudness. He could imitate the birds but not the noise of the milk wagon. That rattle over the cobbles of the alley, the clink of footsteps, punctuated by a metallic sound of depositing bottles, gradually coming nearer, and humanly interspersed with calls of the milkman to his horse﻿—these noises were hailed with delight by Glubb. The answering peep of birds outside was as nothing, and after so intense a joy, it was too insufferably dull to remain an instant longer in bed. When there were possibilities in life for such noise and stir, how impossible to remain tucked in!
+“Whatever disasters my actions lead me into, I’ll have to take the consequences. I’ll be the one who will suffer, so don’t worry about me.” She had made that remark herself to Mother Grace a few years before. And now should she go whimpering home and ask her mother to share the consequences of what she had insisted on doing?
 
-Glubb never could understand why his loudest clatter during the day among pantry pans made so little racket in the scheme of things. It was seldom rewarded even by a reprimand from his mother. He had yet to learn the value of contrast.
+She could not sacrifice her pride and go to a home to have a baby. She could sacrifice every vestige of pride—throw it all into the flames to keep her love burning. Her love for a man. But not her love for the child that was beginning to form in her.
+
+She could not go to her mother for either help or sympathy. She had to stand alone. The same pride kept her from doing that.
 
 ===Chinese===
-唔，反正他随时可以放开嗓子一嚎，同床上的姑娘算账，何况小床里暖暖和和。他不妨再乖一阵子，尤其楼下冷得很，琼总要先围着他忙叨一阵，才给他那瓶温牛奶。
+“当初你不是很情愿跟那个男人过吗？这会儿又哭的哪一门？”
 
-他记起来，外头的响动该开场了，便开始用或轻或响的啾啾声召唤它们。鸟叫他学得来，送奶车的响动他学不来。那辚辚声碾过巷子里的鹅卵石，脚步的脆响，间或让一声放奶瓶的金属磕碰打着标点，渐渐近来，中间还夹着送奶人吆喝他的马，很有人情味儿——这些响动，格拉布一概欢天喜地地迎接。外头鸟儿应答的啾啾就算不得什么了；经过这样浓烈的欢喜，再在床上多待一刻都闷得叫人受不了。生活里既有这样闹腾骚动的盼头，怎么可能还被掖在被窝里！
+“我的行动招来什么灾祸，后果就得由我来担。受苦的是我自己，您不用替我操心。”这话还是几年前她自己说给格蕾丝妈妈（Mother Grace）听的。如今难道要她哭哭啼啼地回家，求母亲来分担她执意要做的事的后果么？
 
-格拉布永远闹不明白，白天他在食品间的锅碗瓢盆中间弄出的顶大的响动，怎么到了万事万物的格局里就那么没声没息。连他母亲的一句呵斥都很少挣得。对比的价值，他还有待学习呢。
+要她压下自尊、进收容所去生孩子，她做不到。可要是把自尊牺牲个干净——统统丢进火里，好叫她的爱情烧下去——她做得到。那是对一个男人的爱。可对她腹中那个正在成形的孩子，却生不出那样的爱。
+
+帮助也好，怜恤也好，她都不能向母亲去讨。她只能独自站着。拦住她的，还是那点自尊。
 
 ===Original===
-There was a first quavering cry. Glubb knew how pathetic it was, knew its sufficiency. There was a more determined hopping out of bed from the other side of the room and June was awake.
+Why should she expect any help from Dick anyway? He hadn’t wanted to love her or live with her. She had started the whole thing. She had told him she loved his broken nose. That he looked like Amenemhat III. That she was going to live with him no matter how much he protested. That she would follow him all over the world so that he couldn’t get away from her.
 
-The transition from the languorous drowsiness of the bed, where she too under Glubb’s tutelage was beginning to enjoy the first sounds of the day, to the chill in a large house where the fires are low, was equally hard every winter morning.
+God knows he hadn’t wanted to live with her. She had clung to him knowing that sooner or later the affair (as he himself called it) would have to come to an end.
 
-Every morning when she peered at the alarm clock by the light of the street lamp﻿—no dawn yet﻿—it was four o’clock. Catching her clothes under one arm, Glubb under the other, she made her way down the stairs. And if by any chance she could see from the turning a tiny gleam of the grate fire, she felt an anticipatory warmth steal over her. She always banked it carefully the night before, but the draught was too strong. Most often she found only black coals which were still too hot to touch.
+She continued excusing him for the brutality she expected he would show her in the near future.
+
+She loved him for his irresponsibility—for the happy-go-lucky way he slid through life. The way he “got out from under.” So there was no use expecting him to accept responsibility now.
 
 ===Chinese===
-第一声颤巍巍的哭喊起来了。格拉布知道它有多可怜见儿，也知道它有多够用。屋子那头，一骨碌跳下床的声音来得更坚决，琼醒了。
+说到底，凭什么指望迪克帮忙？他本不想爱她，也不想同她一起生活。这一切从头是她挑起来的。她说过，她喜欢他那打断的鼻梁。说他长得像阿蒙涅姆赫特三世（Amenemhat III）。说不管他怎么推拒，她都要同他一起生活。说她要满世界跟着他，叫他休想脱开身。
 
-从床上那种懒洋洋的困倦里出来——在格拉布的调教下，她也渐渐开始领略一天里最初的声音了——转进一座炉火低低的大宅子的寒气里，每个冬天的早晨都一样地难。
+天知道，他本不想同她一起生活。她死死粘着他，心里明白这段关系（他本人就这么叫它）早晚总有了局。
 
-每天早晨，她就着街灯的光眯眼看闹钟——天还没亮——四点钟。一边胳膊底下夹着自己的衣裳，另一边夹着格拉布，摸索着下楼。要是赶得巧，从楼梯拐角望得见壁炉里一星火光，她便觉得一股期待的暖意悄悄爬上身来。头天夜里她总把火仔细封好，可穿堂风太硬。多半时候她找到的只是一炉黑煤，还烫得没法碰。
+她料定不久他便要对她露出狠心，却依旧一遍遍替他开脱。
+
+她爱的正是他那份没有担当——爱他顺水顺风、得过且过地滑过一生的做派，爱他那套“脱身有术”的本事。所以如今指望他担起责任，是白指望。
 
 ===Original===
-But once out of bed and her duties under way, it was an easy matter to start the blaze again﻿—to tip out the ashes, scoop them up, lay the crumpled balls of paper, then wood, cinders and soft coal. That done, a match applied and the blower adjusted, the cheerful roar began immediately. It was another noise that Glubb enjoyed.
-
-To heat his milk and leave him ensconced in warm dryness, while she made coffee and found some breakfast for herself﻿—these things took but little time. She was left free to snuggle her own toes against the fire and over a history or Latin book to sip her coffee. June often thought that these early morning breakfasts with Glubb were the most tasty she had ever eaten.
-
-Glubb was quite willing to play in the morning and leave her to her Virgil and Xenophon. And when it was time to call Adele for school and the boys, who had turned to working in the daytime, Glubb had fallen to sleep and her lessons were done.
+It was all her fault anyway. Day after day, those long summer afternoons, she had sat in the window and watched the two little girls from the floor above, playing in the yard. One was two years old and the other five. The elder held up her skirts and pointed her toe at the lilac bush and sang the Missouri Waltz falteringly. The littlest one toddled around and got the seat of her pants filthy and ate dirt from a tablespoon that her mother had given her to play with. She was cross-eyed and chuckled ecstatically when you spoke to her. And every now and then she’d sit perfectly still and lifting up her little round face to the sky, fall into a perfect trance of happiness.
 
 ===Chinese===
-可一旦下了床、活计上了手，重新生起火来是件容易事——倒空炉灰，舀起来，铺上揉成团的纸，再架木头、煤渣和烟煤。这些弄完，划根火柴，安上吹火板，欢快的吼声立刻就起来了。这又是格拉布爱听的一种响动。
-
-热好他的牛奶，把他安顿得暖暖和和、干干爽爽，自己再煮上咖啡、寻点早饭——这些事费不了多少工夫。她便得了空，把自己的脚趾偎向炉火，就着一本历史书或拉丁文书，小口小口地呷咖啡。琼常想，同格拉布一起吃的这几顿清早的饭，是她吃过的最香的了。
-
-格拉布早晨倒很情愿自己玩，让她去攻她的维吉尔和色诺芬（Xenophon）。等到该叫阿黛尔上学、叫那几个已经改在白天做工的男孩子起床时，格拉布已经睡着了，她的功课也做完了。
+说来说去，全是她自己的错。一个又一个长长的夏日午后，她坐在窗口，看楼上人家的两个小姑娘在院子里玩。一个两岁，一个五岁。大的撩起裙子，朝丁香丛踮起脚尖，磕磕绊绊地唱着《密苏里圆舞曲》（Missouri Waltz）。小的满地蹒跚，裤子的屁股部位坐得脏兮兮的，拿着母亲给她玩的一把大汤勺吃泥。她有点对眼，你一跟她说话，她就乐得咯咯直笑。时不时地，她会一动不动地坐住，仰起那张圆圆的小脸望着天，整个人沉浸进十足的、出神一般的幸福里。
 
 ===Original===
-The consciousness of virtue, the result of work well done, always carried her through the preparation for breakfast, a task which up to the arrival of Glubb had been despised and slightingly accomplished.
+They never cried, they never fretted their mother at all. They just were alive and chortling and gleeful.
 
-Now it was more carefully prepared and although perhaps Dave and Dan took no notice, June herself appreciated the improvement﻿—the smooth linen and a little pot of fern placed in the center of the table. On it, the boiled eggs, sliced oranges and toast made an attractive color scheme.
+It was all their fault. It was because of them that she had found herself stopping by the side of baby buggies in the grocery store and beaming at the occupants.
 
-In retrospection, the school day beginning at nine and ending at two-thirty, passed quickly if the lessons were well prepared﻿—slowly if they were not. No period stood out, save the lunch period or two study periods when June could read and chew unobtrusively on a piece of candy which was not too scrunchy, yet lasted a long time. It occasionally surprised her when she realized how little she knew of her school fellows who sat together at lunch and giggled and gossiped, or passed notes during other periods. But books, usually romances, continued to absorb her and to play more vital a part in her life than the talk of the boys and girls around her.
+Damn this mother instinct anyway.
+
+Maybe she just wanted what she couldn’t have. That was human nature. Dick had told her that she would want a husband and babies someday and she had denied it vehemently.
+
+Her theory had been that women only wanted children when they weren’t satisfied with their lovers. That a perfect love precluded the idea of children. She had said that she wanted only him and that she would not be satisfied with a substitute no matter how little happiness came to her through her love for him.
 
 ===Chinese===
-德行的自觉——活计干得漂亮的果实——总能撑着她把备早饭这一关闯过去；这桩差事，在格拉布来到之前，一向遭人看轻，被敷衍了事。
+她们从来不哭，从来半点不磨人。她们只是活着，咯咯地笑，欢天喜地。
 
-如今这顿早饭备得经心多了。也许大卫和丹并没有留意，琼自己却赏识这份长进——平滑的亚麻桌布，桌子正中摆一小盆蕨草。桌布上，煮鸡蛋、橘子瓣和烤面包拼出一套悦目的配色。
+全是她们的错。就是因为她们，她才发觉自己会在杂货店里凑到婴儿车旁，冲车里的小家伙咧开嘴笑。
 
-回想起来，九点上课、两点半放学的上学日，功课备得好就过得快——备不好就过得慢。没有哪一节课出挑，除了午饭那节，或者哪两节自习——那时候琼可以一边看书，一边不声不响地嚼一块糖，那糖不太咔嚓作响，却很经嚼。偶尔她会吃惊地发觉，对于那些同坐一桌吃午饭、咯咯笑着嚼舌根、或在别的课上递纸条的同学，自己知道得竟那么少。可书本——多半是言情小说——依旧把她牢牢吸住，在她的生活里占着比身边少男少女的闲谈更要紧的位置。
+这该死的母性本能。
+
+也许她不过是想要自己得不到的东西。人性就是如此。迪克说过，她早晚有一天会想要丈夫和孩子的，她当时还斩钉截铁地不认。
+
+她的一套理论是：女人只有对情郎不满足了，才会想要孩子。完美的爱情容不下孩子这个念头。她说过，她要的只是他，什么也替代不了；哪怕她从对他的爱情里得到的幸福再少，她也不会拿别的来将就。
 
 ===Original===
-Then duties began again at three when she arrived home an hour earlier than Adele, who was still in grammar school. Mother Grace was glad to be relieved of Glubb. Six hours of his alternating exuberance and complainings were a strain on her nerves and two hours were always needed for her recovery. So on clear days there were long walks in the park or an exploration of side and back streets; or if it were too cold and stormy a short brisk walk. Then with red noses and cold hands, in before the fire to make chocolate with melted marshmallows on top﻿—a treat which made Adele and June spend the afternoon in pleasant intercourse. All that remained of the day was supper which Adele helped prepare while June put Glubb to bed; and dishwashing﻿—Adele assisted even though she did make beds and run errands after school. Dishwashing was nice on winter nights because the hot water with the opalescent tints was so comfortable to cold hands.
+No, she wanted only Dick, she decided, and what was at the bottom of her desire for a child was the desire to bind Dick to her. As if that was any way to do it!
 
-Best of all were the long evenings curled up on the sofa while the hands of the clock neared twelve, reading Poe, or Stevenson or Rider Haggard, any author whose imagination carried her on strange adventures; and then the hurried going to bed, up the stairs through the library, peering down into the room she had just left where things haunted the corners and the fire glowed quietly; the cold bedroom with its immense windows, rattling in the winter wind; the bed with the sheets so icy that she could never stretch out but had to curl up in a warm ball. So passed each day of her last winter at home.
+It was not a baby that she wanted. She wanted more of Dick. And she would lose Dick altogether unless she went to a doctor immediately and said nothing at all to him about it.
 
 ===Chinese===
-到了三点钟，她比还在上小学的阿黛尔早一个钟头到家，活计又开始了。能把格拉布卸下来，格蕾丝妈妈很高兴。他那六个钟头里兴头和哼唧轮番交替，磨她的神经；缓过劲来总得两个钟头。于是晴天里，要么去公园里长走，要么去探一探横街背巷；天太冷、风雪太大，就快步走一小段。然后红着鼻子、揣着凉手，回到火前做巧克力，面上浮一层融化的棉花糖——这一样享受，让阿黛尔和琼和和美美地消磨掉一下午。一天剩下的只有晚饭——琼安顿格拉布睡觉，阿黛尔帮着做；还有洗碗——虽说放学后她又要铺床又要跑腿，也还是来搭把手。冬夜里洗碗是桩美差，因为那泛着珠光的热水，偎着凉手实在舒服。
+不，她要的只是迪克——她拿定了主意——她想要孩子，根底里不过是想把迪克拴在自己身上。好像这算是个办法似的！
 
-最妙的是那些长长的夜晚：蜷在沙发上，眼看钟针挨近十二点，读爱伦·坡（Poe），读史蒂文森（Stevenson），读赖德·哈格德（Rider Haggard）——随便哪一位，只要想象力能驮着她去奇异的历险；然后匆匆上床，上楼穿过书房，回头俯望她刚离开的那间屋子——东西藏在角落里作祟，炉火静静发着光；冷冰冰的卧室，巨大的窗子在冬风里哐啷作响；床单凉得她从来没法把身子伸直，只好蜷成一个暖和的团。她在家的最后一个冬天，每一天都是这么过去的。
+她要的并不是孩子。她要的是更多的迪克。而她就要把迪克整个儿失去了——除非她马上去看医生，并且对他半个字也不提。
+
+===Original===
+The thought of Mrs. Wittle flashed into her mind with her breakfast talk of operations so many years ago. If the Chicago paper had not carried detailed accounts of the investigations then being carried on into illegal operations, June would not know so much about it now. Mrs. Wittle had certainly given her detailed information too. She almost screamed as she thought of it. She jerked her mind away from the subject. It was as bad to think of as the dentist’s grinding machine which always set her mentally on edge days before she made an appointment with him and days afterward.
+
+===Chinese===
+威特尔太太（Mrs. Wittle）连同她多年前早饭桌上讲的那些动手术的话，倏地闪进她脑海。若不是芝加哥的报纸详详细细登过当时对非法手术的调查，琼如今也不会懂得这么多。威特尔太太自然也给她上过详尽的一课。一想到这个，她险些叫出声来。她猛地把心思从这题目上扯开。想它，就跟想牙医那台磨牙的机器一样难受——每次同牙医约了日子之前那几天、看完之后那几天，那台机器总叫她心里发毛。
+
+===Original===
+“Why in the world don’t you have it, June?” Billy was saying. Billy was the only one June could talk to in her hour of trouble.
+
+“Because I’d lose Dick if I did, and because we couldn’t support it if I didn’t lose him. (But I know I would.) And because Dick and I aren’t married. He’s never once suggested it. Oh, for lots of reasons. Anyway, don’t let’s talk about it. What I want to know is, can you lend me any money and do you know the name of any doctor I can go to?”
+
+“June, you are a fool, in every way. First because you’re so damn virtuous; then because when you do lose your virtue you pick out such a man. The last man in the world to fall for so seriously. Men like that are made for light affairs. I’m surprised that it’s lasted as long as it has.
+
+===Chinese===
+“我说，你到底为什么不生下来，琼？”比利正说着的这个话头。琼有了难处，能说上话的，也只有比利一个。
+
+“因为一生下来，我就会失去迪克；就算不失去他，我们也养不起。（可我知道，横竖我是会失去他的。）还因为迪克和我没有结婚。他连提都没提过一回。唉，缘由多着呢。算了，咱们不说这个了。我只想知道，你能不能借我点钱，还有，你认不认得哪个医生的名字，是我可以去找的？”
+
+“琼，你是个傻瓜，彻头彻尾的傻瓜。第一，你贞洁得要命；第二，等你真丢了贞洁，又挑上这么一个男人。天底下最不该认真对待的人，偏叫你爱得这么认真。那种男人天生是逢场作戏的料。这段关系居然拖了这么久，我都奇怪。
+
+===Original===
+“And gee, I’d give anything in the world to have a baby, but I can’t. I’m not made that way. I’m the most incapable sort of a person.”
+
+===Chinese===
+“还有，天哪，要我有个孩子，拿世上什么都来换我都肯，可我不成。我天生不是那块料。我是天底下最不中用的那种人。”
+
+===Original===
+“It’s the height of selfishness to bring children into the world anyway unless they’re going to have a fair chance at happiness,” June said seriously. “What do you want anyway? Just some helpless thing to share your misfortunes. You manage to have a good enough time, but the kid wouldn’t. Kids are the most conventional thing in the world anyway. We don’t mind not having a husband, but they’d probably mind not having a father. Why, I remember when I was seven years old and we were living in an awful hole in one of the worst neighborhoods in Chicago—and when I walked home from school with one of the girls who lived on a decent street over by the lake, I’d always walk by the saloon—we lived above it—and pretend that I didn’t live there. There was a nice apartment house down the street and I’d always go in there as though I lived there, and wait in the hallway until my friends passed by. And it made me mad that we were always moving around from one place to another so that we never had any friends. I thought it would be wonderful if we could live in one house all our lives the way most of the children of the neighborhood did. And I wanted to go to dancing school when I got older, and I wanted to go to the school dances and wear pretty clothes. Children aren’t born with a radical scorn for the bourgeois class and the bourgeois things of life.”
+
+===Chinese===
+“不给孩子一个像样的幸福机会就把他们生到世上，实在是自私透顶，”琼正色道。“你到底图什么呢？不过是弄个没依没靠的小东西来分摊你的不幸。你自己倒是总能过得挺快活，孩子可不能。再说，孩子是天底下最随俗的东西。咱们没有丈夫不觉得什么，他们多半要在乎没有父亲。喏，我记得我七岁那年，我们住在芝加哥顶糟的一个街区里一个破得可以的地方——放学同住在湖边一条体面街上的姑娘一道回家时，走到那家酒馆门口——我们就住在酒馆楼上——我总要装出不是住在那儿的样子。街那头有一栋挺体面的公寓楼，我总装作住在那里的样子走进去，在门厅里一直等到朋友们走过去。还有，我们老是搬来搬去，从没交上过朋友，这也叫我憋气。我想，要是能像街坊大多数孩子那样，一辈子住在一栋房子里，该多好。我还想着长大了去上舞蹈学校，去参加学校的舞会，穿漂亮的衣裳。孩子可不是生下来就带着对资产阶级、对资产阶级生活的那副激进蔑视的。”
+
+===Original===
+It was four months later. June lay on a single cot bed in the home of Dr. Jane Pringle, a six-room flat in a huge apartment house on the upper East Side. Pretty soon it would be all over with. It ought not to take but a few hours more the doctor had said. Just to lie there and endure. Three hours seemed an eternity, but the minutes sped by very fast. One pain every three minutes. How fast they came! It seemed that the moments of respite could be counted in seconds. The pain came in a huge wave and she lay there writhing and tortured under it. Just when she thought she could endure it no longer, the wave passed and she could gather up her strength to endure the next one.
+
+===Chinese===
+四个月以后。琼躺在简·普林格尔医生（Dr. Jane Pringle）家里的一张单人小床上——上东区一座大公寓楼里一套六间的公寓。很快这一切就要完结了。医生说过，再花不了几个钟头了。只消躺在那里熬。三个钟头像是永恒，分分秒秒却又过得飞快。每三分钟疼一阵。来得多快啊！喘息的空当仿佛用秒就数得过来。疼痛像巨浪打来，她在浪头底下躺着，扭动、受刑。就在她以为自己再也熬不住的那一瞬，浪头过去了，她便重新攒起力气，去熬下一阵。
+
+===Original===
+The door of the little hall bedroom where June lay was closed. Just before nine o’clock she heard the doctor’s small boy stamp past on his way to school. It was because of him that Dr. Pringle accepted such patients as she. She had lost her husband when he was a baby and her practice brought in very little money. Occasionally she took the case of a friend or the friend of a friend she told June.
+
+The small boy was gone and now her door was open to the silent flat. Dr. Pringle was gone too to make several morning calls. She would be home at noon to see how June was and to make lunch for her son. Until then, June had the flat to herself. She could lie there and groan. It helped a great deal to groan every now and then. After twelve she must keep very quiet for the small boy would be back then.
+
+There was an old singsong clock ticking in the next room, the living-room. There was a parrot there, too, and every now and then he called in to June, “Stop that noise!” and sometimes, “Poor dear, poor dear!” It took June a long time to recognize the remarks flung in at her.
+
+A fat old bull terrier waddled into the room occasionally to look at her sympathetically. Downstairs in a room on the airshaft someone was practicing “Mimi, tu piu,” on the piano, playing it over and over again.
+
+“A nice set for the last act,” June thought wryly. “I’m being given a chance to dramatize my misery.”
+
+===Chinese===
+琼躺着的那间小过道卧室，门关着。九点差一点，她听见医生家的小男孩踩着重重的脚步跑过，上学去了。普林格尔医生肯收她这样的病人，正是为了这孩子。孩子还在襁褓里时她就死了丈夫，行医的进项寥寥。偶尔她会接下一桩朋友的、或朋友的朋友的案子——她是这么告诉琼的。
+
+小男孩走了，她的门便朝这套寂静的公寓敞着。普林格尔医生也出门了，要跑上午出诊的几家。中午她会回来看看琼怎么样，再给儿子做午饭。在那之前，这套公寓归琼一个人。她可以躺在那里呻吟。时不时呻吟一阵，好处大得很。十二点以后她就得非常安静，因为那时候小男孩就回来了。
+
+隔壁的起居室里，一座报时声咿咿呀呀的老钟滴答走着。那儿还养着一只鹦鹉，时不时朝琼这边喊一嗓子：“别嚷了！”有时是：“可怜见的，可怜见的！”隔了好久，琼才听明白，这些话是冲她甩过来的。
+
+一条上了年纪的胖牛头梗，偶尔摇摆着踱进屋来，同情地看她一眼。楼下通风井旁的一间屋子里，有人在钢琴上练《咪咪，你不再回来》（Mimi, tu piu），弹了一遍又一遍。
+
+“末一幕的布景倒是配得齐整，”琼自嘲地想。“人家这是给我个机会，把我的苦楚搬成一出戏呢。”
+
+===Original===
+In the next interval she noticed a thick book on the table by the side of her, the story of some doctor in China. She would read that, she thought, when she got through with the business on hand. For the last couple of nights she had dreamed that she was a nurse back in the hospital again. She would have to go back there, she thought, and the idea was not disagreeable to her.
+
+Dick was going away at the end of the week. It did not matter. Nothing mattered. Twelve hours of work a day, and no time to think, no time to be unhappy. Adele was there, in her last year now. She would have to hold open the doors for her and let her pass through first. Little Adele! She even might be head nurse on whatever ward to which June was assigned and give June orders to do this and that.
+
+Mother Grace had arranged it so that June could go back any time. The hospital authorities thought that she had gone west to help take care of a delicate aunt. Mother Grace and Adele and June had fixed up the story between them. Without saying anything about it, it was tacitly understood that June would return to her work someday.
+
+No use making any fuss about Dick’s going away. No use trying to follow him wherever he went. Ridiculous idea! Where would she get the money? It had been hard enough to raise money for the doctor. Dick was out of work. That was why he was going away. She was too tired to fight for him, tired of being precariously poised on the edge of an abyss of unhappiness. She had fallen into that abyss now. No one had reached out a hand to keep her from falling.
+
+She stopped thinking then because a deep unconsciousness had overtaken her. She was sleeping the complete and dreamless sleep of exhaustion.
+
+===Chinese===
+下一个间歇里，她注意到手边桌上有一本厚书，讲的是中国某位医生的故事。等手头这桩事了结了，她要把那本书读一读，她想。最近这两夜，她都梦见自己又回到了医院里当护士。她总得回那儿去，她想，这个念头并不叫她反感。
+
+迪克周末就要走了。不要紧。什么都不要紧。一天做十二个钟头的工，没有工夫想事，没有工夫不快活。阿黛尔（Adele）在那儿，如今也到最后一年了。琼得替她拉住门，让她先行通过。小小的阿黛尔！说不定琼被分到哪个病房，当护士长的正是她，还要支使琼做这做那。
+
+格蕾丝妈妈早把事情安排妥了，琼随时可以回去。医院当局只当她到西部去照看一位孱弱的姨母了。这个说法是格蕾丝妈妈、阿黛尔和琼三个人一起编圆的。谁也不挑明，但大家心照不宣：琼总有一天会回去接着做事。
+
+迪克要走，闹一场也没用。他走到哪儿就跟到哪儿，也没用。可笑的念头！钱从哪儿来？凑钱付医生的账已经够难的了。迪克失了业。他就是要为这个走。她太累了，懒得再为他争，也腻了——腻了战战兢兢地悬在不幸的深渊边上。如今她跌进深渊里去了。跌下去的时候，没有一只手伸出来拉她。
+
+随后她便不再想了，一阵深深的昏沉攫住了她。她睡着——力竭之后那种酣畅无梦的睡眠。
+
+===Original===
+It had been agreed between them that Dick would call for her the following night and take her home. For she had not been able to keep her ordeal a secret after all. She would have, had it not been for the fact that Dick casually announced his departure one morning, showing her a telegram from a firm offering to pay his expenses back to Caracas. That had been a week ago and he had planned to leave at once. It had been a concession for him when he offered to remain with her two weeks longer.
+
+“Dearest little sweetheart,” he had comforted her and had held her close and rocked her back and forth in his arms as though she were a child. And the moment had been a very bitter one for June. He could be tender to her; and she wept at the thought of the child she could not have.
+
+She no longer thought of the child. That was over and done with. Although it was amazing how weak she was, she felt curiously clear and lighthearted. Whatever happened to her, she could stand alone and face it now.
+
+Eight o’clock came and she was dressed and ready for Dick. Dr. Pringle had gone to a moving picture show with her son and had left June alone in the flat. In the front room was a lounge and she lay there, tired with her effort at dressing, her heart beating with expectancy. Perhaps that was his step on the stair! But it passed the door and went quickly up another flight and upstairs she heard a door open and shut.
+
+===Chinese===
+两人讲定了，第二天晚上迪克来接她回家。因为她这场劫难，到底没能瞒住他。本是可以瞒住的，要不是一天早晨迪克随口宣布了他要走的消息，还把一封电报拿给她看——一家商行打来的，愿意出钱送他回加拉加斯（Caracas）。那是一个礼拜前的事，他原打算即刻动身。后来他提出再陪她两个礼拜，在他已经算得是让步了。
+
+“最亲爱的小心肝，”他是这样安慰她的，把她紧紧搂在怀里，前后摇着，好像她是个孩子。而那一刻，对琼是苦涩得很的。他待她也能这样温柔；她哭了，哭她那再也得不到的孩子。
+
+她不再想那个孩子了。事情完了，过去了。虽然她虚弱得吓人，心里却出奇地清爽、松快。往后不管出什么事，她都能独自站着，迎上去了。
+
+八点钟到了，她穿戴停当，专等迪克来。普林格尔医生带着儿子看电影去了，公寓里只留下琼一个。前屋里有一张躺椅，她躺在上面——穿衣裳这一番折腾叫她乏透了——心口怀着盼望怦怦地跳。楼梯上那也许是他脚步声吧！可那脚步经过门口，飞快又上了一层楼，楼上她听见一扇门开了，又关上。
+
+===Original===
+Every now and then a taxi slowed up in front of the house, and June rushed to the window to watch for Dick to step out. But strange people descended and entered the apartment house or one of the neighboring flat buildings; or other strange people came out of the house and entered the taxi.
+
+She got tired of jumping up to go to the window to look out. Soon the clock struck nine.
+
+The telephone always gave a preliminary buzz before it began to ring. She had become acquainted with it while she had been lying in the little hall bedroom. She listened for it now with straining ears. Twice when it rang, the rush of hope almost suffocated her, but it was only patients calling for Dr. Pringle.
+
+When the clock struck ten, she gave up hope, and putting on the scarf and hat, she left the house and waited on the corner for a taxi. She would rather go home alone than have Dr. Pringle find out that Dick had not called for her. If anyone pitied her, she would find it very easy to begin pitying herself. She could keep from being miserable as long as she was not sorry for herself.
+
+===Chinese===
+隔不多时，就有一辆出租汽车在楼前放慢，琼便抢到窗口，等着看迪克下车。可下来的尽是些生人，走进这座公寓楼，或是隔壁哪一栋楼；再不就是另一些生人从楼里出来，钻进汽车。
+
+跳起来跑到窗口张望，她也乏了。不多时，钟敲了九点。
+
+电话铃响之前，总先咔哒嗡上一声。躺在小过道卧室里的那些天，她同这声响混熟了。此刻她竖起耳朵听着。有两回铃响，一股希望涌上来，险些把她憋死，可打来的不过是找普林格尔医生的病人。
+
+钟敲十点，她死了心，围上围巾，戴上帽子，出了门，在街角等一辆出租汽车。她宁可独自回家，也不愿叫普林格尔医生发现迪克没有来接她。只要有谁可怜她，她就很容易开始自怜自伤。只要不自怜，她就能撑着不垮。
+
+---
+
+===Original===
+“I suppose I should pin this on the pincushion,” the note which she found read, “but unfortunately you haven’t any pincushion. Why didn’t you have a pincushion for me? I go away with a grievance against you.
+
+“I received another telegram yesterday telling me that if I wanted the job I would have to start out immediately. And to tell the truth, I was glad to do so. I have entirely too much imagination anyway. By nine o’clock yesterday morning, I was suffering the torments of the damned—losing my perspective completely. After all, you are only one of God knows how many millions of women who go through the same thing, and why I should so far forget myself as to suffer the commonplace emotion of a man who is about to become a father, I don’t see. It is entirely against my principles and you would not respect me if I did not live up to my principles.
+
+“When I return, and I hope it won’t be for several years, I shall expect to see you comfortably married to a rich man. It will be one of your patients, I suppose, if you stick to your noble resolution and go back into the hospital. And be sure it is a rich one, for it is quite likely that I shall want to borrow money from you.
+
+“Romantic adventures must come to an end or they would not be romantic adventures.
+
+===Chinese===
+她找到的那张字条上写道：“按说我该把这个别在针插上，可惜你没有针插。为什么不给我备一个针插呢？我走的时候，心里对你存着一桩委屈。
+
+“昨天我又接到一封电报，说是想要这份差事，就得即刻动身。说实话，我正乐意呢。反正我的想象力实在过剩。昨天早上到九点钟，我已经在受地狱之刑了——完全乱了分寸。说到底，天知道世上有几百万女人都在经历同样的事，你不过是其中之一；我怎么会忘乎所以，去尝一个即将做父亲的男人那种庸俗的感情，我自己也不明白。这完全违背我的原则；我要是不恪守原则，你也就不会敬重我了。
+
+“等我回来——但愿那是好几年以后的事——我指望看见你舒舒服服地嫁了个有钱人。我想，多半是你哪个病人，倘若你守着你那高尚的决心、回医院去的话。千万挑个有钱的，因为十有八九，我要回来向你借钱。
+
+“风流韵事总得有个了局，不然就算不得风流韵事。
+
+===Original===
+“If you dream of me every night as you threaten to do, you will probably haunt me as you say you would like to. In all likelihood you will anyway. Habit is a strong thing, and I shall awake in the night and miss you from my arms.
+
+“In thinking it all over, this is as good a time as any to split up. I should probably detect subconscious resentments in your attitude toward me which would build up serious counter-resentments in me.
+
+“We could not have continued living on nothing anyway.
+
+“Before I left I committed a last little crime. I cashed a check on a bank where I had no account for the money you will find in the enclosed envelope. This is the case where you must not let your conscience be your guide. I have spent at least five times as much in the saloon where I cashed the check, and they are acquainted with me only through the theatre where I worked last summer. The money will take care of you for a couple of weeks until you return to the hospital.
+
+===Chinese===
+“你要真像你威胁的那样夜夜梦见我，多半会像你说的那样来缠住我。其实无论如何你都会缠住我的。习惯是个厉害东西，夜里我会醒来，觉出臂弯里没有了你。
+
+“把这一切前前后后想过，眼下正是分手的好时候。往后你对我的态度里，说不定会露出些潜意识的怨怼，我多半察觉得出来，于是我心里便会积起顶认真的反怨怼。
+
+“再说了，我们也总不能靠喝西北风过下去。
+
+“动身之前，我犯了最后一桩小小的罪。我开了一张支票，在一家我并没有户头的银行支取——钱就在随附的信封里，你会看到的。这一回你可不能听凭良心的指引。我兑现支票的那家酒馆，我在那里花的钱至少也有这数目的五倍，况且他们认得我，不过是因为去年夏天我做事的那家戏院。这些钱够你对付两个礼拜，等你回医院。
+
+===Original===
+“Child, don’t be unhappy. Who knows. Perhaps my heart, scarred with the shackles of a hopeless passion will creep back someday like a frightened convict to the scene of its serfdom. Bleeding, torn from contact with an unsympathetic world, it may ask, who knows, that it be permitted once more to take its place in that least anchoritic of cells which you have provided it.
+
+“But don’t build up any hopes. It is best, in fact, that you forget me.
+
+“Your ever devoted swain.”
+
+===Chinese===
+“孩子，别不快活。谁知道呢。也许我这颗心——带着无望情狱的镣铐磨出的疤——有一天会像个惊惶的苦役犯，爬回它服苦役的老地方。流着血，被这无情的世界磨得皮开肉绽，它或许会请求——谁知道呢——求你许它重新住进你给它备下的那间斗室，那间最不似隐士苦修之所的斗室。
+
+“可你千万别抱什么指望。其实顶好，你把我忘了。
+
+“你永远痴心的情郎。”
+
+===Original===
+The next morning a final note came—the last she received from him. It was mailed from the boat.
+
+===Chinese===
+第二天早晨又来了一封短简——她收到他的最后一张字条。是从船上寄出的。
+
+===Original===
+> “When you were here and I was there,
+> The world did not a feather care,
+> Now you are there and I am here,
+> The world is just as cavalier.
+
+> “Ah, I had thought the world would fly
+> Apart, if either you or I
+> Had left the other; yet it sticks
+> As though all hearts were made of bricks.
+
+> “Strange world, yet I had also thought
+> That when to each we were as naught,
+> It would have torn its poles apart,
+> To mold us in a single heart.
+
+> “It didn’t then, it doesn’t now;
+> The world in fact, I must allow
+> Is so impervious to us
+> You’d think it didn’t give a cuss.”
+
+===Chinese===
+> “当初你在这里，我在那里，
+> 世界毫不在意，轻如一根羽毛；
+> 如今你在那里，我在这里，
+> 世界还是那副满不在乎的轻佻。
+
+> “唉，我原以为世界会就此散架，
+> 只要你或我把对方抛下；
+> 可它偏偏黏合得牢不可破，
+> 仿佛人心都是砖石，一块一块砌妥。
+
+> “奇怪的世界，我还曾这样想：
+> 当你我于彼此已等于零，
+> 它合该把自己的两极生生扯分，
+> 好把咱们熔铸成同一颗心。
+
+> “当初不曾，如今也不曾；
+> 说实在的，我必须承认，
+> 这世界对咱们油盐不进，
+> 你会以为它压根儿不肯上心。”
+
+===Original===
+“These thoughts are very helpful, dearest one. Goodbye.”
+
+===Chinese===
+“这些念头大有好处，最亲爱的人。再见。”
 
 ## Monologue / 独白
 
@@ -5661,693 +6344,10 @@ And the girls got up from the bench where they had been watching the sparrows fl
 ===Chinese===
 两个姑娘从长椅上站起身来。方才她们一直坐在那里，看麻雀扑来扑去，等着矮小的老太太们围裙口袋里漏下面包屑；这会儿她们匆匆赶回那一长排白色的病房——暮色正把蓝影子投在一张张病床上，病人们等着开晚饭。
 
-## Part III Not So Much So / 第三部分 不再那么年少
-
-## Part II Still Adolescent / 第二部分 依然年少
-
-### V / 五
+## Endnotes / 尾注
 
 ===Original===
-Thanks to the fact that one had to pay only ten dollars matriculation fee and twelve dollars a semester, June was able to spend the next two years at the state university.
-
-One of the boys she went with there told her one time after he had read some of the short stories she had written for her English class, “what you need is perspective, my dear.” And when June looked back on those two years in after life, it was always with what she thought of as perspective.
-
-Of her studies, she remembered very little. She flunked in a course in biology because she skipped most of the classes and when her examination papers were set in front of her, the only thing she could remember was the definition of the word “sport.”
-
-She took a bird course because it consisted of two trips a week through the fields and woods about the little town and because a boy she liked was taking it with her.
-
-The thing which impressed her most in the course in American literature was the professor’s futile attempts to implant in the minds of his students the love for the poetic phrase. She could still hear that class of sixty, yelling in every pitch:
-
-“**The desert and the illimitable air.**”
-
-“Do you get the beauty and swing of that? Say it again!”
-
-“**The desert and the illimitable air.**”
+1. This paragraph is abruptly cut off in the original printing. —﻿S.E. Editor ↩︎
 
 ===Chinese===
-幸而入学只消交十美元的注册费、一学期十二美元的学费，琼（June）才得以在州立大学度过之后的两年。
-
-同她来往的男生里，有一个读过她在英语课上写的几篇短篇小说后，对她说过一句：“亲爱的，你缺的是透视（perspective）。”日后琼回顾那两年，用的也正是她自认为的那种“透视”。
-
-功课她记得的很少。生物学那门她挂了科，因为大半的课都逃了，等到试卷摆到面前，她脑子里唯一记得的，只有“sport”（突变）这个词的定义。
-
-她还选了一门观鸟的课——也就是人人嘴上那种轻松好混的“水课”（bird course）——因为这门课每周有两次远足，穿过小镇四周的田野与树林，还因为她喜欢的一个男生同她一起选了它。
-
-美国文学课上给她印象最深的，是教授往学生脑子里栽种对诗意词句的热爱时那副徒劳劲儿。她至今还听得见那个六十人的班，用各种声调齐声吼叫：
-
-“**沙漠，和无边无际的天空。**”
-
-“听出这里头的美和韵律了没有？再念一遍！”
-
-“**沙漠，和无边无际的天空。**”
-
-===Original===
-The most valuable bit of information she received in rhetoric 3a was the fact that if you pressed the length of your forefinger to your upper lip every time a sneeze threatened, the spasm would be averted.
-
-June often had the occasion to do this in after years, and since it was always efficacious she sometimes wondered why people who were plagued with hay fever had never heard of it.
-
-The Latin professor was always quoting a line which he said came from one of Dickens’ novels. June didn’t know which one for she hadn’t read them all. “When found, make a note of it!” Fifteen or twenty times a day, this remark would be the signal for notebooks and pencils. She liked the Latin class because her seat was next to the window which looked out over the south campus to the forest where the pines were blue black. Every now and then a meadowlark threw her into a trance out of which it was hard to awaken.
-
-What stood out most clearly in her university life were the jobs she held in order to earn board and room and pocket-money.
-
-At the home of one professor where June washed dishes for her lunch and supper, it was necessary to say grace before eating. The three children said it, the old grandmother said it, the professor said it, his wife said it, and June had to say it too. Its simplicity made it very hard to say.
-
-===Chinese===
-修辞学3a课上她得到的最有价值的一条知识是：每逢喷嚏将临，把食指指身贴住上唇，那阵痉挛便可化解。
-
-日后琼常有机会用到这一招，又因为它回回灵验，她有时不免纳闷，那些被花粉热折磨的人怎么从来没听说过。
-
-拉丁文教授总爱引用一句话，说是出自狄更斯的某部小说。琼不知道是哪一部，因为她没有读全。“一旦发现，就记下来！”一天十几二十回，这句话便是掏本子和铅笔的号令。她喜欢拉丁文课，因为她的座位挨着窗，望得见南校园那边的树林，松树蓝黑蓝黑的。时不时有一只草地百灵把她唱得出神，半天回不过魂来。
-
-大学生活里她记得最清楚的，是为了挣饭钱、房钱和零用钱而打的那一份份工。
-
-在一位教授家里，琼靠洗盘子换午饭和晚饭，而那家饭前必须做祷告。三个孩子做，老祖母做，教授做，太太做，琼也得做。那祷告词简单得反而难以出口。
-
-===Original===
-> “Be present at our table, Lord.
- 
-
- Be here and every where, Adored.
- 
-
- Bless Thou this food and grant that we
- 
-
- May feast in Paradise with Thee.”
-
-===Chinese===
-> “愿主来到我们席上，
- 
-
- 又在此地、又在各处，受我们敬仰。
- 
-
- 求祢赐福这一餐，恩准我们有朝一日
- 
-
- 在乐园里与祢同席共享。”
-
-===Original===
-There was the job of the four babies, all under five years of age, and when one of them went to sleep, another would awaken it by crying. (Their sex was hard to determine.) And when June went into another room looking for a dry diaper for this one, still another would take the opportunity to fall off the couch. At one time, all of them were howling together and then June had to gather them up in her arms which were long enough to go around, fortunately, and finding an upholstered rocking-chair big enough to swallow them all, sang them to sleep. It was smothering work.
-
-Occasionally she had to scrub floors and beat rugs, and once she had to wash baby clothes and all the skin peeled off her knuckles. She swore over such work, but having accepted the job she could not turn it down when she found out what it was.
-
-Working for the Y.W.C.A. was difficult. For a while June set the tables and changed the linen for one hundred and fifty students and in return received her board. For several months she washed dishes after the one hundred and fifty (with two girls to help her dry them) and realized how simple a thing it was to wash dishes for a family of six.
-
-===Chinese===
-还有那份看四个婴儿的活儿，全都不满五岁，这个刚睡着，那个就一嗓子哭醒它。（连他们是男是女都难分辨。）琼到隔壁屋里给这个找块干尿布，第三个便趁机会从沙发上栽下去。有一回，四个一齐嚎啕，琼只好把他们统统搂进怀里——亏得她的胳膊够长，围得过来——又寻到一把大得能把他们全吞下去的软垫摇椅，唱着哄睡了他们。那真是叫人透不过气的活儿。
-
-偶尔她还得刷地板、拍地毯，有一回洗了一堆婴儿衣裳，指节上的皮整个儿蜕了下来。干这种活儿她少不了咒骂，可活儿既然应下了，等弄清内情也就没法推掉。
-
-在基督教女青年会（Y.W.C.A.）做工也难。有一阵子琼给一百五十个学生摆餐桌、换桌布，换来一份伙食。又有几个月，她跟在这一百五十人后头洗盘子（有两个姑娘帮她擦干），这才明白给一家六口洗碗是何等轻省的事。
-
-===Original===
-After that she moved her belongings into the home of a bootlegger to assist his wife in the care of the children and in return received board and room. June didn’t know she was working for a bootlegger and probably wouldn’t have minded. What forced her to leave was the evident amorous intention of her employer.
-
-Then there was Mrs. Wittle who was expecting her second baby in July. She was “three months gone” as she explained to June. And every afternoon at four when June came in from her last class, Mrs. Wittle gave her some flannels or diapers to hem and told her how it felt to be a prospective mother.
-
-“It’s so long since I had Edwin,” she told the girl, “that I’ve forgotten all about it and I’m absolutely terrified. And haven’t you always heard it was dangerous to have a baby at my age? I’m thirty-eight, you know.”
-
-“Mother was forty when she had her last baby,” June comforted her, “and it didn’t bother her a bit. She told me it was nothing at all and women made entirely too much fuss about such things.”
-
-“Some women have an easier time than others,” Mrs. Wittle said gloomily.
-
-June found her in tears one afternoon over a book of Upton Sinclair’s. “Just listen to *this*, June,” she almost wailed, and between the snuffles read an elaborately detailed scene of the birth of a child.
-
-“Now isn’t that horrible? I had forgotten it was as bad as all that. Oh, oh, oh!”
-
-===Chinese===
-打那以后，她把自己的行李搬进一个私酒贩子家里，帮他太太照看孩子，换来食宿。琼并不知道雇主是个私酒贩子，知道了多半也不在意。逼她离开的，是雇主那明摆着的觊觎之心。
-
-后来就是威特尔太太（Mrs. Wittle），七月里要生第二胎了。照她向琼解释的说法，她“有了三个月了”。每天下午四点，琼上完最后一堂课进来，威特尔太太便递给她几块法兰绒襁褓布或尿布让缝边，再对她讲讲做准妈妈的滋味。
-
-“自打生埃德温（Edwin）到现在，年头太久了，”她对姑娘说，“我都忘得一干二净，心里怕得要命。你不老听人说，我这个年纪生孩子危险么？我都三十八了，你知道。”
-
-“母亲生最后一个孩子的时候四十岁，”琼安慰她，“一点儿没受罪。她跟我说那根本不算什么，女人们在这种事上小题大做得太厉害了。”
-
-“有的女人就是比别的女人好过些。”威特尔太太阴郁地说。
-
-一天下午，琼发现她捧着厄普顿·辛克莱（Upton Sinclair）的一本书直掉眼泪。“你听听*这一段*，琼，”她差不多是哭喊着，抽抽搭搭地念了一段细到不能再细的生孩子场面。
-
-“这不吓死人吗？我都忘了竟有那么可怕。哎哟，哎哟，哎哟！”
-
-===Original===
-“I think it’s disgusting—I mean for a man to write stuff like that. It would be different if it were a woman. I suppose he hung over his wife’s bed while she was having a baby, carefully observing in order to make copy of it.”
-
-“He might have gone to a hospital,” Mrs. Wittle suggested, in the writer’s defense.
-
-“But they don’t let young authors in the maternity wards of hospitals to watch the birth of children.”
-
-“It is a rather disgusting idea, isn’t it,” Mrs. Wittle agreed, “a man watching his wife with scientific interest while she was in such agony. It’s humiliating enough to have to lie still and holler while you’re performing such an important piece of work.”
-
-“It does take away some of the dignity of motherhood, I should think. When a woman has to lie still and protest at the top of her voice, it makes her seem such a passive instrument instead of an active one—a child-bearer.”
-
-“I’ve been thinking of it all afternoon,” and Mrs. Wittle almost began to weep again, “and I think it’s outrageous that women should have to suffer so. Here they’ve been bringing children into the world for thousands of years, and they’re doing it in the same prehistoric way—a little chloroform maybe, but a lot of good that does! If it was men who had to bear children, you can bet doctors and scientists would find an easier way of doing it.”
-
-“Yes, and they glorify it and put a halo around motherhood, I suppose, so that we’ll keep on doing it,” June put in, becoming ardently feminist. “It would be much better if it could be regulated. First the woman should have a baby, then the man. The discomfort would be more evenly divided that way.”
-
-That night at supper the subject was rehashed, somewhat to June’s embarrassment, for Mrs. Wittle insisted on reading aloud the most gruesome bits of the story and commenting on them, every minute remembering more of her early agony. The cause of it sat very still in his chair, lest attention be called to him and he be sent out of the room. It was the custom of the Wittles to speak freely before Edwin, Mr. Wittle being something of a modern educationist, but occasionally in the midst of a most interesting discussion, Edwin found himself suddenly sent on an errand.
-
-===Chinese===
-“我看这叫人恶心——我是说，一个男人写这种东西。要是女人写的就不一样了。我猜他准是悬在他太太生孩子的床边，细细观察，好拿去当写作材料。”
-
-“他满可以上医院去看嘛。”威特尔太太替作家辩护道。
-
-“可医院产房不让年轻作家进去看生孩子呀。”
-
-“这主意是够恶心的，不是吗，”威特尔太太附和道，“男人带着科学的兴味，看着太太受那样的罪。你干着这么要紧的一件大事，却得直挺挺躺着、扯着嗓子喊叫，这已经够丢人的了。”
-
-“我看这确实夺走了几分母性的尊严。一个女人不得不直挺挺躺着，放开了嗓子叫唤，倒像是一件被动的工具，而不是主动的——一台生孩子的机器。”
-
-“我想了一下午，”威特尔太太差点又要哭了，“女人得受这样的罪，我认为简直岂有此理。她们把孩子带到这世上都几千年了，到今天还是用那一套史前的法子——兴许给点氯仿，可那顶得了什么用！要是生孩子的是男人，你放心，医生和科学家早就想出个省事的法子了。”
-
-“可不是，他们还把母性捧得神圣，头上画一圈光轮，我猜，就是好叫我们一直生下去，”琼插嘴，一股女权的热忱直往上冒。“真能规定一下才好。先让女人生一个，再让男人生一个。这样苦头才分得匀。”
-
-当晚吃晚饭时，这个题目又翻出来炒了一遍，弄得琼怪不好意思的——威特尔太太非要挑那故事里最骇人的段落高声念出来，一句句评点，每分钟都想起更多她当年的苦楚。那场苦难的祸根在椅子上坐得纹丝不动，生怕引来了注意，被打发出屋去。威特尔家向来当着埃德温的面无话不谈，威特尔先生多少算个新派教育家，可偶尔正谈到最有趣处，埃德温会发现自己忽然被打发出门办事去了。
-
-===Original===
-The next afternoon Mrs. Wittle remembered that in her distress she had forgotten to tell June about the rape which had occurred earlier in the book, and unable to convey all the excitement, turned to reading it aloud.
-
-“For my part,” Mrs. Wittle said as she put the book down, “I don’t see why it didn’t happen long before. It seems to me the physical side of marriage is the most important one and how these two people lived together so long!—why it’s contrary to human nature.”
-
-“My instructor said that the American race were as a rule so reticent about sex that they laid too much stress on the frankness of French literature. That applies not only to the people who read, but to the people who write. When they are frank, they go to such extremes,” June said.
-
-Not yet having read enough of Dr. Wittle’s library (he was professor of psychology) June could not give expression to her ideas as to suppressions. But Mrs. Wittle was not interested in generalities. She preferred debating whether or not rape was possible; cited cases in the newspapers, the opinions of her friends; told of things that had happened in her town when she was a girl; things that she had heard had happened in other towns.
-
-She hated to have June leave her to prepare supper.
-
-===Chinese===
-第二天下午，威特尔太太想起头天慌乱之中忘了告诉琼书前头那桩强暴的事，光靠讲又传不尽那份惊心动魄，索性又高声念了起来。
-
-“要叫我说，”威特尔太太放下书道，“我不明白怎么没早出这种事。依我看，婚姻里肉体那一面才是顶要紧的，这两个人居然同居了这么久！——这简直有悖人性。”
-
-“我们的老师说，美国人这个种族照例对性事讳莫如深，所以对法国文学的坦白又看得过重。这不但适用于读的人，也适用于写的人。他们一坦白起来，就走极端。”琼说。
-
-威特尔博士的书房（他是心理学教授）琼还没读够量，关于「压抑」还摆不出自己的见解。可威特尔太太对大道理不感兴趣。她爱争的是强暴到底可不可能；引报纸上的案子、朋友们的议论；讲她做姑娘时镇上出过的事，讲她听说别镇上出过的事。
-
-她最舍不得琼离开她去预备晚饭。
-
-===Original===
-For a month breakfasts were embarrassing meals to June. At that time investigations were being made in the city into the activities of midwives and every morning the most lurid of the newspapers was delivered at the Wittle door.
-
-After the editorial page had been torn out for Dr. Wittle, the rest of the paper was Mrs. Wittle’s in which to scavenge for news of salacious interest.
-
-The most interesting bits were read aloud and were greeted with noncommittal grunts by Dr. Wittle who had his sheets propped up before him.
-
-“What different ways are there for performing abortions? Have you ever heard, June? I must ask Mrs. Bigley when she comes over this afternoon.”
-
-“Oh, here’s a sad case. Young girl, eighteen, consulted Dr. S—— and told him that—”
-
-It wasn’t only from Mrs. Wittle that June was beginning to learn of sexual problems. Dr. Wittle’s library was an extensive one and contained not only some valuable works on psychology and education which June availed herself of, but also books on sexual pathology by Havelock Ellis, Forel, Krafft-Ebing, Brill and Freud. For the most part, she was repelled by what she read. She preferred her early glamorous idea of life and blotted out of her mind, as much as she could, the glimpse into the abnormal which her reading had given her.
-
-===Chinese===
-有一个月，早饭对琼来说是难堪的一顿。那时城里正在调查接生婆们的行当，每天早晨，最黄色耸动的那份报纸便准时送到威特尔家门口。
-
-社论版撕下来归威特尔博士，剩下的归威特尔太太，供她在里头刨食淫艳的新闻。
-
-顶有意思的段落会念出声来，威特尔博士把报纸支在面前，哼哼哈哈地不置可否。
-
-“堕胎都有几种法子？你听说过吗，琼？下午比格利太太（Mrs. Bigley）来，我一定得问问她。”
-
-“哦，这儿有个惨案子。年轻姑娘，十八岁，找S——大夫看病，跟他说——”
-
-琼开始接触性问题，还不光是打威特尔太太这儿来的。威特尔博士的藏书甚富，不但有心理学与教育学的若干珍贵著作供琼取用，还有霭理士（Havelock Ellis）、福雷尔（Forel）、克拉夫特-埃宾（Krafft-Ebing）、布里尔（Brill）和弗洛伊德（Freud）这些人谈性病理学的书。她读到的东西，大半叫她起反感。她更珍爱自己早年那套光艳的生活观，读书让她窥见的反常景象，她能从心里抹掉多少就抹掉多少。
-
-===Original===
-Even though June didn’t remember what she learned in classes, she would always remember the instructors. There was one group especially which afforded her a great deal of delight. And once she and her roommate were invited to tea by Mr. Lord, their instructor in rhetoric that semester.
-
-He was a very blonde, enthusiastic young man who tried to hide his enthusiasm by a drawl, rendered more effective by a Harvard accent (he had graduated from a western college). In the heat of discussion he almost lost his drawl and recovered it with a gasp, and as this was often, his discourses were punctuated with abrupt intakings of breath. He was one of a little group of English instructors who professed themselves modern and unfettered. It was rumored about the campus that indeed some of them were living together, perhaps Miss Hubbard and Mr. Lord, or maybe Miss Hubbard and Mr. Fenton. Nobody knew. Although there were other women in the group, everybody suspected Miss Hubbard because she read Oscar Wilde’s poetry aloud to her classes. An ephemeral flavor of sex hovered around her, and young men were drawn to her classes and held there.
-
-What clinched the matter was the report that she had read those verses of Swinburne in which the lines occur
-
-===Chinese===
-课堂上学了什么琼虽记不得，教员们她却一辈子忘不了。有一小拨人尤其给她添了无穷的乐子。有一回，她和同屋被洛德先生（Mr. Lord）请去喝茶——洛德先生是她们那一学期修辞课的教员。
-
-他是个头发很黄的热情青年，想用一种拖腔掩住自己的热情，一口哈佛腔又给这拖腔添了分量（他其实是西部一所学院毕业的）。讨论到热闹处，拖腔险些丢掉，他倒抽一口气又捡回来；这种情形既然常有，他的高谈阔论便时时被猛然的吸气声截断。他是英语教员里自命现代、自命无拘无束的那一小撮人之一。校园里传言，他们中间有的确实同居了，或许是哈伯德小姐（Miss Hubbard）和洛德先生，也或许是哈伯德小姐和芬顿先生（Mr. Fenton）。谁也说不清。这一拨里虽还有别的女教员，人人怀疑的偏是哈伯德小姐，因为她给班上高声念奥斯卡·王尔德（Oscar Wilde）的诗。一层转瞬即逝的性的气息萦绕着她，年轻学子被吸到她的课上，便被留在那儿。
-
-把这事钉死了的，是又一桩传闻：她念过斯温伯恩（Swinburne）的那几节诗，其中有这么几行
-
-===Original===
-> “Curled snakes that are fed from my breast
- 
-
- Bite hard lest remembrance come after
- 
-
- And press with new lips where you pressed.”
-
-===Chinese===
-> “从我心口得食的蜷曲的蛇
- 
-
- 咬紧了，只怕旧忆随后追来，
- 
-
- 再用新的唇，贴上你贴过的地方。”
-
-===Original===
-It was decided then once and for all that she was living with someone—not exactly immoral, but unmoral, it is true. Lots of literary people were like that and it was understood she was writing a book.
-
-So her angularity of form and feature was endowed with a decadent grace in the eyes of her students and the gasping blondness of Mr. Lord and the stentorian triteness of Mr. Fenton were disregarded in the awe they aroused as possible inspirers of passion.
-
-There were a few other young men and women in the same group—all instructors and all taking postgraduate courses, but these three stood out by their enthusiasm for things literary.
-
-It was rumored about the campus that at a picnic given by this group, some students came upon them engaged in theatricals. Mr. Lord was said to have been clothed only in his B.V.D.’s and a tiger skin (Miss Hubbard had one on her library floor) and was declaiming George Bernard Shaw while his blond shock of hair waved over his face. This report served only to turn the students of English to Shaw.
-
-===Chinese===
-于是事情就此论定：她果然同什么人同居着——说真的，谈不上「不道德」（immoral），只是「非道德」（unmoral）。文人里这样的多的是，何况大家还都知道她在写一本书。
-
-于是在学生们眼里，她那棱角分明的身段与眉目便平添了一种颓废的风致；而洛德先生那透不过气来的一头金发、芬顿先生那洪亮的平庸，倒没人计较了——他们作为情热的可能点燃者，激起的敬畏压倒了一切。
-
-同属这一拨的还有几对年轻男女——全是教员，也全在修研究生的课，可就数这三位对文学的热衷出挑。
-
-校园里还传言，这拨人有一次野餐，几个学生撞见他们在演戏。据说洛德先生身上只穿一套B.V.D.内衣裤（B.V.D.’s），肩上再披一张虎皮（哈伯德小姐书房地板上就铺着一张），一头乱金发飘在脸前，正高声朗诵萧伯纳（George Bernard Shaw）。这传闻的唯一后果，是学英语的学生都转向了萧伯纳。
-
-===Original===
-Mr. Fenton had an apartment in one of the large new apartment houses which had been built overlooking the campus and in which the more wealthy students had furnished flats.
-
-When the girls arrived, the tea-party was in full progress. Mr. Lord and Miss Hubbard were sitting side by side on a couch and leading the conversation.
-
-“But how can one really *know* without a trial marriage?” Miss Hubbard was saying languidly, while her bright sharp eyes sparkled around the group. And perhaps there was no answer because of the general rustle, attendant on the arrival of June and her roommate Regina. Then when Miss Hubbard assured June that there was plenty of room on the couch and Mr. Fenton had placed another chair for Regina, Mr. Lord brought back the conversation to where it was when the girls entered.
-
-===Chinese===
-芬顿先生在一栋新建的大公寓里有个套间——那片公寓楼就盖在俯瞰校园的坡上，家境宽裕些的学生都在里面置了带家具的住处。
-
-姑娘们到的时候，茶会正开在兴头上。洛德先生和哈伯德小姐并排坐在一张长沙发上，主持着谈话。
-
-“可不经试婚（trial marriage），一个人又怎么真能*了解*呢？”哈伯德小姐懒洋洋地说着，一双又亮又尖的眼睛在满屋人身上打转。之所以没人答话，也许是因为琼和同屋瑞吉娜（Regina）一进门带来的一阵窸窣。等哈伯德小姐招呼琼说沙发上尽有地方、芬顿先生也给瑞吉娜安了一把椅子，洛德先生便把谈话领回到姑娘们进门时的那一句。
-
-===Original===
-“How can one really know,” repeated Miss Hubbard, full of the italics of earnestness.
-
-“Know what?” Regina startled them all by asking.
-
-But such a question could never be answered directly and Miss Hubbard went on, “The only true mating is a complete harmony of the spiritual, mental and physical—and preferably in that order, my dear.”
-
-“But surely that’s the usual order. We usually get acquainted with a man before we marry him,” Regina put in matter-of-factly.
-
-“Not at all,” boomed Mr. Fenton. “Too many young things are attracted by mere physical passion.” A slight stir passed over the room. “They know little or nothing of their mate’s intellectual or spiritual life and care even less. In fact,” he went on in his best classroom manner, “it is by the sublimation of passion, or rather, the directing of it into higher channels that we arrive at the basis of an understanding.”
-
-===Chinese===
-“一个人怎么真能了解，”哈伯德小姐重复道，字字句句都带着加重语气的恳切。
-
-“了解什么？”瑞吉娜一开口，满座皆惊。
-
-可这样的问题从来不能直截了当地回答，哈伯德小姐接着说：“唯一真正的结合，是心灵、头脑与肉体的完全和谐——而且，亲爱的，最好就按这个次序。”
-
-“可这明明就是通常的次序嘛。我们嫁人之前，照例先跟那男人认识。”瑞吉娜就事论事地插了一句。
-
-“根本不是。”芬顿先生瓮声瓮气地说。“太多的小年轻儿，光叫肉体的情欲勾住了。”屋里轻轻骚动了一下。“他们对配偶的智识生活、精神生活懂得极少，甚至压根儿不放在心上。事实上，”他拿出课堂上最道地的派头接着说，“正是靠情欲的升华——或者不如说，靠把它导入更高的渠道——我们才达到理解的基础。”
-
-===Original===
-The ladies nodded in agreement. Somehow it was more fitting for a man to speak of passion than a woman.
-
-“But how long should a trial marriage last before one can really know?” spoke up Miss Smythe, English 2b, sitting on the edge of her chair and twitching with interest.
-
-This question, couched in her own italics, was a little too direct for Miss Hubbard, who went on, “I don’t know that I wouldn’t advise a rather full experience for women before marriage. How else can we get into direct contact with the intricate nature of man?”
-
-Another little stir, this time masculine. Mr. Lord *haw*ed rather loudly, settling himself more firmly between June and Miss Hubbard, and as the *haw* was understood to be the preface to a speech, everyone kept silent.
-
-===Chinese===
-女士们点头称是。不知怎么，情欲这题目由男人来讲，总比由女人来讲更得体。
-
-“可试婚得试多久，人才算真的了解呢？”斯迈思小姐（Miss Smythe）——英语2b的——开了口，人坐在椅子边上，好奇得直发颤。
-
-这个问题也带着她自己那套加重语气，对哈伯德小姐来说未免太直白了些，她接着说：“说不定我正要劝女人婚前把阅历攒得相当充分呢。不这样，我们怎能同男人那曲折复杂的本性直接打交道？”
-
-又一阵轻轻的骚动，这回是男士那边的。洛德先生“咳”了一声，相当响，把自己在琼和哈伯德小姐中间坐得更稳了些；这一声“咳”大家都明白是发言的开场白，于是人人屏息。
-
-===Original===
-“And when you speak of full experience, I presume you are thinking of a single standard for men and women—”
-
-“Yes, yes! That women should be allowed the freedom from condemnation that man enjoys, since in having freedom, it is generally understood that they will exercise it with the moderation natural to their sensibilities.”
-
-“But isn’t that presupposing”—June unconsciously fell into the didactic tone of the others. “But isn’t that presupposing that the mental and spiritual can only be reached through the physical?”
-
-“Or do you mean Platonic trial marriages?” Regina contributed.
-
-“You have to take into consideration the nature of the man and woman involved,” Miss Hubbard said gently, as from a height.
-
-===Chinese===
-“您说阅历充分，我想您指的是男女共守同一标准——”
-
-“正是，正是！女人也应当享有男人所享有的、不受谴责的自由；既然给了自由，一般也就认定，她们自会本着感受力天然所有的分寸去行使。”
-
-“可这岂不是预设了”——琼不知不觉也落进了旁人那种教训人的调门。“可这岂不是预设了，头脑的和心灵的东西，只有经过肉体才够得着么？”
-
-“还是说您指的是柏拉图式的试婚？”瑞吉娜贡献了一句。
-
-“那得看当事的男女各是什么性情。”哈伯德小姐温和地说，像是从高处俯视着说的。
-
-===Original===
-“Then too,” Miss Smythe reminded them, “one must remember the emotional wave line of women which stands in contradistinction to the steady even flow of that of man. After all, one cannot ignore the physiological basis of existence. According to recent tests made by Dr. Peraugh,” then remembering that the explanation of the tests was couched in language perhaps not fit for the ears of undergraduates and mixed company, she paused.
-
-“You mean those published in *Eros*?” Mr. Fenton helped her out.
-
-“Quite so,” Miss Hubbard agreed. “And do you remember those in an earlier issue which proved that woman’s brain is fully equal to a man’s and quite as capable of grappling with problems of state. There can be no doubt therefore that Pompadour and du Barry swayed the rulers of France, not through physical charm, but through their mental and spiritual qualities.”
-
-===Chinese===
-“还有呢，”斯迈思小姐提醒大家，“千万别忘了女人那波浪形的情绪曲线，同男人平稳均匀的流动恰成对照。归根结底，存在的生理基础是无法无视的。根据佩罗博士（Dr. Peraugh）近来的测验——”话到这儿她想起那些测验的说明所用的字眼，未必宜于本科生和男女混杂的场合入耳，便停住了。
-
-“您是指《厄洛斯》（*Eros*）上登的那些？”芬顿先生替她解了围。
-
-“正是。”哈伯德小姐附和。“更早一期上那几篇你们还记得吗——证明女人的头脑完全比得上男人，对付起国政大事来也绰绰有余。因此毫无疑问，蓬巴杜夫人（Pompadour）和杜巴里夫人（du Barry）左右法兰西的君主，靠的不是肉体魅力，而是她们的智识与心灵。”
-
-===Original===
-“But I can’t see that their physical qualities weren’t the basis,” June protested. “If du Barry hadn’t been beautiful she would have always been a milliner’s apprentice. As it was, she attracted men, and they were the ones who educated her till she passed out of their hands and became Louis XV’s mistress.”
-
-“You are getting down to specific cases, my dear,” Miss Hubbard reminded her, but before she could raise the conversation to generalities again, Regina had pitched in.
-
-“I liked du Barry,” she assured them. “She was so beautifully frank. When she discovered in her footman an old lover of hers, she honestly confessed in her memoirs to falling a victim to his charms and being faithless to the king and didn’t try to excuse herself. All she did was to admit she was a flighty creature and dismiss him from her service for fear she’d fall again.”
-
-“You must remember that French literature,” said Mr. Lord, succeeding where Miss Hubbard had failed, “is not restricted in the sense that English literature is. This freedom is apt to lead us to lay undue emphasis on that frankness and our reticence.”
-
-===Chinese===
-“可我看不出她们肉体上的长处就不是根基。”琼不服。“杜巴里若不是生得美，一辈子就是个女帽店学徒。她事实上就是靠美貌吸引了男人，男人们教育了她，直到她从他们手里转出去，成了路易十五（Louis XV）的情妇。”
-
-“你这是往具体个案上落了，亲爱的。”哈伯德小姐提醒她。可她还没来得及把谈话重新拔高到一般原理上去，瑞吉娜已经插了进来。
-
-“我喜欢杜巴里。”她向大家担保。“她坦白得那样漂亮。她在自己的男仆里发现一个旧情人，便老老实实在回忆录里供认自己又抵不住他的魅力、对国王不忠，并不替自己开脱。她所做的，只是承认自己是个轻浮性子，把他辞退出府，只怕自己再栽一回。”
-
-“你们得记住，法国文学，”洛德先生说，在哈伯德小姐失手之处旗开得胜，“不像英国文学那样处处受限。这种自由倒容易叫我们把人家的坦白、把我们自己的缄默都看得过重。”
-
-===Original===
-“But then there is always the implication,” Miss Smythe hastened to say, “of character in our sublimest moments. You must remember those lines of Henley—
-
-> “‘Some starlit garden grey with dew
- 
-
- Some chamber flushed with wine and fire
- 
-
- What matters so that I and you
- 
-
- Are worthy of our desire.’”
-
-“Ah! ‘Worthy’! That is the point,” said Miss Hubbard softly. “And those other lines—
-
-> “Some moment that will magnify the universal soul,
- 
-
- And quicken and control.”
-
-===Chinese===
-“可我们最庄严崇高的时刻里，总还含着品格的意味。”斯迈思小姐忙说。“亨利（Henley）那几行诗你们一定记得——
-
-> “‘任凭是星光下露水灰白的园子，
- 
-
- 还是酒与炉火映红的内室，
- 
-
- 有什么要紧——只要你和我
- 
-
- 当得起我们的欲望。’”
-
-“啊！‘当得起’！要害正在这里。”哈伯德小姐轻声说。“还有那几行——
-
-> “某一个将把这普世灵魂放大、
- 
-
- 令它奋起、又加以节制的时刻。”
-
-===Original===
-The usual pause that separates a quotation from the rest of the conversation fell and the guests began to deposit their empty cups and saucers on the center table and to brush the crumbs from their knees. And in the pause Regina jumped up.
-
-“Lordy, an editorial conference at five, and we’re late,” she reminded June.
-
-“You *must* come again,” Mr. Fenton assured them.
-
-“Yes, it has been very interesting,” was all the girls could say and as they went out they could hear Miss Hubbard italicizing—“‘Youth shows but half. See all. Be not afraid,’” and Mr. Lord’s “Quite so!”
-
-===Chinese===
-引文同谈话其余部分之间惯常的那截静默落了下来，客人们开始把空杯空碟送回中间的桌上，掸去膝上的碎屑。就在这静默里，瑞吉娜跳了起来。
-
-“老天，五点钟还有个编务会，咱们迟到了。”她提醒琼。
-
-“你们*一定*要再来。”芬顿先生向她们担保。
-
-“是啊，很有意思。”姑娘们只说得出这一句；出门时还听得见哈伯德小姐拖着强调的重音——“‘青春只显露一半。要看全部，莫要惊惶。’”——和洛德先生那句“正是如此！”
-
-===Original===
-“Do you suppose they hang over their teacups and worry about sex every afternoon?” June asked Regina as they were getting into bed that night to read history for an hour before going to sleep.
-
-“I wonder why they don’t live a full life as Miss Hubbard called it. Then they wouldn’t spend so much time gabbling about it.”
-
-“I don’t believe for one minute that she’s living with anybody, Regina. You know the rumors that go around the campus. This is the way it looks to me. Mr. Lord, probably, is urging her to take the fatal step and she feels she is in danger of doing it. That gives her a feeling of superiority over the other old maid instructors and she speaks with authority. But if she had taken it, she wouldn’t talk so much about it, or if she did talk, what she’d say would have made more sense.
-
-“Do you know, I’d like to write a theme for Mr. Lord only it would get me in a mess—”
-
-===Chinese===
-“你说，他们是不是每天下午都悬在茶杯上头，操心性的问题？”当夜上床时琼问瑞吉娜——两人照例要读上一个钟头历史再睡。
-
-“我不明白，他们干吗不去过哈伯德小姐所谓的充实生活。那就用不着花这么多工夫瞎聊它了。”
-
-“她跟什么人同居，我一分钟也不信，瑞吉娜。校园里那些闲话你也听见了。照我看是这样：多半是洛德先生在撺掇她迈出那致命的一步，她也觉得自己有迈出去的危险。这让她在其他老姑娘教员面前生出一种优越感，说起话来便带着权威。可她真要迈过了，就不会这么成天挂在嘴上；就算还说，说出来的话也该更有道理些。”
-
-“你知道吗，我倒想给洛德先生写一篇作文，只是那会给我惹一身麻烦——”
-
-===Original===
-“What sort of theme? Your brain is entirely too active, June.” Regina settled back, glad to postpone the history reading for a time.
-
-“On those things they were talking about this afternoon.” June pondered deeply. “Well in the first place, you know by all sorts of ways whether you like a man physically or not. You can tell without living with him first, I should think. And you can tell whether a man keeps himself clean and what sort of table manners he has, so you get an idea of what breakfast with him would be like in the morning. That’s the physical side of it.
-
-“On the other side, the mental and spiritual, all the men we know and talk to try to impress us with their mentality and they put their best mental clothes on for us just as a male bird displays all its beauty of coloring for the sake of the female. Not that they want to marry us. They just want our admiration, the same as we like theirs.”
-
-===Chinese===
-“什么作文？你的脑子实在太活跃了，琼。”瑞吉娜往后一靠，巴不得把读历史往后推一推。
-
-“就写他们今天下午谈的那些。”琼深深地思量起来。“首先，一个男人肉体上合不合你的意，你自有种种法子知道。我看不必先同居也说得出来。男人爱不爱干净、吃饭是什么做派，你也看得出，这样他早晨那顿早饭会是什么光景，你心里就有了个谱。这是肉体的一面。
-
-“另一面，头脑的和心灵的，凡是同我们认识、同我们说话的男人，个个都想拿他的智识折服我们，把智识上最好的衣裳穿给我们看，正如雄鸟为了雌鸟炫出自己全部羽色的美。倒不是他们想娶我们。他们要的只是我们的叹服，跟我们爱他们的叹服一样。”
-
-===Original===
-“That disposes of trial marriages, in a superficial way,” Regina agreed.
-
-“Unless a trial marriage lasted for several years,” June went on very seriously, “it wouldn’t do any good. For any shorter time, a man would feel that he’s on his good behavior and just show off all the time—put his best foot first. Of course on a desert island the time could be shorter, but not in our present civilization when a man is away all day working and sometimes the woman, too.
-
-“Then if you lived with one man for a year or so and got tired of him, physically and mentally—and found he hadn’t any depths to discover, then I should think you’d lack the courage to change and take another mate for fear you’d tire again.
-
-“Such a course would just lead to promiscuity, I should think, even though it deserves a more dignified name than promiscuity.”
-
-===Chinese===
-“这么一来，试婚就算叫你三言两语打发掉了。”瑞吉娜表示同意。
-
-“试婚除非一试好几年，”琼极其正经地说下去，“否则毫无用处。短于这个时日，男人只觉得自己在客气期里，从头到尾光是卖弄——拣最好看的一只脚朝前放。当然，在荒岛上时日可以短些，可在咱们眼前这个文明里不成——男人成天在外头做工，有时连女人也一样。
-
-“再说，你要是同一个男人过了一年上下，肉体上、精神上都腻了——又发现他没有什么深水可供你探——那我想你再要换个配偶，就没了胆量，生怕再腻一回。
-
-“这样一套做法，我看只会引到滥交上去，哪怕它配得上一个比‘滥交’体面些的名目。”
-
-===Original===
-“Promiscuity wouldn’t be so bad,” Regina said thoughtfully. “There’s Madame du Barry. Think of the education you’d get by living with one man after another. That is, if you have a receptive mind and pick out intelligent men.”
-
-“But couldn’t you get it without the physical side entering in?” June protested, a little shocked.
-
-“No,” Regina decided. “You’d get just the smattering of an education. If you want to make an intensive study, you’d have to live with the man who knew all you wanted to know. You see with women of brains, an intelligent man uses his mental charms rather than physical to captivate her.”
-
-“Yes, and when the personal equation enters in, you learn much more than when you’re studying by yourself. I was slumping in history till you joined the class in January. Then I felt I had to go you one better, so I’ve been studying like mad ever since.”
-
-“I want a thorough knowledge of biology,” Regina went on dreamily.
-
-===Chinese===
-“滥交也没什么不好。”瑞吉娜若有所思。“杜巴里夫人不就是。想想看，一个男人接一个男人地同住下来，你能受多大的教育。当然啦，得你脑子肯接纳，还得会挑聪明男人。”
-
-“可这些不掺肉体那一面，难道就学不来？”琼不服，有点惊骇。
-
-“学不来。”瑞吉娜断定。“那至多学个皮毛。你要做精深的研究，就得同那个你想知道的他全知道的男人才行。你要明白，对有头脑的女人，聪明的男人靠的是智识的魅力而不是肉体去俘获她。”
-
-“对，而且一旦加进个人的那个变数，你学到的东西比独自一个人啃多得多。一月份你插班进来之前，我历史正走下坡路呢。打那以后我觉得非压你一头不可，就发疯似的用起功来。”
-
-“我要把生物学彻头彻尾学个透。”瑞吉娜做梦似的接着说。
-
-===Original===
-“But who would want to live with a man like Professor Hawkins”—June interrupted her practically.
-
-Regina made a wry face. “That’s the trouble. You’ve got to have a mental and physical combination and I suppose it’s rare. No, I couldn’t ever live with Professor Hawkins.”
-
-“Even if we were immoral—”
-
-“No, unmoral,” Regina corrected.
-
-“Either way. As long as you’re independent about it, you don’t care whether people call you the one or the other. Anyway, even if we were immoral we couldn’t—we wouldn’t have any opportunity—we probably wouldn’t even be asked if we did have the opportunity of knowing them—to live with the men we wanted to; Anatole France, for instance, or Fritz Kreisler, or H. G. Wells. But think what we’d learn if we could!”
-
-The girls sighed.
-
-===Chinese===
-“可谁愿意同霍金斯教授（Professor Hawkins）那样的男人过日子呢”——琼实际得很，打断了她的梦。
-
-瑞吉娜做了个苦脸。“麻烦就在这儿。又得有头脑又得有肉体，两样合在一起，我看是少有。不，霍金斯教授我是万万不能同住的。”
-
-“就算我们不道德——”
-
-“不，是非道德。”瑞吉娜纠正她。
-
-“随便哪个。只要你自立，人家叫你哪个你都不在乎。反正，就算我们不道德，我们也办不到——我们不会有那样的机会——就算真有机会结识他们，人家也多半不会来问我们——同我们想同住的男人去同住；比如阿纳托尔·法朗士（Anatole France），比如弗里茨·克莱斯勒（Fritz Kreisler），比如H·G·威尔斯（H. G. Wells）。可想想看，要是办得到，我们能学到多少东西！”
-
-姑娘俩叹了口气。
-
-===Original===
-And there were the other conversations that would always be remembered. One morning Regina cut a class to interview Mrs. Rose Pastor Stokes who was lecturing at the university on socialism. The girls took turns getting stories for the school paper and the well known radical had fallen to Regina, much to her delight. She was still blazing with enthusiasm that afternoon at tea, and her eyes had red lights in them. Tomorrow she would talk with equal fire of Benvenuto Cellini but today radicalism, as expressed by Mrs. Stokes, flowed through her veins.
-
-“What a wonder she is! Didn’t you think she was stunning, June? Tall and distinguished and just as poised!” (Poised was one of Regina’s favorite words at the time.)
-
-“And she was so lovely to me. She said she had red hair the color of mine and that I reminded her of herself when she was a girl. That was a real compliment, I think. She told me how she worked in a factory on the East Side of New York when she was a girl and how she struggled for an education in the university settlement there. And this New York millionaire came along and married her. There’s romance for you. It’ll make a ripping story for tomorrow morning’s paper. I’ll write it after tea.”
-
-Socialism as a creed did not appeal to Regina. Perhaps it was because on the only occasions she had attended the Socialist local in the town, two of her instructors had been there, and held positions as executives in the branch. This was sufficient evidence that socialists were not persecuted, as she had imagined, and that free speech was not merely a phrase in the constitution. She could learn all she wanted on the subject from her economics professor, who was a well-read and nonpartisan teacher. “I am an instructor,” he once told them, “not a politician.” So Regina, partly as a result of American indifference to politics and partly through a Nietzschean conviction that the mob wasn’t worth assisting, learned just enough about socialism to pass her term examinations in political economy, and no more.
-
-===Chinese===
-还有些别的谈话，也是一辈子忘不了的。一天上午，瑞吉娜逃了课去采访来校讲社会主义的罗斯·帕斯特·斯托克斯夫人（Rose Pastor Stokes）。姑娘们轮着替校报跑新闻，这位鼎鼎大名的激进分子恰好落到瑞吉娜头上，喜得她不行。当天下午喝茶时她还在燃烧，眼睛里透着红光。明天她谈起本韦努托·切利尼（Benvenuto Cellini）来也会是同样的火头，可今天，流在她血管里的是斯托克斯夫人口中的激进主义。
-
-“她这个人多了不起！琼，你不觉得她风头十足吗？高高的个子，气度出众，又那样沉得住气！”（“沉得住气”是瑞吉娜当时最爱用的词之一。）
-
-“她对我可爱护了。她说自己从前也长一头我这种颜色的红头发，说我让她想起做姑娘时的自己。我想这才真是句恭维话。她给我讲她小时候在纽约东区一家工厂做工，又怎样在当地的大学社区服务所（university settlement）里挣扎着求学。后来这位纽约百万富翁出现了，娶了她。这才叫传奇。明天早晨的报纸有顶呱呱的报道好写了。喝完茶我就动笔。”
-
-社会主义作为一种信条，打动不了瑞吉娜。也许是因为她仅有的几回出席镇上社会党支部的场合，就有两位她的教员在场，还在支部里担任着干事。这足以证明社会主义者并不像她想的那样受迫害，言论自由也不光是宪法里的一个空词。这个题目她想学多少，从她的经济学教授那儿就能学多少——那位教授博览群书，不带党派色彩。“我是教员，”他有一回跟她们说，“不是政客。”于是瑞吉娜，一半出于美国人对政治的漠不关心，一半出于尼采式的信念——群氓不值得搭救——把社会主义学到刚刚够通过政治经济学学期考试的地步，多一点也不肯学。
-
-===Original===
-“I told Mrs. Stokes why I wasn’t interested in Socialism and she laughed at me and said I was very young.” Regina dimpled ruefully. “So I told her I would like to hear about her activities in the birth control movement, since they didn’t teach that in Economics 1b and didn’t have a society in the town.”
-
-“You’re not going to say anything about that in the *Mirror*,” Regina’s fiancé Ray broke in. “We’d be suppressed and probably we’d be canned.”
-
-“There you are—there’s your free speech,” pointed out Jim, who had his astute moments.
-
-“Here is part of the feminist movement which people don’t know about except when they pick up their papers and find out Mrs. Stokes has gone to jail for a month for distributing pamphlets on the subject. What wouldn’t tenement mothers give to have one of those pamphlets. But they haven’t any chance to learn until the newspapers agitate for it and the legislature changes the laws. It’s up to the press.”
-
-===Chinese===
-“我告诉斯托克斯夫人我为什么对社会主义没兴趣，她笑我，说我年纪太小。”瑞吉娜懊恼地现出酒窝。“于是我就告诉她，我倒想听听她在节育运动里做的事，因为经济学1b课上不教这个，镇上连这么个团体也没有。”
-
-“这件事你可别往《镜报》（*Mirror*）上写。”瑞吉娜的未婚夫雷（Ray）插进来。“报要被封的，咱们多半也得给开除。”
-
-“瞧——这就是你们的言论自由。”吉姆（Jim）点破道，他也有精明的时候。
-
-“女权运动里有一块，人们全然不知，直到拿起报纸，才发现斯托克斯夫人因为散发这个题目的传单坐了一个月牢。那些廉租公寓（tenement）里的母亲们，为了得到一张那样的传单，什么不肯拿出来。可她们没有任何机会知道，除非报界造起舆论、立法机构改了法律。这就得看报界的了。”
-
-===Original===
-“You’re editor, Jim. If Regina or I wrote an article on the history of the birth control movement, would you print it?” June asked.
-
-“Nope.”
-
-“Of course not. You haven’t the guts. But this is what would happen. The article would be printed and you and the person who wrote it would be called up before the dean and expelled. The rest of the staff would stand back of you, print a farewell edition of the paper, shouting for liberty and free speech, and they also would get kicked out. An uproar in a university of five thousand students wouldn’t go unnoticed and just because Regina’s father was President of the Board of Trade and Jim’s father owns railroads, the big papers would make a stir. And in all the fuss, people would hear about birth control—it would be advertised, so to speak, and mothers would cry for it. And demand is always followed by supply—so there you are.”
-
-“I love the way we sit around and talk about what we could do,” Regina sniffed. “Get a couple of people like Mrs. Stokes on the staff and something would be done.”
-
-“Bah! placed in the same situation we are, she’d do just what we do—nothing! Besides,” Jim suddenly remembered, “I thought we decided last week we were Nietzscheans.”
-
-“That’s one way of getting away from responsibilities,” Regina protested, still under the influence of Mrs. Stokes.
-
-“I’ll stick to Nietzsche,” June decided consistently. “Why give up several years of good fun and education and incur the wrath of the worthy Mr. Henreddy by fighting for a mob of stupid, dirty people. They haven’t gumption enough to lift up their voices and complain. I’ll fight for myself and for what I want and that will keep me busy, I guess. I’m not in danger of having babies yet a while, so why worry? And I want another sandwich!”
-
-===Chinese===
-“你是主编，吉姆。要是瑞吉娜或者我写一篇节育运动历史的文章，你登不登？”琼问。
-
-“不登。”
-
-“当然不登。你没这个胆子。可真要登了，事情会是这样的：文章印出来，你同写文章的人被叫到院长跟前，开除出校。报馆其余的人给你撑腰，出一期告别专号，大喊自由和言论自由，于是他们也被撵出去。一所五千名学生的大学里闹出这么一场风波，不会没人理会；又单凭瑞吉娜的父亲是商会主席、吉姆的父亲拥有铁路这两条，大报就会掀起一阵动静。闹哄哄之中，人们就听说了节育——等于给它做了广告——母亲们就要哭着喊着要它。而有需求必有供给——瞧，就这么回事。”
-
-“我就爱看咱们这副坐着空谈的样子。”瑞吉娜嗤了一声。“报馆里放进几个斯托克斯夫人那样的人，事情才办得成。”
-
-“呸！把她搁在咱们这步田地，她也只能干咱们干的事——什么也不干！再说，”吉姆忽然想起来，“我记得上礼拜咱们就说定了，咱们是尼采主义者。”
-
-“这是甩脱责任的一个法子罢了。”瑞吉娜抗议，她还在斯托克斯夫人的影响之下。
-
-“我还是守着我的尼采。”琼一以贯之地拿定了主意。“干吗去为一群又蠢又脏的人打抱不平，赔上几年好玩的时光和学业，还惹得可敬的亨雷迪先生（Mr. Henreddy）动怒。他们连抬起嗓子抱怨一声的志气都没有。我要为我自个儿、为我要的东西去拼，我看这就够我忙的了。眼下我还远没有生孩子的危险，操哪门子心？我还要一块三明治！”
-
----
-===Original===
-There were three poets who visited the university that year, and caused much discussion—John Masefield, Edgar Lee Masters and Vachel Lindsay.
-
-Before the first arrived June cut all her classes, spent the day in the library, gloating over *The Everlasting Mercy*, *The Widow in the Bye Street*, *The Daffodil Fields* and *Dauber*. Regina, Ray and Jim followed her example and there were energetic discussions of Masefield, Masters and Lindsay.
-
-“It’s a good thing we read Masefield’s stuff before he got here,” Regina said over the inevitable cup of tea. “In that huge auditorium he was the hardest man to hear! But I think he’s a wonder.”
-
-“I think he was bashful, he sounded so muffled; but I’d much rather have a poet act that way. Lindsay was too flamboyant. As a matter of fact,” June continued, “Masefield acted as though he were shy and unwilling. He probably needed the money. Books of poetry are never best sellers.”
-
-“I was all prepared not to like him,” Ray confessed. “I have a prejudice against English writers coming over to America to be hailed as geniuses. We pay too little attention to our own product to know whether it’s any good or not. We take English writers for granted. But Masefield’s all right and I think his poetry’s great stuff.”
-
-===Chinese===
-那一年有三位诗人来过这所大学，掀起过许多议论——约翰·梅斯菲尔德（John Masefield）、埃德加·李·马斯特斯（Edgar Lee Masters）和韦切尔·林赛（Vachel Lindsay）。
-
-头一位到之前，琼逃了全天的课，在图书馆里泡了一整天，把《永恒的仁慈》（*The Everlasting Mercy*）、《小街寡妇》（*The Widow in the Bye Street*）、《水仙花田》（*The Daffodil Fields*）和《涂抹匠》（*Dauber*）贪婪地咂摸了个够。瑞吉娜、雷和吉姆有样学样，于是梅斯菲尔德、马斯特斯和林赛成了他们激烈谈论的题目。
-
-“幸亏他来之前咱们就读了梅斯菲尔德的东西。”瑞吉娜就着那杯少不了的茶说。“在那座大礼堂里，就数他的话最难听清！不过我认为他是个奇才。”
-
-“我看他是怯场，声音才那样发闷；可我倒宁可诗人是这副样子。林赛就太花哨了。其实，”琼接着说，“梅斯菲尔德那副样子，又是羞怯，又是不情愿。他多半是缺钱。诗集从来成不了畅销书。”
-
-“我原本一门心思准备不喜欢他。”雷坦白道。“我对英国作家跑来美国、被捧作天才这件事存着偏见。咱们对自家的东西注意得太少，连它好坏都不知道。对英国作家，咱们照单全收。不过梅斯菲尔德确实不错，他的诗是好东西。”
-
-===Original===
-It was an opinion that was echoed by the several thousand students who went to hear him. And when it was rumored that Masefield had actually been a sailor, and had acted as assistant bartender in a New York saloon, there was a run on the library for his books. He was a man who had “lived,” it was decided.
-
-Whether free verse was really poetry was a much debated question for a time. Vachel Lindsay had declaimed verse of the open road, immaculately dressed in an evening suit.
-
-“The incongruity of his dress and the roughness of his poetry sets me against him,” Regina insisted. “Let him wander around the Middle West dressed in corduroys and recite in the wheat fields if he wants to. The farmers and field hands probably looked on him as a lunatic, that is, unless he composed and chanted as he worked, pitching hay, for instance. He’d be like sailors with their chanteys in that case and in establishing a precedent all sorts of songs of the fields would crop up.”
-
-“I understand that’s what he did do,” June put in. “He worked in the fields, living the life of the people, and writing a poetry of the people. His songs are like the negro melodies in the south—they have real beauty—or like the cowboy songs which have never been well done.
-
-“What I object to about the man is his misplaced enthusiasm in appearing before two or three thousand students who have little appreciation of art or beauty. If he’d blackened his face to recite ‘General Booth Enters Heaven’ they might have enjoyed his recitation as they would a minstrel show. As it was, his way of reciting was unprecedented and therefore ridiculous and they didn’t catch at all the lilting music of it. I didn’t myself until I read it the next day and got away from the spirit of the crowd in judging it.”
-
-===Chinese===
-去听他演讲的几千名学生也同声这样认为。等传言说梅斯菲尔德真的当过水手、还在纽约一家酒馆里当过助理酒保，图书馆里他的书立刻被抢借一空。大家论定：这是个“经历过生活”的人。
-
-自由体诗算不算真正的诗，一度是争得很凶的问题。韦切尔·林赛朗诵过大路之歌，身上却穿着一尘不染的晚礼服。
-
-“他那身行头同他诗里的粗粝这样不搭调，叫我先就存了反感。”瑞吉娜一口咬定。“他要乐意，就叫他穿着灯芯绒裤子满中西部流浪，到麦田里去朗诵好了。农场主和庄稼汉们多半当他是个疯子——除非他是边干活边编边唱的，比方说垛干草的时候。真那样，他就像唱着号子的水手，而且既开下这个先例，各色各样的田庄歌谣都会冒出来。”
-
-“我了解到的正是这么回事。”琼插话。“他在田里干过活，过着老百姓的日子，写着老百姓的诗。他的歌就像南方的黑人歌谣——真有美——又像牛仔歌谣，只是牛仔歌谣从来没有搞好过。
-
-“我反感这人的地方，是他那份热忱用错了地方，跑到两三千个对艺术和美没多少鉴赏力的学生面前去朗诵。他要是把脸涂黑了朗诵《布斯将军进天堂》（‘General Booth Enters Heaven’），他们没准儿倒能欣赏，就像看一场黑脸滑稽剧（minstrel show）似的。照当时那样，他那一套朗诵前无古人，于是便显得可笑，里头轻快跳荡的音乐他们一点儿也没听出来。连我自己也没听出来——直到第二天读了原诗，避开人群的情绪再来评判，才听出来。”
-
-===Original===
-Then came Edgar Lee Masters, not in person, but in the shape of a small green volume from which Mr. Lord read short “vitriolic” epitaphs. The adjective was Mr. Lord’s.
-
-Immediately rhetoric instructors were deluged with themes in free verse, and a free verse column appeared in the *Mirror*.
-
-“It’s a marvelous piece of work,” Jim decreed. “Anybody who has lived in a small Middle Western town would know that. It’s real poetry because it has a languorous, sad rhythm in it, a desolate undercurrent note that you feel in an ugly little town on a summer afternoon.”
-
-“You’re inspired,” June laughed. “I distrust it as poetry because everyone is so enthusiastic and is trying so hard to imitate it. They think it’s easy. I’m something of a snob, I suppose, but I think true poetry is like true music, not to be appreciated by the multitude. Look at Germany. It produces Wagner, and people only accept him under protest and are bored to death if they have to sit through a Wagnerian opera. Most German music is sickly sentimental stuff—waltzes played by fat beery men on huge horns. That’s what makes the multitude thrill.
-
-“And look at us. We produce an Edgar Allan Poe—a great poet—and he dies of starvation. The crowd has never raved about him. But look at the furor about Masters. It’s a vulgar enthusiasm in which I refuse to join.”
-
-===Chinese===
-随后来的是埃德加·李·马斯特斯，不是本人到场，而是化身为绿色小书一册，洛德先生从里头挑短的“刻毒”墓志铭念给大家听。这形容词是洛德先生的原话。
-
-修辞课教员们立刻被自由体诗的作文淹了顶，《镜报》上也开出了自由体诗专栏。
-
-“这是一部了不起的作品。”吉姆下裁断似的说。“在中西部小镇住过的人都看得出来。这是真正的诗，因为里头有一种慵懒、忧伤的节奏，一股荒凉的底音——正是丑陋小镇的夏日午后你感觉到的那种。”
-
-“你来神了。”琼笑。“我信不过它是诗，因为人人都这么狂热，人人这么起劲地模仿。他们以为它容易。我大概多少算个势利眼，可我认为真正的诗同真正的音乐一样，不该指望大众来欣赏。看德国。德国出了个瓦格纳，人们还老大不情愿地才接受他，要是非坐到底听完一部瓦格纳歌剧，能腻烦死。德国音乐大半是病态感伤的货色——满身啤酒气的胖子们吹着大号奏出的圆舞曲。叫大众心头发颤的正是这个。
-
-“再看咱们。咱们出了个埃德加·爱伦·坡（Edgar Allan Poe）——一位大诗人——他活活饿死。大众从来没为他疯狂过。再看看马斯特斯激起的热闹。那是种庸俗的狂热，我拒绝加入。”
-
-===Original===
-Then, just as the free verse mood was beginning to dissolve, Scott Nearing, another socialist lecturer arrived, and wild political articles and dissertations on free speech filled the columns of the *Mirror* and there was something else to talk of at tea.
-
-“That’s American democracy for you,” sniffed Regina, “a man is kicked out of one state university for expressing himself too freely, and is allowed to lecture at another. Why won’t the people in authority be consistent? That’s another reason why I can’t believe in socialism—capitalists are never consistently oppressive.”
-
-And so the teatime debates went on—whether capitalists did more harm than good, whether state control had ever been successful, the possibility of a brotherhood of man—and usually concluded each day with a realization that all discussion was futile.
-
-“No use talking, I’m going into the railroad business when I’ve finished my course and no socialistic ideas will keep me from becoming the president of a railroad.”
-
-“And I’m going to write novels that are best sellers just to make a living,” Ray decided, “and all my desire to devote myself to art and perfection won’t keep me from doing it.”
-
-“I’d like to get a job on a big daily paper and my fun in going out after stories or running a woman’s page will keep me from worrying because the press is governed by its advertisers.”
-
-“Me too,” Regina agreed, then—“I’m afraid we’re awfully lacking in ideals.”
-
-===Chinese===
-随后，就在自由体诗的热劲将要散去的时候，又一位社会主义演说家斯科特·尼尔林（Scott Nearing）到了，火辣辣的政论和论言论自由的宏文填满了《镜报》的栏页，茶会上又有了新的谈资。
-
-“这就是给你们的美式民主。”瑞吉娜嗤之以鼻，“一个人因为言论太自由被一所州立大学撵走，另一所却容他登台演讲。掌权的人怎么就不肯前后一贯呢？这也是我没法信社会主义的又一条理由——资本家们压迫起来从来不彻底。”
-
-茶会上的辩论就这样继续着——资本家是害多于利还是利多于害，国家统制可曾有过成功的先例，人类手足之情有无可能——而每天照例以发现一切讨论皆属徒劳而收场。
-
-“没什么可说的，我一读完课程就进铁路界，什么社会主义思想也拦不住我当上铁路公司的总裁。”
-
-“我要专写畅销小说谋生。”雷拿定了主意，“我对艺术和完美的全部向往，也拦不住我这么干。”
-
-“我想在一家大日报找个差事，出去跑新闻、编妇女版的那点乐趣，会叫我不去操心报界受广告商摆布这件事。”
-
-“我也是。”瑞吉娜同意，接着——“恐怕咱们太缺理想了。”
+1. 本段在原版初印中截然而止。——编者 S.E. ↩︎

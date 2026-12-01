@@ -11,12 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -65,12 +59,6 @@ There was an unusual stillness abroad; no sound to be heard save the distant, ti
 ### II / 二
 
 ### II /
-
-### II /
-
-### II / 二
-
-### II / 二
 
 ### II / 二
 ===Original===
@@ -212,12 +200,6 @@ Cazeau once more ate his supper alone; for Athénaïse went to her room, and the
 
 ### III /
 
-### III /
-
-### III /
-
-### III /
-
 ### III / 
 ===Original===
 
@@ -279,10 +261,6 @@ The old woman stooped and picked up the keys from the floor. It was really all o
 
 ### IV /
 
-### IV /
-
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -321,10 +299,6 @@ Three days later she wrote to Montéclin that she had abandoned herself to his c
 三天后她写信给蒙特克兰，说自己已把自己全然托付给他的主张了。它再不合她的诚实脾性，也比带着满腔怨毒过下去强——像过去两个月那样。
 
 ### V / 五
-
-### V /
-
-### V /
 
 ### V /
 
@@ -370,10 +344,6 @@ But he went doubly armed after that, and intimated that the precaution was not n
 可打那以后他就有了双份的戒备，还透出口风说，这防备并非多余——外头正放着他性命的狠话呢。
 
 ### VI / 六
-
-### VI /
-
-### VI /
 
 ### VI /
 
@@ -438,10 +408,6 @@ She had revolved certain plans in her mind during the past hour or so. Her prese
 
 ### VII /
 
-### VII /
-
-### VII /
-
 ### VII / 
 ===Original===
 
@@ -492,10 +458,6 @@ She watched Gouvernail walk down the street, and could find no fault with his be
 她望着古弗奈尔顺街走远，挑不出他行止的毛病。他走出去老远，还听得见她摇椅的吱呀声。他纳闷这个“可怜的小东西”进城来做什么，想着回头碰巧记起来时问问西尔维。
 
 ### VIII / 八
-
-### VIII /
-
-### VIII /
 
 ### VIII /
 
@@ -594,8 +556,6 @@ A little later Athénaïse called out, “Good night, Mr. Gouvernail.”
 
 ### IX /
 
-### IX /
-
 ### IX / 
 ===Original===
 
@@ -640,8 +600,6 @@ The touch of friendly hands and caressing arms had been very grateful. Henceforw
 友好的手、爱抚的臂膀的那点触摸，受用极了。往后有古弗奈尔在跟前安慰她，她再不会孤单、再不会愁苦了。
 
 ### X / 十
-
-### X /
 
 ### X /
 
@@ -713,8 +671,6 @@ At the station she handed him her purse, and he bought her ticket, secured for h
 到了车站，她把钱包交给他；他替她买了票，占好一个舒适的包厢座，托运了箱子，把大包小包一件件妥妥当当地送上车。她感激极了。他紧紧握了握她的手，举帽为礼，走开了。他是个明白人，输也输得漂亮；仅此而已。可他转身朝马车走去的时候，心里想的是：“天哪，疼啊，疼啊！”
 
 ### XI / 十一
-
-### XI /
 
 ### XI /
 

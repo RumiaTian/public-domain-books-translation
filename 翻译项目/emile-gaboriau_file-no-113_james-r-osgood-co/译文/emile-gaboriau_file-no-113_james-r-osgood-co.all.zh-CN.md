@@ -1997,1711 +1997,6 @@ But their absence did not prevent the file of papers relating to Prosper’s cas
 另一个是拉乌尔·德·拉戈尔先生。
 但他们的缺席并不妨碍普罗斯佩一案的卷宗日日增厚；到下一个星期一——失窃后的第五天——帕特里让先生认为，自己手里已握有足以压垮被告的足够的道义证据。
 
-## IX / 九
-===Original===
-
-Not far from the Palais Royal, in the Rue St. Honoré, is the sign of “La Bonne Foi,” a small establishment, half café and half shop, extensively patronized by the people of the neighborhood.
-It was in the smoking-room of this modest café that Prosper, the day after his release, awaited M. Verduret, who had promised to meet him at four o’clock.
-The clock struck four; M. Verduret, who was punctuality itself, appeared. He was more red-faced and self-satisfied, if possible, than the day before.
-As soon as the servant had left the room to obey his orders, he said to Prosper:
-“Well, are our commissions executed?”
-“Yes, monsieur.”
-“Have you seen the costumer?”
-“I gave him your letter, and everything you ordered will be sent to the Archangel tomorrow.”
-“Very good; you have not lost time, neither have I. I have good news for you.”
-The “Bonne Foi” is almost deserted at four o’clock. The hour for coffee is passed, and the hour for absinthe has not yet come. M. Verduret and Prosper could talk at their ease without fear of being overheard by gossiping neighbors.
-M. Verduret drew forth his memorandum-book, the precious diary which, like the enchanted book in the fairytale, had an answer for every question.
-“While awaiting our emissaries whom I appointed to meet here, let us devote a little time to M. de Lagors.”
-At this name Prosper did not protest, as he had done the night previous. Like those imperceptible insects which, having once penetrated the root of a tree, devour it in a single night, suspicion, when it invades our mind, soon develops itself, and destroys our firmest beliefs.
-The visit of Lagors, and Gypsy’s torn letter, had filled Prosper with suspicions which had grown stronger and more settled as time passed.
-“Do you know, my dear friend,” said M. Verduret, “what part of France this devoted friend of yours comes from?”
-“He was born at St. Remy, which is also Mme. Fauvel’s native town.”
-“Are you certain of that?”
-“Oh, perfectly so, monsieur! He has not only often told me so, but I have heard him tell M. Fauvel; and he would talk to Mme. Fauvel by the hour about his mother, who was cousin to Mme. Fauvel, and dearly beloved by her.”
-“Then you think there is no possible mistake or falsehood about this part of his story?”
-“None in the least, monsieur.”
-“Well, things are assuming a queer look.”
-And he began to whistle between his teeth; which, with M.
-
-===Chinese===
-
-离王宫不远，圣奥诺雷街上，有一块招牌叫“诚实”，一家半咖啡馆半铺子的小店，街坊四邻常来光顾。
-获释后的第二天，普罗斯佩就在这家不起眼的咖啡馆的吸烟室里，等候韦尔迪雷先生——对方约好四点见面。
-时钟敲了四下；韦尔迪雷先生——守时本人的化身——到了。他的脸比昨天更红，神气也比昨天更自得，倘若这还可能的话。
-堂倌领命出去后，他立刻对普罗斯佩说：
-“怎么样，交给咱们的事办妥了吗？”
-“办妥了，先生。”
-“戏装店老板见过了？”
-“我把您的信交给他了；您订的一切明天就送到大天使旅馆。”
-“很好；您没有耽搁，我也没有。我有好消息告诉您。”
-四点钟的“诚实”咖啡馆几乎无人。喝咖啡的时辰已过，喝苦艾酒的时辰未到。韦尔迪雷先生和普罗斯佩尽可以从容交谈，不怕被爱饶舌的邻座听见。
-韦尔迪雷先生掏出他的记事本——那本珍贵的日记，像童话里的魔法书一样，问什么都能答上来。
-“在等咱们派出去的密使来会合之前，咱们先花点工夫在德·拉戈尔先生身上。”
-听到这个名字，普罗斯佩没有像前一夜那样抗议。怀疑就像那些肉眼难见的虫子，一旦钻进树根，一夜之间就能把树吃空；它侵入我们的心，很快便滋长起来，摧毁我们最坚固的信念。
-拉戈尔的来访，还有吉普赛那封被撕碎的信，早已使普罗斯佩疑窦丛生，而且随着时间过去，疑心越来越重、越来越定。
-“您可知道，我亲爱的朋友，”韦尔迪雷先生说，“您这位深情的朋友是法国哪个地方的人？”
-“他生在圣雷米，那也是佛维尔太太的故乡。”
-“这一点您拿得准？”
-“哦，拿得准极了，先生！他不只常对我这样说，我还亲耳听他对佛维尔先生说过；他还同佛维尔太太一谈几个钟头，谈他的母亲——佛维尔太太的表亲，她生前最疼爱的人。”
-“那么您认为，他这段经历没有什么差错或谎言之处的可能？”
-“丝毫没有，先生。”
-“嗯，事情可就越看越蹊跷了。”
-说着他咬着牙吹起口哨来；这在韦
-
-===Original===
-
-Verduret, was a sign of intense inward satisfaction.
-“What seems so, monsieur?” inquired Prosper.
-“What has just happened; what I have been tracing. *Parbleu!*” he exclaimed, imitating the manner of a showman at a fair, “here is a lovely town, called St. Remy, six thousand inhabitants; charming boulevards on the site of the old fortifications; handsome hotel; numerous fountains; large charcoal market, silk factories, famous hospital, and so on.”
-Prosper was on thorns.
-“Please be so good, monsieur, as to explain what you﻿—”
-“It also contains,” continued M. Verduret, “a Roman triumphal arch, which is of unparalleled beauty, and a Greek mausoleum; but no Lagors. St. Remy is the native town of Nostradamus, but not of your friend.”
-“Yet I have proofs.”
-“Naturally. But proofs can be fabricated; relatives can be improvised. Your evidence is open to suspicion. My proofs are undeniable, perfectly authenticated. While you were pining in prison, I was preparing my batteries and collecting munition to open fire. I wrote to St. Remy, and received answers to my questions.”
-“Will you let me know what they were?”
-“Have patience,” said M. Verduret as he turned over the leaves of his memoranda. “Ah, here is number one. Bow respectfully to it, ’tis official.”
-He then read:
-“ ‘**Lagors**﻿—Very old family, originally from Maillane, settled at St. Remy about a century ago.’ ”
-“I told you so,” cried Prosper.
-“Pray allow me to finish,” said M. Verduret.
-“ ‘The last of the Lagors (Jules-René-Henri) bearing without warrant the title of count, married in 1829 Mlle. Rosalie-Clarisse Fontanet, of Tarascon; died December 1848, leaving no male heir, but left two daughters. The registers make no mention of any person in the district bearing the name of Lagors.’
-“Now what do you think of this information?” queried the fat man with a triumphant smile.
-Prosper looked amazed.
-“But why did M. Fauvel treat Raoul as his nephew?”
-“Ah, you mean as his wife’s nephew! Let us examine note number two: it is not official, but it throws a valuable light upon the twenty thousand livres income of your friend.”
-“ ‘*Jules-René-Henri* de Lagors, last of his name, died at St. Remy on the 29th of December, 1848, in a state of great poverty. He at one time was possessed of a moderate fortune, but invested it in a silkworm nursery, and lost it all.
-
-===Chinese===
-
-尔迪雷先生，是心满意足到极点的表示。
-“什么蹊跷，先生？”普罗斯佩问。
-“就是刚刚查出来的这件事。*好家伙！*”他喊道，学着集市上耍把式的口吻，“有这么一座可爱的城，名叫圣雷米，六千人口；旧城基上修了漂亮的环城林荫道；气派的旅店；数不清的喷泉；大炭市，丝厂，著名的医院，等等等等。”
-普罗斯佩如坐针毡。
-“劳驾，先生，请您解释您——”
-“它城里还有一座，”韦尔迪雷先生继续说，“美轮美奂、无与伦比的罗马凯旋门，一座陵墓；可就是没有拉戈尔家。圣雷米是诺查丹玛斯的故乡，不是您那位朋友的。”
-“可我有证据。”
-“那自然。可证据可以伪造；亲戚也可以现编。您那些凭据靠不住。我的证据才无可否认，有凭有据，千真万确。您在牢里熬日子的那阵子，我在备炮弹药，准备开火。我写信去圣雷米，人家回信答了我的问题。”
-“能告诉我都问了些什么吗？”
-“有耐心点，”韦尔迪雷先生一面翻着记事本一面说，“啊，第一条在这儿。恭恭敬敬向它行礼吧，这是官方的。”
-他念道：
-“‘**拉戈尔家**——极古老的家族，祖籍马亚讷，约一百年前迁居圣雷米。’”
-“我说什么来着！”普罗斯佩喊道。
-“请容我念完。”韦尔迪雷先生说。
-“‘末代拉戈尔（儒勒-勒内-亨利），无凭无据地顶着伯爵头衔，一八二九年娶塔拉斯孔的罗莎莉-克拉丽丝·丰塔内小姐为妻；一八四八年十二月去世，没有男性后嗣，留下两个女儿。登记册上查不到本地区另有姓拉戈尔的人。’
-“现在您觉得这情报怎么样？”胖子带着得胜的微笑问。
-普罗斯佩惊愕不已。
-“那佛维尔先生为什么把拉乌尔当侄子待？”
-“啊，您是说当内侄！咱们看看第二条：这条不是官方的，可它把您那位朋友那两万利弗尔年金照得雪亮。”
-“‘儒勒-勒内-亨利·德·拉戈尔，末代拉戈尔，一八四八年十二月二十九日死于圣雷米，贫困潦倒。他原有一份中等的家产，但投进了养蚕场，赔了个精光。
-
-===Original===
-
-“ ‘He had no son, but left two daughters, one of whom is a teacher at Aix, and the other married a retail merchant at Orgon. His widow, who lives at Montagnette, is supported entirely by one of her relatives, the wife of a rich banker in Paris. No person of the name of Lagors lives in the district of Arles.’
-“That is all,” said M. Verduret; “don’t you think it enough?”
-“Really, monsieur, I don’t know whether I am awake or dreaming.”
-“You will be awake after a while. Now I wish to remark one thing. Some people may assert that the widow Lagors had a child born after her husband’s death. This objection has been destroyed by the age of your friend. Raoul is twenty-four, and M. de Lagors has not been dead twenty years.”
-“But,” said Prosper thoughtfully, “who can Raoul be?”
-“I don’t know. The fact is, I am more perplexed to find out who he is, than to know whom he is not. There is one man who could give us all the information we seek, but he will take good care to keep his mouth shut.”
-“You mean M. de Clameran?”
-“Him, and no one else.”
-“I have always felt the most inexplicable aversion toward him. Ah, if we could only get his account in addition to what you already have!”
-“I have been furnished with a few notes concerning the Clameran family by your father, who knew them well; they are brief, but I expect more.”
-“What did my father tell you?”
-“Nothing favorable, you may be sure. I will read you the synopsis of this information:
-“ ‘Louis de Clameran was born at the Château de Clameran, near Tarascon. He had an elder brother named Gaston, who, in consequence of an affray in which he had the misfortune to kill one man and badly wound another, was compelled to fly the country in 1842. Gaston was an honest, noble youth, universally beloved. Louis, on the contrary, was a wicked, despicable fellow, detested by all who knew him.
-“ ‘Upon the death of his father, Louis came to Paris, and in less than two years had squandered not only his own patrimony, but also the share of his exiled brother.
-“ ‘Ruined and harassed by debt, Louis entered the army, but behaved so disgracefully that he was dismissed.
-“ ‘After leaving the army we lose sight of him; all we can discover is, that he went to England, and thence to a German gambling resort, where he became notorious for his scandalous conduct.
-“ ‘In 1865 we find him again at Paris.
-
-===Chinese===
-
-“‘他没有儿子，只留下两个女儿：一个在埃克斯当教师，另一个嫁了奥尔贡的一个零售商。他的寡妇住在蒙塔涅特，全靠一位亲戚接济度日——那亲戚是巴黎一位富银行家的太太。阿尔勒地区再无姓拉戈尔的人居住。’
-“就这些，”韦尔迪雷先生说，“您觉得不够吗？”
-“说真的，先生，我都不知道自己是醒着还是在做梦。”
-“过一会儿您就醒了。现在我要指出一件事。也许有人会说，拉戈尔寡妇在丈夫死后生过一个孩子。这个反对意见被您朋友的年纪驳倒了。拉乌尔二十四岁，而德·拉戈尔先生死了还不到二十年。”
-“可是，”普罗斯佩若有所思地说，“拉乌尔究竟会是谁呢？”
-“我不知道。说实话，弄清他不是谁，比弄清他是谁还难。有一个人，能把咱们要的情报一五一十倒出来；可他会把嘴闭得严严的。”
-“您是说德·克拉默朗先生？”
-“正是他，没别人。”
-“我一向对他怀着一种说不清的厌恶。啊，要是能把他的底细也弄到手，同您已掌握的拼在一起！”
-“令尊给我提供了一些关于克拉默朗家的札记；他同他们熟。札记很简略，但我想还会有下文。”
-“家父对您说了些什么？”
-“您可以想见，没有一句好话。我念给您听听这份材料的摘要：
-“‘路易·德·克拉默朗生在塔拉斯孔附近的克拉默朗堡。他有个哥哥叫加斯东；加斯东因一场斗殴——他不幸打死一个人、重伤另一个——被迫于一八四二年逃亡国外。加斯东是个正直高尚的青年，人见人爱。路易却恰恰相反，是个邪恶卑劣的家伙，认识他的人无不憎恶。
-“‘父亲死后，路易来到巴黎，不到两年，不但挥霍尽了自己的那份遗产，连流亡在外的哥哥那一份也挥霍掉了。
-“‘破产又债务缠身，路易进了军队；可是行为不检点到极点，被开除了。
-“‘离开军队后他就没了音讯；只查得出他去了英国，又从英国转到一个德国赌窟，在那里以丑行出了名。
-“‘一八六五年，我们又发现他回到了巴黎。
-
-===Original===
-
-He was in great poverty, and his associates were among the most depraved classes.
-“ ‘But he suddenly heard of the return of his brother Gaston to Paris. Gaston had made a fortune in Mexico; but being still a young man, and accustomed to a very active life, he purchased, near Orloron, an iron-mill, intending to spend the remainder of his life in working at it. Six months ago he died in the arms of his brother Louis. His death provided our De Clameran an immense fortune, and the title of marquis.’ ”
-“Then,” said Prosper, “from all this I judge that M. de Clameran was very poor when I met him for the first time at M. Fauvel’s?”
-“Evidently.”
-“And about that time Lagors arrived from the country?”
-“Precisely.”
-“And about a month after his appearance Madeleine suddenly banished me?”
-“Well,” exclaimed M. Verduret, “I am glad you are beginning to understand the state of affairs.”
-He was interrupted by the entrance of a stranger.
-The newcomer was a dandified-looking coachman, with elegant black whiskers, shining boots with fancy tops; buff breeches, and a yellow waistcoat with red and black stripes.
-After cautiously looking around the room, he walked straight up to the table where M. Verduret sat.
-“What is the news, Master Joseph Dubois?” said the stout man eagerly.
-“Ah, patron, don’t speak of it!” answered the servant: “things are getting warm.”
-Prosper concentrated all his attention upon this superb domestic. He thought he recognized his face. He had certainly somewhere seen that retreating forehead and those little restless black eyes, but where and when he could not remember.
-Meanwhile, Master Joseph had taken a seat at a table adjoining the one occupied by M. Verduret and Prosper; and, having called for some absinthe, was preparing it by holding the water aloft and slowly dropping it in the glass.
-“Speak!” said M. Verduret.
-“In the first place, patron, I must say that the position of valet and coachman to M. de Clameran is not a bed of roses.”
-“Go on: come to the point. You can complain tomorrow.”
-“Very good. Yesterday my master walked out at two o’clock. I, of course, followed him. Do you know where he went? The thing was as good as a farce. He went to the Archangel to keep the appointment made by ‘Nina Gypsy.’ ”
-“Well, make haste. They told him she was gone. Then?”
-“Then? Ah! he was not at all pleased, I can tell you.
-
-===Chinese===
-
-他穷困潦倒，同一些最下等的败类为伍。
-“‘可他忽然听说哥哥加斯东回了巴黎。加斯东在墨西哥发了财；但他还年轻，又过惯了奔波的日子，便在奥洛龙附近买下一座炼铁厂，打算后半辈子就干这一行。半年前，他死在弟弟路易的怀里。他的死给咱们这位德·克拉默朗先生送来一笔巨大的财产，还有一个侯爵的头衔。’”
-“那么，”普罗斯佩说，“由此我判断：我头一回在佛维尔先生府上见到德·克拉默朗先生时，他很穷？”
-“显然。”
-“大约就在那个时候，拉戈尔从外省来到巴黎？”
-“正是。”
-“他露面约一个月之后，玛德莱娜就突然不许我登门了？”
-“嘿，”韦尔迪雷先生喊道，“我很高兴，您总算开始看明白局势了。”
-他的话被一个进来的陌生人打断。
-来客是个花花公子模样的车夫：黑颊须油光乌亮，靴子锃亮、靴统讲究；鹿皮马裤，黄背心上带着红黑条纹。
-他小心地把屋里扫视一圈，径直走向韦尔迪雷先生坐的桌子。
-“有什么消息，约瑟夫·杜布瓦师傅？”胖子急切地问。
-“唉，老板，别提了！”仆人答道，“事情热起来了。”
-普罗斯佩把全部注意力集中在这位气派非凡的仆人身上。他觉得这张脸眼熟。这个后缩的额头、这双不安分的黑眼睛，他肯定在哪儿见过；可是何地何时，想不起来了。
-这时，约瑟夫师傅已在韦尔迪雷先生和普罗斯佩邻桌坐下；叫了苦艾酒，正把水壶高高举起，让水一滴一滴慢慢落进杯子里，调制他的酒。
-“说吧！”韦尔迪雷先生说。
-“首先，老板，我得说一句：给德·克拉默朗先生当贴身仆人兼车夫，可不是躺在玫瑰床上。”
-“接着说，说正题。牢骚明天再发。”
-“好。昨天我家老爷两点钟出的门。我当然跟着。您猜他去了哪儿？那场面简直是一出闹剧。他去大天使旅馆赴‘妮娜·吉普赛’约的会。”
-“快些讲。人家告诉她走了。后来呢？”
-“后来？嘿！他可一点都不痛快，我告诉您。
-
-===Original===
-
-He hurried back to the hotel where the other, M. de Lagors, awaited him. And, upon my soul, I have never heard so much swearing in my life! M. Raoul asked him what had happened to put him in such a bad humor. ‘Nothing,’ replied my master, ‘except that little devil has run off, and no one knows where she is; she has slipped through our fingers.’ Then they both appeared to be vexed and uneasy. Lagors asked if she knew anything serious. ‘She knows nothing but what I told you,’ replied Clameran; ‘but this nothing, falling in the ear of a man with any suspicions, will be more than enough to work on.’ ”
-M. Verduret smiled like a man who had his reasons for appreciating at their just value De Clameran’s fears.
-“Well, your master is not without sense, after all; don’t you think he showed it by saying that?”
-“Yes, patron. Then Lagors exclaimed, ‘If it is as serious as that, we must get rid of this little serpent!’ But my master shrugged his shoulders, and laughing loudly said, ‘You talk like an idiot; when one is annoyed by a woman of this sort, one must take measures to get rid of her administratively.’ This idea seemed to amuse them both very much.”
-“I can understand their being entertained by it,” said M. Verduret; “it is an excellent idea; but the misfortune is, it is too late to carry it out. The nothing which made Clameran uneasy has already fallen into a knowing ear.”
-With breathless curiosity, Prosper listened to this report, every word of which seemed to throw light upon past events. Now, he thought, he understood the fragment of Gypsy’s letter. He saw that this Raoul, in whom he had confided so deeply, was nothing more than a scoundrel. A thousand little circumstances, unnoticed at the time, now recurred to his mind, and made him wonder how he could have been so blind so long.
-Master Joseph Dubois continued his report:
-“Yesterday, after dinner, my master decked himself out like a bridegroom. I shaved him, curled his hair, and perfumed him with special care, after which I drove him to the Rue de Provence to call on Mme. Fauvel.”
-“What!” exclaimed Prosper, “after the insulting language he used the day of the robbery, did he dare to visit the house?”
-“Yes, monsieur, he not only dared this, but he also stayed there until midnight, to my great discomfort; for I got as wet as a rat, waiting for him.”
-“How did he look when he came out?” asked M. Verduret.
-
-===Chinese===
-
-他匆匆赶回旅馆，另一位，德·拉戈尔先生，正在那里等他。老天在上，我这辈子没听人那样骂过！拉乌尔先生问他出了什么事，把他气成这样。‘没什么，’我家老爷答，‘只是那条小毒蛇溜了，没人知道她在哪儿；她从咱们指缝里滑掉了。’两人顿时又恼又慌。拉戈尔问，她是不是知道什么要紧的事。‘除了我对你说过的，她什么都不知道，’克拉默朗答，‘可这点东西，只要落进一个心里有疑的人耳朵里，就够他用的了。’”
-韦尔迪雷先生微微一笑，像个对德·克拉默朗的恐惧自有理由作出恰当估价的人。
-“您那位老爷总算没有蠢到家；他这句话，不就显出几分见识吗？”
-“是的，老板。接着拉戈尔喊道：‘要是真有那么严重，就得除掉这条小毒蛇！’可我家老爷耸耸肩，放声大笑说：‘你说的是傻话；叫这种女人缠上了，就得想办法，让她*走官方的路子*消失。’这个主意似乎把他们俩都逗乐了。”
-“他们乐，我懂得，”韦尔迪雷先生说，“主意确实妙；可惜的是，动手已经太迟。让克拉默朗不安的那‘点东西’，已经落进了一只内行的耳朵。”
-普罗斯佩屏息听着这份报告，其中每个字仿佛都在给往事投下一线光。此刻，他想，他读懂了吉普赛那封信的残片。他看清了：这个被他如此推心置腹的拉乌尔，不过是个恶棍。当初不曾留意的一千件小事，此刻一一回到脑际，使他诧异自己怎么会瞎了这么久。
-约瑟夫·杜布瓦师傅继续报告：
-“昨天晚饭后，我家老爷把自己打扮得像个新郎倌。我给他刮脸、卷头发、喷香水，格外用心；然后赶车送他去普罗旺斯街，拜访佛维尔太太。”
-“什么！”普罗斯佩喊道，“盗窃案那天他放了那么些无礼的话，居然还敢登门？”
-“敢，先生；他不但敢登门，还在那儿一直待到半夜，害得我好苦；我等他，淋得像只落汤鼠。”
-“他出来时神色怎样？”韦尔迪雷先生问。
-
-===Original===
-
-“Well, he certainly looked less pleased then when he went in. After putting away my carriage, and rubbing down my horses, I went to see if he wanted anything; I found the door locked, and he swore at me like a trooper, through the keyhole.”
-And, to assist the digestion of this insult, Master Joseph here gulped down a glass of absinthe.
-“Is that all?” questioned M. Verduret.
-“All that occurred yesterday, patron; but this morning my master rose late, still in a horrible bad humor. At noon Raoul arrived, also in a rage. They at once began to dispute, and such a row! why, the most abandoned housebreakers and pickpockets would have blushed to hear such Billingsgate. At one time my master seized the other by the throat and shook him like a reed. But Raoul was too quick for him; he saved himself from strangulation by drawing out a sharp-pointed knife, the sight of which made my master drop him in a hurry, I can tell you.”
-“But what did they say?”
-“Ah, there is the rub, patron,” said Joseph in a piteous tone; “the scamps spoke English, so I could not understand them. But I am sure they were disputing about money.”
-“How do you know that?”
-“Because I learned at the Exposition that the word ‘argent’ means money in every language in Europe; and this word they constantly used in their conversation.”
-M. Verduret sat with knit brows, talking in an undertone to himself; and Prosper, who was watching him, wondered if he was trying to understand and construct the dispute by mere force of reflection.
-“When they had done fighting,” continued Joseph, “the rascals began to talk in French again; but they only spoke of a fancy ball which is to be given by some banker. When Raoul was leaving, my master said, ‘Since this thing is inevitable, and it must take place today, you had better remain at home, at Vésinet, this evening.’ Raoul replied, ‘Of course.’ ”
-Night was approaching, and the smoking-room was gradually filling with men who called for absinthe or bitters, and youths who perched themselves up on high stools, and smoked their pipes.
-“It is time to go,” said M. Verduret; “your master will want you, Joseph; besides, here is someone come for me. I will see you tomorrow.”
-The newcomer was no other than Cavaillon, more troubled and frightened than ever. He looked uneasily around the room, as if he expected the whole police force to appear, and carry him off to prison.
-
-===Chinese===
-
-“嘿，出来时的神色，可比进去时差多了。我把车安顿好、把马擦干之后，进去看他要不要什么；房门锁着，他隔着锁眼把我骂了个狗血喷头。”
-为了消化这一顿骂，约瑟夫师傅在这里灌下了一杯苦艾酒。
-“就这些？”韦尔迪雷先生问。
-“昨天就这些，老板；可今天早晨，我家老爷起得晚，还是一肚子邪火。中午拉乌尔来了，也是怒气冲冲。两人立刻吵了起来，好家伙，那动静！最下等的撬门贼和扒手听了那种污言秽语都要脸红。有一阵，我家老爷掐住对方的脖子，把他像根芦苇似的摇。可拉乌尔手快；他抽出一把尖刀，才没被掐死；我家老爷一见那刀，赶紧撒手，我告诉您。”
-“可他们说些什么？”
-“唉，难就难在这儿，老板，”约瑟夫哭丧着脸说，“那两个坏蛋说的是英语，我听不懂。不过我敢保他们吵的是钱。”
-“你怎么知道的？”
-“因为博览会上我学过，‘argent’这个词在欧洲什么语言里都是钱的意思；他们俩说话，这个词不离口。”
-韦尔迪雷先生皱着眉头坐在那里，低声自言自语；普罗斯佩望着他，心想他是不是想单凭思虑之力，把那场争吵理出头绪、拼出原委。
-“他们吵完，”约瑟夫继续说，“两个坏蛋又改说法语了；可他们只谈某银行家要办的一场化装舞会。拉乌尔临走时，我家老爷说：‘这事反正躲不掉，既然非今天不可，你今晚就待在家里，待在韦西内。’拉乌尔回答：‘那当然。’”
-夜快来了，吸烟室渐渐坐满了人：有叫苦艾酒或比特酒的，有跨上高凳叼着烟斗的年轻人。
-“该走了，”韦尔迪雷先生说，“你家老爷要用你了，约瑟夫；再说，找我的人也来了。明天见。”
-来人不是别人，正是卡瓦永，比以往任何时候都更加惶恐不安。他不安地环顾室内，仿佛料想全体警察随时会破门而入，把他抓进监狱。
-
-===Original===
-
-He did not sit down at M. Verduret’s table, but stealthily gave his hand to Prosper, and, after assuring himself that no one was observing them, handed M. Verduret a package, saying:
-“She found this in a cupboard.”
-It was a handsomely bound prayerbook. M. Verduret rapidly turned over the leaves, and soon found the pages from which the words pasted on Prosper’s letter had been cut.
-“I had moral proofs,” he said, handing the book to Prosper, “but here is material proof sufficient in itself to save you.”
-When Prosper looked at the book he turned pale as a ghost. He recognized this prayerbook instantly. He had given it to Madeleine in exchange for the medal.
-He opened it, and on the flyleaf Madeleine had written, “Souvenir of Notre Dame de Fourvières, 17 January, 1866.”
-“This book belongs to Madeleine,” he cried.
-M. Verduret did not reply, but walked toward a young man dressed like a brewer, who had just entered the room.
-He glanced at the note which this person handed to him, and hastened back to the table, and said, in an agitated tone:
-“I think we have got them now!”
-Throwing a five-franc piece on the table, and without saying a word to Cavaillon, he seized Prosper’s arm, and hurried from the room.
-“What a fatality!” he said, as he hastened along the street: “we may miss them. We shall certainly reach the St. Lazare station too late for the St. Germain train.”
-“For Heaven’s sake, where are you going?” asked Prosper.
-“Never mind, we can talk after we start. Hurry!”
-Reaching Palais Royal Place, M. Verduret stopped before one of the hacks belonging to the railway station, and examined the horses at a glance.
-“How much for driving us to Vésinet?” he asked of the driver.
-“I don’t know the road very well that way.”
-The name of Vésinet was enough for Prosper.
-“Well,” said the driver, “at this time of night, in such dreadful weather, it ought to be﻿—twenty-five francs.”
-“And how much more for driving very rapidly?”
-“Bless my soul! Why, monsieur, I leave that to your generosity; but if you put it at thirty-five francs﻿—”
-“You shall have a hundred,” interrupted M. Verduret, “if you overtake a carriage which has half an hour’s start of us.”
-“*Tonnerre de Brest!*” cried the delighted driver; “jump in quick: we are losing time!”
-And, whipping up his lean horses, he galloped them down the Rue de Valois at lightning speed.
-
-===Chinese===
-
-他没有在韦尔迪雷先生的桌边坐下，只是悄悄握了握普罗斯佩的手；确信无人注意后，把一个小包递给韦尔迪雷先生，说：
-“她在一个柜子里找到的。”
-那是一本装帧精美的祈祷书。韦尔迪雷先生飞快地翻动书页，很快便找到了那几页——贴在普罗斯佩那封信上的字，就是从这几页上剪下来的。
-“我先前有的是道义上的证据，”他把书递给普罗斯佩，说，“可这里是一件物证，单凭它就足以救您。”
-普罗斯佩一看那本书，脸白得像死人。他立刻认出了这本祈祷书。他把它送给了玛德莱娜，换回了那枚圣牌。
-他翻开书，扉页上有玛德莱娜的字迹：“富维耶尔圣母院留念，一八六六年一月十七日。”
-“这本书是玛德莱娜的！”他喊道。
-韦尔迪雷先生没有回答，却朝一个刚进屋、穿着像酿酒工人的年轻人走去。
-他扫了一眼那人递来的字条，急步回到桌边，激动地说：
-“我想，咱们这回逮住他们了！”
-他把一枚五法郎的硬币丢在桌上，对卡瓦永一句话也没说，抓起普罗斯佩的胳膊，匆匆出了咖啡馆。
-“真是倒霉透顶！”他沿街疾行时说，“咱们也许要错过他们。到圣拉扎尔车站时，圣日耳曼的火车肯定赶不上了。”
-“看在老天的份上，您要到哪里去？”普罗斯佩问。
-“别问，上了路再说。快！”
-到了王宫广场，韦尔迪雷先生在火车站的一排出租马车前站住，把马匹一眼打量过去。
-“拉我们去韦西内，多少钱？”他问车夫。
-“那条路我不大熟。”
-韦西内这个名字，普罗斯佩一听就明白了。
-“好吧，”车夫说，“这么晚了，天气又这么恶劣，得——二十五个法郎。”
-“要是赶得飞快呢，再加多少？”
-“我的天！嗳，先生，这就看您大方不大方了；您要是给三十五个法郎——”
-“给你一百，”韦尔迪雷先生打断他，“只要你追上一辆先咱们半个钟头出发的马车。”
-“*布雷斯特的响雷！*”车夫喜出望外，“快上车：别误了时辰！”
-他扬鞭抽响他那几匹瘦马，闪电般冲下了瓦卢瓦街。
-
-## XXII The Catastrophe / 二十二 大祸临头
-===Original===
-
-Such are the facts that, with an almost incredible talent for investigation, had been collected and prepared by the stout man with the jovial face who had taken Prosper under his protection, M. Verduret.
-Reaching Paris at nine o’clock in the evening, not by the Lyons road as he had said, but by the Orleans train, M. Verduret hurried up to the Archangel, where he found the cashier impatiently expecting him.
-“You are about to hear some rich developments,” he said to Prosper, “and see how far back into the past one has to seek for the primary cause of a crime. All things are linked together and dependent upon each other in this world of ours. If Gaston de Clameran had not entered a little café at Tarascon to play a game of billiards twenty years ago, your money-safe would not have been robbed three weeks ago.
-“Valentine de la Verberie is punished in 1866 for the murder committed for her sake in 1840. Nothing is neglected or forgotten, when stern Retribution asserts her sway. Listen.”
-And he forthwith related all that he had discovered, referring, as he went along, to a voluminous manuscript which he had prepared, with many notes and authenticated proofs attached.
-During the last week M. Verduret had not had twenty-four hours’ rest, but he bore no traces of fatigue. His iron muscles braved any amount of labor, and his elastic nature was too well tempered to give way beneath such pressure.
-While any other man would have sunk exhausted in a chair, he stood up and described, with the enthusiasm and captivating animation peculiar to him, the minutest details and intricacies of the plot that he had devoted his whole energy to unravelling; personating every character he brought upon the scene to take part in the strange drama, so that his listener was bewildered and dazzled by his brilliant acting.
-As Prosper listened to this narrative of events happening twenty years back, the secret conversations as minutely related as if overheard the moment they took place, it sounded more like a romance than a statement of plain facts.
-All these ingenious explanations might be logical, but what foundation did they possess? Might they not be the dreams of an excited imagination?
-M.
-
-===Chinese===
-
-以上就是那位满面红光、把普罗斯佩置于自己保护之下的胖子——韦尔迪雷先生——凭着几乎令人难以置信的侦查天才搜集、备齐的事实。
-晚上九点，韦尔迪雷先生回到了巴黎——不是像他所说的走里昂线，而是乘奥尔良线的火车——他径直赶到大天使旅馆，发现出纳主任正等得心焦。
-“您就要听到几段精彩的内幕了，”他对普罗斯佩说，“也会看到，一桩罪案的头号远因，得往多么深的过去里去寻。在我们这个人世上，万事相连，彼此相系。倘若二十年前加斯东·德·克拉默朗没有走进塔拉斯孔的一家小咖啡馆打一场台球，三个星期前您的保险柜就不会被盗。
-“瓦朗蒂娜·德·拉韦尔伯里在一八六六年，为一八四〇年为她而犯的谋杀受着惩罚。当严厉的报应行使她的权柄时，什么都不会被疏忽、被遗忘。听着。”
-他随即讲述了他查出的一切，一面讲，一面翻阅他准备好的一份厚厚的手稿，上面附有许多注记和经过认证的凭据。
-这一个星期，韦尔迪雷先生没有睡过一囫囵觉，可他脸上毫无倦容。他的铁打筋骨经得起任何劳顿，他的弹性天性千锤百炼，压不垮。
-换个人早已瘫倒在椅子里了；他却站着，以他特有的热忱和迷人的生气，把这桩他倾尽全力去解开的阴谋的最细微之处、最曲折之处一一描绘出来；还把引入这场离奇戏剧的每个角色都亲自扮演一遍，听得他的听众眼花缭乱、如痴如醉。
-普罗斯佩听着这段二十年前往事的叙述，那些秘密谈话被讲得如同当时在场所闻一般细致，与其说是一篇事实的陈述，不如说更像一部小说。
-这些精妙的推证也许都合乎逻辑，但根据何在？难道不会是一个兴奋的头脑的梦呓？
-韦
-
-===Original===
-
-Verduret did not finish his report until four o’clock in the morning; then he cried, with an accent of triumph:
-“And now they are on their guard, and sharp, wary rascals too: but they won’t escape me; I have cornered them beautifully. Before a week is over, Prosper, you will be publicly exonerated, and will come out of this scrape with flying colors. I have promised your father you shall.”
-“Impossible!” said Prosper in a dazed way, “it cannot be!”
-“What?”
-“All this you have just told me.”
-M. Verduret opened wide his eyes, as if he could not understand anyone having the audacity to doubt the accuracy of *his* report.
-“Impossible, indeed!” he cried. “What! have you not sense enough to see the plain truth written all over every fact, and attested by the best authority? Your thick-headedness exasperates me to the last degree.”
-“But how can such rascalities take place in Paris, in our very midst, without﻿—”
-“*Parbleu!*” interrupted the fat man, “you are young, my friend! Are you innocent enough to suppose that crimes, forty times worse than this, don’t occur every day? You think the horrors of the police-court are the only ones. Pooh! You only read in the *Gazette des Tribunaux* of the cruel melodramas of life, where the actors are as cowardly as the knife, and as treacherous as the poison they use. It is at the family fireside, often under shelter of the law itself, that the real tragedies of life are acted; in modern crimes the traitors wear gloves, and cloak themselves with public position; the victims die, smiling to the last, without revealing the torture they have endured to the end. Why, what I have just related to you is an everyday occurrence; and you profess astonishment.”
-“I can’t help wondering how you discovered all this tissue of crime.”
-“Ah, that is the point!” said the fat man with a self-satisfied smile. “When I undertake a task, I devote my whole attention to it. Now, make a note of this: When a man of ordinary intelligence concentrates his thoughts and energies upon the attainment of an object, he is certain to obtain ultimate success. Besides that, I have my own method of working up a case.”
-“Still I don’t see what grounds you had to go upon.”
-“To be sure, one needs some light to guide one in a dark affair like this. But the fire in Clameran’s eye at the mention of Gaston’s name ignited my lantern.
-
-===Chinese===
-
-尔迪雷先生直到凌晨四点才汇报完毕；然后他带着得胜的口气喊道：
-“现在他们有了戒备，而且是又精又滑的恶棍：可他们逃不出我的手心；我把他们堵得漂漂亮亮。不出一个星期，普罗斯佩，您就会当众洗清，体体面面地从这个泥坑里出来。我向您父亲保证过。”
-“不可能！”普罗斯佩晕晕乎乎地说，“这不可能是真的！”
-“什么？”
-“您方才对我讲的这一切。”
-韦尔迪雷先生把眼睛瞪得老大，仿佛不能理解竟有人胆敢怀疑*他*的报告不准确。
-“不可能，好一个不可能！”他喊道，“怎么！每个事实上都写着的明明白白的真相，还有最好的权威作证，您竟看不出来？您这颗木头脑袋，真把我气到家了。”
-“可是，这样的坏事怎么能在巴黎、就在咱们眼皮底下发生，而不——”
-“*好家伙！*”胖子打断他，“您还年轻，我的朋友！您天真到以为比这坏四十倍的罪行不是天天都有？您以为刑庭上那些骇人听闻的事就是全部了。哼！您在《法庭公报》上读到的，只是人生里那些残忍的情节剧，剧中的角色同凶刀一样怯懦、同他们使用的毒药一样阴险。人生真正的悲剧，是在家庭的炉边、往往在法律自身的庇护下上演的；现代的罪人戴着手套，披着公职的外衣；被害者到死都面带微笑，至死不吐露自己受的酷刑。咳，我方才对您讲的这些，不过家常便饭罢了；您还大惊小怪呢。”
-“我只是惊叹，您怎么查出这整张罪网的。”
-“啊，问到点子上了！”胖子带着自满的微笑说，“我一接手一件事，就把全副心思扑上去。记住我这句话：一个智力平常的人，只要把心思和精力集中到一个目标上，就必定取得最终的成功。何况，我办案子有我自己的一套方法。”
-“可我还是不明白，您当时有什么根据。”
-“当然，办这样一件暗事，总得有点光引路。可克拉默朗一听见加斯东的名字时眼里冒出的那股火，把我的灯笼点着了。
-
-===Original===
-
-From that moment I walked straight to the solution of the mystery, as I would walk to a beacon-light on a dark night.”
-The eager, questioning look of Prosper showed that he would like to know the secret of his protector’s wonderful penetration, and at the same time be more thoroughly convinced that what he had heard was all true﻿—that his innocence would be more clearly proved.
-“Now confess,” cried M. Verduret, “you would give anything in the world to find out how I discovered the truth?”
-“I certainly would, for it is the darkest of mysteries, marvellous!”
-M. Verduret enjoyed Prosper’s bewilderment. To be sure, he was neither a good judge nor a distinguished amateur; but he was an astonished admirer, and sincere admiration is always flattering, no matter whence it comes.
-“Well,” he replied, “I will explain my system. There is nothing marvellous about it as you will soon see. We worked together to find the solution of the problem, so you know my reasons for suspecting Clameran as the prime mover in the robbery. As soon as I had acquired this certainty, my task was easy. You want to know what I did? I placed trustworthy people to watch the parties in whom I was most interested. Joseph Dubois took charge of Clameran, and Nina Gypsy never lost sight of Mme. Fauvel and her niece.”
-“I cannot comprehend how Nina ever consented to this service.”
-“That is my secret,” replied M. Verduret. “Having the assistance of good eyes and quick ears on the spot, I went to Beaucaire to inquire into the past, so as to link it with what I knew of the present. The next day I was at Clameran; and the first step I took was to find the son of St. Jean, the old valet. An honest man he was, too; open and simple as nature herself; and he made a good bargain in selling me his madder.”
-“Madder?” said Prosper with a puzzled look; “what did you﻿—”
-“Of course I wanted to buy his madder. Of course I did not appear to him as I do to you now. I was a countryman wanting to buy madder; he had madder for sale; so we began to bargain about the price. The debate lasted almost all day, during which time we drank a dozen bottles of wine. About suppertime, St. Jean was as drunk as a bunghole, and I had purchased nine hundred francs’ worth of madder which your father will sell tomorrow.”
-Prosper’s astonished countenance made M. Verduret laugh heartily.
-
-===Chinese===
-
-从那一刻起，我就像在黑夜里向着灯塔走一样，直奔谜底而去。”
-普罗斯佩那急切的、探问的神情表明：他很想知道这位保护人那惊人洞察力的秘密，同时也想更进一步确信所听到的一切属实——确信他的清白会得到更明白的证明。
-“老实招了吧，”韦尔迪雷先生喊道，“要是能知道我怎样查出真相，您肯拿世上的一切来换，是不是？”
-“当然肯，这是最黑的谜，神了！”
-韦尔迪雷先生很享受普罗斯佩的目瞪口呆。说真的，普罗斯佩既不是好法官，也算不得行家；但他是个惊奇的崇拜者，而真诚的崇拜总是受用的，不管它来自何处。
-“好吧，”他答道，“我就讲讲我的体系。您马上会看到，其中毫无神妙。咱们是合力找出谜底的，所以您知道我怀疑克拉默朗是盗窃案主谋的道理。一确信这一点，我的事就好办了。您想知道我干了些什么？我派了可靠的人盯住我最关心的那几位。约瑟夫·杜布瓦盯克拉默朗，妮娜·吉普赛则寸步不离佛维尔太太和她的侄女。”
-“我实在不明白，妮娜怎么会答应干这个。”
-“那是我的秘密，”韦尔迪雷先生答道，“现场有好眼睛快耳朵替我效力，我便去博凯尔查访过去，好把它同我掌握的现在串起来。第二天我到了克拉默朗；头一步是找老仆圣让的儿子。他也是个老实人，坦率质朴得同自然一样；他把他的茜草卖给我，还做了一笔好买卖。”
-“茜草？”普罗斯佩一脸困惑，“您要那干什么——”
-“我当然是要买他的茜草。当然，我在他面前可不像现在在您面前这样。我是个想买茜草的乡下人；他有茜草要卖；我们便讨起价来。这场谈判几乎耗了一整天，其间我们喝掉了十几瓶酒。到吃晚饭的时候，圣让已经醉得人事不省，而我买下了价值九百法郎的茜草——明天就由令尊出手卖掉。”
-普罗斯佩那副惊愕的样子逗得韦尔迪雷先生放声大笑。
-
-===Original===
-
-“I risked nine hundred francs,” he continued, “but thread by thread I gathered the whole history of the Clamerans, Gaston’s love-affair, his flight, and the stumbling of the horse ridden by Louis. I found also that about a year ago Louis returned, sold the château to a man named Fougeroux, whose wife, Mihonne, had a secret interview with Louis the day of the purchase. I went to see Mihonne. Poor woman! her rascally husband has pounded all the sense out of her; she is almost idiotic. I told her I came from the Clameran family, and she at once related to me everything she knew.”
-The apparent simplicity of this mode of investigation confounded Prosper. He wondered it had not occurred to him before.
-“From that time,” continued M. Verduret, “the skein began to disentangle; I held the principal thread. I now set about finding out what had become of Gaston. Lafourcade, who is a friend of your father, informed me that he had bought a foundery, and settled in Oloron, where he soon after suddenly died. Thirty-six hours later I was at Oloron.”
-“You are certainly indefatigable!” said Prosper.
-“No, but I always strike while the iron is hot. At Oloron I met Manuel, who had gone there to make a little visit before returning to Spain. From him I obtained a complete history of Gaston’s life, and all the particulars of his death. Manuel also told me of Louis’s visit; and the innkeeper described a young workman who was there at the same time, whom I at once recognized as Raoul.”
-“But how did you know of all the conversations between the villains?” said Prosper. “You seem to be aware of their secret thoughts.”
-“You evidently think I have been drawing upon my imagination. You will soon see to the contrary,” said Verduret good-humoredly. “While I was at work down there, my aides did not sit with their hands tied together. Mutually distrustful, Clameran and Raoul preserved all the letters received from each other. Joseph Dubois copied them, or the important portions of them, and forwarded them to me. Nina spent her time listening at all doors under her supervision, and sent me a faithful report. Finally, I have at the Fauvels another means of investigation which I will reveal to you later.”
-“I understand it all now,” murmured Prosper.
-“And what have you been doing during my absence, my young friend?” asked M. Verduret; “have you heard any news?”
-
-===Chinese===
-
-“我冒了九百法郎的险，”他继续说，“却一缕一缕地把克拉默朗家的全部历史收进了手里：加斯东的恋情、他的出逃、路易骑的那匹马的失蹄。我还查明，约一年前路易回来过，把城堡卖给了一个叫富热鲁的人；成交那天，富热鲁的妻子米奥娜同路易有过一次密谈。我去见了米奥娜。可怜的女人！她那无赖丈夫把她的脑筋都打没了，人几乎成了傻子。我说我是克拉默朗家来的，她便把她知道的一切一五一十倒给了我。”
-这套侦查法子外表如此简单，把普罗斯佩听愣了。他纳闷自己怎么早没有想到。
-“从那时起，”韦尔迪雷先生继续说，“乱麻开始解开了；我捏住了主线。接下来我要查的是加斯东的下落。令尊的朋友拉富尔卡德告诉我，加斯东买下一座铸造厂，在奥洛龙安了家，不久便猝然死去。三十六小时后，我到了奥洛龙。”
-“您真是不知疲倦！”普罗斯佩说。
-“不，我只是惯于趁热打铁。在奥洛龙我遇见了曼努埃尔，他回西班牙前去那里小住。从他嘴里，我得到了加斯东一生的完整履历和他死的全部细节。曼努埃尔还讲了路易的来访；旅店老板则描绘了一个当时也在那里的年轻工人，我一眼就认出那是拉乌尔。”
-“可那两个恶棍之间的那些谈话，您又怎么知道的？”普罗斯佩说，“您连他们心里的念头都清楚。”
-“您显然以为我是在凭空编造。您马上就会看到恰恰相反，”韦尔迪雷先生好脾气地说，“我在下面忙活的时候，我的助手们也没闲着。克拉默朗和拉乌尔互相提防，把彼此的来信全留着。约瑟夫·杜布瓦抄了这些信——至少抄了要紧部分——寄给我。妮娜整天把该她守的门听了个遍，给我寄来翔实的报告。最后，我在佛维尔家还有一条侦查的路子，以后再向您交底。”
-“我全明白了。”普罗斯佩喃喃道。
-“我不在的这段时间，您干了些什么，我年轻的朋友？”韦尔迪雷先生问，“听到什么消息没有？”
-
-===Original===
-
-At this question Prosper turned crimson. But he knew that it would never do to keep silent about his imprudent step.
-“Alas!” he stammered, “I read in a newspaper that Clameran was about to marry Madeleine; and I acted like a fool.”
-“What did you do?” inquired Verduret anxiously.
-“I wrote an anonymous letter to M. Fauvel, informing him that his wife was in love with Raoul﻿—”
-M. Verduret here brought his clinched fist down upon the little table near by, with such violence that the thin plank was shivered. His cheerful face in an instant clouded over.
-“What folly!” he exclaimed, “how could you go and ruin everything?”
-He arose from his seat, and strode up and down the room, oblivious of the lodgers below, whose windows shook with every angry stamp of his foot.
-“What made you act so like a child, an idiot, a fool?” he said indignantly to Prosper.
-“Monsieur!”
-“Here you are, drowning; an honest man springs into the water to save you, and just as he approaches the shore you entangle his feet to prevent him from swimming! What was my last order to you when I left here?”
-“To keep quiet, and not go out of the hotel.”
-“Well.”
-The consciousness of having done a foolish thing made Prosper appear like a frightened schoolboy, accused by his teacher of playing truant.
-“It was night, monsieur,” he hesitatingly said, “and, having a violent headache, I took a walk along the quay thinking there was no risk in my entering a café; there I picked up a paper, and read the dreadful announcement.”
-“Did you not promise to trust everything to me?”
-“You were absent, monsieur; and you yourself might have been surprised by an unexpected﻿—”
-“Only fools are ever surprised into committing a piece of folly,” cried M. Verduret impatiently. “To write an anonymous letter! Do you know to what you expose me? Breaking a sacred promise made to one of the few persons whom I highly esteem among my fellow-beings. I shall be looked upon as a liar, a cheat﻿—I who﻿—”
-He abruptly stopped, as if afraid to trust himself to speak further; after calming down a little, he turned to Prosper, and said:
-“The best thing we can do is to try and repair the harm you have done. When and where did you post this idiotic letter?”
-“Yesterday evening, at the Rue du Cardinal Lemoine. It hardly reached the bottom of the box before I regretted having written it.”
-“You had better have regretted it before dropping it in.
-
-===Chinese===
-
-听到这一问，普罗斯佩脸红了。但他知道，自己那步昏招绝瞒不得。
-“唉！”他嗫嚅道，“我在报上看到克拉默朗就要娶玛德莱娜了；于是我干了件傻事。”
-“干了什么？”韦尔迪雷焦急地问。
-“我给佛维尔先生写了一封匿名信，告诉他，他的妻子同拉乌尔相好——”
-韦尔迪雷先生攥紧的拳头猛地砸在旁边的小桌上，震得薄桌面裂了缝。他那愉快的脸霎时阴云密布。
-“糊涂啊！”他喊道，“您怎么能去把一切全毁掉！”
-他从座位上跳起来，在屋里大步走来走去，全然忘了楼下的房客——他每跺一下脚，他们的窗子就震一下。
-“您怎么竟像个孩子、像个白痴、像个傻瓜那样行事？”他忿忿地对普罗斯佩说。
-“先生！”
-“您现在正在水里淹着；一个正直的人跳下来救您，眼看快到岸边，您却去缠住他的脚，不让他游！我临走时给您的最后一道命令是什么？”
-“安分待着，不要出旅馆。”
-“这不结了。”
-做了傻事的自觉使普罗斯佩活像个被老师抓住逃学的小学生。
-“那是个晚上，先生，”他吞吞吐吐地说，“我头疼得厉害，就沿着滨河道散散步，想着进一家咖啡馆总没有风险；在那儿捡到一份报纸，读到了那个可怕的消息。”
-“您不是答应过把一切交给我吗？”
-“您不在，先生；您自己也可能被一件意外——”
-“只有傻子才会被意外吓得干出傻事来，”韦尔迪雷先生不耐烦地喊道，“写匿名信！您知道这把您我置于何地？我违背了对这世上寥寥几位我所敬重的人之一的神圣承诺。人家会把我看作骗子、无赖——而我——”
-他猛然住口，像是怕再说下去收不住；稍稍平静之后，他转向普罗斯佩说：
-“眼下最好的办法，是设法补救您闯的祸。这封儍信是几点、在哪儿投的？”
-“昨天晚上，红衣主教勒穆瓦纳街。信还没落底，我就后悔写了它。”
-“您倒不如投下去再后悔。
-
-===Original===
-
-What time was it?”
-“About ten o’clock.”
-“Then your sweet little letter must have reached M. Fauvel with his early mail; probably he was alone in his study when he read it.”
-“I know he was: he never goes down to the bank until he has opened his letters.”
-“Can you recall the exact terms of your letter? Stop and think, for it is very important that I should know.”
-“Oh, it is unnecessary for me to reflect. I remember the letter as if I had just written it.”
-And almost verbatim he repeated what he had written.
-After attentively listening, M. Verduret sat with a perplexed frown upon his face, as if trying to discover some means of repairing the harm done.
-“That is an awkward letter,” he finally said, “to come from a person who does not deal in such things. It leaves everything to be understood without specifying anything; it is vague, jeering, insidious. Repeat it to me.”
-Prosper obeyed, and his second version did not vary from the first in a single word.
-“Nothing could be more alarming than that allusion to the cashier,” said the fat man, repeating the words after Prosper. “The question, ‘Was it also he who stole Mme. Fauvel’s diamonds?’ is simply fearful. What could be more exasperating than the sarcastic advice, ‘In your place, I would not have any public scandal, but would watch my wife?’ The effect of your letter must have been terrible,” he added thoughtfully as he stood with folded arms looking at poor Prosper. “M. Fauvel is quick-tempered, is he not?”
-“He has a violent temper, when aroused.”
-“Then the mischief is not irreparable.”
-“What! do you suppose﻿—”
-“I think that an impulsive man is afraid of himself, and seldom carries out his first angry intentions. That is our chance of salvation. If, upon the receipt of your bombshell, M. Fauvel, unable to restrain himself, rushed into his wife’s room, and cried, ‘Where are your diamonds?’ Mme. Fauvel will confess all; and then goodbye to our hopes.”
-“Why would this be disastrous?”
-“Because, the moment Mme. Fauvel opens her lips to her husband, our birds will take flight.”
-Prosper had never thought of this eventuality.
-“Then, again,” continued M. Verduret, “it would deeply distress another person.”
-“Anyone whom I know?”
-“Yes, my friend, and very well too. I should certainly be chagrined to the last degree, if these two rascals escape, without having obtained complete satisfaction from them.”
-
-===Chinese===
-
-几点钟？”
-“十点来钟。”
-“那么，您那封亲爱的小信，随今晨头班邮件就到佛维尔先生手里了；他拆信时，多半独自在书房。”
-“我知道他是独自一人：不见完信，他从不下楼进银行。”
-“您还记得信上的确切字句吗？停下来想一想，我必须知道。”
-“哦，不用想。那封信我记得就像刚写完一样。”
-他几乎一字不差地背出了自己写的信。
-韦尔迪雷先生仔细听完，皱着眉头坐着出神，仿佛在寻找补救的法子。
-“这封信写得刁，”他终于说，“倒不像出自一个惯干这种事的人之手。它什么都不点破，却什么都叫人领会；含糊、讥诮、阴损。再背一遍给我听。”
-普罗斯佩照办了，第二遍同第一遍一字不差。
-“再没有比那句提到出纳主任的话更叫人心惊的了，”胖子跟着普罗斯佩复述道，“‘偷佛维尔太太钻石的，也是他吗？’这一问，实在怕人。还有那句挖苦的忠告：‘我要是您，就不把丑事闹出去，只看好自己的妻子。’——还有什么比这更叫人按捺不住的？您那封信的效力一定可怕极了，”他抱着胳膊、望着可怜的普罗斯佩，若有所思地补充道，“佛维尔先生脾气急，是吧？”
-“发起火来，性子暴躁。”
-“那祸事还不是不可挽回的。”
-“什么！您以为——”
-“我以为，性子冲动的人怕的是自己，头一股怒火的主意很少真去执行。这正是咱们的生机。倘若佛维尔先生拆了您这颗炸弹，按捺不住，冲进妻子的房间喊：‘你的钻石在哪里？’佛维尔太太就会全招；那咱们就同希望永别了。”
-“为什么这就完了？”
-“因为佛维尔太太一旦对丈夫开了口，咱们的鸟儿就飞了。”
-普罗斯佩从没想到这一层。
-“再者，”韦尔迪雷先生继续说，“那还会使另一个人深深痛苦。”
-“我认识的人吗？”
-“是的，我的朋友，而且熟得很。这两个恶棍若是逃了，没从他们身上讨回十足的满足，我当然要恼恨到极点。”
-
-===Original===
-
-“It seems to me that you know how to take care of yourself, and can do anything you please.”
-M. Verduret shrugged his shoulders, and said:
-“Did you not perceive the gaps in my narrative?”
-“I did not.”
-“That is because you don’t know how to listen. In the first place, did Louis de Clameran poison his brother, or not?”
-“Yes; I am sure of it, from what you tell me.”
-“There you are! You are much more certain, young man, than I am. Your opinion is mine; but what proof have we? None. I skilfully questioned Dr. C﻿—﻿—. He has not the shadow of suspicion; and Dr. C﻿—﻿— is no quack; he is a cultivated, observing man of high standing. What poisons produce the effects described? I know of none; and yet I have studied up on poisons from Pomerania digitalis to Sauvresy aconite.”
-“The death took place so opportunely﻿—”
-“That anybody would be convinced of foul play. That is true; but chance is sometimes a wonderful accomplice in crime. In the second place, I know nothing of Raoul’s antecedents.”
-“Is information on that point necessary?”
-“Indispensable, my friend; but we will soon know something. I have sent off one of my men﻿—excuse me, I mean one of my friends﻿—who is very expert and adroit, M. Pâlot; and he writes that he is on the track. I am interested in the history of this sentimental, sceptical young rascal. I have an idea that he must have been a brave, honest sort of youth before Clameran ruined him.”
-Prosper was no longer listening.
-M. Verduret’s words had inspired him with confidence. Already he saw the guilty men arraigned before the bar of justice; and enjoyed, in anticipation, this assize-court drama, where he would be publicly exonerated and restored to position.
-Then he would seek Madeleine; for now he understood her strange conduct at the dressmaker’s, and knew that she had never ceased to love him.
-This certainty of future happiness restored all the self-possession that had deserted him the day he found the safe robbed. For the first time he was astonished at the peculiarity of his situation.
-Prosper had at first only been surprised at the protection of M. Verduret and the extent of his investigations: now he asked himself, what could have been his motives for acting thus?
-What price did he expect for this sacrifice of time and labor?
-His anxiety made him say nervously:
-“It is unjust to us both, monsieur, for you to preserve your incognito any longer.
-
-===Chinese===
-
-“我看您自己有的是办法，想干什么都能干成。”
-韦尔迪雷先生耸耸肩，说：
-“您没听出我的叙述里的漏洞？”
-“没有。”
-“那是因为您不会听。第一，路易·德·克拉默朗到底有没有毒死他哥哥？”
-“毒死了；从您讲的看，我确信。”
-“这就对了！年轻人，您比我可笃定多了。您的看法也就是我的看法；可咱们有什么证据？没有。我巧妙地探过 C 医生的话。他连一点怀疑的影子也没有；C 医生可不是庸医；他有学问，有眼力，有地位。什么毒药能造成他所描述的症状？我一种也不知道；而我下过工夫研究毒药，从波美拉尼亚的毛地黄到索夫雷西的乌头，都研究过。”
-“那场死来得那么巧——”
-“巧得谁都会断定其中有诈。这不假；可碰巧，有时候真是罪的奇妙帮凶。第二，拉乌尔的来历我一无所知。”
-“有必要查吗？”
-“太有必要了，我的朋友；不过咱们很快就会知道一些。我派出了我的一个人——对不起，我是说我的一位朋友——帕洛先生；此人十分干练机灵。他来信说已经摸上路了。这个多情又多疑的年轻恶棍的历史，我很感兴趣。我有个想法：在克拉默朗把他毁掉之前，他想必是个勇敢正直的少年。”
-普罗斯佩已经不在听了。
-韦尔迪雷先生的话给了他信心。他仿佛已经看见罪人被押上法庭；提前品尝着那出巡回法庭的戏——在戏里，他将当众昭雪、官复原职。
-然后他要去找玛德莱娜；因为如今他懂得了她在裁缝店里的古怪举动，知道她从未停止爱他。
-这份对未来幸福的确信，把失窃那天离他而去的沉着全数归还给他。他头一回对自己处境的离奇感到惊讶。
-起初，普罗斯佩只是对韦尔迪雷先生的保护和侦查之广感到惊奇；现在他问自己：此人这样做，图的是什么？
-他牺牲这些时间与劳力，指望什么代价？
-他按捺不住，紧张地说：
-“先生，您再隐姓埋名，对您我都不公平。
-
-===Original===
-
-When you have saved the honor and life of a man, you should at least let him know whom he is to thank for it.”
-“Oh!” said M. Verduret smilingly, “you are not out of the woods yet. You are not married either: so you must wait a little longer; patience and faith.”
-The clock struck six.
-“Good heavens!” exclaimed M. Verduret. “Can it be six o’clock? I did hope to have a good night’s rest, but I must keep on moving. This is no time to be asleep.”
-He went into the passage, and, leaning over the balusters, called, “Mme. Alexandre! I say, Mme. Alexandre!”
-The hostess of the Archangel, the portly wife of Fanferlot the Squirrel, evidently had not been to bed. This fact struck Prosper.
-She appeared, obsequious, smiling, and eager to please.
-“What can I do for you, gentlemen?” she inquired.
-“You can send your﻿—Joseph Dubois and Palmyre to me as soon as possible. Let me know when they arrive. I will rest a few minutes, and you can awake me when they come.”
-As soon as Mme. Alexandre left the room, the fat man unceremoniously threw himself on the bed.
-“You have no objections, I suppose?” he said to Prosper.
-In five minutes he was fast asleep; and Prosper sat by the bed watching him with a perplexed gaze, wondering who this strange man could be.
-About nine o’clock someone tapped timidly at the door.
-Slight as the noise was, it aroused M. Verduret, who sprang up, and called out:
-“Who is it?”
-Prosper arose and opened the door.
-Joseph Dubois, the valet of the Marquis of Clameran, entered.
-This important assistant of M. Verduret was breathless from fast running; and his little rat eyes were more restless than ever.
-“Well, patron, I am glad to see you once more,” he cried. “Now you can tell me what to do; I have been perfectly lost during your absence, and have felt like a jumping monkey with a broken string.
-“What! did you get frightened too?”
-“Bless me! I think I had cause for alarm when I could not find you anywhere. Yesterday afternoon I sent you three despatches, to the addresses you gave me, Lyons, Beaucaire, and Oloron, but received no answer. I was almost crazy with anxiety when your message reached me just now.”
-“Things are getting hot, then.”
-“Hot! They are burning! The place is too warm to hold me any longer; upon my soul, I can’t stand it!”
-M. Verduret occupied himself in repairing his toilet, become disarranged by lying down.
-
-===Chinese===
-
-您救了一个人的名誉和性命，总该让他知道该感谢的是谁。”
-“哦！”韦尔迪雷先生笑呵呵地说，“您还没走出林子呢。您也还没成亲：所以还得再等等；要耐心，要有信心。”
-时钟敲了六下。
-“天哪！”韦尔迪雷先生喊道，“六点了吗？我原指望好好睡一夜，可还得连轴转。现在不是睡觉的时候。”
-他走到过道，扶着栏杆探身喊：“亚历山大太太！喂，亚历山大太太！”
-大天使旅馆的老板娘——“松鼠”法费尔洛那位胖乎乎的太太——显然也一夜没睡。这一点普罗斯佩看在眼里。
-她出来了，满脸殷勤、堆着笑，一副巴结样。
-“两位先生要什么？”她问。
-“叫您的——约瑟夫·杜布瓦和帕尔米尔尽快来见我。到了就通报。我歇几分钟，人来了叫醒我。”
-亚历山大太太一走，胖子就不客气地一头栽倒在床上。
-“您不介意吧，我猜？”他对普罗斯佩说。
-五分钟不到，他已鼾声大作；普罗斯佩坐在床边，困惑地打量着他，心想这个怪人究竟是谁。
-九点来钟，有人怯生生地敲门。
-声音虽轻，却惊醒了韦尔迪雷先生；他一跃而起，喊道：
-“谁？”
-普罗斯佩起身开门。
-进来的是克拉默朗侯爵的贴身仆人约瑟夫·杜布瓦。
-韦尔迪雷先生的这位重要助手跑得直喘；他那双鼠眼比以往更不安分了。
-“嘿，老板，又见到您，我真高兴，”他喊道，“现在您可以吩咐我干什么了；您不在，我完全没了主意，觉得自己像一只断了线的蹦跳猴子。
-“什么！您也慌了？”
-“可不是！到处找不着您，我能不急吗。昨天下午我往您给的三个地址——里昂、博凯尔、奥洛龙——各发了一封急电，全没回音。方才接到您的口信时，我急得都快疯了。”
-“这么说，事情吃紧了。”
-“吃紧！都烧起来了！那地方烫得我待不住了；说句良心话，我受不了啦！”
-韦尔迪雷先生忙着整理被睡觉弄乱的衣装。
-
-===Original===
-
-When he had finished, he threw himself in an easy-chair, and said to Joseph Dubois, who remained respectfully standing, cap in hand, like a soldier awaiting orders:
-“Explain yourself, my boy, and quickly, if you please; no circumlocution.”
-“It is just this, patron. I don’t know what your plans are, or what line you are taking now; but I can just tell you this: that you will have to wind up the affair pretty quickly.”
-“That is your opinion, Master Joseph?”
-“Yes, patron, because if you wait any longer, goodbye to our covey: you will certainly find an empty cage, and the birds flown. You smile? Yes, I know you are clever, and can accomplish anything; but they are cunning blades, and as slippery as eels. They know that they are watched, too.”
-“The devil they do!” cried M. Verduret. “Who has been committing blunders?”
-“Oh! nobody has done anything wrong,” replied Joseph. “You know, patron, that they suspected something long ago. They gave you a proof of it, the night of the fancy ball; that ugly cut on your arm was the beginning. Ever since, they have had one eye open all the time. They had begun to feel easier, when all of a sudden, yesterday, ma foi, they began to smell a rat!”
-“Was that the cause of your telegrams?”
-“Of course. Now listen: yesterday morning when my master got up, about ten o’clock, he took it into his head to arrange the papers in his desk; which, by the way, has a disgusting lock which has given me a deal of trouble. Meanwhile, I pretended to be fixing the fire, so as to remain in the room to watch him. Patron, the man has an eye like a Yankee! At the first glance he saw, or rather divined, that his papers had been meddled with, he turned livid, and swore an oath; Lord, what an oath!”
-“Never mind the oath; go on.”
-“Well, how he discovered the little attentions I had devoted to his letters, I can’t imagine. You know how careful I am. I had put everything in perfect order; just as I found things I left them, when, lo and behold! my noble marquis picks up each paper, one at a time, turns it over, and smells it. I was just thinking I would offer him a magnifying-glass, when all of a sudden he sprang up, and with one kick sent his chair across the room, and flew at me with his eyes flashing like two pistols. ‘Somebody has been at my papers,’ he shrieked; ‘this letter has been photographed!’ B-r-r-r!
-
-===Chinese===
-
-拾掇完毕，他往圈椅里一坐，对仍恭恭敬敬、帽拿在手的约瑟夫·杜布瓦——像个听候命令的士兵——说：
-“快讲，我的伙计，越快越好；别绕弯子。”
-“是这样，老板。我不知道您的计划是什么，眼下走的是哪一步棋；可我只要告诉您一句：这案子您得赶紧收网。”
-“这是您的看法，约瑟夫师傅？”
-“是的，老板，因为再拖下去，咱们那一窝鸟就拜拜了：您到时只会看见一只空笼子。您笑？是的，我知道您本事大，什么事都办得成；可他们是两把老猾刀，滑得像鳗鱼。他们还知道自己被人盯着呢。”
-“见鬼，是吗！”韦尔迪雷先生喊道，“谁走了漏？”
-“哦！谁也没走漏，”约瑟夫答道，“老板您知道，他们早就起了疑。化装舞会那夜，他们已经给过您一个证据；您胳膊上那道丑疤就是开头。打那以后，他们一直睁着一只眼。后来他们刚要松心，昨天，嗬，他们又闻出耗子味了！”
-“这就是您拍电报的缘故？”
-“当然是。您听着：昨天早晨我家老爷起床后，十点钟上下，忽然想起要整理写字台里的文件；顺便说一句，那台子配了把倒胃口的锁，害我好一番手脚。我呢，假装收拾壁炉，好留在屋里盯着他。老板，那家伙的眼睛像美国佬！头一眼他就看出——不如说猜出——文件被人动过；他脸都青了，赌了一个咒；老天，好一个咒！”
-“咒就咒了；往下说。”
-“嘿，他怎么发现我对他的信献过的小殷勤，我真想不通。您知道我多么细心。我把一切归置得妥妥帖帖；怎么拿的怎么放；可您瞧！我那位高贵的侯爵把每张纸一张张拈起来，翻过来，用鼻子闻。我正想着要不要给他递个放大镜，他猛地跳起来，一脚把椅子踢到房间那头，两眼像两把手枪似的冒着火朝我扑来。‘有人动过我的文件，’他尖声喊，‘这封信被拍照了！’嘶啦啦！
-
-===Original===
-
-I am not a coward, but I can tell you that my heart stood perfectly still; I saw myself as dead as Caesar, cut into mincemeat; and says I to myself, ‘Fanfer﻿—excuse me﻿—Dubois, my friend, you are lost, dead;’ and I thought of Mme. Alexandre.”
-M. Verduret was buried in thought, and paid no attention to the worthy Joseph’s analysis of his personal sensations.
-“What happened next?” said Verduret after a few minutes.
-“Why, he was just as frightened as I was, patron. The rascal did not even dare to touch me. To be sure, I had taken the precaution to get out of his reach; we talked with a large table between us. While wondering what could have enabled him to discover the secret, I defended myself with virtuous indignation. I said:
-“ ‘It cannot be; M. le marquis is mistaken. Who would dare touch his papers?’
-“*Bast!* Instead of listening to me, he flourished an open letter, and said:
-“ ‘This letter has been photographed! here is proof of it!’ and he pointed to a little yellow spot on the paper, shrieking out, ‘Look! Smell! Smell it, you devil! It is﻿—’ I forget the name he called it, but some acid used by photographers.”
-“I know, I know,” said M. Verduret; “go on; what next?”
-“Then, patron, we had a scene; what a scene! He ended by seizing me by the throat, and shaking me like a plum-tree, saying he would shake me until I told him who I was, what I knew, and where I came from. As if I knew, myself! I was obliged to account for every minute of my time since I had been in his service. The devil was worse than a judge of instruction, in his questions. Then he sent for the hotel porter, who had charge of the front door, and questioned him closely, but in English, so that I could not understand. After a while, he cooled down, and when the boy was gone, presented me with twenty francs, saying, ‘I am sorry I was so sharp with you; you are too stupid to have been guilty of the offence.’ ”
-“He said that, did he?”
-“He used those very words to my face, patron.”
-“And you think he meant what he said?”
-“Certainly I do.”
-The fat man smiled, and whistled a little tune expressive of contempt.
-“If you think that,” he said, “Clameran was right in his estimate of your brilliancy.”
-It was easy to see that Joseph Dubois was anxious to hear his patron’s grounds for considering him stupid, but dared not ask.
-“I suppose I *am* stupid, if you think so,” said poor Fanferlot humbly.
-
-===Chinese===
-
-我不是胆小鬼，可我告诉您，我的心当时停了摆；我看见自己死得像凯撒一样，被剁成肉酱；我对自己说：‘法费尔——对不起——杜布瓦，我的朋友，你完了，死定了；’我想起了亚历山大太太。”
-韦尔迪雷先生陷入沉思，没有理会好心的约瑟夫这番个人感想的剖析。
-“后来呢？”过了几分钟，韦尔迪雷问。
-“后来，他其实同我一样害怕，老板。那坏蛋连碰都不敢碰我。当然，我早有防备，站到了他够不着的地方；我们隔着一张大桌子谈话。我一面纳闷他凭什么发现的，一面本着清白人的义愤为自己分辩。我说：
-“‘不可能；侯爵先生弄错了。谁敢动您的文件哪？’
-“*呸！*他非但不听，反而挥着一封拆开的信，说：
-“‘这封信被拍过照！证据在这儿！’他指着纸上一个黄色的小斑点，尖声喊道，‘看！闻！你这条恶狗，闻闻！这是——’他叫的那名字我忘了，反正是一种照相师用的酸。”
-“我知道，我知道，”韦尔迪雷先生说，“往下讲；然后呢？”
-“然后，老板，我们上演了一出好戏；好一出戏！最后他掐住我的脖子，把我当李树似的摇，说要摇到我供出我是谁、知道什么、从哪里来为止。好像我自己知道似的！我在他家当差以来的每一分钟，都得交代出处。那魔鬼问起话来，比预审法官还狠。然后他叫来旅馆的门房——管正门的那个——用英语盘问了他半天，弄得我一句没听懂。过了一阵，他火气退了；等人走了，他塞给我二十法郎，说：‘刚才火气大了些，对不住；这坏事你这种蠢货干不出来。’”
-“他这么说了？”
-“当面就是这么说的，老板，一字不差。”
-“您以为他这话是真心？”
-“当然真心。”
-胖子微微一笑，轻轻吹了一声表示轻蔑的口哨。
-“您要真这么想，”他说，“那克拉默朗对您聪明的估价就算对了。”
-不难看出，约瑟夫·杜布瓦很想听听老板凭什么说他蠢，却不敢问。
-“您既然这么说，我想我*是*蠢。”可怜的法费尔洛低声下气地说。
-
-===Original===
-
-“Well, after he had done blustering about the letters, M. le marquis dressed, and went out. He did not want his carriage, but I saw him hire a cab at the hotel door. I thought he had perhaps disappeared forever; but I was mistaken. About five o’clock he returned as gay as a bullfinch. During his absence, I had telegraphed to you.”
-“What! did you not follow him?”
-“I stayed on the spot in case of his return; but one of our friends kept watch on him, and this friend gave me a report of my dandy’s movements. First he went to a broker’s, then to the bank and discount office: so he must be collecting his money to take a little trip.”
-“Is that all he did?”
-“That is all, patron. But I must tell you how the rascals tried to shut up, ‘administratively,’ you understand, Mlle. Palmyre. Fortunately you had anticipated something of the kind, and given orders to watch over her safety. But for you, she would now be in prison.”
-Joseph looked up to the ceiling by way of trying to remember something more. Finding nothing there, he said:
-“That is all. I rather think M. Patrigent will rub his hands with delight when I carry him my report. He did not expect to see me any more, and has no idea of the facts I have collected to swell the size of his **File 113**.”
-There was a long silence. Joseph was right in supposing that the crisis had come. M. Verduret was arranging his plan of battle while waiting for the report of Nina﻿—now Palmyre, upon which depended his point of attack.
-But Joseph Dubois began to grow restless and uneasy.
-“What must I do now, patron?” he asked.
-“Return to the hotel; probably your master had noticed your absence; but he will say nothing about it, so continue﻿—”
-Here M. Verduret was interrupted by an exclamation from Prosper, who was standing near a window.
-“What is the matter?” he inquired.
-“There is Clameran!” cried Prosper, “over there.”
-M. Verduret and Joseph ran to the window.
-“Where is he?” said Joseph, “I don’t see him.”
-“There, at the corner of the bridge, behind that orange-woman’s stall.”
-Prosper was right. It was the noble Marquis of Clameran, who, hid behind the stall, was watching for his servant to come out of the Archangel.
-At first the quick-sighted Verduret had some doubts whether it was the marquis, who, being skilled in these hazardous expeditions, managed to conceal himself behind a pillar so as to elude detection.
-
-===Chinese===
-
-“嗯，侯爵先生把信的事发作完，穿好衣裳，出了门。他没要自家的车，我看见他在旅馆门口雇了一辆出租马车。我以为他或许从此消失了；可我错了。五点钟左右他回来了，快活得像只红雀。他不在的时候，我给您发了电报。”
-“怎么！您没跟着他？”
-“我守在原地，防备他回来；咱们的一位朋友盯了他的梢，这位朋友向我报了我那位纨绔的行踪。他先去了一家经纪人那里，然后去银行和贴现所：可见他是在提拢钱款，要出趟远门。”
-“就干了这些？”
-“就这些，老板。不过我还得报告您：那两个坏蛋想怎样‘走官方路子’，您懂的——把帕尔米尔小姐封口。幸好您早料到这一手，吩咐过保护她的安全。若不是您，她此刻已经蹲监狱了。”
-约瑟夫抬头望着天花板，想再挤出点什么。什么也没找到，便说：
-“完了。我想，等我把报告送给帕特里让先生时，他准会高兴得搓手。他本以为再见不着我了，全然想不到我给他查到的这些材料，会给他的**第 113 号案卷**加多厚。”
-接着是长久的沉默。约瑟夫没说错：危机到来了。韦尔迪雷先生一面等妮娜——如今的帕尔米尔——的报告（他的攻击点全系于此），一面在心中排布他的作战计划。
-可约瑟夫·杜布瓦渐渐坐不住了。
-“我现在该干什么，老板？”他问。
-“回旅馆去；你的主人多半发觉你不在了；不过他不会声张，所以你接着——”
-话没说完，韦尔迪雷先生被站在窗边的普罗斯佩一声惊呼打断。
-“怎么了？”他问。
-“克拉默朗在那儿！”普罗斯佩喊道，“那边。”
-韦尔迪雷先生和约瑟夫奔到窗前。
-“在哪儿？”约瑟夫说，“我没看见。”
-“那儿，桥头，那个卖橙子女人的摊子后面。”
-普罗斯佩没看错。正是克拉默朗侯爵大人本人，藏在摊子后面，守着他那仆人从大天使旅馆里出来。
-起初，眼尖的韦尔迪雷还吃不准那是不是侯爵；此公干这种冒险勾当是行家，把自己藏在一根柱子后面，躲人眼目。
-
-===Original===
-
-But a moment came, when, elbowed by the pressing crowd, he was obliged to come out on the pavement in full view of the window.
-“Now don’t you see I was right!” cried the cashier.
-“Well,” said the amazed Joseph, “I am amazed!”
-M. Verduret seemed not in the least surprised, but quietly said:
-“The game needs hunting. Well, Joseph, my boy, do you still think that your noble master was duped by your acting injured innocence?”
-“You assured me to the contrary, patron,” said Joseph in an humble tone; “and your opinion is more convincing than all the proofs in the world.”
-“This pretended outburst of rage was premeditated on the part of your noble master. Knowing that he is being tracked, he naturally wishes to discover who his adversaries are. You can imagine how uncomfortable he must be at this uncertainty. Perhaps he thinks his pursuers are some of his old accomplices, who, being starved, want a piece of his cake. He will remain there until you come out: then he will come in to find out who you are.”
-“But, patron, I can go home without his seeing me.”
-“Yes, I know. You will climb the little wall separating the Archangel from the wine-merchant’s yard, and keep along the stationer’s area, until you reach the Rue de la Huchette.”
-Poor Joseph looked as if he had just received a bucket of ice-water upon his head.
-“Exactly the way I was going, patron,” he gasped out. “I heard that you knew every plank and door of all the houses in Paris, and it certainly must be so.”
-The fat man made no reply to Joseph’s admiring remarks. He was thinking how he could catch Clameran.
-As to the cashier, he listened wonderingly, watching these strangers, who seemed determined to reinstate him in public opinion, and punish his enemies, while he himself stood by powerless and bewildered. What their motives for befriending him could be, he vainly tried to discover.
-“I will tell you what I can do,” said Joseph after deep thought.
-“What is it?”
-“I can innocently walk out of the front door, and loaf along the street until I reach the Hotel du Louvre.”
-“And then?”
-“Dame! Clameran will come in and question Mme. Alexandre, whom you can instruct beforehand; and she is smart enough to put any sharper off the track.”
-“Bad plan!” pronounced M. Verduret decidedly; “a scamp so compromised as Clameran is not easily put off the track; now his eyes are opened, he will be pretty hard to catch.”
-
-===Chinese===
-
-可人群拥挤，他终于被挤了出来，站到人行道上，整个暴露在窗前。
-“现在您还说我看错了！”出纳主任喊道。
-“嘿，”约瑟夫惊叹道，“我可真是开了眼了！”
-韦尔迪雷先生似乎毫不意外，只平静地说：
-“这猎物得上手段了。怎么样，约瑟夫我的伙计，你还以为你那位高贵的老爷被你那副受了冤枉的样子骗住了？”
-“您对我说过不是那么回事，老板，”约瑟夫恭恭敬敬地说，“您的见解，比世上一切证据都叫人信服。”
-“你那位高贵老爷这回的发怒是预先想好的。他知道有人盯他，自然想弄清对手是谁。你可想见，这份没把握把他憋得多难受。没准儿他以为追他的是几个旧日同伙，饿了肚子，想分他一块蛋糕。他会一直在那儿守到你出来：然后他就进来查你是谁。”
-“可是，老板，我可以不叫他看见就溜回去。”
-“不错，这我知道。你翻过隔开大天使旅馆和酒商院子的那道矮墙，沿文具店的地窖边一直走，走到拉于谢特街。”
-可怜的约瑟夫像被人当头浇了一桶冰水。
-“这正是我打算走的路，老板，”他喘着气说，“早听说巴黎的每一块木板、每一扇门您都知道；今日一看，果然不假。”
-胖子没有理会约瑟夫的赞叹。他正盘算怎样逮住克拉默朗。
-至于出纳主任，他惊奇地听着，望着这些素不相识的人：他们一心要帮他恢复名誉、惩办他的仇敌，他自己却站在一旁，无能为力，一头雾水。他们这样帮他的用意何在，他怎么也想不透。
-“我倒有个主意，”约瑟夫深思之后说。
-“什么主意？”
-“我可以若无其事地从正门出去，沿街闲逛，一直逛到卢浮宫旅馆。”
-“然后呢？”
-“嘿！克拉默朗进来盘问亚历山大太太，您预先吩咐她就是；她机灵得很，任凭多精的骗子也套不出话去。”
-“馊主意！”韦尔迪雷先生斩钉截铁地说，“克拉默朗这种把柄在身的老滑头，不是轻易糊弄得开的；如今他睁开了眼，就更难逮了。”
-
-===Original===
-
-Suddenly, in a brief tone of authority which admitted of no contradiction, the fat man said:
-“I have a way. Has Clameran, since he found that his papers had been searched, seen Lagors?”
-“No, patron.”
-“Perhaps he has written to him?”
-“I’ll bet you my head he has not. Having your orders to watch his correspondence, I invented a little system which informs me every time he touches a pen; during the last twenty-four hours the pens have not been touched.”
-“Clameran went out yesterday.”
-“But the man who followed him says he wrote nothing on the way.”
-“Then we have time yet!” cried Verduret. “Hurry! Hurry! I give you fifteen minutes to make yourself a head; you know the sort; I will watch the rascal until you come up.”
-The delighted Joseph disappeared in a twinkling; while Prosper and M. Verduret remained at the window observing Clameran, who, according to the movements of the crowd, was sometimes lost to sight, and sometimes just in front of the window, but was evidently determined not to quit his post until he had obtained the information he sought.
-“Why do you devote yourself exclusively to the marquis?” asked Prosper.
-“Because, my friend,” replied M. Verduret, “because﻿—that is my business, and not yours.”
-Joseph Dubois had been granted a quarter of an hour in which to metamorphose himself; before ten minutes had elapsed he reappeared.
-The dandified coachman with Bergami whiskers, red vest, and foppish manners, was replaced by a sinister-looking individual, whose very appearance was enough to scare any rogue.
-His black cravat twisted around a paper collar, and ornamented by an imitation diamond pin; his long-tailed black boots and heavy cane, revealed the employee of the Rue de Jerusalem, as plainly as the shoulder-straps mark a soldier.
-Joseph Dubois had vanished forever; and from his livery, phoenix-like and triumphant, arose the radiant Fanferlot, surnamed the Squirrel.
-When Fanferlot entered the room, Prosper uttered a cry of surprise and almost fright.
-He recognized the man who had assisted the commissary of police to examine the bank on the day of the robbery.
-M. Verduret examined his aide with a satisfied look, and said:
-“Not bad! There is enough of the police-court air about you to alarm even an honest man. You understood me perfectly this time.”
-Fanferlot was transported with delight at this compliment.
-“What must I do now, patron?” he inquired.
-
-===Chinese===
-
-忽然，胖子用一种不容分辩的权威口吻简短地说：
-“我有个法子。克拉默朗发现文件被翻之后，见过拉戈尔没有？”
-“没有，老板。”
-“也许给他写过信？”
-“拿我的脑袋打赌，没有。您吩咐过我盯着他的通信，我发明了一个小机关，他的笔一动我就知道；这二十四小时，笔一支也没动过。”
-“克拉默朗昨天出过门。”
-“可盯他的人说，他一路什么也没写。”
-“那么咱们还来得及！”韦尔迪雷喊道，“快！快！给你一刻钟装出一个脑袋来；什么样子你知道；我盯着那恶棍，直到你到位。”
-约瑟夫喜滋滋地一转眼就不见了；普罗斯佩和韦尔迪雷先生留在窗前监视克拉默朗：那人随着人流的涌动，时而看不见，时而正对窗前，但显然拿定主意：不探到他要的消息，绝不离开岗位。
-“您为什么专盯侯爵一个人？”普罗斯佩问。
-“因为，我的朋友，”韦尔迪雷先生答道，“因为——那是我的事，不是您的事。”
-约瑟夫·杜布瓦得了一刻钟去变身；不出十分钟他就回来了。
-那个梳贝加米式颊须、红背心、纨绔做派的花花车夫不见了，换上来一个面目阴狠的家伙，那副长相就够吓退任何骗子。
-黑领巾绕着纸领子，别着一枚假钻石别针；长筒黑靴、粗手杖，把耶路撒冷街的雇员身份标得明明白白，就像肩章标出士兵一样。
-约瑟夫·杜布瓦永远消失了；从这身制服里，凤凰一般、得胜一般，升起了容光焕发的法费尔洛——绰号“松鼠”的那一位。
-法费尔洛一进屋，普罗斯佩发出一声惊呼，几乎带着恐惧。
-他认出了这个人：盗窃案当天，就是他协助警察所长检查了银行。
-韦尔迪雷先生满意地打量他的助手，说：
-“不赖！您这一身警察局的气派，连老实人都要吓一跳。这一回您算完全领会了我的意思。”
-法费尔洛听了这句夸奖，喜不自胜。
-“现在要我干什么，老板？”他问。
-
-===Original===
-
-“Nothing difficult for an adroit man: but remember, upon the precision of our movements depends the success of my plan. Before arresting Lagors, I wish to dispose of Clameran. Now that the rascals are separated, the first thing to do is to prevent their coming together.”
-“I understand,” said Fanferlot, snapping his little ratlike eyes; “I am to create a diversion.”
-“Exactly. Go out by the Rue de la Huchette, and hasten to St. Michel’s bridge; loaf along the bank, and finally sit on the steps of the quay, so that Clameran may know he is being watched. If he doesn’t see you, do something to attract his attention.”
-“*Parbleu!* I will throw a stone into the water,” said Fanferlot, rubbing his hands with delight at his own brilliant idea.
-“As soon as Clameran has seen you,” continued M. Verduret, “he will be alarmed, and instantly decamp. Knowing there are reasons why the police should be after him, he will hasten to escape you; then comes the time for you to keep wide awake; he is a slippery eel, and cunning as a rat.”
-“I know all that; I was not born yesterday.”
-“So much the better. You can convince him of that. Well, knowing you are at his heels, he will not dare to return to the Hotel du Louvre, for fear of being called on by troublesome visitors. Now, it is very important that he should not return to the hotel.”
-“But suppose he does?” said Fanferlot.
-M. Verduret thought for a minute, and then said:
-“It is not probable that he will do so; but if he should, you must wait until he comes out again, and continue to follow him. But he won’t enter the hotel; very likely he will take the cars: but in that event don’t lose sight of him, no matter if you have to follow him to Siberia. Have you money with you?”
-“I will get some from Mme. Alexandre.”
-“Very good. Ah! one more word. If the rascal takes the cars, send me word. If he beats about the bush until night, be on your guard, especially in lonely places; the desperado is capable of any enormity.”
-“If necessary, must I fire?”
-“Don’t be rash; but, if he attacks you, of course defend yourself. Come, ’tis time you were gone.”
-Dubois-Fanferlot went out. Verduret and Prosper resumed their post of observation.
-“Why all this secrecy?” inquired Prosper. “Clameran is charged with ten times worse crimes than I was ever accused of, and yet my disgrace was made as public as possible.”
-
-===Chinese===
-
-“对干练的人来说没有难事：但记住，我这条计策的成败，全系于咱们的行动是否精准。逮捕拉戈尔之前，我要先了结克拉默朗。如今两个恶棍已经分开了，头一件事是不让他们合到一处。”
-“我懂了，”法费尔洛眨着那双鼠眼说，“要我来个声东击西。”
-“正是。从拉于谢特街出去，赶到圣米歇尔桥；沿河岸闲逛，最后坐到滨河道的台阶上，好让克拉默朗知道自己被人盯上了。他要是看不见你，就弄点动静引起他的注意。”
-“*好家伙！*我往水里扔块石头，”法费尔洛说，为自己的绝妙主意搓着手直乐。
-“克拉默朗一见你，”韦尔迪雷先生继续说，“就会惊慌，立刻拔腿。他知道警察有理由追他，必急着甩掉你；接下来就看你的机警了；他是条滑鳗，狡得像耗子。”
-“这些我都知道；我又不是昨天才出生。”
-“那就更好。您可以去让他信这一点。好，他既知道您在屁股后面，就不敢回卢浮宫旅馆，生怕有不速之客找上门。如今，万万不能让他回那家旅馆。”
-“可他要是回去呢？”法费尔洛说。
-韦尔迪雷先生想了一分钟，说：
-“多半不会；可他真回去，您就等他再出来，接着盯。他不会进旅馆；很可能坐火车：真那样，你一步也别离开他，哪怕跟到西伯利亚。身上带钱了吗？”
-“我去亚历山大太太那儿支。”
-“很好。啊！还有一句。那恶棍若上了火车，给我捎个信。他若磨蹭到天黑，你可要当心，尤其在僻静地方；这亡命徒什么坏事都干得出来。”
-“必要的话，开枪吗？”
-“别莽撞；不过，他若先动手，当然自卫。好了，该走了。”
-杜布瓦-法费尔洛出去了。韦尔迪雷和普罗斯佩重新守在窗前。
-“为什么要这样遮遮掩掩？”普罗斯佩问，“克拉默朗被控的罪，比我被控的重十倍；可我的身败名裂却闹得天下皆知。”
-
-===Original===
-
-“Don’t you understand,” replied the fat man, “that I wish to separate the cause of Raoul from that of the marquis? But, sh! look!”
-Clameran had left his place near the orange-woman’s stand, and approached the bridge, where he seemed to be trying to make out some unexpected object.
-“Ah!” said M. Verduret; “he has just discovered our man.”
-Clameran’s uneasiness was quite apparent; he walked forward a few steps, as if intending to cross the bridge; then, suddenly turning around, rapidly walked in the direction of the Rue St. Jacques.
-“He is caught!” cried M. Verduret with delight.
-At that moment the door opened, and Mme. Nina Gypsy, alias Palmyre Chocareille, entered.
-Poor Nina! Each day spent in the service of Madeleine seemed to have aged her a year.
-Tears had dimmed the brilliancy of her beautiful black eyes; her rosy cheeks were pale and hollow, and her merry smile was quite gone.
-Poor Gypsy, once so gay and spirited, now crushed beneath the burden of her sorrows, was the picture of misery.
-Prosper thought that, wild with joy at seeing him, and proud of having so nobly devoted herself to his interest, Nina would throw her arms around his neck, and say how much she loved him. To his surprise, Nina scarcely spoke to him. Although his every thought had been devoted to Madeleine since he discovered the reasons for her cruelty, he was hurt by Nina’s cold manner.
-The girl stood looking at M. Verduret with a mixture of fear and devotion, like a poor dog that has been cruelly treated by its master.
-He, however, was kind and gentle in his manner toward her.
-“Well, my dear,” he said encouragingly, “what news do you bring me?”
-“Something is going on at the house, monsieur, and I have been trying to get here to tell you; at last, Mlle. Madeleine made an excuse for sending me out.”
-“You must thank Mlle. Madeleine for her confidence in me. I suppose she carried out the plan we decided upon?”
-“Yes, monsieur.”
-“She receives the Marquis of Clameran’s visits?”
-“Since the marriage has been decided upon, he comes every day, and mademoiselle receives him with kindness. He seems to be delighted.”
-These answers filled Prosper with anger and alarm. The poor young man, not comprehending the intricate moves of M. Verduret, felt as if he were being tossed about from pillar to post, and made the tool and laughingstock of everybody.
-“What!”
-
-===Chinese===
-
-“您还不明白，”胖子答道，“我是要把拉乌尔的案子同侯爵的分开审？可是，嘘！看！”
-克拉默朗离开了卖橙子女人的摊子，走近桥头，似乎在辨认什么意料之外的东西。
-“啊！”韦尔迪雷先生说，“他发现咱们的人了。”
-克拉默朗的不安一望而知；他向前走了几步，像要过桥；忽然又猛地转身，快步朝圣雅克街方向走去。
-“他上钩了！”韦尔迪雷先生欣喜地喊道。
-正在这时，门开了，妮娜·吉普赛太太——又名帕尔米尔·肖卡雷伊——走了进来。
-可怜的妮娜！在玛德莱娜手下服役的每一天，仿佛都使她老了一岁。
-泪水淹了她那双美丽的黑眼睛的光彩；红润的面颊苍白凹陷，笑容也没了踪影。
-可怜的吉普赛，从前那样快活泼辣，如今被忧伤压弯了，活是一幅苦难的画。
-普罗斯佩原以为，妮娜见到他会欣喜若狂，又会为自己如此高尚地为他效力而自豪，扑上来搂住他的脖子，诉说她多么爱他。不料妮娜几乎不同他讲话。自打明白玛德莱娜冷酷的缘由，他心思虽已全在玛德莱娜身上，妮娜的冷淡仍叫他难受。
-姑娘望着韦尔迪雷先生，带着又怕又忠的神情，像一只被主人狠打过的小狗。
-而他待她和气而温存。
-“怎么样，亲爱的，”他鼓励道，“给我带来什么消息？”
-“家里正有事，先生；我一直没法脱身来报信；最后是玛德莱娜小姐找了个由头差我出来。”
-“您得替我谢谢玛德莱娜小姐的信任。咱们商定的那个计划，她照办了吧？”
-“照办了，先生。”
-“克拉默朗侯爵来拜访，她都接待？”
-“婚事定下以后，他天天来；小姐和和气气地接待他。他显得心花怒放。”
-这几句回答使普罗斯佩又惊又怒。可怜的年轻人参不透韦尔迪雷先生的连环妙计，只觉得自己被拨来弄去，成了人人摆布、人人取笑的工具。
-“什么！”
-
-===Original===
-
-he cried; “this worthless Marquis of Clameran, an assassin and a thief, allowed to visit at M. Fauvel’s, and pay his addresses to Madeleine? Where are the promises, monsieur, which you have made? Have you merely been amusing yourself by raising my hopes, to dash them﻿—”
-“Enough!” interrupted M. Verduret harshly; “you are too green to understand anything, my friend. If you are incapable of helping yourself, at least have sense enough to refrain from importuning those who are working for you. Do you not think you have already done sufficient mischief?”
-Having administered this rebuke, he turned to Gypsy, and said in softer tones:
-“Go on, my child: what have you discovered?”
-“Nothing positive, monsieur; but enough to make me nervous, and fearful of impending danger. I am not certain, but suspect from appearances, that some dreadful catastrophe is about to happen. It may only be a presentiment. I cannot get any information from Mme. Fauvel; she refuses to answer any hints, and moves about like a ghost, never opening her lips. She seems to be afraid of her niece, and to be trying to conceal something from her.”
-“What about M. Fauvel?”
-“I was just about to tell you, monsieur. Some fearful misfortune has happened to him, you may depend upon it. He wanders about as if he had lost his mind. Something certainly occurred yesterday; his voice even is changed. He is so harsh and irritable that mademoiselle and M. Lucien were wondering what could be the matter with him. He seems to be on the eve of giving way to a burst of anger; and there is a wild, strange look about his eyes, especially when he looks at madame. Yesterday evening, when M. de Clameran was announced, he jumped up, and hurried out of the room, saying that he had some work to do in his study.”
-A triumphant exclamation from M. Verduret interrupted Mme. Gypsy. He was radiant.
-“*Hein!*” he said to Prosper, forgetting his bad humor of a few minutes before; “*Hein!* What did I tell you?”
-“He has evidently﻿—”
-“Been afraid to give way to his first impulse; of course he has. He is now seeking for proofs of your assertions. He must have them by this time. Did the ladies go out yesterday?”
-“Yes, a part of the day.”
-“What became of M. Fauvel?”
-“The ladies took me with them; we left M. Fauvel at home.”
-“Not a doubt of it!” cried the fat man; “he looked for proofs, and found them, too!
-
-===Chinese===
-
-他喊道，“克拉默朗这个废物，一个凶手、一个贼，竟被容许登佛维尔家的门，向玛德莱娜求婚？先生，您的许诺都到哪里去了？您是不是一直在拿我开心，先吊起我的指望，再——”
-“够了！”韦尔迪雷先生厉声打断他，“您太嫩，什么都不懂，我的朋友。您既然没本事自救，至少也该懂点事，别去纠缠替您办事的人。您难道不觉得，自己闯的祸已经够多了？”
-训完这一顿，他转向吉普赛，口气缓和下来：
-“接着说，我的孩子：您发现了什么？”
-“没有确凿的东西，先生；可足够叫我心神不宁，生怕大祸临头。我不敢说定，只从种种迹象疑心，一场可怕的灾祸就要发生。也许只是预感。佛维尔太太那里我什么也探不出；她什么话头都不接，整天像鬼魂一样走动，嘴闭得死紧。她似乎怕她的侄女，好像要对她隐瞒什么。”
-“佛维尔先生呢？”
-“我正要说他，先生。他准是遭了什么可怕的不幸，您放心。他失魂落魄地走来走去。昨天肯定出了什么事；连嗓音都变了。他又暴又躁，小姐和吕西安先生都在猜他到底怎么了。他像是憋着一腔火就要发作；眼里有一种狂乱古怪的神色，尤其是望太太的时候。昨晚通报德·克拉默朗先生到，他跳起来，匆匆出了客厅，说书房里有事要办。”
-韦尔迪雷先生一声得胜的欢呼，打断了吉普赛太太。他喜形于色。
-“*嘿！*”他忘了几分钟前的不痛快，对普罗斯佩说，“*嘿！*我说什么来着？”
-“他显然——”
-“不敢由着第一股冲动行事；当然不敢。他此刻是在找证据来印证您的那些话。到这会儿他多半已经到手了。太太小姐们昨天出门了吗？”
-“出门了，一部分时间。”
-“佛维尔先生做什么了？”
-“太太们带我一起去的；我们把佛维尔先生留在了家里。”
-“一点不错！”胖子喊道，“他去找证据了，而且找到了！
-
-===Original===
-
-Your letter told him exactly where to go. Ah, Prosper, that unfortunate letter gives more trouble than everything else together.”
-These words seemed to throw a sudden light on Mme. Gypsy’s mind.
-“I understand it now!” she exclaimed. “M. Fauvel knows everything.”
-“That is, he thinks he knows everything; and what he has been led to fear, and thinks he has discovered, is worse than the true state of affairs.”
-“That accounts for the order which M. Cavaillon overheard him give to his servant-man, Evariste.”
-“What order?”
-“He told Evariste to bring every letter that came to the house, no matter to whom addressed, into his study, and hand them to him; saying that, if this order was disobeyed, he should be instantly discharged.”
-“At what time was this order given?” asked M. Verduret.
-“Yesterday afternoon.”
-“That is what I was afraid of,” cried M. Verduret. “He has clearly made up his mind what course to pursue, and is keeping quiet so as to make his vengeance more sure. The question is, Have we still time to counteract his projects? Have we time to convince him that the anonymous letter was incorrect in some of its assertions?”
-He tried to hit upon some plan for repairing the damage done by Prosper’s foolish letter.
-“Thank you for your information, my dear child,” he said after a long silence. “I will decide at once what steps to take, for it will never do to sit quietly and let things go on in this way. Return home without delay, and be careful of everything you say and do; for M. Fauvel suspects you of being in the plot. Send me word of anything that happens, no matter how insignificant it may be.”
-Nina, thus dismissed, did not move, but said timidly:
-“What about Caldas, monsieur?”
-This was the third time during the last fortnight that Prosper had heard this name, Caldas.
-The first time it had been whispered in his ear by a respectable-looking, middle-aged man, who offered his protection one day, when passing through the police-office passage.
-The second time, the judge of instruction had mentioned it in connection with Gypsy’s history.
-Prosper thought over all the men he had ever been connected with, but could recall none named Caldas.
-The impassable M. Verduret started and trembled at the mention of this name, but, quickly recovering himself, said:
-“I promised to find him for you, and I will keep my promise. Now you must go; good morning.”
-
-===Chinese===
-
-您那封信把该去哪儿找，明明白白告诉了他。唉，普罗斯佩，那封倒霉的信惹的麻烦，比其余一切加起来还多。”
-这几句话仿佛忽然照亮了吉普赛太太的心。
-“我现在明白了！”她喊道，“佛维尔先生什么都知道了。”
-“就是说，他自以为什么都知道了；他被引着去害怕的、自以为查明的，比实情还要糟。”
-“这就对上了：卡瓦永先生听见他吩咐男仆埃瓦里斯特的那道命令。”
-“什么命令？”
-“他吩咐埃瓦里斯特，凡送到家里的信，不管写给谁的，一律送进书房交给他本人；说这道命令若不照办，立刻辞退。”
-“这道命令是什么时候下的？”韦尔迪雷先生问。
-“昨天下午。”
-“我就怕这个，”韦尔迪雷先生喊道，“他显然已拿定了主意，按兵不动，是为了叫复仇更稳。问题是：咱们还来得及阻拦他的计划吗？还来得及让他相信，匿名信里有些话并不确实吗？”
-他苦苦想补救普罗斯佩那封蠢信所造成损失的法子。
-“多谢您的情报，亲爱的孩子，”良久的沉默之后他说，“我立刻定夺下一步：这样坐视事态自己走下去，万万不行。马上回家去，一言一行都要留神；因为佛维尔先生已经疑心您也在局中。无论多小的事，发生了就给我递话。”
-妮娜得了遣散的话，却不动身，怯生生地说：
-“卡尔达斯的事呢，先生？”
-半个月来，普罗斯佩是第三回听见卡尔达斯这个名字了。
-头一回，是一个体面的中年人在警察总局的过道里凑到他耳边，愿对他加以保护时说出的。
-第二回，是预审法官在谈吉普赛的履历时提到的。
-普罗斯佩把平生有过交往的人在心里过了一遍，想不起有谁叫卡尔达斯。
-不动声色的韦尔迪雷先生听到这个名字，猛地一震；但他很快定住神，说：
-“我答应过替您找到他，我一定践约。现在您得走了；早上好。”
-
-===Original===
-
-It was twelve o’clock, and M. Verduret suddenly remembered that he was hungry. He called Mme. Alexandre, and the beaming hostess of the Archangel soon placed a tempting breakfast before Prosper and his friend.
-But the savory broiled oysters and flaky biscuit failed to smooth the perplexed brow of M. Verduret.
-To the eager questions and complimentary remarks of Mme. Alexandre, he answered:
-“*Chut, chut!* let me alone; keep quiet.”
-For the first time since he had known the fat man, Prosper saw him betray anxiety and hesitation.
-He remained silent as long as he could, and then uneasily said:
-“I am afraid I have embarrassed you very much, monsieur.”
-“Yes, you have dreadfully embarrassed me,” replied M. Verduret. “What on earth to do now, I don’t know! Shall I hasten matters, or keep quiet and wait for the next move? And I am bound by a sacred promise. Come, we had better go and advise with the judge of instruction. He can assist me. Come with me; let us hurry.”
-
-===Chinese===
-
-十二点了，韦尔迪雷先生忽然想起自己饿了。他唤来亚历山大太太，大天使旅馆那位满面春风的老板娘，很快给普罗斯佩和他的朋友端上一顿诱人的早餐。
-可是，喷香的烤牡蛎和酥松的饼干，也没能抚平韦尔迪雷先生紧锁的眉头。
-对亚历山大太太热切的问长问短和奉承话，他只答一句：
-“*嘘，嘘！*别搅我；安生点。”
-普罗斯佩认识胖子以来，头一回见他露出焦灼和迟疑。
-他沉默了尽可能长的时间，终于不安地说：
-“我怕，我把您害苦了，先生。”
-“是的，您把我害得很苦，”韦尔迪雷先生答道，“眼下到底怎么办，我也不知道！是抓紧收网，还是按兵不动、静观其变？何况我还受着一桩神圣承诺的约束。走，咱们最好去找预审法官商量。他能帮我。跟我来；快。”
-
-## XII The Drama / 十二 惨剧
-===Original===
-
-About two leagues from Tarascon, on the left bank of the Rhone, not far from the wonderful gardens of M. Audibert, stood the château of Clameran, a weather-stained, neglected, but massive structure.
-Here lived, in 1841, the old Marquis de Clameran and his two sons, Gaston and Louis.
-The marquis was an eccentric old man. He belonged to the race of nobles, now almost extinct, whose watches stopped in 1789, and who kept time with the past century.
-More attached to his illusions than to his life, the old marquis insisted upon considering all the stirring events which had happened since the first revolution as a series of deplorable practical jokes.
-Emigrating with the Count d’Artois, he did not return to France until 1815, with the allies.
-He should have been thankful to Heaven for the recovery of a portion of his immense family estates; a comparatively small portion, to be sure, but full enough to support him comfortably: he said, however, that he did not think the few paltry acres were worth thanking God for.
-At first, he tried every means to obtain an appointment at court; but seeing all his efforts fail, he resolved to retire to his château, which he did, after cursing and pitying his king, whom he had worshipped.
-He soon became accustomed to the free and indolent life of a country gentleman.
-Possessing fifteen thousand francs a year, he spent twenty-five or thirty thousand, borrowing from every source, saying that a genuine restoration would soon take place, and that then he would regain possession of all his properties.
-Following his example, his younger son lived extravagantly. Louis was always in pursuit of adventure, and idled away his time in drinking and gambling. The elder son, Gaston, anxious to participate in the stirring events of the time, prepared himself for action by quietly working, studying, and reading certain papers and pamphlets surreptitiously received, the very mention of which was considered a hanging matter by his father.
-Altogether the old marquis was the happiest of mortals, living well, drinking high, hunting much, tolerated by the peasants, and execrated by the gentlemen of the neighborhood, who regarded him with contempt and raillery.
-Time never hung heavy on his hands, except in midsummer, when the valley of the Rhone was intensely hot; and even then he had infallible means of amusement, always new, though ever the same.
-
-===Chinese===
-
-离塔拉斯孔约两法里，罗讷河左岸，奥迪贝尔先生那些奇妙的园林不远的地方，矗立着克拉默朗堡：一座饱经风雨、无人照管、却依然厚重坚实的建筑。
-一八四一年，老侯爵德·克拉默朗和他的两个儿子加斯东、路易就住在这里。
-这位侯爵是个古怪的老头。他属于那种如今几乎绝迹的贵族：钟表停在一七八九年，靠上个世纪来计时。
-老侯爵珍视他的幻梦胜过性命，坚持把第一次革命以来发生的一切轰轰烈烈的事，都看作一连串可悲的恶作剧。
-他随阿尔图瓦伯爵流亡出国，直到一八一五年才随联军回到法国。
-上天让他收回了庞大家产中的一部分，他本该感激；诚然，那只是比较小的一部分，但足够他过舒适日子了：他却说，为这几顷薄田去谢天谢地，犯不着。
-起初，他千方百计想在宫廷里谋个职位；眼看一切努力落空，便决意退居城堡——在把他崇拜过的国王又咒又怜了一番之后。
-他很快就过惯了乡绅自由懒散的日子。
-他一年一万五千法郎的收入，却花两万五到三万，四处借贷，说真正的复辟指日可待，到时候他名下的产业就全回来了。
-小儿子效法父亲，也挥霍无度。路易整天追逐冒险，把光阴消磨在喝酒和赌钱上。大儿子加斯东渴望投身时代的洪流，悄悄地作着准备：做工、读书，还偷读一些偷偷弄来的报纸和小册子——这些东西，光是提一提，在他父亲眼里就够绞死的罪。
-总之，老侯爵是世上最快乐的人：吃得好，喝得足，猎得多，庄稼人容忍他，左近的绅士们却对他又鄙夷又讥诮。
-他从没有闲得发慌的时候，只有盛夏例外；那时罗讷河谷热得厉害。可即便那时，他也有一桩百玩不厌、常玩常新的消遣。
-
-===Original===
-
-He detested, above all, his neighbor the Countess de la Verberie.
-The Countess de la Verberie, the “bête noire” of the marquis, as he ungallantly termed her, was a tall, dry woman, angular in appearance and character, cold and arrogant toward her equals, and domineering over her inferiors.
-Like her noble neighbor, she too had emigrated; and her husband was afterward killed at Lutzen, but unfortunately not in the French ranks.
-In 1815, the countess came back to France. But while the Marquis de Clameran returned to comparative ease, she could obtain nothing from royal munificence, but the small estate and château of La Verberie.
-It is true that the château of La Verberie would have contented most people; but the countess never ceased to complain of her unmerited poverty, as she called it.
-The pretty château was more modest in appearance than the manor of the Clamerans; but it was equally comfortable, and much better regulated by its proud mistress.
-It was built in the middle of a beautiful park, one of the wonders of that part of the country. It reached from the Beaucaire road to the riverbank, a marvel of beauty, with its superb old oaks, yoke-elms, and lovely groves, its meadow, and clear stream of water winding in among the trees.
-The countess had but one child﻿—a lovely girl of eighteen, named Valentine; fair, slender, and graceful, with large, soft eyes, beautiful enough to make the stone saints of the village church thrill in their niches, when she knelt piously at their feet.
-The renown of her great beauty, carried on the rapid waters of the Rhone, was spread far and wide.
-Often the bargemen and the robust wagoners, driving their powerful horses along the road, would stop to gaze with admiration upon Valentine seated under some grand old tree on the banks of the river, absorbed in her book.
-At a distance her white dress and flowing tresses made her seem a mysterious spirit from another world, these honest people said; they thought it a good omen when they caught a glimpse of her as they passed up the river. All along between Arles and Valence she was spoken of as the “lovely fairy” of La Verberie.
-If M. de Clameran detested the countess, Mme. de la Verberie execrated the marquis. If he nicknamed her “the witch,” she never called him anything but “the old gander.”
-
-===Chinese===
-
-他最恨的，是邻居拉韦尔伯里伯爵夫人。
-拉韦尔伯里伯爵夫人——老侯爵毫不客气地叫她“眼中钉”——是个瘦长干瘪的女人，相貌有棱角，性格更有棱角；对同辈冷淡傲慢，对下人颐指气使。
-同她那位高贵的邻居一样，她也流亡过；她丈夫后来死在吕岑，可惜不是死在法军队伍里。
-一八一五年，伯爵夫人回到法国。可是德·克拉默朗侯爵回来还落得个相对安逸，她从王室的恩赏里却只得到拉韦尔伯里这份小小的田庄和城堡。
-说实话，拉韦尔伯里堡本该让大多数人满足了；伯爵夫人却从不停口地抱怨她所谓的不该受的贫困。
-这座漂亮的城堡外表比克拉默朗家的宅子朴素，但同样舒适，而且被它骄傲的女主人管理得好得多。
-城堡建在一座美丽的园林中央——那是当地一大奇观。园林从博凯尔大路一直延伸到河岸，宏伟的老橡树、榆树和可爱的树丛，草地，还有一条在林木间蜿蜒的清溪，美不胜收。
-伯爵夫人只有一个孩子——一个可爱的十八岁姑娘，名叫瓦朗蒂娜：白皙、苗条、优雅，一双温柔的大眼睛，美得足以叫乡村教堂里的石圣徒们在壁龛里也为之颤动——当她虔诚地跪在他们脚下的时候。
-她的艳名顺着急流的罗讷河而下，传遍了四面八方。
-驳船夫和赶着高头大马沿路而行的健壮车夫们，常会停下来，望着坐在河边某棵苍劲老树下、专心读书的瓦朗蒂娜出神。
-远远望去，她白色的衣裙和披散的长发使她宛如来自另一个世界的神秘精灵，这些老实人说；逆流而上时若能望见她一眼，便认为是好兆头。从阿尔勒到瓦朗斯，人人称她为拉韦尔伯里的“俏仙女”。
-德·克拉默朗先生若是恨伯爵夫人，拉韦尔伯里夫人更是诅咒侯爵。他给她起了个绰号叫“老巫婆”，她也只叫他“老呆鹅”。
-其实他们本该和睦的，因为在心底里他们抱着同一套见解，只是看法不同。
-他自认是哲学家，对一切冷嘲，消化却极好。她哺育着怨恨，因狂怒与嫉妒而面黄肌瘦。
-话虽如此，他们本可以一起消磨许多愉快的夜晚——毕竟他们是邻居。从克拉默朗堡望得见瓦朗蒂娜的灵缇在拉韦尔伯里的园林里奔跑；从拉韦尔伯里也望得见克拉默朗堡餐厅窗口的灯火。
-而每当那些灯火亮起，每天晚上，伯爵夫人准会恶声恶气地说：
-“哼，他们的酒宴又要开始了！”
-两座城堡之间只隔着湍急的罗讷河，河道在此处相当窄。
-但两家人之间的仇恨，却比罗讷河的水道更深、更难改移。
-这仇恨因何而起？
-伯爵夫人同侯爵一样，说也说不清。
-据说在亨利四世或路易十三朝，一位拉韦尔伯里诱奸了克拉默朗家一位美丽的女儿。
-这桩罪孳引起一场决斗，见了血。
-这一点事实底子，被小说添枝加叶，一代一代传下来，如今已成了一部长篇的悲剧史：抢劫、杀人、掳掠，把两家之间的一切往来都堵死了。
-于是一切照常发展，一如现实生活里那样，也一如小说里常见的那样——小说无论多么夸饰，总保留着一点真实的影子。
-加斯东在一次聚会中遇见了瓦朗蒂娜；对她一见倾心。
-瓦朗蒂娜见到了加斯东；从那一刻起，他的形象便占满了她的心。
-可是隔着多少阻碍啊！
-一年多，两人都像守宝贝一样，把这桩心事埋在心底最深处。
-而这一年旖旎又危险的梦，决定了他们的命运。最初印象的甜蜜，化作了更温柔的情感；接着便是爱情——彼此都把对方理想化成了超人、完人。
-深挚的爱情只能在孤独中生长；在城市污浊的空气里，它便凋零枯萎，如同耐寒的草木移进温室，便失了颜色与芬芳。
-
-===Original===
-
-And yet they should have agreed, for at heart they cherished the same opinions, with different ways of viewing them.
-He considered himself a philosopher, scoffed at everything, and had an excellent digestion. She nursed her rancor, and grew yellow and thin from rage and envy.
-Nevertheless, they might have spent many pleasant evenings together, for, after all, they were neighbors. From Clameran could be seen Valentine’s greyhound running about the park of La Verberie; from La Verberie glimpses were had of the lights in the dining-room windows of Clameran.
-And, as regularly as these lights appeared, every evening, the countess would say, in a spiteful tone:
-“Ah, now their orgies are about to commence!”
-The two châteaux were only separated by the fast-flowing Rhone, which at this spot was rather narrow.
-But between the two families existed a hatred deeper and more difficult to avert than the course of the Rhone.
-What was the cause of this hatred?
-The countess, no less than the marquis, would have found it difficult to tell.
-It was said that under the reign of Henri IV or Louis XIII a La Verberie betrayed the affections of a fair daughter of the Clamerans.
-This misdeed led to a duel and bloodshed.
-This groundwork of facts had been highly embellished by fiction; handed down from generation to generation, it had now become a long tragic history of robbery, murder, and rapine, which precluded any intercourse between the two families.
-The usual result followed, as it always does in real life, and often in romances, which, however exaggerated they may be, generally preserve a reflection of the truth which inspires them.
-Gaston met Valentine at an entertainment; he fell in love with her at first sight.
-Valentine saw Gaston, and from that moment his image filled her heart.
-But so many obstacles separated them!
-For over a year they both religiously guarded their secret, buried like a treasure in the inmost recesses of their hearts.
-And this year of charming, dangerous reveries decided their fate. To the sweetness of the first impression succeeded a more tender sentiment; then came love, each having endowed the other with superhuman qualities and ideal perfections.
-Deep, sincere passion can only expand in solitude; in the impure air of a city it fades and dies, like the hardy plants which lose their color and perfume when transplanted to hothouses.
-
-===Chinese===
-
-加斯东和瓦朗蒂娜只见过一面；可这一面便是相爱；随着时光流逝，爱愈来愈深，终于，主持了他们初遇的那位命运之神，又把他们带到了一起。
-那天两人碰巧都在阿尔朗热老公爵夫人府上做客——老夫人回乡变卖田产来了。
-他们攀谈起来，像一对老友，惊觉彼此怀着同样的心事、忆着同样的往事。
-此后他们又分别了几个月。但不久，仿佛出于偶然，他们总在同一时刻来到罗讷河岸边，隔着河遥遥相望。
-终于，一个温煦的五月傍晚，拉韦尔伯里夫人去了博凯尔，加斯东壮着胆子走进园林，出现在瓦朗蒂娜面前。
-她既不惊讶，也不嗔怒。真正的纯真不会有那种社交场上的矫揉作态。瓦朗蒂娜压根没想到该叫加斯东走开。
-她挽着他的手臂，在苍老的大橡树夹道上来回漫步。他们没有说相爱，他们感到了；但他们确实说了：这爱没有指望。他们深知两家世仇积重难返，试图弥合便是愚蠢。他们发誓永不、永不相忘，又含泪决意永不再见；永不再见，连一次也不能再有！
-唉！瓦朗蒂娜不是没有可原宥之处。她天性怯懦多情，那奔涌的柔情却被一个严苛的母亲压抑、冷却。拉韦尔伯里伯爵夫人与瓦朗蒂娜之间，从不曾有过那种母女间的长谈——好母亲借以把女儿的心当一本摊开的书来读。
-拉韦尔伯里夫人只看见女儿的美貌。她惯于搓着手说：
-“今年冬天我去借笔钱，带孩子上巴黎；只要她的美貌替她赢来一位有钱的丈夫、把我从穷困里解救出来，我就不算打错算盘。”
-她管这个叫爱女儿！
-第二次相会并不是最后一次。加斯东不敢托付船夫，只好步行一法里去过桥。后来他心想，游过河去更近；可他水性不佳，而在水流如此湍急处渡罗讷河，连最高明的泳者也是莽撞。
-
-===Original===
-
-Gaston and Valentine had only seen each other once, but seeing was to love; and, as the time passed, their love grew stronger, until at last the fatality which had presided over their first meeting brought them once more together.
-They both happened to be spending the day with the old Duchess d’Arlange, who had returned to the neighborhood to sell her property.
-They spoke to each other, and like old friends, surprised to find that they both entertained the same thoughts and echoed the same memories.
-Again they were separated for months. But soon, as if by accident, they happened to be at a certain hour on the banks of the Rhone, and would sit and gaze across at each other.
-Finally, one mild May evening, when Mme. de la Verberie had gone to Beaucaire, Gaston ventured into the park, and appeared before Valentine.
-She was not surprised or indignant. Genuine innocence displays none of the startled modesty assumed by conventional innocence. It never occurred to Valentine that she ought to bid Gaston to leave her.
-She leaned upon his arm, and strolled up and down the grand old avenue of oaks. They did not say they loved each other, they felt it; but they did say that their love was hopeless. They well knew that the inveterate family feud could never be overcome, and that it would be folly to attempt it. They swore never, never to forget each other, and tearfully resolved never to meet again; never, not even once more!
-Alas! Valentine was not without excuse. With a timid, loving heart, her expansive affection was repressed and chilled by a harsh mother. Never had there been one of those long private talks between the Countess de la Verberie and Valentine which enabled a good mother to read her daughter’s heart like an open book.
-Mme. de la Verberie saw nothing but her daughter’s beauty. She was wont to rub her hands, and say:
-“Next winter I will borrow enough money to take the child to Paris, and I am much mistaken if her beauty does not win her a rich husband who will release me from poverty.”
-She called this loving her daughter!
-The second meeting was not the last. Gaston dared not trust to a boatman, so he was obliged to walk a league in order to cross the bridge. Then he thought it would be shorter to swim the river; but he could not swim well, and to cross the Rhone where it ran so rapidly was rash for the most skilful swimmers.
-
-===Chinese===
-
-然而一天晚上，瓦朗蒂娜吓了一跳：他从水里冒出来，站在了她脚下。
-她要他发誓再不玩这手绝技。第二天晚上，绝技与誓约照旧；此后每夜皆然。
-因为瓦朗蒂娜总疑心他会葬身激流，他们约定了一个信号。动身时，加斯东在克拉默朗堡他房间的窗口点起一盏灯；一刻钟后，他就到了他的偶像脚下。
-这对恋人有什么打算、什么希望？唉！他们什么也不打算，什么也不指望。
-他们盲目地、不顾一切地、几乎无所畏惧地，沉溺在每日幽会的危险幸福里；不去想那不久就要劈头砸下的风暴，只管陶醉于眼前的欢乐。
-一切真挚的爱情不都是这样吗？激情自给自足；本该扑灭它的东西——分离与阻碍——反倒使它烧得更旺。它排他而专注；既不回顾过去，也不瞻望未来；除了现在，它什么也看不见、什么也不放在心上。
-况且，瓦朗蒂娜和加斯东相信谁也不知道他们的秘密。
-他们一向多么小心！望风望得多严！他们自负地以为，自己的行止是掩饰与谨慎的杰作。
-瓦朗蒂娜专挑母亲准不会惦记她的时辰。加斯东对谁都没吐露过，连弟弟路易也不例外。他们从不说出彼此的名字。觉得不稳妥时，连最后一句甜言、最后一吻，他们也都忍了。
-可怜的瞎眼恋人！好像乡下闲嘴的探问会有什么打听不着似的；好像那些专候新鲜谈资的诽谤者——不论好坏，添油加醋、四下传播——会有什么看不见似的。
-他们以为秘密守得严严实实，其实早已经尽人皆知；他们的恋爱、幽会的种种细节，早成了左近一带的谈资。
-有时，黄昏时分，他们望见一叶小舟贴着岸边滑行，便彼此说：
-“是晚归的渔夫回家去。”
-他们想错了。
-
-===Original===
-
-One evening, however, Valentine was startled by seeing him rise out of the water at her feet.
-She made him promise never to attempt this exploit again. He repeated the feat and the promise the next evening and every successive evening.
-As Valentine always imagined he was being drowned in the furious current, they agreed upon a signal. At the moment of starting, Gaston would put a light in his window at Clameran, and in fifteen minutes he would be at his idol’s feet.
-What were the projects and hopes of the lovers? Alas! they projected nothing, they hoped for nothing.
-Blindly, thoughtlessly, almost fearlessly, they abandoned themselves to the dangerous happiness of a daily rendezvous; regardless of the storm that must erelong burst over their devoted heads, they revelled in their present bliss.
-Is not every sincere passion thus? Passion subsists upon itself and in itself; and the very things which ought to extinguish it, absence and obstacles, only make it burn more fiercely. It is exclusive and undisturbed; reflects neither of the past nor of the future; excepting the present, it sees and cares for nothing.
-Moreover, Valentine and Gaston believed everyone ignorant of their secret.
-They had always been so cautious! they had kept such strict watch! They had flattered themselves that their conduct had been a masterpiece of dissimulation and prudence.
-Valentine had fixed upon the hour when she was certain her mother would not miss her. Gaston had never confided to anyone, not even to his brother Louis. They never breathed each other’s name. They denied themselves a last sweet word, a last kiss, when they felt it would be more safe.
-Poor blind lovers! As if anything could be concealed from the idle curiosity of country gossips; from the slanderous and ever-watchful enemies who are incessantly on the lookout for some new bit of tittle-tattle, good or bad, which they improve upon, and eagerly spread far and near.
-They believed their secret well kept, whereas it had long since been made public; the story of their love, the particulars of their rendezvous, were topics of conversation throughout the neighborhood.
-Sometimes, at dusk, they would see a bark gliding along the water, near the shore, and would say to each other:
-“It is a belated fisherman, returning home.”
-They were mistaken.
-
-===Chinese===
-
-船上坐的是心怀恶意的探子；他们庆幸自己撞破了这对恋人，赶着去把此行的收获四处播报，还添上一千句编造的话。
-一个阴沉的十一月的夜晚，加斯东终于看清了自己的处境。连日大雨，罗讷河暴涨，随时可能泛滥。想游过这股狂涛，无异于试探上帝。于是加斯东前往塔拉斯孔，打算从那里过桥，再沿河岸走到拉韦尔伯里惯常相会的地点。瓦朗蒂娜等他十一点到。
-加斯东每逢去塔拉斯孔，都在住在那里的一个亲戚家用饭；可这一次，一种奇怪的厄运引他随一位朋友进了“三皇旅馆”。
-饭后，他们没有去惯常的西蒙咖啡馆，而是去了集市广场上的那家小咖啡馆——赶集的日子就在那广场上。
-小小的店堂里坐满了年轻人。加斯东和朋友叫了一瓶啤酒，打起台球来。
-打了没多久，屋子另一头一伙人爆出的一阵阵笑声，引走了加斯东的注意。
-从这一刻起，那笑个不停的动静——显然笑的是他——搅得他心神不宁，把球胡乱撞得四处乱滚。他的朋友看不下去了，对他说：
-“怎么了？最简单的球你都打不进了。”
-“没什么。”
-球又打了一会儿，加斯东忽然脸色惨白，撂下球杆，大步走向屋子另一头一张桌子：桌边坐着五个年轻人，边喝葡萄酒边玩多米诺。
-他对其中年纪最大的一个开了口。那人二十六岁，相貌英俊，目光凶狠，留着浓重的黑髭，名叫儒勒·拉泽。
-“你敢不敢，”他压着怒火、声音發颤地说，“把你刚才那句话再说一遍！”
-“当然敢再说，”拉泽不动声色地说，“我说过，现在我再说一遍：贵族家的小姐不比工匠家的小姐强到哪里去；爵位姓氏并不总是同贞洁配套。”
-“你点了名字！”
-拉泽从椅子上站起来，仿佛知道自己的回答会把加斯东激怒、动口会变成动手。
-“点过，”他带着无礼的微笑说，“我点的是拉韦尔伯里那位漂亮小仙女的名字。”
-
-===Original===
-
-The boat contained malicious spies, who delighted in having discovered them, and hastened to report, with a thousand false additions, the result of their expedition.
-One dreary November evening, Gaston was awakened to the true state of affairs. The Rhone was so swollen by heavy rains that an inundation was daily expected. To attempt to swim across this impetuous torrent, would be tempting God. Therefore Gaston went to Tarascon, intending to cross the bridge there, and walk along the bank to the usual place of meeting at La Verberie. Valentine expected him at eleven o’clock.
-Whenever Gaston went to Tarascon, he dined with a relative living there; but on this occasion a strange fatality led him to accompany a friend to the hotel of the “Three Emperors.”
-After dinner, they went not to the Café Simon, their usual resort, but to the little café in the marketplace, where the fairs were held.
-The small dining-hall was filled with young men. Gaston and his friend called for a bottle of beer, and began to play billiards.
-After they had been playing a short time, Gaston’s attention was attracted by peals of laughter from a party at the other end of the room.
-From this moment, preoccupied by this continued laughter, of which he was evidently the subject, he knocked the balls carelessly in every direction. His conduct surprised his friend, who said to him:
-“What is the matter? You are missing the simplest shots.”
-“It is nothing.”
-The game went on a while longer, when Gaston suddenly turned as white as a sheet, and, throwing down his cue, strode toward the table which was occupied by five young men, playing dominoes and drinking wine.
-He addressed the eldest of the group, a handsome man of twenty-six, with fierce-looking eyes, and a heavy black mustache, named Jules Lazet.
-“Repeat, if you dare,” he said, in a voice trembling with passion, “the remark you just now made!”
-“I certainly will repeat it,” said Lazet, calmly. “I said, and I say it again, that a nobleman’s daughter is no better than a mechanic’s daughter; that virtue does not always accompany a titled name.”
-“You mentioned a particular name!”
-Lazet rose from his chair as if he knew his answer would exasperate Gaston, and that from words they would come to blows.
-“I did,” he said, with an insolent smile: “I mentioned the name of the pretty little fairy of La Verberie.”
-
-===Chinese===
-
-满堂喝咖啡的人，连两位正在用饭的行商，都站起来围住了这两个年轻人。
-加斯东走向拉泽时迎接他的那些挑衅的目光、那些低语——不如说怒吼——向他证明：他被敌人包围了。
-老侯爵的刻薄嘴舌结出了果子。在普罗旺斯人中间，怨毒發酵得又快又猛。
-加斯东·德·克拉默朗不是退让的人，哪怕对手不是十五二十个，而是一百个。
-“只有懦夫，”他用清亮的声音说——四下的寂静使这声音近乎惊人，“只有卑鄙的懦夫，才会无耻到诽谤一个既无父亲、又无兄弟捍卫其名誉的少女。”
-“她是没有父亲兄弟，”拉泽讥笑道，“她有情夫，也就够了。”
-“她的情夫”这句侮辱的话使加斯东怒不可遏；他一记耳光狠狠抽在拉泽脸上。
-咖啡馆里的人同时发出一声惊呼。拉泽的暴烈性子、赫拉克勒斯般的膂力和亡命的胆量，人人皆知。他隔着桌子一跃而过，掐住加斯东的喉咙。于是一片大乱。克拉默朗的朋友想上前相助，被台球杆打倒，又挨了脚，滚到一张桌子底下。
-加斯东同拉泽一样强壮矫健，两人扭斗了几分钟，不分胜负。
-拉泽为人与其胆量一样光明磊落，不肯要朋友帮忙。他不停喊着：
-“都闪开！让我自己打完！”
-可其他人已经杀红了眼，不肯袖手旁观。
-“拿床被子来！”有人喊，“拿被子来叫小侯爵跳一跳！”
-五六个年轻人扑向加斯东，把他同拉泽分开。有的想把他按倒，有的想绊他。
-他绝望地拼死自卫，在疯狂的挣扎中迸出一种他自己都不曾自知的力气。他左右开弓，一面痛骂对手们以十二对一。
-他正设法绕到台球桌边、好靠近房门，眼看就要成功，忽然爆出一声欢呼：
-“被子来了！被子来了！”
-“把他裹进被子里去，俏仙女的小情人！”
-加斯东听见了这些喊声。
-
-===Original===
-
-All the coffee-drinkers, and even two travelling agents who were dining in the café, rose and surrounded the two young men.
-The provoking looks, the murmurs, or rather shouts, which welcomed him as he walked up to Lazet, proved to Gaston that he was surrounded by enemies.
-The wickedness and evil tongue of the old marquis were bearing their fruit. Rancor ferments quickly and fiercely among the people of Provence.
-Gaston de Clameran was not a man to yield, even if his foes were a hundred, instead of fifteen or twenty.
-“No one but a coward,” he said, in a clear, ringing voice, which the pervading silence rendered almost startling, “no one but a contemptible coward would be infamous enough to calumniate a young girl who has neither father nor brother to defend her honor.”
-“If she has no father or brother,” sneered Lazet, “she has her lovers, and that suffices.”
-The insulting words, “her lovers,” enraged Gaston beyond control; he slapped Lazet violently in the face.
-Everyone in the café simultaneously uttered a cry of terror. Lazet’s violence of character, his herculean strength and undaunted courage, were well known. He sprang across the table between them, and seized Gaston by the throat. Then arose a scene of excitement and confusion. Clameran’s friend, attempting to assist him, was knocked down with billiard-cues, and kicked under a table.
-Equally strong and agile, Gaston and Lazet struggled for some minutes without either gaining an advantage.
-Lazet, as loyal as he was courageous, would not accept assistance from his friends. He continually called out:
-“Keep away; let me fight it out alone!”
-But the others were too excited to remain inactive spectators of the scene.
-“A quilt!” cried one of them, “a quilt to make the marquis jump!”
-Five or six young men now rushed upon Gaston, and separated him from Lazet. Some tried to throw him down, others to trip him up.
-He defended himself with the energy of despair, exhibiting in his furious struggles a strength of which he himself had not been conscious. He struck right and left as he showered fierce epithets upon his adversaries for being twelve against one.
-He was endeavoring to get around the billiard-table so as to be near the door, and had almost succeeded, when an exultant cry arose:
-“Here is the quilt! the quilt!” they cried.
-“Put him in the quilt, the pretty fairy’s lover!”
-Gaston heard these cries.
-
-===Chinese===
-
-他眼看自己就要被制伏，就要在这群狂怒的人手里受一场下流的羞辱。
-他灵巧地一挣，挣脱了抓住他的那三个人，又把第四个人打翻在地。
-他两臂自由了；可所有的敌人又扑了上来。
-于是他仿佛疯了，一把抓起桌上一把刀——那两个行商用饭的桌上放着的——朝第一个扑上来的人当胸刺去。
-这个不幸的人正是儒勒·拉泽。他倒在了地上。
-一秒钟死一般的惊愕。
-随后四五个年轻人抢上前去扶拉泽。老板娘绞着手乱转，吓得尖叫。有些动手的人冲到街上大喊：“杀人了！杀人了！”
-其余的人再一次扑向加斯东，喊着“偿命！打死他！”
-他知道自己完了。敌人们抓起手边的一切器物，他身上挨了几处伤。他跳上台球桌，猛地一纵，破窗而出，撞碎了咖啡馆的大玻璃窗。碎玻璃和木碴划得他血肉模糊，可他自由了。
-加斯东逃脱了，但还没有得救。他那亡命的一跳惊呆了众人，一时竟愣住；等他们回过神来，立刻追了出去。
-天气恶劣，地面湿滑泥泞，浓黑的云向西翻滚；夜倒不算黑。
-加斯东借着树一棵一棵地奔逃，不断转弯，随时眼看要被抓住围住，心里盘算着该往哪里去。
-最后他拿定主意：只要可能，就回克拉默朗。
-他以难以置信的速度斜穿过集市广场，直奔那道护着塔拉斯孔谷地不受洪灾的堤岸。
-不幸的是，冲到堤岸——堤上种着秀丽的树木，是普罗旺斯最美的一条散步道——加斯东忘了入口处拦着一道带三级台阶的栅门，专给步行道设的那种栅门；他一头撞上去，被弹了回来，摔得不轻。
-他一跃而起；可追兵已经压到。
-这一回，休想有人饶他了。
-
-===Original===
-
-He saw himself overcome, and suffering an ignoble outrage at the hands of these enraged men.
-By a dexterous movement he extricated himself from the grasp of the three who were holding him, and felled a fourth to the ground.
-His arms were free; but all his enemies returned to the charge.
-Then he seemed to lose his head, and, seizing a knife which lay on the table where the travelling agents had been dining, he plunged it into the breast of the first man who rushed upon him.
-This unfortunate man was Jules Lazet. He dropped to the ground.
-There was a second of silent stupor.
-Then four or five of the young men rushed forward to raise Lazet. The landlady ran about wringing her hands, and screaming with fright. Some of the assailants rushed into the street shouting, “Murder! Murder!”
-The others once more turned upon Gaston with cries of “Vengeance! kill him!”
-He saw that he was lost. His enemies had seized the first objects they could lay their hands upon, and he received several wounds. He jumped upon the billiard-table, and, making a rapid spring, dashed through the large glass window of the café. He was fearfully cut by the broken glass and splinters, but he was free.
-Gaston had escaped, but he was not yet saved. Astonished and disconcerted at his desperate feat, the crowd for a moment were stupefied; but, recovering their presence of mind, they started in pursuit of him.
-The weather was bad, the ground wet and muddy, and heavy black clouds were rolling westward; but the night was not dark.
-Gaston ran on from tree to tree, making frequent turnings, every moment on the point of being seized and surrounded, and asking himself what course he should take.
-Finally he determined, if possible, to regain Clameran.
-With incredible rapidity he darted diagonally across the fairground, in the direction of the levee which protected the valley of Tarascon from inundations.
-Unfortunately, upon reaching this levee, planted with magnificent trees which made it one of the most charming walks of Provence, Gaston forgot that the entrance was closed by a gate with three steps, such as are always placed before walks intended for foot-passengers, and rushed against it with such violence that he was thrown back and badly bruised.
-He quickly sprang up; but his pursuers were upon him.
-This time he could expect no mercy.
-
-===Chinese===
-
-他眼看自己就要被制伏，就要在这群狂怒的人手里受一场下流的羞辱。
-他灵巧地一挣，挣脱了抓住他的那三个人，又把第四个人打翻在地。
-他两臂自由了；可所有的敌人又扑了上来。
-于是他仿佛疯了，一把抓起桌上一把刀——那两个行商用饭的桌上放着的——朝第一个扑上来的人当胸刺去。
-这个不幸的人正是儒勒·拉泽。他倒在了地上。
-一秒钟死一般的惊愕。
-随后四五个年轻人抢上前去扶拉泽。老板娘绞着手乱转，吓得尖叫。有些动手的人冲到街上大喊：“杀人了！杀人了！”
-其余的人再一次扑向加斯东，喊着“偿命！打死他！”
-他知道自己完了。敌人们抓起手边的一切器物，他身上挨了几处伤。他跳上台球桌，猛地一纵，撞碎了咖啡馆的大玻璃窗破窗而出。碎玻璃和木碴划得他血肉模糊，可他自由了。
-加斯东逃脱了，但还没有得救。他那亡命的一跳惊呆了众人，一时竟愣住；等他们回过神来，立刻追了出去。
-天气恶劣，地面湿滑泥泞，浓黑的云向西翻滚；夜倒不算黑。
-加斯东借着树一棵一棵地奔逃，不断转弯，随时眼看要被抓住围住，心里盘算着该往哪里去。
-最后他拿定主意：只要可能，就回克拉默朗。
-他以难以置信的速度斜穿过集市广场，直奔那道护着塔拉斯孔谷地不受洪灾的堤岸。
-不幸的是，冲到堤岸——堤上种着秀丽的树木，是普罗旺斯最美的一条散步道——加斯东忘了入口处拦着一道带三级台阶的栅门，专给步行道设的那种栅门；他一头撞上去，被弹了回来，摔得不轻。
-他一跃而起；可追兵已经压到。
-这一回，休想有人饶他了。
-
-===Original===
-
-The infuriated men at his heels yelled that fearful cry which in the evil days of lawless bloodshed had often echoed in that valley: “In the Rhone with him! In the Rhone with the marquis!”
-His reason had abandoned him; he no longer knew what he did. His forehead was cut, and the blood trickled from the wound into his eyes, and blinded him.
-He must escape, or die in the attempt.
-He had tightly clasped the bloody knife with which he had stabbed Lazet. He struck his nearest foe; the man fell to the ground with a heavy groan.
-A second blow gained him a moment’s respite, which gave him time to open the gate and rush along the levee.
-Two men were kneeling over their wounded companion, and five others resumed the pursuit.
-But Gaston flew fast, for the horror of his situation tripled his energy; excitement deadened the pain of his wounds; with elbows held tight to his sides, and holding his breath, he went along at such a speed that he soon distanced his pursuers; the noise of their feet became gradually more indistinct, and finally ceased.
-Gaston ran on for a mile, across fields and over hedges; fences and ditches were leaped without effort and when he knew he was safe from capture he sank down at the foot of a tree to rest.
-This terrible scene had taken place with inconceivable rapidity. Only forty minutes had elapsed since Gaston and his friend entered the café.
-But during this short time how much had happened! These forty minutes had given more cause for sorrow and remorse than the whole of his previous life put together.
-Entering this tavern with head erect and a happy heart, enjoying present existence, and looking forward to a yet better future, he left it ruined; for he was a murderer! Henceforth he would be under a ban﻿—an outcast!
-He had killed a man, and still convulsively held the murderous instrument; he cast it from him with horror.
-He tried to account for the dreadful circumstances which had just taken place; as if it were of any importance to a man lying at the bottom of an abyss to know which stone had slipped, and precipitated him from the summit.
-Still, if he alone had been ruined! But Valentine was dragged down with him: she was disgraced yet more than himself; her reputation was gone. And it was his want of self-command which had cast to the winds this honor, confided to his keeping, and which he held far dearer than his own.
-
-===Chinese===
-
-身后那群狂怒的人发出可怕的吼声——在那目无法纪、流血横行的岁月里，这吼声常在这谷地里回荡：“把他扔进罗讷河！把小侯爵扔进罗讷河！”
-他的理智已经离他而去；他不知道自己在做什么。额头破了，血流进眼睛，糊得他什么也看不见。
-不逃脱，就死在这尝试里。
-他紧紧攥着那把刺过拉泽的、带血的刀。他朝最近的追者劈去；那人一声闷哼栽倒在地。
-第二刀为他争得片刻喘息，他趁势拉开栅门，沿堤狂奔。
-两个人跪在他们受伤的同伴身边，其余五个继续追。
-可加斯东跑得飞快，绝境使他的气力翻了三倍；亢奋压住了伤痛；他双肘紧夹、屏住呼吸，速度之快，不久便把追者甩在身后；他们的脚步声渐渐模糊，终于听不见了。
-加斯东跑出一法里，穿田越篱；篱笆和沟渠一跃而过；确信再无人能追上后，他倒在一棵树下喘息。
-这场骇人的变故，快得难以想象。从加斯东和朋友走进咖啡馆算起，才过了四十分钟。
-可这短短的时间里发生了多少事！这四十分钟给他带来的哀伤与悔恨，比他此前一生的总和还多。
-进这家酒馆时，他昂着头、怀着快乐的心，享受着现在，盼望着更好的将来；出来时，他已经毁了；因为他成了杀人犯！从此他将遭人唾弃——成一个亡命者！
-他杀了人，手里还痉挛地攥着那把凶器；他恐惧地把它抛开。
-他试图理清方才那可怕的一幕究竟怎么回事；仿佛一个跌进深渊底部的人，弄清是哪块石头松动把他从顶峰掀下去，还有什么要紧。
-况且，毁掉的若只是他一个人也罢！可瓦朗蒂娜也被他拖了下去：她蒙受的耻辱比他还重；她的名誉完了。而他这不能自持的一时之怒，把这份托付给他、被他看得比性命还珍贵的名誉，抛到了九霄云外。
-
-===Original===
-
-But he could not remain here bewailing his misfortune. The police must soon be on his track. They would certainly go to the château of Clameran to seek him; and before leaving home, perhaps forever, he wished to say goodbye to his father, and once more press Valentine to his heart.
-He started to walk, but with great pain, for the reaction had come, and his nerves and muscles, so violently strained, had now begun to relax; the intense heat caused by his struggling and fast running was replaced by a cold perspiration, aching limbs, and chattering teeth. His hip and shoulder pained him almost beyond endurance. The cut on his forehead had stopped bleeding, but the coagulated blood around his eyes blinded him.
-After a painful walk he reached his door at ten o’clock.
-The old valet who admitted him started back terrified.
-“Good heavens, monsieur! what is the matter?”
-“Silence!” said Gaston in the brief, compressed tone always inspired by imminent danger, “silence! where is my father?”
-“M. the marquis is in his room with M. Louis. He has had a sudden attack of the gout, and cannot put his foot to the ground; but you, monsieur﻿—”
-Gaston did not stop to listen further. He hurried to his father’s room.
-The old marquis, who was playing backgammon with Louis, dropped his dice-box with a cry of horror, when he looked up and saw his eldest son standing before him covered with blood.
-“What is the matter? what have you been doing, Gaston?”
-“I have come to embrace you for the last time, father, and to ask for assistance to escape abroad.”
-“Do you wish to fly the country?”
-“I must fly, father, and instantly; I am pursued, the police may be here at any moment. I have killed two men.”
-The marquis was so shocked that he forgot the gout, and attempted to rise; a violent twinge made him drop back in his chair.
-“Where? When?” he gasped.
-“At Tarascon, in a café, an hour ago; fifteen men attacked me, and I seized a knife to defend myself.”
-“The old tricks of ’93,” said the marquis. “Did they insult you, Gaston? What was the cause of the attack?”
-“They insulted in my presence the name of a noble young girl.”
-“And you punished the rascals? *Jarnibleu!* You did well. Who ever heard of a gentleman allowing insolent puppies to speak disrespectfully of a lady of quality in his presence? But who was the lady you defended?”
-“Mlle. Valentine de la Verberie.”
-“What!” cried the marquis, “what!
-
-===Chinese===
-
-可他不能待在这里哀叹自己的不幸。警察很快就会追来。他们必定会到克拉默朗堡捉他；在离家——也许是永别——之前，他要向父亲道别，再把瓦朗蒂娜紧搂一次。
-他起身赶路，却痛得厉害：反应来了；先前拼命绷紧的筋肉开始松懈，搏斗与狂奔产生的灼热化作一身冷汗、四肢酸痛、牙齿打颤。他的胯和肩疼得几乎难忍。额头的伤口已不出血，但眼圈周围凝住的血糊住了他的眼睛。
-忍痛走了一段，他于十点钟到家门口。
-开门的老仆吓得直往后退。
-“天哪，先生！出什么事了？”
-“别作声！”加斯东用大难临头时惯有的那种简短紧促的语气说，“别作声！我父亲在哪里？”
-“侯爵先生同路易先生在房里。他痛风突然發作，脚沾不得地；可是您，先生——”
-加斯东没再听下去。他奔向父亲的房间。
-老侯爵正同路易玩双六棋，一抬眼看见长子浑身是血站在面前，惊叫一声，骰子筒掉在了地上。
-“怎么回事？你干了什么，加斯东？”
-“我来最后一次拥抱您，父亲；求您助我逃往国外。”
-“你要逃亡国外？”
-“我必须逃，父亲，而且立刻就走；有人在追我，警察随时会到。我杀了两个人。”
-侯爵震惊得忘了痛风，想站起来；一阵剧痛又把他按回椅子里。
-“在哪里？什么时候？”他喘着气问。
-“在塔拉斯孔，一家咖啡馆，一个钟头以前；十五个人围攻我，我抓起一把刀自卫。”
-“又是九三年的老把戏，”侯爵说，“他们侮辱你了，加斯东？为什么动手？”
-“他们当着我的面侮辱了一位高贵少女的名声。”
-“你惩治了那些无赖？*见鬼！*干得好。绅士岂能容人当面放肆议论一位大家闺秀？你护卫的是哪一位小姐？”
-“瓦朗蒂娜·德·拉韦尔伯里小姐。”
-“什么！”侯爵喊道，“什么！”
-
-===Original===
-
-the daughter of that old witch! Those accursed De la Verberies have always brought misfortune upon us.”
-He certainly abominated the countess; but his respect for her noble blood was greater than his resentment toward her individually, and he added:
-“Nevertheless, Gaston, you did your duty.”
-Meanwhile, the curiosity of St. Jean, the marquis’s old valet, made him venture to open the door, and ask:
-“Did M. the marquis ring?”
-“No, you rascal,” answered M. de Clameran: “you know very well I did not. But, now you are here, be useful. Quickly bring some clothes for M. Gaston, some fresh linen, and some warm water: hasten and dress his wounds.”
-These orders were promptly executed, and Gaston found he was not so badly hurt as he had thought. With the exception of a deep stab in his left shoulder, his wounds were not serious.
-After receiving all the attentions which his condition required, Gaston felt like a new man, ready to brave any peril. His eyes sparkled with renewed energy and excitement.
-The marquis made a sign to the servants to leave the room.
-“Do you still think you ought to leave France?” he asked Gaston.
-“Yes, father.”
-“My brother ought not to hesitate,” interposed Louis: “he will be arrested here, thrown into prison, vilified in court, and﻿—who knows?”
-“We all know well enough that he will be convicted,” grumbled the old marquis. “These are the benefits of the immortal revolution, as it is called. Ah, in my day we three would have taken our swords, jumped on our horses, and, dashing into Tarascon, would soon have﻿—. But those good old days are passed. Today we have to run away.”
-“There is no time to lose,” observed Louis.
-“True,” said the marquis, “but to fly, to go abroad, one must have money; and I have none by me to give him.”
-“Father!”
-“No, I have none. Ah, what a prodigal old fool I have been! If I only had a hundred louis!”
-Then he told Louis to open the secretary, and hand him the money-box.
-The box contained only nine hundred and twenty francs in gold.
-“Nine hundred and twenty francs,” cried the marquis: “it will never do for the eldest son of our house to fly the country with this paltry sum.”
-He sat lost in reflection. Suddenly his brow cleared, and he told Louis to open a secret drawer in the secretary, and bring him a small casket.
-Then the marquis took from his neck a black ribbon, to which was suspended the key of the casket.
-
-===Chinese===
-
-那个老巫婆的女儿！这些可诅咒的德·拉韦尔伯里家的人，从来只会给我们带来灾殃。”
-他固然厌恶伯爵夫人；但他对高贵血统的敬重胜过对她本人的怨恨，便又补了一句：
-“不过，加斯东，你尽了你的本分。”
-这时，侯爵的老仆圣让按捺不住好奇，斗敢推开门问：
-“侯爵先生按铃了吗？”
-“没有，你这坏蛋，”德·克拉默朗先生答道，“你明明知道我没有。不过既然来了，就派上用场。快去给加斯东先生取几件衣裳、干净的内衣，还有温水；赶紧替他包扎伤口。”
-这些吩咐很快办妥；加斯东发现自己伤得并不像想的那么重。除了左肩一处很深的刀伤，其余都不碍事。
-接受了伤情所需的一切照料后，加斯东觉得自己像换了个人，随时敢赴任何险境。他的眼睛重新闪着精力与兴奋的光。
-侯爵示意仆人们退下。
-“你还认为必须离开法国吗？”他问加斯东。
-“是的，父亲。”
-“哥哥不该犹豫，”路易插话道，“他会被堵在这里，关进监狱，在法庭上受尽糟蹋，然后——谁知道呢？”
-“谁都知道，判罪是定了的，”老侯爵咕哝道，“这就是那场所谓不朽的革命的好处。哼，在我们那个年头，咱们爷儿仨拔出剑，跳上马，冲进塔拉斯孔，很快就——。可惜那样的好日子过去了。如今只好逃啦。”
-“一分钟也不能耽误。”路易说。
-“不假，”侯爵说，“可是逃亡、出国，得有钱；我手头一个子儿也拿不出来给他。”
-“父亲！”
-“没有，我没有。唉，我这个败家的老糊涂！哪怕有一百个路易也好啊！”
-说着他叫路易打开写字柜，把银箱递给他。
-箱子里只有九百二十法郎的金币。
-“九百二十法郎，”侯爵喊道，“咱们家的长子带着这点可怜的钱逃亡国外，成什么话！”
-他坐在那里出神。忽然眉头舒展，叫路易打开写字柜里一个暗屉，把一只小首饰匣拿来。
-随后，侯爵从颈上解下一条黑丝带，上面挂着开匣的钥匙。
-
-===Original===
-
-His sons observed with what deep emotion he unlocked it, and slowly took out a necklace, a large cross, several rings, and other pieces of jewelry.
-His countenance assumed a solemn expression.
-“Gaston, my dear son,” he said, “at a time like this your life may depend upon bought assistance; money is power.”
-“I am young, father, and have courage.”
-“Listen to me. The jewels belonged to the marquise, your sainted mother, a noble, holy woman, who is now in heaven watching over us. These jewels have never left me. During my days of misery and want, when I was compelled to earn a livelihood by teaching music in London, I piously treasured them. I never thought of selling them; and to mortgage them, in the hour of direst need, would have seemed to be a sacrilege. But now you must take them, my son, and sell them for twenty thousand livres.”
-“No, father no; I cannot take them!”
-“You must, Gaston. If your mother were on earth, she would tell you to take them, as I do now. I command you to take and use them. The salvation, the honor, of the heir of the house of Clameran, must not be imperilled for want of a little gold.”
-With tearful eyes, Gaston sank on his knees, and, carrying his father’s hand to his lips, said:
-“Thanks, father, thanks! In my heedless, ungrateful presumption I have hitherto misjudged you. I did not know your noble character. Forgive me. I accept; yes, I accept these jewels worn by my dear mother; but I take them as a sacred deposit, confided to my honor, and for which I will some day account to you.”
-In their emotion, the marquis and Gaston forgot the threatened danger. But Louis was not touched by the affecting scene.
-“Time presses,” he said: “you had better hasten.”
-“He is right,” cried the marquis: “go, Gaston, go, my son; and God protect the heir of the Clamerans!”
-Gaston slowly got up and said, with an embarrassed air:
-“Before leaving you, my father, I must fulfil a sacred duty. I have not told you everything. I love Valentine, the young girl whose honor I defended this evening.”
-“Oh!” cried the marquis, thunderstruck, “oh, oh!”
-“And I entreat you, father, to ask Mme. de la Verberie for the hand of her daughter. Valentine will gladly join me abroad, and share my exile.”
-Gaston stopped, frightened at the effect of his words. The old marquis had become crimson, or rather purple, as if struck by apoplexy.
-“Preposterous!” he gasped. “Impossible!
-
-===Chinese===
-
-两个儿子看着他满怀深情地打开匣子，慢慢取出一条项链、一个大十字架、几枚戒指，还有别的几件首饰。
-他的面容变得庄重起来。
-“加斯东，我亲爱的儿子，”他说，“在这样的时刻，你的性命可能就系于买得来的援手；钱就是力量。”
-“我年轻，父亲，也有胆量。”
-“听我说。这些首饰是侯爵夫人、你圣洁的母亲——一位高贵圣善、如今在天上守护着我们的女性——的遗物。它们从未离开过我。在我流落伦敦、靠教音乐糊口的苦难岁月里，我虔诚地珍藏着它们。我从没想过卖掉它们；即便在最窘迫的时候拿去典押，我也会觉得是亵渎。可现在你必须拿去，我的孩子，把它们卖两万利弗尔。”
-“不，父亲，不；我不能拿！”
-“你必须拿，加斯东。你母亲若在世上，也会像我这样叫你拿。我命令你收下并用它们。克拉默朗家嗣子的性命与名誉，绝不能因为缺少一点金子而陷于危难。”
-加斯东热泪盈眶，跪倒在地，把父亲的手举到唇边，说：
-“谢谢您，父亲，谢谢！我一向粗心、不知好歹、自以为是，错看了您。我不了解您高贵的胸怀。饶恕我。我收下；是的，我收下这些亲爱的母亲戴过的首饰；但我是把它们当作一件托付给我名誉的神圣寄存物收下的，我终有一天要向您交代。”
-这一场感动，使侯爵和加斯东忘了迫在眉睫的危险。路易却不为这动人的一幕所动。
-“时间紧迫，”他说，“你们还是快点吧。”
-“他说得对，”侯爵喊道，“去吧，加斯东，去吧，我的孩子；愿上帝保佑克拉默朗家的嗣子！”
-加斯东缓缓站起来，神色尴尬地说：
-“在离开您之前，父亲，我必须履行一桩神圣的义务。我还没有把一切都告诉您。我爱瓦朗蒂娜——就是今晚我护卫了她名誉的那位少女。”
-“哦！”侯爵如遭雷击，“哦，哦！”
-“我恳求您，父亲，去向拉韦尔伯里夫人提亲，求她把女儿许给我。瓦朗蒂娜会欣然来国外同我团聚，分担我的流亡。”
-加斯东停住了，被这番话的效果吓了一跳。老侯爵涨得通红，简直是发紫，像中了风。
-“荒唐！”他喘着气说，“不可能！
-
-===Original===
-
-Perfect folly!”
-“I love her, father, and have promised her never to marry another.”
-“Then always remain a bachelor.”
-“I shall marry her!” cried Gaston, excitedly. “I shall marry her because I have sworn I would, and I will not be so base as to desert her.”
-“Nonsense!”
-“I tell you, Mlle. de la Verberie must and shall be my wife. It is too late for me to draw back. Even if I no longer loved her, I would still marry her, because she has given herself to me; because, can’t you understand﻿—what was said at the café tonight was true: I have but one way of repairing the wrong I have done Valentine﻿—by marrying her.”
-Gaston’s confession, forced from him by circumstances, produced a very different impression from that which he had expected. The enraged marquis instantly became cool, and his mind seemed relieved of an immense weight. A wicked joy sparkled in his eyes, as he replied:
-“Ah, ha! she yielded to your entreaties, did she? *Jarnibleu!* I am delighted. I congratulate you, Gaston: they say she is a pretty little fool.”
-“Monsieur,” interrupted Gaston, indignantly; “I have told you that I love her, and have promised to marry her. You seem to forget.”
-“Ta, ta ta!” cried the marquis, “your scruples are absurd. You know full well that her great-grandfather led our great-grandmother astray. Now we are quits! I am delighted at the retaliation, for the old witch’s sake.”
-“I swear by the memory of my mother, that Valentine shall be my wife!”
-“Do you dare assume that tone toward me?” cried the exasperated marquis. “Never, understand me clearly; never will I give my consent. You know how dear to me is the honor of our house. Well, I would rather see you tried for murder, and even chained to the galleys, than married to this worthless jade!”
-This last word was too much for Gaston.
-“Then your wish shall be gratified, monsieur. I will remain here, and be arrested. I care not what becomes of me! What is life to me without the hope of Valentine? Take back these jewels: they are useless now.”
-A terrible scene would have taken place between the father and son, had they not been interrupted by a domestic who rushed into the room, and excitedly cried:
-“The gendarmes! here are the gendarmes!”
-At this news the old marquis started up, and seemed to forget his gout, which had yielded to more violent emotions.
-“Gendarmes!” he cried, “in my house at Clameran!
-
-===Chinese===
-
-糊涂透顶！”
-“我爱她，父亲；我向她保证过，此生非她不娶。”
-“那你就打一辈子光棍。”
-“我一定要娶她！”加斯东激动地喊道，“我一定要娶她，因为我发过誓；我不会卑劣到抛弃她。”
-“胡说！”
-“我告诉您，德·拉韦尔伯里小姐必须、也一定会成为我的妻子。我已经无法回头了。就算我不再爱她，我也要娶她；因为她已经把她自己给了我；因为您难道不明白——今晚咖啡馆里说的话是真的：我只有一条路偿还我对瓦朗蒂娜的亏欠——娶她。”
-加斯东被情势逼出来的这番坦白，收到的效果同他预想的完全不同。暴怒的侯爵霎时冷静下来，心里仿佛卸下了一副千斤担。他眼里闪着一种邪恶的欢喜，答道：
-“啊哈！她经不住你的恳求，是吗？*见鬼！*我高兴极了。我恭喜你，加斯东：人家都说她是个漂亮的小傻瓜呢。”
-“先生，”加斯东愤然打断他，“我对您说过，我爱她，并且答应娶她。您似乎忘了。”
-“呔，呔呔！”侯爵喊道，“你这套顾忌荒唐透顶。你明知道她们的曾祖父拐骗了咱们的曾祖母。这下咱们两清了！我为老巫婆的缘故，为这场报复高兴。”
-“我以亡母的名义起誓，瓦朗蒂娜将成为我的妻子！”
-“你竟敢用这种口气对我说话？”被激怒的侯爵喊道，“绝不——你给我听清楚——绝不同意。你知道我们家的名誉在我心里的分量。哼，我宁可看你上杀人案的法庭，宁可看你锁上苦役船，也不准你娶那个贱货！”
-最后这个词让加斯东忍无可忍。
-“那您的愿望就要实现了，先生。我留在这里，束手就擒。我管不了自己会怎么样！没有瓦朗蒂娜的希望，性命对我算什么？收回这些首饰吧：它们如今没用了。”
-若不是一个仆人冲进房间、激动地喊叫，父子之间一场可怕的争执在所难免：
-“宪兵！宪兵来了！”
-听到这消息，老侯爵一跃而起，痛风似乎也被更强烈的情绪压下去了。
-“宪兵！”他喊道，“在我的克拉默朗家里！
-
-===Original===
-
-They shall pay dear for their insolence! You will help me, will you not, my men?”
-“Yes, yes,” answered the servants. “Down with the gendarmes! down with them!”
-Fortunately Louis, during all this excitement, preserved his presence of mind.
-“To resist would be folly,” he said. “Even if we repulsed the gendarmes tonight, they would return tomorrow with reinforcements.”
-“Louis is right,” said the marquis, bitterly. “Might is right, as they said in ’93. The gendarmes are all powerful. Do they not even have the impertinence to come up to me while I am hunting, and ask to see my shooting-license?﻿—I, a Clameran, show a license!”
-“Where are they?” asked Louis of the servants.
-“At the outer gate,” answered La Verdure, one of the grooms. “Does not monsieur hear the noise they are making with their sabres?”
-“Then Gaston must escape over the garden wall.”
-“It is guarded, monsieur,” said La Verdure, “and the little gate in the park besides. There seems to be a regiment of them. They are even stationed along the park walls.”
-This was only too true. The rumor of Lazet’s death had spread like wildfire throughout the town of Tarascon, and everybody was in a state of excitement. Not only mounted gendarmes, but a platoon of hussars from the garrison, had been sent in pursuit of the murderer.
-At least twenty young men of Tarascon were volunteer guides to the armed force.
-“Then,” said the marquis, “we are surrounded?”
-“Not a single chance for escape,” groaned St. Jean.
-“We shall see about that, *Jarnibleu!*” cried the marquis. “Ah, we are not the strongest, but we can be the most adroit. Attention! Louis, my son, you and La Verdure go down to the stable, and mount the fastest horses; then as quietly as possible station yourselves, you, Louis, at the park gate, and you, La Verdure, at the outer gate. Upon the signal I shall give you by firing a pistol, let every door be instantly opened, while Louis and Verdure dash through the gates, and make the gendarmes pursue them.”
-“I will make them fly,” said La Verdure.
-“Listen. During this time, Gaston, aided by St. Jean, will scale the park wall, and hasten along the river to the cabin of Pilorel, the fisherman. He is an old sailor of the republic, and devoted to our house. He will take Gaston in his boat; and, when they are once on the Rhone, there is nothing to be feared save the wrath of God. Now go, all of you: fly!”
-
-===Chinese===
-
-他们要为这份无礼付出代价！你们都帮我，肯不肯，伙计们？”
-“肯，肯，”仆人们答道，“打倒宪兵！打倒他们！”
-幸亏路易在这一片慌乱中保持着清醒。
-“抵抗是愚蠢的，”他说，“今晚就算咱们打退了宪兵，明天他们会带着大队人马回来。”
-“路易说得对，”侯爵苦涩地说，“拳头大就是理，九三年他们就这么说。宪兵们一手遮天。我在打猎的时候，他们甚至有胆子跑到我跟前来，查我的持枪证——我，一个克拉默朗家的人，出示持枪证！”
-“他们现在在哪儿？”路易问仆人。
-“在外大门，”马夫拉韦迪尔答道，“先生没听见他们的马刀磕碰的响声吗？”
-“那加斯东只能翻花园的墙走了。”
-“墙下有人守着，先生，”拉韦迪尔说，“园林的小门也有。他们简直有一个团。连园林的围墙沿线都布了岗。”
-这全是实情。拉泽的死讯像野火一样传遍塔拉斯孔全城，人人激愤。派来捉拿凶手的，不仅有骑警宪兵，还有驻军的一队骠骑兵。
-塔拉斯孔至少有二十名青年自愿给这支武装带路。
-“这么说，”侯爵道，“我们被包围了？”
-“一线生机也没有了。”圣让哀叹道。
-“那倒未必，*见鬼！*”侯爵喊道，“啊，咱们力气不如人，可以比他们巧。听令！路易，我的儿，你同拉韦迪尔下马厩去，挑最快的马；然后尽量悄悄地各就各位：你，路易，守园林大门；你，拉韦迪尔，守外大门。我一发手枪为号，你们立刻把所有的门打开，路易和拉韦迪尔冲出大门，把宪兵引去追你们。”
-“我管叫他们飞起来追。”拉韦迪尔说。
-“听着。这段时间里，加斯东由圣让帮着，翻过园林的墙，沿河直奔渔夫皮洛雷尔的棚屋。他是共和时代的老水手，对咱们家忠心耿耿。他会用船载上加斯东；只要上了罗讷河，除了上帝的震怒，什么都不用怕了。好了，都去：快飞！”
-
-===Original===
-
-Left alone with his son, the old man slipped the jewelry into a silk purse, and, handing them once more to Gaston, said, as he stretched out his arms toward him:
-“Come here, my son, and let me embrace you, and bestow my blessing.”
-Gaston hesitated.
-“Come,” insisted the old man in broken tones, “I must embrace you for the last time: I may never see you again. Save yourself, save your name, Gaston, and then﻿—you know how I love you, my son: take back the jewels. Come.”
-For an instant the father and son clung to each other, overpowered by emotion.
-But the continued noise at the gates now reached their ears.
-“We must part!” said M. de Clameran, “go!” And, taking from his desk a little pair of pistols, he handed them to his son, and added, with averted eyes, “You must not be captured alive, Gaston!”
-Gaston did not immediately descend to the park.
-He yearned to see Valentine, and give her one last kiss before leaving France, and determined to persuade Pilorel to stop the boat as they went by the park of La Verberie.
-He hastened to his room, placed the signal in the window so that Valentine might know he was coming, and waited for an answering light.
-“Come, M. Gaston,” entreated old St. Jean, who could not understand the strange conduct. “For God’s sake make haste! your life is at stake!”
-At last he came running down the stairs, and had just reached the vestibule when a pistol-shot, the signal given by the marquis, was heard.
-The loud swinging open of the large gate, the rattling of the sabres of the gendarmes, the furious galloping of many horses, and a chorus of loud shouts and angry oaths, were next heard.
-Leaning against the window, his brow beaded with cold perspiration, the Marquis de Clameran breathlessly awaited the issue of this expedient, upon which depended the life of his eldest son.
-His measures were excellent, and deserved success. As he had ordered, Louis and La Verdure dashed out through the gate, one to the right, the other to the left, each one pursued by a dozen mounted men. Their horses flew like arrows, and kept far ahead of the pursuers.
-Gaston would have been saved, but for the interference of fate; but was it fate, or was it malice?
-Suddenly Louis’s horse stumbled, and fell to the ground with his rider. The gendarmes rode up, and at once recognized the second son of M. de Clameran.
-“This is not the assassin!” they cried.
-
-===Chinese===
-
-屋里只剩下父子二人，老人把首饰装进一只丝绸小袋，再次递给加斯东，朝他伸出双臂，说：
-“过来，我的儿，让我拥抱你，为你祝福。”
-加斯东犹豫着。
-“来呀，”老人声音哽咽地坚持道，“我必须最后一次拥抱你：我可能再也见不到你了。保全你自己，保全你的姓氏，加斯东，然后——你知道我多么爱你，我的孩子：把首饰收下。来。”
-父子俩一时拥作一团，感情不能自已。
-可大门外持续不断的喧闹这时传进了他们的耳朵。
-“必须分手了！”德·克拉默朗先生说，“去吧！”他从书桌上取出一对小手枪，递给儿子，又移开目光添了一句，“你不能活着落到他们手里，加斯东！”
-加斯东没有立刻下园林去。
-他渴望见瓦朗蒂娜一面，在离开法国之前最后吻她一次，便打定主意劝皮洛雷尔把船停在拉韦尔伯里的园林边。
-他急忙回房，把信号灯放到窗口，好让瓦朗蒂娜知道他要来，然后等对岸回应的灯光。
-“来吧，加斯东先生，”老圣让央求道，他实在不懂这种反常的举动，“看在上帝份上快点！性命交关啊！”
-他终于跑下楼梯，刚到前厅，就听见了侯爵发出的信号——一声手枪响。
-接着传来大门哐当荡开的声音、宪兵马刀的磕碰声、群马的疾驰，以及一片高喊怒骂的大合唱。
-德·克拉默朗侯爵倚着窗口，额上沁着冷汗，屏息等候这条计策的结果——长子的性命就系于此。
-他的部署周密之至，理应成功。果然不出所命：路易和拉韦迪尔冲出大门，一个向右，一个向左，各有一打骑手追去。他们的马飞驰如箭，把追兵远远甩在后面。
-加斯东本可以得救的，若不是命运插手；可那是命运，还是恶意？
-忽然，路易的马一个趔趄，连人带马栽倒在地。宪兵们围上去，立刻认出这是德·克拉默朗先生的二儿子。
-“这不是凶手！”他们喊道。
-
-===Original===
-
-“Let us hurry back, else he will escape!”
-They returned just in time to see, by the uncertain light of the moon peeping from behind a cloud, Gaston climbing the garden wall.
-“There is our man!” exclaimed the corporal. “Keep your eyes open, and gallop after him!”
-They spurred their horses, and hastened to the spot where Gaston had jumped from the wall.
-On a wooded piece of ground, even if it be hilly, an agile man, if he preserves his presence of mind, can escape a number of horsemen. The ground on this side of the park was favorable to Gaston. He found himself in an immense madder-field; and, as is well known, as this valuable root must remain in the ground three years, the furrows are necessarily ploughed very deep. Horses cannot even walk over its uneven surface; indeed, they can scarcely stand steadily upon it.
-This circumstance brought the gendarmes to a dead halt.
-Four rash hussars ventured in the field, but they and their beasts were soon rolling between hillocks.
-Jumping from ridge to ridge, Gaston soon reached a large field, freshly ploughed, and planted with young chestnuts.
-As his chances of escape increased, the excitement grew more intense. The pursuers urged each other on, and called out to head him off, every time they saw Gaston run from one clump of trees to another.
-Being familiar with the country, young De Clameran was confident of eluding his pursuers. He knew that the next field was a thistle-field, and was separated from the chestnut by a long, deep ditch.
-He resolved to jump into this ditch, run along the bottom, and climb out at the farther end, while they were looking for him among the trees.
-But he had forgotten the swelling of the river. Upon reaching the ditch, he found it full of water.
-Discouraged but not disconcerted, he was about to jump across, when three horsemen appeared on the opposite side.
-They were gendarmes who had ridden around the madder-field and chestnut-trees, knowing they could easily catch him on the level ground of the thistle-field.
-At the sight of these three men, Gaston stood perplexed.
-He should certainly be captured if he attempted to run through the field, at the end of which he could see the cabin of Pilorel the ferryman.
-To retrace his steps would be surrendering to the hussars.
-
-===Chinese===
-
-“快回去，不然他要跑了！”
-他们赶回得正及时：借着从云后探出的一弯残月的微光，看见加斯东正在攀花园的墙。
-“人在那儿！”下士喊道，“睁大眼睛，拍马追！”
-他们策马疾驰，赶往加斯东跳墙落地的所在。
-在一片林地里，哪怕地形起伏，一个机敏的人只要沉得住气，是甩得掉一群骑兵的。园林这一侧的地势对加斯东有利。他置身于一片一望无际的茜草田；众所周知，这种贵重的根须要在地里长足三年，垄沟因此犁得极深。马匹在这种坑洼不平的地面上连走都走不了；说实在的，站都站不稳。
-这一下，宪兵们只得死死勒住马。
-四个冒失的骠骑兵闯进田里，很快连人带马在土垄间滚作一团。
-加斯东从一道垄跳到另一道垄，不久便跑进一大片新翻的、栽着幼栗树的田地。
-眼看逃生有望，追兵愈发疯狂。他们互相打气，一看见加斯东从一丛树跑到另一丛，就高喊堵截。
-小德·克拉默朗熟于此地，自信能甩脱追兵。他知道下一块田是蓟田，与栗树之间隔着一条又长又深的沟。
-他打算跳进沟里，沿沟底跑，从另一头爬出去，趁他们在树丛里找他的工夫脱身。
-可他忘了河水暴涨。跑到沟边，发现沟里灌满了水。
-他沮丧而不慌乱，正要一跃而过，对面出现了三个骑马的人。
-那是绕过茜草田和栗树赶来的宪兵——他们知道，在蓟田的平地上轻易就能截住他。
-一见这三个人，加斯东怔住了。
-硬穿蓟田，必被生擒——田尽头已望得见船夫皮洛雷尔的棚屋。
-退回去，等于向骠骑兵投降。
-
-===Original===
-
-At a little distance on his right was a forest, but he was separated from it by a road upon which he heard the sound of approaching horses. He would certainly be caught there.
-Foes in front of him, foes behind him, foes on the right of him! What was on his left?
-On his left was the surging, foaming river.
-What hope was left? The circle of which he was the centre was fast narrowing.
-Must he, then, fall back upon suicide? Here in an open field, tracked by police like a wild beast, must he blow his brains out? What a death for a De Clameran!
-No! He would seize the one chance of salvation left him: a forlorn, desperate, perilous chance, but still a chance﻿—the river.
-Holding a pistol in either hand, he ran and leaped upon the edge of a little promontory, projecting three yards into the Rhone.
-This cape of refuge was formed by the immense trunk of a fallen tree.
-The tree swayed and cracked fearfully under Gaston’s weight, as he stood on the extreme end, and looked around upon his pursuers; there were fifteen of them, some on the right, some on the left, all uttering cries of joy.
-“Do you surrender?” called out the corporal.
-Gaston did not answer; he was weighing his chances. He was above the park of La Verberie; would he be able to swim there, granting that he was not swept away and drowned the instant he plunged into the angry torrent before him?
-He pictured Valentine, at this very moment, watching, waiting, and praying for him on the other shore.
-“For the last time I command you to surrender!” cried the corporal.
-The unfortunate man did not hear; he was deafened by the waters which were roaring and rushing around him.
-In a supreme moment like this, with his foot upon the threshold of another world, a man sees his past life rise before him, and seldom does he find cause for self-approval.
-Although death stared him in the face, Gaston calmly considered which would be the best spot to plunge into, and commended his soul to God.
-“He will stand there until we go after him,” said a gendarme: “so we might as well advance.”
-Gaston had finished his prayer.
-He flung his pistols in the direction of the gendarmes: he was ready.
-He made the sign of the cross, then, with outstretched arms, dashed head foremost into the Rhone.
-The violence of his spring detached the few remaining roots of the old tree; it oscillated a moment, whirled over, and then drifted away.
-
-===Chinese===
-
-右边不远有一片树林，可隔着一条路，路上已传来渐近的马蹄声；往那边去，准被抓住。
-前有敌，后有敌，右有敌！左边是什么？
-左边，是翻腾咆哮的大河。
-还有什么指望？包围圈正以他为圆心飞快收拢。
-那么，就只剩自尽一途吗？在这片旷野上，像野兽一样被警察追得走投无路，就自己崩了自己的脑袋？这对一个德·克拉默朗家的人来说，算怎样一种死法！
-不！他要抓住仅剩的那一线生机：一线孤注一掷、凶险万端的生机，但终究是生机——大河。
-他双手各握一支手枪，飞跑着跃上一道小小的岬角——那是一株倒下的巨树探入罗讷河三码的躯干。
-加斯东站在树干的最末端环视追兵，巨树在他的重量下可怕地摇晃、咯咯作响；追兵有十五个，有的在右，有的在左，全都发出欢呼。
-“你投降吗？”下士喊道。
-加斯东没有回答；他在掂量自己的机会。他此刻正在拉韦尔伯里园林的上游；就算不至于一扎进眼前狂怒的激流就立刻被卷走淹死，他能游到对岸吗？
-他想象着此刻的瓦朗蒂娜：正在对岸守望、等待、为他祈祷。
-“我最后一次命令你投降！”下士喊道。
-不幸的人没有听见；他已被身边咆哮奔涌的水声震聋了。
-在这样的危急关头，一脚踏上另一个世界的门槛，人一生的事会浮现在眼前；而能心安理得的，向来寥寥。
-虽然死亡就在眼前，加斯东仍冷静地考量着从哪里入水最好，并把灵魂交托给上帝。
-“咱们不去逮他，他就会一直站在那儿，”一个宪兵说，“那咱们还是上吧。”
-加斯东祈祷完了。
-他把手枪朝宪兵们奋力掷去：他准备好了。
-他画了个十字，随即张开双臂，一头扎进罗讷河。
-他猛力一纵，震落了老树残存的几条根；树干晃了一晃，翻了个身，随波漂走了。
-
-===Original===
-
-The spectators uttered a cry of horror and pity; anger seemed to have deserted them in their turn.
-“That is an end of him,” muttered one of the gendarmes. “It is useless for one to fight against the Rhone; his body will be picked up at Arles tomorrow.”
-The hussars seemed really remorseful at the tragic fate of the brave, handsome young man, whom a moment before they had pursued with so much bitter zeal. They admired his spirited resistance, his courage, and especially his resignation, his resolution to die.
-True French soldiers, their sympathies were now all upon the side of the vanquished, and every man of them would have done all in his power to assist in saving the drowning man, and aiding his escape.
-“An ugly piece of work!” grumbled the old quartermaster who had command of the hussars.
-“*Bast!*” exclaimed the philosophic corporal, “the Rhone is no worse than the court of assizes: the result would be the same. Right about, men; march! The thing that troubles me is the idea of that poor old man waiting to hear his son’s fate. I would not be the one to tell him what has happened. March!”
-
-===Chinese===
-
-围观的人发出一声惊骇与惋惜的呼喊；轮到他们怒气全消了。
-“他这下完了，”一个宪兵咕哝道，“人跟罗讷河斗是白搭；明天他的尸首会在阿尔勒捞上来。”
-骠骑兵们面对这位勇敢英俊的青年的悲惨结局，似乎真有些悔愧——方才他们还那样拼命地追他。他们钦佩他的顽强抵抗、他的胆气，尤其是他的听天由命、他的求死之心。
-不愧是法兰西的士兵，他们的同情此刻全到了落败者一边；他们人人都会竭尽全力去救这个溺水的人、帮他脱身。
-“这活儿干得糟心！”统领骠骑兵的老军需官嘟囔道。
-“*呸！*”那位达观的下士说，“罗讷河不比巡回法庭差到哪里去：结局反正一样。向后转，弟兄们，开步走！我心里放不下的，是想到那可怜的老人还在等儿子的消息。这消息我可不愿意去报。开步走！”
-
 ## V / 五
 ===Original===
 
@@ -5891,6 +4186,305 @@ Prosper never closed his eyes during that night.
 
 那一夜，普罗斯佩再没合过眼。
 
+## IX / 九
+===Original===
+
+Not far from the Palais Royal, in the Rue St. Honoré, is the sign of “La Bonne Foi,” a small establishment, half café and half shop, extensively patronized by the people of the neighborhood.
+It was in the smoking-room of this modest café that Prosper, the day after his release, awaited M. Verduret, who had promised to meet him at four o’clock.
+The clock struck four; M. Verduret, who was punctuality itself, appeared. He was more red-faced and self-satisfied, if possible, than the day before.
+As soon as the servant had left the room to obey his orders, he said to Prosper:
+“Well, are our commissions executed?”
+“Yes, monsieur.”
+“Have you seen the costumer?”
+“I gave him your letter, and everything you ordered will be sent to the Archangel tomorrow.”
+“Very good; you have not lost time, neither have I. I have good news for you.”
+The “Bonne Foi” is almost deserted at four o’clock. The hour for coffee is passed, and the hour for absinthe has not yet come. M. Verduret and Prosper could talk at their ease without fear of being overheard by gossiping neighbors.
+M. Verduret drew forth his memorandum-book, the precious diary which, like the enchanted book in the fairytale, had an answer for every question.
+“While awaiting our emissaries whom I appointed to meet here, let us devote a little time to M. de Lagors.”
+At this name Prosper did not protest, as he had done the night previous. Like those imperceptible insects which, having once penetrated the root of a tree, devour it in a single night, suspicion, when it invades our mind, soon develops itself, and destroys our firmest beliefs.
+The visit of Lagors, and Gypsy’s torn letter, had filled Prosper with suspicions which had grown stronger and more settled as time passed.
+“Do you know, my dear friend,” said M. Verduret, “what part of France this devoted friend of yours comes from?”
+“He was born at St. Remy, which is also Mme. Fauvel’s native town.”
+“Are you certain of that?”
+“Oh, perfectly so, monsieur! He has not only often told me so, but I have heard him tell M. Fauvel; and he would talk to Mme. Fauvel by the hour about his mother, who was cousin to Mme. Fauvel, and dearly beloved by her.”
+“Then you think there is no possible mistake or falsehood about this part of his story?”
+“None in the least, monsieur.”
+“Well, things are assuming a queer look.”
+And he began to whistle between his teeth; which, with M.
+
+===Chinese===
+
+离王宫不远，圣奥诺雷街上，有一块招牌叫“诚实”，一家半咖啡馆半铺子的小店，街坊四邻常来光顾。
+获释后的第二天，普罗斯佩就在这家不起眼的咖啡馆的吸烟室里，等候韦尔迪雷先生——对方约好四点见面。
+时钟敲了四下；韦尔迪雷先生——守时本人的化身——到了。他的脸比昨天更红，神气也比昨天更自得，倘若这还可能的话。
+堂倌领命出去后，他立刻对普罗斯佩说：
+“怎么样，交给咱们的事办妥了吗？”
+“办妥了，先生。”
+“戏装店老板见过了？”
+“我把您的信交给他了；您订的一切明天就送到大天使旅馆。”
+“很好；您没有耽搁，我也没有。我有好消息告诉您。”
+四点钟的“诚实”咖啡馆几乎无人。喝咖啡的时辰已过，喝苦艾酒的时辰未到。韦尔迪雷先生和普罗斯佩尽可以从容交谈，不怕被爱饶舌的邻座听见。
+韦尔迪雷先生掏出他的记事本——那本珍贵的日记，像童话里的魔法书一样，问什么都能答上来。
+“在等咱们派出去的密使来会合之前，咱们先花点工夫在德·拉戈尔先生身上。”
+听到这个名字，普罗斯佩没有像前一夜那样抗议。怀疑就像那些肉眼难见的虫子，一旦钻进树根，一夜之间就能把树吃空；它侵入我们的心，很快便滋长起来，摧毁我们最坚固的信念。
+拉戈尔的来访，还有吉普赛那封被撕碎的信，早已使普罗斯佩疑窦丛生，而且随着时间过去，疑心越来越重、越来越定。
+“您可知道，我亲爱的朋友，”韦尔迪雷先生说，“您这位深情的朋友是法国哪个地方的人？”
+“他生在圣雷米，那也是佛维尔太太的故乡。”
+“这一点您拿得准？”
+“哦，拿得准极了，先生！他不只常对我这样说，我还亲耳听他对佛维尔先生说过；他还同佛维尔太太一谈几个钟头，谈他的母亲——佛维尔太太的表亲，她生前最疼爱的人。”
+“那么您认为，他这段经历没有什么差错或谎言之处的可能？”
+“丝毫没有，先生。”
+“嗯，事情可就越看越蹊跷了。”
+说着他咬着牙吹起口哨来；这在韦
+
+===Original===
+
+Verduret, was a sign of intense inward satisfaction.
+“What seems so, monsieur?” inquired Prosper.
+“What has just happened; what I have been tracing. *Parbleu!*” he exclaimed, imitating the manner of a showman at a fair, “here is a lovely town, called St. Remy, six thousand inhabitants; charming boulevards on the site of the old fortifications; handsome hotel; numerous fountains; large charcoal market, silk factories, famous hospital, and so on.”
+Prosper was on thorns.
+“Please be so good, monsieur, as to explain what you﻿—”
+“It also contains,” continued M. Verduret, “a Roman triumphal arch, which is of unparalleled beauty, and a Greek mausoleum; but no Lagors. St. Remy is the native town of Nostradamus, but not of your friend.”
+“Yet I have proofs.”
+“Naturally. But proofs can be fabricated; relatives can be improvised. Your evidence is open to suspicion. My proofs are undeniable, perfectly authenticated. While you were pining in prison, I was preparing my batteries and collecting munition to open fire. I wrote to St. Remy, and received answers to my questions.”
+“Will you let me know what they were?”
+“Have patience,” said M. Verduret as he turned over the leaves of his memoranda. “Ah, here is number one. Bow respectfully to it, ’tis official.”
+He then read:
+“ ‘**Lagors**﻿—Very old family, originally from Maillane, settled at St. Remy about a century ago.’ ”
+“I told you so,” cried Prosper.
+“Pray allow me to finish,” said M. Verduret.
+“ ‘The last of the Lagors (Jules-René-Henri) bearing without warrant the title of count, married in 1829 Mlle. Rosalie-Clarisse Fontanet, of Tarascon; died December 1848, leaving no male heir, but left two daughters. The registers make no mention of any person in the district bearing the name of Lagors.’
+“Now what do you think of this information?” queried the fat man with a triumphant smile.
+Prosper looked amazed.
+“But why did M. Fauvel treat Raoul as his nephew?”
+“Ah, you mean as his wife’s nephew! Let us examine note number two: it is not official, but it throws a valuable light upon the twenty thousand livres income of your friend.”
+“ ‘*Jules-René-Henri* de Lagors, last of his name, died at St. Remy on the 29th of December, 1848, in a state of great poverty. He at one time was possessed of a moderate fortune, but invested it in a silkworm nursery, and lost it all.
+
+===Chinese===
+
+尔迪雷先生，是心满意足到极点的表示。
+“什么蹊跷，先生？”普罗斯佩问。
+“就是刚刚查出来的这件事。*好家伙！*”他喊道，学着集市上耍把式的口吻，“有这么一座可爱的城，名叫圣雷米，六千人口；旧城基上修了漂亮的环城林荫道；气派的旅店；数不清的喷泉；大炭市，丝厂，著名的医院，等等等等。”
+普罗斯佩如坐针毡。
+“劳驾，先生，请您解释您——”
+“它城里还有一座，”韦尔迪雷先生继续说，“美轮美奂、无与伦比的罗马凯旋门，一座陵墓；可就是没有拉戈尔家。圣雷米是诺查丹玛斯的故乡，不是您那位朋友的。”
+“可我有证据。”
+“那自然。可证据可以伪造；亲戚也可以现编。您那些凭据靠不住。我的证据才无可否认，有凭有据，千真万确。您在牢里熬日子的那阵子，我在备炮弹药，准备开火。我写信去圣雷米，人家回信答了我的问题。”
+“能告诉我都问了些什么吗？”
+“有耐心点，”韦尔迪雷先生一面翻着记事本一面说，“啊，第一条在这儿。恭恭敬敬向它行礼吧，这是官方的。”
+他念道：
+“‘**拉戈尔家**——极古老的家族，祖籍马亚讷，约一百年前迁居圣雷米。’”
+“我说什么来着！”普罗斯佩喊道。
+“请容我念完。”韦尔迪雷先生说。
+“‘末代拉戈尔（儒勒-勒内-亨利），无凭无据地顶着伯爵头衔，一八二九年娶塔拉斯孔的罗莎莉-克拉丽丝·丰塔内小姐为妻；一八四八年十二月去世，没有男性后嗣，留下两个女儿。登记册上查不到本地区另有姓拉戈尔的人。’
+“现在您觉得这情报怎么样？”胖子带着得胜的微笑问。
+普罗斯佩惊愕不已。
+“那佛维尔先生为什么把拉乌尔当侄子待？”
+“啊，您是说当内侄！咱们看看第二条：这条不是官方的，可它把您那位朋友那两万利弗尔年金照得雪亮。”
+“‘儒勒-勒内-亨利·德·拉戈尔，末代拉戈尔，一八四八年十二月二十九日死于圣雷米，贫困潦倒。他原有一份中等的家产，但投进了养蚕场，赔了个精光。
+
+===Original===
+
+“ ‘He had no son, but left two daughters, one of whom is a teacher at Aix, and the other married a retail merchant at Orgon. His widow, who lives at Montagnette, is supported entirely by one of her relatives, the wife of a rich banker in Paris. No person of the name of Lagors lives in the district of Arles.’
+“That is all,” said M. Verduret; “don’t you think it enough?”
+“Really, monsieur, I don’t know whether I am awake or dreaming.”
+“You will be awake after a while. Now I wish to remark one thing. Some people may assert that the widow Lagors had a child born after her husband’s death. This objection has been destroyed by the age of your friend. Raoul is twenty-four, and M. de Lagors has not been dead twenty years.”
+“But,” said Prosper thoughtfully, “who can Raoul be?”
+“I don’t know. The fact is, I am more perplexed to find out who he is, than to know whom he is not. There is one man who could give us all the information we seek, but he will take good care to keep his mouth shut.”
+“You mean M. de Clameran?”
+“Him, and no one else.”
+“I have always felt the most inexplicable aversion toward him. Ah, if we could only get his account in addition to what you already have!”
+“I have been furnished with a few notes concerning the Clameran family by your father, who knew them well; they are brief, but I expect more.”
+“What did my father tell you?”
+“Nothing favorable, you may be sure. I will read you the synopsis of this information:
+“ ‘Louis de Clameran was born at the Château de Clameran, near Tarascon. He had an elder brother named Gaston, who, in consequence of an affray in which he had the misfortune to kill one man and badly wound another, was compelled to fly the country in 1842. Gaston was an honest, noble youth, universally beloved. Louis, on the contrary, was a wicked, despicable fellow, detested by all who knew him.
+“ ‘Upon the death of his father, Louis came to Paris, and in less than two years had squandered not only his own patrimony, but also the share of his exiled brother.
+“ ‘Ruined and harassed by debt, Louis entered the army, but behaved so disgracefully that he was dismissed.
+“ ‘After leaving the army we lose sight of him; all we can discover is, that he went to England, and thence to a German gambling resort, where he became notorious for his scandalous conduct.
+“ ‘In 1865 we find him again at Paris.
+
+===Chinese===
+
+“‘他没有儿子，只留下两个女儿：一个在埃克斯当教师，另一个嫁了奥尔贡的一个零售商。他的寡妇住在蒙塔涅特，全靠一位亲戚接济度日——那亲戚是巴黎一位富银行家的太太。阿尔勒地区再无姓拉戈尔的人居住。’
+“就这些，”韦尔迪雷先生说，“您觉得不够吗？”
+“说真的，先生，我都不知道自己是醒着还是在做梦。”
+“过一会儿您就醒了。现在我要指出一件事。也许有人会说，拉戈尔寡妇在丈夫死后生过一个孩子。这个反对意见被您朋友的年纪驳倒了。拉乌尔二十四岁，而德·拉戈尔先生死了还不到二十年。”
+“可是，”普罗斯佩若有所思地说，“拉乌尔究竟会是谁呢？”
+“我不知道。说实话，弄清他不是谁，比弄清他是谁还难。有一个人，能把咱们要的情报一五一十倒出来；可他会把嘴闭得严严的。”
+“您是说德·克拉默朗先生？”
+“正是他，没别人。”
+“我一向对他怀着一种说不清的厌恶。啊，要是能把他的底细也弄到手，同您已掌握的拼在一起！”
+“令尊给我提供了一些关于克拉默朗家的札记；他同他们熟。札记很简略，但我想还会有下文。”
+“家父对您说了些什么？”
+“您可以想见，没有一句好话。我念给您听听这份材料的摘要：
+“‘路易·德·克拉默朗生在塔拉斯孔附近的克拉默朗堡。他有个哥哥叫加斯东；加斯东因一场斗殴——他不幸打死一个人、重伤另一个——被迫于一八四二年逃亡国外。加斯东是个正直高尚的青年，人见人爱。路易却恰恰相反，是个邪恶卑劣的家伙，认识他的人无不憎恶。
+“‘父亲死后，路易来到巴黎，不到两年，不但挥霍尽了自己的那份遗产，连流亡在外的哥哥那一份也挥霍掉了。
+“‘破产又债务缠身，路易进了军队；可是行为不检点到极点，被开除了。
+“‘离开军队后他就没了音讯；只查得出他去了英国，又从英国转到一个德国赌窟，在那里以丑行出了名。
+“‘一八六五年，我们又发现他回到了巴黎。
+
+===Original===
+
+He was in great poverty, and his associates were among the most depraved classes.
+“ ‘But he suddenly heard of the return of his brother Gaston to Paris. Gaston had made a fortune in Mexico; but being still a young man, and accustomed to a very active life, he purchased, near Orloron, an iron-mill, intending to spend the remainder of his life in working at it. Six months ago he died in the arms of his brother Louis. His death provided our De Clameran an immense fortune, and the title of marquis.’ ”
+“Then,” said Prosper, “from all this I judge that M. de Clameran was very poor when I met him for the first time at M. Fauvel’s?”
+“Evidently.”
+“And about that time Lagors arrived from the country?”
+“Precisely.”
+“And about a month after his appearance Madeleine suddenly banished me?”
+“Well,” exclaimed M. Verduret, “I am glad you are beginning to understand the state of affairs.”
+He was interrupted by the entrance of a stranger.
+The newcomer was a dandified-looking coachman, with elegant black whiskers, shining boots with fancy tops; buff breeches, and a yellow waistcoat with red and black stripes.
+After cautiously looking around the room, he walked straight up to the table where M. Verduret sat.
+“What is the news, Master Joseph Dubois?” said the stout man eagerly.
+“Ah, patron, don’t speak of it!” answered the servant: “things are getting warm.”
+Prosper concentrated all his attention upon this superb domestic. He thought he recognized his face. He had certainly somewhere seen that retreating forehead and those little restless black eyes, but where and when he could not remember.
+Meanwhile, Master Joseph had taken a seat at a table adjoining the one occupied by M. Verduret and Prosper; and, having called for some absinthe, was preparing it by holding the water aloft and slowly dropping it in the glass.
+“Speak!” said M. Verduret.
+“In the first place, patron, I must say that the position of valet and coachman to M. de Clameran is not a bed of roses.”
+“Go on: come to the point. You can complain tomorrow.”
+“Very good. Yesterday my master walked out at two o’clock. I, of course, followed him. Do you know where he went? The thing was as good as a farce. He went to the Archangel to keep the appointment made by ‘Nina Gypsy.’ ”
+“Well, make haste. They told him she was gone. Then?”
+“Then? Ah! he was not at all pleased, I can tell you.
+
+===Chinese===
+
+他穷困潦倒，同一些最下等的败类为伍。
+“‘可他忽然听说哥哥加斯东回了巴黎。加斯东在墨西哥发了财；但他还年轻，又过惯了奔波的日子，便在奥洛龙附近买下一座炼铁厂，打算后半辈子就干这一行。半年前，他死在弟弟路易的怀里。他的死给咱们这位德·克拉默朗先生送来一笔巨大的财产，还有一个侯爵的头衔。’”
+“那么，”普罗斯佩说，“由此我判断：我头一回在佛维尔先生府上见到德·克拉默朗先生时，他很穷？”
+“显然。”
+“大约就在那个时候，拉戈尔从外省来到巴黎？”
+“正是。”
+“他露面约一个月之后，玛德莱娜就突然不许我登门了？”
+“嘿，”韦尔迪雷先生喊道，“我很高兴，您总算开始看明白局势了。”
+他的话被一个进来的陌生人打断。
+来客是个花花公子模样的车夫：黑颊须油光乌亮，靴子锃亮、靴统讲究；鹿皮马裤，黄背心上带着红黑条纹。
+他小心地把屋里扫视一圈，径直走向韦尔迪雷先生坐的桌子。
+“有什么消息，约瑟夫·杜布瓦师傅？”胖子急切地问。
+“唉，老板，别提了！”仆人答道，“事情热起来了。”
+普罗斯佩把全部注意力集中在这位气派非凡的仆人身上。他觉得这张脸眼熟。这个后缩的额头、这双不安分的黑眼睛，他肯定在哪儿见过；可是何地何时，想不起来了。
+这时，约瑟夫师傅已在韦尔迪雷先生和普罗斯佩邻桌坐下；叫了苦艾酒，正把水壶高高举起，让水一滴一滴慢慢落进杯子里，调制他的酒。
+“说吧！”韦尔迪雷先生说。
+“首先，老板，我得说一句：给德·克拉默朗先生当贴身仆人兼车夫，可不是躺在玫瑰床上。”
+“接着说，说正题。牢骚明天再发。”
+“好。昨天我家老爷两点钟出的门。我当然跟着。您猜他去了哪儿？那场面简直是一出闹剧。他去大天使旅馆赴‘妮娜·吉普赛’约的会。”
+“快些讲。人家告诉她走了。后来呢？”
+“后来？嘿！他可一点都不痛快，我告诉您。
+
+===Original===
+
+He hurried back to the hotel where the other, M. de Lagors, awaited him. And, upon my soul, I have never heard so much swearing in my life! M. Raoul asked him what had happened to put him in such a bad humor. ‘Nothing,’ replied my master, ‘except that little devil has run off, and no one knows where she is; she has slipped through our fingers.’ Then they both appeared to be vexed and uneasy. Lagors asked if she knew anything serious. ‘She knows nothing but what I told you,’ replied Clameran; ‘but this nothing, falling in the ear of a man with any suspicions, will be more than enough to work on.’ ”
+M. Verduret smiled like a man who had his reasons for appreciating at their just value De Clameran’s fears.
+“Well, your master is not without sense, after all; don’t you think he showed it by saying that?”
+“Yes, patron. Then Lagors exclaimed, ‘If it is as serious as that, we must get rid of this little serpent!’ But my master shrugged his shoulders, and laughing loudly said, ‘You talk like an idiot; when one is annoyed by a woman of this sort, one must take measures to get rid of her administratively.’ This idea seemed to amuse them both very much.”
+“I can understand their being entertained by it,” said M. Verduret; “it is an excellent idea; but the misfortune is, it is too late to carry it out. The nothing which made Clameran uneasy has already fallen into a knowing ear.”
+With breathless curiosity, Prosper listened to this report, every word of which seemed to throw light upon past events. Now, he thought, he understood the fragment of Gypsy’s letter. He saw that this Raoul, in whom he had confided so deeply, was nothing more than a scoundrel. A thousand little circumstances, unnoticed at the time, now recurred to his mind, and made him wonder how he could have been so blind so long.
+Master Joseph Dubois continued his report:
+“Yesterday, after dinner, my master decked himself out like a bridegroom. I shaved him, curled his hair, and perfumed him with special care, after which I drove him to the Rue de Provence to call on Mme. Fauvel.”
+“What!” exclaimed Prosper, “after the insulting language he used the day of the robbery, did he dare to visit the house?”
+“Yes, monsieur, he not only dared this, but he also stayed there until midnight, to my great discomfort; for I got as wet as a rat, waiting for him.”
+“How did he look when he came out?” asked M. Verduret.
+
+===Chinese===
+
+他匆匆赶回旅馆，另一位，德·拉戈尔先生，正在那里等他。老天在上，我这辈子没听人那样骂过！拉乌尔先生问他出了什么事，把他气成这样。‘没什么，’我家老爷答，‘只是那条小毒蛇溜了，没人知道她在哪儿；她从咱们指缝里滑掉了。’两人顿时又恼又慌。拉戈尔问，她是不是知道什么要紧的事。‘除了我对你说过的，她什么都不知道，’克拉默朗答，‘可这点东西，只要落进一个心里有疑的人耳朵里，就够他用的了。’”
+韦尔迪雷先生微微一笑，像个对德·克拉默朗的恐惧自有理由作出恰当估价的人。
+“您那位老爷总算没有蠢到家；他这句话，不就显出几分见识吗？”
+“是的，老板。接着拉戈尔喊道：‘要是真有那么严重，就得除掉这条小毒蛇！’可我家老爷耸耸肩，放声大笑说：‘你说的是傻话；叫这种女人缠上了，就得想办法，让她*走官方的路子*消失。’这个主意似乎把他们俩都逗乐了。”
+“他们乐，我懂得，”韦尔迪雷先生说，“主意确实妙；可惜的是，动手已经太迟。让克拉默朗不安的那‘点东西’，已经落进了一只内行的耳朵。”
+普罗斯佩屏息听着这份报告，其中每个字仿佛都在给往事投下一线光。此刻，他想，他读懂了吉普赛那封信的残片。他看清了：这个被他如此推心置腹的拉乌尔，不过是个恶棍。当初不曾留意的一千件小事，此刻一一回到脑际，使他诧异自己怎么会瞎了这么久。
+约瑟夫·杜布瓦师傅继续报告：
+“昨天晚饭后，我家老爷把自己打扮得像个新郎倌。我给他刮脸、卷头发、喷香水，格外用心；然后赶车送他去普罗旺斯街，拜访佛维尔太太。”
+“什么！”普罗斯佩喊道，“盗窃案那天他放了那么些无礼的话，居然还敢登门？”
+“敢，先生；他不但敢登门，还在那儿一直待到半夜，害得我好苦；我等他，淋得像只落汤鼠。”
+“他出来时神色怎样？”韦尔迪雷先生问。
+
+===Original===
+
+“Well, he certainly looked less pleased then when he went in. After putting away my carriage, and rubbing down my horses, I went to see if he wanted anything; I found the door locked, and he swore at me like a trooper, through the keyhole.”
+And, to assist the digestion of this insult, Master Joseph here gulped down a glass of absinthe.
+“Is that all?” questioned M. Verduret.
+“All that occurred yesterday, patron; but this morning my master rose late, still in a horrible bad humor. At noon Raoul arrived, also in a rage. They at once began to dispute, and such a row! why, the most abandoned housebreakers and pickpockets would have blushed to hear such Billingsgate. At one time my master seized the other by the throat and shook him like a reed. But Raoul was too quick for him; he saved himself from strangulation by drawing out a sharp-pointed knife, the sight of which made my master drop him in a hurry, I can tell you.”
+“But what did they say?”
+“Ah, there is the rub, patron,” said Joseph in a piteous tone; “the scamps spoke English, so I could not understand them. But I am sure they were disputing about money.”
+“How do you know that?”
+“Because I learned at the Exposition that the word ‘argent’ means money in every language in Europe; and this word they constantly used in their conversation.”
+M. Verduret sat with knit brows, talking in an undertone to himself; and Prosper, who was watching him, wondered if he was trying to understand and construct the dispute by mere force of reflection.
+“When they had done fighting,” continued Joseph, “the rascals began to talk in French again; but they only spoke of a fancy ball which is to be given by some banker. When Raoul was leaving, my master said, ‘Since this thing is inevitable, and it must take place today, you had better remain at home, at Vésinet, this evening.’ Raoul replied, ‘Of course.’ ”
+Night was approaching, and the smoking-room was gradually filling with men who called for absinthe or bitters, and youths who perched themselves up on high stools, and smoked their pipes.
+“It is time to go,” said M. Verduret; “your master will want you, Joseph; besides, here is someone come for me. I will see you tomorrow.”
+The newcomer was no other than Cavaillon, more troubled and frightened than ever. He looked uneasily around the room, as if he expected the whole police force to appear, and carry him off to prison.
+
+===Chinese===
+
+“嘿，出来时的神色，可比进去时差多了。我把车安顿好、把马擦干之后，进去看他要不要什么；房门锁着，他隔着锁眼把我骂了个狗血喷头。”
+为了消化这一顿骂，约瑟夫师傅在这里灌下了一杯苦艾酒。
+“就这些？”韦尔迪雷先生问。
+“昨天就这些，老板；可今天早晨，我家老爷起得晚，还是一肚子邪火。中午拉乌尔来了，也是怒气冲冲。两人立刻吵了起来，好家伙，那动静！最下等的撬门贼和扒手听了那种污言秽语都要脸红。有一阵，我家老爷掐住对方的脖子，把他像根芦苇似的摇。可拉乌尔手快；他抽出一把尖刀，才没被掐死；我家老爷一见那刀，赶紧撒手，我告诉您。”
+“可他们说些什么？”
+“唉，难就难在这儿，老板，”约瑟夫哭丧着脸说，“那两个坏蛋说的是英语，我听不懂。不过我敢保他们吵的是钱。”
+“你怎么知道的？”
+“因为博览会上我学过，‘argent’这个词在欧洲什么语言里都是钱的意思；他们俩说话，这个词不离口。”
+韦尔迪雷先生皱着眉头坐在那里，低声自言自语；普罗斯佩望着他，心想他是不是想单凭思虑之力，把那场争吵理出头绪、拼出原委。
+“他们吵完，”约瑟夫继续说，“两个坏蛋又改说法语了；可他们只谈某银行家要办的一场化装舞会。拉乌尔临走时，我家老爷说：‘这事反正躲不掉，既然非今天不可，你今晚就待在家里，待在韦西内。’拉乌尔回答：‘那当然。’”
+夜快来了，吸烟室渐渐坐满了人：有叫苦艾酒或比特酒的，有跨上高凳叼着烟斗的年轻人。
+“该走了，”韦尔迪雷先生说，“你家老爷要用你了，约瑟夫；再说，找我的人也来了。明天见。”
+来人不是别人，正是卡瓦永，比以往任何时候都更加惶恐不安。他不安地环顾室内，仿佛料想全体警察随时会破门而入，把他抓进监狱。
+
+===Original===
+
+He did not sit down at M. Verduret’s table, but stealthily gave his hand to Prosper, and, after assuring himself that no one was observing them, handed M. Verduret a package, saying:
+“She found this in a cupboard.”
+It was a handsomely bound prayerbook. M. Verduret rapidly turned over the leaves, and soon found the pages from which the words pasted on Prosper’s letter had been cut.
+“I had moral proofs,” he said, handing the book to Prosper, “but here is material proof sufficient in itself to save you.”
+When Prosper looked at the book he turned pale as a ghost. He recognized this prayerbook instantly. He had given it to Madeleine in exchange for the medal.
+He opened it, and on the flyleaf Madeleine had written, “Souvenir of Notre Dame de Fourvières, 17 January, 1866.”
+“This book belongs to Madeleine,” he cried.
+M. Verduret did not reply, but walked toward a young man dressed like a brewer, who had just entered the room.
+He glanced at the note which this person handed to him, and hastened back to the table, and said, in an agitated tone:
+“I think we have got them now!”
+Throwing a five-franc piece on the table, and without saying a word to Cavaillon, he seized Prosper’s arm, and hurried from the room.
+“What a fatality!” he said, as he hastened along the street: “we may miss them. We shall certainly reach the St. Lazare station too late for the St. Germain train.”
+“For Heaven’s sake, where are you going?” asked Prosper.
+“Never mind, we can talk after we start. Hurry!”
+Reaching Palais Royal Place, M. Verduret stopped before one of the hacks belonging to the railway station, and examined the horses at a glance.
+“How much for driving us to Vésinet?” he asked of the driver.
+“I don’t know the road very well that way.”
+The name of Vésinet was enough for Prosper.
+“Well,” said the driver, “at this time of night, in such dreadful weather, it ought to be﻿—twenty-five francs.”
+“And how much more for driving very rapidly?”
+“Bless my soul! Why, monsieur, I leave that to your generosity; but if you put it at thirty-five francs﻿—”
+“You shall have a hundred,” interrupted M. Verduret, “if you overtake a carriage which has half an hour’s start of us.”
+“*Tonnerre de Brest!*” cried the delighted driver; “jump in quick: we are losing time!”
+And, whipping up his lean horses, he galloped them down the Rue de Valois at lightning speed.
+
+===Chinese===
+
+他没有在韦尔迪雷先生的桌边坐下，只是悄悄握了握普罗斯佩的手；确信无人注意后，把一个小包递给韦尔迪雷先生，说：
+“她在一个柜子里找到的。”
+那是一本装帧精美的祈祷书。韦尔迪雷先生飞快地翻动书页，很快便找到了那几页——贴在普罗斯佩那封信上的字，就是从这几页上剪下来的。
+“我先前有的是道义上的证据，”他把书递给普罗斯佩，说，“可这里是一件物证，单凭它就足以救您。”
+普罗斯佩一看那本书，脸白得像死人。他立刻认出了这本祈祷书。他把它送给了玛德莱娜，换回了那枚圣牌。
+他翻开书，扉页上有玛德莱娜的字迹：“富维耶尔圣母院留念，一八六六年一月十七日。”
+“这本书是玛德莱娜的！”他喊道。
+韦尔迪雷先生没有回答，却朝一个刚进屋、穿着像酿酒工人的年轻人走去。
+他扫了一眼那人递来的字条，急步回到桌边，激动地说：
+“我想，咱们这回逮住他们了！”
+他把一枚五法郎的硬币丢在桌上，对卡瓦永一句话也没说，抓起普罗斯佩的胳膊，匆匆出了咖啡馆。
+“真是倒霉透顶！”他沿街疾行时说，“咱们也许要错过他们。到圣拉扎尔车站时，圣日耳曼的火车肯定赶不上了。”
+“看在老天的份上，您要到哪里去？”普罗斯佩问。
+“别问，上了路再说。快！”
+到了王宫广场，韦尔迪雷先生在火车站的一排出租马车前站住，把马匹一眼打量过去。
+“拉我们去韦西内，多少钱？”他问车夫。
+“那条路我不大熟。”
+韦西内这个名字，普罗斯佩一听就明白了。
+“好吧，”车夫说，“这么晚了，天气又这么恶劣，得——二十五个法郎。”
+“要是赶得飞快呢，再加多少？”
+“我的天！嗳，先生，这就看您大方不大方了；您要是给三十五个法郎——”
+“给你一百，”韦尔迪雷先生打断他，“只要你追上一辆先咱们半个钟头出发的马车。”
+“*布雷斯特的响雷！*”车夫喜出望外，“快上车：别误了时辰！”
+他扬鞭抽响他那几匹瘦马，闪电般冲下了瓦卢瓦街。
+
 ## X / 十
 ===Original===
 
@@ -6983,6 +5577,715 @@ The following is the drama, as he wrote it out for the benefit of the judge of i
 在原有的一点一滴之外，再加上德·拉韦尔伯里小姐当年乳母的叙述、一位毕生不曾离开克拉默朗家的老仆的证词、在乡下宅邸伺候拉戈尔先生的那对韦西内夫妇的口供——后者是迪布瓦（法费尔洛）给他送来的——还有从警察总局弄到的一大批材料，他把全案办得铁案如山，如今凭一条环环相扣、绝无缺口的证据链，尽可放手行事了。
 正如他所预言，为了追索普罗斯佩受害一案的最初起因，他不得不掘开遥远的往事。
 以下便是这出戏——他把它写出来呈给预审法官过目，深知其中自有足以把恶徒们送上被告席的罪状。
+
+## XII The Drama / 十二 惨剧
+===Original===
+
+About two leagues from Tarascon, on the left bank of the Rhone, not far from the wonderful gardens of M. Audibert, stood the château of Clameran, a weather-stained, neglected, but massive structure.
+Here lived, in 1841, the old Marquis de Clameran and his two sons, Gaston and Louis.
+The marquis was an eccentric old man. He belonged to the race of nobles, now almost extinct, whose watches stopped in 1789, and who kept time with the past century.
+More attached to his illusions than to his life, the old marquis insisted upon considering all the stirring events which had happened since the first revolution as a series of deplorable practical jokes.
+Emigrating with the Count d’Artois, he did not return to France until 1815, with the allies.
+He should have been thankful to Heaven for the recovery of a portion of his immense family estates; a comparatively small portion, to be sure, but full enough to support him comfortably: he said, however, that he did not think the few paltry acres were worth thanking God for.
+At first, he tried every means to obtain an appointment at court; but seeing all his efforts fail, he resolved to retire to his château, which he did, after cursing and pitying his king, whom he had worshipped.
+He soon became accustomed to the free and indolent life of a country gentleman.
+Possessing fifteen thousand francs a year, he spent twenty-five or thirty thousand, borrowing from every source, saying that a genuine restoration would soon take place, and that then he would regain possession of all his properties.
+Following his example, his younger son lived extravagantly. Louis was always in pursuit of adventure, and idled away his time in drinking and gambling. The elder son, Gaston, anxious to participate in the stirring events of the time, prepared himself for action by quietly working, studying, and reading certain papers and pamphlets surreptitiously received, the very mention of which was considered a hanging matter by his father.
+Altogether the old marquis was the happiest of mortals, living well, drinking high, hunting much, tolerated by the peasants, and execrated by the gentlemen of the neighborhood, who regarded him with contempt and raillery.
+Time never hung heavy on his hands, except in midsummer, when the valley of the Rhone was intensely hot; and even then he had infallible means of amusement, always new, though ever the same.
+
+===Chinese===
+
+离塔拉斯孔约两法里，罗讷河左岸，奥迪贝尔先生那些奇妙的园林不远的地方，矗立着克拉默朗堡：一座饱经风雨、无人照管、却依然厚重坚实的建筑。
+一八四一年，老侯爵德·克拉默朗和他的两个儿子加斯东、路易就住在这里。
+这位侯爵是个古怪的老头。他属于那种如今几乎绝迹的贵族：钟表停在一七八九年，靠上个世纪来计时。
+老侯爵珍视他的幻梦胜过性命，坚持把第一次革命以来发生的一切轰轰烈烈的事，都看作一连串可悲的恶作剧。
+他随阿尔图瓦伯爵流亡出国，直到一八一五年才随联军回到法国。
+上天让他收回了庞大家产中的一部分，他本该感激；诚然，那只是比较小的一部分，但足够他过舒适日子了：他却说，为这几顷薄田去谢天谢地，犯不着。
+起初，他千方百计想在宫廷里谋个职位；眼看一切努力落空，便决意退居城堡——在把他崇拜过的国王又咒又怜了一番之后。
+他很快就过惯了乡绅自由懒散的日子。
+他一年一万五千法郎的收入，却花两万五到三万，四处借贷，说真正的复辟指日可待，到时候他名下的产业就全回来了。
+小儿子效法父亲，也挥霍无度。路易整天追逐冒险，把光阴消磨在喝酒和赌钱上。大儿子加斯东渴望投身时代的洪流，悄悄地作着准备：做工、读书，还偷读一些偷偷弄来的报纸和小册子——这些东西，光是提一提，在他父亲眼里就够绞死的罪。
+总之，老侯爵是世上最快乐的人：吃得好，喝得足，猎得多，庄稼人容忍他，左近的绅士们却对他又鄙夷又讥诮。
+他从没有闲得发慌的时候，只有盛夏例外；那时罗讷河谷热得厉害。可即便那时，他也有一桩百玩不厌、常玩常新的消遣。
+
+===Original===
+
+He detested, above all, his neighbor the Countess de la Verberie.
+The Countess de la Verberie, the “bête noire” of the marquis, as he ungallantly termed her, was a tall, dry woman, angular in appearance and character, cold and arrogant toward her equals, and domineering over her inferiors.
+Like her noble neighbor, she too had emigrated; and her husband was afterward killed at Lutzen, but unfortunately not in the French ranks.
+In 1815, the countess came back to France. But while the Marquis de Clameran returned to comparative ease, she could obtain nothing from royal munificence, but the small estate and château of La Verberie.
+It is true that the château of La Verberie would have contented most people; but the countess never ceased to complain of her unmerited poverty, as she called it.
+The pretty château was more modest in appearance than the manor of the Clamerans; but it was equally comfortable, and much better regulated by its proud mistress.
+It was built in the middle of a beautiful park, one of the wonders of that part of the country. It reached from the Beaucaire road to the riverbank, a marvel of beauty, with its superb old oaks, yoke-elms, and lovely groves, its meadow, and clear stream of water winding in among the trees.
+The countess had but one child﻿—a lovely girl of eighteen, named Valentine; fair, slender, and graceful, with large, soft eyes, beautiful enough to make the stone saints of the village church thrill in their niches, when she knelt piously at their feet.
+The renown of her great beauty, carried on the rapid waters of the Rhone, was spread far and wide.
+Often the bargemen and the robust wagoners, driving their powerful horses along the road, would stop to gaze with admiration upon Valentine seated under some grand old tree on the banks of the river, absorbed in her book.
+At a distance her white dress and flowing tresses made her seem a mysterious spirit from another world, these honest people said; they thought it a good omen when they caught a glimpse of her as they passed up the river. All along between Arles and Valence she was spoken of as the “lovely fairy” of La Verberie.
+If M. de Clameran detested the countess, Mme. de la Verberie execrated the marquis. If he nicknamed her “the witch,” she never called him anything but “the old gander.”
+
+===Chinese===
+
+他最恨的，是邻居拉韦尔伯里伯爵夫人。
+拉韦尔伯里伯爵夫人——老侯爵毫不客气地叫她“眼中钉”——是个瘦长干瘪的女人，相貌有棱角，性格更有棱角；对同辈冷淡傲慢，对下人颐指气使。
+同她那位高贵的邻居一样，她也流亡过；她丈夫后来死在吕岑，可惜不是死在法军队伍里。
+一八一五年，伯爵夫人回到法国。可是德·克拉默朗侯爵回来还落得个相对安逸，她从王室的恩赏里却只得到拉韦尔伯里这份小小的田庄和城堡。
+说实话，拉韦尔伯里堡本该让大多数人满足了；伯爵夫人却从不停口地抱怨她所谓的不该受的贫困。
+这座漂亮的城堡外表比克拉默朗家的宅子朴素，但同样舒适，而且被它骄傲的女主人管理得好得多。
+城堡建在一座美丽的园林中央——那是当地一大奇观。园林从博凯尔大路一直延伸到河岸，宏伟的老橡树、榆树和可爱的树丛，草地，还有一条在林木间蜿蜒的清溪，美不胜收。
+伯爵夫人只有一个孩子——一个可爱的十八岁姑娘，名叫瓦朗蒂娜：白皙、苗条、优雅，一双温柔的大眼睛，美得足以叫乡村教堂里的石圣徒们在壁龛里也为之颤动——当她虔诚地跪在他们脚下的时候。
+她的艳名顺着急流的罗讷河而下，传遍了四面八方。
+驳船夫和赶着高头大马沿路而行的健壮车夫们，常会停下来，望着坐在河边某棵苍劲老树下、专心读书的瓦朗蒂娜出神。
+远远望去，她白色的衣裙和披散的长发使她宛如来自另一个世界的神秘精灵，这些老实人说；逆流而上时若能望见她一眼，便认为是好兆头。从阿尔勒到瓦朗斯，人人称她为拉韦尔伯里的“俏仙女”。
+德·克拉默朗先生若是恨伯爵夫人，拉韦尔伯里夫人更是诅咒侯爵。他给她起了个绰号叫“老巫婆”，她也只叫他“老呆鹅”。
+其实他们本该和睦的，因为在心底里他们抱着同一套见解，只是看法不同。
+他自认是哲学家，对一切冷嘲，消化却极好。她哺育着怨恨，因狂怒与嫉妒而面黄肌瘦。
+话虽如此，他们本可以一起消磨许多愉快的夜晚——毕竟他们是邻居。从克拉默朗堡望得见瓦朗蒂娜的灵缇在拉韦尔伯里的园林里奔跑；从拉韦尔伯里也望得见克拉默朗堡餐厅窗口的灯火。
+而每当那些灯火亮起，每天晚上，伯爵夫人准会恶声恶气地说：
+“哼，他们的酒宴又要开始了！”
+两座城堡之间只隔着湍急的罗讷河，河道在此处相当窄。
+但两家人之间的仇恨，却比罗讷河的水道更深、更难改移。
+这仇恨因何而起？
+伯爵夫人同侯爵一样，说也说不清。
+据说在亨利四世或路易十三朝，一位拉韦尔伯里诱奸了克拉默朗家一位美丽的女儿。
+这桩罪孳引起一场决斗，见了血。
+这一点事实底子，被小说添枝加叶，一代一代传下来，如今已成了一部长篇的悲剧史：抢劫、杀人、掳掠，把两家之间的一切往来都堵死了。
+于是一切照常发展，一如现实生活里那样，也一如小说里常见的那样——小说无论多么夸饰，总保留着一点真实的影子。
+加斯东在一次聚会中遇见了瓦朗蒂娜；对她一见倾心。
+瓦朗蒂娜见到了加斯东；从那一刻起，他的形象便占满了她的心。
+可是隔着多少阻碍啊！
+一年多，两人都像守宝贝一样，把这桩心事埋在心底最深处。
+而这一年旖旎又危险的梦，决定了他们的命运。最初印象的甜蜜，化作了更温柔的情感；接着便是爱情——彼此都把对方理想化成了超人、完人。
+深挚的爱情只能在孤独中生长；在城市污浊的空气里，它便凋零枯萎，如同耐寒的草木移进温室，便失了颜色与芬芳。
+
+===Original===
+
+And yet they should have agreed, for at heart they cherished the same opinions, with different ways of viewing them.
+He considered himself a philosopher, scoffed at everything, and had an excellent digestion. She nursed her rancor, and grew yellow and thin from rage and envy.
+Nevertheless, they might have spent many pleasant evenings together, for, after all, they were neighbors. From Clameran could be seen Valentine’s greyhound running about the park of La Verberie; from La Verberie glimpses were had of the lights in the dining-room windows of Clameran.
+And, as regularly as these lights appeared, every evening, the countess would say, in a spiteful tone:
+“Ah, now their orgies are about to commence!”
+The two châteaux were only separated by the fast-flowing Rhone, which at this spot was rather narrow.
+But between the two families existed a hatred deeper and more difficult to avert than the course of the Rhone.
+What was the cause of this hatred?
+The countess, no less than the marquis, would have found it difficult to tell.
+It was said that under the reign of Henri IV or Louis XIII a La Verberie betrayed the affections of a fair daughter of the Clamerans.
+This misdeed led to a duel and bloodshed.
+This groundwork of facts had been highly embellished by fiction; handed down from generation to generation, it had now become a long tragic history of robbery, murder, and rapine, which precluded any intercourse between the two families.
+The usual result followed, as it always does in real life, and often in romances, which, however exaggerated they may be, generally preserve a reflection of the truth which inspires them.
+Gaston met Valentine at an entertainment; he fell in love with her at first sight.
+Valentine saw Gaston, and from that moment his image filled her heart.
+But so many obstacles separated them!
+For over a year they both religiously guarded their secret, buried like a treasure in the inmost recesses of their hearts.
+And this year of charming, dangerous reveries decided their fate. To the sweetness of the first impression succeeded a more tender sentiment; then came love, each having endowed the other with superhuman qualities and ideal perfections.
+Deep, sincere passion can only expand in solitude; in the impure air of a city it fades and dies, like the hardy plants which lose their color and perfume when transplanted to hothouses.
+
+===Chinese===
+
+加斯东和瓦朗蒂娜只见过一面；可这一面便是相爱；随着时光流逝，爱愈来愈深，终于，主持了他们初遇的那位命运之神，又把他们带到了一起。
+那天两人碰巧都在阿尔朗热老公爵夫人府上做客——老夫人回乡变卖田产来了。
+他们攀谈起来，像一对老友，惊觉彼此怀着同样的心事、忆着同样的往事。
+此后他们又分别了几个月。但不久，仿佛出于偶然，他们总在同一时刻来到罗讷河岸边，隔着河遥遥相望。
+终于，一个温煦的五月傍晚，拉韦尔伯里夫人去了博凯尔，加斯东壮着胆子走进园林，出现在瓦朗蒂娜面前。
+她既不惊讶，也不嗔怒。真正的纯真不会有那种社交场上的矫揉作态。瓦朗蒂娜压根没想到该叫加斯东走开。
+她挽着他的手臂，在苍老的大橡树夹道上来回漫步。他们没有说相爱，他们感到了；但他们确实说了：这爱没有指望。他们深知两家世仇积重难返，试图弥合便是愚蠢。他们发誓永不、永不相忘，又含泪决意永不再见；永不再见，连一次也不能再有！
+唉！瓦朗蒂娜不是没有可原宥之处。她天性怯懦多情，那奔涌的柔情却被一个严苛的母亲压抑、冷却。拉韦尔伯里伯爵夫人与瓦朗蒂娜之间，从不曾有过那种母女间的长谈——好母亲借以把女儿的心当一本摊开的书来读。
+拉韦尔伯里夫人只看见女儿的美貌。她惯于搓着手说：
+“今年冬天我去借笔钱，带孩子上巴黎；只要她的美貌替她赢来一位有钱的丈夫、把我从穷困里解救出来，我就不算打错算盘。”
+她管这个叫爱女儿！
+第二次相会并不是最后一次。加斯东不敢托付船夫，只好步行一法里去过桥。后来他心想，游过河去更近；可他水性不佳，而在水流如此湍急处渡罗讷河，连最高明的泳者也是莽撞。
+
+===Original===
+
+Gaston and Valentine had only seen each other once, but seeing was to love; and, as the time passed, their love grew stronger, until at last the fatality which had presided over their first meeting brought them once more together.
+They both happened to be spending the day with the old Duchess d’Arlange, who had returned to the neighborhood to sell her property.
+They spoke to each other, and like old friends, surprised to find that they both entertained the same thoughts and echoed the same memories.
+Again they were separated for months. But soon, as if by accident, they happened to be at a certain hour on the banks of the Rhone, and would sit and gaze across at each other.
+Finally, one mild May evening, when Mme. de la Verberie had gone to Beaucaire, Gaston ventured into the park, and appeared before Valentine.
+She was not surprised or indignant. Genuine innocence displays none of the startled modesty assumed by conventional innocence. It never occurred to Valentine that she ought to bid Gaston to leave her.
+She leaned upon his arm, and strolled up and down the grand old avenue of oaks. They did not say they loved each other, they felt it; but they did say that their love was hopeless. They well knew that the inveterate family feud could never be overcome, and that it would be folly to attempt it. They swore never, never to forget each other, and tearfully resolved never to meet again; never, not even once more!
+Alas! Valentine was not without excuse. With a timid, loving heart, her expansive affection was repressed and chilled by a harsh mother. Never had there been one of those long private talks between the Countess de la Verberie and Valentine which enabled a good mother to read her daughter’s heart like an open book.
+Mme. de la Verberie saw nothing but her daughter’s beauty. She was wont to rub her hands, and say:
+“Next winter I will borrow enough money to take the child to Paris, and I am much mistaken if her beauty does not win her a rich husband who will release me from poverty.”
+She called this loving her daughter!
+The second meeting was not the last. Gaston dared not trust to a boatman, so he was obliged to walk a league in order to cross the bridge. Then he thought it would be shorter to swim the river; but he could not swim well, and to cross the Rhone where it ran so rapidly was rash for the most skilful swimmers.
+
+===Chinese===
+
+然而一天晚上，瓦朗蒂娜吓了一跳：他从水里冒出来，站在了她脚下。
+她要他发誓再不玩这手绝技。第二天晚上，绝技与誓约照旧；此后每夜皆然。
+因为瓦朗蒂娜总疑心他会葬身激流，他们约定了一个信号。动身时，加斯东在克拉默朗堡他房间的窗口点起一盏灯；一刻钟后，他就到了他的偶像脚下。
+这对恋人有什么打算、什么希望？唉！他们什么也不打算，什么也不指望。
+他们盲目地、不顾一切地、几乎无所畏惧地，沉溺在每日幽会的危险幸福里；不去想那不久就要劈头砸下的风暴，只管陶醉于眼前的欢乐。
+一切真挚的爱情不都是这样吗？激情自给自足；本该扑灭它的东西——分离与阻碍——反倒使它烧得更旺。它排他而专注；既不回顾过去，也不瞻望未来；除了现在，它什么也看不见、什么也不放在心上。
+况且，瓦朗蒂娜和加斯东相信谁也不知道他们的秘密。
+他们一向多么小心！望风望得多严！他们自负地以为，自己的行止是掩饰与谨慎的杰作。
+瓦朗蒂娜专挑母亲准不会惦记她的时辰。加斯东对谁都没吐露过，连弟弟路易也不例外。他们从不说出彼此的名字。觉得不稳妥时，连最后一句甜言、最后一吻，他们也都忍了。
+可怜的瞎眼恋人！好像乡下闲嘴的探问会有什么打听不着似的；好像那些专候新鲜谈资的诽谤者——不论好坏，添油加醋、四下传播——会有什么看不见似的。
+他们以为秘密守得严严实实，其实早已经尽人皆知；他们的恋爱、幽会的种种细节，早成了左近一带的谈资。
+有时，黄昏时分，他们望见一叶小舟贴着岸边滑行，便彼此说：
+“是晚归的渔夫回家去。”
+他们想错了。
+
+===Original===
+
+One evening, however, Valentine was startled by seeing him rise out of the water at her feet.
+She made him promise never to attempt this exploit again. He repeated the feat and the promise the next evening and every successive evening.
+As Valentine always imagined he was being drowned in the furious current, they agreed upon a signal. At the moment of starting, Gaston would put a light in his window at Clameran, and in fifteen minutes he would be at his idol’s feet.
+What were the projects and hopes of the lovers? Alas! they projected nothing, they hoped for nothing.
+Blindly, thoughtlessly, almost fearlessly, they abandoned themselves to the dangerous happiness of a daily rendezvous; regardless of the storm that must erelong burst over their devoted heads, they revelled in their present bliss.
+Is not every sincere passion thus? Passion subsists upon itself and in itself; and the very things which ought to extinguish it, absence and obstacles, only make it burn more fiercely. It is exclusive and undisturbed; reflects neither of the past nor of the future; excepting the present, it sees and cares for nothing.
+Moreover, Valentine and Gaston believed everyone ignorant of their secret.
+They had always been so cautious! they had kept such strict watch! They had flattered themselves that their conduct had been a masterpiece of dissimulation and prudence.
+Valentine had fixed upon the hour when she was certain her mother would not miss her. Gaston had never confided to anyone, not even to his brother Louis. They never breathed each other’s name. They denied themselves a last sweet word, a last kiss, when they felt it would be more safe.
+Poor blind lovers! As if anything could be concealed from the idle curiosity of country gossips; from the slanderous and ever-watchful enemies who are incessantly on the lookout for some new bit of tittle-tattle, good or bad, which they improve upon, and eagerly spread far and near.
+They believed their secret well kept, whereas it had long since been made public; the story of their love, the particulars of their rendezvous, were topics of conversation throughout the neighborhood.
+Sometimes, at dusk, they would see a bark gliding along the water, near the shore, and would say to each other:
+“It is a belated fisherman, returning home.”
+They were mistaken.
+
+===Chinese===
+
+船上坐的是心怀恶意的探子；他们庆幸自己撞破了这对恋人，赶着去把此行的收获四处播报，还添上一千句编造的话。
+一个阴沉的十一月的夜晚，加斯东终于看清了自己的处境。连日大雨，罗讷河暴涨，随时可能泛滥。想游过这股狂涛，无异于试探上帝。于是加斯东前往塔拉斯孔，打算从那里过桥，再沿河岸走到拉韦尔伯里惯常相会的地点。瓦朗蒂娜等他十一点到。
+加斯东每逢去塔拉斯孔，都在住在那里的一个亲戚家用饭；可这一次，一种奇怪的厄运引他随一位朋友进了“三皇旅馆”。
+饭后，他们没有去惯常的西蒙咖啡馆，而是去了集市广场上的那家小咖啡馆——赶集的日子就在那广场上。
+小小的店堂里坐满了年轻人。加斯东和朋友叫了一瓶啤酒，打起台球来。
+打了没多久，屋子另一头一伙人爆出的一阵阵笑声，引走了加斯东的注意。
+从这一刻起，那笑个不停的动静——显然笑的是他——搅得他心神不宁，把球胡乱撞得四处乱滚。他的朋友看不下去了，对他说：
+“怎么了？最简单的球你都打不进了。”
+“没什么。”
+球又打了一会儿，加斯东忽然脸色惨白，撂下球杆，大步走向屋子另一头一张桌子：桌边坐着五个年轻人，边喝葡萄酒边玩多米诺。
+他对其中年纪最大的一个开了口。那人二十六岁，相貌英俊，目光凶狠，留着浓重的黑髭，名叫儒勒·拉泽。
+“你敢不敢，”他压着怒火、声音發颤地说，“把你刚才那句话再说一遍！”
+“当然敢再说，”拉泽不动声色地说，“我说过，现在我再说一遍：贵族家的小姐不比工匠家的小姐强到哪里去；爵位姓氏并不总是同贞洁配套。”
+“你点了名字！”
+拉泽从椅子上站起来，仿佛知道自己的回答会把加斯东激怒、动口会变成动手。
+“点过，”他带着无礼的微笑说，“我点的是拉韦尔伯里那位漂亮小仙女的名字。”
+
+===Original===
+
+The boat contained malicious spies, who delighted in having discovered them, and hastened to report, with a thousand false additions, the result of their expedition.
+One dreary November evening, Gaston was awakened to the true state of affairs. The Rhone was so swollen by heavy rains that an inundation was daily expected. To attempt to swim across this impetuous torrent, would be tempting God. Therefore Gaston went to Tarascon, intending to cross the bridge there, and walk along the bank to the usual place of meeting at La Verberie. Valentine expected him at eleven o’clock.
+Whenever Gaston went to Tarascon, he dined with a relative living there; but on this occasion a strange fatality led him to accompany a friend to the hotel of the “Three Emperors.”
+After dinner, they went not to the Café Simon, their usual resort, but to the little café in the marketplace, where the fairs were held.
+The small dining-hall was filled with young men. Gaston and his friend called for a bottle of beer, and began to play billiards.
+After they had been playing a short time, Gaston’s attention was attracted by peals of laughter from a party at the other end of the room.
+From this moment, preoccupied by this continued laughter, of which he was evidently the subject, he knocked the balls carelessly in every direction. His conduct surprised his friend, who said to him:
+“What is the matter? You are missing the simplest shots.”
+“It is nothing.”
+The game went on a while longer, when Gaston suddenly turned as white as a sheet, and, throwing down his cue, strode toward the table which was occupied by five young men, playing dominoes and drinking wine.
+He addressed the eldest of the group, a handsome man of twenty-six, with fierce-looking eyes, and a heavy black mustache, named Jules Lazet.
+“Repeat, if you dare,” he said, in a voice trembling with passion, “the remark you just now made!”
+“I certainly will repeat it,” said Lazet, calmly. “I said, and I say it again, that a nobleman’s daughter is no better than a mechanic’s daughter; that virtue does not always accompany a titled name.”
+“You mentioned a particular name!”
+Lazet rose from his chair as if he knew his answer would exasperate Gaston, and that from words they would come to blows.
+“I did,” he said, with an insolent smile: “I mentioned the name of the pretty little fairy of La Verberie.”
+
+===Chinese===
+
+满堂喝咖啡的人，连两位正在用饭的行商，都站起来围住了这两个年轻人。
+加斯东走向拉泽时迎接他的那些挑衅的目光、那些低语——不如说怒吼——向他证明：他被敌人包围了。
+老侯爵的刻薄嘴舌结出了果子。在普罗旺斯人中间，怨毒發酵得又快又猛。
+加斯东·德·克拉默朗不是退让的人，哪怕对手不是十五二十个，而是一百个。
+“只有懦夫，”他用清亮的声音说——四下的寂静使这声音近乎惊人，“只有卑鄙的懦夫，才会无耻到诽谤一个既无父亲、又无兄弟捍卫其名誉的少女。”
+“她是没有父亲兄弟，”拉泽讥笑道，“她有情夫，也就够了。”
+“她的情夫”这句侮辱的话使加斯东怒不可遏；他一记耳光狠狠抽在拉泽脸上。
+咖啡馆里的人同时发出一声惊呼。拉泽的暴烈性子、赫拉克勒斯般的膂力和亡命的胆量，人人皆知。他隔着桌子一跃而过，掐住加斯东的喉咙。于是一片大乱。克拉默朗的朋友想上前相助，被台球杆打倒，又挨了脚，滚到一张桌子底下。
+加斯东同拉泽一样强壮矫健，两人扭斗了几分钟，不分胜负。
+拉泽为人与其胆量一样光明磊落，不肯要朋友帮忙。他不停喊着：
+“都闪开！让我自己打完！”
+可其他人已经杀红了眼，不肯袖手旁观。
+“拿床被子来！”有人喊，“拿被子来叫小侯爵跳一跳！”
+五六个年轻人扑向加斯东，把他同拉泽分开。有的想把他按倒，有的想绊他。
+他绝望地拼死自卫，在疯狂的挣扎中迸出一种他自己都不曾自知的力气。他左右开弓，一面痛骂对手们以十二对一。
+他正设法绕到台球桌边、好靠近房门，眼看就要成功，忽然爆出一声欢呼：
+“被子来了！被子来了！”
+“把他裹进被子里去，俏仙女的小情人！”
+加斯东听见了这些喊声。
+
+===Original===
+
+All the coffee-drinkers, and even two travelling agents who were dining in the café, rose and surrounded the two young men.
+The provoking looks, the murmurs, or rather shouts, which welcomed him as he walked up to Lazet, proved to Gaston that he was surrounded by enemies.
+The wickedness and evil tongue of the old marquis were bearing their fruit. Rancor ferments quickly and fiercely among the people of Provence.
+Gaston de Clameran was not a man to yield, even if his foes were a hundred, instead of fifteen or twenty.
+“No one but a coward,” he said, in a clear, ringing voice, which the pervading silence rendered almost startling, “no one but a contemptible coward would be infamous enough to calumniate a young girl who has neither father nor brother to defend her honor.”
+“If she has no father or brother,” sneered Lazet, “she has her lovers, and that suffices.”
+The insulting words, “her lovers,” enraged Gaston beyond control; he slapped Lazet violently in the face.
+Everyone in the café simultaneously uttered a cry of terror. Lazet’s violence of character, his herculean strength and undaunted courage, were well known. He sprang across the table between them, and seized Gaston by the throat. Then arose a scene of excitement and confusion. Clameran’s friend, attempting to assist him, was knocked down with billiard-cues, and kicked under a table.
+Equally strong and agile, Gaston and Lazet struggled for some minutes without either gaining an advantage.
+Lazet, as loyal as he was courageous, would not accept assistance from his friends. He continually called out:
+“Keep away; let me fight it out alone!”
+But the others were too excited to remain inactive spectators of the scene.
+“A quilt!” cried one of them, “a quilt to make the marquis jump!”
+Five or six young men now rushed upon Gaston, and separated him from Lazet. Some tried to throw him down, others to trip him up.
+He defended himself with the energy of despair, exhibiting in his furious struggles a strength of which he himself had not been conscious. He struck right and left as he showered fierce epithets upon his adversaries for being twelve against one.
+He was endeavoring to get around the billiard-table so as to be near the door, and had almost succeeded, when an exultant cry arose:
+“Here is the quilt! the quilt!” they cried.
+“Put him in the quilt, the pretty fairy’s lover!”
+Gaston heard these cries.
+
+===Chinese===
+
+他眼看自己就要被制伏，就要在这群狂怒的人手里受一场下流的羞辱。
+他灵巧地一挣，挣脱了抓住他的那三个人，又把第四个人打翻在地。
+他两臂自由了；可所有的敌人又扑了上来。
+于是他仿佛疯了，一把抓起桌上一把刀——那两个行商用饭的桌上放着的——朝第一个扑上来的人当胸刺去。
+这个不幸的人正是儒勒·拉泽。他倒在了地上。
+一秒钟死一般的惊愕。
+随后四五个年轻人抢上前去扶拉泽。老板娘绞着手乱转，吓得尖叫。有些动手的人冲到街上大喊：“杀人了！杀人了！”
+其余的人再一次扑向加斯东，喊着“偿命！打死他！”
+他知道自己完了。敌人们抓起手边的一切器物，他身上挨了几处伤。他跳上台球桌，猛地一纵，破窗而出，撞碎了咖啡馆的大玻璃窗。碎玻璃和木碴划得他血肉模糊，可他自由了。
+加斯东逃脱了，但还没有得救。他那亡命的一跳惊呆了众人，一时竟愣住；等他们回过神来，立刻追了出去。
+天气恶劣，地面湿滑泥泞，浓黑的云向西翻滚；夜倒不算黑。
+加斯东借着树一棵一棵地奔逃，不断转弯，随时眼看要被抓住围住，心里盘算着该往哪里去。
+最后他拿定主意：只要可能，就回克拉默朗。
+他以难以置信的速度斜穿过集市广场，直奔那道护着塔拉斯孔谷地不受洪灾的堤岸。
+不幸的是，冲到堤岸——堤上种着秀丽的树木，是普罗旺斯最美的一条散步道——加斯东忘了入口处拦着一道带三级台阶的栅门，专给步行道设的那种栅门；他一头撞上去，被弹了回来，摔得不轻。
+他一跃而起；可追兵已经压到。
+这一回，休想有人饶他了。
+
+===Original===
+
+He saw himself overcome, and suffering an ignoble outrage at the hands of these enraged men.
+By a dexterous movement he extricated himself from the grasp of the three who were holding him, and felled a fourth to the ground.
+His arms were free; but all his enemies returned to the charge.
+Then he seemed to lose his head, and, seizing a knife which lay on the table where the travelling agents had been dining, he plunged it into the breast of the first man who rushed upon him.
+This unfortunate man was Jules Lazet. He dropped to the ground.
+There was a second of silent stupor.
+Then four or five of the young men rushed forward to raise Lazet. The landlady ran about wringing her hands, and screaming with fright. Some of the assailants rushed into the street shouting, “Murder! Murder!”
+The others once more turned upon Gaston with cries of “Vengeance! kill him!”
+He saw that he was lost. His enemies had seized the first objects they could lay their hands upon, and he received several wounds. He jumped upon the billiard-table, and, making a rapid spring, dashed through the large glass window of the café. He was fearfully cut by the broken glass and splinters, but he was free.
+Gaston had escaped, but he was not yet saved. Astonished and disconcerted at his desperate feat, the crowd for a moment were stupefied; but, recovering their presence of mind, they started in pursuit of him.
+The weather was bad, the ground wet and muddy, and heavy black clouds were rolling westward; but the night was not dark.
+Gaston ran on from tree to tree, making frequent turnings, every moment on the point of being seized and surrounded, and asking himself what course he should take.
+Finally he determined, if possible, to regain Clameran.
+With incredible rapidity he darted diagonally across the fairground, in the direction of the levee which protected the valley of Tarascon from inundations.
+Unfortunately, upon reaching this levee, planted with magnificent trees which made it one of the most charming walks of Provence, Gaston forgot that the entrance was closed by a gate with three steps, such as are always placed before walks intended for foot-passengers, and rushed against it with such violence that he was thrown back and badly bruised.
+He quickly sprang up; but his pursuers were upon him.
+This time he could expect no mercy.
+
+===Chinese===
+
+他眼看自己就要被制伏，就要在这群狂怒的人手里受一场下流的羞辱。
+他灵巧地一挣，挣脱了抓住他的那三个人，又把第四个人打翻在地。
+他两臂自由了；可所有的敌人又扑了上来。
+于是他仿佛疯了，一把抓起桌上一把刀——那两个行商用饭的桌上放着的——朝第一个扑上来的人当胸刺去。
+这个不幸的人正是儒勒·拉泽。他倒在了地上。
+一秒钟死一般的惊愕。
+随后四五个年轻人抢上前去扶拉泽。老板娘绞着手乱转，吓得尖叫。有些动手的人冲到街上大喊：“杀人了！杀人了！”
+其余的人再一次扑向加斯东，喊着“偿命！打死他！”
+他知道自己完了。敌人们抓起手边的一切器物，他身上挨了几处伤。他跳上台球桌，猛地一纵，撞碎了咖啡馆的大玻璃窗破窗而出。碎玻璃和木碴划得他血肉模糊，可他自由了。
+加斯东逃脱了，但还没有得救。他那亡命的一跳惊呆了众人，一时竟愣住；等他们回过神来，立刻追了出去。
+天气恶劣，地面湿滑泥泞，浓黑的云向西翻滚；夜倒不算黑。
+加斯东借着树一棵一棵地奔逃，不断转弯，随时眼看要被抓住围住，心里盘算着该往哪里去。
+最后他拿定主意：只要可能，就回克拉默朗。
+他以难以置信的速度斜穿过集市广场，直奔那道护着塔拉斯孔谷地不受洪灾的堤岸。
+不幸的是，冲到堤岸——堤上种着秀丽的树木，是普罗旺斯最美的一条散步道——加斯东忘了入口处拦着一道带三级台阶的栅门，专给步行道设的那种栅门；他一头撞上去，被弹了回来，摔得不轻。
+他一跃而起；可追兵已经压到。
+这一回，休想有人饶他了。
+
+===Original===
+
+The infuriated men at his heels yelled that fearful cry which in the evil days of lawless bloodshed had often echoed in that valley: “In the Rhone with him! In the Rhone with the marquis!”
+His reason had abandoned him; he no longer knew what he did. His forehead was cut, and the blood trickled from the wound into his eyes, and blinded him.
+He must escape, or die in the attempt.
+He had tightly clasped the bloody knife with which he had stabbed Lazet. He struck his nearest foe; the man fell to the ground with a heavy groan.
+A second blow gained him a moment’s respite, which gave him time to open the gate and rush along the levee.
+Two men were kneeling over their wounded companion, and five others resumed the pursuit.
+But Gaston flew fast, for the horror of his situation tripled his energy; excitement deadened the pain of his wounds; with elbows held tight to his sides, and holding his breath, he went along at such a speed that he soon distanced his pursuers; the noise of their feet became gradually more indistinct, and finally ceased.
+Gaston ran on for a mile, across fields and over hedges; fences and ditches were leaped without effort and when he knew he was safe from capture he sank down at the foot of a tree to rest.
+This terrible scene had taken place with inconceivable rapidity. Only forty minutes had elapsed since Gaston and his friend entered the café.
+But during this short time how much had happened! These forty minutes had given more cause for sorrow and remorse than the whole of his previous life put together.
+Entering this tavern with head erect and a happy heart, enjoying present existence, and looking forward to a yet better future, he left it ruined; for he was a murderer! Henceforth he would be under a ban﻿—an outcast!
+He had killed a man, and still convulsively held the murderous instrument; he cast it from him with horror.
+He tried to account for the dreadful circumstances which had just taken place; as if it were of any importance to a man lying at the bottom of an abyss to know which stone had slipped, and precipitated him from the summit.
+Still, if he alone had been ruined! But Valentine was dragged down with him: she was disgraced yet more than himself; her reputation was gone. And it was his want of self-command which had cast to the winds this honor, confided to his keeping, and which he held far dearer than his own.
+
+===Chinese===
+
+身后那群狂怒的人发出可怕的吼声——在那目无法纪、流血横行的岁月里，这吼声常在这谷地里回荡：“把他扔进罗讷河！把小侯爵扔进罗讷河！”
+他的理智已经离他而去；他不知道自己在做什么。额头破了，血流进眼睛，糊得他什么也看不见。
+不逃脱，就死在这尝试里。
+他紧紧攥着那把刺过拉泽的、带血的刀。他朝最近的追者劈去；那人一声闷哼栽倒在地。
+第二刀为他争得片刻喘息，他趁势拉开栅门，沿堤狂奔。
+两个人跪在他们受伤的同伴身边，其余五个继续追。
+可加斯东跑得飞快，绝境使他的气力翻了三倍；亢奋压住了伤痛；他双肘紧夹、屏住呼吸，速度之快，不久便把追者甩在身后；他们的脚步声渐渐模糊，终于听不见了。
+加斯东跑出一法里，穿田越篱；篱笆和沟渠一跃而过；确信再无人能追上后，他倒在一棵树下喘息。
+这场骇人的变故，快得难以想象。从加斯东和朋友走进咖啡馆算起，才过了四十分钟。
+可这短短的时间里发生了多少事！这四十分钟给他带来的哀伤与悔恨，比他此前一生的总和还多。
+进这家酒馆时，他昂着头、怀着快乐的心，享受着现在，盼望着更好的将来；出来时，他已经毁了；因为他成了杀人犯！从此他将遭人唾弃——成一个亡命者！
+他杀了人，手里还痉挛地攥着那把凶器；他恐惧地把它抛开。
+他试图理清方才那可怕的一幕究竟怎么回事；仿佛一个跌进深渊底部的人，弄清是哪块石头松动把他从顶峰掀下去，还有什么要紧。
+况且，毁掉的若只是他一个人也罢！可瓦朗蒂娜也被他拖了下去：她蒙受的耻辱比他还重；她的名誉完了。而他这不能自持的一时之怒，把这份托付给他、被他看得比性命还珍贵的名誉，抛到了九霄云外。
+
+===Original===
+
+But he could not remain here bewailing his misfortune. The police must soon be on his track. They would certainly go to the château of Clameran to seek him; and before leaving home, perhaps forever, he wished to say goodbye to his father, and once more press Valentine to his heart.
+He started to walk, but with great pain, for the reaction had come, and his nerves and muscles, so violently strained, had now begun to relax; the intense heat caused by his struggling and fast running was replaced by a cold perspiration, aching limbs, and chattering teeth. His hip and shoulder pained him almost beyond endurance. The cut on his forehead had stopped bleeding, but the coagulated blood around his eyes blinded him.
+After a painful walk he reached his door at ten o’clock.
+The old valet who admitted him started back terrified.
+“Good heavens, monsieur! what is the matter?”
+“Silence!” said Gaston in the brief, compressed tone always inspired by imminent danger, “silence! where is my father?”
+“M. the marquis is in his room with M. Louis. He has had a sudden attack of the gout, and cannot put his foot to the ground; but you, monsieur﻿—”
+Gaston did not stop to listen further. He hurried to his father’s room.
+The old marquis, who was playing backgammon with Louis, dropped his dice-box with a cry of horror, when he looked up and saw his eldest son standing before him covered with blood.
+“What is the matter? what have you been doing, Gaston?”
+“I have come to embrace you for the last time, father, and to ask for assistance to escape abroad.”
+“Do you wish to fly the country?”
+“I must fly, father, and instantly; I am pursued, the police may be here at any moment. I have killed two men.”
+The marquis was so shocked that he forgot the gout, and attempted to rise; a violent twinge made him drop back in his chair.
+“Where? When?” he gasped.
+“At Tarascon, in a café, an hour ago; fifteen men attacked me, and I seized a knife to defend myself.”
+“The old tricks of ’93,” said the marquis. “Did they insult you, Gaston? What was the cause of the attack?”
+“They insulted in my presence the name of a noble young girl.”
+“And you punished the rascals? *Jarnibleu!* You did well. Who ever heard of a gentleman allowing insolent puppies to speak disrespectfully of a lady of quality in his presence? But who was the lady you defended?”
+“Mlle. Valentine de la Verberie.”
+“What!” cried the marquis, “what!
+
+===Chinese===
+
+可他不能待在这里哀叹自己的不幸。警察很快就会追来。他们必定会到克拉默朗堡捉他；在离家——也许是永别——之前，他要向父亲道别，再把瓦朗蒂娜紧搂一次。
+他起身赶路，却痛得厉害：反应来了；先前拼命绷紧的筋肉开始松懈，搏斗与狂奔产生的灼热化作一身冷汗、四肢酸痛、牙齿打颤。他的胯和肩疼得几乎难忍。额头的伤口已不出血，但眼圈周围凝住的血糊住了他的眼睛。
+忍痛走了一段，他于十点钟到家门口。
+开门的老仆吓得直往后退。
+“天哪，先生！出什么事了？”
+“别作声！”加斯东用大难临头时惯有的那种简短紧促的语气说，“别作声！我父亲在哪里？”
+“侯爵先生同路易先生在房里。他痛风突然發作，脚沾不得地；可是您，先生——”
+加斯东没再听下去。他奔向父亲的房间。
+老侯爵正同路易玩双六棋，一抬眼看见长子浑身是血站在面前，惊叫一声，骰子筒掉在了地上。
+“怎么回事？你干了什么，加斯东？”
+“我来最后一次拥抱您，父亲；求您助我逃往国外。”
+“你要逃亡国外？”
+“我必须逃，父亲，而且立刻就走；有人在追我，警察随时会到。我杀了两个人。”
+侯爵震惊得忘了痛风，想站起来；一阵剧痛又把他按回椅子里。
+“在哪里？什么时候？”他喘着气问。
+“在塔拉斯孔，一家咖啡馆，一个钟头以前；十五个人围攻我，我抓起一把刀自卫。”
+“又是九三年的老把戏，”侯爵说，“他们侮辱你了，加斯东？为什么动手？”
+“他们当着我的面侮辱了一位高贵少女的名声。”
+“你惩治了那些无赖？*见鬼！*干得好。绅士岂能容人当面放肆议论一位大家闺秀？你护卫的是哪一位小姐？”
+“瓦朗蒂娜·德·拉韦尔伯里小姐。”
+“什么！”侯爵喊道，“什么！”
+
+===Original===
+
+the daughter of that old witch! Those accursed De la Verberies have always brought misfortune upon us.”
+He certainly abominated the countess; but his respect for her noble blood was greater than his resentment toward her individually, and he added:
+“Nevertheless, Gaston, you did your duty.”
+Meanwhile, the curiosity of St. Jean, the marquis’s old valet, made him venture to open the door, and ask:
+“Did M. the marquis ring?”
+“No, you rascal,” answered M. de Clameran: “you know very well I did not. But, now you are here, be useful. Quickly bring some clothes for M. Gaston, some fresh linen, and some warm water: hasten and dress his wounds.”
+These orders were promptly executed, and Gaston found he was not so badly hurt as he had thought. With the exception of a deep stab in his left shoulder, his wounds were not serious.
+After receiving all the attentions which his condition required, Gaston felt like a new man, ready to brave any peril. His eyes sparkled with renewed energy and excitement.
+The marquis made a sign to the servants to leave the room.
+“Do you still think you ought to leave France?” he asked Gaston.
+“Yes, father.”
+“My brother ought not to hesitate,” interposed Louis: “he will be arrested here, thrown into prison, vilified in court, and﻿—who knows?”
+“We all know well enough that he will be convicted,” grumbled the old marquis. “These are the benefits of the immortal revolution, as it is called. Ah, in my day we three would have taken our swords, jumped on our horses, and, dashing into Tarascon, would soon have﻿—. But those good old days are passed. Today we have to run away.”
+“There is no time to lose,” observed Louis.
+“True,” said the marquis, “but to fly, to go abroad, one must have money; and I have none by me to give him.”
+“Father!”
+“No, I have none. Ah, what a prodigal old fool I have been! If I only had a hundred louis!”
+Then he told Louis to open the secretary, and hand him the money-box.
+The box contained only nine hundred and twenty francs in gold.
+“Nine hundred and twenty francs,” cried the marquis: “it will never do for the eldest son of our house to fly the country with this paltry sum.”
+He sat lost in reflection. Suddenly his brow cleared, and he told Louis to open a secret drawer in the secretary, and bring him a small casket.
+Then the marquis took from his neck a black ribbon, to which was suspended the key of the casket.
+
+===Chinese===
+
+那个老巫婆的女儿！这些可诅咒的德·拉韦尔伯里家的人，从来只会给我们带来灾殃。”
+他固然厌恶伯爵夫人；但他对高贵血统的敬重胜过对她本人的怨恨，便又补了一句：
+“不过，加斯东，你尽了你的本分。”
+这时，侯爵的老仆圣让按捺不住好奇，斗敢推开门问：
+“侯爵先生按铃了吗？”
+“没有，你这坏蛋，”德·克拉默朗先生答道，“你明明知道我没有。不过既然来了，就派上用场。快去给加斯东先生取几件衣裳、干净的内衣，还有温水；赶紧替他包扎伤口。”
+这些吩咐很快办妥；加斯东发现自己伤得并不像想的那么重。除了左肩一处很深的刀伤，其余都不碍事。
+接受了伤情所需的一切照料后，加斯东觉得自己像换了个人，随时敢赴任何险境。他的眼睛重新闪着精力与兴奋的光。
+侯爵示意仆人们退下。
+“你还认为必须离开法国吗？”他问加斯东。
+“是的，父亲。”
+“哥哥不该犹豫，”路易插话道，“他会被堵在这里，关进监狱，在法庭上受尽糟蹋，然后——谁知道呢？”
+“谁都知道，判罪是定了的，”老侯爵咕哝道，“这就是那场所谓不朽的革命的好处。哼，在我们那个年头，咱们爷儿仨拔出剑，跳上马，冲进塔拉斯孔，很快就——。可惜那样的好日子过去了。如今只好逃啦。”
+“一分钟也不能耽误。”路易说。
+“不假，”侯爵说，“可是逃亡、出国，得有钱；我手头一个子儿也拿不出来给他。”
+“父亲！”
+“没有，我没有。唉，我这个败家的老糊涂！哪怕有一百个路易也好啊！”
+说着他叫路易打开写字柜，把银箱递给他。
+箱子里只有九百二十法郎的金币。
+“九百二十法郎，”侯爵喊道，“咱们家的长子带着这点可怜的钱逃亡国外，成什么话！”
+他坐在那里出神。忽然眉头舒展，叫路易打开写字柜里一个暗屉，把一只小首饰匣拿来。
+随后，侯爵从颈上解下一条黑丝带，上面挂着开匣的钥匙。
+
+===Original===
+
+His sons observed with what deep emotion he unlocked it, and slowly took out a necklace, a large cross, several rings, and other pieces of jewelry.
+His countenance assumed a solemn expression.
+“Gaston, my dear son,” he said, “at a time like this your life may depend upon bought assistance; money is power.”
+“I am young, father, and have courage.”
+“Listen to me. The jewels belonged to the marquise, your sainted mother, a noble, holy woman, who is now in heaven watching over us. These jewels have never left me. During my days of misery and want, when I was compelled to earn a livelihood by teaching music in London, I piously treasured them. I never thought of selling them; and to mortgage them, in the hour of direst need, would have seemed to be a sacrilege. But now you must take them, my son, and sell them for twenty thousand livres.”
+“No, father no; I cannot take them!”
+“You must, Gaston. If your mother were on earth, she would tell you to take them, as I do now. I command you to take and use them. The salvation, the honor, of the heir of the house of Clameran, must not be imperilled for want of a little gold.”
+With tearful eyes, Gaston sank on his knees, and, carrying his father’s hand to his lips, said:
+“Thanks, father, thanks! In my heedless, ungrateful presumption I have hitherto misjudged you. I did not know your noble character. Forgive me. I accept; yes, I accept these jewels worn by my dear mother; but I take them as a sacred deposit, confided to my honor, and for which I will some day account to you.”
+In their emotion, the marquis and Gaston forgot the threatened danger. But Louis was not touched by the affecting scene.
+“Time presses,” he said: “you had better hasten.”
+“He is right,” cried the marquis: “go, Gaston, go, my son; and God protect the heir of the Clamerans!”
+Gaston slowly got up and said, with an embarrassed air:
+“Before leaving you, my father, I must fulfil a sacred duty. I have not told you everything. I love Valentine, the young girl whose honor I defended this evening.”
+“Oh!” cried the marquis, thunderstruck, “oh, oh!”
+“And I entreat you, father, to ask Mme. de la Verberie for the hand of her daughter. Valentine will gladly join me abroad, and share my exile.”
+Gaston stopped, frightened at the effect of his words. The old marquis had become crimson, or rather purple, as if struck by apoplexy.
+“Preposterous!” he gasped. “Impossible!
+
+===Chinese===
+
+两个儿子看着他满怀深情地打开匣子，慢慢取出一条项链、一个大十字架、几枚戒指，还有别的几件首饰。
+他的面容变得庄重起来。
+“加斯东，我亲爱的儿子，”他说，“在这样的时刻，你的性命可能就系于买得来的援手；钱就是力量。”
+“我年轻，父亲，也有胆量。”
+“听我说。这些首饰是侯爵夫人、你圣洁的母亲——一位高贵圣善、如今在天上守护着我们的女性——的遗物。它们从未离开过我。在我流落伦敦、靠教音乐糊口的苦难岁月里，我虔诚地珍藏着它们。我从没想过卖掉它们；即便在最窘迫的时候拿去典押，我也会觉得是亵渎。可现在你必须拿去，我的孩子，把它们卖两万利弗尔。”
+“不，父亲，不；我不能拿！”
+“你必须拿，加斯东。你母亲若在世上，也会像我这样叫你拿。我命令你收下并用它们。克拉默朗家嗣子的性命与名誉，绝不能因为缺少一点金子而陷于危难。”
+加斯东热泪盈眶，跪倒在地，把父亲的手举到唇边，说：
+“谢谢您，父亲，谢谢！我一向粗心、不知好歹、自以为是，错看了您。我不了解您高贵的胸怀。饶恕我。我收下；是的，我收下这些亲爱的母亲戴过的首饰；但我是把它们当作一件托付给我名誉的神圣寄存物收下的，我终有一天要向您交代。”
+这一场感动，使侯爵和加斯东忘了迫在眉睫的危险。路易却不为这动人的一幕所动。
+“时间紧迫，”他说，“你们还是快点吧。”
+“他说得对，”侯爵喊道，“去吧，加斯东，去吧，我的孩子；愿上帝保佑克拉默朗家的嗣子！”
+加斯东缓缓站起来，神色尴尬地说：
+“在离开您之前，父亲，我必须履行一桩神圣的义务。我还没有把一切都告诉您。我爱瓦朗蒂娜——就是今晚我护卫了她名誉的那位少女。”
+“哦！”侯爵如遭雷击，“哦，哦！”
+“我恳求您，父亲，去向拉韦尔伯里夫人提亲，求她把女儿许给我。瓦朗蒂娜会欣然来国外同我团聚，分担我的流亡。”
+加斯东停住了，被这番话的效果吓了一跳。老侯爵涨得通红，简直是发紫，像中了风。
+“荒唐！”他喘着气说，“不可能！
+
+===Original===
+
+Perfect folly!”
+“I love her, father, and have promised her never to marry another.”
+“Then always remain a bachelor.”
+“I shall marry her!” cried Gaston, excitedly. “I shall marry her because I have sworn I would, and I will not be so base as to desert her.”
+“Nonsense!”
+“I tell you, Mlle. de la Verberie must and shall be my wife. It is too late for me to draw back. Even if I no longer loved her, I would still marry her, because she has given herself to me; because, can’t you understand﻿—what was said at the café tonight was true: I have but one way of repairing the wrong I have done Valentine﻿—by marrying her.”
+Gaston’s confession, forced from him by circumstances, produced a very different impression from that which he had expected. The enraged marquis instantly became cool, and his mind seemed relieved of an immense weight. A wicked joy sparkled in his eyes, as he replied:
+“Ah, ha! she yielded to your entreaties, did she? *Jarnibleu!* I am delighted. I congratulate you, Gaston: they say she is a pretty little fool.”
+“Monsieur,” interrupted Gaston, indignantly; “I have told you that I love her, and have promised to marry her. You seem to forget.”
+“Ta, ta ta!” cried the marquis, “your scruples are absurd. You know full well that her great-grandfather led our great-grandmother astray. Now we are quits! I am delighted at the retaliation, for the old witch’s sake.”
+“I swear by the memory of my mother, that Valentine shall be my wife!”
+“Do you dare assume that tone toward me?” cried the exasperated marquis. “Never, understand me clearly; never will I give my consent. You know how dear to me is the honor of our house. Well, I would rather see you tried for murder, and even chained to the galleys, than married to this worthless jade!”
+This last word was too much for Gaston.
+“Then your wish shall be gratified, monsieur. I will remain here, and be arrested. I care not what becomes of me! What is life to me without the hope of Valentine? Take back these jewels: they are useless now.”
+A terrible scene would have taken place between the father and son, had they not been interrupted by a domestic who rushed into the room, and excitedly cried:
+“The gendarmes! here are the gendarmes!”
+At this news the old marquis started up, and seemed to forget his gout, which had yielded to more violent emotions.
+“Gendarmes!” he cried, “in my house at Clameran!
+
+===Chinese===
+
+糊涂透顶！”
+“我爱她，父亲；我向她保证过，此生非她不娶。”
+“那你就打一辈子光棍。”
+“我一定要娶她！”加斯东激动地喊道，“我一定要娶她，因为我发过誓；我不会卑劣到抛弃她。”
+“胡说！”
+“我告诉您，德·拉韦尔伯里小姐必须、也一定会成为我的妻子。我已经无法回头了。就算我不再爱她，我也要娶她；因为她已经把她自己给了我；因为您难道不明白——今晚咖啡馆里说的话是真的：我只有一条路偿还我对瓦朗蒂娜的亏欠——娶她。”
+加斯东被情势逼出来的这番坦白，收到的效果同他预想的完全不同。暴怒的侯爵霎时冷静下来，心里仿佛卸下了一副千斤担。他眼里闪着一种邪恶的欢喜，答道：
+“啊哈！她经不住你的恳求，是吗？*见鬼！*我高兴极了。我恭喜你，加斯东：人家都说她是个漂亮的小傻瓜呢。”
+“先生，”加斯东愤然打断他，“我对您说过，我爱她，并且答应娶她。您似乎忘了。”
+“呔，呔呔！”侯爵喊道，“你这套顾忌荒唐透顶。你明知道她们的曾祖父拐骗了咱们的曾祖母。这下咱们两清了！我为老巫婆的缘故，为这场报复高兴。”
+“我以亡母的名义起誓，瓦朗蒂娜将成为我的妻子！”
+“你竟敢用这种口气对我说话？”被激怒的侯爵喊道，“绝不——你给我听清楚——绝不同意。你知道我们家的名誉在我心里的分量。哼，我宁可看你上杀人案的法庭，宁可看你锁上苦役船，也不准你娶那个贱货！”
+最后这个词让加斯东忍无可忍。
+“那您的愿望就要实现了，先生。我留在这里，束手就擒。我管不了自己会怎么样！没有瓦朗蒂娜的希望，性命对我算什么？收回这些首饰吧：它们如今没用了。”
+若不是一个仆人冲进房间、激动地喊叫，父子之间一场可怕的争执在所难免：
+“宪兵！宪兵来了！”
+听到这消息，老侯爵一跃而起，痛风似乎也被更强烈的情绪压下去了。
+“宪兵！”他喊道，“在我的克拉默朗家里！
+
+===Original===
+
+They shall pay dear for their insolence! You will help me, will you not, my men?”
+“Yes, yes,” answered the servants. “Down with the gendarmes! down with them!”
+Fortunately Louis, during all this excitement, preserved his presence of mind.
+“To resist would be folly,” he said. “Even if we repulsed the gendarmes tonight, they would return tomorrow with reinforcements.”
+“Louis is right,” said the marquis, bitterly. “Might is right, as they said in ’93. The gendarmes are all powerful. Do they not even have the impertinence to come up to me while I am hunting, and ask to see my shooting-license?﻿—I, a Clameran, show a license!”
+“Where are they?” asked Louis of the servants.
+“At the outer gate,” answered La Verdure, one of the grooms. “Does not monsieur hear the noise they are making with their sabres?”
+“Then Gaston must escape over the garden wall.”
+“It is guarded, monsieur,” said La Verdure, “and the little gate in the park besides. There seems to be a regiment of them. They are even stationed along the park walls.”
+This was only too true. The rumor of Lazet’s death had spread like wildfire throughout the town of Tarascon, and everybody was in a state of excitement. Not only mounted gendarmes, but a platoon of hussars from the garrison, had been sent in pursuit of the murderer.
+At least twenty young men of Tarascon were volunteer guides to the armed force.
+“Then,” said the marquis, “we are surrounded?”
+“Not a single chance for escape,” groaned St. Jean.
+“We shall see about that, *Jarnibleu!*” cried the marquis. “Ah, we are not the strongest, but we can be the most adroit. Attention! Louis, my son, you and La Verdure go down to the stable, and mount the fastest horses; then as quietly as possible station yourselves, you, Louis, at the park gate, and you, La Verdure, at the outer gate. Upon the signal I shall give you by firing a pistol, let every door be instantly opened, while Louis and Verdure dash through the gates, and make the gendarmes pursue them.”
+“I will make them fly,” said La Verdure.
+“Listen. During this time, Gaston, aided by St. Jean, will scale the park wall, and hasten along the river to the cabin of Pilorel, the fisherman. He is an old sailor of the republic, and devoted to our house. He will take Gaston in his boat; and, when they are once on the Rhone, there is nothing to be feared save the wrath of God. Now go, all of you: fly!”
+
+===Chinese===
+
+他们要为这份无礼付出代价！你们都帮我，肯不肯，伙计们？”
+“肯，肯，”仆人们答道，“打倒宪兵！打倒他们！”
+幸亏路易在这一片慌乱中保持着清醒。
+“抵抗是愚蠢的，”他说，“今晚就算咱们打退了宪兵，明天他们会带着大队人马回来。”
+“路易说得对，”侯爵苦涩地说，“拳头大就是理，九三年他们就这么说。宪兵们一手遮天。我在打猎的时候，他们甚至有胆子跑到我跟前来，查我的持枪证——我，一个克拉默朗家的人，出示持枪证！”
+“他们现在在哪儿？”路易问仆人。
+“在外大门，”马夫拉韦迪尔答道，“先生没听见他们的马刀磕碰的响声吗？”
+“那加斯东只能翻花园的墙走了。”
+“墙下有人守着，先生，”拉韦迪尔说，“园林的小门也有。他们简直有一个团。连园林的围墙沿线都布了岗。”
+这全是实情。拉泽的死讯像野火一样传遍塔拉斯孔全城，人人激愤。派来捉拿凶手的，不仅有骑警宪兵，还有驻军的一队骠骑兵。
+塔拉斯孔至少有二十名青年自愿给这支武装带路。
+“这么说，”侯爵道，“我们被包围了？”
+“一线生机也没有了。”圣让哀叹道。
+“那倒未必，*见鬼！*”侯爵喊道，“啊，咱们力气不如人，可以比他们巧。听令！路易，我的儿，你同拉韦迪尔下马厩去，挑最快的马；然后尽量悄悄地各就各位：你，路易，守园林大门；你，拉韦迪尔，守外大门。我一发手枪为号，你们立刻把所有的门打开，路易和拉韦迪尔冲出大门，把宪兵引去追你们。”
+“我管叫他们飞起来追。”拉韦迪尔说。
+“听着。这段时间里，加斯东由圣让帮着，翻过园林的墙，沿河直奔渔夫皮洛雷尔的棚屋。他是共和时代的老水手，对咱们家忠心耿耿。他会用船载上加斯东；只要上了罗讷河，除了上帝的震怒，什么都不用怕了。好了，都去：快飞！”
+
+===Original===
+
+Left alone with his son, the old man slipped the jewelry into a silk purse, and, handing them once more to Gaston, said, as he stretched out his arms toward him:
+“Come here, my son, and let me embrace you, and bestow my blessing.”
+Gaston hesitated.
+“Come,” insisted the old man in broken tones, “I must embrace you for the last time: I may never see you again. Save yourself, save your name, Gaston, and then﻿—you know how I love you, my son: take back the jewels. Come.”
+For an instant the father and son clung to each other, overpowered by emotion.
+But the continued noise at the gates now reached their ears.
+“We must part!” said M. de Clameran, “go!” And, taking from his desk a little pair of pistols, he handed them to his son, and added, with averted eyes, “You must not be captured alive, Gaston!”
+Gaston did not immediately descend to the park.
+He yearned to see Valentine, and give her one last kiss before leaving France, and determined to persuade Pilorel to stop the boat as they went by the park of La Verberie.
+He hastened to his room, placed the signal in the window so that Valentine might know he was coming, and waited for an answering light.
+“Come, M. Gaston,” entreated old St. Jean, who could not understand the strange conduct. “For God’s sake make haste! your life is at stake!”
+At last he came running down the stairs, and had just reached the vestibule when a pistol-shot, the signal given by the marquis, was heard.
+The loud swinging open of the large gate, the rattling of the sabres of the gendarmes, the furious galloping of many horses, and a chorus of loud shouts and angry oaths, were next heard.
+Leaning against the window, his brow beaded with cold perspiration, the Marquis de Clameran breathlessly awaited the issue of this expedient, upon which depended the life of his eldest son.
+His measures were excellent, and deserved success. As he had ordered, Louis and La Verdure dashed out through the gate, one to the right, the other to the left, each one pursued by a dozen mounted men. Their horses flew like arrows, and kept far ahead of the pursuers.
+Gaston would have been saved, but for the interference of fate; but was it fate, or was it malice?
+Suddenly Louis’s horse stumbled, and fell to the ground with his rider. The gendarmes rode up, and at once recognized the second son of M. de Clameran.
+“This is not the assassin!” they cried.
+
+===Chinese===
+
+屋里只剩下父子二人，老人把首饰装进一只丝绸小袋，再次递给加斯东，朝他伸出双臂，说：
+“过来，我的儿，让我拥抱你，为你祝福。”
+加斯东犹豫着。
+“来呀，”老人声音哽咽地坚持道，“我必须最后一次拥抱你：我可能再也见不到你了。保全你自己，保全你的姓氏，加斯东，然后——你知道我多么爱你，我的孩子：把首饰收下。来。”
+父子俩一时拥作一团，感情不能自已。
+可大门外持续不断的喧闹这时传进了他们的耳朵。
+“必须分手了！”德·克拉默朗先生说，“去吧！”他从书桌上取出一对小手枪，递给儿子，又移开目光添了一句，“你不能活着落到他们手里，加斯东！”
+加斯东没有立刻下园林去。
+他渴望见瓦朗蒂娜一面，在离开法国之前最后吻她一次，便打定主意劝皮洛雷尔把船停在拉韦尔伯里的园林边。
+他急忙回房，把信号灯放到窗口，好让瓦朗蒂娜知道他要来，然后等对岸回应的灯光。
+“来吧，加斯东先生，”老圣让央求道，他实在不懂这种反常的举动，“看在上帝份上快点！性命交关啊！”
+他终于跑下楼梯，刚到前厅，就听见了侯爵发出的信号——一声手枪响。
+接着传来大门哐当荡开的声音、宪兵马刀的磕碰声、群马的疾驰，以及一片高喊怒骂的大合唱。
+德·克拉默朗侯爵倚着窗口，额上沁着冷汗，屏息等候这条计策的结果——长子的性命就系于此。
+他的部署周密之至，理应成功。果然不出所命：路易和拉韦迪尔冲出大门，一个向右，一个向左，各有一打骑手追去。他们的马飞驰如箭，把追兵远远甩在后面。
+加斯东本可以得救的，若不是命运插手；可那是命运，还是恶意？
+忽然，路易的马一个趔趄，连人带马栽倒在地。宪兵们围上去，立刻认出这是德·克拉默朗先生的二儿子。
+“这不是凶手！”他们喊道。
+
+===Original===
+
+“Let us hurry back, else he will escape!”
+They returned just in time to see, by the uncertain light of the moon peeping from behind a cloud, Gaston climbing the garden wall.
+“There is our man!” exclaimed the corporal. “Keep your eyes open, and gallop after him!”
+They spurred their horses, and hastened to the spot where Gaston had jumped from the wall.
+On a wooded piece of ground, even if it be hilly, an agile man, if he preserves his presence of mind, can escape a number of horsemen. The ground on this side of the park was favorable to Gaston. He found himself in an immense madder-field; and, as is well known, as this valuable root must remain in the ground three years, the furrows are necessarily ploughed very deep. Horses cannot even walk over its uneven surface; indeed, they can scarcely stand steadily upon it.
+This circumstance brought the gendarmes to a dead halt.
+Four rash hussars ventured in the field, but they and their beasts were soon rolling between hillocks.
+Jumping from ridge to ridge, Gaston soon reached a large field, freshly ploughed, and planted with young chestnuts.
+As his chances of escape increased, the excitement grew more intense. The pursuers urged each other on, and called out to head him off, every time they saw Gaston run from one clump of trees to another.
+Being familiar with the country, young De Clameran was confident of eluding his pursuers. He knew that the next field was a thistle-field, and was separated from the chestnut by a long, deep ditch.
+He resolved to jump into this ditch, run along the bottom, and climb out at the farther end, while they were looking for him among the trees.
+But he had forgotten the swelling of the river. Upon reaching the ditch, he found it full of water.
+Discouraged but not disconcerted, he was about to jump across, when three horsemen appeared on the opposite side.
+They were gendarmes who had ridden around the madder-field and chestnut-trees, knowing they could easily catch him on the level ground of the thistle-field.
+At the sight of these three men, Gaston stood perplexed.
+He should certainly be captured if he attempted to run through the field, at the end of which he could see the cabin of Pilorel the ferryman.
+To retrace his steps would be surrendering to the hussars.
+
+===Chinese===
+
+“快回去，不然他要跑了！”
+他们赶回得正及时：借着从云后探出的一弯残月的微光，看见加斯东正在攀花园的墙。
+“人在那儿！”下士喊道，“睁大眼睛，拍马追！”
+他们策马疾驰，赶往加斯东跳墙落地的所在。
+在一片林地里，哪怕地形起伏，一个机敏的人只要沉得住气，是甩得掉一群骑兵的。园林这一侧的地势对加斯东有利。他置身于一片一望无际的茜草田；众所周知，这种贵重的根须要在地里长足三年，垄沟因此犁得极深。马匹在这种坑洼不平的地面上连走都走不了；说实在的，站都站不稳。
+这一下，宪兵们只得死死勒住马。
+四个冒失的骠骑兵闯进田里，很快连人带马在土垄间滚作一团。
+加斯东从一道垄跳到另一道垄，不久便跑进一大片新翻的、栽着幼栗树的田地。
+眼看逃生有望，追兵愈发疯狂。他们互相打气，一看见加斯东从一丛树跑到另一丛，就高喊堵截。
+小德·克拉默朗熟于此地，自信能甩脱追兵。他知道下一块田是蓟田，与栗树之间隔着一条又长又深的沟。
+他打算跳进沟里，沿沟底跑，从另一头爬出去，趁他们在树丛里找他的工夫脱身。
+可他忘了河水暴涨。跑到沟边，发现沟里灌满了水。
+他沮丧而不慌乱，正要一跃而过，对面出现了三个骑马的人。
+那是绕过茜草田和栗树赶来的宪兵——他们知道，在蓟田的平地上轻易就能截住他。
+一见这三个人，加斯东怔住了。
+硬穿蓟田，必被生擒——田尽头已望得见船夫皮洛雷尔的棚屋。
+退回去，等于向骠骑兵投降。
+
+===Original===
+
+At a little distance on his right was a forest, but he was separated from it by a road upon which he heard the sound of approaching horses. He would certainly be caught there.
+Foes in front of him, foes behind him, foes on the right of him! What was on his left?
+On his left was the surging, foaming river.
+What hope was left? The circle of which he was the centre was fast narrowing.
+Must he, then, fall back upon suicide? Here in an open field, tracked by police like a wild beast, must he blow his brains out? What a death for a De Clameran!
+No! He would seize the one chance of salvation left him: a forlorn, desperate, perilous chance, but still a chance﻿—the river.
+Holding a pistol in either hand, he ran and leaped upon the edge of a little promontory, projecting three yards into the Rhone.
+This cape of refuge was formed by the immense trunk of a fallen tree.
+The tree swayed and cracked fearfully under Gaston’s weight, as he stood on the extreme end, and looked around upon his pursuers; there were fifteen of them, some on the right, some on the left, all uttering cries of joy.
+“Do you surrender?” called out the corporal.
+Gaston did not answer; he was weighing his chances. He was above the park of La Verberie; would he be able to swim there, granting that he was not swept away and drowned the instant he plunged into the angry torrent before him?
+He pictured Valentine, at this very moment, watching, waiting, and praying for him on the other shore.
+“For the last time I command you to surrender!” cried the corporal.
+The unfortunate man did not hear; he was deafened by the waters which were roaring and rushing around him.
+In a supreme moment like this, with his foot upon the threshold of another world, a man sees his past life rise before him, and seldom does he find cause for self-approval.
+Although death stared him in the face, Gaston calmly considered which would be the best spot to plunge into, and commended his soul to God.
+“He will stand there until we go after him,” said a gendarme: “so we might as well advance.”
+Gaston had finished his prayer.
+He flung his pistols in the direction of the gendarmes: he was ready.
+He made the sign of the cross, then, with outstretched arms, dashed head foremost into the Rhone.
+The violence of his spring detached the few remaining roots of the old tree; it oscillated a moment, whirled over, and then drifted away.
+
+===Chinese===
+
+右边不远有一片树林，可隔着一条路，路上已传来渐近的马蹄声；往那边去，准被抓住。
+前有敌，后有敌，右有敌！左边是什么？
+左边，是翻腾咆哮的大河。
+还有什么指望？包围圈正以他为圆心飞快收拢。
+那么，就只剩自尽一途吗？在这片旷野上，像野兽一样被警察追得走投无路，就自己崩了自己的脑袋？这对一个德·克拉默朗家的人来说，算怎样一种死法！
+不！他要抓住仅剩的那一线生机：一线孤注一掷、凶险万端的生机，但终究是生机——大河。
+他双手各握一支手枪，飞跑着跃上一道小小的岬角——那是一株倒下的巨树探入罗讷河三码的躯干。
+加斯东站在树干的最末端环视追兵，巨树在他的重量下可怕地摇晃、咯咯作响；追兵有十五个，有的在右，有的在左，全都发出欢呼。
+“你投降吗？”下士喊道。
+加斯东没有回答；他在掂量自己的机会。他此刻正在拉韦尔伯里园林的上游；就算不至于一扎进眼前狂怒的激流就立刻被卷走淹死，他能游到对岸吗？
+他想象着此刻的瓦朗蒂娜：正在对岸守望、等待、为他祈祷。
+“我最后一次命令你投降！”下士喊道。
+不幸的人没有听见；他已被身边咆哮奔涌的水声震聋了。
+在这样的危急关头，一脚踏上另一个世界的门槛，人一生的事会浮现在眼前；而能心安理得的，向来寥寥。
+虽然死亡就在眼前，加斯东仍冷静地考量着从哪里入水最好，并把灵魂交托给上帝。
+“咱们不去逮他，他就会一直站在那儿，”一个宪兵说，“那咱们还是上吧。”
+加斯东祈祷完了。
+他把手枪朝宪兵们奋力掷去：他准备好了。
+他画了个十字，随即张开双臂，一头扎进罗讷河。
+他猛力一纵，震落了老树残存的几条根；树干晃了一晃，翻了个身，随波漂走了。
+
+===Original===
+
+The spectators uttered a cry of horror and pity; anger seemed to have deserted them in their turn.
+“That is an end of him,” muttered one of the gendarmes. “It is useless for one to fight against the Rhone; his body will be picked up at Arles tomorrow.”
+The hussars seemed really remorseful at the tragic fate of the brave, handsome young man, whom a moment before they had pursued with so much bitter zeal. They admired his spirited resistance, his courage, and especially his resignation, his resolution to die.
+True French soldiers, their sympathies were now all upon the side of the vanquished, and every man of them would have done all in his power to assist in saving the drowning man, and aiding his escape.
+“An ugly piece of work!” grumbled the old quartermaster who had command of the hussars.
+“*Bast!*” exclaimed the philosophic corporal, “the Rhone is no worse than the court of assizes: the result would be the same. Right about, men; march! The thing that troubles me is the idea of that poor old man waiting to hear his son’s fate. I would not be the one to tell him what has happened. March!”
+
+===Chinese===
+
+围观的人发出一声惊骇与惋惜的呼喊；轮到他们怒气全消了。
+“他这下完了，”一个宪兵咕哝道，“人跟罗讷河斗是白搭；明天他的尸首会在阿尔勒捞上来。”
+骠骑兵们面对这位勇敢英俊的青年的悲惨结局，似乎真有些悔愧——方才他们还那样拼命地追他。他们钦佩他的顽强抵抗、他的胆气，尤其是他的听天由命、他的求死之心。
+不愧是法兰西的士兵，他们的同情此刻全到了落败者一边；他们人人都会竭尽全力去救这个溺水的人、帮他脱身。
+“这活儿干得糟心！”统领骠骑兵的老军需官嘟囔道。
+“*呸！*”那位达观的下士说，“罗讷河不比巡回法庭差到哪里去：结局反正一样。向后转，弟兄们，开步走！我心里放不下的，是想到那可怜的老人还在等儿子的消息。这消息我可不愿意去报。开步走！”
 
 ## XIII / 十三
 ===Original===
@@ -8095,813 +7398,6 @@ Poor, deluded woman! Misfortune is a visitor who sometimes delays his visits, bu
 她若知道他在哪里就好了：她若敢去打听就好了！可是她怕。
 有时她又惦记加斯东的首饰，总怕藏首饰的地方被人发现。转念又想：“我还是安心吧；厄运已经把我忘掉了。”
 可怜的、执迷不悟的女人啊！厄运这位客人，有时来得迟些，可终究是要上门的。
-
-## XIX / 十九
-===Original===
-
-Faithful to the programme laid down by his accomplice, while Louis watched at Oloron, Raoul remained in Paris with the purpose of recovering the confidence and affection of Mme. Fauvel, and of lulling any suspicions which might arise in her breast.
-The task was difficult, but not impossible.
-Mme. Fauvel had been distressed by Raoul’s wild extravagance, but had never ceased to love him.
-Whatever faults he had committed, whatever future follies he might indulge in, he would always remain her best-loved child, her firstborn, the living image of her noble, handsome Gaston, the lover of her youth.
-She adored her two sons, Lucien and Abel; but she could not overcome an indulgent weakness for the unfortunate child, torn from her arms the day of his birth, abandoned to the mercies of hired strangers, and for twenty years deprived of home influences and a mother’s love.
-She blamed herself for Raoul’s misconduct, and accepted the responsibility of his sins, saying to herself, “It is my fault. But for me, he would not have been exposed to the temptations of the world.”
-Knowing these to be her sentiments, Raoul did not hesitate to take advantage of them.
-Never were more irresistible fascinations employed for the accomplishment of a wicked object. Beneath an air of innocent frankness, this precocious scoundrel concealed wonderful astuteness and penetration. He could at will adorn himself with the confiding artlessness of youth, so that angels might have yielded to the soft look of his large dark eyes. There were few women living who could have resisted the thrilling tones of his sympathetic voice.
-During the month of Louis’s absence, Mme. Fauvel was in a state of comparative happiness.
-Never had this mother and wife﻿—this pure, innocent woman, in spite of her first and only fault﻿—enjoyed such tranquillity. She felt as one under the influence of enchantment, while revelling in the sunshine of filial love, which almost bore the character of a lover’s passion; for Raoul’s devotion was ardent and constant, his manner so tender and winning, that anyone would have taken him for Mme. Fauvel’s suitor.
-As she was still at her country-seat, and M. Fauvel went into the city every morning at nine o’clock, and did not return till six, she had the whole of her time to devote to Raoul.
-
-===Chinese===
-
-拉乌尔谨遵同伙定下的方案：路易在奥洛龙（Oloron）守望期间，他留在巴黎，一心要重新赢得佛维尔太太的信任和疼爱，消解她心头可能泛起的一切疑心。
-这差事难，却不是办不到。
-拉乌尔的荒唐挥霍让佛维尔太太痛心，可她对他的爱从未断过。
-无论他犯下什么过错，无论他将来还要怎样胡闹，他永远是她最心疼的孩子，她的头生子，她那高贵英俊的加斯东（Gaston）——她青春时代的爱人——的活画像。
-她疼爱自己的两个儿子吕西安和阿贝尔；可对那个不幸的孩子，她总禁不住一味娇惯——他出生当天就被夺出她的怀抱，丢给拿钱办事的陌生人之手，二十年没有沾过家的熏陶、母亲的爱。
-拉乌尔学坏，她怪自己，把他的罪过揽到自己身上，心里说：“这是我的错。若不是为了我，他也不会经受这世上的种种诱惑。”
-拉乌尔摸准了她的心思，便毫不客气地加以利用。
-为着一个卑鄙的目的，从来没有人使出过比这更叫人抵挡不住的魅力。这个早熟的恶棍，一副天真爽直的神气底下，藏着惊人的狡黠和通透。他随时能给自己披上少年人那种推心置腹的天真，连天使见了他那双温柔的黑眼睛也会心软。世上没有几个女人挡得住他那副善解人意的嗓音。
-路易不在的那一个月，佛维尔太太过得相对说是幸福的。
-这位母亲、这位妻子——这个尽管有过初犯、也是唯一一次过失、却依然纯洁无辜的女人——从来没有享受过这样的安宁。她像中了魔似的，陶醉在儿子的孝爱的阳光里；这份爱几乎带着情人般的热度，因为拉乌尔的殷勤炽热而不间断，他的态度那样温柔讨喜，谁见了都要当他是在向佛维尔太太献殷勤的求婚者。
-她还住乡下宅子里，佛维尔先生每天早上九点进城，六点才回来，她的全部时间都可以用在拉乌尔身上。
-
-===Original===
-
-When she had spent the morning with him at his house in Vésinet, she would often bring him home to dine and spend the evening with her.
-All his past faults were forgiven, or rather the whole blame of them was laid upon Clameran; for, now that he was absent, had not Raoul once more become her noble, generous, affectionate son, the pride and consolation of her life?
-Raoul enjoyed the life he was leading, and took such an interest in the part that he was playing, that his acting was perfect. He possessed the faculty which makes cheats successful, faith in his own impostures. Sometimes he would stop to think whether he was telling the truth, or acting a shameful comedy.
-His success was wonderful. Even Madeleine, the prudent, distrustful Madeleine, without being able to shake off her prejudice against the young adventurer, confessed that perhaps she had been influenced by appearances, and had judged unjustly.
-Raoul not only never asked for money, but even refused it when offered; saying that, now that his uncle was away, his expenses were but trifling.
-Affairs were in this happy state when Louis arrived from Oloron.
-Although now immensely rich, he resolved to make no change in his style of living, but returned to his apartments at the Hotel du Louvre.
-His only outlay was the purchase of a handsome carriage; and this was driven by Manuel, who consented to enter his service, although Gaston had left him a handsome little fortune, more than sufficient to support him comfortably.
-Louis’s dream, the height of his ambition, was to be ranked among the great manufacturers of France.
-He was prouder of being called “iron-founder” than of his marquisate.
-During his adventurous life, he had met with so many titled gamblers and cutthroats, that he no longer believed in the prestige of nobility. It was impossible to distinguish the counterfeit from the genuine. He thought what was so easily imitated was not worth the having.
-Dearly bought experience had taught him that our unromantic century attaches no value to armorial bearings, unless their possessor is rich enough to display them upon a splendid coach.
-One can be a marquis without a marquisate, but it is impossible to be a forge-master without owning ironworks.
-Louis now thirsted for the homage of the world. All the badly digested humiliations of the past weighed upon him.
-
-===Chinese===
-
-上午在韦西内他的家里陪过他之后，她常带他回自己家吃饭、消磨晚上。
-他过去的种种过错都得到了宽恕，或者说，全都记到了克拉默朗头上；因为这家伙既然走了，拉乌尔不是又变回她那个高贵、大方、孝顺的儿子、她一生的骄傲和安慰了吗？
-拉乌尔过得很受用，对他扮演的角色兴味十足，演技因此臻于完美。他有一种使骗子得逞的本事：对自己的骗局深信不疑。有时他也会停下来犯疑：自己是在说着真话呢，还是在演一出无耻的喜剧。
-他大获成功。连玛德莱娜——那个谨慎多疑的玛德莱娜——虽然仍甩不掉对这个年轻冒险家的偏见，也承认自己也许是让表象牵着走了，评判得不公。
-拉乌尔不但从不伸手要钱，人家给他还推辞，说如今叔父不在，他的花销不过区区。
-事情正这样顺遂，路易从奥洛龙回来了。
-他如今虽已豪富，却决意不改变生活方式，仍旧住回卢浮大饭店的套间。
-他唯一的开销是置了一辆漂亮马车；赶车的是曼努埃尔，此人虽然从加斯东那里继承了一小笔可观的家产、足够舒舒服服过日子，还是肯来伺候他。
-路易的梦想、他野心的顶点，是跻身法国大实业家的行列。
-人家叫他“铸铁厂主”，比叫他侯爵他还得意。
-闯荡江湖这些年，他见过太多有头衔的赌棍和刺客，早不信贵族还有什么威光。真货假货根本分不清。他想，这么容易假冒的东西，不值得要。
-惨痛的代价换来的经验告诉他：咱们这个毫无诗意可言的世纪，根本不把纹章当回事——除非纹章的主人富得足以把它炫耀在华丽的马车上。
-可以有没有领地的侯爵，却不能有没有铁厂的铁厂老板。
-路易如今渴求世人的敬意。往日那些咽不下去的屈辱，全压在他心头。
-
-===Original===
-
-He had suffered so much contempt and scorn from his fellow-men, that he burned to avenge himself. After a disgraceful youth, he longed to live a respected and honored old age.
-His past career disturbed him little. He was sufficiently acquainted with the world to know that the noise of his coach-wheels would silence the jeers of those who knew his former life.
-These thoughts fermented in Louis’s brain as he journeyed from Pau to Paris. He troubled his mind not in the least about Raoul, determined to use him as a tool so long as he needed his services, and then pay him a large sum if he would go back to England.
-All these plans and thoughts were afterward found noted down in the diary which he had in his pocket at the time of the journey.
-The first interview between the accomplices took place at the Hotel du Louvre.
-Raoul, having a practical turn of mind, said he thought that they both ought to be contented with the result already obtained, and that it would be folly to try and grasp anything more.
-“What more do we want?” he asked his uncle. “We now possess over a million; let us divide it and keep quiet. We had better be satisfied with our good luck, and not tempt Providence.”
-But this moderation did not suit Louis.
-“I am rich,” he replied, “but I desire more than wealth. I am determined to marry Madeleine: I swear she shall be my wife! In the first place, I madly love her, and then, as the nephew of the most eminent banker in Paris, I at once gain high position and public consideration.”
-“I tell you, uncle, your courtship will involve you in great risks.”
-“I don’t care if it does. I choose to run them. My intention is to share my fortune with you; but I will not do so till the day after my wedding. Madeleine’s fortune will then be yours.”
-Raoul was silent. Clameran held the money, and was therefore master of the situation.
-“You don’t seem to anticipate any difficulty in carrying out your wishes,” he said discontentedly; “how are you to account for your suddenly acquired fortune? M. Fauvel knows that a Clameran lived at Oloron, and had money in his bank. You tell him that you never heard of this person bearing your name, and then, at the end of the month, you come and say that you have inherited his fortune. People don’t inherit fortunes from perfect strangers; so you had better trump up some relationship.”
-
-===Chinese===
-
-他受人白眼和轻贱太多，一心想着报复。荒唐的青年过后，他巴望着过一个受人尊敬、享有体面的晚年。
-他的老底不怎么让他不安。他深谙世道，知道只要他的车轮声一响，那些知道他底细的人的嘲笑自然就哑了。
-从波城回巴黎的路上，这些念头在路易脑子里发酵。拉乌尔的事他一点儿不操心：打定主意用得着他时拿他当工具，用完了，只要他肯回英国去，就塞给他一大笔钱。
-这些计划和念头，后来都在他此行随身携带的日记里找到了记录。
-两个同伙的第一次会面在卢浮大饭店。
-拉乌尔脑瓜子实际，说他觉得两人都该满足于已经到手的东西，再想攫取什么就是愚蠢。
-“还要什么呢？”他问叔父，“咱们如今有一百多万了；分了钱，安分守己得了。运气这样好就该知足，别去试探老天爷。”
-可这种见好就收不合路易的意。
-“我是有钱了，”他答道，“可我要的不止是钱。我打定主意要娶玛德莱娜：我发誓她非做我的妻子不可！第一，我发疯似的爱她；第二，做了巴黎最显赫的银行家的内侄，我立刻就有了高位和众人的敬重。”
-“我告诉你，叔父，你这门亲事要冒大风险。”
-“冒就冒。我乐意冒。我打算把我的财产分你一份；但要等到我婚礼的次日。到那时，玛德莱娜的财产就是你的了。”
-拉乌尔不言语了。钱在克拉默朗手里，局面也就由他做主。
-“你倒像是一点不愁办不成似的，”他不忿地说，“你这突然到手的财产，怎么向人交代？佛维尔先生知道有个克拉默朗住在奥洛龙，有钱存在他银行里。你跟他说从没听说过这个与你同姓的人，然后到了月底，你又来说你继承了他的财产。谁也不会从一个八竿子打不着的陌生人那里继承财产；所以你最好编出点亲戚关系来。”
-
-===Original===
-
-“You are an innocent youth, nephew; your ingenuousness is amusing.”
-“Explain yourself.”
-“Certainly. The banker, his wife, and Madeleine must be informed that the Clameran of Oloron was a natural son of my father, consequently my brother, born at Hamburg, and recognized during the emigration. Of course, he wished to leave his fortune to his own family. This is the story which you must tell Mme. Fauvel tomorrow.”
-“That is a bold step to take.”
-“How so?”
-“Inquiries might be made.”
-“Who would make them? The banker would not trouble himself to do so. What difference is it to him whether I had a brother or not? My title as heir is legally authenticated; and all he has to do is to pay the money he holds, and there his business ends.”
-“I am not afraid of his giving trouble.”
-“Do you think that Mme. Fauvel and her niece will ask any questions? Why should they? They have no grounds for suspicion. Besides, they cannot take a step without compromising themselves. If they knew all our secrets I would not have the least fear of their making revelations. They have sense enough to know that they had best keep quiet.”
-Not finding any other objections to make, Raoul said:
-“Very well, then, I obey you; but I am not to call upon Mme. Fauvel for any more money, am I?”
-“And why not, pray?”
-“Because, my uncle, you are rich now.”
-“Suppose I am rich,” replied Louis, triumphantly; “what is that to you? Have we not quarrelled about the means of making this money? and did you not heap abuse upon me until I consider myself justified in refusing you any assistance whatever? However, I will overlook the past. And, when I explain my present plan, you will feel ashamed of your former doubts and suspicion. You will say with me, ‘Success is certain.’ ”
-Louis de Clameran’s scheme was very simple, and therefore unfortunately presented the strongest chances of success.
-“We will go back and look at our balance-sheet. As heretofore, my brilliant nephew, you seem to have misunderstood my management of this affair; I will now explain it to you.”
-“I am listening.”
-“In the first place, I presented myself to Mme. Fauvel, and said not, ‘Your money or your life,’ but ‘Your money or your reputation!’ It was a rude blow to strike, but effective. As I expected, she was frightened, and regarded me with the greatest aversion.”
-“Aversion is a mild term, uncle.”
-“I know that.
-
-===Chinese===
-
-“侄儿，你可真天真；你这份憨直真逗。”
-“说清楚些。”
-“当然。要让银行家、他太太和玛德莱娜知道：奥洛龙那位克拉默朗是我父亲的一个私生子，也就是我的弟弟，生在汉堡，流亡期间才被承认。他自然愿意把财产留给自家亲人。明天你就得把这个故事讲给佛维尔太太听。”
-“这一步可走得胆大。”
-“怎么见得？”
-“人家会去查的。”
-“谁去查？银行家才懒得费这个事。我有没有弟弟，与他何干？我的继承人身份有合法公证；他只消把代管的钱付出来，他的事就完了。”
-“我倒不怕他找麻烦。”
-“你以为佛维尔太太和她侄女会问东问西？她们凭什么问？她们没有起疑的由头。再说，她们一步也动不得，一动就先烧了自己。哪怕她们知道了咱们全部的秘密，我也不怕她们说出去半个字。她们有那个脑子，知道闭嘴最妙。”
-拉乌尔再挑不出别的毛病，便说：
-“那好，我听你的；只是我不用再向佛维尔太太伸手要钱了吧？”
-“请问，为什么不要？”
-“因为，叔父，您如今有钱了。”
-“我有钱又怎样，”路易得意洋洋地答道，“与你何干？为了挣这笔钱的手段，咱们不是吵翻了吗？你当时骂了我个狗血淋头，我如今拒绝再接济你一文钱，还不名正言顺？不过，既往不咎。等我把眼下的计划讲给你听，你会为自己先前的猜疑害臊。到时候你会跟我一起说：‘必成。’”
-路易·德·克拉默朗的计策非常简单，因此不幸的是，成功把握反而最大。
-“咱们回头来对对账。我聪明的侄儿，你照旧像从前那样，好像没看懂我对这件事的操盘；现在我讲给你听。”
-“我听着呢。”
-“第一步，我登门见了佛维尔太太，说的不是‘要钱还是要命’，而是‘要钱还是要名声’！这一手狠，但见效。不出所料，她吓坏了，把我恨到了骨头里。”
-“恨到骨头里，叔父，这话说得还轻了。”
-“我知道。”
-
-===Original===
-
-Then I brought you upon the scene; and, without flattering you in the least, I must say that your opening act was a perfect success. I was concealed behind the curtain, and saw your first interview; it was sublime! She saw you, and loved you: you spoke a few words and won her heart.”
-“And but for you?”
-“Let me finish. This was the first act of our comedy. Let us pass to the second. Your extravagant follies﻿—your grandfather would have said, your dissoluteness﻿—soon changed our respective situations. Mme. Fauvel, without ceasing to worship you﻿—you resemble Gaston *so* closely﻿—was uneasy about you. She was so frightened that she was forced to come to me for assistance.”
-“Poor woman!”
-“I acted my part very well, as you must confess. I was grave, cold, indignant, and represented the distressed uncle to perfection. I spoke of the old probity of the Clamerans, and bemoaned that the family honor should be dragged in the dust by a degenerate descendant. For a short time I triumphed at your expense; Mme. Fauvel forgot her former prejudice against me, and soon showed that she esteemed and liked me.”
-“That must have been a long time ago.”
-Louis paid no attention to this ironical interruption.
-“Now we come to the third scene,” he went on to say, “the time when Mme. Fauvel, having Madeleine for an adviser, judged us at our true value. Oh! you need not flatter yourself that she did not fear and despise us both. If she did not hate you, Raoul, it was because a mother’s heart always forgives a sinful child. A mother can despise and worship her son at the same time.”
-“She has proved it to me in so many touching ways, that!﻿—yes, even I, hardened as I am﻿—was moved, and felt remorse.”
-“*Parbleu!* I have felt some pangs myself. Where did I leave off? Oh, yes! Mme. Fauvel was frightened, and Madeleine, bent on sacrificing herself, had discarded Prosper, and consented to marry me, when the existence of Gaston was suddenly revealed. And what has happened since? You have succeeded in convincing Mme. Fauvel that you are pure, and that I am blacker than hell. She is blinded by your noble qualities, and she and Madeleine regard me as your evil genius, whose pernicious influence led you astray.”
-“You are right, my venerated uncle; that is precisely the position you occupy.”
-“Very good. Now we come to the fifth act, and our comedy needs entire change of scenery.
-
-===Chinese===
-
-“接着我把你请上了场；毫不奉承地说，你的开场戏演得漂亮极了。我就藏在帘子后面，看了你们的第一次会面；真叫绝！她一看见你就爱了你：你几句话就赢得了她的心。”
-“还不是拜您所赐？”
-“让我说完。这是咱们这出喜剧的第一幕。再说第二幕。你那些挥霍荒唐——用你祖父的话说，你那些放浪形骸——很快改变了你我各自的处境。佛维尔太太依然疼你疼得不得了——你跟加斯东太像了——却为你提心吊胆。她怕得没了法子，只好来求我搭把手。”
-“可怜的女人！”
-“我自己的角色也演得不坏，这你不得不认。我庄重、冷淡、义愤填膺，把那个痛心疾首的叔父演得入木三分。我大谈克拉默朗家祖上的清白门风，哀叹家声竟被一个不肖子孙拖进泥里。有一阵子我踩着你占了上风；佛维尔太太忘了先前对我的成见，很快显出她又敬我又喜欢我。”
-“那想必是老黄历了。”
-路易不理会这句挖苦的打岔。
-“现在说第三场，”他接着说，“就是佛维尔太太让玛德莱娜当了参谋、把我们两个称出了真实分量的时候。哦！你别自欺欺人，以为她不怕我们、不鄙薄我们。她所以没有恨你，拉乌尔，是因为母亲的心总是饶恕犯罪的儿女。做母亲的可以一面鄙薄儿子，一面又把他当神拜。”
-“她用那么多动人的方式向我证明了这一点，以致——是的，连我这样铁石心肠的人——也被打动了，也悔愧过。”
-“当然！我自己也扎心过。我说到哪儿了？哦，对！佛维尔太太吓破了胆，玛德莱娜横下心自我牺牲，甩了普罗斯佩，答应嫁给我——就在这时，忽然冒出了加斯东还活着这回事。后来怎样呢？你成功地说服了佛维尔太太：你是清白的，我比地狱还黑。她被你的高贵品质迷住了眼，她和玛德莱娜都把我看作你的恶魔凶星，是我把你带上了邪路。”
-“您说得对，我敬爱的叔父；这正是您如今的地位。”
-“很好。现在到了第五幕，咱们的喜剧得整个换一换布景。
-
-===Original===
-
-We must veer around.”
-“Change our tactics?”
-“You think it difficult, I suppose? Nothing easier. Listen attentively, for the future depends upon your skilfulness.”
-Raoul leaned back in his chair, with folded arms, as if prepared for anything, and said:
-“I am ready.”
-“The first thing for you to do,” said Louis, “is to go to Mme. Fauvel tomorrow, and tell her the story about my natural brother. She will not believe you, but that makes no difference. The important thing is, for you to appear convinced of the truth of what you tell her.”
-“Consider me convinced.”
-“Five days hence, I will call on M. Fauvel, and confirm the notification sent him by my notary at Oloron, that the money deposited in the bank now belongs to me. I will repeat, for his benefit, the story of the natural brother, and ask him to keep the money until I call for it, as I have no occasion for it at present. You, who are so distrustful, my good nephew, may regard this deposit as a guarantee of my sincerity.”
-“We will talk of that another time. Go on.”
-“Then I will go to Mme. Fauvel, and say, ‘Being very poor, my dear madame, necessity compelled me to claim your assistance in the support of my brother’s son, who is also yours. This youth is worthless and extravagant.’ ”
-“Thanks, my good uncle.”
-“ ‘He has poisoned your life when he should have added to your happiness; he is a constant anxiety and sorrow to your maternal heart. I have come to offer my regrets for your past trouble, and to assure you that you will have no annoyance in the future. I am now rich, and henceforth take the whole responsibility of Raoul upon myself. I will provide handsomely for him.’ ”
-“Is that what you call a scheme?”
-“*Parbleu*, you will soon see whether it is. After listening to this speech, Mme. Fauvel will feel inclined to throw herself in my arms, by way of expressing her gratitude and joy. She will refrain, however, on account of her niece. She will ask me to relinquish my claim on Madeleine’s hand, now that I am rich. I will roundly tell her, No. I will make this an opportunity for an edifying display of magnanimity and disinterestedness. I will say, ‘Madame, you have accused me of cupidity. I am now able to prove your injustice. I have been infatuated, as every man must be, by the beauty, grace, and intelligence of Mlle. Madeleine; and﻿—I love her.
-
-===Chinese===
-
-得掉转船头。”
-“改换打法？”
-“你觉得难，是不是？再容易不过。仔细听着，往后的成败全看你手段高不高。”
-拉乌尔往椅背上一靠，抱着胳膊，一副什么都接得下的样子，说：
-“我准备好了。”
-“你要做的头一件事，”路易说，“就是明天去见佛维尔太太，把我私生子弟弟的故事讲给她听。她不会信你，但那不要紧。要紧的是，你自己要显得对你说的话深信不疑。”
-“就算我信了。”
-“五天后，我去拜访佛维尔先生，确认我奥洛龙的公证人寄给他的通知：存在银行里的那笔钱如今归我所有。我再把私生子弟弟的故事对他讲一遍，并请他代为保管这笔钱，等我来取——我眼下用不着它。我的好侄儿，你这么多疑，不妨把这笔寄存看作我诚意的一纸保单。”
-“这个咱们改日再谈。接着说。”
-“然后我去见佛维尔太太，说：‘我亲爱的太太，我从前那么穷，是穷逼着我来求您接济，替我养我弟弟的儿子——他也是您的儿子。这年轻人不成器，又挥霍。’”
-“多谢夸奖，我的好叔父。”
-“‘他本该给您添福，反倒毒害了您的日子；他成了您慈母心头长年不断的焦虑和伤痛。我来向您为过去的苦处致歉，并向您担保，今后您再不会有一丁点儿烦扰。我如今有钱了，从今往后，拉乌尔的一切由我一力承担。我会给他置办一份阔气的体面。’”
-“这就是您所谓的计策？”
-“当然，很快你就知道是不是了。听完这番话，佛维尔太太会恨不得扑进我怀里，来表达她的感激和欢喜。不过看在侄女的份上，她会忍住。她会求我如今既然有钱了，就放弃对玛德莱娜的求婚。我会一口回绝：不。我就借这个机会，来一场大度无私的感人表演。我会说：‘太太，您曾指控我贪图钱财。如今我能证明您冤枉了我。玛德莱娜小姐的美貌、优雅和聪慧迷住了我，天下男人谁个能免；而且——我爱她。
-
-===Original===
-
-If she were penniless, my devotion would only be the more ardent. She has been promised to me, and I must insist upon this one article of our agreement. This must be the price of my silence. And, to prove that I am not influenced by her fortune, I give you my sacred promise, that, the day after the wedding, I will send Raoul a stock receipt of twenty-five thousand livres per annum.’ ”
-Louis expressed himself with such convincing candor, that Raoul, an artist in knavery, was charmed and astonished.
-“Beautifully done,” he cried, clapping his hands with glee. “That last sentence will create a chasm between Mme. Fauvel and her niece. The promise of a fortune for me will certainly bring my mother over to our side.”
-“I hope so,” said Louis with pretended modesty. “And I have strong reasons for hoping so, as I shall be able to furnish the good lady with excellent arguments for excusing herself in her own eyes. You know when someone proposes some little﻿—what shall we call it?﻿—transaction to an honest person, it must be accompanied by justifications sufficient to quiet all qualms of conscience. I shall prove to Mme. Fauvel and her niece that Prosper has shamefully deceived them. I shall prove to them that he is cramped by debts, dissipated, and a reckless gambler, openly associating with a woman of no character.”
-“And very pretty, besides, by Jove! You must not neglect to expatiate upon the beauty and fascinations of the adorable Gypsy; that will be your strongest point.”
-“Don’t be alarmed; I shall be more eloquent than a popular divine. Then I will explain to Mme. Fauvel that if she really loves her niece, she will persuade her to marry, not an insignificant cashier, but a man of position, a great manufacturer, a marquis, and, more than this, one rich enough to establish you in the world.”
-Raoul was dazzled by this brilliant prospect.
-“If you don’t decide her, you will make her waver,” he said.
-“Oh! I don’t expect a sudden change. I only intend planting the germ in her mind; thanks to you, it will develop, flourish, and bear fruit.”
-“Thanks to me?”
-“Allow me to finish. After making my speeches I shall disappear from the scene, and your role will commence. Of course your mother will repeat the conversation to you, and then we can judge of the effect produced. But remember, you must scorn to receive any assistance from me.
-
-===Chinese===
-
-哪怕她身无分文，我的痴情只会更加炽烈。她既已许给了我，我必须坚持协约中的这一条。这必须是我缄默的代价。而且，为了证明我并非看中她的财产，我庄严许诺：婚礼次日，我就给拉乌尔送去一张年息两万五千里弗的股票凭据。’”
-路易说得那样恳切坦白，连拉乌尔这个行骗的行家都听得又惊又佩。
-“妙极了，”他乐得拍手喊道，“最后那句话，将在佛维尔太太和她侄女之间劈出一道鸿沟。许给我一份家私，准能把我的母亲拉到咱们这边。”
-“但愿如此，”路易假装谦虚地说，“而且我有充分的理由这样指望，因为我能供给这位好太太一套顶好的说辞，好让她在自己心里把事情圆过去。你知道，人家向一个正派人提议一桩小小的——该怎么说呢？——交易时，总得配上足够的理由，把良心的疙瘩全抹平。我要向佛维尔太太和她侄女证明，普罗斯佩卑鄙地欺骗了她们。我要向她们证明，他债务缠身、放荡挥霍、赌起来不要命，还公开与一个来路不明的女人厮混。”
-“而且那女人还挺漂亮，天哪！您可千万别忘了大肆渲染一下那位迷人的吉卜赛（Gypsy）的姿色和风流；那可是您手里最硬的一张牌。”
-“放心；我会比当红的说教牧师还口若悬河。然后我会向佛维尔太太说明：她若真爱她的侄女，就该劝她嫁的不是区区一个出纳员，而是一个有身份的人、一个大实业家、一个侯爵，而且——更妙的是——一个富得足以把你安插进上流社会的人。”
-这锦绣前程照得拉乌尔眼花。
-“您就算说不服她，也能叫她动摇。”他说。
-“哦！我不指望她立刻转弯。我只打算在她心里播下种子；多亏有你浇灌，自会发芽、抽枝、结果。”
-“多亏有我？”
-“容我说完。我讲完话就下场，接下来是你的戏。你母亲自然会把你我的对话学给你听，到时候咱们再看效果如何。但记住，你必须不屑于从我手里接受任何接济。
-
-===Original===
-
-You must swear that you will brave all privation, want, famine even, rather than accept a cent from a base man whom you hate and despise; a man who﻿—But you know exactly what you are to say. I can rely upon you for good acting.”
-“No one can surpass me when I am interested in my part. In pathetic roles I am always a success, when I have had time to prepare myself.”
-“I know you are. But this disinterestedness need not prevent you from resuming your dissipations. You must gamble, bet, and lose more money than you ever did before. You must increase your demands, and say that you must have money at all costs. You need not account to me for any money you can extort from her. All you get is your own to spend as you please.”
-“You don’t say so! If you mean that﻿—”
-“You will hurry up matters, I’ll be bound.”
-“I can promise you, no time shall be wasted.”
-“Now listen to what you are to do, Raoul. Before the end of three months, you must have exhausted the resources of these two women. You must force from them every franc they can raise, so that they will be wholly unable to procure money to supply your increasing demands. In three months I must find them penniless, absolutely ruined, without even a jewel left.”
-Raoul was startled at the passionate, vindictive tone of Louis’s voice as he uttered these last words.
-“You must hate these women, if you are so determined to make them miserable,” he said.
-“I hate them?” cried Louis. “Can’t you see that I madly love Madeleine, love her as only a man of my age can love? Is not her image ever in my mind? Does not the very mention of her name fire my heart, and make me tremble like a schoolboy?”
-“Your great devotion does not prevent you planning the destruction of her present happiness.”
-“Necessity compels me to do so. Nothing but the most cruel deceptions and the bitterest suffering would ever induce her to become my wife, to take me as the lesser of two evils. The day on which you have led Mme. Fauvel and her niece to the extreme edge of the precipice, pointed out its dark depths, and convinced them that they are irretrievably lost, I shall appear, and rescue them. I will play my part with such grandeur, such lofty magnanimity, that Madeleine will be touched, will forget her past enmity, and regard me with favorable eyes.
-
-===Chinese===
-
-你要赌咒发誓：宁可忍受一切匮乏、穷困、甚至挨饿，也决不从你所恨所鄙的下作人手里拿一个铜子；那人他——该怎么说你门儿清。你这出戏，我信得过。”
-“只要戏对我胃口，没人赛得过我。演苦情戏，只要给我工夫准备，我回回出彩。”
-“我知道你行。不过这份清高不妨碍你接着放荡。你要赌、要下注，输掉比以往任何时候都多的钱。你要加码要钱，说不管怎样非弄到钱不可。你能从她身上榨出多少，不必向我报账。到手的全归你，随你怎么花。”
-“此话当真！您要是这个意思——”
-“那我看你准会只争朝夕。”
-“我向您担保，一天也不耽搁。”
-“现在听好你的活儿，拉乌尔。三个月之内，你必须把这两个女人的油水榨干。你必须逼出她们能凑到的每一个法郎，让她们彻底再变不出钱来填你那越涨越大的胃口。三个月后我去见她们时，她们必须身无分文、彻底破产，连一件首饰也不剩。”
-路易说最后这几句话时那狂热的、恶狠狠的声气，让拉乌尔心里一凛。
-“您把她们往死里整，准是恨透她们了。”他说。
-“恨她们？”路易喊道，“你看不出我发疯似的爱玛德莱娜，像我这个年纪的男人才会那样爱？她的影子何尝一刻离开过我的脑子？单是有人提她的名字，我心里就烧起来，抖得像个毛头小学生？”
-“您这一片深情，倒不妨碍您盘算毁掉她眼下的幸福。”
-“是情势逼我如此。唯有最残酷的幻灭和最彻骨的苦难，才能叫她死心塌地做我的妻子，把我当作两害之中较轻的一个。等你哪一天把佛维尔太太和她侄女领到悬崖的极边上，指给她们看崖底的黑暗，让她们相信自己万劫不复了——我就出场，搭救她们。我要把我的角色演得那样崇高、那样宽宏大量，玛德莱娜会动心，会忘掉旧日的敌意，会用青眼看我。”
-
-===Original===
-
-When she finds that it is her sweet self, and not her money, that I want, she will soften, and in time yield to my entreaties. No true woman can be indifferent to a grand passion. I don’t pretend to say that she will love me at first; but, if she will only consent to be mine, I ask for nothing more; time will do much, even for a poor devil like myself.”
-Raoul was shocked at this cold-blooded perversity of his uncle; but Clameran showed his immense superiority in wickedness, and the apprentice admired the master.
-“You would certainly succeed, uncle,” he said, “were it not for the cashier. Between you and Madeleine, Prosper will always stand; if not in person, certainly in memory.”
-Louis smiled scornfully, and, throwing away his cigar, which had died out, said:
-“I don’t mind Prosper, or attach any more importance to him than to that cigar.”
-“But she loves him.”
-“So much the worse for him. Six months hence, she will despise him; he is already morally ruined, and at the proper time I will make an end of him socially. Do you know whither the road of dissipation leads, my good nephew? Prosper supports Gypsy, who is extravagant; he gambles, keeps fast horses, and gives suppers. Now, you gamble yourself, and know how much money can be squandered in one night; the losses of baccarat must be paid within twenty-four hours. He has lost heavily, must pay, and﻿—has charge of a money-safe.”
-Raoul protested against this insinuation.
-“It is useless to tell me that he is honest, that nothing would induce him to touch money that does not belong to him. I know better. *Parbleu!* I was honest myself until I learned to gamble. Any man with a grain of sense would have married Madeleine long ago, and sent us flying bag and baggage. You say she loves him! No one but a coward would be defrauded of the woman he loved and who loved him. Ah, if I had once felt Madeleine’s hand tremble in mine, if her rosy lips had once pressed a kiss upon my brow, the whole world could not take her from me. Woe to him who dared stand in my path! As it is, Prosper annoys me, and I intend to suppress him. With your aid I will so cover him with disgrace and infamy, that Madeleine will drive every thought of him from her mind, and her love will turn to hate.”
-Louis’s tone of rage and vengeance startled Raoul, and made him regard the affair in a worse light than ever.
-
-===Chinese===
-
-“等她明白我要的是她可爱的人、不是她的钱，她会软下来，日子久了会依从我的恳求。真正的女人没有对一场伟大的爱情无动于衷的。我不敢说她一开始就会爱我；但只要她肯屈身属于我，我就别无所求了；时间能成全许多事，哪怕对我这样的可怜虫。”
-叔父这副冷血的狠毒心肠让拉乌尔心惊；可克拉默朗就此显出他在邪恶上远高出自己一筹，徒弟佩服起了师父。
-“您准能成，叔父，”他说，“只可惜有个出纳员。在您和玛德莱娜之间，永远横着一个普罗斯佩；人不在这儿，心也在这儿。”
-路易轻蔑地一笑，把熄了的雪茄一扔，说：
-“普罗斯佩算什么，我拿他不当回事，就跟这支雪茄一个样。”
-“可她爱他。”
-“那他更倒霉。半年之后，她就会鄙弃他；他如今名声已经毁了，到时候我再在社会上了结他。我的好侄儿，你可知道放荡这条路通到哪里？普罗斯佩养着吉卜赛，那女人花钱如流水；他赌钱、养快马、摆夜宴。你自己也赌，知道一晚上能烧掉多少钱；巴卡拉牌桌上的输账，二十四小时内就得还清。他输了个底儿掉，又得还账，而——他手里管着保险柜。”
-拉乌尔对这含沙射影表示抗议。
-“不用跟我说他诚实、无论如何不会碰不属于自己的钱。我清楚得很。想想吧！我自己也诚实过，直到学会赌钱。但凡有一点脑子的男人，早就娶了玛德莱娜，把咱们连人带铺盖赶走了事了。你说她爱他！自己所爱的、又爱自己的女人被人夺走而忍气吞声，只有懦夫才干得出来。啊，哪怕只有一次，我握过玛德莱娜发颤的手，她红润的嘴唇在我额头上印过一个吻，全世界也休想把她从我手里夺走。谁敢挡我的道，谁就倒霉！如今普罗斯佩碍着我了，我要除掉他。有你帮忙，我要把他泼得一身臭名、满门污点，叫玛德莱娜把他从心里赶得干干净净，把爱变成恨。”
-路易这狂怒与复仇的声气让拉乌尔心惊，也让他把这件事看得比先前更黑了。
-
-===Original===
-
-“You have given me a shameful, dastardly role to play,” he said after a long pause.
-“My honorable nephew has scruples, I suppose,” said Clameran sneeringly.
-“Not exactly scruples; yet I confess﻿—”
-“That you want to retreat? Rather too late to sing that tune, my friend. You wish to enjoy every luxury, have your pockets filled with gold, cut a fine figure in high society, and remain virtuous. Are you fool enough to suppose a poor man can be honest? ’Tis a luxury pertaining to the wealthy. Did you ever see people such as we draw money from the pure fount of virtue? We must fish in muddy waters, and then wash ourselves clean, and enjoy the result of our labor.”
-“I have never been rich enough to be honest,” said Raoul humbly; “but I must say it goes hard with me to torture two defenceless, frightened women, and ruin the character of a poor devil who regards me as his best friend. It is a low business!”
-This resistance exasperated Louis to the last degree.
-“You are the most absurd, ridiculous fool I ever met,” he cried. “An opportunity occurs for us to make an immense fortune. All we have to do is to stretch out our hands and take it; when you must needs prove refractory, like a whimpering baby. Nobody but an ass would refuse to drink when he is thirsty, because he sees a little mud at the bottom of the bucket. I suppose you prefer theft on a small scale, stealing by driblets. And where will your system lead you? To the poorhouse or the police-station. You prefer living from hand to mouth, supported by Mme. Fauvel, having small sums doled out to you to pay your little gambling debts.”
-“I am neither ambitious nor cruel.”
-“And suppose Mme. Fauvel dies tomorrow: what will become of you? Will you go cringing up to the widower, and implore him to continue your allowance?”
-“Enough said,” cried Raoul, angrily interrupting his uncle. “I never had any idea of retreating. I made these objections to show you what infamous work you expect of me, and at the same time prove to you that without my assistance you can do nothing.”
-“I never pretended to the contrary.”
-“Then, my noble uncle, we might as well settle what my share is to be. Oh! it is not worth while for you to indulge in idle protestations. What will you give me in case of success? and what if we fail?”
-“I told you before.
-
-===Chinese===
-
-“您派给我的是个下流无耻的角色。”半晌，他说。
-“我这位体面的侄儿良心不安了吧。”克拉默朗讥笑道。
-“倒也不算良心不安；只是我承认——”
-“想打退堂鼓？我亲爱的，唱这一调子未免太晚了。你又想享尽奢华、口袋装满金子、在上流社会出足风头，又想守身如玉。你蠢到以为穷人也配诚实？那是富人才享受得起的奢侈品。你见过咱们这号人从美德的清泉里汲过金子吗？咱们只能在浑水里摸鱼，摸完了把自己洗干净，再坐享咱们的劳动果实。”
-“我是从来没有富到能诚实的地步，”拉乌尔低声下气地说，“可折磨两个手无寸铁、胆战心惊的女人，毁掉一个拿我当至交的可怜虫的名声，我实在于心难安。这是桩下贱营生！”
-这番抵触把路易激到了忍无可忍的地步。
-“你是我见过的最荒唐、最可笑的蠢货，”他嚷道，“天赐良机叫咱们发一笔大财，咱们只消伸伸手拿过来，你偏偏要犯犟，跟个抽抽噎噎的娃娃似的。渴了看见桶底有点泥就死活不肯喝的，除了驴没有第二样。照我说，你更中意小偷小摸、零打碎敲地偷。你那套把戏能把你带到哪里去？济贫院，或者警察局。你宁可靠佛维尔太太养着，吃了上顿没下顿，等着人家施舍几个小钱去还你的赌债。”
-“我既没有野心，也没那么狠。”
-“那要是佛维尔太太明天死了呢：你怎么办？凑上去巴结那个鳏夫，求他继续给你零花钱？”
-“够了，”拉乌尔怒冲冲地打断叔父，“我从来没想过后退。我提这些不满，是要让您看看您派给我的活儿有多下作，顺便也让您明白：没有我帮衬，您什么都干不成。”
-“我从来没说过反话。”
-“那么，我高贵的叔父，咱们不如把我的那份定下来。哦！犯不上跟我来虚文客套。事成之后，您给我什么？要是败了呢？”
-“我先前说过了。”
-
-===Original===
-
-I will give you twenty-five thousand livres a year, and all you can secure between now and my wedding-day.”
-“This arrangement suits me very well; but where are your securities?”
-This question was discussed a long time before it was satisfactorily settled by the accomplices, who had every reason to distrust each other.
-“What are you afraid of?” asked Clameran.
-“Everything,” replied Raoul. “Where am I to obtain justice, if you deceive me? From this pretty little poniard? No, thank you. I would be made to pay as dear for your hide, as for that of an honest man.”
-Finally, after long debate and much recrimination, the matter was arranged, and they shook hands before separating.
-Alas! Mme. Fauvel and her niece soon felt the evil effects of the understanding between the villains.
-Everything happened as Louis had arranged.
-Once more, when Mme. Fauvel had begun to breathe freely, and to hope that her troubles were over, Raoul’s conduct suddenly changed; he became more extravagant and dissipated than ever.
-Formerly, Mme. Fauvel would have said, “I wonder what he does with all the money I give him?” Now she saw where it went.
-Raoul was reckless in his wickedness; he was intimate with actresses, openly lavishing money and jewelry upon them; he drove about with four horses, and bet heavily on every race. Never had he been so exacting and exorbitant in his demands for money; Mme. Fauvel had the greatest difficulty in supplying his wants.
-He no longer made excuses and apologies for spending so much; instead of coaxingly entreating, he demanded money as a right, threatening to betray Mme. Fauvel to her husband if she refused him.
-At this rate, all the possessions of Mme. Fauvel and Madeleine soon disappeared. In one month, all their money had been squandered. Then they were compelled to resort to the most shameful expedients in the household expenses. They economized in every possible way, making purchases on credit, and making tradesmen wait; then they changed figures in the bills, and even invented accounts of things never bought.
-These imaginary costly whims increased so rapidly, that M. Fauvel one day said, as he signed a large check, “Upon my word, ladies, you will buy out all the stores, if you keep on this way. But nothing pleases me better than to see you gratify every wish.”
-Poor women!
-
-===Chinese===
-
-“‘我给你年息两万五千里弗，外加从今到我婚礼那天你能弄到手的一切。’
-“这安排很合我的意；可您的抵押呢？”
-这个问题两个同伙讨论了半天——他们有十足的理由互不信任——才勉强谈拢。
-“你怕什么？”克拉默朗问。
-“什么都怕，”拉乌尔答道，“您要是坑我，我上哪儿讨公道去？靠这把漂亮的小匕首？不，谢了。为您那张皮赔上我自己，跟为一个正经人抵命一样贵，我不干。”
-最后，吵了半晌、互相指责了一通，事情总算排定了，两人分手前握了握手。
-唉！没过多久，佛维尔太太和她侄女就尝到了这两个恶棍达成默契的恶果。
-一切都照路易的安排发生了。
-佛维尔太太刚又开始松口气、以为苦难到头了，拉乌尔的行径就突然变了；他变得比先前更挥霍、更放荡。
-搁在从前，佛维尔太太还会想：“我给他的那些钱，他都拿去干什么了？”如今她亲眼看见钱去了哪里。
-拉乌尔作起恶来毫无顾忌；他跟女演员们厮混，公开大把大把地砸钱送首饰；他驾着四驾马车兜风，逢赛必下重注。他要钱从没这么逼得紧、要得这么狠过；佛维尔太太东拼西凑，好不容易才填得上他的欲壑。
-他花钱再多也不再有半句解释和歉意；不再好言软语地央告，而是理直气壮地要钱，扬言佛维尔太太若不给，就向她丈夫告发她。
-照这个速度，佛维尔太太和玛德莱娜的家当很快就见了底。一个月工夫，她们的钱全填了窟窿。接着，家用上她们只得使出最不成体统的招数：能省的全省，买东西赊账，拖着商家的货款；再后来，就在账单上改数字，甚至凭空捏造出从来没买过的东西的账目。
-这些子虚乌有的花销涨得飞快，以致佛维尔先生有一天签一张大额支票时说：“太太，我说真的，照这么买下去，你们要把铺子都买空了。不过我最乐见的，就是看你们样样称心。”
-可怜的女人们！
-
-===Original===
-
-For months they had bought nothing, but had lived upon the remains of their former splendor, having all their old dresses made over, to keep up appearances in society.
-More clear-sighted than her aunt, Madeleine saw plainly that the day would soon come when everything would have to be explained.
-Although she knew that the sacrifices of the present would avail nothing in the future, that all this money was being thrown away without securing her aunt’s peace of mind, yet she was silent. A high-minded delicacy made her conceal her apprehensions beneath an assumed calmness.
-The fact of her sacrificing herself made her refrain from uttering anything like a complaint or censure. She seemed to forget herself entirely in her efforts to comfort her aunt.
-“As soon as Raoul sees we have nothing more to give,” she would say, “he will come to his senses, and stop all this extravagance.”
-The day came when Mme. Fauvel and Madeleine found it impossible to give another franc.
-The evening previous, Mme. Fauvel had a dinner-party, and with difficulty scraped together enough money to defray the expenses.
-Raoul appeared, and said that he was in the greatest need of money, being forced to pay a debt of two thousand francs at once.
-In vain they implored him to wait a few days, until they could with propriety ask M. Fauvel for money. He declared that he must have it now, and that he would not leave the house without it.
-“But I have no way of getting it for you,” said Mme. Fauvel desperately; “you have taken everything from me. I have nothing left but my diamonds: do you want them? If they can be of use, take them.”
-Hardened as the young villain was, he blushed at these words.
-He felt pity for this unfortunate woman, who had always been so kind and indulgent to him, who had so often lavished upon him her maternal caresses. He felt for the noble girl who was the innocent victim of a vile plot.
-But he was bound by an oath; he knew that a powerful hand would save these women at the brink of the precipice. More than this, he saw an immense fortune at the end of his road of crime, and quieted his conscience by saying that he would redeem his present cruelty by honest kindness in the future. Once out of the clutches of Clameran, he would be a better man, and try to return some of the kind affection shown him by these poor women.
-Stifling his better impulses, he said harshly to Mme.
-
-===Chinese===
-
-一连数月，她们什么都没添置，全靠昔日排场的余绪过日子，把旧衣裳一件件翻改了，在交际场上撑住门面。
-玛德莱娜比姨妈看得清，明白纸里包不住火的日子就快到了。
-她明知眼前的牺牲换不来日后的平安，明知这些钱全打了水漂、姨妈的心终不得安，却一声不吭。一种高洁的自尊，让她把忧惧藏在一副强装的平静之下。
-正因为她自己在自我牺牲，她反倒什么怨言、什么责难都不出口。她一心宽慰姨妈，仿佛把自己忘了个干净。
-“等拉乌尔见咱们再拿不出什么了，”她总说，“他就会醒悟，收敛这番挥霍的。”
-这一天终于来了：佛维尔太太和玛德莱娜再也拿不出一个法郎。
-头天晚上，佛维尔太太家里请客，她好不容易才凑出付酒水菜肴的钱。
-拉乌尔来了，说他急等着钱用，有一笔两千法郎的债立时三刻要还。
-她们苦苦哀求他宽限几天，等有了合适的名目再向佛维尔先生开口。他咬死了现在就要，拿不到手就不出这个门。
-“可我实在没法子替你弄到钱了，”佛维尔太太绝望地说，“你把我什么都拿光了。我只剩我的钻石：你要吗？要是能顶用，拿去吧。”
-这年轻恶棍虽是铁石心肠，听了这话也红了脸。
-他可怜这个不幸的女人，她待他一向那样宽厚纵容，那样一次次把慈母的疼爱倾在他身上。他也心疼那位高贵的姑娘，一场卑鄙阴谋的无辜牺牲品。
-可他受着誓言的捆绑；他知道有一只强有力的手会在悬崖边上搭救这两个女人。还不止此，他望见他的犯罪道路尽头有一笔泼天家富，便安抚自己的良心说，日后他会用老实的善行补偿眼下的狠心。一旦挣脱克拉默朗的爪子，他要重新做人，报答这两个可怜女人待他的几分恩情。
-他把心头好的一闪掐灭了，硬起心肠对佛维尔
-
-===Original===
-
-Fauvel, “Give me the jewels; I will take them to the pawnbroker’s.” Mme. Fauvel handed him a box containing a set of diamonds. It was a present from her husband the day he became worth a million.
-And so pressing was the want of these women who were surrounded by princely luxury, with their ten servants, beautiful blooded horses, and jewels which were the admiration of Paris, that they implored him to bring them some of the money which he would procure on the diamonds, to meet their daily wants.
-He promised, and kept his word.
-But they had revealed a new source, a mine to be worked; he took advantage of it.
-One by one, all Mme. Fauvel’s jewels followed the way of the diamonds; and, when hers were all gone, those of Madeleine were given up.
-A recent lawsuit, which showed how a young and beautiful woman had been kept in a state of terror and almost poverty, by a rascal who had possession of her letters, a sad case which no honest man could read without blushing for his sex, has revealed to what depths human infamy can descend.
-And such abominable crimes are not so rare as people suppose.
-How many men are supported entirely by stolen secrets, from the coachman who claims ten louis every month of the foolish girl whom he drove to a rendezvous, to the elegant dandy in light kids, who discovered a financial swindle, and makes the parties interested buy his silence, cannot be known.
-This is called the extortion of hush-money, the most cowardly and infamous of crimes, which the law, unfortunately, can rarely overtake and punish.
-“Extortion of hush-money,” said an old prefect of police, “is a trade which supports at least a thousand scamps in Paris alone. Sometimes we know the blackmailer and his victim, and yet we can do nothing. Moreover, if we were to catch the villain in the very act, and hand him over to justice, the victim, in her fright at the chance of her secret being discovered, would turn against us.”
-It is true, extortion has become a business. Very often it is the business of loafers, who spend plenty of money, when everyone knows they have no visible means of support, and of whom people ask, “What do they live upon?”
-The poor victims do not know how easy it would be to rid themselves of their tyrants. The police are fully capable of faithfully keeping secrets confided to them.
-
-===Chinese===
-
-太太说：“首饰给我；我拿去当铺。”佛维尔太太递给他一只匣子，里面是一整套钻石首饰。那是她丈夫身家满一百万那天送她的礼物。
-这一对身处王侯般豪奢中的女人——十个个仆人、漂亮的良种马、令全巴黎艳羡的珠宝——竟困窘到这步田地，只得恳求他把典当钻石换来的钱带回一些，贴补日常用度。
-他答应了，也照办了。
-可她们等于向他亮出了一处新的财源、一座待开的矿；他抓住不放。
-佛维尔太太的首饰一件接一件步了那套钻石的后尘；她的典尽当绝之后，又轮到玛德莱娜的。
-近来有桩官司，曝出一个年轻美貌的女人如何被一个攥着她书信的恶棍挟制，长年活在恐惧和近于赤贫之中——这桩惨案，凡是正派的男人读了，无不为自己同性脸红——它让人看清了人类的寡廉鲜耻能堕到多深。
-这样的滔天罪行，并不像人们想的那么稀罕。
-多少人全靠偷来的秘密过活——从每月向载他去幽会的傻姑娘勒索十个路易的车夫，到那侦知了一桩金融骗局、让当事各方出钱买他闭口的白手套时髦公子——谁也数不清。
-这就叫敲竹杠——封口钱，最怯懦最下流的罪行，可惜法律极少抓得住、治得了。
-“敲竹杠嘛，”一位老警察总监说过，“光巴黎一地，就养活着一千个泼皮。有时敲诈的和被敲的我们都门儿清，却无能为力。再说，就算当场拿住那恶棍送官，受害的女人一怕自己的秘密露馅，反倒会咬我们一口。”
-真的，敲诈已成了一门行当。干这行的往往是一些闲汉，花钱如流水，人人皆知他们没有正当进项，人们不禁要问：“他们靠什么活着？”
-可怜的受害者们不知道，摆脱这些魔王本是多么容易。警察完全能够守住所托付给他们的秘密。
-
-===Original===
-
-A visit to the Rue de Jerusalem, a confidential communication with a head of the bureau, who is as silent as a father confessor, and the affair is arranged, without noise, without publicity, without anyone ever being the wiser. There are traps for “master extortioners,” which work well in the hands of the police.
-Mme. Fauvel had no defence against the scoundrels who were torturing her, save prayers and tears; these availed her little.
-Sometimes Mme. Fauvel betrayed such heartbroken suffering when Raoul begged her for money which she had no means of obtaining, that he would hurry away disgusted at his own brutal conduct, and say to Clameran:
-“You must end this dirty business; I cannot stand it any longer. I will blow any man’s brains out, or fight a crowd of cutthroats, if you choose; but as to killing by agony and fright these two poor miserable women, whom I am really fond of, I am not going to do it. You ask for more than I can do. I am not quite the cowardly hound you take me for.”
-Clameran paid no attention to these remonstrances: indeed, he was prepared for them.
-“It is not pleasant, I know,” he replied; “but necessity knows no law. Have a little more perseverance and patience; we have almost got to the end.”
-The end was nearer than Clameran supposed. Toward the latter part of November, Mme. Fauvel saw that it was impossible to postpone the catastrophe any longer, and as a last effort determined to apply to the marquis for assistance.
-She had not seen him since his return from Oloron, except once, when he came to announce his accession to wealth. At that time, persuaded that he was the evil genius of Raoul, she had received him very coldly, and did not invite him to repeat his visit.
-She hesitated about speaking to her niece of the step she intended taking, because she feared violent opposition.
-To her great surprise Madeleine warmly approved of it.
-Trouble had made her keen-sighted and suspicious. Reflecting on past events, comparing and weighing every act and speech of Raoul, she was now convinced that he was Clameran’s tool.
-She thought that Raoul was too shrewd to be acting in this shameful way, ruinously to his own interests, if there were not some secret motive at the bottom of it all. She saw that this persecution was more feigned than real.
-
-===Chinese===
-
-到耶路撒冷街走一趟，同一个跟听告解的神父一样守口如瓶的科长密谈一番，事情就料理妥了——不声不响，不见天日，谁也不会察觉半分。对付“敲诈行家”，有的是圈套，在警察手里件件灵验。
-对付折磨她的恶棍，佛维尔太太除了哀告和眼泪，再无凭仗；而这二者几乎无用。
-有时拉乌尔逼她拿那根本无从筹措的钱，佛维尔太太显出那样断肠的痛楚，他竟会厌恶起自己的兽行，匆匆逃开，对克拉默朗说：
-“这脏营生你得收场了；我撑不住了。您要愿意，我可以轰掉任何一个人的脑袋，也可以跟一群刺客白刃相见；可拿惊惧和痛楚慢慢磨死这两个我可真心喜欢的苦命女人，我不干。您要的超过了我的限度。我还不全是你以为的那条没胆的走狗。”
-克拉默朗对这些抗议置之不理：说实话，他早料到了。
-“不好受，我知道，”他答道，“可事急无王法。再多一点恒心，多一点耐心；咱们快熬到头了。”
-尽头比克拉默朗想的还近。到了十一月下旬，佛维尔太太看出大祸再拖不下去了，便横下心，决定向侯爵求援，作最后一搏。
-自他从奥洛龙回来，她只见过他一次——他来报告自己继承了财产。那次她认定他是拉乌尔的凶星，接待得十分冷淡，也没请他再来。
-要不要把这一步告诉侄女，她犹豫再三，因为怕遭到激烈的反对。
-想不到玛德莱娜满口赞成。
-苦难把她磨得眼尖心疑。回想前尘往事，把拉乌尔的一举一动、一言一语摆出来掂量，她如今确信他是克拉默朗手里的工具。
-她想，若非这里面藏着什么隐秘的图谋，拉乌尔精明至此，断不会这般胡作非为、毁掉自己的利益。她看出这场逼迫，做戏的成分多于真心。
-
-===Original===
-
-So thoroughly was she convinced of this, that, had it only concerned herself alone, she would have firmly resisted the oppression, certain that the threatened exposure would never take place.
-Recalling, with a shudder, certain looks of Clameran, she guessed the truth, that the object of all this underhand work was to force her to become his wife.
-Determined on making the sacrifice, in spite of her repugnance toward the man, she wished to have the deed done at once; anything was preferable to this terrible anxiety, to the life of torture which Raoul made her lead. She felt that her courage might fail if she waited and suffered much longer.
-“The sooner you see M. de Clameran the better for us, aunt,” she said, after talking the project over.
-The next day Mme. Fauvel called on the marquis at the Hotel du Louvre, having sent him a note announcing her intended visit.
-He received her with cold, studied politeness, like a man who had been misunderstood and had been unjustly wounded.
-After listening to her report of Raoul’s scandalous behavior, he became very indignant, and swore that he would soon make him repent of his heartlessness.
-But when Mme. Fauvel told of the immense sums of money forced from her, Clameran seemed confounded, as if he could not believe it.
-“The worthless rascal!” he exclaimed, “the idea of his audacity! Why, during the last four months, I have given him more than twenty thousand francs, which I would not have done except to prevent him from applying to you, as he constantly threatened to do.”
-Seeing an expression of doubtful surprise upon Mme. Fauvel’s face, Louis arose, and took from his desk some receipts signed by Raoul. The total amount was twenty-three thousand five hundred francs.
-Mme. Fauvel was shocked and amazed.
-“He has obtained forty thousand francs from me,” she faintly said, “so that altogether he has spent sixty thousand francs in four months.”
-“I can’t imagine what he does with it,” said Clameran, “unless he spends it on actresses.”
-“Good heavens! what can these creatures do with all the money lavished on them?”
-“That is a question I cannot answer, madame.”
-He appeared to pity Mme. Fauvel sincerely; he promised that he would at once see Raoul, and reason with him about the shameful life he was leading; perhaps he could be persuaded to reform.
-
-===Chinese===
-
-她对此信得十成十：倘若事情只关系到她一人，她必会硬顶住这盘剥，笃定那威胁着要揭发的丑事永远不会发生。
-浑身一颤地记起克拉默朗某些眼色，她猜到了真相：这一切暗中的运作，为的就是逼她做他的妻子。
-她既打定主意牺牲自己，便顾不得对这个男人的厌恶，只求这事早点了断；什么都强似这可怕的煎熬、强似拉乌尔逼她过的这种受刑的日子。她觉得再等下去、再受下去，自己的勇气就要支撑不住了。
-“姨妈，您越早见德·克拉默朗先生，对咱们越有利。”商量过这个打算后，她说。
-第二天，佛维尔太太先递了短笺说明来意，随后到卢浮大饭店拜访侯爵。
-他接待她时客气得冷淡而刻板，像个被人错怪、受了冤屈的人。
-听完她讲述拉乌尔的荒唐行径，他义愤填膺，发誓很快就会叫那狠心贼后悔。
-可等佛维尔太太说到被勒索去的巨款，克拉默朗像是惊呆了，简直不敢相信。
-“这个不成器的坏种！”他嚷道，“他好大的胆！这四个月里，我给过他两万多法郎，若不是他屡屡扬言要来找您，我才不给呢。”
-见佛维尔太太脸上又惊又疑，路易起身，从书桌里取出几张拉乌尔签字的收条。总额两万三千五百法郎。
-佛维尔太太又惊又愕。
-“他从我这里拿走了四万法郎，”她声音发虚地说，“加起来，他四个月里花掉了六万法郎。”
-“我想不出他拿这些钱干什么去了，”克拉默朗说，“除非全撒在女演员身上了。”
-“老天爷！这些货色拿这么多泼在她们身上的钱做什么用呢？”
-“这个问题我回答不了，太太。”
-他显得真心怜惜佛维尔太太；答应立刻去找拉乌尔，劝他别再过那种可耻的日子；兴许还能劝得他改邪归正。
-
-===Original===
-
-Finally, after many protestations of friendship, he wound up by placing his fortune at her disposal.
-Although Mme. Fauvel refused his offer, she appreciated the kindness of it, and on returning home said to Madeleine:
-“Perhaps we have mistaken his character; he may be a good man after all.”
-Madeleine sadly shook her head. She had anticipated just what happened. Clameran’s magnanimity and generosity confirmed her presentiments.
-Raoul came to see his uncle, and found him radiant.
-“Everything is going on swimmingly, my smart nephew,” said Clameran; “your receipts acted like a charm. Ah, you are a partner worth having. I congratulate you upon your success. Forty thousand francs in four months!”
-“Yes,” said Raoul carelessly. “I got about that much from pawnbrokers.”
-“Pests! Then you must have a nice little sum laid by.”
-“That is my business, uncle, and not yours. Remember our agreement. I will tell you this much: Mme. Fauvel and Madeleine have turned everything they could into money; they have nothing left, and I have had enough of my role.”
-“Your role is ended. I forbid you to hereafter ask for a single centime.”
-“What are you about to do? What has happened?”
-“The mine is loaded, nephew, and I am awaiting an opportunity to set fire to it.”
-Louis de Clameran relied upon making his rival, Prosper Bertomy, furnish him this ardently desired opportunity.
-He loved Madeleine too passionately to feel aught save the bitterest hate toward the man whom she had freely chosen, and who still possessed her heart.
-Clameran knew that he could marry her at once if he chose; but in what way? By holding a sword of terror over her head, and forcing her to be his. He became frenzied at the idea of possessing her person, while her heart and soul would always be with Prosper.
-Thus he swore that, before marrying, he would so cover Prosper with shame and ignominy that no honest person would speak to him. He had first thought of killing him, but, fearing that Madeleine would enshrine and worship his memory, he determined to disgrace him.
-He imagined that there would be no difficulty in ruining the unfortunate young man. He soon found himself mistaken.
-Though Prosper led a life of reckless dissipation, he preserved order in his disorder.
-
-===Chinese===
-
-最后，赌咒发誓地叙了一通交情，他把他的财产交由她随意支配作收梢。
-佛维尔太太虽没领这份情，心里却领这份好意，回家后对玛德莱娜说：
-“也许咱们看错了他的为人；他说不定到底是个好人。”
-玛德莱娜难过地摇了摇头。后来的事她全料到了。克拉默朗的大度与慷慨，坐实了她的预感。
-拉乌尔来见伯父，见他容光焕发。
-“一帆风顺，我机灵的侄儿，”克拉默朗说，“你那几张收条立了奇功。啊，你这合伙人真值。恭喜你马到成功。四个月四万法郎！”
-“是啊，”拉乌尔漫不经心地说，“当铺里大约也当了这么多。”
-“好家伙！那你准攒下不小的一笔了。”
-“那是我的事，伯父，不劳您费心。别忘了咱们的协约。我只告诉您一句：佛维尔太太和玛德莱娜能变卖的都变卖了；她们一无所有了，我的戏也演够了。”
-“你的戏演完了。我禁止你今后再要一个生丁。”
-“您要干什么？出什么事了？”
-“地雷埋好了，侄儿，我就等个机会点火。”
-路易·德·克拉默朗指望让他的情敌普罗斯佩·贝托米（Prosper Bertomy）来为他提供这个梦寐以求的机会。
-他爱玛德莱娜爱得太狂热，对这个由她自主挑中、至今仍占据着她芳心的人，除了刻骨的恨再无别的感情。
-克拉默朗知道，只要他愿意，马上就能娶到她；可是用什么法子？用一柄悬在她头顶的恐怖之剑，强迫她属于他。一想到占有的只是她的人、而她的心和魂永远在普罗斯佩那里，他就狂怒。
-于是他发誓：成亲之前，定要把普罗斯佩糟践得臭名昭著，没有一个体面人肯同他讲话。他起先想杀了他，又怕玛德莱娜把他的亡灵供起来朝拜，便决定毁他的名声。
-他以为毁掉这个不幸的年轻人不费吹灰之力。他很快就发现自己错了。
-普罗斯佩虽然过着放浪的生活，乱中却自有章法。
-
-===Original===
-
-If in a state of miserable entanglement, and obliged to resort to all sorts of makeshifts to escape his creditors, his caution prevented the world from knowing it.
-Vainly did Raoul, with his pockets full of gold, try to tempt him to play high; every effort to hasten his ruin failed.
-When he played he did not seem to care whether he lost or won; nothing aroused him from his cold indifference.
-His friend Nina Gypsy was extravagant, but her devotion to Prosper restrained her from going beyond certain limits.
-Raoul’s great intimacy with Prosper enabled him to fully understand the state of his mind; that he was trying to drown his disappointment in excitement, but had not given up all hope.
-“You need not hope to beguile Prosper into committing any piece of folly,” said Raoul to his uncle; “his head is as cool as a usurer’s. He never goes beyond a certain degree of dissipation. What object he has in view I know not. Perhaps, when he has spent his last napoleon, he will blow his brains out; he certainly never will descend to any dishonorable act. As to tampering with the money-safe entrusted to his keeping﻿—”
-“We must force him on,” replied Clameran, “lead him into extravagances, make Gypsy call on him for costly finery, lend him plenty of money.”
-Raoul shook his head, as if convinced that his efforts would be vain.
-“You don’t know Prosper, uncle: we can’t galvanize a dead man. Madeleine killed him the day she discarded him. He takes no interest in anything on the face of the earth.”
-“We can wait and see.”
-They did wait; and, to the great surprise of Mme. Fauvel, Raoul once more became an affectionate and dutiful son, as he had been during Clameran’s absence. From reckless extravagance he changed to great economy. Under pretext of saving money, he remained at Vésinet, although it was very uncomfortable and disagreeable there in the winter. He said he wished to expiate his sins in solitude. The truth was, that, by remaining in the country, he insured his liberty, and escaped his mother’s visits.
-It was about this time that Mme. Fauvel, charmed with the improvement in Raoul, asked her husband to give him some employment.
-M. Fauvel was delighted to please his wife, and at once offered Raoul the place of corresponding clerk with a salary of five hundred francs a month.
-
-===Chinese===
-
-纵然债台高筑、被逼得使出百样花招躲债主，他的谨慎也不让外人知道半分。
-拉乌尔口袋里揣满金子，千方百计引他下大注，全是白费；想催他快点败落的努力一一落空。
-上了赌桌，他输赢仿佛都不放在心上；什么都搅不动他那副冷冷的麻木。
-他的朋友妮娜·吉卜赛花钱大手大脚，但她对普罗斯佩的一片痴心使她不敢越过一定的界线。
-拉乌尔与普罗斯佩交情极深，把他的心思摸了个透：他是在借刺激浇失意之愁，却还没有死心。
-“您别指望哄普罗斯佩干出什么蠢事，”拉乌尔对叔父说，“他的脑子比高利贷的还冷。他放荡从不超过一定的限度。他心里打着什么主意我不知道。也许等他花掉最后一个拿破仑金币，他会崩了自己的脑袋；但他决不会堕落到干出不名誉的事。至于让他打他保管的那只保险柜的主意——”
-“咱们得逼他往前走，”克拉默朗答道，“引他穷奢极欲，叫吉卜赛向他索要昂贵的首饰衣裳，再多多借钱给他。”
-拉乌尔直摇头，像是断定这些努力终归无用。
-“您不了解普罗斯佩，叔父：死人身上通不得电。玛德莱娜甩掉他那天，他就死了。他对世上的任何东西都提不起兴致。”
-“走着瞧。”
-他们果然等着瞧；而令佛维尔太太大为惊奇的是，拉乌尔又变回了那个孝顺儿子，同克拉默朗不在家时一模一样。他由穷奢极欲一变而为极其节俭。他借口省钱，一直待在韦西内，尽管那里冬天既不舒服也不惬意。他说他愿在孤独中赎自己的罪。实情是：待在乡下，他保全了自由，躲开了母亲的探视。
-也就在这时候，佛维尔太太见拉乌尔大有长进，喜不自胜，便求丈夫给他安排个差事。
-佛维尔先生乐得讨太太欢心，当即提出让拉乌尔做文书往来员，月薪五百法郎。
-
-===Original===
-
-The appointment pleased Raoul; but, in obedience to Clameran’s command, he refused it, saying his vocation was not banking.
-This refusal so provoked the banker, that he told Raoul, if he was so idle and lazy, not to call on him for money again, or expect him to do anything to assist him. Raoul seized this pretext for ostensibly ceasing his visits.
-When he wanted to see his mother, he would come in the afternoon, when he knew that M. Fauvel would be from home; and he only came often enough to keep informed of what was going on in the household.
-This sudden lull after so many storms appeared ominous to Madeleine. She was more certain than ever that the plot was now ripe, and would suddenly burst upon them, without warning. She did not impart her presentiment to her aunt, but prepared herself for the worst.
-“What can they be doing?” Mme. Fauvel would say; “can they have ceased to persecute us?”
-“Yes: what can they be doing?” Madeleine would murmur.
-Louis and Raoul gave no signs of life, because, like expert hunters, they were silently hiding, and watching for a favorable opportunity of pouncing upon their victims.
-Never losing sight of Prosper for a day, Raoul had exhausted every effort of his fertile mind to compromise his honor, to insnare him into some inextricable entanglement. But, as he had foreseen, the cashier’s indifference offered little hope of success.
-Clameran began to grow impatient at this delay, and had fully determined to bring matters to a crisis himself, when one morning, about three o’clock, he was aroused by Raoul.
-He knew that some event of great importance must have happened, to make his nephew come to his house at this hour of the morning.
-“What is the matter?” he anxiously inquired.
-“Perhaps nothing; perhaps everything. I have just left Prosper.”
-“Well?”
-“I had him, Mme. Gypsy, and three other friends to dine with me. After dinner, I made up a game of baccarat, but Prosper took no interest in it, although he was quite tipsy.”
-“You must be drunk yourself to come here waking me up in the middle of the night, to hear this idle gabble,” said Louis angrily. “What the devil do you mean by it?”
-“Now, don’t be in a hurry; wait until you hear the rest.”
-“*Morbleu!* speak, then!”
-“After the game was over, we went to supper; Prosper became intoxicated, and betrayed the secret name with which he closes the money-safe.”
-
-===Chinese===
-
-这份差事正中拉乌尔下怀；可他奉克拉默朗之命谢绝了，说自己不是干银行的材料。
-这番回绝大大触怒了银行家，他放话说，拉乌尔既然这样游手好闲，就别再向他开口要钱，也别指望他帮衬。拉乌尔正好抓住这个由头，公开不再登门。
-他想见母亲时，就挑下午来——他知道那个钟点佛维尔先生不在家；来的次数也只够他摸清这一家的动静。
-这么多场风暴过后突然风平浪静，在玛德莱娜看来凶多吉少。她比任何时候都确信：阴谋已经熟透，会不宣而至、轰然炸响。她没把预感告诉姨妈，只暗暗准备着最坏的临头。
-“他们在干什么呢？”佛维尔太太总念叨，“难道他们不逼害咱们了？”
-“是啊，他们在干什么呢？”玛德莱娜会低声应和。
-路易和拉乌尔毫无动静，因为像老练的猎人一样，他们正悄没声地潜伏着，窥伺一个扑向猎物的良机。
-拉乌尔一天也没放松盯普罗斯佩的梢，他那颗富于才思的脑袋把什么招数都使尽了，想玷污他的名誉、诱他堕入无法脱身的圈套。但正如他所料，这位出纳员的心如死灰让人没多少指望。
-迟迟不动手，克拉默朗渐渐不耐烦了，正决意自己出面摊牌，一天凌晨三点钟上下，拉乌尔把他闹醒了。
-他知道必是出了大事，否则侄儿决不会在这个时辰找上门来。
-“出什么事了？”他急急地问。
-“也许没什么；也许什么都有。我刚从普罗斯佩那儿来。”
-“说下去。”
-“我请了他、吉卜赛太太，还有三个朋友吃饭。饭后，我张罗了一桌巴卡拉，可普罗斯佩一点兴致也没有，尽管他已经喝得半醉。”
-“你自己准是喝醉了，才半夜三更跑来叫醒我，听你这些闲篇儿，”路易恼火地说，“你到底搞什么鬼？”
-“别急嘛；听我把话说完。”
-“见鬼！那就快说！”
-“牌局散了，我们去吃夜宵；普罗斯佩喝高了，漏出了他锁保险柜用的那个秘密字眼。”
-
-===Original===
-
-At these words Clameran uttered a cry of triumph.
-“What was the word?”
-“The name of his friend.”
-“Gypsy! Yes, that would be five letters.”
-Louis was so excited that he jumped out of bed, slipped on his dressing-gown, and began to stride up and down the chamber.
-“Now we have got him!” he said with vindictive satisfaction. “There’s no chance of escape for him now! Ah, the virtuous cashier won’t touch the money confided to him: so we must touch it for him. The disgrace will be just as great, no matter who opens the safe. We have the word; you know where the key is kept.”
-“Yes; when M. Fauvel goes out he always leaves the key in the drawer of his secretary, in his chamber.”
-“Very good. Go and get this key from Mme. Fauvel. If she does not give it up willingly, use force: so that you get it, that is the point; then open the safe, and take out every franc it contains. Ah, Master Bertomy, you shall pay dear for being loved by the woman whom I love!”
-For five minutes Clameran indulged in such a tirade of abuse against Prosper, mingled with rhapsodies of love for Madeleine, that Raoul thought him almost out of his mind.
-“Before crying victory,” he said, “you had better consider the drawbacks and difficulties. Prosper might change the word tomorrow.”
-“Yes, he might; but it is not probable he will; he will forget what he said while drunk; besides, we can hasten matters.”
-“That is not all. M. Fauvel has given orders that no large sum shall be kept in the safe overnight; before closing the bank everything is sent to the Bank of France.”
-“A large sum will be kept there the night I choose.”
-“You think so?”
-“I think this: I have a hundred thousand crowns deposited with M. Fauvel: and if I desire the money to be paid over to me early some morning, directly the bank is opened, of course the money will be kept in the safe the previous night.”
-“A splendid idea!” cried Raoul admiringly.
-It was a good idea; and the plotters spent several hours in studying its strong and weak points.
-Raoul feared that he would never be able to overcome Mme. Fauvel’s resistance. And, even if she yielded the key, would she not go directly and confess everything to her husband? She was fond of Prosper, and would hesitate a long time before sacrificing him.
-But Louis felt no uneasiness on this score.
-“One sacrifice necessitates another,” he said: “she has made too many to draw back at the last one.
-
-===Chinese===
-
-一听这话，克拉默朗发出一声得胜的欢呼。
-“是什么字眼？”
-“他朋友的名字。”
-“吉卜赛！对，正好五个字母。”
-路易激动得一跃下床，披上晨衣，在屋里大步踱起来。
-“这下他落在咱们手里了！”他恶狠狠地快意道，“这下他插翅难逃！啊，这位廉洁的出纳员不肯碰托付给他的钱：那咱们就替他碰。不管是谁开的柜，丢的脸一样大。字眼咱们有了；钥匙收在哪儿你也知道。”
-“知道；佛维尔先生出门时，总把钥匙留在卧房写字台的抽屉里。”
-“很好。去找佛维尔太太要这把钥匙。她若不肯痛快交出，就动硬的：拿到手是正经；然后开柜，把里面的法郎一个不剩全取出来。啊，贝托米先生，我爱的女人爱你，就凭这个，你要付出大代价！”
-足足五分钟，克拉默朗把痛骂普罗斯佩和礼赞玛德莱娜的狂言混作一团，滔滔不绝，拉乌尔只当他险些疯了。
-“先别急着喊胜利，”他说，“您最好掂掂难处。普罗斯佩明天兴许就换字眼了。”
-“兴许；可未必会；他醉话里说的什么，自己就会忘；再说了，咱们可以催着办。”
-“还不止呢。佛维尔先生有令，保险柜里过夜不得存放巨款；银行打烊前，一切都解送法兰西银行。”
-“我选定哪天夜里，哪天夜里就有巨款。”
-“您这么想？”
-“我是这么想的：我有十万埃居存在佛维尔先生那里：我要是吩咐哪天早上银行一开门就付款，那头天夜里，这笔钱自然得锁在保险柜里。”
-“妙计！”拉乌尔叹服地喊道。
-确是好主意；两个阴谋家花了几个钟头推敲它的强弱之处。
-拉乌尔怕自己终究拗不过佛维尔太太的抗拒。况且就算她交出钥匙，难道她不会径直去向丈夫和盘托出？她疼普罗斯佩，牺牲他之前必会踌躇再三。
-这一点路易倒毫不担心。
-“有第一回牺牲就有第二回，”他说，“她牺牲的太多了，最后一回决不会缩手。
-
-===Original===
-
-She sacrificed her adopted daughter; therefore she will sacrifice a young man, who is, after all, a comparative stranger to her.”
-“But madame will never believe any harm of Prosper; she will always have faith in his honor; therefore﻿—”
-“You talk like an idiot, my verdant nephew!”
-Before the conversation had ended, the plan seemed feasible. The scoundrels made all their arrangements, and fixed the day for committing the crime.
-They selected the evening of the 7th of February, because Raoul knew that M. Fauvel would be at a bank-director’s dinner, and Madeleine was invited to a party on that evening.
-Unless something unforeseen should occur, Raoul knew that he would find Mme. Fauvel alone at half-past eight o’clock.
-“I will ask M. Fauvel this very day,” said Clameran, “to have my money on hand for Tuesday.”
-“That is a very short notice, uncle,” objected Raoul. “You know there are certain forms to be gone through, and he can claim a longer time wherein to pay it over.”
-“That is true, but our banker is proud of always being prepared to pay any amount of money, no matter how large; and if I say I am pressed, and would like to be accommodated on Tuesday, he will make a point of having it ready for me. Now, you must ask Prosper, as a personal favor to you, to have the money on hand at the opening of the bank.”
-Raoul once more examined the situation, to discover if possible a grain of sand which might be converted into a mountain at the last moment.
-“Prosper and Gypsy are to be at Vésinet this evening,” he said, “but I cannot ask them anything until I know the banker’s answer. As soon as you arrange matters with him, send me word by Manuel.”
-“I can’t send Manuel, for an excellent reason; he has left me; but I can send another messenger.”
-Louis spoke the truth; Manuel was gone. He had insisted on keeping Gaston’s old servant in his service, because he thought it imprudent to leave him at Oloron, where his gossiping might cause trouble.
-He soon became annoyed by Manuel’s loyalty, who had shared the perils and good fortunes of an excellent master for many years; and determined to rid himself of this last link which constantly reminded him of Gaston. The evening before, he had persuaded Manuel to return to Arenys-de-mer, a little port of Catalonia, his native place; and Louis was looking for another servant.
-After breakfasting together, they separated.
-
-===Chinese===
-
-“她连自己抚养的闺女都牺牲了；那么她也会牺牲一个年轻男人——说到底，那人于她不过半个外人。”
-“可太太绝不会相信普罗斯佩会做坏事；她永远信得过他的操守；所以——”
-“你说的是蠢话，我嫩得很的侄儿！”
-谈话结束之前，计划看来可行了。两个恶棍把一切安排停当，定下了作案的日子。
-他们选定了 2 月 7 日晚上，因为拉乌尔知道佛维尔先生那晚要出席银行董事的晚宴，而玛德莱娜也应邀赴一个晚会。
-只要不出岔子，拉乌尔知道八点半他会撞见佛维尔太太独自在家。
-“我今天就跟佛维尔先生说，”克拉默朗道，“让我的钱周二备好。”
-“这么急可够呛，叔父，”拉乌尔提出异议，“您知道有些手续得走，他可以要求宽限些时日再付。”
-“不假，可咱们的银行家素来自负，无论多大数目的钱，随时拿得出来；我只要说手头紧、想周二行个方便，他必会专程替我备齐。接下来，你要以私交求普罗斯佩，请他银行一开门就把款子点好。”
-拉乌尔又把形势检视了一遍，想找出万一哪粒沙子临了能变成一座山。
-“普罗斯佩和吉卜赛今晚要来韦西内，”他说，“可银行家没回话之前，我没法向他们开口。您跟他一谈妥，就让曼努埃尔捎信给我。”
-“曼努埃尔是派不成了，有个十足的理由：他走了；不过我可以另派人。”
-路易说的是实话；曼努埃尔走了。他先前执意把加斯东的老仆留在身边，是因为觉得把他撂在奥洛龙不妥——那张碎嘴子怕要惹事。
-不久他就嫌曼努埃尔的忠心碍眼了——此人跟随一位好主人多年，同过患难，共过富贵；他决意甩掉这最后一环时常让他想起加斯东的链子。前一天晚上，他说动曼努埃尔回他的老家、加泰罗尼亚的小港口阿雷尼斯-德马尔去了；路易正另物色仆人。
-两人一起用过早餐，分了手。
-
-===Original===
-
-Clameran was so elated by the prospect of success, that he lost sight of the great crime intervening. Raoul was calm, but resolute. The shameful deed he was about to commit would give him riches, and release him from a hateful servitude. His one thought was liberty, as Louis’s was Madeleine.
-Everything seemed to progress finely. The banker did not ask for the notice of time, but promised to pay the money at the specified hour. Prosper said he would have it ready early in the morning.
-The certainty of success made Louis almost wild with joy. He counted the hours, and the minutes, which passed but too slowly.
-“When this affair is ended,” he said to Raoul, “I will reform and be a model of virtue. No one will dare hint that I have ever indulged in any sins, great or small.”
-But Raoul became more and more sad as the time approached. Reflection gradually betrayed the blackness of the contemplated crime.
-Raoul was bold and determined in the pursuit of his own gratifications and wickedness; he could smile in the face of his best friend, while cheating him of his last napoleon at cards; and he could sleep well after stabbing his enemy in the heart; but he was young.
-He was young in sin. Vice had not yet penetrated to his marrowbones: corruption had not yet crowded into his soul enough to uproot and destroy every generous sentiment.
-It had not been so very long since he had cherished a few holy beliefs. The good intentions of his boyhood were not quite obliterated from his sometimes reproachful memory.
-Possessing the daring courage natural to youth, he despised the cowardly part forced upon him; this dark plot, laid for the destruction of two helpless women, filled him with horror and disgust. His heart revolted at the idea of acting the part of Judas toward his mother to betray her between two kisses.
-Disgusted by the cool villainy of Louis, he longed for some unexpected danger to spring up, some great peril to be braved, so as to excuse himself in his own eyes, to give him the spirit to carry through the scheme; for he would like to reap the benefits without doing the revolting work.
-But no; he well knew that he ran no risk, not even that of being arrested and sent to the galleys. For he was certain that, if M. Fauvel discovered everything, he would do his best to hush it up, to conceal every fact connected with the disgraceful story which would implicate his wife.
-
-===Chinese===
-
-眼看要成功，克拉默朗得意忘形，把横在中间的那桩大罪忘在了脑后。拉乌尔平静而决绝。他即将犯下的无耻勾当会带给他财富，把他从可憎的奴役中解脱出来。他一心想的是自由，正如路易一心想的是玛德莱娜。
-一切都进展顺利。银行家没有要求事先通知的期限，答应按时付款。普罗斯佩说一早就会把钱备妥。
-成功在握，路易乐得几乎发狂。他数着钟点，数着分钟，而时间偏过得那么慢。
-“这事一了，”他对拉乌尔说，“我就洗心革面，做个德行的楷模。谁也别想暗示我犯过什么罪，大罪小罪都没有。”
-可是时辰越近，拉乌尔越愁。细想之下，那桩预谋的罪行越来越露出它的黑心肠。
-拉乌尔追自己的享乐、行自己的恶时，胆大手狠；他能对着最好的朋友满脸堆笑，同时在牌桌上骗走他最后一个拿破仑；他能在捅穿仇人心窝之后睡得香甜；可他到底年轻。
-作恶这方面他还年轻。罪恶还没渗进他的骨髓：堕落还没在他灵魂里挤满到连一点慷慨的情操都容不下、铲除净尽的地步。
-他心里存着几样神圣的信念，也还是不久前的事。少年时代那些善良的心愿，还没有从他那份时而自责的记忆里抹尽。
-他自有青年人天生的血气之勇，因而鄙夷硬派给他的这个怯懦角色；这场为毁灭两个无助的女人而设下的黑暗阴谋，令他憎恶作呕。一想到要在母亲面前扮演犹大、在两个亲吻之间出卖她，他心里就造反。
-路易那份不动声色的歹毒叫他厌恶，他巴不得凭空冒出什么意外的危险、什么非面对不可的大险，好让自己在自己眼里有个交代，鼓起劲头把这出戏演到底；因为好处他想要，这倒胃口的脏活他不想干。
-可是没有；他清楚得很，自己连一点儿风险都没有，连被捕、充军划船的险都没有。因为他确信，佛维尔先生就算发现了一切，也会竭力捂盖子，把这件牵连他妻子的丑事的每一个细节都藏起来。
-
-===Original===
-
-Although he was careful not to breathe it to Clameran, he felt a sincere affection for Mme. Fauvel, and was touched by the indulgent fondness which she so unchangingly lavished upon him. He had been happy at Vésinet, while his accomplice, or rather his master, was at Oloron. He would have been glad to lead an honest life, and could not see the sense of committing a crime when there was no necessity for it. He hated Clameran for not consenting to let the matter drop, now that he was rich enough to live in affluence the rest of his life, and who, for the sake of gratifying a selfish passion, was abusing his power, and endangering the safety and happiness of so many people. He longed for an opportunity of thwarting his plots, if it could be done without also ruining himself.
-His resolution, which had been so firm in the beginning, was growing weaker and weaker as the hours rolled on: as the crisis approached, his horror of the deed increased.
-Seeing this uncertain state of Raoul’s mind, Louis never left him, but continued to paint for him a dazzling future, position, wealth, and freedom. Possessing a large fortune, he would be his own master, gratify his every wish, and make amends to his mother for his present undutiful conduct. He urged him to take pride in acting his part in this little comedy, which would soon be over without doing harm to anyone.
-He prepared, and forced his accomplice to rehearse, the scene which was to be enacted at Mme. Fauvel’s, with as much coolness and precision as if it were to be performed at a public theatre. Louis said that no piece could be well acted unless the actor was interested and imbued with the spirit of his role.
-But the more urgently Louis pressed upon him the advantages to be derived from success, the oftener he sounded in his ears the magic words, “five hundred thousand francs,” the more loudly did Raoul’s conscience cry out against the sinful deed.
-On Monday evening, about six o’clock, Raoul felt so depressed and miserable, that he had almost made up his mind to refuse to move another step, and to tell Louis that he must find another tool to carry out his abominable plot.
-“Are you afraid?” asked Clameran, who had anxiously watched these inward struggles.
-“Yes, I am afraid. I am not cursed with your ferocious nature and iron will. I am the most miserable dog living!”
-“Come, cheer up, my boy!
-
-===Chinese===
-
-他虽小心着不对克拉默朗吐露半个字，心里对佛维尔太太却存着真情，她那份始终如一、倾注在他身上的慈爱，也着实打动过他。同伙——不如说主人——在奥洛龙的那阵子，他在韦西内是快活的。他本愿意老老实实过日子；明明无此必要，何苦去犯罪，他想不通。他恨克拉默朗：如今他已阔得够后半生锦衣玉食，偏不肯罢手，为了遂一己私欲，滥用手里的把柄，把这么多人的安宁和幸福推到险地上。他巴不得寻个机会搅了他的局——只要搅局不必同时毁掉他自己。
-他的决心起初那样硬，随着钟点一个个滚过去，越熬越软：关口越近，他对这桩勾当的憎恶越深。
-路易看出拉乌尔心神不定，寸步不离地守着他，不住替他描画锦绣前程：地位、财富、自由。有了大笔家私，他就自己当家，事事如意，还能补偿母亲，赎今日的不孝。他怂恿他把这出很快就要收场、谁也不会伤着的小小喜剧，当成体面差事来演。
-他把要在佛维尔太太家上演的那场戏排了又排，逼着同伙陪练，冷静周到，仿佛要登的是公开剧院的台。路易说，演员不入戏、不吃透角色的魂，哪出戏也演不好。
-可是路易越急切地向他陈说成功的好处，越频频在他耳边念那咒语般的字眼“五十万法郎”，拉乌尔的良心就越大声地抗议这桩罪。
-星期一傍晚六点钟上下，拉乌尔愁苦到几乎打定了主意：再不往前迈一步了，让路易另找工具去干他那可憎的勾当。
-“你怕了？”克拉默朗问，他一直忧心忡忡地注视着这场内心交战。
-“对，我怕。我天生没摊上你那副狼心肠、铁意志。我是天底下最苦的狗！”
-“来，振作点，我的小子！
-
-===Original===
-
-You are not yourself today. Don’t fail me at the last minute, when everything depends upon you. Just think that we have almost finished; one more stroke of our oars, and we are in port. You are only nervous: come to dinner, and a bottle of Burgundy will soon set you right.”
-They were walking along the boulevard. Clameran insisted upon their entering a restaurant, and having dinner in a private room.
-Vainly did he strive, however, to chase the gloom from Raoul’s pale face; he sat listening, with a sullen frown, to his friend’s jests about “swallowing the bitter pill gracefully.”
-Urged by Louis, he drank two bottles of wine, in hopes that intoxication would inspire him with courage to do the deed, which Clameran impressed upon his mind *must* and *should* be done before many more hours had passed over his head.
-But the drunkenness he sought came not; the wine proved false; at the bottom of the last bottle he found disgust and rage.
-The clock struck eight.
-“The time has come,” said Louis firmly.
-Raoul turned livid; his teeth chattered, and his limbs trembled so that he was unable to stand on his feet.
-“Oh, I cannot do it!” he cried in an agony of terror and rage.
-Clameran’s eyes flashed with angry excitement at the prospect of all his plans being ruined at the last moment. But he dared not give way to his anger, for fear of exasperating Raoul, whom he knew to be anxious for an excuse to quarrel; so he quietly pulled the bell-rope. A boy appeared.
-“A bottle of port,” he said, “and a bottle of rum.”
-When the boy returned with the bottles, Louis filled a goblet with the two liquors mixed, and handed it to Raoul.
-“Drink this,” he said in a tone of command.
-Raoul emptied the glass at one draught, and a faint color returned to his ashy cheeks. He arose, and snatching up his hat, cried fiercely:
-“Come along!”
-But before he had walked half a square, the factitious energy inspired by drink deserted him.
-He clung to Clameran’s arm, and was almost dragged along in the direction of the banker’s house, trembling like a criminal on his way to the scaffold.
-“If I can once get him in the house,” thought Louis, “and make him begin, the excitement of his mother’s opposition will make him carry it through successfully. The cowardly baby! I would like to wring his neck!”
-
-===Chinese===
-
-你今天不对劲。成败全在你身上，别在最后关头掉我的链子。想想咱们眼看就成了；再一桨，船就进港了。你只是神经过于紧张：吃饭去，一瓶勃艮第下肚，管保你回过魂来。”
-两人正沿着林荫大道走。克拉默朗非要进一家饭馆，开了个单间吃饭。
-然而他白费力气，怎么也驱不散拉乌尔脸上的阴云；那小子绷着脸皱着眉坐在那儿，听朋友打趣说要“体体面面地把苦药丸吞下去”。
-经路易劝，他灌了两瓶酒，指望酒劲给他壮起干那桩事的胆——克拉默朗对他反复敲打：过不了几个钟头，这事非干不可、务必干成。
-可他要的醉意迟迟不来；酒竟也不灵；最后一瓶见了底，他只捞着恶心和火气。
-钟敲了八点。
-“到点了。”路易斩钉截铁地说。
-拉乌尔脸刷地灰了；牙齿打战，两条腿抖得站都站不住。
-“哦，我干不了！”他又怕又急地喊。
-眼看全部计划要毁在最后关头，克拉默朗眼里冒火。可他不敢发作，生怕激恼拉乌尔——他知道这小子正愁找不着由头翻脸呢；于是他不声不响地拉了拉铃绳。一个小侍者进来了。
-“一瓶波特酒，”他说，“一瓶朗姆酒。”
-侍者把酒取来，路易把两种酒兑满一大杯，递给拉乌尔。
-“喝了。”他命令道。
-拉乌尔一仰脖灌了个底朝天，灰败的脸颊上泛回一丝血色。他站起身，一把抓起帽子，狠狠地喊：
-“走！”
-可还没走完半条街，酒撑起来的那股虚劲就泄了。
-他死死攀着克拉默朗的胳膊，几乎是被拖往银行家宅邸的，一路抖得像个押赴刑场的死囚。
-“只要把他弄进那座房子，”路易心想，“逼他开了头，他母亲一抵抗，他一激，就自然会干到底。这慫包娃娃！真想拧断他的脖子！”
-
-===Original===
-
-Although his breast was filled with these thoughts and fears, he was careful to conceal them from Raoul, and said soothingly:
-“Now, don’t forget our arrangement, and be careful how you enter the house; everything depends upon your being unconcerned and cool, to avoid arousing suspicion in the eyes of anyone you may meet. Have you a pistol in your pocket?”
-“Yes, yes! Let me alone!”
-It was well that Clameran had accompanied Raoul; for, when he got in sight of the door, his courage gave way, and he longed to retreat.
-“A poor, helpless woman!” he groaned, “and an honest man who pressed my hand in friendship yesterday, to be cowardly ruined, betrayed by me! Ah, it is too base! I cannot!”
-“Come, don’t be a coward! I thought you had more nerve. Why, you might as well have remained virtuous and honest; you will never earn your salt in this sort of business.”
-Raoul overcame his weakness, and, silencing the clamors of his conscience, rushed up the steps, and pulled the bell furiously.
-“Is Mme. Fauvel at home?” he inquired of the servant who opened the door.
-“Madame is alone in the sitting-room adjoining her chamber,” was the reply.
-Raoul went upstairs.
-
-===Chinese===
-
-他胸中尽管翻腾着这些念头和火气，表面上却小心瞒着拉乌尔，好言哄道：
-“记着咱们的章程，进门的做派要当心；全看你能不能装得若无其事、镇定自若，别让撞见的人起疑。口袋里手枪带了吗？”
-“带了，带了！别烦我！”
-幸亏克拉默朗陪着拉乌尔；因为一望见那扇门，他的勇气就垮了，直想往回缩。
-“一个孤苦无助的女人！”他呻吟道，“还有一个昨天亲亲热热握我手的正派人，要被我卑鄙地毁掉、出卖！啊，太下作了！我办不到！”
-“得了，别慫！我还当你有几分胆量。哼，你干脆当初就做你的正人君子得了；干这行，你永远混不出饭钱来。”
-拉乌尔压下了软弱，喝住良心的吵嚷，冲上台阶，狠狠拽响了门铃。
-“佛维尔太太在家吗？”他问开门的仆人。
-“太太独自在卧房隔壁的小客厅里。”仆人答道。
-拉乌尔上楼去了。
 
 ## XV / 十五
 ===Original===
@@ -12035,6 +10531,813 @@ He had sent the following significant telegram to Raoul the night previous: “I
 两周后，他把铁厂事务托付给主管工程师在他离开期间代管，登上了去巴黎的火车。
 前一夜，他给拉乌尔发了一封意味深长的电报：“明日见你。”
 
+## XIX / 十九
+===Original===
+
+Faithful to the programme laid down by his accomplice, while Louis watched at Oloron, Raoul remained in Paris with the purpose of recovering the confidence and affection of Mme. Fauvel, and of lulling any suspicions which might arise in her breast.
+The task was difficult, but not impossible.
+Mme. Fauvel had been distressed by Raoul’s wild extravagance, but had never ceased to love him.
+Whatever faults he had committed, whatever future follies he might indulge in, he would always remain her best-loved child, her firstborn, the living image of her noble, handsome Gaston, the lover of her youth.
+She adored her two sons, Lucien and Abel; but she could not overcome an indulgent weakness for the unfortunate child, torn from her arms the day of his birth, abandoned to the mercies of hired strangers, and for twenty years deprived of home influences and a mother’s love.
+She blamed herself for Raoul’s misconduct, and accepted the responsibility of his sins, saying to herself, “It is my fault. But for me, he would not have been exposed to the temptations of the world.”
+Knowing these to be her sentiments, Raoul did not hesitate to take advantage of them.
+Never were more irresistible fascinations employed for the accomplishment of a wicked object. Beneath an air of innocent frankness, this precocious scoundrel concealed wonderful astuteness and penetration. He could at will adorn himself with the confiding artlessness of youth, so that angels might have yielded to the soft look of his large dark eyes. There were few women living who could have resisted the thrilling tones of his sympathetic voice.
+During the month of Louis’s absence, Mme. Fauvel was in a state of comparative happiness.
+Never had this mother and wife﻿—this pure, innocent woman, in spite of her first and only fault﻿—enjoyed such tranquillity. She felt as one under the influence of enchantment, while revelling in the sunshine of filial love, which almost bore the character of a lover’s passion; for Raoul’s devotion was ardent and constant, his manner so tender and winning, that anyone would have taken him for Mme. Fauvel’s suitor.
+As she was still at her country-seat, and M. Fauvel went into the city every morning at nine o’clock, and did not return till six, she had the whole of her time to devote to Raoul.
+
+===Chinese===
+
+拉乌尔谨遵同伙定下的方案：路易在奥洛龙（Oloron）守望期间，他留在巴黎，一心要重新赢得佛维尔太太的信任和疼爱，消解她心头可能泛起的一切疑心。
+这差事难，却不是办不到。
+拉乌尔的荒唐挥霍让佛维尔太太痛心，可她对他的爱从未断过。
+无论他犯下什么过错，无论他将来还要怎样胡闹，他永远是她最心疼的孩子，她的头生子，她那高贵英俊的加斯东（Gaston）——她青春时代的爱人——的活画像。
+她疼爱自己的两个儿子吕西安和阿贝尔；可对那个不幸的孩子，她总禁不住一味娇惯——他出生当天就被夺出她的怀抱，丢给拿钱办事的陌生人之手，二十年没有沾过家的熏陶、母亲的爱。
+拉乌尔学坏，她怪自己，把他的罪过揽到自己身上，心里说：“这是我的错。若不是为了我，他也不会经受这世上的种种诱惑。”
+拉乌尔摸准了她的心思，便毫不客气地加以利用。
+为着一个卑鄙的目的，从来没有人使出过比这更叫人抵挡不住的魅力。这个早熟的恶棍，一副天真爽直的神气底下，藏着惊人的狡黠和通透。他随时能给自己披上少年人那种推心置腹的天真，连天使见了他那双温柔的黑眼睛也会心软。世上没有几个女人挡得住他那副善解人意的嗓音。
+路易不在的那一个月，佛维尔太太过得相对说是幸福的。
+这位母亲、这位妻子——这个尽管有过初犯、也是唯一一次过失、却依然纯洁无辜的女人——从来没有享受过这样的安宁。她像中了魔似的，陶醉在儿子的孝爱的阳光里；这份爱几乎带着情人般的热度，因为拉乌尔的殷勤炽热而不间断，他的态度那样温柔讨喜，谁见了都要当他是在向佛维尔太太献殷勤的求婚者。
+她还住乡下宅子里，佛维尔先生每天早上九点进城，六点才回来，她的全部时间都可以用在拉乌尔身上。
+
+===Original===
+
+When she had spent the morning with him at his house in Vésinet, she would often bring him home to dine and spend the evening with her.
+All his past faults were forgiven, or rather the whole blame of them was laid upon Clameran; for, now that he was absent, had not Raoul once more become her noble, generous, affectionate son, the pride and consolation of her life?
+Raoul enjoyed the life he was leading, and took such an interest in the part that he was playing, that his acting was perfect. He possessed the faculty which makes cheats successful, faith in his own impostures. Sometimes he would stop to think whether he was telling the truth, or acting a shameful comedy.
+His success was wonderful. Even Madeleine, the prudent, distrustful Madeleine, without being able to shake off her prejudice against the young adventurer, confessed that perhaps she had been influenced by appearances, and had judged unjustly.
+Raoul not only never asked for money, but even refused it when offered; saying that, now that his uncle was away, his expenses were but trifling.
+Affairs were in this happy state when Louis arrived from Oloron.
+Although now immensely rich, he resolved to make no change in his style of living, but returned to his apartments at the Hotel du Louvre.
+His only outlay was the purchase of a handsome carriage; and this was driven by Manuel, who consented to enter his service, although Gaston had left him a handsome little fortune, more than sufficient to support him comfortably.
+Louis’s dream, the height of his ambition, was to be ranked among the great manufacturers of France.
+He was prouder of being called “iron-founder” than of his marquisate.
+During his adventurous life, he had met with so many titled gamblers and cutthroats, that he no longer believed in the prestige of nobility. It was impossible to distinguish the counterfeit from the genuine. He thought what was so easily imitated was not worth the having.
+Dearly bought experience had taught him that our unromantic century attaches no value to armorial bearings, unless their possessor is rich enough to display them upon a splendid coach.
+One can be a marquis without a marquisate, but it is impossible to be a forge-master without owning ironworks.
+Louis now thirsted for the homage of the world. All the badly digested humiliations of the past weighed upon him.
+
+===Chinese===
+
+上午在韦西内他的家里陪过他之后，她常带他回自己家吃饭、消磨晚上。
+他过去的种种过错都得到了宽恕，或者说，全都记到了克拉默朗头上；因为这家伙既然走了，拉乌尔不是又变回她那个高贵、大方、孝顺的儿子、她一生的骄傲和安慰了吗？
+拉乌尔过得很受用，对他扮演的角色兴味十足，演技因此臻于完美。他有一种使骗子得逞的本事：对自己的骗局深信不疑。有时他也会停下来犯疑：自己是在说着真话呢，还是在演一出无耻的喜剧。
+他大获成功。连玛德莱娜——那个谨慎多疑的玛德莱娜——虽然仍甩不掉对这个年轻冒险家的偏见，也承认自己也许是让表象牵着走了，评判得不公。
+拉乌尔不但从不伸手要钱，人家给他还推辞，说如今叔父不在，他的花销不过区区。
+事情正这样顺遂，路易从奥洛龙回来了。
+他如今虽已豪富，却决意不改变生活方式，仍旧住回卢浮大饭店的套间。
+他唯一的开销是置了一辆漂亮马车；赶车的是曼努埃尔，此人虽然从加斯东那里继承了一小笔可观的家产、足够舒舒服服过日子，还是肯来伺候他。
+路易的梦想、他野心的顶点，是跻身法国大实业家的行列。
+人家叫他“铸铁厂主”，比叫他侯爵他还得意。
+闯荡江湖这些年，他见过太多有头衔的赌棍和刺客，早不信贵族还有什么威光。真货假货根本分不清。他想，这么容易假冒的东西，不值得要。
+惨痛的代价换来的经验告诉他：咱们这个毫无诗意可言的世纪，根本不把纹章当回事——除非纹章的主人富得足以把它炫耀在华丽的马车上。
+可以有没有领地的侯爵，却不能有没有铁厂的铁厂老板。
+路易如今渴求世人的敬意。往日那些咽不下去的屈辱，全压在他心头。
+
+===Original===
+
+He had suffered so much contempt and scorn from his fellow-men, that he burned to avenge himself. After a disgraceful youth, he longed to live a respected and honored old age.
+His past career disturbed him little. He was sufficiently acquainted with the world to know that the noise of his coach-wheels would silence the jeers of those who knew his former life.
+These thoughts fermented in Louis’s brain as he journeyed from Pau to Paris. He troubled his mind not in the least about Raoul, determined to use him as a tool so long as he needed his services, and then pay him a large sum if he would go back to England.
+All these plans and thoughts were afterward found noted down in the diary which he had in his pocket at the time of the journey.
+The first interview between the accomplices took place at the Hotel du Louvre.
+Raoul, having a practical turn of mind, said he thought that they both ought to be contented with the result already obtained, and that it would be folly to try and grasp anything more.
+“What more do we want?” he asked his uncle. “We now possess over a million; let us divide it and keep quiet. We had better be satisfied with our good luck, and not tempt Providence.”
+But this moderation did not suit Louis.
+“I am rich,” he replied, “but I desire more than wealth. I am determined to marry Madeleine: I swear she shall be my wife! In the first place, I madly love her, and then, as the nephew of the most eminent banker in Paris, I at once gain high position and public consideration.”
+“I tell you, uncle, your courtship will involve you in great risks.”
+“I don’t care if it does. I choose to run them. My intention is to share my fortune with you; but I will not do so till the day after my wedding. Madeleine’s fortune will then be yours.”
+Raoul was silent. Clameran held the money, and was therefore master of the situation.
+“You don’t seem to anticipate any difficulty in carrying out your wishes,” he said discontentedly; “how are you to account for your suddenly acquired fortune? M. Fauvel knows that a Clameran lived at Oloron, and had money in his bank. You tell him that you never heard of this person bearing your name, and then, at the end of the month, you come and say that you have inherited his fortune. People don’t inherit fortunes from perfect strangers; so you had better trump up some relationship.”
+
+===Chinese===
+
+他受人白眼和轻贱太多，一心想着报复。荒唐的青年过后，他巴望着过一个受人尊敬、享有体面的晚年。
+他的老底不怎么让他不安。他深谙世道，知道只要他的车轮声一响，那些知道他底细的人的嘲笑自然就哑了。
+从波城回巴黎的路上，这些念头在路易脑子里发酵。拉乌尔的事他一点儿不操心：打定主意用得着他时拿他当工具，用完了，只要他肯回英国去，就塞给他一大笔钱。
+这些计划和念头，后来都在他此行随身携带的日记里找到了记录。
+两个同伙的第一次会面在卢浮大饭店。
+拉乌尔脑瓜子实际，说他觉得两人都该满足于已经到手的东西，再想攫取什么就是愚蠢。
+“还要什么呢？”他问叔父，“咱们如今有一百多万了；分了钱，安分守己得了。运气这样好就该知足，别去试探老天爷。”
+可这种见好就收不合路易的意。
+“我是有钱了，”他答道，“可我要的不止是钱。我打定主意要娶玛德莱娜：我发誓她非做我的妻子不可！第一，我发疯似的爱她；第二，做了巴黎最显赫的银行家的内侄，我立刻就有了高位和众人的敬重。”
+“我告诉你，叔父，你这门亲事要冒大风险。”
+“冒就冒。我乐意冒。我打算把我的财产分你一份；但要等到我婚礼的次日。到那时，玛德莱娜的财产就是你的了。”
+拉乌尔不言语了。钱在克拉默朗手里，局面也就由他做主。
+“你倒像是一点不愁办不成似的，”他不忿地说，“你这突然到手的财产，怎么向人交代？佛维尔先生知道有个克拉默朗住在奥洛龙，有钱存在他银行里。你跟他说从没听说过这个与你同姓的人，然后到了月底，你又来说你继承了他的财产。谁也不会从一个八竿子打不着的陌生人那里继承财产；所以你最好编出点亲戚关系来。”
+
+===Original===
+
+“You are an innocent youth, nephew; your ingenuousness is amusing.”
+“Explain yourself.”
+“Certainly. The banker, his wife, and Madeleine must be informed that the Clameran of Oloron was a natural son of my father, consequently my brother, born at Hamburg, and recognized during the emigration. Of course, he wished to leave his fortune to his own family. This is the story which you must tell Mme. Fauvel tomorrow.”
+“That is a bold step to take.”
+“How so?”
+“Inquiries might be made.”
+“Who would make them? The banker would not trouble himself to do so. What difference is it to him whether I had a brother or not? My title as heir is legally authenticated; and all he has to do is to pay the money he holds, and there his business ends.”
+“I am not afraid of his giving trouble.”
+“Do you think that Mme. Fauvel and her niece will ask any questions? Why should they? They have no grounds for suspicion. Besides, they cannot take a step without compromising themselves. If they knew all our secrets I would not have the least fear of their making revelations. They have sense enough to know that they had best keep quiet.”
+Not finding any other objections to make, Raoul said:
+“Very well, then, I obey you; but I am not to call upon Mme. Fauvel for any more money, am I?”
+“And why not, pray?”
+“Because, my uncle, you are rich now.”
+“Suppose I am rich,” replied Louis, triumphantly; “what is that to you? Have we not quarrelled about the means of making this money? and did you not heap abuse upon me until I consider myself justified in refusing you any assistance whatever? However, I will overlook the past. And, when I explain my present plan, you will feel ashamed of your former doubts and suspicion. You will say with me, ‘Success is certain.’ ”
+Louis de Clameran’s scheme was very simple, and therefore unfortunately presented the strongest chances of success.
+“We will go back and look at our balance-sheet. As heretofore, my brilliant nephew, you seem to have misunderstood my management of this affair; I will now explain it to you.”
+“I am listening.”
+“In the first place, I presented myself to Mme. Fauvel, and said not, ‘Your money or your life,’ but ‘Your money or your reputation!’ It was a rude blow to strike, but effective. As I expected, she was frightened, and regarded me with the greatest aversion.”
+“Aversion is a mild term, uncle.”
+“I know that.
+
+===Chinese===
+
+“侄儿，你可真天真；你这份憨直真逗。”
+“说清楚些。”
+“当然。要让银行家、他太太和玛德莱娜知道：奥洛龙那位克拉默朗是我父亲的一个私生子，也就是我的弟弟，生在汉堡，流亡期间才被承认。他自然愿意把财产留给自家亲人。明天你就得把这个故事讲给佛维尔太太听。”
+“这一步可走得胆大。”
+“怎么见得？”
+“人家会去查的。”
+“谁去查？银行家才懒得费这个事。我有没有弟弟，与他何干？我的继承人身份有合法公证；他只消把代管的钱付出来，他的事就完了。”
+“我倒不怕他找麻烦。”
+“你以为佛维尔太太和她侄女会问东问西？她们凭什么问？她们没有起疑的由头。再说，她们一步也动不得，一动就先烧了自己。哪怕她们知道了咱们全部的秘密，我也不怕她们说出去半个字。她们有那个脑子，知道闭嘴最妙。”
+拉乌尔再挑不出别的毛病，便说：
+“那好，我听你的；只是我不用再向佛维尔太太伸手要钱了吧？”
+“请问，为什么不要？”
+“因为，叔父，您如今有钱了。”
+“我有钱又怎样，”路易得意洋洋地答道，“与你何干？为了挣这笔钱的手段，咱们不是吵翻了吗？你当时骂了我个狗血淋头，我如今拒绝再接济你一文钱，还不名正言顺？不过，既往不咎。等我把眼下的计划讲给你听，你会为自己先前的猜疑害臊。到时候你会跟我一起说：‘必成。’”
+路易·德·克拉默朗的计策非常简单，因此不幸的是，成功把握反而最大。
+“咱们回头来对对账。我聪明的侄儿，你照旧像从前那样，好像没看懂我对这件事的操盘；现在我讲给你听。”
+“我听着呢。”
+“第一步，我登门见了佛维尔太太，说的不是‘要钱还是要命’，而是‘要钱还是要名声’！这一手狠，但见效。不出所料，她吓坏了，把我恨到了骨头里。”
+“恨到骨头里，叔父，这话说得还轻了。”
+“我知道。”
+
+===Original===
+
+Then I brought you upon the scene; and, without flattering you in the least, I must say that your opening act was a perfect success. I was concealed behind the curtain, and saw your first interview; it was sublime! She saw you, and loved you: you spoke a few words and won her heart.”
+“And but for you?”
+“Let me finish. This was the first act of our comedy. Let us pass to the second. Your extravagant follies﻿—your grandfather would have said, your dissoluteness﻿—soon changed our respective situations. Mme. Fauvel, without ceasing to worship you﻿—you resemble Gaston *so* closely﻿—was uneasy about you. She was so frightened that she was forced to come to me for assistance.”
+“Poor woman!”
+“I acted my part very well, as you must confess. I was grave, cold, indignant, and represented the distressed uncle to perfection. I spoke of the old probity of the Clamerans, and bemoaned that the family honor should be dragged in the dust by a degenerate descendant. For a short time I triumphed at your expense; Mme. Fauvel forgot her former prejudice against me, and soon showed that she esteemed and liked me.”
+“That must have been a long time ago.”
+Louis paid no attention to this ironical interruption.
+“Now we come to the third scene,” he went on to say, “the time when Mme. Fauvel, having Madeleine for an adviser, judged us at our true value. Oh! you need not flatter yourself that she did not fear and despise us both. If she did not hate you, Raoul, it was because a mother’s heart always forgives a sinful child. A mother can despise and worship her son at the same time.”
+“She has proved it to me in so many touching ways, that!﻿—yes, even I, hardened as I am﻿—was moved, and felt remorse.”
+“*Parbleu!* I have felt some pangs myself. Where did I leave off? Oh, yes! Mme. Fauvel was frightened, and Madeleine, bent on sacrificing herself, had discarded Prosper, and consented to marry me, when the existence of Gaston was suddenly revealed. And what has happened since? You have succeeded in convincing Mme. Fauvel that you are pure, and that I am blacker than hell. She is blinded by your noble qualities, and she and Madeleine regard me as your evil genius, whose pernicious influence led you astray.”
+“You are right, my venerated uncle; that is precisely the position you occupy.”
+“Very good. Now we come to the fifth act, and our comedy needs entire change of scenery.
+
+===Chinese===
+
+“接着我把你请上了场；毫不奉承地说，你的开场戏演得漂亮极了。我就藏在帘子后面，看了你们的第一次会面；真叫绝！她一看见你就爱了你：你几句话就赢得了她的心。”
+“还不是拜您所赐？”
+“让我说完。这是咱们这出喜剧的第一幕。再说第二幕。你那些挥霍荒唐——用你祖父的话说，你那些放浪形骸——很快改变了你我各自的处境。佛维尔太太依然疼你疼得不得了——你跟加斯东太像了——却为你提心吊胆。她怕得没了法子，只好来求我搭把手。”
+“可怜的女人！”
+“我自己的角色也演得不坏，这你不得不认。我庄重、冷淡、义愤填膺，把那个痛心疾首的叔父演得入木三分。我大谈克拉默朗家祖上的清白门风，哀叹家声竟被一个不肖子孙拖进泥里。有一阵子我踩着你占了上风；佛维尔太太忘了先前对我的成见，很快显出她又敬我又喜欢我。”
+“那想必是老黄历了。”
+路易不理会这句挖苦的打岔。
+“现在说第三场，”他接着说，“就是佛维尔太太让玛德莱娜当了参谋、把我们两个称出了真实分量的时候。哦！你别自欺欺人，以为她不怕我们、不鄙薄我们。她所以没有恨你，拉乌尔，是因为母亲的心总是饶恕犯罪的儿女。做母亲的可以一面鄙薄儿子，一面又把他当神拜。”
+“她用那么多动人的方式向我证明了这一点，以致——是的，连我这样铁石心肠的人——也被打动了，也悔愧过。”
+“当然！我自己也扎心过。我说到哪儿了？哦，对！佛维尔太太吓破了胆，玛德莱娜横下心自我牺牲，甩了普罗斯佩，答应嫁给我——就在这时，忽然冒出了加斯东还活着这回事。后来怎样呢？你成功地说服了佛维尔太太：你是清白的，我比地狱还黑。她被你的高贵品质迷住了眼，她和玛德莱娜都把我看作你的恶魔凶星，是我把你带上了邪路。”
+“您说得对，我敬爱的叔父；这正是您如今的地位。”
+“很好。现在到了第五幕，咱们的喜剧得整个换一换布景。
+
+===Original===
+
+We must veer around.”
+“Change our tactics?”
+“You think it difficult, I suppose? Nothing easier. Listen attentively, for the future depends upon your skilfulness.”
+Raoul leaned back in his chair, with folded arms, as if prepared for anything, and said:
+“I am ready.”
+“The first thing for you to do,” said Louis, “is to go to Mme. Fauvel tomorrow, and tell her the story about my natural brother. She will not believe you, but that makes no difference. The important thing is, for you to appear convinced of the truth of what you tell her.”
+“Consider me convinced.”
+“Five days hence, I will call on M. Fauvel, and confirm the notification sent him by my notary at Oloron, that the money deposited in the bank now belongs to me. I will repeat, for his benefit, the story of the natural brother, and ask him to keep the money until I call for it, as I have no occasion for it at present. You, who are so distrustful, my good nephew, may regard this deposit as a guarantee of my sincerity.”
+“We will talk of that another time. Go on.”
+“Then I will go to Mme. Fauvel, and say, ‘Being very poor, my dear madame, necessity compelled me to claim your assistance in the support of my brother’s son, who is also yours. This youth is worthless and extravagant.’ ”
+“Thanks, my good uncle.”
+“ ‘He has poisoned your life when he should have added to your happiness; he is a constant anxiety and sorrow to your maternal heart. I have come to offer my regrets for your past trouble, and to assure you that you will have no annoyance in the future. I am now rich, and henceforth take the whole responsibility of Raoul upon myself. I will provide handsomely for him.’ ”
+“Is that what you call a scheme?”
+“*Parbleu*, you will soon see whether it is. After listening to this speech, Mme. Fauvel will feel inclined to throw herself in my arms, by way of expressing her gratitude and joy. She will refrain, however, on account of her niece. She will ask me to relinquish my claim on Madeleine’s hand, now that I am rich. I will roundly tell her, No. I will make this an opportunity for an edifying display of magnanimity and disinterestedness. I will say, ‘Madame, you have accused me of cupidity. I am now able to prove your injustice. I have been infatuated, as every man must be, by the beauty, grace, and intelligence of Mlle. Madeleine; and﻿—I love her.
+
+===Chinese===
+
+得掉转船头。”
+“改换打法？”
+“你觉得难，是不是？再容易不过。仔细听着，往后的成败全看你手段高不高。”
+拉乌尔往椅背上一靠，抱着胳膊，一副什么都接得下的样子，说：
+“我准备好了。”
+“你要做的头一件事，”路易说，“就是明天去见佛维尔太太，把我私生子弟弟的故事讲给她听。她不会信你，但那不要紧。要紧的是，你自己要显得对你说的话深信不疑。”
+“就算我信了。”
+“五天后，我去拜访佛维尔先生，确认我奥洛龙的公证人寄给他的通知：存在银行里的那笔钱如今归我所有。我再把私生子弟弟的故事对他讲一遍，并请他代为保管这笔钱，等我来取——我眼下用不着它。我的好侄儿，你这么多疑，不妨把这笔寄存看作我诚意的一纸保单。”
+“这个咱们改日再谈。接着说。”
+“然后我去见佛维尔太太，说：‘我亲爱的太太，我从前那么穷，是穷逼着我来求您接济，替我养我弟弟的儿子——他也是您的儿子。这年轻人不成器，又挥霍。’”
+“多谢夸奖，我的好叔父。”
+“‘他本该给您添福，反倒毒害了您的日子；他成了您慈母心头长年不断的焦虑和伤痛。我来向您为过去的苦处致歉，并向您担保，今后您再不会有一丁点儿烦扰。我如今有钱了，从今往后，拉乌尔的一切由我一力承担。我会给他置办一份阔气的体面。’”
+“这就是您所谓的计策？”
+“当然，很快你就知道是不是了。听完这番话，佛维尔太太会恨不得扑进我怀里，来表达她的感激和欢喜。不过看在侄女的份上，她会忍住。她会求我如今既然有钱了，就放弃对玛德莱娜的求婚。我会一口回绝：不。我就借这个机会，来一场大度无私的感人表演。我会说：‘太太，您曾指控我贪图钱财。如今我能证明您冤枉了我。玛德莱娜小姐的美貌、优雅和聪慧迷住了我，天下男人谁个能免；而且——我爱她。
+
+===Original===
+
+If she were penniless, my devotion would only be the more ardent. She has been promised to me, and I must insist upon this one article of our agreement. This must be the price of my silence. And, to prove that I am not influenced by her fortune, I give you my sacred promise, that, the day after the wedding, I will send Raoul a stock receipt of twenty-five thousand livres per annum.’ ”
+Louis expressed himself with such convincing candor, that Raoul, an artist in knavery, was charmed and astonished.
+“Beautifully done,” he cried, clapping his hands with glee. “That last sentence will create a chasm between Mme. Fauvel and her niece. The promise of a fortune for me will certainly bring my mother over to our side.”
+“I hope so,” said Louis with pretended modesty. “And I have strong reasons for hoping so, as I shall be able to furnish the good lady with excellent arguments for excusing herself in her own eyes. You know when someone proposes some little﻿—what shall we call it?﻿—transaction to an honest person, it must be accompanied by justifications sufficient to quiet all qualms of conscience. I shall prove to Mme. Fauvel and her niece that Prosper has shamefully deceived them. I shall prove to them that he is cramped by debts, dissipated, and a reckless gambler, openly associating with a woman of no character.”
+“And very pretty, besides, by Jove! You must not neglect to expatiate upon the beauty and fascinations of the adorable Gypsy; that will be your strongest point.”
+“Don’t be alarmed; I shall be more eloquent than a popular divine. Then I will explain to Mme. Fauvel that if she really loves her niece, she will persuade her to marry, not an insignificant cashier, but a man of position, a great manufacturer, a marquis, and, more than this, one rich enough to establish you in the world.”
+Raoul was dazzled by this brilliant prospect.
+“If you don’t decide her, you will make her waver,” he said.
+“Oh! I don’t expect a sudden change. I only intend planting the germ in her mind; thanks to you, it will develop, flourish, and bear fruit.”
+“Thanks to me?”
+“Allow me to finish. After making my speeches I shall disappear from the scene, and your role will commence. Of course your mother will repeat the conversation to you, and then we can judge of the effect produced. But remember, you must scorn to receive any assistance from me.
+
+===Chinese===
+
+哪怕她身无分文，我的痴情只会更加炽烈。她既已许给了我，我必须坚持协约中的这一条。这必须是我缄默的代价。而且，为了证明我并非看中她的财产，我庄严许诺：婚礼次日，我就给拉乌尔送去一张年息两万五千里弗的股票凭据。’”
+路易说得那样恳切坦白，连拉乌尔这个行骗的行家都听得又惊又佩。
+“妙极了，”他乐得拍手喊道，“最后那句话，将在佛维尔太太和她侄女之间劈出一道鸿沟。许给我一份家私，准能把我的母亲拉到咱们这边。”
+“但愿如此，”路易假装谦虚地说，“而且我有充分的理由这样指望，因为我能供给这位好太太一套顶好的说辞，好让她在自己心里把事情圆过去。你知道，人家向一个正派人提议一桩小小的——该怎么说呢？——交易时，总得配上足够的理由，把良心的疙瘩全抹平。我要向佛维尔太太和她侄女证明，普罗斯佩卑鄙地欺骗了她们。我要向她们证明，他债务缠身、放荡挥霍、赌起来不要命，还公开与一个来路不明的女人厮混。”
+“而且那女人还挺漂亮，天哪！您可千万别忘了大肆渲染一下那位迷人的吉卜赛（Gypsy）的姿色和风流；那可是您手里最硬的一张牌。”
+“放心；我会比当红的说教牧师还口若悬河。然后我会向佛维尔太太说明：她若真爱她的侄女，就该劝她嫁的不是区区一个出纳员，而是一个有身份的人、一个大实业家、一个侯爵，而且——更妙的是——一个富得足以把你安插进上流社会的人。”
+这锦绣前程照得拉乌尔眼花。
+“您就算说不服她，也能叫她动摇。”他说。
+“哦！我不指望她立刻转弯。我只打算在她心里播下种子；多亏有你浇灌，自会发芽、抽枝、结果。”
+“多亏有我？”
+“容我说完。我讲完话就下场，接下来是你的戏。你母亲自然会把你我的对话学给你听，到时候咱们再看效果如何。但记住，你必须不屑于从我手里接受任何接济。
+
+===Original===
+
+You must swear that you will brave all privation, want, famine even, rather than accept a cent from a base man whom you hate and despise; a man who﻿—But you know exactly what you are to say. I can rely upon you for good acting.”
+“No one can surpass me when I am interested in my part. In pathetic roles I am always a success, when I have had time to prepare myself.”
+“I know you are. But this disinterestedness need not prevent you from resuming your dissipations. You must gamble, bet, and lose more money than you ever did before. You must increase your demands, and say that you must have money at all costs. You need not account to me for any money you can extort from her. All you get is your own to spend as you please.”
+“You don’t say so! If you mean that﻿—”
+“You will hurry up matters, I’ll be bound.”
+“I can promise you, no time shall be wasted.”
+“Now listen to what you are to do, Raoul. Before the end of three months, you must have exhausted the resources of these two women. You must force from them every franc they can raise, so that they will be wholly unable to procure money to supply your increasing demands. In three months I must find them penniless, absolutely ruined, without even a jewel left.”
+Raoul was startled at the passionate, vindictive tone of Louis’s voice as he uttered these last words.
+“You must hate these women, if you are so determined to make them miserable,” he said.
+“I hate them?” cried Louis. “Can’t you see that I madly love Madeleine, love her as only a man of my age can love? Is not her image ever in my mind? Does not the very mention of her name fire my heart, and make me tremble like a schoolboy?”
+“Your great devotion does not prevent you planning the destruction of her present happiness.”
+“Necessity compels me to do so. Nothing but the most cruel deceptions and the bitterest suffering would ever induce her to become my wife, to take me as the lesser of two evils. The day on which you have led Mme. Fauvel and her niece to the extreme edge of the precipice, pointed out its dark depths, and convinced them that they are irretrievably lost, I shall appear, and rescue them. I will play my part with such grandeur, such lofty magnanimity, that Madeleine will be touched, will forget her past enmity, and regard me with favorable eyes.
+
+===Chinese===
+
+你要赌咒发誓：宁可忍受一切匮乏、穷困、甚至挨饿，也决不从你所恨所鄙的下作人手里拿一个铜子；那人他——该怎么说你门儿清。你这出戏，我信得过。”
+“只要戏对我胃口，没人赛得过我。演苦情戏，只要给我工夫准备，我回回出彩。”
+“我知道你行。不过这份清高不妨碍你接着放荡。你要赌、要下注，输掉比以往任何时候都多的钱。你要加码要钱，说不管怎样非弄到钱不可。你能从她身上榨出多少，不必向我报账。到手的全归你，随你怎么花。”
+“此话当真！您要是这个意思——”
+“那我看你准会只争朝夕。”
+“我向您担保，一天也不耽搁。”
+“现在听好你的活儿，拉乌尔。三个月之内，你必须把这两个女人的油水榨干。你必须逼出她们能凑到的每一个法郎，让她们彻底再变不出钱来填你那越涨越大的胃口。三个月后我去见她们时，她们必须身无分文、彻底破产，连一件首饰也不剩。”
+路易说最后这几句话时那狂热的、恶狠狠的声气，让拉乌尔心里一凛。
+“您把她们往死里整，准是恨透她们了。”他说。
+“恨她们？”路易喊道，“你看不出我发疯似的爱玛德莱娜，像我这个年纪的男人才会那样爱？她的影子何尝一刻离开过我的脑子？单是有人提她的名字，我心里就烧起来，抖得像个毛头小学生？”
+“您这一片深情，倒不妨碍您盘算毁掉她眼下的幸福。”
+“是情势逼我如此。唯有最残酷的幻灭和最彻骨的苦难，才能叫她死心塌地做我的妻子，把我当作两害之中较轻的一个。等你哪一天把佛维尔太太和她侄女领到悬崖的极边上，指给她们看崖底的黑暗，让她们相信自己万劫不复了——我就出场，搭救她们。我要把我的角色演得那样崇高、那样宽宏大量，玛德莱娜会动心，会忘掉旧日的敌意，会用青眼看我。”
+
+===Original===
+
+When she finds that it is her sweet self, and not her money, that I want, she will soften, and in time yield to my entreaties. No true woman can be indifferent to a grand passion. I don’t pretend to say that she will love me at first; but, if she will only consent to be mine, I ask for nothing more; time will do much, even for a poor devil like myself.”
+Raoul was shocked at this cold-blooded perversity of his uncle; but Clameran showed his immense superiority in wickedness, and the apprentice admired the master.
+“You would certainly succeed, uncle,” he said, “were it not for the cashier. Between you and Madeleine, Prosper will always stand; if not in person, certainly in memory.”
+Louis smiled scornfully, and, throwing away his cigar, which had died out, said:
+“I don’t mind Prosper, or attach any more importance to him than to that cigar.”
+“But she loves him.”
+“So much the worse for him. Six months hence, she will despise him; he is already morally ruined, and at the proper time I will make an end of him socially. Do you know whither the road of dissipation leads, my good nephew? Prosper supports Gypsy, who is extravagant; he gambles, keeps fast horses, and gives suppers. Now, you gamble yourself, and know how much money can be squandered in one night; the losses of baccarat must be paid within twenty-four hours. He has lost heavily, must pay, and﻿—has charge of a money-safe.”
+Raoul protested against this insinuation.
+“It is useless to tell me that he is honest, that nothing would induce him to touch money that does not belong to him. I know better. *Parbleu!* I was honest myself until I learned to gamble. Any man with a grain of sense would have married Madeleine long ago, and sent us flying bag and baggage. You say she loves him! No one but a coward would be defrauded of the woman he loved and who loved him. Ah, if I had once felt Madeleine’s hand tremble in mine, if her rosy lips had once pressed a kiss upon my brow, the whole world could not take her from me. Woe to him who dared stand in my path! As it is, Prosper annoys me, and I intend to suppress him. With your aid I will so cover him with disgrace and infamy, that Madeleine will drive every thought of him from her mind, and her love will turn to hate.”
+Louis’s tone of rage and vengeance startled Raoul, and made him regard the affair in a worse light than ever.
+
+===Chinese===
+
+“等她明白我要的是她可爱的人、不是她的钱，她会软下来，日子久了会依从我的恳求。真正的女人没有对一场伟大的爱情无动于衷的。我不敢说她一开始就会爱我；但只要她肯屈身属于我，我就别无所求了；时间能成全许多事，哪怕对我这样的可怜虫。”
+叔父这副冷血的狠毒心肠让拉乌尔心惊；可克拉默朗就此显出他在邪恶上远高出自己一筹，徒弟佩服起了师父。
+“您准能成，叔父，”他说，“只可惜有个出纳员。在您和玛德莱娜之间，永远横着一个普罗斯佩；人不在这儿，心也在这儿。”
+路易轻蔑地一笑，把熄了的雪茄一扔，说：
+“普罗斯佩算什么，我拿他不当回事，就跟这支雪茄一个样。”
+“可她爱他。”
+“那他更倒霉。半年之后，她就会鄙弃他；他如今名声已经毁了，到时候我再在社会上了结他。我的好侄儿，你可知道放荡这条路通到哪里？普罗斯佩养着吉卜赛，那女人花钱如流水；他赌钱、养快马、摆夜宴。你自己也赌，知道一晚上能烧掉多少钱；巴卡拉牌桌上的输账，二十四小时内就得还清。他输了个底儿掉，又得还账，而——他手里管着保险柜。”
+拉乌尔对这含沙射影表示抗议。
+“不用跟我说他诚实、无论如何不会碰不属于自己的钱。我清楚得很。想想吧！我自己也诚实过，直到学会赌钱。但凡有一点脑子的男人，早就娶了玛德莱娜，把咱们连人带铺盖赶走了事了。你说她爱他！自己所爱的、又爱自己的女人被人夺走而忍气吞声，只有懦夫才干得出来。啊，哪怕只有一次，我握过玛德莱娜发颤的手，她红润的嘴唇在我额头上印过一个吻，全世界也休想把她从我手里夺走。谁敢挡我的道，谁就倒霉！如今普罗斯佩碍着我了，我要除掉他。有你帮忙，我要把他泼得一身臭名、满门污点，叫玛德莱娜把他从心里赶得干干净净，把爱变成恨。”
+路易这狂怒与复仇的声气让拉乌尔心惊，也让他把这件事看得比先前更黑了。
+
+===Original===
+
+“You have given me a shameful, dastardly role to play,” he said after a long pause.
+“My honorable nephew has scruples, I suppose,” said Clameran sneeringly.
+“Not exactly scruples; yet I confess﻿—”
+“That you want to retreat? Rather too late to sing that tune, my friend. You wish to enjoy every luxury, have your pockets filled with gold, cut a fine figure in high society, and remain virtuous. Are you fool enough to suppose a poor man can be honest? ’Tis a luxury pertaining to the wealthy. Did you ever see people such as we draw money from the pure fount of virtue? We must fish in muddy waters, and then wash ourselves clean, and enjoy the result of our labor.”
+“I have never been rich enough to be honest,” said Raoul humbly; “but I must say it goes hard with me to torture two defenceless, frightened women, and ruin the character of a poor devil who regards me as his best friend. It is a low business!”
+This resistance exasperated Louis to the last degree.
+“You are the most absurd, ridiculous fool I ever met,” he cried. “An opportunity occurs for us to make an immense fortune. All we have to do is to stretch out our hands and take it; when you must needs prove refractory, like a whimpering baby. Nobody but an ass would refuse to drink when he is thirsty, because he sees a little mud at the bottom of the bucket. I suppose you prefer theft on a small scale, stealing by driblets. And where will your system lead you? To the poorhouse or the police-station. You prefer living from hand to mouth, supported by Mme. Fauvel, having small sums doled out to you to pay your little gambling debts.”
+“I am neither ambitious nor cruel.”
+“And suppose Mme. Fauvel dies tomorrow: what will become of you? Will you go cringing up to the widower, and implore him to continue your allowance?”
+“Enough said,” cried Raoul, angrily interrupting his uncle. “I never had any idea of retreating. I made these objections to show you what infamous work you expect of me, and at the same time prove to you that without my assistance you can do nothing.”
+“I never pretended to the contrary.”
+“Then, my noble uncle, we might as well settle what my share is to be. Oh! it is not worth while for you to indulge in idle protestations. What will you give me in case of success? and what if we fail?”
+“I told you before.
+
+===Chinese===
+
+“您派给我的是个下流无耻的角色。”半晌，他说。
+“我这位体面的侄儿良心不安了吧。”克拉默朗讥笑道。
+“倒也不算良心不安；只是我承认——”
+“想打退堂鼓？我亲爱的，唱这一调子未免太晚了。你又想享尽奢华、口袋装满金子、在上流社会出足风头，又想守身如玉。你蠢到以为穷人也配诚实？那是富人才享受得起的奢侈品。你见过咱们这号人从美德的清泉里汲过金子吗？咱们只能在浑水里摸鱼，摸完了把自己洗干净，再坐享咱们的劳动果实。”
+“我是从来没有富到能诚实的地步，”拉乌尔低声下气地说，“可折磨两个手无寸铁、胆战心惊的女人，毁掉一个拿我当至交的可怜虫的名声，我实在于心难安。这是桩下贱营生！”
+这番抵触把路易激到了忍无可忍的地步。
+“你是我见过的最荒唐、最可笑的蠢货，”他嚷道，“天赐良机叫咱们发一笔大财，咱们只消伸伸手拿过来，你偏偏要犯犟，跟个抽抽噎噎的娃娃似的。渴了看见桶底有点泥就死活不肯喝的，除了驴没有第二样。照我说，你更中意小偷小摸、零打碎敲地偷。你那套把戏能把你带到哪里去？济贫院，或者警察局。你宁可靠佛维尔太太养着，吃了上顿没下顿，等着人家施舍几个小钱去还你的赌债。”
+“我既没有野心，也没那么狠。”
+“那要是佛维尔太太明天死了呢：你怎么办？凑上去巴结那个鳏夫，求他继续给你零花钱？”
+“够了，”拉乌尔怒冲冲地打断叔父，“我从来没想过后退。我提这些不满，是要让您看看您派给我的活儿有多下作，顺便也让您明白：没有我帮衬，您什么都干不成。”
+“我从来没说过反话。”
+“那么，我高贵的叔父，咱们不如把我的那份定下来。哦！犯不上跟我来虚文客套。事成之后，您给我什么？要是败了呢？”
+“我先前说过了。”
+
+===Original===
+
+I will give you twenty-five thousand livres a year, and all you can secure between now and my wedding-day.”
+“This arrangement suits me very well; but where are your securities?”
+This question was discussed a long time before it was satisfactorily settled by the accomplices, who had every reason to distrust each other.
+“What are you afraid of?” asked Clameran.
+“Everything,” replied Raoul. “Where am I to obtain justice, if you deceive me? From this pretty little poniard? No, thank you. I would be made to pay as dear for your hide, as for that of an honest man.”
+Finally, after long debate and much recrimination, the matter was arranged, and they shook hands before separating.
+Alas! Mme. Fauvel and her niece soon felt the evil effects of the understanding between the villains.
+Everything happened as Louis had arranged.
+Once more, when Mme. Fauvel had begun to breathe freely, and to hope that her troubles were over, Raoul’s conduct suddenly changed; he became more extravagant and dissipated than ever.
+Formerly, Mme. Fauvel would have said, “I wonder what he does with all the money I give him?” Now she saw where it went.
+Raoul was reckless in his wickedness; he was intimate with actresses, openly lavishing money and jewelry upon them; he drove about with four horses, and bet heavily on every race. Never had he been so exacting and exorbitant in his demands for money; Mme. Fauvel had the greatest difficulty in supplying his wants.
+He no longer made excuses and apologies for spending so much; instead of coaxingly entreating, he demanded money as a right, threatening to betray Mme. Fauvel to her husband if she refused him.
+At this rate, all the possessions of Mme. Fauvel and Madeleine soon disappeared. In one month, all their money had been squandered. Then they were compelled to resort to the most shameful expedients in the household expenses. They economized in every possible way, making purchases on credit, and making tradesmen wait; then they changed figures in the bills, and even invented accounts of things never bought.
+These imaginary costly whims increased so rapidly, that M. Fauvel one day said, as he signed a large check, “Upon my word, ladies, you will buy out all the stores, if you keep on this way. But nothing pleases me better than to see you gratify every wish.”
+Poor women!
+
+===Chinese===
+
+“‘我给你年息两万五千里弗，外加从今到我婚礼那天你能弄到手的一切。’
+“这安排很合我的意；可您的抵押呢？”
+这个问题两个同伙讨论了半天——他们有十足的理由互不信任——才勉强谈拢。
+“你怕什么？”克拉默朗问。
+“什么都怕，”拉乌尔答道，“您要是坑我，我上哪儿讨公道去？靠这把漂亮的小匕首？不，谢了。为您那张皮赔上我自己，跟为一个正经人抵命一样贵，我不干。”
+最后，吵了半晌、互相指责了一通，事情总算排定了，两人分手前握了握手。
+唉！没过多久，佛维尔太太和她侄女就尝到了这两个恶棍达成默契的恶果。
+一切都照路易的安排发生了。
+佛维尔太太刚又开始松口气、以为苦难到头了，拉乌尔的行径就突然变了；他变得比先前更挥霍、更放荡。
+搁在从前，佛维尔太太还会想：“我给他的那些钱，他都拿去干什么了？”如今她亲眼看见钱去了哪里。
+拉乌尔作起恶来毫无顾忌；他跟女演员们厮混，公开大把大把地砸钱送首饰；他驾着四驾马车兜风，逢赛必下重注。他要钱从没这么逼得紧、要得这么狠过；佛维尔太太东拼西凑，好不容易才填得上他的欲壑。
+他花钱再多也不再有半句解释和歉意；不再好言软语地央告，而是理直气壮地要钱，扬言佛维尔太太若不给，就向她丈夫告发她。
+照这个速度，佛维尔太太和玛德莱娜的家当很快就见了底。一个月工夫，她们的钱全填了窟窿。接着，家用上她们只得使出最不成体统的招数：能省的全省，买东西赊账，拖着商家的货款；再后来，就在账单上改数字，甚至凭空捏造出从来没买过的东西的账目。
+这些子虚乌有的花销涨得飞快，以致佛维尔先生有一天签一张大额支票时说：“太太，我说真的，照这么买下去，你们要把铺子都买空了。不过我最乐见的，就是看你们样样称心。”
+可怜的女人们！
+
+===Original===
+
+For months they had bought nothing, but had lived upon the remains of their former splendor, having all their old dresses made over, to keep up appearances in society.
+More clear-sighted than her aunt, Madeleine saw plainly that the day would soon come when everything would have to be explained.
+Although she knew that the sacrifices of the present would avail nothing in the future, that all this money was being thrown away without securing her aunt’s peace of mind, yet she was silent. A high-minded delicacy made her conceal her apprehensions beneath an assumed calmness.
+The fact of her sacrificing herself made her refrain from uttering anything like a complaint or censure. She seemed to forget herself entirely in her efforts to comfort her aunt.
+“As soon as Raoul sees we have nothing more to give,” she would say, “he will come to his senses, and stop all this extravagance.”
+The day came when Mme. Fauvel and Madeleine found it impossible to give another franc.
+The evening previous, Mme. Fauvel had a dinner-party, and with difficulty scraped together enough money to defray the expenses.
+Raoul appeared, and said that he was in the greatest need of money, being forced to pay a debt of two thousand francs at once.
+In vain they implored him to wait a few days, until they could with propriety ask M. Fauvel for money. He declared that he must have it now, and that he would not leave the house without it.
+“But I have no way of getting it for you,” said Mme. Fauvel desperately; “you have taken everything from me. I have nothing left but my diamonds: do you want them? If they can be of use, take them.”
+Hardened as the young villain was, he blushed at these words.
+He felt pity for this unfortunate woman, who had always been so kind and indulgent to him, who had so often lavished upon him her maternal caresses. He felt for the noble girl who was the innocent victim of a vile plot.
+But he was bound by an oath; he knew that a powerful hand would save these women at the brink of the precipice. More than this, he saw an immense fortune at the end of his road of crime, and quieted his conscience by saying that he would redeem his present cruelty by honest kindness in the future. Once out of the clutches of Clameran, he would be a better man, and try to return some of the kind affection shown him by these poor women.
+Stifling his better impulses, he said harshly to Mme.
+
+===Chinese===
+
+一连数月，她们什么都没添置，全靠昔日排场的余绪过日子，把旧衣裳一件件翻改了，在交际场上撑住门面。
+玛德莱娜比姨妈看得清，明白纸里包不住火的日子就快到了。
+她明知眼前的牺牲换不来日后的平安，明知这些钱全打了水漂、姨妈的心终不得安，却一声不吭。一种高洁的自尊，让她把忧惧藏在一副强装的平静之下。
+正因为她自己在自我牺牲，她反倒什么怨言、什么责难都不出口。她一心宽慰姨妈，仿佛把自己忘了个干净。
+“等拉乌尔见咱们再拿不出什么了，”她总说，“他就会醒悟，收敛这番挥霍的。”
+这一天终于来了：佛维尔太太和玛德莱娜再也拿不出一个法郎。
+头天晚上，佛维尔太太家里请客，她好不容易才凑出付酒水菜肴的钱。
+拉乌尔来了，说他急等着钱用，有一笔两千法郎的债立时三刻要还。
+她们苦苦哀求他宽限几天，等有了合适的名目再向佛维尔先生开口。他咬死了现在就要，拿不到手就不出这个门。
+“可我实在没法子替你弄到钱了，”佛维尔太太绝望地说，“你把我什么都拿光了。我只剩我的钻石：你要吗？要是能顶用，拿去吧。”
+这年轻恶棍虽是铁石心肠，听了这话也红了脸。
+他可怜这个不幸的女人，她待他一向那样宽厚纵容，那样一次次把慈母的疼爱倾在他身上。他也心疼那位高贵的姑娘，一场卑鄙阴谋的无辜牺牲品。
+可他受着誓言的捆绑；他知道有一只强有力的手会在悬崖边上搭救这两个女人。还不止此，他望见他的犯罪道路尽头有一笔泼天家富，便安抚自己的良心说，日后他会用老实的善行补偿眼下的狠心。一旦挣脱克拉默朗的爪子，他要重新做人，报答这两个可怜女人待他的几分恩情。
+他把心头好的一闪掐灭了，硬起心肠对佛维尔
+
+===Original===
+
+Fauvel, “Give me the jewels; I will take them to the pawnbroker’s.” Mme. Fauvel handed him a box containing a set of diamonds. It was a present from her husband the day he became worth a million.
+And so pressing was the want of these women who were surrounded by princely luxury, with their ten servants, beautiful blooded horses, and jewels which were the admiration of Paris, that they implored him to bring them some of the money which he would procure on the diamonds, to meet their daily wants.
+He promised, and kept his word.
+But they had revealed a new source, a mine to be worked; he took advantage of it.
+One by one, all Mme. Fauvel’s jewels followed the way of the diamonds; and, when hers were all gone, those of Madeleine were given up.
+A recent lawsuit, which showed how a young and beautiful woman had been kept in a state of terror and almost poverty, by a rascal who had possession of her letters, a sad case which no honest man could read without blushing for his sex, has revealed to what depths human infamy can descend.
+And such abominable crimes are not so rare as people suppose.
+How many men are supported entirely by stolen secrets, from the coachman who claims ten louis every month of the foolish girl whom he drove to a rendezvous, to the elegant dandy in light kids, who discovered a financial swindle, and makes the parties interested buy his silence, cannot be known.
+This is called the extortion of hush-money, the most cowardly and infamous of crimes, which the law, unfortunately, can rarely overtake and punish.
+“Extortion of hush-money,” said an old prefect of police, “is a trade which supports at least a thousand scamps in Paris alone. Sometimes we know the blackmailer and his victim, and yet we can do nothing. Moreover, if we were to catch the villain in the very act, and hand him over to justice, the victim, in her fright at the chance of her secret being discovered, would turn against us.”
+It is true, extortion has become a business. Very often it is the business of loafers, who spend plenty of money, when everyone knows they have no visible means of support, and of whom people ask, “What do they live upon?”
+The poor victims do not know how easy it would be to rid themselves of their tyrants. The police are fully capable of faithfully keeping secrets confided to them.
+
+===Chinese===
+
+太太说：“首饰给我；我拿去当铺。”佛维尔太太递给他一只匣子，里面是一整套钻石首饰。那是她丈夫身家满一百万那天送她的礼物。
+这一对身处王侯般豪奢中的女人——十个个仆人、漂亮的良种马、令全巴黎艳羡的珠宝——竟困窘到这步田地，只得恳求他把典当钻石换来的钱带回一些，贴补日常用度。
+他答应了，也照办了。
+可她们等于向他亮出了一处新的财源、一座待开的矿；他抓住不放。
+佛维尔太太的首饰一件接一件步了那套钻石的后尘；她的典尽当绝之后，又轮到玛德莱娜的。
+近来有桩官司，曝出一个年轻美貌的女人如何被一个攥着她书信的恶棍挟制，长年活在恐惧和近于赤贫之中——这桩惨案，凡是正派的男人读了，无不为自己同性脸红——它让人看清了人类的寡廉鲜耻能堕到多深。
+这样的滔天罪行，并不像人们想的那么稀罕。
+多少人全靠偷来的秘密过活——从每月向载他去幽会的傻姑娘勒索十个路易的车夫，到那侦知了一桩金融骗局、让当事各方出钱买他闭口的白手套时髦公子——谁也数不清。
+这就叫敲竹杠——封口钱，最怯懦最下流的罪行，可惜法律极少抓得住、治得了。
+“敲竹杠嘛，”一位老警察总监说过，“光巴黎一地，就养活着一千个泼皮。有时敲诈的和被敲的我们都门儿清，却无能为力。再说，就算当场拿住那恶棍送官，受害的女人一怕自己的秘密露馅，反倒会咬我们一口。”
+真的，敲诈已成了一门行当。干这行的往往是一些闲汉，花钱如流水，人人皆知他们没有正当进项，人们不禁要问：“他们靠什么活着？”
+可怜的受害者们不知道，摆脱这些魔王本是多么容易。警察完全能够守住所托付给他们的秘密。
+
+===Original===
+
+A visit to the Rue de Jerusalem, a confidential communication with a head of the bureau, who is as silent as a father confessor, and the affair is arranged, without noise, without publicity, without anyone ever being the wiser. There are traps for “master extortioners,” which work well in the hands of the police.
+Mme. Fauvel had no defence against the scoundrels who were torturing her, save prayers and tears; these availed her little.
+Sometimes Mme. Fauvel betrayed such heartbroken suffering when Raoul begged her for money which she had no means of obtaining, that he would hurry away disgusted at his own brutal conduct, and say to Clameran:
+“You must end this dirty business; I cannot stand it any longer. I will blow any man’s brains out, or fight a crowd of cutthroats, if you choose; but as to killing by agony and fright these two poor miserable women, whom I am really fond of, I am not going to do it. You ask for more than I can do. I am not quite the cowardly hound you take me for.”
+Clameran paid no attention to these remonstrances: indeed, he was prepared for them.
+“It is not pleasant, I know,” he replied; “but necessity knows no law. Have a little more perseverance and patience; we have almost got to the end.”
+The end was nearer than Clameran supposed. Toward the latter part of November, Mme. Fauvel saw that it was impossible to postpone the catastrophe any longer, and as a last effort determined to apply to the marquis for assistance.
+She had not seen him since his return from Oloron, except once, when he came to announce his accession to wealth. At that time, persuaded that he was the evil genius of Raoul, she had received him very coldly, and did not invite him to repeat his visit.
+She hesitated about speaking to her niece of the step she intended taking, because she feared violent opposition.
+To her great surprise Madeleine warmly approved of it.
+Trouble had made her keen-sighted and suspicious. Reflecting on past events, comparing and weighing every act and speech of Raoul, she was now convinced that he was Clameran’s tool.
+She thought that Raoul was too shrewd to be acting in this shameful way, ruinously to his own interests, if there were not some secret motive at the bottom of it all. She saw that this persecution was more feigned than real.
+
+===Chinese===
+
+到耶路撒冷街走一趟，同一个跟听告解的神父一样守口如瓶的科长密谈一番，事情就料理妥了——不声不响，不见天日，谁也不会察觉半分。对付“敲诈行家”，有的是圈套，在警察手里件件灵验。
+对付折磨她的恶棍，佛维尔太太除了哀告和眼泪，再无凭仗；而这二者几乎无用。
+有时拉乌尔逼她拿那根本无从筹措的钱，佛维尔太太显出那样断肠的痛楚，他竟会厌恶起自己的兽行，匆匆逃开，对克拉默朗说：
+“这脏营生你得收场了；我撑不住了。您要愿意，我可以轰掉任何一个人的脑袋，也可以跟一群刺客白刃相见；可拿惊惧和痛楚慢慢磨死这两个我可真心喜欢的苦命女人，我不干。您要的超过了我的限度。我还不全是你以为的那条没胆的走狗。”
+克拉默朗对这些抗议置之不理：说实话，他早料到了。
+“不好受，我知道，”他答道，“可事急无王法。再多一点恒心，多一点耐心；咱们快熬到头了。”
+尽头比克拉默朗想的还近。到了十一月下旬，佛维尔太太看出大祸再拖不下去了，便横下心，决定向侯爵求援，作最后一搏。
+自他从奥洛龙回来，她只见过他一次——他来报告自己继承了财产。那次她认定他是拉乌尔的凶星，接待得十分冷淡，也没请他再来。
+要不要把这一步告诉侄女，她犹豫再三，因为怕遭到激烈的反对。
+想不到玛德莱娜满口赞成。
+苦难把她磨得眼尖心疑。回想前尘往事，把拉乌尔的一举一动、一言一语摆出来掂量，她如今确信他是克拉默朗手里的工具。
+她想，若非这里面藏着什么隐秘的图谋，拉乌尔精明至此，断不会这般胡作非为、毁掉自己的利益。她看出这场逼迫，做戏的成分多于真心。
+
+===Original===
+
+So thoroughly was she convinced of this, that, had it only concerned herself alone, she would have firmly resisted the oppression, certain that the threatened exposure would never take place.
+Recalling, with a shudder, certain looks of Clameran, she guessed the truth, that the object of all this underhand work was to force her to become his wife.
+Determined on making the sacrifice, in spite of her repugnance toward the man, she wished to have the deed done at once; anything was preferable to this terrible anxiety, to the life of torture which Raoul made her lead. She felt that her courage might fail if she waited and suffered much longer.
+“The sooner you see M. de Clameran the better for us, aunt,” she said, after talking the project over.
+The next day Mme. Fauvel called on the marquis at the Hotel du Louvre, having sent him a note announcing her intended visit.
+He received her with cold, studied politeness, like a man who had been misunderstood and had been unjustly wounded.
+After listening to her report of Raoul’s scandalous behavior, he became very indignant, and swore that he would soon make him repent of his heartlessness.
+But when Mme. Fauvel told of the immense sums of money forced from her, Clameran seemed confounded, as if he could not believe it.
+“The worthless rascal!” he exclaimed, “the idea of his audacity! Why, during the last four months, I have given him more than twenty thousand francs, which I would not have done except to prevent him from applying to you, as he constantly threatened to do.”
+Seeing an expression of doubtful surprise upon Mme. Fauvel’s face, Louis arose, and took from his desk some receipts signed by Raoul. The total amount was twenty-three thousand five hundred francs.
+Mme. Fauvel was shocked and amazed.
+“He has obtained forty thousand francs from me,” she faintly said, “so that altogether he has spent sixty thousand francs in four months.”
+“I can’t imagine what he does with it,” said Clameran, “unless he spends it on actresses.”
+“Good heavens! what can these creatures do with all the money lavished on them?”
+“That is a question I cannot answer, madame.”
+He appeared to pity Mme. Fauvel sincerely; he promised that he would at once see Raoul, and reason with him about the shameful life he was leading; perhaps he could be persuaded to reform.
+
+===Chinese===
+
+她对此信得十成十：倘若事情只关系到她一人，她必会硬顶住这盘剥，笃定那威胁着要揭发的丑事永远不会发生。
+浑身一颤地记起克拉默朗某些眼色，她猜到了真相：这一切暗中的运作，为的就是逼她做他的妻子。
+她既打定主意牺牲自己，便顾不得对这个男人的厌恶，只求这事早点了断；什么都强似这可怕的煎熬、强似拉乌尔逼她过的这种受刑的日子。她觉得再等下去、再受下去，自己的勇气就要支撑不住了。
+“姨妈，您越早见德·克拉默朗先生，对咱们越有利。”商量过这个打算后，她说。
+第二天，佛维尔太太先递了短笺说明来意，随后到卢浮大饭店拜访侯爵。
+他接待她时客气得冷淡而刻板，像个被人错怪、受了冤屈的人。
+听完她讲述拉乌尔的荒唐行径，他义愤填膺，发誓很快就会叫那狠心贼后悔。
+可等佛维尔太太说到被勒索去的巨款，克拉默朗像是惊呆了，简直不敢相信。
+“这个不成器的坏种！”他嚷道，“他好大的胆！这四个月里，我给过他两万多法郎，若不是他屡屡扬言要来找您，我才不给呢。”
+见佛维尔太太脸上又惊又疑，路易起身，从书桌里取出几张拉乌尔签字的收条。总额两万三千五百法郎。
+佛维尔太太又惊又愕。
+“他从我这里拿走了四万法郎，”她声音发虚地说，“加起来，他四个月里花掉了六万法郎。”
+“我想不出他拿这些钱干什么去了，”克拉默朗说，“除非全撒在女演员身上了。”
+“老天爷！这些货色拿这么多泼在她们身上的钱做什么用呢？”
+“这个问题我回答不了，太太。”
+他显得真心怜惜佛维尔太太；答应立刻去找拉乌尔，劝他别再过那种可耻的日子；兴许还能劝得他改邪归正。
+
+===Original===
+
+Finally, after many protestations of friendship, he wound up by placing his fortune at her disposal.
+Although Mme. Fauvel refused his offer, she appreciated the kindness of it, and on returning home said to Madeleine:
+“Perhaps we have mistaken his character; he may be a good man after all.”
+Madeleine sadly shook her head. She had anticipated just what happened. Clameran’s magnanimity and generosity confirmed her presentiments.
+Raoul came to see his uncle, and found him radiant.
+“Everything is going on swimmingly, my smart nephew,” said Clameran; “your receipts acted like a charm. Ah, you are a partner worth having. I congratulate you upon your success. Forty thousand francs in four months!”
+“Yes,” said Raoul carelessly. “I got about that much from pawnbrokers.”
+“Pests! Then you must have a nice little sum laid by.”
+“That is my business, uncle, and not yours. Remember our agreement. I will tell you this much: Mme. Fauvel and Madeleine have turned everything they could into money; they have nothing left, and I have had enough of my role.”
+“Your role is ended. I forbid you to hereafter ask for a single centime.”
+“What are you about to do? What has happened?”
+“The mine is loaded, nephew, and I am awaiting an opportunity to set fire to it.”
+Louis de Clameran relied upon making his rival, Prosper Bertomy, furnish him this ardently desired opportunity.
+He loved Madeleine too passionately to feel aught save the bitterest hate toward the man whom she had freely chosen, and who still possessed her heart.
+Clameran knew that he could marry her at once if he chose; but in what way? By holding a sword of terror over her head, and forcing her to be his. He became frenzied at the idea of possessing her person, while her heart and soul would always be with Prosper.
+Thus he swore that, before marrying, he would so cover Prosper with shame and ignominy that no honest person would speak to him. He had first thought of killing him, but, fearing that Madeleine would enshrine and worship his memory, he determined to disgrace him.
+He imagined that there would be no difficulty in ruining the unfortunate young man. He soon found himself mistaken.
+Though Prosper led a life of reckless dissipation, he preserved order in his disorder.
+
+===Chinese===
+
+最后，赌咒发誓地叙了一通交情，他把他的财产交由她随意支配作收梢。
+佛维尔太太虽没领这份情，心里却领这份好意，回家后对玛德莱娜说：
+“也许咱们看错了他的为人；他说不定到底是个好人。”
+玛德莱娜难过地摇了摇头。后来的事她全料到了。克拉默朗的大度与慷慨，坐实了她的预感。
+拉乌尔来见伯父，见他容光焕发。
+“一帆风顺，我机灵的侄儿，”克拉默朗说，“你那几张收条立了奇功。啊，你这合伙人真值。恭喜你马到成功。四个月四万法郎！”
+“是啊，”拉乌尔漫不经心地说，“当铺里大约也当了这么多。”
+“好家伙！那你准攒下不小的一笔了。”
+“那是我的事，伯父，不劳您费心。别忘了咱们的协约。我只告诉您一句：佛维尔太太和玛德莱娜能变卖的都变卖了；她们一无所有了，我的戏也演够了。”
+“你的戏演完了。我禁止你今后再要一个生丁。”
+“您要干什么？出什么事了？”
+“地雷埋好了，侄儿，我就等个机会点火。”
+路易·德·克拉默朗指望让他的情敌普罗斯佩·贝托米（Prosper Bertomy）来为他提供这个梦寐以求的机会。
+他爱玛德莱娜爱得太狂热，对这个由她自主挑中、至今仍占据着她芳心的人，除了刻骨的恨再无别的感情。
+克拉默朗知道，只要他愿意，马上就能娶到她；可是用什么法子？用一柄悬在她头顶的恐怖之剑，强迫她属于他。一想到占有的只是她的人、而她的心和魂永远在普罗斯佩那里，他就狂怒。
+于是他发誓：成亲之前，定要把普罗斯佩糟践得臭名昭著，没有一个体面人肯同他讲话。他起先想杀了他，又怕玛德莱娜把他的亡灵供起来朝拜，便决定毁他的名声。
+他以为毁掉这个不幸的年轻人不费吹灰之力。他很快就发现自己错了。
+普罗斯佩虽然过着放浪的生活，乱中却自有章法。
+
+===Original===
+
+If in a state of miserable entanglement, and obliged to resort to all sorts of makeshifts to escape his creditors, his caution prevented the world from knowing it.
+Vainly did Raoul, with his pockets full of gold, try to tempt him to play high; every effort to hasten his ruin failed.
+When he played he did not seem to care whether he lost or won; nothing aroused him from his cold indifference.
+His friend Nina Gypsy was extravagant, but her devotion to Prosper restrained her from going beyond certain limits.
+Raoul’s great intimacy with Prosper enabled him to fully understand the state of his mind; that he was trying to drown his disappointment in excitement, but had not given up all hope.
+“You need not hope to beguile Prosper into committing any piece of folly,” said Raoul to his uncle; “his head is as cool as a usurer’s. He never goes beyond a certain degree of dissipation. What object he has in view I know not. Perhaps, when he has spent his last napoleon, he will blow his brains out; he certainly never will descend to any dishonorable act. As to tampering with the money-safe entrusted to his keeping﻿—”
+“We must force him on,” replied Clameran, “lead him into extravagances, make Gypsy call on him for costly finery, lend him plenty of money.”
+Raoul shook his head, as if convinced that his efforts would be vain.
+“You don’t know Prosper, uncle: we can’t galvanize a dead man. Madeleine killed him the day she discarded him. He takes no interest in anything on the face of the earth.”
+“We can wait and see.”
+They did wait; and, to the great surprise of Mme. Fauvel, Raoul once more became an affectionate and dutiful son, as he had been during Clameran’s absence. From reckless extravagance he changed to great economy. Under pretext of saving money, he remained at Vésinet, although it was very uncomfortable and disagreeable there in the winter. He said he wished to expiate his sins in solitude. The truth was, that, by remaining in the country, he insured his liberty, and escaped his mother’s visits.
+It was about this time that Mme. Fauvel, charmed with the improvement in Raoul, asked her husband to give him some employment.
+M. Fauvel was delighted to please his wife, and at once offered Raoul the place of corresponding clerk with a salary of five hundred francs a month.
+
+===Chinese===
+
+纵然债台高筑、被逼得使出百样花招躲债主，他的谨慎也不让外人知道半分。
+拉乌尔口袋里揣满金子，千方百计引他下大注，全是白费；想催他快点败落的努力一一落空。
+上了赌桌，他输赢仿佛都不放在心上；什么都搅不动他那副冷冷的麻木。
+他的朋友妮娜·吉卜赛花钱大手大脚，但她对普罗斯佩的一片痴心使她不敢越过一定的界线。
+拉乌尔与普罗斯佩交情极深，把他的心思摸了个透：他是在借刺激浇失意之愁，却还没有死心。
+“您别指望哄普罗斯佩干出什么蠢事，”拉乌尔对叔父说，“他的脑子比高利贷的还冷。他放荡从不超过一定的限度。他心里打着什么主意我不知道。也许等他花掉最后一个拿破仑金币，他会崩了自己的脑袋；但他决不会堕落到干出不名誉的事。至于让他打他保管的那只保险柜的主意——”
+“咱们得逼他往前走，”克拉默朗答道，“引他穷奢极欲，叫吉卜赛向他索要昂贵的首饰衣裳，再多多借钱给他。”
+拉乌尔直摇头，像是断定这些努力终归无用。
+“您不了解普罗斯佩，叔父：死人身上通不得电。玛德莱娜甩掉他那天，他就死了。他对世上的任何东西都提不起兴致。”
+“走着瞧。”
+他们果然等着瞧；而令佛维尔太太大为惊奇的是，拉乌尔又变回了那个孝顺儿子，同克拉默朗不在家时一模一样。他由穷奢极欲一变而为极其节俭。他借口省钱，一直待在韦西内，尽管那里冬天既不舒服也不惬意。他说他愿在孤独中赎自己的罪。实情是：待在乡下，他保全了自由，躲开了母亲的探视。
+也就在这时候，佛维尔太太见拉乌尔大有长进，喜不自胜，便求丈夫给他安排个差事。
+佛维尔先生乐得讨太太欢心，当即提出让拉乌尔做文书往来员，月薪五百法郎。
+
+===Original===
+
+The appointment pleased Raoul; but, in obedience to Clameran’s command, he refused it, saying his vocation was not banking.
+This refusal so provoked the banker, that he told Raoul, if he was so idle and lazy, not to call on him for money again, or expect him to do anything to assist him. Raoul seized this pretext for ostensibly ceasing his visits.
+When he wanted to see his mother, he would come in the afternoon, when he knew that M. Fauvel would be from home; and he only came often enough to keep informed of what was going on in the household.
+This sudden lull after so many storms appeared ominous to Madeleine. She was more certain than ever that the plot was now ripe, and would suddenly burst upon them, without warning. She did not impart her presentiment to her aunt, but prepared herself for the worst.
+“What can they be doing?” Mme. Fauvel would say; “can they have ceased to persecute us?”
+“Yes: what can they be doing?” Madeleine would murmur.
+Louis and Raoul gave no signs of life, because, like expert hunters, they were silently hiding, and watching for a favorable opportunity of pouncing upon their victims.
+Never losing sight of Prosper for a day, Raoul had exhausted every effort of his fertile mind to compromise his honor, to insnare him into some inextricable entanglement. But, as he had foreseen, the cashier’s indifference offered little hope of success.
+Clameran began to grow impatient at this delay, and had fully determined to bring matters to a crisis himself, when one morning, about three o’clock, he was aroused by Raoul.
+He knew that some event of great importance must have happened, to make his nephew come to his house at this hour of the morning.
+“What is the matter?” he anxiously inquired.
+“Perhaps nothing; perhaps everything. I have just left Prosper.”
+“Well?”
+“I had him, Mme. Gypsy, and three other friends to dine with me. After dinner, I made up a game of baccarat, but Prosper took no interest in it, although he was quite tipsy.”
+“You must be drunk yourself to come here waking me up in the middle of the night, to hear this idle gabble,” said Louis angrily. “What the devil do you mean by it?”
+“Now, don’t be in a hurry; wait until you hear the rest.”
+“*Morbleu!* speak, then!”
+“After the game was over, we went to supper; Prosper became intoxicated, and betrayed the secret name with which he closes the money-safe.”
+
+===Chinese===
+
+这份差事正中拉乌尔下怀；可他奉克拉默朗之命谢绝了，说自己不是干银行的材料。
+这番回绝大大触怒了银行家，他放话说，拉乌尔既然这样游手好闲，就别再向他开口要钱，也别指望他帮衬。拉乌尔正好抓住这个由头，公开不再登门。
+他想见母亲时，就挑下午来——他知道那个钟点佛维尔先生不在家；来的次数也只够他摸清这一家的动静。
+这么多场风暴过后突然风平浪静，在玛德莱娜看来凶多吉少。她比任何时候都确信：阴谋已经熟透，会不宣而至、轰然炸响。她没把预感告诉姨妈，只暗暗准备着最坏的临头。
+“他们在干什么呢？”佛维尔太太总念叨，“难道他们不逼害咱们了？”
+“是啊，他们在干什么呢？”玛德莱娜会低声应和。
+路易和拉乌尔毫无动静，因为像老练的猎人一样，他们正悄没声地潜伏着，窥伺一个扑向猎物的良机。
+拉乌尔一天也没放松盯普罗斯佩的梢，他那颗富于才思的脑袋把什么招数都使尽了，想玷污他的名誉、诱他堕入无法脱身的圈套。但正如他所料，这位出纳员的心如死灰让人没多少指望。
+迟迟不动手，克拉默朗渐渐不耐烦了，正决意自己出面摊牌，一天凌晨三点钟上下，拉乌尔把他闹醒了。
+他知道必是出了大事，否则侄儿决不会在这个时辰找上门来。
+“出什么事了？”他急急地问。
+“也许没什么；也许什么都有。我刚从普罗斯佩那儿来。”
+“说下去。”
+“我请了他、吉卜赛太太，还有三个朋友吃饭。饭后，我张罗了一桌巴卡拉，可普罗斯佩一点兴致也没有，尽管他已经喝得半醉。”
+“你自己准是喝醉了，才半夜三更跑来叫醒我，听你这些闲篇儿，”路易恼火地说，“你到底搞什么鬼？”
+“别急嘛；听我把话说完。”
+“见鬼！那就快说！”
+“牌局散了，我们去吃夜宵；普罗斯佩喝高了，漏出了他锁保险柜用的那个秘密字眼。”
+
+===Original===
+
+At these words Clameran uttered a cry of triumph.
+“What was the word?”
+“The name of his friend.”
+“Gypsy! Yes, that would be five letters.”
+Louis was so excited that he jumped out of bed, slipped on his dressing-gown, and began to stride up and down the chamber.
+“Now we have got him!” he said with vindictive satisfaction. “There’s no chance of escape for him now! Ah, the virtuous cashier won’t touch the money confided to him: so we must touch it for him. The disgrace will be just as great, no matter who opens the safe. We have the word; you know where the key is kept.”
+“Yes; when M. Fauvel goes out he always leaves the key in the drawer of his secretary, in his chamber.”
+“Very good. Go and get this key from Mme. Fauvel. If she does not give it up willingly, use force: so that you get it, that is the point; then open the safe, and take out every franc it contains. Ah, Master Bertomy, you shall pay dear for being loved by the woman whom I love!”
+For five minutes Clameran indulged in such a tirade of abuse against Prosper, mingled with rhapsodies of love for Madeleine, that Raoul thought him almost out of his mind.
+“Before crying victory,” he said, “you had better consider the drawbacks and difficulties. Prosper might change the word tomorrow.”
+“Yes, he might; but it is not probable he will; he will forget what he said while drunk; besides, we can hasten matters.”
+“That is not all. M. Fauvel has given orders that no large sum shall be kept in the safe overnight; before closing the bank everything is sent to the Bank of France.”
+“A large sum will be kept there the night I choose.”
+“You think so?”
+“I think this: I have a hundred thousand crowns deposited with M. Fauvel: and if I desire the money to be paid over to me early some morning, directly the bank is opened, of course the money will be kept in the safe the previous night.”
+“A splendid idea!” cried Raoul admiringly.
+It was a good idea; and the plotters spent several hours in studying its strong and weak points.
+Raoul feared that he would never be able to overcome Mme. Fauvel’s resistance. And, even if she yielded the key, would she not go directly and confess everything to her husband? She was fond of Prosper, and would hesitate a long time before sacrificing him.
+But Louis felt no uneasiness on this score.
+“One sacrifice necessitates another,” he said: “she has made too many to draw back at the last one.
+
+===Chinese===
+
+一听这话，克拉默朗发出一声得胜的欢呼。
+“是什么字眼？”
+“他朋友的名字。”
+“吉卜赛！对，正好五个字母。”
+路易激动得一跃下床，披上晨衣，在屋里大步踱起来。
+“这下他落在咱们手里了！”他恶狠狠地快意道，“这下他插翅难逃！啊，这位廉洁的出纳员不肯碰托付给他的钱：那咱们就替他碰。不管是谁开的柜，丢的脸一样大。字眼咱们有了；钥匙收在哪儿你也知道。”
+“知道；佛维尔先生出门时，总把钥匙留在卧房写字台的抽屉里。”
+“很好。去找佛维尔太太要这把钥匙。她若不肯痛快交出，就动硬的：拿到手是正经；然后开柜，把里面的法郎一个不剩全取出来。啊，贝托米先生，我爱的女人爱你，就凭这个，你要付出大代价！”
+足足五分钟，克拉默朗把痛骂普罗斯佩和礼赞玛德莱娜的狂言混作一团，滔滔不绝，拉乌尔只当他险些疯了。
+“先别急着喊胜利，”他说，“您最好掂掂难处。普罗斯佩明天兴许就换字眼了。”
+“兴许；可未必会；他醉话里说的什么，自己就会忘；再说了，咱们可以催着办。”
+“还不止呢。佛维尔先生有令，保险柜里过夜不得存放巨款；银行打烊前，一切都解送法兰西银行。”
+“我选定哪天夜里，哪天夜里就有巨款。”
+“您这么想？”
+“我是这么想的：我有十万埃居存在佛维尔先生那里：我要是吩咐哪天早上银行一开门就付款，那头天夜里，这笔钱自然得锁在保险柜里。”
+“妙计！”拉乌尔叹服地喊道。
+确是好主意；两个阴谋家花了几个钟头推敲它的强弱之处。
+拉乌尔怕自己终究拗不过佛维尔太太的抗拒。况且就算她交出钥匙，难道她不会径直去向丈夫和盘托出？她疼普罗斯佩，牺牲他之前必会踌躇再三。
+这一点路易倒毫不担心。
+“有第一回牺牲就有第二回，”他说，“她牺牲的太多了，最后一回决不会缩手。
+
+===Original===
+
+She sacrificed her adopted daughter; therefore she will sacrifice a young man, who is, after all, a comparative stranger to her.”
+“But madame will never believe any harm of Prosper; she will always have faith in his honor; therefore﻿—”
+“You talk like an idiot, my verdant nephew!”
+Before the conversation had ended, the plan seemed feasible. The scoundrels made all their arrangements, and fixed the day for committing the crime.
+They selected the evening of the 7th of February, because Raoul knew that M. Fauvel would be at a bank-director’s dinner, and Madeleine was invited to a party on that evening.
+Unless something unforeseen should occur, Raoul knew that he would find Mme. Fauvel alone at half-past eight o’clock.
+“I will ask M. Fauvel this very day,” said Clameran, “to have my money on hand for Tuesday.”
+“That is a very short notice, uncle,” objected Raoul. “You know there are certain forms to be gone through, and he can claim a longer time wherein to pay it over.”
+“That is true, but our banker is proud of always being prepared to pay any amount of money, no matter how large; and if I say I am pressed, and would like to be accommodated on Tuesday, he will make a point of having it ready for me. Now, you must ask Prosper, as a personal favor to you, to have the money on hand at the opening of the bank.”
+Raoul once more examined the situation, to discover if possible a grain of sand which might be converted into a mountain at the last moment.
+“Prosper and Gypsy are to be at Vésinet this evening,” he said, “but I cannot ask them anything until I know the banker’s answer. As soon as you arrange matters with him, send me word by Manuel.”
+“I can’t send Manuel, for an excellent reason; he has left me; but I can send another messenger.”
+Louis spoke the truth; Manuel was gone. He had insisted on keeping Gaston’s old servant in his service, because he thought it imprudent to leave him at Oloron, where his gossiping might cause trouble.
+He soon became annoyed by Manuel’s loyalty, who had shared the perils and good fortunes of an excellent master for many years; and determined to rid himself of this last link which constantly reminded him of Gaston. The evening before, he had persuaded Manuel to return to Arenys-de-mer, a little port of Catalonia, his native place; and Louis was looking for another servant.
+After breakfasting together, they separated.
+
+===Chinese===
+
+“她连自己抚养的闺女都牺牲了；那么她也会牺牲一个年轻男人——说到底，那人于她不过半个外人。”
+“可太太绝不会相信普罗斯佩会做坏事；她永远信得过他的操守；所以——”
+“你说的是蠢话，我嫩得很的侄儿！”
+谈话结束之前，计划看来可行了。两个恶棍把一切安排停当，定下了作案的日子。
+他们选定了 2 月 7 日晚上，因为拉乌尔知道佛维尔先生那晚要出席银行董事的晚宴，而玛德莱娜也应邀赴一个晚会。
+只要不出岔子，拉乌尔知道八点半他会撞见佛维尔太太独自在家。
+“我今天就跟佛维尔先生说，”克拉默朗道，“让我的钱周二备好。”
+“这么急可够呛，叔父，”拉乌尔提出异议，“您知道有些手续得走，他可以要求宽限些时日再付。”
+“不假，可咱们的银行家素来自负，无论多大数目的钱，随时拿得出来；我只要说手头紧、想周二行个方便，他必会专程替我备齐。接下来，你要以私交求普罗斯佩，请他银行一开门就把款子点好。”
+拉乌尔又把形势检视了一遍，想找出万一哪粒沙子临了能变成一座山。
+“普罗斯佩和吉卜赛今晚要来韦西内，”他说，“可银行家没回话之前，我没法向他们开口。您跟他一谈妥，就让曼努埃尔捎信给我。”
+“曼努埃尔是派不成了，有个十足的理由：他走了；不过我可以另派人。”
+路易说的是实话；曼努埃尔走了。他先前执意把加斯东的老仆留在身边，是因为觉得把他撂在奥洛龙不妥——那张碎嘴子怕要惹事。
+不久他就嫌曼努埃尔的忠心碍眼了——此人跟随一位好主人多年，同过患难，共过富贵；他决意甩掉这最后一环时常让他想起加斯东的链子。前一天晚上，他说动曼努埃尔回他的老家、加泰罗尼亚的小港口阿雷尼斯-德马尔去了；路易正另物色仆人。
+两人一起用过早餐，分了手。
+
+===Original===
+
+Clameran was so elated by the prospect of success, that he lost sight of the great crime intervening. Raoul was calm, but resolute. The shameful deed he was about to commit would give him riches, and release him from a hateful servitude. His one thought was liberty, as Louis’s was Madeleine.
+Everything seemed to progress finely. The banker did not ask for the notice of time, but promised to pay the money at the specified hour. Prosper said he would have it ready early in the morning.
+The certainty of success made Louis almost wild with joy. He counted the hours, and the minutes, which passed but too slowly.
+“When this affair is ended,” he said to Raoul, “I will reform and be a model of virtue. No one will dare hint that I have ever indulged in any sins, great or small.”
+But Raoul became more and more sad as the time approached. Reflection gradually betrayed the blackness of the contemplated crime.
+Raoul was bold and determined in the pursuit of his own gratifications and wickedness; he could smile in the face of his best friend, while cheating him of his last napoleon at cards; and he could sleep well after stabbing his enemy in the heart; but he was young.
+He was young in sin. Vice had not yet penetrated to his marrowbones: corruption had not yet crowded into his soul enough to uproot and destroy every generous sentiment.
+It had not been so very long since he had cherished a few holy beliefs. The good intentions of his boyhood were not quite obliterated from his sometimes reproachful memory.
+Possessing the daring courage natural to youth, he despised the cowardly part forced upon him; this dark plot, laid for the destruction of two helpless women, filled him with horror and disgust. His heart revolted at the idea of acting the part of Judas toward his mother to betray her between two kisses.
+Disgusted by the cool villainy of Louis, he longed for some unexpected danger to spring up, some great peril to be braved, so as to excuse himself in his own eyes, to give him the spirit to carry through the scheme; for he would like to reap the benefits without doing the revolting work.
+But no; he well knew that he ran no risk, not even that of being arrested and sent to the galleys. For he was certain that, if M. Fauvel discovered everything, he would do his best to hush it up, to conceal every fact connected with the disgraceful story which would implicate his wife.
+
+===Chinese===
+
+眼看要成功，克拉默朗得意忘形，把横在中间的那桩大罪忘在了脑后。拉乌尔平静而决绝。他即将犯下的无耻勾当会带给他财富，把他从可憎的奴役中解脱出来。他一心想的是自由，正如路易一心想的是玛德莱娜。
+一切都进展顺利。银行家没有要求事先通知的期限，答应按时付款。普罗斯佩说一早就会把钱备妥。
+成功在握，路易乐得几乎发狂。他数着钟点，数着分钟，而时间偏过得那么慢。
+“这事一了，”他对拉乌尔说，“我就洗心革面，做个德行的楷模。谁也别想暗示我犯过什么罪，大罪小罪都没有。”
+可是时辰越近，拉乌尔越愁。细想之下，那桩预谋的罪行越来越露出它的黑心肠。
+拉乌尔追自己的享乐、行自己的恶时，胆大手狠；他能对着最好的朋友满脸堆笑，同时在牌桌上骗走他最后一个拿破仑；他能在捅穿仇人心窝之后睡得香甜；可他到底年轻。
+作恶这方面他还年轻。罪恶还没渗进他的骨髓：堕落还没在他灵魂里挤满到连一点慷慨的情操都容不下、铲除净尽的地步。
+他心里存着几样神圣的信念，也还是不久前的事。少年时代那些善良的心愿，还没有从他那份时而自责的记忆里抹尽。
+他自有青年人天生的血气之勇，因而鄙夷硬派给他的这个怯懦角色；这场为毁灭两个无助的女人而设下的黑暗阴谋，令他憎恶作呕。一想到要在母亲面前扮演犹大、在两个亲吻之间出卖她，他心里就造反。
+路易那份不动声色的歹毒叫他厌恶，他巴不得凭空冒出什么意外的危险、什么非面对不可的大险，好让自己在自己眼里有个交代，鼓起劲头把这出戏演到底；因为好处他想要，这倒胃口的脏活他不想干。
+可是没有；他清楚得很，自己连一点儿风险都没有，连被捕、充军划船的险都没有。因为他确信，佛维尔先生就算发现了一切，也会竭力捂盖子，把这件牵连他妻子的丑事的每一个细节都藏起来。
+
+===Original===
+
+Although he was careful not to breathe it to Clameran, he felt a sincere affection for Mme. Fauvel, and was touched by the indulgent fondness which she so unchangingly lavished upon him. He had been happy at Vésinet, while his accomplice, or rather his master, was at Oloron. He would have been glad to lead an honest life, and could not see the sense of committing a crime when there was no necessity for it. He hated Clameran for not consenting to let the matter drop, now that he was rich enough to live in affluence the rest of his life, and who, for the sake of gratifying a selfish passion, was abusing his power, and endangering the safety and happiness of so many people. He longed for an opportunity of thwarting his plots, if it could be done without also ruining himself.
+His resolution, which had been so firm in the beginning, was growing weaker and weaker as the hours rolled on: as the crisis approached, his horror of the deed increased.
+Seeing this uncertain state of Raoul’s mind, Louis never left him, but continued to paint for him a dazzling future, position, wealth, and freedom. Possessing a large fortune, he would be his own master, gratify his every wish, and make amends to his mother for his present undutiful conduct. He urged him to take pride in acting his part in this little comedy, which would soon be over without doing harm to anyone.
+He prepared, and forced his accomplice to rehearse, the scene which was to be enacted at Mme. Fauvel’s, with as much coolness and precision as if it were to be performed at a public theatre. Louis said that no piece could be well acted unless the actor was interested and imbued with the spirit of his role.
+But the more urgently Louis pressed upon him the advantages to be derived from success, the oftener he sounded in his ears the magic words, “five hundred thousand francs,” the more loudly did Raoul’s conscience cry out against the sinful deed.
+On Monday evening, about six o’clock, Raoul felt so depressed and miserable, that he had almost made up his mind to refuse to move another step, and to tell Louis that he must find another tool to carry out his abominable plot.
+“Are you afraid?” asked Clameran, who had anxiously watched these inward struggles.
+“Yes, I am afraid. I am not cursed with your ferocious nature and iron will. I am the most miserable dog living!”
+“Come, cheer up, my boy!
+
+===Chinese===
+
+他虽小心着不对克拉默朗吐露半个字，心里对佛维尔太太却存着真情，她那份始终如一、倾注在他身上的慈爱，也着实打动过他。同伙——不如说主人——在奥洛龙的那阵子，他在韦西内是快活的。他本愿意老老实实过日子；明明无此必要，何苦去犯罪，他想不通。他恨克拉默朗：如今他已阔得够后半生锦衣玉食，偏不肯罢手，为了遂一己私欲，滥用手里的把柄，把这么多人的安宁和幸福推到险地上。他巴不得寻个机会搅了他的局——只要搅局不必同时毁掉他自己。
+他的决心起初那样硬，随着钟点一个个滚过去，越熬越软：关口越近，他对这桩勾当的憎恶越深。
+路易看出拉乌尔心神不定，寸步不离地守着他，不住替他描画锦绣前程：地位、财富、自由。有了大笔家私，他就自己当家，事事如意，还能补偿母亲，赎今日的不孝。他怂恿他把这出很快就要收场、谁也不会伤着的小小喜剧，当成体面差事来演。
+他把要在佛维尔太太家上演的那场戏排了又排，逼着同伙陪练，冷静周到，仿佛要登的是公开剧院的台。路易说，演员不入戏、不吃透角色的魂，哪出戏也演不好。
+可是路易越急切地向他陈说成功的好处，越频频在他耳边念那咒语般的字眼“五十万法郎”，拉乌尔的良心就越大声地抗议这桩罪。
+星期一傍晚六点钟上下，拉乌尔愁苦到几乎打定了主意：再不往前迈一步了，让路易另找工具去干他那可憎的勾当。
+“你怕了？”克拉默朗问，他一直忧心忡忡地注视着这场内心交战。
+“对，我怕。我天生没摊上你那副狼心肠、铁意志。我是天底下最苦的狗！”
+“来，振作点，我的小子！
+
+===Original===
+
+You are not yourself today. Don’t fail me at the last minute, when everything depends upon you. Just think that we have almost finished; one more stroke of our oars, and we are in port. You are only nervous: come to dinner, and a bottle of Burgundy will soon set you right.”
+They were walking along the boulevard. Clameran insisted upon their entering a restaurant, and having dinner in a private room.
+Vainly did he strive, however, to chase the gloom from Raoul’s pale face; he sat listening, with a sullen frown, to his friend’s jests about “swallowing the bitter pill gracefully.”
+Urged by Louis, he drank two bottles of wine, in hopes that intoxication would inspire him with courage to do the deed, which Clameran impressed upon his mind *must* and *should* be done before many more hours had passed over his head.
+But the drunkenness he sought came not; the wine proved false; at the bottom of the last bottle he found disgust and rage.
+The clock struck eight.
+“The time has come,” said Louis firmly.
+Raoul turned livid; his teeth chattered, and his limbs trembled so that he was unable to stand on his feet.
+“Oh, I cannot do it!” he cried in an agony of terror and rage.
+Clameran’s eyes flashed with angry excitement at the prospect of all his plans being ruined at the last moment. But he dared not give way to his anger, for fear of exasperating Raoul, whom he knew to be anxious for an excuse to quarrel; so he quietly pulled the bell-rope. A boy appeared.
+“A bottle of port,” he said, “and a bottle of rum.”
+When the boy returned with the bottles, Louis filled a goblet with the two liquors mixed, and handed it to Raoul.
+“Drink this,” he said in a tone of command.
+Raoul emptied the glass at one draught, and a faint color returned to his ashy cheeks. He arose, and snatching up his hat, cried fiercely:
+“Come along!”
+But before he had walked half a square, the factitious energy inspired by drink deserted him.
+He clung to Clameran’s arm, and was almost dragged along in the direction of the banker’s house, trembling like a criminal on his way to the scaffold.
+“If I can once get him in the house,” thought Louis, “and make him begin, the excitement of his mother’s opposition will make him carry it through successfully. The cowardly baby! I would like to wring his neck!”
+
+===Chinese===
+
+你今天不对劲。成败全在你身上，别在最后关头掉我的链子。想想咱们眼看就成了；再一桨，船就进港了。你只是神经过于紧张：吃饭去，一瓶勃艮第下肚，管保你回过魂来。”
+两人正沿着林荫大道走。克拉默朗非要进一家饭馆，开了个单间吃饭。
+然而他白费力气，怎么也驱不散拉乌尔脸上的阴云；那小子绷着脸皱着眉坐在那儿，听朋友打趣说要“体体面面地把苦药丸吞下去”。
+经路易劝，他灌了两瓶酒，指望酒劲给他壮起干那桩事的胆——克拉默朗对他反复敲打：过不了几个钟头，这事非干不可、务必干成。
+可他要的醉意迟迟不来；酒竟也不灵；最后一瓶见了底，他只捞着恶心和火气。
+钟敲了八点。
+“到点了。”路易斩钉截铁地说。
+拉乌尔脸刷地灰了；牙齿打战，两条腿抖得站都站不住。
+“哦，我干不了！”他又怕又急地喊。
+眼看全部计划要毁在最后关头，克拉默朗眼里冒火。可他不敢发作，生怕激恼拉乌尔——他知道这小子正愁找不着由头翻脸呢；于是他不声不响地拉了拉铃绳。一个小侍者进来了。
+“一瓶波特酒，”他说，“一瓶朗姆酒。”
+侍者把酒取来，路易把两种酒兑满一大杯，递给拉乌尔。
+“喝了。”他命令道。
+拉乌尔一仰脖灌了个底朝天，灰败的脸颊上泛回一丝血色。他站起身，一把抓起帽子，狠狠地喊：
+“走！”
+可还没走完半条街，酒撑起来的那股虚劲就泄了。
+他死死攀着克拉默朗的胳膊，几乎是被拖往银行家宅邸的，一路抖得像个押赴刑场的死囚。
+“只要把他弄进那座房子，”路易心想，“逼他开了头，他母亲一抵抗，他一激，就自然会干到底。这慫包娃娃！真想拧断他的脖子！”
+
+===Original===
+
+Although his breast was filled with these thoughts and fears, he was careful to conceal them from Raoul, and said soothingly:
+“Now, don’t forget our arrangement, and be careful how you enter the house; everything depends upon your being unconcerned and cool, to avoid arousing suspicion in the eyes of anyone you may meet. Have you a pistol in your pocket?”
+“Yes, yes! Let me alone!”
+It was well that Clameran had accompanied Raoul; for, when he got in sight of the door, his courage gave way, and he longed to retreat.
+“A poor, helpless woman!” he groaned, “and an honest man who pressed my hand in friendship yesterday, to be cowardly ruined, betrayed by me! Ah, it is too base! I cannot!”
+“Come, don’t be a coward! I thought you had more nerve. Why, you might as well have remained virtuous and honest; you will never earn your salt in this sort of business.”
+Raoul overcame his weakness, and, silencing the clamors of his conscience, rushed up the steps, and pulled the bell furiously.
+“Is Mme. Fauvel at home?” he inquired of the servant who opened the door.
+“Madame is alone in the sitting-room adjoining her chamber,” was the reply.
+Raoul went upstairs.
+
+===Chinese===
+
+他胸中尽管翻腾着这些念头和火气，表面上却小心瞒着拉乌尔，好言哄道：
+“记着咱们的章程，进门的做派要当心；全看你能不能装得若无其事、镇定自若，别让撞见的人起疑。口袋里手枪带了吗？”
+“带了，带了！别烦我！”
+幸亏克拉默朗陪着拉乌尔；因为一望见那扇门，他的勇气就垮了，直想往回缩。
+“一个孤苦无助的女人！”他呻吟道，“还有一个昨天亲亲热热握我手的正派人，要被我卑鄙地毁掉、出卖！啊，太下作了！我办不到！”
+“得了，别慫！我还当你有几分胆量。哼，你干脆当初就做你的正人君子得了；干这行，你永远混不出饭钱来。”
+拉乌尔压下了软弱，喝住良心的吵嚷，冲上台阶，狠狠拽响了门铃。
+“佛维尔太太在家吗？”他问开门的仆人。
+“太太独自在卧房隔壁的小客厅里。”仆人答道。
+拉乌尔上楼去了。
+
 ## XX / 二十
 ===Original===
 
@@ -12810,6 +12113,703 @@ Little did Clameran know that a man who was a hundredfold more skilful than he w
 
 他想，如今既已得了警讯，落网的危险便小了；他一提防起来，能擒住这个老奸巨猾的惯贼的人，世上没有几个。
 克拉默朗哪里知道，一个比他狡猾百倍的人，正紧紧咬着他的脚跟。
+
+## XXII The Catastrophe / 二十二 大祸临头
+===Original===
+
+Such are the facts that, with an almost incredible talent for investigation, had been collected and prepared by the stout man with the jovial face who had taken Prosper under his protection, M. Verduret.
+Reaching Paris at nine o’clock in the evening, not by the Lyons road as he had said, but by the Orleans train, M. Verduret hurried up to the Archangel, where he found the cashier impatiently expecting him.
+“You are about to hear some rich developments,” he said to Prosper, “and see how far back into the past one has to seek for the primary cause of a crime. All things are linked together and dependent upon each other in this world of ours. If Gaston de Clameran had not entered a little café at Tarascon to play a game of billiards twenty years ago, your money-safe would not have been robbed three weeks ago.
+“Valentine de la Verberie is punished in 1866 for the murder committed for her sake in 1840. Nothing is neglected or forgotten, when stern Retribution asserts her sway. Listen.”
+And he forthwith related all that he had discovered, referring, as he went along, to a voluminous manuscript which he had prepared, with many notes and authenticated proofs attached.
+During the last week M. Verduret had not had twenty-four hours’ rest, but he bore no traces of fatigue. His iron muscles braved any amount of labor, and his elastic nature was too well tempered to give way beneath such pressure.
+While any other man would have sunk exhausted in a chair, he stood up and described, with the enthusiasm and captivating animation peculiar to him, the minutest details and intricacies of the plot that he had devoted his whole energy to unravelling; personating every character he brought upon the scene to take part in the strange drama, so that his listener was bewildered and dazzled by his brilliant acting.
+As Prosper listened to this narrative of events happening twenty years back, the secret conversations as minutely related as if overheard the moment they took place, it sounded more like a romance than a statement of plain facts.
+All these ingenious explanations might be logical, but what foundation did they possess? Might they not be the dreams of an excited imagination?
+M.
+
+===Chinese===
+
+以上就是那位满面红光、把普罗斯佩置于自己保护之下的胖子——韦尔迪雷先生——凭着几乎令人难以置信的侦查天才搜集、备齐的事实。
+晚上九点，韦尔迪雷先生回到了巴黎——不是像他所说的走里昂线，而是乘奥尔良线的火车——他径直赶到大天使旅馆，发现出纳主任正等得心焦。
+“您就要听到几段精彩的内幕了，”他对普罗斯佩说，“也会看到，一桩罪案的头号远因，得往多么深的过去里去寻。在我们这个人世上，万事相连，彼此相系。倘若二十年前加斯东·德·克拉默朗没有走进塔拉斯孔的一家小咖啡馆打一场台球，三个星期前您的保险柜就不会被盗。
+“瓦朗蒂娜·德·拉韦尔伯里在一八六六年，为一八四〇年为她而犯的谋杀受着惩罚。当严厉的报应行使她的权柄时，什么都不会被疏忽、被遗忘。听着。”
+他随即讲述了他查出的一切，一面讲，一面翻阅他准备好的一份厚厚的手稿，上面附有许多注记和经过认证的凭据。
+这一个星期，韦尔迪雷先生没有睡过一囫囵觉，可他脸上毫无倦容。他的铁打筋骨经得起任何劳顿，他的弹性天性千锤百炼，压不垮。
+换个人早已瘫倒在椅子里了；他却站着，以他特有的热忱和迷人的生气，把这桩他倾尽全力去解开的阴谋的最细微之处、最曲折之处一一描绘出来；还把引入这场离奇戏剧的每个角色都亲自扮演一遍，听得他的听众眼花缭乱、如痴如醉。
+普罗斯佩听着这段二十年前往事的叙述，那些秘密谈话被讲得如同当时在场所闻一般细致，与其说是一篇事实的陈述，不如说更像一部小说。
+这些精妙的推证也许都合乎逻辑，但根据何在？难道不会是一个兴奋的头脑的梦呓？
+韦
+
+===Original===
+
+Verduret did not finish his report until four o’clock in the morning; then he cried, with an accent of triumph:
+“And now they are on their guard, and sharp, wary rascals too: but they won’t escape me; I have cornered them beautifully. Before a week is over, Prosper, you will be publicly exonerated, and will come out of this scrape with flying colors. I have promised your father you shall.”
+“Impossible!” said Prosper in a dazed way, “it cannot be!”
+“What?”
+“All this you have just told me.”
+M. Verduret opened wide his eyes, as if he could not understand anyone having the audacity to doubt the accuracy of *his* report.
+“Impossible, indeed!” he cried. “What! have you not sense enough to see the plain truth written all over every fact, and attested by the best authority? Your thick-headedness exasperates me to the last degree.”
+“But how can such rascalities take place in Paris, in our very midst, without﻿—”
+“*Parbleu!*” interrupted the fat man, “you are young, my friend! Are you innocent enough to suppose that crimes, forty times worse than this, don’t occur every day? You think the horrors of the police-court are the only ones. Pooh! You only read in the *Gazette des Tribunaux* of the cruel melodramas of life, where the actors are as cowardly as the knife, and as treacherous as the poison they use. It is at the family fireside, often under shelter of the law itself, that the real tragedies of life are acted; in modern crimes the traitors wear gloves, and cloak themselves with public position; the victims die, smiling to the last, without revealing the torture they have endured to the end. Why, what I have just related to you is an everyday occurrence; and you profess astonishment.”
+“I can’t help wondering how you discovered all this tissue of crime.”
+“Ah, that is the point!” said the fat man with a self-satisfied smile. “When I undertake a task, I devote my whole attention to it. Now, make a note of this: When a man of ordinary intelligence concentrates his thoughts and energies upon the attainment of an object, he is certain to obtain ultimate success. Besides that, I have my own method of working up a case.”
+“Still I don’t see what grounds you had to go upon.”
+“To be sure, one needs some light to guide one in a dark affair like this. But the fire in Clameran’s eye at the mention of Gaston’s name ignited my lantern.
+
+===Chinese===
+
+尔迪雷先生直到凌晨四点才汇报完毕；然后他带着得胜的口气喊道：
+“现在他们有了戒备，而且是又精又滑的恶棍：可他们逃不出我的手心；我把他们堵得漂漂亮亮。不出一个星期，普罗斯佩，您就会当众洗清，体体面面地从这个泥坑里出来。我向您父亲保证过。”
+“不可能！”普罗斯佩晕晕乎乎地说，“这不可能是真的！”
+“什么？”
+“您方才对我讲的这一切。”
+韦尔迪雷先生把眼睛瞪得老大，仿佛不能理解竟有人胆敢怀疑*他*的报告不准确。
+“不可能，好一个不可能！”他喊道，“怎么！每个事实上都写着的明明白白的真相，还有最好的权威作证，您竟看不出来？您这颗木头脑袋，真把我气到家了。”
+“可是，这样的坏事怎么能在巴黎、就在咱们眼皮底下发生，而不——”
+“*好家伙！*”胖子打断他，“您还年轻，我的朋友！您天真到以为比这坏四十倍的罪行不是天天都有？您以为刑庭上那些骇人听闻的事就是全部了。哼！您在《法庭公报》上读到的，只是人生里那些残忍的情节剧，剧中的角色同凶刀一样怯懦、同他们使用的毒药一样阴险。人生真正的悲剧，是在家庭的炉边、往往在法律自身的庇护下上演的；现代的罪人戴着手套，披着公职的外衣；被害者到死都面带微笑，至死不吐露自己受的酷刑。咳，我方才对您讲的这些，不过家常便饭罢了；您还大惊小怪呢。”
+“我只是惊叹，您怎么查出这整张罪网的。”
+“啊，问到点子上了！”胖子带着自满的微笑说，“我一接手一件事，就把全副心思扑上去。记住我这句话：一个智力平常的人，只要把心思和精力集中到一个目标上，就必定取得最终的成功。何况，我办案子有我自己的一套方法。”
+“可我还是不明白，您当时有什么根据。”
+“当然，办这样一件暗事，总得有点光引路。可克拉默朗一听见加斯东的名字时眼里冒出的那股火，把我的灯笼点着了。
+
+===Original===
+
+From that moment I walked straight to the solution of the mystery, as I would walk to a beacon-light on a dark night.”
+The eager, questioning look of Prosper showed that he would like to know the secret of his protector’s wonderful penetration, and at the same time be more thoroughly convinced that what he had heard was all true﻿—that his innocence would be more clearly proved.
+“Now confess,” cried M. Verduret, “you would give anything in the world to find out how I discovered the truth?”
+“I certainly would, for it is the darkest of mysteries, marvellous!”
+M. Verduret enjoyed Prosper’s bewilderment. To be sure, he was neither a good judge nor a distinguished amateur; but he was an astonished admirer, and sincere admiration is always flattering, no matter whence it comes.
+“Well,” he replied, “I will explain my system. There is nothing marvellous about it as you will soon see. We worked together to find the solution of the problem, so you know my reasons for suspecting Clameran as the prime mover in the robbery. As soon as I had acquired this certainty, my task was easy. You want to know what I did? I placed trustworthy people to watch the parties in whom I was most interested. Joseph Dubois took charge of Clameran, and Nina Gypsy never lost sight of Mme. Fauvel and her niece.”
+“I cannot comprehend how Nina ever consented to this service.”
+“That is my secret,” replied M. Verduret. “Having the assistance of good eyes and quick ears on the spot, I went to Beaucaire to inquire into the past, so as to link it with what I knew of the present. The next day I was at Clameran; and the first step I took was to find the son of St. Jean, the old valet. An honest man he was, too; open and simple as nature herself; and he made a good bargain in selling me his madder.”
+“Madder?” said Prosper with a puzzled look; “what did you﻿—”
+“Of course I wanted to buy his madder. Of course I did not appear to him as I do to you now. I was a countryman wanting to buy madder; he had madder for sale; so we began to bargain about the price. The debate lasted almost all day, during which time we drank a dozen bottles of wine. About suppertime, St. Jean was as drunk as a bunghole, and I had purchased nine hundred francs’ worth of madder which your father will sell tomorrow.”
+Prosper’s astonished countenance made M. Verduret laugh heartily.
+
+===Chinese===
+
+从那一刻起，我就像在黑夜里向着灯塔走一样，直奔谜底而去。”
+普罗斯佩那急切的、探问的神情表明：他很想知道这位保护人那惊人洞察力的秘密，同时也想更进一步确信所听到的一切属实——确信他的清白会得到更明白的证明。
+“老实招了吧，”韦尔迪雷先生喊道，“要是能知道我怎样查出真相，您肯拿世上的一切来换，是不是？”
+“当然肯，这是最黑的谜，神了！”
+韦尔迪雷先生很享受普罗斯佩的目瞪口呆。说真的，普罗斯佩既不是好法官，也算不得行家；但他是个惊奇的崇拜者，而真诚的崇拜总是受用的，不管它来自何处。
+“好吧，”他答道，“我就讲讲我的体系。您马上会看到，其中毫无神妙。咱们是合力找出谜底的，所以您知道我怀疑克拉默朗是盗窃案主谋的道理。一确信这一点，我的事就好办了。您想知道我干了些什么？我派了可靠的人盯住我最关心的那几位。约瑟夫·杜布瓦盯克拉默朗，妮娜·吉普赛则寸步不离佛维尔太太和她的侄女。”
+“我实在不明白，妮娜怎么会答应干这个。”
+“那是我的秘密，”韦尔迪雷先生答道，“现场有好眼睛快耳朵替我效力，我便去博凯尔查访过去，好把它同我掌握的现在串起来。第二天我到了克拉默朗；头一步是找老仆圣让的儿子。他也是个老实人，坦率质朴得同自然一样；他把他的茜草卖给我，还做了一笔好买卖。”
+“茜草？”普罗斯佩一脸困惑，“您要那干什么——”
+“我当然是要买他的茜草。当然，我在他面前可不像现在在您面前这样。我是个想买茜草的乡下人；他有茜草要卖；我们便讨起价来。这场谈判几乎耗了一整天，其间我们喝掉了十几瓶酒。到吃晚饭的时候，圣让已经醉得人事不省，而我买下了价值九百法郎的茜草——明天就由令尊出手卖掉。”
+普罗斯佩那副惊愕的样子逗得韦尔迪雷先生放声大笑。
+
+===Original===
+
+“I risked nine hundred francs,” he continued, “but thread by thread I gathered the whole history of the Clamerans, Gaston’s love-affair, his flight, and the stumbling of the horse ridden by Louis. I found also that about a year ago Louis returned, sold the château to a man named Fougeroux, whose wife, Mihonne, had a secret interview with Louis the day of the purchase. I went to see Mihonne. Poor woman! her rascally husband has pounded all the sense out of her; she is almost idiotic. I told her I came from the Clameran family, and she at once related to me everything she knew.”
+The apparent simplicity of this mode of investigation confounded Prosper. He wondered it had not occurred to him before.
+“From that time,” continued M. Verduret, “the skein began to disentangle; I held the principal thread. I now set about finding out what had become of Gaston. Lafourcade, who is a friend of your father, informed me that he had bought a foundery, and settled in Oloron, where he soon after suddenly died. Thirty-six hours later I was at Oloron.”
+“You are certainly indefatigable!” said Prosper.
+“No, but I always strike while the iron is hot. At Oloron I met Manuel, who had gone there to make a little visit before returning to Spain. From him I obtained a complete history of Gaston’s life, and all the particulars of his death. Manuel also told me of Louis’s visit; and the innkeeper described a young workman who was there at the same time, whom I at once recognized as Raoul.”
+“But how did you know of all the conversations between the villains?” said Prosper. “You seem to be aware of their secret thoughts.”
+“You evidently think I have been drawing upon my imagination. You will soon see to the contrary,” said Verduret good-humoredly. “While I was at work down there, my aides did not sit with their hands tied together. Mutually distrustful, Clameran and Raoul preserved all the letters received from each other. Joseph Dubois copied them, or the important portions of them, and forwarded them to me. Nina spent her time listening at all doors under her supervision, and sent me a faithful report. Finally, I have at the Fauvels another means of investigation which I will reveal to you later.”
+“I understand it all now,” murmured Prosper.
+“And what have you been doing during my absence, my young friend?” asked M. Verduret; “have you heard any news?”
+
+===Chinese===
+
+“我冒了九百法郎的险，”他继续说，“却一缕一缕地把克拉默朗家的全部历史收进了手里：加斯东的恋情、他的出逃、路易骑的那匹马的失蹄。我还查明，约一年前路易回来过，把城堡卖给了一个叫富热鲁的人；成交那天，富热鲁的妻子米奥娜同路易有过一次密谈。我去见了米奥娜。可怜的女人！她那无赖丈夫把她的脑筋都打没了，人几乎成了傻子。我说我是克拉默朗家来的，她便把她知道的一切一五一十倒给了我。”
+这套侦查法子外表如此简单，把普罗斯佩听愣了。他纳闷自己怎么早没有想到。
+“从那时起，”韦尔迪雷先生继续说，“乱麻开始解开了；我捏住了主线。接下来我要查的是加斯东的下落。令尊的朋友拉富尔卡德告诉我，加斯东买下一座铸造厂，在奥洛龙安了家，不久便猝然死去。三十六小时后，我到了奥洛龙。”
+“您真是不知疲倦！”普罗斯佩说。
+“不，我只是惯于趁热打铁。在奥洛龙我遇见了曼努埃尔，他回西班牙前去那里小住。从他嘴里，我得到了加斯东一生的完整履历和他死的全部细节。曼努埃尔还讲了路易的来访；旅店老板则描绘了一个当时也在那里的年轻工人，我一眼就认出那是拉乌尔。”
+“可那两个恶棍之间的那些谈话，您又怎么知道的？”普罗斯佩说，“您连他们心里的念头都清楚。”
+“您显然以为我是在凭空编造。您马上就会看到恰恰相反，”韦尔迪雷先生好脾气地说，“我在下面忙活的时候，我的助手们也没闲着。克拉默朗和拉乌尔互相提防，把彼此的来信全留着。约瑟夫·杜布瓦抄了这些信——至少抄了要紧部分——寄给我。妮娜整天把该她守的门听了个遍，给我寄来翔实的报告。最后，我在佛维尔家还有一条侦查的路子，以后再向您交底。”
+“我全明白了。”普罗斯佩喃喃道。
+“我不在的这段时间，您干了些什么，我年轻的朋友？”韦尔迪雷先生问，“听到什么消息没有？”
+
+===Original===
+
+At this question Prosper turned crimson. But he knew that it would never do to keep silent about his imprudent step.
+“Alas!” he stammered, “I read in a newspaper that Clameran was about to marry Madeleine; and I acted like a fool.”
+“What did you do?” inquired Verduret anxiously.
+“I wrote an anonymous letter to M. Fauvel, informing him that his wife was in love with Raoul﻿—”
+M. Verduret here brought his clinched fist down upon the little table near by, with such violence that the thin plank was shivered. His cheerful face in an instant clouded over.
+“What folly!” he exclaimed, “how could you go and ruin everything?”
+He arose from his seat, and strode up and down the room, oblivious of the lodgers below, whose windows shook with every angry stamp of his foot.
+“What made you act so like a child, an idiot, a fool?” he said indignantly to Prosper.
+“Monsieur!”
+“Here you are, drowning; an honest man springs into the water to save you, and just as he approaches the shore you entangle his feet to prevent him from swimming! What was my last order to you when I left here?”
+“To keep quiet, and not go out of the hotel.”
+“Well.”
+The consciousness of having done a foolish thing made Prosper appear like a frightened schoolboy, accused by his teacher of playing truant.
+“It was night, monsieur,” he hesitatingly said, “and, having a violent headache, I took a walk along the quay thinking there was no risk in my entering a café; there I picked up a paper, and read the dreadful announcement.”
+“Did you not promise to trust everything to me?”
+“You were absent, monsieur; and you yourself might have been surprised by an unexpected﻿—”
+“Only fools are ever surprised into committing a piece of folly,” cried M. Verduret impatiently. “To write an anonymous letter! Do you know to what you expose me? Breaking a sacred promise made to one of the few persons whom I highly esteem among my fellow-beings. I shall be looked upon as a liar, a cheat﻿—I who﻿—”
+He abruptly stopped, as if afraid to trust himself to speak further; after calming down a little, he turned to Prosper, and said:
+“The best thing we can do is to try and repair the harm you have done. When and where did you post this idiotic letter?”
+“Yesterday evening, at the Rue du Cardinal Lemoine. It hardly reached the bottom of the box before I regretted having written it.”
+“You had better have regretted it before dropping it in.
+
+===Chinese===
+
+听到这一问，普罗斯佩脸红了。但他知道，自己那步昏招绝瞒不得。
+“唉！”他嗫嚅道，“我在报上看到克拉默朗就要娶玛德莱娜了；于是我干了件傻事。”
+“干了什么？”韦尔迪雷焦急地问。
+“我给佛维尔先生写了一封匿名信，告诉他，他的妻子同拉乌尔相好——”
+韦尔迪雷先生攥紧的拳头猛地砸在旁边的小桌上，震得薄桌面裂了缝。他那愉快的脸霎时阴云密布。
+“糊涂啊！”他喊道，“您怎么能去把一切全毁掉！”
+他从座位上跳起来，在屋里大步走来走去，全然忘了楼下的房客——他每跺一下脚，他们的窗子就震一下。
+“您怎么竟像个孩子、像个白痴、像个傻瓜那样行事？”他忿忿地对普罗斯佩说。
+“先生！”
+“您现在正在水里淹着；一个正直的人跳下来救您，眼看快到岸边，您却去缠住他的脚，不让他游！我临走时给您的最后一道命令是什么？”
+“安分待着，不要出旅馆。”
+“这不结了。”
+做了傻事的自觉使普罗斯佩活像个被老师抓住逃学的小学生。
+“那是个晚上，先生，”他吞吞吐吐地说，“我头疼得厉害，就沿着滨河道散散步，想着进一家咖啡馆总没有风险；在那儿捡到一份报纸，读到了那个可怕的消息。”
+“您不是答应过把一切交给我吗？”
+“您不在，先生；您自己也可能被一件意外——”
+“只有傻子才会被意外吓得干出傻事来，”韦尔迪雷先生不耐烦地喊道，“写匿名信！您知道这把您我置于何地？我违背了对这世上寥寥几位我所敬重的人之一的神圣承诺。人家会把我看作骗子、无赖——而我——”
+他猛然住口，像是怕再说下去收不住；稍稍平静之后，他转向普罗斯佩说：
+“眼下最好的办法，是设法补救您闯的祸。这封儍信是几点、在哪儿投的？”
+“昨天晚上，红衣主教勒穆瓦纳街。信还没落底，我就后悔写了它。”
+“您倒不如投下去再后悔。
+
+===Original===
+
+What time was it?”
+“About ten o’clock.”
+“Then your sweet little letter must have reached M. Fauvel with his early mail; probably he was alone in his study when he read it.”
+“I know he was: he never goes down to the bank until he has opened his letters.”
+“Can you recall the exact terms of your letter? Stop and think, for it is very important that I should know.”
+“Oh, it is unnecessary for me to reflect. I remember the letter as if I had just written it.”
+And almost verbatim he repeated what he had written.
+After attentively listening, M. Verduret sat with a perplexed frown upon his face, as if trying to discover some means of repairing the harm done.
+“That is an awkward letter,” he finally said, “to come from a person who does not deal in such things. It leaves everything to be understood without specifying anything; it is vague, jeering, insidious. Repeat it to me.”
+Prosper obeyed, and his second version did not vary from the first in a single word.
+“Nothing could be more alarming than that allusion to the cashier,” said the fat man, repeating the words after Prosper. “The question, ‘Was it also he who stole Mme. Fauvel’s diamonds?’ is simply fearful. What could be more exasperating than the sarcastic advice, ‘In your place, I would not have any public scandal, but would watch my wife?’ The effect of your letter must have been terrible,” he added thoughtfully as he stood with folded arms looking at poor Prosper. “M. Fauvel is quick-tempered, is he not?”
+“He has a violent temper, when aroused.”
+“Then the mischief is not irreparable.”
+“What! do you suppose﻿—”
+“I think that an impulsive man is afraid of himself, and seldom carries out his first angry intentions. That is our chance of salvation. If, upon the receipt of your bombshell, M. Fauvel, unable to restrain himself, rushed into his wife’s room, and cried, ‘Where are your diamonds?’ Mme. Fauvel will confess all; and then goodbye to our hopes.”
+“Why would this be disastrous?”
+“Because, the moment Mme. Fauvel opens her lips to her husband, our birds will take flight.”
+Prosper had never thought of this eventuality.
+“Then, again,” continued M. Verduret, “it would deeply distress another person.”
+“Anyone whom I know?”
+“Yes, my friend, and very well too. I should certainly be chagrined to the last degree, if these two rascals escape, without having obtained complete satisfaction from them.”
+
+===Chinese===
+
+几点钟？”
+“十点来钟。”
+“那么，您那封亲爱的小信，随今晨头班邮件就到佛维尔先生手里了；他拆信时，多半独自在书房。”
+“我知道他是独自一人：不见完信，他从不下楼进银行。”
+“您还记得信上的确切字句吗？停下来想一想，我必须知道。”
+“哦，不用想。那封信我记得就像刚写完一样。”
+他几乎一字不差地背出了自己写的信。
+韦尔迪雷先生仔细听完，皱着眉头坐着出神，仿佛在寻找补救的法子。
+“这封信写得刁，”他终于说，“倒不像出自一个惯干这种事的人之手。它什么都不点破，却什么都叫人领会；含糊、讥诮、阴损。再背一遍给我听。”
+普罗斯佩照办了，第二遍同第一遍一字不差。
+“再没有比那句提到出纳主任的话更叫人心惊的了，”胖子跟着普罗斯佩复述道，“‘偷佛维尔太太钻石的，也是他吗？’这一问，实在怕人。还有那句挖苦的忠告：‘我要是您，就不把丑事闹出去，只看好自己的妻子。’——还有什么比这更叫人按捺不住的？您那封信的效力一定可怕极了，”他抱着胳膊、望着可怜的普罗斯佩，若有所思地补充道，“佛维尔先生脾气急，是吧？”
+“发起火来，性子暴躁。”
+“那祸事还不是不可挽回的。”
+“什么！您以为——”
+“我以为，性子冲动的人怕的是自己，头一股怒火的主意很少真去执行。这正是咱们的生机。倘若佛维尔先生拆了您这颗炸弹，按捺不住，冲进妻子的房间喊：‘你的钻石在哪里？’佛维尔太太就会全招；那咱们就同希望永别了。”
+“为什么这就完了？”
+“因为佛维尔太太一旦对丈夫开了口，咱们的鸟儿就飞了。”
+普罗斯佩从没想到这一层。
+“再者，”韦尔迪雷先生继续说，“那还会使另一个人深深痛苦。”
+“我认识的人吗？”
+“是的，我的朋友，而且熟得很。这两个恶棍若是逃了，没从他们身上讨回十足的满足，我当然要恼恨到极点。”
+
+===Original===
+
+“It seems to me that you know how to take care of yourself, and can do anything you please.”
+M. Verduret shrugged his shoulders, and said:
+“Did you not perceive the gaps in my narrative?”
+“I did not.”
+“That is because you don’t know how to listen. In the first place, did Louis de Clameran poison his brother, or not?”
+“Yes; I am sure of it, from what you tell me.”
+“There you are! You are much more certain, young man, than I am. Your opinion is mine; but what proof have we? None. I skilfully questioned Dr. C﻿—﻿—. He has not the shadow of suspicion; and Dr. C﻿—﻿— is no quack; he is a cultivated, observing man of high standing. What poisons produce the effects described? I know of none; and yet I have studied up on poisons from Pomerania digitalis to Sauvresy aconite.”
+“The death took place so opportunely﻿—”
+“That anybody would be convinced of foul play. That is true; but chance is sometimes a wonderful accomplice in crime. In the second place, I know nothing of Raoul’s antecedents.”
+“Is information on that point necessary?”
+“Indispensable, my friend; but we will soon know something. I have sent off one of my men﻿—excuse me, I mean one of my friends﻿—who is very expert and adroit, M. Pâlot; and he writes that he is on the track. I am interested in the history of this sentimental, sceptical young rascal. I have an idea that he must have been a brave, honest sort of youth before Clameran ruined him.”
+Prosper was no longer listening.
+M. Verduret’s words had inspired him with confidence. Already he saw the guilty men arraigned before the bar of justice; and enjoyed, in anticipation, this assize-court drama, where he would be publicly exonerated and restored to position.
+Then he would seek Madeleine; for now he understood her strange conduct at the dressmaker’s, and knew that she had never ceased to love him.
+This certainty of future happiness restored all the self-possession that had deserted him the day he found the safe robbed. For the first time he was astonished at the peculiarity of his situation.
+Prosper had at first only been surprised at the protection of M. Verduret and the extent of his investigations: now he asked himself, what could have been his motives for acting thus?
+What price did he expect for this sacrifice of time and labor?
+His anxiety made him say nervously:
+“It is unjust to us both, monsieur, for you to preserve your incognito any longer.
+
+===Chinese===
+
+“我看您自己有的是办法，想干什么都能干成。”
+韦尔迪雷先生耸耸肩，说：
+“您没听出我的叙述里的漏洞？”
+“没有。”
+“那是因为您不会听。第一，路易·德·克拉默朗到底有没有毒死他哥哥？”
+“毒死了；从您讲的看，我确信。”
+“这就对了！年轻人，您比我可笃定多了。您的看法也就是我的看法；可咱们有什么证据？没有。我巧妙地探过 C 医生的话。他连一点怀疑的影子也没有；C 医生可不是庸医；他有学问，有眼力，有地位。什么毒药能造成他所描述的症状？我一种也不知道；而我下过工夫研究毒药，从波美拉尼亚的毛地黄到索夫雷西的乌头，都研究过。”
+“那场死来得那么巧——”
+“巧得谁都会断定其中有诈。这不假；可碰巧，有时候真是罪的奇妙帮凶。第二，拉乌尔的来历我一无所知。”
+“有必要查吗？”
+“太有必要了，我的朋友；不过咱们很快就会知道一些。我派出了我的一个人——对不起，我是说我的一位朋友——帕洛先生；此人十分干练机灵。他来信说已经摸上路了。这个多情又多疑的年轻恶棍的历史，我很感兴趣。我有个想法：在克拉默朗把他毁掉之前，他想必是个勇敢正直的少年。”
+普罗斯佩已经不在听了。
+韦尔迪雷先生的话给了他信心。他仿佛已经看见罪人被押上法庭；提前品尝着那出巡回法庭的戏——在戏里，他将当众昭雪、官复原职。
+然后他要去找玛德莱娜；因为如今他懂得了她在裁缝店里的古怪举动，知道她从未停止爱他。
+这份对未来幸福的确信，把失窃那天离他而去的沉着全数归还给他。他头一回对自己处境的离奇感到惊讶。
+起初，普罗斯佩只是对韦尔迪雷先生的保护和侦查之广感到惊奇；现在他问自己：此人这样做，图的是什么？
+他牺牲这些时间与劳力，指望什么代价？
+他按捺不住，紧张地说：
+“先生，您再隐姓埋名，对您我都不公平。
+
+===Original===
+
+When you have saved the honor and life of a man, you should at least let him know whom he is to thank for it.”
+“Oh!” said M. Verduret smilingly, “you are not out of the woods yet. You are not married either: so you must wait a little longer; patience and faith.”
+The clock struck six.
+“Good heavens!” exclaimed M. Verduret. “Can it be six o’clock? I did hope to have a good night’s rest, but I must keep on moving. This is no time to be asleep.”
+He went into the passage, and, leaning over the balusters, called, “Mme. Alexandre! I say, Mme. Alexandre!”
+The hostess of the Archangel, the portly wife of Fanferlot the Squirrel, evidently had not been to bed. This fact struck Prosper.
+She appeared, obsequious, smiling, and eager to please.
+“What can I do for you, gentlemen?” she inquired.
+“You can send your﻿—Joseph Dubois and Palmyre to me as soon as possible. Let me know when they arrive. I will rest a few minutes, and you can awake me when they come.”
+As soon as Mme. Alexandre left the room, the fat man unceremoniously threw himself on the bed.
+“You have no objections, I suppose?” he said to Prosper.
+In five minutes he was fast asleep; and Prosper sat by the bed watching him with a perplexed gaze, wondering who this strange man could be.
+About nine o’clock someone tapped timidly at the door.
+Slight as the noise was, it aroused M. Verduret, who sprang up, and called out:
+“Who is it?”
+Prosper arose and opened the door.
+Joseph Dubois, the valet of the Marquis of Clameran, entered.
+This important assistant of M. Verduret was breathless from fast running; and his little rat eyes were more restless than ever.
+“Well, patron, I am glad to see you once more,” he cried. “Now you can tell me what to do; I have been perfectly lost during your absence, and have felt like a jumping monkey with a broken string.
+“What! did you get frightened too?”
+“Bless me! I think I had cause for alarm when I could not find you anywhere. Yesterday afternoon I sent you three despatches, to the addresses you gave me, Lyons, Beaucaire, and Oloron, but received no answer. I was almost crazy with anxiety when your message reached me just now.”
+“Things are getting hot, then.”
+“Hot! They are burning! The place is too warm to hold me any longer; upon my soul, I can’t stand it!”
+M. Verduret occupied himself in repairing his toilet, become disarranged by lying down.
+
+===Chinese===
+
+您救了一个人的名誉和性命，总该让他知道该感谢的是谁。”
+“哦！”韦尔迪雷先生笑呵呵地说，“您还没走出林子呢。您也还没成亲：所以还得再等等；要耐心，要有信心。”
+时钟敲了六下。
+“天哪！”韦尔迪雷先生喊道，“六点了吗？我原指望好好睡一夜，可还得连轴转。现在不是睡觉的时候。”
+他走到过道，扶着栏杆探身喊：“亚历山大太太！喂，亚历山大太太！”
+大天使旅馆的老板娘——“松鼠”法费尔洛那位胖乎乎的太太——显然也一夜没睡。这一点普罗斯佩看在眼里。
+她出来了，满脸殷勤、堆着笑，一副巴结样。
+“两位先生要什么？”她问。
+“叫您的——约瑟夫·杜布瓦和帕尔米尔尽快来见我。到了就通报。我歇几分钟，人来了叫醒我。”
+亚历山大太太一走，胖子就不客气地一头栽倒在床上。
+“您不介意吧，我猜？”他对普罗斯佩说。
+五分钟不到，他已鼾声大作；普罗斯佩坐在床边，困惑地打量着他，心想这个怪人究竟是谁。
+九点来钟，有人怯生生地敲门。
+声音虽轻，却惊醒了韦尔迪雷先生；他一跃而起，喊道：
+“谁？”
+普罗斯佩起身开门。
+进来的是克拉默朗侯爵的贴身仆人约瑟夫·杜布瓦。
+韦尔迪雷先生的这位重要助手跑得直喘；他那双鼠眼比以往更不安分了。
+“嘿，老板，又见到您，我真高兴，”他喊道，“现在您可以吩咐我干什么了；您不在，我完全没了主意，觉得自己像一只断了线的蹦跳猴子。
+“什么！您也慌了？”
+“可不是！到处找不着您，我能不急吗。昨天下午我往您给的三个地址——里昂、博凯尔、奥洛龙——各发了一封急电，全没回音。方才接到您的口信时，我急得都快疯了。”
+“这么说，事情吃紧了。”
+“吃紧！都烧起来了！那地方烫得我待不住了；说句良心话，我受不了啦！”
+韦尔迪雷先生忙着整理被睡觉弄乱的衣装。
+
+===Original===
+
+When he had finished, he threw himself in an easy-chair, and said to Joseph Dubois, who remained respectfully standing, cap in hand, like a soldier awaiting orders:
+“Explain yourself, my boy, and quickly, if you please; no circumlocution.”
+“It is just this, patron. I don’t know what your plans are, or what line you are taking now; but I can just tell you this: that you will have to wind up the affair pretty quickly.”
+“That is your opinion, Master Joseph?”
+“Yes, patron, because if you wait any longer, goodbye to our covey: you will certainly find an empty cage, and the birds flown. You smile? Yes, I know you are clever, and can accomplish anything; but they are cunning blades, and as slippery as eels. They know that they are watched, too.”
+“The devil they do!” cried M. Verduret. “Who has been committing blunders?”
+“Oh! nobody has done anything wrong,” replied Joseph. “You know, patron, that they suspected something long ago. They gave you a proof of it, the night of the fancy ball; that ugly cut on your arm was the beginning. Ever since, they have had one eye open all the time. They had begun to feel easier, when all of a sudden, yesterday, ma foi, they began to smell a rat!”
+“Was that the cause of your telegrams?”
+“Of course. Now listen: yesterday morning when my master got up, about ten o’clock, he took it into his head to arrange the papers in his desk; which, by the way, has a disgusting lock which has given me a deal of trouble. Meanwhile, I pretended to be fixing the fire, so as to remain in the room to watch him. Patron, the man has an eye like a Yankee! At the first glance he saw, or rather divined, that his papers had been meddled with, he turned livid, and swore an oath; Lord, what an oath!”
+“Never mind the oath; go on.”
+“Well, how he discovered the little attentions I had devoted to his letters, I can’t imagine. You know how careful I am. I had put everything in perfect order; just as I found things I left them, when, lo and behold! my noble marquis picks up each paper, one at a time, turns it over, and smells it. I was just thinking I would offer him a magnifying-glass, when all of a sudden he sprang up, and with one kick sent his chair across the room, and flew at me with his eyes flashing like two pistols. ‘Somebody has been at my papers,’ he shrieked; ‘this letter has been photographed!’ B-r-r-r!
+
+===Chinese===
+
+拾掇完毕，他往圈椅里一坐，对仍恭恭敬敬、帽拿在手的约瑟夫·杜布瓦——像个听候命令的士兵——说：
+“快讲，我的伙计，越快越好；别绕弯子。”
+“是这样，老板。我不知道您的计划是什么，眼下走的是哪一步棋；可我只要告诉您一句：这案子您得赶紧收网。”
+“这是您的看法，约瑟夫师傅？”
+“是的，老板，因为再拖下去，咱们那一窝鸟就拜拜了：您到时只会看见一只空笼子。您笑？是的，我知道您本事大，什么事都办得成；可他们是两把老猾刀，滑得像鳗鱼。他们还知道自己被人盯着呢。”
+“见鬼，是吗！”韦尔迪雷先生喊道，“谁走了漏？”
+“哦！谁也没走漏，”约瑟夫答道，“老板您知道，他们早就起了疑。化装舞会那夜，他们已经给过您一个证据；您胳膊上那道丑疤就是开头。打那以后，他们一直睁着一只眼。后来他们刚要松心，昨天，嗬，他们又闻出耗子味了！”
+“这就是您拍电报的缘故？”
+“当然是。您听着：昨天早晨我家老爷起床后，十点钟上下，忽然想起要整理写字台里的文件；顺便说一句，那台子配了把倒胃口的锁，害我好一番手脚。我呢，假装收拾壁炉，好留在屋里盯着他。老板，那家伙的眼睛像美国佬！头一眼他就看出——不如说猜出——文件被人动过；他脸都青了，赌了一个咒；老天，好一个咒！”
+“咒就咒了；往下说。”
+“嘿，他怎么发现我对他的信献过的小殷勤，我真想不通。您知道我多么细心。我把一切归置得妥妥帖帖；怎么拿的怎么放；可您瞧！我那位高贵的侯爵把每张纸一张张拈起来，翻过来，用鼻子闻。我正想着要不要给他递个放大镜，他猛地跳起来，一脚把椅子踢到房间那头，两眼像两把手枪似的冒着火朝我扑来。‘有人动过我的文件，’他尖声喊，‘这封信被拍照了！’嘶啦啦！
+
+===Original===
+
+I am not a coward, but I can tell you that my heart stood perfectly still; I saw myself as dead as Caesar, cut into mincemeat; and says I to myself, ‘Fanfer﻿—excuse me﻿—Dubois, my friend, you are lost, dead;’ and I thought of Mme. Alexandre.”
+M. Verduret was buried in thought, and paid no attention to the worthy Joseph’s analysis of his personal sensations.
+“What happened next?” said Verduret after a few minutes.
+“Why, he was just as frightened as I was, patron. The rascal did not even dare to touch me. To be sure, I had taken the precaution to get out of his reach; we talked with a large table between us. While wondering what could have enabled him to discover the secret, I defended myself with virtuous indignation. I said:
+“ ‘It cannot be; M. le marquis is mistaken. Who would dare touch his papers?’
+“*Bast!* Instead of listening to me, he flourished an open letter, and said:
+“ ‘This letter has been photographed! here is proof of it!’ and he pointed to a little yellow spot on the paper, shrieking out, ‘Look! Smell! Smell it, you devil! It is﻿—’ I forget the name he called it, but some acid used by photographers.”
+“I know, I know,” said M. Verduret; “go on; what next?”
+“Then, patron, we had a scene; what a scene! He ended by seizing me by the throat, and shaking me like a plum-tree, saying he would shake me until I told him who I was, what I knew, and where I came from. As if I knew, myself! I was obliged to account for every minute of my time since I had been in his service. The devil was worse than a judge of instruction, in his questions. Then he sent for the hotel porter, who had charge of the front door, and questioned him closely, but in English, so that I could not understand. After a while, he cooled down, and when the boy was gone, presented me with twenty francs, saying, ‘I am sorry I was so sharp with you; you are too stupid to have been guilty of the offence.’ ”
+“He said that, did he?”
+“He used those very words to my face, patron.”
+“And you think he meant what he said?”
+“Certainly I do.”
+The fat man smiled, and whistled a little tune expressive of contempt.
+“If you think that,” he said, “Clameran was right in his estimate of your brilliancy.”
+It was easy to see that Joseph Dubois was anxious to hear his patron’s grounds for considering him stupid, but dared not ask.
+“I suppose I *am* stupid, if you think so,” said poor Fanferlot humbly.
+
+===Chinese===
+
+我不是胆小鬼，可我告诉您，我的心当时停了摆；我看见自己死得像凯撒一样，被剁成肉酱；我对自己说：‘法费尔——对不起——杜布瓦，我的朋友，你完了，死定了；’我想起了亚历山大太太。”
+韦尔迪雷先生陷入沉思，没有理会好心的约瑟夫这番个人感想的剖析。
+“后来呢？”过了几分钟，韦尔迪雷问。
+“后来，他其实同我一样害怕，老板。那坏蛋连碰都不敢碰我。当然，我早有防备，站到了他够不着的地方；我们隔着一张大桌子谈话。我一面纳闷他凭什么发现的，一面本着清白人的义愤为自己分辩。我说：
+“‘不可能；侯爵先生弄错了。谁敢动您的文件哪？’
+“*呸！*他非但不听，反而挥着一封拆开的信，说：
+“‘这封信被拍过照！证据在这儿！’他指着纸上一个黄色的小斑点，尖声喊道，‘看！闻！你这条恶狗，闻闻！这是——’他叫的那名字我忘了，反正是一种照相师用的酸。”
+“我知道，我知道，”韦尔迪雷先生说，“往下讲；然后呢？”
+“然后，老板，我们上演了一出好戏；好一出戏！最后他掐住我的脖子，把我当李树似的摇，说要摇到我供出我是谁、知道什么、从哪里来为止。好像我自己知道似的！我在他家当差以来的每一分钟，都得交代出处。那魔鬼问起话来，比预审法官还狠。然后他叫来旅馆的门房——管正门的那个——用英语盘问了他半天，弄得我一句没听懂。过了一阵，他火气退了；等人走了，他塞给我二十法郎，说：‘刚才火气大了些，对不住；这坏事你这种蠢货干不出来。’”
+“他这么说了？”
+“当面就是这么说的，老板，一字不差。”
+“您以为他这话是真心？”
+“当然真心。”
+胖子微微一笑，轻轻吹了一声表示轻蔑的口哨。
+“您要真这么想，”他说，“那克拉默朗对您聪明的估价就算对了。”
+不难看出，约瑟夫·杜布瓦很想听听老板凭什么说他蠢，却不敢问。
+“您既然这么说，我想我*是*蠢。”可怜的法费尔洛低声下气地说。
+
+===Original===
+
+“Well, after he had done blustering about the letters, M. le marquis dressed, and went out. He did not want his carriage, but I saw him hire a cab at the hotel door. I thought he had perhaps disappeared forever; but I was mistaken. About five o’clock he returned as gay as a bullfinch. During his absence, I had telegraphed to you.”
+“What! did you not follow him?”
+“I stayed on the spot in case of his return; but one of our friends kept watch on him, and this friend gave me a report of my dandy’s movements. First he went to a broker’s, then to the bank and discount office: so he must be collecting his money to take a little trip.”
+“Is that all he did?”
+“That is all, patron. But I must tell you how the rascals tried to shut up, ‘administratively,’ you understand, Mlle. Palmyre. Fortunately you had anticipated something of the kind, and given orders to watch over her safety. But for you, she would now be in prison.”
+Joseph looked up to the ceiling by way of trying to remember something more. Finding nothing there, he said:
+“That is all. I rather think M. Patrigent will rub his hands with delight when I carry him my report. He did not expect to see me any more, and has no idea of the facts I have collected to swell the size of his **File 113**.”
+There was a long silence. Joseph was right in supposing that the crisis had come. M. Verduret was arranging his plan of battle while waiting for the report of Nina﻿—now Palmyre, upon which depended his point of attack.
+But Joseph Dubois began to grow restless and uneasy.
+“What must I do now, patron?” he asked.
+“Return to the hotel; probably your master had noticed your absence; but he will say nothing about it, so continue﻿—”
+Here M. Verduret was interrupted by an exclamation from Prosper, who was standing near a window.
+“What is the matter?” he inquired.
+“There is Clameran!” cried Prosper, “over there.”
+M. Verduret and Joseph ran to the window.
+“Where is he?” said Joseph, “I don’t see him.”
+“There, at the corner of the bridge, behind that orange-woman’s stall.”
+Prosper was right. It was the noble Marquis of Clameran, who, hid behind the stall, was watching for his servant to come out of the Archangel.
+At first the quick-sighted Verduret had some doubts whether it was the marquis, who, being skilled in these hazardous expeditions, managed to conceal himself behind a pillar so as to elude detection.
+
+===Chinese===
+
+“嗯，侯爵先生把信的事发作完，穿好衣裳，出了门。他没要自家的车，我看见他在旅馆门口雇了一辆出租马车。我以为他或许从此消失了；可我错了。五点钟左右他回来了，快活得像只红雀。他不在的时候，我给您发了电报。”
+“怎么！您没跟着他？”
+“我守在原地，防备他回来；咱们的一位朋友盯了他的梢，这位朋友向我报了我那位纨绔的行踪。他先去了一家经纪人那里，然后去银行和贴现所：可见他是在提拢钱款，要出趟远门。”
+“就干了这些？”
+“就这些，老板。不过我还得报告您：那两个坏蛋想怎样‘走官方路子’，您懂的——把帕尔米尔小姐封口。幸好您早料到这一手，吩咐过保护她的安全。若不是您，她此刻已经蹲监狱了。”
+约瑟夫抬头望着天花板，想再挤出点什么。什么也没找到，便说：
+“完了。我想，等我把报告送给帕特里让先生时，他准会高兴得搓手。他本以为再见不着我了，全然想不到我给他查到的这些材料，会给他的**第 113 号案卷**加多厚。”
+接着是长久的沉默。约瑟夫没说错：危机到来了。韦尔迪雷先生一面等妮娜——如今的帕尔米尔——的报告（他的攻击点全系于此），一面在心中排布他的作战计划。
+可约瑟夫·杜布瓦渐渐坐不住了。
+“我现在该干什么，老板？”他问。
+“回旅馆去；你的主人多半发觉你不在了；不过他不会声张，所以你接着——”
+话没说完，韦尔迪雷先生被站在窗边的普罗斯佩一声惊呼打断。
+“怎么了？”他问。
+“克拉默朗在那儿！”普罗斯佩喊道，“那边。”
+韦尔迪雷先生和约瑟夫奔到窗前。
+“在哪儿？”约瑟夫说，“我没看见。”
+“那儿，桥头，那个卖橙子女人的摊子后面。”
+普罗斯佩没看错。正是克拉默朗侯爵大人本人，藏在摊子后面，守着他那仆人从大天使旅馆里出来。
+起初，眼尖的韦尔迪雷还吃不准那是不是侯爵；此公干这种冒险勾当是行家，把自己藏在一根柱子后面，躲人眼目。
+
+===Original===
+
+But a moment came, when, elbowed by the pressing crowd, he was obliged to come out on the pavement in full view of the window.
+“Now don’t you see I was right!” cried the cashier.
+“Well,” said the amazed Joseph, “I am amazed!”
+M. Verduret seemed not in the least surprised, but quietly said:
+“The game needs hunting. Well, Joseph, my boy, do you still think that your noble master was duped by your acting injured innocence?”
+“You assured me to the contrary, patron,” said Joseph in an humble tone; “and your opinion is more convincing than all the proofs in the world.”
+“This pretended outburst of rage was premeditated on the part of your noble master. Knowing that he is being tracked, he naturally wishes to discover who his adversaries are. You can imagine how uncomfortable he must be at this uncertainty. Perhaps he thinks his pursuers are some of his old accomplices, who, being starved, want a piece of his cake. He will remain there until you come out: then he will come in to find out who you are.”
+“But, patron, I can go home without his seeing me.”
+“Yes, I know. You will climb the little wall separating the Archangel from the wine-merchant’s yard, and keep along the stationer’s area, until you reach the Rue de la Huchette.”
+Poor Joseph looked as if he had just received a bucket of ice-water upon his head.
+“Exactly the way I was going, patron,” he gasped out. “I heard that you knew every plank and door of all the houses in Paris, and it certainly must be so.”
+The fat man made no reply to Joseph’s admiring remarks. He was thinking how he could catch Clameran.
+As to the cashier, he listened wonderingly, watching these strangers, who seemed determined to reinstate him in public opinion, and punish his enemies, while he himself stood by powerless and bewildered. What their motives for befriending him could be, he vainly tried to discover.
+“I will tell you what I can do,” said Joseph after deep thought.
+“What is it?”
+“I can innocently walk out of the front door, and loaf along the street until I reach the Hotel du Louvre.”
+“And then?”
+“Dame! Clameran will come in and question Mme. Alexandre, whom you can instruct beforehand; and she is smart enough to put any sharper off the track.”
+“Bad plan!” pronounced M. Verduret decidedly; “a scamp so compromised as Clameran is not easily put off the track; now his eyes are opened, he will be pretty hard to catch.”
+
+===Chinese===
+
+可人群拥挤，他终于被挤了出来，站到人行道上，整个暴露在窗前。
+“现在您还说我看错了！”出纳主任喊道。
+“嘿，”约瑟夫惊叹道，“我可真是开了眼了！”
+韦尔迪雷先生似乎毫不意外，只平静地说：
+“这猎物得上手段了。怎么样，约瑟夫我的伙计，你还以为你那位高贵的老爷被你那副受了冤枉的样子骗住了？”
+“您对我说过不是那么回事，老板，”约瑟夫恭恭敬敬地说，“您的见解，比世上一切证据都叫人信服。”
+“你那位高贵老爷这回的发怒是预先想好的。他知道有人盯他，自然想弄清对手是谁。你可想见，这份没把握把他憋得多难受。没准儿他以为追他的是几个旧日同伙，饿了肚子，想分他一块蛋糕。他会一直在那儿守到你出来：然后他就进来查你是谁。”
+“可是，老板，我可以不叫他看见就溜回去。”
+“不错，这我知道。你翻过隔开大天使旅馆和酒商院子的那道矮墙，沿文具店的地窖边一直走，走到拉于谢特街。”
+可怜的约瑟夫像被人当头浇了一桶冰水。
+“这正是我打算走的路，老板，”他喘着气说，“早听说巴黎的每一块木板、每一扇门您都知道；今日一看，果然不假。”
+胖子没有理会约瑟夫的赞叹。他正盘算怎样逮住克拉默朗。
+至于出纳主任，他惊奇地听着，望着这些素不相识的人：他们一心要帮他恢复名誉、惩办他的仇敌，他自己却站在一旁，无能为力，一头雾水。他们这样帮他的用意何在，他怎么也想不透。
+“我倒有个主意，”约瑟夫深思之后说。
+“什么主意？”
+“我可以若无其事地从正门出去，沿街闲逛，一直逛到卢浮宫旅馆。”
+“然后呢？”
+“嘿！克拉默朗进来盘问亚历山大太太，您预先吩咐她就是；她机灵得很，任凭多精的骗子也套不出话去。”
+“馊主意！”韦尔迪雷先生斩钉截铁地说，“克拉默朗这种把柄在身的老滑头，不是轻易糊弄得开的；如今他睁开了眼，就更难逮了。”
+
+===Original===
+
+Suddenly, in a brief tone of authority which admitted of no contradiction, the fat man said:
+“I have a way. Has Clameran, since he found that his papers had been searched, seen Lagors?”
+“No, patron.”
+“Perhaps he has written to him?”
+“I’ll bet you my head he has not. Having your orders to watch his correspondence, I invented a little system which informs me every time he touches a pen; during the last twenty-four hours the pens have not been touched.”
+“Clameran went out yesterday.”
+“But the man who followed him says he wrote nothing on the way.”
+“Then we have time yet!” cried Verduret. “Hurry! Hurry! I give you fifteen minutes to make yourself a head; you know the sort; I will watch the rascal until you come up.”
+The delighted Joseph disappeared in a twinkling; while Prosper and M. Verduret remained at the window observing Clameran, who, according to the movements of the crowd, was sometimes lost to sight, and sometimes just in front of the window, but was evidently determined not to quit his post until he had obtained the information he sought.
+“Why do you devote yourself exclusively to the marquis?” asked Prosper.
+“Because, my friend,” replied M. Verduret, “because﻿—that is my business, and not yours.”
+Joseph Dubois had been granted a quarter of an hour in which to metamorphose himself; before ten minutes had elapsed he reappeared.
+The dandified coachman with Bergami whiskers, red vest, and foppish manners, was replaced by a sinister-looking individual, whose very appearance was enough to scare any rogue.
+His black cravat twisted around a paper collar, and ornamented by an imitation diamond pin; his long-tailed black boots and heavy cane, revealed the employee of the Rue de Jerusalem, as plainly as the shoulder-straps mark a soldier.
+Joseph Dubois had vanished forever; and from his livery, phoenix-like and triumphant, arose the radiant Fanferlot, surnamed the Squirrel.
+When Fanferlot entered the room, Prosper uttered a cry of surprise and almost fright.
+He recognized the man who had assisted the commissary of police to examine the bank on the day of the robbery.
+M. Verduret examined his aide with a satisfied look, and said:
+“Not bad! There is enough of the police-court air about you to alarm even an honest man. You understood me perfectly this time.”
+Fanferlot was transported with delight at this compliment.
+“What must I do now, patron?” he inquired.
+
+===Chinese===
+
+忽然，胖子用一种不容分辩的权威口吻简短地说：
+“我有个法子。克拉默朗发现文件被翻之后，见过拉戈尔没有？”
+“没有，老板。”
+“也许给他写过信？”
+“拿我的脑袋打赌，没有。您吩咐过我盯着他的通信，我发明了一个小机关，他的笔一动我就知道；这二十四小时，笔一支也没动过。”
+“克拉默朗昨天出过门。”
+“可盯他的人说，他一路什么也没写。”
+“那么咱们还来得及！”韦尔迪雷喊道，“快！快！给你一刻钟装出一个脑袋来；什么样子你知道；我盯着那恶棍，直到你到位。”
+约瑟夫喜滋滋地一转眼就不见了；普罗斯佩和韦尔迪雷先生留在窗前监视克拉默朗：那人随着人流的涌动，时而看不见，时而正对窗前，但显然拿定主意：不探到他要的消息，绝不离开岗位。
+“您为什么专盯侯爵一个人？”普罗斯佩问。
+“因为，我的朋友，”韦尔迪雷先生答道，“因为——那是我的事，不是您的事。”
+约瑟夫·杜布瓦得了一刻钟去变身；不出十分钟他就回来了。
+那个梳贝加米式颊须、红背心、纨绔做派的花花车夫不见了，换上来一个面目阴狠的家伙，那副长相就够吓退任何骗子。
+黑领巾绕着纸领子，别着一枚假钻石别针；长筒黑靴、粗手杖，把耶路撒冷街的雇员身份标得明明白白，就像肩章标出士兵一样。
+约瑟夫·杜布瓦永远消失了；从这身制服里，凤凰一般、得胜一般，升起了容光焕发的法费尔洛——绰号“松鼠”的那一位。
+法费尔洛一进屋，普罗斯佩发出一声惊呼，几乎带着恐惧。
+他认出了这个人：盗窃案当天，就是他协助警察所长检查了银行。
+韦尔迪雷先生满意地打量他的助手，说：
+“不赖！您这一身警察局的气派，连老实人都要吓一跳。这一回您算完全领会了我的意思。”
+法费尔洛听了这句夸奖，喜不自胜。
+“现在要我干什么，老板？”他问。
+
+===Original===
+
+“Nothing difficult for an adroit man: but remember, upon the precision of our movements depends the success of my plan. Before arresting Lagors, I wish to dispose of Clameran. Now that the rascals are separated, the first thing to do is to prevent their coming together.”
+“I understand,” said Fanferlot, snapping his little ratlike eyes; “I am to create a diversion.”
+“Exactly. Go out by the Rue de la Huchette, and hasten to St. Michel’s bridge; loaf along the bank, and finally sit on the steps of the quay, so that Clameran may know he is being watched. If he doesn’t see you, do something to attract his attention.”
+“*Parbleu!* I will throw a stone into the water,” said Fanferlot, rubbing his hands with delight at his own brilliant idea.
+“As soon as Clameran has seen you,” continued M. Verduret, “he will be alarmed, and instantly decamp. Knowing there are reasons why the police should be after him, he will hasten to escape you; then comes the time for you to keep wide awake; he is a slippery eel, and cunning as a rat.”
+“I know all that; I was not born yesterday.”
+“So much the better. You can convince him of that. Well, knowing you are at his heels, he will not dare to return to the Hotel du Louvre, for fear of being called on by troublesome visitors. Now, it is very important that he should not return to the hotel.”
+“But suppose he does?” said Fanferlot.
+M. Verduret thought for a minute, and then said:
+“It is not probable that he will do so; but if he should, you must wait until he comes out again, and continue to follow him. But he won’t enter the hotel; very likely he will take the cars: but in that event don’t lose sight of him, no matter if you have to follow him to Siberia. Have you money with you?”
+“I will get some from Mme. Alexandre.”
+“Very good. Ah! one more word. If the rascal takes the cars, send me word. If he beats about the bush until night, be on your guard, especially in lonely places; the desperado is capable of any enormity.”
+“If necessary, must I fire?”
+“Don’t be rash; but, if he attacks you, of course defend yourself. Come, ’tis time you were gone.”
+Dubois-Fanferlot went out. Verduret and Prosper resumed their post of observation.
+“Why all this secrecy?” inquired Prosper. “Clameran is charged with ten times worse crimes than I was ever accused of, and yet my disgrace was made as public as possible.”
+
+===Chinese===
+
+“对干练的人来说没有难事：但记住，我这条计策的成败，全系于咱们的行动是否精准。逮捕拉戈尔之前，我要先了结克拉默朗。如今两个恶棍已经分开了，头一件事是不让他们合到一处。”
+“我懂了，”法费尔洛眨着那双鼠眼说，“要我来个声东击西。”
+“正是。从拉于谢特街出去，赶到圣米歇尔桥；沿河岸闲逛，最后坐到滨河道的台阶上，好让克拉默朗知道自己被人盯上了。他要是看不见你，就弄点动静引起他的注意。”
+“*好家伙！*我往水里扔块石头，”法费尔洛说，为自己的绝妙主意搓着手直乐。
+“克拉默朗一见你，”韦尔迪雷先生继续说，“就会惊慌，立刻拔腿。他知道警察有理由追他，必急着甩掉你；接下来就看你的机警了；他是条滑鳗，狡得像耗子。”
+“这些我都知道；我又不是昨天才出生。”
+“那就更好。您可以去让他信这一点。好，他既知道您在屁股后面，就不敢回卢浮宫旅馆，生怕有不速之客找上门。如今，万万不能让他回那家旅馆。”
+“可他要是回去呢？”法费尔洛说。
+韦尔迪雷先生想了一分钟，说：
+“多半不会；可他真回去，您就等他再出来，接着盯。他不会进旅馆；很可能坐火车：真那样，你一步也别离开他，哪怕跟到西伯利亚。身上带钱了吗？”
+“我去亚历山大太太那儿支。”
+“很好。啊！还有一句。那恶棍若上了火车，给我捎个信。他若磨蹭到天黑，你可要当心，尤其在僻静地方；这亡命徒什么坏事都干得出来。”
+“必要的话，开枪吗？”
+“别莽撞；不过，他若先动手，当然自卫。好了，该走了。”
+杜布瓦-法费尔洛出去了。韦尔迪雷和普罗斯佩重新守在窗前。
+“为什么要这样遮遮掩掩？”普罗斯佩问，“克拉默朗被控的罪，比我被控的重十倍；可我的身败名裂却闹得天下皆知。”
+
+===Original===
+
+“Don’t you understand,” replied the fat man, “that I wish to separate the cause of Raoul from that of the marquis? But, sh! look!”
+Clameran had left his place near the orange-woman’s stand, and approached the bridge, where he seemed to be trying to make out some unexpected object.
+“Ah!” said M. Verduret; “he has just discovered our man.”
+Clameran’s uneasiness was quite apparent; he walked forward a few steps, as if intending to cross the bridge; then, suddenly turning around, rapidly walked in the direction of the Rue St. Jacques.
+“He is caught!” cried M. Verduret with delight.
+At that moment the door opened, and Mme. Nina Gypsy, alias Palmyre Chocareille, entered.
+Poor Nina! Each day spent in the service of Madeleine seemed to have aged her a year.
+Tears had dimmed the brilliancy of her beautiful black eyes; her rosy cheeks were pale and hollow, and her merry smile was quite gone.
+Poor Gypsy, once so gay and spirited, now crushed beneath the burden of her sorrows, was the picture of misery.
+Prosper thought that, wild with joy at seeing him, and proud of having so nobly devoted herself to his interest, Nina would throw her arms around his neck, and say how much she loved him. To his surprise, Nina scarcely spoke to him. Although his every thought had been devoted to Madeleine since he discovered the reasons for her cruelty, he was hurt by Nina’s cold manner.
+The girl stood looking at M. Verduret with a mixture of fear and devotion, like a poor dog that has been cruelly treated by its master.
+He, however, was kind and gentle in his manner toward her.
+“Well, my dear,” he said encouragingly, “what news do you bring me?”
+“Something is going on at the house, monsieur, and I have been trying to get here to tell you; at last, Mlle. Madeleine made an excuse for sending me out.”
+“You must thank Mlle. Madeleine for her confidence in me. I suppose she carried out the plan we decided upon?”
+“Yes, monsieur.”
+“She receives the Marquis of Clameran’s visits?”
+“Since the marriage has been decided upon, he comes every day, and mademoiselle receives him with kindness. He seems to be delighted.”
+These answers filled Prosper with anger and alarm. The poor young man, not comprehending the intricate moves of M. Verduret, felt as if he were being tossed about from pillar to post, and made the tool and laughingstock of everybody.
+“What!”
+
+===Chinese===
+
+“您还不明白，”胖子答道，“我是要把拉乌尔的案子同侯爵的分开审？可是，嘘！看！”
+克拉默朗离开了卖橙子女人的摊子，走近桥头，似乎在辨认什么意料之外的东西。
+“啊！”韦尔迪雷先生说，“他发现咱们的人了。”
+克拉默朗的不安一望而知；他向前走了几步，像要过桥；忽然又猛地转身，快步朝圣雅克街方向走去。
+“他上钩了！”韦尔迪雷先生欣喜地喊道。
+正在这时，门开了，妮娜·吉普赛太太——又名帕尔米尔·肖卡雷伊——走了进来。
+可怜的妮娜！在玛德莱娜手下服役的每一天，仿佛都使她老了一岁。
+泪水淹了她那双美丽的黑眼睛的光彩；红润的面颊苍白凹陷，笑容也没了踪影。
+可怜的吉普赛，从前那样快活泼辣，如今被忧伤压弯了，活是一幅苦难的画。
+普罗斯佩原以为，妮娜见到他会欣喜若狂，又会为自己如此高尚地为他效力而自豪，扑上来搂住他的脖子，诉说她多么爱他。不料妮娜几乎不同他讲话。自打明白玛德莱娜冷酷的缘由，他心思虽已全在玛德莱娜身上，妮娜的冷淡仍叫他难受。
+姑娘望着韦尔迪雷先生，带着又怕又忠的神情，像一只被主人狠打过的小狗。
+而他待她和气而温存。
+“怎么样，亲爱的，”他鼓励道，“给我带来什么消息？”
+“家里正有事，先生；我一直没法脱身来报信；最后是玛德莱娜小姐找了个由头差我出来。”
+“您得替我谢谢玛德莱娜小姐的信任。咱们商定的那个计划，她照办了吧？”
+“照办了，先生。”
+“克拉默朗侯爵来拜访，她都接待？”
+“婚事定下以后，他天天来；小姐和和气气地接待他。他显得心花怒放。”
+这几句回答使普罗斯佩又惊又怒。可怜的年轻人参不透韦尔迪雷先生的连环妙计，只觉得自己被拨来弄去，成了人人摆布、人人取笑的工具。
+“什么！”
+
+===Original===
+
+he cried; “this worthless Marquis of Clameran, an assassin and a thief, allowed to visit at M. Fauvel’s, and pay his addresses to Madeleine? Where are the promises, monsieur, which you have made? Have you merely been amusing yourself by raising my hopes, to dash them﻿—”
+“Enough!” interrupted M. Verduret harshly; “you are too green to understand anything, my friend. If you are incapable of helping yourself, at least have sense enough to refrain from importuning those who are working for you. Do you not think you have already done sufficient mischief?”
+Having administered this rebuke, he turned to Gypsy, and said in softer tones:
+“Go on, my child: what have you discovered?”
+“Nothing positive, monsieur; but enough to make me nervous, and fearful of impending danger. I am not certain, but suspect from appearances, that some dreadful catastrophe is about to happen. It may only be a presentiment. I cannot get any information from Mme. Fauvel; she refuses to answer any hints, and moves about like a ghost, never opening her lips. She seems to be afraid of her niece, and to be trying to conceal something from her.”
+“What about M. Fauvel?”
+“I was just about to tell you, monsieur. Some fearful misfortune has happened to him, you may depend upon it. He wanders about as if he had lost his mind. Something certainly occurred yesterday; his voice even is changed. He is so harsh and irritable that mademoiselle and M. Lucien were wondering what could be the matter with him. He seems to be on the eve of giving way to a burst of anger; and there is a wild, strange look about his eyes, especially when he looks at madame. Yesterday evening, when M. de Clameran was announced, he jumped up, and hurried out of the room, saying that he had some work to do in his study.”
+A triumphant exclamation from M. Verduret interrupted Mme. Gypsy. He was radiant.
+“*Hein!*” he said to Prosper, forgetting his bad humor of a few minutes before; “*Hein!* What did I tell you?”
+“He has evidently﻿—”
+“Been afraid to give way to his first impulse; of course he has. He is now seeking for proofs of your assertions. He must have them by this time. Did the ladies go out yesterday?”
+“Yes, a part of the day.”
+“What became of M. Fauvel?”
+“The ladies took me with them; we left M. Fauvel at home.”
+“Not a doubt of it!” cried the fat man; “he looked for proofs, and found them, too!
+
+===Chinese===
+
+他喊道，“克拉默朗这个废物，一个凶手、一个贼，竟被容许登佛维尔家的门，向玛德莱娜求婚？先生，您的许诺都到哪里去了？您是不是一直在拿我开心，先吊起我的指望，再——”
+“够了！”韦尔迪雷先生厉声打断他，“您太嫩，什么都不懂，我的朋友。您既然没本事自救，至少也该懂点事，别去纠缠替您办事的人。您难道不觉得，自己闯的祸已经够多了？”
+训完这一顿，他转向吉普赛，口气缓和下来：
+“接着说，我的孩子：您发现了什么？”
+“没有确凿的东西，先生；可足够叫我心神不宁，生怕大祸临头。我不敢说定，只从种种迹象疑心，一场可怕的灾祸就要发生。也许只是预感。佛维尔太太那里我什么也探不出；她什么话头都不接，整天像鬼魂一样走动，嘴闭得死紧。她似乎怕她的侄女，好像要对她隐瞒什么。”
+“佛维尔先生呢？”
+“我正要说他，先生。他准是遭了什么可怕的不幸，您放心。他失魂落魄地走来走去。昨天肯定出了什么事；连嗓音都变了。他又暴又躁，小姐和吕西安先生都在猜他到底怎么了。他像是憋着一腔火就要发作；眼里有一种狂乱古怪的神色，尤其是望太太的时候。昨晚通报德·克拉默朗先生到，他跳起来，匆匆出了客厅，说书房里有事要办。”
+韦尔迪雷先生一声得胜的欢呼，打断了吉普赛太太。他喜形于色。
+“*嘿！*”他忘了几分钟前的不痛快，对普罗斯佩说，“*嘿！*我说什么来着？”
+“他显然——”
+“不敢由着第一股冲动行事；当然不敢。他此刻是在找证据来印证您的那些话。到这会儿他多半已经到手了。太太小姐们昨天出门了吗？”
+“出门了，一部分时间。”
+“佛维尔先生做什么了？”
+“太太们带我一起去的；我们把佛维尔先生留在了家里。”
+“一点不错！”胖子喊道，“他去找证据了，而且找到了！
+
+===Original===
+
+Your letter told him exactly where to go. Ah, Prosper, that unfortunate letter gives more trouble than everything else together.”
+These words seemed to throw a sudden light on Mme. Gypsy’s mind.
+“I understand it now!” she exclaimed. “M. Fauvel knows everything.”
+“That is, he thinks he knows everything; and what he has been led to fear, and thinks he has discovered, is worse than the true state of affairs.”
+“That accounts for the order which M. Cavaillon overheard him give to his servant-man, Evariste.”
+“What order?”
+“He told Evariste to bring every letter that came to the house, no matter to whom addressed, into his study, and hand them to him; saying that, if this order was disobeyed, he should be instantly discharged.”
+“At what time was this order given?” asked M. Verduret.
+“Yesterday afternoon.”
+“That is what I was afraid of,” cried M. Verduret. “He has clearly made up his mind what course to pursue, and is keeping quiet so as to make his vengeance more sure. The question is, Have we still time to counteract his projects? Have we time to convince him that the anonymous letter was incorrect in some of its assertions?”
+He tried to hit upon some plan for repairing the damage done by Prosper’s foolish letter.
+“Thank you for your information, my dear child,” he said after a long silence. “I will decide at once what steps to take, for it will never do to sit quietly and let things go on in this way. Return home without delay, and be careful of everything you say and do; for M. Fauvel suspects you of being in the plot. Send me word of anything that happens, no matter how insignificant it may be.”
+Nina, thus dismissed, did not move, but said timidly:
+“What about Caldas, monsieur?”
+This was the third time during the last fortnight that Prosper had heard this name, Caldas.
+The first time it had been whispered in his ear by a respectable-looking, middle-aged man, who offered his protection one day, when passing through the police-office passage.
+The second time, the judge of instruction had mentioned it in connection with Gypsy’s history.
+Prosper thought over all the men he had ever been connected with, but could recall none named Caldas.
+The impassable M. Verduret started and trembled at the mention of this name, but, quickly recovering himself, said:
+“I promised to find him for you, and I will keep my promise. Now you must go; good morning.”
+
+===Chinese===
+
+您那封信把该去哪儿找，明明白白告诉了他。唉，普罗斯佩，那封倒霉的信惹的麻烦，比其余一切加起来还多。”
+这几句话仿佛忽然照亮了吉普赛太太的心。
+“我现在明白了！”她喊道，“佛维尔先生什么都知道了。”
+“就是说，他自以为什么都知道了；他被引着去害怕的、自以为查明的，比实情还要糟。”
+“这就对上了：卡瓦永先生听见他吩咐男仆埃瓦里斯特的那道命令。”
+“什么命令？”
+“他吩咐埃瓦里斯特，凡送到家里的信，不管写给谁的，一律送进书房交给他本人；说这道命令若不照办，立刻辞退。”
+“这道命令是什么时候下的？”韦尔迪雷先生问。
+“昨天下午。”
+“我就怕这个，”韦尔迪雷先生喊道，“他显然已拿定了主意，按兵不动，是为了叫复仇更稳。问题是：咱们还来得及阻拦他的计划吗？还来得及让他相信，匿名信里有些话并不确实吗？”
+他苦苦想补救普罗斯佩那封蠢信所造成损失的法子。
+“多谢您的情报，亲爱的孩子，”良久的沉默之后他说，“我立刻定夺下一步：这样坐视事态自己走下去，万万不行。马上回家去，一言一行都要留神；因为佛维尔先生已经疑心您也在局中。无论多小的事，发生了就给我递话。”
+妮娜得了遣散的话，却不动身，怯生生地说：
+“卡尔达斯的事呢，先生？”
+半个月来，普罗斯佩是第三回听见卡尔达斯这个名字了。
+头一回，是一个体面的中年人在警察总局的过道里凑到他耳边，愿对他加以保护时说出的。
+第二回，是预审法官在谈吉普赛的履历时提到的。
+普罗斯佩把平生有过交往的人在心里过了一遍，想不起有谁叫卡尔达斯。
+不动声色的韦尔迪雷先生听到这个名字，猛地一震；但他很快定住神，说：
+“我答应过替您找到他，我一定践约。现在您得走了；早上好。”
+
+===Original===
+
+It was twelve o’clock, and M. Verduret suddenly remembered that he was hungry. He called Mme. Alexandre, and the beaming hostess of the Archangel soon placed a tempting breakfast before Prosper and his friend.
+But the savory broiled oysters and flaky biscuit failed to smooth the perplexed brow of M. Verduret.
+To the eager questions and complimentary remarks of Mme. Alexandre, he answered:
+“*Chut, chut!* let me alone; keep quiet.”
+For the first time since he had known the fat man, Prosper saw him betray anxiety and hesitation.
+He remained silent as long as he could, and then uneasily said:
+“I am afraid I have embarrassed you very much, monsieur.”
+“Yes, you have dreadfully embarrassed me,” replied M. Verduret. “What on earth to do now, I don’t know! Shall I hasten matters, or keep quiet and wait for the next move? And I am bound by a sacred promise. Come, we had better go and advise with the judge of instruction. He can assist me. Come with me; let us hurry.”
+
+===Chinese===
+
+十二点了，韦尔迪雷先生忽然想起自己饿了。他唤来亚历山大太太，大天使旅馆那位满面春风的老板娘，很快给普罗斯佩和他的朋友端上一顿诱人的早餐。
+可是，喷香的烤牡蛎和酥松的饼干，也没能抚平韦尔迪雷先生紧锁的眉头。
+对亚历山大太太热切的问长问短和奉承话，他只答一句：
+“*嘘，嘘！*别搅我；安生点。”
+普罗斯佩认识胖子以来，头一回见他露出焦灼和迟疑。
+他沉默了尽可能长的时间，终于不安地说：
+“我怕，我把您害苦了，先生。”
+“是的，您把我害得很苦，”韦尔迪雷先生答道，“眼下到底怎么办，我也不知道！是抓紧收网，还是按兵不动、静观其变？何况我还受着一桩神圣承诺的约束。走，咱们最好去找预审法官商量。他能帮我。跟我来；快。”
 
 ## XXIII / 二十三
 ===Original===

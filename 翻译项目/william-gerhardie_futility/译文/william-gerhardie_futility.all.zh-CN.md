@@ -1,3 +1,2849 @@
+===Original===
+To 
+
+ Katherine Mansfield
+
+===Chinese===
+献给
+
+凯瑟琳·曼斯菲尔德
+
+## Preface / 前言
+
+===Original===
+There are few novelists nowadays, I suppose, who will not readily acknowledge that, in certain most intrinsic qualities of the art, the great Russians are what Henry James once called Balzac, the masters of us all.
+
+===Chinese===
+我想，如今的小说家很少有不乐于承认这一点的：就这门艺术某些最内在的品质而言，伟大的俄国人，正是亨利·詹姆斯（Henry James）当年用来称呼巴尔扎克（Balzac）的那个字眼——「我们大家的宗师」。
+
+===Original===
+To many readers of the western world, however, there was﻿—there still is, despite the blinding glare which the Russian disaster has shed on the national character﻿—a recurring sense of bewilderment in trying to trace the motives of the strange, seductive and incoherent people who live in the pages of Dostoevsky, Tolstoy, and their mighty group. In Balzac, at all times, the western mind is at home: even when the presentment is obviously a caricature, one knows what is being caricatured. But there are moments﻿—to me at least﻿—in the greatest of Russian novels, and just as I feel the directing pressure of the novelist most strongly on my shoulder, when somehow I stumble, the path fades to a trail, the trail to a sand-heap, and hopelessly I perceive that the clue is gone, and that I no longer know which way the master is seeking to propel me, because his people are behaving as I never knew people to behave.
+
+===Chinese===
+然而对西方世界的许多读者来说，曾经有过——纵使俄国的浩劫已把那民族性格照得让人睁不开眼，至今也依然有着——一种反复袭来的惶惑：想追索陀思妥耶夫斯基、托尔斯泰和他们的雄强一派的书页里那些古怪、迷人而全无条理的人物们的动机，却总是茫茫然不得其门。在巴尔扎克笔下，西方的头脑随时随地都像在自己家里：哪怕那描绘分明是一幅漫画，你也知道被漫画的是什么。可是在最伟大的俄国小说里，总有那样的时刻——至少对我是如此——而且偏偏正当我感到小说家指引的压力最重地压上肩头的时候，不知怎么便一个趔趄，大路淡成了小径，小径淡成了沙堆，我绝望地看出线索已经丢失，再也不知道这位宗师究竟想把我往哪边推，因为他笔下那些人物行事的样子，是我从来不曾见识过有人那样行事的。
+
+===Original===
+“Oh, no; we *know* they’re like that, because he says so﻿—but they’re too different!” one groans.
+And then, perhaps, for enlightenment, one turns to the western novelist, French or English or other, the avowed “authority” who, especially since the war, has undertaken to translate the Russian soul in terms of our vernacular.
+
+===Chinese===
+「哦，不；我们*知道*他们就是那副样子，因为是他说的话——可他们也实在太不一样了！」便有人这样哀叹。
+于是，也许为了求得开导，人们便转向西方的小说家——法国的、英国的或别的什么——那位自任的「权威」；尤其自大战以来，此人便担起了用我们的白话来转译俄国灵魂的差事。
+
+===Original===
+Well﻿—I had more than once so turned﻿ ﻿… and had vainly hunted, through the familiar scenery of vodka, muzhik, eikon, izba and all the rest, for the souls of the wooden puppets who seemed to me differentiated only from similar wooden puppets by being called Alexander Son-of-Somebody instead of Mr. Jones or M. Dupont.
+
+===Chinese===
+唉——像这样转而求助于西方小说家，我也不止一次了……却只是枉然：在伏特加、穆日克（muzhik，俄国农夫）、圣像、木屋（izba）和诸如此类一套熟烂了的风光里，白费气力地搜寻那些木头傀儡的灵魂——在我看来，这些傀儡与同类的木头傀儡惟一的不同，便是名字叫做亚历山大·某某之子（Alexander Son-of-Somebody），而不是琼斯先生（Mr. Jones）或者杜邦先生（M. Dupont）。
+
+===Original===
+Then I fell upon *Futility*. Someone said: “It’s another new novel about Russia”﻿—and every one of my eager feelers curled up in a tight knot of refusal. But I had a railway-journey to make, and the book in my bag﻿—and I began it. And I remember nothing of that railway-journey, of its dust, discomfort, heat and length, because, on the second or third page, I had met living intelligible people, Sons-and-daughters-of-Somebody, as Russian, I vow, as those of Dostoevsky or Goncharoff, and yet conceivable by me because presented to me by a mind open at once to their skies and to mine. I read on, amused, moved, absorbed, till the tale and the journey ended together.
+
+===Chinese===
+后来我撞上了《徒劳》（*Futility*）。有人说：「又是一本写俄国的新小说」——我全部热切的触角霎时蜷作一个抵拒的死结。可是偏偏有一趟火车要坐，书又在提包里——我便开了头。那趟旅程的尘土、不适、暑热和漫长，我竟毫无记忆，因为在第二页还是第三页上，我已经遇上了活生生的、可以理喻的人物——某某人家的儿女们——我敢起誓，他们同陀思妥耶夫斯基或冈察洛夫（Goncharoff）笔下的人物一样地道地是俄国人，然而又是我所能设想的，因为把他们呈到我面前的那颗心灵，对他们的天空和我的天空同时敞开着。我于是一路读下去，时而莞尔，时而动容，浑然入迷，直到故事与旅程一齐到了尽头。
+
+===Original===
+This, it seems to me, is the most striking quality of Mr. Gerhardie’s book: that he has (even in this, his first venture) enough of the true novelist’s “objectivity” to focus the two so utterly alien races to which he belongs almost equally by birth and bringing-up﻿—the English and Russian; to sympathize with both, and to depict them for us *as they see each other*, with the play of their mutual reactions illuminating and animating them all.
+
+===Chinese===
+依我看来，这正是格哈迪先生（Mr. Gerhardie）这本书最触目的品质：他（即使在这初次试笔里）有着足够分量的真正小说家的「客观性」，能把两个截然异质、而他凭血统与教养又几乎同等地隶属其中的种族——英国与俄国——统摄在同一个焦点上；能对两者一体同情，并把双方*互相眼中的模样*描绘给我们，让他们相互反应的交相照映，使书中众人个个被照亮、被点活。
+
+===Original===
+There are lots of other good things in the book; indeed, it is so surprisingly full of them that one wonders at the firmness of the hand which has held together all the fun, pathos and irony of the thronged sprawling tale, and guided it resolutely to an inevitable conclusion. “It takes genius to make an ending” Nietzsche said; and, perhaps partly for that reason, the modern novelist seems often to have decided that it is the trifle most conveniently dispensed with.
+
+===Chinese===
+书里还有许许多多别样的好处；真的，好处多得惊人，叫人不禁惊叹那只手何以这样稳：它把这部人物济济、枝蔓丛生的故事里全部的谐趣、哀感与讥讽牢牢拢住，又断然把它引向一个必然的结局。「造出一个结局来，需要天才」，尼采如是说；而现代小说家似乎常常——也许一部分正为这个缘故——认定这结局原是最不妨省去的小玩意儿。
+
+===Original===
+Mr. Gerhardie’s novel is extremely modern; but it has bulk and form, a recognizable orbit, and that promise of more to come which one always feels latent in the beginnings of the born novelist. For all these reasons﻿—and most of all for the laughter, the tears, the strong beat of life in it﻿—I should like to hand on my enjoyment of the book to as many other American readers as possible.
+
+===Chinese===
+格哈迪先生的这部小说极其现代；然而它有块头、有形状，有一条认得出的轨道，还有那种「此后还大有可期」的兆头——天生的小说家开笔之时，人们总能感到这种兆头潜伏其间。为了这一切——更为了其中的笑声、眼泪和生命的有力搏动——我很愿意把我读这本书的快乐，尽量传递给更多的美国读者。
+
+===Original===
+Edith Wharton.
+
+===Chinese===
+伊迪丝·华顿（Edith Wharton）。
+
+## Part I The Three Sisters / 第一部 三姐妹
+
+### I / 一
+
+===Original===
+
+And then it struck me that the only thing to do was to fit all this into a book. It is the classic way of treating life. For my ineffectual return to Vladivostok is the effectual conclusion of my theme. And the harbour has been strangely, knowingly responsive. It has sounded the note of departure, and the tall stone houses of the port seem to brood as I walk below, and “set the tone.” And because of this and the sense that I am marking time till the big steamer comes and bears me home to England I am eagerly retrospective.﻿ ﻿…
+
+===Chinese===
+
+随后我猛然醒悟，唯一可做的事，便是把这一切写进一本书里去。这是料理人生的经典办法。因为我这徒劳无功的符拉迪沃斯托克之行，恰是我这个主题的有效收束。而海港也一直奇怪地、心照不宣地应和着我。它奏响了启程的音符；我在底下走过时，港口那些高耸的石砌房屋仿佛都在凝思冥想，替全书「定下基调」。正因为这个，又因为自觉是在原地踏步，单等那艘大轮船开来、载我回英国，我便急切地追怀起往事来。……
+
+===Original===
+
+When the *Simbirsk*, of the Russian Volunteer Fleet, had at last completely vanished, carrying away the three sisters to Shanghai, I came back to my room at the hotel. I had just moved in there. It was a bare and dingy room in a small and shabby hostel. A bed was eventually provided, but in lieu of bedsheets I was to lie on a dirty tablecloth which was to serve again as tablecloth next morning when I had my breakfast.
+
+===Chinese===
+
+待到俄国义勇舰队的辛比尔斯克号（*Simbirsk*）载着三姐妹开往上海、终于彻底消失不见之后，我便回到自己在旅馆里的房间。我是刚刚搬进去的。那是一间空落落、黑黢黢的屋子，在一家人又小又破的客栈里。床好歹总算给弄来了一张，只是没有床单，我只好躺在一块脏桌布上；而这桌布到第二天早晨我吃早饭的时候，还要再当一回桌布。
+
+===Original===
+
+“Is this sheet clean?” I asked.
+
+“Yes,” said the boy-attendant.
+
+===Chinese===
+
+「这床单干净吗？」我问。
+
+「干净的。」小茶房答道。
+
+===Original===
+
+“Quite clean?”
+
+“Quite.”
+
+===Chinese===
+
+「真干净？」
+
+「真干净。」
+
+===Original===
+
+“Sure nobody slept on it?”
+
+“Nobody. Only the boss.”
+
+===Chinese===
+
+「管保没人睡过？」
+
+「没人。只有老板。」
+
+===Original===
+
+Big drops like tears fell on the windowpane and instantly made room for others. A ruined writing-table stood in the corner. I sat down. I fingered a typically Russian pen with a no less typically Russian nib, such as one is likely to encounter in almost any Russian government department, and dipping it repeatedly into ink that was like syrup, I made a bold beginning.
+
+When night came I lay there on the tablecloth, hungry and worried by enormous hungry bugs that bit like dogs, and thought of Nina, Sonia, Vera, Nikolai Vasilievich and his unconventional family. In the morning the rain ceased.
+
+===Chinese===
+
+大颗大颗的雨点，像眼泪似的落在窗玻璃上，转眼便给后来者让出了位置。角落里立着一张破败的写字台。我坐了下来。我摩挲着一支地道的俄国钢笔，笔尖也一样地道地俄国，就是人们在几乎任何一个俄国政府部门里都会碰到的那一路；我把它一遍又一遍地蘸进糖浆似的墨水里，大着胆子开了个头。
+
+入夜以后，我便躺在那块桌布上，饿着肚子，又被一群同样饿着肚子、咬起人来像狗一样凶的大臭虫搅得不堪其扰，心里想着尼娜、索妮娅、薇拉，想着尼古拉·瓦西里耶维奇和他那不守成规的一家人。早晨，雨停了。
+
+===Original===
+
+I paced the country, now in the embrace of autumn. I wandered in remote places by the sea, in the abandoned park that used to be a park essentially for lovers, and thought of them. Here the foliage was more dense, the corners more secluded, the disorder more magnificent. I sat on an old bench that had names and initials cut out with a penknife, under the trees turning gold and auburn, and shivered in the sharp autumn wind that sent the fallen yellow leaves whirling down the alley. And the vast sea of Russian life seemed to be closing over me.﻿ ﻿…
+
+===Chinese===
+
+我在乡野间踱步，此刻乡野已在秋天的怀抱里。我在海边僻远的地方游荡，走进那座荒废的公园——从前，它本是一座基本上专为情侣们设的公园——心里想着他们。这儿的枝叶更浓密，角落更幽僻，荒芜也更显出气派。我坐在一把旧长椅上，椅面上刻满了用小刀抠出来的名字和姓名缩写；头顶的树木正转为金黄与赭红，尖利的秋风卷着落下的黄叶、顺着园中小径打着旋儿刮过去，冻得我直打哆嗦。而俄国生活那浩瀚的大海，仿佛正从我头顶上合拢过来。……
+
+### II / 二
+
+===Original===
+
+It was somewhat in the manner of an Ibsen drama with retrospective revelations that I was initiated into the complicated affairs of the Bursanov family. I had been asked to call by the three sisters, all speaking simultaneously﻿—a charming bouquet, the queen among whom I recognized only too well, and I called on them one evening in midsummer at their dacha, at a seaside place ten versts from Petersburg, a little bashful perhaps for I had not been invited by their elders; and I was met by the “bouquet” in the hall of the little wooden structure that hung out above the sea. They sprang out to me successively, introducing themselves in order of age.
+
+===Chinese===
+
+我之得窥布尔萨诺夫家（Bursanovs）那团千头万绪的家事，多少带着几分易卜生（Ibsen）戏剧回溯揭秘的味道。三姐妹邀我去做客，三个人同时开腔——好一束迷人的花，其中那朵女王，我认得再清楚不过。仲夏的一个傍晚，我到她们的乡间别墅（dacha）去拜访，那是个海滨地方，离彼得堡（Petersburg）十俄里（verst）；我心里或许有点局促，因为请我的并不是她们的长辈。那束「花」在小木屋的门厅里迎住了我——小屋悬探在大海的上头。她们挨个儿朝我蹦出来，按年龄长幼自报家门。
+
+===Original===
+
+“Sonia!”
+
+“Nina!”
+
+“Vera!”
+
+===Chinese===
+
+「索妮娅（Sonia）！」
+
+「尼娜（Nina）！」
+
+「薇拉（Vera）！」
+
+===Original===
+
+They were then sixteen, fifteen and fourteen. I think I had told them that day when I had first spoken to them that I could not for the life of me distinguish one from the other, and had deliberately mixed up their names. It was, of course, poor fun, but they, then almost children, had seemed grateful for it and giggled, possibly for want of anything better.
+
+===Chinese===
+
+她们那年分别是十六岁、十五岁和十四岁。我想，初次同她们搭话的那天，我就对她们说过：我死活分不清谁是谁，还故意把她们的名字搅混。这当然算不得多高明的玩笑，可她们——当时差不多还是孩子——竟像领了情似的咯咯直笑，也许只是因为没有更好的事可笑。
+
+===Original===
+
+I was led into a room full of people whose relationship I did not yet comprehend. By the presiding posture over the samovar I thought that I could recognize the mother, and I walked up to her, and she put me at my ease, talking Russian, I noticed, with an unmistakably German accent.
+
+===Chinese===
+
+人家把我领进一间坐满人的屋子，这些人彼此是什么关系，我还理不出头绪。凭那一副端坐茶炊（samovar）前、执掌一切的架势，我想我认出了母亲，便走上前去；她几句话便让我自在起来。我注意到，她讲的俄语带着一耳朵就听出来的德国腔。
+
+===Original===
+
+“You don’t any of you resemble your mother very much,” I told Nina afterwards.
+
+“She is not our mother,” Nina said. “She is﻿ ﻿… Fanny Ivanovna.”
+
+===Chinese===
+
+「你们几个，谁都不大像你们的母亲，」事后我对尼娜说。
+
+「她不是我们的母亲，」尼娜说。「她是……芬妮·伊万诺夫娜（Fanny Ivanovna）。」
+
+===Original===
+
+I should not have thought that that youngish-looking, rather short but handsome man, well dressed but somewhat sluggish in his bearing, was their father, by the negligent, almost contemptuous manner in which his daughters treated him. But Nina called out “Papa!” and he turned round, and then I saw that she had his eyes, those steel-grey eyes softened by a charming, disquieting, sidelong look that was hers to give; and every now and then she would look straight into your eyes﻿—anybody’s eyes﻿—down into your very soul, bathing her soul in your soul, causing you to feel as though you were indeed “the only man who really mattered in the world.”
+
+===Chinese===
+
+单看女儿们待他那种怠慢的、近乎轻蔑的样子，我本不会想到，那个看着还年轻、个子不高却眉目俊美的男人——衣着体面，举止却有些倦怠——竟是她们的父亲。可是尼娜喊了声『爸爸！』他转过身来，我这才看出：她那双眼睛正是他的眼睛；那双钢灰色的眼睛，让一种迷人的、搅得人心神不宁的斜睨给望软了——那一望，唯有她给得出。时不时地，她会直直望进你的眼睛——不论是谁的眼睛——一直望进你的灵魂深处，把她的灵魂浸到你的灵魂里，叫你觉得自己当真是『世上唯一真正要紧的男人』。
+
+===Original===
+
+And Fanny Ivanovna pestered the life out of Nikolai Vasilievich (that was their father) by always asking silly questions, and Nikolai Vasilievich would look bored and sullen and would wave his hand at her as if she were a pestering fly and say:
+
+“Drop it!”
+
+===Chinese===
+
+再说芬妮·伊万诺夫娜，尽拿些傻问题把尼古拉·瓦西里耶维奇——也就是她们的父亲——纠缠得死去活来；尼古拉·瓦西里耶维奇便摆出一副又腻烦又阴沉的脸色，朝她挥手，像轰一只缠人的苍蝇，说道：
+
+「打住！」
+
+===Original===
+
+Or he would imitate in an unkindly manner the preposterous way in which Fanny Ivanovna talked Russian. “*Elektrichno!* How often have I told you that it’s *elektrichestvo*?”
+
+“It’s all the same,” said she.
+
+===Chinese===
+
+再不然，他就刻薄地学芬妮·伊万诺夫娜那副荒唐的俄语腔。「*Elektrichno*！（电！）这话我跟你说多少回了，是*elektrichestvo*！」
+
+「还不是一回事，」她说。
+
+===Original===
+
+Then the three sisters insisted on dancing the one-step and the hesitation-waltz, at that time just coming into vogue abroad, while Nikolai Vasilievich was ordered to play some wretched tune on the piano over and over again. And I thought to myself: What a bouquet!
+
+===Chinese===
+
+随后，三姐妹执意要跳一步舞曲（one-step）和犹豫华尔兹（hesitation-waltz）——那些舞当时在国外才刚时兴起来——又支使尼古拉·瓦西里耶维奇在钢琴上把一支蹩脚的曲子翻来覆去弹个没完。我暗自想道：好一束花！
+
+===Original===
+
+The ravishing experiment over, it was suggested at dinner that we should all go to the local theatre to see Chekhov’s *Three Sisters*.
+
+“Very well,” said Fanny Ivanovna, “but Nikolai Vasilievich must come with us. That is the condition.”
+
+Nikolai Vasilievich frowned.
+
+===Chinese===
+
+这场迷人的试验收了场，晚饭时有人提议，大家一道去本地戏院看契诃夫（Chekhov）的《三姐妹》（*Three Sisters*）。
+
+「很好，」芬妮·伊万诺夫娜说，「不过尼古拉·瓦西里耶维奇必须同我们一起去。这是条件。」
+
+尼古拉·瓦西里耶维奇皱起了眉头。
+
+===Original===
+
+“You’ll be too many in the box as it is.”
+
+“We can take two boxes,” I suggested.
+
+“There is no excuse, Nikolai,” cried Fanny Ivanovna. And a dark shadow flitted across the handsome face of Nikolai Vasilievich. But still I did not understand.
+
+===Chinese===
+
+「就这么些人，包厢里本来就已经坐不下了。」
+
+「我们可以要两个包厢，」我提议。
+
+「这下可没有借口了，尼古拉，」芬妮·伊万诺夫娜嚷道。一道阴影掠过尼古拉·瓦西里耶维奇那张英俊的脸。可我还是不明白。
+
+===Original===
+
+It was not till the end of the second act of the *Three Sisters* that I had an inkling, my first intuition, that all was not well with the Bursanov family.
+
+===Chinese===
+
+直到《三姐妹》第二幕演到收场，我才隐约觉出——这是我最初的直觉——布尔萨诺夫家并非事事安稳。
+
+===Original===
+
+You know the manner of Chekhov’s writing. You know the people in his plays. It seems as though they had all been born on the line of demarcation between comedy and tragedy﻿—in a kind of No Man’s Land. Fanny Ivanovna and the three sisters watched the play with intense interest, as if the *Three Sisters* were indeed their own particular tragedy. I sat behind Nina, and watched with that stupid scepticism that comes from too much happiness. To me, buoyant and impatient, the people in the play appeared preposterous. They annoyed me. They distressed me intensely. Their black melancholy, their incredible inefficiency, their paralysing inertia, crept over me. How different, I thought, were those three lovable creatures who sat in our box. How careless and free they were in their own happy home. The people in the play were hopeless.
+
+===Chinese===
+
+你们知道契诃夫行文的调子。你们也知道他戏里那些人物。他们仿佛全都生在喜剧与悲剧的分界线上——生在某种「无人地带」里。芬妮·伊万诺夫娜和三姐妹看戏看得津津有味，仿佛这《三姐妹》当真是她们自家独有的悲剧。我坐在尼娜身后，怀着那种幸福过了头的人才有的愚蠢的怀疑，看着台上。在我——一个心高气扬、急不可耐的人——眼里，戏里的人物显得荒唐透顶。他们惹恼我。他们叫我痛苦到极点。他们那黑沉沉的忧郁，那难以置信的百无一能，那叫人瘫软的惰性，悄悄爬上我的心头。我想，坐在我们包厢里的那三个可爱的人儿，多么不同啊。她们在自己快活的家里，多么无忧无虑、自由自在。戏里那些人，是无可救药了。
+
+===Original===
+
+“Good God!” I cried and grasped Nikolai Vasilievich by the arm as the curtain fell upon the second act. “How can there be such people, Nikolai Vasilievich? Think of it! They can’t do what they want. They can’t get where they want. They don’t even know what they want. They talk, talk, talk, and then go off and commit suicide or something. It is a hysterical cry for greater efforts, for higher aims﻿—which to themselves, mind you, are vague and unintelligible﻿—and a perpetual standstill. It’s like Faust in Gounod’s opera who takes the hand of Marguerite in prison and cries, ‘We flee! We flee!’ while making no visible effort to quit the middle of the stage. Why can’t people know what they want in life and get it? Why can’t they, Nikolai Vasilievich?”
+
+===Chinese===
+
+「天哪！」第二幕落幕时，我喊了起来，一把抓住尼古拉·瓦西里耶维奇的胳膊。「世上怎么会有这样的人，尼古拉·瓦西里耶维奇？您想想看！他们想做的事，做不成。他们想去的地方，到不了。他们连自己想要什么都不知道。他们谈啊，谈啊，谈啊，然后走开去自杀，或是干出点别的什么来。那是一声歇斯底里的呼喊，喊着要更大的努力、更高的目标——请注意，那些目标对他们自己来说也是模糊而不可解的——可同时又是一味的停滞不前。就像古诺（Gounod）歌剧中那个浮士德（Faust），在监狱里握住玛格丽特（Marguerite）的手，喊道：『我们逃吧！我们逃吧！』身子却看不出半点要离开舞台中央的意思。为什么人们不能知道自己一生要什么、并且得到它呢？为什么就不能呢，尼古拉·瓦西里耶维奇？」
+
+===Original===
+
+Nikolai Vasilievich sat still and silent and very sad. He shook his head gravely and his face darkened.
+
+“It’s all very well,” he said slowly, “to *talk*. Life is not so simple. There are complications, so to speak, entanglements. It cuts all ways, till﻿ ﻿… till you don’t know where you are. Yes, Andrei Andreiech.﻿ ﻿…”
+
+===Chinese===
+
+尼古拉·瓦西里耶维奇坐着一动不动，一言不发，十分伤心。他郑重地摇了摇头，脸色沉了下来。
+
+「*说*自然容易，」他慢吞吞地说。「生活可不是这么简单。总有些个复杂，可以说，有些个纠缠。它四面八方地乱割，割到……割到你不知道自己身在何处。是啊，安德烈·安德烈伊奇。……」
+
+===Original===
+
+He sighed and paused before he spoke again.
+
+“Chekhov,” he said at last, “is a great artist.﻿ ﻿…”
+
+===Chinese===
+
+他叹了口气，顿了一顿，才又开口。
+
+「契诃夫，」他终于说，「是一位伟大的艺术家。……」
+
+===Original===
+
+I walked home with them to their dacha along the dark and muddy road﻿—it had been raining while we were in the theatre﻿—Nina clinging to my arm.
+
+===Chinese===
+
+我同他们一路走回她们的乡间别墅，道路又黑又泥泞——我们看戏的当儿下过雨——尼娜紧紧挽着我的胳膊。
+
+### III / 三
+
+===Original===
+It was on one of those long, happy evenings which it had now become my custom to spend regularly at their large, luxurious flat in the Mohovaya in St. Petersburg, that I was further initiated into the domestic affairs of the Bursanov family.
+
+They had been sitting silently for a time. Nina seemed sad; Sonia and Vera sulky. It was twilight, but no one had thought of switching on the light. No one would dance. I played the piano for a while, and then stopped.
+
+===Chinese===
+正是在这样一个漫长而快乐的傍晚——如今定期到他们那套坐落在圣彼得堡（St. Petersburg）莫霍瓦亚街的宽大豪华宅邸里消磨这样的傍晚，已经成了我的习惯——我又进一步得窥布尔萨诺夫家的家务内情。
+
+他们一家已经默坐了一阵。尼娜像是伤心；索妮娅和薇拉绷着脸。天色已是薄暮，却谁也没想到开灯。谁也不肯跳舞。我弹了一阵钢琴，随后也停了。
+
+===Original===
+“What is the matter, Nina?” I asked.
+
+She was silent, and then said in her childish open manner, “Oh, Papa and Fanny Ivanovna.”
+
+===Chinese===
+「你怎么了，尼娜？」我问道。
+
+她不作声，随后用她那孩子气的坦率口吻说道：「唉，是爸爸和芬妮·伊万诺夫娜。」
+
+===Original===
+“What have they done?”
+
+“They are always quarrelling, always, always, always.”
+
+I paused, hating to appear intrusive.
+
+===Chinese===
+「他们做了什么呀？」
+
+「他们老是吵，老是、老是、老是吵。」
+
+我顿了一顿，不愿显得爱打听。
+
+===Original===
+“You know,” she said in that half humorous, half serious way she had of speaking, and then paused a little, and then decided to have it out.
+
+“Papa and Fanny Ivanovna are not﻿ ﻿… legally married.”
+
+===Chinese===
+「您是知道的，」她用她那半带诙谐、半带认真的口吻说着，又略停了停，末了决意索性说个明白。
+
+「爸爸和芬妮·伊万诺夫娜并没有……正式结婚。」
+
+===Original===
+“I know,” I said.
+
+“How did you know?”
+
+“I suspected it.”
+
+===Chinese===
+「我知道。」我说。
+
+「您怎么知道的？」
+
+「我早疑心是这么回事。」
+
+===Original===
+“Did Vera tell you?”
+
+“I didn’t!” cried Vera in loud protest. She was fourteen, but tried to look two years older, and indeed succeeded. “I’d never dream of telling such a thing.”
+
+She was shocked and angry at the unjust accusation so provokingly flung at her. It had seemed to me for some time past that there was no love wasted between Vera and her two elder sisters. Vera was different.
+
+===Chinese===
+「是薇拉告诉您的？」
+
+「我没有！」薇拉高声抗议。她十四岁，却竭力要显得大上两岁，而且也确实做到了。「这种事我做梦也不会说出去。」
+
+这样一件冤屈事如此撩人地劈头扔到她身上，她又惊又恼。有一阵子在我看来，薇拉同她两位姐姐之间，本就没有多少情分。薇拉是另一种人。
+
+===Original===
+“We can’t stand this any longer,” said Sonia. “I am sick to death of their quarrelling. Day and night, day and night.﻿ ﻿… If they’d only stop at least when we have guests. But no, they are worse than ever then.”
+
+===Chinese===
+「这个我们再也受不了啦。」索妮娅说。「他们吵得我烦死了。白天黑夜，白天黑夜……哪怕家里有客人的时候收一收也好啊。可是不，偏偏那时候吵得更凶。」
+
+===Original===
+I could bear her out there﻿—that is, if I were really classed as a guest. For I was, rather, what Nikolai Vasilievich called “*svoy chelovek*,” one of the family, so to speak, and in my presence Nikolai Vasilievich and Fanny Ivanovna certainly let themselves go. They were like cat and dog. There was no mercy shown, no gallantry displayed. Nikolai Vasilievich gibed at her, imitating her murderous Russian with a malicious skill that set the room shrieking with laughter. Fanny Ivanovna, her white face flushing in patches of unwholesome pink, would writhe with pain, and, having gathered her forces, give back as good as she got. Nikolai Vasilievich would snatch out some isolated word that she had mispronounced and, adding some pepper of his own, would fling it into the audience of friends and strangers that he had asked to dinner, and so pluck out the sting at her expense.
+
+===Chinese===
+这一点我可以作证——那就是说，倘若我真能列入客人一类的话。因为我与其说是客人，不如说是尼古拉·瓦西里耶维奇口中的「*svoy chelovek*」（俄语：自己人），可谓自家人了；而当着我的面，尼古拉·瓦西里耶维奇同芬妮·伊万诺夫娜的确是放开手脚、毫无顾忌。他们俩活像猫和狗。留情是没有的，斯文也不讲的。尼古拉·瓦西里耶维奇讥嘲她，凭一手缺德的功夫摹仿她那足以把俄语谋杀掉的腔调，逗得满屋子人尖声大笑。芬妮·伊万诺夫娜苍白的脸上一块块泛起不健康的桃红，难受得直扭动，可等她攒足了劲头，回敬出去的也同挨到的一样狠。尼古拉·瓦西里耶维奇会从她的话里揪出某个念走了音的孤零零的字眼，再添上自家的几粒胡椒面，抛给他请来吃饭的满座朋友和生客，如此便把那根刺拔了出来——代价全由她出。
+
+===Original===
+“I’m sick of home,” Sonia said. “I shall run away.”
+
+“How can you run away?”
+
+“I’ll marry and run away.”
+
+===Chinese===
+「这个家我待腻了，」索妮娅说。「我要离家出走。」
+
+「你怎么走得脱呢？」
+
+「我一嫁人就走了。」
+
+===Original===
+“No one will marry her,” said Vera from her perch in the far corner.
+
+Nina sat mute, wearing her natural expression, half serious, half ironic.
+
+“What do they quarrel about?”
+
+===Chinese===
+「没人肯娶她。」薇拉从远处角落里她的栖处发话。
+
+尼娜闷声坐着，脸上是她天生的神情，一半认真，一半讥诮。
+
+「他们吵些什么呢？」
+
+===Original===
+Nina looked up at Sonia. “Shall I tell?”
+
+“Of course.”
+
+===Chinese===
+尼娜抬眼望了望索妮娅。「我说不说？」
+
+「当然说。」
+
+===Original===
+“Aha!” Vera cried maliciously. “Aha!”
+
+“You shut up!” said Sonia.
+
+Nina looked vaguely at the window.
+
+===Chinese===
+「啊哈！」薇拉不怀好意地嚷道。「啊哈！」
+
+「你闭嘴！」索妮娅说。
+
+尼娜恍恍惚惚地朝窗户望去。
+
+===Original===
+“Papa wants to marry again.”
+
+The rustle of Fanny Ivanovna’s approach was heralded through the air.
+
+She appeared.
+
+===Chinese===
+「爸爸想要再婚。」
+
+一阵衣料的窸窣声，先行在空气里通报了芬妮·伊万诺夫娜的驾临。
+
+她登场了。
+
+===Original===
+“Andrei Andreiech!” she cried. She always greeted me in this way, with acclamation. “How d’you do!”
+
+===Chinese===
+「安德烈·安德烈伊奇！」她喊道。她总是这样迎接我，带着喝彩。「您好哇！」
+
+===Original===
+“How dark! Nina! Vera! Sonia! Why don’t you light up the *elektrichno*!”
+
+“How many times, Fanny Ivanovna,” said Sonia sternly, “have I told you that it is not *elektrichno*, but *elektrichestvo*?”
+
+“*Ach!* It’s all the same.”
+
+===Chinese===
+「好黑呀！尼娜！薇拉！索妮娅！怎么还不开 *elektrichno*！」
+
+「说过多少回了，芬妮·伊万诺夫娜，」索妮娅正色道，「不是 *elektrichno*，是 *elektrichestvo*（俄语的『电』）？」
+
+「*唉*！还不都一样。」
+
+===Original===
+“It’s not all the same, Fanny Ivanovna.”
+
+“Andrei Andreiech! What news?”
+
+“None, I am afraid, Fanny Ivanovna.”
+
+===Chinese===
+「不一样，芬妮·伊万诺夫娜。」
+
+「安德烈·安德烈伊奇！有什么新闻？」
+
+「恐怕没有，芬妮·伊万诺夫娜。」
+
+===Original===
+“Has Nikolai Vasilievich come?”
+
+“You know he never comes,” said Sonia, “and yet you always keep supper waiting.”
+
+“I’m tired of waiting for Papa,” Nina said petulantly, lying back on the sofa and swinging her pretty legs.
+
+===Chinese===
+「尼古拉·瓦西里耶维奇回来了吗？」
+
+「您明知道他从来不回来，」索妮娅说，「可您总要把晚饭留着等。」
+
+「等爸爸我等烦了。」尼娜怄气地说，仰身靠在沙发上，晃荡着她那两条好看的腿。
+
+===Original===
+“He is later and later every day,” came from Vera’s perch. “Fanny Ivanovna, I’m hungry.”
+
+Sonia was really angry. “I would rather he didn’t come at all, than just come to sleep here. Let him stay there, Fanny Ivanovna. Let him!”
+
+“*Ach!* I think he might still come if we waited a little longer. Are you very hungry, Andrei Andreiech?”
+
+===Chinese===
+「他一天比一天回来得晚。」薇拉的栖处传来这句话。「芬妮·伊万诺夫娜，我饿了。」
+
+索妮娅这回是真恼了。「我宁可他索性别回来，也别只是回来睡上一觉。让他在那边待着吧，芬妮·伊万诺夫娜。让他待着！」
+
+「*唉*！我想咱们再稍等一等，他没准儿还来呢。您饿得厉害吗，安德烈·安德烈伊奇？」
+
+===Original===
+“Say yes! Say yes!” cried the three sisters. I was amazed at this open display of hostility towards their own father, especially from Sonia. I understood the look in Fanny Ivanovna’s eyes.
+
+“No, Fanny Ivanovna,” I said, “not at all.”
+
+“Well, then we’ll wait just a little longer. He *promised* to come.”
+
+===Chinese===
+「说是！说是！」三姐妹齐声喊。她们对亲生父亲这般公然流露敌意，令我错愕，尤其是出自索妮娅。我于是懂得了芬妮·伊万诺夫娜眼里那一瞥的意味。
+
+「不饿，芬妮·伊万诺夫娜，」我说，「一点也不饿。」
+
+「那么，咱们就再稍等一会儿。他可是*答应*过要来的。」
+
+===Original===
+There was a ring at the bell.
+
+“It’s Nikolai Vasilievich!” cried Fanny Ivanovna.
+
+But Nina shook her head. “Papa never rings so timidly. It must be Pàvel Pàvlovich.”
+
+===Chinese===
+这时门铃响了。
+
+「是尼古拉·瓦西里耶维奇！」芬妮·伊万诺夫娜喊道。
+
+可是尼娜摇了摇头。「爸爸从来不会把铃按得这么怯生生的。准是帕维尔·帕夫洛维奇。」
+
+===Original===
+The three sisters sprang off their perches and dashed into the hall.
+
+“Ah!” we heard Sonia’s voice.
+
+“Who is it?﻿ ﻿… Kniaz?” shouted Fanny Ivanovna.
+
+===Chinese===
+三姐妹从各自的栖处一跃而起，直奔门厅。
+
+「啊！」我们听见索妮娅的嗓音。
+
+「是谁呀？……是公爵吗？」芬妮·伊万诺夫娜扬声喊道。
+
+===Original===
+“No,” came the answer, “the other one.”
+
+“Oh, the Baron. They are both Pàvel Pàvlovichi,” sighed Fanny Ivanovna as though the fact distressed her; but it was really because she disapproved of them both that she sighed.
+
+===Chinese===
+「不是，」回答传来，「是另一个。」
+
+「哦，男爵。他们俩都是帕维尔·帕夫洛维奇。」芬妮·伊万诺夫娜叹了口气，仿佛这一事实令她苦恼似的；其实她之所以叹气，只是因为他们两个她都看不入眼。
+
+===Original===
+Baron Wunderhausen as barons do in Russia, came from the Baltic Provinces, spoke Russian and German equally well, excelled in French, knew English, was polite, cunning and adaptable to any circumstances, had big calf’s eyes, was habitually somewhat overdressed, twenty-five years of age, and had a billet in the Ministry for Foreign Affairs. He came regularly every evening, made love with his eyes, and we danced.﻿ ﻿…
+
+===Chinese===
+温德豪森男爵，正像俄国的男爵们惯常的那样，出身波罗的海沿岸各省（Baltic Provinces），俄语德语说得同样到家，法文尤精，英文也懂；人有礼貌，狡黠机变，任何境遇都能应付；生着一双牛犊般的大眼睛，穿着照例略微讲究过了头；年方二十五，在外交部（Ministry for Foreign Affairs）里当着一个差事。他每天傍晚准时到访，拿眼睛传递情意，我们便跳舞。……
+
+===Original===
+We danced, and then had supper, having given Nikolai Vasilievich up as we gave him up regularly every evening after waiting for him for two hours. His absence annoyed everybody, for they suspected where he was.
+
+“I am going away,” said Nina as she danced with me.
+
+“Going away? Where?”
+
+===Chinese===
+我们跳了舞，随后用晚饭——尼古拉·瓦西里耶维奇已被我们撇下不等了，正如每天傍晚等他两个钟头之后，我们照例把他撇下一样。他不露面叫人人着恼，因为她们都疑心他身在何处。
+
+「我要走了。」尼娜同我跳着舞的时候说。
+
+「走？上哪儿？」
+
+===Original===
+“To Moscow,” she said, looking up. She had a wonderful way of looking up at you when she danced. She had a charming way of speaking quietly, enigmatically, half humorously, half lovingly.
+
+“For always?” I cried in dismay.
+
+In answer she held up two fingers behind my head which was supposed to give me the appearance of a horned devil, and laughed. I revelled in her laughter.
+
+===Chinese===
+「上莫斯科。」她说着，抬眼一望。她跳舞时抬起眼来望人的那副样子，妙不可言。她说话又有一种迷人的法子：轻轻的，藏着哑谜似的，一半玩笑，一半柔情。
+
+「永远不回来了？」我惶然失声。
+
+算作回答，她在我脑袋后头竖起两根指头——据说这样便能显出我是个长角的魔鬼——随即笑了。她的笑声让我心醉神驰。
+
+===Original===
+“For how long?” I asked.
+
+“Two months.”
+
+“Why?”
+
+===Chinese===
+「去多久？」我问。
+
+「两个月。」
+
+「为什么去？」
+
+===Original===
+“To see Mama.”
+
+“I didn’t know you had a Mama in Moscow.”
+
+“I have,” she made the obvious answer and I smiled, and she laughed and again held up the devil’s horns.
+
+===Chinese===
+「去看妈妈。」
+
+「我不知道你在莫斯科还有一位妈妈。」
+
+「有的。」她回了这句明摆着的答案，我笑了，她也笑起来，又竖起那对魔鬼的角。
+
+===Original===
+“What is she doing in Moscow?” I asked, and felt it was a somewhat silly question.
+
+“Living,” she replied. And it seemed to me that she blushed. And for some reason that blush seemed to tell me that there, too, there was trouble.
+
+“Who are you going with?”
+
+===Chinese===
+「她在莫斯科做什么呢？」我问，同时觉得这问题问得有点儿傻。
+
+「过日子。」她答道。我仿佛觉得她脸红了。而不知怎的，那阵红晕仿佛在对我说：在那边，也有烦难。
+
+「你同谁一道去？」
+
+===Original===
+“Vera. She is going back for good. Mama wants to keep her.”
+
+“Aren’t you sorry?”
+
+“No.”
+
+===Chinese===
+「薇拉。她这一去就不回来了。妈妈想把她留在身边。」
+
+「你不觉得难过吗？」
+
+「不。」
+
+===Original===
+“Good God!” I cried.
+
+“I am sorry to leave Sonia.”
+
+“But you are coming back to her?” I asked anxiously.
+
+===Chinese===
+「天哪！」我叫道。
+
+「离开索妮娅我倒是难过的。」
+
+「可你不是还要回到她身边来么？」我焦急地问。
+
+===Original===
+“Yes, but I am sorry to leave her, all the same. I am sorry to leave Fanny Ivanovna,” she added.
+
+“And Papa?”
+
+She reflected a little. “No,” she whispered.
+
+===Chinese===
+「是啊，可尽管如此，离开她我还是难过。离开芬妮·伊万诺夫娜也难过。」她补上一句。
+
+「那么爸爸呢？」
+
+她略想了一想。「不难过。」她低声说。
+
+===Original===
+“And whom else?” I persisted, smiling into her eyes and trying to press my own claims.
+
+“I won’t tell,” she said.
+
+“When are you going?”
+
+===Chinese===
+「还有别的什么人吗？」我追问不舍，含笑望着她的眼睛，一心想替自己也争上一份。
+
+「我不说。」她道。
+
+「你们什么时候动身？」
+
+===Original===
+“Tomorrow morning. We only decided last night, Fanny Ivanovna and I,” she said quietly, “that I should go.”
+
+“To take Vera to Moscow?”
+
+She smiled enigmatically. We danced two rounds before she answered.
+
+===Chinese===
+「明天早上。就是昨天夜里才定下的，芬妮·伊万诺夫娜和我，」她安安静静地说，「定下我该去。」
+
+「送薇拉去莫斯科？」
+
+她含着哑谜一笑。我们又跳了两轮，她才回答。
+
+===Original===
+“That’s what we tell Papa.”
+
+I looked at Sonia, as she passed us with her partner, “hesitating” marvellously. She made a moue at me and smiled. I knew that she was happy. The Baron danced with that characteristic air of his which conveyed that it gave him pleasure to give pleasure.
+
+===Chinese===
+「那是我们说给爸爸听的话。」
+
+我望向索妮娅，她正同舞伴从我们身旁经过，「踌躇」得曼妙无比。她朝我撇了撇嘴，笑了。我知道她是快活的。男爵跳起舞来，带着他特有的那副气派，仿佛在说：让别人快活，于他本身就是一桩快活事。
+
+### IV / 四
+
+===Original===
+
+I saw them off next morning in the desolating atmosphere of the Nicholas Station on a cold November morning. They were wrapped in heavy furs. The men had turned up the collars of their shubas against the biting frost. There was snow on the platform. We walked up and down quickly in order to warm our feet. Nikolai Vasilievich presented a pitiable sight with his pince-nez all blinded with snow, his moustache frozen, and his nose, reddened by the cold, protruding from his turned-up collar.
+
+===Chinese===
+
+第二天早晨，一个寒冷的十一月的早晨，我在尼古拉车站（Nicholas Station）那凄凉袭人的气氛里给他们送了行。他们都裹着厚重的毛皮。为了抵挡刺骨的严寒，男人们都竖起了皮袄（shubas）的领子。月台上有雪。我们快步地踱来踱去，好让脚上暖和一点。尼古拉·瓦西里耶维奇那副模样着实可怜：夹鼻眼镜全叫雪糊得看不见了，胡子冻住了，冻得通红的鼻子从竖起的领子里探了出来。
+
+===Original===
+
+“Nina,” he said.
+
+“Yes?” She turned round.
+
+“Don’t go.”
+
+“I must.”
+
+“You won’t come back. She will keep you.”
+
+She shook her head.
+
+===Chinese===
+
+「尼娜，」他说。
+
+「嗯？」她转过身来。
+
+「别走。」
+
+「我必须走。」
+
+「你不会回来的。她会把你留住的。」
+
+她摇了摇头。
+
+===Original===
+
+“Don’t go, Nina.”
+
+“Don’t go,” I said.
+
+She stood thoughtful, in indecision.
+
+“Don’t, Nina,” cut in Nikolai Vasilievich.
+
+She did not answer.
+
+===Chinese===
+
+「别走，尼娜。」
+
+「别走。」我说。
+
+她站着，若有所思，犹豫不决。
+
+「别走呀，尼娜。」尼古拉·瓦西里耶维奇插嘴道。
+
+她没有作声。
+
+===Original===
+
+“Nina,” he said again.
+
+“No, she must,” intervened Fanny Ivanovna. “This is all nonsense! She will go and come back quickly. Won’t you, Nina?”
+
+“Yes,” said Nina.
+
+===Chinese===
+
+「尼娜，」他又说了一遍。
+
+「不，她非走不可，」芬妮·伊万诺夫娜插话进来，「这全是胡闹！她去一趟，很快就回来的。是不是，尼娜？」
+
+「是的。」尼娜说。
+
+===Original===
+
+She turned to me and slipped her hand under my arm. “I won’t let you go,” she said petulantly. “You’ll have to come with me.”
+
+“You know I can’t.”
+
+“I won’t let you go.”
+
+===Chinese===
+
+她转身向我，一只手滑进我的臂弯里。「我不放你走，」她使着小性子说，「你只好跟我一块儿走。」
+
+「你知道我走不开。」
+
+「我不放你走。」
+
+===Original===
+
+“Nina,” I said.
+
+“Yes?”
+
+“Come here.”
+
+I took her aside.
+
+===Chinese===
+
+「尼娜，」我说。
+
+「嗯？」
+
+「你过来。」
+
+我把她拉到一边。
+
+===Original===
+
+“Nina, will you marry me?”
+
+She looked flippant and humorous and yet there was just a trace of seriousness in her look.
+
+“Yes.”
+
+I felt relieved﻿—oddly as I might feel if I had just concluded a satisfactory business transaction.
+
+===Chinese===
+
+「尼娜，你肯嫁给我吗？」
+
+她那神气又轻俏、又打趣，可眼神里偏偏又有一丝认真。
+
+「肯。」
+
+我心里松了一口气——那滋味怪得很，仿佛我刚刚谈妥了一桩称心如意的生意。
+
+===Original===
+
+The second whistle went, and with the other passengers they boarded the train, Nikolai Vasilievich came up to her to say goodbye and probably thought he might chance it once again.
+
+“Don’t go, Nina. Nina!”
+
+“I shall come back,” said Nina.
+
+Then they all said goodbye to Vera, and no excess of emotion was displayed on either side.
+
+“Goodbye!” was said again. Then the train moved, and they waved handkerchiefs.
+
+===Chinese===
+
+第二遍哨声响了，他们便随着其他旅客上了火车。尼古拉·瓦西里耶维奇走上前去跟她道别，心里多半想着不妨再碰一回运气。
+
+「别走，尼娜。尼娜！」
+
+「我会回来的。」尼娜说。
+
+随后他们大家又向薇拉道了别，双方都没有显出过分的激动。
+
+又道了一遍「再见」。随后火车开动了，他们挥舞起手帕。
+
+### V / 五
+
+===Original===
+I called on them one evening in Nina’s absence and chanced to find Fanny Ivanovna alone. Nikolai Vasilievich, as ever, was out. Sonia had gone to see a friend.
+“Sit down, Andrei Andreiech,” she said. “I am always doing needlework, as you see.﻿ ﻿…”
+I took a chair.
+
+===Chinese===
+一天傍晚，趁尼娜不在家，我登门拜访，碰巧只见到芬妮·伊万诺夫娜一个人在。尼古拉·瓦西里耶维奇照例出门了。索妮娅看朋友去了。
+「请坐，安德烈·安德烈伊奇，」她说。「您瞧，我总是在做针线活。……」
+我拉过一把椅子坐下。
+
+===Original===
+“I do it.﻿ ﻿… It is extraordinary, Andrei Andreiech. I thought I would do it so as not to think, but it’s just the very work to make you think. And so I gave it up and began reading in order to forget, in order not to think, and I found, Andrei Andreiech, that I could not read because I *had* to think. I think all day and night. *Ach!* Andrei Andreiech.”
+
+===Chinese===
+「我做针线呀。……真是奇怪，安德烈·安德烈伊奇。我原想着做做针线，好不去想事，谁知这活计偏偏最叫人想事。于是我撂下针线，改为读书，好把事情忘掉、不去想它，结果却发现，安德烈·安德烈伊奇，书也读不下去，因为我*非*想不可。我白天黑夜地想个不停。*唉*！安德烈·安德烈伊奇。」
+
+===Original===
+And I knew that she was going to confide in me.
+“*Ach!* Andrei Andreiech! Andrei Andreiech! If you only knew.﻿ ﻿…”
+She glanced behind her at the door to make sure that nobody could hear her.
+
+===Chinese===
+我心里明白，她就要向我吐露心事了。
+「*唉*！安德烈·安德烈伊奇！安德烈·安德烈伊奇！您要是知道就好了。……」
+她回头朝门口望了一眼，好确信没有人听得见。
+
+===Original===
+“*Ach!* Andrei Andreiech!”
+I waited patiently for her to begin.
+She said “*Ach!* Andrei Andreiech!” several times more and then began. She spoke in marks of exclamation.
+
+===Chinese===
+「*唉*！安德烈·安德烈伊奇！」
+我耐着性子，等她开口。
+她又把「*唉*！安德烈·安德烈伊奇！」念叨了好几遍，这才开了头。她说出来的话，句句都是惊叹号。
+
+===Original===
+“I suppose you know, Andrei Andreiech, that I am not Nikolai Vasilievich’s﻿ ﻿… legal wife?”
+“I know,” I said.
+“How did you know?” she turned on me.
+
+===Chinese===
+「我想您是知道的，安德烈·安德烈伊奇，我并不是尼古拉·瓦西里耶维奇的……正式妻子吧？」
+「我知道。」我说。
+「您怎么知道的？」她猛地转过身来冲着我。
+
+===Original===
+“I suspected it.”
+She paused.
+“Well, now that you actually know so much, I feel that I must tell you everything, if only in fairness to myself. But don’t tell the children. They would be shocked if they knew that I had told you.”
+
+===Chinese===
+「我早疑心是这么回事。」
+她顿了顿。
+「唉，如今您既然当真知道了这么多，我就觉得非把一切原原本本告诉您不可了，就算只求对得起我自己吧。可千万别告诉孩子们。她们要是知道我告诉了您，会吓坏的。」
+
+===Original===
+“No,” said I.
+“*Ach!* Andrei Andreiech, you know.﻿ ﻿… You know.﻿ ﻿…” She suddenly plunged into her native German, the foreign Russian tongue being inadequate to express her overflowing feelings, but now and then, quite unintentionally, she would employ some Russian word that came handy to her, that in her excitement she could not be bothered to translate as she proceeded to unload her feelings﻿—an urgency too long deferred.
+
+===Chinese===
+「不说。」我说。
+「*唉*！安德烈·安德烈伊奇，您是知道的。……您知道。……」说着，她突然一头扎进了自己的母语德语——俄国这门外邦话，实在盛不下她那漫溢的感情——只是时不时地，她又会全然无意间用上一个顺手的俄文字眼，情急之下，她懒得费神把它翻成德语，只管一路倾倒自己的心事——一桩压抑得太久、急不可待的事。
+
+===Original===
+“Andrei Andreiech!” she said again and again in a kind of appeal to my sense of justice. “*Sie sollen wissen* that I met Nikolai Vasilievich in Switzerland, in Basel, when he was there on a cure, after he had separated from his wife. He was very handsome. He is still very handsome, *ach*! much too handsome. You would not think that he was fifty-three.﻿ ﻿… *Ach!* Andrei Andreiech, I have so much, so very much to tell you that I don’t really know where to begin.﻿ ﻿…
+
+===Chinese===
+「安德烈·安德烈伊奇！」她一遍又一遍地说，那口气像是向我的是非之心呼吁。「*Sie sollen wissen*（德语：您应当知道），我认识尼古拉·瓦西里耶维奇，是在瑞士（Switzerland）的巴塞尔（Basel），那时他同妻子分居之后，正在那边疗养。他那时非常英俊。他如今依然非常英俊，*唉*！简直是太英俊了。您想不到他已经五十三岁了吧。……*唉*！安德烈·安德烈伊奇，我有那么多、那么多话要告诉您，简直不知道该从哪儿说起。……
+
+===Original===
+“Well, I met him. I knew that he was married; he told me so himself from the first. He was always straight and honourable and aboveboard. He said that he had separated finally from his wife and expected to get a divorce, and that I was to come to Petersburg with him and wait till he got his divorce, and then we were to be married at once. You see, we loved each other.” She looked at me.
+“Quite,” I said.
+
+===Chinese===
+「唉，我认识了他。我知道他是有妇之夫；这层他打头里就亲口对我说明白了。他为人一向正直、正派、光明磊落。他说他同妻子已经彻底分居，指望办成离婚，要我随他到彼得堡去，等他离了婚，我们即刻成婚。您瞧，我们是相爱的。」她望了望我。
+「不错。」我说。
+
+===Original===
+“I must tell you here,” she continued, “more about myself and my feelings and desires at that time. I belong (I hope you will forgive me for saying it, but it is a salient point in my tragedy) to a very proud family indeed. My father and all my brothers were officers in the German Guards. Soon after my father’s death we lost all our money. I had to set out in search of a livelihood because I, as the eldest sister, had to ensure that my sisters’ education was not interrupted and that it should be possible for my brothers to remain in the army. I had a good voice and﻿ ﻿… I went on the stage, into musical comedy. And, Andrei Andreiech, curious, is it not, that in spite of the fact that I and I alone kept the whole of our family﻿—my sisters, my brothers, my aged mother, my grandfather, my grandmother and two of my aunts﻿—they were ashamed of me. You see, I became almost what you would call ‘a star.’ I don’t want you to misunderstand me. I shouldn’t have said that they were ashamed of me. That is misleading. They were ashamed of my profession, as I was myself, of course. I understood them. I revelled in my sacrifice. I was young, good-looking then. Don’t look at me now, Andrei Andreiech. I have changed through suffering and age. Then, suddenly, I was seized by a craving for decency, respectability. You see, no woman really knows what it means to be respectable until she’s had to give it up. I thought: if only I could marry a man who was respectable and rich, who would be willing to support my family! My heart craved for the title, the status, of a married woman because that title was denied me.
+
+===Chinese===
+「说到这里，我必须多讲讲我自己，讲讲我当时的感情和心愿。我出身（但愿您原谅我这么说，可这是我这出悲剧里吃紧的一点）于一个极其高傲的门第。我父亲和我所有的兄弟，都是德国近卫军的军官。父亲去世后不久，我们的家财便荡然无存了。我不得不出外谋生，因为身为长姐，我得担保妹妹们的学业不致中断，也得让兄弟们还能留在军队里。我有一副好嗓子，于是……我便上了舞台，进了轻歌剧。还有，安德烈·安德烈伊奇，说来奇怪不是？明明是我、单是我一个人养活了全家——妹妹们、兄弟们、年迈的母亲、祖父、祖母，还有两位姑母——他们却以我为耻。您知道，我几乎成了你们所谓的『明星』。我不要您误会我的意思。我不该说他们以我为耻；那样说反倒引偏了。他们引以为耻的是我的职业，这层我自己当然也一样。我体谅他们。我陶醉在自己的牺牲里。那时我年轻，模样也好看。您现在可别瞧我，安德烈·安德烈伊奇。我是受了磨难、上了年纪才走样的。后来，突然之间，我被一种渴求攫住了：渴求体面，渴求名分。您知道，一个女人不到被迫舍弃体面的地步，是决不会真正懂得体面是什么的。我那时想：要是我能嫁一个又体面又有钱、又肯供养我全家的男人就好了！我的心渴慕着已婚妇人这个头衔、这份身份，因为这头衔偏偏轮不到我。
+
+===Original===
+“And then came Nikolai Vasilievich.
+“I loved him. Love was thrown into the bargain. It was unexpected, irrelevant. And then love became salient, supreme, altogether dominating; and as I realized how I loved him, so I realized that my family, my sacrifice and all that this had once meant to me, were but of secondary importance in the face of my love. Love was some greater thing﻿—altogether greater. And Nikolai was rich. He owned a large house in Petersburg and had gold-mining concessions in Siberia. But that seemed a minor point. He was to get his divorce and then we would be married.
+
+===Chinese===
+「随后，尼古拉·瓦西里耶维奇来了。
+「我爱他。爱情是捎带搭进买卖里的赠品，出手意料之外，原不相干。可后来爱情成了顶要紧、至高无上、压倒一切的东西；我越是认清自己怎样爱他，也就越认清：我的家庭、我的牺牲，以及这一切于我一度意味着的一切，在我的爱情面前都不过是次要的了。爱情是更重大的东西——重大得多。何况尼古拉有钱。他在彼得堡置着一所大宅子，在西伯利亚握着金矿开采的特权。可这似乎只是小事。他就要办成离婚了，往后我们就结婚。
+
+===Original===
+“We came to Petersburg and immediately got busy with the divorce. He visited lawyers. His friends and relatives all intervened and gave him advice, some in favour of a divorce and others against it. I did not at that time know what a hopeless, cruel and heartbreaking thing a Russian divorce really is. Nikolai’s wife did all she possibly could to prevent his getting a divorce. Eisenstein, the man she ran away with before Nikolai Vasilievich and I met, had no money. He was a Jew dentist, with no practice. They succeeded in proving to Nikolai Vasilievich’s satisfaction﻿—I never quite followed the case﻿—that if he asked for a divorce he would be compelled to plead guilty and so lose the children; and Nikolai Vasilievich was determined to keep the children. On my advice, Andrei Andreiech. I had begged of him, entreated him, insisted on it. ‘Divorce or no divorce, you must keep the children, Nikolai,’ I said. I knew that they would be spoilt, their lives marred and wasted, if they fell into the clutches of their mother and that Jew dentist. Yes, I insisted on it, Andrei Andreiech, even if it meant that there was to be no divorce. And what that cost me!﻿ ﻿…
+
+===Chinese===
+「我们到了彼得堡，立刻着手办离婚。他一趟趟去见律师。他的亲朋故旧纷纷出面干预、进言，有的劝他离，有的劝他别离。我当时并不知道，俄国的离婚原来是这么一桩无望、残忍、叫人心碎的事情。尼古拉的妻子使出了一切手段，不让他把婚离成。爱森斯坦（Eisenstein）——就是在我同尼古拉·瓦西里耶维奇相识之前，她同他私奔的那个男人——没有钱。他是个犹太牙医，行医没有一个主顾。他们终于叫尼古拉·瓦西里耶维奇信服了——案子的究竟我始终没有弄清楚——说他若起诉离婚，就得自认有过失，因而失掉孩子；而尼古拉·瓦西里耶维奇是打定了主意要留住孩子的。是依了我的主意，安德烈·安德烈伊奇。我央告过他，恳求过他，一口咬定了不放。『离不离婚且不管，孩子你必须留住，尼古拉，』我说。我知道，她们若是落到他们母亲和那个犹太牙医的爪子里，准会被宠坏，一辈子给糟蹋断送。是的，我一口咬定了不放，安德烈·安德烈伊奇，哪怕因此就离不成婚。这叫我付出了怎样的代价啊！……
+
+===Original===
+“For I hadn’t told my people in Germany that Nikolai was married at the time. I didn’t want to add further injury to their pride. I thought it would be a matter of a few weeks and that then Nikolai and I would be married, and all would be well. How could I know? How could we know?
+“We had the children﻿—and what sweet girls they were﻿—but no divorce. Nikolai sent money to his wife regularly every month, so as to keep the children; and so I lived with him just as if I were his wife, and indeed few people knew that I was not. We lived very happily. He sent money to my large family in Germany, regularly every month, and naturally they thought that I was married to him. How could I tell them that I was not? What did it matter after all, provided that *they* didn’t know? I felt that it was my duty to sacrifice my personal pride for Nikolai’s children. And such nice, tender, beautiful girls they were too, Sonia and Nina, so loving, so good, so pretty, so obedient, so well-behaved. Everyone who saw them said to me: ‘Fanny Ivanovna, what nice children you have. You must be so proud of them!’ I was. And, Andrei Andreiech, I didn’t tell them, you know, that they were not my children. It may have been wrong of me; but I did not. I was really so proud of them, Andrei Andreiech, and as I had sacrificed the divorce for *them*﻿ ﻿… it made me feel as if they *were* my own.
+
+===Chinese===
+「因为我并没有告诉我在德国的亲人，说尼古拉当时是有妇之夫。我不愿再往他们的自尊心上添一重创伤。我想着这不过是几个礼拜的事，过后尼古拉和我便成了婚，一切圆满。我哪里知道呢？我们又哪里知道呢？
+「我们有了孩子——多么可爱的姑娘啊——婚却没有离成。尼古拉按月把钱寄给他的妻子，为的是留住孩子；我便这样同他一起过日子，俨然就是他的妻子，而且说实话，知道底细的人也没有几个。我们过得很快活。他给我在德国的那一大家子寄钱，也按月不误，他们自然当我是嫁给了他。我怎么能对他们说我没有嫁呢？反正只要*他们*不知道，又有什么要紧？我觉得，为尼古拉的孩子们牺牲我个人的自尊，是我的本分。她们又是多么好、多么娇嫩、多么美丽的姑娘，索妮娅和尼娜，那么有感情，那么善良，那么俊俏，那么听话，那么懂规矩。凡见到她们的人都对我说：『芬妮·伊万诺夫娜，您有多么好的孩子啊。您一定为她们骄傲极了！』我骄傲。还有，安德烈·安德烈伊奇，您可知道，我并没有告诉她们，她们不是我的孩子。这也许是我的不是；可我没有说。我实在为她们骄傲极了，安德烈·安德烈伊奇，况且我正是为*她们*才牺牲了离婚的……这就叫我觉得，她们仿佛*就*是我亲生的一般。
+
+===Original===
+“Nikolai was still always sending money to his wife to keep her quiet. She always threatened to make a nuisance of herself. She wanted the money, too﻿—badly indeed, because that man Eisenstein she lived with wasted her money in speculation on the Stock Exchange. Often she would demand money in excess, and when Nikolai refused, she would come up to Petersburg, enter our house, or go to their school and carry the children off to Moscow and keep them there with Eisenstein. Once she even threatened to bring a case against Nikolai Vasilievich on the ground that he had run away from her *with me*, if you please! She was tired of Eisenstein, who had spent all her money and proved a dismal failure in dentistry, and, I think, she was anxious to get back to Nikolai. I was in the way, you see. So what do you think she did? She spread stories about me. She said I was a German governess in her household and had beguiled Nikolai into running away with me. She spread this tale among our friends and relatives each time she came up to Petersburg.”
+
+===Chinese===
+「尼古拉仍旧不断给他妻子寄钱，好叫她别闹。她动不动就威胁要把事情搅个天翻地覆。她也要钱——要得很急，因为她同居的那个爱森斯坦，拿她的钱在证券交易所里做投机，把钱糟蹋精光。她时常额外索要，尼古拉一拒绝，她就跑到彼得堡来，闯进我们家里，或者上她们的学校，把孩子掳到莫斯科去，撂在爱森斯坦那里。有一回她甚至威胁要告尼古拉·瓦西里耶维奇一状，理由是他*带着我*从她身边逃走的——您瞧瞧，亏她说得出口！她腻了爱森斯坦——他花光了她的钱，牙医的行当又一败涂地——我看她是急着回到尼古拉身边去。我碍着事了，您明白。于是您猜她干了什么？她四处编派我的是非。她说我是她家的一个德国家庭女教师，把尼古拉迷得同我私奔了。她每回上彼得堡来，就把这套话在我们的亲友中间散布一遍。」
+
+===Original===
+“And what about the girls?” I asked. “What did they think of Moscow and their mother?”
+“Andrei Andreiech!” she pleaded with all the fervour of a woman at a disadvantage. “A mother is a mother to her children, always, whatever she has been or is. She can plead love and sympathy and unhappiness with success. But the sudden changes certainly affected the children’s characters.
+
+===Chinese===
+「那么女孩子们呢？」我问。「她们怎么看莫斯科，怎么看她们的母亲？」
+「安德烈·安德烈伊奇！」她恳求道，怀着一个女人处于下风时的全部热切。「母亲对于她的孩子终究是母亲，无论她曾经是怎样的人、如今是怎样的人。她搬出爱心、怜悯和不幸来诉，总是能奏效的。只是这样变来变去，确实伤了孩子们的性格。
+
+===Original===
+“One evening on their return from Moscow, when we had guests to dinner, Nina, who was only eight, said:
+“ ‘Do you know, Papa, Mama says that Fanny Ivanovna is just a lapdog you cuddle on your knee for a while and then chase away.’
+“How that stabbed me﻿ ﻿… to the very heart!﻿ ﻿… But Nikolai was kind to me. I looked after him. I worshipped him. He would come to me in the evening and say:
+
+===Chinese===
+「有一回她们从莫斯科回来，那天晚上家里请了客人吃饭，尼娜——她那时才八岁——说道：
+「『爸爸，您可知道，妈妈说，芬妮·伊万诺夫娜不过是您搂在膝头宠一会儿、回头就撵走的一只哈巴狗。』
+「这话扎得我……直扎到心窝里！……可尼古拉待我是好的。我照料他。我把他当神明一样敬着。他晚上会到我这里来，说：
+
+===Original===
+“ ‘Fanny, I don’t know what I would do without you.’ And then he would think of what he could say to comfort me, and unconscious of my happiness (happiness, Andrei Andreiech, because I trusted him implicitly) he would say:
+“ ‘When the children grow up we will get a divorce, Fanny.’
+“ ‘Never mind the divorce,’ I would say. ‘So long as my people in Germany don’t know, it is all I want. I am happy, Nikolai, *really*. I know that I am your real wife. Let the children grow up first. We must think first of the children. Always, Nikolai.’
+
+===Chinese===
+「『芬妮，没有你我真不知道日子怎么过。』接着他会想一想，还能说出什么话来安慰我，于是一面浑然不觉我的幸福（幸福啊，安德烈·安德烈伊奇，因为我对他信得毫无保留），一面说道：
+「『等孩子们长大了，我们就离婚，芬妮。』
+「『离婚且不去管它，』我总说。『只要我德国的亲人不知道，我就什么都齐了。我快活，尼古拉，*真的*快活。我知道我才是你真正的妻子。先让孩子们长大吧。我们得先为孩子着想。永远是这样，尼古拉。』」
+
+===Original===
+“And then I would find myself returning to the question of divorce involuntarily. You see, in my secret heart I wanted his divorce so much. And I would say again:
+
+===Chinese===
+「过后我总会不由自主，又绕回离婚这个题目上来。您瞧，我心底里是多么巴望他离成啊。于是我又说：
+
+===Original===
+“ ‘We must not think of the divorce, Nikolai;’ just to make him repeat his promise.
+“ ‘When the children grow up we will, Fanny. I will get a divorce then.’
+“And the children, as I say, were such a pride and consolation to me. There were moments when I looked at them and thought I wanted no divorce. Those were my best moments﻿ ﻿… when I thought that﻿ ﻿… that I did not really care whether he got it at all. Sonia and Nina were the compensation.”
+
+===Chinese===
+「『我们不该想离婚的事，尼古拉；』无非是要他把那个许诺再温一遍。
+「『等孩子们长大了就离，芬妮。到时我一定办离婚。』
+「孩子们呢，我再说一遍，是我多大的骄傲、多大的安慰。有些时候，我望着她们，想着离婚不离婚我都不要了。那是我最好的时光……那时我想……想着他到底离得成离不成，我其实根本不在乎。索妮娅和尼娜就是给我的补偿。」
+
+===Original===
+“What about Vera?” I asked.
+Fanny Ivanovna paused suddenly. She looked as if she were going to reveal an unspeakable secret, but then decided not to.
+“Oh, Vera﻿ ﻿… she always lived with the mother. Nikolai Vasilievich hates her.﻿ ﻿… She is different.”
+
+===Chinese===
+「那么薇拉呢？」我问。
+芬妮·伊万诺夫娜猛地顿住。她那神气，像是要揭出一个说不出口的秘密，随即又打定主意不说了。
+「哦，薇拉……她一向跟着母亲过活。尼古拉·瓦西里耶维奇恨她。……她不一样。」
+
+===Original===
+There was another pause.
+“We lived like that eleven years,” she said, and stopped.
+“And now?” I asked, and was horrified at my disastrous question.
+
+===Chinese===
+又是一阵沉默。
+「我们就那样过了十一年，」她说，随即停住了。
+「那么如今呢？」我问，话一出口，就被自己这句闯祸的话吓了一跳。
+
+===Original===
+“And now,” she said, her face quivering with emotion, “… he wants to marry﻿ ﻿… a young girl of﻿ ﻿… sixteen.﻿ ﻿…” She burst into tears.
+She sobbed hysterically, and I stood there, helpless, filled with pity and an eagerness to help, and not knowing how to do it﻿—saying:
+“Fanny Ivanovna﻿ ﻿… Fanny Ivanovna﻿ ﻿… don’t cry.﻿ ﻿…”
+
+===Chinese===
+「如今，」她说，脸激动得直打颤，「……他要娶……娶一个……十六岁的……年轻姑娘。……”她放声大哭起来。
+她歇斯底里地抽泣着，我站在一旁束手无策，满心怜惜，一心想帮，却不知从何帮起——只是口口声声说：
+「芬妮·伊万诺夫娜……芬妮·伊万诺夫娜……您别哭了。……」
+
+===Original===
+Then I tried to think of what was usually done on such occasions. I rushed for a glass of water.
+When she had drunk it and wiped her tear-stained face with her little lace handkerchief, she continued, breathing heavily:
+“He came to me one evening in April and said:
+
+===Chinese===
+接着我努力回想，这种场合照例该怎么办。我奔去倒了一杯水。
+她喝了水，用她那方小小的花边手绢拭去满脸泪痕，喘着粗气，继续说道：
+「四月里的一个傍晚，他到我这里来，说：
+
+===Original===
+“ ‘Fanny, I must talk to you very seriously.’
+“ ‘And what might it be that you want to talk to me about so seriously, *du alter Schimmel*?’ I said, and followed him happily into his study, thinking that he wished to consult me about some business transaction. He often consulted me on his affairs.
+“ ‘Sit down, Fanny,’ he said, and I was astonished at his seriousness. I sat down and he seemed to be waiting till I was comfortably settled in my chair.
+
+===Chinese===
+「『芬妮，我必须同你非常严肃地谈一谈。』
+「『要同我谈得这样严肃的，会是桩什么事呀，*du alter Schimmel*（德语：你这匹老白马儿）？』我说，欢欢喜喜地跟着他进了书房，心想他大约要同我商量什么生意上的往来。他的事务是常拿来同我商量的。
+「『坐下，芬妮，』他说，他那份郑重叫我吃了一惊。我坐下了，他像是还要等我在椅子里安顿舒帖了，才肯开口。
+
+===Original===
+“ ‘Fanny,’ he said, ‘﻿—don’t be frightened﻿—I’ve got to marry Zina.’
+“Zina, Andrei Andreiech, was a girl in Sonia’s school and Sonia’s class, of Sonia’s age. *Seventeen*, Andrei Andreiech.
+
+===Chinese===
+「『芬妮，』他说，『——别害怕——我得娶季娜（Zina）了。』
+「季娜，安德烈·安德烈伊奇，是索妮娅学校里的一个姑娘，同索妮娅同班，同索妮娅同岁。*十七*岁，安德烈·安德烈伊奇。
+
+===Original===
+“I laughed. I could see that he was joking. I thought of the date. It was April﻿—not the first but the twenty-first﻿—yes, I remember perfectly.
+“ ‘Don’t laugh,’ he said. ‘I am perfectly serious. I must. I have thought of it all. I fought against it. I have thought of every possible way that I could settle it. There is no other way. I can’t, Fanny. It is love, this time, *real* love. There is nothing that you can say that I have not thought of. There is nothing that you can say that will alter my decision.﻿ ﻿…’
+
+===Chinese===
+「我笑了。我看得出他是在开玩笑。我盘算了盘算日子。那是四月里——不是四月一号，是二十一号——是的，我记得清清楚楚。
+「『别笑，』他说。『我是再认真不过的。我必须如此。前前后后我都想遍了。我反抗过。凡是能了结这件事的法子，我全想到了。没有别的路。我办不到，芬妮。这一次是爱情，*真正的*爱情。你说得出口的话，没有一句是我没有想到的。你说得出口的话，没有一句能改动我的决定。……』
+
+===Original===
+“ ‘Nikolai! You are mad! *Du bist verrückt!*’ I cried. ‘*Wahnsinnich!*’
+
+===Chinese===
+「『尼古拉！你疯了！*Du bist verrückt*（德语：你疯了）！』我喊道。『*Wahnsinnich*（德语「疯了」的讹音）！』
+
+===Original===
+“And again I tried to think that he was joking. But Nikolai is obstinate as a mule. Obstinacy runs in the family. His grandmother was like that. Nina has it from her father. Obstinacy! What a terrible vice! There is no reason, no meaning in obstinacy beyond further obstinacy. It’s a disease. There is no strength, no character about it. The weakest thing on earth is so often obstinate. Take Nikolai. A weak and sloppy man, and such a mule!” She paused. “Perhaps I like to think that it is obstinacy. I cannot bear, Andrei Andreiech, to think that it is love.
+“ ‘Nikolai!’ I cried, and laughed. I really felt it was funny. ‘Think of yourself! Look at yourself in the glass. Romeo! Look at your grey hairs and those wrinkles!’ (Those dear, dear wrinkles. He had acquired them in my time, and so I had an absurd conviction that they should be mine.) ‘You’re fifty-three and she is a girl of sixteen.’
+
+===Chinese===
+「于是我又想，他是在开玩笑。可是尼古拉固执得像头骡子。固执是这个家族世代相传的东西。他的祖母就是这脾气。尼娜的固执就是承自她父亲。固执！多么可怕的恶习！固执这东西，除了生出更大的固执，毫无道理、毫无意义可言。这是一种病。它里头没有力量，没有品格。世上顶软弱的东西，偏偏往往顶固执。就拿尼古拉来说吧。一个软弱、疲沓的男人，却是这样一头骡子！」她停了停。「也许，我是甘愿当它是固执。我受不住，安德烈·安德烈伊奇，受不住去想那是爱情。
+「『尼古拉！』我喊道，笑了。我当真觉得这事可笑。『替你自己想想吧！照照镜子里的自己。罗密欧（Romeo）！瞧瞧你的白头发，还有那些皱纹！』（那些亲爱、亲爱的皱纹。都是他跟着我过活的那段年月里添上的，于是我抱着一桩荒唐的信念，认定它们理应归我。）『你五十三了，她可是个十六岁的姑娘。』
+
+===Original===
+“ ‘*Seventeen*,’ he said, as though it mattered.
+“ ‘Seventeen!’ I cried. ‘Ha! ha! ha!’ I tried to laugh, but it had no effect on him. I expect, too, that my laughter lacked real merriment. ‘*O mein Gott, mein Gott, mein Gott!*’
+“ ‘It is love,’ he said very seriously. ‘It has come late, but still it has come at last, and I am proud﻿—don’t laugh﻿—I am proud that at my age I should be capable of such love. I thought that I had loved, I *had* loved, *you*, Fanny; but this is the love that comes once only, to which you yield gloriously, magnificently, or you are crushed and broken and thrust aside.﻿ ﻿…’
+
+===Chinese===
+「『*十七*，』他说，那口气倒仿佛这一岁之差有什么讲究似的。
+「『十七！』我喊道。『哈！哈！哈！』我竭力想笑，可这笑对他毫无作用。恐怕我自己的笑声里，也实在缺少真正的欢意。『*O mein Gott, mein Gott, mein Gott*（德语：我的上帝，我的上帝，我的上帝）！』
+「『这是爱情，』他十分郑重地说。『它来得迟了，可它到底是来了，而且我骄傲——你别笑——我骄傲的是，在我这个年纪上还能有这样的爱情。我原以为我爱过，我*确实*爱过，爱的是*你*，芬妮；可这一次的爱情，一生只有一回，对它，你要么壮丽地、辉煌地降服，要么就被碾碎、折断，撇在一旁。……』
+
+===Original===
+“ ‘*Du bist verrückt, Nikolai*,’ I repeated. ‘*Wahnsinnich*.﻿ ﻿…’
+“And then I thought of my people. And then I cried.﻿ ﻿…”
+
+===Chinese===
+「『*Du bist verrückt, Nikolai*，』我又说了一遍。『*Wahnsinnich*。……』
+「接着我想起了我在德国的亲人。接着我便哭了。……」
+
+===Original===
+She fumbled for her handkerchief. She sobbed again. Again I dashed for a glass of water, this time doing the job gallantly, efficiently, as though I had been doing that sort of thing all my life.
+She was bent on going on.
+“I cried and he cried with me and tried to console me, but I only thought of what I could say to stop him from taking this mad, disastrous step.
+
+===Chinese===
+她摸索着找手绢。又抽泣起来。我又一次奔去取水，这一回干得又勇毅又利落，仿佛我干这一行当已经干了一辈子。
+她打定了主意，还要讲下去。
+「我哭，他也陪着我哭，还想方设法宽慰我，可我满脑子只有一个念头：还能说出什么话来，拦住他迈出这疯狂、这断送一切的一步。
+
+===Original===
+“He said, ‘I know it is terrible, heartbreaking for you, Fanny, and the children.﻿ ﻿…’
+“The children, Andrei Andreiech﻿—I had forgotten them! I who had sacrificed everything for them, divorce and everything else, I had never given them a thought in my disaster. I took it up, Andrei Andreiech, promptly﻿—I even admit somewhat dishonestly﻿—for I was thinking more of myself, of me. Me! me! me! I had lived with him for eleven years!
+
+===Chinese===
+「他说：『我知道这叫你难受、叫你心碎，芬妮，还有孩子们。……』
+「孩子们哪，安德烈·安德烈伊奇——我把她们给忘了！我这个为她们牺牲了一切、连离婚都牺牲了的人，大难临头，竟压根没顾上想她们。我把这个话头抓起来，安德烈·安德烈伊奇，抓得飞快——我甚至承认，抓得有点儿不老实——因为我想得更多的还是我自己，是我。我！我！我！我同他一起生活了十一年哪！
+
+===Original===
+“ ‘Think of your children,’ I cried. ‘Think of your children, Nikolai. They are yours. They are not my children, and yet I have sacrificed my life and my honour for them.’
+“I tried to shame him, but I had to realize that indeed nothing could shame him. I mean, he was already ashamed to his full capacity, conscious of unpardonable sin, conscious of being a bad man, the very worst man﻿—had admitted it all to himself﻿ ﻿… and was satisfied, as though this confession to himself had cleansed him of his wickedness and he had come out of it, clean, sanctified. That’s what I couldn’t stand, Andrei Andreiech. That he should have told himself that so good and wise and indeed well versed was he in his own wickedness, that there could be no crime, no sin, of which we others could accuse him of which he had not already in his goodness and wisdom accused himself, and so forgiven himself and started clear, afresh, with *our* lives all wrecked and ruined﻿—that’s what I can’t forgive him. That’s what Nina can’t forgive him. But imagine our consternation when he tells us that he had never really expected our forgiveness when he had made up his mind to marry Zina, his mind evidently having been made up in spite of that knowledge. Why, it would be far better if he had not realized how he had sinned than to plume himself on being a sinner unavoidably and bowing to his fate so readily that you almost suspected that, after the manner of his race, he had bribed it heavily to please him. I am afraid I am overstraining this point, Andrei Andreiech. But it is, after all, the point.
+
+===Chinese===
+「『想想你的孩子，』我喊道。『想想你的孩子，尼古拉。她们是你的。她们不是我的孩子，可我为她们牺牲了我的性命、我的名誉。』
+「我想叫他害臊，可我不得不断定：实在没有什么能叫他害臊的了。我是说，他的羞臊早已满到了口，自知罪孽无可赦免，自知是个坏人、坏到极处的坏人——一切都对自己招认了……而且心满意足，仿佛这一场向自己的招供，已经把他的罪恶洗净了，他从里头走出来，干干净净，成圣成洁。这正是我受不住的地方，安德烈·安德烈伊奇。他居然对自己说：他是这样善良、这样明智，对自身的罪恶这样见多识广，以至于我们旁人所能指责他的每一桩罪、每一样恶，无一不早在他善良与明智的自我指控之中了，于是他便饶恕了自己，清清白白、焕然一新地重新做人——而*我们*的日子却尽毁了——这就是我不能饶恕他的。这也是尼娜不能饶恕他的。可是你想想我们闻言何等惊愕：他竟对我们说，当初打定主意娶季娜的时候，压根就没有真指望过我们的饶恕，而那个主意，分明是揣着这一点认识打定的。嗐，他还不如索性不曾意识到自己造了多大的孽，倒也罢了，强似这样：以一个身不由己的罪人自居，还自我标榜，又那样爽爽利利地拜倒在命运跟前，叫你几乎疑心，他是照着他那一族的做派，重重地贿赂了命运一场，好讨自己的欢心。我怕我在这一点上扯得太远了，安德烈·安德烈伊奇。可这毕竟是要害的一点。
+
+===Original===
+“At last I sprang upon him. ‘What do you propose to do, Nikolai? What do you want us to do? Speak, tell me!’
+
+===Chinese===
+「末了我扑向他。『你打算怎么办，尼古拉？你要我们怎么办？说话呀，告诉我！』
+
+===Original===
+“He shrugged his shoulders. ‘Live on as we have been living, you looking after the children. What if I am married to Zina? I can still come home every night to you and the children. It changes nothing.’
+“ ‘*Nein, besten Dank!*’ I said. ‘No, thank you, *blagadaru vas*! I will return to Germany as soon as you give me the money﻿—provide for me for life. I will not leave otherwise.’ ”
+
+===Chinese===
+「他耸了耸肩。『照旧过下去，像我们一向过的那样，孩子归你照管。我娶了季娜又有什么要紧？我照样可以每天夜里回你和孩子这里来。什么也改变不了。』
+「『*Nein, besten Dank*（德语：不，多谢了）！』我说。『不，谢谢你，*blagadaru vas*（俄语「谢谢您」的讹音）！钱一到手——你得给我安排终身的赡养——我就回德国去。不然我决不走。』」
+
+===Original===
+In her great tragedy she was still a sound business woman.
+
+===Chinese===
+身处她这场大悲剧之中，她依然是个精明稳妥的生意女人。
+
+### VI / 六
+
+===Original===
+
+She was silent for some time.
+
+“Andrei Andreiech, does she love him? Cannot live without him? ‘Don’t you believe it,’ I told Nikolai Vasilievich. ‘She will leave you as soon as she has robbed you of your money.’
+
+===Chinese===
+
+她沉默了好一阵子。
+
+「安德烈·安德烈伊奇，她爱他吗？离了他就活不成吗？『你千万别信，』我对尼古拉·瓦西里耶维奇说。『等她把你的钱榨了个精光，就会甩了你。』
+
+===Original===
+
+“ ‘Then I shall come back to you,’ he said.
+
+“ ‘Thank you for nothing,’ I said. ‘I shan’t want you then.’
+
+===Chinese===
+
+「『那我就回到你身边来，』他说。
+
+「『多谢你这片好意，』我说。『到那时我可不会再要你了。』
+
+===Original===
+
+“Andrei Andreiech, it is all his money. It is really comic, but they all believe him to be preposterously rich. A house-owner in Petersburg! Goldmines in Siberia! A millionaire! Zina’s people keep telling her, ‘Stick to him, stick to him, don’t let him go. These goldmines in Siberia, these millions, this house in the Mohovaya!’ That’s all, in fact, they are after. Why won’t his wife give him his divorce and be done with him? Because she believes in the goldmines. Why does Baron Wunderhausen always hang about here? Why does he run after Nina, Vera, and Sonia? The goldmines again, and the house in the Mohovaya.”
+
+===Chinese===
+
+「安德烈·安德烈伊奇，图的统统是他的钱。说来真真好笑，他们个个都当他阔得没边儿。彼得堡的房产主！西伯利亚的金矿！百万富翁！季娜家里的人成天价叮嘱她：『抓牢他，抓牢他，千万别放他走。西伯利亚的金矿呀，这几百万的家私呀，莫霍瓦亚街的这座宅子呀！』说穿了，他们奔的就是这个。他那妻子为什么不肯成全他离婚、从此一刀两断？因为她信那些金矿。温德豪森男爵为什么总在这儿打转转？为什么追着尼娜、薇拉和索妮娅团团转？还是金矿，还是莫霍瓦亚街的宅子。」
+
+===Original===
+
+“What of me!” I cried in horror. “I come here every evening, Fanny Ivanovna, and stay till late in the night.”
+
+“Oh, you are different.”
+
+“I shall have to stop coming now.”
+
+===Chinese===
+
+「那我算什么！」我惶恐地喊道。「我天天傍晚都上这儿来，芬妮·伊万诺夫娜，一坐就坐到夜深。」
+
+「哦，你另当别论。」
+
+「这么说，往后我只好不来了。」
+
+===Original===
+
+“You may as well dismiss at once from your mind any suspicion of an ulterior motive,” said Fanny Ivanovna, rising to the occasion. “They are worth nothing, anyhow﻿ ﻿… both the goldmines in Siberia and the house in the Mohovaya.”
+
+===Chinese===
+
+「你索性这就把心里那点儿疑人别有用心的念头打消个干净吧，」芬妮·伊万诺夫娜不失时机地说。「反正它们一文不值……西伯利亚的金矿也好，莫霍瓦亚街的宅子也好，全都不值。」
+
+===Original===
+
+“Worthless! You don’t mean it?”
+
+“Absolutely.”
+
+“Do the goldmines pay nothing?”
+
+===Chinese===
+
+「一文不值！您不是说着玩的吧？」
+
+「千真万确。」
+
+「金矿一点进项也没有吗？」
+
+===Original===
+
+“Andrei Andreiech, I have lived with Nikolai Vasilievich now for over eleven years. I don’t remember their ever paying a copeck. They may have paid before my time. But I doubt it. Nikolai Vasilievich, though, is constantly pouring money into them, every month, every year, to keep them going. And this, Andrei Andreiech, what with the money he has to fork out for his wife and Eisenstein and what we spend ourselves and what he gives Zina and her people, who are very poor, and”﻿—she blushed﻿—“what he sends my own people in Germany, and his own sisters and cousins and several other friends and dependents﻿ ﻿… why, Andrei Andreiech, it takes all he can scrape together.﻿ ﻿…”
+
+===Chinese===
+
+「安德烈·安德烈伊奇，我跟尼古拉·瓦西里耶维奇过活，到如今十一年出头了。我不记得它们付过一个戈比（copeck）。我来之前，它们兴许付过。可我犯疑。不过，尼古拉·瓦西里耶维奇倒是一劲儿往里贴钱，月月贴，年年贴，好叫它们撑持下去。再说，安德烈·安德烈伊奇，他要掏钱养他妻子，要贴补爱森斯坦，我们自家的开销算一份，他给季娜和她娘家的——他们穷得很——又算一份，还有」——她脸红了——「他汇到德国去给我娘家的钱，还有他自己的姐妹姑表，外带另外几位朋友和仰仗他过活的人……唉，安德烈·安德烈伊奇，他东挪西凑能弄到手的，就一股脑儿全填进去了。……」
+
+===Original===
+
+“But the house in the Mohovaya?”
+
+“Precisely. He has been compelled to mortgage the house to be able to manage at all﻿ ﻿… and keep the other thing going.”
+
+===Chinese===
+
+「那莫霍瓦亚街的宅子呢？」
+
+「正是这宅子。为了日子勉强敷衍得过去……也为了让那另一桩营生开着张，他已经不得不把宅子抵押出去了。」
+
+===Original===
+
+I whistled under my breath. I remember how Baron Wunderhausen had grasped me by the arm one day as he spoke with enthusiasm of Nikolai Vasilievich.
+
+“Rich as Croesus,” he had said.
+
+Well, I felt sorry for him.﻿ ﻿…
+
+===Chinese===
+
+我低低打了个唿哨。我记得有一天，温德豪森男爵眉飞色舞地谈论尼古拉·瓦西里耶维奇时，是怎样一把攥住我的胳膊的。
+
+「富得赛过克罗伊斯（Croesus），」他当时说。
+
+唉，我不由得替他难过。……
+
+===Original===
+
+I heard a little nervous cough and a rustle, and a harmless little old man, like a mouse, whom I had not noticed in the room before, rose and walked out.
+
+I was horrified.
+
+“Fanny Ivanovna,” I cried, “that man has heard everything you’ve said.”
+
+===Chinese===
+
+我听见一声怯生生的小咳和一阵窸窣声，一个全无妨害的小老头儿，活像只耗子——我先前竟没留意屋里有这么个人——站起身来，走了出去。
+
+我吓了一大跳。
+
+「芬妮·伊万诺夫娜，」我叫道，「您方才说的话，那人全听见了。」
+
+===Original===
+
+“Oh, *Kniaz*!” she said with undisguised contempt. “He’s heard it all before.”
+
+I felt that this startling news rather took the gilt off the confession. I had flattered myself on being the first, in fact the only one.
+
+===Chinese===
+
+「哦，*公爵*！」她说，那副轻蔑毫不掩饰。「这些话他早就听惯了。」
+
+我觉得这条惊人的消息，不免把这场剖白上镀的金剥掉了一层。我原本还自诩是头一个——老实说，还是独一份儿呢。
+
+===Original===
+
+“He’s heard it many times,” said Fanny Ivanovna. “Every now and then I feel that I absolutely must confess it all to *somebody*﻿ ﻿… no matter who it is.”
+
+“I thought,” I said a little reproachfully, “that you had told nobody, Fanny Ivanovna.”
+
+===Chinese===
+
+「他听过不知多少回啦，」芬妮·伊万诺夫娜说。「隔三差五，我就觉得这一肚子事非对人吐个干净不可……管他是谁呢。」
+
+「我还当，」我说，带点儿责备，「您从没对外人讲过呢，芬妮·伊万诺夫娜。」
+
+===Original===
+
+“Andrei Andreiech!” she cried in her tone of appeal to my sense of justice, “I haven’t spoken of it to anyone for more than two weeks. If you hadn’t come here today, I don’t know.﻿ ﻿… I really think I should have confessed it to the hall-porter. You don’t understand.”
+
+“I do understand,” I said, but I could not help feeling misused and mishandled. I almost begrudged her the gallantry of my dash for water﻿—two separate dashes, to be exact﻿—when I remembered that they must have been carried out by other men before me, the confession tonight being, of course, an exact replica of the confessions that had preceded it, Lord knows how many times, like a melodrama with its laughter and hysterics occurring always at the proper interval as it is produced each night. And I was led to revise my recently adopted theory that I was indeed a born confidant by virtue of my understanding personality, tempting strange women into thrilling, exhilarating confessions of their secrets. Rather did I feel the victim of a lengthy and tedious autobiography inflicted on me under false pretences.
+
+===Chinese===
+
+「安德烈·安德烈伊奇！」她叫道，用的是那副诉诸我公正之心的声口，「我可是两个多礼拜没跟任何人提起过了。今天您要是不来，天知道。……我看我真会一股脑儿倒给门房听的。您不明白。」
+
+「我明白，」我说，心里却禁不住觉得自己受了亏待、遭了作践。一想起我那番取水壮举的骑士气概——确切地说，是分作两回的冲锋——我几乎舍不得再奉送给她了：须知想起来了，在我之前，这两出戏必是早由别的男人上演过的；今晚这场剖白，自然也不过是先前无数场剖白的如法炮制，天知道演过多少场，正像一出情节剧，每晚开演，笑声与歇斯底里总在规定的间歇准点登场。于是我不得不修正自己新近才采纳的那套理论——说什么我天生是个知心人，凭这副善解人意的性情，自能引得素昧平生的女人心荡神驰、欢畅淋漓地吐露隐私。我倒更觉得自己像个受骗的受害者，被人假托名目，硬生生受用了一部冗长乏味的自传。
+
+===Original===
+
+I heard the sound of the outer door closing on the old Prince.
+
+“Kniaz,” said Fanny Ivanovna, “is also one of those who live on Nikolai Vasilievich. He always comes here. Never misses a day. Sits, reads, eats, and then goes. And all without uttering a word. When he borrows money from Nikolai Vasilievich he naturally opens his mouth, and then shuts it until the next occasion.”
+
+===Chinese===
+
+我听见临街大门在老公爵身后关拢的声音。
+
+「公爵，」芬妮·伊万诺夫娜说，「也是靠尼古拉·瓦西里耶维奇养活的那些人里的一个。他天天来这儿。一天不落。坐一坐，读读书，吃吃饭，然后走人。全程一言不发。只有向尼古拉·瓦西里耶维奇借钱的时候，他自然要张一张嘴，随后又闭拢了，一直闭到下回再张。」
+
+===Original===
+
+The old Prince was one of those quiet nonentities who enter unasked and leave unhindered almost any Russian home; and no one is likely to object to their coming because no one is likely to notice them. They have a face, a name, a manner so ordinary that you cannot remember them, ever. They are so colourless, so blank that they seem scarcely to exist at all. I think Goncharov speaks of them somewhere, but I would not be sure of it. “Kniaz” was like that. His name was some very ordinary name, and it even seemed odd that he should not have a more exclusive name for his title. But no one cared. No one, to be sure, knew what his name was. His *imya otchestvo* was Pàvel Pàvlovich, like the Baron’s, and so he was called by all but Fanny Ivanovna, who called him “Kniaz,” sarcastically﻿—a Prince without a copeck to his title! I only remember that he was always very neatly dressed, shaved regularly and wore a very stiff and sharp collar which seemed to torture his dry and skinny neck.
+
+===Chinese===
+
+这位老公爵，正是那种安安静静的无关紧要人：随便哪户俄国人家，他们都能不请自入，去时也无人拦阻；谁也不会计较他们来，因为谁也不会留意有他们来。他们那副面孔、那个名字、那种做派，平常到了你永远也记不住的地步。他们那样没有颜色、那样一片空白，简直仿佛压根儿不怎么存在似的。我想冈察洛夫在什么地方写到过这路人，不过我不敢肯定。「公爵」就是这路人。他的姓是个再平常不过的姓，有爵位的人竟没个更矜贵些的名姓，倒简直显得奇怪了。可是谁也不在意。说实在的，谁也不晓得他到底姓什么。他的名与父称（*imya otchestvo*）是帕维尔·帕夫洛维奇，跟男爵的一样，于是众人都这么称呼他——只有芬妮·伊万诺夫娜例外，她管他叫「公爵」，语带讥诮——一位爵位底下不名一个戈比的公爵！我只记得他永远穿得十分齐整，胡子天天刮得干净，领子浆得又硬又尖，直折磨着他那干瘪细瘦的脖子。
+
+===Original===
+
+“Kniaz has some shares,” she explained, “in a limited company, but they are worthless﻿—always have been﻿—and never paid any dividends. Never so long as anybody can remember.”
+
+“Has he always lived on you, then?”
+
+“He lived on his brother when he was alive. He had great expectations from his brother. But his brother died and left him more shares, quite a number of shares, in the same limited company. Whom the brother lived on when he was alive, Lord only knows!”
+
+===Chinese===
+
+「公爵在一家股份有限公司里头有些股份，」她解释道，「可那些股份一文不值——从来就没值过钱——也从没派过一回红利。打有人记事起就没有过。」
+
+「那他从前就一直靠你们过活？」
+
+「他兄弟在世的时候，他靠他兄弟。他对兄弟抱着远大的指望。可他兄弟死了，又留给他更多的股份——好一批股份——还是同一家股份有限公司的。至于他兄弟在世时靠谁过活，那就只有天晓得了！」
+
+===Original===
+
+“Did they get their shares from their father?”
+
+“Their uncle.”
+
+“Did *he* get any dividends?”
+
+===Chinese===
+
+「他们的股份是从他们父亲手里得来的？」
+
+「从他们叔叔手里。」
+
+「*他*可拿到过红利？」
+
+===Original===
+
+“Nikolai says no. But he seems to have put all his money into them.”
+
+“And now I suppose you invite Kniaz to come and live with you?” I asked.
+
+“He comes of his own accord.”
+
+===Chinese===
+
+「尼古拉说没有。可他好像把自己的钱全投到那上头去了。」
+
+「那么如今，想必是你们请公爵来同你们一起住了？」我问道。
+
+「他自己要来的。」
+
+===Original===
+
+“You don’t object to his coming?”
+
+“No one would tell him even if they did. It’s not a Russian habit to object to anyone who comes to your house. It isn’t much good objecting either. They’ll come anyhow. But never mind.”
+
+===Chinese===
+
+「他来，你们不反对？」
+
+「就是反对，也没有人会对他说的。对上自家门来的客人表示反对，这不是俄国人的习惯。反对也没有多大用处。横竖他们总要来。不过，不去管它。」
+
+===Original===
+
+“Extraordinary man,” said I. “What does he propose to do? Has he any plan?”
+
+“He believes in the shares.”
+
+“Have you ever tried to disillusion him?”
+
+===Chinese===
+
+「真是位非凡的人物，」我说。「他打算做点什么呢？可有什么盘算？」
+
+「他信那些股份。」
+
+「您可曾试过点破他的痴想？」
+
+===Original===
+
+“I wouldn’t be so heartless,” said Fanny Ivanovna.
+
+“And the girls?”
+
+“For them money does not exist. They are sublimely indifferent to it.”
+
+===Chinese===
+
+「我可不忍心那么狠，」芬妮·伊万诺夫娜说。
+
+「那么姑娘们呢？」
+
+「在她们，钱是不存在的。她们对钱漠不关心，漠然得超凡入圣。」
+
+===Original===
+
+“And Nikolai Vasilievich?”
+
+“Nikolai Vasilievich believes in the mines. Kniaz helps him to sustain that belief in return for Nikolai’s faith in the shares. The money Kniaz borrows from Nikolai Vasilievich he regards merely as an advance on his future dividends.”
+
+===Chinese===
+
+「那么尼古拉·瓦西里耶维奇呢？」
+
+「尼古拉·瓦西里耶维奇信那些矿。公爵帮他撑住这份信念，回报是尼古拉也信他的股份。公爵从尼古拉·瓦西里耶维奇手里借去的钱，在他看来不过是日后红利的预支罢了。」
+
+===Original===
+
+“And does Nikolai Vasilievich regard it in that light?” I asked.
+
+“He pretends he does. But he always says: ‘Never mind, if only the mines begin to pay all will be well, Pàvel Pàvlovich.’ ”
+
+===Chinese===
+
+「尼古拉·瓦西里耶维奇也作这般想？」我问道。
+
+「他装是这么看的。可他总说：『不要紧，只要矿一出产，一切都会好起来的，帕维尔·帕夫洛维奇。』」
+
+===Original===
+
+“And the ‘family,’ Fanny Ivanovna,” I cried, “I mean his wife and her family, his fiancée and her family, you and your family, his sisters and cousins, Kniaz and the others and their families﻿—do *they* believe in the mines?”
+
+“More firmly than Nikolai. If, in fact, one fine day Nikolai turned a sceptic in matters mining, they would, I am sure, suspect him of shamming poverty to prevent them from getting their legitimate share.”
+
+===Chinese===
+
+「还有这满门的『家里人』呢，芬妮·伊万诺夫娜，」我叫道，「我是说，他妻子和她娘家，他的未婚妻和她娘家，您和您娘家，他的姐妹姑表，公爵和其余诸公连同他们的家小——*他们*信不信那些矿？」
+
+「比尼古拉信得还牢。倘若真有那么一天，尼古拉在开矿这桩事情上转了疑心，我敢说，他们准会疑心他是装穷，好不叫他们到手名分下应得的那一份子。」
+
+===Original===
+
+“Fanny Ivanovna,” I sighed, “good night.”
+
+“I know it is amusing,” she said. “I wish it wasn’t real life, our life, my life. Then I would find it a trifle more amusing.”
+
+===Chinese===
+
+「芬妮·伊万诺夫娜，」我叹了口气，「晚安。」
+
+「我知道这很好笑，」她说。「但愿它不是真的人生，不是我们的生活、我的生活才好。那样，我还会觉得它有趣上那么一点儿。」
+
+===Original===
+
+I hailed a driver who slumbered in his sleigh on the corner of the Mohovaya and the Pantilemenskaya. As I drove home across the frozen river, on which the moon spread its yellow light, I thought of the Bursanovs’ muddled life, and then Chekhov’s *Three Sisters* dawned upon my memory.
+
+I understood now why Nikolai Vasilievich sympathized so heartily with the people in the play.
+
+===Chinese===
+
+在莫霍瓦亚街和潘捷列伊蒙斯卡亚街（Pantileimenskaya）的街角上，我招呼了一个在雪橇里打盹的马车夫。马车载着我驶过封冻的河面，月亮把黄澄澄的光铺在冰上；我想起布尔萨诺夫家那团乱麻似的生活，跟着，契诃夫的《三姐妹》（*Three Sisters*）浮上了我的心头。
+
+我如今才明白，尼古拉·瓦西里耶维奇为什么那样发自肺腑地同情剧中那些人。
+
+### VII / 七
+
+===Original===
+
+That evening I remember as an ever-deepening initiation into the very complicated affairs of the Bursanov family. It had been raining again, and the washed cobbles on either side of the street looked clean and shining as if newly polished. For once Nikolai Vasilievich was at home, but he had gone into his study, and, sitting at the piano, I could not help listening to what was said in the room.
+
+===Chinese===
+
+那天晚上，在我的记忆里，就像一堂步步深入的入门课，把我领进布尔萨诺夫家那千头万绪的家务事。又下过一场雨，街道两侧叫雨水冲洗过的鹅卵石显得洁净发亮，仿佛才新打磨过一般。尼古拉·瓦西里耶维奇难得在家一趟，却躲进了书房；我坐在钢琴跟前，不由得把那间屋子里说的话听了进去。
+
+===Original===
+
+“But Mama *does* want a divorce herself, Fanny Ivanovna,”﻿—from Nina.
+
+“She didn’t before,” said Fanny Ivanovna.
+
+“She does now,” said Nina.
+
+“I wonder why?”
+
+“I don’t really think, Fanny Ivanovna, that you have any right to know that.”
+
+===Chinese===
+
+「可是妈妈自己*就是*要离婚呀，芬妮·伊万诺夫娜。」——尼娜的声音。
+
+「她先前并不想，」芬妮·伊万诺夫娜说。
+
+「她现在想了。」尼娜说。
+
+「我倒纳闷，这是为什么呢？」
+
+「我实在觉得，芬妮·伊万诺夫娜，您没有什么权利知道这个。」
+
+===Original===
+
+“She can’t have a divorce, anyhow,” said Fanny Ivanovna. “And I have asked you to make that clear to her.”
+
+“You see,” said the girl of fifteen, “Mama has her own point of view. She doesn’t look at things from your point of view. Why should she?”
+
+“Why should she﻿ ﻿…” repeated Fanny Ivanovna. And there was a long pause.
+
+“I’ve done what you asked me,” said her ambassador, shrugging her pretty shoulders.
+
+===Chinese===
+
+「不管怎么说，她也离不成婚，」芬妮·伊万诺夫娜说，「我已经要你把这一点向她讲个明白。」
+
+「您瞧，」那位十五岁的姑娘说，「妈妈有她自己的看法。她看事情不站在您的立场看。她凭什么要站在您的立场看呢？」
+
+「她凭什么要……」芬妮·伊万诺夫娜重复了一句。接着是长长的一段沉默。
+
+「您要我办的我办到了，」她这位全权大使说着，耸了耸她那双漂亮的肩膀。
+
+===Original===
+
+I stopped playing.
+
+Nikolai Vasilievich came back and we sat down to dinner, and amongst us appeared Vera. I was to understand her presence a little afterwards. The atmosphere was tense. No doubt they had all been discussing the family tangle. No doubt Nikolai Vasilievich and Fanny Ivanovna had been shouting and blackguarding each other as usual. But silence reigned for the moment. It was as if they had all been a little overstrained by this uncanny family burden. Then there was a ring at the bell.
+
+===Chinese===
+
+我停下了琴。
+
+尼古拉·瓦西里耶维奇回来了，我们坐下吃饭，薇拉也在我们中间露了面。她何以在场，我稍过一会儿才明白过来。气氛紧张。不用说，他们方才全在议论这团家务乱麻；也不用说，尼古拉·瓦西里耶维奇和芬妮·伊万诺夫娜照例彼此嚷过、对骂过一场。只是眼下谁都不作声。仿佛他们全叫这桩离奇的家庭重担压得有些心力交瘁。这时门铃响了。
+
+===Original===
+
+It was merely the postman, and the maid brought in a letter for Fanny Ivanovna. So soon as she caught sight of the envelope she got flushed and wildly excited.
+
+“It’s from Germany,” she cried, and something about her flush, about her manner, told us that the letter was a painful reminder of her painful circumstances, rather than a joy. She tore it open, and for some reason the room grew still: all seemed to watch her in perfect silence. And then she fluttered the letter and flushed again, and cried out to Nikolai Vasilievich in a voice of deep sorrow and reproach, as a tear welled up from her eye:
+
+===Chinese===
+
+来的不过是邮差，女仆递进来一封给芬妮·伊万诺夫娜的信。她一望见信封，就涨红了脸，激动得不能自持。
+
+「是德国来的，」她叫道；她那涨红的脸色、她那副神气，都在告诉我们：这封信是她苦痛境遇的一记苦痛的提醒，而非一桩喜事。她撕开信封，不知怎么，屋子里静了下来：大家似乎都一声不响地望着她。随后她把信纸一抖，又涨红了脸，一滴眼泪从眼眶里涌了上来，她用满怀悲哀与责备的声音，朝尼古拉·瓦西里耶维奇喊道：
+
+===Original===
+
+“Listen.﻿ ﻿… ‘Dear Fanny﻿ ﻿… *and Nikolai!*’ *And Nikolai! And Nikolai!*﻿ ﻿… Do you hear: *And Nikolai!*﻿ ﻿…”
+
+===Chinese===
+
+「你听。……『亲爱的芬妮……*还有尼古拉！*』*还有尼古拉！还有尼古拉！*……你听见没有：*还有尼古拉！*……」
+
+===Original===
+
+“Nikolai‑i‑i﻿—” echoed with pathetic insistence. It was a sound that rent the heart. Tears flushed her eyes, sobs choked her throat. And for the moment, at all events, they forgot her clumsy stupidities; they felt only how irreparably they had wronged her.
+
+===Chinese===
+
+「尼古拉——伊——伊——」这一声哀音带着凄切的执拗回荡着。那是一种撕人心肝的声音。泪水涌满了她的眼睛，呜咽哽住了她的喉咙。至少在这一刻，大家把她平素那些笨拙的蠢事都忘掉了；只觉得他们委屈她，实在委屈到了无可挽回的地步。
+
+===Original===
+
+And then, like the announcement of the next act, there was another ring. We heard an unfamiliar voice inquire in the hall if Nikolai Vasilievich was at home. Then the visitor’s card was brought in by the maid.
+
+“No!” said Nikolai Vasilievich, rising very emphatically. “I draw the line there.” And he walked away to his study.
+
+===Chinese===
+
+接着，像下一幕开演前的报幕似的，门铃又响了一声。我们听见门厅里一个陌生的嗓音，打听尼古拉·瓦西里耶维奇在不在家。随后女仆把来客的名片送了进来。
+
+「不行！」尼古拉·瓦西里耶维奇应得斩钉截铁，霍地站起身来。「我划下界线，到此为止。」说罢他径自回书房去了。
+
+===Original===
+
+Fanny Ivanovna, her tragedy forgotten in the excitement of the visit, snatched at the card.
+
+“Eisenstein!” she exclaimed.
+
+“*Och!*” cried the three sisters in disgust.
+
+===Chinese===
+
+芬妮·伊万诺夫娜那出悲剧早叫来客的骚动冲到了脑后，她一把抢过名片。
+
+「爱森斯坦！」她失声道。
+
+「*呸！*」三姐妹嫌恶地齐声叫道。
+
+===Original===
+
+And then, uninvited, unannounced, Eisenstein walked into the dining-room.
+
+He was a tall, flabby man, with prominently Jewish features, and probably good-looking as Jews of that type go.
+
+“Nina,” he said, looking round. “I want to see Nina. I missed seeing her in Moscow.”
+
+===Chinese===
+
+接着，不请自来、未经通报，爱森斯坦径直走进了饭厅。
+
+他是个高个子、肉松皮坠的男人，犹太人的相貌特征十分突出，而就那一类型的犹太人而论，多半还算得上好看。
+
+「尼娜，」他环顾四周，说道。「我要见尼娜。在莫斯科我没能见着她。」
+
+===Original===
+
+“Yes?” Nina said, “I am here.”
+
+Fanny Ivanovna looked at Eisenstein with scrutiny. I think she could feel no real enmity to this man because he had, after all, run away with Nikolai Vasilievich’s wife﻿—to all appearance a necessary preliminary to her own advent into his life. It was quite obvious that Eisenstein was not in the least seeking a tête-à-tête with Nina, but on the contrary, desired to exhibit his overflowing emotions to as large an audience as possible.
+
+===Chinese===
+
+「嗯？」尼娜说，「我在这儿呢。」
+
+芬妮·伊万诺夫娜用审视的目光打量着爱森斯坦。我想她对这个人恨不起来，因为他毕竟拐跑了尼古拉·瓦西里耶维奇的太太——照一切迹象看来，那正是她自己得以走进他的生活的一个必不可少的先决条件。十分明显，爱森斯坦丝毫没有想同尼娜单独密谈的意思；恰恰相反，他巴不得有尽可能多的观众，来观赏他那一腔四溢的感情。
+
+===Original===
+
+“Nina,” he said, halting in the middle of the room. And I remembered that Eisenstein had been an actor in his youth, a conjurer and ventriloquist. “Nina, she mustn’t leave me. You who have such influence over your mother must insist on that.” And sooner than anyone had been prepared for it his body quivered and he wept bitter tears.
+
+===Chinese===
+
+「尼娜，」他说着，在屋子中央站定了。我这才想起，爱森斯坦年轻的时候做过演员，当过魔术师兼口技艺人。「尼娜，她不能丢下我。你对你母亲有那么大的影响，这一点你务必坚持。」而且不等任何人有所准备，他的身子便颤抖起来，淌下了辛酸的眼泪。
+
+===Original===
+
+“Moesei Moeseiech,” Nina said, “you mustn’t cry. That won’t do at all.”
+
+“Monsieur Eisenstein,” intervened Fanny Ivanovna, rising dramatically, “this is my house and I won’t allow it.”
+
+“You leave him alone, Fanny Ivanovna,” said Nina.
+
+===Chinese===
+
+「莫伊谢伊·莫伊谢伊奇（Moesei Moeseiech），」尼娜说，「您可别哭。那可不行。」
+
+「爱森斯坦先生，」芬妮·伊万诺夫娜戏剧性地站起身来插话道，「这是我的家，我可不能容许。」
+
+「您别管他，芬妮·伊万诺夫娜。」尼娜说。
+
+===Original===
+
+“I can’t bear it, Nina,” he said, coming up to her. “Why must she leave me? Haven’t I always been very kind to her, Nina? She says I speculate. But why do I speculate? For *her*, Nina.”
+
+“For her!” cried Nina in bewilderment.
+
+But he misunderstood her intonation.
+
+===Chinese===
+
+「我受不了了，尼娜，」他说着，走到她跟前来。「她为什么非离开我不可？我对她不是一向很好吗，尼娜？她说我搞投机。可我为什么要搞投机？还不是为了*她*，尼娜。」
+
+「为了她！」尼娜茫然叫道。
+
+可他把她的语气会错了意。
+
+===Original===
+
+“Why, of course!”
+
+“With her money, Moesei Moeseiech?”
+
+“My dear child, even if it is her money, what of it? I am still doing it for her, trying to get her more. My heart bleeds for her. She has so little money. Your father in his immoral pursuits of other women has forgotten his own wife.”
+
+===Chinese===
+
+「可不是嘛！」
+
+「拿她的钱搞投机，莫伊谢伊·莫伊谢伊奇？」
+
+「我亲爱的孩子，就算是她的钱，那又何妨？我到底还是为了她，想给她多挣几个。我为她心疼得血都淌出来了。她的钱那么少。你父亲伤风败俗地追别的女人，把自己的太太都忘到脑后去了。」
+
+===Original===
+
+“Moesei Moeseiech, leave us.”
+
+“But why, Nina?”
+
+“You’re﻿ ﻿… hopeless.”
+
+===Chinese===
+
+「莫伊谢伊·莫伊谢伊奇，您离开我们吧。」
+
+「可是为什么呀，尼娜？」
+
+「您……真是没救了。」
+
+===Original===
+
+“Hopeless? And you say that, Nina. Haven’t I always been a good father to you when you came to live with us at Moscow? Haven’t I always been a good father to you? Now, have I not? Nina, Nina! You alone can stop her.”
+
+“I’ve had too many fathers, Moesei Moeseiech, and I am not sure, if not too many mothers.” She paused. But when he opened his mouth to speak, she rose abruptly, turned on her heel and left the room.
+
+Fanny Ivanovna rose a second time.
+
+===Chinese===
+
+「没救了？你竟说出这样的话来，尼娜。你到莫斯科来跟我们同住的那阵子，我不一直是个疼你的好父亲吗？我不一直是你的一个好父亲吗？你说，是不是？尼娜，尼娜！只有你能拦住她。」
+
+「我的父亲太多了，莫伊谢伊·莫伊谢伊奇，而且我说不准，母亲是不是也太多了。」她顿了一顿。可他刚一张嘴要说话，她就猛地站起身，一转身走出了屋子。
+
+芬妮·伊万诺夫娜第二次站起身来。
+
+===Original===
+
+“Monsieur Eisenstein,” she said, “you have upset everybody. I must ask you to leave my house. I cannot have you exhibiting your domestic difficulties in this strange manner before our friends. We all have our sorrows, but we must keep them to ourselves. They are of no interest to others. Please leave us.” Again she must have thought of him as the man who had delivered Nikolai Vasilievich from his wife. She had a kind look for him, but she was a determined lady.
+
+===Chinese===
+
+「爱森斯坦先生，」她说，「您把大家都搅得心绪不宁。我只好请您离开我的家。我不能让您用这种古怪的方式，当着我们朋友的面展览您家里的难处。我们人人都有自己的伤心事，可那得各人自己收着，旁人是不感兴趣的。请您走吧。」她此刻心里一定又把他看作那个把尼古拉·瓦西里耶维奇从他太太手里解救出来的人了。她朝他投去和善的一瞥，可她终究是位说一不二的太太。
+
+===Original===
+
+But for not being put out even by the most determined lady, give me a Russian Jew. Eisenstein looked round and saw Vera in the twilight, mute and hostile, perched up on the armchair in the corner.
+
+“Vera! Vèrochka!” he cried. “You, my daughter﻿—”
+
+===Chinese===
+
+不过，论起连最说一不二的太太也撂不倒的本事，还得数俄国犹太人。爱森斯坦环顾四周，望见了暮色中的薇拉：一声不响，满怀敌意，高高地栖在角落里那把扶手椅上。
+
+「薇拉！薇罗奇卡（Vèrochka）！」他喊道。「你，我的女儿——」
+
+===Original===
+
+“S‑s‑s‑sh!” Fanny Ivanovna hissed like a serpent. “You must not!”
+
+“Must not, why? Why mustn’t I?” he said with that characteristically Jewish intonation. “Why should I be ashamed of my own daughter? You treat me as if I was an outsider and didn’t belong to the family. Why should my daughter be ashamed of me? She *is* my daughter, and you know it, Fanny Ivanovna.”
+
+===Chinese===
+
+「嘘——嘘——嘘——！」芬妮·伊万诺夫娜像蛇似的咝咝喝道。「您不可以这样！」
+
+「不可以，为什么？我为什么不可以？」他用那副典型的犹太腔调说道。「我凭什么要为自己的亲生女儿害臊？你们待我，倒好像我是这家的外人、不算这家里的人似的。我女儿凭什么要为我害臊？她*就是*我的女儿，这您是知道的，芬妮·伊万诺夫娜。」
+
+===Original===
+
+Whether this was a revelation to Vera, or only a confirmation of what she already knew or had perhaps suspected, it was hard to tell. She sat there on her perch, mute, aloof.
+
+===Chinese===
+
+这话在薇拉听来，究竟是一桩闻所未闻的天启呢，还是不过印证了她早已知道、或者也许早已疑心的事，很难说。她照旧栖在那个高踞的位子上，一声不响，冷冷地置身事外。
+
+===Original===
+
+“Now,” said Fanny Ivanovna, coming up to him with indomitable determination, “you must certainly go.” And he left the room, sobbing.
+
+“How horribly he cried,” said Sonia. I followed her out into the drawing-room. When I returned I perceived that Vera was wiping her tear-stained eyes and telling Fanny Ivanovna who had evidently been consoling her:
+
+===Chinese===
+
+「好了，」芬妮·伊万诺夫娜怀着一往无前的决心走上前去，说道，「您这回是非走不可了。」于是他呜咽着走出了屋子。
+
+「他哭得多吓人啊。」索妮娅说。我跟着她出到客厅里去。等我回来，只见薇拉正在抹她那双哭肿了的眼睛，正对着一望便知方才一直在劝慰她的芬妮·伊万诺夫娜诉说着：
+
+===Original===
+
+“And I had hated him so.﻿ ﻿… Oh, I still hate him so﻿ ﻿… so.﻿ ﻿…” She half sobbed again, wiping her tear-stained face with her little handkerchief. And I thought that I could now discover something Jewish about her pretty features.
+
+===Chinese===
+
+「我从前那么恨他。……唉，我如今还是那么恨他……那么恨。……」她又半带呜咽，用她的小手帕抹着泪痕斑斑的脸。而我心想：如今在她那漂亮的眉眼之间，我已能看出几分犹太人的痕迹了。
+
+===Original===
+
+And then there was another bell. It seemed that evening that it was one long succession of bells each carrying in its trail some fresh dramatic revelation, as though we had been privileged to witness some three-act soul-shattering melodrama. It was to be a night of bells and sobs.
+
+===Chinese===
+
+接着门铃又响了。那天晚上仿佛就是一长串的门铃，每一串铃声的后面都拖着什么新鲜的戏剧性揭底，仿佛我们有幸旁观了一出三幕的、摧心裂肝的情节剧。这注定是一个门铃与呜咽交并之夜。
+
+### VIII / 八
+
+===Original===
+
+This time there was a good deal of whispering between the maid on the one hand, and Sonia and Nina and Vera on the other. Then the three sisters vanished into the hall, and there was more whispering. It seemed that the heavy front door had been only half shut and that they had all gone out on to the landing.
+
+About five minutes later they returned to Fanny Ivanovna, purring round her like three pretty kittens, till Fanny Ivanovna became suspicious. Then they grew still, and a mysterious look came on Nina’s face.
+
+“Fanny Ivanovna,” she said.
+
+===Chinese===
+
+这一回，一边是女仆，一边是索妮娅、尼娜和薇拉，两下里交头接耳，嘀咕了好一阵子。随后三姐妹消失在门厅里，又是一阵嘀嘀咕咕。看样子，那扇沉重的大门只关上了一半，她们全都出到楼梯平台上去了。
+
+约莫五分钟后，她们回到芬妮·伊万诺夫娜跟前，像三只漂亮的小猫儿似的围着她打转撒娇，直到芬妮·伊万诺夫娜起了疑心。于是她们安静下来，尼娜的脸上罩上一层神秘的神气。
+
+「芬妮·伊万诺夫娜。」她唤道。
+
+===Original===
+
+“Yes?”
+
+“Will you do something for me, Fanny Ivanovna?”
+
+“I will. You know, Nina, that I will do anything for you, anything﻿—reasonable.”
+
+===Chinese===
+
+「嗯？」
+
+「您肯替我做一件事吗，芬妮·伊万诺夫娜？」
+
+「我肯。你是知道的，尼娜，为你我什么都肯做，什么都肯——只要在理。」
+
+===Original===
+
+“I’m afraid you will think it unreasonable, Fanny Ivanovna.”
+
+“What is it?” said Fanny Ivanovna, for some reason looking round at me, as though I were a party to the conspiracy.
+
+Nina looked at Sonia, and Sonia nodded.
+
+===Chinese===
+
+「只怕您要觉得它不在理了，芬妮·伊万诺夫娜。」
+
+「什么事？」芬妮·伊万诺夫娜说，不知怎的朝我望了一眼，仿佛我也是这桩密谋里的一分子似的。
+
+尼娜看了看索妮娅，索妮娅点了点头。
+
+===Original===
+
+“Mama is outside﻿—on the landing. She wants to see you. Will you see her? Please, Fanny Ivanovna, *please*.”
+
+I understood now why Vera had come back to Petersburg.
+
+“*Please!*” cried Sonia.
+
+===Chinese===
+
+「妈妈就在外头——在楼梯平台上。她想见您。您肯见她吗？求求您，芬妮·伊万诺夫娜，*求求您*。」
+
+我这才明白，薇拉为什么回彼得堡来了。
+
+「*求求您！*」索妮娅叫道。
+
+===Original===
+
+“*Please!*” echoed Vera.
+
+Fanny Ivanovna rose very swiftly, as if by the swiftness of her movement she intended to intercept at the root that which she considered quite inadmissible.
+
+“No!” she said, colouring highly. “No!”
+
+===Chinese===
+
+「*求求您！*」薇拉应声跟着说。
+
+芬妮·伊万诺夫娜极其敏捷地站起身来，仿佛想凭这一站起来的迅疾，把那桩她认为万万行不得的事迎头掐死在根芽里。
+
+「不行！」她说，脸涨得通红。「不行！」
+
+===Original===
+
+“Fanny Ivanovna, *please*!”
+
+“No, Nina, no. It’s out of the question.”
+
+“Oh, Fanny Ivanovna, *please*!” they entreated her. “She is our mother, Fanny Ivanovna. We can’t have our mother waiting on the landing. After all, she’s our mother.”
+
+===Chinese===
+
+「芬妮·伊万诺夫娜，*求求您*！」
+
+「不行，尼娜，不行。这事根本免谈。」
+
+「哦，芬妮·伊万诺夫娜，*求求您*！」她们央告她道。「她是我们的妈妈呀，芬妮·伊万诺夫娜。我们总不能叫自己的妈妈在楼梯平台上干等着。她到底是我们的妈妈呀。」
+
+===Original===
+
+“*After all*,” said Fanny Ivanovna, putting a terrible meaning of her own into these simple words, “*after all* I am the mistress of this house. True, I have been thrown into the mud and trampled on, told I am not wanted, done away with, about to be thrown into the street like a dog, but while I am here I am the mistress of this flat. *After all*, I am!” she cried out, almost in tears.
+
+“Very well, then, I will never speak to you again,” said Nina.
+
+===Chinese===
+
+「*说到底*，」芬妮·伊万诺夫娜说道，往这几个平平常常的字眼里，灌注进一层她自己的、可怕的意思，「*说到底*，我才是这宅子的女主人。诚然，我被人摔进泥里、遭人作践，被人告知用不着我了、一笔勾销了，眼看就要像条狗似的被扔到街上去；可只要我还在这儿一天，我就是这套住宅的女主人。*说到底*，我就是！」她几乎是含着泪喊出来的。
+
+「那好，往后我再也不跟您说话了。」尼娜说。
+
+===Original===
+
+The three sisters again vanished on the landing, and whispers were renewed, and Fanny Ivanovna resumed her needlework, her agile fingers, it seemed to me, moving quicker than was their custom.
+
+“The lapdog﻿ ﻿…” she whispered, turning her face to me. “The German governess.﻿ ﻿… Andrei Andreiech, why should I? Why should I?﻿ ﻿…”
+
+===Chinese===
+
+三姐妹又消失到楼梯平台上去了，窃窃私语声重新响起；芬妮·伊万诺夫娜重新拿起针线活，我觉得她那双灵巧的手指，动得比往常更快了。
+
+「哈巴狗……」她悄声说，把脸转向我。「德国家庭女教师。……安德烈·安德烈伊奇，我何苦呢？我何苦呢？……」
+
+===Original===
+
+When at last the three sisters returned from the landing, such depressing silence descended upon the room that I thought I would do well to follow the example of the two Pàvel Pàvlovichi and go home. There was no one to see me out this time. As I reached the lower steps of the broad winding staircase I heard the faint sound of a woman weeping. Then I could see a dark silhouette between the large glass double-doors leading out into the dim street. It was also dim in the vestibule. As I came nearer I saw that it was Magda Nikolaevna Bursànova.
+
+===Chinese===
+
+等到三姐妹终于从楼梯平台上回来，屋里罩下来一阵那样叫人沮丧的沉默，我盘算着，还是效法那两位帕维尔·帕夫洛维奇的榜样、回家去为妙。这一回可没有人送我出去了。我走到宽阔盘旋的楼梯最下面几级时，听见一个女人低低的哭泣声。随后，我望见通往昏暗街道的那两扇大玻璃门之间，立着一个黑黢黢的身影。前厅里也是昏暗的。我走近了才看清，那是玛格达·尼古拉耶夫娜·布尔萨诺娃。
+
+===Original===
+
+My first impulse was to dash upstairs for a glass of water. But the sobs died away at my approach.
+
+It was still raining heavily.
+
+I raised my hat.
+
+===Chinese===
+
+我的第一个冲动，是飞奔上楼去倒一杯水来。可我脚步一近，呜咽声就止息了。
+
+雨还下得很大。
+
+我举了举帽子。
+
+===Original===
+
+“I have sent the porter for a cab,” she said, wiping her tears hurriedly. “I don’t know if he’ll get one now. It’s raining terribly.”
+
+And as we waited, before I knew where I was, she too began her confession.
+
+===Chinese===
+
+「我已经打发门房去雇马车了，」她说，匆匆抹着眼泪。「这会儿他能不能雇着一辆，我说不准。雨下得太凶了。」
+
+我们等着车的当口，不等我回过神来，她也开始了她的剖白。
+
+===Original===
+
+“You must have heard of me very often,” she said in her gentle, musical voice. She was a very gentle-mannered woman and in her youth she must have been curiously like Nina. She even had, I thought, the sidelong look. “I am sure,” she said, “I shouldn’t like to hear all that you have, no doubt, been told about me.”
+
+Then she added:
+
+===Chinese===
+
+「您一定常常听人说起我，」她用她那轻柔悦耳的嗓音说道。她是个举止极其温柔娴雅的女人，年轻时想必出奇地像尼娜。就连那种斜睨的眼神，我觉着，她也有一份。「我敢说，」她说，「人家毫无疑问已经跟您讲过不少关于我的话，那些话，我可是一句也不愿意听全的。」
+
+接着她又说道：
+
+===Original===
+
+“I know you. Nina has spoken of you. But there is one thing, Andrei﻿—I don’t know your﻿—”
+
+“Andrei Andreiech.”
+
+===Chinese===
+
+「我认得您。尼娜说起过您。不过有一件事，安德烈——我不知道您的——」
+
+「安德烈·安德烈伊奇。」
+
+===Original===
+
+“There is one thing, Andrei Andreiech, that I want to know. Why, why can’t we put our heads together and decide something, help each other, instead of standing on our silly dignities? Heaven knows that we are in a muddle. Heaven knows that we have all of us sinned in our own small way, Andrei Andreiech. I came. I wanted to see her, to arrange things, to have it all out. I want to marry and leave them. I want Nikolai to give me a divorce. Then I will leave them alone. They can all do just as they please. I bear no one any malice.
+
+===Chinese===
+
+「有一件事，安德烈·安德烈伊奇，我想弄明白。为什么，为什么我们就不能凑在一起把事情定下来、彼此帮衬一把，反倒要死守着我们各自那点蠢透了的体面呢？天知道我们已经是怎样的一团乱麻。天知道我们每一个人都是照着自己那小小的路数造过孽的，安德烈·安德烈伊奇。我来了。我想见见她，把事情安排安排，把一切都摊开来做个了断。我要嫁人，要离开他们。我要尼古拉给我一纸离婚。往后我就不再搅扰他们。他们爱怎么办就怎么办。我对谁也不怀怨怼。
+
+===Original===
+
+“I came, and I was not admitted.﻿ ﻿… Into my own house, my own flat. It was my flat, Andrei Andreiech. I chose it. I bought the things and arranged them. There isn’t a single thing in here that wasn’t mine. When all is said and done, they are *my* children, Andrei Andreiech. And I have to wait outside like some low hawker﻿—a tatarin﻿—on the landing﻿ ﻿… not admitted.﻿ ﻿…” She was about to sob again, but then thought better of it and replaced her handkerchief.
+
+===Chinese===
+
+「我来了，人家却不放我进去。……进我自己的家、我自己的住宅。这宅子原是我的，安德烈·安德烈伊奇。是我挑中的。东西是我买的、是我布置的。这里头没有一样东西原本不是我的。归根到底，他们是我*自己*的孩子，安德烈·安德烈伊奇。而我却得像个下三烂的货郎——一个鞑靼小贩（tatarin）——在外头楼梯平台上干等……不让进。……」眼看又要啜泣起来，她转念一想还是忍住了，把手帕收了回去。
+
+===Original===
+
+“But, Andrei Andreiech, to send my own daughter to me to Moscow as a kind of emissary to ask me on no account to grant Nikolai Vasilievich a divorce, so that he should be unable to marry again﻿—I call that low, low.﻿ ﻿… All this time she has wanted a divorce﻿—reproached me, in fact, for standing in the way. What has it to do with me? If Nikolai really *wanted* a divorce, how could I have prevented him from getting it?”
+
+===Chinese===
+
+「可是，安德烈·安德烈伊奇，打发我自己的女儿上莫斯科我这里来，当个说客似的，央求我千万别准尼古拉·瓦西里耶维奇离婚，好叫他从此不能再娶——这个我可得说，下作，太下作了。……这些时候，一心要离婚的分明是她——反倒怪我从中作梗来着。这关我什么事？倘若尼古拉当真*想要*离婚，我又怎么拦得住他到手呢？」
+
+===Original===
+
+“He would lose the children,” I explained.
+
+“Why should he lose the children?” she asked.
+
+===Chinese===
+
+「那样他就会失去孩子们，」我解释道。
+
+「他为什么会失去孩子们？」她问。
+
+===Original===
+
+“It’s the Russian law.”
+
+Magda Nikolaevna laughed. “Are you a law student?”
+
+“No.”
+
+===Chinese===
+
+「俄国的法律就是如此。」
+
+玛格达·尼古拉耶夫娜笑了。「您是学法律的学生吗？」
+
+「不是。」
+
+===Original===
+
+“I thought not.”
+
+“Why?”
+
+She laughed again. She had, I noticed, a very wicked laugh.
+
+===Chinese===
+
+「我就猜不是。」
+
+「为什么这么猜？」
+
+她又笑了。我注意到，她笑起来，笑得非常刻毒。
+
+===Original===
+
+“Andrei Andreiech, you are very, very young, and believe everything you hear. If I am in the wrong and he is in the right, is it likely, I ask you, that under any conceivable law Nikolai should lose the children? It is the one who is in the wrong that loses the children. If Nikolai does not want a divorce because he does not want to lose the children, he knows that he is in the wrong.”
+
+===Chinese===
+
+「安德烈·安德烈伊奇，您非常、非常年轻，人家说什么您信什么。倘若错的是我、对的是他，我问您，无论哪一部想得出来的法律底下，尼古拉会失去孩子们吗？失去孩子的，是理亏的那一方。倘若尼古拉不肯离婚是因为不肯失去孩子们，那他心里就有数：理亏的是他。」
+
+===Original===
+
+“So you think that is the reason he doesn’t want a divorce?” I said, and then added, “Of course I knew that.”
+
+“Ah, but you didn’t know *why* he would lose the children by a divorce. If you are logical you must admit that it is so. It’s either so, or﻿—”
+
+“Or?”
+
+===Chinese===
+
+「照您这么说，他不肯离婚，为的就是这个了？」我说，跟着又补上一句，「这个我本来就知道。」
+
+「啊，可是他*为什么*一离婚就会失去孩子们，这个您就不知道了。您要是讲逻辑，就必定得承认是这样。要么是这样，要么——」
+
+「要么什么？」
+
+===Original===
+
+“Or Nikolai simply did not want a divorce.”
+
+“Why?”
+
+“Perhaps he didn’t want it.” She shrugged her shoulders and laughed wickedly. “You see, you can’t have it both ways. Either he didn’t want a divorce because he didn’t want to lose the children, in which case he obviously admits that he is in the wrong. Or,” she laughed wickedly, “he merely says so to Fanny Ivanovna, who is stupid and knows no better, because he does not want a divorce﻿ ﻿… so as not to marry her.”
+
+===Chinese===
+
+「要么，尼古拉压根儿就不想要离婚。」
+
+「为什么呢？」
+
+「也许他就是不想要呗。」她耸了耸肩膀，刻毒地笑了笑。「您瞧，这两样您不能兼得。要么他不肯离婚是因为不肯失去孩子们——那样的话，他分明就是自认理亏了。要么，」她又刻毒地笑了笑，「他这话不过是说给芬妮·伊万诺夫娜听的——她人蠢，又不明底细——因为他不想要离婚……为的是不娶她。」
+
+===Original===
+
+“But he does want a divorce,” I said.
+
+“*Now*,” said Magda Nikolaevna. “I suppose you know why he wants it now?”
+
+I nodded, and she nodded in answer﻿—I thought rather significantly. I remembered that it had always been her wish to read for the Bar, but her own life had been too busy and complicated by legal proceedings to admit of the leisure necessary for the pursuit of her hobby.
+
+===Chinese===
+
+「可他如今是想要离婚的呀，」我说。
+
+「*如今*，」玛格达·尼古拉耶夫娜说。「我猜，他为什么如今想要了，您是知道的吧？」
+
+我点了点头，她也点头作答——我觉得那一点头意味颇深。我记得，攻读出庭律师（the Bar）资格素来是她的心愿，只是她自己的生活太忙，又被种种诉讼搅得太乱，容不下研习这桩雅好所必需的闲工夫。
+
+===Original===
+
+“You know only half the story, young man,” she said. “You know, for instance, that I ran away with Eisenstein. But you don’t know *why* I ran away with Eisenstein.”
+
+“I am sure I don’t want to,” I said, “if that is not being very rude.”
+
+“Half-truths are more dangerous than lies,” said she. Here the porter returned with a cab.
+
+===Chinese===
+
+「这桩事您只知道一半，年轻人，」她说。「比如说，您知道我跟爱森斯坦私奔了。可您不知道我*为什么*跟爱森斯坦私奔。」
+
+「我敢说我不想知道，」我说，「倘若这话不算太失礼的话。」
+
+「半真的话比谎话更危险。」她说。这时门房领着一辆马车回来了。
+
+===Original===
+
+She searched in her little bag for a coin, but I anticipated her.
+
+“But you must,” she said. And dragging me after her under the raised hood of the cab and seated therein comfortably she was about to begin a long story, but suddenly checked herself.
+
+===Chinese===
+
+她往她那只小手袋里摸索一枚硬币，却被我抢先付了。
+
+「可您一定得听。」她说。说着她把我拽在身后，钻到马车支起的车篷底下，两人舒舒服服坐定，正要开始讲一个长长的故事，却突然刹住了话头。
+
+===Original===
+
+“It’s rather absurd,” she said and then laughed softly, which for the moment made her seem to me again curiously like Nina, “that I should be telling you why I ran away *with* Eisenstein at a time when I ought to be telling you why I have just run away *from* him.
+
+===Chinese===
+
+「说来也真有点荒唐，」她说，随即轻声笑了——那一笑使她一时之间在我看来又出奇地像尼娜——「我本该在这个时候告诉您，我刚刚为什么*从*爱森斯坦身边跑掉，却在这儿告诉您我当年为什么*跟*爱森斯坦跑了。
+
+===Original===
+
+“I am going to marry,” she said.
+
+“Yes?”
+
+“An Austrian, Cecedek. Do you know him?”
+
+===Chinese===
+
+「我要结婚了。」她说。
+
+「哦？」
+
+「一个奥地利人，塞塞德克。您认识他吗？」
+
+===Original===
+
+“No.”
+
+“Andrei Andreiech,” she said suddenly, as we sat under the dripping roof, bouncing softly over the cobblestones, “why don’t you go in for law? It’s so interesting.”
+
+And glad of a change of subject I told her why I did not propose to read law. But as we turned on to the Liteiny and began ascending the convex bridge, she bent eagerly towards me and told me in great detail why she had run away with Eisenstein and why she was now running away from him.
+
+===Chinese===
+
+「不认识。」
+
+「安德烈·安德烈伊奇，」她突然说。这时我们正坐在滴滴答答漏着水的车篷底下，车身在鹅卵石路面上轻轻颠簸。「您怎么不去钻研法律呢？有意思极了。」
+
+我巴不得换换话题，便对她说了说我为什么不打算学法律。可是等我们拐上利捷伊尼大街（the Liteiny），开始爬那座拱起的桥时，她早已急切地把身子凑过来，对我细细讲了个详详细细：她当年为什么跟爱森斯坦私奔，如今又为什么从他身边逃出来。
+
+### IX / 九
+
+===Original===
+
+It was a day, I remember, of a peculiar warmth and fragrance, when you could feel that winter has become spring. I was strolling down the Nevski, and upon the wide, lighted splendour of this queen of streets I ran into Nikolai Vasilievich, with a pretty flapper on his arm.
+
+===Chinese===
+
+我记得，那是一个格外温暖、格外芬芳的日子，你能觉出冬天已经变成了春天。我正沿着涅夫斯基大街信步走着，在这条众街之后宽阔明丽的盛景之中，迎面撞见了尼古拉·瓦西里耶维奇，胳膊上挎着一位漂亮的摩登少女（flapper）。
+
+===Original===
+
+“Andrei Andreiech!”
+
+“Nikolai Vasilievich!”
+
+And we shook hands warmly.
+
+===Chinese===
+
+「安德烈·安德烈伊奇！」
+
+「尼古拉·瓦西里耶维奇！」
+
+我们热烈地握了握手。
+
+===Original===
+
+“May I introduce﻿—?”
+
+And I was introduced.
+
+===Chinese===
+
+「容我引见——？」
+
+于是我被引见了一番。
+
+===Original===
+
+I could hardly recognize him. His careworn look seemed to have deserted him in his dissipation, as if ashamed to accompany him thither. He seemed ten years younger in her presence. He was smarter, bore himself better, seemed actually taller, bigger.﻿ ﻿… Oh, was it at all the same Nikolai Vasilievich who wrangled so furiously with Fanny Ivanovna? This Nikolai Vasilievich was as happy as a schoolboy. But before we had walked ten yards Nikolai Vasilievich was already expatiating on his unhappy family affairs. “Well, well!” he sighed. He rather liked to sigh over his sins; indeed it appeared that his distressing family burdens formed the sole subject of his conversation with this engaging flapper.
+
+===Chinese===
+
+我几乎认不得他了。他那副愁容仿佛在他纵情作乐的时候撇下他跑掉了，像是羞于陪他到那种地方去似的。有她在身旁，他仿佛年轻了十岁。他穿戴得更俏了，举止更轩昂了，人似乎当真更高、更魁伟了。……哦，这还是那个同芬妮·伊万诺夫娜吵得昏天黑地的尼古拉·瓦西里耶维奇吗？眼前这位尼古拉·瓦西里耶维奇，快活得像个学童。可是我们走了还不到十码，尼古拉·瓦西里耶维奇已经放开话头，大谈特谈起他那不幸的家务事来。「唉，唉！」他叹道。他倒顶喜欢为自己的罪孽叹气；而且，看来他那愁煞人的家庭重担，正是他同这位动人的摩登少女谈话的唯一题目。
+
+===Original===
+
+“I keep telling Nikolai,” said Zina, “ ‘don’t marry me, don’t. It is superfluous. I love you so much that I am perfectly prepared to live with you﻿ ﻿… just to show you how I really love you.’ What is marriage? A piece of paper. It’s absurd. It means nothing. What do *we* care? What do I care? I have been reading Verbitskaya’s *Springs of Happiness*. She seems to agree with me.”
+
+===Chinese===
+
+「我一味对尼古拉说，」季娜说，「『别娶我，千万别娶。那是多此一举。我爱你爱到这般地步，完全情愿就这么同你过……正好表明我是怎样真心爱你。』婚姻算得了什么？一张纸罢了。荒唐得很。它什么意思也没有。*我们*在乎什么？我又在乎什么？我近来正在读韦尔比茨卡娅（Verbitskaya）的《幸福的源泉》。她似乎同我所见略同。」
+
+===Original===
+
+“No,” said her noble lover, “I wouldn’t think of taking advantage of your innocence. Verbitskaya is a fool. It would break your people’s hearts.”
+
+“You are breaking your own people’s hearts, Nikolai Vasilievich,” I ventured.
+
+===Chinese===
+
+「不，」她那位高贵的情人说，「我万万不肯趁你天真无知来占你的便宜。韦尔比茨卡娅是个傻瓜。那会叫你家里人心碎的。」
+
+「可您正在叫您自己家里的人心碎呢，尼古拉·瓦西里耶维奇，」我斗胆插了一句。
+
+===Original===
+
+“Exactly,” rejoined Nick. (He hardly looked old enough to warrant the dignity of “Nikolai Vasilievich.”) “I have broken enough hearts. I don’t want to break any more. I’ve had enough of this heartbreaking business, I can tell you. It is enough to break your own.”
+
+===Chinese===
+
+「正是，」尼古拉应道。（他那副容貌还嫌年轻，当不起「尼古拉·瓦西里耶维奇」这份庄重。）「我伤过的心尽够了。我再也不想伤人心了。这伤心的营生，告诉你说，我算干够了。到头来伤碎自己的一颗，就尽够受的。」
+
+===Original===
+
+“Your Oscar Wilde,” Zina turned to me, “said that hearts were made to be broken.”
+
+“He also said,” I retorted, “that ‘We all kill the thing we love,’ and, in fact, a few other expensive things of that sort. But it is no reason, I assure you, why you should break anybody’s heart.”
+
+===Chinese===
+
+「您那位奥斯卡·王尔德（Oscar Wilde），」季娜转向我，「就说过，人心生来原就是给人碎的。」
+
+「他还说过，」我回敬道，「『我们个个都杀死自己所爱的东西』，而且，老实说，还说过诸如此类另外几句代价高昂的妙语。可我向您担保，这并不能成为您去伤任何人心的理由。」
+
+===Original===
+
+“Exactly,” said Nicholas. “You think it very jolly to live together without being married, don’t you? But you just ask Fanny Ivanovna how she feels about it. No, my child, your Oscar Wilde is a fool.”
+
+===Chinese===
+
+「正是，」尼古拉说。「你觉得不结婚就这么同居着顶有趣，是不是？可你去问问芬妮·伊万诺夫娜，她听了心里是什么滋味。不行，我的孩子，你那位奥斯卡·王尔德是个傻瓜。」
+
+===Original===
+
+Quite automatically we turned into a cinema, the Parisiana in the Nevski, and witnessed the sort of stuff to which an uncomplaining public is still being treated every day and night all over the globe. When Nicholas left the box to get some chocolates Zina put her white-gloved hand on my arm. “I know,” she said, “Nikolai is being made to appear a blackguard by people who misunderstand his complex personality, but I am ready to give my life for him, Andrei Andreiech. Oh, you have no idea what a thoroughly good man he is when he is away from all those petty worries, those mean jealousies, those paltry domestic squabbles, those innumerable families all hanging round his neck, and he, alone, standing up against those legions, yes, *legions* of relatives and dependents and hangers-on. Oh, don’t laugh. I’m not excepting my own people. Oh, no! I am indeed ashamed, Andrei Andreiech, that it should be so. I had a dream last night. Shall I tell you what it was? It was Nikolai standing high upon a mountain peak, seeking to escape towards light and freedom and finding that he could not, because he was linked to the past. He tried to break the chains, but the past held him, clung to him, a monster with a thousand arms, like that picture in Gogol’s ‘Terrible Vengeance.’ He found the past too strong for him.
+
+===Chinese===
+
+我们几乎是身不由己地拐进了一家电影院——涅夫斯基大街上的帕里西亚纳电影院（Parisiana）——领教了那一路货色：全世界毫无怨言的公众，至今还日日夜夜受着这份款待。尼古拉离座去买巧克力的时候，季娜把她那只戴白手套的手搭在我的胳膊上。「我知道，」她说，「人家不了解尼古拉复杂的品性，硬要把他编排成一个恶棍；可我情愿为他舍出性命，安德烈·安德烈伊奇。唉，他一旦脱开那一切琐碎的烦扰、那一切刻薄的妒忌、那一切鸡零狗碎的家庭口角、脱开那一家又一家数也数不清、全都吊在他脖子上的人家，是个多么彻头彻尾的好人——您根本想象不到。而他孤身一个，挺身抵挡着那一支支大军，是的，亲戚、食客、帮闲们的*大军*。哦，您别笑。我并没有把我自己家里的人摘出去。哦，没有！事情竟然闹到这般地步，我实在羞愧，安德烈·安德烈伊奇。昨儿夜里我做了一个梦。要不要讲给您听？我梦见尼古拉高高站在一座山峰顶上，想要奔向光明和自由，却发现奔不出去，因为他同过去锁在一起。他竭力挣断锁链，可过去揪住他不放，缠住他，像一头长着一千条胳膊的怪物，正如果戈理（Gogol）那篇《可怕的复仇》里那幅画上画的。他发现过去太强大，他敌不过。
+
+===Original===
+
+“Why can’t he break with the past? Why should the past always hold him? Why should he always bear the burden of these families? Andrei Andreiech! he hasn’t *lived* yet. For was that life? I want to help him, make him happy, rid him of these petty worries, these mean intrigues. I want to help, to help, to help. But how can I help?﻿ ﻿… I thought, all night I thought out solutions, and then I came to what seemed to me the one reasonable, the only just solution. I proposed that we should commit suicide together. But, Andrei Andreiech, he doesn’t seem to be very keen on it. Poor boy, with all these ugly worries he is becoming horribly materialistic.”
+
+===Chinese===
+
+「他为什么不能同过去一刀两断？过去凭什么总揪住他不放？他凭什么总担着这些家庭的担子？安德烈·安德烈伊奇！他还*不曾生活过*呢。因为那也算生活？我要帮他，叫他幸福，叫他解脱这些琐碎的烦扰、这些下作的钩心斗角。我要帮，要帮，要帮他。可我怎么帮呢？……我想了整整一夜，想出种种办法，末了得出了一个在我看来唯一合理、唯一正当的办法。我提议我们两个一同自杀。可是，安德烈·安德烈伊奇，他好像不怎么起劲。可怜的孩子，叫这些丑恶的烦心事缠着，他变得可怕地讲起实际来了。」
+
+===Original===
+
+They took me that evening to see Zina’s people. They lived across the river, over on the Petersburg side, a very large family in a small flat. There were innumerable aunts and uncles, sisters-in-law, second cousins, and suchlike relatives, and of course a collection of giggling flappers practising the piano; two ancient grandfathers﻿—the oldest thing in veterans﻿—who had outlived their welcome, whose deaths, in fact, were looked forward to with undisguised impatience and freely discussed at meals; and a middle-aged doctor, his own health no better for his profession, with only a poor practice to support that swarm; and Nikolai Vasilievich, the mine-owner, standing behind them all like a benediction.
+
+===Chinese===
+
+当天晚上他们带我去看季娜家里的人。他们住在河对岸、彼得堡区那边，一大家子人挤在一套小公寓里。姑母舅父、婶娘嫂子、隔房表亲，以及诸如此类的亲戚，多得不计其数；当然还有一群叽叽格格练着钢琴的摩登少女；两位年迈的老祖父——老翁中的老翁——早已活过了受人欢迎的年头，说实在的，全家都在毫不掩饰地、急不可耐地巴望他们死，还在饭桌上放开来议论；又有一位中年的医生，行医于他自己的健康毫无补益，只靠一点可怜的生意养活那一大窝子人；再加上矿主尼古拉·瓦西里耶维奇，立在他们全体背后，宛如一尊赐福的神像。
+
+===Original===
+
+In addition there was Uncle Kostia, who, from what I could see, was living on the resources of his younger brother, Zina’s father. Uncle Kostia was a writer. Yet, though he had attained middle age, Uncle Kostia had never published a line. His two departments were history and philosophy, and everyone in the family had the greatest respect for Uncle Kostia and thought him very clever. Later I had occasion to observe Uncle Kostia at closer range. He would wake up extremely late and would then sit for hours on his bed, thinking. He did not communicate his thoughts to anybody else; but all the members of the family took it for granted that Uncle Kostia was very clever. Uncle Kostia rarely dressed and rarely washed. When at length he parted with his bed he would stroll about through all the rooms in his dressing-gown, and think. No one spoke to him because, for one thing, all were frightened of displaying their ignorance in conversation, for Uncle Kostia was very clever, and also, I think, because they were loth to interrupt the flow of Uncle Kostia’s thoughts. At length he would settle down at a writing-table near the window in his brother’s study, and then for a long time Uncle Kostia would rub his eyes. In a languid manner he would dip his pen into ink and his hand would proceed to sketch diagrams and flowers on the margin of his foolscap, and Uncle Kostia would stare long at the window. Perhaps a buzzing fly endeavouring to find an exit would arrest his flow of thoughts, or would promote them﻿—who knows?﻿—but Uncle Kostia would grow very still: and one by one the members of the family would leave the room on tiptoe, and the last one out would shut the door behind him noiselessly. For Uncle Kostia was writing. What he wrote no one knew; he had never breathed a word about it to anyone. All we knew was that Uncle Kostia was very clever. From what I could make out no one had ever seen a line of his writing. But that he thought a great deal there was no question. His life was spent in contemplation. But what it was he contemplated, equally no one knew.
+
+===Chinese===
+
+此外还有科斯佳叔叔。据我看，他是靠他弟弟——季娜的父亲——的资财过活的。科斯佳叔叔是个作家。然而，虽说早已届中年，科斯佳叔叔却从来不曾发表过一行文字。他治的两门学问是历史和哲学，家里的人个个对科斯佳叔叔怀有莫大的敬意，都觉得他非常聪明。后来我有机会就近观察科斯佳叔叔。他醒得极晚，醒来之后便在床上一坐几个钟头，思索。他的思想从不传达给任何人；可是全家上下都视作当然：科斯佳叔叔非常聪明。科斯佳叔叔难得穿衣裳，也难得洗脸。到他终于同床铺分了手，便披着晨衣挨个儿房间踱步，思索。没有人同他讲话，一来是因为人人都怕在谈话里显出自己的无知——因为科斯佳叔叔非常聪明；二来，我想，也因为他们不忍打断科斯佳叔叔思想的长流。末了，他会在他弟弟书房里临窗的那张写字台前落座，跟着便是长长一段揉眼睛的工夫。他懒洋洋地把笔尖蘸进墨水，那只手便动手在大页稿纸的边白上勾画起几何图样和花朵，而科斯佳叔叔便久久地凝视着窗外。也许一只嗡嗡营营、竭力想寻着出路的苍蝇会截断他的思潮，也许反倒会推它一把——谁知道呢？——不过科斯佳叔叔会变得非常安静：于是家里的人便一个个踮着脚尖退出屋去，最后出去的那位再把门无声无息地带上。因为科斯佳叔叔正在写作。他写的是什么，谁也不知道；他从来不曾对任何人吐露过半个字。我们只知道科斯佳叔叔非常聪明。据我所知，从来没有人见过他写下的一行字。可是他想得极多，这是毫无疑义的。他的一生就消磨在沉思冥想里。至于他沉思的究竟是什么，也同样无人知晓。
+
+===Original===
+
+Such was the family to which Nikolai Vasilievich extended his protectorate.
+
+“He is such a really good man,” confided Zina’s mother, a grey-haired, God-fearing old lady. “And to be pursued by those two wicked women both bent on making his life miserable, these cold and heartless daughters who laugh at him﻿ ﻿… their own father! Andrei Andreiech, our lives are muddled up enough, God forgive us, and none of us knows where he is or how he stands or what he is about; but there are things that in our hearts we know we mustn’t do. And for his own daughters to go spying on their father, God forgive me, is the very limit. Just think of it, Andrei Andreiech, just think of it! Last Sunday, Zina tells me, she was about to meet Nikolai in the Summer Garden, and﻿—can you imagine it?﻿—his two daughters﻿—I forget which two﻿—with that Baron of theirs, followed them, pursued them wherever they went, giggling all the while as loud as they could, giggling.﻿ ﻿… Nikolai and Zina were finally compelled to board a tramcar to escape their pursuit. He wept when he came to me, Andrei Andreiech, and I have never seen Nikolai weep before. He said he hadn’t thought it possible of his daughters, Andrei Andreiech.”
+
+===Chinese===
+
+尼古拉·瓦西里耶维奇庇护所及的，便是这么一大家子。
+
+「他真真是个好人，」季娜的母亲私下对我说。她是位头发花白、敬畏上帝的老太太。「可他又受着那两个狠毒女人的追逼，两个都一门心思要磨得他日子难过；还有那些冷酷无情、没心肝的女儿，讥笑他……讥笑她们自己的父亲！安德烈·安德烈伊奇，我们的日子已经够乱了，上帝饶恕我们，我们谁也不知道自己在哪儿、站得怎么样、干的什么名堂；可有些事情，我们心里明白是千万做不得的。亲生女儿居然去盯自己父亲的梢，上帝饶恕我，这真是登峰造极、欺人太甚了。您想想吧，安德烈·安德烈伊奇，您想想吧！上个礼拜天，季娜告诉我，她正要上夏园（Summer Garden）去同尼古拉会面，可是——您想得到吗？——他的两个女儿——我忘了是哪两个——带着她们家那位男爵，跟定了他们，他们走到哪儿就追到哪儿，一路放开嗓门叽叽格格地笑，笑个没完。……尼古拉和季娜末了不得不跳上一辆电车，才算逃脱了她们的追赶。他到我这儿来的时候哭了，安德烈·安德烈伊奇，我从来没有见尼古拉哭过。他说，他万万想不到自己的女儿竟做得出这种事来，安德烈·安德烈伊奇。」
+
+===Original===
+
+After a somewhat sketchy dinner we all decided to go to the Saburov Theatre to see a new play. We proceeded accordingly in seven cabs and settled down in five boxes.
+
+About halfway through the first act I perceived Nikolai give a start and then grow pale. I followed his gaze and then looked straight before me. In a box almost opposite our own sat Fanny Ivanovna, Sonia, Nina, Vera, Kniaz, and Baron Wunderhausen. For some absurd reason I, too, felt guilty and uncomfortable to the last degree, almost as if I had been caught red-handed in some disreputable act. Whether the silly play bored them and they were, like us, disgusted with the characteristic utterances of some well-to-do ex-student in the play holding forth on the disillusionment of life, or whether the sight of the prodigal Nicholas in his congenial surroundings was too much for Fanny Ivanovna; but they all left the theatre before the curtain fell on act two.
+
+===Chinese===
+
+一顿颇为潦草的晚饭之后，大家决定上萨布罗夫剧院去看一出新戏。于是我们一行分乘七辆马车前往，在五个包厢里坐定。
+
+第一幕演到一半光景，我看见尼古拉猛地一惊，随即脸色发白。我顺着他的目光望去，又直直地朝前面看去。在几乎正对我们包厢的一个包厢里，坐着芬妮·伊万诺夫娜、索妮娅、尼娜、薇拉、公爵，还有温德豪森男爵。不知出于什么荒唐的道理，连我也觉得内疚、浑身不自在到了极点，几乎像是干什么不体面的勾当叫人当场拿住了似的。究竟是因为那出傻戏叫他们厌烦了，他们也同我们一样，听腻了戏里那个殷实人家的前大学生大放厥词、侈谈人生幻灭的高论；还是浪子尼古拉置身于这般如鱼得水的环境里，那副光景叫芬妮·伊万诺夫娜实在受不住——总之，第二幕落幕之前，他们就全都离开戏园子了。
+
+===Original===
+
+Nikolai Vasilievich seemed unusually morose as we drove home that night through the deserted streets of Petersburg. “The most perplexing thing about it all, Andrei Andreiech,” said he, “is﻿ ﻿… well, it’s like that fable of Krilov.” And he quoted the fable with that curious pride that Russians usually take in Krilov’s un-Russian (I think British) common sense, as he instanced the case of the load pulled jointly by the swan, the crab and the pike in their several characteristically individual directions with the distressing result﻿—the moral!﻿—that the load, the fabulist tells us, is today exactly where it was before they had started on their expedition. The paradox of Nikolai’s position was that he had fled from his many family responsibilities to this engaging flapper precisely because of the intolerable burden of so many responsibilities﻿—and had incurred additional ones.
+
+===Chinese===
+
+那天夜里我们驱车回家，穿过彼得堡行人绝迹的街道，尼古拉·瓦西里耶维奇显得异乎寻常地郁郁寡欢。「这一切里头最叫人摸不着头脑的一点，安德烈·安德烈伊奇，」他说，「是……唉，就像克雷洛夫（Krilov）的那篇寓言。」于是他引用了那则寓言，带着俄国人通常引克雷洛夫时那种古怪的自豪——为克雷洛夫那种非俄国式的（我看是英国式的）常识自豪——他举的例子是：天鹅、螃蟹和梭鱼各朝各人独特的方向合力去拉一辆货车，结果令人痛心——教训就在这儿！——寓言家告诉我们，那辆货车至今还恰恰停在它们出发之前的老地方上。尼古拉处境的悖论在于：正是因为担子多得不堪忍受，他才从那一大堆家庭责任底下逃到这位动人的摩登少女这里来——结果却又添上了新的责任。
+
+### X / 十
+
+===Original===
+Now when I ask myself how I could have so hopelessly misgauged the situation, I find it difficult to give a clear account of it. I had wanted to help, to be a friend to all those helpless, charming and kindhearted people.﻿ ﻿… Anyhow, it was my first experience of “intervention.”
+That night I lay awake in bed, planning how I could straighten out the tangle. Was it not, I pondered, up to me, their mutual confidant, to see that these childish, fascinating people did not destroy each other’s lives in their muddle-headedness and inertia? The older people had all blundered. Nina had been on a mission to Moscow, and Nina had failed. They would trust me, I said, to act for the best. And was it not a worthy task to save these helpless creatures from so much misery and anguish? Well, of course it was. Suddenly I felt violently enthusiastic. I felt so violently enthusiastic that I jumped out of bed. I paced the floor that midnight hour, thinking with a Napoleonic concentration.
+
+===Chinese===
+如今再扪心自问，当时怎么竟把局势估量得那样无可救药地离谱，我发觉很难说出个所以然来。我原是想帮忙的，想做所有那些无依无靠、又迷人又厚道的人们的朋友。……总之，这是我对「干涉」的头一回亲身体验。
+当夜我躺在床上睡不着，盘算着怎样把这团乱麻捋出个头绪。我思忖：我是他们两下里共同的知心人，难道不该由我来照管着，别让这些孩子气的、迷人的家伙在浑噩和惰性里彼此把一生毁掉么？长辈们全都失策了。尼娜奉命去过莫斯科，尼娜败下了阵。他们准会放心让我尽力而为的，我说。把这群无依无靠的生灵从这么多苦难和伤痛里搭救出来，这难道不是一桩有价值的使命么？那当然是。我陡然间热心大发，发到这般猛烈，竟从床上一跃而起。半夜时分，我在地板上踱来踱去，怀着拿破仑式的专注思索着。
+
+===Original===
+I felt, as my thoughts ran ahead of me, that the dramatis personae of this human drama was much too long to enable me to assign successfully to each character the part he was to play in his colleagues’ lives. I switched on the light over my writing-table and began to write. I wrote down their names in two columns. Then I perceived that the two columns did not serve my purpose; so I drew arrows and circles round the names and endeavoured to arrange them in sets and groups according to my own ideas as to how they should be mated. I began by mating Nina with myself. This was easy enough: it was obvious. I consented to make Baron Wunderhausen a present of Sonia. That was done. Obviously Kniaz would have to go on living on Nikolai Vasilievich till some employment could be found for him. I should have to go into this question later; examine the shares, see what possibilities they had of ever going up, and so on. Now so much was settled. Of course, Magda Nikolaevna must have her divorce. No useful purpose would be served by putting spokes in her wheel, by hindering her in her praiseworthy intention to marry Cecedek, that Austrian fellow, who was extraordinarily wealthy. They wanted all the money they could get. But the condition of this concession should be that Cecedek must agree to share the brunt of supporting the multitudinous families, dependents and hangers-on with Nikolai Vasilievich until such time at least as something more definite could be known about the mines. It might be advisable to sell the mines and repurchase the mortgaged house in the Mohovaya. But that was a detail that could be settled later. I felt that I was getting on marvellously.
+
+===Chinese===
+我感到——思绪已经跑到我前头去了——这出人间戏剧的登场人物表实在太长，要给每个角色顺利派定他该在其余诸人生活里扮演的角色，实在办不到。我拧亮写字台上方的灯，动起笔来。我把他们的名字写成两栏。随即发觉两栏不济于事；于是我又在名字周围画起箭头和圆圈，按照我自己关于谁该配谁的主张，设法把他们编排成一对对、一组组。头一件，我把尼娜配给我自己。这一手容易得很：明摆着的事。我慨然俯允，把索妮娅当作一份礼物送给温德豪森男爵。这一桩就此办妥。公爵呢，明摆着只好继续挂在尼古拉·瓦西里耶维奇身上过活，等替他寻得什么差事再说。这个问题我往后还须细究：审察审察股票，看看它们究竟有没有上涨的希望，等等。好，这许多就算定当了。当然，玛格达·尼古拉耶夫娜的婚是非离不可的。往她的车轮里插橛子、阻挠她嫁塞塞德克——那个阔得惊人的奥地利家伙——的可嘉宏愿，不会有任何有益的收效。他们要钱，能到手多少要多少。但这项特许得有一个条件：塞塞德克必须同意同尼古拉·瓦西里耶维奇分担供养那一大家子亲族、食客和依附者的重担，至少要捱到矿上的情形能有几分确切消息为止。把矿卖掉、赎回莫霍瓦亚街那所抵押出去的宅子，或许也是可取之道。不过这是细节，尽可往后再定。我觉得自己进展得漂亮极了。
+
+===Original===
+Now that Nicholas and Magda were divorced (I could not help calling them by their diminutives, for I felt so much older and wiser than they, having taken them in hand), Nicholas must be prevailed upon to marry Fanny. This step would do much to relieve the tension and prevent bad blood between the two. It would secure Fanny’s prestige in her own eyes and would consolidate her position in regard to her people in Germany. Now, Fanny having been granted this very liberal concession, which after all was nothing short of her one real great ambition in life, she on her part should not be allowed to impede Zina’s passionate desire to live with Nicholas: a gratification, as a matter of fact, demanded by the overpowering love of two human beings; and Zina, who had always been prepared for anything from suicide upward, would not begrudge Fanny the formal and somewhat hollow superiority of wedlock; while Zina’s people, in the face of the considerable financial assistance that they would continue to receive at the hands of Nikolai, and Magda’s future husband would find that their objection carried little moral weight. There remained Vera. She should stay, provisionally, with Fanny Ivanovna and Nicholas, the latter spending as much time in Fanny’s household as might be deemed fit or practicable. Vera hated her father, and Eisenstein, poor as he was, would not be likely to demand his daughter. Now Eisenstein should not be left without a job. He must leave the Stock Exchange. That was absolutely necessary. His dental qualifications should be looked into; and he might﻿—but that at any rate was not of the first importance﻿—be made assistant to Zina’s father (though unfortunately the latter’s practice was all too small already). How to enlarge the practice could be settled afterwards. Uncle Kostia’s manuscripts would have to be examined, and possibly some of his deeper thoughts might be published with advantage.
+
+===Chinese===
+既然如今尼古拉同玛格达离了婚（我禁不住要叫他们的小名，因为把他们收管在手之后，我觉得自己比他们又年长、又高明），就须劝动尼古拉娶芬妮。这一步大有助于缓和紧张，杜绝两人结怨。这可以保住芬妮在她自己眼里的体面，也可以巩固她对德国娘家那一边的地位。如今芬妮既蒙受了这项极其慷慨的特许——这毕竟不外是她一生真正唯一的大抱负——那么她这一方面，就不该再容她阻挠季娜同尼古拉同居的热切心愿了：说实在的，这是两个凡人压倒一切的恋情所索取的满足；而季娜——她素来什么都有准备，从自杀往上数——对芬妮凭婚姻名分得来的那点徒具形式、多少空洞的优越，也不会心有不甘；至于季娜的娘家人，面对他们还将继续从尼古拉以及玛格达未来丈夫手里领到的可观资助，自会发觉自家的异议没有多少道义分量。剩下的是薇拉。她该暂时留在芬妮·伊万诺夫娜和尼古拉这里，至于后者在芬妮家里消磨多少时日，只看怎样算得体、怎样算可行。薇拉恨她的父亲，而爱森斯坦穷成那样，也不见得会来讨还自己的女儿。再说，爱森斯坦不能没有个营生。他必须脱离证券交易所。这是绝对必要的。他的牙科资格倒可以查考一番；他呢——反正这一点并非头等重要——可以派去做季娜父亲的助手（只可惜后者的诊所本已小得可怜）。诊所如何扩充，可以以后再议。科斯佳叔叔的手稿也须检阅一番，其中那些比较深邃的思想，说不定印出来还大有益处呢。
+
+===Original===
+Now, having made these few preliminary arrangements, it was imperative to ensure the financial working of this new combine. Well, expenses must be cut down all round. Nicholas and Cecedek should not be taxed too heavily, for if they went bankrupt then the whole new structure would collapse like a pack of cards. I would set myself, at an early date, to examine very carefully the requirements of the various families and hangers-on.
+
+===Chinese===
+好了，这几项初步安排既已拟定，当务之急便是确保这个新联合体的财务运转。这个嘛，开支必须全面紧缩。对尼古拉和塞塞德克不可征敛太重，因为一旦他们破了产，整座新架构就会像一副纸牌搭的屋子似的哗啦倒塌。我打算及早着手，仔细审查各家各户连同食客们的用度需求。
+
+===Original===
+First, there was Fanny’s family in Germany. Now Fanny, once definitely married to Nicholas, should have more moral courage to face the situation. Those spendthrift brothers in the Guards must be told to chuck the army and enter a commercial life. Militarism was no honourable profession. The sisters should marry. For all I knew they might long ago have married men with considerable means, but have kept it quiet from their sister, so as to continue to draw allowances from Nicky.
+
+===Chinese===
+首先是芬妮在德国的娘家。如今芬妮既同尼古拉正式结了婚，面对这局面就该多几分道义上的勇气。近卫军里那几个挥霍成性的兄弟，必须叫他们撇下军队，改营商业。军国主义不是什么体面的职业。几个妹妹呢，该出阁了。据我所知，说不定她们早就嫁了家道殷实的姑爷，只是瞒着她们姐姐，好继续从尼基（Nicky）手里领津贴。
+
+===Original===
+Now Zina’s family came next. The number of its mere hangers-on was preposterous. Of course, those two ancient grandfathers were already tottering and their end was nigh. The flappers who strummed on the piano were growing up. A few of them might be conveniently married off to suitable and financially independent young men. Zina’s father, assisted by Eisenstein, might make a better job of his doctoring; though to begin with, he should receive medical treatment himself.
+
+===Chinese===
+其次轮到季娜的家。单是白吃饭的食客，数目就荒唐透顶。当然喽，那两位年迈的祖父已经是风前残烛、大限将临。那几个叮叮咚咚乱弹钢琴的摩登少女，也渐渐长大了。其中有几个，不妨顺水推舟，许配给合适而经济自立的青年。季娜的父亲呢，有爱森斯坦帮衬，行医或许能弄得像样些；虽说第一步，他自己倒该先去受一番医治。
+
+===Original===
+Then.﻿ ﻿…
+I thought. There was no “then.” I had disposed of them all. There were indeed fewer cases than I had expected. I had disposed of them as I had gone along. Of course, Baron Wunderhausen, after he had married Sonia, was not really disposed of, perhaps on the contrary. But this was an isolated case into which I need not enter, at any rate just yet.
+Perhaps I was young and absurd. But *was* I absurd? What was wrong with my proposition? What thoughtful mind would accuse me of absurdity if it only cared to look at the thing squarely? The people were helpless﻿—children.
+
+===Chinese===
+然后。……
+我想了想。根本没有什么「然后」。我已经把他们统统处置完了。案子确实比我预想的要少。我是一路想下来顺手处置掉的。当然，温德豪森男爵同索妮娅结了婚之后，实在说不上是处置完毕了，说不定反倒适得其反。但这是一个孤立的个案，我不必深究，至少眼下还不必。
+兴许我是年轻、荒唐。可我*当真*荒唐么？我的方案有什么毛病？但凡肯正眼看待这件事的明白头脑，谁会指摘我荒唐？这帮人无依无靠——全是孩子嘛。
+
+===Original===
+Of course, I would have to do it all tactfully, slowly, discreetly. But really, was it not a worthy mission? To arbitrate; to *settle* things. I felt as President Wilson must have felt years later when he was laying down the principles of a future League of Nations.﻿ ﻿…
+
+===Chinese===
+当然，这一切我都得办得圆通、从缓、缜密。可是说真的，这难道不是一桩有价值的使命么？做仲裁人；把事情*一一了断*。我此刻的心情，同多年后威尔逊总统为未来的国际联盟（League of Nations）擘画原则时的心情，想必一模一样。……
+
+===Original===
+I stood before Nina the following day, bursting with the desire to lay it all down before her all in a heap, as it were, but holding myself back with an effort, conscious of the danger of precipitate action. “Let us sit down, Nina,” I said, fingering a large folded sheet of paper. I held another even larger sheet, rolled up under my arm. “You see, Nina, we young people must help the old people out of their muddles. They are obviously unfit to help themselves.”
+
+===Chinese===
+第二天，我站到尼娜跟前，满心想把这一切原原本本一口气摊在她面前，却又竭力克制着自己，深知操之过急的危险。「咱们坐下吧，尼娜。」我说，手指捻弄着一大张折起的纸。我腋下还夹着另一张更大的，卷成了一卷。「你瞧，尼娜，咱们年轻人得帮长辈们解一解他们的乱麻。他们分明是没本事自助的。」
+
+===Original===
+“I have done what I could,” she answered. “I have been down to Moscow, but of course I admit I only acted as Fanny Ivanovna’s envoy.”
+“Exactly. You have failed?”
+“I didn’t enjoy plenipotentiary powers, as they call it.”
+
+===Chinese===
+「能做的我都做了。」她答道。「我到莫斯科去跑了一趟，不过我承认，我只不过是充当了芬妮·伊万诺夫娜的使者。」
+「正是。你失败了？」
+「我没有享到他们所谓的全权嘛。」
+
+===Original===
+“Quite so. Now listen to me, Nina.” And I proceeded to lay before her the principles on which I said I was going to reshape their lives: each one would have to give up something for the benefit of the whole, and each one would similarly receive a compensation of some kind in that future life of theirs: in short, as I had mapped it out the night before. I now unfolded my chart and diagram, and she bent over them and our heads nearly touched as we went into this complicated question very thoroughly and seriously indeed. I could barely suppress the look of pride that every now and then would steal over my face. I explained and propounded with something of the insolence of a creator, an artist and a prophet, and she listened to me, all absorbed in my scheme, following the diagram, I thought, with marvellous intuition.
+
+===Chinese===
+「正是如此。那么听我说，尼娜。」于是我着手向她摊明我自称要据以重塑他们生活的各项原则：人人都得为整体的利益割舍一点什么，而人人也同样将在他们未来的生活里得到某种补偿：总而言之，全照我头天夜里拟定的那样。这时我摊开我的总表和图解，她俯身凑上去，我们两颗头几乎碰在一起，极为彻底、极为认真地钻研起这个复杂的问题来。一种得意的神色不时偷偷爬上我的脸，我好不容易才摁住。我讲解，立论，带着几分造物主、艺术家兼先知的狂傲；她听着，全然沉浸在我的方案里，顺着图解一路看下去——我以为——凭的是妙极了的直觉。
+
+===Original===
+“Ah, yes. I understand,” she murmured. “That’s good. This couldn’t be better. Ah, there you kill two birds with one stone﻿ ﻿… oh, three birds!”
+
+===Chinese===
+「啊，是的。我明白了。」她喃喃地说。「真好。再好不过了。啊，这儿你一石二鸟……哦，三鸟！」
+
+===Original===
+Then Nina rose.
+“Well, what d’you think of it!” I said with undisguised triumph in my look. And looking at me with a quaint and sudden seriousness that astonished me immensely (to the detriment of my triumphant look), she answered:
+“All this is very well, but﻿ ﻿… pray what *business is it all of yours*!”
+
+===Chinese===
+接着尼娜站起身来。
+「怎么样，你觉得如何！」我说，眼色里是不加掩饰的得意。她望着我，那副突兀而古怪的郑重神情叫我大为惊愕（也折损了我那副得意的眼色），她答道：
+「这一切都很好，可是……请问这一切*到底关你什么事*！」
+
+===Original===
+I expostulated. I told her how eager I had been to help. But she laughed. She made fun of me. She had been making fun of me all the time, even while we were bending with such a serious mien over the chart and diagram. And I perceived that her serious look, her interest in the scheme a while ago, was all deliberately put on to commit me more deeply to the exposition of my scheme in order to make more fun of me afterwards.
+
+===Chinese===
+我好言规劝。我对她讲，我一心只想帮忙，何等热切。可她笑了。她拿我打趣。原来她从头至尾都在拿我打趣，就连我们俩一脸正经俯身对着总表和图解的时候也不例外。我这才看出，她方才那副郑重的神色、她对方案的那阵兴致，全是故意装出来的，为的是诱我把方案阐发得愈加卖力，回头好更尽情地取笑我。
+
+===Original===
+She laughed. She burst with merriment.
+“Nina!”
+She laughed still more. She was convulsed; she could barely speak, and the tears came into her eyes.
+
+===Chinese===
+她笑了。她乐不可支。
+「尼娜！」
+她笑得更凶了。她笑得浑身乱颤；话几乎说不出来，眼泪也涌了上来。
+
+===Original===
+Then she opened the door into the corridor and called out:
+“Sonia! Sonia!”
+“Nina!” I cried in remonstrance.
+“Vera!” she called. “Papa! Fanny Ivanovna! Kniaz! Pavl Pàvlch!”
+
+===Chinese===
+随后她拉开通往走廊的门，喊道：
+「索妮娅！索妮娅！」
+「尼娜！」我出言阻止。
+「薇拉！」她喊。「爸爸！芬妮·伊万诺夫娜！公爵！帕夫尔·帕夫雷奇！」
+
+===Original===
+I had to realize, to my deep shame and anguish, that they were all at home, as they entered the room one by one. My face grew crimson.
+
+===Chinese===
+我不得不承认——羞愧与懊恼直透心底——他们竟全都在家，只见他们一个跟着一个走进屋来。我的脸涨得通红。
+
+===Original===
+Nina held out the chart and the diagram at arm’s length and explained, it seemed to me wilfully misrepresenting the whole thing, mating individuals in a preposterous fashion, so that Sonia would cry out:
+
+===Chinese===
+尼娜把总表和图解伸直胳膊举着讲解起来——依我看，是存心把整件事歪曲得面目全非，用荒唐透顶的方式乱点鸳鸯——于是索妮娅叫了起来：
+
+===Original===
+“But Cecedek does not *want* to marry Fanny Ivanovna!”
+And Fanny Ivanovna, colouring highly, would exclaim:
+“What﻿—what’s that?”
+
+===Chinese===
+「可是塞塞德克*并*不想娶芬妮·伊万诺夫娜呀！」
+芬妮·伊万诺夫娜则满脸涨得通红，惊叫道：
+「什么——你说什么？」
+
+===Original===
+“They more or less belong to the same race,” said Nina. “Is that the idea?” She turned to me with assumed innocence.
+And Sonia cried again, “But Zina doesn’t *want* to live with the dentist-Jew!”
+“I take it that she’ll have to. You can’t have it all ways, you know, in such a complicated scheme.” And then with a side look at me, “Am I right?”
+
+===Chinese===
+「他们俩多少算得上同一个种族，」尼娜说。「是这个主意吧？」她转过脸来望着我，装出一副无辜的样子。
+索妮娅又叫起来：「可是季娜*不*想同那个犹太牙医一起过呀！」
+「我看她非这么办不可。要知道，在这么一套复杂的方案里，你总不能样样好处都占全。」说着她斜瞟了我一眼，「我说得对吧？」
+
+===Original===
+“And why should Cecedek subsidize anybody?”
+“Why?” said Nina, with a look at me.
+“You’re making a farce of it!” I cried in utter desperation.
+“It’s you who are making a farce of it,” Nina cried. “Papa, he is laughing at us!”
+
+===Chinese===
+「再说，塞塞德克凭什么要贴补旁人？」
+「是啊，凭什么？」尼娜说着，望了我一眼。
+「你把这事弄成一场闹剧了！」我万般绝望地喊道。
+「把这事弄成闹剧的正是你，」尼娜喊道。「爸爸，他在笑话咱们呢！」
+
+===Original===
+Fanny Ivanovna walked out of the room in what seemed to me a defiant manner. I seemed to hear a solitary “Hm!”
+Nikolai Vasilievich, with the diagram in his hand and trailing the chart in a degrading manner along the floor, so that I burnt with shame for my neat and able work of the night before, led me aside and said in a very earnest tone of voice, addressing me as “Young man”:
+
+===Chinese===
+芬妮·伊万诺夫娜走出了房间，那步态神气，依我看颇有几分挑战的意味。我仿佛听见孤零零的一声「哼！」
+尼古拉·瓦西里耶维奇手里攥着图解，那张总表却有失体面地一路拖曳在地板上，害得我为我头天夜里那件干净利落的能干活计羞得面皮发烫。他把我领到一旁，用极其恳切的声调，称我「年轻人」说道：
+
+===Original===
+“You know we are always glad to have you here, but to make fun of our family difficulties﻿ ﻿… to make fun﻿ ﻿… to make fun﻿ ﻿…” (he was getting a little heated) “of our family difficulties into which you, as our guest, were unavoidably initiated﻿ ﻿… is, I consider, tactless and indelicate.” And he tore up first the chart and then the diagram into a thousand fragments and flung them into the great big stove in the corner of the room.
+
+===Chinese===
+「您知道，我们一向乐于有您在此，可是拿我们的家难取笑……取笑……取笑……」（他有点上火了）「拿我们的家难取笑——您作为我们的客人，当初是无可避免地知晓了内情的……依我看，这是不识轻重、有失体统的。」说着，他先把总表、再把图解撕成千百片碎屑，扔进了屋角那座大炉子里。
+
+===Original===
+“Nikolai Vasilievich!” I cried. “I assure you I only wanted to help.”
+“Oh, look here,” said Nikolai Vasilievich impatiently, turning on his heels, “please stop these unbecoming jokes. They’re not even funny.” And they all left me.
+
+===Chinese===
+「尼古拉·瓦西里耶维奇！」我喊道。「我向您担保，我一心只想帮忙啊。」
+「嗐，我说，」尼古拉·瓦西里耶维奇不耐烦地说，转过脚跟，「请别再开这些不成体统的玩笑了。它们连好笑都算不上。」于是他们全都撇下我走了。
+
+===Original===
+But I went into the corridor and caught Nina by the hand and dragged her back into the room and did what is known as “giving her a bit of my mind.” I was so wild that I did not know how to begin. “Very well,” I cried at last, “I shall leave you all to stew in your own juice!”
+
+===Chinese===
+可我走进走廊，一把攥住尼娜的手，把她拽回房间里，干了一件世所谓「当面数落她一番」的事。我气昏了头，竟不知从何开口。「好得很，」我终于喊道，「我就撇下你们，让你们在自个儿的汤汁里炖去！」
+
+===Original===
+“Very well,” she said.
+“And I shall never come again.”
+“Very well,” she said.
+
+===Chinese===
+「好得很。」她说。
+「而且我再也不来了。」
+「好得很。」她说。
+
+===Original===
+And it seemed that to whatever I said in my excitement, she answered coldly and indifferently as she sat there, looking at me coldly and indifferently, “Very well,” until it irritated me beyond endurance, and I cried:
+
+===Chinese===
+我激愤之中不论说什么，她坐在那儿，都冷冷淡淡、无动于衷地答一声「好得很」，眼睛也冷冷淡淡、无动于衷地望着我，直到把我激恼得忍无可忍，我喊道：
+
+===Original===
+“*Very well!* But do you silly people realize how utterly laughable you all are? Oh, my God! Can’t you see yourselves!” (I could not see myself.) “But can’t you see that you have been lifted out of Chekhov?﻿ ﻿… Oh, what would he not have given to see you and use you!”
+
+===Chinese===
+「*好得很*！可你们这帮蠢人可曾意识到，你们全体滑稽到了什么田地？哦，老天爷！你们就看不见自己吗！」（我自己倒是瞧不见自己的。）「你们就看不出来，你们是从契诃夫的书里给搬出来的么？……哦，他若能亲眼看见你们、把你们派上用场，还有什么代价是他不肯付的！」
+
+===Original===
+“He’s dead,” she said.
+“But there are others. Oh, no, my dear, you are not safe. What’s there to prevent some mean, unscrupulous scribbler who cares less for people than for his art, from writing you up? One doesn’t often come across such incomparable material. I feel I am almost capable of doing it myself. I’ll write up such a Three Sisters as will knock old Chekhov into a cocked hat. It’s so easy. You just set down the facts. The only handicap that I’m aware of is that you are all of you so preposterously improbable that no one would believe that you were real. This is, in fact, the trouble with most modern literature. No fiction is good fiction unless it is true to life, and yet no life is worth relating unless it be a life out of the ordinary; and then it seems improbable like fiction.”
+
+===Chinese===
+「他已经死了。」她说。
+「可还有别人在。哦，不，亲爱的，你们并不保险。难保不来那么一个刻薄而无行的舞文之徒——在他心里，人还不如他的艺术要紧——把你们大书特书一番。这样无可比拟的素材，可不是常能碰上的。我觉得我自己就几乎干得出来。我要写出一部《三姐妹》，叫老契诃夫一败涂地。这再容易不过了。只消把事实一五一十记下来。据我所知，唯一的难处是：你们一个个荒唐得离谱，离谱到没有人会相信你们是真的人。这事实上也正是大部分现代文学的难处。小说不忠于生活，便算不得好小说；可生活若不是异乎寻常的生活，又不值得记述；于是一旦异乎寻常，看上去又像小说一样地不可信了。」
+
+===Original===
+She did not answer, but by her face I could see that now she was angry.
+“I wanted to help you, and this is the thanks I get.﻿ ﻿…”
+And feeling that I must make my exit dramatically conclusive, I said, “And now I’m going”; and then on reflection added, “and I shall never come again.”
+
+===Chinese===
+她没有作声，可是看她的脸色，我知道这会儿她恼了。
+「我本想帮你们，得的就是这份报答。……」
+我感到必须叫我的退场带上决定性的戏剧意味，便说：「我这就走了」；继而又一想，补上一句：「而且再也不来了。」
+
+===Original===
+I lingered for a moment, to give her an opportunity of stopping me. But she did not avail herself of it; and so I left the room. Once or twice I stopped in the corridor to listen if she was coming, when I intended to continue my dramatic exit. But she did not come.
+
+===Chinese===
+我逡巡了片刻，好给她一个拦阻我的机会。可她没有领这个情；于是我走出了房间。在走廊里，我有一两回驻足听听她追出来没有——我原打算把我的戏剧性退场继续下去。可她没有来。
+
+===Original===
+It did not matter, anyhow, I thought, as I was putting on my coat (slowly while no one watched me, but if she had appeared I would have hastened my withdrawal). I knew that she would watch me from the window, and at the door there stood that beautifully proportioned nag “Professor Metchnikoff,” waiting for me. My heart leapt within my breast at the agreeable thought of how I would step into the victoria and drive off swiftly with a dramatic conclusiveness.
+
+===Chinese===
+反正不要紧，我一面穿上大衣一面想（没人瞧着，我穿得从容不迫；她若露面，我便会加快撤退）。我知道她会从窗口望我，门口正立着那匹身段匀称的马儿「梅契尼科夫教授」，等着我呢。想到我将怎样跨进那辆维多利亚式马车（victoria），以一派戏剧性的决绝疾驰而去，这愉快的念头让我胸中一颗心欢跳起来。
+
+===Original===
+I dashed down the staircase. I stood beneath the porch. But where in heaven was “Professor Metchnikoff”?
+And I beheld where he was.
+
+===Chinese===
+我一溜烟奔下楼梯，站在门廊底下。可是「梅契尼科夫教授」究竟上哪儿去了？
+于是我看见他在哪儿了。
+
+===Original===
+I had often seen our wily Tartar coachman Alexei shake his little head, as I lavished praise on the shape of “Professor Metchnikoff,” and heard him say that the animal was “unreliable.” I had never believed him. Well, did I now?
+
+===Chinese===
+我常常看见我们那位狡黠的鞑靼马车夫阿列克谢（Alexei）摇他那颗小脑袋——每当我把「梅契尼科夫教授」的身段夸了又夸的时候——也听他说过，这牲口「靠不住」。我从来没有信过他。那么，这会儿呢？
+
+===Original===
+I beheld a curious spectacle. The little wily Alexei, big-bottomed in accordance with the best traditions, sat helpless on his soft broad box-seat and flapped his reins in a hopeless fashion, producing with his lips an entreating but ineffectual sound, as Professor Metchnikoff, composed and dignified, retreated backward toward the tramlines at the crossroads.
+
+===Chinese===
+我看见了一幅奇景。那狡黠的小个子阿列克谢，遵照最优良的传统生就一个肥硕的屁股，无可奈何地坐在他那软和宽敞的赶车座上，绝望地抖着缰绳，嘴里发出一种央求似的、却全不管用的咂嘴声；而梅契尼科夫教授呢，镇定自若、尊严十足，一步一步朝十字路口的电车轨道倒退过去。
+
+===Original===
+I ran to his rescue, and taking Professor Metchnikoff by the bridle I led him forward. I looked up as I did so. Thank God, Nina was not at the window. I then left Professor Metchnikoff, who stood quite quiet, and stepped into the carriage. No sooner had I done so than Professor Metchnikoff resumed his steady and dignified retreat. The coachman, strapped tightly in his cushioned clothes, was helpless as a doll. I glanced at the house, and lo! on the balcony above Nina’s window there stood Sonia, Nina, Vera, Kniaz, Fanny Ivanovna, Nikolai Vasilievich, and Baron Wunderhausen, looking down at me and laughing.
+
+===Chinese===
+我跑上去解围，攥住梅契尼科夫教授的笼头，牵他向前。牵的时候我抬头望了一眼。谢天谢地，尼娜不在窗口。随后我撂开梅契尼科夫教授——他站得安安静静——跨进了车厢。我刚一坐定，梅契尼科夫教授便重新开始他那稳健而庄严的倒退。马车夫裹在他那身絮棉的衣裳里，绑得紧紧的，无助得像个布娃娃。我朝宅子瞥了一眼，看哪！尼娜窗子上方的阳台上，站着索妮娅、尼娜、薇拉、公爵、芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇和温德豪森男爵，正朝下望着我，笑着。
+
+===Original===
+I glanced up at them and crimsoned, and then in a fury I leant forward and hit Professor Metchnikoff across the back with my walking-stick. Professor Metchnikoff halted for a moment, as if considering what to do, and then decided in favour of a retirement. And, seated in the open carriage, I retreated steadily to the accompaniment of laughter from the balcony. Despite the coachman’s frantic efforts to the contrary, I vanished backward very slowly out of sight﻿—when suddenly the fiendish nag jerked forward and trotted home as though nothing had ever been the matter.
+
+===Chinese===
+我抬眼望了他们一眼，脸涨得通红，接着在狂怒之中探身向前，用手杖朝梅契尼科夫教授背上抽了一记。梅契尼科夫教授顿了一顿，仿佛在斟酌办法，随后决定还是撤退为宜。于是，敞篷马车里坐着我，在阳台上一片哄笑的伴奏之下，稳步节节后退。任凭马车夫怎样发狂似的想把局面扳回来，我还是非常缓慢地倒退着，退出了人们的视线——忽然间，这匹恶魔似的马猛地往前一蹿，小跑着回家去了，仿佛从来不曾出过半点岔子。
+
+### XI / 十一
+
+===Original===
+
+How often then I dreamed of those white nights of Petersburg, those white mysterious sleepless nights.﻿ ﻿…
+
+===Chinese===
+
+后来，我曾多少回梦见彼得堡的那些白夜，那些白色的、神秘的无眠之夜。……
+
+===Original===
+
+Fanny Ivanovna was alone, and we sat together on the open balcony and talked about her troubles in the white night. We sat listless. We felt a strange tremor. We waited for the night, for twilight; but they were not. Heaven had come down over earth. It was one splash of humid, milk-white, pellucid mist. We could see everything before us clearly to the minutest detail. The street with its tall buildings tried hard to fall asleep, but could not: it, too, suffered from insomnia; and the black windowpanes of the sleepless houses were like tired eyes of great monsters. Now and then a man would pass beneath us, his steps resounding sharp and loud upon the pavement. Curiously, he had no shadow. Then he was gone, and there was not a soul in the street.
+
+===Chinese===
+
+芬妮·伊万诺夫娜独自在家，我们一同坐在敞开的阳台上，就在这白夜里谈她的种种烦恼。我们恹恹地坐着。我们感到一阵奇异的震颤。我们等黑夜，等暮色；可它们偏偏不来。天堂已经降临到了大地上。天地间是一整片湿润的、乳白色的、澄澈的雾。眼前的一切我们都看得清清楚楚，纤毫毕现。街道连同它的幢幢高楼极力想睡去，却怎么也睡不着：它也害着失眠症；那些无眠的房屋的一扇扇黑窗，宛如巨兽们疲倦的眼睛。不时有个男子打我们楼底下走过，脚步敲在人行道上，又尖又响。说来奇怪，他竟没有影子。随后他走远了，街上便连一个人影也没有了。
+
+===Original===
+
+A horrible dream crept over us.﻿ ﻿… And to rouse ourselves from its increasing domination, we talked. Talking with her, as ever, meant listening. “I have passed the tragic stage, Andrei Andreiech,” she said. “Now I don’t care. I am almost accustomed to my position.”
+
+I tried to put a word in. “I suggest, Fanny Ivanovna, that you all break loose, disentangle yourselves from one another, and then begin at the beginning.”
+
+But she talked on into the night, heedless of my remarks.
+
+===Chinese===
+
+一个可怖的梦悄悄爬到我们身上。……为了把自己从它愈来愈紧的辖制下挣脱出来，我们便交谈。同她交谈，一如既往，便是听她讲。「我已经越过了悲剧的阶段，安德烈·安德烈伊奇，」她说。「如今我什么都不在乎了。我差不多已经习惯了自己的处境。」
+
+我想要插上一句话。「我建议，芬妮·伊万诺夫娜，你们大家索性挣脱出来，把彼此之间的乱麻解个干净，然后从头来过。」
+
+可她只顾对着夜色讲下去，全不理会我的话。
+
+===Original===
+
+“I am only waiting till Nikolai Vasilievich can pay me off; then I shall return to Germany. I am indeed quite optimistic. I am now at the laughing stage. You see, our life can hardly be called a comedy, for if it were produced on the stage no one would believe it was real. No real people could be so silly. It is a farce, Andrei Andreiech. You were right when you made a farce of it then with your chart and diagram and things, do you remember?”
+
+===Chinese===
+
+「我如今只等着尼古拉·瓦西里耶维奇把该我的钱付清；随后我就回德国去。我实在相当乐观。我现在到了发笑的阶段。您瞧，我们的生活很难称得上喜剧，因为倘若把它搬上舞台，谁也不会相信它是真的。真人可不会傻到这般地步。这是一出闹剧，安德烈·安德烈伊奇。当初您用您的图表啦、图解啦那些东西把它编排成一出闹剧，您是对的，您还记得吗？
+
+===Original===
+
+“I honestly wished to help,” I remonstrated.
+
+But she laughed appreciatively, as if to say that she had noted with approval my attempt to pull her leg.
+
+===Chinese===
+
+「我诚心诚意是想帮忙来着，」我抗辩道。
+
+可她会心地笑了，仿佛在说，我想拿她打趣的那点企图，她已经看在眼里，并且嘉许了。
+
+===Original===
+
+She talked in fragments. “Yes, Andrei Andreiech, you will find﻿—it is indeed a curious thing﻿—that girls who are brought up in such unnatural surroundings as you would think scarcely contributive to the development of the moral virtues, are often the very girls who have the strictest possible conception of morality. What they have seen around them has only had the effect of putting them upon their guard. They are morally inoculated. I haven’t the slightest hesitation in allowing them to read any books they like. They can read Verbitskaya and Artsibashev and Lappo-Danilevskaya and the rest of them if they please. You in England are fortunate indeed. You have serious, moral writers who think of the good of the race and really teach you something positive, constructive and worth while. You have Byron and Oscar Wilde.﻿ ﻿…”
+
+===Chinese===
+
+她说得断断续续。「是啊，安德烈·安德烈伊奇，您会发现——这实在是桩怪事——在那种不自然的环境里长大的姑娘——那种环境照您看来，简直无益于种种美德的养成——往往恰恰是对道德抱有最严格不过的观念的姑娘。她们在四周见到的一切，只起到了叫她们严加提防的作用。她们在道德上已经种过牛痘了。她们爱读什么书，我一概毫无顾虑地由她们去读。她们高兴的话，尽可以去读韦尔比茨卡娅、阿尔志跋绥夫（Artsibashev）、拉波-达尼列夫斯卡娅（Lappo-Danilevskaya），还有其余那一路人的书。你们英国人真是运气。你们有严肃的、讲道德的作家，一心惦着种族的福祉，当真能教给你们一点积极的、建设性的、有价值的东西。你们有拜伦（Byron）和奥斯卡·王尔德。……」
+
+===Original===
+
+Like so many other people in Russia, Fanny Ivanovna believed that England has three great outstanding writers: Byron, Shakespeare, and Oscar Wilde.
+
+===Chinese===
+
+同俄国许许多多别的人一样，芬妮·伊万诺夫娜相信英国有三位伟大的杰出作家：拜伦、莎士比亚和奥斯卡·王尔德。
+
+===Original===
+
+“*Ach!* Andrei Andreiech! I have had a terrible row with Cecedek. It’s all that Baron Wunderhausen. He made love to Nina.﻿ ﻿…”
+
+I remember that at these words I sat up in my chair.
+
+===Chinese===
+
+「*唉*！安德烈·安德烈伊奇！我跟塞塞德克大吵了一场。全都怪那个温德豪森男爵。他向尼娜求爱来着。……」
+
+我记得，一听这话，我在椅子里坐直了身子。
+
+===Original===
+
+“… in French, Andrei Andreiech!
+
+“ ‘I hate talking of *such* things in Russian,’ he said, thinking he would impress her. But she wouldn’t listen.”
+
+My body relaxed in the chair.
+
+===Chinese===
+
+「……而且是用法语，安德烈·安德烈伊奇！
+
+「『我最讨厌用俄语谈*这种*事情，』他说，心想这样准能叫她折服。可她偏不听。」
+
+我的身子在椅子里重新松弛了下来。
+
+===Original===
+
+“If there’s one thing that Nina simply cannot stand, it is being made love to﻿ ﻿… above all in French! He came to me after that and said:
+
+===Chinese===
+
+「尼娜要是有一样东西怎么也受不住，那就是人家向她求爱……尤其是用法语！打那以后他到我这里来，说道：
+
+===Original===
+
+“ ‘Fanny Ivanovna, it came over me like that﻿ ﻿… overnight!﻿ ﻿…’
+
+“ ‘Oh, then it will go out overnight,’ I said. ‘Pàvel Pàvlovich, please don’t talk of it to me.’ But he turned to me and said in a secretive whisper:
+
+===Chinese===
+
+「『芬妮·伊万诺夫娜，它是那么一下子……一夜之间就把我缠上了！……』
+
+「『哦，那它隔一夜也就会退去的，』我说。『帕维尔·帕夫洛维奇，请您别再对我提这事了。』可他却凑近我，诡秘地压低了嗓音说：
+
+===Original===
+
+“ ‘Fanny Ivanovna, if you will help me to win her heart I will be your greatest friend on earth.’ And then, after the manner of a doctor, ‘And now tell me all your troubles. We’ll see what we can do.’
+
+“ ‘Pàvel Pàvlovich,’ I cried, ‘*Sie sind verrückt*. My troubles are my private affairs and concern no one but myself. Good night.’
+
+===Chinese===
+
+「『芬妮·伊万诺夫娜，您若肯帮我赢得她的心，我就做您在这世上最好的朋友。』接着，又摆出医生的架势：『现在，把您的种种烦恼都讲给我听吧。咱们看看能有什么办法。』
+
+「『帕维尔·帕夫洛维奇，』我叫道，『*Sie sind verrückt*（德语：您疯了）。我的烦恼是我个人的私事，除我本人之外，同谁也不相干。晚安。』
+
+===Original===
+
+“So he complained of me to Magda Nikolaevna; and, would you believe it! she sent Cecedek to tell me that she will not allow me to hamper her daughters’ happiness, that she doesn’t want them to die old maids, like me﻿—*me!* if you please﻿—that I am unfit to look after them, and so on, and so on. Andrei Andreiech, they are sixteen, fifteen and fourteen! But I can guess the true cause. She wants to marry Cecedek and she naturally doesn’t want her daughters to live with her as this would make her appear her own age, to say nothing of the danger of his falling in love with one of them. They are so pretty.”
+
+===Chinese===
+
+「于是他到玛格达·尼古拉耶夫娜跟前告了我一状；您说怪不怪！她打发塞塞德克来告诉我，说她绝不容我妨碍她女儿们的幸福；说她不愿意她们像我这般到死都当老姑娘——*我*！您想想吧——说我不配照看她们，如此等等，等等。安德烈·安德烈伊奇，她们一个十六，一个十五，一个十四呀！可真正的缘故我猜得出。她想嫁给塞塞德克，自然就不愿意女儿们跟着她过活，因为那样一来，就会叫她显出自己实际的年纪，更不必说还有一层危险：他兴许会爱上她们中间的哪一个。她们出落得多么俊俏啊。」
+
+===Original===
+
+“But why need they live with her at all?”
+
+“Ah,” said Fanny Ivanovna. “She said emphatically that she will not have them live with their father if that’s the way he carries on. She is afraid it will corrupt their morals.”
+
+===Chinese===
+
+「可她们到底何必非跟她一块儿过呢？」
+
+「唉，」芬妮·伊万诺夫娜说。「她言之凿凿地说，他既然是这么一种行径，她就决不肯让女儿们跟着父亲过。她怕这会败坏她们的道德。」
+
+===Original===
+
+“But doesn’t she continue to draw an allowance from Nikolai Vasilievich?”
+
+“She does. But ever since she met Cecedek, who is preposterously rich, she has lost her faith in Nikolai Vasilievich’s mines﻿—indeed says so openly. This distresses Nikolai very much indeed. I don’t know why it is that he attaches such importance to her faith in the mines, unless it is because he acquired those goldmines in her time. Of course, she is anxious for her daughters’ future. She feels that their chances are getting spoiled with her own life and that of Nikolai Vasilievich becoming muddled up. I don’t doubt that she loves her daughters and means well.
+
+===Chinese===
+
+「可她不是照旧从尼古拉·瓦西里耶维奇那里支取津贴吗？」
+
+「照旧支取。可自从她遇上了塞塞德克——他阔得简直没了道理——她对尼古拉·瓦西里耶维奇的矿山便失了信心——而且公然这么说。这实在叫尼古拉痛心得很。我不明白，他何以把她对矿山的信心看得这般要紧，除非是因为那几座金矿是在她跟着他的年月里置下的。当然，她为女儿们的前途焦虑。她觉得，随着她自己的日子同尼古拉·瓦西里耶维奇的日子纠缠成一团，女儿们的前程也在跟着遭殃。她疼爱她的女儿们，存心不坏，这一点我不怀疑。
+
+===Original===
+
+“So now our Baron is again after Sonia, but really after the mines, if you ask me.” She laughed a little, privately, to herself, and then said, “I wish he’d wash his neck.﻿ ﻿…
+
+===Chinese===
+
+「如今咱们这位男爵又转起索妮娅的念头来了，不过照我看，他真正转的是矿山的念头。」她自个儿暗暗地笑了片刻，随后说：「但愿他先把脖子洗一洗。……
+
+===Original===
+
+“Soon, very soon, Andrei Andreiech, I shall leave them. It will be hard﻿ ﻿… intolerably hard. But my mind is made up. I am not such a fool, Andrei Andreiech, as not to know when my time is up. And then I have a little pride still left in me. It is now merely a matter of the mines. I am ready. I have begun to pack. I have written home to Germany. But I couldn’t post the letter. Not yet.﻿ ﻿… Andrei Andreiech: what have I to live for? Will you tell me: *what?*﻿ ﻿… Only when I am gone from them perhaps the children will say: ‘She has been good to us. She has loved us like a mother’﻿ ﻿… and then, perhaps, I shall not have lived in vain.﻿ ﻿…”
+
+===Chinese===
+
+「快了，很快，安德烈·安德烈伊奇，我就要离开他们了。那会难熬……难熬得受不了。可我主意已定。我还不至于傻到那种地步，安德烈·安德烈伊奇，连自己气数已尽都看不出来。再说我身上多少还剩着一点自尊心。如今只差矿山这一桩事了。我已经准备停当。我已动手收拾行装。我给德国家里写了信。可那封信我没能寄出去。还没有。……安德烈·安德烈伊奇：我还有什么可活的？您倒告诉我：*什么*？……也许只有等我离开了他们，孩子们才会说：『她待我们好。她像母亲一样疼过我们』……到那时候，也许，我这一生便不算白活了。……」
+
+===Original===
+
+I went home by the silent river. The Fortress of St. Peter and St. Paul was like a weary watchman. The Admiralty Needle seemed lost in the white mist. I sat down on a stone seat of the embankment and rested. The broad milky river was so mysteriously calm in the granite frame of the quays. I sat and wondered; then my thoughts began to drift; and I was lost in this half light, this half dream, this unreal half existence.﻿ ﻿…
+
+===Chinese===
+
+我沿着寂静的河走回家去。彼得保罗要塞（Fortress of St. Peter and St. Paul）好似一名困倦的更夫。海军部尖塔（Admiralty Needle）仿佛迷失在白茫茫的雾里。我在堤岸上的一张石凳上坐下来歇息。宽阔的乳色河流，嵌在花岗岩砌成的滨河街的框子里，平静得那么神秘。我坐着出神寻思；随后我的思绪开始飘散；于是我迷失在这半天光里，这半场梦里，这虚而不实的半醒的存在里了。……
+
+## Part II The Revolution / 第二部 革命
+
 ### I / 一
 
 ===Original===
@@ -616,1726 +3462,7 @@ Nikolai Vasilievich only shook his head and sighed and shook his head and sighed
 
 尼古拉·瓦西里耶维奇只是摇着头叹气，又摇着头叹气。他咕哝了句什么，可是追上我们的那阵风把他的话刮跑了。我只隐约听得：「……我的房子……那些矿。……」
 
-### IX / 九
-
-===Original===
-She was going along quickly, wrapped in the familiar fur; and it was snowing merrily.
-
-“Nina!”
-
-===Chinese===
-她裹着那件熟悉的皮衣，走得很快；雪下得正欢。
-
-「尼娜（Nina）！」
-
-===Original===
-She turned round and stopped, smiling. And the bright white winter day seemed to be smiling with her. It was the day of the Social Revolutionary coup d’état. Early in the morning troops of revolutionary partisans had occupied the city peacefully and taken possession of the public buildings, to wild cheering from the local crowds. The Russian national flag had been hauled down and a red one hoisted in its stead. Processions had appeared with revolutionary banners, and the town was decorated in red. “Have you heard the news?” she said. “Pàvel Pàvlovich, the Baron, has fled to Japan overnight, without telling us a word.”
-
-“Of course, he was in danger of being arrested by the Reds,” I said. “But I suppose he’ll come back some day.”
-
-===Chinese===
-她回过头，站住，微笑着。明朗的白色冬日仿佛也跟着她一同微笑。这一天是社会革命党（Social Revolutionary）政变的日子。一清早，成队的革命游击队员和平地占领了全城，接管了公共建筑物，当地的人群向他们狂热欢呼。俄国国旗降了下来，升上去一面红旗取而代之。打着革命旗帜的游行队伍出现了，全城装点着一片红。「你听说消息了吗？」她说。「帕维尔·帕夫洛维奇（Pàvel Pàvlovich）——就是那位男爵——连夜逃到日本去了，一个字也没告诉我们。」
-
-「他当然有被红军逮捕的危险，」我说。「不过我想，他总有一天会回来的。」
-
-===Original===
-She shook her head. “I don’t think so.”
-
-“What does Sonia think?”
-
-===Chinese===
-她摇了摇头。「我看不会。」
-
-「索妮娅（Sonia）怎么想？」
-
-===Original===
-“She’s glad.”
-
-“*Glad?*”
-
-===Chinese===
-「她高兴着呢。」
-
-「*高兴*？」
-
-===Original===
-“Yes. She was going to leave him herself﻿ ﻿… to marry Holdcroft. But now.﻿ ﻿…”
-
-“Now what?”
-
-===Chinese===
-「是啊。她自己本来就打算离开他……好去嫁霍尔德克罗夫特（Holdcroft）。可是现在。……」
-
-「现在怎么样？」
-
-===Original===
-“But now *he’s* left her.”
-
-“Well, all the better, then. Saves trouble.”
-
-“It’s﻿ ﻿… humiliating.”
-
-===Chinese===
-「可是现在是*他*离开了她。」
-
-「唉，那倒更好。省了麻烦。」
-
-「这……丢人。」
-
-===Original===
-We went on together and, nearing home, we cut through masses of new snow. It was one o’clock. The sun shone yellow. She put her hand into my coat pocket. Tender flecks, falling from the sky, would linger on her brows and lashes. We fumbled and wrangled in the snow; and, with that birdlike look of hers, she said, “Today﻿ ﻿… I like you.”
-
-===Chinese===
-我们一同往前走，快到家时，从一堆堆新雪中间穿过去。一点钟了。太阳黄澄澄地照着。她把手伸进我的大衣口袋。轻柔的雪片从天上落下来，赖在她的眉毛和睫毛上不肯走。我们在雪地里跌跌撞撞、推推搡搡；随后，她带着那种小鸟似的眼神说：「今天……我喜欢你。」
-
-===Original===
-At the American Headquarters dance last night she had been strangely, inexplicably hostile; and Fanny Ivanovna had made it worse by exhorting her to dance with me against her will. And, of course, there were Ward and White and Holdcroft. I remember sitting there that night with a sense of injury. What was the matter? Had I usurped too many of her dances? I felt as a man might feel who in a moment of particular goodwill towards mankind discovers that his watch has been pickpocketed. I said nothing, but strove to put it all into my look. She came up to me, rapturous, delicious. There was about her that night a disquieting, elusive charm. “I told you that I love you. What else do you want?” She said it with just that torturing proportion of smile and earnestness that you could not tell how it was meant: and very likely that was just how it was meant. I remember I ransacked my soul for something stinging. “You can’t love,” I said. “You’re not a woman; you’re a fish.” It is unfair to analyse love-reasoning unless in a similar emotional temperature. The dance over, our coats on, we sat and waited for the car, Nina looking rather sulky.﻿ ﻿… And today what a change the sunshine has wrought!
-
-===Chinese===
-昨晚在美军司令部的舞会上，她莫名其妙地、说不清道不明地满怀敌意；芬妮·伊万诺夫娜（Fanny Ivanovna）还苦苦劝她违着本心跟我跳舞，把事情弄得更糟。当然，还有沃德（Ward）、怀特（White）和霍尔德克罗夫特。我记得那天夜里我怀着满腹委屈坐在那儿。这是怎么回事？是我把她的舞霸占得太多了吗？我的感觉，就像一个人正对人类怀着一片特别的好意，却发现怀表叫人扒走了。我什么也没说，只极力把这一切都放进我的眼神里。她向我走来，如痴如醉，甜美可人。那天晚上，她身上有一种令人心神不宁、捉摸不定的魅力。「我告诉过你我爱你。你还想要什么？」她说这话时，笑意与正经配得恰是那么折磨人，叫你说不清这话是什么意思：而很可能，人家要的正是叫你说不清。我记得我在自己的灵魂里翻箱倒柜，想找一句扎人的话。「你不会爱，」我说。「你不是女人；你是条鱼。」不处在同样的感情温度里，就去分析恋爱的推理，未免有失公道。舞跳完了，大衣穿上了，我们坐着等汽车，尼娜显得相当愠恼。……而今天，阳光带来了多大的变化啊！
-
-===Original===
-We reached their house. “Come in,” she said.
-
-“No.”
-
-===Chinese===
-我们到了她们家。「进来呀。」她说。
-
-「不。」
-
-===Original===
-She went in, took off her coat, and while I lingered, came back and stood on the steps.
-
-“You’ll catch cold like that.”
-
-===Chinese===
-她进去了，脱下大衣；趁我还磨蹭着没走，她又出来站在台阶上。
-
-「你这样会着凉的。」
-
-===Original===
-She shook her head.
-
-“I wish,” said I, “that women would propose to men.﻿ ﻿… I should love to say, ‘Oh, why can’t we remain just friends?’ ”
-
-===Chinese===
-她摇了摇头。
-
-「我倒希望，」我说，「是女人向男人求婚。……那我就爱说一句：『哦，咱们为什么不能只做朋友呢？』」
-
-===Original===
-She looked at me. “You would say it to *me*?”
-
-“Jokingly, of course.”
-
-===Chinese===
-她看着我。「你会对*我*说这话？」
-
-「当然，是开玩笑。」
-
-===Original===
-“I shan’t propose then.”
-
-“And if I said it seriously, would you propose then?”
-
-===Chinese===
-「那我就不求了。」
-
-「要是我认真说呢，那你就求吗？」
-
-===Original===
-“Yes,” she laughed.
-
-“Aren’t we supposed to be engaged, though?”
-
-===Chinese===
-「会的。」她笑了。
-
-「不过话说回来，咱们不是算订了婚的吗？」
-
-===Original===
-“Are we?”
-
-“I think so.”
-
-===Chinese===
-「算吗？」
-
-「我看算。」
-
-===Original===
-“We’ll marry but divorce at once,” she said, “and live separately, and meet only once a year.”
-
-===Chinese===
-「咱们结了婚马上离婚，」她说，「然后各住各的，一年只见一次面。」
-
-===Original===
-And then the door opened and Nikolai Vasilievich said somewhat angrily to me: “Either come inside, or go. She’ll catch cold standing here with nothing on.” And as he vanished he rather slammed the door.
-
-===Chinese===
-正在这时，门开了，尼古拉·瓦西里耶维奇（Nikolai Vasilievich）有点气冲冲地对我说：「要么进来，要么走开。她什么也不穿站在这儿，要着凉的。」他身影刚一消失，门就砰的一声狠狠摔上了。
-
-===Original===
-“Go in, Nina, or he’ll be angry.”
-
-“Take no notice of him. None of us take any notice of him. That’s why he is angry.”
-
-===Chinese===
-「进去吧，尼娜，不然他要生气了。」
-
-「别理他。我们谁都不理他。所以他才生气。」
-
-===Original===
-“Then I’ll go in,” I said. And we both went in, and heard Fanny Ivanovna saying: “Believe me, Sonia, it’s all for the best. If you like, send him a postcard with ‘Good riddance’ on it. That’s all you need say.” And as I listened, it transpired further﻿—for misfortunes never come alone﻿—that Baron Wunderhausen was not a baron, and not even Wunderhausen.
-
-===Chinese===
-「那我就进去。」我说。我们两人进了屋，听见芬妮·伊万诺夫娜正在说：「相信我，索妮娅，这样反倒最好。你要是乐意，就给他寄张明信片，写上『走了才干净』。你要说的就这么多。」我再听下去，又听出一层——祸事从来不单行——温德豪森男爵（Baron Wunderhausen）根本不是男爵，甚至连温德豪森都不是。
-
-===Original===
-Sonia was downcast. “What the devil does it matter, anyhow,” argued Nikolai Vasilievich, “above all now that he is gone, whether he is a baron or no baron, Wunderhausen or no Wunderhausen?” But Sonia would not hear of it. That he should have left without telling her a word! That he should have lied to her all these years! Also she had always scoffed at him for his title, thought it ridiculous, almost a deliberate affectation. But now that the truth had been revealed to her and she knew that he had never had a title, she felt that she had been insulted rudely, married under false pretences. Well, she would insist on a divorce; she would take good care that she was the first in the field to insist on it. Holdcroft was extraordinarily attractive. He seemed rather keen on Vera, though. But how beautifully he danced.
-
-===Chinese===
-索妮娅垂头丧气。「这到底有什么了不得的，」尼古拉·瓦西里耶维奇争辩道，「何况他人已经走了，是男爵也罢、不是男爵也罢，是温德豪森也罢、不是温德豪森也罢，有什么要紧？」可索妮娅根本听不进去。他居然一个字不跟她说就走掉了！他居然这些年一直在骗她！再说，她原先还一直因为他那头衔讥笑他，觉得那头衔可笑得很，简直是一种存心装出来的派头。可如今真相大白，她知道他压根儿就不曾有过什么头衔，她只觉得自己受了粗暴的侮辱，是让人蒙骗着嫁了人。好，她非坚持离婚不可；她还要格外留神，务必自己抢在头里把这离婚提出来。霍尔德克罗夫特有说不出的魅力。不过，他好像对薇拉（Vera）挺上心。可他舞跳得多漂亮啊。
-
-===Original===
-And just that moment the gramophone, which Vera was fiddling with, broke loose into an intoxicating one-step. Nina, standing by it, echoed at the end of each refrain﻿—“My‑y‑y *cell*‑ar!” as the music galloped into syncopation.
-
-===Chinese===
-正在这个当口，薇拉摆弄着的那架留声机猛地撒开欢，奏出一支叫人陶醉的一步舞曲（one-step）。尼娜站在旁边，每逢叠句到尾便跟上一声——「我——呀——呀——*地*——窖！」——这时音乐正撒开蹄子奔进切分节奏里去。
-
-===Original===
-“Whose is the gramophone?”
-
-It was Olya Olenin’s, the timid “football” little niece of Uncle Kostia.
-
-===Chinese===
-「这留声机是谁的？」
-
-是奥莉娅·奥列宁（Olya Olenin）的，就是科斯佳叔叔（Uncle Kostia）那个怯生生的「足球」小侄女。
-
-===Original===
-“There they are!” cried Sonia. Three U.S. naval uniforms appeared in the window.
-
-“If only we had more room here,” sighed Fanny Ivanovna. But how scrupulously clean she kept the little that there was of it.
-
-===Chinese===
-「他们来啦！」索妮娅喊道。窗口冒出三套美国海军制服。
-
-「这儿地方再宽绰些就好了。」芬妮·伊万诺夫娜叹道。可就这么一点点地方，她却收拾得一尘不染、无可挑剔。
-
-===Original===
-“*I*’m forever *blow*‑ing bub‑*bles*,” hissed the gramophone.﻿ ﻿…
-
-===Chinese===
-「*我*永——远在*吹*泡——*泡*，」留声机嘶嘶地唱。……
-
-===Original===
-“*Fu*﻿—fu fu fu *fu*﻿—fu fu﻿—” whistled Nikolai Vasilievich. And, forgetful of her prodigal baronial spouse, Sonia dodged the chairs and sofa in the embrace of Holdcroft, while Kniaz sat in his corner seat, a little in the way, and read his paper and sucked sweets.
-
-===Chinese===
-「*夫*——夫夫夫*夫*——夫夫——」尼古拉·瓦西里耶维奇吹着口哨。索妮娅全然忘掉了她那位挥霍无度的男爵夫君，偎在霍尔德克罗夫特怀里绕着椅子沙发躲闪腾挪；公爵（Kniaz）坐在他那个角落座位上——多少有点碍事——看他的报，嘬他的糖。
-
-===Original===
-“You want to go?” Fanny Ivanovna looked at Nikolai Vasilievich with a solicitude that suggested a desire to anticipate his wishes. “All right. We’ll have our tea now. Sonia! Nina! Vera! Tea.”
-
-“There’s no hurry,” he calmed her.
-
-===Chinese===
-「你想出去？」芬妮·伊万诺夫娜望着尼古拉·瓦西里耶维奇，那份关切里透着一股想抢先把他的心愿料到、替他办到的意思。「好吧。咱们这就喝茶。索妮娅！尼娜！薇拉！上茶。」
-
-「不用急。」他安抚她道。
-
-===Original===
-During tea he was hilarious. He had been out in the streets and mixed with the crowds. What hilarious, happy crowds! The change had come about at last. Something would happen *now*. He said he thought it would be a few days only till the thing was finally settled. He meant to go and see some of the new ministers. A quite decent Government, it seemed; and what good order, all things considering. The Social-Revolutionaries had a double platform; they appealed to those who had no use for international militarism on revolutionary grounds, and to those who had no use for revolution on national grounds. And Nikolai Vasilievich thought that such broad-minded, reasonable people could not fail to see his point as regards the goldmines. I sat listening to him and in my influx of sudden happiness eating more than I really wanted to; for I felt she was *à moi* once more.
-
-===Chinese===
-喝茶的时候，他兴致极高。他上街去过了，跟人群混在一处。多么欢畅、多么快活的人群啊！变局总算来了。*如今*就要出事了。他说，他看只消几天功夫，事情就会彻底见分晓。他打算去拜见几位新部长。这届政府瞧着相当像样；通盘算来，秩序也实在不错。社会革命党人持的是双重纲领：一面以革命的理由去笼络那些不要国际军国主义的人，一面以民族的理由去笼络那些不要革命的人。而尼古拉·瓦西里耶维奇认为，这样胸怀宽大、通情达理的人，不可能看不出他在金矿问题上的道理。我坐着听他讲，一阵突如其来的幸福涌上来，吃得超过了本想吃的分量；因为我觉得她又*属于我*（à moi）了。
-
-===Original===
-He went out at last, and Fanny Ivanovna shut the door behind him. She looked at me, smiled, and then heaved a little sigh. “I let him do as he pleases,” she said. “Perhaps it’s better so. We’ll see.﻿ ﻿…”
-
-===Chinese===
-他终于出去了，芬妮·伊万诺夫娜在他身后把门关上。她望望我，微微一笑，随后轻轻叹了口气。「我随他去，」她说，「也许这样更好。走着瞧吧。……」
-
-===Original===
-As it darkened we took Olya home, and trailing our feet in the deep snow, carried the uncomfortably heavy gramophone, and marched in various formations, halted, marched again, and then, towards the climax, carried Nina in a burial procession. At the Olenins we danced again, I claiming Nina and the three American boys having to put up with what was “second best.” Madame Olenin, a suckling in a jumper at her breast, stood in the doorway and watched. A ten-years-old military cadet had followed her into the room and also stood in the doorway, in a civilian overcoat, and gaped at us. “Our Peter,” said she, “is a loyal little monarchist and refuses to take off his shoulder-straps in spite of the Red coup d’état.” The maternal hand stroked the offspring’s hair in a tender gesture. “But I made him put on this civilian overcoat on top. It isn’t safe, you know.”
-
-===Chinese===
-天擦黑的时候，我们送奥莉娅回家，脚在深雪里拖沓着，抬着那架沉得难受的留声机，一会儿排成这种队形、一会儿立定、一会儿又开步走，末了到了高潮处，还抬着尼娜走了一程出殡的行列。到了奥列宁家我们又跳起舞来，我独占了尼娜，三个美国小伙子只好领受「二流」的份儿。奥列宁夫人（Madame Olenin）怀里抱着个穿毛衫的奶娃娃，站在门口望着。一个十岁的士官生跟着她进了屋，也站在门口，身上罩一件平民大衣，张着嘴呆望我们。「咱们的彼得（Peter），」她说，「是个忠诚的小君主主义者，尽管发生了红色政变，也死活不肯摘下他的肩章。」做母亲的手温存地抚着孩子的头发。「不过我让他外头罩上这件平民大衣。您知道，这可不安全。」
-
-===Original===
-I came up and cuddled little Fanny in a rather inefficient fashion and lavished unmitigated praise, as is the classic way when talking to a mother of her babe. And then little Fanny, as is the classic way with babies, for no apparent cause, began howling, howling without rhyme or reason. I was made to play the piano, and I was pleasantly aware that Nina advertised me and showed me off as though I was her own special merchandise. The snow in the yard was pink from the sun as we jumped about on the sofa. She took water in her mouth and blew it out into my face, whereon I got her into a corner and slapped her hard, while the others looked on in amusement. She was trying to bite my hands; and then as we went out she *would* insist on fastening my overcoat.
-
-===Chinese===
-我走上前去，颇为笨手笨脚地搂了搂小芬妮，又滥施了一番毫不打折扣的赞美——这是同做母亲的谈论她娃娃时的经典路数。接着小芬妮也照婴儿的经典路数，无缘无故地嚎啕起来，没来由没道理地嚎个不停。大家又让我去弹钢琴；我愉快地觉察到，尼娜在替我作宣传、拿我炫耀，仿佛我是她一件特别的专卖品。我们在沙发上蹦跳的时候，院子里的雪被太阳映得粉红。她嘴里含了口水，噗地喷到我脸上；我便把她逼进一个角落，狠狠地拍她，其余的人饶有兴味地在旁看着。她一个劲儿想咬我的手；随后临出门，她*偏*非要给我扣上大衣不可。
-
-===Original===
-The others trailed behind, and we could hear their laughter growing fainter as we walked ahead. The snow creaked agreeably beneath our feet. It was five o’clock and there were the first signs of twilight. We passed the sombre silhouette of their little wooden house. Oh, how sad were these things in the winter.﻿ ﻿… Darkness was swiftly setting in. We crossed the wood. The tall pine-trees, covered with a thick coating of snow, stood mute and dreaming in the twilight; only their peaks moved ever so gently to and fro, murmuring some vague complaint.
-
-===Chinese===
-其他人拖拖拉拉跟在后面，我们走在前头，听得见他们的笑声越来越轻。雪在我们脚下发出悦耳的咯吱声。五点钟了，暮色初上。我们走过他们那座小木屋黑黢黢的轮廓。哦，这些东西在冬天里多么叫人伤心。……黑暗迅速地合拢来。我们穿过树林。高大的松树披着厚厚的积雪，在暮色里默默伫立，恍如梦中；只有树梢极其轻柔地来回摇摆，絮絮叨叨地诉着一段说不清的委屈。
-
-===Original===
-Then, suddenly, we came out into the open and saw the sea. Clad in an armour of ice, it was as smooth as a mirror. Here and there a monstrous snow-covered lump rose from the surface. The sky was grey and fretful and darkness fell upon us with every minute. The sun, as it set, slowly cast a feeble red flame on the sea chained in ice, and the crescent moon spread a yellow light over the surface, glimmering in varied colours on the ice, the snow, the glaciers. The wind strengthened and the frost pricked at my ears.
-
-===Chinese===
-随后，我们猛然走到空旷处，看见了海。海披着一副冰的铠甲，平滑如镜。东一处西一处，水面上升起一座座覆雪的庞然巨块。天空灰沉沉的，烦躁不安，黑暗一分钟一分钟地压到我们头上。西沉的太阳把微弱的红焰缓缓投在为冰封锁的大海上，一弯新月在海面铺开一片黄光，在冰上、雪上、冰川上闪出变幻不定的色彩。风紧起来，霜针刺着我的耳朵。
-
-===Original===
-“Say something! Say something!”
-
-“What shall I say?”
-
-===Chinese===
-「说点什么呀！说点什么呀！」
-
-「说什么呢？」
-
-===Original===
-“Why, you’re worse than Kniaz!” I exclaimed.
-
-She smiled.
-
-===Chinese===
-「哎呀，你竟比公爵还不如！」我嚷道。
-
-她微微一笑。
-
-===Original===
-“Say that the sea is a dazzling sight, that the moon is﻿ ﻿… well, anything you like, that the sun is red copper.”
-
-===Chinese===
-「你就说，这海真是耀眼好看，这月亮是……唉，随你怎么说吧，说这太阳是红铜。」
-
-===Original===
-She looked as though all this was nothing, but she alone was real. “Why falsify the tone? It’s there: I can see it.”
-
-===Chinese===
-她的神情，仿佛这一切都算不得什么，唯有她一个人是真实的。「何必歪曲这个调子？它就在那儿：我看得见。」
-
-===Original===
-“Is this not beautiful then? You’re an amazing creature! One doesn’t know which side to get hold of you. I talk to you about﻿ ﻿… about﻿ ﻿… *this*” (a florid gesture to the sea). “You tell me it is false.”
-
-===Chinese===
-「那么这难道不美吗？你真是个奇妙的家伙！人家都不知道该从哪一头亲近你。我跟你谈……谈……*这个*」（朝大海做了个浮夸的手势）「你却跟我说，这是虚假的。」
-
-===Original===
-“*This*” (an imitative florid gesture) “is all right. But please don’t talk about it to me.”
-
-===Chinese===
-「*这个*」（学了一个同样浮夸的手势）「倒是挺好。可是请别拿它来跟我谈。」
-
-===Original===
-She was silent.
-
-“I liked you this morning,” she said then. “But *now*﻿—!”
-
-===Chinese===
-她不作声了。
-
-「今天早上我是喜欢你的，」她随后说。「可是*现在*——！」
-
-===Original===
-“You see, the trouble is,” said I, “that you can’t talk of anything but foxtrots.”
-
-===Chinese===
-「你瞧，麻烦就在于，」我说，「你除了狐步舞，什么也谈不成。」
-
-===Original===
-“Last night at the American dance,” she said, “I danced with Ward.”
-
-“I know, I saw you,” I said in a tone of condemnation.
-
-===Chinese===
-「昨晚在美国人的舞会上，」她说，「我同沃德跳了舞。」
-
-「我知道，我看见了。」我用谴责的口吻说。
-
-===Original===
-“He’s very nice; I like him; but I can’t talk of anything to him. He asked me, ‘Do you like foxtrots?’ I said, ‘Yes.’ And when later on we danced the waltz, he said, ‘Do you like waltzes?’ And I said, ‘Yes.’ And he said. ‘I like them too.’ ”
-
-===Chinese===
-「他人很好，我也喜欢他；可是我跟他什么也谈不成。他问我：『你喜欢狐步舞吗？』我说：『喜欢。』后来我们跳华尔兹的时候，他问：『你喜欢华尔兹吗？』我说：『喜欢。』他说：『我也喜欢。』」
-
-===Original===
-“There you are!” I cried triumphantly. “You’ve got to stick to me and sack all the rest!”
-
-===Chinese===
-「这不结了！」我得意洋洋地喊道。「你就得守住我，把其余的人统统开除！」
-
-===Original===
-“You are nice,” she said, “and there are days when I like you﻿—though *you* never know when they are. But﻿ ﻿… I can’t talk to you.”
-
-===Chinese===
-「你是挺好的，」她说，「也有我喜欢你的日子——虽然*你*从来不知道是哪些日子。可是……我跟你谈不成。」
-
-===Original===
-And she added, “I am going home.”
-
-===Chinese===
-她又补了一句：「我要回家了。」
-
-===Original===
-The sun contracted and grew more red and feeble as the moon shone brighter and cast an even yellow light upon the space around us. Fretful fantastic shadows flitted across the ice. Objects about us grew black. Darkness was now hard upon us.
-
-===Chinese===
-太阳收拢了，变得更红、更弱；月亮却越发亮了，把一片均匀的黄光洒在我们四周的空间上。烦躁的、奇幻的影子掠过冰面。我们周围的物件都黑了下来。黑夜这时已经紧逼到我们头上了。
-
-===Original===
-We returned by moonlight that glimmered on the snow.
-
-===Chinese===
-我们踏着月光回去，月光在雪上莹莹地闪。
-
-### V / 五
-
-===Original===
-When the train arrived at Omsk, the new regime of Kolchak had been established. The Admiral was distinctly pleased with the change; for he no longer believed in granting the Russian people a Constituent Assembly because he had grounds for thinking that the Russian people, if given this opportunity, would take advantage of it and elect a government other than that of Kolchak. And the Admiral was rather fond of little Kolchak, whose interpretation of democracy was that of denying the people the choice of government until such time as by some vague, mysterious, but anyhow protracted, system of education he hoped their choice would fall upon his own administration. We lived in our train, a verst or thereabouts from the station﻿—a thoroughly unwholesome place; and the Admiral diverted most of his time by throwing empty tobacco tins at the pigs that dwelt in the ditches around the train. “You have no conception what a pig a pig really is,” he said, “till you see an Omsk pig.”
-
-===Chinese===
-火车抵达鄂木斯克（Omsk）时，高尔察克（Kolchak）的新政权已经建立。海军上将对这一变故显然颇为满意；因为他已不再相信该让俄国人民拥有一届立宪会议了——他有充分的理由认为，俄国人民一旦得到这个机会，准会乘机用上一用，选出一个高尔察克以外的政府。何况海军上将还挺喜欢小个子的高尔察克，此君对民主的诠释是：先不许人民选择政府，直等到有朝一日——靠某种含糊其辞、神神秘秘、反正旷日持久的教育体系——他指望人民的选择会落到他本人的政府头上。我们住在自己的火车上，离车站一俄里（verst）上下——那地方极不利于健康；海军上将的大半时光，便靠朝那些栖居在车厢四周沟里的猪扔空烟草罐来打发光阴。「你要是没见过鄂木斯克的猪，」他说，「就无从想象猪究竟能猪到什么份上。」
-
-
-===Original===
-“Splendid!” said Sir Hugo. “Splendid!”
-
-“There she goes again!” yelled the Admiral, and hit an old big sow with a Navy Cut tobacco tin.
-
-===Chinese===
-「妙极了！」雨果爵士（Sir Hugo）说。「妙极了！」
-
-「瞧它又跑了！」海军上将在高叫，一只「Navy Cut」牌烟草罐掷中了一头老大的母猪。
-
-
-===Original===
-“Splendid effort!” said Sir Hugo. “Splendid effort!”
-
-“I give dem h‑h‑hell!” roared General Bologoevski. “Damrotten pigs!” But, as usual, his threat remained an empty one.
-
-===Chinese===
-「掷得漂亮！」雨果爵士说。「掷得漂亮！」
-
-「我给、给他们点厉害瞧瞧！」博洛戈耶夫斯基（Bologoevski）将军咆哮道。「烂、烂透的死猪！」然而一如既往，他的威胁仍旧是句空话。
-
-
-===Original===
-But while most of us were very much at sea as to why exactly we had arrived at Omsk, Nikolai Vasilievich seemed immune from doubt. Nikolai Vasilievich, suspicious of the punitive expedition, had arrived at the seat of the anti-Bolshevik Administration to seek redress and compensation in regard to his goldmines. I think it was chiefly for my British uniform that Nikolai Vasilievich asked me to accompany him on his visit to the General at the General Staff, before whom he was going to lay his case. I noticed that Nikolai Vasilievich had always had a curious habit of establishing some connection between his personal grievance and some powerful outside influence, as, for example, the general question of Allied intervention; and he insisted that he and we and intervention were really all one affair, and that hence a favourable solution of his financial difficulties was all part and parcel of that scheme which aimed at the defeat of Bolshevism.
-
-===Chinese===
-但是，我们多数人对于自己到底为什么到了鄂木斯克，实在如在五里雾中；尼古拉·瓦西里耶维奇却仿佛百疑不侵。尼古拉·瓦西里耶维奇疑心是讨伐队捣的鬼，于是来到这反布尔什维克政府的所在地，要为自己的金矿讨个昭雪、索赔一笔。我想，尼古拉·瓦西里耶维奇之所以要我陪着去见总参谋部（General Staff）的那位将军——他预备在这位将军面前陈述案情——多半是看中了我这身英国军装。我注意到，尼古拉·瓦西里耶维奇向来有个古怪的习惯，总要在他的私人冤屈同某种强有力的外来势力之间建立起联系，比如协约国干涉这一总问题；他一口咬定，他本人、我们大家、还有干涉，实在全是同一件事，因此他那桩财政困难的圆满解决，也正是那个旨在击溃布尔什维主义的整体计划中不可分割的一部分。
-
-
-===Original===
-We entered a large dirty waiting-room where crowds of petitioners awaited their turn with a patience that bordered on spiritual resignation: after the Russian manner they all desired to see the head man personally, whose life was consequently spent in interviews. A nasty dirty little woman with a nasty dirty little child, pointing at me with a dirty finger, was saying to her howling offspring, in an attempt to pacify her next-of-kin, “Is that your daddy, is he? Is that your daddy?”
-
-===Chinese===
-我们走进一间宽大而肮脏的候见室，一群群请愿者排着队等候轮到自己，那份耐心已近乎出世的听天由命：按俄国人的做派，人人都想亲自见到头号人物，于是头号人物的一生便尽耗在接见之中了。一个邋遢肮脏的小女人，带着个邋遢肮脏的小娃娃，正用一根脏手指头指着我，一心要安抚她那嚎哭的至亲骨肉：「那是你爸爸，是不是呀？那是你爸爸？」
-
-
-===Original===
-The General was an elusive person, a wily man, a master in the art of compromise. He was the idol of the Allies. He was one of those few who could so wangle things, so balance favours, as to please at once all the multitudinous Allies and even curry favour with a large majority of Russians. His habitual procedure was this. If an Ally asked him, for example, for the allotment of a certain building, he always promised without reserve. Then the Russian organization in possession of that building would at once cry out in protest; and he immediately assured them that they would be allowed to keep the building: the whole matter, he explained, was a mere misunderstanding. Then the Russian organization stayed, and when the Ally came to take the building over they referred the Ally to the General. And when the Ally came to him and asked for explanation, the General, with a charming smile, would say, “Well, you see that building is not really suitable for your use. I will find you a better one.” Then the Ally waited. He must have time, the General said; and actually he played on time, on “evolution.” And in the meantime there was a coup d’état; or the Russian organization went bankrupt; or the particular Allied representative who had been worrying him was replaced by another, with whom the General would begin again at the beginning; or the Allied troops were about to be withdrawn; or the city was recaptured by the Sovets; or there was a fire and the correspondence was buried in the flames. He was a man who had no use whatever for “free will” and played entirely on “predestination.”
-
-===Chinese===
-这位将军是个难以捉摸的人物，一个狡黠的老手，妥协艺术的大师。他是协约国的偶像。天下能把事情这样蒙混摆布、把人情这样左右权衡，一下子讨得芸芸众协约国个个欢心、甚至还能笼络住绝大多数俄国人的，寥寥可数，他便是其中之一。他的惯用章程如下：譬如某协约国请他拨一所房子，他总是毫无保留地一口应承。于是占用那所房子的俄国机构立刻嚷嚷抗议；他便马上向他们担保，这房子照旧归他们用：整个这件事，他解释说，纯属误会。于是俄国机构照住不误；等协约国来接管房子，他们便把协约国指点到将军那里去。等协约国到他跟前讨个解释，将军便带着迷人的微笑说：「唉，您瞧，那所房子其实并不合您使用。我给您找一所更好的。」于是协约国便等。总得给他点时间，将军说；实际上，他玩的就是时间，玩的就是「演变」。而这期间，不是政变发生了；就是那家俄国机构破了产；再不然，就是那个搅得他不宁的协约国代表换了人，将军便同新来的再从头开始；要么协约国军队眼看要撤；要么城市被苏维埃（Sovets）重新攻克；要么一场大火，把往来公文统统葬入火海。这个人对「自由意志」毫无用处，玩的全是「宿命」。
-
-
-===Original===
-The General listened to Nikolai Vasilievich’s emotional narrative in a friendly manner, and smiling pleasantly he rose and shook hands, as if to show that the interview was at an end, saying, “You may rest assured that it will be quite all right. Call again one of these days.”
-
-Nikolai Vasilievich went out, beaming. “Well,” he said, “it seems settled.” I tendered my heartiest congratulations.
-
-===Chinese===
-将军友好地听完了尼古拉·瓦西里耶维奇声情并茂的叙述，随即满面愉快地起身握手，仿佛以此表明接见到此为止，口中说道：「您尽管放心，一切都会妥妥当当的。过些日子再来一趟吧。」
-
-尼古拉·瓦西里耶维奇满面红光地走了出来。「喏，」他说，「看来是定下来了。」我向他致以最衷心的祝贺。
-
-
-===Original===
-Then “one of these days” we called upon the General a second time. Nikolai Vasilievich laid great stress on the dastardly action of the Czechs﻿—that nation just then being out of court with the government at Omsk﻿—but the General merely said, “Wait till the Supreme Ruler returns from Perm. I can do nothing without the Supreme Ruler.”
-
-===Chinese===
-于是，到了「过些日子」，我们第二次拜访将军。尼古拉·瓦西里耶维奇着重陈说捷克人（Czechs）的卑劣行径——那个民族当时正失宠于鄂木斯克政府——将军却只说：「等最高执政（Supreme Ruler）从彼尔姆（Perm）回来再说。没有最高执政，我什么也办不成。」
-
-
-===Original===
-Nikolai Vasilievich then waited for the return of the Supreme Ruler; and presently we called again. The General’s manner, as he received us, was considerably less sunny than it had been on the two previous occasions. “You have been here before,” he greeted Nikolai Vasilievich. “You must have patience and wait.”
-
-“*Wait?*” asked Nikolai Vasilievich in a tone of secret terror, the terror of a man who had been doing naught else all his life﻿—and knew its meaning.
-
-===Chinese===
-于是尼古拉·瓦西里耶维奇便等最高执政回来；不久我们再度登门。将军接待我们时的那副态度，比起前两回来，可就逊色得多了。「您来过了。」他招呼尼古拉·瓦西里耶维奇道。「您得有耐心，等着。」
-
-「*等*？」尼古拉·瓦西里耶维奇问，声音里含着一种隐秘的恐怖——那是一个一辈子没干过别的、专事等待的人的恐怖——他深知此中三昧。
-
-
-===Original===
-“Yes, I advise you to wait. Have patience.”
-
-“How long?” asked Nikolai Vasilievich.
-
-“How do I know?” the General replied. “Wait﻿—and you will see.”
-
-===Chinese===
-「是啊，我劝您等。要有耐心。」
-
-「等多久？」尼古拉·瓦西里耶维奇问。
-
-「我哪儿知道？」将军答道。「等着——自见分晓。」
-
-
-===Original===
-Now, was it that Nikolai Vasilievich had waited long enough and seen nothing? Was it that in the circumstances he thought it sounded too much like a mockery? Or was it the explosion of that brewing restlessness that he had gathered in the years of intermittent waiting: the last puff of ineffectual remonstrance before his final sinking into hopeless resignation? But suddenly Nikolai Vasilievich went wild. I had never seen him in that state before. He abused the General in immoderate terms. He accused him first of turning honest people into Bolsheviks; then of being in the pay of Moscow. He threatened to lead a rebellion against the Kolchak State. Nikolai Vasilievich ceased to be a man and became an incarnation: Man having lost his patience: Humanity gone wild in the waiting. He thundered forth at the adversary, and his ruined hopes were the woes of Humankind. Then, coming to the end of his intellectual resources, but far from having yet exhausted his spiritual wrath, he made reference to the Day of Judgment. The door into the chancery flew open, and the Chief of Staff, the Aide-de-camp, and heads of various departments dashed upon the scene, wondering what on earth had happened; and shouting loudly Nikolai Vasilievich hurled abuse upon the Chief-of-Staff, the Aide-de-camp, and the heads of various departments. And then in the waiting-room he went for a stray Admiral, a petitioner like himself, and hurled abuse at him as well.
-
-===Chinese===
-那么，是尼古拉·瓦西里耶维奇等得够久了、却什么也没等着吗？是他觉得处在此情此景，这话听上去未免太像嘲弄了吗？还是他多年断断续续的等待里积攒下的那股酝酿中的躁郁，此刻来了个总爆发：那是他终于沉入绝望的听天由命之前，最后一口徒劳抗议的喘息？总之，尼古拉·瓦西里耶维奇突然发狂了。我从没见过他这副模样。他破口痛骂将军，用字毫无节制。他先是指控他把老实人通通变成了布尔什维克；继而指控他领着莫斯科的津贴。他扬言要率众造反，反抗高尔察克的国家。尼古拉·瓦西里耶维奇不复是一个人，而成了一尊化身：失了耐心的人：在等待中发狂的人类。他向着对头雷霆般怒喝，他那破灭的希望便是全人类的灾殃。随后，智慧的库存告罄——心头之怒却远未泄尽——他便援引起最后审判日（Day of Judgment）来。通办公室的门砰地弹开，参谋长（Chief of Staff）、副官（Aide-de-camp）和各部门的首脑一拥而出，不知究竟出了什么事；尼古拉·瓦西里耶维奇高声叫骂，朝着参谋长、副官和各部门首脑痛骂不止。接着到了候见室，他又冲着一位不知打哪儿冒出来的海军上将——一位同他一样的请愿者——也照样骂了一通。
-
-
-===Original===
-“All right,” the General said at length. “All right. If you won’t be reasonable, I shall have to resort to the recognized procedure. Guard!” And he ordered them to take Nikolai Vasilievich away. Nikolai Vasilievich still raged and fluttered, and the guards came up to him with signs of deference and indecision. “Come on, sir,” they persuaded him, “he really means it.” And taking him each under one arm, they dragged him out into the open.
-
-===Chinese===
-「好了，」将军终于开口。「好了。您要是不讲道理，我就只得诉诸规定程序了。卫兵！」他随即下令把尼古拉·瓦西里耶维奇带走。尼古拉·瓦西里耶维奇兀自咆哮扑腾，卫兵们走上前去，一脸又恭敬又拿不定主意的样子。「走吧，先生，」他们劝他，「他这回可是当真的。」随后一人一边架住他的胳膊，把他拖到了露天里。
-
-
-===Original===
-We walked back to the train.
-
-“What those people will not realize,” I took it up to humour him, “is that you can’t live on nothing. Waiting doesn’t feed you, and waiting doesn’t clothe you; and when you have a family﻿—”
-
-===Chinese===
-我们步行回火车去。
-
-「那些人不肯明白的是，」我接过话头，顺着哄他，「人不能靠喝西北风活着。等待不能当饭吃，等待不能当衣穿；再说，一个人要是还有家小——」
-
-
-===Original===
-“Of course, one can borrow,” said Nikolai Vasilievich.
-
-“Yes, of course,” I agreed.
-
-===Chinese===
-「当然，还可以借嘛。」尼古拉·瓦西里耶维奇说。
-
-「是啊，当然。」我附和道。
-
-
-===Original===
-Fanny Ivanovna greeted him with “Well, Nikolai, is it all arranged?”
-
-A fiendish look came on his face, as though he said, “The hell it is!” and all the more fiendish because he did not say it.
-
-===Chinese===
-芬妮·伊万诺夫娜迎着他便问：「喏，尼古拉，都安排妥当了吗？」
-
-他脸上现出一副凶相，仿佛在说：「妥个鬼！」而且正因为他没有说出口，那副凶相便愈发凶了。
-
-
-===Original===
-She sighed conspicuously. And her sigh gave him a nervous shudder. A look of hate came into his steel-grey eyes. “She even sighs offensively,” he said to me, “as though she meant to charge me with the necessity of doing so.”
-
-===Chinese===
-她引人注目地叹了口气。这一叹，叫他不免神经质地一颤。他那双铁灰色的眼睛里浮起憎恨的神色。「她连叹气都带着冒犯，」他对我说，「仿佛存心认定这口气非叹不可，而这笔账须记在我名下。」
-
-
-===Original===
-“Nikolai!” she cried, “don’t let yourself go before strangers. What will Andrei Andreiech think of you! You know I am not to blame because the mines won’t pay. And you ought to remember that I advised you to sell them long ago, and if you had listened to me then we shouldn’t have been in this plight. Well, well, it’s no use quarrelling now. We’ve got to wait, that’s all.”
-
-===Chinese===
-「尼古拉！」她喊道，「当着外人的面，可别由着性子撒开来。安德烈·安德烈伊奇要怎么看你呢！你知道，矿不肯出钱，怪不得我。你也该记得，我早就劝你把矿卖掉，当时你要是听了我的话，咱们如今何至于落到这步田地。唉，唉，如今吵架也没用了。咱们只好等，仅此而已。」
-
-
-===Original===
-The ironic fascination of the situation at this point proved irresistible. “There’s an English proverb,” I supplied: “ ‘All things come to him who waits.’ ”
-
-===Chinese===
-到了这一步，这局面中的反讽魅力实在叫人抵挡不住。「英国有句谚语，」我凑上一句：「『凡是等待的人，终会得到一切。』」
-
-
-===Original===
-“Hm!” said Nikolai Vasilievich.
-
-“And there’s another one: ‘Rome wasn’t built in a day.’ ”
-
-“Excellent proverbs!” he said dryly.
-
-===Chinese===
-「哼！」尼古拉·瓦西里耶维奇说。
-
-「还有一句：『罗马不是一天建成的。』」
-
-「好极了的谚语！」他干巴巴地说。
-
-
-===Original===
-Kniaz popped his head out from behind the paper, like a mouse, and added, “There’s our own Russian proverb, too: ‘The slower you drive the farther you get.’ ”
-
-“You, Kniaz, had better read your paper,” retorted Nikolai Vasilievich acidly. “What does it say in there?”
-
-===Chinese===
-公爵从报纸后面探出头来，活像只耗子，也跟着补上一句：「咱们俄国也有自己的谚语：『赶路赶得越慢，走得反倒越远。』」
-
-「你呀，公爵，还是看你的报纸吧，」尼古拉·瓦西里耶维奇尖酸地抢白道。「报上都说了些什么？」
-
-
-===Original===
-I stood at the window of the stationary train and watched the sinking landscape dissolve in the gathering gloom about us. Why did the winter air seem so acutely strange, as if charged with something, a kind of tenderness, a warm, transfiguring love﻿ ﻿… ? Nikolai Vasilievich came to my side and watched, his hands in his trouser pockets.
-
-===Chinese===
-我站在那列停驻不动的火车的窗前，望着渐渐沉没的景色在我们四周聚拢的昏暝里消融。为什么冬日的空气显得这般尖锐地异样，仿佛饱含着什么——一种柔情，一种温暖的、令人焕然一新的爱……？尼古拉·瓦西里耶维奇踱到我身旁，双手插在裤袋里望着。
-
-
-===Original===
-“Pigs in the ditches,” he brooded, “pigs in offices, everywhere.﻿ ﻿… A town of pigs. That General﻿ ﻿… oh! what a pig.﻿ ﻿…”
-
-===Chinese===
-「沟里是猪，」他幽幽地自语，「办公室里也是猪，到处都是……一座猪的城。那位将军……哦！好一头猪……」
-
-### VI / 六
-
-===Original===
-The “affiliation” of Eisenstein into our “society” was a tribute to his own unflagging perseverance. It so happened that while in Vladivostok the Admiral had been in urgent need of a dentist, and quite by accident he tumbled against Eisenstein, who had set up a practice there. The Admiral, though he loathed all Jews, was yet favourably impressed by Eisenstein because on his first visit to him he heard Eisenstein engage in a vigorous cursing of his Chinese servant. He liked to see a man who knew how to put “these people” in their places, a man who knew how to assert his own authority, a man who did not talk about “equality” and suchlike tosh (discordant with his sentiment), “utopia,” “socialism,” and that sort of thing, you know, that has made the world, etc. etc. There was altogether too much Bolshevism abroad, and the vigorous action of the dentist with his Chink appealed to him unspeakably.
-
-“This clamouring for allowing men from below to come up to the top and not imposing individuals of the old governing class from above,” he said. “All damned well to talk like that, but in the meantime is anarchy to be allowed to continue unchecked? Apparently so.”
-
-“Orright! Orright!” said Eisenstein.
-
-===Chinese===
-爱森斯坦（Eisenstein）得以「加盟」我们这个「社交圈」，不能不归功于他自己那份锲而不舍的坚忍。事情是这样的：海军上将当时在符拉迪沃斯托克（Vladivostok），急等着寻一位牙医，纯属偶然，撞上了在那儿开业行医的爱森斯坦。海军上将虽然厌恶一切犹太人，对爱森斯坦却颇有好感，因为头一回登门，便听见爱森斯坦正起劲地痛骂他的中国仆人。他就爱看这种男人：懂得怎样把「这号人」收拾得服服帖帖，懂得怎样立起自己的威风，不谈「平等」之类的废话（与他心气不投），不谈「乌托邦」啦、「社会主义」啦那一套——你知道，就是那号把世界搅和成今天这般模样的劳什子，等等，等等。世上布尔什维主义本来就闹得太凶，而这位牙医整治中国佬的凌厉手段，更让他说不出的受用。
-
-「如今又吵吵嚷嚷，说什么要容许底下的人升到顶上去，不要再从顶上把旧统治阶级的人物强派下来，」他说。「这么讲讲固然痛快，可是这当口，难道就任凭无政府状态毫无节制地继续下去么？看来正是如此。」
-
-「奥赖特！奥赖特！」（Orright! Orright!）爱森斯坦应道。
-
-===Original===
-This seemed the only word he knew in English. But it did not baffle him in the least; indeed he preferred to converse in English by means of its continual solitary use to any reasonable conversation in Russian; and when the Admiral spoke Russian to him he still replied, “Orright! Orright!” The Admiral had found him an amazing dentist. The Admiral’s teeth and dentistry seemed the subject he was least interested in of all. He talked politics and finance. At intervals strange men and women of a strong Hebrew strain would run into the room, and Eisenstein, leaving the Admiral with his mouth wide open and cotton-wool stuck under his tongue, would exchange queries in a quick and agitated manner with these dark intruders. The Admiral would hear such phrases as “What is the yen today? How much is the dollar?” And if the Admiral chanced to touch the question of finance, Eisenstein would pounce upon him with inquiries: “Do you want dollars? How many dollars? Or can I sell you francs?” Or suddenly he would ask the Admiral to recommend his being made a British subject. Where was the difficulty? He could always change his name Eisenstein to Ironstone, which, he believed, sounded jolly well in English.
-
-===Chinese===
-这似乎是他唯一会说的英文词。可这一点儿也难不倒他；不但如此，比起用俄语正正经经谈一回话，他倒更乐意光凭这一个词的反复独用来讲英语；海军上将对他讲俄语，他照样回答「奥赖特！奥赖特！」在海军上将眼里，他成了个了不得的牙医。而海军上将的牙齿和牙科这门学问，似乎偏偏是他一切话题里最不感兴趣的一桩。他谈政治，谈金融。时不时地，有些带着浓厚希伯来血统的陌生男女冲进屋来，爱森斯坦便撇下海军上将——嘴张得老大，舌头底下还塞着药棉——急促而慌乱地同这些黝黑的不速之客彼此盘问。海军上将会听见这样的句子：「今天的日元是多少？美元什么价钱？」海军上将若碰巧触及金融问题，爱森斯坦便扑将上来连声追问：「您要美元吗？要多少美元？要不我卖给您法郎？」再不然，他会忽然求海军上将保举他入英国籍。这有什么难处？他满可以把爱森斯坦这个姓改成「艾恩斯通」（Ironstone，意即「铁石」）——据他相信，这个姓用英语念起来响亮极了。
-
-===Original===
-In a crisis he would suddenly drop his instruments on the floor and rely upon his naked hands, which by the way, he never washed between his clients. He was always one of two things: either extremely optimistic, when he said that the most violent pain was nothing; or very pessimistic, when he said that nothing could be done to alleviate the pain. Sometimes he was extremely indolent and said that nothing was required to be done and all was well; and sometimes violently enthusiastic for huge undertakings, for the most drastic and sweeping reforms, for extracting all the remaining teeth in the Admiral’s mouth and substituting gold all over, and all sorts of crowns and bridges of his own invention that ran into four-figure dollars and were evidently going to hang loose in the Admiral’s mouth. All the while he would talk and inflict his own political views on his clients, which were that the English were both fools and clever knaves: the apparent contradiction did not disturb him in the least; and if the Admiral showed any inclination to contradict some amazing insinuation, he would just press the needle a little and manipulate it on the nearest nerve in the tooth and so silence all opposition. He would talk of the exchange at Vladivostok and of how easy it was to make money, and when asked how to do it he would say you had only to turn one currency into another, whether yen, dollars, sterling or roubles, and a vast fortune was assured you, evidently quite irrespective of the order of turnover, or the particular currency, or the amount employed, or the rate at which the transactions were being effected. He would talk all the while, never stopping the whole time the client was there; and then at the finish stick a piece of saturated cotton-wool into any hole in any tooth, take no heed of your protests, and tell you to come again any time, any day﻿—when he would keep you waiting for whole hours at a stretch. He would see you out, shouting in the passage in reply to any question you might have put: “Orright! Orright!” as he closed the door upon you; and then turn to the next patient.
-
-===Chinese===
-一到危急关头，他会忽然把手里的器械往地板上一撂，全凭一双裸手来对付——顺便说一句，这双手在病人与病人之间是从不洗的。他永远处在两种状态之一：要么极度乐观，说再剧烈的疼痛也不算一回事；要么非常悲观，说这疼痛怎么也没法子减轻。有时他懒到了家，说什么都用不着做，一切都好好的；有时又狂热地热中庞大工程，热中最猛烈、最彻头彻尾的改革，热中于把海军上将嘴里剩下的牙齿统统拔尽，通通换成金的，再给他满口装上自行发明的各式牙冠牙桥——价钱直上四位数的美元，而且明摆着将在海军上将嘴里松松垮垮地晃荡。整个工夫他都在讲话，把自己的政治见解强加给病人：英国人既全是傻瓜，又是精明的骗子——这表面上的自相矛盾丝毫搅扰他不得；而海军上将若是对某句惊人的含沙射影露出一点想反驳的意思，他只消把针往里稍稍一按，在牙齿就近的神经上捻动一番，于是天下一切反对的声音就此哑然。他会大谈符拉迪沃斯托克的外汇行情，谈挣钱何等容易；人家问他怎么个挣法，他就说，你只消把一种货币换成另一种货币，管它是日元、美元、英镑还是卢布，一大笔财产便稳稳到手——而且显然全不管兑换的先后次序，不管具体是哪种货币，不管动用多少本钱，也不管这些交易按什么汇率成交。他从头讲到尾，病人在场的整段时间里一刻不停；到末了，往随便哪颗牙的随便哪个窟窿里塞上一团浸饱了药水的棉花，全不理会你的抗议，叫你随便什么时候、随便哪天再来——到那时候，他会让你一口气干等上好几个钟头。他会送你出门，在过道里高声回答你可能提出的任何问题：「奥赖特！奥赖特！」一边把门朝你关上；然后转身招呼下一位病人。
-
-===Original===
-He attended to the Admiral’s teeth twice in Vladivostok, and then hearing through a third person that the Admiral was not quite satisfied with the finality of his work, he left the coast and joined the Admiral on his own initiative at Omsk (in order to evade military service at the Base), and now stated that he was a member of the Admiral’s party. He was followed by Baron Wunderhausen, now a second lieutenant in Kolchak’s Army, who arrived in Omsk and asked the Admiral to take him on as his interpreter. This was conceded. The young Baron, who said that he was anxious to help, displayed a curious lack of judgment, or if his aim was flattery, a curious ignorance of the art. He held that Russia was a “feminine” nation, which should be controlled and directed by a “masculine” nation like England; and that Great Britain should raise, equip, and officer an army of Buriats, Khirghiz, Kalmucks, and other native races in order to conquer Russia. As for himself, the Baron wanted to wash his hands of the whole business, to get into the British Army, to renounce his Russian nationality, and get a post somewhere in Persia or Mesopotamia. It seemed more and more as one lived longer that to get White Russia on her legs was like trying to get a featherbed to stand on end.
-
-===Chinese===
-他在符拉迪沃斯托克给海军上将看过两回牙，随后从一个第三者口中听说，海军上将嫌他的手艺还不够一劳永逸，便离开海岸，自作主张赶到鄂木斯克（Omsk）来投奔海军上将（为的是逃避在基地服兵役），如今宣称自己已是海军上将随行队伍中的一员。跟着他来的还有温德豪森男爵（Baron Wunderhausen）——他如今在高尔察克（Kolchak）的军队里当少尉——到了鄂木斯克，请海军上将收他当翻译。这事获准了。这位年轻男爵口口声声急欲报效，露出的却是一种奇特的缺乏判断力；就算他的目的是献媚，那也是对这门艺术一种奇特的无知。他主张俄国是个「阴性」民族，理应受英格兰这样一个「阳性」民族的控制和指导；又主张由大不列颠来招募、装备并派军官统领一支由布里亚特人（Buriats）、吉尔吉斯人（Khirghiz）、卡尔梅克人（Kalmucks）及其他土著种族组成的军队，好去征服俄国。至于他自己，男爵巴不得对这整个儿事情撒手不管，钻进英国军队里去，弃绝俄国国籍，到波斯（Persia）或美索不达米亚（Mesopotamia）的什么地方谋个差事。人活得越久，越见得分明：要让白色俄国重新站起来，就好比要让一张鸭绒床垫直挺挺地竖起来。
-
-===Original===
-Occasionally we would visit the front, and the Admiral would interfere in everything. He would look and shake his head: the pace and method of extermination would appear to him thoroughly inadequate. We stood behind a gunner who kept on firing at a tree, as such; apparently for no other reason.
-
-“What are you firing at?” the Admiral asked.
-
-The man pointed at the tree.
-
-===Chinese===
-我们偶尔去前线视察，海军上将事事都要插一手。他看一看，摇摇头：这歼灭的速度和方法，在他看来完全不到位。我们站在一个炮手背后，那人一个劲儿朝一棵树开炮，就是冲着那棵树本身打；看样子并没有别的缘故。
-
-「朝什么开炮哪？」海军上将问。
-
-那人朝那棵树指了指。
-
-===Original===
-“Are there any Reds behind?”
-
-The man shrugged his shoulders. The question to him seemed immaterial.
-
-“Have you got a telephone there?”
-
-===Chinese===
-「后面有红军吗？」
-
-那人耸了耸肩。这个问题在他看来无关紧要。
-
-「那儿有电话吗？」
-
-===Original===
-The man shook his head.
-
-“But what are you aiming at?”
-
-He pointed at the tree.
-
-===Chinese===
-那人摇了摇头。
-
-「那你瞄的到底是什么呢？」
-
-他又朝那棵树指了指。
-
-===Original===
-It transpired that four regiments composing the division had gone over to the enemy that very morning. Of the division there remained just fourteen men, the Commander and his divisional headquarters, comprising about three hundred officers. We saw the Commander in his office and asked him what he thought he would do. He said that he would wait; he thought the men might return.
-
-===Chinese===
-后来才弄明白：组成这个师的四个团，就在当天早晨投了敌。全师剩下的统共十四个人——师长和他的师部——而这十四个人里，军官约莫有三百名。我们在师长办公室里见到他本人，问他打算怎么办。他说他打算等；他想，士兵们兴许会回来。
-
-===Original===
-“Who are you counting on,” said the Admiral sarcastically, “God?”
-
-“Yes, Your Excellency,” sighed the Commander, “we have no one else to count upon.”
-
-And the Admiral felt shamed.
-
-===Chinese===
-「你还指望谁呢，」海军上将讥诮地说，「指望上帝么？」
-
-「是的，阁下，」师长叹道，「我们再没有别人可以指望了。」
-
-海军上将不由得感到羞惭。
-
-===Original===
-But the men, it seems, did not return. They ran as fast as their legs would carry them over to the Bolshevik lines, and the Bolsheviks, thinking that they were being attacked by overwhelming numbers, fled in disorder.﻿ ﻿…
-
-===Chinese===
-可是那些士兵，看来到底没有回来。他们撒开两腿、能跑多快跑多快，一路投奔布尔什维克的防线去了；布尔什维克只当对方以优势兵力大举压来，乱作一团地溃逃了……
-
-===Original===
-The Admiral was gloomy. The wind cut us in the face in our rapid drive. Slowly and gradually afternoon evolved into evening.
-
-“That *Peking and Tientsin News*,” I broke the silence, “seems to be somewhat pro-Bolshevik.”
-
-===Chinese===
-海军上将郁郁不乐。车子疾驰，风割着我们的脸。午后缓缓地、渐渐地化入了黄昏。
-
-「那份《京津新闻》（*Peking and Tientsin News*），」我打破沉寂，「似乎有点儿亲布尔什维克。」
-
-===Original===
-“It’s always pro-Something,” the Admiral grunted.
-
-He looked out of the window of the car on the vast snow-covered plains stretching all around us and brooded darkly.
-
-“Some people,” said he, “think snow beautiful. I think it idiotic.”
-
-===Chinese===
-「它向来总要亲个什么玩意儿，」海军上将咕哝道。
-
-他望着车窗外铺展在我们四周的一片茫茫雪原，阴郁地出了神。
-
-「有些人，」他说，「觉得雪美。我觉得它蠢透了。」
-
----
-
-===Original===
-Although technically the presence of Nikolai Vasilievich’s family on our train was but a temporary measure, yet it was recognized by all, through that deeper human instinct that defies illusion, that there was an element of permanence about it that would give points to the oak tree. Of course, the Admiral could always have cleared his train of the family by subjecting them to a prolonged machine-gun fire; but, as with soldiers, diplomats and politicians, the personal morality of sailors is much above their national morality. Need I say that they remained? The motive of their journey was that Nikolai Vasilievich was perpetually compelled to see some General in some town along the line about his goldmines, for his gathering suspicions concerning the integrity of the punitive expedition had now been amply justified. And then, as time went on, the motive, as motives do, dissolved into a habit. But the relations between the Zina-Uncle Kostia wing and that of Fanny Ivanovna and the three sisters, and similarly, the relations between Fanny Ivanovna and Magda Nikolaevna, were far from satisfactory. At wayside stations and impromptu halts in fields and glades and valleys, when we all left the train and hastened to take exercise, there had been awkward situations; and when the three sisters had occasion to pass Zina or any of her little sisters they never failed to put out their tongues at them﻿—presumably as a sign of disapproval of Nikolai Vasilievich’s approval of them.
-
-===Chinese===
-虽然在技术上说来，尼古拉·瓦西里耶维奇（Nikolai Vasilievich）一家待在我们列车上不过是一项临时措施，然而人人都凭着那股不肯受幻象哄骗的更深的人性本能，认准了这事里头自有一种恒久性——恒久得连橡树都要甘拜下风。当然，海军上将满可以朝这一家人持续扫射一阵机枪火力，把他们从他的列车上清扫出去；可是，正如军人、外交家和政治家们一样，水兵的个人道德远高出他们的国民道德。还用说么，他们留下了。此行的动机，是尼古拉·瓦西里耶维奇没完没了地不得不到沿线这个或那个城镇去见某位将军，谈他的金矿——因为他对这支讨伐队上下是否清白的与日俱增的疑心，如今已得了充分的证实。再往后，随着时日推移，这动机也像一切动机那样，溶解成了习惯。然而，季娜（Zina）—科斯佳叔叔（Uncle Kostia）这一翼，同芬妮·伊万诺夫娜（Fanny Ivanovna）和三姊妹那一翼之间的关系，还有同样地，芬妮·伊万诺夫娜同玛格达·尼古拉耶夫娜（Magda Nikolaevna）之间的关系，都远远说不上融洽。在沿线小站，在田野、林间空地和山谷里临时停车的当口，大家一齐下车赶着活动筋骨，曾出过种种尴尬的场面；而三姊妹每回不得不从季娜或她哪个小妹妹身边经过，从不忘记朝她们吐舌头——想来那是对尼古拉·瓦西里耶维奇赞许她们表示不赞成。
-
-===Original===
-We parted with them as we got back to Vladivostok; but they continued coming to our parties; and the rumour spread that Fanny Ivanovna was, as they say, *bien vue* at the Admiral’s “Court.” Only once, the very haughty wife of an insignificant officer, newly landed at the port, sounded the alarm: “A *Problem* has arisen in *Society*! *Can* we receive a German, or *can* we not?” But the problem, like so many problems, died its death without solution.
-
-===Chinese===
-我们回到符拉迪沃斯托克后，便同他们分了手；可他们照旧来赴我们的聚会；于是流言传开了，说芬妮·伊万诺夫娜在海军上将的「宫廷」里，如人们所说，*备受青睐*（*bien vue*）。只有那么一回，一位刚在港口登岸的无名小军官的极其傲慢的太太拉响了警报：「*社交界*出了一道*难题*！一个德国人，我们*能*接待呢，还是*不能*？」然而这道难题，也同许许多多难题一样，不曾解决便自生自灭了。
-
-### VII / 七
-
-===Original===
-It was the day after General Gaida’s unsuccessful rising. “They’ve gone out for a walk with those three American naval officers,” Fanny Ivanovna told me when I called. “Just the two of us, as usual,” she added somewhat bitterly. Kniaz, seated in the corner, audibly confirmed her statement, as it were, by sucking sweets. There was an acute scent of eau de cologne in the room.
-
-===Chinese===
-那是盖达将军（General Gaida）起事失败的第二天。我上门拜访时，芬妮·伊万诺夫娜（Fanny Ivanovna）告诉我：「他们跟那三位美国海军军官出去散步了。」「照例只剩下咱们两个。」她略带酸楚地补了一句。公爵（Kniaz）坐在角落里嘬着糖块，那声响算是给她的话作了个有声的印证。屋里一股浓烈刺鼻的古龙水（eau de cologne）气味。
-
-===Original===
-“How charming!” I exclaimed, bending forward to examine a tiny little jumper that she was knitting.
-
-“Oh, that’s for my godchild.”
-
-“Who?”
-
-===Chinese===
-「多好啊！」我欢叫一声，俯下身去细看她正织着的一件小小的毛衫。
-
-「哦，那是给教女织的。」
-
-「谁呀？」
-
-===Original===
-“Oh, the little girl I christened. Madame Olenin’s little daughter. She’s just three weeks old today. A dear little thing.”
-
-“Another niece for Uncle Kostia, what! They do turn them out in that family. Zina has more cousins than any girl alive!”
-
-“Well,” said Fanny Ivanovna, “the little thing can’t help being her cousin. And Madame Olenin is really very nice. What does it matter after all if she’s her aunt? I respect her all the same, and she did so want me to be the godmother, and the little girl is called Fanny after me.”
-
-===Chinese===
-「哦，我给她施洗的那个小姑娘。奥列宁夫人（Madame Olenin）的小女儿。今天刚满三个星期。一个顶亲爱的小东西。」
-
-「又给科斯佳叔叔（Uncle Kostia）添一个侄女了，嘿！他们那一家人可真是一个接一个地生。天底下的姑娘，再没有哪个的表亲比季娜（Zina）更多的了！」
-
-「唉，」芬妮·伊万诺夫娜说，「小东西做她的表亲，这也是由不得自己的事。再说奥列宁夫人人真的很好。她做她的姨妈，归根到底又有什么要紧？我照样敬重她，况且她一心一意要我当教母，小姑娘还照着我的名字取名叫芬妮呢。」
-
-===Original===
-The canary hopping to and fro punctuated the swift movement of her accustomed fingers.
-
-“My dear Andrei Andreiech,” she burst out in answer to my question as to when Nikolai Vasilievich would be back, “there was a time when I knew all about his movements. But that time is over. I feel more and more as we live longer that my hold on him is weakening. And I feel with every day it’s getting weaker and weaker, and he is slipping away from me, and I am powerless to stop him. And soon I shall cease to bother altogether. He can stay there all night if he pleases.”
-
-“I’ve seen Zina lately. She looks quite grown up.”
-
-===Chinese===
-金丝雀跳来跳去，为她那双惯熟手指的飞快动作打着拍子。
-
-「我亲爱的安德烈·安德烈伊奇（Andrei Andreiech），」她冲口而出，回答的是我问尼古拉·瓦西里耶维奇（Nikolai Vasilievich）什么时候回来——「从前有一个时期，他的一举一动我无所不知。可那个时期过去了。我越来越觉得，我们这样一起生活得越久，我把他攥在手里的力气就越是不济。我一天天感到这力气越来越弱，他在从我手里滑走，而我无力拦住他。要不了多久，我就干脆什么都不管了。他高兴在那儿待一整夜，就让他待一整夜好了。」
-
-「我近来见过季娜。她看上去完全长成大人了。」
-
-===Original===
-“Oh, what a headache I have!” She dipped her folded handkerchief into a bowl of eau de cologne and pressed it to her forehead. “If I hadn’t Nina to console me﻿—Oh, you have no idea what a tender, loving heart our Nina has.”
-
-“Nina *tender*?”
-
-“You don’t know her. Do you remember that day you arrived here, and I was so anxious to know where she had been? Well, she wouldn’t tell me then because﻿ ﻿… she thought it might upset her plan. Afterwards she told me. She had been to see her mother.”
-
-===Chinese===
-「唉，我头疼得厉害！」她把叠起的手帕浸入一钵古龙水，按在自己额头上。「要不是还有尼娜（Nina）安慰我——唉，你不知道咱们的尼娜有一颗多么温柔、多么多情的心。」
-
-「尼娜*温柔*？」
-
-「你不了解她。你还记得你刚到这儿的那一天吗？我急得什么似的，想知道她到底去了哪儿。她当时不肯告诉我，因为……她怕那会搅了她的计划。后来她告诉我了。她是去看她母亲了。」
-
-===Original===
-“Is that all?”
-
-“Well, it seems her mother wants to make it up with me﻿—wants, in fact, that we should start a business together. Hats.”
-
-“And won’t you?”
-
-===Chinese===
-「就这些？」
-
-「唉，她母亲像是想跟我和好——其实是想要我们两人合伙做买卖。卖帽子。」
-
-「那您干不干呢？」
-
-===Original===
-She thought for a time. “I don’t think I could,” she said at last, “after what she’s *said* about me.”
-
-There was a pause of silence, which the canary, though, did nothing to observe. “But if I do, it will be solely for Nina’s sake. Poor child, she so wants to make our peace.”
-
-“But doesn’t Sonia, as the eldest sister, ever take the lead?”
-
-===Chinese===
-她想了一阵。「我看我干不了，」她末了说道，「想想她*说过*我的那些话。」
-
-接下来是一阵静默，只是金丝雀全不理会这份静默。「不过我要是答应了，那也纯粹是为了尼娜。可怜的孩子，她一心盼着我和她母亲和好。」
-
-「可是索妮娅（Sonia）呢？她当大姐的，难道从来不牵头管管？」
-
-===Original===
-“Sonia?” She laughed. “Why, look at Sonia. We have a nickname for her﻿—‘Miss Moon.’ It suits her admirably. And Sonia is deceitful. Yesterday she lied to me. She said that they had been to see their mother, but as a matter of fact Nina told me afterwards that they had gone to a dance on the American cruiser with Mr. Ward and White and Holdcroft.”
-
-“What, again!”
-
-“Yes, I am very much against it,” she confided. “I was furious. I said to Nina: ‘Andrei Andreiech and your father had nearly lost their lives looking for you everywhere during the firing.’ But all she said was, ‘There was no need to.’ ”
-
-===Chinese===
-「索妮娅？」她笑了。「嘿，你瞧瞧索妮娅。我们给她起了个绰号——『月亮小姐』。再贴切不过了。索妮娅这人还会撒谎呢。昨天她就骗了我。她说她们是去看母亲了，其实呢，尼娜后来告诉我，她们是跟沃德先生（Mr. Ward）呀、怀特（White）呀、霍尔德克罗夫特（Holdcroft）呀，上美国巡洋舰跳舞去了。」
-
-「怎么，又去了！」
-
-「是啊，我非常反对，」她向我吐露。「我气极了。我跟尼娜说：『打枪那阵子，安德烈·安德烈伊奇和你父亲满城找你们，差点儿把命都搭上。』她只回了一句：『那是多此一举。』」
-
-===Original===
-“They had been on the American Flagship﻿ ﻿… on the American Flagship.﻿ ﻿…” My mind could not digest the news. Yesterday when the firing had begun, Nikolai Vasilievich rushed in, panic-stricken, and said that the three sisters had been lost in the upheaval. I had been sitting in the little office with Sir Hugo, who was writing to a Czech Colonel of his acquaintance to apologize for misspelling the Colonel’s name in a recent letter. This done, Sir Hugo looked through some old minutes of past meetings to see if there was any matter which had not been quite thoroughly thrashed out. He thought he was about to find such a matter, when a rifle report echoed sharply through the air, and was immediately followed by a multitude of others. We rose and looked out of the window. The projected coup had broken out.
-
-===Chinese===
-「她们上的是美国旗舰……上的是美国旗舰……」我的脑子消化不了这个消息。昨天枪声刚起，尼古拉·瓦西里耶维奇就慌慌张张地冲进来，说三姊妹在乱局中失散了。我当时正和雨果爵士（Sir Hugo）坐在那间小办公室里——他在给一位相熟的捷克上校写信，为最近一封信里拼错了上校的姓氏道歉。这事办完，雨果爵士又去翻检历次会议的旧记录，看看有没有哪件事不曾彻彻底底议个透。他正觉得就要翻出这么一件事来，一声步枪的脆响划过长空，紧接着又响起了无数声。我们站起身，向窗外望去。筹划中的那场政变爆发了。
-
-===Original===
-There was a continuous rattle of machine-gun fire. The station building and the square before it were being attacked by Gaida’s men and defended by British-trained cadets from Russian Island School. A fearless cadet in British khaki lay on the bridge that traversed the rails, fully exposed to view, and rattled off his machine-gun; then he lay still. Several bodies were already lying on the square, some dead, others wriggling with pain.
-
-===Chinese===
-机枪哒哒地响个不停。盖达的人马进攻车站大楼和楼前广场，把守的是俄罗斯岛学校（Russian Island School）英国人训练出来的士官生。一名穿英国卡其军服的无畏士官生趴在跨过铁轨的那座桥上，浑身上下暴露无遗，哒哒地扫射着他的机枪；随后他便一动不动了。广场上已经躺了好几具尸首，有的死了，有的还在痛苦地扭动。
-
-===Original===
-Most of the remaining family had been removed to an empty barracks near the station before fighting had become desperate. But it was not till we had launched into the streets that we asked ourselves how we proposed to set about our task. On we walked, looking in at stray houses, inquiring at private flats; but I think at heart we realized that our action was more by way of satisfying our consciences, for we had not a ghost of an idea where to look for them. Returning, we perceived the two mothers lamenting bitterly the death of the same children (which they had been quick to take for granted)﻿—but still not on speaking terms with each other. A window had been knocked out by a stray shell.
-
-===Chinese===
-早在战斗变得凶险之前，家里其余的人大半已被转移到车站附近一座空营房里。可直到上了大街，我们才自问这一趟究竟打算怎么着手。我们一路走去，逢着人家就进去张望，逢着私宅就打听；不过我想，我们心底里明白，这一趟与其说是指望找到人，不如说是求个心安，因为我们连该上哪儿找的一丝影儿都没有。回来的路上，我们看见两位母亲正在为同一群孩子的死悲声痛哭（这死讯她们倒是不假思索就认了定的）——可彼此照旧不搭话。一扇窗子被一发流弹掀掉了。
-
-===Original===
-Firing subsided and then resumed and grew in intensity, as darkness descended upon the town. A drizzling November snow now fell upon the wrangling troops. The station changed hands more than once. Some wounded men had been picked up and dragged into a hospital rigged up in the barracks, and were heard moaning and groaning the long night through, while the city shook under fire of field-guns.
-
-===Chinese===
-枪炮声渐渐稀落，随后又重新响起，愈来愈猛，这时夜幕已经罩住了全城。十一月的细雪此刻落个不停，落在相持厮缠的两军头上。车站几度易手。一些伤兵被拾起来拖进营房里临时搭起的医院，长夜里听得见他们哀哼惨嚎，不绝于耳，而全城在野炮的炮火之下震颤。
-
-===Original===
-The morning unveiled a gruesome picture. The snow that had fallen in the night, and was still falling, now covered the ground and its dead bodies some inches deep. The square, the streets, the yards, the rails, and sundry ditches betrayed them lying in horrid postures, dead or dying. Those that were not dead, when discovered were finished with the bayonet by the “loyal” troops, amid unspeakable yells. Then they lay still and stiff in horrible attitudes. Men and women would stoop over them, gaze and wonder. Perhaps there is nothing that brings home so clearly the conviction of the temporary nature of human things as the sight of a dead body. What a moment since had been a human being with a life and purpose of his own was now an object, like a stone or a stick.﻿ ﻿…
-
-===Chinese===
-清晨揭开了一幅惨怖的图景。夜里落的雪此刻还在下，把地面连同地上的尸首盖了好几寸厚。广场上、街道上、院落里、铁轨上，还有各处的沟渠，都显出他们横陈的尸身，姿势可怖，死的死，垂死的垂死。那些没有死绝的，一经发现，便被「忠诚」的队伍用刺刀结果了，伴随着一声声难以言表的惨叫。随后他们便直挺挺、僵僵地躺在那里，姿态骇人。男男女女俯在他们身上，呆呆地望着，啧啧称奇。人间之事皆是暂时的——恐怕再没有什么比一具尸首，更能把这一信念如此分明地送进人心了。方才还是一个人，有自己的性命、自己的盘算，转眼间成了一件物什，同一块石头、一根棍子没有两样。……
-
-===Original===
-“I shall not forget that night,” said Fanny Ivanovna, “nor what I saw this morning. The faces of the prisoners, some almost green from fright, as they stood with their hands up in the cold grey light of the morning, and the babyish face of that Cossack subaltern﻿—a veritable mother’s darling﻿—as he detailed them into two parties. And then that other boy of about the subaltern’s own age, awfully good looking, who had been hiding in the chimney all night and was forgotten and only remembered as the prisoners had been marched off to the station to be killed. Then came that terrible rattle of machine-guns from within. He was hurried up to the boyish subaltern who motioned in an offhand manner in the direction of the station; and then a soldier ran across with him﻿—the soldier in front, the boy following﻿—hastening to be in time for the firing-party. But the firing had just that moment come to an end. The boy fumbled in his pocket and gave some folded paper to the soldier; then vanished into the station. And some moments afterwards there came those three solitary shots.”
-
-===Chinese===
-「那一夜我忘不了，」芬妮·伊万诺夫娜说，「今天早上看见的也一样忘不了。俘虏们的那些脸，在清晨寒冷的灰色光线里举着双手站着，有几张吓得几乎发绿；还有那个哥萨克少尉的一张娃娃脸——真真是妈妈的心肝宝贝——他把俘虏们分成两拨。再就是另外那个小伙子，年纪同少尉不相上下，生得俊美极了，在烟囱里躲了一整夜，被人忘了个干净，直到俘虏们已被押去车站处决，才有人想起他来。接着里面响起了那阵可怕的机枪声。他被急急忙忙带到那孩子气的少尉跟前，少尉朝车站的方向满不在乎地摆了摆手；于是一名士兵带着他跑了过去——士兵在前，小伙子在后——紧赶慢赶，要凑上行刑队的这一场。可枪决偏偏就在那一刻刚刚收了场。小伙子在口袋里摸索了一阵，掏出几页折起的纸交给那士兵；随即消失在车站里。过了片刻，传来了那三声孤零零的枪响。」
-
-===Original===
-“When I entered the station,” I said, “I saw piles of dead bodies lying on the steps on which rich red blood trickled down all the way; and on top of all that handsome boy, with the back of his scalp blown off. They were shot at by machine-guns as they were being driven down the stone staircase in the station, and their boots had been removed and appropriated by their executioners. One man three hours afterwards was still breathing heavily. He lay on the steps, bleeding, and covered by other bleeding bodies. Another man in the pile was but slightly hit. He lay alone in the pile of dead, with a curious mob and sightseeing soldiery walking about him, shamming death. After three hours he rose and walked away, but was caught and shot.”
-
-===Chinese===
-「我走进车站的时候，」我说，「看见台阶上堆着一堆堆的尸首，鲜红的血顺着台阶一路淌下来；压在这一堆最上头的，正是那个俊美的小伙子，后脑勺的头皮给掀掉了。他们是被人用机枪顺着车站里的石楼梯扫下去的，靴子都被行刑的人剥了去，自个儿穿上了。有一个男的，过了三个钟头还在粗重地喘气。他躺在台阶上，流着血，身上还压着别的流血的尸身。尸堆里另有一个男的，只受了点轻伤。他独自一个躺在死人堆里装死，周围尽是看热闹的人群和观光的大兵走来走去。过了三个钟头，他爬起来走掉了，可是又被抓住，枪毙了。」
-
-===Original===
-“Horrible!” she said. “It’s shameful! The Whites kill the Reds, the Reds kill the Whites﻿ ﻿… and nobody is any the farther. If people would only realize that killing is the first thing they shouldn’t do.”
-
-“The proposition would appear self-evident. But it seems as if the one idea of the Kolchakites is bloodshed to suppress bloodshed; and that this also happens to be the idea of the Bolsheviks; and that the Kolchakites are shocked at it.”
-
-===Chinese===
-「可怕呀！」她说。「太不像话了！白军杀红军，红军杀白军……谁也没有比谁更前进一步。人们要是能明白就好了：杀人是头一件不该做的事。」
-
-「这道理看上去不证自明。可高尔察克派（Kolchakites）的唯一念头，似乎就是拿流血去压制流血；而这碰巧也是布尔什维克（Bolsheviks）的念头；于是高尔察克派大惊失色了。」
-
-===Original===
-“Why can’t human beings settle things by conference?”
-
-“They must be human beings for that, Fanny Ivanovna.”
-
-“Sir Hugo surely﻿—”
-
-===Chinese===
-「人类为什么就不能开会解决事情呢？」
-
-「那也得先是人才行啊，芬妮·伊万诺夫娜。」
-
-「雨果爵士总该算一个吧——」
-
-===Original===
-“Sir Hugo’s chief preoccupation at a conference is to commit another allied gentleman into saying ‘Yes’ on any given point, and then by a series of masterful, elaborate and elusive thrusts of speech to commit him into saying ‘No’; and then to point out the contradiction. It is what Sir Hugo calls ‘displaying the good old fighting spirit.’ His attention is essentially devoted to the careful recording of documents that find their way into our office accidentally, documents which in themselves he regards as inessential and unimportant. And the Admiral hates Sir Hugo’s love of detail and exactitude which seems bent on proving to him very clearly and precisely the uncertainty and vagueness of his own position.”
-
-===Chinese===
-「雨果爵士在会议上的头等心事，就是诱使另一位协约国先生，就随便哪一点说出个『是』来，然后用一连串老辣的、精雕细琢的、虚晃一枪的辞令突刺，逼得他说出『不』来；然后指出他自相矛盾。这就是雨果爵士所谓的『发扬老派的战斗精神』。他的注意力，主要用在悉心登记那些碰巧落到我们办公室里来的文件上，虽说那些文件本身，在他看来无谓得很、无关紧要得很。而海军上将最恨雨果爵士这股子抠细节、求精确的劲儿，因为那股劲儿仿佛存心要向他清清楚楚、明明白白地证明：他自己的地位是何等暧昧、何等靠不住。」
-
-===Original===
-She sighed.
-
-“It is a consolation,” said she, “to think that there are other useless people in the world besides ourselves.﻿ ﻿…”
-
-The snow still fell in heaps as I walked home, and it grew markedly colder, and one felt the onset of winter; while prisoners, it was said, were being killed in prison﻿—noiselessly﻿—out of consideration for the Allies in the city.
-
-===Chinese===
-她叹了口气。
-
-「想想这也是个安慰，」她说，「这世上除了我们自己，还有些别的没用的人。……」
-
-我走回家去，雪还在成团成团地下，天明显冷了下来，人觉出冬天来了；据说监狱里正在处决俘虏——悄没声地处决——这是为了照顾城里的协约国人。
-
-### VIII / 八
-
-===Original===
-Who can convey at all adequately that sense of utter hopelessness that clings to a Siberian winter night? Wherever else is there to be found that brooding, thrilling sense of frozen space, of snow and ice lost in inky darkness, that gruesome sense of never-ending night, and black despair and loneliness untold, immeasurable? Add to this the knowledge of a civil war fumbling in the snow, of people ill-fed, ill-clothed and apathetic, lying on the frozen ground, cold and wretched and diseased. A snowstorm is blowing furiously; the wooden house groans and yells in the night; the tin roof squeals in agony, fearful lest it be cast to the winds; and the storm now howls like a beast, now sobs like a child, now dies away, gathering for another outburst.﻿ ﻿…
-
-===Chinese===
-谁能把西伯利亚冬夜萦绕不散的那股彻头彻尾的绝望感，传达得稍稍差强人意？除了这里，天下哪里还寻得着那种郁结而令人悸动的冰封旷宇之感——冰雪没入墨黑的暗夜——那种长夜永无尽头、毛骨悚然之感，那种黑色的绝望，那种无可言说、无可度量的孤寂？再添上这一层见识：一场内战正在雪地里瞎摸乱撞；人们吃不饱、穿不暖、万念俱灰，躺在冻硬的地面上，又冷又惨，又带着病。暴风雪狂怒地呼啸；木屋在黑夜里呻吟、喊叫；铁皮屋顶发出痛苦的锐鸣，生怕被掀给狂风；而风雪一阵像野兽般嗥叫，一阵像孩子般抽噎，一阵又平息下去，蓄势再来一场发作……
-
-
-
-===Original===
-The house was lit and warm and comfortable. It was the Admiral’s house. But the Admiral was away, and in his absence I had conceived it possible to give a dinner-party. The arrangement of the guests at table had been a delicate but delicious business. I had placed Fanny Ivanovna at the side of Magda Nikolaevna. I had seated Nikolai Vasilievich side by side with Eisenstein. I had sprinkled some of Zina’s sisters amongst the three sisters. And there was Sir Hugo, who talked in French about the Russian situation to Zina’s mother (who feared God, and knew no French); and it was evident, moreover, as he talked that his daily paper was not the *Daily Herald* but rather the *Morning Post*.
-
-===Chinese===
-这所房子灯火通明、温暖而舒适。这是海军上将的房子。但海军上将出门去了，趁他不在，我起了个念头，觉得不妨办一场晚宴。安排宾客的席次，是桩精细而妙不可言的差事。我把芬妮·伊万诺夫娜安置在玛格达·尼古拉耶夫娜旁边。我让尼古拉·瓦西里耶维奇同爱森斯坦（Eisenstein）并肩而坐。我又把季娜的几个妹妹穿插在三姐妹中间。还有雨果爵士，他正用法语向季娜的母亲（她敬畏上帝，却一句法语也不懂）大谈俄国的局势；而且，听他一路谈来便可断定，他天天读的报并非《每日先驱报》（*Daily Herald*），而是《晨邮报》。
-
-
-
-===Original===
-The table was littered with bottles of the very best wine, procured from the Admiral’s private cellar, and the expression of my guests became, as they do become under the influence of wine, more impulsive and less amenable to the control of the will. Their will seemed, as the feast proceeded, to become less and less amenable to the authority of the conscience. Kniaz had been drinking cocktails wholesale. He had never tasted one before, and found that his life had been wasted. “They are exquisite,” he said.
-
-“They are,” Sir Hugo said. “They induce one to forget their price.﻿ ﻿… Oh, no, no! I didn’t mean it in that way, Prince. Do have another cocktail.”
-
-===Chinese===
-桌上横七竖八摆满了顶好的美酒，都是从海军上将的私人酒窖里弄来的；宾客们的神情，也正如人在酒力之下的情形，变得越发冲动，越发不听意志的管束。随着宴席的进行，他们的意志似乎也越来越不服从良心的威权了。公爵在成批成批地灌鸡尾酒。他先前从不曾尝过这一口，一尝之下，只觉此生虚度。「真是精美绝伦。」他说。
-
-「的确，」雨果爵士说，「它们能叫人忘掉它们的价钱。……哦，不，不！我不是那个意思，公爵。务必再来一杯鸡尾酒。」
-
-
-
-===Original===
-I sat still among my guests, strangely flushed, and the vast sea of Russian life seemed to be closing over me. I saw Fanny Ivanovna talking to Magda Nikolaevna, somewhat timidly perhaps and with undue reserve, but still *talking*! Eisenstein was gleaming with silent satisfaction as he surveyed “the family.” He felt, I think, that he was one of it at last, and now he was all right. Nikolai Vasilievich on more than one occasion addressed Eisenstein as “Moesei Moeseiech” in an amiable if not familiar sotto voce. Zina’s mother spoke very eagerly to Sir Hugo about the persecution of the Russian priesthood by the Bolsheviks, but much of her eloquence was lost upon him. Sir Hugo’s knowledge of her language, in spite of his long residence in Russia, was inexplicably remote. When he was asked if he could talk Russian well, he would say “Moderately.” But, as a matter of fact, his ability to express himself in Russian was, I think, confined to hailing a cab in that language by crying out the word “*Izvozchik*,” and then, seated therein, muttering the word “Poshol!” which he usually mispronounced as “Push off”﻿—both words happily meaning literally the same thing and so adequately similar in sound as to serve his purpose.
-
-===Chinese===
-我端坐在我的一众宾客中间，莫名其妙地面红耳赤，俄国生活那浩瀚的大海仿佛正从我头顶合拢。我看见芬妮·伊万诺夫娜在同玛格达·尼古拉耶夫娜说话——兴许有点羞怯，有点过于矜持，但她毕竟是在*说话*！爱森斯坦一面打量「这一家人」，一面熠熠闪耀着无声的满意。我想他觉得，自己终于成了这家子的一分子，如今一切安然了。尼古拉·瓦西里耶维奇不止一次用一种和气得近乎亲昵的低声，称爱森斯坦作「莫伊谢伊·莫伊谢伊奇」（Moesei Moeseiech）。季娜的母亲满腔热切，向雨果爵士诉说布尔什维克对俄国神职人员的迫害，可她的滔滔雄辩多半付诸东流。雨果爵士对她那门语言的掌握，尽管他在俄国侨居多年，却隔膜得出奇。有人问他俄语说得好不好，他总答「还过得去」。可事实上，依我看，他用俄语表达自己的本事，只限于用这门语言叫马车——喊一声「*伊兹沃兹契克*」（*Izvozchik*）；以及坐进车后咕哝一声「波绍尔！」（Poshol!）——这个词他照例念成「Push off」（走你）——好在两个词的字面意思恰好分毫不差，读音又足够相近，尽够他派用场了。
-
-
-
-===Original===
-General Bologoevski, on my left, was holding forth on the situation.
-
-“Looks pretty hopeless,” I remarked.
-
-===Chinese===
-博洛戈耶夫斯基将军坐在我左手边，正对局势大发宏论。
-
-「看来相当无望。」我评了一句。
-
-
-
-===Original===
-“Not a bit of it,” rejoined the General.
-
-“But they are retreating everywhere.”
-
-===Chinese===
-「一点儿也不。」将军应道。
-
-「可他们到处都在撤退呀。」
-
-
-
-===Original===
-“On purpose,” said the General.
-
-“But whatever for?”
-
-===Chinese===
-「那是故意的。」将军说。
-
-「究竟为的什么呢？」
-
-
-
-===Original===
-“Well, there was a conference of generals﻿ ﻿… I presume﻿ ﻿… who have decided it. I think it a good thing myself.”
-
-“Why?”
-
-===Chinese===
-「嗯，开过一次将军们的会议……我揣想……是他们议定的。我自己倒觉得这是件好事。」
-
-「为什么？」
-
-
-
-===Original===
-“Well﻿ ﻿… we’ll entrap them.”
-
-“I am most pessimistic.”
-
-===Chinese===
-「嗯……咱们要诱他们上钩。」
-
-「我是极度悲观的。」
-
-
-
-===Original===
-“I am perfectly optimistic﻿—quite certain of victory.”
-
-“Why, General?”
-
-===Chinese===
-「我是十二分乐观——笃信必胜。」
-
-「何以见得，将军？」
-
-
-
-===Original===
-“Denikin.”
-
-“He is advancing very slowly.”
-
-===Chinese===
-「邓尼金（Denikin）。」
-
-「他推进得非常缓慢。」
-
-
-
-===Original===
-“Ah, but he is about to enter Great Russian territory.”
-
-“Well, what’s there in that?”
-
-===Chinese===
-「啊，可他就要开进大俄罗斯人的地界（Great Russian territory）了。」
-
-「唔，那有什么要紧？」
-
-
-
-===Original===
-“Why,” he explained, “the Great Russians are the only real decent Russians. I am a Great Russian myself.”
-
-I nodded with significance, as if to indicate that this made all the difference in the situation.
-
-===Chinese===
-「喏，」他解释道，「大俄罗斯人才是唯一真正体面的俄国人。我自己就是个大俄罗斯人。」
-
-我意味深长地点了点头，仿佛示意：有这一层，局势便全然改观了。
-
-
-
-===Original===
-Then, once again, Fanny Ivanovna sat silent. Perhaps she thought of her position, insecure and unconventional, disused, no longer wanted; and of her instincts so discordant with her life, her instincts that had always been on the side of respectability, the purity of home life, the sanctity of marriage, and the very things, in fact, that had always been denied her: so much so that in her unstable, questionable position she had yet been stringently insistent on this aspect of their life, and always in her heart was reminded that she had no title to enforce that law, no claim, beyond a doleful craving for the decencies of usage and convention. Perhaps the presence of Nikolai Vasilievich’s two other wives had served to remind her of the painful irony of her life; perhaps the wine affected her with melancholy as it had affected me. Perhaps she pondered on her broken life, her sacrifices that had gone unnoticed; or pictured to herself her eventual return to Germany, the cruel astonishment of those for whom she too had sacrificed her life. And it may have occurred to her, as a belated afterthought in life, that possibly she had been “sat upon” too often and too much.
-
-===Chinese===
-这时，芬妮·伊万诺夫娜又默然独坐了。她兴许在想自己的处境——飘摇无定，名分不正，闲置一旁，再无人需要；想她的种种天性同她的生活何其相悖——那些天性向来站在体面一边，站在家庭生活的纯洁、婚姻的神圣一边，说穿了，恰恰站在那些始终不肯给她的事物一边：以至于身处这摇摇欲坠、惹人非议的地位，她偏要在这件事上对他们俩的生活严加坚持，而心里又总被提醒着：她无权强制推行那条法则，毫无凭据，只有一腔对习俗常规之体面的凄然渴求。兴许是尼古拉·瓦西里耶维奇另外两位太太在场，让她想起自己一生那痛楚的反讽；兴许是酒，像熏染我一样，也把忧郁熏染给了她。她兴许在思量自己破碎的一生、那些无人垂顾的牺牲；或者在心里描画她终将归返德国，描画那些她也为之牺牲了一生的人将露出何等残酷的惊愕。而且她兴许还想到——当作人生里一笔迟来的补笔——自己被人「踩在脚下」，未免太频、太狠了。
-
-
-
-===Original===
-But no; it was not quite that. There was something fatalistic, and yet almost defiant, in her look. A blend of optimistic resignation. What was it? What was she discovering? Why that smile? It was as though in desperation she had given him full rein and found, to her amazement, that he did not seem to pull as hard as when she held him tight.
-
-===Chinese===
-可是不对；又不尽然。她的神情里有一种宿命的东西，却又近乎倔强。一份乐观的听天由命。那是什么？她在发现什么？为什么那样微笑？仿佛她在绝望之余索性撒开缰绳由他去，却讶然发觉：比起她紧紧勒住他的时候，他拉拽得似乎倒不那样吃力了。
-
-
-
-===Original===
-I perceived that my dinner-party promised well. I caught Fanny Ivanovna’s eye and raised my glass; and instantly I had her glass refilled. My head began to swim. I discovered an agreeable warmth in my body, and the expression that had come on my face seemed to be getting out of my control. “Fanny Ivanovna,” I cried, “never mind my expression: I know it is stupid. It has come on of its own accord, and I cannot quite remove it, though I feel that a smile may develop of itself at any moment.”
-
-===Chinese===
-我看出，我的晚宴兆头甚好。我接住芬妮·伊万诺夫娜的目光，举杯一扬；转瞬之间，她的杯子便又斟满了。我的脑袋开始发晕。我发觉体内升起一股受用的暖意，而浮上我脸的那副神情，似乎正渐渐脱出我的掌控。「芬妮·伊万诺夫娜，」我喊道，「别在意我的表情：我知道它蠢。它是自己跑上来的，我也去它不掉，虽说我觉得一个微笑随时会自行长出来。」
-
-
-
-===Original===
-“Look,” Nina said to Sonia, “how awfully funnily his face changes from smile to seriousness. Look!”
-
-I smiled a drunken smile.
-
-“Look: there again!”
-
-===Chinese===
-「瞧，」尼娜对索妮娅说，「他的脸从笑变到正经，变得多滑稽呀。瞧！」
-
-我绽出一个醉醺醺的微笑。
-
-「瞧：又来了！」
-
-
-
-===Original===
-I should have explained here that I had a passion for that white and pasty substance that Russians eat at Easter﻿—*paskha*, and when I was in Russia I made it my habit to eat it in and out of season. I had a pyramid of considerable dimensions locked up in the safe.﻿ ﻿… And now, at the close of dinner, the secret was betrayed. A dash was made for it. The guests armed themselves with knives, forks, and spoons and dug into the substance and cleared it away in less than twenty minutes. They then lay moaning and suffering not a little from its effect on their abounding stomachs.
-
-===Chinese===
-这里我本该交代一句：我对俄国人复活节吃的那种白腻腻、软塌塌的东西——帕斯哈（*paskha*）——怀有一腔痴情；在俄国的时候，我不分节令，惯常常年吃它。我藏着一座规模可观的帕斯哈金字塔，锁在保险柜里。……而此刻，宴席方阑，秘密败露了。众人朝它一拥而上。宾客们操起刀、叉、汤勺，朝那团东西里又挖又刨，不到二十分钟便扫荡一空。随后他们一个个横躺着呻吟，那东西在他们滚圆的肚子里作威作福，害他们着实吃了不少苦头。
-
-
-
-===Original===
-We were jolly, exuberant, self-centred and sentimental. I felt distinctly pleased with myself. I knew not why; that is the secret of good wine. Some people laughed, others after the manner of the Slav were fain to weep; and outside there raged the snowstorm of a Siberian winter night.
-
-===Chinese===
-我们快活、奔放、自我中心而又多愁善感。我心里分明相当得意。不知为何；这正是好酒的秘诀。有的人笑，有的人按斯拉夫人的脾性直想哭；而外面，西伯利亚冬夜的暴风雪正肆虐狂吼。
-
-
-
-===Original===
-Fanny Ivanovna, Magda Nikolaevna, Čečedek, Eisenstein, Nikolai Vasilievich, reclined on sofas and armchairs, smoked and sipped liqueurs; and Sonia, Nina, Vera, Zina and her sisters and Baron Wunderhausen made a noise in the adjoining rooms and did wild things with the furniture.
-
-===Chinese===
-芬妮·伊万诺夫娜、玛格达·尼古拉耶夫娜、塞塞德克（Čečedek）、爱森斯坦、尼古拉·瓦西里耶维奇，歪在沙发和扶手椅里，抽烟啜饮着利口酒；索妮娅、尼娜、薇拉、季娜和她的妹妹们，还有温德豪森男爵，则在隔壁房间里喧闹不休，拿家具大肆撒野。
-
-
-
-===Original===
-Uncle Kostia stood on the hearthrug, dazed and very red in the face, and held forth at great length: his Russian soul a reservoir of overflowing feeling. “I feel positively strange,” he said. “I swear I never felt like this before. I nodded, do you know, to some point in an argument with which at the time I happened to agree, and to my great embarrassment I somehow kept on nodding quite in spite of myself, and keep on nodding﻿—do you see me, Fanny Ivanovna?﻿—though the portion of the argument with which I had expressed agreement long died in oblivion. I know it is the wine. It is good wine, and﻿—to make a long story short﻿—I am drunk. But I don’t care. This is an exceptional night. It is a memorable night. Fanny Ivanovna and Nikolai Vasilievich and Magda Nikolaevna, Moesei Moeseiech, Zina, Sonia, Nina, Vera, Kniaz: I swear I never felt so near to you as I do feel tonight. I feel beastly sentimental. I feel that I could howl aloud. I feel that presently I will go round and kiss each one of you in turn. Look into your own hearts. What is the use of pretending? We are all one family and Nikolai Vasilievich, our dearly beloved, much-respected Nikolai Vasilievich, is our parent and guardian. He stood by us well in our hour of need. His task has been an uphill task; but has he complained of us? Not once. He has borne the burden of many families without a sigh of protest. Speaking for myself, we men of letters have to lean for our support on stalwart men like Nikolai Vasilievich, and it is indeed largely on their generous help that art and literature must depend. As you know, we men of letters are no business men, but if as a writer and a student of life and human nature I may presume to give advice: don’t lose courage, Nikolai Vasilievich. Remember, we are all behind you; we shall follow you, if need be, to the end of the earth. Courage, Nikolai Vasilievich! Keep hard at it! Keep hard at it!”
-
-===Chinese===
-科斯佳叔叔站在炉前地毯上，晕晕乎乎，满面通红，发表着长篇大论：他的俄罗斯灵魂，是一座感情四溢的蓄水池。「我实在觉得古怪，」他说，「我发誓从来没有过这样的感觉。你知道吗，方才争论到某一点，我当时碰巧赞同，便点了点头；谁知叫我大为狼狈的是，我竟不由自主地一直点、一直点——您瞧见我了吗，芬妮·伊万诺夫娜？——尽管我表示过赞同的那一段议论，早已葬入遗忘，死得透透的了。我知道这是酒的缘故。这是好酒，而且——长话短说——我醉了。可我不在乎。今晚是个不寻常的夜晚。是个值得纪念的夜晚。芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇、玛格达·尼古拉耶夫娜、莫伊谢伊·莫伊谢伊奇、季娜、索妮娅、尼娜、薇拉、公爵：我发誓，我从来没有像今晚这样觉得同你们如此亲近。我觉得感伤得要命。我觉得我能放声嚎出来。我觉得我马上就要挨个儿走过去，把你们每一位挨个儿亲吻一遍。瞧瞧你们自己的心吧。还装蒜作甚？我们都是一家人，而尼古拉·瓦西里耶维奇，我们亲爱的、深深敬重的尼古拉·瓦西里耶维奇，就是我们的家长兼监护人。在我们困厄的时辰，他好好地撑持了我们。他的差事一直是桩爬坡的差事；可他抱怨过我们吗？一次也没有。他肩负着许多家庭的重担，连一声叹气式的抗议都没有过。替我自己说一句：我们文人，全得倚靠尼古拉·瓦西里耶维奇这般壮实的汉子作支柱，而艺术与文学之所以得以为继，也确实大有赖于他们慷慨的扶助。诸位知道，我们文人不是生意人；可是，倘若容我以一个作家、一个人生与人性研究者的身份妄进一言：别灰心，尼古拉·瓦西里耶维奇。记住，我们全在您身后；倘有必要，我们跟着您走到天涯海角。拿出勇气来，尼古拉·瓦西里耶维奇！加油干！加油干！」
-
-
-
-===Original===
-We became agitated. We all spoke at once, perhaps for no other reason than that we had been deprived of speaking for so long. And then, suddenly, we subsided, for on the floor above us, occupied by a Russian family, someone was playing the piano. It was Chopin. We listened to the music and grew still, and our souls were all music as though he had touched their strings. And the house seemed charmed, and the gruff Siberian night looked in through the window and listened in silence.﻿ ﻿… For his is the grace and sweet melancholy of romance, and his the laughter of silver trumpets, and tears as bright as the dew at dawn. His sorrows are no graver than the sorrow of the gold-red sunset, and his sobs are the sobs of the sea, the echo of the waves weeping on the rocks. And it has all been to him a dream in music, and when we hear it we dream with him.﻿ ﻿…
-
-===Chinese===
-我们激动起来。大家七嘴八舌一齐开腔，兴许不为别的，只因为我们被剥夺了说话的权利太久太久。忽然间，我们又归于沉寂：就在我们头顶上那一层——住着一户俄国人家——有人在弹钢琴。是肖邦（Chopin）。我们听着乐声，渐渐凝定，我们的灵魂整个化作了音乐，仿佛他拨动了灵魂的琴弦。整座房子像被施了魔法，粗声粗气的西伯利亚冬夜从窗口探望进来，默然倾听。……因为属于他的，是罗曼斯的典雅与甜美的忧郁；属于他的，是银号角的欢笑，是亮如黎明朝露的泪。他的哀愁，不比金红落日的哀愁更沉重；他的啜泣，是大海的啜泣，是波涛在礁石上哭泣的回声。这一切于他向来是一场音乐织成的梦，而我们听见时，便同他一道入梦。……
-
-
-
-===Original===
-“And Fanny Ivanovna,” said Nikolai Vasilievich, “is now a widow!”
-
-A thought flashed across my brain. “Fanny Ivanovna,” I cried, “I had meant to ask you what was that funeral procession you all followed yesterday?”
-
-===Chinese===
-「而芬妮·伊万诺夫娜，」尼古拉·瓦西里耶维奇说，「如今是寡妇了！」
-
-一个念头闪过我的脑际。「芬妮·伊万诺夫娜，」我喊道，「我本想问您，昨天你们大家跟着送葬的那支队伍，送的是哪一位？」
-
-
-
-===Original===
-“My husband’s,” she said, and I was struck unpleasantly by her tone of mirth and triumph.
-
-“Eberheim?”
-
-===Chinese===
-「我丈夫的。」她说。她那欢欣而得意的口吻，叫我很不受用。
-
-「埃伯海姆？」
-
-
-
-===Original===
-“Yes,” smiled Nikolai Vasilievich; “she is a widow now. A *merry widow*!” And Fanny Ivanovna laughed in a loud and jarring manner. It seemed odd why I had not guessed so obvious a candidate when I had seen the funeral procession pass by my window, and had supposed that the corpse had been some victim of the Gaida outbreak. We all felt that it was the best thing for the man, and nothing more was said on the subject. Eisenstein, in an impossible condition, sang sentimental gipsy songs to his own accompaniment on the piano, and his voice was such that the cat hid itself in the house and could not be found for three days afterwards; and Nikolai Vasilievich was assisting him in a rather timid staccato baritone. Sonia, Nina, Vera, Zina and her sisters, Baron Wunderhausen and I were jazzing in the adjoining room. Fanny Ivanovna and Magda Nikolaevna, seated side by side on the sofa, were discussing, somewhat timidly it seemed, Magda Nikolaevna’s proposal that they should start a millinery establishment together, procuring fashionable “Parisian” hats from Peking and Shanghai and selling them at great profit in Vladivostok; and Zina’s father was sleeping, mouth wide open, in his chair.
-
-===Chinese===
-「是啊，」尼古拉·瓦西里耶维奇笑着说；「她如今是寡妇了。一位*风流寡妇*！」芬妮·伊万诺夫娜放声大笑，笑声聒耳刺人。我先前望着送葬队伍打我窗前经过，竟没猜中这样显而易见的人选，还只道那具尸首是盖达暴动（Gaida outbreak）中丧命的什么人，如今想来，未免可怪。我们都觉得，这样了结对那人倒是再好不过，这个话题也就不再提起了。爱森斯坦醉得不成体统，自弹自唱起伤感的吉卜赛歌谣，他那副嗓子实在了得——家里的猫吓得躲了起来，事后三天都没能寻见；尼古拉·瓦西里耶维奇则以一种颇为羞怯的断音男中音从旁帮腔。索妮娅、尼娜、薇拉、季娜和她的妹妹们、温德豪森男爵和我，在隔壁房间里跳爵士舞。芬妮·伊万诺夫娜与玛格达·尼古拉耶夫娜并肩坐在沙发上，似乎带着几分羞怯，商谈着玛格达·尼古拉耶夫娜的提议：两人合开一家女帽铺子，从北京和上海采办时髦的「巴黎」式帽子，运到符拉迪沃斯托克（Vladivostok）高价出售，大获其利；季娜的父亲则张大了嘴，睡在他的椅子里。
-
-### X / 十
-
-===Original===
-Six weeks elapsed, and the snow was melting in the valley. When the sun appeared behind the trees the birches, steeped in water, had that silvery appearance which is beautiful beyond measure. Spring was in the air.
-
-It was a dinner, a formal, drunken, tedious affair that I must needs attend. I sat between General Bologoevski and a British flag-lieutenant, who had fallen in love with Nina at first sight and now drank in greedily everything I had to say about her. In this building, not so long ago, other men had met their death. At each coup d’état this house had been besieged. Fugitives had taken shelter in these rooms. Even on this sofa a body had been stabbed to death. And now we revelled noisily. The dark, dark night of early spring was a breathing, watching presence. The bare white-plastered walls seemed to prick their ears.
-
-===Chinese===
-六个星期过去了，山谷里的积雪正在消融。太阳从树后露脸时，浸在水里的白桦便泛出那种银亮的色泽，美得无可衡量。空气里已经有了春意。
-
-那是一场正式而烂醉、冗长乏味的晚宴，我少不得要出席。我坐在博洛戈耶夫斯基将军（General Bologoevski）和一位英国旗舰副官（flag-lieutenant）中间，后者对尼娜（Nina）一见倾心，如今正把我讲到的关于她的每一句话都贪婪地喝进耳朵里。就在这座楼里，就在不久以前，另一些人送过命。每逢一次政变，这所宅子都要被围攻一回。逃亡者曾躲进这些房间里避难。甚至这张沙发上，也曾有人被活活捅死。而如今，我们在里头喧闹狂欢。早春那黑沉沉、黑沉沉的夜，是一个呼吸着、窥伺着的存在。光秃秃的白灰墙似乎都竖起了耳朵。
-
-===Original===
-What has happened? Nothing. The nights were drawing in. The three sisters had gone to a dance. And so had Ward, White and Holdcroft. When now I called on them, more often I would find the older folks alone. How melancholy, but strangely fascinating, were these evenings: this gathering of souls dissatisfied with life, yet always waiting patiently for betterment: enduring this unsatisfactory present because they believed that this present was not really *life* at all: that *life* was somewhere in the future: that *this* was but a temporary and transitory stage to be spent in patient waiting. And so they waited, year in, year out, looking out for *life*: while life, unnoticed, had noiselessly piled up the years that they had cast away promiscuously in waiting, and stood behind them﻿—while they still waited.﻿ ﻿…
-
-===Chinese===
-出了什么事？什么也没有。夜一天天黑得早了。三姊妹赴舞会去了。沃德（Ward）、怀特（White）和霍尔德克罗夫特（Holdcroft）也去了。如今我再登门拜访，更多的时候只见长辈们独自在家。这些夜晚多么忧郁，却又奇异地迷人：聚拢来的是这样一群对生活不满、却永远耐心等候好转的灵魂：他们忍受这不称心的当下，因为他们相信，这当下压根儿就算不得*生活*：*生活*在将来什么地方的：*眼下*不过是一段暂时的、过渡的阶段，尽可在耐心中打发。于是他们等待着，年复一年，张望着*生活*：而生活呢，不为人觉察，早已把他们漫不经心撒在等待里的岁月无声地堆积起来，站到了他们背后——他们还在等。……
-
-===Original===
-What Nikolai Vasilievich actually waited for was best known to himself. His hopes had been built up on the assumption of a sudden recovery of his goldmines, a possibility he connected somehow with political developments in the Far East. It would not be fair to examine critically the grounds he had for this ambitious expectation, from any rational standpoint. Nikolai Vasilievich had built up enchanted castles of a rare magnitude and beauty upon this somewhat flimsy and elusive foundation; and he could not have now examined this foundation with an open mind without ruining his dreams. And Nikolai Vasilievich had further committed himself to the continued sustaining of illusions by identifying in his mind certain definite promises of a financial nature that he had made to Zina and her people, his daughters, Fanny Ivanovna, his wife and Kniaz, with his dreams, indeed in such a manner that his dreams had become vital realities to them; and this important consideration had served the further purpose of giving his dreams all the more the appearance of realities. He had private doubts, of course; but he brushed them aside in a manly manner: he could not afford to do otherwise. He waited for political changes. He was not clear in his mind as to what particular political changes would serve his purpose. He did not know. He was wise enough to know that in conditions so complex and multitudinous as those in Siberia there was no telling which particular political combination would affect his goldmines favourably. Moreover, he did not want to know. He did not want to know because he felt that if he knew, his happiness henceforth must needs depend on the single chance of that particular political combination, alone likely to affect his goldmines favourably, coming into power; rather did he like to think that his happiness depended on *any kind* of change on the political horizon﻿—a more than likely possibility.
-
-===Chinese===
-尼古拉·瓦西里耶维奇（Nikolai Vasilievich）真正等待的是什么，他自己最清楚。他的希望筑在一个假定上：他的金矿会突然起复；这可能性他又不知怎么同远东的政治演变挂上了钩。倘若从任何理性的立足点去苛究他这份雄心勃勃的期望有何凭据，那未免有失厚道。尼古拉·瓦西里耶维奇在这片多少有些单薄、缥缈难凭的地基上，筑起了规模罕有、美轮美奂的空中楼阁；如今他再不能敞开心怀去查验这片地基而不弄塌自己的迷梦。何况尼古拉·瓦西里耶维奇还进一步把自己套牢在幻觉的持续供养上：他曾在心里把那些对季娜（Zina）和她那一伙人——他的女儿们、芬妮·伊万诺夫娜（Fanny Ivanovna）、他的太太和公爵——许下的财务上的具体诺言，同他的迷梦本身打成了一片，而且打得那样彻底，以致那些迷梦在他们眼里已成了活生生的现实；这一层重要的考虑又起了更进一步的作用：使他的迷梦越发带上现实的外观。他私下当然也有疑虑；可他以男子汉的气概把它们一挥而去：他也供不起别的做法。他等待政治变局。至于究竟哪种政治变局能合他的用途，他心里并不了然。他不知道。他够聪明，知道在西伯利亚这般错综复杂、千头万绪的局面里，谁也说不准哪一种特定的政治组合会有利于他的金矿。况且，他也不想知道。他不想知道，是因为他觉得一旦知道了，他此后的幸福便只得系于那一特定政治组合——唯一可能有利于他金矿的组合——上台的孤注一掷上了；他倒更乐意相信，他的幸福系于政治地平线上的*任何一种*变故——而这是一个十有八九的可能。
-
-===Original===
-At last he saw hopeful signs. The Social Revolutionary partisans had occupied the city, and from day to day he waited for an indication of their attitude towards his goldmines. This indication came to hand at last when they called for him and put him into prison for having taken part in that lamentable punitive expedition of which, as a matter of fact, he was the chief victim. His term of imprisonment, unpleasant as it was, had yet served the good purpose of further cementing his multitudinous family. His daughters, Zina, Čečedek, Kniaz, Fanny Ivanovna, his wife, Eisenstein, Uncle Kostia, Zina’s father, and the bookkeeper Stanitski, all met in their frequent calls in the cell of the breadwinner.
-
-===Chinese===
-他终于看到了有希望的迹象。社会革命党（Social Revolutionary）的游击队占领了这座城市，他便日复一日地等着他们对他的金矿表态。这表态终于到手了：他们来传他，把他投进监狱，罪名是他参加过那支可悲的讨伐队——而事实上，他自己正是那支讨伐队的头号受害者。他这段铁窗生涯虽说难熬，倒也起了一个好作用：把他那人口众多的家族进一步黏合了起来。他的女儿们、季娜、塞塞德克（Čečedek）、公爵、芬妮·伊万诺夫娜、他的太太、爱森斯坦（Eisenstein）、科斯佳叔叔（Uncle Kostia）、季娜的父亲，还有账房先生斯坦尼茨基（Stanitski），都在频频的探望中相会于这位养家糊口者的囚室。
-
-===Original===
-On dragged the dinner. General Bologoevski at my side was telling me that he was at heart a democrat, that he sincerely wished to see a government that was more democratic than the old “damrotten government” under the Czar. Yes, his heart, he said, was democratic, and even when he was in Tokyo he could not suffer himself, yes, he could not suffer himself (he put his hands upon his heart), big and strong as he was, to be pulled by a dwarf slave. So he placed the coolie in his riksha and pulled the man himself. And yesterday he went with his own Chink cook to a Chinese theatre and sat out the whole performance in an incredible atmosphere. Now was that not democracy? And if it wasn’t, well, he questioned what democracy really was. He did his bit. What else did the people want? They were never satisfied.
-
-===Chinese===
-晚宴拖拖拉拉地进行着。我身旁的博洛戈耶夫斯基将军对我讲，他骨子里是个民主派，真心实意盼着看到一个比沙皇底下那个「该死烂透的政府」更民主的政府。是啊，他说，他这颗心是民主的；就连在东京（Tokyo）的时候，他也忍受不了自己——是啊，忍受不了自己（他把双手按在心口上）——他这么一条大汉、这么一副好筋骨，竟让一个矮子奴隶拉着走。于是他把那苦力安置在人力车里，自己拉起车来。而昨天呢，他带着自个儿的中国佬厨子上中国戏园子，在一种令人难以置信的氛围里从头到尾坐完了整出戏。这难道还不算民主么？倘若这都不算，嘿，他倒要问问民主究竟是什么了。他尽了自己的一份力。老百姓还要怎么样呢？他们从来不知足。
-
-===Original===
-And then that unknown quantity, that strange old man Sir Hugo, fired off a jewel. Sitting opposite, I could hear a Captain of the U.S. Navy talking of the decline of discipline; to which Sir Hugo answered in his heckling manner, “Well, Captain Larkin, I don’t think I can agree with you, and I should be inclined, if you’ll allow me, to suggest to you that your people are not as disciplined as our men, or, should I say, they have not had the same experience of discipline.”
-
-===Chinese===
-接着，那个未知数，那个古怪的老头儿雨果爵士（Sir Hugo），放出了一颗珠玑。我坐在对面，听得见一位美国海军上校正大谈纪律的江河日下；雨果爵士便以他那种诘问的口吻答道：「唔，拉金上校（Captain Larkin），我看我没法同意您；您若容许，我倒想向您进一言：贵国的人不像我们的人那样守纪律，或者，我是否该说，他们不曾有过同样的纪律历练。」
-
-===Original===
-“Well, may be yes; may be no,” said the other. “It seems, though, Sir H*ugo*, they have done about equally well in the war, anyhow.”
-
-Whereon Sir Hugo was convulsed with merriment. “Splendid fellow, Captain Larkin! Good. Very good. Splendid! Ha, ha, ha, ha! You’re a diplomat, Captain Larkin, you know. Oh, yes, you are. Very clever, very diplomatic indeed. Ha, ha, ha, ha! I notice you use just the right word. Ha, ha, ha, ha! You say ‘it *seems*.’ You’re not *committing* yourself, now are you, eh?”
-
-===Chinese===
-「唔，也许是，也许不是，」对方说。「不过，看起来，雨*果*爵士，不管怎么说，他们在这场大战里表现得大致同样出色。」
-
-雨果爵士闻言乐不可支。「好一位妙人，拉金上校！好。很好。妙极！哈，哈，哈，哈！您是位外交家呀，拉金上校，您知道的。哦，是的，您就是。真聪明，确实八面玲珑。哈，哈，哈，哈！我注意到您用的字眼恰到好处。哈，哈，哈，哈！您说的是『*看起来*』。您可没有把话说*死*，是不是，嗯？」
-
-===Original===
-Captain Larkin ate his fish in silence. What was the world indeed coming to?
-
-On dragged the dinner. The black panes of the big bare windows stared unflinchingly. Yes, the three sisters had gone to a dance with the three American boys; and I could picture to myself that other private little dance when I had quarrelled with her deliberately, to bring matters to a head, to know where I stood. But the quarrel had not “come off,” and her attitude was as ever unintelligibly vague. Then I sat there and watched her outline﻿—what a girl!﻿—and her sidelong, birdlike look.﻿ ﻿…
-
-===Chinese===
-拉金上校闷声不响地吃着他的鱼。这世界究竟要落到什么田地啊？
-
-晚宴拖拖拉拉地进行着。光秃秃的大窗户上，一块块黑玻璃毫不闪避地瞪视着。是啊，三姊妹同那三个美国小伙子赴舞会去了；我却能给自己想象出另外那场小小的私家舞会——那一回，我存心同她吵翻，好教事情摊牌，好教我弄清自己的处境。可那场架没有「吵成」，她的态度一如既往，含混得叫人无法理解。于是我坐在那里，望着她的侧影——多好的一个姑娘！——望着她那斜斜的、小鸟般的顾盼。……
-
-===Original===
-In came two Italian tenors, fingering their guitars. We leaned back in our chairs, watched the cigar smoke descend on the wine, listened how the southern mellow voices defied the breaking rigour of the night of early spring.
-
-“Tomorrow,” said the Flag-Lieutenant, “at 7:30 comes the icebreaker, and off we barge into the open.”
-
-===Chinese===
-进来两个意大利男高音，手指抚着吉他。我们仰靠在椅背上，看雪茄的烟霭徐徐降落在酒面上，听那南国圆润的歌喉同早春之夜袭人的严寒相抗衡。
-
-「明天，」旗舰副官说，「七点半破冰船来，我们就一路闯进外海去了。」
-
-===Original===
-“To‑o‑re‑e‑*ador*﻿—! To‑o‑rrre‑ado‑o‑o‑o‑*or*! Tam‑tram‑taram‑tam﻿—”
-
-“Two vermouths!”
-
-===Chinese===
-「托——奥——雷——埃——*阿多尔*——！托——奥——雷雷雷——阿多——奥——奥——奥——*尔*！塔姆——特拉姆——塔拉姆——塔姆——」
-
-「两杯味美思！」
-
-===Original===
-“That’s the stuff to give ’em!”
-
-Hand upon heart, the singers emptied the glasses.
-
-===Chinese===
-「这就是给他们的好东西！」
-
-手按着心口，两位歌者把杯中酒一饮而尽。
-
-===Original===
-“Stenka Razin! Stenka Razin! The Russian robber song,” enjoined the table.
-
-“*Ah! je ne connais pas, messieurs.*”
-
-===Chinese===
-「斯坚卡·拉辛（Stenka Razin）！斯坚卡·拉辛！那首俄国强盗歌！」满桌的人齐声怂恿。
-
-「*啊！那支歌我不会唱，先生们。*（*Ah! je ne connais pas, messieurs.*）」
-
-===Original===
-And we sang the Russian robber song as best we could, and the Italianos both joined in as soon as they had got the hang of it. Dinner over, we sat about anyhow, and another soloist, a Hungarian prisoner of war, half-wailed, half-sobbed a Russian song that ended with the desperate refrain of “Never, never, *never*, never﻿ ﻿… never.﻿ ﻿…” The Russian General’s eyes blinked in the cigar smoke. “What’s that play, you remember﻿—‘Those are not tears: it’s the juice of my soul. The juice of my soul.﻿ ﻿…’ ” Then the old Hawaian band﻿—we had been well provided for that evening﻿—played “Tell Me,” by request.
-
-===Chinese===
-于是我们尽其所能地唱起那首俄国强盗歌，两个意大利人一摸到门道便也跟着唱了进来。宴席散后，我们随意四散坐着，又有一位独唱者——一个匈牙利战俘——半是哀号、半是呜咽地唱起一支俄国歌，结尾是那句绝望的叠唱：「决不，决不，*决不*，决不……决不。……」雪茄的烟雾里，那位俄国将军的眼睛眨个不停。「那出戏叫什么来着，你记得么——『那不是眼泪：那是我灵魂的汁液。我灵魂的汁液。……』」随后，那支老夏威夷乐队——我们那晚的招待办得着实周到——应众人点奏，奏起了《告诉我》（Tell Me）。
-
-===Original===
-“They played this at that dance,” said the Flag-Lieutenant. “Tomorrow at 7:30 we’re off. I wonder if we shall ever come back.”
-
-“Those are not tears: it’s the juice of my soul.﻿ ﻿…”
-
-===Chinese===
-「那回舞会上奏的就是这支曲子，」旗舰副官说。「明天七点半我们就动身。不知我们还能不能回来。」
-
-「那不是眼泪：那是我灵魂的汁液。……」
-
-===Original===
-As we passed into the anteroom, the company was getting rowdy. A French Colonel, cigar in mouth, was throwing gramophone records on the floor, as though they were quoits, adding, with a blissful sidelong smile at me, “*Les disques!*” Somebody had released the gramophone, and a rowdy one-step was the result. Cocktails, wine, liqueurs, whisky﻿ ﻿… 7:30, the icebreaker, the juice of my soul, never, never, *les disques*.﻿ ﻿… Like dregs, they had been stirred from the bottom, swam up and began to flow hither and thither with the rolling of the tide. Abrupt impressions crowd my brain. Nina. Spring. A trip by motor to the Garden City. We lose our way. A bearded student of the intellectual brand offers to see us through, gets in next to the chauffeur and directs him, but presently loses his way too. “This hill,” says he, as if to justify himself, “used to be on the right bank of the river.” “Heaven knows what’s happened to it,” say I. She laughs. Oh, how she laughs! We arrive at last﻿—and, oh! horror! We meet her father and Zina. We lunch at the new Casino restaurant. The old proprietor shakes his clients by the hand respectfully, but bullies the waiters. It is Sunday. The sunlit sea, too, has a festive, leisurely appearance. We walk into a public park with the notice “Cattle and Other Ranks not admitted.” Supper at the Casino restaurant. When evening comes the bullied waiters, conscious of the approach of the Red Army, demand a share in the profits in addition to their wage. The old proprietor shouts louder than he would and looks to the public for moral support. “None of your Bolshevism here, please!” he shouts, putting on in emphasis what he lacks in weight; and they can all feel that he is frightened of them. We talk to two Russian soldiers. One of them has never heard of Admiral Kolchak. “You fool,” says the other, “he’s that English General who gives you clothing.” We return in the early evening. The sky is flushed; the dachas steeped in foliage. The seaway sunlit route. Pink light everywhere. The approach of summer, the feeling that we should act in unison with nature, and the crushing, curbing sense that we dare not﻿—oh! for so many reasons. The waiting, the suspension of plans owing, among other things, to the civil war. The prevailing Russian atmosphere﻿—chronic uncertainty. The wild flowers in the grass at the roadside. The American regimental dance that night. She looks at me, sits near me. I help her on with her coat; then to step into the car. And the nocturnal moonlit journey homeward.﻿ ﻿… Youth! Her splendid, wonderful youth. How trivial, how great. How much, how little. That’s how we live. A flash here; a scent there. It’s gone, and it’s the devil to recapture.﻿ ﻿…
-
-===Chinese===
-我们走进前厅时，满座的宾客正闹得越来越放肆。一位法国上校嘴里叼着雪茄，正把一张张唱片朝地板上摔，仿佛掷铁圈似的，还朝我投来一个陶然的斜笑，补上一句：「*唱片*（*Les disques!*）」有人开动了留声机，放出来一支闹腾的一步舞曲。鸡尾酒、葡萄酒、利口酒、威士忌……七点半，破冰船，我灵魂的汁液，决不，决不，*唱片*。……它们像沉底的酒渣，被搅了起来，浮上游动，随着潮水的翻滚开始四下里流淌。突兀的印象挤满我的脑海。尼娜。春天。乘汽车去花园城（Garden City）兜风。我们迷了路。一个留络腮胡的知识分子型学生自告奋勇要领我们走过去，挨着司机坐下指路，可不多会儿自己也迷了路。「这座小山，」他像是替自己辩白似的说，「本来是在河的右岸的。」「天知道它出了什么事，」我说。她笑了。啊，她笑得多欢！我们终于到了——哦，糟啦！迎面碰上她父亲和季娜。我们在新开的娱乐场饭店（Casino restaurant）吃午饭。老掌柜恭恭敬敬地同主顾们握手，对侍者们却呼来喝去。这天是星期天。阳光下的海面，也一派过节似的悠闲气象。我们走进一座公园，告示上写着「牲畜及下级官兵不得入内」。晚饭还是在娱乐场饭店吃的。到了晚上，那些平日受气的侍者察觉红军临近，在工钱之外又要求分一份红利。老掌柜喊得比平常更响，向顾客们讨道义上的声援。「这儿可不来你们那套布尔什维主义！」他嚷道，分量不够，声势来凑；人人都感觉得出，他是怕了他们。我们同两个俄国兵攀谈。其中一个从来没听说过高尔察克（Kolchak）海军上将。「你这傻瓜，」另一个说，「就是那个发衣服给你的英国将军呀。」我们傍晚早早地往回走。天空中红晕泛起；一幢幢乡间别墅（dacha）浸在葱茏的枝叶里。阳光下的海上航道。四处皆是粉红的亮光。夏天临近了，那种觉得人应当与自然协力同行的感觉，还有那叫人透不过气、勒住不放的感觉：我们不敢——啊！为着那么多缘故。等待，计划悬置——其间缘故之一便是内战。四处弥漫的俄国气氛——慢性的悬而未决。路边草丛里的野花。那晚的美军团队舞会。她望着我，坐在我近旁。我帮她穿上外套；随后跨进汽车。还有月夜里回家的夜路。……青春！她那灿烂的、美妙的青春。何其琐屑，何其伟大。何其多，何其少。我们就是这样过活的。这儿一闪；那儿一缕香。转眼没了，再要追回，难如登天。……
-
-===Original===
-The big black windowpanes still stare at you indecently; that’s why somebody throws a bottle through them. The gramophone shoots painful memories through my feverish brain. Now she is dancing with them.﻿ ﻿… They are playing rugger with a crumpled piece of paper on the floor. Oh! the pictures. Somebody has set a match to the imitation palm-tree. Good job! And somebody else has poured a bottle of whisky into the piano. Uproarious shouts. A fat, flabby Major stands on the table, shouting “Charing Cross. All change here!” and then begins to sell the furniture by auction and imitate a Bolshevik speaker all in the same breath. I am dragged up on the table. Shouts of “Speech! Speech!” My mouth begins to move but the voice seems to be coming out of an empty barrel; both I and they seem someone else. The table begins to sway like a ship﻿—a pendulum﻿—and I feel that I am being supported on my legs only by some outward spirit. *Les disques.* The juice of my soul. Ha, ha, ha, ha! I laugh feebly but awfully funnily, as I am being carried out under the arms. My room. Never, *never*.﻿ ﻿… Oh!﻿ ﻿… The bed is a merry-go-round, a spindle. I dash out on to the floor. The floor revolves the other way. Damn! Somebody ties a wet handkerchief round my head, and says, “You’re a brick.﻿ ﻿… Nina. *Les disques.﻿ ﻿…* Youth.﻿ ﻿… Your splendid, wonderful youth.﻿ ﻿…”
-
-===Chinese===
-又大又黑的窗玻璃还在不知廉耻地瞪着你；于是便有人把一只酒瓶朝它们扔了过去。留声机把一阵阵痛楚的回忆射进我发烧的脑袋。此刻她正同他们跳着舞呢。……他们在地板上拿一团揉皱的纸打橄榄球。哦！这些光景啊。有人划火柴点着了那棵假棕榈树。干得好！又有人把一瓶威士忌倒进了钢琴。喧天的哄叫。一个肥胖松垮的少校站上桌子，喊道：「查令十字（Charing Cross）！都在这儿换车啦！」接着一口气开始拍卖起家具来，同时又学起布尔什维克演说家的腔调。我被拽上了桌子。「讲话！讲话！」喊声四起。我的嘴动了起来，声音却仿佛是从一只空桶里发出来的；我自个儿也好，他们也好，似乎都成了别人。桌子像一条船似的摇晃起来——一只钟摆——我觉得自己全凭一股身外的魂灵撑着，两条腿才立得住。*唱片*。我灵魂的汁液。哈，哈，哈，哈！我笑得有气无力，却又滑稽透顶，这时人们架着我的胳膊把我抬了出去。我的房间。决不，*决不*。……哦！……床成了一架旋转木马，一枚纺锤。我一头蹿到地板上。地板又朝另一边转。见鬼！有人把一条湿手帕缠上我的脑袋，说道：「你真够朋友。……尼娜。*唱片*……青春。……你那灿烂的、美妙的青春。……」
-
-### XI / 十一
-
-===Original===
-That evening I called on them to say goodbye, for we were leaving on the morrow. The occasion coincided with the release of Nikolai Vasilievich from prison, following on the seizure of the fortress by the Japanese. Already through the windows there gazed the evening of early spring. The church bells on that Easter Sunday, the most festal day in the year, rang dolefully through the Christian city seized by a heathen yellow race, and spoke of better days.
-
-===Chinese===
-那天傍晚，我上他们那儿去道别，因为我们翌日就要动身。这个日子恰逢尼古拉·瓦西里耶维奇出狱——日本人占领要塞之后，他随即获释。窗外，早春的暮色已在凝望。那天是复活节礼拜日，一年中最隆重的节日，教堂的钟声在这座被异教黄种人占领的基督教城市里凄凉地回荡，诉说着往昔的好时光。
-
-
-
-===Original===
-There had been another night of firing. The headquarters of the Russian Zemstvo had been fiercely bombarded in the night. Then when at last the building was stormed by Japanese troops they found, to their amazement, that there was no one there. General Bologoevski, who had been attached of late to the Russian Staff, discovered on the morrow that he had lost yet another government overnight. Down came the red flag and up went the flag of the Rising Sun. Russian prisoners tied to their Korean colleagues were being led through the streets on a rope, like cattle. Then, these lives wasted, this damage done, “their honour satisfied,” as said the Nippon officers, they turned to the scattered government and invited them to return to their shattered offices and resume their interrupted duties. And Nikolai Vasilievich, released from prison, was inclined to think that the little Nippons were, on the whole, good fellows.
-
-===Chinese===
-又是一夜枪炮。夜里，俄国地方自治局（Zemstvo）的总部遭到猛烈炮击。待到日军终于攻进那座楼房，他们惊讶地发现，里面空无一人。新近派在俄国参谋部挂职的博洛戈耶夫斯基将军，第二天早晨发觉自己一夜之间又丢掉了一个政府。红旗降了下来，太阳旗升了上去。俄国囚犯同他们的朝鲜同僚拴作一串，被人用绳子牵着游街，像牲口一样。随后，这些性命糟蹋了，这些破坏造成了，「他们的荣誉满足了」——日本军官们如是说——他们便转向四散的政府，请他们回到砸烂的办公室去，恢复中断的职务。而出了狱的尼古拉·瓦西里耶维奇，倒倾向于认为，这些日本小个子总的来说是好人。
-
-
-
-===Original===
-Fanny Ivanovna and he, alone in the house, were about to have tea. The canary in the cage seemed livelier at the approach of spring. The cat was growing fatter. The samovar could not be made to work. Nikolai Vasilievich, dressed up in a morning-coat, put on white leather gloves and blackened them considerably as he grappled inefficiently with the large insurgent samovar that blew up columns of black smoke in the little hall; while Fanny Ivanovna, as usual, shouted advice to him from the adjoining room that really only served to annoy him.
-
-===Chinese===
-芬妮·伊万诺夫娜和他两人单独在家，正要用茶。春意将近，笼子里的金丝雀似乎活泼了些。猫越长越肥。茶炊（samovar）却怎么也烧不好。尼古拉·瓦西里耶维奇一身晨礼服的打扮，又戴上白皮手套，去同那个造反的大茶炊搏斗——搏斗得全无章法，手套也蹭得相当黑了——那茶炊在小门厅里喷出一股股黑烟；芬妮·伊万诺夫娜则照例在隔壁房间里冲他大声支招，那些忠告实在只有一个功效：惹恼他。
-
-
-
-===Original===
-“Sit down, Andrei Andreiech,” she said, “he won’t be long. Well, Nikolai,” she shouted, “can you manage it? Andrei Andreiech is *waiting* for his tea.”
-
-“Shut up!” came his angry voice amid angry, recalcitrant hissing.
-
-“Nikolai! Please! What will Andrei Andreiech think of you?”
-
-===Chinese===
-「您坐，安德烈·安德烈伊奇，」她说，「他一会儿就好。喂，尼古拉，」她喊道，「你弄得弄不来？安德烈·安德烈伊奇可*等着*喝茶呢。」
-
-「闭嘴！」他的怒声传来，混在怒气冲冲、桀骜不驯的嘶嘶声里。
-
-「尼古拉！行行好！安德烈·安德烈伊奇会怎么看你呀？」
-
-
-
-===Original===
-There was no *kulich*, no *paskha*. But Fanny Ivanovna had done up the table as well as she could for the occasion; and there was something pathetic about the poor results she had attained compared with the lustre of prewar Easter-week in Petersburg. We sat at table, and no one spoke. Nikolai Vasilievich was sad. Was he sad because he had returned from prison to something that was only prison in a mitigated form? Was it that the suspense had been too long, that he had succumbed in the waiting? Was it that he had suddenly, secretly, for no particular reason, on the eve of great changes, lost faith in the recovery of his mines? Or was it just reaction, the unexpectedness of his release? How much the one, how much the other, who can tell? The emotion of the soul is an elusive thing. There is a subtlety about the moods that bears no introspection. These nights in early spring in Vladivostok are so intolerably sad that ofttimes one might weep for no other reason than that life was passing untouched, unrealized, a drudgery with but a gleam of beauty.﻿ ﻿…
-
-===Chinese===
-没有*库利奇*（*kulich*，复活节的甜面包），也没有帕斯哈。但芬妮·伊万诺夫娜已就着这个节令，把餐桌尽力铺排了一番；只是比起战前彼得堡（Petersburg）复活节一周的荣光来，她弄出的这份寒酸成果，自有一样叫人心酸的地方。我们在桌边坐下，谁也不说话。尼古拉·瓦西里耶维奇忧郁。他忧郁，是因为出了监狱，回到的不过是减轻了几分的监狱？是因为悬心拖得太久，他已在等待中垮掉了？是因为大变前夜，他突然地、悄悄地、无缘无故地，对矿产能失而复得没了信心？还是仅仅因为出狱的反激，因为获释来得太出意料？几分为此，几分为彼，谁能说得清？灵魂的情感是捉摸不住的东西。心境里有一种微妙，是经不起内省的。符拉迪沃斯托克的早春之夜愁闷得如此难堪，叫人常常会无缘无故落下泪来，只因为生活正在流逝——无人触动，未曾实现，一场苦役，只有一线美的微光。……
-
-
-
-===Original===
-Only later in the evening it transpired from his conversation that he hesitated. He hesitated what to do. His mind was in a state of perplexity and doubt. His finances were coming to an end. Should they all follow Baron Wunderhausen to Yokohama on the off-chance that he has secured some post there? But he remembered that the Baron was not a baron, and not even Wunderhausen, and he felt that he would be safer not to count on him. They might follow the Admiral to England, as the Russian General was doing; or remain with Eisenstein in Vladi, who was beginning to succeed as a dentist here﻿—there was a dearth of them﻿—and wait till the mines materialize? Perhaps he had better wait. Things seemed to be moving now at last, and perhaps there was more hope now than there had been hitherto.
-
-===Chinese===
-只是到了晚上较晚的时候，才从他的言谈里听出他在踌躇。他踌躇着不知如何是好。他的心思处在惶惑与疑虑之中。他的财力已濒于告罄。他们该不该全家跟着温德豪森男爵去横滨（Yokohama），指望他万一在那边谋到了什么职位？可他记得，男爵并不是男爵，甚至连温德豪森都不是，于是他觉得，不去指望他更稳妥些。他们可以跟着海军上将去英国——那位俄国将军正在这么做；或者留在符拉迪沃斯托克，跟爱森斯坦一起——他在这儿做牙医已渐有起色——本地正缺牙医——一面等矿产出山？兴许他还是等着好。事态如今似乎终于动起来了，眼下的希望，或许比以往任何时候都多些。
-
-
-
-===Original===
-After supper the Admiral and Sir Hugo came to say goodbye. Also, gradually, the family collected. The room was now full of people. The talk, as ever, lapsed into politics. The Russians have a habit of suspecting the “Allies” of unheard-of calumnies, so much so in fact that even the surprising attitude of innocence adopted by the allied representatives, who sincerely know no better, seems a fairer statement of the true position. The incentive to bloodshed in this miserable Russian business, as in fact the incentive to all murder, is not so much a matter of wanton wickedness as wanton ignorance: a metaphysical confusion of motive: a chaos of the mind: a matter of muddled ethics. It is an integral part of Russian hospitality that they blackguard an “ally” to his face for the “calumnious machinations” practised by his Government in foreign affairs. The amusing thing about it is that this blackguarding is so deplorably inconsistent. One is apt to be shouted down for the “betrayal” of Kolchak, the “annexation” of the Caucasus, and the starvation by blockade by one’s host, who will have it that all these diabolical acts have been deliberately designed by Mr. Lloyd George in order to “humiliate” Russia for her early exit from the war. But really all this angry denunciation is almost meant as a compliment: to show how much they like you personally despite your racial blackguardism, which they take for granted. Thus accosted, one is apt to become heated, stick up for the Government of one’s country, and overstate facts. The room becomes a bear-garden.
-
-===Chinese===
-晚饭后，海军上将和雨果爵士来道别。家里的人也渐渐聚了拢来。屋里如今坐满了人。谈吐一如既往，滑进了政治。俄国人有个习惯，总疑心「协约国」干下闻所未闻的诽谤勾当，以至于连协约国代表们摆出的那副出人意料的清白姿态——他们当真一无所知——倒显得是对真实局势更公允的陈述。这场不幸的俄国事务里杀戮的诱因，其实一如一切杀戮的诱因，与其说是肆意的邪恶，不如说是肆意的无知：一种动机上的形而上学混乱：一片心灵的混沌：一笔糊涂的伦理账。俄国人的待客之道里，少不了这么一环：当着「盟友」的面臭骂他，骂他政府在外交上的「诽谤阴谋」。有趣的是，这顿臭骂偏又骂得前后矛盾得一塌糊涂。主人会冲你嚷，把你的声音压下去，数落你「出卖」了高尔察克、「吞并」了高加索、用封锁制造饥荒，而且一口咬定，这一切恶魔行径都是劳合·乔治（Lloyd George）先生蓄意谋划的，为的是惩罚俄国早早退出大战，好「羞辱」她一番。可其实，这一通怒骂差不多算是恭维：意在表明，尽管你们那个种族恶棍成性——这一点他们视为当然——他们个人还是多么喜欢你。遭到这般抢白，人难免火起，替本国政府辩护起来，把事实夸大几分。满屋子便成了一座喧腾的斗熊场。
-
-
-
-===Original===
-Eisenstein opened the attack. “Your allied diplomats,” he said, “are hopeless. Some months ago I had occasion to see one of these worthy representatives of the diplomatic corps on behalf of a number of Jews that were in danger of being massacred by Kolchak’s officers. The diplomat, my client, by the way, was a marvellous linguist, a wonderful specimen of humanity. There he sat before me, maintaining a most distressing silence in twenty-eight foreign languages. ‘I beg of you to intercede,’ I said, ‘to prevent their being massacred. I entreat you, sir, to protest.’
-
-“ ‘My dear Mr. Eisenstein,’ he said at last, ‘how can I protest﻿—before they are killed? I want facts to go upon. I cannot act before I have facts. Facts, Mr. Eisenstein, facts!’
-
-===Chinese===
-「你们盟国的这些外交官，」他说，「没救了。几个月前，我有事为一批犹太人去见外交使团里这样一位体面代表——他们眼看要被高尔察克的军官们屠杀了。那位外交官——顺便说一句，是我的主顾——是位了不起的语言学家，一件人类的奇妙标本。他就坐在我面前，用二十八种外国语维持着一种最叫人难堪的沉默。『我求您出面调停，』我说，『拦住他们，别让他们被屠杀。我恳求您，先生，提出抗议。』
-
-「『我亲爱的爱森斯坦先生，』他终于开口，『我怎么抗议——在他们被杀之前？我得有事实作依据。没有事实，我不能行动。事实，爱森斯坦先生，事实！』
-
-
-
-===Original===
-“ ‘Sir,’ I cried, ‘you will have *deadly* facts, if you are satisfied to wait at all.’
-
-“ ‘Anyhow,’ he said, ‘I am not going to risk my reputation for flimsy rumours of this kind. I have been a diplomat now for thirty-six years, and never once in my career, sir, have I said anything that﻿ ﻿… well, could be misconstrued﻿ ﻿… to mean something. And I am certainly not going to revise my methods now.’ And that was all I got out of him.”
-
-===Chinese===
-「『先生，』我叫道，『您要是甘愿干等，到头来拿到手的可就是*要命的*事实了。』
-
-「『不管怎么说，』他说，『我不打算拿自己的名誉，去为这类捕风捉影的传闻冒险。我当外交官已经三十六年了，先生，在我这一生的事业里，还从来不曾说过一句……唔……会被曲解……成了什么含义的话。如今我当然也不打算改换我的方法。』我从他嘴里得到的，就这么多。」
-
-
-
-===Original===
-“You Allies,” said Uncle Kostia, “have no sense of humour. I’m a sedentary worker, a man of letters, no fighting man in any sense. I sit in my room all day and watch your intervention through the window, so to speak. And it amuses me to see how you are fussing over us and always in the wrong direction, running about like clowns in a circus. A naval gentleman of yours will arrive at the port, fresh and raw from the high seas, and will be moved to request enlightenment from his more experienced colleagues on this rather elementary question: ‘Who is Kolchak? Is he a Bolshevik?’ He will be corrected in his erroneous supposition; and then, a week later, he will begin to dabble in Russian politics and will undertake brief excursions along the coast and fire now and then, somewhat promiscuously, at groups of villagers, whom in his simplicity he believes to be Bolsheviks﻿—boom﻿—boom﻿—boom﻿—boom! He will set them flying in all directions, perhaps kill a cow or so. After such a trip he will return to port, cheery and in good spirits; and after some little while the scattered villagers will return to their village, consume the cow, and resume their interrupted occupations.﻿ ﻿… Wonderful minds you have! You will prop up some half-witted general and send in stores of clothing and munitions. And the fruit of it? The Bolshevik divisions wearing British uniforms with royal buttons, and the Bolshevik minority in Moscow nationally strengthened in the face of foreign enemies. I sit at my window, writing, reading, and the news dribbles through: ‘Omsk fallen. Kolchak shot. Allies packing up.’ It seems﻿ ﻿… silly.”
-
-===Chinese===
-「你们这些协约国，」科斯佳叔叔说，「没有幽默感。我是个坐着干活的人，一个文人，无论从哪方面说都不是个打仗的人。我整天坐在自己屋里，可以说是隔着窗户看你们干涉。看你们为我们瞎忙活，而且永远忙错方向，像马戏班里的小丑似的团团打转，我觉得有趣。你们哪位海军老爷会驾临本港，刚从公海上来，新鲜生嫩，于是向更有经验的同僚请教这个相当初级的问题：『高尔察克是谁？他是布尔什维克吗？』人家会纠正他这个错误的臆测；随后，过不了一星期，他就开始染指俄国政治，沿着海岸作短途巡游，时不时漫无章法地朝一群群村民开炮——他天真，只当他们全是布尔什维克——轰——轰——轰——轰！他轰得他们四散奔逃，兴许还打死一头牛什么的。这样一趟出游之后，他便心旷神怡、兴致勃勃地回港；过不多时，四散的村民回到村里，把那头牛吃掉，恢复中断的营生。……你们真是了不起的头脑！你们扶起某个脑子不灵的将军，成批成批地运进被服军火。可结出的果子呢？布尔什维克的师团穿上了带王室纽扣的英式军装，莫斯科的布尔什维克少数派面对外敌，在全国的根基反倒加固了。我坐在窗前，写写读读，消息一点一点渗进来：『鄂木斯克陷落。高尔察克被枪决。协约国在收拾行李。』这在我看来……蠢。」
-
-
-
-===Original===
-“Quite,” said the bookkeeper Stanitski. It was a curious thing that the bookkeeper Stanitski should not have been seen in Nikolai Vasilievich’s household till the absence of finances in the firm of Nikolai Vasilievich provided him with nothing to record. Nikolai Vasilievich still went to his office every afternoon to talk things over with Stanitski and possibly to keep up the feeling that he was still a businessman; and sometimes Zina would come and see him at his office. Stanitski was glad of these visits; for he would then drop the paper he had been reading﻿—there was absolutely nothing to do﻿—and take part in their conversation. As business gradually dribbled down to nothing, one felt that the bookkeeper Stanitski was becoming less of an employee and more of a friend and hanger-on. He was absolutely indispensable to Nikolai Vasilievich, for Stanitski was an optimist.
-
-===Chinese===
-「可不是。」账房先生斯坦尼茨基说。说来可怪：直到尼古拉·瓦西里耶维奇商号里银钱告罄、再无账可记的时候，账房先生斯坦尼茨基才在尼古拉·瓦西里耶维奇的宅子里露面。尼古拉·瓦西里耶维奇仍每天下午到他的写字间去，同斯坦尼茨基把事情商谈一番，兴许也是为了维持那种自己还是个生意人的感觉；有时季娜也会到写字间来看他。斯坦尼茨基巴不得有这些来访；因为那时他便可以撂下正在读的报纸——实在没事可干——加入他们的谈话。随着买卖渐渐点滴流尽，人们只觉得，账房先生斯坦尼茨基越来越不像个雇员，倒越来越像个朋友兼食客。对尼古拉·瓦西里耶维奇来说，他简直少他不得，因为斯坦尼茨基是个乐天派。
-
-
-
-===Original===
-“Kolchak was impulsive and well-meaning,” said Eisenstein, “but unfortunate in his selection of a task. He dismissed General Ditrich, who wanted to give up Omsk to save the Army, and replaced him by General Saharov, who undertook to keep Omsk; whereon General Saharov lost both Omsk and the Army.”
-
-===Chinese===
-「高尔察克这个人，血气冲动，用心不坏，只是挑错了使命，走了背运。他撤了迪特里希（Ditrich）将军——那位本想放弃鄂木斯克以保全军队——换上了萨哈罗夫（Saharov）将军，此人担保守住鄂木斯克；结果萨哈罗夫将军把鄂木斯克和军队一并丢了。」
-
-
-
-===Original===
-“You Jews,” said the Admiral, “are all damned Bolsheviks.” When the Admiral spoke of Jews he was filled with anger and, curiously, his face assumed a kind of Semitic expression.
-
-“I wasn’t, Admiral,” he said. “I might be one now. There may be a gleam of hope there at least. There’s none here.”
-
-===Chinese===
-「你们这些犹太人，」海军上将说，「全都是该死的布尔什维克。」海军上将一说起犹太人便满腔怒火，而且说来奇怪，他的脸会现出一种闪米特人的神情。
-
-「我先前可不是，海军上将，」他说。「如今倒没准是了。那边好歹还有一线希望。这边可是半点没有。」
-
-
-
-===Original===
-“*I* wasn’t one,” said Kniaz, his eyes and nostrils flaming with passion, “till you Allies made me one!” The room grew still. We all turned round and stared at him. He had come in an hour or so ago, said nothing and consumed a box of chocolates all by himself. For twenty years or more he had said nothing. We felt that he had had ample time to think deep thoughts: and there at last he was pouring them out: giving us the benefit of all these years of silent contemplation: releasing the compressed fervour of his humiliated and downtrodden patriotism.
-
-===Chinese===
-「*我*先前也不是，」公爵说，眼睛和鼻孔里燃着怒火，「是你们这些协约国把我变成了一个！」屋里静了下来。我们都转过身去盯着他。他约莫一个钟头前来的，一言不发，独自个儿吃掉了一整盒巧克力。二十多年了，他一言不发。我们觉得，他有的是充裕的时间去想深沉的思想：而此刻他终于把它们倾倒出来：把他这些年静默观照的进益悉数赐予我们：把他那受尽屈辱、遭人践踏的爱国心压缩而成的炽热，一下子释放出来。
-
-
-
-===Original===
-“Kniaz! Kniaz!” cried Fanny Ivanovna in alarm. “Kniaz!”
-
-But there was no stopping him. He spoke with the tremor and vehemence of a man who had held his tongue for twenty years. He overwhelmed us with surprise, but he seemed no less overwhelmed himself, flushed and marvelling at what was the matter with him. “Why I personally object to your meddling in our affairs,” he cried, “is because it implies the impression as if you could manage your own.” Fearful, flaming words spat from his fiery mouth. “Ireland. India. Egypt.” Etc., etc, etc.
-
-===Chinese===
-「公爵！公爵！」芬妮·伊万诺夫娜惊慌地喊道。「公爵！」
-
-可是拦他不住。他说话，带着一种把舌头锁了二十年的人的颤抖与激烈。他叫我们大吃一惊，可他自己似乎同样招架不住，红着脸，纳闷自己这是怎么了。「我个人之所以反对你们插手我们的事务，」他喊道，「是因为这就给人一种印象，仿佛你们自家的事务倒管得好似的。」惊心动魄、喷着火的话，从他火热的嘴里一口口啐出来。「爱尔兰。印度。埃及。」云云，云云，云云。
-
-
-
-===Original===
-An Admiral contradicted by an adult person not subject to Naval regulations is a man at a disadvantage.
-
-“They are just a pack of damned Bolsheviks, the lot of them, that’s all they are,” said he.
-
-“Jew-led, I suppose,” laughed Eisenstein.
-
-===Chinese===
-一位海军上将，被一个不受海军条例辖制的成年人当面反驳，便成了居于劣势的人。
-
-「他们不过是一伙该死的布尔什维克，全都是，就这么回事。」他说。
-
-「我猜还是犹太人领的头吧。」爱森斯坦笑道。
-
-
-
-===Original===
-“The Russian question,” said the Admiral, “is a very big question, and I do not propose to discuss it here.”
-
-“You have made it into a big question,” they all shouted, “because you had not the imagination to foresee how it would grow into a big question when it was yet a little one.”
-
-“I wonder,” said the Admiral, “if you have held these views consistently throughout the revolution, if you had always been opposed to our help?”
-
-===Chinese===
-「俄国问题，」海军上将说，「是个很大的问题，我不打算在这里讨论它。」
-
-「是你们把它弄成了个大问题，」大家齐声嚷道，「因为你们缺乏想象力，没能在它还是个小问题的时候料到它会长大成大问题。」
-
-「我倒想问问，」海军上将说，「这些见解你是不是整个革命期间一贯坚持的？你是不是从来就反对我们的帮助？」
-
-
-
-===Original===
-“Well,” said Kniaz, “when I thought you would back up a moderate democratic party I was at least more hopeful of the issue.”
-
-“*Which* ‘moderate party,’ pray?”
-
-“Avksentiev’s Government. The Directorate.”
-
-===Chinese===
-「唔，」公爵说，「当年我以为你们会扶持一个温和的民主党派时，我对结局至少还多抱着几分希望。」
-
-「请问*哪个*『温和党派』？」
-
-「阿夫克森季耶夫（Avksentiev）的政府。执政内阁（the Directorate）。」
-
-
-
-===Original===
-“Oh, those!” scoffed the Admiral. “They weren’t much good. They did not believe in armies, and fighting, and that sort of thing.”
-
-===Chinese===
-「哦，那一伙！」海军上将嗤笑一声。「他们不中用得很。他们不相信军队，不相信打仗，还有那一套玩意儿。」
-
-
-
-===Original===
-Kniaz looked up at him and pondered over the Admiral’s uniform and probably thought that fighting, for the gallant sailor, was really an end in itself. And Kniaz concluded with the words: “And now having thoroughly muddled up our issues, you leave us to the tender mercies of the Japanese.” But Sir Hugo, conceiving that they were arguing beside the point, snatched that phrase from him and stepped in between them with much dignity. He must have felt that the occasion called for a clear brain like his own to clear the misunderstanding.
-
-===Chinese===
-公爵抬眼望着他，对着海军上将的军装思量了一番，多半在想：对这位英武的水兵来说，打仗当真本身就是目的。公爵用这样一句话收尾：「如今你们把我们的问题彻底搅成一团糟，却把我们撂给日本人去慈恩大发。」可雨果爵士认定他们争得离了题，便从他这句话上一把夺过话头，端着十足的威严插到两人中间。他想必觉得，此情此景，正需要一颗像他这样清楚的头脑，来把这场误会澄清。
-
-
-
-===Original===
-“I think, Prince Borisov” (and we all stared at Kniaz: it was indeed characteristic that Sir Hugo should be the first to know the Prince’s name), “that you are totally mistaken as to the object of the Allies in Siberia. You use that most unfortunate word ‘invasion.’ There was no question of ‘invasion.’ Our sole object in coming out to Russia, and the Admiral will confirm it, was to establish one indivisible national Russia by creating one strong united Russian Army﻿—and that object, I am glad to say, we have now achieved.”
-
-===Chinese===
-「我认为，鲍里索夫公爵（Prince Borisov）」（我们都瞪眼瞧着公爵：雨果爵士竟是头一个知道公爵姓氏的人，这确实合他的为人），「您对协约国来西伯利亚的目的有着全盘的误解。您用了那个最不幸的字眼『侵略』。根本不存在什么『侵略』的问题。我们远道来俄国的唯一目的——海军上将可以作证——就是建立一个不可分割的民族俄国，其办法是造就一支强大统一的俄国军队——而且我很高兴地说，这个目的如今我们已经达到了。」
-
-
-
-===Original===
-“One national Russia! Excuse me, but﻿—but﻿—but﻿—but if there is any national Russia today it is all on the other side. As for the Russian Army, the only Russian Army now is the Bolshevik Army. The others have all melted away.”
-
-===Chinese===
-「一个民族俄国！对不起，可是——可是——可是——可是，今天倘若真有什么民族俄国，它整个儿都在那一边。至于俄国军队，如今唯一的俄国军队是布尔什维克的军队。其余的都已烟消云散。」
-
-
-
-===Original===
-“Ho! Kniaz is a Bolshevik!” cried Fanny Ivanovna.
-
-“Ho! ho!” cried the others.
-
-===Chinese===
-「嚯！公爵是布尔什维克！」芬妮·伊万诺夫娜喊道。
-
-「嚯！嚯！」其余的人喊道。
-
-
-
-===Original===
-“I will not argue about details, Prince Borisov. I am not a biologist and I don’t dissect. And I don’t propose to be dragged into pedantic microscopic analysis as to which is the particular political party to which the army, for the moment, swears allegiance. I am satisfied that it is a strong *Russian* Army, which it has been our object to create. And I will now say goodbye to you, and I will ask you to accept my very best wishes for the welfare of your great country, sir, and your personal welfare, too. Goodbye.”
-
-===Chinese===
-「我不打算争论细节，鲍里索夫公爵。我不是生物学家，不做解剖。我也不打算让人拖着，去做什么学究气的显微镜分析，去考察军队眼下宣誓效忠的究竟是哪一个政党。我满意的是：它是一支强大的*俄国*军队——这正是我们一直力求造就的。现在我这就向您告辞了，并请您接受我最诚挚的祝愿，先生——祝您伟大国家的昌盛，也祝您本人的安康。再见。」
-
-
-
-===Original===
-The Admiral and Sir Hugo then vanished with Nikolai Vasilievich, and Fanny Ivanovna went after them into the little hall to see them out, while I remained behind.
-
-“Sonia! Vera! Nina!” came from Fanny Ivanovna. “How dark! Light the *elektrichno*!”
-
-===Chinese===
-接着，海军上将和雨果爵士偕同尼古拉·瓦西里耶维奇一同隐没了，芬妮·伊万诺夫娜跟着他们到小门厅去送客，我留在了后面。
-
-「索妮娅！薇拉！尼娜！」芬妮·伊万诺夫娜那边喊道。「好黑呀！把 *elektrichno* 开开！」
-
-
-
-===Original===
-“Why don’t you tell her,” I said to the three sisters, “that it is not ‘*elektrichno*,’ but ‘*elektrichestvo*’?”
-
-“We’ve told her hundreds of times,” they replied in unison, “but she will have it her own way ‘*elektrichno*’ and ‘*elektrichno*.’ ”
-
-===Chinese===
-「你们怎么不告诉她，」我对三姐妹说，「那不是『*elektrichno*』，是『*elektrichestvo*』（俄语的『电』）？」
-
-「我们跟她说过几百遍啦，」她们齐声答道，「可她偏要照她自个儿的说法，『*elektrichno*』呀『*elektrichno*』的。」
-
-
-
-===Original===
-The Admiral’s departure had set the ball spinning. Very soon the bulk of them was gone. And then the incredible happened. The three American boys arrived and took the three sisters to a dance. And on the eve of my departure! I heard their laughing voices in the street, as the door closed upon them. That settled it. How they enjoyed themselves! How they enjoyed life! As for me, I would have to go home and pack.﻿ ﻿… That settled it.
-
-===Chinese===
-海军上将一走，散场便如滚球一般动了起来。不多时，人已去了大半。接着，难以置信的事情发生了：三个美国小伙子来了，带三姐妹去跳舞。偏偏在我动身的前夜！门在他们身后合上，我听见他们在街上的欢声笑语。这下子全定了。他们玩得多痛快！他们多会享受生活！至于我，只好回家去收拾行李。……这下子全定了。
-
-
-
-===Original===
-I sat alone with Nikolai Vasilievich and Fanny Ivanovna.
-
-“Wasn’t Kniaz great?” said Nikolai Vasilievich.
-
-“Who could have expected such eloquence from Kniaz?” said Fanny Ivanovna.
-
-===Chinese===
-我单独同尼古拉·瓦西里耶维奇和芬妮·伊万诺夫娜坐着。
-
-「公爵方才了不起吧？」尼古拉·瓦西里耶维奇说。
-
-「谁能料到公爵竟有这样一副口才？」芬妮·伊万诺夫娜说。
-
-
-
-===Original===
-“Last night,” said Nikolai Vasilievich, “Fanny Ivanovna and Kniaz sat alone and drank. They were quite drunk when I got home.” And he laughed in a sad, kindly manner.
-
-“We only had a little port,” said Fanny Ivanovna. “Kniaz drank but said nothing. He *is* a funny man. He bought some live chickens, and he keeps telling me every day at supper that he will bring me fresh eggs as soon as the chicks grow up and begin to lay. His contribution, you see, to the supper he consumes here! The chickens have had time to grow into old hens﻿—but the eggs are not forthcoming. And when I say to him, ‘Kniaz, what about these eggs?’ he answers in a tone as though I had wronged him, ‘But, Fanny Ivanovna, they are only chickens yet.’ ”
-
-===Chinese===
-「昨天夜里，」尼古拉·瓦西里耶维奇说，「芬妮·伊万诺夫娜和公爵两个单独对坐喝酒。我到家时，他们已醉得可以。」说着他笑了，笑得又凄然又慈和。
-
-「我们只喝了一点波特酒，」芬妮·伊万诺夫娜说。「公爵光喝不说。他*真是*个怪人。他买了几只活鸡，天天吃晚饭的时候都对我说，等小鸡长大、开始下蛋了，就给我送新鲜鸡蛋来。您瞧，这就算是他对他在这里吃掉的晚饭的一份贡献！那些鸡早来得及长成老母鸡了——可鸡蛋迟迟不见下出来。我对他说：『公爵，鸡蛋的事怎么样啦？』他却用一种仿佛我亏待了他的腔调答道：『可是，芬妮·伊万诺夫娜，它们还只是小鸡呀。』」
-
-
-
-===Original===
-“He is always borrowing money from me,” said Nikolai Vasilievich, “and he owes me many hundred thousand roubles﻿—we have lost count, what with the exchange!﻿—and two days ago he borrowed forty roubles just to pay his cab. He plays cards all day, and yesterday he won twenty thousand roubles; and when Fanny Ivanovna suggested that he should pay me back, at any rate some of his debt, he gave me back the forty roubles!” Nikolai Vasilievich smiled again in a sad and kindly manner. What beautiful and kindly eyes he had.﻿ ﻿…
-
-===Chinese===
-「他老跟我借钱，」尼古拉·瓦西里耶维奇说，「欠了我好几十万卢布——都记不清账了，汇率一变再变！——前两天还借了四十卢布，专为付车钱。他整天打牌，昨天赢了两万卢布；芬妮·伊万诺夫娜暗示他该还我点钱，好歹还上一部分，他就把那四十卢布还给了我！」尼古拉·瓦西里耶维奇又笑了，还是那样又凄然又慈和。他有一双多么美丽、多么慈和的眼睛啊。……
-
-
-
-===Original===
-And then we talked of Petersburg and the old days, of prewar Easter, and their charming house in the Mohovaya.
-
-“And do you remember the *Three Sisters*, Nikolai Vasilievich?”
-
-===Chinese===
-后来我们谈起彼得堡和旧日时光，谈起战前的复活节，谈起他们在莫霍瓦亚街那所可爱的宅子。
-
-「您还记得《三姐妹》（*Three Sisters*）吗，尼古拉·瓦西里耶维奇？」
-
-
-
-===Original===
-“Don’t I! I was so wild that night because I had to miss an appointment I had made with Zina. Oh, I was so wild that night.﻿ ﻿…” He looked at his watch.
-
-“Well!” he said, and rose, yawning. “I’ve got to go.”
-
-===Chinese===
-「怎么不记得！那天夜里我别提多懊恼了，因为我失了同季娜约好的一桩约会。唉，那天夜里我可真是懊恼极了。……」他看了看表。
-
-「好啦！」他说，打着哈欠站起身。「我该走了。」
-
-
-
-===Original===
-He put on his coat, for the night was fresh and damp, and his goloshes, as the roads were muddy. We heard the door close on him as he went out.
-
-“Always going to Zina’s?”
-
-“Yes,” said Fanny Ivanovna. “But it’s quite all right. They play cards there every night.” And then added for further reassurance: “He is passionately fond of cards﻿ ﻿… and it keeps him occupied.﻿ ﻿…”
-
-===Chinese===
-他穿上大衣——夜里清凉而潮湿——又蹬上套鞋，因为路上泥泞。我们听见他出门时，门在他身后关上了。
-
-「总是往季娜那儿去？」
-
-「是啊，」芬妮·伊万诺夫娜说。「不过不打紧。他们那儿每天晚上打牌。」随后又添一句，好教人格外放心：「他痴爱打牌……这也让他有营生干。……」
-
-
-
-===Original===
-“And do you remember that other play﻿ ﻿… at the Saburov?”
-
-“Yes,” she said. “Yes.﻿ ﻿… Oh, what was the ending of that play? We had to leave before the end. I was curious how it would end. But I think you stayed to the last?”
-
-===Chinese===
-「您还记得另一出戏……在萨布罗夫剧院（the Saburov）演的那出吗？」
-
-「记得，」她说。「记得。……哦，那出戏的结尾是什么来着？我们没等到终场就得走了。我一心想知道它怎么收场。不过我想，您是看到最后的吧？」
-
-
-
-===Original===
-“Yes.﻿ ﻿… She is waiting for him to come back to her. She is waiting confidently because he has left his silk hat on the table. So she is waiting. But his valet comes and takes the hat; and she breaks down﻿—and curtain!”
-
-===Chinese===
-「是的。……她在等他回到她身边来。她等得笃定，因为他把大礼帽留在了桌上。于是她就这么等着。可他的贴身男仆来了，把帽子取走了；她便撑不住了——落幕！」
-
-
-
-===Original===
-“Oh,” she said.
-
-“Nikolai Vasilievich liked it,” I observed.
-
-“Did he like it?”
-
-===Chinese===
-「哦。」她说。
-
-「尼古拉·瓦西里耶维奇喜欢那出戏。」我说。
-
-「他喜欢吗？」
-
-
-
-===Original===
-She did not like it. By her face I could see that she did not like his liking it. It was as if the thing was peculiarly discordant with her own mood and trend of thought, as if she feared, against her hope, that Nikolai Vasilievich, in spite of all, might one day follow the example of the gentleman with the silk hat﻿ ﻿… and send Stanitski to her for his suits and underclothes.
-
-===Chinese===
-她不喜欢。从她的脸色我看得出来，他喜欢那出戏，她不喜欢。那件事仿佛同她自己的心境和思路格外不谐，仿佛她担心——尽管这与她的期望相违——尼古拉·瓦西里耶维奇不管怎样，终有一天会学那位戴大礼帽的先生的样……而打发斯坦尼茨基上她这儿来，取他的西装和贴身衣物。
-
-
-
-===Original===
-She brooded.
-
-“How long ago it seems,” she said at last. “To think how long ago!﻿ ﻿… and we are still the same. Nothing has changed﻿ ﻿… nothing. Then it was the climax, and we held our breath expecting that now﻿ ﻿… now something *must* happen. Nothing happened. Then our whole life stood on edge, and the edge was sharp. We felt that the crisis could not last. We waited for an explosion. But it never came. The crisis still dragged on: it lapsed into a perpetual crisis; but the edges blunted. And nothing happened. Life drags on: a series of compromises. And we drag along, and try to patch it up﻿ ﻿… but it won’t. And it won’t break. And nothing happens. Nothing ever happens. Nothing happens.﻿ ﻿…”
-
-===Chinese===
-她默默出神。
-
-「显得多么久远了，」她终于开口。「想想有多久远了！……可我们还是原样。什么都没有变……什么都没有。那时候正是顶点，我们屏住呼吸，只等着这时……这时*必定*要出什么事了。什么也没有出。后来，我们整个的生活竖在了刃口上，而刃口是锋利的。我们觉得这危机维持不了多久。我们等着一场爆炸。可它始终没有来。危机依旧拖着：它陷成了一场永久的危机；只是刃口磨钝了。而什么也没有发生。生活拖着：一连串的妥协。我们也一路拖着走，想把日子补缀起来……可补不上。可它也断不了。而什么也不发生。从来不曾发生过什么。什么也不发生。……」
-
-
-
-===Original===
-“When I was very young,” I said, “I thought that life must have a plot, like a novel. But life is most unlike a novel; more ludicrous than a novel. Perhaps it is a good thing that it is. I don’t want to be a novel. I don’t want to be a story or a plot. I want to live my life as a life, not as a story.”
-
-===Chinese===
-「我很年轻的时候，」我说，「以为生活必定得有个情节，像一部小说。可生活一点也不像小说；比小说更荒唐。或许这样倒是件好事。我不想做一部小说。我不想做一篇故事、一个情节。我要把我的生活当作生活来过，而不是当作故事。」
-
-
-
-===Original===
-“Yes,” she said, pursuing her own thought. “Nothing happens. *Nothing.﻿ ﻿…*”
-
-The black night gazed through the window. The samovar produced melancholy notes. Tea was getting cold on the table.
-
-===Chinese===
-「是啊，」她说，仍顺着她自己那条思路。「什么也不发生。*什么也不。……*」
-
-黑夜隔着窗子凝望进来。茶炊发出忧郁的声响。桌上的茶渐渐凉了。
+## Part III Intervening in Siberia / 第三部 西伯利亚插叙
 
 ### I / 一
 
@@ -4361,265 +5488,1771 @@ The train rushed on, noisily swaying through the silence of the night. I went ba
 ### V / 五
 
 ===Original===
-
-Such pitiful, heartrending scenes as this became a frequent occurrence. Each of the three sisters walked arm in arm with each of the “three brothers,” and I trailed alone behind them, a kind of tutor, with a heinous sense of my three months’ voyage ripening into a grievance. A poor thing, sir, but mine own! The three sisters, escorted safely home, would cry out from the house steps, “Good night, Brothers!” The “three brothers” then would answer, “Good night, Sisters!” I alone said nothing. I felt that an additional “brother” might spoil the symmetry of the arrangement. The fact of the matter, as you will see, was that I was not one of the “three brothers.” That settled it.
+When the train arrived at Omsk, the new regime of Kolchak had been established. The Admiral was distinctly pleased with the change; for he no longer believed in granting the Russian people a Constituent Assembly because he had grounds for thinking that the Russian people, if given this opportunity, would take advantage of it and elect a government other than that of Kolchak. And the Admiral was rather fond of little Kolchak, whose interpretation of democracy was that of denying the people the choice of government until such time as by some vague, mysterious, but anyhow protracted, system of education he hoped their choice would fall upon his own administration. We lived in our train, a verst or thereabouts from the station﻿—a thoroughly unwholesome place; and the Admiral diverted most of his time by throwing empty tobacco tins at the pigs that dwelt in the ditches around the train. “You have no conception what a pig a pig really is,” he said, “till you see an Omsk pig.”
 
 ===Chinese===
+火车抵达鄂木斯克（Omsk）时，高尔察克（Kolchak）的新政权已经建立。海军上将对这一变故显然颇为满意；因为他已不再相信该让俄国人民拥有一届立宪会议了——他有充分的理由认为，俄国人民一旦得到这个机会，准会乘机用上一用，选出一个高尔察克以外的政府。何况海军上将还挺喜欢小个子的高尔察克，此君对民主的诠释是：先不许人民选择政府，直等到有朝一日——靠某种含糊其辞、神神秘秘、反正旷日持久的教育体系——他指望人民的选择会落到他本人的政府头上。我们住在自己的火车上，离车站一俄里（verst）上下——那地方极不利于健康；海军上将的大半时光，便靠朝那些栖居在车厢四周沟里的猪扔空烟草罐来打发光阴。「你要是没见过鄂木斯克的猪，」他说，「就无从想象猪究竟能猪到什么份上。」
 
-像这样令人怜惜、令人心碎的场面，后来竟成了家常便饭。三姐妹个个与「三兄弟」（“three brothers”）挽臂同行，唯独我孤零零跟在后头，活像个家庭教师，怀着一种可憎的心情，眼看自己那三个月的航程渐渐酿成一桩冤屈。一件寒碜的玩意儿，先生，可终归是我自家的！三姐妹被安然护送到家，便从屋前台阶上喊道：「晚安，兄弟们！」「三兄弟」便应声回答：「晚安，姐妹们！」唯独我一言不发。我总觉得，再添上一个「兄弟」，只怕要坏了这套格局的对称。事情的真相，你往后自会看到：我压根儿就不是「三兄弟」里的人。这下子全定了。
 
 ===Original===
+“Splendid!” said Sir Hugo. “Splendid!”
 
-A very similar situation would ensue at dances, those delightful dances of the American Red Cross. We, that is, the three sisters, the “three brothers” and I (the odd number), would drive down in an American Service limousine, rolling gently through the dark and gruesome streets, the mellow moon shining feebly on the muddy road. Next we entered that long draughty room in the Naval Barracks taken over by the American Red Cross. In a little while the three sisters reappeared in the room, looking the bouquet that they were, that big nigger band would blurt out its syncopated music, and they would slide away in the embrace of the “three brothers” and vanish in a paraphernalia of Allied uniforms, while I was reduced to being a “wallflower,” or else to dance with plump and heavy women, which after my experience with Nina felt very much like moving heavy chairs about the floor. It was idiotic to have travelled sixteen thousand miles to do this sort of thing!﻿ ﻿… That settled it.
+“There she goes again!” yelled the Admiral, and hit an old big sow with a Navy Cut tobacco tin.
 
 ===Chinese===
+「妙极了！」雨果爵士（Sir Hugo）说。「妙极了！」
 
-舞会上接着出现的局面也大同小异——就在美国红十字会（American Red Cross）办的那几场叫人愉快的舞会上。我们一行——也就是说，三姐妹、「三兄弟」，再加上我这个（单数）——乘一辆美国机关的豪华轿车前往，车子轻缓地驶过漆黑阴森的街道，一轮温软的月亮有气无力地照着泥泞的路面。随后我们走进海军营房（Naval Barracks）里那间被美国红十字会接管的长长的、灌着过堂风的大屋子。不多时，三姐妹重新在屋里露面，当真开成一束好花，那支庞大的黑人乐队便轰然奏起切分音的乐曲，她们随即滑进「三兄弟」的怀抱，消失在协约国各色制服的行头堆里；我呢，只落得当一朵「壁花」（wallflower），再不然就同丰满沉重的女人们跳舞——自从同尼娜跳过之后，这差事给我的感觉，很像是在地板上搬来搬去沉重的椅子。为做这种事情赶了一万六千英里的路，真是愚不可及！……这下子全定了。
+「瞧它又跑了！」海军上将在高叫，一只「Navy Cut」牌烟草罐掷中了一头老大的母猪。
 
----
 
 ===Original===
+“Splendid effort!” said Sir Hugo. “Splendid effort!”
 
-I dare say it was my fault﻿—but my somewhat inartistic intrusions on a party that was otherwise complete, began to tire Nina. She asked me to give up “pursuing” her. I resolved not to pursue her. I told her so. I kept telling her so. My passionate explanations of my aloofness began to anger her. My vehement assurances of resignation to my lonely lot struck her as discordant and dishonest. And she conferred on me the sentence which in love is hardest of all sentences to bear﻿—the sentence of indifference. Now there is but one way to combat indifference in love, and that is by a feud. You tell yourself: She may think of the quarrel at times, perhaps regret the loss, or be annoyed, or feel hostile. There is then some link between you and her. However small, that is at least something. Indifference is simply nowhere. Acting on these lines, my three months’ journey always in my mind, I developed a grievance that outraged my soul. I swore there and then to myself that never again, so long as I lived, would I go to see Nina. That settled it.
+“I give dem h‑h‑hell!” roared General Bologoevski. “Damrotten pigs!” But, as usual, his threat remained an empty one.
 
 ===Chinese===
+「掷得漂亮！」雨果爵士说。「掷得漂亮！」
 
-我敢说这是我的不是——可是，我往一个本已圆满的一伙里那样插足，手法又欠高明，渐渐惹得尼娜腻烦起来。她要求我放弃对她的「追求」。我决心不再追求她。我这样告诉了她。我还一遍又一遍地这样告诉她。我对自己何以冷淡疏远的热烈解释，开始惹她动气；我信誓旦旦地保证甘守孤独的命运，在她听来既刺耳又虚伪。于是她对我宣判了爱情里一切判决中最难忍受的一种——冷淡的判决。而对付爱情里的冷淡，法子只有一个：结一场仇。你对自己说：她说不定有时还会想起这场口角，或许惋惜这份情分的失去，或许气恼，或许怀恨。这样，你和她之间总算还有一线联系。线再细，至少总是点东西。至于冷淡，那就干脆什么都不是了。循着这条思路行事，心里又始终搁着我那三个月的旅程，我便酝酿出一桩戕害灵魂的冤屈。我当场对自己赌咒：只要活在世上一天，我再也不去看尼娜了。这下子全定了。
+「我给、给他们点厉害瞧瞧！」博洛戈耶夫斯基（Bologoevski）将军咆哮道。「烂、烂透的死猪！」然而一如既往，他的威胁仍旧是句空话。
+
 
 ===Original===
-
-I found myself going there that same afternoon, it seemed in spite of myself and partly under the influence of the wine that I had consumed at lunch. The day was a peculiarly sunny and friendly kind of day and the blue sky and the clear air and even the shops themselves seemed to beckon to me not to be a fool, not to stand upon my silly dignity; and so I discovered, as I walked along till I could see their house beckoning to me in the distance, that her indifference, even if confirmed (and I now refused to confirm it), had the overlooked advantage of admitting me of being in her presence. But when I returned I found I had innumerable occasions to revert to my original interpretation of indifference.
-
-And feeling that my affairs were in a bad way I made a bold coup to regain my tottering prestige. I appeared furiously, almost indecently intellectual, talked in quick succession of Turgenev, Goethe, Dostoevski, Chekhov, Flaubert, Shakespeare and Tolstoy. It impressed nobody. She hardly listened to me. So I tried Wagner, Scriabin, Debussy and Richard Strauss. Nothing doing. I tackled Ibsen, Schopenhauer, Nietzsche, Shaw, Bennett, Chesterton and H. G. Wells; quoted them. It cut no ice. She showed that this sort of thing “did not go down with her” at all. Clearly she wasn’t “having any.” And the great men, I fear, looked small beneath her scornful look.
+But while most of us were very much at sea as to why exactly we had arrived at Omsk, Nikolai Vasilievich seemed immune from doubt. Nikolai Vasilievich, suspicious of the punitive expedition, had arrived at the seat of the anti-Bolshevik Administration to seek redress and compensation in regard to his goldmines. I think it was chiefly for my British uniform that Nikolai Vasilievich asked me to accompany him on his visit to the General at the General Staff, before whom he was going to lay his case. I noticed that Nikolai Vasilievich had always had a curious habit of establishing some connection between his personal grievance and some powerful outside influence, as, for example, the general question of Allied intervention; and he insisted that he and we and intervention were really all one affair, and that hence a favourable solution of his financial difficulties was all part and parcel of that scheme which aimed at the defeat of Bolshevism.
 
 ===Chinese===
+但是，我们多数人对于自己到底为什么到了鄂木斯克，实在如在五里雾中；尼古拉·瓦西里耶维奇却仿佛百疑不侵。尼古拉·瓦西里耶维奇疑心是讨伐队捣的鬼，于是来到这反布尔什维克政府的所在地，要为自己的金矿讨个昭雪、索赔一笔。我想，尼古拉·瓦西里耶维奇之所以要我陪着去见总参谋部（General Staff）的那位将军——他预备在这位将军面前陈述案情——多半是看中了我这身英国军装。我注意到，尼古拉·瓦西里耶维奇向来有个古怪的习惯，总要在他的私人冤屈同某种强有力的外来势力之间建立起联系，比如协约国干涉这一总问题；他一口咬定，他本人、我们大家、还有干涉，实在全是同一件事，因此他那桩财政困难的圆满解决，也正是那个旨在击溃布尔什维主义的整体计划中不可分割的一部分。
 
-当天下午我就发觉自己又往那边去了——似乎全然身不由己，一半也是午宴上喝下的酒在作祟。那是个格外晴朗、格外和煦可亲的日子；蓝天、清朗的空气，乃至街上的店铺本身，似乎都在向我招手，劝我别犯傻，别端着那副傻里傻气的尊严；于是一路走去，直到望见他们的房子在远处向我招手时，我才悟出：她的冷淡即便坐实了（而我此刻拒绝坐实它），也有一个被我忽视的好处——它照样容许我留在她身边。可等我回去之后，我发觉自己有数不清的机会，把冷淡重新解释回原先的那个意思。
-
-我觉得自己的事情不妙，便发动一场大胆的政变，好挽回我摇摇欲坠的威望。我摆出一副气势汹汹、几乎有伤风化的知识分子派头，一口气接连大谈屠格涅夫、歌德、陀思妥耶夫斯基、契诃夫、福楼拜、莎士比亚和托尔斯泰。谁也没被打动。她几乎不听我说话。我于是改试瓦格纳、斯克里亚宾、德彪西和理查德·施特劳斯。不顶事。我又搬出易卜生、叔本华、尼采、萧伯纳、贝内特、切斯特顿和威尔斯，还大加引用。全不管用。她表明这一套她压根儿「咽不下去」。很清楚，她「一点也不要」。至于那些伟人，恐怕在她轻蔑的眼色底下，个个都显得渺小了。
 
 ===Original===
-
-I met her once in the street. It had been snowing in the night, prematurely for the season; now the snow was thawing and the ground was muddy. The sun was yellow, honey-coloured, and her sidelong look seemed warmer in the sunshine.
+We entered a large dirty waiting-room where crowds of petitioners awaited their turn with a patience that bordered on spiritual resignation: after the Russian manner they all desired to see the head man personally, whose life was consequently spent in interviews. A nasty dirty little woman with a nasty dirty little child, pointing at me with a dirty finger, was saying to her howling offspring, in an attempt to pacify her next-of-kin, “Is that your daddy, is he? Is that your daddy?”
 
 ===Chinese===
+我们走进一间宽大而肮脏的候见室，一群群请愿者排着队等候轮到自己，那份耐心已近乎出世的听天由命：按俄国人的做派，人人都想亲自见到头号人物，于是头号人物的一生便尽耗在接见之中了。一个邋遢肮脏的小女人，带着个邋遢肮脏的小娃娃，正用一根脏手指头指着我，一心要安抚她那嚎哭的至亲骨肉：「那是你爸爸，是不是呀？那是你爸爸？」
 
-有一回我在街上遇见了她。夜里下过一场雪，对这个节令来说下得未免太早；这时雪正在消融，地上泥泞。太阳是黄的，蜜色的；她在阳光里瞟过来的那一眼，似乎也暖了几分。
-
----
 
 ===Original===
-
-“Will you marry me?” I said.
-
-“No.” She shook her head. “I am tired of you.”
-
-“I know that,” I replied, and walked silently beside her.
+The General was an elusive person, a wily man, a master in the art of compromise. He was the idol of the Allies. He was one of those few who could so wangle things, so balance favours, as to please at once all the multitudinous Allies and even curry favour with a large majority of Russians. His habitual procedure was this. If an Ally asked him, for example, for the allotment of a certain building, he always promised without reserve. Then the Russian organization in possession of that building would at once cry out in protest; and he immediately assured them that they would be allowed to keep the building: the whole matter, he explained, was a mere misunderstanding. Then the Russian organization stayed, and when the Ally came to take the building over they referred the Ally to the General. And when the Ally came to him and asked for explanation, the General, with a charming smile, would say, “Well, you see that building is not really suitable for your use. I will find you a better one.” Then the Ally waited. He must have time, the General said; and actually he played on time, on “evolution.” And in the meantime there was a coup d’état; or the Russian organization went bankrupt; or the particular Allied representative who had been worrying him was replaced by another, with whom the General would begin again at the beginning; or the Allied troops were about to be withdrawn; or the city was recaptured by the Sovets; or there was a fire and the correspondence was buried in the flames. He was a man who had no use whatever for “free will” and played entirely on “predestination.”
 
 ===Chinese===
+这位将军是个难以捉摸的人物，一个狡黠的老手，妥协艺术的大师。他是协约国的偶像。天下能把事情这样蒙混摆布、把人情这样左右权衡，一下子讨得芸芸众协约国个个欢心、甚至还能笼络住绝大多数俄国人的，寥寥可数，他便是其中之一。他的惯用章程如下：譬如某协约国请他拨一所房子，他总是毫无保留地一口应承。于是占用那所房子的俄国机构立刻嚷嚷抗议；他便马上向他们担保，这房子照旧归他们用：整个这件事，他解释说，纯属误会。于是俄国机构照住不误；等协约国来接管房子，他们便把协约国指点到将军那里去。等协约国到他跟前讨个解释，将军便带着迷人的微笑说：「唉，您瞧，那所房子其实并不合您使用。我给您找一所更好的。」于是协约国便等。总得给他点时间，将军说；实际上，他玩的就是时间，玩的就是「演变」。而这期间，不是政变发生了；就是那家俄国机构破了产；再不然，就是那个搅得他不宁的协约国代表换了人，将军便同新来的再从头开始；要么协约国军队眼看要撤；要么城市被苏维埃（Sovets）重新攻克；要么一场大火，把往来公文统统葬入火海。这个人对「自由意志」毫无用处，玩的全是「宿命」。
 
-「你肯嫁给我吗？」我说。
-
-「不。」她摇了摇头。「我腻烦你了。」
-
-「这我知道。」我答道，便默默在她身旁走着。
 
 ===Original===
+The General listened to Nikolai Vasilievich’s emotional narrative in a friendly manner, and smiling pleasantly he rose and shook hands, as if to show that the interview was at an end, saying, “You may rest assured that it will be quite all right. Call again one of these days.”
 
-“If I were really tired of you I wouldn’t tell you.”
-
-“Then why do you tell me?” I took it up, hungering for something positive, however small.
-
-“I don’t always say what I think,” was the answer.
-
-We walked on.
+Nikolai Vasilievich went out, beaming. “Well,” he said, “it seems settled.” I tendered my heartiest congratulations.
 
 ===Chinese===
+将军友好地听完了尼古拉·瓦西里耶维奇声情并茂的叙述，随即满面愉快地起身握手，仿佛以此表明接见到此为止，口中说道：「您尽管放心，一切都会妥妥当当的。过些日子再来一趟吧。」
 
-「我要是果真腻烦了你，就不会对你说了。」
+尼古拉·瓦西里耶维奇满面红光地走了出来。「喏，」他说，「看来是定下来了。」我向他致以最衷心的祝贺。
 
-「那你为什么对我说？」我接过这话头，如饥似渴地想捞到一点实实在在的东西，再小也好。
-
-「我不见得想什么就说什么。」她这样回答。
-
-我们接着往前走。
 
 ===Original===
-
-“We are leaving in any case,” she said.
-
-“When? Where?”
-
-“Next month﻿ ﻿… for Shanghai. Mama is going to start a business there. Hats. We have to do *something*.﻿ ﻿… We shall have a good time in Shanghai.”
+Then “one of these days” we called upon the General a second time. Nikolai Vasilievich laid great stress on the dastardly action of the Czechs﻿—that nation just then being out of court with the government at Omsk﻿—but the General merely said, “Wait till the Supreme Ruler returns from Perm. I can do nothing without the Supreme Ruler.”
 
 ===Chinese===
+于是，到了「过些日子」，我们第二次拜访将军。尼古拉·瓦西里耶维奇着重陈说捷克人（Czechs）的卑劣行径——那个民族当时正失宠于鄂木斯克政府——将军却只说：「等最高执政（Supreme Ruler）从彼尔姆（Perm）回来再说。没有最高执政，我什么也办不成。」
 
-「横竖我们要走了。」她说。
-
-「什么时候？去哪儿？」
-
-「下个月……去上海。妈妈要在那边做买卖。卖帽子。我们总得做*点什么*。……到了上海，我们要痛痛快快玩一场。」
 
 ===Original===
+Nikolai Vasilievich then waited for the return of the Supreme Ruler; and presently we called again. The General’s manner, as he received us, was considerably less sunny than it had been on the two previous occasions. “You have been here before,” he greeted Nikolai Vasilievich. “You must have patience and wait.”
 
-“Ah, you won’t!” I said.
-
-She looked at me.
-
-“What of your ‘three brothers’?” I gloated.
-
-“Their ship is going there next month. Aha! Do you think Mama would get us to come otherwise?”
+“*Wait?*” asked Nikolai Vasilievich in a tone of secret terror, the terror of a man who had been doing naught else all his life﻿—and knew its meaning.
 
 ===Chinese===
+于是尼古拉·瓦西里耶维奇便等最高执政回来；不久我们再度登门。将军接待我们时的那副态度，比起前两回来，可就逊色得多了。「您来过了。」他招呼尼古拉·瓦西里耶维奇道。「您得有耐心，等着。」
 
-「哼，你们才痛快不了呢！」我说。
+「*等*？」尼古拉·瓦西里耶维奇问，声音里含着一种隐秘的恐怖——那是一个一辈子没干过别的、专事等待的人的恐怖——他深知此中三昧。
 
-她望着我。
-
-「你们的『三兄弟』怎么办呢？」我幸灾乐祸地说。
-
-「他们的船下个月也要开往那边。啊哈！要不这样，你以为妈妈能劝得动我们去吗？」
 
 ===Original===
+“Yes, I advise you to wait. Have patience.”
 
-“Good riddance!” I said.
+“How long?” asked Nikolai Vasilievich.
 
-“What’s happened?”
-
-“Go!” I cried. “But for heaven’s sake *go*. Off with you! I haven’t time to waste. I want to get back. I am missing my examination!”
+“How do I know?” the General replied. “Wait﻿—and you will see.”
 
 ===Chinese===
+「是啊，我劝您等。要有耐心。」
 
-「走了才干净！」我说。
+「等多久？」尼古拉·瓦西里耶维奇问。
 
-「你怎么啦？」
+「我哪儿知道？」将军答道。「等着——自见分晓。」
 
-「走吧！」我嚷道。「可是看在老天爷的份上，千万*走*啊。快走！我没工夫白耗。我要回去了。我的考试都要给误了！」
 
 ===Original===
-
-“You can go back now if you like. I’m not keeping you.”
-
-“What’s the matter with you?”
-
-“What’s the matter with *you*?”
-
-“I shall see you off first,” I said, “and then I’ll go.”
+Now, was it that Nikolai Vasilievich had waited long enough and seen nothing? Was it that in the circumstances he thought it sounded too much like a mockery? Or was it the explosion of that brewing restlessness that he had gathered in the years of intermittent waiting: the last puff of ineffectual remonstrance before his final sinking into hopeless resignation? But suddenly Nikolai Vasilievich went wild. I had never seen him in that state before. He abused the General in immoderate terms. He accused him first of turning honest people into Bolsheviks; then of being in the pay of Moscow. He threatened to lead a rebellion against the Kolchak State. Nikolai Vasilievich ceased to be a man and became an incarnation: Man having lost his patience: Humanity gone wild in the waiting. He thundered forth at the adversary, and his ruined hopes were the woes of Humankind. Then, coming to the end of his intellectual resources, but far from having yet exhausted his spiritual wrath, he made reference to the Day of Judgment. The door into the chancery flew open, and the Chief of Staff, the Aide-de-camp, and heads of various departments dashed upon the scene, wondering what on earth had happened; and shouting loudly Nikolai Vasilievich hurled abuse upon the Chief-of-Staff, the Aide-de-camp, and the heads of various departments. And then in the waiting-room he went for a stray Admiral, a petitioner like himself, and hurled abuse at him as well.
 
 ===Chinese===
+那么，是尼古拉·瓦西里耶维奇等得够久了、却什么也没等着吗？是他觉得处在此情此景，这话听上去未免太像嘲弄了吗？还是他多年断断续续的等待里积攒下的那股酝酿中的躁郁，此刻来了个总爆发：那是他终于沉入绝望的听天由命之前，最后一口徒劳抗议的喘息？总之，尼古拉·瓦西里耶维奇突然发狂了。我从没见过他这副模样。他破口痛骂将军，用字毫无节制。他先是指控他把老实人通通变成了布尔什维克；继而指控他领着莫斯科的津贴。他扬言要率众造反，反抗高尔察克的国家。尼古拉·瓦西里耶维奇不复是一个人，而成了一尊化身：失了耐心的人：在等待中发狂的人类。他向着对头雷霆般怒喝，他那破灭的希望便是全人类的灾殃。随后，智慧的库存告罄——心头之怒却远未泄尽——他便援引起最后审判日（Day of Judgment）来。通办公室的门砰地弹开，参谋长（Chief of Staff）、副官（Aide-de-camp）和各部门的首脑一拥而出，不知究竟出了什么事；尼古拉·瓦西里耶维奇高声叫骂，朝着参谋长、副官和各部门首脑痛骂不止。接着到了候见室，他又冲着一位不知打哪儿冒出来的海军上将——一位同他一样的请愿者——也照样骂了一通。
 
-「你乐意的话，现在就可以回去。我又没拉着你不放。」
 
-「你是怎么啦？」
+===Original===
+“All right,” the General said at length. “All right. If you won’t be reasonable, I shall have to resort to the recognized procedure. Guard!” And he ordered them to take Nikolai Vasilievich away. Nikolai Vasilievich still raged and fluttered, and the guards came up to him with signs of deference and indecision. “Come on, sir,” they persuaded him, “he really means it.” And taking him each under one arm, they dragged him out into the open.
 
-「*你*才是怎么啦？」
+===Chinese===
+「好了，」将军终于开口。「好了。您要是不讲道理，我就只得诉诸规定程序了。卫兵！」他随即下令把尼古拉·瓦西里耶维奇带走。尼古拉·瓦西里耶维奇兀自咆哮扑腾，卫兵们走上前去，一脸又恭敬又拿不定主意的样子。「走吧，先生，」他们劝他，「他这回可是当真的。」随后一人一边架住他的胳膊，把他拖到了露天里。
 
-「我先送你到家，」我说，「然后再走。」
+
+===Original===
+We walked back to the train.
+
+“What those people will not realize,” I took it up to humour him, “is that you can’t live on nothing. Waiting doesn’t feed you, and waiting doesn’t clothe you; and when you have a family﻿—”
+
+===Chinese===
+我们步行回火车去。
+
+「那些人不肯明白的是，」我接过话头，顺着哄他，「人不能靠喝西北风活着。等待不能当饭吃，等待不能当衣穿；再说，一个人要是还有家小——」
+
+
+===Original===
+“Of course, one can borrow,” said Nikolai Vasilievich.
+
+“Yes, of course,” I agreed.
+
+===Chinese===
+「当然，还可以借嘛。」尼古拉·瓦西里耶维奇说。
+
+「是啊，当然。」我附和道。
+
+
+===Original===
+Fanny Ivanovna greeted him with “Well, Nikolai, is it all arranged?”
+
+A fiendish look came on his face, as though he said, “The hell it is!” and all the more fiendish because he did not say it.
+
+===Chinese===
+芬妮·伊万诺夫娜迎着他便问：「喏，尼古拉，都安排妥当了吗？」
+
+他脸上现出一副凶相，仿佛在说：「妥个鬼！」而且正因为他没有说出口，那副凶相便愈发凶了。
+
+
+===Original===
+She sighed conspicuously. And her sigh gave him a nervous shudder. A look of hate came into his steel-grey eyes. “She even sighs offensively,” he said to me, “as though she meant to charge me with the necessity of doing so.”
+
+===Chinese===
+她引人注目地叹了口气。这一叹，叫他不免神经质地一颤。他那双铁灰色的眼睛里浮起憎恨的神色。「她连叹气都带着冒犯，」他对我说，「仿佛存心认定这口气非叹不可，而这笔账须记在我名下。」
+
+
+===Original===
+“Nikolai!” she cried, “don’t let yourself go before strangers. What will Andrei Andreiech think of you! You know I am not to blame because the mines won’t pay. And you ought to remember that I advised you to sell them long ago, and if you had listened to me then we shouldn’t have been in this plight. Well, well, it’s no use quarrelling now. We’ve got to wait, that’s all.”
+
+===Chinese===
+「尼古拉！」她喊道，「当着外人的面，可别由着性子撒开来。安德烈·安德烈伊奇要怎么看你呢！你知道，矿不肯出钱，怪不得我。你也该记得，我早就劝你把矿卖掉，当时你要是听了我的话，咱们如今何至于落到这步田地。唉，唉，如今吵架也没用了。咱们只好等，仅此而已。」
+
+
+===Original===
+The ironic fascination of the situation at this point proved irresistible. “There’s an English proverb,” I supplied: “ ‘All things come to him who waits.’ ”
+
+===Chinese===
+到了这一步，这局面中的反讽魅力实在叫人抵挡不住。「英国有句谚语，」我凑上一句：「『凡是等待的人，终会得到一切。』」
+
+
+===Original===
+“Hm!” said Nikolai Vasilievich.
+
+“And there’s another one: ‘Rome wasn’t built in a day.’ ”
+
+“Excellent proverbs!” he said dryly.
+
+===Chinese===
+「哼！」尼古拉·瓦西里耶维奇说。
+
+「还有一句：『罗马不是一天建成的。』」
+
+「好极了的谚语！」他干巴巴地说。
+
+
+===Original===
+Kniaz popped his head out from behind the paper, like a mouse, and added, “There’s our own Russian proverb, too: ‘The slower you drive the farther you get.’ ”
+
+“You, Kniaz, had better read your paper,” retorted Nikolai Vasilievich acidly. “What does it say in there?”
+
+===Chinese===
+公爵从报纸后面探出头来，活像只耗子，也跟着补上一句：「咱们俄国也有自己的谚语：『赶路赶得越慢，走得反倒越远。』」
+
+「你呀，公爵，还是看你的报纸吧，」尼古拉·瓦西里耶维奇尖酸地抢白道。「报上都说了些什么？」
+
+
+===Original===
+I stood at the window of the stationary train and watched the sinking landscape dissolve in the gathering gloom about us. Why did the winter air seem so acutely strange, as if charged with something, a kind of tenderness, a warm, transfiguring love﻿ ﻿… ? Nikolai Vasilievich came to my side and watched, his hands in his trouser pockets.
+
+===Chinese===
+我站在那列停驻不动的火车的窗前，望着渐渐沉没的景色在我们四周聚拢的昏暝里消融。为什么冬日的空气显得这般尖锐地异样，仿佛饱含着什么——一种柔情，一种温暖的、令人焕然一新的爱……？尼古拉·瓦西里耶维奇踱到我身旁，双手插在裤袋里望着。
+
+
+===Original===
+“Pigs in the ditches,” he brooded, “pigs in offices, everywhere.﻿ ﻿… A town of pigs. That General﻿ ﻿… oh! what a pig.﻿ ﻿…”
+
+===Chinese===
+「沟里是猪，」他幽幽地自语，「办公室里也是猪，到处都是……一座猪的城。那位将军……哦！好一头猪……」
 
 ### VI / 六
 
 ===Original===
-And then I only wished that they would go, and that I could return at once to England. The date of sailing was put off from week to week because of passport difficulties and dearth of accommodation in the steamers of the Russian Volunteer Fleet. I was frightened lest they should not be able to get away. For if they stayed, my soul was ruined.
+The “affiliation” of Eisenstein into our “society” was a tribute to his own unflagging perseverance. It so happened that while in Vladivostok the Admiral had been in urgent need of a dentist, and quite by accident he tumbled against Eisenstein, who had set up a practice there. The Admiral, though he loathed all Jews, was yet favourably impressed by Eisenstein because on his first visit to him he heard Eisenstein engage in a vigorous cursing of his Chinese servant. He liked to see a man who knew how to put “these people” in their places, a man who knew how to assert his own authority, a man who did not talk about “equality” and suchlike tosh (discordant with his sentiment), “utopia,” “socialism,” and that sort of thing, you know, that has made the world, etc. etc. There was altogether too much Bolshevism abroad, and the vigorous action of the dentist with his Chink appealed to him unspeakably.
 
-And then, thank heaven, they were going.
+“This clamouring for allowing men from below to come up to the top and not imposing individuals of the old governing class from above,” he said. “All damned well to talk like that, but in the meantime is anarchy to be allowed to continue unchecked? Apparently so.”
 
-Fanny Ivanovna and Nikolai Vasilievich preferred to part with them in their own rooms. It was, I think, because they would rather hide their emotion from the people who they knew were sure to come to see the girls off on the boat, and too, I think, because the relations with Magda Nikolaevna were not entirely satisfactory.
+“Orright! Orright!” said Eisenstein.
+
 ===Chinese===
-这时我一心只巴望他们快走，也巴望自己能立刻回英国去。开船的日期因为护照的困难和俄国义勇舰队（Russian Volunteer Fleet）轮船上舱位的短缺，一星期又一星期地往后推。我生怕他们走不成。因为他们若是留下来，我的灵魂便毁了。
+爱森斯坦（Eisenstein）得以「加盟」我们这个「社交圈」，不能不归功于他自己那份锲而不舍的坚忍。事情是这样的：海军上将当时在符拉迪沃斯托克（Vladivostok），急等着寻一位牙医，纯属偶然，撞上了在那儿开业行医的爱森斯坦。海军上将虽然厌恶一切犹太人，对爱森斯坦却颇有好感，因为头一回登门，便听见爱森斯坦正起劲地痛骂他的中国仆人。他就爱看这种男人：懂得怎样把「这号人」收拾得服服帖帖，懂得怎样立起自己的威风，不谈「平等」之类的废话（与他心气不投），不谈「乌托邦」啦、「社会主义」啦那一套——你知道，就是那号把世界搅和成今天这般模样的劳什子，等等，等等。世上布尔什维主义本来就闹得太凶，而这位牙医整治中国佬的凌厉手段，更让他说不出的受用。
 
-后来，谢天谢地，他们终于要走了。
+「如今又吵吵嚷嚷，说什么要容许底下的人升到顶上去，不要再从顶上把旧统治阶级的人物强派下来，」他说。「这么讲讲固然痛快，可是这当口，难道就任凭无政府状态毫无节制地继续下去么？看来正是如此。」
 
-芬妮·伊万诺夫娜和尼古拉·瓦西里耶维奇宁愿在自家房间里同他们道别。我想，一则是他们不愿在那班人跟前流露自己的感情——他们知道，那班人必定会上船来给姑娘们送行；二则，我想，同玛格达·尼古拉耶夫娜的关系也谈不上十分融洽。
+「奥赖特！奥赖特！」（Orright! Orright!）爱森斯坦应道。
+
+===Original===
+This seemed the only word he knew in English. But it did not baffle him in the least; indeed he preferred to converse in English by means of its continual solitary use to any reasonable conversation in Russian; and when the Admiral spoke Russian to him he still replied, “Orright! Orright!” The Admiral had found him an amazing dentist. The Admiral’s teeth and dentistry seemed the subject he was least interested in of all. He talked politics and finance. At intervals strange men and women of a strong Hebrew strain would run into the room, and Eisenstein, leaving the Admiral with his mouth wide open and cotton-wool stuck under his tongue, would exchange queries in a quick and agitated manner with these dark intruders. The Admiral would hear such phrases as “What is the yen today? How much is the dollar?” And if the Admiral chanced to touch the question of finance, Eisenstein would pounce upon him with inquiries: “Do you want dollars? How many dollars? Or can I sell you francs?” Or suddenly he would ask the Admiral to recommend his being made a British subject. Where was the difficulty? He could always change his name Eisenstein to Ironstone, which, he believed, sounded jolly well in English.
+
+===Chinese===
+这似乎是他唯一会说的英文词。可这一点儿也难不倒他；不但如此，比起用俄语正正经经谈一回话，他倒更乐意光凭这一个词的反复独用来讲英语；海军上将对他讲俄语，他照样回答「奥赖特！奥赖特！」在海军上将眼里，他成了个了不得的牙医。而海军上将的牙齿和牙科这门学问，似乎偏偏是他一切话题里最不感兴趣的一桩。他谈政治，谈金融。时不时地，有些带着浓厚希伯来血统的陌生男女冲进屋来，爱森斯坦便撇下海军上将——嘴张得老大，舌头底下还塞着药棉——急促而慌乱地同这些黝黑的不速之客彼此盘问。海军上将会听见这样的句子：「今天的日元是多少？美元什么价钱？」海军上将若碰巧触及金融问题，爱森斯坦便扑将上来连声追问：「您要美元吗？要多少美元？要不我卖给您法郎？」再不然，他会忽然求海军上将保举他入英国籍。这有什么难处？他满可以把爱森斯坦这个姓改成「艾恩斯通」（Ironstone，意即「铁石」）——据他相信，这个姓用英语念起来响亮极了。
+
+===Original===
+In a crisis he would suddenly drop his instruments on the floor and rely upon his naked hands, which by the way, he never washed between his clients. He was always one of two things: either extremely optimistic, when he said that the most violent pain was nothing; or very pessimistic, when he said that nothing could be done to alleviate the pain. Sometimes he was extremely indolent and said that nothing was required to be done and all was well; and sometimes violently enthusiastic for huge undertakings, for the most drastic and sweeping reforms, for extracting all the remaining teeth in the Admiral’s mouth and substituting gold all over, and all sorts of crowns and bridges of his own invention that ran into four-figure dollars and were evidently going to hang loose in the Admiral’s mouth. All the while he would talk and inflict his own political views on his clients, which were that the English were both fools and clever knaves: the apparent contradiction did not disturb him in the least; and if the Admiral showed any inclination to contradict some amazing insinuation, he would just press the needle a little and manipulate it on the nearest nerve in the tooth and so silence all opposition. He would talk of the exchange at Vladivostok and of how easy it was to make money, and when asked how to do it he would say you had only to turn one currency into another, whether yen, dollars, sterling or roubles, and a vast fortune was assured you, evidently quite irrespective of the order of turnover, or the particular currency, or the amount employed, or the rate at which the transactions were being effected. He would talk all the while, never stopping the whole time the client was there; and then at the finish stick a piece of saturated cotton-wool into any hole in any tooth, take no heed of your protests, and tell you to come again any time, any day﻿—when he would keep you waiting for whole hours at a stretch. He would see you out, shouting in the passage in reply to any question you might have put: “Orright! Orright!” as he closed the door upon you; and then turn to the next patient.
+
+===Chinese===
+一到危急关头，他会忽然把手里的器械往地板上一撂，全凭一双裸手来对付——顺便说一句，这双手在病人与病人之间是从不洗的。他永远处在两种状态之一：要么极度乐观，说再剧烈的疼痛也不算一回事；要么非常悲观，说这疼痛怎么也没法子减轻。有时他懒到了家，说什么都用不着做，一切都好好的；有时又狂热地热中庞大工程，热中最猛烈、最彻头彻尾的改革，热中于把海军上将嘴里剩下的牙齿统统拔尽，通通换成金的，再给他满口装上自行发明的各式牙冠牙桥——价钱直上四位数的美元，而且明摆着将在海军上将嘴里松松垮垮地晃荡。整个工夫他都在讲话，把自己的政治见解强加给病人：英国人既全是傻瓜，又是精明的骗子——这表面上的自相矛盾丝毫搅扰他不得；而海军上将若是对某句惊人的含沙射影露出一点想反驳的意思，他只消把针往里稍稍一按，在牙齿就近的神经上捻动一番，于是天下一切反对的声音就此哑然。他会大谈符拉迪沃斯托克的外汇行情，谈挣钱何等容易；人家问他怎么个挣法，他就说，你只消把一种货币换成另一种货币，管它是日元、美元、英镑还是卢布，一大笔财产便稳稳到手——而且显然全不管兑换的先后次序，不管具体是哪种货币，不管动用多少本钱，也不管这些交易按什么汇率成交。他从头讲到尾，病人在场的整段时间里一刻不停；到末了，往随便哪颗牙的随便哪个窟窿里塞上一团浸饱了药水的棉花，全不理会你的抗议，叫你随便什么时候、随便哪天再来——到那时候，他会让你一口气干等上好几个钟头。他会送你出门，在过道里高声回答你可能提出的任何问题：「奥赖特！奥赖特！」一边把门朝你关上；然后转身招呼下一位病人。
+
+===Original===
+He attended to the Admiral’s teeth twice in Vladivostok, and then hearing through a third person that the Admiral was not quite satisfied with the finality of his work, he left the coast and joined the Admiral on his own initiative at Omsk (in order to evade military service at the Base), and now stated that he was a member of the Admiral’s party. He was followed by Baron Wunderhausen, now a second lieutenant in Kolchak’s Army, who arrived in Omsk and asked the Admiral to take him on as his interpreter. This was conceded. The young Baron, who said that he was anxious to help, displayed a curious lack of judgment, or if his aim was flattery, a curious ignorance of the art. He held that Russia was a “feminine” nation, which should be controlled and directed by a “masculine” nation like England; and that Great Britain should raise, equip, and officer an army of Buriats, Khirghiz, Kalmucks, and other native races in order to conquer Russia. As for himself, the Baron wanted to wash his hands of the whole business, to get into the British Army, to renounce his Russian nationality, and get a post somewhere in Persia or Mesopotamia. It seemed more and more as one lived longer that to get White Russia on her legs was like trying to get a featherbed to stand on end.
+
+===Chinese===
+他在符拉迪沃斯托克给海军上将看过两回牙，随后从一个第三者口中听说，海军上将嫌他的手艺还不够一劳永逸，便离开海岸，自作主张赶到鄂木斯克（Omsk）来投奔海军上将（为的是逃避在基地服兵役），如今宣称自己已是海军上将随行队伍中的一员。跟着他来的还有温德豪森男爵（Baron Wunderhausen）——他如今在高尔察克（Kolchak）的军队里当少尉——到了鄂木斯克，请海军上将收他当翻译。这事获准了。这位年轻男爵口口声声急欲报效，露出的却是一种奇特的缺乏判断力；就算他的目的是献媚，那也是对这门艺术一种奇特的无知。他主张俄国是个「阴性」民族，理应受英格兰这样一个「阳性」民族的控制和指导；又主张由大不列颠来招募、装备并派军官统领一支由布里亚特人（Buriats）、吉尔吉斯人（Khirghiz）、卡尔梅克人（Kalmucks）及其他土著种族组成的军队，好去征服俄国。至于他自己，男爵巴不得对这整个儿事情撒手不管，钻进英国军队里去，弃绝俄国国籍，到波斯（Persia）或美索不达米亚（Mesopotamia）的什么地方谋个差事。人活得越久，越见得分明：要让白色俄国重新站起来，就好比要让一张鸭绒床垫直挺挺地竖起来。
+
+===Original===
+Occasionally we would visit the front, and the Admiral would interfere in everything. He would look and shake his head: the pace and method of extermination would appear to him thoroughly inadequate. We stood behind a gunner who kept on firing at a tree, as such; apparently for no other reason.
+
+“What are you firing at?” the Admiral asked.
+
+The man pointed at the tree.
+
+===Chinese===
+我们偶尔去前线视察，海军上将事事都要插一手。他看一看，摇摇头：这歼灭的速度和方法，在他看来完全不到位。我们站在一个炮手背后，那人一个劲儿朝一棵树开炮，就是冲着那棵树本身打；看样子并没有别的缘故。
+
+「朝什么开炮哪？」海军上将问。
+
+那人朝那棵树指了指。
+
+===Original===
+“Are there any Reds behind?”
+
+The man shrugged his shoulders. The question to him seemed immaterial.
+
+“Have you got a telephone there?”
+
+===Chinese===
+「后面有红军吗？」
+
+那人耸了耸肩。这个问题在他看来无关紧要。
+
+「那儿有电话吗？」
+
+===Original===
+The man shook his head.
+
+“But what are you aiming at?”
+
+He pointed at the tree.
+
+===Chinese===
+那人摇了摇头。
+
+「那你瞄的到底是什么呢？」
+
+他又朝那棵树指了指。
+
+===Original===
+It transpired that four regiments composing the division had gone over to the enemy that very morning. Of the division there remained just fourteen men, the Commander and his divisional headquarters, comprising about three hundred officers. We saw the Commander in his office and asked him what he thought he would do. He said that he would wait; he thought the men might return.
+
+===Chinese===
+后来才弄明白：组成这个师的四个团，就在当天早晨投了敌。全师剩下的统共十四个人——师长和他的师部——而这十四个人里，军官约莫有三百名。我们在师长办公室里见到他本人，问他打算怎么办。他说他打算等；他想，士兵们兴许会回来。
+
+===Original===
+“Who are you counting on,” said the Admiral sarcastically, “God?”
+
+“Yes, Your Excellency,” sighed the Commander, “we have no one else to count upon.”
+
+And the Admiral felt shamed.
+
+===Chinese===
+「你还指望谁呢，」海军上将讥诮地说，「指望上帝么？」
+
+「是的，阁下，」师长叹道，「我们再没有别人可以指望了。」
+
+海军上将不由得感到羞惭。
+
+===Original===
+But the men, it seems, did not return. They ran as fast as their legs would carry them over to the Bolshevik lines, and the Bolsheviks, thinking that they were being attacked by overwhelming numbers, fled in disorder.﻿ ﻿…
+
+===Chinese===
+可是那些士兵，看来到底没有回来。他们撒开两腿、能跑多快跑多快，一路投奔布尔什维克的防线去了；布尔什维克只当对方以优势兵力大举压来，乱作一团地溃逃了……
+
+===Original===
+The Admiral was gloomy. The wind cut us in the face in our rapid drive. Slowly and gradually afternoon evolved into evening.
+
+“That *Peking and Tientsin News*,” I broke the silence, “seems to be somewhat pro-Bolshevik.”
+
+===Chinese===
+海军上将郁郁不乐。车子疾驰，风割着我们的脸。午后缓缓地、渐渐地化入了黄昏。
+
+「那份《京津新闻》（*Peking and Tientsin News*），」我打破沉寂，「似乎有点儿亲布尔什维克。」
+
+===Original===
+“It’s always pro-Something,” the Admiral grunted.
+
+He looked out of the window of the car on the vast snow-covered plains stretching all around us and brooded darkly.
+
+“Some people,” said he, “think snow beautiful. I think it idiotic.”
+
+===Chinese===
+「它向来总要亲个什么玩意儿，」海军上将咕哝道。
+
+他望着车窗外铺展在我们四周的一片茫茫雪原，阴郁地出了神。
+
+「有些人，」他说，「觉得雪美。我觉得它蠢透了。」
+
+---
+
+===Original===
+Although technically the presence of Nikolai Vasilievich’s family on our train was but a temporary measure, yet it was recognized by all, through that deeper human instinct that defies illusion, that there was an element of permanence about it that would give points to the oak tree. Of course, the Admiral could always have cleared his train of the family by subjecting them to a prolonged machine-gun fire; but, as with soldiers, diplomats and politicians, the personal morality of sailors is much above their national morality. Need I say that they remained? The motive of their journey was that Nikolai Vasilievich was perpetually compelled to see some General in some town along the line about his goldmines, for his gathering suspicions concerning the integrity of the punitive expedition had now been amply justified. And then, as time went on, the motive, as motives do, dissolved into a habit. But the relations between the Zina-Uncle Kostia wing and that of Fanny Ivanovna and the three sisters, and similarly, the relations between Fanny Ivanovna and Magda Nikolaevna, were far from satisfactory. At wayside stations and impromptu halts in fields and glades and valleys, when we all left the train and hastened to take exercise, there had been awkward situations; and when the three sisters had occasion to pass Zina or any of her little sisters they never failed to put out their tongues at them﻿—presumably as a sign of disapproval of Nikolai Vasilievich’s approval of them.
+
+===Chinese===
+虽然在技术上说来，尼古拉·瓦西里耶维奇（Nikolai Vasilievich）一家待在我们列车上不过是一项临时措施，然而人人都凭着那股不肯受幻象哄骗的更深的人性本能，认准了这事里头自有一种恒久性——恒久得连橡树都要甘拜下风。当然，海军上将满可以朝这一家人持续扫射一阵机枪火力，把他们从他的列车上清扫出去；可是，正如军人、外交家和政治家们一样，水兵的个人道德远高出他们的国民道德。还用说么，他们留下了。此行的动机，是尼古拉·瓦西里耶维奇没完没了地不得不到沿线这个或那个城镇去见某位将军，谈他的金矿——因为他对这支讨伐队上下是否清白的与日俱增的疑心，如今已得了充分的证实。再往后，随着时日推移，这动机也像一切动机那样，溶解成了习惯。然而，季娜（Zina）—科斯佳叔叔（Uncle Kostia）这一翼，同芬妮·伊万诺夫娜（Fanny Ivanovna）和三姊妹那一翼之间的关系，还有同样地，芬妮·伊万诺夫娜同玛格达·尼古拉耶夫娜（Magda Nikolaevna）之间的关系，都远远说不上融洽。在沿线小站，在田野、林间空地和山谷里临时停车的当口，大家一齐下车赶着活动筋骨，曾出过种种尴尬的场面；而三姊妹每回不得不从季娜或她哪个小妹妹身边经过，从不忘记朝她们吐舌头——想来那是对尼古拉·瓦西里耶维奇赞许她们表示不赞成。
+
+===Original===
+We parted with them as we got back to Vladivostok; but they continued coming to our parties; and the rumour spread that Fanny Ivanovna was, as they say, *bien vue* at the Admiral’s “Court.” Only once, the very haughty wife of an insignificant officer, newly landed at the port, sounded the alarm: “A *Problem* has arisen in *Society*! *Can* we receive a German, or *can* we not?” But the problem, like so many problems, died its death without solution.
+
+===Chinese===
+我们回到符拉迪沃斯托克后，便同他们分了手；可他们照旧来赴我们的聚会；于是流言传开了，说芬妮·伊万诺夫娜在海军上将的「宫廷」里，如人们所说，*备受青睐*（*bien vue*）。只有那么一回，一位刚在港口登岸的无名小军官的极其傲慢的太太拉响了警报：「*社交界*出了一道*难题*！一个德国人，我们*能*接待呢，还是*不能*？」然而这道难题，也同许许多多难题一样，不曾解决便自生自灭了。
+
+### VII / 七
+
+===Original===
+It was the day after General Gaida’s unsuccessful rising. “They’ve gone out for a walk with those three American naval officers,” Fanny Ivanovna told me when I called. “Just the two of us, as usual,” she added somewhat bitterly. Kniaz, seated in the corner, audibly confirmed her statement, as it were, by sucking sweets. There was an acute scent of eau de cologne in the room.
+
+===Chinese===
+那是盖达将军（General Gaida）起事失败的第二天。我上门拜访时，芬妮·伊万诺夫娜（Fanny Ivanovna）告诉我：「他们跟那三位美国海军军官出去散步了。」「照例只剩下咱们两个。」她略带酸楚地补了一句。公爵（Kniaz）坐在角落里嘬着糖块，那声响算是给她的话作了个有声的印证。屋里一股浓烈刺鼻的古龙水（eau de cologne）气味。
+
+===Original===
+“How charming!” I exclaimed, bending forward to examine a tiny little jumper that she was knitting.
+
+“Oh, that’s for my godchild.”
+
+“Who?”
+
+===Chinese===
+「多好啊！」我欢叫一声，俯下身去细看她正织着的一件小小的毛衫。
+
+「哦，那是给教女织的。」
+
+「谁呀？」
+
+===Original===
+“Oh, the little girl I christened. Madame Olenin’s little daughter. She’s just three weeks old today. A dear little thing.”
+
+“Another niece for Uncle Kostia, what! They do turn them out in that family. Zina has more cousins than any girl alive!”
+
+“Well,” said Fanny Ivanovna, “the little thing can’t help being her cousin. And Madame Olenin is really very nice. What does it matter after all if she’s her aunt? I respect her all the same, and she did so want me to be the godmother, and the little girl is called Fanny after me.”
+
+===Chinese===
+「哦，我给她施洗的那个小姑娘。奥列宁夫人（Madame Olenin）的小女儿。今天刚满三个星期。一个顶亲爱的小东西。」
+
+「又给科斯佳叔叔（Uncle Kostia）添一个侄女了，嘿！他们那一家人可真是一个接一个地生。天底下的姑娘，再没有哪个的表亲比季娜（Zina）更多的了！」
+
+「唉，」芬妮·伊万诺夫娜说，「小东西做她的表亲，这也是由不得自己的事。再说奥列宁夫人人真的很好。她做她的姨妈，归根到底又有什么要紧？我照样敬重她，况且她一心一意要我当教母，小姑娘还照着我的名字取名叫芬妮呢。」
+
+===Original===
+The canary hopping to and fro punctuated the swift movement of her accustomed fingers.
+
+“My dear Andrei Andreiech,” she burst out in answer to my question as to when Nikolai Vasilievich would be back, “there was a time when I knew all about his movements. But that time is over. I feel more and more as we live longer that my hold on him is weakening. And I feel with every day it’s getting weaker and weaker, and he is slipping away from me, and I am powerless to stop him. And soon I shall cease to bother altogether. He can stay there all night if he pleases.”
+
+“I’ve seen Zina lately. She looks quite grown up.”
+
+===Chinese===
+金丝雀跳来跳去，为她那双惯熟手指的飞快动作打着拍子。
+
+「我亲爱的安德烈·安德烈伊奇（Andrei Andreiech），」她冲口而出，回答的是我问尼古拉·瓦西里耶维奇（Nikolai Vasilievich）什么时候回来——「从前有一个时期，他的一举一动我无所不知。可那个时期过去了。我越来越觉得，我们这样一起生活得越久，我把他攥在手里的力气就越是不济。我一天天感到这力气越来越弱，他在从我手里滑走，而我无力拦住他。要不了多久，我就干脆什么都不管了。他高兴在那儿待一整夜，就让他待一整夜好了。」
+
+「我近来见过季娜。她看上去完全长成大人了。」
+
+===Original===
+“Oh, what a headache I have!” She dipped her folded handkerchief into a bowl of eau de cologne and pressed it to her forehead. “If I hadn’t Nina to console me﻿—Oh, you have no idea what a tender, loving heart our Nina has.”
+
+“Nina *tender*?”
+
+“You don’t know her. Do you remember that day you arrived here, and I was so anxious to know where she had been? Well, she wouldn’t tell me then because﻿ ﻿… she thought it might upset her plan. Afterwards she told me. She had been to see her mother.”
+
+===Chinese===
+「唉，我头疼得厉害！」她把叠起的手帕浸入一钵古龙水，按在自己额头上。「要不是还有尼娜（Nina）安慰我——唉，你不知道咱们的尼娜有一颗多么温柔、多么多情的心。」
+
+「尼娜*温柔*？」
+
+「你不了解她。你还记得你刚到这儿的那一天吗？我急得什么似的，想知道她到底去了哪儿。她当时不肯告诉我，因为……她怕那会搅了她的计划。后来她告诉我了。她是去看她母亲了。」
+
+===Original===
+“Is that all?”
+
+“Well, it seems her mother wants to make it up with me﻿—wants, in fact, that we should start a business together. Hats.”
+
+“And won’t you?”
+
+===Chinese===
+「就这些？」
+
+「唉，她母亲像是想跟我和好——其实是想要我们两人合伙做买卖。卖帽子。」
+
+「那您干不干呢？」
+
+===Original===
+She thought for a time. “I don’t think I could,” she said at last, “after what she’s *said* about me.”
+
+There was a pause of silence, which the canary, though, did nothing to observe. “But if I do, it will be solely for Nina’s sake. Poor child, she so wants to make our peace.”
+
+“But doesn’t Sonia, as the eldest sister, ever take the lead?”
+
+===Chinese===
+她想了一阵。「我看我干不了，」她末了说道，「想想她*说过*我的那些话。」
+
+接下来是一阵静默，只是金丝雀全不理会这份静默。「不过我要是答应了，那也纯粹是为了尼娜。可怜的孩子，她一心盼着我和她母亲和好。」
+
+「可是索妮娅（Sonia）呢？她当大姐的，难道从来不牵头管管？」
+
+===Original===
+“Sonia?” She laughed. “Why, look at Sonia. We have a nickname for her﻿—‘Miss Moon.’ It suits her admirably. And Sonia is deceitful. Yesterday she lied to me. She said that they had been to see their mother, but as a matter of fact Nina told me afterwards that they had gone to a dance on the American cruiser with Mr. Ward and White and Holdcroft.”
+
+“What, again!”
+
+“Yes, I am very much against it,” she confided. “I was furious. I said to Nina: ‘Andrei Andreiech and your father had nearly lost their lives looking for you everywhere during the firing.’ But all she said was, ‘There was no need to.’ ”
+
+===Chinese===
+「索妮娅？」她笑了。「嘿，你瞧瞧索妮娅。我们给她起了个绰号——『月亮小姐』。再贴切不过了。索妮娅这人还会撒谎呢。昨天她就骗了我。她说她们是去看母亲了，其实呢，尼娜后来告诉我，她们是跟沃德先生（Mr. Ward）呀、怀特（White）呀、霍尔德克罗夫特（Holdcroft）呀，上美国巡洋舰跳舞去了。」
+
+「怎么，又去了！」
+
+「是啊，我非常反对，」她向我吐露。「我气极了。我跟尼娜说：『打枪那阵子，安德烈·安德烈伊奇和你父亲满城找你们，差点儿把命都搭上。』她只回了一句：『那是多此一举。』」
+
+===Original===
+“They had been on the American Flagship﻿ ﻿… on the American Flagship.﻿ ﻿…” My mind could not digest the news. Yesterday when the firing had begun, Nikolai Vasilievich rushed in, panic-stricken, and said that the three sisters had been lost in the upheaval. I had been sitting in the little office with Sir Hugo, who was writing to a Czech Colonel of his acquaintance to apologize for misspelling the Colonel’s name in a recent letter. This done, Sir Hugo looked through some old minutes of past meetings to see if there was any matter which had not been quite thoroughly thrashed out. He thought he was about to find such a matter, when a rifle report echoed sharply through the air, and was immediately followed by a multitude of others. We rose and looked out of the window. The projected coup had broken out.
+
+===Chinese===
+「她们上的是美国旗舰……上的是美国旗舰……」我的脑子消化不了这个消息。昨天枪声刚起，尼古拉·瓦西里耶维奇就慌慌张张地冲进来，说三姊妹在乱局中失散了。我当时正和雨果爵士（Sir Hugo）坐在那间小办公室里——他在给一位相熟的捷克上校写信，为最近一封信里拼错了上校的姓氏道歉。这事办完，雨果爵士又去翻检历次会议的旧记录，看看有没有哪件事不曾彻彻底底议个透。他正觉得就要翻出这么一件事来，一声步枪的脆响划过长空，紧接着又响起了无数声。我们站起身，向窗外望去。筹划中的那场政变爆发了。
+
+===Original===
+There was a continuous rattle of machine-gun fire. The station building and the square before it were being attacked by Gaida’s men and defended by British-trained cadets from Russian Island School. A fearless cadet in British khaki lay on the bridge that traversed the rails, fully exposed to view, and rattled off his machine-gun; then he lay still. Several bodies were already lying on the square, some dead, others wriggling with pain.
+
+===Chinese===
+机枪哒哒地响个不停。盖达的人马进攻车站大楼和楼前广场，把守的是俄罗斯岛学校（Russian Island School）英国人训练出来的士官生。一名穿英国卡其军服的无畏士官生趴在跨过铁轨的那座桥上，浑身上下暴露无遗，哒哒地扫射着他的机枪；随后他便一动不动了。广场上已经躺了好几具尸首，有的死了，有的还在痛苦地扭动。
+
+===Original===
+Most of the remaining family had been removed to an empty barracks near the station before fighting had become desperate. But it was not till we had launched into the streets that we asked ourselves how we proposed to set about our task. On we walked, looking in at stray houses, inquiring at private flats; but I think at heart we realized that our action was more by way of satisfying our consciences, for we had not a ghost of an idea where to look for them. Returning, we perceived the two mothers lamenting bitterly the death of the same children (which they had been quick to take for granted)﻿—but still not on speaking terms with each other. A window had been knocked out by a stray shell.
+
+===Chinese===
+早在战斗变得凶险之前，家里其余的人大半已被转移到车站附近一座空营房里。可直到上了大街，我们才自问这一趟究竟打算怎么着手。我们一路走去，逢着人家就进去张望，逢着私宅就打听；不过我想，我们心底里明白，这一趟与其说是指望找到人，不如说是求个心安，因为我们连该上哪儿找的一丝影儿都没有。回来的路上，我们看见两位母亲正在为同一群孩子的死悲声痛哭（这死讯她们倒是不假思索就认了定的）——可彼此照旧不搭话。一扇窗子被一发流弹掀掉了。
+
+===Original===
+Firing subsided and then resumed and grew in intensity, as darkness descended upon the town. A drizzling November snow now fell upon the wrangling troops. The station changed hands more than once. Some wounded men had been picked up and dragged into a hospital rigged up in the barracks, and were heard moaning and groaning the long night through, while the city shook under fire of field-guns.
+
+===Chinese===
+枪炮声渐渐稀落，随后又重新响起，愈来愈猛，这时夜幕已经罩住了全城。十一月的细雪此刻落个不停，落在相持厮缠的两军头上。车站几度易手。一些伤兵被拾起来拖进营房里临时搭起的医院，长夜里听得见他们哀哼惨嚎，不绝于耳，而全城在野炮的炮火之下震颤。
+
+===Original===
+The morning unveiled a gruesome picture. The snow that had fallen in the night, and was still falling, now covered the ground and its dead bodies some inches deep. The square, the streets, the yards, the rails, and sundry ditches betrayed them lying in horrid postures, dead or dying. Those that were not dead, when discovered were finished with the bayonet by the “loyal” troops, amid unspeakable yells. Then they lay still and stiff in horrible attitudes. Men and women would stoop over them, gaze and wonder. Perhaps there is nothing that brings home so clearly the conviction of the temporary nature of human things as the sight of a dead body. What a moment since had been a human being with a life and purpose of his own was now an object, like a stone or a stick.﻿ ﻿…
+
+===Chinese===
+清晨揭开了一幅惨怖的图景。夜里落的雪此刻还在下，把地面连同地上的尸首盖了好几寸厚。广场上、街道上、院落里、铁轨上，还有各处的沟渠，都显出他们横陈的尸身，姿势可怖，死的死，垂死的垂死。那些没有死绝的，一经发现，便被「忠诚」的队伍用刺刀结果了，伴随着一声声难以言表的惨叫。随后他们便直挺挺、僵僵地躺在那里，姿态骇人。男男女女俯在他们身上，呆呆地望着，啧啧称奇。人间之事皆是暂时的——恐怕再没有什么比一具尸首，更能把这一信念如此分明地送进人心了。方才还是一个人，有自己的性命、自己的盘算，转眼间成了一件物什，同一块石头、一根棍子没有两样。……
+
+===Original===
+“I shall not forget that night,” said Fanny Ivanovna, “nor what I saw this morning. The faces of the prisoners, some almost green from fright, as they stood with their hands up in the cold grey light of the morning, and the babyish face of that Cossack subaltern﻿—a veritable mother’s darling﻿—as he detailed them into two parties. And then that other boy of about the subaltern’s own age, awfully good looking, who had been hiding in the chimney all night and was forgotten and only remembered as the prisoners had been marched off to the station to be killed. Then came that terrible rattle of machine-guns from within. He was hurried up to the boyish subaltern who motioned in an offhand manner in the direction of the station; and then a soldier ran across with him﻿—the soldier in front, the boy following﻿—hastening to be in time for the firing-party. But the firing had just that moment come to an end. The boy fumbled in his pocket and gave some folded paper to the soldier; then vanished into the station. And some moments afterwards there came those three solitary shots.”
+
+===Chinese===
+「那一夜我忘不了，」芬妮·伊万诺夫娜说，「今天早上看见的也一样忘不了。俘虏们的那些脸，在清晨寒冷的灰色光线里举着双手站着，有几张吓得几乎发绿；还有那个哥萨克少尉的一张娃娃脸——真真是妈妈的心肝宝贝——他把俘虏们分成两拨。再就是另外那个小伙子，年纪同少尉不相上下，生得俊美极了，在烟囱里躲了一整夜，被人忘了个干净，直到俘虏们已被押去车站处决，才有人想起他来。接着里面响起了那阵可怕的机枪声。他被急急忙忙带到那孩子气的少尉跟前，少尉朝车站的方向满不在乎地摆了摆手；于是一名士兵带着他跑了过去——士兵在前，小伙子在后——紧赶慢赶，要凑上行刑队的这一场。可枪决偏偏就在那一刻刚刚收了场。小伙子在口袋里摸索了一阵，掏出几页折起的纸交给那士兵；随即消失在车站里。过了片刻，传来了那三声孤零零的枪响。」
+
+===Original===
+“When I entered the station,” I said, “I saw piles of dead bodies lying on the steps on which rich red blood trickled down all the way; and on top of all that handsome boy, with the back of his scalp blown off. They were shot at by machine-guns as they were being driven down the stone staircase in the station, and their boots had been removed and appropriated by their executioners. One man three hours afterwards was still breathing heavily. He lay on the steps, bleeding, and covered by other bleeding bodies. Another man in the pile was but slightly hit. He lay alone in the pile of dead, with a curious mob and sightseeing soldiery walking about him, shamming death. After three hours he rose and walked away, but was caught and shot.”
+
+===Chinese===
+「我走进车站的时候，」我说，「看见台阶上堆着一堆堆的尸首，鲜红的血顺着台阶一路淌下来；压在这一堆最上头的，正是那个俊美的小伙子，后脑勺的头皮给掀掉了。他们是被人用机枪顺着车站里的石楼梯扫下去的，靴子都被行刑的人剥了去，自个儿穿上了。有一个男的，过了三个钟头还在粗重地喘气。他躺在台阶上，流着血，身上还压着别的流血的尸身。尸堆里另有一个男的，只受了点轻伤。他独自一个躺在死人堆里装死，周围尽是看热闹的人群和观光的大兵走来走去。过了三个钟头，他爬起来走掉了，可是又被抓住，枪毙了。」
+
+===Original===
+“Horrible!” she said. “It’s shameful! The Whites kill the Reds, the Reds kill the Whites﻿ ﻿… and nobody is any the farther. If people would only realize that killing is the first thing they shouldn’t do.”
+
+“The proposition would appear self-evident. But it seems as if the one idea of the Kolchakites is bloodshed to suppress bloodshed; and that this also happens to be the idea of the Bolsheviks; and that the Kolchakites are shocked at it.”
+
+===Chinese===
+「可怕呀！」她说。「太不像话了！白军杀红军，红军杀白军……谁也没有比谁更前进一步。人们要是能明白就好了：杀人是头一件不该做的事。」
+
+「这道理看上去不证自明。可高尔察克派（Kolchakites）的唯一念头，似乎就是拿流血去压制流血；而这碰巧也是布尔什维克（Bolsheviks）的念头；于是高尔察克派大惊失色了。」
+
+===Original===
+“Why can’t human beings settle things by conference?”
+
+“They must be human beings for that, Fanny Ivanovna.”
+
+“Sir Hugo surely﻿—”
+
+===Chinese===
+「人类为什么就不能开会解决事情呢？」
+
+「那也得先是人才行啊，芬妮·伊万诺夫娜。」
+
+「雨果爵士总该算一个吧——」
+
+===Original===
+“Sir Hugo’s chief preoccupation at a conference is to commit another allied gentleman into saying ‘Yes’ on any given point, and then by a series of masterful, elaborate and elusive thrusts of speech to commit him into saying ‘No’; and then to point out the contradiction. It is what Sir Hugo calls ‘displaying the good old fighting spirit.’ His attention is essentially devoted to the careful recording of documents that find their way into our office accidentally, documents which in themselves he regards as inessential and unimportant. And the Admiral hates Sir Hugo’s love of detail and exactitude which seems bent on proving to him very clearly and precisely the uncertainty and vagueness of his own position.”
+
+===Chinese===
+「雨果爵士在会议上的头等心事，就是诱使另一位协约国先生，就随便哪一点说出个『是』来，然后用一连串老辣的、精雕细琢的、虚晃一枪的辞令突刺，逼得他说出『不』来；然后指出他自相矛盾。这就是雨果爵士所谓的『发扬老派的战斗精神』。他的注意力，主要用在悉心登记那些碰巧落到我们办公室里来的文件上，虽说那些文件本身，在他看来无谓得很、无关紧要得很。而海军上将最恨雨果爵士这股子抠细节、求精确的劲儿，因为那股劲儿仿佛存心要向他清清楚楚、明明白白地证明：他自己的地位是何等暧昧、何等靠不住。」
+
+===Original===
+She sighed.
+
+“It is a consolation,” said she, “to think that there are other useless people in the world besides ourselves.﻿ ﻿…”
+
+The snow still fell in heaps as I walked home, and it grew markedly colder, and one felt the onset of winter; while prisoners, it was said, were being killed in prison﻿—noiselessly﻿—out of consideration for the Allies in the city.
+
+===Chinese===
+她叹了口气。
+
+「想想这也是个安慰，」她说，「这世上除了我们自己，还有些别的没用的人。……」
+
+我走回家去，雪还在成团成团地下，天明显冷了下来，人觉出冬天来了；据说监狱里正在处决俘虏——悄没声地处决——这是为了照顾城里的协约国人。
+
+### VIII / 八
+
+===Original===
+Who can convey at all adequately that sense of utter hopelessness that clings to a Siberian winter night? Wherever else is there to be found that brooding, thrilling sense of frozen space, of snow and ice lost in inky darkness, that gruesome sense of never-ending night, and black despair and loneliness untold, immeasurable? Add to this the knowledge of a civil war fumbling in the snow, of people ill-fed, ill-clothed and apathetic, lying on the frozen ground, cold and wretched and diseased. A snowstorm is blowing furiously; the wooden house groans and yells in the night; the tin roof squeals in agony, fearful lest it be cast to the winds; and the storm now howls like a beast, now sobs like a child, now dies away, gathering for another outburst.﻿ ﻿…
+
+===Chinese===
+谁能把西伯利亚冬夜萦绕不散的那股彻头彻尾的绝望感，传达得稍稍差强人意？除了这里，天下哪里还寻得着那种郁结而令人悸动的冰封旷宇之感——冰雪没入墨黑的暗夜——那种长夜永无尽头、毛骨悚然之感，那种黑色的绝望，那种无可言说、无可度量的孤寂？再添上这一层见识：一场内战正在雪地里瞎摸乱撞；人们吃不饱、穿不暖、万念俱灰，躺在冻硬的地面上，又冷又惨，又带着病。暴风雪狂怒地呼啸；木屋在黑夜里呻吟、喊叫；铁皮屋顶发出痛苦的锐鸣，生怕被掀给狂风；而风雪一阵像野兽般嗥叫，一阵像孩子般抽噎，一阵又平息下去，蓄势再来一场发作……
+
 
 
 ===Original===
-Yesterday I had met them in the Aleutskaya as they returned from the restaurant *Zolotoy Rog*, where they now always went to lunch: the cooking arrangements in the rooms were thoroughly inadequate. Nikolai Vasilievich in his mackintosh and bowler hat looked markedly older and more worn than he had looked two years ago. Perhaps it was the shrewd light of the afternoon that scrutinized his features. There was a curious, mysterious, Monna Lisa look about the face of Fanny Ivanovna: as if she knew a thing or two: as if she had grounds for reassurance. And had she not? The partnership with Magda Nikolaevna was an engaging proposition. The only two deterrents to her going into partnership with Magda Nikolaevna were those two unfortunate words that had not lost their sting for her﻿—“governess” and “lapdog.” She told me she might overlook the “governess”: the suggestion had not a shadow of foundation and could be forgiven﻿—at a pinch. But the “lapdog”﻿—never! Henceforth, as in the past, their destiny hung on the mines, and Fanny Ivanovna’s ideas as to their recovery were somewhat mixed. But the Japanese were now in possession of the Province, and if Nikolai Vasilievich got back his mines she said she would be able to return to Germany. She hated Vladivostok. And yet, she told me privately this morning, they had been so long together, had gone through so much misery together, that she doubted if she could ever leave him. And even if the mines materialized, she thought﻿—there was that suspicion in her heart and consequently that look of reassurance in her face, that youthful ease about her manner﻿—that the passion between Nikolai and Zina was wearing off. And﻿—nothing ever happens.﻿ ﻿…
+The house was lit and warm and comfortable. It was the Admiral’s house. But the Admiral was away, and in his absence I had conceived it possible to give a dinner-party. The arrangement of the guests at table had been a delicate but delicious business. I had placed Fanny Ivanovna at the side of Magda Nikolaevna. I had seated Nikolai Vasilievich side by side with Eisenstein. I had sprinkled some of Zina’s sisters amongst the three sisters. And there was Sir Hugo, who talked in French about the Russian situation to Zina’s mother (who feared God, and knew no French); and it was evident, moreover, as he talked that his daily paper was not the *Daily Herald* but rather the *Morning Post*.
+
 ===Chinese===
-昨天我曾在阿留申斯卡亚街（Aleutskaya）遇见他们，他们刚从「金角」饭店回来——如今他们顿顿午饭都在那家饭店用：房间里的炊灶家伙实在不顶事。尼古拉·瓦西里耶维奇身穿胶布雨衣、头戴圆顶礼帽，看上去比两年前显著地见老、见憔悴了。也许，是午后那道刁钻的光线在细察他的五官。芬妮·伊万诺夫娜的脸上带着一种古怪而神秘的蒙娜丽莎式的神情：仿佛她颇知道些内情：仿佛她自有宽心的凭据。她难道没有吗？同玛格达·尼古拉耶夫娜合伙，是一桩诱人的营生。妨碍她同玛格达·尼古拉耶夫娜合伙的，唯有那两个不走运的字眼，它们至今未曾失去蜇人的锋芒——「家庭女教师」和「哈巴狗」。她告诉我，「家庭女教师」那一条她或许可以不计较：这层影射连一星半点儿根据都没有，可以宽恕——勉强些也使得。可是「哈巴狗」——决不！从今往后也和过去一样，他们的命运悬在那几座金矿上，而说起矿产能否失而复得，芬妮·伊万诺夫娜的想法有些杂乱。好在日本人如今据有这个省，倘若尼古拉·瓦西里耶维奇能收回他的矿，她说，她便能够回德国去了。她恨透了符拉迪沃斯托克。然而，她今天早晨私下对我说，他们在一处的日子这么久，一同熬过的苦难这么多，她拿不准自己到底还离不离得开他。而且，纵使金矿果真到了手，她想——她心里正存着那点疑忌，脸上于是有了那副宽慰的神色，举止间于是有了那股年轻的松快——尼古拉和季娜之间的那股热恋，也正在冷却下去。而——什么也不发生。……
+这所房子灯火通明、温暖而舒适。这是海军上将的房子。但海军上将出门去了，趁他不在，我起了个念头，觉得不妨办一场晚宴。安排宾客的席次，是桩精细而妙不可言的差事。我把芬妮·伊万诺夫娜安置在玛格达·尼古拉耶夫娜旁边。我让尼古拉·瓦西里耶维奇同爱森斯坦（Eisenstein）并肩而坐。我又把季娜的几个妹妹穿插在三姐妹中间。还有雨果爵士，他正用法语向季娜的母亲（她敬畏上帝，却一句法语也不懂）大谈俄国的局势；而且，听他一路谈来便可断定，他天天读的报并非《每日先驱报》（*Daily Herald*），而是《晨邮报》。
+
 
 
 ===Original===
-They were both visibly perturbed. Nikolai Vasilievich walked up and down the room, obviously to hide his emotion. The luggage had already been removed to the boat, and the three sisters, dressed for the voyage, had sat down before the final parting. Kniaz read his paper to himself, and we talked inconsequently of anything and everything, and incidentally I learnt that Uncle Kostia, in pursuance of a logical analysis of his position as an author, had arrived at the conclusion that it was futility to get up at all, and of late conformed to his discovery.
+The table was littered with bottles of the very best wine, procured from the Admiral’s private cellar, and the expression of my guests became, as they do become under the influence of wine, more impulsive and less amenable to the control of the will. Their will seemed, as the feast proceeded, to become less and less amenable to the authority of the conscience. Kniaz had been drinking cocktails wholesale. He had never tasted one before, and found that his life had been wasted. “They are exquisite,” he said.
 
-“*And*﻿—” said I significantly.
+“They are,” Sir Hugo said. “They induce one to forget their price.﻿ ﻿… Oh, no, no! I didn’t mean it in that way, Prince. Do have another cocktail.”
+
 ===Chinese===
-他们两位显然都心绪不宁。尼古拉·瓦西里耶维奇在屋里踱来踱去，明摆着是为了掩藏自己的激动。行李已经搬到船上去了，三姐妹换好了远行的装束，在最后的离别之前坐了下来。公爵自顾自读着报纸，我们东拉西扯，什么都聊，顺便我还得知：科斯佳叔叔对他身为作家的处境做了一番逻辑分析，得出结论说，起床本身就是徒劳，近来便恪守这一发现行事。
+桌上横七竖八摆满了顶好的美酒，都是从海军上将的私人酒窖里弄来的；宾客们的神情，也正如人在酒力之下的情形，变得越发冲动，越发不听意志的管束。随着宴席的进行，他们的意志似乎也越来越不服从良心的威权了。公爵在成批成批地灌鸡尾酒。他先前从不曾尝过这一口，一尝之下，只觉此生虚度。「真是精美绝伦。」他说。
 
-「*而*——」我意味深长地说。
+「的确，」雨果爵士说，「它们能叫人忘掉它们的价钱。……哦，不，不！我不是那个意思，公爵。务必再来一杯鸡尾酒。」
+
 
 
 ===Original===
-“Yes﻿ ﻿… yes,” said Nikolai Vasilievich knowingly. “I’m sorry for him.”
+I sat still among my guests, strangely flushed, and the vast sea of Russian life seemed to be closing over me. I saw Fanny Ivanovna talking to Magda Nikolaevna, somewhat timidly perhaps and with undue reserve, but still *talking*! Eisenstein was gleaming with silent satisfaction as he surveyed “the family.” He felt, I think, that he was one of it at last, and now he was all right. Nikolai Vasilievich on more than one occasion addressed Eisenstein as “Moesei Moeseiech” in an amiable if not familiar sotto voce. Zina’s mother spoke very eagerly to Sir Hugo about the persecution of the Russian priesthood by the Bolsheviks, but much of her eloquence was lost upon him. Sir Hugo’s knowledge of her language, in spite of his long residence in Russia, was inexplicably remote. When he was asked if he could talk Russian well, he would say “Moderately.” But, as a matter of fact, his ability to express himself in Russian was, I think, confined to hailing a cab in that language by crying out the word “*Izvozchik*,” and then, seated therein, muttering the word “Poshol!” which he usually mispronounced as “Push off”﻿—both words happily meaning literally the same thing and so adequately similar in sound as to serve his purpose.
 
-Fanny Ivanovna surveyed the three sisters with a doleful look. “*Ach*, Nikolai Vasilievich!” she said. “Look at us! Even our children are leaving us. There will be no one left when they are gone but you and I and Kniaz and the kittens. Sonia, Nina and Vera, the kittens. The real Sonia, Nina and Vera have lost patience with us.”
 ===Chinese===
-「是啊……是啊，」尼古拉·瓦西里耶维奇会意地说。「我替他难过。」
+我端坐在我的一众宾客中间，莫名其妙地面红耳赤，俄国生活那浩瀚的大海仿佛正从我头顶合拢。我看见芬妮·伊万诺夫娜在同玛格达·尼古拉耶夫娜说话——兴许有点羞怯，有点过于矜持，但她毕竟是在*说话*！爱森斯坦一面打量「这一家人」，一面熠熠闪耀着无声的满意。我想他觉得，自己终于成了这家子的一分子，如今一切安然了。尼古拉·瓦西里耶维奇不止一次用一种和气得近乎亲昵的低声，称爱森斯坦作「莫伊谢伊·莫伊谢伊奇」（Moesei Moeseiech）。季娜的母亲满腔热切，向雨果爵士诉说布尔什维克对俄国神职人员的迫害，可她的滔滔雄辩多半付诸东流。雨果爵士对她那门语言的掌握，尽管他在俄国侨居多年，却隔膜得出奇。有人问他俄语说得好不好，他总答「还过得去」。可事实上，依我看，他用俄语表达自己的本事，只限于用这门语言叫马车——喊一声「*伊兹沃兹契克*」（*Izvozchik*）；以及坐进车后咕哝一声「波绍尔！」（Poshol!）——这个词他照例念成「Push off」（走你）——好在两个词的字面意思恰好分毫不差，读音又足够相近，尽够他派用场了。
 
-芬妮·伊万诺夫娜哀愁地打量着三姐妹。「*唉*，尼古拉·瓦西里耶维奇！」她说。「瞧瞧我们！连自己的孩子也要离开我们了。等她们走了，留下的除了你我、公爵和那几只小猫咪，再没有别人了。索妮娅、尼娜和薇拉，小猫咪们。真正的索妮娅、尼娜和薇拉，早已对我们失去耐心了。」
 
 
 ===Original===
-“Don’t, Fanny Ivanovna, don’t,” Vera murmured.
+General Bologoevski, on my left, was holding forth on the situation.
 
-“And we have lived together a long time, through a maze of trouble, yet I think we lived happily﻿—as happily as we could. Why that parting now? Why?﻿ ﻿…”
+“Looks pretty hopeless,” I remarked.
 
-Someone sighed, and Nikolai Vasilievich turned his face away.
 ===Chinese===
-「别说了，芬妮·伊万诺夫娜，别说了，」薇拉低声道。
+博洛戈耶夫斯基将军坐在我左手边，正对局势大发宏论。
 
-「我们在一处过了这么久，历经了重重磨难，可我想我们过得还是快活的——尽我们所能地快活。如今为什么偏要分离呢？为什么？……」
+「看来相当无望。」我评了一句。
 
-不知谁叹了口气，尼古拉·瓦西里耶维奇把脸扭向了一边。
 
 
 ===Original===
-“Now it is October. It will soon be winter and this roof and yard will be deep in snow. Outside it will be cold and dark and wretched, and we shall be short of wood, and there will be another coup d’état. But you and I, Nikolai Vasilievich, you and I will be here﻿ ﻿… going out to lunch at the *Zolotoy Rog* then as ever﻿ ﻿… ever!﻿ ﻿…”
+“Not a bit of it,” rejoined the General.
 
-She sighed deeply. “What shall we do all by ourselves in the winter?”
+“But they are retreating everywhere.”
+
 ===Chinese===
-「眼下是十月。转眼就是冬天，这方屋顶和这方院子就要深深地埋进雪里。外头会又冷、又黑、又凄惨，我们的柴火会短缺，还会再来一场政变。可是你和我，尼古拉·瓦西里耶维奇，你和我还会在这儿……到时候照旧去『金角』吃午饭……照旧！……」
+「一点儿也不。」将军应道。
 
-她深深叹了口气。「到了冬天，光我们两个可怎么过呢？」
+「可他们到处都在撤退呀。」
+
 
 
 ===Original===
-Nikolai Vasilievich, his hands deep in his trouser pockets, stood at the window and did not answer. When he was perturbed, I noticed, he always stood at the window with his hands deep in his trouser pockets, and thought. And I fancied that he must be thinking: Strange were the ways of the world: there! all along he had planned to escape from her﻿—but life has taken its course, and nothing has come of it. And now those others, for whom he had stayed, were going away from him, and he, the would-be deserter, was left all alone with her; and in a thousand and one indefinable ways she has captured him. And when I met his eyes I had a feeling, an unmistakable feeling, that indeed I was right in my surmise.
+“On purpose,” said the General.
+
+“But whatever for?”
+
 ===Chinese===
-尼古拉·瓦西里耶维奇双手深插在裤袋里，站在窗前，没有作答。我注意到，他每逢心绪不宁，总是这样双手深插在裤袋里站在窗前，思索着。而我揣想，他必定是在想：世道的行事真是古怪：瞧吧！他自始至终都在谋划从她身边逃开——可生活按着自己的路子走，到头来一场空。而如今，那些他为之留下的人，倒要从他身边走掉了；他，这个存心开小差的人，倒被孤零零地撇下，同她守在一处；而她又以一千零一种说不清道不明的方式，把他俘获了。而当我的目光遇上他的眼睛，我便有一种感觉，一种错不了的感觉：我这揣想果真正确。
+「那是故意的。」将军说。
+
+「究竟为的什么呢？」
+
 
 
 ===Original===
-Then came that hush, familiar in farewells, that comes in anticipation of the signal. Nikolai Vasilievich pulled out his watch and said, “Well﻿—”
+“Well, there was a conference of generals﻿ ﻿… I presume﻿ ﻿… who have decided it. I think it a good thing myself.”
 
-We rose, and I went out and waited for them in the street.
+“Why?”
+
 ===Chinese===
-接着便来了那种送别时常见的静默，那种预候着号令的静默。尼古拉·瓦西里耶维奇掏出怀表，说道：「唔——」
+「嗯，开过一次将军们的会议……我揣想……是他们议定的。我自己倒觉得这是件好事。」
 
-我们起身；我先行出去，在街上等候他们。
+「为什么？」
+
 
 
 ===Original===
-Then they came out. Fanny Ivanovna, Nikolai Vasilievich and Kniaz stood on the steps and looked at us, as we walked away, turning round again and again as we went. The sharp autumn wind ruffled Nikolai Vasilievich’s scanty hair, and the three of them, as they stood there hatless in the open, looked frail and weak and helplessly exposed to the storms of life. Then Kniaz went back into the house, as if in a hurry to resume an interrupted occupation. We looked round a last time, and turned the corner. The three sisters blew their noses frequently and gulped, and Vera’s eyes were red. And as I went I too was thinking: Strange were the ways of the world: there! I had arrived from the other end of the earth in time to see them off on a two-days’ trip: to assist at an ordinary farewell in this unholy outskirt of the world, when I ought to be swotting hard for my Final Schools! And, by contrast, Oxford seemed a place of *doing things*.
+“Well﻿ ﻿… we’ll entrap them.”
+
+“I am most pessimistic.”
+
 ===Chinese===
-随后他们出来了。芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇和公爵站在台阶上望着我们，我们一路走，一路一回又一回地转身回望。凛冽的秋风撩乱尼古拉·瓦西里耶维奇那头稀疏的头发，他们三个光着头站在露天里，显得单薄、孱弱，毫无遮护地任凭人生的风暴吹打。随后公爵回屋里去了，仿佛急着重操那桩被打断的正经。我们最后回望了一眼，便拐过街角。三姐妹不住地擤鼻涕、噎气，薇拉的眼睛红了。而我一面走，一面也在想：世道的行事真是古怪：瞧吧！我及时地从地球的另一端赶到，送他们上一次两天的旅程：在这世界上不像话的边陬，躬逢一场平平常常的送别，而我本该埋头苦读、迎战毕业大考（Final Schools）才是！两相比较之下，牛津倒俨然成了一个*干实事*的地方。
+「嗯……咱们要诱他们上钩。」
+
+「我是极度悲观的。」
+
 
 
 ===Original===
-Even now that they have gone and the steamer is about to reach the docks of that far eastern Paris, I can see them very vividly before me as they stood on the deck of the *Simbirsk*: three pretty kittens, each lovelier than the other and quite irresistible together. It was long over two hours since we had been told to clear the decks, but the steamer was still there. I stood on the quay with Magda Nikolaevna, who was to follow her three daughters in a day or two by rail, and while she was telling me delightful tales of Nina’s childhood, I looked at Nina leaning with her folded hands upon the rail and her chin upon her folded hands, looking at us with that exquisite, disquieting sidelong look, evidently intent on catching what her mother was telling me about her. I do not remember how long I stood there. There were the “three brothers” to see them off, on the eve of their own departure for Shanghai; then they left: they had to get back to their ship. Time after time I would go up close to the steamer; but I gathered from her look that the effort was superfluous: there was nothing we could talk about. Each time I went back and stood by Magda Nikolaevna and the Olenins and wished to heaven that the steamer would depart. But the steamer, despite all its hooting, seemed intent on remaining. Then, suddenly, I realized that it was indeed impossible to keep on standing there forever. I felt that this was now the end and that now I must make haste to go. I turned to Magda Nikolaevna and the Olenins, and we shook hands; then I approached the boat and waved goodbye to them. Nina stretched her hand down to me without a word; but a handshake would have involved a cold bath!
+“I am perfectly optimistic﻿—quite certain of victory.”
+
+“Why, General?”
+
 ===Chinese===
-直到如今，他们人已经走了，轮船眼看就要驶抵那座远东巴黎的码头，我仍能历历如在眼前地看见他们站在辛比尔斯克号（*Simbirsk*）甲板上的样子：三只漂亮的小猫儿，一只比一只可爱，凑在一处更叫人无法抗拒。人家招呼我们离船，早已过去两个多钟头，轮船却还泊在原地。我同玛格达·尼古拉耶夫娜站在码头上，她过一两天也要乘火车去同她的三个女儿会合；她给我讲着尼娜童年的种种趣事，我望着尼娜交叠着双手倚在栏杆上、下巴搁在交叠的手背上，用那种精妙的、令人心绪不宁的斜睇望着我们，分明一门心思要听清她母亲在对我讲她的什么。我不记得自己在那里站了多久。到场的还有「三兄弟」，他们是来送行的，自己转天也要动身去上海；随后他们走了：他们得回自己的船上去。我一趟又一趟地凑近轮船；可我从她的神色看出，这番殷勤是多余的：我们之间没有什么可谈的。每回我都退回来，站到玛格达·尼古拉耶夫娜和奥列宁一家人身旁，只求老天爷让轮船快些开走。可那轮船尽管汽笛鸣个不停，却好像一门心思要赖着不走。后来我蓦然醒悟，总不能就这样永无止境地站下去。我感到此刻已是尽头，此刻我必须赶紧走。我转向玛格达·尼古拉耶夫娜和奥列宁一家人，我们握了握手；随后我走近船边，向他们挥手作别。尼娜一言不发地把手伸下来给我；可真要握一握手，便免不了洗一回冷水澡！
+「我是十二分乐观——笃信必胜。」
+
+「何以见得，将军？」
+
 
 
 ===Original===
-I went hastily, without looking back. I walked briskly to the *Zolotoy Rog* and lunched lavishly and drank much wine﻿—a luxury in these times!﻿—as if to celebrate the occasion of my soul’s release. I felt as if I was being freed from prison. I sat in the crowded, heated restaurant and watched the life bubbling about me﻿—watched it in excitement, in exultation. But after lunch I thought I wanted to make certain﻿—for real freedom could not come till I was certain﻿—that the steamer had finally departed. Accordingly I strolled down to the wharf of the Volunteer Fleet. As I approached it I perceived the two impassive funnels of the *Simbirsk* still showing from above the godowns. I turned back into town, my mind a rising sea of tribulation. I longed to see the end of it, to know that they had gone. Why this heartrending delay? I paced the streets of Vladivostok, seething with emotion. I must have looked odd that afternoon, for strangers turned round in the streets to look at me as I passed. I walked on and on, increasing my pace as I did so. An hour later, or thereabouts, I made my way back to the wharf. The steamer was still there. I turned back into town. I could scarcely endure the torture of the suspense. I walked the length of the Svetlanskaya, and then switched off until I reached the racecourse. I turned into the wood. I climbed the hills.
+“Denikin.”
+
+“He is advancing very slowly.”
+
 ===Chinese===
-我匆匆地走了，没有回头。我步履轻快地走到「金角」，阔气地用了午饭，喝了许多酒——在此时此世可是件奢侈品！——仿佛是在庆贺我的灵魂获释之喜。我觉得自己仿佛正被人从监狱里放出来。我坐在那家拥挤而暖烘烘的饭店里，望着在我四周咕嘟冒泡的生活——怀着激动、怀着狂喜望着它。可午饭过后，我想我还得把一件事弄确实——因为不弄确实，真正的自由便无从到来——那便是轮船到底终究开了没有。于是我信步踱到义勇舰队的码头。走近时，我瞥见辛比尔斯克号那两根无动于衷的烟囱，还从货栈顶上露出来。我折回城里，心里成了一片愁浪渐涨的海。我渴盼这事有个了结，能确知他们已经走了。为什么要有这撕心的耽搁？我在符拉迪沃斯托克的街上踱来踱去，五内如沸。那天下午我的模样想必有些古怪，因为我一路走过，陌生人都在街上回头看我。我走个不停，越走越快。约莫一个钟头之后，我又走回码头。轮船还在那儿。我又折回城里。这悬心的煎熬几乎叫我受不住了。我从头到尾走完整条斯维特兰斯卡亚街（Svetlanskaya），随后拐上岔路，一直走到跑马场。我走进树林。我爬上山冈。
+「邓尼金（Denikin）。」
+
+「他推进得非常缓慢。」
+
 
 
 ===Original===
-Then, late in the afternoon, before twilight had set in, I made my way back to the wharf. My heart sick with palpitation, I looked over the godowns of the Volunteer Fleet. The steamer had departed. I went past innumerable barrels piled together, steam-heating pipes and wire rusting in the open, machinery dumped on the quay, and bales of cotton rotting in the dockyard, until finally I stood on the very spot where I had parted with them. The space at the quay where the *Simbirsk* had been showed empty; dull, dirty water heaved at my feet and a cork from a bottle and some bits of wood heaved upon it. I looked out upon the sea for a sign of the steamer. It had completely vanished. I peered at the horizon to see if I could spot the smoke from its two funnels. But there was none.
+“Ah, but he is about to enter Great Russian territory.”
+
+“Well, what’s there in that?”
+
 ===Chinese===
-随后，傍晚时分，暮色未降，我又回到了码头。我心悸得发慌，越过义勇舰队的货栈望去。轮船已经开了。我走过无数堆叠在一处的桶、露天锈蚀的暖气管和铁丝、撂在码头上的机器、烂在船坞里的棉花包，终于站到了我同他们分手的那个地方。码头上辛比尔斯克号先前所占的那片水面空了出来；黯淡污浊的水在我脚下涌动，一只瓶塞和几片碎木在水上颠簸。我朝海面望去，寻觅轮船的踪迹。它已消失得无影无踪。我凝望天际，看还能不能望见它那两根烟囱吐出的烟。可是没有。
+「啊，可他就要开进大俄罗斯人的地界（Great Russian territory）了。」
+
+「唔，那有什么要紧？」
+
+
+
+===Original===
+“Why,” he explained, “the Great Russians are the only real decent Russians. I am a Great Russian myself.”
+
+I nodded with significance, as if to indicate that this made all the difference in the situation.
+
+===Chinese===
+「喏，」他解释道，「大俄罗斯人才是唯一真正体面的俄国人。我自己就是个大俄罗斯人。」
+
+我意味深长地点了点头，仿佛示意：有这一层，局势便全然改观了。
+
+
+
+===Original===
+Then, once again, Fanny Ivanovna sat silent. Perhaps she thought of her position, insecure and unconventional, disused, no longer wanted; and of her instincts so discordant with her life, her instincts that had always been on the side of respectability, the purity of home life, the sanctity of marriage, and the very things, in fact, that had always been denied her: so much so that in her unstable, questionable position she had yet been stringently insistent on this aspect of their life, and always in her heart was reminded that she had no title to enforce that law, no claim, beyond a doleful craving for the decencies of usage and convention. Perhaps the presence of Nikolai Vasilievich’s two other wives had served to remind her of the painful irony of her life; perhaps the wine affected her with melancholy as it had affected me. Perhaps she pondered on her broken life, her sacrifices that had gone unnoticed; or pictured to herself her eventual return to Germany, the cruel astonishment of those for whom she too had sacrificed her life. And it may have occurred to her, as a belated afterthought in life, that possibly she had been “sat upon” too often and too much.
+
+===Chinese===
+这时，芬妮·伊万诺夫娜又默然独坐了。她兴许在想自己的处境——飘摇无定，名分不正，闲置一旁，再无人需要；想她的种种天性同她的生活何其相悖——那些天性向来站在体面一边，站在家庭生活的纯洁、婚姻的神圣一边，说穿了，恰恰站在那些始终不肯给她的事物一边：以至于身处这摇摇欲坠、惹人非议的地位，她偏要在这件事上对他们俩的生活严加坚持，而心里又总被提醒着：她无权强制推行那条法则，毫无凭据，只有一腔对习俗常规之体面的凄然渴求。兴许是尼古拉·瓦西里耶维奇另外两位太太在场，让她想起自己一生那痛楚的反讽；兴许是酒，像熏染我一样，也把忧郁熏染给了她。她兴许在思量自己破碎的一生、那些无人垂顾的牺牲；或者在心里描画她终将归返德国，描画那些她也为之牺牲了一生的人将露出何等残酷的惊愕。而且她兴许还想到——当作人生里一笔迟来的补笔——自己被人「踩在脚下」，未免太频、太狠了。
+
+
+
+===Original===
+But no; it was not quite that. There was something fatalistic, and yet almost defiant, in her look. A blend of optimistic resignation. What was it? What was she discovering? Why that smile? It was as though in desperation she had given him full rein and found, to her amazement, that he did not seem to pull as hard as when she held him tight.
+
+===Chinese===
+可是不对；又不尽然。她的神情里有一种宿命的东西，却又近乎倔强。一份乐观的听天由命。那是什么？她在发现什么？为什么那样微笑？仿佛她在绝望之余索性撒开缰绳由他去，却讶然发觉：比起她紧紧勒住他的时候，他拉拽得似乎倒不那样吃力了。
+
+
+
+===Original===
+I perceived that my dinner-party promised well. I caught Fanny Ivanovna’s eye and raised my glass; and instantly I had her glass refilled. My head began to swim. I discovered an agreeable warmth in my body, and the expression that had come on my face seemed to be getting out of my control. “Fanny Ivanovna,” I cried, “never mind my expression: I know it is stupid. It has come on of its own accord, and I cannot quite remove it, though I feel that a smile may develop of itself at any moment.”
+
+===Chinese===
+我看出，我的晚宴兆头甚好。我接住芬妮·伊万诺夫娜的目光，举杯一扬；转瞬之间，她的杯子便又斟满了。我的脑袋开始发晕。我发觉体内升起一股受用的暖意，而浮上我脸的那副神情，似乎正渐渐脱出我的掌控。「芬妮·伊万诺夫娜，」我喊道，「别在意我的表情：我知道它蠢。它是自己跑上来的，我也去它不掉，虽说我觉得一个微笑随时会自行长出来。」
+
+
+
+===Original===
+“Look,” Nina said to Sonia, “how awfully funnily his face changes from smile to seriousness. Look!”
+
+I smiled a drunken smile.
+
+“Look: there again!”
+
+===Chinese===
+「瞧，」尼娜对索妮娅说，「他的脸从笑变到正经，变得多滑稽呀。瞧！」
+
+我绽出一个醉醺醺的微笑。
+
+「瞧：又来了！」
+
+
+
+===Original===
+I should have explained here that I had a passion for that white and pasty substance that Russians eat at Easter﻿—*paskha*, and when I was in Russia I made it my habit to eat it in and out of season. I had a pyramid of considerable dimensions locked up in the safe.﻿ ﻿… And now, at the close of dinner, the secret was betrayed. A dash was made for it. The guests armed themselves with knives, forks, and spoons and dug into the substance and cleared it away in less than twenty minutes. They then lay moaning and suffering not a little from its effect on their abounding stomachs.
+
+===Chinese===
+这里我本该交代一句：我对俄国人复活节吃的那种白腻腻、软塌塌的东西——帕斯哈（*paskha*）——怀有一腔痴情；在俄国的时候，我不分节令，惯常常年吃它。我藏着一座规模可观的帕斯哈金字塔，锁在保险柜里。……而此刻，宴席方阑，秘密败露了。众人朝它一拥而上。宾客们操起刀、叉、汤勺，朝那团东西里又挖又刨，不到二十分钟便扫荡一空。随后他们一个个横躺着呻吟，那东西在他们滚圆的肚子里作威作福，害他们着实吃了不少苦头。
+
+
+
+===Original===
+We were jolly, exuberant, self-centred and sentimental. I felt distinctly pleased with myself. I knew not why; that is the secret of good wine. Some people laughed, others after the manner of the Slav were fain to weep; and outside there raged the snowstorm of a Siberian winter night.
+
+===Chinese===
+我们快活、奔放、自我中心而又多愁善感。我心里分明相当得意。不知为何；这正是好酒的秘诀。有的人笑，有的人按斯拉夫人的脾性直想哭；而外面，西伯利亚冬夜的暴风雪正肆虐狂吼。
+
+
+
+===Original===
+Fanny Ivanovna, Magda Nikolaevna, Čečedek, Eisenstein, Nikolai Vasilievich, reclined on sofas and armchairs, smoked and sipped liqueurs; and Sonia, Nina, Vera, Zina and her sisters and Baron Wunderhausen made a noise in the adjoining rooms and did wild things with the furniture.
+
+===Chinese===
+芬妮·伊万诺夫娜、玛格达·尼古拉耶夫娜、塞塞德克（Čečedek）、爱森斯坦、尼古拉·瓦西里耶维奇，歪在沙发和扶手椅里，抽烟啜饮着利口酒；索妮娅、尼娜、薇拉、季娜和她的妹妹们，还有温德豪森男爵，则在隔壁房间里喧闹不休，拿家具大肆撒野。
+
+
+
+===Original===
+Uncle Kostia stood on the hearthrug, dazed and very red in the face, and held forth at great length: his Russian soul a reservoir of overflowing feeling. “I feel positively strange,” he said. “I swear I never felt like this before. I nodded, do you know, to some point in an argument with which at the time I happened to agree, and to my great embarrassment I somehow kept on nodding quite in spite of myself, and keep on nodding﻿—do you see me, Fanny Ivanovna?﻿—though the portion of the argument with which I had expressed agreement long died in oblivion. I know it is the wine. It is good wine, and﻿—to make a long story short﻿—I am drunk. But I don’t care. This is an exceptional night. It is a memorable night. Fanny Ivanovna and Nikolai Vasilievich and Magda Nikolaevna, Moesei Moeseiech, Zina, Sonia, Nina, Vera, Kniaz: I swear I never felt so near to you as I do feel tonight. I feel beastly sentimental. I feel that I could howl aloud. I feel that presently I will go round and kiss each one of you in turn. Look into your own hearts. What is the use of pretending? We are all one family and Nikolai Vasilievich, our dearly beloved, much-respected Nikolai Vasilievich, is our parent and guardian. He stood by us well in our hour of need. His task has been an uphill task; but has he complained of us? Not once. He has borne the burden of many families without a sigh of protest. Speaking for myself, we men of letters have to lean for our support on stalwart men like Nikolai Vasilievich, and it is indeed largely on their generous help that art and literature must depend. As you know, we men of letters are no business men, but if as a writer and a student of life and human nature I may presume to give advice: don’t lose courage, Nikolai Vasilievich. Remember, we are all behind you; we shall follow you, if need be, to the end of the earth. Courage, Nikolai Vasilievich! Keep hard at it! Keep hard at it!”
+
+===Chinese===
+科斯佳叔叔站在炉前地毯上，晕晕乎乎，满面通红，发表着长篇大论：他的俄罗斯灵魂，是一座感情四溢的蓄水池。「我实在觉得古怪，」他说，「我发誓从来没有过这样的感觉。你知道吗，方才争论到某一点，我当时碰巧赞同，便点了点头；谁知叫我大为狼狈的是，我竟不由自主地一直点、一直点——您瞧见我了吗，芬妮·伊万诺夫娜？——尽管我表示过赞同的那一段议论，早已葬入遗忘，死得透透的了。我知道这是酒的缘故。这是好酒，而且——长话短说——我醉了。可我不在乎。今晚是个不寻常的夜晚。是个值得纪念的夜晚。芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇、玛格达·尼古拉耶夫娜、莫伊谢伊·莫伊谢伊奇、季娜、索妮娅、尼娜、薇拉、公爵：我发誓，我从来没有像今晚这样觉得同你们如此亲近。我觉得感伤得要命。我觉得我能放声嚎出来。我觉得我马上就要挨个儿走过去，把你们每一位挨个儿亲吻一遍。瞧瞧你们自己的心吧。还装蒜作甚？我们都是一家人，而尼古拉·瓦西里耶维奇，我们亲爱的、深深敬重的尼古拉·瓦西里耶维奇，就是我们的家长兼监护人。在我们困厄的时辰，他好好地撑持了我们。他的差事一直是桩爬坡的差事；可他抱怨过我们吗？一次也没有。他肩负着许多家庭的重担，连一声叹气式的抗议都没有过。替我自己说一句：我们文人，全得倚靠尼古拉·瓦西里耶维奇这般壮实的汉子作支柱，而艺术与文学之所以得以为继，也确实大有赖于他们慷慨的扶助。诸位知道，我们文人不是生意人；可是，倘若容我以一个作家、一个人生与人性研究者的身份妄进一言：别灰心，尼古拉·瓦西里耶维奇。记住，我们全在您身后；倘有必要，我们跟着您走到天涯海角。拿出勇气来，尼古拉·瓦西里耶维奇！加油干！加油干！」
+
+
+
+===Original===
+We became agitated. We all spoke at once, perhaps for no other reason than that we had been deprived of speaking for so long. And then, suddenly, we subsided, for on the floor above us, occupied by a Russian family, someone was playing the piano. It was Chopin. We listened to the music and grew still, and our souls were all music as though he had touched their strings. And the house seemed charmed, and the gruff Siberian night looked in through the window and listened in silence.﻿ ﻿… For his is the grace and sweet melancholy of romance, and his the laughter of silver trumpets, and tears as bright as the dew at dawn. His sorrows are no graver than the sorrow of the gold-red sunset, and his sobs are the sobs of the sea, the echo of the waves weeping on the rocks. And it has all been to him a dream in music, and when we hear it we dream with him.﻿ ﻿…
+
+===Chinese===
+我们激动起来。大家七嘴八舌一齐开腔，兴许不为别的，只因为我们被剥夺了说话的权利太久太久。忽然间，我们又归于沉寂：就在我们头顶上那一层——住着一户俄国人家——有人在弹钢琴。是肖邦（Chopin）。我们听着乐声，渐渐凝定，我们的灵魂整个化作了音乐，仿佛他拨动了灵魂的琴弦。整座房子像被施了魔法，粗声粗气的西伯利亚冬夜从窗口探望进来，默然倾听。……因为属于他的，是罗曼斯的典雅与甜美的忧郁；属于他的，是银号角的欢笑，是亮如黎明朝露的泪。他的哀愁，不比金红落日的哀愁更沉重；他的啜泣，是大海的啜泣，是波涛在礁石上哭泣的回声。这一切于他向来是一场音乐织成的梦，而我们听见时，便同他一道入梦。……
+
+
+
+===Original===
+“And Fanny Ivanovna,” said Nikolai Vasilievich, “is now a widow!”
+
+A thought flashed across my brain. “Fanny Ivanovna,” I cried, “I had meant to ask you what was that funeral procession you all followed yesterday?”
+
+===Chinese===
+「而芬妮·伊万诺夫娜，」尼古拉·瓦西里耶维奇说，「如今是寡妇了！」
+
+一个念头闪过我的脑际。「芬妮·伊万诺夫娜，」我喊道，「我本想问您，昨天你们大家跟着送葬的那支队伍，送的是哪一位？」
+
+
+
+===Original===
+“My husband’s,” she said, and I was struck unpleasantly by her tone of mirth and triumph.
+
+“Eberheim?”
+
+===Chinese===
+「我丈夫的。」她说。她那欢欣而得意的口吻，叫我很不受用。
+
+「埃伯海姆？」
+
+
+
+===Original===
+“Yes,” smiled Nikolai Vasilievich; “she is a widow now. A *merry widow*!” And Fanny Ivanovna laughed in a loud and jarring manner. It seemed odd why I had not guessed so obvious a candidate when I had seen the funeral procession pass by my window, and had supposed that the corpse had been some victim of the Gaida outbreak. We all felt that it was the best thing for the man, and nothing more was said on the subject. Eisenstein, in an impossible condition, sang sentimental gipsy songs to his own accompaniment on the piano, and his voice was such that the cat hid itself in the house and could not be found for three days afterwards; and Nikolai Vasilievich was assisting him in a rather timid staccato baritone. Sonia, Nina, Vera, Zina and her sisters, Baron Wunderhausen and I were jazzing in the adjoining room. Fanny Ivanovna and Magda Nikolaevna, seated side by side on the sofa, were discussing, somewhat timidly it seemed, Magda Nikolaevna’s proposal that they should start a millinery establishment together, procuring fashionable “Parisian” hats from Peking and Shanghai and selling them at great profit in Vladivostok; and Zina’s father was sleeping, mouth wide open, in his chair.
+
+===Chinese===
+「是啊，」尼古拉·瓦西里耶维奇笑着说；「她如今是寡妇了。一位*风流寡妇*！」芬妮·伊万诺夫娜放声大笑，笑声聒耳刺人。我先前望着送葬队伍打我窗前经过，竟没猜中这样显而易见的人选，还只道那具尸首是盖达暴动（Gaida outbreak）中丧命的什么人，如今想来，未免可怪。我们都觉得，这样了结对那人倒是再好不过，这个话题也就不再提起了。爱森斯坦醉得不成体统，自弹自唱起伤感的吉卜赛歌谣，他那副嗓子实在了得——家里的猫吓得躲了起来，事后三天都没能寻见；尼古拉·瓦西里耶维奇则以一种颇为羞怯的断音男中音从旁帮腔。索妮娅、尼娜、薇拉、季娜和她的妹妹们、温德豪森男爵和我，在隔壁房间里跳爵士舞。芬妮·伊万诺夫娜与玛格达·尼古拉耶夫娜并肩坐在沙发上，似乎带着几分羞怯，商谈着玛格达·尼古拉耶夫娜的提议：两人合开一家女帽铺子，从北京和上海采办时髦的「巴黎」式帽子，运到符拉迪沃斯托克（Vladivostok）高价出售，大获其利；季娜的父亲则张大了嘴，睡在他的椅子里。
+
+### IX / 九
+
+===Original===
+She was going along quickly, wrapped in the familiar fur; and it was snowing merrily.
+
+“Nina!”
+
+===Chinese===
+她裹着那件熟悉的皮衣，走得很快；雪下得正欢。
+
+「尼娜（Nina）！」
+
+===Original===
+She turned round and stopped, smiling. And the bright white winter day seemed to be smiling with her. It was the day of the Social Revolutionary coup d’état. Early in the morning troops of revolutionary partisans had occupied the city peacefully and taken possession of the public buildings, to wild cheering from the local crowds. The Russian national flag had been hauled down and a red one hoisted in its stead. Processions had appeared with revolutionary banners, and the town was decorated in red. “Have you heard the news?” she said. “Pàvel Pàvlovich, the Baron, has fled to Japan overnight, without telling us a word.”
+
+“Of course, he was in danger of being arrested by the Reds,” I said. “But I suppose he’ll come back some day.”
+
+===Chinese===
+她回过头，站住，微笑着。明朗的白色冬日仿佛也跟着她一同微笑。这一天是社会革命党（Social Revolutionary）政变的日子。一清早，成队的革命游击队员和平地占领了全城，接管了公共建筑物，当地的人群向他们狂热欢呼。俄国国旗降了下来，升上去一面红旗取而代之。打着革命旗帜的游行队伍出现了，全城装点着一片红。「你听说消息了吗？」她说。「帕维尔·帕夫洛维奇（Pàvel Pàvlovich）——就是那位男爵——连夜逃到日本去了，一个字也没告诉我们。」
+
+「他当然有被红军逮捕的危险，」我说。「不过我想，他总有一天会回来的。」
+
+===Original===
+She shook her head. “I don’t think so.”
+
+“What does Sonia think?”
+
+===Chinese===
+她摇了摇头。「我看不会。」
+
+「索妮娅（Sonia）怎么想？」
+
+===Original===
+“She’s glad.”
+
+“*Glad?*”
+
+===Chinese===
+「她高兴着呢。」
+
+「*高兴*？」
+
+===Original===
+“Yes. She was going to leave him herself﻿ ﻿… to marry Holdcroft. But now.﻿ ﻿…”
+
+“Now what?”
+
+===Chinese===
+「是啊。她自己本来就打算离开他……好去嫁霍尔德克罗夫特（Holdcroft）。可是现在。……」
+
+「现在怎么样？」
+
+===Original===
+“But now *he’s* left her.”
+
+“Well, all the better, then. Saves trouble.”
+
+“It’s﻿ ﻿… humiliating.”
+
+===Chinese===
+「可是现在是*他*离开了她。」
+
+「唉，那倒更好。省了麻烦。」
+
+「这……丢人。」
+
+===Original===
+We went on together and, nearing home, we cut through masses of new snow. It was one o’clock. The sun shone yellow. She put her hand into my coat pocket. Tender flecks, falling from the sky, would linger on her brows and lashes. We fumbled and wrangled in the snow; and, with that birdlike look of hers, she said, “Today﻿ ﻿… I like you.”
+
+===Chinese===
+我们一同往前走，快到家时，从一堆堆新雪中间穿过去。一点钟了。太阳黄澄澄地照着。她把手伸进我的大衣口袋。轻柔的雪片从天上落下来，赖在她的眉毛和睫毛上不肯走。我们在雪地里跌跌撞撞、推推搡搡；随后，她带着那种小鸟似的眼神说：「今天……我喜欢你。」
+
+===Original===
+At the American Headquarters dance last night she had been strangely, inexplicably hostile; and Fanny Ivanovna had made it worse by exhorting her to dance with me against her will. And, of course, there were Ward and White and Holdcroft. I remember sitting there that night with a sense of injury. What was the matter? Had I usurped too many of her dances? I felt as a man might feel who in a moment of particular goodwill towards mankind discovers that his watch has been pickpocketed. I said nothing, but strove to put it all into my look. She came up to me, rapturous, delicious. There was about her that night a disquieting, elusive charm. “I told you that I love you. What else do you want?” She said it with just that torturing proportion of smile and earnestness that you could not tell how it was meant: and very likely that was just how it was meant. I remember I ransacked my soul for something stinging. “You can’t love,” I said. “You’re not a woman; you’re a fish.” It is unfair to analyse love-reasoning unless in a similar emotional temperature. The dance over, our coats on, we sat and waited for the car, Nina looking rather sulky.﻿ ﻿… And today what a change the sunshine has wrought!
+
+===Chinese===
+昨晚在美军司令部的舞会上，她莫名其妙地、说不清道不明地满怀敌意；芬妮·伊万诺夫娜（Fanny Ivanovna）还苦苦劝她违着本心跟我跳舞，把事情弄得更糟。当然，还有沃德（Ward）、怀特（White）和霍尔德克罗夫特。我记得那天夜里我怀着满腹委屈坐在那儿。这是怎么回事？是我把她的舞霸占得太多了吗？我的感觉，就像一个人正对人类怀着一片特别的好意，却发现怀表叫人扒走了。我什么也没说，只极力把这一切都放进我的眼神里。她向我走来，如痴如醉，甜美可人。那天晚上，她身上有一种令人心神不宁、捉摸不定的魅力。「我告诉过你我爱你。你还想要什么？」她说这话时，笑意与正经配得恰是那么折磨人，叫你说不清这话是什么意思：而很可能，人家要的正是叫你说不清。我记得我在自己的灵魂里翻箱倒柜，想找一句扎人的话。「你不会爱，」我说。「你不是女人；你是条鱼。」不处在同样的感情温度里，就去分析恋爱的推理，未免有失公道。舞跳完了，大衣穿上了，我们坐着等汽车，尼娜显得相当愠恼。……而今天，阳光带来了多大的变化啊！
+
+===Original===
+We reached their house. “Come in,” she said.
+
+“No.”
+
+===Chinese===
+我们到了她们家。「进来呀。」她说。
+
+「不。」
+
+===Original===
+She went in, took off her coat, and while I lingered, came back and stood on the steps.
+
+“You’ll catch cold like that.”
+
+===Chinese===
+她进去了，脱下大衣；趁我还磨蹭着没走，她又出来站在台阶上。
+
+「你这样会着凉的。」
+
+===Original===
+She shook her head.
+
+“I wish,” said I, “that women would propose to men.﻿ ﻿… I should love to say, ‘Oh, why can’t we remain just friends?’ ”
+
+===Chinese===
+她摇了摇头。
+
+「我倒希望，」我说，「是女人向男人求婚。……那我就爱说一句：『哦，咱们为什么不能只做朋友呢？』」
+
+===Original===
+She looked at me. “You would say it to *me*?”
+
+“Jokingly, of course.”
+
+===Chinese===
+她看着我。「你会对*我*说这话？」
+
+「当然，是开玩笑。」
+
+===Original===
+“I shan’t propose then.”
+
+“And if I said it seriously, would you propose then?”
+
+===Chinese===
+「那我就不求了。」
+
+「要是我认真说呢，那你就求吗？」
+
+===Original===
+“Yes,” she laughed.
+
+“Aren’t we supposed to be engaged, though?”
+
+===Chinese===
+「会的。」她笑了。
+
+「不过话说回来，咱们不是算订了婚的吗？」
+
+===Original===
+“Are we?”
+
+“I think so.”
+
+===Chinese===
+「算吗？」
+
+「我看算。」
+
+===Original===
+“We’ll marry but divorce at once,” she said, “and live separately, and meet only once a year.”
+
+===Chinese===
+「咱们结了婚马上离婚，」她说，「然后各住各的，一年只见一次面。」
+
+===Original===
+And then the door opened and Nikolai Vasilievich said somewhat angrily to me: “Either come inside, or go. She’ll catch cold standing here with nothing on.” And as he vanished he rather slammed the door.
+
+===Chinese===
+正在这时，门开了，尼古拉·瓦西里耶维奇（Nikolai Vasilievich）有点气冲冲地对我说：「要么进来，要么走开。她什么也不穿站在这儿，要着凉的。」他身影刚一消失，门就砰的一声狠狠摔上了。
+
+===Original===
+“Go in, Nina, or he’ll be angry.”
+
+“Take no notice of him. None of us take any notice of him. That’s why he is angry.”
+
+===Chinese===
+「进去吧，尼娜，不然他要生气了。」
+
+「别理他。我们谁都不理他。所以他才生气。」
+
+===Original===
+“Then I’ll go in,” I said. And we both went in, and heard Fanny Ivanovna saying: “Believe me, Sonia, it’s all for the best. If you like, send him a postcard with ‘Good riddance’ on it. That’s all you need say.” And as I listened, it transpired further﻿—for misfortunes never come alone﻿—that Baron Wunderhausen was not a baron, and not even Wunderhausen.
+
+===Chinese===
+「那我就进去。」我说。我们两人进了屋，听见芬妮·伊万诺夫娜正在说：「相信我，索妮娅，这样反倒最好。你要是乐意，就给他寄张明信片，写上『走了才干净』。你要说的就这么多。」我再听下去，又听出一层——祸事从来不单行——温德豪森男爵（Baron Wunderhausen）根本不是男爵，甚至连温德豪森都不是。
+
+===Original===
+Sonia was downcast. “What the devil does it matter, anyhow,” argued Nikolai Vasilievich, “above all now that he is gone, whether he is a baron or no baron, Wunderhausen or no Wunderhausen?” But Sonia would not hear of it. That he should have left without telling her a word! That he should have lied to her all these years! Also she had always scoffed at him for his title, thought it ridiculous, almost a deliberate affectation. But now that the truth had been revealed to her and she knew that he had never had a title, she felt that she had been insulted rudely, married under false pretences. Well, she would insist on a divorce; she would take good care that she was the first in the field to insist on it. Holdcroft was extraordinarily attractive. He seemed rather keen on Vera, though. But how beautifully he danced.
+
+===Chinese===
+索妮娅垂头丧气。「这到底有什么了不得的，」尼古拉·瓦西里耶维奇争辩道，「何况他人已经走了，是男爵也罢、不是男爵也罢，是温德豪森也罢、不是温德豪森也罢，有什么要紧？」可索妮娅根本听不进去。他居然一个字不跟她说就走掉了！他居然这些年一直在骗她！再说，她原先还一直因为他那头衔讥笑他，觉得那头衔可笑得很，简直是一种存心装出来的派头。可如今真相大白，她知道他压根儿就不曾有过什么头衔，她只觉得自己受了粗暴的侮辱，是让人蒙骗着嫁了人。好，她非坚持离婚不可；她还要格外留神，务必自己抢在头里把这离婚提出来。霍尔德克罗夫特有说不出的魅力。不过，他好像对薇拉（Vera）挺上心。可他舞跳得多漂亮啊。
+
+===Original===
+And just that moment the gramophone, which Vera was fiddling with, broke loose into an intoxicating one-step. Nina, standing by it, echoed at the end of each refrain﻿—“My‑y‑y *cell*‑ar!” as the music galloped into syncopation.
+
+===Chinese===
+正在这个当口，薇拉摆弄着的那架留声机猛地撒开欢，奏出一支叫人陶醉的一步舞曲（one-step）。尼娜站在旁边，每逢叠句到尾便跟上一声——「我——呀——呀——*地*——窖！」——这时音乐正撒开蹄子奔进切分节奏里去。
+
+===Original===
+“Whose is the gramophone?”
+
+It was Olya Olenin’s, the timid “football” little niece of Uncle Kostia.
+
+===Chinese===
+「这留声机是谁的？」
+
+是奥莉娅·奥列宁（Olya Olenin）的，就是科斯佳叔叔（Uncle Kostia）那个怯生生的「足球」小侄女。
+
+===Original===
+“There they are!” cried Sonia. Three U.S. naval uniforms appeared in the window.
+
+“If only we had more room here,” sighed Fanny Ivanovna. But how scrupulously clean she kept the little that there was of it.
+
+===Chinese===
+「他们来啦！」索妮娅喊道。窗口冒出三套美国海军制服。
+
+「这儿地方再宽绰些就好了。」芬妮·伊万诺夫娜叹道。可就这么一点点地方，她却收拾得一尘不染、无可挑剔。
+
+===Original===
+“*I*’m forever *blow*‑ing bub‑*bles*,” hissed the gramophone.﻿ ﻿…
+
+===Chinese===
+「*我*永——远在*吹*泡——*泡*，」留声机嘶嘶地唱。……
+
+===Original===
+“*Fu*﻿—fu fu fu *fu*﻿—fu fu﻿—” whistled Nikolai Vasilievich. And, forgetful of her prodigal baronial spouse, Sonia dodged the chairs and sofa in the embrace of Holdcroft, while Kniaz sat in his corner seat, a little in the way, and read his paper and sucked sweets.
+
+===Chinese===
+「*夫*——夫夫夫*夫*——夫夫——」尼古拉·瓦西里耶维奇吹着口哨。索妮娅全然忘掉了她那位挥霍无度的男爵夫君，偎在霍尔德克罗夫特怀里绕着椅子沙发躲闪腾挪；公爵（Kniaz）坐在他那个角落座位上——多少有点碍事——看他的报，嘬他的糖。
+
+===Original===
+“You want to go?” Fanny Ivanovna looked at Nikolai Vasilievich with a solicitude that suggested a desire to anticipate his wishes. “All right. We’ll have our tea now. Sonia! Nina! Vera! Tea.”
+
+“There’s no hurry,” he calmed her.
+
+===Chinese===
+「你想出去？」芬妮·伊万诺夫娜望着尼古拉·瓦西里耶维奇，那份关切里透着一股想抢先把他的心愿料到、替他办到的意思。「好吧。咱们这就喝茶。索妮娅！尼娜！薇拉！上茶。」
+
+「不用急。」他安抚她道。
+
+===Original===
+During tea he was hilarious. He had been out in the streets and mixed with the crowds. What hilarious, happy crowds! The change had come about at last. Something would happen *now*. He said he thought it would be a few days only till the thing was finally settled. He meant to go and see some of the new ministers. A quite decent Government, it seemed; and what good order, all things considering. The Social-Revolutionaries had a double platform; they appealed to those who had no use for international militarism on revolutionary grounds, and to those who had no use for revolution on national grounds. And Nikolai Vasilievich thought that such broad-minded, reasonable people could not fail to see his point as regards the goldmines. I sat listening to him and in my influx of sudden happiness eating more than I really wanted to; for I felt she was *à moi* once more.
+
+===Chinese===
+喝茶的时候，他兴致极高。他上街去过了，跟人群混在一处。多么欢畅、多么快活的人群啊！变局总算来了。*如今*就要出事了。他说，他看只消几天功夫，事情就会彻底见分晓。他打算去拜见几位新部长。这届政府瞧着相当像样；通盘算来，秩序也实在不错。社会革命党人持的是双重纲领：一面以革命的理由去笼络那些不要国际军国主义的人，一面以民族的理由去笼络那些不要革命的人。而尼古拉·瓦西里耶维奇认为，这样胸怀宽大、通情达理的人，不可能看不出他在金矿问题上的道理。我坐着听他讲，一阵突如其来的幸福涌上来，吃得超过了本想吃的分量；因为我觉得她又*属于我*（à moi）了。
+
+===Original===
+He went out at last, and Fanny Ivanovna shut the door behind him. She looked at me, smiled, and then heaved a little sigh. “I let him do as he pleases,” she said. “Perhaps it’s better so. We’ll see.﻿ ﻿…”
+
+===Chinese===
+他终于出去了，芬妮·伊万诺夫娜在他身后把门关上。她望望我，微微一笑，随后轻轻叹了口气。「我随他去，」她说，「也许这样更好。走着瞧吧。……」
+
+===Original===
+As it darkened we took Olya home, and trailing our feet in the deep snow, carried the uncomfortably heavy gramophone, and marched in various formations, halted, marched again, and then, towards the climax, carried Nina in a burial procession. At the Olenins we danced again, I claiming Nina and the three American boys having to put up with what was “second best.” Madame Olenin, a suckling in a jumper at her breast, stood in the doorway and watched. A ten-years-old military cadet had followed her into the room and also stood in the doorway, in a civilian overcoat, and gaped at us. “Our Peter,” said she, “is a loyal little monarchist and refuses to take off his shoulder-straps in spite of the Red coup d’état.” The maternal hand stroked the offspring’s hair in a tender gesture. “But I made him put on this civilian overcoat on top. It isn’t safe, you know.”
+
+===Chinese===
+天擦黑的时候，我们送奥莉娅回家，脚在深雪里拖沓着，抬着那架沉得难受的留声机，一会儿排成这种队形、一会儿立定、一会儿又开步走，末了到了高潮处，还抬着尼娜走了一程出殡的行列。到了奥列宁家我们又跳起舞来，我独占了尼娜，三个美国小伙子只好领受「二流」的份儿。奥列宁夫人（Madame Olenin）怀里抱着个穿毛衫的奶娃娃，站在门口望着。一个十岁的士官生跟着她进了屋，也站在门口，身上罩一件平民大衣，张着嘴呆望我们。「咱们的彼得（Peter），」她说，「是个忠诚的小君主主义者，尽管发生了红色政变，也死活不肯摘下他的肩章。」做母亲的手温存地抚着孩子的头发。「不过我让他外头罩上这件平民大衣。您知道，这可不安全。」
+
+===Original===
+I came up and cuddled little Fanny in a rather inefficient fashion and lavished unmitigated praise, as is the classic way when talking to a mother of her babe. And then little Fanny, as is the classic way with babies, for no apparent cause, began howling, howling without rhyme or reason. I was made to play the piano, and I was pleasantly aware that Nina advertised me and showed me off as though I was her own special merchandise. The snow in the yard was pink from the sun as we jumped about on the sofa. She took water in her mouth and blew it out into my face, whereon I got her into a corner and slapped her hard, while the others looked on in amusement. She was trying to bite my hands; and then as we went out she *would* insist on fastening my overcoat.
+
+===Chinese===
+我走上前去，颇为笨手笨脚地搂了搂小芬妮，又滥施了一番毫不打折扣的赞美——这是同做母亲的谈论她娃娃时的经典路数。接着小芬妮也照婴儿的经典路数，无缘无故地嚎啕起来，没来由没道理地嚎个不停。大家又让我去弹钢琴；我愉快地觉察到，尼娜在替我作宣传、拿我炫耀，仿佛我是她一件特别的专卖品。我们在沙发上蹦跳的时候，院子里的雪被太阳映得粉红。她嘴里含了口水，噗地喷到我脸上；我便把她逼进一个角落，狠狠地拍她，其余的人饶有兴味地在旁看着。她一个劲儿想咬我的手；随后临出门，她*偏*非要给我扣上大衣不可。
+
+===Original===
+The others trailed behind, and we could hear their laughter growing fainter as we walked ahead. The snow creaked agreeably beneath our feet. It was five o’clock and there were the first signs of twilight. We passed the sombre silhouette of their little wooden house. Oh, how sad were these things in the winter.﻿ ﻿… Darkness was swiftly setting in. We crossed the wood. The tall pine-trees, covered with a thick coating of snow, stood mute and dreaming in the twilight; only their peaks moved ever so gently to and fro, murmuring some vague complaint.
+
+===Chinese===
+其他人拖拖拉拉跟在后面，我们走在前头，听得见他们的笑声越来越轻。雪在我们脚下发出悦耳的咯吱声。五点钟了，暮色初上。我们走过他们那座小木屋黑黢黢的轮廓。哦，这些东西在冬天里多么叫人伤心。……黑暗迅速地合拢来。我们穿过树林。高大的松树披着厚厚的积雪，在暮色里默默伫立，恍如梦中；只有树梢极其轻柔地来回摇摆，絮絮叨叨地诉着一段说不清的委屈。
+
+===Original===
+Then, suddenly, we came out into the open and saw the sea. Clad in an armour of ice, it was as smooth as a mirror. Here and there a monstrous snow-covered lump rose from the surface. The sky was grey and fretful and darkness fell upon us with every minute. The sun, as it set, slowly cast a feeble red flame on the sea chained in ice, and the crescent moon spread a yellow light over the surface, glimmering in varied colours on the ice, the snow, the glaciers. The wind strengthened and the frost pricked at my ears.
+
+===Chinese===
+随后，我们猛然走到空旷处，看见了海。海披着一副冰的铠甲，平滑如镜。东一处西一处，水面上升起一座座覆雪的庞然巨块。天空灰沉沉的，烦躁不安，黑暗一分钟一分钟地压到我们头上。西沉的太阳把微弱的红焰缓缓投在为冰封锁的大海上，一弯新月在海面铺开一片黄光，在冰上、雪上、冰川上闪出变幻不定的色彩。风紧起来，霜针刺着我的耳朵。
+
+===Original===
+“Say something! Say something!”
+
+“What shall I say?”
+
+===Chinese===
+「说点什么呀！说点什么呀！」
+
+「说什么呢？」
+
+===Original===
+“Why, you’re worse than Kniaz!” I exclaimed.
+
+She smiled.
+
+===Chinese===
+「哎呀，你竟比公爵还不如！」我嚷道。
+
+她微微一笑。
+
+===Original===
+“Say that the sea is a dazzling sight, that the moon is﻿ ﻿… well, anything you like, that the sun is red copper.”
+
+===Chinese===
+「你就说，这海真是耀眼好看，这月亮是……唉，随你怎么说吧，说这太阳是红铜。」
+
+===Original===
+She looked as though all this was nothing, but she alone was real. “Why falsify the tone? It’s there: I can see it.”
+
+===Chinese===
+她的神情，仿佛这一切都算不得什么，唯有她一个人是真实的。「何必歪曲这个调子？它就在那儿：我看得见。」
+
+===Original===
+“Is this not beautiful then? You’re an amazing creature! One doesn’t know which side to get hold of you. I talk to you about﻿ ﻿… about﻿ ﻿… *this*” (a florid gesture to the sea). “You tell me it is false.”
+
+===Chinese===
+「那么这难道不美吗？你真是个奇妙的家伙！人家都不知道该从哪一头亲近你。我跟你谈……谈……*这个*」（朝大海做了个浮夸的手势）「你却跟我说，这是虚假的。」
+
+===Original===
+“*This*” (an imitative florid gesture) “is all right. But please don’t talk about it to me.”
+
+===Chinese===
+「*这个*」（学了一个同样浮夸的手势）「倒是挺好。可是请别拿它来跟我谈。」
+
+===Original===
+She was silent.
+
+“I liked you this morning,” she said then. “But *now*﻿—!”
+
+===Chinese===
+她不作声了。
+
+「今天早上我是喜欢你的，」她随后说。「可是*现在*——！」
+
+===Original===
+“You see, the trouble is,” said I, “that you can’t talk of anything but foxtrots.”
+
+===Chinese===
+「你瞧，麻烦就在于，」我说，「你除了狐步舞，什么也谈不成。」
+
+===Original===
+“Last night at the American dance,” she said, “I danced with Ward.”
+
+“I know, I saw you,” I said in a tone of condemnation.
+
+===Chinese===
+「昨晚在美国人的舞会上，」她说，「我同沃德跳了舞。」
+
+「我知道，我看见了。」我用谴责的口吻说。
+
+===Original===
+“He’s very nice; I like him; but I can’t talk of anything to him. He asked me, ‘Do you like foxtrots?’ I said, ‘Yes.’ And when later on we danced the waltz, he said, ‘Do you like waltzes?’ And I said, ‘Yes.’ And he said. ‘I like them too.’ ”
+
+===Chinese===
+「他人很好，我也喜欢他；可是我跟他什么也谈不成。他问我：『你喜欢狐步舞吗？』我说：『喜欢。』后来我们跳华尔兹的时候，他问：『你喜欢华尔兹吗？』我说：『喜欢。』他说：『我也喜欢。』」
+
+===Original===
+“There you are!” I cried triumphantly. “You’ve got to stick to me and sack all the rest!”
+
+===Chinese===
+「这不结了！」我得意洋洋地喊道。「你就得守住我，把其余的人统统开除！」
+
+===Original===
+“You are nice,” she said, “and there are days when I like you﻿—though *you* never know when they are. But﻿ ﻿… I can’t talk to you.”
+
+===Chinese===
+「你是挺好的，」她说，「也有我喜欢你的日子——虽然*你*从来不知道是哪些日子。可是……我跟你谈不成。」
+
+===Original===
+And she added, “I am going home.”
+
+===Chinese===
+她又补了一句：「我要回家了。」
+
+===Original===
+The sun contracted and grew more red and feeble as the moon shone brighter and cast an even yellow light upon the space around us. Fretful fantastic shadows flitted across the ice. Objects about us grew black. Darkness was now hard upon us.
+
+===Chinese===
+太阳收拢了，变得更红、更弱；月亮却越发亮了，把一片均匀的黄光洒在我们四周的空间上。烦躁的、奇幻的影子掠过冰面。我们周围的物件都黑了下来。黑夜这时已经紧逼到我们头上了。
+
+===Original===
+We returned by moonlight that glimmered on the snow.
+
+===Chinese===
+我们踏着月光回去，月光在雪上莹莹地闪。
+
+### X / 十
+
+===Original===
+Six weeks elapsed, and the snow was melting in the valley. When the sun appeared behind the trees the birches, steeped in water, had that silvery appearance which is beautiful beyond measure. Spring was in the air.
+
+It was a dinner, a formal, drunken, tedious affair that I must needs attend. I sat between General Bologoevski and a British flag-lieutenant, who had fallen in love with Nina at first sight and now drank in greedily everything I had to say about her. In this building, not so long ago, other men had met their death. At each coup d’état this house had been besieged. Fugitives had taken shelter in these rooms. Even on this sofa a body had been stabbed to death. And now we revelled noisily. The dark, dark night of early spring was a breathing, watching presence. The bare white-plastered walls seemed to prick their ears.
+
+===Chinese===
+六个星期过去了，山谷里的积雪正在消融。太阳从树后露脸时，浸在水里的白桦便泛出那种银亮的色泽，美得无可衡量。空气里已经有了春意。
+
+那是一场正式而烂醉、冗长乏味的晚宴，我少不得要出席。我坐在博洛戈耶夫斯基将军（General Bologoevski）和一位英国旗舰副官（flag-lieutenant）中间，后者对尼娜（Nina）一见倾心，如今正把我讲到的关于她的每一句话都贪婪地喝进耳朵里。就在这座楼里，就在不久以前，另一些人送过命。每逢一次政变，这所宅子都要被围攻一回。逃亡者曾躲进这些房间里避难。甚至这张沙发上，也曾有人被活活捅死。而如今，我们在里头喧闹狂欢。早春那黑沉沉、黑沉沉的夜，是一个呼吸着、窥伺着的存在。光秃秃的白灰墙似乎都竖起了耳朵。
+
+===Original===
+What has happened? Nothing. The nights were drawing in. The three sisters had gone to a dance. And so had Ward, White and Holdcroft. When now I called on them, more often I would find the older folks alone. How melancholy, but strangely fascinating, were these evenings: this gathering of souls dissatisfied with life, yet always waiting patiently for betterment: enduring this unsatisfactory present because they believed that this present was not really *life* at all: that *life* was somewhere in the future: that *this* was but a temporary and transitory stage to be spent in patient waiting. And so they waited, year in, year out, looking out for *life*: while life, unnoticed, had noiselessly piled up the years that they had cast away promiscuously in waiting, and stood behind them﻿—while they still waited.﻿ ﻿…
+
+===Chinese===
+出了什么事？什么也没有。夜一天天黑得早了。三姊妹赴舞会去了。沃德（Ward）、怀特（White）和霍尔德克罗夫特（Holdcroft）也去了。如今我再登门拜访，更多的时候只见长辈们独自在家。这些夜晚多么忧郁，却又奇异地迷人：聚拢来的是这样一群对生活不满、却永远耐心等候好转的灵魂：他们忍受这不称心的当下，因为他们相信，这当下压根儿就算不得*生活*：*生活*在将来什么地方的：*眼下*不过是一段暂时的、过渡的阶段，尽可在耐心中打发。于是他们等待着，年复一年，张望着*生活*：而生活呢，不为人觉察，早已把他们漫不经心撒在等待里的岁月无声地堆积起来，站到了他们背后——他们还在等。……
+
+===Original===
+What Nikolai Vasilievich actually waited for was best known to himself. His hopes had been built up on the assumption of a sudden recovery of his goldmines, a possibility he connected somehow with political developments in the Far East. It would not be fair to examine critically the grounds he had for this ambitious expectation, from any rational standpoint. Nikolai Vasilievich had built up enchanted castles of a rare magnitude and beauty upon this somewhat flimsy and elusive foundation; and he could not have now examined this foundation with an open mind without ruining his dreams. And Nikolai Vasilievich had further committed himself to the continued sustaining of illusions by identifying in his mind certain definite promises of a financial nature that he had made to Zina and her people, his daughters, Fanny Ivanovna, his wife and Kniaz, with his dreams, indeed in such a manner that his dreams had become vital realities to them; and this important consideration had served the further purpose of giving his dreams all the more the appearance of realities. He had private doubts, of course; but he brushed them aside in a manly manner: he could not afford to do otherwise. He waited for political changes. He was not clear in his mind as to what particular political changes would serve his purpose. He did not know. He was wise enough to know that in conditions so complex and multitudinous as those in Siberia there was no telling which particular political combination would affect his goldmines favourably. Moreover, he did not want to know. He did not want to know because he felt that if he knew, his happiness henceforth must needs depend on the single chance of that particular political combination, alone likely to affect his goldmines favourably, coming into power; rather did he like to think that his happiness depended on *any kind* of change on the political horizon﻿—a more than likely possibility.
+
+===Chinese===
+尼古拉·瓦西里耶维奇（Nikolai Vasilievich）真正等待的是什么，他自己最清楚。他的希望筑在一个假定上：他的金矿会突然起复；这可能性他又不知怎么同远东的政治演变挂上了钩。倘若从任何理性的立足点去苛究他这份雄心勃勃的期望有何凭据，那未免有失厚道。尼古拉·瓦西里耶维奇在这片多少有些单薄、缥缈难凭的地基上，筑起了规模罕有、美轮美奂的空中楼阁；如今他再不能敞开心怀去查验这片地基而不弄塌自己的迷梦。何况尼古拉·瓦西里耶维奇还进一步把自己套牢在幻觉的持续供养上：他曾在心里把那些对季娜（Zina）和她那一伙人——他的女儿们、芬妮·伊万诺夫娜（Fanny Ivanovna）、他的太太和公爵——许下的财务上的具体诺言，同他的迷梦本身打成了一片，而且打得那样彻底，以致那些迷梦在他们眼里已成了活生生的现实；这一层重要的考虑又起了更进一步的作用：使他的迷梦越发带上现实的外观。他私下当然也有疑虑；可他以男子汉的气概把它们一挥而去：他也供不起别的做法。他等待政治变局。至于究竟哪种政治变局能合他的用途，他心里并不了然。他不知道。他够聪明，知道在西伯利亚这般错综复杂、千头万绪的局面里，谁也说不准哪一种特定的政治组合会有利于他的金矿。况且，他也不想知道。他不想知道，是因为他觉得一旦知道了，他此后的幸福便只得系于那一特定政治组合——唯一可能有利于他金矿的组合——上台的孤注一掷上了；他倒更乐意相信，他的幸福系于政治地平线上的*任何一种*变故——而这是一个十有八九的可能。
+
+===Original===
+At last he saw hopeful signs. The Social Revolutionary partisans had occupied the city, and from day to day he waited for an indication of their attitude towards his goldmines. This indication came to hand at last when they called for him and put him into prison for having taken part in that lamentable punitive expedition of which, as a matter of fact, he was the chief victim. His term of imprisonment, unpleasant as it was, had yet served the good purpose of further cementing his multitudinous family. His daughters, Zina, Čečedek, Kniaz, Fanny Ivanovna, his wife, Eisenstein, Uncle Kostia, Zina’s father, and the bookkeeper Stanitski, all met in their frequent calls in the cell of the breadwinner.
+
+===Chinese===
+他终于看到了有希望的迹象。社会革命党（Social Revolutionary）的游击队占领了这座城市，他便日复一日地等着他们对他的金矿表态。这表态终于到手了：他们来传他，把他投进监狱，罪名是他参加过那支可悲的讨伐队——而事实上，他自己正是那支讨伐队的头号受害者。他这段铁窗生涯虽说难熬，倒也起了一个好作用：把他那人口众多的家族进一步黏合了起来。他的女儿们、季娜、塞塞德克（Čečedek）、公爵、芬妮·伊万诺夫娜、他的太太、爱森斯坦（Eisenstein）、科斯佳叔叔（Uncle Kostia）、季娜的父亲，还有账房先生斯坦尼茨基（Stanitski），都在频频的探望中相会于这位养家糊口者的囚室。
+
+===Original===
+On dragged the dinner. General Bologoevski at my side was telling me that he was at heart a democrat, that he sincerely wished to see a government that was more democratic than the old “damrotten government” under the Czar. Yes, his heart, he said, was democratic, and even when he was in Tokyo he could not suffer himself, yes, he could not suffer himself (he put his hands upon his heart), big and strong as he was, to be pulled by a dwarf slave. So he placed the coolie in his riksha and pulled the man himself. And yesterday he went with his own Chink cook to a Chinese theatre and sat out the whole performance in an incredible atmosphere. Now was that not democracy? And if it wasn’t, well, he questioned what democracy really was. He did his bit. What else did the people want? They were never satisfied.
+
+===Chinese===
+晚宴拖拖拉拉地进行着。我身旁的博洛戈耶夫斯基将军对我讲，他骨子里是个民主派，真心实意盼着看到一个比沙皇底下那个「该死烂透的政府」更民主的政府。是啊，他说，他这颗心是民主的；就连在东京（Tokyo）的时候，他也忍受不了自己——是啊，忍受不了自己（他把双手按在心口上）——他这么一条大汉、这么一副好筋骨，竟让一个矮子奴隶拉着走。于是他把那苦力安置在人力车里，自己拉起车来。而昨天呢，他带着自个儿的中国佬厨子上中国戏园子，在一种令人难以置信的氛围里从头到尾坐完了整出戏。这难道还不算民主么？倘若这都不算，嘿，他倒要问问民主究竟是什么了。他尽了自己的一份力。老百姓还要怎么样呢？他们从来不知足。
+
+===Original===
+And then that unknown quantity, that strange old man Sir Hugo, fired off a jewel. Sitting opposite, I could hear a Captain of the U.S. Navy talking of the decline of discipline; to which Sir Hugo answered in his heckling manner, “Well, Captain Larkin, I don’t think I can agree with you, and I should be inclined, if you’ll allow me, to suggest to you that your people are not as disciplined as our men, or, should I say, they have not had the same experience of discipline.”
+
+===Chinese===
+接着，那个未知数，那个古怪的老头儿雨果爵士（Sir Hugo），放出了一颗珠玑。我坐在对面，听得见一位美国海军上校正大谈纪律的江河日下；雨果爵士便以他那种诘问的口吻答道：「唔，拉金上校（Captain Larkin），我看我没法同意您；您若容许，我倒想向您进一言：贵国的人不像我们的人那样守纪律，或者，我是否该说，他们不曾有过同样的纪律历练。」
+
+===Original===
+“Well, may be yes; may be no,” said the other. “It seems, though, Sir H*ugo*, they have done about equally well in the war, anyhow.”
+
+Whereon Sir Hugo was convulsed with merriment. “Splendid fellow, Captain Larkin! Good. Very good. Splendid! Ha, ha, ha, ha! You’re a diplomat, Captain Larkin, you know. Oh, yes, you are. Very clever, very diplomatic indeed. Ha, ha, ha, ha! I notice you use just the right word. Ha, ha, ha, ha! You say ‘it *seems*.’ You’re not *committing* yourself, now are you, eh?”
+
+===Chinese===
+「唔，也许是，也许不是，」对方说。「不过，看起来，雨*果*爵士，不管怎么说，他们在这场大战里表现得大致同样出色。」
+
+雨果爵士闻言乐不可支。「好一位妙人，拉金上校！好。很好。妙极！哈，哈，哈，哈！您是位外交家呀，拉金上校，您知道的。哦，是的，您就是。真聪明，确实八面玲珑。哈，哈，哈，哈！我注意到您用的字眼恰到好处。哈，哈，哈，哈！您说的是『*看起来*』。您可没有把话说*死*，是不是，嗯？」
+
+===Original===
+Captain Larkin ate his fish in silence. What was the world indeed coming to?
+
+On dragged the dinner. The black panes of the big bare windows stared unflinchingly. Yes, the three sisters had gone to a dance with the three American boys; and I could picture to myself that other private little dance when I had quarrelled with her deliberately, to bring matters to a head, to know where I stood. But the quarrel had not “come off,” and her attitude was as ever unintelligibly vague. Then I sat there and watched her outline﻿—what a girl!﻿—and her sidelong, birdlike look.﻿ ﻿…
+
+===Chinese===
+拉金上校闷声不响地吃着他的鱼。这世界究竟要落到什么田地啊？
+
+晚宴拖拖拉拉地进行着。光秃秃的大窗户上，一块块黑玻璃毫不闪避地瞪视着。是啊，三姊妹同那三个美国小伙子赴舞会去了；我却能给自己想象出另外那场小小的私家舞会——那一回，我存心同她吵翻，好教事情摊牌，好教我弄清自己的处境。可那场架没有「吵成」，她的态度一如既往，含混得叫人无法理解。于是我坐在那里，望着她的侧影——多好的一个姑娘！——望着她那斜斜的、小鸟般的顾盼。……
+
+===Original===
+In came two Italian tenors, fingering their guitars. We leaned back in our chairs, watched the cigar smoke descend on the wine, listened how the southern mellow voices defied the breaking rigour of the night of early spring.
+
+“Tomorrow,” said the Flag-Lieutenant, “at 7:30 comes the icebreaker, and off we barge into the open.”
+
+===Chinese===
+进来两个意大利男高音，手指抚着吉他。我们仰靠在椅背上，看雪茄的烟霭徐徐降落在酒面上，听那南国圆润的歌喉同早春之夜袭人的严寒相抗衡。
+
+「明天，」旗舰副官说，「七点半破冰船来，我们就一路闯进外海去了。」
+
+===Original===
+“To‑o‑re‑e‑*ador*﻿—! To‑o‑rrre‑ado‑o‑o‑o‑*or*! Tam‑tram‑taram‑tam﻿—”
+
+“Two vermouths!”
+
+===Chinese===
+「托——奥——雷——埃——*阿多尔*——！托——奥——雷雷雷——阿多——奥——奥——奥——*尔*！塔姆——特拉姆——塔拉姆——塔姆——」
+
+「两杯味美思！」
+
+===Original===
+“That’s the stuff to give ’em!”
+
+Hand upon heart, the singers emptied the glasses.
+
+===Chinese===
+「这就是给他们的好东西！」
+
+手按着心口，两位歌者把杯中酒一饮而尽。
+
+===Original===
+“Stenka Razin! Stenka Razin! The Russian robber song,” enjoined the table.
+
+“*Ah! je ne connais pas, messieurs.*”
+
+===Chinese===
+「斯坚卡·拉辛（Stenka Razin）！斯坚卡·拉辛！那首俄国强盗歌！」满桌的人齐声怂恿。
+
+「*啊！那支歌我不会唱，先生们。*（*Ah! je ne connais pas, messieurs.*）」
+
+===Original===
+And we sang the Russian robber song as best we could, and the Italianos both joined in as soon as they had got the hang of it. Dinner over, we sat about anyhow, and another soloist, a Hungarian prisoner of war, half-wailed, half-sobbed a Russian song that ended with the desperate refrain of “Never, never, *never*, never﻿ ﻿… never.﻿ ﻿…” The Russian General’s eyes blinked in the cigar smoke. “What’s that play, you remember﻿—‘Those are not tears: it’s the juice of my soul. The juice of my soul.﻿ ﻿…’ ” Then the old Hawaian band﻿—we had been well provided for that evening﻿—played “Tell Me,” by request.
+
+===Chinese===
+于是我们尽其所能地唱起那首俄国强盗歌，两个意大利人一摸到门道便也跟着唱了进来。宴席散后，我们随意四散坐着，又有一位独唱者——一个匈牙利战俘——半是哀号、半是呜咽地唱起一支俄国歌，结尾是那句绝望的叠唱：「决不，决不，*决不*，决不……决不。……」雪茄的烟雾里，那位俄国将军的眼睛眨个不停。「那出戏叫什么来着，你记得么——『那不是眼泪：那是我灵魂的汁液。我灵魂的汁液。……』」随后，那支老夏威夷乐队——我们那晚的招待办得着实周到——应众人点奏，奏起了《告诉我》（Tell Me）。
+
+===Original===
+“They played this at that dance,” said the Flag-Lieutenant. “Tomorrow at 7:30 we’re off. I wonder if we shall ever come back.”
+
+“Those are not tears: it’s the juice of my soul.﻿ ﻿…”
+
+===Chinese===
+「那回舞会上奏的就是这支曲子，」旗舰副官说。「明天七点半我们就动身。不知我们还能不能回来。」
+
+「那不是眼泪：那是我灵魂的汁液。……」
+
+===Original===
+As we passed into the anteroom, the company was getting rowdy. A French Colonel, cigar in mouth, was throwing gramophone records on the floor, as though they were quoits, adding, with a blissful sidelong smile at me, “*Les disques!*” Somebody had released the gramophone, and a rowdy one-step was the result. Cocktails, wine, liqueurs, whisky﻿ ﻿… 7:30, the icebreaker, the juice of my soul, never, never, *les disques*.﻿ ﻿… Like dregs, they had been stirred from the bottom, swam up and began to flow hither and thither with the rolling of the tide. Abrupt impressions crowd my brain. Nina. Spring. A trip by motor to the Garden City. We lose our way. A bearded student of the intellectual brand offers to see us through, gets in next to the chauffeur and directs him, but presently loses his way too. “This hill,” says he, as if to justify himself, “used to be on the right bank of the river.” “Heaven knows what’s happened to it,” say I. She laughs. Oh, how she laughs! We arrive at last﻿—and, oh! horror! We meet her father and Zina. We lunch at the new Casino restaurant. The old proprietor shakes his clients by the hand respectfully, but bullies the waiters. It is Sunday. The sunlit sea, too, has a festive, leisurely appearance. We walk into a public park with the notice “Cattle and Other Ranks not admitted.” Supper at the Casino restaurant. When evening comes the bullied waiters, conscious of the approach of the Red Army, demand a share in the profits in addition to their wage. The old proprietor shouts louder than he would and looks to the public for moral support. “None of your Bolshevism here, please!” he shouts, putting on in emphasis what he lacks in weight; and they can all feel that he is frightened of them. We talk to two Russian soldiers. One of them has never heard of Admiral Kolchak. “You fool,” says the other, “he’s that English General who gives you clothing.” We return in the early evening. The sky is flushed; the dachas steeped in foliage. The seaway sunlit route. Pink light everywhere. The approach of summer, the feeling that we should act in unison with nature, and the crushing, curbing sense that we dare not﻿—oh! for so many reasons. The waiting, the suspension of plans owing, among other things, to the civil war. The prevailing Russian atmosphere﻿—chronic uncertainty. The wild flowers in the grass at the roadside. The American regimental dance that night. She looks at me, sits near me. I help her on with her coat; then to step into the car. And the nocturnal moonlit journey homeward.﻿ ﻿… Youth! Her splendid, wonderful youth. How trivial, how great. How much, how little. That’s how we live. A flash here; a scent there. It’s gone, and it’s the devil to recapture.﻿ ﻿…
+
+===Chinese===
+我们走进前厅时，满座的宾客正闹得越来越放肆。一位法国上校嘴里叼着雪茄，正把一张张唱片朝地板上摔，仿佛掷铁圈似的，还朝我投来一个陶然的斜笑，补上一句：「*唱片*（*Les disques!*）」有人开动了留声机，放出来一支闹腾的一步舞曲。鸡尾酒、葡萄酒、利口酒、威士忌……七点半，破冰船，我灵魂的汁液，决不，决不，*唱片*。……它们像沉底的酒渣，被搅了起来，浮上游动，随着潮水的翻滚开始四下里流淌。突兀的印象挤满我的脑海。尼娜。春天。乘汽车去花园城（Garden City）兜风。我们迷了路。一个留络腮胡的知识分子型学生自告奋勇要领我们走过去，挨着司机坐下指路，可不多会儿自己也迷了路。「这座小山，」他像是替自己辩白似的说，「本来是在河的右岸的。」「天知道它出了什么事，」我说。她笑了。啊，她笑得多欢！我们终于到了——哦，糟啦！迎面碰上她父亲和季娜。我们在新开的娱乐场饭店（Casino restaurant）吃午饭。老掌柜恭恭敬敬地同主顾们握手，对侍者们却呼来喝去。这天是星期天。阳光下的海面，也一派过节似的悠闲气象。我们走进一座公园，告示上写着「牲畜及下级官兵不得入内」。晚饭还是在娱乐场饭店吃的。到了晚上，那些平日受气的侍者察觉红军临近，在工钱之外又要求分一份红利。老掌柜喊得比平常更响，向顾客们讨道义上的声援。「这儿可不来你们那套布尔什维主义！」他嚷道，分量不够，声势来凑；人人都感觉得出，他是怕了他们。我们同两个俄国兵攀谈。其中一个从来没听说过高尔察克（Kolchak）海军上将。「你这傻瓜，」另一个说，「就是那个发衣服给你的英国将军呀。」我们傍晚早早地往回走。天空中红晕泛起；一幢幢乡间别墅（dacha）浸在葱茏的枝叶里。阳光下的海上航道。四处皆是粉红的亮光。夏天临近了，那种觉得人应当与自然协力同行的感觉，还有那叫人透不过气、勒住不放的感觉：我们不敢——啊！为着那么多缘故。等待，计划悬置——其间缘故之一便是内战。四处弥漫的俄国气氛——慢性的悬而未决。路边草丛里的野花。那晚的美军团队舞会。她望着我，坐在我近旁。我帮她穿上外套；随后跨进汽车。还有月夜里回家的夜路。……青春！她那灿烂的、美妙的青春。何其琐屑，何其伟大。何其多，何其少。我们就是这样过活的。这儿一闪；那儿一缕香。转眼没了，再要追回，难如登天。……
+
+===Original===
+The big black windowpanes still stare at you indecently; that’s why somebody throws a bottle through them. The gramophone shoots painful memories through my feverish brain. Now she is dancing with them.﻿ ﻿… They are playing rugger with a crumpled piece of paper on the floor. Oh! the pictures. Somebody has set a match to the imitation palm-tree. Good job! And somebody else has poured a bottle of whisky into the piano. Uproarious shouts. A fat, flabby Major stands on the table, shouting “Charing Cross. All change here!” and then begins to sell the furniture by auction and imitate a Bolshevik speaker all in the same breath. I am dragged up on the table. Shouts of “Speech! Speech!” My mouth begins to move but the voice seems to be coming out of an empty barrel; both I and they seem someone else. The table begins to sway like a ship﻿—a pendulum﻿—and I feel that I am being supported on my legs only by some outward spirit. *Les disques.* The juice of my soul. Ha, ha, ha, ha! I laugh feebly but awfully funnily, as I am being carried out under the arms. My room. Never, *never*.﻿ ﻿… Oh!﻿ ﻿… The bed is a merry-go-round, a spindle. I dash out on to the floor. The floor revolves the other way. Damn! Somebody ties a wet handkerchief round my head, and says, “You’re a brick.﻿ ﻿… Nina. *Les disques.﻿ ﻿…* Youth.﻿ ﻿… Your splendid, wonderful youth.﻿ ﻿…”
+
+===Chinese===
+又大又黑的窗玻璃还在不知廉耻地瞪着你；于是便有人把一只酒瓶朝它们扔了过去。留声机把一阵阵痛楚的回忆射进我发烧的脑袋。此刻她正同他们跳着舞呢。……他们在地板上拿一团揉皱的纸打橄榄球。哦！这些光景啊。有人划火柴点着了那棵假棕榈树。干得好！又有人把一瓶威士忌倒进了钢琴。喧天的哄叫。一个肥胖松垮的少校站上桌子，喊道：「查令十字（Charing Cross）！都在这儿换车啦！」接着一口气开始拍卖起家具来，同时又学起布尔什维克演说家的腔调。我被拽上了桌子。「讲话！讲话！」喊声四起。我的嘴动了起来，声音却仿佛是从一只空桶里发出来的；我自个儿也好，他们也好，似乎都成了别人。桌子像一条船似的摇晃起来——一只钟摆——我觉得自己全凭一股身外的魂灵撑着，两条腿才立得住。*唱片*。我灵魂的汁液。哈，哈，哈，哈！我笑得有气无力，却又滑稽透顶，这时人们架着我的胳膊把我抬了出去。我的房间。决不，*决不*。……哦！……床成了一架旋转木马，一枚纺锤。我一头蹿到地板上。地板又朝另一边转。见鬼！有人把一条湿手帕缠上我的脑袋，说道：「你真够朋友。……尼娜。*唱片*……青春。……你那灿烂的、美妙的青春。……」
+
+### XI / 十一
+
+===Original===
+That evening I called on them to say goodbye, for we were leaving on the morrow. The occasion coincided with the release of Nikolai Vasilievich from prison, following on the seizure of the fortress by the Japanese. Already through the windows there gazed the evening of early spring. The church bells on that Easter Sunday, the most festal day in the year, rang dolefully through the Christian city seized by a heathen yellow race, and spoke of better days.
+
+===Chinese===
+那天傍晚，我上他们那儿去道别，因为我们翌日就要动身。这个日子恰逢尼古拉·瓦西里耶维奇出狱——日本人占领要塞之后，他随即获释。窗外，早春的暮色已在凝望。那天是复活节礼拜日，一年中最隆重的节日，教堂的钟声在这座被异教黄种人占领的基督教城市里凄凉地回荡，诉说着往昔的好时光。
+
+
+
+===Original===
+There had been another night of firing. The headquarters of the Russian Zemstvo had been fiercely bombarded in the night. Then when at last the building was stormed by Japanese troops they found, to their amazement, that there was no one there. General Bologoevski, who had been attached of late to the Russian Staff, discovered on the morrow that he had lost yet another government overnight. Down came the red flag and up went the flag of the Rising Sun. Russian prisoners tied to their Korean colleagues were being led through the streets on a rope, like cattle. Then, these lives wasted, this damage done, “their honour satisfied,” as said the Nippon officers, they turned to the scattered government and invited them to return to their shattered offices and resume their interrupted duties. And Nikolai Vasilievich, released from prison, was inclined to think that the little Nippons were, on the whole, good fellows.
+
+===Chinese===
+又是一夜枪炮。夜里，俄国地方自治局（Zemstvo）的总部遭到猛烈炮击。待到日军终于攻进那座楼房，他们惊讶地发现，里面空无一人。新近派在俄国参谋部挂职的博洛戈耶夫斯基将军，第二天早晨发觉自己一夜之间又丢掉了一个政府。红旗降了下来，太阳旗升了上去。俄国囚犯同他们的朝鲜同僚拴作一串，被人用绳子牵着游街，像牲口一样。随后，这些性命糟蹋了，这些破坏造成了，「他们的荣誉满足了」——日本军官们如是说——他们便转向四散的政府，请他们回到砸烂的办公室去，恢复中断的职务。而出了狱的尼古拉·瓦西里耶维奇，倒倾向于认为，这些日本小个子总的来说是好人。
+
+
+
+===Original===
+Fanny Ivanovna and he, alone in the house, were about to have tea. The canary in the cage seemed livelier at the approach of spring. The cat was growing fatter. The samovar could not be made to work. Nikolai Vasilievich, dressed up in a morning-coat, put on white leather gloves and blackened them considerably as he grappled inefficiently with the large insurgent samovar that blew up columns of black smoke in the little hall; while Fanny Ivanovna, as usual, shouted advice to him from the adjoining room that really only served to annoy him.
+
+===Chinese===
+芬妮·伊万诺夫娜和他两人单独在家，正要用茶。春意将近，笼子里的金丝雀似乎活泼了些。猫越长越肥。茶炊（samovar）却怎么也烧不好。尼古拉·瓦西里耶维奇一身晨礼服的打扮，又戴上白皮手套，去同那个造反的大茶炊搏斗——搏斗得全无章法，手套也蹭得相当黑了——那茶炊在小门厅里喷出一股股黑烟；芬妮·伊万诺夫娜则照例在隔壁房间里冲他大声支招，那些忠告实在只有一个功效：惹恼他。
+
+
+
+===Original===
+“Sit down, Andrei Andreiech,” she said, “he won’t be long. Well, Nikolai,” she shouted, “can you manage it? Andrei Andreiech is *waiting* for his tea.”
+
+“Shut up!” came his angry voice amid angry, recalcitrant hissing.
+
+“Nikolai! Please! What will Andrei Andreiech think of you?”
+
+===Chinese===
+「您坐，安德烈·安德烈伊奇，」她说，「他一会儿就好。喂，尼古拉，」她喊道，「你弄得弄不来？安德烈·安德烈伊奇可*等着*喝茶呢。」
+
+「闭嘴！」他的怒声传来，混在怒气冲冲、桀骜不驯的嘶嘶声里。
+
+「尼古拉！行行好！安德烈·安德烈伊奇会怎么看你呀？」
+
+
+
+===Original===
+There was no *kulich*, no *paskha*. But Fanny Ivanovna had done up the table as well as she could for the occasion; and there was something pathetic about the poor results she had attained compared with the lustre of prewar Easter-week in Petersburg. We sat at table, and no one spoke. Nikolai Vasilievich was sad. Was he sad because he had returned from prison to something that was only prison in a mitigated form? Was it that the suspense had been too long, that he had succumbed in the waiting? Was it that he had suddenly, secretly, for no particular reason, on the eve of great changes, lost faith in the recovery of his mines? Or was it just reaction, the unexpectedness of his release? How much the one, how much the other, who can tell? The emotion of the soul is an elusive thing. There is a subtlety about the moods that bears no introspection. These nights in early spring in Vladivostok are so intolerably sad that ofttimes one might weep for no other reason than that life was passing untouched, unrealized, a drudgery with but a gleam of beauty.﻿ ﻿…
+
+===Chinese===
+没有*库利奇*（*kulich*，复活节的甜面包），也没有帕斯哈。但芬妮·伊万诺夫娜已就着这个节令，把餐桌尽力铺排了一番；只是比起战前彼得堡（Petersburg）复活节一周的荣光来，她弄出的这份寒酸成果，自有一样叫人心酸的地方。我们在桌边坐下，谁也不说话。尼古拉·瓦西里耶维奇忧郁。他忧郁，是因为出了监狱，回到的不过是减轻了几分的监狱？是因为悬心拖得太久，他已在等待中垮掉了？是因为大变前夜，他突然地、悄悄地、无缘无故地，对矿产能失而复得没了信心？还是仅仅因为出狱的反激，因为获释来得太出意料？几分为此，几分为彼，谁能说得清？灵魂的情感是捉摸不住的东西。心境里有一种微妙，是经不起内省的。符拉迪沃斯托克的早春之夜愁闷得如此难堪，叫人常常会无缘无故落下泪来，只因为生活正在流逝——无人触动，未曾实现，一场苦役，只有一线美的微光。……
+
+
+
+===Original===
+Only later in the evening it transpired from his conversation that he hesitated. He hesitated what to do. His mind was in a state of perplexity and doubt. His finances were coming to an end. Should they all follow Baron Wunderhausen to Yokohama on the off-chance that he has secured some post there? But he remembered that the Baron was not a baron, and not even Wunderhausen, and he felt that he would be safer not to count on him. They might follow the Admiral to England, as the Russian General was doing; or remain with Eisenstein in Vladi, who was beginning to succeed as a dentist here﻿—there was a dearth of them﻿—and wait till the mines materialize? Perhaps he had better wait. Things seemed to be moving now at last, and perhaps there was more hope now than there had been hitherto.
+
+===Chinese===
+只是到了晚上较晚的时候，才从他的言谈里听出他在踌躇。他踌躇着不知如何是好。他的心思处在惶惑与疑虑之中。他的财力已濒于告罄。他们该不该全家跟着温德豪森男爵去横滨（Yokohama），指望他万一在那边谋到了什么职位？可他记得，男爵并不是男爵，甚至连温德豪森都不是，于是他觉得，不去指望他更稳妥些。他们可以跟着海军上将去英国——那位俄国将军正在这么做；或者留在符拉迪沃斯托克，跟爱森斯坦一起——他在这儿做牙医已渐有起色——本地正缺牙医——一面等矿产出山？兴许他还是等着好。事态如今似乎终于动起来了，眼下的希望，或许比以往任何时候都多些。
+
+
+
+===Original===
+After supper the Admiral and Sir Hugo came to say goodbye. Also, gradually, the family collected. The room was now full of people. The talk, as ever, lapsed into politics. The Russians have a habit of suspecting the “Allies” of unheard-of calumnies, so much so in fact that even the surprising attitude of innocence adopted by the allied representatives, who sincerely know no better, seems a fairer statement of the true position. The incentive to bloodshed in this miserable Russian business, as in fact the incentive to all murder, is not so much a matter of wanton wickedness as wanton ignorance: a metaphysical confusion of motive: a chaos of the mind: a matter of muddled ethics. It is an integral part of Russian hospitality that they blackguard an “ally” to his face for the “calumnious machinations” practised by his Government in foreign affairs. The amusing thing about it is that this blackguarding is so deplorably inconsistent. One is apt to be shouted down for the “betrayal” of Kolchak, the “annexation” of the Caucasus, and the starvation by blockade by one’s host, who will have it that all these diabolical acts have been deliberately designed by Mr. Lloyd George in order to “humiliate” Russia for her early exit from the war. But really all this angry denunciation is almost meant as a compliment: to show how much they like you personally despite your racial blackguardism, which they take for granted. Thus accosted, one is apt to become heated, stick up for the Government of one’s country, and overstate facts. The room becomes a bear-garden.
+
+===Chinese===
+晚饭后，海军上将和雨果爵士来道别。家里的人也渐渐聚了拢来。屋里如今坐满了人。谈吐一如既往，滑进了政治。俄国人有个习惯，总疑心「协约国」干下闻所未闻的诽谤勾当，以至于连协约国代表们摆出的那副出人意料的清白姿态——他们当真一无所知——倒显得是对真实局势更公允的陈述。这场不幸的俄国事务里杀戮的诱因，其实一如一切杀戮的诱因，与其说是肆意的邪恶，不如说是肆意的无知：一种动机上的形而上学混乱：一片心灵的混沌：一笔糊涂的伦理账。俄国人的待客之道里，少不了这么一环：当着「盟友」的面臭骂他，骂他政府在外交上的「诽谤阴谋」。有趣的是，这顿臭骂偏又骂得前后矛盾得一塌糊涂。主人会冲你嚷，把你的声音压下去，数落你「出卖」了高尔察克、「吞并」了高加索、用封锁制造饥荒，而且一口咬定，这一切恶魔行径都是劳合·乔治（Lloyd George）先生蓄意谋划的，为的是惩罚俄国早早退出大战，好「羞辱」她一番。可其实，这一通怒骂差不多算是恭维：意在表明，尽管你们那个种族恶棍成性——这一点他们视为当然——他们个人还是多么喜欢你。遭到这般抢白，人难免火起，替本国政府辩护起来，把事实夸大几分。满屋子便成了一座喧腾的斗熊场。
+
+
+
+===Original===
+Eisenstein opened the attack. “Your allied diplomats,” he said, “are hopeless. Some months ago I had occasion to see one of these worthy representatives of the diplomatic corps on behalf of a number of Jews that were in danger of being massacred by Kolchak’s officers. The diplomat, my client, by the way, was a marvellous linguist, a wonderful specimen of humanity. There he sat before me, maintaining a most distressing silence in twenty-eight foreign languages. ‘I beg of you to intercede,’ I said, ‘to prevent their being massacred. I entreat you, sir, to protest.’
+
+“ ‘My dear Mr. Eisenstein,’ he said at last, ‘how can I protest﻿—before they are killed? I want facts to go upon. I cannot act before I have facts. Facts, Mr. Eisenstein, facts!’
+
+===Chinese===
+「你们盟国的这些外交官，」他说，「没救了。几个月前，我有事为一批犹太人去见外交使团里这样一位体面代表——他们眼看要被高尔察克的军官们屠杀了。那位外交官——顺便说一句，是我的主顾——是位了不起的语言学家，一件人类的奇妙标本。他就坐在我面前，用二十八种外国语维持着一种最叫人难堪的沉默。『我求您出面调停，』我说，『拦住他们，别让他们被屠杀。我恳求您，先生，提出抗议。』
+
+「『我亲爱的爱森斯坦先生，』他终于开口，『我怎么抗议——在他们被杀之前？我得有事实作依据。没有事实，我不能行动。事实，爱森斯坦先生，事实！』
+
+
+
+===Original===
+“ ‘Sir,’ I cried, ‘you will have *deadly* facts, if you are satisfied to wait at all.’
+
+“ ‘Anyhow,’ he said, ‘I am not going to risk my reputation for flimsy rumours of this kind. I have been a diplomat now for thirty-six years, and never once in my career, sir, have I said anything that﻿ ﻿… well, could be misconstrued﻿ ﻿… to mean something. And I am certainly not going to revise my methods now.’ And that was all I got out of him.”
+
+===Chinese===
+「『先生，』我叫道，『您要是甘愿干等，到头来拿到手的可就是*要命的*事实了。』
+
+「『不管怎么说，』他说，『我不打算拿自己的名誉，去为这类捕风捉影的传闻冒险。我当外交官已经三十六年了，先生，在我这一生的事业里，还从来不曾说过一句……唔……会被曲解……成了什么含义的话。如今我当然也不打算改换我的方法。』我从他嘴里得到的，就这么多。」
+
+
+
+===Original===
+“You Allies,” said Uncle Kostia, “have no sense of humour. I’m a sedentary worker, a man of letters, no fighting man in any sense. I sit in my room all day and watch your intervention through the window, so to speak. And it amuses me to see how you are fussing over us and always in the wrong direction, running about like clowns in a circus. A naval gentleman of yours will arrive at the port, fresh and raw from the high seas, and will be moved to request enlightenment from his more experienced colleagues on this rather elementary question: ‘Who is Kolchak? Is he a Bolshevik?’ He will be corrected in his erroneous supposition; and then, a week later, he will begin to dabble in Russian politics and will undertake brief excursions along the coast and fire now and then, somewhat promiscuously, at groups of villagers, whom in his simplicity he believes to be Bolsheviks﻿—boom﻿—boom﻿—boom﻿—boom! He will set them flying in all directions, perhaps kill a cow or so. After such a trip he will return to port, cheery and in good spirits; and after some little while the scattered villagers will return to their village, consume the cow, and resume their interrupted occupations.﻿ ﻿… Wonderful minds you have! You will prop up some half-witted general and send in stores of clothing and munitions. And the fruit of it? The Bolshevik divisions wearing British uniforms with royal buttons, and the Bolshevik minority in Moscow nationally strengthened in the face of foreign enemies. I sit at my window, writing, reading, and the news dribbles through: ‘Omsk fallen. Kolchak shot. Allies packing up.’ It seems﻿ ﻿… silly.”
+
+===Chinese===
+「你们这些协约国，」科斯佳叔叔说，「没有幽默感。我是个坐着干活的人，一个文人，无论从哪方面说都不是个打仗的人。我整天坐在自己屋里，可以说是隔着窗户看你们干涉。看你们为我们瞎忙活，而且永远忙错方向，像马戏班里的小丑似的团团打转，我觉得有趣。你们哪位海军老爷会驾临本港，刚从公海上来，新鲜生嫩，于是向更有经验的同僚请教这个相当初级的问题：『高尔察克是谁？他是布尔什维克吗？』人家会纠正他这个错误的臆测；随后，过不了一星期，他就开始染指俄国政治，沿着海岸作短途巡游，时不时漫无章法地朝一群群村民开炮——他天真，只当他们全是布尔什维克——轰——轰——轰——轰！他轰得他们四散奔逃，兴许还打死一头牛什么的。这样一趟出游之后，他便心旷神怡、兴致勃勃地回港；过不多时，四散的村民回到村里，把那头牛吃掉，恢复中断的营生。……你们真是了不起的头脑！你们扶起某个脑子不灵的将军，成批成批地运进被服军火。可结出的果子呢？布尔什维克的师团穿上了带王室纽扣的英式军装，莫斯科的布尔什维克少数派面对外敌，在全国的根基反倒加固了。我坐在窗前，写写读读，消息一点一点渗进来：『鄂木斯克陷落。高尔察克被枪决。协约国在收拾行李。』这在我看来……蠢。」
+
+
+
+===Original===
+“Quite,” said the bookkeeper Stanitski. It was a curious thing that the bookkeeper Stanitski should not have been seen in Nikolai Vasilievich’s household till the absence of finances in the firm of Nikolai Vasilievich provided him with nothing to record. Nikolai Vasilievich still went to his office every afternoon to talk things over with Stanitski and possibly to keep up the feeling that he was still a businessman; and sometimes Zina would come and see him at his office. Stanitski was glad of these visits; for he would then drop the paper he had been reading﻿—there was absolutely nothing to do﻿—and take part in their conversation. As business gradually dribbled down to nothing, one felt that the bookkeeper Stanitski was becoming less of an employee and more of a friend and hanger-on. He was absolutely indispensable to Nikolai Vasilievich, for Stanitski was an optimist.
+
+===Chinese===
+「可不是。」账房先生斯坦尼茨基说。说来可怪：直到尼古拉·瓦西里耶维奇商号里银钱告罄、再无账可记的时候，账房先生斯坦尼茨基才在尼古拉·瓦西里耶维奇的宅子里露面。尼古拉·瓦西里耶维奇仍每天下午到他的写字间去，同斯坦尼茨基把事情商谈一番，兴许也是为了维持那种自己还是个生意人的感觉；有时季娜也会到写字间来看他。斯坦尼茨基巴不得有这些来访；因为那时他便可以撂下正在读的报纸——实在没事可干——加入他们的谈话。随着买卖渐渐点滴流尽，人们只觉得，账房先生斯坦尼茨基越来越不像个雇员，倒越来越像个朋友兼食客。对尼古拉·瓦西里耶维奇来说，他简直少他不得，因为斯坦尼茨基是个乐天派。
+
+
+
+===Original===
+“Kolchak was impulsive and well-meaning,” said Eisenstein, “but unfortunate in his selection of a task. He dismissed General Ditrich, who wanted to give up Omsk to save the Army, and replaced him by General Saharov, who undertook to keep Omsk; whereon General Saharov lost both Omsk and the Army.”
+
+===Chinese===
+「高尔察克这个人，血气冲动，用心不坏，只是挑错了使命，走了背运。他撤了迪特里希（Ditrich）将军——那位本想放弃鄂木斯克以保全军队——换上了萨哈罗夫（Saharov）将军，此人担保守住鄂木斯克；结果萨哈罗夫将军把鄂木斯克和军队一并丢了。」
+
+
+
+===Original===
+“You Jews,” said the Admiral, “are all damned Bolsheviks.” When the Admiral spoke of Jews he was filled with anger and, curiously, his face assumed a kind of Semitic expression.
+
+“I wasn’t, Admiral,” he said. “I might be one now. There may be a gleam of hope there at least. There’s none here.”
+
+===Chinese===
+「你们这些犹太人，」海军上将说，「全都是该死的布尔什维克。」海军上将一说起犹太人便满腔怒火，而且说来奇怪，他的脸会现出一种闪米特人的神情。
+
+「我先前可不是，海军上将，」他说。「如今倒没准是了。那边好歹还有一线希望。这边可是半点没有。」
+
+
+
+===Original===
+“*I* wasn’t one,” said Kniaz, his eyes and nostrils flaming with passion, “till you Allies made me one!” The room grew still. We all turned round and stared at him. He had come in an hour or so ago, said nothing and consumed a box of chocolates all by himself. For twenty years or more he had said nothing. We felt that he had had ample time to think deep thoughts: and there at last he was pouring them out: giving us the benefit of all these years of silent contemplation: releasing the compressed fervour of his humiliated and downtrodden patriotism.
+
+===Chinese===
+「*我*先前也不是，」公爵说，眼睛和鼻孔里燃着怒火，「是你们这些协约国把我变成了一个！」屋里静了下来。我们都转过身去盯着他。他约莫一个钟头前来的，一言不发，独自个儿吃掉了一整盒巧克力。二十多年了，他一言不发。我们觉得，他有的是充裕的时间去想深沉的思想：而此刻他终于把它们倾倒出来：把他这些年静默观照的进益悉数赐予我们：把他那受尽屈辱、遭人践踏的爱国心压缩而成的炽热，一下子释放出来。
+
+
+
+===Original===
+“Kniaz! Kniaz!” cried Fanny Ivanovna in alarm. “Kniaz!”
+
+But there was no stopping him. He spoke with the tremor and vehemence of a man who had held his tongue for twenty years. He overwhelmed us with surprise, but he seemed no less overwhelmed himself, flushed and marvelling at what was the matter with him. “Why I personally object to your meddling in our affairs,” he cried, “is because it implies the impression as if you could manage your own.” Fearful, flaming words spat from his fiery mouth. “Ireland. India. Egypt.” Etc., etc, etc.
+
+===Chinese===
+「公爵！公爵！」芬妮·伊万诺夫娜惊慌地喊道。「公爵！」
+
+可是拦他不住。他说话，带着一种把舌头锁了二十年的人的颤抖与激烈。他叫我们大吃一惊，可他自己似乎同样招架不住，红着脸，纳闷自己这是怎么了。「我个人之所以反对你们插手我们的事务，」他喊道，「是因为这就给人一种印象，仿佛你们自家的事务倒管得好似的。」惊心动魄、喷着火的话，从他火热的嘴里一口口啐出来。「爱尔兰。印度。埃及。」云云，云云，云云。
+
+
+
+===Original===
+An Admiral contradicted by an adult person not subject to Naval regulations is a man at a disadvantage.
+
+“They are just a pack of damned Bolsheviks, the lot of them, that’s all they are,” said he.
+
+“Jew-led, I suppose,” laughed Eisenstein.
+
+===Chinese===
+一位海军上将，被一个不受海军条例辖制的成年人当面反驳，便成了居于劣势的人。
+
+「他们不过是一伙该死的布尔什维克，全都是，就这么回事。」他说。
+
+「我猜还是犹太人领的头吧。」爱森斯坦笑道。
+
+
+
+===Original===
+“The Russian question,” said the Admiral, “is a very big question, and I do not propose to discuss it here.”
+
+“You have made it into a big question,” they all shouted, “because you had not the imagination to foresee how it would grow into a big question when it was yet a little one.”
+
+“I wonder,” said the Admiral, “if you have held these views consistently throughout the revolution, if you had always been opposed to our help?”
+
+===Chinese===
+「俄国问题，」海军上将说，「是个很大的问题，我不打算在这里讨论它。」
+
+「是你们把它弄成了个大问题，」大家齐声嚷道，「因为你们缺乏想象力，没能在它还是个小问题的时候料到它会长大成大问题。」
+
+「我倒想问问，」海军上将说，「这些见解你是不是整个革命期间一贯坚持的？你是不是从来就反对我们的帮助？」
+
+
+
+===Original===
+“Well,” said Kniaz, “when I thought you would back up a moderate democratic party I was at least more hopeful of the issue.”
+
+“*Which* ‘moderate party,’ pray?”
+
+“Avksentiev’s Government. The Directorate.”
+
+===Chinese===
+「唔，」公爵说，「当年我以为你们会扶持一个温和的民主党派时，我对结局至少还多抱着几分希望。」
+
+「请问*哪个*『温和党派』？」
+
+「阿夫克森季耶夫（Avksentiev）的政府。执政内阁（the Directorate）。」
+
+
+
+===Original===
+“Oh, those!” scoffed the Admiral. “They weren’t much good. They did not believe in armies, and fighting, and that sort of thing.”
+
+===Chinese===
+「哦，那一伙！」海军上将嗤笑一声。「他们不中用得很。他们不相信军队，不相信打仗，还有那一套玩意儿。」
+
+
+
+===Original===
+Kniaz looked up at him and pondered over the Admiral’s uniform and probably thought that fighting, for the gallant sailor, was really an end in itself. And Kniaz concluded with the words: “And now having thoroughly muddled up our issues, you leave us to the tender mercies of the Japanese.” But Sir Hugo, conceiving that they were arguing beside the point, snatched that phrase from him and stepped in between them with much dignity. He must have felt that the occasion called for a clear brain like his own to clear the misunderstanding.
+
+===Chinese===
+公爵抬眼望着他，对着海军上将的军装思量了一番，多半在想：对这位英武的水兵来说，打仗当真本身就是目的。公爵用这样一句话收尾：「如今你们把我们的问题彻底搅成一团糟，却把我们撂给日本人去慈恩大发。」可雨果爵士认定他们争得离了题，便从他这句话上一把夺过话头，端着十足的威严插到两人中间。他想必觉得，此情此景，正需要一颗像他这样清楚的头脑，来把这场误会澄清。
+
+
+
+===Original===
+“I think, Prince Borisov” (and we all stared at Kniaz: it was indeed characteristic that Sir Hugo should be the first to know the Prince’s name), “that you are totally mistaken as to the object of the Allies in Siberia. You use that most unfortunate word ‘invasion.’ There was no question of ‘invasion.’ Our sole object in coming out to Russia, and the Admiral will confirm it, was to establish one indivisible national Russia by creating one strong united Russian Army﻿—and that object, I am glad to say, we have now achieved.”
+
+===Chinese===
+「我认为，鲍里索夫公爵（Prince Borisov）」（我们都瞪眼瞧着公爵：雨果爵士竟是头一个知道公爵姓氏的人，这确实合他的为人），「您对协约国来西伯利亚的目的有着全盘的误解。您用了那个最不幸的字眼『侵略』。根本不存在什么『侵略』的问题。我们远道来俄国的唯一目的——海军上将可以作证——就是建立一个不可分割的民族俄国，其办法是造就一支强大统一的俄国军队——而且我很高兴地说，这个目的如今我们已经达到了。」
+
+
+
+===Original===
+“One national Russia! Excuse me, but﻿—but﻿—but﻿—but if there is any national Russia today it is all on the other side. As for the Russian Army, the only Russian Army now is the Bolshevik Army. The others have all melted away.”
+
+===Chinese===
+「一个民族俄国！对不起，可是——可是——可是——可是，今天倘若真有什么民族俄国，它整个儿都在那一边。至于俄国军队，如今唯一的俄国军队是布尔什维克的军队。其余的都已烟消云散。」
+
+
+
+===Original===
+“Ho! Kniaz is a Bolshevik!” cried Fanny Ivanovna.
+
+“Ho! ho!” cried the others.
+
+===Chinese===
+「嚯！公爵是布尔什维克！」芬妮·伊万诺夫娜喊道。
+
+「嚯！嚯！」其余的人喊道。
+
+
+
+===Original===
+“I will not argue about details, Prince Borisov. I am not a biologist and I don’t dissect. And I don’t propose to be dragged into pedantic microscopic analysis as to which is the particular political party to which the army, for the moment, swears allegiance. I am satisfied that it is a strong *Russian* Army, which it has been our object to create. And I will now say goodbye to you, and I will ask you to accept my very best wishes for the welfare of your great country, sir, and your personal welfare, too. Goodbye.”
+
+===Chinese===
+「我不打算争论细节，鲍里索夫公爵。我不是生物学家，不做解剖。我也不打算让人拖着，去做什么学究气的显微镜分析，去考察军队眼下宣誓效忠的究竟是哪一个政党。我满意的是：它是一支强大的*俄国*军队——这正是我们一直力求造就的。现在我这就向您告辞了，并请您接受我最诚挚的祝愿，先生——祝您伟大国家的昌盛，也祝您本人的安康。再见。」
+
+
+
+===Original===
+The Admiral and Sir Hugo then vanished with Nikolai Vasilievich, and Fanny Ivanovna went after them into the little hall to see them out, while I remained behind.
+
+“Sonia! Vera! Nina!” came from Fanny Ivanovna. “How dark! Light the *elektrichno*!”
+
+===Chinese===
+接着，海军上将和雨果爵士偕同尼古拉·瓦西里耶维奇一同隐没了，芬妮·伊万诺夫娜跟着他们到小门厅去送客，我留在了后面。
+
+「索妮娅！薇拉！尼娜！」芬妮·伊万诺夫娜那边喊道。「好黑呀！把 *elektrichno* 开开！」
+
+
+
+===Original===
+“Why don’t you tell her,” I said to the three sisters, “that it is not ‘*elektrichno*,’ but ‘*elektrichestvo*’?”
+
+“We’ve told her hundreds of times,” they replied in unison, “but she will have it her own way ‘*elektrichno*’ and ‘*elektrichno*.’ ”
+
+===Chinese===
+「你们怎么不告诉她，」我对三姐妹说，「那不是『*elektrichno*』，是『*elektrichestvo*』（俄语的『电』）？」
+
+「我们跟她说过几百遍啦，」她们齐声答道，「可她偏要照她自个儿的说法，『*elektrichno*』呀『*elektrichno*』的。」
+
+
+
+===Original===
+The Admiral’s departure had set the ball spinning. Very soon the bulk of them was gone. And then the incredible happened. The three American boys arrived and took the three sisters to a dance. And on the eve of my departure! I heard their laughing voices in the street, as the door closed upon them. That settled it. How they enjoyed themselves! How they enjoyed life! As for me, I would have to go home and pack.﻿ ﻿… That settled it.
+
+===Chinese===
+海军上将一走，散场便如滚球一般动了起来。不多时，人已去了大半。接着，难以置信的事情发生了：三个美国小伙子来了，带三姐妹去跳舞。偏偏在我动身的前夜！门在他们身后合上，我听见他们在街上的欢声笑语。这下子全定了。他们玩得多痛快！他们多会享受生活！至于我，只好回家去收拾行李。……这下子全定了。
+
+
+
+===Original===
+I sat alone with Nikolai Vasilievich and Fanny Ivanovna.
+
+“Wasn’t Kniaz great?” said Nikolai Vasilievich.
+
+“Who could have expected such eloquence from Kniaz?” said Fanny Ivanovna.
+
+===Chinese===
+我单独同尼古拉·瓦西里耶维奇和芬妮·伊万诺夫娜坐着。
+
+「公爵方才了不起吧？」尼古拉·瓦西里耶维奇说。
+
+「谁能料到公爵竟有这样一副口才？」芬妮·伊万诺夫娜说。
+
+
+
+===Original===
+“Last night,” said Nikolai Vasilievich, “Fanny Ivanovna and Kniaz sat alone and drank. They were quite drunk when I got home.” And he laughed in a sad, kindly manner.
+
+“We only had a little port,” said Fanny Ivanovna. “Kniaz drank but said nothing. He *is* a funny man. He bought some live chickens, and he keeps telling me every day at supper that he will bring me fresh eggs as soon as the chicks grow up and begin to lay. His contribution, you see, to the supper he consumes here! The chickens have had time to grow into old hens﻿—but the eggs are not forthcoming. And when I say to him, ‘Kniaz, what about these eggs?’ he answers in a tone as though I had wronged him, ‘But, Fanny Ivanovna, they are only chickens yet.’ ”
+
+===Chinese===
+「昨天夜里，」尼古拉·瓦西里耶维奇说，「芬妮·伊万诺夫娜和公爵两个单独对坐喝酒。我到家时，他们已醉得可以。」说着他笑了，笑得又凄然又慈和。
+
+「我们只喝了一点波特酒，」芬妮·伊万诺夫娜说。「公爵光喝不说。他*真是*个怪人。他买了几只活鸡，天天吃晚饭的时候都对我说，等小鸡长大、开始下蛋了，就给我送新鲜鸡蛋来。您瞧，这就算是他对他在这里吃掉的晚饭的一份贡献！那些鸡早来得及长成老母鸡了——可鸡蛋迟迟不见下出来。我对他说：『公爵，鸡蛋的事怎么样啦？』他却用一种仿佛我亏待了他的腔调答道：『可是，芬妮·伊万诺夫娜，它们还只是小鸡呀。』」
+
+
+
+===Original===
+“He is always borrowing money from me,” said Nikolai Vasilievich, “and he owes me many hundred thousand roubles﻿—we have lost count, what with the exchange!﻿—and two days ago he borrowed forty roubles just to pay his cab. He plays cards all day, and yesterday he won twenty thousand roubles; and when Fanny Ivanovna suggested that he should pay me back, at any rate some of his debt, he gave me back the forty roubles!” Nikolai Vasilievich smiled again in a sad and kindly manner. What beautiful and kindly eyes he had.﻿ ﻿…
+
+===Chinese===
+「他老跟我借钱，」尼古拉·瓦西里耶维奇说，「欠了我好几十万卢布——都记不清账了，汇率一变再变！——前两天还借了四十卢布，专为付车钱。他整天打牌，昨天赢了两万卢布；芬妮·伊万诺夫娜暗示他该还我点钱，好歹还上一部分，他就把那四十卢布还给了我！」尼古拉·瓦西里耶维奇又笑了，还是那样又凄然又慈和。他有一双多么美丽、多么慈和的眼睛啊。……
+
+
+
+===Original===
+And then we talked of Petersburg and the old days, of prewar Easter, and their charming house in the Mohovaya.
+
+“And do you remember the *Three Sisters*, Nikolai Vasilievich?”
+
+===Chinese===
+后来我们谈起彼得堡和旧日时光，谈起战前的复活节，谈起他们在莫霍瓦亚街那所可爱的宅子。
+
+「您还记得《三姐妹》（*Three Sisters*）吗，尼古拉·瓦西里耶维奇？」
+
+
+
+===Original===
+“Don’t I! I was so wild that night because I had to miss an appointment I had made with Zina. Oh, I was so wild that night.﻿ ﻿…” He looked at his watch.
+
+“Well!” he said, and rose, yawning. “I’ve got to go.”
+
+===Chinese===
+「怎么不记得！那天夜里我别提多懊恼了，因为我失了同季娜约好的一桩约会。唉，那天夜里我可真是懊恼极了。……」他看了看表。
+
+「好啦！」他说，打着哈欠站起身。「我该走了。」
+
+
+
+===Original===
+He put on his coat, for the night was fresh and damp, and his goloshes, as the roads were muddy. We heard the door close on him as he went out.
+
+“Always going to Zina’s?”
+
+“Yes,” said Fanny Ivanovna. “But it’s quite all right. They play cards there every night.” And then added for further reassurance: “He is passionately fond of cards﻿ ﻿… and it keeps him occupied.﻿ ﻿…”
+
+===Chinese===
+他穿上大衣——夜里清凉而潮湿——又蹬上套鞋，因为路上泥泞。我们听见他出门时，门在他身后关上了。
+
+「总是往季娜那儿去？」
+
+「是啊，」芬妮·伊万诺夫娜说。「不过不打紧。他们那儿每天晚上打牌。」随后又添一句，好教人格外放心：「他痴爱打牌……这也让他有营生干。……」
+
+
+
+===Original===
+“And do you remember that other play﻿ ﻿… at the Saburov?”
+
+“Yes,” she said. “Yes.﻿ ﻿… Oh, what was the ending of that play? We had to leave before the end. I was curious how it would end. But I think you stayed to the last?”
+
+===Chinese===
+「您还记得另一出戏……在萨布罗夫剧院（the Saburov）演的那出吗？」
+
+「记得，」她说。「记得。……哦，那出戏的结尾是什么来着？我们没等到终场就得走了。我一心想知道它怎么收场。不过我想，您是看到最后的吧？」
+
+
+
+===Original===
+“Yes.﻿ ﻿… She is waiting for him to come back to her. She is waiting confidently because he has left his silk hat on the table. So she is waiting. But his valet comes and takes the hat; and she breaks down﻿—and curtain!”
+
+===Chinese===
+「是的。……她在等他回到她身边来。她等得笃定，因为他把大礼帽留在了桌上。于是她就这么等着。可他的贴身男仆来了，把帽子取走了；她便撑不住了——落幕！」
+
+
+
+===Original===
+“Oh,” she said.
+
+“Nikolai Vasilievich liked it,” I observed.
+
+“Did he like it?”
+
+===Chinese===
+「哦。」她说。
+
+「尼古拉·瓦西里耶维奇喜欢那出戏。」我说。
+
+「他喜欢吗？」
+
+
+
+===Original===
+She did not like it. By her face I could see that she did not like his liking it. It was as if the thing was peculiarly discordant with her own mood and trend of thought, as if she feared, against her hope, that Nikolai Vasilievich, in spite of all, might one day follow the example of the gentleman with the silk hat﻿ ﻿… and send Stanitski to her for his suits and underclothes.
+
+===Chinese===
+她不喜欢。从她的脸色我看得出来，他喜欢那出戏，她不喜欢。那件事仿佛同她自己的心境和思路格外不谐，仿佛她担心——尽管这与她的期望相违——尼古拉·瓦西里耶维奇不管怎样，终有一天会学那位戴大礼帽的先生的样……而打发斯坦尼茨基上她这儿来，取他的西装和贴身衣物。
+
+
+
+===Original===
+She brooded.
+
+“How long ago it seems,” she said at last. “To think how long ago!﻿ ﻿… and we are still the same. Nothing has changed﻿ ﻿… nothing. Then it was the climax, and we held our breath expecting that now﻿ ﻿… now something *must* happen. Nothing happened. Then our whole life stood on edge, and the edge was sharp. We felt that the crisis could not last. We waited for an explosion. But it never came. The crisis still dragged on: it lapsed into a perpetual crisis; but the edges blunted. And nothing happened. Life drags on: a series of compromises. And we drag along, and try to patch it up﻿ ﻿… but it won’t. And it won’t break. And nothing happens. Nothing ever happens. Nothing happens.﻿ ﻿…”
+
+===Chinese===
+她默默出神。
+
+「显得多么久远了，」她终于开口。「想想有多久远了！……可我们还是原样。什么都没有变……什么都没有。那时候正是顶点，我们屏住呼吸，只等着这时……这时*必定*要出什么事了。什么也没有出。后来，我们整个的生活竖在了刃口上，而刃口是锋利的。我们觉得这危机维持不了多久。我们等着一场爆炸。可它始终没有来。危机依旧拖着：它陷成了一场永久的危机；只是刃口磨钝了。而什么也没有发生。生活拖着：一连串的妥协。我们也一路拖着走，想把日子补缀起来……可补不上。可它也断不了。而什么也不发生。从来不曾发生过什么。什么也不发生。……」
+
+
+
+===Original===
+“When I was very young,” I said, “I thought that life must have a plot, like a novel. But life is most unlike a novel; more ludicrous than a novel. Perhaps it is a good thing that it is. I don’t want to be a novel. I don’t want to be a story or a plot. I want to live my life as a life, not as a story.”
+
+===Chinese===
+「我很年轻的时候，」我说，「以为生活必定得有个情节，像一部小说。可生活一点也不像小说；比小说更荒唐。或许这样倒是件好事。我不想做一部小说。我不想做一篇故事、一个情节。我要把我的生活当作生活来过，而不是当作故事。」
+
+
+
+===Original===
+“Yes,” she said, pursuing her own thought. “Nothing happens. *Nothing.﻿ ﻿…*”
+
+The black night gazed through the window. The samovar produced melancholy notes. Tea was getting cold on the table.
+
+===Chinese===
+「是啊，」她说，仍顺着她自己那条思路。「什么也不发生。*什么也不。……*」
+
+黑夜隔着窗子凝望进来。茶炊发出忧郁的声响。桌上的茶渐渐凉了。
+
+### XII / 十二
+
+===Original===
+
+“Would she come?” I thought, as next morning we drove off to the wharf. We passed a lonely square with a solitary Chink with a tin sword. That was the last we saw of Vladivostok.
+
+The family came to see us off in practically its full strength. But she did not come. That settled it.
+
+===Chinese===
+
+「她会不会来呢？」——第二天早晨，我们乘车动身去码头的时候，我心里这样想着。途中我们驶过一座冷冷清清的广场，广场上只有一个孤零零的中国佬，手里握着一把锡剑。这就是我们看到的符拉迪沃斯托克的最后一眼。
+
+一家人差不多倾巢出动，来给我们送行。可是她没有来。这一下，事情就算定了。
+
+===Original===
+
+Nikolai Vasilievich was unshaven﻿—a perfectly correct omission in a Russian gentleman. He wore blue spectacles, a bowler hat, a summer coat and goloshes. On the pier we talked of the political situation. The Admiral repeated but one phrase: “We are not to blame.” The Russian General shook his head and blamed some vague, unknown power in rather vague, indefinite terms with a rather vague, indefinite blame, and then summed up the situation with “I told you so!” though the substance of his telling was all very mysterious. But both fools and wise men alike had long given up the attempt to discover any meaning whatsoever in this resplendent General’s utterances; and if they listened to him at all, their attention was usually concentrated on his face or uniform or any other object near at hand.
+
+===Chinese===
+
+尼古拉·瓦西里耶维奇没有刮脸——对一位俄国绅士来说，这是一种完全得体的疏略。他戴着蓝色眼镜和圆顶礼帽，身穿夏季外套，脚蹬套鞋。在码头上，我们谈起了政治局势。海军上将来回只说一句话：「这不是我们的错。」俄国将军摇着头，用相当含糊、说不明白的措辞，带着相当含糊、说不明白的责难，把事情归罪于某种含糊的、无名的势力，随后又拿一句「我早就说过！」给局势下了总断——尽管他到底说过些什么，始终神秘得很。可是无论傻瓜还是智者，早已放弃了从这位光彩夺目的将军的言语里探出任何含义的尝试；即便还听他讲话，人们的注意力通常也集中在他那张脸上、那身制服上，或是近旁随便什么别的东西上。
+
+===Original===
+
+She had not come. That settled it.
+
+It rained, as on the day we arrived.
+
+===Chinese===
+
+她终究没有来。这一下，事情就算定了。
+
+天下着雨，同我们抵达的那天一样。
+
+===Original===
+
+Then the Admiral came up to Nikolai Vasilievich to say goodbye. “Well, Nikolai Vasilievich,” he said, “what will you do?”
+
+“Well﻿ ﻿… I’ll wait,” said Nikolai Vasilievich. “I don’t think it can be long now.﻿ ﻿…”
+
+===Chinese===
+
+随后，海军上将近前同尼古拉·瓦西里耶维奇道别。「唔，尼古拉·瓦西里耶维奇，」他说，「您往后打算怎么办呢？」
+
+「唔……我就等着吧，」尼古拉·瓦西里耶维奇说。「我看，眼下不会拖得太久了。……」
+
+## Part IV Nina / 第四部 尼娜
 
 ### I / 一
 
@@ -5402,2898 +8035,265 @@ Then, as our talk continued, I became aware of awful symptoms of Uncle Kostia’
 ===Chinese===
 后来，随着我们的谈话继续下去，我察觉出科斯佳叔叔病情的可怕征候。科斯佳叔叔言之凿凿地向我保证：他从来就没有过父亲——他是他祖父的儿子。待我指出，这一处省略依我看未免失之荒诞，他竟一本正经地答道，他不「明白」这话。
 
-===Original===
-To 
-
- Katherine Mansfield
-
-===Chinese===
-献给
-
-凯瑟琳·曼斯菲尔德
-
-### I / 一
-
-===Original===
-
-And then it struck me that the only thing to do was to fit all this into a book. It is the classic way of treating life. For my ineffectual return to Vladivostok is the effectual conclusion of my theme. And the harbour has been strangely, knowingly responsive. It has sounded the note of departure, and the tall stone houses of the port seem to brood as I walk below, and “set the tone.” And because of this and the sense that I am marking time till the big steamer comes and bears me home to England I am eagerly retrospective.﻿ ﻿…
-
-===Chinese===
-
-随后我猛然醒悟，唯一可做的事，便是把这一切写进一本书里去。这是料理人生的经典办法。因为我这徒劳无功的符拉迪沃斯托克之行，恰是我这个主题的有效收束。而海港也一直奇怪地、心照不宣地应和着我。它奏响了启程的音符；我在底下走过时，港口那些高耸的石砌房屋仿佛都在凝思冥想，替全书「定下基调」。正因为这个，又因为自觉是在原地踏步，单等那艘大轮船开来、载我回英国，我便急切地追怀起往事来。……
-
-===Original===
-
-When the *Simbirsk*, of the Russian Volunteer Fleet, had at last completely vanished, carrying away the three sisters to Shanghai, I came back to my room at the hotel. I had just moved in there. It was a bare and dingy room in a small and shabby hostel. A bed was eventually provided, but in lieu of bedsheets I was to lie on a dirty tablecloth which was to serve again as tablecloth next morning when I had my breakfast.
-
-===Chinese===
-
-待到俄国义勇舰队的辛比尔斯克号（*Simbirsk*）载着三姐妹开往上海、终于彻底消失不见之后，我便回到自己在旅馆里的房间。我是刚刚搬进去的。那是一间空落落、黑黢黢的屋子，在一家人又小又破的客栈里。床好歹总算给弄来了一张，只是没有床单，我只好躺在一块脏桌布上；而这桌布到第二天早晨我吃早饭的时候，还要再当一回桌布。
-
-===Original===
-
-“Is this sheet clean?” I asked.
-
-“Yes,” said the boy-attendant.
-
-===Chinese===
-
-「这床单干净吗？」我问。
-
-「干净的。」小茶房答道。
-
-===Original===
-
-“Quite clean?”
-
-“Quite.”
-
-===Chinese===
-
-「真干净？」
-
-「真干净。」
-
-===Original===
-
-“Sure nobody slept on it?”
-
-“Nobody. Only the boss.”
-
-===Chinese===
-
-「管保没人睡过？」
-
-「没人。只有老板。」
-
-===Original===
-
-Big drops like tears fell on the windowpane and instantly made room for others. A ruined writing-table stood in the corner. I sat down. I fingered a typically Russian pen with a no less typically Russian nib, such as one is likely to encounter in almost any Russian government department, and dipping it repeatedly into ink that was like syrup, I made a bold beginning.
-
-When night came I lay there on the tablecloth, hungry and worried by enormous hungry bugs that bit like dogs, and thought of Nina, Sonia, Vera, Nikolai Vasilievich and his unconventional family. In the morning the rain ceased.
-
-===Chinese===
-
-大颗大颗的雨点，像眼泪似的落在窗玻璃上，转眼便给后来者让出了位置。角落里立着一张破败的写字台。我坐了下来。我摩挲着一支地道的俄国钢笔，笔尖也一样地道地俄国，就是人们在几乎任何一个俄国政府部门里都会碰到的那一路；我把它一遍又一遍地蘸进糖浆似的墨水里，大着胆子开了个头。
-
-入夜以后，我便躺在那块桌布上，饿着肚子，又被一群同样饿着肚子、咬起人来像狗一样凶的大臭虫搅得不堪其扰，心里想着尼娜、索妮娅、薇拉，想着尼古拉·瓦西里耶维奇和他那不守成规的一家人。早晨，雨停了。
-
-===Original===
-
-I paced the country, now in the embrace of autumn. I wandered in remote places by the sea, in the abandoned park that used to be a park essentially for lovers, and thought of them. Here the foliage was more dense, the corners more secluded, the disorder more magnificent. I sat on an old bench that had names and initials cut out with a penknife, under the trees turning gold and auburn, and shivered in the sharp autumn wind that sent the fallen yellow leaves whirling down the alley. And the vast sea of Russian life seemed to be closing over me.﻿ ﻿…
-
-===Chinese===
-
-我在乡野间踱步，此刻乡野已在秋天的怀抱里。我在海边僻远的地方游荡，走进那座荒废的公园——从前，它本是一座基本上专为情侣们设的公园——心里想着他们。这儿的枝叶更浓密，角落更幽僻，荒芜也更显出气派。我坐在一把旧长椅上，椅面上刻满了用小刀抠出来的名字和姓名缩写；头顶的树木正转为金黄与赭红，尖利的秋风卷着落下的黄叶、顺着园中小径打着旋儿刮过去，冻得我直打哆嗦。而俄国生活那浩瀚的大海，仿佛正从我头顶上合拢过来。……
-
-### II / 二
-
-===Original===
-
-It was somewhat in the manner of an Ibsen drama with retrospective revelations that I was initiated into the complicated affairs of the Bursanov family. I had been asked to call by the three sisters, all speaking simultaneously﻿—a charming bouquet, the queen among whom I recognized only too well, and I called on them one evening in midsummer at their dacha, at a seaside place ten versts from Petersburg, a little bashful perhaps for I had not been invited by their elders; and I was met by the “bouquet” in the hall of the little wooden structure that hung out above the sea. They sprang out to me successively, introducing themselves in order of age.
-
-===Chinese===
-
-我之得窥布尔萨诺夫家（Bursanovs）那团千头万绪的家事，多少带着几分易卜生（Ibsen）戏剧回溯揭秘的味道。三姐妹邀我去做客，三个人同时开腔——好一束迷人的花，其中那朵女王，我认得再清楚不过。仲夏的一个傍晚，我到她们的乡间别墅（dacha）去拜访，那是个海滨地方，离彼得堡（Petersburg）十俄里（verst）；我心里或许有点局促，因为请我的并不是她们的长辈。那束「花」在小木屋的门厅里迎住了我——小屋悬探在大海的上头。她们挨个儿朝我蹦出来，按年龄长幼自报家门。
-
-===Original===
-
-“Sonia!”
-
-“Nina!”
-
-“Vera!”
-
-===Chinese===
-
-「索妮娅（Sonia）！」
-
-「尼娜（Nina）！」
-
-「薇拉（Vera）！」
-
-===Original===
-
-They were then sixteen, fifteen and fourteen. I think I had told them that day when I had first spoken to them that I could not for the life of me distinguish one from the other, and had deliberately mixed up their names. It was, of course, poor fun, but they, then almost children, had seemed grateful for it and giggled, possibly for want of anything better.
-
-===Chinese===
-
-她们那年分别是十六岁、十五岁和十四岁。我想，初次同她们搭话的那天，我就对她们说过：我死活分不清谁是谁，还故意把她们的名字搅混。这当然算不得多高明的玩笑，可她们——当时差不多还是孩子——竟像领了情似的咯咯直笑，也许只是因为没有更好的事可笑。
-
-===Original===
-
-I was led into a room full of people whose relationship I did not yet comprehend. By the presiding posture over the samovar I thought that I could recognize the mother, and I walked up to her, and she put me at my ease, talking Russian, I noticed, with an unmistakably German accent.
-
-===Chinese===
-
-人家把我领进一间坐满人的屋子，这些人彼此是什么关系，我还理不出头绪。凭那一副端坐茶炊（samovar）前、执掌一切的架势，我想我认出了母亲，便走上前去；她几句话便让我自在起来。我注意到，她讲的俄语带着一耳朵就听出来的德国腔。
-
-===Original===
-
-“You don’t any of you resemble your mother very much,” I told Nina afterwards.
-
-“She is not our mother,” Nina said. “She is﻿ ﻿… Fanny Ivanovna.”
-
-===Chinese===
-
-「你们几个，谁都不大像你们的母亲，」事后我对尼娜说。
-
-「她不是我们的母亲，」尼娜说。「她是……芬妮·伊万诺夫娜（Fanny Ivanovna）。」
-
-===Original===
-
-I should not have thought that that youngish-looking, rather short but handsome man, well dressed but somewhat sluggish in his bearing, was their father, by the negligent, almost contemptuous manner in which his daughters treated him. But Nina called out “Papa!” and he turned round, and then I saw that she had his eyes, those steel-grey eyes softened by a charming, disquieting, sidelong look that was hers to give; and every now and then she would look straight into your eyes﻿—anybody’s eyes﻿—down into your very soul, bathing her soul in your soul, causing you to feel as though you were indeed “the only man who really mattered in the world.”
-
-===Chinese===
-
-单看女儿们待他那种怠慢的、近乎轻蔑的样子，我本不会想到，那个看着还年轻、个子不高却眉目俊美的男人——衣着体面，举止却有些倦怠——竟是她们的父亲。可是尼娜喊了声『爸爸！』他转过身来，我这才看出：她那双眼睛正是他的眼睛；那双钢灰色的眼睛，让一种迷人的、搅得人心神不宁的斜睨给望软了——那一望，唯有她给得出。时不时地，她会直直望进你的眼睛——不论是谁的眼睛——一直望进你的灵魂深处，把她的灵魂浸到你的灵魂里，叫你觉得自己当真是『世上唯一真正要紧的男人』。
-
-===Original===
-
-And Fanny Ivanovna pestered the life out of Nikolai Vasilievich (that was their father) by always asking silly questions, and Nikolai Vasilievich would look bored and sullen and would wave his hand at her as if she were a pestering fly and say:
-
-“Drop it!”
-
-===Chinese===
-
-再说芬妮·伊万诺夫娜，尽拿些傻问题把尼古拉·瓦西里耶维奇——也就是她们的父亲——纠缠得死去活来；尼古拉·瓦西里耶维奇便摆出一副又腻烦又阴沉的脸色，朝她挥手，像轰一只缠人的苍蝇，说道：
-
-「打住！」
-
-===Original===
-
-Or he would imitate in an unkindly manner the preposterous way in which Fanny Ivanovna talked Russian. “*Elektrichno!* How often have I told you that it’s *elektrichestvo*?”
-
-“It’s all the same,” said she.
-
-===Chinese===
-
-再不然，他就刻薄地学芬妮·伊万诺夫娜那副荒唐的俄语腔。「*Elektrichno*！（电！）这话我跟你说多少回了，是*elektrichestvo*！」
-
-「还不是一回事，」她说。
-
-===Original===
-
-Then the three sisters insisted on dancing the one-step and the hesitation-waltz, at that time just coming into vogue abroad, while Nikolai Vasilievich was ordered to play some wretched tune on the piano over and over again. And I thought to myself: What a bouquet!
-
-===Chinese===
-
-随后，三姐妹执意要跳一步舞曲（one-step）和犹豫华尔兹（hesitation-waltz）——那些舞当时在国外才刚时兴起来——又支使尼古拉·瓦西里耶维奇在钢琴上把一支蹩脚的曲子翻来覆去弹个没完。我暗自想道：好一束花！
-
-===Original===
-
-The ravishing experiment over, it was suggested at dinner that we should all go to the local theatre to see Chekhov’s *Three Sisters*.
-
-“Very well,” said Fanny Ivanovna, “but Nikolai Vasilievich must come with us. That is the condition.”
-
-Nikolai Vasilievich frowned.
-
-===Chinese===
-
-这场迷人的试验收了场，晚饭时有人提议，大家一道去本地戏院看契诃夫（Chekhov）的《三姐妹》（*Three Sisters*）。
-
-「很好，」芬妮·伊万诺夫娜说，「不过尼古拉·瓦西里耶维奇必须同我们一起去。这是条件。」
-
-尼古拉·瓦西里耶维奇皱起了眉头。
-
-===Original===
-
-“You’ll be too many in the box as it is.”
-
-“We can take two boxes,” I suggested.
-
-“There is no excuse, Nikolai,” cried Fanny Ivanovna. And a dark shadow flitted across the handsome face of Nikolai Vasilievich. But still I did not understand.
-
-===Chinese===
-
-「就这么些人，包厢里本来就已经坐不下了。」
-
-「我们可以要两个包厢，」我提议。
-
-「这下可没有借口了，尼古拉，」芬妮·伊万诺夫娜嚷道。一道阴影掠过尼古拉·瓦西里耶维奇那张英俊的脸。可我还是不明白。
-
-===Original===
-
-It was not till the end of the second act of the *Three Sisters* that I had an inkling, my first intuition, that all was not well with the Bursanov family.
-
-===Chinese===
-
-直到《三姐妹》第二幕演到收场，我才隐约觉出——这是我最初的直觉——布尔萨诺夫家并非事事安稳。
-
-===Original===
-
-You know the manner of Chekhov’s writing. You know the people in his plays. It seems as though they had all been born on the line of demarcation between comedy and tragedy﻿—in a kind of No Man’s Land. Fanny Ivanovna and the three sisters watched the play with intense interest, as if the *Three Sisters* were indeed their own particular tragedy. I sat behind Nina, and watched with that stupid scepticism that comes from too much happiness. To me, buoyant and impatient, the people in the play appeared preposterous. They annoyed me. They distressed me intensely. Their black melancholy, their incredible inefficiency, their paralysing inertia, crept over me. How different, I thought, were those three lovable creatures who sat in our box. How careless and free they were in their own happy home. The people in the play were hopeless.
-
-===Chinese===
-
-你们知道契诃夫行文的调子。你们也知道他戏里那些人物。他们仿佛全都生在喜剧与悲剧的分界线上——生在某种「无人地带」里。芬妮·伊万诺夫娜和三姐妹看戏看得津津有味，仿佛这《三姐妹》当真是她们自家独有的悲剧。我坐在尼娜身后，怀着那种幸福过了头的人才有的愚蠢的怀疑，看着台上。在我——一个心高气扬、急不可耐的人——眼里，戏里的人物显得荒唐透顶。他们惹恼我。他们叫我痛苦到极点。他们那黑沉沉的忧郁，那难以置信的百无一能，那叫人瘫软的惰性，悄悄爬上我的心头。我想，坐在我们包厢里的那三个可爱的人儿，多么不同啊。她们在自己快活的家里，多么无忧无虑、自由自在。戏里那些人，是无可救药了。
-
-===Original===
-
-“Good God!” I cried and grasped Nikolai Vasilievich by the arm as the curtain fell upon the second act. “How can there be such people, Nikolai Vasilievich? Think of it! They can’t do what they want. They can’t get where they want. They don’t even know what they want. They talk, talk, talk, and then go off and commit suicide or something. It is a hysterical cry for greater efforts, for higher aims﻿—which to themselves, mind you, are vague and unintelligible﻿—and a perpetual standstill. It’s like Faust in Gounod’s opera who takes the hand of Marguerite in prison and cries, ‘We flee! We flee!’ while making no visible effort to quit the middle of the stage. Why can’t people know what they want in life and get it? Why can’t they, Nikolai Vasilievich?”
-
-===Chinese===
-
-「天哪！」第二幕落幕时，我喊了起来，一把抓住尼古拉·瓦西里耶维奇的胳膊。「世上怎么会有这样的人，尼古拉·瓦西里耶维奇？您想想看！他们想做的事，做不成。他们想去的地方，到不了。他们连自己想要什么都不知道。他们谈啊，谈啊，谈啊，然后走开去自杀，或是干出点别的什么来。那是一声歇斯底里的呼喊，喊着要更大的努力、更高的目标——请注意，那些目标对他们自己来说也是模糊而不可解的——可同时又是一味的停滞不前。就像古诺（Gounod）歌剧中那个浮士德（Faust），在监狱里握住玛格丽特（Marguerite）的手，喊道：『我们逃吧！我们逃吧！』身子却看不出半点要离开舞台中央的意思。为什么人们不能知道自己一生要什么、并且得到它呢？为什么就不能呢，尼古拉·瓦西里耶维奇？」
-
-===Original===
-
-Nikolai Vasilievich sat still and silent and very sad. He shook his head gravely and his face darkened.
-
-“It’s all very well,” he said slowly, “to *talk*. Life is not so simple. There are complications, so to speak, entanglements. It cuts all ways, till﻿ ﻿… till you don’t know where you are. Yes, Andrei Andreiech.﻿ ﻿…”
-
-===Chinese===
-
-尼古拉·瓦西里耶维奇坐着一动不动，一言不发，十分伤心。他郑重地摇了摇头，脸色沉了下来。
-
-「*说*自然容易，」他慢吞吞地说。「生活可不是这么简单。总有些个复杂，可以说，有些个纠缠。它四面八方地乱割，割到……割到你不知道自己身在何处。是啊，安德烈·安德烈伊奇。……」
-
-===Original===
-
-He sighed and paused before he spoke again.
-
-“Chekhov,” he said at last, “is a great artist.﻿ ﻿…”
-
-===Chinese===
-
-他叹了口气，顿了一顿，才又开口。
-
-「契诃夫，」他终于说，「是一位伟大的艺术家。……」
-
-===Original===
-
-I walked home with them to their dacha along the dark and muddy road﻿—it had been raining while we were in the theatre﻿—Nina clinging to my arm.
-
-===Chinese===
-
-我同他们一路走回她们的乡间别墅，道路又黑又泥泞——我们看戏的当儿下过雨——尼娜紧紧挽着我的胳膊。
-
-### III / 三
-
-===Original===
-It was on one of those long, happy evenings which it had now become my custom to spend regularly at their large, luxurious flat in the Mohovaya in St. Petersburg, that I was further initiated into the domestic affairs of the Bursanov family.
-
-They had been sitting silently for a time. Nina seemed sad; Sonia and Vera sulky. It was twilight, but no one had thought of switching on the light. No one would dance. I played the piano for a while, and then stopped.
-
-===Chinese===
-正是在这样一个漫长而快乐的傍晚——如今定期到他们那套坐落在圣彼得堡（St. Petersburg）莫霍瓦亚街的宽大豪华宅邸里消磨这样的傍晚，已经成了我的习惯——我又进一步得窥布尔萨诺夫家的家务内情。
-
-他们一家已经默坐了一阵。尼娜像是伤心；索妮娅和薇拉绷着脸。天色已是薄暮，却谁也没想到开灯。谁也不肯跳舞。我弹了一阵钢琴，随后也停了。
-
-===Original===
-“What is the matter, Nina?” I asked.
-
-She was silent, and then said in her childish open manner, “Oh, Papa and Fanny Ivanovna.”
-
-===Chinese===
-「你怎么了，尼娜？」我问道。
-
-她不作声，随后用她那孩子气的坦率口吻说道：「唉，是爸爸和芬妮·伊万诺夫娜。」
-
-===Original===
-“What have they done?”
-
-“They are always quarrelling, always, always, always.”
-
-I paused, hating to appear intrusive.
-
-===Chinese===
-「他们做了什么呀？」
-
-「他们老是吵，老是、老是、老是吵。」
-
-我顿了一顿，不愿显得爱打听。
-
-===Original===
-“You know,” she said in that half humorous, half serious way she had of speaking, and then paused a little, and then decided to have it out.
-
-“Papa and Fanny Ivanovna are not﻿ ﻿… legally married.”
-
-===Chinese===
-「您是知道的，」她用她那半带诙谐、半带认真的口吻说着，又略停了停，末了决意索性说个明白。
-
-「爸爸和芬妮·伊万诺夫娜并没有……正式结婚。」
-
-===Original===
-“I know,” I said.
-
-“How did you know?”
-
-“I suspected it.”
-
-===Chinese===
-「我知道。」我说。
-
-「您怎么知道的？」
-
-「我早疑心是这么回事。」
-
-===Original===
-“Did Vera tell you?”
-
-“I didn’t!” cried Vera in loud protest. She was fourteen, but tried to look two years older, and indeed succeeded. “I’d never dream of telling such a thing.”
-
-She was shocked and angry at the unjust accusation so provokingly flung at her. It had seemed to me for some time past that there was no love wasted between Vera and her two elder sisters. Vera was different.
-
-===Chinese===
-「是薇拉告诉您的？」
-
-「我没有！」薇拉高声抗议。她十四岁，却竭力要显得大上两岁，而且也确实做到了。「这种事我做梦也不会说出去。」
-
-这样一件冤屈事如此撩人地劈头扔到她身上，她又惊又恼。有一阵子在我看来，薇拉同她两位姐姐之间，本就没有多少情分。薇拉是另一种人。
-
-===Original===
-“We can’t stand this any longer,” said Sonia. “I am sick to death of their quarrelling. Day and night, day and night.﻿ ﻿… If they’d only stop at least when we have guests. But no, they are worse than ever then.”
-
-===Chinese===
-「这个我们再也受不了啦。」索妮娅说。「他们吵得我烦死了。白天黑夜，白天黑夜……哪怕家里有客人的时候收一收也好啊。可是不，偏偏那时候吵得更凶。」
-
-===Original===
-I could bear her out there﻿—that is, if I were really classed as a guest. For I was, rather, what Nikolai Vasilievich called “*svoy chelovek*,” one of the family, so to speak, and in my presence Nikolai Vasilievich and Fanny Ivanovna certainly let themselves go. They were like cat and dog. There was no mercy shown, no gallantry displayed. Nikolai Vasilievich gibed at her, imitating her murderous Russian with a malicious skill that set the room shrieking with laughter. Fanny Ivanovna, her white face flushing in patches of unwholesome pink, would writhe with pain, and, having gathered her forces, give back as good as she got. Nikolai Vasilievich would snatch out some isolated word that she had mispronounced and, adding some pepper of his own, would fling it into the audience of friends and strangers that he had asked to dinner, and so pluck out the sting at her expense.
-
-===Chinese===
-这一点我可以作证——那就是说，倘若我真能列入客人一类的话。因为我与其说是客人，不如说是尼古拉·瓦西里耶维奇口中的「*svoy chelovek*」（俄语：自己人），可谓自家人了；而当着我的面，尼古拉·瓦西里耶维奇同芬妮·伊万诺夫娜的确是放开手脚、毫无顾忌。他们俩活像猫和狗。留情是没有的，斯文也不讲的。尼古拉·瓦西里耶维奇讥嘲她，凭一手缺德的功夫摹仿她那足以把俄语谋杀掉的腔调，逗得满屋子人尖声大笑。芬妮·伊万诺夫娜苍白的脸上一块块泛起不健康的桃红，难受得直扭动，可等她攒足了劲头，回敬出去的也同挨到的一样狠。尼古拉·瓦西里耶维奇会从她的话里揪出某个念走了音的孤零零的字眼，再添上自家的几粒胡椒面，抛给他请来吃饭的满座朋友和生客，如此便把那根刺拔了出来——代价全由她出。
-
-===Original===
-“I’m sick of home,” Sonia said. “I shall run away.”
-
-“How can you run away?”
-
-“I’ll marry and run away.”
-
-===Chinese===
-「这个家我待腻了，」索妮娅说。「我要离家出走。」
-
-「你怎么走得脱呢？」
-
-「我一嫁人就走了。」
-
-===Original===
-“No one will marry her,” said Vera from her perch in the far corner.
-
-Nina sat mute, wearing her natural expression, half serious, half ironic.
-
-“What do they quarrel about?”
-
-===Chinese===
-「没人肯娶她。」薇拉从远处角落里她的栖处发话。
-
-尼娜闷声坐着，脸上是她天生的神情，一半认真，一半讥诮。
-
-「他们吵些什么呢？」
-
-===Original===
-Nina looked up at Sonia. “Shall I tell?”
-
-“Of course.”
-
-===Chinese===
-尼娜抬眼望了望索妮娅。「我说不说？」
-
-「当然说。」
-
-===Original===
-“Aha!” Vera cried maliciously. “Aha!”
-
-“You shut up!” said Sonia.
-
-Nina looked vaguely at the window.
-
-===Chinese===
-「啊哈！」薇拉不怀好意地嚷道。「啊哈！」
-
-「你闭嘴！」索妮娅说。
-
-尼娜恍恍惚惚地朝窗户望去。
-
-===Original===
-“Papa wants to marry again.”
-
-The rustle of Fanny Ivanovna’s approach was heralded through the air.
-
-She appeared.
-
-===Chinese===
-「爸爸想要再婚。」
-
-一阵衣料的窸窣声，先行在空气里通报了芬妮·伊万诺夫娜的驾临。
-
-她登场了。
-
-===Original===
-“Andrei Andreiech!” she cried. She always greeted me in this way, with acclamation. “How d’you do!”
-
-===Chinese===
-「安德烈·安德烈伊奇！」她喊道。她总是这样迎接我，带着喝彩。「您好哇！」
-
-===Original===
-“How dark! Nina! Vera! Sonia! Why don’t you light up the *elektrichno*!”
-
-“How many times, Fanny Ivanovna,” said Sonia sternly, “have I told you that it is not *elektrichno*, but *elektrichestvo*?”
-
-“*Ach!* It’s all the same.”
-
-===Chinese===
-「好黑呀！尼娜！薇拉！索妮娅！怎么还不开 *elektrichno*！」
-
-「说过多少回了，芬妮·伊万诺夫娜，」索妮娅正色道，「不是 *elektrichno*，是 *elektrichestvo*（俄语的『电』）？」
-
-「*唉*！还不都一样。」
-
-===Original===
-“It’s not all the same, Fanny Ivanovna.”
-
-“Andrei Andreiech! What news?”
-
-“None, I am afraid, Fanny Ivanovna.”
-
-===Chinese===
-「不一样，芬妮·伊万诺夫娜。」
-
-「安德烈·安德烈伊奇！有什么新闻？」
-
-「恐怕没有，芬妮·伊万诺夫娜。」
-
-===Original===
-“Has Nikolai Vasilievich come?”
-
-“You know he never comes,” said Sonia, “and yet you always keep supper waiting.”
-
-“I’m tired of waiting for Papa,” Nina said petulantly, lying back on the sofa and swinging her pretty legs.
-
-===Chinese===
-「尼古拉·瓦西里耶维奇回来了吗？」
-
-「您明知道他从来不回来，」索妮娅说，「可您总要把晚饭留着等。」
-
-「等爸爸我等烦了。」尼娜怄气地说，仰身靠在沙发上，晃荡着她那两条好看的腿。
-
-===Original===
-“He is later and later every day,” came from Vera’s perch. “Fanny Ivanovna, I’m hungry.”
-
-Sonia was really angry. “I would rather he didn’t come at all, than just come to sleep here. Let him stay there, Fanny Ivanovna. Let him!”
-
-“*Ach!* I think he might still come if we waited a little longer. Are you very hungry, Andrei Andreiech?”
-
-===Chinese===
-「他一天比一天回来得晚。」薇拉的栖处传来这句话。「芬妮·伊万诺夫娜，我饿了。」
-
-索妮娅这回是真恼了。「我宁可他索性别回来，也别只是回来睡上一觉。让他在那边待着吧，芬妮·伊万诺夫娜。让他待着！」
-
-「*唉*！我想咱们再稍等一等，他没准儿还来呢。您饿得厉害吗，安德烈·安德烈伊奇？」
-
-===Original===
-“Say yes! Say yes!” cried the three sisters. I was amazed at this open display of hostility towards their own father, especially from Sonia. I understood the look in Fanny Ivanovna’s eyes.
-
-“No, Fanny Ivanovna,” I said, “not at all.”
-
-“Well, then we’ll wait just a little longer. He *promised* to come.”
-
-===Chinese===
-「说是！说是！」三姐妹齐声喊。她们对亲生父亲这般公然流露敌意，令我错愕，尤其是出自索妮娅。我于是懂得了芬妮·伊万诺夫娜眼里那一瞥的意味。
-
-「不饿，芬妮·伊万诺夫娜，」我说，「一点也不饿。」
-
-「那么，咱们就再稍等一会儿。他可是*答应*过要来的。」
-
-===Original===
-There was a ring at the bell.
-
-“It’s Nikolai Vasilievich!” cried Fanny Ivanovna.
-
-But Nina shook her head. “Papa never rings so timidly. It must be Pàvel Pàvlovich.”
-
-===Chinese===
-这时门铃响了。
-
-「是尼古拉·瓦西里耶维奇！」芬妮·伊万诺夫娜喊道。
-
-可是尼娜摇了摇头。「爸爸从来不会把铃按得这么怯生生的。准是帕维尔·帕夫洛维奇。」
-
-===Original===
-The three sisters sprang off their perches and dashed into the hall.
-
-“Ah!” we heard Sonia’s voice.
-
-“Who is it?﻿ ﻿… Kniaz?” shouted Fanny Ivanovna.
-
-===Chinese===
-三姐妹从各自的栖处一跃而起，直奔门厅。
-
-「啊！」我们听见索妮娅的嗓音。
-
-「是谁呀？……是公爵吗？」芬妮·伊万诺夫娜扬声喊道。
-
-===Original===
-“No,” came the answer, “the other one.”
-
-“Oh, the Baron. They are both Pàvel Pàvlovichi,” sighed Fanny Ivanovna as though the fact distressed her; but it was really because she disapproved of them both that she sighed.
-
-===Chinese===
-「不是，」回答传来，「是另一个。」
-
-「哦，男爵。他们俩都是帕维尔·帕夫洛维奇。」芬妮·伊万诺夫娜叹了口气，仿佛这一事实令她苦恼似的；其实她之所以叹气，只是因为他们两个她都看不入眼。
-
-===Original===
-Baron Wunderhausen as barons do in Russia, came from the Baltic Provinces, spoke Russian and German equally well, excelled in French, knew English, was polite, cunning and adaptable to any circumstances, had big calf’s eyes, was habitually somewhat overdressed, twenty-five years of age, and had a billet in the Ministry for Foreign Affairs. He came regularly every evening, made love with his eyes, and we danced.﻿ ﻿…
-
-===Chinese===
-温德豪森男爵，正像俄国的男爵们惯常的那样，出身波罗的海沿岸各省（Baltic Provinces），俄语德语说得同样到家，法文尤精，英文也懂；人有礼貌，狡黠机变，任何境遇都能应付；生着一双牛犊般的大眼睛，穿着照例略微讲究过了头；年方二十五，在外交部（Ministry for Foreign Affairs）里当着一个差事。他每天傍晚准时到访，拿眼睛传递情意，我们便跳舞。……
-
-===Original===
-We danced, and then had supper, having given Nikolai Vasilievich up as we gave him up regularly every evening after waiting for him for two hours. His absence annoyed everybody, for they suspected where he was.
-
-“I am going away,” said Nina as she danced with me.
-
-“Going away? Where?”
-
-===Chinese===
-我们跳了舞，随后用晚饭——尼古拉·瓦西里耶维奇已被我们撇下不等了，正如每天傍晚等他两个钟头之后，我们照例把他撇下一样。他不露面叫人人着恼，因为她们都疑心他身在何处。
-
-「我要走了。」尼娜同我跳着舞的时候说。
-
-「走？上哪儿？」
-
-===Original===
-“To Moscow,” she said, looking up. She had a wonderful way of looking up at you when she danced. She had a charming way of speaking quietly, enigmatically, half humorously, half lovingly.
-
-“For always?” I cried in dismay.
-
-In answer she held up two fingers behind my head which was supposed to give me the appearance of a horned devil, and laughed. I revelled in her laughter.
-
-===Chinese===
-「上莫斯科。」她说着，抬眼一望。她跳舞时抬起眼来望人的那副样子，妙不可言。她说话又有一种迷人的法子：轻轻的，藏着哑谜似的，一半玩笑，一半柔情。
-
-「永远不回来了？」我惶然失声。
-
-算作回答，她在我脑袋后头竖起两根指头——据说这样便能显出我是个长角的魔鬼——随即笑了。她的笑声让我心醉神驰。
-
-===Original===
-“For how long?” I asked.
-
-“Two months.”
-
-“Why?”
-
-===Chinese===
-「去多久？」我问。
-
-「两个月。」
-
-「为什么去？」
-
-===Original===
-“To see Mama.”
-
-“I didn’t know you had a Mama in Moscow.”
-
-“I have,” she made the obvious answer and I smiled, and she laughed and again held up the devil’s horns.
-
-===Chinese===
-「去看妈妈。」
-
-「我不知道你在莫斯科还有一位妈妈。」
-
-「有的。」她回了这句明摆着的答案，我笑了，她也笑起来，又竖起那对魔鬼的角。
-
-===Original===
-“What is she doing in Moscow?” I asked, and felt it was a somewhat silly question.
-
-“Living,” she replied. And it seemed to me that she blushed. And for some reason that blush seemed to tell me that there, too, there was trouble.
-
-“Who are you going with?”
-
-===Chinese===
-「她在莫斯科做什么呢？」我问，同时觉得这问题问得有点儿傻。
-
-「过日子。」她答道。我仿佛觉得她脸红了。而不知怎的，那阵红晕仿佛在对我说：在那边，也有烦难。
-
-「你同谁一道去？」
-
-===Original===
-“Vera. She is going back for good. Mama wants to keep her.”
-
-“Aren’t you sorry?”
-
-“No.”
-
-===Chinese===
-「薇拉。她这一去就不回来了。妈妈想把她留在身边。」
-
-「你不觉得难过吗？」
-
-「不。」
-
-===Original===
-“Good God!” I cried.
-
-“I am sorry to leave Sonia.”
-
-“But you are coming back to her?” I asked anxiously.
-
-===Chinese===
-「天哪！」我叫道。
-
-「离开索妮娅我倒是难过的。」
-
-「可你不是还要回到她身边来么？」我焦急地问。
-
-===Original===
-“Yes, but I am sorry to leave her, all the same. I am sorry to leave Fanny Ivanovna,” she added.
-
-“And Papa?”
-
-She reflected a little. “No,” she whispered.
-
-===Chinese===
-「是啊，可尽管如此，离开她我还是难过。离开芬妮·伊万诺夫娜也难过。」她补上一句。
-
-「那么爸爸呢？」
-
-她略想了一想。「不难过。」她低声说。
-
-===Original===
-“And whom else?” I persisted, smiling into her eyes and trying to press my own claims.
-
-“I won’t tell,” she said.
-
-“When are you going?”
-
-===Chinese===
-「还有别的什么人吗？」我追问不舍，含笑望着她的眼睛，一心想替自己也争上一份。
-
-「我不说。」她道。
-
-「你们什么时候动身？」
-
-===Original===
-“Tomorrow morning. We only decided last night, Fanny Ivanovna and I,” she said quietly, “that I should go.”
-
-“To take Vera to Moscow?”
-
-She smiled enigmatically. We danced two rounds before she answered.
-
-===Chinese===
-「明天早上。就是昨天夜里才定下的，芬妮·伊万诺夫娜和我，」她安安静静地说，「定下我该去。」
-
-「送薇拉去莫斯科？」
-
-她含着哑谜一笑。我们又跳了两轮，她才回答。
-
-===Original===
-“That’s what we tell Papa.”
-
-I looked at Sonia, as she passed us with her partner, “hesitating” marvellously. She made a moue at me and smiled. I knew that she was happy. The Baron danced with that characteristic air of his which conveyed that it gave him pleasure to give pleasure.
-
-===Chinese===
-「那是我们说给爸爸听的话。」
-
-我望向索妮娅，她正同舞伴从我们身旁经过，「踌躇」得曼妙无比。她朝我撇了撇嘴，笑了。我知道她是快活的。男爵跳起舞来，带着他特有的那副气派，仿佛在说：让别人快活，于他本身就是一桩快活事。
-
-## Part III Intervening in Siberia / 第三部 西伯利亚插叙
-
-### IV / 四
-
-===Original===
-
-I saw them off next morning in the desolating atmosphere of the Nicholas Station on a cold November morning. They were wrapped in heavy furs. The men had turned up the collars of their shubas against the biting frost. There was snow on the platform. We walked up and down quickly in order to warm our feet. Nikolai Vasilievich presented a pitiable sight with his pince-nez all blinded with snow, his moustache frozen, and his nose, reddened by the cold, protruding from his turned-up collar.
-
-===Chinese===
-
-第二天早晨，一个寒冷的十一月的早晨，我在尼古拉车站（Nicholas Station）那凄凉袭人的气氛里给他们送了行。他们都裹着厚重的毛皮。为了抵挡刺骨的严寒，男人们都竖起了皮袄（shubas）的领子。月台上有雪。我们快步地踱来踱去，好让脚上暖和一点。尼古拉·瓦西里耶维奇那副模样着实可怜：夹鼻眼镜全叫雪糊得看不见了，胡子冻住了，冻得通红的鼻子从竖起的领子里探了出来。
-
-===Original===
-
-“Nina,” he said.
-
-“Yes?” She turned round.
-
-“Don’t go.”
-
-“I must.”
-
-“You won’t come back. She will keep you.”
-
-She shook her head.
-
-===Chinese===
-
-「尼娜，」他说。
-
-「嗯？」她转过身来。
-
-「别走。」
-
-「我必须走。」
-
-「你不会回来的。她会把你留住的。」
-
-她摇了摇头。
-
-===Original===
-
-“Don’t go, Nina.”
-
-“Don’t go,” I said.
-
-She stood thoughtful, in indecision.
-
-“Don’t, Nina,” cut in Nikolai Vasilievich.
-
-She did not answer.
-
-===Chinese===
-
-「别走，尼娜。」
-
-「别走。」我说。
-
-她站着，若有所思，犹豫不决。
-
-「别走呀，尼娜。」尼古拉·瓦西里耶维奇插嘴道。
-
-她没有作声。
-
-===Original===
-
-“Nina,” he said again.
-
-“No, she must,” intervened Fanny Ivanovna. “This is all nonsense! She will go and come back quickly. Won’t you, Nina?”
-
-“Yes,” said Nina.
-
-===Chinese===
-
-「尼娜，」他又说了一遍。
-
-「不，她非走不可，」芬妮·伊万诺夫娜插话进来，「这全是胡闹！她去一趟，很快就回来的。是不是，尼娜？」
-
-「是的。」尼娜说。
-
-===Original===
-
-She turned to me and slipped her hand under my arm. “I won’t let you go,” she said petulantly. “You’ll have to come with me.”
-
-“You know I can’t.”
-
-“I won’t let you go.”
-
-===Chinese===
-
-她转身向我，一只手滑进我的臂弯里。「我不放你走，」她使着小性子说，「你只好跟我一块儿走。」
-
-「你知道我走不开。」
-
-「我不放你走。」
-
-===Original===
-
-“Nina,” I said.
-
-“Yes?”
-
-“Come here.”
-
-I took her aside.
-
-===Chinese===
-
-「尼娜，」我说。
-
-「嗯？」
-
-「你过来。」
-
-我把她拉到一边。
-
-===Original===
-
-“Nina, will you marry me?”
-
-She looked flippant and humorous and yet there was just a trace of seriousness in her look.
-
-“Yes.”
-
-I felt relieved﻿—oddly as I might feel if I had just concluded a satisfactory business transaction.
-
-===Chinese===
-
-「尼娜，你肯嫁给我吗？」
-
-她那神气又轻俏、又打趣，可眼神里偏偏又有一丝认真。
-
-「肯。」
-
-我心里松了一口气——那滋味怪得很，仿佛我刚刚谈妥了一桩称心如意的生意。
-
-===Original===
-
-The second whistle went, and with the other passengers they boarded the train, Nikolai Vasilievich came up to her to say goodbye and probably thought he might chance it once again.
-
-“Don’t go, Nina. Nina!”
-
-“I shall come back,” said Nina.
-
-Then they all said goodbye to Vera, and no excess of emotion was displayed on either side.
-
-“Goodbye!” was said again. Then the train moved, and they waved handkerchiefs.
-
-===Chinese===
-
-第二遍哨声响了，他们便随着其他旅客上了火车。尼古拉·瓦西里耶维奇走上前去跟她道别，心里多半想着不妨再碰一回运气。
-
-「别走，尼娜。尼娜！」
-
-「我会回来的。」尼娜说。
-
-随后他们大家又向薇拉道了别，双方都没有显出过分的激动。
-
-又道了一遍「再见」。随后火车开动了，他们挥舞起手帕。
-
-### IX / 九
-
-===Original===
-
-It was a day, I remember, of a peculiar warmth and fragrance, when you could feel that winter has become spring. I was strolling down the Nevski, and upon the wide, lighted splendour of this queen of streets I ran into Nikolai Vasilievich, with a pretty flapper on his arm.
-
-===Chinese===
-
-我记得，那是一个格外温暖、格外芬芳的日子，你能觉出冬天已经变成了春天。我正沿着涅夫斯基大街信步走着，在这条众街之后宽阔明丽的盛景之中，迎面撞见了尼古拉·瓦西里耶维奇，胳膊上挎着一位漂亮的摩登少女（flapper）。
-
-===Original===
-
-“Andrei Andreiech!”
-
-“Nikolai Vasilievich!”
-
-And we shook hands warmly.
-
-===Chinese===
-
-「安德烈·安德烈伊奇！」
-
-「尼古拉·瓦西里耶维奇！」
-
-我们热烈地握了握手。
-
-===Original===
-
-“May I introduce﻿—?”
-
-And I was introduced.
-
-===Chinese===
-
-「容我引见——？」
-
-于是我被引见了一番。
-
-===Original===
-
-I could hardly recognize him. His careworn look seemed to have deserted him in his dissipation, as if ashamed to accompany him thither. He seemed ten years younger in her presence. He was smarter, bore himself better, seemed actually taller, bigger.﻿ ﻿… Oh, was it at all the same Nikolai Vasilievich who wrangled so furiously with Fanny Ivanovna? This Nikolai Vasilievich was as happy as a schoolboy. But before we had walked ten yards Nikolai Vasilievich was already expatiating on his unhappy family affairs. “Well, well!” he sighed. He rather liked to sigh over his sins; indeed it appeared that his distressing family burdens formed the sole subject of his conversation with this engaging flapper.
-
-===Chinese===
-
-我几乎认不得他了。他那副愁容仿佛在他纵情作乐的时候撇下他跑掉了，像是羞于陪他到那种地方去似的。有她在身旁，他仿佛年轻了十岁。他穿戴得更俏了，举止更轩昂了，人似乎当真更高、更魁伟了。……哦，这还是那个同芬妮·伊万诺夫娜吵得昏天黑地的尼古拉·瓦西里耶维奇吗？眼前这位尼古拉·瓦西里耶维奇，快活得像个学童。可是我们走了还不到十码，尼古拉·瓦西里耶维奇已经放开话头，大谈特谈起他那不幸的家务事来。「唉，唉！」他叹道。他倒顶喜欢为自己的罪孽叹气；而且，看来他那愁煞人的家庭重担，正是他同这位动人的摩登少女谈话的唯一题目。
-
-===Original===
-
-“I keep telling Nikolai,” said Zina, “ ‘don’t marry me, don’t. It is superfluous. I love you so much that I am perfectly prepared to live with you﻿ ﻿… just to show you how I really love you.’ What is marriage? A piece of paper. It’s absurd. It means nothing. What do *we* care? What do I care? I have been reading Verbitskaya’s *Springs of Happiness*. She seems to agree with me.”
-
-===Chinese===
-
-「我一味对尼古拉说，」季娜说，「『别娶我，千万别娶。那是多此一举。我爱你爱到这般地步，完全情愿就这么同你过……正好表明我是怎样真心爱你。』婚姻算得了什么？一张纸罢了。荒唐得很。它什么意思也没有。*我们*在乎什么？我又在乎什么？我近来正在读韦尔比茨卡娅（Verbitskaya）的《幸福的源泉》。她似乎同我所见略同。」
-
-===Original===
-
-“No,” said her noble lover, “I wouldn’t think of taking advantage of your innocence. Verbitskaya is a fool. It would break your people’s hearts.”
-
-“You are breaking your own people’s hearts, Nikolai Vasilievich,” I ventured.
-
-===Chinese===
-
-「不，」她那位高贵的情人说，「我万万不肯趁你天真无知来占你的便宜。韦尔比茨卡娅是个傻瓜。那会叫你家里人心碎的。」
-
-「可您正在叫您自己家里的人心碎呢，尼古拉·瓦西里耶维奇，」我斗胆插了一句。
-
-===Original===
-
-“Exactly,” rejoined Nick. (He hardly looked old enough to warrant the dignity of “Nikolai Vasilievich.”) “I have broken enough hearts. I don’t want to break any more. I’ve had enough of this heartbreaking business, I can tell you. It is enough to break your own.”
-
-===Chinese===
-
-「正是，」尼古拉应道。（他那副容貌还嫌年轻，当不起「尼古拉·瓦西里耶维奇」这份庄重。）「我伤过的心尽够了。我再也不想伤人心了。这伤心的营生，告诉你说，我算干够了。到头来伤碎自己的一颗，就尽够受的。」
-
-===Original===
-
-“Your Oscar Wilde,” Zina turned to me, “said that hearts were made to be broken.”
-
-“He also said,” I retorted, “that ‘We all kill the thing we love,’ and, in fact, a few other expensive things of that sort. But it is no reason, I assure you, why you should break anybody’s heart.”
-
-===Chinese===
-
-「您那位奥斯卡·王尔德（Oscar Wilde），」季娜转向我，「就说过，人心生来原就是给人碎的。」
-
-「他还说过，」我回敬道，「『我们个个都杀死自己所爱的东西』，而且，老实说，还说过诸如此类另外几句代价高昂的妙语。可我向您担保，这并不能成为您去伤任何人心的理由。」
-
-===Original===
-
-“Exactly,” said Nicholas. “You think it very jolly to live together without being married, don’t you? But you just ask Fanny Ivanovna how she feels about it. No, my child, your Oscar Wilde is a fool.”
-
-===Chinese===
-
-「正是，」尼古拉说。「你觉得不结婚就这么同居着顶有趣，是不是？可你去问问芬妮·伊万诺夫娜，她听了心里是什么滋味。不行，我的孩子，你那位奥斯卡·王尔德是个傻瓜。」
-
-===Original===
-
-Quite automatically we turned into a cinema, the Parisiana in the Nevski, and witnessed the sort of stuff to which an uncomplaining public is still being treated every day and night all over the globe. When Nicholas left the box to get some chocolates Zina put her white-gloved hand on my arm. “I know,” she said, “Nikolai is being made to appear a blackguard by people who misunderstand his complex personality, but I am ready to give my life for him, Andrei Andreiech. Oh, you have no idea what a thoroughly good man he is when he is away from all those petty worries, those mean jealousies, those paltry domestic squabbles, those innumerable families all hanging round his neck, and he, alone, standing up against those legions, yes, *legions* of relatives and dependents and hangers-on. Oh, don’t laugh. I’m not excepting my own people. Oh, no! I am indeed ashamed, Andrei Andreiech, that it should be so. I had a dream last night. Shall I tell you what it was? It was Nikolai standing high upon a mountain peak, seeking to escape towards light and freedom and finding that he could not, because he was linked to the past. He tried to break the chains, but the past held him, clung to him, a monster with a thousand arms, like that picture in Gogol’s ‘Terrible Vengeance.’ He found the past too strong for him.
-
-===Chinese===
-
-我们几乎是身不由己地拐进了一家电影院——涅夫斯基大街上的帕里西亚纳电影院（Parisiana）——领教了那一路货色：全世界毫无怨言的公众，至今还日日夜夜受着这份款待。尼古拉离座去买巧克力的时候，季娜把她那只戴白手套的手搭在我的胳膊上。「我知道，」她说，「人家不了解尼古拉复杂的品性，硬要把他编排成一个恶棍；可我情愿为他舍出性命，安德烈·安德烈伊奇。唉，他一旦脱开那一切琐碎的烦扰、那一切刻薄的妒忌、那一切鸡零狗碎的家庭口角、脱开那一家又一家数也数不清、全都吊在他脖子上的人家，是个多么彻头彻尾的好人——您根本想象不到。而他孤身一个，挺身抵挡着那一支支大军，是的，亲戚、食客、帮闲们的*大军*。哦，您别笑。我并没有把我自己家里的人摘出去。哦，没有！事情竟然闹到这般地步，我实在羞愧，安德烈·安德烈伊奇。昨儿夜里我做了一个梦。要不要讲给您听？我梦见尼古拉高高站在一座山峰顶上，想要奔向光明和自由，却发现奔不出去，因为他同过去锁在一起。他竭力挣断锁链，可过去揪住他不放，缠住他，像一头长着一千条胳膊的怪物，正如果戈理（Gogol）那篇《可怕的复仇》里那幅画上画的。他发现过去太强大，他敌不过。
-
-===Original===
-
-“Why can’t he break with the past? Why should the past always hold him? Why should he always bear the burden of these families? Andrei Andreiech! he hasn’t *lived* yet. For was that life? I want to help him, make him happy, rid him of these petty worries, these mean intrigues. I want to help, to help, to help. But how can I help?﻿ ﻿… I thought, all night I thought out solutions, and then I came to what seemed to me the one reasonable, the only just solution. I proposed that we should commit suicide together. But, Andrei Andreiech, he doesn’t seem to be very keen on it. Poor boy, with all these ugly worries he is becoming horribly materialistic.”
-
-===Chinese===
-
-「他为什么不能同过去一刀两断？过去凭什么总揪住他不放？他凭什么总担着这些家庭的担子？安德烈·安德烈伊奇！他还*不曾生活过*呢。因为那也算生活？我要帮他，叫他幸福，叫他解脱这些琐碎的烦扰、这些下作的钩心斗角。我要帮，要帮，要帮他。可我怎么帮呢？……我想了整整一夜，想出种种办法，末了得出了一个在我看来唯一合理、唯一正当的办法。我提议我们两个一同自杀。可是，安德烈·安德烈伊奇，他好像不怎么起劲。可怜的孩子，叫这些丑恶的烦心事缠着，他变得可怕地讲起实际来了。」
-
-===Original===
-
-They took me that evening to see Zina’s people. They lived across the river, over on the Petersburg side, a very large family in a small flat. There were innumerable aunts and uncles, sisters-in-law, second cousins, and suchlike relatives, and of course a collection of giggling flappers practising the piano; two ancient grandfathers﻿—the oldest thing in veterans﻿—who had outlived their welcome, whose deaths, in fact, were looked forward to with undisguised impatience and freely discussed at meals; and a middle-aged doctor, his own health no better for his profession, with only a poor practice to support that swarm; and Nikolai Vasilievich, the mine-owner, standing behind them all like a benediction.
-
-===Chinese===
-
-当天晚上他们带我去看季娜家里的人。他们住在河对岸、彼得堡区那边，一大家子人挤在一套小公寓里。姑母舅父、婶娘嫂子、隔房表亲，以及诸如此类的亲戚，多得不计其数；当然还有一群叽叽格格练着钢琴的摩登少女；两位年迈的老祖父——老翁中的老翁——早已活过了受人欢迎的年头，说实在的，全家都在毫不掩饰地、急不可耐地巴望他们死，还在饭桌上放开来议论；又有一位中年的医生，行医于他自己的健康毫无补益，只靠一点可怜的生意养活那一大窝子人；再加上矿主尼古拉·瓦西里耶维奇，立在他们全体背后，宛如一尊赐福的神像。
-
-===Original===
-
-In addition there was Uncle Kostia, who, from what I could see, was living on the resources of his younger brother, Zina’s father. Uncle Kostia was a writer. Yet, though he had attained middle age, Uncle Kostia had never published a line. His two departments were history and philosophy, and everyone in the family had the greatest respect for Uncle Kostia and thought him very clever. Later I had occasion to observe Uncle Kostia at closer range. He would wake up extremely late and would then sit for hours on his bed, thinking. He did not communicate his thoughts to anybody else; but all the members of the family took it for granted that Uncle Kostia was very clever. Uncle Kostia rarely dressed and rarely washed. When at length he parted with his bed he would stroll about through all the rooms in his dressing-gown, and think. No one spoke to him because, for one thing, all were frightened of displaying their ignorance in conversation, for Uncle Kostia was very clever, and also, I think, because they were loth to interrupt the flow of Uncle Kostia’s thoughts. At length he would settle down at a writing-table near the window in his brother’s study, and then for a long time Uncle Kostia would rub his eyes. In a languid manner he would dip his pen into ink and his hand would proceed to sketch diagrams and flowers on the margin of his foolscap, and Uncle Kostia would stare long at the window. Perhaps a buzzing fly endeavouring to find an exit would arrest his flow of thoughts, or would promote them﻿—who knows?﻿—but Uncle Kostia would grow very still: and one by one the members of the family would leave the room on tiptoe, and the last one out would shut the door behind him noiselessly. For Uncle Kostia was writing. What he wrote no one knew; he had never breathed a word about it to anyone. All we knew was that Uncle Kostia was very clever. From what I could make out no one had ever seen a line of his writing. But that he thought a great deal there was no question. His life was spent in contemplation. But what it was he contemplated, equally no one knew.
-
-===Chinese===
-
-此外还有科斯佳叔叔。据我看，他是靠他弟弟——季娜的父亲——的资财过活的。科斯佳叔叔是个作家。然而，虽说早已届中年，科斯佳叔叔却从来不曾发表过一行文字。他治的两门学问是历史和哲学，家里的人个个对科斯佳叔叔怀有莫大的敬意，都觉得他非常聪明。后来我有机会就近观察科斯佳叔叔。他醒得极晚，醒来之后便在床上一坐几个钟头，思索。他的思想从不传达给任何人；可是全家上下都视作当然：科斯佳叔叔非常聪明。科斯佳叔叔难得穿衣裳，也难得洗脸。到他终于同床铺分了手，便披着晨衣挨个儿房间踱步，思索。没有人同他讲话，一来是因为人人都怕在谈话里显出自己的无知——因为科斯佳叔叔非常聪明；二来，我想，也因为他们不忍打断科斯佳叔叔思想的长流。末了，他会在他弟弟书房里临窗的那张写字台前落座，跟着便是长长一段揉眼睛的工夫。他懒洋洋地把笔尖蘸进墨水，那只手便动手在大页稿纸的边白上勾画起几何图样和花朵，而科斯佳叔叔便久久地凝视着窗外。也许一只嗡嗡营营、竭力想寻着出路的苍蝇会截断他的思潮，也许反倒会推它一把——谁知道呢？——不过科斯佳叔叔会变得非常安静：于是家里的人便一个个踮着脚尖退出屋去，最后出去的那位再把门无声无息地带上。因为科斯佳叔叔正在写作。他写的是什么，谁也不知道；他从来不曾对任何人吐露过半个字。我们只知道科斯佳叔叔非常聪明。据我所知，从来没有人见过他写下的一行字。可是他想得极多，这是毫无疑义的。他的一生就消磨在沉思冥想里。至于他沉思的究竟是什么，也同样无人知晓。
-
-===Original===
-
-Such was the family to which Nikolai Vasilievich extended his protectorate.
-
-“He is such a really good man,” confided Zina’s mother, a grey-haired, God-fearing old lady. “And to be pursued by those two wicked women both bent on making his life miserable, these cold and heartless daughters who laugh at him﻿ ﻿… their own father! Andrei Andreiech, our lives are muddled up enough, God forgive us, and none of us knows where he is or how he stands or what he is about; but there are things that in our hearts we know we mustn’t do. And for his own daughters to go spying on their father, God forgive me, is the very limit. Just think of it, Andrei Andreiech, just think of it! Last Sunday, Zina tells me, she was about to meet Nikolai in the Summer Garden, and﻿—can you imagine it?﻿—his two daughters﻿—I forget which two﻿—with that Baron of theirs, followed them, pursued them wherever they went, giggling all the while as loud as they could, giggling.﻿ ﻿… Nikolai and Zina were finally compelled to board a tramcar to escape their pursuit. He wept when he came to me, Andrei Andreiech, and I have never seen Nikolai weep before. He said he hadn’t thought it possible of his daughters, Andrei Andreiech.”
-
-===Chinese===
-
-尼古拉·瓦西里耶维奇庇护所及的，便是这么一大家子。
-
-「他真真是个好人，」季娜的母亲私下对我说。她是位头发花白、敬畏上帝的老太太。「可他又受着那两个狠毒女人的追逼，两个都一门心思要磨得他日子难过；还有那些冷酷无情、没心肝的女儿，讥笑他……讥笑她们自己的父亲！安德烈·安德烈伊奇，我们的日子已经够乱了，上帝饶恕我们，我们谁也不知道自己在哪儿、站得怎么样、干的什么名堂；可有些事情，我们心里明白是千万做不得的。亲生女儿居然去盯自己父亲的梢，上帝饶恕我，这真是登峰造极、欺人太甚了。您想想吧，安德烈·安德烈伊奇，您想想吧！上个礼拜天，季娜告诉我，她正要上夏园（Summer Garden）去同尼古拉会面，可是——您想得到吗？——他的两个女儿——我忘了是哪两个——带着她们家那位男爵，跟定了他们，他们走到哪儿就追到哪儿，一路放开嗓门叽叽格格地笑，笑个没完。……尼古拉和季娜末了不得不跳上一辆电车，才算逃脱了她们的追赶。他到我这儿来的时候哭了，安德烈·安德烈伊奇，我从来没有见尼古拉哭过。他说，他万万想不到自己的女儿竟做得出这种事来，安德烈·安德烈伊奇。」
-
-===Original===
-
-After a somewhat sketchy dinner we all decided to go to the Saburov Theatre to see a new play. We proceeded accordingly in seven cabs and settled down in five boxes.
-
-About halfway through the first act I perceived Nikolai give a start and then grow pale. I followed his gaze and then looked straight before me. In a box almost opposite our own sat Fanny Ivanovna, Sonia, Nina, Vera, Kniaz, and Baron Wunderhausen. For some absurd reason I, too, felt guilty and uncomfortable to the last degree, almost as if I had been caught red-handed in some disreputable act. Whether the silly play bored them and they were, like us, disgusted with the characteristic utterances of some well-to-do ex-student in the play holding forth on the disillusionment of life, or whether the sight of the prodigal Nicholas in his congenial surroundings was too much for Fanny Ivanovna; but they all left the theatre before the curtain fell on act two.
-
-===Chinese===
-
-一顿颇为潦草的晚饭之后，大家决定上萨布罗夫剧院去看一出新戏。于是我们一行分乘七辆马车前往，在五个包厢里坐定。
-
-第一幕演到一半光景，我看见尼古拉猛地一惊，随即脸色发白。我顺着他的目光望去，又直直地朝前面看去。在几乎正对我们包厢的一个包厢里，坐着芬妮·伊万诺夫娜、索妮娅、尼娜、薇拉、公爵，还有温德豪森男爵。不知出于什么荒唐的道理，连我也觉得内疚、浑身不自在到了极点，几乎像是干什么不体面的勾当叫人当场拿住了似的。究竟是因为那出傻戏叫他们厌烦了，他们也同我们一样，听腻了戏里那个殷实人家的前大学生大放厥词、侈谈人生幻灭的高论；还是浪子尼古拉置身于这般如鱼得水的环境里，那副光景叫芬妮·伊万诺夫娜实在受不住——总之，第二幕落幕之前，他们就全都离开戏园子了。
-
-===Original===
-
-Nikolai Vasilievich seemed unusually morose as we drove home that night through the deserted streets of Petersburg. “The most perplexing thing about it all, Andrei Andreiech,” said he, “is﻿ ﻿… well, it’s like that fable of Krilov.” And he quoted the fable with that curious pride that Russians usually take in Krilov’s un-Russian (I think British) common sense, as he instanced the case of the load pulled jointly by the swan, the crab and the pike in their several characteristically individual directions with the distressing result﻿—the moral!﻿—that the load, the fabulist tells us, is today exactly where it was before they had started on their expedition. The paradox of Nikolai’s position was that he had fled from his many family responsibilities to this engaging flapper precisely because of the intolerable burden of so many responsibilities﻿—and had incurred additional ones.
-
-===Chinese===
-
-那天夜里我们驱车回家，穿过彼得堡行人绝迹的街道，尼古拉·瓦西里耶维奇显得异乎寻常地郁郁寡欢。「这一切里头最叫人摸不着头脑的一点，安德烈·安德烈伊奇，」他说，「是……唉，就像克雷洛夫（Krilov）的那篇寓言。」于是他引用了那则寓言，带着俄国人通常引克雷洛夫时那种古怪的自豪——为克雷洛夫那种非俄国式的（我看是英国式的）常识自豪——他举的例子是：天鹅、螃蟹和梭鱼各朝各人独特的方向合力去拉一辆货车，结果令人痛心——教训就在这儿！——寓言家告诉我们，那辆货车至今还恰恰停在它们出发之前的老地方上。尼古拉处境的悖论在于：正是因为担子多得不堪忍受，他才从那一大堆家庭责任底下逃到这位动人的摩登少女这里来——结果却又添上了新的责任。
-
-## Part IV Nina / 第四部 尼娜
-
-## Preface / 前言
-
-===Original===
-There are few novelists nowadays, I suppose, who will not readily acknowledge that, in certain most intrinsic qualities of the art, the great Russians are what Henry James once called Balzac, the masters of us all.
-
-===Chinese===
-我想，如今的小说家很少有不乐于承认这一点的：就这门艺术某些最内在的品质而言，伟大的俄国人，正是亨利·詹姆斯（Henry James）当年用来称呼巴尔扎克（Balzac）的那个字眼——「我们大家的宗师」。
-
-===Original===
-To many readers of the western world, however, there was﻿—there still is, despite the blinding glare which the Russian disaster has shed on the national character﻿—a recurring sense of bewilderment in trying to trace the motives of the strange, seductive and incoherent people who live in the pages of Dostoevsky, Tolstoy, and their mighty group. In Balzac, at all times, the western mind is at home: even when the presentment is obviously a caricature, one knows what is being caricatured. But there are moments﻿—to me at least﻿—in the greatest of Russian novels, and just as I feel the directing pressure of the novelist most strongly on my shoulder, when somehow I stumble, the path fades to a trail, the trail to a sand-heap, and hopelessly I perceive that the clue is gone, and that I no longer know which way the master is seeking to propel me, because his people are behaving as I never knew people to behave.
-
-===Chinese===
-然而对西方世界的许多读者来说，曾经有过——纵使俄国的浩劫已把那民族性格照得让人睁不开眼，至今也依然有着——一种反复袭来的惶惑：想追索陀思妥耶夫斯基、托尔斯泰和他们的雄强一派的书页里那些古怪、迷人而全无条理的人物们的动机，却总是茫茫然不得其门。在巴尔扎克笔下，西方的头脑随时随地都像在自己家里：哪怕那描绘分明是一幅漫画，你也知道被漫画的是什么。可是在最伟大的俄国小说里，总有那样的时刻——至少对我是如此——而且偏偏正当我感到小说家指引的压力最重地压上肩头的时候，不知怎么便一个趔趄，大路淡成了小径，小径淡成了沙堆，我绝望地看出线索已经丢失，再也不知道这位宗师究竟想把我往哪边推，因为他笔下那些人物行事的样子，是我从来不曾见识过有人那样行事的。
-
-===Original===
-“Oh, no; we *know* they’re like that, because he says so﻿—but they’re too different!” one groans.
-And then, perhaps, for enlightenment, one turns to the western novelist, French or English or other, the avowed “authority” who, especially since the war, has undertaken to translate the Russian soul in terms of our vernacular.
-
-===Chinese===
-「哦，不；我们*知道*他们就是那副样子，因为是他说的话——可他们也实在太不一样了！」便有人这样哀叹。
-于是，也许为了求得开导，人们便转向西方的小说家——法国的、英国的或别的什么——那位自任的「权威」；尤其自大战以来，此人便担起了用我们的白话来转译俄国灵魂的差事。
-
-===Original===
-Well﻿—I had more than once so turned﻿ ﻿… and had vainly hunted, through the familiar scenery of vodka, muzhik, eikon, izba and all the rest, for the souls of the wooden puppets who seemed to me differentiated only from similar wooden puppets by being called Alexander Son-of-Somebody instead of Mr. Jones or M. Dupont.
-
-===Chinese===
-唉——像这样转而求助于西方小说家，我也不止一次了……却只是枉然：在伏特加、穆日克（muzhik，俄国农夫）、圣像、木屋（izba）和诸如此类一套熟烂了的风光里，白费气力地搜寻那些木头傀儡的灵魂——在我看来，这些傀儡与同类的木头傀儡惟一的不同，便是名字叫做亚历山大·某某之子（Alexander Son-of-Somebody），而不是琼斯先生（Mr. Jones）或者杜邦先生（M. Dupont）。
-
-===Original===
-Then I fell upon *Futility*. Someone said: “It’s another new novel about Russia”﻿—and every one of my eager feelers curled up in a tight knot of refusal. But I had a railway-journey to make, and the book in my bag﻿—and I began it. And I remember nothing of that railway-journey, of its dust, discomfort, heat and length, because, on the second or third page, I had met living intelligible people, Sons-and-daughters-of-Somebody, as Russian, I vow, as those of Dostoevsky or Goncharoff, and yet conceivable by me because presented to me by a mind open at once to their skies and to mine. I read on, amused, moved, absorbed, till the tale and the journey ended together.
-
-===Chinese===
-后来我撞上了《徒劳》（*Futility*）。有人说：「又是一本写俄国的新小说」——我全部热切的触角霎时蜷作一个抵拒的死结。可是偏偏有一趟火车要坐，书又在提包里——我便开了头。那趟旅程的尘土、不适、暑热和漫长，我竟毫无记忆，因为在第二页还是第三页上，我已经遇上了活生生的、可以理喻的人物——某某人家的儿女们——我敢起誓，他们同陀思妥耶夫斯基或冈察洛夫（Goncharoff）笔下的人物一样地道地是俄国人，然而又是我所能设想的，因为把他们呈到我面前的那颗心灵，对他们的天空和我的天空同时敞开着。我于是一路读下去，时而莞尔，时而动容，浑然入迷，直到故事与旅程一齐到了尽头。
-
-===Original===
-This, it seems to me, is the most striking quality of Mr. Gerhardie’s book: that he has (even in this, his first venture) enough of the true novelist’s “objectivity” to focus the two so utterly alien races to which he belongs almost equally by birth and bringing-up﻿—the English and Russian; to sympathize with both, and to depict them for us *as they see each other*, with the play of their mutual reactions illuminating and animating them all.
-
-===Chinese===
-依我看来，这正是格哈迪先生（Mr. Gerhardie）这本书最触目的品质：他（即使在这初次试笔里）有着足够分量的真正小说家的「客观性」，能把两个截然异质、而他凭血统与教养又几乎同等地隶属其中的种族——英国与俄国——统摄在同一个焦点上；能对两者一体同情，并把双方*互相眼中的模样*描绘给我们，让他们相互反应的交相照映，使书中众人个个被照亮、被点活。
-
-===Original===
-There are lots of other good things in the book; indeed, it is so surprisingly full of them that one wonders at the firmness of the hand which has held together all the fun, pathos and irony of the thronged sprawling tale, and guided it resolutely to an inevitable conclusion. “It takes genius to make an ending” Nietzsche said; and, perhaps partly for that reason, the modern novelist seems often to have decided that it is the trifle most conveniently dispensed with.
-
-===Chinese===
-书里还有许许多多别样的好处；真的，好处多得惊人，叫人不禁惊叹那只手何以这样稳：它把这部人物济济、枝蔓丛生的故事里全部的谐趣、哀感与讥讽牢牢拢住，又断然把它引向一个必然的结局。「造出一个结局来，需要天才」，尼采如是说；而现代小说家似乎常常——也许一部分正为这个缘故——认定这结局原是最不妨省去的小玩意儿。
-
-===Original===
-Mr. Gerhardie’s novel is extremely modern; but it has bulk and form, a recognizable orbit, and that promise of more to come which one always feels latent in the beginnings of the born novelist. For all these reasons﻿—and most of all for the laughter, the tears, the strong beat of life in it﻿—I should like to hand on my enjoyment of the book to as many other American readers as possible.
-
-===Chinese===
-格哈迪先生的这部小说极其现代；然而它有块头、有形状，有一条认得出的轨道，还有那种「此后还大有可期」的兆头——天生的小说家开笔之时，人们总能感到这种兆头潜伏其间。为了这一切——更为了其中的笑声、眼泪和生命的有力搏动——我很愿意把我读这本书的快乐，尽量传递给更多的美国读者。
-
-===Original===
-Edith Wharton.
-
-===Chinese===
-伊迪丝·华顿（Edith Wharton）。
-
-## Part II The Revolution / 第二部 革命
-
-## Part I The Three Sisters / 第一部 三姐妹
-
 ### V / 五
 
 ===Original===
-I called on them one evening in Nina’s absence and chanced to find Fanny Ivanovna alone. Nikolai Vasilievich, as ever, was out. Sonia had gone to see a friend.
-“Sit down, Andrei Andreiech,” she said. “I am always doing needlework, as you see.﻿ ﻿…”
-I took a chair.
+
+Such pitiful, heartrending scenes as this became a frequent occurrence. Each of the three sisters walked arm in arm with each of the “three brothers,” and I trailed alone behind them, a kind of tutor, with a heinous sense of my three months’ voyage ripening into a grievance. A poor thing, sir, but mine own! The three sisters, escorted safely home, would cry out from the house steps, “Good night, Brothers!” The “three brothers” then would answer, “Good night, Sisters!” I alone said nothing. I felt that an additional “brother” might spoil the symmetry of the arrangement. The fact of the matter, as you will see, was that I was not one of the “three brothers.” That settled it.
 
 ===Chinese===
-一天傍晚，趁尼娜不在家，我登门拜访，碰巧只见到芬妮·伊万诺夫娜一个人在。尼古拉·瓦西里耶维奇照例出门了。索妮娅看朋友去了。
-「请坐，安德烈·安德烈伊奇，」她说。「您瞧，我总是在做针线活。……」
-我拉过一把椅子坐下。
+
+像这样令人怜惜、令人心碎的场面，后来竟成了家常便饭。三姐妹个个与「三兄弟」（“three brothers”）挽臂同行，唯独我孤零零跟在后头，活像个家庭教师，怀着一种可憎的心情，眼看自己那三个月的航程渐渐酿成一桩冤屈。一件寒碜的玩意儿，先生，可终归是我自家的！三姐妹被安然护送到家，便从屋前台阶上喊道：「晚安，兄弟们！」「三兄弟」便应声回答：「晚安，姐妹们！」唯独我一言不发。我总觉得，再添上一个「兄弟」，只怕要坏了这套格局的对称。事情的真相，你往后自会看到：我压根儿就不是「三兄弟」里的人。这下子全定了。
 
 ===Original===
-“I do it.﻿ ﻿… It is extraordinary, Andrei Andreiech. I thought I would do it so as not to think, but it’s just the very work to make you think. And so I gave it up and began reading in order to forget, in order not to think, and I found, Andrei Andreiech, that I could not read because I *had* to think. I think all day and night. *Ach!* Andrei Andreiech.”
+
+A very similar situation would ensue at dances, those delightful dances of the American Red Cross. We, that is, the three sisters, the “three brothers” and I (the odd number), would drive down in an American Service limousine, rolling gently through the dark and gruesome streets, the mellow moon shining feebly on the muddy road. Next we entered that long draughty room in the Naval Barracks taken over by the American Red Cross. In a little while the three sisters reappeared in the room, looking the bouquet that they were, that big nigger band would blurt out its syncopated music, and they would slide away in the embrace of the “three brothers” and vanish in a paraphernalia of Allied uniforms, while I was reduced to being a “wallflower,” or else to dance with plump and heavy women, which after my experience with Nina felt very much like moving heavy chairs about the floor. It was idiotic to have travelled sixteen thousand miles to do this sort of thing!﻿ ﻿… That settled it.
 
 ===Chinese===
-「我做针线呀。……真是奇怪，安德烈·安德烈伊奇。我原想着做做针线，好不去想事，谁知这活计偏偏最叫人想事。于是我撂下针线，改为读书，好把事情忘掉、不去想它，结果却发现，安德烈·安德烈伊奇，书也读不下去，因为我*非*想不可。我白天黑夜地想个不停。*唉*！安德烈·安德烈伊奇。」
+
+舞会上接着出现的局面也大同小异——就在美国红十字会（American Red Cross）办的那几场叫人愉快的舞会上。我们一行——也就是说，三姐妹、「三兄弟」，再加上我这个（单数）——乘一辆美国机关的豪华轿车前往，车子轻缓地驶过漆黑阴森的街道，一轮温软的月亮有气无力地照着泥泞的路面。随后我们走进海军营房（Naval Barracks）里那间被美国红十字会接管的长长的、灌着过堂风的大屋子。不多时，三姐妹重新在屋里露面，当真开成一束好花，那支庞大的黑人乐队便轰然奏起切分音的乐曲，她们随即滑进「三兄弟」的怀抱，消失在协约国各色制服的行头堆里；我呢，只落得当一朵「壁花」（wallflower），再不然就同丰满沉重的女人们跳舞——自从同尼娜跳过之后，这差事给我的感觉，很像是在地板上搬来搬去沉重的椅子。为做这种事情赶了一万六千英里的路，真是愚不可及！……这下子全定了。
+
+---
 
 ===Original===
-And I knew that she was going to confide in me.
-“*Ach!* Andrei Andreiech! Andrei Andreiech! If you only knew.﻿ ﻿…”
-She glanced behind her at the door to make sure that nobody could hear her.
+
+I dare say it was my fault﻿—but my somewhat inartistic intrusions on a party that was otherwise complete, began to tire Nina. She asked me to give up “pursuing” her. I resolved not to pursue her. I told her so. I kept telling her so. My passionate explanations of my aloofness began to anger her. My vehement assurances of resignation to my lonely lot struck her as discordant and dishonest. And she conferred on me the sentence which in love is hardest of all sentences to bear﻿—the sentence of indifference. Now there is but one way to combat indifference in love, and that is by a feud. You tell yourself: She may think of the quarrel at times, perhaps regret the loss, or be annoyed, or feel hostile. There is then some link between you and her. However small, that is at least something. Indifference is simply nowhere. Acting on these lines, my three months’ journey always in my mind, I developed a grievance that outraged my soul. I swore there and then to myself that never again, so long as I lived, would I go to see Nina. That settled it.
 
 ===Chinese===
-我心里明白，她就要向我吐露心事了。
-「*唉*！安德烈·安德烈伊奇！安德烈·安德烈伊奇！您要是知道就好了。……」
-她回头朝门口望了一眼，好确信没有人听得见。
+
+我敢说这是我的不是——可是，我往一个本已圆满的一伙里那样插足，手法又欠高明，渐渐惹得尼娜腻烦起来。她要求我放弃对她的「追求」。我决心不再追求她。我这样告诉了她。我还一遍又一遍地这样告诉她。我对自己何以冷淡疏远的热烈解释，开始惹她动气；我信誓旦旦地保证甘守孤独的命运，在她听来既刺耳又虚伪。于是她对我宣判了爱情里一切判决中最难忍受的一种——冷淡的判决。而对付爱情里的冷淡，法子只有一个：结一场仇。你对自己说：她说不定有时还会想起这场口角，或许惋惜这份情分的失去，或许气恼，或许怀恨。这样，你和她之间总算还有一线联系。线再细，至少总是点东西。至于冷淡，那就干脆什么都不是了。循着这条思路行事，心里又始终搁着我那三个月的旅程，我便酝酿出一桩戕害灵魂的冤屈。我当场对自己赌咒：只要活在世上一天，我再也不去看尼娜了。这下子全定了。
 
 ===Original===
-“*Ach!* Andrei Andreiech!”
-I waited patiently for her to begin.
-She said “*Ach!* Andrei Andreiech!” several times more and then began. She spoke in marks of exclamation.
+
+I found myself going there that same afternoon, it seemed in spite of myself and partly under the influence of the wine that I had consumed at lunch. The day was a peculiarly sunny and friendly kind of day and the blue sky and the clear air and even the shops themselves seemed to beckon to me not to be a fool, not to stand upon my silly dignity; and so I discovered, as I walked along till I could see their house beckoning to me in the distance, that her indifference, even if confirmed (and I now refused to confirm it), had the overlooked advantage of admitting me of being in her presence. But when I returned I found I had innumerable occasions to revert to my original interpretation of indifference.
+
+And feeling that my affairs were in a bad way I made a bold coup to regain my tottering prestige. I appeared furiously, almost indecently intellectual, talked in quick succession of Turgenev, Goethe, Dostoevski, Chekhov, Flaubert, Shakespeare and Tolstoy. It impressed nobody. She hardly listened to me. So I tried Wagner, Scriabin, Debussy and Richard Strauss. Nothing doing. I tackled Ibsen, Schopenhauer, Nietzsche, Shaw, Bennett, Chesterton and H. G. Wells; quoted them. It cut no ice. She showed that this sort of thing “did not go down with her” at all. Clearly she wasn’t “having any.” And the great men, I fear, looked small beneath her scornful look.
 
 ===Chinese===
-「*唉*！安德烈·安德烈伊奇！」
-我耐着性子，等她开口。
-她又把「*唉*！安德烈·安德烈伊奇！」念叨了好几遍，这才开了头。她说出来的话，句句都是惊叹号。
+
+当天下午我就发觉自己又往那边去了——似乎全然身不由己，一半也是午宴上喝下的酒在作祟。那是个格外晴朗、格外和煦可亲的日子；蓝天、清朗的空气，乃至街上的店铺本身，似乎都在向我招手，劝我别犯傻，别端着那副傻里傻气的尊严；于是一路走去，直到望见他们的房子在远处向我招手时，我才悟出：她的冷淡即便坐实了（而我此刻拒绝坐实它），也有一个被我忽视的好处——它照样容许我留在她身边。可等我回去之后，我发觉自己有数不清的机会，把冷淡重新解释回原先的那个意思。
+
+我觉得自己的事情不妙，便发动一场大胆的政变，好挽回我摇摇欲坠的威望。我摆出一副气势汹汹、几乎有伤风化的知识分子派头，一口气接连大谈屠格涅夫、歌德、陀思妥耶夫斯基、契诃夫、福楼拜、莎士比亚和托尔斯泰。谁也没被打动。她几乎不听我说话。我于是改试瓦格纳、斯克里亚宾、德彪西和理查德·施特劳斯。不顶事。我又搬出易卜生、叔本华、尼采、萧伯纳、贝内特、切斯特顿和威尔斯，还大加引用。全不管用。她表明这一套她压根儿「咽不下去」。很清楚，她「一点也不要」。至于那些伟人，恐怕在她轻蔑的眼色底下，个个都显得渺小了。
 
 ===Original===
-“I suppose you know, Andrei Andreiech, that I am not Nikolai Vasilievich’s﻿ ﻿… legal wife?”
-“I know,” I said.
-“How did you know?” she turned on me.
+
+I met her once in the street. It had been snowing in the night, prematurely for the season; now the snow was thawing and the ground was muddy. The sun was yellow, honey-coloured, and her sidelong look seemed warmer in the sunshine.
 
 ===Chinese===
-「我想您是知道的，安德烈·安德烈伊奇，我并不是尼古拉·瓦西里耶维奇的……正式妻子吧？」
-「我知道。」我说。
-「您怎么知道的？」她猛地转过身来冲着我。
+
+有一回我在街上遇见了她。夜里下过一场雪，对这个节令来说下得未免太早；这时雪正在消融，地上泥泞。太阳是黄的，蜜色的；她在阳光里瞟过来的那一眼，似乎也暖了几分。
+
+---
 
 ===Original===
-“I suspected it.”
-She paused.
-“Well, now that you actually know so much, I feel that I must tell you everything, if only in fairness to myself. But don’t tell the children. They would be shocked if they knew that I had told you.”
+
+“Will you marry me?” I said.
+
+“No.” She shook her head. “I am tired of you.”
+
+“I know that,” I replied, and walked silently beside her.
 
 ===Chinese===
-「我早疑心是这么回事。」
-她顿了顿。
-「唉，如今您既然当真知道了这么多，我就觉得非把一切原原本本告诉您不可了，就算只求对得起我自己吧。可千万别告诉孩子们。她们要是知道我告诉了您，会吓坏的。」
+
+「你肯嫁给我吗？」我说。
+
+「不。」她摇了摇头。「我腻烦你了。」
+
+「这我知道。」我答道，便默默在她身旁走着。
 
 ===Original===
-“No,” said I.
-“*Ach!* Andrei Andreiech, you know.﻿ ﻿… You know.﻿ ﻿…” She suddenly plunged into her native German, the foreign Russian tongue being inadequate to express her overflowing feelings, but now and then, quite unintentionally, she would employ some Russian word that came handy to her, that in her excitement she could not be bothered to translate as she proceeded to unload her feelings﻿—an urgency too long deferred.
+
+“If I were really tired of you I wouldn’t tell you.”
+
+“Then why do you tell me?” I took it up, hungering for something positive, however small.
+
+“I don’t always say what I think,” was the answer.
+
+We walked on.
 
 ===Chinese===
-「不说。」我说。
-「*唉*！安德烈·安德烈伊奇，您是知道的。……您知道。……」说着，她突然一头扎进了自己的母语德语——俄国这门外邦话，实在盛不下她那漫溢的感情——只是时不时地，她又会全然无意间用上一个顺手的俄文字眼，情急之下，她懒得费神把它翻成德语，只管一路倾倒自己的心事——一桩压抑得太久、急不可待的事。
+
+「我要是果真腻烦了你，就不会对你说了。」
+
+「那你为什么对我说？」我接过这话头，如饥似渴地想捞到一点实实在在的东西，再小也好。
+
+「我不见得想什么就说什么。」她这样回答。
+
+我们接着往前走。
 
 ===Original===
-“Andrei Andreiech!” she said again and again in a kind of appeal to my sense of justice. “*Sie sollen wissen* that I met Nikolai Vasilievich in Switzerland, in Basel, when he was there on a cure, after he had separated from his wife. He was very handsome. He is still very handsome, *ach*! much too handsome. You would not think that he was fifty-three.﻿ ﻿… *Ach!* Andrei Andreiech, I have so much, so very much to tell you that I don’t really know where to begin.﻿ ﻿…
+
+“We are leaving in any case,” she said.
+
+“When? Where?”
+
+“Next month﻿ ﻿… for Shanghai. Mama is going to start a business there. Hats. We have to do *something*.﻿ ﻿… We shall have a good time in Shanghai.”
 
 ===Chinese===
-「安德烈·安德烈伊奇！」她一遍又一遍地说，那口气像是向我的是非之心呼吁。「*Sie sollen wissen*（德语：您应当知道），我认识尼古拉·瓦西里耶维奇，是在瑞士（Switzerland）的巴塞尔（Basel），那时他同妻子分居之后，正在那边疗养。他那时非常英俊。他如今依然非常英俊，*唉*！简直是太英俊了。您想不到他已经五十三岁了吧。……*唉*！安德烈·安德烈伊奇，我有那么多、那么多话要告诉您，简直不知道该从哪儿说起。……
+
+「横竖我们要走了。」她说。
+
+「什么时候？去哪儿？」
+
+「下个月……去上海。妈妈要在那边做买卖。卖帽子。我们总得做*点什么*。……到了上海，我们要痛痛快快玩一场。」
 
 ===Original===
-“Well, I met him. I knew that he was married; he told me so himself from the first. He was always straight and honourable and aboveboard. He said that he had separated finally from his wife and expected to get a divorce, and that I was to come to Petersburg with him and wait till he got his divorce, and then we were to be married at once. You see, we loved each other.” She looked at me.
-“Quite,” I said.
+
+“Ah, you won’t!” I said.
+
+She looked at me.
+
+“What of your ‘three brothers’?” I gloated.
+
+“Their ship is going there next month. Aha! Do you think Mama would get us to come otherwise?”
 
 ===Chinese===
-「唉，我认识了他。我知道他是有妇之夫；这层他打头里就亲口对我说明白了。他为人一向正直、正派、光明磊落。他说他同妻子已经彻底分居，指望办成离婚，要我随他到彼得堡去，等他离了婚，我们即刻成婚。您瞧，我们是相爱的。」她望了望我。
-「不错。」我说。
+
+「哼，你们才痛快不了呢！」我说。
+
+她望着我。
+
+「你们的『三兄弟』怎么办呢？」我幸灾乐祸地说。
+
+「他们的船下个月也要开往那边。啊哈！要不这样，你以为妈妈能劝得动我们去吗？」
 
 ===Original===
-“I must tell you here,” she continued, “more about myself and my feelings and desires at that time. I belong (I hope you will forgive me for saying it, but it is a salient point in my tragedy) to a very proud family indeed. My father and all my brothers were officers in the German Guards. Soon after my father’s death we lost all our money. I had to set out in search of a livelihood because I, as the eldest sister, had to ensure that my sisters’ education was not interrupted and that it should be possible for my brothers to remain in the army. I had a good voice and﻿ ﻿… I went on the stage, into musical comedy. And, Andrei Andreiech, curious, is it not, that in spite of the fact that I and I alone kept the whole of our family﻿—my sisters, my brothers, my aged mother, my grandfather, my grandmother and two of my aunts﻿—they were ashamed of me. You see, I became almost what you would call ‘a star.’ I don’t want you to misunderstand me. I shouldn’t have said that they were ashamed of me. That is misleading. They were ashamed of my profession, as I was myself, of course. I understood them. I revelled in my sacrifice. I was young, good-looking then. Don’t look at me now, Andrei Andreiech. I have changed through suffering and age. Then, suddenly, I was seized by a craving for decency, respectability. You see, no woman really knows what it means to be respectable until she’s had to give it up. I thought: if only I could marry a man who was respectable and rich, who would be willing to support my family! My heart craved for the title, the status, of a married woman because that title was denied me.
+
+“Good riddance!” I said.
+
+“What’s happened?”
+
+“Go!” I cried. “But for heaven’s sake *go*. Off with you! I haven’t time to waste. I want to get back. I am missing my examination!”
 
 ===Chinese===
-「说到这里，我必须多讲讲我自己，讲讲我当时的感情和心愿。我出身（但愿您原谅我这么说，可这是我这出悲剧里吃紧的一点）于一个极其高傲的门第。我父亲和我所有的兄弟，都是德国近卫军的军官。父亲去世后不久，我们的家财便荡然无存了。我不得不出外谋生，因为身为长姐，我得担保妹妹们的学业不致中断，也得让兄弟们还能留在军队里。我有一副好嗓子，于是……我便上了舞台，进了轻歌剧。还有，安德烈·安德烈伊奇，说来奇怪不是？明明是我、单是我一个人养活了全家——妹妹们、兄弟们、年迈的母亲、祖父、祖母，还有两位姑母——他们却以我为耻。您知道，我几乎成了你们所谓的『明星』。我不要您误会我的意思。我不该说他们以我为耻；那样说反倒引偏了。他们引以为耻的是我的职业，这层我自己当然也一样。我体谅他们。我陶醉在自己的牺牲里。那时我年轻，模样也好看。您现在可别瞧我，安德烈·安德烈伊奇。我是受了磨难、上了年纪才走样的。后来，突然之间，我被一种渴求攫住了：渴求体面，渴求名分。您知道，一个女人不到被迫舍弃体面的地步，是决不会真正懂得体面是什么的。我那时想：要是我能嫁一个又体面又有钱、又肯供养我全家的男人就好了！我的心渴慕着已婚妇人这个头衔、这份身份，因为这头衔偏偏轮不到我。
+
+「走了才干净！」我说。
+
+「你怎么啦？」
+
+「走吧！」我嚷道。「可是看在老天爷的份上，千万*走*啊。快走！我没工夫白耗。我要回去了。我的考试都要给误了！」
 
 ===Original===
-“And then came Nikolai Vasilievich.
-“I loved him. Love was thrown into the bargain. It was unexpected, irrelevant. And then love became salient, supreme, altogether dominating; and as I realized how I loved him, so I realized that my family, my sacrifice and all that this had once meant to me, were but of secondary importance in the face of my love. Love was some greater thing﻿—altogether greater. And Nikolai was rich. He owned a large house in Petersburg and had gold-mining concessions in Siberia. But that seemed a minor point. He was to get his divorce and then we would be married.
+
+“You can go back now if you like. I’m not keeping you.”
+
+“What’s the matter with you?”
+
+“What’s the matter with *you*?”
+
+“I shall see you off first,” I said, “and then I’ll go.”
 
 ===Chinese===
-「随后，尼古拉·瓦西里耶维奇来了。
-「我爱他。爱情是捎带搭进买卖里的赠品，出手意料之外，原不相干。可后来爱情成了顶要紧、至高无上、压倒一切的东西；我越是认清自己怎样爱他，也就越认清：我的家庭、我的牺牲，以及这一切于我一度意味着的一切，在我的爱情面前都不过是次要的了。爱情是更重大的东西——重大得多。何况尼古拉有钱。他在彼得堡置着一所大宅子，在西伯利亚握着金矿开采的特权。可这似乎只是小事。他就要办成离婚了，往后我们就结婚。
 
-===Original===
-“We came to Petersburg and immediately got busy with the divorce. He visited lawyers. His friends and relatives all intervened and gave him advice, some in favour of a divorce and others against it. I did not at that time know what a hopeless, cruel and heartbreaking thing a Russian divorce really is. Nikolai’s wife did all she possibly could to prevent his getting a divorce. Eisenstein, the man she ran away with before Nikolai Vasilievich and I met, had no money. He was a Jew dentist, with no practice. They succeeded in proving to Nikolai Vasilievich’s satisfaction﻿—I never quite followed the case﻿—that if he asked for a divorce he would be compelled to plead guilty and so lose the children; and Nikolai Vasilievich was determined to keep the children. On my advice, Andrei Andreiech. I had begged of him, entreated him, insisted on it. ‘Divorce or no divorce, you must keep the children, Nikolai,’ I said. I knew that they would be spoilt, their lives marred and wasted, if they fell into the clutches of their mother and that Jew dentist. Yes, I insisted on it, Andrei Andreiech, even if it meant that there was to be no divorce. And what that cost me!﻿ ﻿…
+「你乐意的话，现在就可以回去。我又没拉着你不放。」
 
-===Chinese===
-「我们到了彼得堡，立刻着手办离婚。他一趟趟去见律师。他的亲朋故旧纷纷出面干预、进言，有的劝他离，有的劝他别离。我当时并不知道，俄国的离婚原来是这么一桩无望、残忍、叫人心碎的事情。尼古拉的妻子使出了一切手段，不让他把婚离成。爱森斯坦（Eisenstein）——就是在我同尼古拉·瓦西里耶维奇相识之前，她同他私奔的那个男人——没有钱。他是个犹太牙医，行医没有一个主顾。他们终于叫尼古拉·瓦西里耶维奇信服了——案子的究竟我始终没有弄清楚——说他若起诉离婚，就得自认有过失，因而失掉孩子；而尼古拉·瓦西里耶维奇是打定了主意要留住孩子的。是依了我的主意，安德烈·安德烈伊奇。我央告过他，恳求过他，一口咬定了不放。『离不离婚且不管，孩子你必须留住，尼古拉，』我说。我知道，她们若是落到他们母亲和那个犹太牙医的爪子里，准会被宠坏，一辈子给糟蹋断送。是的，我一口咬定了不放，安德烈·安德烈伊奇，哪怕因此就离不成婚。这叫我付出了怎样的代价啊！……
+「你是怎么啦？」
 
-===Original===
-“For I hadn’t told my people in Germany that Nikolai was married at the time. I didn’t want to add further injury to their pride. I thought it would be a matter of a few weeks and that then Nikolai and I would be married, and all would be well. How could I know? How could we know?
-“We had the children﻿—and what sweet girls they were﻿—but no divorce. Nikolai sent money to his wife regularly every month, so as to keep the children; and so I lived with him just as if I were his wife, and indeed few people knew that I was not. We lived very happily. He sent money to my large family in Germany, regularly every month, and naturally they thought that I was married to him. How could I tell them that I was not? What did it matter after all, provided that *they* didn’t know? I felt that it was my duty to sacrifice my personal pride for Nikolai’s children. And such nice, tender, beautiful girls they were too, Sonia and Nina, so loving, so good, so pretty, so obedient, so well-behaved. Everyone who saw them said to me: ‘Fanny Ivanovna, what nice children you have. You must be so proud of them!’ I was. And, Andrei Andreiech, I didn’t tell them, you know, that they were not my children. It may have been wrong of me; but I did not. I was really so proud of them, Andrei Andreiech, and as I had sacrificed the divorce for *them*﻿ ﻿… it made me feel as if they *were* my own.
+「*你*才是怎么啦？」
 
-===Chinese===
-「因为我并没有告诉我在德国的亲人，说尼古拉当时是有妇之夫。我不愿再往他们的自尊心上添一重创伤。我想着这不过是几个礼拜的事，过后尼古拉和我便成了婚，一切圆满。我哪里知道呢？我们又哪里知道呢？
-「我们有了孩子——多么可爱的姑娘啊——婚却没有离成。尼古拉按月把钱寄给他的妻子，为的是留住孩子；我便这样同他一起过日子，俨然就是他的妻子，而且说实话，知道底细的人也没有几个。我们过得很快活。他给我在德国的那一大家子寄钱，也按月不误，他们自然当我是嫁给了他。我怎么能对他们说我没有嫁呢？反正只要*他们*不知道，又有什么要紧？我觉得，为尼古拉的孩子们牺牲我个人的自尊，是我的本分。她们又是多么好、多么娇嫩、多么美丽的姑娘，索妮娅和尼娜，那么有感情，那么善良，那么俊俏，那么听话，那么懂规矩。凡见到她们的人都对我说：『芬妮·伊万诺夫娜，您有多么好的孩子啊。您一定为她们骄傲极了！』我骄傲。还有，安德烈·安德烈伊奇，您可知道，我并没有告诉她们，她们不是我的孩子。这也许是我的不是；可我没有说。我实在为她们骄傲极了，安德烈·安德烈伊奇，况且我正是为*她们*才牺牲了离婚的……这就叫我觉得，她们仿佛*就*是我亲生的一般。
-
-===Original===
-“Nikolai was still always sending money to his wife to keep her quiet. She always threatened to make a nuisance of herself. She wanted the money, too﻿—badly indeed, because that man Eisenstein she lived with wasted her money in speculation on the Stock Exchange. Often she would demand money in excess, and when Nikolai refused, she would come up to Petersburg, enter our house, or go to their school and carry the children off to Moscow and keep them there with Eisenstein. Once she even threatened to bring a case against Nikolai Vasilievich on the ground that he had run away from her *with me*, if you please! She was tired of Eisenstein, who had spent all her money and proved a dismal failure in dentistry, and, I think, she was anxious to get back to Nikolai. I was in the way, you see. So what do you think she did? She spread stories about me. She said I was a German governess in her household and had beguiled Nikolai into running away with me. She spread this tale among our friends and relatives each time she came up to Petersburg.”
-
-===Chinese===
-「尼古拉仍旧不断给他妻子寄钱，好叫她别闹。她动不动就威胁要把事情搅个天翻地覆。她也要钱——要得很急，因为她同居的那个爱森斯坦，拿她的钱在证券交易所里做投机，把钱糟蹋精光。她时常额外索要，尼古拉一拒绝，她就跑到彼得堡来，闯进我们家里，或者上她们的学校，把孩子掳到莫斯科去，撂在爱森斯坦那里。有一回她甚至威胁要告尼古拉·瓦西里耶维奇一状，理由是他*带着我*从她身边逃走的——您瞧瞧，亏她说得出口！她腻了爱森斯坦——他花光了她的钱，牙医的行当又一败涂地——我看她是急着回到尼古拉身边去。我碍着事了，您明白。于是您猜她干了什么？她四处编派我的是非。她说我是她家的一个德国家庭女教师，把尼古拉迷得同我私奔了。她每回上彼得堡来，就把这套话在我们的亲友中间散布一遍。」
-
-===Original===
-“And what about the girls?” I asked. “What did they think of Moscow and their mother?”
-“Andrei Andreiech!” she pleaded with all the fervour of a woman at a disadvantage. “A mother is a mother to her children, always, whatever she has been or is. She can plead love and sympathy and unhappiness with success. But the sudden changes certainly affected the children’s characters.
-
-===Chinese===
-「那么女孩子们呢？」我问。「她们怎么看莫斯科，怎么看她们的母亲？」
-「安德烈·安德烈伊奇！」她恳求道，怀着一个女人处于下风时的全部热切。「母亲对于她的孩子终究是母亲，无论她曾经是怎样的人、如今是怎样的人。她搬出爱心、怜悯和不幸来诉，总是能奏效的。只是这样变来变去，确实伤了孩子们的性格。
-
-===Original===
-“One evening on their return from Moscow, when we had guests to dinner, Nina, who was only eight, said:
-“ ‘Do you know, Papa, Mama says that Fanny Ivanovna is just a lapdog you cuddle on your knee for a while and then chase away.’
-“How that stabbed me﻿ ﻿… to the very heart!﻿ ﻿… But Nikolai was kind to me. I looked after him. I worshipped him. He would come to me in the evening and say:
-
-===Chinese===
-「有一回她们从莫斯科回来，那天晚上家里请了客人吃饭，尼娜——她那时才八岁——说道：
-「『爸爸，您可知道，妈妈说，芬妮·伊万诺夫娜不过是您搂在膝头宠一会儿、回头就撵走的一只哈巴狗。』
-「这话扎得我……直扎到心窝里！……可尼古拉待我是好的。我照料他。我把他当神明一样敬着。他晚上会到我这里来，说：
-
-===Original===
-“ ‘Fanny, I don’t know what I would do without you.’ And then he would think of what he could say to comfort me, and unconscious of my happiness (happiness, Andrei Andreiech, because I trusted him implicitly) he would say:
-“ ‘When the children grow up we will get a divorce, Fanny.’
-“ ‘Never mind the divorce,’ I would say. ‘So long as my people in Germany don’t know, it is all I want. I am happy, Nikolai, *really*. I know that I am your real wife. Let the children grow up first. We must think first of the children. Always, Nikolai.’
-
-===Chinese===
-「『芬妮，没有你我真不知道日子怎么过。』接着他会想一想，还能说出什么话来安慰我，于是一面浑然不觉我的幸福（幸福啊，安德烈·安德烈伊奇，因为我对他信得毫无保留），一面说道：
-「『等孩子们长大了，我们就离婚，芬妮。』
-「『离婚且不去管它，』我总说。『只要我德国的亲人不知道，我就什么都齐了。我快活，尼古拉，*真的*快活。我知道我才是你真正的妻子。先让孩子们长大吧。我们得先为孩子着想。永远是这样，尼古拉。』」
-
-===Original===
-“And then I would find myself returning to the question of divorce involuntarily. You see, in my secret heart I wanted his divorce so much. And I would say again:
-
-===Chinese===
-「过后我总会不由自主，又绕回离婚这个题目上来。您瞧，我心底里是多么巴望他离成啊。于是我又说：
-
-===Original===
-“ ‘We must not think of the divorce, Nikolai;’ just to make him repeat his promise.
-“ ‘When the children grow up we will, Fanny. I will get a divorce then.’
-“And the children, as I say, were such a pride and consolation to me. There were moments when I looked at them and thought I wanted no divorce. Those were my best moments﻿ ﻿… when I thought that﻿ ﻿… that I did not really care whether he got it at all. Sonia and Nina were the compensation.”
-
-===Chinese===
-「『我们不该想离婚的事，尼古拉；』无非是要他把那个许诺再温一遍。
-「『等孩子们长大了就离，芬妮。到时我一定办离婚。』
-「孩子们呢，我再说一遍，是我多大的骄傲、多大的安慰。有些时候，我望着她们，想着离婚不离婚我都不要了。那是我最好的时光……那时我想……想着他到底离得成离不成，我其实根本不在乎。索妮娅和尼娜就是给我的补偿。」
-
-===Original===
-“What about Vera?” I asked.
-Fanny Ivanovna paused suddenly. She looked as if she were going to reveal an unspeakable secret, but then decided not to.
-“Oh, Vera﻿ ﻿… she always lived with the mother. Nikolai Vasilievich hates her.﻿ ﻿… She is different.”
-
-===Chinese===
-「那么薇拉呢？」我问。
-芬妮·伊万诺夫娜猛地顿住。她那神气，像是要揭出一个说不出口的秘密，随即又打定主意不说了。
-「哦，薇拉……她一向跟着母亲过活。尼古拉·瓦西里耶维奇恨她。……她不一样。」
-
-===Original===
-There was another pause.
-“We lived like that eleven years,” she said, and stopped.
-“And now?” I asked, and was horrified at my disastrous question.
-
-===Chinese===
-又是一阵沉默。
-「我们就那样过了十一年，」她说，随即停住了。
-「那么如今呢？」我问，话一出口，就被自己这句闯祸的话吓了一跳。
-
-===Original===
-“And now,” she said, her face quivering with emotion, “… he wants to marry﻿ ﻿… a young girl of﻿ ﻿… sixteen.﻿ ﻿…” She burst into tears.
-She sobbed hysterically, and I stood there, helpless, filled with pity and an eagerness to help, and not knowing how to do it﻿—saying:
-“Fanny Ivanovna﻿ ﻿… Fanny Ivanovna﻿ ﻿… don’t cry.﻿ ﻿…”
-
-===Chinese===
-「如今，」她说，脸激动得直打颤，「……他要娶……娶一个……十六岁的……年轻姑娘。……”她放声大哭起来。
-她歇斯底里地抽泣着，我站在一旁束手无策，满心怜惜，一心想帮，却不知从何帮起——只是口口声声说：
-「芬妮·伊万诺夫娜……芬妮·伊万诺夫娜……您别哭了。……」
-
-===Original===
-Then I tried to think of what was usually done on such occasions. I rushed for a glass of water.
-When she had drunk it and wiped her tear-stained face with her little lace handkerchief, she continued, breathing heavily:
-“He came to me one evening in April and said:
-
-===Chinese===
-接着我努力回想，这种场合照例该怎么办。我奔去倒了一杯水。
-她喝了水，用她那方小小的花边手绢拭去满脸泪痕，喘着粗气，继续说道：
-「四月里的一个傍晚，他到我这里来，说：
-
-===Original===
-“ ‘Fanny, I must talk to you very seriously.’
-“ ‘And what might it be that you want to talk to me about so seriously, *du alter Schimmel*?’ I said, and followed him happily into his study, thinking that he wished to consult me about some business transaction. He often consulted me on his affairs.
-“ ‘Sit down, Fanny,’ he said, and I was astonished at his seriousness. I sat down and he seemed to be waiting till I was comfortably settled in my chair.
-
-===Chinese===
-「『芬妮，我必须同你非常严肃地谈一谈。』
-「『要同我谈得这样严肃的，会是桩什么事呀，*du alter Schimmel*（德语：你这匹老白马儿）？』我说，欢欢喜喜地跟着他进了书房，心想他大约要同我商量什么生意上的往来。他的事务是常拿来同我商量的。
-「『坐下，芬妮，』他说，他那份郑重叫我吃了一惊。我坐下了，他像是还要等我在椅子里安顿舒帖了，才肯开口。
-
-===Original===
-“ ‘Fanny,’ he said, ‘﻿—don’t be frightened﻿—I’ve got to marry Zina.’
-“Zina, Andrei Andreiech, was a girl in Sonia’s school and Sonia’s class, of Sonia’s age. *Seventeen*, Andrei Andreiech.
-
-===Chinese===
-「『芬妮，』他说，『——别害怕——我得娶季娜（Zina）了。』
-「季娜，安德烈·安德烈伊奇，是索妮娅学校里的一个姑娘，同索妮娅同班，同索妮娅同岁。*十七*岁，安德烈·安德烈伊奇。
-
-===Original===
-“I laughed. I could see that he was joking. I thought of the date. It was April﻿—not the first but the twenty-first﻿—yes, I remember perfectly.
-“ ‘Don’t laugh,’ he said. ‘I am perfectly serious. I must. I have thought of it all. I fought against it. I have thought of every possible way that I could settle it. There is no other way. I can’t, Fanny. It is love, this time, *real* love. There is nothing that you can say that I have not thought of. There is nothing that you can say that will alter my decision.﻿ ﻿…’
-
-===Chinese===
-「我笑了。我看得出他是在开玩笑。我盘算了盘算日子。那是四月里——不是四月一号，是二十一号——是的，我记得清清楚楚。
-「『别笑，』他说。『我是再认真不过的。我必须如此。前前后后我都想遍了。我反抗过。凡是能了结这件事的法子，我全想到了。没有别的路。我办不到，芬妮。这一次是爱情，*真正的*爱情。你说得出口的话，没有一句是我没有想到的。你说得出口的话，没有一句能改动我的决定。……』
-
-===Original===
-“ ‘Nikolai! You are mad! *Du bist verrückt!*’ I cried. ‘*Wahnsinnich!*’
-
-===Chinese===
-「『尼古拉！你疯了！*Du bist verrückt*（德语：你疯了）！』我喊道。『*Wahnsinnich*（德语「疯了」的讹音）！』
-
-===Original===
-“And again I tried to think that he was joking. But Nikolai is obstinate as a mule. Obstinacy runs in the family. His grandmother was like that. Nina has it from her father. Obstinacy! What a terrible vice! There is no reason, no meaning in obstinacy beyond further obstinacy. It’s a disease. There is no strength, no character about it. The weakest thing on earth is so often obstinate. Take Nikolai. A weak and sloppy man, and such a mule!” She paused. “Perhaps I like to think that it is obstinacy. I cannot bear, Andrei Andreiech, to think that it is love.
-“ ‘Nikolai!’ I cried, and laughed. I really felt it was funny. ‘Think of yourself! Look at yourself in the glass. Romeo! Look at your grey hairs and those wrinkles!’ (Those dear, dear wrinkles. He had acquired them in my time, and so I had an absurd conviction that they should be mine.) ‘You’re fifty-three and she is a girl of sixteen.’
-
-===Chinese===
-「于是我又想，他是在开玩笑。可是尼古拉固执得像头骡子。固执是这个家族世代相传的东西。他的祖母就是这脾气。尼娜的固执就是承自她父亲。固执！多么可怕的恶习！固执这东西，除了生出更大的固执，毫无道理、毫无意义可言。这是一种病。它里头没有力量，没有品格。世上顶软弱的东西，偏偏往往顶固执。就拿尼古拉来说吧。一个软弱、疲沓的男人，却是这样一头骡子！」她停了停。「也许，我是甘愿当它是固执。我受不住，安德烈·安德烈伊奇，受不住去想那是爱情。
-「『尼古拉！』我喊道，笑了。我当真觉得这事可笑。『替你自己想想吧！照照镜子里的自己。罗密欧（Romeo）！瞧瞧你的白头发，还有那些皱纹！』（那些亲爱、亲爱的皱纹。都是他跟着我过活的那段年月里添上的，于是我抱着一桩荒唐的信念，认定它们理应归我。）『你五十三了，她可是个十六岁的姑娘。』
-
-===Original===
-“ ‘*Seventeen*,’ he said, as though it mattered.
-“ ‘Seventeen!’ I cried. ‘Ha! ha! ha!’ I tried to laugh, but it had no effect on him. I expect, too, that my laughter lacked real merriment. ‘*O mein Gott, mein Gott, mein Gott!*’
-“ ‘It is love,’ he said very seriously. ‘It has come late, but still it has come at last, and I am proud﻿—don’t laugh﻿—I am proud that at my age I should be capable of such love. I thought that I had loved, I *had* loved, *you*, Fanny; but this is the love that comes once only, to which you yield gloriously, magnificently, or you are crushed and broken and thrust aside.﻿ ﻿…’
-
-===Chinese===
-「『*十七*，』他说，那口气倒仿佛这一岁之差有什么讲究似的。
-「『十七！』我喊道。『哈！哈！哈！』我竭力想笑，可这笑对他毫无作用。恐怕我自己的笑声里，也实在缺少真正的欢意。『*O mein Gott, mein Gott, mein Gott*（德语：我的上帝，我的上帝，我的上帝）！』
-「『这是爱情，』他十分郑重地说。『它来得迟了，可它到底是来了，而且我骄傲——你别笑——我骄傲的是，在我这个年纪上还能有这样的爱情。我原以为我爱过，我*确实*爱过，爱的是*你*，芬妮；可这一次的爱情，一生只有一回，对它，你要么壮丽地、辉煌地降服，要么就被碾碎、折断，撇在一旁。……』
-
-===Original===
-“ ‘*Du bist verrückt, Nikolai*,’ I repeated. ‘*Wahnsinnich*.﻿ ﻿…’
-“And then I thought of my people. And then I cried.﻿ ﻿…”
-
-===Chinese===
-「『*Du bist verrückt, Nikolai*，』我又说了一遍。『*Wahnsinnich*。……』
-「接着我想起了我在德国的亲人。接着我便哭了。……」
-
-===Original===
-She fumbled for her handkerchief. She sobbed again. Again I dashed for a glass of water, this time doing the job gallantly, efficiently, as though I had been doing that sort of thing all my life.
-She was bent on going on.
-“I cried and he cried with me and tried to console me, but I only thought of what I could say to stop him from taking this mad, disastrous step.
-
-===Chinese===
-她摸索着找手绢。又抽泣起来。我又一次奔去取水，这一回干得又勇毅又利落，仿佛我干这一行当已经干了一辈子。
-她打定了主意，还要讲下去。
-「我哭，他也陪着我哭，还想方设法宽慰我，可我满脑子只有一个念头：还能说出什么话来，拦住他迈出这疯狂、这断送一切的一步。
-
-===Original===
-“He said, ‘I know it is terrible, heartbreaking for you, Fanny, and the children.﻿ ﻿…’
-“The children, Andrei Andreiech﻿—I had forgotten them! I who had sacrificed everything for them, divorce and everything else, I had never given them a thought in my disaster. I took it up, Andrei Andreiech, promptly﻿—I even admit somewhat dishonestly﻿—for I was thinking more of myself, of me. Me! me! me! I had lived with him for eleven years!
-
-===Chinese===
-「他说：『我知道这叫你难受、叫你心碎，芬妮，还有孩子们。……』
-「孩子们哪，安德烈·安德烈伊奇——我把她们给忘了！我这个为她们牺牲了一切、连离婚都牺牲了的人，大难临头，竟压根没顾上想她们。我把这个话头抓起来，安德烈·安德烈伊奇，抓得飞快——我甚至承认，抓得有点儿不老实——因为我想得更多的还是我自己，是我。我！我！我！我同他一起生活了十一年哪！
-
-===Original===
-“ ‘Think of your children,’ I cried. ‘Think of your children, Nikolai. They are yours. They are not my children, and yet I have sacrificed my life and my honour for them.’
-“I tried to shame him, but I had to realize that indeed nothing could shame him. I mean, he was already ashamed to his full capacity, conscious of unpardonable sin, conscious of being a bad man, the very worst man﻿—had admitted it all to himself﻿ ﻿… and was satisfied, as though this confession to himself had cleansed him of his wickedness and he had come out of it, clean, sanctified. That’s what I couldn’t stand, Andrei Andreiech. That he should have told himself that so good and wise and indeed well versed was he in his own wickedness, that there could be no crime, no sin, of which we others could accuse him of which he had not already in his goodness and wisdom accused himself, and so forgiven himself and started clear, afresh, with *our* lives all wrecked and ruined﻿—that’s what I can’t forgive him. That’s what Nina can’t forgive him. But imagine our consternation when he tells us that he had never really expected our forgiveness when he had made up his mind to marry Zina, his mind evidently having been made up in spite of that knowledge. Why, it would be far better if he had not realized how he had sinned than to plume himself on being a sinner unavoidably and bowing to his fate so readily that you almost suspected that, after the manner of his race, he had bribed it heavily to please him. I am afraid I am overstraining this point, Andrei Andreiech. But it is, after all, the point.
-
-===Chinese===
-「『想想你的孩子，』我喊道。『想想你的孩子，尼古拉。她们是你的。她们不是我的孩子，可我为她们牺牲了我的性命、我的名誉。』
-「我想叫他害臊，可我不得不断定：实在没有什么能叫他害臊的了。我是说，他的羞臊早已满到了口，自知罪孽无可赦免，自知是个坏人、坏到极处的坏人——一切都对自己招认了……而且心满意足，仿佛这一场向自己的招供，已经把他的罪恶洗净了，他从里头走出来，干干净净，成圣成洁。这正是我受不住的地方，安德烈·安德烈伊奇。他居然对自己说：他是这样善良、这样明智，对自身的罪恶这样见多识广，以至于我们旁人所能指责他的每一桩罪、每一样恶，无一不早在他善良与明智的自我指控之中了，于是他便饶恕了自己，清清白白、焕然一新地重新做人——而*我们*的日子却尽毁了——这就是我不能饶恕他的。这也是尼娜不能饶恕他的。可是你想想我们闻言何等惊愕：他竟对我们说，当初打定主意娶季娜的时候，压根就没有真指望过我们的饶恕，而那个主意，分明是揣着这一点认识打定的。嗐，他还不如索性不曾意识到自己造了多大的孽，倒也罢了，强似这样：以一个身不由己的罪人自居，还自我标榜，又那样爽爽利利地拜倒在命运跟前，叫你几乎疑心，他是照着他那一族的做派，重重地贿赂了命运一场，好讨自己的欢心。我怕我在这一点上扯得太远了，安德烈·安德烈伊奇。可这毕竟是要害的一点。
-
-===Original===
-“At last I sprang upon him. ‘What do you propose to do, Nikolai? What do you want us to do? Speak, tell me!’
-
-===Chinese===
-「末了我扑向他。『你打算怎么办，尼古拉？你要我们怎么办？说话呀，告诉我！』
-
-===Original===
-“He shrugged his shoulders. ‘Live on as we have been living, you looking after the children. What if I am married to Zina? I can still come home every night to you and the children. It changes nothing.’
-“ ‘*Nein, besten Dank!*’ I said. ‘No, thank you, *blagadaru vas*! I will return to Germany as soon as you give me the money﻿—provide for me for life. I will not leave otherwise.’ ”
-
-===Chinese===
-「他耸了耸肩。『照旧过下去，像我们一向过的那样，孩子归你照管。我娶了季娜又有什么要紧？我照样可以每天夜里回你和孩子这里来。什么也改变不了。』
-「『*Nein, besten Dank*（德语：不，多谢了）！』我说。『不，谢谢你，*blagadaru vas*（俄语「谢谢您」的讹音）！钱一到手——你得给我安排终身的赡养——我就回德国去。不然我决不走。』」
-
-===Original===
-In her great tragedy she was still a sound business woman.
-
-===Chinese===
-身处她这场大悲剧之中，她依然是个精明稳妥的生意女人。
+「我先送你到家，」我说，「然后再走。」
 
 ### VI / 六
 
 ===Original===
+And then I only wished that they would go, and that I could return at once to England. The date of sailing was put off from week to week because of passport difficulties and dearth of accommodation in the steamers of the Russian Volunteer Fleet. I was frightened lest they should not be able to get away. For if they stayed, my soul was ruined.
 
-She was silent for some time.
+And then, thank heaven, they were going.
 
-“Andrei Andreiech, does she love him? Cannot live without him? ‘Don’t you believe it,’ I told Nikolai Vasilievich. ‘She will leave you as soon as she has robbed you of your money.’
-
-===Chinese===
-
-她沉默了好一阵子。
-
-「安德烈·安德烈伊奇，她爱他吗？离了他就活不成吗？『你千万别信，』我对尼古拉·瓦西里耶维奇说。『等她把你的钱榨了个精光，就会甩了你。』
-
-===Original===
-
-“ ‘Then I shall come back to you,’ he said.
-
-“ ‘Thank you for nothing,’ I said. ‘I shan’t want you then.’
-
-===Chinese===
-
-「『那我就回到你身边来，』他说。
-
-「『多谢你这片好意，』我说。『到那时我可不会再要你了。』
-
-===Original===
-
-“Andrei Andreiech, it is all his money. It is really comic, but they all believe him to be preposterously rich. A house-owner in Petersburg! Goldmines in Siberia! A millionaire! Zina’s people keep telling her, ‘Stick to him, stick to him, don’t let him go. These goldmines in Siberia, these millions, this house in the Mohovaya!’ That’s all, in fact, they are after. Why won’t his wife give him his divorce and be done with him? Because she believes in the goldmines. Why does Baron Wunderhausen always hang about here? Why does he run after Nina, Vera, and Sonia? The goldmines again, and the house in the Mohovaya.”
-
-===Chinese===
-
-「安德烈·安德烈伊奇，图的统统是他的钱。说来真真好笑，他们个个都当他阔得没边儿。彼得堡的房产主！西伯利亚的金矿！百万富翁！季娜家里的人成天价叮嘱她：『抓牢他，抓牢他，千万别放他走。西伯利亚的金矿呀，这几百万的家私呀，莫霍瓦亚街的这座宅子呀！』说穿了，他们奔的就是这个。他那妻子为什么不肯成全他离婚、从此一刀两断？因为她信那些金矿。温德豪森男爵为什么总在这儿打转转？为什么追着尼娜、薇拉和索妮娅团团转？还是金矿，还是莫霍瓦亚街的宅子。」
-
-===Original===
-
-“What of me!” I cried in horror. “I come here every evening, Fanny Ivanovna, and stay till late in the night.”
-
-“Oh, you are different.”
-
-“I shall have to stop coming now.”
-
-===Chinese===
-
-「那我算什么！」我惶恐地喊道。「我天天傍晚都上这儿来，芬妮·伊万诺夫娜，一坐就坐到夜深。」
-
-「哦，你另当别论。」
-
-「这么说，往后我只好不来了。」
-
-===Original===
-
-“You may as well dismiss at once from your mind any suspicion of an ulterior motive,” said Fanny Ivanovna, rising to the occasion. “They are worth nothing, anyhow﻿ ﻿… both the goldmines in Siberia and the house in the Mohovaya.”
-
-===Chinese===
-
-「你索性这就把心里那点儿疑人别有用心的念头打消个干净吧，」芬妮·伊万诺夫娜不失时机地说。「反正它们一文不值……西伯利亚的金矿也好，莫霍瓦亚街的宅子也好，全都不值。」
-
-===Original===
-
-“Worthless! You don’t mean it?”
-
-“Absolutely.”
-
-“Do the goldmines pay nothing?”
-
-===Chinese===
-
-「一文不值！您不是说着玩的吧？」
-
-「千真万确。」
-
-「金矿一点进项也没有吗？」
-
-===Original===
-
-“Andrei Andreiech, I have lived with Nikolai Vasilievich now for over eleven years. I don’t remember their ever paying a copeck. They may have paid before my time. But I doubt it. Nikolai Vasilievich, though, is constantly pouring money into them, every month, every year, to keep them going. And this, Andrei Andreiech, what with the money he has to fork out for his wife and Eisenstein and what we spend ourselves and what he gives Zina and her people, who are very poor, and”﻿—she blushed﻿—“what he sends my own people in Germany, and his own sisters and cousins and several other friends and dependents﻿ ﻿… why, Andrei Andreiech, it takes all he can scrape together.﻿ ﻿…”
-
-===Chinese===
-
-「安德烈·安德烈伊奇，我跟尼古拉·瓦西里耶维奇过活，到如今十一年出头了。我不记得它们付过一个戈比（copeck）。我来之前，它们兴许付过。可我犯疑。不过，尼古拉·瓦西里耶维奇倒是一劲儿往里贴钱，月月贴，年年贴，好叫它们撑持下去。再说，安德烈·安德烈伊奇，他要掏钱养他妻子，要贴补爱森斯坦，我们自家的开销算一份，他给季娜和她娘家的——他们穷得很——又算一份，还有」——她脸红了——「他汇到德国去给我娘家的钱，还有他自己的姐妹姑表，外带另外几位朋友和仰仗他过活的人……唉，安德烈·安德烈伊奇，他东挪西凑能弄到手的，就一股脑儿全填进去了。……」
-
-===Original===
-
-“But the house in the Mohovaya?”
-
-“Precisely. He has been compelled to mortgage the house to be able to manage at all﻿ ﻿… and keep the other thing going.”
-
-===Chinese===
-
-「那莫霍瓦亚街的宅子呢？」
-
-「正是这宅子。为了日子勉强敷衍得过去……也为了让那另一桩营生开着张，他已经不得不把宅子抵押出去了。」
-
-===Original===
-
-I whistled under my breath. I remember how Baron Wunderhausen had grasped me by the arm one day as he spoke with enthusiasm of Nikolai Vasilievich.
-
-“Rich as Croesus,” he had said.
-
-Well, I felt sorry for him.﻿ ﻿…
-
-===Chinese===
-
-我低低打了个唿哨。我记得有一天，温德豪森男爵眉飞色舞地谈论尼古拉·瓦西里耶维奇时，是怎样一把攥住我的胳膊的。
-
-「富得赛过克罗伊斯（Croesus），」他当时说。
-
-唉，我不由得替他难过。……
-
-===Original===
-
-I heard a little nervous cough and a rustle, and a harmless little old man, like a mouse, whom I had not noticed in the room before, rose and walked out.
-
-I was horrified.
-
-“Fanny Ivanovna,” I cried, “that man has heard everything you’ve said.”
-
-===Chinese===
-
-我听见一声怯生生的小咳和一阵窸窣声，一个全无妨害的小老头儿，活像只耗子——我先前竟没留意屋里有这么个人——站起身来，走了出去。
-
-我吓了一大跳。
-
-「芬妮·伊万诺夫娜，」我叫道，「您方才说的话，那人全听见了。」
-
-===Original===
-
-“Oh, *Kniaz*!” she said with undisguised contempt. “He’s heard it all before.”
-
-I felt that this startling news rather took the gilt off the confession. I had flattered myself on being the first, in fact the only one.
-
-===Chinese===
-
-「哦，*公爵*！」她说，那副轻蔑毫不掩饰。「这些话他早就听惯了。」
-
-我觉得这条惊人的消息，不免把这场剖白上镀的金剥掉了一层。我原本还自诩是头一个——老实说，还是独一份儿呢。
-
-===Original===
-
-“He’s heard it many times,” said Fanny Ivanovna. “Every now and then I feel that I absolutely must confess it all to *somebody*﻿ ﻿… no matter who it is.”
-
-“I thought,” I said a little reproachfully, “that you had told nobody, Fanny Ivanovna.”
-
-===Chinese===
-
-「他听过不知多少回啦，」芬妮·伊万诺夫娜说。「隔三差五，我就觉得这一肚子事非对人吐个干净不可……管他是谁呢。」
-
-「我还当，」我说，带点儿责备，「您从没对外人讲过呢，芬妮·伊万诺夫娜。」
-
-===Original===
-
-“Andrei Andreiech!” she cried in her tone of appeal to my sense of justice, “I haven’t spoken of it to anyone for more than two weeks. If you hadn’t come here today, I don’t know.﻿ ﻿… I really think I should have confessed it to the hall-porter. You don’t understand.”
-
-“I do understand,” I said, but I could not help feeling misused and mishandled. I almost begrudged her the gallantry of my dash for water﻿—two separate dashes, to be exact﻿—when I remembered that they must have been carried out by other men before me, the confession tonight being, of course, an exact replica of the confessions that had preceded it, Lord knows how many times, like a melodrama with its laughter and hysterics occurring always at the proper interval as it is produced each night. And I was led to revise my recently adopted theory that I was indeed a born confidant by virtue of my understanding personality, tempting strange women into thrilling, exhilarating confessions of their secrets. Rather did I feel the victim of a lengthy and tedious autobiography inflicted on me under false pretences.
-
-===Chinese===
-
-「安德烈·安德烈伊奇！」她叫道，用的是那副诉诸我公正之心的声口，「我可是两个多礼拜没跟任何人提起过了。今天您要是不来，天知道。……我看我真会一股脑儿倒给门房听的。您不明白。」
-
-「我明白，」我说，心里却禁不住觉得自己受了亏待、遭了作践。一想起我那番取水壮举的骑士气概——确切地说，是分作两回的冲锋——我几乎舍不得再奉送给她了：须知想起来了，在我之前，这两出戏必是早由别的男人上演过的；今晚这场剖白，自然也不过是先前无数场剖白的如法炮制，天知道演过多少场，正像一出情节剧，每晚开演，笑声与歇斯底里总在规定的间歇准点登场。于是我不得不修正自己新近才采纳的那套理论——说什么我天生是个知心人，凭这副善解人意的性情，自能引得素昧平生的女人心荡神驰、欢畅淋漓地吐露隐私。我倒更觉得自己像个受骗的受害者，被人假托名目，硬生生受用了一部冗长乏味的自传。
-
-===Original===
-
-I heard the sound of the outer door closing on the old Prince.
-
-“Kniaz,” said Fanny Ivanovna, “is also one of those who live on Nikolai Vasilievich. He always comes here. Never misses a day. Sits, reads, eats, and then goes. And all without uttering a word. When he borrows money from Nikolai Vasilievich he naturally opens his mouth, and then shuts it until the next occasion.”
-
-===Chinese===
-
-我听见临街大门在老公爵身后关拢的声音。
-
-「公爵，」芬妮·伊万诺夫娜说，「也是靠尼古拉·瓦西里耶维奇养活的那些人里的一个。他天天来这儿。一天不落。坐一坐，读读书，吃吃饭，然后走人。全程一言不发。只有向尼古拉·瓦西里耶维奇借钱的时候，他自然要张一张嘴，随后又闭拢了，一直闭到下回再张。」
-
-===Original===
-
-The old Prince was one of those quiet nonentities who enter unasked and leave unhindered almost any Russian home; and no one is likely to object to their coming because no one is likely to notice them. They have a face, a name, a manner so ordinary that you cannot remember them, ever. They are so colourless, so blank that they seem scarcely to exist at all. I think Goncharov speaks of them somewhere, but I would not be sure of it. “Kniaz” was like that. His name was some very ordinary name, and it even seemed odd that he should not have a more exclusive name for his title. But no one cared. No one, to be sure, knew what his name was. His *imya otchestvo* was Pàvel Pàvlovich, like the Baron’s, and so he was called by all but Fanny Ivanovna, who called him “Kniaz,” sarcastically﻿—a Prince without a copeck to his title! I only remember that he was always very neatly dressed, shaved regularly and wore a very stiff and sharp collar which seemed to torture his dry and skinny neck.
-
-===Chinese===
-
-这位老公爵，正是那种安安静静的无关紧要人：随便哪户俄国人家，他们都能不请自入，去时也无人拦阻；谁也不会计较他们来，因为谁也不会留意有他们来。他们那副面孔、那个名字、那种做派，平常到了你永远也记不住的地步。他们那样没有颜色、那样一片空白，简直仿佛压根儿不怎么存在似的。我想冈察洛夫在什么地方写到过这路人，不过我不敢肯定。「公爵」就是这路人。他的姓是个再平常不过的姓，有爵位的人竟没个更矜贵些的名姓，倒简直显得奇怪了。可是谁也不在意。说实在的，谁也不晓得他到底姓什么。他的名与父称（*imya otchestvo*）是帕维尔·帕夫洛维奇，跟男爵的一样，于是众人都这么称呼他——只有芬妮·伊万诺夫娜例外，她管他叫「公爵」，语带讥诮——一位爵位底下不名一个戈比的公爵！我只记得他永远穿得十分齐整，胡子天天刮得干净，领子浆得又硬又尖，直折磨着他那干瘪细瘦的脖子。
-
-===Original===
-
-“Kniaz has some shares,” she explained, “in a limited company, but they are worthless﻿—always have been﻿—and never paid any dividends. Never so long as anybody can remember.”
-
-“Has he always lived on you, then?”
-
-“He lived on his brother when he was alive. He had great expectations from his brother. But his brother died and left him more shares, quite a number of shares, in the same limited company. Whom the brother lived on when he was alive, Lord only knows!”
-
-===Chinese===
-
-「公爵在一家股份有限公司里头有些股份，」她解释道，「可那些股份一文不值——从来就没值过钱——也从没派过一回红利。打有人记事起就没有过。」
-
-「那他从前就一直靠你们过活？」
-
-「他兄弟在世的时候，他靠他兄弟。他对兄弟抱着远大的指望。可他兄弟死了，又留给他更多的股份——好一批股份——还是同一家股份有限公司的。至于他兄弟在世时靠谁过活，那就只有天晓得了！」
-
-===Original===
-
-“Did they get their shares from their father?”
-
-“Their uncle.”
-
-“Did *he* get any dividends?”
-
-===Chinese===
-
-「他们的股份是从他们父亲手里得来的？」
-
-「从他们叔叔手里。」
-
-「*他*可拿到过红利？」
-
-===Original===
-
-“Nikolai says no. But he seems to have put all his money into them.”
-
-“And now I suppose you invite Kniaz to come and live with you?” I asked.
-
-“He comes of his own accord.”
-
-===Chinese===
-
-「尼古拉说没有。可他好像把自己的钱全投到那上头去了。」
-
-「那么如今，想必是你们请公爵来同你们一起住了？」我问道。
-
-「他自己要来的。」
-
-===Original===
-
-“You don’t object to his coming?”
-
-“No one would tell him even if they did. It’s not a Russian habit to object to anyone who comes to your house. It isn’t much good objecting either. They’ll come anyhow. But never mind.”
-
-===Chinese===
-
-「他来，你们不反对？」
-
-「就是反对，也没有人会对他说的。对上自家门来的客人表示反对，这不是俄国人的习惯。反对也没有多大用处。横竖他们总要来。不过，不去管它。」
-
-===Original===
-
-“Extraordinary man,” said I. “What does he propose to do? Has he any plan?”
-
-“He believes in the shares.”
-
-“Have you ever tried to disillusion him?”
-
-===Chinese===
-
-「真是位非凡的人物，」我说。「他打算做点什么呢？可有什么盘算？」
-
-「他信那些股份。」
-
-「您可曾试过点破他的痴想？」
-
-===Original===
-
-“I wouldn’t be so heartless,” said Fanny Ivanovna.
-
-“And the girls?”
-
-“For them money does not exist. They are sublimely indifferent to it.”
-
-===Chinese===
-
-「我可不忍心那么狠，」芬妮·伊万诺夫娜说。
-
-「那么姑娘们呢？」
-
-「在她们，钱是不存在的。她们对钱漠不关心，漠然得超凡入圣。」
-
-===Original===
-
-“And Nikolai Vasilievich?”
-
-“Nikolai Vasilievich believes in the mines. Kniaz helps him to sustain that belief in return for Nikolai’s faith in the shares. The money Kniaz borrows from Nikolai Vasilievich he regards merely as an advance on his future dividends.”
-
-===Chinese===
-
-「那么尼古拉·瓦西里耶维奇呢？」
-
-「尼古拉·瓦西里耶维奇信那些矿。公爵帮他撑住这份信念，回报是尼古拉也信他的股份。公爵从尼古拉·瓦西里耶维奇手里借去的钱，在他看来不过是日后红利的预支罢了。」
-
-===Original===
-
-“And does Nikolai Vasilievich regard it in that light?” I asked.
-
-“He pretends he does. But he always says: ‘Never mind, if only the mines begin to pay all will be well, Pàvel Pàvlovich.’ ”
-
-===Chinese===
-
-「尼古拉·瓦西里耶维奇也作这般想？」我问道。
-
-「他装是这么看的。可他总说：『不要紧，只要矿一出产，一切都会好起来的，帕维尔·帕夫洛维奇。』」
-
-===Original===
-
-“And the ‘family,’ Fanny Ivanovna,” I cried, “I mean his wife and her family, his fiancée and her family, you and your family, his sisters and cousins, Kniaz and the others and their families﻿—do *they* believe in the mines?”
-
-“More firmly than Nikolai. If, in fact, one fine day Nikolai turned a sceptic in matters mining, they would, I am sure, suspect him of shamming poverty to prevent them from getting their legitimate share.”
-
-===Chinese===
-
-「还有这满门的『家里人』呢，芬妮·伊万诺夫娜，」我叫道，「我是说，他妻子和她娘家，他的未婚妻和她娘家，您和您娘家，他的姐妹姑表，公爵和其余诸公连同他们的家小——*他们*信不信那些矿？」
-
-「比尼古拉信得还牢。倘若真有那么一天，尼古拉在开矿这桩事情上转了疑心，我敢说，他们准会疑心他是装穷，好不叫他们到手名分下应得的那一份子。」
-
-===Original===
-
-“Fanny Ivanovna,” I sighed, “good night.”
-
-“I know it is amusing,” she said. “I wish it wasn’t real life, our life, my life. Then I would find it a trifle more amusing.”
-
-===Chinese===
-
-「芬妮·伊万诺夫娜，」我叹了口气，「晚安。」
-
-「我知道这很好笑，」她说。「但愿它不是真的人生，不是我们的生活、我的生活才好。那样，我还会觉得它有趣上那么一点儿。」
-
-===Original===
-
-I hailed a driver who slumbered in his sleigh on the corner of the Mohovaya and the Pantilemenskaya. As I drove home across the frozen river, on which the moon spread its yellow light, I thought of the Bursanovs’ muddled life, and then Chekhov’s *Three Sisters* dawned upon my memory.
-
-I understood now why Nikolai Vasilievich sympathized so heartily with the people in the play.
-
-===Chinese===
-
-在莫霍瓦亚街和潘捷列伊蒙斯卡亚街（Pantileimenskaya）的街角上，我招呼了一个在雪橇里打盹的马车夫。马车载着我驶过封冻的河面，月亮把黄澄澄的光铺在冰上；我想起布尔萨诺夫家那团乱麻似的生活，跟着，契诃夫的《三姐妹》（*Three Sisters*）浮上了我的心头。
-
-我如今才明白，尼古拉·瓦西里耶维奇为什么那样发自肺腑地同情剧中那些人。
-
-### VII / 七
-
-===Original===
-
-That evening I remember as an ever-deepening initiation into the very complicated affairs of the Bursanov family. It had been raining again, and the washed cobbles on either side of the street looked clean and shining as if newly polished. For once Nikolai Vasilievich was at home, but he had gone into his study, and, sitting at the piano, I could not help listening to what was said in the room.
-
-===Chinese===
-
-那天晚上，在我的记忆里，就像一堂步步深入的入门课，把我领进布尔萨诺夫家那千头万绪的家务事。又下过一场雨，街道两侧叫雨水冲洗过的鹅卵石显得洁净发亮，仿佛才新打磨过一般。尼古拉·瓦西里耶维奇难得在家一趟，却躲进了书房；我坐在钢琴跟前，不由得把那间屋子里说的话听了进去。
-
-===Original===
-
-“But Mama *does* want a divorce herself, Fanny Ivanovna,”﻿—from Nina.
-
-“She didn’t before,” said Fanny Ivanovna.
-
-“She does now,” said Nina.
-
-“I wonder why?”
-
-“I don’t really think, Fanny Ivanovna, that you have any right to know that.”
-
-===Chinese===
-
-「可是妈妈自己*就是*要离婚呀，芬妮·伊万诺夫娜。」——尼娜的声音。
-
-「她先前并不想，」芬妮·伊万诺夫娜说。
-
-「她现在想了。」尼娜说。
-
-「我倒纳闷，这是为什么呢？」
-
-「我实在觉得，芬妮·伊万诺夫娜，您没有什么权利知道这个。」
-
-===Original===
-
-“She can’t have a divorce, anyhow,” said Fanny Ivanovna. “And I have asked you to make that clear to her.”
-
-“You see,” said the girl of fifteen, “Mama has her own point of view. She doesn’t look at things from your point of view. Why should she?”
-
-“Why should she﻿ ﻿…” repeated Fanny Ivanovna. And there was a long pause.
-
-“I’ve done what you asked me,” said her ambassador, shrugging her pretty shoulders.
-
-===Chinese===
-
-「不管怎么说，她也离不成婚，」芬妮·伊万诺夫娜说，「我已经要你把这一点向她讲个明白。」
-
-「您瞧，」那位十五岁的姑娘说，「妈妈有她自己的看法。她看事情不站在您的立场看。她凭什么要站在您的立场看呢？」
-
-「她凭什么要……」芬妮·伊万诺夫娜重复了一句。接着是长长的一段沉默。
-
-「您要我办的我办到了，」她这位全权大使说着，耸了耸她那双漂亮的肩膀。
-
-===Original===
-
-I stopped playing.
-
-Nikolai Vasilievich came back and we sat down to dinner, and amongst us appeared Vera. I was to understand her presence a little afterwards. The atmosphere was tense. No doubt they had all been discussing the family tangle. No doubt Nikolai Vasilievich and Fanny Ivanovna had been shouting and blackguarding each other as usual. But silence reigned for the moment. It was as if they had all been a little overstrained by this uncanny family burden. Then there was a ring at the bell.
-
-===Chinese===
-
-我停下了琴。
-
-尼古拉·瓦西里耶维奇回来了，我们坐下吃饭，薇拉也在我们中间露了面。她何以在场，我稍过一会儿才明白过来。气氛紧张。不用说，他们方才全在议论这团家务乱麻；也不用说，尼古拉·瓦西里耶维奇和芬妮·伊万诺夫娜照例彼此嚷过、对骂过一场。只是眼下谁都不作声。仿佛他们全叫这桩离奇的家庭重担压得有些心力交瘁。这时门铃响了。
-
-===Original===
-
-It was merely the postman, and the maid brought in a letter for Fanny Ivanovna. So soon as she caught sight of the envelope she got flushed and wildly excited.
-
-“It’s from Germany,” she cried, and something about her flush, about her manner, told us that the letter was a painful reminder of her painful circumstances, rather than a joy. She tore it open, and for some reason the room grew still: all seemed to watch her in perfect silence. And then she fluttered the letter and flushed again, and cried out to Nikolai Vasilievich in a voice of deep sorrow and reproach, as a tear welled up from her eye:
-
-===Chinese===
-
-来的不过是邮差，女仆递进来一封给芬妮·伊万诺夫娜的信。她一望见信封，就涨红了脸，激动得不能自持。
-
-「是德国来的，」她叫道；她那涨红的脸色、她那副神气，都在告诉我们：这封信是她苦痛境遇的一记苦痛的提醒，而非一桩喜事。她撕开信封，不知怎么，屋子里静了下来：大家似乎都一声不响地望着她。随后她把信纸一抖，又涨红了脸，一滴眼泪从眼眶里涌了上来，她用满怀悲哀与责备的声音，朝尼古拉·瓦西里耶维奇喊道：
-
-===Original===
-
-“Listen.﻿ ﻿… ‘Dear Fanny﻿ ﻿… *and Nikolai!*’ *And Nikolai! And Nikolai!*﻿ ﻿… Do you hear: *And Nikolai!*﻿ ﻿…”
-
-===Chinese===
-
-「你听。……『亲爱的芬妮……*还有尼古拉！*』*还有尼古拉！还有尼古拉！*……你听见没有：*还有尼古拉！*……」
-
-===Original===
-
-“Nikolai‑i‑i﻿—” echoed with pathetic insistence. It was a sound that rent the heart. Tears flushed her eyes, sobs choked her throat. And for the moment, at all events, they forgot her clumsy stupidities; they felt only how irreparably they had wronged her.
-
-===Chinese===
-
-「尼古拉——伊——伊——」这一声哀音带着凄切的执拗回荡着。那是一种撕人心肝的声音。泪水涌满了她的眼睛，呜咽哽住了她的喉咙。至少在这一刻，大家把她平素那些笨拙的蠢事都忘掉了；只觉得他们委屈她，实在委屈到了无可挽回的地步。
-
-===Original===
-
-And then, like the announcement of the next act, there was another ring. We heard an unfamiliar voice inquire in the hall if Nikolai Vasilievich was at home. Then the visitor’s card was brought in by the maid.
-
-“No!” said Nikolai Vasilievich, rising very emphatically. “I draw the line there.” And he walked away to his study.
-
-===Chinese===
-
-接着，像下一幕开演前的报幕似的，门铃又响了一声。我们听见门厅里一个陌生的嗓音，打听尼古拉·瓦西里耶维奇在不在家。随后女仆把来客的名片送了进来。
-
-「不行！」尼古拉·瓦西里耶维奇应得斩钉截铁，霍地站起身来。「我划下界线，到此为止。」说罢他径自回书房去了。
-
-===Original===
-
-Fanny Ivanovna, her tragedy forgotten in the excitement of the visit, snatched at the card.
-
-“Eisenstein!” she exclaimed.
-
-“*Och!*” cried the three sisters in disgust.
-
-===Chinese===
-
-芬妮·伊万诺夫娜那出悲剧早叫来客的骚动冲到了脑后，她一把抢过名片。
-
-「爱森斯坦！」她失声道。
-
-「*呸！*」三姐妹嫌恶地齐声叫道。
-
-===Original===
-
-And then, uninvited, unannounced, Eisenstein walked into the dining-room.
-
-He was a tall, flabby man, with prominently Jewish features, and probably good-looking as Jews of that type go.
-
-“Nina,” he said, looking round. “I want to see Nina. I missed seeing her in Moscow.”
-
-===Chinese===
-
-接着，不请自来、未经通报，爱森斯坦径直走进了饭厅。
-
-他是个高个子、肉松皮坠的男人，犹太人的相貌特征十分突出，而就那一类型的犹太人而论，多半还算得上好看。
-
-「尼娜，」他环顾四周，说道。「我要见尼娜。在莫斯科我没能见着她。」
-
-===Original===
-
-“Yes?” Nina said, “I am here.”
-
-Fanny Ivanovna looked at Eisenstein with scrutiny. I think she could feel no real enmity to this man because he had, after all, run away with Nikolai Vasilievich’s wife﻿—to all appearance a necessary preliminary to her own advent into his life. It was quite obvious that Eisenstein was not in the least seeking a tête-à-tête with Nina, but on the contrary, desired to exhibit his overflowing emotions to as large an audience as possible.
-
-===Chinese===
-
-「嗯？」尼娜说，「我在这儿呢。」
-
-芬妮·伊万诺夫娜用审视的目光打量着爱森斯坦。我想她对这个人恨不起来，因为他毕竟拐跑了尼古拉·瓦西里耶维奇的太太——照一切迹象看来，那正是她自己得以走进他的生活的一个必不可少的先决条件。十分明显，爱森斯坦丝毫没有想同尼娜单独密谈的意思；恰恰相反，他巴不得有尽可能多的观众，来观赏他那一腔四溢的感情。
-
-===Original===
-
-“Nina,” he said, halting in the middle of the room. And I remembered that Eisenstein had been an actor in his youth, a conjurer and ventriloquist. “Nina, she mustn’t leave me. You who have such influence over your mother must insist on that.” And sooner than anyone had been prepared for it his body quivered and he wept bitter tears.
-
-===Chinese===
-
-「尼娜，」他说着，在屋子中央站定了。我这才想起，爱森斯坦年轻的时候做过演员，当过魔术师兼口技艺人。「尼娜，她不能丢下我。你对你母亲有那么大的影响，这一点你务必坚持。」而且不等任何人有所准备，他的身子便颤抖起来，淌下了辛酸的眼泪。
-
-===Original===
-
-“Moesei Moeseiech,” Nina said, “you mustn’t cry. That won’t do at all.”
-
-“Monsieur Eisenstein,” intervened Fanny Ivanovna, rising dramatically, “this is my house and I won’t allow it.”
-
-“You leave him alone, Fanny Ivanovna,” said Nina.
-
-===Chinese===
-
-「莫伊谢伊·莫伊谢伊奇（Moesei Moeseiech），」尼娜说，「您可别哭。那可不行。」
-
-「爱森斯坦先生，」芬妮·伊万诺夫娜戏剧性地站起身来插话道，「这是我的家，我可不能容许。」
-
-「您别管他，芬妮·伊万诺夫娜。」尼娜说。
-
-===Original===
-
-“I can’t bear it, Nina,” he said, coming up to her. “Why must she leave me? Haven’t I always been very kind to her, Nina? She says I speculate. But why do I speculate? For *her*, Nina.”
-
-“For her!” cried Nina in bewilderment.
-
-But he misunderstood her intonation.
-
-===Chinese===
-
-「我受不了了，尼娜，」他说着，走到她跟前来。「她为什么非离开我不可？我对她不是一向很好吗，尼娜？她说我搞投机。可我为什么要搞投机？还不是为了*她*，尼娜。」
-
-「为了她！」尼娜茫然叫道。
-
-可他把她的语气会错了意。
-
-===Original===
-
-“Why, of course!”
-
-“With her money, Moesei Moeseiech?”
-
-“My dear child, even if it is her money, what of it? I am still doing it for her, trying to get her more. My heart bleeds for her. She has so little money. Your father in his immoral pursuits of other women has forgotten his own wife.”
-
-===Chinese===
-
-「可不是嘛！」
-
-「拿她的钱搞投机，莫伊谢伊·莫伊谢伊奇？」
-
-「我亲爱的孩子，就算是她的钱，那又何妨？我到底还是为了她，想给她多挣几个。我为她心疼得血都淌出来了。她的钱那么少。你父亲伤风败俗地追别的女人，把自己的太太都忘到脑后去了。」
-
-===Original===
-
-“Moesei Moeseiech, leave us.”
-
-“But why, Nina?”
-
-“You’re﻿ ﻿… hopeless.”
-
-===Chinese===
-
-「莫伊谢伊·莫伊谢伊奇，您离开我们吧。」
-
-「可是为什么呀，尼娜？」
-
-「您……真是没救了。」
-
-===Original===
-
-“Hopeless? And you say that, Nina. Haven’t I always been a good father to you when you came to live with us at Moscow? Haven’t I always been a good father to you? Now, have I not? Nina, Nina! You alone can stop her.”
-
-“I’ve had too many fathers, Moesei Moeseiech, and I am not sure, if not too many mothers.” She paused. But when he opened his mouth to speak, she rose abruptly, turned on her heel and left the room.
-
-Fanny Ivanovna rose a second time.
-
-===Chinese===
-
-「没救了？你竟说出这样的话来，尼娜。你到莫斯科来跟我们同住的那阵子，我不一直是个疼你的好父亲吗？我不一直是你的一个好父亲吗？你说，是不是？尼娜，尼娜！只有你能拦住她。」
-
-「我的父亲太多了，莫伊谢伊·莫伊谢伊奇，而且我说不准，母亲是不是也太多了。」她顿了一顿。可他刚一张嘴要说话，她就猛地站起身，一转身走出了屋子。
-
-芬妮·伊万诺夫娜第二次站起身来。
-
-===Original===
-
-“Monsieur Eisenstein,” she said, “you have upset everybody. I must ask you to leave my house. I cannot have you exhibiting your domestic difficulties in this strange manner before our friends. We all have our sorrows, but we must keep them to ourselves. They are of no interest to others. Please leave us.” Again she must have thought of him as the man who had delivered Nikolai Vasilievich from his wife. She had a kind look for him, but she was a determined lady.
-
-===Chinese===
-
-「爱森斯坦先生，」她说，「您把大家都搅得心绪不宁。我只好请您离开我的家。我不能让您用这种古怪的方式，当着我们朋友的面展览您家里的难处。我们人人都有自己的伤心事，可那得各人自己收着，旁人是不感兴趣的。请您走吧。」她此刻心里一定又把他看作那个把尼古拉·瓦西里耶维奇从他太太手里解救出来的人了。她朝他投去和善的一瞥，可她终究是位说一不二的太太。
-
-===Original===
-
-But for not being put out even by the most determined lady, give me a Russian Jew. Eisenstein looked round and saw Vera in the twilight, mute and hostile, perched up on the armchair in the corner.
-
-“Vera! Vèrochka!” he cried. “You, my daughter﻿—”
-
-===Chinese===
-
-不过，论起连最说一不二的太太也撂不倒的本事，还得数俄国犹太人。爱森斯坦环顾四周，望见了暮色中的薇拉：一声不响，满怀敌意，高高地栖在角落里那把扶手椅上。
-
-「薇拉！薇罗奇卡（Vèrochka）！」他喊道。「你，我的女儿——」
-
-===Original===
-
-“S‑s‑s‑sh!” Fanny Ivanovna hissed like a serpent. “You must not!”
-
-“Must not, why? Why mustn’t I?” he said with that characteristically Jewish intonation. “Why should I be ashamed of my own daughter? You treat me as if I was an outsider and didn’t belong to the family. Why should my daughter be ashamed of me? She *is* my daughter, and you know it, Fanny Ivanovna.”
-
-===Chinese===
-
-「嘘——嘘——嘘——！」芬妮·伊万诺夫娜像蛇似的咝咝喝道。「您不可以这样！」
-
-「不可以，为什么？我为什么不可以？」他用那副典型的犹太腔调说道。「我凭什么要为自己的亲生女儿害臊？你们待我，倒好像我是这家的外人、不算这家里的人似的。我女儿凭什么要为我害臊？她*就是*我的女儿，这您是知道的，芬妮·伊万诺夫娜。」
-
-===Original===
-
-Whether this was a revelation to Vera, or only a confirmation of what she already knew or had perhaps suspected, it was hard to tell. She sat there on her perch, mute, aloof.
-
-===Chinese===
-
-这话在薇拉听来，究竟是一桩闻所未闻的天启呢，还是不过印证了她早已知道、或者也许早已疑心的事，很难说。她照旧栖在那个高踞的位子上，一声不响，冷冷地置身事外。
-
-===Original===
-
-“Now,” said Fanny Ivanovna, coming up to him with indomitable determination, “you must certainly go.” And he left the room, sobbing.
-
-“How horribly he cried,” said Sonia. I followed her out into the drawing-room. When I returned I perceived that Vera was wiping her tear-stained eyes and telling Fanny Ivanovna who had evidently been consoling her:
-
-===Chinese===
-
-「好了，」芬妮·伊万诺夫娜怀着一往无前的决心走上前去，说道，「您这回是非走不可了。」于是他呜咽着走出了屋子。
-
-「他哭得多吓人啊。」索妮娅说。我跟着她出到客厅里去。等我回来，只见薇拉正在抹她那双哭肿了的眼睛，正对着一望便知方才一直在劝慰她的芬妮·伊万诺夫娜诉说着：
-
-===Original===
-
-“And I had hated him so.﻿ ﻿… Oh, I still hate him so﻿ ﻿… so.﻿ ﻿…” She half sobbed again, wiping her tear-stained face with her little handkerchief. And I thought that I could now discover something Jewish about her pretty features.
-
-===Chinese===
-
-「我从前那么恨他。……唉，我如今还是那么恨他……那么恨。……」她又半带呜咽，用她的小手帕抹着泪痕斑斑的脸。而我心想：如今在她那漂亮的眉眼之间，我已能看出几分犹太人的痕迹了。
-
-===Original===
-
-And then there was another bell. It seemed that evening that it was one long succession of bells each carrying in its trail some fresh dramatic revelation, as though we had been privileged to witness some three-act soul-shattering melodrama. It was to be a night of bells and sobs.
-
-===Chinese===
-
-接着门铃又响了。那天晚上仿佛就是一长串的门铃，每一串铃声的后面都拖着什么新鲜的戏剧性揭底，仿佛我们有幸旁观了一出三幕的、摧心裂肝的情节剧。这注定是一个门铃与呜咽交并之夜。
-
-### VIII / 八
-
-===Original===
-
-This time there was a good deal of whispering between the maid on the one hand, and Sonia and Nina and Vera on the other. Then the three sisters vanished into the hall, and there was more whispering. It seemed that the heavy front door had been only half shut and that they had all gone out on to the landing.
-
-About five minutes later they returned to Fanny Ivanovna, purring round her like three pretty kittens, till Fanny Ivanovna became suspicious. Then they grew still, and a mysterious look came on Nina’s face.
-
-“Fanny Ivanovna,” she said.
-
-===Chinese===
-
-这一回，一边是女仆，一边是索妮娅、尼娜和薇拉，两下里交头接耳，嘀咕了好一阵子。随后三姐妹消失在门厅里，又是一阵嘀嘀咕咕。看样子，那扇沉重的大门只关上了一半，她们全都出到楼梯平台上去了。
-
-约莫五分钟后，她们回到芬妮·伊万诺夫娜跟前，像三只漂亮的小猫儿似的围着她打转撒娇，直到芬妮·伊万诺夫娜起了疑心。于是她们安静下来，尼娜的脸上罩上一层神秘的神气。
-
-「芬妮·伊万诺夫娜。」她唤道。
-
-===Original===
-
-“Yes?”
-
-“Will you do something for me, Fanny Ivanovna?”
-
-“I will. You know, Nina, that I will do anything for you, anything﻿—reasonable.”
-
-===Chinese===
-
-「嗯？」
-
-「您肯替我做一件事吗，芬妮·伊万诺夫娜？」
-
-「我肯。你是知道的，尼娜，为你我什么都肯做，什么都肯——只要在理。」
-
-===Original===
-
-“I’m afraid you will think it unreasonable, Fanny Ivanovna.”
-
-“What is it?” said Fanny Ivanovna, for some reason looking round at me, as though I were a party to the conspiracy.
-
-Nina looked at Sonia, and Sonia nodded.
-
-===Chinese===
-
-「只怕您要觉得它不在理了，芬妮·伊万诺夫娜。」
-
-「什么事？」芬妮·伊万诺夫娜说，不知怎的朝我望了一眼，仿佛我也是这桩密谋里的一分子似的。
-
-尼娜看了看索妮娅，索妮娅点了点头。
-
-===Original===
-
-“Mama is outside﻿—on the landing. She wants to see you. Will you see her? Please, Fanny Ivanovna, *please*.”
-
-I understood now why Vera had come back to Petersburg.
-
-“*Please!*” cried Sonia.
-
-===Chinese===
-
-「妈妈就在外头——在楼梯平台上。她想见您。您肯见她吗？求求您，芬妮·伊万诺夫娜，*求求您*。」
-
-我这才明白，薇拉为什么回彼得堡来了。
-
-「*求求您！*」索妮娅叫道。
-
-===Original===
-
-“*Please!*” echoed Vera.
-
-Fanny Ivanovna rose very swiftly, as if by the swiftness of her movement she intended to intercept at the root that which she considered quite inadmissible.
-
-“No!” she said, colouring highly. “No!”
-
-===Chinese===
-
-「*求求您！*」薇拉应声跟着说。
-
-芬妮·伊万诺夫娜极其敏捷地站起身来，仿佛想凭这一站起来的迅疾，把那桩她认为万万行不得的事迎头掐死在根芽里。
-
-「不行！」她说，脸涨得通红。「不行！」
-
-===Original===
-
-“Fanny Ivanovna, *please*!”
-
-“No, Nina, no. It’s out of the question.”
-
-“Oh, Fanny Ivanovna, *please*!” they entreated her. “She is our mother, Fanny Ivanovna. We can’t have our mother waiting on the landing. After all, she’s our mother.”
-
-===Chinese===
-
-「芬妮·伊万诺夫娜，*求求您*！」
-
-「不行，尼娜，不行。这事根本免谈。」
-
-「哦，芬妮·伊万诺夫娜，*求求您*！」她们央告她道。「她是我们的妈妈呀，芬妮·伊万诺夫娜。我们总不能叫自己的妈妈在楼梯平台上干等着。她到底是我们的妈妈呀。」
-
-===Original===
-
-“*After all*,” said Fanny Ivanovna, putting a terrible meaning of her own into these simple words, “*after all* I am the mistress of this house. True, I have been thrown into the mud and trampled on, told I am not wanted, done away with, about to be thrown into the street like a dog, but while I am here I am the mistress of this flat. *After all*, I am!” she cried out, almost in tears.
-
-“Very well, then, I will never speak to you again,” said Nina.
-
-===Chinese===
-
-「*说到底*，」芬妮·伊万诺夫娜说道，往这几个平平常常的字眼里，灌注进一层她自己的、可怕的意思，「*说到底*，我才是这宅子的女主人。诚然，我被人摔进泥里、遭人作践，被人告知用不着我了、一笔勾销了，眼看就要像条狗似的被扔到街上去；可只要我还在这儿一天，我就是这套住宅的女主人。*说到底*，我就是！」她几乎是含着泪喊出来的。
-
-「那好，往后我再也不跟您说话了。」尼娜说。
-
-===Original===
-
-The three sisters again vanished on the landing, and whispers were renewed, and Fanny Ivanovna resumed her needlework, her agile fingers, it seemed to me, moving quicker than was their custom.
-
-“The lapdog﻿ ﻿…” she whispered, turning her face to me. “The German governess.﻿ ﻿… Andrei Andreiech, why should I? Why should I?﻿ ﻿…”
-
-===Chinese===
-
-三姐妹又消失到楼梯平台上去了，窃窃私语声重新响起；芬妮·伊万诺夫娜重新拿起针线活，我觉得她那双灵巧的手指，动得比往常更快了。
-
-「哈巴狗……」她悄声说，把脸转向我。「德国家庭女教师。……安德烈·安德烈伊奇，我何苦呢？我何苦呢？……」
-
-===Original===
-
-When at last the three sisters returned from the landing, such depressing silence descended upon the room that I thought I would do well to follow the example of the two Pàvel Pàvlovichi and go home. There was no one to see me out this time. As I reached the lower steps of the broad winding staircase I heard the faint sound of a woman weeping. Then I could see a dark silhouette between the large glass double-doors leading out into the dim street. It was also dim in the vestibule. As I came nearer I saw that it was Magda Nikolaevna Bursànova.
-
-===Chinese===
-
-等到三姐妹终于从楼梯平台上回来，屋里罩下来一阵那样叫人沮丧的沉默，我盘算着，还是效法那两位帕维尔·帕夫洛维奇的榜样、回家去为妙。这一回可没有人送我出去了。我走到宽阔盘旋的楼梯最下面几级时，听见一个女人低低的哭泣声。随后，我望见通往昏暗街道的那两扇大玻璃门之间，立着一个黑黢黢的身影。前厅里也是昏暗的。我走近了才看清，那是玛格达·尼古拉耶夫娜·布尔萨诺娃。
-
-===Original===
-
-My first impulse was to dash upstairs for a glass of water. But the sobs died away at my approach.
-
-It was still raining heavily.
-
-I raised my hat.
-
-===Chinese===
-
-我的第一个冲动，是飞奔上楼去倒一杯水来。可我脚步一近，呜咽声就止息了。
-
-雨还下得很大。
-
-我举了举帽子。
-
-===Original===
-
-“I have sent the porter for a cab,” she said, wiping her tears hurriedly. “I don’t know if he’ll get one now. It’s raining terribly.”
-
-And as we waited, before I knew where I was, she too began her confession.
-
-===Chinese===
-
-「我已经打发门房去雇马车了，」她说，匆匆抹着眼泪。「这会儿他能不能雇着一辆，我说不准。雨下得太凶了。」
-
-我们等着车的当口，不等我回过神来，她也开始了她的剖白。
-
-===Original===
-
-“You must have heard of me very often,” she said in her gentle, musical voice. She was a very gentle-mannered woman and in her youth she must have been curiously like Nina. She even had, I thought, the sidelong look. “I am sure,” she said, “I shouldn’t like to hear all that you have, no doubt, been told about me.”
-
-Then she added:
-
-===Chinese===
-
-「您一定常常听人说起我，」她用她那轻柔悦耳的嗓音说道。她是个举止极其温柔娴雅的女人，年轻时想必出奇地像尼娜。就连那种斜睨的眼神，我觉着，她也有一份。「我敢说，」她说，「人家毫无疑问已经跟您讲过不少关于我的话，那些话，我可是一句也不愿意听全的。」
-
-接着她又说道：
-
-===Original===
-
-“I know you. Nina has spoken of you. But there is one thing, Andrei﻿—I don’t know your﻿—”
-
-“Andrei Andreiech.”
-
-===Chinese===
-
-「我认得您。尼娜说起过您。不过有一件事，安德烈——我不知道您的——」
-
-「安德烈·安德烈伊奇。」
-
-===Original===
-
-“There is one thing, Andrei Andreiech, that I want to know. Why, why can’t we put our heads together and decide something, help each other, instead of standing on our silly dignities? Heaven knows that we are in a muddle. Heaven knows that we have all of us sinned in our own small way, Andrei Andreiech. I came. I wanted to see her, to arrange things, to have it all out. I want to marry and leave them. I want Nikolai to give me a divorce. Then I will leave them alone. They can all do just as they please. I bear no one any malice.
-
-===Chinese===
-
-「有一件事，安德烈·安德烈伊奇，我想弄明白。为什么，为什么我们就不能凑在一起把事情定下来、彼此帮衬一把，反倒要死守着我们各自那点蠢透了的体面呢？天知道我们已经是怎样的一团乱麻。天知道我们每一个人都是照着自己那小小的路数造过孽的，安德烈·安德烈伊奇。我来了。我想见见她，把事情安排安排，把一切都摊开来做个了断。我要嫁人，要离开他们。我要尼古拉给我一纸离婚。往后我就不再搅扰他们。他们爱怎么办就怎么办。我对谁也不怀怨怼。
-
-===Original===
-
-“I came, and I was not admitted.﻿ ﻿… Into my own house, my own flat. It was my flat, Andrei Andreiech. I chose it. I bought the things and arranged them. There isn’t a single thing in here that wasn’t mine. When all is said and done, they are *my* children, Andrei Andreiech. And I have to wait outside like some low hawker﻿—a tatarin﻿—on the landing﻿ ﻿… not admitted.﻿ ﻿…” She was about to sob again, but then thought better of it and replaced her handkerchief.
-
-===Chinese===
-
-「我来了，人家却不放我进去。……进我自己的家、我自己的住宅。这宅子原是我的，安德烈·安德烈伊奇。是我挑中的。东西是我买的、是我布置的。这里头没有一样东西原本不是我的。归根到底，他们是我*自己*的孩子，安德烈·安德烈伊奇。而我却得像个下三烂的货郎——一个鞑靼小贩（tatarin）——在外头楼梯平台上干等……不让进。……」眼看又要啜泣起来，她转念一想还是忍住了，把手帕收了回去。
-
-===Original===
-
-“But, Andrei Andreiech, to send my own daughter to me to Moscow as a kind of emissary to ask me on no account to grant Nikolai Vasilievich a divorce, so that he should be unable to marry again﻿—I call that low, low.﻿ ﻿… All this time she has wanted a divorce﻿—reproached me, in fact, for standing in the way. What has it to do with me? If Nikolai really *wanted* a divorce, how could I have prevented him from getting it?”
-
-===Chinese===
-
-「可是，安德烈·安德烈伊奇，打发我自己的女儿上莫斯科我这里来，当个说客似的，央求我千万别准尼古拉·瓦西里耶维奇离婚，好叫他从此不能再娶——这个我可得说，下作，太下作了。……这些时候，一心要离婚的分明是她——反倒怪我从中作梗来着。这关我什么事？倘若尼古拉当真*想要*离婚，我又怎么拦得住他到手呢？」
-
-===Original===
-
-“He would lose the children,” I explained.
-
-“Why should he lose the children?” she asked.
-
-===Chinese===
-
-「那样他就会失去孩子们，」我解释道。
-
-「他为什么会失去孩子们？」她问。
-
-===Original===
-
-“It’s the Russian law.”
-
-Magda Nikolaevna laughed. “Are you a law student?”
-
-“No.”
-
-===Chinese===
-
-「俄国的法律就是如此。」
-
-玛格达·尼古拉耶夫娜笑了。「您是学法律的学生吗？」
-
-「不是。」
-
-===Original===
-
-“I thought not.”
-
-“Why?”
-
-She laughed again. She had, I noticed, a very wicked laugh.
-
-===Chinese===
-
-「我就猜不是。」
-
-「为什么这么猜？」
-
-她又笑了。我注意到，她笑起来，笑得非常刻毒。
-
-===Original===
-
-“Andrei Andreiech, you are very, very young, and believe everything you hear. If I am in the wrong and he is in the right, is it likely, I ask you, that under any conceivable law Nikolai should lose the children? It is the one who is in the wrong that loses the children. If Nikolai does not want a divorce because he does not want to lose the children, he knows that he is in the wrong.”
-
-===Chinese===
-
-「安德烈·安德烈伊奇，您非常、非常年轻，人家说什么您信什么。倘若错的是我、对的是他，我问您，无论哪一部想得出来的法律底下，尼古拉会失去孩子们吗？失去孩子的，是理亏的那一方。倘若尼古拉不肯离婚是因为不肯失去孩子们，那他心里就有数：理亏的是他。」
-
-===Original===
-
-“So you think that is the reason he doesn’t want a divorce?” I said, and then added, “Of course I knew that.”
-
-“Ah, but you didn’t know *why* he would lose the children by a divorce. If you are logical you must admit that it is so. It’s either so, or﻿—”
-
-“Or?”
-
-===Chinese===
-
-「照您这么说，他不肯离婚，为的就是这个了？」我说，跟着又补上一句，「这个我本来就知道。」
-
-「啊，可是他*为什么*一离婚就会失去孩子们，这个您就不知道了。您要是讲逻辑，就必定得承认是这样。要么是这样，要么——」
-
-「要么什么？」
-
-===Original===
-
-“Or Nikolai simply did not want a divorce.”
-
-“Why?”
-
-“Perhaps he didn’t want it.” She shrugged her shoulders and laughed wickedly. “You see, you can’t have it both ways. Either he didn’t want a divorce because he didn’t want to lose the children, in which case he obviously admits that he is in the wrong. Or,” she laughed wickedly, “he merely says so to Fanny Ivanovna, who is stupid and knows no better, because he does not want a divorce﻿ ﻿… so as not to marry her.”
-
-===Chinese===
-
-「要么，尼古拉压根儿就不想要离婚。」
-
-「为什么呢？」
-
-「也许他就是不想要呗。」她耸了耸肩膀，刻毒地笑了笑。「您瞧，这两样您不能兼得。要么他不肯离婚是因为不肯失去孩子们——那样的话，他分明就是自认理亏了。要么，」她又刻毒地笑了笑，「他这话不过是说给芬妮·伊万诺夫娜听的——她人蠢，又不明底细——因为他不想要离婚……为的是不娶她。」
-
-===Original===
-
-“But he does want a divorce,” I said.
-
-“*Now*,” said Magda Nikolaevna. “I suppose you know why he wants it now?”
-
-I nodded, and she nodded in answer﻿—I thought rather significantly. I remembered that it had always been her wish to read for the Bar, but her own life had been too busy and complicated by legal proceedings to admit of the leisure necessary for the pursuit of her hobby.
-
-===Chinese===
-
-「可他如今是想要离婚的呀，」我说。
-
-「*如今*，」玛格达·尼古拉耶夫娜说。「我猜，他为什么如今想要了，您是知道的吧？」
-
-我点了点头，她也点头作答——我觉得那一点头意味颇深。我记得，攻读出庭律师（the Bar）资格素来是她的心愿，只是她自己的生活太忙，又被种种诉讼搅得太乱，容不下研习这桩雅好所必需的闲工夫。
-
-===Original===
-
-“You know only half the story, young man,” she said. “You know, for instance, that I ran away with Eisenstein. But you don’t know *why* I ran away with Eisenstein.”
-
-“I am sure I don’t want to,” I said, “if that is not being very rude.”
-
-“Half-truths are more dangerous than lies,” said she. Here the porter returned with a cab.
-
-===Chinese===
-
-「这桩事您只知道一半，年轻人，」她说。「比如说，您知道我跟爱森斯坦私奔了。可您不知道我*为什么*跟爱森斯坦私奔。」
-
-「我敢说我不想知道，」我说，「倘若这话不算太失礼的话。」
-
-「半真的话比谎话更危险。」她说。这时门房领着一辆马车回来了。
-
-===Original===
-
-She searched in her little bag for a coin, but I anticipated her.
-
-“But you must,” she said. And dragging me after her under the raised hood of the cab and seated therein comfortably she was about to begin a long story, but suddenly checked herself.
-
-===Chinese===
-
-她往她那只小手袋里摸索一枚硬币，却被我抢先付了。
-
-「可您一定得听。」她说。说着她把我拽在身后，钻到马车支起的车篷底下，两人舒舒服服坐定，正要开始讲一个长长的故事，却突然刹住了话头。
-
-===Original===
-
-“It’s rather absurd,” she said and then laughed softly, which for the moment made her seem to me again curiously like Nina, “that I should be telling you why I ran away *with* Eisenstein at a time when I ought to be telling you why I have just run away *from* him.
-
-===Chinese===
-
-「说来也真有点荒唐，」她说，随即轻声笑了——那一笑使她一时之间在我看来又出奇地像尼娜——「我本该在这个时候告诉您，我刚刚为什么*从*爱森斯坦身边跑掉，却在这儿告诉您我当年为什么*跟*爱森斯坦跑了。
-
-===Original===
-
-“I am going to marry,” she said.
-
-“Yes?”
-
-“An Austrian, Cecedek. Do you know him?”
-
-===Chinese===
-
-「我要结婚了。」她说。
-
-「哦？」
-
-「一个奥地利人，塞塞德克。您认识他吗？」
-
-===Original===
-
-“No.”
-
-“Andrei Andreiech,” she said suddenly, as we sat under the dripping roof, bouncing softly over the cobblestones, “why don’t you go in for law? It’s so interesting.”
-
-And glad of a change of subject I told her why I did not propose to read law. But as we turned on to the Liteiny and began ascending the convex bridge, she bent eagerly towards me and told me in great detail why she had run away with Eisenstein and why she was now running away from him.
-
-===Chinese===
-
-「不认识。」
-
-「安德烈·安德烈伊奇，」她突然说。这时我们正坐在滴滴答答漏着水的车篷底下，车身在鹅卵石路面上轻轻颠簸。「您怎么不去钻研法律呢？有意思极了。」
-
-我巴不得换换话题，便对她说了说我为什么不打算学法律。可是等我们拐上利捷伊尼大街（the Liteiny），开始爬那座拱起的桥时，她早已急切地把身子凑过来，对我细细讲了个详详细细：她当年为什么跟爱森斯坦私奔，如今又为什么从他身边逃出来。
-
-### X / 十
-
-===Original===
-Now when I ask myself how I could have so hopelessly misgauged the situation, I find it difficult to give a clear account of it. I had wanted to help, to be a friend to all those helpless, charming and kindhearted people.﻿ ﻿… Anyhow, it was my first experience of “intervention.”
-That night I lay awake in bed, planning how I could straighten out the tangle. Was it not, I pondered, up to me, their mutual confidant, to see that these childish, fascinating people did not destroy each other’s lives in their muddle-headedness and inertia? The older people had all blundered. Nina had been on a mission to Moscow, and Nina had failed. They would trust me, I said, to act for the best. And was it not a worthy task to save these helpless creatures from so much misery and anguish? Well, of course it was. Suddenly I felt violently enthusiastic. I felt so violently enthusiastic that I jumped out of bed. I paced the floor that midnight hour, thinking with a Napoleonic concentration.
-
-===Chinese===
-如今再扪心自问，当时怎么竟把局势估量得那样无可救药地离谱，我发觉很难说出个所以然来。我原是想帮忙的，想做所有那些无依无靠、又迷人又厚道的人们的朋友。……总之，这是我对「干涉」的头一回亲身体验。
-当夜我躺在床上睡不着，盘算着怎样把这团乱麻捋出个头绪。我思忖：我是他们两下里共同的知心人，难道不该由我来照管着，别让这些孩子气的、迷人的家伙在浑噩和惰性里彼此把一生毁掉么？长辈们全都失策了。尼娜奉命去过莫斯科，尼娜败下了阵。他们准会放心让我尽力而为的，我说。把这群无依无靠的生灵从这么多苦难和伤痛里搭救出来，这难道不是一桩有价值的使命么？那当然是。我陡然间热心大发，发到这般猛烈，竟从床上一跃而起。半夜时分，我在地板上踱来踱去，怀着拿破仑式的专注思索着。
-
-===Original===
-I felt, as my thoughts ran ahead of me, that the dramatis personae of this human drama was much too long to enable me to assign successfully to each character the part he was to play in his colleagues’ lives. I switched on the light over my writing-table and began to write. I wrote down their names in two columns. Then I perceived that the two columns did not serve my purpose; so I drew arrows and circles round the names and endeavoured to arrange them in sets and groups according to my own ideas as to how they should be mated. I began by mating Nina with myself. This was easy enough: it was obvious. I consented to make Baron Wunderhausen a present of Sonia. That was done. Obviously Kniaz would have to go on living on Nikolai Vasilievich till some employment could be found for him. I should have to go into this question later; examine the shares, see what possibilities they had of ever going up, and so on. Now so much was settled. Of course, Magda Nikolaevna must have her divorce. No useful purpose would be served by putting spokes in her wheel, by hindering her in her praiseworthy intention to marry Cecedek, that Austrian fellow, who was extraordinarily wealthy. They wanted all the money they could get. But the condition of this concession should be that Cecedek must agree to share the brunt of supporting the multitudinous families, dependents and hangers-on with Nikolai Vasilievich until such time at least as something more definite could be known about the mines. It might be advisable to sell the mines and repurchase the mortgaged house in the Mohovaya. But that was a detail that could be settled later. I felt that I was getting on marvellously.
-
-===Chinese===
-我感到——思绪已经跑到我前头去了——这出人间戏剧的登场人物表实在太长，要给每个角色顺利派定他该在其余诸人生活里扮演的角色，实在办不到。我拧亮写字台上方的灯，动起笔来。我把他们的名字写成两栏。随即发觉两栏不济于事；于是我又在名字周围画起箭头和圆圈，按照我自己关于谁该配谁的主张，设法把他们编排成一对对、一组组。头一件，我把尼娜配给我自己。这一手容易得很：明摆着的事。我慨然俯允，把索妮娅当作一份礼物送给温德豪森男爵。这一桩就此办妥。公爵呢，明摆着只好继续挂在尼古拉·瓦西里耶维奇身上过活，等替他寻得什么差事再说。这个问题我往后还须细究：审察审察股票，看看它们究竟有没有上涨的希望，等等。好，这许多就算定当了。当然，玛格达·尼古拉耶夫娜的婚是非离不可的。往她的车轮里插橛子、阻挠她嫁塞塞德克——那个阔得惊人的奥地利家伙——的可嘉宏愿，不会有任何有益的收效。他们要钱，能到手多少要多少。但这项特许得有一个条件：塞塞德克必须同意同尼古拉·瓦西里耶维奇分担供养那一大家子亲族、食客和依附者的重担，至少要捱到矿上的情形能有几分确切消息为止。把矿卖掉、赎回莫霍瓦亚街那所抵押出去的宅子，或许也是可取之道。不过这是细节，尽可往后再定。我觉得自己进展得漂亮极了。
-
-===Original===
-Now that Nicholas and Magda were divorced (I could not help calling them by their diminutives, for I felt so much older and wiser than they, having taken them in hand), Nicholas must be prevailed upon to marry Fanny. This step would do much to relieve the tension and prevent bad blood between the two. It would secure Fanny’s prestige in her own eyes and would consolidate her position in regard to her people in Germany. Now, Fanny having been granted this very liberal concession, which after all was nothing short of her one real great ambition in life, she on her part should not be allowed to impede Zina’s passionate desire to live with Nicholas: a gratification, as a matter of fact, demanded by the overpowering love of two human beings; and Zina, who had always been prepared for anything from suicide upward, would not begrudge Fanny the formal and somewhat hollow superiority of wedlock; while Zina’s people, in the face of the considerable financial assistance that they would continue to receive at the hands of Nikolai, and Magda’s future husband would find that their objection carried little moral weight. There remained Vera. She should stay, provisionally, with Fanny Ivanovna and Nicholas, the latter spending as much time in Fanny’s household as might be deemed fit or practicable. Vera hated her father, and Eisenstein, poor as he was, would not be likely to demand his daughter. Now Eisenstein should not be left without a job. He must leave the Stock Exchange. That was absolutely necessary. His dental qualifications should be looked into; and he might﻿—but that at any rate was not of the first importance﻿—be made assistant to Zina’s father (though unfortunately the latter’s practice was all too small already). How to enlarge the practice could be settled afterwards. Uncle Kostia’s manuscripts would have to be examined, and possibly some of his deeper thoughts might be published with advantage.
-
-===Chinese===
-既然如今尼古拉同玛格达离了婚（我禁不住要叫他们的小名，因为把他们收管在手之后，我觉得自己比他们又年长、又高明），就须劝动尼古拉娶芬妮。这一步大有助于缓和紧张，杜绝两人结怨。这可以保住芬妮在她自己眼里的体面，也可以巩固她对德国娘家那一边的地位。如今芬妮既蒙受了这项极其慷慨的特许——这毕竟不外是她一生真正唯一的大抱负——那么她这一方面，就不该再容她阻挠季娜同尼古拉同居的热切心愿了：说实在的，这是两个凡人压倒一切的恋情所索取的满足；而季娜——她素来什么都有准备，从自杀往上数——对芬妮凭婚姻名分得来的那点徒具形式、多少空洞的优越，也不会心有不甘；至于季娜的娘家人，面对他们还将继续从尼古拉以及玛格达未来丈夫手里领到的可观资助，自会发觉自家的异议没有多少道义分量。剩下的是薇拉。她该暂时留在芬妮·伊万诺夫娜和尼古拉这里，至于后者在芬妮家里消磨多少时日，只看怎样算得体、怎样算可行。薇拉恨她的父亲，而爱森斯坦穷成那样，也不见得会来讨还自己的女儿。再说，爱森斯坦不能没有个营生。他必须脱离证券交易所。这是绝对必要的。他的牙科资格倒可以查考一番；他呢——反正这一点并非头等重要——可以派去做季娜父亲的助手（只可惜后者的诊所本已小得可怜）。诊所如何扩充，可以以后再议。科斯佳叔叔的手稿也须检阅一番，其中那些比较深邃的思想，说不定印出来还大有益处呢。
-
-===Original===
-Now, having made these few preliminary arrangements, it was imperative to ensure the financial working of this new combine. Well, expenses must be cut down all round. Nicholas and Cecedek should not be taxed too heavily, for if they went bankrupt then the whole new structure would collapse like a pack of cards. I would set myself, at an early date, to examine very carefully the requirements of the various families and hangers-on.
-
-===Chinese===
-好了，这几项初步安排既已拟定，当务之急便是确保这个新联合体的财务运转。这个嘛，开支必须全面紧缩。对尼古拉和塞塞德克不可征敛太重，因为一旦他们破了产，整座新架构就会像一副纸牌搭的屋子似的哗啦倒塌。我打算及早着手，仔细审查各家各户连同食客们的用度需求。
-
-===Original===
-First, there was Fanny’s family in Germany. Now Fanny, once definitely married to Nicholas, should have more moral courage to face the situation. Those spendthrift brothers in the Guards must be told to chuck the army and enter a commercial life. Militarism was no honourable profession. The sisters should marry. For all I knew they might long ago have married men with considerable means, but have kept it quiet from their sister, so as to continue to draw allowances from Nicky.
-
-===Chinese===
-首先是芬妮在德国的娘家。如今芬妮既同尼古拉正式结了婚，面对这局面就该多几分道义上的勇气。近卫军里那几个挥霍成性的兄弟，必须叫他们撇下军队，改营商业。军国主义不是什么体面的职业。几个妹妹呢，该出阁了。据我所知，说不定她们早就嫁了家道殷实的姑爷，只是瞒着她们姐姐，好继续从尼基（Nicky）手里领津贴。
-
-===Original===
-Now Zina’s family came next. The number of its mere hangers-on was preposterous. Of course, those two ancient grandfathers were already tottering and their end was nigh. The flappers who strummed on the piano were growing up. A few of them might be conveniently married off to suitable and financially independent young men. Zina’s father, assisted by Eisenstein, might make a better job of his doctoring; though to begin with, he should receive medical treatment himself.
-
-===Chinese===
-其次轮到季娜的家。单是白吃饭的食客，数目就荒唐透顶。当然喽，那两位年迈的祖父已经是风前残烛、大限将临。那几个叮叮咚咚乱弹钢琴的摩登少女，也渐渐长大了。其中有几个，不妨顺水推舟，许配给合适而经济自立的青年。季娜的父亲呢，有爱森斯坦帮衬，行医或许能弄得像样些；虽说第一步，他自己倒该先去受一番医治。
-
-===Original===
-Then.﻿ ﻿…
-I thought. There was no “then.” I had disposed of them all. There were indeed fewer cases than I had expected. I had disposed of them as I had gone along. Of course, Baron Wunderhausen, after he had married Sonia, was not really disposed of, perhaps on the contrary. But this was an isolated case into which I need not enter, at any rate just yet.
-Perhaps I was young and absurd. But *was* I absurd? What was wrong with my proposition? What thoughtful mind would accuse me of absurdity if it only cared to look at the thing squarely? The people were helpless﻿—children.
-
-===Chinese===
-然后。……
-我想了想。根本没有什么「然后」。我已经把他们统统处置完了。案子确实比我预想的要少。我是一路想下来顺手处置掉的。当然，温德豪森男爵同索妮娅结了婚之后，实在说不上是处置完毕了，说不定反倒适得其反。但这是一个孤立的个案，我不必深究，至少眼下还不必。
-兴许我是年轻、荒唐。可我*当真*荒唐么？我的方案有什么毛病？但凡肯正眼看待这件事的明白头脑，谁会指摘我荒唐？这帮人无依无靠——全是孩子嘛。
-
-===Original===
-Of course, I would have to do it all tactfully, slowly, discreetly. But really, was it not a worthy mission? To arbitrate; to *settle* things. I felt as President Wilson must have felt years later when he was laying down the principles of a future League of Nations.﻿ ﻿…
-
-===Chinese===
-当然，这一切我都得办得圆通、从缓、缜密。可是说真的，这难道不是一桩有价值的使命么？做仲裁人；把事情*一一了断*。我此刻的心情，同多年后威尔逊总统为未来的国际联盟（League of Nations）擘画原则时的心情，想必一模一样。……
-
-===Original===
-I stood before Nina the following day, bursting with the desire to lay it all down before her all in a heap, as it were, but holding myself back with an effort, conscious of the danger of precipitate action. “Let us sit down, Nina,” I said, fingering a large folded sheet of paper. I held another even larger sheet, rolled up under my arm. “You see, Nina, we young people must help the old people out of their muddles. They are obviously unfit to help themselves.”
-
-===Chinese===
-第二天，我站到尼娜跟前，满心想把这一切原原本本一口气摊在她面前，却又竭力克制着自己，深知操之过急的危险。「咱们坐下吧，尼娜。」我说，手指捻弄着一大张折起的纸。我腋下还夹着另一张更大的，卷成了一卷。「你瞧，尼娜，咱们年轻人得帮长辈们解一解他们的乱麻。他们分明是没本事自助的。」
-
-===Original===
-“I have done what I could,” she answered. “I have been down to Moscow, but of course I admit I only acted as Fanny Ivanovna’s envoy.”
-“Exactly. You have failed?”
-“I didn’t enjoy plenipotentiary powers, as they call it.”
-
-===Chinese===
-「能做的我都做了。」她答道。「我到莫斯科去跑了一趟，不过我承认，我只不过是充当了芬妮·伊万诺夫娜的使者。」
-「正是。你失败了？」
-「我没有享到他们所谓的全权嘛。」
-
-===Original===
-“Quite so. Now listen to me, Nina.” And I proceeded to lay before her the principles on which I said I was going to reshape their lives: each one would have to give up something for the benefit of the whole, and each one would similarly receive a compensation of some kind in that future life of theirs: in short, as I had mapped it out the night before. I now unfolded my chart and diagram, and she bent over them and our heads nearly touched as we went into this complicated question very thoroughly and seriously indeed. I could barely suppress the look of pride that every now and then would steal over my face. I explained and propounded with something of the insolence of a creator, an artist and a prophet, and she listened to me, all absorbed in my scheme, following the diagram, I thought, with marvellous intuition.
-
-===Chinese===
-「正是如此。那么听我说，尼娜。」于是我着手向她摊明我自称要据以重塑他们生活的各项原则：人人都得为整体的利益割舍一点什么，而人人也同样将在他们未来的生活里得到某种补偿：总而言之，全照我头天夜里拟定的那样。这时我摊开我的总表和图解，她俯身凑上去，我们两颗头几乎碰在一起，极为彻底、极为认真地钻研起这个复杂的问题来。一种得意的神色不时偷偷爬上我的脸，我好不容易才摁住。我讲解，立论，带着几分造物主、艺术家兼先知的狂傲；她听着，全然沉浸在我的方案里，顺着图解一路看下去——我以为——凭的是妙极了的直觉。
-
-===Original===
-“Ah, yes. I understand,” she murmured. “That’s good. This couldn’t be better. Ah, there you kill two birds with one stone﻿ ﻿… oh, three birds!”
-
-===Chinese===
-「啊，是的。我明白了。」她喃喃地说。「真好。再好不过了。啊，这儿你一石二鸟……哦，三鸟！」
-
-===Original===
-Then Nina rose.
-“Well, what d’you think of it!” I said with undisguised triumph in my look. And looking at me with a quaint and sudden seriousness that astonished me immensely (to the detriment of my triumphant look), she answered:
-“All this is very well, but﻿ ﻿… pray what *business is it all of yours*!”
-
-===Chinese===
-接着尼娜站起身来。
-「怎么样，你觉得如何！」我说，眼色里是不加掩饰的得意。她望着我，那副突兀而古怪的郑重神情叫我大为惊愕（也折损了我那副得意的眼色），她答道：
-「这一切都很好，可是……请问这一切*到底关你什么事*！」
-
-===Original===
-I expostulated. I told her how eager I had been to help. But she laughed. She made fun of me. She had been making fun of me all the time, even while we were bending with such a serious mien over the chart and diagram. And I perceived that her serious look, her interest in the scheme a while ago, was all deliberately put on to commit me more deeply to the exposition of my scheme in order to make more fun of me afterwards.
-
-===Chinese===
-我好言规劝。我对她讲，我一心只想帮忙，何等热切。可她笑了。她拿我打趣。原来她从头至尾都在拿我打趣，就连我们俩一脸正经俯身对着总表和图解的时候也不例外。我这才看出，她方才那副郑重的神色、她对方案的那阵兴致，全是故意装出来的，为的是诱我把方案阐发得愈加卖力，回头好更尽情地取笑我。
-
-===Original===
-She laughed. She burst with merriment.
-“Nina!”
-She laughed still more. She was convulsed; she could barely speak, and the tears came into her eyes.
-
-===Chinese===
-她笑了。她乐不可支。
-「尼娜！」
-她笑得更凶了。她笑得浑身乱颤；话几乎说不出来，眼泪也涌了上来。
-
-===Original===
-Then she opened the door into the corridor and called out:
-“Sonia! Sonia!”
-“Nina!” I cried in remonstrance.
-“Vera!” she called. “Papa! Fanny Ivanovna! Kniaz! Pavl Pàvlch!”
-
-===Chinese===
-随后她拉开通往走廊的门，喊道：
-「索妮娅！索妮娅！」
-「尼娜！」我出言阻止。
-「薇拉！」她喊。「爸爸！芬妮·伊万诺夫娜！公爵！帕夫尔·帕夫雷奇！」
-
-===Original===
-I had to realize, to my deep shame and anguish, that they were all at home, as they entered the room one by one. My face grew crimson.
-
-===Chinese===
-我不得不承认——羞愧与懊恼直透心底——他们竟全都在家，只见他们一个跟着一个走进屋来。我的脸涨得通红。
-
-===Original===
-Nina held out the chart and the diagram at arm’s length and explained, it seemed to me wilfully misrepresenting the whole thing, mating individuals in a preposterous fashion, so that Sonia would cry out:
-
-===Chinese===
-尼娜把总表和图解伸直胳膊举着讲解起来——依我看，是存心把整件事歪曲得面目全非，用荒唐透顶的方式乱点鸳鸯——于是索妮娅叫了起来：
-
-===Original===
-“But Cecedek does not *want* to marry Fanny Ivanovna!”
-And Fanny Ivanovna, colouring highly, would exclaim:
-“What﻿—what’s that?”
-
-===Chinese===
-「可是塞塞德克*并*不想娶芬妮·伊万诺夫娜呀！」
-芬妮·伊万诺夫娜则满脸涨得通红，惊叫道：
-「什么——你说什么？」
-
-===Original===
-“They more or less belong to the same race,” said Nina. “Is that the idea?” She turned to me with assumed innocence.
-And Sonia cried again, “But Zina doesn’t *want* to live with the dentist-Jew!”
-“I take it that she’ll have to. You can’t have it all ways, you know, in such a complicated scheme.” And then with a side look at me, “Am I right?”
-
-===Chinese===
-「他们俩多少算得上同一个种族，」尼娜说。「是这个主意吧？」她转过脸来望着我，装出一副无辜的样子。
-索妮娅又叫起来：「可是季娜*不*想同那个犹太牙医一起过呀！」
-「我看她非这么办不可。要知道，在这么一套复杂的方案里，你总不能样样好处都占全。」说着她斜瞟了我一眼，「我说得对吧？」
-
-===Original===
-“And why should Cecedek subsidize anybody?”
-“Why?” said Nina, with a look at me.
-“You’re making a farce of it!” I cried in utter desperation.
-“It’s you who are making a farce of it,” Nina cried. “Papa, he is laughing at us!”
-
-===Chinese===
-「再说，塞塞德克凭什么要贴补旁人？」
-「是啊，凭什么？」尼娜说着，望了我一眼。
-「你把这事弄成一场闹剧了！」我万般绝望地喊道。
-「把这事弄成闹剧的正是你，」尼娜喊道。「爸爸，他在笑话咱们呢！」
-
-===Original===
-Fanny Ivanovna walked out of the room in what seemed to me a defiant manner. I seemed to hear a solitary “Hm!”
-Nikolai Vasilievich, with the diagram in his hand and trailing the chart in a degrading manner along the floor, so that I burnt with shame for my neat and able work of the night before, led me aside and said in a very earnest tone of voice, addressing me as “Young man”:
-
-===Chinese===
-芬妮·伊万诺夫娜走出了房间，那步态神气，依我看颇有几分挑战的意味。我仿佛听见孤零零的一声「哼！」
-尼古拉·瓦西里耶维奇手里攥着图解，那张总表却有失体面地一路拖曳在地板上，害得我为我头天夜里那件干净利落的能干活计羞得面皮发烫。他把我领到一旁，用极其恳切的声调，称我「年轻人」说道：
-
-===Original===
-“You know we are always glad to have you here, but to make fun of our family difficulties﻿ ﻿… to make fun﻿ ﻿… to make fun﻿ ﻿…” (he was getting a little heated) “of our family difficulties into which you, as our guest, were unavoidably initiated﻿ ﻿… is, I consider, tactless and indelicate.” And he tore up first the chart and then the diagram into a thousand fragments and flung them into the great big stove in the corner of the room.
-
-===Chinese===
-「您知道，我们一向乐于有您在此，可是拿我们的家难取笑……取笑……取笑……」（他有点上火了）「拿我们的家难取笑——您作为我们的客人，当初是无可避免地知晓了内情的……依我看，这是不识轻重、有失体统的。」说着，他先把总表、再把图解撕成千百片碎屑，扔进了屋角那座大炉子里。
-
-===Original===
-“Nikolai Vasilievich!” I cried. “I assure you I only wanted to help.”
-“Oh, look here,” said Nikolai Vasilievich impatiently, turning on his heels, “please stop these unbecoming jokes. They’re not even funny.” And they all left me.
-
-===Chinese===
-「尼古拉·瓦西里耶维奇！」我喊道。「我向您担保，我一心只想帮忙啊。」
-「嗐，我说，」尼古拉·瓦西里耶维奇不耐烦地说，转过脚跟，「请别再开这些不成体统的玩笑了。它们连好笑都算不上。」于是他们全都撇下我走了。
-
-===Original===
-But I went into the corridor and caught Nina by the hand and dragged her back into the room and did what is known as “giving her a bit of my mind.” I was so wild that I did not know how to begin. “Very well,” I cried at last, “I shall leave you all to stew in your own juice!”
-
-===Chinese===
-可我走进走廊，一把攥住尼娜的手，把她拽回房间里，干了一件世所谓「当面数落她一番」的事。我气昏了头，竟不知从何开口。「好得很，」我终于喊道，「我就撇下你们，让你们在自个儿的汤汁里炖去！」
-
-===Original===
-“Very well,” she said.
-“And I shall never come again.”
-“Very well,” she said.
-
-===Chinese===
-「好得很。」她说。
-「而且我再也不来了。」
-「好得很。」她说。
-
-===Original===
-And it seemed that to whatever I said in my excitement, she answered coldly and indifferently as she sat there, looking at me coldly and indifferently, “Very well,” until it irritated me beyond endurance, and I cried:
-
-===Chinese===
-我激愤之中不论说什么，她坐在那儿，都冷冷淡淡、无动于衷地答一声「好得很」，眼睛也冷冷淡淡、无动于衷地望着我，直到把我激恼得忍无可忍，我喊道：
-
-===Original===
-“*Very well!* But do you silly people realize how utterly laughable you all are? Oh, my God! Can’t you see yourselves!” (I could not see myself.) “But can’t you see that you have been lifted out of Chekhov?﻿ ﻿… Oh, what would he not have given to see you and use you!”
-
-===Chinese===
-「*好得很*！可你们这帮蠢人可曾意识到，你们全体滑稽到了什么田地？哦，老天爷！你们就看不见自己吗！」（我自己倒是瞧不见自己的。）「你们就看不出来，你们是从契诃夫的书里给搬出来的么？……哦，他若能亲眼看见你们、把你们派上用场，还有什么代价是他不肯付的！」
-
-===Original===
-“He’s dead,” she said.
-“But there are others. Oh, no, my dear, you are not safe. What’s there to prevent some mean, unscrupulous scribbler who cares less for people than for his art, from writing you up? One doesn’t often come across such incomparable material. I feel I am almost capable of doing it myself. I’ll write up such a Three Sisters as will knock old Chekhov into a cocked hat. It’s so easy. You just set down the facts. The only handicap that I’m aware of is that you are all of you so preposterously improbable that no one would believe that you were real. This is, in fact, the trouble with most modern literature. No fiction is good fiction unless it is true to life, and yet no life is worth relating unless it be a life out of the ordinary; and then it seems improbable like fiction.”
-
-===Chinese===
-「他已经死了。」她说。
-「可还有别人在。哦，不，亲爱的，你们并不保险。难保不来那么一个刻薄而无行的舞文之徒——在他心里，人还不如他的艺术要紧——把你们大书特书一番。这样无可比拟的素材，可不是常能碰上的。我觉得我自己就几乎干得出来。我要写出一部《三姐妹》，叫老契诃夫一败涂地。这再容易不过了。只消把事实一五一十记下来。据我所知，唯一的难处是：你们一个个荒唐得离谱，离谱到没有人会相信你们是真的人。这事实上也正是大部分现代文学的难处。小说不忠于生活，便算不得好小说；可生活若不是异乎寻常的生活，又不值得记述；于是一旦异乎寻常，看上去又像小说一样地不可信了。」
-
-===Original===
-She did not answer, but by her face I could see that now she was angry.
-“I wanted to help you, and this is the thanks I get.﻿ ﻿…”
-And feeling that I must make my exit dramatically conclusive, I said, “And now I’m going”; and then on reflection added, “and I shall never come again.”
-
-===Chinese===
-她没有作声，可是看她的脸色，我知道这会儿她恼了。
-「我本想帮你们，得的就是这份报答。……」
-我感到必须叫我的退场带上决定性的戏剧意味，便说：「我这就走了」；继而又一想，补上一句：「而且再也不来了。」
-
-===Original===
-I lingered for a moment, to give her an opportunity of stopping me. But she did not avail herself of it; and so I left the room. Once or twice I stopped in the corridor to listen if she was coming, when I intended to continue my dramatic exit. But she did not come.
-
-===Chinese===
-我逡巡了片刻，好给她一个拦阻我的机会。可她没有领这个情；于是我走出了房间。在走廊里，我有一两回驻足听听她追出来没有——我原打算把我的戏剧性退场继续下去。可她没有来。
-
-===Original===
-It did not matter, anyhow, I thought, as I was putting on my coat (slowly while no one watched me, but if she had appeared I would have hastened my withdrawal). I knew that she would watch me from the window, and at the door there stood that beautifully proportioned nag “Professor Metchnikoff,” waiting for me. My heart leapt within my breast at the agreeable thought of how I would step into the victoria and drive off swiftly with a dramatic conclusiveness.
-
-===Chinese===
-反正不要紧，我一面穿上大衣一面想（没人瞧着，我穿得从容不迫；她若露面，我便会加快撤退）。我知道她会从窗口望我，门口正立着那匹身段匀称的马儿「梅契尼科夫教授」，等着我呢。想到我将怎样跨进那辆维多利亚式马车（victoria），以一派戏剧性的决绝疾驰而去，这愉快的念头让我胸中一颗心欢跳起来。
-
-===Original===
-I dashed down the staircase. I stood beneath the porch. But where in heaven was “Professor Metchnikoff”?
-And I beheld where he was.
-
-===Chinese===
-我一溜烟奔下楼梯，站在门廊底下。可是「梅契尼科夫教授」究竟上哪儿去了？
-于是我看见他在哪儿了。
-
-===Original===
-I had often seen our wily Tartar coachman Alexei shake his little head, as I lavished praise on the shape of “Professor Metchnikoff,” and heard him say that the animal was “unreliable.” I had never believed him. Well, did I now?
-
-===Chinese===
-我常常看见我们那位狡黠的鞑靼马车夫阿列克谢（Alexei）摇他那颗小脑袋——每当我把「梅契尼科夫教授」的身段夸了又夸的时候——也听他说过，这牲口「靠不住」。我从来没有信过他。那么，这会儿呢？
-
-===Original===
-I beheld a curious spectacle. The little wily Alexei, big-bottomed in accordance with the best traditions, sat helpless on his soft broad box-seat and flapped his reins in a hopeless fashion, producing with his lips an entreating but ineffectual sound, as Professor Metchnikoff, composed and dignified, retreated backward toward the tramlines at the crossroads.
-
-===Chinese===
-我看见了一幅奇景。那狡黠的小个子阿列克谢，遵照最优良的传统生就一个肥硕的屁股，无可奈何地坐在他那软和宽敞的赶车座上，绝望地抖着缰绳，嘴里发出一种央求似的、却全不管用的咂嘴声；而梅契尼科夫教授呢，镇定自若、尊严十足，一步一步朝十字路口的电车轨道倒退过去。
-
-===Original===
-I ran to his rescue, and taking Professor Metchnikoff by the bridle I led him forward. I looked up as I did so. Thank God, Nina was not at the window. I then left Professor Metchnikoff, who stood quite quiet, and stepped into the carriage. No sooner had I done so than Professor Metchnikoff resumed his steady and dignified retreat. The coachman, strapped tightly in his cushioned clothes, was helpless as a doll. I glanced at the house, and lo! on the balcony above Nina’s window there stood Sonia, Nina, Vera, Kniaz, Fanny Ivanovna, Nikolai Vasilievich, and Baron Wunderhausen, looking down at me and laughing.
-
-===Chinese===
-我跑上去解围，攥住梅契尼科夫教授的笼头，牵他向前。牵的时候我抬头望了一眼。谢天谢地，尼娜不在窗口。随后我撂开梅契尼科夫教授——他站得安安静静——跨进了车厢。我刚一坐定，梅契尼科夫教授便重新开始他那稳健而庄严的倒退。马车夫裹在他那身絮棉的衣裳里，绑得紧紧的，无助得像个布娃娃。我朝宅子瞥了一眼，看哪！尼娜窗子上方的阳台上，站着索妮娅、尼娜、薇拉、公爵、芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇和温德豪森男爵，正朝下望着我，笑着。
-
-===Original===
-I glanced up at them and crimsoned, and then in a fury I leant forward and hit Professor Metchnikoff across the back with my walking-stick. Professor Metchnikoff halted for a moment, as if considering what to do, and then decided in favour of a retirement. And, seated in the open carriage, I retreated steadily to the accompaniment of laughter from the balcony. Despite the coachman’s frantic efforts to the contrary, I vanished backward very slowly out of sight﻿—when suddenly the fiendish nag jerked forward and trotted home as though nothing had ever been the matter.
-
-===Chinese===
-我抬眼望了他们一眼，脸涨得通红，接着在狂怒之中探身向前，用手杖朝梅契尼科夫教授背上抽了一记。梅契尼科夫教授顿了一顿，仿佛在斟酌办法，随后决定还是撤退为宜。于是，敞篷马车里坐着我，在阳台上一片哄笑的伴奏之下，稳步节节后退。任凭马车夫怎样发狂似的想把局面扳回来，我还是非常缓慢地倒退着，退出了人们的视线——忽然间，这匹恶魔似的马猛地往前一蹿，小跑着回家去了，仿佛从来不曾出过半点岔子。
-
-### XI / 十一
-
-===Original===
-
-How often then I dreamed of those white nights of Petersburg, those white mysterious sleepless nights.﻿ ﻿…
-
-===Chinese===
-
-后来，我曾多少回梦见彼得堡的那些白夜，那些白色的、神秘的无眠之夜。……
-
-===Original===
-
-Fanny Ivanovna was alone, and we sat together on the open balcony and talked about her troubles in the white night. We sat listless. We felt a strange tremor. We waited for the night, for twilight; but they were not. Heaven had come down over earth. It was one splash of humid, milk-white, pellucid mist. We could see everything before us clearly to the minutest detail. The street with its tall buildings tried hard to fall asleep, but could not: it, too, suffered from insomnia; and the black windowpanes of the sleepless houses were like tired eyes of great monsters. Now and then a man would pass beneath us, his steps resounding sharp and loud upon the pavement. Curiously, he had no shadow. Then he was gone, and there was not a soul in the street.
-
-===Chinese===
-
-芬妮·伊万诺夫娜独自在家，我们一同坐在敞开的阳台上，就在这白夜里谈她的种种烦恼。我们恹恹地坐着。我们感到一阵奇异的震颤。我们等黑夜，等暮色；可它们偏偏不来。天堂已经降临到了大地上。天地间是一整片湿润的、乳白色的、澄澈的雾。眼前的一切我们都看得清清楚楚，纤毫毕现。街道连同它的幢幢高楼极力想睡去，却怎么也睡不着：它也害着失眠症；那些无眠的房屋的一扇扇黑窗，宛如巨兽们疲倦的眼睛。不时有个男子打我们楼底下走过，脚步敲在人行道上，又尖又响。说来奇怪，他竟没有影子。随后他走远了，街上便连一个人影也没有了。
-
-===Original===
-
-A horrible dream crept over us.﻿ ﻿… And to rouse ourselves from its increasing domination, we talked. Talking with her, as ever, meant listening. “I have passed the tragic stage, Andrei Andreiech,” she said. “Now I don’t care. I am almost accustomed to my position.”
-
-I tried to put a word in. “I suggest, Fanny Ivanovna, that you all break loose, disentangle yourselves from one another, and then begin at the beginning.”
-
-But she talked on into the night, heedless of my remarks.
-
-===Chinese===
-
-一个可怖的梦悄悄爬到我们身上。……为了把自己从它愈来愈紧的辖制下挣脱出来，我们便交谈。同她交谈，一如既往，便是听她讲。「我已经越过了悲剧的阶段，安德烈·安德烈伊奇，」她说。「如今我什么都不在乎了。我差不多已经习惯了自己的处境。」
-
-我想要插上一句话。「我建议，芬妮·伊万诺夫娜，你们大家索性挣脱出来，把彼此之间的乱麻解个干净，然后从头来过。」
-
-可她只顾对着夜色讲下去，全不理会我的话。
-
-===Original===
-
-“I am only waiting till Nikolai Vasilievich can pay me off; then I shall return to Germany. I am indeed quite optimistic. I am now at the laughing stage. You see, our life can hardly be called a comedy, for if it were produced on the stage no one would believe it was real. No real people could be so silly. It is a farce, Andrei Andreiech. You were right when you made a farce of it then with your chart and diagram and things, do you remember?”
-
-===Chinese===
-
-「我如今只等着尼古拉·瓦西里耶维奇把该我的钱付清；随后我就回德国去。我实在相当乐观。我现在到了发笑的阶段。您瞧，我们的生活很难称得上喜剧，因为倘若把它搬上舞台，谁也不会相信它是真的。真人可不会傻到这般地步。这是一出闹剧，安德烈·安德烈伊奇。当初您用您的图表啦、图解啦那些东西把它编排成一出闹剧，您是对的，您还记得吗？
-
-===Original===
-
-“I honestly wished to help,” I remonstrated.
-
-But she laughed appreciatively, as if to say that she had noted with approval my attempt to pull her leg.
-
-===Chinese===
-
-「我诚心诚意是想帮忙来着，」我抗辩道。
-
-可她会心地笑了，仿佛在说，我想拿她打趣的那点企图，她已经看在眼里，并且嘉许了。
-
-===Original===
-
-She talked in fragments. “Yes, Andrei Andreiech, you will find﻿—it is indeed a curious thing﻿—that girls who are brought up in such unnatural surroundings as you would think scarcely contributive to the development of the moral virtues, are often the very girls who have the strictest possible conception of morality. What they have seen around them has only had the effect of putting them upon their guard. They are morally inoculated. I haven’t the slightest hesitation in allowing them to read any books they like. They can read Verbitskaya and Artsibashev and Lappo-Danilevskaya and the rest of them if they please. You in England are fortunate indeed. You have serious, moral writers who think of the good of the race and really teach you something positive, constructive and worth while. You have Byron and Oscar Wilde.﻿ ﻿…”
-
-===Chinese===
-
-她说得断断续续。「是啊，安德烈·安德烈伊奇，您会发现——这实在是桩怪事——在那种不自然的环境里长大的姑娘——那种环境照您看来，简直无益于种种美德的养成——往往恰恰是对道德抱有最严格不过的观念的姑娘。她们在四周见到的一切，只起到了叫她们严加提防的作用。她们在道德上已经种过牛痘了。她们爱读什么书，我一概毫无顾虑地由她们去读。她们高兴的话，尽可以去读韦尔比茨卡娅、阿尔志跋绥夫（Artsibashev）、拉波-达尼列夫斯卡娅（Lappo-Danilevskaya），还有其余那一路人的书。你们英国人真是运气。你们有严肃的、讲道德的作家，一心惦着种族的福祉，当真能教给你们一点积极的、建设性的、有价值的东西。你们有拜伦（Byron）和奥斯卡·王尔德。……」
-
-===Original===
-
-Like so many other people in Russia, Fanny Ivanovna believed that England has three great outstanding writers: Byron, Shakespeare, and Oscar Wilde.
-
-===Chinese===
-
-同俄国许许多多别的人一样，芬妮·伊万诺夫娜相信英国有三位伟大的杰出作家：拜伦、莎士比亚和奥斯卡·王尔德。
-
-===Original===
-
-“*Ach!* Andrei Andreiech! I have had a terrible row with Cecedek. It’s all that Baron Wunderhausen. He made love to Nina.﻿ ﻿…”
-
-I remember that at these words I sat up in my chair.
-
-===Chinese===
-
-「*唉*！安德烈·安德烈伊奇！我跟塞塞德克大吵了一场。全都怪那个温德豪森男爵。他向尼娜求爱来着。……」
-
-我记得，一听这话，我在椅子里坐直了身子。
-
-===Original===
-
-“… in French, Andrei Andreiech!
-
-“ ‘I hate talking of *such* things in Russian,’ he said, thinking he would impress her. But she wouldn’t listen.”
-
-My body relaxed in the chair.
-
+Fanny Ivanovna and Nikolai Vasilievich preferred to part with them in their own rooms. It was, I think, because they would rather hide their emotion from the people who they knew were sure to come to see the girls off on the boat, and too, I think, because the relations with Magda Nikolaevna were not entirely satisfactory.
 ===Chinese===
+这时我一心只巴望他们快走，也巴望自己能立刻回英国去。开船的日期因为护照的困难和俄国义勇舰队（Russian Volunteer Fleet）轮船上舱位的短缺，一星期又一星期地往后推。我生怕他们走不成。因为他们若是留下来，我的灵魂便毁了。
 
-「……而且是用法语，安德烈·安德烈伊奇！
+后来，谢天谢地，他们终于要走了。
 
-「『我最讨厌用俄语谈*这种*事情，』他说，心想这样准能叫她折服。可她偏不听。」
+芬妮·伊万诺夫娜和尼古拉·瓦西里耶维奇宁愿在自家房间里同他们道别。我想，一则是他们不愿在那班人跟前流露自己的感情——他们知道，那班人必定会上船来给姑娘们送行；二则，我想，同玛格达·尼古拉耶夫娜的关系也谈不上十分融洽。
 
-我的身子在椅子里重新松弛了下来。
 
 ===Original===
-
-“If there’s one thing that Nina simply cannot stand, it is being made love to﻿ ﻿… above all in French! He came to me after that and said:
-
+Yesterday I had met them in the Aleutskaya as they returned from the restaurant *Zolotoy Rog*, where they now always went to lunch: the cooking arrangements in the rooms were thoroughly inadequate. Nikolai Vasilievich in his mackintosh and bowler hat looked markedly older and more worn than he had looked two years ago. Perhaps it was the shrewd light of the afternoon that scrutinized his features. There was a curious, mysterious, Monna Lisa look about the face of Fanny Ivanovna: as if she knew a thing or two: as if she had grounds for reassurance. And had she not? The partnership with Magda Nikolaevna was an engaging proposition. The only two deterrents to her going into partnership with Magda Nikolaevna were those two unfortunate words that had not lost their sting for her﻿—“governess” and “lapdog.” She told me she might overlook the “governess”: the suggestion had not a shadow of foundation and could be forgiven﻿—at a pinch. But the “lapdog”﻿—never! Henceforth, as in the past, their destiny hung on the mines, and Fanny Ivanovna’s ideas as to their recovery were somewhat mixed. But the Japanese were now in possession of the Province, and if Nikolai Vasilievich got back his mines she said she would be able to return to Germany. She hated Vladivostok. And yet, she told me privately this morning, they had been so long together, had gone through so much misery together, that she doubted if she could ever leave him. And even if the mines materialized, she thought﻿—there was that suspicion in her heart and consequently that look of reassurance in her face, that youthful ease about her manner﻿—that the passion between Nikolai and Zina was wearing off. And﻿—nothing ever happens.﻿ ﻿…
 ===Chinese===
+昨天我曾在阿留申斯卡亚街（Aleutskaya）遇见他们，他们刚从「金角」饭店回来——如今他们顿顿午饭都在那家饭店用：房间里的炊灶家伙实在不顶事。尼古拉·瓦西里耶维奇身穿胶布雨衣、头戴圆顶礼帽，看上去比两年前显著地见老、见憔悴了。也许，是午后那道刁钻的光线在细察他的五官。芬妮·伊万诺夫娜的脸上带着一种古怪而神秘的蒙娜丽莎式的神情：仿佛她颇知道些内情：仿佛她自有宽心的凭据。她难道没有吗？同玛格达·尼古拉耶夫娜合伙，是一桩诱人的营生。妨碍她同玛格达·尼古拉耶夫娜合伙的，唯有那两个不走运的字眼，它们至今未曾失去蜇人的锋芒——「家庭女教师」和「哈巴狗」。她告诉我，「家庭女教师」那一条她或许可以不计较：这层影射连一星半点儿根据都没有，可以宽恕——勉强些也使得。可是「哈巴狗」——决不！从今往后也和过去一样，他们的命运悬在那几座金矿上，而说起矿产能否失而复得，芬妮·伊万诺夫娜的想法有些杂乱。好在日本人如今据有这个省，倘若尼古拉·瓦西里耶维奇能收回他的矿，她说，她便能够回德国去了。她恨透了符拉迪沃斯托克。然而，她今天早晨私下对我说，他们在一处的日子这么久，一同熬过的苦难这么多，她拿不准自己到底还离不离得开他。而且，纵使金矿果真到了手，她想——她心里正存着那点疑忌，脸上于是有了那副宽慰的神色，举止间于是有了那股年轻的松快——尼古拉和季娜之间的那股热恋，也正在冷却下去。而——什么也不发生。……
 
-「尼娜要是有一样东西怎么也受不住，那就是人家向她求爱……尤其是用法语！打那以后他到我这里来，说道：
 
 ===Original===
-
-“ ‘Fanny Ivanovna, it came over me like that﻿ ﻿… overnight!﻿ ﻿…’
+They were both visibly perturbed. Nikolai Vasilievich walked up and down the room, obviously to hide his emotion. The luggage had already been removed to the boat, and the three sisters, dressed for the voyage, had sat down before the final parting. Kniaz read his paper to himself, and we talked inconsequently of anything and everything, and incidentally I learnt that Uncle Kostia, in pursuance of a logical analysis of his position as an author, had arrived at the conclusion that it was futility to get up at all, and of late conformed to his discovery.
 
-“ ‘Oh, then it will go out overnight,’ I said. ‘Pàvel Pàvlovich, please don’t talk of it to me.’ But he turned to me and said in a secretive whisper:
-
+“*And*﻿—” said I significantly.
 ===Chinese===
+他们两位显然都心绪不宁。尼古拉·瓦西里耶维奇在屋里踱来踱去，明摆着是为了掩藏自己的激动。行李已经搬到船上去了，三姐妹换好了远行的装束，在最后的离别之前坐了下来。公爵自顾自读着报纸，我们东拉西扯，什么都聊，顺便我还得知：科斯佳叔叔对他身为作家的处境做了一番逻辑分析，得出结论说，起床本身就是徒劳，近来便恪守这一发现行事。
 
-「『芬妮·伊万诺夫娜，它是那么一下子……一夜之间就把我缠上了！……』
+「*而*——」我意味深长地说。
 
-「『哦，那它隔一夜也就会退去的，』我说。『帕维尔·帕夫洛维奇，请您别再对我提这事了。』可他却凑近我，诡秘地压低了嗓音说：
 
 ===Original===
-
-“ ‘Fanny Ivanovna, if you will help me to win her heart I will be your greatest friend on earth.’ And then, after the manner of a doctor, ‘And now tell me all your troubles. We’ll see what we can do.’
+“Yes﻿ ﻿… yes,” said Nikolai Vasilievich knowingly. “I’m sorry for him.”
 
-“ ‘Pàvel Pàvlovich,’ I cried, ‘*Sie sind verrückt*. My troubles are my private affairs and concern no one but myself. Good night.’
-
+Fanny Ivanovna surveyed the three sisters with a doleful look. “*Ach*, Nikolai Vasilievich!” she said. “Look at us! Even our children are leaving us. There will be no one left when they are gone but you and I and Kniaz and the kittens. Sonia, Nina and Vera, the kittens. The real Sonia, Nina and Vera have lost patience with us.”
 ===Chinese===
+「是啊……是啊，」尼古拉·瓦西里耶维奇会意地说。「我替他难过。」
 
-「『芬妮·伊万诺夫娜，您若肯帮我赢得她的心，我就做您在这世上最好的朋友。』接着，又摆出医生的架势：『现在，把您的种种烦恼都讲给我听吧。咱们看看能有什么办法。』
+芬妮·伊万诺夫娜哀愁地打量着三姐妹。「*唉*，尼古拉·瓦西里耶维奇！」她说。「瞧瞧我们！连自己的孩子也要离开我们了。等她们走了，留下的除了你我、公爵和那几只小猫咪，再没有别人了。索妮娅、尼娜和薇拉，小猫咪们。真正的索妮娅、尼娜和薇拉，早已对我们失去耐心了。」
 
-「『帕维尔·帕夫洛维奇，』我叫道，『*Sie sind verrückt*（德语：您疯了）。我的烦恼是我个人的私事，除我本人之外，同谁也不相干。晚安。』
 
 ===Original===
+“Don’t, Fanny Ivanovna, don’t,” Vera murmured.
 
-“So he complained of me to Magda Nikolaevna; and, would you believe it! she sent Cecedek to tell me that she will not allow me to hamper her daughters’ happiness, that she doesn’t want them to die old maids, like me﻿—*me!* if you please﻿—that I am unfit to look after them, and so on, and so on. Andrei Andreiech, they are sixteen, fifteen and fourteen! But I can guess the true cause. She wants to marry Cecedek and she naturally doesn’t want her daughters to live with her as this would make her appear her own age, to say nothing of the danger of his falling in love with one of them. They are so pretty.”
+“And we have lived together a long time, through a maze of trouble, yet I think we lived happily﻿—as happily as we could. Why that parting now? Why?﻿ ﻿…”
 
+Someone sighed, and Nikolai Vasilievich turned his face away.
 ===Chinese===
-
-「于是他到玛格达·尼古拉耶夫娜跟前告了我一状；您说怪不怪！她打发塞塞德克来告诉我，说她绝不容我妨碍她女儿们的幸福；说她不愿意她们像我这般到死都当老姑娘——*我*！您想想吧——说我不配照看她们，如此等等，等等。安德烈·安德烈伊奇，她们一个十六，一个十五，一个十四呀！可真正的缘故我猜得出。她想嫁给塞塞德克，自然就不愿意女儿们跟着她过活，因为那样一来，就会叫她显出自己实际的年纪，更不必说还有一层危险：他兴许会爱上她们中间的哪一个。她们出落得多么俊俏啊。」
-
-===Original===
+「别说了，芬妮·伊万诺夫娜，别说了，」薇拉低声道。
 
-“But why need they live with her at all?”
+「我们在一处过了这么久，历经了重重磨难，可我想我们过得还是快活的——尽我们所能地快活。如今为什么偏要分离呢？为什么？……」
 
-“Ah,” said Fanny Ivanovna. “She said emphatically that she will not have them live with their father if that’s the way he carries on. She is afraid it will corrupt their morals.”
+不知谁叹了口气，尼古拉·瓦西里耶维奇把脸扭向了一边。
 
-===Chinese===
-
-「可她们到底何必非跟她一块儿过呢？」
 
-「唉，」芬妮·伊万诺夫娜说。「她言之凿凿地说，他既然是这么一种行径，她就决不肯让女儿们跟着父亲过。她怕这会败坏她们的道德。」
-
 ===Original===
-
-“But doesn’t she continue to draw an allowance from Nikolai Vasilievich?”
+“Now it is October. It will soon be winter and this roof and yard will be deep in snow. Outside it will be cold and dark and wretched, and we shall be short of wood, and there will be another coup d’état. But you and I, Nikolai Vasilievich, you and I will be here﻿ ﻿… going out to lunch at the *Zolotoy Rog* then as ever﻿ ﻿… ever!﻿ ﻿…”
 
-“She does. But ever since she met Cecedek, who is preposterously rich, she has lost her faith in Nikolai Vasilievich’s mines﻿—indeed says so openly. This distresses Nikolai very much indeed. I don’t know why it is that he attaches such importance to her faith in the mines, unless it is because he acquired those goldmines in her time. Of course, she is anxious for her daughters’ future. She feels that their chances are getting spoiled with her own life and that of Nikolai Vasilievich becoming muddled up. I don’t doubt that she loves her daughters and means well.
-
+She sighed deeply. “What shall we do all by ourselves in the winter?”
 ===Chinese===
-
-「可她不是照旧从尼古拉·瓦西里耶维奇那里支取津贴吗？」
-
-「照旧支取。可自从她遇上了塞塞德克——他阔得简直没了道理——她对尼古拉·瓦西里耶维奇的矿山便失了信心——而且公然这么说。这实在叫尼古拉痛心得很。我不明白，他何以把她对矿山的信心看得这般要紧，除非是因为那几座金矿是在她跟着他的年月里置下的。当然，她为女儿们的前途焦虑。她觉得，随着她自己的日子同尼古拉·瓦西里耶维奇的日子纠缠成一团，女儿们的前程也在跟着遭殃。她疼爱她的女儿们，存心不坏，这一点我不怀疑。
-
-===Original===
-
-“So now our Baron is again after Sonia, but really after the mines, if you ask me.” She laughed a little, privately, to herself, and then said, “I wish he’d wash his neck.﻿ ﻿…
+「眼下是十月。转眼就是冬天，这方屋顶和这方院子就要深深地埋进雪里。外头会又冷、又黑、又凄惨，我们的柴火会短缺，还会再来一场政变。可是你和我，尼古拉·瓦西里耶维奇，你和我还会在这儿……到时候照旧去『金角』吃午饭……照旧！……」
 
-===Chinese===
+她深深叹了口气。「到了冬天，光我们两个可怎么过呢？」
 
-「如今咱们这位男爵又转起索妮娅的念头来了，不过照我看，他真正转的是矿山的念头。」她自个儿暗暗地笑了片刻，随后说：「但愿他先把脖子洗一洗。……
 
 ===Original===
-
-“Soon, very soon, Andrei Andreiech, I shall leave them. It will be hard﻿ ﻿… intolerably hard. But my mind is made up. I am not such a fool, Andrei Andreiech, as not to know when my time is up. And then I have a little pride still left in me. It is now merely a matter of the mines. I am ready. I have begun to pack. I have written home to Germany. But I couldn’t post the letter. Not yet.﻿ ﻿… Andrei Andreiech: what have I to live for? Will you tell me: *what?*﻿ ﻿… Only when I am gone from them perhaps the children will say: ‘She has been good to us. She has loved us like a mother’﻿ ﻿… and then, perhaps, I shall not have lived in vain.﻿ ﻿…”
-
+Nikolai Vasilievich, his hands deep in his trouser pockets, stood at the window and did not answer. When he was perturbed, I noticed, he always stood at the window with his hands deep in his trouser pockets, and thought. And I fancied that he must be thinking: Strange were the ways of the world: there! all along he had planned to escape from her﻿—but life has taken its course, and nothing has come of it. And now those others, for whom he had stayed, were going away from him, and he, the would-be deserter, was left all alone with her; and in a thousand and one indefinable ways she has captured him. And when I met his eyes I had a feeling, an unmistakable feeling, that indeed I was right in my surmise.
 ===Chinese===
+尼古拉·瓦西里耶维奇双手深插在裤袋里，站在窗前，没有作答。我注意到，他每逢心绪不宁，总是这样双手深插在裤袋里站在窗前，思索着。而我揣想，他必定是在想：世道的行事真是古怪：瞧吧！他自始至终都在谋划从她身边逃开——可生活按着自己的路子走，到头来一场空。而如今，那些他为之留下的人，倒要从他身边走掉了；他，这个存心开小差的人，倒被孤零零地撇下，同她守在一处；而她又以一千零一种说不清道不明的方式，把他俘获了。而当我的目光遇上他的眼睛，我便有一种感觉，一种错不了的感觉：我这揣想果真正确。
 
-「快了，很快，安德烈·安德烈伊奇，我就要离开他们了。那会难熬……难熬得受不了。可我主意已定。我还不至于傻到那种地步，安德烈·安德烈伊奇，连自己气数已尽都看不出来。再说我身上多少还剩着一点自尊心。如今只差矿山这一桩事了。我已经准备停当。我已动手收拾行装。我给德国家里写了信。可那封信我没能寄出去。还没有。……安德烈·安德烈伊奇：我还有什么可活的？您倒告诉我：*什么*？……也许只有等我离开了他们，孩子们才会说：『她待我们好。她像母亲一样疼过我们』……到那时候，也许，我这一生便不算白活了。……」
 
 ===Original===
-
-I went home by the silent river. The Fortress of St. Peter and St. Paul was like a weary watchman. The Admiralty Needle seemed lost in the white mist. I sat down on a stone seat of the embankment and rested. The broad milky river was so mysteriously calm in the granite frame of the quays. I sat and wondered; then my thoughts began to drift; and I was lost in this half light, this half dream, this unreal half existence.﻿ ﻿…
+Then came that hush, familiar in farewells, that comes in anticipation of the signal. Nikolai Vasilievich pulled out his watch and said, “Well﻿—”
 
+We rose, and I went out and waited for them in the street.
 ===Chinese===
+接着便来了那种送别时常见的静默，那种预候着号令的静默。尼古拉·瓦西里耶维奇掏出怀表，说道：「唔——」
 
-我沿着寂静的河走回家去。彼得保罗要塞（Fortress of St. Peter and St. Paul）好似一名困倦的更夫。海军部尖塔（Admiralty Needle）仿佛迷失在白茫茫的雾里。我在堤岸上的一张石凳上坐下来歇息。宽阔的乳色河流，嵌在花岗岩砌成的滨河街的框子里，平静得那么神秘。我坐着出神寻思；随后我的思绪开始飘散；于是我迷失在这半天光里，这半场梦里，这虚而不实的半醒的存在里了。……
+我们起身；我先行出去，在街上等候他们。
 
-### XII / 十二
 
 ===Original===
-
-“Would she come?” I thought, as next morning we drove off to the wharf. We passed a lonely square with a solitary Chink with a tin sword. That was the last we saw of Vladivostok.
-
-The family came to see us off in practically its full strength. But she did not come. That settled it.
-
+Then they came out. Fanny Ivanovna, Nikolai Vasilievich and Kniaz stood on the steps and looked at us, as we walked away, turning round again and again as we went. The sharp autumn wind ruffled Nikolai Vasilievich’s scanty hair, and the three of them, as they stood there hatless in the open, looked frail and weak and helplessly exposed to the storms of life. Then Kniaz went back into the house, as if in a hurry to resume an interrupted occupation. We looked round a last time, and turned the corner. The three sisters blew their noses frequently and gulped, and Vera’s eyes were red. And as I went I too was thinking: Strange were the ways of the world: there! I had arrived from the other end of the earth in time to see them off on a two-days’ trip: to assist at an ordinary farewell in this unholy outskirt of the world, when I ought to be swotting hard for my Final Schools! And, by contrast, Oxford seemed a place of *doing things*.
 ===Chinese===
-
-「她会不会来呢？」——第二天早晨，我们乘车动身去码头的时候，我心里这样想着。途中我们驶过一座冷冷清清的广场，广场上只有一个孤零零的中国佬，手里握着一把锡剑。这就是我们看到的符拉迪沃斯托克的最后一眼。
+随后他们出来了。芬妮·伊万诺夫娜、尼古拉·瓦西里耶维奇和公爵站在台阶上望着我们，我们一路走，一路一回又一回地转身回望。凛冽的秋风撩乱尼古拉·瓦西里耶维奇那头稀疏的头发，他们三个光着头站在露天里，显得单薄、孱弱，毫无遮护地任凭人生的风暴吹打。随后公爵回屋里去了，仿佛急着重操那桩被打断的正经。我们最后回望了一眼，便拐过街角。三姐妹不住地擤鼻涕、噎气，薇拉的眼睛红了。而我一面走，一面也在想：世道的行事真是古怪：瞧吧！我及时地从地球的另一端赶到，送他们上一次两天的旅程：在这世界上不像话的边陬，躬逢一场平平常常的送别，而我本该埋头苦读、迎战毕业大考（Final Schools）才是！两相比较之下，牛津倒俨然成了一个*干实事*的地方。
 
-一家人差不多倾巢出动，来给我们送行。可是她没有来。这一下，事情就算定了。
 
 ===Original===
-
-Nikolai Vasilievich was unshaven﻿—a perfectly correct omission in a Russian gentleman. He wore blue spectacles, a bowler hat, a summer coat and goloshes. On the pier we talked of the political situation. The Admiral repeated but one phrase: “We are not to blame.” The Russian General shook his head and blamed some vague, unknown power in rather vague, indefinite terms with a rather vague, indefinite blame, and then summed up the situation with “I told you so!” though the substance of his telling was all very mysterious. But both fools and wise men alike had long given up the attempt to discover any meaning whatsoever in this resplendent General’s utterances; and if they listened to him at all, their attention was usually concentrated on his face or uniform or any other object near at hand.
-
+Even now that they have gone and the steamer is about to reach the docks of that far eastern Paris, I can see them very vividly before me as they stood on the deck of the *Simbirsk*: three pretty kittens, each lovelier than the other and quite irresistible together. It was long over two hours since we had been told to clear the decks, but the steamer was still there. I stood on the quay with Magda Nikolaevna, who was to follow her three daughters in a day or two by rail, and while she was telling me delightful tales of Nina’s childhood, I looked at Nina leaning with her folded hands upon the rail and her chin upon her folded hands, looking at us with that exquisite, disquieting sidelong look, evidently intent on catching what her mother was telling me about her. I do not remember how long I stood there. There were the “three brothers” to see them off, on the eve of their own departure for Shanghai; then they left: they had to get back to their ship. Time after time I would go up close to the steamer; but I gathered from her look that the effort was superfluous: there was nothing we could talk about. Each time I went back and stood by Magda Nikolaevna and the Olenins and wished to heaven that the steamer would depart. But the steamer, despite all its hooting, seemed intent on remaining. Then, suddenly, I realized that it was indeed impossible to keep on standing there forever. I felt that this was now the end and that now I must make haste to go. I turned to Magda Nikolaevna and the Olenins, and we shook hands; then I approached the boat and waved goodbye to them. Nina stretched her hand down to me without a word; but a handshake would have involved a cold bath!
 ===Chinese===
+直到如今，他们人已经走了，轮船眼看就要驶抵那座远东巴黎的码头，我仍能历历如在眼前地看见他们站在辛比尔斯克号（*Simbirsk*）甲板上的样子：三只漂亮的小猫儿，一只比一只可爱，凑在一处更叫人无法抗拒。人家招呼我们离船，早已过去两个多钟头，轮船却还泊在原地。我同玛格达·尼古拉耶夫娜站在码头上，她过一两天也要乘火车去同她的三个女儿会合；她给我讲着尼娜童年的种种趣事，我望着尼娜交叠着双手倚在栏杆上、下巴搁在交叠的手背上，用那种精妙的、令人心绪不宁的斜睇望着我们，分明一门心思要听清她母亲在对我讲她的什么。我不记得自己在那里站了多久。到场的还有「三兄弟」，他们是来送行的，自己转天也要动身去上海；随后他们走了：他们得回自己的船上去。我一趟又一趟地凑近轮船；可我从她的神色看出，这番殷勤是多余的：我们之间没有什么可谈的。每回我都退回来，站到玛格达·尼古拉耶夫娜和奥列宁一家人身旁，只求老天爷让轮船快些开走。可那轮船尽管汽笛鸣个不停，却好像一门心思要赖着不走。后来我蓦然醒悟，总不能就这样永无止境地站下去。我感到此刻已是尽头，此刻我必须赶紧走。我转向玛格达·尼古拉耶夫娜和奥列宁一家人，我们握了握手；随后我走近船边，向他们挥手作别。尼娜一言不发地把手伸下来给我；可真要握一握手，便免不了洗一回冷水澡！
 
-尼古拉·瓦西里耶维奇没有刮脸——对一位俄国绅士来说，这是一种完全得体的疏略。他戴着蓝色眼镜和圆顶礼帽，身穿夏季外套，脚蹬套鞋。在码头上，我们谈起了政治局势。海军上将来回只说一句话：「这不是我们的错。」俄国将军摇着头，用相当含糊、说不明白的措辞，带着相当含糊、说不明白的责难，把事情归罪于某种含糊的、无名的势力，随后又拿一句「我早就说过！」给局势下了总断——尽管他到底说过些什么，始终神秘得很。可是无论傻瓜还是智者，早已放弃了从这位光彩夺目的将军的言语里探出任何含义的尝试；即便还听他讲话，人们的注意力通常也集中在他那张脸上、那身制服上，或是近旁随便什么别的东西上。
 
 ===Original===
-
-She had not come. That settled it.
-
-It rained, as on the day we arrived.
-
+I went hastily, without looking back. I walked briskly to the *Zolotoy Rog* and lunched lavishly and drank much wine﻿—a luxury in these times!﻿—as if to celebrate the occasion of my soul’s release. I felt as if I was being freed from prison. I sat in the crowded, heated restaurant and watched the life bubbling about me﻿—watched it in excitement, in exultation. But after lunch I thought I wanted to make certain﻿—for real freedom could not come till I was certain﻿—that the steamer had finally departed. Accordingly I strolled down to the wharf of the Volunteer Fleet. As I approached it I perceived the two impassive funnels of the *Simbirsk* still showing from above the godowns. I turned back into town, my mind a rising sea of tribulation. I longed to see the end of it, to know that they had gone. Why this heartrending delay? I paced the streets of Vladivostok, seething with emotion. I must have looked odd that afternoon, for strangers turned round in the streets to look at me as I passed. I walked on and on, increasing my pace as I did so. An hour later, or thereabouts, I made my way back to the wharf. The steamer was still there. I turned back into town. I could scarcely endure the torture of the suspense. I walked the length of the Svetlanskaya, and then switched off until I reached the racecourse. I turned into the wood. I climbed the hills.
 ===Chinese===
-
-她终究没有来。这一下，事情就算定了。
+我匆匆地走了，没有回头。我步履轻快地走到「金角」，阔气地用了午饭，喝了许多酒——在此时此世可是件奢侈品！——仿佛是在庆贺我的灵魂获释之喜。我觉得自己仿佛正被人从监狱里放出来。我坐在那家拥挤而暖烘烘的饭店里，望着在我四周咕嘟冒泡的生活——怀着激动、怀着狂喜望着它。可午饭过后，我想我还得把一件事弄确实——因为不弄确实，真正的自由便无从到来——那便是轮船到底终究开了没有。于是我信步踱到义勇舰队的码头。走近时，我瞥见辛比尔斯克号那两根无动于衷的烟囱，还从货栈顶上露出来。我折回城里，心里成了一片愁浪渐涨的海。我渴盼这事有个了结，能确知他们已经走了。为什么要有这撕心的耽搁？我在符拉迪沃斯托克的街上踱来踱去，五内如沸。那天下午我的模样想必有些古怪，因为我一路走过，陌生人都在街上回头看我。我走个不停，越走越快。约莫一个钟头之后，我又走回码头。轮船还在那儿。我又折回城里。这悬心的煎熬几乎叫我受不住了。我从头到尾走完整条斯维特兰斯卡亚街（Svetlanskaya），随后拐上岔路，一直走到跑马场。我走进树林。我爬上山冈。
 
-天下着雨，同我们抵达的那天一样。
 
 ===Original===
-
-Then the Admiral came up to Nikolai Vasilievich to say goodbye. “Well, Nikolai Vasilievich,” he said, “what will you do?”
-
-“Well﻿ ﻿… I’ll wait,” said Nikolai Vasilievich. “I don’t think it can be long now.﻿ ﻿…”
-
+Then, late in the afternoon, before twilight had set in, I made my way back to the wharf. My heart sick with palpitation, I looked over the godowns of the Volunteer Fleet. The steamer had departed. I went past innumerable barrels piled together, steam-heating pipes and wire rusting in the open, machinery dumped on the quay, and bales of cotton rotting in the dockyard, until finally I stood on the very spot where I had parted with them. The space at the quay where the *Simbirsk* had been showed empty; dull, dirty water heaved at my feet and a cork from a bottle and some bits of wood heaved upon it. I looked out upon the sea for a sign of the steamer. It had completely vanished. I peered at the horizon to see if I could spot the smoke from its two funnels. But there was none.
 ===Chinese===
-
-随后，海军上将近前同尼古拉·瓦西里耶维奇道别。「唔，尼古拉·瓦西里耶维奇，」他说，「您往后打算怎么办呢？」
-
-「唔……我就等着吧，」尼古拉·瓦西里耶维奇说。「我看，眼下不会拖得太久了。……」
+随后，傍晚时分，暮色未降，我又回到了码头。我心悸得发慌，越过义勇舰队的货栈望去。轮船已经开了。我走过无数堆叠在一处的桶、露天锈蚀的暖气管和铁丝、撂在码头上的机器、烂在船坞里的棉花包，终于站到了我同他们分手的那个地方。码头上辛比尔斯克号先前所占的那片水面空了出来；黯淡污浊的水在我脚下涌动，一只瓶塞和几片碎木在水上颠簸。我朝海面望去，寻觅轮船的踪迹。它已消失得无影无踪。我凝望天际，看还能不能望见它那两根烟囱吐出的烟。可是没有。

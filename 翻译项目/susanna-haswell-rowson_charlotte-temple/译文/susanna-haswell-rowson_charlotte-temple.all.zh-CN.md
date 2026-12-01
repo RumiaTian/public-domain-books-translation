@@ -1,3 +1,75 @@
+## Epigraph / 题词
+
+===Original===
+
+“She was her parents’ only joy:
+					
+
+					They had but one﻿—one darling child.”
+
+> *Romeo and Juliet*
+
+“Her form was faultless and her mind
+					
+
+===Chinese===
+
+“她是父母惟一的欢欣：
+
+他们只有一个孩子——一个心肝宝贝。”
+
+> *《罗密欧与朱丽叶》（Romeo and Juliet）*
+
+“她的身姿无瑕，她的心
+
+===Original===
+
+					Untainted yet by art,
+					
+
+					Was noble, just, humane, and kind,
+					
+
+					And virtue warm’d her heart.
+
+But, ah! the cruel spoiler came﻿—”1
+
+
+===Chinese===
+
+还不曾沾染机心，
+
+高贵、正直、仁厚而善良，
+
+美德暖着她的心。
+
+可是，唉！残忍的蹂躏者来了——”[1]
+
+## The Author’s Preface / 作者序
+
+===Original===
+
+For the perusal of the young and thoughtless of the fair sex, this Tale of Truth is designed; and I could wish my fair readers to consider it as not merely the effusion of Fancy, but as a reality. The circumstances on which I have founded this novel were related to me some little time since by an old lady who had personally known Charlotte, though she concealed the real names of the characters, and likewise the place where the unfortunate scenes were acted: yet, as it was impossible to offer a relation to the public in such an imperfect state, I have thrown over the whole a slight veil of fiction, and substituted names and places according to my own fancy. The principal characters in this little tale are now consigned to the silent tomb: it can therefore hurt the feelings of no one, and may, I flatter myself, be of service to some who are so unfortunate as to have neither friends to advise or understanding to direct them through the various and unexpected evils that attend a young and unprotected woman in her first entrance into life.
+
+While the tear of compassion still trembled in my eye for the fate of the unhappy Charlotte, I may have children of my own, said I, to whom this recital may be of use, and if to your own children, said Benevolence, why not to the many daughters of Misfortune who, deprived of natural friends or spoilt by a mistaken education, are thrown on an unfeeling world without the least power to defend themselves from the snares, not only of the other sex, but from the more dangerous arts of the profligate of their own?
+
+Sensible as I am that a novel writer, at a time when such a variety of works are ushered into the world under that name, stands but a poor chance for fame in the annals of literature, but conscious that I wrote with a mind anxious for the happiness of that sex whose morals and conduct have so powerful an influence on mankind in general; and convinced that I have not wrote a line that conveys a wrong idea to the head, or a corrupt wish to the heart, I shall rest satisfied in the purity of my own intentions, and if I merit not applause, I feel that I dread not censure.
+
+If the following tale should save one hapless fair one from the errors which ruined poor Charlotte, or rescue from impending misery the heart of one anxious parent, I shall feel a much higher gratification in reflecting on this trifling performance than could possibly result from the applause which might attend the most elegant, finished piece of literature whose tendency might deprave the heart or mislead the understanding.
+
+
+===Chinese===
+
+这篇真实的故事，是为女性中年少而少思虑的人写的；我愿我可爱的读者们不把它仅仅看作想象的产物，而看作一件真事。我这部小说所本的情节，是不久前一位老夫人向我讲述的，她亲识夏洛特其人，只是隐去了人物的真实姓名，也隐去了那不幸的各幕上演的地点：然而，以那样不完备的面貌把一段叙述公之于世是不可能的，我便给全篇罩上一层薄薄的小说之纱，并按自己的意思替换了姓名和地点。这个小故事里的主要人物如今都已归于寂静的坟墓：它因此不可能伤任何人的感情，而且，恕我自诩，或许还能对一些人有好处——她们不幸既没有朋友指教，也没有见识引导，去应付一个年轻而无保护的女子初入人生时随之而来的种种不虞之祸。
+
+我眼中还悬着为不幸的夏洛特的命运而颤动的同情之泪，我对自己说，我自己或许也会有儿女，这段叙述于他们或有用处；“若于你自己的儿女有用，”“仁善”说，“为什么不可以用于许许多多‘不幸’的女儿们呢？——她们或被夺去了天生的亲友，或被错误的教育惯坏，被抛到一个冷酷的世上，毫无自卫之力，既要防异性的圈套，更要防她们同性中放荡之徒那更危险的手段。”
+
+我深知，在这样一个以小说之名问世的著作纷然杂陈的时代，一个写小说的人在文学编年史里博得名声的机会微乎其微；但我也自知，我写作时一心挂念的是那个其道德与品行对全人类影响至巨的性别的幸福；并且我确信，我没有写过一行字，会把错误的观念传给头脑，或把腐化的愿望传给心灵；那么，我便满足于自己意图的纯洁；倘若我不配掌声，我自觉也不惧非难。
+
+倘若下面这个故事能使一个不幸的姑娘免于葬送可怜的夏洛特的那些过错，或把一位忧心父母的心从临头的苦难中解救出来，那么回望这篇微末之作时我所感到的快慰，将远非伴随最典雅完美的文学作品而来的掌声所能比拟——倘若那作品的倾向会败坏人心、误导理解的话。
+
+## Volume I / 第 I 卷
+
 ## I A Boarding School / I 寄宿学校
 
 ===Original===
@@ -64,8 +136,6 @@ He soon found means to ingratiate himself with her companion, who was a French t
 “至少让我看看这两位是谁，”他说。他赶上她们，向她们道了晚间的问候，请求容他伴她们走到镇上人烟较稠的地方：可是，正当他等候答话时，他在一顶宽大软帽的遮掩下认出了夏洛特·坦普尔的面庞，他是何等欣喜啊。
 
 他很快便设法讨好了她的同伴——她是学校里的一位法文教师；分手时，他把特意写好的一封信塞进夏洛特手里，又把五个几尼塞进这位小姐手中；小姐答应，第二天傍晚一定设法再把她照管的年轻学生带到那片田野上来。
-
-## Volume I / 第 I 卷
 
 ## II Domestic Concerns / II 家事种种
 
@@ -169,8 +239,6 @@ Miss Eldridge impressed on his cheek the kiss of filial affection, and obeyed.
 “我的经历说来话短，”埃尔德里奇先生说，“可有些细节，光是回想一下就足以绞碎我的心；不过，对一位友谊之手伸得如此坦荡、如此无所求的人，我愿意把导致我今日惨境的每一个情节都和盘托出。可是，孩子，”他转向女儿，继续说道，“让我劝你趁我的朋友们在这儿，出去享受一下空气和活动的好处。去吧，亲爱的；现在就离开我；明天，在你往常来的时辰，我等着你。”
 
 埃尔德里奇小姐在他颊上印了一个女儿孝爱的吻，依言去了。
-
-## Volume II / 第 II 卷
 
 ## III Unexpected Misfortunes / III 飞来的横祸
 
@@ -1770,6 +1838,8 @@ Charlotte caught the word pity. “And am I already fallen so low?” said she. 
 ===Chinese===
 
 夏洛特听到了“怜惜”这个词。“我已经跌得这么低了么？”她说。一声叹息逸出，一滴泪就要夺眶而出，恰好蒙特维尔来了，她按下了涌起的激动。小姐随上校和他的女儿去了另一间屋子。夏洛特同蒙特维尔和贝尔库尔留了下来。第二天早晨，上校履行了诺言，拉吕如愿以偿地做了克雷顿夫人（Mrs. Crayton），为自己的好运扬扬得意，竟敢用轻蔑的眼光看那不幸而罪愆远轻于她的夏洛特。
+
+## Volume II / 第 II 卷
 
 ## XVIII Reflections / XVIII 感怀
 
@@ -3475,73 +3545,3 @@ Lieutenant Colonel Grice Blakeney, of the British army, who died about 1785, as 
 在《露西·坦普尔》中，布莱克尼上校之死说是发生在露西十岁的时候。上文所说的“特别的公务”，罗森夫人心中所想的，或许是他遗嘱的清结——露西由此继承了 20,000 镑财产。
 
 英军中那位约死于 1785 年的格里斯·布莱克尼中校（Lieutenant Colonel Grice Blakeney），如前言所述，已被认定为《夏洛特·坦普尔》和《露西·坦普尔》中布莱克尼的原型。他属于一个久居诺福克的古老英格兰家族，在那里拥有相当的地产，但在伊丽莎白女王治下迁往爱尔兰。在戈尔韦，他们至今仍有宅邸，名为布莱克尼城堡。布莱克尼上校与爱尔兰这一家族的直系关联，见于伯克的《地主绅士谱》。他在那里被描述为一名“死后未婚”的军官。↩︎
-
-## Epigraph / 题词
-
-===Original===
-
-“She was her parents’ only joy:
-					
-
-					They had but one﻿—one darling child.”
-
-> *Romeo and Juliet*
-
-“Her form was faultless and her mind
-					
-
-===Chinese===
-
-“她是父母惟一的欢欣：
-
-他们只有一个孩子——一个心肝宝贝。”
-
-> *《罗密欧与朱丽叶》（Romeo and Juliet）*
-
-“她的身姿无瑕，她的心
-
-===Original===
-
-					Untainted yet by art,
-					
-
-					Was noble, just, humane, and kind,
-					
-
-					And virtue warm’d her heart.
-
-But, ah! the cruel spoiler came﻿—”1
-
-
-===Chinese===
-
-还不曾沾染机心，
-
-高贵、正直、仁厚而善良，
-
-美德暖着她的心。
-
-可是，唉！残忍的蹂躏者来了——”[1]
-
-## The Author’s Preface / 作者序
-
-===Original===
-
-For the perusal of the young and thoughtless of the fair sex, this Tale of Truth is designed; and I could wish my fair readers to consider it as not merely the effusion of Fancy, but as a reality. The circumstances on which I have founded this novel were related to me some little time since by an old lady who had personally known Charlotte, though she concealed the real names of the characters, and likewise the place where the unfortunate scenes were acted: yet, as it was impossible to offer a relation to the public in such an imperfect state, I have thrown over the whole a slight veil of fiction, and substituted names and places according to my own fancy. The principal characters in this little tale are now consigned to the silent tomb: it can therefore hurt the feelings of no one, and may, I flatter myself, be of service to some who are so unfortunate as to have neither friends to advise or understanding to direct them through the various and unexpected evils that attend a young and unprotected woman in her first entrance into life.
-
-While the tear of compassion still trembled in my eye for the fate of the unhappy Charlotte, I may have children of my own, said I, to whom this recital may be of use, and if to your own children, said Benevolence, why not to the many daughters of Misfortune who, deprived of natural friends or spoilt by a mistaken education, are thrown on an unfeeling world without the least power to defend themselves from the snares, not only of the other sex, but from the more dangerous arts of the profligate of their own?
-
-Sensible as I am that a novel writer, at a time when such a variety of works are ushered into the world under that name, stands but a poor chance for fame in the annals of literature, but conscious that I wrote with a mind anxious for the happiness of that sex whose morals and conduct have so powerful an influence on mankind in general; and convinced that I have not wrote a line that conveys a wrong idea to the head, or a corrupt wish to the heart, I shall rest satisfied in the purity of my own intentions, and if I merit not applause, I feel that I dread not censure.
-
-If the following tale should save one hapless fair one from the errors which ruined poor Charlotte, or rescue from impending misery the heart of one anxious parent, I shall feel a much higher gratification in reflecting on this trifling performance than could possibly result from the applause which might attend the most elegant, finished piece of literature whose tendency might deprave the heart or mislead the understanding.
-
-
-===Chinese===
-
-这篇真实的故事，是为女性中年少而少思虑的人写的；我愿我可爱的读者们不把它仅仅看作想象的产物，而看作一件真事。我这部小说所本的情节，是不久前一位老夫人向我讲述的，她亲识夏洛特其人，只是隐去了人物的真实姓名，也隐去了那不幸的各幕上演的地点：然而，以那样不完备的面貌把一段叙述公之于世是不可能的，我便给全篇罩上一层薄薄的小说之纱，并按自己的意思替换了姓名和地点。这个小故事里的主要人物如今都已归于寂静的坟墓：它因此不可能伤任何人的感情，而且，恕我自诩，或许还能对一些人有好处——她们不幸既没有朋友指教，也没有见识引导，去应付一个年轻而无保护的女子初入人生时随之而来的种种不虞之祸。
-
-我眼中还悬着为不幸的夏洛特的命运而颤动的同情之泪，我对自己说，我自己或许也会有儿女，这段叙述于他们或有用处；“若于你自己的儿女有用，”“仁善”说，“为什么不可以用于许许多多‘不幸’的女儿们呢？——她们或被夺去了天生的亲友，或被错误的教育惯坏，被抛到一个冷酷的世上，毫无自卫之力，既要防异性的圈套，更要防她们同性中放荡之徒那更危险的手段。”
-
-我深知，在这样一个以小说之名问世的著作纷然杂陈的时代，一个写小说的人在文学编年史里博得名声的机会微乎其微；但我也自知，我写作时一心挂念的是那个其道德与品行对全人类影响至巨的性别的幸福；并且我确信，我没有写过一行字，会把错误的观念传给头脑，或把腐化的愿望传给心灵；那么，我便满足于自己意图的纯洁；倘若我不配掌声，我自觉也不惧非难。
-
-倘若下面这个故事能使一个不幸的姑娘免于葬送可怜的夏洛特的那些过错，或把一位忧心父母的心从临头的苦难中解救出来，那么回望这篇微末之作时我所感到的快慰，将远非伴随最典雅完美的文学作品而来的掌声所能比拟——倘若那作品的倾向会败坏人心、误导理解的话。

@@ -1,3 +1,19 @@
+===Original===
+
+For
+
+C. B.
+
+who listened to it
+
+===Chinese===
+
+献给
+
+C. B.
+
+她听了这个故事
+
 ## Part / 部
 ===Original===
 
@@ -22579,19 +22595,3 @@ When you looked at a child, Jane reflected solemnly, you could never believe tha
 人生是一个才开的玩笑——”
 
 望着一个孩子的时候，简郑重地想，你怎么也不会相信，他长大后会叫你失望。
-
-===Original===
-
-For
-
-C. B.
-
-who listened to it
-
-===Chinese===
-
-献给
-
-C. B.
-
-她听了这个故事

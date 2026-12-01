@@ -13,14 +13,6 @@
 
 ### The Author’s Apology for “Great Catherine” /
 
-### The Author’s Apology for “Great Catherine” /
-
-### The Author’s Apology for “Great Catherine” /
-
-### The Author’s Apology for “Great Catherine” /
-
-### The Author’s Apology for “Great Catherine” /
-
 ### The Author’s Apology for “Great Catherine” / 
 ===Original===
 
@@ -90,12 +82,6 @@ It is not the whole truth that if we take care of the actors the plays will take
 
 ### Dramatis Personae /
 
-### Dramatis Personae /
-
-### Dramatis Personae /
-
-### Dramatis Personae /
-
 ### Dramatis Personae / 
 ===Original===
 
@@ -122,12 +108,6 @@ It is not the whole truth that if we take care of the actors the plays will take
 - 卫兵与廷臣
 
 ### The First Scene / 第一场
-
-### The First Scene /
-
-### The First Scene /
-
-### The First Scene /
 
 ### The First Scene /
 
@@ -842,10 +822,6 @@ Come, baby, come.
 
 ### The Second Scene /
 
-### The Second Scene /
-
-### The Second Scene /
-
 ### The Second Scene / 
 ===Original===
 
@@ -1270,8 +1246,6 @@ Yah! *He flings her on the bed and dashes after **Naryshkin**.*
 
 ### The Third Scene /
 
-### The Third Scene /
-
 ### The Third Scene / 
 ===Original===
 
@@ -1521,8 +1495,6 @@ The Sergeant
 *（大喜。）*我为您赞美上天，小妈妈。走吧。*（他领路出去。）*是魔鬼的引诱，叫您那位年轻人撞坏了我的脏腑、夺走了我的气。咱们彼此的错处，都得宽恕才是。
 
 ### The Fourth Scene / 第四场
-
-### The Fourth Scene /
 
 ### The Fourth Scene /
 

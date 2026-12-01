@@ -1,11 +1,3 @@
-## Dedication / 献词
-
-===Original===
-To Borys & Christina
-
-===Chinese===
-献给鲍里斯与克里斯蒂娜
-
 ## Epigraph / 题词
 
 ===Original===
@@ -17,6 +9,14 @@ To Borys & Christina
 > “萨达纳帕勒斯（Sardanapalus）一日之间筑起七座城。
 
  让我们吃喝安睡吧，因为明天我们就要死去。”
+
+## Dedication / 献词
+
+===Original===
+To Borys & Christina
+
+===Chinese===
+献给鲍里斯与克里斯蒂娜
 
 ## I / 第一章
 

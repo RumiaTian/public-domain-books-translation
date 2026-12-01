@@ -1,397 +1,3 @@
-## Flush of Gold / 金霞
-
-===Original===
-
-Lon McFane was a bit grumpy, what of losing his tobacco pouch, or else he might have told me, before we got to it, something about the cabin at Surprise Lake. All day, turn and turn about, we had spelled each other at going to the fore and breaking trail for the dogs. It was heavy snowshoe work, and did not tend to make a man voluble, yet Lon McFane might have found breath enough at noon, when we stopped to boil coffee, with which to tell me. But he didn’t. Surprise Lake?﻿—it was Surprise Cabin to me. I had never heard of it before. I confess I was a bit tired. I had been looking for Lon to stop and make camp any time for an hour; but I had too much pride to suggest making camp or to ask him his intentions; and yet he was my man, lured at a handsome wage to mush my dogs for me and to obey my commands. I guess I was a bit grumpy myself. He said nothing, and I was resolved to ask nothing, even if we tramped on all night.
-
-We came upon the cabin abruptly. For a week of trail we had met no one, and, in my mind, there had been little likelihood of meeting anyone for a week to come. And yet there it was, right before my eyes, a cabin, with a dim light in the window and smoke curling up from the chimney.
-
-“Why didn’t you tell me﻿—” I began, but was interrupted by Lon, who muttered﻿—
-
-===Chinese===
-
-朗·麦克法恩（Lon McFane）有点儿闷闷不乐，都为着丢了烟叶袋；要不然，还没到那儿之前，他本可以把惊奇湖（Surprise Lake）边那座小屋的事跟我讲上几句。一整天，我们俩轮着倒换，一个到前头去，替狗队蹚道。踩雪鞋干这活儿很吃重，本也不容易叫人多话；可晌午停下来煮咖啡的当儿，朗·麦克法恩总还是匀得出气儿来告诉我的。他没有。惊奇湖？——在我这儿，那是「惊奇小屋」。我先前从没听说过它。我承认我有点儿乏了。足足一个钟头了，我一直巴望着朗随时停下扎营；可我自尊心太重，既不肯提议扎营，也不肯问他作何打算；要知道，他是我的雇工，是我用一份体面工钱引了来、替我赶狗橇听我号令的人。我估摸着我自己也有点儿闷。他一声不吭，我也打定了主意一声不问，哪怕就这么走到天亮。
-
-我们是冷不丁撞上那座小屋的。在道上走了一个星期，我们没碰见一个人，照我想，往后再走一个星期，撞见谁的可能也微乎其微。可它偏偏就在那儿，就在我眼前——一座小屋，窗口透着一线昏光，烟囱里升起袅袅的烟。
-
-“你怎么不告诉我——”我开了口，却被朗打断，他咕哝道——
-
-===Original===
-
-“Surprise Lake﻿—it lies up a small feeder half a mile on. It’s only a pond.”
-
-“Yes, but the cabin﻿—who lives in it?”
-
-“A woman,” was the answer, and the next moment Lon had rapped on the door, and a woman’s voice bade him enter.
-
-“Have you seen Dave recently?” she asked.
-
-“Nope,” Lon answered carelessly. “I’ve been in the other direction, down Circle City way. Dave’s up Dawson way, ain’t he?”
-
-The woman nodded, and Lon fell to unharnessing the dogs, while I unlashed the sled and carried the camp outfit into the cabin. The cabin was a large, one-room affair, and the woman was evidently alone in it. She pointed to the stove, where water was already boiling, and Lon set about the preparation of supper, while I opened the fish-bag and fed the dogs. I looked for Lon to introduce us, and was vexed that he did not, for they were evidently old friends.
-
-===Chinese===
-
-“惊奇湖——再往前半英里，上一条小支流就到。不过是个水塘。”
-
-“不错，可这小屋——谁住在里头？”
-
-“一个女人。”这就是回答。跟着朗便敲了门，一个女人的声音请他进去。
-
-“你近来见过戴夫吗？”她问。
-
-“没，”朗随口应道，“我这一阵在另一头跑，下瑟克尔城（Circle City）那边去了。戴夫在道森（Dawson）那头，不是么？”
-
-那女人点点头，朗动手卸狗，我解开雪橇，把营地里的一应物件搬进小屋。小屋挺大，通间一座，屋里显然只有她一个人。她指了指炉子，水已经在炉上滚开，朗便张罗晚饭，我解开鱼袋喂狗。我等着朗给我们引见，他偏不，这叫我很恼火，因为他们俩分明是老相识。
-
-===Original===
-
-“You are Lon McFane, aren’t you?” I heard her ask him. “Why, I remember you now. The last time I saw you it was on a steamboat, wasn’t it? I remember﻿ ﻿…”
-
-Her speech seemed suddenly to be frozen by the spectacle of dread which, I knew, from the tenor I saw mounting in her eyes, must be on her inner vision. To my astonishment, Lon was affected by her words and manner. His face showed desperate, for all his voice sounded hearty and genial, as he said﻿—
-
-“The last time we met was at Dawson, Queen’s Jubilee, or Birthday, or something﻿—don’t you remember?﻿—the canoe races in the river, and the obstacle races down the main street?”
-
-The terror faded out of her eyes and her whole body relaxed. “Oh, yes, I do remember,” she said. “And you won one of the canoe races.”
-
-“How’s Dave been makin’ it lately? Strikin’ it as rich as ever, I suppose?” Lon asked, with apparent irrelevance.
-
-===Chinese===
-
-“你是朗·麦克法恩，对不对？”我听见她问他，“哟，我这会儿想起来了。上一回见你，是在一条汽船上，是不是？我记得……”
-
-她的话像是忽然冻住了，被一种可怖的景象慑住——从她眼里升起的那股神色看，我知道，那景象必定正映在她内心的视界里。叫我吃惊的是，朗竟叫她的言语和神态慑住了。他脸上透出一副豁出去的样子，尽管嗓音听来还是那么热络、那么和气。他说——
-
-“上一回咱们见面是在道森，女王禧年，还是寿辰，反正是个什么庆典——你不记得了？——河上的独木舟赛，还有大街上的障碍赛？”
-
-她眼里的惊怖褪了下去，整个身子也松弛下来。“哦，对，我记得，”她说，“你还赢了一场独木舟赛。”
-
-“戴夫近来干得怎么样？照旧发大财吧，我猜？”朗问道，问得没头没脑。
-
-===Original===
-
-She smiled and nodded, and then, noticing that I had unlashed the bed roll, she indicated the end of the cabin where I might spread it. Her own bunk, I noticed, was made up at the opposite end.
-
-“I thought it was Dave coming when I heard your dogs,” she said.
-
-After that she said nothing, contenting herself with watching Lon’s cooking operations, and listening the while as for the sound of dogs along the trail. I lay back on the blankets and smoked and watched. Here was mystery; I could make that much out, but no more could I make out. Why in the deuce hadn’t Lon given me the tip before we arrived? I looked at her face, unnoticed by her, and the longer I looked the harder it was to take my eyes away. It was a wonderfully beautiful face, unearthly, I may say, with a light in it or an expression or something “that was never on land or sea.” Fear and terror had completely vanished, and it was a placidly beautiful face﻿—if by “placid” one can characterize that intangible and occult something that I cannot say was a radiance or a light any more than I can say it was an expression.
-
-Abruptly, as if for the first time, she became aware of my presence.
-
-“Have you seen Dave recently?” she asked me. It was on the tip of my tongue to say “Dave who?” when Lon coughed in the smoke that arose from the sizzling bacon. The bacon might have caused that cough, but I took it as a hint and left my question unasked. “No, I haven’t,” I answered. “I’m new in this part of the country﻿—”
-
-===Chinese===
-
-她含笑点头，随后看见我已经解开铺盖卷，便指了指小屋那一头，示意我不妨在那儿铺开。我注意到，她自己的铺位搭在对面那一头。
-
-“听见你们的狗响，我还当是戴夫回来了。”她说。
-
-此后她就再没言语，只看着朗做饭，一面侧耳听道上有没有狗队的动静。我仰在毯子上，抽烟，看着。这里有蹊跷；这一点我瞧得出来，再多的就瞧不出来了。朗到底犯了什么邪，不在我们到达之前给我透个信儿？我打量她的脸——她没有察觉——而且越看越挪不开眼。那是一张美得出奇的脸，简直可以说不似人间，脸上有一点光，一种神采，还是别的什么“陆上海上都不曾有过”的东西。恐惧和惊怖已经褪得干干净净，那是一张安详而美丽的脸——倘若“安详”二字当真描得出那种说不清道不明的、幽微玄妙的什么：我说不清那是一种辉还是一种光，正像我说不清那是一种神情。
-
-冷不防，她像是头一回觉出我在场。
-
-“你近来见过戴夫吗？”她问我。我话到舌尖，正要问“哪个戴夫？”朗叫煎咸肉滋滋冒起的油烟呛得咳了一声。那咳嗽也许真是咸肉呛出来的，可我把它当作了提点，把话咽了回去。“没，没见过，”我答道，“我是这一带的新客——”
-
-===Original===
-
-“But you don’t mean to say,” she interrupted, “that you’ve never heard of Dave﻿—of Big Dave Walsh?”
-
-“You see,” I apologised, “I’m new in the country. I’ve put in most of my time in the Lower Country, down Nome way.”
-
-“Tell him about Dave,” she said to Lon.
-
-Lon seemed put out, but he began in that hearty, genial manner that I had noticed before. It seemed a shade too hearty and genial, and it irritated me.
-
-“Oh, Dave is a fine man,” he said. “He’s a man, every inch of him, and he stands six feet four in his socks. His word is as good as his bond. The man lies who ever says Dave told a lie, and that man will have to fight with me, too, as well﻿—if there’s anything left of him when Dave gets done with him. For Dave is a fighter. Oh, yes, he’s a scrapper from way back. He got a grizzly with a ’38 popgun. He got clawed some, but he knew what he was doin’. He went into the cave on purpose to get that grizzly. ’Fraid of nothing. Free an’ easy with his money, or his last shirt an’ match when out of money. Why, he drained Surprise Lake here in three weeks an’ took out ninety thousand, didn’t he?” She flushed and nodded her head proudly. Through his recital she had followed every word with keenest interest. “An’ I must say,” Lon went on, “that I was disappointed sore on not meeting Dave here tonight.”
-
-===Chinese===
-
-“你该不会是说，”她打断我，“你从来没听说过戴夫——大戴夫·沃尔什（Big Dave Walsh）？”
-
-“您瞧，”我赔着不是，“我是这地界的新客。我多半时候都在南边低地，诺姆（Nome）那一带跑。”
-
-“给他讲讲戴夫。”她对朗说。
-
-朗像是有点儿不情愿，可他还是开了口，用的正是我先前留意到的那副热络和气的腔调。那腔调热络和气得过了头，叫我不痛快。
-
-“哦，戴夫是个好汉子，”他说，“他是条汉子，一英寸都是，不穿鞋量也有六英尺四。他一句话顶得一纸契约。谁要说戴夫撒过谎，谁自己就是在撒谎；等戴夫收拾完他——要是他还剩下什么的话——他还得再过我这关。因为戴夫能打。哦，可不，他是打老了仗的狠角色。他用一支三八口径（’38）的小炮儿撂倒过一头灰熊。他叫熊爪子抓了几处，可他心里明镜似的。他是特为钻进洞里去会那头灰熊的。什么都不怵。手头有钱，花起来敞亮；钱没了，最后一件衬衫、最后一根火柴也随手给人。嗬，他不就把这儿的惊奇湖三个礼拜抽干了，捞出九万块么？”她脸上泛起红晕，骄傲地点了点头。他讲述的当儿，她一字一句都听得津津有味。“还有一条，”朗接着说，“今儿晚上没在这儿撞上戴夫，我心里真是失望透了。”
-
-===Original===
-
-Lon served supper at one end of the table of whipsawed spruce, and we fell to eating. A howling of the dogs took the woman to the door. She opened it an inch and listened.
-
-“Where is Dave Walsh?” I asked, in an undertone.
-
-“Dead,” Lon answered. “In hell, maybe. I don’t know. Shut up.”
-
-“But you just said that you expected to meet him here tonight,” I challenged.
-
-“Oh, shut up, can’t you,” was Lon’s reply, in the same cautious undertone.
-
-===Chinese===
-
-朗在锯解云杉板拼成的桌子一头端上晚饭，我们便吃了起来。狗群一阵嗥叫，把那女人引到门口。她把门开了一道缝，听了听。
-
-“戴夫·沃尔什到底在哪儿？”我压着嗓子问。
-
-“死了，”朗答道，“兴许在地狱。我不知道。闭嘴。”
-
-“可你方才还说，指望今儿晚上在这儿碰上他呢。”我质问。
-
-“哦，你能不能闭嘴。”朗答道，还是那种小心翼翼的低声。
-
-===Original===
-
-The woman had closed the door and was returning, and I sat and meditated upon the fact that this man who told me to shut up received from me a salary of two hundred and fifty dollars a month and his board.
-
-Lon washed the dishes, while I smoked and watched the woman. She seemed more beautiful than ever﻿—strangely and weirdly beautiful, it is true. After looking at her steadfastly for five minutes, I was compelled to come back to the real world and to glance at Lon McFane. This enabled me to know, without discussion, that the woman, too, was real. At first I had taken her for the wife of Dave Walsh; but if Dave Walsh were dead, as Lon had said, then she could be only his widow.
-
-It was early to bed, for we faced a long day on the morrow; and as Lon crawled in beside me under the blankets, I ventured a question.
-
-“That woman’s crazy, isn’t she?”
-
-===Chinese===
-
-那女人已经关上门往回走，我坐在那儿琢磨一件事：这个叫我闭嘴的人，每月从我这儿领二百五十块钱薪水，还管吃住。
-
-朗洗了碗，我抽着烟，打量那女人。她似乎比先前更美了——美得离奇，美得诡异，真的。对着她怔怔看了五分钟之后，我不得不把自己拽回现实世界，去瞟一眼朗·麦克法恩。这一瞟，让我不用讨论便明白：这女人也是真的。起初我当她是大戴夫·沃尔什的妻子；可倘若大戴夫·沃尔什死了，像朗说的那样，那她就只能是他家的遗孀了。
-
-我们早早上了床，因为第二天等着的是漫长的一天；朗钻进毯子挨着我躺下时，我壮着胆子问了一句。
-
-“那女人疯了，是不是？”
-
-===Original===
-
-“Crazy as a loon,” he answered.
-
-And before I could formulate my next question, Lon McFane, I swear, was off to sleep. He always went to sleep that way﻿—just crawled into the blankets, closed his eyes, and was off, a demure little heavy breathing rising on the air. Lon never snored.
-
-And in the morning it was quick breakfast, feed the dogs, load the sled, and hit the trail. We said goodbye as we pulled out, and the woman stood in the doorway and watched us off. I carried the vision of her unearthly beauty away with me, just under my eyelids, and all I had to do, any time, was to close them and see her again. The way was unbroken, Surprise Lake being far off the travelled trails, and Lon and I took turn about at beating down the feathery snow with our big, webbed shoes so that the dogs could travel. “But you said you expected to meet Dave Walsh at the cabin,” trembled on the tip of my tongue a score of times. I did not utter it. I could wait until we knocked off in the middle of the day. And when the middle of the day came, we went right on, for, as Lon explained, there was a camp of moose hunters at the forks of the Teelee, and we could make there by dark. But we didn’t make there by dark, for Bright, the lead-dog, broke his shoulder-blade, and we lost an hour over him before we shot him. Then, crossing a timber jam on the frozen bed of the Teelee, the sled suffered a wrenching capsize, and it was a case of make camp and repair the runner. I cooked supper and fed the dogs while Lon made the repairs, and together we got in the night’s supply of ice and firewood. Then we sat on our blankets, our moccasins steaming on upended sticks before the fire, and had our evening smoke.
-
-“You didn’t know her?” Lon queried suddenly. I shook my head.
-
-===Chinese===
-
-“疯得像只潜鸟。”他答道。
-
-还没等我把下一个问题理出头绪，朗·麦克法恩，我可以起誓，已经睡着了。他入睡向来是这个样子——钻进毯子，眼一闭，人就过去了，一阵斯文的、沉甸甸的呼吸声在空气里微微起伏。朗从不打呼噜。
-
-第二天一早，是匆匆的早饭，喂狗，装橇，上路。拔营道别的时候，那女人站在门口，望着我们离去。她那不似人间的美，我带走了一份，就收在眼皮底下，什么时候想看，只消一合眼，就能再见着她。一路雪地无痕，惊奇湖远在人们常走的道之外，我和朗轮着在前头，用我们的大网雪鞋把羽绒似的积雪踩塌，好让狗队过得去。“可你说过，你指望在小屋里碰见戴夫·沃尔什。”这句话在我舌尖上颤了二十回，我没有说出口。我可以等到晌午歇伙再说。可晌午到了，我们照旧赶路，因为照朗的说法，蒂利（Teelee）河汊口那儿有一营猎驼鹿的人，天黑前我们赶得到。可天黑前我们没赶到，因为领头狗布赖特（Bright）折了肩胛骨，我们在它身上耗了一个钟头，才把它打死。随后，在蒂利河冻实的河床上跨一道壅木时，雪橇狠狠翻了个身，橇板拧伤了，只好扎营修橇。朗修橇，我做晚饭、喂狗，我们又一起弄来过夜的冰和柴火。然后我们坐在毯子上，鹿皮鞋冒着热气，架在火前插起的枝条上，抽起了晚烟。
-
-“你不认得她？”朗冷不丁问了一句。我摇摇头。
-
-===Original===
-
-“You noticed the colour of her hair and eyes and her complexion, well, that’s where she got her name﻿—she was like the first warm glow of a golden sunrise. She was called Flush of Gold. Ever heard of her?”
-
-Somewhere I had a confused and misty remembrance of having heard the name, yet it meant nothing to me. “Flush of Gold,” I repeated; “sounds like the name of a dance-house girl.” Lon shook his head. “No, she was a good woman, at least in that sense, though she sinned greatly just the same.”
-
-“But why do you speak always of her in the past tense, as though she were dead?”
-
-“Because of the darkness on her soul that is the same as the darkness of death. The Flush of Gold that I knew, that Dawson knew, and that Forty Mile knew before that, is dead. That dumb, lunatic creature we saw last night was not Flush of Gold.”
-
-===Chinese===
-
-“你留意她的头发和眼睛的颜色、还有那脸色了吧——喏，她这名字就是这么来的：她就像金色日出最初那一抹暖光。人家叫她金霞（Flush of Gold）。听说过她么？”
-
-我在哪儿存着一段模模糊糊、雾一样的记忆，好像听过这个名字，可它对我不意味着什么。“金霞，”我重复道，“听着像舞厅姑娘的名字。”朗摇摇头。“不，她是个正经女人，至少在那层意义上是，虽说她照样也造了大孽。”
-
-“可你干吗总用过去时说她，倒像她已经死了似的？”
-
-“因为她灵魂上的那片黑暗，和死亡的黑暗是一回事。我认得的那位金霞，道森认得的那位，还有更早四十英里（Forty Mile）认得的那位，已经死了。昨儿夜里我们见的那个痴哑疯癫的活物，不是金霞。”
-
-===Original===
-
-“And Dave?” I queried.
-
-“He built that cabin,” Lon answered. “He built it for her﻿ ﻿… and for himself. He is dead. She is waiting for him there. She half believes he is not dead. But who can know the whim of a crazed mind? Maybe she wholly believes he is not dead. At any rate, she waits for him there in the cabin he built. Who would rouse the dead? Then who would rouse the living that are dead? Not I, and that is why I let on to expect to meet Dave Walsh there last night. I’ll bet a stack that I’d a been more surprised than she if I *had* met him there last night.”
-
-“I do not understand,” I said. “Begin at the beginning, as a white man should, and tell me the whole tale.”
-
-And Lon began. “Victor Chauvet was an old Frenchman﻿—born in the south of France. He came to California in the days of gold. He was a pioneer. He found no gold, but, instead, became a maker of bottled sunshine﻿—in short, a grape-grower and winemaker. Also, he followed gold excitements. That is what brought him to Alaska in the early days, and over the Chilcoot and down the Yukon long before the Carmack strike. The old town site of Ten Mile was Chauvet’s. He carried the first mail into Arctic City. He staked those coal-mines on the Porcupine a dozen years ago. He grubstaked Loftus into the Nippennuck Country. Now it happened that Victor Chauvet was a good Catholic, loving two things in this world, wine and woman. Wine of all kinds he loved, but of woman, only one, and she was the mother of Marie Chauvet.”
-
-===Chinese===
-
-“那戴夫呢？”我问。
-
-“那座小屋就是他盖的，”朗答道，“他为她盖的……也为他自己。他死了。她就在那儿等他。她有点儿不信他死了。可谁摸得透一颗疯掉的心里的古怪念头？说不定她全然不信他死了。不管怎样，她就在他盖的小屋里等他。谁肯去惊动死人？那么，谁又肯去惊动那些活着的死人？我不肯，这就是为什么昨儿晚上我装出指望在那儿碰见戴夫·沃尔什的样子。我敢押上一摞钱：昨儿夜里要是真让我在那儿撞见了他，吃惊得更厉害的准是我，不是她。”
-
-“我不明白，”我说，“像个白人该有的样子，从头讲起，把整个故事讲给我听。”
-
-于是朗开讲了。“维克托·肖韦（Victor Chauvet）是个老法国人——生在法国南部。淘金热的年月，他来到加利福尼亚。他是个开荒的先驱。金子他没找着，反倒成了个酿制瓶装阳光的人——说白了，种葡萄、酿酒的。另外，哪儿兴起淘金热，他也往哪儿追。就是这把他早年带到了阿拉斯加，翻过奇尔库特山口（Chilcoot Pass），顺育空河（Yukon）而下，比卡马克（Carmack）的那次发现早得多。十英里（Ten Mile）的老镇址就是肖韦的。头一批捎进北极城（Arctic City）的邮件是他带的。波丘派恩河（Porcupine）上那些煤矿，是他十二年前立的标。他出钱出粮，把洛夫特斯（Loftus）供进了尼佩纳克（Nippennuck）地界探矿。且说这位维克托·肖韦是个虔诚的天主教徒，在这世上爱两样东西：酒，和女人。什么样的酒他都爱；女人，只爱过一个，而她就是玛丽·肖韦（Marie Chauvet）的母亲。”
-
-===Original===
-
-Here I groaned aloud, having meditated beyond self-control over the fact that I paid this man two hundred and fifty dollars a month.
-
-“What’s the matter now?” he demanded.
-
-“Matter?” I complained. “I thought you were telling the story of Flush of Gold. I don’t want a biography of your old French wine-bibber.”
-
-Lon calmly lighted his pipe, took one good puff, then put the pipe aside. “And you asked me to begin at the beginning,” he said.
-
-“Yes,” said I; “the beginning.”
-
-===Chinese===
-
-听到这儿我出声哼了起来——一想到我每月付给这个人二百五十块钱，我琢磨得没了忍性。
-
-“这会儿又怎么了？”他问。
-
-“怎么？”我抱怨道，“我当你讲的是金霞的故事呢。你那位老法国酒鬼的传记，我可不要听。”
-
-朗不动声色地点上烟斗，美美地吸了一口，把烟斗搁到一边。“是你自己叫我从头讲起的。”他说。
-
-“是啊，”我说，“从头讲。”
-
-===Original===
-
-“And the beginning of Flush of Gold is the old French wine-bibber, for he was the father of Marie Chauvet, and Marie Chauvet was the Flush of Gold. What more do you want? Victor Chauvet never had much luck to speak of. He managed to live, and to get along, and to take good care of Marie, who resembled the one woman he had loved. He took very good care of her. Flush of Gold was the pet name he gave her. Flush of Gold Creek was named after her﻿—Flush of Gold town site, too. The old man was great on town sites, only he never landed them.
-
-“Now, honestly,” Lon said, with one of his lightning changes, “you’ve seen her, what do you think of her﻿—of her looks, I mean? How does she strike your beauty sense?”
-
-“She is remarkably beautiful,” I said. “I never saw anything like her in my life. In spite of the fact, last night, that I guessed she was mad, I could not keep my eyes off of her. It wasn’t curiosity. It was wonder, sheer wonder, she was so strangely beautiful.”
-
-===Chinese===
-
-“而金霞的头一页，就是这个老法国酒鬼，因为他是玛丽·肖韦的父亲，而玛丽·肖韦就是金霞。你还要怎么样？维克托·肖韦一辈子没发过什么说得上的财。他好歹活得下去，日子过得下去，还把玛丽照看得很好，因为她像他爱过的那个女人。他把她照看得好极了。‘金霞’就是他给她起的昵称。金霞溪（Flush of Gold Creek）就是照她的名字起的——金霞镇址也是。老头子在镇址这一门上最来劲，只可惜一处也没落成。”
-
-“喏，说句实话，”朗说，话锋又是他那种闪电式的转换，“你见过她了，你觉得她怎么样——我是说她的模样？她的美，给了你个什么印象？”
-
-“她美得出奇，”我说，“我这辈子没见过她那样的。昨儿晚上，尽管我猜出她疯了，眼睛还是离不开她。那不是好奇。那是惊叹，纯粹的惊叹，她美得那么古怪。”
-
-===Original===
-
-“She was more strangely beautiful before the darkness fell upon her,” Lon said softly. “She was truly the Flush of Gold. She turned all men’s hearts﻿ ﻿… and heads. She recalls, with an effort, that I once won a canoe race at Dawson﻿—I, who once loved her, and was told by her of her love for me. It was her beauty that made all men love her. She’d ’a’ got the apple from Paris, on application, and there wouldn’t have been any Trojan War, and to top it off she’d have thrown Paris down. And now she lives in darkness, and she who was always fickle, for the first time is constant﻿—and constant to a shade, to a dead man she does not realize is dead.
-
-“And this is the way it was. You remember what I said last night of Dave Walsh﻿—Big Dave Walsh? He was all that I said, and more, many times more. He came into this country in the late eighties﻿—that’s a pioneer for you. He was twenty years old then. He was a young bull. When he was twenty-five he could lift clear of the ground thirteen fifty-pound sacks of flour. At first, each fall of the year, famine drove him out. It was a lone land in those days. No river steamboats, no grub, nothing but salmon bellies and rabbit tracks. But after famine chased him out three years, he said he’d had enough of being chased; and the next year he stayed. He lived on straight meat when he was lucky enough to get it; he ate eleven dogs that winter; but he stayed. And the next winter he stayed, and the next. He never did leave the country again. He was a bull, a great bull. He could kill the strongest man in the country with hard work. He could outpack a Chilcat Indian, he could outpaddle a Stick, and he could travel all day with wet feet when the thermometer registered fifty below zero, and that’s going some, I tell you, for vitality. You’d freeze your feet at twenty-five below if you wet them and tried to keep on.
-
-“Dave Walsh was a bull for strength. And yet he was soft and easy-natured. Anybody could do him, the latest shorthorn in camp could lie his last dollar out of him. ‘But it doesn’t worry me,’ he had a way of laughing off his softness; ‘it doesn’t keep me awake nights.’ Now don’t get the idea that he had no backbone. You remember about the bear he went after with the popgun. When it came to fighting Dave was the blamedest ever. He was the limit, if by that I may describe his unlimitedness when he got into action, he was easy and kind with the weak, but the strong had to give trail when he went by. And he was a man that men liked, which is the finest word of all, a man’s man.
-
-===Chinese===
-
-“在那片黑暗落到她身上之前，她还要更古怪地美，”朗轻轻地说，“她才是真真正正的金霞。她叫天下所有男人的心都乱过……还有脑袋。她费了好大劲，才记起我当年在道森赢过一场独木舟赛——我，一个爱过她的人，一个听她亲口诉说过她对我的爱的人。是她的美叫所有男人爱她。她只要递个申请，帕里斯就会把金苹果奉上门来，特洛伊战争也就打不起来；这还没完，她还会把帕里斯掀翻在地。而如今她活在黑暗里；她，那个从来三心二意的人，头一回恒一了——守得毫厘不爽，守着一个她并不知道已经死了的死人。”
-
-“事情是这样的。昨儿晚上我说大戴夫·沃尔什的那些话，你记得吧？我说的他都当得起，还不止，多许多倍。他八十年代末进的这片地界——这才叫先驱。那年他二十岁，是头年轻的公牛。到二十五岁，他能把十三袋五十磅装的面粉整个提离地面。起初，每年一入秋，饥荒都把他撵出去。那些年月，这是块孤地。没有河上汽船，没有口粮，只有鲑鱼肚和兔子脚印。可叫饥荒撵了三年之后，他说受够了被撵；第二年他留下了。运气好弄得到肉，他就光吃肉；那年冬天他吃了十一条狗；可他留下了。第二年冬天他又留下，再一年又留下。他从此再没离开过这片地界。他是头公牛，一头了不起的公牛。他能用重活儿把地界里最强壮的汉子活活累死。论背货他能背过奇尔卡特（Chilcat）印第安人，论划桨他能划过斯蒂克（Stick）人，湿着脚他还能一整天走零下五十度的路——论生命力，我告诉你，这可真不含糊。你自己要是湿了脚还想接着赶，零下二十五度就把脚冻掉了。”
-
-“论力气，戴夫·沃尔什是头公牛。可他又软和又好性儿。谁都糊弄得动他，营里最新来的生瓜蛋子也能把最后一块钱从他嘴里骗走。‘不过我不犯愁，’他有一套，笑呵呵地就把自己的软和打发过去，‘也不至于叫我夜里睡不着。’你可别就此当他没脊梁骨。你记得他拿小炮儿去会熊的事吧。真到动手，戴夫是天底下顶了格的。他就是极限——倘若用这个词能说出他一动起手来那没有极限的劲儿。对弱者他温厚和气；可他一走过，强者也得让道。他还是个人人都喜欢的人——这是顶高的考语——男人中的男人。”
-
-===Original===
-
-“Dave never took part in the big stampede to Dawson when Carmack made the Bonanza strike. You see, Dave was just then over on Mammon Creek strikin’ it himself. He discovered Mammon Creek. Cleaned eighty-four thousand up that winter, and opened up the claim so that it promised a couple of hundred thousand for the next winter. Then, summer bein’ on and the ground sloshy, he took a trip up the Yukon to Dawson to see what Carmack’s strike looked like. And there he saw Flush of Gold. I remember the night. I shall always remember. It was something sudden, and it makes one shiver to think of a strong man with all the strength withered out of him by one glance from the soft eyes of a weak, blond, female creature like Flush of Gold. It was at her dad’s cabin, old Victor Chauvet’s. Some friend had brought Dave along to talk over town sites on Mammon Creek. But little talking did he do, and what he did was mostly gibberish. I tell you the sight of Flush of Gold had sent Dave clean daffy. Old Victor Chauvet insisted after Dave left that he had been drunk. And so he had. He was drunk, but Flush of Gold was the strong drink that made him so.
-
-“That settled it, that first glimpse he caught of her. He did not start back down the Yukon in a week, as he had intended. He lingered on a month, two months, all summer. And we who had suffered understood, and wondered what the outcome would be. Undoubtedly, in our minds, it seemed that Flush of Gold had met her master. And why not? There was romance sprinkled all over Dave Walsh. He was a Mammon King, he had made the Mammon Creek strike; he was an old sour dough, one of the oldest pioneers in the land﻿—men turned to look at him when he went by, and said to one another in awed undertones, ‘There goes Dave Walsh.’ And why not? He stood six feet four; he had yellow hair himself that curled on his neck; and he was a bull﻿—a yellow-maned bull just turned thirty-one.
-
-“And Flush of Gold loved him, and, having danced him through a whole summer’s courtship, at the end their engagement was made known. The fall of the year was at hand, Dave had to be back for the winter’s work on Mammon Creek, and Flush of Gold refused to be married right away. Dave put Dusky Burns in charge of the Mammon Creek claim, and himself lingered on in Dawson. Little use. She wanted her freedom a while longer; she must have it, and she would not marry until next year. And so, on the first ice, Dave Walsh went alone down the Yukon behind his dogs, with the understanding that the marriage would take place when he arrived on the first steamboat of the next year.
-
-===Chinese===
-
-“卡马克在博纳扎（Bonanza）发现金矿、人潮涌向道森的那场大迁徙，戴夫一步也没赶上。你瞧，那阵子戴夫正在玛门溪（Mammon Creek）上自己发着财呢。玛门溪就是他发现的。那个冬天他淘净了八万四，又把矿地开了个头，看好下一冬能出个二十来万。后来夏天到了，地面泥泞，他就沿育空河上去道森走了一趟，瞧瞧卡马克的发现是个什么光景。就在那儿，他看见了金霞。那一晚我记得。我一辈子都记得。事情来得那么突然——一个大有气力的汉子，浑身气力叫金霞这般苍白柔弱的女物柔软的眼波一扫，就枯萎尽了——想想这个，就叫人打寒噤。那是在她爹的屋里，老维克托·肖韦的住处。哪位朋友把戴夫捎了去，商量玛门溪镇址的事。可他没讲什么话，讲出来的也多半是胡话。我告诉你，金霞的模样把戴夫整个儿弄癫了。戴夫走后，老维克托·肖韦一口咬定他喝醉了。他也真醉了。他是醉了，可灌醉他的那烈酒，名叫金霞。”
-
-“头一眼瞥见她，事情就这么定了。他没有照原打算的一星期内沿育空河回去。他滞留了一个月，两个月，一整个夏天。我们这些吃过苦头的人心里明白，都在猜结局会怎样。在我们心里，毫无疑问，金霞这回是遇上她的主人了。为什么不会呢？传奇色彩洒了戴夫·沃尔什一身。他是玛门王，玛门溪的发现出自他手；他是块老酸面团（sour dough，行话，指北方熬出了头的老淘金人），这片地上最老的先驱之一——他一走过，人们都扭头看他，压着嗓子、满怀敬畏地互相说：‘戴夫·沃尔什过去了。’为什么不会呢？他六英尺四的个头；他自己那头黄头发卷在脖颈上；他是头公牛——一头刚满三十一岁的黄鬃公牛。”
-
-“金霞也爱他，同他跳完了一整个夏天的求爱之舞，到头来，两人的婚约公布了。眼看到了秋令，戴夫必须回玛门溪去干过冬的活计，金霞却不肯立刻成婚。戴夫把玛门溪的矿地交托给达斯基·伯恩斯（Dusky Burns），自己又在道森留了下来。没有用处。她还要一阵子自由；她非要不可，来年之前不肯嫁。于是，趁着初冰，戴夫·沃尔什独自赶着狗沿育空河而下，双方讲定，等他来年搭头一班汽船到达，婚礼就举行。”
-
-===Original===
-
-“Now Dave was as true as the Pole Star, and she was as false as a magnetic needle in a cargo of loadstone. Dave was as steady and solid as she was fickle and flyaway, and in some way Dave, who never doubted anybody, doubted her. It was the jealousy of his love, perhaps, and maybe it was the message ticked off from her soul to his; but at any rate Dave was worried by fear of her inconstancy. He was afraid to trust her till the next year, he had so to trust her, and he was pretty well beside himself. Some of it I got from old Victor Chauvet afterwards, and from all that I have pieced together I conclude that there was something of a scene before Dave pulled north with his dogs. He stood up before the old Frenchman, with Flush of Gold beside him, and announced that they were plighted to each other. He was very dramatic, with fire in his eyes, old Victor said. He talked something about ‘until death do us part’; and old Victor especially remembered that at one place Dave took her by the shoulder with his great paw and almost shook her as he said: ‘Even unto death are you mine, and I would rise from the grave to claim you.’ Old Victor distinctly remembered those words ‘Even unto death are you mine, and I would rise from the grave to claim you.’ And he told me afterwards that Flush of Gold was pretty badly frightened, and that he afterwards took Dave to one side privately and told him that that wasn’t the way to hold Flush of Gold﻿—that he must humour her and gentle her if he wanted to keep her.
-
-“There is no discussion in my mind but that Flush of Gold was frightened. She was a savage herself in her treatment of men, while men had always treated her as a soft and tender and too utterly-utter something that must not be hurt. She didn’t know what harshness was﻿ ﻿… until Dave Walsh, standing his six feet four, a big bull, gripped her and pawed her and assured her that she was his until death, and then some. And besides, in Dawson, that winter, was a music-player﻿—one of those macaroni-eating, greasy-tenor-Eye-talian-dago propositions﻿—and Flush of Gold lost her heart to him. Maybe it was only fascination﻿—I don’t know. Sometimes it seems to me that she really did love Dave Walsh. Perhaps it was because he had frightened her with that even-unto-death, rise-from-the-grave stunt of his that she in the end inclined to the dago music-player. But it is all guesswork, and the facts are, sufficient. He wasn’t a dago; he was a Russian count﻿—this was straight; and he wasn’t a professional piano-player or anything of the sort. He played the violin and the piano, and he sang﻿—sang well﻿—but it was for his own pleasure and for the pleasure of those he sang for. He had money, too﻿—and right here let me say that Flush of Gold never cared a rap for money. She was fickle, but she was never sordid.
-
-“But to be getting along. She was plighted to Dave, and Dave was coming up on the first steamboat to get her﻿—that was the summer of ’98, and the first steamboat was to be expected the middle of June. And Flush of Gold was afraid to throw Dave down and face him afterwards. It was all planned suddenly. The Russian music-player, the Count, was her obedient slave. She planned it, I know. I learned as much from old Victor afterwards. The Count took his orders from her, and caught that first steamboat down. It was the *Golden Rocket*. And so did Flush of Gold catch it. And so did I. I was going to Circle City, and I was flabbergasted when I found Flush of Gold on board. I didn’t see her name down on the passenger list. She was with the Count fellow all the time, happy and smiling, and I noticed that the Count fellow was down on the list as having his wife along. There it was, stateroom, number, and all. The first I knew that he was married, only I didn’t see anything of the wife﻿ ﻿… unless Flush of Gold was so counted. I wondered if they’d got married ashore before starting. There’d been talk about them in Dawson, you see, and bets had been laid that the Count fellow had cut Dave out.
-
-===Chinese===
-
-“戴夫忠得像北极星，她却假得像一舱磁石货里的指南针。她轻浮善变，他坚定坚实；不知怎么，那个从不疑心人的戴夫，偏偏疑心了她。兴许是他爱情里的醋意，也可能是她的魂灵给他的魂灵拍发的那通电报；不管怎样，戴夫叫对她的担忧折磨着，怕她不坚贞。他不敢把她信托到来年，又不得不这样信托她，人都快疯了。这些有一部分是我后来从老维克托·肖韦那儿听来的；把我听来的拼拼凑凑，我断定戴夫赶着狗北上之前，有过一场小小的场面。他站到那老法国人跟前，金霞在旁边，宣布他们两人已经互订终身。老维克托说，他那样子激昂得很像做戏，眼睛里烧着火。他讲了些‘直到死亡将我们分开’之类的话；老维克托格外记得一处：戴夫伸出大爪子抓住她的肩膀，几乎摇撼着她，说：‘直到死亡你也是我的，我会从坟墓里爬起来认领你。’老维克托清清楚楚记得这几个字：‘直到死亡你也是我的，我会从坟墓里爬起来认领你。’他后来告诉我，金霞吓得够呛；他还事后把戴夫拉到一边，私下告诉他，这么着拴不住金霞——想留住她，就得顺着她、哄着她。”
-
-“在我心里，这一点没什么可讨论的：金霞是吓坏了。她对待男人，自己向来是个野人；男人们待她，却从来当她是件柔软的、娇嫩的、娇贵得了不得的什么物事，碰不得，伤不得。她不知道什么叫粗暴……直到戴夫·沃尔什，站着他那六英尺四，一头大公牛，一把攥住她，爪子般摇晃她，向她担保说到死她都是他的，死了还不算完。再说，那年冬天道森有个弄音乐的——就是那号吃通心粉、油腔滑调的男高音、‘意大利佬’（Eye-talian-dago，俚俗蔑称）一路的货色——金霞的心叫他勾去了。也许不过是着迷——我不知道。有时候，我倒觉得她真是爱过戴夫·沃尔什的。也许正因为他那套‘直到死亡’‘从坟墓里爬出来’的把戏吓着了她，她末了才倒向那个意大利乐师。可这些全是瞎猜；事实本身，已经够了：他不是意大利佬；他是位俄国伯爵——这是千真万确的；他也不是职业琴师或那一类的东西。他会拉小提琴，会弹钢琴，还唱歌——唱得好——但那是为自个儿取乐，也为听他唱的人取乐。他也有钱——就在这儿我补一句：金霞对钱从来不屑一顾。她轻浮，可她从不贪财。”
-
-“闲话少叙。她同戴夫订了婚，戴夫要搭头一班汽船上来接她——那是’98 年的夏天，头一班汽船指望六月中旬到。金霞怕甩了戴夫之后再同他照面。一切都是突突然然筹划下的。那位俄国乐师，伯爵，是她百依百顺的奴仆。是她筹划的，这我知道，这些我后来从老维克托那儿多少听说了。伯爵奉她的号令，赶上了顺流而下的头一班汽船。那就是‘金火箭号’（*Golden Rocket*）。金霞也赶上了它。我也赶上了。我要去瑟克尔城，在船上撞见金霞，我惊得目瞪口呆。乘客名单上我没见着她的名字。她同那位伯爵老兄形影不离，欢欢喜喜，笑盈盈的；我还注意到，名单上那位伯爵老兄名下写着携夫人同行。白纸黑字，舱房、号码，一应俱全。我头一回知道他成了家，只是那位夫人我连影子也没见着……除非金霞就是这么被算在里头的。我纳闷他们是不是开船前先在岸上结了婚。道森那边早有他们的闲话，你知道，赌注都下好了，赌的就是伯爵老兄把戴夫挤出局。”
-
-===Original===
-
-“I talked with the purser. He didn’t know anything more about it than I did; he didn’t know Flush of Gold, anyway, and besides, he was almost rushed to death. You know what a Yukon steamboat is, but you can’t guess what the *Golden Rocket* was when it left Dawson that June of 1898. She was a hummer. Being the first steamer out, she carried all the scurvy patients and hospital wrecks. Then she must have carried a couple of millions of Klondike dust and nuggets, to say nothing of a packed and jammed passenger list, deck passengers galore, and bucks and squaws and dogs without end. And she was loaded down to the guards with freight and baggage. There was a mountain of the same on the fore-lower-deck, and each little stop along the way added to it. I saw the box come aboard at Teelee Portage, and I knew it for what it was, though I little guessed the joker that was in it. And they piled it on top of everything else on the fore-lower-deck, and they didn’t pile it any too securely either. The mate expected to come back to it again, and then forgot about it. I thought at the time that there was something familiar about the big husky dog that climbed over the baggage and freight and lay down next to the box. And then we passed the *Glendale*, bound up for Dawson. As she saluted us, I thought of Dave on board of her and hurrying to Dawson to Flush of Gold. I turned and looked at her where she stood by the rail. Her eyes were bright, but she looked a bit frightened by the sight of the other steamer, and she was leaning closely to the Count fellow as for protection. She needn’t have leaned so safely against him, and I needn’t have been so sure of a disappointed Dave Walsh arriving at Dawson. For Dave Walsh wasn’t on the *Glendale*. There were a lot of things I didn’t know, but was soon to know﻿—for instance, that the pair were not yet married. Inside half an hour preparations for the marriage took place. What of the sick men in the main cabin, and of the crowded condition of the *Golden Rocket*, the likeliest place for the ceremony was found forward, on the lower deck, in an open space next to the rail and gangplank and shaded by the mountain of freight with the big box on top and the sleeping dog beside it. There was a missionary on board, getting off at Eagle City, which was the next step, so they had to use him quick. That’s what they’d planned to do, get married on the boat.
-
-“But I’ve run ahead of the facts. The reason Dave Walsh wasn’t on the *Glendale* was because he was on the *Golden Rocket*. It was this way. After loiterin’ in Dawson on account of Flush of Gold, he went down to Mammon Creek on the ice. And there he found Dusky Burns doing so well with the claim, there was no need for him to be around. So he put some grub on the sled, harnessed the dogs, took an Indian along, and pulled out for Surprise Lake. He always had a liking for that section. Maybe you don’t know how the creek turned out to be a four-flusher; but the prospects were good at the time, and Dave proceeded to build his cabin and hers. That’s the cabin we slept in. After he finished it, he went off on a moose hunt to the forks of the Teelee, takin’ the Indian along.
-
-“And this is what happened. Came on a cold snap. The juice went down forty, fifty, sixty below zero. I remember that snap﻿—I was at Forty Mile; and I remember the very day. At eleven o’clock in the morning the spirit thermometer at the N. A. T. & T. Company’s store went down to seventy-five below zero. And that morning, near the forks of the Teelee, Dave Walsh was out after moose with that blessed Indian of his. I got it all from the Indian afterwards﻿—we made a trip over the ice together to Dyea. That morning Mr. Indian broke through the ice and wet himself to the waist. Of course he began to freeze right away. The proper thing was to build a fire. But Dave Walsh was a bull. It was only half a mile to camp, where a fire was already burning. What was the good of building another? He threw Mr. Indian over his shoulder﻿—and ran with him﻿—half a mile﻿—with the thermometer at seventy-five below. You know what that means. Suicide. There’s no other name for it. Why, that buck Indian weighed over two hundred himself, and Dave ran half a mile with him. Of course he froze his lungs. Must have frozen them near solid. It was a tomfool trick for any man to do. And anyway, after lingering horribly for several weeks, Dave Walsh died.
-
-===Chinese===
-
-“我找事务长打听过。他知道的不比我多；反正他不认得金霞，再说他也忙得要死。育空的汽船是什么光景，你知道；可 1898 年 6 月‘金火箭号’驶离道森时是副什么模样，你猜也猜不着。她可真是个了不得的宝贝。因为是头一班下水的船，坏血病人和医院里的垮身子病号，全在她身上。她必定还载着一两百万的克朗代克（Klondike）金砂和金块，更不必说挤得满满登登的乘客名单、成群的甲板客，还有没完没了的印第安汉子、婆娘和狗。她连货带行李，压载压到了船舷。前下甲板上堆着这么一座山，沿途每停一小站，山还要再长一截。我看见那口箱子在蒂利连运点（Teelee Portage）上了船，也认出它是件什么家伙，只是万万没猜到里头藏着的那张鬼牌。他们把它摞在前下甲板所有别的物件顶上，摞得也并不怎么牢靠。大副本打算回头再来照看，转头就忘了。当时我就觉得，那条爬过行李和货堆、卧在箱子旁边的大个子哈士奇（husky）狗，样子有几分眼熟。跟着，我们同迎面开上道森去的‘格伦代尔号’（*Glendale*）擦舷而过。她鸣笛向我们致意的时候，我想起了船上的戴夫，正赶回道森去会金霞。我转过身，望着她站在栏杆边的身影。她眼睛很亮，可一望见那条汽船，神色有几分惊惶，紧紧偎着那位伯爵老兄，像要讨个庇护。她本不必偎得那么安稳，我也不必那么笃定，道森将迎来一个失望的戴夫·沃尔什。因为戴夫·沃尔什根本不在‘格伦代尔号’上。有许多事我那时还不知道，很快就要知道——譬如说，那一对还没有成婚。不出半个钟头，成婚的筹备就张罗起来了。只因大舱里躺着病人，‘金火箭号’又挤成那个样子，行礼最合宜的地方选在了船头下甲板，一块紧挨栏杆和跳板的空地，头顶靠着货山遮荫——货山顶上正是那口大箱子，箱子旁边卧着那条打盹的狗。船上有一位传教士，要在下一站伊格尔城（Eagle City）下船，所以得赶紧用他。他们打定的就是这个主意：就在船上把婚结了。”
-
-“可我讲到事实前头去了。戴夫·沃尔什不在‘格伦代尔号’上，是因为他在‘金火箭号’上。事情是这样。为了金霞在道森厮混了些日子之后，他趁着冰面下到玛门溪。到了那儿，他见达斯基·伯恩斯把矿地经营得很好，用不着他在跟前。于是他往雪橇上装了些口粮，套上狗，带上一个印第安人，动身去了惊奇湖。他一向喜欢那一带。那条溪到头来怎么露了馅、原来是场空欢喜，你也许不知道；可当时苗头不坏，戴夫就动手盖起了他的小屋，和她的。就是我们睡的那座。盖完之后，他去蒂利河汊口猎驼鹿，把那印第安人也带上了。”
-
-“接下来就是这样。天降寒潮。温度计里的酒精落下去，零下四十，零下五十，零下六十。那场寒潮我记得——我在四十英里；而且我记得正是那一天。上午十一点，北美运输贸易公司（N. A. T. & T.）铺子里的酒精温度计落到了零下七十五度。而那天早晨，蒂利河汊口附近，戴夫·沃尔什正带着他那位宝贝印第安人出去猎驼鹿。这些我后来全从那印第安人嘴里听来了——我们曾一道赶冰路去迪亚（Dyea）。那天早晨，印第安先生踩破冰面，湿到了腰。当然，他立刻开始冻结。正经办法是生一堆火。可戴夫·沃尔什是头公牛。到营地只有半英里，营地里火已经生着了。再生一堆算什么？他把印第安先生往肩上一甩——背着他跑——半英里——温度计指着零下七十五度。你知道那意味着什么：自杀。没有别的名目。嗬，那个印第安汉子自己就重两百多磅，戴夫背着他还跑了半英里。当然，他的肺冻坏了。准是冻得几乎成了实心。这种事不管谁来干都是天字第一号的蠢事。总之，凄凄惨惨地拖了几个星期之后，戴夫·沃尔什死了。”
-
-===Original===
-
-“The Indian didn’t know what to do with the corpse. Ordinarily he’d have buried him and let it go at that. But he knew that Dave Walsh was a big man, worth lots of money, a *hi-yu skookum* chief. Likewise he’d seen the bodies of other *hi-yu skookums* carted around the country like they were worth something. So he decided to take Dave’s body to Forty Mile, which was Dave’s headquarters. You know how the ice is on the grass roots in this country﻿—well, the Indian planted Dave under a foot of soil﻿—in short, he put Dave on ice. Dave could have stayed there a thousand years and still been the same old Dave. You understand﻿—just the same as a refrigerator. Then the Indian brings over a whipsaw from the cabin at Surprise Lake and makes lumber enough for the box. Also, waiting for the thaw, he goes out and shoots about ten thousand pounds of moose. This he keeps on ice, too. Came the thaw. The Teelee broke. He built a raft and loaded it with the meat, the big box with Dave inside, and Dave’s team of dogs, and away they went down the Teelee.
-
-“The raft got caught on a timber jam and hung up two days. It was scorching hot weather, and Mr. Indian nearly lost his moose meat. So when he got to Teelee Portage he figured a steamboat would get to Forty Mile quicker than his raft. He transferred his cargo, and there you are, fore-lower deck of the *Golden Rocket*, Flush of Gold being married, and Dave Walsh in his big box casting the shade for her. And there’s one thing I clean forgot. No wonder I thought the husky dog that came aboard at Teelee Portage was familiar. It was Pee-lat, Dave Walsh’s lead-dog and favourite﻿—a terrible fighter, too. He was lying down beside the box.
-
-“Flush of Gold caught sight of me, called me over, shook hands with me, and introduced me to the Count. She was beautiful. I was as mad for her then as ever. She smiled into my eyes and said I must sign as one of the witnesses. And there was no refusing her. She was ever a child, cruel as children are cruel. Also, she told me she was in possession of the only two bottles of champagne in Dawson﻿—or that had been in Dawson the night before; and before I knew it I was scheduled to drink her and the Count’s health. Everybody crowded round, the captain of the steamboat, very prominent, trying to ring in on the wine, I guess. It was a funny wedding. On the upper deck the hospital wrecks, with various feet in the grave, gathered and looked down to see. There were Indians all jammed in the circle, too, big bucks, and their squaws and kids, to say nothing of about twenty-five snarling wolf-dogs. The missionary lined the two of them up and started in with the service. And just then a dogfight started, high up on the pile of freight﻿—Pee-lat lying beside the big box, and a white-haired brute belonging to one of the Indians. The fight wasn’t explosive at all. The brutes just snarled at each other from a distance﻿—tapping at each other long-distance, you know, saying dast and dassent, dast and dassent. The noise was rather disturbing, but you could hear the missionary’s voice above it.
-
-===Chinese===
-
-“那印第安人不知道尸首该怎么处置。换了平常，他会把他一埋了事。可他知道戴夫·沃尔什是个大人物，身家不少，一位海尤·斯库库姆（*hi-yu skookum*，奇努克行话，‘顶了不起的大人物’）头人。他也见过别的大头人的尸首被装车拉着满地界转，倒像怪值钱似的。于是他决计把戴夫的遗体送去四十英里，那是戴夫的总部。你知道这地方草根底下的冰冻得怎样——那印第安人把戴夫埋进一英尺土下——说白了，他把戴夫搁进了冰窖。戴夫在那儿躺上一千年，也还是原来那个戴夫。你明白——就跟冰箱一个道理。接着，印第安人从惊奇湖小屋那边取来一把双人大锯，锯出够做箱子的板材。另外，趁等着开冻，他出去打了大约一万磅驼鹿肉。这些他也搁在冰上存着。开冻来了。蒂利河解冻了。他扎了个木排，装上肉、装着戴夫的大箱子，还有戴夫的一队狗，顺蒂利河而下。”
-
-“木排叫一道壅木挂住，滞了两天。天气热得烤人，印第安先生的驼鹿肉险些报废。所以到了蒂利连运点，他一合计，汽船到四十英里总比他的木排快。他把货一转手，这不就齐了——‘金火箭号’的前下甲板，金霞正行着婚礼，戴夫·沃尔什正躺在他的大箱子里，给她投着荫凉。还有一桩，我忘了个精光。难怪我觉着在蒂利连运点上船的那条哈士奇眼熟。那是皮拉特（Pee-lat），戴夫·沃尔什的领头狗、心尖子——也是个打架的狠角色。它就卧在箱子旁边。”
-
-“金霞瞧见了我，把我唤过去，同我握手，把我引见给伯爵。她美极了。我对她还是一样地发疯。她笑吟吟望着我的眼睛，说我必须签个名，做婚礼的证人之一。她的请求没法儿回绝。她永远是个孩子，孩子有多狠，她就有多狠。她还告诉我，道森仅有的两瓶香槟在她手里——或者说，头天夜里还在道森的，就这么两瓶；我还没醒过神来，就已经排上了举杯祝她和伯爵康健的份。人人围拢过来，船长最扎眼，一个劲儿往前凑，我猜是想混上那口酒。那是一场滑稽的婚礼。上层甲板上，那些一只只脚已踏进坟墓的医院病号们聚拢来，低头观望。圈子里面也挤满了印第安人，高大的汉子，带着婆娘和孩子，还不算那二十五条上下龇牙咧嘴的狼狗。传教士把两位新人排成一行，开念仪文。就在这时，一场狗打架开场了，就在货堆顶上高处——皮拉特卧在大箱子旁边，对面是哪个印第安人的一条白毛畜生。那场架压根儿没打炸。两条畜生只是隔着距离互相低吼——隔着老远你拍一下、我拍一下，你知道的，嘴上嚷着敢又不敢，敢又不敢。那吵闹相当扰人，可传教士的声音还压得住。”
-
-===Original===
-
-“There was no particularly easy way of getting at the two dogs, except from the other side of the pile. But nobody was on that side﻿—everybody watching the ceremony, you see. Even then everything might have been all right if the captain hadn’t thrown a club at the dogs. That was what precipitated everything. As I say, if the captain hadn’t thrown that club, nothing might have happened.
-
-“The missionary had just reached the point where he was saying ‘In sickness and in health,’ and ‘Till death us do part.’ And just then the captain threw the club. I saw the whole thing. It landed on Pee-lat, and at that instant the white brute jumped him. The club caused it. Their two bodies struck the box, and it began to slide, its lower end tilting down. It was a long oblong box, and it slid down slowly until it reached the perpendicular, when it came down on the run. The onlookers on that side the circle had time to get out from under. Flush of Gold and the Count, on the opposite side of the circle, were facing the box; the missionary had his back to it. The box must have fallen ten feet straight up and down, and it hit end on.
-
-“Now mind you, not one of us knew that Dave Walsh was dead. We thought he was on the *Glendale*, bound for Dawson. The missionary had edged off to one side, and so Flush of Gold faced the box when it struck. It was like in a play. It couldn’t have been better planned. It struck on end, and on the right end; the whole front of the box came off; and out swept Dave Walsh on his feet, partly wrapped in a blanket, his yellow hair flying and showing bright in the sun. Right out of the box, on his feet, he swept upon Flush of Gold. She didn’t know he was dead, but it was unmistakable, after hanging up two days on a timber jam, that he was rising all right from the dead to claim her. Possibly that is what she thought. At any rate, the sight froze her. She couldn’t move. She just sort of wilted and watched Dave Walsh coming for her! And he got her. It looked almost as though he threw his arms around her, but whether or not this happened, down to the deck they went together. We had to drag Dave Walsh’s body clear before we could get hold of her. She was in a faint, but it would have been just as well if she had never come out of that faint; for when she did, she fell to screaming the way insane people do. She kept it up for hours, till she was exhausted. Oh, yes, she recovered. You saw her last night, and know how much recovered she is. She is not violent, it is true, but she lives in darkness. She believes that she is waiting for Dave Walsh, and so she waits in the cabin he built for her. She is no longer fickle. It is nine years now that she has been faithful to Dave Walsh, and the outlook is that she’ll be faithful to him to the end.”
-
-===Chinese===
-
-“要够着那两条狗，没有什么省事的法子，除非绕到货堆另一边去。可那边一个人也没有——人人都在看婚礼，你知道。其实呢，要不是船长朝狗扔了一根木棍，一切兴许还都好好的。就是那一下，把一切都招出来了。照我说，要是船长没扔那根棍子，兴许什么都不会发生。”
-
-“传教士刚念到‘无论疾病还是健康’，念到‘直到死亡将我们分开’。就在这时，船长扔出了那根棍子。全过程我都看见了。棍子落在皮拉特身上，说时迟那时快，那条白毛畜生扑了它。就是那根棍子惹的。两条狗的身子撞上箱子，箱子开始滑动，下端渐渐往下栽。那是口长方形的箱子，慢慢往下滑，滑到直直立定，便撒开腿直冲而下。圈子那一面的看客来得及从底下躲开。金霞和伯爵在圈子对面，正面对着箱子；传教士背朝着它。那箱子准是直上直下跌了十来英尺，端头着地。”
-
-“你可要记住：我们当中没有一个人知道戴夫·沃尔什死了。我们都当他在‘格伦代尔号’上，正开往道森呢。传教士已经侧身让开，于是箱子砸下来的时候，金霞正对着它。简直像出戏。编排也编排不到这么巧。它端头落地，还落的是该落的那一头；整面箱头脱了开；戴夫·沃尔什一扫而出，人立在那儿，半个身子裹着毯子，黄头发飘散着，在太阳底下亮闪闪。就这么径直出了箱子，站得笔直，他直扫到金霞跟前。她不知道他死了，可事情明摆着：在壅木上挂了两天之后，他分明正从死人堆里站起来讨她。她心里想的，兴许就是这个。不管怎样，那景象把她冻住了。她动弹不得。她就那么整个人蔫了下去，眼睁睁看着戴夫·沃尔什朝她扑来！而他够着了她。看上去几乎像是他张开双臂抱住了她；不管是不是这样吧，两人一齐跌倒在甲板上。我们只好先把戴夫·沃尔什的尸首拖开，才够得着她。她晕了过去；可她要是永远不从那场晕厥里醒来，倒也罢了；因为她一醒来，就疯人那种样子尖叫起来。她叫了几个钟头，直到力气耗尽。哦，是，她复原了。昨儿晚上你见过她，她复原到什么地步，你也知道了。她不闹，这是真的，可她活在黑暗里。她相信自己在等戴夫·沃尔什，于是她就在他为她盖的小屋里等。她不再三心二意了。到如今已经九年，她一直对戴夫·沃尔什守贞；照眼前的形势看，她会守他守到头。”
-
-===Original===
-
-Lon McFane pulled down the top of the blankets and prepared to crawl in.
-
-“We have her grub hauled to her each year,” he added, “and in general keep an eye on her. Last night was the first time she ever recognized me, though.”
-
-“Who are the we?” I asked.
-
-“Oh,” was the answer, “the Count and old Victor Chauvet and me. Do you know, I think the Count is the one to be really sorry for. Dave Walsh never did know that she was false to him. And she does not suffer. Her darkness is merciful to her.”
-
-===Chinese===
-
-朗·麦克法恩把毯子上沿往下掖了掖，预备往里钻。
-
-“她的口粮，我们每年给她拉过去，”他补了一句，“平日里也照看着她。不过，昨儿晚上是她头一回认出我来。”
-
-“‘我们’指的是谁？”我问。
-
-“哦，”回答是，“伯爵，老维克托·肖韦，还有我。你知道吗，我觉得真正该可怜的，倒是伯爵。戴夫·沃尔什到死也不知道她负了他。她呢，也不受罪。她的那片黑暗，对她算是慈悲。”
-
-===Original===
-
-I lay silently under the blankets for the space of a minute.
-
-“Is the Count still in the country?” I asked.
-
-But there was a gentle sound of heavy breathing, and I knew Lon McFane was asleep.
-
-===Chinese===
-
-我在毯子底下静悄悄躺了一分钟。
-
-“伯爵还在这个地界么？”我问。
-
-可回答我的，只有轻轻的、沉甸甸的呼吸声，我知道朗·麦克法恩睡着了。
-
 ## Lost Face / 丢脸
 
 ===Original===
@@ -870,6 +476,562 @@ There was a great bewilderment and silence, while slowly it began to dawn in the
 
 “丢脸者是谁？”他已经预听得见哪个放肆的愣小子这样发问。“哦，丢脸者啊，”回答会是这样，“就是从前那位马卡穆克，还没砍下皮毛贼脑袋那会儿的马卡穆克。”
 
+## Trust / 信任
+
+===Original===
+
+All lines had been cast off, and the *Seattle No. 4* was pulling slowly out from the shore. Her decks were piled high with freight and baggage, and swarmed with a heterogeneous company of Indians, dogs, and dog-mushers, prospectors, traders, and homeward-bound gold-seekers. A goodly portion of Dawson was lined up on the bank, saying goodbye. As the gangplank came in and the steamer nosed into the stream, the clamour of farewell became deafening. Also, in that eleventh moment, everybody began to remember final farewell messages and to shout them back and forth across the widening stretch of water. Louis Bondell, curling his yellow moustache with one hand and languidly waving the other hand to his friends on shore, suddenly remembered something and sprang to the rail.
+
+“Oh, Fred!” he bawled. “Oh, Fred!”
+
+The “Fred” desired thrust a strapping pair of shoulders through the forefront of the crowd on the bank and tried to catch Louis Bondell’s message. The latter grew red in the face with vain vociferation. Still the water widened between steamboat and shore.
+
+“Hey, you, Captain Scott!” he yelled at the pilothouse. “Stop the boat!”
+
+===Chinese===
+
+缆绳全都解开了，「西雅图四号」（*Seattle No. 4*）正缓缓离岸。甲板上货运行李堆得老高，挤着形形色色的一群：印第安人、狗，还有赶狗橇的、探矿的、做买卖的，和返乡的淘金客。道森（Dawson）城一多半人都排在岸上道别。跳板一收，轮船朝河心拱去，道别的喧声顿时震耳欲聋。也就在这最后的时刻，人人都想起了临别的叮嘱，隔着越拉越宽的水面来回喊话。路易斯·邦德尔（Louis Bondell）一只手捻着他的黄胡子，另一只手懒洋洋地朝岸上的朋友们挥着，忽然想起了什么，一个箭步蹿到栏杆边。
+
+“喂，弗雷德！”他扯开嗓子喊。“喂，弗雷德！”
+
+被喊的那位“弗雷德”从岸边人群的最前排挤出一副魁伟的肩膀，想接住路易斯·邦德尔的话。后者白喊了半天，脸都涨红了。轮船和岸之间的水面还在继续加宽。
+
+“嘿，说你呢，斯科特船长（Captain Scott）！”他朝驾驶室吼道。“把船停一停！”
+
+===Original===
+
+The gongs clanged, and the big stern wheel reversed, then stopped. All hands on steamboat and on bank took advantage of this respite to exchange final, new, and imperative farewells. More futile than ever was Louis Bondell’s effort to make himself heard. The *Seattle No. 4* lost way and drifted downstream, and Captain Scott had to go ahead and reverse a second time. His head disappeared inside the pilothouse, coming into view a moment later behind a big megaphone.
+
+Now Captain Scott had a remarkable voice, and the “Shut up!” he launched at the crowd on deck and on shore could have been heard at the top of Moosehide Mountain and as far as Klondike City. This official remonstrance from the pilothouse spread a film of silence over the tumult.
+
+“Now, what do you want to say?” Captain Scott demanded.
+
+“Tell Fred Churchill﻿—he’s on the bank there﻿—tell him to go to Macdonald. It’s in his safe﻿—a small gripsack of mine. Tell him to get it and bring it out when he comes.”
+
+In the silence Captain Scott bellowed the message ashore through the megaphone:﻿—
+
+“You, Fred Churchill, go to Macdonald﻿—in his safe﻿—small gripsack﻿—belongs to Louis Bondell﻿—important! Bring it out when you come! Got it!”
+
+===Chinese===
+
+铜锣当当地敲响，巨大的尾明轮倒转起来，随即停住。船上和岸上的所有人都趁着这个间隙，交换起最后的、新添的、非交代不可的道别。路易斯·邦德尔想让人听见自己，这番力气比先前更是白费。「西雅图四号」失去了冲力，顺水往下游漂，斯科特船长只好再开船，第二回倒车。他的脑袋缩进驾驶室不见了，片刻之后，出现在一只大扩音喇叭后面。
+
+斯科特船长天生一副惊人的嗓门，他朝甲板上和岸上人群抛去的那声“住口！”，穆斯海德山（Moosehide Mountain）顶上都听得见，一直传到克朗代克城（Klondike City）。驾驶室里发出的这声官腔训诫，给满场喧闹蒙上了一层薄薄的寂静。
+
+“好了，你要说什么？”斯科特船长问。
+
+“告诉弗雷德·丘吉尔（Fred Churchill）——他就在岸上——叫他去麦克唐纳（Macdonald）那儿。东西在他的保险柜里——我的一只小提包。叫他去取出来，等他动身的时候带出来。”
+
+寂静中，斯科特船长对着喇叭，把这口信吼上了岸：——
+
+“你，弗雷德·丘吉尔，去麦克唐纳那儿——保险柜里——小提包——路易斯·邦德尔的——要紧东西！来的时候带出来！听明白了！”
+
+===Original===
+
+Churchill waved his hand in token that he had got it. In truth, had Macdonald, half a mile away, opened his window, he’d have got it, too. The tumult of farewell rose again, the gongs clanged, and the *Seattle No. 4* went ahead, swung out into the stream, turned on her heel, and headed down the Yukon, Bondell and Churchill waving farewell and mutual affection to the last.
+
+That was in midsummer. In the fall of the year, the *W. H. Willis* started up the Yukon with two hundred homeward-bound pilgrims on board. Among them was Churchill. In his stateroom, in the middle of a clothes-bag, was Louis Bondell’s grip. It was a small, stout leather affair, and its weight of forty pounds always made Churchill nervous when he wandered too far from it. The man in the adjoining stateroom had a treasure of gold-dust hidden similarly in a clothes-bag, and the pair of them ultimately arranged to stand watch and watch. While one went down to eat, the other kept an eye on the two stateroom doors. When Churchill wanted to take a hand at whist, the other man mounted guard, and when the other man wanted to relax his soul, Churchill read four-months’ old newspapers on a camp stool between the two doors.
+
+There were signs of an early winter, and the question that was discussed from dawn till dark, and far into the dark, was whether they would get out before the freeze-up or be compelled to abandon the steamboat and tramp out over the ice. There were irritating delays. Twice the engines broke down and had to be tinkered up, and each time there were snow flurries to warn them of the imminence of winter. Nine times the *W. H. Willis* essayed to ascend the Five-Finger Rapids with her impaired machinery, and when she succeeded, she was four days behind her very liberal schedule. The question that then arose was whether or not the steamboat *Flora* would wait for her above the Box Canyon. The stretch of water between the head of the Box Canyon and the foot of the White Horse Rapids was unnavigable for steamboats, and passengers were transhipped at that point, walking around the rapids from one steamboat to the other. There were no telephones in the country, hence no way of informing the waiting *Flora* that the *Willis* was four days late, but coming.
+
+===Chinese===
+
+丘吉尔挥手示意听明白了。说实话，哪怕半英里外的麦克唐纳推开窗户，他也能听明白。道别的喧声重新涨起来，铜锣当当，「西雅图四号」开足马力，摆进河心，原地掉了个头，顺育空河（Yukon）往下游开去，邦德尔和丘吉尔彼此挥手道别、情谊绵绵，直到最后一眼。
+
+这是仲夏时节的事。到了那年秋天，「W. H. 威利斯号」（*W. H. Willis*）载着两百名返乡的淘金客驶上育空河。丘吉尔也在其中。他的舱房里，一只衣袋的正当中，放着路易斯·邦德尔的提包。那是件小巧结实的皮革物件，四十磅的分量，害得丘吉尔每逢离它太远，心里就发紧。隔壁舱房的那一位，也同样把一份沙金藏在衣袋当中，两人末了商定轮流守望。一个下楼吃饭，另一个就盯住两间舱房的门。丘吉尔想上场打一把惠斯特牌（whist）的时候，那人便替他站岗；那人想松快松快心神的时候，丘吉尔就坐在两门中间的小折凳上，读四个月前的旧报纸。
+
+种种迹象显示，这年的冬天来得早。从天亮到天黑，又从天黑到深夜，大家翻来覆去议论的都是一件事：船究竟能不能赶在封冻前出去，还是只得扔下轮船，踏着冰面徒步走出来。耽搁一场接着一场，恼人得很。机器坏了两回，都只得敲敲打打修修补补，每回都飘起雪来，警告他们冬天已经迫在眉睫。「W. H. 威利斯号」拖着她那带伤的机器，一连九次尝试冲上五指急流（Five-Finger Rapids），等她冲过去了，已经比那份宽打宽算的船期表晚了四天。随之而来的问题是：「弗洛拉号」（*Flora*）轮船究竟还肯不肯在博克斯峡谷（Box Canyon）上游等她。从博克斯峡谷的上口到怀特霍斯急流（White Horse Rapids）脚下，这段水路轮船开不过去，旅客便在那里过驳，绕过急流，从一条轮船走到另一条轮船。这地方没有电话，因此没法子通知那守候的「弗洛拉号」：「威利斯号」晚了四天，可正在赶来。
+
+===Original===
+
+When the *W. H. Willis* pulled into White Horse, it was learned that the *Flora* had waited three days over the limit, and had departed only a few hours before. Also, it was learned that she would tie up at Tagish Post till nine o’clock, Sunday morning. It was then four o’clock, Saturday afternoon. The pilgrims called a meeting. On board was a large Peterborough canoe, consigned to the police post at the head of Lake Bennett. They agreed to be responsible for it and to deliver it. Next, they called for volunteers. Two men were needed to make a race for the *Flora*. A score of men volunteered on the instant. Among them was Churchill, such being his nature that he volunteered before he thought of Bondell’s gripsack. When this thought came to him, he began to hope that he would not be selected; but a man who had made a name as captain of a college football eleven, as a president of an athletic club, as a dog-musher and a stampeder in the Yukon, and, moreover, who possessed such shoulders as he, had no right to avoid the honour. It was thrust upon him and upon a gigantic German, Nick Antonsen.
+
+While a crowd of the pilgrims, the canoe on their shoulders, started on a trot over the portage, Churchill ran to his stateroom. He turned the contents of the clothes-bag on the floor and caught up the grip, with the intention of entrusting it to the man next door. Then the thought smote him that it was not his grip, and that he had no right to let it out of his possession. So he dashed ashore with it and ran up the portage changing it often from one hand to the other, and wondering if it really did not weigh more than forty pounds.
+
+It was half-past four in the afternoon when the two men started. The current of the Thirty Mile River was so strong that rarely could they use the paddles. It was out on one bank with a towline over the shoulders, stumbling over the rocks, forcing a way through the underbrush, slipping at times and falling into the water, wading often up to the knees and waist; and then, when an insurmountable bluff was encountered, it was into the canoe, out paddles, and a wild and losing dash across the current to the other bank, in paddles, over the side, and out towline again. It was exhausting work. Antonsen toiled like the giant he was, uncomplaining, persistent, but driven to his utmost by the powerful body and indomitable brain of Churchill. They never paused for rest. It was go, go, and keep on going. A crisp wind blew down the river, freezing their hands and making it imperative, from time to time, to beat the blood back into the numbed fingers.
+
+===Chinese===
+
+「W. H. 威利斯号」开进怀特霍斯（White Horse）的时候，大家才得知「弗洛拉号」已经超出期限多等了三天，几小时前刚刚开走。还得知她将在塔吉什驿站（Tagish Post）一直停靠到星期天上午九点。这时是星期六下午四点。淘金客们开了个会。船上有一只大彼得伯勒独木舟（Peterborough canoe），托运给贝内特湖（Lake Bennett）湖头的骑警哨所。大家答应为它负责，负责送到。接着便征集志愿者：需要两个人去追「弗洛拉号」。一眨眼工夫，就有二十来个人报了名。丘吉尔也在其中——他就是这副天性：还没想起邦德尔的提包，手已经先举了起来。等想起这一茬，他开始盼着自己落选；可是一个人，当过大学橄榄球队的队长，当过体育俱乐部的主席，在育空赶过狗橇、闯过淘金潮，何况又生着他那样一副肩膀，就没有资格躲避这份荣誉。这荣誉不由分说，砸在了他头上，也砸在大个子德国人尼克·安东森（Nick Antonsen）头上。
+
+一群淘金客扛起独木舟，小跑着上了转运的陆路；丘吉尔跑回自己的舱房。他把衣袋里的东西统统倒在地板上，一把抓起那只提包，本想把它托付给隔壁那一位。随即一个念头重重击中了他：这包不是他的，他没有权利让它脱出自己的掌管。于是他提着它冲上岸，沿着陆路一路往上跑，左手倒右手、右手倒左手地倒个不停，心里直犯嘀咕：这包当真没有四十磅往上？
+
+两人动身时是下午四点半。三十英里河（Thirty Mile River）的水流太急，他们几乎使不上桨。于是上岸，纤绳挎在肩头，在乱石上磕磕绊绊，从灌木丛里硬挤出一条路，不时滑倒落水，常常蹚到膝盖、蹚到腰；待到遇上翻不过去的峭壁，就上船，出桨，朝对岸横过急流来一阵徒劳的猛冲，收桨，翻舷，再下船，出纤绳。这是熬干人的活计。安东森拿出巨人的本色埋头苦干，不吭一声，锲而不舍，可还是被丘吉尔那副强健的体魄和不屈的头脑驱到了极限。他们从不停下来歇息。就是走，走，接着走。一阵凛冽的风顺河刮下来，冻僵了他们的手，逼得他们时不时把血捶回麻木的手指里去。
+
+===Original===
+
+As night came on, they were compelled to trust to luck. They fell repeatedly on the untravelled banks and tore their clothing to shreds in the underbrush they could not see. Both men were badly scratched and bleeding. A dozen times, in their wild dashes from bank to bank, they struck snags and were capsized. The first time this happened, Churchill dived and groped in three feet of water for the gripsack. He lost half an hour in recovering it, and after that it was carried securely lashed to the canoe. As long as the canoe floated it was safe. Antonsen jeered at the grip, and toward morning began to curse it; but Churchill vouchsafed no explanations.
+
+Their delays and mischances were endless. On one swift bend, around which poured a healthy young rapid, they lost two hours, making a score of attempts and capsizing twice. At this point, on both banks, were precipitous bluffs, rising out of deep water, and along which they could neither tow nor pole, while they could not gain with the paddles against the current. At each attempt they strained to the utmost with the paddles, and each time, with heads nigh to bursting from the effort, they were played out and swept back. They succeeded finally by an accident. In the swiftest current, near the end of another failure, a freak of the current sheered the canoe out of Churchill’s control and flung it against the bluff. Churchill made a blind leap at the bluff and landed in a crevice. Holding on with one hand, he held the swamped canoe with the other till Antonsen dragged himself out of the water. Then they pulled the canoe out and rested. A fresh start at this crucial point took them by. They landed on the bank above and plunged immediately ashore and into the brush with the towline.
+
+Daylight found them far below Tagish Post. At nine o’clock Sunday morning they could hear the *Flora* whistling her departure. And when, at ten o’clock, they dragged themselves in to the Post, they could barely see the *Flora*’s smoke far to the southward. It was a pair of worn-out tatterdemalions that Captain Jones of the Mounted Police welcomed and fed, and he afterward averred that they possessed two of the most tremendous appetites he had ever observed. They lay down and slept in their wet rags by the stove. At the end of two hours Churchill got up, carried Bondell’s grip, which he had used for a pillow, down to the canoe, kicked Antonsen awake, and started in pursuit of the *Flora*.
+
+===Chinese===
+
+夜幕降临，他们只得听凭运气。在那些无人走过的岸上，他们一次次摔倒，衣裳被看不见的灌木丛撕成了破布条。两个人都划得伤痕累累，血一道一道的。在他们往来两岸的狂冲乱撞里，有十来回撞上暗桩，翻了船。头一回出这种事，丘吉尔潜水下去，在三英尺深的水里摸索那只提包。捞回来赔进去半个钟头，打那以后，那包便结结实实拴在独木舟上搬运。只要独木舟还浮着，它就安全。安东森起先笑话那包，到了快天亮时开始咒骂它；丘吉尔却一句解释也不给。
+
+他们的耽搁和厄运没完没了。有一处湍急的河湾，一道年轻力壮的急流绕着它倾泻，他们在那里折损了两个钟头，试了二十来回，翻了两回船。这一段两岸尽是陡峭的绝壁，从深水里拔地而起，沿着绝壁既不能拉纤，也不能撑篙，凭桨又顶不过水流。每一回尝试，他们都把桨使到十二分，每一回都憋得脑袋几乎迸裂，力气耗尽，被水流扫回原地。末了，他们靠一场意外成了事。在最急的水流里，又一次眼看要失败的时候，一股乖张的横流把独木舟从丘吉尔的掌控里扫了出去，甩在绝壁上。丘吉尔朝着绝壁没头没脑地纵身一跃，落进一道石缝。他一只手扒住石壁，另一只手拽住灌满水的独木舟，直到安东森从水里爬出来。然后他们把舟拖出来，歇了口气。在这个要紧关口重新起程，竟一下子把他们带了过去。他们登上上游一岸，立刻扑上岸去，带着纤绳扎进灌木丛。
+
+天亮时，他们已经在塔吉什驿站下游很远的地方。星期天上午九点，他们听得见「弗洛拉号」鸣笛启航。到十点钟他们拖着身子挪进驿站时，只勉强望得见「弗洛拉号」的烟，在南边很远的地方。骑警队（Mounted Police）的琼斯队长（Captain Jones）迎来并款待的，就是这么两个筋疲力尽的褴褛汉；他后来断言，这两位拥有他平生所见最惊人的两副好胃口。他们穿着湿透的破衣烂衫，倒在炉子边睡着了。两个钟头之后，丘吉尔爬起来，把那只一直当枕头使的邦德尔提包拎到独木舟上，一脚踢醒安东森，动身去追「弗洛拉号」。
+
+===Original===
+
+“There’s no telling what might happen﻿—machinery break down, or something,” was his reply to Captain Jones’s expostulations. “I’m going to catch that steamer and send her back for the boys.”
+
+Tagish Lake was white with a fall gale that blew in their teeth. Big, swinging seas rushed upon the canoe, compelling one man to bale and leaving one man to paddle. Headway could not be made. They ran along the shallow shore and went overboard, one man ahead on the towline, the other shoving on the canoe. They fought the gale up to their waists in the icy water, often up to their necks, often over their heads and buried by the big, crested waves. There was no rest, never a moment’s pause from the cheerless, heartbreaking battle. That night, at the head of Tagish Lake, in the thick of a driving snow-squall, they overhauled the *Flora*. Antonsen fell on board, lay where he had fallen, and snored. Churchill looked like a wild man. His clothes barely clung to him. His face was iced up and swollen from the protracted effort of twenty-four hours, while his hands were so swollen that he could not close the fingers. As for his feet, it was an agony to stand upon them.
+
+The captain of the *Flora* was loth to go back to White Horse. Churchill was persistent and imperative; the captain was stubborn. He pointed out finally that nothing was to be gained by going back, because the only ocean steamer at Dyea, the *Athenian*, was to sail on Tuesday morning, and that he could not make the back trip to White Horse and bring up the stranded pilgrims in time to make the connection.
+
+===Chinese===
+
+“说不准会出什么事——机器坏了，或者别的什么，”这就是他对琼斯队长劝阻的回答。“我要赶上那条船，叫她回去接弟兄们。”
+
+塔吉什湖（Tagish Lake）上一场秋风迎面刮来，满湖白浪。一个个大浪摆荡着扑向独木舟，逼得一个人只顾舀水，只留下一个人划桨。船寸步难进。他们沿着浅岸推进，双双下了水，一个人在前头拉纤，一个在后头推船。他们在冰水里同狂风搏斗，水深及腰，常常及颈，常常没顶，被顶着一道道白冠的大浪埋住。没有休息，这场阴冷揪心的战斗连片刻的停顿也没有。当天夜里，在塔吉什湖的湖头，顶着漫天扑面的暴雪，他们追上了「弗洛拉号」。安东森一上船就栽倒，倒在哪儿就睡在哪儿，鼾声大作。丘吉尔活像个野人。衣裳勉强挂在他身上。二十四小时苦斗下来，他的脸结了冰、肿了起来，两只手肿得攥不拢手指。至于那双脚，踩上去就是一种酷刑。
+
+「弗洛拉号」的船长不情愿回怀特霍斯去。丘吉尔步步紧逼，口气不容商量；船长偏偏执拗。末了他指出，回去毫无益处，因为迪亚（Dyea）那儿唯一的海轮「雅典人号」（*Athenian*）定于星期二早上启航，他没法赶回怀特霍斯，再把困在那儿的淘金客接上来，还赶得上衔接那班船。
+
+===Original===
+
+“What time does the *Athenian* sail?” Churchill demanded.
+
+“Seven o’clock, Tuesday morning.”
+
+“All right,” Churchill said, at the same time kicking a tattoo on the ribs of the snoring Antonsen. “You go back to White Home. We’ll go ahead and hold the *Athenian*.”
+
+Antonsen, stupid with sleep, not yet clothed in his waking mind, was bundled into the canoe, and did not realize what had happened till he was drenched with the icy spray of a big sea, and heard Churchill snarling at him through the darkness:﻿—
+
+“Paddle, can’t you! Do you want to be swamped?”
+
+===Chinese===
+
+“「雅典人号」几点开？”丘吉尔问。
+
+“七点，星期二早上。”
+
+“好，”丘吉尔说，同时在那打着鼾的安东森的肋骨上敲起一串连珠鼓点。“你回怀特霍斯去。我们赶到前头，把「雅典人号」扣住。”
+
+安东森还让睡意泡得木呆呆的，神魂还没穿上醒来的衣裳，就被塞进了独木舟，直到一个大浪的冰冷水沫兜头浇下，又听见丘吉尔在黑暗里冲他咆哮，才明白出了什么事：——
+
+“划桨，你会不会！想叫船灌沉了吗？”
+
+===Original===
+
+Daylight found them at Caribou Crossing, the wind dying down, and Antonsen too far gone to dip a paddle. Churchill grounded the canoe on a quiet beach, where they slept. He took the precaution of twisting his arm under the weight of his head. Every few minutes the pain of the pent circulation aroused him, whereupon he would look at his watch and twist the other arm under his head. At the end of two hours he fought with Antonsen to rouse him. Then they started. Lake Bennett, thirty miles in length, was like a millpond; but, halfway across, a gale from the south smote them and turned the water white. Hour after hour they repeated the struggle on Tagish, over the side, pulling and shoving on the canoe, up to their waists and necks, and over their heads, in the icy water; toward the last the good-natured giant played completely out. Churchill drove him mercilessly; but when he pitched forward and bade fair to drown in three feet of water, the other dragged him into the canoe. After that, Churchill fought on alone, arriving at the police post at the head of Bennett in the early afternoon. He tried to help Antonsen out of the canoe, but failed. He listened to the exhausted man’s heavy breathing, and envied him when he thought of what he himself had yet to undergo. Antonsen could lie there and sleep; but he, behind time, must go on over mighty Chilcoot and down to the sea. The real struggle lay before him, and he almost regretted the strength that resided in his frame because of the torment it could inflict upon that frame.
+
+Churchill pulled the canoe up on the beach, seized Bondell’s grip, and started on a limping dogtrot for the police post.
+
+“There’s a canoe down there, consigned to you from Dawson,” he hurled at the officer who answered his knock. “And there’s a man in it pretty near dead. Nothing serious; only played out. Take care of him. I’ve got to rush. Goodbye. Want to catch the *Athenian*.”
+
+===Chinese===
+
+天亮时，他们到了卡里布克罗辛（Caribou Crossing），风势渐息，安东森也垮得连一桨都插不动了。丘吉尔把独木舟搁上一处僻静的湖滩，两人就在那儿睡了。他防了一手，把一条胳膊拧过来垫在头底下，让脑袋的分量压着它。每隔几分钟，血脉壅塞的胀痛就把他弄醒，他便看看表，换另一条胳膊垫到头下。两个钟头一到，他跟安东森纠缠了一场，才把他弄醒。然后他们动身了。贝内特湖长三十英里，平静得像口磨坊水池；可是刚过中流，一阵南来的大风劈头打下，把湖水打成了白色。一个钟头又一个钟头，他们重演塔吉什湖上的苦斗：翻舷下水，又拉又推，在冰水里没腰、没颈、没顶；到末了，那好脾气的巨人彻底垮了。丘吉尔毫不留情地驱赶他；可等他一个前扑，眼看要淹死在三英尺深的水里，又把他拖进了舟中。打那以后，丘吉尔独自苦战，午后不久，赶到了贝内特湖头的骑警哨所。他想把安东森扶下船，没扶动。他听着那精疲力竭的人沉重的喘息，想到自己前头还要受的罪，竟羡慕起他来。安东森可以躺在那儿睡；他却不行——他误了时辰，还必须翻过巍峨的奇尔库特山（Chilcoot），一路下到海边。真正的苦斗还在前头；他几乎悔恨自己这副筋骨里住着的那股力气，因为它能加给这副筋骨的折磨太大了。
+
+丘吉尔把独木舟拖上湖滩，抓起邦德尔的提包，一瘸一拐地小跑着奔骑警哨所去。
+
+“下头有一条独木舟，是道森托运给你们的，”他冲着应门的警员甩下这话。“舟里还有个人，快死了。不碍事，只是累垮了。照看一下他。我得赶路。再见。要去追「雅典人号」。”
+
+===Original===
+
+A mile portage connected Lake Bennett and Lake Linderman, and his last words he flung back after him as he resumed the trot. It was a very painful trot, but he clenched his teeth and kept on, forgetting his pain most of the time in the fervent heat with which he regarded the gripsack. It was a severe handicap. He swung it from one hand to the other, and back again. He tucked it under his arm. He threw one hand over the opposite shoulder, and the bag bumped and pounded on his back as he ran along. He could scarcely hold it in his bruised and swollen fingers, and several times he dropped it. Once, in changing from one hand to the other, it escaped his clutch and fell in front of him, tripped him up, and threw him violently to the ground.
+
+At the far end of the portage he bought an old set of pack-straps for a dollar, and in them he swung the grip. Also, he chartered a launch to run him the six miles to the upper end of Lake Linderman, where he arrived at four in the afternoon. The *Athenian* was to sail from Dyea next morning at seven. Dyea was twenty-eight miles away, and between towered Chilcoot. He sat down to adjust his footgear for the long climb, and woke up. He had dozed the instant he sat down, though he had not slept thirty seconds. He was afraid his next doze might be longer, so he finished fixing his footgear standing up. Even then he was overpowered for a fleeting moment. He experienced the flash of unconsciousness; becoming aware of it, in midair, as his relaxed body was sinking to the ground and as he caught himself together, he stiffened his muscles with a spasmodic wrench, and escaped the fall. The sudden jerk back to consciousness left him sick and trembling. He beat his head with the heel of his hand, knocking wakefulness into the numbed brain.
+
+Jack Burns’s pack-train was starting back light for Crater Lake, and Churchill was invited to a mule. Burns wanted to put the gripsack on another animal, but Churchill held on to it, carrying it on his saddle-pommel. But he dozed, and the grip persisted in dropping off the pommel, one side or the other, each time wakening him with a sickening start. Then, in the early darkness, Churchill’s mule brushed him against a projecting branch that laid his cheek open. To cap it, the mule blundered off the trail and fell, throwing rider and gripsack out upon the rocks. After that, Churchill walked, or stumbled rather, over the apology for a trail, leading the mule. Stray and awful odours, drifting from each side of the trail, told of the horses that had died in the rush for gold. But he did not mind. He was too sleepy. By the time Long Lake was reached, however, he had recovered from his sleepiness; and at Deep Lake he resigned the gripsack to Burns. But thereafter, by the light of the dim stars, he kept his eyes on Burns. There were not going to be any accidents with that bag.
+
+===Chinese===
+
+一条一英里的转运陆路连着贝内特湖和林德曼湖（Lake Linderman），他重新撒开小跑的时候，最后这几句话是甩在身后扔回去的。这小跑苦不堪言，可他咬紧牙关不停步，大半时候连疼都忘了——他全副心神都火辣辣地盯在那只提包上。那是个不轻的累赘。他把它从一只手倒到另一只手，又倒回来。他把它夹在腋下。他把一只手搭过对面的肩，让那包在他跑动时磕磕碰碰地砸在背上。他那青肿的指头几乎攥不住它，好几次脱了手。有一回换手，它挣脱了他的掌握，掉在他身前，绊了他一跤，把他狠狠掼在地上。
+
+到了转运陆路的那一头，他花一块钱买下一副旧的背货带，把提包吊在带上背着。他还雇了一条小汽艇，送他六英里水路，到林德曼湖的上端，下午四点到了那里。「雅典人号」明早七点要从迪亚启航。迪亚远在二十八英里之外，中间矗立着奇尔库特山。他坐下来整顿鞋袜，好应付漫长的爬坡——一坐下就醒了。原来他刚坐下就打起了盹，虽然统共没睡上三十秒。他怕下一个盹会更长，便站着把鞋袜整顿完。饶是这样，还是有一瞬间被击倒了。他体验了那道失去知觉的闪光；等他觉察过来，人已在半空，松弛的身子正往地上沉，他把全身猛地一收一绷，才没有摔下去。这一下猛地拽回知觉，弄得他又恶心又发抖。他用手掌根敲自己的脑袋，把清醒敲进麻木的脑子里去。
+
+杰克·伯恩斯（Jack Burns）的驮队正空着驮子返回克雷特湖（Crater Lake），丘吉尔受邀分得一头骡子骑。伯恩斯想把提包放到另一头牲口上，丘吉尔不撒手，把它挂在鞍头上驮着。可他一路打盹，那包偏一个劲儿地从鞍头往这边滑、往那边滑，每回都叫他一阵反胃地惊醒。接着，天刚擦黑，丘吉尔的骡子把他往一根横出的树枝上蹭，把他的脸颊豁开了一道口子。更糟的是，骡子又失蹄栽下道，摔了一跤，把骑的人和提包一齐甩在石头上。打那以后，丘吉尔牵着骡子，在那条勉强算是路的东西上走——不如说是深一脚浅一脚地蹭。道旁两侧不时飘来一阵阵骇人的恶臭，那是淘金狂潮中倒毙的马匹发出的。可他不在乎。他太困了。不过，到了长湖（Long Lake），他的睡意总算过去了；到了深湖（Deep Lake），他把提包交给了伯恩斯。可是从此以后，他借着幽暗的星光，眼睛就没离开过伯恩斯。那只包，绝不容出半点岔子。
+
+===Original===
+
+At Crater Lake, the pack-train went into camp, and Churchill, slinging the grip on his back, started the steep climb for the summit. For the first time, on that precipitous wall, he realized how tired he was. He crept and crawled like a crab, burdened by the weight of his limbs. A distinct and painful effort of will was required each time he lifted a foot. An hallucination came to him that he was shod with lead, like a deep-sea diver, and it was all he could do to resist the desire to reach down and feel the lead. As for Bondell’s gripsack, it was inconceivable that forty pounds could weigh so much. It pressed him down like a mountain, and he looked back with unbelief to the year before, when he had climbed that same pass with a hundred and fifty pounds on his back. If those loads had weighed a hundred and fifty pounds, then Bondell’s grip weighed five hundred.
+
+The first rise of the divide from Crater Lake was across a small glacier. Here was a well-defined trail. But above the glacier, which was also above timberline, was naught but a chaos of naked rock and enormous boulders. There was no way of seeing the trail in the darkness, and he blundered on, paying thrice the ordinary exertion for all that he accomplished. He won the summit in the thick of howling wind and driving snow, providentially stumbling upon a small, deserted tent, into which he crawled. There he found and bolted some ancient fried potatoes and half a dozen raw eggs.
+
+When the snow ceased and the wind eased down, he began the almost impossible descent. There was no trail, and he stumbled and blundered, often finding himself, at the last moment, on the edge of rocky walls and steep slopes the depth of which he had no way of judging. Part way down, the stars clouded over again, and in the consequent obscurity he slipped and rolled and slid for a hundred feet, landing bruised and bleeding on the bottom of a large shallow hole. From all about him arose the stench of dead horses. The hole was handy to the trail, and the packers had made a practice of tumbling into it their broken and dying animals. The stench overpowered him, making him deadly sick, and as in a nightmare he scrambled out. Halfway up, he recollected Bondell’s gripsack. It had fallen into the hole with him; the pack-strap had evidently broken, and he had forgotten it. Back he went into the pestilential charnel-pit, where he crawled around on hands and knees and groped for half an hour. Altogether he encountered and counted seventeen dead horses (and one horse still alive that he shot with his revolver) before he found Bondell’s grip. Looking back upon a life that had not been without valour and achievement, he unhesitatingly declared to himself that this return after the grip was the most heroic act he had ever performed. So heroic was it that he was twice on the verge of fainting before he crawled out of the hole.
+
+===Chinese===
+
+到了克雷特湖，驮队扎下营，丘吉尔把提包往背上一背，开始朝山顶陡峭地攀去。在这面陡壁上，他头一回认清了自己有多疲惫。他像只螃蟹似的爬着挪着，四肢的分量都成了负担。每抬一次脚，都得下一道分明而痛楚的决心。一阵幻觉袭来：他脚上穿着铅靴，像个深海潜水员，他费了好大的劲才忍住伸手下去摸摸那铅的欲望。至于邦德尔的提包，四十磅竟能有这般重法，简直不可思议。它像一座山压着他；他不敢相信地回想头一年的光景——那时他背着一百五十磅，翻过这同一道山口。倘若那些驮子重一百五十磅，那么邦德尔的提包就重五百磅。
+
+从克雷特湖上分水岭的头一道坡，要横穿一座小冰川。这里有一条清晰的道。可冰川以上，也就是林木线以上，就只剩赤裸的岩石和巨砾的一片混沌。黑暗里没法辨认路径，他乱闯着往前走，每前进一步都付出三倍的气力。他在狂风怒号、飞雪扑面中登上了山顶，天可怜见，一头撞见一顶无人的小帐篷，便爬了进去。他在里面找到并吞下了几块陈年的煎土豆，和半打生鸡蛋。
+
+雪住了，风也缓了，他开始这趟几乎不可能的下山。没有路，他跌跌撞撞、乱冲乱闯，常常在最后一刻才发现，自己正站在石壁和陡坡的边上，深浅全无从判断。下到半途，星星又被云遮没，在随之而来的昏黑里，他脚下一滑，连滚带溜跌了一百英尺，带着一身淤伤和血，落在一个大浅坑的坑底。四面八方升腾起死马的恶臭。这坑就在道旁边，赶驮子的人惯常把摔残的、垂死的牲口扔进去。恶臭压倒了他，熏得他五内翻腾，他像在噩梦里似的拼命爬了出去。爬到半坡，他想起了邦德尔的提包。它是跟他一道跌进坑里的；背带显然断了，而他竟把它忘了。他折回那瘟疫般的马尸坑，在里头手脚并用地爬来爬去，摸索了半个钟头。他先后遭遇、并数出了十七匹死马（还有一匹没断气的，他用左轮枪给了它一枪），才找到邦德尔的提包。回首平生——那也并非没有豪勇与建树——他毫不迟疑地对自己断言：这趟回身去取提包，是他此生干过的最英勇的壮举。这壮举英勇到什么地步呢——还没爬出坑，他就两回险些晕了过去。
+
+===Original===
+
+By the time he had descended to the Scales, the steep pitch of Chilcoot was past, and the way became easier. Not that it was an easy way, however, in the best of places; but it became a really possible trail, along which he could have made good time if he had not been worn out, if he had had light with which to pick his steps, and if it had not been for Bondell’s gripsack. To him, in his exhausted condition, it was the last straw. Having barely strength to carry himself along, the additional weight of the grip was sufficient to throw him nearly every time he tripped or stumbled. And when he escaped tripping, branches reached out in the darkness, hooked the grip between his shoulders, and held him back.
+
+His mind was made up that if he missed the *Athenian* it would be the fault of the gripsack. In fact, only two things remained in his consciousness﻿—Bondell’s grip and the steamer. He knew only those two things, and they became identified, in a way, with some stern mission upon which he had journeyed and toiled for centuries. He walked and struggled on as in a dream. As part of the dream was his arrival at Sheep Camp. He stumbled into a saloon, slid his shoulders out of the straps, and started to deposit the grip at his feet. But it slipped from his fingers and struck the floor with a heavy thud that was not unnoticed by two men who were just leaving. Churchill drank a glass of whisky, told the barkeeper to call him in ten minutes, and sat down, his feet on the grip, his head on his knees.
+
+So badly did his misused body stiffen, that when he was called it required another ten minutes and a second glass of whisky to unbend his joints and limber up the muscles.
+
+===Chinese===
+
+下到秤台（the Scales）时，奇尔库特最陡的一段坡已经过去，路好走些了。倒不是说这条路就是在顶好的地段也好走；而是它总算成了一条真正可行的道，若不是他已筋疲力尽，若不是他没有亮光好挑拣落脚处，若不是为了邦德尔那只提包，他本可以在这条道上赶出好脚程的。在他眼下这耗竭的境地，那包就是压垮骆驼的最后一根稻草。他连拖着自己走的力气都勉强，提包这一点额外的分量，就足以在他每次绊脚、踉跄的时候把他掼倒。就算躲过了绊脚，黑暗里还有枝条伸出来，钩住他两肩之间的提包，把他往回拽。
+
+他打定了主意：要是误了「雅典人号」，那就是提包的罪过。实际上，他的意识里只剩下两样东西——邦德尔的提包，和那条轮船。他只知道这两样东西，而在某种意义上，它们已经同一桩庄严的使命合为一体，为着这使命，他已经跋涉劳苦了几个世纪。他像在梦里一样走着、挣扎着。这梦的一部分，是他到了羊营（Sheep Camp）。他跌跌撞撞进了一家酒馆，肩膀从背带里褪出来，正要把提包放在脚边。可它从手指间滑脱，砰的一声闷响砸在地板上，这声响没有逃过两个正要离去的人。丘吉尔灌下一杯威士忌，嘱咐酒保十分钟后叫醒他，坐了下来，脚踩着提包，头伏在膝上。
+
+他那被作践透了的身子僵得那样厉害，以至被叫醒之后，还得再花上十分钟、再灌一杯威士忌，才把关节掰开、把肌肉活动起来。
+
+===Original===
+
+“Hey not that way!” the barkeeper shouted, and then went after him and started him through the darkness toward Canyon City. Some little husk of inner consciousness told Churchill that the direction was right, and, still as in a dream, he took the canyon trail. He did not know what warned him, but after what seemed several centuries of travelling, he sensed danger and drew his revolver. Still in the dream, he saw two men step out and heard them halt him. His revolver went off four times, and he saw the flashes and heard the explosions of their revolvers. Also, he was aware that he had been hit in the thigh. He saw one man go down, and, as the other came for him, he smashed him a straight blow with the heavy revolver full in the face. Then he turned and ran. He came from the dream shortly afterward, to find himself plunging down the trail at a limping lope. His first thought was for the gripsack. It was still on his back. He was convinced that what had happened was a dream till he felt for his revolver and found it gone. Next he became aware of a sharp stinging of his thigh, and after investigating, he found his hand warm with blood. It was a superficial wound, but it was incontestable. He became wider awake, and kept up the lumbering run to Canyon City.
+
+He found a man, with a team of horses and a wagon, who got out of bed and harnessed up for twenty dollars. Churchill crawled in on the wagon-bed and slept, the gripsack still on his back. It was a rough ride, over water-washed boulders down the Dyea Valley; but he roused only when the wagon hit the highest places. Any altitude of his body above the wagon-bed of less than a foot did not faze him. The last mile was smooth going, and he slept soundly.
+
+He came to in the grey dawn, the driver shaking him savagely and howling into his ear that the *Athenian* was gone. Churchill looked blankly at the deserted harbour.
+
+===Chinese===
+
+“嘿，不是那边！”酒保喊道，接着又追上他，把他打发进黑暗里，往峡谷城（Canyon City）去。内心意识的一点残壳告诉丘吉尔，方向没有错，于是他仍旧像在梦里，踏上了峡谷小道。他不知道是什么警示了他，可是走了仿佛有几个世纪之后，他嗅出了危险，拔出左轮枪。还在梦里，他看见两个人闪身出来，听见他们喝令他站住。他的左轮枪响了四下，他看见对面枪口的火光，听见他们左轮枪的炸响。他还觉出自己大腿上挨了一枪。他看见一个人倒了下去；另一个朝他扑来时，他抡起那把沉重的左轮枪，照那张脸正正地砸了一记直拳。然后他转身跑了。不久，他从梦里醒来，发现自己正一瘸一拐、大步流星地顺着道往山下冲。他头一个念头是提包。它还在背上。他起先认定方才发生的一切是场梦，直到伸手去摸左轮枪，才发现枪没了。接着他觉出大腿上一阵尖锐的刺痛，一探查，摸到一手温热的血。伤得不深，却无可置疑。他彻底醒了过来，迈着沉重蹒跚的步子，一路跑到了峡谷城。
+
+他找到一个人，有一队马和一辆车，那人为了二十块钱下了床，套好了马。丘吉尔爬进车斗里睡觉，提包还背在背上。这一路颠得厉害，顺着迪亚山谷碾过被水冲刷的圆石；可只有车轮撞上最高的坎时，他才醒一醒。他的身子只要不弹离车斗一英尺以上，就惊不动他。最后一英里路平平坦坦，他睡得死沉。
+
+灰蒙蒙的黎明里他醒了过来，车夫正狠命地摇他，对着他的耳朵嚎：「雅典人号」开走了。丘吉尔木然望着空荡荡的港口。
+
+===Original===
+
+“There’s a smoke over at Skaguay,” the man said.
+
+Churchill’s eyes were too swollen to see that far, but he said: “It’s she. Get me a boat.”
+
+The driver was obliging and found a skiff, and a man to row it for ten dollars, payment in advance. Churchill paid, and was helped into the skiff. It was beyond him to get in by himself. It was six miles to Skaguay, and he had a blissful thought of sleeping those six miles. But the man did not know how to row, and Churchill took the oars and toiled for a few more centuries. He never knew six longer and more excruciating miles. A snappy little breeze blew up the inlet and held him back. He had a gone feeling at the pit of the stomach, and suffered from faintness and numbness. At his command, the man took the bailer and threw salt water into his face.
+
+The *Athenian*’s anchor was up-and-down when they came alongside, and Churchill was at the end of his last remnant of strength.
+
+===Chinese===
+
+“斯卡圭（Skaguay）那边有一股烟。”那人说。
+
+丘吉尔的眼睛肿得望不了那么远，可他还是说：“是她。给我弄条船来。”
+
+车夫热心肠，找来一条小划子，还找来一个划船的人，要价十块，先付。丘吉尔付了钱，让人搀进了划子。他自己一个人已经上不去船了。到斯卡圭有六英里，他美滋滋地盘算着，这六英里可以在睡梦里过去。可那人不会划船，丘吉尔接过桨来，又苦熬了几个世纪。他这辈子还没见识过比这更长、更折磨人的六英里。一阵脆生生的小风顺着海湾吹上来，拽住他不放。他心口底下虚得发空，一阵阵发晕、发麻。他一声令下，那人操起水瓢，舀起咸水泼在他脸上。
+
+他们靠拢船舷的时候，「雅典人号」的锚链已经吊得笔直，眼看就要起锚，而丘吉尔也把最后一丝残余的力气使到了头。
+
+===Original===
+
+“Stop her! Stop her!” he shouted hoarsely.
+
+“Important message! Stop her!”
+
+Then he dropped his chin on his chest and slept. When half a dozen men started to carry him up the gangplank, he awoke, reached for the grip, and clung to it like a drowning man.
+
+On deck he became a centre of horror and curiosity. The clothing in which he had left White Horse was represented by a few rags, and he was as frayed as his clothing. He had travelled for fifty-five hours at the top notch of endurance. He had slept six hours in that time, and he was twenty pounds lighter than when he started. Face and hands and body were scratched and bruised, and he could scarcely see. He tried to stand up, but failed, sprawling out on the deck, hanging on to the gripsack, and delivering his message.
+
+“Now, put me to bed,” he finished; “I’ll eat when I wake up.”
+
+===Chinese===
+
+“拦住她！拦住她！”他嘶哑地喊。
+
+“要紧的口信！拦住她！”
+
+说完，他下巴一垂抵在胸口，睡着了。六个人动手把他抬上跳板时，他醒了，伸手就去抓提包，像溺水的人一样死死攥住不放。
+
+到了甲板上，他成了惊骇与好奇的一个中心。他从怀特霍斯动身时穿的那身衣裳，如今只剩几条破布；他本人也和那身衣裳一样褴褛。他以耐力的极限赶了五十五个钟头的路。这中间他睡了六个钟头，人比动身时轻了二十磅。脸、手和周身尽是划伤和淤伤，眼睛几乎睁不开。他想站起来，没成，摊开在甲板上，攥住提包不放，说出了他的口信。
+
+“好了，把我弄上床去吧，”末了他说；“醒了再吃。”
+
+===Original===
+
+They did him honour, carrying him down in his rags and dirt and depositing him and Bondell’s grip in the bridal chamber, which was the biggest and most luxurious stateroom in the ship. Twice he slept the clock around, and he had bathed and shaved and eaten and was leaning over the rail smoking a cigar when the two hundred pilgrims from White Horse came alongside.
+
+By the time the *Athenian* arrived in Seattle, Churchill had fully recuperated, and he went ashore with Bondell’s grip in his hand. He felt proud of that grip. To him it stood for achievement and integrity and trust. “I’ve delivered the goods,” was the way he expressed these various high terms to himself. It was early in the evening, and he went straight to Bondell’s home. Louis Bondell was glad to see him, shaking hands with both hands at the same time and dragging him into the house.
+
+“Oh, thanks, old man; it was good of you to bring it out,” Bondell said when he received the gripsack.
+
+He tossed it carelessly upon a couch, and Churchill noted with an appreciative eye the rebound of its weight from the springs. Bondell was volleying him with questions.
+
+===Chinese===
+
+大家给了他体面，就让他那样一身破烂污垢，把他抬了下去，连他带邦德尔的提包，一起安置在新房里——那是全船最大、最豪华的特等舱。他两度一觉睡足了一整个昼夜，然后洗了澡，刮了脸，吃了饭，正倚着栏杆抽雪茄，从怀特霍斯来的那两百名淘金客靠上了船。
+
+「雅典人号」抵达西雅图（Seattle）的时候，丘吉尔已经完全复原，他手里提着邦德尔的提包下了船。他为那只提包感到自豪。在他心里，它代表着功业、信义，和所托。“我把货送到了。”——他就是用这一句话，把这些种种崇高的字眼对自己说了一遍。天刚擦黑，他径直去了邦德尔家。路易斯·邦德尔见到他很高兴，两只手一齐握上来，把他拽进屋里。
+
+“哎呀，多谢，老伙计；难为你把它带出来了。”邦德尔接过提包时说。
+
+他随手把它往沙发上一丢，丘吉尔用行家的眼光，注意到弹簧承住那分量时往下一沉、又弹了回来。邦德尔连珠炮似的朝他发问。
+
+===Original===
+
+“How did you make out? How’re the boys? What became of Bill Smithers? Is Del Bishop still with Pierce? Did he sell my dogs? How did Sulphur Bottom show up? You’re looking fine. What steamer did you come out on?”
+
+To all of which Churchill gave answer, till half an hour had gone by and the first lull in the conversation had arrived.
+
+“Hadn’t you better take a look at it?” he suggested, nodding his head at the gripsack.
+
+“Oh, it’s all right,” Bondell answered. “Did Mitchell’s dump turn out as much as he expected?”
+
+“I think you’d better look at it,” Churchill insisted. “When I deliver a thing, I want to be satisfied that it’s all right. There’s always the chance that somebody might have got into it when I was asleep, or something.”
+
+===Chinese===
+
+“你们过得怎么样？弟兄们都好吗？比尔·史密瑟斯（Bill Smithers）后来怎么了？德尔·毕晓普（Del Bishop）还跟着皮尔斯（Pierce）吗？他把我的狗卖了吗？硫磺滩（Sulphur Bottom）那边出息怎么样？你气色好得很。你是坐哪条船出来的？”
+
+这一连串的问题，丘吉尔一一作了答，直到半个钟头过去，谈话头一次出现了间歇。
+
+“你最好还是看它一眼吧？”他朝提包点了点头，提议道。
+
+“哦，没事的。”邦德尔答道。“米切尔（Mitchell）那堆囤的矿砂，淘出的金子赶得上他指望的数吗？”
+
+“我看你还是看一眼的好。”丘吉尔坚持道。“我送交一样东西，就要确知它安然无恙。保不齐我睡着的时候，有什么人翻过它，或者出点别的什么事。”
+
+===Original===
+
+“It’s nothing important, old man,” Bondell answered, with a laugh.
+
+“Nothing important,” Churchill echoed in a faint, small voice. Then he spoke with decision: “Louis, what’s in that bag? I want to know.”
+
+Louis looked at him curiously, then left the room and returned with a bunch of keys. He inserted his hand and drew out a heavy Colt’s revolver. Next came out a few boxes of ammunition for the revolver and several boxes of Winchester cartridges.
+
+Churchill took the gripsack and looked into it. Then he turned it upside down and shook it gently.
+
+===Chinese===
+
+“里面没什么要紧的东西，老伙计。”邦德尔笑着答道。
+
+“没什么要紧的东西。”丘吉尔用一种微弱细小的声音跟着念了一遍。随后他斩钉截铁地说：“路易斯，那只包里是什么？我要知道。”
+
+路易斯好奇地打量了他一阵，然后走出房间，拿回来一串钥匙。他把手伸进包里，掏出一把沉甸甸的柯尔特左轮枪（Colt）。接着掏出来的，是几盒配这枪的子弹，还有几盒温彻斯特连发枪（Winchester）的枪弹。
+
+丘吉尔拿过提包，朝里面看了看。然后把它倒过来，轻轻摇了摇。
+
+===Original===
+
+“The gun’s all rusted,” Bondell said. “Must have been out in the rain.”
+
+“Yes,” Churchill answered. “Too bad it got wet. I guess I was a bit careless.”
+
+He got up and went outside. Ten minutes later Louis Bondell went out and found him on the steps, sitting down, elbows on knees and chin on hands, gazing steadfastly out into the darkness.
+
+===Chinese===
+
+“枪全长锈了。”邦德尔说。“一定是淋过雨了。”
+
+“是啊。”丘吉尔答道。“淋湿了，可惜。想来是我有点儿大意。”
+
+他站起身，走了出去。十分钟以后，路易斯·邦德尔也走了出去，只见他坐在台阶上，肘抵着膝，下巴搁在手上，目不转睛地凝望着外面的黑暗。
+
+## To Build a Fire / 生火
+
+===Original===
+
+Day had broken cold and grey, exceedingly cold and grey, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and he paused for breath at the top, excusing the act to himself by looking at his watch. It was nine o’clock. There was no sun nor hint of sun, though there was not a cloud in the sky. It was a clear day, and yet there seemed an intangible pall over the face of things, a subtle gloom that made the day dark, and that was due to the absence of sun. This fact did not worry the man. He was used to the lack of sun. It had been days since he had seen the sun, and he knew that a few more days must pass before that cheerful orb, due south, would just peep above the skyline and dip immediately from view.
+
+The man flung a look back along the way he had come. The Yukon lay a mile wide and hidden under three feet of ice. On top of this ice were as many feet of snow. It was all pure white, rolling in gentle undulations where the ice-jams of the freeze-up had formed. North and south, as far as his eye could see, it was unbroken white, save for a dark hairline that curved and twisted from around the spruce-covered island to the south, and that curved and twisted away into the north, where it disappeared behind another spruce-covered island. This dark hairline was the trail﻿—the main trail﻿—that led south five hundred miles to the Chilcoot Pass, Dyea, and salt water; and that led north seventy miles to Dawson, and still on to the north a thousand miles to Nulato, and finally to St. Michael on Bering Sea, a thousand miles and half a thousand more.
+
+But all this﻿—the mysterious, far-reaching hairline trail, the absence of sun from the sky, the tremendous cold, and the strangeness and weirdness of it all﻿—made no impression on the man. It was not because he was long used to it. He was a newcomer in the land, a *chechaquo*, and this was his first winter. The trouble with him was that he was without imagination. He was quick and alert in the things of life, but only in the things, and not in the significances. Fifty degrees below zero meant eighty odd degrees of frost. Such fact impressed him as being cold and uncomfortable, and that was all. It did not lead him to meditate upon his frailty as a creature of temperature, and upon man’s frailty in general, able only to live within certain narrow limits of heat and cold; and from there on it did not lead him to the conjectural field of immortality and man’s place in the universe. Fifty degrees below zero stood for a bite of frost that hurt and that must be guarded against by the use of mittens, earflaps, warm moccasins, and thick socks. Fifty degrees below zero was to him just precisely fifty degrees below zero. That there should be anything more to it than that was a thought that never entered his head.
+
+===Chinese===
+
+天破晓时又冷又灰，冷极了，灰极了。就在这时辰，那人离开育空（Yukon）主干道，爬上一道高高的土崖，崖顶上有一条依稀难辨、少有人行的小路，向东穿过茂密的云杉林地。崖很陡，他爬到顶上停下来喘气，又看了看表，算是给自己找了个借口。九点钟了。天上没有太阳，也没有太阳的影子，可天上一丝云也没有。这是个晴天，然而万物之上仿佛蒙着一层无形的丧幕，一种说不清的幽暗使天色显得阴沉，这都是因为没有太阳。这个事实并不让那人操心。没有太阳他早就习惯了。他已经好多天没见过太阳，他也知道还得再过些日子，那轮喜洋洋的球体才会从正南方的地平线上探一探头，随即立刻隐没不见。
+
+那人回头朝来路扫了一眼。育空河横陈着，有一英里宽，藏在三英尺厚的冰下。冰上又覆着同样厚的雪。一片纯白，在封冻时冰坝拥起的地方泛着平缓的波浪。向南向北，极目所望，白色没有一丝间断，只有一道黑发丝般的细线，从南边云杉覆盖的小岛旁蜿蜒曲折地绕出来，又蜿蜒曲折地伸向北去，消失在另一座云杉覆盖的小岛后面。这道黑发丝般的细线就是那条道——主干道——向南五百英里，通往奇尔库特山口（Chilcoot Pass）、迪亚（Dyea）和咸水海滨；向北七十英里到道森（Dawson），再继续向北一千英里到努拉托（Nulato），最后通到白令海（Bering Sea）畔的圣迈克尔（St. Michael），整整一千英里，外加五百英里。
+
+然而这一切——那神秘而绵延千里的发丝般的道，天上没有太阳，彻骨的严寒，还有整个这一切的离奇和古怪——都没有在这人心里留下什么印象。这倒不是因为他早已处之泰然。他是这片土地上的新客，一个「切查阔」（*chechaquo*，行话里的「新手」），这是他过的头一个冬天。他的毛病在于没有想象力。对生活中的种种事务他敏锐而机警，但只限于事务本身，不及于事务的意义。零下五十度意味着冰点以下八十多度的严寒。这样的事实给他的印象无非是又冷又不舒服，仅此而已。它不会引他去冥想自己作为一种温度造物的脆弱，不会引他去冥想整个人类的脆弱——人只能在或冷或热的一定狭窄界限内生存；更不会由此再引到那个揣测的领域，去想不朽，想人在宇宙间的位置。零下五十度代表着一种咬人的冻痛，得靠连指手套、护耳、暖和的鹿皮鞋和厚袜子来提防。零下五十度，在他看来恰恰就是零下五十度。这里面还能有什么别的名堂，这种念头从来没进过他的脑袋。
+
+===Original===
+
+As he turned to go on, he spat speculatively. There was a sharp, explosive crackle that startled him. He spat again. And again, in the air, before it could fall to the snow, the spittle crackled. He knew that at fifty below spittle crackled on the snow, but this spittle had crackled in the air. Undoubtedly it was colder than fifty below﻿—how much colder he did not know. But the temperature did not matter. He was bound for the old claim on the left fork of Henderson Creek, where the boys were already. They had come over across the divide from the Indian Creek country, while he had come the roundabout way to take a look at the possibilities of getting out logs in the spring from the islands in the Yukon. He would be in to camp by six o’clock; a bit after dark, it was true, but the boys would be there, a fire would be going, and a hot supper would be ready. As for lunch, he pressed his hand against the protruding bundle under his jacket. It was also under his shirt, wrapped up in a handkerchief and lying against the naked skin. It was the only way to keep the biscuits from freezing. He smiled agreeably to himself as he thought of those biscuits, each cut open and sopped in bacon grease, and each enclosing a generous slice of fried bacon.
+
+He plunged in among the big spruce trees. The trail was faint. A foot of snow had fallen since the last sled had passed over, and he was glad he was without a sled, travelling light. In fact, he carried nothing but the lunch wrapped in the handkerchief. He was surprised, however, at the cold. It certainly was cold, he concluded, as he rubbed his numbed nose and cheekbones with his mittened hand. He was a warm-whiskered man, but the hair on his face did not protect the high cheekbones and the eager nose that thrust itself aggressively into the frosty air.
+
+At the man’s heels trotted a dog, a big native husky, the proper wolf-dog, grey-coated and without any visible or temperamental difference from its brother, the wild wolf. The animal was depressed by the tremendous cold. It knew that it was no time for travelling. Its instinct told it a truer tale than was told to the man by the man’s judgment. In reality, it was not merely colder than fifty below zero; it was colder than sixty below, than seventy below. It was seventy-five below zero. Since the freezing-point is thirty-two above zero, it meant that one hundred and seven degrees of frost obtained. The dog did not know anything about thermometers. Possibly in its brain there was no sharp consciousness of a condition of very cold such as was in the man’s brain. But the brute had its instinct. It experienced a vague but menacing apprehension that subdued it and made it slink along at the man’s heels, and that made it question eagerly every unwonted movement of the man as if expecting him to go into camp or to seek shelter somewhere and build a fire. The dog had learned fire, and it wanted fire, or else to burrow under the snow and cuddle its warmth away from the air.
+
+===Chinese===
+
+他转身要接着赶路，随手试探地啐了一口唾沫。啪的一声脆响，惊了他一跳。他又啐了一口。这一口还没落到雪上，就在半空里炸开了。他知道零下五十度时唾沫落在雪上会噼啪作响，可这口唾沫是在半空里炸响的。毫无疑问，天比零下五十度还冷——冷多少，他不知道。不过温度不要紧。他要到亨德森溪（Henderson Creek）左汊的老矿地上去，伙伴们已经在那儿了。他们是翻过分水岭、从印第安溪（Indian Creek）那边的地界过来的，他却绕了远路，来看看春天把育空河各岛上的木材放运出去有多大可能。六点钟他就能进营地；是得摸一会儿黑，不假，可伙伴们会在那儿，火会生得旺旺的，热腾腾的晚饭也会现成。至于午饭，他伸手按了按外套底下鼓起的那个包。它还在衬衫里面，裹在手帕里，贴着裸露的胸膛。只有这样才能让饼干不冻上。想到那些饼干，他自得其乐地笑了——每一块都剖开，浸透了咸肉油，里面还各夹着一大片煎咸肉。
+
+他一头扎进高大的云杉林。小道依稀难辨。上一张雪橇过去之后又下了一英尺厚的雪，他庆幸自己没带雪橇，轻装赶路。其实，除了手帕里包着的午饭，他什么也没带。不过这寒冷还是出乎他的意料。这天真冷，够呛，他一边这么下断语，一边用戴连指手套的手搓着冻麻的鼻子和颧骨。他是个满脸浓须的汉子，可脸上的毛发护不住高高的颧骨，也护不住那只一个劲儿往冰冷空气里扎的热切的鼻子。
+
+那人脚跟后面小跑着一条狗，一条本地土生的大哈士奇（husky），地地道道的狼犬，一身灰毛，跟它的兄弟野狼比，外形上看不出差别，脾性上也看不出差别。这畜生让这骇人的严寒压得没了精神。它知道，这不是赶路的时候。它的本能讲给它听的故事，比那人的判断讲给那人听的更真实。实际上，天岂止冷过零下五十度；它冷过零下六十度，冷过零下七十度。是零下七十五度。冰点是零上三十二度，这就是说，眼下有着冰点以下一百零七度的严寒。狗对温度计一无所知。它脑子里也许并没有那人脑子里那种关于「很冷」的鲜明意识。可这畜生有它的本能。它体验到一种模糊而带着威胁的不安，这不安慑服了它，叫它贴着那人的脚跟悄悄地走，又叫它急切地追问那人每一个反常的举动，仿佛指望着他扎营，或者到什么地方寻个躲避，生一堆火。这狗识得火，它想要火，要不然就钻进雪里挖个洞，把自己焐出的暖和窝起来，躲开这寒气。
+===Original===
+
+The frozen moisture of its breathing had settled on its fur in a fine powder of frost, and especially were its jowls, muzzle, and eyelashes whitened by its crystalled breath. The man’s red beard and moustache were likewise frosted, but more solidly, the deposit taking the form of ice and increasing with every warm, moist breath he exhaled. Also, the man was chewing tobacco, and the muzzle of ice held his lips so rigidly that he was unable to clear his chin when he expelled the juice. The result was that a crystal beard of the colour and solidity of amber was increasing its length on his chin. If he fell down it would shatter itself, like glass, into brittle fragments. But he did not mind the appendage. It was the penalty all tobacco-chewers paid in that country, and he had been out before in two cold snaps. They had not been so cold as this, he knew, but by the spirit thermometer at Sixty Mile he knew they had been registered at fifty below and at fifty-five.
+
+He held on through the level stretch of woods for several miles, crossed a wide flat of nigger-heads, and dropped down a bank to the frozen bed of a small stream. This was Henderson Creek, and he knew he was ten miles from the forks. He looked at his watch. It was ten o’clock. He was making four miles an hour, and he calculated that he would arrive at the forks at half-past twelve. He decided to celebrate that event by eating his lunch there.
+
+The dog dropped in again at his heels, with a tail drooping discouragement, as the man swung along the creek-bed. The furrow of the old sled-trail was plainly visible, but a dozen inches of snow covered the marks of the last runners. In a month no man had come up or down that silent creek. The man held steadily on. He was not much given to thinking, and just then particularly he had nothing to think about save that he would eat lunch at the forks and that at six o’clock he would be in camp with the boys. There was nobody to talk to and, had there been, speech would have been impossible because of the ice-muzzle on his mouth. So he continued monotonously to chew tobacco and to increase the length of his amber beard.
+
+===Chinese===
+
+它呼出的气息冻结成细霜粉末，附在皮毛上，尤其是下颚、口鼻和睫毛，都让它结晶的气息染白了。那人的红胡子和小髭也同样结了霜，只是结得更瓷实，冰霜积成了冰的形态，随着他呼出的每一口温热潮润的气息而越积越厚。还有，那人正嚼着烟草，那个冰做的口套把他的嘴箍得死死的，吐烟汁的时候没法子把下巴收拾干净。结果是，一副琥珀色、琥珀质地的冰晶胡子在他下巴上越挂越长。他要是一跤跌倒，这胡子准会像玻璃一样，摔成脆生生的碎片。可他并不嫌这件附属品碍事。在那个地方，这是所有嚼烟的人都得缴的罚金，他以前也在两场寒潮里出过门。他知道，那两回都不像这次这么冷，可凭六十英里（Sixty Mile）那儿的酒精温度计，他知道那两回都记录到了零下五十度和零下五十五度。
+
+他穿过一段平坦的林地，一连走了几英里，跨过一片宽阔的草墩（nigger-heads）地，又顺着一道崖坡下去，踏上一条小溪冻结的溪床。这就是亨德森溪，他知道，离分汊处还有十英里。他看了看表。十点钟。他正以每小时四英里的速度赶路，算下来十二点半能到分汊处。他决定就在那儿吃午饭，算是庆祝这件事。
+
+那人沿着溪床甩开步子，狗又耷拉着尾巴、一副垂头丧气的样子跟上了他的脚跟。旧雪橇道压出的沟辙还看得清清楚楚，只是最近一次橇板留下的印子，已经给一英尺厚的雪盖住了。一个月来，没有一个人在这条沉寂的溪上来来去去。那人稳步前行。他本来就不大爱动脑子，这会儿更没什么好想的，除了在分汊处吃午饭、六点钟同伙伴们一起进营这两件事。没有人可以搭话，就算有，嘴上箍着那个冰套子，话也说不成。于是他照旧没完没了地嚼着烟草，接着加长他那副琥珀色的胡子。
+
+===Original===
+
+Once in a while the thought reiterated itself that it was very cold and that he had never experienced such cold. As he walked along he rubbed his cheekbones and nose with the back of his mittened hand. He did this automatically, now and again changing hands. But rub as he would, the instant he stopped his cheekbones went numb, and the following instant the end of his nose went numb. He was sure to frost his cheeks; he knew that, and experienced a pang of regret that he had not devised a nose-strap of the sort Bud wore in cold snaps. Such a strap passed across the cheeks, as well, and saved them. But it didn’t matter much, after all. What were frosted cheeks? A bit painful, that was all; they were never serious.
+
+Empty as the man’s mind was of thoughts, he was keenly observant, and he noticed the changes in the creek, the curves and bends and timber-jams, and always he sharply noted where he placed his feet. Once, coming around a bend, he shied abruptly, like a startled horse, curved away from the place where he had been walking, and retreated several paces back along the trail. The creek he knew was frozen clear to the bottom﻿—no creek could contain water in that arctic winter﻿—but he knew also that there were springs that bubbled out from the hillsides and ran along under the snow and on top the ice of the creek. He knew that the coldest snaps never froze these springs, and he knew likewise their danger. They were traps. They hid pools of water under the snow that might be three inches deep, or three feet. Sometimes a skin of ice half an inch thick covered them, and in turn was covered by the snow. Sometimes there were alternate layers of water and ice-skin, so that when one broke through he kept on breaking through for a while, sometimes wetting himself to the waist.
+
+That was why he had shied in such panic. He had felt the give under his feet and heard the crackle of a snow-hidden ice-skin. And to get his feet wet in such a temperature meant trouble and danger. At the very least it meant delay, for he would be forced to stop and build a fire, and under its protection to bare his feet while he dried his socks and moccasins. He stood and studied the creek-bed and its banks, and decided that the flow of water came from the right. He reflected awhile, rubbing his nose and cheeks, then skirted to the left, stepping gingerly and testing the footing for each step. Once clear of the danger, he took a fresh chew of tobacco and swung along at his four-mile gait.
+
+===Chinese===
+
+时不时地，有个念头自己反复地冒上来：天真冷，冷得他从来没有经历过。他一边走，一边用连指手套的手背搓颧骨和鼻子。这个动作做得机械极了，不时换一只手。可任他怎么搓，手一停，颧骨立刻就麻了，紧接着鼻尖也麻了。他的脸颊是必定要冻伤的；这他知道，心里不免一阵懊悔，悔自己没做一条巴德（Bud）在寒潮天戴的那种护鼻带。那样一条带子还横着护住两颊，把脸颊也保全下来。不过到底不要紧。冻伤了脸颊又算什么？疼一阵罢了，从来算不得什么大事。
+
+那人脑子里虽然空空的，眼睛却尖得很，溪道的变化、拐弯、绕角、壅塞的木头，他一一看在眼里，脚往哪儿落，他也始终盯得分明。有一回，绕过一个弯，他猛地一惊，像匹受惊的马，从原先行走的地方闪开去，顺着来路退了好几步。他知道这溪是里里外外冻透了的——北极的冬天，没有一条溪存得住水——可他也知道，山腰上有泉眼汩汩地冒出来，在雪底下、在溪冰上面淌。他知道再冷的寒潮也冻不死这些泉水，也同样知道它们的厉害。它们是陷阱。它们在雪底下藏着水潭，潭水深可三英寸，也可达三英尺。有时一层半英寸厚的薄冰盖住水潭，冰上又盖着雪。有时水和薄冰一层隔一层，人破了一层，还要接连破上几层，有时一直湿到腰。
+
+他方才之所以惊得那样仓皇，缘故就在这里。他觉出了脚底下一软，听见了雪下薄冰的碎响。在这样的温度里打湿了脚，就意味着麻烦和危险。往轻里说也意味着耽搁，因为他不得不停下来生火，在火的掩护下光着脚，烤干袜子和鹿皮鞋。他站定下来，端详着溪床和两岸，断定水流是从右边过来的。他寻思了一会儿，搓着鼻子和脸颊，然后靠左边绕行，步步踩得小心翼翼，一步一步试着落点。一脱开险境，他重新咬了一大口烟，又迈开每小时四英里的步子走了下去。
+
+===Original===
+
+In the course of the next two hours he came upon several similar traps. Usually the snow above the hidden pools had a sunken, candied appearance that advertised the danger. Once again, however, he had a close call; and once, suspecting danger, he compelled the dog to go on in front. The dog did not want to go. It hung back until the man shoved it forward, and then it went quickly across the white, unbroken surface. Suddenly it broke through, floundered to one side, and got away to firmer footing. It had wet its forefeet and legs, and almost immediately the water that clung to it turned to ice. It made quick efforts to lick the ice off its legs, then dropped down in the snow and began to bite out the ice that had formed between the toes. This was a matter of instinct. To permit the ice to remain would mean sore feet. It did not know this. It merely obeyed the mysterious prompting that arose from the deep crypts of its being. But the man knew, having achieved a judgment on the subject, and he removed the mitten from his right hand and helped tear out the ice-particles. He did not expose his fingers more than a minute, and was astonished at the swift numbness that smote them. It certainly was cold. He pulled on the mitten hastily, and beat the hand savagely across his chest.
+
+At twelve o’clock the day was at its brightest. Yet the sun was too far south on its winter journey to clear the horizon. The bulge of the earth intervened between it and Henderson Creek, where the man walked under a clear sky at noon and cast no shadow. At half-past twelve, to the minute, he arrived at the forks of the creek. He was pleased at the speed he had made. If he kept it up, he would certainly be with the boys by six. He unbuttoned his jacket and shirt and drew forth his lunch. The action consumed no more than a quarter of a minute, yet in that brief moment the numbness laid hold of the exposed fingers. He did not put the mitten on, but, instead, struck the fingers a dozen sharp smashes against his leg. Then he sat down on a snow-covered log to eat. The sting that followed upon the striking of his fingers against his leg ceased so quickly that he was startled, he had had no chance to take a bite of biscuit. He struck the fingers repeatedly and returned them to the mitten, baring the other hand for the purpose of eating. He tried to take a mouthful, but the ice-muzzle prevented. He had forgotten to build a fire and thaw out. He chuckled at his foolishness, and as he chuckled he noted the numbness creeping into the exposed fingers. Also, he noted that the stinging which had first come to his toes when he sat down was already passing away. He wondered whether the toes were warm or numbed. He moved them inside the moccasins and decided that they were numbed.
+
+He pulled the mitten on hurriedly and stood up. He was a bit frightened. He stamped up and down until the stinging returned into the feet. It certainly was cold, was his thought. That man from Sulphur Creek had spoken the truth when telling how cold it sometimes got in the country. And he had laughed at him at the time! That showed one must not be too sure of things. There was no mistake about it, it was cold. He strode up and down, stamping his feet and threshing his arms, until reassured by the returning warmth. Then he got out matches and proceeded to make a fire. From the undergrowth, where high water of the previous spring had lodged a supply of seasoned twigs, he got his firewood. Working carefully from a small beginning, he soon had a roaring fire, over which he thawed the ice from his face and in the protection of which he ate his biscuits. For the moment the cold of space was outwitted. The dog took satisfaction in the fire, stretching out close enough for warmth and far enough away to escape being singed.
+
+===Chinese===
+
+接下来的两个钟头里，他又撞见几处同样的陷阱。通常，暗潭上头的雪面会现出下陷的、糖霜似的模样，把危险招示出来。可他又有一回差点儿着了道；还有一回，他疑心有危险，就逼着狗到前头走。狗不肯去。它赖着不动，直到那人把它往前一搡，它才快步跑过那片洁白无痕的雪面。突然它破了下去，扑腾着蹿向一边，逃到了结实的落脚处。它的前爪和前腿湿了，沾在毛上的水几乎立刻冻成了冰。它赶紧把腿上的冰舔掉，随后趴进雪里，动手把脚趾间结起的冰啃出来。这是本能使然。让冰留在趾间，脚就要受苦。这层道理它并不知道。它只是听从从它生命深处的幽秘洞穴里升起的那股神秘的驱策。可那人知道——这个题目他早有判断在先——他褪下右手的连指手套，帮着把冰碴抠了下来。他的手指露在外头不过一分钟，那劈头袭来的、来势飞快的麻木就叫他吃了一惊。这天可真冷。他慌忙戴上手套，狠狠地把那只手在胸口上来回捶。
+
+十二点钟，天到了一天里最亮的时候。然而太阳在冬季的行程里还偏南得很，够不着地平线。地球的弧面隔在它和亨德森溪之间，那人就在正午晴朗的天空底下走着，身后没有影子。十二点半，一分不差，他到了溪的分汊处。他为自己的脚程得意。照这样走下去，六点钟准能和伙伴们会合。他解开外套和衬衫，取出午饭。这番动作统共不过费了十五秒钟，可就在这短短一瞬，麻木已经攥住了裸露的手指。他没有把手套戴上，反倒把手指往腿上噼里啪啦猛撞了十几下。然后他坐到一根积雪的圆木上吃饭。手指撞腿之后的那阵刺痛，消退得那么快，快得叫他心惊，他连一口饼干都没来得及咬上。他把手指撞了一遍又一遍，塞回手套里，换出另一只手来吃东西。他想咬一大口，嘴上的冰套子不答应。他忘了先生个火，暖一暖。他嗤嗤地笑自己犯傻，笑着笑着，就觉出麻木正往裸露的那几根手指里爬。他还觉出，坐下时脚趾起初的那阵刺痛，这会儿已经过去了。他拿不准脚趾是暖的还是麻的。他在鹿皮鞋里动了动脚趾，断定是麻的。
+
+他慌忙戴上手套，站起身来。他有点儿怕了。他来回跺脚，跺到双脚又刺痛起来。这天可真冷，他想。硫磺溪（Sulphur Creek）来的人说这地方有时候会冷成什么样，说的原是实话。可他当时还笑话人家来着！可见凡事不可太自信。错不了，就是冷。他大步地来回走，跺着脚，抡着胳膊，直到回暖的暖气让他安了心。然后他掏出火柴，动手生火。灌木丛里，头年春汛冲积下一批干透的细枝，他从那儿取来了柴火。他从小处起头，仔仔细细地侍弄，不多时就生起了一堆旺火，在火上烤化了脸上的冰，又靠着火的庇护吃饼干。这一刻，太空的寒气算是被斗败了。狗在火边心满意足，舒展开来躺着，离火近得足以取暖，又远得足以不被燎着。
+===Original===
+
+When the man had finished, he filled his pipe and took his comfortable time over a smoke. Then he pulled on his mittens, settled the earflaps of his cap firmly about his ears, and took the creek trail up the left fork. The dog was disappointed and yearned back toward the fire. This man did not know cold. Possibly all the generations of his ancestry had been ignorant of cold, of real cold, of cold one hundred and seven degrees below freezing-point. But the dog knew; all its ancestry knew, and it had inherited the knowledge. And it knew that it was not good to walk abroad in such fearful cold. It was the time to lie snug in a hole in the snow and wait for a curtain of cloud to be drawn across the face of outer space whence this cold came. On the other hand, there was keen intimacy between the dog and the man. The one was the toil-slave of the other, and the only caresses it had ever received were the caresses of the whiplash and of harsh and menacing throat-sounds that threatened the whiplash. So the dog made no effort to communicate its apprehension to the man. It was not concerned in the welfare of the man; it was for its own sake that it yearned back toward the fire. But the man whistled, and spoke to it with the sound of whiplashes, and the dog swung in at the man’s heels and followed after.
+
+The man took a chew of tobacco and proceeded to start a new amber beard. Also, his moist breath quickly powdered with white his moustache, eyebrows, and lashes. There did not seem to be so many springs on the left fork of the Henderson, and for half an hour the man saw no signs of any. And then it happened. At a place where there were no signs, where the soft, unbroken snow seemed to advertise solidity beneath, the man broke through. It was not deep. He wetted himself halfway to the knees before he floundered out to the firm crust.
+
+He was angry, and cursed his luck aloud. He had hoped to get into camp with the boys at six o’clock, and this would delay him an hour, for he would have to build a fire and dry out his footgear. This was imperative at that low temperature﻿—he knew that much; and he turned aside to the bank, which he climbed. On top, tangled in the underbrush about the trunks of several small spruce trees, was a high-water deposit of dry firewood﻿—sticks and twigs principally, but also larger portions of seasoned branches and fine, dry, last-year’s grasses. He threw down several large pieces on top of the snow. This served for a foundation and prevented the young flame from drowning itself in the snow it otherwise would melt. The flame he got by touching a match to a small shred of birch-bark that he took from his pocket. This burned even more readily than paper. Placing it on the foundation, he fed the young flame with wisps of dry grass and with the tiniest dry twigs.
+
+===Chinese===
+
+那人吃罢，装上一斗烟，舒舒服服、从从容容地抽了一阵。然后他戴上手套，把帽子的护耳严严实实地扣在耳朵上，沿着溪边小路走上左汊。狗失望了，恋恋地回头朝着火堆张望。这个人不懂冷。说不定他祖上世世代代都没见识过冷，没见识过真正的冷，冰点以下一百零七度的冷。可狗懂；它全部的祖辈都懂，这份知识是它传家得来的。它知道，在这样骇人的严寒里四下赶路没有好处。这时候该舒舒服服卧在雪洞里，等一片云幕拉上太空的脸——寒气正是从那儿来的。话又说回来，狗和这人之间自有一种切近的默契。一方是另一方的苦役奴，它这辈子领受过的抚爱，只有鞭梢的抚爱，和那预示着鞭子的、恶狠狠的喉音。所以狗并不设法把它那份不安传给那人。它并不挂心那人的安危；它恋着那堆火，是为了它自己。可那人打了声呼哨，又拿鞭子似的声调呵斥它，狗便乖乖地拐回那人的脚跟后头，跟着走了。
+
+那人咬了一口烟草，动手蓄起一副新的琥珀色胡子。同时，他潮润的呼吸很快把小髭、眉毛和睫毛都扑上了一层白粉。亨德森溪左汊这边的泉似乎没有那么多，走了半个钟头，那人没见着一点儿泉的迹象。随后，事情就发生了。在一个毫无迹象的地方，柔软无痕的雪面底下仿佛明明白白是实实的，那人却一脚踏破了下去。水不深。他扑腾着挣到坚实的雪壳上，两条腿已湿到了膝盖一半。
+
+他火了，出声咒骂自己的运气。他本指望六点钟和伙伴们一起进营，这下要耽搁一个钟头，因为他得生火，烤干脚上这一套。在这样的低温里，这是非办不可的——这个道理他懂；他拐向崖坡，爬了上去。崖顶上，缠绕在几棵小云杉树干四周的灌木丛里，春汛冲积下一堆干柴——多半是枝条和细枝，也有较大截的干树枝，还有细细的、干干的隔年枯草。他往雪面上摔下几大块柴。这就算是打了底，免得初生的火苗陷进它自己融出来的雪窝里，把自己淹死。他从口袋里摸出一小片桦树皮，拿火柴一触，得了火苗。这东西比纸还容易着。他把它搁在柴底上，拿一绺绺干草和顶细的干枝去喂这新生的火苗。
+
+===Original===
+
+He worked slowly and carefully, keenly aware of his danger. Gradually, as the flame grew stronger, he increased the size of the twigs with which he fed it. He squatted in the snow, pulling the twigs out from their entanglement in the brush and feeding directly to the flame. He knew there must be no failure. When it is seventy-five below zero, a man must not fail in his first attempt to build a fire﻿—that is, if his feet are wet. If his feet are dry, and he fails, he can run along the trail for half a mile and restore his circulation. But the circulation of wet and freezing feet cannot be restored by running when it is seventy-five below. No matter how fast he runs, the wet feet will freeze the harder.
+
+All this the man knew. The old-timer on Sulphur Creek had told him about it the previous fall, and now he was appreciating the advice. Already all sensation had gone out of his feet. To build the fire he had been forced to remove his mittens, and the fingers had quickly gone numb. His pace of four miles an hour had kept his heart pumping blood to the surface of his body and to all the extremities. But the instant he stopped, the action of the pump eased down. The cold of space smote the unprotected tip of the planet, and he, being on that unprotected tip, received the full force of the blow. The blood of his body recoiled before it. The blood was alive, like the dog, and like the dog it wanted to hide away and cover itself up from the fearful cold. So long as he walked four miles an hour, he pumped that blood, willy-nilly, to the surface; but now it ebbed away and sank down into the recesses of his body. The extremities were the first to feel its absence. His wet feet froze the faster, and his exposed fingers numbed the faster, though they had not yet begun to freeze. Nose and cheeks were already freezing, while the skin of all his body chilled as it lost its blood.
+
+But he was safe. Toes and nose and cheeks would be only touched by the frost, for the fire was beginning to burn with strength. He was feeding it with twigs the size of his finger. In another minute he would be able to feed it with branches the size of his wrist, and then he could remove his wet footgear, and, while it dried, he could keep his naked feet warm by the fire, rubbing them at first, of course, with snow. The fire was a success. He was safe. He remembered the advice of the old-timer on Sulphur Creek, and smiled. The old-timer had been very serious in laying down the law that no man must travel alone in the Klondike after fifty below. Well, here he was; he had had the accident; he was alone; and he had saved himself. Those old-timers were rather womanish, some of them, he thought. All a man had to do was to keep his head, and he was all right. Any man who was a man could travel alone. But it was surprising, the rapidity with which his cheeks and nose were freezing. And he had not thought his fingers could go lifeless in so short a time. Lifeless they were, for he could scarcely make them move together to grip a twig, and they seemed remote from his body and from him. When he touched a twig, he had to look and see whether or not he had hold of it. The wires were pretty well down between him and his finger-ends.
+
+===Chinese===
+
+他干得又慢又仔细，对自己的险境心里雪亮。火苗渐渐旺了，他添的枝条也渐渐加粗。他蹲在雪里，把细枝从灌木丛的缠绕里一根根抽出来，径直喂进火里。他知道绝不能失手。零下七十五度的时候，人生火头一回尝试就绝不能失手——就是说，要是脚是湿的。脚若是干的，失了手，还能顺着小路跑上半英里，让血脉重新流通起来。可零下七十五度的时候，湿而渐冻的脚，任你怎么跑也缓不过血来。跑得再快，那双湿脚只会冻得更结实。
+
+这些他全知道。硫磺溪的那位老前辈头年秋天就跟他说起过，如今他正领教着这番忠告的分量。他双脚的知觉已经全没了。为了生火，他不得不褪下连指手套，手指很快就冻麻了。先前每小时四英里的步子，逼着他的心脏把血液泵到身体的表面，泵到四肢的末梢。可他一停下来，这台泵就缓了下来。太空的寒气扑向这颗行星毫无遮护的尖端，而他正站在这毫无遮护的尖端上，结结实实挨了这一记。他周身的血液在寒气面前退缩了。血液是活的，跟狗一样，也跟狗一样，想躲起来，想把自己掩起来，躲开这骇人的严寒。只要他还以每小时四英里的速度走着，他就身不由己地把血液泵到表面；可如今血退了潮，沉进身体的深处去了。四肢末梢最先觉出血液的撤离。他湿透的双脚冻得更快，裸露的手指麻得更快，虽然还没有开始冻结。鼻子和脸颊已经在冻了，周身的皮肤也随着血液的流失而一阵阵发冷。
+
+可他是安全的。脚趾、鼻子和脸颊不过让霜轻轻碰一碰罢了，火已经烧出劲道来了。他正往里添手指粗细的枝条。再过一分钟，他就能添手腕粗细的树枝了，到那时他就可以脱掉湿透的鞋袜，一面烤着它们，一面光着脚在火边取暖——当然，得先拿雪搓一搓脚。这火生成了。他安全了。他想起硫磺溪那位老前辈的忠告，笑了。老前辈板着脸立下过规矩：零下五十度以后，在克朗代克（Klondike），谁也不许独自赶路。瞧，他这不是好好的；出了岔子；就他孤身一个；可他把自己救了。那些老前辈啊，有几个未免太婆妈，他想。一个人只要脑子放得稳，就出不了事。是个男子汉的，就能独自赶路。只是叫人吃惊的是，他的脸颊和鼻子冻结得竟这样快。他也没想到，手指竟会在这么短的工夫里失了生气。它们确是没了生气，因为他几乎没法叫它们一齐使劲去攥一根细枝，它们仿佛离他的身子很远，离他这个人很远。碰着一根细枝的时候，他得用眼睛看，才知道自己抓住了没有。他和他指尖之间的线路，已经断得差不多了。
+
+===Original===
+
+All of which counted for little. There was the fire, snapping and crackling and promising life with every dancing flame. He started to untie his moccasins. They were coated with ice; the thick German socks were like sheaths of iron halfway to the knees; and the mocassin strings were like rods of steel all twisted and knotted as by some conflagration. For a moment he tugged with his numbed fingers, then, realizing the folly of it, he drew his sheath-knife.
+
+But before he could cut the strings, it happened. It was his own fault or, rather, his mistake. He should not have built the fire under the spruce tree. He should have built it in the open. But it had been easier to pull the twigs from the brush and drop them directly on the fire. Now the tree under which he had done this carried a weight of snow on its boughs. No wind had blown for weeks, and each bough was fully freighted. Each time he had pulled a twig he had communicated a slight agitation to the tree﻿—an imperceptible agitation, so far as he was concerned, but an agitation sufficient to bring about the disaster. High up in the tree one bough capsized its load of snow. This fell on the boughs beneath, capsizing them. This process continued, spreading out and involving the whole tree. It grew like an avalanche, and it descended without warning upon the man and the fire, and the fire was blotted out! Where it had burned was a mantle of fresh and disordered snow.
+
+The man was shocked. It was as though he had just heard his own sentence of death. For a moment he sat and stared at the spot where the fire had been. Then he grew very calm. Perhaps the old-timer on Sulphur Creek was right. If he had only had a trail-mate he would have been in no danger now. The trail-mate could have built the fire. Well, it was up to him to build the fire over again, and this second time there must be no failure. Even if he succeeded, he would most likely lose some toes. His feet must be badly frozen by now, and there would be some time before the second fire was ready.
+
+===Chinese===
+
+这一切全算不得什么。火就在那儿，噼噼啪啪地响，每一下跳动的火苗都在许诺着生机。他动手去解鹿皮鞋。鞋上裹满了冰；厚厚的德国绒袜到膝盖一半硬得像铁鞘；鞋带像一根根钢条，绞结成一团，仿佛遭过一场大火。他用冻麻的手指拽了片刻，随即醒悟到这是犯傻，便抽出了鞘刀。
+
+可还没等他割断鞋带，事情就发生了。这得怪他自己，或者不如说，怪他失算。他不该把火生在云杉树底下。他该生在空地上。可从灌木丛里抽出细枝，径直丢进火里，要省事得多。此刻，他这么做了的那棵树，枝头上正驮着满满的积雪。几个星期没刮过一丝风，每一根枝条都载得满满当当。他每抽一根细枝，就传给树身一次轻微的震颤——在他这方面，那震颤轻得无从察觉，可要酿成这场灾祸却绰绰有余。树的高处，一根枝条翻卸下了它驮着的雪。雪落在底下的枝条上，把那些枝条也压翻了。这个过程接连不断，扩散开来，牵动了整棵树。它像一场雪崩，越滚越大，毫无征兆地扑向那人和火堆，火被扑灭了！方才燃烧的地方，盖上了一层新落下的、乱糟糟的雪。
+
+那人惊呆了。这就像他刚听见对自己死刑的宣判。他坐着，呆呆地盯了一会儿火堆原先所在的地方。随后他变得非常镇定。硫磺溪的那位老前辈也许是对的。当初要是有个同路的伴儿，他这会儿就没有危险了。同伴可以把火生起来。唉，如今只好靠他自己从头再生一堆火了，而这第二回，万万失不得手。就算成了，他也多半要丢掉几个脚趾。他的脚这会儿一定冻得不轻，而第二堆火生好之前，还得熬上一阵子。
+===Original===
+
+Such were his thoughts, but he did not sit and think them. He was busy all the time they were passing through his mind, he made a new foundation for a fire, this time in the open; where no treacherous tree could blot it out. Next, he gathered dry grasses and tiny twigs from the high-water flotsam. He could not bring his fingers together to pull them out, but he was able to gather them by the handful. In this way he got many rotten twigs and bits of green moss that were undesirable, but it was the best he could do. He worked methodically, even collecting an armful of the larger branches to be used later when the fire gathered strength. And all the while the dog sat and watched him, a certain yearning wistfulness in its eyes, for it looked upon him as the fire-provider, and the fire was slow in coming.
+
+When all was ready, the man reached in his pocket for a second piece of birch-bark. He knew the bark was there, and, though he could not feel it with his fingers, he could hear its crisp rustling as he fumbled for it. Try as he would, he could not clutch hold of it. And all the time, in his consciousness, was the knowledge that each instant his feet were freezing. This thought tended to put him in a panic, but he fought against it and kept calm. He pulled on his mittens with his teeth, and threshed his arms back and forth, beating his hands with all his might against his sides. He did this sitting down, and he stood up to do it; and all the while the dog sat in the snow, its wolf-brush of a tail curled around warmly over its forefeet, its sharp wolf-ears pricked forward intently as it watched the man. And the man as he beat and threshed with his arms and hands, felt a great surge of envy as he regarded the creature that was warm and secure in its natural covering.
+
+After a time he was aware of the first faraway signals of sensation in his beaten fingers. The faint tingling grew stronger till it evolved into a stinging ache that was excruciating, but which the man hailed with satisfaction. He stripped the mitten from his right hand and fetched forth the birch-bark. The exposed fingers were quickly going numb again. Next he brought out his bunch of sulphur matches. But the tremendous cold had already driven the life out of his fingers. In his effort to separate one match from the others, the whole bunch fell in the snow. He tried to pick it out of the snow, but failed. The dead fingers could neither touch nor clutch. He was very careful. He drove the thought of his freezing feet; and nose, and cheeks, out of his mind, devoting his whole soul to the matches. He watched, using the sense of vision in place of that of touch, and when he saw his fingers on each side the bunch, he closed them﻿—that is, he willed to close them, for the wires were drawn, and the fingers did not obey. He pulled the mitten on the right hand, and beat it fiercely against his knee. Then, with both mittened hands, he scooped the bunch of matches, along with much snow, into his lap. Yet he was no better off.
+
+===Chinese===
+
+他心里转着这些念头，人可没有坐着干想。这些念头在脑子里过的时候，他手底下一直忙个不停：他给新火堆打新的底子，这回打在空地上，再不会有哪棵居心叵测的树来扑灭它了。接着，他从春汛的漂浮物里收拢干草和细枝。他的手指合不拢，没法把它们一根根抽出来，只能一把一把地捧。这样捧来的东西里，混着不少不该要的朽枝和青苔碎块，可他也只能做到这一步了。他干得有条不紊，甚至还搂了一抱较粗的树枝，预备等火势旺起来之后再添。这当儿，那条狗一直坐在旁边望着他，眼睛里带着一种渴望的、有所期待的神情，因为它把他看作供火的人，而火迟迟不来。
+
+一切就绪，那人伸手到口袋里去掏第二片桦树皮。他知道树皮就在那儿，手指虽然摸不出来，摸索之间却听得见它脆脆的窸窣声。他怎么试也攥不住它。而自始至终，他的意识里都横着一个明白：他的脚正在一分一秒地冻下去。这个念头眼看要叫他慌乱，可他抵住它，保持着镇定。他用牙齿把手套扯上去，来回抡着胳膊，使出全身的劲儿把双手往两肋上捶。他坐着捶过，又站起来捶；这中间，狗一直蹲在雪里，那条狼刷子似的大尾巴暖暖地蜷起来盖住前爪，一对尖尖的狼耳朵专注地朝前竖着，望着那人。那人一边捶打着、抡着胳膊和手，一边望着那畜生——它裹着天生的皮毛，又暖和，又安稳——心里涌起一阵大大的艳羡。
+
+过了一阵，他觉出那双挨了捶的手指有了知觉的最初、最遥远的信号。微弱的麻刺越来越强，最后变成一阵钻心的刺痛，可那人迎接它，满怀欢喜。他褪下右手的连指手套，取出那片桦树皮。裸露的手指很快又麻了。接着他掏出那一小把硫磺火柴。可那骇人的严寒早已把手指里的生命赶了出去。他想从火柴束里分出一根来，整把火柴却掉进了雪里。他想把它从雪里捡起来，没成功。死去的手指既碰不着，也攥不拢。他小心极了。他把脚在冻、鼻子在冻、脸颊在冻这些念头统统赶出脑子，把整个魂儿都扑在火柴上。他用眼睛代替触觉盯着看，看见手指落到了火柴束的两侧，便合拢它们——就是说，他命令它们合拢，因为线路已经断了，手指不听调遣。他给右手戴上手套，狠狠地在膝盖上捶。然后，他用两只戴手套的手，把那把火柴连同大量的雪一起捧进了怀里。可他的处境并没有好一点儿。
+
+===Original===
+
+After some manipulation he managed to get the bunch between the heels of his mittened hands. In this fashion he carried it to his mouth. The ice crackled and snapped when by a violent effort he opened his mouth. He drew the lower jaw in, curled the upper lip out of the way, and scraped the bunch with his upper teeth in order to separate a match. He succeeded in getting one, which he dropped on his lap. He was no better off. He could not pick it up. Then he devised a way. He picked it up in his teeth and scratched it on his leg. Twenty times he scratched before he succeeded in lighting it. As it flamed he held it with his teeth to the birch-bark. But the burning brimstone went up his nostrils and into his lungs, causing him to cough spasmodically. The match fell into the snow and went out.
+
+The old-timer on Sulphur Creek was right, he thought in the moment of controlled despair that ensued: after fifty below, a man should travel with a partner. He beat his hands, but failed in exciting any sensation. Suddenly he bared both hands, removing the mittens with his teeth. He caught the whole bunch between the heels of his hands. His arm-muscles not being frozen enabled him to press the hand-heels tightly against the matches. Then he scratched the bunch along his leg. It flared into flame, seventy sulphur matches at once! There was no wind to blow them out. He kept his head to one side to escape the strangling fumes, and held the blazing bunch to the birch-bark. As he so held it, he became aware of sensation in his hand. His flesh was burning. He could smell it. Deep down below the surface he could feel it. The sensation developed into pain that grew acute. And still he endured it, holding the flame of the matches clumsily to the bark that would not light readily because his own burning hands were in the way, absorbing most of the flame.
+
+At last, when he could endure no more, he jerked his hands apart. The blazing matches fell sizzling into the snow, but the birch-bark was alight. He began laying dry grasses and the tiniest twigs on the flame. He could not pick and choose, for he had to lift the fuel between the heels of his hands. Small pieces of rotten wood and green moss clung to the twigs, and he bit them off as well as he could with his teeth. He cherished the flame carefully and awkwardly. It meant life, and it must not perish. The withdrawal of blood from the surface of his body now made him begin to shiver, and he grew more awkward. A large piece of green moss fell squarely on the little fire. He tried to poke it out with his fingers, but his shivering frame made him poke too far, and he disrupted the nucleus of the little fire, the burning grasses and tiny twigs separating and scattering. He tried to poke them together again, but in spite of the tenseness of the effort, his shivering got away with him, and the twigs were hopelessly scattered. Each twig gushed a puff of smoke and went out. The fire-provider had failed. As he looked apathetically about him, his eyes chanced on the dog, sitting across the ruins of the fire from him, in the snow, making restless, hunching movements, slightly lifting one forefoot and then the other, shifting its weight back and forth on them with wistful eagerness.
+
+===Chinese===
+
+摆弄了一阵，他总算把那把火柴夹在了两只戴手套的手的掌根中间。他就这么把它凑到嘴边。他狠命一使劲张开嘴，冰噼里啪啦地炸响。他收进下颚，把上嘴唇卷开让路，用上牙刮那把火柴，想刮下一根来。他成功弄下了一根，掉在他怀里。他的处境并没有好一点儿。他捡不起它来。于是他想出一个法子。他用牙齿把它衔起来，往腿上划。划了二十下，才划着了。火苗一起，他用牙齿衔着它去凑桦树皮。可燃烧的硫磺直钻他的鼻孔，灌进他的肺，呛得他一阵阵痉挛地咳嗽。火柴掉进雪里，灭了。
+
+硫磺溪的那位老前辈是对的——在接下来那个强自克制着的绝望时刻，他这样想：零下五十度以后，人该带着伙伴赶路。他捶打双手，却唤不起半点知觉。突然他亮出双手，用牙齿褪掉了手套。他把整把火柴夹在两只手的掌根中间。胳膊上的肌肉还没有冻住，还能叫他把掌根紧紧压在火柴上。然后他把那把火柴往腿上划。呼啦一下全着了，七十根硫磺火柴一齐烧起来！没有风来吹熄它们。他把头偏向一侧，躲开那股呛死人的烟气，把烧得正旺的一把火柴凑向桦树皮。凑着的时候，他觉出手上有了知觉。他的肉在烧。他闻得见。皮肉底下的深处，他感觉得到。那知觉变成了疼，疼得越来越尖锐。他仍旧忍着，把火柴的火焰笨拙地抵在树皮上——树皮不容易着，因为他自己烧着的手正挡在中间，吸走了大半的火苗。
+
+终于，忍到再也忍不住，他把两手猛地一扯。烧着的火柴嘶嘶响着落进雪里，可桦树皮着了。他开始往火苗上铺干草和顶细的枝条。他没法挑挑拣拣，因为燃料只能夹在两个掌根中间搬运。细枝上粘着朽木碎块和青苔，他只能尽量用牙齿去咬掉。他小心翼翼又笨手笨脚地呵护着火苗。它意味着命，绝不能让它灭了。血液从身体表面撤退，这时叫他打起了寒战，动作越发笨拙。一大块青苔不偏不倚落在小火堆正中。他想用手指把它拨开，可打着颤的身子叫他拨过了头，把小火堆的核心捣散了，烧着的干草和细枝分了家，四散开去。他想再把它们拨拢，可任凭他怎么绷紧了劲，寒战还是制服了他，细枝散得没了指望。每一根细枝喷出一股烟，灭了。供火的人失手了。他神情木然地朝四下里张望，目光落在那条狗身上——狗坐在火堆残迹的对面，蹲在雪里，不安地拱动着身子，这只前爪微微抬一下，那只前爪再抬一下，把重心在两只爪子间急切地挪来挪去。
+
+===Original===
+
+The sight of the dog put a wild idea into his head. He remembered the tale of the man, caught in a blizzard, who killed a steer and crawled inside the carcass, and so was saved. He would kill the dog and bury his hands in the warm body until the numbness went out of them. Then he could build another fire. He spoke to the dog, calling it to him; but in his voice was a strange note of fear that frightened the animal, who had never known the man to speak in such way before. Something was the matter, and its suspicious nature sensed danger﻿—it knew not what danger but somewhere, somehow, in its brain arose an apprehension of the man. It flattened its ears down at the sound of the man’s voice, and its restless, hunching movements and the liftings and shiftings of its forefeet became more pronounced but it would not come to the man. He got on his hands and knees and crawled toward the dog. This unusual posture again excited suspicion, and the animal sidled mincingly away.
+
+The man sat up in the snow for a moment and struggled for calmness. Then he pulled on his mittens, by means of his teeth, and got upon his feet. He glanced down at first in order to assure himself that he was really standing up, for the absence of sensation in his feet left him unrelated to the earth. His erect position in itself started to drive the webs of suspicion from the dog’s mind; and when he spoke peremptorily, with the sound of whiplashes in his voice, the dog rendered its customary allegiance and came to him. As it came within reaching distance, the man lost his control. His arms flashed out to the dog, and he experienced genuine surprise when he discovered that his hands could not clutch, that there was neither bend nor feeling in the fingers. He had forgotten for the moment that they were frozen and that they were freezing more and more. All this happened quickly, and before the animal could get away, he encircled its body with his arms. He sat down in the snow, and in this fashion held the dog, while it snarled and whined and struggled.
+
+But it was all he could do, hold its body encircled in his arms and sit there. He realized that he could not kill the dog. There was no way to do it. With his helpless hands he could neither draw nor hold his sheath-knife nor throttle the animal. He released it, and it plunged wildly away, with tail between its legs, and still snarling. It halted forty feet away and surveyed him curiously, with ears sharply pricked forward. The man looked down at his hands in order to locate them, and found them hanging on the ends of his arms. It struck him as curious that one should have to use his eyes in order to find out where his hands were. He began threshing his arms back and forth, beating the mittened hands against his sides. He did this for five minutes, violently, and his heart pumped enough blood up to the surface to put a stop to his shivering. But no sensation was aroused in the hands. He had an impression that they hung like weights on the ends of his arms, but when he tried to run the impression down, he could not find it.
+
+===Chinese===
+
+看见这条狗，他脑子里冒出一个疯狂的念头。他想起一个故事：有个人让暴风雪困住，宰了一头阉牛，钻进牛尸里，就这样保住了性命。他要杀了这条狗，把两只手埋进那温热的躯体，直到麻木从手里褪出去。然后他就能再生一堆火。他开口唤狗，叫它过来；可他的声音里带着一种奇怪的惧意，把那畜生吓着了——它从没听这人用这样的腔调说过话。出事了，它多疑的天性嗅出了危险——什么危险它不知道，可不知在哪儿、不知怎么的，它脑子里对这个人升起了一股畏惧。听见那人的声音，它把耳朵贴伏下去，那不安的拱动、前爪的抬起和挪换愈发明显，可它不肯到那人跟前去。那人手脚并用地趴下，朝狗爬过去。这不同寻常的姿势又勾起了它的疑心，那畜生迈着小碎步，侧着身子躲开了。
+
+那人在雪里坐起身来，挣扎着定了定神。然后他用牙齿把手套扯上去，站了起来。他先低头看了一眼，好确信自己真的站起来了，因为双脚没了知觉，他和大地已经断了关联。他直立的姿态本身就开始把狗心里的疑团驱散了；等他厉声呵斥，嗓音里带着鞭子的声调，狗便照例表示了顺从，朝他走过来。等它走进够得着的距离，那人失控了。他的双臂猛地朝狗甩出去，随即他当真吃了一惊——他发现双手攥不拢了，手指既弯不动，也没有知觉。他一时忘了它们是冻了的，而且正越冻越深。这一切来得飞快，那畜生还没来得及逃开，他已用两条胳膊圈住了它的身子。他坐倒在雪里，就这样抱着狗，狗在他怀里咆哮、哀叫、挣扎。
+
+可他所能做的，也只有这些了：用胳膊圈着狗的身子，坐在那儿。他明白自己杀不了这条狗。没有法子下手。凭这双无用的手，他既拔不出也握不住鞘刀，更掐不死这畜生。他松开手，狗夹着尾巴疯了一样蹿出去，一路还在咆哮。它在四十英尺开外站住，好奇地打量他，尖耳朵警觉地朝前竖着。那人低头去看自己的手，好确定它们在哪儿，却发现它们坠在胳膊的末梢上。一个人竟要用眼睛才弄得清自己的手在哪儿，这事想来也怪。他开始来回抡胳膊，把戴手套的手往两肋上捶。他狠狠捶了五分钟，心脏泵上来足够的血，止住了寒战。可手上还是唤不起一丝知觉。他有个印象，觉得它们像秤锤一样坠在胳膊梢上，可等他想追索这个印象，却又找它不着了。
+===Original===
+
+A certain fear of death, dull and oppressive, came to him. This fear quickly became poignant as he realized that it was no longer a mere matter of freezing his fingers and toes, or of losing his hands and feet, but that it was a matter of life and death with the chances against him. This threw him into a panic, and he turned and ran up the creek-bed along the old, dim trail. The dog joined in behind and kept up with him. He ran blindly, without intention, in fear such as he had never known in his life. Slowly, as he ploughed and floundered through the snow, he began to see things again﻿—the banks of the creek, the old timber-jams, the leafless aspens, and the sky. The running made him feel better. He did not shiver. Maybe, if he ran on, his feet would thaw out; and, anyway, if he ran far enough, he would reach camp and the boys. Without doubt he would lose some fingers and toes and some of his face; but the boys would take care of him, and save the rest of him when he got there. And at the same time there was another thought in his mind that said he would never get to the camp and the boys; that it was too many miles away, that the freezing had too great a start on him, and that he would soon be stiff and dead. This thought he kept in the background and refused to consider. Sometimes it pushed itself forward and demanded to be heard, but he thrust it back and strove to think of other things.
+
+It struck him as curious that he could run at all on feet so frozen that he could not feel them when they struck the earth and took the weight of his body. He seemed to himself to skim along above the surface and to have no connection with the earth. Somewhere he had once seen a winged Mercury, and he wondered if Mercury felt as he felt when skimming over the earth.
+
+His theory of running until he reached camp and the boys had one flaw in it: he lacked the endurance. Several times he stumbled, and finally he tottered, crumpled up, and fell. When he tried to rise, he failed. He must sit and rest, he decided, and next time he would merely walk and keep on going. As he sat and regained his breath, he noted that he was feeling quite warm and comfortable. He was not shivering, and it even seemed that a warm glow had come to his chest and trunk. And yet, when he touched his nose or cheeks, there was no sensation. Running would not thaw them out. Nor would it thaw out his hands and feet. Then the thought came to him that the frozen portions of his body must be extending. He tried to keep this thought down, to forget it, to think of something else; he was aware of the panicky feeling that it caused, and he was afraid of the panic. But the thought asserted itself, and persisted, until it produced a vision of his body totally frozen. This was too much, and he made another wild run along the trail. Once he slowed down to a walk, but the thought of the freezing extending itself made him run again.
+
+===Chinese===
+
+一种对死亡的恐惧，沉沉的、压人的，落到了他身上。他随即明白过来：这已不只是冻掉几个手指脚趾、丢掉两手两脚的事，而是一场生死之争，而且胜算不在他这边。恐惧顿时变得尖锐。这把他推进了慌乱，他转身沿着那条依稀的旧道，往溪床上游跑去。狗跟在后面，寸步不离。他跑得盲目，没有意图，一身他这辈子从未尝过的恐惧。他在雪里连蹚带扑腾，慢慢地，又看得见东西了——溪的两岸、壅塞的老木头、光秃秃的山杨，还有天空。跑着跑着，他觉得好受些了。他不打寒战了。也许接着跑下去，脚能缓过来；再说了，只要跑得够远，总能到营地，到伙伴们那儿。毫无疑问，他会丢掉几个手指脚趾，脸上也得丢掉几块；可伙伴们会照料他，等他到了，会把他剩下的部分救下来。与此同时，他脑子里还有一个念头，说他永远到不了营地、见不着伙伴们；说路太远，冻结抢在他前头太多，他很快就要僵了、死了。这个念头，他把它压在背后，拒绝去想。有时它自己往前拱，嚷着要人听，可他把它推回去，拼命想些别的。
+
+他暗暗觉得奇怪：双脚冻得那样厉害，踩到地上、承起他身子的分量时竟毫无知觉，可他居然还能跑。他仿佛觉得自己贴着地面飘掠而行，跟大地毫无牵连。他记得在哪儿见过一尊长翅膀的墨丘利（Mercury），他纳闷，墨丘利掠过大地的时候，是不是也和他此刻一个滋味。
+
+他那个跑到营地、跑到伙伴们跟前的打算，里头有一个破绽：他缺这份耐力。他绊了好几跤，终于摇晃起来，瘫软下去，倒下了。他想爬起来，爬不起来。得坐下歇歇，他打定主意，下一回只消走着去，别停就行。他坐着，缓过气来，发觉自己竟觉得相当暖和、相当舒服。他不打寒战，胸口和躯干里甚至像漫起了一股暖融融的热。可是，摸摸鼻子，摸摸脸颊，毫无知觉。跑是暖不回它们了。手和脚也一样暖不回来。跟着，一个念头来了：他身上冻住的部分一定正在扩展。他想压住这个念头，想忘掉它，想点别的；他觉出了它引起的那阵慌乱，他怕这慌乱。可这念头自己站定了，赖着不走，直到逼出一幅图景：他全身彻底冻结。这他受不住，便顺着小路又撒腿狂奔起来。有一回他放慢成了走，可一想到那不断扩展的冻结，又跑了起来。
+
+===Original===
+
+And all the time the dog ran with him, at his heels. When he fell down a second time, it curled its tail over its forefeet and sat in front of him facing him curiously eager and intent. The warmth and security of the animal angered him, and he cursed it till it flattened down its ears appeasingly. This time the shivering came more quickly upon the man. He was losing in his battle with the frost. It was creeping into his body from all sides. The thought of it drove him on, but he ran no more than a hundred feet, when he staggered and pitched headlong. It was his last panic. When he had recovered his breath and control, he sat up and entertained in his mind the conception of meeting death with dignity. However, the conception did not come to him in such terms. His idea of it was that he had been making a fool of himself, running around like a chicken with its head cut off﻿—such was the simile that occurred to him. Well, he was bound to freeze anyway, and he might as well take it decently. With this newfound peace of mind came the first glimmerings of drowsiness. A good idea, he thought, to sleep off to death. It was like taking an anaesthetic. Freezing was not so bad as people thought. There were lots worse ways to die.
+
+He pictured the boys finding his body next day. Suddenly he found himself with them, coming along the trail and looking for himself. And, still with them, he came around a turn in the trail and found himself lying in the snow. He did not belong with himself any more, for even then he was out of himself, standing with the boys and looking at himself in the snow. It certainly was cold, was his thought. When he got back to the States he could tell the folks what real cold was. He drifted on from this to a vision of the old-timer on Sulphur Creek. He could see him quite clearly, warm and comfortable, and smoking a pipe.
+
+“You were right, old hoss; you were right,” the man mumbled to the old-timer of Sulphur Creek.
+
+===Chinese===
+
+这一路，狗始终跟着他，缀在他脚跟后面。他第二回倒下时，它把尾巴蜷来盖住前爪，坐在他对面，好奇而急切地盯着他。这畜生的温暖和安稳惹恼了他，他咒骂它，直骂得它讨饶似的把耳朵贴伏下去。这一回，寒战更快地落到了那人身上。他在同严寒的搏斗里正在落败。寒气正从四面八方往他身子里面渗。这个念头驱赶着他，可他跑了不过一百英尺，就踉踉跄跄，一头栽了下去。这是他最后一场慌乱。等他喘过气、定住神，他坐起身来，心里转着一个念头：要死得体面些。不过，这念头到他心里，并不是这样的字眼。他自己对它的想法是：他方才一直像个傻子，像只砍了头的鸡似的到处乱窜——他脑子里冒出来的就是这个比方。唉，横竖是要冻死的，不如死得像样点。随着这份新得的心安，最初的睡意悄悄地泛起。好主意，他想，一觉睡到死。就像打一针麻药。冻死并不像人们想的那么糟。比这糟的死法有的是。
+
+他想象着伙伴们第二天找到他尸首的情景。忽然间，他发现自己已经和他们在一起，顺着小路走来，找他自己。他还和他们在一处，绕过小路的一个拐弯，看见自己躺在雪里。他不再属于自己的身子了，因为就在那时，他已脱出了自身，和伙伴们站在一起，望着雪里的自己。这天可真冷，他想。等回到美国本土（the States），他可以把真正的冷讲给乡亲们听。想着想着，他飘到了硫磺溪那位老前辈的幻影跟前。他把那人看得很清楚，暖暖和和，舒舒服服，正抽着一斗烟。
+
+“你说得对，老伙计；你说得对。”那人朝着硫磺溪那位老前辈喃喃地说。
+
+===Original===
+
+Then the man drowsed off into what seemed to him the most comfortable and satisfying sleep he had ever known. The dog sat facing him and waiting. The brief day drew to a close in a long, slow twilight. There were no signs of a fire to be made, and, besides, never in the dog’s experience had it known a man to sit like that in the snow and make no fire. As the twilight drew on, its eager yearning for the fire mastered it, and with a great lifting and shifting of forefeet, it whined softly, then flattened its ears down in anticipation of being chidden by the man. But the man remained silent. Later, the dog whined loudly. And still later it crept close to the man and caught the scent of death. This made the animal bristle and back away. A little longer it delayed, howling under the stars that leaped and danced and shone brightly in the cold sky. Then it turned and trotted up the trail in the direction of the camp it knew, where were the other food-providers and fire-providers.
+
+===Chinese===
+
+随后，那人打起盹来，沉入他平生所知最舒服、最餍足的一觉。狗坐在他对面，等着。短促的白昼在一场漫长而缓慢的暮色里合上了。没有一点儿要生火的迹象，再说，在狗的全部阅历里，它也从没见过一个人这样坐在雪里不生火。暮色渐浓，它对火的渴望压倒了一切，它把前爪抬了又换、换了又抬，呜呜地低叫，随即又把耳朵贴伏下去，预备挨那人的呵斥。可那人一声不吭。后来，狗大声呜咽起来。再后来，它爬到那人跟前，嗅到了死亡的气味。这气味炸起了它一身的毛，逼得它直往后退。它又捱了一会儿，在寒空里那些跳跃、舞动、灼灼闪亮的星星底下嗥叫。然后它转过身，顺着小路，朝它认得的那个营地小跑而去——那里有别的一些供食的人、供火的人。
+
 ## That Spot / 那块斑点
 
 ===Original===
@@ -999,6 +1161,400 @@ Steve wrote to me once, and his letter seemed irritated. He took it kind of hard
 那个「斑点」，我想得越多，就越相信这世上有科学管不着的东西。无论拿哪门科学来，那个「斑点」都没法解释。我想，那是灵异现象，要么是神秘主义，或者诸如此类的东西，再掺上不少神智学。克朗代克是块好地方。若不是「斑点」，我说不定如今还在那儿，成了百万富翁。它把我的神经磨坏了。我前前后后忍了它两年，后来我的元气大概就垮了。1899年夏天，我撤了。我跟史蒂夫一个字没提。我就是溜了。不过我把事情料理妥了。我给史蒂夫留了张条子，附上一包「老鼠克星」（rough-on-rats，杀鼠药），告诉他这东西该怎么用。那个「斑点」把我熬得只剩皮包骨；我神经衰弱到什么地步呢——喊声听得见的范围内一个人影也没有，我也会惊跳起来，四下张望。可一摆脱它，我恢复之快令人咋舌。还没到旧金山（San Francisco），我就长了二十磅回来；等过了去奥克兰（Oakland）的渡轮，我已经完全是从前的我了，连我老婆想从我身上找出点变化来，都是白费劲。
 
 史蒂夫后来给我写过一封信，字里行间像是憋着火。我把他一个人撂给「斑点」，他有点咽不下这口气。信里还说，「老鼠克星」他照说明用了，毫无动静。一年过去了。我回到公司做事，诸事顺遂——甚至还胖了一点。然后史蒂夫来了。他没来找我。我在轮船乘客名单上看到他的名字，还纳闷为什么。可我没纳闷多久。一天早晨我起床，发现「斑点」拴在门柱上，正拦着送奶工不放。我后来得知，就在那天早晨，史蒂夫北上西雅图（Seattle）去了。我再也没长过肉。我老婆逼着我给它买了项圈和名牌，不到一个钟头，它就咬死了她的心肝波斯猫，报答了我们。那个「斑点」是甩不掉了。它会跟着我到死，因为它是死不了的。自打它来，我的胃口就不大好，我老婆说我脸色发青。昨天夜里，那个「斑点」钻进了哈维先生（Mr. Harvey）的鸡舍（哈维是我的隔壁邻居），咬死了他十九只名种鸡。这些鸡我得赔。另一边的邻居跟我老婆吵了一场，然后搬走了。起因就是「斑点」。这就是为什么我对斯蒂芬·麦基寒了心。我万万没想到，他是这么卑鄙的一个人。
+
+## Flush of Gold / 金霞
+
+===Original===
+
+Lon McFane was a bit grumpy, what of losing his tobacco pouch, or else he might have told me, before we got to it, something about the cabin at Surprise Lake. All day, turn and turn about, we had spelled each other at going to the fore and breaking trail for the dogs. It was heavy snowshoe work, and did not tend to make a man voluble, yet Lon McFane might have found breath enough at noon, when we stopped to boil coffee, with which to tell me. But he didn’t. Surprise Lake?﻿—it was Surprise Cabin to me. I had never heard of it before. I confess I was a bit tired. I had been looking for Lon to stop and make camp any time for an hour; but I had too much pride to suggest making camp or to ask him his intentions; and yet he was my man, lured at a handsome wage to mush my dogs for me and to obey my commands. I guess I was a bit grumpy myself. He said nothing, and I was resolved to ask nothing, even if we tramped on all night.
+
+We came upon the cabin abruptly. For a week of trail we had met no one, and, in my mind, there had been little likelihood of meeting anyone for a week to come. And yet there it was, right before my eyes, a cabin, with a dim light in the window and smoke curling up from the chimney.
+
+“Why didn’t you tell me﻿—” I began, but was interrupted by Lon, who muttered﻿—
+
+===Chinese===
+
+朗·麦克法恩（Lon McFane）有点儿闷闷不乐，都为着丢了烟叶袋；要不然，还没到那儿之前，他本可以把惊奇湖（Surprise Lake）边那座小屋的事跟我讲上几句。一整天，我们俩轮着倒换，一个到前头去，替狗队蹚道。踩雪鞋干这活儿很吃重，本也不容易叫人多话；可晌午停下来煮咖啡的当儿，朗·麦克法恩总还是匀得出气儿来告诉我的。他没有。惊奇湖？——在我这儿，那是「惊奇小屋」。我先前从没听说过它。我承认我有点儿乏了。足足一个钟头了，我一直巴望着朗随时停下扎营；可我自尊心太重，既不肯提议扎营，也不肯问他作何打算；要知道，他是我的雇工，是我用一份体面工钱引了来、替我赶狗橇听我号令的人。我估摸着我自己也有点儿闷。他一声不吭，我也打定了主意一声不问，哪怕就这么走到天亮。
+
+我们是冷不丁撞上那座小屋的。在道上走了一个星期，我们没碰见一个人，照我想，往后再走一个星期，撞见谁的可能也微乎其微。可它偏偏就在那儿，就在我眼前——一座小屋，窗口透着一线昏光，烟囱里升起袅袅的烟。
+
+“你怎么不告诉我——”我开了口，却被朗打断，他咕哝道——
+
+===Original===
+
+“Surprise Lake﻿—it lies up a small feeder half a mile on. It’s only a pond.”
+
+“Yes, but the cabin﻿—who lives in it?”
+
+“A woman,” was the answer, and the next moment Lon had rapped on the door, and a woman’s voice bade him enter.
+
+“Have you seen Dave recently?” she asked.
+
+“Nope,” Lon answered carelessly. “I’ve been in the other direction, down Circle City way. Dave’s up Dawson way, ain’t he?”
+
+The woman nodded, and Lon fell to unharnessing the dogs, while I unlashed the sled and carried the camp outfit into the cabin. The cabin was a large, one-room affair, and the woman was evidently alone in it. She pointed to the stove, where water was already boiling, and Lon set about the preparation of supper, while I opened the fish-bag and fed the dogs. I looked for Lon to introduce us, and was vexed that he did not, for they were evidently old friends.
+
+===Chinese===
+
+“惊奇湖——再往前半英里，上一条小支流就到。不过是个水塘。”
+
+“不错，可这小屋——谁住在里头？”
+
+“一个女人。”这就是回答。跟着朗便敲了门，一个女人的声音请他进去。
+
+“你近来见过戴夫吗？”她问。
+
+“没，”朗随口应道，“我这一阵在另一头跑，下瑟克尔城（Circle City）那边去了。戴夫在道森（Dawson）那头，不是么？”
+
+那女人点点头，朗动手卸狗，我解开雪橇，把营地里的一应物件搬进小屋。小屋挺大，通间一座，屋里显然只有她一个人。她指了指炉子，水已经在炉上滚开，朗便张罗晚饭，我解开鱼袋喂狗。我等着朗给我们引见，他偏不，这叫我很恼火，因为他们俩分明是老相识。
+
+===Original===
+
+“You are Lon McFane, aren’t you?” I heard her ask him. “Why, I remember you now. The last time I saw you it was on a steamboat, wasn’t it? I remember﻿ ﻿…”
+
+Her speech seemed suddenly to be frozen by the spectacle of dread which, I knew, from the tenor I saw mounting in her eyes, must be on her inner vision. To my astonishment, Lon was affected by her words and manner. His face showed desperate, for all his voice sounded hearty and genial, as he said﻿—
+
+“The last time we met was at Dawson, Queen’s Jubilee, or Birthday, or something﻿—don’t you remember?﻿—the canoe races in the river, and the obstacle races down the main street?”
+
+The terror faded out of her eyes and her whole body relaxed. “Oh, yes, I do remember,” she said. “And you won one of the canoe races.”
+
+“How’s Dave been makin’ it lately? Strikin’ it as rich as ever, I suppose?” Lon asked, with apparent irrelevance.
+
+===Chinese===
+
+“你是朗·麦克法恩，对不对？”我听见她问他，“哟，我这会儿想起来了。上一回见你，是在一条汽船上，是不是？我记得……”
+
+她的话像是忽然冻住了，被一种可怖的景象慑住——从她眼里升起的那股神色看，我知道，那景象必定正映在她内心的视界里。叫我吃惊的是，朗竟叫她的言语和神态慑住了。他脸上透出一副豁出去的样子，尽管嗓音听来还是那么热络、那么和气。他说——
+
+“上一回咱们见面是在道森，女王禧年，还是寿辰，反正是个什么庆典——你不记得了？——河上的独木舟赛，还有大街上的障碍赛？”
+
+她眼里的惊怖褪了下去，整个身子也松弛下来。“哦，对，我记得，”她说，“你还赢了一场独木舟赛。”
+
+“戴夫近来干得怎么样？照旧发大财吧，我猜？”朗问道，问得没头没脑。
+
+===Original===
+
+She smiled and nodded, and then, noticing that I had unlashed the bed roll, she indicated the end of the cabin where I might spread it. Her own bunk, I noticed, was made up at the opposite end.
+
+“I thought it was Dave coming when I heard your dogs,” she said.
+
+After that she said nothing, contenting herself with watching Lon’s cooking operations, and listening the while as for the sound of dogs along the trail. I lay back on the blankets and smoked and watched. Here was mystery; I could make that much out, but no more could I make out. Why in the deuce hadn’t Lon given me the tip before we arrived? I looked at her face, unnoticed by her, and the longer I looked the harder it was to take my eyes away. It was a wonderfully beautiful face, unearthly, I may say, with a light in it or an expression or something “that was never on land or sea.” Fear and terror had completely vanished, and it was a placidly beautiful face﻿—if by “placid” one can characterize that intangible and occult something that I cannot say was a radiance or a light any more than I can say it was an expression.
+
+Abruptly, as if for the first time, she became aware of my presence.
+
+“Have you seen Dave recently?” she asked me. It was on the tip of my tongue to say “Dave who?” when Lon coughed in the smoke that arose from the sizzling bacon. The bacon might have caused that cough, but I took it as a hint and left my question unasked. “No, I haven’t,” I answered. “I’m new in this part of the country﻿—”
+
+===Chinese===
+
+她含笑点头，随后看见我已经解开铺盖卷，便指了指小屋那一头，示意我不妨在那儿铺开。我注意到，她自己的铺位搭在对面那一头。
+
+“听见你们的狗响，我还当是戴夫回来了。”她说。
+
+此后她就再没言语，只看着朗做饭，一面侧耳听道上有没有狗队的动静。我仰在毯子上，抽烟，看着。这里有蹊跷；这一点我瞧得出来，再多的就瞧不出来了。朗到底犯了什么邪，不在我们到达之前给我透个信儿？我打量她的脸——她没有察觉——而且越看越挪不开眼。那是一张美得出奇的脸，简直可以说不似人间，脸上有一点光，一种神采，还是别的什么“陆上海上都不曾有过”的东西。恐惧和惊怖已经褪得干干净净，那是一张安详而美丽的脸——倘若“安详”二字当真描得出那种说不清道不明的、幽微玄妙的什么：我说不清那是一种辉还是一种光，正像我说不清那是一种神情。
+
+冷不防，她像是头一回觉出我在场。
+
+“你近来见过戴夫吗？”她问我。我话到舌尖，正要问“哪个戴夫？”朗叫煎咸肉滋滋冒起的油烟呛得咳了一声。那咳嗽也许真是咸肉呛出来的，可我把它当作了提点，把话咽了回去。“没，没见过，”我答道，“我是这一带的新客——”
+
+===Original===
+
+“But you don’t mean to say,” she interrupted, “that you’ve never heard of Dave﻿—of Big Dave Walsh?”
+
+“You see,” I apologised, “I’m new in the country. I’ve put in most of my time in the Lower Country, down Nome way.”
+
+“Tell him about Dave,” she said to Lon.
+
+Lon seemed put out, but he began in that hearty, genial manner that I had noticed before. It seemed a shade too hearty and genial, and it irritated me.
+
+“Oh, Dave is a fine man,” he said. “He’s a man, every inch of him, and he stands six feet four in his socks. His word is as good as his bond. The man lies who ever says Dave told a lie, and that man will have to fight with me, too, as well﻿—if there’s anything left of him when Dave gets done with him. For Dave is a fighter. Oh, yes, he’s a scrapper from way back. He got a grizzly with a ’38 popgun. He got clawed some, but he knew what he was doin’. He went into the cave on purpose to get that grizzly. ’Fraid of nothing. Free an’ easy with his money, or his last shirt an’ match when out of money. Why, he drained Surprise Lake here in three weeks an’ took out ninety thousand, didn’t he?” She flushed and nodded her head proudly. Through his recital she had followed every word with keenest interest. “An’ I must say,” Lon went on, “that I was disappointed sore on not meeting Dave here tonight.”
+
+===Chinese===
+
+“你该不会是说，”她打断我，“你从来没听说过戴夫——大戴夫·沃尔什（Big Dave Walsh）？”
+
+“您瞧，”我赔着不是，“我是这地界的新客。我多半时候都在南边低地，诺姆（Nome）那一带跑。”
+
+“给他讲讲戴夫。”她对朗说。
+
+朗像是有点儿不情愿，可他还是开了口，用的正是我先前留意到的那副热络和气的腔调。那腔调热络和气得过了头，叫我不痛快。
+
+“哦，戴夫是个好汉子，”他说，“他是条汉子，一英寸都是，不穿鞋量也有六英尺四。他一句话顶得一纸契约。谁要说戴夫撒过谎，谁自己就是在撒谎；等戴夫收拾完他——要是他还剩下什么的话——他还得再过我这关。因为戴夫能打。哦，可不，他是打老了仗的狠角色。他用一支三八口径（’38）的小炮儿撂倒过一头灰熊。他叫熊爪子抓了几处，可他心里明镜似的。他是特为钻进洞里去会那头灰熊的。什么都不怵。手头有钱，花起来敞亮；钱没了，最后一件衬衫、最后一根火柴也随手给人。嗬，他不就把这儿的惊奇湖三个礼拜抽干了，捞出九万块么？”她脸上泛起红晕，骄傲地点了点头。他讲述的当儿，她一字一句都听得津津有味。“还有一条，”朗接着说，“今儿晚上没在这儿撞上戴夫，我心里真是失望透了。”
+
+===Original===
+
+Lon served supper at one end of the table of whipsawed spruce, and we fell to eating. A howling of the dogs took the woman to the door. She opened it an inch and listened.
+
+“Where is Dave Walsh?” I asked, in an undertone.
+
+“Dead,” Lon answered. “In hell, maybe. I don’t know. Shut up.”
+
+“But you just said that you expected to meet him here tonight,” I challenged.
+
+“Oh, shut up, can’t you,” was Lon’s reply, in the same cautious undertone.
+
+===Chinese===
+
+朗在锯解云杉板拼成的桌子一头端上晚饭，我们便吃了起来。狗群一阵嗥叫，把那女人引到门口。她把门开了一道缝，听了听。
+
+“戴夫·沃尔什到底在哪儿？”我压着嗓子问。
+
+“死了，”朗答道，“兴许在地狱。我不知道。闭嘴。”
+
+“可你方才还说，指望今儿晚上在这儿碰上他呢。”我质问。
+
+“哦，你能不能闭嘴。”朗答道，还是那种小心翼翼的低声。
+
+===Original===
+
+The woman had closed the door and was returning, and I sat and meditated upon the fact that this man who told me to shut up received from me a salary of two hundred and fifty dollars a month and his board.
+
+Lon washed the dishes, while I smoked and watched the woman. She seemed more beautiful than ever﻿—strangely and weirdly beautiful, it is true. After looking at her steadfastly for five minutes, I was compelled to come back to the real world and to glance at Lon McFane. This enabled me to know, without discussion, that the woman, too, was real. At first I had taken her for the wife of Dave Walsh; but if Dave Walsh were dead, as Lon had said, then she could be only his widow.
+
+It was early to bed, for we faced a long day on the morrow; and as Lon crawled in beside me under the blankets, I ventured a question.
+
+“That woman’s crazy, isn’t she?”
+
+===Chinese===
+
+那女人已经关上门往回走，我坐在那儿琢磨一件事：这个叫我闭嘴的人，每月从我这儿领二百五十块钱薪水，还管吃住。
+
+朗洗了碗，我抽着烟，打量那女人。她似乎比先前更美了——美得离奇，美得诡异，真的。对着她怔怔看了五分钟之后，我不得不把自己拽回现实世界，去瞟一眼朗·麦克法恩。这一瞟，让我不用讨论便明白：这女人也是真的。起初我当她是大戴夫·沃尔什的妻子；可倘若大戴夫·沃尔什死了，像朗说的那样，那她就只能是他家的遗孀了。
+
+我们早早上了床，因为第二天等着的是漫长的一天；朗钻进毯子挨着我躺下时，我壮着胆子问了一句。
+
+“那女人疯了，是不是？”
+
+===Original===
+
+“Crazy as a loon,” he answered.
+
+And before I could formulate my next question, Lon McFane, I swear, was off to sleep. He always went to sleep that way﻿—just crawled into the blankets, closed his eyes, and was off, a demure little heavy breathing rising on the air. Lon never snored.
+
+And in the morning it was quick breakfast, feed the dogs, load the sled, and hit the trail. We said goodbye as we pulled out, and the woman stood in the doorway and watched us off. I carried the vision of her unearthly beauty away with me, just under my eyelids, and all I had to do, any time, was to close them and see her again. The way was unbroken, Surprise Lake being far off the travelled trails, and Lon and I took turn about at beating down the feathery snow with our big, webbed shoes so that the dogs could travel. “But you said you expected to meet Dave Walsh at the cabin,” trembled on the tip of my tongue a score of times. I did not utter it. I could wait until we knocked off in the middle of the day. And when the middle of the day came, we went right on, for, as Lon explained, there was a camp of moose hunters at the forks of the Teelee, and we could make there by dark. But we didn’t make there by dark, for Bright, the lead-dog, broke his shoulder-blade, and we lost an hour over him before we shot him. Then, crossing a timber jam on the frozen bed of the Teelee, the sled suffered a wrenching capsize, and it was a case of make camp and repair the runner. I cooked supper and fed the dogs while Lon made the repairs, and together we got in the night’s supply of ice and firewood. Then we sat on our blankets, our moccasins steaming on upended sticks before the fire, and had our evening smoke.
+
+“You didn’t know her?” Lon queried suddenly. I shook my head.
+
+===Chinese===
+
+“疯得像只潜鸟。”他答道。
+
+还没等我把下一个问题理出头绪，朗·麦克法恩，我可以起誓，已经睡着了。他入睡向来是这个样子——钻进毯子，眼一闭，人就过去了，一阵斯文的、沉甸甸的呼吸声在空气里微微起伏。朗从不打呼噜。
+
+第二天一早，是匆匆的早饭，喂狗，装橇，上路。拔营道别的时候，那女人站在门口，望着我们离去。她那不似人间的美，我带走了一份，就收在眼皮底下，什么时候想看，只消一合眼，就能再见着她。一路雪地无痕，惊奇湖远在人们常走的道之外，我和朗轮着在前头，用我们的大网雪鞋把羽绒似的积雪踩塌，好让狗队过得去。“可你说过，你指望在小屋里碰见戴夫·沃尔什。”这句话在我舌尖上颤了二十回，我没有说出口。我可以等到晌午歇伙再说。可晌午到了，我们照旧赶路，因为照朗的说法，蒂利（Teelee）河汊口那儿有一营猎驼鹿的人，天黑前我们赶得到。可天黑前我们没赶到，因为领头狗布赖特（Bright）折了肩胛骨，我们在它身上耗了一个钟头，才把它打死。随后，在蒂利河冻实的河床上跨一道壅木时，雪橇狠狠翻了个身，橇板拧伤了，只好扎营修橇。朗修橇，我做晚饭、喂狗，我们又一起弄来过夜的冰和柴火。然后我们坐在毯子上，鹿皮鞋冒着热气，架在火前插起的枝条上，抽起了晚烟。
+
+“你不认得她？”朗冷不丁问了一句。我摇摇头。
+
+===Original===
+
+“You noticed the colour of her hair and eyes and her complexion, well, that’s where she got her name﻿—she was like the first warm glow of a golden sunrise. She was called Flush of Gold. Ever heard of her?”
+
+Somewhere I had a confused and misty remembrance of having heard the name, yet it meant nothing to me. “Flush of Gold,” I repeated; “sounds like the name of a dance-house girl.” Lon shook his head. “No, she was a good woman, at least in that sense, though she sinned greatly just the same.”
+
+“But why do you speak always of her in the past tense, as though she were dead?”
+
+“Because of the darkness on her soul that is the same as the darkness of death. The Flush of Gold that I knew, that Dawson knew, and that Forty Mile knew before that, is dead. That dumb, lunatic creature we saw last night was not Flush of Gold.”
+
+===Chinese===
+
+“你留意她的头发和眼睛的颜色、还有那脸色了吧——喏，她这名字就是这么来的：她就像金色日出最初那一抹暖光。人家叫她金霞（Flush of Gold）。听说过她么？”
+
+我在哪儿存着一段模模糊糊、雾一样的记忆，好像听过这个名字，可它对我不意味着什么。“金霞，”我重复道，“听着像舞厅姑娘的名字。”朗摇摇头。“不，她是个正经女人，至少在那层意义上是，虽说她照样也造了大孽。”
+
+“可你干吗总用过去时说她，倒像她已经死了似的？”
+
+“因为她灵魂上的那片黑暗，和死亡的黑暗是一回事。我认得的那位金霞，道森认得的那位，还有更早四十英里（Forty Mile）认得的那位，已经死了。昨儿夜里我们见的那个痴哑疯癫的活物，不是金霞。”
+
+===Original===
+
+“And Dave?” I queried.
+
+“He built that cabin,” Lon answered. “He built it for her﻿ ﻿… and for himself. He is dead. She is waiting for him there. She half believes he is not dead. But who can know the whim of a crazed mind? Maybe she wholly believes he is not dead. At any rate, she waits for him there in the cabin he built. Who would rouse the dead? Then who would rouse the living that are dead? Not I, and that is why I let on to expect to meet Dave Walsh there last night. I’ll bet a stack that I’d a been more surprised than she if I *had* met him there last night.”
+
+“I do not understand,” I said. “Begin at the beginning, as a white man should, and tell me the whole tale.”
+
+And Lon began. “Victor Chauvet was an old Frenchman﻿—born in the south of France. He came to California in the days of gold. He was a pioneer. He found no gold, but, instead, became a maker of bottled sunshine﻿—in short, a grape-grower and winemaker. Also, he followed gold excitements. That is what brought him to Alaska in the early days, and over the Chilcoot and down the Yukon long before the Carmack strike. The old town site of Ten Mile was Chauvet’s. He carried the first mail into Arctic City. He staked those coal-mines on the Porcupine a dozen years ago. He grubstaked Loftus into the Nippennuck Country. Now it happened that Victor Chauvet was a good Catholic, loving two things in this world, wine and woman. Wine of all kinds he loved, but of woman, only one, and she was the mother of Marie Chauvet.”
+
+===Chinese===
+
+“那戴夫呢？”我问。
+
+“那座小屋就是他盖的，”朗答道，“他为她盖的……也为他自己。他死了。她就在那儿等他。她有点儿不信他死了。可谁摸得透一颗疯掉的心里的古怪念头？说不定她全然不信他死了。不管怎样，她就在他盖的小屋里等他。谁肯去惊动死人？那么，谁又肯去惊动那些活着的死人？我不肯，这就是为什么昨儿晚上我装出指望在那儿碰见戴夫·沃尔什的样子。我敢押上一摞钱：昨儿夜里要是真让我在那儿撞见了他，吃惊得更厉害的准是我，不是她。”
+
+“我不明白，”我说，“像个白人该有的样子，从头讲起，把整个故事讲给我听。”
+
+于是朗开讲了。“维克托·肖韦（Victor Chauvet）是个老法国人——生在法国南部。淘金热的年月，他来到加利福尼亚。他是个开荒的先驱。金子他没找着，反倒成了个酿制瓶装阳光的人——说白了，种葡萄、酿酒的。另外，哪儿兴起淘金热，他也往哪儿追。就是这把他早年带到了阿拉斯加，翻过奇尔库特山口（Chilcoot Pass），顺育空河（Yukon）而下，比卡马克（Carmack）的那次发现早得多。十英里（Ten Mile）的老镇址就是肖韦的。头一批捎进北极城（Arctic City）的邮件是他带的。波丘派恩河（Porcupine）上那些煤矿，是他十二年前立的标。他出钱出粮，把洛夫特斯（Loftus）供进了尼佩纳克（Nippennuck）地界探矿。且说这位维克托·肖韦是个虔诚的天主教徒，在这世上爱两样东西：酒，和女人。什么样的酒他都爱；女人，只爱过一个，而她就是玛丽·肖韦（Marie Chauvet）的母亲。”
+
+===Original===
+
+Here I groaned aloud, having meditated beyond self-control over the fact that I paid this man two hundred and fifty dollars a month.
+
+“What’s the matter now?” he demanded.
+
+“Matter?” I complained. “I thought you were telling the story of Flush of Gold. I don’t want a biography of your old French wine-bibber.”
+
+Lon calmly lighted his pipe, took one good puff, then put the pipe aside. “And you asked me to begin at the beginning,” he said.
+
+“Yes,” said I; “the beginning.”
+
+===Chinese===
+
+听到这儿我出声哼了起来——一想到我每月付给这个人二百五十块钱，我琢磨得没了忍性。
+
+“这会儿又怎么了？”他问。
+
+“怎么？”我抱怨道，“我当你讲的是金霞的故事呢。你那位老法国酒鬼的传记，我可不要听。”
+
+朗不动声色地点上烟斗，美美地吸了一口，把烟斗搁到一边。“是你自己叫我从头讲起的。”他说。
+
+“是啊，”我说，“从头讲。”
+
+===Original===
+
+“And the beginning of Flush of Gold is the old French wine-bibber, for he was the father of Marie Chauvet, and Marie Chauvet was the Flush of Gold. What more do you want? Victor Chauvet never had much luck to speak of. He managed to live, and to get along, and to take good care of Marie, who resembled the one woman he had loved. He took very good care of her. Flush of Gold was the pet name he gave her. Flush of Gold Creek was named after her﻿—Flush of Gold town site, too. The old man was great on town sites, only he never landed them.
+
+“Now, honestly,” Lon said, with one of his lightning changes, “you’ve seen her, what do you think of her﻿—of her looks, I mean? How does she strike your beauty sense?”
+
+“She is remarkably beautiful,” I said. “I never saw anything like her in my life. In spite of the fact, last night, that I guessed she was mad, I could not keep my eyes off of her. It wasn’t curiosity. It was wonder, sheer wonder, she was so strangely beautiful.”
+
+===Chinese===
+
+“而金霞的头一页，就是这个老法国酒鬼，因为他是玛丽·肖韦的父亲，而玛丽·肖韦就是金霞。你还要怎么样？维克托·肖韦一辈子没发过什么说得上的财。他好歹活得下去，日子过得下去，还把玛丽照看得很好，因为她像他爱过的那个女人。他把她照看得好极了。‘金霞’就是他给她起的昵称。金霞溪（Flush of Gold Creek）就是照她的名字起的——金霞镇址也是。老头子在镇址这一门上最来劲，只可惜一处也没落成。”
+
+“喏，说句实话，”朗说，话锋又是他那种闪电式的转换，“你见过她了，你觉得她怎么样——我是说她的模样？她的美，给了你个什么印象？”
+
+“她美得出奇，”我说，“我这辈子没见过她那样的。昨儿晚上，尽管我猜出她疯了，眼睛还是离不开她。那不是好奇。那是惊叹，纯粹的惊叹，她美得那么古怪。”
+
+===Original===
+
+“She was more strangely beautiful before the darkness fell upon her,” Lon said softly. “She was truly the Flush of Gold. She turned all men’s hearts﻿ ﻿… and heads. She recalls, with an effort, that I once won a canoe race at Dawson﻿—I, who once loved her, and was told by her of her love for me. It was her beauty that made all men love her. She’d ’a’ got the apple from Paris, on application, and there wouldn’t have been any Trojan War, and to top it off she’d have thrown Paris down. And now she lives in darkness, and she who was always fickle, for the first time is constant﻿—and constant to a shade, to a dead man she does not realize is dead.
+
+“And this is the way it was. You remember what I said last night of Dave Walsh﻿—Big Dave Walsh? He was all that I said, and more, many times more. He came into this country in the late eighties﻿—that’s a pioneer for you. He was twenty years old then. He was a young bull. When he was twenty-five he could lift clear of the ground thirteen fifty-pound sacks of flour. At first, each fall of the year, famine drove him out. It was a lone land in those days. No river steamboats, no grub, nothing but salmon bellies and rabbit tracks. But after famine chased him out three years, he said he’d had enough of being chased; and the next year he stayed. He lived on straight meat when he was lucky enough to get it; he ate eleven dogs that winter; but he stayed. And the next winter he stayed, and the next. He never did leave the country again. He was a bull, a great bull. He could kill the strongest man in the country with hard work. He could outpack a Chilcat Indian, he could outpaddle a Stick, and he could travel all day with wet feet when the thermometer registered fifty below zero, and that’s going some, I tell you, for vitality. You’d freeze your feet at twenty-five below if you wet them and tried to keep on.
+
+“Dave Walsh was a bull for strength. And yet he was soft and easy-natured. Anybody could do him, the latest shorthorn in camp could lie his last dollar out of him. ‘But it doesn’t worry me,’ he had a way of laughing off his softness; ‘it doesn’t keep me awake nights.’ Now don’t get the idea that he had no backbone. You remember about the bear he went after with the popgun. When it came to fighting Dave was the blamedest ever. He was the limit, if by that I may describe his unlimitedness when he got into action, he was easy and kind with the weak, but the strong had to give trail when he went by. And he was a man that men liked, which is the finest word of all, a man’s man.
+
+===Chinese===
+
+“在那片黑暗落到她身上之前，她还要更古怪地美，”朗轻轻地说，“她才是真真正正的金霞。她叫天下所有男人的心都乱过……还有脑袋。她费了好大劲，才记起我当年在道森赢过一场独木舟赛——我，一个爱过她的人，一个听她亲口诉说过她对我的爱的人。是她的美叫所有男人爱她。她只要递个申请，帕里斯就会把金苹果奉上门来，特洛伊战争也就打不起来；这还没完，她还会把帕里斯掀翻在地。而如今她活在黑暗里；她，那个从来三心二意的人，头一回恒一了——守得毫厘不爽，守着一个她并不知道已经死了的死人。”
+
+“事情是这样的。昨儿晚上我说大戴夫·沃尔什的那些话，你记得吧？我说的他都当得起，还不止，多许多倍。他八十年代末进的这片地界——这才叫先驱。那年他二十岁，是头年轻的公牛。到二十五岁，他能把十三袋五十磅装的面粉整个提离地面。起初，每年一入秋，饥荒都把他撵出去。那些年月，这是块孤地。没有河上汽船，没有口粮，只有鲑鱼肚和兔子脚印。可叫饥荒撵了三年之后，他说受够了被撵；第二年他留下了。运气好弄得到肉，他就光吃肉；那年冬天他吃了十一条狗；可他留下了。第二年冬天他又留下，再一年又留下。他从此再没离开过这片地界。他是头公牛，一头了不起的公牛。他能用重活儿把地界里最强壮的汉子活活累死。论背货他能背过奇尔卡特（Chilcat）印第安人，论划桨他能划过斯蒂克（Stick）人，湿着脚他还能一整天走零下五十度的路——论生命力，我告诉你，这可真不含糊。你自己要是湿了脚还想接着赶，零下二十五度就把脚冻掉了。”
+
+“论力气，戴夫·沃尔什是头公牛。可他又软和又好性儿。谁都糊弄得动他，营里最新来的生瓜蛋子也能把最后一块钱从他嘴里骗走。‘不过我不犯愁，’他有一套，笑呵呵地就把自己的软和打发过去，‘也不至于叫我夜里睡不着。’你可别就此当他没脊梁骨。你记得他拿小炮儿去会熊的事吧。真到动手，戴夫是天底下顶了格的。他就是极限——倘若用这个词能说出他一动起手来那没有极限的劲儿。对弱者他温厚和气；可他一走过，强者也得让道。他还是个人人都喜欢的人——这是顶高的考语——男人中的男人。”
+
+===Original===
+
+“Dave never took part in the big stampede to Dawson when Carmack made the Bonanza strike. You see, Dave was just then over on Mammon Creek strikin’ it himself. He discovered Mammon Creek. Cleaned eighty-four thousand up that winter, and opened up the claim so that it promised a couple of hundred thousand for the next winter. Then, summer bein’ on and the ground sloshy, he took a trip up the Yukon to Dawson to see what Carmack’s strike looked like. And there he saw Flush of Gold. I remember the night. I shall always remember. It was something sudden, and it makes one shiver to think of a strong man with all the strength withered out of him by one glance from the soft eyes of a weak, blond, female creature like Flush of Gold. It was at her dad’s cabin, old Victor Chauvet’s. Some friend had brought Dave along to talk over town sites on Mammon Creek. But little talking did he do, and what he did was mostly gibberish. I tell you the sight of Flush of Gold had sent Dave clean daffy. Old Victor Chauvet insisted after Dave left that he had been drunk. And so he had. He was drunk, but Flush of Gold was the strong drink that made him so.
+
+“That settled it, that first glimpse he caught of her. He did not start back down the Yukon in a week, as he had intended. He lingered on a month, two months, all summer. And we who had suffered understood, and wondered what the outcome would be. Undoubtedly, in our minds, it seemed that Flush of Gold had met her master. And why not? There was romance sprinkled all over Dave Walsh. He was a Mammon King, he had made the Mammon Creek strike; he was an old sour dough, one of the oldest pioneers in the land﻿—men turned to look at him when he went by, and said to one another in awed undertones, ‘There goes Dave Walsh.’ And why not? He stood six feet four; he had yellow hair himself that curled on his neck; and he was a bull﻿—a yellow-maned bull just turned thirty-one.
+
+“And Flush of Gold loved him, and, having danced him through a whole summer’s courtship, at the end their engagement was made known. The fall of the year was at hand, Dave had to be back for the winter’s work on Mammon Creek, and Flush of Gold refused to be married right away. Dave put Dusky Burns in charge of the Mammon Creek claim, and himself lingered on in Dawson. Little use. She wanted her freedom a while longer; she must have it, and she would not marry until next year. And so, on the first ice, Dave Walsh went alone down the Yukon behind his dogs, with the understanding that the marriage would take place when he arrived on the first steamboat of the next year.
+
+===Chinese===
+
+“卡马克在博纳扎（Bonanza）发现金矿、人潮涌向道森的那场大迁徙，戴夫一步也没赶上。你瞧，那阵子戴夫正在玛门溪（Mammon Creek）上自己发着财呢。玛门溪就是他发现的。那个冬天他淘净了八万四，又把矿地开了个头，看好下一冬能出个二十来万。后来夏天到了，地面泥泞，他就沿育空河上去道森走了一趟，瞧瞧卡马克的发现是个什么光景。就在那儿，他看见了金霞。那一晚我记得。我一辈子都记得。事情来得那么突然——一个大有气力的汉子，浑身气力叫金霞这般苍白柔弱的女物柔软的眼波一扫，就枯萎尽了——想想这个，就叫人打寒噤。那是在她爹的屋里，老维克托·肖韦的住处。哪位朋友把戴夫捎了去，商量玛门溪镇址的事。可他没讲什么话，讲出来的也多半是胡话。我告诉你，金霞的模样把戴夫整个儿弄癫了。戴夫走后，老维克托·肖韦一口咬定他喝醉了。他也真醉了。他是醉了，可灌醉他的那烈酒，名叫金霞。”
+
+“头一眼瞥见她，事情就这么定了。他没有照原打算的一星期内沿育空河回去。他滞留了一个月，两个月，一整个夏天。我们这些吃过苦头的人心里明白，都在猜结局会怎样。在我们心里，毫无疑问，金霞这回是遇上她的主人了。为什么不会呢？传奇色彩洒了戴夫·沃尔什一身。他是玛门王，玛门溪的发现出自他手；他是块老酸面团（sour dough，行话，指北方熬出了头的老淘金人），这片地上最老的先驱之一——他一走过，人们都扭头看他，压着嗓子、满怀敬畏地互相说：‘戴夫·沃尔什过去了。’为什么不会呢？他六英尺四的个头；他自己那头黄头发卷在脖颈上；他是头公牛——一头刚满三十一岁的黄鬃公牛。”
+
+“金霞也爱他，同他跳完了一整个夏天的求爱之舞，到头来，两人的婚约公布了。眼看到了秋令，戴夫必须回玛门溪去干过冬的活计，金霞却不肯立刻成婚。戴夫把玛门溪的矿地交托给达斯基·伯恩斯（Dusky Burns），自己又在道森留了下来。没有用处。她还要一阵子自由；她非要不可，来年之前不肯嫁。于是，趁着初冰，戴夫·沃尔什独自赶着狗沿育空河而下，双方讲定，等他来年搭头一班汽船到达，婚礼就举行。”
+
+===Original===
+
+“Now Dave was as true as the Pole Star, and she was as false as a magnetic needle in a cargo of loadstone. Dave was as steady and solid as she was fickle and flyaway, and in some way Dave, who never doubted anybody, doubted her. It was the jealousy of his love, perhaps, and maybe it was the message ticked off from her soul to his; but at any rate Dave was worried by fear of her inconstancy. He was afraid to trust her till the next year, he had so to trust her, and he was pretty well beside himself. Some of it I got from old Victor Chauvet afterwards, and from all that I have pieced together I conclude that there was something of a scene before Dave pulled north with his dogs. He stood up before the old Frenchman, with Flush of Gold beside him, and announced that they were plighted to each other. He was very dramatic, with fire in his eyes, old Victor said. He talked something about ‘until death do us part’; and old Victor especially remembered that at one place Dave took her by the shoulder with his great paw and almost shook her as he said: ‘Even unto death are you mine, and I would rise from the grave to claim you.’ Old Victor distinctly remembered those words ‘Even unto death are you mine, and I would rise from the grave to claim you.’ And he told me afterwards that Flush of Gold was pretty badly frightened, and that he afterwards took Dave to one side privately and told him that that wasn’t the way to hold Flush of Gold﻿—that he must humour her and gentle her if he wanted to keep her.
+
+“There is no discussion in my mind but that Flush of Gold was frightened. She was a savage herself in her treatment of men, while men had always treated her as a soft and tender and too utterly-utter something that must not be hurt. She didn’t know what harshness was﻿ ﻿… until Dave Walsh, standing his six feet four, a big bull, gripped her and pawed her and assured her that she was his until death, and then some. And besides, in Dawson, that winter, was a music-player﻿—one of those macaroni-eating, greasy-tenor-Eye-talian-dago propositions﻿—and Flush of Gold lost her heart to him. Maybe it was only fascination﻿—I don’t know. Sometimes it seems to me that she really did love Dave Walsh. Perhaps it was because he had frightened her with that even-unto-death, rise-from-the-grave stunt of his that she in the end inclined to the dago music-player. But it is all guesswork, and the facts are, sufficient. He wasn’t a dago; he was a Russian count﻿—this was straight; and he wasn’t a professional piano-player or anything of the sort. He played the violin and the piano, and he sang﻿—sang well﻿—but it was for his own pleasure and for the pleasure of those he sang for. He had money, too﻿—and right here let me say that Flush of Gold never cared a rap for money. She was fickle, but she was never sordid.
+
+“But to be getting along. She was plighted to Dave, and Dave was coming up on the first steamboat to get her﻿—that was the summer of ’98, and the first steamboat was to be expected the middle of June. And Flush of Gold was afraid to throw Dave down and face him afterwards. It was all planned suddenly. The Russian music-player, the Count, was her obedient slave. She planned it, I know. I learned as much from old Victor afterwards. The Count took his orders from her, and caught that first steamboat down. It was the *Golden Rocket*. And so did Flush of Gold catch it. And so did I. I was going to Circle City, and I was flabbergasted when I found Flush of Gold on board. I didn’t see her name down on the passenger list. She was with the Count fellow all the time, happy and smiling, and I noticed that the Count fellow was down on the list as having his wife along. There it was, stateroom, number, and all. The first I knew that he was married, only I didn’t see anything of the wife﻿ ﻿… unless Flush of Gold was so counted. I wondered if they’d got married ashore before starting. There’d been talk about them in Dawson, you see, and bets had been laid that the Count fellow had cut Dave out.
+
+===Chinese===
+
+“戴夫忠得像北极星，她却假得像一舱磁石货里的指南针。她轻浮善变，他坚定坚实；不知怎么，那个从不疑心人的戴夫，偏偏疑心了她。兴许是他爱情里的醋意，也可能是她的魂灵给他的魂灵拍发的那通电报；不管怎样，戴夫叫对她的担忧折磨着，怕她不坚贞。他不敢把她信托到来年，又不得不这样信托她，人都快疯了。这些有一部分是我后来从老维克托·肖韦那儿听来的；把我听来的拼拼凑凑，我断定戴夫赶着狗北上之前，有过一场小小的场面。他站到那老法国人跟前，金霞在旁边，宣布他们两人已经互订终身。老维克托说，他那样子激昂得很像做戏，眼睛里烧着火。他讲了些‘直到死亡将我们分开’之类的话；老维克托格外记得一处：戴夫伸出大爪子抓住她的肩膀，几乎摇撼着她，说：‘直到死亡你也是我的，我会从坟墓里爬起来认领你。’老维克托清清楚楚记得这几个字：‘直到死亡你也是我的，我会从坟墓里爬起来认领你。’他后来告诉我，金霞吓得够呛；他还事后把戴夫拉到一边，私下告诉他，这么着拴不住金霞——想留住她，就得顺着她、哄着她。”
+
+“在我心里，这一点没什么可讨论的：金霞是吓坏了。她对待男人，自己向来是个野人；男人们待她，却从来当她是件柔软的、娇嫩的、娇贵得了不得的什么物事，碰不得，伤不得。她不知道什么叫粗暴……直到戴夫·沃尔什，站着他那六英尺四，一头大公牛，一把攥住她，爪子般摇晃她，向她担保说到死她都是他的，死了还不算完。再说，那年冬天道森有个弄音乐的——就是那号吃通心粉、油腔滑调的男高音、‘意大利佬’（Eye-talian-dago，俚俗蔑称）一路的货色——金霞的心叫他勾去了。也许不过是着迷——我不知道。有时候，我倒觉得她真是爱过戴夫·沃尔什的。也许正因为他那套‘直到死亡’‘从坟墓里爬出来’的把戏吓着了她，她末了才倒向那个意大利乐师。可这些全是瞎猜；事实本身，已经够了：他不是意大利佬；他是位俄国伯爵——这是千真万确的；他也不是职业琴师或那一类的东西。他会拉小提琴，会弹钢琴，还唱歌——唱得好——但那是为自个儿取乐，也为听他唱的人取乐。他也有钱——就在这儿我补一句：金霞对钱从来不屑一顾。她轻浮，可她从不贪财。”
+
+“闲话少叙。她同戴夫订了婚，戴夫要搭头一班汽船上来接她——那是’98 年的夏天，头一班汽船指望六月中旬到。金霞怕甩了戴夫之后再同他照面。一切都是突突然然筹划下的。那位俄国乐师，伯爵，是她百依百顺的奴仆。是她筹划的，这我知道，这些我后来从老维克托那儿多少听说了。伯爵奉她的号令，赶上了顺流而下的头一班汽船。那就是‘金火箭号’（*Golden Rocket*）。金霞也赶上了它。我也赶上了。我要去瑟克尔城，在船上撞见金霞，我惊得目瞪口呆。乘客名单上我没见着她的名字。她同那位伯爵老兄形影不离，欢欢喜喜，笑盈盈的；我还注意到，名单上那位伯爵老兄名下写着携夫人同行。白纸黑字，舱房、号码，一应俱全。我头一回知道他成了家，只是那位夫人我连影子也没见着……除非金霞就是这么被算在里头的。我纳闷他们是不是开船前先在岸上结了婚。道森那边早有他们的闲话，你知道，赌注都下好了，赌的就是伯爵老兄把戴夫挤出局。”
+
+===Original===
+
+“I talked with the purser. He didn’t know anything more about it than I did; he didn’t know Flush of Gold, anyway, and besides, he was almost rushed to death. You know what a Yukon steamboat is, but you can’t guess what the *Golden Rocket* was when it left Dawson that June of 1898. She was a hummer. Being the first steamer out, she carried all the scurvy patients and hospital wrecks. Then she must have carried a couple of millions of Klondike dust and nuggets, to say nothing of a packed and jammed passenger list, deck passengers galore, and bucks and squaws and dogs without end. And she was loaded down to the guards with freight and baggage. There was a mountain of the same on the fore-lower-deck, and each little stop along the way added to it. I saw the box come aboard at Teelee Portage, and I knew it for what it was, though I little guessed the joker that was in it. And they piled it on top of everything else on the fore-lower-deck, and they didn’t pile it any too securely either. The mate expected to come back to it again, and then forgot about it. I thought at the time that there was something familiar about the big husky dog that climbed over the baggage and freight and lay down next to the box. And then we passed the *Glendale*, bound up for Dawson. As she saluted us, I thought of Dave on board of her and hurrying to Dawson to Flush of Gold. I turned and looked at her where she stood by the rail. Her eyes were bright, but she looked a bit frightened by the sight of the other steamer, and she was leaning closely to the Count fellow as for protection. She needn’t have leaned so safely against him, and I needn’t have been so sure of a disappointed Dave Walsh arriving at Dawson. For Dave Walsh wasn’t on the *Glendale*. There were a lot of things I didn’t know, but was soon to know﻿—for instance, that the pair were not yet married. Inside half an hour preparations for the marriage took place. What of the sick men in the main cabin, and of the crowded condition of the *Golden Rocket*, the likeliest place for the ceremony was found forward, on the lower deck, in an open space next to the rail and gangplank and shaded by the mountain of freight with the big box on top and the sleeping dog beside it. There was a missionary on board, getting off at Eagle City, which was the next step, so they had to use him quick. That’s what they’d planned to do, get married on the boat.
+
+“But I’ve run ahead of the facts. The reason Dave Walsh wasn’t on the *Glendale* was because he was on the *Golden Rocket*. It was this way. After loiterin’ in Dawson on account of Flush of Gold, he went down to Mammon Creek on the ice. And there he found Dusky Burns doing so well with the claim, there was no need for him to be around. So he put some grub on the sled, harnessed the dogs, took an Indian along, and pulled out for Surprise Lake. He always had a liking for that section. Maybe you don’t know how the creek turned out to be a four-flusher; but the prospects were good at the time, and Dave proceeded to build his cabin and hers. That’s the cabin we slept in. After he finished it, he went off on a moose hunt to the forks of the Teelee, takin’ the Indian along.
+
+“And this is what happened. Came on a cold snap. The juice went down forty, fifty, sixty below zero. I remember that snap﻿—I was at Forty Mile; and I remember the very day. At eleven o’clock in the morning the spirit thermometer at the N. A. T. & T. Company’s store went down to seventy-five below zero. And that morning, near the forks of the Teelee, Dave Walsh was out after moose with that blessed Indian of his. I got it all from the Indian afterwards﻿—we made a trip over the ice together to Dyea. That morning Mr. Indian broke through the ice and wet himself to the waist. Of course he began to freeze right away. The proper thing was to build a fire. But Dave Walsh was a bull. It was only half a mile to camp, where a fire was already burning. What was the good of building another? He threw Mr. Indian over his shoulder﻿—and ran with him﻿—half a mile﻿—with the thermometer at seventy-five below. You know what that means. Suicide. There’s no other name for it. Why, that buck Indian weighed over two hundred himself, and Dave ran half a mile with him. Of course he froze his lungs. Must have frozen them near solid. It was a tomfool trick for any man to do. And anyway, after lingering horribly for several weeks, Dave Walsh died.
+
+===Chinese===
+
+“我找事务长打听过。他知道的不比我多；反正他不认得金霞，再说他也忙得要死。育空的汽船是什么光景，你知道；可 1898 年 6 月‘金火箭号’驶离道森时是副什么模样，你猜也猜不着。她可真是个了不得的宝贝。因为是头一班下水的船，坏血病人和医院里的垮身子病号，全在她身上。她必定还载着一两百万的克朗代克（Klondike）金砂和金块，更不必说挤得满满登登的乘客名单、成群的甲板客，还有没完没了的印第安汉子、婆娘和狗。她连货带行李，压载压到了船舷。前下甲板上堆着这么一座山，沿途每停一小站，山还要再长一截。我看见那口箱子在蒂利连运点（Teelee Portage）上了船，也认出它是件什么家伙，只是万万没猜到里头藏着的那张鬼牌。他们把它摞在前下甲板所有别的物件顶上，摞得也并不怎么牢靠。大副本打算回头再来照看，转头就忘了。当时我就觉得，那条爬过行李和货堆、卧在箱子旁边的大个子哈士奇（husky）狗，样子有几分眼熟。跟着，我们同迎面开上道森去的‘格伦代尔号’（*Glendale*）擦舷而过。她鸣笛向我们致意的时候，我想起了船上的戴夫，正赶回道森去会金霞。我转过身，望着她站在栏杆边的身影。她眼睛很亮，可一望见那条汽船，神色有几分惊惶，紧紧偎着那位伯爵老兄，像要讨个庇护。她本不必偎得那么安稳，我也不必那么笃定，道森将迎来一个失望的戴夫·沃尔什。因为戴夫·沃尔什根本不在‘格伦代尔号’上。有许多事我那时还不知道，很快就要知道——譬如说，那一对还没有成婚。不出半个钟头，成婚的筹备就张罗起来了。只因大舱里躺着病人，‘金火箭号’又挤成那个样子，行礼最合宜的地方选在了船头下甲板，一块紧挨栏杆和跳板的空地，头顶靠着货山遮荫——货山顶上正是那口大箱子，箱子旁边卧着那条打盹的狗。船上有一位传教士，要在下一站伊格尔城（Eagle City）下船，所以得赶紧用他。他们打定的就是这个主意：就在船上把婚结了。”
+
+“可我讲到事实前头去了。戴夫·沃尔什不在‘格伦代尔号’上，是因为他在‘金火箭号’上。事情是这样。为了金霞在道森厮混了些日子之后，他趁着冰面下到玛门溪。到了那儿，他见达斯基·伯恩斯把矿地经营得很好，用不着他在跟前。于是他往雪橇上装了些口粮，套上狗，带上一个印第安人，动身去了惊奇湖。他一向喜欢那一带。那条溪到头来怎么露了馅、原来是场空欢喜，你也许不知道；可当时苗头不坏，戴夫就动手盖起了他的小屋，和她的。就是我们睡的那座。盖完之后，他去蒂利河汊口猎驼鹿，把那印第安人也带上了。”
+
+“接下来就是这样。天降寒潮。温度计里的酒精落下去，零下四十，零下五十，零下六十。那场寒潮我记得——我在四十英里；而且我记得正是那一天。上午十一点，北美运输贸易公司（N. A. T. & T.）铺子里的酒精温度计落到了零下七十五度。而那天早晨，蒂利河汊口附近，戴夫·沃尔什正带着他那位宝贝印第安人出去猎驼鹿。这些我后来全从那印第安人嘴里听来了——我们曾一道赶冰路去迪亚（Dyea）。那天早晨，印第安先生踩破冰面，湿到了腰。当然，他立刻开始冻结。正经办法是生一堆火。可戴夫·沃尔什是头公牛。到营地只有半英里，营地里火已经生着了。再生一堆算什么？他把印第安先生往肩上一甩——背着他跑——半英里——温度计指着零下七十五度。你知道那意味着什么：自杀。没有别的名目。嗬，那个印第安汉子自己就重两百多磅，戴夫背着他还跑了半英里。当然，他的肺冻坏了。准是冻得几乎成了实心。这种事不管谁来干都是天字第一号的蠢事。总之，凄凄惨惨地拖了几个星期之后，戴夫·沃尔什死了。”
+
+===Original===
+
+“The Indian didn’t know what to do with the corpse. Ordinarily he’d have buried him and let it go at that. But he knew that Dave Walsh was a big man, worth lots of money, a *hi-yu skookum* chief. Likewise he’d seen the bodies of other *hi-yu skookums* carted around the country like they were worth something. So he decided to take Dave’s body to Forty Mile, which was Dave’s headquarters. You know how the ice is on the grass roots in this country﻿—well, the Indian planted Dave under a foot of soil﻿—in short, he put Dave on ice. Dave could have stayed there a thousand years and still been the same old Dave. You understand﻿—just the same as a refrigerator. Then the Indian brings over a whipsaw from the cabin at Surprise Lake and makes lumber enough for the box. Also, waiting for the thaw, he goes out and shoots about ten thousand pounds of moose. This he keeps on ice, too. Came the thaw. The Teelee broke. He built a raft and loaded it with the meat, the big box with Dave inside, and Dave’s team of dogs, and away they went down the Teelee.
+
+“The raft got caught on a timber jam and hung up two days. It was scorching hot weather, and Mr. Indian nearly lost his moose meat. So when he got to Teelee Portage he figured a steamboat would get to Forty Mile quicker than his raft. He transferred his cargo, and there you are, fore-lower deck of the *Golden Rocket*, Flush of Gold being married, and Dave Walsh in his big box casting the shade for her. And there’s one thing I clean forgot. No wonder I thought the husky dog that came aboard at Teelee Portage was familiar. It was Pee-lat, Dave Walsh’s lead-dog and favourite﻿—a terrible fighter, too. He was lying down beside the box.
+
+“Flush of Gold caught sight of me, called me over, shook hands with me, and introduced me to the Count. She was beautiful. I was as mad for her then as ever. She smiled into my eyes and said I must sign as one of the witnesses. And there was no refusing her. She was ever a child, cruel as children are cruel. Also, she told me she was in possession of the only two bottles of champagne in Dawson﻿—or that had been in Dawson the night before; and before I knew it I was scheduled to drink her and the Count’s health. Everybody crowded round, the captain of the steamboat, very prominent, trying to ring in on the wine, I guess. It was a funny wedding. On the upper deck the hospital wrecks, with various feet in the grave, gathered and looked down to see. There were Indians all jammed in the circle, too, big bucks, and their squaws and kids, to say nothing of about twenty-five snarling wolf-dogs. The missionary lined the two of them up and started in with the service. And just then a dogfight started, high up on the pile of freight﻿—Pee-lat lying beside the big box, and a white-haired brute belonging to one of the Indians. The fight wasn’t explosive at all. The brutes just snarled at each other from a distance﻿—tapping at each other long-distance, you know, saying dast and dassent, dast and dassent. The noise was rather disturbing, but you could hear the missionary’s voice above it.
+
+===Chinese===
+
+“那印第安人不知道尸首该怎么处置。换了平常，他会把他一埋了事。可他知道戴夫·沃尔什是个大人物，身家不少，一位海尤·斯库库姆（*hi-yu skookum*，奇努克行话，‘顶了不起的大人物’）头人。他也见过别的大头人的尸首被装车拉着满地界转，倒像怪值钱似的。于是他决计把戴夫的遗体送去四十英里，那是戴夫的总部。你知道这地方草根底下的冰冻得怎样——那印第安人把戴夫埋进一英尺土下——说白了，他把戴夫搁进了冰窖。戴夫在那儿躺上一千年，也还是原来那个戴夫。你明白——就跟冰箱一个道理。接着，印第安人从惊奇湖小屋那边取来一把双人大锯，锯出够做箱子的板材。另外，趁等着开冻，他出去打了大约一万磅驼鹿肉。这些他也搁在冰上存着。开冻来了。蒂利河解冻了。他扎了个木排，装上肉、装着戴夫的大箱子，还有戴夫的一队狗，顺蒂利河而下。”
+
+“木排叫一道壅木挂住，滞了两天。天气热得烤人，印第安先生的驼鹿肉险些报废。所以到了蒂利连运点，他一合计，汽船到四十英里总比他的木排快。他把货一转手，这不就齐了——‘金火箭号’的前下甲板，金霞正行着婚礼，戴夫·沃尔什正躺在他的大箱子里，给她投着荫凉。还有一桩，我忘了个精光。难怪我觉着在蒂利连运点上船的那条哈士奇眼熟。那是皮拉特（Pee-lat），戴夫·沃尔什的领头狗、心尖子——也是个打架的狠角色。它就卧在箱子旁边。”
+
+“金霞瞧见了我，把我唤过去，同我握手，把我引见给伯爵。她美极了。我对她还是一样地发疯。她笑吟吟望着我的眼睛，说我必须签个名，做婚礼的证人之一。她的请求没法儿回绝。她永远是个孩子，孩子有多狠，她就有多狠。她还告诉我，道森仅有的两瓶香槟在她手里——或者说，头天夜里还在道森的，就这么两瓶；我还没醒过神来，就已经排上了举杯祝她和伯爵康健的份。人人围拢过来，船长最扎眼，一个劲儿往前凑，我猜是想混上那口酒。那是一场滑稽的婚礼。上层甲板上，那些一只只脚已踏进坟墓的医院病号们聚拢来，低头观望。圈子里面也挤满了印第安人，高大的汉子，带着婆娘和孩子，还不算那二十五条上下龇牙咧嘴的狼狗。传教士把两位新人排成一行，开念仪文。就在这时，一场狗打架开场了，就在货堆顶上高处——皮拉特卧在大箱子旁边，对面是哪个印第安人的一条白毛畜生。那场架压根儿没打炸。两条畜生只是隔着距离互相低吼——隔着老远你拍一下、我拍一下，你知道的，嘴上嚷着敢又不敢，敢又不敢。那吵闹相当扰人，可传教士的声音还压得住。”
+
+===Original===
+
+“There was no particularly easy way of getting at the two dogs, except from the other side of the pile. But nobody was on that side﻿—everybody watching the ceremony, you see. Even then everything might have been all right if the captain hadn’t thrown a club at the dogs. That was what precipitated everything. As I say, if the captain hadn’t thrown that club, nothing might have happened.
+
+“The missionary had just reached the point where he was saying ‘In sickness and in health,’ and ‘Till death us do part.’ And just then the captain threw the club. I saw the whole thing. It landed on Pee-lat, and at that instant the white brute jumped him. The club caused it. Their two bodies struck the box, and it began to slide, its lower end tilting down. It was a long oblong box, and it slid down slowly until it reached the perpendicular, when it came down on the run. The onlookers on that side the circle had time to get out from under. Flush of Gold and the Count, on the opposite side of the circle, were facing the box; the missionary had his back to it. The box must have fallen ten feet straight up and down, and it hit end on.
+
+“Now mind you, not one of us knew that Dave Walsh was dead. We thought he was on the *Glendale*, bound for Dawson. The missionary had edged off to one side, and so Flush of Gold faced the box when it struck. It was like in a play. It couldn’t have been better planned. It struck on end, and on the right end; the whole front of the box came off; and out swept Dave Walsh on his feet, partly wrapped in a blanket, his yellow hair flying and showing bright in the sun. Right out of the box, on his feet, he swept upon Flush of Gold. She didn’t know he was dead, but it was unmistakable, after hanging up two days on a timber jam, that he was rising all right from the dead to claim her. Possibly that is what she thought. At any rate, the sight froze her. She couldn’t move. She just sort of wilted and watched Dave Walsh coming for her! And he got her. It looked almost as though he threw his arms around her, but whether or not this happened, down to the deck they went together. We had to drag Dave Walsh’s body clear before we could get hold of her. She was in a faint, but it would have been just as well if she had never come out of that faint; for when she did, she fell to screaming the way insane people do. She kept it up for hours, till she was exhausted. Oh, yes, she recovered. You saw her last night, and know how much recovered she is. She is not violent, it is true, but she lives in darkness. She believes that she is waiting for Dave Walsh, and so she waits in the cabin he built for her. She is no longer fickle. It is nine years now that she has been faithful to Dave Walsh, and the outlook is that she’ll be faithful to him to the end.”
+
+===Chinese===
+
+“要够着那两条狗，没有什么省事的法子，除非绕到货堆另一边去。可那边一个人也没有——人人都在看婚礼，你知道。其实呢，要不是船长朝狗扔了一根木棍，一切兴许还都好好的。就是那一下，把一切都招出来了。照我说，要是船长没扔那根棍子，兴许什么都不会发生。”
+
+“传教士刚念到‘无论疾病还是健康’，念到‘直到死亡将我们分开’。就在这时，船长扔出了那根棍子。全过程我都看见了。棍子落在皮拉特身上，说时迟那时快，那条白毛畜生扑了它。就是那根棍子惹的。两条狗的身子撞上箱子，箱子开始滑动，下端渐渐往下栽。那是口长方形的箱子，慢慢往下滑，滑到直直立定，便撒开腿直冲而下。圈子那一面的看客来得及从底下躲开。金霞和伯爵在圈子对面，正面对着箱子；传教士背朝着它。那箱子准是直上直下跌了十来英尺，端头着地。”
+
+“你可要记住：我们当中没有一个人知道戴夫·沃尔什死了。我们都当他在‘格伦代尔号’上，正开往道森呢。传教士已经侧身让开，于是箱子砸下来的时候，金霞正对着它。简直像出戏。编排也编排不到这么巧。它端头落地，还落的是该落的那一头；整面箱头脱了开；戴夫·沃尔什一扫而出，人立在那儿，半个身子裹着毯子，黄头发飘散着，在太阳底下亮闪闪。就这么径直出了箱子，站得笔直，他直扫到金霞跟前。她不知道他死了，可事情明摆着：在壅木上挂了两天之后，他分明正从死人堆里站起来讨她。她心里想的，兴许就是这个。不管怎样，那景象把她冻住了。她动弹不得。她就那么整个人蔫了下去，眼睁睁看着戴夫·沃尔什朝她扑来！而他够着了她。看上去几乎像是他张开双臂抱住了她；不管是不是这样吧，两人一齐跌倒在甲板上。我们只好先把戴夫·沃尔什的尸首拖开，才够得着她。她晕了过去；可她要是永远不从那场晕厥里醒来，倒也罢了；因为她一醒来，就疯人那种样子尖叫起来。她叫了几个钟头，直到力气耗尽。哦，是，她复原了。昨儿晚上你见过她，她复原到什么地步，你也知道了。她不闹，这是真的，可她活在黑暗里。她相信自己在等戴夫·沃尔什，于是她就在他为她盖的小屋里等。她不再三心二意了。到如今已经九年，她一直对戴夫·沃尔什守贞；照眼前的形势看，她会守他守到头。”
+
+===Original===
+
+Lon McFane pulled down the top of the blankets and prepared to crawl in.
+
+“We have her grub hauled to her each year,” he added, “and in general keep an eye on her. Last night was the first time she ever recognized me, though.”
+
+“Who are the we?” I asked.
+
+“Oh,” was the answer, “the Count and old Victor Chauvet and me. Do you know, I think the Count is the one to be really sorry for. Dave Walsh never did know that she was false to him. And she does not suffer. Her darkness is merciful to her.”
+
+===Chinese===
+
+朗·麦克法恩把毯子上沿往下掖了掖，预备往里钻。
+
+“她的口粮，我们每年给她拉过去，”他补了一句，“平日里也照看着她。不过，昨儿晚上是她头一回认出我来。”
+
+“‘我们’指的是谁？”我问。
+
+“哦，”回答是，“伯爵，老维克托·肖韦，还有我。你知道吗，我觉得真正该可怜的，倒是伯爵。戴夫·沃尔什到死也不知道她负了他。她呢，也不受罪。她的那片黑暗，对她算是慈悲。”
+
+===Original===
+
+I lay silently under the blankets for the space of a minute.
+
+“Is the Count still in the country?” I asked.
+
+But there was a gentle sound of heavy breathing, and I knew Lon McFane was asleep.
+
+===Chinese===
+
+我在毯子底下静悄悄躺了一分钟。
+
+“伯爵还在这个地界么？”我问。
+
+可回答我的，只有轻轻的、沉甸甸的呼吸声，我知道朗·麦克法恩睡着了。
 
 ## The Passing of Marcus O’Brien / 马库斯·奥布莱恩之死
 
@@ -2456,559 +3012,3 @@ El-Soo looked at him, and for the first time in all the time he had known her, A
 “公道吗？”波珀图克问。他在烟沿边咧嘴一笑，收拾着动身离开。
 
 “是公道的。”老人们说。他们继续坐着，坐在一片沉静里。
-
-## To Build a Fire / 生火
-
-===Original===
-
-Day had broken cold and grey, exceedingly cold and grey, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and he paused for breath at the top, excusing the act to himself by looking at his watch. It was nine o’clock. There was no sun nor hint of sun, though there was not a cloud in the sky. It was a clear day, and yet there seemed an intangible pall over the face of things, a subtle gloom that made the day dark, and that was due to the absence of sun. This fact did not worry the man. He was used to the lack of sun. It had been days since he had seen the sun, and he knew that a few more days must pass before that cheerful orb, due south, would just peep above the skyline and dip immediately from view.
-
-The man flung a look back along the way he had come. The Yukon lay a mile wide and hidden under three feet of ice. On top of this ice were as many feet of snow. It was all pure white, rolling in gentle undulations where the ice-jams of the freeze-up had formed. North and south, as far as his eye could see, it was unbroken white, save for a dark hairline that curved and twisted from around the spruce-covered island to the south, and that curved and twisted away into the north, where it disappeared behind another spruce-covered island. This dark hairline was the trail﻿—the main trail﻿—that led south five hundred miles to the Chilcoot Pass, Dyea, and salt water; and that led north seventy miles to Dawson, and still on to the north a thousand miles to Nulato, and finally to St. Michael on Bering Sea, a thousand miles and half a thousand more.
-
-But all this﻿—the mysterious, far-reaching hairline trail, the absence of sun from the sky, the tremendous cold, and the strangeness and weirdness of it all﻿—made no impression on the man. It was not because he was long used to it. He was a newcomer in the land, a *chechaquo*, and this was his first winter. The trouble with him was that he was without imagination. He was quick and alert in the things of life, but only in the things, and not in the significances. Fifty degrees below zero meant eighty odd degrees of frost. Such fact impressed him as being cold and uncomfortable, and that was all. It did not lead him to meditate upon his frailty as a creature of temperature, and upon man’s frailty in general, able only to live within certain narrow limits of heat and cold; and from there on it did not lead him to the conjectural field of immortality and man’s place in the universe. Fifty degrees below zero stood for a bite of frost that hurt and that must be guarded against by the use of mittens, earflaps, warm moccasins, and thick socks. Fifty degrees below zero was to him just precisely fifty degrees below zero. That there should be anything more to it than that was a thought that never entered his head.
-
-===Chinese===
-
-天破晓时又冷又灰，冷极了，灰极了。就在这时辰，那人离开育空（Yukon）主干道，爬上一道高高的土崖，崖顶上有一条依稀难辨、少有人行的小路，向东穿过茂密的云杉林地。崖很陡，他爬到顶上停下来喘气，又看了看表，算是给自己找了个借口。九点钟了。天上没有太阳，也没有太阳的影子，可天上一丝云也没有。这是个晴天，然而万物之上仿佛蒙着一层无形的丧幕，一种说不清的幽暗使天色显得阴沉，这都是因为没有太阳。这个事实并不让那人操心。没有太阳他早就习惯了。他已经好多天没见过太阳，他也知道还得再过些日子，那轮喜洋洋的球体才会从正南方的地平线上探一探头，随即立刻隐没不见。
-
-那人回头朝来路扫了一眼。育空河横陈着，有一英里宽，藏在三英尺厚的冰下。冰上又覆着同样厚的雪。一片纯白，在封冻时冰坝拥起的地方泛着平缓的波浪。向南向北，极目所望，白色没有一丝间断，只有一道黑发丝般的细线，从南边云杉覆盖的小岛旁蜿蜒曲折地绕出来，又蜿蜒曲折地伸向北去，消失在另一座云杉覆盖的小岛后面。这道黑发丝般的细线就是那条道——主干道——向南五百英里，通往奇尔库特山口（Chilcoot Pass）、迪亚（Dyea）和咸水海滨；向北七十英里到道森（Dawson），再继续向北一千英里到努拉托（Nulato），最后通到白令海（Bering Sea）畔的圣迈克尔（St. Michael），整整一千英里，外加五百英里。
-
-然而这一切——那神秘而绵延千里的发丝般的道，天上没有太阳，彻骨的严寒，还有整个这一切的离奇和古怪——都没有在这人心里留下什么印象。这倒不是因为他早已处之泰然。他是这片土地上的新客，一个「切查阔」（*chechaquo*，行话里的「新手」），这是他过的头一个冬天。他的毛病在于没有想象力。对生活中的种种事务他敏锐而机警，但只限于事务本身，不及于事务的意义。零下五十度意味着冰点以下八十多度的严寒。这样的事实给他的印象无非是又冷又不舒服，仅此而已。它不会引他去冥想自己作为一种温度造物的脆弱，不会引他去冥想整个人类的脆弱——人只能在或冷或热的一定狭窄界限内生存；更不会由此再引到那个揣测的领域，去想不朽，想人在宇宙间的位置。零下五十度代表着一种咬人的冻痛，得靠连指手套、护耳、暖和的鹿皮鞋和厚袜子来提防。零下五十度，在他看来恰恰就是零下五十度。这里面还能有什么别的名堂，这种念头从来没进过他的脑袋。
-
-===Original===
-
-As he turned to go on, he spat speculatively. There was a sharp, explosive crackle that startled him. He spat again. And again, in the air, before it could fall to the snow, the spittle crackled. He knew that at fifty below spittle crackled on the snow, but this spittle had crackled in the air. Undoubtedly it was colder than fifty below﻿—how much colder he did not know. But the temperature did not matter. He was bound for the old claim on the left fork of Henderson Creek, where the boys were already. They had come over across the divide from the Indian Creek country, while he had come the roundabout way to take a look at the possibilities of getting out logs in the spring from the islands in the Yukon. He would be in to camp by six o’clock; a bit after dark, it was true, but the boys would be there, a fire would be going, and a hot supper would be ready. As for lunch, he pressed his hand against the protruding bundle under his jacket. It was also under his shirt, wrapped up in a handkerchief and lying against the naked skin. It was the only way to keep the biscuits from freezing. He smiled agreeably to himself as he thought of those biscuits, each cut open and sopped in bacon grease, and each enclosing a generous slice of fried bacon.
-
-He plunged in among the big spruce trees. The trail was faint. A foot of snow had fallen since the last sled had passed over, and he was glad he was without a sled, travelling light. In fact, he carried nothing but the lunch wrapped in the handkerchief. He was surprised, however, at the cold. It certainly was cold, he concluded, as he rubbed his numbed nose and cheekbones with his mittened hand. He was a warm-whiskered man, but the hair on his face did not protect the high cheekbones and the eager nose that thrust itself aggressively into the frosty air.
-
-At the man’s heels trotted a dog, a big native husky, the proper wolf-dog, grey-coated and without any visible or temperamental difference from its brother, the wild wolf. The animal was depressed by the tremendous cold. It knew that it was no time for travelling. Its instinct told it a truer tale than was told to the man by the man’s judgment. In reality, it was not merely colder than fifty below zero; it was colder than sixty below, than seventy below. It was seventy-five below zero. Since the freezing-point is thirty-two above zero, it meant that one hundred and seven degrees of frost obtained. The dog did not know anything about thermometers. Possibly in its brain there was no sharp consciousness of a condition of very cold such as was in the man’s brain. But the brute had its instinct. It experienced a vague but menacing apprehension that subdued it and made it slink along at the man’s heels, and that made it question eagerly every unwonted movement of the man as if expecting him to go into camp or to seek shelter somewhere and build a fire. The dog had learned fire, and it wanted fire, or else to burrow under the snow and cuddle its warmth away from the air.
-
-===Chinese===
-
-他转身要接着赶路，随手试探地啐了一口唾沫。啪的一声脆响，惊了他一跳。他又啐了一口。这一口还没落到雪上，就在半空里炸开了。他知道零下五十度时唾沫落在雪上会噼啪作响，可这口唾沫是在半空里炸响的。毫无疑问，天比零下五十度还冷——冷多少，他不知道。不过温度不要紧。他要到亨德森溪（Henderson Creek）左汊的老矿地上去，伙伴们已经在那儿了。他们是翻过分水岭、从印第安溪（Indian Creek）那边的地界过来的，他却绕了远路，来看看春天把育空河各岛上的木材放运出去有多大可能。六点钟他就能进营地；是得摸一会儿黑，不假，可伙伴们会在那儿，火会生得旺旺的，热腾腾的晚饭也会现成。至于午饭，他伸手按了按外套底下鼓起的那个包。它还在衬衫里面，裹在手帕里，贴着裸露的胸膛。只有这样才能让饼干不冻上。想到那些饼干，他自得其乐地笑了——每一块都剖开，浸透了咸肉油，里面还各夹着一大片煎咸肉。
-
-他一头扎进高大的云杉林。小道依稀难辨。上一张雪橇过去之后又下了一英尺厚的雪，他庆幸自己没带雪橇，轻装赶路。其实，除了手帕里包着的午饭，他什么也没带。不过这寒冷还是出乎他的意料。这天真冷，够呛，他一边这么下断语，一边用戴连指手套的手搓着冻麻的鼻子和颧骨。他是个满脸浓须的汉子，可脸上的毛发护不住高高的颧骨，也护不住那只一个劲儿往冰冷空气里扎的热切的鼻子。
-
-那人脚跟后面小跑着一条狗，一条本地土生的大哈士奇（husky），地地道道的狼犬，一身灰毛，跟它的兄弟野狼比，外形上看不出差别，脾性上也看不出差别。这畜生让这骇人的严寒压得没了精神。它知道，这不是赶路的时候。它的本能讲给它听的故事，比那人的判断讲给那人听的更真实。实际上，天岂止冷过零下五十度；它冷过零下六十度，冷过零下七十度。是零下七十五度。冰点是零上三十二度，这就是说，眼下有着冰点以下一百零七度的严寒。狗对温度计一无所知。它脑子里也许并没有那人脑子里那种关于「很冷」的鲜明意识。可这畜生有它的本能。它体验到一种模糊而带着威胁的不安，这不安慑服了它，叫它贴着那人的脚跟悄悄地走，又叫它急切地追问那人每一个反常的举动，仿佛指望着他扎营，或者到什么地方寻个躲避，生一堆火。这狗识得火，它想要火，要不然就钻进雪里挖个洞，把自己焐出的暖和窝起来，躲开这寒气。
-===Original===
-
-The frozen moisture of its breathing had settled on its fur in a fine powder of frost, and especially were its jowls, muzzle, and eyelashes whitened by its crystalled breath. The man’s red beard and moustache were likewise frosted, but more solidly, the deposit taking the form of ice and increasing with every warm, moist breath he exhaled. Also, the man was chewing tobacco, and the muzzle of ice held his lips so rigidly that he was unable to clear his chin when he expelled the juice. The result was that a crystal beard of the colour and solidity of amber was increasing its length on his chin. If he fell down it would shatter itself, like glass, into brittle fragments. But he did not mind the appendage. It was the penalty all tobacco-chewers paid in that country, and he had been out before in two cold snaps. They had not been so cold as this, he knew, but by the spirit thermometer at Sixty Mile he knew they had been registered at fifty below and at fifty-five.
-
-He held on through the level stretch of woods for several miles, crossed a wide flat of nigger-heads, and dropped down a bank to the frozen bed of a small stream. This was Henderson Creek, and he knew he was ten miles from the forks. He looked at his watch. It was ten o’clock. He was making four miles an hour, and he calculated that he would arrive at the forks at half-past twelve. He decided to celebrate that event by eating his lunch there.
-
-The dog dropped in again at his heels, with a tail drooping discouragement, as the man swung along the creek-bed. The furrow of the old sled-trail was plainly visible, but a dozen inches of snow covered the marks of the last runners. In a month no man had come up or down that silent creek. The man held steadily on. He was not much given to thinking, and just then particularly he had nothing to think about save that he would eat lunch at the forks and that at six o’clock he would be in camp with the boys. There was nobody to talk to and, had there been, speech would have been impossible because of the ice-muzzle on his mouth. So he continued monotonously to chew tobacco and to increase the length of his amber beard.
-
-===Chinese===
-
-它呼出的气息冻结成细霜粉末，附在皮毛上，尤其是下颚、口鼻和睫毛，都让它结晶的气息染白了。那人的红胡子和小髭也同样结了霜，只是结得更瓷实，冰霜积成了冰的形态，随着他呼出的每一口温热潮润的气息而越积越厚。还有，那人正嚼着烟草，那个冰做的口套把他的嘴箍得死死的，吐烟汁的时候没法子把下巴收拾干净。结果是，一副琥珀色、琥珀质地的冰晶胡子在他下巴上越挂越长。他要是一跤跌倒，这胡子准会像玻璃一样，摔成脆生生的碎片。可他并不嫌这件附属品碍事。在那个地方，这是所有嚼烟的人都得缴的罚金，他以前也在两场寒潮里出过门。他知道，那两回都不像这次这么冷，可凭六十英里（Sixty Mile）那儿的酒精温度计，他知道那两回都记录到了零下五十度和零下五十五度。
-
-他穿过一段平坦的林地，一连走了几英里，跨过一片宽阔的草墩（nigger-heads）地，又顺着一道崖坡下去，踏上一条小溪冻结的溪床。这就是亨德森溪，他知道，离分汊处还有十英里。他看了看表。十点钟。他正以每小时四英里的速度赶路，算下来十二点半能到分汊处。他决定就在那儿吃午饭，算是庆祝这件事。
-
-那人沿着溪床甩开步子，狗又耷拉着尾巴、一副垂头丧气的样子跟上了他的脚跟。旧雪橇道压出的沟辙还看得清清楚楚，只是最近一次橇板留下的印子，已经给一英尺厚的雪盖住了。一个月来，没有一个人在这条沉寂的溪上来来去去。那人稳步前行。他本来就不大爱动脑子，这会儿更没什么好想的，除了在分汊处吃午饭、六点钟同伙伴们一起进营这两件事。没有人可以搭话，就算有，嘴上箍着那个冰套子，话也说不成。于是他照旧没完没了地嚼着烟草，接着加长他那副琥珀色的胡子。
-
-===Original===
-
-Once in a while the thought reiterated itself that it was very cold and that he had never experienced such cold. As he walked along he rubbed his cheekbones and nose with the back of his mittened hand. He did this automatically, now and again changing hands. But rub as he would, the instant he stopped his cheekbones went numb, and the following instant the end of his nose went numb. He was sure to frost his cheeks; he knew that, and experienced a pang of regret that he had not devised a nose-strap of the sort Bud wore in cold snaps. Such a strap passed across the cheeks, as well, and saved them. But it didn’t matter much, after all. What were frosted cheeks? A bit painful, that was all; they were never serious.
-
-Empty as the man’s mind was of thoughts, he was keenly observant, and he noticed the changes in the creek, the curves and bends and timber-jams, and always he sharply noted where he placed his feet. Once, coming around a bend, he shied abruptly, like a startled horse, curved away from the place where he had been walking, and retreated several paces back along the trail. The creek he knew was frozen clear to the bottom﻿—no creek could contain water in that arctic winter﻿—but he knew also that there were springs that bubbled out from the hillsides and ran along under the snow and on top the ice of the creek. He knew that the coldest snaps never froze these springs, and he knew likewise their danger. They were traps. They hid pools of water under the snow that might be three inches deep, or three feet. Sometimes a skin of ice half an inch thick covered them, and in turn was covered by the snow. Sometimes there were alternate layers of water and ice-skin, so that when one broke through he kept on breaking through for a while, sometimes wetting himself to the waist.
-
-That was why he had shied in such panic. He had felt the give under his feet and heard the crackle of a snow-hidden ice-skin. And to get his feet wet in such a temperature meant trouble and danger. At the very least it meant delay, for he would be forced to stop and build a fire, and under its protection to bare his feet while he dried his socks and moccasins. He stood and studied the creek-bed and its banks, and decided that the flow of water came from the right. He reflected awhile, rubbing his nose and cheeks, then skirted to the left, stepping gingerly and testing the footing for each step. Once clear of the danger, he took a fresh chew of tobacco and swung along at his four-mile gait.
-
-===Chinese===
-
-时不时地，有个念头自己反复地冒上来：天真冷，冷得他从来没有经历过。他一边走，一边用连指手套的手背搓颧骨和鼻子。这个动作做得机械极了，不时换一只手。可任他怎么搓，手一停，颧骨立刻就麻了，紧接着鼻尖也麻了。他的脸颊是必定要冻伤的；这他知道，心里不免一阵懊悔，悔自己没做一条巴德（Bud）在寒潮天戴的那种护鼻带。那样一条带子还横着护住两颊，把脸颊也保全下来。不过到底不要紧。冻伤了脸颊又算什么？疼一阵罢了，从来算不得什么大事。
-
-那人脑子里虽然空空的，眼睛却尖得很，溪道的变化、拐弯、绕角、壅塞的木头，他一一看在眼里，脚往哪儿落，他也始终盯得分明。有一回，绕过一个弯，他猛地一惊，像匹受惊的马，从原先行走的地方闪开去，顺着来路退了好几步。他知道这溪是里里外外冻透了的——北极的冬天，没有一条溪存得住水——可他也知道，山腰上有泉眼汩汩地冒出来，在雪底下、在溪冰上面淌。他知道再冷的寒潮也冻不死这些泉水，也同样知道它们的厉害。它们是陷阱。它们在雪底下藏着水潭，潭水深可三英寸，也可达三英尺。有时一层半英寸厚的薄冰盖住水潭，冰上又盖着雪。有时水和薄冰一层隔一层，人破了一层，还要接连破上几层，有时一直湿到腰。
-
-他方才之所以惊得那样仓皇，缘故就在这里。他觉出了脚底下一软，听见了雪下薄冰的碎响。在这样的温度里打湿了脚，就意味着麻烦和危险。往轻里说也意味着耽搁，因为他不得不停下来生火，在火的掩护下光着脚，烤干袜子和鹿皮鞋。他站定下来，端详着溪床和两岸，断定水流是从右边过来的。他寻思了一会儿，搓着鼻子和脸颊，然后靠左边绕行，步步踩得小心翼翼，一步一步试着落点。一脱开险境，他重新咬了一大口烟，又迈开每小时四英里的步子走了下去。
-
-===Original===
-
-In the course of the next two hours he came upon several similar traps. Usually the snow above the hidden pools had a sunken, candied appearance that advertised the danger. Once again, however, he had a close call; and once, suspecting danger, he compelled the dog to go on in front. The dog did not want to go. It hung back until the man shoved it forward, and then it went quickly across the white, unbroken surface. Suddenly it broke through, floundered to one side, and got away to firmer footing. It had wet its forefeet and legs, and almost immediately the water that clung to it turned to ice. It made quick efforts to lick the ice off its legs, then dropped down in the snow and began to bite out the ice that had formed between the toes. This was a matter of instinct. To permit the ice to remain would mean sore feet. It did not know this. It merely obeyed the mysterious prompting that arose from the deep crypts of its being. But the man knew, having achieved a judgment on the subject, and he removed the mitten from his right hand and helped tear out the ice-particles. He did not expose his fingers more than a minute, and was astonished at the swift numbness that smote them. It certainly was cold. He pulled on the mitten hastily, and beat the hand savagely across his chest.
-
-At twelve o’clock the day was at its brightest. Yet the sun was too far south on its winter journey to clear the horizon. The bulge of the earth intervened between it and Henderson Creek, where the man walked under a clear sky at noon and cast no shadow. At half-past twelve, to the minute, he arrived at the forks of the creek. He was pleased at the speed he had made. If he kept it up, he would certainly be with the boys by six. He unbuttoned his jacket and shirt and drew forth his lunch. The action consumed no more than a quarter of a minute, yet in that brief moment the numbness laid hold of the exposed fingers. He did not put the mitten on, but, instead, struck the fingers a dozen sharp smashes against his leg. Then he sat down on a snow-covered log to eat. The sting that followed upon the striking of his fingers against his leg ceased so quickly that he was startled, he had had no chance to take a bite of biscuit. He struck the fingers repeatedly and returned them to the mitten, baring the other hand for the purpose of eating. He tried to take a mouthful, but the ice-muzzle prevented. He had forgotten to build a fire and thaw out. He chuckled at his foolishness, and as he chuckled he noted the numbness creeping into the exposed fingers. Also, he noted that the stinging which had first come to his toes when he sat down was already passing away. He wondered whether the toes were warm or numbed. He moved them inside the moccasins and decided that they were numbed.
-
-He pulled the mitten on hurriedly and stood up. He was a bit frightened. He stamped up and down until the stinging returned into the feet. It certainly was cold, was his thought. That man from Sulphur Creek had spoken the truth when telling how cold it sometimes got in the country. And he had laughed at him at the time! That showed one must not be too sure of things. There was no mistake about it, it was cold. He strode up and down, stamping his feet and threshing his arms, until reassured by the returning warmth. Then he got out matches and proceeded to make a fire. From the undergrowth, where high water of the previous spring had lodged a supply of seasoned twigs, he got his firewood. Working carefully from a small beginning, he soon had a roaring fire, over which he thawed the ice from his face and in the protection of which he ate his biscuits. For the moment the cold of space was outwitted. The dog took satisfaction in the fire, stretching out close enough for warmth and far enough away to escape being singed.
-
-===Chinese===
-
-接下来的两个钟头里，他又撞见几处同样的陷阱。通常，暗潭上头的雪面会现出下陷的、糖霜似的模样，把危险招示出来。可他又有一回差点儿着了道；还有一回，他疑心有危险，就逼着狗到前头走。狗不肯去。它赖着不动，直到那人把它往前一搡，它才快步跑过那片洁白无痕的雪面。突然它破了下去，扑腾着蹿向一边，逃到了结实的落脚处。它的前爪和前腿湿了，沾在毛上的水几乎立刻冻成了冰。它赶紧把腿上的冰舔掉，随后趴进雪里，动手把脚趾间结起的冰啃出来。这是本能使然。让冰留在趾间，脚就要受苦。这层道理它并不知道。它只是听从从它生命深处的幽秘洞穴里升起的那股神秘的驱策。可那人知道——这个题目他早有判断在先——他褪下右手的连指手套，帮着把冰碴抠了下来。他的手指露在外头不过一分钟，那劈头袭来的、来势飞快的麻木就叫他吃了一惊。这天可真冷。他慌忙戴上手套，狠狠地把那只手在胸口上来回捶。
-
-十二点钟，天到了一天里最亮的时候。然而太阳在冬季的行程里还偏南得很，够不着地平线。地球的弧面隔在它和亨德森溪之间，那人就在正午晴朗的天空底下走着，身后没有影子。十二点半，一分不差，他到了溪的分汊处。他为自己的脚程得意。照这样走下去，六点钟准能和伙伴们会合。他解开外套和衬衫，取出午饭。这番动作统共不过费了十五秒钟，可就在这短短一瞬，麻木已经攥住了裸露的手指。他没有把手套戴上，反倒把手指往腿上噼里啪啦猛撞了十几下。然后他坐到一根积雪的圆木上吃饭。手指撞腿之后的那阵刺痛，消退得那么快，快得叫他心惊，他连一口饼干都没来得及咬上。他把手指撞了一遍又一遍，塞回手套里，换出另一只手来吃东西。他想咬一大口，嘴上的冰套子不答应。他忘了先生个火，暖一暖。他嗤嗤地笑自己犯傻，笑着笑着，就觉出麻木正往裸露的那几根手指里爬。他还觉出，坐下时脚趾起初的那阵刺痛，这会儿已经过去了。他拿不准脚趾是暖的还是麻的。他在鹿皮鞋里动了动脚趾，断定是麻的。
-
-他慌忙戴上手套，站起身来。他有点儿怕了。他来回跺脚，跺到双脚又刺痛起来。这天可真冷，他想。硫磺溪（Sulphur Creek）来的人说这地方有时候会冷成什么样，说的原是实话。可他当时还笑话人家来着！可见凡事不可太自信。错不了，就是冷。他大步地来回走，跺着脚，抡着胳膊，直到回暖的暖气让他安了心。然后他掏出火柴，动手生火。灌木丛里，头年春汛冲积下一批干透的细枝，他从那儿取来了柴火。他从小处起头，仔仔细细地侍弄，不多时就生起了一堆旺火，在火上烤化了脸上的冰，又靠着火的庇护吃饼干。这一刻，太空的寒气算是被斗败了。狗在火边心满意足，舒展开来躺着，离火近得足以取暖，又远得足以不被燎着。
-===Original===
-
-When the man had finished, he filled his pipe and took his comfortable time over a smoke. Then he pulled on his mittens, settled the earflaps of his cap firmly about his ears, and took the creek trail up the left fork. The dog was disappointed and yearned back toward the fire. This man did not know cold. Possibly all the generations of his ancestry had been ignorant of cold, of real cold, of cold one hundred and seven degrees below freezing-point. But the dog knew; all its ancestry knew, and it had inherited the knowledge. And it knew that it was not good to walk abroad in such fearful cold. It was the time to lie snug in a hole in the snow and wait for a curtain of cloud to be drawn across the face of outer space whence this cold came. On the other hand, there was keen intimacy between the dog and the man. The one was the toil-slave of the other, and the only caresses it had ever received were the caresses of the whiplash and of harsh and menacing throat-sounds that threatened the whiplash. So the dog made no effort to communicate its apprehension to the man. It was not concerned in the welfare of the man; it was for its own sake that it yearned back toward the fire. But the man whistled, and spoke to it with the sound of whiplashes, and the dog swung in at the man’s heels and followed after.
-
-The man took a chew of tobacco and proceeded to start a new amber beard. Also, his moist breath quickly powdered with white his moustache, eyebrows, and lashes. There did not seem to be so many springs on the left fork of the Henderson, and for half an hour the man saw no signs of any. And then it happened. At a place where there were no signs, where the soft, unbroken snow seemed to advertise solidity beneath, the man broke through. It was not deep. He wetted himself halfway to the knees before he floundered out to the firm crust.
-
-He was angry, and cursed his luck aloud. He had hoped to get into camp with the boys at six o’clock, and this would delay him an hour, for he would have to build a fire and dry out his footgear. This was imperative at that low temperature﻿—he knew that much; and he turned aside to the bank, which he climbed. On top, tangled in the underbrush about the trunks of several small spruce trees, was a high-water deposit of dry firewood﻿—sticks and twigs principally, but also larger portions of seasoned branches and fine, dry, last-year’s grasses. He threw down several large pieces on top of the snow. This served for a foundation and prevented the young flame from drowning itself in the snow it otherwise would melt. The flame he got by touching a match to a small shred of birch-bark that he took from his pocket. This burned even more readily than paper. Placing it on the foundation, he fed the young flame with wisps of dry grass and with the tiniest dry twigs.
-
-===Chinese===
-
-那人吃罢，装上一斗烟，舒舒服服、从从容容地抽了一阵。然后他戴上手套，把帽子的护耳严严实实地扣在耳朵上，沿着溪边小路走上左汊。狗失望了，恋恋地回头朝着火堆张望。这个人不懂冷。说不定他祖上世世代代都没见识过冷，没见识过真正的冷，冰点以下一百零七度的冷。可狗懂；它全部的祖辈都懂，这份知识是它传家得来的。它知道，在这样骇人的严寒里四下赶路没有好处。这时候该舒舒服服卧在雪洞里，等一片云幕拉上太空的脸——寒气正是从那儿来的。话又说回来，狗和这人之间自有一种切近的默契。一方是另一方的苦役奴，它这辈子领受过的抚爱，只有鞭梢的抚爱，和那预示着鞭子的、恶狠狠的喉音。所以狗并不设法把它那份不安传给那人。它并不挂心那人的安危；它恋着那堆火，是为了它自己。可那人打了声呼哨，又拿鞭子似的声调呵斥它，狗便乖乖地拐回那人的脚跟后头，跟着走了。
-
-那人咬了一口烟草，动手蓄起一副新的琥珀色胡子。同时，他潮润的呼吸很快把小髭、眉毛和睫毛都扑上了一层白粉。亨德森溪左汊这边的泉似乎没有那么多，走了半个钟头，那人没见着一点儿泉的迹象。随后，事情就发生了。在一个毫无迹象的地方，柔软无痕的雪面底下仿佛明明白白是实实的，那人却一脚踏破了下去。水不深。他扑腾着挣到坚实的雪壳上，两条腿已湿到了膝盖一半。
-
-他火了，出声咒骂自己的运气。他本指望六点钟和伙伴们一起进营，这下要耽搁一个钟头，因为他得生火，烤干脚上这一套。在这样的低温里，这是非办不可的——这个道理他懂；他拐向崖坡，爬了上去。崖顶上，缠绕在几棵小云杉树干四周的灌木丛里，春汛冲积下一堆干柴——多半是枝条和细枝，也有较大截的干树枝，还有细细的、干干的隔年枯草。他往雪面上摔下几大块柴。这就算是打了底，免得初生的火苗陷进它自己融出来的雪窝里，把自己淹死。他从口袋里摸出一小片桦树皮，拿火柴一触，得了火苗。这东西比纸还容易着。他把它搁在柴底上，拿一绺绺干草和顶细的干枝去喂这新生的火苗。
-
-===Original===
-
-He worked slowly and carefully, keenly aware of his danger. Gradually, as the flame grew stronger, he increased the size of the twigs with which he fed it. He squatted in the snow, pulling the twigs out from their entanglement in the brush and feeding directly to the flame. He knew there must be no failure. When it is seventy-five below zero, a man must not fail in his first attempt to build a fire﻿—that is, if his feet are wet. If his feet are dry, and he fails, he can run along the trail for half a mile and restore his circulation. But the circulation of wet and freezing feet cannot be restored by running when it is seventy-five below. No matter how fast he runs, the wet feet will freeze the harder.
-
-All this the man knew. The old-timer on Sulphur Creek had told him about it the previous fall, and now he was appreciating the advice. Already all sensation had gone out of his feet. To build the fire he had been forced to remove his mittens, and the fingers had quickly gone numb. His pace of four miles an hour had kept his heart pumping blood to the surface of his body and to all the extremities. But the instant he stopped, the action of the pump eased down. The cold of space smote the unprotected tip of the planet, and he, being on that unprotected tip, received the full force of the blow. The blood of his body recoiled before it. The blood was alive, like the dog, and like the dog it wanted to hide away and cover itself up from the fearful cold. So long as he walked four miles an hour, he pumped that blood, willy-nilly, to the surface; but now it ebbed away and sank down into the recesses of his body. The extremities were the first to feel its absence. His wet feet froze the faster, and his exposed fingers numbed the faster, though they had not yet begun to freeze. Nose and cheeks were already freezing, while the skin of all his body chilled as it lost its blood.
-
-But he was safe. Toes and nose and cheeks would be only touched by the frost, for the fire was beginning to burn with strength. He was feeding it with twigs the size of his finger. In another minute he would be able to feed it with branches the size of his wrist, and then he could remove his wet footgear, and, while it dried, he could keep his naked feet warm by the fire, rubbing them at first, of course, with snow. The fire was a success. He was safe. He remembered the advice of the old-timer on Sulphur Creek, and smiled. The old-timer had been very serious in laying down the law that no man must travel alone in the Klondike after fifty below. Well, here he was; he had had the accident; he was alone; and he had saved himself. Those old-timers were rather womanish, some of them, he thought. All a man had to do was to keep his head, and he was all right. Any man who was a man could travel alone. But it was surprising, the rapidity with which his cheeks and nose were freezing. And he had not thought his fingers could go lifeless in so short a time. Lifeless they were, for he could scarcely make them move together to grip a twig, and they seemed remote from his body and from him. When he touched a twig, he had to look and see whether or not he had hold of it. The wires were pretty well down between him and his finger-ends.
-
-===Chinese===
-
-他干得又慢又仔细，对自己的险境心里雪亮。火苗渐渐旺了，他添的枝条也渐渐加粗。他蹲在雪里，把细枝从灌木丛的缠绕里一根根抽出来，径直喂进火里。他知道绝不能失手。零下七十五度的时候，人生火头一回尝试就绝不能失手——就是说，要是脚是湿的。脚若是干的，失了手，还能顺着小路跑上半英里，让血脉重新流通起来。可零下七十五度的时候，湿而渐冻的脚，任你怎么跑也缓不过血来。跑得再快，那双湿脚只会冻得更结实。
-
-这些他全知道。硫磺溪的那位老前辈头年秋天就跟他说起过，如今他正领教着这番忠告的分量。他双脚的知觉已经全没了。为了生火，他不得不褪下连指手套，手指很快就冻麻了。先前每小时四英里的步子，逼着他的心脏把血液泵到身体的表面，泵到四肢的末梢。可他一停下来，这台泵就缓了下来。太空的寒气扑向这颗行星毫无遮护的尖端，而他正站在这毫无遮护的尖端上，结结实实挨了这一记。他周身的血液在寒气面前退缩了。血液是活的，跟狗一样，也跟狗一样，想躲起来，想把自己掩起来，躲开这骇人的严寒。只要他还以每小时四英里的速度走着，他就身不由己地把血液泵到表面；可如今血退了潮，沉进身体的深处去了。四肢末梢最先觉出血液的撤离。他湿透的双脚冻得更快，裸露的手指麻得更快，虽然还没有开始冻结。鼻子和脸颊已经在冻了，周身的皮肤也随着血液的流失而一阵阵发冷。
-
-可他是安全的。脚趾、鼻子和脸颊不过让霜轻轻碰一碰罢了，火已经烧出劲道来了。他正往里添手指粗细的枝条。再过一分钟，他就能添手腕粗细的树枝了，到那时他就可以脱掉湿透的鞋袜，一面烤着它们，一面光着脚在火边取暖——当然，得先拿雪搓一搓脚。这火生成了。他安全了。他想起硫磺溪那位老前辈的忠告，笑了。老前辈板着脸立下过规矩：零下五十度以后，在克朗代克（Klondike），谁也不许独自赶路。瞧，他这不是好好的；出了岔子；就他孤身一个；可他把自己救了。那些老前辈啊，有几个未免太婆妈，他想。一个人只要脑子放得稳，就出不了事。是个男子汉的，就能独自赶路。只是叫人吃惊的是，他的脸颊和鼻子冻结得竟这样快。他也没想到，手指竟会在这么短的工夫里失了生气。它们确是没了生气，因为他几乎没法叫它们一齐使劲去攥一根细枝，它们仿佛离他的身子很远，离他这个人很远。碰着一根细枝的时候，他得用眼睛看，才知道自己抓住了没有。他和他指尖之间的线路，已经断得差不多了。
-
-===Original===
-
-All of which counted for little. There was the fire, snapping and crackling and promising life with every dancing flame. He started to untie his moccasins. They were coated with ice; the thick German socks were like sheaths of iron halfway to the knees; and the mocassin strings were like rods of steel all twisted and knotted as by some conflagration. For a moment he tugged with his numbed fingers, then, realizing the folly of it, he drew his sheath-knife.
-
-But before he could cut the strings, it happened. It was his own fault or, rather, his mistake. He should not have built the fire under the spruce tree. He should have built it in the open. But it had been easier to pull the twigs from the brush and drop them directly on the fire. Now the tree under which he had done this carried a weight of snow on its boughs. No wind had blown for weeks, and each bough was fully freighted. Each time he had pulled a twig he had communicated a slight agitation to the tree﻿—an imperceptible agitation, so far as he was concerned, but an agitation sufficient to bring about the disaster. High up in the tree one bough capsized its load of snow. This fell on the boughs beneath, capsizing them. This process continued, spreading out and involving the whole tree. It grew like an avalanche, and it descended without warning upon the man and the fire, and the fire was blotted out! Where it had burned was a mantle of fresh and disordered snow.
-
-The man was shocked. It was as though he had just heard his own sentence of death. For a moment he sat and stared at the spot where the fire had been. Then he grew very calm. Perhaps the old-timer on Sulphur Creek was right. If he had only had a trail-mate he would have been in no danger now. The trail-mate could have built the fire. Well, it was up to him to build the fire over again, and this second time there must be no failure. Even if he succeeded, he would most likely lose some toes. His feet must be badly frozen by now, and there would be some time before the second fire was ready.
-
-===Chinese===
-
-这一切全算不得什么。火就在那儿，噼噼啪啪地响，每一下跳动的火苗都在许诺着生机。他动手去解鹿皮鞋。鞋上裹满了冰；厚厚的德国绒袜到膝盖一半硬得像铁鞘；鞋带像一根根钢条，绞结成一团，仿佛遭过一场大火。他用冻麻的手指拽了片刻，随即醒悟到这是犯傻，便抽出了鞘刀。
-
-可还没等他割断鞋带，事情就发生了。这得怪他自己，或者不如说，怪他失算。他不该把火生在云杉树底下。他该生在空地上。可从灌木丛里抽出细枝，径直丢进火里，要省事得多。此刻，他这么做了的那棵树，枝头上正驮着满满的积雪。几个星期没刮过一丝风，每一根枝条都载得满满当当。他每抽一根细枝，就传给树身一次轻微的震颤——在他这方面，那震颤轻得无从察觉，可要酿成这场灾祸却绰绰有余。树的高处，一根枝条翻卸下了它驮着的雪。雪落在底下的枝条上，把那些枝条也压翻了。这个过程接连不断，扩散开来，牵动了整棵树。它像一场雪崩，越滚越大，毫无征兆地扑向那人和火堆，火被扑灭了！方才燃烧的地方，盖上了一层新落下的、乱糟糟的雪。
-
-那人惊呆了。这就像他刚听见对自己死刑的宣判。他坐着，呆呆地盯了一会儿火堆原先所在的地方。随后他变得非常镇定。硫磺溪的那位老前辈也许是对的。当初要是有个同路的伴儿，他这会儿就没有危险了。同伴可以把火生起来。唉，如今只好靠他自己从头再生一堆火了，而这第二回，万万失不得手。就算成了，他也多半要丢掉几个脚趾。他的脚这会儿一定冻得不轻，而第二堆火生好之前，还得熬上一阵子。
-===Original===
-
-Such were his thoughts, but he did not sit and think them. He was busy all the time they were passing through his mind, he made a new foundation for a fire, this time in the open; where no treacherous tree could blot it out. Next, he gathered dry grasses and tiny twigs from the high-water flotsam. He could not bring his fingers together to pull them out, but he was able to gather them by the handful. In this way he got many rotten twigs and bits of green moss that were undesirable, but it was the best he could do. He worked methodically, even collecting an armful of the larger branches to be used later when the fire gathered strength. And all the while the dog sat and watched him, a certain yearning wistfulness in its eyes, for it looked upon him as the fire-provider, and the fire was slow in coming.
-
-When all was ready, the man reached in his pocket for a second piece of birch-bark. He knew the bark was there, and, though he could not feel it with his fingers, he could hear its crisp rustling as he fumbled for it. Try as he would, he could not clutch hold of it. And all the time, in his consciousness, was the knowledge that each instant his feet were freezing. This thought tended to put him in a panic, but he fought against it and kept calm. He pulled on his mittens with his teeth, and threshed his arms back and forth, beating his hands with all his might against his sides. He did this sitting down, and he stood up to do it; and all the while the dog sat in the snow, its wolf-brush of a tail curled around warmly over its forefeet, its sharp wolf-ears pricked forward intently as it watched the man. And the man as he beat and threshed with his arms and hands, felt a great surge of envy as he regarded the creature that was warm and secure in its natural covering.
-
-After a time he was aware of the first faraway signals of sensation in his beaten fingers. The faint tingling grew stronger till it evolved into a stinging ache that was excruciating, but which the man hailed with satisfaction. He stripped the mitten from his right hand and fetched forth the birch-bark. The exposed fingers were quickly going numb again. Next he brought out his bunch of sulphur matches. But the tremendous cold had already driven the life out of his fingers. In his effort to separate one match from the others, the whole bunch fell in the snow. He tried to pick it out of the snow, but failed. The dead fingers could neither touch nor clutch. He was very careful. He drove the thought of his freezing feet; and nose, and cheeks, out of his mind, devoting his whole soul to the matches. He watched, using the sense of vision in place of that of touch, and when he saw his fingers on each side the bunch, he closed them﻿—that is, he willed to close them, for the wires were drawn, and the fingers did not obey. He pulled the mitten on the right hand, and beat it fiercely against his knee. Then, with both mittened hands, he scooped the bunch of matches, along with much snow, into his lap. Yet he was no better off.
-
-===Chinese===
-
-他心里转着这些念头，人可没有坐着干想。这些念头在脑子里过的时候，他手底下一直忙个不停：他给新火堆打新的底子，这回打在空地上，再不会有哪棵居心叵测的树来扑灭它了。接着，他从春汛的漂浮物里收拢干草和细枝。他的手指合不拢，没法把它们一根根抽出来，只能一把一把地捧。这样捧来的东西里，混着不少不该要的朽枝和青苔碎块，可他也只能做到这一步了。他干得有条不紊，甚至还搂了一抱较粗的树枝，预备等火势旺起来之后再添。这当儿，那条狗一直坐在旁边望着他，眼睛里带着一种渴望的、有所期待的神情，因为它把他看作供火的人，而火迟迟不来。
-
-一切就绪，那人伸手到口袋里去掏第二片桦树皮。他知道树皮就在那儿，手指虽然摸不出来，摸索之间却听得见它脆脆的窸窣声。他怎么试也攥不住它。而自始至终，他的意识里都横着一个明白：他的脚正在一分一秒地冻下去。这个念头眼看要叫他慌乱，可他抵住它，保持着镇定。他用牙齿把手套扯上去，来回抡着胳膊，使出全身的劲儿把双手往两肋上捶。他坐着捶过，又站起来捶；这中间，狗一直蹲在雪里，那条狼刷子似的大尾巴暖暖地蜷起来盖住前爪，一对尖尖的狼耳朵专注地朝前竖着，望着那人。那人一边捶打着、抡着胳膊和手，一边望着那畜生——它裹着天生的皮毛，又暖和，又安稳——心里涌起一阵大大的艳羡。
-
-过了一阵，他觉出那双挨了捶的手指有了知觉的最初、最遥远的信号。微弱的麻刺越来越强，最后变成一阵钻心的刺痛，可那人迎接它，满怀欢喜。他褪下右手的连指手套，取出那片桦树皮。裸露的手指很快又麻了。接着他掏出那一小把硫磺火柴。可那骇人的严寒早已把手指里的生命赶了出去。他想从火柴束里分出一根来，整把火柴却掉进了雪里。他想把它从雪里捡起来，没成功。死去的手指既碰不着，也攥不拢。他小心极了。他把脚在冻、鼻子在冻、脸颊在冻这些念头统统赶出脑子，把整个魂儿都扑在火柴上。他用眼睛代替触觉盯着看，看见手指落到了火柴束的两侧，便合拢它们——就是说，他命令它们合拢，因为线路已经断了，手指不听调遣。他给右手戴上手套，狠狠地在膝盖上捶。然后，他用两只戴手套的手，把那把火柴连同大量的雪一起捧进了怀里。可他的处境并没有好一点儿。
-
-===Original===
-
-After some manipulation he managed to get the bunch between the heels of his mittened hands. In this fashion he carried it to his mouth. The ice crackled and snapped when by a violent effort he opened his mouth. He drew the lower jaw in, curled the upper lip out of the way, and scraped the bunch with his upper teeth in order to separate a match. He succeeded in getting one, which he dropped on his lap. He was no better off. He could not pick it up. Then he devised a way. He picked it up in his teeth and scratched it on his leg. Twenty times he scratched before he succeeded in lighting it. As it flamed he held it with his teeth to the birch-bark. But the burning brimstone went up his nostrils and into his lungs, causing him to cough spasmodically. The match fell into the snow and went out.
-
-The old-timer on Sulphur Creek was right, he thought in the moment of controlled despair that ensued: after fifty below, a man should travel with a partner. He beat his hands, but failed in exciting any sensation. Suddenly he bared both hands, removing the mittens with his teeth. He caught the whole bunch between the heels of his hands. His arm-muscles not being frozen enabled him to press the hand-heels tightly against the matches. Then he scratched the bunch along his leg. It flared into flame, seventy sulphur matches at once! There was no wind to blow them out. He kept his head to one side to escape the strangling fumes, and held the blazing bunch to the birch-bark. As he so held it, he became aware of sensation in his hand. His flesh was burning. He could smell it. Deep down below the surface he could feel it. The sensation developed into pain that grew acute. And still he endured it, holding the flame of the matches clumsily to the bark that would not light readily because his own burning hands were in the way, absorbing most of the flame.
-
-At last, when he could endure no more, he jerked his hands apart. The blazing matches fell sizzling into the snow, but the birch-bark was alight. He began laying dry grasses and the tiniest twigs on the flame. He could not pick and choose, for he had to lift the fuel between the heels of his hands. Small pieces of rotten wood and green moss clung to the twigs, and he bit them off as well as he could with his teeth. He cherished the flame carefully and awkwardly. It meant life, and it must not perish. The withdrawal of blood from the surface of his body now made him begin to shiver, and he grew more awkward. A large piece of green moss fell squarely on the little fire. He tried to poke it out with his fingers, but his shivering frame made him poke too far, and he disrupted the nucleus of the little fire, the burning grasses and tiny twigs separating and scattering. He tried to poke them together again, but in spite of the tenseness of the effort, his shivering got away with him, and the twigs were hopelessly scattered. Each twig gushed a puff of smoke and went out. The fire-provider had failed. As he looked apathetically about him, his eyes chanced on the dog, sitting across the ruins of the fire from him, in the snow, making restless, hunching movements, slightly lifting one forefoot and then the other, shifting its weight back and forth on them with wistful eagerness.
-
-===Chinese===
-
-摆弄了一阵，他总算把那把火柴夹在了两只戴手套的手的掌根中间。他就这么把它凑到嘴边。他狠命一使劲张开嘴，冰噼里啪啦地炸响。他收进下颚，把上嘴唇卷开让路，用上牙刮那把火柴，想刮下一根来。他成功弄下了一根，掉在他怀里。他的处境并没有好一点儿。他捡不起它来。于是他想出一个法子。他用牙齿把它衔起来，往腿上划。划了二十下，才划着了。火苗一起，他用牙齿衔着它去凑桦树皮。可燃烧的硫磺直钻他的鼻孔，灌进他的肺，呛得他一阵阵痉挛地咳嗽。火柴掉进雪里，灭了。
-
-硫磺溪的那位老前辈是对的——在接下来那个强自克制着的绝望时刻，他这样想：零下五十度以后，人该带着伙伴赶路。他捶打双手，却唤不起半点知觉。突然他亮出双手，用牙齿褪掉了手套。他把整把火柴夹在两只手的掌根中间。胳膊上的肌肉还没有冻住，还能叫他把掌根紧紧压在火柴上。然后他把那把火柴往腿上划。呼啦一下全着了，七十根硫磺火柴一齐烧起来！没有风来吹熄它们。他把头偏向一侧，躲开那股呛死人的烟气，把烧得正旺的一把火柴凑向桦树皮。凑着的时候，他觉出手上有了知觉。他的肉在烧。他闻得见。皮肉底下的深处，他感觉得到。那知觉变成了疼，疼得越来越尖锐。他仍旧忍着，把火柴的火焰笨拙地抵在树皮上——树皮不容易着，因为他自己烧着的手正挡在中间，吸走了大半的火苗。
-
-终于，忍到再也忍不住，他把两手猛地一扯。烧着的火柴嘶嘶响着落进雪里，可桦树皮着了。他开始往火苗上铺干草和顶细的枝条。他没法挑挑拣拣，因为燃料只能夹在两个掌根中间搬运。细枝上粘着朽木碎块和青苔，他只能尽量用牙齿去咬掉。他小心翼翼又笨手笨脚地呵护着火苗。它意味着命，绝不能让它灭了。血液从身体表面撤退，这时叫他打起了寒战，动作越发笨拙。一大块青苔不偏不倚落在小火堆正中。他想用手指把它拨开，可打着颤的身子叫他拨过了头，把小火堆的核心捣散了，烧着的干草和细枝分了家，四散开去。他想再把它们拨拢，可任凭他怎么绷紧了劲，寒战还是制服了他，细枝散得没了指望。每一根细枝喷出一股烟，灭了。供火的人失手了。他神情木然地朝四下里张望，目光落在那条狗身上——狗坐在火堆残迹的对面，蹲在雪里，不安地拱动着身子，这只前爪微微抬一下，那只前爪再抬一下，把重心在两只爪子间急切地挪来挪去。
-
-===Original===
-
-The sight of the dog put a wild idea into his head. He remembered the tale of the man, caught in a blizzard, who killed a steer and crawled inside the carcass, and so was saved. He would kill the dog and bury his hands in the warm body until the numbness went out of them. Then he could build another fire. He spoke to the dog, calling it to him; but in his voice was a strange note of fear that frightened the animal, who had never known the man to speak in such way before. Something was the matter, and its suspicious nature sensed danger﻿—it knew not what danger but somewhere, somehow, in its brain arose an apprehension of the man. It flattened its ears down at the sound of the man’s voice, and its restless, hunching movements and the liftings and shiftings of its forefeet became more pronounced but it would not come to the man. He got on his hands and knees and crawled toward the dog. This unusual posture again excited suspicion, and the animal sidled mincingly away.
-
-The man sat up in the snow for a moment and struggled for calmness. Then he pulled on his mittens, by means of his teeth, and got upon his feet. He glanced down at first in order to assure himself that he was really standing up, for the absence of sensation in his feet left him unrelated to the earth. His erect position in itself started to drive the webs of suspicion from the dog’s mind; and when he spoke peremptorily, with the sound of whiplashes in his voice, the dog rendered its customary allegiance and came to him. As it came within reaching distance, the man lost his control. His arms flashed out to the dog, and he experienced genuine surprise when he discovered that his hands could not clutch, that there was neither bend nor feeling in the fingers. He had forgotten for the moment that they were frozen and that they were freezing more and more. All this happened quickly, and before the animal could get away, he encircled its body with his arms. He sat down in the snow, and in this fashion held the dog, while it snarled and whined and struggled.
-
-But it was all he could do, hold its body encircled in his arms and sit there. He realized that he could not kill the dog. There was no way to do it. With his helpless hands he could neither draw nor hold his sheath-knife nor throttle the animal. He released it, and it plunged wildly away, with tail between its legs, and still snarling. It halted forty feet away and surveyed him curiously, with ears sharply pricked forward. The man looked down at his hands in order to locate them, and found them hanging on the ends of his arms. It struck him as curious that one should have to use his eyes in order to find out where his hands were. He began threshing his arms back and forth, beating the mittened hands against his sides. He did this for five minutes, violently, and his heart pumped enough blood up to the surface to put a stop to his shivering. But no sensation was aroused in the hands. He had an impression that they hung like weights on the ends of his arms, but when he tried to run the impression down, he could not find it.
-
-===Chinese===
-
-看见这条狗，他脑子里冒出一个疯狂的念头。他想起一个故事：有个人让暴风雪困住，宰了一头阉牛，钻进牛尸里，就这样保住了性命。他要杀了这条狗，把两只手埋进那温热的躯体，直到麻木从手里褪出去。然后他就能再生一堆火。他开口唤狗，叫它过来；可他的声音里带着一种奇怪的惧意，把那畜生吓着了——它从没听这人用这样的腔调说过话。出事了，它多疑的天性嗅出了危险——什么危险它不知道，可不知在哪儿、不知怎么的，它脑子里对这个人升起了一股畏惧。听见那人的声音，它把耳朵贴伏下去，那不安的拱动、前爪的抬起和挪换愈发明显，可它不肯到那人跟前去。那人手脚并用地趴下，朝狗爬过去。这不同寻常的姿势又勾起了它的疑心，那畜生迈着小碎步，侧着身子躲开了。
-
-那人在雪里坐起身来，挣扎着定了定神。然后他用牙齿把手套扯上去，站了起来。他先低头看了一眼，好确信自己真的站起来了，因为双脚没了知觉，他和大地已经断了关联。他直立的姿态本身就开始把狗心里的疑团驱散了；等他厉声呵斥，嗓音里带着鞭子的声调，狗便照例表示了顺从，朝他走过来。等它走进够得着的距离，那人失控了。他的双臂猛地朝狗甩出去，随即他当真吃了一惊——他发现双手攥不拢了，手指既弯不动，也没有知觉。他一时忘了它们是冻了的，而且正越冻越深。这一切来得飞快，那畜生还没来得及逃开，他已用两条胳膊圈住了它的身子。他坐倒在雪里，就这样抱着狗，狗在他怀里咆哮、哀叫、挣扎。
-
-可他所能做的，也只有这些了：用胳膊圈着狗的身子，坐在那儿。他明白自己杀不了这条狗。没有法子下手。凭这双无用的手，他既拔不出也握不住鞘刀，更掐不死这畜生。他松开手，狗夹着尾巴疯了一样蹿出去，一路还在咆哮。它在四十英尺开外站住，好奇地打量他，尖耳朵警觉地朝前竖着。那人低头去看自己的手，好确定它们在哪儿，却发现它们坠在胳膊的末梢上。一个人竟要用眼睛才弄得清自己的手在哪儿，这事想来也怪。他开始来回抡胳膊，把戴手套的手往两肋上捶。他狠狠捶了五分钟，心脏泵上来足够的血，止住了寒战。可手上还是唤不起一丝知觉。他有个印象，觉得它们像秤锤一样坠在胳膊梢上，可等他想追索这个印象，却又找它不着了。
-===Original===
-
-A certain fear of death, dull and oppressive, came to him. This fear quickly became poignant as he realized that it was no longer a mere matter of freezing his fingers and toes, or of losing his hands and feet, but that it was a matter of life and death with the chances against him. This threw him into a panic, and he turned and ran up the creek-bed along the old, dim trail. The dog joined in behind and kept up with him. He ran blindly, without intention, in fear such as he had never known in his life. Slowly, as he ploughed and floundered through the snow, he began to see things again﻿—the banks of the creek, the old timber-jams, the leafless aspens, and the sky. The running made him feel better. He did not shiver. Maybe, if he ran on, his feet would thaw out; and, anyway, if he ran far enough, he would reach camp and the boys. Without doubt he would lose some fingers and toes and some of his face; but the boys would take care of him, and save the rest of him when he got there. And at the same time there was another thought in his mind that said he would never get to the camp and the boys; that it was too many miles away, that the freezing had too great a start on him, and that he would soon be stiff and dead. This thought he kept in the background and refused to consider. Sometimes it pushed itself forward and demanded to be heard, but he thrust it back and strove to think of other things.
-
-It struck him as curious that he could run at all on feet so frozen that he could not feel them when they struck the earth and took the weight of his body. He seemed to himself to skim along above the surface and to have no connection with the earth. Somewhere he had once seen a winged Mercury, and he wondered if Mercury felt as he felt when skimming over the earth.
-
-His theory of running until he reached camp and the boys had one flaw in it: he lacked the endurance. Several times he stumbled, and finally he tottered, crumpled up, and fell. When he tried to rise, he failed. He must sit and rest, he decided, and next time he would merely walk and keep on going. As he sat and regained his breath, he noted that he was feeling quite warm and comfortable. He was not shivering, and it even seemed that a warm glow had come to his chest and trunk. And yet, when he touched his nose or cheeks, there was no sensation. Running would not thaw them out. Nor would it thaw out his hands and feet. Then the thought came to him that the frozen portions of his body must be extending. He tried to keep this thought down, to forget it, to think of something else; he was aware of the panicky feeling that it caused, and he was afraid of the panic. But the thought asserted itself, and persisted, until it produced a vision of his body totally frozen. This was too much, and he made another wild run along the trail. Once he slowed down to a walk, but the thought of the freezing extending itself made him run again.
-
-===Chinese===
-
-一种对死亡的恐惧，沉沉的、压人的，落到了他身上。他随即明白过来：这已不只是冻掉几个手指脚趾、丢掉两手两脚的事，而是一场生死之争，而且胜算不在他这边。恐惧顿时变得尖锐。这把他推进了慌乱，他转身沿着那条依稀的旧道，往溪床上游跑去。狗跟在后面，寸步不离。他跑得盲目，没有意图，一身他这辈子从未尝过的恐惧。他在雪里连蹚带扑腾，慢慢地，又看得见东西了——溪的两岸、壅塞的老木头、光秃秃的山杨，还有天空。跑着跑着，他觉得好受些了。他不打寒战了。也许接着跑下去，脚能缓过来；再说了，只要跑得够远，总能到营地，到伙伴们那儿。毫无疑问，他会丢掉几个手指脚趾，脸上也得丢掉几块；可伙伴们会照料他，等他到了，会把他剩下的部分救下来。与此同时，他脑子里还有一个念头，说他永远到不了营地、见不着伙伴们；说路太远，冻结抢在他前头太多，他很快就要僵了、死了。这个念头，他把它压在背后，拒绝去想。有时它自己往前拱，嚷着要人听，可他把它推回去，拼命想些别的。
-
-他暗暗觉得奇怪：双脚冻得那样厉害，踩到地上、承起他身子的分量时竟毫无知觉，可他居然还能跑。他仿佛觉得自己贴着地面飘掠而行，跟大地毫无牵连。他记得在哪儿见过一尊长翅膀的墨丘利（Mercury），他纳闷，墨丘利掠过大地的时候，是不是也和他此刻一个滋味。
-
-他那个跑到营地、跑到伙伴们跟前的打算，里头有一个破绽：他缺这份耐力。他绊了好几跤，终于摇晃起来，瘫软下去，倒下了。他想爬起来，爬不起来。得坐下歇歇，他打定主意，下一回只消走着去，别停就行。他坐着，缓过气来，发觉自己竟觉得相当暖和、相当舒服。他不打寒战，胸口和躯干里甚至像漫起了一股暖融融的热。可是，摸摸鼻子，摸摸脸颊，毫无知觉。跑是暖不回它们了。手和脚也一样暖不回来。跟着，一个念头来了：他身上冻住的部分一定正在扩展。他想压住这个念头，想忘掉它，想点别的；他觉出了它引起的那阵慌乱，他怕这慌乱。可这念头自己站定了，赖着不走，直到逼出一幅图景：他全身彻底冻结。这他受不住，便顺着小路又撒腿狂奔起来。有一回他放慢成了走，可一想到那不断扩展的冻结，又跑了起来。
-
-===Original===
-
-And all the time the dog ran with him, at his heels. When he fell down a second time, it curled its tail over its forefeet and sat in front of him facing him curiously eager and intent. The warmth and security of the animal angered him, and he cursed it till it flattened down its ears appeasingly. This time the shivering came more quickly upon the man. He was losing in his battle with the frost. It was creeping into his body from all sides. The thought of it drove him on, but he ran no more than a hundred feet, when he staggered and pitched headlong. It was his last panic. When he had recovered his breath and control, he sat up and entertained in his mind the conception of meeting death with dignity. However, the conception did not come to him in such terms. His idea of it was that he had been making a fool of himself, running around like a chicken with its head cut off﻿—such was the simile that occurred to him. Well, he was bound to freeze anyway, and he might as well take it decently. With this newfound peace of mind came the first glimmerings of drowsiness. A good idea, he thought, to sleep off to death. It was like taking an anaesthetic. Freezing was not so bad as people thought. There were lots worse ways to die.
-
-He pictured the boys finding his body next day. Suddenly he found himself with them, coming along the trail and looking for himself. And, still with them, he came around a turn in the trail and found himself lying in the snow. He did not belong with himself any more, for even then he was out of himself, standing with the boys and looking at himself in the snow. It certainly was cold, was his thought. When he got back to the States he could tell the folks what real cold was. He drifted on from this to a vision of the old-timer on Sulphur Creek. He could see him quite clearly, warm and comfortable, and smoking a pipe.
-
-“You were right, old hoss; you were right,” the man mumbled to the old-timer of Sulphur Creek.
-
-===Chinese===
-
-这一路，狗始终跟着他，缀在他脚跟后面。他第二回倒下时，它把尾巴蜷来盖住前爪，坐在他对面，好奇而急切地盯着他。这畜生的温暖和安稳惹恼了他，他咒骂它，直骂得它讨饶似的把耳朵贴伏下去。这一回，寒战更快地落到了那人身上。他在同严寒的搏斗里正在落败。寒气正从四面八方往他身子里面渗。这个念头驱赶着他，可他跑了不过一百英尺，就踉踉跄跄，一头栽了下去。这是他最后一场慌乱。等他喘过气、定住神，他坐起身来，心里转着一个念头：要死得体面些。不过，这念头到他心里，并不是这样的字眼。他自己对它的想法是：他方才一直像个傻子，像只砍了头的鸡似的到处乱窜——他脑子里冒出来的就是这个比方。唉，横竖是要冻死的，不如死得像样点。随着这份新得的心安，最初的睡意悄悄地泛起。好主意，他想，一觉睡到死。就像打一针麻药。冻死并不像人们想的那么糟。比这糟的死法有的是。
-
-他想象着伙伴们第二天找到他尸首的情景。忽然间，他发现自己已经和他们在一起，顺着小路走来，找他自己。他还和他们在一处，绕过小路的一个拐弯，看见自己躺在雪里。他不再属于自己的身子了，因为就在那时，他已脱出了自身，和伙伴们站在一起，望着雪里的自己。这天可真冷，他想。等回到美国本土（the States），他可以把真正的冷讲给乡亲们听。想着想着，他飘到了硫磺溪那位老前辈的幻影跟前。他把那人看得很清楚，暖暖和和，舒舒服服，正抽着一斗烟。
-
-“你说得对，老伙计；你说得对。”那人朝着硫磺溪那位老前辈喃喃地说。
-
-===Original===
-
-Then the man drowsed off into what seemed to him the most comfortable and satisfying sleep he had ever known. The dog sat facing him and waiting. The brief day drew to a close in a long, slow twilight. There were no signs of a fire to be made, and, besides, never in the dog’s experience had it known a man to sit like that in the snow and make no fire. As the twilight drew on, its eager yearning for the fire mastered it, and with a great lifting and shifting of forefeet, it whined softly, then flattened its ears down in anticipation of being chidden by the man. But the man remained silent. Later, the dog whined loudly. And still later it crept close to the man and caught the scent of death. This made the animal bristle and back away. A little longer it delayed, howling under the stars that leaped and danced and shone brightly in the cold sky. Then it turned and trotted up the trail in the direction of the camp it knew, where were the other food-providers and fire-providers.
-
-===Chinese===
-
-随后，那人打起盹来，沉入他平生所知最舒服、最餍足的一觉。狗坐在他对面，等着。短促的白昼在一场漫长而缓慢的暮色里合上了。没有一点儿要生火的迹象，再说，在狗的全部阅历里，它也从没见过一个人这样坐在雪里不生火。暮色渐浓，它对火的渴望压倒了一切，它把前爪抬了又换、换了又抬，呜呜地低叫，随即又把耳朵贴伏下去，预备挨那人的呵斥。可那人一声不吭。后来，狗大声呜咽起来。再后来，它爬到那人跟前，嗅到了死亡的气味。这气味炸起了它一身的毛，逼得它直往后退。它又捱了一会儿，在寒空里那些跳跃、舞动、灼灼闪亮的星星底下嗥叫。然后它转过身，顺着小路，朝它认得的那个营地小跑而去——那里有别的一些供食的人、供火的人。
-
-## Trust / 信任
-
-===Original===
-
-All lines had been cast off, and the *Seattle No. 4* was pulling slowly out from the shore. Her decks were piled high with freight and baggage, and swarmed with a heterogeneous company of Indians, dogs, and dog-mushers, prospectors, traders, and homeward-bound gold-seekers. A goodly portion of Dawson was lined up on the bank, saying goodbye. As the gangplank came in and the steamer nosed into the stream, the clamour of farewell became deafening. Also, in that eleventh moment, everybody began to remember final farewell messages and to shout them back and forth across the widening stretch of water. Louis Bondell, curling his yellow moustache with one hand and languidly waving the other hand to his friends on shore, suddenly remembered something and sprang to the rail.
-
-“Oh, Fred!” he bawled. “Oh, Fred!”
-
-The “Fred” desired thrust a strapping pair of shoulders through the forefront of the crowd on the bank and tried to catch Louis Bondell’s message. The latter grew red in the face with vain vociferation. Still the water widened between steamboat and shore.
-
-“Hey, you, Captain Scott!” he yelled at the pilothouse. “Stop the boat!”
-
-===Chinese===
-
-缆绳全都解开了，「西雅图四号」（*Seattle No. 4*）正缓缓离岸。甲板上货运行李堆得老高，挤着形形色色的一群：印第安人、狗，还有赶狗橇的、探矿的、做买卖的，和返乡的淘金客。道森（Dawson）城一多半人都排在岸上道别。跳板一收，轮船朝河心拱去，道别的喧声顿时震耳欲聋。也就在这最后的时刻，人人都想起了临别的叮嘱，隔着越拉越宽的水面来回喊话。路易斯·邦德尔（Louis Bondell）一只手捻着他的黄胡子，另一只手懒洋洋地朝岸上的朋友们挥着，忽然想起了什么，一个箭步蹿到栏杆边。
-
-“喂，弗雷德！”他扯开嗓子喊。“喂，弗雷德！”
-
-被喊的那位“弗雷德”从岸边人群的最前排挤出一副魁伟的肩膀，想接住路易斯·邦德尔的话。后者白喊了半天，脸都涨红了。轮船和岸之间的水面还在继续加宽。
-
-“嘿，说你呢，斯科特船长（Captain Scott）！”他朝驾驶室吼道。“把船停一停！”
-
-===Original===
-
-The gongs clanged, and the big stern wheel reversed, then stopped. All hands on steamboat and on bank took advantage of this respite to exchange final, new, and imperative farewells. More futile than ever was Louis Bondell’s effort to make himself heard. The *Seattle No. 4* lost way and drifted downstream, and Captain Scott had to go ahead and reverse a second time. His head disappeared inside the pilothouse, coming into view a moment later behind a big megaphone.
-
-Now Captain Scott had a remarkable voice, and the “Shut up!” he launched at the crowd on deck and on shore could have been heard at the top of Moosehide Mountain and as far as Klondike City. This official remonstrance from the pilothouse spread a film of silence over the tumult.
-
-“Now, what do you want to say?” Captain Scott demanded.
-
-“Tell Fred Churchill﻿—he’s on the bank there﻿—tell him to go to Macdonald. It’s in his safe﻿—a small gripsack of mine. Tell him to get it and bring it out when he comes.”
-
-In the silence Captain Scott bellowed the message ashore through the megaphone:﻿—
-
-“You, Fred Churchill, go to Macdonald﻿—in his safe﻿—small gripsack﻿—belongs to Louis Bondell﻿—important! Bring it out when you come! Got it!”
-
-===Chinese===
-
-铜锣当当地敲响，巨大的尾明轮倒转起来，随即停住。船上和岸上的所有人都趁着这个间隙，交换起最后的、新添的、非交代不可的道别。路易斯·邦德尔想让人听见自己，这番力气比先前更是白费。「西雅图四号」失去了冲力，顺水往下游漂，斯科特船长只好再开船，第二回倒车。他的脑袋缩进驾驶室不见了，片刻之后，出现在一只大扩音喇叭后面。
-
-斯科特船长天生一副惊人的嗓门，他朝甲板上和岸上人群抛去的那声“住口！”，穆斯海德山（Moosehide Mountain）顶上都听得见，一直传到克朗代克城（Klondike City）。驾驶室里发出的这声官腔训诫，给满场喧闹蒙上了一层薄薄的寂静。
-
-“好了，你要说什么？”斯科特船长问。
-
-“告诉弗雷德·丘吉尔（Fred Churchill）——他就在岸上——叫他去麦克唐纳（Macdonald）那儿。东西在他的保险柜里——我的一只小提包。叫他去取出来，等他动身的时候带出来。”
-
-寂静中，斯科特船长对着喇叭，把这口信吼上了岸：——
-
-“你，弗雷德·丘吉尔，去麦克唐纳那儿——保险柜里——小提包——路易斯·邦德尔的——要紧东西！来的时候带出来！听明白了！”
-
-===Original===
-
-Churchill waved his hand in token that he had got it. In truth, had Macdonald, half a mile away, opened his window, he’d have got it, too. The tumult of farewell rose again, the gongs clanged, and the *Seattle No. 4* went ahead, swung out into the stream, turned on her heel, and headed down the Yukon, Bondell and Churchill waving farewell and mutual affection to the last.
-
-That was in midsummer. In the fall of the year, the *W. H. Willis* started up the Yukon with two hundred homeward-bound pilgrims on board. Among them was Churchill. In his stateroom, in the middle of a clothes-bag, was Louis Bondell’s grip. It was a small, stout leather affair, and its weight of forty pounds always made Churchill nervous when he wandered too far from it. The man in the adjoining stateroom had a treasure of gold-dust hidden similarly in a clothes-bag, and the pair of them ultimately arranged to stand watch and watch. While one went down to eat, the other kept an eye on the two stateroom doors. When Churchill wanted to take a hand at whist, the other man mounted guard, and when the other man wanted to relax his soul, Churchill read four-months’ old newspapers on a camp stool between the two doors.
-
-There were signs of an early winter, and the question that was discussed from dawn till dark, and far into the dark, was whether they would get out before the freeze-up or be compelled to abandon the steamboat and tramp out over the ice. There were irritating delays. Twice the engines broke down and had to be tinkered up, and each time there were snow flurries to warn them of the imminence of winter. Nine times the *W. H. Willis* essayed to ascend the Five-Finger Rapids with her impaired machinery, and when she succeeded, she was four days behind her very liberal schedule. The question that then arose was whether or not the steamboat *Flora* would wait for her above the Box Canyon. The stretch of water between the head of the Box Canyon and the foot of the White Horse Rapids was unnavigable for steamboats, and passengers were transhipped at that point, walking around the rapids from one steamboat to the other. There were no telephones in the country, hence no way of informing the waiting *Flora* that the *Willis* was four days late, but coming.
-
-===Chinese===
-
-丘吉尔挥手示意听明白了。说实话，哪怕半英里外的麦克唐纳推开窗户，他也能听明白。道别的喧声重新涨起来，铜锣当当，「西雅图四号」开足马力，摆进河心，原地掉了个头，顺育空河（Yukon）往下游开去，邦德尔和丘吉尔彼此挥手道别、情谊绵绵，直到最后一眼。
-
-这是仲夏时节的事。到了那年秋天，「W. H. 威利斯号」（*W. H. Willis*）载着两百名返乡的淘金客驶上育空河。丘吉尔也在其中。他的舱房里，一只衣袋的正当中，放着路易斯·邦德尔的提包。那是件小巧结实的皮革物件，四十磅的分量，害得丘吉尔每逢离它太远，心里就发紧。隔壁舱房的那一位，也同样把一份沙金藏在衣袋当中，两人末了商定轮流守望。一个下楼吃饭，另一个就盯住两间舱房的门。丘吉尔想上场打一把惠斯特牌（whist）的时候，那人便替他站岗；那人想松快松快心神的时候，丘吉尔就坐在两门中间的小折凳上，读四个月前的旧报纸。
-
-种种迹象显示，这年的冬天来得早。从天亮到天黑，又从天黑到深夜，大家翻来覆去议论的都是一件事：船究竟能不能赶在封冻前出去，还是只得扔下轮船，踏着冰面徒步走出来。耽搁一场接着一场，恼人得很。机器坏了两回，都只得敲敲打打修修补补，每回都飘起雪来，警告他们冬天已经迫在眉睫。「W. H. 威利斯号」拖着她那带伤的机器，一连九次尝试冲上五指急流（Five-Finger Rapids），等她冲过去了，已经比那份宽打宽算的船期表晚了四天。随之而来的问题是：「弗洛拉号」（*Flora*）轮船究竟还肯不肯在博克斯峡谷（Box Canyon）上游等她。从博克斯峡谷的上口到怀特霍斯急流（White Horse Rapids）脚下，这段水路轮船开不过去，旅客便在那里过驳，绕过急流，从一条轮船走到另一条轮船。这地方没有电话，因此没法子通知那守候的「弗洛拉号」：「威利斯号」晚了四天，可正在赶来。
-
-===Original===
-
-When the *W. H. Willis* pulled into White Horse, it was learned that the *Flora* had waited three days over the limit, and had departed only a few hours before. Also, it was learned that she would tie up at Tagish Post till nine o’clock, Sunday morning. It was then four o’clock, Saturday afternoon. The pilgrims called a meeting. On board was a large Peterborough canoe, consigned to the police post at the head of Lake Bennett. They agreed to be responsible for it and to deliver it. Next, they called for volunteers. Two men were needed to make a race for the *Flora*. A score of men volunteered on the instant. Among them was Churchill, such being his nature that he volunteered before he thought of Bondell’s gripsack. When this thought came to him, he began to hope that he would not be selected; but a man who had made a name as captain of a college football eleven, as a president of an athletic club, as a dog-musher and a stampeder in the Yukon, and, moreover, who possessed such shoulders as he, had no right to avoid the honour. It was thrust upon him and upon a gigantic German, Nick Antonsen.
-
-While a crowd of the pilgrims, the canoe on their shoulders, started on a trot over the portage, Churchill ran to his stateroom. He turned the contents of the clothes-bag on the floor and caught up the grip, with the intention of entrusting it to the man next door. Then the thought smote him that it was not his grip, and that he had no right to let it out of his possession. So he dashed ashore with it and ran up the portage changing it often from one hand to the other, and wondering if it really did not weigh more than forty pounds.
-
-It was half-past four in the afternoon when the two men started. The current of the Thirty Mile River was so strong that rarely could they use the paddles. It was out on one bank with a towline over the shoulders, stumbling over the rocks, forcing a way through the underbrush, slipping at times and falling into the water, wading often up to the knees and waist; and then, when an insurmountable bluff was encountered, it was into the canoe, out paddles, and a wild and losing dash across the current to the other bank, in paddles, over the side, and out towline again. It was exhausting work. Antonsen toiled like the giant he was, uncomplaining, persistent, but driven to his utmost by the powerful body and indomitable brain of Churchill. They never paused for rest. It was go, go, and keep on going. A crisp wind blew down the river, freezing their hands and making it imperative, from time to time, to beat the blood back into the numbed fingers.
-
-===Chinese===
-
-「W. H. 威利斯号」开进怀特霍斯（White Horse）的时候，大家才得知「弗洛拉号」已经超出期限多等了三天，几小时前刚刚开走。还得知她将在塔吉什驿站（Tagish Post）一直停靠到星期天上午九点。这时是星期六下午四点。淘金客们开了个会。船上有一只大彼得伯勒独木舟（Peterborough canoe），托运给贝内特湖（Lake Bennett）湖头的骑警哨所。大家答应为它负责，负责送到。接着便征集志愿者：需要两个人去追「弗洛拉号」。一眨眼工夫，就有二十来个人报了名。丘吉尔也在其中——他就是这副天性：还没想起邦德尔的提包，手已经先举了起来。等想起这一茬，他开始盼着自己落选；可是一个人，当过大学橄榄球队的队长，当过体育俱乐部的主席，在育空赶过狗橇、闯过淘金潮，何况又生着他那样一副肩膀，就没有资格躲避这份荣誉。这荣誉不由分说，砸在了他头上，也砸在大个子德国人尼克·安东森（Nick Antonsen）头上。
-
-一群淘金客扛起独木舟，小跑着上了转运的陆路；丘吉尔跑回自己的舱房。他把衣袋里的东西统统倒在地板上，一把抓起那只提包，本想把它托付给隔壁那一位。随即一个念头重重击中了他：这包不是他的，他没有权利让它脱出自己的掌管。于是他提着它冲上岸，沿着陆路一路往上跑，左手倒右手、右手倒左手地倒个不停，心里直犯嘀咕：这包当真没有四十磅往上？
-
-两人动身时是下午四点半。三十英里河（Thirty Mile River）的水流太急，他们几乎使不上桨。于是上岸，纤绳挎在肩头，在乱石上磕磕绊绊，从灌木丛里硬挤出一条路，不时滑倒落水，常常蹚到膝盖、蹚到腰；待到遇上翻不过去的峭壁，就上船，出桨，朝对岸横过急流来一阵徒劳的猛冲，收桨，翻舷，再下船，出纤绳。这是熬干人的活计。安东森拿出巨人的本色埋头苦干，不吭一声，锲而不舍，可还是被丘吉尔那副强健的体魄和不屈的头脑驱到了极限。他们从不停下来歇息。就是走，走，接着走。一阵凛冽的风顺河刮下来，冻僵了他们的手，逼得他们时不时把血捶回麻木的手指里去。
-
-===Original===
-
-As night came on, they were compelled to trust to luck. They fell repeatedly on the untravelled banks and tore their clothing to shreds in the underbrush they could not see. Both men were badly scratched and bleeding. A dozen times, in their wild dashes from bank to bank, they struck snags and were capsized. The first time this happened, Churchill dived and groped in three feet of water for the gripsack. He lost half an hour in recovering it, and after that it was carried securely lashed to the canoe. As long as the canoe floated it was safe. Antonsen jeered at the grip, and toward morning began to curse it; but Churchill vouchsafed no explanations.
-
-Their delays and mischances were endless. On one swift bend, around which poured a healthy young rapid, they lost two hours, making a score of attempts and capsizing twice. At this point, on both banks, were precipitous bluffs, rising out of deep water, and along which they could neither tow nor pole, while they could not gain with the paddles against the current. At each attempt they strained to the utmost with the paddles, and each time, with heads nigh to bursting from the effort, they were played out and swept back. They succeeded finally by an accident. In the swiftest current, near the end of another failure, a freak of the current sheered the canoe out of Churchill’s control and flung it against the bluff. Churchill made a blind leap at the bluff and landed in a crevice. Holding on with one hand, he held the swamped canoe with the other till Antonsen dragged himself out of the water. Then they pulled the canoe out and rested. A fresh start at this crucial point took them by. They landed on the bank above and plunged immediately ashore and into the brush with the towline.
-
-Daylight found them far below Tagish Post. At nine o’clock Sunday morning they could hear the *Flora* whistling her departure. And when, at ten o’clock, they dragged themselves in to the Post, they could barely see the *Flora*’s smoke far to the southward. It was a pair of worn-out tatterdemalions that Captain Jones of the Mounted Police welcomed and fed, and he afterward averred that they possessed two of the most tremendous appetites he had ever observed. They lay down and slept in their wet rags by the stove. At the end of two hours Churchill got up, carried Bondell’s grip, which he had used for a pillow, down to the canoe, kicked Antonsen awake, and started in pursuit of the *Flora*.
-
-===Chinese===
-
-夜幕降临，他们只得听凭运气。在那些无人走过的岸上，他们一次次摔倒，衣裳被看不见的灌木丛撕成了破布条。两个人都划得伤痕累累，血一道一道的。在他们往来两岸的狂冲乱撞里，有十来回撞上暗桩，翻了船。头一回出这种事，丘吉尔潜水下去，在三英尺深的水里摸索那只提包。捞回来赔进去半个钟头，打那以后，那包便结结实实拴在独木舟上搬运。只要独木舟还浮着，它就安全。安东森起先笑话那包，到了快天亮时开始咒骂它；丘吉尔却一句解释也不给。
-
-他们的耽搁和厄运没完没了。有一处湍急的河湾，一道年轻力壮的急流绕着它倾泻，他们在那里折损了两个钟头，试了二十来回，翻了两回船。这一段两岸尽是陡峭的绝壁，从深水里拔地而起，沿着绝壁既不能拉纤，也不能撑篙，凭桨又顶不过水流。每一回尝试，他们都把桨使到十二分，每一回都憋得脑袋几乎迸裂，力气耗尽，被水流扫回原地。末了，他们靠一场意外成了事。在最急的水流里，又一次眼看要失败的时候，一股乖张的横流把独木舟从丘吉尔的掌控里扫了出去，甩在绝壁上。丘吉尔朝着绝壁没头没脑地纵身一跃，落进一道石缝。他一只手扒住石壁，另一只手拽住灌满水的独木舟，直到安东森从水里爬出来。然后他们把舟拖出来，歇了口气。在这个要紧关口重新起程，竟一下子把他们带了过去。他们登上上游一岸，立刻扑上岸去，带着纤绳扎进灌木丛。
-
-天亮时，他们已经在塔吉什驿站下游很远的地方。星期天上午九点，他们听得见「弗洛拉号」鸣笛启航。到十点钟他们拖着身子挪进驿站时，只勉强望得见「弗洛拉号」的烟，在南边很远的地方。骑警队（Mounted Police）的琼斯队长（Captain Jones）迎来并款待的，就是这么两个筋疲力尽的褴褛汉；他后来断言，这两位拥有他平生所见最惊人的两副好胃口。他们穿着湿透的破衣烂衫，倒在炉子边睡着了。两个钟头之后，丘吉尔爬起来，把那只一直当枕头使的邦德尔提包拎到独木舟上，一脚踢醒安东森，动身去追「弗洛拉号」。
-
-===Original===
-
-“There’s no telling what might happen﻿—machinery break down, or something,” was his reply to Captain Jones’s expostulations. “I’m going to catch that steamer and send her back for the boys.”
-
-Tagish Lake was white with a fall gale that blew in their teeth. Big, swinging seas rushed upon the canoe, compelling one man to bale and leaving one man to paddle. Headway could not be made. They ran along the shallow shore and went overboard, one man ahead on the towline, the other shoving on the canoe. They fought the gale up to their waists in the icy water, often up to their necks, often over their heads and buried by the big, crested waves. There was no rest, never a moment’s pause from the cheerless, heartbreaking battle. That night, at the head of Tagish Lake, in the thick of a driving snow-squall, they overhauled the *Flora*. Antonsen fell on board, lay where he had fallen, and snored. Churchill looked like a wild man. His clothes barely clung to him. His face was iced up and swollen from the protracted effort of twenty-four hours, while his hands were so swollen that he could not close the fingers. As for his feet, it was an agony to stand upon them.
-
-The captain of the *Flora* was loth to go back to White Horse. Churchill was persistent and imperative; the captain was stubborn. He pointed out finally that nothing was to be gained by going back, because the only ocean steamer at Dyea, the *Athenian*, was to sail on Tuesday morning, and that he could not make the back trip to White Horse and bring up the stranded pilgrims in time to make the connection.
-
-===Chinese===
-
-“说不准会出什么事——机器坏了，或者别的什么，”这就是他对琼斯队长劝阻的回答。“我要赶上那条船，叫她回去接弟兄们。”
-
-塔吉什湖（Tagish Lake）上一场秋风迎面刮来，满湖白浪。一个个大浪摆荡着扑向独木舟，逼得一个人只顾舀水，只留下一个人划桨。船寸步难进。他们沿着浅岸推进，双双下了水，一个人在前头拉纤，一个在后头推船。他们在冰水里同狂风搏斗，水深及腰，常常及颈，常常没顶，被顶着一道道白冠的大浪埋住。没有休息，这场阴冷揪心的战斗连片刻的停顿也没有。当天夜里，在塔吉什湖的湖头，顶着漫天扑面的暴雪，他们追上了「弗洛拉号」。安东森一上船就栽倒，倒在哪儿就睡在哪儿，鼾声大作。丘吉尔活像个野人。衣裳勉强挂在他身上。二十四小时苦斗下来，他的脸结了冰、肿了起来，两只手肿得攥不拢手指。至于那双脚，踩上去就是一种酷刑。
-
-「弗洛拉号」的船长不情愿回怀特霍斯去。丘吉尔步步紧逼，口气不容商量；船长偏偏执拗。末了他指出，回去毫无益处，因为迪亚（Dyea）那儿唯一的海轮「雅典人号」（*Athenian*）定于星期二早上启航，他没法赶回怀特霍斯，再把困在那儿的淘金客接上来，还赶得上衔接那班船。
-
-===Original===
-
-“What time does the *Athenian* sail?” Churchill demanded.
-
-“Seven o’clock, Tuesday morning.”
-
-“All right,” Churchill said, at the same time kicking a tattoo on the ribs of the snoring Antonsen. “You go back to White Home. We’ll go ahead and hold the *Athenian*.”
-
-Antonsen, stupid with sleep, not yet clothed in his waking mind, was bundled into the canoe, and did not realize what had happened till he was drenched with the icy spray of a big sea, and heard Churchill snarling at him through the darkness:﻿—
-
-“Paddle, can’t you! Do you want to be swamped?”
-
-===Chinese===
-
-“「雅典人号」几点开？”丘吉尔问。
-
-“七点，星期二早上。”
-
-“好，”丘吉尔说，同时在那打着鼾的安东森的肋骨上敲起一串连珠鼓点。“你回怀特霍斯去。我们赶到前头，把「雅典人号」扣住。”
-
-安东森还让睡意泡得木呆呆的，神魂还没穿上醒来的衣裳，就被塞进了独木舟，直到一个大浪的冰冷水沫兜头浇下，又听见丘吉尔在黑暗里冲他咆哮，才明白出了什么事：——
-
-“划桨，你会不会！想叫船灌沉了吗？”
-
-===Original===
-
-Daylight found them at Caribou Crossing, the wind dying down, and Antonsen too far gone to dip a paddle. Churchill grounded the canoe on a quiet beach, where they slept. He took the precaution of twisting his arm under the weight of his head. Every few minutes the pain of the pent circulation aroused him, whereupon he would look at his watch and twist the other arm under his head. At the end of two hours he fought with Antonsen to rouse him. Then they started. Lake Bennett, thirty miles in length, was like a millpond; but, halfway across, a gale from the south smote them and turned the water white. Hour after hour they repeated the struggle on Tagish, over the side, pulling and shoving on the canoe, up to their waists and necks, and over their heads, in the icy water; toward the last the good-natured giant played completely out. Churchill drove him mercilessly; but when he pitched forward and bade fair to drown in three feet of water, the other dragged him into the canoe. After that, Churchill fought on alone, arriving at the police post at the head of Bennett in the early afternoon. He tried to help Antonsen out of the canoe, but failed. He listened to the exhausted man’s heavy breathing, and envied him when he thought of what he himself had yet to undergo. Antonsen could lie there and sleep; but he, behind time, must go on over mighty Chilcoot and down to the sea. The real struggle lay before him, and he almost regretted the strength that resided in his frame because of the torment it could inflict upon that frame.
-
-Churchill pulled the canoe up on the beach, seized Bondell’s grip, and started on a limping dogtrot for the police post.
-
-“There’s a canoe down there, consigned to you from Dawson,” he hurled at the officer who answered his knock. “And there’s a man in it pretty near dead. Nothing serious; only played out. Take care of him. I’ve got to rush. Goodbye. Want to catch the *Athenian*.”
-
-===Chinese===
-
-天亮时，他们到了卡里布克罗辛（Caribou Crossing），风势渐息，安东森也垮得连一桨都插不动了。丘吉尔把独木舟搁上一处僻静的湖滩，两人就在那儿睡了。他防了一手，把一条胳膊拧过来垫在头底下，让脑袋的分量压着它。每隔几分钟，血脉壅塞的胀痛就把他弄醒，他便看看表，换另一条胳膊垫到头下。两个钟头一到，他跟安东森纠缠了一场，才把他弄醒。然后他们动身了。贝内特湖长三十英里，平静得像口磨坊水池；可是刚过中流，一阵南来的大风劈头打下，把湖水打成了白色。一个钟头又一个钟头，他们重演塔吉什湖上的苦斗：翻舷下水，又拉又推，在冰水里没腰、没颈、没顶；到末了，那好脾气的巨人彻底垮了。丘吉尔毫不留情地驱赶他；可等他一个前扑，眼看要淹死在三英尺深的水里，又把他拖进了舟中。打那以后，丘吉尔独自苦战，午后不久，赶到了贝内特湖头的骑警哨所。他想把安东森扶下船，没扶动。他听着那精疲力竭的人沉重的喘息，想到自己前头还要受的罪，竟羡慕起他来。安东森可以躺在那儿睡；他却不行——他误了时辰，还必须翻过巍峨的奇尔库特山（Chilcoot），一路下到海边。真正的苦斗还在前头；他几乎悔恨自己这副筋骨里住着的那股力气，因为它能加给这副筋骨的折磨太大了。
-
-丘吉尔把独木舟拖上湖滩，抓起邦德尔的提包，一瘸一拐地小跑着奔骑警哨所去。
-
-“下头有一条独木舟，是道森托运给你们的，”他冲着应门的警员甩下这话。“舟里还有个人，快死了。不碍事，只是累垮了。照看一下他。我得赶路。再见。要去追「雅典人号」。”
-
-===Original===
-
-A mile portage connected Lake Bennett and Lake Linderman, and his last words he flung back after him as he resumed the trot. It was a very painful trot, but he clenched his teeth and kept on, forgetting his pain most of the time in the fervent heat with which he regarded the gripsack. It was a severe handicap. He swung it from one hand to the other, and back again. He tucked it under his arm. He threw one hand over the opposite shoulder, and the bag bumped and pounded on his back as he ran along. He could scarcely hold it in his bruised and swollen fingers, and several times he dropped it. Once, in changing from one hand to the other, it escaped his clutch and fell in front of him, tripped him up, and threw him violently to the ground.
-
-At the far end of the portage he bought an old set of pack-straps for a dollar, and in them he swung the grip. Also, he chartered a launch to run him the six miles to the upper end of Lake Linderman, where he arrived at four in the afternoon. The *Athenian* was to sail from Dyea next morning at seven. Dyea was twenty-eight miles away, and between towered Chilcoot. He sat down to adjust his footgear for the long climb, and woke up. He had dozed the instant he sat down, though he had not slept thirty seconds. He was afraid his next doze might be longer, so he finished fixing his footgear standing up. Even then he was overpowered for a fleeting moment. He experienced the flash of unconsciousness; becoming aware of it, in midair, as his relaxed body was sinking to the ground and as he caught himself together, he stiffened his muscles with a spasmodic wrench, and escaped the fall. The sudden jerk back to consciousness left him sick and trembling. He beat his head with the heel of his hand, knocking wakefulness into the numbed brain.
-
-Jack Burns’s pack-train was starting back light for Crater Lake, and Churchill was invited to a mule. Burns wanted to put the gripsack on another animal, but Churchill held on to it, carrying it on his saddle-pommel. But he dozed, and the grip persisted in dropping off the pommel, one side or the other, each time wakening him with a sickening start. Then, in the early darkness, Churchill’s mule brushed him against a projecting branch that laid his cheek open. To cap it, the mule blundered off the trail and fell, throwing rider and gripsack out upon the rocks. After that, Churchill walked, or stumbled rather, over the apology for a trail, leading the mule. Stray and awful odours, drifting from each side of the trail, told of the horses that had died in the rush for gold. But he did not mind. He was too sleepy. By the time Long Lake was reached, however, he had recovered from his sleepiness; and at Deep Lake he resigned the gripsack to Burns. But thereafter, by the light of the dim stars, he kept his eyes on Burns. There were not going to be any accidents with that bag.
-
-===Chinese===
-
-一条一英里的转运陆路连着贝内特湖和林德曼湖（Lake Linderman），他重新撒开小跑的时候，最后这几句话是甩在身后扔回去的。这小跑苦不堪言，可他咬紧牙关不停步，大半时候连疼都忘了——他全副心神都火辣辣地盯在那只提包上。那是个不轻的累赘。他把它从一只手倒到另一只手，又倒回来。他把它夹在腋下。他把一只手搭过对面的肩，让那包在他跑动时磕磕碰碰地砸在背上。他那青肿的指头几乎攥不住它，好几次脱了手。有一回换手，它挣脱了他的掌握，掉在他身前，绊了他一跤，把他狠狠掼在地上。
-
-到了转运陆路的那一头，他花一块钱买下一副旧的背货带，把提包吊在带上背着。他还雇了一条小汽艇，送他六英里水路，到林德曼湖的上端，下午四点到了那里。「雅典人号」明早七点要从迪亚启航。迪亚远在二十八英里之外，中间矗立着奇尔库特山。他坐下来整顿鞋袜，好应付漫长的爬坡——一坐下就醒了。原来他刚坐下就打起了盹，虽然统共没睡上三十秒。他怕下一个盹会更长，便站着把鞋袜整顿完。饶是这样，还是有一瞬间被击倒了。他体验了那道失去知觉的闪光；等他觉察过来，人已在半空，松弛的身子正往地上沉，他把全身猛地一收一绷，才没有摔下去。这一下猛地拽回知觉，弄得他又恶心又发抖。他用手掌根敲自己的脑袋，把清醒敲进麻木的脑子里去。
-
-杰克·伯恩斯（Jack Burns）的驮队正空着驮子返回克雷特湖（Crater Lake），丘吉尔受邀分得一头骡子骑。伯恩斯想把提包放到另一头牲口上，丘吉尔不撒手，把它挂在鞍头上驮着。可他一路打盹，那包偏一个劲儿地从鞍头往这边滑、往那边滑，每回都叫他一阵反胃地惊醒。接着，天刚擦黑，丘吉尔的骡子把他往一根横出的树枝上蹭，把他的脸颊豁开了一道口子。更糟的是，骡子又失蹄栽下道，摔了一跤，把骑的人和提包一齐甩在石头上。打那以后，丘吉尔牵着骡子，在那条勉强算是路的东西上走——不如说是深一脚浅一脚地蹭。道旁两侧不时飘来一阵阵骇人的恶臭，那是淘金狂潮中倒毙的马匹发出的。可他不在乎。他太困了。不过，到了长湖（Long Lake），他的睡意总算过去了；到了深湖（Deep Lake），他把提包交给了伯恩斯。可是从此以后，他借着幽暗的星光，眼睛就没离开过伯恩斯。那只包，绝不容出半点岔子。
-
-===Original===
-
-At Crater Lake, the pack-train went into camp, and Churchill, slinging the grip on his back, started the steep climb for the summit. For the first time, on that precipitous wall, he realized how tired he was. He crept and crawled like a crab, burdened by the weight of his limbs. A distinct and painful effort of will was required each time he lifted a foot. An hallucination came to him that he was shod with lead, like a deep-sea diver, and it was all he could do to resist the desire to reach down and feel the lead. As for Bondell’s gripsack, it was inconceivable that forty pounds could weigh so much. It pressed him down like a mountain, and he looked back with unbelief to the year before, when he had climbed that same pass with a hundred and fifty pounds on his back. If those loads had weighed a hundred and fifty pounds, then Bondell’s grip weighed five hundred.
-
-The first rise of the divide from Crater Lake was across a small glacier. Here was a well-defined trail. But above the glacier, which was also above timberline, was naught but a chaos of naked rock and enormous boulders. There was no way of seeing the trail in the darkness, and he blundered on, paying thrice the ordinary exertion for all that he accomplished. He won the summit in the thick of howling wind and driving snow, providentially stumbling upon a small, deserted tent, into which he crawled. There he found and bolted some ancient fried potatoes and half a dozen raw eggs.
-
-When the snow ceased and the wind eased down, he began the almost impossible descent. There was no trail, and he stumbled and blundered, often finding himself, at the last moment, on the edge of rocky walls and steep slopes the depth of which he had no way of judging. Part way down, the stars clouded over again, and in the consequent obscurity he slipped and rolled and slid for a hundred feet, landing bruised and bleeding on the bottom of a large shallow hole. From all about him arose the stench of dead horses. The hole was handy to the trail, and the packers had made a practice of tumbling into it their broken and dying animals. The stench overpowered him, making him deadly sick, and as in a nightmare he scrambled out. Halfway up, he recollected Bondell’s gripsack. It had fallen into the hole with him; the pack-strap had evidently broken, and he had forgotten it. Back he went into the pestilential charnel-pit, where he crawled around on hands and knees and groped for half an hour. Altogether he encountered and counted seventeen dead horses (and one horse still alive that he shot with his revolver) before he found Bondell’s grip. Looking back upon a life that had not been without valour and achievement, he unhesitatingly declared to himself that this return after the grip was the most heroic act he had ever performed. So heroic was it that he was twice on the verge of fainting before he crawled out of the hole.
-
-===Chinese===
-
-到了克雷特湖，驮队扎下营，丘吉尔把提包往背上一背，开始朝山顶陡峭地攀去。在这面陡壁上，他头一回认清了自己有多疲惫。他像只螃蟹似的爬着挪着，四肢的分量都成了负担。每抬一次脚，都得下一道分明而痛楚的决心。一阵幻觉袭来：他脚上穿着铅靴，像个深海潜水员，他费了好大的劲才忍住伸手下去摸摸那铅的欲望。至于邦德尔的提包，四十磅竟能有这般重法，简直不可思议。它像一座山压着他；他不敢相信地回想头一年的光景——那时他背着一百五十磅，翻过这同一道山口。倘若那些驮子重一百五十磅，那么邦德尔的提包就重五百磅。
-
-从克雷特湖上分水岭的头一道坡，要横穿一座小冰川。这里有一条清晰的道。可冰川以上，也就是林木线以上，就只剩赤裸的岩石和巨砾的一片混沌。黑暗里没法辨认路径，他乱闯着往前走，每前进一步都付出三倍的气力。他在狂风怒号、飞雪扑面中登上了山顶，天可怜见，一头撞见一顶无人的小帐篷，便爬了进去。他在里面找到并吞下了几块陈年的煎土豆，和半打生鸡蛋。
-
-雪住了，风也缓了，他开始这趟几乎不可能的下山。没有路，他跌跌撞撞、乱冲乱闯，常常在最后一刻才发现，自己正站在石壁和陡坡的边上，深浅全无从判断。下到半途，星星又被云遮没，在随之而来的昏黑里，他脚下一滑，连滚带溜跌了一百英尺，带着一身淤伤和血，落在一个大浅坑的坑底。四面八方升腾起死马的恶臭。这坑就在道旁边，赶驮子的人惯常把摔残的、垂死的牲口扔进去。恶臭压倒了他，熏得他五内翻腾，他像在噩梦里似的拼命爬了出去。爬到半坡，他想起了邦德尔的提包。它是跟他一道跌进坑里的；背带显然断了，而他竟把它忘了。他折回那瘟疫般的马尸坑，在里头手脚并用地爬来爬去，摸索了半个钟头。他先后遭遇、并数出了十七匹死马（还有一匹没断气的，他用左轮枪给了它一枪），才找到邦德尔的提包。回首平生——那也并非没有豪勇与建树——他毫不迟疑地对自己断言：这趟回身去取提包，是他此生干过的最英勇的壮举。这壮举英勇到什么地步呢——还没爬出坑，他就两回险些晕了过去。
-
-===Original===
-
-By the time he had descended to the Scales, the steep pitch of Chilcoot was past, and the way became easier. Not that it was an easy way, however, in the best of places; but it became a really possible trail, along which he could have made good time if he had not been worn out, if he had had light with which to pick his steps, and if it had not been for Bondell’s gripsack. To him, in his exhausted condition, it was the last straw. Having barely strength to carry himself along, the additional weight of the grip was sufficient to throw him nearly every time he tripped or stumbled. And when he escaped tripping, branches reached out in the darkness, hooked the grip between his shoulders, and held him back.
-
-His mind was made up that if he missed the *Athenian* it would be the fault of the gripsack. In fact, only two things remained in his consciousness﻿—Bondell’s grip and the steamer. He knew only those two things, and they became identified, in a way, with some stern mission upon which he had journeyed and toiled for centuries. He walked and struggled on as in a dream. As part of the dream was his arrival at Sheep Camp. He stumbled into a saloon, slid his shoulders out of the straps, and started to deposit the grip at his feet. But it slipped from his fingers and struck the floor with a heavy thud that was not unnoticed by two men who were just leaving. Churchill drank a glass of whisky, told the barkeeper to call him in ten minutes, and sat down, his feet on the grip, his head on his knees.
-
-So badly did his misused body stiffen, that when he was called it required another ten minutes and a second glass of whisky to unbend his joints and limber up the muscles.
-
-===Chinese===
-
-下到秤台（the Scales）时，奇尔库特最陡的一段坡已经过去，路好走些了。倒不是说这条路就是在顶好的地段也好走；而是它总算成了一条真正可行的道，若不是他已筋疲力尽，若不是他没有亮光好挑拣落脚处，若不是为了邦德尔那只提包，他本可以在这条道上赶出好脚程的。在他眼下这耗竭的境地，那包就是压垮骆驼的最后一根稻草。他连拖着自己走的力气都勉强，提包这一点额外的分量，就足以在他每次绊脚、踉跄的时候把他掼倒。就算躲过了绊脚，黑暗里还有枝条伸出来，钩住他两肩之间的提包，把他往回拽。
-
-他打定了主意：要是误了「雅典人号」，那就是提包的罪过。实际上，他的意识里只剩下两样东西——邦德尔的提包，和那条轮船。他只知道这两样东西，而在某种意义上，它们已经同一桩庄严的使命合为一体，为着这使命，他已经跋涉劳苦了几个世纪。他像在梦里一样走着、挣扎着。这梦的一部分，是他到了羊营（Sheep Camp）。他跌跌撞撞进了一家酒馆，肩膀从背带里褪出来，正要把提包放在脚边。可它从手指间滑脱，砰的一声闷响砸在地板上，这声响没有逃过两个正要离去的人。丘吉尔灌下一杯威士忌，嘱咐酒保十分钟后叫醒他，坐了下来，脚踩着提包，头伏在膝上。
-
-他那被作践透了的身子僵得那样厉害，以至被叫醒之后，还得再花上十分钟、再灌一杯威士忌，才把关节掰开、把肌肉活动起来。
-
-===Original===
-
-“Hey not that way!” the barkeeper shouted, and then went after him and started him through the darkness toward Canyon City. Some little husk of inner consciousness told Churchill that the direction was right, and, still as in a dream, he took the canyon trail. He did not know what warned him, but after what seemed several centuries of travelling, he sensed danger and drew his revolver. Still in the dream, he saw two men step out and heard them halt him. His revolver went off four times, and he saw the flashes and heard the explosions of their revolvers. Also, he was aware that he had been hit in the thigh. He saw one man go down, and, as the other came for him, he smashed him a straight blow with the heavy revolver full in the face. Then he turned and ran. He came from the dream shortly afterward, to find himself plunging down the trail at a limping lope. His first thought was for the gripsack. It was still on his back. He was convinced that what had happened was a dream till he felt for his revolver and found it gone. Next he became aware of a sharp stinging of his thigh, and after investigating, he found his hand warm with blood. It was a superficial wound, but it was incontestable. He became wider awake, and kept up the lumbering run to Canyon City.
-
-He found a man, with a team of horses and a wagon, who got out of bed and harnessed up for twenty dollars. Churchill crawled in on the wagon-bed and slept, the gripsack still on his back. It was a rough ride, over water-washed boulders down the Dyea Valley; but he roused only when the wagon hit the highest places. Any altitude of his body above the wagon-bed of less than a foot did not faze him. The last mile was smooth going, and he slept soundly.
-
-He came to in the grey dawn, the driver shaking him savagely and howling into his ear that the *Athenian* was gone. Churchill looked blankly at the deserted harbour.
-
-===Chinese===
-
-“嘿，不是那边！”酒保喊道，接着又追上他，把他打发进黑暗里，往峡谷城（Canyon City）去。内心意识的一点残壳告诉丘吉尔，方向没有错，于是他仍旧像在梦里，踏上了峡谷小道。他不知道是什么警示了他，可是走了仿佛有几个世纪之后，他嗅出了危险，拔出左轮枪。还在梦里，他看见两个人闪身出来，听见他们喝令他站住。他的左轮枪响了四下，他看见对面枪口的火光，听见他们左轮枪的炸响。他还觉出自己大腿上挨了一枪。他看见一个人倒了下去；另一个朝他扑来时，他抡起那把沉重的左轮枪，照那张脸正正地砸了一记直拳。然后他转身跑了。不久，他从梦里醒来，发现自己正一瘸一拐、大步流星地顺着道往山下冲。他头一个念头是提包。它还在背上。他起先认定方才发生的一切是场梦，直到伸手去摸左轮枪，才发现枪没了。接着他觉出大腿上一阵尖锐的刺痛，一探查，摸到一手温热的血。伤得不深，却无可置疑。他彻底醒了过来，迈着沉重蹒跚的步子，一路跑到了峡谷城。
-
-他找到一个人，有一队马和一辆车，那人为了二十块钱下了床，套好了马。丘吉尔爬进车斗里睡觉，提包还背在背上。这一路颠得厉害，顺着迪亚山谷碾过被水冲刷的圆石；可只有车轮撞上最高的坎时，他才醒一醒。他的身子只要不弹离车斗一英尺以上，就惊不动他。最后一英里路平平坦坦，他睡得死沉。
-
-灰蒙蒙的黎明里他醒了过来，车夫正狠命地摇他，对着他的耳朵嚎：「雅典人号」开走了。丘吉尔木然望着空荡荡的港口。
-
-===Original===
-
-“There’s a smoke over at Skaguay,” the man said.
-
-Churchill’s eyes were too swollen to see that far, but he said: “It’s she. Get me a boat.”
-
-The driver was obliging and found a skiff, and a man to row it for ten dollars, payment in advance. Churchill paid, and was helped into the skiff. It was beyond him to get in by himself. It was six miles to Skaguay, and he had a blissful thought of sleeping those six miles. But the man did not know how to row, and Churchill took the oars and toiled for a few more centuries. He never knew six longer and more excruciating miles. A snappy little breeze blew up the inlet and held him back. He had a gone feeling at the pit of the stomach, and suffered from faintness and numbness. At his command, the man took the bailer and threw salt water into his face.
-
-The *Athenian*’s anchor was up-and-down when they came alongside, and Churchill was at the end of his last remnant of strength.
-
-===Chinese===
-
-“斯卡圭（Skaguay）那边有一股烟。”那人说。
-
-丘吉尔的眼睛肿得望不了那么远，可他还是说：“是她。给我弄条船来。”
-
-车夫热心肠，找来一条小划子，还找来一个划船的人，要价十块，先付。丘吉尔付了钱，让人搀进了划子。他自己一个人已经上不去船了。到斯卡圭有六英里，他美滋滋地盘算着，这六英里可以在睡梦里过去。可那人不会划船，丘吉尔接过桨来，又苦熬了几个世纪。他这辈子还没见识过比这更长、更折磨人的六英里。一阵脆生生的小风顺着海湾吹上来，拽住他不放。他心口底下虚得发空，一阵阵发晕、发麻。他一声令下，那人操起水瓢，舀起咸水泼在他脸上。
-
-他们靠拢船舷的时候，「雅典人号」的锚链已经吊得笔直，眼看就要起锚，而丘吉尔也把最后一丝残余的力气使到了头。
-
-===Original===
-
-“Stop her! Stop her!” he shouted hoarsely.
-
-“Important message! Stop her!”
-
-Then he dropped his chin on his chest and slept. When half a dozen men started to carry him up the gangplank, he awoke, reached for the grip, and clung to it like a drowning man.
-
-On deck he became a centre of horror and curiosity. The clothing in which he had left White Horse was represented by a few rags, and he was as frayed as his clothing. He had travelled for fifty-five hours at the top notch of endurance. He had slept six hours in that time, and he was twenty pounds lighter than when he started. Face and hands and body were scratched and bruised, and he could scarcely see. He tried to stand up, but failed, sprawling out on the deck, hanging on to the gripsack, and delivering his message.
-
-“Now, put me to bed,” he finished; “I’ll eat when I wake up.”
-
-===Chinese===
-
-“拦住她！拦住她！”他嘶哑地喊。
-
-“要紧的口信！拦住她！”
-
-说完，他下巴一垂抵在胸口，睡着了。六个人动手把他抬上跳板时，他醒了，伸手就去抓提包，像溺水的人一样死死攥住不放。
-
-到了甲板上，他成了惊骇与好奇的一个中心。他从怀特霍斯动身时穿的那身衣裳，如今只剩几条破布；他本人也和那身衣裳一样褴褛。他以耐力的极限赶了五十五个钟头的路。这中间他睡了六个钟头，人比动身时轻了二十磅。脸、手和周身尽是划伤和淤伤，眼睛几乎睁不开。他想站起来，没成，摊开在甲板上，攥住提包不放，说出了他的口信。
-
-“好了，把我弄上床去吧，”末了他说；“醒了再吃。”
-
-===Original===
-
-They did him honour, carrying him down in his rags and dirt and depositing him and Bondell’s grip in the bridal chamber, which was the biggest and most luxurious stateroom in the ship. Twice he slept the clock around, and he had bathed and shaved and eaten and was leaning over the rail smoking a cigar when the two hundred pilgrims from White Horse came alongside.
-
-By the time the *Athenian* arrived in Seattle, Churchill had fully recuperated, and he went ashore with Bondell’s grip in his hand. He felt proud of that grip. To him it stood for achievement and integrity and trust. “I’ve delivered the goods,” was the way he expressed these various high terms to himself. It was early in the evening, and he went straight to Bondell’s home. Louis Bondell was glad to see him, shaking hands with both hands at the same time and dragging him into the house.
-
-“Oh, thanks, old man; it was good of you to bring it out,” Bondell said when he received the gripsack.
-
-He tossed it carelessly upon a couch, and Churchill noted with an appreciative eye the rebound of its weight from the springs. Bondell was volleying him with questions.
-
-===Chinese===
-
-大家给了他体面，就让他那样一身破烂污垢，把他抬了下去，连他带邦德尔的提包，一起安置在新房里——那是全船最大、最豪华的特等舱。他两度一觉睡足了一整个昼夜，然后洗了澡，刮了脸，吃了饭，正倚着栏杆抽雪茄，从怀特霍斯来的那两百名淘金客靠上了船。
-
-「雅典人号」抵达西雅图（Seattle）的时候，丘吉尔已经完全复原，他手里提着邦德尔的提包下了船。他为那只提包感到自豪。在他心里，它代表着功业、信义，和所托。“我把货送到了。”——他就是用这一句话，把这些种种崇高的字眼对自己说了一遍。天刚擦黑，他径直去了邦德尔家。路易斯·邦德尔见到他很高兴，两只手一齐握上来，把他拽进屋里。
-
-“哎呀，多谢，老伙计；难为你把它带出来了。”邦德尔接过提包时说。
-
-他随手把它往沙发上一丢，丘吉尔用行家的眼光，注意到弹簧承住那分量时往下一沉、又弹了回来。邦德尔连珠炮似的朝他发问。
-
-===Original===
-
-“How did you make out? How’re the boys? What became of Bill Smithers? Is Del Bishop still with Pierce? Did he sell my dogs? How did Sulphur Bottom show up? You’re looking fine. What steamer did you come out on?”
-
-To all of which Churchill gave answer, till half an hour had gone by and the first lull in the conversation had arrived.
-
-“Hadn’t you better take a look at it?” he suggested, nodding his head at the gripsack.
-
-“Oh, it’s all right,” Bondell answered. “Did Mitchell’s dump turn out as much as he expected?”
-
-“I think you’d better look at it,” Churchill insisted. “When I deliver a thing, I want to be satisfied that it’s all right. There’s always the chance that somebody might have got into it when I was asleep, or something.”
-
-===Chinese===
-
-“你们过得怎么样？弟兄们都好吗？比尔·史密瑟斯（Bill Smithers）后来怎么了？德尔·毕晓普（Del Bishop）还跟着皮尔斯（Pierce）吗？他把我的狗卖了吗？硫磺滩（Sulphur Bottom）那边出息怎么样？你气色好得很。你是坐哪条船出来的？”
-
-这一连串的问题，丘吉尔一一作了答，直到半个钟头过去，谈话头一次出现了间歇。
-
-“你最好还是看它一眼吧？”他朝提包点了点头，提议道。
-
-“哦，没事的。”邦德尔答道。“米切尔（Mitchell）那堆囤的矿砂，淘出的金子赶得上他指望的数吗？”
-
-“我看你还是看一眼的好。”丘吉尔坚持道。“我送交一样东西，就要确知它安然无恙。保不齐我睡着的时候，有什么人翻过它，或者出点别的什么事。”
-
-===Original===
-
-“It’s nothing important, old man,” Bondell answered, with a laugh.
-
-“Nothing important,” Churchill echoed in a faint, small voice. Then he spoke with decision: “Louis, what’s in that bag? I want to know.”
-
-Louis looked at him curiously, then left the room and returned with a bunch of keys. He inserted his hand and drew out a heavy Colt’s revolver. Next came out a few boxes of ammunition for the revolver and several boxes of Winchester cartridges.
-
-Churchill took the gripsack and looked into it. Then he turned it upside down and shook it gently.
-
-===Chinese===
-
-“里面没什么要紧的东西，老伙计。”邦德尔笑着答道。
-
-“没什么要紧的东西。”丘吉尔用一种微弱细小的声音跟着念了一遍。随后他斩钉截铁地说：“路易斯，那只包里是什么？我要知道。”
-
-路易斯好奇地打量了他一阵，然后走出房间，拿回来一串钥匙。他把手伸进包里，掏出一把沉甸甸的柯尔特左轮枪（Colt）。接着掏出来的，是几盒配这枪的子弹，还有几盒温彻斯特连发枪（Winchester）的枪弹。
-
-丘吉尔拿过提包，朝里面看了看。然后把它倒过来，轻轻摇了摇。
-
-===Original===
-
-“The gun’s all rusted,” Bondell said. “Must have been out in the rain.”
-
-“Yes,” Churchill answered. “Too bad it got wet. I guess I was a bit careless.”
-
-He got up and went outside. Ten minutes later Louis Bondell went out and found him on the steps, sitting down, elbows on knees and chin on hands, gazing steadfastly out into the darkness.
-
-===Chinese===
-
-“枪全长锈了。”邦德尔说。“一定是淋过雨了。”
-
-“是啊。”丘吉尔答道。“淋湿了，可惜。想来是我有点儿大意。”
-
-他站起身，走了出去。十分钟以后，路易斯·邦德尔也走了出去，只见他坐在台阶上，肘抵着膝，下巴搁在手上，目不转睛地凝望着外面的黑暗。

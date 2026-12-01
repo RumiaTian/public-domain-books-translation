@@ -1,3 +1,2974 @@
+===Original===
+To
+
+**Frau Laura Schmedding**
+
+who has so often combated
+
+my prejudices and corrected
+
+my assertions
+
+this with affection
+
+===Chinese===
+谨呈
+
+**劳拉·施梅丁夫人（Frau Laura Schmedding）**
+
+她屡屡驳斥我的成见，
+
+匡正我的种种断言，
+
+谨以此书
+
+聊表深情
+
+===Original===
+> “Ille potens… et lætus cui licet in diem
+
+> Dixisse: Vixi!…”
+
+===Chinese===
+> “福哉斯人……且欢欣自得，日日得以
+
+> 道一声：我活过了！……”（拉丁语题辞，出自贺拉斯《颂诗集》卷一第九首）
+
+## Part I The Rising Sun / 第一部 旭日东升
+
+### I / 一
+
+===Original===
+The Magister Udal sat in the room of his inn in Paris, where customarily the King of France lodged such envoys as came at his expense. He had been sent there to Latinise the letters that passed between Sir Thomas Wyatt and the King's Ministers of France, for he was esteemed the most learned man in these islands. He had groaned much at being sent there, for he must leave in England so many loves—the great, blonde Margot Poins, that was maid to Katharine Howard; the tall, swaying Katharine Howard herself; Judge Cantre's wife that had fed him well; and two other women, with all of whom he had succeeded easily or succeeded in no wise at all. But the mission was so well paid—with as many crowns the day as he had had groats for teaching the Lady Mary of England—that fain he had been to go. Moreover, it was by way of being a favour of Privy Seal's. The magister had written for him a play in English; the rich post was the reward—and it was an ill thing, a thing the magister dreaded, to refuse the favours of Privy Seal. He consoled himself with the thought that the writing of letters in Latin might wash from his mouth the savour of the play he had written in the vulgar tongue.
+
+But his work in Paris was ended—for with the flight of Cardinal Pole, who had left Paris precipitately upon news that the King of England had sent a drunken roisterer to assassinate him, it was imagined that soon now more concord between Francis and England might ensue, and the magister sat in his room planning his voyage back to Dover. The room was great in size, panelled mostly in wood, lit with lampwicks that floated in oil dishes and heated with a sea-coal fire, for though it was April the magister was of a cold disposition of the hands and shins. The inn—of the Golden Astrolabe—was kept by an Englishwoman, a masterful widow with a broad face and a great mouth that smiled. She stood beside him there. Forty-seven she might have been, and she called herself the Widow Annot.
+
+The magister sat over his fire with his gown parted from his legs to warm his shins, but his hands waved angrily and his face was crestfallen.
+===Chinese===
+乌达尔学士（Magister Udal）坐在巴黎客栈的房间里；凡由他出资接待的使节，法兰西国王照例都安置在这家客栈里。他奉派到此，为的是将托马斯·怀亚特爵士（Sir Thomas Wyatt）同法兰西国王诸大臣往来的书信译作拉丁文，因为在这片群岛之上，他素来被推为最有学问的人。接到差遣时他叫了好些苦，只因英格兰还有他那么多心上人撇不下：身材高大、一头金发的玛戈·庞兹（Margot Poins），凯瑟琳·霍华德（Katharine Howard）的使女；修长摇曳的凯瑟琳·霍华德本人；把他喂养得顶好的坎特尔法官（Judge Cantre）夫人；此外还有两个女人——这几位，他或轻易得手，或全然未能如愿。可这趟差事酬金实在丰厚——他如今每日所得的克朗，恰似他当年教导英格兰的玛丽小姐（Lady Mary）时每日所得的格罗特——故而他心甘情愿地去了。况且，这也算得是御玺大人（Privy Seal）的一桩恩典。学士曾为他用英文写过一部戏，这肥缺便是酬赏——而拂逆御玺大人的恩典是桩坏事，是学士打心底里发怵的事。他聊以自慰地想：写拉丁文书信，或许能洗去他口中那出以俗语写成的戏文留下的余味。
+
+但他在巴黎的差事已经完结——波尔枢机（Cardinal Pole）一听到风声，说是英格兰国王差了个醉醺醺的浪荡儿来行刺，便仓皇离了巴黎；他这一走，人人都料想弗朗索瓦（Francis）与英格兰不久便可重修旧好，学士便坐在房间里筹划回多佛的行程。房间甚是宽敞，四壁大半是木镶板，以浮在油碟里的灯芯取亮，以海煤炉火取暖——虽是四月，学士的手掌和小腿却天生畏寒。这家客栈——字号「金星盘」（the Golden Astrolabe）——由一个英格兰女人掌管，是位精明泼辣的寡妇，阔脸盘，一张大嘴总挂着笑。此刻她便立在他身旁。年纪许有四十七岁，自称安诺特寡妇（Widow Annot）。
+
+学士坐在炉火前，长袍自腿上撩开，烘着小腿，两只手却气恼地挥舞，满脸垂头丧气。
+
+===Original===
+"Oh, keeper of a tavern," he said. "It is set down in holy writ that it is not good for a man to be alone."
+
+"That a hostess shall keep her tavern clean is writ in the books of the provost of Paris town," the Widow Annot answered, and the shadow of her great white hood, which she wore in the older English fashion, danced over the brown wooden beams of the ceiling.
+
+"Nay, nay," he answered, "it is written there that it is the enjoined devoir of every hotelier to provide things fitting for the sojourners' ease, pleasure and recreation."
+
+"The maid is locked in another house," the hostess answered, "and should have been this three week." She swung her keys on a black riband and gazed at him masterfully. "Will your magistership eat capon or young goat?"
+
+"Capon will have a savour like sawdust, and young goat like the dust of the road," the magister moaned. "Give me the girl to wait upon me again."
+===Chinese===
+「噢，开酒馆的掌柜娘子，」他说，「经上写着：男人独居，终究不好。」
+
+「店家娘子须把酒馆收拾干净，这话写在巴黎城治安长官的册子里，」安诺特寡妇答道。她那顶照英格兰旧式样戴的白色大兜帽，影子在天花板褐色的木梁间晃动。
+
+「不，不，」他答道，「那上头写的是：凡开栈待客之人，依例有责，须备齐合宜的诸般物事，好教旅人安适、欢娱、消遣。」
+
+「那丫鬟锁在另一所宅子里了，」女店家答道，「早三个礼拜就该锁了。」她把拴在黑缎带上的钥匙晃得叮当响，顾指气使地盯住他。「学士大人用饭，要阉鸡还是小山羊？」
+
+「阉鸡吃起来必同锯末一般，小山羊必同路上尘土一般，」学士呻吟道。「把那丫头还来伺候我吧。」
+
+===Original===
+"No maid will wait upon thee," she answered.
+
+"Even thou thyself?" he asked. He glanced across his shoulder and his eyes measured her, hers him. She had large shoulders, a high, full stomacher, and her cheeks were an apple-red. "The maiden was a fair piece," he tittered.
+
+"Therefore you must spoil the ring of the coin," she answered.
+
+He sighed: "Then eat you with me. '*Soli cantare periti Arcades.*' But it is cold here alone of nights."
+===Chinese===
+「没有丫鬟再来伺候你，」她答道。
+
+「那你自己么？」他问。他侧过眼去一瞥，目光在她身上掂量，她的目光也在他身上掂量。她肩背宽阔，胸兜高耸饱满，双颊红得像苹果。「那小娘子原是枚好钱，」他吃吃地笑。
+
+「好端端一枚钱，叫你敲哑了响，」她答道。
+
+他叹了口气：「那你来陪我吃。『*Soli cantare periti Arcades.*』——唯阿卡狄亚人善歌。只是夜里独自个儿，冷得很。」
+
+===Original===
+They ate goat and green leeks sweetened with honey, and wood thrushes pickled in wine, and salt fish from the mouth of the Beauce. And because this gave the magister a great thirst he drank much of a warmed wine from Burgundy that the hostess brought herself. They sat, byside, on cushions on a couch before the warm fire.
+
+"*Filia pulchra mater pulchrior!*" the magister muttered, and he cast his arms about her soft and plump waist. "The maid was a fair skewer, the hostess is a plumper roasting bit." She took his kisses on her fire-warmed cheeks, but in the end she thrust him mightily from her with a large elbow.
+
+He gasped with the strength of her thrust, and she said:
+
+"Greedy dogs getten them hard cuffs," and rearranged her neckercher. When he tried to come nearer her she laughed and thrust him aback.
+
+"You have tried and tasted," she said. "A fuller meal you must pay for."
+===Chinese===
+两人吃了山羊肉、蜂蜜调和的青韭葱、酒渍的画眉，还有博斯河口来的咸鱼。这一顿叫学士渴得厉害，女店家亲自捧来温热的勃艮第酒，他喝了许多。随后两人并肩坐在软榻的垫子上，挨着暖融融的炉火。
+
+「*Filia pulchra mater pulchrior!*」——女儿俏，母亲更俏！学士喃喃念着，双臂搂住她柔软丰腴的腰身。「那丫鬟不过是根漂亮的烤钎，女店家才是一块更肥的烤肉。」她由他吻着被炉火焐热的脸颊，末了却扬起粗壮的胳膊肘，将他猛地搡开。
+
+这一搡力道十足，搡得他直喘，她却说：
+
+「馋狗总得挨硬揍，」一面整了整颈巾。他再想凑近时，她笑着又把他推了回去。
+
+「一口鲜也让你尝过了，」她说。「要吃整席，就得付整席的账。」
+
+===Original===
+He stood before her, lean and lank, his gown flapping about his calves, his eyes smiling humorously, his lips twitching.
+
+"Oh soft and warm woman," he cried, "payment shall be yours"; and whilst he fumbled furiously in his clothespress, he quoted from Tully: "*Haec civitas mulieri redimiculum praebuit.*" He pulled out one small bag: "*Haec in collum.*" She took another. "*Haec in crines!*" and he added a third, saying: "Here is all I have," and cast the three into her lap. Whilst she counted the coins composedly on the table before her he added: "Leave me nevertheless the price to come to England with."
+
+"Sir Magister," she said, turning her large face to him. "This is not one-tenth enough. You have tasted an ensample. Will you have the whole meal?"
+
+"Oh, unconscionable," he cried. "More I have not!" He began to wave his hands. "Consider what you do do," he uttered. "Think of what a pest is love. How many have died of it. Pyramus, Thisbe, Dido, Medea, Croesus, Callirhoe, Theagines the philosopher … Consider what writes Gordonius: '*Prognosticatio est talis: si non succuratur iis aut in maniam cadunt: aut moriuntur.*' Unless lovers be succoured either they fall into a madness, either they die or grow mad. And Fabian Montaltus: 'If this passion be not assuaged, the inflammation cometh to the brain. It drieth up the blood. Then followeth madness or men make themselves away.' I would have you ponder of what saith Parthenium and what Plutarch in his tales of lovers."
+===Chinese===
+他站在她面前，又瘦又瘠，长袍在小腿四周扑扇，眼里闪着打趣的笑，嘴唇抽动不停。
+
+「噢，温暖绵软的妇人，」他嚷道，「钱自然归你」；他一面在衣橱里拼命翻检，一面引图利（Tully，即西塞罗）的文句：「*Haec civitas mulieri redimiculum praebuit.*」——「此城曾为妇人备下头带。」他掏出一只小钱袋：「*Haec in collum.*」——「这条戴在颈上。」她另接了一只。「*Haec in crines!*」——「这条束在发间！」他又添上第三只，说道：「我全部家当尽在于此，」把三只袋子一齐丢进她怀里。她镇定自若，在面前桌上数着钱，他在一旁又道：「只求留下回英格兰的盘缠。」
+
+「学士先生，」她说，把那张大脸盘转向他。「这连十分之一也不够。你尝到的不过是个样品。整席，你可还要？」
+
+「噢，你这不知足的，」他嚷道。「再多可没有了！」他挥起双手。「你且想想你干的是什么，」他说。「想想爱是何等害人的瘟疫。多少人死于它：皮拉摩斯、提斯柏、狄多、美狄亚、克罗伊斯、卡利罗厄，还有哲学家忒阿革涅斯……且看戈尔多尼乌斯（Gordonius）如何写道：『*Prognosticatio est talis: si non succuratur iis aut in maniam cadunt: aut moriuntur.*』——情人若不得救助，非坠入癫狂，即告殒灭，再不然便是疯掉。法比安·蒙塔尔图斯（Fabian Montaltus）也说：『这情热若不加以平息，火热便上行入脑，耗干血液；随后不是疯癫，便是自寻短见。』帕特尼乌斯（Parthenium）的话，普鲁塔克《情人故事》里的话，还望你好生思量。」
+
+===Original===
+Her face appeared comely and smooth in his eyes, but she shook her head at him.
+
+"These be woeful and pretty stories," she said. "I would have you to tell me many of them."
+
+"All through the night," he said eagerly, and made to clasp her in his arms. But she pushed him back again with her hand on his chest.
+
+"All through the night an you will," she said. "But first you shall tell a prettier tale before a man in a frock."
+
+He sprang full four feet back at one spring.
+===Chinese===
+在他眼中，她的脸盘又端丽又光润，可她只朝他摇头。
+
+「这些故事又凄婉又动听，」她说。「往后你要多多讲给我听。」
+
+「讲你一整夜，」他急切地说，作势便要搂她入怀。她却一掌抵住他胸口，又把他推开了。
+
+「一整夜也依你，」她说。「只是你得先当着一个穿法衣的男人，讲一段更好听的故事。」
+
+他一纵身，足足蹦出去四英尺远。
+
+===Original===
+"I have wedded no woman, yet," he said.
+
+"Then it is time you wed one now," she answered.
+
+"Oh widow, bethink you," he pleaded. "Would you spoil so pretty a tale? Would you humble so goodly a man's pride?"
+
+"Why, it were a pity," she said. "But I am minded to take a husband."
+
+"You have done well this ten years without one," he cried out.
+===Chinese===
+「我至今不曾娶妻，」他说。
+
+「那如今正是该娶的时候，」她答道。
+
+「噢，寡妇，你且三思，」他央求道。「你要毁掉这么一段美事么？你要折辱这么一位好男儿的傲气么？」
+
+「唉，那自然可惜，」她说。「可我存心要寻个丈夫。」
+
+「这十年你没有丈夫，不也过得好好的，」他叫了起来。
+
+===Original===
+"Call it a woman's mad freak," she said.
+
+"Six and twenty pupils in the fair game of love I have had," he said. "You shall be the seven and twentieth. Twenty and seven are seven and two. Seven and two are nine. Now nine is the luckiest of numbers. Be you that one."
+
+"Nay," she answered. "It is time you learned husbandry who have taught so many and earned so little."
+
+He slipped himself softly into the cushions beside her.
+
+"Would you spoil so fair a tale?" he said. "Would you have me to break so many vows? I have promised a mort of women marriage, and so long as I be not wed I may keep faith with any one of them."
+===Chinese===
+「就当是女人一时的疯念头，」她说。
+
+「在爱情的妙局里，我已收过二十六个弟子，」他说。「你来做第二十七个。二十七，是七加二；七加二是九；九是最吉利的数目。你来做那一个吧。」
+
+「不成，」她答道。「你教了这么多弟子，挣的却这么少，如今也该学学为人丈夫、当家立计的本事了。」
+
+他悄悄出溜到她身旁的坐垫里。
+
+「你要糟蹋这么美的一段故事么？」他说。「你要叫我背弃这么多誓言么？我许过多少女子婚约，只要一日不娶，便能同她们哪一个都守着信义。」
+
+===Original===
+She held her face away from him and laughed.
+
+"That is as it may be," she said. "But when you wed with me tonight you will keep faith with one woman."
+
+"Woman," he pleaded. "I am a great scholar."
+
+"Ay," she answered, "and great scholars have climbed to great estates."
+
+She continued to count the coins that came from his little moneybags; the shadow of her hood upon the great beams grew more portentous.
+===Chinese===
+她把脸别开，笑了起来。
+
+「那也由得你说，」她说。「可你今夜若娶了我，便是对一个女人守了信义。」
+
+「夫人，」他央道。「我是个大学者。」
+
+「是嘛，」她答道。「大学者之中，也有攀上高位厚禄的。」
+
+她接着数那几只小钱袋里倒出的钱币；她的兜帽影子映在大梁上，愈显不祥。
+
+===Original===
+"It is thought that your magistership may rise to be Chancellor of the Realm of England," she added.
+
+He clutched his forehead.
+
+"Eheu!" he said. "If you have heard men say that, you know that wedded to thee I could never climb."
+
+"Then I shall very comfortably keep my inn here in Paris town," she answered. "You have here fourteen pounds and eleven shillings."
+
+He stretched forth his lean hands:
+===Chinese===
+「外间都传，学士大人有朝一日能升做英格兰王国的大法官呢，」她又添了一句。
+
+他一把攥住自己的额头。
+
+「*Eheu!*——唉！」他说。「你既听人这么说过，便该知道：娶了你，我就再也攀不上了。」
+
+「那我便在巴黎城里安安稳稳守着我的客栈，」她答道。「这儿拢共是十四磅十一先令。」
+
+他伸出枯瘦的双手：
+
+===Original===
+"Why, I will marry thee in the morning," he said, and he moistened his lips with the tip of his tongue. Outside the door there was a shuffling of several feet.
+
+"I knew not other guests were in the house," he uttered, and fell again to kissing her.
+
+"Knew you not an envoy was come from Cleves?" she whispered.
+
+Her head fell back and he supported it with one trembling hand. He shook like a leaf when her voice rang out:
+
+"*Au secours! Au secours!*"
+===Chinese===
+「那么，明儿一早我就娶你，」他说，舌尖润了润嘴唇。门外响起了几双脚拖拖沓沓的声音。
+
+「我不知店里另有客人，」他说着，又低头吻起她来。
+
+「你不知克莱夫斯（Cleves）来的使节到了么？」她悄声说。
+
+她的头向后一仰，他用一只发颤的手托住。待她的声音骤然炸响，他抖得像风中一片叶子：
+
+「*Au secours! Au secours!*」——救命呀！救命呀！
+
+===Original===
+There was a great jangle, light fell into the dusky room through the doorhole, and he found himself beneath the eyes of many scullions with spits, cooks with carving forks, and kitchenmaids with sharpened distaffs of steel.
+
+"Now I will be wed this night," she laughed.
+
+He moved to the end of the couch and blinked at her in the strong light.
+
+"I will be wed this night," she said again, and rearranged her headdress, revealing, as her sleeves fell open, her white, plump arms.
+
+"Why, no!" he answered irresolutely.
+===Chinese===
+一阵叮当乱响，灯光从门洞涌进昏暗的屋子，他发觉自己落在无数道目光之下：擎着烤叉的厨房小厮，攥着切肉叉的厨子，握着磨尖钢卷线杆的厨房丫头。
+
+「今夜我就要成亲，」她大笑道。
+
+他挪到软榻尽头，在强光下朝她直眨眼。
+
+「今夜我就要成亲，」她又说了一遍，一面理正头上饰巾，袖口张开，露出一双白胖的臂膀。
+
+「哎，不行！」他迟疑不决地答道。
+
+===Original===
+She said in French to her aids:
+
+"Come near him with the spits!"
+
+They moved towards him, a white-clad body with their pointed things glittering in the light of torches. He sprang behind the great table against the window and seized the heavy-leaden sandarach. The French scullions knew, tho' he had no French, that he would cleave one of their skulls, and they stood, a knot of seven—four men and three maids—in blue hoods, in the centre of the room.
+
+"By Mars and by Apollo!" he said, "I was minded to wed with thee if I could no other way. But now, like Phaeton, I will cast myself from the window and die, or like the wretches thrown from the rock, called Tarpeian. I was minded to a folly: now I am minded rather for death."
+
+"How nobly thy tongue doth wag, husband," she said, and cried in French for the rogues to be gone. When the door closed upon the lights she said in the comfortable gloom: "I dote upon thy words. My first was tongue-tied." She beckoned him to her and folded her arms. "Let us discourse upon this matter," she said comfortably. "Thus I will put it: you wed with me or spring from the window."
+===Chinese===
+她用法语吩咐手下人：
+
+「拿烤叉逼上他！」
+
+他们朝他逼近，一伙白衣人，手中的尖物在火把光里闪闪发亮。他一纵身躲到窗边的大桌后头，抄起那只沉甸甸的灌铅砂盒。那伙法国小厮不必听他开口——他本不会法语——也看得出他会劈碎他们中间谁的脑袋，便都站定了，七个人扎成一堆——四男三女，一律蓝兜帽——立在屋子中央。
+
+「以玛尔斯、以阿波罗起誓！」他说，「我原想着实在无法，才要娶你。可如今，我要学法厄同（Phaeton），从这窗口纵身跳下去摔死；要不就学那些倒霉人，被从那座唤作塔尔皮亚的岩石上抛下去。我方才存的是个愚念，如今宁可存一个死念。」
+
+「你的舌头摇得多气派呀，夫君，」她说，又用法语喝令那帮无赖退出去。灯光退出门外、门阖上之后，她在舒舒服服的昏暗里说：「我就迷你这些话。我头一个男人是个闷嘴葫芦。」她朝他招招手，双臂环抱。「咱们把这桩事商量商量，」她舒舒服服地说。「我把话摆在这儿：要么娶我，要么跳窗。」
+
+===Original===
+"I am even trapped?" he asked.
+
+"So it comes to all foxes that too long seek for capons," she answered.
+
+"But consider," he said. He sat himself by the fireside upon a stool, being minded to avoid temptation.
+
+"I would have your magistership forget the rogues that be without," she said.
+
+"They were a nightmare's tale," he said.
+===Chinese===
+「我就这样落了圈套？」他问。
+
+「贪恋肥阉鸡的狐狸，到头来全是这个下场，」她答道。
+
+「可是你想想，」他说。他在炉边一张凳子上坐定，存心躲开诱惑。
+
+「还望学士大人忘了外头那帮无赖，」她说。
+
+「他们是一场噩梦里的人物，」他说。
+
+===Original===
+"Yet forget them not too utterly," she answered. "For I am of some birth. My father had seven horses and never followed the plough."
+
+"Oh buxom one!" he answered. "Of a comfortable birth and girth thou art. Yet with thee around my neck I might not easily climb."
+
+"Magister," she said, "whilst thou climbest in London town thy wife will bide in Paris."
+
+"Consider!" he said. "There is in London town a fair, large maid called Margot Poins."
+
+"Is she more fair than I?" she asked. "I will swear she is."
+===Chinese===
+「可也别忘得太干净，」她答道。「我也有几分出身。我父亲有过七匹马，从没扶过犁。」
+
+「噢，丰腴的人儿！」他答道。「出身也好，腰身也好，你都教人舒心。可你若挂在我脖子上，我怕就爬不高喽。」
+
+「学士，」她说，「你在伦敦城里攀高的时候，你的妻子便在巴黎守着。」
+
+「你再想想！」他说。「伦敦城里有个标致高大的姑娘，名叫玛戈·庞兹。」
+
+「她比我标致么？」她问。「我敢赌咒，她准是。」
+
+===Original===
+He tilted his stool forward.
+
+"No; no, I swear it," he said eagerly.
+
+"Then I will swear she is more large."
+
+"No; not one half so bounteous is her form," he answered, and moved across to the couch.
+
+"Then if you can bear her weight up you can bear mine," she said, and moved away from him.
+===Chinese===
+他把凳子朝前一倾。
+
+「不；不，我对天赌咒，」他急急地说。
+
+「那我就赌咒，她比我高大。」
+
+「不；她那身段连你一半丰盈也没有，」他答道，一边挪向软榻。
+
+「那你驮得动她的分量，就驮得动我的，」她说着，从他身边挪开了。
+
+===Original===
+"Nay," he answered. "She would help me on," and he fumbled in the shadows for her hand. She drew herself together into a small space.
+
+"You affect her more than me," she said, with a swift motion simulating jealousy.
+
+"By the breasts of Venus, no!" he answered.
+
+"Oh, once more use such words," she murmured, and surrendered to him her soft hand. He rubbed it between both of his cold ones and uttered:
+
+"By the Paphian Queen: by her teams of doves and sparrows! By the bower of Phyllis and the girdle of Egypt's self! I love thee!"
+===Chinese===
+「不，」他答道。「她会托着我往上爬，」他在暗影里摸索她的手。她把身子缩作小小一团。
+
+「你更喜欢的是她，不是我，」她说，倏地摆出一副佯装的妒态。
+
+「以维纳斯的乳胸起誓，不！」他答道。
+
+「噢，再赌一回这样的咒，」她喃喃道，把柔嫩的手送到他掌中。他用两只冰凉的手夹住搓着，说道：
+
+「以帕福斯的女王起誓：以她驾前的鸽队雀群起誓！以菲利斯的凉亭、以埃及本土的宝带起誓！我爱你！」
+
+===Original===
+She gurgled "oh's" of pleasure.
+
+"But this Margot Poins is tirewoman to the Lady Katharine Howard."
+
+"I am tirewoman to mine own self alone," she said. "Therefore you love her better."
+
+"Nay, oh nay," he said gently. "But this Lady Katharine Howard is mistress to the King's self."
+
+"And I have been mistress to no married man save my husbands," she answered. "Therefore you love this Margot Poins better."
+===Chinese===
+她快活得「噢、噢」地直哼。
+
+「可这个玛戈·庞兹，是凯瑟琳·霍华德小姐的更衣侍女。」
+
+「我只给自己更衣，」她说。「可见你更爱她。」
+
+「不，哦，不，」他温言道。「可这位凯瑟琳·霍华德小姐，是国王本人的情妇。」
+
+「除了我那几位丈夫，我从不曾给有妇之夫做过情妇，」她答道。「可见你更爱这个玛戈·庞兹。」
+
+===Original===
+He fingered her soft palm and rubbed it across his own neck.
+
+"Nay, nay," he said. "But I must wed with Margot Poins."
+
+"Why with her more than with me or any other of your score and seven?" she said softly.
+
+"Since the Lady Katharine will be Queen," he answered, and once again he was close against her side. She sighed softly.
+
+"Thus if you wed with me you will never be Chancellor," she said.
+===Chinese===
+他用指头摩挲她柔软的掌心，又拉过那只手在自己脖颈上蹭。
+
+「不，不，」他说。「可我非娶玛戈·庞兹不可。」
+
+「为什么偏是她，不是我，也不是你那二十七个里随便哪个？」她柔声说。
+
+「因为凯瑟琳小姐就要做王后了，」他答道，身子又一次贴上她的腰侧。她轻轻叹了口气。
+
+「这么说，你若娶了我，便永远做不成大法官了，」她说。
+
+===Original===
+"I would not anger the Queen," he answered. She nestled bountifully and warmly against him.
+
+"Swear even again that you like me more than the fair, large wench in London town," she whispered against his ear.
+
+"Even as Jove prized Danaë above the Queen of Heaven, even as Narcissus prized his shadow above all the nymphs, even as Hercules placed Omphale above his strength, or even as David the King of the Jews Bathsheba above. …"
+
+She murmured "Oh, oh," and placed her arms around his shoulders.
+
+"How I love thy brave words!"
+===Chinese===
+「我不愿惹恼王后，」他答道。她丰润而温暖地偎着他。
+
+「再赌一回咒，说你的喜欢在我，不在伦敦城里那个标致高大的丫头，」她贴着他耳朵低语。
+
+「一如朱庇特爱达那厄胜过天后，一如那喀索斯爱自己的影子胜过众仙女，一如赫拉克勒斯把翁法勒看得比他的神力还重，又如犹太人的王大卫爱拔示巴胜过……」
+
+她低声「噢，噢」，双臂环上他的肩头。
+
+「你这些豪言壮语，教我怎么爱听！」
+
+===Original===
+"And being Chancellor," he swore, "I will come back to thee, oh woman of the sweet smiles, honey of Hymettus, Cypriote wine. …"
+
+She moved herself a little from him in the darkness.
+
+"And if you do not wed with Margot Poins. …"
+
+"I pray a plague may fall upon her, but I must wed with her," he answered. "Come now; come now!"
+
+"Else the Lady Katharine shall be displeased with your magistership?"
+
+He sought to draw her to him, but she stiffened herself a little.
+===Chinese===
+「待我做了大法官，」他起誓道，「我一定回到你身边——噢，笑靥甘美的妇人，希梅塔斯的蜂蜜，塞浦路斯的酒浆……」
+
+黑暗里，她从他身上稍稍挪开。
+
+「那要是你不娶玛戈·庞兹呢……」
+
+「我巴不得瘟疫降到她头上，可我非娶她不可，」他答道。「来吧；来吧！」
+
+「不然，凯瑟琳小姐就要同学士大人过不去了？」
+
+他想把她拉进怀里，她却把身子绷紧了些。
+
+===Original===
+"And this Lady Katharine is mistress to the King of England's realm?"
+
+His hands moved tremblingly towards her in the darkness.
+
+"And this Lady Katharine shall be Queen?"
+
+A hiss of exasperation came upon his lips, for she had slipped from beneath his hands into the darkness.
+
+"Why, then, I will not stay your climbing," she said. "Good night," and in the darkness he heard her sob.
+
+The couch fell backwards as he swore and sprang towards her voice.
+===Chinese===
+「而这位凯瑟琳小姐，是英格兰举国之主的情妇？」
+
+黑暗里，他的手颤颤地朝她探去。
+
+「而这位凯瑟琳小姐就要做王后？」
+
+他的唇间迸出一声恼恨的嘶声，因为她已从他掌下溜脱，遁入黑暗。
+
+「好，那我不拦你的攀高了，」她说。「晚安。」黑暗里，他听见她啜泣。
+
+他咒骂着朝她的声音扑去，软榻翻倒在地。
+
+===Original===
+"Magister!" she said. "Hands off! Unwed thou shalt not have me, for I have sworn it."
+
+"I have sworn to wed seven and twenty women," he said, "and have wedded with none."
+
+"Nay, nay," she sobbed. "Hands off. Henceforth I will make no vows—but no one but thee shall wed me."
+
+"Then wed me, in God's name!" he cried, and, screaming:
+
+"*Ho là! Apportez le prestre!*" she softened herself in his arms.
+===Chinese===
+「学士！」她说。「把手拿开！不成婚，你休想得到我，我是发过誓的。」
+
+「我发过誓要娶二十七个女人，」他说，「却一个也还没娶。」
+
+「不，不，」她抽噎着。「手拿开。打今儿起我再不发什么誓了——可除了你，谁也别想娶我。」
+
+「那就娶我，看在上帝份上！」他喊道。她尖声叫道：
+
+「*Ho là! Apportez le prestre!*」——喂！把神父给我请来！——随即在他怀里软了下来。
+
+===Original===
+The magister confronted the lights, the leering scullions and the grinning maids with their great mantles; his brown, woodpecker-like face was alike crestfallen and thirsty with desire. A lean Dominican, with his brown cowl back and spectacles of horn, gabbled over his missal and took a crown's fee—then asked another by way of penitence for the sin with the maid locked up in another house. When they brought the bride favours of pink to pin into her gorget she said:
+
+"I long had loved thee for thy great words, husband. Therefore all these I had in readiness."
+
+With that knot fast upon him, the magister, clasping his gown upon his shins, looked askance at the floor. Whilst they made ready the bride, with great lights and laughter, she said:
+
+"I was minded to have a comfortable husband. And a comfortable husband is a husband much absent. What more comfortable than me in Paris town and thee in London city? I keep my inn here, thou mindest thy book there. Thou shalt here find a goodly capon upon occasion, and when thou hast a better house in London I will come share it."
+===Chinese===
+学士迎着灯光，迎着那些挤眉弄眼的小厮和披大斗篷、咧嘴直笑的丫头们；他那张褐色的小脸活像啄木鸟，又沮丧，又烧着欲望的干渴。一个瘦削的多明我会修士，褐色风帽推在脑后，架一副角质眼镜，对着弥撒书急急念念有词，收下一枚克朗的酬金——跟着又讨一枚，权当为他和锁在另一所宅子里的那丫鬟犯下的罪孽做补赎。众人捧来石竹花的婚礼花结，要给新娘别在领口上，她开了口：
+
+「我早就爱你这一口豪言壮语了，夫君。所以这些物件我早都备下了。」
+
+这一个结子既已牢牢拴在身上，学士把长袍拢住小腿，斜眼瞅着地板。众人张灯喧笑，替新娘装扮，她说：
+
+「我存心要个舒心的丈夫。舒心的丈夫，便是常不在家的丈夫。还有比这更舒心的么——我在巴黎城，你在伦敦城？我在这儿守我的客栈，你在那儿守你的书本。你想开荤时，这儿不时有上好的阉鸡候着；等你将来在伦敦置下更好的宅子，我便来同住。」
+
+===Original===
+"Trapped! Trapped!" the magister muttered to himself. "Even as was Sir Launcelot!"
+
+He considered of the fair and resentful Margot Poins whom it was incumbent indeed that he should wed: that Katharine Howard loved her well and was in these matters straitlaced. When his eyes measured his wife he licked his lips; when his eyes were on the floor his jaw fell. At best the new Mistress Udal would be in Paris. He looked at the rope tied round the thin middle of the brown priest, and suddenly he leered and cast off his cloak.
+
+"Let me remember to keep an equal mind in these hard matters," he quoted, and fell to laughing.
+
+For he remembered that in England no marriage by a friar or monk held good in those years. Therefore he was the winner. And the long, square room, with the cave bed behind its shutter in the hollow of the wall, the light-coloured, square beams, and the foaming basin of bride-ale that a fat-armed girl in a blue kerseymere gown served out to scullion after scullion; the open windows from which a little knave was casting bride-pennies to some screaming beggars and women in the street; the blind hornman whose unseeing eyes glanced along the reed of his bassoon that he played before the open door; the two saucy maids striving to wrest the bride's stockings one from the other—all these things appeared friendly and jovial in his eyes. So that, when one of the maids, wresting the stocking, fell hard against him, he clasped her in his arms and kissed her till she struggled from him to drink a mug of bride-ale.
+
+"*Hodie mihi: mihi atque cras!*" he said. For it was in his mind a goodly thing to pay a usuress with base coins.
+===Chinese===
+「落网了！落网了！」学士暗自嘀咕。「兰斯洛特爵士也是这般下场！」
+
+他心里想着那标致而衔恨的玛戈·庞兹——他确乎是非娶她不可：凯瑟琳·霍华德疼爱她，且在这类事上规矩极严。目光落在妻子身上时，他舔舔嘴唇；目光落到地板上时，他下巴便垂了下来。往顶好里说，新妇乌达尔太太也不过在巴黎。他望着系在褐衣神父细腰上的那根绳子，忽然色迷迷地一乐，把外袍一甩。
+
+「『且让我记着，处此艰难诸事，当持不易之心。』」他引了一句古训，随即大笑起来。
+
+只因他记起，那几年在英格兰，凡托钵僧或修士主持的婚配一概无效。这么算来，赢家正是他。再看这间长方的屋子——嵌在墙凹处、以木扉掩着的壁床，浅色的方木梁，穿蓝开司米呢长裙、粗胳膊的丫头把泛着泡沫的婚宴麦酒一碗碗舀给挨个儿上来的小厮；敞开的窗口，一个小顽童正向街上叫嚷的乞丐和女人们撒喜钱；盲眼的乐手，无神的眼睛顺着巴松的簧管望出去，在敞开的门前吹奏；两个俏皮丫头你夺我抢，争扯那双新娘袜——这一切在他眼里都透着亲热和欢腾。于是，当其中一个丫头抢夺袜子时重重撞在他身上，他便一把搂住，吻个不停，直到她挣扎脱身，去喝一大杯喜酒。
+
+「*Hodie mihi: mihi atque cras!*」——今日归我：我且明日也归我！他说。在他想来，拿劣币去偿付放印子钱的女人，正是一桩美事。
+
+### II / 二
+
+===Original===
+It was three days later, in the morning, that his captress said to the Magister Udal:
+“Husband, it is time that I gave thee the bridal gift.”
+The magister, happy with a bellyful of carp, bread and breakfast ale, muttered “Anan?” from above his copy of Lucretius. He sat in the window-seat of the great stone kitchen. Upon one long iron spit before the fire fourteen trussed capons turned in unison; the wooden shoes of the basting-maid clattered industriously; and from the chimney came the clank of the invisible smoke-vanes and the be-sooted chains. The magister, who loved above all things warmth, a full stomach, a comfortable woman and a good book, had all these things; he was well minded to stay in Paris town for fourteen days, when they were to slay a brown pig from the Ardennes, against whose death he had written an elegy in Sapphics.
+===Chinese===
+三日之后的一个早晨，那位擒获了他的女子对硕士乌达尔（Magister Udal）说道：
+“丈夫，该是我把新婚之礼赠给你的时候了。”
+硕士腹中盛满鲤鱼、面包与早麦酒，正自受用，从那部卢克莱修的书页上方咕哝了一声：“嗄？”他坐在大石厨房的窗座里。炉火之前，一根长长的铁烤叉上，十四只捆扎停当的肥阉鸡齐整地转动；浇汁的女仆木鞋嗒嗒，忙得起劲；烟囱深处传来看不见的风门板与熏得乌黑的铁链的铿锵之声。这位硕士平生所爱，莫过于温暖、饱腹、可意的女人和一本好书，此刻四者样样俱足；他很有意就在这巴黎城里住上十四天——到那时他们要宰一头阿登地方来的棕猪，他已预先为它的死写好了一首萨福体的挽歌。
+
+===Original===
+“For,” said his better half, standing before him with a great loaf clasped to her bosom, “if you turn a horse from the stable between full and half full, like as not he will return of fair will to the crib.”
+“Oh Venus and Hebe in one body,” the magister said, “I am minded to end here my scholarly days.”
+“I am minded that ye shall travel far erstwhile,” she answered.
+He laid down his book upon a clean chopping-board.
+“I know a good harbourage,” he said.
+===Chinese===
+“因为，”他的贤内助抱着一大条面包，立在他面前说道，“马若在半饱不饱之时牵出厩去，多半它会心甘情愿回到槽头来。”
+“哦，维纳斯与赫柏合于一身，”硕士说道，“我倒有意就在此地终了我的书斋岁月。”
+“我却有意叫你不久作一次远游，”她答道。
+他把书搁在一块干净的砧板上。
+“我知道一处好的避风港，”他说。
+
+===Original===
+She sat down beside him in the window and fingered the fur on his long gown, saying that, in this light, it showed ill-favouredly worm-eaten; and he answered that he never had wishes nor money for gowning himself, who cultivated the muses upon short commons. She turned rightway to the front the medal upon his chest, and folded her arms.
+“Whilst ye have no better house to harbour us,” she said, “this shall serve. Let us talk of the to-come.”
+He groaned a little.
+“Let us love today that’s here,” he said. “I will read thee a verse from Lucretius, and you shall tell me the history of that fourth capon”—he pointed to a browned carcase that, upon the spit, whirled its elbows a full third longer than any of the line.
+“That is the master roasting-piece,” she said, “so he browns there not too far, nor too close, for the envoy’s own eating.”
+===Chinese===
+她在窗边他身旁坐下，捻弄着他长袍上的毛皮，说这样的光线下看去，那毛皮已叫虫蛀得不成体统；他答道，他这等靠菲薄口粮供奉缪斯的人，从来既无心思亦无银钱讲究穿袍。她把他胸前的徽章拨回正面，随后抱起两臂。
+“趁你还没有更好的宅子收留我们，”她说，“这里便先将就着。咱们且谈谈往后吧。”
+他低低呻吟了一声。
+“让我们爱这眼前的今天吧，”他说，“我念一节卢克莱修给你听，你再讲讲那第四只阉鸡的身世”——他指着一只烤得焦黄的鸡，那鸡在烤叉上抡着两条“胳膊肘”，比一排里哪一只都足足长出三分之一。
+“那是烤件里的头一份，”她说，“挂得不远不近，火色恰好——那是预备使节大人亲口受用的。”
+
+===Original===
+He considered the chicken with his head to one side.
+“It is the place of a wife to be subject to her lord,” he said.
+“It is the place of a husband that he fendeth for ’s wife,” she answered him. She tapped her fingers determinedly upon her elbows.
+“So it is,” she continued. “Tomorrow you shall set out for London city to make road towards becoming Sir Chancellor.” Whilst he groaned she laid down for him her law. He was to go to England, he was to strive for great posts: if he gained, she would come share them; if he failed, he might at odd moments come back to her fireside. “Have done with groaning now,” she said, stilling his lamentations. “Keep them even for the next wench that you shall sue to—of me you have had all you asked.”
+===Chinese===
+他偏着头，端详那只鸡。
+“做妻子的本分，是顺服她的夫主，”他说。
+“做丈夫的本分，是养活他的妻室，”她回敬他。她把手指笃笃地敲在自己的胳膊肘上，主意已定。
+“正是如此，”她接着说。“明天你就动身去伦敦城，去铺设那条通往大法官尊位的进身之路。”他一路呻吟，她一路给他立下她的法度：他得去英格兰，得去钻营显要的职位；若得了手，她便来同享；若败了阵，他也不妨得闲时回到她的炉火边来。“如今且住了呻吟，”她说，止住他的哀叹，“留着它们，留给你下一个求婚的小娘子——我这里，你讨的都已讨全了。”
+
+===Original===
+He considered for five seconds, his elbow upon his crossed knees and his wrist supporting his lean brown face.
+“It is in the essence of it a good bargain,” he said. “You put against the chance of being, you a chancellor’s madam, mine of having for certain a capon in Paris town.”
+He tapped his long nose. “Nevertheless, for your stake you have cast down a very little: three nights of bed and board against the chaining me up.”
+“Husband,” she answered. “More than that you shall have.”
+He wriggled a little beneath his furs.
+===Chinese===
+他思量了五秒钟，胳膊肘架在盘起的膝头，手腕托着那张瘦削的褐色面孔。
+“这买卖就其实质而论是桩好买卖，”他说。“你押上‘做’的指望——做大法官夫人；我押上‘有’的实货——在巴黎城里稳稳有一只阉鸡。”
+他敲了敲自己那只长鼻子。“不过话说回来，为着这一注，你抛下的实在很少：三夜的床铺饭食，博的却是我这人被拴牢一辈子。”
+“丈夫，”她答道。“你将得到的还不止这个。”
+他在毛皮底下扭动了一下身子。
+
+===Original===
+“Husband is an ill name,” he commented. “It smarts.”
+“But it fills the belly.”
+“Aye,” he said. “Therefore I am minded to bide here and take with the sourness the sweet of it.”
+She laughed a little, and, with a great knife, cut a large manchet from the loaf between them.
+“Nay,” she said, “tomorrow my army with their spits and forks shall drive thee from the door.”
+===Chinese===
+“‘丈夫’是个扎人的名号，”他品评道。“叫人刺痛。”
+“可它填得饱肚皮。”
+“是啊，”他说。“所以我才有意守在此地，连酸带甜一并领受。”
+她微微一笑，拿一把大刀从两人之间的那条面包上切下厚厚一大块精白面包。
+“不，”她说，“明天我这支带着烤叉与肉叉的大军，就要把你逐出门去。”
+
+===Original===
+He grinned with his lips. She was fair and fat beneath her hood, but she was resolute. “I have it in me greatly to advance you,” she said.
+A boy brought her a trencher filled with chopped things, and a man in a blue jerkin came to her side bearing a middling pig, seared to a pale clear pinkness. The boy held the slit stomach carefully apart, and she lined it with slices of bread, dropping into the hollow chives, nutmegs, lumps of salt, the buds of bergamot, and marigold seeds with their acrid perfume, and balls of honied suet. She bound round it a fair linen cloth that she stitched with a great bone needle.
+“Oh ingenuous countenance,” the magister mused above the pig’s mild face. “Is it not even the spit of the Cleves envoy’s? And the Cleves envoy shall eat this adorable monster. Oh, cruel anthropophagist!”
+===Chinese===
+他咧着嘴唇笑了。兜帽底下的她白净而丰腴，可主意是拿定了的。“我浑身上下有大本事，能保举你高升，”她说。
+一个小厮给她端来一只盛满切碎之物的木盘；一个穿蓝短褂的汉子捧着一头中等大小的猪来到她身旁，猪身燎得泛出淡而清亮的粉色。小厮小心翼翼地掰开剖开的猪肚，她往里衬上面包片，又往空腔里撒下细香葱、肉豆蔻、一块块盐、佛手柑的花苞、带着辛烈香气的万寿菊籽，还有一团团蜜渍板油。她拿一块上好的麻布把它裹紧，用一根大骨针缝合起来。
+“哦，这张老实的脸，”硕士对着猪那温驯的面容沉吟，“这不活脱脱是克利夫斯（Cleves）使节的一副模子么？而克利夫斯使节还要把这条可爱的怪物吃下肚去。哦，残忍的食人者！”
+
+===Original===
+She resigned her burden to the spit and gave the loaf to the boy, wiped her fingers upon her apron, and said:
+“That pig shall help thee far upon thy road.”
+“Goes it into my wallet?” he asked joyfully.
+She answered: “Nay; into the Cleves envoy’s weam.”
+“You speak in hard riddles,” he uttered.
+“Nay,” she laughed, “a baby could unriddle it.” She looked at him for a moment to enjoy her triumph of mystery. “Husband mine, a pig thus stuffed is good eating for Cleves men. I have not kept a hostel for twelve years for envoys and secretaries without learning what each eats with pleasure. And long have I thought that if I wed a man it should be such a man as could thrive by learning of envoys’ secrets.”
+===Chinese===
+她把这件重负交托给烤叉，把面包交给小厮，在围裙上擦净手指，说道：
+“这口猪会送你上路，送得远远的。”
+“它可是要装进我的行囊？”他欢天喜地问。
+她答道：“不；是装进克利夫斯使节的肚腹。”
+“你打的是难猜的哑谜，”他说。
+“不，”她笑道，“娃娃也猜得破。”她端详了他片刻，好细细受用这份神秘莫测的得意。“我的丈夫，这样填法的猪，正是克利夫斯人的口福。我开了十二年客栈，接待使节与秘书之流，若还学不来各人爱吃什么，岂不白开。再者，我早就在盘算：我若嫁人，就该嫁一个能靠探听使节们的机密发迹的人。”
+
+===Original===
+He leaned towards her earnestly.
+“You know wherefore the man from Cleves is come?”
+“You are, even as I have heard it said, a spy of Thomas Cromwell?” she asked in return.
+He looked suddenly abashed, but she held to her question.
+“I pass for Privy Seal’s man,” he answered at last.
+===Chinese===
+他朝她凑近了些，一脸恳切。
+“你可知道克利夫斯来的人为的是什么？”
+“你呢，正像听人所讲，是托马斯·克伦威尔（Thomas Cromwell）的探子？”她反问。
+他忽然面露惭色，她却咬定她的问题不放。
+“外间把我当作御玺大人（Privy Seal）的人，”他终于答道。
+
+===Original===
+“But you have played him false,” she said. He grew pale, glanced over his shoulder, and put his finger on his lips.
+“I’ll wager it was for a woman,” she accused him. She wiped her lips with her apron and dropped her hands upon her lap.
+“Why, keep troth to Cromwell if you can,” she said.
+“I do think his sun sets,” he whispered.
+“Why, I am sorry for it,” she answered. “I have always loved him for a brewer’s son. My father was a brewer.”
+===Chinese===
+“可你已经对他不忠了，”她说。他脸色发白，回头望了一眼，把手指竖在唇上。
+“我敢打赌，是为了个女人，”她数落他。她拿围裙擦了擦嘴唇，两手落在膝头。
+“唉，你若守得住对克伦威尔的忠心，只管守去，”她说。
+“我确实觉得他的太阳正在西沉，”他低语。
+“唉，那我倒惋惜，”她答道。“我一向因为他是酿酒匠的儿子而喜欢他。我父亲也是酿酒的。”
+
+===Original===
+“Cromwell was begotten even by the devil,” Udal answered. “He made me write a comedy in the vulgar tongue.”
+“Be it as you will,” she answered. “You shall know on which side to bite your cake better than I.”
+He was still a little shaken at the thought of Privy Seal.
+“If you know wherefore cometh Cleves’ envoy, much it shall help me to share the knowledge,” he said at last, “for by that I may know whether Cromwell or we do rise or fall.”
+===Chinese===
+“克伦威尔简直是魔鬼亲手生的，”乌达尔回答。“他逼我用村言俗语写了一部喜剧。”
+“随你怎么说，”她答道。“你的蛋糕哪边该下口，你总比我明白。”
+一想到御玺大人，他仍有些心神不定。
+“克利夫斯的使节为何而来，你若知道，让我也分享这份见识，于我大有裨益，”他终于说道，“因为由此我便能断定，克伦威尔或是我们这班人，是起是落。”
+
+===Original===
+“If you have made a pact with a woman, have very great cares,” she answered dispassionately. “Doubtless you know how the dog wags its tail; but you are always a fool with a woman.”
+“This woman shall be Queen if Cromwell fall,” the magister said, “and I shall rise with her.”
+“But is no woman from Cleves’ Queen there now?” she asked.
+“Cicely,” he answered highly, “you know much of capons and beeves, but there are queens that are none and do not queen it, and queans that are no queens and queen it.”
+“And so ’twill be whilst men are men,” she retorted. “But neither my first nor my second had his doxies ruling within my house, do what they might beyond the door.”
+===Chinese===
+“你若同女人立了约，务须万分小心，”她不动声色地答道。“狗尾巴怎么摇，你无疑一清二楚；可你一碰上女人，就永远是个傻子。”
+“克伦威尔一旦倒了，这个女人便做王后，”硕士说，“我也将随她一同起来。”
+“可如今坐在那王后位上的，不正是克利夫斯家的女子么？”她问。
+“西塞莉（Cicely），”他高声答道，“阉鸡与肉牛你懂得许多，可是有的‘王后’算不得王后，也不曾行王后之事；有的娼妇并非王后，倒行起王后之事来。”
+“男人是男人一天，便一天如此，”她顶了回去。“不过我的头一个也好、第二个也好，任他们在门外面为所欲为，从不曾让他们的姘妇在我屋里做主。”
+
+===Original===
+He tried to impart to her some of the adoration he had for Katharine Howard—her learning, her faith, her tallness, her wit, and the deserved empiry that she had over King Henry VIII; but she only answered:
+“Why, kiss the wench all you will, but do not come to tell me how she smells!”—and to his new protests: “Aye, you may well be right and she may well be Queen—for I know you will sacrifice your ease for no wench that shall not help you somewhere forwards.”
+The magister held his hands above his head in shocked negation of this injustice—but there came from the street the thin wail of a trumpet; another joined it, and a third; the three sounds executed a triple convolution and died away one by one. Holding his thin hand out for silence and better hearing, he muttered:
+“Norfolk’s tucket! Then it is true that Norfolk comes to Paris.”
+===Chinese===
+他设法让自己那份对凯瑟琳·霍华德（Katharine Howard）的倾慕感染她几分——她的学问、她的虔信、她的颀长、她的才思，还有她对国王亨利八世（Henry VIII）那份受之无愧的统驭之权；可她只答了一句：
+“唉，那小娘子你只管去亲，可别跑来告诉我她闻着是什么香！”——面对他新的抗辩，她又说：“是啊，你或许不错，她或许真会做王后——因为我知道，哪个小娘子若不能在什么地方推你一把，你决计不肯为她牺牲安逸。”
+硕士把双手举过头顶，对这桩冤枉表示惊骇的否认——街上却传来号角细而哀的一声长鸣；另一支应和上来，又添了第三支；三个声音绕出一个三重的回环，逐一消散。他伸出瘦手示意肃静，好听得更真切，口中咕哝道：
+“诺福克公爵（Norfolk）的号调！这么说，诺福克来巴黎是真的了。”
+
+===Original===
+His wife slipped down from her seat.
+“Gave I you not the ostler’s gossip from Calais three days since?” she said, and went towards her roastings.
+“But wherefore comes the yellow dog to Paris?” Udal persisted.
+“That you may go seek,” she answered. “But believe always what an innkeeper says of who are on the road.”
+===Chinese===
+他妻子从座位上溜了下来。
+“三日之前，我岂没把加莱（Calais）马夫的闲话讲给你听？”她说着，朝她的烤件走去。
+“可那条黄狗来巴黎做什么？”乌达尔追问。
+“这该由你去查究了，”她答道。“不过，路上有谁在走动，客栈掌柜的话，你永远要信。”
+
+===Original===
+Udal too slipped down from the window-seat; he buttoned his gown down to his shins, pulled his hat over his ears and hurried through the galleried courtyard into the comfortless shadows of the street. There was no doubt that Norfolk was coming; round the tiny crack that, two houses away, served for all the space that the road had between the towering housefronts, two men in scarlet and yellow, with leopards and lions and fleurs-de-lis on their chests, walked between two in white, tabarded with the great lilies of France. They crushed round the corner, for there was scarce space for four men abreast; behind them squeezed men in purple with the Howard knot, bearing pikes, and men in mustard yellow with the eagle’s wing and ship badge of the Provost of Paris. In the broader space before the arch of Udal’s courtyard they stayed to wait for the horsemen to disentangle themselves from the alley; the Englishmen looked glumly at the tall housefronts; the French loosened the mouthplates of their helmets to breathe the air for a minute. Hostlers, packmen and pedlars began to fill the space behind Udal, and he heard his wife’s voice calling shrilly to a cook who had run across the yard.
+The crowd a little shielded him from the draught which came through the arch, and he waited with more contentment. Undoubtedly there was Norfolk upon a great yellow horse, so high that it made his bonnet almost touch the overhanging storey of the third house; behind him the white and gold litter of the provost, who, having three weeks before broken his leg at tennis-play, was still unable to sit in a saddle. The duke rode as if implacably rigid, his yellow, long face set, listening as if with a sour deafness to something that the provost from below called to him with a great, laughing voice.
+The provost’s litter, too, came up alongside the duke’s horse in the open space, then they all moved forward at the slow processional: three steps and a halt for the trumpets to blow a tucket; three more and another tucket; the great yellow horse stepping high and casting up his head, from which flew many flakes of white foam. With its slow, regularly interrupted gait, dominated by the impassive yellow face of Norfolk, the whole band had an air of performing a solemn dance, and Udal shivered for a long time, till amidst the train of mules bearing leathern sacks, cupboards, chests and commodes, he saw come riding a familiar figure in a scholar’s gown—the young pedagogue and companion of the Earl of Surrey. He was a fair, bearded youth with blue eyes, riding a restless colt that embroiled itself and plunged amongst the mules’ legs. The young man leaned forward in the saddle and craned to avoid a clothes chest.
+===Chinese===
+乌达尔也从窗座上溜了下来；他把袍扣一路系到小腿，把帽子拉下来盖住耳朵，匆匆穿过带回廊的院子，走进街上凄冷的暗影里。诺福克来了，这已无可置疑；两幢开外，高耸的房屋立面之间，那道细缝便是整条街仅有的空隙——两个穿红黄号衣的人走在两个白衣人中间：红黄号衣的胸前绣着豹、狮与百合花徽，白衣人则身罩缀有法兰西大百合的纹章罩衣。他们挤挤挨挨拐过墙角，因为四人并行已嫌局促；身后挤着穿紫衣的汉子，佩着霍华德家的绳结纹章，扛着长矛，还有芥末黄号衣的汉子，佩着巴黎警备总监的鹰翼与船形徽记。在乌达尔院子拱门前的稍开阔处，他们停下来，等候骑马的人从窄巷里脱身出来；英格兰人阴沉着脸打量高高的房屋立面；法兰西人松开头盔的护面，畅快地呼吸了一分钟。马夫、行商与小贩开始在乌达尔身后聚拢，他听见妻子尖声唤一个跑过院子的厨子。
+人群稍稍替他挡住了从拱门灌进来的风，他等得也自在了几分。毫无疑问，那正是诺福克，骑在一匹高大的黄马上，马身之高，几乎叫他头上的软帽碰到第三家房子悬挑出来的楼层；他身后是警备总监那乘白金二色的轿舆——总监三周前打网球戏摔断了腿，至今上不得马鞍。公爵骑在马上，僵直得不近人情，蜡黄的长脸绷紧着；警备总监在下头扯着洪亮的大嗓门、笑着向他喊话，他听着，仿佛带着一肚子酸楚的重听。
+警备总监的轿舆也在空地上赶上前来，与公爵的马并辔而行；随后全队以迟缓的行进仪节向前挪动：走三步便停一停，让号手吹一通号调；再三步，再一通号调；那匹大黄马高抬细步，昂首甩脑，喷出片片白沫。步伐迟缓而有节地时断时续，又统摄于诺福克那张不动声色的黄脸之下，全队人马透着一股庄重起舞的神气。乌达尔战栗了许久，直到在驮着皮囊、柜橱、箱笼与抽屉柜的骡队中间，他看见一个熟悉的身影纵马而来——一个穿学者长袍的年轻塾师，萨里伯爵（the Earl of Surrey）的伴读。那是个白净的蓄须青年，生一双蓝眼睛，骑着一匹不安分的驹子，那驹子夹在骡腿之间缠夹不清，又蹦又蹿。年轻人在鞍上俯下身，伸长脖子躲一口衣箱。
+
+===Original===
+The magister called to him:
+“Ho, Longstaffe!” and having caught his pleased eyes: “*Ecce quis sto in arce plenitatis. Veni atque bibe! Magister sum. Udal sum. Longstaffe ave.*”
+Longstaffe slipped from his horse, which he left to be rescued by whom it might from amongst the hard-angled cases.
+“Assuredly,” he said, “there is no love between that beast and me as there was betwixt his lord and Bucephalus,” and he followed Udal into the galleried courtyard, where their two gowned figures alone sought shelter from the March showers.
+===Chinese===
+硕士朝他喊道：
+“嗬，朗斯塔夫（Longstaffe）！”接住他那双欣然的眼睛之后，又道：“*Ecce quis sto in arce plenitatis. Veni atque bibe! Magister sum. Udal sum. Longstaffe ave.*”（看哪，我立于丰足之堡。来，且饮一杯！我是硕士，是乌达尔。朗斯塔夫，万福。）
+朗斯塔夫翻身下马，把那匹马撇下不管，听凭随便哪个人去从棱角坚硬的箱笼堆里把它解救出来。
+“千真万确，”他说，“那畜生与我之间可没什么情分，不像它主人同布西发拉斯（Bucephalus）那样。”他跟着乌达尔走进带回廊的院子——三月的阵雨里，唯有他们两个穿袍的身影在廊下避雨。
+
+===Original===
+“News from overseas there is none,” he said. “Privy Seal ruleth still about the King; the German astronomers have put forth a tract *De Quadratura Circuli*; the lost continent of Atlantis is a lost continent still—and my bones ache.”
+“But your mission?” Udal asked.
+The doctor, his hard blue eyes spinning with sardonic humour beneath his black beretta, said that his mission, even as Udal’s had been, was to gain some crowns by setting into the learned language letters that should pass between his ambassador and the King’s men of France. Udal grinned disconcertedly.
+“Be certified in your mind,” he said, “that I am not here a spy or informer of Privy Seal’s.”
+“Forbid it, God,” Doctor Longstaffe answered good-humouredly. None the less his jaw hardened beneath his fair beard and he answered, “I have as yet written no letters—*litteras nullas scripsi: argal nihil scio*.”
+===Chinese===
+“海外的消息，一丝也无，”他说。“御玺大人照旧在御前当权；德意志的天文学家刊出了一篇 *De Quadratura Circuli*（《化圆为方》）的论文；沉没了的亚特兰蒂斯大陆依旧是片沉没的大陆——还有，我的骨头酸痛。”
+“可你的使命呢？”乌达尔问。
+博士一双硬朗的蓝眼睛在黑色贝雷帽底下滴溜溜转着讥诮的眼波，说道：他的使命一如乌达尔先前的使命，不过是把他那位大使与法兰西国王的臣僚之间往来的函件译成学问的语言，好挣几枚克朗用度。乌达尔窘迫地咧嘴一笑。
+“你心里给我记定了，”他说，“我到此地来，可不是御玺大人的探子或告密人。”
+“上帝不容，”朗斯塔夫博士和颜悦色地答道。虽则如此，他白净的胡须底下腮帮一硬，又答了一句：“我一封信也不曾写过——*litteras nullas scripsi: argal nihil scio*（一函未书：故一无所知）。”
+
+===Original===
+“Why, ye shall drink a warmed draught and eat a drippinged soppet,” Udal said, “and you shall tell me what in England is said of this mission.”
+He led the fair doctor into the great kitchen, and felt a great stab of dislike when the young man set his arm round the hostess’s waist and kissed her on the red cheeks. The young man laughed:
+“Aye indeed; I am *mancipium paucae lectionis* set beside so learned a man as the magister.”
+The hostess received him with a bridling favour, rubbing her cheek pleasantly, whilst Udal was seeking to persuade himself that, since the woman was in law no wife of his, he had no need to fear. Nevertheless rage tore him when the doctor, leaning his back against the window-side, talked to the woman. She stood between them holding a pewter flagon of mulled hypocras upon a salver of burnished pewter.
+===Chinese===
+“那好，你要喝一盏温热的酒，吃一块浸透肉汁的小面包，”乌达尔说，“再告诉我，英格兰那边对这趟使命都说些什么。”
+他把这位白净的博士领进大厨房；那年轻人一把搂住女主人的腰，在她红润的脸颊上亲了一口，他顿觉一股厌恶狠狠扎进心头。年轻人笑道：
+“可不是；比起硕士这等博学的人物，我不过是 *mancipium paucae lectionis*（一个读书无多的奴仆）罢了。”
+女主人拿腔作态、恩宠有加地接待了他，一面快活地揉着自己的脸颊；乌达尔却在一旁竭力说服自己：这女人在法律上既非他的妻子，他便无须害怕。然而，当博士背靠窗沿、同那女人攀谈起来的时候，怒火仍把他撕扯着。她立在两人中间，端着一只锡壶，壶里盛着温热的希帕拉斯香料酒，底下垫一方擦得锃亮的锡盘。
+
+===Original===
+“Who I be,” he said, gazing complacently at her, “is a poor student of good letters; how I be here is as one of the amanuenses of the Duke of Norfolk. Origen, Eusebius telleth, had seven, given him by Ambrosius to do his behest. The duke hath but two, given him by the grace of God and of the King’s high mercy.”
+“I make no doubt,” she answered, “ye be as learned as the seven were.”
+“I be twice as hungry,” he laughed; “but with me it has always been ‘*Quid scribam non quemadmodum*,’ wherein I follow Seneca.”
+===Chinese===
+“我是什么人，”他扬扬得意地端详着她，说道，“是个研习佳文的穷书生；我怎么会在这里，是做了诺福克公爵的抄书手之一。优西比乌告诉我们，奥利金曾有七名抄书手，是安布罗西乌斯赠与他差遣的。公爵只有两名，是蒙上帝的恩典与国王隆盛的慈悲赐予的。”
+“这毫无疑问，”她答道，“你们俩同那七位一样有学问。”
+“我却比他们饿上一倍，”他笑道；“不过我向来奉行‘*Quid scribam non quemadmodum*’（只问写什么，不问怎么写），这一层我师法塞内加。”
+
+===Original===
+“Doctor,” the magister uttered, quivering, “you shall tell me why this mission—which is a very special embassy—at this time cometh to this town of Paris.”
+“Magister,” the doctor answered, wagging his beard upon his poor collar to signify that he desired to keep his neck where it was, “I know not.”
+“Injurious man,” Udal fulminated, “I be no spy.”
+The doctor surveyed his perturbation with cross-legged calmness.
+“An ye were,” he said—“and it is renowned that ye are—”ye could get no knowledge from where none is.
+===Chinese===
+“博士，”硕士颤巍巍地说道，“你要告诉我，这趟使命——这可是一席非常特命的使团——为何在这时候来到巴黎城。”
+“硕士，”博士答道，胡须在寒酸的领口上方摆了又摆，示意他极愿叫脖颈安守原位，“我不知道。”
+“好个无礼之徒，”乌达尔喝道，“我不是探子。”
+博士盘着腿，安安稳稳地端详他的慌乱。
+“就算你是，”他说——“况且你素有此名，尽人皆知——”没有消息的地方，你也掏不出消息来。
+
+===Original===
+“Why, tell me of a woman,” the hostess said. “Who is Kat Howard?”
+The doctor’s blue eyes shot a hard glance at her, and he let his head sink down.
+“I have copied to her eyes a sonnet or twain,” he said, “and they were writ by my master, Surrey, the Duke o’ Norfolk’s son.”
+“Then these rave upon her as doth the magister?” she asked.
+===Chinese===
+“那好，给我讲个女人的事，”女主人说。“凯特·霍华德（Kat Howard）是谁？”
+博士的蓝眼睛朝她射出冷硬的一瞥，随即垂下了头。
+“我替她那双眼睛誊写过一两首十四行诗，”他说，“诗是我主人写的——萨里，诺福克公爵的公子。”
+“这么说，那些诗也同硕士一样，为她如痴如狂？”她问。
+
+===Original===
+“Why, an ye be jealous of the magister here,” the doctor clipped his words precisely, “cast him away and take me who am a proper sweetheart.”
+“I be wed,” she answered pleasantly.
+“What matters that,” he said, “when husbands are not near?”
+===Chinese===
+“这个嘛，你若为眼前这位硕士吃醋，”博士一板一眼、咬字清晰地说，“把他撇了，换上我——我可是个像样的情人。”
+“我是嫁了人的，”她答得和和气气。
+“那有什么要紧，”他说，“丈夫又不在跟前？”
+
+===Original===
+The magister, torn between his unaccustomed gust of jealousy and the desire to hide his marriage from a disastrous discovery in England, clutched with straining fingers at his gown.
+“Tell wherefore cometh your mission,” he said.
+“We spoke of a fair woman,” the doctor answered. “Shame it were before Apollo and Priapus that men’s missions should come before kings’ mistresses.”
+“It is true, then, that she shall be queen?” Udal’s wife asked.
+===Chinese===
+硕士一半受着那阵不惯而起的醋意煎熬，一半又想瞒住这门婚事、免得日后在英格兰败露成祸，手指死死攥住了自己的长袍。
+“告诉我你们的使命为的什么，”他说。
+“我们方才讲的是一位美人，”博士答道。“人的使命倘若竟要排在国王们的情妇前头来讲，那在阿波罗与普里阿波斯跟前可是羞煞人也。”
+“那么，她将做王后，这是真的了？”乌达尔的妻子问。
+
+===Original===
+The fall of a great dish in the rear of the tall kitchen gave the scholar time to collect his suspicions—for he took it for an easy thing that this woman, if she were Udal’s leman, might be, she too, a spy in the service of Privy Seal.
+“Forbid it, God,” he said, “that ye take my words as other than allegorical. The lady Katharine may be spoken of as a king’s mistress since in truth she were a fit mistress for a king, being fair, devout, learned, courteous, tall and sweet-voiced. But that she hath been kind to the King, God forbid that I should say it.”
+“Aye,” Udal said, “but if she hath sent this mission?”
+Panic rose in the heart of the doctor; he beheld himself there, in what seemed a spy’s kitchen, asked disastrous questions by a man and woman and pinned into a window-seat. For there was no doubt that the rumour ran in England that this mission had been sent by the King because Katharine Howard so wished it sent. In that age of spies and treacheries no man’s head was safe on his shoulders—and here were Cromwell’s spies asking news of Cromwell’s chief enemy.
+===Chinese===
+高大的厨房后部哐啷一声跌落一只大碟子，给了这位学者收束疑心的工夫——他心中暗想：这女人若果真是乌达尔的情妇，多半也是御玺大人手下的一名探子，此事再容易想到不过。
+“上帝不容，”他说，“不容诸位从我的话里听出寓言之外的意思。凯瑟琳小姐尽可以称作国王的意中人，因为论实情，她配做一位国王的意中人——她姣好、虔诚、博学、知礼、颀长、嗓音甜美。至于她可曾对国王施过恩好，上帝不容我说这话。”
+“是啊，”乌达尔说，“可这趟使命若是她遣来的呢？”
+博士心头涌起一阵恐慌；他眼见自己身在这个形同探子窝的厨房里，被一男一女问着足以惹祸的问题，还钉死在窗座上。因为毫无疑义，英格兰正盛传：这趟使命出自国王的差遣，只因凯瑟琳·霍华德心愿如此。在那奸细与叛逆横行的年月，谁的头颅安在肩上都不敢保——而眼前正是克伦威尔的探子，在打听克伦威尔头号仇敌的消息。
+
+===Original===
+He stretched out a calm hand and spoke slowly:
+“Madam hostess,” he said, “if ye be jealous of the magister ye may well be jealous, for great beauty and worship hath this lady.” Yet she need be little jealous, for this lady was nowadays prized so high that she might marry any man in the land—and learned men were little prized. Any man in the land of England she might wed—saving only such as were wed, amongst whom was their lord the King, who was happily wed to the gracious lady whom my Lord Privy Seal did bring from Cleves to be their very virtuous Queen.
+Here, it seemed to him, he had cleared himself very handsomely of suspicion of ill will to Privy Seal or of wishing ill to Anne of Cleves.
+===Chinese===
+他安然伸出一只手，缓缓说道：
+“老板娘夫人，”他说，“你若为这位硕士吃醋，那醋也吃得有理，因为这位小姐容色倾城，尊荣隆重。”不过她大可不必怎么吃醋：如今这位小姐身价之高，国中哪个男子都配她下嫁——而有学问的男子却身价低微。英格兰国中的男子她尽可以嫁——只是已娶之人除外；已娶者之中，便有他们尊贵的主上国王，而国王已经欢欢喜喜地同那位仁慈的夫人完婚——那位夫人，便是御玺大人从克利夫斯迎来、立为他们至为贤德的王后的那一位。
+在他想来，经此一席话，他已把对御玺大人怀有恶意、咒诅克利夫斯的安妮（Anne of Cleves）的嫌疑，撇得干干净净、体体面面。
+
+===Original===
+“For the rest,” he said, sighing with relief to be away from dangerous grounds, “your magister is safe from the toils of marriage with the Lady Katharine.” Still it might be held that jealousy is aroused by the loving and not by the returning of that love; for it was very certain that the magister much had loved this lady. Many did hold it a treachery in him, till now, to the Privy Seal whom he served. But now he might love her duteously, since our lord the King had commanded the Lady Katharine to join hands with Privy Seal, and Privy Seal to cement a friendly edifice in his heart towards the lady. Thus it was no treason to Privy Seal in him to love her. But to her it was a treason great and not to be comprehended.
+He ogled Udal’s wife in the gallant manner and prayed her to prepare a bed for him in that hostelry. He had been minded to lodge with a Frenchman named Clement; but having seen her…
+“Learned sir,” she answered, “a good bed I have for you.” But if he sought to go beyond her lips she had a bodyguard of spitmen that the magister’s self had seen.
+The doctor kissed her agreeably and, with a great sigh of relief, hurried from the door.
+“May Bacchus who maketh mad, and the Furies that pursued Orestes, defile the day when I cross this step again,” he muttered as he swung under the arch and ran to follow the mule train.
+For the magister, by playing with his reputation of being Cromwell’s spy, had so effectually caused terror of himself to pervade those who supported the old faith that he had much ado at times to find company even amongst the lovers of good letters.
+===Chinese===
+“至于其余，”他说，庆幸脱离了危险的地面，暗暗舒了一口气，“你们这位硕士要陷进同凯瑟琳小姐结姻的罗网，是断然不至于的。”话虽如此，也可以说：醋意生于爱，而非生于被爱；因为确凿无疑，这位硕士深爱过这位小姐。直到如今，许多人还认定这是他对他所侍奉的御玺大人的叛逆。可如今他尽可以名正言顺地爱她了：既然我们尊贵的主上国王已吩咐凯瑟琳小姐同御玺大人携手，也吩咐御玺大人在心中为这位小姐筑起一座友谊的殿堂。这样，他爱她，于御玺大人便算不得叛逆。而于她，那却是一桩大得叫人无从索解的叛逆。
+他殷勤多情地朝乌达尔的妻子丢了个眼风，求她在这家客栈里替他备一张床铺。他本有意寄宿在一个名叫克莱芒（Clement）的法国人家里；可是既已见着她……
+“博学的先生，”她答道，“上好的床铺我这里有一张，伺候您。”可他若想越过了嘴唇还不肯干休，她手底下有一队执烤叉的壮汉护卫——硕士亲眼见识过的。
+博士称心遂意地亲了她一下，长长舒了一口如释重负的气，匆匆夺门而去。
+“愿叫人癫狂的巴克斯，与追逐俄瑞斯忒斯的复仇女神，一同污毁我重跨这道门槛的日子，”他一面咕哝，一面闪身钻过拱门，跑去追赶骡队。
+原来这位硕士素来把“克伦威尔探子”的名声当把戏耍弄，竟叫拥护旧信仰的人们对他怕入骨髓，以至于他不时想寻个人做伴都大费周章，纵使是在爱好佳文妙字的人们中间。
+
+### III / 三
+
+===Original===
+In the kitchen the spits had ceased turning, the dishes had been borne upstairs to the envoy from Cleves, the scullions were wiping knives, the maids were rubbing pieces of bread in the dripping pans and licking their fingers after the succulent morsels. The magister stood, a long crimson blot in the window-way; the hostess was setting flagons carefully into the great armoury.
+
+“Madam wife,” the magister said to her at last, when she came near, “ye see how weighty it is that I bide here.”
+
+“Husband,” she said, “I see how weighty it is that ye hasten to London.”
+
+His rage broke—he whirled his arms above his head.
+
+“Naughty woman!” he screamed harshly. “Shalt be beaten.” He strode across to the basting range and gripped a great ladle, his brown eyes glinting, and stood caressing his thin chin passionately.
+===Chinese===
+厨房里，烤叉已经停了转动，菜肴已给捧上楼去，供奉克莱夫斯（Cleves）的使节了；帮厨的正擦着刀子，女仆们拿面包片在油盘里揩拭，咽下那些肥美的碎屑之后，还吮着手指头。学士先生（magister）立在窗口，像一道长长的猩红渍痕；女店主正小心翼翼地把大酒壶一只只收进大壁柜。
+
+“夫人娘子，”学士先生等她走近了，终于开口，“你可瞧见了，我留在这儿是何等要紧。”
+
+“夫君，”她说，“我也瞧见了，你火速赶去伦敦是何等要紧。”
+
+他勃然大怒——双臂抡起，在头顶乱晃。
+
+“刁妇！”他声气粗厉地尖叫。“该打！”他大步跨到浇汁的灶台边，攥住一柄大长勺，棕色的眼睛闪闪发亮，站在那儿发狂似的摩挲着自己尖瘦的下巴。
+===Original===
+She folded her arms complacently.
+
+“Husband,” she said, “it is well that wives be beaten when they have merited it. But, till I have, I have seven cooks and five knaves to bear my part.”
+
+Udal’s hand fell suddenly and dispiritedly to his side. What indeed could he do? He could not beat this woman unless she would be beaten—and she stood there, square, buxom, solid and composed. He had indeed that sense that all scholars must have in presence of assured wives, that she was the better man. Moreover, the rage that had filled him in presence of Doctor Longstaffe had cooled down to nothing in Longstaffe’s absence.
+
+He folded his arms and tried impatiently to think where, in this pickle, his feet had landed him. His wife turned once more to place flagons in the armoury.
+
+“Woman,” he said at last, in a tone half of majesty, half of appeal, “see ye not how weighty it is that I bide here?”
+===Chinese===
+她双臂一抱，安然自得。
+
+“夫君，”她说，“妻子有了当打的错处，打一顿原是应当。可我还未曾有过呢——我手底下有七个厨子、五个伙计，替我撑腰。”
+
+乌达尔（Udal）的手陡然垂落身侧，颓丧已极。说真的，他又能怎样？除非这女人自己甘愿挨打，他是没法打她的——而她站在那儿，端端正正，丰腴壮实，四平八稳，气定神闲。他心头确实涌起了但凡读书人立在笃定自若的妻子面前都免不了的那种感觉：她才是两人里更棒的汉子。何况，方才在朗斯塔夫博士（Doctor Longstaffe）面前烧起的那腔怒火，如今朗斯塔夫一走，早已凉得干干净净。
+
+他抱起双臂，焦躁地寻思，这一遭自己这双脚究竟把他带进了怎样一坛酸汤般的困境。妻子又转过身去，把酒壶摆进壁柜。
+
+“女人，”他终于开口，声气一半威严，一半哀告，“你竟看不出，我留在此地是何等要紧么？”
+===Original===
+“Husband,” she answered with her tranquil nonchalance, “see ye not how weighty it is that ye waste here no more days?”
+
+“But very well you know,” and he stretched out to her a thin hand, “that here be two embassies of mystery: you have had, these three days, the Cleves envoy in the house. You have seen that the Duke of Norfolk comes here as ambassador.”
+
+She took a stool and sat near his feet to listen to him.
+
+“Now,” he began again, “if I be in truth a spy for Thomas Cromwell, Lord Privy Seal, where can I spy better for him than here? For the Cleves people are befriended with Privy Seal; then why come they to France, where bide only Privy Seal’s enemies? Now Norfolk is the chiefest enemy of Privy Seal; then wherefore cometh Norfolk to this land, where abide only these foes of Privy Seal?”
+
+She set her elbows on her knees and her knuckles below her chin, and gazed up at him like a child.
+===Chinese===
+“夫君，”她答道，还是那副云淡风轻的淡漠神气，“你竟看不出，你在这儿再耽搁一天都是虚掷么？”
+
+“可你心里再明白不过，”他向她伸出一只瘦手，“这宅子里眼下有两桩神秘的使团之事：这三天，克莱夫斯的使节就住在你家。你也亲眼看见了，诺福克公爵（Duke of Norfolk）以大使的身份来到此地。”
+
+她搬了张凳子，坐在他脚边，听他说话。
+
+“如今，”他重新开口，“假若我真个是托马斯·克伦威尔（Thomas Cromwell）——即御玺大人（Privy Seal）——的密探，天底下还有哪一处比这里更宜于替他刺探？克莱夫斯人原与御玺大人交好，那他们为何来到法兰西——这地方住着的净是御玺大人的仇家？诺福克又是御玺大人头号的对头，那他为何来到这片国土——这地方住着的又全是御玺大人的仇敌？”
+
+她两肘支在膝上，指节抵着下巴，孩子似的仰起脸望着他。
+===Original===
+“Tell me, husband,” she said; “be ye a true spy for Thomas Cromwell?”
+
+He glanced round him with terror—but no man stood nearer than the meat boards across the kitchen, so far out of earshot that they could not hear feet upon the bricks.
+
+“Nay, ye may tell me the very truth of the very truth,” she said. “These be false days—but my kitchen gear is thine, and nothing doth so bind folks together.”
+
+“But other listeners—” he said.
+
+“Hosts and hostesses are listeners,” she answered. “ ’Tis their trade. And their trade it is, too, to fend from them all other listeners. Here you may speak. Tell me then, if I may serve you, very truly whether ye be a true spy for Thomas Cromwell or against him.”
+===Chinese===
+“告诉我，夫君，”她说，“你果真是托马斯·克伦威尔的密探么？”
+
+他惶恐地环顾四周——可顶近的人也在厨房对面的肉案那头，隔着那么远，他们连砖地上踩出的脚步声都听不见。
+
+“不妨，你就是把真话里头的真话说给我听也不妨，”她说。“这年月虚假——可我的厨房家什便是你的家什，天底下再没有比这更能把人拴在一处的了。”
+
+“可还有旁的耳朵——”他说。
+
+“开店的男人女人天生是耳朵，”她答道。“这是他们的营生。可他们的营生也一样，是替客人挡开其余所有的耳朵。在这儿你只管说话。那么告诉我吧——若我能为你效力——你实心实意地说：你究竟是托马斯·克伦威尔的忠实密探呢，还是与他为敌？”
+===Original===
+Her round face, beneath the great white hood, had a childish earnestness.
+
+“Why, you are a fair doxy,” he said. He hung his head for some more minutes, then he spoke again.
+
+“It is a folly to speak of me as Privy Seal’s spy, though I have so spoken of myself. For why? It gaineth me worship, maketh men to fear me and women to be dazzled by my power. But in truth, I have little power.”
+
+“That is the very truth?” she asked.
+
+He nodded nonchalantly and waited again to find very clear words for her understanding.
+===Chinese===
+大白头巾底下，她那张圆脸上是一派孩童似的恳切。
+
+“哎呀，你还真是个标致的小荡妇。”他说。他又垂着头琢磨了几分钟，然后再度开口。
+
+“把我说成御玺大人的密探，实在是桩蠢事，虽说这话原是我自己夸下的口。为何要说？为的是挣些威风体面，叫男人们怕我，叫女人们为我的权势目眩神迷。可说到底，我没有多大权势。”
+
+“这可是顶真顶真的实话？”她问。
+
+他满不在乎地点点头，又停下来，细细斟酌字句，好叫她听得明白。
+===Original===
+“But, though it be true that I am no spy of Cromwell’s, true it is also that I am a very poor man who craves very much for money. For I love good books that cost much gold; comely women that cost far more; succulent meats, sweet wines, high piled fires and warm furs.”
+
+He smacked his lips thinking of these same things.
+
+“I am, in short, no stoic,” he said, “the stoics being ancient curmudgeons that were low-stomached.” Now, he continued, the Old Faith he loved well, but not over well; the Protestants he called busy knaves, but the New Learning he loved beyond life. Cromwell thwacked the Old Faith; he loved him not for that. Cromwell upheld in a sort the Protestants; he little loved him for that. “But the New Learning he loveth, and, oh fair sharer of my dreams o’ nights, Cromwell holdeth the strings of the moneybags.”
+
+She scratched her cheek meditatively, and then unfolded her arms.
+
+“How then ha’ ye come by his broad pieces?”
+===Chinese===
+“可我虽确凿不是克伦威尔的密探，却也确凿是个穷透了的人，穷得贪财如命。我爱好书，那要花大把金子；爱标致的女人，那花的更有多；爱肥美的肉食、甘甜的酒、堆得高高的炉火、暖烘烘的皮裘。”
+
+想着这些，他咂了咂嘴。
+
+“总而言之，我不是斯多葛派，”他说，“斯多葛派是些古时的乖戾老头，天生志气低沉。”接着他说下去：旧信仰他爱，却爱得不算太深；新教徒他叫作多事的恶棍；而新学，他爱之逾于性命。克伦威尔痛击旧信仰，为此他不爱他；克伦威尔多少撑着新教徒的腰，为此他更不爱他。“可新学他倒是爱的；而我夜半同梦的佳偶啊，钱袋的绳头正攥在克伦威尔的手里。”
+
+她若有所思地挠了挠腮帮，然后把交叉的双臂放了下来。
+
+“那你是怎么弄到他的大金币的？”
+===Original===
+“It is three years since,” he answered, “that Privy Seal sent for me. I had been cast out of my mastership at Eton College, for they said—foul liars said—that I had stolen the silver saltcellars.” He had been teaching, for his sins, in the house of the Lord Edmund Howard, where he had had his best pupil, but no more salary than what his belly could hold of poor mutton. “So Privy Seal did send for me—”
+
+“Kat Howard was thy best pupil?” his wife asked meditatively.
+
+“By the shrine of Saint Eloi—” he commenced to swear.
+
+“Nay, lie not,” she cut him short. “You love Kat Howard and six other wenches. I know it well. What said Privy Seal?”
+
+He meditated again to protest that he loved not Katharine, but her quiet stolidity set him to change his mind.
+===Chinese===
+“是三年前，”他答道，“御玺大人差人来召我。我那时已被革去伊顿公学（Eton College）的学长之职，逐出门去，因为他们说——一帮恶毒的谎话精说——我偷了银盐罐。”为了赎罪，他只好在埃德蒙·霍华德勋爵（Lord Edmund Howard）的府上教书；在那里他教出了自己最得意的门生，薪俸却不过是劣等羊肉，填得饱肚皮而已。“所以御玺大人便差人来召我——”
+
+“凯特·霍华德（Kat Howard）就是你顶得意的门生？”他的妻子若有所思地问。
+
+“凭圣埃卢瓦（Saint Eloi）的圣龛——”他刚要赌咒。
+
+“得了，别扯谎，”她截住他。“你爱凯特·霍华德，还爱着另外六个小娘子。我再清楚不过。御玺大人说了什么？”
+
+他又想辩白自己并不爱凯瑟琳，可她那副沉静憨直的神气叫他改了主意。
+===Original===
+“It was that the Lady Mary of England needed a preceptor, an amanuensis, an aid for her studies in the learned language.” For the King’s Highness’ daughter had a great learning and was agate of writing a commentary of Plautus his plays. But the Lady Mary hated also virulently—and with what cause all men know—the King her father. And for years long, since the death of the Queen her mother—whom God preserve in Paradise!—for years long the Lady Mary had maintained a treasonable correspondence with the King’s enemies, with the Emperor, with the Bishop of Rome—
+
+“Our Holy Father the Pope,” his wife said, and crossed herself.
+
+“And with this King here of France,” Udal continued, whilst he too crossed himself with graceful waves of his brown hand. He continued to report that the way in which the Lady Mary sent her letters abroad had never been found; that Cromwell had appointed three tutors in succession to be aid to the Lady Mary in her studies. Each of these three she had broken and cast out from her doors, she being by far the more learned, so that, though Privy Seal in his might had seven thousand spies throughout the realm of England, he had among them no man learned enough to take this place and to spy out the things that he would learn.
+
+“Therefore Privy Seal did send for thee, who art accounted the most learned doctor in Christendom.” His wife’s eyes glowed and her face became ruddy with pride in her husband’s fame.
+
+The magister waved his hand pleasantly.
+===Chinese===
+“说的是英格兰的玛丽郡主（Lady Mary）需要一位业师、一名代笔人，好辅助她研习学问文字。”因为国王陛下这位千金学识渊博，正着手为普劳图斯（Plautus）的剧作撰写评注。可玛丽郡主还刻毒地憎恨着她的父王——个中缘由天下无人不知。而多年以来——自她母后薨逝以来——愿上帝保佑她在天国享福！——多年以来，玛丽郡主一直与国王的敌人们、与皇帝、与罗马主教保持着大逆不道的书信往来——
+
+“我们至圣的圣父教皇，”他的妻子说，在胸前画了个十字。
+
+“还有此地法兰西的这位国王，”乌达尔接着说，一边也挥动着棕色的手，姿态优雅地画了个十字。他接着禀道：玛丽郡主往海外递信的门路始终无人查得出来；克伦威尔曾接连委派三位业师，辅佐玛丽郡主读书。这三位一概被她挫得落花流水，逐出门墙，因为论学问她远在他们之上；于是，御玺大人虽然威势熏天，在全英格兰遍布七千密探，其中却找不出一个学问够用的人来补这个缺，替他把想探听的东西探出来。
+
+“所以御玺大人才差人去请你——你是公认的基督世界顶有学问的博士。”妻子的双眼放光，因丈夫的名望而满面红光，好不骄傲。
+
+学士先生怡然挥了挥手。
+===Original===
+“Therefore he did send for me.” Privy Seal had promised him seven hundred pounds, farms with sixty pounds by the year, or the headship of New College if the magister could discover how the Lady Mary wrote her letters abroad.
+
+“So I have stayed three years with the Lady Mary,” Udal said. “But before God,” he asseverated, “though I have known these twenty-nine months that she sent away her letters in the crusts of pudding pies, never hath cur Crummock had word of it.”
+
+“A fool he, to set thee to spy upon a petticoat,” she answered pleasantly.
+
+“Woman,” he answered hotly, “crowns I have made by making reports to Privy Seal. I have set his men to watch doors and windows where none came in or entered; I have reported treasons of men whose heads had already fallen by the axe; I have told him of words uttered by maids of honour whom he knew full well already miscalled him. Sometimes I have had a crown or two from him, sometimes more; but no good man hath been hurt by my spying.”
+
+“Husband,” she uttered, with her face set expressionlessly, “knew ye that the Frenchman’s cook that made the pudding pies had been taken and cast into the Tower gaol?”
+===Chinese===
+“所以他就差人请了我。”御玺大人许诺过：只要学士先生能查明玛丽郡主如何往海外递信，便给他七百磅，或年入六十磅的田庄，或新学院（New College）的院长之职。
+
+“于是我在玛丽郡主身边待了三年，”乌达尔说。“可是对天盟誓，”他再三申言，“虽然这二十九个月来我早知道她把书信藏在布丁派的酥皮里递出去，恶狗克拉姆克（Crummock）却始终未得着半点风声。”
+
+“派你去盯一条裙钗，他可真是个蠢材，”她愉快地答道。
+
+“女人，”他火辣辣地答道，“我给御玺大人递情报，挣过克朗。我派他手下的人去守那些无人进出的门窗；我告发过谋逆之人，他们的脑袋却早已落了斧头；我向他禀报女侍官们的言语，那些话骂的是谁，他心里早一清二楚。有时我得他一两枚克朗，有时更多些；可我的刺探不曾伤过一个好人。”
+
+“夫君，”她开口道，脸上摆出毫无表情的神色，“你可知道，做那些布丁派的那个法国厨子，已经给拿住，投进伦敦塔的监牢了？”
+===Original===
+Udal’s arms flew above his head; his eyes started from their sockets; his tongue came forth from his pale mouth to lick his dry lips, and his legs failed him so that he sat himself down, wavering from side to side in the window-seat.
+
+“Then the commentary of Plautus shall never be written,” he wailed. He wrung his hands. “Whom have they taken else?” he said. “How knew ye these things when I nothing knew? What make of house is this where such things be known?”
+
+“Husband,” she answered, “this house is even an inn. Where many travellers pass through, many secrets are known. I know of this cook’s fate since the fate of cooks is much spoken of in kitchens, and this was the cook of a Frenchman, and this is France.”
+
+“Save us, oh pitiful saints!” the magister whispered. “Who else is taken? What more do ye know? Many others have aided. I too. And there be friends I love.”
+
+“Husband,” she answered, “I know no more than this: three days ago the cook stood where now you stand—”
+===Chinese===
+乌达尔的双臂猛地举过头顶；眼珠几乎瞪出眼眶；苍白的嘴里吐出舌头，舔了舔干裂的嘴唇；双腿一软，瘫坐进窗座，身子左右摇晃。
+
+“这么说，普劳图斯的评注永远写不成了，”他哀号着，绞着双手。“他们还拿了谁？”他说。“我什么都不曾知晓，你倒是怎么知道的？这算什么人家，这样的事体竟会知道？”
+
+“夫君，”她答道，“这宅子不过是一家客栈。旅人川流不息的地方，秘密自然也多。这个厨子的下落我知道，因为厨子的下场向来是厨房里顶热门的话头；何况他是法国人的厨子，而这里又是法兰西。”
+
+“救救我们吧，慈悲的圣徒们啊！”学士先生低声祷道。“还有谁被抓了？你可还知道些什么？帮过忙的还有好些人。我也算一个。我还有心爱的朋友。”
+
+“夫君，”她答道，“我知道的只有这么一件：三天前，那个厨子就站在你此刻站的地方——”
+===Original===
+He clasped his hair so that his cap fell to the ground.
+
+“Here!” he said. “But he was in the Tower!”
+
+“He was in the Tower, but stood here free,” she answered. Udal groaned.
+
+“Then he hath blabbed. We are lost.”
+
+She answered:
+===Chinese===
+他双手抱住头发，帽子扑落在地。
+
+“在这儿！”他说。“可他不是在伦敦塔么！”
+
+“他是在伦敦塔，可又自由自在地站到了这儿，”她答道。乌达尔呻吟一声。
+
+“那他一定把什么都招了。我们全完了。”
+
+她答道：
+===Original===
+“That may be the truth. But I think it is not. For so the matter is that the cook told me.” He was taken and set in the Tower by the men of Privy Seal. Yet within ten hours came the men of the King; these took him aboard a cogger, the cogger took them to Calais, and at the gate of Calais town the King’s men kicked him into the country of France, he having sworn on oath never more to tread on English soil.
+
+Udal groaned.
+
+“Aye! But what others were taken? What others shall be?”
+
+She shook her head.
+
+The report ran: a boy called Poins, a lady called Elliott, and a lady called Howard. Yet all three drank the free air before that day at nightfall.
+===Chinese===
+“那也许是实话。可我看不是。事情的根由，是那厨子亲口告诉我的。”他被御玺大人的人拿住，投进了伦敦塔。可不出十个钟头，国王的人便到了；他们把他弄上一艘柯克船（cogger），柯克船载着他们到了加来（Calais）；在加来城的城门口，国王的人把他一脚踢进了法兰西的地界——他早已指天誓日，此生再不踏上英格兰的土。
+
+乌达尔呻吟一声。
+
+“唉！可还有别人被抓么？还有谁会被抓？”
+
+她摇了摇头。
+
+外间的传说是：一个名叫普瓦因斯（Poins）的小子，一位姓埃利奥特（Elliott）的小姐，还有一位姓霍华德的小姐。可这三个人在那天天黑之前，就已经都呼吸上自由的空气了。
+===Original===
+Udal, huddled against the wall, took these blows of fate with a quiver for each. In the back of the kitchen the servers, come down from the meal of the Cleves envoy, made a great clatter with their dishes of pewter and alloy. The hostess, working with her comfortable sway of the hips, drove them gently through the door to let a silence fall; but gradually Udal’s jaw closed, his eyes grew smaller, he started suddenly and the muscles of his knees regained their tension. The hostess, swishing her many petticoats beneath her, sat down again on the stool.
+
+“*Insipiens et infacetus quin sum!*” the magister mused. “Fool that I am! Wherefore see I no clue?” He hung his head; frowned; then started anew with his hand on his side.
+
+“Wherefore shall I not read pure joy in this?” he said, “save that Austin waileth: ‘*Inter delicias semper aliquid saevi nos strangulat*.’ I would be joyful—but that I fear.” Norfolk had come upon an embassy here; then assuredly Cromwell’s power waned, or never had this foe of his been sent in this office of honour. The cook was cast in the Tower, but set free by the King’s men; young Poins was cast too, but set free—the Lady Elliott—and the Lady Howard. What then? What then?
+
+“Husband,” she said, “have you naught forgotten?”
+
+Udal, musing with his hand upon his chin, shook his head negligently.
+===Chinese===
+乌达尔靠着墙缩作一团，一一受了这些命运的打击，每一记都叫他打个寒颤。厨房深处，刚侍候完克莱夫斯使节用膳、下楼来的仆役们，把白镴和杂铜的杯盘弄得叮当乱响。女店主扭着舒舒服服的腰胯，好声好气地把他们撵出门去，好教屋里静下来；乌达尔的下颌渐渐合拢，眼睛渐渐眯小，忽然一惊，膝头的筋肉重新绷紧了。女店主提着层层衬裙窸窣作响，重又坐上凳子。
+
+“*Insipiens et infacetus quin sum*（蠢而鄙陋者，舍我其谁）！”学士先生暗自思忖。“我好糊涂！怎么竟寻不出线索？”他垂下头；皱起眉；随即手按着腰肋，又猛然一震。
+
+“这里头我为何读不出十足的欢喜？”他说，“只因奥古斯丁（Austin）哀叹道：‘*Inter delicias semper aliquid saevi nos strangulat*’（纵在欢愉之中，亦有毒手扼住我们）。我本要欢喜——只因我害怕。”诺福克奉使到此；那么克伦威尔的权势必然衰微，否则绝不会派他这个仇家来充任这份荣耀的差使。厨子被投进伦敦塔，却被国王的人放了出来；小普瓦因斯也被抓了，却也放了出来——埃利奥特小姐——还有霍华德小姐。这说明什么？这说明什么？
+
+“夫君，”她说，“你可不曾忘了什么？”
+
+乌达尔手托着下巴寻思，心不在焉地摇了摇头。
+===Original===
+“I keep more track of the King’s leman than thou, then,” she said. “What was it Longstaffe said of her?”
+
+“Nay,” Udal answered, “so turned my bowels were with jealousy that little I noted.”
+
+“Why, you are a fine spy,” she said. And she repeated to him that Longstaffe had reported the King’s commanding Katharine and Privy Seal to join hands and be friends. Udal shook his head gloomily.
+
+“I would not have my best pupil friends with Cromwell,” he said.
+
+“Oh, magister,” she retorted, with a first touch of scorn in her voice; “have you, who have had so much truck with women, yet to learn that you may command a woman to be friends with a man, yet no power on earth shall make her love him. Nevertheless, well might Cromwell seek to win her love, and thence these pardons.”
+===Chinese===
+“这么着，国王那位情人的行踪，我可比你摸得清楚，”她说。“朗斯塔夫说她什么来着？”
+
+“没有，”乌达尔答道，“那时我妒火烧得肚肠都拧了绳，什么也没留意。”
+
+“嘿，你可真是个了不起的密探，”她说。她又向他复述了一遍：朗斯塔夫禀报过，国王命凯瑟琳与御玺大人捐弃前嫌、携手修好。乌达尔阴郁地摇头。
+
+“我可不愿我最得意的门生同克伦威尔做朋友，”他说。
+
+“哎哟，我的学士先生，”她回敬道，话音里头一回带上了讥诮，“你同女人打过那么多交道，竟还不明白么：你可以命令一个女人同一个男人言和，可普天之下没有任何力量能叫她爱他。不过，克伦威尔倒是大可以设法赢取她的芳心——那些赦免便是打这儿来的。”
+===Original===
+Udal started forward upon his tiptoes.
+
+“I must to London!” he cried. She smiled at him as at a child.
+
+“You are come to be of my advice,” she said.
+
+Udal gazed at her with a wondering patronage.
+
+“Why, what a wench it is,” he said, and he crooked his arm around her ample waist. His face shone with pleasure. “Angel!” he uttered; “for Angelos is the Greek for messenger, and signifieth more especially one that bringeth good tidings.” Out of all this holus bolus of envoys, ambassadors, cooks and prisoners one thing appeared plain to view: that, for the first time, *a solis ortus cardine*, Cromwell had loosened his grip of some that he held. “And if Crummock looseneth grip, Crummock’s power in the land waneth.”
+===Chinese===
+乌达尔踮起脚尖，猛地向前一挺。
+
+“我必须上伦敦！”他喊道。她像看孩子似的朝他微笑。
+
+“如今你倒来听我的主意了，”她说。
+
+乌达尔又惊又佩地望着她，透着几分恩主式的宽容。
+
+“哎呀，好一个了不得的娘儿，”他说着，弯起胳膊搂住她丰盈的腰身。他满脸焕发着喜气。“安琪儿（Angel）！”他唤道；“因为Angelos在希腊文里便是信使，特指那报来喜讯的人。”这一大锅大杂烩——使节、大使、厨子、囚犯——里头，有一件事昭然可见：破天荒头一遭——*a solis ortus cardine*（自日出之方以来）——克伦威尔松开了攥在手心里的几个人。“克拉姆克既松了手，克拉姆克在国内的权势便衰了。”
+===Original===
+She looked up at him with a coy pleasure.
+
+“Hatest Cromwell then full fell-ly?” she asked.
+
+He put his hands upon her shoulders and solemnly regarded her.
+
+“Woman,” he said; “this man rideth England with seven thousand spies; these three years I have lived in terror of my life. I have had no bliss that fear hath not entered into—in very truth *inter delicias semper aliquid saevi nos strangulavit*.” His lugubrious tones grew higher with hatred; he raised one hand above his head and one gripped tight her fat shoulder. “Terror hath bestridden our realm of England; no man dares to whisper his hate even to the rushes. Me! Me! Me!” he reached a pitch of high-voiced fury. “Me! *Virum doctissimum!* Me, the first learned man in Britain, he did force to write a play in the vulgar tongue. Me, a master of Latin, to write in English! I had pardoned him my terror. I had pardoned him the heads of the good men he hath struck off. For that princes should inspire terror is just, and that the great ones of the earth should prey one upon the other is a thing all history giveth precedent for since the days when Sylla hunted to death Marius that sat amidst the ruins of Carthage. But that the learned should be put to shame! that good letters should be cast into the mire! History showeth no ensample of a man so vile since the Emperor Alexander removed his shadow from before the tub of Diogenes.”
+===Chinese===
+她娇羞含喜地仰头望他。
+
+“这么说，你把克伦威尔恨得凶透了？”她问。
+
+他两手按上她的肩头，一本正经地端详着她。
+
+“女人，”他说；“这个人骑着马巡行英格兰，身后跟着七千密探；这三年，我一直在性命的恐惧里过活。我不曾享过一丝福分，是恐惧不曾钻进去的——*inter delicias semper aliquid saevi nos strangulavit*（纵在欢愉之中，亦有毒手扼住我们），实实在在。”他那凄怆的语调随着恨意越拔越高；他一手高举过顶，一手死死攥住她肥实的肩膀。“恐怖骑踞在我们英格兰的国土上；谁也不敢把自己的恨低声吐给铺地的灯芯草。我！我！我！”他拔到了尖声暴怒的高度。“我！*Virum doctissimum*（学问最渊博之人）！我，不列颠第一学者，他竟逼我用俗语写戏！我，拉丁文的宗师，去写英文！叫我在恐惧里讨生活，我本可以饶他。他砍落的好人人头，我本也可以饶他。君主要令人畏惧，原是应当；世上豪强彼此吞噬，自有史以来——自苏拉（Sylla）追猎马略（Marius）、把那坐在迦太基废墟间的人赶至死地的年月起——史册俱在，先例昭昭。可是叫学者蒙羞！叫好好的学问掷进烂泥！自亚历山大大帝（Alexander）挪开身影、不遮第欧根尼（Diogenes）的木桶以来，历史再没昭示过这样卑劣的人！”
+===Original===
+“In truth,” she said, blenching a little before his fury, “I was ever one that loved the rolling sound of your Greek and your Roman.”
+
+“Give me my journey money,” he said, “let me begone to England. For, if indeed the Lady Katharine hath the King’s ear, much may I aid her with my counsels.”
+
+She began to fumble in beneath her apron, and then, as if she suddenly remembered herself, she placed her finger upon her lips.
+
+“Husband,” she said, “I have for you a gift. How it shall value itself to you I little know, but I have before been much besought and offered high payment for that which now I offer thee. Come.”
+
+The finger still upon her plump lips, she led him to a small door behind the chimney stack. They climbed up through cobwebs, ham, flitches of smoked beef, and darkness, and the reek of wood-smoke, until they came, high up, to a storeroom in the slope of a mansard roof. Light filtered dimly between the tiles, and many bales and sacks lay upon the raftered floor like huge monsters in a huge, dim cave.
+===Chinese===
+“真的，”她在他盛怒面前微微失色，“我向来爱听你那希腊文、罗马文铿锵圆转的声调。”
+
+“把我的盘缠给我，”他说，“放我上路去英格兰。因为，凯瑟琳小姐若真得国王垂听，我的谋划兴许能大助她一臂之力。”
+
+她开始往围裙底下摸索，随即仿佛猛然想起什么，把一根手指竖在唇上。
+
+“夫君，”她说，“我有一样物事送你。它于你价值几何，我毫不知晓；可从前多少人苦苦哀求、许我重金，要买我如今送给你的这样东西。来吧。”
+
+她手指仍贴着丰润的嘴唇，领他来到烟囱背后的一扇小门前。两人向上攀去，穿过蛛网、火腿、一条条熏牛肉，穿过黑暗，还有柴烟的呛味，末了在高处来到复折式屋顶斜坡里的一间储藏室。天光从瓦缝间幽幽漏下，樑木架起的地板上堆着许多货包和麻袋，像巨大昏暗的洞穴里伏着的庞然巨物。
+===Original===
+“Hearken! make no sound,” she whispered, and in the intense gloom they heard a sullen, stertorous, intermittent rumble.
+
+“The envoy sleeps,” she said. She set her eye to a knothole in the planked wall. “ ’A sleeps!” she whispered. “My pigling made a great thirst in him. Much wine he drank. Set your eye to the knothole.”
+
+With his face glued against the rough wood, the magister could see in the large room a great fair man, in a great blue chair behind a littered table. His head hung forward, shewed only a pink bald spot in the thin hair, and brilliant red ears. A slow rumble of snoring came for a long minute, then ceased for as long.
+
+From behind Udal’s back came a crash, and he started back to see the large woman, who had overturned a chest.
+
+“That is to test how he sleeps,” she said. “See if he have moved.” The man, plain to see through the knothole, had stirred no muscle; again the heavy rumble of the snore came to them. She spoke quite loudly now. “Why, naught shall wake him these five hours. ’A hath bolted the door; thus his secretaries shall not come to him. See now.”
+===Chinese===
+“听！别出声，”她低语。浓重的幽暗里，他们听见一阵阴沉、粗重、时断时续的鼾声隆隆。
+
+“使节睡着了，”她说。她把眼睛凑上木板墙的一个节孔。“他睡死了！”她低声说。“我的小猪仔叫他自个儿渴坏了。酒灌得足足的。你也把眼睛凑到节孔上瞧。”
+
+学士先生把脸贴在粗粝的木板上，望见大房间里一个魁伟的白皙汉子，坐在一张乱堆着纸卷的桌子后面的大蓝椅里。他的头向前垂着，稀疏的头发间只露出一块粉红的秃斑，还有两只通红的亮耳朵。低沉的鼾声隆隆响了许久，然后又静默了同样久。
+
+乌达尔背后哗啦一响，他惊得回身，只见那大块头的女人撞翻了一只箱子。
+
+“这是试试他睡得沉不沉，”她说。“瞧他动了没有。”透过节孔看得明明白白，那人一根筋肉也不曾动过；沉重的鼾声重又隆隆传来。这回她的嗓门放开得相当响了。“嗐，这五个钟头里，什么都休想吵醒他。门是他自己闩上的；这样他的秘书们便进不来见他。你瞧。”
+===Original===
+She slid back a board in the wall, and Udal could see into what appeared to be a cupboard filled with a litter of papers and of parchments. Udal’s heart began to beat so that he noted it there; his eyes searched hers with a glittering excitement—nevertheless a half fear of awakening the envoy kept him from speaking.
+
+“Take them! Take them!” she nudged him with her elbow. “Six hours ye have to read and to copy.”
+
+“What papers are these?” he muttered, his voice thick betwixt incredulous joy and fear.
+
+“They be the envoy’s papers,” she said; “doubtless these be his letters to the king of this land. … What there may be I know not else.”
+
+Udal’s hands were in at the hole with the swift clutch of a miser visiting his treasure-chest. The woman surveyed him with pleasure and with pride in her achievement, and with the calmness of routine she fitted a bar across the door of the cupboard where it opened into the envoy’s room. Udal was fumbling already with the strings of a packet, his eyes searching the superscription in the gloom.
+===Chinese===
+她把墙上一块木板向后推开，乌达尔便望进一口橱里，橱中堆满凌乱的纸卷和羊皮文书。乌达尔的心怦怦跳起来，连他自己都听见了；他目光灼灼地搜寻她的眼睛——可一半还怕惊醒使节，不敢作声。
+
+“拿！快拿！”她用胳膊肘直捅他。“你有六个钟头读它抄它。”
+
+“这都是些什么文书？”他咕哝道，嗓音发闷，半是难以置信的欢喜，半是恐惧。
+
+“是使节的文书，”她说；“必是他写给此地国王的信。……旁的还有什么，我可就不知道了。”
+
+乌达尔的手已经探进洞去，像守财奴开取宝箱时那样急急一把抓。女人打量着他，又欢喜，又为自己的手艺得意，一面以例行公事的沉着，把一根闩条安在通使节房间的那扇橱门上。乌达尔已经在摆弄一个纸包的系绳，在昏暗中辨认封皮上的题名。
+===Original===
+“Six hours ye have to read and to copy,” she said happily, “for, for six hours the poppy seed in his wine that he drank shall surely keep him snoring.” And, whilst they went again down the stairway, the papers secreted beneath the magister’s gown, she explained with her pride and happiness. The aumbry was so contrived that any envoy or secretary sleeping in her best room must needs put his papers therein, since there was in the room no other chest that locked. And the King of France’s chancellors allotted to all envoys her hostelry for a lodging; and once there, she made them heavy with wine and poppy seed after a receipt she had from an Egyptian, and at the appointed time the King of France’s men came to read through the papers and to pay her much money and many kisses.
+===Chinese===
+“六个钟头，随你读随你抄，”她欢欢喜喜地说，“因为他喝的那酒里搀的罂粟籽，保准叫他足足鼾上六个钟头。”两人再下楼去，文书藏在学士先生的长袍底下，她一路讲说，又骄傲又欢喜。这壁柜造得如此巧妙：凡睡在她上房的使节或秘书，都不得不把文书搁在里面，因为房间里没有别处上锁的箱子。法王的宰相衙门把她的客栈指派给一切使节做馆舍；人一到，她便照一个埃及人传给她的方子，用搀了罂粟籽的酒叫他们昏沉睡倒；到了约定的时辰，法王的人便来把文书通读一遍，付她大把的银钱和许许多多的亲吻。
+
+---
+
+===Original===
+It was six hours later that the magister stood in his own room crushing a fillet of papers into the breast of his brown jerkin. The hostess, walking always calmly as if disorder of the mind were a thing she were a stranger to, had reclimbed the narrow stairway, replaced the papers in the envoy’s cupboard and returned to her husband. She sought, mutely, for commendations, and he gave her them.
+
+“Y’have made me the man that holds the secret of England’s future,” he said. “All England that groans beneath Cromwell awaiteth to hear how the cat jumps in Cleves. Now I know how the cat jumps in Cleves.”
+
+She wiped the dust from her hands upon her apron.
+
+“See that ye make good use of the knowledge,” she said. She considered for a moment whilst he ferreted amongst his clothes in the great black press beside the great white bed. “I have long thought,” she said, “that greatly might I be of service to a man of laws and of policies. But I have long known that to serve a man is to have little reward unless a woman tie him up in fast bonds—” He made one of his broad gestures of negation, but she cut in upon his words: “Aye, so it is. A gossip may serve a man how she will, but once his occasion is past he shall leave her in the ditch for the first fairer face. So I made resolve to make such a man my husband, that his being advanced might advance me. For, for sure this shall not be the last spying service I shall do thee. Many envoys more shall be lodged in this house and many more secrets ye shall learn.”
+===Chinese===
+六个钟头之后，学士先生站在自己房里，把一束文书塞进棕色短褂的怀里。女店主依旧步态从容，仿佛心神的纷乱于她是全然陌生之物；她重又爬上那道窄梯，把文书放回使节的壁柜，才回到丈夫身边。她默默等着夸奖，他便夸了她。
+
+“你把我变成了掌握英格兰前程之秘的那个人，”他说。“在克伦威尔脚下呻吟的整个英格兰，都在等着听克莱夫斯的猫往哪边跳。如今我知道克莱夫斯的猫往哪边跳了。”
+
+她在围裙上擦净手上的灰。
+
+“这见识，你可得好好受用，”她说。他在大白床旁的大黑立柜里翻拣衣裳，她端详了片刻。“我早就在想，”她说，“我原可以大大地有益于一个通法律、晓权谋的男人。可我也早就明白，光侍候一个男人，报偿是寥寥的，除非有个女人拿结实的带子把他捆牢——”他做了个他那种大手大脚的否分手势，她却截住他的话头：“哎，正是这样。一个相好任她怎样尽心侍候一个男人，他的时节一过，就会为头一张更标致的脸把她撇在沟里。所以我打定主意，要叫这样一个男人做我的丈夫，他高升，也便提携我高升。因为，包管这不会是我替你办的末一件刺探的功劳。往后还有许多使节要在这宅子里下榻，你还有许多秘密要学呢。”
+===Original===
+“Oh beloved Pandora!” he cried; “opener of all secret places, caskets, aumbries, caves of the winds, thrice blessed Sibyl of the keyhole!” She nodded her head with grave contentment.
+
+“I chose thee for thy resounding speeches,” she said. Her tranquillity and her buxom pleasantness overcame him with sudden affection. He was minded to tell her—because indeed she had made his fortunes for him—that her marriage to him did not hold good since a friar had read the rites.
+
+“I chose thee for thy resounding speeches,” she said, “and because art so ill-clothed i’ the ribs. Give me a thin man of policies to move my bowels of compassion, say I.” For with her secret closets she might make him stand well among the princes, and with her goodly capons set grease upon his ribs, poor soul!
+
+“Oh Guenevere!” he said; “for was it not the queen of Arthur that made bag-puddings for his starving knights?”
+
+“Aye,” she said; “great learning you possess.” A little moisture bedewed her blue eyes. “It grieves me that you must begone. I love to hear thy broad *o*’s and *a*’s!”
+===Chinese===
+“哦，我心爱的潘多拉（Pandora）！”他喊道；“一切密室、宝匣、壁柜、风穴的开启者，锁眼旁三生有福的西比拉（Sibyl）！”她庄重而满足地点了点头。
+
+“我挑中你，就为你这一口响亮的高谈阔论，”她说。她的沉静、她丰腴的和婉，蓦地叫他柔情满腔。他有心告诉她——说实在的，他如今的前程全是她一手成全的——他们这场婚事原不作数，因为当初宣读婚仪的是个修士。
+
+“我挑中你，就为你这一口响亮的高谈阔论，”她说，“也因为你肋巴骨上缺衣少肉。要我说，我就要一个瘦嶙嶙的权谋男人，来牵动我恻隐的肚肠。”因为凭她那些秘密的壁橱，她可以叫他在王公们中间挣得体面；凭她那些肥美的阉鸡，给他可怜的肋巴骨添上油水，可怜的人儿！
+
+“哦，格温娜维尔（Guenevere）！”他说；“为亚瑟王那些挨饿的骑士做袋装布丁的，不正是亚瑟的王后么？”
+
+“是啊，”她说；“你的学问真是了得。”她的蓝眼睛里沁出一点潮润。“你非走不可，我心里难过。我爱听你那圆浑洪亮的*o*音和*a*音！”
+===Original===
+“Then by all that is fattest in the land hight Cokaigne I will stay here, thy dutiful goodman,” he said, and tears filled his own eyes.
+
+“Oh nay,” she answered; “you shall get yourself into the Chancellery, and merry will we feast and devise beneath the gilded roofs.” Her eyes sought the brown beams that ceiled the long room. “I have heard that chancellors have always gilded roofs.”
+
+Again the tenderness overcame him for the touch of simple pride in her voice. And the confession slipped from his lips:
+
+“Poor befooled soul! Shalt never be a chancellor’s dame.”
+
+She was sobbing a little.
+===Chinese===
+“那么，凭着那名叫科凯恩（Cokaigne）的安乐乡里一切至肥至美的东西起誓，我就留在这儿，做你恪守本分的当家男人，”他说，他自己的眼里也蓄满了泪。
+
+“哦，那可不行，”她答道；“你要设法挤进大法官府（Chancellery）去，往后你我就在镀金的屋顶底下痛痛快快地宴饮谋划。”她的眼睛望向这间长屋顶上的褐色梁木。“听说大法官的屋顶向来是镀金的。”
+
+她话音里那份朴实的骄傲又一次叫他柔情翻涌。一句招供从唇边滑了出来：
+
+“可怜的受了哄的魂儿！你永远做不成大法官夫人。”
+
+她已在低声啜泣。
+===Original===
+“Oh aye,” she said; “thou shalt yet be chancellor, and I will baste thy cooks’ ribs an they baste not thy meat full well.” Such a man as he would find favour with princes for his glosing tongue—aye, and with queens too. At that she covered her face with her apron, and from beneath it her voice came forth:
+
+“If this Kat Howard come to be queen, shall not the old faith be restored?”
+
+The recollection of this particular certainty affected the magister like a stab, for, if the old faith came back, then assuredly marriages by friars should again be acknowledged. He cursed himself beneath his breath: he was loath to leave the woman in the ditch, her trusting face and pleasing ways stirred the strings of his heart. But he was more than loath that the wedding should hold a wedding. He shook his perplexity from him with starting towards the door.
+
+“Time to be gone!” he said, and added, “Be certain and take care that no Englishman heareth of wedding betwixt thee and me.” It must in England work his sure undoing.
+
+She removed her apron and nodded gravely.
+===Chinese===
+“哦，会的，”她说；“你终归能当上大法官，你家厨子若不把你的肉整治到位，我就去整治他们的肋骨。”像他这样的人，凭那条巧言令色的舌头必能在王公们跟前得宠——是啊，在王后们跟前也一样。听到这儿，她拿围裙蒙住了脸，声音从围裙底下透出来：
+
+“这凯特·霍华德若做了王后，旧信仰岂不就要重归了么？”
+
+想起这桩明明白白的定局，学士先生如遭刀刺：旧信仰若重归，修士主持的婚事势必重新获认。他在齿缝里咒骂自己：把那女人撇在沟里，他于心不忍；她那信赖的脸、那可人的性情，撩拨得他心弦直颤。可他更其万般不愿这场婚事真的成其为婚事。他霍地起身朝门边一迈，把满腹的疑难抖落掉了。
+
+“该上路了！”他说，又添上一句：“千万留神，别叫任何一个英格兰人听说你我成过婚。”这件事到了英格兰，必定叫他万劫不复。
+
+她解下围裙，郑重地点头。
+===Original===
+“Aye,” she said, “that is certain enow with Court ladies, such as they be today.” But she asked that when he went among women she should hear nothing of it. For she had had three husbands and several courtiers to prove it upon, that it is better to be lied to than to know truth.
+
+“There is in the world no woman like to thee!” he said with a great sincerity. Once more she nodded.
+
+“Aye, that is the lie that I would hear,” she said. On his part, he started suddenly with pain.
+
+“But thee!” he uttered.
+
+“Aye,” she cried again, “that too is needed. But be very certain of this, that not easily will I plant upon thy brow that which most husbands wear!” She paused, and once more rubbed her hands. Courteous she must be, since her calling called therefor. But assuredly, having had three husbands, she had had embraces enow to crave little for men. And, if she did that which few good women have a need to—save very piteous women in ballads—she would suffer him to belabour her;—she nodded again—“And that to a man is a great solace.”
+===Chinese===
+“哎，”她说，“瞧瞧今日宫廷贵妇那副行止，这一点再确实不过了。”可她提出一件事：往后他往女人堆里走动，一概不必叫她知道。因为这个道理，她已有三任丈夫和好几个廷臣替她验证过：被谎话哄着，强似知道真相。
+
+“天底下没有第二个像你这样的女人！”他极其诚恳地说。她又一次点头。
+
+“哎，我要听的正是这句谎话，”她说。而他这边，却蓦然一阵刺痛。
+
+“可是你——！”他失声道。
+
+“哎，”她又喊道，“这句谎也少不得。不过有一桩你要放一万个心：要我往你脑门上安那顶大多数做丈夫的都免不了要戴的绿头巾，可没那么容易！”她顿了顿，又搓起手来。殷勤待客是她少不得的，营生使然。可确凿无疑，三任丈夫下来，她受用的温存早已经够数，于男人再无所贪求。退一万步，她若真做出那种良家妇女万不得已、只有歌谣里顶可怜的女子才会做的事来，她也情愿由着他捶打一顿；——她又点了点头——“而这一样，于男人是天大的安慰。”
+===Original===
+He fled with precipitancy from the thought of this solace, brushing through the narrow passages, stalking across the great guest-chamber and the greater kitchen where, in the falling dusk, the fires glowed red upon the maids’ faces and the cooks’ aprons, the smoke rose unctuously upward tended with rich smells of meat, and the windjacks clanked in the chimneys. She trotted behind him, weeping in the gloaming.
+
+“If you come to be chancellor in five years,” she whimpered, “I shall come across the seas to ye. If ye fail, this shall be your plenteous house.”
+
+Whilst she hung round his neck in the shadowy courtyard and he had already one foot in the stirrup, she begged for one more great speech.
+
+“Before Jupiter!” he said, “I can think of none for crying!”
+
+The big black horse, with its bags before and behind the saddle, stirred, so that, standing upon one foot, he fell away from her. But he swung astride the saddle, his cloak flying, his long legs clasping round the belly. It reared and pawed the twilight mists, but he smote it over one ear with his palm, and it stood trembling.
+===Chinese===
+他仓皇逃离这安慰的念头，挤过窄窄的夹道，高视阔步穿过大客房和更大的厨房——暮色渐浓，炉火的红光映上女仆的脸和厨子的围裙，油烟丰腴地向上腾起，携着浓郁的肉香，烟囱里的风斗铿铿作响。她碎步小跑着跟在他身后，在薄暮里啜泣。
+
+“五年之内你若当上大法官，”她呜咽道，“我就渡海去寻你。你若不成，这座殷足的宅子便永远归你受用。”
+
+在暗影幢幢的院子里，她挂在他的脖颈上，他已一脚踩进马镫，她还央他再发一回高论。
+
+“凭朱庇特在上！”他说，“我哭得一句也想不出来了！”
+
+那匹高头黑马鞍前鞍后驮着行囊，动了动身子，他单脚立地，不由得从她身边跌退开去。可他一翻身跨上马鞍，斗篷翻飞，长腿夹紧马腹。马人立而起，前蹄刨着薄暮的雾霭；他一巴掌拍在它一只耳朵上，它便战栗着站定了。
+===Original===
+“This is a fine beast y’have given me,” he said, pleasure thrilling his limbs.
+
+“I have given it a fine rider!” she cried. He wheeled it near her and stooped right down to kiss her face. He was very sure in his saddle, having learned the trick of the stirrup from old Rowfant, that had taught the King.
+
+“Wife,” he said, “I have bethought me of this: *Post equitem sedet*——” He faltered——“*sedet*—*Behind the rider sitteth*—But for the life of me I know not whether it be *atra cura* or no.”
+
+And, as he left Paris gates behind him and speeded towards the black hills, bending low to face the cold wind of night, for the life of him he knew not whether black care sat behind him or no. Only, as night came down and he sped forward, he knew that he was speeding for England with the great news that the Duke of Cleves was seeking to make his peace with the Emperor and the Pope through the mediancy of the king of that land and, on the soft road, the hoofs of the horse seemed to beat out the rhythm of the words:
+
+“Crummock is down: Cromwell is down. Crummock is down: Cromwell is down.”
+
+He rode all through the night thinking of these things, for, because he carried letters from the English ambassador to the King of England, the gates of no small town could stay his passing through.
+===Chinese===
+“你给我的这匹坐骑真不赖，”他说，快意震得四肢发颤。
+
+“我这也是给了一匹好马一个好骑手！”她喊道。他拨转马头到她跟前，深深俯下身去吻她的脸。他在鞍上稳当无比——马镫上的功夫是从老罗凡特（Rowfant）那里学来的，当年教国王骑马的正是此人。
+
+“贤妻，”他说，“我想起了一句：*Post equitem sedet*——”他嗫嚅了——“*sedet*——骑者身后坐着的是——可我拼了性命也想不起，那究竟是不是*atra cura*（黑沉沉的忧愁）。”
+
+当他把巴黎的城门抛在身后、朝黑魆魆的群山疾驰，俯身迎向夜里寒冷的风，那黑沉沉的忧愁究竟坐在不坐在他身后，他说什么也不知道。只是，夜幕四垂，他策马向前，他知道自己正带着一桩天大的消息疾驰英格兰：克莱夫斯公爵正谋求与皇帝和教皇修好，经由法兰西国王居间斡旋。松软的大路上，马蹄声声，仿佛敲打出这句话的节拍：
+
+“克拉姆克倒台了：克伦威尔倒台了。克拉姆克倒台了：克伦威尔倒台了。”
+
+他通宵策马，一路想着这些事情；因为他携有英格兰大使致英格兰国王的信函，任何城镇的城门都拦不住他的通行。
+
+### IV / 四
+
+===Original===
+Five men talked in the long gallery overlooking the River Thames. It was in the Lord Cromwell's house, upon which the April showers fell like handsful of peas, with a sifting sound, between showers of sunshine that fell themselves like rain, so that at times all the long empty gallery was gilded with light and at times it was all saddened and frosty. They were talking all, and all with earnestness and concern, as all the Court and the city were talking now, of Katharine Howard whom the King loved.
+
+The Archbishop leant against one side of a window, close beside him his spy Lascelles; the Archbishop's face was round but worn, his large eyes bore the trace of sleeplessness, his plump hands were a little tremulous within his lawn sleeves.
+===Chinese===
+五个人在俯临泰晤士河的长廊里谈话。那是在克伦威尔勋爵（Lord Cromwell）的宅邸里；四月的阵雨像一把把豌豆筛落在屋顶上，沙沙作响，阵雨之间又有阳光如雨般泼洒下来，于是那空落落的长廊时而通体镀满金光，时而又黯淡清冷下来。他们五个人人人都在谈论，而且个个神情恳切、满面忧色——正如眼下满朝上下、满城内外都在谈论的一样——谈的是国王所爱的凯瑟琳·霍华德（Katharine Howard）。
+
+大主教倚在窗框一侧，他的密探拉塞尔斯（Lascelles）紧贴在身旁；大主教的脸圆而憔悴，一双大眼睛带着彻夜不眠的痕迹，丰腴的双手在细麻法袖里微微发颤。
+===Original===
+"Sir," he said, "we must bow to the breeze. In time to come we may stand straight enow." His eyes seemed to plead with Privy Seal, who paced the gallery in short, pursy strides, his plump hands hidden in the furs behind his back. Lascelles, the Archbishop's spy, nodded his head sagaciously; his yellow hair came from high on his crown and was brushed forward towards his brows. He did not speak, being in such high company, but looking at him, the Archbishop gained confidence from the support of his nod.
+
+"If we needs must go with the Lady Katharine towards Rome," he pleaded again, "consider that it is but for a short time." Cromwell passed him in his pacing and, unsure of having caught his ear, Cranmer addressed himself to Throckmorton and Wriothesley, the two men of forty who stood gravely, side by side, fingering their long beards. "For sure," Cranmer appealed to the three silent men, "what we must avoid is crossing the King's Highness. For his Highness, crossed, hath a swift and sudden habit of action." Wriothesley nodded, and: "Very sudden," Lascelles allowed himself utterance, in a low voice. Throckmorton's eyes alone danced and span; he neither nodded nor spoke, and, because he was thought to have a great say in the councils of Privy Seal, it was to him that Cranmer once more addressed himself urgently:
+
+"Full-bodied men who are come upon failing years are very prone to women. 'Tis a condition of the body, a humour, a malady that passeth. But, while it lasteth, it must be bowed to."
+===Chinese===
+“阁下，”他说，“我们必须随风俯仰。来日我们自可以把腰杆挺得足够直。”他的眼神似乎在向御玺大人（Privy Seal）恳求；后者正迈着短促而气喘的步子在长廊里踱来踱去，丰腴的双手藏在身后的皮裘里。大主教的密探拉塞尔斯颇有心机地点了点头；他一头黄发从头顶高处梳下来，朝眉梢拂去。在这等高贵人物面前，他不敢开口；可是望着他，大主教便从他这一点头之力中得了底气。
+
+“倘若我们势必要随凯瑟琳小姐（Lady Katharine）一道倒向罗马，”他又恳求道，“也请诸位想想，那不过是短暂之事。”克伦威尔踱步经过他身旁；克兰麦（Cranmer）拿不准自己可曾入他的耳，便转向斯罗克莫顿（Throckmorton）与赖奥思利（Wriothesley）——那两位四十上下的男子正神色郑重、并肩而立，捻弄着自己的长须。“千真万确，”克兰麦向这三个缄默的人恳告道，“我们务须避免的，是忤逆国王陛下。因为陛下一旦受了触忤，行事向来迅疾突然，说做就做。”赖奥思利点了点头。“果然迅疾突然，”拉塞尔斯压低嗓音，总算让自己开了一次口。唯有斯罗克莫顿的双目流转生辉；他既不点头，也不言语。而由于人人以为他在御玺大人的枢密会议中极有分量，克兰麦便又一次急切地向他陈说：
+
+“身躯壮硕的人到了盛年渐衰的年纪，极易沉溺于女色。这是肉身之疾，是体气之偏，是一种自会过去的病症。可在它缠身之时，只能屈从。”
+===Original===
+Cromwell, with his deaf face, passed once more before them. He addressed himself in brief, sharp tones to Wriothesley:
+
+"You say, in Paris an envoy from Cleves was come a week agone?" and passed on.
+
+"It must be bowed to," Cranmer continued his speech. "I do maintain it. There is no way but to divorce the Queen." Again Lascelles nodded; it was Wriothesley this time who spoke.
+===Chinese===
+克伦威尔那张恍若不闻的脸又从他们面前移过。他用简短而峻急的语气向赖奥思利问话：
+
+“你说，一周之前克莱夫斯（Cleves）的使节到了巴黎？”问罢便又踱了过去。
+
+“只能屈从，”克兰麦继续陈说，“我坚持这个主张。除此之外别无他法，唯有与王后离婚。”拉塞尔斯又点了点头；这回开口的是赖奥思利。
+===Original===
+"It is a lamentable thing!" and there was a heavy sincerity in his utterance, his pose, with his foot weightily upon the ground, being that of an honest man. "But I do think you have the right of it. We, and the new faith with us, are between Scylla and Charybdis. For certain, our two paths do lie between divorcing the Queen and seeing you, great lords, who so well defend us, cast down."
+
+Coming up behind him, Cromwell placed a hand upon his shoulder.
+
+"Goodly knight," he said, "let us hear thy thoughts. His Grace's of Canterbury we do know very well. He is for keeping a whole skin!"
+===Chinese===
+“这实在是一件可叹的事！”他的言辞里透着沉重的诚恳，一脚沉沉踏地的姿态，俨然一副正直人的气概。“不过我认为大主教确有道理。我们，连同我们身上的新信仰，正夹在斯库拉与卡律布狄斯之间。千真万确，摆在我们面前的只有两条路：或是与王后离婚，或是眼看着诸位大人——这些如此全力护佑我们的大人——尽数倾覆。”
+
+克伦威尔从背后走近前来，把一只手搭上他的肩头。
+
+“好一位骑士，”他说，“且让我们听听你的高见。坎特伯雷大主教阁下的心思，我们是再熟稔不过了——他一心只想全身保命！”
+===Original===
+Cranmer threw up his hands, and Lascelles looked at the ground. Throckmorton's eyes were filled with admiration of this master of his that he was betraying now. He muttered in his long, golden beard.
+
+"Pity we must have thy head."
+
+Wriothesley cleared his throat, and having considered, spoke earnestly.
+===Chinese===
+克兰麦两手一摊，拉塞尔斯垂目望着地面。斯罗克莫顿的眼里满是仰慕之情——仰慕他此刻正在背弃的这位主公。他在那部长长的金色须髯里低声咕哝。
+
+“可惜啊，终究得取你项上人头。”
+
+赖奥思利清了清嗓子，思忖片刻，恳切地开了口。
+===Original===
+"It is before all things expedient and necessary," he said, "that we do keep you, my Lord Privy Seal, and you, my Lord of Canterbury, at the head of the State." That was above all necessary. For assuredly this land, though these two had brought it to a great pitch of wealth, clean living, true faith and prosperity, this land needed my Lord Privy Seal before all men to shield it from the treason of the old faith. There were many lands now, bringing wealth and commodity to the republic, that should soon again revert towards and pay all their fruits to Rome; there were many cleaned and whitened churches that should again hear the old nasty songs and again be tricked with gewgaws of the idolaters. Therefore, before all things, my Lord Privy Seal must retain the love of the King's Highness—Cromwell, who had resumed his pacing, stayed for a moment to listen.
+
+"Wherefore brought ye not news of why Cleves' envoy came to Paris town?" he said pleasantly. "All the door turneth upon that hinge."
+
+Wriothesley stuttered and reddened.
+===Chinese===
+“头一桩紧要、也万万不可少的事，”他说，“是我们务必保住您，御玺大人，还有您，坎特伯雷大主教，位居国柄之首。”这是最要紧不过的事。因为这个国度——尽管这两位已把它带到了财富、洁净生活、纯正信仰与繁荣昌盛的极盛之地——最需要的莫过于御玺大人，唯有他能护它不受旧信仰叛逆之害。如今许多田产正为国家带来财富与利得，却眼看要重归罗马的怀抱，把所有出产尽数献给罗马；许多已洗刷粉饰一新的教堂，眼看要再度响起那些污秽的旧歌，再度装点起偶像崇拜者的花哨玩意儿。因此，头一桩大事，便是御玺大人务必保住国王陛下的恩宠——重新踱起步来的克伦威尔，为听这一席话停留了片刻。
+
+“你们为何没有探得消息，知道克莱夫斯的使节为何事去了巴黎城？”他和颜悦色地说，“大门全系在那道门枢上。”
+
+赖奥思利结结巴巴，涨红了脸。
+===Original===
+"What gold could purchase, I purchased of news," he said. "But this envoy would not speak; his knaves took my gold and had no news. The King of France's men—"
+
+"Oh aye," Cromwell continued; "speak on about the other matter."
+
+Wriothesley turned his slow mind from his vexation in Paris, whence he had come a special journey to report of the envoy from Cleves. He spoke again swiftly, turning right round to Cromwell.
+===Chinese===
+“凡金银买得到的消息，我都买到了，”他说，“可这位使节守口如瓶；他的仆从收了我的金子，却没有消息吐出来。法王的那些人——”
+
+“哦，是了，”克伦威尔接着说，“还是接着讲另一件事吧。”
+
+赖奥思利把他那副迟缓的心思从巴黎的懊恼上挪开——他此番正是不辞专程之劳，从巴黎赶回来禀报克莱夫斯使节之事的。他霍然转身正对克伦威尔，又急速说了起来。
+===Original===
+"Sir," he said, "study above all to please the King. For unless you guide us we are lost indeed."
+
+Cromwell worked his lips one upon another and moved a hand.
+
+"Aye," Wriothesley continued; "it can be done only by bringing the King's Highness and the Lady Katharine to a marriage."
+
+"Only by that?" Cromwell asked enigmatically.
+===Chinese===
+“大人，”他说，“您务须竭力求得国王的欢心。因为您若不引领我们，我们当真就完了。”
+
+克伦威尔把嘴唇抿来抿去，动了动一只手。
+
+“是啊，”赖奥思利接着说，“要成此事，唯有促成国王陛下与凯瑟琳小姐缔结婚姻。”
+
+“唯有此途？”克伦威尔莫测高深地问。
+===Original===
+Throckmorton spoke at last:
+
+"Your lordship jests," he said; "since the King is not a man, but a high and beneficent prince with a noble stomach."
+
+Cromwell tapped him upon the cheek.
+
+"That you do see through a millstone I know," he said. "But I was minded to hear how these men do think. You and I do think alike."
+===Chinese===
+斯罗克莫顿终于开了口：
+
+“大人这是说笑了，”他说，“国王岂是寻常男子，他是一位气度崇隆、仁德广被、胸怀高贵志气的君主。”
+
+克伦威尔轻拍他的面颊。
+
+“你目光如炬，磨盘也遮不住你，这我知道，”他说，“只是我原想听听这几个人心里是怎么盘算的。你我原是心思相通的。”
+===Original===
+"Aye, my lord," Throckmorton answered boldly. "But in ten minutes I must be with the Lady Katharine, and I am minded to hear the upshot of this conference."
+
+Cromwell laughed at him sunnily:
+
+"Go and do your message with the lady. An you hasten, you may return ere ever this conference ends, since slow wits like ours need a store of words to speak their minds with."
+
+Lascelles, the silent spy of the archbishop, devoured with envious eyes Throckmorton's great back and golden beard. For his life he dared not speak three words unbidden in this company. But Throckmorton being gone the discussion renewed itself, Wriothesley speaking again.
+===Chinese===
+“是啊，大人，”斯罗克莫顿放胆答道，“只是十分钟后我就得到凯瑟琳小姐那里去，我倒想听听这场商议的结果如何。”
+
+克伦威尔和煦地朝他笑了：
+
+“去向那位小姐传你的话吧。你若赶得快，兴许不等这场商议收尾便能回来，因为我们这般迟缓的头脑，总要积下许多言语，才把心事说得尽。”
+
+大主教那位缄默的密探拉塞尔斯，用艳羡的目光把斯罗克莫顿宽阔的背影和金色的须髯吞看了一遍。在这群人跟前，纵然拼上性命，他也不敢未经垂问先说三个字。斯罗克莫顿走后，商议重新继续下去，仍是赖奥思利发话。
+===Original===
+He voiced always the same ideas, for the same motives: Cromwell must maintain his place at the cost of all things, for the sake of all these men who leaned upon him. And it was certain that the King loved this lady. If he had sent her few gifts and given her no titles nor farms, it was because—either of nature or to enhance the King's appetite—she shewed a prudish disposition. But day by day and week in week out the King went with his little son in his times of ease to the rooms of the Lady Mary. And there he went, assuredly, not to see the glum face of the daughter that hated him, but to converse in Latin with his daughter's waiting-maid of honour. All the Court knew this. Who there had not seen how the King smiled when he came new from the Lady Mary's rooms? He was heavy enow at all other times. This fair woman that hated alike the new faith and all its ways had utterly bewitched and enslaved the King's eyes, ears and understanding. If the King would have Katharine Howard his wife the King must have her. Anne of Cleves must be sent back to Germany; Cromwell must sue for peace with the Howard wench; a way must be found to bribe her till the King tired of her; then Katharine must go in her turn, once more Cromwell would have his own, and the Protestants be reinstated. Cromwell retained his silence; at the last he uttered his unfailing words with which he closed all these discussions:
+
+"Well, it is a great matter."
+
+The gusts of rain and showers of sun pursued each other down the river; the lights and shadows succeeded upon the cloaked and capped shapes of the men who huddled their figures together in the tall window. At last the Archbishop lost his patience and cried out:
+===Chinese===
+他说的始终是同一套道理，出于同一番动机：克伦威尔必须不惜一切代价保住自己的权位，为的是所有倚靠他的这些人。而国王爱这位小姐，是确凿无疑的。他赠她的礼物寥寥，也没给过她名分田产，那是因为她——或是出于天性，或是为了吊足国王的胃口——总显出一副矜持自守的姿态。可是日复一日、周复一周，国王每逢闲暇，总带着他的小儿子到玛丽小姐（Lady Mary）的房里去。他到那里去，断然不是为了去看那个恨他的女儿板着的脸孔，而是用拉丁语同女儿的侍从女官交谈。满朝上下无人不知此事。朝中谁没见过国王才从玛丽小姐房里出来时脸上那副笑容？其余时辰，他可阴沉得够呛。这位同样憎恶新信仰及其一切行径的美人，已把国王的眼目、耳朵和神智盅惑得服服帖帖。国王若要凯瑟琳·霍华德为妻，那就必须让他得到她。克莱夫斯的安妮（Anne of Cleves）必须遣回德国；克伦威尔必须向霍华德家的丫头求和；必须设法用钱收买她，直到国王生厌为止；然后凯瑟琳也轮到被废黜，克伦威尔重又得遂所愿，新教徒重又翻身复起。克伦威尔始终缄默不语；末了，他吐出那句雷打不动、用来结束所有这类商议的话：
+
+“唔，此事干系重大。”
+
+骤雨与晴光沿河一路互相追逐；光影在那几条裹着斗篷、戴着便帽、在高窗前缩作一团的人影上更迭流走。大主教终于按捺不住，失声喊道：
+===Original===
+"What will you *do*? What will you *do*?"
+
+Cromwell swung his figure round before him.
+
+"I will discover what Cleves will do in this matter," he said. "All dependeth therefrom."
+
+"Nay; make a peace with Rome," Cranmer uttered suddenly. "I am weary of these strivings."
+===Chinese===
+“你们到底要*怎么办*？到底要*怎么办*？”
+
+克伦威尔在他面前把身躯霍然转了过来。
+
+“我要探明克莱夫斯在此事上作何举动，”他说，“万事皆由此而定。”
+
+“不；与罗马讲和吧，”克兰麦突然说出口来，“这些争斗我已厌烦透了。”
+===Original===
+But Wriothesley clenched his fist.
+
+"Before ye shall do that I will die, and twenty thousand others!"
+
+Cranmer quailed.
+
+"Sir," he temporised. "We will give back to the Bishop of Rome nothing that we have taken of property. But the Bishop of Rome may have Peter's Pence and the deciding of doctrines."
+===Chinese===
+赖奥思利却攥紧了拳头。
+
+“你们要那样做，除非先让我死，再搭上两万条性命！”
+
+克兰麦畏缩了。
+
+“大人，”他虚与委蛇道，“凡我们取到手里的财产，一概不退还罗马主教。但罗马主教可以拿去彼得便士（Peter's Pence），可以执掌教义的裁定。”
+===Original===
+"Canterbury," Wriothesley said, "I had rather Antichrist had his old goods and gear in this realm than the handling of our faith."
+
+Cromwell drew in the air through his nostrils, and still smiled.
+
+"Be sure the Bishop of Rome shall have no more gear and no more guidance of this realm than his Highness and I need give," he said. "No stranger shall have any say in the councils of this realm." He smiled noiselessly again. "Still and still, all turneth upon Cleves."
+===Chinese===
+“坎特伯雷，”赖奥思利说，“我宁可让敌基督收回他在这国里的旧财旧物，也断不能让他染指我们的信仰。”
+
+克伦威尔用鼻孔深深吸了口气，依旧含笑。
+
+“放心，罗马主教从这国里得去的财物、握去的指导之权，决计不会多过陛下与我所愿给的，”他说，“任何外人都休想在本国的枢机大政中有置喙之地。”他又无声地笑了笑。“可是说来说去，万事仍系于克莱夫斯。”
+===Original===
+For the first time Lascelles spoke:
+
+"All turneth upon Cleves," he said.
+
+Cromwell surveyed him, narrowing his eyes.
+
+"Speak you now of your wisdom," he uttered with neither friendliness nor contempt. Lascelles caressed his shaven chin and spoke:
+===Chinese===
+拉塞尔斯头一回开了口：
+
+“万事皆系于克莱夫斯，”他说。
+
+克伦威尔眯起眼睛，把他上下打量。
+
+“那就说说你的高见吧，”他说，语气里既无亲善，也无轻蔑。拉塞尔斯摩挲着刮得精光的下巴，说道：
+===Original===
+"The King's Highness I have observed to be a man for women—a man who will give all his goods and all his gear to a woman. Assuredly he will not take this woman to his leman; his princely stomach revolteth against an easy won mastership. He will pay dear, he will pay his crown to win her. Yet the King would not give his policies. Neither would he retrace his steps for a woman's sake unless Fate too cried out that he must."
+
+Cromwell nodded his head. It pleased him that this young man set a virtue sufficiently high upon his prince.
+
+"Sirs," he said, "daily have I seen this King in ten years, and I do tell ye no man knoweth how the King loves kingcraft as I know." He nodded again to Lascelles, whose small stature seemed to gain bulk, whose thin voice seemed to gain volume from this approval and from his "Speak on. About Cleves."
+===Chinese===
+“据我观察，国王陛下是个离不得女人的男人——一个肯把全部家财什物尽数给与女人的男人。可是他断然不会就这么纳此女为情妇：他王者般的志气，容不得轻易到手的占有。为赢取她，他会不惜重价，甚至不惜押上他的王冠。但国王绝不会出让他的国策。除非命运也高声催逼他非回头不可，否则他也不会为了一个女人折返旧路。”
+
+克伦威尔点了点头。这年轻人把他主上的德行推崇得这般高，正合他的心意。
+
+“诸位，”他说，“十年来我日日得见这位国王，我告诉你们，论知晓国王如何钟爱他的王者之术，无人及得我。”他又朝拉塞尔斯点了点头——得了这一句嘉许，那矮小的身量仿佛添了几分魁伟，尖细的嗓音也仿佛壮了几分声势——随后又道：“说下去。说克莱夫斯。”
+===Original===
+"Sirs," Lascelles spoke again, "whiles there remains the shade of a chance that Cleves' Duke shall lead the princes of Germany against the Emperor and France, assuredly the King shall stay his longing for the Lady Katharine. He shall stay firm in his marriage with the Queen." Again Cromwell nodded. "Till then it booteth little to move towards a divorce; but if that day should come, then our Lord Privy Seal must bethink himself. That is in our lord's mind."
+
+"By Bacchus!" Cromwell said, "your Grace of Canterbury hath a jewel in your crony and helper. And again I say, we must wait upon Cleves." He seemed to pursue the sunbeams along the gallery, then returned to say:
+
+"I know ye know I love little to speak my mind. What I think or how I will act I keep to myself. But this I will tell you:" Cleves might have two minds in sending to France an envoy. On the one hand, he might be minded to abandon Henry and make submission to the Emperor and to Rome. For, in the end, was not the Duke of Cleves a vassal of the Emperor? It might be that. Or it might be that he was sending merely to ask the King of France to intercede betwixt him and his offended lord. The Emperor was preparing to wage war upon Cleves. That was known. And doubtless Cleves, desiring to retain his friendship with Henry, might have it in mind to keep friends with both. There the matter hinged, Cromwell repeated. For, if Cleves remained loyal to the King of England, Henry would hear nothing of divorcing Cleves' sister, and would master his desire for Katharine.
+===Chinese===
+“诸位，”拉塞尔斯又说道，“只要还有一丝影影绰绰的可能，教克莱夫斯公爵会率领德意志诸王侯去对抗皇帝与法兰西，那么国王必定会按捺住对凯瑟琳小姐的思慕，坚定不移地守着与王后的婚姻。”克伦威尔又点了点头。“在那一天到来之前，谋动离婚并没有多大益处；可那一天若是当真来临，我们的御玺大人就必须另作盘算了。我们大人心头所想的，正是这一层。”
+
+“巴克斯在上！”克伦威尔说，“坎特伯雷大主教阁下这位心腹帮手，真是件稀世的宝贝。我再说一遍：我们必须静候克莱夫斯的动静。”他仿佛沿着长廊追逐日光去了，随即又踅回来道：
+
+“我知道你们知道，我素来不喜袒露心迹。我所想的、我将如何行事，都收在我自己肚里。但这一点可以告诉你们：”克莱夫斯遣使赴法，或有两种用心。一则，他或许有意抛开亨利，向皇帝和罗马俯首称臣。说到底，克莱夫斯公爵岂非皇帝的封臣？或许正是如此。二则，他遣使也许只为请求法王居中斡旋，替他向他触怒的君主讨情。皇帝正调兵备战，将伐克莱夫斯，这是尽人皆知的事。克莱夫斯既要保住与亨利的情谊，无疑也存了两边都不得罪的念头。事情的门枢正在这里，克伦威尔反复申说。因为克莱夫斯若仍效忠英格兰国王，亨利便决计听不进离弃克莱夫斯之妹的话，也定会克制住对凯瑟琳的欲望。
+===Original===
+"Believe me when I speak," Cromwell added earnestly. "Ye do wrong to think of this King as a lecher after the common report. He is a man very continent for a king. His kingcraft cometh before all women. If the Duke of Cleves be firm friend to him, firm friend he will be to the Duke's sister. The Lady Howard will be his friend, but the Lady Howard will be neither his leman nor his guide to Rome. He will please her if he may. But his kingcraft. Never!" He broke off and laughed noiselessly at the Archbishop's face of dismay. "Your Grace would make a pact with Rome?" he asked.
+
+"Why, these are very evil times," Cranmer answered. "And if the Bishop of Rome will give way to us, why may we not give pence to the Bishop of Rome?"
+
+"Goodman," Cromwell answered, "these are evil times because we men are evil." He pulled a paper from his belt. "Sirs," he said, "will ye know what manner of woman this Katharine Howard is?" and to their murmurs of assent: "This lady hath asked to speak with me. Will ye hear her speak? Then bide ye here. Throckmorton is gone to seek her."
+===Chinese===
+“信我这一席话，”克伦威尔恳切地补充道，“世人众口相传，把这国王说成个渔色的登徒子，你们如此想他，是大错了。以国王而论，他是个极知节制的人。王者之术，先于一切女人。克莱夫斯公爵若是他坚定不移的朋友，他也必定做公爵之妹坚定不移的朋友。霍华德小姐可以做他的朋友，但霍华德小姐既做不成他的情妇，也引不动他投向罗马。只要做得到，他会让她欢喜。可要动他的王者之术——休想！”话到此处他忽然打住，望着大主教那张惊惶失色的脸，无声地笑了。“大主教阁下是想同罗马立约？”他问道。
+
+“唉，如今这世道实在险恶，”克兰麦答道，“罗马主教既肯向我们让步，我们又何妨给罗马主教几个便士呢？”
+
+“老兄，”克伦威尔回答道，“世道险恶，只因我们这些人心怀邪恶。”他从腰带里抽出一份文书。“诸位，”他说，“你们可想知晓，这位凯瑟琳·霍华德究竟是何等样人？”众人低声应允，他便接着道：“这位小姐已亲来求见，要与我一晤。你们可想听听她亲口说些什么？那就候在此处。斯罗克莫顿已经寻她去了。”
+
+### V / 五
+
+===Original===
+
+Katharine Howard sat in her own room; it had in it little of sumptuousness, for all the King so much affected her. It was the room she had first had at Hampton after coming to be maid to the King’s daughter, and it had the old, green hangings that had always been round the walls, the long oak table, the box-bed set in the wall, the high chair and the three stools round the fire. The only thing she had taken of the King was a curtain in red cloth to hang on a rod before the door where was a great draught, the leading of the windows being rotted. She had lived so poor a life, her father having been a very poor lord with many children—she was so attuned to flaws of the wind, ill-feeding and harsh clothes, that such a tall room as she there had seemed goodly enough for her. Barely three months ago she had come to the palace of Greenwich riding upon a mule. Now accident, or maybe the design of the dear saints, had set her so high in the King’s esteem that she might well try a fall with Privy Seal.
+
+She sat there dressed, awaiting the summons to go to him. She wore a long dress of red velvet, worked around the breast-lines with little silver anchors and hearts, and her hood was of black lawn and fell near to her hips behind. And she had read and learned by heart passages from Plutarch, from Tacitus, from Diodorus Siculus, from Seneca and from Tully, each one inculcating how salutary a thing in a man was the love of justice. Therefore she felt herself well prepared to try a fall with the chief enemy of her faith, and awaited with impatience his summons to speak with him. For she was anxious, now at last, to speak out her mind, and Privy Seal’s agents had worked upon the religious of a poor little convent near her father’s house a wrong so baleful that she could no longer contain herself. Either Privy Seal must redress or she must go to the King for justice to these poor women that had taught her the very elements of virtue and lay now in gaol.
+
+So she spoke to her two chief friends, her that had been Cicely Elliott and her old husband Rochford, the knight of Bosworth Hedge. They happened in upon her just after she was attired and had sent her maid to fetch her dinner from the buttery.
+
+===Chinese===
+
+凯瑟琳·霍华德（Katharine Howard）坐在自己房里；虽说国王如此宠爱她，这屋里却见不出多少奢华。这是她初到汉普顿（Hampton）、来给国王的女儿做侍女时分得的屋子，四壁仍旧围着那些旧日的绿色帷幔，屋里是那张长橡木桌、嵌在墙里的箱式卧床、高背椅，还有炉边的三只凳子。她从国王手里受过的东西只有一样：一幅红布帘子，挂在门前横杆上遮挡穿堂风——窗上的铅条朽烂了，那里风声甚厉。她过惯了清贫的日子，她父亲是一位子女众多的极清贫的勋爵——骤风的侵凌、粗粝的饮食、粗硬的衣衫，她都早已惯熟，因此这样一间高敞的屋子，于她已算得十分体面了。不过三个月前，她还骑着骡子来到格林尼治（Greenwich）宫。如今机缘——或许竟是亲爱的圣徒们的安排——已把她抬举到国王恩眷的高处，她尽可与御玺大人（Privy Seal）较量一番了。
+
+她穿戴齐整，坐在那里，等候传召去见他。她穿一条红天鹅绒长裙，胸线四周绣着小小的银锚和银心，头上是黑细麻的头巾，脑后直垂到臀际。她还读过、并背熟了普鲁塔克（Plutarch）、塔西佗（Tacitus）、西西里的狄奥多罗斯（Diodorus Siculus）、塞内卡（Seneca）和塔利（Tully）笔下的篇章，每一段都在教诲：于一个人，热爱公正是何等有益的事。因此她自觉已准备停当，可以同她信仰的头号敌人较量一番，只急切地等他传召答话。因为她如今终于按捺不住，要一吐胸中块垒：御玺大人的爪牙对她父亲宅邸左近一座清寒小修女院的修道中人，施加了如此歹毒的一桩冤屈，她再也不能缄默。要么御玺大人补偿这些可怜的女人——她们教过她德行的入门根基，如今却身陷囹圄——要么她就得去向国王讨还公道。
+
+于是她把心事说与两位至交：一位是昔日的西塞莉·埃利奥特（Cicely Elliott），一位是她那年迈的丈夫罗奇福德（Rochford），博斯沃思树篱（Bosworth Hedge）的骑士。恰在她穿戴停当、遣侍女去膳房取午饭的时候，这两位不期而至。
+
+===Original===
+
+“Three months agone,” she said, “the King’s Highness did bid me cease from crying out upon Privy Seal; and not the King’s Highness’ self can say that in that time I have spoken word against the Lord Cromwell.”
+
+Cicely Elliott, who dressed, in spite of her new wedding, all in black for the sake of some dead men, laughed round at her from her little stool by the fire.
+
+“God help you! that must have been hard, to keep thy tongue from the flail of all Papists.”
+
+The old knight, who was habited like Katharine, all in red, because at that season the King favoured that colour, pulled nervously at his little goat’s beard, for all conversations that savoured of politics and religion were to him very fearful. He stood back against the green hangings and fidgeted with his feet.
+
+But Katharine, who for the love of the King had been silent, was now set to speak her mind.
+
+===Chinese===
+
+“三个月前，”她说，“国王陛下命我休再嚷着攻击御玺大人；这三个月里，我不曾说过一句顶撞克伦威尔勋爵（Lord Cromwell）的话，这一点，连国王陛下本人也无法否认。”
+
+西塞莉·埃利奥特虽已新嫁，却为了几个亡故的人通身缟素，这时从炉边的小凳上扭过头来朝她笑。
+
+“上帝救救你！管住你那条抽向所有教皇派的连枷，一定憋得辛苦。”
+
+老骑士也同凯瑟琳一样一身红衣——因为眼下这时节国王偏爱这种颜色——正紧张地捻着他那撮小小的山羊胡；凡沾着政治与宗教味儿的谈话，在他都是极可怕的事。他背靠绿色帷幔站着，双脚局促地蹭来蹭去。
+
+但凯瑟琳为了爱国王而缄口至今，如今却打定主意要畅所欲言。
+
+===Original===
+
+“It is Seneca,” she said, “who tells us to have a check upon our tongues, but only till the moment approaches to speak.”
+
+“Aye, goodman Seneca!” Cicely laughed round at her. Katharine smoothed her hair, but her eyes gleamed deeply.
+
+“The moment approaches,” she said; “I do like my King, but better I like my Church.” She swallowed in her throat. “I had thought,” she said, “that Privy Seal would stay his harryings of the goodly nuns in this land.” But now she had a petition, come that day from Lincoln gaol. Cromwell’s servants were more bitter still than ever against the religious. Here was a false accusation of treason against her foster-mother’s self. “I will soon end it or mend it, or lose mine own head,” Katharine ended.
+
+“Aye, pull down Cur Crummock,” Cicely said. “I think the King shall not long stay away from thy desires.”
+
+===Chinese===
+
+“是塞内卡，”她说，“教我们管住自己的舌头——但只管到开口的时机临头为止。”
+
+“是啊，塞内卡老哥！”西塞莉又扭头朝她笑。凯瑟琳抚了抚鬓发，眼底却深深地放着光。
+
+“时机临近了，”她说；“我爱我的国王，可我更爱我的教会。”她喉头一哽。“我原以为，”她说，“御玺大人会住手，不再荼毒本国善良的修女。”可就在当天，林肯（Lincoln）监狱递来一份陈情书。克伦威尔的爪牙对修道中人的逼迫，比以往任何时候都更加狠毒。一桩构陷叛国的罪名，竟落在她乳母本人的头上。“这事我非了结不可，非纠正不可，不然宁可赔上我自己这颗脑袋。”凯瑟琳收尾道。
+
+“是啊，扳倒恶犬克拉姆罗克（Cur Crummock），”西塞莉说，“我想国王要不了多久，就会不违拗你的心愿了。”
+
+===Original===
+
+The old knight burst in:
+
+“I take it ill that ye speak of these things. I take it ill. I will not have ’ee lose thy head in these quarrels.”
+
+“Husband,” Cicely laughed round at him, “three years ago Cur Crummock had the heads of all my menfolk, having sworn they were traitors.”
+
+“The more reason that he have not mine and thine now,” the old knight answered grimly. “I am not for these meddlings in things that concern neither me nor thee.”
+
+===Chinese===
+
+老骑士忍不住插进嘴来：
+
+“你们说这些事，我心里老大不快。老大不快。我不许你为这些争吵丢了脑袋。”
+
+“夫君，”西塞莉扭头冲他笑道，“三年前，恶犬克拉姆罗克取了我家所有男人的脑袋，还赌咒发誓说他们是叛国贼。”
+
+“所以如今，更不该让他取走我的和你的，”老骑士阴沉沉地答道。“这类闲事与我与你都不相干，我不掺和。”
+
+===Original===
+
+Cicely Elliott set her elbows upon her knees and her chin upon her knuckles. She gazed into the fire and grew moody, as was her wont when she had chanced to think of her menfolk that Cromwell had executed.
+
+“He might have had my head any day this four years,” she said. “And had you lost my head and me you might have had any other maid any day that sennight.”
+
+“Nay, I grow too old,” the knight answered. “A week ago I dropped my lance.”
+
+Cicely continued to gaze at nothings in the fire.
+
+“For thee,” she said scornfully to Katharine, “it were better thou hadst never been born than have meddled between kings and ministers and faiths and nuns. You are not made for this world. You talk too much. Get you across the seas to a nunnery.”
+
+===Chinese===
+
+西塞莉·埃利奥特把胳膊肘支在膝上，下巴抵着指节。她凝望着炉火，郁郁地出了神——每当不期然想起克伦威尔处决的那些亲人，她素来如此。
+
+“这四年里，随便哪一天他都能取走我的脑袋，”她说。“再说，就算你失掉了我、失掉了我的脑袋，那一礼拜里随便哪一天，你也另讨得一个姑娘。”
+
+“不，我人老了，”骑士答道。“一礼拜前比武，我还失手掉了枪。”
+
+西塞莉依旧凝望着炉火中的虚空。
+
+“至于你，”她轻蔑地对凯瑟琳说，“你与其在君王、大臣、信仰和修女中间掺和，倒不如从不曾生下来。你不是为这个世界造的人。你话太多了。渡海进修女院去吧。”
+
+===Original===
+
+Katharine looked at her pitifully.
+
+“Child,” she said, “it was not I that spoke of thy menfolk.”
+
+“Get thyself mewed up,” Cicely repeated more hotly; “thou wilt set all this world by the ears. This is no place for virtues learned from learned books. This is an ill world where only evil men flourish.”
+
+The old knight still fidgeted to be gone.
+
+===Chinese===
+
+凯瑟琳怜惜地望着她。
+
+“孩子，”她说，“提起你家男人们的，可不是我。”
+
+“把自己关起来吧，”西塞莉愈发激动地重说着；“你会把整个世界搅得鸡犬不宁。这世界容不得从书本里学来的德行。这是个恶人当道的恶世道。”
+
+老骑士依旧局促不安，一心想走。
+
+===Original===
+
+“Nay,” Katharine said seriously, “ye think I will work mine own advantage with the King. But I do swear to thee I have it not in my mind.”
+
+“Oh, swear not,” Cicely mumbled, “all the world knoweth thee to be that make of fool.”
+
+“I would well to get me made a nun—but first I will bring nunneries back from across the seas to this dear land.”
+
+Cicely laughed again—for a long and strident while.
+
+===Chinese===
+
+“不，”凯瑟琳正色道，“你们以为我要借国王谋自己的好处。可我对天起誓，我并没有这个念头。”
+
+“唉，别起誓了，”西塞莉咕哝道，“普天之下都知道，你就是那路傻瓜。”
+
+“我巴不得自己也修了道——可我要先把修女院从海外带回来，带回到这亲爱的国土上。”
+
+西塞莉又大笑起来——笑了好一阵，又长又尖利。
+
+===Original===
+
+“You will come to no nunnery if you wait till then,” she said. “Nuns without their heads have no vocation.”
+
+“When Cromwell is down, no woman again shall lose her head,” Katharine answered hotly.
+
+Cicely only laughed.
+
+“No woman again!” Katharine repeated.
+
+“Blood was tasted when first a queen fell on Tower Hill.” Cicely pointed her little finger at her. “And the taste of blood, even as the taste of wine, ensureth a certain oblivion.”
+
+===Chinese===
+
+“你要等到那时候，就一辈子进不得修女院了，”她说。“没了脑袋的修女，谈什么圣召。”
+
+“克伦威尔倒台之后，再不会有女人掉脑袋，”凯瑟琳激切地答道。
+
+西塞莉只是笑。
+
+“再不会有女人！”凯瑟琳重复道。
+
+“当头一位王后倒在塔丘（Tower Hill）上的时候，人血就已经被尝过味了。”西塞莉朝她翘起小指。“血的滋味一如酒的滋味，尝过一回，自会生出一种遗忘。”
+
+===Original===
+
+“You miscall your King,” Katharine said.
+
+Cicely laughed and answered: “I speak of my world.”
+
+Katharine’s blood came hot to her cheeks.
+
+“It is a new world from now on,” she answered proudly.
+
+===Chinese===
+
+“你这是错怪了你的国王，”凯瑟琳说。
+
+西塞莉笑着答道：“我说的是我这个世道。”
+
+一腔热血涌上了凯瑟琳的双颊。
+
+“打今往后，该是一个新世界了，”她骄傲地答道。
+
+===Original===
+
+“Till a new queen’s blood seal it an old one,” Cicely mocked her earnestness. “Hadst best get thee to a nunnery across the seas.”
+
+“The King did bid me bide here.” Katharine faltered in the least.
+
+“You have spoken of it with him?” Cicely said. “Why, God help you!”
+
+Katharine sat quietly, her fair hair gilded by the pale light of the gusty day, her lips parted a little, her eyelids drooping. It behoved her to move little, for her scarlet dress was very nice in its equipoise, and fain she was to seem fine in Privy Seal’s eyes.
+
+“This King hath a wife to his tail,” Cicely mocked her.
+
+===Chinese===
+
+“直到新王后的一腔血，又把它封回一个旧世界，”西塞莉嘲弄着她的一本正经。“你顶好还是渡海进修女院去。”
+
+“是国王吩咐我留在此地的。”凯瑟琳的话音只极轻微地一颤。
+
+“这话你跟他提过？”西塞莉说。“哎呀，上帝救救你吧！”
+
+凯瑟琳静静坐着，起风的白昼里，暗淡的天光给她的金发镀了层光；她双唇微启，眼睑低垂。她须得少动，因为那身绯红裙衫的均衡仪态极是讲究，而她一心要在御玺大人眼里显得齐整光鲜。
+
+“这位国王身后还拖着一位妻子呢，”西塞莉挖苦道。
+
+===Original===
+
+The old knight had recovered his quiet; he had his hand upon his haunch, and spoke with his air of wisdom:
+
+“I would have you to cease these talkings of dangerous things,” he said. “I am Rochford of Bosworth Hedge. I have kept my head and my lands, and my legs from chains—and how but by leaving to talk of dangerous things?”
+
+Katharine moved suddenly in her chair. This speech, though she had heard it a hundred times before, struck her now as so craven that she forgot alike her desire to keep fine and her friendship for the old man’s new wife.
+
+“Aye, you have been a coward all your life,” she said: for were not her dear nuns in Lincoln gaol, and this was a knight that should have redressed wrongs!
+
+===Chinese===
+
+老骑士已经恢复了平静；他一手扶着腰胯，带着他那副睿智的神气开口：
+
+“我劝你们休再谈这些危险的事，”他说。“我是博斯沃思树篱的罗奇福德。我保住了脑袋，保住了田产，双腿也不曾上过镣铐——若不是从不谈危险的事，哪能如此？”
+
+凯瑟琳在椅中霍然一动。这番话她从前听过上百回，此刻听来却如此怯懦，以致她连要保持仪态的心思、对老人新妇的友情，都一齐忘了。
+
+“是啊，你一辈子都是个懦夫，”她说：要知道她亲爱的修女们还身陷林肯狱中，而眼前这位骑士，本该是替人伸冤雪恨的！
+
+===Original===
+
+Old Rochford smiled with his air of tranquil wisdom and corpulent age.
+
+“I have struck good blows,” he said. “There have been thirteen ballads writ of me.”
+
+“You have kept so close a tongue,” Katharine said to him hotly, “that I know not what you love. Be you for the old faith, or for this Church of devils that Cromwell hath set up in the land? Did you love Queen Katharine or Queen Anne Boleyn? Were you glad when More died, or did you weep? Are you for the Statute of Users, or would you end it? Are you for having the Lady Mary called bastard—God pardon me the word!—or would you defend her with your life?—I do not know. I have spoken with you many times—but I do not know.”
+
+Old Rochford smiled contentedly.
+
+===Chinese===
+
+老罗奇福德微笑了，带着他那副安详睿智、发福老成的神气。
+
+“我打过漂亮仗，”他说。“写我的歌谣就有十三首。”
+
+“你守口如瓶，”凯瑟琳激切地对他说，“我都不知道你究竟爱什么。你到底是拥护旧信仰，还是拥护克伦威尔在这国土上竖起的这帮魔鬼的教会？你爱的是凯瑟琳王后（Queen Katharine），还是安妮·博林（Anne Boleyn）王后？莫尔（More）死的时候，你是欢喜，还是哭泣？你赞成《用益权法》（Statute of Users），还是要废除它？你赞成把玛丽小姐（Lady Mary）叫做私生女——上帝饶恕我说出这个词！——还是愿意以性命护卫她？——我不知道。我与你谈过多少回话——可我不知道。”
+
+老罗奇福德满意地微笑。
+
+===Original===
+
+“I have saved my head and my lands in these perilous times by letting no man know,” he said.
+
+“Aye,” Katharine met his words with scorn and appeal. “You have kept your head on your shoulders and the rent from your lands in your poke. But oh, sir, it is certain that, being a man, you love either the new ways or the old; it is certain that, being a spurred knight, you should love the old ways. Sir, bethink you and take heed of this: that the angels of God weep above England, that the Mother of God weeps above England; that the saints of God do weep—and you, a spurred knight, do wield a good sword. Sir, when you stand before the gates of Heaven, what shall you answer the warders thereof?”
+
+“Please God,” the old knight answered, “that I have struck some good blows.”
+
+“Aye; you have struck blows against the Scots,” Katharine said. “But the beasts of the field strike as well against the foes of their kind—the bull of the herd against lions; the Hyrcanian tiger against the troglodytes; the basilisk against many beasts. It is the province of a man to smite not only against the foes of his kind but—and how much the more?—against the foes of his God.”
+
+===Chinese===
+
+“在这凶险的年月，我靠谁也不让知道，才保住了脑袋和田产，”他说。
+
+“是啊，”凯瑟琳接他的话，半是鄙夷，半是恳求。“你把脑袋留在了脖子上，把田租收进了钱袋。可是唉，先生，确定无疑的是：你既然是个男人，就必定或爱新道，或爱旧道；确定无疑的是：你既然是马刺在身的骑士，就应当爱旧道。先生，你且细想，且谨记这一点：上帝的天使在英格兰上空哭泣，上帝之母在英格兰上空哭泣，上帝的圣徒在哭泣——而你，一位马刺在身的骑士，手里正握着一柄好剑。先生，等你站在天国之门前，你拿什么回答守门的天使？”
+
+“求上帝垂顾，”老骑士答道，“我打过几场漂亮仗。”
+
+“是啊，你打击过苏格兰人，”凯瑟琳说。“可是田野间的兽类，也会扑击它们族类的仇敌——牛群的公牛对狮子；希尔卡尼亚猛虎（Hyrcanian tiger）对穴居人（troglodytes）；蛇怪（basilisk）对百兽。而人的本分，不仅在于打击族类之敌，更在于——何止更甚？——打击他的上帝之敌。”
+
+===Original===
+
+In the full flow of her speaking there came in the great, blonde Margot Poins, her body-maid. She led by the hand the Magister Udal, and behind them followed, with his foxy eyes and long, smooth beard, the spy Throckmorton, vivid in his coat of green and scarlet stockings. And, at the antipathy of his approach, Katharine’s emotions grew the more harrowing—as if she were determined to shew this evil supporter of her cause how a pure fight should be waged. They moved on tiptoe and stood against the hangings at the back.
+
+She stretched out her hands to the old knight.
+
+“Here you be in a pitiful and afflicted land from which the saints have been driven out; have you struck one blow for the saints of God? Nay, you have held your peace. Here you be where good men have been sent to the block: have you decried their fates? You have seen noble and beloved women, holy priests, blessed nuns defiled and martyred; you have seen the poor despoiled; you have seen that knaves ruled by aid of the devil about a goodly king. Have you struck one blow? Have you whispered one word?”
+
+The colour rushed into Margot Poins’ huge cheeks. She kept her mouth open to drink in her mistress’s words, and Throckmorton waved his hands in applause. Only Udal shuffled in his broken-toed shoes, and old Rochford smiled benignly and tapped his chest above the chains.
+
+===Chinese===
+
+她正说得滔滔不绝，高大金发的玛戈·庞兹（Margot Poins）——她的贴身侍女——走了进来。她手里牵着乌达尔学士（Magister Udal），后面跟着密探斯罗克莫顿（Throckmorton）：一双狐狸眼，长而光滑的须髯，绿外衣、猩红长袜，鲜艳夺目。他这一到场惹起的反感，倒叫凯瑟琳的心绪愈发悲切激楚——仿佛她决意要让这个助她事业的恶徒看看，一场纯洁的战斗该如何进行。三人蹑着脚尖，靠后墙的帷幔站定。
+
+她向老骑士伸出双手。
+
+“你身在这块可怜而受难的土地上，圣徒已从这里被驱逐净尽；你可曾为上帝的圣徒打过一仗？没有，你一直缄口不言。你身在这些好人被送上断头台的地方：你可曾痛悼过他们的命运？你眼看着高贵可爱的女人们、圣洁的司铎、有福的修女遭受玷污、殉了道；你眼看着穷人被劫掠一空；你眼看着恶棍倚仗魔鬼之力，围着一位好君王当道弄权。你可曾打过一仗？你可曾低声说过一句话？”
+
+玛戈·庞兹的大脸盘涨得通红。她张着嘴，如饥似渴地啜饮女主人的每一个字；斯罗克莫顿挥舞双手，鼓噪喝彩。只有乌达尔趿着破趾的鞋蹭来蹭去，老罗奇福德则慈和地微笑着，轻叩佩链上方的胸膛。
+
+===Original===
+
+“I have struck good blows in the quarrels that were mine,” he answered.
+
+Katharine wrung her hands.
+
+“Sir, I have read it in books of chivalry, the province of a knight is to succour the Church of God, to defend the body of God, to set his lance in rest for the Mother of God; to defend noble men cast down, and noble women; to aid holy priests and blessed nuns; to succour the despoiled poor.”
+
+“Nay, I have read no books of chivalry,” the old man answered; “I cannot read.”
+
+“Ah, there be pitiful things in this world,” Katharine said, and her chest was troubled.
+
+===Chinese===
+
+“在我自己的争端里，我打过漂亮仗，”他答道。
+
+凯瑟琳绞着双手。
+
+“先生，我在骑士之书里读到过：骑士的本分，是救护上帝的教会，护卫上帝的圣体，为上帝之母架起长枪；救护跌倒的贵人与贵妇；援助圣洁的司铎与有福的修女；救助被劫掠的穷人。”
+
+“不，我没读过骑士之书，”老人答道；“我不识字。”
+
+“唉，这世上有的是可悲的事，”凯瑟琳说，胸口起伏不宁。
+
+===Original===
+
+“You should quote Hesiodus,” Cicely mocked her suddenly from her stool. “I marked this text when all my menfolk were slain: πλεἱη μὲν γὰρ γᾶια, πλεἱη δέ θὰλασσα so I have laughed ever since.”
+
+Upon her, too, Katharine turned.
+
+“You also,” she said; “you also.”
+
+“No, before God, I am no coward,” Cicely Elliott said. “When all my menfolk were slain by the headsman something broke in my head, and ever since I have laughed. But before God, in my way I have tried to plague Cromwell. If he would have had my head he might have.”
+
+===Chinese===
+
+“你该引赫西俄德（Hesiodus）才对，”西塞莉忽然从小凳上挖苦道。“我家男人们被杀光的时候，我记住了这节文字：πλεἱη μὲν γὰρ γᾶια, πλεἱη δέ θὰλασσα（大地盈盈，沧海盈盈）——所以打那以后，我就一直笑。”
+
+凯瑟琳也转向了她。
+
+“你也是，”她说；“你也是。”
+
+“不，我对天起誓，我不是懦夫，”西塞莉·埃利奥特说。“我家男人们被刽子手杀尽的那一天，我脑子里有什么东西折断了，打那以后我就一直在笑。可是对天起誓，我也用我自己的法子与克伦威尔为难过。他若想要我的脑袋，原可以拿去。”
+
+===Original===
+
+“Yet what hast thou done for the Church of God?” Katharine said.
+
+Cicely Elliott sprang to the floor and raised her hands with such violence that Throckmorton moved swiftly forward.
+
+“What did the Church of God for me?” she cried. “Guard your face from my nails ere you ask me that again. I had a father; I had two brothers; I had two men I loved passing well. They all died upon one day upon the one block. Did the saints of God save them? Go see their heads upon the gates of York?”
+
+“But if they died for God His pitiful sake,” Katharine said—“if they did die in the quarrel of God’s wounds—”
+
+Cicely Elliott screamed, with her hands above her head.
+
+===Chinese===
+
+“那你又为上帝的教会做过什么呢？”凯瑟琳说。
+
+西塞莉·埃利奥特从凳上跳起，双手扬起得那样猛，斯罗克莫顿都赶忙抢上前去。
+
+“上帝的教会为我做过什么？”她喊道。“你再多问一遍这话之前，先防着你的脸，别挨我的指甲。我有一位父亲；我有两个兄弟；我有两个我深爱至极的男人。他们在同一天、同一座断头台上死去。上帝的圣徒救他们了吗？去约克（York）的城门上看看他们的头颅吧？”
+
+“可倘若他们是为悲悯的上帝而死，”凯瑟琳说——“倘若他们当真是为上帝圣伤的争端而死——”
+
+西塞莉·埃利奥特双手举过头顶，尖声喊道：
+
+===Original===
+
+“Is that not enow? Is that not enow?”
+
+“Then it is I, not thou, that love them,” Katharine said; “for I, not thou, shall carry on the work for which they died.”
+
+“Oh gaping, pink-faced fool!” Cicely Elliott sneered at her.
+
+She began to laugh, holding her black sides in, her face thrown back. Then she closed her mouth and stood smiling.
+
+===Chinese===
+
+“这还不够吗？这还不够吗？”
+
+“那么爱他们的是我，不是你，”凯瑟琳说；“因为接续他们舍生之业的，是我，不是你。”
+
+“噢，你这瞪着眼的粉脸傻瓜！”西塞莉·埃利奥特讥诮她。
+
+她笑了起来，双手按住黑衣的腰胁，仰面向天。随后她合上嘴，站着微笑。
+
+===Original===
+
+“You were made for a preacher, coney,” she said. “Fine to hear thee belabouring my old, good knight with doughty words.”
+
+“Gibe as thou wilt; scream as thou wilt—” Katharine began. Cicely Elliott tossed in on her words:
+
+“My head ached so. I had the right of it to scream. I cannot be minded of my menfolk but my head will ache. But I love thy fine preaching. Preach on.”
+
+Katharine raised herself from her chair.
+
+===Chinese===
+
+“你天生是个传道士，小兔子，”她说。“听你用铿锵的言辞敲打我这匹老好骑士，真叫人受用。”
+
+“随你讥笑；随你尖叫——”凯瑟琳才开了口。西塞莉·埃利奥特截住她的话头：
+
+“我头疼得那样厉害。我要尖叫，是我有理。我一想到我家男人们，头就疼。可我喜欢你那番漂亮的布道。接着讲吧。”
+
+凯瑟琳从椅上直起身来。
+
+===Original===
+
+“Words there must be that will move thee,” she said, “if God will give them to me.”
+
+“God hath withdrawn Himself from this world,” Cicely answered. “All mankind goeth a-mumming.”
+
+“It was another thing that Polycrates said.” Katharine, in spite of her emotion, was quick to catch the misquotation.
+
+“Coney,” Cicely Elliott answered, “all men wear masks; all men lie; all men desire the goods of all men and seek how they may get them.”
+
+“But Cromwell being down, these things shall change,” Katharine answered. “*Res, aetas, usus, semper aliquid apportent novi.*”
+
+===Chinese===
+
+“总会有能打动你的话，”她说，“只要上帝肯把它们赐给我。”
+
+“上帝已经从这个世界隐退了，”西塞莉答道。“全人类都戴起假面游逛去了。”
+
+“波利克拉特斯（Polycrates）说的可是另一回事。”尽管心潮激荡，凯瑟琳仍一眼抓住了这句引文的错处。
+
+“小兔子，”西塞莉·埃利奥特答道，“人人都戴假面；人人都撒谎；人人都贪图他人的财物，处心积虑想要攫取。”
+
+“可是克伦威尔一旦倒台，这些都会改变，”凯瑟琳答道。“*Res, aetas, usus, semper aliquid apportent novi.*（事势、年岁、习尚，总会带来些新东西。）”
+
+===Original===
+
+Cicely Elliott fell back into her chair and laughed.
+
+“What are we amongst that multitude?” she said. “Listen to me: When my menfolk were cast to die, I flew to Gardiner to save them. Gardiner would not speak. Now is he Bishop of Winchester—for he had goods of my father’s, and greased with them the way to his bishop’s throne. Fanshawe is a goodly Papist; but Cromwell hath let him have goods of the Abbey of Bright. Will Fanshawe help thee to bring back the Church? Then he must give up his lands. Will Cranmer help thee? Will Miners? Coney, I loved Federan, a true man: Miners hath his land today, and Federan’s mother starves. Will Miners help thee to gar the King do right? Then the mother of my love Federan must have Miners’ land and the rents for seven years. Will Cranmer serve thee to bring back the Bishop of Rome? Why, Cranmer would burn.”
+
+“But the poorer sort—” Katharine said.
+
+“There is no man will help thee whose help will avail,” Cicely mocked at her. “For hear me: No man now is up in the land that hath not goods of the Church; fields of the abbeys; spoons made of the parcel gilt from the shrines. There is no rich man now but is rich with stolen riches; there is no man now up that was not so set up. And the men that be down have lost their heads. Go dig in graves to find men that shall help thee.”
+
+===Chinese===
+
+西塞莉·埃利奥特仰跌回椅中大笑。
+
+“在那芸芸新物之中，我们又算得了什么？”她说。“听我说：我家男人们被送去受死的时候，我飞奔去求加德纳（Gardiner）救他们。加德纳不肯开口。如今他做了温彻斯特主教（Bishop of Winchester）——因为他握有我父亲的产业，拿这些产业铺路抹油，润滑了他登上主教宝座的路。范肖（Fanshawe）是个虔诚的教皇派；可克伦威尔让他领了布赖特修道院（Abbey of Bright）的产业。范肖肯帮你把教会迎回来吗？那他就得交出田产。克兰麦肯帮你吗？迈纳斯（Miners）肯吗？小兔子，我爱过费德兰（Federan），那是个忠贞的人：迈纳斯如今占着他的田地，费德兰的母亲在挨饿。迈纳斯肯帮你叫国王秉公行事吗？那我亲爱的费德兰的母亲，就得拿回迈纳斯的田产和七年的地租。克兰麦肯为你效力，把罗马主教迎回来吗？哼，克兰麦自己都要上火刑柱的。”
+
+“可是贫寒之辈——”凯瑟琳说。
+
+“没有一个肯帮你的人，他的帮助会顶用，”西塞莉挖苦她。“听我说：如今这国里得势的人，没有一个手里没有教会的产业、修道院的田庄、用圣龛上拆下来的镀金什物熔铸的汤匙。如今的富人，无一不是靠窃来的钱财致富；如今得势的人，无一不是这么被扶起来的。而失势的人，都已掉了脑袋。你到坟坑里去挖吧，看能不能挖出肯帮你的人来。”
+
+===Original===
+
+“Cromwell shall fall ere May goeth out,” Katharine said.
+
+“Well, the King dotes upon thy sweet face. But Cromwell being down, there will remain the men he hath set up. Be they lovers of the old faith, or thee? Now, thy pranks will ruin all alike.”
+
+“The King is minded to right these wrongs,” Katharine protested hotly.
+
+“The King! The King!” Cicely laughed. “Thou lovest the King. … Nay an thou lovest the King. … But to be enamoured of the King. … And the King enamoured of thee … why, this pair of lovers cast adrift upon the land—”
+
+===Chinese===
+
+“五月还没过完，克伦威尔就要倒台，”凯瑟琳说。
+
+“好吧，国王是溺爱你那张甜脸。可克伦威尔倒台之后，他扶起来的人还在。他们是爱旧信仰，还是爱你？听好：你这些胡闹，只会把两边一齐断送。”
+
+“国王有心匡正这些冤屈，”凯瑟琳热切地抗辩道。
+
+“国王！国王！”西塞莉笑了。“你爱国王。……不，倘若你不过是爱国王……。可若说是迷恋上了国王……而国王又迷恋着你……嗐，这一对恋人，就此漂泊无依，落在这片国土上——”
+
+===Original===
+
+Katharine said:
+
+“Belike I am enamoured of the King: belike the King of me, I do not know. But this I know: he and I are minded to right the wrongs of God.”
+
+Cicely Elliott opened her eyes wide.
+
+“Why, thou art a very infectious fanatic!” she said. “You may well do these things. But you must shed much blood. You must widow many men’s wives. Body of God! I believe thou wouldst.”
+
+===Chinese===
+
+凯瑟琳说：
+
+“或许我是迷恋国王：或许国王迷恋我，我不知道。但我知道的是：他和我都存心要匡正上帝所受的冤屈。”
+
+西塞莉·埃利奥特睁圆了眼睛。
+
+“嗐，你可真是个带传染性的狂信之徒！”她说。“这些事你说不定真做得成。可你得流许多血。你得叫许多男人的妻子守寡。上帝的圣体！我相信你真干得出来。”
+
+===Original===
+
+“God forbid it!” Katharine said. “But if He so willeth it, *fiat voluntas*.”
+
+“Why, spare no man,” Cicely answered. “Thou shalt not very easily escape.”
+
+It was at this point that the magister was moved to keep no longer silence.
+
+“Now, by all the gods of high Olympus!” he cried out, “such things shall not be alleged against me. For I do swear, before Venus and all the saints, that I am your man.”
+
+===Chinese===
+
+“上帝不容！”凯瑟琳说。“可倘若这是他的旨意，*fiat voluntas*（愿他的旨意成就）。”
+
+“嗐，那就谁也不必饶过，”西塞莉答道。“你自己未必能轻易脱身。”
+
+直到这时，那位学士才动了意，再不能缄默。
+
+“喂，凭高耸的奥林匹斯（Olympus）山上诸神起誓！”他喊道，“这种罪名可不能安到我头上。维纳斯（Venus）和诸圣在上，我敢发誓：我是听凭你们差遣的人。”
+
+===Original===
+
+Nevertheless, it was Margot Poins, wavering between her love for her magister and her love for her mistress, that most truly was carried away by Katharine’s eloquence.
+
+“Mistress,” she said, and she indicated both the magister and his tall and bearded companion, “these two have made up a pretty plot upon the stairs. There are in it papers from Cleves and a matter of deceiving Privy Seal and thou shouldst be kept in ignorance asking to—to—”
+
+Her gruff voice failed and her blushes overcame her, so that she wanted for a word. But upon the mention of papers and Privy Seal the old knight fidgeted and faltered:
+
+“Why, let us begone.” Cicely Elliott glanced from one to the other of them with a malicious glee, and Throckmorton’s eyes blinked sardonically above his beard.
+
+===Chinese===
+
+然而，真正让凯瑟琳的雄辩卷了去的，还是玛戈·庞兹——她在对学士的痴情与对女主人的忠爱之间摇摆不定。
+
+“小姐，”她说，一面指了指学士和他那位高大多须的同伴，“这两个人在楼梯上定下了一个挺妙的阴谋。里面有克莱夫斯（Cleves）的文书，还有瞒哄御玺大人的勾当，还不许你知道，要你——要你——”
+
+她那粗嘎的嗓音断了，红晕漫了上来，把那个词堵在了喉咙里。可一提到文书和御玺大人，老骑士便局促起来，结结巴巴地说：
+
+“嗳，咱们还是走吧。”西塞莉·埃利奥特怀着恶意的欢畅，把众人挨个儿扫了一眼；斯罗克莫顿须髯上方的那双眼，讥诮地眨动。
+
+---
+
+===Original===
+
+It had been actually upon the stairs that he had come upon the magister, newly down from his horse, and both stiff and bruised, with Margot Poins hanging about his neck and begging him to spare her a moment. Throckmorton crept up the dark stairway with his shoes soled with velvet. The magister was seeking to disengage himself from the girl with the words that he had a treaty form of the Duke of Cleves in his bosom and must hasten on the minute to give it to her mistress.
+
+“Before God!” Throckmorton had said behind his back, “ye will do no such thing,” and Udal had shrieked out like a rabbit caught by a ferret in its bury. For here he had seemed to find himself caught by the chief spy of Privy Seal upon a direct treason against Privy Seal’s self.
+
+But, dragging alike the terrified magister and the heavy, blonde girl who clung to him out from the dark stairhead into the corridor, where, since no one could come upon them unseen or unheard, it was the safest place in the palace to speak, Throckmorton had whispered into his ear a long, swift speech in which he minced no matters at all.
+
+The time, he said, was ripe to bring down Privy Seal. He himself—Throckmorton himself—loved Kat Howard with a love compared to which the magister’s was a rushlight such as you bought fifty for a halfpenny. Privy Seal was ravening for a report of that treaty. They must, before all things, bring him a report that was false. For, for sure, upon that report Privy Seal would act, and, if they brought him a false report, Privy Seal would act falsely.
+
+===Chinese===
+
+说来，他正是在楼梯上撞见那位学士的。学士才下了马，浑身僵痛，带着跌打的淤伤，玛戈·庞兹正吊在他脖子上，央他匀给她片刻工夫。斯罗克莫顿蹬着天鹅绒贴底的鞋，悄悄爬上黑暗的楼梯。学士正竭力从姑娘身边脱身，口口声声说他怀里有一份克莱夫斯公爵（Duke of Cleves）的条约文书，须得立刻赶去呈给小姐。
+
+“对天起誓！”斯罗克莫顿在他背后说，“这事你做不成。”乌达尔登时尖叫起来，像被雪貂堵在洞里的兔子。因为在他看来，这正撞在御玺大人的头号密探手里，犯下的是干犯御玺大人本人的大逆之罪。
+
+但斯罗克莫顿把吓坏了的学士，连同攀住他不放的沉重金发姑娘，一齐从黑暗的楼梯口拖进走廊——在那里，谁都休想不被看见、不被听见地凑近他们，因而正是宫中最保险的谈话之地——随后附着他耳朵，急促地低声说了一大篇，半点也不含糊其辞。
+
+他说，扳倒御玺大人的时机已经成熟。他本人——斯罗克莫顿本人——爱凯特·霍华德（Kat Howard），那份爱比起学士的来，恰似一支灯芯草烛，半便士能买五十支的那种。御玺大人正眼巴巴地催要那份条约的禀报。他们头一等要紧的事，便是给他送上一份假的禀报。因为千真万确，御玺大人必照禀报行事；他们若送去一份假禀报，御玺大人行事也就落了假。
+
+===Original===
+
+Udal stood perfectly still, looking at nothing, his thin brown hand clasped round his thin brown chin.
+
+“But, above all,” Throckmorton had concluded, “show ye no papers to Kat Howard. For it is very certain that she will have no falsehoods employed to bring down Privy Seal, though she hate him as the Assyrian cockatrice hateth the symbol of the Cross.”
+
+“Sir Throckmorton,” Margot Poins had uttered, “though ye be a paid spy, ye speak true words there.”
+
+He pulled his beard and blinked at her.
+
+===Chinese===
+
+乌达尔一动不动地站着，目无所视，一只瘦而黄的手拢着瘦而黄的下巴。
+
+“不过，顶要紧的一桩，”斯罗克莫顿收尾道，“休把文书给凯特·霍华德看。因为千真万确，她断不肯用欺骗的手段去扳倒御玺大人，尽管她恨他，恨得像亚述的蛇怪（cockatrice）恨十字圣号一样。”
+
+“斯罗克莫顿爵士，”玛戈·庞兹当时说，“你虽是个领钱的密探，这话倒说得真。”
+
+他捋着胡子，冲她直眨眼。
+
+===Original===
+
+“I am minded to reform,” he said. “Your mistress hath worked a miracle of conversion in me.”
+
+She shrugged her great fair shoulders at this, and spoke to the magister:
+
+“It is very true,” she said, “that this spying knight affects my mistress. But whether it be for the love of virtue, or for the love of her body, or because the cat jumps that way and there he observeth fortune to rise, I leave to God who reads all hearts.”
+
+“There speaks a wench brought up and taught by Protestants,” Throckmorton gibed pleasantly at her; “or ye have caught the trick of Kat Howard, who, though she be a Papist as good as I, yet prates virtue like a Lutheran.”
+
+===Chinese===
+
+“我有意改邪归正了，”他说。“你家小姐在我身上行了一场皈依的奇迹。”
+
+听了这话，她耸了耸那对宽大的白肩膀，转而对学士说：
+
+“这位刺探的骑士倾慕我家小姐，倒是千真万确，”她说。“可他究竟是为了爱德行，还是为了爱她的身子，还是只因猫儿往那边跳、他看出运气要从那边升起来，这我就留给洞察万心的上帝去断定了。”
+
+“这一听就是个新教徒养大、调教出来的丫头，”斯罗克莫顿和气地打趣她；“要不然，就是你学会了凯特·霍华德的腔调——她虽是个不逊于我的教皇派，讲起德行来却活像个路德派。”
+
+===Original===
+
+“Ye lie!” Margot said; “my mistress getteth her virtue from good letters.”
+
+Throckmorton smiled at her again.
+
+“Wench,” he said, “in all save doctrine, this Kat Howard and her learning are nearer Lutheran than of the old faith.”
+
+With his malice he set himself to bewilder Margot. They made a little, shadowy knot in the long corridor. For he wished to give Udal, who in his long gown stood deaf-faced, like a statue of contemplation, the time to come to a conclusion.
+
+“Why, you are a very mean wag,” Margot said. “I have heard my uncle—who is, as ye wot, a Protestant and a printer—I have heard him speak of Luther and of Bucer and of the word of God and suchlike canting books, but never once of Seneca and Tully, that my mistress loves.”
+
+===Chinese===
+
+“你撒谎！”玛戈说；“我家小姐的德行，是从圣贤书里得来的。”
+
+斯罗克莫顿又朝她笑了笑。
+
+“丫头，”他说，“除了教义，这位凯特·霍华德和她的学问，处处都更近于路德派，而不是旧信仰。”
+
+他存着歹意，存心要搅得玛戈晕头转向。三人在长廊里结成影子似的一小簇。因为他要给乌达尔一点工夫去拿定主意——那位学士一身长袍，一张恍若不闻的脸，立在那里像一尊沉思的雕像。
+
+“嗳，你可真是个刻薄的促狭鬼，”玛戈说。“我听我叔叔说过——你们知道，他是个新教徒，又是个印书的——我听他讲过路德（Luther）、布塞尔（Bucer）、上帝的话语和诸如此类的说教之书，可从没听他提起过我家小姐心爱的塞内卡和塔利。”
+
+===Original===
+
+“Why, ye are learning the trick of tongues,” Throckmorton mocked. “Please God, when your mistress cometh to be Queen—may He send it soon!—there shall be such a fashion and contagion of talking—”
+
+Having his eyes on Udal, he broke off suddenly, and said with a harsh sharpness:
+
+“I have given you time to make a resolution. Speak quickly. Will you come into our boat with us that will bring down Privy Seal?”
+
+Udal winced, but Throckmorton held him by the wrist.
+
+“Then unpouch quickly thy Cleves papers,” he said; “we have but a little time to turn them round.”
+
+===Chinese===
+
+“嗳，你倒学得舌上生风了，”斯罗克莫顿揶揄道。“上帝保佑，等你家小姐做了王后——愿上帝早日成全！——世人怕要掀起一场谈吐的时髦与瘟疫——”
+
+他眼睛盯着乌达尔，忽然顿住，声色峻厉地说：
+
+“拿主意的时间，我已经给了你了。快说。你可愿上我们的船，同我们一道扳倒御玺大人？”
+
+乌达尔畏缩了一下，斯罗克莫顿却攥紧了他的手腕。
+
+“那就快把你的克莱夫斯文书从袋里掏出来吧，”他说；“工夫不多，容我们把它摆弄摆弄。”
+
+===Original===
+
+Udal’s thin hand sought nervously the opening of his jerkin beneath his gown: he drew it back, moved it forward again, and stood quivering with doubt.
+
+Throckmorton stood vaingloriously back upon his feet and combed his great beard with his white fingers.
+
+“Magister,” he uttered triumphantly, “well you wot that such a man as you cannot plot for himself alone; you will make naught of your treasure trove save a cleft neck!”
+
+And, furtively, cringing back into the dark hangings, a bent, broken figure like a miser unpouching his gold, Udal undid his breast lacings.
+
+===Chinese===
+
+乌达尔那只瘦手慌慌地摸向长袍底下紧身衣的开口：又缩回来，又探上去，站在那里，犹疑得浑身发颤。
+
+斯罗克莫顿自得地向后一站，用白净的手指梳理着他的长须。
+
+“学士，”他得意扬扬地说，“你心里雪亮，像你这样的人，独自一人是玩不转阴谋的；你守着这批掘到的窖藏，到头来除了脖颈开裂，什么也捞不着！”
+
+于是乌达尔偷偷摸摸、畏畏缩缩地退进昏暗的帷幔里，一个佝偻毁损的身影，像掏出窖金的守财奴，解开了胸前的系带。
+
+---
+
+===Original===
+
+It was hot from this colloquy that Margot Poins had led the two men in upon her mistress in her large dim room. Because she hated the great spy, since he loved Kat Howard and had undone many good men with false tales, she had not been able to keep her tongue from seeking to wound him.
+
+“Ye are too true to mix in plots,” she brought out gruffly.
+
+Cicely Rochford came close to Katharine and measured her neck with the span of her small hand.
+
+“There is room!” she said. “Hast a long and a straight neck.”
+
+===Chinese===
+
+玛戈·庞兹正是憋着这一场密谈的火气，才把两个男人领进那间大而昏暗的屋子来见女主人的。因为她恨这位大密探——他倾慕凯特·霍华德，又用假话毁过许多好人——所以她的舌头怎么也忍不住，非要刺他一下。
+
+“你为人太‘忠直’，掺和不进阴谋，”她粗声粗气地顶出来。
+
+西塞莉·罗奇福德凑近凯瑟琳，用她那只小手一拃一拃地量她的脖颈。
+
+“还有富余！”她说。“你这脖子又长又直。”
+
+===Original===
+
+Her husband muttered that he liked not these talkings. By diligent avoidance of such, he had kept his own hair and neck uncut in troublesome times.
+
+“I will take thee to another place,” Cicely threw at him over her shoulder. “Shalt kiss me in a dark room. It is very certain maids’ talk is no fit hearing for thy jolly old ears.”
+
+She took him delicately at the end of his short white beard between her long finger and thumb, and, with her high and mincing step, led him through the door.
+
+“God save this room, where all the virtues bide!” she cried out, and drew her overskirt closer to her as she passed near the great, bearded spy.
+
+===Chinese===
+
+她丈夫咕哝说，他不爱听这些话。靠着勤谨规避这类谈论，他才在这多事的年月里保住了自己的头发和脖颈，不曾受剪。
+
+“我带你另寻个地方去，”西塞莉回头丢给他一句。“到一间黑屋子里亲我去。姑娘家的话题，你那对快活的老耳朵听不得，这是板上钉钉的事。”
+
+她用长长的拇指示指优雅地拈住他那撮短白须的末梢，迈着她那高抬轻落、扭捏作态的碎步，领他出了门。
+
+“上帝保佑这间屋子，诸德毕集之地！”她高声说，走过那位大胡子密探身边时，把罩裙往身前拢了拢。
+
+===Original===
+
+Katharine turned and faced Throckmorton.
+
+“It is even as the maid saith,” she uttered. “I am too true to mix in plots.”
+
+“Neither will ye give us to death!” Throckmorton faced her back so that she paused for breath, and the pause lasted a full minute.
+
+“Sir,” she said, “I do give you a fair and a full warning that, if you do plot against Privy Seal, and if knowledge of your plotting cometh to mine ears—though I ask not to know of them—I will tell of your plottings—”
+
+“Oh, before God!” Udal cried out, “I have suckled you with learned writers; I have carried letters for you; will you give me to die?” and Margot wailed from a deep chest: “The magister so well hath loved thee. Give him not into die hands of Cur Crummock!—would I had never told thee that they plotted!”
+
+===Chinese===
+
+凯瑟琳转过身，正对着斯罗克莫顿。
+
+“正如这姑娘所说，”她说。“我为人太忠直，掺和不进阴谋。”
+
+“你也断不会把我们送去受死！”斯罗克莫顿迎头顶了回来，呛得她停下来喘息，这一停足足有一分钟。
+
+“先生，”她说，“我给你一个光明磊落、完完全全的警告：倘若你们当真图谋反对御玺大人，而你们的图谋又传进我的耳朵——虽则我并不想去知道这些事——我就会把你们的图谋说出去——”
+
+“哦，对天起誓！”乌达尔喊道，“我拿博学文豪的著作哺乳过你；我为你传递过书信；你要送我去死吗？”玛戈也从胸腔深处哀哀地哭喊：“学士他是那样深地爱着你。别把他交到恶犬克拉姆罗克的手里！——我恨不得从没告诉过你他们在图谋！”
+
+===Original===
+
+“Fool!” Throckmorton said; “it is to the King she will go with her tales.” He sat down upon her yellowwood table and swung one crimson leg before the other, laughing gleefully at Katharine’s astonished face.
+
+“Sir,” she said at last; “it is true that I will go, not to my lord Privy Seal, but to the King.”
+
+Throckmorton held up one of his white hands to the light and, with the other, smoothed down its little finger.
+
+“See you?” he gibed softly at Margot. “How better I guess this thing, mistress, than thou. For I do know her better.”
+
+Katharine looked at him with a soft glance and said pitifully:
+
+===Chinese===
+
+“蠢货！”斯罗克莫顿说；“她是带着这些话到国王那里去。”他在那张黄杨木桌上坐下，一条猩红长腿在另一条前悠来悠去，对着凯瑟琳惊愕的脸，欢欢喜喜地笑。
+
+“先生，”她终于说；“我确实要去——不去御玺大人老爷那里，而去见国王。”
+
+斯罗克莫顿举起一只白手照着光，用另一只手抚平它的小指。
+
+“瞧见了吧？”他轻声揶揄玛戈。“这桩事，我猜你家小姐的心思，可比你猜得准。因为我更了解她。”
+
+凯瑟琳柔柔地看了他一眼，怜悯地说：
+
+===Original===
+
+“Nevertheless, what shall it profit thee if I take a tale of thy treasons to the King’s Highness?”
+
+Throckmorton sprang from the table and clapped his heels together on the floor.
+
+“It shall get me made an earl,” he said. “The King will do that much for the man that shall rid him of his minister.” He reflected foxily and for a quick moment. “Before God!” he said, “take this tale to the King, for it is the true tale: That the Duke of Cleves seeks, in France, to have done with his alliance. He will no more cleave to his brother-in-law, but will make submission to the Emperor and to Rome!”
+
+He paused, and then finished:
+
+===Chinese===
+
+“可是，即便我把你们叛逆的勾当奏与国王陛下，这于你又有何益处呢？”
+
+斯罗克莫顿从桌上跳下，两个脚跟在地板上咔的一碰。
+
+“这会给我挣来一顶伯爵冠，”他说。“对那个替国王甩脱了大臣的人，国王自会赏这份恩典。”他狐狸似的飞快盘算了一下。“对天起誓！”他说，“就把这个信儿拿去献给国王吧，因为这信儿是真的：克莱夫斯公爵正想在法国终结他的盟约。他再不肯依附他的姐夫了，他要向皇帝和罗马俯首称臣！”
+
+他顿了顿，又补上一句：
+
+===Original===
+
+“For that news the King shall love you much more than before. But God help me! it takes thee the more out of my reach!”
+
+As they left the room to go to the audience with Cromwell, Katharine, squaring the frills of her hood behind her back, could hear Margot Poins grumbling to the magister:
+
+“After these long days ye ha’ time for five minutes to hold my hand,” and the magister, perturbed and fumbling in his bosom, muttered:
+
+“Nay, I have no minutes now. I must write much in Latin ere thy mistress return.”
+
+===Chinese===
+
+“有了这个信儿，国王会比从前更加爱你。可是上帝救救我吧！这一来，你从我手心里溜得更远了！”
+
+他们出屋去晋见克伦威尔的时候，凯瑟琳一面把头巾的褶边在脑后抻平，一面听见玛戈·庞兹向学士嘟囔：
+
+“等了这么些长的日子，你倒有五分钟工夫来握握我的手，”而那位学士心乱如麻，在怀里摸索着，喃喃道：
+
+“不，我如今一分钟也没有了。你家小姐回来之前，我得用拉丁文写好多东西呢。”
+
+### VI / 六
+
+===Original===
+"By God," Wriothesley said when she entered the long gallery where the men were. "This is a fair woman!"
+
+She had command of her features, and her eyes were upon the ground; it was a part of a woman's upbringing to walk well, and her masters had so taught her when she had lived with her grandmother, the old duchess. Not the tips of her shoes shewed beneath the zigzag folds of her russet-brown underskirt; the tips of her scarlet sleeves netted with gold touched the waxed wood of the floor; her hood fell behind to the ground, and her fair hair was golden where the sunlight fell on it with a last, watery ray.
+
+Upon Privy Seal she raised her eyes; she bent her knees so that her gown spread out all around her when she curtsied, and, having arranged it with a slow hand, she came to her height again, rustling as if she rose from a wave.
+
+"Sir," she said, "I come to pray you to right a great wrong done by your servants."
+===Chinese===
+“上帝在上，”她走进众人所在的长廊时，赖奥思利（Wriothesley）说道，“好一位美人！”
+
+她仪容自持，双目低垂；步态端雅本是女子教养的一部分，幼时住在祖母——那位老公爵夫人——府中，教习们便这样调教过她。锯齿形的褐黄衬裙底下，不露半点鞋尖；金线织网的猩红衣袖，袖梢轻拂着打过蜡的地板；头巾向后垂落在地，最后一缕清濛似水的夕晖洒落之处，她那头金发灿然如金。
+
+她举目望向御玺大人（Privy Seal）；屈膝行礼时双膝一屈，裙裾便在四围铺展开来，再以一只徐缓的手将它抚平，随即又直起身来，窸窣作响，宛若自浪花中升起。
+
+“阁下，”她说，“我此来是恳求您昭雪一桩大冤屈，它是您的仆从造下的。”
+===Original===
+"By God!" Wriothesley said, "she speaks high words."
+
+"Madam Howard," Cromwell answered—and his eyes graciously dwelt upon her tall form. She had clasped her hands before her lap and looked into his face. "Madam Howard, you are more learned in the better letters than I; but I would have you call to memory one Pancrates, of whom telleth Lucian. Being in a desert or elsewhere, this magician could turn sticks, stocks and stakes into servants that did his will. Mark you, they did his will—no more and no less."
+
+"Sir," Katharine said, "ye have better servants than ever had Pancrates. They do more than your behests."
+
+Cromwell bent his back, stretched aside his white hand and smiled still.
+===Chinese===
+“上帝在上！”赖奥思利说，“她说的话口气不小。”
+
+“霍华德小姐（Madam Howard），”克伦威尔（Cromwell）答道——一双眼睛和颜悦色地在她颀长的身姿上流连。她双手交叠搭在裙前，直望着他的脸。“霍华德小姐，论高文雅字你比我博学得多；可我要请你记起一个名叫潘克拉特斯（Pancrates）的人，卢奇安（Lucian）讲过他的故事。这位术士无论身处荒漠还是别处，都能把木棍、树桩、木橛变成听他号令的仆从。你要留意，他们只行他的意旨——不多，也不少。”
+
+“阁下，”凯瑟琳（Katharine）说，“您的仆从比潘克拉特斯的还要能干。他们所做的，超出了您的吩咐。”
+
+克伦威尔弓起脊背，把那只白手伸向一旁，依旧微笑着。
+===Original===
+"Ye trow truth," he said. "Yet ye do me wrong; for had I the servants of Pancrates, assuredly he should hear no groans of injustice from men of good will."
+
+"It is too good hearing," Katharine said gravely. "This is my tale—"
+
+Once before she had trembled in this man's presence, and still she had a catching in the throat as her eyes measured his face. She was mad to do right and to right wrongs, yet in his presence the doing of the right, the righting of wrongs, seemed less easy than when she stood before any other man. "Sir," she uttered, "I have thought ye have done ill afore now. I am nowise certain that ye thought your ill-doing an evil. I beseech you for a patient hearing."
+
+But, though she told her story well—and it was an old story that she had learned by heart—she could not be rid of the feeling that this was a less easy matter than it had seemed to her, to call Cromwell accursed. She had a moving tale of wrongs done by Cromwell's servant, Dr. Barnes, a visitor of a church in Lincolnshire near where her home had been. For the lands had been taken from a little priory upon an excuse that the nuns lived a lewd life; and so well had she known the nuns, going in and out of the convent every weekday, that well she knew the falseness of Cromwell's servant's tale.
+===Chinese===
+“你说的是实话，”他说。“可你冤枉了我；因为倘若我有潘克拉特斯那样的仆从，善心的人们断不至于向我发出冤屈的呻吟。”
+
+“这话听来太好了，”凯瑟琳正色道。“我的情由是这样的——”
+
+从前她曾在这人面前颤栗过一回；此刻，当她的目光量度着他的脸时，喉咙里仍是一阵发紧。她一心痴狂于行正道、雪冤屈，可站在这人面前，行正道、雪冤屈，竟比站在任何别人面前都更觉艰难。“阁下，”她低声道，“往昔我总以为您行了恶事。至于您可曾把自己的恶行看作恶，我全然无从断定。我恳求您耐心垂听。”
+
+只是，纵然她讲得头头是道——那原是她背得烂熟的一段旧事——她却总甩不脱一种感觉：指斥克伦威尔为可咒诅的，做起来远比她原先想象的艰难。她手中有一段动人心曲的冤情，讲的是克伦威尔的仆从巴恩斯博士（Dr. Barnes）所行的冤屈之事；此人曾奉派做视察员，视察林肯郡（Lincolnshire）一处教会，那地方邻近她旧日的家。原来那所小修院的田产，是借一个口实夺去的——说是修女们过着淫佚的日子；而她同那些修女相知极深，平日里天天进出那所修院，因此她深知克伦威尔仆从的谰言是何等虚妄。
+===Original===
+"Sir," she said to Cromwell, "mine own foster-sister had the veil there; mine own mother's sister was there the abbess." She stretched out a hand. "Sir, they dwelled there simply and godly, withdrawn from the world; succouring the poor; weaving of fine linens, for much flax grew upon those lands by there; and praying God and the saints that blessings fall upon this land."
+
+Wriothesley spoke to her slowly and heavily:
+
+"Such little abbeys ate up the substance of this land in the old days. Well have we prospered since they were done away who ate up the fatness of this realm. Now husbandmen till their idle soil and cattle are in their buildings."
+
+"Gentleman whose name I know not," she turned upon him, "more wealth and prosperity God granted us in answer to their prayers than could be won by all the husbandmen of Arcadia and all the kine of Cacus. God standeth above all men's labours." But Cromwell's servants had sworn away the lands of the small abbey, and now the abbess and her nuns lay in gaol accused—and falsely—of having secreted an image of Saint Hugh to pray against the King's fortunes.
+===Chinese===
+“阁下，”她对克伦威尔说，“我自己的乳姊妹在那边受了面纱；我母亲的亲姊妹在那边做院长。”她伸出一只手。“阁下，她们在那里简朴而敬虔地度日，远离尘嚣；周济穷人；织造上好的麻布——那一带的田地多产亚麻；又祈祷上帝与众圣徒，求福泽降于这片国土。”
+
+赖奥思利慢腾腾、沉甸甸地对她开口：
+
+“这类小修院，往日里把这片国土的家底吃了个干净。自从铲除了这些吸尽王国膏脂的东西，我们是何等昌盛。如今庄稼汉耕着从前抛荒的土壤，牛畜也进了他们的棚厩。”
+
+“名姓我尚不知晓的先生，”她转身向他道，“上帝为应允她们的祈祷而赐给我们的富足与昌隆，胜过阿卡迪亚（Arcadia）全部农夫、卡库斯（Cacus）全数牛群所能挣得。上帝高踞于众人的劳作之上。”可克伦威尔的仆从们起誓作证，夺走了那所小修院的田产；如今院长和她的修女们身陷囹圄，被控——纯属诬控——私藏一尊圣休（Saint Hugh）的圣像，用来祈祷禳夺国王的气运。
+===Original===
+"Before God," she said, "and as Christ is my Saviour, I saw and make deposition that these poor simple women did no such thing but loved the King as he had been their good father. I have seen them at their prayers. Before God, I say to you that they were as folk astonished and dismayed; knowing so little of the world that ne one ne other knew whence came the word that had bared them to the skies. I have seen them—I."
+
+"Where went they?" Wriothesley said; "what worked they?"
+
+"Gentleman," she answered; "being cast out of their houses and their veils, they knew nowhither to go; homes they had none; they lived with their own hinds in hovels, like frightened lambs, the saints their pastors being driven from their folds."
+
+"Aye," Wriothesley said grimly, "they cumbered the ground; they did meet in knots for mutinies."
+===Chinese===
+“当着上帝，”她说，“基督既是我的救主，我亲眼所见，并愿就此作证：这些可怜淳朴的妇人绝无此事，她们爱戴国王，如同爱戴自己的慈父。我见过她们祈祷。当着上帝，我对你们说，她们有如惊骇失措的人们；于世事所知如此之少，以致这一个、那一个都说不出来，那道剥去她们衣饰、把她们抛向天日的号令究竟从何而来。我亲眼见过她们——是我。”
+
+“她们去了哪里？”赖奥思利问；“做了什么营生？”
+
+“先生，”她答道，“被逐出了屋舍、剥去了头巾，她们无所投奔；家园尽失，只得同自家旧日的农仆同居陋室，像受惊的羊羔——这些圣洁的牧者，已被逐出了自己的羊栏。”
+
+“不错，”赖奥思利冷冷地说，“她们白占地土；还成群结伙，聚众谋乱。”
+===Original===
+"God had appointed them the duty of prayer," Katharine answered him. "They met and prayed in sheds and lodges of the house that had been theirs, poor ghosts revisiting and bewailing their earthly homes. I have prayed with them."
+
+"Ye have done a treason in that day," Wriothesley answered.
+
+"I have done the best that ever I did for this land," she met him fully. "I prayed naught against the King and the republic. I have prayed you and your like might be cast down. So do I still. I stand here to avow it. But they never did, and they do lie in gaol." She turned again upon Cromwell and spoke piteously from her full throat. "My lord," she cried. "Soften your heart and let the wax in your ears melt so that ye hear. Your servants swore falsely when they said these women lived lewdly; your men swore falsely when they said that these women prayed treasonably. For the one count they took their lands and houses; for the other they lay them in the gaols. Sir, my lord, your servants go up and down this land; sir, my lord, they ride rich men with boots of steel and do strangle the poor with gloves of iron. I do think ye know they do it; I do pray ye know not. But, sir, if ye will right this wrong I will kiss your hands; if you will set up again these homes of prayer I will take a veil, and in one of them spend my days praying that good befall you and yours." She paused in her speaking and then began again: "Before I came here I had made me a fair speech. I have forgot it, and words come haltingly to me. Sirs, ye think I seek mine own aggrandisement; ye think I do wish ye cast down. Before God, I wish ye were cast down if ye continue in these ways; but I have prayed to God who sent the Pentecostal fires, to give me the gift of tongues that shall soften your hearts—"
+
+Cromwell interrupted her, smiling that Venus, who made her so fair, gave her no need of a gift of tongues, and Minerva, who made her so learned, gave her no need of fairness. For the sake of the one and the other, he would very diligently enquire into these women's courses. If they ha been guiltless, they should be richly repaid; if they ha been guilty, they should be pardoned.
+===Chinese===
+“上帝派给她们的职分本就是祈祷，”凯瑟琳答他道。“她们在原属于自家的棚屋里、看林小舍里聚会祈祷，像可怜的幽魂，重访并哀哭自己在尘世的家园。我曾同她们一道祈祷。”
+
+“那么你那一天便行了叛逆，”赖奥思利答道。
+
+“我为这片国土所做的，再没有比那更好的了，”她迎面顶了回去。“我不曾祈祷任何祸事降于国王和国家。我祈祷的，是愿你和你这等人被扳倒。如今依然如此。我站在这里，直认不讳。可她们从未如此，如今却身在狱中。”她又转向克伦威尔，用满腔的喉音凄然说道。“大人，”她喊道，“软化您的心吧，教您耳中的蜡熔化，好教您听见。您的仆从起假誓，说这些妇人淫佚度日；您的人起假誓，说这些妇人祈祷叛逆。凭着前一条罪名，他们夺了她们的田产屋舍；凭着后一条，他们把她们投进监牢。阁下，大人，您的仆从在全国各地横行往来；阁下，大人，他们用钢靴踢刺富人，用铁手套扼杀穷人。我想您是知道他们这般行事的；我又祈愿您并不知道。可是，阁下，您若肯昭雪这桩冤屈，我愿亲吻您的双手；您若肯重建这些祈祷之家，我愿领受头巾，在其中一所里度过我的岁月，祈祷福善降于您和您一家。”她话说到此停了停，又重新开口：“来此之前，我原已备好一篇漂亮的言辞。如今忘了个干净，言语到口也变得踉跄。诸位，你们以为我在谋自身的显达；你们以为我一心盼着你们倾覆。当着上帝，你们若在这些路上走下去，我确愿你们倾覆；但我已向那位降下五旬节火焰的上帝祈祷，求他赐我舌音的恩赐，好软化你们的心——”
+
+克伦威尔打断了她，含笑说：维纳斯（Venus）把她造得这般美貌，她无需舌音的恩赐；密涅瓦（Minerva）把她造得这般博学，她无需美貌。看在这一位与那一位的份上，他愿极其勤勉地查究这些妇人的行止。倘若她们无辜，必获厚偿；倘若她们有罪，亦当蒙赦。
+===Original===
+Katharine flushed with a hot anger.
+
+"Ye are a very craven lord," she said. "If you may find them guilty, you shall have my head. But if you do find them innocent and shield them not, I swear I will strive to have thine." Anger made her blue eyes dilate. "Have you no bowels of compassion for the right? Ye treat me as a fair woman—but I speak as a messenger of the King's, that is God's, to men who too long have hardened their hearts."
+
+Throckmorton laid back his head and laughed suddenly at the ceiling; Cranmer crossed himself; Wriothesley beat his heel upon the floor and shrugged his shoulders bitterly—but Lascelles, the Archbishop's spy, kept his eyes upon Throckmorton's face with a puzzled scrutiny.
+
+"Why now does that man laugh?" he asked himself. For it seemed to him that by laughing Throckmorton applauded Katharine Howard. And indeed, Throckmorton applauded Katharine Howard. As policy her speech was neither here nor there, but as voicing a spirit, infectious and winning to men's hearts, he saw that such speaking should carry her very far. And, if it should embroil her more than ever with Cromwell, it would the further serve his adventures. He was already conspiring to betray Cromwell, and he knew that, very soon now, Cromwell must pierce his mask of loyalty; and the more Katharine should have cast down her glove to Cromwell, the more he could shelter behind her; and the more men she could have made her friends with her beauty and her fine speeches, the more friends he too should have to his back when the day of discovery came. In the meantime he had in his sleeve a trick that he would speedily play upon Cromwell, the most dangerous of any that he had played. For below the stairs he had Udal, with his news of the envoy from Cleves to France, and with his copies of the envoy's letters. But, in her turn, Katharine played him, unwittingly enough, a trick that puzzled him.
+===Chinese===
+凯瑟琳因一阵灼怒涨红了脸。
+
+“您是个十足怯懦的大人，”她说。“您若能判她们有罪，便取我的头颅去。可您若查明她们无辜，却不出手庇护，我发誓必尽力取您的。”怒气令她一双蓝眸睁大。“您竟没有一点恻隐之心，顾念正义么？你们把我当作一个美人来对待——可我是以国王的、也就是上帝的信使的身份，向这些把心肠硬化得太久的人说话。”
+
+斯罗克莫顿（Throckmorton）仰起头，对着天花板突然大笑起来；克兰麦（Cranmer）画了个十字；赖奥思利用脚跟敲着地板，辛酸地耸了耸肩——唯有拉塞尔斯（Lascelles），大主教的密探，目光带着困惑的审视，一直停在斯罗克莫顿脸上。
+
+“这人此刻为何发笑？”他暗自问。因为在他看来，斯罗克莫顿这一笑，是在为凯瑟琳·霍华德（Katharine Howard）喝彩。而斯罗克莫顿也确实在为凯瑟琳·霍华德喝彩。论权谋，她这番话本不算什么；可作为心声的吐露——一种能感染人、赢得人心的精神——他看出这样的言辞必将带她走得极远。而且，倘若这使她与克伦威尔结下的纠葛比以往更深，那便越发有助于成全他的营谋。他已在密谋背弃克伦威尔，而且他知道，用不了多久，克伦威尔必会识破他忠诚的假面；凯瑟琳向克伦威尔掷下的手套掷得越多，他便越能在她身后藏身；她以美貌和妙语结交的朋友越多，待败露之日到来时，他背后便也有更多的朋友。眼下他袖中还藏着一着棋，很快便要在克伦威尔身上施展——那是他行过的手段中最危险的一着。因为楼梯底下有他安排的乌达尔（Udal），带着克莱夫斯（Cleves）使节前往法兰西的消息，以及使节书信的抄件。可是轮到凯瑟琳，她也全然无意地耍了他一着，令他大惑不解。
+===Original===
+"Bones of St. Nairn!" he said; "she has him to herself. What mad prank will she play now?"
+
+Katharine had drawn Cromwell to the very end of the gallery.
+
+"As I pray that Christ will listen to my pleas when at the last I come to Him for pardon and comfort," she said, "I swear that I will speak true words to you."
+
+He surveyed her, plump, alert, his lips moving one upon the other. He brought one white soft hand from behind his back to play with the furs upon his chest.
+===Chinese===
+“圣内恩（St. Nairn）的遗骨在上！”他说；“她把他一个人拉走了。她这会子又要耍什么疯花样？”
+
+凯瑟琳已把克伦威尔引到了长廊的尽头。
+
+“正如我祈求基督，待我末日到他面前求赦免与安慰时，垂听我的恳求，”她说，“我发誓我必对你说真话。”
+
+他端详着她，丰腴、机警，嘴唇一张一翕地互相厮磨。他从背后抽出一只白嫩柔软的手，抚弄胸前的皮裘。
+===Original===
+"Why, I believe you are a very earnest woman," he said.
+
+"Then, sir," she said, "understand that your sun is near its setting. We rise, we wane; our little days do run their course. But I do believe you love your King his cause more than most men."
+
+"Madam Howard," he said, "you have been my foremost foe."
+
+"Till five minutes agone I was," she said.
+===Chinese===
+“唔，我相信你是位极恳切的妇人，”他说。
+
+“那么，阁下，”她说，“请明白：您的太阳已近西沉。我们升起，又亏缺；我们短促的日子自会走完它的行程。可我确信，您爱您君王的事业，胜过大多数人。”
+
+“霍华德小姐，”他说，“你一向是我最凶的敌人。”
+
+“五分钟以前是的，”她说。
+===Original===
+He wondered for a moment if she were minded to beg him to aid her in growing to be Queen; and he wondered too how that might serve his turn. But she spoke again:
+
+"You have very well served the King," she said. "You have made him rich and potent. I believe ye have none other desire so great as that desire to make him potent and high in this world's gear."
+
+"Madam Howard," he said calmly, "I desire that—and next to found for myself a great house that always shall serve the throne as well as I."
+
+She gave him the right to that with a lowering of her eyebrows.
+===Chinese===
+他一时纳闷，她是否有意求他助她登上后位；也琢磨着这对自己的图谋可能有什么用处。可她又开口了：
+
+“你侍奉国王侍奉得极好，”她说。“你使他富足而强大。我相信，除了使他在这尘世的财货中强大而尊荣之外，你再没有别的心愿有如此之大。”
+
+“霍华德小姐，”他平静地说，“我渴望如此——其次，是为自己创立一个伟大的家族，永远像我一样效忠这王座。”
+
+她垂了垂眉梢，认可了此言不虚。
+===Original===
+"I too would see him a most high prince," she said. "I would see him shed lustre upon his friends, terror upon his foes, and a great light upon this realm and age."
+
+She paused to touch him earnestly with one long hand, and to brush back a strand of her hair. Down the gallery she saw Lascelles moving to speak with Throckmorton and Wriothesley holding the Archbishop earnestly by the sleeve.
+
+"See," she said, "you are surrounded now by traitors that will bring you down. In foreign lands your cause wavers. I tell you, five minutes agone I wished you swept away."
+
+Cromwell raised his eyebrows.
+===Chinese===
+“我也愿看见他成为极尊贵的君王，”她说。“我愿看见他光辉洒于朋友，威怖加于仇敌，把一片大光明照在这个国度与这个时代之上。”
+
+她停了停，用一只纤长的手恳切地碰了碰他，又把一绺头发掠向脑后。长廊那头，她看见拉塞尔斯走向斯罗克莫顿说话，赖奥思利则恳切地拉住大主教的衣袖。
+
+“看，”她说，“您如今已被叛徒团团围住，他们会把您扳倒。在外国，您的事业正摇摇欲坠。我告诉您，五分钟之前，我还巴不得您被扫除净尽。”
+
+克伦威尔扬了扬眉毛。
+===Original===
+"Why, I knew that this was difficult fighting," he said. "But I know not what giveth me your good wishes."
+
+"My lord," she answered, "it came to me in my mind: What man is there in the land save Privy Seal that so loveth his master's cause?"
+
+Cromwell laughed.
+
+"How well do you love this King," he said.
+===Chinese===
+“唔，我早知道这是一场艰难的争战，”他说。“可我不明白，是什么叫您对我怀有这般好意。”
+
+“大人，”她答道，“我心里忽然想到：这国土之上，除了御玺大人，还有哪个人如此爱戴他主公的事业？”
+
+克伦威尔笑了。
+
+“你爱这位国王爱得多深啊，”他说。
+===Original===
+"I love this King; I love this land," she said, "as Cato loved Rome or Leonidas his realm of Sparta."
+
+Cromwell pondered, looking down at his foot; his lips moved furtively, he folded his hand inside his sleeves; and he shook his head when again she made to speak. He desired another minute for thought.
+
+"This I perceive to be the pact you have it in your mind to make," he said at last, "that if you come to sway the King towards Rome I shall still stay his man and yours?"
+
+She looked at him, her lips parted with a slight surprise that he should so well have voiced thoughts that she had hardly put into words. Then her faith rose in her again and moved her to pitiful earnestness.
+===Chinese===
+“我爱这位国王；我爱这片国土，”她说，“如加图（Cato）之爱罗马，如列奥尼达（Leonidas）之爱他的斯巴达之邦。”
+
+克伦威尔沉思着，低头望住自己的脚；嘴唇偷偷翕动，一只手拢进袖中；当她再要开口时，他摇了摇头。他还想要一分钟来思量。
+
+“我看出来了，你心里想订的是这样一纸盟约，”他终于说道，“倘若你来打动国王，使他倒向罗马，我依然既做他的臣仆，又做你的人，是也不是？”
+
+她望着他，双唇微张，略感诧异：她尚未形诸言语的心思，他竟替她说得这样分明。随即她的信念重新升起，令她显出一种令人怜惜的恳切。
+===Original===
+"My lord," she uttered, and stretched out one hand. "Come over to us. 'Tis such great pity else—'tis such pity else."
+
+She looked again at Throckmorton, who, in the distance, was surveying the Archbishop's spy with a sardonic amusement, and a great mournfulness went through her. For there was the traitor and here before her was the betrayed. Throckmorton had told her enough to know that he was conspiring against his master, and Cromwell trusted Throckmorton before any man in the land; and it was as if she saw one man with a dagger hovering behind another. With her woman's instinct she felt that the man about to die was the better man, though he were her foe. She was minded—she was filled with a great desire to say: "Believe no word that Throckmorton shall tell you. The Duke of Cleves is now abandoning your cause." That much she had learnt from Udal five minutes before. But she could not bring herself to betray Throckmorton, who was a traitor for the sake of her cause. "'Tis such pity," she repeated again.
+
+"Good wench," Cromwell said, "you are indifferent honest; but never while I am the King's man shall the Bishop of Rome take toll again in the King's land."
+
+She threw up her hands.
+===Chinese===
+“大人，”她低声道，伸出一只手。“到我们这边来吧。不然太可惜了——实在太可惜了。”
+
+她又望了一眼斯罗克莫顿——他正在远处，带着讥诮的兴味打量着大主教的密探——一阵深广的哀伤掠过她全身。因为叛徒在那里，受叛的人就在她眼前。斯罗克莫顿告诉过她的，已足够令她明白：他正在密谋反对他的主公；而克伦威尔信任斯罗克莫顿，胜过国中任何一人。这就仿佛她看见一个人手持匕首，悬在另一个人的背后。她凭女人的直觉感到，那个将死之人倒是更好的那个人，尽管他是她的仇敌。她有心——她满心渴望地说：“斯罗克莫顿将来对您说的话，一句也不要信。克莱夫斯公爵如今正在背弃您的事业。”这层消息是她五分钟前刚从乌达尔那里得来的。可她终究不能出卖斯罗克莫顿——他是为了她的事业才做叛徒的。“实在太可惜了，”她又把这话重复了一遍。
+
+“好姑娘，”克伦威尔说，“你也还算诚实；可只要我一天是国王的人，罗马主教（Bishop of Rome）便休想在国王的国土上再抽一文税。”
+
+她两手一扬。
+===Original===
+"Alack!" she said, "shall not God and His Son our Saviour have their part of the King's glory?"
+
+"God is above us all," he answered. "But there is no room for two heads of a State, and in a State is room but for one army. I will have my King so strong that ne Pope ne priest ne noble ne people shall here have speech or power. So it is now; I have so made it, the King helping me. Before I came this was a distracted State; the King's writ ran not in the east, not in the west, not in the north, and hardly in the south parts. Now no lord nor no bishop nor no Pope raises head against him here. And, God willing, in all the world no prince shall stand but by grace of this King's Highness. This land shall have the wealth of all the world; this King shall guide this land. There shall be rich husbandmen paying no toll to priests, but to the King alone; there shall be wealthy merchants paying no tax to any prince nor emperor, but only to this King. The King's court shall redress all wrongs; the King's voice shall be omnipotent in the council of the princes."
+
+"Ye speak no word of God," she said pitifully.
+
+"God is very far away," he answered.
+===Chinese===
+“唉！”她说，“上帝和他的圣子、我们的救主，难道就不该在国王的荣耀里有一份么？”
+
+“上帝高于我们众人，”他答道。“可一个国家容不下两个元首，一个国家也只容得下一支军队。我要我的国王强大到这般地步：在这里，无论教皇还是教士，无论贵族还是平民，谁也不得有言语，谁也不得有权柄。如今已然如此；这是我造成的，国王助了我一臂之力。我来之前，这是一片四分五裂的邦国；国王的敕令在东部行不通，在西部行不通，在北部行不通，南部各处也几乎行不通。如今这里再没有哪个勋贵、哪个主教、哪个教皇敢抬头反对他。而且，上帝若愿，普天之下的君王，非仰仗这位国王陛下的恩典，无一能屹立。这片国土将拥有全世界的财富；这位国王将引领这片国土。将会有富足的农夫，不向教士纳税，只向国王一人纳税；将会有殷实的商人，不向任何君侯或皇帝缴税，只向这位国王缴税。国王的法庭将昭雪一切冤屈；国王的声音在列侯的议事会上将无所不能。”
+
+“您没有一句说的是上帝，”她凄然道。
+
+“上帝非常遥远，”他答道。
+===Original===
+"Sir, my lord," she cried, and brushed again the tress from her forehead. "Ye have made this King rich with gear of the Church: if ye will be friends with me ye shall make this King a pauper to repay; ye have made this King stiffen his neck against God's Vicegerent: if you and I shall work together ye shall make him re-humble himself. Christ the King of all the world was a pauper; Christ the Saviour of all mankind humbled Himself before God that was His Saviour."
+
+Cromwell said "Amen."
+
+"Sir," she said again; "ye have made this King rich, but I will give to him again his power to sleep at night; ye have made this realm subject to this King, but, by the help of God, I will make it subject again to God. You have set up here a great State, but oh, the children of God do weep since ye came. Where is a town where lamentation is not heard? Where is a town where no orphan or widow bewails the day that saw your birth?" She had sobs in her voice and she wrung her hands. "Sir," she cried, "I say you are as a dead man already—your day of pride is past, whether ye aid us or no. Set yourself then to redress as heartily as ye have set yourself in the past to make sad. That land is blest whose people are happy; that State is aggrandised whence there arise songs praising God for His blessings. You have built up a great city of groans; set yourself now to build a kingdom where 'Praise God' shall be sung. It is a contented people that makes a State great; it is the love of God that maketh a people rich."
+
+Cromwell laughed mirthlessly:
+===Chinese===
+“阁下，大人，”她喊道，又把额前那绺头发掠开。“您用教会的资财使这位国王富足：您若肯与我为友，便当教这位国王偿还，纵使因此沦为乞丐；您教这位国王硬起脖颈，对抗上帝的代治者（God's Vicegerent）：您我若肯同心协力，便当教他重新自卑。基督是全世界的君王，尚且是一个乞丐；基督是全人类的救主，尚且在上帝——他自己的救主——面前屈身自卑。”
+
+克伦威尔说：“阿们。”
+
+“阁下，”她又说；“您使这位国王富足，可我要还给他夜里安眠的力量；您使这个邦国臣服于这位国王，可倚仗上帝之力，我要使它重新臣服于上帝。您在这里建立了一个伟大的国家，可是唉，自从您来，上帝的儿女一直在哭泣。哪一座城听不见哀哭？哪一座城里，没有孤儿寡妇咒诅您降生的那一天？”她声音里带着呜咽，双手绞在一处。“阁下，”她喊道，“我说，您已经是个死人了——无论您助不助我们，您骄傲的日子已经过去。那么就请您用心去昭雪冤屈吧，像您从前用心使人悲苦那样。人民快乐的国土是有福的；那升起颂赞上帝洪福之歌的邦国，才是得尊荣的邦国。您已筑起一座哀叹的大城；如今就请您动手，建一个国度，让人在其中歌唱‘当赞美上帝’。使邦国强盛的是知足的人民；使人民富足的是对上帝的爱。”
+
+克伦威尔毫无笑意地笑了：
+===Original===
+"There are forty thousand men like Wriothesley in England," he said. "God help you if you come against them; there are forty times forty thousand and forty times that that pray you not again to set disorder loose in this land. I have broken all stiff necks in this realm. See you that you come not against some yet." He stopped, and added: "Your greatest foes should be your own friends if I be a dead man as you say." And he smiled at her bewilderment when he had added: "I am your bulwark and your safeguard."
+
+… "For, listen to me," he took up again his parable. "Whilst I be here I bear the rancour of your friends' hatred. When I am gone you shall inherit it."
+
+"Sir," she said, "I am not here to hear riddles, but here I am to pray you seek the right."
+
+"Wench," he said pleasantly, "there are in this world many rights—you have yours; I mine. But mine can never be yours nor yours mine. I am not yet so dead as ye say; but if I be dead, I wish you so well that I will send you a phial of poison ere I send to take you to the stake. For it is certain that if you have not my head I shall have yours."
+===Chinese===
+“英格兰有四万个赖奥思利这样的人，”他说。“你若与他们对上，愿上帝救助你；还有四十个四万、再加四十倍之众的人，祈祷你莫要再在这片国土上放纵祸乱。这个国里所有硬着的脖颈，我都已折断。你可当心，莫要再去撞上其中一根。”他停了停，又补上一句：“倘若我果真如你所说是个死人，那头一等害你的仇敌，就该是你自己的朋友。”补罢这句，他望着她的惶惑微笑了：“我正是你的壁垒，你的保障。”
+
+……“因为，听我说，”他又接上他的譬喻。“只要我在此一日，你那些朋友的怨毒便由我承受；我一去，便由你承继。”
+
+“阁下，”她说，“我到这里不是来听谜语的；我到这里，是恳求您寻求正道。”
+
+“姑娘，”他和颜悦色地说，“这世上有许多种正道——你有你的，我有我的。可我的永远成不了你的，你的也永远成不了我的。我还不像你说的那样是个死人；不过我若死了，我巴不得你好，会先送你一小瓶毒药，然后才差人来拿你上火刑柱。因为显而易见：你若取不了我的头，我便要取你的。”
+===Original===
+She looked at him seriously, though the tears ran down her cheeks.
+
+"Sir," she uttered, "I do take you to be a man of your word. Swear to me, then, that if upon the fatal hill I do save you your life and your estates, you will nowise work the undoing of the Church in time to come."
+
+"Madam Queen that shall be," he said, "an ye gave me my life this day, tomorrow I would work as I worked yesterday. If ye have faith of your cause I have the like of mine."
+
+She hung her head, and said at last:
+===Chinese===
+她定定地望着他，泪水却顺着双颊淌下。
+
+“阁下，”她低声道，“我看您是个言而有信的人。那么请向我起誓：倘若在那致命的山坡上，我保住了您的性命与家业，您来日也决计不做倾覆教会之事。”
+
+“未来的王后夫人，”他说，“纵使你今日留我性命，明日我仍行我昨日所行。你若对你的事业有信心，我对我的事业亦有同样的信心。”
+
+她垂下头，终于说道：
+===Original===
+"Sir, an ye have a little door here at the gallery end I will go out by it"; for she would not again face the men who made the little knot before the window. He moved the hangings aside and stood before the aperture smiling.
+
+"Ye came to ask a boon of me," he said. "Is it your will still that I grant it?"
+
+"Sir," she answered, "I asked a boon of you that I thought you would not grant, so that I might go to the King and shew him your evil dealings with his lieges."
+
+"I knew it well," he said. "But the King will not cast me down till the King hath had full use of me."
+===Chinese===
+“阁下，倘若长廊尽头有一扇小门，我便从那里出去”；因为她不愿再面对聚在窗前的那一小簇人。他把帷幔掀到一旁，含笑立在洞口前。
+
+“你来向我讨一份恩典，”他说。“如今还愿我应允么？”
+
+“阁下，”她答道，“我向您讨的那份恩典，我原以为您必不肯应允，好教我得以去见国王，把您苛待他子民的劣迹呈给他看。”
+
+“我很清楚，”他说。“可国王不会扳倒我，除非国王已把我用了个尽。”
+===Original===
+"You have a very great sight into men's minds," she uttered, and he laughed noiselessly once again.
+
+"I am as God made me," he said. Then he spoke once more. "I will read your mind if you will. Ye came to me in this crisis, thinking with yourself: Liars go unto the King saying, 'This Cromwell is a traitor; cast him down, for he seeks your ill.' I will go unto the King saying, 'This Cromwell grindeth the faces of the poor and beareth false witness. Cast him down, though he serve you well, since he maketh your name to stink to heaven.' So I read my fellow-men."
+
+"Sir," she said, "it is very true that I will not be linked with liars. And it is very true that men do so speak of you to the King's Highness."
+
+"Why," he answered her debonairly, "the King shall listen neither to them nor to you till the day be come. Then he will act in his own good way—upon the pretext that I be a traitor, or upon the pretext that I have borne false witness, or upon no pretext at all."
+===Chinese===
+“您把人的心思看得透极了，”她低声道；他又一次无声地笑了。
+
+“我是上帝造成的这个样子，”他说。接着他又开口。“你若愿意，我便读一读你的心思。值此危局你来见我，心里自忖：撒谎的人去见国王说，‘这个克伦威尔是个叛徒；扳倒他吧，因为他谋害你。’我也要去见国王说，‘这个克伦威尔磨尽了穷人的脸面，又作假见证。扳倒他吧，纵使他尽忠侍奉你，只因他叫你的名声臭到了天上。’我便是这样读我的同类的。”
+
+“阁下，”她说，“真的，我不愿与撒谎的人为伍。也是真的，人们确实这样在国王陛下面前说起您。”
+
+“唔，”他潇洒不羁地答她，“不到那日子来临，国王既不听他们的，也不听你的。到那时，他自会以他自己的妙法行事——借口我是叛徒，或借口我作了伪证，或者根本不要任何借口。”
+===Original===
+"Nevertheless will I speak for the truth that shall prevail," she answered.
+
+"Why, God help you!" was his rejoinder.
+
+---
+===Chinese===
+“尽管如此，我仍要为那终将得胜的真理说话，”她答道。
+
+“唔，愿上帝救助你吧！”这是他的回敬。
+
+---
+===Original===
+Going back to his friends in the window Cromwell meditated that it was possible to imagine a woman that thought so simply; yet it was impossible to imagine one that should be able to act with so great a simplicity. On the one hand, if she stayed about the King she should be his safeguard, for it was very certain that she should not tell the King that he was a traitor. And that above all was what Cromwell had to fear. He had, for his own purposes, so filled the King with the belief that treachery overran his land, that the King saw treachery in every man. And Cromwell was aware, well enough, that such of his adherents as were Protestant—such men as Wriothesley—had indeed boasted that they were twenty thousand swords ready to fall upon even the King if he set against the reforming religion in England. This was the greatest danger that he had—that an enemy of his should tell the King that Privy Seal had behind his back twenty thousand swords. For that side of the matter Katharine Howard was even a safeguard, since with her love of truth she would assuredly combat these liars with the King.
+
+But, on the other hand, the King had his superstitious fears; only that night, pale, red-eyed and heavy, and being unable to sleep, he had sent to rouse Cromwell and had furiously rated him, calling him knave and shaking him by the shoulder, telling him for the twentieth time to find a way to make a peace with the Bishop of Rome. These were only night-fears—but, if Cleves should desert Henry and Protestantism, if all Europe should stand solid for the Pope, Henry's night-fears might eat up his day as well. Then indeed Katharine would be dangerous. So that she was indeed half foe, half friend.
+
+It hinged all upon Cleves; for if Cleves stood friend to Protestantism the King would fear no treason; if Cleves sued for pardon to the Emperor and Rome, Henry must swing towards Katharine. Therefore, if Cleves stood firm to Protestantism and defied the Emperor, it would be safe to work at destroying Katharine; if not, he must leave her by the King to defend his very loyalty.
+
+The Archbishop challenged him with uplifted questioning eyebrows, and he answered his gaze with:
+===Chinese===
+回到窗前友朋中间，克伦威尔心中思量：设想一个想得这般单纯的女子，尚属可能；要设想一个行起来竟能这般单纯的女子，却断无可能。一方面，她若留在国王身边，便是他的一道保障，因为十分确定，她绝不会去对国王说他是个叛徒。而克伦威尔最怕的，恰恰莫过于此。为了自己的目的，他曾把国王灌得满心都是叛逆遍布国土的信念，以致国王在每个人身上都看见叛逆。而克伦威尔心里也很有数：他的党羽中那些新教徒——诸如赖奥思利之流——确曾夸口，说他们是两万柄利剑，倘若国王在英格兰与革新的信仰为敌，他们连国王本人也准备扑击。这是他所面临的最大危险——他的哪个仇敌去告诉国王：御玺大人背后藏着两万柄剑。就这一层而言，凯瑟琳·霍华德反倒是一道保障，因为她热爱真相，必定会在国王面前与这班撒谎的人相抗。
+
+可另一方面，国王也有他迷信的恐惧；就在那天夜里，他面色苍白、两眼赤红、昏沉欲坠，又不能成眠，便差人唤醒克伦威尔，狠狠地申斥了他一顿，骂他无赖，抓着他的肩膀摇晃，第二十遍命他想出法子去与罗马主教议和。这些不过是夜里的恐惧——可倘若克莱夫斯弃亨利与新教而去，倘若全欧同心合意拥护教皇，亨利的夜惧便可能把他的白昼也吞噬掉。到那时，凯瑟琳才真正危险。如此说来，她确实半是敌，半是友。
+
+一切全系于克莱夫斯；因为克莱夫斯若与新教修好，国王便不惧任何叛逆；克莱夫斯若向皇帝与罗马乞恕，亨利便必须转向凯瑟琳。因此，克莱夫斯若坚守新教、抗命皇帝，他便可放手设法除掉凯瑟琳；若不然，他就只得让她留在国王身边，由她去卫护他的忠诚。
+
+大主教扬起探询的眉毛向他质问，他便以这样的话回答他的注视：
+===Original===
+"God help ye, goodman Bishop; it were easier for thee to deal with this maid than for me. She would take thee to her friend if thou wouldst curry with Rome."
+
+"Aye," Cranmer answered. "But would Rome have truck with me?" and he shook his head bitterly. He had been made Archbishop with no sanction from Rome.
+
+Cromwell turned upon Wriothesley; the debonair smile was gone from his face; the friendly contempt that he had for the Archbishop was gone too; his eyes were hard, cruel and red, his lips hardened.
+
+"Ye have done me a very evil turn," he said. "Ye spoke stiff-necked folly to this lady. Ye shall learn, Protestants that ye are, that if I be the flail of the monks I may be a hail, a lightning, a bolt from heaven upon Lutherans that cross the King."
+===Chinese===
+“愿上帝救助你，好主教；同这姑娘打交道，你比我来得容易。你若肯向罗马讨好，她便要引你为友了。”
+
+“是啊，”克兰麦答道。“可罗马肯与我打交道么？”他辛酸地摇了摇头。他之就任大主教，并未得到罗马的认可。
+
+克伦威尔转向赖奥思利；脸上那温文潇洒的笑容不见了，对大主教那份善意的轻蔑也不见了；他双眼坚硬、残酷而赤红，嘴唇绷紧了。
+
+“你坑苦了我，”他说。“你对这位小姐说了硬着脖颈的昏话。你们这些新教徒会明白：我既是鞭笞修士的连枷，便也可以是冰雹、是闪电、是自天上劈落、击打忤逆国王之路德宗信徒的一道霹雳。”
+===Original===
+The hard malice of his glance made Wriothesley quail and flush heavily.
+
+"I thought ye had been our friend," he said.
+
+"Wriothesley," Cromwell answered, "I tell thee, silly knave, that I be friend only to them that love the order and peace I have made, under the King's Highness, in this realm. If it be the King's will to stablish again the old faith, a hammer of iron will I be upon such as do raise their heads against it. It were better ye had never been born, it were better ye were dead and asleep, than that ye raised your heads against me." He turned, then he swung back with the sharpness of a viper's spring.
+
+"What help have I had of thee and thy friends? I have bolstered up Cleves and his Lutherans for ye. What have he and ye done for me and my King? Your friend the Duke of Cleves has an envoy in Paris. Have ye found for why he comes there? Ye could not. Ye have botched your errand to Paris; ye have spoken naughtily in my house to a friend of the King's that came friendlily to me." He shook a fat finger an inch from Wriothesley's eyes. "Have a care! I did send my visitors to smell out treason among the convents and abbeys. Wait ye till I send them to your conventicles! Ye shall not scape. Body of God! ye shall not scape."
+===Chinese===
+他眼中那股硬辣的恶意，令赖奥思利畏缩了，涨红了脸。
+
+“我原以为您是我们的朋友，”他说。
+
+“赖奥思利，”克伦威尔答道，“我告诉你，蠢货：我只做一种人的朋友——他们爱我奉国王陛下之名在这个国家建立的秩序与和平。倘若国王的旨意是重立旧信仰，我便要做一柄铁锤，砸向一切向它抬头的人。你们宁可不曾生在世上，宁可死了长眠，也强似向我抬起头来。”他转过身去，随即又像蝰蛇弹击一般迅猛地转回来。
+
+“你和你的朋友们给过我什么助力？为了你们，我撑持着克莱夫斯和他那班路德宗信徒。他和你们又为我和我的国王做过什么？你们的朋友克莱夫斯公爵在巴黎有一位使节。你们可曾查明他到那里所为何来？你们查明不了。你们把去巴黎的差使办糟了；还在我的宅邸里口出恶言，顶撞了一位本着好意来见我的国王的朋友。”他把一根肥指头伸到离赖奥思利双眼一寸的地方摇晃。“当心！我确曾差我的巡查官们到各修院庵堂去嗅出叛逆。等着瞧吧，看我几时差他们去查你们的私会！你们休想逃脱。上帝的圣体在上！你们休想逃脱。”
+===Original===
+He placed a heavy hand upon Throckmorton's shoulder.
+
+"I would I had sent thee to Paris," he said. "No envoy had come there whose papers ye had not seen. I warrant thou wouldst have ferreted them through."
+
+Throckmorton's eyes never moved; his mouth opened and he spoke with neither triumph nor malice:
+
+"In very truth, Privy Seal," he said, "I have ferreted through enow of them to know why the envoy came to Paris."
+===Chinese===
+他把一只沉甸甸的手按在斯罗克莫顿肩上。
+
+“我倒悔不曾派你去巴黎，”他说。“那里来的使节，没有一份文书是你们见不着的。我担保你准能把它们通统翻个透。”
+
+斯罗克莫顿的眼睛纹丝不动；他张开嘴，语气里既无得意，也无恶意：
+
+“实实在在，御玺大人，”他说，“我翻过的文书尽够了，足知那使节为何事去的巴黎。”
+===Original===
+Cromwell kept his hands still firm upon his spy's shoulder whilst the swift thoughts ran through his mind. He scowled still upon Wriothesley.
+
+"Sir," he said, "ye see how I be served. What ye could not find in Paris my man found for me in London town." He moved his face round towards the great golden beard of his spy. "Ye shall have the farms ye asked me for in Suffolk," he said. "Tell me now wherefore came the Cleves envoy to France. Will Cleves stay our ally, or will he send like a coward to his Emperor?"
+
+"Privy Seal," Throckmorton answered expressionlessly—he fingered his beard for a moment and felt at the medal depending upon his chest—"Cleves will stay your friend and the King's ally."
+
+A great sigh went up from his three hearers at Throckmorton's lie; and impassive as he was, Throckmorton sighed too, imperceptibly beneath the mantle of his beard. He had burned his boats. But for the others the sigh was of a great contentment. With Cleves to lead the German Protestant confederation, the King felt himself strong enough to make headway against the Pope, the Emperor and France. So long as the Duke of Cleves remained a rebel against his lord the Emperor, the King would hold over Protestantism the mantle of his protection.
+===Chinese===
+克伦威尔两手仍牢牢按在他密探的肩上，心里念头急转。他依旧怒视着赖奥思利。
+
+“先生，”他说，“你看看我受的是怎样的效劳。你在巴黎访不出的，我的人在伦敦城里替我访出来了。”他把脸转向密探那部大金胡子。“你在萨福克（Suffolk）向我讨的庄田，我给你，”他说。“现在告诉我，克莱夫斯的使节为何去的法兰西。克莱夫斯还会做我们的盟友么，还是他要像懦夫一般去投奔他的皇帝？”
+
+“御玺大人，”斯罗克莫顿毫无表情地答道——他捻了片刻胡子，又摸了摸悬在胸前的徽章——“克莱夫斯仍将是您的朋友、国王的盟友。”
+
+听了斯罗克莫顿这句谎言，他面前三个人齐齐长出了一口气；而斯罗克莫顿虽然不动声色，也在那部胡子的帷幕底下几不可察地叹了口气。他已自焚其舟、断绝归路。可在其余三人，这声叹息是极大的宽慰。有克莱夫斯统领德意志新教同盟，国王便自觉强大，足以进逼教皇、皇帝与法兰西。只要克莱夫斯公爵仍是他主上皇帝的叛臣，国王便会把他的庇护之袍罩在新教头上。
+===Original===
+Cromwell broke in upon their thoughts with his swift speech.
+
+"Sirs," he uttered, "then what ye will shall come to pass. Wriothesley, I pardon thee; get thee back to Paris to thy mission. Archbishop, I trow thou shalt have the head of that wench. Her cousin shall be brought here again from France."
+
+Lascelles, the Archbishop's spy, who kept his gaze upon Throckmorton's, saw the large man's eyes shift suddenly from one board of the floor to another.
+
+"That man is not true," he said to himself, and fell into a train of musing. But from the others Cromwell had secured the meed of wonder that he desired. He had closed the interview with a dramatic speech; he had given them something to talk of.
+===Chinese===
+克伦威尔用他急速的话语打断了他们的思绪。
+
+“诸位，”他开口道，“那么你们所要的必得成全。赖奥思利，我饶恕你；回巴黎去，继续你的差使。大主教，我料那丫头的头颅终归要归你。她的表亲会再从法兰西被带到此处来。”
+
+拉塞尔斯，大主教的密探，目光一直锁住斯罗克莫顿的眼睛，看见这个大汉的眼珠猛地从一块地板跳到另一块地板。
+
+“这人靠不住，”他暗自说，随即陷入一连串的沉思。可在旁人那里，克伦威尔已收得他中意的那份惊愕之酬。他以一句戏剧性的言辞终结了这场晤对；他给了他们可资谈论的话柄。
+
+### VII / 七
+
+===Original===
+He held Throckmorton in the small room that contained upon its high stand the Privy Seal of England in an embroidered purse. All red and gold, this symbol of power held the eye away from the dark-green tapestry and from the pigeonholes filled with parchment scrolls wherefrom there depended so many seals each like a gout of blood. The room was so high that it appeared small, but there was room for Cromwell to pace about, and here, walking from wall to wall, he evolved those schemes that so fast held down the realm. He paced always, his hands behind his back, his lips moving one upon the other as if he ruminated—(His foes said that he talked thus with his familiar fiend that had the form of a bee.)—and his black cap with earflaps always upon his head, for he suffered much with the earache.
+
+He walked now, up and down and up and down, saying nothing, whilst from time to time Throckmorton spoke a word or two. Throckmorton himself had his doubts—doubts as to how the time when it would be safe to let it be known that he had betrayed his master might be found to fit in with the time when his master must find that he had betrayed him. He had, as he saw it, to gain time for Katharine Howard so she might finally enslave the King's desires. That there was one weak spot in her armour he thought he knew, and that was her cousin that was said to be her lover. That Cromwell knew of her weak spot he knew too; that Cromwell through that would strike at her he knew too. All depended upon whether he could gain time so that Cromwell should be down before he could use his knowledge.
+
+For that reason he had devised the scheme of making Cromwell feel a safety about the affairs of Cleves. Udal fortunately wrote a very swift Latin. Thus, when going to fetch Katharine to her interview with Privy Seal he had found Udal bursting with news of the Cleves embassy and with the letters of the Duke of Cleves actually copied on papers in his poke, Throckmorton had very swiftly advised with himself how to act. He had set Udal very earnestly to writing a false letter from Cleves to France—such a letter as Cleves might have written—and this false letter, in the magister's Latin, he had placed now in his master's hands, and, pacing up and down, Cromwell read from time to time from the scrap of paper.
+
+What Cleves had written was that he was fain to make submission to the Emperor, and leave the King's alliance. What Cromwell read was this: That the high and mighty Prince, the Duke of Cleves, was firmly minded to adhere in his allegiance with the King of England: that he feared the wrath of the Emperor Charles, who was his very good suzerain and overlord: that if by taxes and tributes he might keep away from his territory the armies of the Emperor he would be well content to pay a store of gold: that he begged his friend and uncle, King of France, to intercede betwixt himself and the Emperor to the end that the Emperor might take these taxes and tributes; for that, if the Emperor would none of this, come peace, come war, he, the high and mighty Prince, Duke of Cleves, Elector of the Empire, was minded to protect in Germany the Protestant confession and to raise against the Emperor the Princes and Electors of Almain, being Protestants. With the aid of his brother-in-law the King of England he would drive the Emperor Charles from the German lands together with the heresies of the Romish Bishop and all things that pertained to the Emperor Charles and his religion.
+
+Cromwell had listened to the reading of this letter in silence; in silence he re-perused it himself, pacing up and down, and in between phrases of his thoughts he read passages from it and nodded his head.
+===Chinese===
+他把斯罗克莫顿（Throckmorton）留在那间小屋里；屋里一座高架上，供着盛在绣囊中的英格兰御玺。那物事通体红金相映，这一权力的象征摄人眼目，教人不暇去看墨绿的壁毯，也不暇去看塞满羊皮纸卷的格架——卷帙上垂着许多玺印，每一枚都像一滴血。屋子极高，反倒显得小了，却也还容得克伦威尔踱步；就在此地，他从这面墙踱到那面墙，腹中推演出那一桩桩把举国牢牢钳制的谋划。他总是这样踱着，两手负在背后，嘴唇一开一合、互相研磨，仿佛在反刍——（仇家们说，他这是在同化作蜜蜂形状的魔仆交谈。）——头上永远扣着那顶带护耳的黑帽，因为他深受耳痛之苦。
+
+此刻他又踱了起来，一去一回，一去一回，不发一言；斯罗克莫顿则隔一时吐出一两句话。斯罗克莫顿自己心里也存着疑惧——他既已出卖了主上，到哪一刻捅出来才算安稳，这一刻又如何恰好对上主上势必要发觉自己被出卖的那一刻，他拿捏不准。照他看，他须得为凯瑟琳·霍华德（Katharine Howard）争得时日，好教她终究把国王的欲望奴驭在手。她甲胄上有一处弱点，他自以为知道，那便是她那位表兄——据说正是她的情郎。克伦威尔知道她有这处弱点，这也知道；克伦威尔要借这处弱点向她下手，这也知道。千钧系于一线：全看他能否拖得时日，教克伦威尔未及动用这份所知便先自垮台。
+
+为此他才定下这条计策，要教克伦威尔对克莱夫斯（Cleves）的事安下心来。幸而乌达尔（Udal）写拉丁文下笔极快。于是，他前去接凯瑟琳来与御玺大人（Privy Seal）会面的时候，正撞见乌达尔满肚子都是克莱夫斯使团的消息，克莱夫斯公爵的书信竟已誊在纸上，揣在他的袋囊之中；斯罗克莫顿霎时间便盘算定了该如何行事。他一本正经地支使乌达尔去伪造一封克莱夫斯致法兰西的书信——一封克莱夫斯写得出来的信——此刻，这封以学士手笔写就的假信已放在主上手中；克伦威尔一面踱步，不时拿起那纸片读上几行。
+
+克莱夫斯信中实际所写，是说他情愿向皇帝俯首称臣，舍国王的同盟而去。克伦威尔读到的却是这样一封信：尊贵威赫的亲王、克莱夫斯公爵，心存定见，必欲谨守对英格兰国王的效忠：他畏惧皇帝查理的雷霆之怒——查理于他原是极好的宗主与上君：倘若能以租税岁币挡住皇帝的大军，不使踏入他的疆土，他情愿纳上成堆的金子，以求心安：他恳请他的良友与世叔、法兰西国王，居中斡旋于他与皇帝之间，务使皇帝收纳这些租税岁币；因为，倘若皇帝执意不允，则无论和也罢、战也罢，他这尊贵威赫的亲王、克莱夫斯公爵、帝国选侯，决意要在德意志护持新教信仰，并奋起日耳曼诸侯与选帝侯——凡奉新教者——共抗皇帝。有他那位妹婿英格兰国王襄助，他要把皇帝查理逐出日耳曼的土地，连同罗马主教那套异端，连同凡属皇帝查理并其宗教的一切，一并扫而空之。
+
+这封信念给他听时，克伦威尔默然无声；随后又默然亲自重读，一面踱来踱去；思绪的词句之间，便拾起信中段落念上一念，颔一颔首。
+
+===Original===
+That this was a very dangerous enterprise Throckmorton was assured; it was the first overt act of his that Privy Seal could discover in him as a treachery. In a month or six weeks he must know the truth; but in a month or six weeks Katharine must have so enslaved the King that all danger from Cromwell would be past. And he trusted that the security that Cromwell must feel would gar him delay striking at Katharine by means of her cousin.
+
+Cromwell said suddenly:
+
+"How got the magister these papers?" and Throckmorton answered that it was through the widow that kept the tavern. Cromwell said negligently:
+
+"Let the magister be rewarded with ten crowns a quarter to his fees. Set it down in my tables"; and then like lightning came the query:
+
+"Do ye believe of her cousin and the Lady Katharine?"
+
+Craving a respite for thought and daring to take none for fear Cromwell should read him, Throckmorton answered:
+===Chinese===
+这一着棋凶险非常，斯罗克莫顿心中雪亮：这是他行迹中头一桩可被御玺大人察出、坐实为背主卖主的明举。一个月或六个礼拜之后，他必知真相；而一个月或六个礼拜之后，凯瑟琳也必定已把国王奴驭得服服帖帖，克伦威尔的一切威胁便都成了明日黄花。他还指望，克伦威尔既自觉安稳，便会迟一迟，不肯就借她表兄这着棋去动凯瑟琳。
+
+克伦威尔猝然说道：
+
+「学士这些文书是打哪儿得来的？」斯罗克莫顿答说，是经那位开着客栈的寡妇之手。克伦威尔漫不经心地说：
+
+「赏学士每季十克朗，加进他的薪俸里去。记在我的簿子上。」话音才落，一问已如闪电般袭来：
+
+「你可相信她表兄同凯瑟琳小姐（Lady Katharine）有私？」
+
+斯罗克莫顿巴不得讨得一息工夫思想一番，却不敢讨——怕克伦威尔看穿他——只得答道：
+
+===Original===
+"Ye know I think yes."
+
+"I have said I think no," Cromwell answered in turn, but dispassionately as though it were a matter of the courses of stars; "though it is very certain that her cousin is so mad with love for her that we had much ado to send him from her to Paris." He paced three times from wall to wall and then spoke again:
+
+"Men enow have said she was too fond with her cousin?"
+
+With despair in his heart Throckmorton answered:
+
+"It is the common talk in Lincolnshire where her home is. I have seen a cub in a cowherd's that was said to be her child by him."
+===Chinese===
+「你知道，我是信其有的。」
+
+「我可是说过我信其无的，」克伦威尔接了话，语气平静无波，倒像谈论的是星辰的行度，「不过有一层确凿无疑：她表兄爱她爱得颠三倒四，我们好容易才把他从她身边打发开，送去巴黎。」他从这面墙到那面墙踱了三个来回，才又开口：
+
+「说她待表兄太过亲昵的，人可还够数？」
+
+斯罗克莫顿怀着满心的绝望答道：
+
+「在她家乡林肯郡，这是人人挂在嘴边的话。我在一户牛倌家里见过一个娃娃，据说便是她同他生下的孩子。」
+
+===Original===
+It was useless to speak otherwise to Privy Seal; if he did not report these things, twenty others would. But, beneath his impassive face and his great beard, despair filled him. He might swear treason against Cromwell to the King; but the King would not hear him alone, and without the King and Katharine he was a sparrow in Cromwell's hawk's talons.
+
+"Why," Cromwell said, "since Cleves is true to us we will have this woman down. An he had played us false I would have kept her near the King."
+
+This saying, that ran so counter to Throckmorton's schemes, caused him such dismay that he cried out:
+
+"God forgive us, why?"
+
+Cromwell smiled at him as one who smiles from a great height, and pointed a finger.
+
+"This is a hard fight," he said; "we are in some straits. I trow ye would have voiced it otherwise." And then he voiced his own idea—that so long as Cleves was friends with him Katharine was an enemy; if Cleves fell away she was none the less an enemy, but she would, from her love of justice, bear witness to the King that Cromwell was no traitor. "And ye shall be very certain," he added pleasantly, "that once men see the King so inclined, they will go to the King saying I be a traitor, with Protestants like Wriothesley ready to rise and aid me. In that pass the Lady Katharine should stay by me, in the King's ear."
+===Chinese===
+同御玺大人说别样的话是无用的；这些事他若不上报，自有二十个人要上报。然而在那副不动声色的面孔和大把胡须底下，绝望填满了他。他原可到国王跟前，告克伦威尔谋逆；可国王决不会单独听他一人陈奏；而一旦离了国王和凯瑟琳，他便是克伦威尔鹰爪底下的一只雀儿。
+
+「好，」克伦威尔说，「克莱夫斯既对咱们尽忠，咱们便要把这女人扳倒。他若哄骗了咱们，我倒要叫她守在国王近旁呢。」
+
+这话与斯罗克莫顿的谋划正相背逆，惊得他失声喊道：
+
+「上帝饶恕我们，这是为什么？」
+
+克伦威尔朝他微微一笑，像居高临下俯瞰而笑的人，伸出一根手指。
+
+「这是一场恶战，」他说，「我们也正陷在几重窘迫之中。我想，你原是要说出另一番道理的。」于是他吐出自己的盘算——只要克莱夫斯与他交好，凯瑟琳便是敌人；克莱夫斯若弃他而去，她依旧是个敌人，但她秉性尚公道，自会向国王作证，说克伦威尔并非叛臣。「而且你们只管把心放到肚里，」他和颜悦色地补上一句，「一旦众人看出国王有这层意思，便会有人到国王跟前告我谋逆，那时新教徒——赖奥思利（Wriothesley）一流人物——正预备起身来扶助我。到了那步田地，凯瑟琳小姐自会留在我身边，在国王耳边为我说话。」
+
+===Original===
+A deep and intolerable dejection overcame Throckmorton and forced from his lips the words:
+
+"Ye reason most justly." And again he cursed himself, for he had forced Cromwell to this reasoning and action. Yet he dared not say that his news of the Cleves embassy was false, that Cleves indeed was minded to turn traitor, and that it most would serve Privy Seal's turn to stay Katharine Howard up. He dared not say the words, yet he saw his safety crumbling, and he saw Privy Seal set to ruin both himself and Katharine Howard. For in his heart he could not believe that the woman was virtuous, since he believed that no woman was virtuous who had been given the opportunity for joyment. As a spy, he had gone nosing about in Lincolnshire where Katharine's home had been near her cousin's. He had heard many tales against her such as rustics will tell against the daughters of poor lords like Katharine's father. And these tales, before ever he had come to love her, he had set down in Privy Seal's private registers. Now they were like to undo him and her. And in truth, according to his premonitions, Cromwell spoke:
+
+"We shall bring very quickly Thomas Culpepper, her cousin, back from France. We shall inflame his mind with jealousy of the King. We shall find a place where he shall burst upon the King and her together. We shall bring witnesses enow from Lincolnshire to swear against her."
+
+He crossed his hands behind his back.
+
+"This work of fetching her cousin from Paris I will put into the hands of Viridus," he said. "I believe her to be virtuous, therefore do you bring many witnesses, and some that shall swear to have seen her in the act. That shall be your employment. For I tell you she hath so great a power of pleading that, being innocent, she will with difficulty be proved unchaste."
+
+Throckmorton's head hung upon his shoulders.
+===Chinese===
+一股深沉难耐的颓丧压倒了斯罗克莫顿，逼得他脱口而出：
+
+「大人所论，至为公允。」话一出口，他又把自己咒骂了一遍：正是他逼得克伦威尔生出这番思量、行出这番举措。然而他不敢说，他那克莱夫斯使团的消息本是假的；不敢说克莱夫斯其实存心背主；更不敢说，扶住凯瑟琳·霍华德不倒，才最合御玺大人的便宜。话不敢出口，他却眼见自身的安全寸寸崩塌，眼见御玺大人一门心思要把他同凯瑟琳·霍华德一齐葬送。因为在他心底，他断不能信这女人是贞洁的——他素来认定，凡得了纵情欢愉之机会的女人，没有一个守得住贞洁。做密探的年月里，他曾到林肯郡四处嗅探，凯瑟琳的娘家便在她表兄家左近。他听来许多于她不利的话头——乡下人编排凯瑟琳父亲那等寒素贵族家的小姐，向来有这类闲话。而早在他对她生出情意之前，这些话头已一一录进御玺大人的密档。如今，它们正要把他和她一并断送。果然不出他心头所料，克伦威尔开口道：
+
+「我们即刻便要把她表兄托马斯·卡尔佩珀（Thomas Culpepper）从法兰西召回来。我们要拿对国王的妒火去烧他的心。我们要寻一个地方，教他撞见国王与她两个同在一处。我们要从林肯郡带足人证来，指天誓日地控她。」
+
+他把两手在背后交叠起来。
+
+「把她表兄从巴黎弄回来这桩差事，我要交到维里杜斯（Viridus）手上，」他说。「我信她是贞洁的，所以你们要多多罗致证人，其中还得有赌咒说亲眼见着她正行那桩事的。这便是派给你的差使。因为我告诉你，她那份巧辩的本事大得很；她既是清白的，要坐实她不贞，只怕难上加难。」
+
+斯罗克莫顿的脑袋耷拉在肩胛上。
+
+===Original===
+"Remember," Privy Seal said again, "you and Viridus shall send to find her cousin in France. Fill him with tales that his cousin plays the leman with the King. He shall burst here like a bolt from heaven. You will find him betwixt Calais and Paris town, dallying in evil places without a doubt. We sent him thither to frighten Cardinal Pole."
+
+"Aye," Throckmorton said, his mind filled with other and bitter thoughts. "He hath frightened the Cardinal from Paris by the mere renown of his violence."
+
+"Then let him do some frighting in our goodly town of London," Cromwell said.
+===Chinese===
+「记着，」御玺大人又说道，「你同维里杜斯要派人到法兰西去寻她表兄。拿话灌他，只说他表妹同国王私通，做起了情人。他必如晴天霹雳一般闯到这里来。你们会在加来与巴黎城之间寻着他——十有八九，正在不三不四的所在厮混。当初打发他去那边，原是为吓唬波尔枢机（Cardinal Pole）。」
+
+「是，」斯罗克莫顿答道，心里却翻腾着别样苦涩的念头。「单凭他那份暴戾的名声，便已把枢机吓出了巴黎。」
+
+「那就叫他到咱们这座美好的伦敦城来吓唬吓唬人吧，」克伦威尔说。
+
+## Part II The Distant Cloud / 第二部 远方的云
+
 ### I / 一
 
 ===Original===
@@ -2239,6 +5210,8 @@ And, turning swiftly to the door, he commanded that Throckmorton be sent him at 
 
 随即他霍地转身向着房门，传下话去：斯罗克莫顿一到拱门，即刻带他来见。
 
+## Part III The Sunburst / 第三部 日光迸射
+
 ### I / 一
 
 ===Original===
@@ -3139,2976 +6112,3 @@ The light of the candles threw their locked shadows along the wall and up the ce
 “你要穿刚毛衬衣，”他温柔地说。“你要披麻衣。你要多多为我为你祈祷，管保够你忙的。可你原就用不着祈祷。”他把她搂在怀里轻轻地摇，脚下缓缓地晃。“你有一条好大的舌头。话多得不休。可你到底是个孩子。愿上帝把你——连同我为你筹划的一切欢悦——都赐给你。你若有什么罪，就拿那些罪把我往地狱里再压沉几分。”
 
 烛光把他们相拥的影子投上墙壁，又一直投上天花板。她的头向后仰落，双眼阖上，仿佛已然死去；一双绵软无力的手，摊开在裙裾之间。
-
-===Original===
-To
-
-**Frau Laura Schmedding**
-
-who has so often combated
-
-my prejudices and corrected
-
-my assertions
-
-this with affection
-
-===Chinese===
-谨呈
-
-**劳拉·施梅丁夫人（Frau Laura Schmedding）**
-
-她屡屡驳斥我的成见，
-
-匡正我的种种断言，
-
-谨以此书
-
-聊表深情
-
-===Original===
-> “Ille potens… et lætus cui licet in diem
-
-> Dixisse: Vixi!…”
-
-===Chinese===
-> “福哉斯人……且欢欣自得，日日得以
-
-> 道一声：我活过了！……”（拉丁语题辞，出自贺拉斯《颂诗集》卷一第九首）
-
-### I / 一
-
-===Original===
-The Magister Udal sat in the room of his inn in Paris, where customarily the King of France lodged such envoys as came at his expense. He had been sent there to Latinise the letters that passed between Sir Thomas Wyatt and the King's Ministers of France, for he was esteemed the most learned man in these islands. He had groaned much at being sent there, for he must leave in England so many loves—the great, blonde Margot Poins, that was maid to Katharine Howard; the tall, swaying Katharine Howard herself; Judge Cantre's wife that had fed him well; and two other women, with all of whom he had succeeded easily or succeeded in no wise at all. But the mission was so well paid—with as many crowns the day as he had had groats for teaching the Lady Mary of England—that fain he had been to go. Moreover, it was by way of being a favour of Privy Seal's. The magister had written for him a play in English; the rich post was the reward—and it was an ill thing, a thing the magister dreaded, to refuse the favours of Privy Seal. He consoled himself with the thought that the writing of letters in Latin might wash from his mouth the savour of the play he had written in the vulgar tongue.
-
-But his work in Paris was ended—for with the flight of Cardinal Pole, who had left Paris precipitately upon news that the King of England had sent a drunken roisterer to assassinate him, it was imagined that soon now more concord between Francis and England might ensue, and the magister sat in his room planning his voyage back to Dover. The room was great in size, panelled mostly in wood, lit with lampwicks that floated in oil dishes and heated with a sea-coal fire, for though it was April the magister was of a cold disposition of the hands and shins. The inn—of the Golden Astrolabe—was kept by an Englishwoman, a masterful widow with a broad face and a great mouth that smiled. She stood beside him there. Forty-seven she might have been, and she called herself the Widow Annot.
-
-The magister sat over his fire with his gown parted from his legs to warm his shins, but his hands waved angrily and his face was crestfallen.
-===Chinese===
-乌达尔学士（Magister Udal）坐在巴黎客栈的房间里；凡由他出资接待的使节，法兰西国王照例都安置在这家客栈里。他奉派到此，为的是将托马斯·怀亚特爵士（Sir Thomas Wyatt）同法兰西国王诸大臣往来的书信译作拉丁文，因为在这片群岛之上，他素来被推为最有学问的人。接到差遣时他叫了好些苦，只因英格兰还有他那么多心上人撇不下：身材高大、一头金发的玛戈·庞兹（Margot Poins），凯瑟琳·霍华德（Katharine Howard）的使女；修长摇曳的凯瑟琳·霍华德本人；把他喂养得顶好的坎特尔法官（Judge Cantre）夫人；此外还有两个女人——这几位，他或轻易得手，或全然未能如愿。可这趟差事酬金实在丰厚——他如今每日所得的克朗，恰似他当年教导英格兰的玛丽小姐（Lady Mary）时每日所得的格罗特——故而他心甘情愿地去了。况且，这也算得是御玺大人（Privy Seal）的一桩恩典。学士曾为他用英文写过一部戏，这肥缺便是酬赏——而拂逆御玺大人的恩典是桩坏事，是学士打心底里发怵的事。他聊以自慰地想：写拉丁文书信，或许能洗去他口中那出以俗语写成的戏文留下的余味。
-
-但他在巴黎的差事已经完结——波尔枢机（Cardinal Pole）一听到风声，说是英格兰国王差了个醉醺醺的浪荡儿来行刺，便仓皇离了巴黎；他这一走，人人都料想弗朗索瓦（Francis）与英格兰不久便可重修旧好，学士便坐在房间里筹划回多佛的行程。房间甚是宽敞，四壁大半是木镶板，以浮在油碟里的灯芯取亮，以海煤炉火取暖——虽是四月，学士的手掌和小腿却天生畏寒。这家客栈——字号「金星盘」（the Golden Astrolabe）——由一个英格兰女人掌管，是位精明泼辣的寡妇，阔脸盘，一张大嘴总挂着笑。此刻她便立在他身旁。年纪许有四十七岁，自称安诺特寡妇（Widow Annot）。
-
-学士坐在炉火前，长袍自腿上撩开，烘着小腿，两只手却气恼地挥舞，满脸垂头丧气。
-
-===Original===
-"Oh, keeper of a tavern," he said. "It is set down in holy writ that it is not good for a man to be alone."
-
-"That a hostess shall keep her tavern clean is writ in the books of the provost of Paris town," the Widow Annot answered, and the shadow of her great white hood, which she wore in the older English fashion, danced over the brown wooden beams of the ceiling.
-
-"Nay, nay," he answered, "it is written there that it is the enjoined devoir of every hotelier to provide things fitting for the sojourners' ease, pleasure and recreation."
-
-"The maid is locked in another house," the hostess answered, "and should have been this three week." She swung her keys on a black riband and gazed at him masterfully. "Will your magistership eat capon or young goat?"
-
-"Capon will have a savour like sawdust, and young goat like the dust of the road," the magister moaned. "Give me the girl to wait upon me again."
-===Chinese===
-「噢，开酒馆的掌柜娘子，」他说，「经上写着：男人独居，终究不好。」
-
-「店家娘子须把酒馆收拾干净，这话写在巴黎城治安长官的册子里，」安诺特寡妇答道。她那顶照英格兰旧式样戴的白色大兜帽，影子在天花板褐色的木梁间晃动。
-
-「不，不，」他答道，「那上头写的是：凡开栈待客之人，依例有责，须备齐合宜的诸般物事，好教旅人安适、欢娱、消遣。」
-
-「那丫鬟锁在另一所宅子里了，」女店家答道，「早三个礼拜就该锁了。」她把拴在黑缎带上的钥匙晃得叮当响，顾指气使地盯住他。「学士大人用饭，要阉鸡还是小山羊？」
-
-「阉鸡吃起来必同锯末一般，小山羊必同路上尘土一般，」学士呻吟道。「把那丫头还来伺候我吧。」
-
-===Original===
-"No maid will wait upon thee," she answered.
-
-"Even thou thyself?" he asked. He glanced across his shoulder and his eyes measured her, hers him. She had large shoulders, a high, full stomacher, and her cheeks were an apple-red. "The maiden was a fair piece," he tittered.
-
-"Therefore you must spoil the ring of the coin," she answered.
-
-He sighed: "Then eat you with me. '*Soli cantare periti Arcades.*' But it is cold here alone of nights."
-===Chinese===
-「没有丫鬟再来伺候你，」她答道。
-
-「那你自己么？」他问。他侧过眼去一瞥，目光在她身上掂量，她的目光也在他身上掂量。她肩背宽阔，胸兜高耸饱满，双颊红得像苹果。「那小娘子原是枚好钱，」他吃吃地笑。
-
-「好端端一枚钱，叫你敲哑了响，」她答道。
-
-他叹了口气：「那你来陪我吃。『*Soli cantare periti Arcades.*』——唯阿卡狄亚人善歌。只是夜里独自个儿，冷得很。」
-
-===Original===
-They ate goat and green leeks sweetened with honey, and wood thrushes pickled in wine, and salt fish from the mouth of the Beauce. And because this gave the magister a great thirst he drank much of a warmed wine from Burgundy that the hostess brought herself. They sat, byside, on cushions on a couch before the warm fire.
-
-"*Filia pulchra mater pulchrior!*" the magister muttered, and he cast his arms about her soft and plump waist. "The maid was a fair skewer, the hostess is a plumper roasting bit." She took his kisses on her fire-warmed cheeks, but in the end she thrust him mightily from her with a large elbow.
-
-He gasped with the strength of her thrust, and she said:
-
-"Greedy dogs getten them hard cuffs," and rearranged her neckercher. When he tried to come nearer her she laughed and thrust him aback.
-
-"You have tried and tasted," she said. "A fuller meal you must pay for."
-===Chinese===
-两人吃了山羊肉、蜂蜜调和的青韭葱、酒渍的画眉，还有博斯河口来的咸鱼。这一顿叫学士渴得厉害，女店家亲自捧来温热的勃艮第酒，他喝了许多。随后两人并肩坐在软榻的垫子上，挨着暖融融的炉火。
-
-「*Filia pulchra mater pulchrior!*」——女儿俏，母亲更俏！学士喃喃念着，双臂搂住她柔软丰腴的腰身。「那丫鬟不过是根漂亮的烤钎，女店家才是一块更肥的烤肉。」她由他吻着被炉火焐热的脸颊，末了却扬起粗壮的胳膊肘，将他猛地搡开。
-
-这一搡力道十足，搡得他直喘，她却说：
-
-「馋狗总得挨硬揍，」一面整了整颈巾。他再想凑近时，她笑着又把他推了回去。
-
-「一口鲜也让你尝过了，」她说。「要吃整席，就得付整席的账。」
-
-===Original===
-He stood before her, lean and lank, his gown flapping about his calves, his eyes smiling humorously, his lips twitching.
-
-"Oh soft and warm woman," he cried, "payment shall be yours"; and whilst he fumbled furiously in his clothespress, he quoted from Tully: "*Haec civitas mulieri redimiculum praebuit.*" He pulled out one small bag: "*Haec in collum.*" She took another. "*Haec in crines!*" and he added a third, saying: "Here is all I have," and cast the three into her lap. Whilst she counted the coins composedly on the table before her he added: "Leave me nevertheless the price to come to England with."
-
-"Sir Magister," she said, turning her large face to him. "This is not one-tenth enough. You have tasted an ensample. Will you have the whole meal?"
-
-"Oh, unconscionable," he cried. "More I have not!" He began to wave his hands. "Consider what you do do," he uttered. "Think of what a pest is love. How many have died of it. Pyramus, Thisbe, Dido, Medea, Croesus, Callirhoe, Theagines the philosopher … Consider what writes Gordonius: '*Prognosticatio est talis: si non succuratur iis aut in maniam cadunt: aut moriuntur.*' Unless lovers be succoured either they fall into a madness, either they die or grow mad. And Fabian Montaltus: 'If this passion be not assuaged, the inflammation cometh to the brain. It drieth up the blood. Then followeth madness or men make themselves away.' I would have you ponder of what saith Parthenium and what Plutarch in his tales of lovers."
-===Chinese===
-他站在她面前，又瘦又瘠，长袍在小腿四周扑扇，眼里闪着打趣的笑，嘴唇抽动不停。
-
-「噢，温暖绵软的妇人，」他嚷道，「钱自然归你」；他一面在衣橱里拼命翻检，一面引图利（Tully，即西塞罗）的文句：「*Haec civitas mulieri redimiculum praebuit.*」——「此城曾为妇人备下头带。」他掏出一只小钱袋：「*Haec in collum.*」——「这条戴在颈上。」她另接了一只。「*Haec in crines!*」——「这条束在发间！」他又添上第三只，说道：「我全部家当尽在于此，」把三只袋子一齐丢进她怀里。她镇定自若，在面前桌上数着钱，他在一旁又道：「只求留下回英格兰的盘缠。」
-
-「学士先生，」她说，把那张大脸盘转向他。「这连十分之一也不够。你尝到的不过是个样品。整席，你可还要？」
-
-「噢，你这不知足的，」他嚷道。「再多可没有了！」他挥起双手。「你且想想你干的是什么，」他说。「想想爱是何等害人的瘟疫。多少人死于它：皮拉摩斯、提斯柏、狄多、美狄亚、克罗伊斯、卡利罗厄，还有哲学家忒阿革涅斯……且看戈尔多尼乌斯（Gordonius）如何写道：『*Prognosticatio est talis: si non succuratur iis aut in maniam cadunt: aut moriuntur.*』——情人若不得救助，非坠入癫狂，即告殒灭，再不然便是疯掉。法比安·蒙塔尔图斯（Fabian Montaltus）也说：『这情热若不加以平息，火热便上行入脑，耗干血液；随后不是疯癫，便是自寻短见。』帕特尼乌斯（Parthenium）的话，普鲁塔克《情人故事》里的话，还望你好生思量。」
-
-===Original===
-Her face appeared comely and smooth in his eyes, but she shook her head at him.
-
-"These be woeful and pretty stories," she said. "I would have you to tell me many of them."
-
-"All through the night," he said eagerly, and made to clasp her in his arms. But she pushed him back again with her hand on his chest.
-
-"All through the night an you will," she said. "But first you shall tell a prettier tale before a man in a frock."
-
-He sprang full four feet back at one spring.
-===Chinese===
-在他眼中，她的脸盘又端丽又光润，可她只朝他摇头。
-
-「这些故事又凄婉又动听，」她说。「往后你要多多讲给我听。」
-
-「讲你一整夜，」他急切地说，作势便要搂她入怀。她却一掌抵住他胸口，又把他推开了。
-
-「一整夜也依你，」她说。「只是你得先当着一个穿法衣的男人，讲一段更好听的故事。」
-
-他一纵身，足足蹦出去四英尺远。
-
-===Original===
-"I have wedded no woman, yet," he said.
-
-"Then it is time you wed one now," she answered.
-
-"Oh widow, bethink you," he pleaded. "Would you spoil so pretty a tale? Would you humble so goodly a man's pride?"
-
-"Why, it were a pity," she said. "But I am minded to take a husband."
-
-"You have done well this ten years without one," he cried out.
-===Chinese===
-「我至今不曾娶妻，」他说。
-
-「那如今正是该娶的时候，」她答道。
-
-「噢，寡妇，你且三思，」他央求道。「你要毁掉这么一段美事么？你要折辱这么一位好男儿的傲气么？」
-
-「唉，那自然可惜，」她说。「可我存心要寻个丈夫。」
-
-「这十年你没有丈夫，不也过得好好的，」他叫了起来。
-
-===Original===
-"Call it a woman's mad freak," she said.
-
-"Six and twenty pupils in the fair game of love I have had," he said. "You shall be the seven and twentieth. Twenty and seven are seven and two. Seven and two are nine. Now nine is the luckiest of numbers. Be you that one."
-
-"Nay," she answered. "It is time you learned husbandry who have taught so many and earned so little."
-
-He slipped himself softly into the cushions beside her.
-
-"Would you spoil so fair a tale?" he said. "Would you have me to break so many vows? I have promised a mort of women marriage, and so long as I be not wed I may keep faith with any one of them."
-===Chinese===
-「就当是女人一时的疯念头，」她说。
-
-「在爱情的妙局里，我已收过二十六个弟子，」他说。「你来做第二十七个。二十七，是七加二；七加二是九；九是最吉利的数目。你来做那一个吧。」
-
-「不成，」她答道。「你教了这么多弟子，挣的却这么少，如今也该学学为人丈夫、当家立计的本事了。」
-
-他悄悄出溜到她身旁的坐垫里。
-
-「你要糟蹋这么美的一段故事么？」他说。「你要叫我背弃这么多誓言么？我许过多少女子婚约，只要一日不娶，便能同她们哪一个都守着信义。」
-
-===Original===
-She held her face away from him and laughed.
-
-"That is as it may be," she said. "But when you wed with me tonight you will keep faith with one woman."
-
-"Woman," he pleaded. "I am a great scholar."
-
-"Ay," she answered, "and great scholars have climbed to great estates."
-
-She continued to count the coins that came from his little moneybags; the shadow of her hood upon the great beams grew more portentous.
-===Chinese===
-她把脸别开，笑了起来。
-
-「那也由得你说，」她说。「可你今夜若娶了我，便是对一个女人守了信义。」
-
-「夫人，」他央道。「我是个大学者。」
-
-「是嘛，」她答道。「大学者之中，也有攀上高位厚禄的。」
-
-她接着数那几只小钱袋里倒出的钱币；她的兜帽影子映在大梁上，愈显不祥。
-
-===Original===
-"It is thought that your magistership may rise to be Chancellor of the Realm of England," she added.
-
-He clutched his forehead.
-
-"Eheu!" he said. "If you have heard men say that, you know that wedded to thee I could never climb."
-
-"Then I shall very comfortably keep my inn here in Paris town," she answered. "You have here fourteen pounds and eleven shillings."
-
-He stretched forth his lean hands:
-===Chinese===
-「外间都传，学士大人有朝一日能升做英格兰王国的大法官呢，」她又添了一句。
-
-他一把攥住自己的额头。
-
-「*Eheu!*——唉！」他说。「你既听人这么说过，便该知道：娶了你，我就再也攀不上了。」
-
-「那我便在巴黎城里安安稳稳守着我的客栈，」她答道。「这儿拢共是十四磅十一先令。」
-
-他伸出枯瘦的双手：
-
-===Original===
-"Why, I will marry thee in the morning," he said, and he moistened his lips with the tip of his tongue. Outside the door there was a shuffling of several feet.
-
-"I knew not other guests were in the house," he uttered, and fell again to kissing her.
-
-"Knew you not an envoy was come from Cleves?" she whispered.
-
-Her head fell back and he supported it with one trembling hand. He shook like a leaf when her voice rang out:
-
-"*Au secours! Au secours!*"
-===Chinese===
-「那么，明儿一早我就娶你，」他说，舌尖润了润嘴唇。门外响起了几双脚拖拖沓沓的声音。
-
-「我不知店里另有客人，」他说着，又低头吻起她来。
-
-「你不知克莱夫斯（Cleves）来的使节到了么？」她悄声说。
-
-她的头向后一仰，他用一只发颤的手托住。待她的声音骤然炸响，他抖得像风中一片叶子：
-
-「*Au secours! Au secours!*」——救命呀！救命呀！
-
-===Original===
-There was a great jangle, light fell into the dusky room through the doorhole, and he found himself beneath the eyes of many scullions with spits, cooks with carving forks, and kitchenmaids with sharpened distaffs of steel.
-
-"Now I will be wed this night," she laughed.
-
-He moved to the end of the couch and blinked at her in the strong light.
-
-"I will be wed this night," she said again, and rearranged her headdress, revealing, as her sleeves fell open, her white, plump arms.
-
-"Why, no!" he answered irresolutely.
-===Chinese===
-一阵叮当乱响，灯光从门洞涌进昏暗的屋子，他发觉自己落在无数道目光之下：擎着烤叉的厨房小厮，攥着切肉叉的厨子，握着磨尖钢卷线杆的厨房丫头。
-
-「今夜我就要成亲，」她大笑道。
-
-他挪到软榻尽头，在强光下朝她直眨眼。
-
-「今夜我就要成亲，」她又说了一遍，一面理正头上饰巾，袖口张开，露出一双白胖的臂膀。
-
-「哎，不行！」他迟疑不决地答道。
-
-===Original===
-She said in French to her aids:
-
-"Come near him with the spits!"
-
-They moved towards him, a white-clad body with their pointed things glittering in the light of torches. He sprang behind the great table against the window and seized the heavy-leaden sandarach. The French scullions knew, tho' he had no French, that he would cleave one of their skulls, and they stood, a knot of seven—four men and three maids—in blue hoods, in the centre of the room.
-
-"By Mars and by Apollo!" he said, "I was minded to wed with thee if I could no other way. But now, like Phaeton, I will cast myself from the window and die, or like the wretches thrown from the rock, called Tarpeian. I was minded to a folly: now I am minded rather for death."
-
-"How nobly thy tongue doth wag, husband," she said, and cried in French for the rogues to be gone. When the door closed upon the lights she said in the comfortable gloom: "I dote upon thy words. My first was tongue-tied." She beckoned him to her and folded her arms. "Let us discourse upon this matter," she said comfortably. "Thus I will put it: you wed with me or spring from the window."
-===Chinese===
-她用法语吩咐手下人：
-
-「拿烤叉逼上他！」
-
-他们朝他逼近，一伙白衣人，手中的尖物在火把光里闪闪发亮。他一纵身躲到窗边的大桌后头，抄起那只沉甸甸的灌铅砂盒。那伙法国小厮不必听他开口——他本不会法语——也看得出他会劈碎他们中间谁的脑袋，便都站定了，七个人扎成一堆——四男三女，一律蓝兜帽——立在屋子中央。
-
-「以玛尔斯、以阿波罗起誓！」他说，「我原想着实在无法，才要娶你。可如今，我要学法厄同（Phaeton），从这窗口纵身跳下去摔死；要不就学那些倒霉人，被从那座唤作塔尔皮亚的岩石上抛下去。我方才存的是个愚念，如今宁可存一个死念。」
-
-「你的舌头摇得多气派呀，夫君，」她说，又用法语喝令那帮无赖退出去。灯光退出门外、门阖上之后，她在舒舒服服的昏暗里说：「我就迷你这些话。我头一个男人是个闷嘴葫芦。」她朝他招招手，双臂环抱。「咱们把这桩事商量商量，」她舒舒服服地说。「我把话摆在这儿：要么娶我，要么跳窗。」
-
-===Original===
-"I am even trapped?" he asked.
-
-"So it comes to all foxes that too long seek for capons," she answered.
-
-"But consider," he said. He sat himself by the fireside upon a stool, being minded to avoid temptation.
-
-"I would have your magistership forget the rogues that be without," she said.
-
-"They were a nightmare's tale," he said.
-===Chinese===
-「我就这样落了圈套？」他问。
-
-「贪恋肥阉鸡的狐狸，到头来全是这个下场，」她答道。
-
-「可是你想想，」他说。他在炉边一张凳子上坐定，存心躲开诱惑。
-
-「还望学士大人忘了外头那帮无赖，」她说。
-
-「他们是一场噩梦里的人物，」他说。
-
-===Original===
-"Yet forget them not too utterly," she answered. "For I am of some birth. My father had seven horses and never followed the plough."
-
-"Oh buxom one!" he answered. "Of a comfortable birth and girth thou art. Yet with thee around my neck I might not easily climb."
-
-"Magister," she said, "whilst thou climbest in London town thy wife will bide in Paris."
-
-"Consider!" he said. "There is in London town a fair, large maid called Margot Poins."
-
-"Is she more fair than I?" she asked. "I will swear she is."
-===Chinese===
-「可也别忘得太干净，」她答道。「我也有几分出身。我父亲有过七匹马，从没扶过犁。」
-
-「噢，丰腴的人儿！」他答道。「出身也好，腰身也好，你都教人舒心。可你若挂在我脖子上，我怕就爬不高喽。」
-
-「学士，」她说，「你在伦敦城里攀高的时候，你的妻子便在巴黎守着。」
-
-「你再想想！」他说。「伦敦城里有个标致高大的姑娘，名叫玛戈·庞兹。」
-
-「她比我标致么？」她问。「我敢赌咒，她准是。」
-
-===Original===
-He tilted his stool forward.
-
-"No; no, I swear it," he said eagerly.
-
-"Then I will swear she is more large."
-
-"No; not one half so bounteous is her form," he answered, and moved across to the couch.
-
-"Then if you can bear her weight up you can bear mine," she said, and moved away from him.
-===Chinese===
-他把凳子朝前一倾。
-
-「不；不，我对天赌咒，」他急急地说。
-
-「那我就赌咒，她比我高大。」
-
-「不；她那身段连你一半丰盈也没有，」他答道，一边挪向软榻。
-
-「那你驮得动她的分量，就驮得动我的，」她说着，从他身边挪开了。
-
-===Original===
-"Nay," he answered. "She would help me on," and he fumbled in the shadows for her hand. She drew herself together into a small space.
-
-"You affect her more than me," she said, with a swift motion simulating jealousy.
-
-"By the breasts of Venus, no!" he answered.
-
-"Oh, once more use such words," she murmured, and surrendered to him her soft hand. He rubbed it between both of his cold ones and uttered:
-
-"By the Paphian Queen: by her teams of doves and sparrows! By the bower of Phyllis and the girdle of Egypt's self! I love thee!"
-===Chinese===
-「不，」他答道。「她会托着我往上爬，」他在暗影里摸索她的手。她把身子缩作小小一团。
-
-「你更喜欢的是她，不是我，」她说，倏地摆出一副佯装的妒态。
-
-「以维纳斯的乳胸起誓，不！」他答道。
-
-「噢，再赌一回这样的咒，」她喃喃道，把柔嫩的手送到他掌中。他用两只冰凉的手夹住搓着，说道：
-
-「以帕福斯的女王起誓：以她驾前的鸽队雀群起誓！以菲利斯的凉亭、以埃及本土的宝带起誓！我爱你！」
-
-===Original===
-She gurgled "oh's" of pleasure.
-
-"But this Margot Poins is tirewoman to the Lady Katharine Howard."
-
-"I am tirewoman to mine own self alone," she said. "Therefore you love her better."
-
-"Nay, oh nay," he said gently. "But this Lady Katharine Howard is mistress to the King's self."
-
-"And I have been mistress to no married man save my husbands," she answered. "Therefore you love this Margot Poins better."
-===Chinese===
-她快活得「噢、噢」地直哼。
-
-「可这个玛戈·庞兹，是凯瑟琳·霍华德小姐的更衣侍女。」
-
-「我只给自己更衣，」她说。「可见你更爱她。」
-
-「不，哦，不，」他温言道。「可这位凯瑟琳·霍华德小姐，是国王本人的情妇。」
-
-「除了我那几位丈夫，我从不曾给有妇之夫做过情妇，」她答道。「可见你更爱这个玛戈·庞兹。」
-
-===Original===
-He fingered her soft palm and rubbed it across his own neck.
-
-"Nay, nay," he said. "But I must wed with Margot Poins."
-
-"Why with her more than with me or any other of your score and seven?" she said softly.
-
-"Since the Lady Katharine will be Queen," he answered, and once again he was close against her side. She sighed softly.
-
-"Thus if you wed with me you will never be Chancellor," she said.
-===Chinese===
-他用指头摩挲她柔软的掌心，又拉过那只手在自己脖颈上蹭。
-
-「不，不，」他说。「可我非娶玛戈·庞兹不可。」
-
-「为什么偏是她，不是我，也不是你那二十七个里随便哪个？」她柔声说。
-
-「因为凯瑟琳小姐就要做王后了，」他答道，身子又一次贴上她的腰侧。她轻轻叹了口气。
-
-「这么说，你若娶了我，便永远做不成大法官了，」她说。
-
-===Original===
-"I would not anger the Queen," he answered. She nestled bountifully and warmly against him.
-
-"Swear even again that you like me more than the fair, large wench in London town," she whispered against his ear.
-
-"Even as Jove prized Danaë above the Queen of Heaven, even as Narcissus prized his shadow above all the nymphs, even as Hercules placed Omphale above his strength, or even as David the King of the Jews Bathsheba above. …"
-
-She murmured "Oh, oh," and placed her arms around his shoulders.
-
-"How I love thy brave words!"
-===Chinese===
-「我不愿惹恼王后，」他答道。她丰润而温暖地偎着他。
-
-「再赌一回咒，说你的喜欢在我，不在伦敦城里那个标致高大的丫头，」她贴着他耳朵低语。
-
-「一如朱庇特爱达那厄胜过天后，一如那喀索斯爱自己的影子胜过众仙女，一如赫拉克勒斯把翁法勒看得比他的神力还重，又如犹太人的王大卫爱拔示巴胜过……」
-
-她低声「噢，噢」，双臂环上他的肩头。
-
-「你这些豪言壮语，教我怎么爱听！」
-
-===Original===
-"And being Chancellor," he swore, "I will come back to thee, oh woman of the sweet smiles, honey of Hymettus, Cypriote wine. …"
-
-She moved herself a little from him in the darkness.
-
-"And if you do not wed with Margot Poins. …"
-
-"I pray a plague may fall upon her, but I must wed with her," he answered. "Come now; come now!"
-
-"Else the Lady Katharine shall be displeased with your magistership?"
-
-He sought to draw her to him, but she stiffened herself a little.
-===Chinese===
-「待我做了大法官，」他起誓道，「我一定回到你身边——噢，笑靥甘美的妇人，希梅塔斯的蜂蜜，塞浦路斯的酒浆……」
-
-黑暗里，她从他身上稍稍挪开。
-
-「那要是你不娶玛戈·庞兹呢……」
-
-「我巴不得瘟疫降到她头上，可我非娶她不可，」他答道。「来吧；来吧！」
-
-「不然，凯瑟琳小姐就要同学士大人过不去了？」
-
-他想把她拉进怀里，她却把身子绷紧了些。
-
-===Original===
-"And this Lady Katharine is mistress to the King of England's realm?"
-
-His hands moved tremblingly towards her in the darkness.
-
-"And this Lady Katharine shall be Queen?"
-
-A hiss of exasperation came upon his lips, for she had slipped from beneath his hands into the darkness.
-
-"Why, then, I will not stay your climbing," she said. "Good night," and in the darkness he heard her sob.
-
-The couch fell backwards as he swore and sprang towards her voice.
-===Chinese===
-「而这位凯瑟琳小姐，是英格兰举国之主的情妇？」
-
-黑暗里，他的手颤颤地朝她探去。
-
-「而这位凯瑟琳小姐就要做王后？」
-
-他的唇间迸出一声恼恨的嘶声，因为她已从他掌下溜脱，遁入黑暗。
-
-「好，那我不拦你的攀高了，」她说。「晚安。」黑暗里，他听见她啜泣。
-
-他咒骂着朝她的声音扑去，软榻翻倒在地。
-
-===Original===
-"Magister!" she said. "Hands off! Unwed thou shalt not have me, for I have sworn it."
-
-"I have sworn to wed seven and twenty women," he said, "and have wedded with none."
-
-"Nay, nay," she sobbed. "Hands off. Henceforth I will make no vows—but no one but thee shall wed me."
-
-"Then wed me, in God's name!" he cried, and, screaming:
-
-"*Ho là! Apportez le prestre!*" she softened herself in his arms.
-===Chinese===
-「学士！」她说。「把手拿开！不成婚，你休想得到我，我是发过誓的。」
-
-「我发过誓要娶二十七个女人，」他说，「却一个也还没娶。」
-
-「不，不，」她抽噎着。「手拿开。打今儿起我再不发什么誓了——可除了你，谁也别想娶我。」
-
-「那就娶我，看在上帝份上！」他喊道。她尖声叫道：
-
-「*Ho là! Apportez le prestre!*」——喂！把神父给我请来！——随即在他怀里软了下来。
-
-===Original===
-The magister confronted the lights, the leering scullions and the grinning maids with their great mantles; his brown, woodpecker-like face was alike crestfallen and thirsty with desire. A lean Dominican, with his brown cowl back and spectacles of horn, gabbled over his missal and took a crown's fee—then asked another by way of penitence for the sin with the maid locked up in another house. When they brought the bride favours of pink to pin into her gorget she said:
-
-"I long had loved thee for thy great words, husband. Therefore all these I had in readiness."
-
-With that knot fast upon him, the magister, clasping his gown upon his shins, looked askance at the floor. Whilst they made ready the bride, with great lights and laughter, she said:
-
-"I was minded to have a comfortable husband. And a comfortable husband is a husband much absent. What more comfortable than me in Paris town and thee in London city? I keep my inn here, thou mindest thy book there. Thou shalt here find a goodly capon upon occasion, and when thou hast a better house in London I will come share it."
-===Chinese===
-学士迎着灯光，迎着那些挤眉弄眼的小厮和披大斗篷、咧嘴直笑的丫头们；他那张褐色的小脸活像啄木鸟，又沮丧，又烧着欲望的干渴。一个瘦削的多明我会修士，褐色风帽推在脑后，架一副角质眼镜，对着弥撒书急急念念有词，收下一枚克朗的酬金——跟着又讨一枚，权当为他和锁在另一所宅子里的那丫鬟犯下的罪孽做补赎。众人捧来石竹花的婚礼花结，要给新娘别在领口上，她开了口：
-
-「我早就爱你这一口豪言壮语了，夫君。所以这些物件我早都备下了。」
-
-这一个结子既已牢牢拴在身上，学士把长袍拢住小腿，斜眼瞅着地板。众人张灯喧笑，替新娘装扮，她说：
-
-「我存心要个舒心的丈夫。舒心的丈夫，便是常不在家的丈夫。还有比这更舒心的么——我在巴黎城，你在伦敦城？我在这儿守我的客栈，你在那儿守你的书本。你想开荤时，这儿不时有上好的阉鸡候着；等你将来在伦敦置下更好的宅子，我便来同住。」
-
-===Original===
-"Trapped! Trapped!" the magister muttered to himself. "Even as was Sir Launcelot!"
-
-He considered of the fair and resentful Margot Poins whom it was incumbent indeed that he should wed: that Katharine Howard loved her well and was in these matters straitlaced. When his eyes measured his wife he licked his lips; when his eyes were on the floor his jaw fell. At best the new Mistress Udal would be in Paris. He looked at the rope tied round the thin middle of the brown priest, and suddenly he leered and cast off his cloak.
-
-"Let me remember to keep an equal mind in these hard matters," he quoted, and fell to laughing.
-
-For he remembered that in England no marriage by a friar or monk held good in those years. Therefore he was the winner. And the long, square room, with the cave bed behind its shutter in the hollow of the wall, the light-coloured, square beams, and the foaming basin of bride-ale that a fat-armed girl in a blue kerseymere gown served out to scullion after scullion; the open windows from which a little knave was casting bride-pennies to some screaming beggars and women in the street; the blind hornman whose unseeing eyes glanced along the reed of his bassoon that he played before the open door; the two saucy maids striving to wrest the bride's stockings one from the other—all these things appeared friendly and jovial in his eyes. So that, when one of the maids, wresting the stocking, fell hard against him, he clasped her in his arms and kissed her till she struggled from him to drink a mug of bride-ale.
-
-"*Hodie mihi: mihi atque cras!*" he said. For it was in his mind a goodly thing to pay a usuress with base coins.
-===Chinese===
-「落网了！落网了！」学士暗自嘀咕。「兰斯洛特爵士也是这般下场！」
-
-他心里想着那标致而衔恨的玛戈·庞兹——他确乎是非娶她不可：凯瑟琳·霍华德疼爱她，且在这类事上规矩极严。目光落在妻子身上时，他舔舔嘴唇；目光落到地板上时，他下巴便垂了下来。往顶好里说，新妇乌达尔太太也不过在巴黎。他望着系在褐衣神父细腰上的那根绳子，忽然色迷迷地一乐，把外袍一甩。
-
-「『且让我记着，处此艰难诸事，当持不易之心。』」他引了一句古训，随即大笑起来。
-
-只因他记起，那几年在英格兰，凡托钵僧或修士主持的婚配一概无效。这么算来，赢家正是他。再看这间长方的屋子——嵌在墙凹处、以木扉掩着的壁床，浅色的方木梁，穿蓝开司米呢长裙、粗胳膊的丫头把泛着泡沫的婚宴麦酒一碗碗舀给挨个儿上来的小厮；敞开的窗口，一个小顽童正向街上叫嚷的乞丐和女人们撒喜钱；盲眼的乐手，无神的眼睛顺着巴松的簧管望出去，在敞开的门前吹奏；两个俏皮丫头你夺我抢，争扯那双新娘袜——这一切在他眼里都透着亲热和欢腾。于是，当其中一个丫头抢夺袜子时重重撞在他身上，他便一把搂住，吻个不停，直到她挣扎脱身，去喝一大杯喜酒。
-
-「*Hodie mihi: mihi atque cras!*」——今日归我：我且明日也归我！他说。在他想来，拿劣币去偿付放印子钱的女人，正是一桩美事。
-
-### II / 二
-
-===Original===
-It was three days later, in the morning, that his captress said to the Magister Udal:
-“Husband, it is time that I gave thee the bridal gift.”
-The magister, happy with a bellyful of carp, bread and breakfast ale, muttered “Anan?” from above his copy of Lucretius. He sat in the window-seat of the great stone kitchen. Upon one long iron spit before the fire fourteen trussed capons turned in unison; the wooden shoes of the basting-maid clattered industriously; and from the chimney came the clank of the invisible smoke-vanes and the be-sooted chains. The magister, who loved above all things warmth, a full stomach, a comfortable woman and a good book, had all these things; he was well minded to stay in Paris town for fourteen days, when they were to slay a brown pig from the Ardennes, against whose death he had written an elegy in Sapphics.
-===Chinese===
-三日之后的一个早晨，那位擒获了他的女子对硕士乌达尔（Magister Udal）说道：
-“丈夫，该是我把新婚之礼赠给你的时候了。”
-硕士腹中盛满鲤鱼、面包与早麦酒，正自受用，从那部卢克莱修的书页上方咕哝了一声：“嗄？”他坐在大石厨房的窗座里。炉火之前，一根长长的铁烤叉上，十四只捆扎停当的肥阉鸡齐整地转动；浇汁的女仆木鞋嗒嗒，忙得起劲；烟囱深处传来看不见的风门板与熏得乌黑的铁链的铿锵之声。这位硕士平生所爱，莫过于温暖、饱腹、可意的女人和一本好书，此刻四者样样俱足；他很有意就在这巴黎城里住上十四天——到那时他们要宰一头阿登地方来的棕猪，他已预先为它的死写好了一首萨福体的挽歌。
-
-===Original===
-“For,” said his better half, standing before him with a great loaf clasped to her bosom, “if you turn a horse from the stable between full and half full, like as not he will return of fair will to the crib.”
-“Oh Venus and Hebe in one body,” the magister said, “I am minded to end here my scholarly days.”
-“I am minded that ye shall travel far erstwhile,” she answered.
-He laid down his book upon a clean chopping-board.
-“I know a good harbourage,” he said.
-===Chinese===
-“因为，”他的贤内助抱着一大条面包，立在他面前说道，“马若在半饱不饱之时牵出厩去，多半它会心甘情愿回到槽头来。”
-“哦，维纳斯与赫柏合于一身，”硕士说道，“我倒有意就在此地终了我的书斋岁月。”
-“我却有意叫你不久作一次远游，”她答道。
-他把书搁在一块干净的砧板上。
-“我知道一处好的避风港，”他说。
-
-===Original===
-She sat down beside him in the window and fingered the fur on his long gown, saying that, in this light, it showed ill-favouredly worm-eaten; and he answered that he never had wishes nor money for gowning himself, who cultivated the muses upon short commons. She turned rightway to the front the medal upon his chest, and folded her arms.
-“Whilst ye have no better house to harbour us,” she said, “this shall serve. Let us talk of the to-come.”
-He groaned a little.
-“Let us love today that’s here,” he said. “I will read thee a verse from Lucretius, and you shall tell me the history of that fourth capon”—he pointed to a browned carcase that, upon the spit, whirled its elbows a full third longer than any of the line.
-“That is the master roasting-piece,” she said, “so he browns there not too far, nor too close, for the envoy’s own eating.”
-===Chinese===
-她在窗边他身旁坐下，捻弄着他长袍上的毛皮，说这样的光线下看去，那毛皮已叫虫蛀得不成体统；他答道，他这等靠菲薄口粮供奉缪斯的人，从来既无心思亦无银钱讲究穿袍。她把他胸前的徽章拨回正面，随后抱起两臂。
-“趁你还没有更好的宅子收留我们，”她说，“这里便先将就着。咱们且谈谈往后吧。”
-他低低呻吟了一声。
-“让我们爱这眼前的今天吧，”他说，“我念一节卢克莱修给你听，你再讲讲那第四只阉鸡的身世”——他指着一只烤得焦黄的鸡，那鸡在烤叉上抡着两条“胳膊肘”，比一排里哪一只都足足长出三分之一。
-“那是烤件里的头一份，”她说，“挂得不远不近，火色恰好——那是预备使节大人亲口受用的。”
-
-===Original===
-He considered the chicken with his head to one side.
-“It is the place of a wife to be subject to her lord,” he said.
-“It is the place of a husband that he fendeth for ’s wife,” she answered him. She tapped her fingers determinedly upon her elbows.
-“So it is,” she continued. “Tomorrow you shall set out for London city to make road towards becoming Sir Chancellor.” Whilst he groaned she laid down for him her law. He was to go to England, he was to strive for great posts: if he gained, she would come share them; if he failed, he might at odd moments come back to her fireside. “Have done with groaning now,” she said, stilling his lamentations. “Keep them even for the next wench that you shall sue to—of me you have had all you asked.”
-===Chinese===
-他偏着头，端详那只鸡。
-“做妻子的本分，是顺服她的夫主，”他说。
-“做丈夫的本分，是养活他的妻室，”她回敬他。她把手指笃笃地敲在自己的胳膊肘上，主意已定。
-“正是如此，”她接着说。“明天你就动身去伦敦城，去铺设那条通往大法官尊位的进身之路。”他一路呻吟，她一路给他立下她的法度：他得去英格兰，得去钻营显要的职位；若得了手，她便来同享；若败了阵，他也不妨得闲时回到她的炉火边来。“如今且住了呻吟，”她说，止住他的哀叹，“留着它们，留给你下一个求婚的小娘子——我这里，你讨的都已讨全了。”
-
-===Original===
-He considered for five seconds, his elbow upon his crossed knees and his wrist supporting his lean brown face.
-“It is in the essence of it a good bargain,” he said. “You put against the chance of being, you a chancellor’s madam, mine of having for certain a capon in Paris town.”
-He tapped his long nose. “Nevertheless, for your stake you have cast down a very little: three nights of bed and board against the chaining me up.”
-“Husband,” she answered. “More than that you shall have.”
-He wriggled a little beneath his furs.
-===Chinese===
-他思量了五秒钟，胳膊肘架在盘起的膝头，手腕托着那张瘦削的褐色面孔。
-“这买卖就其实质而论是桩好买卖，”他说。“你押上‘做’的指望——做大法官夫人；我押上‘有’的实货——在巴黎城里稳稳有一只阉鸡。”
-他敲了敲自己那只长鼻子。“不过话说回来，为着这一注，你抛下的实在很少：三夜的床铺饭食，博的却是我这人被拴牢一辈子。”
-“丈夫，”她答道。“你将得到的还不止这个。”
-他在毛皮底下扭动了一下身子。
-
-===Original===
-“Husband is an ill name,” he commented. “It smarts.”
-“But it fills the belly.”
-“Aye,” he said. “Therefore I am minded to bide here and take with the sourness the sweet of it.”
-She laughed a little, and, with a great knife, cut a large manchet from the loaf between them.
-“Nay,” she said, “tomorrow my army with their spits and forks shall drive thee from the door.”
-===Chinese===
-“‘丈夫’是个扎人的名号，”他品评道。“叫人刺痛。”
-“可它填得饱肚皮。”
-“是啊，”他说。“所以我才有意守在此地，连酸带甜一并领受。”
-她微微一笑，拿一把大刀从两人之间的那条面包上切下厚厚一大块精白面包。
-“不，”她说，“明天我这支带着烤叉与肉叉的大军，就要把你逐出门去。”
-
-===Original===
-He grinned with his lips. She was fair and fat beneath her hood, but she was resolute. “I have it in me greatly to advance you,” she said.
-A boy brought her a trencher filled with chopped things, and a man in a blue jerkin came to her side bearing a middling pig, seared to a pale clear pinkness. The boy held the slit stomach carefully apart, and she lined it with slices of bread, dropping into the hollow chives, nutmegs, lumps of salt, the buds of bergamot, and marigold seeds with their acrid perfume, and balls of honied suet. She bound round it a fair linen cloth that she stitched with a great bone needle.
-“Oh ingenuous countenance,” the magister mused above the pig’s mild face. “Is it not even the spit of the Cleves envoy’s? And the Cleves envoy shall eat this adorable monster. Oh, cruel anthropophagist!”
-===Chinese===
-他咧着嘴唇笑了。兜帽底下的她白净而丰腴，可主意是拿定了的。“我浑身上下有大本事，能保举你高升，”她说。
-一个小厮给她端来一只盛满切碎之物的木盘；一个穿蓝短褂的汉子捧着一头中等大小的猪来到她身旁，猪身燎得泛出淡而清亮的粉色。小厮小心翼翼地掰开剖开的猪肚，她往里衬上面包片，又往空腔里撒下细香葱、肉豆蔻、一块块盐、佛手柑的花苞、带着辛烈香气的万寿菊籽，还有一团团蜜渍板油。她拿一块上好的麻布把它裹紧，用一根大骨针缝合起来。
-“哦，这张老实的脸，”硕士对着猪那温驯的面容沉吟，“这不活脱脱是克利夫斯（Cleves）使节的一副模子么？而克利夫斯使节还要把这条可爱的怪物吃下肚去。哦，残忍的食人者！”
-
-===Original===
-She resigned her burden to the spit and gave the loaf to the boy, wiped her fingers upon her apron, and said:
-“That pig shall help thee far upon thy road.”
-“Goes it into my wallet?” he asked joyfully.
-She answered: “Nay; into the Cleves envoy’s weam.”
-“You speak in hard riddles,” he uttered.
-“Nay,” she laughed, “a baby could unriddle it.” She looked at him for a moment to enjoy her triumph of mystery. “Husband mine, a pig thus stuffed is good eating for Cleves men. I have not kept a hostel for twelve years for envoys and secretaries without learning what each eats with pleasure. And long have I thought that if I wed a man it should be such a man as could thrive by learning of envoys’ secrets.”
-===Chinese===
-她把这件重负交托给烤叉，把面包交给小厮，在围裙上擦净手指，说道：
-“这口猪会送你上路，送得远远的。”
-“它可是要装进我的行囊？”他欢天喜地问。
-她答道：“不；是装进克利夫斯使节的肚腹。”
-“你打的是难猜的哑谜，”他说。
-“不，”她笑道，“娃娃也猜得破。”她端详了他片刻，好细细受用这份神秘莫测的得意。“我的丈夫，这样填法的猪，正是克利夫斯人的口福。我开了十二年客栈，接待使节与秘书之流，若还学不来各人爱吃什么，岂不白开。再者，我早就在盘算：我若嫁人，就该嫁一个能靠探听使节们的机密发迹的人。”
-
-===Original===
-He leaned towards her earnestly.
-“You know wherefore the man from Cleves is come?”
-“You are, even as I have heard it said, a spy of Thomas Cromwell?” she asked in return.
-He looked suddenly abashed, but she held to her question.
-“I pass for Privy Seal’s man,” he answered at last.
-===Chinese===
-他朝她凑近了些，一脸恳切。
-“你可知道克利夫斯来的人为的是什么？”
-“你呢，正像听人所讲，是托马斯·克伦威尔（Thomas Cromwell）的探子？”她反问。
-他忽然面露惭色，她却咬定她的问题不放。
-“外间把我当作御玺大人（Privy Seal）的人，”他终于答道。
-
-===Original===
-“But you have played him false,” she said. He grew pale, glanced over his shoulder, and put his finger on his lips.
-“I’ll wager it was for a woman,” she accused him. She wiped her lips with her apron and dropped her hands upon her lap.
-“Why, keep troth to Cromwell if you can,” she said.
-“I do think his sun sets,” he whispered.
-“Why, I am sorry for it,” she answered. “I have always loved him for a brewer’s son. My father was a brewer.”
-===Chinese===
-“可你已经对他不忠了，”她说。他脸色发白，回头望了一眼，把手指竖在唇上。
-“我敢打赌，是为了个女人，”她数落他。她拿围裙擦了擦嘴唇，两手落在膝头。
-“唉，你若守得住对克伦威尔的忠心，只管守去，”她说。
-“我确实觉得他的太阳正在西沉，”他低语。
-“唉，那我倒惋惜，”她答道。“我一向因为他是酿酒匠的儿子而喜欢他。我父亲也是酿酒的。”
-
-===Original===
-“Cromwell was begotten even by the devil,” Udal answered. “He made me write a comedy in the vulgar tongue.”
-“Be it as you will,” she answered. “You shall know on which side to bite your cake better than I.”
-He was still a little shaken at the thought of Privy Seal.
-“If you know wherefore cometh Cleves’ envoy, much it shall help me to share the knowledge,” he said at last, “for by that I may know whether Cromwell or we do rise or fall.”
-===Chinese===
-“克伦威尔简直是魔鬼亲手生的，”乌达尔回答。“他逼我用村言俗语写了一部喜剧。”
-“随你怎么说，”她答道。“你的蛋糕哪边该下口，你总比我明白。”
-一想到御玺大人，他仍有些心神不定。
-“克利夫斯的使节为何而来，你若知道，让我也分享这份见识，于我大有裨益，”他终于说道，“因为由此我便能断定，克伦威尔或是我们这班人，是起是落。”
-
-===Original===
-“If you have made a pact with a woman, have very great cares,” she answered dispassionately. “Doubtless you know how the dog wags its tail; but you are always a fool with a woman.”
-“This woman shall be Queen if Cromwell fall,” the magister said, “and I shall rise with her.”
-“But is no woman from Cleves’ Queen there now?” she asked.
-“Cicely,” he answered highly, “you know much of capons and beeves, but there are queens that are none and do not queen it, and queans that are no queens and queen it.”
-“And so ’twill be whilst men are men,” she retorted. “But neither my first nor my second had his doxies ruling within my house, do what they might beyond the door.”
-===Chinese===
-“你若同女人立了约，务须万分小心，”她不动声色地答道。“狗尾巴怎么摇，你无疑一清二楚；可你一碰上女人，就永远是个傻子。”
-“克伦威尔一旦倒了，这个女人便做王后，”硕士说，“我也将随她一同起来。”
-“可如今坐在那王后位上的，不正是克利夫斯家的女子么？”她问。
-“西塞莉（Cicely），”他高声答道，“阉鸡与肉牛你懂得许多，可是有的‘王后’算不得王后，也不曾行王后之事；有的娼妇并非王后，倒行起王后之事来。”
-“男人是男人一天，便一天如此，”她顶了回去。“不过我的头一个也好、第二个也好，任他们在门外面为所欲为，从不曾让他们的姘妇在我屋里做主。”
-
-===Original===
-He tried to impart to her some of the adoration he had for Katharine Howard—her learning, her faith, her tallness, her wit, and the deserved empiry that she had over King Henry VIII; but she only answered:
-“Why, kiss the wench all you will, but do not come to tell me how she smells!”—and to his new protests: “Aye, you may well be right and she may well be Queen—for I know you will sacrifice your ease for no wench that shall not help you somewhere forwards.”
-The magister held his hands above his head in shocked negation of this injustice—but there came from the street the thin wail of a trumpet; another joined it, and a third; the three sounds executed a triple convolution and died away one by one. Holding his thin hand out for silence and better hearing, he muttered:
-“Norfolk’s tucket! Then it is true that Norfolk comes to Paris.”
-===Chinese===
-他设法让自己那份对凯瑟琳·霍华德（Katharine Howard）的倾慕感染她几分——她的学问、她的虔信、她的颀长、她的才思，还有她对国王亨利八世（Henry VIII）那份受之无愧的统驭之权；可她只答了一句：
-“唉，那小娘子你只管去亲，可别跑来告诉我她闻着是什么香！”——面对他新的抗辩，她又说：“是啊，你或许不错，她或许真会做王后——因为我知道，哪个小娘子若不能在什么地方推你一把，你决计不肯为她牺牲安逸。”
-硕士把双手举过头顶，对这桩冤枉表示惊骇的否认——街上却传来号角细而哀的一声长鸣；另一支应和上来，又添了第三支；三个声音绕出一个三重的回环，逐一消散。他伸出瘦手示意肃静，好听得更真切，口中咕哝道：
-“诺福克公爵（Norfolk）的号调！这么说，诺福克来巴黎是真的了。”
-
-===Original===
-His wife slipped down from her seat.
-“Gave I you not the ostler’s gossip from Calais three days since?” she said, and went towards her roastings.
-“But wherefore comes the yellow dog to Paris?” Udal persisted.
-“That you may go seek,” she answered. “But believe always what an innkeeper says of who are on the road.”
-===Chinese===
-他妻子从座位上溜了下来。
-“三日之前，我岂没把加莱（Calais）马夫的闲话讲给你听？”她说着，朝她的烤件走去。
-“可那条黄狗来巴黎做什么？”乌达尔追问。
-“这该由你去查究了，”她答道。“不过，路上有谁在走动，客栈掌柜的话，你永远要信。”
-
-===Original===
-Udal too slipped down from the window-seat; he buttoned his gown down to his shins, pulled his hat over his ears and hurried through the galleried courtyard into the comfortless shadows of the street. There was no doubt that Norfolk was coming; round the tiny crack that, two houses away, served for all the space that the road had between the towering housefronts, two men in scarlet and yellow, with leopards and lions and fleurs-de-lis on their chests, walked between two in white, tabarded with the great lilies of France. They crushed round the corner, for there was scarce space for four men abreast; behind them squeezed men in purple with the Howard knot, bearing pikes, and men in mustard yellow with the eagle’s wing and ship badge of the Provost of Paris. In the broader space before the arch of Udal’s courtyard they stayed to wait for the horsemen to disentangle themselves from the alley; the Englishmen looked glumly at the tall housefronts; the French loosened the mouthplates of their helmets to breathe the air for a minute. Hostlers, packmen and pedlars began to fill the space behind Udal, and he heard his wife’s voice calling shrilly to a cook who had run across the yard.
-The crowd a little shielded him from the draught which came through the arch, and he waited with more contentment. Undoubtedly there was Norfolk upon a great yellow horse, so high that it made his bonnet almost touch the overhanging storey of the third house; behind him the white and gold litter of the provost, who, having three weeks before broken his leg at tennis-play, was still unable to sit in a saddle. The duke rode as if implacably rigid, his yellow, long face set, listening as if with a sour deafness to something that the provost from below called to him with a great, laughing voice.
-The provost’s litter, too, came up alongside the duke’s horse in the open space, then they all moved forward at the slow processional: three steps and a halt for the trumpets to blow a tucket; three more and another tucket; the great yellow horse stepping high and casting up his head, from which flew many flakes of white foam. With its slow, regularly interrupted gait, dominated by the impassive yellow face of Norfolk, the whole band had an air of performing a solemn dance, and Udal shivered for a long time, till amidst the train of mules bearing leathern sacks, cupboards, chests and commodes, he saw come riding a familiar figure in a scholar’s gown—the young pedagogue and companion of the Earl of Surrey. He was a fair, bearded youth with blue eyes, riding a restless colt that embroiled itself and plunged amongst the mules’ legs. The young man leaned forward in the saddle and craned to avoid a clothes chest.
-===Chinese===
-乌达尔也从窗座上溜了下来；他把袍扣一路系到小腿，把帽子拉下来盖住耳朵，匆匆穿过带回廊的院子，走进街上凄冷的暗影里。诺福克来了，这已无可置疑；两幢开外，高耸的房屋立面之间，那道细缝便是整条街仅有的空隙——两个穿红黄号衣的人走在两个白衣人中间：红黄号衣的胸前绣着豹、狮与百合花徽，白衣人则身罩缀有法兰西大百合的纹章罩衣。他们挤挤挨挨拐过墙角，因为四人并行已嫌局促；身后挤着穿紫衣的汉子，佩着霍华德家的绳结纹章，扛着长矛，还有芥末黄号衣的汉子，佩着巴黎警备总监的鹰翼与船形徽记。在乌达尔院子拱门前的稍开阔处，他们停下来，等候骑马的人从窄巷里脱身出来；英格兰人阴沉着脸打量高高的房屋立面；法兰西人松开头盔的护面，畅快地呼吸了一分钟。马夫、行商与小贩开始在乌达尔身后聚拢，他听见妻子尖声唤一个跑过院子的厨子。
-人群稍稍替他挡住了从拱门灌进来的风，他等得也自在了几分。毫无疑问，那正是诺福克，骑在一匹高大的黄马上，马身之高，几乎叫他头上的软帽碰到第三家房子悬挑出来的楼层；他身后是警备总监那乘白金二色的轿舆——总监三周前打网球戏摔断了腿，至今上不得马鞍。公爵骑在马上，僵直得不近人情，蜡黄的长脸绷紧着；警备总监在下头扯着洪亮的大嗓门、笑着向他喊话，他听着，仿佛带着一肚子酸楚的重听。
-警备总监的轿舆也在空地上赶上前来，与公爵的马并辔而行；随后全队以迟缓的行进仪节向前挪动：走三步便停一停，让号手吹一通号调；再三步，再一通号调；那匹大黄马高抬细步，昂首甩脑，喷出片片白沫。步伐迟缓而有节地时断时续，又统摄于诺福克那张不动声色的黄脸之下，全队人马透着一股庄重起舞的神气。乌达尔战栗了许久，直到在驮着皮囊、柜橱、箱笼与抽屉柜的骡队中间，他看见一个熟悉的身影纵马而来——一个穿学者长袍的年轻塾师，萨里伯爵（the Earl of Surrey）的伴读。那是个白净的蓄须青年，生一双蓝眼睛，骑着一匹不安分的驹子，那驹子夹在骡腿之间缠夹不清，又蹦又蹿。年轻人在鞍上俯下身，伸长脖子躲一口衣箱。
-
-===Original===
-The magister called to him:
-“Ho, Longstaffe!” and having caught his pleased eyes: “*Ecce quis sto in arce plenitatis. Veni atque bibe! Magister sum. Udal sum. Longstaffe ave.*”
-Longstaffe slipped from his horse, which he left to be rescued by whom it might from amongst the hard-angled cases.
-“Assuredly,” he said, “there is no love between that beast and me as there was betwixt his lord and Bucephalus,” and he followed Udal into the galleried courtyard, where their two gowned figures alone sought shelter from the March showers.
-===Chinese===
-硕士朝他喊道：
-“嗬，朗斯塔夫（Longstaffe）！”接住他那双欣然的眼睛之后，又道：“*Ecce quis sto in arce plenitatis. Veni atque bibe! Magister sum. Udal sum. Longstaffe ave.*”（看哪，我立于丰足之堡。来，且饮一杯！我是硕士，是乌达尔。朗斯塔夫，万福。）
-朗斯塔夫翻身下马，把那匹马撇下不管，听凭随便哪个人去从棱角坚硬的箱笼堆里把它解救出来。
-“千真万确，”他说，“那畜生与我之间可没什么情分，不像它主人同布西发拉斯（Bucephalus）那样。”他跟着乌达尔走进带回廊的院子——三月的阵雨里，唯有他们两个穿袍的身影在廊下避雨。
-
-===Original===
-“News from overseas there is none,” he said. “Privy Seal ruleth still about the King; the German astronomers have put forth a tract *De Quadratura Circuli*; the lost continent of Atlantis is a lost continent still—and my bones ache.”
-“But your mission?” Udal asked.
-The doctor, his hard blue eyes spinning with sardonic humour beneath his black beretta, said that his mission, even as Udal’s had been, was to gain some crowns by setting into the learned language letters that should pass between his ambassador and the King’s men of France. Udal grinned disconcertedly.
-“Be certified in your mind,” he said, “that I am not here a spy or informer of Privy Seal’s.”
-“Forbid it, God,” Doctor Longstaffe answered good-humouredly. None the less his jaw hardened beneath his fair beard and he answered, “I have as yet written no letters—*litteras nullas scripsi: argal nihil scio*.”
-===Chinese===
-“海外的消息，一丝也无，”他说。“御玺大人照旧在御前当权；德意志的天文学家刊出了一篇 *De Quadratura Circuli*（《化圆为方》）的论文；沉没了的亚特兰蒂斯大陆依旧是片沉没的大陆——还有，我的骨头酸痛。”
-“可你的使命呢？”乌达尔问。
-博士一双硬朗的蓝眼睛在黑色贝雷帽底下滴溜溜转着讥诮的眼波，说道：他的使命一如乌达尔先前的使命，不过是把他那位大使与法兰西国王的臣僚之间往来的函件译成学问的语言，好挣几枚克朗用度。乌达尔窘迫地咧嘴一笑。
-“你心里给我记定了，”他说，“我到此地来，可不是御玺大人的探子或告密人。”
-“上帝不容，”朗斯塔夫博士和颜悦色地答道。虽则如此，他白净的胡须底下腮帮一硬，又答了一句：“我一封信也不曾写过——*litteras nullas scripsi: argal nihil scio*（一函未书：故一无所知）。”
-
-===Original===
-“Why, ye shall drink a warmed draught and eat a drippinged soppet,” Udal said, “and you shall tell me what in England is said of this mission.”
-He led the fair doctor into the great kitchen, and felt a great stab of dislike when the young man set his arm round the hostess’s waist and kissed her on the red cheeks. The young man laughed:
-“Aye indeed; I am *mancipium paucae lectionis* set beside so learned a man as the magister.”
-The hostess received him with a bridling favour, rubbing her cheek pleasantly, whilst Udal was seeking to persuade himself that, since the woman was in law no wife of his, he had no need to fear. Nevertheless rage tore him when the doctor, leaning his back against the window-side, talked to the woman. She stood between them holding a pewter flagon of mulled hypocras upon a salver of burnished pewter.
-===Chinese===
-“那好，你要喝一盏温热的酒，吃一块浸透肉汁的小面包，”乌达尔说，“再告诉我，英格兰那边对这趟使命都说些什么。”
-他把这位白净的博士领进大厨房；那年轻人一把搂住女主人的腰，在她红润的脸颊上亲了一口，他顿觉一股厌恶狠狠扎进心头。年轻人笑道：
-“可不是；比起硕士这等博学的人物，我不过是 *mancipium paucae lectionis*（一个读书无多的奴仆）罢了。”
-女主人拿腔作态、恩宠有加地接待了他，一面快活地揉着自己的脸颊；乌达尔却在一旁竭力说服自己：这女人在法律上既非他的妻子，他便无须害怕。然而，当博士背靠窗沿、同那女人攀谈起来的时候，怒火仍把他撕扯着。她立在两人中间，端着一只锡壶，壶里盛着温热的希帕拉斯香料酒，底下垫一方擦得锃亮的锡盘。
-
-===Original===
-“Who I be,” he said, gazing complacently at her, “is a poor student of good letters; how I be here is as one of the amanuenses of the Duke of Norfolk. Origen, Eusebius telleth, had seven, given him by Ambrosius to do his behest. The duke hath but two, given him by the grace of God and of the King’s high mercy.”
-“I make no doubt,” she answered, “ye be as learned as the seven were.”
-“I be twice as hungry,” he laughed; “but with me it has always been ‘*Quid scribam non quemadmodum*,’ wherein I follow Seneca.”
-===Chinese===
-“我是什么人，”他扬扬得意地端详着她，说道，“是个研习佳文的穷书生；我怎么会在这里，是做了诺福克公爵的抄书手之一。优西比乌告诉我们，奥利金曾有七名抄书手，是安布罗西乌斯赠与他差遣的。公爵只有两名，是蒙上帝的恩典与国王隆盛的慈悲赐予的。”
-“这毫无疑问，”她答道，“你们俩同那七位一样有学问。”
-“我却比他们饿上一倍，”他笑道；“不过我向来奉行‘*Quid scribam non quemadmodum*’（只问写什么，不问怎么写），这一层我师法塞内加。”
-
-===Original===
-“Doctor,” the magister uttered, quivering, “you shall tell me why this mission—which is a very special embassy—at this time cometh to this town of Paris.”
-“Magister,” the doctor answered, wagging his beard upon his poor collar to signify that he desired to keep his neck where it was, “I know not.”
-“Injurious man,” Udal fulminated, “I be no spy.”
-The doctor surveyed his perturbation with cross-legged calmness.
-“An ye were,” he said—“and it is renowned that ye are—”ye could get no knowledge from where none is.
-===Chinese===
-“博士，”硕士颤巍巍地说道，“你要告诉我，这趟使命——这可是一席非常特命的使团——为何在这时候来到巴黎城。”
-“硕士，”博士答道，胡须在寒酸的领口上方摆了又摆，示意他极愿叫脖颈安守原位，“我不知道。”
-“好个无礼之徒，”乌达尔喝道，“我不是探子。”
-博士盘着腿，安安稳稳地端详他的慌乱。
-“就算你是，”他说——“况且你素有此名，尽人皆知——”没有消息的地方，你也掏不出消息来。
-
-===Original===
-“Why, tell me of a woman,” the hostess said. “Who is Kat Howard?”
-The doctor’s blue eyes shot a hard glance at her, and he let his head sink down.
-“I have copied to her eyes a sonnet or twain,” he said, “and they were writ by my master, Surrey, the Duke o’ Norfolk’s son.”
-“Then these rave upon her as doth the magister?” she asked.
-===Chinese===
-“那好，给我讲个女人的事，”女主人说。“凯特·霍华德（Kat Howard）是谁？”
-博士的蓝眼睛朝她射出冷硬的一瞥，随即垂下了头。
-“我替她那双眼睛誊写过一两首十四行诗，”他说，“诗是我主人写的——萨里，诺福克公爵的公子。”
-“这么说，那些诗也同硕士一样，为她如痴如狂？”她问。
-
-===Original===
-“Why, an ye be jealous of the magister here,” the doctor clipped his words precisely, “cast him away and take me who am a proper sweetheart.”
-“I be wed,” she answered pleasantly.
-“What matters that,” he said, “when husbands are not near?”
-===Chinese===
-“这个嘛，你若为眼前这位硕士吃醋，”博士一板一眼、咬字清晰地说，“把他撇了，换上我——我可是个像样的情人。”
-“我是嫁了人的，”她答得和和气气。
-“那有什么要紧，”他说，“丈夫又不在跟前？”
-
-===Original===
-The magister, torn between his unaccustomed gust of jealousy and the desire to hide his marriage from a disastrous discovery in England, clutched with straining fingers at his gown.
-“Tell wherefore cometh your mission,” he said.
-“We spoke of a fair woman,” the doctor answered. “Shame it were before Apollo and Priapus that men’s missions should come before kings’ mistresses.”
-“It is true, then, that she shall be queen?” Udal’s wife asked.
-===Chinese===
-硕士一半受着那阵不惯而起的醋意煎熬，一半又想瞒住这门婚事、免得日后在英格兰败露成祸，手指死死攥住了自己的长袍。
-“告诉我你们的使命为的什么，”他说。
-“我们方才讲的是一位美人，”博士答道。“人的使命倘若竟要排在国王们的情妇前头来讲，那在阿波罗与普里阿波斯跟前可是羞煞人也。”
-“那么，她将做王后，这是真的了？”乌达尔的妻子问。
-
-===Original===
-The fall of a great dish in the rear of the tall kitchen gave the scholar time to collect his suspicions—for he took it for an easy thing that this woman, if she were Udal’s leman, might be, she too, a spy in the service of Privy Seal.
-“Forbid it, God,” he said, “that ye take my words as other than allegorical. The lady Katharine may be spoken of as a king’s mistress since in truth she were a fit mistress for a king, being fair, devout, learned, courteous, tall and sweet-voiced. But that she hath been kind to the King, God forbid that I should say it.”
-“Aye,” Udal said, “but if she hath sent this mission?”
-Panic rose in the heart of the doctor; he beheld himself there, in what seemed a spy’s kitchen, asked disastrous questions by a man and woman and pinned into a window-seat. For there was no doubt that the rumour ran in England that this mission had been sent by the King because Katharine Howard so wished it sent. In that age of spies and treacheries no man’s head was safe on his shoulders—and here were Cromwell’s spies asking news of Cromwell’s chief enemy.
-===Chinese===
-高大的厨房后部哐啷一声跌落一只大碟子，给了这位学者收束疑心的工夫——他心中暗想：这女人若果真是乌达尔的情妇，多半也是御玺大人手下的一名探子，此事再容易想到不过。
-“上帝不容，”他说，“不容诸位从我的话里听出寓言之外的意思。凯瑟琳小姐尽可以称作国王的意中人，因为论实情，她配做一位国王的意中人——她姣好、虔诚、博学、知礼、颀长、嗓音甜美。至于她可曾对国王施过恩好，上帝不容我说这话。”
-“是啊，”乌达尔说，“可这趟使命若是她遣来的呢？”
-博士心头涌起一阵恐慌；他眼见自己身在这个形同探子窝的厨房里，被一男一女问着足以惹祸的问题，还钉死在窗座上。因为毫无疑义，英格兰正盛传：这趟使命出自国王的差遣，只因凯瑟琳·霍华德心愿如此。在那奸细与叛逆横行的年月，谁的头颅安在肩上都不敢保——而眼前正是克伦威尔的探子，在打听克伦威尔头号仇敌的消息。
-
-===Original===
-He stretched out a calm hand and spoke slowly:
-“Madam hostess,” he said, “if ye be jealous of the magister ye may well be jealous, for great beauty and worship hath this lady.” Yet she need be little jealous, for this lady was nowadays prized so high that she might marry any man in the land—and learned men were little prized. Any man in the land of England she might wed—saving only such as were wed, amongst whom was their lord the King, who was happily wed to the gracious lady whom my Lord Privy Seal did bring from Cleves to be their very virtuous Queen.
-Here, it seemed to him, he had cleared himself very handsomely of suspicion of ill will to Privy Seal or of wishing ill to Anne of Cleves.
-===Chinese===
-他安然伸出一只手，缓缓说道：
-“老板娘夫人，”他说，“你若为这位硕士吃醋，那醋也吃得有理，因为这位小姐容色倾城，尊荣隆重。”不过她大可不必怎么吃醋：如今这位小姐身价之高，国中哪个男子都配她下嫁——而有学问的男子却身价低微。英格兰国中的男子她尽可以嫁——只是已娶之人除外；已娶者之中，便有他们尊贵的主上国王，而国王已经欢欢喜喜地同那位仁慈的夫人完婚——那位夫人，便是御玺大人从克利夫斯迎来、立为他们至为贤德的王后的那一位。
-在他想来，经此一席话，他已把对御玺大人怀有恶意、咒诅克利夫斯的安妮（Anne of Cleves）的嫌疑，撇得干干净净、体体面面。
-
-===Original===
-“For the rest,” he said, sighing with relief to be away from dangerous grounds, “your magister is safe from the toils of marriage with the Lady Katharine.” Still it might be held that jealousy is aroused by the loving and not by the returning of that love; for it was very certain that the magister much had loved this lady. Many did hold it a treachery in him, till now, to the Privy Seal whom he served. But now he might love her duteously, since our lord the King had commanded the Lady Katharine to join hands with Privy Seal, and Privy Seal to cement a friendly edifice in his heart towards the lady. Thus it was no treason to Privy Seal in him to love her. But to her it was a treason great and not to be comprehended.
-He ogled Udal’s wife in the gallant manner and prayed her to prepare a bed for him in that hostelry. He had been minded to lodge with a Frenchman named Clement; but having seen her…
-“Learned sir,” she answered, “a good bed I have for you.” But if he sought to go beyond her lips she had a bodyguard of spitmen that the magister’s self had seen.
-The doctor kissed her agreeably and, with a great sigh of relief, hurried from the door.
-“May Bacchus who maketh mad, and the Furies that pursued Orestes, defile the day when I cross this step again,” he muttered as he swung under the arch and ran to follow the mule train.
-For the magister, by playing with his reputation of being Cromwell’s spy, had so effectually caused terror of himself to pervade those who supported the old faith that he had much ado at times to find company even amongst the lovers of good letters.
-===Chinese===
-“至于其余，”他说，庆幸脱离了危险的地面，暗暗舒了一口气，“你们这位硕士要陷进同凯瑟琳小姐结姻的罗网，是断然不至于的。”话虽如此，也可以说：醋意生于爱，而非生于被爱；因为确凿无疑，这位硕士深爱过这位小姐。直到如今，许多人还认定这是他对他所侍奉的御玺大人的叛逆。可如今他尽可以名正言顺地爱她了：既然我们尊贵的主上国王已吩咐凯瑟琳小姐同御玺大人携手，也吩咐御玺大人在心中为这位小姐筑起一座友谊的殿堂。这样，他爱她，于御玺大人便算不得叛逆。而于她，那却是一桩大得叫人无从索解的叛逆。
-他殷勤多情地朝乌达尔的妻子丢了个眼风，求她在这家客栈里替他备一张床铺。他本有意寄宿在一个名叫克莱芒（Clement）的法国人家里；可是既已见着她……
-“博学的先生，”她答道，“上好的床铺我这里有一张，伺候您。”可他若想越过了嘴唇还不肯干休，她手底下有一队执烤叉的壮汉护卫——硕士亲眼见识过的。
-博士称心遂意地亲了她一下，长长舒了一口如释重负的气，匆匆夺门而去。
-“愿叫人癫狂的巴克斯，与追逐俄瑞斯忒斯的复仇女神，一同污毁我重跨这道门槛的日子，”他一面咕哝，一面闪身钻过拱门，跑去追赶骡队。
-原来这位硕士素来把“克伦威尔探子”的名声当把戏耍弄，竟叫拥护旧信仰的人们对他怕入骨髓，以至于他不时想寻个人做伴都大费周章，纵使是在爱好佳文妙字的人们中间。
-
-### III / 三
-
-===Original===
-In the kitchen the spits had ceased turning, the dishes had been borne upstairs to the envoy from Cleves, the scullions were wiping knives, the maids were rubbing pieces of bread in the dripping pans and licking their fingers after the succulent morsels. The magister stood, a long crimson blot in the window-way; the hostess was setting flagons carefully into the great armoury.
-
-“Madam wife,” the magister said to her at last, when she came near, “ye see how weighty it is that I bide here.”
-
-“Husband,” she said, “I see how weighty it is that ye hasten to London.”
-
-His rage broke—he whirled his arms above his head.
-
-“Naughty woman!” he screamed harshly. “Shalt be beaten.” He strode across to the basting range and gripped a great ladle, his brown eyes glinting, and stood caressing his thin chin passionately.
-===Chinese===
-厨房里，烤叉已经停了转动，菜肴已给捧上楼去，供奉克莱夫斯（Cleves）的使节了；帮厨的正擦着刀子，女仆们拿面包片在油盘里揩拭，咽下那些肥美的碎屑之后，还吮着手指头。学士先生（magister）立在窗口，像一道长长的猩红渍痕；女店主正小心翼翼地把大酒壶一只只收进大壁柜。
-
-“夫人娘子，”学士先生等她走近了，终于开口，“你可瞧见了，我留在这儿是何等要紧。”
-
-“夫君，”她说，“我也瞧见了，你火速赶去伦敦是何等要紧。”
-
-他勃然大怒——双臂抡起，在头顶乱晃。
-
-“刁妇！”他声气粗厉地尖叫。“该打！”他大步跨到浇汁的灶台边，攥住一柄大长勺，棕色的眼睛闪闪发亮，站在那儿发狂似的摩挲着自己尖瘦的下巴。
-===Original===
-She folded her arms complacently.
-
-“Husband,” she said, “it is well that wives be beaten when they have merited it. But, till I have, I have seven cooks and five knaves to bear my part.”
-
-Udal’s hand fell suddenly and dispiritedly to his side. What indeed could he do? He could not beat this woman unless she would be beaten—and she stood there, square, buxom, solid and composed. He had indeed that sense that all scholars must have in presence of assured wives, that she was the better man. Moreover, the rage that had filled him in presence of Doctor Longstaffe had cooled down to nothing in Longstaffe’s absence.
-
-He folded his arms and tried impatiently to think where, in this pickle, his feet had landed him. His wife turned once more to place flagons in the armoury.
-
-“Woman,” he said at last, in a tone half of majesty, half of appeal, “see ye not how weighty it is that I bide here?”
-===Chinese===
-她双臂一抱，安然自得。
-
-“夫君，”她说，“妻子有了当打的错处，打一顿原是应当。可我还未曾有过呢——我手底下有七个厨子、五个伙计，替我撑腰。”
-
-乌达尔（Udal）的手陡然垂落身侧，颓丧已极。说真的，他又能怎样？除非这女人自己甘愿挨打，他是没法打她的——而她站在那儿，端端正正，丰腴壮实，四平八稳，气定神闲。他心头确实涌起了但凡读书人立在笃定自若的妻子面前都免不了的那种感觉：她才是两人里更棒的汉子。何况，方才在朗斯塔夫博士（Doctor Longstaffe）面前烧起的那腔怒火，如今朗斯塔夫一走，早已凉得干干净净。
-
-他抱起双臂，焦躁地寻思，这一遭自己这双脚究竟把他带进了怎样一坛酸汤般的困境。妻子又转过身去，把酒壶摆进壁柜。
-
-“女人，”他终于开口，声气一半威严，一半哀告，“你竟看不出，我留在此地是何等要紧么？”
-===Original===
-“Husband,” she answered with her tranquil nonchalance, “see ye not how weighty it is that ye waste here no more days?”
-
-“But very well you know,” and he stretched out to her a thin hand, “that here be two embassies of mystery: you have had, these three days, the Cleves envoy in the house. You have seen that the Duke of Norfolk comes here as ambassador.”
-
-She took a stool and sat near his feet to listen to him.
-
-“Now,” he began again, “if I be in truth a spy for Thomas Cromwell, Lord Privy Seal, where can I spy better for him than here? For the Cleves people are befriended with Privy Seal; then why come they to France, where bide only Privy Seal’s enemies? Now Norfolk is the chiefest enemy of Privy Seal; then wherefore cometh Norfolk to this land, where abide only these foes of Privy Seal?”
-
-She set her elbows on her knees and her knuckles below her chin, and gazed up at him like a child.
-===Chinese===
-“夫君，”她答道，还是那副云淡风轻的淡漠神气，“你竟看不出，你在这儿再耽搁一天都是虚掷么？”
-
-“可你心里再明白不过，”他向她伸出一只瘦手，“这宅子里眼下有两桩神秘的使团之事：这三天，克莱夫斯的使节就住在你家。你也亲眼看见了，诺福克公爵（Duke of Norfolk）以大使的身份来到此地。”
-
-她搬了张凳子，坐在他脚边，听他说话。
-
-“如今，”他重新开口，“假若我真个是托马斯·克伦威尔（Thomas Cromwell）——即御玺大人（Privy Seal）——的密探，天底下还有哪一处比这里更宜于替他刺探？克莱夫斯人原与御玺大人交好，那他们为何来到法兰西——这地方住着的净是御玺大人的仇家？诺福克又是御玺大人头号的对头，那他为何来到这片国土——这地方住着的又全是御玺大人的仇敌？”
-
-她两肘支在膝上，指节抵着下巴，孩子似的仰起脸望着他。
-===Original===
-“Tell me, husband,” she said; “be ye a true spy for Thomas Cromwell?”
-
-He glanced round him with terror—but no man stood nearer than the meat boards across the kitchen, so far out of earshot that they could not hear feet upon the bricks.
-
-“Nay, ye may tell me the very truth of the very truth,” she said. “These be false days—but my kitchen gear is thine, and nothing doth so bind folks together.”
-
-“But other listeners—” he said.
-
-“Hosts and hostesses are listeners,” she answered. “ ’Tis their trade. And their trade it is, too, to fend from them all other listeners. Here you may speak. Tell me then, if I may serve you, very truly whether ye be a true spy for Thomas Cromwell or against him.”
-===Chinese===
-“告诉我，夫君，”她说，“你果真是托马斯·克伦威尔的密探么？”
-
-他惶恐地环顾四周——可顶近的人也在厨房对面的肉案那头，隔着那么远，他们连砖地上踩出的脚步声都听不见。
-
-“不妨，你就是把真话里头的真话说给我听也不妨，”她说。“这年月虚假——可我的厨房家什便是你的家什，天底下再没有比这更能把人拴在一处的了。”
-
-“可还有旁的耳朵——”他说。
-
-“开店的男人女人天生是耳朵，”她答道。“这是他们的营生。可他们的营生也一样，是替客人挡开其余所有的耳朵。在这儿你只管说话。那么告诉我吧——若我能为你效力——你实心实意地说：你究竟是托马斯·克伦威尔的忠实密探呢，还是与他为敌？”
-===Original===
-Her round face, beneath the great white hood, had a childish earnestness.
-
-“Why, you are a fair doxy,” he said. He hung his head for some more minutes, then he spoke again.
-
-“It is a folly to speak of me as Privy Seal’s spy, though I have so spoken of myself. For why? It gaineth me worship, maketh men to fear me and women to be dazzled by my power. But in truth, I have little power.”
-
-“That is the very truth?” she asked.
-
-He nodded nonchalantly and waited again to find very clear words for her understanding.
-===Chinese===
-大白头巾底下，她那张圆脸上是一派孩童似的恳切。
-
-“哎呀，你还真是个标致的小荡妇。”他说。他又垂着头琢磨了几分钟，然后再度开口。
-
-“把我说成御玺大人的密探，实在是桩蠢事，虽说这话原是我自己夸下的口。为何要说？为的是挣些威风体面，叫男人们怕我，叫女人们为我的权势目眩神迷。可说到底，我没有多大权势。”
-
-“这可是顶真顶真的实话？”她问。
-
-他满不在乎地点点头，又停下来，细细斟酌字句，好叫她听得明白。
-===Original===
-“But, though it be true that I am no spy of Cromwell’s, true it is also that I am a very poor man who craves very much for money. For I love good books that cost much gold; comely women that cost far more; succulent meats, sweet wines, high piled fires and warm furs.”
-
-He smacked his lips thinking of these same things.
-
-“I am, in short, no stoic,” he said, “the stoics being ancient curmudgeons that were low-stomached.” Now, he continued, the Old Faith he loved well, but not over well; the Protestants he called busy knaves, but the New Learning he loved beyond life. Cromwell thwacked the Old Faith; he loved him not for that. Cromwell upheld in a sort the Protestants; he little loved him for that. “But the New Learning he loveth, and, oh fair sharer of my dreams o’ nights, Cromwell holdeth the strings of the moneybags.”
-
-She scratched her cheek meditatively, and then unfolded her arms.
-
-“How then ha’ ye come by his broad pieces?”
-===Chinese===
-“可我虽确凿不是克伦威尔的密探，却也确凿是个穷透了的人，穷得贪财如命。我爱好书，那要花大把金子；爱标致的女人，那花的更有多；爱肥美的肉食、甘甜的酒、堆得高高的炉火、暖烘烘的皮裘。”
-
-想着这些，他咂了咂嘴。
-
-“总而言之，我不是斯多葛派，”他说，“斯多葛派是些古时的乖戾老头，天生志气低沉。”接着他说下去：旧信仰他爱，却爱得不算太深；新教徒他叫作多事的恶棍；而新学，他爱之逾于性命。克伦威尔痛击旧信仰，为此他不爱他；克伦威尔多少撑着新教徒的腰，为此他更不爱他。“可新学他倒是爱的；而我夜半同梦的佳偶啊，钱袋的绳头正攥在克伦威尔的手里。”
-
-她若有所思地挠了挠腮帮，然后把交叉的双臂放了下来。
-
-“那你是怎么弄到他的大金币的？”
-===Original===
-“It is three years since,” he answered, “that Privy Seal sent for me. I had been cast out of my mastership at Eton College, for they said—foul liars said—that I had stolen the silver saltcellars.” He had been teaching, for his sins, in the house of the Lord Edmund Howard, where he had had his best pupil, but no more salary than what his belly could hold of poor mutton. “So Privy Seal did send for me—”
-
-“Kat Howard was thy best pupil?” his wife asked meditatively.
-
-“By the shrine of Saint Eloi—” he commenced to swear.
-
-“Nay, lie not,” she cut him short. “You love Kat Howard and six other wenches. I know it well. What said Privy Seal?”
-
-He meditated again to protest that he loved not Katharine, but her quiet stolidity set him to change his mind.
-===Chinese===
-“是三年前，”他答道，“御玺大人差人来召我。我那时已被革去伊顿公学（Eton College）的学长之职，逐出门去，因为他们说——一帮恶毒的谎话精说——我偷了银盐罐。”为了赎罪，他只好在埃德蒙·霍华德勋爵（Lord Edmund Howard）的府上教书；在那里他教出了自己最得意的门生，薪俸却不过是劣等羊肉，填得饱肚皮而已。“所以御玺大人便差人来召我——”
-
-“凯特·霍华德（Kat Howard）就是你顶得意的门生？”他的妻子若有所思地问。
-
-“凭圣埃卢瓦（Saint Eloi）的圣龛——”他刚要赌咒。
-
-“得了，别扯谎，”她截住他。“你爱凯特·霍华德，还爱着另外六个小娘子。我再清楚不过。御玺大人说了什么？”
-
-他又想辩白自己并不爱凯瑟琳，可她那副沉静憨直的神气叫他改了主意。
-===Original===
-“It was that the Lady Mary of England needed a preceptor, an amanuensis, an aid for her studies in the learned language.” For the King’s Highness’ daughter had a great learning and was agate of writing a commentary of Plautus his plays. But the Lady Mary hated also virulently—and with what cause all men know—the King her father. And for years long, since the death of the Queen her mother—whom God preserve in Paradise!—for years long the Lady Mary had maintained a treasonable correspondence with the King’s enemies, with the Emperor, with the Bishop of Rome—
-
-“Our Holy Father the Pope,” his wife said, and crossed herself.
-
-“And with this King here of France,” Udal continued, whilst he too crossed himself with graceful waves of his brown hand. He continued to report that the way in which the Lady Mary sent her letters abroad had never been found; that Cromwell had appointed three tutors in succession to be aid to the Lady Mary in her studies. Each of these three she had broken and cast out from her doors, she being by far the more learned, so that, though Privy Seal in his might had seven thousand spies throughout the realm of England, he had among them no man learned enough to take this place and to spy out the things that he would learn.
-
-“Therefore Privy Seal did send for thee, who art accounted the most learned doctor in Christendom.” His wife’s eyes glowed and her face became ruddy with pride in her husband’s fame.
-
-The magister waved his hand pleasantly.
-===Chinese===
-“说的是英格兰的玛丽郡主（Lady Mary）需要一位业师、一名代笔人，好辅助她研习学问文字。”因为国王陛下这位千金学识渊博，正着手为普劳图斯（Plautus）的剧作撰写评注。可玛丽郡主还刻毒地憎恨着她的父王——个中缘由天下无人不知。而多年以来——自她母后薨逝以来——愿上帝保佑她在天国享福！——多年以来，玛丽郡主一直与国王的敌人们、与皇帝、与罗马主教保持着大逆不道的书信往来——
-
-“我们至圣的圣父教皇，”他的妻子说，在胸前画了个十字。
-
-“还有此地法兰西的这位国王，”乌达尔接着说，一边也挥动着棕色的手，姿态优雅地画了个十字。他接着禀道：玛丽郡主往海外递信的门路始终无人查得出来；克伦威尔曾接连委派三位业师，辅佐玛丽郡主读书。这三位一概被她挫得落花流水，逐出门墙，因为论学问她远在他们之上；于是，御玺大人虽然威势熏天，在全英格兰遍布七千密探，其中却找不出一个学问够用的人来补这个缺，替他把想探听的东西探出来。
-
-“所以御玺大人才差人去请你——你是公认的基督世界顶有学问的博士。”妻子的双眼放光，因丈夫的名望而满面红光，好不骄傲。
-
-学士先生怡然挥了挥手。
-===Original===
-“Therefore he did send for me.” Privy Seal had promised him seven hundred pounds, farms with sixty pounds by the year, or the headship of New College if the magister could discover how the Lady Mary wrote her letters abroad.
-
-“So I have stayed three years with the Lady Mary,” Udal said. “But before God,” he asseverated, “though I have known these twenty-nine months that she sent away her letters in the crusts of pudding pies, never hath cur Crummock had word of it.”
-
-“A fool he, to set thee to spy upon a petticoat,” she answered pleasantly.
-
-“Woman,” he answered hotly, “crowns I have made by making reports to Privy Seal. I have set his men to watch doors and windows where none came in or entered; I have reported treasons of men whose heads had already fallen by the axe; I have told him of words uttered by maids of honour whom he knew full well already miscalled him. Sometimes I have had a crown or two from him, sometimes more; but no good man hath been hurt by my spying.”
-
-“Husband,” she uttered, with her face set expressionlessly, “knew ye that the Frenchman’s cook that made the pudding pies had been taken and cast into the Tower gaol?”
-===Chinese===
-“所以他就差人请了我。”御玺大人许诺过：只要学士先生能查明玛丽郡主如何往海外递信，便给他七百磅，或年入六十磅的田庄，或新学院（New College）的院长之职。
-
-“于是我在玛丽郡主身边待了三年，”乌达尔说。“可是对天盟誓，”他再三申言，“虽然这二十九个月来我早知道她把书信藏在布丁派的酥皮里递出去，恶狗克拉姆克（Crummock）却始终未得着半点风声。”
-
-“派你去盯一条裙钗，他可真是个蠢材，”她愉快地答道。
-
-“女人，”他火辣辣地答道，“我给御玺大人递情报，挣过克朗。我派他手下的人去守那些无人进出的门窗；我告发过谋逆之人，他们的脑袋却早已落了斧头；我向他禀报女侍官们的言语，那些话骂的是谁，他心里早一清二楚。有时我得他一两枚克朗，有时更多些；可我的刺探不曾伤过一个好人。”
-
-“夫君，”她开口道，脸上摆出毫无表情的神色，“你可知道，做那些布丁派的那个法国厨子，已经给拿住，投进伦敦塔的监牢了？”
-===Original===
-Udal’s arms flew above his head; his eyes started from their sockets; his tongue came forth from his pale mouth to lick his dry lips, and his legs failed him so that he sat himself down, wavering from side to side in the window-seat.
-
-“Then the commentary of Plautus shall never be written,” he wailed. He wrung his hands. “Whom have they taken else?” he said. “How knew ye these things when I nothing knew? What make of house is this where such things be known?”
-
-“Husband,” she answered, “this house is even an inn. Where many travellers pass through, many secrets are known. I know of this cook’s fate since the fate of cooks is much spoken of in kitchens, and this was the cook of a Frenchman, and this is France.”
-
-“Save us, oh pitiful saints!” the magister whispered. “Who else is taken? What more do ye know? Many others have aided. I too. And there be friends I love.”
-
-“Husband,” she answered, “I know no more than this: three days ago the cook stood where now you stand—”
-===Chinese===
-乌达尔的双臂猛地举过头顶；眼珠几乎瞪出眼眶；苍白的嘴里吐出舌头，舔了舔干裂的嘴唇；双腿一软，瘫坐进窗座，身子左右摇晃。
-
-“这么说，普劳图斯的评注永远写不成了，”他哀号着，绞着双手。“他们还拿了谁？”他说。“我什么都不曾知晓，你倒是怎么知道的？这算什么人家，这样的事体竟会知道？”
-
-“夫君，”她答道，“这宅子不过是一家客栈。旅人川流不息的地方，秘密自然也多。这个厨子的下落我知道，因为厨子的下场向来是厨房里顶热门的话头；何况他是法国人的厨子，而这里又是法兰西。”
-
-“救救我们吧，慈悲的圣徒们啊！”学士先生低声祷道。“还有谁被抓了？你可还知道些什么？帮过忙的还有好些人。我也算一个。我还有心爱的朋友。”
-
-“夫君，”她答道，“我知道的只有这么一件：三天前，那个厨子就站在你此刻站的地方——”
-===Original===
-He clasped his hair so that his cap fell to the ground.
-
-“Here!” he said. “But he was in the Tower!”
-
-“He was in the Tower, but stood here free,” she answered. Udal groaned.
-
-“Then he hath blabbed. We are lost.”
-
-She answered:
-===Chinese===
-他双手抱住头发，帽子扑落在地。
-
-“在这儿！”他说。“可他不是在伦敦塔么！”
-
-“他是在伦敦塔，可又自由自在地站到了这儿，”她答道。乌达尔呻吟一声。
-
-“那他一定把什么都招了。我们全完了。”
-
-她答道：
-===Original===
-“That may be the truth. But I think it is not. For so the matter is that the cook told me.” He was taken and set in the Tower by the men of Privy Seal. Yet within ten hours came the men of the King; these took him aboard a cogger, the cogger took them to Calais, and at the gate of Calais town the King’s men kicked him into the country of France, he having sworn on oath never more to tread on English soil.
-
-Udal groaned.
-
-“Aye! But what others were taken? What others shall be?”
-
-She shook her head.
-
-The report ran: a boy called Poins, a lady called Elliott, and a lady called Howard. Yet all three drank the free air before that day at nightfall.
-===Chinese===
-“那也许是实话。可我看不是。事情的根由，是那厨子亲口告诉我的。”他被御玺大人的人拿住，投进了伦敦塔。可不出十个钟头，国王的人便到了；他们把他弄上一艘柯克船（cogger），柯克船载着他们到了加来（Calais）；在加来城的城门口，国王的人把他一脚踢进了法兰西的地界——他早已指天誓日，此生再不踏上英格兰的土。
-
-乌达尔呻吟一声。
-
-“唉！可还有别人被抓么？还有谁会被抓？”
-
-她摇了摇头。
-
-外间的传说是：一个名叫普瓦因斯（Poins）的小子，一位姓埃利奥特（Elliott）的小姐，还有一位姓霍华德的小姐。可这三个人在那天天黑之前，就已经都呼吸上自由的空气了。
-===Original===
-Udal, huddled against the wall, took these blows of fate with a quiver for each. In the back of the kitchen the servers, come down from the meal of the Cleves envoy, made a great clatter with their dishes of pewter and alloy. The hostess, working with her comfortable sway of the hips, drove them gently through the door to let a silence fall; but gradually Udal’s jaw closed, his eyes grew smaller, he started suddenly and the muscles of his knees regained their tension. The hostess, swishing her many petticoats beneath her, sat down again on the stool.
-
-“*Insipiens et infacetus quin sum!*” the magister mused. “Fool that I am! Wherefore see I no clue?” He hung his head; frowned; then started anew with his hand on his side.
-
-“Wherefore shall I not read pure joy in this?” he said, “save that Austin waileth: ‘*Inter delicias semper aliquid saevi nos strangulat*.’ I would be joyful—but that I fear.” Norfolk had come upon an embassy here; then assuredly Cromwell’s power waned, or never had this foe of his been sent in this office of honour. The cook was cast in the Tower, but set free by the King’s men; young Poins was cast too, but set free—the Lady Elliott—and the Lady Howard. What then? What then?
-
-“Husband,” she said, “have you naught forgotten?”
-
-Udal, musing with his hand upon his chin, shook his head negligently.
-===Chinese===
-乌达尔靠着墙缩作一团，一一受了这些命运的打击，每一记都叫他打个寒颤。厨房深处，刚侍候完克莱夫斯使节用膳、下楼来的仆役们，把白镴和杂铜的杯盘弄得叮当乱响。女店主扭着舒舒服服的腰胯，好声好气地把他们撵出门去，好教屋里静下来；乌达尔的下颌渐渐合拢，眼睛渐渐眯小，忽然一惊，膝头的筋肉重新绷紧了。女店主提着层层衬裙窸窣作响，重又坐上凳子。
-
-“*Insipiens et infacetus quin sum*（蠢而鄙陋者，舍我其谁）！”学士先生暗自思忖。“我好糊涂！怎么竟寻不出线索？”他垂下头；皱起眉；随即手按着腰肋，又猛然一震。
-
-“这里头我为何读不出十足的欢喜？”他说，“只因奥古斯丁（Austin）哀叹道：‘*Inter delicias semper aliquid saevi nos strangulat*’（纵在欢愉之中，亦有毒手扼住我们）。我本要欢喜——只因我害怕。”诺福克奉使到此；那么克伦威尔的权势必然衰微，否则绝不会派他这个仇家来充任这份荣耀的差使。厨子被投进伦敦塔，却被国王的人放了出来；小普瓦因斯也被抓了，却也放了出来——埃利奥特小姐——还有霍华德小姐。这说明什么？这说明什么？
-
-“夫君，”她说，“你可不曾忘了什么？”
-
-乌达尔手托着下巴寻思，心不在焉地摇了摇头。
-===Original===
-“I keep more track of the King’s leman than thou, then,” she said. “What was it Longstaffe said of her?”
-
-“Nay,” Udal answered, “so turned my bowels were with jealousy that little I noted.”
-
-“Why, you are a fine spy,” she said. And she repeated to him that Longstaffe had reported the King’s commanding Katharine and Privy Seal to join hands and be friends. Udal shook his head gloomily.
-
-“I would not have my best pupil friends with Cromwell,” he said.
-
-“Oh, magister,” she retorted, with a first touch of scorn in her voice; “have you, who have had so much truck with women, yet to learn that you may command a woman to be friends with a man, yet no power on earth shall make her love him. Nevertheless, well might Cromwell seek to win her love, and thence these pardons.”
-===Chinese===
-“这么着，国王那位情人的行踪，我可比你摸得清楚，”她说。“朗斯塔夫说她什么来着？”
-
-“没有，”乌达尔答道，“那时我妒火烧得肚肠都拧了绳，什么也没留意。”
-
-“嘿，你可真是个了不起的密探，”她说。她又向他复述了一遍：朗斯塔夫禀报过，国王命凯瑟琳与御玺大人捐弃前嫌、携手修好。乌达尔阴郁地摇头。
-
-“我可不愿我最得意的门生同克伦威尔做朋友，”他说。
-
-“哎哟，我的学士先生，”她回敬道，话音里头一回带上了讥诮，“你同女人打过那么多交道，竟还不明白么：你可以命令一个女人同一个男人言和，可普天之下没有任何力量能叫她爱他。不过，克伦威尔倒是大可以设法赢取她的芳心——那些赦免便是打这儿来的。”
-===Original===
-Udal started forward upon his tiptoes.
-
-“I must to London!” he cried. She smiled at him as at a child.
-
-“You are come to be of my advice,” she said.
-
-Udal gazed at her with a wondering patronage.
-
-“Why, what a wench it is,” he said, and he crooked his arm around her ample waist. His face shone with pleasure. “Angel!” he uttered; “for Angelos is the Greek for messenger, and signifieth more especially one that bringeth good tidings.” Out of all this holus bolus of envoys, ambassadors, cooks and prisoners one thing appeared plain to view: that, for the first time, *a solis ortus cardine*, Cromwell had loosened his grip of some that he held. “And if Crummock looseneth grip, Crummock’s power in the land waneth.”
-===Chinese===
-乌达尔踮起脚尖，猛地向前一挺。
-
-“我必须上伦敦！”他喊道。她像看孩子似的朝他微笑。
-
-“如今你倒来听我的主意了，”她说。
-
-乌达尔又惊又佩地望着她，透着几分恩主式的宽容。
-
-“哎呀，好一个了不得的娘儿，”他说着，弯起胳膊搂住她丰盈的腰身。他满脸焕发着喜气。“安琪儿（Angel）！”他唤道；“因为Angelos在希腊文里便是信使，特指那报来喜讯的人。”这一大锅大杂烩——使节、大使、厨子、囚犯——里头，有一件事昭然可见：破天荒头一遭——*a solis ortus cardine*（自日出之方以来）——克伦威尔松开了攥在手心里的几个人。“克拉姆克既松了手，克拉姆克在国内的权势便衰了。”
-===Original===
-She looked up at him with a coy pleasure.
-
-“Hatest Cromwell then full fell-ly?” she asked.
-
-He put his hands upon her shoulders and solemnly regarded her.
-
-“Woman,” he said; “this man rideth England with seven thousand spies; these three years I have lived in terror of my life. I have had no bliss that fear hath not entered into—in very truth *inter delicias semper aliquid saevi nos strangulavit*.” His lugubrious tones grew higher with hatred; he raised one hand above his head and one gripped tight her fat shoulder. “Terror hath bestridden our realm of England; no man dares to whisper his hate even to the rushes. Me! Me! Me!” he reached a pitch of high-voiced fury. “Me! *Virum doctissimum!* Me, the first learned man in Britain, he did force to write a play in the vulgar tongue. Me, a master of Latin, to write in English! I had pardoned him my terror. I had pardoned him the heads of the good men he hath struck off. For that princes should inspire terror is just, and that the great ones of the earth should prey one upon the other is a thing all history giveth precedent for since the days when Sylla hunted to death Marius that sat amidst the ruins of Carthage. But that the learned should be put to shame! that good letters should be cast into the mire! History showeth no ensample of a man so vile since the Emperor Alexander removed his shadow from before the tub of Diogenes.”
-===Chinese===
-她娇羞含喜地仰头望他。
-
-“这么说，你把克伦威尔恨得凶透了？”她问。
-
-他两手按上她的肩头，一本正经地端详着她。
-
-“女人，”他说；“这个人骑着马巡行英格兰，身后跟着七千密探；这三年，我一直在性命的恐惧里过活。我不曾享过一丝福分，是恐惧不曾钻进去的——*inter delicias semper aliquid saevi nos strangulavit*（纵在欢愉之中，亦有毒手扼住我们），实实在在。”他那凄怆的语调随着恨意越拔越高；他一手高举过顶，一手死死攥住她肥实的肩膀。“恐怖骑踞在我们英格兰的国土上；谁也不敢把自己的恨低声吐给铺地的灯芯草。我！我！我！”他拔到了尖声暴怒的高度。“我！*Virum doctissimum*（学问最渊博之人）！我，不列颠第一学者，他竟逼我用俗语写戏！我，拉丁文的宗师，去写英文！叫我在恐惧里讨生活，我本可以饶他。他砍落的好人人头，我本也可以饶他。君主要令人畏惧，原是应当；世上豪强彼此吞噬，自有史以来——自苏拉（Sylla）追猎马略（Marius）、把那坐在迦太基废墟间的人赶至死地的年月起——史册俱在，先例昭昭。可是叫学者蒙羞！叫好好的学问掷进烂泥！自亚历山大大帝（Alexander）挪开身影、不遮第欧根尼（Diogenes）的木桶以来，历史再没昭示过这样卑劣的人！”
-===Original===
-“In truth,” she said, blenching a little before his fury, “I was ever one that loved the rolling sound of your Greek and your Roman.”
-
-“Give me my journey money,” he said, “let me begone to England. For, if indeed the Lady Katharine hath the King’s ear, much may I aid her with my counsels.”
-
-She began to fumble in beneath her apron, and then, as if she suddenly remembered herself, she placed her finger upon her lips.
-
-“Husband,” she said, “I have for you a gift. How it shall value itself to you I little know, but I have before been much besought and offered high payment for that which now I offer thee. Come.”
-
-The finger still upon her plump lips, she led him to a small door behind the chimney stack. They climbed up through cobwebs, ham, flitches of smoked beef, and darkness, and the reek of wood-smoke, until they came, high up, to a storeroom in the slope of a mansard roof. Light filtered dimly between the tiles, and many bales and sacks lay upon the raftered floor like huge monsters in a huge, dim cave.
-===Chinese===
-“真的，”她在他盛怒面前微微失色，“我向来爱听你那希腊文、罗马文铿锵圆转的声调。”
-
-“把我的盘缠给我，”他说，“放我上路去英格兰。因为，凯瑟琳小姐若真得国王垂听，我的谋划兴许能大助她一臂之力。”
-
-她开始往围裙底下摸索，随即仿佛猛然想起什么，把一根手指竖在唇上。
-
-“夫君，”她说，“我有一样物事送你。它于你价值几何，我毫不知晓；可从前多少人苦苦哀求、许我重金，要买我如今送给你的这样东西。来吧。”
-
-她手指仍贴着丰润的嘴唇，领他来到烟囱背后的一扇小门前。两人向上攀去，穿过蛛网、火腿、一条条熏牛肉，穿过黑暗，还有柴烟的呛味，末了在高处来到复折式屋顶斜坡里的一间储藏室。天光从瓦缝间幽幽漏下，樑木架起的地板上堆着许多货包和麻袋，像巨大昏暗的洞穴里伏着的庞然巨物。
-===Original===
-“Hearken! make no sound,” she whispered, and in the intense gloom they heard a sullen, stertorous, intermittent rumble.
-
-“The envoy sleeps,” she said. She set her eye to a knothole in the planked wall. “ ’A sleeps!” she whispered. “My pigling made a great thirst in him. Much wine he drank. Set your eye to the knothole.”
-
-With his face glued against the rough wood, the magister could see in the large room a great fair man, in a great blue chair behind a littered table. His head hung forward, shewed only a pink bald spot in the thin hair, and brilliant red ears. A slow rumble of snoring came for a long minute, then ceased for as long.
-
-From behind Udal’s back came a crash, and he started back to see the large woman, who had overturned a chest.
-
-“That is to test how he sleeps,” she said. “See if he have moved.” The man, plain to see through the knothole, had stirred no muscle; again the heavy rumble of the snore came to them. She spoke quite loudly now. “Why, naught shall wake him these five hours. ’A hath bolted the door; thus his secretaries shall not come to him. See now.”
-===Chinese===
-“听！别出声，”她低语。浓重的幽暗里，他们听见一阵阴沉、粗重、时断时续的鼾声隆隆。
-
-“使节睡着了，”她说。她把眼睛凑上木板墙的一个节孔。“他睡死了！”她低声说。“我的小猪仔叫他自个儿渴坏了。酒灌得足足的。你也把眼睛凑到节孔上瞧。”
-
-学士先生把脸贴在粗粝的木板上，望见大房间里一个魁伟的白皙汉子，坐在一张乱堆着纸卷的桌子后面的大蓝椅里。他的头向前垂着，稀疏的头发间只露出一块粉红的秃斑，还有两只通红的亮耳朵。低沉的鼾声隆隆响了许久，然后又静默了同样久。
-
-乌达尔背后哗啦一响，他惊得回身，只见那大块头的女人撞翻了一只箱子。
-
-“这是试试他睡得沉不沉，”她说。“瞧他动了没有。”透过节孔看得明明白白，那人一根筋肉也不曾动过；沉重的鼾声重又隆隆传来。这回她的嗓门放开得相当响了。“嗐，这五个钟头里，什么都休想吵醒他。门是他自己闩上的；这样他的秘书们便进不来见他。你瞧。”
-===Original===
-She slid back a board in the wall, and Udal could see into what appeared to be a cupboard filled with a litter of papers and of parchments. Udal’s heart began to beat so that he noted it there; his eyes searched hers with a glittering excitement—nevertheless a half fear of awakening the envoy kept him from speaking.
-
-“Take them! Take them!” she nudged him with her elbow. “Six hours ye have to read and to copy.”
-
-“What papers are these?” he muttered, his voice thick betwixt incredulous joy and fear.
-
-“They be the envoy’s papers,” she said; “doubtless these be his letters to the king of this land. … What there may be I know not else.”
-
-Udal’s hands were in at the hole with the swift clutch of a miser visiting his treasure-chest. The woman surveyed him with pleasure and with pride in her achievement, and with the calmness of routine she fitted a bar across the door of the cupboard where it opened into the envoy’s room. Udal was fumbling already with the strings of a packet, his eyes searching the superscription in the gloom.
-===Chinese===
-她把墙上一块木板向后推开，乌达尔便望进一口橱里，橱中堆满凌乱的纸卷和羊皮文书。乌达尔的心怦怦跳起来，连他自己都听见了；他目光灼灼地搜寻她的眼睛——可一半还怕惊醒使节，不敢作声。
-
-“拿！快拿！”她用胳膊肘直捅他。“你有六个钟头读它抄它。”
-
-“这都是些什么文书？”他咕哝道，嗓音发闷，半是难以置信的欢喜，半是恐惧。
-
-“是使节的文书，”她说；“必是他写给此地国王的信。……旁的还有什么，我可就不知道了。”
-
-乌达尔的手已经探进洞去，像守财奴开取宝箱时那样急急一把抓。女人打量着他，又欢喜，又为自己的手艺得意，一面以例行公事的沉着，把一根闩条安在通使节房间的那扇橱门上。乌达尔已经在摆弄一个纸包的系绳，在昏暗中辨认封皮上的题名。
-===Original===
-“Six hours ye have to read and to copy,” she said happily, “for, for six hours the poppy seed in his wine that he drank shall surely keep him snoring.” And, whilst they went again down the stairway, the papers secreted beneath the magister’s gown, she explained with her pride and happiness. The aumbry was so contrived that any envoy or secretary sleeping in her best room must needs put his papers therein, since there was in the room no other chest that locked. And the King of France’s chancellors allotted to all envoys her hostelry for a lodging; and once there, she made them heavy with wine and poppy seed after a receipt she had from an Egyptian, and at the appointed time the King of France’s men came to read through the papers and to pay her much money and many kisses.
-===Chinese===
-“六个钟头，随你读随你抄，”她欢欢喜喜地说，“因为他喝的那酒里搀的罂粟籽，保准叫他足足鼾上六个钟头。”两人再下楼去，文书藏在学士先生的长袍底下，她一路讲说，又骄傲又欢喜。这壁柜造得如此巧妙：凡睡在她上房的使节或秘书，都不得不把文书搁在里面，因为房间里没有别处上锁的箱子。法王的宰相衙门把她的客栈指派给一切使节做馆舍；人一到，她便照一个埃及人传给她的方子，用搀了罂粟籽的酒叫他们昏沉睡倒；到了约定的时辰，法王的人便来把文书通读一遍，付她大把的银钱和许许多多的亲吻。
-
----
-
-===Original===
-It was six hours later that the magister stood in his own room crushing a fillet of papers into the breast of his brown jerkin. The hostess, walking always calmly as if disorder of the mind were a thing she were a stranger to, had reclimbed the narrow stairway, replaced the papers in the envoy’s cupboard and returned to her husband. She sought, mutely, for commendations, and he gave her them.
-
-“Y’have made me the man that holds the secret of England’s future,” he said. “All England that groans beneath Cromwell awaiteth to hear how the cat jumps in Cleves. Now I know how the cat jumps in Cleves.”
-
-She wiped the dust from her hands upon her apron.
-
-“See that ye make good use of the knowledge,” she said. She considered for a moment whilst he ferreted amongst his clothes in the great black press beside the great white bed. “I have long thought,” she said, “that greatly might I be of service to a man of laws and of policies. But I have long known that to serve a man is to have little reward unless a woman tie him up in fast bonds—” He made one of his broad gestures of negation, but she cut in upon his words: “Aye, so it is. A gossip may serve a man how she will, but once his occasion is past he shall leave her in the ditch for the first fairer face. So I made resolve to make such a man my husband, that his being advanced might advance me. For, for sure this shall not be the last spying service I shall do thee. Many envoys more shall be lodged in this house and many more secrets ye shall learn.”
-===Chinese===
-六个钟头之后，学士先生站在自己房里，把一束文书塞进棕色短褂的怀里。女店主依旧步态从容，仿佛心神的纷乱于她是全然陌生之物；她重又爬上那道窄梯，把文书放回使节的壁柜，才回到丈夫身边。她默默等着夸奖，他便夸了她。
-
-“你把我变成了掌握英格兰前程之秘的那个人，”他说。“在克伦威尔脚下呻吟的整个英格兰，都在等着听克莱夫斯的猫往哪边跳。如今我知道克莱夫斯的猫往哪边跳了。”
-
-她在围裙上擦净手上的灰。
-
-“这见识，你可得好好受用，”她说。他在大白床旁的大黑立柜里翻拣衣裳，她端详了片刻。“我早就在想，”她说，“我原可以大大地有益于一个通法律、晓权谋的男人。可我也早就明白，光侍候一个男人，报偿是寥寥的，除非有个女人拿结实的带子把他捆牢——”他做了个他那种大手大脚的否分手势，她却截住他的话头：“哎，正是这样。一个相好任她怎样尽心侍候一个男人，他的时节一过，就会为头一张更标致的脸把她撇在沟里。所以我打定主意，要叫这样一个男人做我的丈夫，他高升，也便提携我高升。因为，包管这不会是我替你办的末一件刺探的功劳。往后还有许多使节要在这宅子里下榻，你还有许多秘密要学呢。”
-===Original===
-“Oh beloved Pandora!” he cried; “opener of all secret places, caskets, aumbries, caves of the winds, thrice blessed Sibyl of the keyhole!” She nodded her head with grave contentment.
-
-“I chose thee for thy resounding speeches,” she said. Her tranquillity and her buxom pleasantness overcame him with sudden affection. He was minded to tell her—because indeed she had made his fortunes for him—that her marriage to him did not hold good since a friar had read the rites.
-
-“I chose thee for thy resounding speeches,” she said, “and because art so ill-clothed i’ the ribs. Give me a thin man of policies to move my bowels of compassion, say I.” For with her secret closets she might make him stand well among the princes, and with her goodly capons set grease upon his ribs, poor soul!
-
-“Oh Guenevere!” he said; “for was it not the queen of Arthur that made bag-puddings for his starving knights?”
-
-“Aye,” she said; “great learning you possess.” A little moisture bedewed her blue eyes. “It grieves me that you must begone. I love to hear thy broad *o*’s and *a*’s!”
-===Chinese===
-“哦，我心爱的潘多拉（Pandora）！”他喊道；“一切密室、宝匣、壁柜、风穴的开启者，锁眼旁三生有福的西比拉（Sibyl）！”她庄重而满足地点了点头。
-
-“我挑中你，就为你这一口响亮的高谈阔论，”她说。她的沉静、她丰腴的和婉，蓦地叫他柔情满腔。他有心告诉她——说实在的，他如今的前程全是她一手成全的——他们这场婚事原不作数，因为当初宣读婚仪的是个修士。
-
-“我挑中你，就为你这一口响亮的高谈阔论，”她说，“也因为你肋巴骨上缺衣少肉。要我说，我就要一个瘦嶙嶙的权谋男人，来牵动我恻隐的肚肠。”因为凭她那些秘密的壁橱，她可以叫他在王公们中间挣得体面；凭她那些肥美的阉鸡，给他可怜的肋巴骨添上油水，可怜的人儿！
-
-“哦，格温娜维尔（Guenevere）！”他说；“为亚瑟王那些挨饿的骑士做袋装布丁的，不正是亚瑟的王后么？”
-
-“是啊，”她说；“你的学问真是了得。”她的蓝眼睛里沁出一点潮润。“你非走不可，我心里难过。我爱听你那圆浑洪亮的*o*音和*a*音！”
-===Original===
-“Then by all that is fattest in the land hight Cokaigne I will stay here, thy dutiful goodman,” he said, and tears filled his own eyes.
-
-“Oh nay,” she answered; “you shall get yourself into the Chancellery, and merry will we feast and devise beneath the gilded roofs.” Her eyes sought the brown beams that ceiled the long room. “I have heard that chancellors have always gilded roofs.”
-
-Again the tenderness overcame him for the touch of simple pride in her voice. And the confession slipped from his lips:
-
-“Poor befooled soul! Shalt never be a chancellor’s dame.”
-
-She was sobbing a little.
-===Chinese===
-“那么，凭着那名叫科凯恩（Cokaigne）的安乐乡里一切至肥至美的东西起誓，我就留在这儿，做你恪守本分的当家男人，”他说，他自己的眼里也蓄满了泪。
-
-“哦，那可不行，”她答道；“你要设法挤进大法官府（Chancellery）去，往后你我就在镀金的屋顶底下痛痛快快地宴饮谋划。”她的眼睛望向这间长屋顶上的褐色梁木。“听说大法官的屋顶向来是镀金的。”
-
-她话音里那份朴实的骄傲又一次叫他柔情翻涌。一句招供从唇边滑了出来：
-
-“可怜的受了哄的魂儿！你永远做不成大法官夫人。”
-
-她已在低声啜泣。
-===Original===
-“Oh aye,” she said; “thou shalt yet be chancellor, and I will baste thy cooks’ ribs an they baste not thy meat full well.” Such a man as he would find favour with princes for his glosing tongue—aye, and with queens too. At that she covered her face with her apron, and from beneath it her voice came forth:
-
-“If this Kat Howard come to be queen, shall not the old faith be restored?”
-
-The recollection of this particular certainty affected the magister like a stab, for, if the old faith came back, then assuredly marriages by friars should again be acknowledged. He cursed himself beneath his breath: he was loath to leave the woman in the ditch, her trusting face and pleasing ways stirred the strings of his heart. But he was more than loath that the wedding should hold a wedding. He shook his perplexity from him with starting towards the door.
-
-“Time to be gone!” he said, and added, “Be certain and take care that no Englishman heareth of wedding betwixt thee and me.” It must in England work his sure undoing.
-
-She removed her apron and nodded gravely.
-===Chinese===
-“哦，会的，”她说；“你终归能当上大法官，你家厨子若不把你的肉整治到位，我就去整治他们的肋骨。”像他这样的人，凭那条巧言令色的舌头必能在王公们跟前得宠——是啊，在王后们跟前也一样。听到这儿，她拿围裙蒙住了脸，声音从围裙底下透出来：
-
-“这凯特·霍华德若做了王后，旧信仰岂不就要重归了么？”
-
-想起这桩明明白白的定局，学士先生如遭刀刺：旧信仰若重归，修士主持的婚事势必重新获认。他在齿缝里咒骂自己：把那女人撇在沟里，他于心不忍；她那信赖的脸、那可人的性情，撩拨得他心弦直颤。可他更其万般不愿这场婚事真的成其为婚事。他霍地起身朝门边一迈，把满腹的疑难抖落掉了。
-
-“该上路了！”他说，又添上一句：“千万留神，别叫任何一个英格兰人听说你我成过婚。”这件事到了英格兰，必定叫他万劫不复。
-
-她解下围裙，郑重地点头。
-===Original===
-“Aye,” she said, “that is certain enow with Court ladies, such as they be today.” But she asked that when he went among women she should hear nothing of it. For she had had three husbands and several courtiers to prove it upon, that it is better to be lied to than to know truth.
-
-“There is in the world no woman like to thee!” he said with a great sincerity. Once more she nodded.
-
-“Aye, that is the lie that I would hear,” she said. On his part, he started suddenly with pain.
-
-“But thee!” he uttered.
-
-“Aye,” she cried again, “that too is needed. But be very certain of this, that not easily will I plant upon thy brow that which most husbands wear!” She paused, and once more rubbed her hands. Courteous she must be, since her calling called therefor. But assuredly, having had three husbands, she had had embraces enow to crave little for men. And, if she did that which few good women have a need to—save very piteous women in ballads—she would suffer him to belabour her;—she nodded again—“And that to a man is a great solace.”
-===Chinese===
-“哎，”她说，“瞧瞧今日宫廷贵妇那副行止，这一点再确实不过了。”可她提出一件事：往后他往女人堆里走动，一概不必叫她知道。因为这个道理，她已有三任丈夫和好几个廷臣替她验证过：被谎话哄着，强似知道真相。
-
-“天底下没有第二个像你这样的女人！”他极其诚恳地说。她又一次点头。
-
-“哎，我要听的正是这句谎话，”她说。而他这边，却蓦然一阵刺痛。
-
-“可是你——！”他失声道。
-
-“哎，”她又喊道，“这句谎也少不得。不过有一桩你要放一万个心：要我往你脑门上安那顶大多数做丈夫的都免不了要戴的绿头巾，可没那么容易！”她顿了顿，又搓起手来。殷勤待客是她少不得的，营生使然。可确凿无疑，三任丈夫下来，她受用的温存早已经够数，于男人再无所贪求。退一万步，她若真做出那种良家妇女万不得已、只有歌谣里顶可怜的女子才会做的事来，她也情愿由着他捶打一顿；——她又点了点头——“而这一样，于男人是天大的安慰。”
-===Original===
-He fled with precipitancy from the thought of this solace, brushing through the narrow passages, stalking across the great guest-chamber and the greater kitchen where, in the falling dusk, the fires glowed red upon the maids’ faces and the cooks’ aprons, the smoke rose unctuously upward tended with rich smells of meat, and the windjacks clanked in the chimneys. She trotted behind him, weeping in the gloaming.
-
-“If you come to be chancellor in five years,” she whimpered, “I shall come across the seas to ye. If ye fail, this shall be your plenteous house.”
-
-Whilst she hung round his neck in the shadowy courtyard and he had already one foot in the stirrup, she begged for one more great speech.
-
-“Before Jupiter!” he said, “I can think of none for crying!”
-
-The big black horse, with its bags before and behind the saddle, stirred, so that, standing upon one foot, he fell away from her. But he swung astride the saddle, his cloak flying, his long legs clasping round the belly. It reared and pawed the twilight mists, but he smote it over one ear with his palm, and it stood trembling.
-===Chinese===
-他仓皇逃离这安慰的念头，挤过窄窄的夹道，高视阔步穿过大客房和更大的厨房——暮色渐浓，炉火的红光映上女仆的脸和厨子的围裙，油烟丰腴地向上腾起，携着浓郁的肉香，烟囱里的风斗铿铿作响。她碎步小跑着跟在他身后，在薄暮里啜泣。
-
-“五年之内你若当上大法官，”她呜咽道，“我就渡海去寻你。你若不成，这座殷足的宅子便永远归你受用。”
-
-在暗影幢幢的院子里，她挂在他的脖颈上，他已一脚踩进马镫，她还央他再发一回高论。
-
-“凭朱庇特在上！”他说，“我哭得一句也想不出来了！”
-
-那匹高头黑马鞍前鞍后驮着行囊，动了动身子，他单脚立地，不由得从她身边跌退开去。可他一翻身跨上马鞍，斗篷翻飞，长腿夹紧马腹。马人立而起，前蹄刨着薄暮的雾霭；他一巴掌拍在它一只耳朵上，它便战栗着站定了。
-===Original===
-“This is a fine beast y’have given me,” he said, pleasure thrilling his limbs.
-
-“I have given it a fine rider!” she cried. He wheeled it near her and stooped right down to kiss her face. He was very sure in his saddle, having learned the trick of the stirrup from old Rowfant, that had taught the King.
-
-“Wife,” he said, “I have bethought me of this: *Post equitem sedet*——” He faltered——“*sedet*—*Behind the rider sitteth*—But for the life of me I know not whether it be *atra cura* or no.”
-
-And, as he left Paris gates behind him and speeded towards the black hills, bending low to face the cold wind of night, for the life of him he knew not whether black care sat behind him or no. Only, as night came down and he sped forward, he knew that he was speeding for England with the great news that the Duke of Cleves was seeking to make his peace with the Emperor and the Pope through the mediancy of the king of that land and, on the soft road, the hoofs of the horse seemed to beat out the rhythm of the words:
-
-“Crummock is down: Cromwell is down. Crummock is down: Cromwell is down.”
-
-He rode all through the night thinking of these things, for, because he carried letters from the English ambassador to the King of England, the gates of no small town could stay his passing through.
-===Chinese===
-“你给我的这匹坐骑真不赖，”他说，快意震得四肢发颤。
-
-“我这也是给了一匹好马一个好骑手！”她喊道。他拨转马头到她跟前，深深俯下身去吻她的脸。他在鞍上稳当无比——马镫上的功夫是从老罗凡特（Rowfant）那里学来的，当年教国王骑马的正是此人。
-
-“贤妻，”他说，“我想起了一句：*Post equitem sedet*——”他嗫嚅了——“*sedet*——骑者身后坐着的是——可我拼了性命也想不起，那究竟是不是*atra cura*（黑沉沉的忧愁）。”
-
-当他把巴黎的城门抛在身后、朝黑魆魆的群山疾驰，俯身迎向夜里寒冷的风，那黑沉沉的忧愁究竟坐在不坐在他身后，他说什么也不知道。只是，夜幕四垂，他策马向前，他知道自己正带着一桩天大的消息疾驰英格兰：克莱夫斯公爵正谋求与皇帝和教皇修好，经由法兰西国王居间斡旋。松软的大路上，马蹄声声，仿佛敲打出这句话的节拍：
-
-“克拉姆克倒台了：克伦威尔倒台了。克拉姆克倒台了：克伦威尔倒台了。”
-
-他通宵策马，一路想着这些事情；因为他携有英格兰大使致英格兰国王的信函，任何城镇的城门都拦不住他的通行。
-
-### IV / 四
-
-===Original===
-Five men talked in the long gallery overlooking the River Thames. It was in the Lord Cromwell's house, upon which the April showers fell like handsful of peas, with a sifting sound, between showers of sunshine that fell themselves like rain, so that at times all the long empty gallery was gilded with light and at times it was all saddened and frosty. They were talking all, and all with earnestness and concern, as all the Court and the city were talking now, of Katharine Howard whom the King loved.
-
-The Archbishop leant against one side of a window, close beside him his spy Lascelles; the Archbishop's face was round but worn, his large eyes bore the trace of sleeplessness, his plump hands were a little tremulous within his lawn sleeves.
-===Chinese===
-五个人在俯临泰晤士河的长廊里谈话。那是在克伦威尔勋爵（Lord Cromwell）的宅邸里；四月的阵雨像一把把豌豆筛落在屋顶上，沙沙作响，阵雨之间又有阳光如雨般泼洒下来，于是那空落落的长廊时而通体镀满金光，时而又黯淡清冷下来。他们五个人人人都在谈论，而且个个神情恳切、满面忧色——正如眼下满朝上下、满城内外都在谈论的一样——谈的是国王所爱的凯瑟琳·霍华德（Katharine Howard）。
-
-大主教倚在窗框一侧，他的密探拉塞尔斯（Lascelles）紧贴在身旁；大主教的脸圆而憔悴，一双大眼睛带着彻夜不眠的痕迹，丰腴的双手在细麻法袖里微微发颤。
-===Original===
-"Sir," he said, "we must bow to the breeze. In time to come we may stand straight enow." His eyes seemed to plead with Privy Seal, who paced the gallery in short, pursy strides, his plump hands hidden in the furs behind his back. Lascelles, the Archbishop's spy, nodded his head sagaciously; his yellow hair came from high on his crown and was brushed forward towards his brows. He did not speak, being in such high company, but looking at him, the Archbishop gained confidence from the support of his nod.
-
-"If we needs must go with the Lady Katharine towards Rome," he pleaded again, "consider that it is but for a short time." Cromwell passed him in his pacing and, unsure of having caught his ear, Cranmer addressed himself to Throckmorton and Wriothesley, the two men of forty who stood gravely, side by side, fingering their long beards. "For sure," Cranmer appealed to the three silent men, "what we must avoid is crossing the King's Highness. For his Highness, crossed, hath a swift and sudden habit of action." Wriothesley nodded, and: "Very sudden," Lascelles allowed himself utterance, in a low voice. Throckmorton's eyes alone danced and span; he neither nodded nor spoke, and, because he was thought to have a great say in the councils of Privy Seal, it was to him that Cranmer once more addressed himself urgently:
-
-"Full-bodied men who are come upon failing years are very prone to women. 'Tis a condition of the body, a humour, a malady that passeth. But, while it lasteth, it must be bowed to."
-===Chinese===
-“阁下，”他说，“我们必须随风俯仰。来日我们自可以把腰杆挺得足够直。”他的眼神似乎在向御玺大人（Privy Seal）恳求；后者正迈着短促而气喘的步子在长廊里踱来踱去，丰腴的双手藏在身后的皮裘里。大主教的密探拉塞尔斯颇有心机地点了点头；他一头黄发从头顶高处梳下来，朝眉梢拂去。在这等高贵人物面前，他不敢开口；可是望着他，大主教便从他这一点头之力中得了底气。
-
-“倘若我们势必要随凯瑟琳小姐（Lady Katharine）一道倒向罗马，”他又恳求道，“也请诸位想想，那不过是短暂之事。”克伦威尔踱步经过他身旁；克兰麦（Cranmer）拿不准自己可曾入他的耳，便转向斯罗克莫顿（Throckmorton）与赖奥思利（Wriothesley）——那两位四十上下的男子正神色郑重、并肩而立，捻弄着自己的长须。“千真万确，”克兰麦向这三个缄默的人恳告道，“我们务须避免的，是忤逆国王陛下。因为陛下一旦受了触忤，行事向来迅疾突然，说做就做。”赖奥思利点了点头。“果然迅疾突然，”拉塞尔斯压低嗓音，总算让自己开了一次口。唯有斯罗克莫顿的双目流转生辉；他既不点头，也不言语。而由于人人以为他在御玺大人的枢密会议中极有分量，克兰麦便又一次急切地向他陈说：
-
-“身躯壮硕的人到了盛年渐衰的年纪，极易沉溺于女色。这是肉身之疾，是体气之偏，是一种自会过去的病症。可在它缠身之时，只能屈从。”
-===Original===
-Cromwell, with his deaf face, passed once more before them. He addressed himself in brief, sharp tones to Wriothesley:
-
-"You say, in Paris an envoy from Cleves was come a week agone?" and passed on.
-
-"It must be bowed to," Cranmer continued his speech. "I do maintain it. There is no way but to divorce the Queen." Again Lascelles nodded; it was Wriothesley this time who spoke.
-===Chinese===
-克伦威尔那张恍若不闻的脸又从他们面前移过。他用简短而峻急的语气向赖奥思利问话：
-
-“你说，一周之前克莱夫斯（Cleves）的使节到了巴黎？”问罢便又踱了过去。
-
-“只能屈从，”克兰麦继续陈说，“我坚持这个主张。除此之外别无他法，唯有与王后离婚。”拉塞尔斯又点了点头；这回开口的是赖奥思利。
-===Original===
-"It is a lamentable thing!" and there was a heavy sincerity in his utterance, his pose, with his foot weightily upon the ground, being that of an honest man. "But I do think you have the right of it. We, and the new faith with us, are between Scylla and Charybdis. For certain, our two paths do lie between divorcing the Queen and seeing you, great lords, who so well defend us, cast down."
-
-Coming up behind him, Cromwell placed a hand upon his shoulder.
-
-"Goodly knight," he said, "let us hear thy thoughts. His Grace's of Canterbury we do know very well. He is for keeping a whole skin!"
-===Chinese===
-“这实在是一件可叹的事！”他的言辞里透着沉重的诚恳，一脚沉沉踏地的姿态，俨然一副正直人的气概。“不过我认为大主教确有道理。我们，连同我们身上的新信仰，正夹在斯库拉与卡律布狄斯之间。千真万确，摆在我们面前的只有两条路：或是与王后离婚，或是眼看着诸位大人——这些如此全力护佑我们的大人——尽数倾覆。”
-
-克伦威尔从背后走近前来，把一只手搭上他的肩头。
-
-“好一位骑士，”他说，“且让我们听听你的高见。坎特伯雷大主教阁下的心思，我们是再熟稔不过了——他一心只想全身保命！”
-===Original===
-Cranmer threw up his hands, and Lascelles looked at the ground. Throckmorton's eyes were filled with admiration of this master of his that he was betraying now. He muttered in his long, golden beard.
-
-"Pity we must have thy head."
-
-Wriothesley cleared his throat, and having considered, spoke earnestly.
-===Chinese===
-克兰麦两手一摊，拉塞尔斯垂目望着地面。斯罗克莫顿的眼里满是仰慕之情——仰慕他此刻正在背弃的这位主公。他在那部长长的金色须髯里低声咕哝。
-
-“可惜啊，终究得取你项上人头。”
-
-赖奥思利清了清嗓子，思忖片刻，恳切地开了口。
-===Original===
-"It is before all things expedient and necessary," he said, "that we do keep you, my Lord Privy Seal, and you, my Lord of Canterbury, at the head of the State." That was above all necessary. For assuredly this land, though these two had brought it to a great pitch of wealth, clean living, true faith and prosperity, this land needed my Lord Privy Seal before all men to shield it from the treason of the old faith. There were many lands now, bringing wealth and commodity to the republic, that should soon again revert towards and pay all their fruits to Rome; there were many cleaned and whitened churches that should again hear the old nasty songs and again be tricked with gewgaws of the idolaters. Therefore, before all things, my Lord Privy Seal must retain the love of the King's Highness—Cromwell, who had resumed his pacing, stayed for a moment to listen.
-
-"Wherefore brought ye not news of why Cleves' envoy came to Paris town?" he said pleasantly. "All the door turneth upon that hinge."
-
-Wriothesley stuttered and reddened.
-===Chinese===
-“头一桩紧要、也万万不可少的事，”他说，“是我们务必保住您，御玺大人，还有您，坎特伯雷大主教，位居国柄之首。”这是最要紧不过的事。因为这个国度——尽管这两位已把它带到了财富、洁净生活、纯正信仰与繁荣昌盛的极盛之地——最需要的莫过于御玺大人，唯有他能护它不受旧信仰叛逆之害。如今许多田产正为国家带来财富与利得，却眼看要重归罗马的怀抱，把所有出产尽数献给罗马；许多已洗刷粉饰一新的教堂，眼看要再度响起那些污秽的旧歌，再度装点起偶像崇拜者的花哨玩意儿。因此，头一桩大事，便是御玺大人务必保住国王陛下的恩宠——重新踱起步来的克伦威尔，为听这一席话停留了片刻。
-
-“你们为何没有探得消息，知道克莱夫斯的使节为何事去了巴黎城？”他和颜悦色地说，“大门全系在那道门枢上。”
-
-赖奥思利结结巴巴，涨红了脸。
-===Original===
-"What gold could purchase, I purchased of news," he said. "But this envoy would not speak; his knaves took my gold and had no news. The King of France's men—"
-
-"Oh aye," Cromwell continued; "speak on about the other matter."
-
-Wriothesley turned his slow mind from his vexation in Paris, whence he had come a special journey to report of the envoy from Cleves. He spoke again swiftly, turning right round to Cromwell.
-===Chinese===
-“凡金银买得到的消息，我都买到了，”他说，“可这位使节守口如瓶；他的仆从收了我的金子，却没有消息吐出来。法王的那些人——”
-
-“哦，是了，”克伦威尔接着说，“还是接着讲另一件事吧。”
-
-赖奥思利把他那副迟缓的心思从巴黎的懊恼上挪开——他此番正是不辞专程之劳，从巴黎赶回来禀报克莱夫斯使节之事的。他霍然转身正对克伦威尔，又急速说了起来。
-===Original===
-"Sir," he said, "study above all to please the King. For unless you guide us we are lost indeed."
-
-Cromwell worked his lips one upon another and moved a hand.
-
-"Aye," Wriothesley continued; "it can be done only by bringing the King's Highness and the Lady Katharine to a marriage."
-
-"Only by that?" Cromwell asked enigmatically.
-===Chinese===
-“大人，”他说，“您务须竭力求得国王的欢心。因为您若不引领我们，我们当真就完了。”
-
-克伦威尔把嘴唇抿来抿去，动了动一只手。
-
-“是啊，”赖奥思利接着说，“要成此事，唯有促成国王陛下与凯瑟琳小姐缔结婚姻。”
-
-“唯有此途？”克伦威尔莫测高深地问。
-===Original===
-Throckmorton spoke at last:
-
-"Your lordship jests," he said; "since the King is not a man, but a high and beneficent prince with a noble stomach."
-
-Cromwell tapped him upon the cheek.
-
-"That you do see through a millstone I know," he said. "But I was minded to hear how these men do think. You and I do think alike."
-===Chinese===
-斯罗克莫顿终于开了口：
-
-“大人这是说笑了，”他说，“国王岂是寻常男子，他是一位气度崇隆、仁德广被、胸怀高贵志气的君主。”
-
-克伦威尔轻拍他的面颊。
-
-“你目光如炬，磨盘也遮不住你，这我知道，”他说，“只是我原想听听这几个人心里是怎么盘算的。你我原是心思相通的。”
-===Original===
-"Aye, my lord," Throckmorton answered boldly. "But in ten minutes I must be with the Lady Katharine, and I am minded to hear the upshot of this conference."
-
-Cromwell laughed at him sunnily:
-
-"Go and do your message with the lady. An you hasten, you may return ere ever this conference ends, since slow wits like ours need a store of words to speak their minds with."
-
-Lascelles, the silent spy of the archbishop, devoured with envious eyes Throckmorton's great back and golden beard. For his life he dared not speak three words unbidden in this company. But Throckmorton being gone the discussion renewed itself, Wriothesley speaking again.
-===Chinese===
-“是啊，大人，”斯罗克莫顿放胆答道，“只是十分钟后我就得到凯瑟琳小姐那里去，我倒想听听这场商议的结果如何。”
-
-克伦威尔和煦地朝他笑了：
-
-“去向那位小姐传你的话吧。你若赶得快，兴许不等这场商议收尾便能回来，因为我们这般迟缓的头脑，总要积下许多言语，才把心事说得尽。”
-
-大主教那位缄默的密探拉塞尔斯，用艳羡的目光把斯罗克莫顿宽阔的背影和金色的须髯吞看了一遍。在这群人跟前，纵然拼上性命，他也不敢未经垂问先说三个字。斯罗克莫顿走后，商议重新继续下去，仍是赖奥思利发话。
-===Original===
-He voiced always the same ideas, for the same motives: Cromwell must maintain his place at the cost of all things, for the sake of all these men who leaned upon him. And it was certain that the King loved this lady. If he had sent her few gifts and given her no titles nor farms, it was because—either of nature or to enhance the King's appetite—she shewed a prudish disposition. But day by day and week in week out the King went with his little son in his times of ease to the rooms of the Lady Mary. And there he went, assuredly, not to see the glum face of the daughter that hated him, but to converse in Latin with his daughter's waiting-maid of honour. All the Court knew this. Who there had not seen how the King smiled when he came new from the Lady Mary's rooms? He was heavy enow at all other times. This fair woman that hated alike the new faith and all its ways had utterly bewitched and enslaved the King's eyes, ears and understanding. If the King would have Katharine Howard his wife the King must have her. Anne of Cleves must be sent back to Germany; Cromwell must sue for peace with the Howard wench; a way must be found to bribe her till the King tired of her; then Katharine must go in her turn, once more Cromwell would have his own, and the Protestants be reinstated. Cromwell retained his silence; at the last he uttered his unfailing words with which he closed all these discussions:
-
-"Well, it is a great matter."
-
-The gusts of rain and showers of sun pursued each other down the river; the lights and shadows succeeded upon the cloaked and capped shapes of the men who huddled their figures together in the tall window. At last the Archbishop lost his patience and cried out:
-===Chinese===
-他说的始终是同一套道理，出于同一番动机：克伦威尔必须不惜一切代价保住自己的权位，为的是所有倚靠他的这些人。而国王爱这位小姐，是确凿无疑的。他赠她的礼物寥寥，也没给过她名分田产，那是因为她——或是出于天性，或是为了吊足国王的胃口——总显出一副矜持自守的姿态。可是日复一日、周复一周，国王每逢闲暇，总带着他的小儿子到玛丽小姐（Lady Mary）的房里去。他到那里去，断然不是为了去看那个恨他的女儿板着的脸孔，而是用拉丁语同女儿的侍从女官交谈。满朝上下无人不知此事。朝中谁没见过国王才从玛丽小姐房里出来时脸上那副笑容？其余时辰，他可阴沉得够呛。这位同样憎恶新信仰及其一切行径的美人，已把国王的眼目、耳朵和神智盅惑得服服帖帖。国王若要凯瑟琳·霍华德为妻，那就必须让他得到她。克莱夫斯的安妮（Anne of Cleves）必须遣回德国；克伦威尔必须向霍华德家的丫头求和；必须设法用钱收买她，直到国王生厌为止；然后凯瑟琳也轮到被废黜，克伦威尔重又得遂所愿，新教徒重又翻身复起。克伦威尔始终缄默不语；末了，他吐出那句雷打不动、用来结束所有这类商议的话：
-
-“唔，此事干系重大。”
-
-骤雨与晴光沿河一路互相追逐；光影在那几条裹着斗篷、戴着便帽、在高窗前缩作一团的人影上更迭流走。大主教终于按捺不住，失声喊道：
-===Original===
-"What will you *do*? What will you *do*?"
-
-Cromwell swung his figure round before him.
-
-"I will discover what Cleves will do in this matter," he said. "All dependeth therefrom."
-
-"Nay; make a peace with Rome," Cranmer uttered suddenly. "I am weary of these strivings."
-===Chinese===
-“你们到底要*怎么办*？到底要*怎么办*？”
-
-克伦威尔在他面前把身躯霍然转了过来。
-
-“我要探明克莱夫斯在此事上作何举动，”他说，“万事皆由此而定。”
-
-“不；与罗马讲和吧，”克兰麦突然说出口来，“这些争斗我已厌烦透了。”
-===Original===
-But Wriothesley clenched his fist.
-
-"Before ye shall do that I will die, and twenty thousand others!"
-
-Cranmer quailed.
-
-"Sir," he temporised. "We will give back to the Bishop of Rome nothing that we have taken of property. But the Bishop of Rome may have Peter's Pence and the deciding of doctrines."
-===Chinese===
-赖奥思利却攥紧了拳头。
-
-“你们要那样做，除非先让我死，再搭上两万条性命！”
-
-克兰麦畏缩了。
-
-“大人，”他虚与委蛇道，“凡我们取到手里的财产，一概不退还罗马主教。但罗马主教可以拿去彼得便士（Peter's Pence），可以执掌教义的裁定。”
-===Original===
-"Canterbury," Wriothesley said, "I had rather Antichrist had his old goods and gear in this realm than the handling of our faith."
-
-Cromwell drew in the air through his nostrils, and still smiled.
-
-"Be sure the Bishop of Rome shall have no more gear and no more guidance of this realm than his Highness and I need give," he said. "No stranger shall have any say in the councils of this realm." He smiled noiselessly again. "Still and still, all turneth upon Cleves."
-===Chinese===
-“坎特伯雷，”赖奥思利说，“我宁可让敌基督收回他在这国里的旧财旧物，也断不能让他染指我们的信仰。”
-
-克伦威尔用鼻孔深深吸了口气，依旧含笑。
-
-“放心，罗马主教从这国里得去的财物、握去的指导之权，决计不会多过陛下与我所愿给的，”他说，“任何外人都休想在本国的枢机大政中有置喙之地。”他又无声地笑了笑。“可是说来说去，万事仍系于克莱夫斯。”
-===Original===
-For the first time Lascelles spoke:
-
-"All turneth upon Cleves," he said.
-
-Cromwell surveyed him, narrowing his eyes.
-
-"Speak you now of your wisdom," he uttered with neither friendliness nor contempt. Lascelles caressed his shaven chin and spoke:
-===Chinese===
-拉塞尔斯头一回开了口：
-
-“万事皆系于克莱夫斯，”他说。
-
-克伦威尔眯起眼睛，把他上下打量。
-
-“那就说说你的高见吧，”他说，语气里既无亲善，也无轻蔑。拉塞尔斯摩挲着刮得精光的下巴，说道：
-===Original===
-"The King's Highness I have observed to be a man for women—a man who will give all his goods and all his gear to a woman. Assuredly he will not take this woman to his leman; his princely stomach revolteth against an easy won mastership. He will pay dear, he will pay his crown to win her. Yet the King would not give his policies. Neither would he retrace his steps for a woman's sake unless Fate too cried out that he must."
-
-Cromwell nodded his head. It pleased him that this young man set a virtue sufficiently high upon his prince.
-
-"Sirs," he said, "daily have I seen this King in ten years, and I do tell ye no man knoweth how the King loves kingcraft as I know." He nodded again to Lascelles, whose small stature seemed to gain bulk, whose thin voice seemed to gain volume from this approval and from his "Speak on. About Cleves."
-===Chinese===
-“据我观察，国王陛下是个离不得女人的男人——一个肯把全部家财什物尽数给与女人的男人。可是他断然不会就这么纳此女为情妇：他王者般的志气，容不得轻易到手的占有。为赢取她，他会不惜重价，甚至不惜押上他的王冠。但国王绝不会出让他的国策。除非命运也高声催逼他非回头不可，否则他也不会为了一个女人折返旧路。”
-
-克伦威尔点了点头。这年轻人把他主上的德行推崇得这般高，正合他的心意。
-
-“诸位，”他说，“十年来我日日得见这位国王，我告诉你们，论知晓国王如何钟爱他的王者之术，无人及得我。”他又朝拉塞尔斯点了点头——得了这一句嘉许，那矮小的身量仿佛添了几分魁伟，尖细的嗓音也仿佛壮了几分声势——随后又道：“说下去。说克莱夫斯。”
-===Original===
-"Sirs," Lascelles spoke again, "whiles there remains the shade of a chance that Cleves' Duke shall lead the princes of Germany against the Emperor and France, assuredly the King shall stay his longing for the Lady Katharine. He shall stay firm in his marriage with the Queen." Again Cromwell nodded. "Till then it booteth little to move towards a divorce; but if that day should come, then our Lord Privy Seal must bethink himself. That is in our lord's mind."
-
-"By Bacchus!" Cromwell said, "your Grace of Canterbury hath a jewel in your crony and helper. And again I say, we must wait upon Cleves." He seemed to pursue the sunbeams along the gallery, then returned to say:
-
-"I know ye know I love little to speak my mind. What I think or how I will act I keep to myself. But this I will tell you:" Cleves might have two minds in sending to France an envoy. On the one hand, he might be minded to abandon Henry and make submission to the Emperor and to Rome. For, in the end, was not the Duke of Cleves a vassal of the Emperor? It might be that. Or it might be that he was sending merely to ask the King of France to intercede betwixt him and his offended lord. The Emperor was preparing to wage war upon Cleves. That was known. And doubtless Cleves, desiring to retain his friendship with Henry, might have it in mind to keep friends with both. There the matter hinged, Cromwell repeated. For, if Cleves remained loyal to the King of England, Henry would hear nothing of divorcing Cleves' sister, and would master his desire for Katharine.
-===Chinese===
-“诸位，”拉塞尔斯又说道，“只要还有一丝影影绰绰的可能，教克莱夫斯公爵会率领德意志诸王侯去对抗皇帝与法兰西，那么国王必定会按捺住对凯瑟琳小姐的思慕，坚定不移地守着与王后的婚姻。”克伦威尔又点了点头。“在那一天到来之前，谋动离婚并没有多大益处；可那一天若是当真来临，我们的御玺大人就必须另作盘算了。我们大人心头所想的，正是这一层。”
-
-“巴克斯在上！”克伦威尔说，“坎特伯雷大主教阁下这位心腹帮手，真是件稀世的宝贝。我再说一遍：我们必须静候克莱夫斯的动静。”他仿佛沿着长廊追逐日光去了，随即又踅回来道：
-
-“我知道你们知道，我素来不喜袒露心迹。我所想的、我将如何行事，都收在我自己肚里。但这一点可以告诉你们：”克莱夫斯遣使赴法，或有两种用心。一则，他或许有意抛开亨利，向皇帝和罗马俯首称臣。说到底，克莱夫斯公爵岂非皇帝的封臣？或许正是如此。二则，他遣使也许只为请求法王居中斡旋，替他向他触怒的君主讨情。皇帝正调兵备战，将伐克莱夫斯，这是尽人皆知的事。克莱夫斯既要保住与亨利的情谊，无疑也存了两边都不得罪的念头。事情的门枢正在这里，克伦威尔反复申说。因为克莱夫斯若仍效忠英格兰国王，亨利便决计听不进离弃克莱夫斯之妹的话，也定会克制住对凯瑟琳的欲望。
-===Original===
-"Believe me when I speak," Cromwell added earnestly. "Ye do wrong to think of this King as a lecher after the common report. He is a man very continent for a king. His kingcraft cometh before all women. If the Duke of Cleves be firm friend to him, firm friend he will be to the Duke's sister. The Lady Howard will be his friend, but the Lady Howard will be neither his leman nor his guide to Rome. He will please her if he may. But his kingcraft. Never!" He broke off and laughed noiselessly at the Archbishop's face of dismay. "Your Grace would make a pact with Rome?" he asked.
-
-"Why, these are very evil times," Cranmer answered. "And if the Bishop of Rome will give way to us, why may we not give pence to the Bishop of Rome?"
-
-"Goodman," Cromwell answered, "these are evil times because we men are evil." He pulled a paper from his belt. "Sirs," he said, "will ye know what manner of woman this Katharine Howard is?" and to their murmurs of assent: "This lady hath asked to speak with me. Will ye hear her speak? Then bide ye here. Throckmorton is gone to seek her."
-===Chinese===
-“信我这一席话，”克伦威尔恳切地补充道，“世人众口相传，把这国王说成个渔色的登徒子，你们如此想他，是大错了。以国王而论，他是个极知节制的人。王者之术，先于一切女人。克莱夫斯公爵若是他坚定不移的朋友，他也必定做公爵之妹坚定不移的朋友。霍华德小姐可以做他的朋友，但霍华德小姐既做不成他的情妇，也引不动他投向罗马。只要做得到，他会让她欢喜。可要动他的王者之术——休想！”话到此处他忽然打住，望着大主教那张惊惶失色的脸，无声地笑了。“大主教阁下是想同罗马立约？”他问道。
-
-“唉，如今这世道实在险恶，”克兰麦答道，“罗马主教既肯向我们让步，我们又何妨给罗马主教几个便士呢？”
-
-“老兄，”克伦威尔回答道，“世道险恶，只因我们这些人心怀邪恶。”他从腰带里抽出一份文书。“诸位，”他说，“你们可想知晓，这位凯瑟琳·霍华德究竟是何等样人？”众人低声应允，他便接着道：“这位小姐已亲来求见，要与我一晤。你们可想听听她亲口说些什么？那就候在此处。斯罗克莫顿已经寻她去了。”
-
-## Part II The Distant Cloud / 第二部 远方的云
-
-## Part I The Rising Sun / 第一部 旭日东升
-
-## Part III The Sunburst / 第三部 日光迸射
-
-### V / 五
-
-===Original===
-
-Katharine Howard sat in her own room; it had in it little of sumptuousness, for all the King so much affected her. It was the room she had first had at Hampton after coming to be maid to the King’s daughter, and it had the old, green hangings that had always been round the walls, the long oak table, the box-bed set in the wall, the high chair and the three stools round the fire. The only thing she had taken of the King was a curtain in red cloth to hang on a rod before the door where was a great draught, the leading of the windows being rotted. She had lived so poor a life, her father having been a very poor lord with many children—she was so attuned to flaws of the wind, ill-feeding and harsh clothes, that such a tall room as she there had seemed goodly enough for her. Barely three months ago she had come to the palace of Greenwich riding upon a mule. Now accident, or maybe the design of the dear saints, had set her so high in the King’s esteem that she might well try a fall with Privy Seal.
-
-She sat there dressed, awaiting the summons to go to him. She wore a long dress of red velvet, worked around the breast-lines with little silver anchors and hearts, and her hood was of black lawn and fell near to her hips behind. And she had read and learned by heart passages from Plutarch, from Tacitus, from Diodorus Siculus, from Seneca and from Tully, each one inculcating how salutary a thing in a man was the love of justice. Therefore she felt herself well prepared to try a fall with the chief enemy of her faith, and awaited with impatience his summons to speak with him. For she was anxious, now at last, to speak out her mind, and Privy Seal’s agents had worked upon the religious of a poor little convent near her father’s house a wrong so baleful that she could no longer contain herself. Either Privy Seal must redress or she must go to the King for justice to these poor women that had taught her the very elements of virtue and lay now in gaol.
-
-So she spoke to her two chief friends, her that had been Cicely Elliott and her old husband Rochford, the knight of Bosworth Hedge. They happened in upon her just after she was attired and had sent her maid to fetch her dinner from the buttery.
-
-===Chinese===
-
-凯瑟琳·霍华德（Katharine Howard）坐在自己房里；虽说国王如此宠爱她，这屋里却见不出多少奢华。这是她初到汉普顿（Hampton）、来给国王的女儿做侍女时分得的屋子，四壁仍旧围着那些旧日的绿色帷幔，屋里是那张长橡木桌、嵌在墙里的箱式卧床、高背椅，还有炉边的三只凳子。她从国王手里受过的东西只有一样：一幅红布帘子，挂在门前横杆上遮挡穿堂风——窗上的铅条朽烂了，那里风声甚厉。她过惯了清贫的日子，她父亲是一位子女众多的极清贫的勋爵——骤风的侵凌、粗粝的饮食、粗硬的衣衫，她都早已惯熟，因此这样一间高敞的屋子，于她已算得十分体面了。不过三个月前，她还骑着骡子来到格林尼治（Greenwich）宫。如今机缘——或许竟是亲爱的圣徒们的安排——已把她抬举到国王恩眷的高处，她尽可与御玺大人（Privy Seal）较量一番了。
-
-她穿戴齐整，坐在那里，等候传召去见他。她穿一条红天鹅绒长裙，胸线四周绣着小小的银锚和银心，头上是黑细麻的头巾，脑后直垂到臀际。她还读过、并背熟了普鲁塔克（Plutarch）、塔西佗（Tacitus）、西西里的狄奥多罗斯（Diodorus Siculus）、塞内卡（Seneca）和塔利（Tully）笔下的篇章，每一段都在教诲：于一个人，热爱公正是何等有益的事。因此她自觉已准备停当，可以同她信仰的头号敌人较量一番，只急切地等他传召答话。因为她如今终于按捺不住，要一吐胸中块垒：御玺大人的爪牙对她父亲宅邸左近一座清寒小修女院的修道中人，施加了如此歹毒的一桩冤屈，她再也不能缄默。要么御玺大人补偿这些可怜的女人——她们教过她德行的入门根基，如今却身陷囹圄——要么她就得去向国王讨还公道。
-
-于是她把心事说与两位至交：一位是昔日的西塞莉·埃利奥特（Cicely Elliott），一位是她那年迈的丈夫罗奇福德（Rochford），博斯沃思树篱（Bosworth Hedge）的骑士。恰在她穿戴停当、遣侍女去膳房取午饭的时候，这两位不期而至。
-
-===Original===
-
-“Three months agone,” she said, “the King’s Highness did bid me cease from crying out upon Privy Seal; and not the King’s Highness’ self can say that in that time I have spoken word against the Lord Cromwell.”
-
-Cicely Elliott, who dressed, in spite of her new wedding, all in black for the sake of some dead men, laughed round at her from her little stool by the fire.
-
-“God help you! that must have been hard, to keep thy tongue from the flail of all Papists.”
-
-The old knight, who was habited like Katharine, all in red, because at that season the King favoured that colour, pulled nervously at his little goat’s beard, for all conversations that savoured of politics and religion were to him very fearful. He stood back against the green hangings and fidgeted with his feet.
-
-But Katharine, who for the love of the King had been silent, was now set to speak her mind.
-
-===Chinese===
-
-“三个月前，”她说，“国王陛下命我休再嚷着攻击御玺大人；这三个月里，我不曾说过一句顶撞克伦威尔勋爵（Lord Cromwell）的话，这一点，连国王陛下本人也无法否认。”
-
-西塞莉·埃利奥特虽已新嫁，却为了几个亡故的人通身缟素，这时从炉边的小凳上扭过头来朝她笑。
-
-“上帝救救你！管住你那条抽向所有教皇派的连枷，一定憋得辛苦。”
-
-老骑士也同凯瑟琳一样一身红衣——因为眼下这时节国王偏爱这种颜色——正紧张地捻着他那撮小小的山羊胡；凡沾着政治与宗教味儿的谈话，在他都是极可怕的事。他背靠绿色帷幔站着，双脚局促地蹭来蹭去。
-
-但凯瑟琳为了爱国王而缄口至今，如今却打定主意要畅所欲言。
-
-===Original===
-
-“It is Seneca,” she said, “who tells us to have a check upon our tongues, but only till the moment approaches to speak.”
-
-“Aye, goodman Seneca!” Cicely laughed round at her. Katharine smoothed her hair, but her eyes gleamed deeply.
-
-“The moment approaches,” she said; “I do like my King, but better I like my Church.” She swallowed in her throat. “I had thought,” she said, “that Privy Seal would stay his harryings of the goodly nuns in this land.” But now she had a petition, come that day from Lincoln gaol. Cromwell’s servants were more bitter still than ever against the religious. Here was a false accusation of treason against her foster-mother’s self. “I will soon end it or mend it, or lose mine own head,” Katharine ended.
-
-“Aye, pull down Cur Crummock,” Cicely said. “I think the King shall not long stay away from thy desires.”
-
-===Chinese===
-
-“是塞内卡，”她说，“教我们管住自己的舌头——但只管到开口的时机临头为止。”
-
-“是啊，塞内卡老哥！”西塞莉又扭头朝她笑。凯瑟琳抚了抚鬓发，眼底却深深地放着光。
-
-“时机临近了，”她说；“我爱我的国王，可我更爱我的教会。”她喉头一哽。“我原以为，”她说，“御玺大人会住手，不再荼毒本国善良的修女。”可就在当天，林肯（Lincoln）监狱递来一份陈情书。克伦威尔的爪牙对修道中人的逼迫，比以往任何时候都更加狠毒。一桩构陷叛国的罪名，竟落在她乳母本人的头上。“这事我非了结不可，非纠正不可，不然宁可赔上我自己这颗脑袋。”凯瑟琳收尾道。
-
-“是啊，扳倒恶犬克拉姆罗克（Cur Crummock），”西塞莉说，“我想国王要不了多久，就会不违拗你的心愿了。”
-
-===Original===
-
-The old knight burst in:
-
-“I take it ill that ye speak of these things. I take it ill. I will not have ’ee lose thy head in these quarrels.”
-
-“Husband,” Cicely laughed round at him, “three years ago Cur Crummock had the heads of all my menfolk, having sworn they were traitors.”
-
-“The more reason that he have not mine and thine now,” the old knight answered grimly. “I am not for these meddlings in things that concern neither me nor thee.”
-
-===Chinese===
-
-老骑士忍不住插进嘴来：
-
-“你们说这些事，我心里老大不快。老大不快。我不许你为这些争吵丢了脑袋。”
-
-“夫君，”西塞莉扭头冲他笑道，“三年前，恶犬克拉姆罗克取了我家所有男人的脑袋，还赌咒发誓说他们是叛国贼。”
-
-“所以如今，更不该让他取走我的和你的，”老骑士阴沉沉地答道。“这类闲事与我与你都不相干，我不掺和。”
-
-===Original===
-
-Cicely Elliott set her elbows upon her knees and her chin upon her knuckles. She gazed into the fire and grew moody, as was her wont when she had chanced to think of her menfolk that Cromwell had executed.
-
-“He might have had my head any day this four years,” she said. “And had you lost my head and me you might have had any other maid any day that sennight.”
-
-“Nay, I grow too old,” the knight answered. “A week ago I dropped my lance.”
-
-Cicely continued to gaze at nothings in the fire.
-
-“For thee,” she said scornfully to Katharine, “it were better thou hadst never been born than have meddled between kings and ministers and faiths and nuns. You are not made for this world. You talk too much. Get you across the seas to a nunnery.”
-
-===Chinese===
-
-西塞莉·埃利奥特把胳膊肘支在膝上，下巴抵着指节。她凝望着炉火，郁郁地出了神——每当不期然想起克伦威尔处决的那些亲人，她素来如此。
-
-“这四年里，随便哪一天他都能取走我的脑袋，”她说。“再说，就算你失掉了我、失掉了我的脑袋，那一礼拜里随便哪一天，你也另讨得一个姑娘。”
-
-“不，我人老了，”骑士答道。“一礼拜前比武，我还失手掉了枪。”
-
-西塞莉依旧凝望着炉火中的虚空。
-
-“至于你，”她轻蔑地对凯瑟琳说，“你与其在君王、大臣、信仰和修女中间掺和，倒不如从不曾生下来。你不是为这个世界造的人。你话太多了。渡海进修女院去吧。”
-
-===Original===
-
-Katharine looked at her pitifully.
-
-“Child,” she said, “it was not I that spoke of thy menfolk.”
-
-“Get thyself mewed up,” Cicely repeated more hotly; “thou wilt set all this world by the ears. This is no place for virtues learned from learned books. This is an ill world where only evil men flourish.”
-
-The old knight still fidgeted to be gone.
-
-===Chinese===
-
-凯瑟琳怜惜地望着她。
-
-“孩子，”她说，“提起你家男人们的，可不是我。”
-
-“把自己关起来吧，”西塞莉愈发激动地重说着；“你会把整个世界搅得鸡犬不宁。这世界容不得从书本里学来的德行。这是个恶人当道的恶世道。”
-
-老骑士依旧局促不安，一心想走。
-
-===Original===
-
-“Nay,” Katharine said seriously, “ye think I will work mine own advantage with the King. But I do swear to thee I have it not in my mind.”
-
-“Oh, swear not,” Cicely mumbled, “all the world knoweth thee to be that make of fool.”
-
-“I would well to get me made a nun—but first I will bring nunneries back from across the seas to this dear land.”
-
-Cicely laughed again—for a long and strident while.
-
-===Chinese===
-
-“不，”凯瑟琳正色道，“你们以为我要借国王谋自己的好处。可我对天起誓，我并没有这个念头。”
-
-“唉，别起誓了，”西塞莉咕哝道，“普天之下都知道，你就是那路傻瓜。”
-
-“我巴不得自己也修了道——可我要先把修女院从海外带回来，带回到这亲爱的国土上。”
-
-西塞莉又大笑起来——笑了好一阵，又长又尖利。
-
-===Original===
-
-“You will come to no nunnery if you wait till then,” she said. “Nuns without their heads have no vocation.”
-
-“When Cromwell is down, no woman again shall lose her head,” Katharine answered hotly.
-
-Cicely only laughed.
-
-“No woman again!” Katharine repeated.
-
-“Blood was tasted when first a queen fell on Tower Hill.” Cicely pointed her little finger at her. “And the taste of blood, even as the taste of wine, ensureth a certain oblivion.”
-
-===Chinese===
-
-“你要等到那时候，就一辈子进不得修女院了，”她说。“没了脑袋的修女，谈什么圣召。”
-
-“克伦威尔倒台之后，再不会有女人掉脑袋，”凯瑟琳激切地答道。
-
-西塞莉只是笑。
-
-“再不会有女人！”凯瑟琳重复道。
-
-“当头一位王后倒在塔丘（Tower Hill）上的时候，人血就已经被尝过味了。”西塞莉朝她翘起小指。“血的滋味一如酒的滋味，尝过一回，自会生出一种遗忘。”
-
-===Original===
-
-“You miscall your King,” Katharine said.
-
-Cicely laughed and answered: “I speak of my world.”
-
-Katharine’s blood came hot to her cheeks.
-
-“It is a new world from now on,” she answered proudly.
-
-===Chinese===
-
-“你这是错怪了你的国王，”凯瑟琳说。
-
-西塞莉笑着答道：“我说的是我这个世道。”
-
-一腔热血涌上了凯瑟琳的双颊。
-
-“打今往后，该是一个新世界了，”她骄傲地答道。
-
-===Original===
-
-“Till a new queen’s blood seal it an old one,” Cicely mocked her earnestness. “Hadst best get thee to a nunnery across the seas.”
-
-“The King did bid me bide here.” Katharine faltered in the least.
-
-“You have spoken of it with him?” Cicely said. “Why, God help you!”
-
-Katharine sat quietly, her fair hair gilded by the pale light of the gusty day, her lips parted a little, her eyelids drooping. It behoved her to move little, for her scarlet dress was very nice in its equipoise, and fain she was to seem fine in Privy Seal’s eyes.
-
-“This King hath a wife to his tail,” Cicely mocked her.
-
-===Chinese===
-
-“直到新王后的一腔血，又把它封回一个旧世界，”西塞莉嘲弄着她的一本正经。“你顶好还是渡海进修女院去。”
-
-“是国王吩咐我留在此地的。”凯瑟琳的话音只极轻微地一颤。
-
-“这话你跟他提过？”西塞莉说。“哎呀，上帝救救你吧！”
-
-凯瑟琳静静坐着，起风的白昼里，暗淡的天光给她的金发镀了层光；她双唇微启，眼睑低垂。她须得少动，因为那身绯红裙衫的均衡仪态极是讲究，而她一心要在御玺大人眼里显得齐整光鲜。
-
-“这位国王身后还拖着一位妻子呢，”西塞莉挖苦道。
-
-===Original===
-
-The old knight had recovered his quiet; he had his hand upon his haunch, and spoke with his air of wisdom:
-
-“I would have you to cease these talkings of dangerous things,” he said. “I am Rochford of Bosworth Hedge. I have kept my head and my lands, and my legs from chains—and how but by leaving to talk of dangerous things?”
-
-Katharine moved suddenly in her chair. This speech, though she had heard it a hundred times before, struck her now as so craven that she forgot alike her desire to keep fine and her friendship for the old man’s new wife.
-
-“Aye, you have been a coward all your life,” she said: for were not her dear nuns in Lincoln gaol, and this was a knight that should have redressed wrongs!
-
-===Chinese===
-
-老骑士已经恢复了平静；他一手扶着腰胯，带着他那副睿智的神气开口：
-
-“我劝你们休再谈这些危险的事，”他说。“我是博斯沃思树篱的罗奇福德。我保住了脑袋，保住了田产，双腿也不曾上过镣铐——若不是从不谈危险的事，哪能如此？”
-
-凯瑟琳在椅中霍然一动。这番话她从前听过上百回，此刻听来却如此怯懦，以致她连要保持仪态的心思、对老人新妇的友情，都一齐忘了。
-
-“是啊，你一辈子都是个懦夫，”她说：要知道她亲爱的修女们还身陷林肯狱中，而眼前这位骑士，本该是替人伸冤雪恨的！
-
-===Original===
-
-Old Rochford smiled with his air of tranquil wisdom and corpulent age.
-
-“I have struck good blows,” he said. “There have been thirteen ballads writ of me.”
-
-“You have kept so close a tongue,” Katharine said to him hotly, “that I know not what you love. Be you for the old faith, or for this Church of devils that Cromwell hath set up in the land? Did you love Queen Katharine or Queen Anne Boleyn? Were you glad when More died, or did you weep? Are you for the Statute of Users, or would you end it? Are you for having the Lady Mary called bastard—God pardon me the word!—or would you defend her with your life?—I do not know. I have spoken with you many times—but I do not know.”
-
-Old Rochford smiled contentedly.
-
-===Chinese===
-
-老罗奇福德微笑了，带着他那副安详睿智、发福老成的神气。
-
-“我打过漂亮仗，”他说。“写我的歌谣就有十三首。”
-
-“你守口如瓶，”凯瑟琳激切地对他说，“我都不知道你究竟爱什么。你到底是拥护旧信仰，还是拥护克伦威尔在这国土上竖起的这帮魔鬼的教会？你爱的是凯瑟琳王后（Queen Katharine），还是安妮·博林（Anne Boleyn）王后？莫尔（More）死的时候，你是欢喜，还是哭泣？你赞成《用益权法》（Statute of Users），还是要废除它？你赞成把玛丽小姐（Lady Mary）叫做私生女——上帝饶恕我说出这个词！——还是愿意以性命护卫她？——我不知道。我与你谈过多少回话——可我不知道。”
-
-老罗奇福德满意地微笑。
-
-===Original===
-
-“I have saved my head and my lands in these perilous times by letting no man know,” he said.
-
-“Aye,” Katharine met his words with scorn and appeal. “You have kept your head on your shoulders and the rent from your lands in your poke. But oh, sir, it is certain that, being a man, you love either the new ways or the old; it is certain that, being a spurred knight, you should love the old ways. Sir, bethink you and take heed of this: that the angels of God weep above England, that the Mother of God weeps above England; that the saints of God do weep—and you, a spurred knight, do wield a good sword. Sir, when you stand before the gates of Heaven, what shall you answer the warders thereof?”
-
-“Please God,” the old knight answered, “that I have struck some good blows.”
-
-“Aye; you have struck blows against the Scots,” Katharine said. “But the beasts of the field strike as well against the foes of their kind—the bull of the herd against lions; the Hyrcanian tiger against the troglodytes; the basilisk against many beasts. It is the province of a man to smite not only against the foes of his kind but—and how much the more?—against the foes of his God.”
-
-===Chinese===
-
-“在这凶险的年月，我靠谁也不让知道，才保住了脑袋和田产，”他说。
-
-“是啊，”凯瑟琳接他的话，半是鄙夷，半是恳求。“你把脑袋留在了脖子上，把田租收进了钱袋。可是唉，先生，确定无疑的是：你既然是个男人，就必定或爱新道，或爱旧道；确定无疑的是：你既然是马刺在身的骑士，就应当爱旧道。先生，你且细想，且谨记这一点：上帝的天使在英格兰上空哭泣，上帝之母在英格兰上空哭泣，上帝的圣徒在哭泣——而你，一位马刺在身的骑士，手里正握着一柄好剑。先生，等你站在天国之门前，你拿什么回答守门的天使？”
-
-“求上帝垂顾，”老骑士答道，“我打过几场漂亮仗。”
-
-“是啊，你打击过苏格兰人，”凯瑟琳说。“可是田野间的兽类，也会扑击它们族类的仇敌——牛群的公牛对狮子；希尔卡尼亚猛虎（Hyrcanian tiger）对穴居人（troglodytes）；蛇怪（basilisk）对百兽。而人的本分，不仅在于打击族类之敌，更在于——何止更甚？——打击他的上帝之敌。”
-
-===Original===
-
-In the full flow of her speaking there came in the great, blonde Margot Poins, her body-maid. She led by the hand the Magister Udal, and behind them followed, with his foxy eyes and long, smooth beard, the spy Throckmorton, vivid in his coat of green and scarlet stockings. And, at the antipathy of his approach, Katharine’s emotions grew the more harrowing—as if she were determined to shew this evil supporter of her cause how a pure fight should be waged. They moved on tiptoe and stood against the hangings at the back.
-
-She stretched out her hands to the old knight.
-
-“Here you be in a pitiful and afflicted land from which the saints have been driven out; have you struck one blow for the saints of God? Nay, you have held your peace. Here you be where good men have been sent to the block: have you decried their fates? You have seen noble and beloved women, holy priests, blessed nuns defiled and martyred; you have seen the poor despoiled; you have seen that knaves ruled by aid of the devil about a goodly king. Have you struck one blow? Have you whispered one word?”
-
-The colour rushed into Margot Poins’ huge cheeks. She kept her mouth open to drink in her mistress’s words, and Throckmorton waved his hands in applause. Only Udal shuffled in his broken-toed shoes, and old Rochford smiled benignly and tapped his chest above the chains.
-
-===Chinese===
-
-她正说得滔滔不绝，高大金发的玛戈·庞兹（Margot Poins）——她的贴身侍女——走了进来。她手里牵着乌达尔学士（Magister Udal），后面跟着密探斯罗克莫顿（Throckmorton）：一双狐狸眼，长而光滑的须髯，绿外衣、猩红长袜，鲜艳夺目。他这一到场惹起的反感，倒叫凯瑟琳的心绪愈发悲切激楚——仿佛她决意要让这个助她事业的恶徒看看，一场纯洁的战斗该如何进行。三人蹑着脚尖，靠后墙的帷幔站定。
-
-她向老骑士伸出双手。
-
-“你身在这块可怜而受难的土地上，圣徒已从这里被驱逐净尽；你可曾为上帝的圣徒打过一仗？没有，你一直缄口不言。你身在这些好人被送上断头台的地方：你可曾痛悼过他们的命运？你眼看着高贵可爱的女人们、圣洁的司铎、有福的修女遭受玷污、殉了道；你眼看着穷人被劫掠一空；你眼看着恶棍倚仗魔鬼之力，围着一位好君王当道弄权。你可曾打过一仗？你可曾低声说过一句话？”
-
-玛戈·庞兹的大脸盘涨得通红。她张着嘴，如饥似渴地啜饮女主人的每一个字；斯罗克莫顿挥舞双手，鼓噪喝彩。只有乌达尔趿着破趾的鞋蹭来蹭去，老罗奇福德则慈和地微笑着，轻叩佩链上方的胸膛。
-
-===Original===
-
-“I have struck good blows in the quarrels that were mine,” he answered.
-
-Katharine wrung her hands.
-
-“Sir, I have read it in books of chivalry, the province of a knight is to succour the Church of God, to defend the body of God, to set his lance in rest for the Mother of God; to defend noble men cast down, and noble women; to aid holy priests and blessed nuns; to succour the despoiled poor.”
-
-“Nay, I have read no books of chivalry,” the old man answered; “I cannot read.”
-
-“Ah, there be pitiful things in this world,” Katharine said, and her chest was troubled.
-
-===Chinese===
-
-“在我自己的争端里，我打过漂亮仗，”他答道。
-
-凯瑟琳绞着双手。
-
-“先生，我在骑士之书里读到过：骑士的本分，是救护上帝的教会，护卫上帝的圣体，为上帝之母架起长枪；救护跌倒的贵人与贵妇；援助圣洁的司铎与有福的修女；救助被劫掠的穷人。”
-
-“不，我没读过骑士之书，”老人答道；“我不识字。”
-
-“唉，这世上有的是可悲的事，”凯瑟琳说，胸口起伏不宁。
-
-===Original===
-
-“You should quote Hesiodus,” Cicely mocked her suddenly from her stool. “I marked this text when all my menfolk were slain: πλεἱη μὲν γὰρ γᾶια, πλεἱη δέ θὰλασσα so I have laughed ever since.”
-
-Upon her, too, Katharine turned.
-
-“You also,” she said; “you also.”
-
-“No, before God, I am no coward,” Cicely Elliott said. “When all my menfolk were slain by the headsman something broke in my head, and ever since I have laughed. But before God, in my way I have tried to plague Cromwell. If he would have had my head he might have.”
-
-===Chinese===
-
-“你该引赫西俄德（Hesiodus）才对，”西塞莉忽然从小凳上挖苦道。“我家男人们被杀光的时候，我记住了这节文字：πλεἱη μὲν γὰρ γᾶια, πλεἱη δέ θὰλασσα（大地盈盈，沧海盈盈）——所以打那以后，我就一直笑。”
-
-凯瑟琳也转向了她。
-
-“你也是，”她说；“你也是。”
-
-“不，我对天起誓，我不是懦夫，”西塞莉·埃利奥特说。“我家男人们被刽子手杀尽的那一天，我脑子里有什么东西折断了，打那以后我就一直在笑。可是对天起誓，我也用我自己的法子与克伦威尔为难过。他若想要我的脑袋，原可以拿去。”
-
-===Original===
-
-“Yet what hast thou done for the Church of God?” Katharine said.
-
-Cicely Elliott sprang to the floor and raised her hands with such violence that Throckmorton moved swiftly forward.
-
-“What did the Church of God for me?” she cried. “Guard your face from my nails ere you ask me that again. I had a father; I had two brothers; I had two men I loved passing well. They all died upon one day upon the one block. Did the saints of God save them? Go see their heads upon the gates of York?”
-
-“But if they died for God His pitiful sake,” Katharine said—“if they did die in the quarrel of God’s wounds—”
-
-Cicely Elliott screamed, with her hands above her head.
-
-===Chinese===
-
-“那你又为上帝的教会做过什么呢？”凯瑟琳说。
-
-西塞莉·埃利奥特从凳上跳起，双手扬起得那样猛，斯罗克莫顿都赶忙抢上前去。
-
-“上帝的教会为我做过什么？”她喊道。“你再多问一遍这话之前，先防着你的脸，别挨我的指甲。我有一位父亲；我有两个兄弟；我有两个我深爱至极的男人。他们在同一天、同一座断头台上死去。上帝的圣徒救他们了吗？去约克（York）的城门上看看他们的头颅吧？”
-
-“可倘若他们是为悲悯的上帝而死，”凯瑟琳说——“倘若他们当真是为上帝圣伤的争端而死——”
-
-西塞莉·埃利奥特双手举过头顶，尖声喊道：
-
-===Original===
-
-“Is that not enow? Is that not enow?”
-
-“Then it is I, not thou, that love them,” Katharine said; “for I, not thou, shall carry on the work for which they died.”
-
-“Oh gaping, pink-faced fool!” Cicely Elliott sneered at her.
-
-She began to laugh, holding her black sides in, her face thrown back. Then she closed her mouth and stood smiling.
-
-===Chinese===
-
-“这还不够吗？这还不够吗？”
-
-“那么爱他们的是我，不是你，”凯瑟琳说；“因为接续他们舍生之业的，是我，不是你。”
-
-“噢，你这瞪着眼的粉脸傻瓜！”西塞莉·埃利奥特讥诮她。
-
-她笑了起来，双手按住黑衣的腰胁，仰面向天。随后她合上嘴，站着微笑。
-
-===Original===
-
-“You were made for a preacher, coney,” she said. “Fine to hear thee belabouring my old, good knight with doughty words.”
-
-“Gibe as thou wilt; scream as thou wilt—” Katharine began. Cicely Elliott tossed in on her words:
-
-“My head ached so. I had the right of it to scream. I cannot be minded of my menfolk but my head will ache. But I love thy fine preaching. Preach on.”
-
-Katharine raised herself from her chair.
-
-===Chinese===
-
-“你天生是个传道士，小兔子，”她说。“听你用铿锵的言辞敲打我这匹老好骑士，真叫人受用。”
-
-“随你讥笑；随你尖叫——”凯瑟琳才开了口。西塞莉·埃利奥特截住她的话头：
-
-“我头疼得那样厉害。我要尖叫，是我有理。我一想到我家男人们，头就疼。可我喜欢你那番漂亮的布道。接着讲吧。”
-
-凯瑟琳从椅上直起身来。
-
-===Original===
-
-“Words there must be that will move thee,” she said, “if God will give them to me.”
-
-“God hath withdrawn Himself from this world,” Cicely answered. “All mankind goeth a-mumming.”
-
-“It was another thing that Polycrates said.” Katharine, in spite of her emotion, was quick to catch the misquotation.
-
-“Coney,” Cicely Elliott answered, “all men wear masks; all men lie; all men desire the goods of all men and seek how they may get them.”
-
-“But Cromwell being down, these things shall change,” Katharine answered. “*Res, aetas, usus, semper aliquid apportent novi.*”
-
-===Chinese===
-
-“总会有能打动你的话，”她说，“只要上帝肯把它们赐给我。”
-
-“上帝已经从这个世界隐退了，”西塞莉答道。“全人类都戴起假面游逛去了。”
-
-“波利克拉特斯（Polycrates）说的可是另一回事。”尽管心潮激荡，凯瑟琳仍一眼抓住了这句引文的错处。
-
-“小兔子，”西塞莉·埃利奥特答道，“人人都戴假面；人人都撒谎；人人都贪图他人的财物，处心积虑想要攫取。”
-
-“可是克伦威尔一旦倒台，这些都会改变，”凯瑟琳答道。“*Res, aetas, usus, semper aliquid apportent novi.*（事势、年岁、习尚，总会带来些新东西。）”
-
-===Original===
-
-Cicely Elliott fell back into her chair and laughed.
-
-“What are we amongst that multitude?” she said. “Listen to me: When my menfolk were cast to die, I flew to Gardiner to save them. Gardiner would not speak. Now is he Bishop of Winchester—for he had goods of my father’s, and greased with them the way to his bishop’s throne. Fanshawe is a goodly Papist; but Cromwell hath let him have goods of the Abbey of Bright. Will Fanshawe help thee to bring back the Church? Then he must give up his lands. Will Cranmer help thee? Will Miners? Coney, I loved Federan, a true man: Miners hath his land today, and Federan’s mother starves. Will Miners help thee to gar the King do right? Then the mother of my love Federan must have Miners’ land and the rents for seven years. Will Cranmer serve thee to bring back the Bishop of Rome? Why, Cranmer would burn.”
-
-“But the poorer sort—” Katharine said.
-
-“There is no man will help thee whose help will avail,” Cicely mocked at her. “For hear me: No man now is up in the land that hath not goods of the Church; fields of the abbeys; spoons made of the parcel gilt from the shrines. There is no rich man now but is rich with stolen riches; there is no man now up that was not so set up. And the men that be down have lost their heads. Go dig in graves to find men that shall help thee.”
-
-===Chinese===
-
-西塞莉·埃利奥特仰跌回椅中大笑。
-
-“在那芸芸新物之中，我们又算得了什么？”她说。“听我说：我家男人们被送去受死的时候，我飞奔去求加德纳（Gardiner）救他们。加德纳不肯开口。如今他做了温彻斯特主教（Bishop of Winchester）——因为他握有我父亲的产业，拿这些产业铺路抹油，润滑了他登上主教宝座的路。范肖（Fanshawe）是个虔诚的教皇派；可克伦威尔让他领了布赖特修道院（Abbey of Bright）的产业。范肖肯帮你把教会迎回来吗？那他就得交出田产。克兰麦肯帮你吗？迈纳斯（Miners）肯吗？小兔子，我爱过费德兰（Federan），那是个忠贞的人：迈纳斯如今占着他的田地，费德兰的母亲在挨饿。迈纳斯肯帮你叫国王秉公行事吗？那我亲爱的费德兰的母亲，就得拿回迈纳斯的田产和七年的地租。克兰麦肯为你效力，把罗马主教迎回来吗？哼，克兰麦自己都要上火刑柱的。”
-
-“可是贫寒之辈——”凯瑟琳说。
-
-“没有一个肯帮你的人，他的帮助会顶用，”西塞莉挖苦她。“听我说：如今这国里得势的人，没有一个手里没有教会的产业、修道院的田庄、用圣龛上拆下来的镀金什物熔铸的汤匙。如今的富人，无一不是靠窃来的钱财致富；如今得势的人，无一不是这么被扶起来的。而失势的人，都已掉了脑袋。你到坟坑里去挖吧，看能不能挖出肯帮你的人来。”
-
-===Original===
-
-“Cromwell shall fall ere May goeth out,” Katharine said.
-
-“Well, the King dotes upon thy sweet face. But Cromwell being down, there will remain the men he hath set up. Be they lovers of the old faith, or thee? Now, thy pranks will ruin all alike.”
-
-“The King is minded to right these wrongs,” Katharine protested hotly.
-
-“The King! The King!” Cicely laughed. “Thou lovest the King. … Nay an thou lovest the King. … But to be enamoured of the King. … And the King enamoured of thee … why, this pair of lovers cast adrift upon the land—”
-
-===Chinese===
-
-“五月还没过完，克伦威尔就要倒台，”凯瑟琳说。
-
-“好吧，国王是溺爱你那张甜脸。可克伦威尔倒台之后，他扶起来的人还在。他们是爱旧信仰，还是爱你？听好：你这些胡闹，只会把两边一齐断送。”
-
-“国王有心匡正这些冤屈，”凯瑟琳热切地抗辩道。
-
-“国王！国王！”西塞莉笑了。“你爱国王。……不，倘若你不过是爱国王……。可若说是迷恋上了国王……而国王又迷恋着你……嗐，这一对恋人，就此漂泊无依，落在这片国土上——”
-
-===Original===
-
-Katharine said:
-
-“Belike I am enamoured of the King: belike the King of me, I do not know. But this I know: he and I are minded to right the wrongs of God.”
-
-Cicely Elliott opened her eyes wide.
-
-“Why, thou art a very infectious fanatic!” she said. “You may well do these things. But you must shed much blood. You must widow many men’s wives. Body of God! I believe thou wouldst.”
-
-===Chinese===
-
-凯瑟琳说：
-
-“或许我是迷恋国王：或许国王迷恋我，我不知道。但我知道的是：他和我都存心要匡正上帝所受的冤屈。”
-
-西塞莉·埃利奥特睁圆了眼睛。
-
-“嗐，你可真是个带传染性的狂信之徒！”她说。“这些事你说不定真做得成。可你得流许多血。你得叫许多男人的妻子守寡。上帝的圣体！我相信你真干得出来。”
-
-===Original===
-
-“God forbid it!” Katharine said. “But if He so willeth it, *fiat voluntas*.”
-
-“Why, spare no man,” Cicely answered. “Thou shalt not very easily escape.”
-
-It was at this point that the magister was moved to keep no longer silence.
-
-“Now, by all the gods of high Olympus!” he cried out, “such things shall not be alleged against me. For I do swear, before Venus and all the saints, that I am your man.”
-
-===Chinese===
-
-“上帝不容！”凯瑟琳说。“可倘若这是他的旨意，*fiat voluntas*（愿他的旨意成就）。”
-
-“嗐，那就谁也不必饶过，”西塞莉答道。“你自己未必能轻易脱身。”
-
-直到这时，那位学士才动了意，再不能缄默。
-
-“喂，凭高耸的奥林匹斯（Olympus）山上诸神起誓！”他喊道，“这种罪名可不能安到我头上。维纳斯（Venus）和诸圣在上，我敢发誓：我是听凭你们差遣的人。”
-
-===Original===
-
-Nevertheless, it was Margot Poins, wavering between her love for her magister and her love for her mistress, that most truly was carried away by Katharine’s eloquence.
-
-“Mistress,” she said, and she indicated both the magister and his tall and bearded companion, “these two have made up a pretty plot upon the stairs. There are in it papers from Cleves and a matter of deceiving Privy Seal and thou shouldst be kept in ignorance asking to—to—”
-
-Her gruff voice failed and her blushes overcame her, so that she wanted for a word. But upon the mention of papers and Privy Seal the old knight fidgeted and faltered:
-
-“Why, let us begone.” Cicely Elliott glanced from one to the other of them with a malicious glee, and Throckmorton’s eyes blinked sardonically above his beard.
-
-===Chinese===
-
-然而，真正让凯瑟琳的雄辩卷了去的，还是玛戈·庞兹——她在对学士的痴情与对女主人的忠爱之间摇摆不定。
-
-“小姐，”她说，一面指了指学士和他那位高大多须的同伴，“这两个人在楼梯上定下了一个挺妙的阴谋。里面有克莱夫斯（Cleves）的文书，还有瞒哄御玺大人的勾当，还不许你知道，要你——要你——”
-
-她那粗嘎的嗓音断了，红晕漫了上来，把那个词堵在了喉咙里。可一提到文书和御玺大人，老骑士便局促起来，结结巴巴地说：
-
-“嗳，咱们还是走吧。”西塞莉·埃利奥特怀着恶意的欢畅，把众人挨个儿扫了一眼；斯罗克莫顿须髯上方的那双眼，讥诮地眨动。
-
----
-
-===Original===
-
-It had been actually upon the stairs that he had come upon the magister, newly down from his horse, and both stiff and bruised, with Margot Poins hanging about his neck and begging him to spare her a moment. Throckmorton crept up the dark stairway with his shoes soled with velvet. The magister was seeking to disengage himself from the girl with the words that he had a treaty form of the Duke of Cleves in his bosom and must hasten on the minute to give it to her mistress.
-
-“Before God!” Throckmorton had said behind his back, “ye will do no such thing,” and Udal had shrieked out like a rabbit caught by a ferret in its bury. For here he had seemed to find himself caught by the chief spy of Privy Seal upon a direct treason against Privy Seal’s self.
-
-But, dragging alike the terrified magister and the heavy, blonde girl who clung to him out from the dark stairhead into the corridor, where, since no one could come upon them unseen or unheard, it was the safest place in the palace to speak, Throckmorton had whispered into his ear a long, swift speech in which he minced no matters at all.
-
-The time, he said, was ripe to bring down Privy Seal. He himself—Throckmorton himself—loved Kat Howard with a love compared to which the magister’s was a rushlight such as you bought fifty for a halfpenny. Privy Seal was ravening for a report of that treaty. They must, before all things, bring him a report that was false. For, for sure, upon that report Privy Seal would act, and, if they brought him a false report, Privy Seal would act falsely.
-
-===Chinese===
-
-说来，他正是在楼梯上撞见那位学士的。学士才下了马，浑身僵痛，带着跌打的淤伤，玛戈·庞兹正吊在他脖子上，央他匀给她片刻工夫。斯罗克莫顿蹬着天鹅绒贴底的鞋，悄悄爬上黑暗的楼梯。学士正竭力从姑娘身边脱身，口口声声说他怀里有一份克莱夫斯公爵（Duke of Cleves）的条约文书，须得立刻赶去呈给小姐。
-
-“对天起誓！”斯罗克莫顿在他背后说，“这事你做不成。”乌达尔登时尖叫起来，像被雪貂堵在洞里的兔子。因为在他看来，这正撞在御玺大人的头号密探手里，犯下的是干犯御玺大人本人的大逆之罪。
-
-但斯罗克莫顿把吓坏了的学士，连同攀住他不放的沉重金发姑娘，一齐从黑暗的楼梯口拖进走廊——在那里，谁都休想不被看见、不被听见地凑近他们，因而正是宫中最保险的谈话之地——随后附着他耳朵，急促地低声说了一大篇，半点也不含糊其辞。
-
-他说，扳倒御玺大人的时机已经成熟。他本人——斯罗克莫顿本人——爱凯特·霍华德（Kat Howard），那份爱比起学士的来，恰似一支灯芯草烛，半便士能买五十支的那种。御玺大人正眼巴巴地催要那份条约的禀报。他们头一等要紧的事，便是给他送上一份假的禀报。因为千真万确，御玺大人必照禀报行事；他们若送去一份假禀报，御玺大人行事也就落了假。
-
-===Original===
-
-Udal stood perfectly still, looking at nothing, his thin brown hand clasped round his thin brown chin.
-
-“But, above all,” Throckmorton had concluded, “show ye no papers to Kat Howard. For it is very certain that she will have no falsehoods employed to bring down Privy Seal, though she hate him as the Assyrian cockatrice hateth the symbol of the Cross.”
-
-“Sir Throckmorton,” Margot Poins had uttered, “though ye be a paid spy, ye speak true words there.”
-
-He pulled his beard and blinked at her.
-
-===Chinese===
-
-乌达尔一动不动地站着，目无所视，一只瘦而黄的手拢着瘦而黄的下巴。
-
-“不过，顶要紧的一桩，”斯罗克莫顿收尾道，“休把文书给凯特·霍华德看。因为千真万确，她断不肯用欺骗的手段去扳倒御玺大人，尽管她恨他，恨得像亚述的蛇怪（cockatrice）恨十字圣号一样。”
-
-“斯罗克莫顿爵士，”玛戈·庞兹当时说，“你虽是个领钱的密探，这话倒说得真。”
-
-他捋着胡子，冲她直眨眼。
-
-===Original===
-
-“I am minded to reform,” he said. “Your mistress hath worked a miracle of conversion in me.”
-
-She shrugged her great fair shoulders at this, and spoke to the magister:
-
-“It is very true,” she said, “that this spying knight affects my mistress. But whether it be for the love of virtue, or for the love of her body, or because the cat jumps that way and there he observeth fortune to rise, I leave to God who reads all hearts.”
-
-“There speaks a wench brought up and taught by Protestants,” Throckmorton gibed pleasantly at her; “or ye have caught the trick of Kat Howard, who, though she be a Papist as good as I, yet prates virtue like a Lutheran.”
-
-===Chinese===
-
-“我有意改邪归正了，”他说。“你家小姐在我身上行了一场皈依的奇迹。”
-
-听了这话，她耸了耸那对宽大的白肩膀，转而对学士说：
-
-“这位刺探的骑士倾慕我家小姐，倒是千真万确，”她说。“可他究竟是为了爱德行，还是为了爱她的身子，还是只因猫儿往那边跳、他看出运气要从那边升起来，这我就留给洞察万心的上帝去断定了。”
-
-“这一听就是个新教徒养大、调教出来的丫头，”斯罗克莫顿和气地打趣她；“要不然，就是你学会了凯特·霍华德的腔调——她虽是个不逊于我的教皇派，讲起德行来却活像个路德派。”
-
-===Original===
-
-“Ye lie!” Margot said; “my mistress getteth her virtue from good letters.”
-
-Throckmorton smiled at her again.
-
-“Wench,” he said, “in all save doctrine, this Kat Howard and her learning are nearer Lutheran than of the old faith.”
-
-With his malice he set himself to bewilder Margot. They made a little, shadowy knot in the long corridor. For he wished to give Udal, who in his long gown stood deaf-faced, like a statue of contemplation, the time to come to a conclusion.
-
-“Why, you are a very mean wag,” Margot said. “I have heard my uncle—who is, as ye wot, a Protestant and a printer—I have heard him speak of Luther and of Bucer and of the word of God and suchlike canting books, but never once of Seneca and Tully, that my mistress loves.”
-
-===Chinese===
-
-“你撒谎！”玛戈说；“我家小姐的德行，是从圣贤书里得来的。”
-
-斯罗克莫顿又朝她笑了笑。
-
-“丫头，”他说，“除了教义，这位凯特·霍华德和她的学问，处处都更近于路德派，而不是旧信仰。”
-
-他存着歹意，存心要搅得玛戈晕头转向。三人在长廊里结成影子似的一小簇。因为他要给乌达尔一点工夫去拿定主意——那位学士一身长袍，一张恍若不闻的脸，立在那里像一尊沉思的雕像。
-
-“嗳，你可真是个刻薄的促狭鬼，”玛戈说。“我听我叔叔说过——你们知道，他是个新教徒，又是个印书的——我听他讲过路德（Luther）、布塞尔（Bucer）、上帝的话语和诸如此类的说教之书，可从没听他提起过我家小姐心爱的塞内卡和塔利。”
-
-===Original===
-
-“Why, ye are learning the trick of tongues,” Throckmorton mocked. “Please God, when your mistress cometh to be Queen—may He send it soon!—there shall be such a fashion and contagion of talking—”
-
-Having his eyes on Udal, he broke off suddenly, and said with a harsh sharpness:
-
-“I have given you time to make a resolution. Speak quickly. Will you come into our boat with us that will bring down Privy Seal?”
-
-Udal winced, but Throckmorton held him by the wrist.
-
-“Then unpouch quickly thy Cleves papers,” he said; “we have but a little time to turn them round.”
-
-===Chinese===
-
-“嗳，你倒学得舌上生风了，”斯罗克莫顿揶揄道。“上帝保佑，等你家小姐做了王后——愿上帝早日成全！——世人怕要掀起一场谈吐的时髦与瘟疫——”
-
-他眼睛盯着乌达尔，忽然顿住，声色峻厉地说：
-
-“拿主意的时间，我已经给了你了。快说。你可愿上我们的船，同我们一道扳倒御玺大人？”
-
-乌达尔畏缩了一下，斯罗克莫顿却攥紧了他的手腕。
-
-“那就快把你的克莱夫斯文书从袋里掏出来吧，”他说；“工夫不多，容我们把它摆弄摆弄。”
-
-===Original===
-
-Udal’s thin hand sought nervously the opening of his jerkin beneath his gown: he drew it back, moved it forward again, and stood quivering with doubt.
-
-Throckmorton stood vaingloriously back upon his feet and combed his great beard with his white fingers.
-
-“Magister,” he uttered triumphantly, “well you wot that such a man as you cannot plot for himself alone; you will make naught of your treasure trove save a cleft neck!”
-
-And, furtively, cringing back into the dark hangings, a bent, broken figure like a miser unpouching his gold, Udal undid his breast lacings.
-
-===Chinese===
-
-乌达尔那只瘦手慌慌地摸向长袍底下紧身衣的开口：又缩回来，又探上去，站在那里，犹疑得浑身发颤。
-
-斯罗克莫顿自得地向后一站，用白净的手指梳理着他的长须。
-
-“学士，”他得意扬扬地说，“你心里雪亮，像你这样的人，独自一人是玩不转阴谋的；你守着这批掘到的窖藏，到头来除了脖颈开裂，什么也捞不着！”
-
-于是乌达尔偷偷摸摸、畏畏缩缩地退进昏暗的帷幔里，一个佝偻毁损的身影，像掏出窖金的守财奴，解开了胸前的系带。
-
----
-
-===Original===
-
-It was hot from this colloquy that Margot Poins had led the two men in upon her mistress in her large dim room. Because she hated the great spy, since he loved Kat Howard and had undone many good men with false tales, she had not been able to keep her tongue from seeking to wound him.
-
-“Ye are too true to mix in plots,” she brought out gruffly.
-
-Cicely Rochford came close to Katharine and measured her neck with the span of her small hand.
-
-“There is room!” she said. “Hast a long and a straight neck.”
-
-===Chinese===
-
-玛戈·庞兹正是憋着这一场密谈的火气，才把两个男人领进那间大而昏暗的屋子来见女主人的。因为她恨这位大密探——他倾慕凯特·霍华德，又用假话毁过许多好人——所以她的舌头怎么也忍不住，非要刺他一下。
-
-“你为人太‘忠直’，掺和不进阴谋，”她粗声粗气地顶出来。
-
-西塞莉·罗奇福德凑近凯瑟琳，用她那只小手一拃一拃地量她的脖颈。
-
-“还有富余！”她说。“你这脖子又长又直。”
-
-===Original===
-
-Her husband muttered that he liked not these talkings. By diligent avoidance of such, he had kept his own hair and neck uncut in troublesome times.
-
-“I will take thee to another place,” Cicely threw at him over her shoulder. “Shalt kiss me in a dark room. It is very certain maids’ talk is no fit hearing for thy jolly old ears.”
-
-She took him delicately at the end of his short white beard between her long finger and thumb, and, with her high and mincing step, led him through the door.
-
-“God save this room, where all the virtues bide!” she cried out, and drew her overskirt closer to her as she passed near the great, bearded spy.
-
-===Chinese===
-
-她丈夫咕哝说，他不爱听这些话。靠着勤谨规避这类谈论，他才在这多事的年月里保住了自己的头发和脖颈，不曾受剪。
-
-“我带你另寻个地方去，”西塞莉回头丢给他一句。“到一间黑屋子里亲我去。姑娘家的话题，你那对快活的老耳朵听不得，这是板上钉钉的事。”
-
-她用长长的拇指示指优雅地拈住他那撮短白须的末梢，迈着她那高抬轻落、扭捏作态的碎步，领他出了门。
-
-“上帝保佑这间屋子，诸德毕集之地！”她高声说，走过那位大胡子密探身边时，把罩裙往身前拢了拢。
-
-===Original===
-
-Katharine turned and faced Throckmorton.
-
-“It is even as the maid saith,” she uttered. “I am too true to mix in plots.”
-
-“Neither will ye give us to death!” Throckmorton faced her back so that she paused for breath, and the pause lasted a full minute.
-
-“Sir,” she said, “I do give you a fair and a full warning that, if you do plot against Privy Seal, and if knowledge of your plotting cometh to mine ears—though I ask not to know of them—I will tell of your plottings—”
-
-“Oh, before God!” Udal cried out, “I have suckled you with learned writers; I have carried letters for you; will you give me to die?” and Margot wailed from a deep chest: “The magister so well hath loved thee. Give him not into die hands of Cur Crummock!—would I had never told thee that they plotted!”
-
-===Chinese===
-
-凯瑟琳转过身，正对着斯罗克莫顿。
-
-“正如这姑娘所说，”她说。“我为人太忠直，掺和不进阴谋。”
-
-“你也断不会把我们送去受死！”斯罗克莫顿迎头顶了回来，呛得她停下来喘息，这一停足足有一分钟。
-
-“先生，”她说，“我给你一个光明磊落、完完全全的警告：倘若你们当真图谋反对御玺大人，而你们的图谋又传进我的耳朵——虽则我并不想去知道这些事——我就会把你们的图谋说出去——”
-
-“哦，对天起誓！”乌达尔喊道，“我拿博学文豪的著作哺乳过你；我为你传递过书信；你要送我去死吗？”玛戈也从胸腔深处哀哀地哭喊：“学士他是那样深地爱着你。别把他交到恶犬克拉姆罗克的手里！——我恨不得从没告诉过你他们在图谋！”
-
-===Original===
-
-“Fool!” Throckmorton said; “it is to the King she will go with her tales.” He sat down upon her yellowwood table and swung one crimson leg before the other, laughing gleefully at Katharine’s astonished face.
-
-“Sir,” she said at last; “it is true that I will go, not to my lord Privy Seal, but to the King.”
-
-Throckmorton held up one of his white hands to the light and, with the other, smoothed down its little finger.
-
-“See you?” he gibed softly at Margot. “How better I guess this thing, mistress, than thou. For I do know her better.”
-
-Katharine looked at him with a soft glance and said pitifully:
-
-===Chinese===
-
-“蠢货！”斯罗克莫顿说；“她是带着这些话到国王那里去。”他在那张黄杨木桌上坐下，一条猩红长腿在另一条前悠来悠去，对着凯瑟琳惊愕的脸，欢欢喜喜地笑。
-
-“先生，”她终于说；“我确实要去——不去御玺大人老爷那里，而去见国王。”
-
-斯罗克莫顿举起一只白手照着光，用另一只手抚平它的小指。
-
-“瞧见了吧？”他轻声揶揄玛戈。“这桩事，我猜你家小姐的心思，可比你猜得准。因为我更了解她。”
-
-凯瑟琳柔柔地看了他一眼，怜悯地说：
-
-===Original===
-
-“Nevertheless, what shall it profit thee if I take a tale of thy treasons to the King’s Highness?”
-
-Throckmorton sprang from the table and clapped his heels together on the floor.
-
-“It shall get me made an earl,” he said. “The King will do that much for the man that shall rid him of his minister.” He reflected foxily and for a quick moment. “Before God!” he said, “take this tale to the King, for it is the true tale: That the Duke of Cleves seeks, in France, to have done with his alliance. He will no more cleave to his brother-in-law, but will make submission to the Emperor and to Rome!”
-
-He paused, and then finished:
-
-===Chinese===
-
-“可是，即便我把你们叛逆的勾当奏与国王陛下，这于你又有何益处呢？”
-
-斯罗克莫顿从桌上跳下，两个脚跟在地板上咔的一碰。
-
-“这会给我挣来一顶伯爵冠，”他说。“对那个替国王甩脱了大臣的人，国王自会赏这份恩典。”他狐狸似的飞快盘算了一下。“对天起誓！”他说，“就把这个信儿拿去献给国王吧，因为这信儿是真的：克莱夫斯公爵正想在法国终结他的盟约。他再不肯依附他的姐夫了，他要向皇帝和罗马俯首称臣！”
-
-他顿了顿，又补上一句：
-
-===Original===
-
-“For that news the King shall love you much more than before. But God help me! it takes thee the more out of my reach!”
-
-As they left the room to go to the audience with Cromwell, Katharine, squaring the frills of her hood behind her back, could hear Margot Poins grumbling to the magister:
-
-“After these long days ye ha’ time for five minutes to hold my hand,” and the magister, perturbed and fumbling in his bosom, muttered:
-
-“Nay, I have no minutes now. I must write much in Latin ere thy mistress return.”
-
-===Chinese===
-
-“有了这个信儿，国王会比从前更加爱你。可是上帝救救我吧！这一来，你从我手心里溜得更远了！”
-
-他们出屋去晋见克伦威尔的时候，凯瑟琳一面把头巾的褶边在脑后抻平，一面听见玛戈·庞兹向学士嘟囔：
-
-“等了这么些长的日子，你倒有五分钟工夫来握握我的手，”而那位学士心乱如麻，在怀里摸索着，喃喃道：
-
-“不，我如今一分钟也没有了。你家小姐回来之前，我得用拉丁文写好多东西呢。”
-
-### VI / 六
-
-===Original===
-"By God," Wriothesley said when she entered the long gallery where the men were. "This is a fair woman!"
-
-She had command of her features, and her eyes were upon the ground; it was a part of a woman's upbringing to walk well, and her masters had so taught her when she had lived with her grandmother, the old duchess. Not the tips of her shoes shewed beneath the zigzag folds of her russet-brown underskirt; the tips of her scarlet sleeves netted with gold touched the waxed wood of the floor; her hood fell behind to the ground, and her fair hair was golden where the sunlight fell on it with a last, watery ray.
-
-Upon Privy Seal she raised her eyes; she bent her knees so that her gown spread out all around her when she curtsied, and, having arranged it with a slow hand, she came to her height again, rustling as if she rose from a wave.
-
-"Sir," she said, "I come to pray you to right a great wrong done by your servants."
-===Chinese===
-“上帝在上，”她走进众人所在的长廊时，赖奥思利（Wriothesley）说道，“好一位美人！”
-
-她仪容自持，双目低垂；步态端雅本是女子教养的一部分，幼时住在祖母——那位老公爵夫人——府中，教习们便这样调教过她。锯齿形的褐黄衬裙底下，不露半点鞋尖；金线织网的猩红衣袖，袖梢轻拂着打过蜡的地板；头巾向后垂落在地，最后一缕清濛似水的夕晖洒落之处，她那头金发灿然如金。
-
-她举目望向御玺大人（Privy Seal）；屈膝行礼时双膝一屈，裙裾便在四围铺展开来，再以一只徐缓的手将它抚平，随即又直起身来，窸窣作响，宛若自浪花中升起。
-
-“阁下，”她说，“我此来是恳求您昭雪一桩大冤屈，它是您的仆从造下的。”
-===Original===
-"By God!" Wriothesley said, "she speaks high words."
-
-"Madam Howard," Cromwell answered—and his eyes graciously dwelt upon her tall form. She had clasped her hands before her lap and looked into his face. "Madam Howard, you are more learned in the better letters than I; but I would have you call to memory one Pancrates, of whom telleth Lucian. Being in a desert or elsewhere, this magician could turn sticks, stocks and stakes into servants that did his will. Mark you, they did his will—no more and no less."
-
-"Sir," Katharine said, "ye have better servants than ever had Pancrates. They do more than your behests."
-
-Cromwell bent his back, stretched aside his white hand and smiled still.
-===Chinese===
-“上帝在上！”赖奥思利说，“她说的话口气不小。”
-
-“霍华德小姐（Madam Howard），”克伦威尔（Cromwell）答道——一双眼睛和颜悦色地在她颀长的身姿上流连。她双手交叠搭在裙前，直望着他的脸。“霍华德小姐，论高文雅字你比我博学得多；可我要请你记起一个名叫潘克拉特斯（Pancrates）的人，卢奇安（Lucian）讲过他的故事。这位术士无论身处荒漠还是别处，都能把木棍、树桩、木橛变成听他号令的仆从。你要留意，他们只行他的意旨——不多，也不少。”
-
-“阁下，”凯瑟琳（Katharine）说，“您的仆从比潘克拉特斯的还要能干。他们所做的，超出了您的吩咐。”
-
-克伦威尔弓起脊背，把那只白手伸向一旁，依旧微笑着。
-===Original===
-"Ye trow truth," he said. "Yet ye do me wrong; for had I the servants of Pancrates, assuredly he should hear no groans of injustice from men of good will."
-
-"It is too good hearing," Katharine said gravely. "This is my tale—"
-
-Once before she had trembled in this man's presence, and still she had a catching in the throat as her eyes measured his face. She was mad to do right and to right wrongs, yet in his presence the doing of the right, the righting of wrongs, seemed less easy than when she stood before any other man. "Sir," she uttered, "I have thought ye have done ill afore now. I am nowise certain that ye thought your ill-doing an evil. I beseech you for a patient hearing."
-
-But, though she told her story well—and it was an old story that she had learned by heart—she could not be rid of the feeling that this was a less easy matter than it had seemed to her, to call Cromwell accursed. She had a moving tale of wrongs done by Cromwell's servant, Dr. Barnes, a visitor of a church in Lincolnshire near where her home had been. For the lands had been taken from a little priory upon an excuse that the nuns lived a lewd life; and so well had she known the nuns, going in and out of the convent every weekday, that well she knew the falseness of Cromwell's servant's tale.
-===Chinese===
-“你说的是实话，”他说。“可你冤枉了我；因为倘若我有潘克拉特斯那样的仆从，善心的人们断不至于向我发出冤屈的呻吟。”
-
-“这话听来太好了，”凯瑟琳正色道。“我的情由是这样的——”
-
-从前她曾在这人面前颤栗过一回；此刻，当她的目光量度着他的脸时，喉咙里仍是一阵发紧。她一心痴狂于行正道、雪冤屈，可站在这人面前，行正道、雪冤屈，竟比站在任何别人面前都更觉艰难。“阁下，”她低声道，“往昔我总以为您行了恶事。至于您可曾把自己的恶行看作恶，我全然无从断定。我恳求您耐心垂听。”
-
-只是，纵然她讲得头头是道——那原是她背得烂熟的一段旧事——她却总甩不脱一种感觉：指斥克伦威尔为可咒诅的，做起来远比她原先想象的艰难。她手中有一段动人心曲的冤情，讲的是克伦威尔的仆从巴恩斯博士（Dr. Barnes）所行的冤屈之事；此人曾奉派做视察员，视察林肯郡（Lincolnshire）一处教会，那地方邻近她旧日的家。原来那所小修院的田产，是借一个口实夺去的——说是修女们过着淫佚的日子；而她同那些修女相知极深，平日里天天进出那所修院，因此她深知克伦威尔仆从的谰言是何等虚妄。
-===Original===
-"Sir," she said to Cromwell, "mine own foster-sister had the veil there; mine own mother's sister was there the abbess." She stretched out a hand. "Sir, they dwelled there simply and godly, withdrawn from the world; succouring the poor; weaving of fine linens, for much flax grew upon those lands by there; and praying God and the saints that blessings fall upon this land."
-
-Wriothesley spoke to her slowly and heavily:
-
-"Such little abbeys ate up the substance of this land in the old days. Well have we prospered since they were done away who ate up the fatness of this realm. Now husbandmen till their idle soil and cattle are in their buildings."
-
-"Gentleman whose name I know not," she turned upon him, "more wealth and prosperity God granted us in answer to their prayers than could be won by all the husbandmen of Arcadia and all the kine of Cacus. God standeth above all men's labours." But Cromwell's servants had sworn away the lands of the small abbey, and now the abbess and her nuns lay in gaol accused—and falsely—of having secreted an image of Saint Hugh to pray against the King's fortunes.
-===Chinese===
-“阁下，”她对克伦威尔说，“我自己的乳姊妹在那边受了面纱；我母亲的亲姊妹在那边做院长。”她伸出一只手。“阁下，她们在那里简朴而敬虔地度日，远离尘嚣；周济穷人；织造上好的麻布——那一带的田地多产亚麻；又祈祷上帝与众圣徒，求福泽降于这片国土。”
-
-赖奥思利慢腾腾、沉甸甸地对她开口：
-
-“这类小修院，往日里把这片国土的家底吃了个干净。自从铲除了这些吸尽王国膏脂的东西，我们是何等昌盛。如今庄稼汉耕着从前抛荒的土壤，牛畜也进了他们的棚厩。”
-
-“名姓我尚不知晓的先生，”她转身向他道，“上帝为应允她们的祈祷而赐给我们的富足与昌隆，胜过阿卡迪亚（Arcadia）全部农夫、卡库斯（Cacus）全数牛群所能挣得。上帝高踞于众人的劳作之上。”可克伦威尔的仆从们起誓作证，夺走了那所小修院的田产；如今院长和她的修女们身陷囹圄，被控——纯属诬控——私藏一尊圣休（Saint Hugh）的圣像，用来祈祷禳夺国王的气运。
-===Original===
-"Before God," she said, "and as Christ is my Saviour, I saw and make deposition that these poor simple women did no such thing but loved the King as he had been their good father. I have seen them at their prayers. Before God, I say to you that they were as folk astonished and dismayed; knowing so little of the world that ne one ne other knew whence came the word that had bared them to the skies. I have seen them—I."
-
-"Where went they?" Wriothesley said; "what worked they?"
-
-"Gentleman," she answered; "being cast out of their houses and their veils, they knew nowhither to go; homes they had none; they lived with their own hinds in hovels, like frightened lambs, the saints their pastors being driven from their folds."
-
-"Aye," Wriothesley said grimly, "they cumbered the ground; they did meet in knots for mutinies."
-===Chinese===
-“当着上帝，”她说，“基督既是我的救主，我亲眼所见，并愿就此作证：这些可怜淳朴的妇人绝无此事，她们爱戴国王，如同爱戴自己的慈父。我见过她们祈祷。当着上帝，我对你们说，她们有如惊骇失措的人们；于世事所知如此之少，以致这一个、那一个都说不出来，那道剥去她们衣饰、把她们抛向天日的号令究竟从何而来。我亲眼见过她们——是我。”
-
-“她们去了哪里？”赖奥思利问；“做了什么营生？”
-
-“先生，”她答道，“被逐出了屋舍、剥去了头巾，她们无所投奔；家园尽失，只得同自家旧日的农仆同居陋室，像受惊的羊羔——这些圣洁的牧者，已被逐出了自己的羊栏。”
-
-“不错，”赖奥思利冷冷地说，“她们白占地土；还成群结伙，聚众谋乱。”
-===Original===
-"God had appointed them the duty of prayer," Katharine answered him. "They met and prayed in sheds and lodges of the house that had been theirs, poor ghosts revisiting and bewailing their earthly homes. I have prayed with them."
-
-"Ye have done a treason in that day," Wriothesley answered.
-
-"I have done the best that ever I did for this land," she met him fully. "I prayed naught against the King and the republic. I have prayed you and your like might be cast down. So do I still. I stand here to avow it. But they never did, and they do lie in gaol." She turned again upon Cromwell and spoke piteously from her full throat. "My lord," she cried. "Soften your heart and let the wax in your ears melt so that ye hear. Your servants swore falsely when they said these women lived lewdly; your men swore falsely when they said that these women prayed treasonably. For the one count they took their lands and houses; for the other they lay them in the gaols. Sir, my lord, your servants go up and down this land; sir, my lord, they ride rich men with boots of steel and do strangle the poor with gloves of iron. I do think ye know they do it; I do pray ye know not. But, sir, if ye will right this wrong I will kiss your hands; if you will set up again these homes of prayer I will take a veil, and in one of them spend my days praying that good befall you and yours." She paused in her speaking and then began again: "Before I came here I had made me a fair speech. I have forgot it, and words come haltingly to me. Sirs, ye think I seek mine own aggrandisement; ye think I do wish ye cast down. Before God, I wish ye were cast down if ye continue in these ways; but I have prayed to God who sent the Pentecostal fires, to give me the gift of tongues that shall soften your hearts—"
-
-Cromwell interrupted her, smiling that Venus, who made her so fair, gave her no need of a gift of tongues, and Minerva, who made her so learned, gave her no need of fairness. For the sake of the one and the other, he would very diligently enquire into these women's courses. If they ha been guiltless, they should be richly repaid; if they ha been guilty, they should be pardoned.
-===Chinese===
-“上帝派给她们的职分本就是祈祷，”凯瑟琳答他道。“她们在原属于自家的棚屋里、看林小舍里聚会祈祷，像可怜的幽魂，重访并哀哭自己在尘世的家园。我曾同她们一道祈祷。”
-
-“那么你那一天便行了叛逆，”赖奥思利答道。
-
-“我为这片国土所做的，再没有比那更好的了，”她迎面顶了回去。“我不曾祈祷任何祸事降于国王和国家。我祈祷的，是愿你和你这等人被扳倒。如今依然如此。我站在这里，直认不讳。可她们从未如此，如今却身在狱中。”她又转向克伦威尔，用满腔的喉音凄然说道。“大人，”她喊道，“软化您的心吧，教您耳中的蜡熔化，好教您听见。您的仆从起假誓，说这些妇人淫佚度日；您的人起假誓，说这些妇人祈祷叛逆。凭着前一条罪名，他们夺了她们的田产屋舍；凭着后一条，他们把她们投进监牢。阁下，大人，您的仆从在全国各地横行往来；阁下，大人，他们用钢靴踢刺富人，用铁手套扼杀穷人。我想您是知道他们这般行事的；我又祈愿您并不知道。可是，阁下，您若肯昭雪这桩冤屈，我愿亲吻您的双手；您若肯重建这些祈祷之家，我愿领受头巾，在其中一所里度过我的岁月，祈祷福善降于您和您一家。”她话说到此停了停，又重新开口：“来此之前，我原已备好一篇漂亮的言辞。如今忘了个干净，言语到口也变得踉跄。诸位，你们以为我在谋自身的显达；你们以为我一心盼着你们倾覆。当着上帝，你们若在这些路上走下去，我确愿你们倾覆；但我已向那位降下五旬节火焰的上帝祈祷，求他赐我舌音的恩赐，好软化你们的心——”
-
-克伦威尔打断了她，含笑说：维纳斯（Venus）把她造得这般美貌，她无需舌音的恩赐；密涅瓦（Minerva）把她造得这般博学，她无需美貌。看在这一位与那一位的份上，他愿极其勤勉地查究这些妇人的行止。倘若她们无辜，必获厚偿；倘若她们有罪，亦当蒙赦。
-===Original===
-Katharine flushed with a hot anger.
-
-"Ye are a very craven lord," she said. "If you may find them guilty, you shall have my head. But if you do find them innocent and shield them not, I swear I will strive to have thine." Anger made her blue eyes dilate. "Have you no bowels of compassion for the right? Ye treat me as a fair woman—but I speak as a messenger of the King's, that is God's, to men who too long have hardened their hearts."
-
-Throckmorton laid back his head and laughed suddenly at the ceiling; Cranmer crossed himself; Wriothesley beat his heel upon the floor and shrugged his shoulders bitterly—but Lascelles, the Archbishop's spy, kept his eyes upon Throckmorton's face with a puzzled scrutiny.
-
-"Why now does that man laugh?" he asked himself. For it seemed to him that by laughing Throckmorton applauded Katharine Howard. And indeed, Throckmorton applauded Katharine Howard. As policy her speech was neither here nor there, but as voicing a spirit, infectious and winning to men's hearts, he saw that such speaking should carry her very far. And, if it should embroil her more than ever with Cromwell, it would the further serve his adventures. He was already conspiring to betray Cromwell, and he knew that, very soon now, Cromwell must pierce his mask of loyalty; and the more Katharine should have cast down her glove to Cromwell, the more he could shelter behind her; and the more men she could have made her friends with her beauty and her fine speeches, the more friends he too should have to his back when the day of discovery came. In the meantime he had in his sleeve a trick that he would speedily play upon Cromwell, the most dangerous of any that he had played. For below the stairs he had Udal, with his news of the envoy from Cleves to France, and with his copies of the envoy's letters. But, in her turn, Katharine played him, unwittingly enough, a trick that puzzled him.
-===Chinese===
-凯瑟琳因一阵灼怒涨红了脸。
-
-“您是个十足怯懦的大人，”她说。“您若能判她们有罪，便取我的头颅去。可您若查明她们无辜，却不出手庇护，我发誓必尽力取您的。”怒气令她一双蓝眸睁大。“您竟没有一点恻隐之心，顾念正义么？你们把我当作一个美人来对待——可我是以国王的、也就是上帝的信使的身份，向这些把心肠硬化得太久的人说话。”
-
-斯罗克莫顿（Throckmorton）仰起头，对着天花板突然大笑起来；克兰麦（Cranmer）画了个十字；赖奥思利用脚跟敲着地板，辛酸地耸了耸肩——唯有拉塞尔斯（Lascelles），大主教的密探，目光带着困惑的审视，一直停在斯罗克莫顿脸上。
-
-“这人此刻为何发笑？”他暗自问。因为在他看来，斯罗克莫顿这一笑，是在为凯瑟琳·霍华德（Katharine Howard）喝彩。而斯罗克莫顿也确实在为凯瑟琳·霍华德喝彩。论权谋，她这番话本不算什么；可作为心声的吐露——一种能感染人、赢得人心的精神——他看出这样的言辞必将带她走得极远。而且，倘若这使她与克伦威尔结下的纠葛比以往更深，那便越发有助于成全他的营谋。他已在密谋背弃克伦威尔，而且他知道，用不了多久，克伦威尔必会识破他忠诚的假面；凯瑟琳向克伦威尔掷下的手套掷得越多，他便越能在她身后藏身；她以美貌和妙语结交的朋友越多，待败露之日到来时，他背后便也有更多的朋友。眼下他袖中还藏着一着棋，很快便要在克伦威尔身上施展——那是他行过的手段中最危险的一着。因为楼梯底下有他安排的乌达尔（Udal），带着克莱夫斯（Cleves）使节前往法兰西的消息，以及使节书信的抄件。可是轮到凯瑟琳，她也全然无意地耍了他一着，令他大惑不解。
-===Original===
-"Bones of St. Nairn!" he said; "she has him to herself. What mad prank will she play now?"
-
-Katharine had drawn Cromwell to the very end of the gallery.
-
-"As I pray that Christ will listen to my pleas when at the last I come to Him for pardon and comfort," she said, "I swear that I will speak true words to you."
-
-He surveyed her, plump, alert, his lips moving one upon the other. He brought one white soft hand from behind his back to play with the furs upon his chest.
-===Chinese===
-“圣内恩（St. Nairn）的遗骨在上！”他说；“她把他一个人拉走了。她这会子又要耍什么疯花样？”
-
-凯瑟琳已把克伦威尔引到了长廊的尽头。
-
-“正如我祈求基督，待我末日到他面前求赦免与安慰时，垂听我的恳求，”她说，“我发誓我必对你说真话。”
-
-他端详着她，丰腴、机警，嘴唇一张一翕地互相厮磨。他从背后抽出一只白嫩柔软的手，抚弄胸前的皮裘。
-===Original===
-"Why, I believe you are a very earnest woman," he said.
-
-"Then, sir," she said, "understand that your sun is near its setting. We rise, we wane; our little days do run their course. But I do believe you love your King his cause more than most men."
-
-"Madam Howard," he said, "you have been my foremost foe."
-
-"Till five minutes agone I was," she said.
-===Chinese===
-“唔，我相信你是位极恳切的妇人，”他说。
-
-“那么，阁下，”她说，“请明白：您的太阳已近西沉。我们升起，又亏缺；我们短促的日子自会走完它的行程。可我确信，您爱您君王的事业，胜过大多数人。”
-
-“霍华德小姐，”他说，“你一向是我最凶的敌人。”
-
-“五分钟以前是的，”她说。
-===Original===
-He wondered for a moment if she were minded to beg him to aid her in growing to be Queen; and he wondered too how that might serve his turn. But she spoke again:
-
-"You have very well served the King," she said. "You have made him rich and potent. I believe ye have none other desire so great as that desire to make him potent and high in this world's gear."
-
-"Madam Howard," he said calmly, "I desire that—and next to found for myself a great house that always shall serve the throne as well as I."
-
-She gave him the right to that with a lowering of her eyebrows.
-===Chinese===
-他一时纳闷，她是否有意求他助她登上后位；也琢磨着这对自己的图谋可能有什么用处。可她又开口了：
-
-“你侍奉国王侍奉得极好，”她说。“你使他富足而强大。我相信，除了使他在这尘世的财货中强大而尊荣之外，你再没有别的心愿有如此之大。”
-
-“霍华德小姐，”他平静地说，“我渴望如此——其次，是为自己创立一个伟大的家族，永远像我一样效忠这王座。”
-
-她垂了垂眉梢，认可了此言不虚。
-===Original===
-"I too would see him a most high prince," she said. "I would see him shed lustre upon his friends, terror upon his foes, and a great light upon this realm and age."
-
-She paused to touch him earnestly with one long hand, and to brush back a strand of her hair. Down the gallery she saw Lascelles moving to speak with Throckmorton and Wriothesley holding the Archbishop earnestly by the sleeve.
-
-"See," she said, "you are surrounded now by traitors that will bring you down. In foreign lands your cause wavers. I tell you, five minutes agone I wished you swept away."
-
-Cromwell raised his eyebrows.
-===Chinese===
-“我也愿看见他成为极尊贵的君王，”她说。“我愿看见他光辉洒于朋友，威怖加于仇敌，把一片大光明照在这个国度与这个时代之上。”
-
-她停了停，用一只纤长的手恳切地碰了碰他，又把一绺头发掠向脑后。长廊那头，她看见拉塞尔斯走向斯罗克莫顿说话，赖奥思利则恳切地拉住大主教的衣袖。
-
-“看，”她说，“您如今已被叛徒团团围住，他们会把您扳倒。在外国，您的事业正摇摇欲坠。我告诉您，五分钟之前，我还巴不得您被扫除净尽。”
-
-克伦威尔扬了扬眉毛。
-===Original===
-"Why, I knew that this was difficult fighting," he said. "But I know not what giveth me your good wishes."
-
-"My lord," she answered, "it came to me in my mind: What man is there in the land save Privy Seal that so loveth his master's cause?"
-
-Cromwell laughed.
-
-"How well do you love this King," he said.
-===Chinese===
-“唔，我早知道这是一场艰难的争战，”他说。“可我不明白，是什么叫您对我怀有这般好意。”
-
-“大人，”她答道，“我心里忽然想到：这国土之上，除了御玺大人，还有哪个人如此爱戴他主公的事业？”
-
-克伦威尔笑了。
-
-“你爱这位国王爱得多深啊，”他说。
-===Original===
-"I love this King; I love this land," she said, "as Cato loved Rome or Leonidas his realm of Sparta."
-
-Cromwell pondered, looking down at his foot; his lips moved furtively, he folded his hand inside his sleeves; and he shook his head when again she made to speak. He desired another minute for thought.
-
-"This I perceive to be the pact you have it in your mind to make," he said at last, "that if you come to sway the King towards Rome I shall still stay his man and yours?"
-
-She looked at him, her lips parted with a slight surprise that he should so well have voiced thoughts that she had hardly put into words. Then her faith rose in her again and moved her to pitiful earnestness.
-===Chinese===
-“我爱这位国王；我爱这片国土，”她说，“如加图（Cato）之爱罗马，如列奥尼达（Leonidas）之爱他的斯巴达之邦。”
-
-克伦威尔沉思着，低头望住自己的脚；嘴唇偷偷翕动，一只手拢进袖中；当她再要开口时，他摇了摇头。他还想要一分钟来思量。
-
-“我看出来了，你心里想订的是这样一纸盟约，”他终于说道，“倘若你来打动国王，使他倒向罗马，我依然既做他的臣仆，又做你的人，是也不是？”
-
-她望着他，双唇微张，略感诧异：她尚未形诸言语的心思，他竟替她说得这样分明。随即她的信念重新升起，令她显出一种令人怜惜的恳切。
-===Original===
-"My lord," she uttered, and stretched out one hand. "Come over to us. 'Tis such great pity else—'tis such pity else."
-
-She looked again at Throckmorton, who, in the distance, was surveying the Archbishop's spy with a sardonic amusement, and a great mournfulness went through her. For there was the traitor and here before her was the betrayed. Throckmorton had told her enough to know that he was conspiring against his master, and Cromwell trusted Throckmorton before any man in the land; and it was as if she saw one man with a dagger hovering behind another. With her woman's instinct she felt that the man about to die was the better man, though he were her foe. She was minded—she was filled with a great desire to say: "Believe no word that Throckmorton shall tell you. The Duke of Cleves is now abandoning your cause." That much she had learnt from Udal five minutes before. But she could not bring herself to betray Throckmorton, who was a traitor for the sake of her cause. "'Tis such pity," she repeated again.
-
-"Good wench," Cromwell said, "you are indifferent honest; but never while I am the King's man shall the Bishop of Rome take toll again in the King's land."
-
-She threw up her hands.
-===Chinese===
-“大人，”她低声道，伸出一只手。“到我们这边来吧。不然太可惜了——实在太可惜了。”
-
-她又望了一眼斯罗克莫顿——他正在远处，带着讥诮的兴味打量着大主教的密探——一阵深广的哀伤掠过她全身。因为叛徒在那里，受叛的人就在她眼前。斯罗克莫顿告诉过她的，已足够令她明白：他正在密谋反对他的主公；而克伦威尔信任斯罗克莫顿，胜过国中任何一人。这就仿佛她看见一个人手持匕首，悬在另一个人的背后。她凭女人的直觉感到，那个将死之人倒是更好的那个人，尽管他是她的仇敌。她有心——她满心渴望地说：“斯罗克莫顿将来对您说的话，一句也不要信。克莱夫斯公爵如今正在背弃您的事业。”这层消息是她五分钟前刚从乌达尔那里得来的。可她终究不能出卖斯罗克莫顿——他是为了她的事业才做叛徒的。“实在太可惜了，”她又把这话重复了一遍。
-
-“好姑娘，”克伦威尔说，“你也还算诚实；可只要我一天是国王的人，罗马主教（Bishop of Rome）便休想在国王的国土上再抽一文税。”
-
-她两手一扬。
-===Original===
-"Alack!" she said, "shall not God and His Son our Saviour have their part of the King's glory?"
-
-"God is above us all," he answered. "But there is no room for two heads of a State, and in a State is room but for one army. I will have my King so strong that ne Pope ne priest ne noble ne people shall here have speech or power. So it is now; I have so made it, the King helping me. Before I came this was a distracted State; the King's writ ran not in the east, not in the west, not in the north, and hardly in the south parts. Now no lord nor no bishop nor no Pope raises head against him here. And, God willing, in all the world no prince shall stand but by grace of this King's Highness. This land shall have the wealth of all the world; this King shall guide this land. There shall be rich husbandmen paying no toll to priests, but to the King alone; there shall be wealthy merchants paying no tax to any prince nor emperor, but only to this King. The King's court shall redress all wrongs; the King's voice shall be omnipotent in the council of the princes."
-
-"Ye speak no word of God," she said pitifully.
-
-"God is very far away," he answered.
-===Chinese===
-“唉！”她说，“上帝和他的圣子、我们的救主，难道就不该在国王的荣耀里有一份么？”
-
-“上帝高于我们众人，”他答道。“可一个国家容不下两个元首，一个国家也只容得下一支军队。我要我的国王强大到这般地步：在这里，无论教皇还是教士，无论贵族还是平民，谁也不得有言语，谁也不得有权柄。如今已然如此；这是我造成的，国王助了我一臂之力。我来之前，这是一片四分五裂的邦国；国王的敕令在东部行不通，在西部行不通，在北部行不通，南部各处也几乎行不通。如今这里再没有哪个勋贵、哪个主教、哪个教皇敢抬头反对他。而且，上帝若愿，普天之下的君王，非仰仗这位国王陛下的恩典，无一能屹立。这片国土将拥有全世界的财富；这位国王将引领这片国土。将会有富足的农夫，不向教士纳税，只向国王一人纳税；将会有殷实的商人，不向任何君侯或皇帝缴税，只向这位国王缴税。国王的法庭将昭雪一切冤屈；国王的声音在列侯的议事会上将无所不能。”
-
-“您没有一句说的是上帝，”她凄然道。
-
-“上帝非常遥远，”他答道。
-===Original===
-"Sir, my lord," she cried, and brushed again the tress from her forehead. "Ye have made this King rich with gear of the Church: if ye will be friends with me ye shall make this King a pauper to repay; ye have made this King stiffen his neck against God's Vicegerent: if you and I shall work together ye shall make him re-humble himself. Christ the King of all the world was a pauper; Christ the Saviour of all mankind humbled Himself before God that was His Saviour."
-
-Cromwell said "Amen."
-
-"Sir," she said again; "ye have made this King rich, but I will give to him again his power to sleep at night; ye have made this realm subject to this King, but, by the help of God, I will make it subject again to God. You have set up here a great State, but oh, the children of God do weep since ye came. Where is a town where lamentation is not heard? Where is a town where no orphan or widow bewails the day that saw your birth?" She had sobs in her voice and she wrung her hands. "Sir," she cried, "I say you are as a dead man already—your day of pride is past, whether ye aid us or no. Set yourself then to redress as heartily as ye have set yourself in the past to make sad. That land is blest whose people are happy; that State is aggrandised whence there arise songs praising God for His blessings. You have built up a great city of groans; set yourself now to build a kingdom where 'Praise God' shall be sung. It is a contented people that makes a State great; it is the love of God that maketh a people rich."
-
-Cromwell laughed mirthlessly:
-===Chinese===
-“阁下，大人，”她喊道，又把额前那绺头发掠开。“您用教会的资财使这位国王富足：您若肯与我为友，便当教这位国王偿还，纵使因此沦为乞丐；您教这位国王硬起脖颈，对抗上帝的代治者（God's Vicegerent）：您我若肯同心协力，便当教他重新自卑。基督是全世界的君王，尚且是一个乞丐；基督是全人类的救主，尚且在上帝——他自己的救主——面前屈身自卑。”
-
-克伦威尔说：“阿们。”
-
-“阁下，”她又说；“您使这位国王富足，可我要还给他夜里安眠的力量；您使这个邦国臣服于这位国王，可倚仗上帝之力，我要使它重新臣服于上帝。您在这里建立了一个伟大的国家，可是唉，自从您来，上帝的儿女一直在哭泣。哪一座城听不见哀哭？哪一座城里，没有孤儿寡妇咒诅您降生的那一天？”她声音里带着呜咽，双手绞在一处。“阁下，”她喊道，“我说，您已经是个死人了——无论您助不助我们，您骄傲的日子已经过去。那么就请您用心去昭雪冤屈吧，像您从前用心使人悲苦那样。人民快乐的国土是有福的；那升起颂赞上帝洪福之歌的邦国，才是得尊荣的邦国。您已筑起一座哀叹的大城；如今就请您动手，建一个国度，让人在其中歌唱‘当赞美上帝’。使邦国强盛的是知足的人民；使人民富足的是对上帝的爱。”
-
-克伦威尔毫无笑意地笑了：
-===Original===
-"There are forty thousand men like Wriothesley in England," he said. "God help you if you come against them; there are forty times forty thousand and forty times that that pray you not again to set disorder loose in this land. I have broken all stiff necks in this realm. See you that you come not against some yet." He stopped, and added: "Your greatest foes should be your own friends if I be a dead man as you say." And he smiled at her bewilderment when he had added: "I am your bulwark and your safeguard."
-
-… "For, listen to me," he took up again his parable. "Whilst I be here I bear the rancour of your friends' hatred. When I am gone you shall inherit it."
-
-"Sir," she said, "I am not here to hear riddles, but here I am to pray you seek the right."
-
-"Wench," he said pleasantly, "there are in this world many rights—you have yours; I mine. But mine can never be yours nor yours mine. I am not yet so dead as ye say; but if I be dead, I wish you so well that I will send you a phial of poison ere I send to take you to the stake. For it is certain that if you have not my head I shall have yours."
-===Chinese===
-“英格兰有四万个赖奥思利这样的人，”他说。“你若与他们对上，愿上帝救助你；还有四十个四万、再加四十倍之众的人，祈祷你莫要再在这片国土上放纵祸乱。这个国里所有硬着的脖颈，我都已折断。你可当心，莫要再去撞上其中一根。”他停了停，又补上一句：“倘若我果真如你所说是个死人，那头一等害你的仇敌，就该是你自己的朋友。”补罢这句，他望着她的惶惑微笑了：“我正是你的壁垒，你的保障。”
-
-……“因为，听我说，”他又接上他的譬喻。“只要我在此一日，你那些朋友的怨毒便由我承受；我一去，便由你承继。”
-
-“阁下，”她说，“我到这里不是来听谜语的；我到这里，是恳求您寻求正道。”
-
-“姑娘，”他和颜悦色地说，“这世上有许多种正道——你有你的，我有我的。可我的永远成不了你的，你的也永远成不了我的。我还不像你说的那样是个死人；不过我若死了，我巴不得你好，会先送你一小瓶毒药，然后才差人来拿你上火刑柱。因为显而易见：你若取不了我的头，我便要取你的。”
-===Original===
-She looked at him seriously, though the tears ran down her cheeks.
-
-"Sir," she uttered, "I do take you to be a man of your word. Swear to me, then, that if upon the fatal hill I do save you your life and your estates, you will nowise work the undoing of the Church in time to come."
-
-"Madam Queen that shall be," he said, "an ye gave me my life this day, tomorrow I would work as I worked yesterday. If ye have faith of your cause I have the like of mine."
-
-She hung her head, and said at last:
-===Chinese===
-她定定地望着他，泪水却顺着双颊淌下。
-
-“阁下，”她低声道，“我看您是个言而有信的人。那么请向我起誓：倘若在那致命的山坡上，我保住了您的性命与家业，您来日也决计不做倾覆教会之事。”
-
-“未来的王后夫人，”他说，“纵使你今日留我性命，明日我仍行我昨日所行。你若对你的事业有信心，我对我的事业亦有同样的信心。”
-
-她垂下头，终于说道：
-===Original===
-"Sir, an ye have a little door here at the gallery end I will go out by it"; for she would not again face the men who made the little knot before the window. He moved the hangings aside and stood before the aperture smiling.
-
-"Ye came to ask a boon of me," he said. "Is it your will still that I grant it?"
-
-"Sir," she answered, "I asked a boon of you that I thought you would not grant, so that I might go to the King and shew him your evil dealings with his lieges."
-
-"I knew it well," he said. "But the King will not cast me down till the King hath had full use of me."
-===Chinese===
-“阁下，倘若长廊尽头有一扇小门，我便从那里出去”；因为她不愿再面对聚在窗前的那一小簇人。他把帷幔掀到一旁，含笑立在洞口前。
-
-“你来向我讨一份恩典，”他说。“如今还愿我应允么？”
-
-“阁下，”她答道，“我向您讨的那份恩典，我原以为您必不肯应允，好教我得以去见国王，把您苛待他子民的劣迹呈给他看。”
-
-“我很清楚，”他说。“可国王不会扳倒我，除非国王已把我用了个尽。”
-===Original===
-"You have a very great sight into men's minds," she uttered, and he laughed noiselessly once again.
-
-"I am as God made me," he said. Then he spoke once more. "I will read your mind if you will. Ye came to me in this crisis, thinking with yourself: Liars go unto the King saying, 'This Cromwell is a traitor; cast him down, for he seeks your ill.' I will go unto the King saying, 'This Cromwell grindeth the faces of the poor and beareth false witness. Cast him down, though he serve you well, since he maketh your name to stink to heaven.' So I read my fellow-men."
-
-"Sir," she said, "it is very true that I will not be linked with liars. And it is very true that men do so speak of you to the King's Highness."
-
-"Why," he answered her debonairly, "the King shall listen neither to them nor to you till the day be come. Then he will act in his own good way—upon the pretext that I be a traitor, or upon the pretext that I have borne false witness, or upon no pretext at all."
-===Chinese===
-“您把人的心思看得透极了，”她低声道；他又一次无声地笑了。
-
-“我是上帝造成的这个样子，”他说。接着他又开口。“你若愿意，我便读一读你的心思。值此危局你来见我，心里自忖：撒谎的人去见国王说，‘这个克伦威尔是个叛徒；扳倒他吧，因为他谋害你。’我也要去见国王说，‘这个克伦威尔磨尽了穷人的脸面，又作假见证。扳倒他吧，纵使他尽忠侍奉你，只因他叫你的名声臭到了天上。’我便是这样读我的同类的。”
-
-“阁下，”她说，“真的，我不愿与撒谎的人为伍。也是真的，人们确实这样在国王陛下面前说起您。”
-
-“唔，”他潇洒不羁地答她，“不到那日子来临，国王既不听他们的，也不听你的。到那时，他自会以他自己的妙法行事——借口我是叛徒，或借口我作了伪证，或者根本不要任何借口。”
-===Original===
-"Nevertheless will I speak for the truth that shall prevail," she answered.
-
-"Why, God help you!" was his rejoinder.
-
----
-===Chinese===
-“尽管如此，我仍要为那终将得胜的真理说话，”她答道。
-
-“唔，愿上帝救助你吧！”这是他的回敬。
-
----
-===Original===
-Going back to his friends in the window Cromwell meditated that it was possible to imagine a woman that thought so simply; yet it was impossible to imagine one that should be able to act with so great a simplicity. On the one hand, if she stayed about the King she should be his safeguard, for it was very certain that she should not tell the King that he was a traitor. And that above all was what Cromwell had to fear. He had, for his own purposes, so filled the King with the belief that treachery overran his land, that the King saw treachery in every man. And Cromwell was aware, well enough, that such of his adherents as were Protestant—such men as Wriothesley—had indeed boasted that they were twenty thousand swords ready to fall upon even the King if he set against the reforming religion in England. This was the greatest danger that he had—that an enemy of his should tell the King that Privy Seal had behind his back twenty thousand swords. For that side of the matter Katharine Howard was even a safeguard, since with her love of truth she would assuredly combat these liars with the King.
-
-But, on the other hand, the King had his superstitious fears; only that night, pale, red-eyed and heavy, and being unable to sleep, he had sent to rouse Cromwell and had furiously rated him, calling him knave and shaking him by the shoulder, telling him for the twentieth time to find a way to make a peace with the Bishop of Rome. These were only night-fears—but, if Cleves should desert Henry and Protestantism, if all Europe should stand solid for the Pope, Henry's night-fears might eat up his day as well. Then indeed Katharine would be dangerous. So that she was indeed half foe, half friend.
-
-It hinged all upon Cleves; for if Cleves stood friend to Protestantism the King would fear no treason; if Cleves sued for pardon to the Emperor and Rome, Henry must swing towards Katharine. Therefore, if Cleves stood firm to Protestantism and defied the Emperor, it would be safe to work at destroying Katharine; if not, he must leave her by the King to defend his very loyalty.
-
-The Archbishop challenged him with uplifted questioning eyebrows, and he answered his gaze with:
-===Chinese===
-回到窗前友朋中间，克伦威尔心中思量：设想一个想得这般单纯的女子，尚属可能；要设想一个行起来竟能这般单纯的女子，却断无可能。一方面，她若留在国王身边，便是他的一道保障，因为十分确定，她绝不会去对国王说他是个叛徒。而克伦威尔最怕的，恰恰莫过于此。为了自己的目的，他曾把国王灌得满心都是叛逆遍布国土的信念，以致国王在每个人身上都看见叛逆。而克伦威尔心里也很有数：他的党羽中那些新教徒——诸如赖奥思利之流——确曾夸口，说他们是两万柄利剑，倘若国王在英格兰与革新的信仰为敌，他们连国王本人也准备扑击。这是他所面临的最大危险——他的哪个仇敌去告诉国王：御玺大人背后藏着两万柄剑。就这一层而言，凯瑟琳·霍华德反倒是一道保障，因为她热爱真相，必定会在国王面前与这班撒谎的人相抗。
-
-可另一方面，国王也有他迷信的恐惧；就在那天夜里，他面色苍白、两眼赤红、昏沉欲坠，又不能成眠，便差人唤醒克伦威尔，狠狠地申斥了他一顿，骂他无赖，抓着他的肩膀摇晃，第二十遍命他想出法子去与罗马主教议和。这些不过是夜里的恐惧——可倘若克莱夫斯弃亨利与新教而去，倘若全欧同心合意拥护教皇，亨利的夜惧便可能把他的白昼也吞噬掉。到那时，凯瑟琳才真正危险。如此说来，她确实半是敌，半是友。
-
-一切全系于克莱夫斯；因为克莱夫斯若与新教修好，国王便不惧任何叛逆；克莱夫斯若向皇帝与罗马乞恕，亨利便必须转向凯瑟琳。因此，克莱夫斯若坚守新教、抗命皇帝，他便可放手设法除掉凯瑟琳；若不然，他就只得让她留在国王身边，由她去卫护他的忠诚。
-
-大主教扬起探询的眉毛向他质问，他便以这样的话回答他的注视：
-===Original===
-"God help ye, goodman Bishop; it were easier for thee to deal with this maid than for me. She would take thee to her friend if thou wouldst curry with Rome."
-
-"Aye," Cranmer answered. "But would Rome have truck with me?" and he shook his head bitterly. He had been made Archbishop with no sanction from Rome.
-
-Cromwell turned upon Wriothesley; the debonair smile was gone from his face; the friendly contempt that he had for the Archbishop was gone too; his eyes were hard, cruel and red, his lips hardened.
-
-"Ye have done me a very evil turn," he said. "Ye spoke stiff-necked folly to this lady. Ye shall learn, Protestants that ye are, that if I be the flail of the monks I may be a hail, a lightning, a bolt from heaven upon Lutherans that cross the King."
-===Chinese===
-“愿上帝救助你，好主教；同这姑娘打交道，你比我来得容易。你若肯向罗马讨好，她便要引你为友了。”
-
-“是啊，”克兰麦答道。“可罗马肯与我打交道么？”他辛酸地摇了摇头。他之就任大主教，并未得到罗马的认可。
-
-克伦威尔转向赖奥思利；脸上那温文潇洒的笑容不见了，对大主教那份善意的轻蔑也不见了；他双眼坚硬、残酷而赤红，嘴唇绷紧了。
-
-“你坑苦了我，”他说。“你对这位小姐说了硬着脖颈的昏话。你们这些新教徒会明白：我既是鞭笞修士的连枷，便也可以是冰雹、是闪电、是自天上劈落、击打忤逆国王之路德宗信徒的一道霹雳。”
-===Original===
-The hard malice of his glance made Wriothesley quail and flush heavily.
-
-"I thought ye had been our friend," he said.
-
-"Wriothesley," Cromwell answered, "I tell thee, silly knave, that I be friend only to them that love the order and peace I have made, under the King's Highness, in this realm. If it be the King's will to stablish again the old faith, a hammer of iron will I be upon such as do raise their heads against it. It were better ye had never been born, it were better ye were dead and asleep, than that ye raised your heads against me." He turned, then he swung back with the sharpness of a viper's spring.
-
-"What help have I had of thee and thy friends? I have bolstered up Cleves and his Lutherans for ye. What have he and ye done for me and my King? Your friend the Duke of Cleves has an envoy in Paris. Have ye found for why he comes there? Ye could not. Ye have botched your errand to Paris; ye have spoken naughtily in my house to a friend of the King's that came friendlily to me." He shook a fat finger an inch from Wriothesley's eyes. "Have a care! I did send my visitors to smell out treason among the convents and abbeys. Wait ye till I send them to your conventicles! Ye shall not scape. Body of God! ye shall not scape."
-===Chinese===
-他眼中那股硬辣的恶意，令赖奥思利畏缩了，涨红了脸。
-
-“我原以为您是我们的朋友，”他说。
-
-“赖奥思利，”克伦威尔答道，“我告诉你，蠢货：我只做一种人的朋友——他们爱我奉国王陛下之名在这个国家建立的秩序与和平。倘若国王的旨意是重立旧信仰，我便要做一柄铁锤，砸向一切向它抬头的人。你们宁可不曾生在世上，宁可死了长眠，也强似向我抬起头来。”他转过身去，随即又像蝰蛇弹击一般迅猛地转回来。
-
-“你和你的朋友们给过我什么助力？为了你们，我撑持着克莱夫斯和他那班路德宗信徒。他和你们又为我和我的国王做过什么？你们的朋友克莱夫斯公爵在巴黎有一位使节。你们可曾查明他到那里所为何来？你们查明不了。你们把去巴黎的差使办糟了；还在我的宅邸里口出恶言，顶撞了一位本着好意来见我的国王的朋友。”他把一根肥指头伸到离赖奥思利双眼一寸的地方摇晃。“当心！我确曾差我的巡查官们到各修院庵堂去嗅出叛逆。等着瞧吧，看我几时差他们去查你们的私会！你们休想逃脱。上帝的圣体在上！你们休想逃脱。”
-===Original===
-He placed a heavy hand upon Throckmorton's shoulder.
-
-"I would I had sent thee to Paris," he said. "No envoy had come there whose papers ye had not seen. I warrant thou wouldst have ferreted them through."
-
-Throckmorton's eyes never moved; his mouth opened and he spoke with neither triumph nor malice:
-
-"In very truth, Privy Seal," he said, "I have ferreted through enow of them to know why the envoy came to Paris."
-===Chinese===
-他把一只沉甸甸的手按在斯罗克莫顿肩上。
-
-“我倒悔不曾派你去巴黎，”他说。“那里来的使节，没有一份文书是你们见不着的。我担保你准能把它们通统翻个透。”
-
-斯罗克莫顿的眼睛纹丝不动；他张开嘴，语气里既无得意，也无恶意：
-
-“实实在在，御玺大人，”他说，“我翻过的文书尽够了，足知那使节为何事去的巴黎。”
-===Original===
-Cromwell kept his hands still firm upon his spy's shoulder whilst the swift thoughts ran through his mind. He scowled still upon Wriothesley.
-
-"Sir," he said, "ye see how I be served. What ye could not find in Paris my man found for me in London town." He moved his face round towards the great golden beard of his spy. "Ye shall have the farms ye asked me for in Suffolk," he said. "Tell me now wherefore came the Cleves envoy to France. Will Cleves stay our ally, or will he send like a coward to his Emperor?"
-
-"Privy Seal," Throckmorton answered expressionlessly—he fingered his beard for a moment and felt at the medal depending upon his chest—"Cleves will stay your friend and the King's ally."
-
-A great sigh went up from his three hearers at Throckmorton's lie; and impassive as he was, Throckmorton sighed too, imperceptibly beneath the mantle of his beard. He had burned his boats. But for the others the sigh was of a great contentment. With Cleves to lead the German Protestant confederation, the King felt himself strong enough to make headway against the Pope, the Emperor and France. So long as the Duke of Cleves remained a rebel against his lord the Emperor, the King would hold over Protestantism the mantle of his protection.
-===Chinese===
-克伦威尔两手仍牢牢按在他密探的肩上，心里念头急转。他依旧怒视着赖奥思利。
-
-“先生，”他说，“你看看我受的是怎样的效劳。你在巴黎访不出的，我的人在伦敦城里替我访出来了。”他把脸转向密探那部大金胡子。“你在萨福克（Suffolk）向我讨的庄田，我给你，”他说。“现在告诉我，克莱夫斯的使节为何去的法兰西。克莱夫斯还会做我们的盟友么，还是他要像懦夫一般去投奔他的皇帝？”
-
-“御玺大人，”斯罗克莫顿毫无表情地答道——他捻了片刻胡子，又摸了摸悬在胸前的徽章——“克莱夫斯仍将是您的朋友、国王的盟友。”
-
-听了斯罗克莫顿这句谎言，他面前三个人齐齐长出了一口气；而斯罗克莫顿虽然不动声色，也在那部胡子的帷幕底下几不可察地叹了口气。他已自焚其舟、断绝归路。可在其余三人，这声叹息是极大的宽慰。有克莱夫斯统领德意志新教同盟，国王便自觉强大，足以进逼教皇、皇帝与法兰西。只要克莱夫斯公爵仍是他主上皇帝的叛臣，国王便会把他的庇护之袍罩在新教头上。
-===Original===
-Cromwell broke in upon their thoughts with his swift speech.
-
-"Sirs," he uttered, "then what ye will shall come to pass. Wriothesley, I pardon thee; get thee back to Paris to thy mission. Archbishop, I trow thou shalt have the head of that wench. Her cousin shall be brought here again from France."
-
-Lascelles, the Archbishop's spy, who kept his gaze upon Throckmorton's, saw the large man's eyes shift suddenly from one board of the floor to another.
-
-"That man is not true," he said to himself, and fell into a train of musing. But from the others Cromwell had secured the meed of wonder that he desired. He had closed the interview with a dramatic speech; he had given them something to talk of.
-===Chinese===
-克伦威尔用他急速的话语打断了他们的思绪。
-
-“诸位，”他开口道，“那么你们所要的必得成全。赖奥思利，我饶恕你；回巴黎去，继续你的差使。大主教，我料那丫头的头颅终归要归你。她的表亲会再从法兰西被带到此处来。”
-
-拉塞尔斯，大主教的密探，目光一直锁住斯罗克莫顿的眼睛，看见这个大汉的眼珠猛地从一块地板跳到另一块地板。
-
-“这人靠不住，”他暗自说，随即陷入一连串的沉思。可在旁人那里，克伦威尔已收得他中意的那份惊愕之酬。他以一句戏剧性的言辞终结了这场晤对；他给了他们可资谈论的话柄。
-
-### VII / 七
-
-===Original===
-He held Throckmorton in the small room that contained upon its high stand the Privy Seal of England in an embroidered purse. All red and gold, this symbol of power held the eye away from the dark-green tapestry and from the pigeonholes filled with parchment scrolls wherefrom there depended so many seals each like a gout of blood. The room was so high that it appeared small, but there was room for Cromwell to pace about, and here, walking from wall to wall, he evolved those schemes that so fast held down the realm. He paced always, his hands behind his back, his lips moving one upon the other as if he ruminated—(His foes said that he talked thus with his familiar fiend that had the form of a bee.)—and his black cap with earflaps always upon his head, for he suffered much with the earache.
-
-He walked now, up and down and up and down, saying nothing, whilst from time to time Throckmorton spoke a word or two. Throckmorton himself had his doubts—doubts as to how the time when it would be safe to let it be known that he had betrayed his master might be found to fit in with the time when his master must find that he had betrayed him. He had, as he saw it, to gain time for Katharine Howard so she might finally enslave the King's desires. That there was one weak spot in her armour he thought he knew, and that was her cousin that was said to be her lover. That Cromwell knew of her weak spot he knew too; that Cromwell through that would strike at her he knew too. All depended upon whether he could gain time so that Cromwell should be down before he could use his knowledge.
-
-For that reason he had devised the scheme of making Cromwell feel a safety about the affairs of Cleves. Udal fortunately wrote a very swift Latin. Thus, when going to fetch Katharine to her interview with Privy Seal he had found Udal bursting with news of the Cleves embassy and with the letters of the Duke of Cleves actually copied on papers in his poke, Throckmorton had very swiftly advised with himself how to act. He had set Udal very earnestly to writing a false letter from Cleves to France—such a letter as Cleves might have written—and this false letter, in the magister's Latin, he had placed now in his master's hands, and, pacing up and down, Cromwell read from time to time from the scrap of paper.
-
-What Cleves had written was that he was fain to make submission to the Emperor, and leave the King's alliance. What Cromwell read was this: That the high and mighty Prince, the Duke of Cleves, was firmly minded to adhere in his allegiance with the King of England: that he feared the wrath of the Emperor Charles, who was his very good suzerain and overlord: that if by taxes and tributes he might keep away from his territory the armies of the Emperor he would be well content to pay a store of gold: that he begged his friend and uncle, King of France, to intercede betwixt himself and the Emperor to the end that the Emperor might take these taxes and tributes; for that, if the Emperor would none of this, come peace, come war, he, the high and mighty Prince, Duke of Cleves, Elector of the Empire, was minded to protect in Germany the Protestant confession and to raise against the Emperor the Princes and Electors of Almain, being Protestants. With the aid of his brother-in-law the King of England he would drive the Emperor Charles from the German lands together with the heresies of the Romish Bishop and all things that pertained to the Emperor Charles and his religion.
-
-Cromwell had listened to the reading of this letter in silence; in silence he re-perused it himself, pacing up and down, and in between phrases of his thoughts he read passages from it and nodded his head.
-===Chinese===
-他把斯罗克莫顿（Throckmorton）留在那间小屋里；屋里一座高架上，供着盛在绣囊中的英格兰御玺。那物事通体红金相映，这一权力的象征摄人眼目，教人不暇去看墨绿的壁毯，也不暇去看塞满羊皮纸卷的格架——卷帙上垂着许多玺印，每一枚都像一滴血。屋子极高，反倒显得小了，却也还容得克伦威尔踱步；就在此地，他从这面墙踱到那面墙，腹中推演出那一桩桩把举国牢牢钳制的谋划。他总是这样踱着，两手负在背后，嘴唇一开一合、互相研磨，仿佛在反刍——（仇家们说，他这是在同化作蜜蜂形状的魔仆交谈。）——头上永远扣着那顶带护耳的黑帽，因为他深受耳痛之苦。
-
-此刻他又踱了起来，一去一回，一去一回，不发一言；斯罗克莫顿则隔一时吐出一两句话。斯罗克莫顿自己心里也存着疑惧——他既已出卖了主上，到哪一刻捅出来才算安稳，这一刻又如何恰好对上主上势必要发觉自己被出卖的那一刻，他拿捏不准。照他看，他须得为凯瑟琳·霍华德（Katharine Howard）争得时日，好教她终究把国王的欲望奴驭在手。她甲胄上有一处弱点，他自以为知道，那便是她那位表兄——据说正是她的情郎。克伦威尔知道她有这处弱点，这也知道；克伦威尔要借这处弱点向她下手，这也知道。千钧系于一线：全看他能否拖得时日，教克伦威尔未及动用这份所知便先自垮台。
-
-为此他才定下这条计策，要教克伦威尔对克莱夫斯（Cleves）的事安下心来。幸而乌达尔（Udal）写拉丁文下笔极快。于是，他前去接凯瑟琳来与御玺大人（Privy Seal）会面的时候，正撞见乌达尔满肚子都是克莱夫斯使团的消息，克莱夫斯公爵的书信竟已誊在纸上，揣在他的袋囊之中；斯罗克莫顿霎时间便盘算定了该如何行事。他一本正经地支使乌达尔去伪造一封克莱夫斯致法兰西的书信——一封克莱夫斯写得出来的信——此刻，这封以学士手笔写就的假信已放在主上手中；克伦威尔一面踱步，不时拿起那纸片读上几行。
-
-克莱夫斯信中实际所写，是说他情愿向皇帝俯首称臣，舍国王的同盟而去。克伦威尔读到的却是这样一封信：尊贵威赫的亲王、克莱夫斯公爵，心存定见，必欲谨守对英格兰国王的效忠：他畏惧皇帝查理的雷霆之怒——查理于他原是极好的宗主与上君：倘若能以租税岁币挡住皇帝的大军，不使踏入他的疆土，他情愿纳上成堆的金子，以求心安：他恳请他的良友与世叔、法兰西国王，居中斡旋于他与皇帝之间，务使皇帝收纳这些租税岁币；因为，倘若皇帝执意不允，则无论和也罢、战也罢，他这尊贵威赫的亲王、克莱夫斯公爵、帝国选侯，决意要在德意志护持新教信仰，并奋起日耳曼诸侯与选帝侯——凡奉新教者——共抗皇帝。有他那位妹婿英格兰国王襄助，他要把皇帝查理逐出日耳曼的土地，连同罗马主教那套异端，连同凡属皇帝查理并其宗教的一切，一并扫而空之。
-
-这封信念给他听时，克伦威尔默然无声；随后又默然亲自重读，一面踱来踱去；思绪的词句之间，便拾起信中段落念上一念，颔一颔首。
-
-===Original===
-That this was a very dangerous enterprise Throckmorton was assured; it was the first overt act of his that Privy Seal could discover in him as a treachery. In a month or six weeks he must know the truth; but in a month or six weeks Katharine must have so enslaved the King that all danger from Cromwell would be past. And he trusted that the security that Cromwell must feel would gar him delay striking at Katharine by means of her cousin.
-
-Cromwell said suddenly:
-
-"How got the magister these papers?" and Throckmorton answered that it was through the widow that kept the tavern. Cromwell said negligently:
-
-"Let the magister be rewarded with ten crowns a quarter to his fees. Set it down in my tables"; and then like lightning came the query:
-
-"Do ye believe of her cousin and the Lady Katharine?"
-
-Craving a respite for thought and daring to take none for fear Cromwell should read him, Throckmorton answered:
-===Chinese===
-这一着棋凶险非常，斯罗克莫顿心中雪亮：这是他行迹中头一桩可被御玺大人察出、坐实为背主卖主的明举。一个月或六个礼拜之后，他必知真相；而一个月或六个礼拜之后，凯瑟琳也必定已把国王奴驭得服服帖帖，克伦威尔的一切威胁便都成了明日黄花。他还指望，克伦威尔既自觉安稳，便会迟一迟，不肯就借她表兄这着棋去动凯瑟琳。
-
-克伦威尔猝然说道：
-
-「学士这些文书是打哪儿得来的？」斯罗克莫顿答说，是经那位开着客栈的寡妇之手。克伦威尔漫不经心地说：
-
-「赏学士每季十克朗，加进他的薪俸里去。记在我的簿子上。」话音才落，一问已如闪电般袭来：
-
-「你可相信她表兄同凯瑟琳小姐（Lady Katharine）有私？」
-
-斯罗克莫顿巴不得讨得一息工夫思想一番，却不敢讨——怕克伦威尔看穿他——只得答道：
-
-===Original===
-"Ye know I think yes."
-
-"I have said I think no," Cromwell answered in turn, but dispassionately as though it were a matter of the courses of stars; "though it is very certain that her cousin is so mad with love for her that we had much ado to send him from her to Paris." He paced three times from wall to wall and then spoke again:
-
-"Men enow have said she was too fond with her cousin?"
-
-With despair in his heart Throckmorton answered:
-
-"It is the common talk in Lincolnshire where her home is. I have seen a cub in a cowherd's that was said to be her child by him."
-===Chinese===
-「你知道，我是信其有的。」
-
-「我可是说过我信其无的，」克伦威尔接了话，语气平静无波，倒像谈论的是星辰的行度，「不过有一层确凿无疑：她表兄爱她爱得颠三倒四，我们好容易才把他从她身边打发开，送去巴黎。」他从这面墙到那面墙踱了三个来回，才又开口：
-
-「说她待表兄太过亲昵的，人可还够数？」
-
-斯罗克莫顿怀着满心的绝望答道：
-
-「在她家乡林肯郡，这是人人挂在嘴边的话。我在一户牛倌家里见过一个娃娃，据说便是她同他生下的孩子。」
-
-===Original===
-It was useless to speak otherwise to Privy Seal; if he did not report these things, twenty others would. But, beneath his impassive face and his great beard, despair filled him. He might swear treason against Cromwell to the King; but the King would not hear him alone, and without the King and Katharine he was a sparrow in Cromwell's hawk's talons.
-
-"Why," Cromwell said, "since Cleves is true to us we will have this woman down. An he had played us false I would have kept her near the King."
-
-This saying, that ran so counter to Throckmorton's schemes, caused him such dismay that he cried out:
-
-"God forgive us, why?"
-
-Cromwell smiled at him as one who smiles from a great height, and pointed a finger.
-
-"This is a hard fight," he said; "we are in some straits. I trow ye would have voiced it otherwise." And then he voiced his own idea—that so long as Cleves was friends with him Katharine was an enemy; if Cleves fell away she was none the less an enemy, but she would, from her love of justice, bear witness to the King that Cromwell was no traitor. "And ye shall be very certain," he added pleasantly, "that once men see the King so inclined, they will go to the King saying I be a traitor, with Protestants like Wriothesley ready to rise and aid me. In that pass the Lady Katharine should stay by me, in the King's ear."
-===Chinese===
-同御玺大人说别样的话是无用的；这些事他若不上报，自有二十个人要上报。然而在那副不动声色的面孔和大把胡须底下，绝望填满了他。他原可到国王跟前，告克伦威尔谋逆；可国王决不会单独听他一人陈奏；而一旦离了国王和凯瑟琳，他便是克伦威尔鹰爪底下的一只雀儿。
-
-「好，」克伦威尔说，「克莱夫斯既对咱们尽忠，咱们便要把这女人扳倒。他若哄骗了咱们，我倒要叫她守在国王近旁呢。」
-
-这话与斯罗克莫顿的谋划正相背逆，惊得他失声喊道：
-
-「上帝饶恕我们，这是为什么？」
-
-克伦威尔朝他微微一笑，像居高临下俯瞰而笑的人，伸出一根手指。
-
-「这是一场恶战，」他说，「我们也正陷在几重窘迫之中。我想，你原是要说出另一番道理的。」于是他吐出自己的盘算——只要克莱夫斯与他交好，凯瑟琳便是敌人；克莱夫斯若弃他而去，她依旧是个敌人，但她秉性尚公道，自会向国王作证，说克伦威尔并非叛臣。「而且你们只管把心放到肚里，」他和颜悦色地补上一句，「一旦众人看出国王有这层意思，便会有人到国王跟前告我谋逆，那时新教徒——赖奥思利（Wriothesley）一流人物——正预备起身来扶助我。到了那步田地，凯瑟琳小姐自会留在我身边，在国王耳边为我说话。」
-
-===Original===
-A deep and intolerable dejection overcame Throckmorton and forced from his lips the words:
-
-"Ye reason most justly." And again he cursed himself, for he had forced Cromwell to this reasoning and action. Yet he dared not say that his news of the Cleves embassy was false, that Cleves indeed was minded to turn traitor, and that it most would serve Privy Seal's turn to stay Katharine Howard up. He dared not say the words, yet he saw his safety crumbling, and he saw Privy Seal set to ruin both himself and Katharine Howard. For in his heart he could not believe that the woman was virtuous, since he believed that no woman was virtuous who had been given the opportunity for joyment. As a spy, he had gone nosing about in Lincolnshire where Katharine's home had been near her cousin's. He had heard many tales against her such as rustics will tell against the daughters of poor lords like Katharine's father. And these tales, before ever he had come to love her, he had set down in Privy Seal's private registers. Now they were like to undo him and her. And in truth, according to his premonitions, Cromwell spoke:
-
-"We shall bring very quickly Thomas Culpepper, her cousin, back from France. We shall inflame his mind with jealousy of the King. We shall find a place where he shall burst upon the King and her together. We shall bring witnesses enow from Lincolnshire to swear against her."
-
-He crossed his hands behind his back.
-
-"This work of fetching her cousin from Paris I will put into the hands of Viridus," he said. "I believe her to be virtuous, therefore do you bring many witnesses, and some that shall swear to have seen her in the act. That shall be your employment. For I tell you she hath so great a power of pleading that, being innocent, she will with difficulty be proved unchaste."
-
-Throckmorton's head hung upon his shoulders.
-===Chinese===
-一股深沉难耐的颓丧压倒了斯罗克莫顿，逼得他脱口而出：
-
-「大人所论，至为公允。」话一出口，他又把自己咒骂了一遍：正是他逼得克伦威尔生出这番思量、行出这番举措。然而他不敢说，他那克莱夫斯使团的消息本是假的；不敢说克莱夫斯其实存心背主；更不敢说，扶住凯瑟琳·霍华德不倒，才最合御玺大人的便宜。话不敢出口，他却眼见自身的安全寸寸崩塌，眼见御玺大人一门心思要把他同凯瑟琳·霍华德一齐葬送。因为在他心底，他断不能信这女人是贞洁的——他素来认定，凡得了纵情欢愉之机会的女人，没有一个守得住贞洁。做密探的年月里，他曾到林肯郡四处嗅探，凯瑟琳的娘家便在她表兄家左近。他听来许多于她不利的话头——乡下人编排凯瑟琳父亲那等寒素贵族家的小姐，向来有这类闲话。而早在他对她生出情意之前，这些话头已一一录进御玺大人的密档。如今，它们正要把他和她一并断送。果然不出他心头所料，克伦威尔开口道：
-
-「我们即刻便要把她表兄托马斯·卡尔佩珀（Thomas Culpepper）从法兰西召回来。我们要拿对国王的妒火去烧他的心。我们要寻一个地方，教他撞见国王与她两个同在一处。我们要从林肯郡带足人证来，指天誓日地控她。」
-
-他把两手在背后交叠起来。
-
-「把她表兄从巴黎弄回来这桩差事，我要交到维里杜斯（Viridus）手上，」他说。「我信她是贞洁的，所以你们要多多罗致证人，其中还得有赌咒说亲眼见着她正行那桩事的。这便是派给你的差使。因为我告诉你，她那份巧辩的本事大得很；她既是清白的，要坐实她不贞，只怕难上加难。」
-
-斯罗克莫顿的脑袋耷拉在肩胛上。
-
-===Original===
-"Remember," Privy Seal said again, "you and Viridus shall send to find her cousin in France. Fill him with tales that his cousin plays the leman with the King. He shall burst here like a bolt from heaven. You will find him betwixt Calais and Paris town, dallying in evil places without a doubt. We sent him thither to frighten Cardinal Pole."
-
-"Aye," Throckmorton said, his mind filled with other and bitter thoughts. "He hath frightened the Cardinal from Paris by the mere renown of his violence."
-
-"Then let him do some frighting in our goodly town of London," Cromwell said.
-===Chinese===
-「记着，」御玺大人又说道，「你同维里杜斯要派人到法兰西去寻她表兄。拿话灌他，只说他表妹同国王私通，做起了情人。他必如晴天霹雳一般闯到这里来。你们会在加来与巴黎城之间寻着他——十有八九，正在不三不四的所在厮混。当初打发他去那边，原是为吓唬波尔枢机（Cardinal Pole）。」
-
-「是，」斯罗克莫顿答道，心里却翻腾着别样苦涩的念头。「单凭他那份暴戾的名声，便已把枢机吓出了巴黎。」
-
-「那就叫他到咱们这座美好的伦敦城来吓唬吓唬人吧，」克伦威尔说。

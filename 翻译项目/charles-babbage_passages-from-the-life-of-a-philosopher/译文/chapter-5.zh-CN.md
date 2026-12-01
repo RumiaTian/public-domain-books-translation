@@ -834,8 +834,6 @@ n
 于是便有了用机械按差分法计算的重要：机器造得好，就不会出错；即使调定得马虎，它算出的末项也带有检验此前每一项的能力。
 
 ### Of the Mechanical Arrangements Necessary for Computing Tables by the Method of Differences / 用差分法计算数表所需的机械安排
-
-### Of the Mechanical Arrangements Necessary for Computing Tables by the Method of Differences / 用差分法计算数表所需的机械安排
 ===Original===
 
 From the preceding explanation it appears that all Tables may be calculated, to a greater or less extent, by the method of Differences. That method requires, for its successful execution, little beyond mechanical means of performing the arithmetical operation of Addition. Subtraction can, by the aid of a well-known artifice, be converted into Addition.

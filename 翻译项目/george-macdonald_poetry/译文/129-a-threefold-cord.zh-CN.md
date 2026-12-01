@@ -563,32 +563,6 @@ And let its white moon stare!
 
 ### In the Winter /
 
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
-### In the Winter /
-
 ### In the Winter / 
 ===Original===
 
@@ -688,32 +662,6 @@ And a soul for every star.
 
 ### Christmas-Day, 1878 /
 
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
-### Christmas-Day, 1878 /
-
 ### Christmas-Day, 1878 / 
 ===Original===
 
@@ -765,32 +713,6 @@ And I thy brother, new-born every day.
 
 ### The New Year /
 
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
-### The New Year /
-
 ### The New Year / 
 ===Original===
 
@@ -819,30 +741,6 @@ When joyous in death’s harvest-home we go.
 ### Two Rondels / 两首回旋诗
 
 ### Two Rondels / 占位
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
-
-### Two Rondels /
 
 ### Two Rondels /
 
@@ -968,32 +866,6 @@ And so be humbly, richly poor.
 
 ### Song /
 
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
 ### Song / 
 ===Original===
 
@@ -1014,32 +886,6 @@ With melody!
 骗过她！
 
 ### Smoke / 烟
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
-
-### Smoke /
 
 ### Smoke /
 
@@ -1082,28 +928,6 @@ Send thou thy lightning back.
 
 ### To a Certain Critic /
 
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
-### To a Certain Critic /
-
 ### To a Certain Critic / 
 ===Original===
 
@@ -1128,28 +952,6 @@ Cried, “Sorry cook! why, what a mess of dirt!”
 喊道：「差劲的厨子！哎呀，好一堆脏东西！」
 
 ### Song / 歌
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
-
-### Song /
 
 ### Song /
 
@@ -1195,28 +997,6 @@ Thee, poor, pinched, selfish heart?
 你，这贫穷、寒酸、自私的心？
 
 ### A Cry / 呼求
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
-
-### A Cry /
 
 ### A Cry /
 
@@ -1287,28 +1067,6 @@ I in thy allness have my perfect share.
 
 ### From Home /
 
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
-### From Home /
-
 ### From Home / 
 ===Original===
 
@@ -1345,28 +1103,6 @@ Hath power to make me sorrowful.
 也有本领叫我忧伤。
 
 ### To My Mother Earth / 致大地母亲
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
-
-### To My Mother Earth /
 
 ### To My Mother Earth /
 
@@ -1633,28 +1369,6 @@ That nurses a life in me.
 
 ### Thy Heart /
 
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
-### Thy Heart /
-
 ### Thy Heart / 
 ===Original===
 
@@ -1671,28 +1385,6 @@ Or a cup that overflows.
 或是一只满溢的杯。
 
 ### O Lord, How Happy! / 主啊，何等有福！
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
-
-### O Lord, How Happy! /
 
 ### O Lord, How Happy! /
 
@@ -1817,28 +1509,6 @@ The heaven of heaven is won!
 
 ### No Sign /
 
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
-### No Sign /
-
 ### No Sign / 
 ===Original===
 
@@ -1928,28 +1598,6 @@ Knock at my window as thou passest by!
 
 ### The Chrysalis /
 
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
-### The Chrysalis /
-
 ### The Chrysalis / 
 ===Original===
 
@@ -1986,28 +1634,6 @@ And from that world a mighty angel fled.
 从那个世界，一个强壮的天使飞逃而去。
 
 ### November, 1851 / 一八五一年十一月
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
-
-### November, 1851 /
 
 ### November, 1851 /
 
@@ -2601,26 +2227,6 @@ Fail﻿—falter﻿—cease.
 
 ### Of One Who Died in Spring /
 
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
-### Of One Who Died in Spring /
-
 ### Of One Who Died in Spring / 
 ===Original===
 
@@ -2637,26 +2243,6 @@ Of all the place thou comest from!
 出入你来的那地方的一切！
 
 ### An Autumn Song / 秋歌
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
-
-### An Autumn Song /
 
 ### An Autumn Song /
 
@@ -2715,26 +2301,6 @@ Gilesgate, Durham.
 
 ### Triolet /
 
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
 ### Triolet / 
 ===Original===
 
@@ -2763,26 +2329,6 @@ That the heart may listen.
 好让心能倾听。
 
 ### I See Thee Not / 我看不见你
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
-
-### I See Thee Not /
 
 ### I See Thee Not /
 
@@ -2852,26 +2398,6 @@ And sends them forth to do what thou dost say.
 就差它们出去，行你所吩咐的事。
 
 ### A Broken Prayer / 一篇破碎的祷告
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
-
-### A Broken Prayer /
 
 ### A Broken Prayer /
 
@@ -3376,26 +2902,6 @@ And leaden confidence.
 
 ### Come Down /
 
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
-### Come Down /
-
 ### Come Down / 
 ===Original===
 
@@ -3420,24 +2926,6 @@ Be what thou art?
 做你所是的那位？
 
 ### A Thanksgiving for F. D. Maurice / 为F. D. 莫里斯献上感恩
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
-
-### A Thanksgiving for F. D. Maurice /
 
 ### A Thanksgiving for F. D. Maurice /
 
@@ -3540,24 +3028,6 @@ His spirit send thou back in thine again.
 
 ### A Mood /
 
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
-### A Mood /
-
 ### A Mood / 
 ===Original===
 
@@ -3574,24 +3044,6 @@ Will flood the gold earth with a torrent divine.
 将以一股神圣的洪流，漫过金色的大地。
 
 ### The Carpenter / 木匠
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
-
-### The Carpenter /
 
 ### The Carpenter /
 
@@ -3671,24 +3123,6 @@ Another child made like to thee.
 他被造得像你一样。
 
 ### The Old Garden / 老花园
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
-
-### The Old Garden /
 
 ### The Old Garden /
 
@@ -4127,24 +3561,6 @@ A hundred years ago.
 
 ### A Noonday Melody /
 
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
-### A Noonday Melody /
-
 ### A Noonday Melody / 
 ===Original===
 
@@ -4210,24 +3626,6 @@ Then why should not I in my grave?
 
 ### Who Lights the Fire? /
 
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
-### Who Lights the Fire? /
-
 ### Who Lights the Fire? / 
 ===Original===
 
@@ -4271,24 +3669,6 @@ Dancing ’twixt man and nothing like a fairy.
 
 ### Who Would Have Thought? /
 
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
-### Who Would Have Thought? /
-
 ### Who Would Have Thought? / 
 ===Original===
 
@@ -4327,24 +3707,6 @@ And music runs like dews and rivers there!
 音乐在那里运行，如露水与江河！
 
 ### On a December Day / 十二月的一日
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
-
-### On a December Day /
 
 ### On a December Day /
 
@@ -4431,24 +3793,6 @@ II
 
 ### Christmas Day, 1850 /
 
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
-### Christmas Day, 1850 /
-
 ### Christmas Day, 1850 / 
 ===Original===
 
@@ -4492,24 +3836,6 @@ And so, fair day, thou hast thy story sweet.
 
 ### To a February Primrose /
 
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
-### To a February Primrose /
-
 ### To a February Primrose / 
 ===Original===
 
@@ -4548,24 +3874,6 @@ Thy spirit, beautiful Unspeakable!
 你的灵，美得无法言说！
 
 ### In February / 二月里
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
-
-### In February /
 
 ### In February /
 
@@ -4612,22 +3920,6 @@ Nor leave us, for we know what God hath spoken.
 
 ### The True /
 
-### The True /
-
-### The True /
-
-### The True /
-
-### The True /
-
-### The True /
-
-### The True /
-
-### The True /
-
-### The True /
-
 ### The True / 
 ===Original===
 
@@ -4666,22 +3958,6 @@ The Heaven of thy Thought, thy Rest, thy Love.
 你思想、安息、爱的天堂。
 
 ### The Dwellers Therein / 其中的居民
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
-
-### The Dwellers Therein /
 
 ### The Dwellers Therein /
 
@@ -4724,22 +4000,6 @@ Of Music’s flow and flow for evermore.
 
 ### Autumn’s Gold /
 
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
-### Autumn’s Gold /
-
 ### Autumn’s Gold / 
 ===Original===
 
@@ -4778,22 +4038,6 @@ And autumn old has shone into a Day!
 古老的秋天已照进了一个「白日」！
 
 ### Punishment / 惩罚
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
-
-### Punishment /
 
 ### Punishment /
 
@@ -4840,22 +4084,6 @@ He does not kill the hope that reaches there!”
 
 ### Show Us the Father /
 
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
-### Show Us the Father /
-
 ### Show Us the Father / 
 ===Original===
 
@@ -4892,22 +4120,6 @@ Revealed in beauty, is there One above?
 在美中启示的爱——在这一切之上，可有一位？
 
 ### The Pinafore / 围嘴
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
-
-### The Pinafore /
 
 ### The Pinafore /
 
@@ -5017,22 +4229,6 @@ To friend and foe a friendly face.
 揭显一张友好的脸。
 
 ### The Prism / 棱镜
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
-
-### The Prism /
 
 ### The Prism /
 
@@ -5153,22 +4349,6 @@ II
 
 ### Sleep /
 
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
-### Sleep /
-
 ### Sleep / 
 ===Original===
 
@@ -5283,22 +4463,6 @@ And lose myself upon such ground!
 就在这样的土地上失去自己！
 
 ### Sharing / 分享
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
-
-### Sharing /
 
 ### Sharing /
 
@@ -5421,22 +4585,6 @@ There is glory far and near.
 
 ### In Bonds /
 
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
-### In Bonds /
-
 ### In Bonds / 
 ===Original===
 
@@ -5471,22 +4619,6 @@ Will you not also pity those?
 你不也怜悯他们吗？
 
 ### Hunger / 饥饿
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
-
-### Hunger /
 
 ### Hunger /
 
@@ -5539,22 +4671,6 @@ And keep the faintness at my heart.
 
 ### To the Clouds /
 
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
-### To the Clouds /
-
 ### To the Clouds / 
 ===Original===
 
@@ -5591,22 +4707,6 @@ Even thence, O God, draw thy rich gifts of rains.
 神啊，就是从那里，也求你汲取你丰厚的雨水之礼。
 
 ### New Year’s Eve: A Waking Dream / 除夕：一个清醒的梦
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
-
-### New Year’s Eve: A Waking Dream /
 
 ### New Year’s Eve: A Waking Dream /
 
@@ -6027,20 +5127,6 @@ And the two men walked homewards side by side.
 
 ### Death /
 
-### Death /
-
-### Death /
-
-### Death /
-
-### Death /
-
-### Death /
-
-### Death /
-
-### Death /
-
 ### Death / 
 ===Original===
 
@@ -6081,20 +5167,6 @@ The mother of our youth!﻿—she maketh speed.
 我们青春的母亲！——她正快快前来。
 
 ### From North Wales: To the Mother / 来自北威尔士：致母亲
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
-
-### From North Wales: To the Mother /
 
 ### From North Wales: To the Mother /
 
@@ -6187,20 +5259,6 @@ Who love the green earth and the heavenly air.
 
 ### Come to Me /
 
-### Come to Me /
-
-### Come to Me /
-
-### Come to Me /
-
-### Come to Me /
-
-### Come to Me /
-
-### Come to Me /
-
-### Come to Me /
-
 ### Come to Me / 
 ===Original===
 
@@ -6280,20 +5338,6 @@ His father everywhere!
 
 ### A Fear /
 
-### A Fear /
-
-### A Fear /
-
-### A Fear /
-
-### A Fear /
-
-### A Fear /
-
-### A Fear /
-
-### A Fear /
-
 ### A Fear / 
 ===Original===
 
@@ -6363,20 +5407,6 @@ Have lost thee in the skies!
 
 ### The Lost House /
 
-### The Lost House /
-
-### The Lost House /
-
-### The Lost House /
-
-### The Lost House /
-
-### The Lost House /
-
-### The Lost House /
-
-### The Lost House /
-
 ### The Lost House / 
 ===Original===
 
@@ -6421,20 +5451,6 @@ Sighing with joy, and hoping utterly.
 喜乐地叹息，满怀盼望。
 
 ### The Talk of the Echoes / 回声们的谈话
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
-
-### The Talk of the Echoes /
 
 ### The Talk of the Echoes /
 
@@ -6525,20 +5541,6 @@ And a shred of tempest-cloud in the glory when it breaks.
 
 ### The Goal /
 
-### The Goal /
-
-### The Goal /
-
-### The Goal /
-
-### The Goal /
-
-### The Goal /
-
-### The Goal /
-
-### The Goal /
-
 ### The Goal / 
 ===Original===
 
@@ -6551,20 +5553,6 @@ Wilt thou find thyself or friend.
 你才寻见你自己，或一位朋友。
 
 ### The Healer / 医治者
-
-### The Healer /
-
-### The Healer /
-
-### The Healer /
-
-### The Healer /
-
-### The Healer /
-
-### The Healer /
-
-### The Healer /
 
 ### The Healer /
 
@@ -6634,20 +5622,6 @@ Then art thou lord indeed.
 你就实在是主。
 
 ### Oh That a Wind / 哦，愿有一阵风
-
-### Oh That a Wind /
-
-### Oh That a Wind /
-
-### Oh That a Wind /
-
-### Oh That a Wind /
-
-### Oh That a Wind /
-
-### Oh That a Wind /
-
-### Oh That a Wind /
 
 ### Oh That a Wind /
 
@@ -6732,20 +5706,6 @@ For it sitteth alone, alone.
 
 ### A Vision of St. Eligius /
 
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
-### A Vision of St. Eligius /
-
 ### A Vision of St. Eligius / 
 ===Original===
 
@@ -6824,18 +5784,6 @@ III
 我成了一只强翼的鸟，乘着每一阵风翱翔！
 
 ### Of the Son of Man / 论人子
-
-### Of the Son of Man /
-
-### Of the Son of Man /
-
-### Of the Son of Man /
-
-### Of the Son of Man /
-
-### Of the Son of Man /
-
-### Of the Son of Man /
 
 ### Of the Son of Man /
 
@@ -7391,18 +6339,6 @@ March, 1852.
 
 ### A Song-Sermon: /
 
-### A Song-Sermon: /
-
-### A Song-Sermon: /
-
-### A Song-Sermon: /
-
-### A Song-Sermon: /
-
-### A Song-Sermon: /
-
-### A Song-Sermon: /
-
 ### A Song-Sermon: / 
 ===Original===
 
@@ -7445,18 +6381,6 @@ And kept me with death’s gaoler-care!
 用死亡的看守看顾我！
 
 ### Words in the Night / 夜里的话
-
-### Words in the Night /
-
-### Words in the Night /
-
-### Words in the Night /
-
-### Words in the Night /
-
-### Words in the Night /
-
-### Words in the Night /
 
 ### Words in the Night /
 
@@ -7644,18 +6568,6 @@ And I am alive, I only, I!
 
 ### Consider the Ravens /
 
-### Consider the Ravens /
-
-### Consider the Ravens /
-
-### Consider the Ravens /
-
-### Consider the Ravens /
-
-### Consider the Ravens /
-
-### Consider the Ravens /
-
 ### Consider the Ravens / 
 ===Original===
 
@@ -7792,18 +6704,6 @@ And henceforth will be thy bird.
 
 ### The Wind of the World /
 
-### The Wind of the World /
-
-### The Wind of the World /
-
-### The Wind of the World /
-
-### The Wind of the World /
-
-### The Wind of the World /
-
-### The Wind of the World /
-
 ### The Wind of the World / 
 ===Original===
 
@@ -7830,18 +6730,6 @@ And Spring the frost behind.
 春天就在霜的背后。
 
 ### Sabbath Bells / 安息日的钟
-
-### Sabbath Bells /
-
-### Sabbath Bells /
-
-### Sabbath Bells /
-
-### Sabbath Bells /
-
-### Sabbath Bells /
-
-### Sabbath Bells /
 
 ### Sabbath Bells /
 
@@ -7903,18 +6791,6 @@ London, December 15, 1840.
 伦敦，1840年12月15日。
 
 ### Fighting / 争战
-
-### Fighting /
-
-### Fighting /
-
-### Fighting /
-
-### Fighting /
-
-### Fighting /
-
-### Fighting /
 
 ### Fighting /
 
@@ -8001,18 +6877,6 @@ The same celestial air.
 
 ### After the Fashion of an Old Emblem /
 
-### After the Fashion of an Old Emblem /
-
-### After the Fashion of an Old Emblem /
-
-### After the Fashion of an Old Emblem /
-
-### After the Fashion of an Old Emblem /
-
-### After the Fashion of an Old Emblem /
-
-### After the Fashion of an Old Emblem /
-
 ### After the Fashion of an Old Emblem / 
 ===Original===
 
@@ -8092,16 +6956,6 @@ Till in burst the waters of God’s eternal sea.
 
 ### George Rolleston /
 
-### George Rolleston /
-
-### George Rolleston /
-
-### George Rolleston /
-
-### George Rolleston /
-
-### George Rolleston /
-
 ### George Rolleston / 
 ===Original===
 
@@ -8138,16 +6992,6 @@ Or in thy loving change!
 不会在你爱的改变里！
 
 ### A Prayer in Sickness / 病中祷告
-
-### A Prayer in Sickness /
-
-### A Prayer in Sickness /
-
-### A Prayer in Sickness /
-
-### A Prayer in Sickness /
-
-### A Prayer in Sickness /
 
 ### A Prayer in Sickness /
 
@@ -8189,16 +7033,6 @@ I am not reconciled.
 我还没有和好。
 
 ### Quiet Dead! / 安静的死者！
-
-### Quiet Dead! /
-
-### Quiet Dead! /
-
-### Quiet Dead! /
-
-### Quiet Dead! /
-
-### Quiet Dead! /
 
 ### Quiet Dead! /
 
@@ -8321,16 +7155,6 @@ Otherwhere again.”
 
 ### Let Your Light So Shine /
 
-### Let Your Light So Shine /
-
-### Let Your Light So Shine /
-
-### Let Your Light So Shine /
-
-### Let Your Light So Shine /
-
-### Let Your Light So Shine /
-
 ### Let Your Light So Shine / 
 ===Original===
 
@@ -8380,16 +7204,6 @@ Who kindled it if not the shining God?
 
 ### Triolet /
 
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
-### Triolet /
-
 ### Triolet / 
 ===Original===
 
@@ -8420,16 +7234,6 @@ In the body low lying.
 低低卧在身体里。
 
 ### The Souls’ Rising / 众魂的升起
-
-### The Souls’ Rising /
-
-### The Souls’ Rising /
-
-### The Souls’ Rising /
-
-### The Souls’ Rising /
-
-### The Souls’ Rising /
 
 ### The Souls’ Rising /
 
@@ -8735,16 +7539,6 @@ Death is swallowed up of Life!
 
 ### Awake! /
 
-### Awake! /
-
-### Awake! /
-
-### Awake! /
-
-### Awake! /
-
-### Awake! /
-
 ### Awake! / 
 ===Original===
 
@@ -8824,16 +7618,6 @@ Life from the dead!
 
 ### To an Autograph-Hunter /
 
-### To an Autograph-Hunter /
-
-### To an Autograph-Hunter /
-
-### To an Autograph-Hunter /
-
-### To an Autograph-Hunter /
-
-### To an Autograph-Hunter /
-
 ### To an Autograph-Hunter / 
 ===Original===
 
@@ -8883,16 +7667,6 @@ To meet ere long at the unending end.
 
 ### Second Sight /
 
-### Second Sight /
-
-### Second Sight /
-
-### Second Sight /
-
-### Second Sight /
-
-### Second Sight /
-
 ### Second Sight / 
 ===Original===
 
@@ -8929,16 +7703,6 @@ With sights and sounds of life most beautiful.
 住满崩塌的荒地和冰冷的池。
 
 ### With a Copy of “In Memoriam” / 附一册《悼念集》
-
-### With a Copy of “In Memoriam” /
-
-### With a Copy of “In Memoriam” /
-
-### With a Copy of “In Memoriam” /
-
-### With a Copy of “In Memoriam” /
-
-### With a Copy of “In Memoriam” /
 
 ### With a Copy of “In Memoriam” /
 
@@ -9085,16 +7849,6 @@ Be round us all for evermore!
 
 ### They Are Blind /
 
-### They Are Blind /
-
-### They Are Blind /
-
-### They Are Blind /
-
-### They Are Blind /
-
-### They Are Blind /
-
 ### They Are Blind / 
 ===Original===
 
@@ -9169,16 +7923,6 @@ March 27, 1852.
 1852年3月27日。
 
 ### When the Storm Was Proudest / 当风暴最傲慢时
-
-### When the Storm Was Proudest /
-
-### When the Storm Was Proudest /
-
-### When the Storm Was Proudest /
-
-### When the Storm Was Proudest /
-
-### When the Storm Was Proudest /
 
 ### When the Storm Was Proudest /
 
@@ -9261,14 +8005,6 @@ But I waited on its coming, and I am waiting now.
 
 ### Not Understood /
 
-### Not Understood /
-
-### Not Understood /
-
-### Not Understood /
-
-### Not Understood /
-
 ### Not Understood / 
 ===Original===
 
@@ -9305,14 +8041,6 @@ Until I learn to read more perfectly.
 直到我学会读得更完全。
 
 ### Hom. Il.V 403 / 荷马《伊利亚特》卷五403行
-
-### Hom. Il.V 403 /
-
-### Hom. Il.V 403 /
-
-### Hom. Il.V 403 /
-
-### Hom. Il.V 403 /
 
 ### Hom. Il.V 403 /
 
@@ -9355,14 +8083,6 @@ Who own no impulse save to God and bliss.
 
 ### The Dawn /
 
-### The Dawn /
-
-### The Dawn /
-
-### The Dawn /
-
-### The Dawn /
-
 ### The Dawn / 
 ===Original===
 
@@ -9402,14 +8122,6 @@ Bursteth a sun unutterably bright!
 
 ### Galileo /
 
-### Galileo /
-
-### Galileo /
-
-### Galileo /
-
-### Galileo /
-
 ### Galileo / 
 ===Original===
 
@@ -9446,14 +8158,6 @@ And now, sweet Truth, shine upon these, I pray.”
 如今，甜美的真理，求你光照这些人。」
 
 ### Subsidy / 补给
-
-### Subsidy /
-
-### Subsidy /
-
-### Subsidy /
-
-### Subsidy /
 
 ### Subsidy /
 
@@ -9497,14 +8201,6 @@ Of far-off populous realms where spirits dwell.
 
 ### The Prophet /
 
-### The Prophet /
-
-### The Prophet /
-
-### The Prophet /
-
-### The Prophet /
-
 ### The Prophet / 
 ===Original===
 
@@ -9541,14 +8237,6 @@ He stared at his own feet from morn to night.
 瞪着自己脚的时候，更三倍地是个偶像神。
 
 ### The Watcher / 守望者
-
-### The Watcher /
-
-### The Watcher /
-
-### The Watcher /
-
-### The Watcher /
 
 ### The Watcher /
 
@@ -9589,14 +8277,6 @@ This conscious nightmare from us, and we wake.
 这有知觉的噩梦，我们就醒来。
 
 ### The Beloved Disciple / 爱徒
-
-### The Beloved Disciple /
-
-### The Beloved Disciple /
-
-### The Beloved Disciple /
-
-### The Beloved Disciple /
 
 ### The Beloved Disciple /
 
@@ -9677,14 +8357,6 @@ II
 
 ### The Lily of the Valley /
 
-### The Lily of the Valley /
-
-### The Lily of the Valley /
-
-### The Lily of the Valley /
-
-### The Lily of the Valley /
-
 ### The Lily of the Valley / 
 ===Original===
 
@@ -9724,14 +8396,6 @@ A patient watching flower about the brim?
 
 ### Evil Influence /
 
-### Evil Influence /
-
-### Evil Influence /
-
-### Evil Influence /
-
-### Evil Influence /
-
 ### Evil Influence / 
 ===Original===
 
@@ -9767,14 +8431,6 @@ Which through the living heart at once doth pierce.
 那枪箭一击就穿透活人的心。
 
 ### Spoken of Several Philosophers / 论几位哲学家
-
-### Spoken of Several Philosophers /
-
-### Spoken of Several Philosophers /
-
-### Spoken of Several Philosophers /
-
-### Spoken of Several Philosophers /
 
 ### Spoken of Several Philosophers /
 
@@ -9817,14 +8473,6 @@ Thy silly beverage﻿—spill it piping hot!
 
 ### Nature a Moral Power /
 
-### Nature a Moral Power /
-
-### Nature a Moral Power /
-
-### Nature a Moral Power /
-
-### Nature a Moral Power /
-
 ### Nature a Moral Power / 
 ===Original===
 
@@ -9861,14 +8509,6 @@ Roll upward through the void, sunny and green.
 向上滚过虚空，阳光灿烂、青翠碧绿。
 
 ### To June / 致六月
-
-### To June /
-
-### To June /
-
-### To June /
-
-### To June /
 
 ### To June /
 
@@ -9911,12 +8551,6 @@ There they are lying, hills and vales and brooks.
 
 ### Summer /
 
-### Summer /
-
-### Summer /
-
-### Summer /
-
 ### Summer / 
 ===Original===
 
@@ -9956,12 +8590,6 @@ And all the earth shines like a silver cup!
 
 ### On a Midge /
 
-### On a Midge /
-
-### On a Midge /
-
-### On a Midge /
-
 ### On a Midge / 
 ===Original===
 
@@ -9998,12 +8626,6 @@ Hark to the buz a moment, my good sirs!
 听一刻这嗡嗡声吧，我的好先生们！
 
 ### Steadfast / 坚定
-
-### Steadfast /
-
-### Steadfast /
-
-### Steadfast /
 
 ### Steadfast /
 
@@ -10047,12 +8669,6 @@ Waving serenely from a sunlit crack!
 
 ### Provision /
 
-### Provision /
-
-### Provision /
-
-### Provision /
-
 ### Provision / 
 ===Original===
 
@@ -10089,12 +8705,6 @@ If evermore I keep not watch and ward.
 是奴仆，若我不时时守望。
 
 ### First Sight of the Sea / 初见大海
-
-### First Sight of the Sea /
-
-### First Sight of the Sea /
-
-### First Sight of the Sea /
 
 ### First Sight of the Sea /
 
@@ -10137,12 +8747,6 @@ When I look seaward through the quiet skies.
 
 ### On the Source of the Arve /
 
-### On the Source of the Arve /
-
-### On the Source of the Arve /
-
-### On the Source of the Arve /
-
 ### On the Source of the Arve / 
 ===Original===
 
@@ -10179,12 +8783,6 @@ Against the glittering rocks!﻿—oh, haste, and fly!
 映着闪亮的岩石！——哦，快，飞吧！
 
 ### Confidence / 信靠
-
-### Confidence /
-
-### Confidence /
-
-### Confidence /
 
 ### Confidence /
 
@@ -10227,12 +8825,6 @@ Though cloudy tempests beat upon her breast.
 
 ### Fate /
 
-### Fate /
-
-### Fate /
-
-### Fate /
-
 ### Fate / 
 ===Original===
 
@@ -10272,12 +8864,6 @@ As if we were all huddled in one doom!
 
 ### Unrest /
 
-### Unrest /
-
-### Unrest /
-
-### Unrest /
-
 ### Unrest / 
 ===Original===
 
@@ -10314,12 +8900,6 @@ Of infant generations rising too!
 婴孩世代的哭声也在升起！
 
 ### My Two Geniuses / 我的两位守护灵
-
-### My Two Geniuses /
-
-### My Two Geniuses /
-
-### My Two Geniuses /
 
 ### My Two Geniuses /
 
@@ -10434,12 +9014,6 @@ III
 
 ### Sudden Calm /
 
-### Sudden Calm /
-
-### Sudden Calm /
-
-### Sudden Calm /
-
 ### Sudden Calm / 
 ===Original===
 
@@ -10476,12 +9050,6 @@ On, on for ever to eternity!
 向前，向前，直到永远，直到永恒！
 
 ### Thou Also / 你也是
-
-### Thou Also /
-
-### Thou Also /
-
-### Thou Also /
 
 ### Thou Also /
 
@@ -10525,12 +9093,6 @@ Lie deeper gulfs and blacker crimes than these.
 
 ### The Aurora Borealis /
 
-### The Aurora Borealis /
-
-### The Aurora Borealis /
-
-### The Aurora Borealis /
-
 ### The Aurora Borealis / 
 ===Original===
 
@@ -10567,10 +9129,6 @@ My soul is all abroad: I cannot find it here!
 我的魂整个在外面：我在这里找不到它！
 
 ### The Human / 人
-
-### The Human /
-
-### The Human /
 
 ### The Human /
 
@@ -10613,10 +9171,6 @@ With prayer and love from Faith and Duty flowing!
 
 ### Written on a Stormy Night /
 
-### Written on a Stormy Night /
-
-### Written on a Stormy Night /
-
 ### Written on a Stormy Night / 
 ===Original===
 
@@ -10653,10 +9207,6 @@ Above the sobbing clouds, up through the steady fires!
 越过啜泣的云，直上，穿过那不动的火！
 
 ### Reverence Waking Hope / 敬畏唤醒盼望
-
-### Reverence Waking Hope /
-
-### Reverence Waking Hope /
 
 ### Reverence Waking Hope /
 
@@ -10699,10 +9249,6 @@ A look of reverence on thy wrinkled brow.
 
 ### Born of Water /
 
-### Born of Water /
-
-### Born of Water /
-
 ### Born of Water / 
 ===Original===
 
@@ -10739,10 +9285,6 @@ With trees, flowers, boats upon the bounding wave!
 跃起，有树、有花，还有破浪的船！
 
 ### To a Thunder-Cloud / 致一朵雷云
-
-### To a Thunder-Cloud /
-
-### To a Thunder-Cloud /
 
 ### To a Thunder-Cloud /
 
@@ -10787,10 +9329,6 @@ To sparkle on us as our footsteps pass!
 
 ### Sun and Moon /
 
-### Sun and Moon /
-
-### Sun and Moon /
-
 ### Sun and Moon / 
 ===Original===
 
@@ -10827,10 +9365,6 @@ Which fed my hope with fear, and made my strength a truth.
 它以敬畏喂养我的盼望，使我的力量成了真。
 
 ### Doubt Heralding Vision / 疑惑为异象开路
-
-### Doubt Heralding Vision /
-
-### Doubt Heralding Vision /
 
 ### Doubt Heralding Vision /
 
@@ -10873,10 +9407,6 @@ And signalled things I hope to hold although I die!
 
 ### Life of Death? /
 
-### Life of Death? /
-
-### Life of Death? /
-
 ### Life of Death? / 
 ===Original===
 
@@ -10913,10 +9443,6 @@ When thou wouldst lift thine eyes to greet the day?
 成为美，成为可畏的生长之源？
 
 ### Lost and Found / 失而复得
-
-### Lost and Found /
-
-### Lost and Found /
 
 ### Lost and Found /
 
@@ -10959,10 +9485,6 @@ A light I knew not till my soul was dark.
 
 ### The Moon /
 
-### The Moon /
-
-### The Moon /
-
 ### The Moon / 
 ===Original===
 
@@ -10999,10 +9521,6 @@ I saw them hanging by thy girdle there!
 我看见它们挂在你那里的腰带上！
 
 ### Truth, Not Form! / 要真理，不要形式！
-
-### Truth, Not Form! /
-
-### Truth, Not Form! /
 
 ### Truth, Not Form! /
 
@@ -11045,10 +9563,6 @@ And so I journeyed on most pleasantly.
 
 ### God in Growth /
 
-### God in Growth /
-
-### God in Growth /
-
 ### God in Growth / 
 ===Original===
 
@@ -11085,10 +9599,6 @@ Who cometh up in haste to make his glory new.”
 正匆匆上来使他的荣耀更新的一年。」
 
 ### In a Churchyard / 在教堂墓地里
-
-### In a Churchyard /
-
-### In a Churchyard /
 
 ### In a Churchyard /
 
@@ -11131,8 +9641,6 @@ Comes there no rushing sound: these do not trample!
 
 ### Power /
 
-### Power /
-
 ### Power / 
 ===Original===
 
@@ -11169,8 +9677,6 @@ Only through reverence and humility!
 它唯借敬畏与谦卑才能赢得！
 
 ### Death / 死亡
-
-### Death /
 
 ### Death /
 
@@ -11217,8 +9723,6 @@ But he sees all and lets not any slip.
 
 ### That Holy Thing /
 
-### That Holy Thing /
-
 ### That Holy Thing / 
 ===Original===
 
@@ -11255,8 +9759,6 @@ Yea, every bygone prayer!
 是的，每一个从前的祷告！
 
 ### What Man Is There of You? / 你们中间谁…
-
-### What Man Is There of You? /
 
 ### What Man Is There of You? /
 
@@ -11306,8 +9808,6 @@ Would give his son a stone?
 却给儿子石头的父亲吗？
 
 ### Bell Upon Organ / 钟与管风琴
-
-### Bell Upon Organ /
 
 ### Bell Upon Organ /
 
@@ -11381,8 +9881,6 @@ I chose to be made in one perfect piece!
 
 ### O Wind of God /
 
-### O Wind of God /
-
 ### O Wind of God / 
 ===Original===
 
@@ -11421,8 +9919,6 @@ Breathe cold, O wind of God, and kill my cankerworms.
 神的风啊，吹出寒冷，杀死我的蠧虫。
 
 ### Shall the Dead Praise Thee? / 死人岂能赞美你？
-
-### Shall the Dead Praise Thee? /
 
 ### Shall the Dead Praise Thee? /
 
@@ -11505,8 +10001,6 @@ Thy windows with a storm of jubilant praise.
 
 ### One with Nature /
 
-### One with Nature /
-
 ### One with Nature / 
 ===Original===
 
@@ -11543,8 +10037,6 @@ Peaceful as God, and full of majesty.
 平安如神，满有威严。
 
 ### A Year Song / 一年之歌
-
-### A Year Song /
 
 ### A Year Song /
 
@@ -11645,8 +10137,6 @@ Thy dead will comfort thee.
 
 ### Song /
 
-### Song /
-
 ### Song / 
 ===Original===
 
@@ -11689,8 +10179,6 @@ For the builders are not gone.
 因为建造的人并没有去。
 
 ### For Where Your Treasure Is, There Will Your Heart Be Also / 因为你的财宝在哪里，你的心也在哪里
-
-### For Where Your Treasure Is, There Will Your Heart Be Also /
 
 ### For Where Your Treasure Is, There Will Your Heart Be Also /
 
@@ -11802,8 +10290,6 @@ But a heart all eaten away?
 
 ### The Asthmatic Man to the Satan That Binds Him /
 
-### The Asthmatic Man to the Satan That Binds Him /
-
 ### The Asthmatic Man to the Satan That Binds Him / 
 ===Original===
 
@@ -11908,8 +10394,6 @@ By making me a man.
 把我作成一个真正的人。
 
 ### Song-Sermon / 歌之讲道
-
-### Song-Sermon /
 
 ### Song-Sermon /
 

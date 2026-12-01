@@ -1055,280 +1055,6 @@ They descended the broad staircase. At a door just at the foot, Mrs. Gurley pau
 
 她们走下宽阔的楼梯。在楼梯脚边一扇门前，格利太太站住，拢了拢鬓边那几绺本就一丝不乱的头发；然后拧开门把，把门推开——带着劳拉当天已经见识过一回的那种威严的甩荡派头。
 
-## IX / 九
-
-===Original===
-From this moment on﻿—the moment when Mary the maid’s pleasant smile saluted her﻿—Laura’s opinion of life at school suffered a change. She was glad to be back﻿—that was the first point: just as an adventurous sheep is glad to regain the cover of the flock. Learning might be hard; the governesses mercilessly secure in their own wisdom; but here she was at least a person of some consequence, instead of as at Godmother’s a mere negligible null.
-
-Of her unlucky essay at holiday-making she wrote home guardedly: the most telltale sentence in her letter was that in which she said she would rather not go to Godmother’s again in the meantime. But there was such a lack of warmth in her account of the visit that mother made this, together with the above remark, the text for a scolding.
-
-===Chinese===
-打这一刻起——也就是女仆玛丽的亲切笑脸向她致意的那一刻起——劳拉对学校生活的看法变了样。回到学校她很高兴——这是头一条：就像一头爱闯荡的绵羊，欢欢喜喜地重新躲回羊群里去。功课也许艰难；女教师们对自身那份学问自信得冷酷无情；可是在这里，她好歹还算个有几分分量的人物，不像在教母家里，只是个无足轻重的零。
-
-关于这趟不走运的度假尝试，她写信回家说得很含蓄：信里最露底的一句话，是说她眼下宁可先别再上教母家去。可她叙述这番做客的口气实在缺少暖意，妈妈便拿这一点，连同上面那句话，做了一通训斥的题目。
-
-===Original===
-“You’re a very ungrateful girl,” she wrote, “to forget all Godmother has done for you. If it hadn’t been for her supplying you with books and things I couldn’t have sent you to school at all. And I hope when you grow up you’ll be as much of a help to me as Marina is to her mother. I’d much rather have you good and useful than clever and I think for a child of your age you see things with very sharp unkind eyes. Try and only think nice things about people and not be always spying out their faults. Then you’ll have plenty of friends and be liked wherever you go.”
-
-===Chinese===
-「你是个很不知感恩的姑娘，」她写道，「竟忘了教母为你做的一切。要不是她供给你书本和那些东西，我根本送不起你上学。我还希望你长大后，能像玛丽娜帮她母亲那样帮得上我的忙。我宁可你又善良又有用，不愿你光聪明；而且我觉得，就你这个年纪的孩子来说，你看事情的眼光太尖刻、太不厚道了。要试着只念人家的好，别老是窥探人家的短处。这样你才会朋友多多的，走到哪儿都招人喜欢。」
-
-===Original===
-Laura took the statement about the goodness and cleverness with a grain of salt: she knew better. Mother thought it the proper thing to say, and she would certainly have preferred the two qualities combined; but, had she been forced to choose between them, there was small doubt how her choice would have fallen out. And if, for instance, Laura confessed that her teachers did not regard her as even passably intelligent, there would be a nice to-do. Mother’s ambitions knew no bounds; and, wounded in these, she was quite capable of writing posthaste to Mrs. Gurley or Mr. Strachey, complaining of their want of insight, and bringing forward a string of embarrassing proofs. So, leaving Mother to her pleasing illusions, Laura settled down again to her role of dunce, now, though, with more equanimity than before. School was really not a bad place after all﻿—this had for some time been her growing conviction, and the visit to Godmother seemed to bring it to a head.
-
-===Chinese===
-关于善良有用胜过聪明这番话，劳拉只半信半疑：她心里更有数。妈妈觉得这话是理应说的，她自然巴不得两种品质兼而有之；可倘若真逼着她在两者之中挑一样，她会挑哪样，那是几乎不成疑问的。再说，倘若劳拉招认，老师们压根不认为她的智力过得去，那可就要有一场好戏看了。妈妈的雄心没有边；这份雄心一旦受了伤，她完全做得出立刻写信给格利太太或斯特雷奇先生，抱怨他们有眼无珠，还要摆出一串叫人下不来台的证据。于是劳拉索性由着妈妈守她那点愉快的幻想，自己重新安下心来扮好笨学生的角色——不过这一回，心境比先前平静多了。学校实在说到底并不是个坏地方——一段时间以来，这想法在她心里越长越壮，而教母家那趟做客，似乎终于叫它定了型。
-
-===Original===
-About this time, too, a couple of pieces of good fortune came her way.
-
-The first: she was privileged to be third in the friendship between Inez and Bertha﻿—a favour of which she availed herself eagerly, though the three were as different from one another as three little girls could be. Bertha was a good-natured romp, hard-fisted, thick of leg, and of a plodding but ineffectual industry. Inez, on the other hand, was so pretty that Laura never tired of looking at her: she had a pale skin, hazel eyes, brown hair with a yellow light in it, and a Greek nose. Her mouth was very small; her nostrils were mere tiny slits; and so lazy was she that she seldom more than half opened her eyes. Both girls were well over fourteen, and very fully developed: compared with them, Laura was like nothing so much as a skinny young colt.
-
-===Chinese===
-也就在这个当口，两桩好运落到了她头上。
-
-第一桩：她有幸位居伊内兹与伯莎两人交好的第三名——这份恩惠她欣然领受，尽管这三个小姑娘彼此之间的差异，大得再没有哪三个小姑娘能相比了。伯莎是个好脾气的疯丫头，拳头硬，腿肚子粗，用功倒是勤勤恳恳，只是劳而无功。伊内兹则不然，她生得那么标致，劳拉看她怎么也看不够：皮肤白皙，眼睛淡褐，棕发里含着一层黄光，还有一只希腊式的鼻子。她的嘴很小；鼻孔只是两道细缝；她又懒得厉害，眼睛难得睁开到一半以上。两个姑娘都满十四岁好一阵了，发育得十分成熟：跟她们一比，劳拉再像不过的就是一匹瘦骨嶙峋的小马驹。
-
-===Original===
-She was so grateful to them for tolerating her that she never took up a stand of real equality with them: proud and sensitive, she was always ready to draw back and admit their prior rights to each other; hence the friendship did not advance to intimacy. But such as it was, it was very comforting; she no longer needed to sit alone in recess; she could link arms and walk the garden with complacency; and many were the supercilious glances she now threw at Maria Morell and that clique; for her new friends belonged socially to the best set in the school.
-
-In another way, too, their company made things easier for her: neither of them aimed high; and both were well content with the lowly places they occupied in the class. And so Laura, who was still, in her young confusion, unequal to discovering what was wanted of her, grew comforted by the presence and support of her friends, and unmindful of higher opinion; and Miss Chapman, in supervising evening lessons, remarked with genuine regret that little Laura was growing perky and lazy.
-
-===Chinese===
-她感激她们容得下自己，以至于从未在她们中间摆出真正平起平坐的姿态：她自尊又敏感，总是随时退让一步，承认她们俩彼此之间的优先权；因此这份交情始终没有进到知心的地步。但尽管如此，它已叫人十分受用；课间休息她不必再独个儿坐着了；她可以挽起胳膊，心满意足地在花园里散步；如今她朝玛丽亚·莫雷尔和那一伙人投去的居高临下的眼色可真不少；因为她这两位新朋友，论人缘地位属于学校里最上等的圈子。
-
-在另一个方面，有她们做伴也让她好过些：两人都不志存高远；对各自在班里垫底的位置也都心满意足。于是劳拉——她还在少不更事的懵懂里，摸不清人家到底要她怎样——从朋友的陪伴和撑腰里得了安慰，把更高的评价丢在了脑后；查普曼小姐监督晚间功课的时候，便带着真心的惋惜议论道，小劳拉越长越轻佻懒惰了。
-
-===Original===
-Her second piece of good luck was of quite a different nature.
-
-Miss Hicks, the visiting governess for geography, had a gift for saying biting things that really bit. She bore Inez a peculiar grudge; for she believed that certain faculties slumbered behind the Grecian profile, and that only the girl’s ingrained sloth prevented them.
-
-One day she lost patience with this sluggish pupil.
-
-“I’ll tell you what it is, Inez,” she said; “you’re blessed with a real woman’s brain: vague, slippery, inexact, interested only in the personal aspect of a thing. You can’t concentrate your thoughts, and, worst of all, you’ve no curiosity﻿—about anything that really matters. You take all the great facts of existence on trust﻿—just as a hen does﻿—and I’ve no doubt you’ll go on contentedly till the end of your days, without ever knowing why the ocean has tides, and what causes the seasons. It makes me ashamed to belong to the same sex.”
-
-===Chinese===
-她的第二桩好运，性质截然不同。
-
-外聘来教地理的希克斯小姐（Miss Hicks），天生擅长说刻薄话，而且句句见血。她对伊内兹怀着一桩特别的宿怨；因为她相信，那副希腊式的侧影后面沉睡着几分才具，只是这姑娘积习已深的怠惰把才具堵住了。
-
-一天，她对这名疲沓的学生忍无可忍了。
-
-「我干脆跟你说明白吧，伊内兹，」她说；「老天爷赏了你一颗地道的女人脑子：含混、圆滑、不精确，对一件事只对人情的那一面感兴趣。你没法集中思想，而最糟糕的是，你毫无好奇心——对任何真正要紧的事都毫无好奇心。世间一切重大的事实，你都照单全收——跟母鸡一个样——而且我毫不怀疑，你会心满意足地一直过到寿终正寝，始终不知道海洋为什么有潮汐，四季又是怎么来的。身为同一性别，我都觉得害臊。」
-
-===Original===
-Inez’s classmates tittered furiously, let the sarcasm glide over them, unhit by its truth. Inez herself, indeed, was inclined to consider the governess’s taunt a compliment, as proving that she was incapable of a vulgar inquisitiveness. But Laura, though she laughed docilely with the rest, could not forget the incident﻿—words in any case had a way of sticking to her memory﻿—and what Miss Hicks had said often came back to her, in the days that followed. And then, all of a sudden, just as if an invisible hand had opened the door to an inner chamber, a light broke on her. Vague, slippery, inexact, interested only in the personal﻿—every word struck home. Had Miss Hicks set out to describe *her*, in particular, she could not have done it more accurately. It was but too true: until now, she, Laura, had been satisfied to know things in a slipslop, razzle-dazzle way, to know them anyhow, as it best suited herself. She had never set to work to master a subject, to make it her own in every detail. Bits of it, picturesque scraps, striking features﻿—what Miss Hicks no doubt meant by the personal﻿—were all that had attracted her. Oh, and she, too, had no intelligent curiosity. She could not say that she had ever teased her brains with wondering why the earth went round the sun and not the sun round the earth. Honestly speaking, it made no difference to her that the globe was indented like an orange, and not the perfect round you began by believing it to be. But if this were so, if she were forced to make these galling admissions, then it was clear that her vaunted cleverness had never existed, except in Mother’s imagination. Or, at any rate, it had crumbled to pieces like a lump of earth, under the hard, heavy hand of Miss Hicks. Laura felt humiliated, and could not understand her companions treating the matter so airily. She did not want to have a woman’s brain, thank you; not one of that sort; and she smarted for the whole class.
-
-===Chinese===
-伊内兹的同班同学们咯咯笑得起劲，任那讽刺从自己身上滑过去，没让它的真实扎着自己。伊内兹本人呢，倒真有几分把女教师的讥诮当成了恭维，因为它证明了她天生不会犯那种俗气的刨根问底。可是劳拉，虽然跟着大家乖乖笑了，却怎么也忘不掉这件事——反正，话语天生有黏在她记性上的本领——往后的那些天里，希克斯小姐说的话一再回到她心头。接着，忽然之间，仿佛一只看不见的手推开了一间内室的门，一线光亮照到了她身上。含混、圆滑、不精确、只对人情的那一面感兴趣——字字都打在点子上。倘使希克斯小姐存心要描画的就是『她』这个人，也不能描画得更准了。这实在是千真万确：直到如今，她劳拉一直满足于稀里马虎、花里胡哨地知道些事情，怎么省事怎么知道，全看哪样合她自己的意。她从来不曾下功夫钻研一门学问，把它连最小的细节都变成自己的。零零碎碎、有画意的片断、扎眼的特征——这大约就是希克斯小姐所说的人情的那一面——吸引她的向来只有这些。哦，还有，她也一样没有求知的聪明好奇心。她说不上曾绞尽脑汁纳闷过，为什么是地球绕着太阳转，而不是太阳绕着地球转。老实说，地球像个橘子似的带凹窝、并非你起初相信的那种浑圆球体，这对她来说毫无分别。可倘若当真如此，倘若她被迫承认这些扎心的实话，那么很清楚，她那自夸的聪明从来不曾存在过，只存在于妈妈的想象里。或者说，无论如何，它在希克斯小姐那只又硬又重的大手底下，已经像一块土坷垃似的碎了个干净。劳拉觉得受了羞辱，不明白同伴们怎么能把这事看得如此轻飘。她可不要长一颗女人脑子，谢谢您呐；至少不要那一号的；而且她替全班人都刺痛得慌。
-
-===Original===
-Straightway she set to work to sharpen her wits, to follow the strait road. At first with some stumbling, of course, and frequent backslidings. Intellectual curiosity could not, she discovered, be awakened to order; and she often caught herself napping. Thus though she speedily became one of the most troublesome askers-why, her desire for information was apt to exhaust itself in putting the question, and she would forget to listen to the answer. Besides, for the life of her she could not drum up more interest in, say, the course of the Gulf Stream, or the formation of a plateau, than in the fact that, when Nelly Bristow spoke, little bubbles came out of her mouth, and that she needed to swallow twice as often as other people; or that when Miss Hicks grew angry her voice had a way of failing, at the crucial moment, and flattening out to nothing﻿—just as if one struck tin after brass. No, it was indeed difficult for Laura to invert the value of these things. In another direction she did better. By dint of close attention, of pondering both the questions asked by Miss Hicks, and the replies made by the cleverest pupils, she began to see more clearly where true knowledge lay. It was facts that were wanted of her; facts that were the real test of learning; facts she was expected to know. Stories, pictures of things, would not help her an inch along the road. Thus, it was not the least use in the world to her to have seen the snowy top of Mount Kosciuszko stand out against a dark blue evening sky, and to know its shape to a tittlekin. On the other hand, it mattered tremendously that this mountain was 7308 and not 7309 feet high: that piece of information was valuable, was of genuine use to you; for it was worth your place in the class.
-
-===Chinese===
-她当即动手磨砺自己的头脑，走那条窄而正的路。起初当然免不了磕磕绊绊，还三天两头故态复萌。她发现，求知的好奇心不能一声令下就唤醒；她还常逮着自己打瞌睡。于是，尽管她很快就跻身最爱问『为什么』、最叫人头疼的学生之列，她那股打听消息的劲头却往往在问出问题的一刻就用尽了，接着便忘了听人家回答。再者，比方说，墨西哥湾流的走向，高原的成因，她说什么也鼓不起比对下面这些事更大的兴趣：内莉·布里斯托（Nelly Bristow）一开口，嘴边就冒出一个个小泡泡，咽口水的次数还得比旁人多一倍；又比如希克斯小姐一动怒，嗓音到了节骨眼上就会顶不住，扁下去没了音——就像敲罢了铜锣再敲洋铁皮。不，要劳拉把这些东西的价值倒个个儿，实在难为她。在另一个方向上她做得好些。凭着密切的留心，凭着琢磨希克斯小姐的提问和最聪明的学生的回答，她开始比较清楚地看出真学问在哪儿了。人家要她拿得出的是事实；事实才是检验学问的真正标尺；事实才是人家指望她知道的。故事，事物的图景，在这条路上帮她不了一寸。这么着，亲眼见过科西阿斯科山（Mount Kosciuszko）雪白的山顶衬在深蓝色的暮空上、连山的形状都摸得一清二楚，对她是世上顶没用的事；相反，这座山高 7308 英尺而不是 7309 英尺，这才是了不起的大事：这一条信息有价值，对你真正有用；因为它顶得上你在班里的名次。
-
-===Original===
-Thus did Laura apply herself to reach the school ideal, thus force herself to drive hard nails of fact into her vagrant thoughts. And with success. For she had, it turned out, a retentive memory, and to her joy learning by heart came easy to her﻿—as easy as to the most brilliant scholars in the form. From now on she gave this talent full play, memorising even pages of the history book in her zeal; and before many weeks had passed, in all lessons except those in arithmetic﻿—you could not, alas! get sums by rote﻿—she was separated from Inez and Bertha by the width of the class.
-
-But neither her taste of friendship and its comforts, nor the abrupt change for the better in her class-fortunes, could counterbalance Laura’s luckless knack of putting her foot in it. This she continued to do, in season and out of season. And not with the authorities alone.
-
-===Chinese===
-劳拉就这样发奋向学校的理想看齐，就这样强逼自己把事实的硬钉子一记记钉进她那些到处游荡的念头里。而且见了成效。原来她生了个好记性，叫她欢喜的是，背书于她是件容易事——同班里最出色的尖子生一样容易。从此她让这份才能尽情施展，一股热忱连历史课本都整页整页地背；不出几个星期，除了算术课——唉，算术题可没法照本死背！——在所有的课上，她同伊内兹和伯莎之间，已经隔开了整整一个班的宽度。
-
-然而，无论是友谊的滋味和它的种种安慰，还是她班里时运的骤然好转，都抵不过劳拉那倒霉的、动辄说错做错的本事。这本事她依旧施展着，不分时节场合。而且得罪的还不光是上头那些人。
-
-===Original===
-There was, for instance, that unfortunate evening when she was one of the batch of girls invited to Mrs. Strachey’s drawing-room. Laura, ignorant of what it meant to be blasé, had received her note of invitation with a thrill, had even enjoyed writing, in her best hand, the prescribed formula of acceptance. But she was alone in this; by the majority of her companions these weekly parties were frankly hated, the chief reason being that every guest was expected to take a piece of music with her. Even the totally unfit had to show what they could do. And the fact that cream-tarts were served for supper was not held to square accounts.
-
-“It’s all very well for you,” grumbled Laura’s roommate, Lilith Gordon, as she lathered her thick white arms and neck before dressing. “You’re a new girl; you probably won’t be asked.”
-
-===Chinese===
-譬如说，就有那么一个倒霉的晚上，她名列应邀去斯特雷奇太太客厅作客的那一批姑娘之中。劳拉不懂得什么叫见惯不惊，接到请帖时心里一阵激动，甚至津津有味地用她最工整的字，把那规定格式的应邀回帖写了一遍。可是在这一点上只有她一个人如此；大多数同伴都直言不讳地恨透了这些每周一次的聚会，主要的缘故是每位客人都得自带一支曲子。哪怕完全拿不出手的，也得亮亮相。至于晚点供应奶油小馅饼这一节，并不被认为足以两讫。
-
-「你倒说得轻巧，」劳拉的同屋莉莉丝·戈登咕咕哝哝地抱怨，一面在穿衣前给自己粗白的手臂和脖子打肥皂沫。「你是新来的；多半不会叫到你头上。」
-
-===Original===
-Laura did not give the matter a second thought: hastily selecting a volume of music, she followed the rest of the white dresses into the passage. The senior girl tapped at the drawing-room door. It was opened by no other than the Principal himself.
-
-In the girls’ eyes, Mr. Strachey stood over six feet in his stocking-soles. He had also a most arrogant way of looking down his nose, and of tugging, intolerantly, at his long, drooping moustache. There was little need for him to assume the frigid contemptuousness of Mrs. Gurley’s manner: his mere presence, the very unseeingness of his gaze, inspired awe. Tales ran of his wrath, were it roused; but few had experienced it. He quelled the high spirits of these young colonials by his dignified air of detachment.
-
-===Chinese===
-劳拉没把这事再放在心上：匆匆挑了一册琴谱，便跟着其余那些白裙子进了过道。那位高年级姑娘敲了敲客厅的门。开门的不是别人，正是校长本人。
-
-在姑娘们的眼里，斯特雷奇先生就是只穿袜子量身高，也超过六英尺。他还有一副顶傲慢的做派：顺着鼻梁往下看人，还极不耐烦地捋他两撇耷拉的长髭。他几乎用不着摆出格利太太那种冷冰冰的轻蔑架子：单凭他这个人往那儿一站，单凭他目光里那种视若无睹的神气，就叫人心生敬畏。关于他的雷霆之怒，传闻倒有的是，只要它被惹起来；但领教过的寥寥无几。他凭那副威严超然的风度，镇住了这些殖民地少年兴冲冲的野性。
-
-===Original===
-Now, however, he stood there affable and smiling, endeavouring to put a handful of awkward girls at their ease. But neither his nor Mrs. Strachey’s efforts availed. It was impossible for the pupils to throw off, at will, the crippling fear that governed their relations with the Principal. To them, his amiability resembled the antics of an uncertain-tempered elephant, with which you could never feel safe. Besides on this occasion it was a young batch, and of particularly mixed stations. And so a dozen girls, from twelve to fifteen years old, sat on the extreme edges of their chairs, and replied to what was said to them, with dry throats.
-
-Though the youngest of the party, Laura was the least embarrassed: she had never known a nursery, but had mixed with her elders since her babyhood. And she was not of a shy disposition; indeed, she still had to be reminded daily that shyness was expected of her. So she sat and looked about her. It was an interesting room in which she found herself. Low bookshelves, three shelves high, ran round the walls, and on the top shelf were many outlandish objects. What an evening it would have been had Mr. Strachey invited them to examine these ornaments, or to handle the books, instead of having to pick up a title here and there by chance. From the shelves, her eyes strayed to the pictures on the walls; one, in particular struck her fancy. It hung over the mantelpiece, and was a man’s head seen in profile, with a long hooked nose, and wearing a kind of peaked cap. But that was not all: behind this head were other profiles of the same face, and seeming to come out of clouds. Laura stared hard, but could make nothing of it. And meanwhile her companions were rising with sickly smiles, to seat themselves, red as turkey-cocks’ combs, on the piano stool, where with cold, stiff fingers they stumbled through the movement of a sonata or sonatina.
-
-===Chinese===
-然而此刻，他却站在那里和蔼可亲、面带笑容，努力让一小群局促不安的姑娘放松下来。但无论他的还是斯特雷奇太太的努力，都不见效。学生们没法说甩就甩掉那股辖制着他们与校长关系的、叫人手脚发软的畏惧。在他们看来，他的和蔼好比一头脾气阴晴不定的大象耍把戏，跟它在一起你永远踏实不了。何况这一回又是一批年纪小的，出身又格外参差。于是一打十二岁到十五岁的姑娘，个个坐在椅子最靠外沿的地方，喉咙发干地应答着人家向她们说的话。
-
-虽是这一伙里年纪最小的，劳拉却是局促得最轻的：她从来不知道育儿室是什么，打襁褓时候起就混在大人堆里。她也不是腼腆的性子；说真的，人家还得天天提醒她，姑娘家原是该害臊的。于是她坐着，四下打量。她置身其中的这间屋子真有意思。齐墙一圈矮书柜，三层高，最上一层摆着许多域外来的稀奇物件。倘若斯特雷奇先生请她们赏玩这些摆设，或者让她们把书拿到手里，而不是只好东一处西一处碰巧认个书名，那会是多么美妙的一个晚上啊。她的目光从书架上溜到墙上的画；有一幅尤其中她的意。它挂在壁炉台上方，是一幅男人的侧脸头像，长着一只钩鼻，头上戴着一顶尖帽。可还不止于此：这颗头颅后面还有同一张脸的别的侧影，仿佛正从云雾里浮现出来。劳拉使劲盯着看，却怎么也看它不懂。与此同时，她的同伴们正挂着惨兮兮的笑脸站起来，红得像火鸡冠子似的坐上琴凳，用冰冷僵硬的手指，磕磕绊绊地弹一首奏鸣曲或小奏鸣曲的乐章。
-
-===Original===
-It was Lilith Gordon who broke the chain by offering to sing. The diversion was welcomed by Mrs. Strachey, and Lilith went to the piano. But her nervousness was such that she broke down halfway in the little prelude to the ballad.
-
-Mrs. Strachey came to the rescue. “It’s so difficult, is it not, to accompany oneself?” she said kindly. “Perhaps one of the others would play for you?”
-
-No one moved.
-
-“Do any of you know the song?”
-
-Two or three ungraciously admitted the knowledge, but none volunteered.
-
-===Chinese===
-是莉莉丝·戈登自告奋勇唱歌，才打破了这串连环套。这一调剂颇受斯特雷奇太太欢迎，莉莉丝便走向钢琴。可她紧张得厉害，那支叙事歌的小小前奏弹到一半就断了。
-
-斯特雷奇太太出来解围。「自己给自己伴奏，实在是难，可不是么？」她和蔼地说。「也许请哪一位别的姑娘替你弹？」
-
-没有人动。
-
-「你们有谁知道这支歌？」
-
-两三个人勉勉强强认了知道，可没有一个肯自告奋勇。
-
-===Original===
-It was here Laura chimed in. “I could play it,” she said; and coloured at the sound of her own voice.
-
-Mrs. Strachey looked doubtfully at the thin little girl. “Do you know it, dear? You’re too young for singing, I think.”
-
-“No, I don’t know it. But I could play it from sight. It’s quite easy.”
-
-Everyone looked disbelieving, especially the unhappy singer.
-
-===Chinese===
-就在这当口劳拉插了话。「我能弹，」她说；一听自己的嗓音，脸就红了。
-
-斯特雷奇太太将信将疑地打量这个瘦小的小姑娘。「你会这支曲子吗，亲爱的？要唱歌，我看你年纪还太小。」
-
-「不，我不会这支。可我能看谱就弹。它容易得很。」
-
-人人一脸的不信，尤其是不幸的那位唱歌人。
-
-===Original===
-“I’ve played much harder things than that,” continued Laura.
-
-“Well, perhaps you might try,” said Mrs. Strachey, with the ingrained distrust of the unmusical.
-
-Laura rose and went to the piano, where she conducted the song to a successful ending.
-
-Mrs. Strachey looked relieved. “Very nice indeed.” And to Laura: “Did you say you didn’t know it, dear?”
-
-“No, I never saw it before.”
-
-===Chinese===
-「比这难得多我都弹过，」劳拉接着说。
-
-「那么，不妨试一试吧，」斯特雷奇太太说，带着不懂音乐的人那种根深蒂固的不信任。
-
-劳拉起身走到钢琴前，把这支歌顺顺当当地伴奏到了收尾。
-
-斯特雷奇太太露出如释重负的神色。「真是非常好。」又对劳拉说：「你刚才是说，你不认识这支曲子，亲爱的？」
-
-「是，我从前压根没见过。」
-
-===Original===
-Again the lady looked doubtful. “Well, perhaps you would play us something yourself now?”
-
-Laura had no objection; she had played to people before her fingers were long enough to cover the octave. She took the volume of Thalberg she had brought with her, selected “Home, Sweet Home,” and pranced in.
-
-===Chinese===
-这位太太又露出将信将疑的神色。「那么，现在你愿不愿意自己给我们弹点什么？」
-
-劳拉没有异议；早在她的手指还够不满一个八度的时候，她就弹给人听过了。她拿起随身带来的那册塔尔贝格（Thalberg），挑了《家，甜蜜的家》（Home, Sweet Home），撒着欢儿开了场。
-
-===Original===
-Her audience kept utter silence; but, had she been a little sharper, she would have grasped that it was the silence of amazement. After the prim sonatinas that had gone before, Thalberg’s florid ornaments had a shameless sound. Her performance, moreover, was a startling one; the forte pedal was held down throughout; the big chords were crashed and banged with all the strength a pair of twelve-year-old arms could put into them; and wrong notes were freely scattered. Still, rhythm and melody were well marked, and there was no mistaking the agility of the small fingers.
-
-===Chinese===
-她的听众始终一声不吭；不过，她要是稍微尖一点，就会悟出这是惊愕的沉默。在先前那些规行矩步的小奏鸣曲之后，塔尔贝格华丽的装饰音听上去简直不知羞耻。何况她这场演奏实在惊人：强音踏板从头到尾踩死不放；大和弦叫一对十二岁的胳膊能拿出的全部力气砸得轰轰作响；错音也撒得漫天都是。不过，节奏和旋律都摆得清清楚楚，那双小手指的灵巧更是错认不了。
-
-===Original===
-Dead silence, too, greeted the conclusion of the piece. Several girls were very red, from trying not to laugh. The Principal tugged at his moustache, in abstracted fashion.
-
-Laura had reached her seat again before Mrs. Strachey said undecidedly: “Thank you, dear. Did you﻿ ﻿… hm﻿ ﻿… learn that piece here?”
-
-Laura saw nothing wrong. “Oh, no, at home,” she answered. “I wouldn’t care to play the things I learn here, to people. They’re so dull.”
-
-A girl emitted a faint squeak. But a half turn of Mrs. Strachey’s head subdued her. “Oh, I hope you will soon get to like classical music also,” said the lady gravely, and in all good faith. “We prefer it, you know, to any other.”
-
-“Do you mean things like the *Air in G with Variations*? I’m afraid I never shall. There’s no tune in them.”
-
-===Chinese===
-曲子收尾时迎接她的同样是一片死寂。好几个姑娘憋笑憋得满脸通红。校长心不在焉地捋着他的髭。
-
-劳拉已经回到自己座位上，斯特雷奇太太才迟疑不决地开口：「谢谢你，亲爱的。你……嗯……这支曲子是在这儿学的吗？」
-
-劳拉没觉出半点不妥。「哦，不，在家里学的，」她答道。「在这儿学的东西，我可不愿意弹给人听。它们太乏味了。」
-
-一个姑娘发出一声细细的尖叫。但斯特雷奇太太头一偏，就把她镇住了。「哦，我希望你不久也会喜欢上古典音乐，」这位太太郑重其事地说，而且全是好意。「要知道，比起别的音乐，我们最爱它。」
-
-「您是说像《G 大调咏叹调与变奏》（Air in G with Variations）那一类东西吗？恐怕我永远不会喜欢。那里头没有曲调。」
-
-===Original===
-Music was as fatal to Laura’s equilibrium as wine would have been. Finding herself next Mr. Strachey, she now turned to him and said, with what she believed to be ease of manner: “Mr. Strachey, will you please tell me what that picture is hanging over the mantelpiece? I’ve been looking at it ever since I came in, but I can’t make it out. Are those ghosts, those things behind the man, or what?”
-
-It took Mr. Strachey a minute to recover from his astonishment. He stroked hard, and the look he bent on Laura was not encouraging.
-
-“It seems to be all the same face,” continued the child, her eyes on the picture.
-
-“That,” said Mr. Strachey, with extreme deliberation: “that is the portrait, by a great painter, of a great poet﻿—Dante Alighieri.”
-
-“Oh, Dante, is it?” said Laura showily﻿—she had once heard the name. “Oh, yes, of course, I know now. He wrote a book, didn’t he, called *Faust*? I saw it over there by the door. What lovely books!”
-
-===Chinese===
-音乐之于劳拉的镇定，正如酒之于别人一样致命。她发现自己挨着斯特雷奇先生坐，便转身朝着他，用她自以为从容的态度说：「斯特雷奇先生，能不能请您告诉我，挂在壁炉台上头的那幅画是什么？我打进门起就一直看它，可怎么看也看不明白。那人后头的那些东西是鬼魂呢，还是别的什么？」
-
-斯特雷奇先生过了一分钟才从惊愕里回过神来。他狠狠捋着髭，朝劳拉俯下来的那副眼色可不大鼓舞人。
-
-「那好像全是同一张脸，」孩子接着说，眼睛还盯在那幅画上。
-
-「那幅画，」斯特雷奇先生一字一顿地说：「那是一位大画家笔下一位大诗人的肖像——但丁·阿利吉耶里（Dante Alighieri）。」
-
-「哦，但丁，是吗？」劳拉神气活现地说——这名字她有一回听说过。「哦，是的，当然，我这下知道了。他写过一本书，是不是，叫《浮士德》（Faust）来着？我在那边门旁看见过。多好的书啊！」
-
-===Original===
-But here Mr. Strachey abruptly changed his seat, and Laura’s thirst for information was left unquenched.
-
-The evening passed, and she was in blessed ignorance of anything being amiss, till the next morning after breakfast she was bidden to Mrs. Gurley.
-
-===Chinese===
-可说到这里，斯特雷奇先生突然换了个座位，劳拉那股求知的渴便悬着没解。
-
-晚上过去了，她还蒙在福气里，什么都不觉得不对，直到第二天早饭后，才被传到格利太太那里去。
-
-===Original===
-A quarter of an hour later, on her emerging from that lady’s private sitting-room, her eyes were mere swollen slits in her face. Instead, however, of sponging them in cold water and bravely joining her friends, Laura was still foolish enough to hide and have her cry out. So that when the bell rang, she was obliged to go in to public prayers looking a prodigious fright, and thereby advertising to the curious what had taken place.
-
-===Chinese===
-一刻钟后，她从那位太太的私人起居室里出来，两眼已经肿成脸上两道细缝。然而劳拉没有拿凉水敷敷眼睛、硬着头皮回到朋友中间去，反倒还傻乎乎地躲起来，痛痛快快哭了一场。于是钟声敲响时，她只得顶着一副吓死人的哭相去参加公众祈祷，等于向爱打听的人广而告之出了什么事。
-
-===Original===
-Mrs. Gurley had crushed and humiliated her. Laura learnt that she had been guilty of a gross impertinence, in profaning the ears of the Principal and Mrs. Strachey with Thalberg’s music, and that all the pieces she had brought with her from home would now be taken from her. Secondly, Mr. Strachey had been so unpleasantly impressed by the boldness of her behaviour, that she would not be invited to the drawing-room again for some time to come.
-
-The matter of the music touched Laura little: if they preferred their dull old exercises to what she had offered them, so much the worse for them. But the reproach cast on her manners stung her even more deeply than it had done when she was still the raw little newcomer: for she had been pluming herself of late that she was now “quite the thing.”
-
-===Chinese===
-格利太太把她碾压了一通，羞辱了一通。劳拉这才知道，自己犯下了大大的放肆无礼——竟拿塔尔贝格的音乐亵渎了校长和斯特雷奇太太的耳朵——还知道她从家里带来的所有曲子，如今都要从她手里收走。其次，她的行止那样放胆，给斯特雷奇先生留下的印象坏透了，以致今后一段日子里，不会再请她到客厅作客了。
-
-音乐那一节，劳拉并不怎么放在心上：要是他们宁可守着那些乏味的老练习曲，也不要她奉献的东西，那就更糟的归他们。可是加在她举止上的这番责备，比她还是个没见过世面的新来的小姑娘那时，刺得还深：因为近来她一直自鸣得意，觉得自己如今已经『像模像样』了。
-
-===Original===
-And yet, painful as was this fresh overthrow of her pride, it was neither the worst nor the most lasting result of the incident. That concerned her schoolfellows. By the following morning the tale of her doings was known to everyone. It was circulated in the first place, no doubt, by Lilith Gordon, who bore her a grudge for her offer to accompany the song: had Laura not put herself forward in this objectionable way, Lilith might have escaped singing altogether. Lilith also resented her having shown that she could do it﻿—and this feeling was generally shared. It evidenced a want of good-fellowship, and made you very glad the little prig had afterwards come to grief: if you had abilities that others had not you concealed them, instead of parading them under people’s noses.
-
-===Chinese===
-然而，尽管自尊心这回再度翻车痛得厉害，它却既不是这件事最坏、也不是最持久的后果。那后果落在她的同学们身上。到第二天早晨，她的所作所为已经是人尽皆知。率先散播这故事的，不用说是莉莉丝·戈登，她为劳拉主动提出伴奏那件事记恨着她：倘若劳拉不以这种讨厌的方式强出头，莉莉丝本可以整个儿逃过唱歌这一关。莉莉丝还恨她露了这一手，证明她弹得下来——这种情绪是大家共有的。它暴露出缺少同窗情谊，也叫你暗自庆幸这小自命不凡的家伙后来栽了跟头：假如你有别人没有的本事，你该藏着掖着，而不是拿到人家鼻子底下去炫耀。
-
-===Original===
-In short, Laura had committed a twofold breach of school etiquette. No one of course vouchsafed to explain this to her; these things one did not put into words, things you were expected to know without telling. Hence, she never more than half understood what she had done. She only saw disapproval painted on faces that had hitherto been neutral, and from one or two quarters got what was unmistakably the cold shoulder. Her little beginnings at popularity had somehow received a setback, and through her own foolish behaviour.
-
-===Chinese===
-一言以蔽之，劳拉触犯了校中礼数的两条戒律。当然，谁也不肯屈尊向她解释这个；这类事情是不便形诸言语的，是人家指望你不教自明的。因此，她始终至多只明白一半自己干下了什么。她只看见非难涂上了几张此前一直中立的脸，还从一两个角落领受了明白无误的冷待。她那点刚刚起步的人缘，不知怎么就受了个挫折——而且是通过她自己愚蠢的行径。
-
 ## V / 五
 
 ===Original===
@@ -2316,6 +2042,280 @@ She wakened next morning at daybreak, so eager was she to set out. But Marina ha
 
 ===Chinese===
 第二天早晨天刚亮她就醒了，急着要动身。可玛丽娜动身之前还有百十来件零碎活儿要办，两人挨近学院时，时钟已敲过九点半。出于孩子气，劳拉对玛丽娜胳膊上挎着的那罐沉甸甸的桑葚酱，并没生出多少感激；可一望见那座灰色石砌的森严楼宇，她简直能欢喜得跳起舞来；前门在她身后哐当合上的一刻，她长长地、宽慰地舒了一口气。
+
+## IX / 九
+
+===Original===
+From this moment on﻿—the moment when Mary the maid’s pleasant smile saluted her﻿—Laura’s opinion of life at school suffered a change. She was glad to be back﻿—that was the first point: just as an adventurous sheep is glad to regain the cover of the flock. Learning might be hard; the governesses mercilessly secure in their own wisdom; but here she was at least a person of some consequence, instead of as at Godmother’s a mere negligible null.
+
+Of her unlucky essay at holiday-making she wrote home guardedly: the most telltale sentence in her letter was that in which she said she would rather not go to Godmother’s again in the meantime. But there was such a lack of warmth in her account of the visit that mother made this, together with the above remark, the text for a scolding.
+
+===Chinese===
+打这一刻起——也就是女仆玛丽的亲切笑脸向她致意的那一刻起——劳拉对学校生活的看法变了样。回到学校她很高兴——这是头一条：就像一头爱闯荡的绵羊，欢欢喜喜地重新躲回羊群里去。功课也许艰难；女教师们对自身那份学问自信得冷酷无情；可是在这里，她好歹还算个有几分分量的人物，不像在教母家里，只是个无足轻重的零。
+
+关于这趟不走运的度假尝试，她写信回家说得很含蓄：信里最露底的一句话，是说她眼下宁可先别再上教母家去。可她叙述这番做客的口气实在缺少暖意，妈妈便拿这一点，连同上面那句话，做了一通训斥的题目。
+
+===Original===
+“You’re a very ungrateful girl,” she wrote, “to forget all Godmother has done for you. If it hadn’t been for her supplying you with books and things I couldn’t have sent you to school at all. And I hope when you grow up you’ll be as much of a help to me as Marina is to her mother. I’d much rather have you good and useful than clever and I think for a child of your age you see things with very sharp unkind eyes. Try and only think nice things about people and not be always spying out their faults. Then you’ll have plenty of friends and be liked wherever you go.”
+
+===Chinese===
+「你是个很不知感恩的姑娘，」她写道，「竟忘了教母为你做的一切。要不是她供给你书本和那些东西，我根本送不起你上学。我还希望你长大后，能像玛丽娜帮她母亲那样帮得上我的忙。我宁可你又善良又有用，不愿你光聪明；而且我觉得，就你这个年纪的孩子来说，你看事情的眼光太尖刻、太不厚道了。要试着只念人家的好，别老是窥探人家的短处。这样你才会朋友多多的，走到哪儿都招人喜欢。」
+
+===Original===
+Laura took the statement about the goodness and cleverness with a grain of salt: she knew better. Mother thought it the proper thing to say, and she would certainly have preferred the two qualities combined; but, had she been forced to choose between them, there was small doubt how her choice would have fallen out. And if, for instance, Laura confessed that her teachers did not regard her as even passably intelligent, there would be a nice to-do. Mother’s ambitions knew no bounds; and, wounded in these, she was quite capable of writing posthaste to Mrs. Gurley or Mr. Strachey, complaining of their want of insight, and bringing forward a string of embarrassing proofs. So, leaving Mother to her pleasing illusions, Laura settled down again to her role of dunce, now, though, with more equanimity than before. School was really not a bad place after all﻿—this had for some time been her growing conviction, and the visit to Godmother seemed to bring it to a head.
+
+===Chinese===
+关于善良有用胜过聪明这番话，劳拉只半信半疑：她心里更有数。妈妈觉得这话是理应说的，她自然巴不得两种品质兼而有之；可倘若真逼着她在两者之中挑一样，她会挑哪样，那是几乎不成疑问的。再说，倘若劳拉招认，老师们压根不认为她的智力过得去，那可就要有一场好戏看了。妈妈的雄心没有边；这份雄心一旦受了伤，她完全做得出立刻写信给格利太太或斯特雷奇先生，抱怨他们有眼无珠，还要摆出一串叫人下不来台的证据。于是劳拉索性由着妈妈守她那点愉快的幻想，自己重新安下心来扮好笨学生的角色——不过这一回，心境比先前平静多了。学校实在说到底并不是个坏地方——一段时间以来，这想法在她心里越长越壮，而教母家那趟做客，似乎终于叫它定了型。
+
+===Original===
+About this time, too, a couple of pieces of good fortune came her way.
+
+The first: she was privileged to be third in the friendship between Inez and Bertha﻿—a favour of which she availed herself eagerly, though the three were as different from one another as three little girls could be. Bertha was a good-natured romp, hard-fisted, thick of leg, and of a plodding but ineffectual industry. Inez, on the other hand, was so pretty that Laura never tired of looking at her: she had a pale skin, hazel eyes, brown hair with a yellow light in it, and a Greek nose. Her mouth was very small; her nostrils were mere tiny slits; and so lazy was she that she seldom more than half opened her eyes. Both girls were well over fourteen, and very fully developed: compared with them, Laura was like nothing so much as a skinny young colt.
+
+===Chinese===
+也就在这个当口，两桩好运落到了她头上。
+
+第一桩：她有幸位居伊内兹与伯莎两人交好的第三名——这份恩惠她欣然领受，尽管这三个小姑娘彼此之间的差异，大得再没有哪三个小姑娘能相比了。伯莎是个好脾气的疯丫头，拳头硬，腿肚子粗，用功倒是勤勤恳恳，只是劳而无功。伊内兹则不然，她生得那么标致，劳拉看她怎么也看不够：皮肤白皙，眼睛淡褐，棕发里含着一层黄光，还有一只希腊式的鼻子。她的嘴很小；鼻孔只是两道细缝；她又懒得厉害，眼睛难得睁开到一半以上。两个姑娘都满十四岁好一阵了，发育得十分成熟：跟她们一比，劳拉再像不过的就是一匹瘦骨嶙峋的小马驹。
+
+===Original===
+She was so grateful to them for tolerating her that she never took up a stand of real equality with them: proud and sensitive, she was always ready to draw back and admit their prior rights to each other; hence the friendship did not advance to intimacy. But such as it was, it was very comforting; she no longer needed to sit alone in recess; she could link arms and walk the garden with complacency; and many were the supercilious glances she now threw at Maria Morell and that clique; for her new friends belonged socially to the best set in the school.
+
+In another way, too, their company made things easier for her: neither of them aimed high; and both were well content with the lowly places they occupied in the class. And so Laura, who was still, in her young confusion, unequal to discovering what was wanted of her, grew comforted by the presence and support of her friends, and unmindful of higher opinion; and Miss Chapman, in supervising evening lessons, remarked with genuine regret that little Laura was growing perky and lazy.
+
+===Chinese===
+她感激她们容得下自己，以至于从未在她们中间摆出真正平起平坐的姿态：她自尊又敏感，总是随时退让一步，承认她们俩彼此之间的优先权；因此这份交情始终没有进到知心的地步。但尽管如此，它已叫人十分受用；课间休息她不必再独个儿坐着了；她可以挽起胳膊，心满意足地在花园里散步；如今她朝玛丽亚·莫雷尔和那一伙人投去的居高临下的眼色可真不少；因为她这两位新朋友，论人缘地位属于学校里最上等的圈子。
+
+在另一个方面，有她们做伴也让她好过些：两人都不志存高远；对各自在班里垫底的位置也都心满意足。于是劳拉——她还在少不更事的懵懂里，摸不清人家到底要她怎样——从朋友的陪伴和撑腰里得了安慰，把更高的评价丢在了脑后；查普曼小姐监督晚间功课的时候，便带着真心的惋惜议论道，小劳拉越长越轻佻懒惰了。
+
+===Original===
+Her second piece of good luck was of quite a different nature.
+
+Miss Hicks, the visiting governess for geography, had a gift for saying biting things that really bit. She bore Inez a peculiar grudge; for she believed that certain faculties slumbered behind the Grecian profile, and that only the girl’s ingrained sloth prevented them.
+
+One day she lost patience with this sluggish pupil.
+
+“I’ll tell you what it is, Inez,” she said; “you’re blessed with a real woman’s brain: vague, slippery, inexact, interested only in the personal aspect of a thing. You can’t concentrate your thoughts, and, worst of all, you’ve no curiosity﻿—about anything that really matters. You take all the great facts of existence on trust﻿—just as a hen does﻿—and I’ve no doubt you’ll go on contentedly till the end of your days, without ever knowing why the ocean has tides, and what causes the seasons. It makes me ashamed to belong to the same sex.”
+
+===Chinese===
+她的第二桩好运，性质截然不同。
+
+外聘来教地理的希克斯小姐（Miss Hicks），天生擅长说刻薄话，而且句句见血。她对伊内兹怀着一桩特别的宿怨；因为她相信，那副希腊式的侧影后面沉睡着几分才具，只是这姑娘积习已深的怠惰把才具堵住了。
+
+一天，她对这名疲沓的学生忍无可忍了。
+
+「我干脆跟你说明白吧，伊内兹，」她说；「老天爷赏了你一颗地道的女人脑子：含混、圆滑、不精确，对一件事只对人情的那一面感兴趣。你没法集中思想，而最糟糕的是，你毫无好奇心——对任何真正要紧的事都毫无好奇心。世间一切重大的事实，你都照单全收——跟母鸡一个样——而且我毫不怀疑，你会心满意足地一直过到寿终正寝，始终不知道海洋为什么有潮汐，四季又是怎么来的。身为同一性别，我都觉得害臊。」
+
+===Original===
+Inez’s classmates tittered furiously, let the sarcasm glide over them, unhit by its truth. Inez herself, indeed, was inclined to consider the governess’s taunt a compliment, as proving that she was incapable of a vulgar inquisitiveness. But Laura, though she laughed docilely with the rest, could not forget the incident﻿—words in any case had a way of sticking to her memory﻿—and what Miss Hicks had said often came back to her, in the days that followed. And then, all of a sudden, just as if an invisible hand had opened the door to an inner chamber, a light broke on her. Vague, slippery, inexact, interested only in the personal﻿—every word struck home. Had Miss Hicks set out to describe *her*, in particular, she could not have done it more accurately. It was but too true: until now, she, Laura, had been satisfied to know things in a slipslop, razzle-dazzle way, to know them anyhow, as it best suited herself. She had never set to work to master a subject, to make it her own in every detail. Bits of it, picturesque scraps, striking features﻿—what Miss Hicks no doubt meant by the personal﻿—were all that had attracted her. Oh, and she, too, had no intelligent curiosity. She could not say that she had ever teased her brains with wondering why the earth went round the sun and not the sun round the earth. Honestly speaking, it made no difference to her that the globe was indented like an orange, and not the perfect round you began by believing it to be. But if this were so, if she were forced to make these galling admissions, then it was clear that her vaunted cleverness had never existed, except in Mother’s imagination. Or, at any rate, it had crumbled to pieces like a lump of earth, under the hard, heavy hand of Miss Hicks. Laura felt humiliated, and could not understand her companions treating the matter so airily. She did not want to have a woman’s brain, thank you; not one of that sort; and she smarted for the whole class.
+
+===Chinese===
+伊内兹的同班同学们咯咯笑得起劲，任那讽刺从自己身上滑过去，没让它的真实扎着自己。伊内兹本人呢，倒真有几分把女教师的讥诮当成了恭维，因为它证明了她天生不会犯那种俗气的刨根问底。可是劳拉，虽然跟着大家乖乖笑了，却怎么也忘不掉这件事——反正，话语天生有黏在她记性上的本领——往后的那些天里，希克斯小姐说的话一再回到她心头。接着，忽然之间，仿佛一只看不见的手推开了一间内室的门，一线光亮照到了她身上。含混、圆滑、不精确、只对人情的那一面感兴趣——字字都打在点子上。倘使希克斯小姐存心要描画的就是『她』这个人，也不能描画得更准了。这实在是千真万确：直到如今，她劳拉一直满足于稀里马虎、花里胡哨地知道些事情，怎么省事怎么知道，全看哪样合她自己的意。她从来不曾下功夫钻研一门学问，把它连最小的细节都变成自己的。零零碎碎、有画意的片断、扎眼的特征——这大约就是希克斯小姐所说的人情的那一面——吸引她的向来只有这些。哦，还有，她也一样没有求知的聪明好奇心。她说不上曾绞尽脑汁纳闷过，为什么是地球绕着太阳转，而不是太阳绕着地球转。老实说，地球像个橘子似的带凹窝、并非你起初相信的那种浑圆球体，这对她来说毫无分别。可倘若当真如此，倘若她被迫承认这些扎心的实话，那么很清楚，她那自夸的聪明从来不曾存在过，只存在于妈妈的想象里。或者说，无论如何，它在希克斯小姐那只又硬又重的大手底下，已经像一块土坷垃似的碎了个干净。劳拉觉得受了羞辱，不明白同伴们怎么能把这事看得如此轻飘。她可不要长一颗女人脑子，谢谢您呐；至少不要那一号的；而且她替全班人都刺痛得慌。
+
+===Original===
+Straightway she set to work to sharpen her wits, to follow the strait road. At first with some stumbling, of course, and frequent backslidings. Intellectual curiosity could not, she discovered, be awakened to order; and she often caught herself napping. Thus though she speedily became one of the most troublesome askers-why, her desire for information was apt to exhaust itself in putting the question, and she would forget to listen to the answer. Besides, for the life of her she could not drum up more interest in, say, the course of the Gulf Stream, or the formation of a plateau, than in the fact that, when Nelly Bristow spoke, little bubbles came out of her mouth, and that she needed to swallow twice as often as other people; or that when Miss Hicks grew angry her voice had a way of failing, at the crucial moment, and flattening out to nothing﻿—just as if one struck tin after brass. No, it was indeed difficult for Laura to invert the value of these things. In another direction she did better. By dint of close attention, of pondering both the questions asked by Miss Hicks, and the replies made by the cleverest pupils, she began to see more clearly where true knowledge lay. It was facts that were wanted of her; facts that were the real test of learning; facts she was expected to know. Stories, pictures of things, would not help her an inch along the road. Thus, it was not the least use in the world to her to have seen the snowy top of Mount Kosciuszko stand out against a dark blue evening sky, and to know its shape to a tittlekin. On the other hand, it mattered tremendously that this mountain was 7308 and not 7309 feet high: that piece of information was valuable, was of genuine use to you; for it was worth your place in the class.
+
+===Chinese===
+她当即动手磨砺自己的头脑，走那条窄而正的路。起初当然免不了磕磕绊绊，还三天两头故态复萌。她发现，求知的好奇心不能一声令下就唤醒；她还常逮着自己打瞌睡。于是，尽管她很快就跻身最爱问『为什么』、最叫人头疼的学生之列，她那股打听消息的劲头却往往在问出问题的一刻就用尽了，接着便忘了听人家回答。再者，比方说，墨西哥湾流的走向，高原的成因，她说什么也鼓不起比对下面这些事更大的兴趣：内莉·布里斯托（Nelly Bristow）一开口，嘴边就冒出一个个小泡泡，咽口水的次数还得比旁人多一倍；又比如希克斯小姐一动怒，嗓音到了节骨眼上就会顶不住，扁下去没了音——就像敲罢了铜锣再敲洋铁皮。不，要劳拉把这些东西的价值倒个个儿，实在难为她。在另一个方向上她做得好些。凭着密切的留心，凭着琢磨希克斯小姐的提问和最聪明的学生的回答，她开始比较清楚地看出真学问在哪儿了。人家要她拿得出的是事实；事实才是检验学问的真正标尺；事实才是人家指望她知道的。故事，事物的图景，在这条路上帮她不了一寸。这么着，亲眼见过科西阿斯科山（Mount Kosciuszko）雪白的山顶衬在深蓝色的暮空上、连山的形状都摸得一清二楚，对她是世上顶没用的事；相反，这座山高 7308 英尺而不是 7309 英尺，这才是了不起的大事：这一条信息有价值，对你真正有用；因为它顶得上你在班里的名次。
+
+===Original===
+Thus did Laura apply herself to reach the school ideal, thus force herself to drive hard nails of fact into her vagrant thoughts. And with success. For she had, it turned out, a retentive memory, and to her joy learning by heart came easy to her﻿—as easy as to the most brilliant scholars in the form. From now on she gave this talent full play, memorising even pages of the history book in her zeal; and before many weeks had passed, in all lessons except those in arithmetic﻿—you could not, alas! get sums by rote﻿—she was separated from Inez and Bertha by the width of the class.
+
+But neither her taste of friendship and its comforts, nor the abrupt change for the better in her class-fortunes, could counterbalance Laura’s luckless knack of putting her foot in it. This she continued to do, in season and out of season. And not with the authorities alone.
+
+===Chinese===
+劳拉就这样发奋向学校的理想看齐，就这样强逼自己把事实的硬钉子一记记钉进她那些到处游荡的念头里。而且见了成效。原来她生了个好记性，叫她欢喜的是，背书于她是件容易事——同班里最出色的尖子生一样容易。从此她让这份才能尽情施展，一股热忱连历史课本都整页整页地背；不出几个星期，除了算术课——唉，算术题可没法照本死背！——在所有的课上，她同伊内兹和伯莎之间，已经隔开了整整一个班的宽度。
+
+然而，无论是友谊的滋味和它的种种安慰，还是她班里时运的骤然好转，都抵不过劳拉那倒霉的、动辄说错做错的本事。这本事她依旧施展着，不分时节场合。而且得罪的还不光是上头那些人。
+
+===Original===
+There was, for instance, that unfortunate evening when she was one of the batch of girls invited to Mrs. Strachey’s drawing-room. Laura, ignorant of what it meant to be blasé, had received her note of invitation with a thrill, had even enjoyed writing, in her best hand, the prescribed formula of acceptance. But she was alone in this; by the majority of her companions these weekly parties were frankly hated, the chief reason being that every guest was expected to take a piece of music with her. Even the totally unfit had to show what they could do. And the fact that cream-tarts were served for supper was not held to square accounts.
+
+“It’s all very well for you,” grumbled Laura’s roommate, Lilith Gordon, as she lathered her thick white arms and neck before dressing. “You’re a new girl; you probably won’t be asked.”
+
+===Chinese===
+譬如说，就有那么一个倒霉的晚上，她名列应邀去斯特雷奇太太客厅作客的那一批姑娘之中。劳拉不懂得什么叫见惯不惊，接到请帖时心里一阵激动，甚至津津有味地用她最工整的字，把那规定格式的应邀回帖写了一遍。可是在这一点上只有她一个人如此；大多数同伴都直言不讳地恨透了这些每周一次的聚会，主要的缘故是每位客人都得自带一支曲子。哪怕完全拿不出手的，也得亮亮相。至于晚点供应奶油小馅饼这一节，并不被认为足以两讫。
+
+「你倒说得轻巧，」劳拉的同屋莉莉丝·戈登咕咕哝哝地抱怨，一面在穿衣前给自己粗白的手臂和脖子打肥皂沫。「你是新来的；多半不会叫到你头上。」
+
+===Original===
+Laura did not give the matter a second thought: hastily selecting a volume of music, she followed the rest of the white dresses into the passage. The senior girl tapped at the drawing-room door. It was opened by no other than the Principal himself.
+
+In the girls’ eyes, Mr. Strachey stood over six feet in his stocking-soles. He had also a most arrogant way of looking down his nose, and of tugging, intolerantly, at his long, drooping moustache. There was little need for him to assume the frigid contemptuousness of Mrs. Gurley’s manner: his mere presence, the very unseeingness of his gaze, inspired awe. Tales ran of his wrath, were it roused; but few had experienced it. He quelled the high spirits of these young colonials by his dignified air of detachment.
+
+===Chinese===
+劳拉没把这事再放在心上：匆匆挑了一册琴谱，便跟着其余那些白裙子进了过道。那位高年级姑娘敲了敲客厅的门。开门的不是别人，正是校长本人。
+
+在姑娘们的眼里，斯特雷奇先生就是只穿袜子量身高，也超过六英尺。他还有一副顶傲慢的做派：顺着鼻梁往下看人，还极不耐烦地捋他两撇耷拉的长髭。他几乎用不着摆出格利太太那种冷冰冰的轻蔑架子：单凭他这个人往那儿一站，单凭他目光里那种视若无睹的神气，就叫人心生敬畏。关于他的雷霆之怒，传闻倒有的是，只要它被惹起来；但领教过的寥寥无几。他凭那副威严超然的风度，镇住了这些殖民地少年兴冲冲的野性。
+
+===Original===
+Now, however, he stood there affable and smiling, endeavouring to put a handful of awkward girls at their ease. But neither his nor Mrs. Strachey’s efforts availed. It was impossible for the pupils to throw off, at will, the crippling fear that governed their relations with the Principal. To them, his amiability resembled the antics of an uncertain-tempered elephant, with which you could never feel safe. Besides on this occasion it was a young batch, and of particularly mixed stations. And so a dozen girls, from twelve to fifteen years old, sat on the extreme edges of their chairs, and replied to what was said to them, with dry throats.
+
+Though the youngest of the party, Laura was the least embarrassed: she had never known a nursery, but had mixed with her elders since her babyhood. And she was not of a shy disposition; indeed, she still had to be reminded daily that shyness was expected of her. So she sat and looked about her. It was an interesting room in which she found herself. Low bookshelves, three shelves high, ran round the walls, and on the top shelf were many outlandish objects. What an evening it would have been had Mr. Strachey invited them to examine these ornaments, or to handle the books, instead of having to pick up a title here and there by chance. From the shelves, her eyes strayed to the pictures on the walls; one, in particular struck her fancy. It hung over the mantelpiece, and was a man’s head seen in profile, with a long hooked nose, and wearing a kind of peaked cap. But that was not all: behind this head were other profiles of the same face, and seeming to come out of clouds. Laura stared hard, but could make nothing of it. And meanwhile her companions were rising with sickly smiles, to seat themselves, red as turkey-cocks’ combs, on the piano stool, where with cold, stiff fingers they stumbled through the movement of a sonata or sonatina.
+
+===Chinese===
+然而此刻，他却站在那里和蔼可亲、面带笑容，努力让一小群局促不安的姑娘放松下来。但无论他的还是斯特雷奇太太的努力，都不见效。学生们没法说甩就甩掉那股辖制着他们与校长关系的、叫人手脚发软的畏惧。在他们看来，他的和蔼好比一头脾气阴晴不定的大象耍把戏，跟它在一起你永远踏实不了。何况这一回又是一批年纪小的，出身又格外参差。于是一打十二岁到十五岁的姑娘，个个坐在椅子最靠外沿的地方，喉咙发干地应答着人家向她们说的话。
+
+虽是这一伙里年纪最小的，劳拉却是局促得最轻的：她从来不知道育儿室是什么，打襁褓时候起就混在大人堆里。她也不是腼腆的性子；说真的，人家还得天天提醒她，姑娘家原是该害臊的。于是她坐着，四下打量。她置身其中的这间屋子真有意思。齐墙一圈矮书柜，三层高，最上一层摆着许多域外来的稀奇物件。倘若斯特雷奇先生请她们赏玩这些摆设，或者让她们把书拿到手里，而不是只好东一处西一处碰巧认个书名，那会是多么美妙的一个晚上啊。她的目光从书架上溜到墙上的画；有一幅尤其中她的意。它挂在壁炉台上方，是一幅男人的侧脸头像，长着一只钩鼻，头上戴着一顶尖帽。可还不止于此：这颗头颅后面还有同一张脸的别的侧影，仿佛正从云雾里浮现出来。劳拉使劲盯着看，却怎么也看它不懂。与此同时，她的同伴们正挂着惨兮兮的笑脸站起来，红得像火鸡冠子似的坐上琴凳，用冰冷僵硬的手指，磕磕绊绊地弹一首奏鸣曲或小奏鸣曲的乐章。
+
+===Original===
+It was Lilith Gordon who broke the chain by offering to sing. The diversion was welcomed by Mrs. Strachey, and Lilith went to the piano. But her nervousness was such that she broke down halfway in the little prelude to the ballad.
+
+Mrs. Strachey came to the rescue. “It’s so difficult, is it not, to accompany oneself?” she said kindly. “Perhaps one of the others would play for you?”
+
+No one moved.
+
+“Do any of you know the song?”
+
+Two or three ungraciously admitted the knowledge, but none volunteered.
+
+===Chinese===
+是莉莉丝·戈登自告奋勇唱歌，才打破了这串连环套。这一调剂颇受斯特雷奇太太欢迎，莉莉丝便走向钢琴。可她紧张得厉害，那支叙事歌的小小前奏弹到一半就断了。
+
+斯特雷奇太太出来解围。「自己给自己伴奏，实在是难，可不是么？」她和蔼地说。「也许请哪一位别的姑娘替你弹？」
+
+没有人动。
+
+「你们有谁知道这支歌？」
+
+两三个人勉勉强强认了知道，可没有一个肯自告奋勇。
+
+===Original===
+It was here Laura chimed in. “I could play it,” she said; and coloured at the sound of her own voice.
+
+Mrs. Strachey looked doubtfully at the thin little girl. “Do you know it, dear? You’re too young for singing, I think.”
+
+“No, I don’t know it. But I could play it from sight. It’s quite easy.”
+
+Everyone looked disbelieving, especially the unhappy singer.
+
+===Chinese===
+就在这当口劳拉插了话。「我能弹，」她说；一听自己的嗓音，脸就红了。
+
+斯特雷奇太太将信将疑地打量这个瘦小的小姑娘。「你会这支曲子吗，亲爱的？要唱歌，我看你年纪还太小。」
+
+「不，我不会这支。可我能看谱就弹。它容易得很。」
+
+人人一脸的不信，尤其是不幸的那位唱歌人。
+
+===Original===
+“I’ve played much harder things than that,” continued Laura.
+
+“Well, perhaps you might try,” said Mrs. Strachey, with the ingrained distrust of the unmusical.
+
+Laura rose and went to the piano, where she conducted the song to a successful ending.
+
+Mrs. Strachey looked relieved. “Very nice indeed.” And to Laura: “Did you say you didn’t know it, dear?”
+
+“No, I never saw it before.”
+
+===Chinese===
+「比这难得多我都弹过，」劳拉接着说。
+
+「那么，不妨试一试吧，」斯特雷奇太太说，带着不懂音乐的人那种根深蒂固的不信任。
+
+劳拉起身走到钢琴前，把这支歌顺顺当当地伴奏到了收尾。
+
+斯特雷奇太太露出如释重负的神色。「真是非常好。」又对劳拉说：「你刚才是说，你不认识这支曲子，亲爱的？」
+
+「是，我从前压根没见过。」
+
+===Original===
+Again the lady looked doubtful. “Well, perhaps you would play us something yourself now?”
+
+Laura had no objection; she had played to people before her fingers were long enough to cover the octave. She took the volume of Thalberg she had brought with her, selected “Home, Sweet Home,” and pranced in.
+
+===Chinese===
+这位太太又露出将信将疑的神色。「那么，现在你愿不愿意自己给我们弹点什么？」
+
+劳拉没有异议；早在她的手指还够不满一个八度的时候，她就弹给人听过了。她拿起随身带来的那册塔尔贝格（Thalberg），挑了《家，甜蜜的家》（Home, Sweet Home），撒着欢儿开了场。
+
+===Original===
+Her audience kept utter silence; but, had she been a little sharper, she would have grasped that it was the silence of amazement. After the prim sonatinas that had gone before, Thalberg’s florid ornaments had a shameless sound. Her performance, moreover, was a startling one; the forte pedal was held down throughout; the big chords were crashed and banged with all the strength a pair of twelve-year-old arms could put into them; and wrong notes were freely scattered. Still, rhythm and melody were well marked, and there was no mistaking the agility of the small fingers.
+
+===Chinese===
+她的听众始终一声不吭；不过，她要是稍微尖一点，就会悟出这是惊愕的沉默。在先前那些规行矩步的小奏鸣曲之后，塔尔贝格华丽的装饰音听上去简直不知羞耻。何况她这场演奏实在惊人：强音踏板从头到尾踩死不放；大和弦叫一对十二岁的胳膊能拿出的全部力气砸得轰轰作响；错音也撒得漫天都是。不过，节奏和旋律都摆得清清楚楚，那双小手指的灵巧更是错认不了。
+
+===Original===
+Dead silence, too, greeted the conclusion of the piece. Several girls were very red, from trying not to laugh. The Principal tugged at his moustache, in abstracted fashion.
+
+Laura had reached her seat again before Mrs. Strachey said undecidedly: “Thank you, dear. Did you﻿ ﻿… hm﻿ ﻿… learn that piece here?”
+
+Laura saw nothing wrong. “Oh, no, at home,” she answered. “I wouldn’t care to play the things I learn here, to people. They’re so dull.”
+
+A girl emitted a faint squeak. But a half turn of Mrs. Strachey’s head subdued her. “Oh, I hope you will soon get to like classical music also,” said the lady gravely, and in all good faith. “We prefer it, you know, to any other.”
+
+“Do you mean things like the *Air in G with Variations*? I’m afraid I never shall. There’s no tune in them.”
+
+===Chinese===
+曲子收尾时迎接她的同样是一片死寂。好几个姑娘憋笑憋得满脸通红。校长心不在焉地捋着他的髭。
+
+劳拉已经回到自己座位上，斯特雷奇太太才迟疑不决地开口：「谢谢你，亲爱的。你……嗯……这支曲子是在这儿学的吗？」
+
+劳拉没觉出半点不妥。「哦，不，在家里学的，」她答道。「在这儿学的东西，我可不愿意弹给人听。它们太乏味了。」
+
+一个姑娘发出一声细细的尖叫。但斯特雷奇太太头一偏，就把她镇住了。「哦，我希望你不久也会喜欢上古典音乐，」这位太太郑重其事地说，而且全是好意。「要知道，比起别的音乐，我们最爱它。」
+
+「您是说像《G 大调咏叹调与变奏》（Air in G with Variations）那一类东西吗？恐怕我永远不会喜欢。那里头没有曲调。」
+
+===Original===
+Music was as fatal to Laura’s equilibrium as wine would have been. Finding herself next Mr. Strachey, she now turned to him and said, with what she believed to be ease of manner: “Mr. Strachey, will you please tell me what that picture is hanging over the mantelpiece? I’ve been looking at it ever since I came in, but I can’t make it out. Are those ghosts, those things behind the man, or what?”
+
+It took Mr. Strachey a minute to recover from his astonishment. He stroked hard, and the look he bent on Laura was not encouraging.
+
+“It seems to be all the same face,” continued the child, her eyes on the picture.
+
+“That,” said Mr. Strachey, with extreme deliberation: “that is the portrait, by a great painter, of a great poet﻿—Dante Alighieri.”
+
+“Oh, Dante, is it?” said Laura showily﻿—she had once heard the name. “Oh, yes, of course, I know now. He wrote a book, didn’t he, called *Faust*? I saw it over there by the door. What lovely books!”
+
+===Chinese===
+音乐之于劳拉的镇定，正如酒之于别人一样致命。她发现自己挨着斯特雷奇先生坐，便转身朝着他，用她自以为从容的态度说：「斯特雷奇先生，能不能请您告诉我，挂在壁炉台上头的那幅画是什么？我打进门起就一直看它，可怎么看也看不明白。那人后头的那些东西是鬼魂呢，还是别的什么？」
+
+斯特雷奇先生过了一分钟才从惊愕里回过神来。他狠狠捋着髭，朝劳拉俯下来的那副眼色可不大鼓舞人。
+
+「那好像全是同一张脸，」孩子接着说，眼睛还盯在那幅画上。
+
+「那幅画，」斯特雷奇先生一字一顿地说：「那是一位大画家笔下一位大诗人的肖像——但丁·阿利吉耶里（Dante Alighieri）。」
+
+「哦，但丁，是吗？」劳拉神气活现地说——这名字她有一回听说过。「哦，是的，当然，我这下知道了。他写过一本书，是不是，叫《浮士德》（Faust）来着？我在那边门旁看见过。多好的书啊！」
+
+===Original===
+But here Mr. Strachey abruptly changed his seat, and Laura’s thirst for information was left unquenched.
+
+The evening passed, and she was in blessed ignorance of anything being amiss, till the next morning after breakfast she was bidden to Mrs. Gurley.
+
+===Chinese===
+可说到这里，斯特雷奇先生突然换了个座位，劳拉那股求知的渴便悬着没解。
+
+晚上过去了，她还蒙在福气里，什么都不觉得不对，直到第二天早饭后，才被传到格利太太那里去。
+
+===Original===
+A quarter of an hour later, on her emerging from that lady’s private sitting-room, her eyes were mere swollen slits in her face. Instead, however, of sponging them in cold water and bravely joining her friends, Laura was still foolish enough to hide and have her cry out. So that when the bell rang, she was obliged to go in to public prayers looking a prodigious fright, and thereby advertising to the curious what had taken place.
+
+===Chinese===
+一刻钟后，她从那位太太的私人起居室里出来，两眼已经肿成脸上两道细缝。然而劳拉没有拿凉水敷敷眼睛、硬着头皮回到朋友中间去，反倒还傻乎乎地躲起来，痛痛快快哭了一场。于是钟声敲响时，她只得顶着一副吓死人的哭相去参加公众祈祷，等于向爱打听的人广而告之出了什么事。
+
+===Original===
+Mrs. Gurley had crushed and humiliated her. Laura learnt that she had been guilty of a gross impertinence, in profaning the ears of the Principal and Mrs. Strachey with Thalberg’s music, and that all the pieces she had brought with her from home would now be taken from her. Secondly, Mr. Strachey had been so unpleasantly impressed by the boldness of her behaviour, that she would not be invited to the drawing-room again for some time to come.
+
+The matter of the music touched Laura little: if they preferred their dull old exercises to what she had offered them, so much the worse for them. But the reproach cast on her manners stung her even more deeply than it had done when she was still the raw little newcomer: for she had been pluming herself of late that she was now “quite the thing.”
+
+===Chinese===
+格利太太把她碾压了一通，羞辱了一通。劳拉这才知道，自己犯下了大大的放肆无礼——竟拿塔尔贝格的音乐亵渎了校长和斯特雷奇太太的耳朵——还知道她从家里带来的所有曲子，如今都要从她手里收走。其次，她的行止那样放胆，给斯特雷奇先生留下的印象坏透了，以致今后一段日子里，不会再请她到客厅作客了。
+
+音乐那一节，劳拉并不怎么放在心上：要是他们宁可守着那些乏味的老练习曲，也不要她奉献的东西，那就更糟的归他们。可是加在她举止上的这番责备，比她还是个没见过世面的新来的小姑娘那时，刺得还深：因为近来她一直自鸣得意，觉得自己如今已经『像模像样』了。
+
+===Original===
+And yet, painful as was this fresh overthrow of her pride, it was neither the worst nor the most lasting result of the incident. That concerned her schoolfellows. By the following morning the tale of her doings was known to everyone. It was circulated in the first place, no doubt, by Lilith Gordon, who bore her a grudge for her offer to accompany the song: had Laura not put herself forward in this objectionable way, Lilith might have escaped singing altogether. Lilith also resented her having shown that she could do it﻿—and this feeling was generally shared. It evidenced a want of good-fellowship, and made you very glad the little prig had afterwards come to grief: if you had abilities that others had not you concealed them, instead of parading them under people’s noses.
+
+===Chinese===
+然而，尽管自尊心这回再度翻车痛得厉害，它却既不是这件事最坏、也不是最持久的后果。那后果落在她的同学们身上。到第二天早晨，她的所作所为已经是人尽皆知。率先散播这故事的，不用说是莉莉丝·戈登，她为劳拉主动提出伴奏那件事记恨着她：倘若劳拉不以这种讨厌的方式强出头，莉莉丝本可以整个儿逃过唱歌这一关。莉莉丝还恨她露了这一手，证明她弹得下来——这种情绪是大家共有的。它暴露出缺少同窗情谊，也叫你暗自庆幸这小自命不凡的家伙后来栽了跟头：假如你有别人没有的本事，你该藏着掖着，而不是拿到人家鼻子底下去炫耀。
+
+===Original===
+In short, Laura had committed a twofold breach of school etiquette. No one of course vouchsafed to explain this to her; these things one did not put into words, things you were expected to know without telling. Hence, she never more than half understood what she had done. She only saw disapproval painted on faces that had hitherto been neutral, and from one or two quarters got what was unmistakably the cold shoulder. Her little beginnings at popularity had somehow received a setback, and through her own foolish behaviour.
+
+===Chinese===
+一言以蔽之，劳拉触犯了校中礼数的两条戒律。当然，谁也不肯屈尊向她解释这个；这类事情是不便形诸言语的，是人家指望你不教自明的。因此，她始终至多只明白一半自己干下了什么。她只看见非难涂上了几张此前一直中立的脸，还从一两个角落领受了明白无误的冷待。她那点刚刚起步的人缘，不知怎么就受了个挫折——而且是通过她自己愚蠢的行径。
 
 ## X / 十
 
@@ -3474,304 +3474,6 @@ Miss Chapman exclaimed in horror at her stiffly outstretched arm.
 查普曼小姐看见她那条直挺挺伸出去的胳膊，惊恐地叫出了声。
 
 「你怎么『能』这么俗气，劳拉！用那么长的一根线做针线！」
-
-## XIX / 十九
-
-===Original===
-Thus Laura went to Coventry. Not that the social banishment she now suffered was known by that name. To the majority of the girls Coventry was just a word in the geography book, a place where ribbons were said to be made, and where for a better-read few, someone had hung with grooms and porters on a bridge; this detail, odd to say, making a deeper impression on their young minds than the story of Lady Godiva, which was looked upon merely as a naughty anecdote.
-
-But, by whatever name it was known, Laura’s ostracism was complete. She had been sampled, tested, put on one side. And not the softest-hearted could find an excuse for her behaviour.
-
-It was but another instance of how misfortune dogs him who is down, that Chinky should choose this very moment to bring further shame upon her.
-
-===Chinese===
-就这样，劳拉被「送去了考文垂」（send one to Coventry，英语俚语，指众人齐心与某人绝交）。倒不是说，她如今遭受的这种社交流放，在众人嘴里当真叫这个名字。在大多数姑娘眼里，考文垂不过是地理课本上的一个词，一个据说出产缎带的地方；至于读书多些的少数人，还知道曾有一个人跟马夫们、脚夫们一起吊死在那里的一座桥上——说来奇怪，这个细节在她们幼小的心田里烙下的印子，竟比戈黛娃夫人（Lady Godiva）的故事还深；那个故事，不过被她们当成一段有伤风化的香艳轶闻。
-
-然而，不论它叫什么名字，劳拉遭的放逐是彻头彻尾的。她被掂量过了，检验过了，撇到一边去了。连心肠最软的人，也找不出半点借口来为她的行为开脱。
-
-中国眼偏偏挑中这个当口，再来给劳拉添一重羞辱——这不过是「灾祸专撵跌倒的人」的又一例证。
-
-===Original===
-On one of the miserable days that were now the rule, when Laura would have liked best to be a rabbit, hid deep in its burrow; as she was going upstairs one afternoon, she met Jacob, the man-of-all-work, coming down. He had a trunk on his shoulder. Throughout the day she had been aware of a subdued excitement among the boarders; they had stood about in groups, talking in low voices﻿—talking about her, she believed, from the glances that were thrown over shoulders at her as she passed. She made herself as small as she could; but when teatime came, and then supper, and Chinky had not appeared at either meal, curiosity got the better of her, and she tried to pump one of the younger girls.
-
-Maria came up while she was speaking, and the child ran away; for the little ones aped their elders in making Laura taboo.
-
-“What, liar? You want to stuff us you don’t know why she’s gone?” said Maria. “No, thank you, it’s not good enough. You can’t bamboozle us this time.”
-
-“Sapphira up to her tricks again, is she?” threw in the inseparable Kate, who had caught the last words. “No, by dad, we don’t tell liars what they know already. So put that in your pipe and smoke it!”
-
-===Chinese===
-在如今已成了家常便饭的某一天愁苦日子里——这样的日子，劳拉最乐意变作一只兔子，深深缩进洞里——有天下午她上楼，迎面撞见校里那个什么活计都揽的男仆雅各（Jacob）下楼来，肩上扛着一只箱子。一整天，她都觉察到寄宿生中间压着一股按捺住的兴奋；她们一群群站着，交头接耳——她相信说的就是自己，因为她每回走过，都有目光越过肩膀朝她甩过来。她把自己缩得不能再小；可是茶点过了，晚饭也过了，中国眼两顿都没露面，好奇心到底压倒了她，她试着从一个年纪小的女生嘴里套话。
-
-她正说着，玛丽亚走上前来，那小姑娘撒腿跑了；因为小家伙们也有样学样，把劳拉划成碰不得的禁忌。
-
-「什么呀，撒谎精？你想糊弄我们，说你不知道她为什么走了？」玛丽亚道。「不，多谢了，这套不够瞧的。这回你可哄骗不动我们了。」
-
-「撒非喇又在耍她的花招了，是吧？」寸步不离的凯特插进一句，她刚好听见最后那几个字。「不，好家伙，说谎的人自己心里早就有数的事，我们才犯不着奉告。这话你自己搁嘴里嚼摸去吧！」
-
-===Original===
-Only bit by bit did Laura dig out their meaning: then, the horrible truth lay bare. Chinky had been dismissed﻿—privately because she was a boarder﻿—from the school. Her crime was: she had taken half-a-sovereign from the purse of one of her roommates. When taxed with the theft, she wept that she had not taken it for herself, but to buy a ring for Laura Rambotham; and, with this admission on her lips, she passed out of their lives, leaving Laura, her confederate, behind. Yes, confederate; for, in the minds of most, liar and thief were synonymous.
-
-Laura had not cared two straws for Chinky; she found what the latter had done, “mean and disgusting,” and said so, stormily; but of course was not believed. Usually too proud to defend herself, she here returned to the charge again and again; for the hint of connivance had touched her on the raw. But she strove in vain to prove her innocence: she could not get her enemies to grasp the abysmal difference between merely making up a story about people, and laying hands on others’ property; if she could do the one, she was capable of the other; and her companions remained convinced that, if she had not actually had her fingers in someone’s purse, she had, by a love of jewellery, incited Chinky to the theft. And so, after a time, Laura gave up the attempt and suffered in silence; and it *was* suffering; for her schoolfellows were cruel with that intolerance, that unimaginative dullness, which makes a woman’s cruelty so hard to bear. Laura had to accustom herself to hear every word she said doubted; to hear someone called to, before her face, to attest her statements; to see her roommates lock up their purses under her very nose.
-
-===Chinese===
-劳拉是一点一点才把她们的意思抠出来的：随后，可怕的真相当场摊露在光天化日之下。中国眼被学校打发走了——因为她是寄宿生，所以是私下了结的。她的罪名是：从同屋一个女生的钱袋里拿了半镑金币。被追问到偷窃时，她哭着说，拿钱不是为自己，是要给劳拉·拉姆博瑟姆买一枚戒指；她嘴上带着这句招供，从她们的生活里退场了，却把她的同谋劳拉留在了身后。是的，同谋；因为在大多数人心里，「撒谎的」跟「偷东西的」本是同义语。
-
-劳拉对中国眼本就没上过一点心；她觉得后者干的事『卑鄙又恶心』，也怒气冲冲地这么说来着；可当然没有人信。她平日太骄傲，不屑于替自己辩护，这回却一而再、再而三地冲锋上阵；因为那句串通的暗示，正戳在她的痛处上。可她百般挣扎，也没法证明自己的清白：她没法叫她的对头们领会那道深不见底的鸿沟——编派人家的故事，跟把手伸到人家的财物上，中间隔着这一道；她既然做得出前一样，就做得出后一样；她的同伴们始终认定：就算她当真没把手指头伸进过谁的钱袋，也准是她贪爱首饰，才撺掇中国眼下的手。于是过了一阵，劳拉放弃了这番努力，默默忍着；这确实是受罪：因为她的同学们那种残忍，带着那种不容异己、那种缺乏想象的死硬，正是这些，让女人的残忍格外难捱。劳拉只得习惯于听自己说出的每一个字都被人怀疑；习惯于当着她的面唤过一个人来，给她的说法作证；习惯于看着同屋的女生们就在她眼皮底下，把各自的钱包一一上锁。
-
-===Original===
-However, only three weeks had still to run till the Christmas holidays. She drew twenty-one strokes on a sheet of paper, which she pinned to the wall above her bed; and each morning she ran her pencil through a fresh line. She was quite resolved to beg Mother not to send her back to school: if she said she was not getting proper food, that would be enough to put Mother up in arms.
-
-The boxes were being fetched from the lumber-rooms and distributed among their owners, when a letter arrived from Mother saying that the two little boys had sandy blight, and that Laura would not be able to come home under two or three weeks, for fear of infection. These weeks she was to spend, in company with Pin, at a watering-place down the Bay, where one of her aunts had a cottage.
-
-The news was welcome to Laura: she had shrunk from the thought of Mother’s searching eye. And at the cottage there would be none of her grown-up relatives to face; only an old housekeeper, who was looking after a party of boys.
-
-===Chinese===
-好在离圣诞节假期还剩下三个星期。她在一张纸上画了二十一道杠，把纸钉在床上方的墙上；每天早晨，用铅笔划掉新的一道。她已经铁了心，要恳求妈妈别再送她回学校：只要说自己在学校吃不上像样的饭食，就足够叫妈妈拍案而起了。
-
-箱子正从堆破烂的储藏室里搬出来，一件件发还各自主人，这时妈妈的信到了，说两个小弟弟患了沙眼，怕传染，劳拉两三个星期内回不了家。这几个星期，她要同萍做伴，在海湾下游一处海滨浴场镇上过——她的一位姨妈在那里有一座小屋。
-
-这消息正合劳拉的心意：她一直怕妈妈那双洞察一切的眼睛。而且小屋那边没有一个成年的亲戚要应付；只有一位看管一群男孩的老管家婆。
-
-===Original===
-Hence, when speech day was over, instead of setting out on an upcountry railway journey, Laura, under the escort of Miss Snodgrass, went on board one of the steamers that ploughed the Bay.
-
-“I should say sea-air’ll do you good﻿—brighten you up a bit,” said the governess affably as they drove: she was in great good-humour at the prospect of losing sight for a time of the fifty-five. “You seem to be always in the dumps nowadays.”
-
-Laura dutifully waved her handkerchief from the deck of the *Silver Star*; and the paddles began to churn. As Miss Snodgrass’s back retreated down the pier, and the breach between ship and land widened, she settled herself on her seat with a feeling of immense relief. At last﻿—at last she was off. The morning had been a sore trial to her: in all the noisy and effusive leave-taking, she was odd man out; no one had been sorry to part from her; no one had extracted a promise that she would write. Her sole valediction had been a minatory shaft from Maria: if she valued her skin, to learn to stop telling crams before she showed up there again. Now, she was free of them; she would not be humiliated afresh, would not need to stand eye to eye with anyone who knew of her disgrace, for weeks to come; perhaps never again, if Mother agreed. Her heart grew momentarily lighter. And the farther they left Melbourne behind them, the higher her spirits rose.
-
-===Chinese===
-于是，结业典礼一过，劳拉没有动身去坐回内地的火车，而是在斯诺德格拉斯小姐的护送下，登上了一艘犁开海湾水面的轮船。
-
-「我看海边的空气对你有好处——能叫你精神精神。」驱车赶路的当儿，女教师和和气气地说：一想到有那么一阵子看不见那五十五个人，她的心情好得很。「你这些日子，好像老是蔫头蔫脑的。」
-
-劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把他们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
-
-===Original===
-But then, too, was it possible, on this radiant December day, long to remain in what Miss Snodgrass had called “the dumps”?﻿—The sea was a blue-green mirror, on the surface of which they swam. The sky was a stretched sheet of blue, in which the sun hung a very ball of fire. But the steamer cooled the air as it moved; and none of the white-clad people who, under the stretched white awnings, thronged the deck, felt oppressed by the great heat. In the middle of the deck, a brass band played popular tunes.
-
-At a pretty watering-place where they stopped, Laura rose and crossed to the opposite railing. A number of passengers went ashore, pushing and laughing, but almost as many more came on board, all dressed in white, and with eager, animated faces. Then the boat stood to sea again and sailed past high, grass-grown cliffs, from which a few old cannons, pointing their noses at you, watched over the safety of the Bay﻿—in the event, say, of the Japanese or the Russians entering the Heads past the pretty township, and the beflagged bathing-enclosures on the beach below. They neared the tall, granite lighthouse at the point, with the flagstaff at its side where incoming steamers were signalled; and as soon as they had rounded this corner they were in view of the Heads themselves. From the distant cliffs there ran out, on either side, brown reefs, which made the inrushing water dance and foam, and the entrance to the Bay narrow and dangerous: on one side, there projected the portion of a wreck which had lain there as long as Laura had been in the world. Then, having made a sharp turn to the left, the boat crossed to the opposite coast, and steamed past barrack-like buildings lying asleep in the fierce sunshine of the afternoon; and, in due course, it stopped at Laura’s destination.
-
-===Chinese===
-不过话说回来，在这十二月晴媚的一天里，难道还可能长久陷在斯诺德格拉斯小姐所谓的『蔫头蔫脑』里吗？——大海是一面蓝绿色的镜子，船就在镜面上游。天空是一匹绷开的蓝布，太阳悬在正中，活脱脱一团火球。但轮船一路行驶，把空气搅凉了；绷开的白凉篷底下，把甲板挤得满满当当的一身白衣的人们，谁也不觉得酷热难当。甲板正中，一支铜管乐队吹奏着流行曲子。
-
-船在一个秀丽的海滨镇停靠，劳拉起身走到对面的栏杆边。一批乘客推推搡搡、笑哈哈地上了岸，可几乎又有同样多的人上了船，个个遍体白衣，一张张热切生动的脸。随后船重新站到海上，驶过高高的长满荒草的峭壁；壁上几尊老掉牙的大炮支起炮口对准你，守卫着海湾的安全——比如说，防备日本人或是俄国人打进海口，闯过那座漂亮小镇和镇下海滩上插满彩旗的浴场围栏。船渐渐挨近海岬上高高的花岗岩灯塔，塔边立着旗杆，进港的轮船在那儿打信号；一绕过这个拐角，海口本身便进入眼帘。从远处的峭壁两侧伸出褐色的礁石，叫涌进来的海水跳舞、翻沫，也叫海湾的入口又窄又险：一侧斜探出一截沉船的残骸，劳拉来到世上多少年，它就在那儿躺了多少年。随后，船猛地向左一拐，横渡到对岸，驶过一座座兵营似的大房子——它们在午后灼烈的阳光里酣睡着；不多时，船停在劳拉的目的地。
-
-===Original===
-Old Anne was waiting on the jetty, having hitched the horse to a post: she had driven in, in the “shandrydan,” to meet Laura. For the cottage was not on the front beach, with the hotels and boardinghouses, the fenced-in baths and great gentle slope of yellow sand: it stood in the bush, on the back beach, which gave to the open sea.
-
-Laura took her seat beside the old woman in her linen sunbonnet, the body of the vehicle being packed full of groceries and other stores; and the drive began. Directly they were clear of the township the road as good as ceased, became a mere sandy track, running through a scrub of ti-trees. And what sand! White, dry, sliding sand, through which the horse shuffled and floundered, in which the wheels sank and stuck. Had one of the many hillocks to be taken, the two on the box-seat instinctively threw their weight forward; old Anne, who had a stripped wattle-bough for a whip, urged and cajoled; and more than once she handed Laura the reins and got down, to give the horse a pull. They had always to be ducking their heads, too, to let the low ti-tree branches sweep over their backs.
-
-About a couple of miles out, the old woman alighted and slipped a rail; and having passed the only other house within cooee, they drove through a paddock, but at a walking-pace, because of the thousands of rabbit-burrows that perforated the ground. Another slip-rail lowered, they drew up at the foot of a steepish hill, beside a sandy little vegetable garden, a shed and a pump. The house was perched on the top of the hill, and directly they sighted it they also saw Pin flying down, her sunbonnet on her neck.
-
-===Chinese===
-老安妮（Anne）在栈桥上等着，马拴在一根桩子上：她是驾着那辆哐啷作响的旧马车（shandrydan）赶来接劳拉的。因为小屋不在前滩，那边有旅馆、有寄宿公寓，有圈起来的浴场和平缓舒展的一大片黄沙坡：它坐落在丛林里，在朝着外海的后滩上。
-
-劳拉在戴亚麻遮阳软帽的老妇人身边落了座，车厢里塞满了杂货和别的补给；行程开始了。一驶出镇子，路便差不多等于没有了，只剩一条沙道，穿行在茶树（ti-tree）丛中。好一片沙！又白、又干、又流滑的沙，马在里头跌跌撞撞、深拔浅拽，车轮陷进去，动弹不得。逢上要翻那些数不清的沙丘，坐在车夫座上的两个人便本能地把重心朝前一压；老安妮拿一根剥光了叶子的金合欢枝当鞭子，又催又哄；还不止一回把缰绳递给劳拉，自己下车去，替马拽一把。她们还得一路不住地缩头，好叫低垂的茶树枝从脊背上扫过去。
-
-出镇约莫两英里，老妇人下车抽开了一根活动栏木；路过了左近唯一一户「库伊」（cooee，林中呼人的长啸）喊得应的人家，她们驱车穿过一片围场，却只能一步一步蹭——因为地面被成千上万的兔子洞钻得千疮百孔。又放下另一根活动栏木，她们在一座略陡的山脚下停了车，旁边是一小方沙地菜园、一间棚屋、一台水泵。房子高踞在山顶上，她们一眼望见它，也一眼望见萍连飞带跑地冲下山来，遮阳帽甩在脖颈后头。
-
-===Original===
-“Laura, Laura! Oh, I *am* glad you’ve come. What a time you’ve been!”
-
-“Hullo, Pin. Oh, I say, let me get out first.”
-
-“And pull up your bonnet, honey. D’you want to be after gettin’ sunstruck?”
-
-===Chinese===
-「劳拉，劳拉！哎呀，你来了我真*是*高兴。你可去了这么久呀！」
-
-「哈喽，萍。嗐，我说，先让我下车呀。」
-
-「还有，把帽子系系好，宝贝儿。你想叫太阳晒中了暑哇？」
-
-===Original===
-Glad though Laura was to see her sister again, she did not manage to infuse a very hearty tone into her greeting; for her first glimpse of Pin had given her a disagreeable shock. It was astonishing, the change the past half-year had worked in the child; and as the two climbed the hill together, to the accompaniment of Pin’s bubbly talk, Laura stole look after look at her little sister, in the hope of growing used to what she saw. Pin had never been pretty, but now she was “downright hideous”﻿—as Laura phrased it to herself. Eleven years of age, she had at last begun to grow in earnest: her legs were as of old mere spindleshanks, but nearly twice as long; and her fat little body, perched above them, made one think of a shrivelled-up old man who has run all to paunch. Her face, too, had increased in shapelessness, the features being blurred in the fat mass; her blue eyes were more slit-like than before; and, to cap everything, her fine skin had absolutely no chance, so bespattered was it with freckles. And none of your pretty little sun-kisses; but large, black, irregular freckles that disfigured like moles. Laura felt quite distressed; it outraged her feelings that anyone belonging to her should be so ugly; and as Pin, in happy ignorance of her sister’s reflections, chattered on, Laura turned over in her mind what she ought to do. She would have to tell Pin about herself﻿—that was plain: she must break the news to her, in case others should do it, and more cruelly. It was one consolation to know that Pin was not sensitive about her looks; so long as you did not tease her about her legs, there was no limit to what you might say to her: the grieving was all for the onlooker. But not today: this was the first day; and there were pleasanter things to think of. And so, when they had had tea﻿—with condensed milk in it, for the cow had gone dry, and no milkman came out so far﻿—when tea was over﻿—and that was all that could be undertaken in the way of refreshment after the journey; washing your face and hands, for instance, was out of the question; every drop of water had to be carried up the hill from the pump, and old Anne purposely kept the ewers empty by day; if you *would* wash, you must wash in the sea﻿—as soon, then, as tea was over, the two sisters made for the beach.
-
-===Chinese===
-尽管再见到妹妹心里是高兴的，劳拉的招呼里却挤不出多少真心实意的热乎气；因为萍给她的第一眼，就叫她结结实实吃了一惊。半年工夫在这孩子身上造成的变化，真叫人咋舌；姐妹俩一路往山上爬，萍的话像开了锅似的咕嘟咕嘟直冒，劳拉则一遍又一遍偷眼打量小妹妹，指望看惯眼前这副模样。萍从来就算不得漂亮，可如今简直是『丑得没治了』——劳拉在心里这样措辞。她十一岁，总算开始正经长个儿了：两条腿照旧是两根细脚杆，却比先前长出了将近一倍；蹲在上头的那具胖乎乎的小身子，叫人想起一个干瘪缩皱、独独肚子滚圆的老头儿。她的脸也越发没了形状，五官在肉堆里糊成一团；蓝眼睛比先前更眯成了缝；到头来，她那身细皮嫩肉是彻底没救了——满脸满身溅满了雀斑。还不是那种秀气的小晒斑；是又大又黑、七歪八扭的雀斑，像痣一样毁人脸面。劳拉心里老大难受；自家骨肉竟出落得这样丑，她的体面仿佛都受了玷辱；萍呢，对姐姐的腹诽浑然不觉，兀自叽叽喳喳说个不住，劳拉一面在心里盘算自己该怎么办。她总得把自己的事对萍说破——这是明摆着的：她必须亲口捅破这层窗户纸，省得别人去捅，捅得更狠。可堪告慰的是，萍对自己的长相并不在意；只要你不拿她的两条腿打趣，随你怎么说都使得：难过全是替旁观的人难过的。可不能挑今天：今天是头一天；还有的是赏心乐事要想。于是，喝过茶——茶里兑的是炼乳，因为奶牛断了奶，送奶的又跑不到这么远——茶一喝完——旅途劳顿之后，能招待的也就这一顿了；比如说，洗脸洗手，想也不用想；每一滴水都得从山脚的水泵挑上山来，老安妮白天还故意叫水罐空着；你当真要洗，就只好下海去洗——茶点一完，姐妹俩便动身上海滩去了。
-
-===Original===
-The four-roomed, weatherboard cottage, to which at a later date a lean-to had been added, faced the bush: from the verandah there was a wide view of the surrounding country. Between the back of the house and the beach rose a huge sand-hill, sparsely grown with rushes and coarse grass. It took you some twenty minutes to toil over this, and boots and stockings were useless impedimenta; for the sand was once more of that loose and shifting kind in which you sank at times up to the knees, falling back one step for every two you climbed. But then, sand was the prevailing note of this free and easy life: it bestrewed verandah and floors; you carried it in your clothes; the beds were full of it; it even got into the food; and you were soon so accustomed to its presence that you missed the grit of it under foot, or the prickling on your skin, did old Anne happen to take a broom in her hand, or thoroughly remake the beds. When, however, on your way to the beach you had laboriously attained the summit of the great dune, the sight that met you almost took your breath away: as far as the eye could reach, the bluest of skies melting into the bluest of seas, which broke its foam-flecked edge against the flat, brown reefs that fringed the shore. Then, downhill﻿—with a trip and a flounder that sent the sand man-high﻿—and at last you were on what Laura and Pin thought the most wonderful beach in the world. What a variety of things was there! Whitest, purest sand, hot to the touch as a zinc roof in summer; rocky caves, and sandy caves hung with crumbly stalactites; at low tide, on the reef, lakes and ponds and rivers deep enough to make it unnecessary for you to go near the ever-angry surf at all; seaweeds that ran through the gamut of colours: brown and green, pearl-pink and coral-pink, to vivid scarlet and orange; shells, beginning with tiny grannies and cowries, and ending with the monsters in which the breakers had left their echo; the bones of cuttlefish, light as paper, and shaped like javelins. And, what was best of all, this beach belonged to them alone; they had not to share its treasures with strangers; except the inhabitants of the cottage, never a soul set foot upon it.
-
-===Chinese===
-这座四居室的木板小屋，后来又添盖了一间披屋，面朝丛林：从游廊上望出去，四下里的乡野一览无余。屋子背后同海滩之间，隆起一座巨大的沙山，稀稀落落长着芦草和粗硬的野草。翻过它得苦苦爬上二十来分钟，靴子和长袜纯属无用的累赘；因为这沙子又是那种松散流滑的性子，人时不时陷到膝盖，每爬两步就得倒退一步。不过话说回来，沙子本就是这种自由自在生活的主调：它铺满游廊和地板；你衣服里揣着它；床铺里塞满它；它甚至钻进吃食；用不了多久，你对它的存在便习以为常，倘若老安妮一时兴起抄起扫帚，或者把床铺彻底重铺一遍，你反倒要惦记脚底下少了那股咯吱劲儿、皮肤上少了那阵刺痒。然而，去海滩的路上，当你气喘吁吁爬上大沙丘的顶，迎面撞见的景致几乎叫你背过气去：目力所及，蓝到极处的天融进蓝到极处的海，海把缀满白沫的边沿，拍碎在镶着海岸的平坦褐礁上。接着下山——一个趔趄接一个趔趄，扬起一人高的沙子——你终于站到了劳拉和萍心目中全世界最奇妙的海滩上。那里的物事何其丰盛！最白最纯的沙子，摸上去跟夏天的锌皮屋顶一样烫手；石头洞，还有垂着酥脆钟乳石的沙洞；退潮时，礁石上处处是湖、塘和河，水足够深，你压根儿不必去沾那永远在动怒的拍岸浪；海藻的颜色跑遍了全音阶：棕色和绿色，珠粉和珊瑚粉，一路到鲜红和橙黄；贝壳，小起迷你小螺（grannies）和宝贝贝（cowries），大到大浪把回声留在里头的巨贝；还有乌贼骨，轻得像纸，形状像标枪。而顶顶好的是，这片海滩只属于她们两个；她们不必同外人分它的宝藏；除了小屋里住的这几口人，从来没有一个生灵踩上过它。
-
-===Original===
-The chief business of the morning was to bathe. If the girls were alone and the tide full, they threw off their clothes and ran into a sandy, shallow pool, where the water never came above their waists, and where it was safe to let the breakers dash over them. But if the tide were low, the boys bathed, too, and then Pin and Laura tied themselves up in old bathing-gowns that were too big for them, and all went in a body to the “Half-Moon Hole.” This pool, which was about twenty feet long and ten to fifteen deep, lay far out on the reef, and, at high tide, was hidden beneath surf and foam; at low water, on the other hand, it was like a glass mirror reflecting the sky, and so clear that you could see every weed that waved at the bottom. Having cast off your shoes, you applied your soles gingerly to the prickles of the rock; then plop!﻿—and in you went. Pin often needed a shove from behind, for nowhere, of course, could you get a footing; but Laura swam with the best. Some of the boys would dive to the bottom and bring up weeds and shells, but Laura and Pin kept on the surface of the water; for they had the imaginative dread common to children who know the sea well﻿—the dread of what may lurk beneath the thick, black horrors of seaweed.
-
-===Chinese===
-清早的头等大事是下海洗澡。若是姑娘们自己单独行动、又赶上满潮，她们脱光衣裳，跑进一个沙底的浅水潭，水从来漫不过腰，任凭碎浪当头砸下来也稳稳当当。可若是退了潮，男孩们也要洗，萍和劳拉便把自己五花大绑地裹进肥大不合身的旧式浴袍里，大伙儿成群结伙去「半月潭」。这潭约莫二十英尺长、十到十五英尺深，远远卧在礁石外端，涨潮时没在碎浪白沫底下；退了水，它却像一面映天的玻璃镜，清得潭底摇曳的每一根水草都数得见。脱了鞋，脚掌小心翼翼踩上礁石硌人的尖刺；扑通！——人就进去了。萍常常要在背后挨一掌，因为四下里自然没有一处立得住脚；劳拉却游得不输最棒的。有几个男孩会潜到潭底，捞上水草贝壳，劳拉和萍只肯浮在水面上；因为她们怀着熟悉大海的孩子们共有的那种想象出来的恐惧——怕那又厚又黑、阴惨惨的海藻底下，潜伏着什么东西。
-
-===Original===
-Then, after an hour or so in the water, home to dinner, hungry as swagmen, though the bill of fare never varied: it was always rabbit for dinner, crayfish for tea; for the butcher called only once a week, and meat could not be kept an hour without getting flyblown. The rabbits were skinned and in the stew-pot before they were cold; the crayfish died an instant death: one that drove the blood to Laura’s head, and made Pin run away and cry, with her fingers to her ears; for she believed the sizzling of the water, as the fish were dropped in, to be the shriek of the creatures in their death-agony.
-
-Except in bathing, the girls saw little of the boys. Both were afraid of guns, so did not go out on the expeditions which supplied the dinner-table; and old Anne would not allow them to join the crayfishing excursions. For these took place by night, off the end of the reef, with nets and torches; and it sometimes happened, if the surf were heavy, that one of the fishers was washed off the rocks, and only hauled up again with considerable difficulty.
-
-===Chinese===
-然后，在水里泡上一个来钟头，便回家吃正餐，饿得像两个背蓝包袱的流浪汉——虽说菜单从不翻新：正餐顿顿是兔子，茶点顿顿是龙虾；因为卖肉的每星期只来一趟，肉搁不了一个钟头，就要招苍蝇下蛆。兔子还没凉透就剥了皮下进了炖锅；龙虾的死则是一瞬间的事：那种死法直冲得劳拉热血上头，萍则捂着耳朵跑开去哭；因为她认定，龙虾倒进锅里时水花那阵嘶响，便是这些小东西临死挣扎的惨叫。
-
-除了洗澡，姑娘们跟男孩们少见面。她们俩都怕枪，所以不去参加那些为饭桌张罗吃食的出猎；老安妮也不许她们跟着去捕龙虾。因为那都是夜里干的营生，在礁石外端，张着网、打着火把；碰上浪头大的时候，有时会有哪个打鱼的一下子被卷下礁石，要好费一番周折才重新拽上来。
-
-===Original===
-Laura took her last peep at the outside world, every evening, in the brief span of time between sunset and dark. Running up to the top of one of the hills, and letting her eyes range over sky and sea, she would drink in the scents that were waking to life after the burning heat of the day: salt water, warmed sand and seaweeds, ti-scrub, sour-grass, and the sturdy berry-bushes, high as her knee, through which she had ploughed her way. That was one of the moments she liked best, that, and lying in bed at night listening to the roar of the surf, which went on and on like a cannonade, even though the hill lay between. It made her flesh crawl, too, in delightful fashion, did she picture to herself how alone she and Pin were, in their room: the boys slept in the lean-to on the other side of the kitchen; old Anne at the back. For miles round, no house broke the solitude of the bush; only a thin wooden partition separated her from possible bushrangers, from the vastness and desolation of the night, the eternal booming of the sea.
-
-Such was the life into which Laura now threw herself heart and soul, forgetting, in the sheer joy of living, her recent tribulation.
-
-===Chinese===
-每天傍晚，在日落与天黑之间短短一段光阴里，劳拉要向外面的世界投去最后一瞥。她跑到一座山顶上，放任目光扫过天和海，痛饮那些经白昼灼烤之后苏醒过来的气息：盐水、晒暖的沙和海藻、茶树丛、酸草，还有齐她膝盖高的茁壮浆果丛——她是拨开它们一路蹚上来的。这是她顶欢喜的时刻之一；另一个，是夜里躺在床上，听拍岸浪的轰鸣，那声音像开炮似的连绵不断，尽管中间隔着一座山。而当她设想起自己和萍在房间里何等孤零零时，又会有一种酥麻快意的战栗：男孩们睡在厨房那一头的披屋里；老安妮睡在后边。方圆好几英里，没有一座房子打破丛林的荒寂；只有一层薄薄的木板壁，把她同可能摸来的丛林悍匪、同黑夜的浩大荒凉、同大海永无休止的咆哮隔开。
-
-劳拉如今一头扎进这样的生活里，全心全意，凭着纯粹的生之欢悦，把新近的磨难抛到了脑后。
-
-===Original===
-But even the purest pleasures *will* pall; and after a time, when the bloom had worn off and the newness and her mind was more at leisure again, she made some disagreeable discoveries which ruffled her tranquillity.
-
-It was Pin, poor, fat, little well-meaning Pin, who did the mischief.
-
-===Chinese===
-可就算是最纯粹的乐趣，也*终究*会腻；过了一些时候，光鲜磨掉了、新鲜劲儿过去了，她的心思又闲了下来，便有了几桩败兴的发现，搅乱了她的太平。
-
-闯下这祸的，是萍——可怜的、胖乎乎的、一心好意的萍。
-
-===Original===
-Pin was not only changed in looks; her character had changed, too; and in so marked a way that before a week was out the sisters were at loggerheads. Each day made it plainer to Laura that Pin was developing a sturdy independence; she had ceased to look up to Laura as a prodigy of wisdom, and had begun to hold opinions of her own. She was, indeed, even disposed to be critical of her sister; and criticism from this quarter was more than Laura could brook: it was just as if a slave usurped his master’s rights. At first speechless with surprise, she ended by losing her temper; the more, because Pin was prone to be mulish, and could not be got to budge, either by derision or by scorn, from her espoused views. They were those of the school at which for the past half-year she had been a day-pupil, and seemed to her unassailable. Laura found them ridiculous, as she did much else about Pin at this time: her ugliness, her setting herself up as an authority: and she jeered unkindly whenever Pin came out with them. A still more ludicrous thing was that, despite her plainness, Pin actually had an admirer. True, she did not say so outright; perhaps she was not even aware of it; but Laura gathered from her talk that a boy at her school, a boy some three years older than herself, had given her a silk handkerchief and liked to help her with her sums. And to Laura this was the most knockdown blow of all.
-
-===Chinese===
-萍不光模样变了；性子也变了；而且变得这样扎眼，不出一个星期，姐妹俩就顶起牛来。每一天都叫劳拉看得更明白：萍正养成一股扎扎实实的独立劲儿；她不再把劳拉当智慧的奇才仰着看，开始有了自己的主见。她甚至摆出挑剔姐姐的架势；从这一头来的挑剔，劳拉可咽不下：那简直像奴才僭越了主子的权利。她先是惊得目瞪口呆，末了便按捺不住发了脾气；更何况萍天生一副骡子性子，讥也好、嘲也好，都休想叫她在认下的主见上挪动半分。那些主见，出自她当走读生上了半年的那所学校，在她看来固若金汤。劳拉只觉得它们荒唐，正如她这一阵觉得萍身上许多别的都荒唐一样：她的丑，她的自封权威：所以萍一搬出这些，她便刻薄地讥笑。更叫人笑掉大牙的是，萍虽生得寒碜，居然真有一位爱慕者。不错，她没有直说；兴许连自己都没觉出来；可劳拉从她的话缝里听出来，她学校里有个男生，比她大三岁，送过她一方丝手帕，还乐意帮她演算术题。在劳拉听来，这一记最具杀伤力。
-
-===Original===
-One day it came to an open quarrel between them.
-
-They were lying on the beach after bathing, trying to protect their bare and blistered legs from the sandflies. Laura, flat on her back, had spread a towel over hers; Pin sat Turk-fashion with her legs beneath her and fought the flies with her hands. Having vainly endeavoured to draw from the reticent Laura some of those school-tales of which, in former holidays, she had been so prodigal, Pin was now chattering to her heart’s content, about the small doings of home. Laura listened to her with the impatient toleration of one who has seen the world: she really could not be expected to interest herself in such trifles; and she laughed in her sleeve at Pin’s simpleness. When, however, her little sister began to enlarge anew on some wonderful orders Mother had lately had, she could not refrain from saying crossly: “You’ve told me that a dozen times already. And you needn’t bawl it out for everyone to hear.”
-
-===Chinese===
-有一天，两人到底公开吵翻了。
-
-那是洗完澡躺在海滩上，护着晒起泡的光腿躲蠓虫。劳拉仰面朝天躺着，往腿上搭了一条毛巾；萍土耳其式盘腿坐着，两条腿压在身下，光靠两只手驱赶蠓虫。萍白白地想从守口如瓶的劳拉那里掏出些学校的故事——往年放假，她讲这些故事是何等大手大脚——如今只好恣情恣意，唠叨家里那些鸡零狗碎。劳拉带着见过世面的人那种不耐烦的宽容听着：这样的芝麻绿豆，实在不能指望她提起兴趣；她又暗地里笑话萍的天真。可是，等小妹妹重新絮叨起妈妈新近接下的一批了不得的活计，她忍不住气冲冲地说：「这件事你已经讲了十几遍了。也不必扯着嗓子嚷嚷得人人都听见。」
-
-===Original===
-“Oh, Laura! there isn’t anyone anywhere near us﻿ ﻿… and even if there were﻿—why, I thought you’d be so pleased. Mother’s going to give you an extra shilling pocket-money, ’cause of it.”
-
-“Of course I’m pleased. Don’t be so silly, Pin.”
-
-“I’m not *always* silly, Laura,” protested Pin. “And I don’t believe you *are* glad, a bit. Old Anne was, though. She said: ‘Bless her dear heart!’ ”
-
-“Old Anne? Well, I just wonder what next! It’s none of her dashed business.”
-
-“Oh, Laura!” began Pin, growing tearful both at words and tone. “Why, Laura, you’re not ashamed of it, are you?﻿—that mother does sewing?”﻿—and Pin opened her lobelia-blue eyes to their widest, showing what very big eyes they would be, were they not so often swollen with crying.
-
-===Chinese===
-「哦，劳拉！这左近根本一个人也没有嘛……就算有——咦，我还当你听了不知多高兴呢。妈妈要因为这个多给你一先令零花钱。」
-
-「我当然高兴。别这么犯傻，萍。」
-
-「我又不是*整天*犯傻，劳拉。」萍抗议道。「你呀，我才不信你有半点儿高兴。老安妮倒是真高兴。她说：『老天保佑她那颗亲爱的心！』」
-
-「老安妮？嗬，真是新鲜事儿层出不穷！这根本不关她那该死的事。」
-
-「哦，劳拉！」萍开了腔，话头话尾都叫她眼泪汪汪。「咦，劳拉，你不会为这个害臊吧，啊？——妈妈给人做针线活呀？」说着，萍把她那双半边莲色的蓝眼睛睁到了最大，叫人看得出，这双眼睛要不是常哭得发肿，该有多么大。
-
-===Original===
-“Of course not,” said Laura tartly. “But I’m blessed if I can see what it’s got to do with old Anne.”
-
-“But she asked me﻿ ﻿… what mother was working at﻿—and if she’d got any new customers. She just loves mother.”
-
-“Like her cheek!” snapped Laura. “Poking her ugly old nose into what doesn’t concern her. You should just have said you didn’t know.”
-
-“But that would have been a story, Laura!” cried Pin, horrified, “I did know﻿—quite well.”
-
-“Goodness gracious, Pin, you﻿—”
-
-===Chinese===
-「当然不害臊。」劳拉尖刻地说。「可我死活闹不明白，这跟老安妮有什么相干。」
-
-「可她问过我……妈妈手头在做什么活计——还问有没有揽到新主顾。她就是疼妈妈嘛。」
-
-「好大的脸皮！」劳拉呵斥道。「把她那张又老又丑的鼻子，伸到不关她的事里嗅。你就该干脆说你不知道。」
-
-「可那样就是扯瞎话呀，劳拉！」萍吓了一跳，叫道。「我明明知道——知道得清清楚楚。」
-
-「老天爷，萍，你——」
-
-===Original===
-“I’ve never told a story in my life,” said Pin hotly. “And I’m not going to either, for you or anyone. I think you ought to be ashamed of yourself.”
-
-“Hold your silly tongue!”
-
-“I shan’t, Laura. And I think you’re very wicked. You’re not a bit like what you used to be. And it’s all going to school that’s done it﻿—Mother says it is.”
-
-“Oh, don’t be such a blooming ass!” and Laura, stung to the quick, retaliated by taunting Pin with the change that had come to pass in her appearance. To her surprise, she found Pin grown inordinately touchy about her looks: at Laura’s brutal statement of the truth she cried bitterly.
-
-===Chinese===
-「我这辈子还从来没说过一句瞎话。」萍涨红了脸说。「往后也不会，为了你，为了谁都不撒。我看你倒该自个儿害臊。」
-
-「闭上你那张傻嘴！」
-
-「我就不闭，劳拉。我看你坏得很。你一点儿也不像从前的你了。全是上学上成的这样——妈妈说的。」
-
-「哦，别当这么头蠢驴！」劳拉被戳到心窝，反手就拿萍相貌上发生的变化回敬她。谁知她发现，萍对自己的长相已经变得出奇地碰不得：劳拉把实情残忍地一摆，她便伤心地大哭起来。
-
-===Original===
-“I’m not, no, I’m not! I haven’t got a full moon for a face! It’s no fatter than yours. Sarah said last time you were home how fat you were getting.”
-
-“I’m sure I’m not,” said Laura, indignant in her turn.
-
-“Yes, you are,” sobbed Pin. “But you only think other people are ugly, not yourself. I’ll tell mother what you’ve said as soon as ever I get home. And I’ll tell her, too, you want to make me tell stories. And that I’m sure you’ve done something naughty at school, ’cause you won’t ever talk about it. And how you’re always saying bad words like blooming and gosh and golly﻿—yes, I will!”
-
-===Chinese===
-「我不丑，不，我不丑！我的脸又不是满月！它才不比你的胖。上次你回家，萨拉还说你胖成什么样了呢。」
-
-「我肯定不胖。」劳拉说，这回轮到她动了气。
-
-「你就是胖。」萍抽抽搭搭地说。「可你光会嫌别人丑，不嫌你自己。我一到家，就把你说的话原原本本告诉妈妈。我还要告诉她，你想叫我说瞎话。还有，你在学校准是干了什么见不得人的事，因为你怎么也不肯提。还有你老是说那些难听的字眼，什么『该死的』『天哪』『乖乖』——对，我就是要告状！」
-
-===Original===
-“You were always a sneak and a telltale.”
-
-“And you were always a greedy, selfish, deceitful thing.”
-
-“You don’t know anything about me, you numbskull, you!”
-
-“I don’t want to! I know you’re a bad, wicked girl.”
-
-===Chinese===
-「你从来就是个小告密的，就会打小报告。」
-
-「你从来就是个又贪嘴、又自私、又会哄骗人的东西。」
-
-「你对我什么都不知道，你这个榆木脑袋！」
-
-「我才不要知道！我知道你是个又坏又恶毒的丫头。」
-
-===Original===
-After this exchange of home truths, they did not speak to each other for two days: Pin had a temper that smouldered, and could not easily forgive. So she stayed at old Anne’s side, helping to bake scones and leatherjackets; or trotted after the boys, who had dropped into the way of saying: “Come on, little Pin!” as they never said: “Come on, Laura!” and Laura retired in lonely dudgeon to the beach.
-
-===Chinese===
-这一场互抖家底的对骂过后，姐妹俩两天没再开口：萍是闷火的性子，轻易记仇不饶人。于是她守在老安妮身边，帮着烤司康饼和剥皮鱼（leatherjackets）；要不就跟在男孩们屁股后头小跑——男孩们叫顺了口：「来呀，小萍！」却从来不叫：「来呀，劳拉！」劳拉便悻悻然独自退到海滩上去。
-
-===Original===
-She took the estrangement so much to heart that she eased her feelings by abusing Pin in thought; Pin was a pigheaded little ignoramus, as timid as ever of setting one foot before the other. And the rest of them would be just the same﻿—old stick-in-the muds, unchanged by a hair, or, if they *had* changed, then changed for the worse. Laura had somehow never foreseen the day on which she would find herself out of tune with her home circle; with unthinking assurance she had expected that Pin, for instance, would always be eager to keep pace with her. Now, she saw that her little sister would probably never catch up to her again. Such progress as Pin might make﻿—if she were not already glued firm to her silly notions﻿—would be in quite another direction. For the quarrel had made one thing plain to Laura: with regard to her troubles, she need not look to Pin for sympathy: if Pin talked such gibberish at the hint of putting off an inquisitive old woman, what would she﻿—and not she alone﻿—what would they all say to the tissue of lies Laura had spun round Mr. Shepherd, a holy man, a clergyman, and a personal friend of Mother’s into the bargain? She could not blink the fact that, did it come to their ears, they would call her in earnest, what Pin had called her in her temper﻿—bad and wicked. Home was, alas! no longer the snug nest in which she was safe from the slings and shanghais of the world.
-
-===Chinese===
-这场反目让她伤了心，只好在心里痛骂萍出气：萍是个脑子不开窍的犟丫头，胆子还是跟从前一样小，先迈哪只脚都要掂量三遍。家里其余的人也准是一个样——一群老古板，一根头发丝儿也没变；就算*当真*变了，也是越变越糟。不知怎么，劳拉从来没料到会有这么一天：她竟跟家里的人合不上拍了；她想都不想地认定，就说萍吧，会永远急着追随她的脚步。如今她看清了，小妹妹多半永远也追不上她了。萍纵然还会有长进——倘若她还没黏死在她那些傻念头上——也是朝完全另一个方向去了。因为这场吵嘴让劳拉明白了一件事：说到自己的那些祸事，休想从萍这里讨到同情：不过是示意搪塞一个爱打听的老太婆，萍就说出这等浑话，那么她——而且不止她一个——他们所有的人，听了劳拉绕着谢泼德先生——一位圣洁的人、一位教士，外加还是妈妈的一位私交——编下的那一整套谎，又会说出什么来呢？她没法对这桩事实闭眼：这话一旦传进他们耳朵，他们就会正儿八经地叫她萍在气头上叫过的那两个词——又坏又恶毒。家啊，唉！再也不是那个护着她躲开世人飞石与弹弓的暖窝了。
-
-===Original===
-And then there was another thing: did she stay at home, she would have to relive herself into the thousand and one gimcrack concerns, which now, as set forth by Pin, so bored her: the colic Leppie had brought on by eating unripe fruit; the fact that another of Sarah’s teeth had dropped out without extraneous aid. It was all very well for a week or two, but, at the idea of shutting herself wholly up with such mopokes, of cutting herself off from her present vital interests, Laura hastily reconsidered her decision to leave school. No: badly as she had suffered at her companions’ hands, much as she dreaded returning, it was at school she belonged. All her heart was there: in the doings of her equals, the things that really mattered﻿—who would be promoted, who prefect, whose seat changed in the dining-hall. Besides, could one who had experienced the iron rule of Mr. Strachey, or Mrs. Gurley, ever be content to go back and just form one of a family of children? She not, at any rate!
-
-===Chinese===
-再有还有一桩：倘若待在家里，她就得把自己重新活进一千零一件花哨而无谓的琐事里——如今由萍一一转述起来、听得她腻烦透顶的那些事：莱皮贪吃没熟的果子闹起的肚子痛；萨拉又一颗牙没借外力、自己掉了下来。熬上一两个星期自然无妨，可一想到要同这样一群闷葫芦（mopokes）成天关死在一处，把自己同眼下切身的大事一刀两断，劳拉急急忙忙重新掂量起退学的决定。不：在同学们手里受的罪再重，回去的路再叫她胆寒，她终究是属于学校的。她整颗心都在那边：在她的同辈人的种种动静里，在那些真正要紧的事情里——谁升了级，谁当了级长，谁的座次在饭厅里挪动了。再说，一个尝过斯特雷奇先生或格利太太铁腕滋味的人，难道还能心满意足地回去，只做一群孩子里的一个吗？反正她不能！
-
-===Original===
-Thus she lay, all day long, her hands clasped under her neck, a small white speck on the great wave-lapped beach. She watched the surf break, watched the waves creep up and hide the reef, watched the gulls vanish in the sun-saturated blue overhead. Sometimes she rose to her elbow to follow a ship just inside the horizon; and it pleased her to think that this great boat was sailing off, with a load of lucky mortals, to some unknown, fairer world, while she, a poor Cinderella, had to stop behind﻿—even though she knew it was only the English mail going on to Sydney. Of Pin she preferred not to think; nor could she dwell with equanimity on her late misfortunes at school and the trials that awaited her on her reappearance; and since she *had* to think of something, she fell into the habit of making up might-have-been, of narrating to herself how things would have fallen out had her fictions been fact, her ascetic hero the impetuous lover she had made of him. In other words, lying prostrate on the sand, Laura went on with her story.
-
-===Chinese===
-就这样，她整日价躺着，双手交叠垫在颈后，是浪涛环抱的大海滩上一粒白色的小点。她看碎浪拍散，看海浪悄悄爬上来把礁石藏没，看海鸥一只只消失在头顶浸饱了阳光的蓝色里。有时她撑起胳膊肘，目送一艘刚冒出地平线的船；想到这艘大船正载着一船幸运的凡人，驶向某个未知的、更美好的世界，而她这个可怜的灰姑娘只好留下，她便觉得快意——尽管她心里有数，那不过是英国邮船接着开往悉尼去。萍，她宁可不去想；至于新近在学校里吃的那些苦头，还有再露面时等着她的那些关口，她也做不到心平气和地细细回味；既然*总得*想点什么，她便养成了编造种种「假如成真」的习惯，给自己讲述：假如她的虚构都是事实，事情会怎样收场；她那位苦行僧式的男主角，当真成了她笔下那个热烈的情人。换句话说，俯卧在沙滩上，劳拉把她的故事接着往下讲。
-
-===Original===
-When, towards the end of the third week, she and Pin were summoned to spend some days with Godmother, she had acquired such a gusto for this occupation, that she preferred to shirk reality, and let Pin pay the visit alone.
-
-===Chinese===
-到第三个星期快完的时候，她和萍被叫到教母家去住几天；可她那时干这桩营生已经上了瘾，宁可躲开现实，放萍一个人去走这趟亲。
 
 ## XV / 十五
 
@@ -5092,6 +4794,304 @@ But this was the only kind word Laura heard. For many and many a night after, sh
 姑娘的眼睛笑了。「哎呀，真是天下奇闻！可怜的小家伙。」她说着转身走开了。
 
 可这是劳拉听到的唯一一句好话。此后许许多多个夜晚，她都是哭着哭着睡着的。
+
+## XIX / 十九
+
+===Original===
+Thus Laura went to Coventry. Not that the social banishment she now suffered was known by that name. To the majority of the girls Coventry was just a word in the geography book, a place where ribbons were said to be made, and where for a better-read few, someone had hung with grooms and porters on a bridge; this detail, odd to say, making a deeper impression on their young minds than the story of Lady Godiva, which was looked upon merely as a naughty anecdote.
+
+But, by whatever name it was known, Laura’s ostracism was complete. She had been sampled, tested, put on one side. And not the softest-hearted could find an excuse for her behaviour.
+
+It was but another instance of how misfortune dogs him who is down, that Chinky should choose this very moment to bring further shame upon her.
+
+===Chinese===
+就这样，劳拉被「送去了考文垂」（send one to Coventry，英语俚语，指众人齐心与某人绝交）。倒不是说，她如今遭受的这种社交流放，在众人嘴里当真叫这个名字。在大多数姑娘眼里，考文垂不过是地理课本上的一个词，一个据说出产缎带的地方；至于读书多些的少数人，还知道曾有一个人跟马夫们、脚夫们一起吊死在那里的一座桥上——说来奇怪，这个细节在她们幼小的心田里烙下的印子，竟比戈黛娃夫人（Lady Godiva）的故事还深；那个故事，不过被她们当成一段有伤风化的香艳轶闻。
+
+然而，不论它叫什么名字，劳拉遭的放逐是彻头彻尾的。她被掂量过了，检验过了，撇到一边去了。连心肠最软的人，也找不出半点借口来为她的行为开脱。
+
+中国眼偏偏挑中这个当口，再来给劳拉添一重羞辱——这不过是「灾祸专撵跌倒的人」的又一例证。
+
+===Original===
+On one of the miserable days that were now the rule, when Laura would have liked best to be a rabbit, hid deep in its burrow; as she was going upstairs one afternoon, she met Jacob, the man-of-all-work, coming down. He had a trunk on his shoulder. Throughout the day she had been aware of a subdued excitement among the boarders; they had stood about in groups, talking in low voices﻿—talking about her, she believed, from the glances that were thrown over shoulders at her as she passed. She made herself as small as she could; but when teatime came, and then supper, and Chinky had not appeared at either meal, curiosity got the better of her, and she tried to pump one of the younger girls.
+
+Maria came up while she was speaking, and the child ran away; for the little ones aped their elders in making Laura taboo.
+
+“What, liar? You want to stuff us you don’t know why she’s gone?” said Maria. “No, thank you, it’s not good enough. You can’t bamboozle us this time.”
+
+“Sapphira up to her tricks again, is she?” threw in the inseparable Kate, who had caught the last words. “No, by dad, we don’t tell liars what they know already. So put that in your pipe and smoke it!”
+
+===Chinese===
+在如今已成了家常便饭的某一天愁苦日子里——这样的日子，劳拉最乐意变作一只兔子，深深缩进洞里——有天下午她上楼，迎面撞见校里那个什么活计都揽的男仆雅各（Jacob）下楼来，肩上扛着一只箱子。一整天，她都觉察到寄宿生中间压着一股按捺住的兴奋；她们一群群站着，交头接耳——她相信说的就是自己，因为她每回走过，都有目光越过肩膀朝她甩过来。她把自己缩得不能再小；可是茶点过了，晚饭也过了，中国眼两顿都没露面，好奇心到底压倒了她，她试着从一个年纪小的女生嘴里套话。
+
+她正说着，玛丽亚走上前来，那小姑娘撒腿跑了；因为小家伙们也有样学样，把劳拉划成碰不得的禁忌。
+
+「什么呀，撒谎精？你想糊弄我们，说你不知道她为什么走了？」玛丽亚道。「不，多谢了，这套不够瞧的。这回你可哄骗不动我们了。」
+
+「撒非喇又在耍她的花招了，是吧？」寸步不离的凯特插进一句，她刚好听见最后那几个字。「不，好家伙，说谎的人自己心里早就有数的事，我们才犯不着奉告。这话你自己搁嘴里嚼摸去吧！」
+
+===Original===
+Only bit by bit did Laura dig out their meaning: then, the horrible truth lay bare. Chinky had been dismissed﻿—privately because she was a boarder﻿—from the school. Her crime was: she had taken half-a-sovereign from the purse of one of her roommates. When taxed with the theft, she wept that she had not taken it for herself, but to buy a ring for Laura Rambotham; and, with this admission on her lips, she passed out of their lives, leaving Laura, her confederate, behind. Yes, confederate; for, in the minds of most, liar and thief were synonymous.
+
+Laura had not cared two straws for Chinky; she found what the latter had done, “mean and disgusting,” and said so, stormily; but of course was not believed. Usually too proud to defend herself, she here returned to the charge again and again; for the hint of connivance had touched her on the raw. But she strove in vain to prove her innocence: she could not get her enemies to grasp the abysmal difference between merely making up a story about people, and laying hands on others’ property; if she could do the one, she was capable of the other; and her companions remained convinced that, if she had not actually had her fingers in someone’s purse, she had, by a love of jewellery, incited Chinky to the theft. And so, after a time, Laura gave up the attempt and suffered in silence; and it *was* suffering; for her schoolfellows were cruel with that intolerance, that unimaginative dullness, which makes a woman’s cruelty so hard to bear. Laura had to accustom herself to hear every word she said doubted; to hear someone called to, before her face, to attest her statements; to see her roommates lock up their purses under her very nose.
+
+===Chinese===
+劳拉是一点一点才把她们的意思抠出来的：随后，可怕的真相当场摊露在光天化日之下。中国眼被学校打发走了——因为她是寄宿生，所以是私下了结的。她的罪名是：从同屋一个女生的钱袋里拿了半镑金币。被追问到偷窃时，她哭着说，拿钱不是为自己，是要给劳拉·拉姆博瑟姆买一枚戒指；她嘴上带着这句招供，从她们的生活里退场了，却把她的同谋劳拉留在了身后。是的，同谋；因为在大多数人心里，「撒谎的」跟「偷东西的」本是同义语。
+
+劳拉对中国眼本就没上过一点心；她觉得后者干的事『卑鄙又恶心』，也怒气冲冲地这么说来着；可当然没有人信。她平日太骄傲，不屑于替自己辩护，这回却一而再、再而三地冲锋上阵；因为那句串通的暗示，正戳在她的痛处上。可她百般挣扎，也没法证明自己的清白：她没法叫她的对头们领会那道深不见底的鸿沟——编派人家的故事，跟把手伸到人家的财物上，中间隔着这一道；她既然做得出前一样，就做得出后一样；她的同伴们始终认定：就算她当真没把手指头伸进过谁的钱袋，也准是她贪爱首饰，才撺掇中国眼下的手。于是过了一阵，劳拉放弃了这番努力，默默忍着；这确实是受罪：因为她的同学们那种残忍，带着那种不容异己、那种缺乏想象的死硬，正是这些，让女人的残忍格外难捱。劳拉只得习惯于听自己说出的每一个字都被人怀疑；习惯于当着她的面唤过一个人来，给她的说法作证；习惯于看着同屋的女生们就在她眼皮底下，把各自的钱包一一上锁。
+
+===Original===
+However, only three weeks had still to run till the Christmas holidays. She drew twenty-one strokes on a sheet of paper, which she pinned to the wall above her bed; and each morning she ran her pencil through a fresh line. She was quite resolved to beg Mother not to send her back to school: if she said she was not getting proper food, that would be enough to put Mother up in arms.
+
+The boxes were being fetched from the lumber-rooms and distributed among their owners, when a letter arrived from Mother saying that the two little boys had sandy blight, and that Laura would not be able to come home under two or three weeks, for fear of infection. These weeks she was to spend, in company with Pin, at a watering-place down the Bay, where one of her aunts had a cottage.
+
+The news was welcome to Laura: she had shrunk from the thought of Mother’s searching eye. And at the cottage there would be none of her grown-up relatives to face; only an old housekeeper, who was looking after a party of boys.
+
+===Chinese===
+好在离圣诞节假期还剩下三个星期。她在一张纸上画了二十一道杠，把纸钉在床上方的墙上；每天早晨，用铅笔划掉新的一道。她已经铁了心，要恳求妈妈别再送她回学校：只要说自己在学校吃不上像样的饭食，就足够叫妈妈拍案而起了。
+
+箱子正从堆破烂的储藏室里搬出来，一件件发还各自主人，这时妈妈的信到了，说两个小弟弟患了沙眼，怕传染，劳拉两三个星期内回不了家。这几个星期，她要同萍做伴，在海湾下游一处海滨浴场镇上过——她的一位姨妈在那里有一座小屋。
+
+这消息正合劳拉的心意：她一直怕妈妈那双洞察一切的眼睛。而且小屋那边没有一个成年的亲戚要应付；只有一位看管一群男孩的老管家婆。
+
+===Original===
+Hence, when speech day was over, instead of setting out on an upcountry railway journey, Laura, under the escort of Miss Snodgrass, went on board one of the steamers that ploughed the Bay.
+
+“I should say sea-air’ll do you good﻿—brighten you up a bit,” said the governess affably as they drove: she was in great good-humour at the prospect of losing sight for a time of the fifty-five. “You seem to be always in the dumps nowadays.”
+
+Laura dutifully waved her handkerchief from the deck of the *Silver Star*; and the paddles began to churn. As Miss Snodgrass’s back retreated down the pier, and the breach between ship and land widened, she settled herself on her seat with a feeling of immense relief. At last﻿—at last she was off. The morning had been a sore trial to her: in all the noisy and effusive leave-taking, she was odd man out; no one had been sorry to part from her; no one had extracted a promise that she would write. Her sole valediction had been a minatory shaft from Maria: if she valued her skin, to learn to stop telling crams before she showed up there again. Now, she was free of them; she would not be humiliated afresh, would not need to stand eye to eye with anyone who knew of her disgrace, for weeks to come; perhaps never again, if Mother agreed. Her heart grew momentarily lighter. And the farther they left Melbourne behind them, the higher her spirits rose.
+
+===Chinese===
+于是，结业典礼一过，劳拉没有动身去坐回内地的火车，而是在斯诺德格拉斯小姐的护送下，登上了一艘犁开海湾水面的轮船。
+
+「我看海边的空气对你有好处——能叫你精神精神。」驱车赶路的当儿，女教师和和气气地说：一想到有那么一阵子看不见那五十五个人，她的心情好得很。「你这些日子，好像老是蔫头蔫脑的。」
+
+劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把他们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
+
+===Original===
+But then, too, was it possible, on this radiant December day, long to remain in what Miss Snodgrass had called “the dumps”?﻿—The sea was a blue-green mirror, on the surface of which they swam. The sky was a stretched sheet of blue, in which the sun hung a very ball of fire. But the steamer cooled the air as it moved; and none of the white-clad people who, under the stretched white awnings, thronged the deck, felt oppressed by the great heat. In the middle of the deck, a brass band played popular tunes.
+
+At a pretty watering-place where they stopped, Laura rose and crossed to the opposite railing. A number of passengers went ashore, pushing and laughing, but almost as many more came on board, all dressed in white, and with eager, animated faces. Then the boat stood to sea again and sailed past high, grass-grown cliffs, from which a few old cannons, pointing their noses at you, watched over the safety of the Bay﻿—in the event, say, of the Japanese or the Russians entering the Heads past the pretty township, and the beflagged bathing-enclosures on the beach below. They neared the tall, granite lighthouse at the point, with the flagstaff at its side where incoming steamers were signalled; and as soon as they had rounded this corner they were in view of the Heads themselves. From the distant cliffs there ran out, on either side, brown reefs, which made the inrushing water dance and foam, and the entrance to the Bay narrow and dangerous: on one side, there projected the portion of a wreck which had lain there as long as Laura had been in the world. Then, having made a sharp turn to the left, the boat crossed to the opposite coast, and steamed past barrack-like buildings lying asleep in the fierce sunshine of the afternoon; and, in due course, it stopped at Laura’s destination.
+
+===Chinese===
+不过话说回来，在这十二月晴媚的一天里，难道还可能长久陷在斯诺德格拉斯小姐所谓的『蔫头蔫脑』里吗？——大海是一面蓝绿色的镜子，船就在镜面上游。天空是一匹绷开的蓝布，太阳悬在正中，活脱脱一团火球。但轮船一路行驶，把空气搅凉了；绷开的白凉篷底下，把甲板挤得满满当当的一身白衣的人们，谁也不觉得酷热难当。甲板正中，一支铜管乐队吹奏着流行曲子。
+
+船在一个秀丽的海滨镇停靠，劳拉起身走到对面的栏杆边。一批乘客推推搡搡、笑哈哈地上了岸，可几乎又有同样多的人上了船，个个遍体白衣，一张张热切生动的脸。随后船重新站到海上，驶过高高的长满荒草的峭壁；壁上几尊老掉牙的大炮支起炮口对准你，守卫着海湾的安全——比如说，防备日本人或是俄国人打进海口，闯过那座漂亮小镇和镇下海滩上插满彩旗的浴场围栏。船渐渐挨近海岬上高高的花岗岩灯塔，塔边立着旗杆，进港的轮船在那儿打信号；一绕过这个拐角，海口本身便进入眼帘。从远处的峭壁两侧伸出褐色的礁石，叫涌进来的海水跳舞、翻沫，也叫海湾的入口又窄又险：一侧斜探出一截沉船的残骸，劳拉来到世上多少年，它就在那儿躺了多少年。随后，船猛地向左一拐，横渡到对岸，驶过一座座兵营似的大房子——它们在午后灼烈的阳光里酣睡着；不多时，船停在劳拉的目的地。
+
+===Original===
+Old Anne was waiting on the jetty, having hitched the horse to a post: she had driven in, in the “shandrydan,” to meet Laura. For the cottage was not on the front beach, with the hotels and boardinghouses, the fenced-in baths and great gentle slope of yellow sand: it stood in the bush, on the back beach, which gave to the open sea.
+
+Laura took her seat beside the old woman in her linen sunbonnet, the body of the vehicle being packed full of groceries and other stores; and the drive began. Directly they were clear of the township the road as good as ceased, became a mere sandy track, running through a scrub of ti-trees. And what sand! White, dry, sliding sand, through which the horse shuffled and floundered, in which the wheels sank and stuck. Had one of the many hillocks to be taken, the two on the box-seat instinctively threw their weight forward; old Anne, who had a stripped wattle-bough for a whip, urged and cajoled; and more than once she handed Laura the reins and got down, to give the horse a pull. They had always to be ducking their heads, too, to let the low ti-tree branches sweep over their backs.
+
+About a couple of miles out, the old woman alighted and slipped a rail; and having passed the only other house within cooee, they drove through a paddock, but at a walking-pace, because of the thousands of rabbit-burrows that perforated the ground. Another slip-rail lowered, they drew up at the foot of a steepish hill, beside a sandy little vegetable garden, a shed and a pump. The house was perched on the top of the hill, and directly they sighted it they also saw Pin flying down, her sunbonnet on her neck.
+
+===Chinese===
+老安妮（Anne）在栈桥上等着，马拴在一根桩子上：她是驾着那辆哐啷作响的旧马车（shandrydan）赶来接劳拉的。因为小屋不在前滩，那边有旅馆、有寄宿公寓，有圈起来的浴场和平缓舒展的一大片黄沙坡：它坐落在丛林里，在朝着外海的后滩上。
+
+劳拉在戴亚麻遮阳软帽的老妇人身边落了座，车厢里塞满了杂货和别的补给；行程开始了。一驶出镇子，路便差不多等于没有了，只剩一条沙道，穿行在茶树（ti-tree）丛中。好一片沙！又白、又干、又流滑的沙，马在里头跌跌撞撞、深拔浅拽，车轮陷进去，动弹不得。逢上要翻那些数不清的沙丘，坐在车夫座上的两个人便本能地把重心朝前一压；老安妮拿一根剥光了叶子的金合欢枝当鞭子，又催又哄；还不止一回把缰绳递给劳拉，自己下车去，替马拽一把。她们还得一路不住地缩头，好叫低垂的茶树枝从脊背上扫过去。
+
+出镇约莫两英里，老妇人下车抽开了一根活动栏木；路过了左近唯一一户「库伊」（cooee，林中呼人的长啸）喊得应的人家，她们驱车穿过一片围场，却只能一步一步蹭——因为地面被成千上万的兔子洞钻得千疮百孔。又放下另一根活动栏木，她们在一座略陡的山脚下停了车，旁边是一小方沙地菜园、一间棚屋、一台水泵。房子高踞在山顶上，她们一眼望见它，也一眼望见萍连飞带跑地冲下山来，遮阳帽甩在脖颈后头。
+
+===Original===
+“Laura, Laura! Oh, I *am* glad you’ve come. What a time you’ve been!”
+
+“Hullo, Pin. Oh, I say, let me get out first.”
+
+“And pull up your bonnet, honey. D’you want to be after gettin’ sunstruck?”
+
+===Chinese===
+「劳拉，劳拉！哎呀，你来了我真*是*高兴。你可去了这么久呀！」
+
+「哈喽，萍。嗐，我说，先让我下车呀。」
+
+「还有，把帽子系系好，宝贝儿。你想叫太阳晒中了暑哇？」
+
+===Original===
+Glad though Laura was to see her sister again, she did not manage to infuse a very hearty tone into her greeting; for her first glimpse of Pin had given her a disagreeable shock. It was astonishing, the change the past half-year had worked in the child; and as the two climbed the hill together, to the accompaniment of Pin’s bubbly talk, Laura stole look after look at her little sister, in the hope of growing used to what she saw. Pin had never been pretty, but now she was “downright hideous”﻿—as Laura phrased it to herself. Eleven years of age, she had at last begun to grow in earnest: her legs were as of old mere spindleshanks, but nearly twice as long; and her fat little body, perched above them, made one think of a shrivelled-up old man who has run all to paunch. Her face, too, had increased in shapelessness, the features being blurred in the fat mass; her blue eyes were more slit-like than before; and, to cap everything, her fine skin had absolutely no chance, so bespattered was it with freckles. And none of your pretty little sun-kisses; but large, black, irregular freckles that disfigured like moles. Laura felt quite distressed; it outraged her feelings that anyone belonging to her should be so ugly; and as Pin, in happy ignorance of her sister’s reflections, chattered on, Laura turned over in her mind what she ought to do. She would have to tell Pin about herself﻿—that was plain: she must break the news to her, in case others should do it, and more cruelly. It was one consolation to know that Pin was not sensitive about her looks; so long as you did not tease her about her legs, there was no limit to what you might say to her: the grieving was all for the onlooker. But not today: this was the first day; and there were pleasanter things to think of. And so, when they had had tea﻿—with condensed milk in it, for the cow had gone dry, and no milkman came out so far﻿—when tea was over﻿—and that was all that could be undertaken in the way of refreshment after the journey; washing your face and hands, for instance, was out of the question; every drop of water had to be carried up the hill from the pump, and old Anne purposely kept the ewers empty by day; if you *would* wash, you must wash in the sea﻿—as soon, then, as tea was over, the two sisters made for the beach.
+
+===Chinese===
+尽管再见到妹妹心里是高兴的，劳拉的招呼里却挤不出多少真心实意的热乎气；因为萍给她的第一眼，就叫她结结实实吃了一惊。半年工夫在这孩子身上造成的变化，真叫人咋舌；姐妹俩一路往山上爬，萍的话像开了锅似的咕嘟咕嘟直冒，劳拉则一遍又一遍偷眼打量小妹妹，指望看惯眼前这副模样。萍从来就算不得漂亮，可如今简直是『丑得没治了』——劳拉在心里这样措辞。她十一岁，总算开始正经长个儿了：两条腿照旧是两根细脚杆，却比先前长出了将近一倍；蹲在上头的那具胖乎乎的小身子，叫人想起一个干瘪缩皱、独独肚子滚圆的老头儿。她的脸也越发没了形状，五官在肉堆里糊成一团；蓝眼睛比先前更眯成了缝；到头来，她那身细皮嫩肉是彻底没救了——满脸满身溅满了雀斑。还不是那种秀气的小晒斑；是又大又黑、七歪八扭的雀斑，像痣一样毁人脸面。劳拉心里老大难受；自家骨肉竟出落得这样丑，她的体面仿佛都受了玷辱；萍呢，对姐姐的腹诽浑然不觉，兀自叽叽喳喳说个不住，劳拉一面在心里盘算自己该怎么办。她总得把自己的事对萍说破——这是明摆着的：她必须亲口捅破这层窗户纸，省得别人去捅，捅得更狠。可堪告慰的是，萍对自己的长相并不在意；只要你不拿她的两条腿打趣，随你怎么说都使得：难过全是替旁观的人难过的。可不能挑今天：今天是头一天；还有的是赏心乐事要想。于是，喝过茶——茶里兑的是炼乳，因为奶牛断了奶，送奶的又跑不到这么远——茶一喝完——旅途劳顿之后，能招待的也就这一顿了；比如说，洗脸洗手，想也不用想；每一滴水都得从山脚的水泵挑上山来，老安妮白天还故意叫水罐空着；你当真要洗，就只好下海去洗——茶点一完，姐妹俩便动身上海滩去了。
+
+===Original===
+The four-roomed, weatherboard cottage, to which at a later date a lean-to had been added, faced the bush: from the verandah there was a wide view of the surrounding country. Between the back of the house and the beach rose a huge sand-hill, sparsely grown with rushes and coarse grass. It took you some twenty minutes to toil over this, and boots and stockings were useless impedimenta; for the sand was once more of that loose and shifting kind in which you sank at times up to the knees, falling back one step for every two you climbed. But then, sand was the prevailing note of this free and easy life: it bestrewed verandah and floors; you carried it in your clothes; the beds were full of it; it even got into the food; and you were soon so accustomed to its presence that you missed the grit of it under foot, or the prickling on your skin, did old Anne happen to take a broom in her hand, or thoroughly remake the beds. When, however, on your way to the beach you had laboriously attained the summit of the great dune, the sight that met you almost took your breath away: as far as the eye could reach, the bluest of skies melting into the bluest of seas, which broke its foam-flecked edge against the flat, brown reefs that fringed the shore. Then, downhill﻿—with a trip and a flounder that sent the sand man-high﻿—and at last you were on what Laura and Pin thought the most wonderful beach in the world. What a variety of things was there! Whitest, purest sand, hot to the touch as a zinc roof in summer; rocky caves, and sandy caves hung with crumbly stalactites; at low tide, on the reef, lakes and ponds and rivers deep enough to make it unnecessary for you to go near the ever-angry surf at all; seaweeds that ran through the gamut of colours: brown and green, pearl-pink and coral-pink, to vivid scarlet and orange; shells, beginning with tiny grannies and cowries, and ending with the monsters in which the breakers had left their echo; the bones of cuttlefish, light as paper, and shaped like javelins. And, what was best of all, this beach belonged to them alone; they had not to share its treasures with strangers; except the inhabitants of the cottage, never a soul set foot upon it.
+
+===Chinese===
+这座四居室的木板小屋，后来又添盖了一间披屋，面朝丛林：从游廊上望出去，四下里的乡野一览无余。屋子背后同海滩之间，隆起一座巨大的沙山，稀稀落落长着芦草和粗硬的野草。翻过它得苦苦爬上二十来分钟，靴子和长袜纯属无用的累赘；因为这沙子又是那种松散流滑的性子，人时不时陷到膝盖，每爬两步就得倒退一步。不过话说回来，沙子本就是这种自由自在生活的主调：它铺满游廊和地板；你衣服里揣着它；床铺里塞满它；它甚至钻进吃食；用不了多久，你对它的存在便习以为常，倘若老安妮一时兴起抄起扫帚，或者把床铺彻底重铺一遍，你反倒要惦记脚底下少了那股咯吱劲儿、皮肤上少了那阵刺痒。然而，去海滩的路上，当你气喘吁吁爬上大沙丘的顶，迎面撞见的景致几乎叫你背过气去：目力所及，蓝到极处的天融进蓝到极处的海，海把缀满白沫的边沿，拍碎在镶着海岸的平坦褐礁上。接着下山——一个趔趄接一个趔趄，扬起一人高的沙子——你终于站到了劳拉和萍心目中全世界最奇妙的海滩上。那里的物事何其丰盛！最白最纯的沙子，摸上去跟夏天的锌皮屋顶一样烫手；石头洞，还有垂着酥脆钟乳石的沙洞；退潮时，礁石上处处是湖、塘和河，水足够深，你压根儿不必去沾那永远在动怒的拍岸浪；海藻的颜色跑遍了全音阶：棕色和绿色，珠粉和珊瑚粉，一路到鲜红和橙黄；贝壳，小起迷你小螺（grannies）和宝贝贝（cowries），大到大浪把回声留在里头的巨贝；还有乌贼骨，轻得像纸，形状像标枪。而顶顶好的是，这片海滩只属于她们两个；她们不必同外人分它的宝藏；除了小屋里住的这几口人，从来没有一个生灵踩上过它。
+
+===Original===
+The chief business of the morning was to bathe. If the girls were alone and the tide full, they threw off their clothes and ran into a sandy, shallow pool, where the water never came above their waists, and where it was safe to let the breakers dash over them. But if the tide were low, the boys bathed, too, and then Pin and Laura tied themselves up in old bathing-gowns that were too big for them, and all went in a body to the “Half-Moon Hole.” This pool, which was about twenty feet long and ten to fifteen deep, lay far out on the reef, and, at high tide, was hidden beneath surf and foam; at low water, on the other hand, it was like a glass mirror reflecting the sky, and so clear that you could see every weed that waved at the bottom. Having cast off your shoes, you applied your soles gingerly to the prickles of the rock; then plop!﻿—and in you went. Pin often needed a shove from behind, for nowhere, of course, could you get a footing; but Laura swam with the best. Some of the boys would dive to the bottom and bring up weeds and shells, but Laura and Pin kept on the surface of the water; for they had the imaginative dread common to children who know the sea well﻿—the dread of what may lurk beneath the thick, black horrors of seaweed.
+
+===Chinese===
+清早的头等大事是下海洗澡。若是姑娘们自己单独行动、又赶上满潮，她们脱光衣裳，跑进一个沙底的浅水潭，水从来漫不过腰，任凭碎浪当头砸下来也稳稳当当。可若是退了潮，男孩们也要洗，萍和劳拉便把自己五花大绑地裹进肥大不合身的旧式浴袍里，大伙儿成群结伙去「半月潭」。这潭约莫二十英尺长、十到十五英尺深，远远卧在礁石外端，涨潮时没在碎浪白沫底下；退了水，它却像一面映天的玻璃镜，清得潭底摇曳的每一根水草都数得见。脱了鞋，脚掌小心翼翼踩上礁石硌人的尖刺；扑通！——人就进去了。萍常常要在背后挨一掌，因为四下里自然没有一处立得住脚；劳拉却游得不输最棒的。有几个男孩会潜到潭底，捞上水草贝壳，劳拉和萍只肯浮在水面上；因为她们怀着熟悉大海的孩子们共有的那种想象出来的恐惧——怕那又厚又黑、阴惨惨的海藻底下，潜伏着什么东西。
+
+===Original===
+Then, after an hour or so in the water, home to dinner, hungry as swagmen, though the bill of fare never varied: it was always rabbit for dinner, crayfish for tea; for the butcher called only once a week, and meat could not be kept an hour without getting flyblown. The rabbits were skinned and in the stew-pot before they were cold; the crayfish died an instant death: one that drove the blood to Laura’s head, and made Pin run away and cry, with her fingers to her ears; for she believed the sizzling of the water, as the fish were dropped in, to be the shriek of the creatures in their death-agony.
+
+Except in bathing, the girls saw little of the boys. Both were afraid of guns, so did not go out on the expeditions which supplied the dinner-table; and old Anne would not allow them to join the crayfishing excursions. For these took place by night, off the end of the reef, with nets and torches; and it sometimes happened, if the surf were heavy, that one of the fishers was washed off the rocks, and only hauled up again with considerable difficulty.
+
+===Chinese===
+然后，在水里泡上一个来钟头，便回家吃正餐，饿得像两个背蓝包袱的流浪汉——虽说菜单从不翻新：正餐顿顿是兔子，茶点顿顿是龙虾；因为卖肉的每星期只来一趟，肉搁不了一个钟头，就要招苍蝇下蛆。兔子还没凉透就剥了皮下进了炖锅；龙虾的死则是一瞬间的事：那种死法直冲得劳拉热血上头，萍则捂着耳朵跑开去哭；因为她认定，龙虾倒进锅里时水花那阵嘶响，便是这些小东西临死挣扎的惨叫。
+
+除了洗澡，姑娘们跟男孩们少见面。她们俩都怕枪，所以不去参加那些为饭桌张罗吃食的出猎；老安妮也不许她们跟着去捕龙虾。因为那都是夜里干的营生，在礁石外端，张着网、打着火把；碰上浪头大的时候，有时会有哪个打鱼的一下子被卷下礁石，要好费一番周折才重新拽上来。
+
+===Original===
+Laura took her last peep at the outside world, every evening, in the brief span of time between sunset and dark. Running up to the top of one of the hills, and letting her eyes range over sky and sea, she would drink in the scents that were waking to life after the burning heat of the day: salt water, warmed sand and seaweeds, ti-scrub, sour-grass, and the sturdy berry-bushes, high as her knee, through which she had ploughed her way. That was one of the moments she liked best, that, and lying in bed at night listening to the roar of the surf, which went on and on like a cannonade, even though the hill lay between. It made her flesh crawl, too, in delightful fashion, did she picture to herself how alone she and Pin were, in their room: the boys slept in the lean-to on the other side of the kitchen; old Anne at the back. For miles round, no house broke the solitude of the bush; only a thin wooden partition separated her from possible bushrangers, from the vastness and desolation of the night, the eternal booming of the sea.
+
+Such was the life into which Laura now threw herself heart and soul, forgetting, in the sheer joy of living, her recent tribulation.
+
+===Chinese===
+每天傍晚，在日落与天黑之间短短一段光阴里，劳拉要向外面的世界投去最后一瞥。她跑到一座山顶上，放任目光扫过天和海，痛饮那些经白昼灼烤之后苏醒过来的气息：盐水、晒暖的沙和海藻、茶树丛、酸草，还有齐她膝盖高的茁壮浆果丛——她是拨开它们一路蹚上来的。这是她顶欢喜的时刻之一；另一个，是夜里躺在床上，听拍岸浪的轰鸣，那声音像开炮似的连绵不断，尽管中间隔着一座山。而当她设想起自己和萍在房间里何等孤零零时，又会有一种酥麻快意的战栗：男孩们睡在厨房那一头的披屋里；老安妮睡在后边。方圆好几英里，没有一座房子打破丛林的荒寂；只有一层薄薄的木板壁，把她同可能摸来的丛林悍匪、同黑夜的浩大荒凉、同大海永无休止的咆哮隔开。
+
+劳拉如今一头扎进这样的生活里，全心全意，凭着纯粹的生之欢悦，把新近的磨难抛到了脑后。
+
+===Original===
+But even the purest pleasures *will* pall; and after a time, when the bloom had worn off and the newness and her mind was more at leisure again, she made some disagreeable discoveries which ruffled her tranquillity.
+
+It was Pin, poor, fat, little well-meaning Pin, who did the mischief.
+
+===Chinese===
+可就算是最纯粹的乐趣，也*终究*会腻；过了一些时候，光鲜磨掉了、新鲜劲儿过去了，她的心思又闲了下来，便有了几桩败兴的发现，搅乱了她的太平。
+
+闯下这祸的，是萍——可怜的、胖乎乎的、一心好意的萍。
+
+===Original===
+Pin was not only changed in looks; her character had changed, too; and in so marked a way that before a week was out the sisters were at loggerheads. Each day made it plainer to Laura that Pin was developing a sturdy independence; she had ceased to look up to Laura as a prodigy of wisdom, and had begun to hold opinions of her own. She was, indeed, even disposed to be critical of her sister; and criticism from this quarter was more than Laura could brook: it was just as if a slave usurped his master’s rights. At first speechless with surprise, she ended by losing her temper; the more, because Pin was prone to be mulish, and could not be got to budge, either by derision or by scorn, from her espoused views. They were those of the school at which for the past half-year she had been a day-pupil, and seemed to her unassailable. Laura found them ridiculous, as she did much else about Pin at this time: her ugliness, her setting herself up as an authority: and she jeered unkindly whenever Pin came out with them. A still more ludicrous thing was that, despite her plainness, Pin actually had an admirer. True, she did not say so outright; perhaps she was not even aware of it; but Laura gathered from her talk that a boy at her school, a boy some three years older than herself, had given her a silk handkerchief and liked to help her with her sums. And to Laura this was the most knockdown blow of all.
+
+===Chinese===
+萍不光模样变了；性子也变了；而且变得这样扎眼，不出一个星期，姐妹俩就顶起牛来。每一天都叫劳拉看得更明白：萍正养成一股扎扎实实的独立劲儿；她不再把劳拉当智慧的奇才仰着看，开始有了自己的主见。她甚至摆出挑剔姐姐的架势；从这一头来的挑剔，劳拉可咽不下：那简直像奴才僭越了主子的权利。她先是惊得目瞪口呆，末了便按捺不住发了脾气；更何况萍天生一副骡子性子，讥也好、嘲也好，都休想叫她在认下的主见上挪动半分。那些主见，出自她当走读生上了半年的那所学校，在她看来固若金汤。劳拉只觉得它们荒唐，正如她这一阵觉得萍身上许多别的都荒唐一样：她的丑，她的自封权威：所以萍一搬出这些，她便刻薄地讥笑。更叫人笑掉大牙的是，萍虽生得寒碜，居然真有一位爱慕者。不错，她没有直说；兴许连自己都没觉出来；可劳拉从她的话缝里听出来，她学校里有个男生，比她大三岁，送过她一方丝手帕，还乐意帮她演算术题。在劳拉听来，这一记最具杀伤力。
+
+===Original===
+One day it came to an open quarrel between them.
+
+They were lying on the beach after bathing, trying to protect their bare and blistered legs from the sandflies. Laura, flat on her back, had spread a towel over hers; Pin sat Turk-fashion with her legs beneath her and fought the flies with her hands. Having vainly endeavoured to draw from the reticent Laura some of those school-tales of which, in former holidays, she had been so prodigal, Pin was now chattering to her heart’s content, about the small doings of home. Laura listened to her with the impatient toleration of one who has seen the world: she really could not be expected to interest herself in such trifles; and she laughed in her sleeve at Pin’s simpleness. When, however, her little sister began to enlarge anew on some wonderful orders Mother had lately had, she could not refrain from saying crossly: “You’ve told me that a dozen times already. And you needn’t bawl it out for everyone to hear.”
+
+===Chinese===
+有一天，两人到底公开吵翻了。
+
+那是洗完澡躺在海滩上，护着晒起泡的光腿躲蠓虫。劳拉仰面朝天躺着，往腿上搭了一条毛巾；萍土耳其式盘腿坐着，两条腿压在身下，光靠两只手驱赶蠓虫。萍白白地想从守口如瓶的劳拉那里掏出些学校的故事——往年放假，她讲这些故事是何等大手大脚——如今只好恣情恣意，唠叨家里那些鸡零狗碎。劳拉带着见过世面的人那种不耐烦的宽容听着：这样的芝麻绿豆，实在不能指望她提起兴趣；她又暗地里笑话萍的天真。可是，等小妹妹重新絮叨起妈妈新近接下的一批了不得的活计，她忍不住气冲冲地说：「这件事你已经讲了十几遍了。也不必扯着嗓子嚷嚷得人人都听见。」
+
+===Original===
+“Oh, Laura! there isn’t anyone anywhere near us﻿ ﻿… and even if there were﻿—why, I thought you’d be so pleased. Mother’s going to give you an extra shilling pocket-money, ’cause of it.”
+
+“Of course I’m pleased. Don’t be so silly, Pin.”
+
+“I’m not *always* silly, Laura,” protested Pin. “And I don’t believe you *are* glad, a bit. Old Anne was, though. She said: ‘Bless her dear heart!’ ”
+
+“Old Anne? Well, I just wonder what next! It’s none of her dashed business.”
+
+“Oh, Laura!” began Pin, growing tearful both at words and tone. “Why, Laura, you’re not ashamed of it, are you?﻿—that mother does sewing?”﻿—and Pin opened her lobelia-blue eyes to their widest, showing what very big eyes they would be, were they not so often swollen with crying.
+
+===Chinese===
+「哦，劳拉！这左近根本一个人也没有嘛……就算有——咦，我还当你听了不知多高兴呢。妈妈要因为这个多给你一先令零花钱。」
+
+「我当然高兴。别这么犯傻，萍。」
+
+「我又不是*整天*犯傻，劳拉。」萍抗议道。「你呀，我才不信你有半点儿高兴。老安妮倒是真高兴。她说：『老天保佑她那颗亲爱的心！』」
+
+「老安妮？嗬，真是新鲜事儿层出不穷！这根本不关她那该死的事。」
+
+「哦，劳拉！」萍开了腔，话头话尾都叫她眼泪汪汪。「咦，劳拉，你不会为这个害臊吧，啊？——妈妈给人做针线活呀？」说着，萍把她那双半边莲色的蓝眼睛睁到了最大，叫人看得出，这双眼睛要不是常哭得发肿，该有多么大。
+
+===Original===
+“Of course not,” said Laura tartly. “But I’m blessed if I can see what it’s got to do with old Anne.”
+
+“But she asked me﻿ ﻿… what mother was working at﻿—and if she’d got any new customers. She just loves mother.”
+
+“Like her cheek!” snapped Laura. “Poking her ugly old nose into what doesn’t concern her. You should just have said you didn’t know.”
+
+“But that would have been a story, Laura!” cried Pin, horrified, “I did know﻿—quite well.”
+
+“Goodness gracious, Pin, you﻿—”
+
+===Chinese===
+「当然不害臊。」劳拉尖刻地说。「可我死活闹不明白，这跟老安妮有什么相干。」
+
+「可她问过我……妈妈手头在做什么活计——还问有没有揽到新主顾。她就是疼妈妈嘛。」
+
+「好大的脸皮！」劳拉呵斥道。「把她那张又老又丑的鼻子，伸到不关她的事里嗅。你就该干脆说你不知道。」
+
+「可那样就是扯瞎话呀，劳拉！」萍吓了一跳，叫道。「我明明知道——知道得清清楚楚。」
+
+「老天爷，萍，你——」
+
+===Original===
+“I’ve never told a story in my life,” said Pin hotly. “And I’m not going to either, for you or anyone. I think you ought to be ashamed of yourself.”
+
+“Hold your silly tongue!”
+
+“I shan’t, Laura. And I think you’re very wicked. You’re not a bit like what you used to be. And it’s all going to school that’s done it﻿—Mother says it is.”
+
+“Oh, don’t be such a blooming ass!” and Laura, stung to the quick, retaliated by taunting Pin with the change that had come to pass in her appearance. To her surprise, she found Pin grown inordinately touchy about her looks: at Laura’s brutal statement of the truth she cried bitterly.
+
+===Chinese===
+「我这辈子还从来没说过一句瞎话。」萍涨红了脸说。「往后也不会，为了你，为了谁都不撒。我看你倒该自个儿害臊。」
+
+「闭上你那张傻嘴！」
+
+「我就不闭，劳拉。我看你坏得很。你一点儿也不像从前的你了。全是上学上成的这样——妈妈说的。」
+
+「哦，别当这么头蠢驴！」劳拉被戳到心窝，反手就拿萍相貌上发生的变化回敬她。谁知她发现，萍对自己的长相已经变得出奇地碰不得：劳拉把实情残忍地一摆，她便伤心地大哭起来。
+
+===Original===
+“I’m not, no, I’m not! I haven’t got a full moon for a face! It’s no fatter than yours. Sarah said last time you were home how fat you were getting.”
+
+“I’m sure I’m not,” said Laura, indignant in her turn.
+
+“Yes, you are,” sobbed Pin. “But you only think other people are ugly, not yourself. I’ll tell mother what you’ve said as soon as ever I get home. And I’ll tell her, too, you want to make me tell stories. And that I’m sure you’ve done something naughty at school, ’cause you won’t ever talk about it. And how you’re always saying bad words like blooming and gosh and golly﻿—yes, I will!”
+
+===Chinese===
+「我不丑，不，我不丑！我的脸又不是满月！它才不比你的胖。上次你回家，萨拉还说你胖成什么样了呢。」
+
+「我肯定不胖。」劳拉说，这回轮到她动了气。
+
+「你就是胖。」萍抽抽搭搭地说。「可你光会嫌别人丑，不嫌你自己。我一到家，就把你说的话原原本本告诉妈妈。我还要告诉她，你想叫我说瞎话。还有，你在学校准是干了什么见不得人的事，因为你怎么也不肯提。还有你老是说那些难听的字眼，什么『该死的』『天哪』『乖乖』——对，我就是要告状！」
+
+===Original===
+“You were always a sneak and a telltale.”
+
+“And you were always a greedy, selfish, deceitful thing.”
+
+“You don’t know anything about me, you numbskull, you!”
+
+“I don’t want to! I know you’re a bad, wicked girl.”
+
+===Chinese===
+「你从来就是个小告密的，就会打小报告。」
+
+「你从来就是个又贪嘴、又自私、又会哄骗人的东西。」
+
+「你对我什么都不知道，你这个榆木脑袋！」
+
+「我才不要知道！我知道你是个又坏又恶毒的丫头。」
+
+===Original===
+After this exchange of home truths, they did not speak to each other for two days: Pin had a temper that smouldered, and could not easily forgive. So she stayed at old Anne’s side, helping to bake scones and leatherjackets; or trotted after the boys, who had dropped into the way of saying: “Come on, little Pin!” as they never said: “Come on, Laura!” and Laura retired in lonely dudgeon to the beach.
+
+===Chinese===
+这一场互抖家底的对骂过后，姐妹俩两天没再开口：萍是闷火的性子，轻易记仇不饶人。于是她守在老安妮身边，帮着烤司康饼和剥皮鱼（leatherjackets）；要不就跟在男孩们屁股后头小跑——男孩们叫顺了口：「来呀，小萍！」却从来不叫：「来呀，劳拉！」劳拉便悻悻然独自退到海滩上去。
+
+===Original===
+She took the estrangement so much to heart that she eased her feelings by abusing Pin in thought; Pin was a pigheaded little ignoramus, as timid as ever of setting one foot before the other. And the rest of them would be just the same﻿—old stick-in-the muds, unchanged by a hair, or, if they *had* changed, then changed for the worse. Laura had somehow never foreseen the day on which she would find herself out of tune with her home circle; with unthinking assurance she had expected that Pin, for instance, would always be eager to keep pace with her. Now, she saw that her little sister would probably never catch up to her again. Such progress as Pin might make﻿—if she were not already glued firm to her silly notions﻿—would be in quite another direction. For the quarrel had made one thing plain to Laura: with regard to her troubles, she need not look to Pin for sympathy: if Pin talked such gibberish at the hint of putting off an inquisitive old woman, what would she﻿—and not she alone﻿—what would they all say to the tissue of lies Laura had spun round Mr. Shepherd, a holy man, a clergyman, and a personal friend of Mother’s into the bargain? She could not blink the fact that, did it come to their ears, they would call her in earnest, what Pin had called her in her temper﻿—bad and wicked. Home was, alas! no longer the snug nest in which she was safe from the slings and shanghais of the world.
+
+===Chinese===
+这场反目让她伤了心，只好在心里痛骂萍出气：萍是个脑子不开窍的犟丫头，胆子还是跟从前一样小，先迈哪只脚都要掂量三遍。家里其余的人也准是一个样——一群老古板，一根头发丝儿也没变；就算*当真*变了，也是越变越糟。不知怎么，劳拉从来没料到会有这么一天：她竟跟家里的人合不上拍了；她想都不想地认定，就说萍吧，会永远急着追随她的脚步。如今她看清了，小妹妹多半永远也追不上她了。萍纵然还会有长进——倘若她还没黏死在她那些傻念头上——也是朝完全另一个方向去了。因为这场吵嘴让劳拉明白了一件事：说到自己的那些祸事，休想从萍这里讨到同情：不过是示意搪塞一个爱打听的老太婆，萍就说出这等浑话，那么她——而且不止她一个——他们所有的人，听了劳拉绕着谢泼德先生——一位圣洁的人、一位教士，外加还是妈妈的一位私交——编下的那一整套谎，又会说出什么来呢？她没法对这桩事实闭眼：这话一旦传进他们耳朵，他们就会正儿八经地叫她萍在气头上叫过的那两个词——又坏又恶毒。家啊，唉！再也不是那个护着她躲开世人飞石与弹弓的暖窝了。
+
+===Original===
+And then there was another thing: did she stay at home, she would have to relive herself into the thousand and one gimcrack concerns, which now, as set forth by Pin, so bored her: the colic Leppie had brought on by eating unripe fruit; the fact that another of Sarah’s teeth had dropped out without extraneous aid. It was all very well for a week or two, but, at the idea of shutting herself wholly up with such mopokes, of cutting herself off from her present vital interests, Laura hastily reconsidered her decision to leave school. No: badly as she had suffered at her companions’ hands, much as she dreaded returning, it was at school she belonged. All her heart was there: in the doings of her equals, the things that really mattered﻿—who would be promoted, who prefect, whose seat changed in the dining-hall. Besides, could one who had experienced the iron rule of Mr. Strachey, or Mrs. Gurley, ever be content to go back and just form one of a family of children? She not, at any rate!
+
+===Chinese===
+再有还有一桩：倘若待在家里，她就得把自己重新活进一千零一件花哨而无谓的琐事里——如今由萍一一转述起来、听得她腻烦透顶的那些事：莱皮贪吃没熟的果子闹起的肚子痛；萨拉又一颗牙没借外力、自己掉了下来。熬上一两个星期自然无妨，可一想到要同这样一群闷葫芦（mopokes）成天关死在一处，把自己同眼下切身的大事一刀两断，劳拉急急忙忙重新掂量起退学的决定。不：在同学们手里受的罪再重，回去的路再叫她胆寒，她终究是属于学校的。她整颗心都在那边：在她的同辈人的种种动静里，在那些真正要紧的事情里——谁升了级，谁当了级长，谁的座次在饭厅里挪动了。再说，一个尝过斯特雷奇先生或格利太太铁腕滋味的人，难道还能心满意足地回去，只做一群孩子里的一个吗？反正她不能！
+
+===Original===
+Thus she lay, all day long, her hands clasped under her neck, a small white speck on the great wave-lapped beach. She watched the surf break, watched the waves creep up and hide the reef, watched the gulls vanish in the sun-saturated blue overhead. Sometimes she rose to her elbow to follow a ship just inside the horizon; and it pleased her to think that this great boat was sailing off, with a load of lucky mortals, to some unknown, fairer world, while she, a poor Cinderella, had to stop behind﻿—even though she knew it was only the English mail going on to Sydney. Of Pin she preferred not to think; nor could she dwell with equanimity on her late misfortunes at school and the trials that awaited her on her reappearance; and since she *had* to think of something, she fell into the habit of making up might-have-been, of narrating to herself how things would have fallen out had her fictions been fact, her ascetic hero the impetuous lover she had made of him. In other words, lying prostrate on the sand, Laura went on with her story.
+
+===Chinese===
+就这样，她整日价躺着，双手交叠垫在颈后，是浪涛环抱的大海滩上一粒白色的小点。她看碎浪拍散，看海浪悄悄爬上来把礁石藏没，看海鸥一只只消失在头顶浸饱了阳光的蓝色里。有时她撑起胳膊肘，目送一艘刚冒出地平线的船；想到这艘大船正载着一船幸运的凡人，驶向某个未知的、更美好的世界，而她这个可怜的灰姑娘只好留下，她便觉得快意——尽管她心里有数，那不过是英国邮船接着开往悉尼去。萍，她宁可不去想；至于新近在学校里吃的那些苦头，还有再露面时等着她的那些关口，她也做不到心平气和地细细回味；既然*总得*想点什么，她便养成了编造种种「假如成真」的习惯，给自己讲述：假如她的虚构都是事实，事情会怎样收场；她那位苦行僧式的男主角，当真成了她笔下那个热烈的情人。换句话说，俯卧在沙滩上，劳拉把她的故事接着往下讲。
+
+===Original===
+When, towards the end of the third week, she and Pin were summoned to spend some days with Godmother, she had acquired such a gusto for this occupation, that she preferred to shirk reality, and let Pin pay the visit alone.
+
+===Chinese===
+到第三个星期快完的时候，她和萍被叫到教母家去住几天；可她那时干这桩营生已经上了瘾，宁可躲开现实，放萍一个人去走这趟亲。
 
 ## XX / 二十
 

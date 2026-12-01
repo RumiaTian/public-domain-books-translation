@@ -11,16 +11,6 @@
 
 ## I How Bessy Pryor Became a Young Lady of Importance /
 
-## I How Bessy Pryor Became a Young Lady of Importance /
-
-## I How Bessy Pryor Became a Young Lady of Importance /
-
-## I How Bessy Pryor Became a Young Lady of Importance /
-
-## I How Bessy Pryor Became a Young Lady of Importance /
-
-## I How Bessy Pryor Became a Young Lady of Importance /
-
 ## I How Bessy Pryor Became a Young Lady of Importance / 
 ===Original===
 
@@ -75,16 +65,6 @@ Miles knew that there was cause for fear; but she had already taken steps to pre
 迈尔斯太太知道有可忧之处；但她已先行设法，防她所预见的祸患于未然。
 
 ## II How Bessy Pryor Wouldn’t Marry the Parson / 二 贝西·普赖尔如何不肯嫁那牧师
-
-## II How Bessy Pryor Wouldn’t Marry the Parson /
-
-## II How Bessy Pryor Wouldn’t Marry the Parson /
-
-## II How Bessy Pryor Wouldn’t Marry the Parson /
-
-## II How Bessy Pryor Wouldn’t Marry the Parson /
-
-## II How Bessy Pryor Wouldn’t Marry the Parson /
 
 ## II How Bessy Pryor Wouldn’t Marry the Parson /
 
@@ -221,14 +201,6 @@ He went away, and when he returned to Launay at the end of four months he found 
 
 ## III How Bessy Pryor Came to Love the Heir of Launay /
 
-## III How Bessy Pryor Came to Love the Heir of Launay /
-
-## III How Bessy Pryor Came to Love the Heir of Launay /
-
-## III How Bessy Pryor Came to Love the Heir of Launay /
-
-## III How Bessy Pryor Came to Love the Heir of Launay /
-
 ## III How Bessy Pryor Came to Love the Heir of Launay / 
 ===Original===
 
@@ -315,12 +287,6 @@ Oh! if she might only have knelt at his feet and hidden her face among her hands
 「那也改变不了。我只得问你能不能爱我。我不能不问你肯不肯爱我。」她当时没有答他；可是在迈尔斯太太慢慢爬回人间的第二个星期里，她起誓说自己确确实实爱他，将会爱他，永远永远对他忠实。
 
 ## IV How Bessy Pryor Owned That She Was Engaged / 四 贝西·普赖尔如何承认自己订了婚
-
-## IV How Bessy Pryor Owned That She Was Engaged /
-
-## IV How Bessy Pryor Owned That She Was Engaged /
-
-## IV How Bessy Pryor Owned That She Was Engaged /
 
 ## IV How Bessy Pryor Owned That She Was Engaged /
 
@@ -443,12 +409,6 @@ The first storm arose from an interview which took place between the mother and 
 
 ## V How Bessy Pryor Ceased to Be a Young Lady of Importance /
 
-## V How Bessy Pryor Ceased to Be a Young Lady of Importance /
-
-## V How Bessy Pryor Ceased to Be a Young Lady of Importance /
-
-## V How Bessy Pryor Ceased to Be a Young Lady of Importance /
-
 ## V How Bessy Pryor Ceased to Be a Young Lady of Importance / 
 ===Original===
 
@@ -557,10 +517,6 @@ This was a question not very easy to answer, and Mr. Gregory said that he must 
 这个问题不易回答，格雷戈里先生说容他想想。迈尔斯太太问这话时心里有数：格雷戈里先生有个未嫁的妹妹，住在诺曼底的阿夫朗什，境况并不宽裕。
 
 ## VI How Bessy Pryor Was to Be Banished / 六 贝西·普赖尔将被如何放逐
-
-## VI How Bessy Pryor Was to Be Banished /
-
-## VI How Bessy Pryor Was to Be Banished /
 
 ## VI How Bessy Pryor Was to Be Banished /
 
@@ -703,8 +659,6 @@ She could not say that Philip would be more likely to become amenable and marry 
 
 ## VII How Bessy Pryor Was Banished to Normandy /
 
-## VII How Bessy Pryor Was Banished to Normandy /
-
 ## VII How Bessy Pryor Was Banished to Normandy / 
 ===Original===
 
@@ -781,8 +735,6 @@ This was brought up to Mrs. Miles when she was still in bed, for as yet she had
 这封信送到迈尔斯太太手里时她还卧在床上，因为她还没有回到她健康年月里的早起日子。她读完，先把它拿得远远的。随后又把它贴上胸口，痛苦地哭了——想着那道日光既被挪开，这宅子何等不见天日。
 
 ## VIII How Bessy Pryor Received Two Letters from Launay / 八 贝西·普赖尔如何收到劳奈府的两封信
-
-## VIII How Bessy Pryor Received Two Letters from Launay /
 
 ## VIII How Bessy Pryor Received Two Letters from Launay /
 

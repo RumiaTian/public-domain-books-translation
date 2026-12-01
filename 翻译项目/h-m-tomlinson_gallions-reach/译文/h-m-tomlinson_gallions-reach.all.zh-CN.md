@@ -1,3 +1,15 @@
+===Original===
+
+Dedicated to
+
+			**Charles E. Hands**
+
+===Chinese===
+
+献给
+
+			**查尔斯·E·汉兹（Charles E. Hands）**
+
 ## I / 一
 
 ===Original===
@@ -6260,15 +6272,3 @@ The sailor’s eye roved over the colours and animation of that inspiriting morn
 「嗬，真是活见鬼。」他说。
 
 「是的，是我们知道的那个看不见的世界在支配我们。并不总是你现在正看着的这一片，辛克莱尔，所以你不必引我去注意它。我看见了。它能叫石头做的心也动一动。可是，除非服从我们知道的那个秩序，人生对我们就没有乐趣可言。」
-
-===Original===
-
-Dedicated to
-
-			**Charles E. Hands**
-
-===Chinese===
-
-献给
-
-			**查尔斯·E·汉兹（Charles E. Hands）**

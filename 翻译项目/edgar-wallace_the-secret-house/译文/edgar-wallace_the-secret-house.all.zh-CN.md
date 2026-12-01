@@ -1,11 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-1. Splits: detectives. ↩︎
-
-===Chinese===
-1. 分卷：侦探类。 ↩︎
-
 ## I / I
 
 ===Original===
@@ -1590,496 +1582,6 @@ Presently he halted and signalled to another cab, crawling along close to the cu
 
 不多时，他停下来，招呼了另一辆贴着路边慢慢爬行的出租车。
 
-## IX / IX
-
-===Original===
-T. B. Smith came down to Great Bradley with only one object in view. He knew that the solution to the mystery, not only of Farrington’s disappearance, but possibly the identity of the mysterious Mr. Fallock, was to be found rather in this small town than in the metropolis. Scotland Yard was on its mettle. Within a space of seven days there had been two murders, a mysterious shooting, and a suicide so full of extraordinary features as to suggest foul play, without the police being in the position to offer a curious and indignant public the slightest resemblance of a clue. This, following as it had upon a shooting affray at the Docks, had brought Scotland Yard to a position of defence.
-
-“There are some rotten things being said about us,” said the Chief Commissioner on the morning of T. B.’s departure. He threw a paper across the table, and T. B. picked it up with an enigmatic smile. He read the flaring column in which the intelligence of the police department was called into question, without a word, and handed the paper back to his chief.
-
-“I think we might solve all these mysteries in one swoop,” he said. “I am going down today to inspect the Secret House﻿—that is where one end of the solution lies.”
-
-The Chief Commissioner looked interested.
-
-“It is very curious that you should be talking about that,” he said. “I have had a report this morning from the chief constable of the county on that extraordinary ménage.”
-
-===Chinese===
-T. B. 史密斯到大布拉德利来，目标只有一个。他知道，这个谜的答案——不仅是法林顿失踪之谜，也许还包括神秘的法洛克先生的身份——与其去大都会里找，不如到这座小镇来找。苏格兰场正憋着一口气。七天之内，发生了两起谋杀、一场离奇枪击，还有一场疑点重重、几近他杀的“自杀”，而警方却拿不出一丝一毫像样的线索，去应付好奇而愤怒的公众。这又紧跟着船坞枪击案而来，把苏格兰场逼到了守势。
-
-“外头说了我们不少难听话，”T. B. 出发那天早晨，总监说。他把一份报纸扔过桌面，T. B. 带着高深莫测的微笑拾起来。他把那篇火药味十足的专栏——文章里警方的办案能力被质疑了个遍——一言不发地读完，把报纸递还上司。
-
-“我想咱们可以一口气把所有这些谜一锅端，”他说，“我今天下去查一查秘密之家——谜底的一头就藏在那里。”
-
-总监露出了感兴趣的神色。
-
-“说来也怪，你偏提到这个，”他说，“今天早上我刚收到郡警察局长关于那户非同寻常的人家的报告。”
-
-===Original===
-“And what has he to say about it?”
-
-Sir Gordon Billings shrugged his shoulders.
-
-“It is one of those vague reports which chief constables are in the habit of furnishing,” he said, drily. “Apparently the owner is an American, an invalid, and is eccentric. More than this﻿—and this will surprise you﻿—he has been certified by competent medical authorities as being insane.”
-
-“Insane?” T. B. repeated in surprise.
-
-“Insane,” nodded the chief; “and he has all the privileges which the Lunacy Act confers upon a man. That is rather a facer.”
-
-T. B. looked thoughtful.
-
-“I had a dim idea that I might possibly discover in the occupant one who was, at any rate, a close relative to Fallock.”
-
-“You are doomed to disappointment,” smiled the chief; “there is no doubt about that. I have had all the papers up. The man was certified insane by two eminent specialists, and is under the care of a doctor who lives on the premises, and who also acts as secretary to this Mr. Moole. The secret of the Secret House is pretty clear; it is a private lunatic asylum﻿—that, and nothing else.”
-
-T. B. thought for a while.
-
-“At any rate no harm can be done by interviewing this cloistered Mr. Moole, or by inspecting the house,” he said.
-
-===Chinese===
-“他怎么说？”
-
-戈登·比林斯爵士（Sir Gordon Billings）耸了耸肩。
-
-“就是警察局长们惯常呈上的那种语焉不详的报告，”他干巴巴地说，“据说主人是个美国人，是个病号，性子古怪。还有更邪门的——这您可要吃惊了——他已被有资质的医疗机构鉴定为精神失常。”
-
-“精神失常？”T. B. 诧异地重复。
-
-“精神失常，”总监点头，“而且《精神病法》（Lunacy Act）赋予一个人的特权他一应俱全。这可有点棘手。”
-
-T. B. 沉吟起来。
-
-“我原本隐隐指望，能在那位主人身上发现一个至少与法洛克沾亲带故的人。”
-
-“那你注定要失望了，”总监笑着说，“这一点毫无疑问。案卷我全调上来了。此人经两位权威专家鉴定为精神失常，由一位住在宅内的医生照料，这位医生还兼任穆尔先生的秘书。秘密之家的秘密相当清楚：它是一家私立疯人院——如此而已，别无其他。”
-
-T. B. 想了一会儿。
-
-“不管怎样，见一见这位深居简出的穆尔先生，查一查那座宅子，总没有坏处。”他说。
-
-===Original===
-He arrived in Great Bradley in the early part of the afternoon, and drove straight away to the Secret House. The flyman put him down at some distance from the big entrance gate, and he made a careful and cautious reconnaissance of the vicinity. The house was a notable one. It made no pretence at architectural beauty, standing back from the road, and in the very centre of a fairly uncultivated patch of ground. All that afternoon he measured and observed the peculiarities of the approach, the lie of the ground, the entrances, and the exits, and had obtained too a cautious and careful observation of the great electrical power house, which stood in a clump of trees about a hundred yards from the house itself.
-
-The next morning he paid a more open visit. This time his fly put him down at the gateway of the house, and he moved slowly up the gravel pathway to the big front entrance door. He glanced at the tip of the power house chimney which showed over the trees, and shook his head in some doubt. He had furtively inspected the enormous plant which the eccentric owner of the Secret House had found it necessary to lay down.
-
-“Big enough to run an electric railway,” was his mental comment. He had seen, too, the one-eyed engineer, a saturnine man with a disfiguring scar down one side of his face, and a trick of showing his teeth on one side of his mouth when he smiled.
-
-T. B. would have pursued his investigations further, but suddenly he had felt something click under his feet, as he stood peering in at the window, and instantly a gong had clanged, and a shutter dropped noiselessly behind the window, cutting off all further view.
-
-T. B. had retired hastily and had cleared the gates just before they swung to, obviously operated by somebody in the power house.
-
-===Chinese===
-午后刚过不久，他抵达大布拉德利，驱车直奔秘密之家。马车夫在离大门还有一段路的地方放他下车，他对四周做了一番细致而谨慎的侦察。这座宅子很扎眼。它毫不讲究建筑之美，远离大路，端端正正立在一片近乎荒芜的地皮中央。整个下午，他测量并观察进路的特征、地势、各处出入口，还小心谨慎地观察了那座大型发电房——它坐落在离宅子约一百码的一片树丛里。
-
-次日早晨，他进行了一次更为公开的拜访。这一回马车把他放在宅子门口，他沿着砾石甬道缓缓走向气派的正门。他瞥了一眼树梢上方露出的发电房烟囱，将信将疑地摇了摇头。他已经偷偷察看过秘密之家那位古怪主人认为有必要置办的那套庞大设备。
-
-“开一条电气化铁路都绰绰有余。”他心里这样评价。他还见过那个独眼技师，一个阴沉的人，半边脸上一道破相的疤，笑起来惯于只朝嘴的一侧龇牙。
-
-T. B. 本想再查探下去，可就在他站在窗前往里窥望时，脚下忽然咔哒一响，锣声当即铿然炸开，一扇卷帘无声无息地在窗后落下，把视线遮了个严实。
-
-T. B. 急忙撤退，赶在大门合拢之前抢了出去——门显然是发电房里的什么人操纵的。
-
-===Original===
-His present visit was less furtive and it was in broad daylight, with two detectives ostentatiously posted at the gates, that he made his call﻿—for he took no unnecessary risks.
-
-He walked up the four broad marble steps to the portico of the house, and wiped his feet upon a curious metal mat as he pressed the bell. The door itself was half hidden by a hanging curtain, such as one may see screening the halls of suburban houses, made up of brightly coloured beads or lengths of bamboo. In this case it was made by suspending thousands of steel beads upon fine wire strings from a rod above the door. It gave the impression that the entrance itself was of steel, but when in answer to his summons the door was opened, the *chick* looped itself up on either side in the manner of a stage curtain, and it seemed to work automatically on the opening of the door.
-
-There stood in the entrance a tall man, with a broad white face and expressionless eyes. He was dressed soberly in black, and had the restrained and deferential attitude of the superior manservant.
-
-“I am Mr. Smith, of Scotland Yard,” said T. B. briefly, “and I wish to see Mr. Moole.”
-
-The man in black looked dubious.
-
-“Will you come in?” he asked, and T. B. was shown into a large comfortably furnished sitting-room.
-
-===Chinese===
-这一次登门不那么鬼祟了，他是在光天化日之下造访的，还特意让两名侦探大张旗鼓地守在大门口——因为他从不冒不必要的险。
-
-他登上四级宽阔的大理石台阶，走到宅子的门廊下，在一块古怪的金属蹭鞋垫上擦了擦鞋，按响了门铃。房门本身被一幅悬垂的门帘遮去了一半，这种门帘就像郊区人家挂在门厅里挡风的那种，或用彩色珠子串成，或用一节节竹子缀就。眼前这一幅，却是把成千上万颗钢珠用细钢丝穿起，吊在门楣上的一根横杆上。乍一看，会以为门洞本身就是钢制的；可等他按铃之后门一开，那道钢珠帘便像舞台大幕似的向两侧自行收拢，看来是随开门动作自动收放。
-
-门厅里立着一个高个子男人，一张白净的宽脸，一双毫无表情的眼睛。他穿着素净的黑衣裳，带着高级男仆那种克制而恭谨的姿态。
-
-“我是苏格兰场的史密斯先生，”T. B. 简短地说，“我想见穆尔先生。”
-
-黑衣人面露迟疑。
-
-“您请进好吗？”他问。T. B. 被让进一间陈设舒适的大起居室。
-
-===Original===
-“I am afraid you can’t see Mr. Moole,” said the man, as he closed the door behind him; “he is, as you probably know, a partial invalid, but if there is anything I can do﻿—”
-
-“You can take me to Mr. Moole,” said T. B. with a smile; “short of that﻿—nothing.”
-
-The man hesitated.
-
-“If you insist,” he began.
-
-The detective nodded.
-
-“I am his secretary and his doctor﻿—Doctor Fall,” the other introduced himself, “and it may mean trouble for me﻿—perhaps you will tell me your business?”
-
-“My business is with Mr. Moole.”
-
-The doctor bowed.
-
-“Come this way,” he said, and he led the detective across the broad hall. He opened a plain door, and disclosed a small lift, standing aside for the other to enter.
-
-“After you,” said T. B. politely.
-
-Dr. Fall smiled and entered, and T. B. Smith followed.
-
-===Chinese===
-“恐怕您见不了穆尔先生，”那人回身关上门，说道，“您大概知道，他是个半残的病号，不过若有什么我能效劳的——”
-
-“您能效劳的，就是带我去见穆尔先生，”T. B. 微笑着说，“除此之外——免谈。”
-
-那人迟疑了。
-
-“如果您坚持的话——”他开口道。
-
-侦探点了点头。
-
-“我是他的秘书，也是他的医生——福尔医生。”对方自我介绍道，“这可能会给我惹麻烦——您是不是可以先说说来意？”
-
-“我的来意就在穆尔先生身上。”
-
-医生一躬身。
-
-“这边走。”他说着，领侦探穿过宽阔的门厅。他推开一扇素色的门，里面是一间小型电梯，他侧身让客先进。
-
-“您先请。”T. B. 客气地说。
-
-福尔医生笑笑走了进去，T. B. 史密斯跟在后面。
-
-===Original===
-The lift shot swiftly upward and came to a rest at the third floor.
-
-It was not unlike an hotel, thought T. B., in the general arrangement of the place.
-
-Two carpeted corridors ran left and right, and the wall before him was punctured with doorways at regular intervals. His guide led him to the left, to the end of the passage, and opened the big rosewood door which faced him. Inside was another door. This he opened, and entered a big apartment and T. B. followed. The room contained scarcely any furniture. The panelling on the walls was of polished myrtle; a square of deep blue carpet of heavy pile was set exactly in the centre, and upon this stood a silver bedstead. But it was not the furnishing or the rich little gilt table by the bedside or the hanging electrolier which attracted T. B.’s attention; rather his eyes fell instantly upon the man on the bed.
-
-A man with an odd yellow face, who, with his steady unwinking eyes might have been a figure of wax save for the regular rise and fall of his breast, and the spasmodic twitching of his lips. T. B. judged him to be somewhere in the neighbourhood of seventy, and, if anything, older. His face was without expression; his eyes, which turned upon the intruder, were bright and beady.
-
-===Chinese===
-电梯嗖地蹿上去，停在三楼。
-
-这地方的总体格局倒有几分像家旅馆，T. B. 心想。
-
-两条铺着地毯的走廊一左一右，面前的墙上等距开着一个个门洞。引路人带他往左，走到走廊尽头，打开正对着的桃花心木大门。里面还有一道门。他开了这道门，走进一间大房间，T. B. 跟了进去。屋里几乎没有家具。墙上的镶板是磨光的爱神木；正中央端端正正铺着一块厚绒的深蓝色地毯，地毯上立着一张银床架。可吸引 T. B. 注意的，并不是这些陈设，不是床边那张华贵的小镀金桌，也不是悬垂的吊灯；他的目光立刻落在了床上那个人身上。
-
-那是一张蜡黄的怪脸，那双一眨不眨的眼睛，若不是胸口规律地起伏、嘴唇一阵阵抽动，简直像一尊蜡像。T. B. 估摸他有七十上下，只多不少。他脸上毫无表情；转向闯入者的那双眼睛，又亮又小，像两粒豆。
-
-===Original===
-“This is Mr. Moole,” said the suave secretary. “I am afraid if you talk to him you will get little in the way of information.”
-
-T. B. stepped to the side of the bed and looked down. He nodded his head in greeting, but the other made no response.
-
-“How are you, Mr. Moole?” said T. B. gently. “I have come down from London to see you.”
-
-There was still no response from the shrunken figure under the bedclothes.
-
-“What is your name?” asked T. B. after a while.
-
-For an instant a gleam of intelligence came to the eyes of the wreck. His mouth opened tremulously and a husky voice answered him.
-
-“Jim Moole,” it croaked, “poor old Jim Moole; ain’t done nobody harm.”
-
-Then his eyes turned fearfully to the man at T. B.’s side; the old lips came tightly together and no further encouragement from T. B. could make him speak again.
-
-===Chinese===
-“这位就是穆尔先生，”秘书温文尔雅地说，“恐怕您跟他谈话，问不出什么名堂。”
-
-T. B. 走到床边，低头看他。他点头致意，对方却毫无反应。
-
-“您好吗，穆尔先生？”T. B. 温和地说，“我是从伦敦下来看您的。”
-
-被子底下那具干瘪的身形依然毫无反应。
-
-“您叫什么名字？”过了一会儿，T. B. 问。
-
-刹那间，这具行尸走肉的眼里闪过一丝灵智的光。他的嘴哆嗦着张开，一个沙哑的声音回答了他。
-
-“吉姆·穆尔，”那声音嘶哑地说，“可怜的老吉姆·穆尔；没害过谁。”
-
-随即他的眼睛惶恐地转向 T. B. 身旁那个人；两片老嘴唇紧紧抿住，T. B. 再怎么劝，也没能让他开口。
-
-===Original===
-A little later T. B. was ushered out of the room.
-
-“You agree with me,” said the doctor smoothly, “Mr. Moole is not in a position to carry on a very long conversation.”
-
-T. B. nodded.
-
-“I quite agree,” he said, pleasantly. “An American millionaire﻿—Mr. Moole﻿—is he not?”
-
-Dr. Fall inclined his head. His black eyes never left T. B.’s face.
-
-“An American millionaire,” he repeated.
-
-“He does not talk like an American,” said T. B.; “even making allowances that one must for his mental condition, there is no inducement to accept the phenomenon.”
-
-“Which phenomenon?” asked the other, quickly.
-
-===Chinese===
-过了一小会儿，T. B. 被引出了房间。
-
-“您也同意我的看法，”医生圆滑地说，“穆尔先生的状态，撑不起一场长谈。”
-
-T. B. 点点头。
-
-“我完全同意，”他愉快地说，“美国百万富翁——穆尔先生——是吧？”
-
-福尔医生微微颔首。他那双黑眼睛一刻没有离开 T. B. 的脸。
-
-“美国百万富翁。”他重复道。
-
-“他说话可不像个美国人，”T. B. 说，“即便对他的精神状况做足了该有的体谅，这种怪现象还是让人无从接受。”
-
-“哪种怪现象？”对方急忙问。
-
-===Original===
-“That which causes an American millionaire, a man probably of some refinement and education, at any rate of some lingual characteristics, to talk like a Somerset farm labourer.”
-
-“What do you mean?” asked the other harshly.
-
-“Just what I say,” said T. B. Smith; “he has the burr of a man who has been brought up in Somerset. He is obviously one who has had very little education. My impression of him does not coincide with your description.”
-
-“I think, Mr. Smith,” said the other, quietly, “that you have had very little acquaintance with people who are mentally deficient, otherwise you would know that those unfortunate fellow-creatures of ours who are so afflicted are very frequently as unrecognizable from their speech as from their actions.”
-
-He led the way to the lift door, but T. B. declined its service.
-
-“I would rather walk down,” he said.
-
-===Chinese===
-“一个美国百万富翁，一个多少该有些教养和学识的人，至少总该有点言语上的特征，说起话来却像个萨默塞特（Somerset）的农场雇工，这就是那种怪现象。”
-
-“您这是什么意思？”对方恶声问。
-
-“就是字面意思，”T. B. 史密斯说，“他满口是在萨默塞特长大的人那种土腔。他显然没受过什么教育。我对他的印象，跟您的描述对不上。”
-
-“我想，史密斯先生，”对方不动声色地说，“您对心智残缺的人接触得太少，否则您就该知道，我们那些遭此不幸的同类，从言谈上往往和从举止上一样，认不出本来面目。”
-
-他在前面引路走向电梯门，T. B. 却谢绝了。
-
-“我宁可走下去。”他说。
-
-===Original===
-He wanted to be better acquainted with this house, to have a larger knowledge of its topography than the ascent and descent by means of an electric lift would allow him. Dr. Fall offered no objection, and led the way down the red carpeted stairs.
-
-“I am well acquainted with people of unsound mind,” T. B. went on, “especially that section of the insane whose lunacy takes the form of dropping their aitches.”
-
-“You are being sarcastic at my expense,” said the other, suddenly turning to him with a lowered brow. “I think it is only right to tell you that, in addition to being Mr. Moole’s secretary, I am a doctor.”
-
-“That is also no news to me,” smiled T. B. “You are an American doctor with a Pennsylvania degree. You came to England in eighteen hundred and ninety-six, on board the *Lucania*. You left New York hurriedly as the result of some scandal in which you were involved. It is, in fact, much easier to trace your movements since the date of your arrival than it is to secure exact information concerning Mr. Moole, who is apparently quite unknown to the American Embassy.”
-
-The large face of the secretary flushed to a deep purple.
-
-“You are possibly exceeding your duty,” he said, gratingly, “in recalling a happening of which I was but an innocent victim.”
-
-“Possibly I am,” agreed T. B.
-
-===Chinese===
-他想更熟悉熟悉这座宅子，多掌握些它的格局，这是坐电梯上上下下所办不到的。福尔医生没有异议，领路走下铺着红地毯的楼梯。
-
-“我对精神失常的人可熟得很，”T. B. 接着说，“尤其是疯人里那一类：疯病发作的形式，是把字头的 h 音都丢掉的那种。”
-
-“您这是拿我开涮，”对方突然转身，压着眉说，“我想有必要告诉您：我除了是穆尔先生的秘书，还是个医生。”
-
-“这对我来说也不是新闻，”T. B. 微笑，“您是个持宾夕法尼亚学位的美国医生。一八九六年，您乘‘卢卡尼亚’号（Lucania）来到英国。您是卷进了某桩丑闻，才仓皇离开纽约的。事实上，追查您登岸之后的行踪，比弄清穆尔先生的底细容易得多——后者在美国大使馆那里显然查无此人。”
-
-秘书那张宽脸涨成了猪肝色。
-
-“您翻出一桩旧事，而我当年不过是无辜的受累者，”他咬牙切齿地说，“您这样恐怕是越权了吧。”
-
-“恐怕是的。”T. B. 表示同意。
-
-===Original===
-He bowed slightly to the man, and descended the broad steps to the unkempt lawn in front of the house. He was joined at the gate by the two men he had brought down. One of these was Ela.
-
-“What did you find?” asked that worthy man.
-
-“I found much that will probably be useful to us in the future,” said T. B., as he stepped into the fly, followed by his subordinate.
-
-He turned to the third detective.
-
-“You had better wait here,” he said, “and report on who arrives and who departs. I shall be back within a couple of hours.”
-
-The man saluted, and the fly drove off.
-
-“I have one more call to make,” said T. B. Smith, “and I had better make that alone, I think. Tell the flyman to drop me at Little Bradley Rectory.”
-
-===Chinese===
-他朝那人微微一躬，走下宽阔的台阶，踏上宅前那片疏于修剪的草坪。在大门口，他带来的两个人迎上来与他会合。其中一个便是埃拉。
-
-“查到什么了？”这位可敬的先生问。
-
-“查到不少东西，往后多半用得上。”T. B. 说着，跨进马车，部下跟了上去。
-
-他转向第三个侦探。
-
-“你最好留在这儿，”他说，“谁来了、谁走了，都记下来报告我。两个钟头之内我回来。”
-
-那人敬了个礼，马车驶走了。
-
-“我还要拜访一处，”T. B. 史密斯说，“那一处，我想还是我一个人去的好。叫车夫把我放在小布拉德利牧师宅邸。”
-
-===Original===
-Lady Constance Dex was not unprepared for the visit of the detective. She had seen him from the window of her room, driving past the rectory in the direction of the Secret House, and he found her expectantly waiting him in the drawing-room.
-
-He came straight to the heart of the matter.
-
-“I have just been to visit a man who I understand is a friend of yours,” he said.
-
-She inclined her head.
-
-“You mean Mr. Moole?”
-
-“That is the man,” said the cheerful T. B.
-
-She thought for a long time before she spoke again. She was evidently making up her mind as to how much she would tell this insistent officer of the law.
-
-“I suppose you might as well know the whole facts of the case,” she said; “if you will sit over there, I will supplement the information I gave you in Brakely Square a few days ago.”
-
-T. B. seated himself.
-
-“I am certainly a visitor to the Secret House,” she said, after a while. She did not look at the detective as she spoke, but kept her gaze fixed upon the window and the garden without.
-
-===Chinese===
-康斯坦丝·德克斯夫人对侦探的来访并非毫无准备。她已从自己房间的窗口望见他乘车经过牧师宅邸，往秘密之家去了。他到时，发现她正在客厅里含笑相候。
-
-他开门见山。
-
-“我刚去拜访了一个人，据我了解，他是您的朋友。”他说。
-
-她微微颔首。
-
-“您是说穆尔先生？”
-
-“正是此人。”T. B. 神色轻快地说。
-
-她想了很久才又开口。她显然正在掂量，该把多少实情告诉这位不依不饶的执法官。
-
-“我想，您索性知道全部实情也好，”她说，“您坐到那边去，我把几天前在布雷克利广场没说完的话，给您补齐。”
-
-T. B. 坐下了。
-
-“我确实是秘密之家的访客，”过了一会儿她说。说话时她不看侦探，目光一直望着窗外的花园。
-
-===Original===
-“I told you that I have had one love affair in my life; that affair,” she went on steadily, “was with George Doughton; you probably know his son.”
-
-T. B. nodded.
-
-“It was a case of love at first sight. George Doughton was a widower, a good-natured, easygoing, lovable man. He was a brave and brilliant man too, famous as an explorer as you know. I met him first in London; he introduced me to the late Mr. Farrington, who was a friend of his, and when Mr. Farrington came to Great Bradley and took a house here for the summer, George Doughton came down as his guest, and I got to know him better than ever I had known any human being before in my life.”
-
-She hesitated again.
-
-“We were lovers,” she went on, defiantly﻿—“why should I not confess to an experience of which I am proud?﻿—and our marriage was to have taken place on the very day he sailed for West Africa. George Doughton was the very soul of honour, a man to whom the breath of scandal was as a desert wind, withering and terrible. He was never in sympathy with the modern spirit of our type, was old-fashioned in some respects, had an immense and beautiful conception of women and their purity, and carried his prejudices against, what we call smart society, to such an extent that, if a man or woman of his set was divorced in circumstances discreditable to themselves, he would cut them out of his life.”
-
-===Chinese===
-我告诉过您，我这一生只有过一场恋情；那场恋情，”她平静地说下去，“就是和乔治·道顿；他儿子您大概认识。”
-
-T. B. 点点头。
-
-“那是一见钟情。乔治·道顿是个鳏夫，心地宽厚，性子随和，人见人爱。他也勇敢出众，是个大名鼎鼎的探险家，这您知道。我最初在伦敦遇见他；他把我介绍给已故的法林顿先生——那是他的一位朋友。后来法林顿先生到的大布拉德利，在这里租了座房子消夏，乔治·道顿来做客，我对他的了解，超过了平生对任何一个人的了解。”
-
-她又迟疑了。
-
-“我们是恋人，”她挑衅地说下去——“这样一段我引以为傲的经历，我为什么不承认？——我们的婚期，本定在他启航去西非的那一天。乔治·道顿是荣誉的化身，对这样的人来说，流言蜚语就像沙漠风暴，所过之处，摧枯拉朽，令人生畏。他从不认同我们这个圈子的摩登做派，某些方面相当老派，对女性及其贞洁怀有一种博大而美好的观念，而且他对所谓的时髦社交界的偏见根深蒂固：凡是他那个圈子里有人离婚、且过错在自己，他便会同此人恩断义绝。”
-
-===Original===
-Her voice faltered, and she seemed to find difficulty in continuing, but she braced herself to it.
-
-“I had been divorced,” she went on, in a low voice; “in my folly I had been guilty of an indiscretion which was sinless as it was foolish. I had married a cold, rigid and remorseless man when I was little more than a child, and I had run away from him with one who was never more to me than a brother. A chivalrous, kindly soul who paid for his chivalry dearly. All the evidence looked black against me, and my husband had no difficulty in securing a divorce. It passed into the oblivion of forgotten things, yet in those tender days when my love for George Doughton grew I lived in terror least a breath of the old scandal should be revived. I had reason for that terror, as I will tell you. I was, as I say, engaged to be married. Two days before the wedding George Doughton left me without a word of explanation. The first news that I received was that he had sailed for Africa; thereafter I never heard from him.” She dropped her voice until she was hardly audible.
-
-T. B. preserved a sympathetic silence. It was impossible to doubt the truth of all she was saying, or to question her anguish. Presently she spoke again.
-
-“Mr. Farrington was most kind, and it was he who introduced me to Dr. Fall.”
-
-===Chinese===
-她的声音发颤，似乎难以为继，但她强撑着说了下去。
-
-“我离过婚，”她低声继续道，“由于年轻糊涂，我犯下了一桩既愚蠢却无罪的失检。我差不多还是个孩子时就嫁了一个冷酷、刻板、毫无怜悯的男人，后来我跟另一个人私奔了——他对我从来只是兄长之情。那是个侠骨柔肠的好人，为他的侠肠付出了高昂的代价。一切证据于我都是黑的，我丈夫不费吹灰之力便获准离婚。这事渐渐沉入遗忘，可在我对乔治·道顿的爱与日俱增的那些温柔日子里，我始终提心吊胆，唯恐旧日丑闻的些许风声再度掀起。我的害怕是有来由的，这一点我下面会告诉您。正如我说过的，我订了婚。婚礼前两天，乔治·道顿没留下一句解释，离开了我。我得到的第一个消息，是他已经启航去了非洲；此后我再没有得到过他的音讯。”她的声音低下去，低得几乎听不见。
-
-T. B. 报以同情的沉默。她说的这一切不可能有假，她的痛苦也不容置疑。过了一会儿，她又开口了。
-
-“法林顿先生待我极好，也正是他把我引荐给了福尔医生。”
-
-===Original===
-“Why?” asked T. B. quickly.
-
-She shook her head.
-
-“I never understood until quite lately,” she said. “At the time I accepted as a fact that Dr. Fall had large interests in West Africa, and would enable me to get into communication with George Doughton. I clutched at straws, so to speak; I became a constant visitor to the Secret House, the only outside visitor that extraordinary domain has ever had within memory. I found that my visits were not without result. I was enabled to trace the movements of my lover; I was enabled, too, to send letters to him in the certainty that they would reach him. I have reason now to know that Mr. Farrington had another object in introducing me; he wanted me kept under the closest observation lest I should get into independent communication with George Doughton. That is all the story so far as my acquaintance with the Secret House is concerned. I have only seen Mr. Moole on one occasion.”
-
-“And Farrington?” asked T. B.
-
-She shook her head.
-
-“I have never seen Mr. Farrington in the house,” she replied.
-
-===Chinese===
-“为什么？”T. B. 敏锐地问。
-
-她摇了摇头。
-
-“直到最近我才想明白，”她说，“当时我只当是事实：福尔医生在西非有大宗产业，能让我同乔治·道顿通上音讯。可以说，我是在捞救命稻草；我成了秘密之家的常客——记忆之中，那片奇宅只有我这一个外来访客。我发现我的造访并非全无收获：我得以追踪我恋人的行踪；我还得以给他捎信，并且确信信能送到他手上。如今我才有理由明白，法林顿先生引荐我另有目的：他要把我置于最严密的监视之下，免得我独立同乔治·道顿取得联系。就我与秘密之家的交往而言，事情的全部就是这样。穆尔先生，我只见过一面。”
-
-“那法林顿呢？”T. B. 问。
-
-她摇摇头。
-
-“我从未在那座宅子里见过法林顿先生。”她答道。
-
-===Original===
-“Or Montague Fallock?” he suggested.
-
-She raised her eyebrows.
-
-“I have never seen Montague Fallock,” she said slowly, “though I have heard from him. He, too, knew of the scandal; he it was who blackmailed me in the days of my courtship.”
-
-“You did not tell me about that,” said T. B.
-
-“There is little to tell,” she said, with a weary gesture; “it was this mysterious blackmailer who terrified me, and to whose machinations I ascribe George Doughton’s discovery, for now I know that he was told of my past, and was told by Montague Fallock. He demanded impossible sums. I gave him as much as I could, almost ruined myself to keep this blackmailer at bay, but all to no purpose.”
-
-She rose and paced the room.
-
-“I have not finished with Montague Fallock,” she said.
-
-She turned her white face to the detective, and he saw a hard gleam in her eye.
-
-“There is much that I could tell you, Mr. Smith, which would enable you perhaps to bring to justice the most dastardly villain that has ever walked the earth.”
-
-“May I suggest,” said T. B. gently, “that you place me in possession of those facts?”
-
-She smiled, implying a negative.
-
-“I have my own plans for avenging the murder of my lover and the ruin of my life,” she said hardly. “When Montague Fallock dies, I would rather he died by my hand.”
-
-===Chinese===
-“那蒙塔古·法洛克呢？”他提示道。
-
-她扬起眉毛。
-
-“我从没见过蒙塔古·法洛克，”她缓缓地说，“不过我收到过他的信。那桩丑闻他也是知情的；当初向我敲诈的，正是他，就在我谈婚论嫁的日子。”
-
-“这个您可没告诉过我。”T. B. 说。
-
-“没什么好讲的，”她疲惫地摆了摆手，“吓破我胆的正是这个神秘的敲诈者，我也把乔治·道顿的知情归咎于他的阴谋——如今我明白了，有人把我的过去告诉了他，而告诉他的正是蒙塔古·法洛克。他索要的天文数字。我尽其所能地给，几乎把自己弄到破产，才勉强挡住这个敲诈者，可一切都是徒劳。”
-
-她站起身，在屋里踱步。
-
-“我同蒙塔古·法洛克还没算完。”她说。
-
-她把苍白的脸转向侦探，他看见她眼里一道冷硬的光。
-
-“我有许多可以告诉您的东西，史密斯先生，也许能让您把古往今来最卑劣的恶棍送上法庭。”
-
-“我能否提个建议，”T. B. 温和地说，“把那些实情交给我？”
-
-她一笑，笑意里是拒绝。
-
-“为我恋人的被杀、为我一生的被毁，我自有我的复仇计划，”她语气生硬地说，“蒙塔古·法洛克死的时候，我宁愿他死在我手里。”
-
 ## V / V
 
 ===Original===
@@ -3457,6 +2959,496 @@ She busied herself for some time changing her dress and removing the signs of he
 “把车开进车库，”她说，“我去看看杰克逊太太（Mrs. Jackson）。”
 
 “是，夫人。”仆人说。
+
+## IX / IX
+
+===Original===
+T. B. Smith came down to Great Bradley with only one object in view. He knew that the solution to the mystery, not only of Farrington’s disappearance, but possibly the identity of the mysterious Mr. Fallock, was to be found rather in this small town than in the metropolis. Scotland Yard was on its mettle. Within a space of seven days there had been two murders, a mysterious shooting, and a suicide so full of extraordinary features as to suggest foul play, without the police being in the position to offer a curious and indignant public the slightest resemblance of a clue. This, following as it had upon a shooting affray at the Docks, had brought Scotland Yard to a position of defence.
+
+“There are some rotten things being said about us,” said the Chief Commissioner on the morning of T. B.’s departure. He threw a paper across the table, and T. B. picked it up with an enigmatic smile. He read the flaring column in which the intelligence of the police department was called into question, without a word, and handed the paper back to his chief.
+
+“I think we might solve all these mysteries in one swoop,” he said. “I am going down today to inspect the Secret House﻿—that is where one end of the solution lies.”
+
+The Chief Commissioner looked interested.
+
+“It is very curious that you should be talking about that,” he said. “I have had a report this morning from the chief constable of the county on that extraordinary ménage.”
+
+===Chinese===
+T. B. 史密斯到大布拉德利来，目标只有一个。他知道，这个谜的答案——不仅是法林顿失踪之谜，也许还包括神秘的法洛克先生的身份——与其去大都会里找，不如到这座小镇来找。苏格兰场正憋着一口气。七天之内，发生了两起谋杀、一场离奇枪击，还有一场疑点重重、几近他杀的“自杀”，而警方却拿不出一丝一毫像样的线索，去应付好奇而愤怒的公众。这又紧跟着船坞枪击案而来，把苏格兰场逼到了守势。
+
+“外头说了我们不少难听话，”T. B. 出发那天早晨，总监说。他把一份报纸扔过桌面，T. B. 带着高深莫测的微笑拾起来。他把那篇火药味十足的专栏——文章里警方的办案能力被质疑了个遍——一言不发地读完，把报纸递还上司。
+
+“我想咱们可以一口气把所有这些谜一锅端，”他说，“我今天下去查一查秘密之家——谜底的一头就藏在那里。”
+
+总监露出了感兴趣的神色。
+
+“说来也怪，你偏提到这个，”他说，“今天早上我刚收到郡警察局长关于那户非同寻常的人家的报告。”
+
+===Original===
+“And what has he to say about it?”
+
+Sir Gordon Billings shrugged his shoulders.
+
+“It is one of those vague reports which chief constables are in the habit of furnishing,” he said, drily. “Apparently the owner is an American, an invalid, and is eccentric. More than this﻿—and this will surprise you﻿—he has been certified by competent medical authorities as being insane.”
+
+“Insane?” T. B. repeated in surprise.
+
+“Insane,” nodded the chief; “and he has all the privileges which the Lunacy Act confers upon a man. That is rather a facer.”
+
+T. B. looked thoughtful.
+
+“I had a dim idea that I might possibly discover in the occupant one who was, at any rate, a close relative to Fallock.”
+
+“You are doomed to disappointment,” smiled the chief; “there is no doubt about that. I have had all the papers up. The man was certified insane by two eminent specialists, and is under the care of a doctor who lives on the premises, and who also acts as secretary to this Mr. Moole. The secret of the Secret House is pretty clear; it is a private lunatic asylum﻿—that, and nothing else.”
+
+T. B. thought for a while.
+
+“At any rate no harm can be done by interviewing this cloistered Mr. Moole, or by inspecting the house,” he said.
+
+===Chinese===
+“他怎么说？”
+
+戈登·比林斯爵士（Sir Gordon Billings）耸了耸肩。
+
+“就是警察局长们惯常呈上的那种语焉不详的报告，”他干巴巴地说，“据说主人是个美国人，是个病号，性子古怪。还有更邪门的——这您可要吃惊了——他已被有资质的医疗机构鉴定为精神失常。”
+
+“精神失常？”T. B. 诧异地重复。
+
+“精神失常，”总监点头，“而且《精神病法》（Lunacy Act）赋予一个人的特权他一应俱全。这可有点棘手。”
+
+T. B. 沉吟起来。
+
+“我原本隐隐指望，能在那位主人身上发现一个至少与法洛克沾亲带故的人。”
+
+“那你注定要失望了，”总监笑着说，“这一点毫无疑问。案卷我全调上来了。此人经两位权威专家鉴定为精神失常，由一位住在宅内的医生照料，这位医生还兼任穆尔先生的秘书。秘密之家的秘密相当清楚：它是一家私立疯人院——如此而已，别无其他。”
+
+T. B. 想了一会儿。
+
+“不管怎样，见一见这位深居简出的穆尔先生，查一查那座宅子，总没有坏处。”他说。
+
+===Original===
+He arrived in Great Bradley in the early part of the afternoon, and drove straight away to the Secret House. The flyman put him down at some distance from the big entrance gate, and he made a careful and cautious reconnaissance of the vicinity. The house was a notable one. It made no pretence at architectural beauty, standing back from the road, and in the very centre of a fairly uncultivated patch of ground. All that afternoon he measured and observed the peculiarities of the approach, the lie of the ground, the entrances, and the exits, and had obtained too a cautious and careful observation of the great electrical power house, which stood in a clump of trees about a hundred yards from the house itself.
+
+The next morning he paid a more open visit. This time his fly put him down at the gateway of the house, and he moved slowly up the gravel pathway to the big front entrance door. He glanced at the tip of the power house chimney which showed over the trees, and shook his head in some doubt. He had furtively inspected the enormous plant which the eccentric owner of the Secret House had found it necessary to lay down.
+
+“Big enough to run an electric railway,” was his mental comment. He had seen, too, the one-eyed engineer, a saturnine man with a disfiguring scar down one side of his face, and a trick of showing his teeth on one side of his mouth when he smiled.
+
+T. B. would have pursued his investigations further, but suddenly he had felt something click under his feet, as he stood peering in at the window, and instantly a gong had clanged, and a shutter dropped noiselessly behind the window, cutting off all further view.
+
+T. B. had retired hastily and had cleared the gates just before they swung to, obviously operated by somebody in the power house.
+
+===Chinese===
+午后刚过不久，他抵达大布拉德利，驱车直奔秘密之家。马车夫在离大门还有一段路的地方放他下车，他对四周做了一番细致而谨慎的侦察。这座宅子很扎眼。它毫不讲究建筑之美，远离大路，端端正正立在一片近乎荒芜的地皮中央。整个下午，他测量并观察进路的特征、地势、各处出入口，还小心谨慎地观察了那座大型发电房——它坐落在离宅子约一百码的一片树丛里。
+
+次日早晨，他进行了一次更为公开的拜访。这一回马车把他放在宅子门口，他沿着砾石甬道缓缓走向气派的正门。他瞥了一眼树梢上方露出的发电房烟囱，将信将疑地摇了摇头。他已经偷偷察看过秘密之家那位古怪主人认为有必要置办的那套庞大设备。
+
+“开一条电气化铁路都绰绰有余。”他心里这样评价。他还见过那个独眼技师，一个阴沉的人，半边脸上一道破相的疤，笑起来惯于只朝嘴的一侧龇牙。
+
+T. B. 本想再查探下去，可就在他站在窗前往里窥望时，脚下忽然咔哒一响，锣声当即铿然炸开，一扇卷帘无声无息地在窗后落下，把视线遮了个严实。
+
+T. B. 急忙撤退，赶在大门合拢之前抢了出去——门显然是发电房里的什么人操纵的。
+
+===Original===
+His present visit was less furtive and it was in broad daylight, with two detectives ostentatiously posted at the gates, that he made his call﻿—for he took no unnecessary risks.
+
+He walked up the four broad marble steps to the portico of the house, and wiped his feet upon a curious metal mat as he pressed the bell. The door itself was half hidden by a hanging curtain, such as one may see screening the halls of suburban houses, made up of brightly coloured beads or lengths of bamboo. In this case it was made by suspending thousands of steel beads upon fine wire strings from a rod above the door. It gave the impression that the entrance itself was of steel, but when in answer to his summons the door was opened, the *chick* looped itself up on either side in the manner of a stage curtain, and it seemed to work automatically on the opening of the door.
+
+There stood in the entrance a tall man, with a broad white face and expressionless eyes. He was dressed soberly in black, and had the restrained and deferential attitude of the superior manservant.
+
+“I am Mr. Smith, of Scotland Yard,” said T. B. briefly, “and I wish to see Mr. Moole.”
+
+The man in black looked dubious.
+
+“Will you come in?” he asked, and T. B. was shown into a large comfortably furnished sitting-room.
+
+===Chinese===
+这一次登门不那么鬼祟了，他是在光天化日之下造访的，还特意让两名侦探大张旗鼓地守在大门口——因为他从不冒不必要的险。
+
+他登上四级宽阔的大理石台阶，走到宅子的门廊下，在一块古怪的金属蹭鞋垫上擦了擦鞋，按响了门铃。房门本身被一幅悬垂的门帘遮去了一半，这种门帘就像郊区人家挂在门厅里挡风的那种，或用彩色珠子串成，或用一节节竹子缀就。眼前这一幅，却是把成千上万颗钢珠用细钢丝穿起，吊在门楣上的一根横杆上。乍一看，会以为门洞本身就是钢制的；可等他按铃之后门一开，那道钢珠帘便像舞台大幕似的向两侧自行收拢，看来是随开门动作自动收放。
+
+门厅里立着一个高个子男人，一张白净的宽脸，一双毫无表情的眼睛。他穿着素净的黑衣裳，带着高级男仆那种克制而恭谨的姿态。
+
+“我是苏格兰场的史密斯先生，”T. B. 简短地说，“我想见穆尔先生。”
+
+黑衣人面露迟疑。
+
+“您请进好吗？”他问。T. B. 被让进一间陈设舒适的大起居室。
+
+===Original===
+“I am afraid you can’t see Mr. Moole,” said the man, as he closed the door behind him; “he is, as you probably know, a partial invalid, but if there is anything I can do﻿—”
+
+“You can take me to Mr. Moole,” said T. B. with a smile; “short of that﻿—nothing.”
+
+The man hesitated.
+
+“If you insist,” he began.
+
+The detective nodded.
+
+“I am his secretary and his doctor﻿—Doctor Fall,” the other introduced himself, “and it may mean trouble for me﻿—perhaps you will tell me your business?”
+
+“My business is with Mr. Moole.”
+
+The doctor bowed.
+
+“Come this way,” he said, and he led the detective across the broad hall. He opened a plain door, and disclosed a small lift, standing aside for the other to enter.
+
+“After you,” said T. B. politely.
+
+Dr. Fall smiled and entered, and T. B. Smith followed.
+
+===Chinese===
+“恐怕您见不了穆尔先生，”那人回身关上门，说道，“您大概知道，他是个半残的病号，不过若有什么我能效劳的——”
+
+“您能效劳的，就是带我去见穆尔先生，”T. B. 微笑着说，“除此之外——免谈。”
+
+那人迟疑了。
+
+“如果您坚持的话——”他开口道。
+
+侦探点了点头。
+
+“我是他的秘书，也是他的医生——福尔医生。”对方自我介绍道，“这可能会给我惹麻烦——您是不是可以先说说来意？”
+
+“我的来意就在穆尔先生身上。”
+
+医生一躬身。
+
+“这边走。”他说着，领侦探穿过宽阔的门厅。他推开一扇素色的门，里面是一间小型电梯，他侧身让客先进。
+
+“您先请。”T. B. 客气地说。
+
+福尔医生笑笑走了进去，T. B. 史密斯跟在后面。
+
+===Original===
+The lift shot swiftly upward and came to a rest at the third floor.
+
+It was not unlike an hotel, thought T. B., in the general arrangement of the place.
+
+Two carpeted corridors ran left and right, and the wall before him was punctured with doorways at regular intervals. His guide led him to the left, to the end of the passage, and opened the big rosewood door which faced him. Inside was another door. This he opened, and entered a big apartment and T. B. followed. The room contained scarcely any furniture. The panelling on the walls was of polished myrtle; a square of deep blue carpet of heavy pile was set exactly in the centre, and upon this stood a silver bedstead. But it was not the furnishing or the rich little gilt table by the bedside or the hanging electrolier which attracted T. B.’s attention; rather his eyes fell instantly upon the man on the bed.
+
+A man with an odd yellow face, who, with his steady unwinking eyes might have been a figure of wax save for the regular rise and fall of his breast, and the spasmodic twitching of his lips. T. B. judged him to be somewhere in the neighbourhood of seventy, and, if anything, older. His face was without expression; his eyes, which turned upon the intruder, were bright and beady.
+
+===Chinese===
+电梯嗖地蹿上去，停在三楼。
+
+这地方的总体格局倒有几分像家旅馆，T. B. 心想。
+
+两条铺着地毯的走廊一左一右，面前的墙上等距开着一个个门洞。引路人带他往左，走到走廊尽头，打开正对着的桃花心木大门。里面还有一道门。他开了这道门，走进一间大房间，T. B. 跟了进去。屋里几乎没有家具。墙上的镶板是磨光的爱神木；正中央端端正正铺着一块厚绒的深蓝色地毯，地毯上立着一张银床架。可吸引 T. B. 注意的，并不是这些陈设，不是床边那张华贵的小镀金桌，也不是悬垂的吊灯；他的目光立刻落在了床上那个人身上。
+
+那是一张蜡黄的怪脸，那双一眨不眨的眼睛，若不是胸口规律地起伏、嘴唇一阵阵抽动，简直像一尊蜡像。T. B. 估摸他有七十上下，只多不少。他脸上毫无表情；转向闯入者的那双眼睛，又亮又小，像两粒豆。
+
+===Original===
+“This is Mr. Moole,” said the suave secretary. “I am afraid if you talk to him you will get little in the way of information.”
+
+T. B. stepped to the side of the bed and looked down. He nodded his head in greeting, but the other made no response.
+
+“How are you, Mr. Moole?” said T. B. gently. “I have come down from London to see you.”
+
+There was still no response from the shrunken figure under the bedclothes.
+
+“What is your name?” asked T. B. after a while.
+
+For an instant a gleam of intelligence came to the eyes of the wreck. His mouth opened tremulously and a husky voice answered him.
+
+“Jim Moole,” it croaked, “poor old Jim Moole; ain’t done nobody harm.”
+
+Then his eyes turned fearfully to the man at T. B.’s side; the old lips came tightly together and no further encouragement from T. B. could make him speak again.
+
+===Chinese===
+“这位就是穆尔先生，”秘书温文尔雅地说，“恐怕您跟他谈话，问不出什么名堂。”
+
+T. B. 走到床边，低头看他。他点头致意，对方却毫无反应。
+
+“您好吗，穆尔先生？”T. B. 温和地说，“我是从伦敦下来看您的。”
+
+被子底下那具干瘪的身形依然毫无反应。
+
+“您叫什么名字？”过了一会儿，T. B. 问。
+
+刹那间，这具行尸走肉的眼里闪过一丝灵智的光。他的嘴哆嗦着张开，一个沙哑的声音回答了他。
+
+“吉姆·穆尔，”那声音嘶哑地说，“可怜的老吉姆·穆尔；没害过谁。”
+
+随即他的眼睛惶恐地转向 T. B. 身旁那个人；两片老嘴唇紧紧抿住，T. B. 再怎么劝，也没能让他开口。
+
+===Original===
+A little later T. B. was ushered out of the room.
+
+“You agree with me,” said the doctor smoothly, “Mr. Moole is not in a position to carry on a very long conversation.”
+
+T. B. nodded.
+
+“I quite agree,” he said, pleasantly. “An American millionaire﻿—Mr. Moole﻿—is he not?”
+
+Dr. Fall inclined his head. His black eyes never left T. B.’s face.
+
+“An American millionaire,” he repeated.
+
+“He does not talk like an American,” said T. B.; “even making allowances that one must for his mental condition, there is no inducement to accept the phenomenon.”
+
+“Which phenomenon?” asked the other, quickly.
+
+===Chinese===
+过了一小会儿，T. B. 被引出了房间。
+
+“您也同意我的看法，”医生圆滑地说，“穆尔先生的状态，撑不起一场长谈。”
+
+T. B. 点点头。
+
+“我完全同意，”他愉快地说，“美国百万富翁——穆尔先生——是吧？”
+
+福尔医生微微颔首。他那双黑眼睛一刻没有离开 T. B. 的脸。
+
+“美国百万富翁。”他重复道。
+
+“他说话可不像个美国人，”T. B. 说，“即便对他的精神状况做足了该有的体谅，这种怪现象还是让人无从接受。”
+
+“哪种怪现象？”对方急忙问。
+
+===Original===
+“That which causes an American millionaire, a man probably of some refinement and education, at any rate of some lingual characteristics, to talk like a Somerset farm labourer.”
+
+“What do you mean?” asked the other harshly.
+
+“Just what I say,” said T. B. Smith; “he has the burr of a man who has been brought up in Somerset. He is obviously one who has had very little education. My impression of him does not coincide with your description.”
+
+“I think, Mr. Smith,” said the other, quietly, “that you have had very little acquaintance with people who are mentally deficient, otherwise you would know that those unfortunate fellow-creatures of ours who are so afflicted are very frequently as unrecognizable from their speech as from their actions.”
+
+He led the way to the lift door, but T. B. declined its service.
+
+“I would rather walk down,” he said.
+
+===Chinese===
+“一个美国百万富翁，一个多少该有些教养和学识的人，至少总该有点言语上的特征，说起话来却像个萨默塞特（Somerset）的农场雇工，这就是那种怪现象。”
+
+“您这是什么意思？”对方恶声问。
+
+“就是字面意思，”T. B. 史密斯说，“他满口是在萨默塞特长大的人那种土腔。他显然没受过什么教育。我对他的印象，跟您的描述对不上。”
+
+“我想，史密斯先生，”对方不动声色地说，“您对心智残缺的人接触得太少，否则您就该知道，我们那些遭此不幸的同类，从言谈上往往和从举止上一样，认不出本来面目。”
+
+他在前面引路走向电梯门，T. B. 却谢绝了。
+
+“我宁可走下去。”他说。
+
+===Original===
+He wanted to be better acquainted with this house, to have a larger knowledge of its topography than the ascent and descent by means of an electric lift would allow him. Dr. Fall offered no objection, and led the way down the red carpeted stairs.
+
+“I am well acquainted with people of unsound mind,” T. B. went on, “especially that section of the insane whose lunacy takes the form of dropping their aitches.”
+
+“You are being sarcastic at my expense,” said the other, suddenly turning to him with a lowered brow. “I think it is only right to tell you that, in addition to being Mr. Moole’s secretary, I am a doctor.”
+
+“That is also no news to me,” smiled T. B. “You are an American doctor with a Pennsylvania degree. You came to England in eighteen hundred and ninety-six, on board the *Lucania*. You left New York hurriedly as the result of some scandal in which you were involved. It is, in fact, much easier to trace your movements since the date of your arrival than it is to secure exact information concerning Mr. Moole, who is apparently quite unknown to the American Embassy.”
+
+The large face of the secretary flushed to a deep purple.
+
+“You are possibly exceeding your duty,” he said, gratingly, “in recalling a happening of which I was but an innocent victim.”
+
+“Possibly I am,” agreed T. B.
+
+===Chinese===
+他想更熟悉熟悉这座宅子，多掌握些它的格局，这是坐电梯上上下下所办不到的。福尔医生没有异议，领路走下铺着红地毯的楼梯。
+
+“我对精神失常的人可熟得很，”T. B. 接着说，“尤其是疯人里那一类：疯病发作的形式，是把字头的 h 音都丢掉的那种。”
+
+“您这是拿我开涮，”对方突然转身，压着眉说，“我想有必要告诉您：我除了是穆尔先生的秘书，还是个医生。”
+
+“这对我来说也不是新闻，”T. B. 微笑，“您是个持宾夕法尼亚学位的美国医生。一八九六年，您乘‘卢卡尼亚’号（Lucania）来到英国。您是卷进了某桩丑闻，才仓皇离开纽约的。事实上，追查您登岸之后的行踪，比弄清穆尔先生的底细容易得多——后者在美国大使馆那里显然查无此人。”
+
+秘书那张宽脸涨成了猪肝色。
+
+“您翻出一桩旧事，而我当年不过是无辜的受累者，”他咬牙切齿地说，“您这样恐怕是越权了吧。”
+
+“恐怕是的。”T. B. 表示同意。
+
+===Original===
+He bowed slightly to the man, and descended the broad steps to the unkempt lawn in front of the house. He was joined at the gate by the two men he had brought down. One of these was Ela.
+
+“What did you find?” asked that worthy man.
+
+“I found much that will probably be useful to us in the future,” said T. B., as he stepped into the fly, followed by his subordinate.
+
+He turned to the third detective.
+
+“You had better wait here,” he said, “and report on who arrives and who departs. I shall be back within a couple of hours.”
+
+The man saluted, and the fly drove off.
+
+“I have one more call to make,” said T. B. Smith, “and I had better make that alone, I think. Tell the flyman to drop me at Little Bradley Rectory.”
+
+===Chinese===
+他朝那人微微一躬，走下宽阔的台阶，踏上宅前那片疏于修剪的草坪。在大门口，他带来的两个人迎上来与他会合。其中一个便是埃拉。
+
+“查到什么了？”这位可敬的先生问。
+
+“查到不少东西，往后多半用得上。”T. B. 说着，跨进马车，部下跟了上去。
+
+他转向第三个侦探。
+
+“你最好留在这儿，”他说，“谁来了、谁走了，都记下来报告我。两个钟头之内我回来。”
+
+那人敬了个礼，马车驶走了。
+
+“我还要拜访一处，”T. B. 史密斯说，“那一处，我想还是我一个人去的好。叫车夫把我放在小布拉德利牧师宅邸。”
+
+===Original===
+Lady Constance Dex was not unprepared for the visit of the detective. She had seen him from the window of her room, driving past the rectory in the direction of the Secret House, and he found her expectantly waiting him in the drawing-room.
+
+He came straight to the heart of the matter.
+
+“I have just been to visit a man who I understand is a friend of yours,” he said.
+
+She inclined her head.
+
+“You mean Mr. Moole?”
+
+“That is the man,” said the cheerful T. B.
+
+She thought for a long time before she spoke again. She was evidently making up her mind as to how much she would tell this insistent officer of the law.
+
+“I suppose you might as well know the whole facts of the case,” she said; “if you will sit over there, I will supplement the information I gave you in Brakely Square a few days ago.”
+
+T. B. seated himself.
+
+“I am certainly a visitor to the Secret House,” she said, after a while. She did not look at the detective as she spoke, but kept her gaze fixed upon the window and the garden without.
+
+===Chinese===
+康斯坦丝·德克斯夫人对侦探的来访并非毫无准备。她已从自己房间的窗口望见他乘车经过牧师宅邸，往秘密之家去了。他到时，发现她正在客厅里含笑相候。
+
+他开门见山。
+
+“我刚去拜访了一个人，据我了解，他是您的朋友。”他说。
+
+她微微颔首。
+
+“您是说穆尔先生？”
+
+“正是此人。”T. B. 神色轻快地说。
+
+她想了很久才又开口。她显然正在掂量，该把多少实情告诉这位不依不饶的执法官。
+
+“我想，您索性知道全部实情也好，”她说，“您坐到那边去，我把几天前在布雷克利广场没说完的话，给您补齐。”
+
+T. B. 坐下了。
+
+“我确实是秘密之家的访客，”过了一会儿她说。说话时她不看侦探，目光一直望着窗外的花园。
+
+===Original===
+“I told you that I have had one love affair in my life; that affair,” she went on steadily, “was with George Doughton; you probably know his son.”
+
+T. B. nodded.
+
+“It was a case of love at first sight. George Doughton was a widower, a good-natured, easygoing, lovable man. He was a brave and brilliant man too, famous as an explorer as you know. I met him first in London; he introduced me to the late Mr. Farrington, who was a friend of his, and when Mr. Farrington came to Great Bradley and took a house here for the summer, George Doughton came down as his guest, and I got to know him better than ever I had known any human being before in my life.”
+
+She hesitated again.
+
+“We were lovers,” she went on, defiantly﻿—“why should I not confess to an experience of which I am proud?﻿—and our marriage was to have taken place on the very day he sailed for West Africa. George Doughton was the very soul of honour, a man to whom the breath of scandal was as a desert wind, withering and terrible. He was never in sympathy with the modern spirit of our type, was old-fashioned in some respects, had an immense and beautiful conception of women and their purity, and carried his prejudices against, what we call smart society, to such an extent that, if a man or woman of his set was divorced in circumstances discreditable to themselves, he would cut them out of his life.”
+
+===Chinese===
+我告诉过您，我这一生只有过一场恋情；那场恋情，”她平静地说下去，“就是和乔治·道顿；他儿子您大概认识。”
+
+T. B. 点点头。
+
+“那是一见钟情。乔治·道顿是个鳏夫，心地宽厚，性子随和，人见人爱。他也勇敢出众，是个大名鼎鼎的探险家，这您知道。我最初在伦敦遇见他；他把我介绍给已故的法林顿先生——那是他的一位朋友。后来法林顿先生到的大布拉德利，在这里租了座房子消夏，乔治·道顿来做客，我对他的了解，超过了平生对任何一个人的了解。”
+
+她又迟疑了。
+
+“我们是恋人，”她挑衅地说下去——“这样一段我引以为傲的经历，我为什么不承认？——我们的婚期，本定在他启航去西非的那一天。乔治·道顿是荣誉的化身，对这样的人来说，流言蜚语就像沙漠风暴，所过之处，摧枯拉朽，令人生畏。他从不认同我们这个圈子的摩登做派，某些方面相当老派，对女性及其贞洁怀有一种博大而美好的观念，而且他对所谓的时髦社交界的偏见根深蒂固：凡是他那个圈子里有人离婚、且过错在自己，他便会同此人恩断义绝。”
+
+===Original===
+Her voice faltered, and she seemed to find difficulty in continuing, but she braced herself to it.
+
+“I had been divorced,” she went on, in a low voice; “in my folly I had been guilty of an indiscretion which was sinless as it was foolish. I had married a cold, rigid and remorseless man when I was little more than a child, and I had run away from him with one who was never more to me than a brother. A chivalrous, kindly soul who paid for his chivalry dearly. All the evidence looked black against me, and my husband had no difficulty in securing a divorce. It passed into the oblivion of forgotten things, yet in those tender days when my love for George Doughton grew I lived in terror least a breath of the old scandal should be revived. I had reason for that terror, as I will tell you. I was, as I say, engaged to be married. Two days before the wedding George Doughton left me without a word of explanation. The first news that I received was that he had sailed for Africa; thereafter I never heard from him.” She dropped her voice until she was hardly audible.
+
+T. B. preserved a sympathetic silence. It was impossible to doubt the truth of all she was saying, or to question her anguish. Presently she spoke again.
+
+“Mr. Farrington was most kind, and it was he who introduced me to Dr. Fall.”
+
+===Chinese===
+她的声音发颤，似乎难以为继，但她强撑着说了下去。
+
+“我离过婚，”她低声继续道，“由于年轻糊涂，我犯下了一桩既愚蠢却无罪的失检。我差不多还是个孩子时就嫁了一个冷酷、刻板、毫无怜悯的男人，后来我跟另一个人私奔了——他对我从来只是兄长之情。那是个侠骨柔肠的好人，为他的侠肠付出了高昂的代价。一切证据于我都是黑的，我丈夫不费吹灰之力便获准离婚。这事渐渐沉入遗忘，可在我对乔治·道顿的爱与日俱增的那些温柔日子里，我始终提心吊胆，唯恐旧日丑闻的些许风声再度掀起。我的害怕是有来由的，这一点我下面会告诉您。正如我说过的，我订了婚。婚礼前两天，乔治·道顿没留下一句解释，离开了我。我得到的第一个消息，是他已经启航去了非洲；此后我再没有得到过他的音讯。”她的声音低下去，低得几乎听不见。
+
+T. B. 报以同情的沉默。她说的这一切不可能有假，她的痛苦也不容置疑。过了一会儿，她又开口了。
+
+“法林顿先生待我极好，也正是他把我引荐给了福尔医生。”
+
+===Original===
+“Why?” asked T. B. quickly.
+
+She shook her head.
+
+“I never understood until quite lately,” she said. “At the time I accepted as a fact that Dr. Fall had large interests in West Africa, and would enable me to get into communication with George Doughton. I clutched at straws, so to speak; I became a constant visitor to the Secret House, the only outside visitor that extraordinary domain has ever had within memory. I found that my visits were not without result. I was enabled to trace the movements of my lover; I was enabled, too, to send letters to him in the certainty that they would reach him. I have reason now to know that Mr. Farrington had another object in introducing me; he wanted me kept under the closest observation lest I should get into independent communication with George Doughton. That is all the story so far as my acquaintance with the Secret House is concerned. I have only seen Mr. Moole on one occasion.”
+
+“And Farrington?” asked T. B.
+
+She shook her head.
+
+“I have never seen Mr. Farrington in the house,” she replied.
+
+===Chinese===
+“为什么？”T. B. 敏锐地问。
+
+她摇了摇头。
+
+“直到最近我才想明白，”她说，“当时我只当是事实：福尔医生在西非有大宗产业，能让我同乔治·道顿通上音讯。可以说，我是在捞救命稻草；我成了秘密之家的常客——记忆之中，那片奇宅只有我这一个外来访客。我发现我的造访并非全无收获：我得以追踪我恋人的行踪；我还得以给他捎信，并且确信信能送到他手上。如今我才有理由明白，法林顿先生引荐我另有目的：他要把我置于最严密的监视之下，免得我独立同乔治·道顿取得联系。就我与秘密之家的交往而言，事情的全部就是这样。穆尔先生，我只见过一面。”
+
+“那法林顿呢？”T. B. 问。
+
+她摇摇头。
+
+“我从未在那座宅子里见过法林顿先生。”她答道。
+
+===Original===
+“Or Montague Fallock?” he suggested.
+
+She raised her eyebrows.
+
+“I have never seen Montague Fallock,” she said slowly, “though I have heard from him. He, too, knew of the scandal; he it was who blackmailed me in the days of my courtship.”
+
+“You did not tell me about that,” said T. B.
+
+“There is little to tell,” she said, with a weary gesture; “it was this mysterious blackmailer who terrified me, and to whose machinations I ascribe George Doughton’s discovery, for now I know that he was told of my past, and was told by Montague Fallock. He demanded impossible sums. I gave him as much as I could, almost ruined myself to keep this blackmailer at bay, but all to no purpose.”
+
+She rose and paced the room.
+
+“I have not finished with Montague Fallock,” she said.
+
+She turned her white face to the detective, and he saw a hard gleam in her eye.
+
+“There is much that I could tell you, Mr. Smith, which would enable you perhaps to bring to justice the most dastardly villain that has ever walked the earth.”
+
+“May I suggest,” said T. B. gently, “that you place me in possession of those facts?”
+
+She smiled, implying a negative.
+
+“I have my own plans for avenging the murder of my lover and the ruin of my life,” she said hardly. “When Montague Fallock dies, I would rather he died by my hand.”
+
+===Chinese===
+“那蒙塔古·法洛克呢？”他提示道。
+
+她扬起眉毛。
+
+“我从没见过蒙塔古·法洛克，”她缓缓地说，“不过我收到过他的信。那桩丑闻他也是知情的；当初向我敲诈的，正是他，就在我谈婚论嫁的日子。”
+
+“这个您可没告诉过我。”T. B. 说。
+
+“没什么好讲的，”她疲惫地摆了摆手，“吓破我胆的正是这个神秘的敲诈者，我也把乔治·道顿的知情归咎于他的阴谋——如今我明白了，有人把我的过去告诉了他，而告诉他的正是蒙塔古·法洛克。他索要的天文数字。我尽其所能地给，几乎把自己弄到破产，才勉强挡住这个敲诈者，可一切都是徒劳。”
+
+她站起身，在屋里踱步。
+
+“我同蒙塔古·法洛克还没算完。”她说。
+
+她把苍白的脸转向侦探，他看见她眼里一道冷硬的光。
+
+“我有许多可以告诉您的东西，史密斯先生，也许能让您把古往今来最卑劣的恶棍送上法庭。”
+
+“我能否提个建议，”T. B. 温和地说，“把那些实情交给我？”
+
+她一笑，笑意里是拒绝。
+
+“为我恋人的被杀、为我一生的被毁，我自有我的复仇计划，”她语气生硬地说，“蒙塔古·法洛克死的时候，我宁愿他死在我手里。”
 
 ## X / X
 
@@ -5710,490 +5702,6 @@ It would have been churlish to have refused the member's request; besides, the e
 
 “这是怎——”他刚一开口，一只强有力的手已经扼住了他的喉咙；车子缓缓起动，把他整个人掼倒在软垫座位上，随即越开越快，载着它的囚徒，沿着泰晤士河滨大道疾驰而去。
 
-## XIX / XIX
-
-===Original===
-Farrington and Dr. Fall were closeted together in the latter's office. Something had happened, which was responsible for the gloom on the face of the usually imperturbable doctor, and for the red rage which glowered in the older man's eyes.
-
-"You are sure of this?" he asked.
-
-"Quite sure," said Dr. Fall briefly; "he is making every preparation to leave London. His trunks went away from Charing Cross last night for Paris. He has let his house and collected the rent in advance, and he has practically sold the furniture. There can be no question whatever that our friend has betrayed us."
-
-"He would not dare," breathed Farrington.
-
-The veins stood out on his forehead; he was controlling his passionate temper by a supreme effort.
-
-"I saved this man from beggary, Fall; I took the dog out of the gutter, and I gave him a chance when he had already forfeited his life. He would not dare!"
-
-===Chinese===
-法林顿和福尔医生正在后者的书房里密谈。出了点事——一向处变不惊的医生脸上罩着阴云，年长那位的眼里则燃烧着赤红的怒火。
-
-“这事你拿得准？”他问。
-
-“拿得准。”福尔医生简短地说，“他正为离开伦敦作万全的准备。他的行李箱昨夜已从查令十字（Charing Cross）运往巴黎。房子转租了出去，房租预收在手，家具也几乎卖光了。毫无疑问，咱们这位朋友把咱们出卖了。”
-
-“他不敢。”法林顿喘着气说。
-
-他额上青筋暴起，正以莫大的自制力，按捺着暴烈的火气。
-
-“是我把这人从讨饭的绝境里救出来的，福尔；是我把这条狗从阴沟里捞出来的；在他已经把命都赔进去的时候，是我给了他一条生路。他不敢！”
-
-===Original===
-"My experience of criminals of this character," said Dr. Fall calmly, "is that they will dare anything. You see, he is a particularly obnoxious specimen of his race; all suaveness, treachery, and remorseless energy. He would betray you; he would betray his own brother. Did he not shoot his father—or his alleged father, some years ago? I asked you not to trust him, Farrington; if I had had my way, he would never have left this house."
-
-Farrington shook his head.
-
-"It was for the girl's sake I let him go. Yes, yes," he went on, seeing the look of surprise in the other's face, "it was necessary that I should have somebody who stood in fear of me, who would further my plans in that direction. The marriage was necessary."
-
-"You have been, if you will pardon my expressing the opinion," said Dr. Fall moodily, "just a little bit sentimental, Farrington."
-
-The other turned on him with an oath.
-
-===Chinese===
-“依我对这一类罪犯的经验，”福尔医生平静地说，“他们什么都敢。你瞧，他是他那族类里格外叫人厌恶的标本：浑身是圆滑、奸诈，和一股不知疲倦的狠劲。他会出卖你；他连亲兄弟都肯出卖。几年前他不是开枪打过他父亲——或者说那个据说是他父亲的人吗？我劝过你别信他，法林顿；当初若依了我，他根本走不出这座宅子。”
-
-法林顿摇了摇头。
-
-“我放他走，是为了那姑娘。是，是，”他看见对方脸上讶异的神色，接着说，“我身边必须有个人怕我，替我往那头推展计划。那桩婚事是必需的。”
-
-“恕我直言一句，”福尔医生郁郁地说，“你有点感情用事了，法林顿。”
-
-对方咒骂一声，朝他转过身来。
-
-===Original===
-"I want none of your opinions," he said gruffly. "You will never understand how I feel about this child. I took her from her dead father, who was one of my best friends, and I confess, that in the early days the thought of exploiting her fortune did occur to me. But as the years passed she grew towards me—a new and a beautiful influence in life, Fall. It was something that I had never had before, a factor which had never occurred in my stormy career. I grew to love the child, to love her more than I love money, and that is saying a lot. I wanted to do the right thing for her, and when my speculations were going wrong and I had to borrow from her fortune I never had any doubt but what I should be able to pay it back. When all the money went,"—his voice sank until it was little more than a whisper—"and I realized that I had ruined the one human being in the world whom I loved, I took the step which of all my crimes I have most regretted. I sent George Doughton out of the way in order that I might scheme to marry Doris to the Tollington millionaire. For I knew the man we were seeking was Doughton. I killed him," he said defiantly, "for the sake of his son's wife. Oh, the irony of it!" He raised his hand with a harsh laugh. "The comedy of it! As to Poltavo," he went on more calmly, "I let him go because, as I say, I wanted him to further my object. That he failed, or that he was remiss, does not affect the argument. Doris is safely married," he mused; "if she does not love her husband now, she will love him in time. She respects Frank Doughton, and every day that passes will solidify that respect. I know Doris, and I know something of her secret thoughts and her secret wishes. She will forget me,"—his voice shook—"please God she will forget me."
-
-===Chinese===
-“你的高见我不稀罕。”他粗暴地说，“你永远不会明白，我对这孩子是什么感情。她死去的父亲是我最好的朋友之一，是我把她从她父亲灵前接走的；我承认，起初那些年，我确实动过打她财产主意的念头。可一年年过去，她向我贴近了——生命里一种全新的、美好的影响，福尔。这是我从来不曾有过的东西，是我狂风暴雨的一生里从未出现过的因素。我渐渐爱上了这孩子，爱她胜过爱钱——这话分量不轻。我想为她做正经事；后来我的投机接连失手，不得不挪用她的财产，我也从不怀疑自己还不上。等到钱全赔光，”——他的声音低下去，低得几乎只剩气音——“等我明白我毁掉了这世上我唯一爱的人，我走出了那一步——我全部罪行里最追悔的一步。我除掉了乔治·道顿，好安排多丽丝嫁给托灵顿家的百万富翁。因为我们寻找的那个人就是道顿，这我早知道。我杀了他，”他梗着脖子说，“是为了他儿子的妻子。哦，这真是造化弄人！”他扬起手，惨厉地笑了一声。“这真是天大的喜剧！至于波尔塔沃，”他平静了些，接着说，“我放他走，是因为，正如我说的，我要他成全我的目的。他没办成也罢，办事懈怠也罢，都不碍这道理。多丽丝安安稳稳嫁了人，”他沉吟道；“她这会儿不爱她丈夫，早晚也会爱的。她敬重弗兰克·道顿，日子每过一天，这份敬重就凝厚一分。我懂多丽丝，她的心事、她的私愿，我也略知一二。她会忘掉我的，”——他的声音发颤——“上天保佑，她会忘掉我的。”
-
-===Original===
-He changed the subject quickly.
-
-"Have you heard from Poltavo this morning?"
-
-"Nothing at all," said Fall; "he has been communicating with somebody or other, and the usual letters have been passing. Our man says that he has a big coup on, but upon that Poltavo has not informed us."
-
-"If I thought he was going to play us false—"
-
-"What would you do?" asked Fall quietly. "He is out of our hands now."
-
-There was a little buzz in one corner of the room, and Fall turned his startled gaze upon the other.
-
-===Chinese===
-他赶紧岔开了话头。
-
-“今早波尔塔沃有信儿来吗？”
-
-“一点信儿也没有。”福尔说，“他一直在同什么人通信，寻常信件来来往往。咱们的人说他手头有票大买卖，可那票买卖，波尔塔沃没向咱们透半个字。”
-
-“要是让我知道他敢对咱们使诈——”
-
-“你能怎么样？”福尔平静地问，“如今他不在咱们手心里了。”
-
-屋子一角响起一阵轻微的嗡鸣，福尔吃惊地朝那边望去。
-
-===Original===
-"From the signal tower," he said. "I wonder what is wrong."
-
-High above the house was one square solitary tower, in which, day and night, a watcher was stationed. Fall went to the telephone and took down the receiver. He spoke a few words and listened, then he hung up the receiver again and turned to Farrington.
-
-"Poltavo is in Great Bradley," he said; "one of our men has seen him and signalled to the house."
-
-"In Great Bradley!" Farrington's eyes narrowed. "What is he doing here?"
-
-"What was his car doing here the other day," asked Fall, "when he kidnapped Frank Doughton? It was here to throw suspicion on us and take suspicion off himself, the most obvious thing in the world."
-
-===Chinese===
-“是信号塔来的。”他说，“不知出了什么事。”
-
-宅子顶上高高地立着一座四四方方的孤塔，塔里昼夜派着一名瞭望员。福尔走到电话机前，摘下听筒。他说了几句，听了一阵，然后挂上听筒，转向法林顿。
-
-“波尔塔沃到大布拉德利来了，”他说，“咱们的人看见了他，给宅子发了信号。”
-
-“在大布拉德利！”法林顿眯起眼睛，“他跑到这儿来干什么？”
-
-“前些天他绑架弗兰克·道顿，车子跑到这儿来，又是干什么？”福尔问，“还不是为了把嫌疑推到咱们头上、从他自己身上引开——天下再明白不过的事。”
-
-===Original===
-Again the buzzer sounded, and again Fall carried on a conversation with the man on the roof in a low tone.
-
-"Poltavo is on the downs," he said; "he has evidently come to meet somebody; the lookout says he can see him from the tower through his glasses, and that there is a man making his way towards him."
-
-"Let us see for ourselves," said Farrington.
-
-They passed out of the room into another, opened what appeared to be a cupboard door, but which was in reality one of the innumerable elevators with which the house was furnished, and for the working of which the great electrical plant was so necessary.
-
-They stepped into the lift, and in a few seconds had reached the interior of the tower, with its glass-paned observation windows and its telescopes. One of the foreign workmen, whom Farrington employed, was carefully scrutinizing the distant downs through a telescope which stood upon a large tripod.
-
-===Chinese===
-蜂鸣器又响了，福尔又压低嗓子，同屋顶上那人交谈了几句。
-
-“波尔塔沃在丘原上，”他说，“他显然是来会什么人的；瞭望员说，从塔上用望远镜看得见他，还有个人正朝他走去。”
-
-“咱们亲眼看去。”法林顿说。
-
-他们出了这间屋走进另一间，打开一扇看似橱柜的门——其实是宅里无数升降机中的一座；正是为了驱动这些升降机，那座大型发电厂才如此不可或缺。
-
-他们跨进升降机，几秒钟后就到了塔腹——装着玻璃瞭望窗和好几架望远镜。法林顿雇的一名外国工人，正透过一架支在大三脚架上的望远镜，细细察看远处的丘原。
-
-===Original===
-"There he is," he said.
-
-Farrington looked. There was no mistaking Poltavo, but who the other man was, an old man doubled with age, his white beard floating in the wind, Farrington could not say; he could only conjecture.
-
-Dr. Fall, searching the downs with another telescope, was equally in the dark.
-
-"This is the intermediary," said Farrington at last.
-
-They watched the meeting, saw the exchange of the letters, and Farrington uttered a curse. Then suddenly he saw the other leap upon Poltavo and witnessed the brief struggle on the ground. Saw the glitter of handcuffs and turned with a white face to the doctor.
-
-"My God!" he whispered. "Trapped!"
-
-===Chinese===
-“他在那儿。”他说。
-
-法林顿望去。那是波尔塔沃错不了；可另外那人是谁——一个被年岁压弯的老人，白胡子随风飘着——法林顿说不上来，只能揣测。
-
-福尔医生用另一架望远镜扫视丘原，同样一头雾水。
-
-“这是中间人。”法林顿终于说。
-
-他们望着那场会面，看见信件交换的一刻，法林顿骂了一句。忽然，他看见那老人扑向波尔塔沃，看见地上短暂的搏斗，看见手铐一闪——他脸色煞白地转向医生。
-
-“我的上帝！”他喃喃地说，“中计了！”
-
-===Original===
-For the space of a few seconds they looked one at the other.
-
-"Will he betray us?" asked Farrington, voicing the unspoken thoughts of Fall.
-
-"He will betray us as much as he can," said the other. "We must watch and see what happens. If he takes him into town, we are lost."
-
-"Is there any sign of police?" asked Farrington.
-
-They scanned the horizon, but there was no evidence of a lurking force, and they turned to watch T. B. Smith and his prisoner making their slow way across the downs. For five minutes they stood watching, then Fall uttered an exclamation.
-
-"They are going to the cottage!" he said, and again the men's eyes met.
-
-===Chinese===
-有那么几秒钟，两人面面相觑。
-
-“他会出卖我们吗？”法林顿问出了福尔心里没说出口的话。
-
-“能出卖多少，他就会出卖多少。”对方说，“咱们得盯着看事态。他要是把人带进城里，咱们就完了。”
-
-“有警察的踪影吗？”法林顿问。
-
-他们扫视地平线，看不出有一支埋伏人马的迹象，便转而盯着 T. B. 史密斯押着俘虏，慢慢穿过丘原。他们站着望了五分钟，福尔忽然失声一喊。
-
-“他们朝小屋去了！”他说；两人的目光又一次相撞。
-
-===Original===
-"Impossible," said Farrington, but there was a little glint in his eye which spoke of the hope behind the word.
-
-Again an interval of silence. Three pairs of eyes followed the men.
-
-"It is the cottage!" said Fall. "Quick!"
-
-In an instant the two men were in the lift and shooting downwards; they did not stop till they reached the basement.
-
-"You have a pistol?" asked Farrington.
-
-Fall nodded. They quitted the lift and walked swiftly along a vaulted corridor, lighted at intervals with lamps set in niches. On their way they passed a door made in the solid wall to their left.
-
-===Chinese===
-“不可能。”法林顿说，可他眼里闪过一丝微光，透出这句“不可能”背后藏着的一线希望。
-
-又是一阵沉默。六只眼睛追着那两个人。
-
-“真是小屋！”福尔说，“快！”
-
-转眼间两人已进升降机，直往下坠；到了地下室才停住。
-
-“带枪了吗？”法林顿问。
-
-福尔点点头。他们出了升降机，快步走过一条拱顶走廊，壁龛里的灯盏隔一段亮着一盏。途中，他们经过左侧实墙上开出的一扇门。
-
-===Original===
-"We must get her out of this, if necessary," said Farrington in a low voice. "She is not giving any trouble?"
-
-Dr. Fall shook his head.
-
-"A most tactful prisoner," he said, dryly.
-
-At the end of the corridor was another door. Fall fitted a key and swung open the heavy iron portal and the two men passed through to a darkened chamber. Fall found the switch and illuminated the apartment. It was a little room innocent of windows, and lit as all the rest of the basement was by cornice lamps. In one corner was a grey-painted iron door. This Fall pushed aside on its noiseless runners. There was another elevator here. The two men stepped in and the lift sunk and sunk until it seemed as though it would never come to the end. It stopped at last, and the men stepped out into a rock-hewn gallery.
-
-===Chinese===
-“必要的话，得把她挪出去。”法林顿低声说，“她没闹什么别扭吧？”
-
-福尔医生摇了摇头。
-
-“一位极识大体的囚徒。”他干巴巴地说。
-
-走廊尽头还有一扇门。福尔插进钥匙，推开那扇厚重的铁门，两人走进一间暗室。福尔摸到开关，照亮了屋子。这是间没有窗子的小屋，同地下室其余各处一样，靠檐口灯照明。一角有一扇灰漆铁门。福尔把它顺着无声的滑轨推开。里面又是一座升降机。两人跨进去，升降机往下沉啊沉，仿佛永远沉不到头。它终于停了，两人迈步走进一条凿在岩石里的坑道。
-
-===Original===
-It was easy to see that this was one of the old disused galleries of the old mine over which the house was built. Fall found the switch he sought and instantly the corridor was flooded with bright light.
-
-On a set of rails which ran the whole length of the gallery to a point which was out of sight from where they stood, was a small trolley. It was unlike the average trolley in that it was obviously electrically driven. A third rail supplied the energy, and the controlling levers were at the driver's hand.
-
-Farrington climbed to the seat, and his companion followed, and with a whirr of wheels and a splutter of sparks where the motor brush caught the rail, the little trolley drove forward at full speed.
-
-They slowed at the gentle curves, increased speed again when any uninterrupted length of gallery gave them encouragement, and after five minutes' travel Farrington pulled back the lever and applied the brake. They stepped out into a huge chamber similar to that which they had just left. There was the inevitable lift set, as it seemed, in the heart of the rock, though in reality it was a bricked space. The two men entered and the lift rose noiselessly.
-
-"We will go up slowly," whispered Fall in the other's ear; "it will not do to make a noise or to arouse any suspicions; we must not forget that we have T. B. Smith to deal with."
-
-===Chinese===
-一看便知，这是宅子底下那座老矿废弃的旧坑道之一。福尔找到他要的开关，坑道霎时被照得通明。
-
-一组轨道沿坑道全长铺去，直伸到他们站的地方望不见的远处；轨道上停着一辆小平车。它同寻常的矿车不同，一看便知是电力驱动的：第三根轨供电，操纵杆就在司机手边。
-
-法林顿爬上司机座，同伴跟着上去；车轮一声呼啸，电刷扫过轨道溅起一串火花，小平车全速向前冲去。
-
-缓弯处他们放慢车速，坑道一展平直，便又提速；行了五分钟，法林顿扳回操纵杆，刹住车。他们跨进一间大窟室，同方才离开的那间相仿。老规矩，又有一座升降机，看似嵌在岩石心脏里，实则是个砖砌的井筒。两人走进去，升降机无声地往上升。
-
-“咱们慢慢上去，”福尔凑在对方耳边低语，“弄出响动、惹人起疑都不行；别忘了，要对付的可是个 T. B. 史密斯。”
-
-===Original===
-Farrington nodded, and presently the lift stopped of its own accord. They made no attempt to open whatever door was before them. They could hear voices: one was T. B.'s, and the other was unmistakably Poltavo's, and Poltavo was speaking.
-
-Poltavo was offering in his eager way to betray the men who sat in the darkness listening to his treachery. They heard the motorcar's arrival outside, and presently T. B.'s voice announcing his temporary retirement. They heard the slam of the door, and the key click in the lock, and then Dr. Fall stepped forward, pressed a spring in the rough woodwork in front of him and one of the panels of the room slid silently back.
-
-Poltavo did not see his visitors until they stood over him, then he read in those hateful faces which were turned toward him an unmistakable forecast of his doom.
-
-"What do you want?" he almost whispered.
-
-"Do not raise your voice," said Farrington in the same tone, "or you are a dead man." He held the point of a knife at the other's throat.
-
-"To where are you taking me?" asked Poltavo, ghastly white of face and shaking from head to foot.
-
-"We are taking you to a place where your opportunity for betraying us will be a mighty small one," said Fall.
-
-There was a horrible smile on his thin lips, and Poltavo, with a premonition of what awaited him beyond the tunnel, forgot the menacing knife at his throat and screamed.
-
-===Chinese===
-法林顿点点头。不多时，升降机自行停住。他们没有去开面前那扇不知所在的门。他们听得见说话声：一个是 T. B. 的，另一个错不了，是波尔塔沃的——波尔塔沃正在说话。
-
-波尔塔沃正起劲地兜售他的出卖——出卖坐在暗处、听着他这场背叛的两个人。他们听见外面汽车到了，接着是 T. B. 的声音，说他要暂时告退。他们听见门砰地关上，钥匙在锁里咔嗒一响；随后福尔医生上前，按动面前粗木护板上的一枚暗簧，屋里的一块壁板无声地滑开了。
-
-直到来人站到他头顶，波尔塔沃才看见他们；他从那两张转向他的、含着仇恨的脸上，读出了自己死期的明白预兆。
-
-“你们要干什么？”他几乎是气声。
-
-“别出声，”法林顿用同样的气声说，“不然你就是死人。”他把刀尖抵住对方的喉咙。
-
-“你们要把我带到哪儿去？”波尔塔沃问，脸白得像纸，从头到脚抖个不停。
-
-“带你去一个地方，在那儿，你出卖我们的机会可就小得可怜了。”福尔说。
-
-他薄薄的嘴唇上挂着可怕的微笑。波尔塔沃预感到坑道那头等着自己的是什么，竟忘了喉咙上逼人的刀锋，失声尖叫起来。
-
-===Original===
-Hands gripped him and strangled the cry as it escaped him. Something heavy struck him behind the ear and he lost consciousness. He awoke to find himself travelling smoothly along the rock gallery. He was half lying, half reclining on Fall's knees. He did not attempt to move; he knew now that he was in mortal peril of his life. No word was spoken when he was dragged roughly from the car, placed in another elevator and whirled upwards, emerging into a little chamber at the end of the underground corridor which ran beneath the Secret House.
-
-A door was opened and he was thrust in without a word. He heard the clang of the steel door behind him, and the lights came on to show him that once again he was in the underground room where he had been confined before.
-
-===Chinese===
-几只手扼住他，把那声喊掐死在喉咙口。什么重东西在他耳后一击，他便失去了知觉。醒来时，他发觉自己正沿着岩石坑道平稳滑行，半躺半靠在福尔的膝上。他没有动；他如今明白，自己的性命悬在一发之间。被从车上粗暴地拖下去、塞进另一座升降机、呼地送上地面时，他一言未发——他们从秘密之家地底那条走廊的尽头钻出来，进了一间小屋。
-
-一扇门开了，他一言不发地被推了进去。他听见身后钢门铛的一声；灯亮起来，让他看清——自己又一次回到了先前被关押过的那间地下室。
-
-===Original===
-There was the table, there was the heavy chair, there in the far corner of the room was the barred entrance to the other elevator. Anyway he was free from the police; that was something. He was safe just so long as it suited the book of Farrington and his friend to keep him safe. What would they do? What excuse could he offer? They had overheard the conversation between himself and T. B., he knew that, and cursed his folly. He ought to have kept away from Moor Cottage. He knew there was something sinister about the place, but T. B. should have known that even better than he. Why had T. B. left him?
-
-These and a thousand other thoughts shot through his mind as he paced the vaulted apartment. They were in no hurry to feed him. He had almost forgotten what time it was; whether it was day or night in that underground vault into which no ray of sunlight ever penetrated. They had left him with the handcuffs on his wrists; they would come and relieve him of these encumbrances. What were their plans with him? He felt his pockets carefully. T. B. had taken away the only weapon he had had, and for the first time for many years Count Poltavo was unarmed.
-
-===Chinese===
-桌子还在，那张沉重的椅子还在，屋子远角通向另一座升降机的铁栅门也还在。不管怎么说，他躲开了警察；这总算是一桩。只要法林顿和他那位朋友觉得留他活口合算，他就是安全的。他们会怎么处置他？他又能拿出什么托词？他们偷听了他同 T. B. 的全部谈话——这他知道，于是痛骂自己的愚蠢。他本不该走近荒原小屋。他早知道那地方透着邪气，可 T. B. 应该比他更清楚才对。T. B. 为什么把他一个人撂在那里？
-
-他在那间拱顶屋里踱来踱去，这些念头，外加千头万绪，一齐从心里穿过。他们不急着给他饭吃。他几乎忘了时辰；那座地底暗牢没有一缕阳光透得进来，他分不清外面是昼是夜。他们把他留在这儿，手腕上还锁着铐；回头他们自会来给他卸下这几件累赘。他们打算拿他怎么办？他小心地摸了摸口袋。T. B. 收走了他仅有的一件武器；多少年来头一遭，波尔塔沃伯爵身上没了家伙。
-
-===Original===
-His heart was beating with painful rapidity and his breath came laboriously. He was terror-stricken. He turned to find the door through which he had come, and to his surprise he could not see it. So far as he could detect, the stone wall ran without a break from one end of the apartment to the other. Escape could not lie that way; of that he was satisfied. There was nothing to do but to wait, with whatever patience he could summon, to discover their plans. He did not doubt that he was to suffer. He had forfeited all right to their confidence, but if this was to be the only consequence of his ill-doing he was not greatly worried. Count Poltavo, as he had boasted before in this identical room, had been in some tight corners and had faced death in many strange and terrible guises, but the inevitability of doom was never so impressed upon his mind as it was at this moment when he lay guarded by a hundred secret forces in the tomb of the Secret House.
-
-===Chinese===
-他的心跳得又急又痛，呼吸也费力起来。他吓坏了。他转身去找自己进来的那扇门，却惊愕地发现根本看不见它。就他能辨出的，四面石墙从这头到那头浑然一体，不见一道缝。逃跑断然不在此路；这一点他想得明白。除了等待——拿出他能搜刮到的全部耐心等待——摸清他们的计划，别无办法。他毫不怀疑自己要吃苦头。他早已失尽了他们信任的资格；可倘若这就是他为非作歹仅有的下场，他倒不甚慌张。波尔塔沃伯爵——他此前正是在这间屋里夸过口——什么样的绝境都经历过，死也曾以种种离奇可怕的面目同他打过照面；可“在劫难逃”四个字，从来不曾像此刻这样攫住他的心——此刻，他被一百种隐秘的力量看守着，躺在秘密之家这座坟墓里。
-
-===Original===
-He had one hope, a faint one, that T. B. would discover the method of his exit from the room in Moor Cottage and would track him here.
-
-Evidently the occupants of the Secret House had the same fear, for even here, in the quietness of his underground prison, Poltavo could hear strange whining noises, rumbling, and groaning and grinding, as though the whole of the house were changing its construction.
-
-He had not long to wait for news. A corner lift came swiftly down and Fall stepped briskly towards his prisoner.
-
-"T. B. Smith is in the house," he said, "and is making an inspection; he will be down here in a moment. In these circumstances I shall have to betray one of the secrets of this house." He caught the other roughly by the arm and half led, half dragged, him to a corner of the room. Handcuffed as he was, Poltavo could offer no resistance. Dr. Fall apparently only touched one portion of the wall, but he must have moved, either with his foot or with his hand, some particularly powerful spring, for a section of the stone wall swung backwards revealing a black gap.
-
-"Get in there," said Fall, and pushed him into the darkness.
-
-===Chinese===
-他还剩一线希望，一线微光：T. B. 会查出他离开荒原小屋那间屋子的门道，会一路追到这儿来。
-
-秘密之家的主人们显然也存着同一层顾虑；因为即便在这里，在他地下囚牢的死寂里，波尔塔沃也听得见种种怪声——呜咽、轰鸣、呻吟、研磨，仿佛整座宅子正在改换自己的构造。
-
-他没等多久便有了消息。角落里的升降机迅速降下，福尔大步走向他的囚徒。
-
-“T. B. 史密斯进宅子了，”他说，“正在四处查看；转眼就要下到这儿来。事到如今，我只得泄露这座宅子的一个秘密了。”他一把攥住对方的胳膊，半拖半拽，把他弄到屋角。波尔塔沃铐着手，无从抗拒。福尔医生看样子只是碰了碰墙上某处，实则他必定用脚或用手触动了某个格外有力的机簧——一段石墙应手向后旋开，露出一个黑黢黢的洞口。
-
-“进去。”福尔说着，把他推进黑暗里。
-
-===Original===
-A few moments later T. B. Smith, accompanied by three detectives, inspected the room which Poltavo had left. There was no sign of the man, no evidence of his having so recently been an occupant of his prison house. For an interminable time Poltavo stood in the darkness. He found he was in a small cell-like apartment with apparently no outlet save that through which he had come.
-
-He was able to breathe without difficulty, for the perfect system of ventilation throughout the dungeons of the Secret House had been its architect's greatest triumph.
-
-It seemed hours that he waited there, though in reality it was less than twenty minutes after his entrance that the door swung open again and he was called out.
-
-===Chinese===
-片刻之后，T. B. 史密斯带着三名侦探，查看了波尔塔沃刚刚离开的那间屋子。不见人影，也不见有人在此蹲过牢的丝毫痕迹。波尔塔沃在黑暗里立了仿佛没有尽头的一段时间。他发觉自己待在一间小囚室模样的屋子里，除了进来的那道口，显然再无出路。
-
-他呼吸无碍——秘密之家各处地牢里这套完善的通风系统，正是那位设计师最得意的杰作。
-
-他在那里等了像是几个钟头，其实进门还不到二十分钟，门就重新旋开，他被唤了出去。
-
-===Original===
-Farrington was in the room now, Farrington with his trusty lieutenant, and behind them the one-eyed Italian desperado whom Poltavo remembered seeing in the power house one day, when he had been allowed the privilege of inspection.
-
-Some slight change had been made in the room since he was there last. Poltavo's nerves were in such a condition that he was sensitive to this variation. He saw now what the change was. The table had been drawn back leaving the chair where it was fixed.
-
-Yes, it was a fixed chair, he remembered that and wondered why it had been screwed to the wood block floor. Dr. Fall and the engineer grasped him roughly and hurried him across the room, thrusting him into the chair.
-
-"What are you going to do?" asked Poltavo, white as death.
-
-"That you shall see."
-
-Deftly they strapped him to the chair; his wrists and elbows were securely fastened to the arms, and his ankles to the legs of the massive piece of furniture.
-
-===Chinese===
-法林顿已在房里，带着他那位得力的副手；两人身后，还站着那个独眼的意大利亡命徒——波尔塔沃记得，有一天获准参观宅子时，在动力房里见过此人。
-
-自他上次来后，屋里有了些细微的变动。波尔塔沃的神经已绷到一触即颤的地步，对这点变化也敏感起来。此刻他看清变在何处了：桌子被挪开了，椅子却留在原处，固定未动。
-
-是的，那是把固定的椅子——他记得这个，还纳闷过它为什么用螺钉铆在木砖地上。福尔医生和那名机械师粗暴地抓住他，把他拖过屋子，按进椅子里。
-
-“你们要干什么？”波尔塔沃问，面无人色。
-
-“待会儿你就见了。”
-
-他们麻利地用皮带把他绑进椅子；手腕和臂肘牢牢扣在扶手上，脚踝锁死在这件沉重家具的椅腿上。
-
-===Original===
-From where he sat Poltavo confronted Farrington, but the big man's mask-like face did not move, nor his eyes waver as he surveyed his treacherous prisoner. Then Fall knelt down and did something, and Poltavo heard the ripping and tearing of cloth.
-
-They were slitting up each trouser leg, and he could not understand why.
-
-"Is this a joke?" he asked with a desperate attempt at airiness.
-
-No reply was made. Poltavo watched his captors curiously. What was the object of it all? The two men busy at the chair lifted a number of curious-looking objects from the floor; they clamped one on each wrist, and he felt the cold surface of some instrument pressing against each calf. Still he did not realize the danger, or the grim determination of these men whose secret he would have betrayed.
-
-"Mr. Farrington," he appealed to the big man, "let us have an understanding. I have played my game and lost."
-
-"You have indeed," said Farrington.
-
-===Chinese===
-波尔塔沃坐在那儿，正对着法林顿；可那大汉那张面具似的脸纹丝不动，打量他这个背主的囚徒时，眼光也不晃一下。随后福尔跪下去做了点什么，波尔塔沃听见布帛撕扯的声音。
-
-他们在把两条裤腿各割开一条，他不明所以。
-
-“这是开玩笑吧？”他强作轻松地问。
-
-无人应声。波尔塔沃好奇地打量着他的捕手们。这一切到底为了什么？椅边忙活的两人从地上提起几件样子古怪的物件；他们各在他手腕上扣了一具，他又觉出某种冰冷的器具面贴上了两边小腿。他仍未意识到危险，也未意识到这几个人——他本来要出卖其秘密的人——那份冷峻的决心。
-
-“法林顿先生，”他向那大汉求告，“咱们讲个明白。我这场牌打输了。”
-
-“你确实是输了。”法林顿说。
-
-===Original===
-They were the first words he had spoken.
-
-"Give me enough to get out of the country," Poltavo appealed, "just the money that I have in my pocket, and I promise you that I will never trouble you again."
-
-"My friend," said Farrington, "I have trusted you too long. You forced yourself upon me when I did not desire you, you thwarted me at every turn, you betrayed me whenever it was possible to betray me, or whenever it was to your advantage to do so, and I am determined that you shall have no other chance of doing me an injury."
-
-"What is this foolery?" asked Poltavo, in a mixture of blind fear and rage. They had unlocked the handcuffs and taken them off him, and now for the first time Poltavo noticed that the curious bronze clamps on his wrists were attached by thick green cords to a plug in the wall.
-
-He shrieked aloud as he saw this, and the full horror of the situation flashed upon him.
-
-"My God," he screamed, "you are not going to kill me?"
-
-===Chinese===
-这是他开口说的头一句话。
-
-“给我一笔出国的盘缠，”波尔塔沃央告道，“就给我口袋里这点钱，我向你担保，再不来找你们的麻烦。”
-
-“我的朋友，”法林顿说，“我信你信得太久了。我本不想要你，是你自己硬贴上来的；你处处掣我的肘；凡是能出卖我的时候，或是出卖我于你有利的时候，你回回出卖我。我已拿定主意：再不给你半点伤害我的机会。”
-
-“这是搞什么名堂？”波尔塔沃问，盲目又怕又怒。他们已开锁摘了他的手铐；直到此刻，波尔塔沃才注意到，腕上那两具古怪的青铜夹具，正由粗粗的绿线连着墙上一个插座。
-
-看清这一层，他失声尖叫，处境的全部恐怖电光般穿身而过。
-
-“上帝啊，”他尖叫，“你们不是要杀我吧？”
-
-===Original===
-Farrington nodded slowly.
-
-"We are going to kill you painlessly, Poltavo," he said. "It was your life or ours. We do not desire to cause you unnecessary suffering, but here is the end of the adventure for you, my friend."
-
-"You are not going to electrocute me?" croaked the man in the chair, in a hoarse cracked voice. "Don't say that you are going to electrocute me, Farrington! It is diabolical, it is terrible. Give me a chance of life! Give me a pistol, give me a knife, but fight me fair. Treat me as you will; hand me to the police, anything but this; for God's sake, Farrington, don't do this!"
-
-The doctor reached down and lifted a leather helmet from the floor and placed it gently over the doomed man's head.
-
-"Don't do it, Farrington." Poltavo's muffled voice came painfully from behind the leather screen. "Don't! I swear I will not betray you."
-
-===Chinese===
-法林顿缓缓点头。
-
-“我们杀你，会让你毫无痛苦，波尔塔沃，”他说，“不是你的命，就是我们的命。我们不愿让你白受罪，不过你的这场历险，到此为止了，我的朋友。”
-
-“你们不是要电死我吧？”椅子里的人嘶声哑气地问。“别对我说要电死我，法林顿！这太狠毒了，太可怕了。给我一条生路！给我一杆枪，给我一把刀，同我公平地斗一场！随你们处置我；把我交给警察也行，什么都行，就是别这样；看在上帝份上，法林顿，别这样！”
-
-医生俯身从地上提起一顶皮盔，轻轻扣在那注定要死的人头上。
-
-“别动手，法林顿。”波尔塔沃发闷的声音从皮盔底下痛苦地透出来。“别！我起誓，我绝不出卖你们。”
-
-===Original===
-Farrington made a little signal and the doctor walked to the wall and placed his hand upon a black switch.
-
-"I will not betray you," said the man in the chair in hollow tones. "Give me a chance. I will not tell them anything that you—"
-
-He did not speak again, for the black switch had been pressed down and death came with merciful swiftness.
-
-They stood watching the figure. A slight quivering of the hands and then Farrington nodded and the doctor turned the switch over again.
-
-Rapidly they unfastened the straps, and the limp thing which was once human, with a brain to think and a capacity for life and love, slipped out of the chair in an inanimate heap upon the ground.
-
-So passed Ernesto Poltavo, an adventurer and a villain, in the prime of his life.
-
-===Chinese===
-法林顿略一示意，医生走到墙边，把手搭上一只黑色闸刀。
-
-“我不出卖你们，”椅中人声音空洞地说，“给我一个机会。他们休想从我嘴里掏出你们半个字——”
-
-他没有再说下去，因为黑色的闸刀已经按下，死亡仁慈而迅捷地降临了。
-
-他们站着注视那具身躯。双手微微一颤，法林顿点了点头，医生把闸刀扳了回去。
-
-他们飞快解开皮带；那团瘫软的东西——它曾经是人，有过会思考的头脑、有能力去生活和爱——从椅子里滑落，成了一堆没有生气的肉，摊在地上。
-
-埃内斯托·波尔塔沃，一个冒险家，一个恶棍，就这样在盛年殒命。
-
-===Original===
-Farrington looked down upon the body with sombre eyes and shrugged his shoulders.
-
-He had opened his mouth to speak and Fall had walked to the switchboard and was about to put the deadly apparatus out of gear, when a sharp voice made them both turn.
-
-"Hands up!" it said.
-
-The stone door, through which Poltavo had passed to his doom from the corridor without, was wide open, and in the doorway stood T. B. and a little behind him Ela, and in T. B.'s hand was a pistol.
-
-===Chinese===
-法林顿阴沉着眼，俯视那具尸体，耸了耸肩。
-
-他张口正要说话，福尔也已走到配电板前，正要把那致命的家什断电停当——一声尖利的喝叫，让两人同时转过身来。
-
-“举起手来！”
-
-那扇石门——波尔塔沃正是从外面走廊经它走向了死地——此刻大敞着；门口站着 T. B.，身后半步是埃拉；T. B. 手里，握着一支手枪。
-
 ## XV / XV
 
 ===Original===
@@ -7598,6 +7106,490 @@ The room was empty.
 
 屋里空空如也。
 
+## XIX / XIX
+
+===Original===
+Farrington and Dr. Fall were closeted together in the latter's office. Something had happened, which was responsible for the gloom on the face of the usually imperturbable doctor, and for the red rage which glowered in the older man's eyes.
+
+"You are sure of this?" he asked.
+
+"Quite sure," said Dr. Fall briefly; "he is making every preparation to leave London. His trunks went away from Charing Cross last night for Paris. He has let his house and collected the rent in advance, and he has practically sold the furniture. There can be no question whatever that our friend has betrayed us."
+
+"He would not dare," breathed Farrington.
+
+The veins stood out on his forehead; he was controlling his passionate temper by a supreme effort.
+
+"I saved this man from beggary, Fall; I took the dog out of the gutter, and I gave him a chance when he had already forfeited his life. He would not dare!"
+
+===Chinese===
+法林顿和福尔医生正在后者的书房里密谈。出了点事——一向处变不惊的医生脸上罩着阴云，年长那位的眼里则燃烧着赤红的怒火。
+
+“这事你拿得准？”他问。
+
+“拿得准。”福尔医生简短地说，“他正为离开伦敦作万全的准备。他的行李箱昨夜已从查令十字（Charing Cross）运往巴黎。房子转租了出去，房租预收在手，家具也几乎卖光了。毫无疑问，咱们这位朋友把咱们出卖了。”
+
+“他不敢。”法林顿喘着气说。
+
+他额上青筋暴起，正以莫大的自制力，按捺着暴烈的火气。
+
+“是我把这人从讨饭的绝境里救出来的，福尔；是我把这条狗从阴沟里捞出来的；在他已经把命都赔进去的时候，是我给了他一条生路。他不敢！”
+
+===Original===
+"My experience of criminals of this character," said Dr. Fall calmly, "is that they will dare anything. You see, he is a particularly obnoxious specimen of his race; all suaveness, treachery, and remorseless energy. He would betray you; he would betray his own brother. Did he not shoot his father—or his alleged father, some years ago? I asked you not to trust him, Farrington; if I had had my way, he would never have left this house."
+
+Farrington shook his head.
+
+"It was for the girl's sake I let him go. Yes, yes," he went on, seeing the look of surprise in the other's face, "it was necessary that I should have somebody who stood in fear of me, who would further my plans in that direction. The marriage was necessary."
+
+"You have been, if you will pardon my expressing the opinion," said Dr. Fall moodily, "just a little bit sentimental, Farrington."
+
+The other turned on him with an oath.
+
+===Chinese===
+“依我对这一类罪犯的经验，”福尔医生平静地说，“他们什么都敢。你瞧，他是他那族类里格外叫人厌恶的标本：浑身是圆滑、奸诈，和一股不知疲倦的狠劲。他会出卖你；他连亲兄弟都肯出卖。几年前他不是开枪打过他父亲——或者说那个据说是他父亲的人吗？我劝过你别信他，法林顿；当初若依了我，他根本走不出这座宅子。”
+
+法林顿摇了摇头。
+
+“我放他走，是为了那姑娘。是，是，”他看见对方脸上讶异的神色，接着说，“我身边必须有个人怕我，替我往那头推展计划。那桩婚事是必需的。”
+
+“恕我直言一句，”福尔医生郁郁地说，“你有点感情用事了，法林顿。”
+
+对方咒骂一声，朝他转过身来。
+
+===Original===
+"I want none of your opinions," he said gruffly. "You will never understand how I feel about this child. I took her from her dead father, who was one of my best friends, and I confess, that in the early days the thought of exploiting her fortune did occur to me. But as the years passed she grew towards me—a new and a beautiful influence in life, Fall. It was something that I had never had before, a factor which had never occurred in my stormy career. I grew to love the child, to love her more than I love money, and that is saying a lot. I wanted to do the right thing for her, and when my speculations were going wrong and I had to borrow from her fortune I never had any doubt but what I should be able to pay it back. When all the money went,"—his voice sank until it was little more than a whisper—"and I realized that I had ruined the one human being in the world whom I loved, I took the step which of all my crimes I have most regretted. I sent George Doughton out of the way in order that I might scheme to marry Doris to the Tollington millionaire. For I knew the man we were seeking was Doughton. I killed him," he said defiantly, "for the sake of his son's wife. Oh, the irony of it!" He raised his hand with a harsh laugh. "The comedy of it! As to Poltavo," he went on more calmly, "I let him go because, as I say, I wanted him to further my object. That he failed, or that he was remiss, does not affect the argument. Doris is safely married," he mused; "if she does not love her husband now, she will love him in time. She respects Frank Doughton, and every day that passes will solidify that respect. I know Doris, and I know something of her secret thoughts and her secret wishes. She will forget me,"—his voice shook—"please God she will forget me."
+
+===Chinese===
+“你的高见我不稀罕。”他粗暴地说，“你永远不会明白，我对这孩子是什么感情。她死去的父亲是我最好的朋友之一，是我把她从她父亲灵前接走的；我承认，起初那些年，我确实动过打她财产主意的念头。可一年年过去，她向我贴近了——生命里一种全新的、美好的影响，福尔。这是我从来不曾有过的东西，是我狂风暴雨的一生里从未出现过的因素。我渐渐爱上了这孩子，爱她胜过爱钱——这话分量不轻。我想为她做正经事；后来我的投机接连失手，不得不挪用她的财产，我也从不怀疑自己还不上。等到钱全赔光，”——他的声音低下去，低得几乎只剩气音——“等我明白我毁掉了这世上我唯一爱的人，我走出了那一步——我全部罪行里最追悔的一步。我除掉了乔治·道顿，好安排多丽丝嫁给托灵顿家的百万富翁。因为我们寻找的那个人就是道顿，这我早知道。我杀了他，”他梗着脖子说，“是为了他儿子的妻子。哦，这真是造化弄人！”他扬起手，惨厉地笑了一声。“这真是天大的喜剧！至于波尔塔沃，”他平静了些，接着说，“我放他走，是因为，正如我说的，我要他成全我的目的。他没办成也罢，办事懈怠也罢，都不碍这道理。多丽丝安安稳稳嫁了人，”他沉吟道；“她这会儿不爱她丈夫，早晚也会爱的。她敬重弗兰克·道顿，日子每过一天，这份敬重就凝厚一分。我懂多丽丝，她的心事、她的私愿，我也略知一二。她会忘掉我的，”——他的声音发颤——“上天保佑，她会忘掉我的。”
+
+===Original===
+He changed the subject quickly.
+
+"Have you heard from Poltavo this morning?"
+
+"Nothing at all," said Fall; "he has been communicating with somebody or other, and the usual letters have been passing. Our man says that he has a big coup on, but upon that Poltavo has not informed us."
+
+"If I thought he was going to play us false—"
+
+"What would you do?" asked Fall quietly. "He is out of our hands now."
+
+There was a little buzz in one corner of the room, and Fall turned his startled gaze upon the other.
+
+===Chinese===
+他赶紧岔开了话头。
+
+“今早波尔塔沃有信儿来吗？”
+
+“一点信儿也没有。”福尔说，“他一直在同什么人通信，寻常信件来来往往。咱们的人说他手头有票大买卖，可那票买卖，波尔塔沃没向咱们透半个字。”
+
+“要是让我知道他敢对咱们使诈——”
+
+“你能怎么样？”福尔平静地问，“如今他不在咱们手心里了。”
+
+屋子一角响起一阵轻微的嗡鸣，福尔吃惊地朝那边望去。
+
+===Original===
+"From the signal tower," he said. "I wonder what is wrong."
+
+High above the house was one square solitary tower, in which, day and night, a watcher was stationed. Fall went to the telephone and took down the receiver. He spoke a few words and listened, then he hung up the receiver again and turned to Farrington.
+
+"Poltavo is in Great Bradley," he said; "one of our men has seen him and signalled to the house."
+
+"In Great Bradley!" Farrington's eyes narrowed. "What is he doing here?"
+
+"What was his car doing here the other day," asked Fall, "when he kidnapped Frank Doughton? It was here to throw suspicion on us and take suspicion off himself, the most obvious thing in the world."
+
+===Chinese===
+“是信号塔来的。”他说，“不知出了什么事。”
+
+宅子顶上高高地立着一座四四方方的孤塔，塔里昼夜派着一名瞭望员。福尔走到电话机前，摘下听筒。他说了几句，听了一阵，然后挂上听筒，转向法林顿。
+
+“波尔塔沃到大布拉德利来了，”他说，“咱们的人看见了他，给宅子发了信号。”
+
+“在大布拉德利！”法林顿眯起眼睛，“他跑到这儿来干什么？”
+
+“前些天他绑架弗兰克·道顿，车子跑到这儿来，又是干什么？”福尔问，“还不是为了把嫌疑推到咱们头上、从他自己身上引开——天下再明白不过的事。”
+
+===Original===
+Again the buzzer sounded, and again Fall carried on a conversation with the man on the roof in a low tone.
+
+"Poltavo is on the downs," he said; "he has evidently come to meet somebody; the lookout says he can see him from the tower through his glasses, and that there is a man making his way towards him."
+
+"Let us see for ourselves," said Farrington.
+
+They passed out of the room into another, opened what appeared to be a cupboard door, but which was in reality one of the innumerable elevators with which the house was furnished, and for the working of which the great electrical plant was so necessary.
+
+They stepped into the lift, and in a few seconds had reached the interior of the tower, with its glass-paned observation windows and its telescopes. One of the foreign workmen, whom Farrington employed, was carefully scrutinizing the distant downs through a telescope which stood upon a large tripod.
+
+===Chinese===
+蜂鸣器又响了，福尔又压低嗓子，同屋顶上那人交谈了几句。
+
+“波尔塔沃在丘原上，”他说，“他显然是来会什么人的；瞭望员说，从塔上用望远镜看得见他，还有个人正朝他走去。”
+
+“咱们亲眼看去。”法林顿说。
+
+他们出了这间屋走进另一间，打开一扇看似橱柜的门——其实是宅里无数升降机中的一座；正是为了驱动这些升降机，那座大型发电厂才如此不可或缺。
+
+他们跨进升降机，几秒钟后就到了塔腹——装着玻璃瞭望窗和好几架望远镜。法林顿雇的一名外国工人，正透过一架支在大三脚架上的望远镜，细细察看远处的丘原。
+
+===Original===
+"There he is," he said.
+
+Farrington looked. There was no mistaking Poltavo, but who the other man was, an old man doubled with age, his white beard floating in the wind, Farrington could not say; he could only conjecture.
+
+Dr. Fall, searching the downs with another telescope, was equally in the dark.
+
+"This is the intermediary," said Farrington at last.
+
+They watched the meeting, saw the exchange of the letters, and Farrington uttered a curse. Then suddenly he saw the other leap upon Poltavo and witnessed the brief struggle on the ground. Saw the glitter of handcuffs and turned with a white face to the doctor.
+
+"My God!" he whispered. "Trapped!"
+
+===Chinese===
+“他在那儿。”他说。
+
+法林顿望去。那是波尔塔沃错不了；可另外那人是谁——一个被年岁压弯的老人，白胡子随风飘着——法林顿说不上来，只能揣测。
+
+福尔医生用另一架望远镜扫视丘原，同样一头雾水。
+
+“这是中间人。”法林顿终于说。
+
+他们望着那场会面，看见信件交换的一刻，法林顿骂了一句。忽然，他看见那老人扑向波尔塔沃，看见地上短暂的搏斗，看见手铐一闪——他脸色煞白地转向医生。
+
+“我的上帝！”他喃喃地说，“中计了！”
+
+===Original===
+For the space of a few seconds they looked one at the other.
+
+"Will he betray us?" asked Farrington, voicing the unspoken thoughts of Fall.
+
+"He will betray us as much as he can," said the other. "We must watch and see what happens. If he takes him into town, we are lost."
+
+"Is there any sign of police?" asked Farrington.
+
+They scanned the horizon, but there was no evidence of a lurking force, and they turned to watch T. B. Smith and his prisoner making their slow way across the downs. For five minutes they stood watching, then Fall uttered an exclamation.
+
+"They are going to the cottage!" he said, and again the men's eyes met.
+
+===Chinese===
+有那么几秒钟，两人面面相觑。
+
+“他会出卖我们吗？”法林顿问出了福尔心里没说出口的话。
+
+“能出卖多少，他就会出卖多少。”对方说，“咱们得盯着看事态。他要是把人带进城里，咱们就完了。”
+
+“有警察的踪影吗？”法林顿问。
+
+他们扫视地平线，看不出有一支埋伏人马的迹象，便转而盯着 T. B. 史密斯押着俘虏，慢慢穿过丘原。他们站着望了五分钟，福尔忽然失声一喊。
+
+“他们朝小屋去了！”他说；两人的目光又一次相撞。
+
+===Original===
+"Impossible," said Farrington, but there was a little glint in his eye which spoke of the hope behind the word.
+
+Again an interval of silence. Three pairs of eyes followed the men.
+
+"It is the cottage!" said Fall. "Quick!"
+
+In an instant the two men were in the lift and shooting downwards; they did not stop till they reached the basement.
+
+"You have a pistol?" asked Farrington.
+
+Fall nodded. They quitted the lift and walked swiftly along a vaulted corridor, lighted at intervals with lamps set in niches. On their way they passed a door made in the solid wall to their left.
+
+===Chinese===
+“不可能。”法林顿说，可他眼里闪过一丝微光，透出这句“不可能”背后藏着的一线希望。
+
+又是一阵沉默。六只眼睛追着那两个人。
+
+“真是小屋！”福尔说，“快！”
+
+转眼间两人已进升降机，直往下坠；到了地下室才停住。
+
+“带枪了吗？”法林顿问。
+
+福尔点点头。他们出了升降机，快步走过一条拱顶走廊，壁龛里的灯盏隔一段亮着一盏。途中，他们经过左侧实墙上开出的一扇门。
+
+===Original===
+"We must get her out of this, if necessary," said Farrington in a low voice. "She is not giving any trouble?"
+
+Dr. Fall shook his head.
+
+"A most tactful prisoner," he said, dryly.
+
+At the end of the corridor was another door. Fall fitted a key and swung open the heavy iron portal and the two men passed through to a darkened chamber. Fall found the switch and illuminated the apartment. It was a little room innocent of windows, and lit as all the rest of the basement was by cornice lamps. In one corner was a grey-painted iron door. This Fall pushed aside on its noiseless runners. There was another elevator here. The two men stepped in and the lift sunk and sunk until it seemed as though it would never come to the end. It stopped at last, and the men stepped out into a rock-hewn gallery.
+
+===Chinese===
+“必要的话，得把她挪出去。”法林顿低声说，“她没闹什么别扭吧？”
+
+福尔医生摇了摇头。
+
+“一位极识大体的囚徒。”他干巴巴地说。
+
+走廊尽头还有一扇门。福尔插进钥匙，推开那扇厚重的铁门，两人走进一间暗室。福尔摸到开关，照亮了屋子。这是间没有窗子的小屋，同地下室其余各处一样，靠檐口灯照明。一角有一扇灰漆铁门。福尔把它顺着无声的滑轨推开。里面又是一座升降机。两人跨进去，升降机往下沉啊沉，仿佛永远沉不到头。它终于停了，两人迈步走进一条凿在岩石里的坑道。
+
+===Original===
+It was easy to see that this was one of the old disused galleries of the old mine over which the house was built. Fall found the switch he sought and instantly the corridor was flooded with bright light.
+
+On a set of rails which ran the whole length of the gallery to a point which was out of sight from where they stood, was a small trolley. It was unlike the average trolley in that it was obviously electrically driven. A third rail supplied the energy, and the controlling levers were at the driver's hand.
+
+Farrington climbed to the seat, and his companion followed, and with a whirr of wheels and a splutter of sparks where the motor brush caught the rail, the little trolley drove forward at full speed.
+
+They slowed at the gentle curves, increased speed again when any uninterrupted length of gallery gave them encouragement, and after five minutes' travel Farrington pulled back the lever and applied the brake. They stepped out into a huge chamber similar to that which they had just left. There was the inevitable lift set, as it seemed, in the heart of the rock, though in reality it was a bricked space. The two men entered and the lift rose noiselessly.
+
+"We will go up slowly," whispered Fall in the other's ear; "it will not do to make a noise or to arouse any suspicions; we must not forget that we have T. B. Smith to deal with."
+
+===Chinese===
+一看便知，这是宅子底下那座老矿废弃的旧坑道之一。福尔找到他要的开关，坑道霎时被照得通明。
+
+一组轨道沿坑道全长铺去，直伸到他们站的地方望不见的远处；轨道上停着一辆小平车。它同寻常的矿车不同，一看便知是电力驱动的：第三根轨供电，操纵杆就在司机手边。
+
+法林顿爬上司机座，同伴跟着上去；车轮一声呼啸，电刷扫过轨道溅起一串火花，小平车全速向前冲去。
+
+缓弯处他们放慢车速，坑道一展平直，便又提速；行了五分钟，法林顿扳回操纵杆，刹住车。他们跨进一间大窟室，同方才离开的那间相仿。老规矩，又有一座升降机，看似嵌在岩石心脏里，实则是个砖砌的井筒。两人走进去，升降机无声地往上升。
+
+“咱们慢慢上去，”福尔凑在对方耳边低语，“弄出响动、惹人起疑都不行；别忘了，要对付的可是个 T. B. 史密斯。”
+
+===Original===
+Farrington nodded, and presently the lift stopped of its own accord. They made no attempt to open whatever door was before them. They could hear voices: one was T. B.'s, and the other was unmistakably Poltavo's, and Poltavo was speaking.
+
+Poltavo was offering in his eager way to betray the men who sat in the darkness listening to his treachery. They heard the motorcar's arrival outside, and presently T. B.'s voice announcing his temporary retirement. They heard the slam of the door, and the key click in the lock, and then Dr. Fall stepped forward, pressed a spring in the rough woodwork in front of him and one of the panels of the room slid silently back.
+
+Poltavo did not see his visitors until they stood over him, then he read in those hateful faces which were turned toward him an unmistakable forecast of his doom.
+
+"What do you want?" he almost whispered.
+
+"Do not raise your voice," said Farrington in the same tone, "or you are a dead man." He held the point of a knife at the other's throat.
+
+"To where are you taking me?" asked Poltavo, ghastly white of face and shaking from head to foot.
+
+"We are taking you to a place where your opportunity for betraying us will be a mighty small one," said Fall.
+
+There was a horrible smile on his thin lips, and Poltavo, with a premonition of what awaited him beyond the tunnel, forgot the menacing knife at his throat and screamed.
+
+===Chinese===
+法林顿点点头。不多时，升降机自行停住。他们没有去开面前那扇不知所在的门。他们听得见说话声：一个是 T. B. 的，另一个错不了，是波尔塔沃的——波尔塔沃正在说话。
+
+波尔塔沃正起劲地兜售他的出卖——出卖坐在暗处、听着他这场背叛的两个人。他们听见外面汽车到了，接着是 T. B. 的声音，说他要暂时告退。他们听见门砰地关上，钥匙在锁里咔嗒一响；随后福尔医生上前，按动面前粗木护板上的一枚暗簧，屋里的一块壁板无声地滑开了。
+
+直到来人站到他头顶，波尔塔沃才看见他们；他从那两张转向他的、含着仇恨的脸上，读出了自己死期的明白预兆。
+
+“你们要干什么？”他几乎是气声。
+
+“别出声，”法林顿用同样的气声说，“不然你就是死人。”他把刀尖抵住对方的喉咙。
+
+“你们要把我带到哪儿去？”波尔塔沃问，脸白得像纸，从头到脚抖个不停。
+
+“带你去一个地方，在那儿，你出卖我们的机会可就小得可怜了。”福尔说。
+
+他薄薄的嘴唇上挂着可怕的微笑。波尔塔沃预感到坑道那头等着自己的是什么，竟忘了喉咙上逼人的刀锋，失声尖叫起来。
+
+===Original===
+Hands gripped him and strangled the cry as it escaped him. Something heavy struck him behind the ear and he lost consciousness. He awoke to find himself travelling smoothly along the rock gallery. He was half lying, half reclining on Fall's knees. He did not attempt to move; he knew now that he was in mortal peril of his life. No word was spoken when he was dragged roughly from the car, placed in another elevator and whirled upwards, emerging into a little chamber at the end of the underground corridor which ran beneath the Secret House.
+
+A door was opened and he was thrust in without a word. He heard the clang of the steel door behind him, and the lights came on to show him that once again he was in the underground room where he had been confined before.
+
+===Chinese===
+几只手扼住他，把那声喊掐死在喉咙口。什么重东西在他耳后一击，他便失去了知觉。醒来时，他发觉自己正沿着岩石坑道平稳滑行，半躺半靠在福尔的膝上。他没有动；他如今明白，自己的性命悬在一发之间。被从车上粗暴地拖下去、塞进另一座升降机、呼地送上地面时，他一言未发——他们从秘密之家地底那条走廊的尽头钻出来，进了一间小屋。
+
+一扇门开了，他一言不发地被推了进去。他听见身后钢门铛的一声；灯亮起来，让他看清——自己又一次回到了先前被关押过的那间地下室。
+
+===Original===
+There was the table, there was the heavy chair, there in the far corner of the room was the barred entrance to the other elevator. Anyway he was free from the police; that was something. He was safe just so long as it suited the book of Farrington and his friend to keep him safe. What would they do? What excuse could he offer? They had overheard the conversation between himself and T. B., he knew that, and cursed his folly. He ought to have kept away from Moor Cottage. He knew there was something sinister about the place, but T. B. should have known that even better than he. Why had T. B. left him?
+
+These and a thousand other thoughts shot through his mind as he paced the vaulted apartment. They were in no hurry to feed him. He had almost forgotten what time it was; whether it was day or night in that underground vault into which no ray of sunlight ever penetrated. They had left him with the handcuffs on his wrists; they would come and relieve him of these encumbrances. What were their plans with him? He felt his pockets carefully. T. B. had taken away the only weapon he had had, and for the first time for many years Count Poltavo was unarmed.
+
+===Chinese===
+桌子还在，那张沉重的椅子还在，屋子远角通向另一座升降机的铁栅门也还在。不管怎么说，他躲开了警察；这总算是一桩。只要法林顿和他那位朋友觉得留他活口合算，他就是安全的。他们会怎么处置他？他又能拿出什么托词？他们偷听了他同 T. B. 的全部谈话——这他知道，于是痛骂自己的愚蠢。他本不该走近荒原小屋。他早知道那地方透着邪气，可 T. B. 应该比他更清楚才对。T. B. 为什么把他一个人撂在那里？
+
+他在那间拱顶屋里踱来踱去，这些念头，外加千头万绪，一齐从心里穿过。他们不急着给他饭吃。他几乎忘了时辰；那座地底暗牢没有一缕阳光透得进来，他分不清外面是昼是夜。他们把他留在这儿，手腕上还锁着铐；回头他们自会来给他卸下这几件累赘。他们打算拿他怎么办？他小心地摸了摸口袋。T. B. 收走了他仅有的一件武器；多少年来头一遭，波尔塔沃伯爵身上没了家伙。
+
+===Original===
+His heart was beating with painful rapidity and his breath came laboriously. He was terror-stricken. He turned to find the door through which he had come, and to his surprise he could not see it. So far as he could detect, the stone wall ran without a break from one end of the apartment to the other. Escape could not lie that way; of that he was satisfied. There was nothing to do but to wait, with whatever patience he could summon, to discover their plans. He did not doubt that he was to suffer. He had forfeited all right to their confidence, but if this was to be the only consequence of his ill-doing he was not greatly worried. Count Poltavo, as he had boasted before in this identical room, had been in some tight corners and had faced death in many strange and terrible guises, but the inevitability of doom was never so impressed upon his mind as it was at this moment when he lay guarded by a hundred secret forces in the tomb of the Secret House.
+
+===Chinese===
+他的心跳得又急又痛，呼吸也费力起来。他吓坏了。他转身去找自己进来的那扇门，却惊愕地发现根本看不见它。就他能辨出的，四面石墙从这头到那头浑然一体，不见一道缝。逃跑断然不在此路；这一点他想得明白。除了等待——拿出他能搜刮到的全部耐心等待——摸清他们的计划，别无办法。他毫不怀疑自己要吃苦头。他早已失尽了他们信任的资格；可倘若这就是他为非作歹仅有的下场，他倒不甚慌张。波尔塔沃伯爵——他此前正是在这间屋里夸过口——什么样的绝境都经历过，死也曾以种种离奇可怕的面目同他打过照面；可“在劫难逃”四个字，从来不曾像此刻这样攫住他的心——此刻，他被一百种隐秘的力量看守着，躺在秘密之家这座坟墓里。
+
+===Original===
+He had one hope, a faint one, that T. B. would discover the method of his exit from the room in Moor Cottage and would track him here.
+
+Evidently the occupants of the Secret House had the same fear, for even here, in the quietness of his underground prison, Poltavo could hear strange whining noises, rumbling, and groaning and grinding, as though the whole of the house were changing its construction.
+
+He had not long to wait for news. A corner lift came swiftly down and Fall stepped briskly towards his prisoner.
+
+"T. B. Smith is in the house," he said, "and is making an inspection; he will be down here in a moment. In these circumstances I shall have to betray one of the secrets of this house." He caught the other roughly by the arm and half led, half dragged, him to a corner of the room. Handcuffed as he was, Poltavo could offer no resistance. Dr. Fall apparently only touched one portion of the wall, but he must have moved, either with his foot or with his hand, some particularly powerful spring, for a section of the stone wall swung backwards revealing a black gap.
+
+"Get in there," said Fall, and pushed him into the darkness.
+
+===Chinese===
+他还剩一线希望，一线微光：T. B. 会查出他离开荒原小屋那间屋子的门道，会一路追到这儿来。
+
+秘密之家的主人们显然也存着同一层顾虑；因为即便在这里，在他地下囚牢的死寂里，波尔塔沃也听得见种种怪声——呜咽、轰鸣、呻吟、研磨，仿佛整座宅子正在改换自己的构造。
+
+他没等多久便有了消息。角落里的升降机迅速降下，福尔大步走向他的囚徒。
+
+“T. B. 史密斯进宅子了，”他说，“正在四处查看；转眼就要下到这儿来。事到如今，我只得泄露这座宅子的一个秘密了。”他一把攥住对方的胳膊，半拖半拽，把他弄到屋角。波尔塔沃铐着手，无从抗拒。福尔医生看样子只是碰了碰墙上某处，实则他必定用脚或用手触动了某个格外有力的机簧——一段石墙应手向后旋开，露出一个黑黢黢的洞口。
+
+“进去。”福尔说着，把他推进黑暗里。
+
+===Original===
+A few moments later T. B. Smith, accompanied by three detectives, inspected the room which Poltavo had left. There was no sign of the man, no evidence of his having so recently been an occupant of his prison house. For an interminable time Poltavo stood in the darkness. He found he was in a small cell-like apartment with apparently no outlet save that through which he had come.
+
+He was able to breathe without difficulty, for the perfect system of ventilation throughout the dungeons of the Secret House had been its architect's greatest triumph.
+
+It seemed hours that he waited there, though in reality it was less than twenty minutes after his entrance that the door swung open again and he was called out.
+
+===Chinese===
+片刻之后，T. B. 史密斯带着三名侦探，查看了波尔塔沃刚刚离开的那间屋子。不见人影，也不见有人在此蹲过牢的丝毫痕迹。波尔塔沃在黑暗里立了仿佛没有尽头的一段时间。他发觉自己待在一间小囚室模样的屋子里，除了进来的那道口，显然再无出路。
+
+他呼吸无碍——秘密之家各处地牢里这套完善的通风系统，正是那位设计师最得意的杰作。
+
+他在那里等了像是几个钟头，其实进门还不到二十分钟，门就重新旋开，他被唤了出去。
+
+===Original===
+Farrington was in the room now, Farrington with his trusty lieutenant, and behind them the one-eyed Italian desperado whom Poltavo remembered seeing in the power house one day, when he had been allowed the privilege of inspection.
+
+Some slight change had been made in the room since he was there last. Poltavo's nerves were in such a condition that he was sensitive to this variation. He saw now what the change was. The table had been drawn back leaving the chair where it was fixed.
+
+Yes, it was a fixed chair, he remembered that and wondered why it had been screwed to the wood block floor. Dr. Fall and the engineer grasped him roughly and hurried him across the room, thrusting him into the chair.
+
+"What are you going to do?" asked Poltavo, white as death.
+
+"That you shall see."
+
+Deftly they strapped him to the chair; his wrists and elbows were securely fastened to the arms, and his ankles to the legs of the massive piece of furniture.
+
+===Chinese===
+法林顿已在房里，带着他那位得力的副手；两人身后，还站着那个独眼的意大利亡命徒——波尔塔沃记得，有一天获准参观宅子时，在动力房里见过此人。
+
+自他上次来后，屋里有了些细微的变动。波尔塔沃的神经已绷到一触即颤的地步，对这点变化也敏感起来。此刻他看清变在何处了：桌子被挪开了，椅子却留在原处，固定未动。
+
+是的，那是把固定的椅子——他记得这个，还纳闷过它为什么用螺钉铆在木砖地上。福尔医生和那名机械师粗暴地抓住他，把他拖过屋子，按进椅子里。
+
+“你们要干什么？”波尔塔沃问，面无人色。
+
+“待会儿你就见了。”
+
+他们麻利地用皮带把他绑进椅子；手腕和臂肘牢牢扣在扶手上，脚踝锁死在这件沉重家具的椅腿上。
+
+===Original===
+From where he sat Poltavo confronted Farrington, but the big man's mask-like face did not move, nor his eyes waver as he surveyed his treacherous prisoner. Then Fall knelt down and did something, and Poltavo heard the ripping and tearing of cloth.
+
+They were slitting up each trouser leg, and he could not understand why.
+
+"Is this a joke?" he asked with a desperate attempt at airiness.
+
+No reply was made. Poltavo watched his captors curiously. What was the object of it all? The two men busy at the chair lifted a number of curious-looking objects from the floor; they clamped one on each wrist, and he felt the cold surface of some instrument pressing against each calf. Still he did not realize the danger, or the grim determination of these men whose secret he would have betrayed.
+
+"Mr. Farrington," he appealed to the big man, "let us have an understanding. I have played my game and lost."
+
+"You have indeed," said Farrington.
+
+===Chinese===
+波尔塔沃坐在那儿，正对着法林顿；可那大汉那张面具似的脸纹丝不动，打量他这个背主的囚徒时，眼光也不晃一下。随后福尔跪下去做了点什么，波尔塔沃听见布帛撕扯的声音。
+
+他们在把两条裤腿各割开一条，他不明所以。
+
+“这是开玩笑吧？”他强作轻松地问。
+
+无人应声。波尔塔沃好奇地打量着他的捕手们。这一切到底为了什么？椅边忙活的两人从地上提起几件样子古怪的物件；他们各在他手腕上扣了一具，他又觉出某种冰冷的器具面贴上了两边小腿。他仍未意识到危险，也未意识到这几个人——他本来要出卖其秘密的人——那份冷峻的决心。
+
+“法林顿先生，”他向那大汉求告，“咱们讲个明白。我这场牌打输了。”
+
+“你确实是输了。”法林顿说。
+
+===Original===
+They were the first words he had spoken.
+
+"Give me enough to get out of the country," Poltavo appealed, "just the money that I have in my pocket, and I promise you that I will never trouble you again."
+
+"My friend," said Farrington, "I have trusted you too long. You forced yourself upon me when I did not desire you, you thwarted me at every turn, you betrayed me whenever it was possible to betray me, or whenever it was to your advantage to do so, and I am determined that you shall have no other chance of doing me an injury."
+
+"What is this foolery?" asked Poltavo, in a mixture of blind fear and rage. They had unlocked the handcuffs and taken them off him, and now for the first time Poltavo noticed that the curious bronze clamps on his wrists were attached by thick green cords to a plug in the wall.
+
+He shrieked aloud as he saw this, and the full horror of the situation flashed upon him.
+
+"My God," he screamed, "you are not going to kill me?"
+
+===Chinese===
+这是他开口说的头一句话。
+
+“给我一笔出国的盘缠，”波尔塔沃央告道，“就给我口袋里这点钱，我向你担保，再不来找你们的麻烦。”
+
+“我的朋友，”法林顿说，“我信你信得太久了。我本不想要你，是你自己硬贴上来的；你处处掣我的肘；凡是能出卖我的时候，或是出卖我于你有利的时候，你回回出卖我。我已拿定主意：再不给你半点伤害我的机会。”
+
+“这是搞什么名堂？”波尔塔沃问，盲目又怕又怒。他们已开锁摘了他的手铐；直到此刻，波尔塔沃才注意到，腕上那两具古怪的青铜夹具，正由粗粗的绿线连着墙上一个插座。
+
+看清这一层，他失声尖叫，处境的全部恐怖电光般穿身而过。
+
+“上帝啊，”他尖叫，“你们不是要杀我吧？”
+
+===Original===
+Farrington nodded slowly.
+
+"We are going to kill you painlessly, Poltavo," he said. "It was your life or ours. We do not desire to cause you unnecessary suffering, but here is the end of the adventure for you, my friend."
+
+"You are not going to electrocute me?" croaked the man in the chair, in a hoarse cracked voice. "Don't say that you are going to electrocute me, Farrington! It is diabolical, it is terrible. Give me a chance of life! Give me a pistol, give me a knife, but fight me fair. Treat me as you will; hand me to the police, anything but this; for God's sake, Farrington, don't do this!"
+
+The doctor reached down and lifted a leather helmet from the floor and placed it gently over the doomed man's head.
+
+"Don't do it, Farrington." Poltavo's muffled voice came painfully from behind the leather screen. "Don't! I swear I will not betray you."
+
+===Chinese===
+法林顿缓缓点头。
+
+“我们杀你，会让你毫无痛苦，波尔塔沃，”他说，“不是你的命，就是我们的命。我们不愿让你白受罪，不过你的这场历险，到此为止了，我的朋友。”
+
+“你们不是要电死我吧？”椅子里的人嘶声哑气地问。“别对我说要电死我，法林顿！这太狠毒了，太可怕了。给我一条生路！给我一杆枪，给我一把刀，同我公平地斗一场！随你们处置我；把我交给警察也行，什么都行，就是别这样；看在上帝份上，法林顿，别这样！”
+
+医生俯身从地上提起一顶皮盔，轻轻扣在那注定要死的人头上。
+
+“别动手，法林顿。”波尔塔沃发闷的声音从皮盔底下痛苦地透出来。“别！我起誓，我绝不出卖你们。”
+
+===Original===
+Farrington made a little signal and the doctor walked to the wall and placed his hand upon a black switch.
+
+"I will not betray you," said the man in the chair in hollow tones. "Give me a chance. I will not tell them anything that you—"
+
+He did not speak again, for the black switch had been pressed down and death came with merciful swiftness.
+
+They stood watching the figure. A slight quivering of the hands and then Farrington nodded and the doctor turned the switch over again.
+
+Rapidly they unfastened the straps, and the limp thing which was once human, with a brain to think and a capacity for life and love, slipped out of the chair in an inanimate heap upon the ground.
+
+So passed Ernesto Poltavo, an adventurer and a villain, in the prime of his life.
+
+===Chinese===
+法林顿略一示意，医生走到墙边，把手搭上一只黑色闸刀。
+
+“我不出卖你们，”椅中人声音空洞地说，“给我一个机会。他们休想从我嘴里掏出你们半个字——”
+
+他没有再说下去，因为黑色的闸刀已经按下，死亡仁慈而迅捷地降临了。
+
+他们站着注视那具身躯。双手微微一颤，法林顿点了点头，医生把闸刀扳了回去。
+
+他们飞快解开皮带；那团瘫软的东西——它曾经是人，有过会思考的头脑、有能力去生活和爱——从椅子里滑落，成了一堆没有生气的肉，摊在地上。
+
+埃内斯托·波尔塔沃，一个冒险家，一个恶棍，就这样在盛年殒命。
+
+===Original===
+Farrington looked down upon the body with sombre eyes and shrugged his shoulders.
+
+He had opened his mouth to speak and Fall had walked to the switchboard and was about to put the deadly apparatus out of gear, when a sharp voice made them both turn.
+
+"Hands up!" it said.
+
+The stone door, through which Poltavo had passed to his doom from the corridor without, was wide open, and in the doorway stood T. B. and a little behind him Ela, and in T. B.'s hand was a pistol.
+
+===Chinese===
+法林顿阴沉着眼，俯视那具尸体，耸了耸肩。
+
+他张口正要说话，福尔也已走到配电板前，正要把那致命的家什断电停当——一声尖利的喝叫，让两人同时转过身来。
+
+“举起手来！”
+
+那扇石门——波尔塔沃正是从外面走廊经它走向了死地——此刻大敞着；门口站着 T. B.，身后半步是埃拉；T. B. 手里，握着一支手枪。
+
 ## XX / XX
 
 ===Original===
@@ -8231,3 +8223,11 @@ Then Ela heard a silent sneeze and through the smoke from the revolver shots the
 “拿下那人。”埃拉说。转瞬间，福尔已戴上手铐，牢牢就擒。
 
 随后，埃拉听见一声闷闷的喷嚏，透过左轮枪的硝烟，传来 T. B. 史密斯的声音：“可惜啊，送咱们这位聪明朋友上远路，非得用这么臭的火药。”
+
+## Endnotes / 尾注
+
+===Original===
+1. Splits: detectives. ↩︎
+
+===Chinese===
+1. 分卷：侦探类。 ↩︎

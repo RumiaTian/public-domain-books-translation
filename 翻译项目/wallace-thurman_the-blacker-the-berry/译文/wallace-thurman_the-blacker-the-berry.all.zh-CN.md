@@ -1,3 +1,29 @@
+===Original===
+To Ma Jack
+
+===Chinese===
+献给杰克妈妈（Ma Jack）
+
+===Original===
+The blacker the berry
+The sweeter the juice …
+
+> Negro folk saying
+
+My color shrouds me in. …
+
+> Countee Cullen
+
+===Chinese===
+浆果越黑，
+汁水越甜……
+
+> 黑人民间谚语
+
+我的肤色将我裹住……
+
+> 康蒂·卡伦
+
 ## Part I / 第一部
 
 Emma Lou / 埃玛·卢
@@ -3940,29 +3966,3 @@ For the moment Emma Lou did not know what to do. Her first impulse was to strike
 四个小子这会儿已拉开门，趔趄着涌进过道。博比战战兢兢地往旁边挪，阿尔瓦朝埃玛·卢狞笑着咆哮：“看不惯——”
 
 这会儿埃玛·卢不知所措。头一个冲动是扇他一记耳光，可她忍住了：在这具如今令她作呕的畜生底下，她看见了当初把她吸过去的那张阿尔瓦的脸，那个她始终爱着的阿尔瓦。她突然对他涌起莫大的怜悯，好容易才按住那阵不合时宜的冲动，没把他搂进怀里。眼泪涌上眼眶；有一瞬，她那些好不容易想通的道理，眼看要全盘作废。随即她又看见了阿尔瓦——不是从前那个，而是眼前这个：一个醉醺醺、淌着口水的浪荡子，死死箍着窘迫的博比不放。她心里有什么东西断了。眼里的泪退了下去，五官绷紧，她觉得自己从里面硬了起来。然后，一句话也没有，她毅然转过身，走进壁龛间，从衣橱的架子上取下手提箱，就着阿尔瓦痛骂博比要走的那一串渎神的话权当伴奏，收拾完她的衣裳；小阿尔瓦的啼哭震得她耳朵发聋、搅得隔壁的人翻来覆去不安生，她也没有停手。
-
-===Original===
-To Ma Jack
-
-===Chinese===
-献给杰克妈妈（Ma Jack）
-
-===Original===
-The blacker the berry
-The sweeter the juice …
-
-> Negro folk saying
-
-My color shrouds me in. …
-
-> Countee Cullen
-
-===Chinese===
-浆果越黑，
-汁水越甜……
-
-> 黑人民间谚语
-
-我的肤色将我裹住……
-
-> 康蒂·卡伦

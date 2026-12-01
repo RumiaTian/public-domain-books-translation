@@ -658,264 +658,6 @@ Hannah smiled with pleasant maliciousness and said nothing, but she gave the imp
 
 “哦，去你的吧，”莉拉好性儿地说，轻轻把她送到门口。倘若欧内斯特回家进门撞见她还在屋里，天知道他会闹出什么慷慨的糊涂事来。
 
-## IX / 第九章
-
-===Original===
-
-It was a long time since Hannah had lived with a family. After an exhausting experience in which she had battled with half-a-dozen riotous children, an ailing mother and a father who tried to be confidential about the trials and disappointments of marriage, she had taken a post with an old lady in the hope of comparative leisure and, like an actress who makes a success in a particular kind of part and finds it difficult to get another, she had seemed doomed to old, invalid and lonely ladies for the rest of her life. She had naturally been suspected of inability to deal with the young after an existence of picking up dropped stitches, fetching clean pocket handkerchiefs and reading aloud, though Hannah could have been eloquent about the wearing nature of such work. Often, she had looked at a charwoman with envy, desiring healthy labour with brush and bucket, and for her folly in not hiring a bedroom and letting herself out by the day, she blamed what must have been an odd lingering desire for the gentility she affected to despise. She would have made an admirable charwoman: that vulgar strain in her which Lilla justly deplored, so unsuitable in a companion or a housekeeper, would have been a positive recommendation in a charwoman, and she pictured herself, going from house to house, energetic, good-humoured, free of speech, the perfect charwoman of fiction, with a home which was all her own and none of these tangled personalities to deal with. Well, she would tell herself with a sniff, she might come to it yet, but women in that walk of life were not liable to be made the heirs of rich old gentlemen, and towards that pleasant prospect Hannah still pretended to be gazing. She had seen no one in the chapel who answered to the description, and though she had waved a duster out of every window, she had not met No. 16’s roguish leer. A sparkling October had given place to a damp November and the weather, she supposed, was bad for parrots and for gardening. She sometimes saw No. 16 trundling towards the back gate, she heard him calling in the cats at night, but she had no time to plan encounters, for she worked as hard as any charwoman and had to adapt herself to new and difficult conditions.
-
-In her other situations where there was a man of the house, he had left it at a reasonable hour in the morning and could be trusted not to reappear until the evening: there was no such regularity in the movements of Mr. Corder. The absence or presence of his hat and coat was the only surety that he was out or in, and it became a habit with Hannah to glance at the pegs as she went through the hall and to feel her spirits rising or falling with what she saw there, another unwilling confession that his personality was not negligible. Hannah’s somewhat toneless singing, which contrasted so strangely with the quality of her speaking voice, was generally silenced when he was in the house; he damped down the tempers of his daughters and Hannah wondered if he knew they had them; he stifled conversation, for he was ready with information on all subjects, and opinions which differed from his own either amused or angered him, yet hardly a day passed without a caller, someone needing help or advice, an ardent chapel worker with some difficulty to be solved, a deacon on a mission of importance, and the voice which came from the study was not always Robert Corder’s, and though he might lead the laughter, there was response to it, and people went away looking happier than they had come. Nevertheless, Hannah would make a grimace at the study door as she passed. She was sure Mrs. Corder, from her place on the great man’s desk, was listening gravely to what he said and making her acute, silent comments, balancing the counsels he gave against what she knew of him and yet, more tolerant than Hannah, refusing to judge him harshly.
-
-She had made of Mrs. Corder a person like herself, with more wisdom, more kindness and more patience, qualities she must have needed in excess, Hannah thought grimly, for she who prided herself on her willingness to accept the good and bad in men and women as easily as she accepted their physical and mental parts, was deliberately antagonistic to Robert Corder. The swing of his coat tails vexed her as probably the swing of her skirts vexed him; she would not believe in the boasted broad-mindedness of a man who sneered at opposing views or waved them aside, and whose small, tight mouth she could discern under the moustache which masked it. Like most childless women, she exaggerated the joys and privileges of possessing offspring and Robert Corder seemed unaware of them. He was not an unkind father; he was amiable enough and ready to expand under the affection he had made it impossible for them to show him, but he seemed to Hannah to treat his daughters as an audience for his sentiments and the record of his doings and to forget that these girls had characters, unless they happened to annoy him. While Hannah chafed under his bland assumptions, she enjoyed watching for corroborative evidence of the estimate she had made of him and he rarely disappointed her, for, when things went well with him, he had to talk, and it was then that Wilfrid’s eyes sought hers and with the tiniest droop of an eyelid, lift of an eyebrow or face of unnatural solemnity, sent his message to her across the table.
-
-===Chinese===
-
-汉娜（Hannah）已经很久没跟一家人同住了。先前有过一段耗人心力的经历：她要对付五六个闹翻天的孩子、一位缠绵病榻的母亲，还有一位总想拉她推心置腹、倾诉婚姻之烦恼与幻灭的父亲；那之后她谋了个伺候老太太的差事，指望图个比较的清闲，谁知就像女演员把某一路角色演出了名，别的角色便再难到手，她的后半生似乎注定要交付给老太太、病太太、孤太太们了。自然而然，人家便疑心她带不了年轻人——毕竟她这些年的生涯，无非捡拾脱针的线脚、递送干净手帕、朗声念书，虽然这类活计多么磨人，汉娜满可以讲得头头是道。她常常眼羡打杂女工，巴望拎着水桶、拿把刷子干点爽利的力气活；至于自己不曾租下一间卧室、按日零雇出卖劳力，这份傻气，她归咎于心里必定还残着一种古怪的、断不了念头的体面欲——那体面恰是她口头上摆出鄙夷样子的。她原可以成为一个出色的打杂女工：她身上那股粗俗气——莉拉（Lilla）曾公道地为之扼腕，说它在女伴或女管家身上实在要不得——搁到打杂女工身上，反倒成了一桩响当当的长处；她想象自己挨家挨户地走，精神抖擞、和和气气、嘴里没遮拦，正是小说里写的那种十全十美的打杂女工，有一个全然属于自己的家，再不必同这些乱麻似的性格周旋。唉，她鼻子里哼一声，对自己说，没准儿早晚有这一天；可干那一行的女人，不大容易当上阔绰老绅士的遗产继承人，而对那幅美妙的指望，汉娜至今还假装睁着眼睛凝望呢。礼拜堂里她没见过一个对得上那副写照的人；尽管她从每扇窗口都挥过掸子，却始终没遇上十六号（No. 16）那道促狭的斜睨。十月原是晴光泼辣，如今换作了潮乎乎的十一月；这天气，她寻思，对鹦鹉不利，对园艺也不利。她有时看见十六号慢腾腾地往后门挪，夜里听见他唤猫进屋，可她抽不出工夫筹划相遇的场面，因为她干得不比哪个打杂女工轻省，还得让自己去适应种种新的、棘手的环境。
-
-在她从前那些有男主人的差事里，男主人总在上午一个像样的钟点出门，天黑之前尽可以放心他不会露面；科德先生（Mr. Corder）的行踪却没有这份规律。他的帽子与外套在与不在，是他在家在外的唯一凭据；汉娜由此养成了习惯：穿过门厅时总要瞟一眼那排挂衣钩，心情随看见的东西起起落落——这又是一桩身不由己的招供：他这个人不容小觑。汉娜唱歌略微不着调，同她说话嗓音的质量反差得出奇；他在家时，歌声通常便止住了；他压得住两个女儿的火气，汉娜纳闷他是否知道她们有火气；他扼杀谈话，因为无论什么题目他都备好了现成的学问，与他相左的意见不是逗乐他便惹恼他；然而几乎没有一天没有客人上门：求帮助或讨主意的，热心礼拜堂事务、带着难处来求解的会众，负着要务而来的执事；书房里传出的声音并不总是罗伯特·科德（Robert Corder）一个人的，笑声纵然由他带头，却总有人应和，人们走时脸上的神色比来时亮堂。尽管如此，汉娜路过书房门口，总要朝那扇门做个鬼脸。她确信，科德太太（Mrs. Corder）在那位大人物的写字台上守着自己的位置，正一脸郑重地听他说话，做着犀利的无声点评，把他给出的忠告同她对他的了解放在天平上称量，却又比汉娜宽容，不肯把他往苛刻里断定。
-
-她把科德太太想成了一个同自己相像的人，只是更有智慧、更和善、更有耐心——汉娜冷冷地想道，这些品质她在世时想必得多备着几份才够用——因为她这个向来以胸襟自许、自认接纳男女身上的善恶就像接纳他们的皮肉与心智一样容易的人，偏偏存心同罗伯特·科德作对。他外套下摆的摆动惹她心烦，正如她裙裾的摆动多半也惹他心烦；一个讥诮相反意见、或挥手把它扫到一边的人，一个胡子底下藏着她分明看得出的一张绷紧的小嘴的人——这般人物吹嘘的胸襟开阔，她才不信呢。同大多数没有儿女的女人一样，她把生儿育女的欢乐与特权夸大了几分，而罗伯特·科德对自己拥有的这一切似乎浑然不觉。他并不是个狠心的父亲；他够和蔼了，本也乐意在儿女的亲爱里舒展开来——尽管正是他叫儿女没法向他表露亲爱——可在汉娜看来，他把两个女儿当作他一腔感怀的听众、他一桩桩事迹的记事本，忘掉了这两个姑娘各有各的性子，除非她们碰巧惹恼了他。汉娜一边在他那些不动声色的想当然底下暗暗气闷，一边又乐于留心搜罗佐证，印证自己对他下的判语，而他很少让她失望：他诸事顺遂时就憋不住要高谈阔论，每当那时，威尔弗里德（Wilfrid）的眼睛便会找她的眼睛，眼皮极轻地一垂、眉毛微微一挑，或是摆出一副不合常情的正经脸，隔着餐桌把他的口信递过去。
-
-===Original===
-
-Hannah took a penitential pleasure in controlling herself. If she asserted her personality before she had established herself firmly, even Lilla’s patronage would not save her. She had to persuade Robert Corder that she was useful before she let him suspect her of a mind quicker than his own, and she behaved discreetly, for she had her compact with Mrs. Corder to keep, she had her own powers to prove and, though she would have laughed at the idea, she had the zeal of a reformer under her thin crust of cynicism. She wanted to fatten Ruth and see an occasional look of happiness on her face, to ease Ethel’s restlessness and get some sort of beauty into the house. She could not change the ugly furniture﻿—and there Mrs. Corder had badly failed﻿—but friendliness and humour and gaiety cost no money; they were, in fact, in the penniless Hannah’s pocket, waiting for these difficult people to take them, and Hannah bided their time and her own.
-
-She found that Ethel’s labours at the Mission were not so arduous as the state of the house implied. She had bursts of feverish activity, she was constant in her attendance at the Girls’ Club and she sometimes helped her father with his correspondence, and then, for a whole day, it would seem she had nothing to do, and she would shadow Hannah about the house, as though she dreaded loneliness, watch her as she worked, without offering to help, and spend the evening turning the pages of a book, making fitful conversation, repairing, or making changes in her rather tawdry clothes. She had a misguided passion for colour and for ornaments, and the jingling of her beads was the constant accompaniment to her restless movements. Ruth, frowning over her lessons, would beg her to be quiet and one night she asked why the drawing-room fire should not be lit, so that Ethel and Miss Mole could sit there and leave her in peace.
-
-===Chinese===
-
-汉娜在克制自己当中得到一种忏悔式的快乐。要是脚跟还没站稳就伸张自己的个性，连莉拉的庇护也救不了她。她得先让罗伯特·科德相信她有用处，然后才容他疑心她的脑子比他的转得快；她行事谨慎，因为她有一份同科德太太订下的默契要守，有一身自己的本事要证明；而且——尽管这念头准会逗她发笑——她那层薄薄的愤世硬壳底下，还捂着一副改革家的热肠。她想喂胖露丝（Ruth），想在她脸上偶尔看见一点快活的神色；想抚平埃塞尔（Ethel）的躁郁，给这个家添上一点说得过去的美。丑家具她改不了——在那上头，科德太太是败得很惨的——可是友善、幽默与欢快不花一个钱；它们其实就揣在身无分文的汉娜的口袋里，等着这些难缠的人伸手来拿，汉娜便守候着，守它们的时机，也守她自己的时机。
-
-她发现，埃塞尔在布道会（the Mission）的劳作，并不像这所房子的乱糟糟所暗示的那么繁重。她有阵阵发热般忙乱的劲头，少女俱乐部（the Girls' Club）倒是风雨无阻回回必到，偶尔也帮父亲料理信件；然后，又会有一整天显得无事可做，她便像影子似的满屋子跟着汉娜转，仿佛害怕孤独，看她干活，又不肯搭把手；到了晚上，就翻翻书页，有一搭没一搭地搭几句，缝缝补补，或是在她那几件未免俗艳的衣裳上改来改去。她对颜色和饰物有一种走错了门的痴情，珠串的叮当声给她坐立不定的动作做着永不缺席的伴奏。露丝皱着眉头做功课，会求她安静些；一天晚上她问，为什么不能把客厅的炉火生起来，好让埃塞尔和莫尔小姐（Miss Mole）坐到那边去，还她一个清静。
-
-===Original===
-
-“We can’t afford a fire in every room in the house,” Ethel explained.
-
-“Doris has one to herself, Father has another, why should the rest of us have to share one? And anyhow, it’s Miss Mole who manages the money now, so you needn’t interfere!”
-
-Miss Mole said nothing. This remark was probably intended as a jeer at Ethel, but, at least, it recognised her own existence, and a small smile must have come on her lips, for Wilfrid, entering at that moment, gave a clap of his hands and cried, “I’ve been wondering who you were ever since the happy hour when I first saw you and I’ve found out at last! Good evening, Mona Lisa. And don’t pretend you don’t know it’s you I’m talking to!”
-
-Hannah looked up, then down. “It’s the long nose,” she said.
-
-===Chinese===
-
-“咱们家可养不起每间屋子都生火，”埃塞尔解释道。
-
-“多丽丝（Doris）一个人占一个，父亲又一个，凭什么剩下的人就得合用一个？再说，如今管账的是莫尔小姐，你犯不着插手！”
-
-莫尔小姐没有作声。这话八成是存心挖苦埃塞尔的，可它至少承认了她的存在，她唇边想必已经挂上了一丝笑影，因为威尔弗里德恰在此时走进来，一拍手嚷道：“打初次见您那个愉快的时辰起，我就一直在纳闷您是谁，如今到底让我猜着了！晚上好，蒙娜丽莎（Mona Lisa）。别装不知道我是在跟您说话！”
-
-汉娜抬起眼，又垂下去。“是这长鼻子，”她说。
-
-===Original===
-
-“Not a bit of it! It’s the secret smile. It’s all the wisdom of the world.”
-
-Ethel was at a loss and seemed distressed. Ruth glanced up curiously for an instant and then bowed her head over her books and shielded her face with her hands.
-
-“I can’t remember, for the moment,” Ethel said, “who Mona Lisa is.”
-
-“A plain woman,” Hannah said.
-
-“Then it’s very rude of Wilfrid,” there was relief in Ethel’s voice, “to say you’re like her.”
-
-===Chinese===
-
-“才不是呢！是那抹神秘的笑。那是把全世界的智慧都收在里面了。”
-
-埃塞尔摸不着头脑，一副难受的样子。露丝好奇地抬眼瞥了一瞬，随即把头埋回书本，用双手挡住自己的脸。
-
-“我一时想不起来，”埃塞尔说，“蒙娜丽莎是谁。”
-
-“一个相貌平常的女人，”汉娜说。
-
-“那威尔弗里德可太无礼了，”埃塞尔的声音里透出宽慰，“居然说你像她。”
-
-===Original===
-
-“On the contrary,” he said, “she may be plain, but she’s the most fascinating woman in the world.”
-
-“Oh!” said Ethel blankly, and, after a moment’s fidgeting, she went out of the room.
-
-Wilfrid nodded towards the door. “She’s gone to look her up in the dictionary!”
-
-“No, she hasn’t,” Ruth spoke drily. “She’s gone up to her room and she’ll be opening and shutting drawers and banging things about for hours and I shan’t be able to go to sleep.” Her voice rose painfully. “Why haven’t you more sense?” she cried. “If you want to say things like that, why can’t you say them when she isn’t here?”
-
-===Chinese===
-
-“恰恰相反，”他说，“她也许是相貌平常，可她是全世界最迷人的女人。”
-
-“哦！”埃塞尔怔怔地说，局促了一阵，便走出了房间。
-
-威尔弗里德朝门那边点点头。“她查字典去了！”
-
-“才不会呢，”露丝冷冷地说。“她是上楼回自己屋去了；往后几个钟头，她会开开关关抽屉、乒乒乓乓摔打东西，我就别想睡着了。”她的声音痛苦地扬了起来。“你怎么没点分寸？”她嚷道。“想说这种话，为什么不能挑她不在的时候说？”
-
-===Original===
-
-For the first time in weeks, Hannah forgot to be on her guard. A feeling of great mental weariness, of physical sickness, overcame her. The work slipped from her hands and she leaned back in her chair, shutting her eyes for a minute. It seemed to her horrible that Ruth should have so clear an insight into Ethel’s nature, and such bitter experience of it, that Ethel’s nature should be what it was. At Ruth’s age, Hannah had just gone to school in Upper Radstowe, with an intimate, frank knowledge of sexual processes, acquired by living on a farm, and was discovering that matters which her father had not scrupled to discuss in her presence were the subjects of sly whisperings in the school. The shock she suffered was different from the one to which Lilla piously laid claim, for Lilla was disgusted by physical details and Hannah was disgusted that anyone should consider them unclean, and she had been spared Ruth’s irritating contact with a mind subject, no doubt unconsciously, to the dictates of the body.
-
-The crudity of this thought was distasteful to Miss Mole; the truth of it was worse. It was all very well to talk about civilization’s benefits to women and the preservation of their chastity, but what was happening to the minds of countless virgins who would never be anything else if they wished to be thought respectable? And while Ruth, like Ethel, was probably in ignorance of causes, she, too, was the unfortunate victim of effects.
-
-Hannah sighed, and raised her eyes to find Ruth looking at her with a startled interest, and to wonder, under that look, whether her policy of self-effacement was the right one.
-
-===Chinese===
-
-几个星期以来头一遭，汉娜忘了设防。一阵深深的脑筋疲惫、一阵肉体上的恶心袭来，把她压倒了。手里的活计滑落下去，她仰靠进椅背，闭了一小会儿眼睛。露丝对埃塞尔的天性竟有这般透彻的洞见、这般切肤的苦经验，而埃塞尔的天性竟是这样一副样子——在她看来，这一切可怕极了。露丝这个年纪的时候，汉娜刚到上拉德斯托（Upper Radstowe）去上学，带着农场生活教给她的、对两性之事的实情亲密而坦率的了解，正发现父亲当着她的面从不忌讳谈论的种种事情，到了学校里竟成了鬼鬼祟祟的耳语题目。她当年受的那场震动，同莉拉一本正经自陈受过的那一场并不相同：莉拉厌恶的是肉体的细枝末节，汉娜厌恶的却是竟有人把肉体的细枝末节看作秽物；至于露丝那份叫人恼火的煎熬——同一颗无疑并非有意、却听凭肉体支配的心灵朝夕相触——她总算幸免了。
-
-这念头太粗鄙，莫尔小姐自己都嫌恶；可它的真确更糟。侈谈文明施与女人的种种益处、谈它如何保全她们的贞洁，自然动听；可无数处女——她们若想落个正经女人的名声，便永远只能是处女——的心智正在经受什么？露丝同埃塞尔一样，对“因”恐怕一无所知，却也是“果”的不幸牺牲品。
-
-汉娜叹了口气，抬起眼睛，正撞见露丝带着一种受了惊动的好奇望着她；在这道目光底下，她不由得犯疑：自己这套敛迹藏锋的方针究竟对不对。
-
-===Original===
-
-There was a fire in the drawing-room the next evening and there was a feeling of holiday in the house. Robert Corder was speaking at some meeting outside Radstowe and would not be back that night, and Hannah prepared a supper of surprises, such as they could not often have, for he was a hearty eater and needed solid fare. The family had the grace to recognise her efforts: Ethel pathetically did her best to pretend she had no grudge against Wilfrid or Miss Mole, Ruth openly enjoyed the food, Wilfrid forebore to flatter or to tease, and Hannah told herself that this was a very good imitation of a temporarily happy family.
-
-When the meal was over Ruth was left in the dining-room to do her work, as she had desired, in peace, but Hannah lingered to repair the fire and gather up the mending which was her nightly occupation.
-
-“Now you’ll be all right, won’t you?” she said cheerfully.
-
-Ruth’s small, worried, face became more strained. “I didn’t say I wanted to be alone,” she said, and Hannah realized that her apparent sullenness was embarrassment. “I only wanted to be quiet. You sit so still. You’re not like Ethel. And she’ll be happier, alone, in there with Wilfrid.”
-
-===Chinese===
-
-第二天晚上，客厅里生起了火，满屋子有过节的气象。罗伯特·科德在拉德斯托（Radstowe）城外的什么会上演讲，当夜不回来；汉娜备下一顿满是惊喜的夜宵——这种吃食他们平日难得有——因为他在家时胃口健旺，须得扎实的饭食。这一家人倒有几分良心，认了她的情：埃塞尔可怜巴巴地尽力装出对威尔弗里德和莫尔小姐毫无芥蒂的样子；露丝明明白白吃得欢畅；威尔弗里德忍住了性子，既不奉承，也不打趣；汉娜对自己说，这是一个暂时幸福的家庭的一幅绝佳摹本。
-
-饭吃完，露丝如愿留在饭厅里，清清静静地做功课；汉娜却磨蹭着不走，拨拢炉火，收拾起每晚必做的针线。
-
-“这下你自己没问题了吧，啊？”她兴致勃勃地说。
-
-露丝那张小小的、发愁的脸绷得更紧了。“我没说要一个人待着，”她说，汉娜这才明白，她那副闷闷不乐的样子其实是难为情。“我只想清静。你坐得那么安稳，你又不像埃塞尔。再说她跟威尔弗里德单独在那边，还会快活些。”
-
-===Original===
-
-“And I’d rather stay here,” said Hannah, and neither of them spoke again until Ruth pushed her books aside and said she was going to bed.
-
-“Good night,” Hannah said, with a cool nod and smile.
-
-Ruth stooped to the fire and warmed her hands and then, with a little catch of her breath, she went away.
-
-“I shall get her yet!” Hannah said to herself.
-
-===Chinese===
-
-“我倒是更乐意待在这儿，”汉娜说。此后两人都没再开口，直到露丝把书推到一边，说她要睡觉去了。
-
-“晚安，”汉娜说，淡淡地点头一笑。
-
-露丝俯身向火，烘了烘手，随后轻轻倒抽了一口气，走了。
-
-“我迟早要收服她的！”汉娜对自己说。
-
-===Original===
-
-At some time during that night, she woke with a start. She had been dreaming a variation of a dream she often had. The scene was always the same. Somewhere in the neighbourhood of her cottage, in one of the low-ceilinged rooms or in the orchard, she was supremely happy, bewildered, or in great distress, and tonight trouble had been predominant. She thought the pain of it must have waked her, or her own cry, but as she lay, trying to compose herself, she heard a sound outside her door and the turning of the handle.
-
-“Who is it?” she said and, under the influence of her dream, her voice was not quite steady.
-
-“It’s only me, Miss Mole. I thought I heard funny noises.”
-
-Hannah fumbled for the matches and lit the candle by her bed. Ruth stood in the doorway, clad only in her nightgown, with her feet bare, and in the uncertain light she looked like a little wraith with frightened eyes.
-
-Hannah swung herself out of bed. “Get in, quick!” she cried. She threw the bedclothes over Ruth and put on her own dressing-gown. “What is it?” she asked briskly. “Burglars?”
-
-===Chinese===
-
-那夜的某个时辰，她猛地惊醒。她刚做了一个梦，是常做的那个梦的又一种变体。场景永远不变：在她那间村舍左近，或在某间顶棚低矮的屋子里，或者在果园里，她时而幸福到了极点，时而惶惑无措，时而深陷苦楚；今夜占上风的是苦恼。她想，一定是那份痛把她惊醒的，要么是她自己喊出了声；她躺着，想让自己定下神来，却听见门外有响动，还有拧门把的声音。
-
-“是谁？”她说；梦的余威底下，她的声音不太稳。
-
-“是我，莫尔小姐。我好像听见了怪声。”
-
-汉娜摸到火柴，点亮了床头的蜡烛。露丝站在门口，只穿着睡袍，光着两只脚；烛光摇曳不定，她看上去就像一个小幽灵，眼睛里满是惊惶。
-
-汉娜一骨碌翻身下床。“快进来！”她叫道。她把被子甩过去盖住露丝，披上自己的晨衣。“怎么了？”她利利索索地问。“有贼？”
-
-===Original===
-
-“I don’t know.” Ruth’s teeth were chattering. “I’d been dreaming.”
-
-“Ah﻿—so had I,” Hannah said.
-
-“I’d been dreaming﻿—and I expect I’m being silly, but I wish I needn’t sleep in that dressing-room. It’s bad enough when Father’s there, but tonight his room was so empty or so﻿—or so full. And I couldn’t find the matches to light the gas, and I thought I heard someone moving, so I ran up here. I’m sorry, Miss Mole.”
-
-“Don’t mention it!” Hannah said, making a funny face and sitting on the bed. “If it’s burglars, I propose to stay here. No good interfering with them. Might cause bad feeling. We’ll give them a few minutes to help themselves, and when I think they’ve gone I’ll go and look for them.”
-
-Ruth laughed, and it was the first time Hannah had heard her do it naturally. “I don’t suppose it was burglars at all. They wouldn’t come to a house like this, would they? But I don’t want to go back to that room, Miss Mole.”
-
-===Chinese===
-
-“不知道。”露丝的牙齿咯咯打战。“我刚才在做梦。”
-
-“啊——我也是，”汉娜说。
-
-“我在做梦——我知道我这准是犯傻，可我真巴不得用不着睡那间更衣室。父亲在家的时候已经够呛了，可今晚他那屋子那么空，要么那么——要么那么满。火柴也找不着，煤气灯点不上，我好像听见有人在走动，就跑到这儿来了。对不起，莫尔小姐。”
-
-“提这个干吗！”汉娜说着做了个滑稽的鬼脸，在床沿坐下。“要真是贼，我打算就待在这儿。犯不上跟贼捣乱，要伤和气的。咱们给他们几分钟自便，等我想着他们走净了，再去寻他们。”
-
-露丝笑了，汉娜头一回听见她笑得这样自然。“我想多半压根儿不是贼。贼也不会上这样一户人家来，对吧？可我不想回那间屋去，莫尔小姐。”
-
-===Original===
-
-“You shan’t. I’ll go. We don’t mind each other’s sheets, do we? And you’ll feel happy up here, won’t you, with my little ship on the mantelpiece, and you’ll go to sleep?”
-
-Ruth nodded. “Where did you get your little ship?”
-
-“Off the mantelpiece in my old home in the country. I’ll tell you about it some day.”
-
-“Whereabouts in the country?”
-
-===Chinese===
-
-“那就不回。我去。彼此的床单，谁也不会嫌弃谁的，对吧？你睡这儿会舒坦的，壁炉台上还有我那艘小船陪着，是不是？这就睡，啊？”
-
-露丝点点头。“你那艘小船是哪儿来的？”
-
-“从乡下老家的壁炉台上取下来的。哪天讲给你听。”
-
-“乡下什么地方？”
-
-===Original===
-
-“Over the hills﻿—but not very far away.” She was silent for a minute or two, looking down. “Well,” she said, “I should think they’ve gone by this time. Good night. Promise you’ll go to sleep.”
-
-“Won’t you be frightened yourself?”
-
-“Not a bit. I met a burglar once and liked him. I’ll tell you about that, too, in the daytime. I shall have to put out the candle, you know.”
-
-“I know. I don’t mind. Miss Mole﻿—” darkness made this confession easier﻿—“I don’t believe I really believed there were burglars at all.”
-
-“No. It was a bad dream. I was having one myself. I’m glad you woke me. I’ll buy some night-lights tomorrow. The matches are never where you want them.”
-
-“And they go out when you’re in a hurry. And Miss Mole﻿—” this was still more difficult﻿—“you won’t tell anybody, will you?”
-
-===Chinese===
-
-“翻过山冈就是——并没有多远。”她垂着眼，静了一两分钟。“好了，”她说，“我想这会儿他们也走净了。晚安。答应我，这就睡觉。”
-
-“你自己不怕吗？”
-
-“一点儿也不怕。我从前跟一个贼打过一回照面，还挺喜欢他。这件事也等白天讲给你听。你知道，蜡烛我可得吹了。”
-
-“我知道。我不在乎。莫尔小姐——”黑暗叫这句招认容易了些——“我压根儿就不信真有什么贼。”
-
-“可不是。是一场噩梦。我自己也正做着一个。你把我惊醒了，我倒高兴。明天我去买几盏小夜灯。火柴从来不肯待在你要找它们的地方。”
-
-“还有，人一着急它们偏偏就灭。还有，莫尔小姐——”这一句更加难以启齿——“你不会告诉任何人，对吧？”
-
-===Original===
-
-“But, of course I shall!” Hannah said with a mocking seriousness. “The first thing I shall do in the morning is to tell Doris, then your sister, then your cousin, and when your father comes home he shall hear all about it.”
-
-Ruth laughed again, a little ghostly sound, and Hannah, as she went down the dark stairs, said to herself triumphantly, “I’ve got her now!” but with her triumph a little dismay was mixed. She knew the hampering nature of possessions.
-
-===Chinese===
-
-“咦，我当然要讲喽！”汉娜一本正经地打趣道。“明儿一早，我头一件事就是告诉多丽丝，再告诉你姐姐，再告诉你表哥；等你父亲回来，还要一五一十讲给他听呢。”
-
-露丝又笑了，幽幽的一点声息。汉娜摸黑下楼时，得意地对自己说：“这下我可把她抓住了！”只是得意之中还掺着一丝惶惑。她深知拥有之物是何等缠累人的东西。
-
 ## V / 第五章
 
 ===Original===
@@ -1627,6 +1369,264 @@ Why did she take this trouble? she sometimes asked herself. Was it for the sake 
 这对汉娜是极大的鼓舞。这桩差事，本唯有把它看作一场游戏才做得好，而在这场游戏里，她至今得分的，唯有威尔弗里德的赏识与伙食的改善两项；这一想，担子便轻了。等她把这些不谐之音调成和声，等她说服露丝相信一个闯入者也可以是朋友，她还会再得分；只是她不得不带着一种与她天性相违的谨慎去打这场游戏，否则就得输。
 
 她何苦费这份心思？她有时这样问自己。是为了游戏本身的乐趣，还是因为她迟迟才醒悟：无论如何，她的前程总得有个着落；青春已落在身后，她再也经不起几场失败了？她答不上自己提出的问题；只是日复一日，每当掸去科德太太相片上的灰尘，她总爱遐想：在这个女人与她之间，存在着某种默契的契约，而人家是信得过她、知道她不会毁弃它的。
+
+## IX / 第九章
+
+===Original===
+
+It was a long time since Hannah had lived with a family. After an exhausting experience in which she had battled with half-a-dozen riotous children, an ailing mother and a father who tried to be confidential about the trials and disappointments of marriage, she had taken a post with an old lady in the hope of comparative leisure and, like an actress who makes a success in a particular kind of part and finds it difficult to get another, she had seemed doomed to old, invalid and lonely ladies for the rest of her life. She had naturally been suspected of inability to deal with the young after an existence of picking up dropped stitches, fetching clean pocket handkerchiefs and reading aloud, though Hannah could have been eloquent about the wearing nature of such work. Often, she had looked at a charwoman with envy, desiring healthy labour with brush and bucket, and for her folly in not hiring a bedroom and letting herself out by the day, she blamed what must have been an odd lingering desire for the gentility she affected to despise. She would have made an admirable charwoman: that vulgar strain in her which Lilla justly deplored, so unsuitable in a companion or a housekeeper, would have been a positive recommendation in a charwoman, and she pictured herself, going from house to house, energetic, good-humoured, free of speech, the perfect charwoman of fiction, with a home which was all her own and none of these tangled personalities to deal with. Well, she would tell herself with a sniff, she might come to it yet, but women in that walk of life were not liable to be made the heirs of rich old gentlemen, and towards that pleasant prospect Hannah still pretended to be gazing. She had seen no one in the chapel who answered to the description, and though she had waved a duster out of every window, she had not met No. 16’s roguish leer. A sparkling October had given place to a damp November and the weather, she supposed, was bad for parrots and for gardening. She sometimes saw No. 16 trundling towards the back gate, she heard him calling in the cats at night, but she had no time to plan encounters, for she worked as hard as any charwoman and had to adapt herself to new and difficult conditions.
+
+In her other situations where there was a man of the house, he had left it at a reasonable hour in the morning and could be trusted not to reappear until the evening: there was no such regularity in the movements of Mr. Corder. The absence or presence of his hat and coat was the only surety that he was out or in, and it became a habit with Hannah to glance at the pegs as she went through the hall and to feel her spirits rising or falling with what she saw there, another unwilling confession that his personality was not negligible. Hannah’s somewhat toneless singing, which contrasted so strangely with the quality of her speaking voice, was generally silenced when he was in the house; he damped down the tempers of his daughters and Hannah wondered if he knew they had them; he stifled conversation, for he was ready with information on all subjects, and opinions which differed from his own either amused or angered him, yet hardly a day passed without a caller, someone needing help or advice, an ardent chapel worker with some difficulty to be solved, a deacon on a mission of importance, and the voice which came from the study was not always Robert Corder’s, and though he might lead the laughter, there was response to it, and people went away looking happier than they had come. Nevertheless, Hannah would make a grimace at the study door as she passed. She was sure Mrs. Corder, from her place on the great man’s desk, was listening gravely to what he said and making her acute, silent comments, balancing the counsels he gave against what she knew of him and yet, more tolerant than Hannah, refusing to judge him harshly.
+
+She had made of Mrs. Corder a person like herself, with more wisdom, more kindness and more patience, qualities she must have needed in excess, Hannah thought grimly, for she who prided herself on her willingness to accept the good and bad in men and women as easily as she accepted their physical and mental parts, was deliberately antagonistic to Robert Corder. The swing of his coat tails vexed her as probably the swing of her skirts vexed him; she would not believe in the boasted broad-mindedness of a man who sneered at opposing views or waved them aside, and whose small, tight mouth she could discern under the moustache which masked it. Like most childless women, she exaggerated the joys and privileges of possessing offspring and Robert Corder seemed unaware of them. He was not an unkind father; he was amiable enough and ready to expand under the affection he had made it impossible for them to show him, but he seemed to Hannah to treat his daughters as an audience for his sentiments and the record of his doings and to forget that these girls had characters, unless they happened to annoy him. While Hannah chafed under his bland assumptions, she enjoyed watching for corroborative evidence of the estimate she had made of him and he rarely disappointed her, for, when things went well with him, he had to talk, and it was then that Wilfrid’s eyes sought hers and with the tiniest droop of an eyelid, lift of an eyebrow or face of unnatural solemnity, sent his message to her across the table.
+
+===Chinese===
+
+汉娜（Hannah）已经很久没跟一家人同住了。先前有过一段耗人心力的经历：她要对付五六个闹翻天的孩子、一位缠绵病榻的母亲，还有一位总想拉她推心置腹、倾诉婚姻之烦恼与幻灭的父亲；那之后她谋了个伺候老太太的差事，指望图个比较的清闲，谁知就像女演员把某一路角色演出了名，别的角色便再难到手，她的后半生似乎注定要交付给老太太、病太太、孤太太们了。自然而然，人家便疑心她带不了年轻人——毕竟她这些年的生涯，无非捡拾脱针的线脚、递送干净手帕、朗声念书，虽然这类活计多么磨人，汉娜满可以讲得头头是道。她常常眼羡打杂女工，巴望拎着水桶、拿把刷子干点爽利的力气活；至于自己不曾租下一间卧室、按日零雇出卖劳力，这份傻气，她归咎于心里必定还残着一种古怪的、断不了念头的体面欲——那体面恰是她口头上摆出鄙夷样子的。她原可以成为一个出色的打杂女工：她身上那股粗俗气——莉拉（Lilla）曾公道地为之扼腕，说它在女伴或女管家身上实在要不得——搁到打杂女工身上，反倒成了一桩响当当的长处；她想象自己挨家挨户地走，精神抖擞、和和气气、嘴里没遮拦，正是小说里写的那种十全十美的打杂女工，有一个全然属于自己的家，再不必同这些乱麻似的性格周旋。唉，她鼻子里哼一声，对自己说，没准儿早晚有这一天；可干那一行的女人，不大容易当上阔绰老绅士的遗产继承人，而对那幅美妙的指望，汉娜至今还假装睁着眼睛凝望呢。礼拜堂里她没见过一个对得上那副写照的人；尽管她从每扇窗口都挥过掸子，却始终没遇上十六号（No. 16）那道促狭的斜睨。十月原是晴光泼辣，如今换作了潮乎乎的十一月；这天气，她寻思，对鹦鹉不利，对园艺也不利。她有时看见十六号慢腾腾地往后门挪，夜里听见他唤猫进屋，可她抽不出工夫筹划相遇的场面，因为她干得不比哪个打杂女工轻省，还得让自己去适应种种新的、棘手的环境。
+
+在她从前那些有男主人的差事里，男主人总在上午一个像样的钟点出门，天黑之前尽可以放心他不会露面；科德先生（Mr. Corder）的行踪却没有这份规律。他的帽子与外套在与不在，是他在家在外的唯一凭据；汉娜由此养成了习惯：穿过门厅时总要瞟一眼那排挂衣钩，心情随看见的东西起起落落——这又是一桩身不由己的招供：他这个人不容小觑。汉娜唱歌略微不着调，同她说话嗓音的质量反差得出奇；他在家时，歌声通常便止住了；他压得住两个女儿的火气，汉娜纳闷他是否知道她们有火气；他扼杀谈话，因为无论什么题目他都备好了现成的学问，与他相左的意见不是逗乐他便惹恼他；然而几乎没有一天没有客人上门：求帮助或讨主意的，热心礼拜堂事务、带着难处来求解的会众，负着要务而来的执事；书房里传出的声音并不总是罗伯特·科德（Robert Corder）一个人的，笑声纵然由他带头，却总有人应和，人们走时脸上的神色比来时亮堂。尽管如此，汉娜路过书房门口，总要朝那扇门做个鬼脸。她确信，科德太太（Mrs. Corder）在那位大人物的写字台上守着自己的位置，正一脸郑重地听他说话，做着犀利的无声点评，把他给出的忠告同她对他的了解放在天平上称量，却又比汉娜宽容，不肯把他往苛刻里断定。
+
+她把科德太太想成了一个同自己相像的人，只是更有智慧、更和善、更有耐心——汉娜冷冷地想道，这些品质她在世时想必得多备着几份才够用——因为她这个向来以胸襟自许、自认接纳男女身上的善恶就像接纳他们的皮肉与心智一样容易的人，偏偏存心同罗伯特·科德作对。他外套下摆的摆动惹她心烦，正如她裙裾的摆动多半也惹他心烦；一个讥诮相反意见、或挥手把它扫到一边的人，一个胡子底下藏着她分明看得出的一张绷紧的小嘴的人——这般人物吹嘘的胸襟开阔，她才不信呢。同大多数没有儿女的女人一样，她把生儿育女的欢乐与特权夸大了几分，而罗伯特·科德对自己拥有的这一切似乎浑然不觉。他并不是个狠心的父亲；他够和蔼了，本也乐意在儿女的亲爱里舒展开来——尽管正是他叫儿女没法向他表露亲爱——可在汉娜看来，他把两个女儿当作他一腔感怀的听众、他一桩桩事迹的记事本，忘掉了这两个姑娘各有各的性子，除非她们碰巧惹恼了他。汉娜一边在他那些不动声色的想当然底下暗暗气闷，一边又乐于留心搜罗佐证，印证自己对他下的判语，而他很少让她失望：他诸事顺遂时就憋不住要高谈阔论，每当那时，威尔弗里德（Wilfrid）的眼睛便会找她的眼睛，眼皮极轻地一垂、眉毛微微一挑，或是摆出一副不合常情的正经脸，隔着餐桌把他的口信递过去。
+
+===Original===
+
+Hannah took a penitential pleasure in controlling herself. If she asserted her personality before she had established herself firmly, even Lilla’s patronage would not save her. She had to persuade Robert Corder that she was useful before she let him suspect her of a mind quicker than his own, and she behaved discreetly, for she had her compact with Mrs. Corder to keep, she had her own powers to prove and, though she would have laughed at the idea, she had the zeal of a reformer under her thin crust of cynicism. She wanted to fatten Ruth and see an occasional look of happiness on her face, to ease Ethel’s restlessness and get some sort of beauty into the house. She could not change the ugly furniture﻿—and there Mrs. Corder had badly failed﻿—but friendliness and humour and gaiety cost no money; they were, in fact, in the penniless Hannah’s pocket, waiting for these difficult people to take them, and Hannah bided their time and her own.
+
+She found that Ethel’s labours at the Mission were not so arduous as the state of the house implied. She had bursts of feverish activity, she was constant in her attendance at the Girls’ Club and she sometimes helped her father with his correspondence, and then, for a whole day, it would seem she had nothing to do, and she would shadow Hannah about the house, as though she dreaded loneliness, watch her as she worked, without offering to help, and spend the evening turning the pages of a book, making fitful conversation, repairing, or making changes in her rather tawdry clothes. She had a misguided passion for colour and for ornaments, and the jingling of her beads was the constant accompaniment to her restless movements. Ruth, frowning over her lessons, would beg her to be quiet and one night she asked why the drawing-room fire should not be lit, so that Ethel and Miss Mole could sit there and leave her in peace.
+
+===Chinese===
+
+汉娜在克制自己当中得到一种忏悔式的快乐。要是脚跟还没站稳就伸张自己的个性，连莉拉的庇护也救不了她。她得先让罗伯特·科德相信她有用处，然后才容他疑心她的脑子比他的转得快；她行事谨慎，因为她有一份同科德太太订下的默契要守，有一身自己的本事要证明；而且——尽管这念头准会逗她发笑——她那层薄薄的愤世硬壳底下，还捂着一副改革家的热肠。她想喂胖露丝（Ruth），想在她脸上偶尔看见一点快活的神色；想抚平埃塞尔（Ethel）的躁郁，给这个家添上一点说得过去的美。丑家具她改不了——在那上头，科德太太是败得很惨的——可是友善、幽默与欢快不花一个钱；它们其实就揣在身无分文的汉娜的口袋里，等着这些难缠的人伸手来拿，汉娜便守候着，守它们的时机，也守她自己的时机。
+
+她发现，埃塞尔在布道会（the Mission）的劳作，并不像这所房子的乱糟糟所暗示的那么繁重。她有阵阵发热般忙乱的劲头，少女俱乐部（the Girls' Club）倒是风雨无阻回回必到，偶尔也帮父亲料理信件；然后，又会有一整天显得无事可做，她便像影子似的满屋子跟着汉娜转，仿佛害怕孤独，看她干活，又不肯搭把手；到了晚上，就翻翻书页，有一搭没一搭地搭几句，缝缝补补，或是在她那几件未免俗艳的衣裳上改来改去。她对颜色和饰物有一种走错了门的痴情，珠串的叮当声给她坐立不定的动作做着永不缺席的伴奏。露丝皱着眉头做功课，会求她安静些；一天晚上她问，为什么不能把客厅的炉火生起来，好让埃塞尔和莫尔小姐（Miss Mole）坐到那边去，还她一个清静。
+
+===Original===
+
+“We can’t afford a fire in every room in the house,” Ethel explained.
+
+“Doris has one to herself, Father has another, why should the rest of us have to share one? And anyhow, it’s Miss Mole who manages the money now, so you needn’t interfere!”
+
+Miss Mole said nothing. This remark was probably intended as a jeer at Ethel, but, at least, it recognised her own existence, and a small smile must have come on her lips, for Wilfrid, entering at that moment, gave a clap of his hands and cried, “I’ve been wondering who you were ever since the happy hour when I first saw you and I’ve found out at last! Good evening, Mona Lisa. And don’t pretend you don’t know it’s you I’m talking to!”
+
+Hannah looked up, then down. “It’s the long nose,” she said.
+
+===Chinese===
+
+“咱们家可养不起每间屋子都生火，”埃塞尔解释道。
+
+“多丽丝（Doris）一个人占一个，父亲又一个，凭什么剩下的人就得合用一个？再说，如今管账的是莫尔小姐，你犯不着插手！”
+
+莫尔小姐没有作声。这话八成是存心挖苦埃塞尔的，可它至少承认了她的存在，她唇边想必已经挂上了一丝笑影，因为威尔弗里德恰在此时走进来，一拍手嚷道：“打初次见您那个愉快的时辰起，我就一直在纳闷您是谁，如今到底让我猜着了！晚上好，蒙娜丽莎（Mona Lisa）。别装不知道我是在跟您说话！”
+
+汉娜抬起眼，又垂下去。“是这长鼻子，”她说。
+
+===Original===
+
+“Not a bit of it! It’s the secret smile. It’s all the wisdom of the world.”
+
+Ethel was at a loss and seemed distressed. Ruth glanced up curiously for an instant and then bowed her head over her books and shielded her face with her hands.
+
+“I can’t remember, for the moment,” Ethel said, “who Mona Lisa is.”
+
+“A plain woman,” Hannah said.
+
+“Then it’s very rude of Wilfrid,” there was relief in Ethel’s voice, “to say you’re like her.”
+
+===Chinese===
+
+“才不是呢！是那抹神秘的笑。那是把全世界的智慧都收在里面了。”
+
+埃塞尔摸不着头脑，一副难受的样子。露丝好奇地抬眼瞥了一瞬，随即把头埋回书本，用双手挡住自己的脸。
+
+“我一时想不起来，”埃塞尔说，“蒙娜丽莎是谁。”
+
+“一个相貌平常的女人，”汉娜说。
+
+“那威尔弗里德可太无礼了，”埃塞尔的声音里透出宽慰，“居然说你像她。”
+
+===Original===
+
+“On the contrary,” he said, “she may be plain, but she’s the most fascinating woman in the world.”
+
+“Oh!” said Ethel blankly, and, after a moment’s fidgeting, she went out of the room.
+
+Wilfrid nodded towards the door. “She’s gone to look her up in the dictionary!”
+
+“No, she hasn’t,” Ruth spoke drily. “She’s gone up to her room and she’ll be opening and shutting drawers and banging things about for hours and I shan’t be able to go to sleep.” Her voice rose painfully. “Why haven’t you more sense?” she cried. “If you want to say things like that, why can’t you say them when she isn’t here?”
+
+===Chinese===
+
+“恰恰相反，”他说，“她也许是相貌平常，可她是全世界最迷人的女人。”
+
+“哦！”埃塞尔怔怔地说，局促了一阵，便走出了房间。
+
+威尔弗里德朝门那边点点头。“她查字典去了！”
+
+“才不会呢，”露丝冷冷地说。“她是上楼回自己屋去了；往后几个钟头，她会开开关关抽屉、乒乒乓乓摔打东西，我就别想睡着了。”她的声音痛苦地扬了起来。“你怎么没点分寸？”她嚷道。“想说这种话，为什么不能挑她不在的时候说？”
+
+===Original===
+
+For the first time in weeks, Hannah forgot to be on her guard. A feeling of great mental weariness, of physical sickness, overcame her. The work slipped from her hands and she leaned back in her chair, shutting her eyes for a minute. It seemed to her horrible that Ruth should have so clear an insight into Ethel’s nature, and such bitter experience of it, that Ethel’s nature should be what it was. At Ruth’s age, Hannah had just gone to school in Upper Radstowe, with an intimate, frank knowledge of sexual processes, acquired by living on a farm, and was discovering that matters which her father had not scrupled to discuss in her presence were the subjects of sly whisperings in the school. The shock she suffered was different from the one to which Lilla piously laid claim, for Lilla was disgusted by physical details and Hannah was disgusted that anyone should consider them unclean, and she had been spared Ruth’s irritating contact with a mind subject, no doubt unconsciously, to the dictates of the body.
+
+The crudity of this thought was distasteful to Miss Mole; the truth of it was worse. It was all very well to talk about civilization’s benefits to women and the preservation of their chastity, but what was happening to the minds of countless virgins who would never be anything else if they wished to be thought respectable? And while Ruth, like Ethel, was probably in ignorance of causes, she, too, was the unfortunate victim of effects.
+
+Hannah sighed, and raised her eyes to find Ruth looking at her with a startled interest, and to wonder, under that look, whether her policy of self-effacement was the right one.
+
+===Chinese===
+
+几个星期以来头一遭，汉娜忘了设防。一阵深深的脑筋疲惫、一阵肉体上的恶心袭来，把她压倒了。手里的活计滑落下去，她仰靠进椅背，闭了一小会儿眼睛。露丝对埃塞尔的天性竟有这般透彻的洞见、这般切肤的苦经验，而埃塞尔的天性竟是这样一副样子——在她看来，这一切可怕极了。露丝这个年纪的时候，汉娜刚到上拉德斯托（Upper Radstowe）去上学，带着农场生活教给她的、对两性之事的实情亲密而坦率的了解，正发现父亲当着她的面从不忌讳谈论的种种事情，到了学校里竟成了鬼鬼祟祟的耳语题目。她当年受的那场震动，同莉拉一本正经自陈受过的那一场并不相同：莉拉厌恶的是肉体的细枝末节，汉娜厌恶的却是竟有人把肉体的细枝末节看作秽物；至于露丝那份叫人恼火的煎熬——同一颗无疑并非有意、却听凭肉体支配的心灵朝夕相触——她总算幸免了。
+
+这念头太粗鄙，莫尔小姐自己都嫌恶；可它的真确更糟。侈谈文明施与女人的种种益处、谈它如何保全她们的贞洁，自然动听；可无数处女——她们若想落个正经女人的名声，便永远只能是处女——的心智正在经受什么？露丝同埃塞尔一样，对“因”恐怕一无所知，却也是“果”的不幸牺牲品。
+
+汉娜叹了口气，抬起眼睛，正撞见露丝带着一种受了惊动的好奇望着她；在这道目光底下，她不由得犯疑：自己这套敛迹藏锋的方针究竟对不对。
+
+===Original===
+
+There was a fire in the drawing-room the next evening and there was a feeling of holiday in the house. Robert Corder was speaking at some meeting outside Radstowe and would not be back that night, and Hannah prepared a supper of surprises, such as they could not often have, for he was a hearty eater and needed solid fare. The family had the grace to recognise her efforts: Ethel pathetically did her best to pretend she had no grudge against Wilfrid or Miss Mole, Ruth openly enjoyed the food, Wilfrid forebore to flatter or to tease, and Hannah told herself that this was a very good imitation of a temporarily happy family.
+
+When the meal was over Ruth was left in the dining-room to do her work, as she had desired, in peace, but Hannah lingered to repair the fire and gather up the mending which was her nightly occupation.
+
+“Now you’ll be all right, won’t you?” she said cheerfully.
+
+Ruth’s small, worried, face became more strained. “I didn’t say I wanted to be alone,” she said, and Hannah realized that her apparent sullenness was embarrassment. “I only wanted to be quiet. You sit so still. You’re not like Ethel. And she’ll be happier, alone, in there with Wilfrid.”
+
+===Chinese===
+
+第二天晚上，客厅里生起了火，满屋子有过节的气象。罗伯特·科德在拉德斯托（Radstowe）城外的什么会上演讲，当夜不回来；汉娜备下一顿满是惊喜的夜宵——这种吃食他们平日难得有——因为他在家时胃口健旺，须得扎实的饭食。这一家人倒有几分良心，认了她的情：埃塞尔可怜巴巴地尽力装出对威尔弗里德和莫尔小姐毫无芥蒂的样子；露丝明明白白吃得欢畅；威尔弗里德忍住了性子，既不奉承，也不打趣；汉娜对自己说，这是一个暂时幸福的家庭的一幅绝佳摹本。
+
+饭吃完，露丝如愿留在饭厅里，清清静静地做功课；汉娜却磨蹭着不走，拨拢炉火，收拾起每晚必做的针线。
+
+“这下你自己没问题了吧，啊？”她兴致勃勃地说。
+
+露丝那张小小的、发愁的脸绷得更紧了。“我没说要一个人待着，”她说，汉娜这才明白，她那副闷闷不乐的样子其实是难为情。“我只想清静。你坐得那么安稳，你又不像埃塞尔。再说她跟威尔弗里德单独在那边，还会快活些。”
+
+===Original===
+
+“And I’d rather stay here,” said Hannah, and neither of them spoke again until Ruth pushed her books aside and said she was going to bed.
+
+“Good night,” Hannah said, with a cool nod and smile.
+
+Ruth stooped to the fire and warmed her hands and then, with a little catch of her breath, she went away.
+
+“I shall get her yet!” Hannah said to herself.
+
+===Chinese===
+
+“我倒是更乐意待在这儿，”汉娜说。此后两人都没再开口，直到露丝把书推到一边，说她要睡觉去了。
+
+“晚安，”汉娜说，淡淡地点头一笑。
+
+露丝俯身向火，烘了烘手，随后轻轻倒抽了一口气，走了。
+
+“我迟早要收服她的！”汉娜对自己说。
+
+===Original===
+
+At some time during that night, she woke with a start. She had been dreaming a variation of a dream she often had. The scene was always the same. Somewhere in the neighbourhood of her cottage, in one of the low-ceilinged rooms or in the orchard, she was supremely happy, bewildered, or in great distress, and tonight trouble had been predominant. She thought the pain of it must have waked her, or her own cry, but as she lay, trying to compose herself, she heard a sound outside her door and the turning of the handle.
+
+“Who is it?” she said and, under the influence of her dream, her voice was not quite steady.
+
+“It’s only me, Miss Mole. I thought I heard funny noises.”
+
+Hannah fumbled for the matches and lit the candle by her bed. Ruth stood in the doorway, clad only in her nightgown, with her feet bare, and in the uncertain light she looked like a little wraith with frightened eyes.
+
+Hannah swung herself out of bed. “Get in, quick!” she cried. She threw the bedclothes over Ruth and put on her own dressing-gown. “What is it?” she asked briskly. “Burglars?”
+
+===Chinese===
+
+那夜的某个时辰，她猛地惊醒。她刚做了一个梦，是常做的那个梦的又一种变体。场景永远不变：在她那间村舍左近，或在某间顶棚低矮的屋子里，或者在果园里，她时而幸福到了极点，时而惶惑无措，时而深陷苦楚；今夜占上风的是苦恼。她想，一定是那份痛把她惊醒的，要么是她自己喊出了声；她躺着，想让自己定下神来，却听见门外有响动，还有拧门把的声音。
+
+“是谁？”她说；梦的余威底下，她的声音不太稳。
+
+“是我，莫尔小姐。我好像听见了怪声。”
+
+汉娜摸到火柴，点亮了床头的蜡烛。露丝站在门口，只穿着睡袍，光着两只脚；烛光摇曳不定，她看上去就像一个小幽灵，眼睛里满是惊惶。
+
+汉娜一骨碌翻身下床。“快进来！”她叫道。她把被子甩过去盖住露丝，披上自己的晨衣。“怎么了？”她利利索索地问。“有贼？”
+
+===Original===
+
+“I don’t know.” Ruth’s teeth were chattering. “I’d been dreaming.”
+
+“Ah﻿—so had I,” Hannah said.
+
+“I’d been dreaming﻿—and I expect I’m being silly, but I wish I needn’t sleep in that dressing-room. It’s bad enough when Father’s there, but tonight his room was so empty or so﻿—or so full. And I couldn’t find the matches to light the gas, and I thought I heard someone moving, so I ran up here. I’m sorry, Miss Mole.”
+
+“Don’t mention it!” Hannah said, making a funny face and sitting on the bed. “If it’s burglars, I propose to stay here. No good interfering with them. Might cause bad feeling. We’ll give them a few minutes to help themselves, and when I think they’ve gone I’ll go and look for them.”
+
+Ruth laughed, and it was the first time Hannah had heard her do it naturally. “I don’t suppose it was burglars at all. They wouldn’t come to a house like this, would they? But I don’t want to go back to that room, Miss Mole.”
+
+===Chinese===
+
+“不知道。”露丝的牙齿咯咯打战。“我刚才在做梦。”
+
+“啊——我也是，”汉娜说。
+
+“我在做梦——我知道我这准是犯傻，可我真巴不得用不着睡那间更衣室。父亲在家的时候已经够呛了，可今晚他那屋子那么空，要么那么——要么那么满。火柴也找不着，煤气灯点不上，我好像听见有人在走动，就跑到这儿来了。对不起，莫尔小姐。”
+
+“提这个干吗！”汉娜说着做了个滑稽的鬼脸，在床沿坐下。“要真是贼，我打算就待在这儿。犯不上跟贼捣乱，要伤和气的。咱们给他们几分钟自便，等我想着他们走净了，再去寻他们。”
+
+露丝笑了，汉娜头一回听见她笑得这样自然。“我想多半压根儿不是贼。贼也不会上这样一户人家来，对吧？可我不想回那间屋去，莫尔小姐。”
+
+===Original===
+
+“You shan’t. I’ll go. We don’t mind each other’s sheets, do we? And you’ll feel happy up here, won’t you, with my little ship on the mantelpiece, and you’ll go to sleep?”
+
+Ruth nodded. “Where did you get your little ship?”
+
+“Off the mantelpiece in my old home in the country. I’ll tell you about it some day.”
+
+“Whereabouts in the country?”
+
+===Chinese===
+
+“那就不回。我去。彼此的床单，谁也不会嫌弃谁的，对吧？你睡这儿会舒坦的，壁炉台上还有我那艘小船陪着，是不是？这就睡，啊？”
+
+露丝点点头。“你那艘小船是哪儿来的？”
+
+“从乡下老家的壁炉台上取下来的。哪天讲给你听。”
+
+“乡下什么地方？”
+
+===Original===
+
+“Over the hills﻿—but not very far away.” She was silent for a minute or two, looking down. “Well,” she said, “I should think they’ve gone by this time. Good night. Promise you’ll go to sleep.”
+
+“Won’t you be frightened yourself?”
+
+“Not a bit. I met a burglar once and liked him. I’ll tell you about that, too, in the daytime. I shall have to put out the candle, you know.”
+
+“I know. I don’t mind. Miss Mole﻿—” darkness made this confession easier﻿—“I don’t believe I really believed there were burglars at all.”
+
+“No. It was a bad dream. I was having one myself. I’m glad you woke me. I’ll buy some night-lights tomorrow. The matches are never where you want them.”
+
+“And they go out when you’re in a hurry. And Miss Mole﻿—” this was still more difficult﻿—“you won’t tell anybody, will you?”
+
+===Chinese===
+
+“翻过山冈就是——并没有多远。”她垂着眼，静了一两分钟。“好了，”她说，“我想这会儿他们也走净了。晚安。答应我，这就睡觉。”
+
+“你自己不怕吗？”
+
+“一点儿也不怕。我从前跟一个贼打过一回照面，还挺喜欢他。这件事也等白天讲给你听。你知道，蜡烛我可得吹了。”
+
+“我知道。我不在乎。莫尔小姐——”黑暗叫这句招认容易了些——“我压根儿就不信真有什么贼。”
+
+“可不是。是一场噩梦。我自己也正做着一个。你把我惊醒了，我倒高兴。明天我去买几盏小夜灯。火柴从来不肯待在你要找它们的地方。”
+
+“还有，人一着急它们偏偏就灭。还有，莫尔小姐——”这一句更加难以启齿——“你不会告诉任何人，对吧？”
+
+===Original===
+
+“But, of course I shall!” Hannah said with a mocking seriousness. “The first thing I shall do in the morning is to tell Doris, then your sister, then your cousin, and when your father comes home he shall hear all about it.”
+
+Ruth laughed again, a little ghostly sound, and Hannah, as she went down the dark stairs, said to herself triumphantly, “I’ve got her now!” but with her triumph a little dismay was mixed. She knew the hampering nature of possessions.
+
+===Chinese===
+
+“咦，我当然要讲喽！”汉娜一本正经地打趣道。“明儿一早，我头一件事就是告诉多丽丝，再告诉你姐姐，再告诉你表哥；等你父亲回来，还要一五一十讲给他听呢。”
+
+露丝又笑了，幽幽的一点声息。汉娜摸黑下楼时，得意地对自己说：“这下我可把她抓住了！”只是得意之中还掺着一丝惶惑。她深知拥有之物是何等缠累人的东西。
 
 ## X / 第十章
 
@@ -2862,522 +2862,6 @@ She had roused him at last, but she thought his fervour somewhat disproportionat
 
 她总算把他撩动了；只是她想，他那股激愤，比起他那点小小的不便来，未免有些不成比例。
 
-## XIX / 第十九章
-
-===Original===
-
-It was pleasant to see Ruth looking happier and Hannah subdued a sort of jealousy of Uncle Jim, whose advent had succeeded where her own presence had failed, and she determined to be happy too. It was pure wastefulness to spoil the present because the future might hold trouble, and everything conspired to help her. Ruth was less quarrelsome with Ethel, and Ethel, perhaps exhausted by her outburst, seemed more peaceful and more enthusiastic about the club, though Doris had definitely deserted it in favour of her young man. There were Christmas festivities to be arranged, both there and at the chapel and, when she chose, Ethel could be as thorough in her work as in her grief. Hannah herself had more than enough to do with her own preparations, but she found time for a visit to Mr. Samson, now and then. That disreputable-looking old gentleman, who seemed to have been all over the world and to have tried all trades, who distrusted all men and most women with a good-humoured cynicism, whose chief prejudice was against parsons of every denomination and who had settled down in Beresford Road as though in obedience to some unsuspected craving for respectability, was the perfect antidote to Robert Corder. He was, in fact, in many ways, what Hannah would have been if she had been a man, and in his freedom from any received set of opinions, in his loose, but not offensive, tongue, in the stories he told her and, above all, in his appreciation of herself, she found a relief which, no doubt, had its subtle effect on the Corder household. Her demon of mischief, getting its exercise in talking to Mr. Samson and provoking his thick chuckle of amusement, had a less persistent desire to tease Robert Corder. It was impossible to resist puzzling him when the opportunity came, but she did not go out of her way to do it, and she could feel that he was inclining to think of her as the right woman in the right place. This, in itself, was irritating, but the contrast between his view and Mr. Samson’s, between the careful face Robert Corder knew and the one she could show Mr. Samson, between the self-conscious propriety of the minister and the old man’s lively disregard of it, was a secret delight. If Mr. Samson’s stories were true, he had known many women intimately; he talked of marriage with knowledge, though he did not mention a wife, and whatever his experiences had really been, they had produced what, to Hannah, seemed a sane apprehension of the relationship between men and women, giving due, and often humorous, importance to its physical side, but accepting it as naturally as he accepted food, and refusing to make a definite cleavage between male and female, anywhere. Mr. Samson, clearly, had not deliberately thought this out, nor did he express his opinions: like his red, puffy face and his wicked old eyes, they were the fruit of life as he had lived it, and though the fruit was ripe, it was not rotten. Ruth need have had no fear of him; indeed, as Hannah discovered, she had every cause to trust him, and Hannah herself could enjoy his approval of her remarkably neat legs and feet without feeling obliged to assure him of her inherent modesty. Hannah had no modesty in Robert Corder’s sense which implied a perpetual and restraining consciousness of her sex. She was not anxious to forget it; she was as feminine as anyone else and she had suffered too much from being treated as a machine, but she was a human being more abundantly than she was a woman, and this was what Mr. Samson understood.
-
-===Chinese===
-
-看到露丝神情开朗起来，是桩愉快的事；汉娜压下了一股对吉姆舅舅的近乎嫉妒的情绪——他的驾到，做到了她亲自到场也做不到的事——并且决意自己也快活起来。只因将来或许藏着麻烦就糟蹋了眼前，纯属浪费；何况万事万物又都齐心来成全她。露丝同埃塞尔不那么爱吵嘴了；埃塞尔——兴许是那一场发作把她耗空了——显得心平气和了些，对少女俱乐部也热心了些，尽管多丽丝已断然弃它而去，投奔她那位小伙子去了。圣诞的庆祝要操办，俱乐部和礼拜堂两处都有；而埃塞尔只要愿意，做起事来可以同她悲伤一样彻底。汉娜自己单是备办各色事情就已经忙不过来，却还是时不时挤出工夫，去桑普森先生那儿走一趟。那位看上去就不甚体面的老绅士，似乎走遍了天涯海角、试遍了百样行当；他怀着一种乐呵呵的愤世嫉俗，对一切男人概不信任，对多数女人也不信任；他的头一桩成见是冲着各宗各派的牧师去的；而他偏偏在贝雷斯福德路安顿下来，倒像是遵从了某种连自己都未曾察觉的、对体面生活的渴念——对于罗伯特·科德，他正是一剂完美的解药。说实话，在许多方面，他就是汉娜若是生为男人便会成为的那个人：不受任何现成的一套见解束缚，言谈放诞却不伤人，加上讲给她听的那些故事，尤其是他对她本人的赏识——她从中得到一种宽解，而这宽解，无疑对科德一家也起了微妙的作用。她那促狭魔鬼，在同桑普森先生说话中得到了操练，还逗得老人粗声粗气地呵呵直乐，便不再那么执着地要来捉弄罗伯特·科德了。机会送到眼前，要不作弄他一作弄，是办不到的；可她也不特意寻隙，而且她感觉得到，他正渐渐倾向于把她看作放在合适位置上的合适女人。单是这一层就够叫人恼火了，可他眼中的她同桑普森先生眼中的她之间的对照——罗伯特·科德熟悉的那张小心翼翼的脸，同她可以亮给桑普森先生的那张脸之间的对照——牧师先生那副端方自持的做派，同老先生对这做派活活泼泼的蔑视之间的对照——却是一桩秘而不宣的乐子。倘若桑普森先生讲的那些故事句句是真，他曾同许多女人有过知根知底的交往；他谈起婚姻来是有阅历底子的，虽然从不提起自己有过妻子。而无论他的经历究竟如何，这些经历在他身上酿成的，是——在汉娜看来——一种对男女关系的健全把握：给其中的肉体一面以应有的、且往往带几分诙谐的看重，却又像他受用饭食一样自然地接受它，并且死活不肯在任何一处给男人和女人划出一条截然的分界。桑普森先生显然不曾存心把这套道理想个通透，他也不发表什么主张：如同他那红涨的松泡脸、他那双透着邪气的老眼睛，这些主张是他那般活法结出的果实；果子虽然熟透了，却没有烂。露丝原不必怕他；实际上，汉娜发现，她有十足的理由信任他。而汉娜自己，受用他对她那双利落得出奇的腿脚的赞美，也无须向他申明自己天生端庄。罗伯特·科德意义上的端庄，意味着时时刻刻惦着自己的女人身份、并且受它拘束——这样的端庄，汉娜没有。她并不急于忘记自己是女人；她和随便哪一个人一样有女人气，被人当作机器使唤，她也吃够了苦头；只是她之为“人”，更甚于她之为“女人”——这一层，桑普森先生懂得。
-
-===Original===
-
-She had her superstitious moments when she feared she had too many sources of happiness. She had the friendship of Wilfrid and Ruth and Mr. Samson, she was looking forward to the arrival of Howard and Uncle Jim, and she had Mr. Samson’s stories to remember and her own to concoct. These were a pleasant accompaniment to her household tasks. She could read when she was in bed, and she read late into every night at the expense of Robert Corder’s candles, but while she stoned the raisins for the Christmas puddings, dusted or darned, she was busy with her own romances in which sometimes Robert Corder and his wife, sometimes the bold buccaneer and herself were the chief actors or, more often, Mr. Blenkinsop struggled with the puzzling emotions she had created for him. She took most pleasure in the Blenkinsop story, for she could make it either comic or pathetic, and Mr. Blenkinsop was a subject to her taste. She could see the man who believed in safety being drawn into those dangerous, dim regions of pity where, as he groped his way, he would suddenly find himself on the frontier of a world still more dangerous and more attractive. As Mrs. Gibson said, he had a kind heart and it was touched by that spectacle of a slip of a girl pretending she had no troubles. Hannah, too, felt every admiration for Mrs. Ridding, but Mrs. Ridding had a baby, and a neurotic husband was a price worth paying for it. For the sake of one good baby, Hannah would have paid more than that and there were times when she felt vexed with Mr. Blenkinsop. Because Mrs. Ridding was the first woman of his acquaintance who had faced a difficult situation bravely, he would naturally think she was the only one there was and, flattered by the belief that he had made this discovery for himself, he was ready to credit her with every other good quality, as a man, finding a new continent, would refuse to see a fault in it. She could now understand his resentment at the unnecessary preservation of Mr. Ridding, yet﻿—here was the vicious circle again﻿—if Mr. Ridding had been left to die, Mrs. Ridding would, in all likelihood, have disappeared from Prince’s Road or, if she had remained, Mr. Blenkinsop would have considered her fortunate and taken no further interest in her, and it seemed to Hannah that her own mistake in life, always had been, and still was, her refusal to feel any sorrow for herself or to suggest herself as a subject for sorrow in other people. In her attempts to attract Mr. Blenkinsop’s attention, with sprightliness, intellect and ignorance, she had omitted the one method which would have been successful. Then she caught sight of her image in the glass and remembered that pathos without beauty is merely irritating, that a woman with a long nose could not be touching in her sadness, and at this point she neglected her stories for philosophical speculations on the effect of noses on destiny. In women, the perfect nose, in its appearance and its effects, was rather delicately cut, and very delicately tilted, while the suspicion of a droop had a tendency to produce tragedy unless its owner was a determined person, like herself. She had no theories about men’s noses. In the comparative unimportance of a man’s features, she reluctantly found proof of some sort of superiority in the other sex, and when she tried to remember the details of Mr. Blenkinsop’s face, she could recall no more than a clear skin, an impression of solid worth and a pair of spectacles.
-
-===Chinese===
-
-她也有迷信的时刻，生怕自己幸福的源头是不是太多了些。她有威尔弗里德、露丝和桑普森先生的情谊；她盼着霍华德和吉姆舅舅的到来；她还有桑普森先生的故事可供回味，也自有她自己的故事可以编造。操持家务时，这些是愉快的伴奏。躺在床上，她还能看书，而且每夜都看到深夜，烧的尽是罗伯特·科德的蜡烛；可为圣诞布丁给葡萄干去核的时候，掸尘的时候，织补的时候，她正忙着经营自己那些罗曼司：戏里的主角，有时是罗伯特·科德和他的妻子，有时是那胆大的海盗和她自己；更多的时候，则是布伦金索普先生在她替他设下的种种莫名的情愫里挣扎。布伦金索普的这段故事给她最大的乐趣，因为她爱把它写成喜剧也行、写成哀情也行，而布伦金索普先生本人正是一个合她口味的题目。她看得分明：这个信奉安稳的人正被一步步引进怜悯的那片昏暗而危险的境地，他在那里摸索着走，会蓦然发觉自己已站在一个更危险、也更有魅力的世界的边界上。诚如吉布森太太所说，他有副好心肠，也叫那光景打动了：那么单薄的一个人儿，偏要装作没有半点烦难。汉娜对里丁太太也一样敬佩到十分；可里丁太太有个孩子，为着孩子，一个神经质的丈夫算是值得付的价钱。为着一个好孩子，汉娜肯付比这更高的价；因此，有时候她也免不了对布伦金索普先生恼火。因为里丁太太是他相识的女人中头一个勇敢直面困境的，他自然就当她是天下仅有的一位；又因为相信这发现全出自自己的眼力而暗暗受用，他乐于把其余种种好品性一股脑儿记在她名下——好比一个人发现了一片新大陆，便不肯在新大陆上看出一丝毛病。如今她能懂得他为什么愤愤不平，觉得里丁先生那条命救得多余；然而——恶性循环又转回来了——当初若听凭里丁先生死去，里丁太太多半也就从王子路上消失了；纵然留下，布伦金索普先生也会认定她是幸运儿，不再对她多看一眼。在汉娜看来，自己一生的错处——从前始终是，如今仍然是——就在于她从不肯为自己悲苦，也从不肯把自己当作可供悲苦的题目，呈到别人眼前。她施展活泼、才智与无知，想引布伦金索普先生注意，却偏偏漏掉了那唯一能奏效的法子。跟着她瞥见镜子里的自己，想起哀婉若无美貌相佐，只会惹人生气；长鼻子的女人，纵然悲伤也动人不得；打这儿起，她把那些故事搁在一边，对起鼻子如何支配命运来，做起了哲学玄想。女人的完满鼻子，无论就模样还是就功效而论，都该是雕琢得相当精巧、翘起得极有分寸的；若鼻尖稍露一点下垂的意思，便有酿成悲剧之嫌，除非鼻子主人是个拿得定主意的人，比如她自己。男人的鼻子，她没有立过什么理论。男人的五官比较地无足轻重，她不情愿地从中看出了对方那个性别某种优越性的证据；而她竭力回忆布伦金索普先生面孔的细部时，能想起来的不过是干净的皮肤、一种厚重可靠的印象，外加一副眼镜。
-
-===Original===
-
-She was as glad, then, as she was astonished, when, on another Wednesday night, he gave her an opportunity to look at him. She was alone in the house, for Ruth was at some school festivity and Hannah was working at a party frock which was to be a surprise for her. One of Ruth’s objections to the Spenser-Smiths’ parties was the inadequacy of her clothes and the grandeur of Margery Spenser-Smith’s, and Hannah, who had known worse than inadequacy in her own, was determined that her child should be as prettily dressed as Lilla’s.
-
-She frowned at the interruption when the bell rang, but she smiled when she saw Mr. Blenkinsop. “You have a very bad memory,” she told him. “It’s Wednesday night and Mr. Corder isn’t in.”
-
-“Is anyone else at home?” he enquired.
-
-“Only me,” Hannah said. “Would you like to leave a message?”
-
-===Chinese===
-
-于是，在另一个星期三晚上，当他给了她一个好好端详他的机会时，她又惊又喜。屋里只有她一个人：露丝去参加学校什么庆祝活动了，汉娜正赶做一件赴会的连衣裙，那是要给她个惊喜的。露丝对斯宾塞-史密斯家的晚会老大不情愿，理由之一是自己的衣裳太不像样，而玛杰丽·斯宾塞-史密斯（Margery Spenser-Smith）的衣裳又那样华贵；汉娜自己当年在衣裳上尝过的，比“不像样”还要糟得多，因此打定了主意：她的孩子也要打扮得同莉拉的一样漂亮。
-
-门铃响起来，她对着这不合时宜的搅扰皱了皱眉，可一见来的是布伦金索普先生，便笑了。“你的记性真够呛，”她对他说，“今天是星期三晚上，科德先生不在家。”
-
-“家里还有别人吗？”他问。
-
-“只有我，”汉娜说，“你要留个话吗？”
-
-===Original===
-
-“I’d rather come in, unless I shall be in the way.”
-
-“Not at all, and if you’re handy with your needle, I can give you plenty to do. But I expect,” she said, looking at him gravely, “you can’t manage anything more complicated than buttons.”
-
-“I haven’t even got a needle. Mrs. Gibson makes that unnecessary.”
-
-“Mrs. Gibson spoils people. You’ll miss her when you leave her.”
-
-In the act of following Hannah into the dining-room, Mr. Blenkinsop stood still. “Who said I was going to leave her?”
-
-“There was a murmur about it, wasn’t there? A kind of subterranean growl? Come and sit down. And I thought you might have come to the conclusion that it was the best thing to do. If I had a little capital, I’d start a boarding house, for what they call single gentlemen, myself, and I’d look after you like a mother, Mr. Blenkinsop.”
-
-===Chinese===
-
-“我宁可进来坐坐，除非我会碍你的事。”
-
-“一点也不碍事；再说，你的针线要还使得，我有的是活儿派给你。不过我看哪，”她一脸郑重地看着他说，“比钉纽扣再复杂些的活儿，你是对付不来的。”
-
-“我连针也没有。有吉布森太太在，就用不着了。”
-
-“吉布森太太把人惯坏了。等你离开她，你会想她的。”
-
-他正要随汉娜走进餐室，却站住了。“谁说我要离开她来着？”
-
-“这事儿外头不是有过一点嘀咕么？地底下那种呜呜的低吼？来，坐下。我还当你已经想明白了，觉得离开她才是上策呢。我要是有几个小本钱，就自己开一家寄宿公寓——专做人们所说的单身绅士的生意——像母亲一样照应你，布伦金索普先生。”
-
-===Original===
-
-“But I haven’t the slightest intention of leaving Mrs. Gibson.”
-
-“Oh, well, Mr. Blenkinsop, you’re the best judge, of course,” she said primly, picking up her sewing.
-
-“Certainly I am,” he said stoutly. “And as for starting a boarding house, that would be a very silly thing to do.”
-
-“Why? If I can manage this family,” Hannah said impressively, “I should make child’s play of the single gents.”
-
-“You’re too young,” Mr. Blenkinsop said, frowning a little.
-
-“Young!” Hannah’s laughter, the sound which had silenced Wilfrid’s whistling as he came down the street, was like a mockery of her own derision. “Why, how old do you think I am?”
-
-===Chinese===
-
-“可我压根儿没有离开吉布森太太的意思。”
-
-“哦，好吧，布伦金索普先生，你最会判断，自然，你最会判断，”她端起架子说，拾起了针线。
-
-“我当然最会判断，”他硬邦邦地说，“至于开寄宿公寓，那是再蠢不过的事情。”
-
-“怎么蠢？我若是管得下这一大家子人，”汉娜说得煞有介事，“管起那班单身先生来，还不当它儿戏一般。”
-
-“你太年轻，”布伦金索普先生说，微微皱起了眉。
-
-“年轻！”汉娜放声笑了——那曾在威尔弗里德沿街走来时止住他口哨的笑声，此刻听来倒像是对她自己的讥诮再作一回嘲弄。“哟，你当我多大岁数？”
-
-===Original===
-
-“About my own age, I suppose.”
-
-Hannah shook her head. “Centuries older, Mr. Blenkinsop. Perhaps only a few years, as we count time, but while you’ve been behind your bars in the bank I’ve been pushing my way into other people’s houses and being pushed out again. Great fun!” she added hastily. “I’d rather be allowed to run wild and pick up my living than be kept in your gilded cage. And the only thing I don’t like about Mr. Samson﻿—.”
-
-“Who’s Mr. Samson?”
-
-“Nobody seems to know Mr. Samson and he’s an extraordinary character. I really think I like him as well as Robert Corder,” Hannah said thoughtfully. “But he keeps birds in cages, and you know about the robin redbreast in a cage, don’t you, Mr. Blenkinsop? He puts all Heaven in a rage and that’s how I feel when I think of you in the bank. From the first moment I saw you, looking through the kitchen window﻿—I’m sorry, I didn’t mean to refer to that again﻿—you reminded me of a bird. My favourite bird,” she said, but she would not tell him what that was and, as she looked at him, she decided that he was not so owlish as she had thought. The spectacles gave him most of his solemnity, his firmly shut mouth seemed to mark his determination to support them, and Hannah wished she dared ask him to take them off.
-
-“You talk a lot of nonsense, don’t you?” he asked patiently. “Does Mr. Corder understand it?”
-
-“I shouldn’t think of trying to find out,” she replied. “Mr. Corder’s mind moves in different spheres from mine and I just accept the fact.”
-
-===Chinese===
-
-“我猜，跟我差不多的年纪吧。”
-
-汉娜摇摇头。“老上几百岁呢，布伦金索普先生。照我们计算光阴的法子，兴许只差这么几年；可这些年头，你关在银行你那铁栏杆后头，我却是一回回挤进人家家里，又给挤了出来。有趣极了！”她慌忙找补一句。“我宁可由着我野马似的跑、东拣西凑地糊口，也不愿给圈进你那镀金的笼子。桑普森先生只有一样叫我看不惯——”
-
-“桑普森先生是谁？”
-
-“好像谁都不认识桑普森先生，他是个奇人。说真的，我觉得我喜欢他不亚于喜欢罗伯特·科德，”汉娜若有所思地说，“可他把鸟关在笼子里。你可知道那只关在笼里的红胸知更鸟的典故吧，布伦金索普先生？它一进笼，整个天堂都要震怒；我一想到你坐在银行里，就是这份心情。从我头一眼望见你起——隔着厨房窗子望进去的那一回，对不起，我不是存心又提这桩的——你就叫我想起一只鸟。我最喜欢的那一种，”她说，却死活不肯告诉他是哪一种。她端相着他，断定他并不像她原先想的那样一副猫头鹰神气。他那份庄重，多半是那副眼镜给的；他紧闭的嘴，仿佛表明他铁了心要撑住这副眼镜；汉娜直恨自己不敢开口请他把眼镜摘下来。
-
-“你净说些没影儿的话，是不是？”他耐着性子问，“科德先生听得懂吗？”
-
-“我连想都没想去弄清楚，”她答道，“科德先生的头脑，同我的运行在不同的天域里，这个事实我照单全收就是了。”
-
-===Original===
-
-She smiled trustfully at Mr. Blenkinsop, who said, “I should hope it does.”
-
-“So does Mr. Corder,” Miss Mole said demurely and, to her great surprise, Mr. Blenkinsop let out a modest burst of laughter.
-
-“I didn’t know you could do it,” she said.
-
-“What?” Mr. Blenkinsop asked, preparing to be affronted.
-
-“I didn’t know you could laugh and I don’t know why you did.”
-
-“Because you meant me to,” he said mournfully, “and I haven’t had many chances.”
-
-===Chinese===
-
-她朝布伦金索普先生信赖地一笑。他说：“理当如此。”
-
-“科德先生的头脑也是如此，”莫尔小姐端端正正地说。使她大为惊异的是，布伦金索普先生竟放出一小阵很有分寸的哈哈。
-
-“我不知道你还会这个，”她说。
-
-“什么？”布伦金索普先生问，先就摆好了要动气的架势。
-
-“我不知道你会笑，也不知道你方才为什么要笑。”
-
-“因为你存心叫我笑，”他怏怏地说，“再说，这样的机会我也一向不多。”
-
-===Original===
-
-“You should make them.”
-
-“And I’m worried.”
-
-“Ah!” Hannah said. “Can’t you balance the cash properly, or whatever it is you do in a bank?”
-
-“I can’t balance Mr. Corder’s religious views with my own.”
-
-“Is that all? Who could? I shouldn’t worry about that. I doubt whether he knows what his are.”
-
-“But I’m a member of his church.”
-
-===Chinese===
-
-“机会该自己造。”
-
-“再说我在发愁。”
-
-“啊！”汉娜说，“怎么，现金的账轧不平了，还是你们银行里那点营生干不利索？”
-
-“我轧不平的是科德先生的宗教见解同我自己的见解。”
-
-“就为这个？谁轧得平？这愁不必发。只怕连他自己都不知道他那套见解是些什么。”
-
-“可我是他教会的会众。”
-
-===Original===
-
-“You can retire, I suppose?”
-
-“I’m going to,” said Mr. Blenkinsop. “When my mother was alive, I let things drift. It didn’t seem worth while to upset her, but lately I’ve come to the conclusion that I’m not honest. The last sermon I heard him preach, on the subject of marriage, well, to put it plainly, it made me sick.”
-
-“Too lax?” Hannah suggested.
-
-“Too idiotic,” Mr. Blenkinsop said resignedly, and Hannah, taking a long time over her next stitch, asked carefully, “When was it? I must have missed that one.”
-
-“Oh, one evening, a few weeks ago.”
-
-“I see,” Hannah said, and she paused in her work to connect Mr. Blenkinsop’s views on marriage with the complicated love affair of which she suspected him. “And you’ve come tonight to tell him what you think.”
-
-===Chinese===
-
-“退出来总可以的吧？”
-
-“我正要退，”布伦金索普先生说，“我母亲在世的时候，我听凭事情拖着；为了让她心绪不宁，似乎不值得。可近来我得出了一个结论：我不诚实。上一回听他讲道，题目是婚姻——唉，直说了吧，听得我直恶心。”
-
-“太宽了？”汉娜猜道。
-
-“蠢透了，”布伦金索普先生听天由命地说。汉娜把下一针纳了好半晌才纳下去，小心地问：“那是什么时候？这一回我必定是错过了。”
-
-“哦，几个礼拜前的一个晚上。”
-
-“原来如此，”汉娜说，手里的活儿停了一停，把布伦金索普先生对婚姻的见解，同她疑心他陷进去的那桩纠葛的爱情对上了号。“这么说，你今晚就是来把你的想法当面告诉他的。”
-
-===Original===
-
-“No. I don’t want to lose my temper. I’m going to write to him. Argument would be a waste of time.”
-
-“Well, I’m glad you’ve warned me. It will be a stormy day, I’m afraid.”
-
-“Will it really? I’m sorry. But don’t you think I ought to do it?”
-
-“I don’t feel so keenly as you do about marriage, Mr. Blenkinsop.”
-
-“I didn’t say I felt particularly keenly.”
-
-“No, you didn’t say so,” Hannah said, with an irritating smile.
-
-===Chinese===
-
-“不是。我不想发脾气。我要写信给他。争辩是白费时间。”
-
-“那好，多亏你先给我通了气。那一天只怕少不了一场风暴。”
-
-“真的会？我很抱歉。可你不觉得我应当这么做吗？”
-
-“婚姻这件事，我没有你感受得那么切肤，布伦金索普先生。”
-
-“我没说我感受得特别切肤。”
-
-“是啊，你是没说，”汉娜说，脸上带着叫人来火的笑。
-
-===Original===
-
-“That simply happened to be the subject that brought things to a head. I differ fundamentally from Mr. Corder and the doctrines he has to teach.”
-
-“Exactly,” Hannah said, “so you’d better declare your independence as quickly as possible. You’ll feel more comfortable, won’t you? How’s the chess getting on?”
-
-“I knew you’d ask that, sooner or later,” he said, trying not to smile.
-
-“And the country walks?” Hannah persisted, “You want to hide your light under a bushel, but Mrs. Gibson brings it out. You’re doing good by stealth and blushing to have it known.”
-
-“No,” said Mr. Blenkinsop with an effort, “I’m afraid my motives are not altogether unselfish,” and he looked as if he would have said more if he had not heard someone entering the hall.
-
-Hannah hastily put away her sewing and wished she could do the same with Mr. Blenkinsop. “Every room,” she said, looking at him with twinkling eyes, “ought to have two doors. If this is Mr. Corder, what are you going to do?”
-
-===Chinese===
-
-“那不过是碰巧成了把事情逼到摊牌地步的题目罢了。我同科德先生、同他不得不传的那些教义，有着根本的分歧。”
-
-“一点不错，”汉娜说，“所以你顶好尽快宣布独立。这样你会自在些，对不对？棋下得怎么样了？”
-
-“我就知道这个问题你早晚要问，”他说，竭力忍住不笑。
-
-“还有乡间散步呢？”汉娜追着问，“你想把自己的光藏在斗底下，可吉布森太太偏叫它亮出来。你这是暗中行善，又臊得怕人知道。”
-
-“不，”布伦金索普先生费了番劲才说出口，“只怕我的动机并不全然无私，”他看上去还有下文，却听见有人进了门厅。
-
-汉娜急忙把针线收起来，心想布伦金索普先生要是也能这么一收就好了。“每一间屋子，”她说，眼睛里闪着光，“都该有两扇门。要是来的是科德先生，你打算怎么办？”
-
-===Original===
-
-“I shall say good evening and walk out.”
-
-“And what about me?”
-
-“You?”
-
-“He won’t approve of finding a young spinster like me alone in the house with a single gent.”
-
-“Then he’ll have to put up with it,” Mr. Blenkinsop said, and Hannah was telling him that so bold a spirit was wasted on a bank when Robert Corder opened the door.
-
-===Chinese===
-
-“我说一声晚上好，然后走出去。”
-
-“那我呢？”
-
-“你？”
-
-“让他撞见一个我这样的年轻老姑娘，同一个单身先生单独待在屋里，他会看不惯的。”
-
-“那他也只好忍着，”布伦金索普先生说。汉娜正告诉他，这样一副胆魄给银行使唤真是屈才，说话间罗伯特·科德推开了门。
-
-## XL / 第四十章
-
-===Original===
-“I have just come back from Beresford Road,” he said. “They told me you were out.”
-
-“They?” Hannah said anxiously.
-
-Mr. Blenkinsop smiled. “A loose expression! I only saw the servant. How did we miss each other?”
-
-“I’ve been for a walk,” Hannah said, watching Mr. Blenkinsop hanging up his coat and hat.
-
-===Chinese===
-“我刚从贝雷斯福德路回来，”他说。“他们说你出门了。”
-
-“他们？”汉娜急急地问。
-
-布伦金索普先生微微一笑。“这话说得笼统了！我只见到了用人。咱们俩怎么会错过的呢？”
-
-“我出去散步来着，”汉娜说，眼睛望着布伦金索普先生挂大衣和帽子。
-
-===Original===
-“You oughtn’t to do that, at this time of night. And nothing on your head! It’s quite wet,” he said in annoyance.
-
-“What time is it?” They spoke in low tones, careful for the slumbers of Mrs. Gibson and the little maid and the people in the basement.
-
-“Ten o’clock.”
-
-“Then I oughtn’t to be here, either. I must go back.” The smile of the alert Miss Mole was weak and wavering, like a nervous child’s. “I don’t really know why I came at all,” she said, and she looked at him as though she expected him to explain her action. “I shall be locked out. I forgot to bring my latchkey.”
-
-===Chinese===
-“这样的时辰可不该出去走动。头上还什么都不戴！外头湿得很呢，”他气恼地说。
-
-“现在几点钟了？”两人说话都压低了嗓音，唯恐搅扰了吉布森太太、小使女，还有地下室里那些人的酣睡。
-
-“十点了。”
-
-“这么说，我也不该在这儿。我得回去了。”机敏的莫尔小姐，这会儿笑得又弱又晃，像个胆小的孩子。“我实在不知道自己干吗要来，”她说，一面望着他，倒像要他来解释她的举动似的。“我会被锁在外头的。我忘了带门钥匙。”
-
-===Original===
-“Then we shall have to trouble Mr. Corder to let us in,” Mr. Blenkinsop said.
-
-That pronoun had an extraordinarily friendly sound in Hannah’s ears and she repeated it. “We’d better go now.”
-
-“No. Come upstairs. I’m going to make some tea. You’re cold and wet.”
-
-“But﻿—” Hannah began, and Mr. Blenkinsop said severely. “Just try to forget there are any such people as the Corders. I’ll go up first and turn on the light.”
-
-===Chinese===
-“那咱们就只好烦劳科德先生来给咱们开门了，”布伦金索普先生说。
-
-那个代词听在汉娜耳中，响着一种分外亲热的调子；她把它照原样又念了一遍。“咱们最好这就走吧。”
-
-“不。上楼来。我去沏点茶。你又冷又湿。”
-
-“可是——”汉娜刚起了个头，布伦金索普先生便板起脸说：“你只管把科德家那些人忘个一干二净。我先上去开灯。”
-
-===Original===
-Mr. Blenkinsop’s room was warm and glowing with firelight and a shaded lamp, and there was not a sound in the house but the lapping of the fire and not a sound in the street. A dreary peace stole over Hannah, an indifference to duty and disaster, and she went towards one of the deep armchairs in an unreasonable conviction that if she could once get between its arms she need never get out again.
-
-“Take off your coat, first,” Mr. Blenkinsop said. He was busy at a cupboard, getting out cups and saucers and a cannister of tea.
-
-“My poor old coat!” Hannah said with a vague laugh. Months ago she had promised Ruth not to wear it. “But it will have to last for a long time yet,” she said to herself. She leaned back and shut her eyes and listened to Mr. Blenkinsop’s movements, to the change in the notes of the kettle, and then the hissing sound as tea and water met, and she did not open them until he said, “There, drink that.”
-
-===Chinese===
-布伦金索普先生的屋子暖融融的，炉火和一盏罩着灯罩的灯烘出满室暖红；满屋只听得见炉火轻轻舐焰的低响，街上也悄无声息。一种凄清的安宁悄悄漫上汉娜心头，对职责也好，对灾祸也好，一概漠然了；她朝一张深陷的扶手椅走过去，心里存着一个不讲道理的确信：只要能在那两只扶手中间坐进去，从此就再不必出来了。
-
-“先把大衣脱了，”布伦金索普先生说。他正在碗柜跟前忙着，往外拿杯碟和一只茶叶罐。
-
-“我这件可怜的旧大衣！”汉娜含含糊糊地笑着说道。几个月前，她答应过露丝不再穿它。“可它还得再撑上好长一阵子呢，”她暗自说。她往椅背上一靠，闭上眼睛，听布伦金索普先生张罗的响动，听水壶的声音渐渐变了调，随后又是茶叶碰上滚水时的嘶嘶声；直到他说了句：“好了，喝吧。”她才睁开眼睛。
-
-===Original===
-Suddenly she was awake, remembering when she had last seen Mr. Blenkinsop, and urgent with all the things she ought to say to him before she went away. “Have you taken that cottage?” she said.
-
-“No. I was going to ask you if you’d like to sell it.”
-
-“Not to you,” she said quickly.
-
-“I don’t want it. I’ve found another that will suit us better, I think.”
-
-“But how﻿—” she was realising that she had not told him the house was hers. It was natural for him to know, and right, but she had not told him. “How do you know it belongs to me?” she asked, and though it was right for him to know, her eyes were wide and her mouth dropped piteously.
-
-===Chinese===
-她猛然全醒了，记起上回见布伦金索普先生是在什么时候，心里火烧火燎，急着要在离开以前，把该对他说的话统统说出来。“那座小屋，你租下了吗？”她说。
-
-“没有。我正想问你，愿不愿意把它卖掉。”
-
-“卖也不卖给你，”她赶紧说。
-
-“我不想要它。我另外找着一处，我想那处更合咱们用。”
-
-“可是你怎么——”她这才醒悟过来，自己从没告诉过他，那房子是她的。他知道，原是自然，也是应当，可她没有说过。“你怎么知道房子是我的？”她问；尽管他理应知道，她的眼睛还是睁得老大，嘴也可怜巴巴地耷拉下来。
-
-===Original===
-“I’ve been there again,” he said with a slight embarrassment, but a steady look. “I don’t like breaking appointments,” and at this description of the chase she had given him, she laughed without much mirth.
-
-Mr. Blenkinsop responded with a smile and then, quietly, looking at his well-shod feet, he said, “I’ve turned the fellow out.”
-
-Like an arrow from a bow, Hannah’s thin body darted forward, a hand on each arm of her chair, and the last embers of her loyalty leapt into a blaze under the indignant breath with which she cried, “How dare you? How dare you? What business was it of yours to interfere?”
-
-Without raising his head, Mr. Blenkinsop turned it towards the fire. “Somebody had to do it,” he said mildly. “You see, when it came to talking business, he couldn’t produce a deed or a lease and he isn’t a very competent liar. In the end, he had to refer me to the owner so I just told him he’d better go.”
-
-===Chinese===
-“我又到那儿去过一趟，”他说，神色间略略有些发窘，目光却是定的。“我不爱叫约会落空。”听他这样形容自己挨的那场追逐，她笑了，笑得却没什么快活。
-
-布伦金索普先生报以一笑，跟着垂下眼睛，望着自己脚上那双体面的皮鞋，轻轻说道：“我把那家伙撵走了。”
-
-汉娜瘦削的身子像离弦的箭一般朝前一冲，两手各扣住椅子的一只扶手，忠心的最后一堆余烬，在她义愤的一口气里腾地蹿成火苗，她嚷道：“你怎么敢？你怎么敢？干你什么事，要你来插手？”
-
-布伦金索普先生没有抬头，只把脸转向炉火。“总得有人来做这件事，”他心平气和地说。“你想，一谈到正经交易，他拿不出一张地契，也拿不出一张租约，扯起谎来又不高明。末了他只得叫我找业主去，我便直截了当，叫他趁早走人。”
-
-===Original===
-“Then you can just go back and tell him he can stay.”
-
-“Oh, he’s gone by this time, and the man who owns the farm is willing to buy the place. Somebody has to look after you,” he explained patiently.
-
-Hannah stood up and reached out blindly for her coat. “But not you,” she said, and her voice seemed to come from the very source of sorrow. “Isn’t there anybody in the world who won’t trample on the few things I’ve had?” she asked plaintively. “All these people﻿—why must they? And you﻿—I didn’t think you would do it.” Her anger took hold of her again. “What right had you to interfere?” she repeated. Then pure pain overcame her anger and, she said, “It doesn’t matter. It doesn’t matter, but I didn’t think you would do it. I didn’t think you would try to find out why I ran away.” Again she put out her hands for her coat, but they did not meet it and she sat down again, as though she had forgotten what she meant to do.
-
-===Chinese===
-“那你这就回去，告诉他，就说他可以留下好了。”
-
-“哦，这会儿他早走了。农场的主人倒愿意把这地方买下来。总得有人照看你，”他耐心地解释道。
-
-汉娜站起身，伸手盲目地去够她的大衣。“可不能是你，”她说，那声音像是打悲伤最深的源头里发出来的。“这世上难道就没有一个人，肯放过我仅有过的那几样东西吗？”她哀哀地问。“这许多人——何苦呢？还有你——我原当你不会这样。”怒气又把她攫住了。“你有什么权利来干涉？”她又说了一遍。跟着，纯粹的痛楚压过了怒气，她说：“没关系。没关系，可我原当你不会这样。我原当你不会去打听，我干吗要逃走。”她又伸出两手去够大衣，两只手却没碰着它，她又坐下了，仿佛忘了自己方才要干什么。
-
-===Original===
-“What else could I do?” he said simply. “I told you I couldn’t leave it at that. You were in trouble and you wouldn’t tell me what it was. I see now that I ought not to have gone without asking you, but I’m glad I did. No, I ought not to have gone, but when I went I thought there might be something I could do for you. All sorts of queer ideas came into my head and I never thought, I never thought for a moment﻿—.”
-
-Hannah dropped her hands from her face and he saw the familiar, teasing smile. “And yet it ought to have been the first thing that occurred to you.”
-
-“Ought it? I suppose I’m stupid. You’ll have to forgive me. I saw he was trying to rob you, or not caring whether he did or not, but I didn’t turn him out until﻿—until﻿—”
-
-“No, no,” Hannah mourned. “Don’t tell me. Don’t tell me anything he said. Is there no end to it? I didn’t mind your knowing about it, but I didn’t want you to see him. That’s why I ran away. I didn’t want you to see him and now you’ve seen him and talked to him. You’ve seen the kind of man I loved﻿—and lived with. It was the only thing, the only thing about me I didn’t want you to know﻿—the kind of man﻿—and even that I couldn’t keep. I can’t keep anything! Oh, let me go back. I must go back.” With a tremendous effort at self-command she changed her voice to one of acid amusement. “It seems to me that your affection for one woman has made rather a busybody of you, Mr. Blenkinsop.”
-
-===Chinese===
-“不这样，我又能怎样？”他简简单单地说。“我对你说过的，这件事我不能就这么撂开。你有难处，又不肯告诉我是什么难处。如今我明白，我不该不问你一声就去；可我又高兴我去了。不，我不该去，只是去的时候，我想着也许有什么是我能替你做的。脑子里转过各式各样古怪的念头，就是没有想过，一刻也没有想过——”
-
-汉娜把捂着脸的手放了下来，他看见了那熟悉的、带着打趣的笑。“可这原该是你头一个想到的呀。”
-
-“原该吗？想来我是笨。你只好包涵了。我看出他存心讹你的钱，要不就是讹不讹全不在乎，可我没有撵他走，直到——直到——”
-
-“不，不，”汉娜哀声说。“别告诉我。他说的什么，一个字也别告诉我。这件事难道就没有个完么？你知道了这回事，我不介意；可我不要你见到他。我逃走，就为的这个。我不要你见到他，这会儿你见了，还同他谈了话。你见着了我爱过的那种男人——还同他过了日子的那种男人。这是唯一的一桩，唯一一桩我不愿意叫你知道的事——那种男人——连这个我也留不住。我什么都留不住！哦，让我回去吧。我非回去不可。”她拼足力气管住自己，把声音换成一种又酸又带笑谑的腔调。“照我看，你为着一个女人动了情，倒把自己弄成个不折不扣的爱管闲事的人了，布伦金索普先生。”
-
-===Original===
-“I’m afraid that’s true,” he said. “Drink your tea. There’s no hurry. I want to tell you about the other cottage we’ve got hold of. It belongs to Ridding’s brother-in-law. He’s a farmer and he’ll be able to keep an eye on Ridding and help him with his fowls.” He was looking at the fire, avoiding her eyes, and he did not see astonishment gradually spreading over her face. “Ridding will be better in the country. An office isn’t the place for a man like that, and Mrs. Ridding thinks it will suit the baby. They’ll be going in about a fortnight and it’s a great load off my mind,” he ended with a deep sigh.
-
-“Take my cup,” Hannah said in a strangled voice. “Take my cup. I shall spill the tea. I’m going to laugh. But I can’t!” she cried after a moment. “Oh, what’s going to happen to me if I can’t laugh any more?”
-
-“You’re tired out,” he said.
-
-===Chinese===
-“这话说得怕是真的，”他说。“把茶喝了。不忙着走。我想同你说说咱们另外弄到手的那处小屋。屋主是里丁的内兄。他是个庄稼人，可以照应里丁，还能帮他养鸡。”他望着炉火，避开她的眼睛，没有看见惊愕正一点一点爬满她的脸。“里丁到了乡下会好起来的。坐办公室那样的营生，本不合他那种人，里丁太太也觉得乡下对娃娃好。他们约摸两个星期里动身，我心上的一块大石头可算落了地，”他长长叹了一口气，收了话。
-
-“把我的杯子接过去，”汉娜的声音憋得紧紧的。“把我的杯子接过去。茶要泼出来了。我要笑了。可我笑不出来！”过了一会儿她喊道。“哦，往后我要是再也不会笑了，那我可怎么办呢？”
-
-“你是累坏了，”他说。
-
-===Original===
-“Yes, but it isn’t that.” She looked about her, seeking an explanation. “It must be because it isn’t really funny,” she said in a low, puzzled voice. “You see, I thought you were in love with Mrs. Ridding. I thought the cottage was for you and her.”
-
-“Good God!” Mr. Blenkinsop exclaimed in horror, and again Hannah had the sensation that her heart was shrinking to the size of a pea. He was kind to her, as he was kind to Mrs. Ridding, but this was what he thought of such love affairs as hers, and now she stood up with a deceptive briskness.
-
-“And that,” she said, in a hard voice, “just shows you what kind of a mind I’ve got. I suspect everybody else of what I did myself! And now I must go back, for Ruth may want me.”
-
-“She can’t want you as much as I do,” Mr. Blenkinsop said quietly, in unmistakable accents.
-
-===Chinese===
-“是啊，可不是为这个。”她朝四下里张望，要找出个缘由来。“一定是因为，这件事其实并不好笑，”她低低地说，声音里满心困惑。“你瞧，我原当你是爱上里丁太太了。我当那小屋是给你跟她置下的。”
-
-“我的天！”布伦金索普先生骇然失声，汉娜又觉出那种感觉，仿佛她的心正缩成一粒豌豆。他待她好，也正像他待里丁太太好；可是对她那一路的爱情，他心里原来是这样的看法。她当下站起身来，带着一副装出来的爽利劲。
-
-“这一层嘛，”她的声音硬起来，“正好叫你瞧瞧，我长的是一颗什么样的心。我自己做下的事，就疑心人人都做！好了，如今我可得回去了，露丝兴许用得着我。”
-
-“她要你，决计要不到我要你的地步，”布伦金索普先生轻轻地说，声口里再没有半点含糊。
-
-===Original===
-Hannah stood quite still. She clung to her coat, but it dropped out of her hand, and she said slowly, addressing the wall in front of her, “This isn’t true.”
-
-“Yes, it’s true,” he said. “That’s why I’ve been bothering about the Riddings, to do something I thought would please you. And if you’re going to say you don’t care about me﻿—”
-
-“But I’m not!” Hannah cried, with a wide, tremulous smile. “I’m not! Don’t talk to me for a little while. Don’t say anything,” she begged and Mr. Blenkinsop was obediently silent while she lay back in her chair, telling herself that the miracle she had believed in had really happened, it had really happened, it was here, in this room, but in a moment she started up again. “I’ll tell you what we’ll do. We’ll sell the cottage and give the money to the Riddings.”
-
-===Chinese===
-汉娜站着一动不动。她还死死攥着大衣，大衣却从手里滑落了，她慢慢地开口，对着面前的墙壁说：“这不是真的。”
-
-“是真的，”他说。“我这些日子为里丁一家操心奔走，就为的做一件我想着会叫你欢喜的事。你要是打算说你并不在乎我——”
-
-“可我不打算！”汉娜喊道，脸上绽开一个宽宽的、颤巍巍的笑。“我不！这一会儿先别跟我说话。什么都别说，”她央告着，布伦金索普先生便乖乖地没了声；她仰身靠回椅子里，告诉自己，她一直信着的那个奇迹当真应验了，当真应验了，就在这里，就在这间屋子里；可不多时，她又霍地直起身来。“我说，咱们这么办。把小屋卖掉，钱送给里丁一家。”
-
-===Original===
-“As a thank-offering!” he said.
-
-“Yes,” she said, rather wistfully, “if it seems like that to you. Well, you know everything about me.”
-
-“No,” he said, “and I don’t think I ever shall,” a speech more satisfying to Hannah than any more lover-like protestation.
-
-===Chinese===
-“权当谢恩的祭礼！”他说。
-
-“好，”她说，语气里颇有点怅惘，“既然在你看来是那么回事。好了，我的事你全知道了。”
-
-“不，”他说，“我想我永远也不会知道个全。”这句话落在汉娜耳中，比任何更像情话的表白都叫她受用。
-
-===Original===
-It was twelve o’clock when they walked down Beresford Road, and Hannah had no latchkey, and Mr. Blenkinsop was looking forward to his interview with Robert Corder. And, after all, Ruth need never know, Hannah thought, in great content, and Mr. Corder would be relieved of the responsibility of taking action, and Ethel would marry Mr. Pilgrim and, surely, Uncle Jim would rescue Ruth and Robert Corder would marry Patsy Withers and find her somewhat dull after the incalculableness of Miss Mole, and, for this misfortune, Lilla would find compensation in the disappearance of a cousin who would cause her no more anxiety. The miracle had happened and though, through the wonder of it, there were regrets for Ruth, Hannah had never been less inclined to doubt that everything was for the best.
-
-Can this be me? she asked herself. She had run up the road, two hours ago, in a drizzling rain and an unbearable loneliness, and now she had hold of Mr. Blenkinsop’s hand and the stars were shining.
-
-“We’ll go away,” he was saying, and she glanced up at him and wondered if, like herself, he saw something whimsical and unlikely in their love. She hoped he did not. She could trust herself to see it with other people’s eyes and laugh, with them, without doing it any injury, but, for him, she wished this happiness to be too solemn and beautiful for mirth.
-
-===Chinese===
-他们顺着贝雷斯福德路一路走来时，已是十二点钟；汉娜没有带门钥匙，布伦金索普先生正满心盼着同罗伯特·科德的那一场会面。而说到底，露丝根本不必知道，汉娜心满意足地想；科德先生从此卸下那副非有所行动不可的重担；埃塞尔会嫁给皮尔格林先生；吉姆舅舅呢，准会来把露丝搭救出去；罗伯特·科德会娶佩茜·威瑟斯，而在领教过莫尔小姐的深不可测之后，会觉得她有几分乏味；至于这个不幸，莉拉自会得到补偿——那个叫她悬心的表妹从此不见了，再不会叫她操一丝的心。奇迹当真发生了；虽然透过奇迹的光晕，也为露丝存着遗憾，汉娜却从来不曾像此刻这样笃信不疑：一切都是最好的安排。
-
-这是我么？她问自己。两个钟头以前，她顶着毛毛细雨，怀着难熬的孤独，一路奔上这条街；如今她手里握着布伦金索普先生的手，天上星光正亮。
-
-“咱们要远走高飞，”他这样说着；她抬头瞥了他一眼，心里疑惑，他是不是也同她自己一样，在这场爱情里看出几分古怪无稽、不大像真的意思。但愿他没有。借旁人的眼睛来看它，跟着旁人一道笑它，又不叫它受半点伤——这一层她信得过自己；可是在他跟前，她但愿这份幸福庄严、美丽得叫人笑不出声。
-
-===Original===
-“We’ll go away,” he said. “I’ll leave the bank. You’ve made me rather ashamed of the bank. It’s too safe.”
-
-“But I want safety now! That’s the worst of happiness﻿—it makes you want safety. We mustn’t want it. I’ve always been afraid of wanting too much,” she said.
-
-“Oh﻿—my poor heart!” Mr. Blenkinsop exclaimed in a broken voice, and stopped and stooped to kiss her.
-
-===Chinese===
-“咱们要远走高飞，”他说。“银行里的差事我辞掉。你叫我对银行有几分羞愧了。它太四平八稳。”
-
-“可如今我要的正是安稳！这就是幸福顶坏的地方——它叫人想要安稳。咱们不能要。我一向就怕要得太多，”她说。
-
-“哦——我可怜的心哪！”布伦金索普先生叫道，声音都哽住了；他停住脚，俯下身去吻她。
-
 ## XV / 第十五章
 
 ===Original===
@@ -4539,6 +4023,292 @@ Hannah looked disappointed. “I thought it was very funny at the time. I must h
 
 ===Chinese===
 “家里的秘密，家里的秘密！”汉娜说。“你的秘密我守住了，科德家的，我也要守住。”
+
+## XIX / 第十九章
+
+===Original===
+
+It was pleasant to see Ruth looking happier and Hannah subdued a sort of jealousy of Uncle Jim, whose advent had succeeded where her own presence had failed, and she determined to be happy too. It was pure wastefulness to spoil the present because the future might hold trouble, and everything conspired to help her. Ruth was less quarrelsome with Ethel, and Ethel, perhaps exhausted by her outburst, seemed more peaceful and more enthusiastic about the club, though Doris had definitely deserted it in favour of her young man. There were Christmas festivities to be arranged, both there and at the chapel and, when she chose, Ethel could be as thorough in her work as in her grief. Hannah herself had more than enough to do with her own preparations, but she found time for a visit to Mr. Samson, now and then. That disreputable-looking old gentleman, who seemed to have been all over the world and to have tried all trades, who distrusted all men and most women with a good-humoured cynicism, whose chief prejudice was against parsons of every denomination and who had settled down in Beresford Road as though in obedience to some unsuspected craving for respectability, was the perfect antidote to Robert Corder. He was, in fact, in many ways, what Hannah would have been if she had been a man, and in his freedom from any received set of opinions, in his loose, but not offensive, tongue, in the stories he told her and, above all, in his appreciation of herself, she found a relief which, no doubt, had its subtle effect on the Corder household. Her demon of mischief, getting its exercise in talking to Mr. Samson and provoking his thick chuckle of amusement, had a less persistent desire to tease Robert Corder. It was impossible to resist puzzling him when the opportunity came, but she did not go out of her way to do it, and she could feel that he was inclining to think of her as the right woman in the right place. This, in itself, was irritating, but the contrast between his view and Mr. Samson’s, between the careful face Robert Corder knew and the one she could show Mr. Samson, between the self-conscious propriety of the minister and the old man’s lively disregard of it, was a secret delight. If Mr. Samson’s stories were true, he had known many women intimately; he talked of marriage with knowledge, though he did not mention a wife, and whatever his experiences had really been, they had produced what, to Hannah, seemed a sane apprehension of the relationship between men and women, giving due, and often humorous, importance to its physical side, but accepting it as naturally as he accepted food, and refusing to make a definite cleavage between male and female, anywhere. Mr. Samson, clearly, had not deliberately thought this out, nor did he express his opinions: like his red, puffy face and his wicked old eyes, they were the fruit of life as he had lived it, and though the fruit was ripe, it was not rotten. Ruth need have had no fear of him; indeed, as Hannah discovered, she had every cause to trust him, and Hannah herself could enjoy his approval of her remarkably neat legs and feet without feeling obliged to assure him of her inherent modesty. Hannah had no modesty in Robert Corder’s sense which implied a perpetual and restraining consciousness of her sex. She was not anxious to forget it; she was as feminine as anyone else and she had suffered too much from being treated as a machine, but she was a human being more abundantly than she was a woman, and this was what Mr. Samson understood.
+
+===Chinese===
+
+看到露丝神情开朗起来，是桩愉快的事；汉娜压下了一股对吉姆舅舅的近乎嫉妒的情绪——他的驾到，做到了她亲自到场也做不到的事——并且决意自己也快活起来。只因将来或许藏着麻烦就糟蹋了眼前，纯属浪费；何况万事万物又都齐心来成全她。露丝同埃塞尔不那么爱吵嘴了；埃塞尔——兴许是那一场发作把她耗空了——显得心平气和了些，对少女俱乐部也热心了些，尽管多丽丝已断然弃它而去，投奔她那位小伙子去了。圣诞的庆祝要操办，俱乐部和礼拜堂两处都有；而埃塞尔只要愿意，做起事来可以同她悲伤一样彻底。汉娜自己单是备办各色事情就已经忙不过来，却还是时不时挤出工夫，去桑普森先生那儿走一趟。那位看上去就不甚体面的老绅士，似乎走遍了天涯海角、试遍了百样行当；他怀着一种乐呵呵的愤世嫉俗，对一切男人概不信任，对多数女人也不信任；他的头一桩成见是冲着各宗各派的牧师去的；而他偏偏在贝雷斯福德路安顿下来，倒像是遵从了某种连自己都未曾察觉的、对体面生活的渴念——对于罗伯特·科德，他正是一剂完美的解药。说实话，在许多方面，他就是汉娜若是生为男人便会成为的那个人：不受任何现成的一套见解束缚，言谈放诞却不伤人，加上讲给她听的那些故事，尤其是他对她本人的赏识——她从中得到一种宽解，而这宽解，无疑对科德一家也起了微妙的作用。她那促狭魔鬼，在同桑普森先生说话中得到了操练，还逗得老人粗声粗气地呵呵直乐，便不再那么执着地要来捉弄罗伯特·科德了。机会送到眼前，要不作弄他一作弄，是办不到的；可她也不特意寻隙，而且她感觉得到，他正渐渐倾向于把她看作放在合适位置上的合适女人。单是这一层就够叫人恼火了，可他眼中的她同桑普森先生眼中的她之间的对照——罗伯特·科德熟悉的那张小心翼翼的脸，同她可以亮给桑普森先生的那张脸之间的对照——牧师先生那副端方自持的做派，同老先生对这做派活活泼泼的蔑视之间的对照——却是一桩秘而不宣的乐子。倘若桑普森先生讲的那些故事句句是真，他曾同许多女人有过知根知底的交往；他谈起婚姻来是有阅历底子的，虽然从不提起自己有过妻子。而无论他的经历究竟如何，这些经历在他身上酿成的，是——在汉娜看来——一种对男女关系的健全把握：给其中的肉体一面以应有的、且往往带几分诙谐的看重，却又像他受用饭食一样自然地接受它，并且死活不肯在任何一处给男人和女人划出一条截然的分界。桑普森先生显然不曾存心把这套道理想个通透，他也不发表什么主张：如同他那红涨的松泡脸、他那双透着邪气的老眼睛，这些主张是他那般活法结出的果实；果子虽然熟透了，却没有烂。露丝原不必怕他；实际上，汉娜发现，她有十足的理由信任他。而汉娜自己，受用他对她那双利落得出奇的腿脚的赞美，也无须向他申明自己天生端庄。罗伯特·科德意义上的端庄，意味着时时刻刻惦着自己的女人身份、并且受它拘束——这样的端庄，汉娜没有。她并不急于忘记自己是女人；她和随便哪一个人一样有女人气，被人当作机器使唤，她也吃够了苦头；只是她之为“人”，更甚于她之为“女人”——这一层，桑普森先生懂得。
+
+===Original===
+
+She had her superstitious moments when she feared she had too many sources of happiness. She had the friendship of Wilfrid and Ruth and Mr. Samson, she was looking forward to the arrival of Howard and Uncle Jim, and she had Mr. Samson’s stories to remember and her own to concoct. These were a pleasant accompaniment to her household tasks. She could read when she was in bed, and she read late into every night at the expense of Robert Corder’s candles, but while she stoned the raisins for the Christmas puddings, dusted or darned, she was busy with her own romances in which sometimes Robert Corder and his wife, sometimes the bold buccaneer and herself were the chief actors or, more often, Mr. Blenkinsop struggled with the puzzling emotions she had created for him. She took most pleasure in the Blenkinsop story, for she could make it either comic or pathetic, and Mr. Blenkinsop was a subject to her taste. She could see the man who believed in safety being drawn into those dangerous, dim regions of pity where, as he groped his way, he would suddenly find himself on the frontier of a world still more dangerous and more attractive. As Mrs. Gibson said, he had a kind heart and it was touched by that spectacle of a slip of a girl pretending she had no troubles. Hannah, too, felt every admiration for Mrs. Ridding, but Mrs. Ridding had a baby, and a neurotic husband was a price worth paying for it. For the sake of one good baby, Hannah would have paid more than that and there were times when she felt vexed with Mr. Blenkinsop. Because Mrs. Ridding was the first woman of his acquaintance who had faced a difficult situation bravely, he would naturally think she was the only one there was and, flattered by the belief that he had made this discovery for himself, he was ready to credit her with every other good quality, as a man, finding a new continent, would refuse to see a fault in it. She could now understand his resentment at the unnecessary preservation of Mr. Ridding, yet﻿—here was the vicious circle again﻿—if Mr. Ridding had been left to die, Mrs. Ridding would, in all likelihood, have disappeared from Prince’s Road or, if she had remained, Mr. Blenkinsop would have considered her fortunate and taken no further interest in her, and it seemed to Hannah that her own mistake in life, always had been, and still was, her refusal to feel any sorrow for herself or to suggest herself as a subject for sorrow in other people. In her attempts to attract Mr. Blenkinsop’s attention, with sprightliness, intellect and ignorance, she had omitted the one method which would have been successful. Then she caught sight of her image in the glass and remembered that pathos without beauty is merely irritating, that a woman with a long nose could not be touching in her sadness, and at this point she neglected her stories for philosophical speculations on the effect of noses on destiny. In women, the perfect nose, in its appearance and its effects, was rather delicately cut, and very delicately tilted, while the suspicion of a droop had a tendency to produce tragedy unless its owner was a determined person, like herself. She had no theories about men’s noses. In the comparative unimportance of a man’s features, she reluctantly found proof of some sort of superiority in the other sex, and when she tried to remember the details of Mr. Blenkinsop’s face, she could recall no more than a clear skin, an impression of solid worth and a pair of spectacles.
+
+===Chinese===
+
+她也有迷信的时刻，生怕自己幸福的源头是不是太多了些。她有威尔弗里德、露丝和桑普森先生的情谊；她盼着霍华德和吉姆舅舅的到来；她还有桑普森先生的故事可供回味，也自有她自己的故事可以编造。操持家务时，这些是愉快的伴奏。躺在床上，她还能看书，而且每夜都看到深夜，烧的尽是罗伯特·科德的蜡烛；可为圣诞布丁给葡萄干去核的时候，掸尘的时候，织补的时候，她正忙着经营自己那些罗曼司：戏里的主角，有时是罗伯特·科德和他的妻子，有时是那胆大的海盗和她自己；更多的时候，则是布伦金索普先生在她替他设下的种种莫名的情愫里挣扎。布伦金索普的这段故事给她最大的乐趣，因为她爱把它写成喜剧也行、写成哀情也行，而布伦金索普先生本人正是一个合她口味的题目。她看得分明：这个信奉安稳的人正被一步步引进怜悯的那片昏暗而危险的境地，他在那里摸索着走，会蓦然发觉自己已站在一个更危险、也更有魅力的世界的边界上。诚如吉布森太太所说，他有副好心肠，也叫那光景打动了：那么单薄的一个人儿，偏要装作没有半点烦难。汉娜对里丁太太也一样敬佩到十分；可里丁太太有个孩子，为着孩子，一个神经质的丈夫算是值得付的价钱。为着一个好孩子，汉娜肯付比这更高的价；因此，有时候她也免不了对布伦金索普先生恼火。因为里丁太太是他相识的女人中头一个勇敢直面困境的，他自然就当她是天下仅有的一位；又因为相信这发现全出自自己的眼力而暗暗受用，他乐于把其余种种好品性一股脑儿记在她名下——好比一个人发现了一片新大陆，便不肯在新大陆上看出一丝毛病。如今她能懂得他为什么愤愤不平，觉得里丁先生那条命救得多余；然而——恶性循环又转回来了——当初若听凭里丁先生死去，里丁太太多半也就从王子路上消失了；纵然留下，布伦金索普先生也会认定她是幸运儿，不再对她多看一眼。在汉娜看来，自己一生的错处——从前始终是，如今仍然是——就在于她从不肯为自己悲苦，也从不肯把自己当作可供悲苦的题目，呈到别人眼前。她施展活泼、才智与无知，想引布伦金索普先生注意，却偏偏漏掉了那唯一能奏效的法子。跟着她瞥见镜子里的自己，想起哀婉若无美貌相佐，只会惹人生气；长鼻子的女人，纵然悲伤也动人不得；打这儿起，她把那些故事搁在一边，对起鼻子如何支配命运来，做起了哲学玄想。女人的完满鼻子，无论就模样还是就功效而论，都该是雕琢得相当精巧、翘起得极有分寸的；若鼻尖稍露一点下垂的意思，便有酿成悲剧之嫌，除非鼻子主人是个拿得定主意的人，比如她自己。男人的鼻子，她没有立过什么理论。男人的五官比较地无足轻重，她不情愿地从中看出了对方那个性别某种优越性的证据；而她竭力回忆布伦金索普先生面孔的细部时，能想起来的不过是干净的皮肤、一种厚重可靠的印象，外加一副眼镜。
+
+===Original===
+
+She was as glad, then, as she was astonished, when, on another Wednesday night, he gave her an opportunity to look at him. She was alone in the house, for Ruth was at some school festivity and Hannah was working at a party frock which was to be a surprise for her. One of Ruth’s objections to the Spenser-Smiths’ parties was the inadequacy of her clothes and the grandeur of Margery Spenser-Smith’s, and Hannah, who had known worse than inadequacy in her own, was determined that her child should be as prettily dressed as Lilla’s.
+
+She frowned at the interruption when the bell rang, but she smiled when she saw Mr. Blenkinsop. “You have a very bad memory,” she told him. “It’s Wednesday night and Mr. Corder isn’t in.”
+
+“Is anyone else at home?” he enquired.
+
+“Only me,” Hannah said. “Would you like to leave a message?”
+
+===Chinese===
+
+于是，在另一个星期三晚上，当他给了她一个好好端详他的机会时，她又惊又喜。屋里只有她一个人：露丝去参加学校什么庆祝活动了，汉娜正赶做一件赴会的连衣裙，那是要给她个惊喜的。露丝对斯宾塞-史密斯家的晚会老大不情愿，理由之一是自己的衣裳太不像样，而玛杰丽·斯宾塞-史密斯（Margery Spenser-Smith）的衣裳又那样华贵；汉娜自己当年在衣裳上尝过的，比“不像样”还要糟得多，因此打定了主意：她的孩子也要打扮得同莉拉的一样漂亮。
+
+门铃响起来，她对着这不合时宜的搅扰皱了皱眉，可一见来的是布伦金索普先生，便笑了。“你的记性真够呛，”她对他说，“今天是星期三晚上，科德先生不在家。”
+
+“家里还有别人吗？”他问。
+
+“只有我，”汉娜说，“你要留个话吗？”
+
+===Original===
+
+“I’d rather come in, unless I shall be in the way.”
+
+“Not at all, and if you’re handy with your needle, I can give you plenty to do. But I expect,” she said, looking at him gravely, “you can’t manage anything more complicated than buttons.”
+
+“I haven’t even got a needle. Mrs. Gibson makes that unnecessary.”
+
+“Mrs. Gibson spoils people. You’ll miss her when you leave her.”
+
+In the act of following Hannah into the dining-room, Mr. Blenkinsop stood still. “Who said I was going to leave her?”
+
+“There was a murmur about it, wasn’t there? A kind of subterranean growl? Come and sit down. And I thought you might have come to the conclusion that it was the best thing to do. If I had a little capital, I’d start a boarding house, for what they call single gentlemen, myself, and I’d look after you like a mother, Mr. Blenkinsop.”
+
+===Chinese===
+
+“我宁可进来坐坐，除非我会碍你的事。”
+
+“一点也不碍事；再说，你的针线要还使得，我有的是活儿派给你。不过我看哪，”她一脸郑重地看着他说，“比钉纽扣再复杂些的活儿，你是对付不来的。”
+
+“我连针也没有。有吉布森太太在，就用不着了。”
+
+“吉布森太太把人惯坏了。等你离开她，你会想她的。”
+
+他正要随汉娜走进餐室，却站住了。“谁说我要离开她来着？”
+
+“这事儿外头不是有过一点嘀咕么？地底下那种呜呜的低吼？来，坐下。我还当你已经想明白了，觉得离开她才是上策呢。我要是有几个小本钱，就自己开一家寄宿公寓——专做人们所说的单身绅士的生意——像母亲一样照应你，布伦金索普先生。”
+
+===Original===
+
+“But I haven’t the slightest intention of leaving Mrs. Gibson.”
+
+“Oh, well, Mr. Blenkinsop, you’re the best judge, of course,” she said primly, picking up her sewing.
+
+“Certainly I am,” he said stoutly. “And as for starting a boarding house, that would be a very silly thing to do.”
+
+“Why? If I can manage this family,” Hannah said impressively, “I should make child’s play of the single gents.”
+
+“You’re too young,” Mr. Blenkinsop said, frowning a little.
+
+“Young!” Hannah’s laughter, the sound which had silenced Wilfrid’s whistling as he came down the street, was like a mockery of her own derision. “Why, how old do you think I am?”
+
+===Chinese===
+
+“可我压根儿没有离开吉布森太太的意思。”
+
+“哦，好吧，布伦金索普先生，你最会判断，自然，你最会判断，”她端起架子说，拾起了针线。
+
+“我当然最会判断，”他硬邦邦地说，“至于开寄宿公寓，那是再蠢不过的事情。”
+
+“怎么蠢？我若是管得下这一大家子人，”汉娜说得煞有介事，“管起那班单身先生来，还不当它儿戏一般。”
+
+“你太年轻，”布伦金索普先生说，微微皱起了眉。
+
+“年轻！”汉娜放声笑了——那曾在威尔弗里德沿街走来时止住他口哨的笑声，此刻听来倒像是对她自己的讥诮再作一回嘲弄。“哟，你当我多大岁数？”
+
+===Original===
+
+“About my own age, I suppose.”
+
+Hannah shook her head. “Centuries older, Mr. Blenkinsop. Perhaps only a few years, as we count time, but while you’ve been behind your bars in the bank I’ve been pushing my way into other people’s houses and being pushed out again. Great fun!” she added hastily. “I’d rather be allowed to run wild and pick up my living than be kept in your gilded cage. And the only thing I don’t like about Mr. Samson﻿—.”
+
+“Who’s Mr. Samson?”
+
+“Nobody seems to know Mr. Samson and he’s an extraordinary character. I really think I like him as well as Robert Corder,” Hannah said thoughtfully. “But he keeps birds in cages, and you know about the robin redbreast in a cage, don’t you, Mr. Blenkinsop? He puts all Heaven in a rage and that’s how I feel when I think of you in the bank. From the first moment I saw you, looking through the kitchen window﻿—I’m sorry, I didn’t mean to refer to that again﻿—you reminded me of a bird. My favourite bird,” she said, but she would not tell him what that was and, as she looked at him, she decided that he was not so owlish as she had thought. The spectacles gave him most of his solemnity, his firmly shut mouth seemed to mark his determination to support them, and Hannah wished she dared ask him to take them off.
+
+“You talk a lot of nonsense, don’t you?” he asked patiently. “Does Mr. Corder understand it?”
+
+“I shouldn’t think of trying to find out,” she replied. “Mr. Corder’s mind moves in different spheres from mine and I just accept the fact.”
+
+===Chinese===
+
+“我猜，跟我差不多的年纪吧。”
+
+汉娜摇摇头。“老上几百岁呢，布伦金索普先生。照我们计算光阴的法子，兴许只差这么几年；可这些年头，你关在银行你那铁栏杆后头，我却是一回回挤进人家家里，又给挤了出来。有趣极了！”她慌忙找补一句。“我宁可由着我野马似的跑、东拣西凑地糊口，也不愿给圈进你那镀金的笼子。桑普森先生只有一样叫我看不惯——”
+
+“桑普森先生是谁？”
+
+“好像谁都不认识桑普森先生，他是个奇人。说真的，我觉得我喜欢他不亚于喜欢罗伯特·科德，”汉娜若有所思地说，“可他把鸟关在笼子里。你可知道那只关在笼里的红胸知更鸟的典故吧，布伦金索普先生？它一进笼，整个天堂都要震怒；我一想到你坐在银行里，就是这份心情。从我头一眼望见你起——隔着厨房窗子望进去的那一回，对不起，我不是存心又提这桩的——你就叫我想起一只鸟。我最喜欢的那一种，”她说，却死活不肯告诉他是哪一种。她端相着他，断定他并不像她原先想的那样一副猫头鹰神气。他那份庄重，多半是那副眼镜给的；他紧闭的嘴，仿佛表明他铁了心要撑住这副眼镜；汉娜直恨自己不敢开口请他把眼镜摘下来。
+
+“你净说些没影儿的话，是不是？”他耐着性子问，“科德先生听得懂吗？”
+
+“我连想都没想去弄清楚，”她答道，“科德先生的头脑，同我的运行在不同的天域里，这个事实我照单全收就是了。”
+
+===Original===
+
+She smiled trustfully at Mr. Blenkinsop, who said, “I should hope it does.”
+
+“So does Mr. Corder,” Miss Mole said demurely and, to her great surprise, Mr. Blenkinsop let out a modest burst of laughter.
+
+“I didn’t know you could do it,” she said.
+
+“What?” Mr. Blenkinsop asked, preparing to be affronted.
+
+“I didn’t know you could laugh and I don’t know why you did.”
+
+“Because you meant me to,” he said mournfully, “and I haven’t had many chances.”
+
+===Chinese===
+
+她朝布伦金索普先生信赖地一笑。他说：“理当如此。”
+
+“科德先生的头脑也是如此，”莫尔小姐端端正正地说。使她大为惊异的是，布伦金索普先生竟放出一小阵很有分寸的哈哈。
+
+“我不知道你还会这个，”她说。
+
+“什么？”布伦金索普先生问，先就摆好了要动气的架势。
+
+“我不知道你会笑，也不知道你方才为什么要笑。”
+
+“因为你存心叫我笑，”他怏怏地说，“再说，这样的机会我也一向不多。”
+
+===Original===
+
+“You should make them.”
+
+“And I’m worried.”
+
+“Ah!” Hannah said. “Can’t you balance the cash properly, or whatever it is you do in a bank?”
+
+“I can’t balance Mr. Corder’s religious views with my own.”
+
+“Is that all? Who could? I shouldn’t worry about that. I doubt whether he knows what his are.”
+
+“But I’m a member of his church.”
+
+===Chinese===
+
+“机会该自己造。”
+
+“再说我在发愁。”
+
+“啊！”汉娜说，“怎么，现金的账轧不平了，还是你们银行里那点营生干不利索？”
+
+“我轧不平的是科德先生的宗教见解同我自己的见解。”
+
+“就为这个？谁轧得平？这愁不必发。只怕连他自己都不知道他那套见解是些什么。”
+
+“可我是他教会的会众。”
+
+===Original===
+
+“You can retire, I suppose?”
+
+“I’m going to,” said Mr. Blenkinsop. “When my mother was alive, I let things drift. It didn’t seem worth while to upset her, but lately I’ve come to the conclusion that I’m not honest. The last sermon I heard him preach, on the subject of marriage, well, to put it plainly, it made me sick.”
+
+“Too lax?” Hannah suggested.
+
+“Too idiotic,” Mr. Blenkinsop said resignedly, and Hannah, taking a long time over her next stitch, asked carefully, “When was it? I must have missed that one.”
+
+“Oh, one evening, a few weeks ago.”
+
+“I see,” Hannah said, and she paused in her work to connect Mr. Blenkinsop’s views on marriage with the complicated love affair of which she suspected him. “And you’ve come tonight to tell him what you think.”
+
+===Chinese===
+
+“退出来总可以的吧？”
+
+“我正要退，”布伦金索普先生说，“我母亲在世的时候，我听凭事情拖着；为了让她心绪不宁，似乎不值得。可近来我得出了一个结论：我不诚实。上一回听他讲道，题目是婚姻——唉，直说了吧，听得我直恶心。”
+
+“太宽了？”汉娜猜道。
+
+“蠢透了，”布伦金索普先生听天由命地说。汉娜把下一针纳了好半晌才纳下去，小心地问：“那是什么时候？这一回我必定是错过了。”
+
+“哦，几个礼拜前的一个晚上。”
+
+“原来如此，”汉娜说，手里的活儿停了一停，把布伦金索普先生对婚姻的见解，同她疑心他陷进去的那桩纠葛的爱情对上了号。“这么说，你今晚就是来把你的想法当面告诉他的。”
+
+===Original===
+
+“No. I don’t want to lose my temper. I’m going to write to him. Argument would be a waste of time.”
+
+“Well, I’m glad you’ve warned me. It will be a stormy day, I’m afraid.”
+
+“Will it really? I’m sorry. But don’t you think I ought to do it?”
+
+“I don’t feel so keenly as you do about marriage, Mr. Blenkinsop.”
+
+“I didn’t say I felt particularly keenly.”
+
+“No, you didn’t say so,” Hannah said, with an irritating smile.
+
+===Chinese===
+
+“不是。我不想发脾气。我要写信给他。争辩是白费时间。”
+
+“那好，多亏你先给我通了气。那一天只怕少不了一场风暴。”
+
+“真的会？我很抱歉。可你不觉得我应当这么做吗？”
+
+“婚姻这件事，我没有你感受得那么切肤，布伦金索普先生。”
+
+“我没说我感受得特别切肤。”
+
+“是啊，你是没说，”汉娜说，脸上带着叫人来火的笑。
+
+===Original===
+
+“That simply happened to be the subject that brought things to a head. I differ fundamentally from Mr. Corder and the doctrines he has to teach.”
+
+“Exactly,” Hannah said, “so you’d better declare your independence as quickly as possible. You’ll feel more comfortable, won’t you? How’s the chess getting on?”
+
+“I knew you’d ask that, sooner or later,” he said, trying not to smile.
+
+“And the country walks?” Hannah persisted, “You want to hide your light under a bushel, but Mrs. Gibson brings it out. You’re doing good by stealth and blushing to have it known.”
+
+“No,” said Mr. Blenkinsop with an effort, “I’m afraid my motives are not altogether unselfish,” and he looked as if he would have said more if he had not heard someone entering the hall.
+
+Hannah hastily put away her sewing and wished she could do the same with Mr. Blenkinsop. “Every room,” she said, looking at him with twinkling eyes, “ought to have two doors. If this is Mr. Corder, what are you going to do?”
+
+===Chinese===
+
+“那不过是碰巧成了把事情逼到摊牌地步的题目罢了。我同科德先生、同他不得不传的那些教义，有着根本的分歧。”
+
+“一点不错，”汉娜说，“所以你顶好尽快宣布独立。这样你会自在些，对不对？棋下得怎么样了？”
+
+“我就知道这个问题你早晚要问，”他说，竭力忍住不笑。
+
+“还有乡间散步呢？”汉娜追着问，“你想把自己的光藏在斗底下，可吉布森太太偏叫它亮出来。你这是暗中行善，又臊得怕人知道。”
+
+“不，”布伦金索普先生费了番劲才说出口，“只怕我的动机并不全然无私，”他看上去还有下文，却听见有人进了门厅。
+
+汉娜急忙把针线收起来，心想布伦金索普先生要是也能这么一收就好了。“每一间屋子，”她说，眼睛里闪着光，“都该有两扇门。要是来的是科德先生，你打算怎么办？”
+
+===Original===
+
+“I shall say good evening and walk out.”
+
+“And what about me?”
+
+“You?”
+
+“He won’t approve of finding a young spinster like me alone in the house with a single gent.”
+
+“Then he’ll have to put up with it,” Mr. Blenkinsop said, and Hannah was telling him that so bold a spirit was wasted on a bank when Robert Corder opened the door.
+
+===Chinese===
+
+“我说一声晚上好，然后走出去。”
+
+“那我呢？”
+
+“你？”
+
+“让他撞见一个我这样的年轻老姑娘，同一个单身先生单独待在屋里，他会看不惯的。”
+
+“那他也只好忍着，”布伦金索普先生说。汉娜正告诉他，这样一副胆魄给银行使唤真是屈才，说话间罗伯特·科德推开了门。
 
 ## XX / 第二十章
 
@@ -5824,168 +5594,6 @@ He looked at her bare head, at the parcel in her hand, and for the first time, h
 
 “他声名狼藉么？我看他是寂寞，他想科德太太呢。她从前是按时去看他的，你知道——一星期至少一回，”汉娜说着，上楼去了，像一只喜鹊，要把她的花边同她那卷中国绸缎一并藏好；可是人还没到房里，胜利的滋味已经丢下她走了。她受了无理的申斥，受了撩拨；可是，叫这个人受一道伤，值得么？况且，她一直在巴望这么个机会，她害臊了。她奔过丘陵草原，是来给这些人效一份劳的，因为这份劳是她乐于效的；她又一次纵容了自己，结果种下的祸，比她挡下的祸还多。她口口声声那样系心的和睦与亲善，叫她亲手置于险境；她还在一个人的心里埋下一枚小小的倒钩，伤口说不定要在那里溃烂——而对于这个人，她偏偏存心只肯知道他最坏的一面。
 
-## XXIX / 第二十九章
-
-===Original===
-
-After supper, one of those little rumours, which start mysteriously and surprise no one so much as the people to whom they refer, began running about Mrs. Spenser-Smith’s drawing-room. For a skilfully long time she pretended not to hear it, but the moment arrived, and it was hastened by Ernest’s clumsy kindness, when it was impossible to resist the knowledge that Mr. Pilgrim could recite. Solo performances were against her rule. She knew what sort of talent the members of the chapel possessed, its devastating effect on the gaiety of her parties and the little jealousies that could arise, but Mr. Pilgrim was a newcomer, invited, as a lonely bachelor, at Ernest’s particular desire, and though she doubted his ability and disliked singling him out for honour, she could not refuse the eager requests of those ladies, of all ages, who were thrilled by the presence of another and a new minister and begged her to let him recite, nor could she ignore Ernest’s open persuasions of the apparently reluctant Mr. Pilgrim. It was noticeable that no other male voice joined in the solicitations, and that even the thinnest-necked of the young men, to whom a minister was a natural object of veneration, put his back against the wall and settled his features into an expression he hoped they would be able to maintain.
-
-Hannah longed for Wilfrid but, lacking him, she found some consolation in watching Uncle Jim’s unguarded look of amazement and Robert Corder’s earnestness to do as he would be done by, and when she met the eyes of Samuel Blenkinsop, who stood among the other young men against the opposite wall, she felt that she was more than compensated for the loss of Wilfrid. Mr. Blenkinsop was looking at her with a solemn dismay, as though she was his only hope in this calamity, and though she had not much time to give to anyone, being anxious not to miss a word or a gesture of Mr. Pilgrim’s performance, or to lose one drop of her revenge for his persistence in dogging her with glances all the evening, it was very pleasant to know that it was her eye Mr. Blenkinsop had sought.
-
-Mr. Pilgrim was a tragedian and he did not spare himself. The long poem he recited was all too short for the enraptured Hannah, and if the clapping at the end did not express a correspondence with her own feelings, Mr. Pilgrim was not a prey to doubts. He wiped his face with the freedom of the man who has obviously done his utmost, and Mrs. Spenser-Smith managed, with great adroitness, to start another game as she went forward to thank him. Ethel was thanking him already; she had no doubts either, but, for the first time in the history of Mrs. Spenser-Smith’s parties, there were no charades. The games went merrily on until Miss Patsy Withers’s elder sister was whispered towards the piano and the opening bars of Sir Roger de Coverley were played. Robert Corder partnered Mrs. Spenser-Smith, Ernest tucked the hand of the shabbiest of the spinsters under his kind arm and seemed to regret that he could not take care of all the other women who were not wanted, and Hannah, smiling gaily at him as he passed and trying to look as though she did not want to dance, saw Ethel beaming in her place opposite to Mr. Pilgrim and Ruth happy with her Uncle Jim.
-
-===Chinese===
-
-晚饭后，一桩小流言开始在斯宾塞-史密斯太太的客厅里悄悄传开——这类流言总是神秘地兴起，而最觉意外的，莫过于它所议论的那个人自己。她假装没有听见，手法高明，足足装了好长一阵，可那一刻终究到来——欧内斯特笨手笨脚的好意还替它催了速——到了这一刻，皮尔格林先生会朗诵这件事，再也没法装不知道了。独脚表演，向来犯她的规矩。礼拜堂会众有怎样的才能，她心里有数：那才能毁起她家宴会的欢乐来是什么光景，会惹起怎样的小小醋意，她全知道；可皮尔格林先生是新客，是个孤零零的单身汉，又是看在欧内斯特特别央求的份上才请来的；她虽疑心他未必有这份本事，也不乐意单单把他一位抬出来领荣耀，却推不掉那些女士——老少俱全——的热切央求：又添了一位牧师，而且是位新来的，她们激动不已，求她让皮尔格林先生朗诵一段；她也抹不开欧内斯特的情面——他正公开劝驾，劝那位一脸不情愿的皮尔格林先生。值得注意的倒是：男宾中间没有第二个声音加入这番恳请；连年轻人里脖颈最细瘦的那一位——牧师于他原是天生的崇敬对象——也把背脊抵上墙，把五官调理成一副神色，只盼这副神色到时候还撑得住。
-
-汉娜思念威尔弗里德；可他不在跟前，她也有安慰可寻：看吉姆舅舅那张不设防的惊愕面孔，看罗伯特·科德一心要“己所欲，施于人”的那副正经劲儿；待到她同塞缪尔·布伦金索普的目光遇上——他同别的小伙子一起靠墙站在对面——她便觉得，失去威尔弗里德的损失，得到的补偿绰绰有余。布伦金索普先生正望着她，一脸郑重其事的惶恐，仿佛这场大难里，她是唯一的救星。她本没有多少工夫匀给任何人——皮尔格林先生的表演，一个字、一个手势她都不肯错过；他一整晚死缠着朝她递眼色，这笔账她一滴也不肯少报——可知道布伦金索普先生寻的正是她的眼睛，实在叫人受用。
-
-皮尔格林先生是位悲剧演员，而且毫不吝惜自己。他朗诵的那首长诗，在听得心醉神驰的汉娜听来，嫌短了；散场时的掌声若与她的心情报不上账，皮尔格林先生自己可是毫不疑心的。他抹了把脸，那份自在，一看便知是尽了全力的人才有的；斯宾塞-史密斯太太一面迎上前去道谢，一面手腕极巧地起了一个新游戏。埃塞尔已经在谢他了；她也毫无疑心。只是，斯宾塞-史密斯家设宴以来的头一遭，字谜游戏没有露面。余兴高高兴兴地进行下去，直到有人对佩茜·威瑟斯小姐的姐姐耳语了几句，把她劝到钢琴前，《罗杰·德·科弗利爵士》舞曲（Sir Roger de Coverley）的头几个小节弹响了。罗伯特·科德请了斯宾塞-史密斯太太做舞伴；欧内斯特把那位衣衫最寒酸的老小姐的手拢进他仁慈的臂弯，看那样子，只恨不能把其余没人要的女士们也一并照应过来；汉娜在他经过时冲他笑吟吟地一望，竭力摆出一副并不想跳舞的神情，又看见埃塞尔容光焕发地站定在皮尔格林先生对面的位置上，露丝偎着吉姆舅舅，满心欢喜。
-
-===Original===
-
-“Could you bear it?” Mr. Blenkinsop asked her crossly.
-
-“I should love it.”
-
-“I generally get away before this begins, I feel such a fool, capering down the room with my hands out.”
-
-===Chinese===
-
-“你就受得了吗？”布伦金索普先生没好气地问她。
-
-“我爱还来不及呢。”
-
-“往常还没到这一节我就先溜了。伸着两只手，满屋子蹦蹦跳跳，觉得自己傻透了。”
-
-===Original===
-
-“From *capra*, a goat,” Hannah murmured to herself. “But if we’re capering together﻿—”
-
-“That’s what I thought,” he admitted gloomily. “Is there any chance of walking home with you? It would do me good to talk to somebody about that recitation.”
-
-“Somebody?” Hannah said sharply. “Try Mrs. Ridding. Yes, try her as a sort of test. There ought to be a preliminary examination for every vocation, you know, and if she fails in the subject of Mr. Pilgrim, I should plough her altogether.”
-
-===Chinese===
-
-“*capra*，山羊，”汉娜低声自语。“不过要是我们一块儿蹦——”
-
-“我就是这么打算的，”他闷闷地承认。“有没有可能同你一路走回去？同什么人聊聊那场朗诵，对我大有好处。”
-
-“什么人？”汉娜尖刻地说。“去试试里丁太太。对，拿她当一回测验。你知道，不论哪门志业，都该先来一场预考才是；她若是《皮尔格林先生》这门科目不及格，我就判她整个儿落第。”
-
-===Original===
-
-“I don’t know what you’re talking about,” Mr. Blenkinsop said with a trace of sulkiness, as they took their places for the dance.
-
-“And anyhow,” Hannah bent towards him to whisper, “Mr. Corder doesn’t approve of followers. It would embarrass me to be escorted across the Downs by a single gent. I have to pay for my pleasures, Mr. Blenkinsop!”
-
-There was more annoyance than amusement in his smile. Apparently this sort of banter was not to his taste and, either in expression of his disapproval, or in deference to her wish, there was no sign of him when the Beresford Road party started across the Downs followed by Mrs. Spenser-Smith’s regret that, for some unexplained reason, she could not send them in the car.
-
-===Chinese===
-
-“我不知道你在说什么，”两人各自就位准备起舞时，布伦金索普先生带了点怄气地说。
-
-“再说，”汉娜朝他俯过身去低语，“科德先生不喜欢有人追我。让一位单身绅士护送着过丘陵草原，我可要难为情的。我的乐子，都是要付代价的，布伦金索普先生！”
-
-他笑容里的恼意多过笑意。显然，这一路打趣不合他的胃口；也不知是为了表示不赞成，还是尊了她的心愿，贝雷斯福德路一行人动身过丘陵草原时，已经不见他的影子；随后是斯宾塞-史密斯太太的遗憾：不知什么缘故，她没法派汽车送他们一程。
-
-===Original===
-
-They went in pairs, like a girls’ school; Uncle Jim with Howard, and Ethel and Ruth in an accidental companionship which left their father with Miss Mole.
-
-“This is the first time we have not had charades,” he burst out, like a disappointed child. “I can’t remember one of Mrs. Spenser-Smith’s parties when we haven’t had charades after supper. We choose a word, Miss Mole, and as I am always expected to be the leader of one of the sides, I’d given a little thought to the matter, to save time. I don’t grudge that and the whole thing is of no importance, but I must say I think the party was not quite so successful this year.”
-
-“Mrs. Spenser-Smith is a clever woman,” Hannah said.
-
-===Chinese===
-
-他们一对一对地走，像所女子学校；吉姆舅舅同霍华德一对，埃塞尔和露丝是偶然凑成的一对，她们的父亲便分给了莫尔小姐。
-
-“这是头一回没有玩字谜，”他脱口而出，像个扫了兴的孩子。“斯宾塞-史密斯太太家的宴会，饭后没有不玩字谜的，我一场也记不起来。我们总要先选定一个字，莫尔小姐，而我照例总被指望给一边当领队，为了省时间，这桩事我事先略动过一点脑筋。那点心思我并不吝惜，事情本身也毫无要紧，可我不得不说，今年的宴会，依我看不那么成功。”
-
-“斯宾塞-史密斯太太是个聪明的女人，”汉娜说。
-
-===Original===
-
-“Certainly. Yes. But I think she showed less cleverness than usual.”
-
-“Clever﻿—and considerate, to us and to Mr. Pilgrim. He would have expected to be the leader of the other side. We had seen him as a tragedian; we might have had to listen to him being funny. Considerate to all of us, but more considerate to him,” she added in a slow, droll tone, and Mr. Corder laughed so suddenly and loudly that his daughters looked round as they walked in front, and Howard and Uncle Jim, still further ahead, slackened their pace and turned to see who had joined the little company and made Robert Corder laugh as he seldom laughed in the family.
-
-“So you didn’t enjoy the recitation?” he asked with some eagerness.
-
-===Chinese===
-
-“当然。是的。不过我觉得，她今天显出的聪明不及往常。”
-
-“聪明——而且体贴，体贴我们，也体贴皮尔格林先生。要是玩了字谜，另一边的领队多半就归他。我们已经见识过他演悲剧的样子；没准儿还得听他一回滑稽。对大家都很体贴，可对他就更体贴了，”她拖长声音，慢条斯理地滑稽了一句，科德先生笑得又突然又响，走在前头的两个女儿都回过头来；更前头的霍华德和吉姆舅舅也放慢脚步，转身张望，要看是谁加入了这一小队人马，竟逗得罗伯特·科德笑了——他在家里人面前是难得这样笑的。
-
-“这么说，那场朗诵你不觉得好？”他问得颇为急切。
-
-===Original===
-
-“It was one of the brightest moments of my life,” she replied, “but then, I’m afraid I am not charitable.”
-
-There was a pause before Robert Corder, having digested this, said kindly, “But I’m glad to find you have a sense of humour, Miss Mole. A sense of humour, I sometimes think, is as valuable a possession as brains.”
-
-“Then I must try to cultivate mine,” Hannah said.
-
-===Chinese===
-
-“那是我一生中最亮堂的时刻之一，”她答道，“不过话说回来，只怕我这个人不大有爱心。”
-
-罗伯特·科德把这话消化了一阵，才和气地说：“不过，发现你有幽默感，我很高兴，莫尔小姐。幽默感这种东西，我有时候想，同头脑一样是桩值钱的产业。”
-
-“那我可得想法子培养培养我的了，”汉娜说。
-
-===Original===
-
-“However,” he said, following her into the tramcar in which the others already sat, four tired-looking people in the otherwise empty, brightly lit conveyance, “I am sorry we both had to exercise it tonight. I’m afraid Mr. Pilgrim made himself rather ridiculous and it was lucky for him that his own people did not hear him. Though,” he added with satisfaction, “they might have missed the absurdity. They are not a highly intelligent little community,” and putting his hand into his pocket, for the fares, he fell into talk with the conductor who, like most of the conductors in Radstowe, was an acquaintance.
-
-Hannah saw that, to the young man clipping the tickets, Robert Corder was a fine reverend with no nonsense about him, and she knew it was not fair to judge him by the only side he showed her. It seemed to her that he had to be given a certain character before he could live up to it, and that if his children would see him as the conductor did, he would be the kind of father he thought he was. Perhaps everybody was like that, she mused, but when she looked at Uncle Jim, she saw a man unaffected by opinion and quite unconscious of himself as a possible object of interest to anyone. That, probably, was the happy thing to be, and it was what poor Ethel certainly was not. Like her father, but without his self-assurance and with less stability, and urged by her pitiful desire for love, she reacted violently to appreciation, and Mr. Pilgrim had taken her in to supper, he had chosen her for the dance, and the hard words just uttered by the father she admired were painful, but of no critical value, when she remembered the kind looks of the man who seemed to admire her, and she cast distrustful glances at the two who had been discussing him.
-
-===Chinese===
-
-“话虽如此，”他说着随她登上电车，其余的人已经坐在车里——车厢里灯火通明，此外空无一人，只坐着四个面带倦容的人——“今晚我们两个都得把它使上一使，我真遗憾。只怕皮尔格林先生把自己弄得相当滑稽了；他自己那边的会众没有听见，是他的运气好。虽说，”他心满意足地找补一句，“他们未必听得出来。他们那一小群人，见识高不到哪儿去。”说罢他把手伸进兜里去摸车钱，同售票员攀谈起来——拉德斯托的售票员，同他大半都是熟人。
-
-汉娜看得分明：在剪票的年轻人眼里，罗伯特·科德是位气派堂堂的牧师，浑身不带半点虚文；她也知道，单凭他显露给她的这一面去评判他，有失公道。在她看来，他须得先有人派定他一种品格，然后才活得成那种品格；他的孩子们若肯像售票员那样看他，他就会成为他自以为是的那种父亲。许是人人都如此，她暗想；可她望向吉姆舅舅，望见的却是一个不为舆论所动的人，压根没意识到自己也可能是旁人眼中的一景。那样活着，八成才是有福的；而可怜的埃塞尔偏偏不是。她像她父亲，却没有他那份自信，稳定也差着一截；她那可怜巴巴的、渴求疼爱的心愿催逼着她，人家一夸，她便反应强烈。皮尔格林先生扶她进去用晚餐，跳舞又单挑中了她；她敬爱的父亲方才吐出的刻薄话固然刺耳，可一想起那位似乎倾慕她的先生投来的和善眼色，那些话便只叫她疼，却算不得中肯的评断；她朝方才一直议论他的那两位投去狐疑的眼色。
-
-===Original===
-
-Looking at the young Corders, at Ethel with the flush of excitement on her cheeks and gleams of resentment in her eyes, and yet with a mouth willing to smile, at Ruth, tired and leaning contentedly against her uncle, and at Howard, sitting in the far corner of the tramcar, as though to mark his spiritual distance from his father, Hannah renewed her unreasonable feeling of responsibility for them all, and now it was not Ruth, but Ethel, who demanded most of her. This change might have been due to the knowledge that Ruth was safely hers and Ethel was still a half-conquered country, and Hannah would have been ready enough to accept this less creditable explanation if the truth had not lain in her conviction that Ruth was fundamentally less helpless than Ethel. She had some of Hannah’s own qualities under the layer of nervousness her conditions had imposed on her, and Hannah could liken her, as she had so often likened herself, to the little ship in the bottle, sailing gallantly and alone, but towards a surer harbour than Hannah’s, with her Uncle Jim for port in a storm, while Ethel rolled helplessly at the mercy of winds and tides, defenceless against piracy, starvation, thirst, and all those Acts of God which would be no less lamentable on account of their name. Hannah wondered if Mr. Pilgrim was a pirate or a pilot. Probably, he intended to be neither, but his intentions counted for little, in their emotional effect, compared with Ethel’s wishes and ready credence. Poor Ethel, ready to make a hero of Mr. Pilgrim, Hannah thought, and her compassion turned suddenly against herself, and changed to scorn, for she had been as foolish and as pitiable as Ethel and she was as much Mr. Pilgrim’s prey, and a little panic came over her, not for her future, though that was desperate enough, but for her sad little past, held and turned over in Mr. Pilgrim’s soft, damp hands.
-
-===Chinese===
-
-望着这几位年轻的科德家人——埃塞尔两颊泛着激动的红晕，眼里闪着怨意，嘴角却甘愿含笑；露丝倦了，心满意足地偎着舅舅；霍华德坐在车厢最远的角落里，仿佛要标出自己同父亲在精神上的距离——汉娜心头那份对他们大家没道理的责任感又涌了上来；如今最需要她的已不是露丝，而是埃塞尔。这份转变，或许可以这样解释：露丝已稳稳归她所有，埃塞尔却还是一块只征服了一半的疆土；若不是实情另有所在，汉娜本也乐意接受这个不太光彩的解释——实情是，她认定露丝骨子里不像埃塞尔那样无助。在那层境遇强加给她的神经质的薄壳底下，露丝藏着几分汉娜自家的素质；汉娜可以把她——像她一再把自己那样——比作瓶中小船：孤孤单单，却英勇地航行，而且驶向的港湾比汉娜的更牢靠，风暴来时还有吉姆舅舅权充避风港；埃塞尔却在风浪里无告地颠簸，任凭风潮摆布，对海盗、对饥馑、对干渴，以及对种种天灾——它们并不因其名目堂皇便少几分可悲——全无防御之力。汉娜暗自揣度：皮尔格林先生是海盗，还是领港员？多半，他两样都不想当；可论情感上的效应，他的存心比起埃塞尔的心愿和她那份一听就信的轻信来，几乎不值一文。可怜的埃塞尔，一心要把皮尔格林先生捧成英雄，汉娜想；她的怜悯忽地掉转来对准她自己，化作轻蔑：她也曾同埃塞尔一样傻、一样可怜，也一样是皮尔格林先生的猎物。一阵小小的恐慌攫住了她——不为她的将来，虽然那已经够绝望的了，却为她那段辛酸的小小往昔：它正握在皮尔格林先生那双绵软潮润的手里，给翻过来、倒过去地端详。
-
-===Original===
-
-Nevertheless, her future had to be thought of and when they alighted at the end of Beresford Road, and the same procession walked up the street, she took advantage of Robert Corder’s restrained but evident approval of the woman who had laughed at Mr. Pilgrim, to make her first request. She hoped Mr. Corder would be able to spare her for a whole day, before long; she had business to do in the country.
-
-“Why, certainly, Miss Mole. We must manage as best we can without you, and if I can be of any help﻿—But if your business has to do with the tenancy of your farm, you should consult a lawyer. Mr. Wyatt, one of my deacons, is a sound lawyer and he tells me ladies are generally too trustful in business dealings.”
-
-“Yes, I suppose we are,” Hannah said, including herself among the trustful ladies.
-
-===Chinese===
-
-话虽如此，她的将来总得打算。到贝雷斯福德路口下了车，照旧的行列沿街上行时，她趁着罗伯特·科德对这位笑话过皮尔格林先生的女人那份抑制着却分明看得出的嘉许，提出了她的头一个请求：她希望科德先生不久能放她整整一天的假，她乡下有些事要办。
-
-“哦，那还用说，莫尔小姐。少了你，我们只好尽力将就着过；我要是能帮上什么忙——不过，你的事若同你那农场的租约有关，你该去找一位律师。怀亚特先生（Mr. Wyatt），我的一位执事，是位可靠的律师；他对我说，太太小姐们在生意往来上，一般总是过于轻信人。”
-
-“是啊，我想我们是轻信，”汉娜说，把自己也归进了轻信的太太小姐们之列。
-
-===Original===
-
-“Too ready to make arrangements by word of mouth, and he would advise you well, I am sure, and make a nominal charge, at my request.”
-
-“Thank you,” Hannah said. She had seen Mr. Wyatt, taking round the offertory plate: he did not slip past the poorer members of the congregation, as Ernest Spenser-Smith took care to do; she doubted his liberality of pocket or opinion and, as she glanced up at Robert Corder, striding beside her, sure of himself and his little world, stepping over crevasses he did not see, blind to the clouds confronting him, amiably companioning the woman whose virtue he took for granted, because all decent, useful women were virtuous, Hannah’s long nose took on its derisive twist. There were several shocks awaiting Robert Corder, but she thought his chief suffering would come from the memory of his gradual softening towards the bad Miss Mole.
-
-===Chinese===
-
-“太爱凭一句话口头说定就算数了。我敢说他必会给你好好出主意，而且看我面上，只收一个象征性的小数目。”
-
-“谢谢您，”汉娜说。怀亚特先生她是见过的，奉献捐盘正是他端着转的：会众里穷一些的人家，他从不肯悄悄滑过去——欧内斯特·斯宾塞-史密斯端盘子时，倒是当心绕开穷人的；此人口袋慷慨与否、见识开明与否，她一概存疑。她抬头瞥了一眼走在一旁的罗伯特·科德：大步流星，对自己和他那方寸小天地满有把握，跨过他看不见的冰隙，对迎面的乌云视而不见，和和气气地陪着一个女人——她的贞洁他是认定了的，因为凡是正派有用的女人，自然都贞洁——汉娜的长鼻子便扭出了它那讥诮的弯儿。罗伯特·科德前头还有好几场震动在等着；可她想，他最重的苦楚，将来自会来自这样一段记忆：他曾经对那个坏女人莫尔小姐，一步一步地心软下来。
-
 ## XXV / 第二十五章
 
 ===Original===
@@ -6983,6 +6591,168 @@ She swept them both away and it was some time before Mr. Blenkinsop could see m
 “可我们要玩‘分堆’（Clumps）了，”传来了斯宾塞-史密斯太太的声音，“我要布伦金索普先生做一个到门外头去的。科德先生自然是一个，皮尔格林先生（Mr. Pilgrim），也许您来凑一个。”
 
 她一阵风似地把他们两个都卷走了；此后好一阵子，因为他们分在不同的堆里，布伦金索普先生能望见的莫尔小姐，只是众颗脑袋中间一颗小小的、稳稳当当的脑袋，像泳客的脑袋一样，在彩色衣裙的海洋上一起一伏。
+
+## XXIX / 第二十九章
+
+===Original===
+
+After supper, one of those little rumours, which start mysteriously and surprise no one so much as the people to whom they refer, began running about Mrs. Spenser-Smith’s drawing-room. For a skilfully long time she pretended not to hear it, but the moment arrived, and it was hastened by Ernest’s clumsy kindness, when it was impossible to resist the knowledge that Mr. Pilgrim could recite. Solo performances were against her rule. She knew what sort of talent the members of the chapel possessed, its devastating effect on the gaiety of her parties and the little jealousies that could arise, but Mr. Pilgrim was a newcomer, invited, as a lonely bachelor, at Ernest’s particular desire, and though she doubted his ability and disliked singling him out for honour, she could not refuse the eager requests of those ladies, of all ages, who were thrilled by the presence of another and a new minister and begged her to let him recite, nor could she ignore Ernest’s open persuasions of the apparently reluctant Mr. Pilgrim. It was noticeable that no other male voice joined in the solicitations, and that even the thinnest-necked of the young men, to whom a minister was a natural object of veneration, put his back against the wall and settled his features into an expression he hoped they would be able to maintain.
+
+Hannah longed for Wilfrid but, lacking him, she found some consolation in watching Uncle Jim’s unguarded look of amazement and Robert Corder’s earnestness to do as he would be done by, and when she met the eyes of Samuel Blenkinsop, who stood among the other young men against the opposite wall, she felt that she was more than compensated for the loss of Wilfrid. Mr. Blenkinsop was looking at her with a solemn dismay, as though she was his only hope in this calamity, and though she had not much time to give to anyone, being anxious not to miss a word or a gesture of Mr. Pilgrim’s performance, or to lose one drop of her revenge for his persistence in dogging her with glances all the evening, it was very pleasant to know that it was her eye Mr. Blenkinsop had sought.
+
+Mr. Pilgrim was a tragedian and he did not spare himself. The long poem he recited was all too short for the enraptured Hannah, and if the clapping at the end did not express a correspondence with her own feelings, Mr. Pilgrim was not a prey to doubts. He wiped his face with the freedom of the man who has obviously done his utmost, and Mrs. Spenser-Smith managed, with great adroitness, to start another game as she went forward to thank him. Ethel was thanking him already; she had no doubts either, but, for the first time in the history of Mrs. Spenser-Smith’s parties, there were no charades. The games went merrily on until Miss Patsy Withers’s elder sister was whispered towards the piano and the opening bars of Sir Roger de Coverley were played. Robert Corder partnered Mrs. Spenser-Smith, Ernest tucked the hand of the shabbiest of the spinsters under his kind arm and seemed to regret that he could not take care of all the other women who were not wanted, and Hannah, smiling gaily at him as he passed and trying to look as though she did not want to dance, saw Ethel beaming in her place opposite to Mr. Pilgrim and Ruth happy with her Uncle Jim.
+
+===Chinese===
+
+晚饭后，一桩小流言开始在斯宾塞-史密斯太太的客厅里悄悄传开——这类流言总是神秘地兴起，而最觉意外的，莫过于它所议论的那个人自己。她假装没有听见，手法高明，足足装了好长一阵，可那一刻终究到来——欧内斯特笨手笨脚的好意还替它催了速——到了这一刻，皮尔格林先生会朗诵这件事，再也没法装不知道了。独脚表演，向来犯她的规矩。礼拜堂会众有怎样的才能，她心里有数：那才能毁起她家宴会的欢乐来是什么光景，会惹起怎样的小小醋意，她全知道；可皮尔格林先生是新客，是个孤零零的单身汉，又是看在欧内斯特特别央求的份上才请来的；她虽疑心他未必有这份本事，也不乐意单单把他一位抬出来领荣耀，却推不掉那些女士——老少俱全——的热切央求：又添了一位牧师，而且是位新来的，她们激动不已，求她让皮尔格林先生朗诵一段；她也抹不开欧内斯特的情面——他正公开劝驾，劝那位一脸不情愿的皮尔格林先生。值得注意的倒是：男宾中间没有第二个声音加入这番恳请；连年轻人里脖颈最细瘦的那一位——牧师于他原是天生的崇敬对象——也把背脊抵上墙，把五官调理成一副神色，只盼这副神色到时候还撑得住。
+
+汉娜思念威尔弗里德；可他不在跟前，她也有安慰可寻：看吉姆舅舅那张不设防的惊愕面孔，看罗伯特·科德一心要“己所欲，施于人”的那副正经劲儿；待到她同塞缪尔·布伦金索普的目光遇上——他同别的小伙子一起靠墙站在对面——她便觉得，失去威尔弗里德的损失，得到的补偿绰绰有余。布伦金索普先生正望着她，一脸郑重其事的惶恐，仿佛这场大难里，她是唯一的救星。她本没有多少工夫匀给任何人——皮尔格林先生的表演，一个字、一个手势她都不肯错过；他一整晚死缠着朝她递眼色，这笔账她一滴也不肯少报——可知道布伦金索普先生寻的正是她的眼睛，实在叫人受用。
+
+皮尔格林先生是位悲剧演员，而且毫不吝惜自己。他朗诵的那首长诗，在听得心醉神驰的汉娜听来，嫌短了；散场时的掌声若与她的心情报不上账，皮尔格林先生自己可是毫不疑心的。他抹了把脸，那份自在，一看便知是尽了全力的人才有的；斯宾塞-史密斯太太一面迎上前去道谢，一面手腕极巧地起了一个新游戏。埃塞尔已经在谢他了；她也毫无疑心。只是，斯宾塞-史密斯家设宴以来的头一遭，字谜游戏没有露面。余兴高高兴兴地进行下去，直到有人对佩茜·威瑟斯小姐的姐姐耳语了几句，把她劝到钢琴前，《罗杰·德·科弗利爵士》舞曲（Sir Roger de Coverley）的头几个小节弹响了。罗伯特·科德请了斯宾塞-史密斯太太做舞伴；欧内斯特把那位衣衫最寒酸的老小姐的手拢进他仁慈的臂弯，看那样子，只恨不能把其余没人要的女士们也一并照应过来；汉娜在他经过时冲他笑吟吟地一望，竭力摆出一副并不想跳舞的神情，又看见埃塞尔容光焕发地站定在皮尔格林先生对面的位置上，露丝偎着吉姆舅舅，满心欢喜。
+
+===Original===
+
+“Could you bear it?” Mr. Blenkinsop asked her crossly.
+
+“I should love it.”
+
+“I generally get away before this begins, I feel such a fool, capering down the room with my hands out.”
+
+===Chinese===
+
+“你就受得了吗？”布伦金索普先生没好气地问她。
+
+“我爱还来不及呢。”
+
+“往常还没到这一节我就先溜了。伸着两只手，满屋子蹦蹦跳跳，觉得自己傻透了。”
+
+===Original===
+
+“From *capra*, a goat,” Hannah murmured to herself. “But if we’re capering together﻿—”
+
+“That’s what I thought,” he admitted gloomily. “Is there any chance of walking home with you? It would do me good to talk to somebody about that recitation.”
+
+“Somebody?” Hannah said sharply. “Try Mrs. Ridding. Yes, try her as a sort of test. There ought to be a preliminary examination for every vocation, you know, and if she fails in the subject of Mr. Pilgrim, I should plough her altogether.”
+
+===Chinese===
+
+“*capra*，山羊，”汉娜低声自语。“不过要是我们一块儿蹦——”
+
+“我就是这么打算的，”他闷闷地承认。“有没有可能同你一路走回去？同什么人聊聊那场朗诵，对我大有好处。”
+
+“什么人？”汉娜尖刻地说。“去试试里丁太太。对，拿她当一回测验。你知道，不论哪门志业，都该先来一场预考才是；她若是《皮尔格林先生》这门科目不及格，我就判她整个儿落第。”
+
+===Original===
+
+“I don’t know what you’re talking about,” Mr. Blenkinsop said with a trace of sulkiness, as they took their places for the dance.
+
+“And anyhow,” Hannah bent towards him to whisper, “Mr. Corder doesn’t approve of followers. It would embarrass me to be escorted across the Downs by a single gent. I have to pay for my pleasures, Mr. Blenkinsop!”
+
+There was more annoyance than amusement in his smile. Apparently this sort of banter was not to his taste and, either in expression of his disapproval, or in deference to her wish, there was no sign of him when the Beresford Road party started across the Downs followed by Mrs. Spenser-Smith’s regret that, for some unexplained reason, she could not send them in the car.
+
+===Chinese===
+
+“我不知道你在说什么，”两人各自就位准备起舞时，布伦金索普先生带了点怄气地说。
+
+“再说，”汉娜朝他俯过身去低语，“科德先生不喜欢有人追我。让一位单身绅士护送着过丘陵草原，我可要难为情的。我的乐子，都是要付代价的，布伦金索普先生！”
+
+他笑容里的恼意多过笑意。显然，这一路打趣不合他的胃口；也不知是为了表示不赞成，还是尊了她的心愿，贝雷斯福德路一行人动身过丘陵草原时，已经不见他的影子；随后是斯宾塞-史密斯太太的遗憾：不知什么缘故，她没法派汽车送他们一程。
+
+===Original===
+
+They went in pairs, like a girls’ school; Uncle Jim with Howard, and Ethel and Ruth in an accidental companionship which left their father with Miss Mole.
+
+“This is the first time we have not had charades,” he burst out, like a disappointed child. “I can’t remember one of Mrs. Spenser-Smith’s parties when we haven’t had charades after supper. We choose a word, Miss Mole, and as I am always expected to be the leader of one of the sides, I’d given a little thought to the matter, to save time. I don’t grudge that and the whole thing is of no importance, but I must say I think the party was not quite so successful this year.”
+
+“Mrs. Spenser-Smith is a clever woman,” Hannah said.
+
+===Chinese===
+
+他们一对一对地走，像所女子学校；吉姆舅舅同霍华德一对，埃塞尔和露丝是偶然凑成的一对，她们的父亲便分给了莫尔小姐。
+
+“这是头一回没有玩字谜，”他脱口而出，像个扫了兴的孩子。“斯宾塞-史密斯太太家的宴会，饭后没有不玩字谜的，我一场也记不起来。我们总要先选定一个字，莫尔小姐，而我照例总被指望给一边当领队，为了省时间，这桩事我事先略动过一点脑筋。那点心思我并不吝惜，事情本身也毫无要紧，可我不得不说，今年的宴会，依我看不那么成功。”
+
+“斯宾塞-史密斯太太是个聪明的女人，”汉娜说。
+
+===Original===
+
+“Certainly. Yes. But I think she showed less cleverness than usual.”
+
+“Clever﻿—and considerate, to us and to Mr. Pilgrim. He would have expected to be the leader of the other side. We had seen him as a tragedian; we might have had to listen to him being funny. Considerate to all of us, but more considerate to him,” she added in a slow, droll tone, and Mr. Corder laughed so suddenly and loudly that his daughters looked round as they walked in front, and Howard and Uncle Jim, still further ahead, slackened their pace and turned to see who had joined the little company and made Robert Corder laugh as he seldom laughed in the family.
+
+“So you didn’t enjoy the recitation?” he asked with some eagerness.
+
+===Chinese===
+
+“当然。是的。不过我觉得，她今天显出的聪明不及往常。”
+
+“聪明——而且体贴，体贴我们，也体贴皮尔格林先生。要是玩了字谜，另一边的领队多半就归他。我们已经见识过他演悲剧的样子；没准儿还得听他一回滑稽。对大家都很体贴，可对他就更体贴了，”她拖长声音，慢条斯理地滑稽了一句，科德先生笑得又突然又响，走在前头的两个女儿都回过头来；更前头的霍华德和吉姆舅舅也放慢脚步，转身张望，要看是谁加入了这一小队人马，竟逗得罗伯特·科德笑了——他在家里人面前是难得这样笑的。
+
+“这么说，那场朗诵你不觉得好？”他问得颇为急切。
+
+===Original===
+
+“It was one of the brightest moments of my life,” she replied, “but then, I’m afraid I am not charitable.”
+
+There was a pause before Robert Corder, having digested this, said kindly, “But I’m glad to find you have a sense of humour, Miss Mole. A sense of humour, I sometimes think, is as valuable a possession as brains.”
+
+“Then I must try to cultivate mine,” Hannah said.
+
+===Chinese===
+
+“那是我一生中最亮堂的时刻之一，”她答道，“不过话说回来，只怕我这个人不大有爱心。”
+
+罗伯特·科德把这话消化了一阵，才和气地说：“不过，发现你有幽默感，我很高兴，莫尔小姐。幽默感这种东西，我有时候想，同头脑一样是桩值钱的产业。”
+
+“那我可得想法子培养培养我的了，”汉娜说。
+
+===Original===
+
+“However,” he said, following her into the tramcar in which the others already sat, four tired-looking people in the otherwise empty, brightly lit conveyance, “I am sorry we both had to exercise it tonight. I’m afraid Mr. Pilgrim made himself rather ridiculous and it was lucky for him that his own people did not hear him. Though,” he added with satisfaction, “they might have missed the absurdity. They are not a highly intelligent little community,” and putting his hand into his pocket, for the fares, he fell into talk with the conductor who, like most of the conductors in Radstowe, was an acquaintance.
+
+Hannah saw that, to the young man clipping the tickets, Robert Corder was a fine reverend with no nonsense about him, and she knew it was not fair to judge him by the only side he showed her. It seemed to her that he had to be given a certain character before he could live up to it, and that if his children would see him as the conductor did, he would be the kind of father he thought he was. Perhaps everybody was like that, she mused, but when she looked at Uncle Jim, she saw a man unaffected by opinion and quite unconscious of himself as a possible object of interest to anyone. That, probably, was the happy thing to be, and it was what poor Ethel certainly was not. Like her father, but without his self-assurance and with less stability, and urged by her pitiful desire for love, she reacted violently to appreciation, and Mr. Pilgrim had taken her in to supper, he had chosen her for the dance, and the hard words just uttered by the father she admired were painful, but of no critical value, when she remembered the kind looks of the man who seemed to admire her, and she cast distrustful glances at the two who had been discussing him.
+
+===Chinese===
+
+“话虽如此，”他说着随她登上电车，其余的人已经坐在车里——车厢里灯火通明，此外空无一人，只坐着四个面带倦容的人——“今晚我们两个都得把它使上一使，我真遗憾。只怕皮尔格林先生把自己弄得相当滑稽了；他自己那边的会众没有听见，是他的运气好。虽说，”他心满意足地找补一句，“他们未必听得出来。他们那一小群人，见识高不到哪儿去。”说罢他把手伸进兜里去摸车钱，同售票员攀谈起来——拉德斯托的售票员，同他大半都是熟人。
+
+汉娜看得分明：在剪票的年轻人眼里，罗伯特·科德是位气派堂堂的牧师，浑身不带半点虚文；她也知道，单凭他显露给她的这一面去评判他，有失公道。在她看来，他须得先有人派定他一种品格，然后才活得成那种品格；他的孩子们若肯像售票员那样看他，他就会成为他自以为是的那种父亲。许是人人都如此，她暗想；可她望向吉姆舅舅，望见的却是一个不为舆论所动的人，压根没意识到自己也可能是旁人眼中的一景。那样活着，八成才是有福的；而可怜的埃塞尔偏偏不是。她像她父亲，却没有他那份自信，稳定也差着一截；她那可怜巴巴的、渴求疼爱的心愿催逼着她，人家一夸，她便反应强烈。皮尔格林先生扶她进去用晚餐，跳舞又单挑中了她；她敬爱的父亲方才吐出的刻薄话固然刺耳，可一想起那位似乎倾慕她的先生投来的和善眼色，那些话便只叫她疼，却算不得中肯的评断；她朝方才一直议论他的那两位投去狐疑的眼色。
+
+===Original===
+
+Looking at the young Corders, at Ethel with the flush of excitement on her cheeks and gleams of resentment in her eyes, and yet with a mouth willing to smile, at Ruth, tired and leaning contentedly against her uncle, and at Howard, sitting in the far corner of the tramcar, as though to mark his spiritual distance from his father, Hannah renewed her unreasonable feeling of responsibility for them all, and now it was not Ruth, but Ethel, who demanded most of her. This change might have been due to the knowledge that Ruth was safely hers and Ethel was still a half-conquered country, and Hannah would have been ready enough to accept this less creditable explanation if the truth had not lain in her conviction that Ruth was fundamentally less helpless than Ethel. She had some of Hannah’s own qualities under the layer of nervousness her conditions had imposed on her, and Hannah could liken her, as she had so often likened herself, to the little ship in the bottle, sailing gallantly and alone, but towards a surer harbour than Hannah’s, with her Uncle Jim for port in a storm, while Ethel rolled helplessly at the mercy of winds and tides, defenceless against piracy, starvation, thirst, and all those Acts of God which would be no less lamentable on account of their name. Hannah wondered if Mr. Pilgrim was a pirate or a pilot. Probably, he intended to be neither, but his intentions counted for little, in their emotional effect, compared with Ethel’s wishes and ready credence. Poor Ethel, ready to make a hero of Mr. Pilgrim, Hannah thought, and her compassion turned suddenly against herself, and changed to scorn, for she had been as foolish and as pitiable as Ethel and she was as much Mr. Pilgrim’s prey, and a little panic came over her, not for her future, though that was desperate enough, but for her sad little past, held and turned over in Mr. Pilgrim’s soft, damp hands.
+
+===Chinese===
+
+望着这几位年轻的科德家人——埃塞尔两颊泛着激动的红晕，眼里闪着怨意，嘴角却甘愿含笑；露丝倦了，心满意足地偎着舅舅；霍华德坐在车厢最远的角落里，仿佛要标出自己同父亲在精神上的距离——汉娜心头那份对他们大家没道理的责任感又涌了上来；如今最需要她的已不是露丝，而是埃塞尔。这份转变，或许可以这样解释：露丝已稳稳归她所有，埃塞尔却还是一块只征服了一半的疆土；若不是实情另有所在，汉娜本也乐意接受这个不太光彩的解释——实情是，她认定露丝骨子里不像埃塞尔那样无助。在那层境遇强加给她的神经质的薄壳底下，露丝藏着几分汉娜自家的素质；汉娜可以把她——像她一再把自己那样——比作瓶中小船：孤孤单单，却英勇地航行，而且驶向的港湾比汉娜的更牢靠，风暴来时还有吉姆舅舅权充避风港；埃塞尔却在风浪里无告地颠簸，任凭风潮摆布，对海盗、对饥馑、对干渴，以及对种种天灾——它们并不因其名目堂皇便少几分可悲——全无防御之力。汉娜暗自揣度：皮尔格林先生是海盗，还是领港员？多半，他两样都不想当；可论情感上的效应，他的存心比起埃塞尔的心愿和她那份一听就信的轻信来，几乎不值一文。可怜的埃塞尔，一心要把皮尔格林先生捧成英雄，汉娜想；她的怜悯忽地掉转来对准她自己，化作轻蔑：她也曾同埃塞尔一样傻、一样可怜，也一样是皮尔格林先生的猎物。一阵小小的恐慌攫住了她——不为她的将来，虽然那已经够绝望的了，却为她那段辛酸的小小往昔：它正握在皮尔格林先生那双绵软潮润的手里，给翻过来、倒过去地端详。
+
+===Original===
+
+Nevertheless, her future had to be thought of and when they alighted at the end of Beresford Road, and the same procession walked up the street, she took advantage of Robert Corder’s restrained but evident approval of the woman who had laughed at Mr. Pilgrim, to make her first request. She hoped Mr. Corder would be able to spare her for a whole day, before long; she had business to do in the country.
+
+“Why, certainly, Miss Mole. We must manage as best we can without you, and if I can be of any help﻿—But if your business has to do with the tenancy of your farm, you should consult a lawyer. Mr. Wyatt, one of my deacons, is a sound lawyer and he tells me ladies are generally too trustful in business dealings.”
+
+“Yes, I suppose we are,” Hannah said, including herself among the trustful ladies.
+
+===Chinese===
+
+话虽如此，她的将来总得打算。到贝雷斯福德路口下了车，照旧的行列沿街上行时，她趁着罗伯特·科德对这位笑话过皮尔格林先生的女人那份抑制着却分明看得出的嘉许，提出了她的头一个请求：她希望科德先生不久能放她整整一天的假，她乡下有些事要办。
+
+“哦，那还用说，莫尔小姐。少了你，我们只好尽力将就着过；我要是能帮上什么忙——不过，你的事若同你那农场的租约有关，你该去找一位律师。怀亚特先生（Mr. Wyatt），我的一位执事，是位可靠的律师；他对我说，太太小姐们在生意往来上，一般总是过于轻信人。”
+
+“是啊，我想我们是轻信，”汉娜说，把自己也归进了轻信的太太小姐们之列。
+
+===Original===
+
+“Too ready to make arrangements by word of mouth, and he would advise you well, I am sure, and make a nominal charge, at my request.”
+
+“Thank you,” Hannah said. She had seen Mr. Wyatt, taking round the offertory plate: he did not slip past the poorer members of the congregation, as Ernest Spenser-Smith took care to do; she doubted his liberality of pocket or opinion and, as she glanced up at Robert Corder, striding beside her, sure of himself and his little world, stepping over crevasses he did not see, blind to the clouds confronting him, amiably companioning the woman whose virtue he took for granted, because all decent, useful women were virtuous, Hannah’s long nose took on its derisive twist. There were several shocks awaiting Robert Corder, but she thought his chief suffering would come from the memory of his gradual softening towards the bad Miss Mole.
+
+===Chinese===
+
+“太爱凭一句话口头说定就算数了。我敢说他必会给你好好出主意，而且看我面上，只收一个象征性的小数目。”
+
+“谢谢您，”汉娜说。怀亚特先生她是见过的，奉献捐盘正是他端着转的：会众里穷一些的人家，他从不肯悄悄滑过去——欧内斯特·斯宾塞-史密斯端盘子时，倒是当心绕开穷人的；此人口袋慷慨与否、见识开明与否，她一概存疑。她抬头瞥了一眼走在一旁的罗伯特·科德：大步流星，对自己和他那方寸小天地满有把握，跨过他看不见的冰隙，对迎面的乌云视而不见，和和气气地陪着一个女人——她的贞洁他是认定了的，因为凡是正派有用的女人，自然都贞洁——汉娜的长鼻子便扭出了它那讥诮的弯儿。罗伯特·科德前头还有好几场震动在等着；可她想，他最重的苦楚，将来自会来自这样一段记忆：他曾经对那个坏女人莫尔小姐，一步一步地心软下来。
 
 ## XXX / 第三十章
 
@@ -8312,220 +8082,6 @@ Hannah cast down her eyes and her lips twitched, but, suddenly she wanted to cry
 ===Chinese===
 汉娜垂下眼睛，嘴唇抽动了一下，心里却蓦地想哭。布伦金索普先生已经失掉了：他手里那点用得着她的地方没有了，而她用得着他的那一点——说穿了不过是一种奇特的同道之谊——却随着皮尔格林先生的逼近，愈来愈重。她原打算含糊其辞，拿又一场风流韵事的苗头来打趣科德先生，甚至想借此抬高自己在科德先生心目中的身价，却发觉自己做不到了。她抬起头来，只怕眼里已经蓄了泪。“没有，一点也没有，”她坚定地说。
 
-## XXXIX / 第三十九章
-
-===Original===
-
-Ruth had had one lovely day, marred, it is true, by Ethel’s outburst, but mended, afterwards, by the talk of those voyages she was to make with Hannah, and on the next day, Wilfrid had a surprise for her. Hannah was informed of it in a paraphrase designed to protect her in case of trouble and, at the midday meal, Wilfrid mentioned, in an offhanded manner, that he and Ruth were having a little excursion that afternoon. In answer to questions, he was prepared to say that they meant to examine some of Radstowe’s public buildings, but, in the absence of Howard, Robert Corder made a practice of ignoring Wilfrid’s remarks when he could not find fault with them, and he said nothing, and Ethel’s concern with her own affairs deadened her to those of others.
-
-The changeable nature of Robert Corder’s views made these precautions necessary. He had never been in a theatre in his life. He had been trained to a distrust of everything connected with the stage and though his mind had broadened with the times and the opinions of eminent fellow-ministers, he had remained aloof. Thus he was spared the awkwardness of deciding what plays were fit for him to see and the danger of making unfortunate mistakes. Ethel also remained aloof, for the sake of her girls who might be misled in those questionable haunts, and pastoral plays in the Zoological Gardens were all she and Ruth had seen. The Spenser-Smiths always went to the Radstowe pantomime, and if Ruth had been invited to accompany them, no doubt her father would have let her go, but it was a different matter when Wilfrid carried his young cousin off, and she had all the excitement of this longed for experience, yoked to the difficulty of wearing her velveteen frock, in honour of Wilfrid and the dress circle, and getting out of the house before Ethel could see the significant finery under her concealing coat.
-
-This was safely accomplished while Ethel was noisily closeted in her bedroom, and Hannah hoped she was dressing for some pleasure of her own. She felt incapable of dealing with more of those mad interviews in which the accused was consulted about the prosecution. Her mind was dull with a weariness demanding solitude and, when Ethel had looked in to say she would be out to tea, Hannah told Doris she had a headache and was not to be disturbed, and she went upstairs slowly, feeling old and strangely deserted, now that she had her wish of being alone.
-
-===Chinese===
-
-露丝总算过了一天快活日子——那日子诚然叫埃塞尔的一场发作败了兴，事后却又由她同汉娜日后要一同出海远游的那些谈论给修补好了；到了第二天，威尔弗里德备下了一件给她惊喜的事。这件事向汉娜透露时，用了一套拐弯抹角的说法，好万一出了乱子，保她无虞；午餐桌上，威尔弗里德装作随口一提，说他同露丝今天下午要出门小游一番。若有人追问，他预备好了答话：他们打算去看看拉德斯托的几处公共建筑。可霍华德不在家，罗伯特·科德又惯于这样：威尔弗里德的话，只要挑不出错处，他便索性不理；因此他一言不发。埃塞尔又满心只挂着自己的事，旁人的事到了她跟前，一概传不进去。
-
-罗伯特·科德的见解这般变化无常，这些提防便势在必行。他这辈子从来没进过戏园子。他自幼受的教养，就是对一切与戏台沾边的东西抱着不信任；虽说他的头脑随着时代、随着同行名牧们的见解放宽了些，他始终避而不沾。这样，他也就免去了斟酌哪些戏还配他一看的尴尬，也免了做下不体面错事的危险。埃塞尔同样避而不沾，为的是她那些姑娘——那种可疑的去处，别把她们带坏了；她同露丝看过的戏，拢共只有动物园里演的田园剧。斯宾塞-史密斯家年年都去看拉德斯托的童话剧，倘若是他们来邀露丝同去，她父亲无疑会放行；可如今是威尔弗里德要把小表妹拐走，那便是另一回事了。这桩盼了又盼的乐事，她兴奋得无以复加，却也拴着一串难处：为着威尔弗里德的面子、也为着楼座的体面，得穿上那件平绒裙；还得赶在埃塞尔看破大衣底下那身大有深意的盛装之前，溜出家门去。
-
-这一步总算走得平安，趁的正是埃塞尔把自己关在卧室里大呼小叫的当口；汉娜但愿她是在为自家的什么快活事梳妆。她自觉再招架不起那种疯癫的问案了——检察官起诉之前，还要来向被告本人讨教。疲惫把她的脑子磨得发钝，只想独自清静；埃塞尔探头说了一声她要出去吃茶之后，汉娜便对多丽丝说自己头疼，不许人来搅扰，然后慢慢地上楼，只觉得人老了，又被一种奇怪的荒凉罩住——她如愿以偿，得了独处，独处却像遗弃。
-
-===Original===
-
-She had not long for the indulgence of this rare self-pity. She fell into that daytime sleep which, for the exhausted, can be profounder than any that comes at night, and she sank into it as though she floated on subsiding water, without consciousness of the drop, and, accompanying the descent, there was the promise of an oblivion which came upon her before she had had her fill of waiting for it.
-
-Out of this timelessness, this absolute ease from care, she woke with a thumping heart, and with an effort, like a physical wrench, to remember where she was. Darkness had filled her bedroom, the noise she had heard, on the point of waking, as that of horses thundering up the stairs, resolved itself into heavy, hurried footsteps, and her door was flung open to the sound of Ethel’s voice calling for Miss Mole. A fire in the house, or in the theatre, Ruth run over, an accident to Mr. Corder or Mr. Pilgrim, were possibilities rushing to Hannah’s mind as she put her feet to the floor and felt Ethel’s presence in the room, and before she could light the gas, she heard Ethel saying in breathless catastrophic tones, “I’ve been to see Mrs. Spenser-Smith!”
-
-===Chinese===
-
-可这点难得的自怜，她也没能纵容多久。她坠入了那种白日的睡眠——对精疲力竭的人，它可以比夜里任何一觉都沉——她沉进去，像浮在一泓渐渐平息的水上，觉察不到那一下沉落；伴随下沉而来的，还有一个遗忘的许诺，而她还没把等待咂摸够，那遗忘就已经罩下来了。
-
-从这片不知时光、万虑皆消的安适里，她惊醒过来，心头咚咚直撞，还费了好一番力气——像身体上生拽了一把——才想起自己身在何处。卧室里已经黑透；她临醒时听见的那阵响动，方才还当是马群踏得楼梯轰隆作响，此刻听清了，原是沉重而急促的脚步；接着房门砰地推开，埃塞尔喊莫尔小姐的声音跟着涌了进来。房子失火了，或是戏园子失火了；露丝叫车碾了；科德先生或是皮尔格林先生出了事——种种祸事涌进汉娜心里，她双脚落地，觉出埃塞尔已站在屋里；还没等她点上煤气灯，就听见埃塞尔上气不接下气、如遭大难似的说：“我到斯宾塞-史密斯太太家去了！”
-
-===Original===
-
-The matchbox slipped from Hannah’s fingers and while she fumbled for it, her legs aching sharply with her fright, she muttered angrily, “I thought someone was dead, at least.”
-
-“It’s worse!” Ethel cried shrilly.
-
-Hannah lit the gas and, looking at Ethel, she thought she saw what Mr. Blenkinsop had seen ten days ago, for strong emotions have faces of their own, and those which had command of Ethel had blotted out the individuality of her features and she might as easily have been taken for Hannah Mole or any other woman in distress, as for Ethel Corder, the competent leader of the Girls’ Club. It was no wonder Mr. Blenkinsop had prowled up and down the street, when he had the memory of such a face; it was no wonder he had not risked further communication with a woman who could look like that, but Hannah had responsibilities towards Ethel which were not Mr. Blenkinsop’s towards her, and whereas she had been incapable of speech, Ethel’s was torrential under the encouragement she received.
-
-She had been to see Mrs. Spenser-Smith in search of comfort and advice. Who else was there she could go to? She had no mother, her father was angry and Miss Mole, to whom she told this story, was the cause of half the trouble, but Mrs. Spenser-Smith who ought to have been consoling and maternal had shattered what happiness Ethel had.
-
-“She was cruel to me, Miss Mole,” Ethel said, with tears streaming down her face. “So cold and haughty. She said Father was quite right; she didn’t like Mr. Pilgrim herself. She said﻿—But it can’t be true! If it’s true, I shall die!”
-
-===Chinese===
-
-火柴盒从汉娜指间滑落；她一面摸索着找，两条腿吓得生疼，一面气恼地咕哝：“我还当至少是死了人呢。”
-
-“还要糟！”埃塞尔尖声嚷道。
-
-汉娜点上煤气灯，端详着埃塞尔，心想自己看见的，正是十天前布伦金索普先生看见过的那张脸：强烈的激情自有它自己的面目，如今支配着埃塞尔的那些激情，已把她五官的个性涂抹干净；此刻把她认作落难的汉娜·莫尔，认作随便哪个遭了难的女人，同认作少女俱乐部那位能干的主持人埃塞尔·科德，是一样容易的。难怪布伦金索普先生记忆里存着这样一张脸，便在街上蹓来蹓去；难怪他不敢再冒险去同一位摆得出这副面孔的女人打交道。可汉娜对埃塞尔负有责任，这却不是布伦金索普先生对她有的那一种；她自己哑了口，埃塞尔一经鼓励，话语却如洪水滔滔。
-
-她是到斯宾塞-史密斯太太那里去讨安慰、讨主意的。此外她还能去找谁呢？她没有母亲，父亲在气头上，而莫尔小姐——这番故事正是讲给她听的——是这桩麻烦的一半根由；至于斯宾塞-史密斯太太，本该拿出安慰与母性来，却把埃塞尔仅剩的那点幸福也打得粉碎。
-
-“她对我狠心极了，莫尔小姐，”埃塞尔说，眼泪顺着脸上直流。“那么冷冰冰，那么傲慢。她说爸爸全都没说错，她自己也看不上皮尔格林先生。她说——这绝不会是真的！要是真的，我可活不成了！”
-
-===Original===
-
-“No, you won’t die,” Hannah said soothingly.
-
-“But I shall want to!”
-
-“I’m afraid that won’t make any practical difference. Men have died and worms have eaten them, but not for love.”
-
-“Oh, Miss Mole, what do you know about it?” Ethel cried. “And it wouldn’t be dying of love. It would be dying of﻿—of shame! For having loved him.”
-
-“You won’t even die of that,” Hannah said, very low.
-
-===Chinese===
-
-“不会的，你死不了，”汉娜抚慰她说。
-
-“可我会想死的呀！”
-
-“只怕这也于事无补。人自古以来便有一死，死后也免不了给虫子吃掉，可从来不是为了爱情。”
-
-“哦，莫尔小姐，这您又懂得什么！”埃塞尔嚷道。“再说我死的也不是为了爱情。是为了——为了羞耻！为曾经爱过他！”
-
-“这个你也死不了，”汉娜说，声音极低。
-
-===Original===
-
-“It isn’t that I care what he’s done. I could forgive anything﻿—only not lies, not lies! I couldn’t love anyone who told me lies.”
-
-“Then you’ll have a remarkably narrow choice,” Hannah said drily. “But, it seems to me, the important question is whether he loves you.”
-
-“But of course he does!” The flow of Ethel’s tears stopped and went on again.
-
-“Has he said so? In so many words? Was it what they used to call a declaration? Unmistakably?”
-
-“Yes,” Ethel said, dropping her head. “He told me yesterday﻿—but I knew before that.”
-
-===Chinese===
-
-“我倒不是计较他做过什么。什么事我都原谅得了——唯独谎话不行，谎话不行！跟我说谎的人，我没法爱。”
-
-“那你可选的余地可就窄得出奇了，”汉娜干巴巴地说。“不过依我看，要紧的问题是他爱不爱你。”
-
-“他当然爱我啦！”埃塞尔的眼泪一收，随即又涌了上来。
-
-“他这么说过吗？明明白白地说过？像老派人讲的那种正式的表白？毫无含糊？”
-
-“说过，”埃塞尔垂下头说。“他昨天告诉我的——可我早先就知道了。”
-
-===Original===
-
-“Then why in the world were you crying last night when Ruth and I came in? You ought to have been jumping for joy, girl!”
-
-“But Father came and said awful things about him, and Mrs. Spenser-Smith says he isn’t a good man. She says he’s telling tales about you because he’s afraid you’ll tell them about him. She says you know something against him. You don’t, do you, Miss Mole? You said you’d never seen him till the Spenser-Smiths’ party﻿—he told me so, but who am I to believe?”
-
-Hannah sat on her bed, looking at her folded hands and for a few minutes she was more occupied with thoughts of Lilla than of Ethel or herself. “So you told Mrs. Spenser-Smith what you had heard about me, did you?”
-
-“Yes. I didn’t mean to, but it came out.”
-
-“It would!” Hannah said, and she smiled as she pictured Lilla’s horror, her immediate belief in her cousin’s guilt, and her equal quickness in protecting her own reputation by using the hint Hannah had dropped about Mr. Pilgrim’s little secrets.
-
-===Chinese===
-
-“那昨天晚上我和露丝进门的时候，你到底哭的是哪一出？你该乐得直蹦才对呀，姑娘！”
-
-“可后来爸爸来了，把他说得一无是处，斯宾塞-史密斯太太又说他人品不好。她说他如今编排您，是怕您把他那些事抖搂出去。她说您手里握着他的把柄。您没有，对不对，莫尔小姐？您说过，斯宾塞-史密斯家的宴会之前，您从没见过他——他也是这么跟我讲的，可我该信谁呢？”
-
-汉娜在床沿坐下，望着自己交叠的两手；有几分钟，她心里想的是莉拉，多过想埃塞尔，也多过想自己。“这么说，你把听来的关于我的话，讲给斯宾塞-史密斯太太听了，是不是？”
-
-“讲了。我不是有意的，可话自己溜出来了。”
-
-“果然溜了！”汉娜说着，笑了；她想象得出莉拉那副惊骇的样子，想象她一听便信了表妹的罪过，又同样麻利地保全自己的名声——用的正是汉娜随口丢下的那句关于皮尔格林先生小秘密的暗示。
-
-===Original===
-
-“And oh, Miss Mole, don’t tell me lies to comfort me,” Ethel begged.
-
-Hannah had already made her decision, but these courageous words ennobled the task she had set herself and though she doubted Mr. Pilgrim’s worthiness of the girl who had uttered them, she would not allow the doubt to influence her. “You can go on loving him,” she said. “He hasn’t told you any lies, not about me, anyhow, and I don’t suppose he has ever committed what he would call a sin. That’s what’s the matter with him. You see, he’s got a grudge against me. I shut my door in his face once, and I’d do it again, and, worse still, I believe I laughed at him. He can’t forgive that, and then, if he loves you, he has an interest in looking after you and trying to get rid of me. He wouldn’t like me to do you harm. I don’t blame him. I don’t blame anybody. What’s the use?”
-
-“Then wasn’t there a cousin Hilda?” Ethel asked timidly, making sure of Mr. Pilgrim’s perfections before she gave way to her joy.
-
-“Not in the flesh,” Hannah said, “but in every other way, there was, and now she has vanished and her works follow her. The evil that men do﻿—” Her words slipped into silence and after a moment she added, very softly, to herself, “But it was not evil.”
-
-===Chinese===
-
-“哦，莫尔小姐，求您别说谎话哄我，”埃塞尔央求道。
-
-汉娜早已拿定了主意，可这句有骨气的话，把她给自己派下的那桩差事又抬高了几分；她虽然疑心皮尔格林先生配不上说出这句话的姑娘，却不肯让这份疑心左右自己。“你可以照旧爱他，”她说。“他没有对你说过谎——起码关于我的事没有；而且我想，他也从没做过一件他自己称得上罪的事。他的毛病正在这里。你瞧，他跟我记着仇。有一回我当着他的面关了门，再来一回我照样关；更糟的是，我记得我还笑了他。这个他咽不下去。再者，他既然爱你，就少不了要照管你，也少不了要设法把我打发掉；他不乐意我连累你。我不怪他。我谁也不怪。怪有什么用？”
-
-“那不是还有位希尔达表妹吗？”埃塞尔怯生生地问，还非得把皮尔格林先生的十全十美核实清楚了，才肯放心让欢喜决堤。
-
-“肉身上没有，”汉娜说，“可除此之外，样样都有。如今她无影无踪了，她的事迹却尾随着她。人的恶行，身后犹存——”她的话滑进了沉默；过了一会儿，她又极轻地、像自言自语似的添了一句：“可那并不是恶。”
-
-===Original===
-
-She was not looking at Ethel, but she could feel her fascinated stare at this new species, at a woman who seemed good, who had never failed to give help when it was wanted, and yet confessed to wickedness, without apology or excuse.
-
-“I shall have to tell Father,” Ethel said with difficulty.
-
-Hannah raised her head sharply. “I don’t see the necessity,” she said, and she thought of Ruth, laughing at the pantomime and proud of Wilfrid’s company.
-
-“But don’t you see, I must. It’s only fair to Mr. Pilgrim, and to me. Mrs. Spenser-Smith will be saying things about him. Why, it might ruin him!”
-
-===Chinese===
-
-她没有看埃塞尔，却感觉得到埃塞尔那看得出神的眼光——盯着这个新奇的物种：一个女人，看起来是善的，人有所求时从未拒绝过援手，却又招认自己行过恶，不辩白，也不开脱。
-
-“我得去告诉爸爸，”埃塞尔好不艰难地说。
-
-汉娜倏地抬起头。“我看不出有什么必要，”她说，心里却想着露丝——这会儿正笑嘻嘻地看童话剧呢，还为自己有威尔弗里德作伴而得意。
-
-“可您难道不明白，我非说不可。这对皮尔格林先生才公平，对我才公平。斯宾塞-史密斯太太会去说他的闲话的。哎呀，这会把他毁了呀！”
-
-===Original===
-
-“Then tell him,” Hannah said wearily.
-
-“I’m sorry, Miss Mole, I really am. It seems mean, I know, and I’ve always liked you, but you see, don’t you?”
-
-What Hannah saw most clearly was her own shabby, homeless figure, and it amazed her that Ethel did not see it too, but she said, “Yes, yes, I see it all. Don’t tell him until Ruth’s in bed. And don’t tell her at all. I’ll send her to bed early, and I’ll go out. It would be uncomfortable for you, wouldn’t it, to know I was in the next room? Wouldn’t it?” she persisted.
-
-“Oh, yes, Miss Mole, it would. You think of everything, and I’ll do my best. I’ll ask Father to forgive you and, you’ve been so good to us, I’m sure he will.”
-
-“Well, leave me now,” Hannah said.
-
-===Chinese===
-
-“那就去说吧，”汉娜有气无力地说。
-
-“我很难过，莫尔小姐，真的难过。我知道这显得不够意思，我一向也喜欢您，可您明白的，对不对？”
-
-汉娜看得最分明的，却是她自身那副寒酸无家的影子；埃塞尔竟看不见这个，倒叫她诧异。可她说：“明白，明白，我全明白。等露丝上了床再告诉他。至于露丝，一个字也别提。我打发她早早睡下，自己出门去。晓得我就在隔壁屋里，你总归别扭的，是不是？是不是？”她追问了一句。
-
-“哦，是的，莫尔小姐，是别扭。您什么事都想到了，我也会尽力的。我会求爸爸饶恕您；您待我们这样好，我相信他会饶的。”
-
-“好了，这会儿让我一个人待着吧，”汉娜说。
-
-===Original===
-
-She counted her money. She would not stay to be blessed by Mr. Corder’s forgiveness. She would go tomorrow. She had no intention of going without giving Robert Corder an opportunity to repeat his generosity and herself the unlikely pleasure of refusing it. She had made her choice. She had sacrificed Ruth to Ethel’s chance of happiness, but she could not sacrifice all her dignity to Ruth, who had her Uncle Jim to care for her, and to Uncle Jim, Hannah wrote, before she went downstairs, and, turning to look at the little ship which had been her companion for so long, she decided that Ruth should have it in exchange for Hannah Mole.
-
-Years seemed to pass over her head while she waited for Ruth and Wilfrid to come in, and while she listened to all they had to tell her. The evening meal, strained by Robert Corder’s general disgust with uncalled for circumstances, Ethel’s nervous excitement and Ruth’s carefulness to let fall no revealing word, seemed everlasting, and then there was the night-light to be lit for the last time, and there were more of Ruth’s confidences to hear, before Hannah could leave the house, bareheaded and wearing her old ulster.
-
-===Chinese===
-
-她数了数自己的钱。科德先生的饶恕之福，她可不留下来领受。她明天就走。可她不打算悄没声地走掉；她要给罗伯特·科德一个机会，让他把那份慷慨再施舍一遍，也让自己尝一尝那份不大可能有的快乐——把它回绝掉。她已作出抉择。为了埃塞尔那一线幸福的机会，她把露丝牺牲了；可她的尊严，她不能尽数牺牲给露丝——露丝自有吉姆舅舅照管。下楼之前，汉娜给吉姆舅舅写了信；写罢转身，看见那只小船——与她作伴多年的老友——她拿定主意：船该归露丝，拿它抵一个汉娜·莫尔。
-
-等露丝和威尔弗里德回来，又听他们讲完各自要讲的一切，仿佛有几年的光阴从她头顶上碾了过去。晚间那顿饭——罗伯特·科德对这场凭空冒出来的变故满肚子嫌恶，埃塞尔神经紧张、兴奋难按，露丝小心翼翼不肯漏出半个泄露机关的字眼——吃得仿佛没有尽头；然后，还有那盏夜灯要作最后一回点起，还有露丝更多的悄悄话要听，汉娜这才出得了门：光着头，披着她那件旧阿尔斯特长大衣。
-
-===Original===
-
-She hesitated at Mr. Samson’s gate, but she did not open it. She was afraid she would cry if anyone spoke kindly to her, and more afraid that the signs of this weakness were on her face. And why was she so miserable? She had foreseen all this and been prepared to meet it without a murmur. Was it because she was leaving Ruth, because her secret was being discussed in the study, or because she had no money and no home? It was because of all of these, but they were only part of her distress, for she could no longer trust that spring of hope which, hitherto, had always flowed for her, sometimes feebly, more often with iridescent bubbles which might break as she put her lips to them and change their shape, but kept a quality that refreshed her. The spring had run dry and, as though she went in search of another, she hurried up the street in a drizzling rain and followed the route she and Mr. Blenkinsop had taken when they had walked together at night and found nothing to say to one another. It was strange to remember that she would have been as happy, then, without him, and now, with each step she took, her desire to speak to him increased, not to tell him anything, just to speak to him, before she went away.
-
-She went round the hill with no regard for the cliffs and the dark river and the sparkling docks she loved so well. She knew they were there and, in a way, they comforted her, but she did not look at them. She hurried down the sloping ground, across The Green and across Albert Square, and she did not slacken her pace until she reached Mrs. Gibson’s door. The door was open, and Mr. Blenkinsop, in his coat and hat, was turning to shut it for the night.
-
-===Chinese===
-
-她在桑普森先生家大门口迟疑了一下，却没有开门。她怕的是，这时若有谁对她说句体己话，她会哭出来；更怕自己脸上已经带着这软弱的印记。可她何以这样凄惶？这一切她早预见到了，也曾打定主意，一声不哼地迎受下来。是因为要离开露丝？因为她的秘密正在书房里受人议论？还是因为她身无分文、又没了安身之处？缘故都有份，可它们只是她愁苦的一部分；因为她再不敢信那一眼希望之泉了——那泉源直到此刻始终为她涌流，有时流得细弱，更多的时候浮起虹彩的泡泡，她把嘴唇凑上去时，泡泡或许就破、就变了形状，却总有一种叫她神清气爽的意味。如今泉眼干了。她像是去寻另一眼泉似的，冒着毛毛细雨急急往街上走去，沿着那晚她和布伦金索普先生夜里同走的那条路——那晚他们同行，却找不出一句话来说。回想起来真怪：那时节便是没有他，她也一样快活；而今，她每迈一步，想同他说话的渴望便添一分——不为告诉他什么，只想同他说说话，趁她还没走。
-
-她绕着山冈走去，对那悬崖、黑沉沉的河、灯火闪灼的船坞——她素来那样钟爱的一切——看也不看。她知道它们在那里，它们多少也给了她安慰，可她并不朝它们望。她急急奔下缓坡，穿过绿地，穿过阿尔伯特广场，直到吉布森太太门前，脚步才缓了下来。门开着，布伦金索普先生衣帽齐整，正回身要关门歇夜。
-
 ## XXXV / 第三十五章
 
 ===Original===
@@ -9307,3 +8863,447 @@ That night, when she sat on Ruth’s bed and they discoursed on their favourite 
 罗伯特·科德把这一场收了束，头微微一点，可信不信由他。“谢谢你，莫尔小姐。我想，皮尔格林先生不会再给你添什么麻烦了，”他说。汉娜这才觉察到，科德太太那双坦率的眼睛正望着她。她究竟赞成不赞成这些遮遮掩掩的做法，汉娜拿不准。汉娜救下了她两个女儿里小的那个，却把大的那个弄得难堪；可是，皮尔格林先生做埃塞尔的丈夫，科德太太会中意么？皮尔格林先生又有没有意思来讨这份体面、就任这个位置呢？埃塞尔的心思没人料得准。一句好话就够叫她心跳加快的了；像他嘴里轻易淌出来的那类恭维，她多半已经在那不稳的地基上造起了高高的指望。汉娜想到这里，倒得了些安慰：倘若他们两个当真彼此有心，罗伯特·科德的敌意也断不能把他们永远分开。
 
 那天夜里，她坐在露丝床上，两人大谈她们顶心爱的话题——等有了钱、能出门旅行的时候要上哪儿去——汉娜觉得，总的来说，她这步棋走得不错。人对自己灵魂的顾惜，是可以过分到害事的；她想帮两个人，也许到头来两个都帮不上。况且，露丝那份古怪而自私的依恋，在她心里是珍贵的：为它撒谎，值得；虽说有朝一日——也许就在不久——露丝会听说那些谎话，这个险也是不得不冒的。她小时候认得的一位老妇人说过的话，这时又回到她心上：遭难的时候，聪明就在一次只活一天；可是汉娜觉得，就连这一天，她也怕熬不过去。
+
+## XXXIX / 第三十九章
+
+===Original===
+
+Ruth had had one lovely day, marred, it is true, by Ethel’s outburst, but mended, afterwards, by the talk of those voyages she was to make with Hannah, and on the next day, Wilfrid had a surprise for her. Hannah was informed of it in a paraphrase designed to protect her in case of trouble and, at the midday meal, Wilfrid mentioned, in an offhanded manner, that he and Ruth were having a little excursion that afternoon. In answer to questions, he was prepared to say that they meant to examine some of Radstowe’s public buildings, but, in the absence of Howard, Robert Corder made a practice of ignoring Wilfrid’s remarks when he could not find fault with them, and he said nothing, and Ethel’s concern with her own affairs deadened her to those of others.
+
+The changeable nature of Robert Corder’s views made these precautions necessary. He had never been in a theatre in his life. He had been trained to a distrust of everything connected with the stage and though his mind had broadened with the times and the opinions of eminent fellow-ministers, he had remained aloof. Thus he was spared the awkwardness of deciding what plays were fit for him to see and the danger of making unfortunate mistakes. Ethel also remained aloof, for the sake of her girls who might be misled in those questionable haunts, and pastoral plays in the Zoological Gardens were all she and Ruth had seen. The Spenser-Smiths always went to the Radstowe pantomime, and if Ruth had been invited to accompany them, no doubt her father would have let her go, but it was a different matter when Wilfrid carried his young cousin off, and she had all the excitement of this longed for experience, yoked to the difficulty of wearing her velveteen frock, in honour of Wilfrid and the dress circle, and getting out of the house before Ethel could see the significant finery under her concealing coat.
+
+This was safely accomplished while Ethel was noisily closeted in her bedroom, and Hannah hoped she was dressing for some pleasure of her own. She felt incapable of dealing with more of those mad interviews in which the accused was consulted about the prosecution. Her mind was dull with a weariness demanding solitude and, when Ethel had looked in to say she would be out to tea, Hannah told Doris she had a headache and was not to be disturbed, and she went upstairs slowly, feeling old and strangely deserted, now that she had her wish of being alone.
+
+===Chinese===
+
+露丝总算过了一天快活日子——那日子诚然叫埃塞尔的一场发作败了兴，事后却又由她同汉娜日后要一同出海远游的那些谈论给修补好了；到了第二天，威尔弗里德备下了一件给她惊喜的事。这件事向汉娜透露时，用了一套拐弯抹角的说法，好万一出了乱子，保她无虞；午餐桌上，威尔弗里德装作随口一提，说他同露丝今天下午要出门小游一番。若有人追问，他预备好了答话：他们打算去看看拉德斯托的几处公共建筑。可霍华德不在家，罗伯特·科德又惯于这样：威尔弗里德的话，只要挑不出错处，他便索性不理；因此他一言不发。埃塞尔又满心只挂着自己的事，旁人的事到了她跟前，一概传不进去。
+
+罗伯特·科德的见解这般变化无常，这些提防便势在必行。他这辈子从来没进过戏园子。他自幼受的教养，就是对一切与戏台沾边的东西抱着不信任；虽说他的头脑随着时代、随着同行名牧们的见解放宽了些，他始终避而不沾。这样，他也就免去了斟酌哪些戏还配他一看的尴尬，也免了做下不体面错事的危险。埃塞尔同样避而不沾，为的是她那些姑娘——那种可疑的去处，别把她们带坏了；她同露丝看过的戏，拢共只有动物园里演的田园剧。斯宾塞-史密斯家年年都去看拉德斯托的童话剧，倘若是他们来邀露丝同去，她父亲无疑会放行；可如今是威尔弗里德要把小表妹拐走，那便是另一回事了。这桩盼了又盼的乐事，她兴奋得无以复加，却也拴着一串难处：为着威尔弗里德的面子、也为着楼座的体面，得穿上那件平绒裙；还得赶在埃塞尔看破大衣底下那身大有深意的盛装之前，溜出家门去。
+
+这一步总算走得平安，趁的正是埃塞尔把自己关在卧室里大呼小叫的当口；汉娜但愿她是在为自家的什么快活事梳妆。她自觉再招架不起那种疯癫的问案了——检察官起诉之前，还要来向被告本人讨教。疲惫把她的脑子磨得发钝，只想独自清静；埃塞尔探头说了一声她要出去吃茶之后，汉娜便对多丽丝说自己头疼，不许人来搅扰，然后慢慢地上楼，只觉得人老了，又被一种奇怪的荒凉罩住——她如愿以偿，得了独处，独处却像遗弃。
+
+===Original===
+
+She had not long for the indulgence of this rare self-pity. She fell into that daytime sleep which, for the exhausted, can be profounder than any that comes at night, and she sank into it as though she floated on subsiding water, without consciousness of the drop, and, accompanying the descent, there was the promise of an oblivion which came upon her before she had had her fill of waiting for it.
+
+Out of this timelessness, this absolute ease from care, she woke with a thumping heart, and with an effort, like a physical wrench, to remember where she was. Darkness had filled her bedroom, the noise she had heard, on the point of waking, as that of horses thundering up the stairs, resolved itself into heavy, hurried footsteps, and her door was flung open to the sound of Ethel’s voice calling for Miss Mole. A fire in the house, or in the theatre, Ruth run over, an accident to Mr. Corder or Mr. Pilgrim, were possibilities rushing to Hannah’s mind as she put her feet to the floor and felt Ethel’s presence in the room, and before she could light the gas, she heard Ethel saying in breathless catastrophic tones, “I’ve been to see Mrs. Spenser-Smith!”
+
+===Chinese===
+
+可这点难得的自怜，她也没能纵容多久。她坠入了那种白日的睡眠——对精疲力竭的人，它可以比夜里任何一觉都沉——她沉进去，像浮在一泓渐渐平息的水上，觉察不到那一下沉落；伴随下沉而来的，还有一个遗忘的许诺，而她还没把等待咂摸够，那遗忘就已经罩下来了。
+
+从这片不知时光、万虑皆消的安适里，她惊醒过来，心头咚咚直撞，还费了好一番力气——像身体上生拽了一把——才想起自己身在何处。卧室里已经黑透；她临醒时听见的那阵响动，方才还当是马群踏得楼梯轰隆作响，此刻听清了，原是沉重而急促的脚步；接着房门砰地推开，埃塞尔喊莫尔小姐的声音跟着涌了进来。房子失火了，或是戏园子失火了；露丝叫车碾了；科德先生或是皮尔格林先生出了事——种种祸事涌进汉娜心里，她双脚落地，觉出埃塞尔已站在屋里；还没等她点上煤气灯，就听见埃塞尔上气不接下气、如遭大难似的说：“我到斯宾塞-史密斯太太家去了！”
+
+===Original===
+
+The matchbox slipped from Hannah’s fingers and while she fumbled for it, her legs aching sharply with her fright, she muttered angrily, “I thought someone was dead, at least.”
+
+“It’s worse!” Ethel cried shrilly.
+
+Hannah lit the gas and, looking at Ethel, she thought she saw what Mr. Blenkinsop had seen ten days ago, for strong emotions have faces of their own, and those which had command of Ethel had blotted out the individuality of her features and she might as easily have been taken for Hannah Mole or any other woman in distress, as for Ethel Corder, the competent leader of the Girls’ Club. It was no wonder Mr. Blenkinsop had prowled up and down the street, when he had the memory of such a face; it was no wonder he had not risked further communication with a woman who could look like that, but Hannah had responsibilities towards Ethel which were not Mr. Blenkinsop’s towards her, and whereas she had been incapable of speech, Ethel’s was torrential under the encouragement she received.
+
+She had been to see Mrs. Spenser-Smith in search of comfort and advice. Who else was there she could go to? She had no mother, her father was angry and Miss Mole, to whom she told this story, was the cause of half the trouble, but Mrs. Spenser-Smith who ought to have been consoling and maternal had shattered what happiness Ethel had.
+
+“She was cruel to me, Miss Mole,” Ethel said, with tears streaming down her face. “So cold and haughty. She said Father was quite right; she didn’t like Mr. Pilgrim herself. She said﻿—But it can’t be true! If it’s true, I shall die!”
+
+===Chinese===
+
+火柴盒从汉娜指间滑落；她一面摸索着找，两条腿吓得生疼，一面气恼地咕哝：“我还当至少是死了人呢。”
+
+“还要糟！”埃塞尔尖声嚷道。
+
+汉娜点上煤气灯，端详着埃塞尔，心想自己看见的，正是十天前布伦金索普先生看见过的那张脸：强烈的激情自有它自己的面目，如今支配着埃塞尔的那些激情，已把她五官的个性涂抹干净；此刻把她认作落难的汉娜·莫尔，认作随便哪个遭了难的女人，同认作少女俱乐部那位能干的主持人埃塞尔·科德，是一样容易的。难怪布伦金索普先生记忆里存着这样一张脸，便在街上蹓来蹓去；难怪他不敢再冒险去同一位摆得出这副面孔的女人打交道。可汉娜对埃塞尔负有责任，这却不是布伦金索普先生对她有的那一种；她自己哑了口，埃塞尔一经鼓励，话语却如洪水滔滔。
+
+她是到斯宾塞-史密斯太太那里去讨安慰、讨主意的。此外她还能去找谁呢？她没有母亲，父亲在气头上，而莫尔小姐——这番故事正是讲给她听的——是这桩麻烦的一半根由；至于斯宾塞-史密斯太太，本该拿出安慰与母性来，却把埃塞尔仅剩的那点幸福也打得粉碎。
+
+“她对我狠心极了，莫尔小姐，”埃塞尔说，眼泪顺着脸上直流。“那么冷冰冰，那么傲慢。她说爸爸全都没说错，她自己也看不上皮尔格林先生。她说——这绝不会是真的！要是真的，我可活不成了！”
+
+===Original===
+
+“No, you won’t die,” Hannah said soothingly.
+
+“But I shall want to!”
+
+“I’m afraid that won’t make any practical difference. Men have died and worms have eaten them, but not for love.”
+
+“Oh, Miss Mole, what do you know about it?” Ethel cried. “And it wouldn’t be dying of love. It would be dying of﻿—of shame! For having loved him.”
+
+“You won’t even die of that,” Hannah said, very low.
+
+===Chinese===
+
+“不会的，你死不了，”汉娜抚慰她说。
+
+“可我会想死的呀！”
+
+“只怕这也于事无补。人自古以来便有一死，死后也免不了给虫子吃掉，可从来不是为了爱情。”
+
+“哦，莫尔小姐，这您又懂得什么！”埃塞尔嚷道。“再说我死的也不是为了爱情。是为了——为了羞耻！为曾经爱过他！”
+
+“这个你也死不了，”汉娜说，声音极低。
+
+===Original===
+
+“It isn’t that I care what he’s done. I could forgive anything﻿—only not lies, not lies! I couldn’t love anyone who told me lies.”
+
+“Then you’ll have a remarkably narrow choice,” Hannah said drily. “But, it seems to me, the important question is whether he loves you.”
+
+“But of course he does!” The flow of Ethel’s tears stopped and went on again.
+
+“Has he said so? In so many words? Was it what they used to call a declaration? Unmistakably?”
+
+“Yes,” Ethel said, dropping her head. “He told me yesterday﻿—but I knew before that.”
+
+===Chinese===
+
+“我倒不是计较他做过什么。什么事我都原谅得了——唯独谎话不行，谎话不行！跟我说谎的人，我没法爱。”
+
+“那你可选的余地可就窄得出奇了，”汉娜干巴巴地说。“不过依我看，要紧的问题是他爱不爱你。”
+
+“他当然爱我啦！”埃塞尔的眼泪一收，随即又涌了上来。
+
+“他这么说过吗？明明白白地说过？像老派人讲的那种正式的表白？毫无含糊？”
+
+“说过，”埃塞尔垂下头说。“他昨天告诉我的——可我早先就知道了。”
+
+===Original===
+
+“Then why in the world were you crying last night when Ruth and I came in? You ought to have been jumping for joy, girl!”
+
+“But Father came and said awful things about him, and Mrs. Spenser-Smith says he isn’t a good man. She says he’s telling tales about you because he’s afraid you’ll tell them about him. She says you know something against him. You don’t, do you, Miss Mole? You said you’d never seen him till the Spenser-Smiths’ party﻿—he told me so, but who am I to believe?”
+
+Hannah sat on her bed, looking at her folded hands and for a few minutes she was more occupied with thoughts of Lilla than of Ethel or herself. “So you told Mrs. Spenser-Smith what you had heard about me, did you?”
+
+“Yes. I didn’t mean to, but it came out.”
+
+“It would!” Hannah said, and she smiled as she pictured Lilla’s horror, her immediate belief in her cousin’s guilt, and her equal quickness in protecting her own reputation by using the hint Hannah had dropped about Mr. Pilgrim’s little secrets.
+
+===Chinese===
+
+“那昨天晚上我和露丝进门的时候，你到底哭的是哪一出？你该乐得直蹦才对呀，姑娘！”
+
+“可后来爸爸来了，把他说得一无是处，斯宾塞-史密斯太太又说他人品不好。她说他如今编排您，是怕您把他那些事抖搂出去。她说您手里握着他的把柄。您没有，对不对，莫尔小姐？您说过，斯宾塞-史密斯家的宴会之前，您从没见过他——他也是这么跟我讲的，可我该信谁呢？”
+
+汉娜在床沿坐下，望着自己交叠的两手；有几分钟，她心里想的是莉拉，多过想埃塞尔，也多过想自己。“这么说，你把听来的关于我的话，讲给斯宾塞-史密斯太太听了，是不是？”
+
+“讲了。我不是有意的，可话自己溜出来了。”
+
+“果然溜了！”汉娜说着，笑了；她想象得出莉拉那副惊骇的样子，想象她一听便信了表妹的罪过，又同样麻利地保全自己的名声——用的正是汉娜随口丢下的那句关于皮尔格林先生小秘密的暗示。
+
+===Original===
+
+“And oh, Miss Mole, don’t tell me lies to comfort me,” Ethel begged.
+
+Hannah had already made her decision, but these courageous words ennobled the task she had set herself and though she doubted Mr. Pilgrim’s worthiness of the girl who had uttered them, she would not allow the doubt to influence her. “You can go on loving him,” she said. “He hasn’t told you any lies, not about me, anyhow, and I don’t suppose he has ever committed what he would call a sin. That’s what’s the matter with him. You see, he’s got a grudge against me. I shut my door in his face once, and I’d do it again, and, worse still, I believe I laughed at him. He can’t forgive that, and then, if he loves you, he has an interest in looking after you and trying to get rid of me. He wouldn’t like me to do you harm. I don’t blame him. I don’t blame anybody. What’s the use?”
+
+“Then wasn’t there a cousin Hilda?” Ethel asked timidly, making sure of Mr. Pilgrim’s perfections before she gave way to her joy.
+
+“Not in the flesh,” Hannah said, “but in every other way, there was, and now she has vanished and her works follow her. The evil that men do﻿—” Her words slipped into silence and after a moment she added, very softly, to herself, “But it was not evil.”
+
+===Chinese===
+
+“哦，莫尔小姐，求您别说谎话哄我，”埃塞尔央求道。
+
+汉娜早已拿定了主意，可这句有骨气的话，把她给自己派下的那桩差事又抬高了几分；她虽然疑心皮尔格林先生配不上说出这句话的姑娘，却不肯让这份疑心左右自己。“你可以照旧爱他，”她说。“他没有对你说过谎——起码关于我的事没有；而且我想，他也从没做过一件他自己称得上罪的事。他的毛病正在这里。你瞧，他跟我记着仇。有一回我当着他的面关了门，再来一回我照样关；更糟的是，我记得我还笑了他。这个他咽不下去。再者，他既然爱你，就少不了要照管你，也少不了要设法把我打发掉；他不乐意我连累你。我不怪他。我谁也不怪。怪有什么用？”
+
+“那不是还有位希尔达表妹吗？”埃塞尔怯生生地问，还非得把皮尔格林先生的十全十美核实清楚了，才肯放心让欢喜决堤。
+
+“肉身上没有，”汉娜说，“可除此之外，样样都有。如今她无影无踪了，她的事迹却尾随着她。人的恶行，身后犹存——”她的话滑进了沉默；过了一会儿，她又极轻地、像自言自语似的添了一句：“可那并不是恶。”
+
+===Original===
+
+She was not looking at Ethel, but she could feel her fascinated stare at this new species, at a woman who seemed good, who had never failed to give help when it was wanted, and yet confessed to wickedness, without apology or excuse.
+
+“I shall have to tell Father,” Ethel said with difficulty.
+
+Hannah raised her head sharply. “I don’t see the necessity,” she said, and she thought of Ruth, laughing at the pantomime and proud of Wilfrid’s company.
+
+“But don’t you see, I must. It’s only fair to Mr. Pilgrim, and to me. Mrs. Spenser-Smith will be saying things about him. Why, it might ruin him!”
+
+===Chinese===
+
+她没有看埃塞尔，却感觉得到埃塞尔那看得出神的眼光——盯着这个新奇的物种：一个女人，看起来是善的，人有所求时从未拒绝过援手，却又招认自己行过恶，不辩白，也不开脱。
+
+“我得去告诉爸爸，”埃塞尔好不艰难地说。
+
+汉娜倏地抬起头。“我看不出有什么必要，”她说，心里却想着露丝——这会儿正笑嘻嘻地看童话剧呢，还为自己有威尔弗里德作伴而得意。
+
+“可您难道不明白，我非说不可。这对皮尔格林先生才公平，对我才公平。斯宾塞-史密斯太太会去说他的闲话的。哎呀，这会把他毁了呀！”
+
+===Original===
+
+“Then tell him,” Hannah said wearily.
+
+“I’m sorry, Miss Mole, I really am. It seems mean, I know, and I’ve always liked you, but you see, don’t you?”
+
+What Hannah saw most clearly was her own shabby, homeless figure, and it amazed her that Ethel did not see it too, but she said, “Yes, yes, I see it all. Don’t tell him until Ruth’s in bed. And don’t tell her at all. I’ll send her to bed early, and I’ll go out. It would be uncomfortable for you, wouldn’t it, to know I was in the next room? Wouldn’t it?” she persisted.
+
+“Oh, yes, Miss Mole, it would. You think of everything, and I’ll do my best. I’ll ask Father to forgive you and, you’ve been so good to us, I’m sure he will.”
+
+“Well, leave me now,” Hannah said.
+
+===Chinese===
+
+“那就去说吧，”汉娜有气无力地说。
+
+“我很难过，莫尔小姐，真的难过。我知道这显得不够意思，我一向也喜欢您，可您明白的，对不对？”
+
+汉娜看得最分明的，却是她自身那副寒酸无家的影子；埃塞尔竟看不见这个，倒叫她诧异。可她说：“明白，明白，我全明白。等露丝上了床再告诉他。至于露丝，一个字也别提。我打发她早早睡下，自己出门去。晓得我就在隔壁屋里，你总归别扭的，是不是？是不是？”她追问了一句。
+
+“哦，是的，莫尔小姐，是别扭。您什么事都想到了，我也会尽力的。我会求爸爸饶恕您；您待我们这样好，我相信他会饶的。”
+
+“好了，这会儿让我一个人待着吧，”汉娜说。
+
+===Original===
+
+She counted her money. She would not stay to be blessed by Mr. Corder’s forgiveness. She would go tomorrow. She had no intention of going without giving Robert Corder an opportunity to repeat his generosity and herself the unlikely pleasure of refusing it. She had made her choice. She had sacrificed Ruth to Ethel’s chance of happiness, but she could not sacrifice all her dignity to Ruth, who had her Uncle Jim to care for her, and to Uncle Jim, Hannah wrote, before she went downstairs, and, turning to look at the little ship which had been her companion for so long, she decided that Ruth should have it in exchange for Hannah Mole.
+
+Years seemed to pass over her head while she waited for Ruth and Wilfrid to come in, and while she listened to all they had to tell her. The evening meal, strained by Robert Corder’s general disgust with uncalled for circumstances, Ethel’s nervous excitement and Ruth’s carefulness to let fall no revealing word, seemed everlasting, and then there was the night-light to be lit for the last time, and there were more of Ruth’s confidences to hear, before Hannah could leave the house, bareheaded and wearing her old ulster.
+
+===Chinese===
+
+她数了数自己的钱。科德先生的饶恕之福，她可不留下来领受。她明天就走。可她不打算悄没声地走掉；她要给罗伯特·科德一个机会，让他把那份慷慨再施舍一遍，也让自己尝一尝那份不大可能有的快乐——把它回绝掉。她已作出抉择。为了埃塞尔那一线幸福的机会，她把露丝牺牲了；可她的尊严，她不能尽数牺牲给露丝——露丝自有吉姆舅舅照管。下楼之前，汉娜给吉姆舅舅写了信；写罢转身，看见那只小船——与她作伴多年的老友——她拿定主意：船该归露丝，拿它抵一个汉娜·莫尔。
+
+等露丝和威尔弗里德回来，又听他们讲完各自要讲的一切，仿佛有几年的光阴从她头顶上碾了过去。晚间那顿饭——罗伯特·科德对这场凭空冒出来的变故满肚子嫌恶，埃塞尔神经紧张、兴奋难按，露丝小心翼翼不肯漏出半个泄露机关的字眼——吃得仿佛没有尽头；然后，还有那盏夜灯要作最后一回点起，还有露丝更多的悄悄话要听，汉娜这才出得了门：光着头，披着她那件旧阿尔斯特长大衣。
+
+===Original===
+
+She hesitated at Mr. Samson’s gate, but she did not open it. She was afraid she would cry if anyone spoke kindly to her, and more afraid that the signs of this weakness were on her face. And why was she so miserable? She had foreseen all this and been prepared to meet it without a murmur. Was it because she was leaving Ruth, because her secret was being discussed in the study, or because she had no money and no home? It was because of all of these, but they were only part of her distress, for she could no longer trust that spring of hope which, hitherto, had always flowed for her, sometimes feebly, more often with iridescent bubbles which might break as she put her lips to them and change their shape, but kept a quality that refreshed her. The spring had run dry and, as though she went in search of another, she hurried up the street in a drizzling rain and followed the route she and Mr. Blenkinsop had taken when they had walked together at night and found nothing to say to one another. It was strange to remember that she would have been as happy, then, without him, and now, with each step she took, her desire to speak to him increased, not to tell him anything, just to speak to him, before she went away.
+
+She went round the hill with no regard for the cliffs and the dark river and the sparkling docks she loved so well. She knew they were there and, in a way, they comforted her, but she did not look at them. She hurried down the sloping ground, across The Green and across Albert Square, and she did not slacken her pace until she reached Mrs. Gibson’s door. The door was open, and Mr. Blenkinsop, in his coat and hat, was turning to shut it for the night.
+
+===Chinese===
+
+她在桑普森先生家大门口迟疑了一下，却没有开门。她怕的是，这时若有谁对她说句体己话，她会哭出来；更怕自己脸上已经带着这软弱的印记。可她何以这样凄惶？这一切她早预见到了，也曾打定主意，一声不哼地迎受下来。是因为要离开露丝？因为她的秘密正在书房里受人议论？还是因为她身无分文、又没了安身之处？缘故都有份，可它们只是她愁苦的一部分；因为她再不敢信那一眼希望之泉了——那泉源直到此刻始终为她涌流，有时流得细弱，更多的时候浮起虹彩的泡泡，她把嘴唇凑上去时，泡泡或许就破、就变了形状，却总有一种叫她神清气爽的意味。如今泉眼干了。她像是去寻另一眼泉似的，冒着毛毛细雨急急往街上走去，沿着那晚她和布伦金索普先生夜里同走的那条路——那晚他们同行，却找不出一句话来说。回想起来真怪：那时节便是没有他，她也一样快活；而今，她每迈一步，想同他说话的渴望便添一分——不为告诉他什么，只想同他说说话，趁她还没走。
+
+她绕着山冈走去，对那悬崖、黑沉沉的河、灯火闪灼的船坞——她素来那样钟爱的一切——看也不看。她知道它们在那里，它们多少也给了她安慰，可她并不朝它们望。她急急奔下缓坡，穿过绿地，穿过阿尔伯特广场，直到吉布森太太门前，脚步才缓了下来。门开着，布伦金索普先生衣帽齐整，正回身要关门歇夜。
+
+## XL / 第四十章
+
+===Original===
+“I have just come back from Beresford Road,” he said. “They told me you were out.”
+
+“They?” Hannah said anxiously.
+
+Mr. Blenkinsop smiled. “A loose expression! I only saw the servant. How did we miss each other?”
+
+“I’ve been for a walk,” Hannah said, watching Mr. Blenkinsop hanging up his coat and hat.
+
+===Chinese===
+“我刚从贝雷斯福德路回来，”他说。“他们说你出门了。”
+
+“他们？”汉娜急急地问。
+
+布伦金索普先生微微一笑。“这话说得笼统了！我只见到了用人。咱们俩怎么会错过的呢？”
+
+“我出去散步来着，”汉娜说，眼睛望着布伦金索普先生挂大衣和帽子。
+
+===Original===
+“You oughtn’t to do that, at this time of night. And nothing on your head! It’s quite wet,” he said in annoyance.
+
+“What time is it?” They spoke in low tones, careful for the slumbers of Mrs. Gibson and the little maid and the people in the basement.
+
+“Ten o’clock.”
+
+“Then I oughtn’t to be here, either. I must go back.” The smile of the alert Miss Mole was weak and wavering, like a nervous child’s. “I don’t really know why I came at all,” she said, and she looked at him as though she expected him to explain her action. “I shall be locked out. I forgot to bring my latchkey.”
+
+===Chinese===
+“这样的时辰可不该出去走动。头上还什么都不戴！外头湿得很呢，”他气恼地说。
+
+“现在几点钟了？”两人说话都压低了嗓音，唯恐搅扰了吉布森太太、小使女，还有地下室里那些人的酣睡。
+
+“十点了。”
+
+“这么说，我也不该在这儿。我得回去了。”机敏的莫尔小姐，这会儿笑得又弱又晃，像个胆小的孩子。“我实在不知道自己干吗要来，”她说，一面望着他，倒像要他来解释她的举动似的。“我会被锁在外头的。我忘了带门钥匙。”
+
+===Original===
+“Then we shall have to trouble Mr. Corder to let us in,” Mr. Blenkinsop said.
+
+That pronoun had an extraordinarily friendly sound in Hannah’s ears and she repeated it. “We’d better go now.”
+
+“No. Come upstairs. I’m going to make some tea. You’re cold and wet.”
+
+“But﻿—” Hannah began, and Mr. Blenkinsop said severely. “Just try to forget there are any such people as the Corders. I’ll go up first and turn on the light.”
+
+===Chinese===
+“那咱们就只好烦劳科德先生来给咱们开门了，”布伦金索普先生说。
+
+那个代词听在汉娜耳中，响着一种分外亲热的调子；她把它照原样又念了一遍。“咱们最好这就走吧。”
+
+“不。上楼来。我去沏点茶。你又冷又湿。”
+
+“可是——”汉娜刚起了个头，布伦金索普先生便板起脸说：“你只管把科德家那些人忘个一干二净。我先上去开灯。”
+
+===Original===
+Mr. Blenkinsop’s room was warm and glowing with firelight and a shaded lamp, and there was not a sound in the house but the lapping of the fire and not a sound in the street. A dreary peace stole over Hannah, an indifference to duty and disaster, and she went towards one of the deep armchairs in an unreasonable conviction that if she could once get between its arms she need never get out again.
+
+“Take off your coat, first,” Mr. Blenkinsop said. He was busy at a cupboard, getting out cups and saucers and a cannister of tea.
+
+“My poor old coat!” Hannah said with a vague laugh. Months ago she had promised Ruth not to wear it. “But it will have to last for a long time yet,” she said to herself. She leaned back and shut her eyes and listened to Mr. Blenkinsop’s movements, to the change in the notes of the kettle, and then the hissing sound as tea and water met, and she did not open them until he said, “There, drink that.”
+
+===Chinese===
+布伦金索普先生的屋子暖融融的，炉火和一盏罩着灯罩的灯烘出满室暖红；满屋只听得见炉火轻轻舐焰的低响，街上也悄无声息。一种凄清的安宁悄悄漫上汉娜心头，对职责也好，对灾祸也好，一概漠然了；她朝一张深陷的扶手椅走过去，心里存着一个不讲道理的确信：只要能在那两只扶手中间坐进去，从此就再不必出来了。
+
+“先把大衣脱了，”布伦金索普先生说。他正在碗柜跟前忙着，往外拿杯碟和一只茶叶罐。
+
+“我这件可怜的旧大衣！”汉娜含含糊糊地笑着说道。几个月前，她答应过露丝不再穿它。“可它还得再撑上好长一阵子呢，”她暗自说。她往椅背上一靠，闭上眼睛，听布伦金索普先生张罗的响动，听水壶的声音渐渐变了调，随后又是茶叶碰上滚水时的嘶嘶声；直到他说了句：“好了，喝吧。”她才睁开眼睛。
+
+===Original===
+Suddenly she was awake, remembering when she had last seen Mr. Blenkinsop, and urgent with all the things she ought to say to him before she went away. “Have you taken that cottage?” she said.
+
+“No. I was going to ask you if you’d like to sell it.”
+
+“Not to you,” she said quickly.
+
+“I don’t want it. I’ve found another that will suit us better, I think.”
+
+“But how﻿—” she was realising that she had not told him the house was hers. It was natural for him to know, and right, but she had not told him. “How do you know it belongs to me?” she asked, and though it was right for him to know, her eyes were wide and her mouth dropped piteously.
+
+===Chinese===
+她猛然全醒了，记起上回见布伦金索普先生是在什么时候，心里火烧火燎，急着要在离开以前，把该对他说的话统统说出来。“那座小屋，你租下了吗？”她说。
+
+“没有。我正想问你，愿不愿意把它卖掉。”
+
+“卖也不卖给你，”她赶紧说。
+
+“我不想要它。我另外找着一处，我想那处更合咱们用。”
+
+“可是你怎么——”她这才醒悟过来，自己从没告诉过他，那房子是她的。他知道，原是自然，也是应当，可她没有说过。“你怎么知道房子是我的？”她问；尽管他理应知道，她的眼睛还是睁得老大，嘴也可怜巴巴地耷拉下来。
+
+===Original===
+“I’ve been there again,” he said with a slight embarrassment, but a steady look. “I don’t like breaking appointments,” and at this description of the chase she had given him, she laughed without much mirth.
+
+Mr. Blenkinsop responded with a smile and then, quietly, looking at his well-shod feet, he said, “I’ve turned the fellow out.”
+
+Like an arrow from a bow, Hannah’s thin body darted forward, a hand on each arm of her chair, and the last embers of her loyalty leapt into a blaze under the indignant breath with which she cried, “How dare you? How dare you? What business was it of yours to interfere?”
+
+Without raising his head, Mr. Blenkinsop turned it towards the fire. “Somebody had to do it,” he said mildly. “You see, when it came to talking business, he couldn’t produce a deed or a lease and he isn’t a very competent liar. In the end, he had to refer me to the owner so I just told him he’d better go.”
+
+===Chinese===
+“我又到那儿去过一趟，”他说，神色间略略有些发窘，目光却是定的。“我不爱叫约会落空。”听他这样形容自己挨的那场追逐，她笑了，笑得却没什么快活。
+
+布伦金索普先生报以一笑，跟着垂下眼睛，望着自己脚上那双体面的皮鞋，轻轻说道：“我把那家伙撵走了。”
+
+汉娜瘦削的身子像离弦的箭一般朝前一冲，两手各扣住椅子的一只扶手，忠心的最后一堆余烬，在她义愤的一口气里腾地蹿成火苗，她嚷道：“你怎么敢？你怎么敢？干你什么事，要你来插手？”
+
+布伦金索普先生没有抬头，只把脸转向炉火。“总得有人来做这件事，”他心平气和地说。“你想，一谈到正经交易，他拿不出一张地契，也拿不出一张租约，扯起谎来又不高明。末了他只得叫我找业主去，我便直截了当，叫他趁早走人。”
+
+===Original===
+“Then you can just go back and tell him he can stay.”
+
+“Oh, he’s gone by this time, and the man who owns the farm is willing to buy the place. Somebody has to look after you,” he explained patiently.
+
+Hannah stood up and reached out blindly for her coat. “But not you,” she said, and her voice seemed to come from the very source of sorrow. “Isn’t there anybody in the world who won’t trample on the few things I’ve had?” she asked plaintively. “All these people﻿—why must they? And you﻿—I didn’t think you would do it.” Her anger took hold of her again. “What right had you to interfere?” she repeated. Then pure pain overcame her anger and, she said, “It doesn’t matter. It doesn’t matter, but I didn’t think you would do it. I didn’t think you would try to find out why I ran away.” Again she put out her hands for her coat, but they did not meet it and she sat down again, as though she had forgotten what she meant to do.
+
+===Chinese===
+“那你这就回去，告诉他，就说他可以留下好了。”
+
+“哦，这会儿他早走了。农场的主人倒愿意把这地方买下来。总得有人照看你，”他耐心地解释道。
+
+汉娜站起身，伸手盲目地去够她的大衣。“可不能是你，”她说，那声音像是打悲伤最深的源头里发出来的。“这世上难道就没有一个人，肯放过我仅有过的那几样东西吗？”她哀哀地问。“这许多人——何苦呢？还有你——我原当你不会这样。”怒气又把她攫住了。“你有什么权利来干涉？”她又说了一遍。跟着，纯粹的痛楚压过了怒气，她说：“没关系。没关系，可我原当你不会这样。我原当你不会去打听，我干吗要逃走。”她又伸出两手去够大衣，两只手却没碰着它，她又坐下了，仿佛忘了自己方才要干什么。
+
+===Original===
+“What else could I do?” he said simply. “I told you I couldn’t leave it at that. You were in trouble and you wouldn’t tell me what it was. I see now that I ought not to have gone without asking you, but I’m glad I did. No, I ought not to have gone, but when I went I thought there might be something I could do for you. All sorts of queer ideas came into my head and I never thought, I never thought for a moment﻿—.”
+
+Hannah dropped her hands from her face and he saw the familiar, teasing smile. “And yet it ought to have been the first thing that occurred to you.”
+
+“Ought it? I suppose I’m stupid. You’ll have to forgive me. I saw he was trying to rob you, or not caring whether he did or not, but I didn’t turn him out until﻿—until﻿—”
+
+“No, no,” Hannah mourned. “Don’t tell me. Don’t tell me anything he said. Is there no end to it? I didn’t mind your knowing about it, but I didn’t want you to see him. That’s why I ran away. I didn’t want you to see him and now you’ve seen him and talked to him. You’ve seen the kind of man I loved﻿—and lived with. It was the only thing, the only thing about me I didn’t want you to know﻿—the kind of man﻿—and even that I couldn’t keep. I can’t keep anything! Oh, let me go back. I must go back.” With a tremendous effort at self-command she changed her voice to one of acid amusement. “It seems to me that your affection for one woman has made rather a busybody of you, Mr. Blenkinsop.”
+
+===Chinese===
+“不这样，我又能怎样？”他简简单单地说。“我对你说过的，这件事我不能就这么撂开。你有难处，又不肯告诉我是什么难处。如今我明白，我不该不问你一声就去；可我又高兴我去了。不，我不该去，只是去的时候，我想着也许有什么是我能替你做的。脑子里转过各式各样古怪的念头，就是没有想过，一刻也没有想过——”
+
+汉娜把捂着脸的手放了下来，他看见了那熟悉的、带着打趣的笑。“可这原该是你头一个想到的呀。”
+
+“原该吗？想来我是笨。你只好包涵了。我看出他存心讹你的钱，要不就是讹不讹全不在乎，可我没有撵他走，直到——直到——”
+
+“不，不，”汉娜哀声说。“别告诉我。他说的什么，一个字也别告诉我。这件事难道就没有个完么？你知道了这回事，我不介意；可我不要你见到他。我逃走，就为的这个。我不要你见到他，这会儿你见了，还同他谈了话。你见着了我爱过的那种男人——还同他过了日子的那种男人。这是唯一的一桩，唯一一桩我不愿意叫你知道的事——那种男人——连这个我也留不住。我什么都留不住！哦，让我回去吧。我非回去不可。”她拼足力气管住自己，把声音换成一种又酸又带笑谑的腔调。“照我看，你为着一个女人动了情，倒把自己弄成个不折不扣的爱管闲事的人了，布伦金索普先生。”
+
+===Original===
+“I’m afraid that’s true,” he said. “Drink your tea. There’s no hurry. I want to tell you about the other cottage we’ve got hold of. It belongs to Ridding’s brother-in-law. He’s a farmer and he’ll be able to keep an eye on Ridding and help him with his fowls.” He was looking at the fire, avoiding her eyes, and he did not see astonishment gradually spreading over her face. “Ridding will be better in the country. An office isn’t the place for a man like that, and Mrs. Ridding thinks it will suit the baby. They’ll be going in about a fortnight and it’s a great load off my mind,” he ended with a deep sigh.
+
+“Take my cup,” Hannah said in a strangled voice. “Take my cup. I shall spill the tea. I’m going to laugh. But I can’t!” she cried after a moment. “Oh, what’s going to happen to me if I can’t laugh any more?”
+
+“You’re tired out,” he said.
+
+===Chinese===
+“这话说得怕是真的，”他说。“把茶喝了。不忙着走。我想同你说说咱们另外弄到手的那处小屋。屋主是里丁的内兄。他是个庄稼人，可以照应里丁，还能帮他养鸡。”他望着炉火，避开她的眼睛，没有看见惊愕正一点一点爬满她的脸。“里丁到了乡下会好起来的。坐办公室那样的营生，本不合他那种人，里丁太太也觉得乡下对娃娃好。他们约摸两个星期里动身，我心上的一块大石头可算落了地，”他长长叹了一口气，收了话。
+
+“把我的杯子接过去，”汉娜的声音憋得紧紧的。“把我的杯子接过去。茶要泼出来了。我要笑了。可我笑不出来！”过了一会儿她喊道。“哦，往后我要是再也不会笑了，那我可怎么办呢？”
+
+“你是累坏了，”他说。
+
+===Original===
+“Yes, but it isn’t that.” She looked about her, seeking an explanation. “It must be because it isn’t really funny,” she said in a low, puzzled voice. “You see, I thought you were in love with Mrs. Ridding. I thought the cottage was for you and her.”
+
+“Good God!” Mr. Blenkinsop exclaimed in horror, and again Hannah had the sensation that her heart was shrinking to the size of a pea. He was kind to her, as he was kind to Mrs. Ridding, but this was what he thought of such love affairs as hers, and now she stood up with a deceptive briskness.
+
+“And that,” she said, in a hard voice, “just shows you what kind of a mind I’ve got. I suspect everybody else of what I did myself! And now I must go back, for Ruth may want me.”
+
+“She can’t want you as much as I do,” Mr. Blenkinsop said quietly, in unmistakable accents.
+
+===Chinese===
+“是啊，可不是为这个。”她朝四下里张望，要找出个缘由来。“一定是因为，这件事其实并不好笑，”她低低地说，声音里满心困惑。“你瞧，我原当你是爱上里丁太太了。我当那小屋是给你跟她置下的。”
+
+“我的天！”布伦金索普先生骇然失声，汉娜又觉出那种感觉，仿佛她的心正缩成一粒豌豆。他待她好，也正像他待里丁太太好；可是对她那一路的爱情，他心里原来是这样的看法。她当下站起身来，带着一副装出来的爽利劲。
+
+“这一层嘛，”她的声音硬起来，“正好叫你瞧瞧，我长的是一颗什么样的心。我自己做下的事，就疑心人人都做！好了，如今我可得回去了，露丝兴许用得着我。”
+
+“她要你，决计要不到我要你的地步，”布伦金索普先生轻轻地说，声口里再没有半点含糊。
+
+===Original===
+Hannah stood quite still. She clung to her coat, but it dropped out of her hand, and she said slowly, addressing the wall in front of her, “This isn’t true.”
+
+“Yes, it’s true,” he said. “That’s why I’ve been bothering about the Riddings, to do something I thought would please you. And if you’re going to say you don’t care about me﻿—”
+
+“But I’m not!” Hannah cried, with a wide, tremulous smile. “I’m not! Don’t talk to me for a little while. Don’t say anything,” she begged and Mr. Blenkinsop was obediently silent while she lay back in her chair, telling herself that the miracle she had believed in had really happened, it had really happened, it was here, in this room, but in a moment she started up again. “I’ll tell you what we’ll do. We’ll sell the cottage and give the money to the Riddings.”
+
+===Chinese===
+汉娜站着一动不动。她还死死攥着大衣，大衣却从手里滑落了，她慢慢地开口，对着面前的墙壁说：“这不是真的。”
+
+“是真的，”他说。“我这些日子为里丁一家操心奔走，就为的做一件我想着会叫你欢喜的事。你要是打算说你并不在乎我——”
+
+“可我不打算！”汉娜喊道，脸上绽开一个宽宽的、颤巍巍的笑。“我不！这一会儿先别跟我说话。什么都别说，”她央告着，布伦金索普先生便乖乖地没了声；她仰身靠回椅子里，告诉自己，她一直信着的那个奇迹当真应验了，当真应验了，就在这里，就在这间屋子里；可不多时，她又霍地直起身来。“我说，咱们这么办。把小屋卖掉，钱送给里丁一家。”
+
+===Original===
+“As a thank-offering!” he said.
+
+“Yes,” she said, rather wistfully, “if it seems like that to you. Well, you know everything about me.”
+
+“No,” he said, “and I don’t think I ever shall,” a speech more satisfying to Hannah than any more lover-like protestation.
+
+===Chinese===
+“权当谢恩的祭礼！”他说。
+
+“好，”她说，语气里颇有点怅惘，“既然在你看来是那么回事。好了，我的事你全知道了。”
+
+“不，”他说，“我想我永远也不会知道个全。”这句话落在汉娜耳中，比任何更像情话的表白都叫她受用。
+
+===Original===
+It was twelve o’clock when they walked down Beresford Road, and Hannah had no latchkey, and Mr. Blenkinsop was looking forward to his interview with Robert Corder. And, after all, Ruth need never know, Hannah thought, in great content, and Mr. Corder would be relieved of the responsibility of taking action, and Ethel would marry Mr. Pilgrim and, surely, Uncle Jim would rescue Ruth and Robert Corder would marry Patsy Withers and find her somewhat dull after the incalculableness of Miss Mole, and, for this misfortune, Lilla would find compensation in the disappearance of a cousin who would cause her no more anxiety. The miracle had happened and though, through the wonder of it, there were regrets for Ruth, Hannah had never been less inclined to doubt that everything was for the best.
+
+Can this be me? she asked herself. She had run up the road, two hours ago, in a drizzling rain and an unbearable loneliness, and now she had hold of Mr. Blenkinsop’s hand and the stars were shining.
+
+“We’ll go away,” he was saying, and she glanced up at him and wondered if, like herself, he saw something whimsical and unlikely in their love. She hoped he did not. She could trust herself to see it with other people’s eyes and laugh, with them, without doing it any injury, but, for him, she wished this happiness to be too solemn and beautiful for mirth.
+
+===Chinese===
+他们顺着贝雷斯福德路一路走来时，已是十二点钟；汉娜没有带门钥匙，布伦金索普先生正满心盼着同罗伯特·科德的那一场会面。而说到底，露丝根本不必知道，汉娜心满意足地想；科德先生从此卸下那副非有所行动不可的重担；埃塞尔会嫁给皮尔格林先生；吉姆舅舅呢，准会来把露丝搭救出去；罗伯特·科德会娶佩茜·威瑟斯，而在领教过莫尔小姐的深不可测之后，会觉得她有几分乏味；至于这个不幸，莉拉自会得到补偿——那个叫她悬心的表妹从此不见了，再不会叫她操一丝的心。奇迹当真发生了；虽然透过奇迹的光晕，也为露丝存着遗憾，汉娜却从来不曾像此刻这样笃信不疑：一切都是最好的安排。
+
+这是我么？她问自己。两个钟头以前，她顶着毛毛细雨，怀着难熬的孤独，一路奔上这条街；如今她手里握着布伦金索普先生的手，天上星光正亮。
+
+“咱们要远走高飞，”他这样说着；她抬头瞥了他一眼，心里疑惑，他是不是也同她自己一样，在这场爱情里看出几分古怪无稽、不大像真的意思。但愿他没有。借旁人的眼睛来看它，跟着旁人一道笑它，又不叫它受半点伤——这一层她信得过自己；可是在他跟前，她但愿这份幸福庄严、美丽得叫人笑不出声。
+
+===Original===
+“We’ll go away,” he said. “I’ll leave the bank. You’ve made me rather ashamed of the bank. It’s too safe.”
+
+“But I want safety now! That’s the worst of happiness﻿—it makes you want safety. We mustn’t want it. I’ve always been afraid of wanting too much,” she said.
+
+“Oh﻿—my poor heart!” Mr. Blenkinsop exclaimed in a broken voice, and stopped and stooped to kiss her.
+
+===Chinese===
+“咱们要远走高飞，”他说。“银行里的差事我辞掉。你叫我对银行有几分羞愧了。它太四平八稳。”
+
+“可如今我要的正是安稳！这就是幸福顶坏的地方——它叫人想要安稳。咱们不能要。我一向就怕要得太多，”她说。
+
+“哦——我可怜的心哪！”布伦金索普先生叫道，声音都哽住了；他停住脚，俯下身去吻她。

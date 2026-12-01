@@ -1,3 +1,14361 @@
+## To the Reader / 致读者
+===Original===
+
+*Poeta nascitur non fit*,1 is a sentence of as great truth as antiquity; it being most certain, that all the acquired learning imaginable is insufficient to complete a poet, without a natural genius and propensity to so noble and sublime an art. And we may, without offence, observe, that many very learned men, who have been ambitious to be thought poets, have only rendered themselves obnoxious to that satyrical inspiration our Author wittily invokes:
+
+> Which made them, though it were in spite
+
+Of nature and their stars, to write.
+
+On the one side some who have had very little human learning, but were endued with a large share of natural wit and parts, have become the most celebrated (Shakespeare, D’Avenant, etc.) poets of the age they lived in. But, as these last are, *Rarae aves in terris*, so, when the muses have not disdained the assistances of other arts and sciences, we are then blessed with those lasting monuments of wit and learning, which may justly claim a kind of eternity upon earth. And our author, had his modesty permitted him, might, with Horace, have said,
+
+> Exegi monumentum aere perennius:2
+
+Or, with Ovid,
+
+> Jamque opus exegi, quod nec Jovis ira, nec ignis,
+
+Nec poterit ferrum, nec edax abolere vetustas.3
+
+===Chinese===
+
+*Poeta nascitur non fit*（诗人是天生的，不是造就的）1，这句话古旧而极真；因为可以断言：若无对这门高贵崇高艺术的天才与天性，任凭怎样后天的博学，都不足以成就一个诗人。我们也不妨不指名地指出：许多极有学问的人一心想被当作诗人，结果只是招来了我们作者机智祈请的那种讽刺的灵感：
+
+> 那灵感叫他们违着天性
+>
+> 和星宿，硬要写诗。
+
+另一方面，另一些人几乎未曾受过多少人文教育，却天赋着丰厚的天然才情，反而成了他们那个时代最负盛名的诗人（莎士比亚、达文南特等）。但正如后者是 *Rarae aves in terris*（世上的珍禽），所以当缪斯们不鄙薄其他艺术与科学的辅助时，我们便得享那些才学与智慧的不朽纪念碑——它们尽可在人间自称一种永恒。我们的作者，若非谦逊所限，本可像贺拉斯一样说：
+
+> Exegi monumentum aere perennius（我建成了一座比青铜更永久的纪念碑）2
+
+或者像奥维德一样：
+
+> Jamque opus exegi, quod nec Jovis ira, nec ignis, nec poterit ferrum, nec edax abolere vetustas（如今我完成了这件作品，朱庇特的雷霆、烈火、铁刃和吞噬一切的岁月都不能将它销毁）3
+
+===Original===
+
+The Author of this celebrated Poem was of this his last composition: for although he had not the happiness of an academical education, as some affirm, if may be perceived, throughout his whole Poem, that he had read much, and was very well accomplished in the most useful parts of human learning.
+Rapin (in his reflections) speaking of the necessary qualities belonging to a poet, tells us, he must have a genius extraordinary; great natural gifts; a wit just, fruitful, piercing, solid, and universal; an understanding clear and distinct; an imagination neat and pleasant; an elevation of soul, that depends not only on art or study, but is purely the gift of heaven, which must be sustained by a lively sense and vivacity; judgment to consider wisely of things, and vivacity for the beautiful expression of them, etc.
+Now, how justly this character is due to our Author, we leave to the impartial reader, and those of nicer judgment, who had the happiness to be more intimately acquainted with him.
+The reputation of this incomparable Poem is so thoroughly established in the world, that it would be superfluous, if not impertinent, to endeavour any panegyric upon it. King Charles II whom the judicious part of mankind will readily acknowledge to be a sovereign judge of wit, was so great an admirer of it, that he would often pleasantly quote it in his conversation. However, since most men have a curiosity to have some account of such anonymous authors, whose compositions have been eminent for wit or learning, we have, for their information, subjoined a short Life of the Author.
+
+===Chinese===
+
+这部名诗的作者正属于最后这一类：因为尽管如某些人所言，他未曾有幸受大学教育，但通读全诗便可察觉，他读书极多，在人文之学最有用的各门上都有极好的修养。
+
+拉潘（在其《反思录》中）谈到诗人必备的素质时告诉我们：他必须有超凡的天才；深厚的天然禀赋；一种公正、丰饶、犀利、扎实而通达的才智；清晰明澈的理解力；纯净可喜的想象力；一种灵魂的昂扬——它不单靠艺术或研习，而纯是上天的恩赐，还须有活跃的感受力和生气来支撑；有对事物深思熟虑的判断力，又有把它们漂亮表达出来的生气，等等。
+
+至于这份赞辞用在我们的作者身上何等公允，我们留给公正的读者，以及那些有幸与他过从较密、眼光更精的评判者。
+
+这部无与伦比的诗的声誉早已在世上确立，再对它作任何颂扬，不说冒失，至少也是多余。查理二世国王——有识见的人们都乐于承认他是才智的最高裁判——就极爱此诗，常常在谈笑间信口援引。不过，既然多数人都好奇想知道这类匿名作者的来历——他们的作品以才智或学问著称——我们便为满足这份好奇心，附上了作者的一篇小传。
+
+## The Author’s Life / 作者生平
+===Original===
+
+Samuel Butler, the Author of this excellent Poem, was born in the Parish of Strensham, in the county of Worcester, and baptized there the 13th of Feb. 1612. His father, who was of the same name, was an honest country farmer, who had some small estate of his own, but rented a much greater of the Lord of the Manor where he lived. However, perceiving in this son an early inclination to learning, he made a shift to have him educated in the free-school at Worcester, under Mr. Henry Bright; where having passed the usual time, and being become an excellent school-scholar, he went for some little time to Cambridge, but was never matriculated into that University, his father’s abilities not being sufficient to be at the charge of an academical education; so that our Author returned soon into his native county, and became clerk to one Mr. Jefferys, of Earl’s-Croom, an eminent Justice of the Peace for that County, with whom he lived some years, in an easy and no contemptible service. Here by the indulgence of a kind master, he had sufficient leisure to apply himself to whatever learning his inclinations led him, which were chiefly history and poetry; to which, for his diversion, he joined music and painting; and I have seen some pictures, said to be of his drawing, which remained in that family; which I mention not for the excellency of them, but to satisfy the reader of his early inclinations to that noble art; for which also he was afterwards entirely beloved by Mr. Samuel Cooper, one of the most eminent painters of his time.
+He was after this recommended to that great encourager of learning, Elizabeth Countess of Kent, where he had not only the opportunity to consult all manner of learned books, but to converse also with that living library of learning, the great Mr. Selden.
+Our Author lived some time also with Sir Samuel Luke, who was of an ancient family in Bedfordshire but, to his dishonour, an eminent commander under the usurper Oliver Cromwell: and then it was, as I am informed, he composed this loyal Poem. For, though fate, more than choice, seems to have placed him in the service of a Knight so notorious, both in his person and politics, yet, by the rule of contraries, one may observe throughout his whole Poem, that he was most orthodox, both in his religion and loyalty.
+
+===Chinese===
+
+塞缪尔·巴特勒（Samuel Butler），这部杰作的作者，生于伍斯特郡斯特伦舍姆教区，并于 1612 年 2 月 13 日在那里受洗。他的父亲与他同名，是个诚实的乡下庄稼人，自家有些薄产，但主要租种所居庄园领主的田地。不过，见这孩子早早显出向学的志趣，他还是设法送他进了伍斯特的免费学校，师从亨利·布莱特（Henry Bright）先生；在那里修完通常的年限、成为一名出色的学生之后，他又去剑桥逗留了短短一阵，但始终未在那所大学注册——父亲的家底供不起大学教育的开销。于是我们的作者不久便回到本郡，给厄尔斯克鲁姆的杰弗里斯先生（Mr. Jefferys）当文书；杰弗里斯是该郡有名的治安法官。作者在他门下过了几年，差事清闲而不失体面。在这里，承蒙主人宽厚，他有充裕的闲暇随心研习学问，主要是历史与诗歌；消遣之余，又兼习音乐与绘画。我见过几幅据说是他手笔的画，还留在那家人手里；提这一点并非说画得多好，只想让读者知道他早年对这门高贵艺术的志趣；也正因如此，他后来深得塞缪尔·库珀先生（Mr. Samuel Cooper）——他那个时代最负盛名的画家之一——的钟爱。
+
+此后经人引荐，他投到学问的大赞助人肯特伯爵夫人伊丽莎白（Elizabeth, Countess of Kent）门下；在那里他不但有机会翻检各种学术书籍，还能与那座活的藏书楼、伟大的塞尔登先生（Mr. Selden）交谈。
+
+我们的作者还在塞缪尔·卢克爵士（Sir Samuel Luke）府上待过一段时间。卢克家是贝德福德郡的旧族，只是很不光彩，他是篡位者奥利弗·克伦威尔麾下的一员显赫将领；而据我所知，作者正是在那段时间写成这首效忠王室的讽诗的。因为，尽管把他安插在这样一位无论人品还是政见都声名狼藉的骑士门下，与其说是他自己的选择，不如说是命运的摆布，然而按照“相反相成”的道理，通读全诗便可看出：他在宗教和忠诚两方面都是最正统的。
+
+===Original===
+
+And I am the more induced to believe he wrote it about that time, because he had then the opportunity to converse with those living characters of rebellion, nonsense, and hypocrisy, which he so livelily and pathetically exposes throughout the whole work.
+After the restoration of King Charles II those who were at the helm, minding money more than merit, our Author found that verse in Juvenal to be exactly verified in himself:
+
+> Haud facile emergunt, quorum virtutibus obstat
+
+Res angusta domi:4
+
+And being endued with that innate modesty, which rarely finds promotion in princes’ courts. He became Secretary to Richard Earl of Carbury, Lord President of the Principality of Wales, who made him Steward of Ludlow-Castle, when the Court there was revived. About this time he married one Mrs. Herbert, a gentlewoman of a very good family, but no widow, as the Oxford Antiquary has reported; she had a competent fortune, but it was most of it unfortunately lost, by being put out on ill securities, so that it was of little advantage to him. He is reported by the Antiquary to have been Secretary to his Grace George Duke of Buckingham, when he was Chancellor to the University of Cambridge; but whether that be true or no, it is certain, the Duke had a great kindness for him, and was often a benefactor to him. But no man was a more generous friend to him, than that Mecaenas of all learned and witty men, Charles Lord Buckhurst, the late Earl of Dorset and Middlesex, who, being himself an excellent poet, knew how to set a just value upon the ingenious performances of others, and has often taken care privately to relieve and supply the necessities of those, whose modesty would endeavour to conceal them; of which our author was a signal instance, as several others have been, who are now living. In fine the integrity of his life, the acuteness of his wit, and easiness of his conversation, had rendered him most acceptable to all men; yet he prudently avoided a multiplicity of acquaintance, and wisely chose such only whom his discerning judgment could distinguish (as Mr. Cowley expresseth it)
+
+> From the great vulgar or the small.
+
+===Chinese===
+
+我之所以更倾向于相信他就是在那段时间写成此诗，是因为他当时正好得以同那些活生生的叛逆、荒唐与虚伪的角色朝夕相处，而全书中被他揭露得如此活灵活现、鞭辟入里的，正是这类人物。
+
+查理二世复辟之后，当政诸公眼里只有钱、没有才，我们的作者发觉尤维纳利斯的诗句恰恰应在自己身上：
+
+> 家境窘迫，纵有美德也难出头（Haud facile emergunt, quorum virtutibus obstat res angusta domi）：4
+
+他天赋谦退，而这种品格在君王的宫廷里向来难得晋升。他做了威尔士亲王封国枢密院院长卡伯里伯爵理查（Richard, Earl of Carbury）的秘书；勒德洛城堡复设宫廷时，伯爵委任他为城堡总管。大约在这时，他娶了赫伯特夫人（Mrs. Herbert），一位出身极好人家的淑女——并非如牛津那位古物家所传是个寡妇；她带来一份可观的财产，可惜其中大半投在不可靠的担保上折损了，于他几乎无所助益。据那位古物家说，他还当过剑桥大学校长白金汉公爵乔治殿下的秘书；此说真伪姑且不论，公爵确乎对他青眼有加，时常周济他。但对他最慷慨的朋友，莫过于那位一切才智之士的梅塞纳斯——查理·萨克赫斯特勋爵（Charles, Lord Buckhurst），即已故的多塞特与米德尔塞克斯伯爵：他自己就是出色的诗人，深知如何公允掂量别人的精妙之作，而且常常暗中接济、贴补那些因自谦而羞于告贫之人的窘迫；我们的作者便是一个显著的例子，如今在世的此类人物还有好几位。总之，他立身的端正、才思的敏锐、谈吐的随和，使他人人乐于亲近；但他谨慎地不广交游，只择那些凭他慧眼足以甄别的人为友（用考利先生的话说），
+
+> 既不属大俗人，也不属小俗人。
+
+===Original===
+
+And having thus lived to a good old age, admired by all, though personally known to few, he departed this life in the year 1680, and was buried at the charge of his good friend Mr. Longuevil, of the Temple, in the yard belonging to the church of St. Paul’s Covent-garden, at the west-end of the said yard, on the north side, under the wall of the said church, and under that wall which parts the yard from the common highway. And since he has no monument yet set up for him, give me leave to borrow his epitaph from that of Michael Drayton, the poet, as the author of Mr. Cowley’s has partly done before me:
+
+> And though no monument can claim
+
+To be the treasurer of thy name;
+
+This work, which ne’er will die, shall be
+
+An everlasting monument to thee.
+
+===Chinese===
+
+他就这样活到高寿，人人敬慕而少有人亲识，于 1680 年辞世，由他的好友、律师公会的朗厄维尔先生（Mr. Longuevil）出资安葬，葬在科文特花园圣保罗教堂附属墓地的西端、北侧，在该教堂的墙下、墓地与公共大道隔墙相接之处。既然至今还没有人给他立碑，请容我借用诗人迈克尔·德雷顿（Michael Drayton）的墓志铭来作他的墓志，正如考利先生墓志的作者在我之前已经部分做过的那样：
+
+> 纵然没有碑石敢自称
+>
+> 是你声名的保管人；
+>
+> 这部永不会死的作品，将是你
+>
+> 一座永远的纪念碑。
+
+## Part I / 第一部
+===Original===
+
+
+
+===Chinese===
+
+〔第一部〕
+
+### Canto I / 第一歌
+===Original===
+
+Sir Hudibras his passing worth,
+
+The manner how he sallied forth,
+
+His arms and equipage are shown;
+
+His horse’s virtues, and his own.
+
+Th’ adventure of the Bear and Fiddle
+
+Is sung, but breaks off in the middle.
+When civil dudgeon5 first grew high,
+
+And men fell out they knew not why;
+
+When hard words, jealousies, and fears,
+
+Set folks together by the ears,
+
+And made them fight, like mad or drunk,
+
+For dame Religion as for punk;
+
+Whose honesty they all durst swear for,
+
+Though not a man of them knew wherefore;
+
+When gospel-trumpeter, surrounded
+
+With long-ear’d rout, to battle sounded,
+
+And pulpit, drum ecclesiastick,
+
+Was beat with fist, instead of a stick;
+
+Then did Sir Knight abandon dwelling,
+
+And out he rode a colonelling.
+
+A wight he was, whose very sight would
+
+Entitle him Mirror of Knighthood;
+
+That never bent his stubborn knee
+
+To any thing but chivalry;
+
+Nor put up blow, but that which laid
+
+Right worshipful on shoulder-blade:
+
+Chief of domestic knights and errant,
+
+Either for cartel or for warrant;
+
+Great on the bench, great in the saddle,
+
+That could as well bind o’er, as swaddle:6
+
+Mighty he was at both of these,
+
+And styl’d of war, as well as peace.
+
+(So some rats, of amphibious nature,
+
+Are either for the land or water.)
+
+But here our authors make a doubt
+
+Whether he were more wise, or stout.
+
+Some hold the one, and some the other;
+
+But howsoe’er they make a pother,
+
+The diff’rence was so small, his brain
+
+Outweigh’d his rage but half a grain;
+
+Which made some take him for a tool,
+
+That knaves do work with, call’d a fool.
+
+And offer to lay wagers that
+
+As Montaigne, playing with his cat,7
+
+Complains she thought him but an ass,
+
+Much more she would Sir Hudibras;
+
+(For that’s the name our valiant Knight
+
+To all his challenges did write.)
+
+But they’re mistaken very much;
+
+’Tis plain enough he was no such.
+
+We grant, although he had much wit,
+
+H’ was very shy of using it;
+
+As being loth to wear it out,
+
+And therefore bore it not about;
+
+Unless on holy-days, or so,
+
+As men their best apparel do.
+
+Beside, ’tis known he could speak Greek
+
+As naturally as pigs squeak:
+
+That Latin was no more difficile,
+
+Than to a blackbird ’tis to whistle.
+
+Being rich in both, he never scanted
+
+His bounty unto such as wanted:
+
+But much of either would afford
+
+To many, that had not one word.
+
+For Hebrew roots, although they’re found
+
+===Chinese===
+
+休迪布拉斯爵士超群的身价，
+
+他如何开拔出征的方式，
+
+他的兵甲与行头，一一呈现；
+
+他的坐骑与他本人的德行。
+
+熊与提琴的冒险
+
+有歌为证，但唱到一半便断。
+
+当内讧的怨气5初初高涨，
+
+人们翻了脸，却不知为的哪桩；
+
+当恶言、猜忌和恐慌
+
+挑得街坊邻里捉对厮吵，
+
+教他们像疯子醉汉一样开打，
+
+为宗教夫人，如同为窑姐儿争风；
+
+她的贞操人人敢打包票，
+
+尽管没有一个说得上门道；
+
+当福音的号手，被一伙
+
+长耳朵的信众围在当中，吹响冲锋号，
+
+布道坛这面教会的战鼓，
+
+捱的不是鼓槌，而是拳头；
+
+骑士老爷这才弃家出走，
+
+骑马上任，干起了上校。
+
+这一位爷，光凭一副长相
+
+就当得起“骑士道的镜子”的尊号；
+
+他那对倔强的膝盖
+
+从来只向骑士之道弯；
+
+他受下的打击也只有一种：
+
+端端正正、可敬可仰地落在肩胛骨上：
+
+他是居家骑士兼游侠骑士的双料首领，
+
+递战书也递拘票，样样在行；
+
+法官席上他是大人物，马鞍上也是，
+
+既会具结拿人，也会襁褓裹婴：6
+
+这两样他都是好手，
+
+文的头衔、武的头衔一肩挑。
+
+（正如有些老鼠天生两栖，
+
+陆上也行，水中也行。）
+
+但说到此处，我们的作者们起了争执：
+
+他到底更智，还是更勇。
+
+有人主这头，有人主那头；
+
+可任凭他们怎样聒噪，
+
+差别微乎其微：他的脑子
+
+比他的火气只重半格令；
+
+于是有人把他当作一件家什，
+
+专供骗子驱使的，名为傻子。
+
+还有人要打赌说：正如蒙田
+
+同他的猫玩耍时抱怨，7
+
+猫只把他当头驴；
+
+对休迪布拉斯爵士，猫只会更瞧不上；
+
+（休迪布拉斯，正是我们这位勇敢的骑士
+
+下一切战书时的落款。）
+
+但他们大错特错；
+
+明摆着他并非那种人。
+
+我们承认，他虽满腹机智，
+
+却非常吝于动用；
+
+生怕把它磨损坏了，
+
+所以平日从不随身携带；
+
+除非逢着圣日节庆，
+
+才像人们穿出最好衣裳那样取出。
+
+再者，谁都知道他希腊语说得好，
+
+同猪叫一样自然：
+
+拉丁语于他也不算难事，
+
+不过像乌鸫打口哨。
+
+两样他都很富有，所以从不吝惜
+
+周济两样都缺的人：
+
+出手大方，恩惠均沾，
+
+给许多一字不识的人送去许多。
+
+至于希伯来语的“词根”——虽说这路货
+
+===Original===
+
+To flourish most in barren ground,
+
+He had such plenty, as suffic’d
+
+To make some think him circumcis’d;8
+
+And truly so, he was, perhaps,
+
+Not as a proselyte, but for claps.
+He was in logic a great critic,
+
+Profoundly skill’d in analytic;9
+
+He could distinguish, and divide
+
+A hair ’twixt south, and south-west side;
+
+On either which he would dispute,
+
+Confute, change hands, and still confute.
+
+He’d undertake to prove, by force
+
+Of argument, a man’s no horse;
+
+He’d prove a buzzard is no fowl,
+
+And that a lord may be an owl,
+
+A calf an alderman, a goose a justice,
+
+And rooks committee-men and trustees.
+
+He’d run in debt by disputation,
+
+And pay with ratiocination.
+
+All this by syllogism, true
+
+In mood and figure he would do.
+
+For Rhetoric, he could not ope
+
+His mouth, but out there flew a trope:
+
+And when he happen’d to break off
+
+I’ th’ middle of his speech, or cough,
+
+H’ had hard words, ready to show why,
+
+And tell what rules he did it by:
+
+Else, when with greatest art he spoke,
+
+You’d think he talk’d like other folk:
+
+For all a rhetorician’s rules
+
+Teach nothing but to name his tools.
+
+But, when he pleas’d to show’t, his speech,
+
+In loftiness of sound was rich;
+
+A Babylonish dialect,10
+
+Which learned pedants much affect.
+
+It was a parti-colour’d dress
+
+Of patch’d and pie-bald languages;
+
+’Twas English cut on Greek and Latin,
+
+Like fustian heretofore on satin;
+
+It had an odd promiscuous tone,
+
+As if h’ had talk’d three parts in one;
+
+Which made some think, when he did gabble,
+
+Th’ had heard three labourers of Babel;
+
+Or Cerberus himself pronounce11
+
+A leash of languages at once.
+
+This he as volubly would vent
+
+As if his stock would ne’er be spent;
+
+And truly, to support that charge,
+
+He had supplies as vast and large:
+
+For he could coin, or counterfeit
+
+New words, with little or no wit:
+
+Words so debas’d and hard, no stone
+
+Was hard enough to touch them on:
+
+And when with hasty noise he spoke ’em,
+
+The ignorant for current took ’em;
+
+That had the orator, who once12
+
+Did fill his mouth with pebble stones
+
+When he harangu’d, but known his phrase
+
+He would have us’d no other ways.
+
+In Mathematicks he was greater
+
+Than Tycho Brahe,13 or Erra Pater:
+
+For he, by geometric scale,
+
+Could take the size of pots of ale;
+
+Resolve, by sines and tangents straight,
+
+If bread or butter wanted weight,
+
+And wisely tell what hour o’ th’ day
+
+The clock does strike, by algebra.
+
+===Chinese===
+
+专爱在贫瘠的土里开花——
+
+他囤得如此充足，充足得
+
+教有些人疑心他行过割礼；8
+
+说真的，他也许真行过，
+
+不过不算皈依，只算防梅疮。
+
+逻辑一门，他是大批评家，
+
+精研分析法，造诣极深；9
+
+他能把一根头发
+
+从南面到西南面剖成两半；
+
+无论哪一半他都肯辩，
+
+驳倒，换边，再驳倒。
+
+他敢承接这样的业务：靠论证的
+
+力量，证明人不是马；
+
+证明鹞鹰不算飞禽，
+
+贵族老爷可以是一只猫头鹰，
+
+小牛可以做市府参事，母鹅做治安法官，
+
+秃鼻乌鸦做委员和受托人。
+
+他靠争论赊账过日子，
+
+拿推理来抵账。
+
+这一切他都用三段论办成，
+
+格式务必严整。
+
+至于修辞学，他一开嘴，
+
+必有一个比喻飞出：
+
+倘若话说到一半，他忽然
+
+打住或咳嗽，
+
+他自有现成的术语说明缘由，
+
+指出这是依了哪条规则；
+
+不然，他说话时哪怕使足艺术，
+
+听着也同常人无异：
+
+因为修辞学家的一切规则，
+
+只教会人报出工具的名目。
+
+但他高兴露一手的时候，那谈吐，
+
+音调上便气象堂皇；
+
+一口巴别式的方言，10
+
+深受博学书生的钟爱。
+
+那是一袭花布衣裳，
+
+由打补丁、杂色的语言缝成；
+
+那是照希腊文拉丁文的裁式
+
+裁出的英文，正如从前
+
+粗斜纹布蒙在缎子上；
+
+音调古怪而混杂，
+
+仿佛一张嘴同时说三方话；
+
+以致有人听他哇里哇啦，
+
+只当撞见了三个巴别工地上的小工；
+
+或是刻耳柏洛斯本尊，11
+
+一口气宣诵三国的言语。
+
+他滔滔不绝地挥霍，
+
+好像存货永不枯竭；
+
+说真的，要撑住这份排场，
+
+他的补给也的确雄厚：
+
+因为他能够铸造、伪造
+
+新词，几乎不费一点机智：
+
+那些词低劣生硬到，
+
+再硬的砥石也磨它们不动：
+
+他急促地一嚷，
+
+无知的人便当真钱收下；
+
+当年那位演说家，12
+
+演说时满嘴含着卵石，
+
+若是领教过他的词章，
+
+保准另换一套办法。
+
+数学一道，他比
+
+第谷·布拉赫13或埃拉·佩特还高明：
+
+因为他能拿几何比例尺
+
+量出酒壶里麦酒的尺寸；
+
+能凭正弦正切，当场判定
+
+面包黄油够不够秤，
+
+还能用代数聪明地算出
+
+时钟敲的是几点钟。
+
+===Original===
+
+Beside, he was a shrewd philosopher,
+
+And had read ev’ry text and gloss over
+
+Whate’er the crabbed’st author hath,
+
+He understood b’ implicit faith:
+
+Whatever sceptic could inquire for,14
+
+For ev’ry why he had a wherefore;
+
+Knew more than forty of them do,
+
+As far as words and terms could go.
+
+All which he understood by rote,
+
+And, as occasion serv’d, would quote:
+
+No matter whether right or wrong,
+
+They might be either said or sung.
+
+His notions fitted things so well,
+
+That which was which he could not tell;
+
+But oftentimes mistook the one
+
+For th’ other, as great clerks have done.
+
+He could reduce all things to acts,15
+
+And knew their natures by abstracts;
+
+Where entity and quiddity,
+
+The ghosts of defunct bodies fly;
+
+Where truth in person does appear,16
+
+Like words congeal’d in northern air.17
+
+He knew what’s what, and that’s as high
+
+As metaphysic wit can fly.
+
+In school-divinity as able
+
+As he that hight, Irrefragable;18
+
+A second Thomas, or, at once,
+
+To name them all, another Dunce:19
+
+Profound in all the nominal
+
+And real ways, beyond them all;
+
+For he a rope of sand could twist
+
+As tough as learned Sorbonist;20
+
+And weave fine cobwebs, fit for skull
+
+That’s empty when the moon is full;
+
+Such as take lodgings in a head
+
+That’s to be let unfurnished.
+
+He could raise scruples dark and nice,
+
+And after solve ’em in a trice;
+
+As if Divinity had catch’d
+
+The itch on purpose to be scratch’d;
+
+Or, like a mountebank, did wound
+
+And stab herself with doubts profound,
+
+Only to show with how small pain
+
+The sores of Faith are cur’d again;
+
+Although by woeful proof we find
+
+They always leave a scar behind.
+
+He knew the seat of Paradise,21
+
+Could tell in what degree it lies;
+
+And, as he was dispos’d, could prove it,
+
+Below the moon, or else above it:
+
+What Adam dreamt of, when his bride
+
+Came from her closet in his side:
+
+Whether the devil tempted her
+
+By a High Dutch interpreter;22
+
+If either of them had a navel:23
+
+Who first made music malleable:24
+
+Whether the serpent, at the fall,
+
+Had cloven feet, or none at all.
+
+All this without a gloss or comment,
+
+He could unriddle in a moment,
+
+In proper terms, such as men smatter
+
+When they throw out, and miss the matter.
+For his religion, it was fit
+
+To match his learning and his wit:
+
+’Twas Presbyterian true blue;
+
+For he was of that stubborn crew
+
+Of errant saints, whom all men grant
+
+===Chinese===
+
+再者，他还是位精明的哲学家，
+
+通读了每一条正文和注疏；
+
+最艰深的作者写的无论什么，
+
+他都凭“默信”全盘领会：
+
+怀疑论者所能探问的一切，14
+
+每一个“为什么”他都有“因为所以”；
+
+论学问，胜过他们四十个，
+
+远到言辞和术语能达到的地方。
+
+这一切他都死记硬背，
+
+逢着场合便引上一段：
+
+对错一概不论，
+
+念也行，唱也行。
+
+他的概念同事物咬合得那样好，
+
+好到他分不清哪个是哪个；
+
+常常认错了甲乙，
+
+大学问家也免不了这个。
+
+他能把万物还原为“实现”，15
+
+凭“抽象”通晓万物的本性；
+
+在那里，“实体”和“本质”
+
+这两缕死躯体的鬼魂飞翔；
+
+在那里，真理亲自现身，16
+
+像北方空气里冻凝的字句。17
+
+他知道“什么是什么是”，
+
+这已是玄学智慧飞到的顶点。
+
+论经院神学，他的本事
+
+不让那位号称“驳不倒”的博士；18
+
+是第二个托马斯，或者，干脆
+
+一笔全算——又一个“蠢博士”：19
+
+唯名、实两路，路路精通，
+
+把前人尽数甩在身后；
+
+因为他搓的沙绳，
+
+同饱学的索邦博士搓的一样结实；20
+
+他织的蛛网精美，正好配
+
+月圆时空空如也的脑壳；
+
+正好在“招租、不带家具”
+
+的脑袋里包膳宿。
+
+他能挑起幽深精微的疑窦，
+
+转眼又把它一一化解；
+
+仿佛神学特意染上了疥疮，
+
+好让人括个痛快；
+
+又像江湖郎中，亲手拿深奥的
+
+疑问给信仰划口子捅刀子，
+
+只为表演信仰的疮伤
+
+复元得多么不费疼；
+
+虽然惨痛的经验告诉我们，
+
+它总会留下一块疤。
+
+他知道乐园坐落在哪方，21
+
+说得出它处的纬度；
+
+而且看他高兴，能证明它
+
+在月下，或在月上：
+
+亚当的新娘从他肋旁的
+
+小间里走出来时，他做了什么梦：
+
+魔鬼诱骗她时，用的是不是
+
+高地德语的通译；22
+
+他们两位有没有肚脐：23
+
+是谁先把音乐做成了锤子：24
+
+堕落时那条蛇
+
+到底有没有偶蹄。
+
+这一切，不消注疏帮忙，
+
+他当场便能破解，
+
+用的全是行话——正如人们
+
+信口开河、答非所问时的那种。
+
+===Original===
+
+To be the true church militant;
+
+Such as do build their faith upon
+
+The holy text of pike and gun;
+
+Decide all controversies by
+
+Infallible artillery;
+
+And prove their doctrine orthodox
+
+By apostolic blows and knocks;
+
+Call fire and sword and desolation,
+
+A godly thorough reformation,
+
+Which always must be carried on,
+
+And still be doing, never done:
+
+As if religion were intended
+
+For nothing else but to be mended.
+
+A sect, whose chief devotion lies
+
+In odd perverse antipathies;
+
+In falling out with that or this,
+
+And finding somewhat still amiss;
+
+More peevish, cross, and splenetick,
+
+Than dog distract, or monkey sick.
+
+That with more care keep holy-day
+
+The wrong, than others the right way;
+
+Compound for sins they are inclin’d to,
+
+By damning those they have no mind to:
+
+Still so perverse and opposite,
+
+As if they worshipp’d God for spite.
+
+The self-same thing they will abhor
+
+One way, and long another for.
+
+Free-will they one way disavow;
+
+Another, nothing else allow.
+
+All piety consists therein
+
+In them, in other men all sin.
+
+Rather than fail, they will decry
+
+That which they love most tenderly;
+
+Quarrel with minc’d-pies, and disparage
+
+Their best and dearest friend, plum-porridge.
+
+Fat pig and goose itself oppose,
+
+And blaspheme custard through the nose.
+
+Th’ apostles of this fierce religion,
+
+Like Mahomet’s, were ass and widgeon;25
+
+To whom our Knight, by fast instinct
+
+Of wit and temper, was so linkt,
+
+As if hypocrisy and nonsense
+
+Had got th’ advowson of his conscience.
+Thus was he gifted and accouter’d;
+
+We mean on th’ inside, not the outward;
+
+That next of all we shall discuss:
+
+Then listen, Sirs, it follows thus:
+
+His tawny beard was th’ equal grace
+
+Both of his wisdom and his face;
+
+In cut and dye so like a tile,
+
+A sudden view it would beguile:
+
+The upper part thereof was whey;
+
+The nether, orange mix’d with grey.
+
+This hairy meteor did denounce
+
+The fall of sceptres and of crowns;
+
+With grisly type did represent
+
+Declining age of government;
+
+And tell with hieroglyphick spade,
+
+Its own grave and the state’s were made.
+
+Like Samson’s heart-breakers, it grew
+
+In time to make a nation rue;
+
+Though it contributed its own fall,
+
+To wait upon the publick downfall:
+
+It was monastick, and did grow
+
+In holy orders by strict vow;26
+
+Of rule as sullen and severe
+
+As that of rigid Cordelier.
+
+’Twas bound to suffer persecution
+
+===Chinese===
+
+公认是正牌的战斗教会；
+
+那路人马把信仰建立在
+
+长枪火枪的圣经正文上；
+
+用万无一失的炮兵
+
+裁决一切争端；
+
+拿使徒式的拳脚
+
+证明自家教义的正统；
+
+把火与剑与生灵涂炭
+
+称作敬神的彻底改革，
+
+这改革必须永远进行，
+
+永远在路上，永远没个完：
+
+仿佛宗教被造出来，
+
+就专为着返修。
+
+这教派的主要虔诚，
+
+全用在种种别扭的憎恶上；
+
+一会儿同这个翻脸，一会儿同那个
+
+翻脸，永远能挑出错处；
+
+比发疯的狗、害病的猴
+
+还要乖张、拧巴、爱生气。
+
+过节偏不走正道，比人家走正道
+
+还要上心三分；
+
+用咒骂自己不想犯的罪，
+
+来抵偿自己想犯的罪：
+
+处处对着干，
+
+仿佛敬上帝专为怄气。
+
+同一样东西，从这边看
+
+憎恶，从那边看眼馋。
+
+意志自由，一头不认；
+
+另一头，除了宿命什么都不认。
+
+一切敬虔，在他们算数，
+
+在别人全是罪。
+
+走投无路时，连他们最疼爱的
+
+东西也肯糟践；
+
+同碎肉饼过不去，
+
+诋毁他们最好最亲的朋友——李子粥。
+
+抵制肥猪肥鹅本身，
+
+捂着鼻子咒骂蛋奶糕。
+
+这门凶猛宗教的使徒们，
+
+同穆罕默德的一样，是驴和鹅；25
+
+我们的骑士凭天性里
+
+那点机灵和脾气，同他们
+
+拴得死紧，仿佛伪善和胡话
+
+买通了他良心的圣职推荐权。
+
+他的天资与配备便是如此；
+
+说的是里子，不是外包装；
+
+外包装我们接着就来检阅：
+
+请听，诸君，下文便是：
+
+他那部黄褐色的胡须，同他的智慧
+
+和他的脸面相得益彰；
+
+修剪与染色酷似一片瓦，
+
+猛一瞧简直能骗过人：
+
+上半截是乳清色；
+
+下半截，橙黄掺灰。
+
+这部毛茸茸的彗星，预告了
+
+权杖和王冠的陨落；
+
+用狰狞的表征，预示了
+
+政府的老朽将倾；
+
+并拿一把象形的铁锹，宣告
+
+自家的坟和国家的坟都已掘好。
+
+像参孙那把揪心的头发，它日长夜大，
+
+终有一天要叫一个国家后悔；
+
+虽然它主动献出自家的倒台，
+
+好去随驾国家的倒台：
+
+它是修道院的产物，凭严誓26
+
+长在圣品班里；
+
+戒规阴沉严苛，
+
+赛过铁面方济各。
+
+它注定要受逼迫
+
+===Original===
+
+And martyrdom with resolution;
+
+T’ oppose itself against the hate
+
+And vengeance of th’ incensed state;
+
+In whose defiance it was worn,
+
+Still ready to be pull’d and torn;
+
+With red-hot irons to be tortur’d;
+
+Revil’d, and spit upon, and martyr’d.
+
+Maugre all which, ’twas to stand fast
+
+As long as monarchy should last;
+
+But when the state should hap to reel,
+
+’Twas to submit to fatal steel,
+
+And fall, as it was consecrate,
+
+A sacrifice to fall of state;
+
+Whose thread of life the fatal sisters
+
+Did twist together with its whiskers,
+
+And twine so close, that Time should never,
+
+In life or death, their fortunes sever;
+
+But with his rusty sickle mow
+
+Both down together at a blow.
+
+So learned Taliacotius27 from
+
+The brawny part of porter’s bum
+
+Cut supplemental noses, which
+
+Would last as long as parent breech;
+
+But when the date of nock was out,
+
+Off dropp’d the sympathetic snout.
+His back, or rather burthen, show’d,
+
+As if it stoop’d with its own load:
+
+For as Aeneas28 bore his sire
+
+Upon his shoulders thro’ the fire,
+
+Our Knight did bear no less a pack
+
+Of his own buttocks on his back;
+
+Which now had almost got the upper-
+
+Hand of his head, for want of crupper.
+
+To poise this equally, he bore
+
+A paunch of the same bulk before;
+
+Which still he had a special care
+
+To keep well-cramm’d with thrifty fare;
+
+As white-pot, butter-milk, and curds,
+
+Such as a country-house affords;
+
+With other vittle, which anon
+
+We farther shall dilate upon,
+
+When of his hose we come to treat,
+
+The cupboard where he kept his meat.
+His doublet was of sturdy buff,
+
+And though not sword, yet cudgel-proof;
+
+Whereby ’twas fitter for his use,
+
+Who fear’d no blows, but such as bruise.
+His breeches were of rugged woollen,
+
+And had been at the siege of Bullen;
+
+To old king Harry so well known,
+
+Some writers held they were his own.
+
+Thro’ they were lin’d with many a piece
+
+Of ammunition bread and cheese,
+
+And fat black-puddings, proper food
+
+For warriors that delight in blood.
+
+For, as we said, he always chose
+
+To carry vittle in his hose,
+
+That often tempted rats and mice
+
+The ammunition to surprise:
+
+And when he put a hand but in
+
+The one or t’ other magazine,
+
+They stoutly in defence on’t stood,
+
+And from the wounded foe drew blood;
+
+And till th’ were storm’d and beaten out,
+
+Ne’er left the fortify’d redoubt.
+
+And though knights-errant, as some think,
+
+Of old did neither eat nor drink,
+
+===Chinese===
+
+而且视殉道如常、决不动摇；
+
+要顶着震怒的国家的
+
+仇恨与报复，昂然而立；
+
+它就是顶着这份威风蓄下的，
+
+随时备好叫人拔、叫人撕；
+
+备好捱红烙铁的烤炙；
+
+备好捱骂、捱啐、殉道。
+
+尽管如此，它立志站牢，
+
+王权一日不倒一日不倒；
+
+可一旦国家晃了根基，
+
+它便听凭钢刀收去，
+
+作为献祭的牺牲倒下——
+
+它原是为国家之倒而祝圣的；
+
+命运三姐妹把国家
+
+同它的须髯捻在同一股线里，
+
+捻得这样紧，叫时间无论生死
+
+都拆不开两家的气数；
+
+只等他那把锈镰一挥，
+
+两颗头一齐落地。
+
+正如有学问的塔利亚科修斯27
+
+从脚夫屁股的筋肉上
+
+削下移植的鼻子，存活期
+
+同亲本的那条裤子一样长；
+
+可屁股的死期一到，
+
+那条同感应的鼻子应声脱落。
+
+他的背，不如说他的负重，
+
+看上去像被自家负荷压弯：
+
+因为正如埃涅阿斯28背着老父
+
+穿过火海，我们的骑士
+
+在背上驮的也是不小的一包——
+
+他自家的臀部；
+
+若不是缺一条后鞧，
+
+它险些爬到他头上去了。
+
+为了配平，他胸前又挺着
+
+同等容积的一具肚皮；
+
+这肚皮他素来精心保养，
+
+用节省的饭食填得瓷实：
+
+诸如白米布丁、酪乳和凝乳，
+
+都是庄户人家拿得出的；
+
+还有别的吃食，稍后
+
+我们还要细细铺陈，
+
+等讲到他的长袜——他存放
+
+肉食的碗柜——时再说。
+
+他的紧身上衣是结实的牛皮，
+
+挡不了剑，倒挡得住棍棒；
+
+因此反而更合他用，
+
+他不怕开花的伤，只怕淤血的打。
+
+他的马裤是粗纺呢的，
+
+上过布伦围城的前线；
+
+同老王哈利交情深到，
+
+有作家断言那就是老王本人的。
+
+裤子里衬着一层又一层的
+
+军用面包和干酪，
+
+还有肥黑的血肠——嗜血的
+
+武人正该吃的军粮。
+
+因为（如前所述）他向来主张
+
+把吃食装在裤裆里，
+
+常常引得老鼠们前来
+
+奇袭这批军需：
+
+每当他把手伸进
+
+左右任何一座弹药库，
+
+老鼠们便拼死守卫，
+
+从负伤的敌手身上抽血；
+
+不等火攻棒打赶尽杀绝，
+
+绝不放弃这筑垒的据点。
+
+虽说游侠骑士，按有些人的看法，
+
+从前不吃也不喝，
+
+===Original===
+
+Because, when thorough deserts vast,
+
+And regions desolate, they past,
+
+Where belly-timber above ground,
+
+Or under, was not to be found,
+
+Unless they graz’d, there’s not one word
+
+Of their provision on record;
+
+Which made some confidently write,
+
+They had no stomachs, but to fight.
+
+’Tis false: for Arthur29 wore in hall
+
+Round table like a farthingal,
+
+On which, with shirt pull’d out behind,
+
+And eke before, his good knights din’d.
+
+Though ’twas no table, some suppose,
+
+But a huge pair of round trunk hose;
+
+In which he carry’d as much meat
+
+As he and all the knights could eat,
+
+When, laying by their swords and truncheons,
+
+They took their breakfasts, or their nuncheons.
+
+But let that pass at present, lest
+
+We should forget where we digrest,
+
+As learned authors use, to whom
+
+We leave it, and to th’ purpose come,
+His puissant sword unto his side,
+
+Near his undaunted heart, was ty’d;
+
+With basket-hilt, that would hold broth,
+
+And serve for fight and dinner both.
+
+In it he melted lead for bullets,
+
+To shoot at foes, and sometimes pullets,
+
+To whom he bore so fell a grutch,
+
+He ne’er gave quarter t’ any such.
+
+The trenchant blade, Toledo trusty,30
+
+For want of fighting, was grown rusty,
+
+And ate unto itself, for lack
+
+Of somebody to hew and hack.
+
+The peaceful scabbard where it dwelt
+
+The rancour of its edge had felt;
+
+For of the lower end two handful
+
+It had devour’d, ’twas so manful;
+
+And so much scorn’d to lurk in case,
+
+As if it durst not shew its face.
+
+In many desperate attempts,
+
+Of warrants, exigents, contempts,
+
+It had appear’d with courage bolder
+
+Than Serjeant Bum invading shoulder.
+
+Oft had it ta’en possession,
+
+And pris’ners too, or made them run.
+This sword a dagger had t’ his page,
+
+That was but little for his age;
+
+And therefore waited on him so,
+
+As dwarfs upon knights-errant do.
+
+It was a serviceable dudgeon,
+
+Either for fighting or for drudging.
+
+When it had stabb’d, or broke a head,
+
+It would scrape trenchers, or chip bread;
+
+Toast cheese or bacon; though it were
+
+To bait a mouse-trap, ’twould not care.
+
+’Twould make clean shoes; and in the earth
+
+Set leeks and onions, and so forth.
+
+It had been ’prentice to a brewer,
+
+Where this and more it did endure;
+
+But left the trade, as many more
+
+Have lately done on the same score.31
+In th’ holsters, at his saddle-bow,
+
+Two aged pistols he did stow,
+
+Among the surplus of such meat
+
+===Chinese===
+
+因为，当年他们穿越浩瀚的荒漠
+
+与渺无人烟的地界，
+
+那里地面上、地面下，
+
+都寻不见果腹的"木材"，
+
+除非他们啃草——而史册之上
+
+对他们的给养只字未提；
+
+这便教某些人满怀自信地断言：
+
+他们压根没有肚肠，只会打仗。
+
+此话不真：因为亚瑟王29当年
+
+在大厅里罩着一面圆桌，形似裙撑，
+
+他的好骑士们便撩起前襟，
+
+也撩起后摆，就在那上头用膳。
+
+虽然有人猜想，那并非桌子，
+
+而是一条滚圆的灯笼裤；
+
+里面盛的肉食足够
+
+他和全体骑士放开吃用，
+
+只消把刀剑短棍一撂，
+
+他们便用早餐，或打尖。
+
+这话姑且按下，免得
+
+我们忘了岔到哪儿去了，
+
+学问家惯会这一手，就留给他们使；
+
+我们这就言归正传：
+
+他那把威武的剑拴在腰间，
+
+紧贴着他那无所畏惧的心；
+
+篮状的护手能盛下肉汤，
+
+打仗开饭两得其便。
+
+他就在护手里熔铅铸弹，
+
+打仇家，有时也打小母鸡，
+
+他对鸡们的积怨如此深重，
+
+从不曾饶过它们一命。
+
+那把锋刃，托莱多名产，30
+
+只因久疏战阵，锈迹斑斑，
+
+便自己啃起自己来，只因
+
+没人供它劈砍。
+
+它安居的那口太平剑鞘
+
+也领教过它刃口的毒辣；
+
+鞘尾足足被它啃掉两拃，
+
+它就是这么剽悍；
+
+它又是那样不屑龟缩在套里，
+
+仿佛露面便折了威风。
+
+在多少次铤而走险的出击里——
+
+拘票、扣押令、蔑视法庭罪——
+
+它冲锋陷阵的胆气，
+
+比法警扑上债务人肩头还要壮。
+
+它常常执行"占有"，
+
+还抓俘虏，要不就撵得他们逃。
+
+这把剑还有一柄匕首作侍童，
+
+论年纪个子忒小；
+
+因此它伺候剑老爷的差事，
+
+正如侏儒伺候游侠骑士。
+
+它是一柄百用的短刀，
+
+上阵厮杀与操持杂役两皆能。
+
+捅过人、开过瓢之后，
+
+它会刮盘子，或者切面包；
+
+烤奶酪或熏肉；哪怕叫它
+
+去给捕鼠夹上饵，它也无怨言。
+
+它会刷鞋子；还会往地里
+
+栽韭菜洋葱，诸如此类。
+
+它曾在一位酿酒师傅手下当学徒，
+
+这类苦差熬过不少；
+
+后来改了行——近来有很多人
+
+也为着同样的缘故弃了本行。31
+
+在鞍头的枪套里，
+
+他存放着两把上了年纪的短枪，
+
+夹塞着种种干粮的富余
+
+===Original===
+
+As in his hose he could not get.
+
+These would inveigle rats with th’ scent,
+
+To forage when the cocks were bent:
+
+And sometimes catch ’em with a snap
+
+As cleverly as th’ ablest trap.
+
+They were upon hard duty still,
+
+And ev’ry night stood sentinel,
+
+To guard the magazine i’ the hose
+
+From two-legg’d and from four-legg’d foes.
+Thus clad and fortify’d, Sir Knight
+
+From peaceful home set forth to fight.
+
+But first with nimble, active force
+
+He got on th’ outside of his horse;
+
+For having but one stirrup ty’d
+
+T’ his saddle, on the farther side,
+
+It was so short h’ had much ado
+
+To reach it with his desp’rate toe:
+
+But after many strains and heaves,
+
+He got up to the saddle-eaves,
+
+From whence he vaulted into th’ seat,
+
+With so much vigour, strength and heat,
+
+That he had almost tumbled over
+
+With his own weight, but did recover,
+
+By laying hold on tail and mane,
+
+Which oft he us’d instead of rein.
+But now we talk of mounting steed,
+
+Before we further do proceed,
+
+It doth behove us to say something
+
+Of that which bore our valiant bumpkin.
+
+The beast was sturdy, large, and tall,
+
+With mouth of meal, and eyes of wall.
+
+I would say eye; for h’ had but one,
+
+As most agree; though some say none.
+
+He was well stay’d; and in his gait
+
+Preserv’d a grave, majestick state.
+
+At spur or switch no more he skipt,
+
+Or mended pace, than Spaniard whipt;
+
+And yet so fiery, he would bound
+
+As if he griev’d to touch the ground:
+
+That Caesar’s horse who, as fame goes
+
+Had corns upon his feet and toes,32
+
+Was not by half so tender hooft,
+
+Nor trod upon the ground so soft.
+
+And as that beast would kneel and stoop
+
+(Some write) to take his rider up,
+
+So Hudibras his (’tis well known)
+
+Would often do to set him down.
+
+We shall not need to say what lack
+
+Of leather was upon his back;
+
+For that was hidden under pad,
+
+And breech of Knight, gall’d full as bad.
+
+His strutting ribs on both sides show’d
+
+Like furrows he himself had plow’d;
+
+For underneath the skirt of pannel,
+
+’Twixt ev’ry two there was a channel.
+
+His draggling tail hung in the dirt,
+
+Which on his rider he would flirt,
+
+Still as his tender side he prick’d,
+
+With arm’d heel, or with unarm’d, kick’d;
+
+For Hudibras wore but one spur;
+
+As wisely knowing, could he stir
+
+To active trot one side of ’s horse,
+
+The other would not hang an arse.
+A squire he had, whose name was Ralph,
+
+That in th’ adventure went his half:
+
+===Chinese===
+
+都是袜筒里塞不下的货。
+
+枪套里的肉香会诱来老鼠，
+
+趁着枪机扳起时前来打劫；
+
+有时"啪"地夹住一只，
+
+手法不输最精巧的捕鼠夹。
+
+它们常年值着苦差，
+
+每夜都站岗放哨，
+
+守卫袜筒里的军需库，
+
+防着两条腿的和四条腿的贼。
+
+爵士这般披挂齐整，武备森严，
+
+便从太平的家里出征开战。
+
+但首先得拿出敏捷的身手，
+
+他方才翻上了马背的外侧；
+
+原来鞍上只系了一只马镫，
+
+还拴在另外那一边，
+
+镫带又短，他那只拼死的脚尖
+
+费了九牛二虎之力方才够着：
+
+又经过几番挣扎撑举，
+
+他总算爬到了鞍檐，
+
+从那儿一跃跨进鞍座，
+
+那股劲头、力气与火气，
+
+险些教他自家的分量
+
+带个倒栽，好在他及时稳住，
+
+一把薅住马尾马鬃——
+
+这两样他常当缰绳使唤。
+
+不过既说到上马，
+
+在往下讲之前，
+
+我们理应交代几句，
+
+驮着我们勇汉的那头牲口。
+
+那牲口结实、高大、颀长，
+
+麸皮糊的嘴，墙头做的眼。
+
+我本想说"眼"，因为它只得一只，
+
+多数人对此没有异议；虽也有人断言一只也无。
+
+它骨架端正；步态之间
+
+一派庄重威严的气象。
+
+任你马刺抽、马鞭策，它也不肯
+
+蹦跶半步或加快一分，赛过挨鞭的西班牙人；
+
+可它又火爆得很，一路腾跃，
+
+仿佛脚沾了地就满心委屈：
+
+连凯撒那匹马——据传闻
+
+蹄趾上生着鸡眼32——
+
+蹄子也远不及它一半娇嫩，
+
+踏地也远不及它这般轻柔。
+
+又据某些人记载，那匹名驹
+
+会跪身俯首接主人上骑，
+
+休迪布拉斯的这匹（众所周知）
+
+也常有样学样——好送他下骑。
+
+它背上缺了几张皮，
+
+我们无须细表；
+
+因为那都藏在鞍垫底下，
+
+还有骑士的屁股底下，磨得同样见不得人。
+
+它两侧暴凸的肋条根根显现，
+
+像它自个儿犁出的垄沟；
+
+因为在鞍垫的裙裾底下，
+
+每两根肋条之间都夹着一条沟。
+
+它那条拖泥带水的尾巴耷拉在土里，
+
+时不时朝主人身上甩一把，
+
+专挑他用马刺扎它嫩肉、
+
+用没装刺的脚跟踢它的时候；
+
+原来休迪布拉斯只戴一只马刺；
+
+他明智地算到：只要策得
+
+马身一侧小跑起来，
+
+另一侧准保不会撂着屁股不动。
+
+他还带了一名侍从，名唤拉尔夫，
+
+冒险途中与他五五分担：
+
+===Original===
+
+Though writers, for more stately tone,
+
+Do call him Ralpho; ’tis all one;
+
+And when we can with metre safe,
+
+We’ll call him so; if not, plain Ralph.
+
+(For rhyme the rudder is of verses,
+
+With which like ships they steer their courses.)
+
+An equal stock of wit and valour
+
+He had laid in; by birth a tailor.
+
+The mighty Tyrian queen, that gain’d
+
+With subtle shreds a tract of land,33
+
+Did leave it with a castle fair
+
+To his great ancestor, her heir.
+
+From him descended cross-legg’d knights,
+
+Fam’d for their faith, and warlike fights
+
+Against the bloody cannibal,
+
+Whom they destroy’d both great and small.
+
+This sturdy Squire he had, as well
+
+As the bold Trojan knight, seen Hell;34
+
+Not with a counterfeited pass
+
+Of golden bough, but true gold-lace.
+
+His knowledge was not far behind
+
+The Knight’s, but of another kind,
+
+And he another way came by ’t:
+
+Some call it Gifts, and some New-Light;
+
+A liberal art that costs no pains
+
+Of study, industry, or brains.
+
+His wit was sent him for a token,
+
+But in the carriage crack’d and broken.
+
+Like commendation nine-pence crook’d,
+
+With﻿—To and from my love﻿—it look’d.
+
+He ne’er consider’d it, as loth
+
+To look a gift-horse in the mouth;
+
+And very wisely would lay forth
+
+No more upon it than ’twas worth.
+
+But as he got it freely, so
+
+He spent it frank and freely too.
+
+For Saints themselves will sometimes be
+
+Of gifts that cost them nothing, free.
+
+By means of this, with hem and cough,
+
+Prolongers to enlighten’d stuff,
+
+He could deep mysteries unriddle
+
+As easily as thread a needle.
+
+For as of vagabonds we say,
+
+That they are ne’er beside their way;
+
+Whate’er men speak by this New Light,
+
+Still they are sure to be i’ th’ right.
+
+’Tis a dark-lantern of the spirit,
+
+Which none see by but those that bear it:
+
+A light that falls down from on high,
+
+For spiritual trades to cozen by:
+
+An ignis fatuus, that bewitches
+
+And leads men into pools and ditches,
+
+To make them dip themselves, and sound
+
+For Christendom in dirty pond;
+
+To dive like wild-fowl for salvation,
+
+And fish to catch regeneration.
+
+This light inspires and plays upon
+
+The nose of saint like bag-pipe drone,
+
+And speaks through hollow empty soul,
+
+As through a trunk, or whisp’ring hole,
+
+Such language as no mortal ear
+
+But spirit’al eaves-droppers can hear:
+
+So Phoebus, or some friendly muse,
+
+Into small poets’ song infuse,
+
+Which they at second-hand rehearse,
+
+===Chinese===
+
+虽然作家们为了腔调庄重，
+
+管他叫拉尔福；反正一码事；
+
+韵脚宽裕的时候，
+
+我们就叫他拉尔福；不然就叫拉尔夫。
+
+（韵脚乃诗歌的舵，
+
+诗行如船，全靠它掌向。）
+
+他积攒下等量的机智与勇武，
+
+论出身本是个裁缝。
+
+那位伟大的泰尔女王，凭几条
+
+精巧的布片挣下一片国土，33
+
+临终把国土连同漂亮的城堡
+
+留给了他的先祖——她的继承人。
+
+从那一脉传下盘腿的骑士，
+
+以信仰坚定、武功赫赫著称，
+
+专讨伐那嗜血的食人番，
+
+将他们大大小小斩尽杀绝。
+
+这位壮实的侍从，同那位
+
+大胆的特洛伊骑士一样见过地狱；34
+
+只是他用的不是伪造的
+
+金枝通行证，而是真金的花边绶带。
+
+他的学识不比骑士逊色多少，
+
+只是门类不同，
+
+来路也别有一功：
+
+有人管它叫"天赋"，有人叫"新光"；
+
+一门豁达的学问，不费
+
+苦读、勤勉或脑筋。
+
+他的机智本是上天赏的凭证，
+
+只是寄到的路上磕碰碎了。
+
+像一枚掰弯的贺喜九便士，
+
+上面錾着——"赠我爱人与我爱"——瞧那德行。
+
+他从不计较成色，好比
+
+不肯掰开赠马的嘴看牙口；
+
+他也非常明智，断不肯
+
+在它身上花费超过身价的心思。
+
+不过既然是白得来的，
+
+他花起来也慷慨爽快。
+
+因为圣徒们自己，有时对
+
+不要本钱的馈赠也照样大方。
+
+凭这个本事，再加上清嗓的"嗯哼"咳嗽——
+
+点化之论的拖延腔——
+
+再深奥的玄机他也能解开，
+
+容易得像穿针引线。
+
+正如我们说起流浪汉，
+
+说他们从不偏离自己的路；
+
+凡凭这"新光"开口的人，
+
+句句必定占理。
+
+它是灵魂的暗灯，
+
+唯有提灯的人能借它照路：
+
+一道从天而降的光，
+
+专为灵界生意人行骗用：
+
+一团鬼火，蛊惑人心，
+
+把人引进泥塘水洼，
+
+教他们为基督世界
+
+潜进污水塘里扎猛子探深浅；
+
+救恩靠潜水去捞，
+
+重生靠下钩来钓。
+
+这光灵附在圣徒的鼻子上吹奏，
+
+好比风笛的持续低音，
+
+又借空洞的灵魂发声，
+
+如同穿过传声筒或窃听孔，
+
+说的是凡人耳朵听不懂、
+
+只有属灵的偷听者才通的言语：
+
+正如福玻斯或某位好心的缪斯
+
+把灵感注入小诗人的歌喉，
+
+他们再转手复述，
+
+隔着芦苇管或风笛，一句对一句。
+
+===Original===
+
+Thro’ reed or bag-pipe, verse for verse.
+Thus Ralph became infallible
+
+As three or four-legg’d oracle,35
+
+The ancient cup, or modern chair;
+
+Spoke truth point-blank, though unaware.
+For mystick learning, wondrous able
+
+In magick Talisman and Cabal,36
+
+Whose primitive tradition reaches
+
+As far as Adam’s first green breeches:37
+
+Deep sighted in intelligences,
+
+Ideas, atoms, influences;
+
+And much of terra incognita,
+
+Th’ intelligible world, could say:38
+
+A deep occult Philosopher,
+
+As learn’d as the wild Irish are,39
+
+Or Sir Agrippa; for profound40
+
+And solid lying much renown’d.
+
+He Anthroposophus, and Floud,
+
+And Jacob Behmen understood:41
+
+Knew many an amulet and charm,
+
+That would do neither good nor harm:
+
+In Rosy-crucian lore as learned,
+
+As he that *Vere adeptus* earned.42
+
+He understood the speech of birds
+
+As well as they themselves do words;
+
+Cou’d tell what subtlest parrots mean,
+
+That speak, and think contrary clean:
+
+What member ’tis of whom they talk,
+
+When they cry Rope, and Walk, knave, walk.
+
+He’d extract numbers out of matter,
+
+And keep them in a glass, like water;
+
+Of sov’reign pow’r to make men wise;
+
+For drop’d in blear thick-sighted eyes,
+
+They’d make them see in darkest night,
+
+Like owls, though purblind in the light.
+
+By help of these (as he profess’d)
+
+He had First Matter seen undress’d:
+
+He took her naked all alone,
+
+Before one rag of form was on.
+
+The Chaos too he had descry’d,
+
+And seen quite thro’, or else he ly’d:
+
+Not that of paste-board which men shew
+
+For groats, at fair of Barthol’mew;
+
+But its great grandsire, first o’ the name,
+
+Whence that and Reformation came;
+
+Both cousin-germans, and right able
+
+T’ inveigle and draw in the rabble.
+
+But Reformation was, some say,
+
+O’ th’ younger house to Puppet-play.
+
+He could foretel whats’ever was
+
+By consequence to come to pass;
+
+As death of great men, alterations,
+
+Diseases, battles, inundations,
+
+All this, without th’ eclipse o’ th’ sun,
+
+Or dreadful comet, he hath done,
+
+By inward light; away as good,
+
+And easy to be understood;
+
+But with more lucky hit than those
+
+That use to make the stars depose,
+
+Like knights o’ th’ post, and falsely charge
+
+Upon themselves what others forge:
+
+As if they were consenting to
+
+All mischiefs in the world men do:
+
+Or, like the Devil, did tempt and sway ’em
+
+To rogueries, and then betray ’em.
+
+They’ll search a planet’s house, to know
+
+===Chinese===
+
+拉尔夫就这样成了无误的先知，
+
+好比三条腿四条腿的神谕，35
+
+古时的神杯，如今的转桌；
+
+张口便命中真相，自己却懵然不知。
+
+论神秘之学，他神通广大，
+
+精通魔法护符与卡巴拉，36
+
+那门学问的上古传承
+
+直追亚当的第一条绿裤子：37
+
+对灵智、理念、原子、
+
+星气影响，目光如炬；
+
+对未知大陆——
+
+"理知世界"——也颇有高论：38
+
+一位高深的玄学哲学家，
+
+学问赛过蛮荒的爱尔兰人，39
+
+或阿格里帕爵士；毕竟他撒起
+
+深沉扎实的谎来名满天下。40
+
+他精通"人智大师"、弗路德
+
+和雅各布·伯麦的学问：41
+
+认得许多护身符和咒语，
+
+可惜既不灵验也无祸祟：
+
+论玫瑰十字会的秘传，他的造诣
+
+不下于挣得"*真传大师*"名号的行家。42
+
+他通晓鸟语，
+
+不亚于鸟儿们通晓人言；
+
+最刁钻的鹦鹉心口不一时，他也猜得出——
+
+那些口里说东心里想西的；
+
+它们喊"上吊""走，贱货，走"的时候，
+
+他晓得说的是哪个部位。
+
+他能从物质里萃取数字，
+
+像存水一样封在玻璃瓶里；
+
+药力通天，点开了便聪明：
+
+只要滴进昏花模糊的眼睛，
+
+黑夜里的东西看得分明，
+
+像猫头鹰一样——白天倒是睁眼瞎。
+
+靠这些玩意儿（他自称），
+
+他见过"第一物质"的裸体：
+
+趁她孤身一人衣衫未着，
+
+一根形式的布条也没披，便看了个仔细。
+
+混沌他也窥见过，
+
+而且看了一个通透，不然便是撒谎：
+
+不是巴托罗缪集市上
+
+花一个格罗特就能看的那种纸板货；
+
+而是混沌的老祖宗，这一名的初代，
+
+"改革"正是打它那儿传来；
+
+两个是嫡亲表兄弟，都极擅
+
+勾魂摄魄，引诱愚民上钩。
+
+不过据说"改革"这一支
+
+论辈分还是皮影戏家的小宗传的。
+
+凡是顺理成章要发生的事，
+
+他都能未卜先知：
+
+大人物之死、时局变动、
+
+瘟疫、战事、洪涝，
+
+这一切，不劳日食
+
+或骇人的彗星，他全办妥了，
+
+全凭内心之光；一样地灵验，
+
+也一样通俗易懂；
+
+只是比那些逼星辰作证的人
+
+命中率高些——那些人像买通的
+
+假证人，把别人编好的罪名
+
+硬栽到星辰自己头上：
+
+仿佛世间人干的种种恶事，
+
+它们全都点头应承过；
+
+又像魔鬼，先引人作恶，
+
+再把他们出卖。
+
+他们会搜查行星的宅邸，
+
+好查明底下谁家遭了撬被盗：
+
+===Original===
+
+Who broke and robb’d a house below:
+
+Examine Venus, and the Moon,
+
+Who stole a thimble or a spoon;
+
+And though they nothing will confess,
+
+Yet by their very looks can guess,
+
+And tell what guilty aspect bodes,
+
+Who stole, and who receiv’d the goods.
+
+They’ll question Mars, and by his look,
+
+Detect who ’twas that nimm’d a cloke;
+
+Make Mercury confess, and ’peach
+
+Those thieves which he himself did teach.
+
+They’ll find, i’ th’ physiognomies
+
+O’ th’ planets, all men’s destinies;
+
+Like him that took the doctor’s bill,
+
+And swallow’d it instead o’ th’ pill:
+
+Cast the nativity o’ th’ question,
+
+And from positions to be guess’d on,
+
+As sure as if they knew the moment
+
+Of natives birth, tell what will come on’t.
+
+They’ll feel the pulses of the stars,
+
+To find out agues, coughs, catarrhs;
+
+And tell what crisis does divine
+
+The rot in sheep, or mange in swine
+
+In men, what gives or cures the itch;
+
+What makes them cuckolds, poor or rich;
+
+What gains or loses, hangs or saves;
+
+What makes men great, what fools or knaves,
+
+But not what wise; for only of those
+
+The stars (they say) cannot dispose,
+
+No more than can the astrologians.
+
+There they say right, and like true Trojans.
+
+This Ralpho knew, and therefore took
+
+The other course, of which we spoke.
+Thus was the accomplish’d Squire endu’d
+
+With gifts and knowledge, per’lous shrewd.
+
+Never did trusty Squire with Knight,
+
+Or Knight with Squire, e’er jump more right.
+
+Their arms and equipage did fit,
+
+As well as virtues, parts, and wit.
+
+Their valours too were of a rate;
+
+And out they sally’d at the gate.
+
+Few miles on horseback had they jogged,
+
+But Fortune unto them turn’d dogged;
+
+For they a sad adventure met,
+
+Of which anon we mean to treat;
+
+But ere we venture to unfold
+
+Achievements so resolv’d and bold,
+
+We should as learned poets use,
+
+Invoke the assistance of some muse:
+
+However, critics count it sillier
+
+Than jugglers talking to familiar.
+
+We think ’tis no great matter which;
+
+They’re all alike; yet we shall pitch
+
+On one that fits our purpose most
+
+Whom therefore thus do we accost:
+Thou that with ale, or viler liquors,
+
+Did’st inspire Withers, Pryn, and Vickars,43
+
+And force them, though it was in spite
+
+Of nature and their stars, to write;
+
+Who, as we find in sullen writs,
+
+And cross-grain’d works of modern wits,
+
+With vanity, opinion, want,
+
+The wonder of the ignorant,
+
+The praises of the author, penn’d
+
+===Chinese===
+
+审问维纳斯和月亮，
+
+谁偷了顶针或调羹；
+
+虽则二位一句不招，
+
+可光瞧那脸色便能猜个八九，
+
+说得出哪副犯罪的天象主何事，
+
+谁是偷的，谁是销赃的。
+
+他们会盘问火星，凭他的脸色，
+
+侦破是谁顺走了斗篷；
+
+教水星招供，再让他
+
+告发自己亲手教出来的贼。
+
+他们能从行星的
+
+面相里，读出所有人的命盘；
+
+好比那位把大夫开的药方
+
+错当药丸吞下肚的仁兄：
+
+替问题本身排星盘，
+
+从几处星位推算祸福，
+
+说得笃定非常，仿佛掐准了
+
+问卦人的生辰，断得出后事如何。
+
+他们给星辰把脉，
+
+诊出疟疾、咳嗽和伤风；
+
+断定何种危象预兆着
+
+羊群的腐蹄病、猪的疥癣；
+
+人身上的痒病何来何去；
+
+什么教人当王八、受穷或发财；
+
+什么得利折本，什么吊命救命；
+
+什么教人显贵，什么教人犯傻使坏——
+
+唯独教不了人聪明；因为唯这一样，
+
+星辰（据说）无能为力，
+
+正如占星家自己也无能为力。
+
+这话他们说对了，不愧是特洛伊的好汉。
+
+这些道理拉尔夫都懂，于是
+
+走了我们方才说的另一条路。
+
+这位十项全能的侍从
+
+就这样兼备天赋与学识，精乖得吓人。
+
+忠仆随骑士，骑士伴忠仆，
+
+从没这般般配过的搭档。
+
+他们的兵甲行头彼此相称，
+
+德行、才具与机智也一样。
+
+两人的勇武也是同一档；
+
+于是双双杀出了城门。
+
+马上颠了没几英里，
+
+命运女神便对他们翻了脸；
+
+因为一桩倒霉的冒险正候着他们，
+
+我们这就打算细表；
+
+但在揭开这桩
+
+果决豪迈的功业之前，
+
+我们理当学学问诗人的做派，
+
+请某位缪斯出场帮忙：
+
+虽说批评家们觉得这比
+
+变戏法的跟小鬼攀谈还要蠢。
+
+我们想请哪位并不打紧；
+
+都是一个样；不过我们还是选定
+
+一位最合我们用途的，
+
+且如此向她开言：
+
+你啊，曾用麦酒或更贱的烧酒，
+
+灌醒威瑟斯、普林和维卡斯，43
+
+逼得他们罔顾天性
+
+和本命星辰的反对，提笔作诗；
+
+我们从那些阴郁的文字、
+
+当代才子拧巴的文章里发现，
+
+他们顶着虚荣、执念和贫乏，
+
+顶着愚民们的惊叹，
+
+和作者的自题自赞——
+
+===Original===
+
+B’ himself, or wit-ensuring friend;
+
+The itch of picture in the front,
+
+With bays and wicked rhyme upon’t;
+
+All that is left o’ th’ forked hill,
+
+To make men scribble without skill;
+
+Canst make a poet spite of fate,
+
+And teach all people to translate,
+
+Though out of languages in which
+
+They understand no part of speech;
+
+Assist me but this once, I ’mplore,
+
+And I shall trouble thee no more.
+In western clime there is a town,
+
+To those that dwell therein well known;
+
+Therefore there needs no more be said here;
+
+We unto them refer our reader;
+
+For brevity is very good,
+
+When w’ are, or are not, understood.
+
+To this town people did repair,
+
+On days of market, or of fair,
+
+And, to crack’d fiddle, and hoarse tabor,
+
+In merriment did drudge and labour.
+
+But now a sport more formidable
+
+Had rak’d together village rabble;
+
+’Twas an old way of recreating,
+
+Which learned butchers call bear-baiting:
+
+A bold advent’rous exercise,
+
+With ancient heroes in high prize:
+
+For authors do affirm it came
+
+From Isthmian or Nemean game:
+
+Others derive it from the bear
+
+That’s fix’d in northern hemisphere,
+
+And round about the pole does make
+
+A circle like a bear at stake,
+
+That at the chain’s end wheels about,
+
+And overturns the rabble-rout.
+
+For after solemn proclamation,
+
+In the bear’s name, (as is the fashion,
+
+According to the law of arms,
+
+To keep men from inglorious harms,)
+
+That none presume to come so near
+
+As forty foot of stake of bear,
+
+If any yet be so fool-hardy,
+
+T’ expose themselves to vain jeopardy,
+
+If they come wounded off, and lame,
+
+No honour’s got by such a maim;
+
+Altho’ the bear gain much, b’ing bound
+
+In honour to make good his ground,
+
+When he’s engag’d, and takes no notice,
+
+If any press upon him, who ’tis;
+
+But let’s them know, at their own cost,
+
+That he intends to keep his post.
+
+This to prevent, and other harms,
+
+Which always wait on feats of arms
+
+(For in the hurry of a fray
+
+’Tis hard to keep out of harm’s way,)
+
+Thither the Knight his course did steer,
+
+To keep the peace ’twixt dog and bear;
+
+As he believ’d he was bound to do
+
+In conscience, and commission too;
+
+And therefore thus bespoke the Squire:
+We that are wisely mounted higher44
+
+Than constables in curule wit,
+
+When on tribunal bench we sit,
+
+Like speculators should foresee,
+
+From Pharos of authority,
+
+Portended mischiefs farther then
+
+Low Proletarian tything-men:
+
+===Chinese===
+
+那些自题或由包票朋友代撰；
+
+还有卷首那幅痒人的画像，
+
+配着桂冠和歪诗一圈；
+
+那座双叉山头剩下的一切家当，
+
+专教人无才也能乱写；
+
+你能逆着命数造出诗人，
+
+还能教天下人搞翻译，
+
+哪怕所译的语言他们
+
+一个字也不认得；
+
+只求你帮我这一回，
+
+往后再不劳你大驾。
+
+西边有一座城镇，
+
+住在那儿的人无不知晓；
+
+因此此处不必多费笔墨；
+
+我们把读者托付给当地老乡；
+
+因为简洁本是美德，
+
+管你听得懂还是听不懂。
+
+逢集逢会的日子，
+
+人们便往这镇里涌，
+
+就着破提琴和哑嗓的手鼓，
+
+吭哧吭哧地寻欢卖力。
+
+不过此刻，一场更了不得的把戏
+
+把满村的闲汉都耙拢了来；
+
+那是一种古已有之的消遣，
+
+学问屠夫们称之为"纵犬斗熊"：
+
+一门胆大包天的运动，
+
+上古英雄们推崇备至：
+
+因为有作者言之凿凿，说它源出
+
+伊斯米亚或尼米亚的赛会：
+
+另一些人则考证它出自
+
+钉在北半天的那头熊，
+
+它绕着北极转出一个圈，
+
+活像一头拴在桩上的熊，
+
+扯着链子团团打转，
+
+掀翻围观的乌合之众。
+
+因为按照惯例，须先以熊的名义
+
+郑重宣令
+
+（这是战争法的规矩，
+
+免得人们白白挂彩）：
+
+任何人不得靠近
+
+拴熊的木桩四十英尺以内；
+
+倘有人偏偏不要命，
+
+把自己往无谓的险地里送，
+
+落得带伤下场、瘸腿而归，
+
+这种残废可挣不来半点名望；
+
+虽说熊占了大便宜——按荣誉法典，
+
+它有义务寸土不让，
+
+一旦开战，它也顾不上理会
+
+扑上来的是何方神圣；
+
+只是教他们自费明白：
+
+这岗位它守定了。
+
+为了防这个，也防刀兵之事
+
+常伴的种种祸殃
+
+（混战一起，
+
+祸事就难躲），——
+
+骑士便调转马头直奔那里，
+
+要在狗与熊之间主持和平；
+
+他相信凭良心和委任状，
+
+他都有义务管这一桩；
+
+于是对侍从如此吩咐：
+
+我们这等人，论执政官的智慧，44
+
+比治安官们高坐一头，
+
+既已登上裁判席，
+
+就该像瞭望人那样高瞻远瞩，
+
+从权威的法罗斯灯塔上，
+
+比下等平民的什长们
+
+望见更远的祸端隐现：
+
+===Original===
+
+And therefore being inform’d by bruit,
+
+That dog and bear are to dispute;
+
+For so of late men fighting name,
+
+Because they often prove the same
+
+(For where the first does hap to be,
+
+The last does coincidere;)
+
+*Quantum in nobis*, have thought good,
+
+To save th’ expense of Christian blood,
+
+And try if we, by mediation
+
+Of treaty and accommodation,
+
+Can end the quarrel and compose
+
+The bloody duel without blows.
+
+Are not our liberties, our lives,
+
+The laws, religion, and our wives,
+
+Enough at once to lie at stake
+
+For Cov’nant and the Cause’s sake?
+
+But in that quarrel dogs and bears,
+
+As well as we, must venture theirs
+
+This feud, by Jesuits invented,
+
+By evil counsel is fomented;
+
+There is a Machiavelian plot,
+
+(Though every nare olfact is not,)
+
+A deep design in’t, to divide
+
+The well-affected that confide,
+
+By setting brother against brother,
+
+To claw and curry one another.
+
+Have we not enemies, *plus satis*,
+
+That, *cane et angue pejus*, hate us?
+
+And shall we turn our fangs and claws
+
+Upon our own selves, without cause?
+
+That some occult design doth lie
+
+In bloody cynarctomachy,45
+
+Is plain enough to him that knows
+
+How saints lead brothers by the nose.
+
+I wish myself a pseudo-prophet,
+
+But sure some mischief will come of it;
+
+Unless by providential wit,
+
+Or force, we averruncate it.46
+
+For what design, what interest,
+
+Can beast have to encounter beast?
+
+They fight for no espoused cause,
+
+Frail privilege, fundamental laws,
+
+Not for a thorough reformation,
+
+Nor covenant, nor protestation,
+
+Nor liberty of consciences,
+
+Nor Lords and Commons’ ordinances;
+
+Nor for the church, nor for church-lands,
+
+To get them in their own no-hands;
+
+Nor evil counsellors to bring
+
+To justice that seduce the king;
+
+Nor for the worship of us men,
+
+Though we have done as much for them.
+
+Th’ Egyptians worshipp’d dogs, and for
+
+Their faith made internecine war.
+
+Others ador’d a rat, and some
+
+For that church suffer’d martyrdom.
+
+The Indians fought for the truth
+
+Of th’ elephant and monkey’s tooth,47
+
+And many, to defend that faith,
+
+Fought it out, *mordicus*, to death.
+
+But no beast ever was so slight,
+
+For man, as for his God, to fight.
+
+They have more wit, alas! and know
+
+Themselves and us better than so.
+
+But we, who only do infuse
+
+The rage in them like Boute-feus;48
+
+’Tis our example that instils
+
+In them th’ infection of our ills.
+
+For, as some late philosophers.
+
+===Chinese===
+
+因此，既经风闻
+
+狗与熊即将开辩；
+
+近来人们管打架就叫"辩论"，
+
+因为二者常是一回事
+
+（头一样一冒头，
+
+后一样便接踵而至；）
+
+*尽我等绵力*，我们认定
+
+宜乎省下基督徒的血，
+
+试试能否通过调停、
+
+条约与和解，
+
+了结这场争执，平息这场
+
+不见刀光的血腥决斗。
+
+我们的自由、性命、
+
+法律、宗教，还有老婆，
+
+一次全押上祭坛，
+
+难道还不够为圣约和"事业"撑场面？
+
+可那场争执里，狗和熊
+
+也得像我们一样押上它们的家当——
+
+这场世仇，耶稣会士所发明，
+
+经奸人进言愈演愈烈；
+
+其中藏着一个马基雅维利式的阴谋，
+
+（虽说并非每只鼻子都嗅得出来，）
+
+一个深沉的设计：教志同道合的
+
+忠义之士离心离德，
+
+唆使兄弟阋墙，
+
+互相抓挠撕咬。
+
+我们的仇家还少吗？*绰绰有余*，
+
+他们恨我们*比狗比蛇还毒*；
+
+难道还要我们掉转爪牙，
+
+无缘无故咬向自家弟兄？
+
+这血腥的"犬熊之战"45背后
+
+必有见不得人的图谋，
+
+凡晓得圣徒怎样牵着
+
+教友鼻子走的，一望便知。
+
+但愿我是妄作预言，
+
+只是此事必定要生出祸端；
+
+除非凭天赐的智谋，
+
+或者武力，把它剪除。46
+
+你想，畜生与畜生相斗，
+
+图的是什么设计，什么利益？
+
+它们不为认领的事业而战，
+
+不为脆弱的特权、根本大法，
+
+不为彻底的改革，
+
+不为圣约，不为誓约，
+
+不为良心的自由，
+
+不为两院的法令；
+
+不为教会，也不为教产，
+
+好把产业攥进自己那只"无主之手"；
+
+不为把奸邪枢密
+
+绳之以法、救君王于蛊惑；
+
+更不为敬拜我们人类——
+
+虽说我们为敬拜它们干过的也不少。
+
+埃及人崇拜狗，为着
+
+这份信仰打起了灭族战争。
+
+还有人尊奉老鼠，其中几位
+
+为那个教会殉了道。
+
+印度人为捍卫大象牙和
+
+猴子牙的真理而战，47
+
+许多人为护持那份信仰，
+
+*咬紧牙关*，血战到死。
+
+可从来没有哪头畜生贱到
+
+肯为人这个神明开战。
+
+它们的脑筋比这活络，天可怜见！
+
+它们了解自己也了解我们，没这么傻。
+
+该挨骂的是我们：是我们像纵火犯48
+
+一样把怒火灌进它们体内；
+
+是我们的以身作则，
+
+把我们的病气过给了它们。
+
+因为，正如晚近的哲学家们
+
+===Original===
+
+Have well observ’d, beasts that converse
+
+With man, take after him, as hogs
+
+Get pigs all th’ year, and bitches dogs.
+
+Just so, by our example, cattle
+
+Learn to give one another battle.
+
+We read, in Nero’s time, the heathen,
+
+When they destroy’d the Christian brethren,
+
+Did sew them in the skins of bears,
+
+And then set dogs about their ears:
+
+From thence, no doubt, th’ invention came
+
+Of this lewd antichristian game.
+To this, quoth Ralpho, Verily
+
+The point seems very plain to me.
+
+It is an antichristian game,
+
+Unlawful both in thing and name.
+
+First, for the name: the word, bear-baiting
+
+Is carnal, and of man’s creating:
+
+For certainly there’s no such word
+
+In all the Scripture on record;
+
+Therefore unlawful, and a sin;
+
+And so is (secondly) the thing.
+
+A vile assembly ’tis, that can
+
+No more be prov’d by Scripture than
+
+Provincial, classic, national;
+
+Mere human creature-cobwebs all.
+
+Thirdly, it is idolatrous;
+
+For when men run a whoring thus
+
+With their inventions, whatsoe’er
+
+The thing be, whether dog or bear,
+
+It is idolatrous and pagan,
+
+No less than worshipping of Dagon.
+Quoth Hudibras, I smell a rat:
+
+Ralpho, thou dost prevaricate;
+
+For though the thesis which thou lay’st
+
+Be true *ad amussim*, as thou say’st;
+
+(For that bear-baiting should appear
+
+*Jure divino*, lawfuller
+
+Than synods are, thou dost deny,
+
+Totidem verbis: so do I;)
+
+Yet there’s a fallacy in this;
+
+For if by sly homoeosis,
+
+*Tussis pro crepitu*, an art
+
+Under a cough to slur a fart,
+
+Thou wouldst sophistically imply
+
+Both are unlawful, I deny.
+And I (quoth Ralpho) do not doubt
+
+But bear-baiting may be made out,
+
+In gospel-times, as lawful as is
+
+Provincial or parochial classis;
+
+And that both are so near of kin,
+
+And like in all, as well as sin,
+
+That put them in a bag, and shake ’em,
+
+Yourself o’ th’ sudden would mistake ’em,
+
+And not know which is which, unless
+
+You measure by their wickedness:
+
+For ’tis not hard t’imagine whether
+
+O’ th’ two is worst; though I name neither.
+Quoth Hudibras, Thou offer’st much,
+
+But art not able to keep touch.
+
+*Mira de lente*, as ’tis i’ th’ adage,
+
+Id est, to make a leek a cabbage;
+
+Thou wilt at best but such a bull,
+
+Or shear-swine, all cry and no wool;
+
+For what can synods have at all
+
+With bear that’s analogical?
+
+Or what relation has debating
+
+Of church-affairs with bear-baiting?
+
+A just comparison still is
+
+Of things ejusdem generis;
+
+===Chinese===
+
+仔细观察过的：与人
+
+相处的畜生会学人的样，好比母猪
+
+一年到头下猪崽，母狗一窝下狗崽。
+
+正是这样，凭我们的言传身教，
+
+牲口们学会了自相开战。
+
+据记载，尼禄年间，异教徒
+
+残害基督徒弟兄时，
+
+曾把他们缝进熊皮里，
+
+再放狗去咬他们耳朵：
+
+这场下流的反基督教把戏，
+
+无疑便是打那儿发明的。
+
+对此拉尔福答道：说实在的，
+
+这道理我瞧得一清二楚。
+
+这是一场反基督教的游戏，
+
+名与实皆不合法。
+
+先说这名目："纵犬斗熊"一词
+
+属血气之事，出自人造：
+
+因为整部圣经有案可查，
+
+断然查不到这个词；
+
+故而不合法，便是罪；
+
+再者，这事本身也一样。
+
+这是一种下流的集会，
+
+圣经证明不了它，正如证明不了
+
+教区会、堂区会、全国总会；
+
+统统是凡人织就的蛛网。
+
+第三，它属拜偶像；
+
+因为人们如此这般
+
+与自家的发明行淫，管那东西
+
+是狗是熊，
+
+一律是拜偶像的异教行径，
+
+同供奉大衮神不相上下。
+
+休迪布拉斯道：我嗅出味儿来了：
+
+拉尔夫，你在支吾其词；
+
+虽说你立的论题
+
+确实*分毫不差*，如你所言；
+
+（因为斗熊若要显得
+
+比宗教会议更合乎*神法*，
+
+你断然否认——*一字不差*；我也否认；）
+
+可这里头藏个滑头：
+
+你若靠诡辩的"相似律"，
+
+*以咳嗽盖屁响*——一门借咳嗽
+
+掩饰屁声的巧艺——
+
+想顺势推出两样都不合法，我不答应。
+
+而我（拉尔福道）毫不怀疑，
+
+斗熊完全可以论证成
+
+福音时代里同教区会堂区会
+
+一样合法的营生；
+
+而且二者血缘之近、
+
+样样相似——连同罪过——
+
+以至于装进一条口袋摇一摇，
+
+您老自己一时也分不清，
+
+不知哪个是哪个，除非
+
+拿歹毒程度来量：
+
+两样里头哪个更歹毒，不难想见；
+
+虽然我谁也不点名。
+
+休迪布拉斯道：你口气不小，
+
+无奈接不住招。
+
+俗话说，*慢慢瞧*，
+
+也就是说，把韭菜说成白菜；
+
+你至多也就吹这么一头牛，
+
+或学那剪猪毛的——光听叫唤，不见下毛；
+
+宗教会议同熊之间，
+
+能有什么"类比"可言？
+
+商议教务与纵犬斗熊，
+
+又能扯上什么干系？
+
+正经的比方，须得两物同属*一类*；
+
+===Original===
+
+And then what genius rightly doth
+
+Include and comprehend them both?
+
+If animal, both of us may
+
+As justly pass for bears as they;
+
+For we are animals no less,
+
+Altho’ of different specieses.
+
+But, Ralpho, this is no fit place
+
+Nor time to argue out the case:
+
+For now the field is not far off,
+
+Where we must give the world a proof
+
+Of deeds, not words, and such as suit
+
+Another manner of dispute;
+
+A controversy that affords
+
+Actions for arguments, not words;
+
+Which we must manage at a rate
+
+Of prowess and conduct adequate
+
+To what our place and fame doth promise,
+
+And all the godly expect from us.
+
+Nor shall they be deceiv’d, unless
+
+We’re slurr’d and outed by success;
+
+Success, the mark no mortal wit,
+
+Or surest hand, can always hit:
+
+For whatsoe’er we perpetrate,
+
+We do but row, we’re steer’d by Fate,
+
+Which in success oft disinherits,
+
+For spurious causes, noblest merits.
+
+Great actions are not always true sons
+
+Of great and mighty resolutions;
+
+Nor do th’ boldest attempts bring forth
+
+Events still equal to their worth;
+
+But sometimes fail, and in their stead
+
+Fortune and cowardice succeed.
+
+Yet we have no great cause to doubt;
+
+Our actions still have borne us out;
+
+Which, though they’re known to be so ample,
+
+We need not copy from example.
+
+We’re not the only persons durst
+
+Attempt this province, nor the first.
+
+In northern clime a val’rous knight
+
+Did whilom kill his bear in fight,
+
+And wound a fiddler; we have both
+
+Of these the objects of our wroth,
+
+And equal fame and glory from
+
+Th’ attempt of victory to come.
+
+’Tis sung, there is a valiant Mamaluke49
+
+In foreign land, yclep’d﻿—
+
+To whom we have been oft compar’d
+
+For person, parts, address, and beard;
+
+Both equally reputed stout,
+
+And in the same cause both have fought;
+
+He oft in such attempts as these
+
+Came off with glory and success;
+
+Nor will we fail in th’ execution,
+
+For want of equal resolution.
+
+Honour is like a widow, won50
+
+With brisk attempt and putting on;
+
+With ent’ring manfully, and urging;
+
+Not slow approaches, like a virgin.
+’Tis said, as erst the Phrygian knight,
+
+So ours with rusty steel did smite
+
+His Trojan horse, and just as much
+
+He mended pace upon the touch;
+
+But from his empty stomach groan’d
+
+Just as that hollow beast did sound,
+
+And angry answer’d from behind,
+
+With brandish’d tail and blast of wind.
+
+So have I seen, with armed heel,
+
+A wight bestride a common-weal;
+
+===Chinese===
+
+那么，哪一路天才能
+
+把它们俩一网打尽、正当统摄？
+
+若论"动物"，我们俩
+
+尽可以同它们一样算作熊；
+
+我们也是动物，不差分毫，
+
+只不过种别不同罢了。
+
+不过拉尔夫，此处
+
+也不是辩论这桩公案的时地：
+
+前面的战场已不远，
+
+我们要在那里向世人证明
+
+何谓行动而非空谈，何谓
+
+另一种路数的争辩；
+
+那论战不费唇舌，
+
+全拿行动当论据；
+
+我们要拿出相称的
+
+胆略与身手来应付，
+
+方不辜负身份与名头，
+
+不辜负众敬神者的殷切期望。
+
+他们也不会失望，除非
+
+叫"成功"这东西半路搅了局；
+
+成功这靶子，凡人的智巧
+
+或最稳的手法也难回回命中：
+
+因为我们干的无论什么，
+
+划桨的只是我们，掌舵的是命运；
+
+它分起胜果来常常不讲道理，
+
+让顶高贵的功勋败给野种出身。
+
+伟大的行动未必是
+
+伟大决心的嫡出之子；
+
+最大胆的壮举也未必
+
+结得出等值的结果；
+
+有时反倒落空，由时运
+
+和怯懦捡了现成便宜。
+
+但我们没有多少可疑虑的；
+
+我们历来的行动都替我们作了保；
+
+那些事迹虽然名头响亮，
+
+我们却无须临摹范本。
+
+这片疆域，敢闯的
+
+不是只有我们，我们也不是头一个。
+
+北国从前有位骁勇的骑士，
+
+阵前杀过一头熊，还伤过一个琴师；
+
+这两样，正是我们此番
+
+泄愤的对象，
+
+一旦得胜，名声荣耀
+
+也同那位一样鼎盛。
+
+歌里唱道，异邦有一位
+
+勇猛的马穆鲁克49，名唤——
+
+论身条、才具、做派和胡须，
+
+人家常拿我们同他相比；
+
+两位都以剽悍著称，
+
+又都为同一桩事业打过仗；
+
+他干这类营生，回回
+
+凯旋而归、名利双收；
+
+我们此行也断不至于砸锅，
+
+缺的就是那份同等的决心。
+
+荣誉好比寡妇，50须凭
+
+麻利的猛攻和抖擞的排头去赢；
+
+要闯得猛、追得紧；
+
+不兴文火慢煨那一套——那是追处女的路数。
+
+据说，正像当年弗里吉亚骑士
+
+用锈剑拍打他的特洛伊木马，
+
+我们这位也用锈铁家伙
+
+磕了磕他的"特洛伊马"；
+
+马儿挨了这一磕，步子
+
+也恰好快了那么几分；
+
+可它空瘪的肚子里咕噜作响，
+
+同那匹空心的畜生一个动静，
+
+还从后头发了脾气作答，
+
+甩着尾巴，崩出一股风。
+
+我平生也见过这等景象：好汉
+
+穿着带刺的马靴，骑在"共和国"身上；
+
+===Original===
+
+While still the more he kick’d and spurr’d
+
+The less the sullen jade had stirr’d.
+
+===Chinese===
+
+他越是踢，越是刺，
+
+那头犟牲口越是不挪窝。
+
+### Canto II / 第二歌
+===Original===
+
+The catalogue and character
+
+Of th’ enemies best men of war;
+
+Whom, in bold harangue, the Knight
+
+Defies, and challenges to fight.
+
+H’ encounters Talgol, routs the Bear,
+
+And takes the Fiddler prisoner,
+
+Conveys him to enchanted castle;
+
+There shuts him fast in wooden bastile.
+There was an ancient sage philosopher,
+
+That had read Alexander Ross over,
+
+And swore the world, as he could prove,
+
+Was made of fighting and of love:
+
+Just so Romances are, for what else
+
+Is in them all, but love and battles?
+
+O’ th’ first of these we’ve no great matter
+
+To treat of, but a world o’ th’ latter;
+
+In which to do the injur’d right
+
+We mean, in what concerns just fight.
+
+Certes our authors are to blame,
+
+For to make some well-sounding name
+
+A pattern fit for modern knights
+
+To copy out in frays and fights;
+
+Like those that a whole street do raze
+
+To build a palace in the place.
+
+They never care how many others
+
+They kill, without regard of mothers,
+
+Or wives, or children, so they can
+
+Make up some fierce, dead-doing man,
+
+Compos’d of many ingredient valours,
+
+Just like the manhood of nine tailors.
+
+So a wild Tartar, when he spies
+
+A man that’s handsome, valiant, wise,
+
+If he can kill him, thinks t’ inherit
+
+His wit, his beauty, and his spirit;
+
+As if just so much he enjoy’d
+
+As in another is destroy’d.
+
+For when a giant’s slain in fight,
+
+And mow’d o’erthwart, or cleft downright,
+
+It is a heavy case, no doubt,
+
+A man should have his brains beat out
+
+Because he’s tall, and has large bones;
+
+As men kill beavers for their stones.
+
+But as for our part, we shall tell
+
+The naked truth of what befel;
+
+And as an equal friend to both
+
+The Knight and Bear, but more to troth,
+
+With neither faction shall take part,
+
+But give to each his due desert;
+
+And never coin a formal lie on’t,
+
+To make the Knight o’ercome the giant.
+
+This b’ing profest, we’ve hopes enough,
+
+And now go on where we left off.
+They rode; but authors having not
+
+Determin’d whether pace or trot,
+
+(That is to say, whether tollutation,
+
+As they do term’t, or succussation,)51
+
+We leave it, and go on, as now
+
+Suppose they did, no matter how;
+
+Yet some from subtle hints have got
+
+Mysterious light, it was a trot:
+
+But let that pass: they now begun
+
+To spur their living engines on.
+
+For as whipp’d tops, and bandy’d balls,
+
+The learned hold, are animals;
+
+So horses they affirm to be
+
+Mere engines made by geometry;
+
+===Chinese===
+
+敌军麾下最善战的诸位好汉，
+
+在此点名并一一品评；
+
+骑士慷慨陈词，向他们叫阵，
+
+挑战他们出马一战。
+
+他与塔尔戈尔交手，击溃大熊，
+
+又生擒了那提琴手，
+
+押解前往一座魔堡；
+
+把他牢牢关进木造的巴士底。
+
+从前有位年高的圣哲，
+
+把亚历山大·罗斯通读一过，
+
+他起誓说这个世界——他自有凭证——
+
+是由战斗与爱情构成：
+
+罗曼司正是如此，因为其中
+
+除了爱情与战斗还有何物？
+
+前一样我们没有多少材料
+
+可谈，后一样却有一大堆；
+
+为替受屈者主持公道，
+
+我们打算专论正当的战斗。
+
+说真的，我们的作家难辞其咎：
+
+他们为了炮制某个响亮的名号，
+
+好让现代骑士们依样描摹，
+
+在殴斗厮杀里照葫芦画瓢；
+
+竟像那种人，把整条街夷平，
+
+只为在原址盖起一座宫殿。
+
+他们从不管要死掉多少旁人，
+
+不顾多少母亲、妻子
+
+或孩童，只要能拼凑出
+
+某个凶悍的杀人猛男，
+
+由诸多勇武成分合成，
+
+恰似九个裁缝凑成的胆气。
+
+就像野蛮的鞑靼人，一旦瞅见
+
+谁生得俊美、勇敢、聪慧，
+
+只要能把那人杀死，便自认
+
+继承了对方的智慧、美貌和精气神；
+
+仿佛人家身上毁掉几分，
+
+他便恰好享用几分。
+
+因为巨人在战斗中丧命，
+
+被拦腰砍倒、当顶劈开，
+
+这无疑是桩惨案：
+
+一个人只因为个子高、骨架大，
+
+就该被砸出脑浆，
+
+正如人们为了那对睾丸宰杀海狸。
+
+至于我们，要原原本本
+
+讲出事情的真相；
+
+我们对骑士和大熊
+
+一体同视，但更忠于事实，
+
+不偏袒任何一党，
+
+是谁的功过就归谁；
+
+绝不编一套冠冕堂皇的谎，
+
+硬说骑士降伏了巨人。
+
+话既如此立誓，我们胜券在握，
+
+且接着先前搁下处往下讲。
+
+他们骑马赶路；但作家们
+
+不曾定论是缓步还是小跑，
+
+（也就是说，究竟是慢步摇行，
+
+还是颠簸的碎步疾跑，）51
+
+我们撇开不问，姑且
+
+任他们怎么走吧，无所谓；
+
+不过有人从蛛丝马迹里
+
+得了神秘的启示：那是小跑。
+
+但随它去吧：他们此刻开始
+
+策动自己的活机器向前。
+
+因为正如鞭抽的陀螺、拍击的皮球，
+
+学者们认定，皆属动物；
+
+同理他们断言，马不过是
+
+几何学造出的机器；
+
+===Original===
+
+And were invented first from engines,
+
+As Indian Britons were from Penguins.52
+
+So let them be; and, as I was saying,
+
+They their live engines ply’d, not staying
+
+Until they reach’d the fatal champaign,
+
+Which th’ enemy did then encamp on;
+
+The dire Pharsalian plain, where battle53
+
+Was to be wag’d ’twixt puissant cattle
+
+And fierce auxiliary men,
+
+That came to aid their brethren,
+
+Who now began to take the field,
+
+As Knight from ridge of steed beheld.
+
+For as our modern wits behold,
+
+Mounted a pick-back on the old,
+
+Much further oft; much further he,
+
+Rais’d on his aged beast could see;
+
+Yet not sufficient to descry
+
+All postures of the enemy;
+
+Wherefore he bids the Squire ride further,
+
+T’ observe their numbers, and their order;
+
+That when their motions he had known,
+
+He might know how to fit his own.
+
+Meanwhile he stopp’d his willing steed,
+
+To fit himself for martial deed.
+
+Both kinds of metal he prepar’d,
+
+Either to give blows, or to ward:
+
+Courage and steel, both of great force,
+
+Prepar’d for better or for worse.
+
+His death-charg’d pistols he did fit well,
+
+Drawn out from life-preserving vittle.
+
+These being prim’d, with force he labour’d
+
+To free ’s sword from retentive scabbard;
+
+And, after many a painful pluck,
+
+From rusty durance he bail’d tuck.
+
+Then shook himself, to see that prowess
+
+In scabbard of his arms sat loose;
+
+And, rais’d upon his desp’rate foot,
+
+On stirrup-side he gaz’d about,
+
+Portending blood, like blazing star,
+
+The beacon of approaching war.
+
+Ralpho rode on with no less speed
+
+Than Hugo in the forest did;
+
+But far more in returning made;
+
+For now the foe he had survey’d,
+
+Rang’d as to him they did appear,
+
+With van, main battle, wings, and rear.
+
+I’ the head of all this warlike rabble,
+
+Crowdero march’d, expert and able.
+
+Instead of trumpet and of drum,
+
+That makes the warrior’s stomach come,
+
+Whose noise whets valour sharp, like beer
+
+By thunder turn’d to vinegar,
+
+(For if a trumpet sound, or drum beat,
+
+Who has not a month’s mind to combat?)
+
+A squeaking engine he apply’d
+
+Unto his neck, on north-east side,
+
+Just where the hangman does dispose,
+
+To special friends, the knot of noose:
+
+For ’tis great grace, when statesmen straight
+
+Dispatch a friend, let others wait.
+
+His warped ear hung o’er the strings,
+
+Which was but souse to chitterlings:
+
+For guts, some write, ere they are sodden,
+
+Are fit for music, or for pudden;
+
+===Chinese===
+
+而且最初乃是从机器演变而来，
+
+正如不列颠的印第安人出自企鹅。52
+
+就算如此吧；且说我们方才讲到，
+
+他们策动活机器不停蹄，
+
+直到抵达那决定命运的平原，
+
+敌军正在那里扎营；
+
+那可怖的法萨罗平原，战役53
+
+将在威风凛凛的畜生
+
+与凶猛的人类义勇军之间展开，
+
+后者赶来驰援他们的教友，
+
+此刻开始列阵上场，
+
+骑士在马背上看得清楚。
+
+正如我们的现代才子
+
+骑在古人肩头，
+
+往往看得更远；他也是，
+
+骑在老马上望得更远；
+
+却仍不足以窥破
+
+敌军的一切部署；
+
+于是他命侍从再往前探，
+
+去查探对方的兵力和阵形；
+
+待摸清了他们的动向，
+
+他好定下自家的方略。
+
+这时他勒住那情愿的坐骑，
+
+好替自己整好武备。
+
+两种金属他都备齐——
+
+出手打击或举手招架皆宜：
+
+胆气与钢铁，两皆大力，
+
+不问吉凶都已备齐。
+
+他那装满死亡弹药的短枪，
+
+从保命干粮袋里掏出，装填妥当。
+
+装填完毕，他又费力
+
+把剑从紧抱不舍的剑鞘里解救；
+
+费了好一番生拉硬拽，
+
+才把直剑从锈牢中保释出狱。
+
+然后他抖擞身子，看看
+
+胳膊这副刀鞘里武艺可还合身；
+
+又单脚立上决死的马镫，
+
+在镫旁左右眺望，
+
+预示着流血，像一颗彗星，
+
+那是大战将临的信标。
+
+拉尔福纵马疾驰，速度
+
+不逊当年林中的雨果；
+
+不过归程更是快上几分；
+
+此刻敌阵他已侦察清楚，
+
+照他眼中所见一一部署：
+
+前卫、中军、两翼和后卫俱全。
+
+在这支尚武的乌合之众最前头，
+
+克劳德罗行进着，内行而干练。
+
+代替那催起战士胃口的
+
+军号和战鼓——
+
+那声响把勇气磨得锋利，好比雷声
+
+把啤酒激成的酸醋，
+
+（因为号角一响、战鼓一擂，
+
+谁不顿生厮杀之念？）——
+
+他把一件吱吱作响的家什
+
+架上了自己的脖子，在东北一侧，
+
+恰是刽子手给特别的交情
+
+安顿绞索结扣的地方：
+
+因为政治家们干脆利落，
+
+先送一位朋友上路、教旁人稍候，
+
+那可是天大的恩典。
+
+他那歪耳朵垂悬在琴弦上，
+
+那耳朵不过是配小肠的一碟卤猪耳：
+
+因为有作者写道，肠子
+
+还没下锅煮之前，
+
+要么拿来奏乐，要么灌做香肠；
+
+===Original===
+
+From whence men borrow ev’ry kind
+
+Of minstrelsy by string or wind.
+
+His grisly beard was long and thick,
+
+With which he strung his fiddle-stick;
+
+For he to horse-tail scorn’d to owe,
+
+For what on his own chin did grow.
+
+Chiron,54 the four-legg’d bard, had both
+
+A beard and tail of his own growth;
+
+And yet by authors ’tis averr’d,
+
+He made use only of his beard.
+
+In Staffordshire, where virtuous worth
+
+Does raise the minstrelsy, not birth;55
+
+Where bulls do choose the boldest king,
+
+And ruler, o’er the men of string;
+
+(As once in Persia, ’tis said,
+
+Kings were proclaim’d by a horse that neigh’d;)
+
+He bravely venturing at a crown,
+
+By chance of war was beaten down,
+
+And wounded sore. His leg then broke,
+
+Had got a deputy of oak:
+
+For when a shin in fight is cropp’d,
+
+The knee with one of timber’s propp’d,
+
+Esteem’d more honourable than the other,
+
+And takes place, though the younger brother.
+Next march’d brave Orsin, famous for
+
+Wise conduct, and success in war:
+
+A skilful leader, stout, severe,
+
+Now marshal to the champion bear.
+
+With truncheon, tipp’d with iron head,
+
+The warrior to the lists he led;
+
+With solemn march and stately pace,
+
+But far more grave and solemn face;
+
+Grave as the Emperor of Pegu56
+
+Or Spanish Potentate, Don Diego.
+
+This leader was of knowledge great,
+
+Either for charge or for retreat.
+
+He knew when to fall on pell-mell;
+
+To fall back and retreat as well.
+
+So lawyers, lest the bear defendant,
+
+And plaintiff dog, should make an end on’t,
+
+Do stave and tail with writs of error,
+
+Reverse of judgment, and demurrer,
+
+To let them breathe a while, and then
+
+Cry whoop, and set them on agen.
+
+As Romulus a wolf did rear,
+
+So he was dry-nurs’d by a bear,
+
+That fed him with the purchas’d prey
+
+Of many a fierce and bloody fray;
+
+Bred up, where discipline most rare is,
+
+In military Garden Paris.57
+
+For soldiers heretofore did grow
+
+In gardens just as weeds do now,
+
+Until some splay-foot politicians
+
+T’ Apollo offer’d up petitions
+
+For licensing a new invention
+
+They’d found out of an antique engine,
+
+To root out all the weeds that grow
+
+In public gardens at a blow,
+
+And leave th’ herbs standing. Quoth Sir Sun,
+
+My friends, that is not to be done.
+
+Not done! quoth Statesmen; yes, an’t please ye,
+
+When it’s once known, you’ll say ’tis easy.
+
+Why then let’s know it, quoth Apollo.
+
+We’ll beat a drum, and they’ll all follow.
+
+===Chinese===
+
+人类的一切丝竹管弦之乐，
+
+都是从那里借来的。
+
+他花白的胡须又长又密，
+
+琴弓的弦就取自那里；
+
+因为自家下巴上长出来的东西，
+
+他不屑去靠马尾凑合。
+
+喀戎，54那位四条腿的乐师，
+
+胡须和尾巴都是自家所长；
+
+然而据作家们言之凿凿，
+
+他只用了胡须那一项。
+
+在斯塔福德郡，那里凭德行
+
+而非出身抬高乐师的身价；55
+
+那里的公牛推选最勇猛者
+
+为王，统领弦乐诸君子；
+
+（正如据说古时候在波斯，
+
+国王是靠一匹嘶鸣的马拥立的；）
+
+他奋勇上场去争夺王冠，
+
+却因战阵无常被打翻在地，
+
+伤得不轻。他那条断了的腿
+
+于是请了位橡木代理：
+
+因为小腿在战斗中折了，
+
+膝盖就得靠木桩支撑，
+
+这条腿反倒比那条更体面，
+
+虽是弟弟，位次却在兄长之前。
+
+接着行来的是勇猛的奥辛，
+
+以善用兵、多胜仗著称：
+
+一位干练的统帅，剽悍而严厉，
+
+现任擂主大熊的元帅。
+
+他手持包铁头的短棍，
+
+把武士引进比武场；
+
+行军肃穆，步伐雍容，
+
+那张脸却更是庄重深沉；
+
+庄重得如同勃固的皇帝，56
+
+或西班牙的权贵堂迭戈。
+
+这位统领学识渊博，
+
+冲锋退却两皆精通。
+
+他懂得何时一拥而上乱斗一场；
+
+也懂得何时收兵从容退场。
+
+正如律师们，生怕被告熊
+
+和原告狗就此了结官司，
+
+便用错误令、撤销原判
+
+和抗辩状来拆解拖延，
+
+让它们喘口气，然后再
+
+一声唆哨，放它们重新咬起。
+
+正如罗慕路斯由母狼哺乳，
+
+他则由一头熊干养大，
+
+那熊用一场场凶残血战
+
+猎来的赃物喂养他；
+
+他受训之地军纪最为精良——
+
+在军校苗圃"巴黎园"。57
+
+因为从前的士兵就像如今的杂草
+
+长在园圃里，
+
+直到几位八字脚的政客
+
+向阿波罗递上呈文，
+
+申请给一项新发明颁发执照——
+
+他们从古董机械里琢磨出的——
+
+好把公立园林里的杂草一鼓作气
+
+连根拔尽，
+
+只留香草昂然挺立。太阳老爷说：
+
+朋友们，这个可办不到。
+
+办不到！政客们说；办得到的，您瞧着，
+
+一经知道，您就会说容易。
+
+那就让我们知道知道吧，阿波罗说。
+
+我们只消擂响战鼓，他们全会跟上来。
+
+===Original===
+
+A drum! (quoth Phoebus;) troth, that’s true;
+
+A pretty invention, quaint and new.
+
+But though of voice and instrument
+
+We are the undoubted president,
+
+We such loud music don’t profess:
+
+The devil’s master of that office,
+
+Where it must pass, if ’t be a drum;
+
+He’ll sign it with Cler. Parl. Dom. Com.
+
+To him apply yourselves, and he
+
+Will soon dispatch you for his fee.
+
+They did so; but it prov’d so ill,
+
+Th’ had better let ’em grow there still.
+
+But to resume what we discoursing
+
+Were on before, that is, stout Orsin:
+
+That which so oft, by sundry writers,
+
+Has been applied t’ almost all fighters,
+
+More justly may b’ ascrib’d to this
+
+Than any other warrior, (viz.)
+
+None ever acted both parts bolder,
+
+Both of a chieftain and a soldier.
+
+He was of great descent, and high
+
+For splendour and antiquity;
+
+And from celestial origine
+
+Deriv’d himself in a right line:
+
+Not as the ancient heroes did,
+
+Who, that their base births might be hid,
+
+(Knowing they were of doubtful gender,
+
+And that they came in at a windore,)
+
+Made Jupiter himself, and others
+
+O’ th’ gods, gallants to their own mothers,
+
+To get on them a race of champions
+
+(Of which old Homer first made lampoons.)
+
+Arctophylax, in northern sphere,
+
+Was his undoubted ancestor:
+
+From him his great forefathers came,
+
+And in all ages bore his name.
+
+Learned he was in med’c’nal lore;
+
+For by his side a pouch he wore,
+
+Replete with strange hermetic powder,
+
+That wounds nine miles point-blank would solder,
+
+By skilful chemist, with great cost,
+
+Extracted from a rotten post;
+
+But of a heav’nlier influence
+
+Than that which mountebanks dispense;
+
+Though by Promethean fire made,58
+
+As they do quack that drive that trade.
+
+For as when slovens do amiss
+
+At others doors, by stool or piss,
+
+The learned write, a red-hot spit
+
+B’ing prudently apply’d to it,
+
+Will convey mischief from the dung
+
+Unto the part that did the wrong,
+
+So this did healing; and as sure
+
+As that did mischief, this could cure.
+Thus virtuous Orsin was endu’d
+
+With learning, conduct, fortitude,
+
+Incomparable: and as the prince
+
+Of poets, Homer, sung long since,
+
+A skilful leech is better far
+
+Than half an hundred men of war,
+
+So he appear’d; and by his skill,
+
+No less than dint of sword, could kill.
+The gallant Bruin march’d next him,
+
+With visage formidably grim,
+
+And rugged as a Saracen,
+
+Or Turk of Mahomet’s own kin;
+
+===Chinese===
+
+战鼓！（福玻斯说；）老实讲，此言不差；
+
+一项可爱的发明，古怪又新颖。
+
+不过嗓音和乐器虽由我们
+
+执掌，是无可置疑的会长，
+
+这等吵闹的音乐我们可不治：
+
+那一司的正主是魔鬼，
+
+若果真是面战鼓，得经他核准；
+
+他会签上"Cler. Parl. Dom. Com."。
+
+诸位自去寻他，只要付足手续费，
+
+他很快便会给诸位办妥。
+
+他们照办了；可结果糟得很，
+
+还不如让它们照旧长在园里。
+
+且把话头捡起，方才我们
+
+正说到哪里？——勇猛的奥辛：
+
+历代形形色色的作家
+
+加在几乎所有武人头上的考语，
+
+用在他身上比用在
+
+任何别的武士身上都更贴切，那就是：
+
+从来无人把统帅和士兵
+
+两个行当都干得这般大胆。
+
+他出身显赫，家世
+
+论气派论古老都属顶尖；
+
+他从天界的渊源
+
+一脉直线传到自身：
+
+他不学古代英雄那一套：
+
+为遮掩自己卑贱的出身，
+
+（自知性别来历存疑，
+
+是从窗户里爬进娘胎的，）
+
+便教朱庇特本人连同别的
+
+天神，给自己的母亲当情郎，
+
+生下一窝冠军豪杰
+
+（老荷马头一个就此作讽刺诗）。
+
+北天球上的守熊星，
+
+是他确凿无疑的先祖：
+
+他那些显赫的列祖列宗都出自
+
+守熊星门下，历代承袭这姓氏。
+
+他还精通医道；
+
+腰间挂着一个药囊，
+
+装满奇妙的赫尔墨斯药粉，
+
+九英里外的伤口平射也能焊合，
+
+乃由高明的化学家
+
+耗费巨资从一根烂柱子上提炼；
+
+只是药力更为神圣，
+
+远非走方郎中所配可比；
+
+虽也是用普罗米修斯之火炼成，58
+
+同那些跑江湖的如出一辙。
+
+因为正如有学问的人写道：
+
+懒汉在人家门口拉屎撒尿，
+
+只要把一根烧红的通条
+
+审慎地戳将过去，
+
+就能把祸害从粪便
+
+转移到肇事的那一部分；
+
+这药粉也如此这般治病；那通条
+
+作恶有多灵验，这药粉疗伤就有多灵验。
+
+如此，贤德的奥辛兼备
+
+学识、将才与胆魄，
+
+举世无双：正如诗坛之王
+
+荷马早已吟唱：
+
+一个高明的医师
+
+抵得上五十个战阵武夫，
+
+他正是如此；凭他的医术，
+
+杀人不逊于剑锋之利。
+
+英武的布鲁因行在他身旁，
+
+那张脸狰狞可怖，
+
+粗砺得赛过萨拉森人，
+
+或是穆罕默德嫡亲的土耳其佬；
+
+===Original===
+
+Clad in a mantle *della guerre*
+
+Of rough impenetrable fur;
+
+And in his nose, like Indian king,
+
+He wore, for ornament, a ring;
+
+About his neck a threefold gorget,
+
+As rough as trebled leathern target;
+
+Armed, as heralds, cant, and langued;
+
+Or, as the vulgar say, sharp-fanged.
+
+For as the teeth in beasts of prey
+
+Are swords, with which they fight in fray;
+
+So swords, in men of war, are teeth,
+
+Which they do eat their vittle with.
+
+He was by birth, some authors write,
+
+A Russian; some, a Muscovite;
+
+And ’mong the Cossacks had been bred,59
+
+Of whom we in diurnals read,
+
+That serve to fill up pages here,
+
+As with their bodies ditches there.
+
+Scrimansky was his cousin-german,
+
+With whom he serv’d, and fed on vermin;
+
+And when these fail’d, he’d suck his claws,
+
+And quarter himself upon his paws.
+
+And though his countrymen, the Huns,60
+
+Did stew their meat between their bums
+
+And th’ horses backs o’er which they straddle,
+
+And ev’ry man eat up his saddle;
+
+He was not half so nice as they,
+
+But eat it raw when ’t came in’s way.
+
+He had trac’d countries far and near,
+
+More than Le Blanc, the traveller;
+
+Who writes, he spous’d in India,
+
+Of noble house, a lady gay,61
+
+And got on her a race of worthies,
+
+As stout as any upon earth is.
+
+Full many a fight for him between
+
+Talgol and Orsin oft had been
+
+Each striving to deserve the crown
+
+Of a sav’d citizen; the one
+
+To guard his bear; the other fought
+
+To aid his dog; both made more stout
+
+By sev’ral spurs of neighbourhood,
+
+Church-fellow-membership, and blood;
+
+But Talgol, mortal foe to cows,
+
+Never got aught of him but blows;
+
+Blows hard and heavy, such as he
+
+Had lent, repaid with usury.
+Yet Talgol was of courage stout,
+
+And vanquish’d oft’ner than he fought:
+
+Inur’d to labour, sweat and toil,
+
+And like a champion shone with oil.
+
+Right many a widow his keen blade,
+
+And many fatherless had made.
+
+He many a boar and huge dun-cow
+
+Did, like another Guy, o’erthrow;
+
+But Guy with him in fight compar’d,
+
+Had like the boar or dun-cow far’d.
+
+With greater troops of sheep h’ had fought
+
+Than Ajax or bold Don Quixote:
+
+And many a serpent of fell kind,
+
+With wings before and stings behind,
+
+Subdu’d, as poets say, long agone,
+
+Bold Sir George, St. George, did the dragon.
+
+Nor engine, nor device polemic,
+
+Disease, nor doctor epidemic,
+
+Though stor’d with deletory med’cines,
+
+(Which whosoever took is dead since,)
+
+===Chinese===
+
+身披一袭*战袍*，
+
+用粗硬不透的毛皮裁成；
+
+鼻子上像印度君王，
+
+戴着一枚环作装饰；
+
+颈间三叠的护颈，
+
+粗砺如同三层皮盾；
+
+按纹章官的说法，武装完备，齿舌鲜明；
+
+照俗话讲，就是獠牙尖利。
+
+因为猛兽在厮杀中使的
+
+牙齿便是刀剑；
+
+同样，武人的刀剑便是牙齿，
+
+他们就用它嚼饭吃。
+
+他的出身，有作者写道
+
+是俄罗斯人；也有人说是莫斯科人；
+
+他在哥萨克人中间长大，59
+
+日报上我们常读到这群人，
+
+在这里他们拿来填满版面，
+
+在那里他们拿身子填平壕沟。
+
+斯基曼斯基是他的嫡亲表兄，
+
+他曾随他吃粮当差，以虫豸为食；
+
+虫豸断顿的时候，他就嘬自己的爪子，
+
+靠四只脚掌屯粮自给。
+
+虽然他的同胞匈奴人，60
+
+把肉夹在屁股和
+
+胯下马背之间焖熟，
+
+然后每人吃掉自己的马鞍；
+
+他却连他们一半的讲究也没有，
+
+肉一入眼，生吞活剥。
+
+他跑过的国土又远又近，
+
+赛过旅行家勒布朗；
+
+勒布朗笔下写道，他在印度
+
+迎娶了名门的娇娘，61
+
+与她生下一窝英杰，
+
+世上任何豪杰都一般壮实。
+
+为了他，塔尔戈尔和奥辛之间
+
+打过多少回恶仗，
+
+人人争戴那顶
+
+救护市民的桂冠；一个
+
+为大熊而战；另一个
+
+为自己的狗效命；两人更因
+
+邻人之谊、教友之情和血脉
+
+愈发斗志昂扬；
+
+但塔尔戈尔，牛族的死敌，
+
+在他身上只讨到拳头；
+
+又狠又重的拳头，正照他
+
+借出的那般，连本带利奉还。
+
+不过塔尔戈尔勇气刚烈，
+
+不战而胜的次数多于实战：
+
+惯于劳苦、汗水和苦役，
+
+像角斗士一样油光锃亮。
+
+他那一柄快刀，造就了
+
+多少寡妇和孤儿。
+
+他撂倒过的野猪和灰牛
+
+不计其数，俨然又一个盖伊；
+
+但盖伊若与他真刀真枪比过，
+
+下场准跟那野猪灰牛一样。
+
+他大战过的羊群之众，
+
+超过埃阿斯或堂吉诃德：
+
+他还制服过许多毒蛇，
+
+前有翅膀后有毒刺，
+
+正如诗人们所说，很久以前
+
+勇猛的乔治爵士——圣乔治——屠过龙。
+
+任凭攻城器械、论战伎俩，
+
+任凭瘟疫、时疫大夫，
+
+哪怕库藏的尽是绝命的药，
+
+（谁吞下谁就得死，）
+
+===Original===
+
+E’er sent so vast a colony
+
+To both the underworlds as he:
+
+For he was of that noble trade
+
+That demi-gods and heroes made,
+
+Slaughter and knocking on the head,
+
+The trade to which they all were bred;
+
+And is, like others, glorious when
+
+’Tis great and large, but base if mean:
+
+The former rides in triumph for it,
+
+The latter in a two-wheel’d chariot,
+
+For daring to profane a thing
+
+So sacred with vile bungling.
+Next these the brave Magnano came;
+
+Magnano, great in martial fame.
+
+Yet when with Orsin he wag’d fight,
+
+’Tis sung, he got but little by ’t.
+
+Yet he was fierce as forest boar,
+
+Whose spoils upon his back he wore,
+
+As thick as Ajax’ seven-fold shield,
+
+Which o’er his brazen arms he held:
+
+But brass was feeble to resist
+
+The fury of his armed fist;
+
+Nor could the hardest ir’n hold out
+
+Against his blows, but they would through’t.
+In magic he was deeply read
+
+As he that made the brazen head;
+
+Profoundly skill’d in the black art,
+
+As English Merlin for his heart;62
+
+But far more skilful in the spheres
+
+Than he was at the sieve and shears.
+
+He could transform himself in colour
+
+As like the devil as a collier;
+
+As like as hypocrites in show
+
+Are to true saints, or crow to crow.
+
+Of warlike engines he was author,
+
+Devis’d for quick dispatch of slaughter:
+
+The cannon, blunderbuss, and saker,
+
+He was th’ inventor of, and maker:
+
+The trumpet, and the kettle-drum,
+
+Did both from his invention come.
+
+He was the first that e’er did teach
+
+To make, and how to stop, a breach.
+
+A lance he bore with iron pike;
+
+Th’ one half would thrust, the other strike;
+
+And when their forces he had join’d,
+
+He scorn’d to turn his parts behind.
+He Trulla lov’d; Trulla, more bright
+
+Than burnish’d armour of her knight:
+
+A bold virago, stout and tall
+
+As Joan of France, or English Mall,63
+
+Thro’ perils both of wind and limb,
+
+Thro’ thick and thin, she follow’d him,
+
+In ev’ry adventure h’ undertook,
+
+And never him or it forsook:
+
+At breach of wall, or hedge surprise,
+
+She shar’d i’ th’ hazard and the prize:
+
+At beating quarters up, or forage,
+
+Behav’d herself with matchless courage;
+
+And laid about in fight more busily
+
+Than the Amazonian dame Penthesile.64
+And though some critics here cry shame,
+
+And say our authors are to blame,
+
+That (spite of all philosophers,
+
+Who hold no females stout but bears,
+
+And heretofore did so abhor
+
+That women should pretend to war,
+
+===Chinese===
+
+也从未曾把这么庞大的一支
+
+殖民地送进两重冥府：
+
+因为他干的正是那门
+
+造就半神与英雄的高贵行当——
+
+屠杀，外加往脑袋上猛敲，
+
+他们全都是这行里养大的；
+
+这行当同别的一样，干得
+
+轰轰烈烈便荣耀，小打小闹便下贱：
+
+前者为此乘凯旋车，
+
+后者坐双轮囚车，
+
+因为竟敢用拙劣的糟蹋
+
+亵渎如此神圣的行业。
+
+随后到来的是勇猛的马尼亚诺；
+
+马尼亚诺，武名赫赫。
+
+可他与奥辛交手的时候，
+
+歌里唱道，他没讨到多少便宜。
+
+不过他凶悍如林中野猪，
+
+把猎获的战利品披挂背上，
+
+厚实得赛过埃阿斯的七层盾，
+
+罩在他青铜的臂铠外：
+
+可青铜太不顶事，挡不住
+
+他那铁拳的怒火；
+
+再硬的铁也扛不住他的拳头，
+
+一击之下便透体而过。
+
+论魔法，他钻研之深
+
+不亚于铸铜头的那位；
+
+论黑法造诣之精，
+
+丝毫不输英国的默林，这是心里话；62
+
+不过他推步星象的本事，
+
+远胜人家摆筛弄剪的占卜。
+
+他能把自己变得黑不溜秋，
+
+活像魔鬼，赛过运煤工；
+
+像戏台上的伪君子
+
+酷肖真圣徒，或乌鸦像乌鸦。
+
+他还是各式战争器械的祖师，
+
+专为从速料理杀戮而设计：
+
+大炮、大口径铳、攻城炮，
+
+都是他发明制造；
+
+军号和铜鼓，
+
+也都出自他的巧思。
+
+破城的缺口怎么开、怎么堵，
+
+头一个开课授业的就是他。
+
+他使一杆铁尖长矛；
+
+一半用来突刺，一半用来抡打；
+
+待他把两股力量合而为一，
+
+便再不肯让哪个部位殿后。
+
+他爱着特鲁拉；特鲁拉
+
+比她骑士的抛光铠甲更亮眼：
+
+一位大胆的悍女，又壮又高，
+
+赛过法兰西的贞德或英国的莫尔，63
+
+任凭风浪与肢体之险，
+
+赴汤蹈火，她都跟着他，
+
+他冒的每一趟险她都奉陪，
+
+从不曾把他或冒险抛下：
+
+破墙攻垣，或是树篱突袭，
+
+风险和彩头她都有一份；
+
+夜袭营地、四出打粮，
+
+她都表现得勇气无双；
+
+厮杀起来比亚马逊女杰
+
+彭忒西勒亚还要忙上三分。64
+
+尽管此处有些批评家大呼有伤风化，
+
+说是我们的作家难辞其咎：
+
+（居然无视哲学家们——
+
+他们认定雌的里头只有母熊够悍，
+
+而且自古如此厌恶
+
+女人胆敢觊觎战争，
+
+连最剽悍的夫人也不许
+
+以赫拉克勒斯之名起誓——）65
+
+竟让娇弱的夫人小姐们在书里
+
+泼妇和土耳其人似的开打；
+
+把娘家的兵器搁置一旁
+
+——她们的贞静——跨开腿骑马；
+
+挺矛冲向男人，在光天化日的
+
+旷野上挥舞赤裸的家伙；
+
+比如剽悍的阿尔米达、大胆的塔莱斯特里斯，66
+
+还有那位一心想当
+
+贡迪伯特情人的；67幸而他还有恩典，
+
+宁肯娶了个乡下姑娘；
+
+他们说，这纯属胡编，毫无道理，
+
+而且对政府贻害不浅——
+
+他们认定政府这东西
+
+靠散文是万万撑不住的；
+
+把自然剥到皮包骨，
+
+你也找不见这等事。
+
+也许如此；不过我们所讲
+
+特鲁拉的这些奇事，
+
+自有目击者出面作证，
+
+或者，同样顶用，白纸黑字印出来；
+
+若诸位还不肯信我们的话，
+
+我们自有档案记录为凭。
+
+===Original===
+
+They would not suffer the stoutest dame
+
+To swear by Hercules’s name)65
+
+Make feeble ladies in their works,
+
+To fight like termagants and Turks;
+
+To lay their native arms aside,
+
+Their modesty, and ride astride;
+
+To run a-tilt at men, and wield
+
+Their naked tools in open field;
+
+As stout Armida, bold Thalestris,66
+
+And she that would have been the mistress
+
+Of Gondibert;67 but he had grace,
+
+And rather took a country lass;
+
+They say, ’tis false, without all sense,
+
+But of pernicious consequence
+
+To government, which they suppose
+
+Can never be upheld in prose;
+
+Strip Nature naked to the skin,
+
+You’ll find about her no such thing.
+
+It may be so; yet what we tell
+
+Of Trulla that’s improbable,
+
+Shall be depos’d by those who’ve seen’t,
+
+Or, what’s as good, produc’d in print:
+
+And if they will not take our word,
+
+We’ll prove it true upon record.
+The upright Cerdon next advanc’t,
+
+Of all his race the valiant’st:
+
+Cerdon the Great, renown’d in song,
+
+Like Herc’les, for repair of wrong:
+
+He rais’d the low and fortify’d
+
+The weak against the strongest side:
+
+Ill has he read, that never hit
+
+On him in Muses’ deathless writ.
+
+He had a weapon keen and fierce,
+
+That through a bull-hide shield would pierce,
+
+And cut it in a thousand pieces,
+
+Though tougher than the Knight of Greece his,
+
+With whom his black-thumb’d ancestor
+
+Was comrade in the ten years war:
+
+For when the restless Greeks sat down
+
+So many years before Troy town,
+
+And were renown’d, as Homer writes,
+
+For well sol’d boots no less than fights,
+
+They ow’d that glory only to
+
+His ancestor, that made them so.
+
+Fast friend he was to Reformation,
+
+Until ’twas worn quite out of fashion.
+
+Next rectifier of wry law,
+
+And would make three to cure one flaw.
+
+Learned he was, and could take note,
+
+Transcribe, collect, translate, and quote.
+
+But preaching was his chiefest talent,
+
+Or argument, in which b’ing valiant,
+
+He us’d to lay about and stickle,
+
+Like ram or bull, at conventicle:
+
+For disputants, like rams and bulls,
+
+Do fight with arms that spring from skulls.
+Last Colon came, bold man of war,
+
+Destin’d to blows by fatal star;
+
+Right expert in command of horse,
+
+But cruel, and without remorse.
+
+That which of Centaur long ago
+
+Was said, and has been wrested to
+
+Some other knights, was true of this;
+
+He and his horse were of a piece.
+
+One spirit did inform them both;
+
+The self-same vigour, fury, wroth;
+
+===Chinese===
+
+接着上场的是刚正的塞尔东，
+
+全族里最英勇的那位：
+
+大塞尔东，歌谣里传颂，
+
+像赫剌克勒斯，专管平冤雪枉：
+
+他扶起卑贱者，替弱者撑腰，
+
+去对抗最强横的一方：
+
+谁若在缪斯不朽的文章里
+
+没读到过他，那书算白读了。
+
+他有一件兵器又快又猛，
+
+牛皮盾牌也能一穿到底，
+
+剁它个千儿八百片，
+
+哪怕比希腊骑士的那面更坚韧——
+
+他那黑拇指的先祖
+
+曾随那位英雄共赴十年征战：
+
+因为当年不知疲倦的希腊人
+
+围坐特洛伊城下这么多年，
+
+据荷马笔下所载，凭好靴底
+
+与凭恶战同样扬名，
+
+那荣耀全得归功于
+
+替他们纳靴底的先祖。
+
+他是改革派的铁杆朋友，
+
+直到这玩意儿彻底过了时。
+
+其次又是歪法律的矫正师，
+
+治一处毛病要新造三处。
+
+他学问渊博，会记笔记、
+
+誊抄、辑录、翻译、征引。
+
+但讲道才是他头号的本事，
+
+再就是论战，论战中他勇猛非常，
+
+惯于四处开火、死缠烂打，
+
+像公羊公牛那样顶角，
+
+就在教友聚会的场子上：
+
+因为论战家同公羊公牛一样，
+
+都是用脑壳上生出的兵器打架。
+
+最后登场的是科隆，剽悍的武人，
+
+命星注定要在棍棒下讨生活；
+
+指挥骑兵的行家里手，
+
+只是残忍，毫无恻隐。
+
+那句评半人马的老话，
+
+虽已被挪用到
+
+别的骑士头上，用在他身上才地道：
+
+他和他的马本是一体。
+
+同一个灵魂贯注两者；
+
+一样的劲头、狂暴、怒火；
+
+===Original===
+
+Yet he was much the rougher part,
+
+And always had a harder heart:
+
+Although his horse had been of those
+
+That fed on man’s flesh, as fame goes.
+
+Strange food for horse! and yet, alas!
+
+It may be true, for flesh is grass.
+
+Sturdy he was, and no less able
+
+Than Hercules to clean a stable;
+
+As great a drover, and as great
+
+A critic too, in hog or neat.
+
+He ripp’d the womb up of his mother,
+
+Dame Tellus, ’cause she wanted fother
+
+And provender wherewith to feed
+
+Himself, and his less cruel steed.
+
+It was a question, whether he
+
+Or ’s horse were of a family
+
+More worshipful: ’till antiquaries
+
+(After th’ had almost por’d out their eyes)
+
+Did very learnedly decide
+
+The business on the horse’s side;
+
+And prov’d not only horse, but cows,
+
+Nay, pigs, were of the elder house:
+
+For beasts, when man was but a piece
+
+Of earth himself, did th’ earth possess.
+These worthies were the chief that led
+
+The combatants, each in the head
+
+Of his command, with arms and rage,
+
+Ready and longing to engage.
+
+The numerous rabble was drawn out
+
+Of sev’ral counties round about,
+
+From villages remote, and shires,
+
+Of east and western hemispheres:
+
+From foreign parishes and regions,
+
+Of different manners, speech, religions,
+
+Came men and mastiffs; some to fight
+
+For fame and honour, some for sight.
+
+And now the field of death, the lists,
+
+Were enter’d by antagonists,
+
+And blood was ready to be broach’d,
+
+When Hudibras in haste approach’d,
+
+With Squire and weapons, to attack ’em;
+
+But first thus from his horse bespake ’em:
+What rage, O citizens! what fury
+
+Doth you to these dire actions hurry?
+
+What oestrum, what phrenetic mood,68
+
+Makes you thus lavish of your blood,
+
+While the proud Vies your trophies boast
+
+And unreveng’d walks﻿—ghost?
+
+What towns, what garrisons might you
+
+With hazard of this blood subdue,
+
+Which now y’ are bent to throw away
+
+In vain, untriumphable fray!
+
+Shall saints in civil bloodshed wallow
+
+Of saints, and let the Cause lie fallow?
+
+The Cause for which we fought and swore
+
+So boldly, shall we now give o’er?
+
+Then, because quarrels still are seen
+
+With oaths and swearings to begin,
+
+The solemn League and Covenant
+
+Will seem a mere God-dam-me rant;
+
+And we, that took it, and have fought,
+
+As lewd as drunkards that fall out.
+
+For as we make war for the king
+
+Against himself, the self-same thing,
+
+Some will not stick to swear, we do
+
+For God and for religion too:
+
+===Chinese===
+
+不过他属粗坯的那一半，
+
+心肠也总更硬上几分：
+
+虽然据传闻，他那匹马
+
+素来以人肉为食。
+
+马吃这个，怪哉！可是唉！
+
+兴许是真，因为血肉本是草。
+
+他身强力壮，打扫牛棚的能耐
+
+不输赫剌克勒斯；
+
+赶牲口是把好手，相起
+
+猪牛来更是行家。
+
+他剖开了母亲——
+
+特卢斯夫人——的肚子，
+
+只因她舍不得草料
+
+来喂养他自己
+
+和他那匹稍逊一筹的狠马。
+
+有一桩悬案：他和他的马
+
+到底谁的家世
+
+更尊贵：直到考据家们
+
+（眼睛差点看瞎了之后）
+
+以极渊博的学问断定
+
+此案马家胜诉；
+
+还证明不止马，连牛，
+
+连猪，都出自更古老的门第：
+
+因为人还不过是块土坷垃，
+
+走兽早已占有了大地。
+
+这些豪杰便是领头的统领，
+
+各自统率本部人马，
+
+兵械在手，怒火满膛，
+
+只待厮杀，望眼欲穿。
+
+那大队乌合之众则从
+
+周边各郡抽调而来，
+
+从僻远的村庄和州县，
+
+来自东西两半球的教区：
+
+从异乡的堂区和地界，
+
+习俗、语言、信仰各不相同，
+
+来的是人和猛犬：有的为
+
+名利厮杀，有的为看个热闹。
+
+此时，死亡之场、比武之围，
+
+已由对阵双方踏进，
+
+鲜血即将开闸，
+
+休迪布拉斯恰在此时
+
+带着侍从和兵器赶到；
+
+他先在马上如此开腔：
+
+哦公民们！是何等的狂怒，
+
+何等的暴戾，
+
+催逼你们干出这等凶事？
+
+是何种狂热，何种疯癫，68
+
+教你们如此挥霍热血，
+
+任凭骄横的胜利者夸耀
+
+你们的战利品，
+
+而你们含冤的鬼魂无人昭雪？
+
+凭冒这点血的风险，你们本可
+
+攻下多少城镇和要塞，
+
+如今却要把它白白抛洒
+
+在一场徒劳、无谓的混战里！
+
+难道圣徒们要在圣徒的
+
+内战血泊里打滚，
+
+却任"事业"的田地撂荒？
+
+我们曾为之奋战、
+
+赌咒发誓如此豪壮的"事业"，
+
+如今难道就此撒手？
+
+再者，因为争端向来
+
+都以赌咒发誓开场，
+
+那神圣庄严的《盟约与圣约》
+
+便要显得像一句"天杀的"醉话；
+
+而我们这些立约照办、
+
+当真开打的人，也就同
+
+撒酒疯的醉鬼一般下作。
+
+因为我们既为国王
+
+讨伐国王本人，那么同理，
+
+自会有人一口咬定：我们
+
+也是替上帝、替宗教而战：
+
+===Original===
+
+For if bear-baiting we allow,
+
+What good can Reformation do?
+
+The blood and treasure that’s laid out,
+
+Is thrown away, and goes for nought.
+
+Are these the fruits o’ th’ Protestation,
+
+The Prototype of Reformation,
+
+Which all the Saints, and some, since martyrs,
+
+Wore in their hats like wedding garters,69
+
+When ’twas resolv’d by either House
+
+Six Members quarrel to espouse?70
+
+Did they for this draw down the rabble,
+
+With zeal and noises formidable,
+
+And make all cries about the town
+
+Join throats to cry the bishops down?
+
+Who having round begirt the palace
+
+(As once a month they do the gallows,)
+
+As members gave the sign about,
+
+Set up their throats with hideous shout.
+
+When tinkers bawl’d aloud to settle
+
+Church discipline, for patching kettle:
+
+No sow-gelder did blow his horn
+
+To geld a cat, but cry’d Reform.
+
+The oyster-women lock’d their fish up,
+
+And trudg’d away, to cry, No bishop.
+
+The mouse-trap men laid save-alls by,
+
+And ’gainst ev’l counsellors did cry.
+
+Bothers left old clothes in the lurch,
+
+And fell to turn and patch the Church.
+
+Some cry’d the Covenant instead
+
+Of pudding-pies and ginger-bread;
+
+And some for brooms, old boots and shoes,
+
+Bawl’d out to purge the Commons’ House.
+
+Instead of kitchen-stuff, some cry,
+
+A gospel-preaching ministry;
+
+And some, for old suits, coats, or cloak,
+
+No Surplices nor Service-Book.
+
+A strange harmonious inclination
+
+Of all degrees to Reformation.
+
+And is this all? Is this the end
+
+To which these carr’ings on did tend?
+
+Hath public faith, like a young heir,
+
+For this ta’en up all sorts of ware,
+
+And run int’ every tradesman’s book,
+
+Till both turn’d bankrupts, and are broke?
+
+Did Saints for this bring in their plate,
+
+And crowd as if they came too late?
+
+For when they thought the Cause had need on’t,
+
+Happy was he that could be rid on’t.
+
+Did they coin piss-pots, bowls, and flagons,
+
+Int’ officers of horse and dragoons;
+
+And into pikes and musketeers
+
+Stamp beakers, cups, and porringers?
+
+A thimble, bodkin, and a spoon,
+
+Did start up living men as soon
+
+As in the furnace they were thrown,
+
+Just like the dragon’s teeth b’ing sown.
+
+Then was the Cause of gold and plate,
+
+The brethren’s off’rings, consecrate,
+
+Like th’ Hebrew calf, and down before it
+
+The saints fell prostrate, to adore it
+
+So say the wicked﻿—and will you
+
+Make that sarcasmus scandal true,71
+
+By running after dogs and bears,
+
+===Chinese===
+
+因为倘若纵狗斗熊都算合法，
+
+改革还能有什么好处？
+
+抛洒的血、耗费的财，
+
+便统统打了水漂。
+
+这些便是《誓约》结出的果子吗——
+
+那改革的母本原型，
+
+当年全体圣徒（其中几位
+
+如今已位列殉道者）把它
+
+像婚礼吊袜带一样别在帽上，69
+
+那时两院刚刚议决，
+
+要认领六位议员的争吵？70
+
+难道是为了这个，他们才把
+
+乌合之众鼓动下来，
+
+热忱如火，声势骇人，
+
+教满城的叫卖吆喝
+
+齐齐开嗓，把主教们轰下台？
+
+那伙人把宫殿团团围住
+
+（正如他们每月围绞架那样，）
+
+像议员们传出发难暗号，
+
+扯开嗓子发出可怖的吼叫。
+
+补锅匠大声吆喝着要整饬
+
+教会纪律，只为补一口破锅：
+
+阉猪匠还没吹响号角
+
+去骟一只猫，就先喊起了"改革"。
+
+卖牡蛎的婆娘锁起摊子，
+
+一路小跑，只喊：不要主教。
+
+卖捕鼠夹的撂下省油钱，
+
+改喊：打倒奸邪枢密。
+
+收破烂的扔下旧衣烂衫，
+
+动手翻新缝补起教会来。
+
+有人不叫卖布丁馅饼
+
+和姜饼，改叫卖圣约；
+
+有人本来卖扫帚、旧靴破鞋，
+
+高声叫嚷要荡平民院。
+
+有人撂下收破布的营生，
+
+改喊要传福音的教士；
+
+有人不吆喝旧衣外套斗篷，
+
+改喊：不要法衣，不要《公祷书》。
+
+好一派和谐的怪倾向，
+
+各行各业齐奔"改革"。
+
+难道就这些？这些前赴后继
+
+到头来就图这个？
+
+公信莫非像个阔少爷，
+
+为这个赊遍了各色货，
+
+欠满了每家铺子的账，
+
+直到两下里双双破产？
+
+圣徒们难道为此才献出
+
+金银器皿，唯恐来迟般踊跃？
+
+因为当他们觉得"事业"需要，
+
+能脱手的人就算走运。
+
+难道为此他们把尿壶、碗盏、酒壶
+
+铸成骑兵龙骑兵军官，
+
+又把大杯、小盏、粥碗
+
+冲压成长枪和火枪手？
+
+一枚顶针、一根长针、一把调羹，
+
+只要扔进熔炉，
+
+立刻就蹦出活人来，
+
+恰似龙牙落地生兵。
+
+那时"事业"便由金银器皿——
+
+教友们的奉献——祝圣而成，
+
+像希伯来的金牛犊，圣徒们
+
+匍匐在它跟前顶礼膜拜
+
+恶人们正是这么说——难道你们
+
+偏要追狗撵熊，教那讥诮
+
+坐实成丑闻，71
+
+===Original===
+
+Beasts more unclean than calves or steers?
+
+Have pow’rful preachers ply’d their tongues,
+
+And laid themselves out and their lungs;
+
+Us’d all means, both direct and sinister,
+
+I’ th’ pow’r of gospel-preaching minister?
+
+Have they invented tones to win
+
+The women, and make them draw in
+
+The men, as Indians with a female
+
+Tame elephant inveigle the male?
+
+Have they told Prov’dence what it must do,
+
+Whom to avoid, and whom to trust to?
+
+Discover’d th’ enemy’s design,
+
+And which way best to countermine?
+
+Prescrib’d what ways it hath to work,
+
+Or it will ne’er advance the kirk?
+
+Told it the news o’ th’ last express,
+
+And after good or bad success,
+
+Made prayers, not so like petitions
+
+As overtures and propositions
+
+(Such as the army did present
+
+To their creator, th’ Parliament,)
+
+In which they freely will confess
+
+They will not, cannot, acquiesce,
+
+Unless the work be carry’d on
+
+In the same way they have begun,
+
+By setting church and common-weal
+
+All on a flame, bright as their zeal,
+
+On which the saints were all agog,
+
+And all this for a bear and dog?
+
+The parliament drew up petitions
+
+To ’tself, and sent them, like commissions,
+
+To well-affected persons down,
+
+In ev’ry city and great town,
+
+With pow’r to levy horse and men,
+
+Only to bring them back agen;
+
+For this did many, many a mile,
+
+Ride manfully in rank and file,
+
+With papers in their hats, that show’d
+
+As if they to the pillory rode.
+
+Have all these courses, these efforts,
+
+Been try’d by people of all sorts,
+
+*Velis et remis, omnibus nervis,*
+
+And all t’ advance the Cause’s service?
+
+And shall all now be thrown, away
+
+In petulant intestine fray?
+
+Shall we that in the Cov’nant swore,
+
+Each man of us to run before
+
+Another, still in Reformation,
+
+Give dogs and bears a dispensation?
+
+How will Dissenting Brethren relish it?
+
+What will malignants say? videlicet,
+
+That each man swore to do his best,
+
+To damn and perjure all the rest!
+
+And bid the Devil take the hin’most,
+
+Which at this race is like to win most.
+
+They’ll say our bus’ness, to reform
+
+The church and state, is but a worm;
+
+For to subscribe, unsight, unseen,
+
+To an unknown church-discipline,
+
+What is it else, but before-hand
+
+T’ engage, and after understand?
+
+For when we swore to carry on
+
+The present Reformation,
+
+According to the purest mode
+
+Of Churches best reform’d abroad,
+
+What did we else, but make a vow
+
+To do we know not what, nor how?
+
+===Chinese===
+
+去追这些比牛犊阉牛
+
+更不洁的畜生？
+
+难道权能的布道家们磨破舌头，
+
+搭上了肺腑性命，
+
+用尽一切手段，正的邪的，
+
+凡传福音教士使得出的，都用上了？
+
+难道他们发明出种种腔调
+
+去哄住娘们，再教娘们
+
+把爷们钓上钩，像印度人
+
+用驯母象诱捕公象？
+
+难道他们指点过天意该怎么办，
+
+该躲着谁，该信得过谁？
+
+识破过敌人的图谋，
+
+选定过最妙的反制之策？
+
+规定过天意行事的门道，
+
+不然教会就永无进展？
+
+难道他们向天意呈报过
+
+快马来传的新闻，每逢
+
+胜败之后，做的祷告
+
+与其说是请愿，
+
+不如说是提案和照会
+
+（正如军队呈给
+
+他们的造物主——议会——的那样，）
+
+里面坦白承认
+
+他们不愿、也不能默许，
+
+除非大业照他们
+
+起头的老样子办下去：
+
+让教会和国家一齐烧起
+
+同他们的热忱一样亮的火，
+
+圣徒们一见便抓耳挠腮——
+
+而这一切，就为了一头熊一条狗？
+
+议会自己给自己拟好请愿书，
+
+再像颁敕令一般发下去，
+
+发给各城大镇的
+
+忠顺人士，
+
+授予募兵征马之权，
+
+只为再把请愿书递回来；
+
+为此多少人成列成行，
+
+威风凛凛骑行千里，
+
+帽里插着文书，瞧着
+
+倒像正往枷号台上去。
+
+难道这一切步骤、这一切奔忙，
+
+各色人等都已试遍，
+
+*Velis et remis, omnibus nervis*（帆桨并进，全力以赴），
+
+全为推进"事业"的功课？
+
+难道这一切如今都要白白
+
+扔进一场任性的内讧？
+
+我们既在圣约里赌过咒，
+
+人人争先，在"改革"的
+
+跑道上一路领跑，
+
+难道倒要给狗和熊颁发豁免？
+
+持异见的教友们将作何滋味？
+
+恶人们又会说什么？那就是：
+
+人人起誓要尽力而为，
+
+咒死伪誓害死其余各位！
+
+再叫魔鬼抓走最末一名，
+
+而这一场赛跑魔鬼准赢最多。
+
+他们会说：我们这桩
+
+改革教会国家的营生，原是条蛆虫；
+
+因为连蒙带猜，看不见摸不着，
+
+就签认一份不明底细的教规，
+
+这不就是先画押
+
+后过脑么？
+
+因为当我们立誓要把
+
+当下的改革推行到底，
+
+照着海外那些改得最纯粹的
+
+楷模教会的样子，
+
+我们这不就是赌咒发誓，
+
+去干一件自己也说不清、道不明的事？
+
+===Original===
+
+For no three of us will agree,
+
+Where or what churches these should be;
+
+And is indeed the self-same case
+
+With theirs that swore et ceteras:72
+
+Or the French League, in which men vow’d
+
+To fight to the last drop of blood.73
+
+These slanders will be thrown upon
+
+The cause and work we carry on,
+
+If we permit men to run headlong
+
+T’ exorbitances fit for bedlam
+
+Rather than gospel-walking times,
+
+When slightest sins are greatest crimes.
+
+But we the matter so shall handle,
+
+As to remove that odious scandal,
+
+In name of King and Parliament,
+
+I charge ye all no more foment
+
+This feud, but keep the peace between
+
+Your brethren and your countrymen;
+
+And to those places straight repair
+
+Where your respective dwellings are.
+
+But to that purpose first surrender
+
+The Fiddler, as the prime offender,
+
+Th’ incendiary vile, that is chief
+
+Author and engineer of mischief;
+
+That makes division between friends,
+
+For profane and malignant ends.
+
+He, and that engine of vile noise,
+
+On which illegally he plays,
+
+Shall (*dictum factum*) both be brought
+
+To condign punishment, as they ought.
+
+This must be done; and I would fain see
+
+Mortal so sturdy as to gainsay:
+
+For then I’ll take another course,
+
+And soon reduce you all by force.
+
+This said, he clapp’d his hand on sword,
+
+To shew he meant to keep his word.
+But Talgol, who had long supprest
+
+Inflamed wrath in glowing breast,
+
+Which now began to rage and burn as
+
+Implacably as flame in furnace,
+
+Thus answer’d him:﻿—Thou vermin wretched
+
+As e’er in measled pork was hatched;
+
+Thou tail of worship, that dost grow
+
+On rump of justice as of cow;
+
+How dar’st thou, with that sullen luggage
+
+O’ th’ self, old ir’n, and other baggage,
+
+With which thy steed of bones and leather
+
+Has broke his wind in halting hither;
+
+How durst th’, I say, adventure thus
+
+T’ oppose thy lumber against us?
+
+Could thine impertinence find out
+
+To work t’ employ itself about,
+
+Where thou, secure from wooden blow,
+
+Thy busy vanity might’st show?
+
+Was no dispute a-foot between
+
+The caterwauling brethren?
+
+No subtle question rais’d among
+
+Those out-o’-their wits, and those i’ th’ wrong?
+
+No prize between those combatants
+
+O’ th’ times, the land and water saints;
+
+Where thou might’st strickle without hazard
+
+Of outrage to thy hide and mazzard;
+
+And not for want of bus’ness come
+
+To us to be so troublesome,
+
+To interrupt our better sort
+
+===Chinese===
+
+因为我们中间随便哪三个
+
+都凑不拢，说不出
+
+哪些教会、在哪儿；这其实同
+
+那些赌咒只赌个"等等"的人72
+
+一模一样；或像法兰西同盟，
+
+人人起誓血战到最后一滴。73
+
+这些污名全会扣到
+
+我们正推行的大业头上，
+
+倘若我们放任人们一头
+
+扎进疯人院里才配的荒唐，
+
+而不顾如今是福音当道的年月，
+
+最轻的罪过也是滔天大罪。
+
+但我们自有办法处置，
+
+好除去那可憎的丑闻：
+
+奉国王与议会之名，
+
+我命你们众人，休再
+
+煽这把火，务要保全
+
+教友与同胞之间的和气；
+
+即刻各自回到
+
+你们安身立命的地方去。
+
+但为达此目的，先得交出
+
+那提琴手——首恶元凶，
+
+卑劣的纵火犯，一切祸殃的
+
+总作者兼总工程师；
+
+他在朋友之间挑拨离间，
+
+为的是亵渎神明、心怀不善的勾当。
+
+他本人，连同那架
+
+他非法操演的龌龊噪音机，
+
+都将（*说到做到*）一并
+
+领受应得的严惩。
+
+此事势在必行；我倒要看看
+
+哪个凡人胆敢说个不字：
+
+那样我就另想法子，
+
+顷刻教你们全体就范，凭武力。
+
+说罢，他一手按剑，
+
+表明自己说话算话。
+
+可塔尔戈尔，他胸中那团
+
+久经压制的怒火，
+
+此刻已像炉膛里的烈焰
+
+一般熊熊不可遏止，
+
+如此回敬道：——你这蛆虫，
+
+瘟猪肉里也孵不出更贱的货；
+
+你这根体面的尾巴，长在
+
+正义的屁股上，一如长在牛屁股上；
+
+你拖着那一堆死沉的行李，
+
+那一身老铁和别的破烂，
+
+你那皮包骨头的坐骑
+
+一路瘸拐到此，喘断了气；
+
+我说，你怎敢如此放胆，
+
+拿你这一堆破烂来对抗我们？
+
+难道你这没正形的找不出
+
+一桩正经营生，
+
+好让你那忙乱的虚荣
+
+在木棍够不着的地方施展？
+
+那些叫春的教友之间
+
+难道没有争执可吵？
+
+那些疯了的和那些理亏的
+
+中间，难道没掀什么刁钻的议题？
+
+当今的斗士、旱地圣徒
+
+和水上圣徒之间，
+
+难道没有彩头可争，
+
+好让你安心量裁，不至于
+
+伤了你的皮肉和脑袋；
+
+何苦没营生找营生，
+
+跑到我们这里来搅局，
+
+打搅我们这些上等的
+
+论战家，搅了我们的兴致？
+
+===Original===
+
+Of disputants, and spoil our sport?
+
+Was there no felony, no bawd,
+
+Cut-purse, no burglary abroad;
+
+No stolen pig, nor plunder’d goose,
+
+To tie thee up from breaking loose?
+
+No ale unlicens’d, broken hedge,
+
+For which thou statute might’st alledge,
+
+To keep thee busy from foul evil,
+
+And shame due to thee from the devil?
+
+Did no committee sit, where he
+
+Might cut out journey-work for thee?
+
+And set th’ a task, with subornation,
+
+To stitch up sale and sequestration;
+
+To cheat, with holiness and zeal,
+
+All parties, and the common weal?
+
+Much better had it been for thee,
+
+H’ had kept thee where th’ art us’d to be;
+
+Or sent th’ on bus’ness any whither,
+
+So he had never brought thee hither.
+
+But if th’ hast brain enough in skull
+
+To keep itself in lodging whole,
+
+And not provoke the rage of stones
+
+And cudgels to thy hide and bones
+
+Tremble, and vanish, while thou may’st,
+
+Which I’ll not promise if thou stay’st.
+
+At this the Knight grew high in wroth,
+
+And lifting hands and eyes up both,
+
+Three times he smote on stomach stout,
+
+From whence at length these words broke out:
+Was I for this entitled Sir,
+
+And girt with trusty sword and spur,
+
+For fame and honour to wage battle,
+
+Thus to be brav’d by foe to cattle?
+
+Not all that pride that makes thee swell
+
+As big as thou dost blown-up veal;
+
+Nor all thy tricks and sleights to cheat,
+
+And sell thy carrion for good meat;
+
+Not all thy magic to repair
+
+Decay’d old age in tough lean ware;
+
+Make nat’ral appear thy work,
+
+And stop the gangrene in stale pork;
+
+Not all that force that makes thee proud,
+
+Because by bullock ne’er withstood;
+
+Though arm’d with all thy cleavers, knives,
+
+And axes made to hew down lives,
+
+Shall save or help thee to evade
+
+The hand of Justice, or this blade,
+
+Which I, her sword-bearer, do carry,
+
+For civil deed and military.
+
+Nor shall those words of venom base,
+
+Which thou hast from their native place,
+
+Thy stomach pump’d to fling on me,
+
+Go unreveng’d, though I am free:
+
+Thou down the same throat shalt devour ’em,
+
+Like tainted beef, and pay dear for ’em.
+
+Nor shall it e’er be said, that wight
+
+With gantlet blue, and bases white,
+
+And round blunt truncheon by his side,
+
+So great a man at arms defy’d
+
+With words far bitterer than wormwood,
+
+That would in Job or Grizel stir mood.
+
+Dogs with their tongues their wounds do heal;
+
+===Chinese===
+
+难道外头没有重犯、没有老鸨、
+
+剪绺的扒手、没有夜盗；
+
+没有偷来的猪、遭抢的鹅，
+
+拴住你免得你乱窜？
+
+没有私酿的麦酒、扒塌的树篱，
+
+好让你援引条例问罪，
+
+让你忙个不停，免沾污秽，
+
+免领魔鬼该赏你的羞耻？
+
+难道没有哪个委员会开张，
+
+能替你裁些零活来干？
+
+派你个差事，教你收买串供，
+
+把变卖和充公缝补停当；
+
+教你打着圣洁和热忱的旗号，
+
+把各党各派连同共和国一齐坑骗？
+
+你要是待在老窝里，
+
+对你可就好多了；
+
+哪怕随便打发你出门办差，
+
+也强似把你带到这地方来。
+
+可你脑壳里若还剩点脑浆，
+
+够它自己守好那间客房，
+
+不去招惹石块和木棒
+
+冲你皮肉骨头发火——
+
+那就趁早发抖滚蛋；
+
+赖着不走，我可不敢担保。
+
+闻听此言，骑士怒冲牛斗，
+
+双手双眼一齐高举，
+
+在那壮实的胸口捶了三下，
+
+从那里终于迸出这样的话：
+
+难道我受封"爵士"头衔，
+
+佩上可靠的剑和马刺，
+
+为名利和荣誉上阵厮杀，
+
+就为了这般受牛群的仇家作践？
+
+任凭你那股胀肚的傲气，
+
+把你吹得像打气的牛犊；
+
+任凭你坑蒙拐骗的把戏，
+
+把臭肉当好肉出售；
+
+任凭你的法术替
+
+老朽的陈货返老还童，
+
+叫人工冒充天然，
+
+止住隔年猪肉的坏疽；
+
+任凭你仗着蛮力自大，
+
+说什么公牛从未顶得过你；
+
+任凭你抄起剁肉刀、剔骨刀，
+
+连同那些砍翻人命的板斧；
+
+你也休想逃脱、休想躲过
+
+正义之手，或我这一口剑，
+
+我是正义的掌剑官，
+
+文武两途都替她执法。
+
+至于那些下贱的毒话，
+
+你是从它们的老家——
+
+你那肚肠里抽出来泼我的，
+
+也休想不遭报应，尽管我清白无瑕：
+
+你要顺着原喉管把它们咽回去，
+
+像咽变质的牛肉，还得加倍偿还。
+
+更不许人说，竟有这号人物——
+
+戴蓝铁手套，穿白衬裙，
+
+腰里别根圆头钝棒——
+
+敢这般作弄一位堂堂武人，
+
+用比苦艾还毒三分的言语，
+
+那话连约伯和格丽泽都能点着火。
+
+狗用舌头舔好伤口；
+
+男人用拳头，你马上领教。
+
+===Original===
+
+But men with hands, as thou shalt feel.
+This said, with hasty rage he snatch’d
+
+His gun-shot, that in holsters watch’d;
+
+And bending cock, he levell’d full
+
+Against th’ outside of Talgol’s skull;
+
+Vowing that he should ne’er stir further,
+
+Nor henceforth cow nor bullock murther.
+
+But Pallas came in shape of rust,
+
+And ’twixt the spring and hammer thrust
+
+Her Gorgon shield, which made the cock
+
+Stand stiff, as ’twere transform’d to stock.
+
+Meanwhile fierce Talgol, gath’ring might,
+
+With rugged truncheon charg’d the Knight;
+
+But he with petronel upheav’d,
+
+Instead of shield, the blow receiv’d.
+
+The gun recoil’d, as well it might,
+
+Not us’d to such a kind of fight,
+
+And shrunk from its great master’s gripe,
+
+Knock’d down and stunn’d by mortal stripe.
+
+Then Hudibras, with furious haste,
+
+Drew out his sword; yet not so fast,
+
+But Talgol first, with hardy thwack,
+
+Twice bruis’d his head, and twice his back.
+
+But when his nut-brown sword was out,
+
+With stomach huge he laid about,
+
+Imprinting many a wound upon
+
+His mortal foe, the truncheon.
+
+The trusty cudgel did oppose
+
+Itself against dead-doing blows,
+
+To guard its leader from fell bane,
+
+And then reveng’d itself again.
+
+And though the sword (some understood)
+
+In force had much the odds of wood,
+
+’Twas nothing so; both sides were balanc’d
+
+So equal, none knew which was valiant’st:
+
+For wood with Honour b’ing engag’d,
+
+Is so implacably enrag’d,
+
+Though iron hew and mangle sore,
+
+Wood wounds and bruises honour more.
+
+And now both knights were out of breath,
+
+Tir’d in the hot pursuit of death;
+
+While all the rest amaz’d stood still,
+
+Expecting which should take or kill.
+
+This Hudibras observ’d; and fretting
+
+Conquest should be so long a getting,
+
+He drew up all his force into
+
+One body, and that into one blow.
+
+But Talgol wisely avoided it
+
+By cunning sleight; for had it hit,
+
+The upper part of him the blow
+
+Had slit as sure as that below.
+Meanwhile th’ incomparable Colon,
+
+To aid his friend, began to fall on.
+
+Him Ralph encounter’d, and straight grew
+
+A dismal combat ’twixt them two:
+
+Th’ one arm’d with metal, th’ other with wood;
+
+This fit for bruise, and that for blood.
+
+With many a stiff thwack, many a bang,
+
+Hard crab-tree and old iron rang;
+
+While none that saw them could divine
+
+To which side conquest would incline,
+
+Until Magnano, who did envy
+
+That two should with so many men vie,
+
+===Chinese===
+
+说罢，他怒气冲冲一把
+
+抽出枪套里守夜的短枪；
+
+扳起枪机，稳稳瞄准
+
+塔尔戈尔脑壳的外侧；
+
+发誓说他再也休想挪动半步，
+
+从此再杀不了牛。
+
+可帕拉斯化作铁锈降临，
+
+在弹簧和击锤之间
+
+塞进她的戈耳工盾牌，
+
+那枪机顿时僵住，
+
+仿佛点化成了一截木桩。
+
+与此同时，凶悍的塔尔戈尔
+
+攒足力气，抡起粗棍扑向骑士；
+
+骑士却举起短铳架隔，
+
+权当盾牌受了这一击。
+
+那枪应声弹开，也是难怪，
+
+它不惯这等打法，
+
+从主人大手里缩了下去，
+
+被这致命一棒打翻在地，晕了过去。
+
+于是休迪布拉斯火速
+
+拔剑出鞘；可还不够快，
+
+塔尔戈尔抢先一步，抡圆了
+
+在他头上砸了两记，背上捶了两记。
+
+可他那栗色的剑一到手，
+
+他便意气大盛，挥砍四方，
+
+在他那死敌——木棍——的身上
+
+印下了一处处创伤。
+
+那根忠心的大棒也奋勇
+
+迎住致命的劈砍，
+
+护住自家主帅免遭毒手，
+
+随后又自行报仇雪恨。
+
+虽说照某些人的算法，
+
+剑在劲道上远胜木器，
+
+其实不然：双方杀得
+
+旗鼓相当，谁勇谁怯难辨：
+
+因为木头一旦同"荣誉"交上了手，
+
+那是不共戴天的死仇，
+
+铁器虽然砍剁得狠，
+
+木头伤起"荣誉"来才更痛。
+
+此时两位骑士都喘作一团，
+
+在追逐死亡的热追里力竭；
+
+其余众人惊呆了，木立不动，
+
+单等着看谁生擒、谁结果谁。
+
+休迪布拉斯看在眼里；
+
+眼见胜利迟迟不到，
+
+心里焦躁，便把浑身气力
+
+收拢为一，再凝作一击。
+
+可塔尔戈尔乖觉，使个巧招
+
+躲了过去；因为那一击若是着身，
+
+他上半截准得被剖开，
+
+同下半截一样稳稳当当。
+
+与此同时，那盖世的科隆
+
+为助朋友一臂之力，杀奔前来。
+
+拉尔福迎住他，两人之间
+
+顿时展开一场恶斗：
+
+一个使铁，一个抡木；
+
+这个管见血，那个管淤青。
+
+一记记闷响，一记记重击，
+
+硬山楂木和老铁铿锵互撞；
+
+旁观者无人能掐算
+
+胜利的天平倒向哪边，
+
+直到马尼亚诺，他看不得
+
+两个人抢这么多人的风头，
+
+===Original===
+
+By subtle stratagem of brain,
+
+Perform’d what force could ne’er attain;
+
+For he, by foul hap, having found
+
+Where thistles grew on barren ground,
+
+In haste he drew his weapon out,
+
+And having cropp’d them from the root,
+
+He clapp’d them underneath the tail
+
+Of steed, with pricks as sharp as nail.
+
+The angry beast did straight resent
+
+The wrong done to his fundament;
+
+Began to kick, and fling, and wince,
+
+As if h’ had been beside his sense,
+
+Striving to disengage from thistle,
+
+That gall’d him sorely under his tail:
+
+Instead of which, he threw the pack
+
+Of Squire and baggage from his back;
+
+And blund’ring still with smarting rump,
+
+He gave the Knight’s steed such a thump
+
+As made him reel. The Knight did stoop,
+
+And sat on further side aslope.
+
+This Talgol viewing, who had now
+
+By sleight escap’d the fatal blow,
+
+He rally’d, and again fell to’t;
+
+For catching foe by nearer foot,
+
+He lifted with such might and strength,
+
+As would have hurl’d him thrice his length,
+
+And dash’d his brains (if any) out:
+
+But Mars, that still protects the stout,
+
+In pudding-time came to his aid,
+
+And under him the bear convey’d;
+
+The bear, upon whose soft fur-gown
+
+The Knight with all his weight fell down.
+
+The friendly rug preserv’d the ground,
+
+And headlong Knight, from bruise or wound:
+
+Like feather-bed betwixt a wall
+
+And heavy brunt of cannon-ball.
+
+As Sancho on a blanket fell,
+
+And had no hurt, ours far’d as well
+
+In body; though his mighty spirit,
+
+B’ing heavy, did not so well bear it.
+
+The bear was in a greater fright,
+
+Beat down and worsted by the Knight.
+
+He roar’d, and rag’d, and flung about,
+
+To shake off bondage from his snout.
+
+His wrath inflam’d, boil’d o’er, and from
+
+His jaws of death he threw the foam:
+
+Fury in stranger postures threw him,
+
+And more than herald ever drew him.
+
+He tore the earth which he had sav’d
+
+From squelch of Knight, and storm’d and rav’d,
+
+And vext the more because the harms
+
+He felt were ’gainst the law of arms:
+
+For men he always took to be
+
+His friends, and dogs the enemy;
+
+Who never so much hurt had done him,
+
+As his own side did falling on him.
+
+It griev’d him to the guts that they
+
+For whom h’ had fought so many a fray,
+
+And serv’d with loss of blood so long,
+
+Shou’d offer such inhuman wrong;
+
+Wrong of unsoldier-like condition:
+
+For which he flung down his commission;
+
+And laid about him, till his nose
+
+===Chinese===
+
+便凭脑瓜里一条妙计，
+
+办成了蛮力永远办不成的事；
+
+原来他时运不济，撞见
+
+一片薄地里长着蓟草，
+
+便急忙拔出兵器，
+
+齐根薅下一把，
+
+塞到一匹马的尾下，
+
+那刺尖利得赛过铁钉。
+
+那马儿顿时愤然发作，
+
+恨这奇耻大辱落在尊臀上；
+
+又是尥蹶子，又是狂跳，又是抽搐，
+
+仿佛魂儿都出了窍，
+
+拼命要摆脱那束蓟草——
+
+它把尾下扎得生疼：
+
+摆脱不成，倒把背上的
+
+侍从和行囊一股脑甩了下来；
+
+屁股还火辣辣地乱蹦乱撞，
+
+一头撞上骑士的坐骑，
+
+撞得那马直打趔趄。骑士身子一歪，
+
+斜坐到了鞍子另一头。
+
+塔尔戈尔看得分明——
+
+他方才侥幸躲过那致命一击，
+
+便重整旗鼓，再战一场；
+
+他瞅准敌人近处那只脚，一把抄住，
+
+奋力掀起，那力道
+
+足能把人掀出三倍远，
+
+把脑浆（如果有的话）摔出来：
+
+可战神马尔斯素来护佑勇士，
+
+正当节骨眼上赶来搭救，
+
+把那头熊送到骑士身下；
+
+骑士带着全身的重量，
+
+正正跌在熊那柔软的毛皮大氅上。
+
+那床友好的毛毯保全了地面，
+
+也保全了栽倒的骑士，免他伤筋动骨：
+
+好比一床羽褥垫在墙壁
+
+和炮弹的重击之间。
+
+桑丘当年跌在毯子上，
+
+毫发无伤，我们的骑士
+
+身子骨也同样安好；
+
+只是他那伟岸的精神
+
+分量太沉，扛得没这么轻松。
+
+那熊受的惊吓更甚，
+
+被骑士打翻制服在地。
+
+它咆哮、发狂、四处乱撞，
+
+要把口鼻上的枷锁甩脱。
+
+怒火中烧，沸腾四溢，从那
+
+死亡之颚里喷出白沫：
+
+狂怒把它扭成种种怪姿势，
+
+纹章官笔下也画不出那般狰狞。
+
+它抓挠着那片刚从
+
+骑士重压下救出的土地，暴跳如雷，
+
+愈发愤懑，因为它受的
+
+这些伤害全违了交战法：
+
+要知道它一向把人类
+
+当朋友，把狗当仇敌；
+
+可仇敌从不曾这样伤过它，
+
+倒是自己人一屁股坐了它。
+
+真真痛彻了肠胃：它为之
+
+血战经年、效力流血的
+
+这帮人，竟对它下此毒手；
+
+这等伤害全无军人的操行：
+
+一怒之下它摔了委任状；
+
+横冲直撞，左扑右击，直到鼻子
+
+===Original===
+
+From thrall of ring and cord broke loose.
+
+Soon as he felt himself enlarg’d,
+
+Through thickest of his foes he charg’d,
+
+And made way through th’ amazed crew;
+
+Some he o’erran, and some o’erthrew,
+
+But took none; for by hasty flight
+
+He strove t’ escape pursuit of Knight;
+
+From whom he fled with as much haste
+
+And dread as he the rabble chas’d.
+
+In haste he fled, and so did they;
+
+Each and his fear a several way.
+Crowdero only kept the field;
+
+Not stirring from the place he held,
+
+Though beaten down and wounded sore,
+
+I’ th’ fiddle, and a leg that bore
+
+One side of him; not that of bone,
+
+But much its better, th’ wooden one.
+
+He spying Hudibras lie strow’d
+
+Upon the ground, like log of wood,
+
+With fright of fall, supposed wound,
+
+And loss of urine, in a swound,
+
+In haste he snatch’d the wooden limb,
+
+That hurt i’ th’ ankle lay by him,
+
+And fitting it for sudden fight,
+
+Straight drew it up t’ attack the Knight;
+
+For getting up on stump and huckle,
+
+He with the foe began to buckle;
+
+Vowing to be reveng’d for breach
+
+Of crowd and skin upon the wretch,
+
+Sole author of all detriment
+
+He and his fiddle underwent.
+But Ralpho (who had now begun
+
+T’ adventure resurrection
+
+From heavy squelch, and had got up
+
+Upon his legs, with sprained crup)
+
+Looking about, beheld pernicion
+
+Approaching Knight from fell musician.
+
+He snatch’d his whinyard up, that fled
+
+When he was falling off his steed,
+
+(As rats do from a falling house,)
+
+To hide itself from rage of blows;
+
+And, wing’d with speed and fury, flew
+
+To rescue Knight from black and blue;
+
+Which, e’er he could achieve, his sconce
+
+The leg encounter’d twice and once;
+
+And now ’twas rais’d to smite agen,
+
+When Ralpho thrust himself between.
+
+He took the blow upon his arm,
+
+To shield the Knight from further harm;
+
+And, joining wrath with force, bestow’d
+
+On th’ wooden member such a load,
+
+That down it fell, and with it bore
+
+Crowdero, whom it propp’d before.
+
+To him the Squire right nimbly run,
+
+And setting conquering foot upon
+
+His trunk, thus spoke: What desp’rate frenzy
+
+Made thee (thou whelp of sin!) to fancy
+
+Thyself, and all that coward rabble,
+
+T’ encounter us in battle able?
+
+How durst th’, I say, oppose thy curship
+
+’Gainst arms, authority, and worship?
+
+And Hudibras or me provoke,
+
+Though all thy limbs, were heart of oak,
+
+And th’ other half of thee as good
+
+To bear out blows, as that of wood?
+
+===Chinese===
+
+挣脱了环圈和绳索的奴役。
+
+一觉身上松了绑，
+
+它便朝敌群最稠处猛冲，
+
+在呆若木鸡的众人里杀出血路；
+
+撞翻一些，压倒一些，
+
+却一个不拿；只顾亡命飞奔，
+
+好甩开骑士的追赶；
+
+它逃得有多急、多怕，
+
+先前追那群乌合之众时就有多急、多怕。
+
+它急急逃窜，众人也一样；
+
+各人跟着各人的恐惧，各奔一方。
+
+只有克劳德罗留在原地；
+
+寸步不离他坚守的阵位，
+
+虽已被打翻在地，伤得不轻：
+
+伤在提琴上，还伤在支撑他
+
+半边身子的一条腿上；不是那条
+
+骨头的，而是好得多的那条——木头的。
+
+他瞥见休迪布拉斯摊在
+
+地上，像截木头，
+
+摔得魂飞魄散，想必带了伤，
+
+惊尿了，昏死过去，
+
+便急忙抄起那条木腿——
+
+它伤了脚踝，正躺在一旁——
+
+把它收拾停当，以备急战，
+
+随即拖着它直取骑士；
+
+他单靠残桩和胯腿撑起身子，
+
+便同敌人短兵相接；
+
+发誓要向那恶棍讨还
+
+提琴和皮肉的血债，
+
+那恶棍是他和他的提琴
+
+所受一切损害的独一祸根。
+
+可拉尔福（他这时已开始
+
+从沉重的一压之下
+
+尝试复活，拖着扭伤的屁股
+
+重新站起了身）
+
+四下一望，只见毁灭
+
+正从那凶恶的乐师手里向骑士逼近。
+
+他一把抄起自己的短剑——那剑
+
+在他落马的当口早已
+
+（像耗子逃离塌房一般）
+
+躲开棍棒的怒火逃了；
+
+他脚底生风，挟着一腔怒气，
+
+飞身去救骑士免遭皮开肉绽；
+
+不等他赶到，骑士的脑壳
+
+已被那条腿招呼了一回又一回；
+
+那腿正抡圆了要再敲一下，
+
+拉尔福一跃挡在了中间。
+
+他挥臂硬接了这一击，
+
+护住骑士免再遭殃；
+
+随即怒气并入力气，赏给
+
+那条木腿好大一记，
+
+那腿应声倒下，连带压倒了
+
+它先前撑着的克劳德罗。
+
+侍从麻利地抢到他跟前，
+
+一只得胜的脚踩上
+
+他的躯干，开口喝道：
+
+是哪路疯魔作祟，竟教
+
+你这罪孽的崽子！自以为
+
+凭你和你那窝囊的乌合之众，
+
+就够同我们阵前见仗？
+
+我说，你这狗才怎敢
+
+对抗兵威、官威和贵人？
+
+怎敢招惹休迪布拉斯或是我？
+
+哪怕你四肢条条是橡木心，
+
+你那另一半身子也和
+
+木头这半一样经打，还能怎样？
+
+===Original===
+
+Could not the whipping-post prevail,
+
+With all its rhet’ric, nor the jail,
+
+To keep from flaying scourge thy skin,
+
+And ankle free from iron gin?
+
+Which now thou shalt﻿—But first our care
+
+Must see how Hudibras doth fare.
+
+This said, he gently rais’d the Knight,
+
+And set him on his bum upright.
+
+To rouse him from lethargic dump,
+
+He tweak’d his nose; with gentle thump
+
+Knock’d on his breast, as if ’t had been
+
+To raise the spirits lodg’d within.
+
+They, waken’d with the noise, did fly
+
+From inward room to window eye;
+
+And gently op’ning lid, the casement,
+
+Look’d out, but yet with some amazement.
+
+This gladded Ralpho much to see,
+
+Who thus bespoke the Knight: quoth he,
+
+Tweaking his nose, You are, great Sir,
+
+A self-denying conqueror;
+
+As high, victorious, and great,
+
+As e’er fought for the churches yet,
+
+If you will give yourself but leave
+
+To make out what y’ already have;
+
+That’s victory. The foe, for dread
+
+Of your nine-worthiness, is fled;
+
+All, save Crowdero, for whose sake
+
+You did th’ espous’d cause undertake;
+
+And he lies pris’ner at your feet,
+
+To be dispos’d as you think meet;
+
+Either for life, or death, or sale,
+
+The gallows, or perpetual jail;
+
+For one wink of your powerful eye
+
+Must sentence him to live or die.
+
+His fiddle is your proper purchase,
+
+Won in the service of the churches;
+
+And by your doom must be allow’d
+
+To be, or be no more, a crowd.
+
+For though success did not confer
+
+Just title on the conqueror;
+
+Though dispensations were not strong
+
+Conclusions, whether right or wrong;
+
+Although out-goings did confirm,
+
+And owning were but a mere term;
+
+Yet as the wicked have no right
+
+To th’ creature, though usurp’d by might,
+
+The property is in the saint,
+
+From whom th’ injuriously detain ’t;
+
+Of him they hold their luxuries,
+
+Their dogs, their horses, whores, and dice,
+
+Their riots, revels, masks, delights,
+
+Pimps, buffoons, fiddlers, parasites;
+
+All which the saints have title to,
+
+And ought t’ enjoy, if th’ had their due.
+
+What we take from them is no more
+
+Than what was our’s by right before;
+
+For we are their true landlords still,
+
+And they our tenants but at will.
+
+At this the Knight began to rouse,
+
+And by degrees grow valorous,
+
+He star’d about, and seeing none
+
+Of all his foes remain but one,
+
+He snatch’d his weapon, that lay near him,
+
+And from the ground began to rear him;
+
+Vowing to make Crowdero pay
+
+===Chinese===
+
+难道鞭笞柱连同它的
+
+全部雄辩，还有班房，
+
+都没能保住你的皮肉
+
+不挨剥皮的鞭子，脚脖子
+
+不进铁夹？这回你可要——
+
+不过先得看看
+
+休迪布拉斯老爷怎么样了。
+
+说罢，他轻轻扶起骑士，
+
+让他屁股着地坐直。
+
+为把他从昏沉的迷梦里唤醒，
+
+他拧了拧他的鼻子；又轻轻
+
+在胸口捶了两下，仿佛
+
+要叫醒住在里面的魂灵。
+
+魂灵们被吵醒，急忙
+
+从里屋飞奔到窗眼；
+
+轻轻推开窗扉，
+
+向外张望，却还带着几分惊惶。
+
+拉尔福见了大喜，
+
+便对骑士这般说道：他说，
+
+一面又拧了拧他的鼻子：
+
+伟大的爵士，您是
+
+一位克己的征服者；
+
+同历来为教会而战的人
+
+一样崇高、凯旋、伟大，
+
+只要您肯放任自己
+
+把既有的战果做足；
+
+那便是胜利。敌人慑于
+
+您九重的威仪，早已逃散；
+
+只有克劳德罗除外——正是为他，
+
+您才担起了认领的大业；
+
+如今他沦为阶下囚，躺在您脚边，
+
+任凭您发落：
+
+或生或死，或发卖，
+
+上绞架，或终身蹲监；
+
+您那只威力无边的眼睛
+
+眨上一眨，就得判他生死。
+
+他的提琴是您的合法战利品，
+
+是在教会的事功里赢来的；
+
+凭您的裁夺，得判定它
+
+还成不成其为一把古提琴。
+
+因为虽然胜利并不能
+
+给征服者加冕正当的名分；
+
+虽然特许豁免算不得
+
+强有力的定论，管它对错；
+
+虽然外出转移作不得数，
+
+"占有"不过是个空名词；
+
+可恶人对于受造之物
+
+本无权利，纵凭强力篡夺；
+
+产业权自归圣徒所有，
+
+恶人不过强占不还；
+
+他们的骄奢全是从他手里租的：
+
+他们的狗、马、娼妓和骰子，
+
+他们的纵酒、狂欢、假面、逸乐，
+
+拉皮条的、小丑、琴师、寄生虫；
+
+这一切圣徒都有权分得，
+
+若按应得，理当归圣徒享用。
+
+我们从他们手里拿来的，
+
+不过是原本就归我们的东西；
+
+因为我们始终是正牌地主，
+
+他们不过是租客，随时可撵。
+
+听了这话，骑士来了精神，
+
+一点一点豪勇起来，
+
+他环顾四周，眼见仇敌
+
+只剩一个还没跑，
+
+便抄起手边的兵器，
+
+从地上挣扎起身；
+
+发誓要让克劳德罗一并
+
+===Original===
+
+For all the rest that ran away.
+
+But Ralpho now, in colder blood,
+
+His fury mildly thus withstood:
+
+Great Sir, quoth he, your mighty spirit
+
+Is rais’d too high: this slave does merit
+
+To be the hangman’s business, sooner
+
+Than from your hand to have the honour
+
+Of his destruction. I, that am
+
+A nothingness in deed and name
+
+Did scorn to hurt his forfeit carcass,
+
+Or ill intreat his fiddle or case:
+
+Will you, great Sir, that glory blot
+
+In cold blood which you gain’d in hot?
+
+Will you employ your conqu’ring sword
+
+To break a fiddle and your word?
+
+For though I fought, and overcame,
+
+And quarter gave, ’twas in your name,
+
+For great commanders only own
+
+What’s prosperous by the soldier done.
+
+To save, where you have pow’r to kill,
+
+Argues your pow’r above your will;
+
+And that your will and pow’r have less
+
+Than both might have of selfishness.
+
+This pow’r which, now alive, with dread
+
+He trembles at, if he were dead,
+
+Would no more keep the slave in awe,
+
+Than if you were a knight of straw:
+
+For death would then be his conqueror;
+
+Not you, and free him from that terror.
+
+If danger from his life accrue,
+
+Or honour from his death, to you,
+
+’Twere policy, and honour too,
+
+To do as you resolv’d to do;
+
+But, Sir, ’twould wrong your valour much,
+
+To say it needs or fears a crutch.
+
+Great conquerors greater glory gain
+
+By foes in triumph led, than slain:
+
+The laurels that adorn their brows
+
+Are pull’d from living not dead boughs,
+
+And living foes: the greatest fame
+
+Of cripple slain can be but lame.
+
+One half of him’s already slain,
+
+The other is not worth your pain;
+
+Th’ honour can but on one side light,
+
+As worship did, when y’ were dubb’d knight.
+
+Wherefore I think it better far
+
+To keep him prisoner of war,
+
+And let him fast in bonds abide,
+
+At court of justice to be try’d;
+
+Where, if he appear so bold and crafty,
+
+There may be danger in his safety.
+
+If any member there dislike
+
+His face, or to his beard have pique;
+
+Or if his death will save or yield
+
+Revenge or fright, it is reveal’d,
+
+Though he has quarter, ne’er the less
+
+Y’ have power to hang him when you please.
+
+This has been often done by some
+
+Of our great conqu’rors, you know whom;
+
+And has by most of us been held
+
+Wise Justice, and to some reveal’d:
+
+For words and promises, that yoke
+
+The conqueror, are quickly broke;
+
+Like Samson’s cuffs, though by his own
+
+Direction and advice put on.
+
+===Chinese===
+
+偿还那帮逃兵的账。
+
+可拉尔福此刻血已冷却，
+
+温和地拦住了他的怒火：
+
+伟大的爵士，他说，您那
+
+盖世的豪气使得过了头：这奴才
+
+合该交由刽子手料理，犯不着
+
+从您手里领受
+
+被诛灭的体面。连我——
+
+论行事论名分都是个零——
+
+都不屑碰他这具死定的躯壳，
+
+也不肯糟践他的琴匣琴套：
+
+难道伟大的爵士，您倒要
+
+把热头上的荣光，冷下血来抹黑？
+
+难道您要用得胜的剑
+
+去劈一把提琴、毁一句诺言？
+
+虽然厮杀获胜、
+
+许下招降的是我，那可是奉您之名；
+
+因为士兵办得顺遂的功劳，
+
+只有大帅才好认领。
+
+手握生杀之权而肯饶人，
+
+足见权在欲上；
+
+也足见您的意志和权力
+
+都少了几分本可有的私心。
+
+这权势，如今他活着
+
+还吓得发抖；他若死了，
+
+便再也镇不住这奴才，
+
+同您是尊稻草骑士没有两样：
+
+因为那时死才是他的征服者；
+
+不是您，反倒把他从恐惧里解放。
+
+倘若他活着于您有险，
+
+他一死于您有荣，
+
+那么照您方才的心意办，
+
+既是权谋，也是光荣；
+
+可是爵士，说您的勇武
+
+还需要、还忌惮一根拐杖，
+
+那可是大大冤枉了它。
+
+伟大的征服者，押着敌人
+
+凯旋游街，比格杀更添荣光：
+
+装点他们额头的桂冠，
+
+采自活的而非枯死的枝头，
+
+采自活着的敌人：杀个瘸子
+
+赢得的至高名声，也终究跛脚。
+
+他已经死了一半，
+
+另一半不值您劳神；
+
+荣光只能落在单边，
+
+正如您受封那天，爵礼只碰了一边。
+
+因此我认为，远为上策是
+
+留他做个战俘，
+
+教他戴着镣铐蹲着，
+
+押到正义的法庭受审；
+
+在那里，他若显得
+
+这般大胆奸滑，安全里也藏着凶险。
+
+倘若哪位议员看不上
+
+他的长相，或对他的胡须有成见；
+
+或者他的死能换来
+
+报仇或震慑之效，自有昭示：
+
+纵然他已受降得保性命，
+
+您仍有权随时吊死他。
+
+这类事我们某些伟大的
+
+征服者干过不止一遭，您知道是谁；
+
+我们中间大多数人也一向
+
+视之为明智的正义，有人还参透了门道：
+
+因为捆缚征服者的
+
+言辞和诺言，转眼就能挣断；
+
+好比参孙的镣铐，虽是
+
+他亲自指点、亲自戴上。
+
+因为倘若我们为"事业"作战
+
+还要恪守军事法条，
+
+只做世人所谓的正当事，
+
+"事业"顷刻就得化为尘土。
+
+这话我们自己人关起门来讲；
+
+对外人，对恶人和弱者，
+
+我们须得谨慎，
+
+休要泄露这般圆满的真理。
+
+===Original===
+
+For if we should fight for the Cause
+
+By rules of military laws,
+
+And only do what they call just,
+
+The Cause would quickly fall to dust.
+
+This we among ourselves may speak;
+
+But to the wicked, or the weak,
+
+We must be cautious to declare
+
+Perfection-truths, such as these are.
+This said, the high outrageous mettle
+
+Of Knight began to cool and settle.
+
+He lik’d the Squire’s advice, and soon
+
+Resolv’d to see the business done;
+
+And therefore charg’d him first to bind
+
+Crowdero’s hands on rump behind,
+
+And to its former place and use
+
+The wooden member to reduce;
+
+But force it take an oath before,
+
+Ne’er to bear arms against him more.
+Ralpho dispatched with speedy haste,
+
+And having ty’d Crowdero fast,
+
+He gave Sir Knight the end of cord,
+
+To lead the captive of his sword
+
+In triumph, whilst the steeds he caught,
+
+And them to further service brought.
+
+The Squire in state rode on before,
+
+And on his nut-brown whinyard bore
+
+The trophy-fiddle and the case,
+
+Leaning on shoulder like a mace.
+
+The Knight himself did after ride,
+
+Leading Crowdero by his side;
+
+And tow’d him, if he lagg’d behind,
+
+Like boat against the tide and wind.
+
+Thus grave and solemn they march’d on
+
+Until quite thro’ the town th’ had gone;
+
+At further end of which there stands
+
+An ancient castle, that commands
+
+Th’ adjacent parts: in all the fabric
+
+You shall not see one stone nor a brick:
+
+But all of wood; by pow’rful spell
+
+Of magic made impregnable.
+
+There’s neither iron-bar nor gate,
+
+Portcullis, chain, nor bolt, nor grate,
+
+And yet men durance there abide,
+
+In dungeon scarce three inches wide;
+
+With roof so low, that under it
+
+They never stand, but lie or sit;
+
+And yet so foul, that whoso ’s in,
+
+Is to the middle-leg in prison;
+
+In circle magical confin’d,
+
+With walls of subtle air and wind,
+
+Which none are able to break thorough,
+
+Until they’re freed by head of borough.
+
+Thither arriv’d, th’ advent’rous Knight
+
+And bold Squire from their steeds alight
+
+At th’ outward wall, near which there stands
+
+A bastile, built to imprison hands;
+
+By strange enchantment made to fetter
+
+The lesser parts and free the greater;
+
+For though the body may creep through,
+
+The hands in grate are fast enough:
+
+And when a circle ’bout the wrist
+
+Is made by beadle exorcist,
+
+The body feels the spur and switch,
+
+As if ’twere ridden post by witch
+
+At twenty miles an hour pace,
+
+===Chinese===
+
+此话一出，骑士那股
+
+高昂的烈性凉了下来。
+
+他称许侍从的建言，当即
+
+打定主意办成这事；
+
+于是先吩咐他把
+
+克劳德罗双手反绑在身后，
+
+再把那条木腿
+
+复归原位、照旧使用；
+
+不过得先逼它起个誓，
+
+从此永不持械与骑士为敌。
+
+拉尔福手脚麻利地办完，
+
+把克劳德罗捆了个结实，
+
+把绳头递到爵士老爷手里，
+
+让这位剑下的俘虏
+
+随他凯旋；自己则去截住
+
+两匹马，牵来听候后续差遣。
+
+侍从摆足仪仗在前头开路，
+
+那把栗色的短剑上挑着
+
+战利品提琴和琴匣，
+
+斜倚肩头，好一柄权杖。
+
+骑士本人骑马殿后，
+
+克劳德罗牵在身侧；
+
+那厮一磨蹭，便被拖拽着走，
+
+像逆风逆水的一条船。
+
+他们就这样庄严郑重
+
+一路行军，直到穿城而过；
+
+城的那一头矗立着
+
+一座古堡，俯瞰着
+
+四郊八邻：整座建筑里
+
+你找不到一块石头一块砖：
+
+通体是木头；靠魔法
+
+的强大咒语炼成金刚不坏。
+
+那里没有铁栅也没有大门，
+
+没有吊闸、锁链、门闩、铁窗，
+
+可偏偏有人在那儿坐牢，
+
+牢房宽不过三英寸；
+
+房顶低得人待在里头
+
+休想站直，只能躺或坐；
+
+又脏得邪乎，谁要进去，
+
+半个身子就陷进了牢里；
+
+被一圈魔法禁制圈住，
+
+四壁皆是玄妙的气和风，
+
+任谁也休想破壁而出，
+
+除非镇长亲临开释。
+
+一行人到了那里，冒险的骑士
+
+和豪勇的侍从翻身下马，
+
+在外墙跟前，那里立着
+
+一座巴士底，专为囚禁双手而建；
+
+凭古怪的妖法缚住
+
+细小的部件，放行粗大的；
+
+因为身子虽可从容爬过，
+
+两手卡在栅栏里却动弹不得：
+
+待到教区差役画符作法，
+
+绕着手腕画上一圈，
+
+那身子便觉得挨了马刺和鞭子，
+
+仿佛叫巫婆骑着赶驿，
+
+一时速二十英里，
+
+===Original===
+
+And yet ne’er stirs out of the place.
+
+On top of this there is a spire,
+
+On which Sir Knight first bids the Squire
+
+The fiddle and its spoils, the case,
+
+In manner of a trophy place.
+
+That done, they ope the trap-door gate,
+
+And let Crowdero down thereat;
+
+Crowdero making doleful face,
+
+Like hermit poor in pensive place.
+
+To dungeon they the wretch commit,
+
+And the survivor of his feet:
+
+But th’ other, that had broke the peace
+
+And head of knighthood, they release;
+
+Though a delinquent false and forged,
+
+Yet, being a stranger he’s enlarged,
+
+While his comrade, that did no hurt,
+
+Is clapp’d up fast in prison for’t.
+
+So Justice, while she winks at crimes,
+
+Stumbles on innocence sometimes.
+
+===Chinese===
+
+却半步也没挪出原地。
+
+那顶上立着一座尖塔，
+
+爵士老爷先吩咐侍从
+
+把提琴连同它的战利品琴匣，
+
+按凯旋的规矩陈放上去。
+
+事毕，他们掀开活板门，
+
+把克劳德罗从那里放了下去；
+
+克劳德罗满脸苦相，
+
+像忧思之地里的穷隐士。
+
+他们把这恶棍押入地牢，
+
+连同他那双脚的幸存者：
+
+倒是另外那位，虽破坏了治安、
+
+砸了骑士的头，却被开释了；
+
+虽是个作伪的假悔罪分子，
+
+可他生人一个，便得了宽纵；
+
+而他的同伙，明明没伤分毫，
+
+反倒为此锁进了班房。
+
+正义便是这样：她冲着罪恶
+
+直眨眼，有时却一脚
+
+绊在无辜者的身上。
+
+### Canto III / 第三歌
+===Original===
+
+The scatter’d rout return and rally,
+
+Surround the place; the Knight does sally,
+
+And is made pris’ner: then they seize
+
+Th’ enchanted fort by storm, release
+
+Crowdero, and put th’ Squire in’s place;
+
+I should have first said Hudibras.
+Ah me! what perils do environ
+
+The man that meddles with cold iron;
+
+What plaguy mischiefs and mishaps
+
+Do dog him still with after-claps!
+
+For though dame Fortune seem to smile
+
+And leer upon him for a while,
+
+She’ll after show him, in the nick
+
+Of all his glories, a dog-trick.
+
+This any man may sing or say,
+
+I’ th’ ditty call’d, What if a Day?
+
+For Hudibras, who thought h’ had won
+
+The field, as certain as a gun;
+
+And having routed the whole troop,
+
+With victory was cock-a-hoop;
+
+Thinking h’ had done enough to purchase
+
+Thanksgiving-day among the churches,
+
+Wherein his mettle, and brave worth,
+
+Might be explain’d by Holder-forth,
+
+And register’d, by fame eternal,
+
+In deathless pages of diurnal;
+
+Found in few minutes, to his cost,
+
+He did but count without his host;
+
+And that a turnstile is more certain
+
+Than, in events of war, dame Fortune.
+For now the late faint-hearted rout,
+
+O’erthrown, and scatter’d round about,
+
+Chas’d by the horror of their fear,
+
+From bloody fray of Knight and Bear
+
+(All but the dogs, who, in pursuit
+
+Of the Knight’s victory, stood to’t,
+
+And most ignobly fought to get
+
+The honour of his blood and sweat.)
+
+Seeing the coast was free and clear
+
+O’ th’ conquer’d and the conqueror,
+
+Took heart again, and fac’d about,
+
+As if they meant to stand it out:
+
+For by this time the routed Bear,
+
+Attack’d by th’ enemy i’ th’ rear,
+
+Finding their number grew too great
+
+For him to make a safe retreat,
+
+Like a bold chieftain, fac’d about;
+
+But wisely doubting to hold out,
+
+Gave way to fortune, and with haste
+
+Fac’d the proud foe, and fled, and fac’d;
+
+Retiring still, until he found
+
+H’ had got the advantage of the ground;
+
+And then as valiantly made head
+
+To check the foe, and forthwith fled;
+
+Leaving no art untry’d, nor trick
+
+Of warrior stout and politic,
+
+Until, in spite of hot pursuit,
+
+He gain’d a pass, to hold dispute
+
+On better terms, and stop the course
+
+Of the proud foe. With all his force
+
+He bravely charg’d, and for a while
+
+Forc’d their whole body to recoil;
+
+But still their numbers so increas’d,
+
+He found himself at length oppress’d;
+
+And all evasions so uncertain,
+
+To save himself for better fortune,
+
+===Chinese===
+
+溃散的乌合之众卷土重来，
+
+团团围住那地方；骑士开门迎击，
+
+反倒被生擒；他们随即猛攻
+
+那座魔堡，一举拿下，放出
+
+克劳德罗（Crowdero），把侍从关进他的原位；
+
+不对，我该先说：关的是休迪布拉斯。
+
+唉！沾惹冰冷的铁家伙的人，
+
+四周埋伏着多少凶险；
+
+多少倒霉的祸事和意外，
+
+还追着他的脚后跟放冷箭！
+
+命运女神虽然满脸堆笑，
+
+对他眉目传情地瞟上一阵，
+
+偏要在他荣耀顶点的
+
+节骨眼上，耍他一条恶计。
+
+这事人人会唱也会讲，
+
+就在那支小调里——《倘若只此一天？》
+
+休迪布拉斯呢，本以为稳操胜券，
+
+这仗赢来如同板上钉钉；
+
+既然已把敌军全线击溃，
+
+就得意忘形，飘飘然起来；
+
+心想功劳已足换得
+
+各教堂里设一个感恩节，
+
+好在那天由宣讲师（Holder-forth）
+
+宣讲他的英气与胆略，
+
+再由不朽的声名登记在
+
+日报（diurnal）那永不磨灭的版页上；
+
+不出几分钟他就发觉——吃了亏才知道，
+
+他这是没跟店主对账就先报了总数；
+
+原来旋转栅门也比战场上的
+
+命运女神更靠得住几分。
+
+此刻那伙方才吓破了胆的溃兵，
+
+被杀得七零八落、四散奔逃，
+
+正被骑士与狗熊那场血战的恐怖
+
+追赶着——
+
+（只有群狗除外：它们咬住
+
+骑士的胜利不放，穷追到底，
+
+而且最不体面地缠斗，
+
+抢夺他血汗换来的荣誉。）
+
+一见得胜者和战败者
+
+双方都已人困马乏、地面清静，
+
+他们又壮起胆子转过身来，
+
+倒像真要一决雌雄：
+
+原来这时候那只落败的熊，
+
+背后遭到敌手攻击，
+
+眼见对方人数越聚越多，
+
+想全身而退已无指望，
+
+便像位大胆的统帅，掉转身来；
+
+可又精明地掂量，硬顶不是办法，
+
+就把脸面交给命运，急匆匆
+
+迎着骄敌、且战且退，退了又回身；
+
+一路且退且战，直到发现自己
+
+占住了地形的便宜；
+
+这才英勇地回师反击，
+
+挡一挡敌人，随即又飞跑；
+
+凡骁勇而多谋的战士
+
+会的功夫计策，一样不落，
+
+直到不顾追兵火急，
+
+抢到一处隘口，
+
+好据险周旋，挡住
+
+骄敌的势头。他倾尽全力，
+
+奋勇冲杀，一时间
+
+杀得对方全线后退；
+
+但敌兵仍源源不断地增援，
+
+他终于发觉自己陷入重围；
+
+一切脱身之计都这般渺茫，
+
+难保此身以待来日良机——
+
+===Original===
+
+That he resolv’d, rather than yield,
+
+To die with honour in the field,
+
+And sell his hide and carcase at
+
+A price as high and desperate
+
+As e’er he could. This resolution
+
+He forthwith put in execution,
+
+And bravely threw himself among
+
+The enemy i’ th’ greatest throng;
+
+But what could single valour do
+
+Against so numerous a foe?
+
+Yet much he did, indeed too much
+
+To be believ’d, where th’ odds were such.
+
+But one against a multitude
+
+Is more than mortal can make good:
+
+For while one party he oppos’d,
+
+His rear was suddenly enclosed;
+
+And no room left him for retreat,
+
+Or fight against a foe so great.
+
+For now the mastiffs, charging home,
+
+To blows and handy gripes were come:
+
+While manfully himself he bore,
+
+And setting his right foot before,
+
+He rais’d himself, to show how tall
+
+His person was above them all.
+
+This equal shame and envy stirr’d
+
+In th’ enemy, that one should beard
+
+So many warriors, and so stout,
+
+As he had done, and stav’d it out,
+
+Disdaining to lay down his arms,
+
+And yield on honourable terms.
+
+Enraged thus, some in the rear
+
+Attack’d him, and some ev’ry where,
+
+Till down he fell; yet falling fought,
+
+And, being down, still laid about;
+
+As Widdrington, in doleful dumps,
+
+Is said to light upon his stumps.
+But all, alas! had been in vain,
+
+And he inevitably slain,
+
+If Trulla and Cerdon, in the nick,
+
+To rescue him had not been quick;
+
+For Trulla, who was light of foot
+
+As shafts which long-field Parthians shoot,
+
+(But not so light as to be borne
+
+Upon the ears of standing corn,
+
+Or trip it o’er the water quicker
+
+Than witches, when their staves they liquor,
+
+As some report,) was got among
+
+The foremost of the martial throng:
+
+There pitying the vanquish’d bear,
+
+She call’d to Cerdon, who stood near,
+
+Viewing the bloody fight; to whom,
+
+Shall we (quoth she) stand still hum-drum,
+
+And see stout Bruin all alone,
+
+By numbers basely overthrown?
+
+Such feats already h’ has achiev’d,
+
+In story not to be believed;
+
+And ’twould to us be shame enough,
+
+Not to attempt to fetch him off.
+
+I would (quoth he) venture a limb
+
+To second thee, and rescue him;
+
+But then we must about it straight,
+
+Or else our aid will come too late.
+
+Quarter he scorns, he is so stout,
+
+And therefore cannot long hold out.
+
+This said, they wav’d their weapons round
+
+About their heads, to clear the ground;
+
+And joining forces, laid about
+
+So fiercely, that th’ amazed rout
+
+===Chinese===
+
+于是他打定主意，宁死不降，
+
+要在阵前死得体面，
+
+把自己的皮肉卖个
+
+尽可能高昂、
+
+不惜命的价钱。这决心
+
+他立刻付诸行动，
+
+英勇地一头扎进
+
+敌人最密的人堆；
+
+可孤胆纵然骁勇，
+
+怎敌得过人海茫茫？
+
+然而他干的也确实够多——
+
+多到叫人不敢信，众寡如此悬殊。
+
+毕竟一个对一大群，
+
+非凡人所能支撑：
+
+他正面挡住一头，
+
+背后突然已被包抄；
+
+退路全无，也无从
+
+同如此大军周旋。
+
+此时那些大獒犬直扑上来，
+
+拳脚交加、扭作一团：
+
+他昂然自守，
+
+右脚向前一踏，
+
+挺起身子，好显出
+
+自己比众敌高出多少。
+
+这同等的羞辱和妒火
+
+激起了敌方的怒气：竟有一人
+
+敢捋这么多猛士的虎须，
+
+硬撑到现在还不倒，
+
+还不肯撂下兵器、
+
+体体面面地投降。
+
+恼怒之下，有的从背后
+
+偷袭，有的四面围攻，
+
+直到他轰然倒地；倒下犹自苦斗，
+
+倒地了还四下挥击；
+
+正如悲摧的威德林顿（Widdrington），
+
+据说断了腿还用断桩撑着打。
+
+但这一切，唉！终归徒劳，
+
+他免不了要横死当场，
+
+若不是特鲁拉（Trulla）和塞尔东（Cerdon）来得及时，
+
+抢在千钧一发之际救他；
+
+特鲁拉腿脚轻快，
+
+赛过帕提亚人在旷野射出的箭
+
+（但还没轻到传闻里说的
+
+踏着直立麦穗的耳尖飞奔，
+
+也没快过巫婆把杖头
+
+往水里一浸便掠过水面，
+
+诸如此类的奇谈），她已挤进
+
+尚武人群的最前排；
+
+眼见落败的熊可怜，
+
+便招呼站在近旁
+
+观血战正酣的塞尔东：
+
+难道（她道）咱们就干站着发闷，
+
+眼睁睁看勇猛的布鲁因（Bruin）孤身一个，
+
+被一群鼠辈以多欺少地打倒？
+
+他立的战功已然太多，
+
+多到史书都不敢写；
+
+咱们若不设法救他出来，
+
+这份臊也够臊死人的。
+
+我（他道）豁出一条胳膊腿，
+
+也要助你一臂，救他出来；
+
+只是事不宜迟，说干就干，
+
+不然救援就来得太晚。
+
+他耻于受降，性子太硬，
+
+因此注定撑不了多久。
+
+说罢，两人抡起兵器，
+
+绕着头顶挥舞，扫清场子；
+
+合力杀入，左右开弓，
+
+杀得那伙人目瞪口呆
+
+===Original===
+
+Turn’d tail again, and straight begun,
+
+As if the Devil drove, to run.
+
+Meanwhile th’ approach’d th’ place where Bruin
+
+Was now engag’d to mortal ruin.
+
+The conqu’ring foe they soon assail’d;
+
+First Trulla stav’d, and Cerdon tail’d,74
+
+Until their mastiffs loos’d their hold:
+
+And yet, alas! do what they could,
+
+The worsted Bear came off with store
+
+Of bloody wounds, but all before:
+
+For as Achilles, dipt in pond,
+
+Was anabaptiz’d free from wound,
+
+Made proof against dead-doing steel
+
+All over, but the Pagan heel;
+
+So did our champion’s arms defend
+
+All of him, but the other end,
+
+His head and ears, which, in the martial
+
+Encounter, lost a leathern parcel:
+
+For as an Austrian archduke once
+
+Had one ear (which in ducatoons
+
+Is half the coin) in battle par’d
+
+Close to his head, so Bruin far’d;
+
+But tugg’d and pull’d on th’ other side,
+
+Like scriv’ner newly crucify’d;
+
+Or like the late corrected leathern
+
+Ears of the circumcised brethren.75
+
+But gentle Trulla into th’ ring
+
+He wore in’s nose, convey’d a string,
+
+With which she march’d before, and led
+
+The warrior to a grassy bed.
+
+As authors write, in a cool shade,
+
+Which eglantine and roses made;
+
+Close by a softly murm’ring stream,
+
+Where lovers us’d to loll and dream.
+
+There leaving him to his repose,
+
+Secured from pursuit of foes,
+
+And wanting nothing but a song,
+
+And a well-tun’d theorbo hung
+
+Upon a bough, to ease the pain
+
+His tugg’d ears suffer’d, with a strain,
+
+They both drew up, to march in quest
+
+Of his great leader and the rest.
+For Orsin (who was more renown’d
+
+For stout maintaining of his ground
+
+In standing fight, than for pursuit,
+
+As being not so quick of foot)
+
+Was not long able to keep pace
+
+With others that pursu’d the chase;
+
+But found himself left far behind,
+
+Both out of heart and out of wind:
+
+Griev’d to behold his bear pursu’d
+
+So basely by a multitude;
+
+And like to fall, not by the prowess,
+
+But numbers of his coward foes.
+
+He rag’d and kept as heavy a coil as
+
+Stout Hercules for loss of Hylas;
+
+Forcing the valleys to repeat
+
+The accents of his sad regret.
+
+He beat his breast, and tore his hair,
+
+For loss of his dear crony bear;
+
+That Echo, from the hollow ground,
+
+His doleful wailings did resound
+
+More wistfully, by many times,
+
+Than in small poets splay-foot rhymes
+
+That make her, in their rueful stories,
+
+To answer to int’rogatories,
+
+And most unconscionably depose
+
+===Chinese===
+
+那伙人又掉转屁股，撒腿就跑，
+
+活像有魔鬼在后头撵。
+
+两人转眼便赶到布鲁因
+
+正陷于生死关头的地方。
+
+得胜的敌手立时遭到夹击：
+
+特鲁拉攻其头，塞尔东袭其尾，74
+
+直到那些獒犬松开利齿：
+
+然而，唉！任凭他们尽力，
+
+败阵的熊还是带着一身
+
+血淋淋的创伤脱身，好在伤全在前半身：
+
+因为阿喀琉斯当年在池水里
+
+受了个不破金身的洗礼，
+
+浑身上下刀枪不入，
+
+只除了那异教徒的脚踵；
+
+我方勇士的臂膀也护住了
+
+他全身，只除了另一头——
+
+他的头和耳朵：在酣战中
+
+丢掉一小件皮制的附件：
+
+正如奥地利一位大公
+
+曾在战阵里被削去一只耳朵
+
+（那在银币上可值半壁钱），
+
+削得紧贴脑壳，布鲁因遭了同样的难；
+
+只是他在另一头拼命撕扯，
+
+像新近钉上十字架的代书先生；
+
+又像刚受过纠正的、行割礼的
+
+弟兄们那两只皮耳朵。75
+
+温柔的特鲁拉却往他鼻上
+
+套的环里穿进一条绳，
+
+牵着绳走在前头，把这位
+
+勇士领到一片草榻上。
+
+据作家们记载，那是一处清凉的树荫，
+
+由野蔷薇和玫瑰编成；
+
+紧傍一道低语的溪流，
+
+情人们惯在那里歪着做梦。
+
+他们把他留在那里休养，
+
+追兵也寻他不着，
+
+万事俱备，只欠一支歌，
+
+和一具挂在枝头、调好弦的
+
+提奥波琴，好舒缓他
+
+被揪过的耳朵的疼痛；
+
+随后两人整队开拔，
+
+去寻他那位伟大的首领和其余人等。
+
+原来奥辛（Orsin）素以立定死守、
+
+寸土不让的硬功夫闻名，
+
+追击却非其所长，
+
+腿脚本就不甚灵便；
+
+所以没多久就赶不上
+
+那些追击的人马；
+
+发觉自己被远远甩在后面，
+
+心也慌了，气也喘了：
+
+眼见自家熊被一群
+
+懦夫以众暴寡地追打，
+
+眼看要倒下——不是败于勇武，
+
+而是败于鼠辈的人数。
+
+他勃然大怒，闹腾得
+
+不亚于大力士赫拉克勒斯痛失海拉斯；
+
+逼得山谷一遍遍回荡
+
+他悲叹的腔调。
+
+他捶胸顿足、薅头发，
+
+痛惜他那亲密的熊伙伴；
+
+回声从空谷里
+
+把他凄凉的嚎哭
+
+放大许多倍地送还，
+
+远胜蹩脚诗人们跛脚的韵文里
+
+硬派她出场、逼她在
+
+哀艳故事里一句句对答、
+
+没完没了地作证——
+
+===Original===
+
+To things of which she nothing knows;
+
+And when she has said all she can say,
+
+’Tis wrested to the lover’s fancy.
+
+Quoth he, O whither, wicked Bruin
+
+Art thou fled? to my﻿—Echo, Ruin?
+
+I thought th’ hadst scorn’d to budge a step
+
+For fear. Quoth Echo, Marry guep.
+
+Am not I here to take thy part?
+
+Then what has quelled thy stubborn heart?
+
+Have these bones rattled, and this head
+
+So often in thy quarrel bled?
+
+Nor did I ever winch or grudge it,
+
+For thy dear sake. Quoth she, Mum budget.
+
+Think’st thou ’twill not be laid i’ th’ dish
+
+Thou turn’dst thy back? Quoth Echo, Pish.
+
+To run from those th’ hast overcome
+
+Thus cowardly? Quoth Echo, Mum.
+
+But what a vengeance makes thee fly
+
+From me, too, as thine enemy?
+
+Or if thou hast no thought of me,
+
+Nor what I have endur’d for thee,
+
+Yet shame and honour might prevail
+
+To keep thee thus from turning tail:
+
+For who would grudge to spend his blood in
+
+His honour’s cause? Quoth she, A puddin.
+
+This said, his grief to anger turn’d,
+
+Which in his manly stomach burn’d;
+
+Thirst of revenge, and wrath, in place
+
+Of sorrow, now began to blaze.
+
+He vow’d the authors of his woe
+
+Should equal vengeance undergo;
+
+And with their bones and flesh pay dear
+
+For what he suffer’d, and his bear.
+
+This b’ing resolv’d, with equal speed
+
+And rage he hasted to proceed
+
+To action straight; and giving o’er
+
+To search for Bruin any more,
+
+He went in quest of Hudibras,
+
+To find him out where’er he was;
+
+And, if he were above ground, vow’d
+
+He’d ferret him, lurk where he would.
+But scarce had he a furlong on
+
+This resolute adventure gone,
+
+When he encounter’d with that crew
+
+Whom Hudibras did late subdue.
+
+Honour, revenge, contempt, and shame,
+
+Did equally their breasts inflame.
+
+’Mong these the fierce Magnano was,
+
+And Talgol, foe to Hudibras;
+
+Cerdon and Colon, warriors stout,
+
+As resolute, as ever fought;
+
+Whom furious Orsin thus bespoke:
+
+Shall we (quoth he) thus basely brook
+
+The vile affront that paltry ass,
+
+And feeble scoundrel Hudibras,
+
+With that more paltry ragamuffin,
+
+Ralpho, with vapouring and huffing,
+
+Have put upon us like tame cattle,
+
+As if th’ had routed us in battle!
+
+For my part, it shall ne’er be said,
+
+I for the washing gave my head:
+
+Nor did I turn my back for fear
+
+O’ th’ rascals, but loss of my bear,
+
+Which now I’m like to undergo;
+
+For whether those fell wounds, or no,
+
+He has receiv’d in fight, are mortal,
+
+===Chinese===
+
+凡她一无所知的事务；
+
+她能说的都说尽了，
+
+还得随情人们的痴心去歪曲。
+
+他道：唉，无法无天的布鲁因，
+
+你逃到哪儿去了？逃进我——回声答：毁灭。
+
+我还道你天王老子来了也不肯
+
+挪动半步呢。回声答道：可不是嘛。
+
+难道我不在这里为你撑腰？
+
+那又是什么降服了你这颗倔心？
+
+这副骨头可曾为你的纠纷
+
+咯咯作响、这颗脑袋可曾为你流血？
+
+而我从不曾皱一下眉、
+
+叫一声苦。她答：免开尊口。
+
+你以为掉头就跑这桩事
+
+不会记进账本？回声：呸。
+
+从你手下的败将面前
+
+这样怂着跑？回声：不提。
+
+可究竟是什么邪火，连我
+
+你也躲，当仇人一般？
+
+就算你心里没了我，
+
+不念我为你受过的苦，
+
+也该顾全脸面和荣誉，
+
+不至于这样夹起尾巴：
+
+谁会舍不得为自己的荣誉
+
+流这点血？她答：血肠。
+
+话音落下，他的悲声化作怒火，
+
+在汉子胸膛里熊熊燃烧；
+
+复仇的渴望与暴怒，
+
+接替了悲伤，开始发威。
+
+他赌咒发誓，叫祸首们
+
+遭同等的报应；
+
+拿他们的骨头和肉来抵偿
+
+他和他的熊受的罪。
+
+主意打定，他同样迅猛、
+
+同样狂怒地立即
+
+投入行动；既然再找布鲁因
+
+已属徒劳，
+
+他便掉头去寻休迪布拉斯，
+
+天涯海角也要揪出来；
+
+只要那人还在地上，他就发誓
+
+掘地三尺也要把他抠出来。
+
+可这桩破釜沉舟的壮举
+
+才走出一弗隆，
+
+他就迎头撞上那一伙
+
+方才被休迪布拉斯降服的人。
+
+荣誉、复仇、轻蔑和耻辱，
+
+同样在他们胸中燃烧。
+
+这伙人里有凶悍的马尼亚诺（Magnano），
+
+还有休迪布拉斯的死对头塔尔戈尔（Talgol）；
+
+塞尔东和科伦（Colon），一勇当先，
+
+古今少有的硬汉；
+
+狂怒的奥辛冲他们喊话：
+
+难道（他道）咱们就这么窝囊地
+
+咽下这口恶气——那头一文不值的蠢驴、
+
+病秧子恶棍休迪布拉斯，
+
+外加那个更不值钱的小瘪三
+
+拉尔福，仗着咋咋呼呼、吹胡子瞪眼，
+
+把我们当牲口一般作践，
+
+好像真在阵前把我们打垮了！
+
+要说我这一份，绝不能让人讲，
+
+我这脑袋是叫洗脚水冲掉的：
+
+我也不是怕那帮无赖才掉头，
+
+是心疼我的熊丢了——
+
+这亏眼看我就要吃定；
+
+至于他在阵上挨的
+
+那些凶险的伤口致命不致命，
+
+===Original===
+
+Is more than all my skill can foretell
+
+Nor do I know what is become
+
+Of him, more than the pope of Rome.
+
+But if I can but find them out
+
+That caus’d it (as I shall, no doubt,
+
+Where’er th’ in hugger-mugger lurk)
+
+I’ll make them rue their handy-work;
+
+And wish that they had rather dar’d
+
+To pull the devil by the beard.
+Quoth Cerdon, Noble Orsin, th’ hast
+
+Great reason to do as thou say’st,
+
+And so has ev’ry body here,
+
+As well as thou hast or thy bear.
+
+Others may do as they see good;
+
+But if this twig be made of wood
+
+That will hold tack, I’ll make the fur
+
+Fly ’bout the ears of that old cur;
+
+And th’ other mongrel vermin, Ralph,
+
+That brav’d us all in his behalf.
+
+Thy bear is safe, and out of peril,
+
+Though lugg’d indeed, and wounded very ill;
+
+Myself and Trulla made a shift
+
+To help him out at a dead lift;
+
+And having brought him bravely off,
+
+Have left him where he’s safe enough:
+
+There let him rest; for if we stay,
+
+The slaves may hap to get away.
+This said, they all engag’d to join
+
+Their forces in the same design;
+
+And forthwith put themselves in search
+
+Of Hudibras upon their march.
+
+Where leave we awhile, to tell
+
+What the victorious knight befell:
+
+For such, Crowdero being fast
+
+In dungeon shut, we left him last.
+
+Triumphant laurels seem’d to grow
+
+No where so green as on his brow;
+
+Laden with which, as well as tir’d
+
+With conquering toil he now retir’d
+
+Unto a neighb’ring castle by,
+
+To rest his body, and apply
+
+Fit med’cines to each glorious bruise
+
+He got in fight, reds, blacks, and blues,
+
+To mollify the uneasy pang
+
+Of ev’ry honourable bang,
+
+Which b’ing by skilful midwife drest,
+
+He laid him down to take his rest.
+
+But all in vain. H’ had got a hurt
+
+O’ th’ inside, of a deadlier sort,
+
+By Cupid made, who took his stand
+
+Upon a widow’s jointure land,
+
+(For he, in all his am’rous battles,
+
+No ’dvantage finds like goods and chattels,)
+
+Drew home his bow, and, aiming right,
+
+Let fly an arrow at the Knight:
+
+The shaft against a rib did glance,
+
+And gall’d him in the purtenance.
+
+But time had somewhat ’suag’d his pain
+
+After he found his suit in vain.
+
+For that proud dame, for whom his soul
+
+Was burnt in ’s belly like a coal,
+
+(That belly which so oft did ake
+
+And suffer griping for her sake,
+
+Till purging comfits and ants’-eggs
+
+Had almost brought him off his legs,)
+
+Us’d him so like a base rascallion,
+
+===Chinese===
+
+凭我这点本事实在断不出来；
+
+他如今下落如何，
+
+我跟罗马教皇一样一无所知。
+
+但只要让我把祸根
+
+抠出来（这不难，管他们
+
+猫在哪个犄角旮旯），我定叫他们
+
+悔恨自家干的好事；
+
+叫他们宁可当初
+
+去捋魔鬼的胡子。
+
+塞尔东道：高贵的奥辛，
+
+你说得在理，理直气壮，
+
+这里人人都有份，
+
+不比你、不比你的熊轻。
+
+别人爱怎么办随他们；
+
+只消我这条枝条真是硬木头、
+
+经得住敲打，我定叫那老畜生
+
+耳朵边炸开一身毛；
+
+还有那条杂种恶狗拉尔福，
+
+他倒好替他狐假虎威地吠我们。
+
+你的熊没事了，脱险了，
+
+虽然耳朵确实被揪，伤得不轻；
+
+我和特鲁拉好一顿忙活，
+
+把他从鬼门关捞了回来；
+
+安安全全救出之后，
+
+把他安置在稳妥地方：
+
+让他在那儿歇着吧；咱们再耽搁，
+
+那俩奴才没准就溜了。
+
+说罢，众人立誓合兵一处，
+
+共图同一桩大业；
+
+即刻开拔，一路搜捕
+
+休迪布拉斯的行踪。
+
+我们且按下他们不表，
+
+回头交代得胜骑士的遭遇：
+
+上回说到，克劳德罗被押进
+
+地牢关押，骑士正意气昂扬。
+
+得胜的桂冠，似乎哪里
+
+都不如他额头上长得青翠；
+
+他顶着桂冠，也带着
+
+征战的疲惫，退到近旁
+
+一座城堡里歇脚，
+
+好叫身体歇息，再给
+
+浑身上下每一处光荣的淤伤——
+
+红的、黑的、青的——敷上
+
+对症的药，
+
+平复每一记荣誉的
+
+闷棍带来的酸楚；
+
+这些经过熟练接生婆的包扎，
+
+他便躺下安歇。
+
+但全属徒劳。他内里
+
+添了一处更凶险的伤，
+
+是丘比特一手造的：那小子的箭
+
+专在寡妇的遗产地上架起
+
+（因为他打的一切爱情仗里，
+
+再没有比动产不动产更妙的凭借），
+
+他拉满弓，瞄得又准，
+
+一箭朝骑士射去：
+
+箭头在一根肋骨上弹开，
+
+伤着了他贴身的要害。
+
+不过自从求婚无望，
+
+时间多少平复了些疼痛。
+
+原来那位高傲的贵妇——为她，
+
+他的魂儿像块炭在肚里烧
+
+（那个肚子为她绞过多少回痛、
+
+受过多少阵苦，
+
+直到泻药糖豆和蚂蚁卵
+
+几乎把他的腿都吃软了）——
+
+待他竟像对待
+
+下三滥的无赖，
+
+===Original===
+
+That old Pyg﻿—(what d’y’ call him) malion,76
+
+That cut his mistress out of stone,
+
+Had not so hard a hearted one.
+
+She had a thousand Jadish tricks,
+
+Worse than a mule that flings and kicks;
+
+’Mong which one cross-grain’d freak she had,
+
+As insolent as strange and mad;
+
+She could love none, but only such
+
+As scorn’d and hated her as much.
+
+’Twas a strange riddle of a lady:
+
+Not love, if any lov’d her! Hey-dey!
+
+So cowards never use their might,
+
+But against such as will not fight;
+
+So some diseases have been found
+
+Only to seize upon the sound.
+
+He that gets her by heart, must say her
+
+The back way, like a witch’s prayer.
+
+Meanwhile the Knight had no small task
+
+To compass what he durst not ask.
+
+He loves, but dares not make the motion;
+
+Her ignorance is his devotion:
+
+Like caitiff vile, that, for misdeed,
+
+Rides with his face to rump of steed,
+
+Or rowing scull, he’s fain to love,
+
+Look one way, and another move;
+
+Or like a tumbler, that does play
+
+His game, and look another way,
+
+Until he seize upon the cony;
+
+Just so he does by matrimony:
+
+But all in vain; her subtle snout
+
+Did quickly wind his meaning out;
+
+Which she return’d with too much scorn
+
+To be by man of honour borne:
+
+Yet much he bore, until the distress
+
+He suffer’d from his spiteful mistress
+
+Did stir his stomach; and the pain
+
+He had endur’d from her disdain,
+
+Turn’d to regret so resolute,
+
+That he resolv’d to wave his suit,
+
+And either to renounce her quite,
+
+Or for a while play least in sight.
+
+This resolution b’ing put on,
+
+He kept some months, and more had done,
+
+But being brought so nigh by fate,
+
+The victory he achiev’d so late
+
+Did set his thoughts agog, and ope
+
+A door to discontinu’d hope,
+
+That seem’d to promise he might win
+
+His dame too, now his hand was in;
+
+And that his valour, and the honour
+
+H’ had newly gain’d, might work upon her.
+
+These reasons made his mouth to water
+
+With am’rous longings to be at her.
+Quoth he, unto himself, Who knows,
+
+But this brave conquest o’er my foes
+
+May reach her heart, and make that stoop,
+
+As I but now have forc’d the troop?
+
+If nothing can oppugn love,
+
+And virtue invious ways can prove,
+
+What may he not confide to do
+
+That brings both love and virtue too?
+
+But thou bring’st valour too and wit:
+
+Two things that seldom fail to hit.
+
+Valour’s a mouse-trap, wit a gin,
+
+Which women oft are taken in.
+
+Then, Hudibras, why should’st thou fear
+
+===Chinese===
+
+连那位老皮格——那个谁来着——马力翁76，
+
+把意中人从石头里雕出来的那位，
+
+心都没有她这么硬。
+
+她有一千种骒马式的小性子，
+
+比尥蹶子踢腿的骡子还难缠；
+
+其中有一桩拧巴的怪癖，
+
+狂妄又古怪又疯癫：
+
+她谁也不爱，偏只肯爱
+
+那些把她同样不放在眼里的人。
+
+这可算贵妇里的一桩奇谜：
+
+有人爱她，她偏不爱！了不得！
+
+正如懦夫的本事，
+
+专拣不肯还手的人使；
+
+又如某些病症，
+
+偏只侵袭康健的人。
+
+想把她的心背熟的人，
+
+得倒着念她，像念巫婆的祷文。
+
+与此同时，骑士面临一桩大难题：
+
+想求得他不敢开口的东西。
+
+他爱着，却不敢求婚；
+
+她的装聋作哑，就是他的虔诚：
+
+像个作恶受罚的下流坯，
+
+倒骑马、脸冲着马屁股，
+
+又像个摇橹的，只好这般恋爱——
+
+眼睛望着一头，身子划向另一头；
+
+或者像耍把戏的，手上
+
+变着戏法，眼睛却看别处，
+
+冷不防一把攥住兔子；
+
+他搞婚姻大事正是如此：
+
+但全属徒劳；她那灵秀的鼻子
+
+一下就嗅出了他的用意；
+
+她回敬的轻蔑，分量重得
+
+叫有身份的男人吃不消：
+
+可他忍了又忍，直到那位
+
+刻薄情妇给他的苦楚
+
+终于搅动了脾胃；从她那儿
+
+咽下的冷眼化作怨悔，
+
+铁了心一般，于是他决意
+
+把这场求婚搁置起来，
+
+要么干脆一刀两断，
+
+要么先避一阵风头。
+
+这主意他保持了几个月，
+
+本可以保持得更久，
+
+无奈命运又把他送到跟前：
+
+新近到手的那场胜利
+
+撩得他心猿意马，重新推开了
+
+那扇早已搁下的希望之门，
+
+仿佛许诺他手气正旺，
+
+连人带心也能一并赢来；
+
+仿佛他的勇武、他新挣的
+
+荣誉，或能在她身上奏效。
+
+这些盘算叫他满口生津，
+
+情思汹涌，恨不能立时到她跟前。
+
+他自言自语道：谁知道呢，
+
+说不定这场痛快的胜利
+
+也能攻下她的心，叫它低头，
+
+就像我方才降服那队人马？
+
+既然爱情无可阻挡，
+
+而美德专会逢山开路，
+
+那么一个既有爱情又有美德的人，
+
+还有什么不敢指望？
+
+何况你还带上勇武和才智：
+
+这两样东西十拿九稳。
+
+勇武是捕鼠夹，才智是绊索，
+
+女人家常一头栽进去。
+
+那么，休迪布拉斯，你既已是
+
+一个征服者，还有什么可怕的？
+
+===Original===
+
+To be, that art a conqueror?
+
+Fortune th’ audacious doth *juvare*,
+
+But lets the timidous miscarry.
+
+Then while the honour thou hast got
+
+Is spick and span new, piping hot,
+
+Strike her up bravely, thou hadst best,
+
+And trust thy fortune with the rest.
+Such thoughts as these the Knight did keep,
+
+More than his bangs or fleas, from sleep.
+
+And as an owl, that in a barn
+
+Sees a mouse creeping in the corn,
+
+Sits still, and shuts his round blue eyes,
+
+As if he slept, until he spies
+
+The little beast within his reach,
+
+Then starts, and seizes on the wretch;
+
+So from his couch the Knight did start
+
+To seize upon the widow’s heart;
+
+Crying with hasty tone, and hoarse,
+
+Ralpho, dispatch; to horse, to horse.
+
+And ’twas but time; for now the rout,
+
+We left engag’d to seek him out,
+
+By speedy marches, were advanc’d
+
+Up to the fort, where he ensconc’d;
+
+And all th’ avenues had possest
+
+About the place, from east to west.
+That done, a while they made a halt,
+
+To view the ground, and where t’ assault:
+
+Then call’d a council, which was best,
+
+By siege or onslaught, to invest
+
+The enemy; and ’twas agreed,
+
+By storm and onslaught to proceed.
+
+This b’ing resolv’d, in comely sort
+
+They now drew up t’ attack the fort:
+
+When Hudibras, about to enter
+
+Upon another-gates adventure,
+
+To Ralpho call’d aloud to arm,
+
+Not dreaming of approaching storm.
+
+Whether dame Fortune, or the care
+
+Of angel bad or tutelar,
+
+Did arm, or thrust him on a danger
+
+To which he was an utter stranger,
+
+That foresight might, or might not, blot
+
+The glory he had newly got;
+
+For to his shame it might be said,
+
+They took him napping in his bed;
+
+To them we leave it to expound,
+
+That deal in sciences profound.
+His courser scarce he had bestrid,
+
+And Ralpho that on which he rid,
+
+When setting ope the postern gate,
+
+Which they thought best to sally at,
+
+The foe appear’d, drawn up and drill’d,
+
+Ready to charge them in the field.
+
+This somewhat startled the bold Knight,
+
+Surpris’d with th’ unexpected sight:
+
+The bruises of his bones and flesh
+
+He thought began to smart afresh;
+
+Till recollecting wonted courage,
+
+His fear was soon converted to rage,
+
+And thus he spoke: The coward foe,
+
+Whom we but now gave quarter to,
+
+Look, yonder’s rally’d, and appears
+
+As if they had outrun their fears.
+
+The glory we did lately get,
+
+The Fates command us to repeat;
+
+And to their wills we must succumb,
+
+===Chinese===
+
+命运女神成全的从来是胆大的（juvare），
+
+栽跟头的净是胆小的。
+
+趁你这份荣誉
+
+还崭新滚烫，
+
+放胆趁热打铁，最为上策，
+
+剩下的就托付给命运。
+
+这般念头缠着骑士，
+
+叫他比挨的闷棍和跳蚤还睡不着。
+
+正如仓房里的猫头鹰，
+
+瞅见老鼠在谷堆边溜，
+
+便一动不动，阖上蓝圆眼，
+
+装睡装到那小东西
+
+溜进够得着的地界，
+
+猛然扑出，一把揪住可怜虫；
+
+骑士也从卧榻上一跃而起，
+
+去擒寡妇的心；
+
+扯着嘶哑急促的嗓子喊：
+
+拉尔福，快，备马，备马。
+
+也正赶巧；那伙
+
+我们先前撇下、立誓要寻他的乱兵，
+
+正兼程疾进，已经推进到
+
+他据守的堡垒跟前；
+
+把那地方四面的通道
+
+尽数占据，从东到西。
+
+部署停当，他们稍事停顿，
+
+察看地形，选定强攻点：
+
+随即开会议事：究竟
+
+是围困还是强攻
+
+收拾敌人；末了议定：
+
+强攻猛打，一鼓而下。
+
+主意已定，他们排开
+
+齐整的阵势扑向堡垒：
+
+此刻休迪布拉斯，正要
+
+着手另一桩截然相反的冒险，
+
+高声唤拉尔福取兵器，
+
+做梦也没想到风暴已到门口。
+
+究竟是命运女神，还是哪位
+
+护佑或捣蛋的天使多事，
+
+替他披挂，还是把他推进
+
+一桩他全然生疏的险境，
+
+害得先见之明或可、或不可
+
+给他新得的荣誉抹上污点；
+
+因为说出去终究难听：
+
+人家把他堵在了被窝里；
+
+个中玄机，且留给那些
+
+钻研高深学问的人去考证。
+
+他刚跨上战马，
+
+拉尔福也上了坐骑，
+
+后门才开——他们估量此处
+
+出其不意最宜突围——
+
+敌军已然列阵在前，
+
+齐整待命，就要冲杀。
+
+这景象把大胆的骑士
+
+惊得打个趔趄：
+
+他只觉得骨头皮肉上
+
+那些淤伤一齐重新发作；
+
+直到定下神来，旧勇归位，
+
+惊惶随即化作怒火，
+
+于是他发话：瞧那伙懦夫，
+
+方才还蒙我们饶命，
+
+这会儿竟重新纠合，看那架势，
+
+倒像惊魂已经跑光了。
+
+我们刚挣下的荣耀，
+
+命运女神命我们再挣一遍；
+
+她的意志我们只能俯首，
+
+===Original===
+
+*Quocunque trahunt*, ’tis our doom.
+
+This is the same numeric crew
+
+Which we so lately did subdue;
+
+The self-same individuals that
+
+Did run as mice do from a cat,
+
+When we courageously did wield
+
+Our martial weapons in the field,
+
+To tug for victory; and when
+
+We shall our shining blades agen
+
+Brandish in terror o’er our heads,
+
+They’ll straight resume their wonted dreads.
+
+Fear is an ague, that forsakes
+
+And haunts by fits those whom it takes;
+
+And they’ll opine they feel the pain
+
+And blows they felt to-day again.
+
+Then let us boldly charge them home,
+
+And make no doubt to overcome.
+This said, his courage to inflame,
+
+He call’d upon his mistress’ name.
+
+His pistol next he cock’d anew,
+
+And out his nut-brown whinyard drew;
+
+And, placing Ralpho in the front,
+
+Reserv’d himself to bear the brunt,
+
+As expert warriors use: then ply’d
+
+With iron heel his courser’s side,
+
+Conveying sympathetic speed
+
+From heel of Knight to heel of steed.
+Meanwhile the foe, with equal rage
+
+And speed, advancing to engage;
+
+Both parties now were drawn so close,
+
+Almost to come to handy-blows;
+
+When Orsin first let fly a stone
+
+At Ralpho; not so huge a one
+
+As that which Diomed did maul
+
+Aeneas on the bum withal;
+
+Yet big enough, if rightly hurl’d,
+
+T’ have sent him to another world,
+
+Whether above-ground, or below,
+
+Which saints twice dipt are destin’d to.
+
+The danger startled the bold Squire,
+
+And made him some few steps retire;
+
+But Hudibras advanc’d to’ ’s aid,
+
+And rous’d his spirits, half dismay’d.
+
+He, wisely doubting lest the shot
+
+Of th’ enemy, now growing hot,
+
+Might at a distance gall, press’d close,
+
+To come pell-mell to handy-blows,
+
+And, that he might their aim decline,
+
+Advanc’d still in an oblique line;
+
+But prudently forbore to fire,
+
+Till breast to breast he had got nigher,
+
+As expert warriors use to do
+
+When hand to hand they charge their foe.
+
+This order the advent’rous Knight,
+
+Most soldier-like, observ’d in fight,
+
+When fortune (as she’s wont) turn’d fickle,
+
+And for the foe began to stickle.
+
+The more shame for her goodyship,
+
+To give so near a friend the slip.
+
+For Colon, choosing out a stone,
+
+Levell’d so right, it thump’d upon
+
+His manly paunch with such a force,
+
+As almost beat him off his horse.
+
+He lost his whinyard, and the rein;
+
+But, laying fast hold of the mane,
+
+Preserv’d his seat; and as a goose
+
+In death contracts his talons close,
+
+===Chinese===
+
+人家拉到哪儿咱跟到哪儿（quocunque trahunt），这就是命数。
+
+这仍是原班人马，
+
+方才被我们降服的那一批；
+
+还是那些原班好汉，
+
+先前像耗子躲猫一般逃窜，
+
+那时我们勇气百倍，在阵前
+
+挥舞兵刃，
+
+为胜利厮杀；只消我们
+
+再度把明晃晃的刀剑
+
+在头顶耀武扬威地一舞，
+
+他们立时会旧病复发。
+
+恐惧是种疟疾，一经缠身，
+
+便时发时退，纠缠不休；
+
+他们立刻会疑心今天
+
+挨过的疼痛和棍棒又找上门来。
+
+所以让我们放胆迎头痛击，
+
+稳操胜券，不必多虑。
+
+说罢，为给自家鼓劲，
+
+他高声呼唤情人的芳名。
+
+接着重新扳起手枪，
+
+又抽出栗色的大腰刀；
+
+把拉尔福派在头阵，
+
+自家压后扛硬仗，
+
+行家都是这般布阵：随即
+
+用铁靴跟狠磕马腹，
+
+把感应神速的速度
+
+从骑士的脚跟传到马蹄。
+
+与此同时，敌军也怀着
+
+同等的怒气与脚程压上来；
+
+两边人马越逼越近，
+
+几乎就要短兵相接；
+
+奥辛抢先朝拉尔福
+
+掷出一块石头；那石头
+
+虽不及狄俄墨得斯当年
+
+砸在埃涅阿斯屁股上的那块大，
+
+却也够分量，只要掷得正着，
+
+管保送他直奔另一个世界——
+
+管那世界在地面之上
+
+还是地面之下，反正圣徒两浸的都归那儿。
+
+这一险着惊得大胆的侍从
+
+倒退了好几步；
+
+休迪布拉斯赶上来接应，
+
+替他壮起一半吓泄了的胆子。
+
+他精明地掂量：敌方的
+
+石弹正越打越顺手，
+
+远距离要吃暗亏，不如贴身，
+
+乱军里直接拳脚见真章；
+
+又为避开对方的准头，
+
+一路斜线推进；
+
+却谨慎地按着不发，
+
+直逼近到胸膛贴胸膛，
+
+行家近身搏杀时
+
+都是这般章法。
+
+这位冒险骑士临阵，
+
+果然兵法烂熟，条条照办，
+
+不料命运（她惯常如此）又变了脸，
+
+偏袒起敌方来。
+
+好个命运老娘们儿，
+
+临阵脱逃，坑自家亲近人。
+
+原来科伦拣定一块石头，
+
+瞄得分毫不差，砰地砸在
+
+骑士雄健的肚皮上，
+
+力道之猛，差点把他掀下马。
+
+腰刀脱了手，缰绳也撒了；
+
+好在他死死抓住马鬃，
+
+这才没落鞍；正如大鹅
+
+临死时利爪紧缩，
+
+===Original===
+
+So did the Knight, and with one claw
+
+The trigger of his pistol draw.
+
+The gun went off: and as it was
+
+Still fatal to stout Hudibras,
+
+In all his feats of arms, when least
+
+He dreamt of it, to prosper best,
+
+So now he far’d: the shot, let fly
+
+At random ’mong the enemy,
+
+Pierc’d Talgol’s gaberdine, and grazing
+
+Upon his shoulder, in the passing,
+
+Lodg’d in Magnano’s brass habergeon,
+
+Who straight, A surgeon! cry’d, a surgeon!
+
+He tumbled down, and, as he fell,
+
+Did Murther! Murther! Murther! yell.
+
+This startled their whole body so,
+
+That if the Knight had not let go
+
+His arms, but been in warlike plight,
+
+H’ had won (the second time) the fight;
+
+As, if the Squire had but fall’n on,
+
+He had inevitably done:
+
+But he, diverted with the care
+
+Or Hudibras his hurt, forbare
+
+To press th’ advantage of his fortune,
+
+While danger did the rest dishearten:
+
+For he with Cerdon b’ing engag’d
+
+In close encounter, they both wag’d
+
+The fight so well, ’twas hard to say
+
+Which side was like to get the day.
+
+And now the busy work of death
+
+Had tir’d them, so th’ agreed to breathe,
+
+Preparing to renew the fight,
+
+When the disaster of the Knight,
+
+And th’ other party, did divert
+
+Their fell intent, and forc’d them part.
+
+Ralpho press’d up to Hudibras,
+
+And Cerdon where Magnano was;
+
+Each striving to confirm his party
+
+With stout encouragements and hearty.
+Quoth Ralpho, Courage, valiant Sir,
+
+And let revenge and honour stir
+
+Your spirits up: once more fall on,
+
+The shatter’d foe begins to run:
+
+For if but half so well you knew
+
+To use your victory as subdue,
+
+They durst not, after such a blow
+
+As you have given them, face us now;
+
+But from so formidable a soldier
+
+Had fled like crows when they smell powder.
+
+Thrice have they seen your sword aloft
+
+Wav’d o’er their heads, and fled as oft;
+
+But if you let them recollect
+
+Their spirits, now dismay’d and checkt,
+
+You’ll have a harder game to play
+
+Than yet y’ have had to get the day.
+Thus spoke the stout Squire; but was heard
+
+By Hudibras with small regard.
+
+His thoughts were fuller of the bang
+
+Be lately took, than Ralph’s harangue;
+
+To which he answer’d, Cruel Fate
+
+Tells me thy counsel comes too late.
+
+The knotted blood within my hose,
+
+That from my wounded body flows,
+
+With mortal crisis doth portend
+
+My days to appropinque an end.
+
+I am for action now unfit,
+
+Either of fortitude or wit:
+
+Fortune, my foe, begins to frown,
+
+===Chinese===
+
+骑士也是这般，独爪
+
+扣动了手枪的扳机。
+
+枪响了：说来也怪，休迪布拉斯
+
+每逢武功，凡是他
+
+最没抱指望的时候，
+
+偏偏最为得手，
+
+这次也不例外：那随手
+
+朝乱军里放的一枪，
+
+穿透塔尔戈尔的罩袍，擦过
+
+他的肩头，去势未衰，
+
+正嵌进马尼亚诺的黄铜护心镜，
+
+他登时大喊：外科医生！外科医生！
+
+一头栽倒，栽倒时
+
+还杀呀！杀呀！杀！地嚎。
+
+这一下把敌方全军
+
+唬得不轻：倘若骑士
+
+不曾撒手扔了兵器，
+
+尚在堪战之列，
+
+他险些就（第二度）赢得全胜；
+
+同样，侍从若趁势掩杀，
+
+也必稳操胜券：
+
+无奈他一心照看
+
+休迪布拉斯的伤情，顾不得
+
+乘胜追击，
+
+险情又叫其余人等丧了胆：
+
+原来他与塞尔东
+
+正杀作一团，两人
+
+斗得旗鼓相当，难说
+
+今天鹿死谁手。
+
+死神忙碌的功课
+
+做得二人都乏了，于是说好喘口气，
+
+各自准备重整旗鼓，
+
+恰在此时，骑士那边的
+
+祸事搅了局，
+
+迫使他们各自罢手。
+
+拉尔福赶到休迪布拉斯身边，
+
+塞尔东也奔向马尼亚诺；
+
+各自给自家阵营打气，
+
+鼓励的话说得豪气干云。
+
+拉尔福道：勇敢的先生，拿出胆来，
+
+让复仇和荣誉
+
+提振精神：再冲一回，
+
+溃敌已经开始逃窜：
+
+只要您把乘胜追击的本事
+
+学到克敌制胜本事的一半，
+
+吃了您这样一顿狠的，
+
+他们此刻断不敢照面；
+
+只会像嗅到火药味的乌鸦，
+
+从这般煞神面前
+
+一哄而散。
+
+他们三番目睹您的宝剑
+
+在头顶上挥舞，三番逃跑；
+
+可您若容他们缓过
+
+这口吓散的元气，
+
+再赢一局就要比先前
+
+费力百倍了。
+
+勇敢的侍从如此慷慨陈词，
+
+休迪布拉斯却只当耳旁风。
+
+他满脑子都是方才
+
+挨的那记闷棍，哪顾得上拉尔福的高谈；
+
+他答道：残酷的命运
+
+宣告你的良策来得太迟。
+
+裤腿里凝结的血，
+
+正从我受伤的躯体里流出，
+
+以致命的危象预示
+
+我的日子屈指可数。
+
+如今无论是勇是谋，
+
+我都上阵不得了：
+
+命运，我的仇家，已开始皱眉，
+
+===Original===
+
+Resolv’d to pull my stomach down.
+
+I am not apt, upon a wound,
+
+Or trivial basting, to despond:
+
+Yet I’d be loth my days to curtail:
+
+For if I thought my wounds not mortal,
+
+Or that we’d time enough as yet
+
+To make an hon’rable retreat,
+
+’Twere the best course: but if they find
+
+We fly, and leave our arms behind
+
+For them to seize on, the dishonour,
+
+And danger too, is such, I’ll sooner
+
+Stand to it boldly, and take quarter,
+
+To let them see I am no starter.
+
+In all the trade of war, no feat
+
+Is nobler than a brave retreat:
+
+For those that run away, and fly,
+
+Take place at least of th’ enemy.
+This said, the Squire with active speed
+
+Dismounted from his bony steed,
+
+To seize the arms, which, by mischance,
+
+Fell from the bold Knight in a trance.
+
+These being found out, and restor’d
+
+To Hudibras, their natural lord,
+
+As a man may say, with might and main
+
+He hasted to get up again.
+
+Thrice he assay’d to mount aloft,
+
+But, by his weighty bum, as oft
+
+He was pull’d back, till having found
+
+Th’ advantage of the rising ground,
+
+Thither he led his warlike steed,
+
+And having plac’d him right, with speed
+
+Prepar’d again to scale the beast;
+
+When Orsin, who had newly dress’d
+
+The bloody scar upon the shoulder
+
+Of Talgol with Promethean powder,
+
+And now was searching for the shot
+
+That laid Magnano on the spot,
+
+Beheld the sturdy Squire aforesaid
+
+Preparing to climb up his horse’ side.
+
+He left his cure, and laying hold
+
+Upon his arms, with courage bold,
+
+Cry’d out, ’Tis now no time to dally,
+
+The enemy begin to rally;
+
+Let us, that are unhurt and whole,
+
+Fall on, and happy man be’s dole.
+This said, like to a thunderbolt,
+
+He flew with fury to th’ assault,
+
+Striving the enemy to attack
+
+Before he reach’d his horse’s back.
+
+Ralpho was mounted now, and gotten
+
+O’erthwart his beast with active vau’ting,
+
+Wriggling his body to recover
+
+His seat, and cast his right leg over,
+
+When Orsin, rushing in, bestow’d
+
+On horse and man so heavy a load,
+
+The beast was startled, and begun
+
+To kick and fling like mad, and run,
+
+Bearing the tough Squire like a sack,
+
+Or stout king Richard, on his back;
+
+Till stumbling, he threw him down,
+
+Sore bruis’d, and cast into a swoon.
+
+Meanwhile the Knight began to rouse
+
+The sparkles of his wonted prowess:
+
+He thrust his hand into his hose,
+
+And found, both by his eyes and nose,
+
+’Twas only choler, and not blood,
+
+===Chinese===
+
+存心要灭我的威风。
+
+我并非那种受一点伤、
+
+挨几棍轻烤就泄气的人：
+
+却也舍不得把日子提前折了：
+
+倘若我断定伤不致命，
+
+或者估量还来得及
+
+体面地撤退，
+
+上策莫过于此：可一旦叫他们发觉
+
+我们弃阵而逃、兵器丢在原地
+
+任人拾取，那份耻辱，
+
+连同凶险，我不如索性
+
+硬顶着，谈个投降，
+
+也叫他们瞧瞧我不是临阵脱逃的种。
+
+行伍之中再没有哪桩功业
+
+比体面的撤退更高贵：
+
+因为掉头跑路的人，
+
+好歹把敌人甩在了身后。
+
+侍从说罢，手脚麻利地
+
+翻身下了那匹瘦马，
+
+去捡那副兵器——不巧方才
+
+骑士昏厥时失手落地的。
+
+兵器寻着了，物归
+
+原主休迪布拉斯，真可谓
+
+使出吃奶的力气，
+
+他急急地要重新上马。
+
+他三回想腾身上去，
+
+三回被沉重的屁股拽了回来，
+
+直到后来发现
+
+上坡的地形可以借力，
+
+这才把战马牵过去，
+
+摆正位置，赶忙
+
+又要攀登那头牲口；
+
+此时奥辛刚给塔尔戈尔
+
+肩上的血创
+
+敷完普罗米修斯药粉，
+
+又正低头找那颗放倒
+
+马尼亚诺的铅弹，
+
+一抬眼望见前述那位
+
+结实的侍从正要爬上马背。
+
+他撇下伤员，抄起
+
+兵器，胆气一壮，
+
+大喝：此刻不是磨蹭的时候，
+
+敌人要重整旗鼓了；
+
+咱们这些没挂彩的，
+
+冲啊，走运的拿赏。
+
+话音未落，他像一记炸雷
+
+挟着怒火扑向敌阵，
+
+一心要在骑士
+
+坐稳鞍子之前把他拿下。
+
+拉尔福此时刚翻上马，
+
+正横趴在马背上手脚并用地
+
+扭动身子，想把
+
+座位坐正，右腿往过甩，
+
+奥辛一头冲到，给这
+
+人马组合结结实实来了一下，
+
+牲口受惊，疯了一般
+
+又踢又尥，撒腿就跑，
+
+驮着硬朗的侍从像驮一袋
+
+粮食，又像驮着勇敢的理查王；
+
+跑着跑着一个趔趄，把他掀下马来，
+
+摔得遍体鳞伤，人事不省。
+
+与此同时，骑士开始唤醒
+
+旧日英武的星星之火：
+
+他伸手往裤裆里一探，
+
+眼睛鼻子一齐作证：
+
+流出来的只是怒火，不是血，
+
+===Original===
+
+That from his wounded body flow’d.
+
+This, with the hazard of the Squire,
+
+Inflam’d him with despiteful ire:
+
+Courageously he fac’d about,
+
+And drew his other pistol out,
+
+And now had half way bent the cock,
+
+When Cerdon gave so fierce a shock,
+
+With sturdy truncheon, ’thwart his arm,
+
+That down it fell, and did no harm:
+
+Then stoutly pressing on with speed,
+
+Assay’d to pull him off his steed.
+
+The Knight his sword had only left,
+
+With which he Cerdon’s head had cleft,
+
+Or at the least cropt off a limb,
+
+But Orsin came, and rescu’d him.
+
+He, with his lance, attack’d the Knight
+
+Upon his quarters opposite:
+
+But as a bark, that in foul weather,
+
+Toss’d by two adverse winds together,
+
+Is bruis’d, and beaten to and fro,
+
+And knows not which to turn him to;
+
+So far’d the Knight between two foes,
+
+And knew not which of them t’oppose;
+
+Till Orsin, charging with his lance
+
+At Hudibras, by spiteful chance,
+
+Hit Cerdon such a bang, as stunn’d
+
+And laid him flat upon the ground.
+
+At this the Knight began to cheer up,
+
+And, raising up himself on stirrup,
+
+Cry’d out, Victoria! lie thou there,
+
+And I shall straight dispatch another,
+
+To bear thee company in death;
+
+But first I’ll halt a while, and breathe:
+
+As well he might; for Orsin, griev’d
+
+At th’ wound that Cerdon had receiv’d,
+
+Ran to relieve him with his lore,
+
+And cure the hurt he gave before.
+
+Meanwhile the Knight had wheel’d about,
+
+To breathe himself, and next find out
+
+Th’ advantage of the ground, where best
+
+He might the ruffled foe infest.
+
+This b’ing resolv’d, he spurr’d his steed,
+
+To run at Orsin with full speed,
+
+While he was busy in the care
+
+Of Cerdon’s wound, and unaware;
+
+But he was quick, and had already
+
+Unto the part apply’d remedy;
+
+And, seeing th’ enemy prepar’d,
+
+Drew up, and stood upon his guard.
+
+Then, like a warrior right expert
+
+And skilful in the martial art,
+
+The subtle Knight straight made a halt,
+
+And judg’d it best to stay th’ assault,
+
+Until he had reliev’d the Squire,
+
+And then in order to retire;
+
+Or, as occasion should invite,
+
+With forces join’d renew the fight.
+
+Ralpho, by this time disentranc’d,
+
+Upon his bum himself advanc’d,
+
+Though sorely bruis’d; his limbs all o’er
+
+With ruthless bangs were stiff and sore.
+
+Right fain he would have got upon
+
+His feet again, to get him gone,
+
+When Hudibras to aid him came:
+
+Quoth he (and call’d him by his name,)
+
+===Chinese===
+
+不是从他受伤的躯体里淌出的血。
+
+这情形，加上侍从遇的险，
+
+点燃了他满腔怨毒的怒火：
+
+他勇猛地回转身，
+
+拔出另一支手枪，
+
+扳机都已扣到一半，
+
+塞尔东却抡起
+
+结实的短棍，狠狠一记
+
+横扫在他手臂上，
+
+枪掉了，未造杀孽：
+
+接着塞尔东脚下加劲，
+
+欺身直上，要拖他下马。
+
+骑士手里只剩宝剑，
+
+本可将塞尔东的天灵盖
+
+劈开，至少卸他一条腿，
+
+无奈奥辛赶来救场。
+
+他挺起长矛，专攻
+
+骑士的另一侧翼：
+
+恰似一叶扁舟赶上坏天气，
+
+被两股顶头风
+
+一齐撕扯，东颠西簸，
+
+不知该把船头调向哪边；
+
+骑士夹在两敌之间，
+
+也不知该先招架哪头；
+
+直到奥辛端着长矛
+
+冲休迪布拉斯突刺，偏是
+
+冤家路窄，这一记
+
+结结实实砸在塞尔东身上，
+
+砸得他天旋地转，
+
+直挺挺躺在地上。
+
+骑士见状精神大振，
+
+踩着马镫直起腰，
+
+高呼：胜利！你且躺好，
+
+我这就再打发一个来，
+
+到阴间与你作伴；
+
+不过先容我歇口气再杀：
+
+他也确实该歇；奥辛正为
+
+塞尔东挨的这一下
+
+痛心，跑过去用他的医道
+
+救治自家刚才创下的伤口。
+
+骑士趁此拨转马头，
+
+喘匀了气，再寻
+
+地形之利，看哪里
+
+最宜袭扰慌乱的敌手。
+
+主意拿定，他一夹马刺，
+
+趁奥辛埋头照看
+
+塞尔东伤势、无暇旁顾，
+
+全速冲杀过去；
+
+无奈奥辛手快，早把
+
+金疮药敷到了患处；
+
+一见敌将压来，
+
+立时收势，摆开守势。
+
+于是，像一位精通
+
+武艺阵法的行家，
+
+机灵的骑士当即收缰，
+
+判断最好暂缓攻击，
+
+先去接应侍从，
+
+再从容定退路；
+
+或者相机而动，
+
+合兵一处重开战局。
+
+拉尔福此时悠悠醒转，
+
+撑着屁股把身子挪起来，
+
+虽摔得七荤八素；四肢
+
+被无情的棍棒打得又僵又疼。
+
+他恨不得立时
+
+双脚站起，逃命要紧，
+
+恰逢休迪布拉斯赶来接应：
+
+他开口道（还唤着他的名字，）
+
+===Original===
+
+Courage! the day at length is ours;
+
+And we once more, as conquerors,
+
+Have both the field and honour won:
+
+The foe is profligate, and run.
+
+I mean all such as can; for some
+
+This hand hath sent to their long home;
+
+And some lie sprawling on the ground,
+
+With many a gash and bloody wound.
+
+Caesar himself could never say
+
+He got two victories in a day,
+
+As I have done, that can say, Twice I
+
+In one day, Veni, Vidi, Vici.
+
+The foe’s so numerous, that we
+
+Cannot so often *vincere*
+
+As they *perire*, and yet enow
+
+Be left to strike an after-blow;
+
+Then, lest they rally, and once more
+
+Put us to fight the bus’ness o’er,
+
+Get up, and mount thy steed: Dispatch,
+
+And let us both their motions watch.
+Quoth Ralph, I should not, if I were
+
+In case for action, now be here:
+
+Nor have I turn’d my back, or hang’d
+
+An arse, for fear of being bang’d.
+
+It was for you I got these harms,
+
+Advent’ring to fetch off your arms.
+
+The blows and drubs I have receiv’d
+
+Have bruis’d my body, and bereav’d
+
+My limbs of strength. Unless you stoop,
+
+And reach your hand to pull me up,
+
+I shall lie here, and be a prey
+
+To those who now are run away.
+That thou shalt not (quoth Hudibras;)
+
+We read the ancients held it was
+
+More honourable far, *servare*
+
+*Civem*, than slay an adversary:
+
+The one we oft to-day have done,
+
+The other shall dispatch anon:
+
+And though th’ art of a different church,
+
+I will not leave thee in the lurch.
+
+This said, he jogg’d his good steed nigher,
+
+And steer’d him gently towards the Squire;
+
+Then bowing down his body, stretch’d
+
+His hand out, and at Ralpho reach’d;
+
+When Trulla, whom he did not mind,
+
+Charg’d him like lightening behind.
+
+She had been long in search about
+
+Magnano’s wound, to find it out;
+
+But could find none, nor where the shot,
+
+That had so startled him, was got:
+
+But having found the worst was past,
+
+She fell to her own work at last,
+
+The pillage of the prisoners,
+
+Which in all feats of arms was hers;
+
+And now to plunder Ralph she flew,
+
+When Hudibras his hard fate drew
+
+To succour him; for, as he bow’d
+
+To help him up, she laid a load
+
+Of blows so heavy, and plac’d so well,
+
+On t’ other side, that down he fell.
+
+Yield, scoundrel base (quoth she,) or die:
+
+Thy life is mine, and liberty:
+
+But if thou think’st I took thee tardy,
+
+And dar’st presume to be so hardy,
+
+To try thy fortune o’er afresh,
+
+I’ll wave my title to thy flesh;
+
+===Chinese===
+
+拿出勇气！这一天终归是我们的；
+
+我们又以征服者的身份，
+
+把阵地和荣誉一并赢了回来：
+
+敌军溃不成军，逃了。
+
+我是说能逃的都逃了；有些
+
+已由这只手送去老家的长眠；
+
+还有些四仰八叉躺在地上，
+
+带着一道道豁开的血口。
+
+连恺撒本人也不敢夸口
+
+说一天赢过两场大捷，
+
+我做到了——我可以讲：今日之内，
+
+我两度 Veni, Vidi, Vici。
+
+只是敌众我寡，他们 *perire*（倒毙）的次数，
+
+我们 *vincere*（克敌）都赶不过来，
+
+倒下之余还大有人
+
+留着补上一刀；
+
+所以趁他们没缓过劲、
+
+没杀回来重演这一局，
+
+快起来，上马：麻利点，
+
+咱们一起盯住他们的动静。
+
+拉尔福道：我若是
+
+还动弹得了，此刻断不会瘫在这儿：
+
+我也不是吓破了胆才掉头，
+
+更不是怕挨棍子才撅着屁股装死。
+
+我是为你才落的这一身伤，
+
+冒险去捡你的兵器来着。
+
+我挨的这些棍棒捶打，
+
+砸伤了身子，也把
+
+四肢的力气夺走了。您若不肯
+
+俯身伸手拉我一把，
+
+我就只能瘫在这儿，给那伙
+
+方才逃跑的人当干粮。
+
+休迪布拉斯道：那倒不至于；
+
+古籍明载，*servare Civem*（救一个公民）
+
+远比杀死一名敌手光荣：
+
+前者今日我们已屡建其功，
+
+后者稍顷自会料理；
+
+况且你我虽宗派不同，
+
+我也不能见死不救。
+
+说罢，他催动良驹，
+
+轻轻拨转，缓缓挨近侍从；
+
+随即俯下身躯，探出
+
+手臂，朝拉尔福够去；
+
+不料特鲁拉正候在背后，
+
+闪电一般冲杀过来——他全然没把她放在心上。
+
+她方才围着马尼亚诺
+
+转了半天，要找出伤口；
+
+却一无所获，也寻不见那颗
+
+把他唬得魂飞的弹丸
+
+究竟去了哪里：
+
+眼见最凶险的已过，
+
+她终于拾起自家的老本行——
+
+一切武功里这桩洗劫俘虏的营生
+
+向来归她；
+
+她正扑向拉尔福打劫，
+
+偏巧休迪布拉斯的厄运
+
+把他牵来救主；他弯腰
+
+去搀之际，她结结实实
+
+的一顿好打，下在后腰另一侧，
+
+把他当场放翻。
+
+投降吧，下贱的恶棍（她道），不然受死：
+
+你的性命归我，自由也归我：
+
+不过你若以为我赢得侥幸，
+
+胆敢不自量力，
+
+要重开一局试试运气，
+
+我可以暂且豁免你这条贱命；
+
+===Original===
+
+Thy arms and baggage, now my right;
+
+And if thou hast the heart to try ’t,
+
+I’ll lend thee back thyself a while,
+
+And once more, for that carcass vile,
+
+Fight upon tick.﻿—Quoth Hudibras,
+
+Thou offer’st nobly, valiant lass,
+
+And I shall take thee at thy word.
+
+First let me rise and take my sword;
+
+That sword which has so oft this day
+
+Through squadrons of my foes made way,
+
+And some to other worlds dispatch’d,
+
+Now with a feeble spinster match’d,
+
+Will blush with blood ignoble stain’d,
+
+By which no honour’s to be gain’d.
+
+But if thou’lt take m’ advice in this,
+
+Consider whilst thou may’st, what ’tis
+
+To interrupt a victor’s course,
+
+B’ opposing such a trivial force:
+
+For if with conquest I come off,
+
+(And that I shall do, sure enough,)
+
+Quarter thou canst not have, nor grace,
+
+By law of arms, in such a case;
+
+Both which I now do offer freely.
+
+I scorn (quoth she) thou coxcomb silly,
+
+(Clapping her hand upon her breech,
+
+To show how much she priz’d his speech,)
+
+Quarter or counsel from a foe;
+
+If thou can’st force me to it, do.
+
+But lest it should again be said,
+
+When I have once more won thy head,
+
+I took thee napping, unprepar’d,
+
+Arm, and betake thee to thy guard.
+This said, she to her tackle fell,
+
+And on the Knight let fall a peal
+
+Of blows so fierce, and press’d so home,
+
+That he retir’d, and follow’d ’s bum.
+
+Stand to ’t (quoth she) or yield to mercy:
+
+It is not fighting arsie-versie
+
+Shall serve thy turn.﻿—This stirr’d his spleen
+
+More than the danger he was in,
+
+The blows he felt, or was to feel,
+
+Although th’ already made him reel.
+
+Honour, despight, revenge and shame,
+
+At once into his stomach came,
+
+Which fir’d it so, he rais’d his arm
+
+Above his head, and rain’d a storm
+
+Of blows so terrible and thick,
+
+As if he meant to hash her quick.
+
+But she upon her truncheon took them,
+
+And by oblique diversion broke them,
+
+Waiting an opportunity
+
+To pay all back with usury,
+
+Which long she fail’d not of; for now
+
+The Knight with one dead-doing blow
+
+Resolving to decide the fight,
+
+And she with quick and cunning slight,
+
+Avoiding it, the force and weight
+
+He charg’d upon it was so great,
+
+As almost sway’d him to the ground.
+
+No sooner she th’ advantage found,
+
+But in she flew; and seconding
+
+With home-made thrust the heavy swing,
+
+She laid him flat upon his side;
+
+And mounting on his trunk astride,
+
+Quoth she, I told thee what would come
+
+===Chinese===
+
+你的兵马辎重，就此归我所有；
+
+你若还有胆子一试，
+
+我可以把你这人暂时出借，
+
+为那副贱皮囊，
+
+再赊账打上一场。——休迪布拉斯道：
+
+姑娘，你开出的条件何等高贵，
+
+我就照单全收。
+
+先容我起身取剑；
+
+这柄剑今日屡屡
+
+在敌阵中开出通路，
+
+送了不少人去往彼岸，
+
+如今配上一个软弱的娘们儿，
+
+染上上不了台面的血污，
+
+实在有损它的体面。
+
+不过你若肯听我良言相劝，
+
+趁还来得及，掂量掂量
+
+拦截一位胜利者的师旅、
+
+只带这点微末兵力，是什么下场：
+
+我一旦凯旋
+
+（这是十拿九稳的），
+
+按兵法军律，你这样的
+
+既休想乞降，也休想蒙恩；
+
+这两样如今我倒可以免费奉送。
+
+我呸（她道），你这蠢公鸡，
+
+（说着往自家屁股上一拍，
+
+以示他的高见值几个大子儿，）
+
+休想从敌人手里讨饶讨主意；
+
+有本事你硬抢去。
+
+不过免得回头我再度
+
+赢下你的人头时，
+
+又有人说我是趁你打盹、
+
+不曾披挂下的手，起来吧，
+
+披挂齐整，摆好你的门户。
+
+说罢，她摆开架势，
+
+朝骑士倾泻起
+
+一阵拳脚，又急又狠，
+
+逼得他连连后退，用屁股开路。
+
+放对呀（她道），不然趁早求饶：
+
+倒退着打仗
+
+可赢不了人。——这话比他身陷的
+
+险境、挨过的和将挨的
+
+棍棒，更捅他的肝火，
+
+尽管那些已打得他东倒西歪。
+
+荣誉、怨毒、复仇和羞恼，
+
+一齐涌进他的胸膛，
+
+把火烧得旺极，他抡起臂膀
+
+高举过头，泼下一阵
+
+又狠又密的乱棒，
+
+存心把她剁成肉酱。
+
+她却用短棍一一接下，
+
+斜势化解来力，
+
+只等一个机会
+
+连本带利一并奉还；
+
+这机会没多久就到：骑士
+
+决意一棒定乾坤，
+
+她身法轻灵，一闪
+
+让过，他倾尽全力
+
+压上的那股狠劲，
+
+差点把自家拽倒在地。
+
+她一得手便欺身直进；
+
+趁着那记力竭的横扫，
+
+补上一记扎实的直捣，
+
+打得他侧身躺平；
+
+随即跨上他的躯干，
+
+她道：我可早告诉过你，
+
+===Original===
+
+Of all thy vapouring, base scum.
+
+Say, will the law of arms allow
+
+I may have grace and quarter now?
+
+Or wilt thou rather break thy word,
+
+And stain thine honour, than thy sword?
+
+A man of war to damn his soul,
+
+In basely breaking his parole;
+
+And when, before the fight, th’ had’st vow’d
+
+To give no quarter in cold blood
+
+Now thou hast got me for a Tartar,
+
+To make me ’gainst my will take quarter;
+
+Why dost not put me to the sword,
+
+But cowardly fly from thy word?
+Quoth Hudibras, The day’s thine own;
+
+Thou and thy stars have cast me down;
+
+My laurels are transplanted now,
+
+And flourish on thy conqu’ring brow:
+
+My loss of honour’s great enough,
+
+Thou need’st not brand it with a scoff:
+
+Sarcasms may eclipse thine own,
+
+But cannot blur my lost renown.
+
+I am not now in Fortune’s power;
+
+He that is down can fall no lower.
+
+The ancient heroes were illustrious
+
+For being benign, and not blustrous,
+
+Against a vanquish’d foe: their swords
+
+Were sharp and trenchant, not their words;
+
+And did in fight but cut work out
+
+T’ employ their courtesies about.
+Quoth she, Although thou hast deserv’d,
+
+Base slubberdegullion, to be serv’d
+
+As thou did’st vow to deal with me,
+
+If thou had’st got the victory;
+
+Yet I shall rather act a part
+
+That suits my fame than thy desert.
+
+Thy arms, thy liberty, beside
+
+All that’s on th’ outside of thy hide,
+
+Are mine by military law,
+
+Of which I will not hate one straw:
+
+The rest, thy life and limbs, once more,
+
+Though doubly forfeit, I restore,
+Quoth Hudibras, It is too late
+
+For me to treat or stipulate:
+
+What thou command’st, I must obey:
+
+Yet those whom I expugn’d to-day
+
+Of thine own party, I let go,
+
+And gave them life and freedom too:
+
+Both dogs and bear, upon their parole,
+
+Whom I took pris’ners in this quarrel.
+
+Quoth Trulla, Whether thou or they
+
+Let one another run away,
+
+Concerns not me: but was’t not thou
+
+That gave Crowdero quarter too?
+
+Crowdero, whom, in irons bound,
+
+Thou basely threw’st into Lob’s pound,
+
+Where still he lies, and with regret
+
+His gen’rous bowels rage and fret.
+
+But now thy carcass shall redeem
+
+And serve to be exchang’d for him.
+This said, the Knight did straight submit,
+
+And laid his weapons at her feet.
+
+Next he disrob’d his gaberdine,
+
+And with it did himself resign.
+
+She took it, and forthwith divesting
+
+The mantle that she wore, said jesting,
+
+Take that, and wear it for my sake;
+
+===Chinese===
+
+你这满嘴大话的贱坯是什么下场。
+
+说吧，如今按兵法军律，
+
+我可有乞降蒙恩的份儿？
+
+还是你宁可背信毁诺、
+
+脏了名声，也不肯脏了宝剑？
+
+堂堂武人出卖灵魂，
+
+下作地背弃降约；
+
+开战前你可是赌过咒，
+
+绝不留情、决不饶命，
+
+如今逮着我这块烫手山芋，
+
+倒逼我违背本意受降；
+
+你怎不干脆一剑把我了结，
+
+倒临阵脱逃了自己的誓言？
+
+休迪布拉斯道：这一天是你的；
+
+你和你的星宿把我掀翻了；
+
+我的桂冠如今移栽，
+
+在你得胜的额头上开得正旺：
+
+我丢的荣誉已经够多，
+
+不必再拿挖苦来戳记：
+
+讥讽抹黑得了你自己，
+
+却抹黑不了我丢掉的名声。
+
+我如今已不在命运的掌心；
+
+跌到谷底的人再跌不高。
+
+古时的英雄所以英名盖世，
+
+正因为他们对败将
+
+宽厚而不咆哮：锋利的是
+
+刀剑，不是舌头；
+
+厮杀不过是替礼数
+
+开出用武之地。
+
+她道：尽管你早就该领受，
+
+下流的草包，你赌咒说
+
+你若得胜要如何摆布我，
+
+如今就照那样子受一遍；
+
+我倒更愿意按配得上我名声的路子做事，
+
+不按你的德行。
+
+你的兵器，你的自由，外加
+
+你皮囊之外的一切，
+
+按军法都归了我，
+
+其中一根草我都不少要：
+
+至于其余——你的性命和四肢，
+
+虽是两度该没，我再饶你一回。
+
+休迪布拉斯道：事到如今，
+
+再讨价还价已属太迟：
+
+你吩咐什么，我只有服从：
+
+不过今日被我降服的
+
+那些你自家阵营的人，我都放了，
+
+还了他们性命和自由：
+
+狗和熊，都凭誓获释，
+
+那是我在这场纠纷里俘获的战利品。
+
+特鲁拉道：你和他们谁
+
+放谁逃命，
+
+与我无关：可你分明也是
+
+饶过克劳德罗的那一个？
+
+克劳德罗，被你上了镣铐，
+
+下作地扔进洛布的畜栏，
+
+至今还躺在那儿，一腔
+
+义肠翻滚、切齿悔恨。
+
+如今你这副皮囊正好去赎他，
+
+顶他的缺把他换出来。
+
+说罢，骑士当即屈服，
+
+把兵器搁在她脚边。
+
+接着又褪下罩袍，
+
+连人一齐交割。
+
+她接过来，随即解下
+
+自家披的斗篷，笑着道：
+
+拿去，看在我的份上穿上；
+
+===Original===
+
+Then threw it o’er his sturdy back,
+
+And as the French, we conquer’d once,
+
+Now give us laws for pantaloons,77
+
+The length of breeches, and the gathers,
+
+Port-cannons, periwigs, and feathers;
+
+Just so the proud insulting lass
+
+Array’d and dighted Hudibras.
+Meanwhile the other champions, yerst
+
+In hurry of the fight disperst,
+
+Arriv’d when Trulla won the day,
+
+To share in th’ honour and the prey,
+
+And out of Hudibras his hide
+
+With vengeance to be satisfy’d;
+
+Which now they were about to pour
+
+Upon him in a wooden show’r;
+
+But Trulla thrust herself between,
+
+And striding o’er his back agen,
+
+She brandish’d o’er her head his sword,
+
+And vow’d they should not break her word:
+
+Sh’ had giv’n him quarter, and her blood
+
+Or theirs should make that quarter good;
+
+For she was bound, by law of arms,
+
+To see him safe from further harms,
+
+In dungeon deep Crowdero, cast
+
+By Hudibras, as yet lay fast;
+
+Where, to the hard and ruthless stones,
+
+His great heart made perpetual moans:
+
+Him she resolv’d that Hudibras
+
+Should ransom, and supply his place.
+This stopp’d their fury, and the basting
+
+Which toward Hudibras was hasting.
+
+They thought it was but just and right
+
+That what she had achiev’d in fight
+
+She should dispose of how she pleas’d;
+
+Crowdero ought to be releas’d:
+
+Nor could that any way be done
+
+So well as this she pitch’d upon:
+
+For who a better could imagine?
+
+This therefore they resolv’d t’ engage in.
+
+The Knight and Squire first they made
+
+Rise from the ground where they were laid;
+
+Then mounted both upon their horses,
+
+But with their faces to the arses;
+
+Orsin led Hudibras’s beast,
+
+And Talgol that which Ralpho prest,
+
+Whom stout Magnano, valiant Cerdon,
+
+And Colon, waited as a guard on;
+
+All ush’ring Trulla in the rear,
+
+With th’ arms of either prisoner.
+
+In this proud order and array
+
+They put themselves upon their way,
+
+Striving to reach th’ enchanted castle,
+
+Where stout Crowdero in durance lay still.
+
+Thither with greater speed than shows
+
+And triumph over conquer’d foes
+
+Do use t’ allow, or than the bears
+
+Or pageants borne before lord mayors
+
+Are wont to use, they soon arriv’d
+
+In order, soldier-like contriv’d;
+
+Still marching in a warlike posture,
+
+As fit for battle as for muster.
+
+The Knight and Squire they first unhorse,
+
+And bending ’gainst the fort their force,
+
+They all advanc’d, and round about
+
+Begirt the magical redoubt.
+
+===Chinese===
+
+随手罩上他结实的脊背，
+
+正如我们当年征服的法国人，
+
+如今反过来给我们立裤子法，77
+
+裤长、打褶、翻边，
+
+假发和翎毛都有章程；
+
+这趾高气扬、得意洋洋的姑娘
+
+也这般给休迪布拉斯穿戴打扮。
+
+与此同时，其余几位好汉——
+
+方才在混战里失散的——
+
+赶到时正遇上特鲁拉大获全胜，
+
+便要分一杯荣誉和虏获，
+
+还要在休迪布拉斯的皮肉上
+
+泄尽这口冤仇；
+
+眼看一场棍棒的
+
+木雨就要当头浇下；
+
+特鲁拉却横身挡在中间，
+
+跨着他的背，
+
+把他的宝剑抡过头顶，
+
+发誓谁也别想叫她食言：
+
+她既饶了此人性命，她的血
+
+或他们的血，就得为这句话作保；
+
+因为按兵法军律她责无旁贷，
+
+须保他不再受更多伤害；
+
+至于休迪布拉斯投进
+
+深牢的克劳德罗，至今还锁得结实：
+
+在那儿，他伟大的心对着
+
+又冷又硬的石头哀鸣不停：
+
+她已拿定主意，由休迪布拉斯
+
+去赎他，顶他的缺。
+
+这一来浇灭了众怒，也拦下了
+
+正朝休迪布拉斯招呼过去的
+
+那顿好打。
+
+众人觉得天公地道：
+
+她在阵前挣来的东西，
+
+自当任凭她处置；
+
+克劳德罗理当释放：
+
+而这份人情再没有比
+
+她选的这条路更稳妥的走法：
+
+谁还能想出更高明的？
+
+于是众口一词，照此办理。
+
+他们先叫骑士和侍从
+
+从躺倒的地上爬起；
+
+随后两人都被扶上马，
+
+只是脸冲着马屁股；
+
+奥辛牵休迪布拉斯的牲口，
+
+塔尔戈尔牵拉尔福骑的那匹，
+
+勇敢的马尼亚诺、塞尔东
+
+和科伦随行押队；
+
+特鲁拉压后押阵，
+
+携着两名俘虏的兵器。
+
+他们便以这威风堂堂的
+
+行列次第开路，
+
+直奔那座魔堡——
+
+勇敢的克劳德罗还被囚在里面。
+
+一行人赶路的脚程，比戏台上
+
+凯旋的仪仗
+
+所能允许的更快，也比市长
+
+大人跟前的斗熊和彩车
+
+惯常的步子更急，不久便抵达，
+
+队列齐整，兵味十足；
+
+一路仍作行军姿态，
+
+既能上阅兵场，也能上战场。
+
+他们先请骑士和侍从下马，
+
+随即合力扑向堡垒，
+
+全军压上，团团
+
+围住那座魔堡。
+
+===Original===
+
+Magnan led up in this adventure,
+
+And made way for the rest to enter;
+
+For he was skilful in black art,
+
+No less than he that built the fort;
+
+And with an iron mace laid flat
+
+A breach, which straight all enter’d at,
+
+And in the wooden dungeon found
+
+Crowdero laid upon the ground.
+
+Him they release from durance base,
+
+Restor’d t’ his fiddle and his case,
+
+And liberty, his thirsty rage
+
+With luscious vengeance to assuage:
+
+For he no sooner was at large,
+
+But Trulla straight brought on the charge,
+
+And in the self-same limbo put
+
+The Knight and Squire where he was shut;
+
+Where leaving them in Hockley i’ th’ Hole,
+
+Their bangs and durance to condole,
+
+Confin’d and conjur’d into narrow
+
+Enchanted mansion to know sorrow,
+
+In the same order and array
+
+Which they advanc’d, they march’d away.
+
+But Hudibras who scorn’d to stoop
+
+To Fortune, or be said to droop,
+
+Cheer’d up himself with ends of verse,
+
+And sayings of philosophers.
+Quoth he, Th’ one half of man, his mind,
+
+Is, sui juris, unconfin’d,
+
+And cannot be laid by the heels,
+
+Whate’er the other moiety feels.
+
+’Tis not restraint or liberty
+
+That makes men prisoners or free;
+
+But perturbations that possess
+
+The mind, or aequanimities.
+
+The whole world was not half so wide
+
+To Alexander, when he cry’d,
+
+Because he had but one to subdue,
+
+As was a paltry narrow tub to
+
+Diogenes, who is not said
+
+(For aught that ever I could read)
+
+To whine, put finger i’ th’ eye, and sob,
+
+Because h’ had ne’er another tub.
+
+The ancients make two sev’ral kinds
+
+Of prowess in heroic minds;
+
+The active, and the passive valiant;
+
+Both which are *pari libra* gallant:
+
+For both to give blows, and to carry,
+
+In fights are equi-necessary:
+
+But in defeats, the passive stout
+
+Are always found to stand it out
+
+Most desp’rately, and to outdo
+
+The active ’gainst the conqu’ring foe.
+
+Though we with blacks and blues are suggill’d,
+
+Or, as the vulgar say, are cudgell’d;
+
+He that is valiant, and dares fight,
+
+Though drubb’d, can lose no honour by’t.
+
+Honour’s a lease for lives to come,
+
+And cannot be extended from
+
+The legal tenant; ’tis a chattel
+
+Not to be forfeited in battle.
+
+If he that in the field is slain,
+
+Be in the bed of honour lain,
+
+He that is beaten may be said
+
+To lie in honour’s truckle-bed.
+
+For as we see th’ eclipsed sun
+
+By mortals is more gaz’d upon,
+
+Than when, adorn’d with all his light,
+
+He shines in serene sky most bright;
+
+===Chinese===
+
+这一场攻坚由马尼亚诺打头，
+
+为众人开出进门的通道；
+
+他深谙黑法术，
+
+不输当年筑堡的那位；
+
+抡起铁锤一气砸平
+
+一道豁口，众人随即鱼贯而入，
+
+在木牢里寻见
+
+克劳德罗，直挺挺躺在地上。
+
+众人把他从下贱的囚禁里放出，
+
+把提琴和琴匣还给他，
+
+还他自由，好叫他干渴的怒火
+
+就着甜美的复仇一解渴：
+
+他这边才得脱身，
+
+特鲁拉那边立刻宣布罪名，
+
+把骑士和侍从扔进
+
+方才关他的同一座牢；
+
+就把他们撂在霍克利坑（Hockley i' th' Hole），
+
+慢慢消受棍伤和禁闭，
+
+被咒拘在这窄小的
+
+魔宅里修习愁苦；
+
+随后众人循着开来的
+
+那套仪仗原班次序，开拔而去。
+
+休迪布拉斯却不肯向
+
+命运屈膝，更不肯让人说蔫了，
+
+拿诗行的断章和哲学家的
+
+格言给自家打气。
+
+他道：人的一半——他的心智——
+
+是 sui juris，自有主权，不受拘管，
+
+任凭另一半如何感受，
+
+也套不上足枷。
+
+叫人成为囚徒或自由身的，
+
+不是捆绑或放开，
+
+而是攫住心灵的
+
+烦乱，或安之若素。
+
+当年亚历山大嚎哭，
+
+只因天下只剩一个可征服，
+
+那时整个世界在他眼里，
+
+还不及第欧根尼眼里
+
+一只破木桶的一半宽敞；
+
+而第欧根尼，据我所读过的
+
+一切记载，都不曾
+
+抽抽搭搭、揉眼抹泪，
+
+为世上再无第二只木桶悲叹。
+
+古人把英雄心智的勇武
+
+分为两品：
+
+主动之勇与被动之勇；
+
+两品 *pari libra*，平分秋色：
+
+因为挥拳与挨拳，
+
+在战阵中缺一不可：
+
+但一逢败绩，被动之勇
+
+总能咬牙撑到底，
+
+远胜主动之勇对付
+
+得胜之敌的本事。
+
+纵然我们被打得青一块紫一块，
+
+用俗话讲，挨了棍子；
+
+只要敢战敢斗，
+
+挨了打也丢不了荣誉。
+
+荣誉是一纸子孙后代的租契，
+
+依法不得从
+
+正主手里夺走；它是动产，
+
+战败也不致充公。
+
+阵亡的人既然算
+
+躺上荣誉的大床，
+
+那挨打的人便可以说
+
+睡在荣誉的吊铺上。
+
+正如日食时候的太阳，
+
+惹得凡人翘首张望，
+
+远胜它披挂着全部光辉
+
+在高天朗照的时候；
+
+===Original===
+
+So valour, in a low estate,
+
+Is most admir’d and wonder’d at.
+Quoth Ralph, How great I do not know
+
+We may by being beaten grow;
+
+But none, that see how here we sit,
+
+Will judge us overgrown with wit.
+
+As gifted brethren, preaching by
+
+A carnal hour-glass, do imply,
+
+Illumination can convey
+
+Into them what they have to say,
+
+But not how much; so well enough
+
+Know you to charge, but not draw off:
+
+For who, without a cap and bauble,
+
+Having subdu’d a bear and rabble,
+
+And might with honour have come off,
+
+Would put it to a second proof?
+
+A politic exploit, right fit
+
+For Presbyterian zeal and wit.
+Quoth Hudibras, That cuckoo’s tone,
+
+Ralpho, thou always harp’st upon.
+
+When thou at any thing would’st rail,
+
+Thou mak’st Presbytery the scale
+
+To take the height on’t, and explain
+
+To what degree it is profane:
+
+Whats’ever will not with (thy what d’ye call)
+
+Thy light jump right, thou call’st synodical;
+
+As if Presbytery were the standard
+
+To size whats’ever ’s to be slander’d.
+
+Dost not remember how this day,
+
+Thou to my beard wast bold to say,
+
+That thou coud’st prove bear-baiting equal
+
+With synods orthodox and legal?
+
+Do if thou canst; for I deny’t,
+
+And dare thee to ’t with all thy light.
+Quoth Ralpho, Truly that is no
+
+Hard matter for a man to do,
+
+That has but any guts in ’s brains,
+
+And could believe it worth his pains;
+
+But since you dare and urge me to it,
+
+You’ll find I’ve light enough to do it.
+Synods are mystical bear-gardens,
+
+Where elders, deputies, churchwardens,
+
+And other members of the court,
+
+Manage the Babylonish sport;
+
+For prolocutor, scribe, and bear-ward,
+
+Do differ only in a mere word;
+
+Both are but sev’ral synagogues
+
+Of carnal men, and bears, and dogs:
+
+Both anti-christian assemblies,
+
+To mischief bent, far as in them lies;
+
+Both stave and tail with fierce contests,
+
+The one with men, the other beasts.
+
+The diff’rence is, the one fights with
+
+The tongue, the other with the teeth;
+
+And that they bait but bears in this,
+
+In th’ other, souls and consciences;
+
+Where Saints themselves are brought to stake
+
+For gospel-light, and conscience’ sake;
+
+Expos’d to Scribes and Presbyters,
+
+Instead of mastiff dogs and curs,
+
+Than whom th’ have less humanity;
+
+For these at souls of men will fly.
+
+This to the prophet did appear,
+
+Who in a vision saw a bear,
+
+Prefiguring the beastly rage
+
+Of church-rule in this latter age:
+
+As is demonstrated at full
+
+===Chinese===
+
+同样，勇武跌到低谷时，
+
+最教人啧啧称奇。
+
+拉尔福道：咱们挨一顿打
+
+能长多少见识，我不敢说；
+
+但凡瞧见我们眼下这副坐姿的，
+
+都不会夸我们聪明过头。
+
+正如蒙恩的弟兄们借一只
+
+凡俗的沙漏讲道，暗示
+
+灵光既能把要讲的道
+
+灌进他们嘴里，
+
+却灌不进分寸；您也一样，
+
+冲锋您内行，收兵您外行：
+
+谁人不戴傻子帽、不带戏耍铃，
+
+降服过一头熊和一群乱民，
+
+本可体面收场，
+
+却偏要再验一遍成色？
+
+好一桩政治妙计，正配
+
+长老会式的热忱与机智。
+
+休迪布拉斯道：拉尔福，
+
+你这张嘴总念这本经。
+
+每逢要骂点什么，
+
+你就拿长老会当量尺，
+
+量它的高低，标定
+
+它渎神到了第几级：
+
+凡是同你那个——那个什么来着——
+
+你的灵光对不上榫的，一概斥为公议派；
+
+仿佛长老会就是公论的标准，
+
+一切该挨骂的都拿它量尺寸。
+
+你可记得今日，
+
+你当着我的胡子放胆说过，
+
+你能证明斗熊与
+
+正统合法的宗教会议半斤八两？
+
+有本事你就证；我不认账，
+
+凭你满身灵光，敢与你对质。
+
+拉尔福道：这实在算不得
+
+什么难事，只消那人
+
+脑髓里还有点脑子，
+
+又信得过这值得费神；
+
+既然您放话激将，
+
+就瞧我有的是灵光。
+
+宗教会议就是玄妙的斗熊场，
+
+长老、代表、教堂执事，
+
+连同议会其余的成员，
+
+操办这巴比伦式的游戏；
+
+主席、书记与熊倌，
+
+不过一字之差；
+
+两边都不过是
+
+凡俗之徒、熊和狗的会堂：
+
+都是反基督的集会，
+
+无恶不作，凡力所能及；
+
+都拿血腥的争斗开场收场，
+
+一边斗人，一边斗兽。
+
+分别只在：一边用
+
+舌头作战，一边用牙齿；
+
+这一边咬的不过是熊，
+
+那一边咬的是灵魂和良心；
+
+那边连圣徒本人也要绑上桩子，
+
+为福音之光的缘故、为良心的缘故；
+
+把他们丢给文士和长老，
+
+顶替獒犬和恶狗，
+
+论人性还不如狗；
+
+因为狗至少不咬人的灵魂。
+
+这事早向先知显明，
+
+他在异象里见到一头熊，
+
+预表这末世教会
+
+辖制的兽性凶焰：
+
+此理早有充分论证，
+
+===Original===
+
+By him that baited the Pope’s bull.78
+
+Bears nat’rally are beasts of prey,
+
+That live by rapine; so do they.
+
+What are their orders, constitutions,
+
+Church-censures, curses, absolutions,
+
+But sev’ral mystic chains they make,
+
+To tie poor Christians to the stake,
+
+And then set heathen officers,
+
+Instead of dogs, about their ears?
+
+For to prohibit and dispense;
+
+To find out or to make offence;
+
+Of hell and heaven to dispose;
+
+To play with souls at fast and loose;
+
+To set what characters they please,
+
+And mulcts on sin or godliness;
+
+Reduce the Church to gospel-order,
+
+By rapine, sacrilege, and murder;
+
+To make Presbytery supreme,
+
+And Kings themselves submit to them;
+
+And force all people, though against
+
+Their consciences, to turn saints;
+
+Must prove a pretty thriving trade,
+
+When Saints monopolists are made:
+
+When pious frauds, and holy shifts,
+
+Are dispensations and gifts,
+
+Their godliness becomes mere ware,
+
+And ev’ry synod but a fair.
+
+Synods are whelps of th’ Inquisition,
+
+A mongrel breed of like pernicion;
+
+And growing up, became the sires
+
+Of scribes, commissioners, and triers;
+
+Whose bus’ness is, by cunning sleight,
+
+To cast a figure for men’s light;
+
+To find, in lines of beard and face,
+
+The physiognomy of grace;
+
+And by the sound and twang of nose,
+
+If all be sound within disclose,
+
+Free from a crack or flaw of sinning,
+
+As men try pipkins by the ringing;
+
+By black caps, underlaid with white,
+
+Give certain guess at inward light.
+
+Which serjeants at the gospel wear,
+
+To make the spiritual calling clear;
+
+The handkerchief about the neck
+
+(Canonical cravat of Smeck,79
+
+From whom the institution came,
+
+When church and state they set on flame,
+
+And worn by them as badges then
+
+Of spiritual warfaring men)
+
+Judge rightly if regeneration
+
+Be of the newest cut in fashion.
+
+Sure ’tis an orthodox opinion,
+
+That grace is founded in dominion.
+
+Great piety consists in pride;
+
+To rule is to be sanctified:
+
+To domineer, and to control,
+
+Both o’er the body and the soul,
+
+Is the most perfect discipline
+
+Of church-rule, and by right divine.
+
+Bel and the Dragon’s chaplains were
+
+More moderate than these by far:
+
+For they (poor knaves) were glad to cheat,
+
+To get their wives and children meat;
+
+But these will not be fobb’d off so;
+
+They must have wealth and power too,
+
+Or else with blood and desolation
+
+===Chinese===
+
+出自那位斗过教皇牯牛的高人。78
+
+熊天性是猛兽，
+
+靠掠夺为生；他们正是。
+
+他们的教规、典章、
+
+教会惩戒、咒诅、赦罪，
+
+无非是打造的种种玄链，
+
+把可怜的基督徒捆上木桩，
+
+再派异教吏员
+
+顶替恶狗，围着他耳边转？
+
+因为要禁止又要豁免；
+
+要嗅出或栽出罪名；
+
+要把地狱和天堂
+
+玩弄于股掌；
+
+要拿灵魂耍套环的把戏；
+
+要随心给人定性，
+
+对罪与敬虔一律罚款；
+
+要用掠夺、渎圣和凶杀，
+
+把教会整顿回福音的秩序；
+
+要叫长老会至尊至上，
+
+连国王也向他们俯首；
+
+要强迫万民违着良心，
+
+一律成圣；
+
+这买卖准保兴隆发达，
+
+只要圣徒当上包买商：
+
+只要虔诚的欺诈、神圣的花招
+
+一概算作特恩和恩赐，
+
+他们的敬虔就成了现货，
+
+每次宗教会议不过一场集市。
+
+宗教会议是宗教裁判所的崽子，
+
+同窝的杂种，一样的歹毒；
+
+长大之后，又繁衍出
+
+文士、委员和审查官做后裔；
+
+这些人的营生，是凭狡黠手法
+
+为世人的灵光起课排盘；
+
+要从胡须和脸的纹路里，
+
+相出恩典的面相；
+
+要凭鼻音的腔调，
+
+验明内里是否健全，
+
+有无罪孽的裂纹暗伤，
+
+好比人们敲瓦罐听声；
+
+要凭白底上衬的黑帽，
+
+确切猜出内里的光。
+
+这帽子由福音的差役佩戴，
+
+好显明属灵的职分；
+
+还有脖子上那方巾
+
+（斯梅克（Smeck）定的法式领巾，79
+
+这典章就打他而来，
+
+当年他们一把火点着了
+
+教会与邦国，
+
+佩它作属灵战士的徽记），
+
+你且公正评评理：重生
+
+是不是当季最新式样。
+
+这确是正统的见解：
+
+恩典建立在权柄之上。
+
+大敬虔就在乎大骄傲；
+
+掌权即是成圣：
+
+要辖制，要管束，
+
+连肉体带灵魂一齐管，
+
+这才是教会治理
+
+最完美的纪律，且出于神权。
+
+彼勒与龙的众祭司
+
+可比这帮人温和多了：
+
+他们（可怜的穷措大）为叫
+
+妻儿吃上肉，甘愿作假；
+
+这帮人可打发不了；
+
+他们要的是财帛兼权势，
+
+不然就要用血与荒芜
+
+===Original===
+
+They’ll tear it out o’ th’ heart o’ th’ nation.
+Sure these themselves from primitive
+
+And Heathen Priesthood do derive,
+
+When butchers were the only clerks,
+
+Elders and presbyters of kirks;
+
+Whose directory was to kill;
+
+And some believe it is so still.
+
+The only diff’rence is, that then
+
+They slaughter’d only beasts, now men.
+
+For then to sacrifice a bullock,
+
+Or now and then a child to Moloch,
+
+They count a vile abomination,
+
+But not to slaughter a whole nation.
+
+Presbytery does but translate
+
+The Papacy to a free state;
+
+A commonwealth of Popery,
+
+Where ev’ry village is a See
+
+As well as Rome, and must maintain
+
+A tithe-pig metropolitan;
+
+Where ev’ry presbyter and deacon
+
+Commands the keys for cheese and bacon;
+
+And ev’ry hamlet’s governed
+
+By ’s Holiness, the church’s head;
+
+More haughty and severe in ’s place,
+
+Than Gregory or Boniface.
+
+Such Church must (surely) be a monster
+
+With many heads: for if we conster
+
+What in th’ Apocalypse we find,
+
+According to th’ apostle’s mind,
+
+’Tis that the whore of Babylon
+
+With many heads did ride upon;
+
+Which heads denote the sinful tribe
+
+Of deacon, priest, lay-elder, scribe.
+Lay-elder, Simeon to Levi,
+
+Whose little finger is as heavy
+
+As loins of patriarchs, prince-prelate,
+
+And bishop-secular. This zealot
+
+Is of a mongrel, diverse kind;
+
+Cleric before, and lay behind;
+
+A lawless linseywoolsey brother,
+
+Half of one order, half another;
+
+A creature of amphibious nature,
+
+On land a beast, a fish in water;
+
+That always preys on grace or sin;
+
+A sheep without, a wolf within.
+
+This fierce inquisitor has chief
+
+Dominion over men’s belief
+
+And manners; can pronounce a saint
+
+Idolatrous or ignorant,
+
+When superciliously he sifts
+
+Through coarsest boulter others’ gifts;
+
+For all men live and judge amiss,
+
+Whose talents jump not just with his.
+
+He’ll lay on gifts with hands, and place
+
+On dullest noddle light and grace,
+
+The manufacture of the kirk.
+
+Those pastors are but th’ handy-work
+
+Of his mechanic paws, instilling
+
+Divinity in them by feeling;
+
+From whence they start up chosen vessels,
+
+Made by contact, as men get measles.
+
+So cardinals, they say, do grope
+
+At th’ other end the new-made pope.80
+Hold, hold, quoth Hudibras; soft fire,
+
+They say, does make sweet malt. Good Squire,
+
+Festina lente, not too fast;
+
+For haste (the proverb says) makes waste.
+
+The quirks and cavils thou dost make
+
+===Chinese===
+
+从民族的胸腔里生生剜走。
+
+这帮人十有八九是从
+
+太古的异教祭司一脉相传，
+
+那时屠夫是唯一的教士，
+
+是教会的长老和监督；
+
+他们的教规手册只一个杀字；
+
+有人信如今仍是如此。
+
+分别只在于：那时
+
+宰的净是牲口，如今宰的是人。
+
+那时献一头牛犊，
+
+偶尔给摩洛献个孩子，
+
+他们便算作十恶不赦，
+
+宰掉整个国家倒不算。
+
+长老会不过是把教皇制
+
+搬进了共和政体；
+
+一场教皇制的共和国，
+
+每个村庄都是教区，
+
+与罗马分庭抗礼，都得供养
+
+一头什一税的猪大主教；
+
+每位长老和执事
+
+都掌管着奶酪和腌肉的钥匙；
+
+每个小村都归
+
+他圣尊——教会之首——治理，
+
+在其位而比格列高利、卜尼法斯
+
+更加倨傲严苛。
+
+这样的教会必定
+
+是多头怪物：因为若照
+
+使徒的本意来解
+
+《启示录》的记载，
+
+巴比伦的大淫妇骑的
+
+正是一头多头兽；
+
+那些头所表的罪裔，
+
+就是执事、祭司、平长老、文士。
+
+平长老，是利未遇见西缅，
+
+小指头比族长、亲王主教
+
+和在俗主教们的腰还粗。这位狂徒
+
+是杂交的另类，
+
+前半截教士，后半截俗人；
+
+一个无法无天的麻经布弟兄，
+
+一半属这教团，一半属那教团；
+
+一种两栖的造物，
+
+在陆是兽，在水是鱼；
+
+专以恩典或罪孽为食；
+
+外面是羊，里头是狼。
+
+这位凶悍的审判官，首要的
+
+权柄就是辖管世人的信仰
+
+和行为；能把一位圣徒
+
+断成拜偶像或无知，
+
+只消他居高临下，用
+
+最粗的筛子筛别人的恩赐；
+
+因为凡恩赐同他的合不上卯的，
+
+人人的生活和判断都不正经。
+
+他能亲手按立恩赐，在
+
+最迟钝的脑袋上安放
+
+光明和恩典，
+
+教会制造的产品。
+
+那些牧者不过是
+
+他机械的爪子的手工，凭
+
+一摸就把神性灌注进去；
+
+由此他们一跃而成拣选的器皿，
+
+一触即染，如同出麻疹。
+
+据说枢机主教们也是在
+
+另一头摸索新出炉的教皇。80
+
+打住，打住，休迪布拉斯道；文火，
+
+俗话说，才能熬出好麦芽。好侍从，
+
+Festina lente，慢慢地快，别太急；
+
+欲速（谚语说的）则不达。
+
+你抖的这些机灵和挑剔
+
+===Original===
+
+Are false, and built upon mistake:
+
+And I shall bring you, with your pack
+
+Of fallacies, t’ elenchi back;
+
+And put your arguments in mood
+
+And figure to be understood.
+
+I’ll force you, by right ratiocination,
+
+To leave your vitilitigation,81
+
+And make you keep to th’ question close,
+
+And argue dialecticos.
+The question then, to state it first,
+
+Is, Which is better, or which worst,
+
+Synods or bears? Bears I avow
+
+To be the worst, and synods thou.
+
+But to make good th’ assertion,
+
+Thou say’st they’re really all one.
+
+If so, not worst; for if th’ are idem
+
+Why then, *tantundem dat tantidem*.
+
+For if they are the same, by course,
+
+Neither is better, neither worse.
+
+But I deny they are the same,
+
+More than a maggot and I am.
+
+That both are animalia
+
+I grant, but not rationalia:
+
+For though they do agree in kind,
+
+Specific difference we find;
+
+And can no more make bears of these,
+
+Than prove my horse is Socrates.
+
+That synods are bear-gardens too,
+
+Thou dost affirm; but I say, No:
+
+And thus I prove it in a word;
+
+Whats’ver assembly’s not impow’r’d
+
+To censure, curse, absolve, and ordain,
+
+Can be no synod: but bear-garden
+
+Has no such pow’r; ergo, ’tis none:
+
+And so thy sophistry’s o’erthrown.
+But yet we are beside the question
+
+Which thou didst raise the first contest on;
+
+For that was, Whether bears are better
+
+Than synod-men? I say, *Negatur*.
+
+That bears are beasts, and synods men,
+
+Is held by all: they’re better then;
+
+For bears and dogs on four legs go,
+
+As beasts, but synod-men on two.
+
+’Tis true, they all have teeth and nails;
+
+But prove that synod-men have tails;
+
+Or that a rugged, shaggy fur
+
+Grows o’er the hide of presbyter;
+
+Or that his snout and spacious ears
+
+Do hold proportion with a bear’s.
+
+A bear’s a savage beast, of all
+
+Most ugly and unnatural
+
+Whelp’d without form, until the dam
+
+Has lick’d it into shape and frame:
+
+But all thy light can ne’er evict,
+
+That ever synod man was lick’d,
+
+Or brought to any other fashion
+
+Than his own will and inclination.
+But thou dost further yet in this
+
+Oppugn thyself and sense; that is,
+
+Thou would’st have presbyters to go
+
+For bears and dogs, and bear-wards too;
+
+A strange chimera of beasts and men,
+
+Made up of pieces heterogene;
+
+Such as in nature never met
+
+In *eodem subjecto* yet.
+
+Thy other arguments are all
+
+Supposures, hypothetical,
+
+That do but beg, and we may chose
+
+Either to grant them, or refuse.
+
+===Chinese===
+
+统统虚假，根基全在误会：
+
+我要带你连同你那一包袱
+
+诡辩，一道打回谬误录；
+
+再把你的论证装进
+
+格式的框子，叫人看得明白。
+
+我要用正当的推理逼你
+
+撇下你那套诉词缠讼，81
+
+叫你紧扣辩题，
+
+按辩证法开讲。
+
+那么先把辩题立起来：
+
+熊与宗教会议，孰优
+
+孰劣？熊劣，
+
+我认；会议劣，你认。
+
+而你要坐实这断言，
+
+便说二者本是一回事。
+
+若真是一回事，便无所谓劣；
+
+因为既是 idem（同一），
+
+*tantundem dat tantidem*，等量必生等量。
+
+既然二者相同，
+
+自然无分高下。
+
+可我否认二者相同，
+
+这话比否认蛆与我相同还难成立。
+
+二者皆属 animalia（动物），
+
+我认；rationalia（理性动物）则不敢恭维：
+
+因为虽然同属一纲，
+
+种差却历历可考；
+
+断不能把会议说成熊，
+
+正如不能证明我的马是苏格拉底。
+
+至于宗教会议也是斗熊场，
+
+你一口咬定；我说不然：
+
+一个字便可证明：
+
+凡集会而无权
+
+惩戒、咒诅、赦罪、按立的，
+
+就算不得宗教会议：而斗熊场
+
+并无这些权柄；所以它不是：
+
+你的诡辩就此倾覆。
+
+不过我们仍旧跑题了，
+
+你最初挑起争端的题面
+
+是：熊是否优于
+
+与会诸公？我说 Negatur，否。
+
+熊是兽，与会者是人，
+
+这是众所公认的；那么人更优；
+
+因为熊和狗四条腿走路，
+
+是兽；与会诸公却是两条腿。
+
+不错，二者都有牙有爪；
+
+但你且证明与会诸公有尾巴；
+
+证明长老皮上
+
+长着又粗又乱的毛；
+
+证明他的口鼻和招风耳
+
+同熊的比例相称。
+
+熊是猛兽，一切兽中
+
+最丑陋、最悖逆天性的，
+
+产下时没有形状，须得
+
+熊母亲把它舔出个模样：
+
+而你的灵光再亮，也证明不了
+
+哪位与会者曾被舔过，
+
+或被舔成过他自己
+
+意愿之外的任何形状。
+
+更有甚者，你在这上头
+
+自打耳光、违背常识；这就是说，
+
+你要长老们
+
+既算熊算狗，又算熊倌；
+
+一具人兽合体的怪物，
+
+由异质部件拼成；
+
+这样的东西，自然界
+
+从未在同一个体上凑齐过。
+
+===Original===
+
+Much thou hast said, which I know when
+
+And where thou stol’st from other men,
+
+Whereby ’tis plain thy light and gifts
+
+Are all but plagiary shifts;
+
+And is the same that Ranter said,
+
+Who, arguing with me, broke my head,
+
+And tore a handful of my beard:
+
+The self-same cavils then I heard,
+
+When, b’ing in hot dispute about
+
+This controversy, we fell out:
+
+And what thou know’st I answer’d then,
+
+Will serve to answer thee agen.
+Quoth Ralpho, Nothing but th’ abuse
+
+Of human learning you produce;
+
+Learning, that cobweb of the brain,
+
+Profane, erroneous, and vain;
+
+A trade of knowledge, as replete
+
+As others are with fraud and cheat;
+
+An art t’ encumber gifts and wit,
+
+And render both for nothing fit;
+
+Makes light unactive, dull, and troubled,
+
+Like little David in Saul’s doublet:
+
+A cheat that scholars put upon
+
+Other men’s reason and their own;
+
+A fort of error, to ensconce
+
+Absurdity and ignorance;
+
+That renders all the avenues
+
+To truth impervious and abstruse,
+
+By making plain things, in debate,
+
+By art, perplex’d, and intricate:
+
+For nothing goes for sense or light
+
+That will not with old rules jump right:
+
+As if rules were not in the schools
+
+Deriv’d from truth, but truth from rules.
+
+This Pagan heathenish invention
+
+Is good for nothing but contention.
+
+For as, in sword and buckler fight,
+
+All blows do on the target light;
+
+So when men argue, the great’st part
+
+O’ th’ contest falls on terms of art,
+
+Until the fustian stuff be spent,
+
+And then they fall to th’ argument.
+Quoth Hudibras, Friend Ralph, thou hast
+
+Out-run the constable at last:
+
+For thou art fallen on a new
+
+Dispute, as senseless as untrue,
+
+But to the former opposite
+
+And contrary as black to white;
+
+Mere disparata;82 that concerning
+
+Presbytery; this, human learning;
+
+Two things s’ averse, they never yet
+
+But in thy rambling fancy met.
+
+But I shall take a fit occasion
+
+T’ evince thee by ratiocination,
+
+Some other time, in place more proper
+
+Than this we’re in; therefore let’s stop here,
+
+And rest our weary’d bones a while,
+
+Already tir’d with other toil.
+
+===Chinese===
+
+你其余的论证全是
+
+假定之词、假设之法，
+
+不过乞题为论，我们尽可
+
+随意认下或驳回。
+
+你说的这一大套，我知道
+
+你是何时何处从别人那里偷来的，
+
+可见你的灵光和恩赐
+
+全是不折不扣的剽窃；
+
+同那位狂热派说的如出一辙，
+
+那人跟我辩论输了，
+
+打破了我的头，
+
+还薅走一把胡子：
+
+当时的那些歪缠我全听过，
+
+为这场争辩我们
+
+吵得不可开交：
+
+而你知道我当时如何回敬，
+
+拿来回敬你，绰绰有余。
+
+拉尔福道：您搬弄的
+
+无非是对人文学的诋毁；
+
+学问，那脑髓里的蛛网，
+
+渎神、谬误而空洞；
+
+一门知识的行当，同
+
+别的行当一样充斥欺瞒；
+
+一门捆住恩赐和才智的手艺，
+
+叫两样东西一齐报废；
+
+叫灵光呆滞、滞重、浑浊，
+
+像小大卫套上扫罗的战袍：
+
+是读书人加在
+
+别人的理性、也加在自家理性上的骗局；
+
+一座谬误的堡垒，专供
+
+荒唐与无知龟缩；
+
+它把通往真理的
+
+一切门径尽数堵死弄玄，
+
+办法是把明明白白的事，一到辩论
+
+就被手艺搅成乱麻：
+
+因为凡不合老规则的，
+
+一概不算理性和光：
+
+仿佛学堂里的规则
+
+不是从真理推来，倒是真理从规则推来。
+
+这项异教邪门的发明，
+
+除吵架外一无是处。
+
+正如剑盾之争，
+
+招招都落在盾上；
+
+世人辩论，十之八九
+
+也耗在行话上，
+
+等这匹粗糙的衣料扯完，
+
+才轮到正题登场。
+
+休迪布拉斯道：拉尔福老友，
+
+你这回可花过了手头的钱：
+
+因为你滑进了另一场
+
+新争端，同样荒谬失实，
+
+却同前一个争端针锋相对，
+
+黑白相反；
+
+纯然 disparata（不相干）；82那一个论的是
+
+长老会，这一个论的是人文学；
+
+两件事如此相克，素来
+
+只在你信马由缰的想象里相逢。
+
+且待我择个良机，
+
+用推理给你上一课，
+
+换个比眼下这地方
+
+更相宜的场合；就此打住吧，
+
+让劳乏的骨头歇一歇，
+
+它们早已被别的苦役拖乏了。
+
+## Part II / 第二部
+===Original===
+
+
+
+===Chinese===
+
+〔第二部〕
+
 ### Canto I / 第一歌
 ===Original===
 
@@ -11426,6 +25784,546 @@ And beat, at least three lengths, the wind.
 把危险、恐惧和仇家甩在身后，
 
 把风甩开至少三个马身。
+
+### An Heroical Epistle of Hudibras to Sidrophel / 休迪布拉斯致西德罗菲尔的英雄书翰
+===Original===
+
+> Ecce iterum Crispinus.
+
+Well! Sidrophel, though ’tis in vain
+
+To tamper with your crazy brain,
+
+Without trepanning of your skull
+
+As often as the moon’s at full,
+
+’Tis not amiss, ere y’ are giv’n o’er,
+
+To try one desp’rate med’cine more:
+
+For where your case can be no worse,
+
+The desperat’st is the wisest course.
+
+Is’t possible that you, whose ears
+
+Are of the tribe of Issachar’s,
+
+And might (with equal reason) either
+
+For merit, or extent of leather,
+
+With William Pryn’s, before they were
+
+Retrench’d and crucify’d, compare,
+
+Shou’d yet be deaf against a noise
+
+So roaring as the public voice?
+
+That speaks your virtues free, and loud,
+
+And openly, in ev’ry crowd,
+
+As loud as one that sings his part
+
+T’ a wheel-barrow or turnip cart,
+
+Or your new nick-nam’d old invention
+
+To cry green hastings with an engine
+
+(As if the vehemence had stunn’d,
+
+And turn your drum-heads with the sound;)
+
+And ’cause your folly’s now no news,
+
+But overgrown, and out of use,
+
+Persuade yourself there’s no such matter,
+
+But that ’tis vanish’d out of nature;
+
+When folly, as it grows in years,
+
+The more extravagant appears;
+
+For who but you could be possest
+
+With so much ignorance, and beast,
+
+That neither all mens’ scorn and hate,
+
+Nor being laugh’d and pointed at,
+
+Nor bray’d so often in a mortar,
+
+Can teach you wholesome sense and nurture;
+
+But (like a reprobate) what course
+
+Soever’s us’d, grow worse and worse?
+
+Can no transfusion of the blood,
+
+That makes fools cattle, do you good?
+
+Nor putting pigs t’ a bitch to nurse,
+
+To turn ’em into mongrel-curs,
+
+Put you into a way, at least,
+
+To make yourself a better beast?
+
+Can all your critical intrigues
+
+Of trying sound from rotten eggs;
+
+Your several new-found remedies
+
+Of curing wounds and scabs in trees;
+
+Your arts of flexing them for claps,
+
+And purging their infected saps;
+
+Recov’ring shankers, crystallines,
+
+And nodes and botches in their rinds,
+
+Have no effect to operate
+
+Upon that duller block, your pate?
+
+But still it must be lewdly bent
+
+To tempt your own due punishment;
+
+And, like your whimsy’d chariots, draw
+
+The boys to course you without law;
+
+As if the art you have so long
+
+Profess’d, of making old dogs young,
+
+In you had virtue to renew
+
+Not only youth, but childhood too.
+
+Can you, that understand all books,
+
+By judging only with your looks,
+
+Resolve all problems with your face,
+
+As others do with *B*’s and *A*’s;
+
+===Chinese===
+
+> 看，克里斯平又来了。（Ecce iterum Crispinus）
+
+好啦！西德罗菲尔，虽说同你那
+
+疯脑筋讲道理纯属白费，
+
+不趁着月圆，
+
+给颅骨开上几个窟窿是不成的，
+
+但趁你还没被彻底放弃，
+
+再试一剂猛药也不算坏：
+
+既然病况已坏无可坏，
+
+最猛的药便是最明的路。
+
+你说可能吗？你这双耳朵
+
+可是以萨迦支派传下的，
+
+论功行赏也好、论皮的面积也好，
+
+都有充分的资格
+
+同威廉·普林的耳朵比一比——
+
+在它们还没被削短、钉上十字之前；
+
+这样一双耳朵，竟会对
+
+公众舆论这么响的雷声充耳不闻？
+
+它正自由而高声地、
+
+当众宣讲你的种种德行，
+
+响得像那位放开嗓门、
+
+给手推车萝卜车配唱的，
+
+或像你那新改了名字的老发明——
+
+装上机关叫卖青豌豆，
+
+（仿佛那嗓门的猛烈
+
+震得你两面鼓膜转了向；）
+
+又因为你的愚蠢如今已不再是新闻，
+
+长过了头、过了时，
+
+你便自欺说没有这回事，
+
+说它已从自然界里绝迹；
+
+殊不知愚蠢年头越久，
+
+越发走得没边；
+
+因为除了你，谁还能
+
+被塞进这么多的无知和兽性，
+
+以致众人的鄙夷憎恶、
+
+被人指着嘲笑、
+
+被人在臼里捣过那么多回，
+
+都教不会你一点正派的规矩；
+
+反倒像个不可救药的坯子，
+
+用什么法子都越治越坏？
+
+输血——就是把傻瓜的血
+
+输给牲口的那种——也救不了你？
+
+把猪崽交给母狗奶大、
+
+把它们带成杂种狗，
+
+至少也该给你指条明路，
+
+教你把自己变好一点的畜生吧？
+
+你那些精细的勾当——
+
+掂听鸡蛋的音声分好坏；
+
+你那些新发现的灵药，
+
+专治树木的伤口和疥疮；
+
+你那给树治梅毒的妙术、
+
+给病树汁排脓的泻法；
+
+收治树皮上的下疳、晶状瘤、
+
+结节和癣疤——
+
+就没有一样能起效
+
+在你那块更钝的木头上，你的脑壳？
+
+它偏偏邪性不改，
+
+非要去撞自家该受的刑罚；
+
+像你那些想入非非的战车，
+
+招得顽童们无法无天地追打；
+
+仿佛你执业多年的
+
+那门返老还童的技艺，
+
+在你身上灵验过了头，
+
+不但还了少年，还倒退回了童年。
+
+你既读遍天下的书，
+
+只消拿眼色一断，
+
+只消拿脸色解题，
+
+像别人拿乙拿甲那样；
+
+===Original===
+
+Unriddle all that mankind knows
+
+With solid bending of your brows;
+
+All arts and sciences advance,
+
+With screwing of your countenance,
+
+And, with a penetrating eye,
+
+Into th’ abstrusest learning pry?
+
+Know more of any trade b’ a hint,
+
+Than those that have been bred up in’t;
+
+And yet have no art, true or false,
+
+To help your own bad naturals?
+
+But still, the more you strive t’ appear,
+
+Are found to be the wretcheder:
+
+For fools are known by looking wise,
+
+As men find woodcocks by their eyes.
+
+Hence ’tis, that ’cause y’ have gain’d o’ th’ college
+
+A quarter share (at most) of knowledge,
+
+And brought in none, but spent repute,
+
+Y’ assume a pow’r as absolute
+
+To judge, and censure, and control,
+
+As if you were the sole Sir Poll;
+
+And saucily pretend to know
+
+More than your dividend comes to.
+
+You’ll find the thing will not be done
+
+With ignorance and face alone;
+
+No, though y’ have purchas’d to your name,
+
+In history, so great a fame;
+
+That now your talents, so well known,
+
+For having all belief out-grown,
+
+That ev’ry strange prodigious tale
+
+Is measur’d by your German scale;
+
+By which the virtuosi try
+
+The magnitude of ev’ry lie,
+
+Cast up to what it does amount,
+
+And place the bigg’st to your account;
+
+That all those stories that are laid
+
+Too truly to you, and those made,
+
+Are now still charg’d upon your score,
+
+And lesser authors nam’d no more.
+
+Alas! that faculty betrays
+
+Those soonest it designs to raise;
+
+And all your vain renown will spoil,
+
+As guns o’ercharg’d the more recoil.
+
+Though he that has but impudence,
+
+To all things has a fair pretence;
+
+And put among his wants but shame
+
+To all the world may lay his claim;
+
+Though you have try’d that nothing’s borne
+
+With greater ease than public scorn,
+
+That all affronts do still give place
+
+To your impenetrable face,
+
+That makes your way through all affairs,
+
+As pigs through hedges creep with theirs;
+
+Yet as ’tis counterfeit and brass,
+
+You must not think ’twill always pass;
+
+For all impostors, when they’re known,
+
+Are past their labour, and undone:
+
+And all the best that can befall
+
+An artificial natural,
+
+Is that which madmen find, as soon
+
+As once they’re broke loose from the moon,
+
+And, proof against her influence,
+
+Relapse to e’er so little sense,
+
+To turn stark fools, and subjects fit
+
+For sport of boys, and rabble wit.
+
+===Chinese===
+
+只消把眉毛沉沉一弯，
+
+便解尽人类所知的一切；
+
+五官一拧，百艺俱进，
+
+又凭一双钻透的眼，
+
+窥进最深奥的学问；
+
+各行手艺听个风声就通，
+
+胜过科班出身的老手；
+
+却偏偏没有一门法术，真假不论，
+
+能救一救你自家坏掉的天性？
+
+可你越挣扎着装高明，
+
+越露出那副可怜相：
+
+因为傻瓜装得再像聪明人，
+
+也像竹鸡藏不住眼睛，一眼被认出。
+
+由此，因为你在学院里
+
+挣了（顶多）四分之一的学问股，
+
+又只带进花光了的名声，
+
+你便僭取绝对的权力，
+
+去裁断、讥评、拿捻一切，
+
+俨然独一份的波尔爵士；
+
+而且放肆地自命懂得
+
+比你的股息多出的一截。
+
+你会发现这事儿光靠
+
+无知加脸皮办不成；
+
+不成，虽说你在史册上
+
+已经挣下了偌大的名头：
+
+如今你的才具已这般出名——
+
+出得叫一切信念望而却步——
+
+以致每个离奇怪诞的故事
+
+都拿你的“德国秤”来称；
+
+学问人们用这杆秤
+
+计量每条谎言的分量，
+
+结算出总数，
+
+把最大宗的记在你账上；
+
+于是那些安在你头上
+
+过于属实的故事，连同捏造的，
+
+如今一概记入你的户名，
+
+小一点的作者再没资格署名。
+
+可叹！这门本事坑起
+
+它想捧的人来最快；
+
+你那点虚名终将泡汤，
+
+像装药过量的炮，装得越满坐得越狠。
+
+话虽如此，谁只要有厚脸皮，
+
+对一切便都有了体面的借口；
+
+谁只要把“羞耻”一项添进匮乏清单，
+
+就有资格向全世界提出主张；
+
+虽说你已试出，没有什么
+
+比公众的嘲笑更容易消受，
+
+一切羞辱见了你那张
+
+水火不进的脸都要让路，
+
+它领着你横行一切场合，
+
+像猪拿鼻子拱过篱笆；
+
+但那张脸既是铜镀的假金，
+
+就别指望永远使得出去；
+
+因为一切骗子一经识破，
+
+便前功尽弃、一败涂地：
+
+而一个装出来的“天生蠢材”
+
+能盼到的最好下场，
+
+也不过是疯子们那种——一旦
+
+从月亮的辖制下挣脱，
+
+任她怎样影响也不为所动，
+
+退回到那么一丁点常识，
+
+便十足变作大傻瓜，正好
+
+给顽童和市井聪明人取乐。
+
+## Part III / 第三部
+===Original===
+
+
+
+===Chinese===
+
+〔第三部〕
 
 ### Canto I / 第一歌
 ===Original===
@@ -28440,16158 +43338,6 @@ And thus perform’d what she design’d.
 
 于是这样兑现了她的设计。
 
-### An Heroical Epistle of Hudibras to Sidrophel / 休迪布拉斯致西德罗菲尔的英雄书翰
-===Original===
-
-> Ecce iterum Crispinus.
-
-Well! Sidrophel, though ’tis in vain
-
-To tamper with your crazy brain,
-
-Without trepanning of your skull
-
-As often as the moon’s at full,
-
-’Tis not amiss, ere y’ are giv’n o’er,
-
-To try one desp’rate med’cine more:
-
-For where your case can be no worse,
-
-The desperat’st is the wisest course.
-
-Is’t possible that you, whose ears
-
-Are of the tribe of Issachar’s,
-
-And might (with equal reason) either
-
-For merit, or extent of leather,
-
-With William Pryn’s, before they were
-
-Retrench’d and crucify’d, compare,
-
-Shou’d yet be deaf against a noise
-
-So roaring as the public voice?
-
-That speaks your virtues free, and loud,
-
-And openly, in ev’ry crowd,
-
-As loud as one that sings his part
-
-T’ a wheel-barrow or turnip cart,
-
-Or your new nick-nam’d old invention
-
-To cry green hastings with an engine
-
-(As if the vehemence had stunn’d,
-
-And turn your drum-heads with the sound;)
-
-And ’cause your folly’s now no news,
-
-But overgrown, and out of use,
-
-Persuade yourself there’s no such matter,
-
-But that ’tis vanish’d out of nature;
-
-When folly, as it grows in years,
-
-The more extravagant appears;
-
-For who but you could be possest
-
-With so much ignorance, and beast,
-
-That neither all mens’ scorn and hate,
-
-Nor being laugh’d and pointed at,
-
-Nor bray’d so often in a mortar,
-
-Can teach you wholesome sense and nurture;
-
-But (like a reprobate) what course
-
-Soever’s us’d, grow worse and worse?
-
-Can no transfusion of the blood,
-
-That makes fools cattle, do you good?
-
-Nor putting pigs t’ a bitch to nurse,
-
-To turn ’em into mongrel-curs,
-
-Put you into a way, at least,
-
-To make yourself a better beast?
-
-Can all your critical intrigues
-
-Of trying sound from rotten eggs;
-
-Your several new-found remedies
-
-Of curing wounds and scabs in trees;
-
-Your arts of flexing them for claps,
-
-And purging their infected saps;
-
-Recov’ring shankers, crystallines,
-
-And nodes and botches in their rinds,
-
-Have no effect to operate
-
-Upon that duller block, your pate?
-
-But still it must be lewdly bent
-
-To tempt your own due punishment;
-
-And, like your whimsy’d chariots, draw
-
-The boys to course you without law;
-
-As if the art you have so long
-
-Profess’d, of making old dogs young,
-
-In you had virtue to renew
-
-Not only youth, but childhood too.
-
-Can you, that understand all books,
-
-By judging only with your looks,
-
-Resolve all problems with your face,
-
-As others do with *B*’s and *A*’s;
-
-===Chinese===
-
-> 看，克里斯平又来了。（Ecce iterum Crispinus）
-
-好啦！西德罗菲尔，虽说同你那
-
-疯脑筋讲道理纯属白费，
-
-不趁着月圆，
-
-给颅骨开上几个窟窿是不成的，
-
-但趁你还没被彻底放弃，
-
-再试一剂猛药也不算坏：
-
-既然病况已坏无可坏，
-
-最猛的药便是最明的路。
-
-你说可能吗？你这双耳朵
-
-可是以萨迦支派传下的，
-
-论功行赏也好、论皮的面积也好，
-
-都有充分的资格
-
-同威廉·普林的耳朵比一比——
-
-在它们还没被削短、钉上十字之前；
-
-这样一双耳朵，竟会对
-
-公众舆论这么响的雷声充耳不闻？
-
-它正自由而高声地、
-
-当众宣讲你的种种德行，
-
-响得像那位放开嗓门、
-
-给手推车萝卜车配唱的，
-
-或像你那新改了名字的老发明——
-
-装上机关叫卖青豌豆，
-
-（仿佛那嗓门的猛烈
-
-震得你两面鼓膜转了向；）
-
-又因为你的愚蠢如今已不再是新闻，
-
-长过了头、过了时，
-
-你便自欺说没有这回事，
-
-说它已从自然界里绝迹；
-
-殊不知愚蠢年头越久，
-
-越发走得没边；
-
-因为除了你，谁还能
-
-被塞进这么多的无知和兽性，
-
-以致众人的鄙夷憎恶、
-
-被人指着嘲笑、
-
-被人在臼里捣过那么多回，
-
-都教不会你一点正派的规矩；
-
-反倒像个不可救药的坯子，
-
-用什么法子都越治越坏？
-
-输血——就是把傻瓜的血
-
-输给牲口的那种——也救不了你？
-
-把猪崽交给母狗奶大、
-
-把它们带成杂种狗，
-
-至少也该给你指条明路，
-
-教你把自己变好一点的畜生吧？
-
-你那些精细的勾当——
-
-掂听鸡蛋的音声分好坏；
-
-你那些新发现的灵药，
-
-专治树木的伤口和疥疮；
-
-你那给树治梅毒的妙术、
-
-给病树汁排脓的泻法；
-
-收治树皮上的下疳、晶状瘤、
-
-结节和癣疤——
-
-就没有一样能起效
-
-在你那块更钝的木头上，你的脑壳？
-
-它偏偏邪性不改，
-
-非要去撞自家该受的刑罚；
-
-像你那些想入非非的战车，
-
-招得顽童们无法无天地追打；
-
-仿佛你执业多年的
-
-那门返老还童的技艺，
-
-在你身上灵验过了头，
-
-不但还了少年，还倒退回了童年。
-
-你既读遍天下的书，
-
-只消拿眼色一断，
-
-只消拿脸色解题，
-
-像别人拿乙拿甲那样；
-
-===Original===
-
-Unriddle all that mankind knows
-
-With solid bending of your brows;
-
-All arts and sciences advance,
-
-With screwing of your countenance,
-
-And, with a penetrating eye,
-
-Into th’ abstrusest learning pry?
-
-Know more of any trade b’ a hint,
-
-Than those that have been bred up in’t;
-
-And yet have no art, true or false,
-
-To help your own bad naturals?
-
-But still, the more you strive t’ appear,
-
-Are found to be the wretcheder:
-
-For fools are known by looking wise,
-
-As men find woodcocks by their eyes.
-
-Hence ’tis, that ’cause y’ have gain’d o’ th’ college
-
-A quarter share (at most) of knowledge,
-
-And brought in none, but spent repute,
-
-Y’ assume a pow’r as absolute
-
-To judge, and censure, and control,
-
-As if you were the sole Sir Poll;
-
-And saucily pretend to know
-
-More than your dividend comes to.
-
-You’ll find the thing will not be done
-
-With ignorance and face alone;
-
-No, though y’ have purchas’d to your name,
-
-In history, so great a fame;
-
-That now your talents, so well known,
-
-For having all belief out-grown,
-
-That ev’ry strange prodigious tale
-
-Is measur’d by your German scale;
-
-By which the virtuosi try
-
-The magnitude of ev’ry lie,
-
-Cast up to what it does amount,
-
-And place the bigg’st to your account;
-
-That all those stories that are laid
-
-Too truly to you, and those made,
-
-Are now still charg’d upon your score,
-
-And lesser authors nam’d no more.
-
-Alas! that faculty betrays
-
-Those soonest it designs to raise;
-
-And all your vain renown will spoil,
-
-As guns o’ercharg’d the more recoil.
-
-Though he that has but impudence,
-
-To all things has a fair pretence;
-
-And put among his wants but shame
-
-To all the world may lay his claim;
-
-Though you have try’d that nothing’s borne
-
-With greater ease than public scorn,
-
-That all affronts do still give place
-
-To your impenetrable face,
-
-That makes your way through all affairs,
-
-As pigs through hedges creep with theirs;
-
-Yet as ’tis counterfeit and brass,
-
-You must not think ’twill always pass;
-
-For all impostors, when they’re known,
-
-Are past their labour, and undone:
-
-And all the best that can befall
-
-An artificial natural,
-
-Is that which madmen find, as soon
-
-As once they’re broke loose from the moon,
-
-And, proof against her influence,
-
-Relapse to e’er so little sense,
-
-To turn stark fools, and subjects fit
-
-For sport of boys, and rabble wit.
-
-===Chinese===
-
-只消把眉毛沉沉一弯，
-
-便解尽人类所知的一切；
-
-五官一拧，百艺俱进，
-
-又凭一双钻透的眼，
-
-窥进最深奥的学问；
-
-各行手艺听个风声就通，
-
-胜过科班出身的老手；
-
-却偏偏没有一门法术，真假不论，
-
-能救一救你自家坏掉的天性？
-
-可你越挣扎着装高明，
-
-越露出那副可怜相：
-
-因为傻瓜装得再像聪明人，
-
-也像竹鸡藏不住眼睛，一眼被认出。
-
-由此，因为你在学院里
-
-挣了（顶多）四分之一的学问股，
-
-又只带进花光了的名声，
-
-你便僭取绝对的权力，
-
-去裁断、讥评、拿捻一切，
-
-俨然独一份的波尔爵士；
-
-而且放肆地自命懂得
-
-比你的股息多出的一截。
-
-你会发现这事儿光靠
-
-无知加脸皮办不成；
-
-不成，虽说你在史册上
-
-已经挣下了偌大的名头：
-
-如今你的才具已这般出名——
-
-出得叫一切信念望而却步——
-
-以致每个离奇怪诞的故事
-
-都拿你的“德国秤”来称；
-
-学问人们用这杆秤
-
-计量每条谎言的分量，
-
-结算出总数，
-
-把最大宗的记在你账上；
-
-于是那些安在你头上
-
-过于属实的故事，连同捏造的，
-
-如今一概记入你的户名，
-
-小一点的作者再没资格署名。
-
-可叹！这门本事坑起
-
-它想捧的人来最快；
-
-你那点虚名终将泡汤，
-
-像装药过量的炮，装得越满坐得越狠。
-
-话虽如此，谁只要有厚脸皮，
-
-对一切便都有了体面的借口；
-
-谁只要把“羞耻”一项添进匮乏清单，
-
-就有资格向全世界提出主张；
-
-虽说你已试出，没有什么
-
-比公众的嘲笑更容易消受，
-
-一切羞辱见了你那张
-
-水火不进的脸都要让路，
-
-它领着你横行一切场合，
-
-像猪拿鼻子拱过篱笆；
-
-但那张脸既是铜镀的假金，
-
-就别指望永远使得出去；
-
-因为一切骗子一经识破，
-
-便前功尽弃、一败涂地：
-
-而一个装出来的“天生蠢材”
-
-能盼到的最好下场，
-
-也不过是疯子们那种——一旦
-
-从月亮的辖制下挣脱，
-
-任她怎样影响也不为所动，
-
-退回到那么一丁点常识，
-
-便十足变作大傻瓜，正好
-
-给顽童和市井聪明人取乐。
-
-### Canto I / 第一歌
-===Original===
-
-Sir Hudibras his passing worth,
-
-The manner how he sallied forth,
-
-His arms and equipage are shown;
-
-His horse’s virtues, and his own.
-
-Th’ adventure of the Bear and Fiddle
-
-Is sung, but breaks off in the middle.
-When civil dudgeon5 first grew high,
-
-And men fell out they knew not why;
-
-When hard words, jealousies, and fears,
-
-Set folks together by the ears,
-
-And made them fight, like mad or drunk,
-
-For dame Religion as for punk;
-
-Whose honesty they all durst swear for,
-
-Though not a man of them knew wherefore;
-
-When gospel-trumpeter, surrounded
-
-With long-ear’d rout, to battle sounded,
-
-And pulpit, drum ecclesiastick,
-
-Was beat with fist, instead of a stick;
-
-Then did Sir Knight abandon dwelling,
-
-And out he rode a colonelling.
-
-A wight he was, whose very sight would
-
-Entitle him Mirror of Knighthood;
-
-That never bent his stubborn knee
-
-To any thing but chivalry;
-
-Nor put up blow, but that which laid
-
-Right worshipful on shoulder-blade:
-
-Chief of domestic knights and errant,
-
-Either for cartel or for warrant;
-
-Great on the bench, great in the saddle,
-
-That could as well bind o’er, as swaddle:6
-
-Mighty he was at both of these,
-
-And styl’d of war, as well as peace.
-
-(So some rats, of amphibious nature,
-
-Are either for the land or water.)
-
-But here our authors make a doubt
-
-Whether he were more wise, or stout.
-
-Some hold the one, and some the other;
-
-But howsoe’er they make a pother,
-
-The diff’rence was so small, his brain
-
-Outweigh’d his rage but half a grain;
-
-Which made some take him for a tool,
-
-That knaves do work with, call’d a fool.
-
-And offer to lay wagers that
-
-As Montaigne, playing with his cat,7
-
-Complains she thought him but an ass,
-
-Much more she would Sir Hudibras;
-
-(For that’s the name our valiant Knight
-
-To all his challenges did write.)
-
-But they’re mistaken very much;
-
-’Tis plain enough he was no such.
-
-We grant, although he had much wit,
-
-H’ was very shy of using it;
-
-As being loth to wear it out,
-
-And therefore bore it not about;
-
-Unless on holy-days, or so,
-
-As men their best apparel do.
-
-Beside, ’tis known he could speak Greek
-
-As naturally as pigs squeak:
-
-That Latin was no more difficile,
-
-Than to a blackbird ’tis to whistle.
-
-Being rich in both, he never scanted
-
-His bounty unto such as wanted:
-
-But much of either would afford
-
-To many, that had not one word.
-
-For Hebrew roots, although they’re found
-
-===Chinese===
-
-休迪布拉斯爵士超群的身价，
-
-他如何开拔出征的方式，
-
-他的兵甲与行头，一一呈现；
-
-他的坐骑与他本人的德行。
-
-熊与提琴的冒险
-
-有歌为证，但唱到一半便断。
-
-当内讧的怨气5初初高涨，
-
-人们翻了脸，却不知为的哪桩；
-
-当恶言、猜忌和恐慌
-
-挑得街坊邻里捉对厮吵，
-
-教他们像疯子醉汉一样开打，
-
-为宗教夫人，如同为窑姐儿争风；
-
-她的贞操人人敢打包票，
-
-尽管没有一个说得上门道；
-
-当福音的号手，被一伙
-
-长耳朵的信众围在当中，吹响冲锋号，
-
-布道坛这面教会的战鼓，
-
-捱的不是鼓槌，而是拳头；
-
-骑士老爷这才弃家出走，
-
-骑马上任，干起了上校。
-
-这一位爷，光凭一副长相
-
-就当得起“骑士道的镜子”的尊号；
-
-他那对倔强的膝盖
-
-从来只向骑士之道弯；
-
-他受下的打击也只有一种：
-
-端端正正、可敬可仰地落在肩胛骨上：
-
-他是居家骑士兼游侠骑士的双料首领，
-
-递战书也递拘票，样样在行；
-
-法官席上他是大人物，马鞍上也是，
-
-既会具结拿人，也会襁褓裹婴：6
-
-这两样他都是好手，
-
-文的头衔、武的头衔一肩挑。
-
-（正如有些老鼠天生两栖，
-
-陆上也行，水中也行。）
-
-但说到此处，我们的作者们起了争执：
-
-他到底更智，还是更勇。
-
-有人主这头，有人主那头；
-
-可任凭他们怎样聒噪，
-
-差别微乎其微：他的脑子
-
-比他的火气只重半格令；
-
-于是有人把他当作一件家什，
-
-专供骗子驱使的，名为傻子。
-
-还有人要打赌说：正如蒙田
-
-同他的猫玩耍时抱怨，7
-
-猫只把他当头驴；
-
-对休迪布拉斯爵士，猫只会更瞧不上；
-
-（休迪布拉斯，正是我们这位勇敢的骑士
-
-下一切战书时的落款。）
-
-但他们大错特错；
-
-明摆着他并非那种人。
-
-我们承认，他虽满腹机智，
-
-却非常吝于动用；
-
-生怕把它磨损坏了，
-
-所以平日从不随身携带；
-
-除非逢着圣日节庆，
-
-才像人们穿出最好衣裳那样取出。
-
-再者，谁都知道他希腊语说得好，
-
-同猪叫一样自然：
-
-拉丁语于他也不算难事，
-
-不过像乌鸫打口哨。
-
-两样他都很富有，所以从不吝惜
-
-周济两样都缺的人：
-
-出手大方，恩惠均沾，
-
-给许多一字不识的人送去许多。
-
-至于希伯来语的“词根”——虽说这路货
-
-===Original===
-
-To flourish most in barren ground,
-
-He had such plenty, as suffic’d
-
-To make some think him circumcis’d;8
-
-And truly so, he was, perhaps,
-
-Not as a proselyte, but for claps.
-He was in logic a great critic,
-
-Profoundly skill’d in analytic;9
-
-He could distinguish, and divide
-
-A hair ’twixt south, and south-west side;
-
-On either which he would dispute,
-
-Confute, change hands, and still confute.
-
-He’d undertake to prove, by force
-
-Of argument, a man’s no horse;
-
-He’d prove a buzzard is no fowl,
-
-And that a lord may be an owl,
-
-A calf an alderman, a goose a justice,
-
-And rooks committee-men and trustees.
-
-He’d run in debt by disputation,
-
-And pay with ratiocination.
-
-All this by syllogism, true
-
-In mood and figure he would do.
-
-For Rhetoric, he could not ope
-
-His mouth, but out there flew a trope:
-
-And when he happen’d to break off
-
-I’ th’ middle of his speech, or cough,
-
-H’ had hard words, ready to show why,
-
-And tell what rules he did it by:
-
-Else, when with greatest art he spoke,
-
-You’d think he talk’d like other folk:
-
-For all a rhetorician’s rules
-
-Teach nothing but to name his tools.
-
-But, when he pleas’d to show’t, his speech,
-
-In loftiness of sound was rich;
-
-A Babylonish dialect,10
-
-Which learned pedants much affect.
-
-It was a parti-colour’d dress
-
-Of patch’d and pie-bald languages;
-
-’Twas English cut on Greek and Latin,
-
-Like fustian heretofore on satin;
-
-It had an odd promiscuous tone,
-
-As if h’ had talk’d three parts in one;
-
-Which made some think, when he did gabble,
-
-Th’ had heard three labourers of Babel;
-
-Or Cerberus himself pronounce11
-
-A leash of languages at once.
-
-This he as volubly would vent
-
-As if his stock would ne’er be spent;
-
-And truly, to support that charge,
-
-He had supplies as vast and large:
-
-For he could coin, or counterfeit
-
-New words, with little or no wit:
-
-Words so debas’d and hard, no stone
-
-Was hard enough to touch them on:
-
-And when with hasty noise he spoke ’em,
-
-The ignorant for current took ’em;
-
-That had the orator, who once12
-
-Did fill his mouth with pebble stones
-
-When he harangu’d, but known his phrase
-
-He would have us’d no other ways.
-
-In Mathematicks he was greater
-
-Than Tycho Brahe,13 or Erra Pater:
-
-For he, by geometric scale,
-
-Could take the size of pots of ale;
-
-Resolve, by sines and tangents straight,
-
-If bread or butter wanted weight,
-
-And wisely tell what hour o’ th’ day
-
-The clock does strike, by algebra.
-
-===Chinese===
-
-专爱在贫瘠的土里开花——
-
-他囤得如此充足，充足得
-
-教有些人疑心他行过割礼；8
-
-说真的，他也许真行过，
-
-不过不算皈依，只算防梅疮。
-
-逻辑一门，他是大批评家，
-
-精研分析法，造诣极深；9
-
-他能把一根头发
-
-从南面到西南面剖成两半；
-
-无论哪一半他都肯辩，
-
-驳倒，换边，再驳倒。
-
-他敢承接这样的业务：靠论证的
-
-力量，证明人不是马；
-
-证明鹞鹰不算飞禽，
-
-贵族老爷可以是一只猫头鹰，
-
-小牛可以做市府参事，母鹅做治安法官，
-
-秃鼻乌鸦做委员和受托人。
-
-他靠争论赊账过日子，
-
-拿推理来抵账。
-
-这一切他都用三段论办成，
-
-格式务必严整。
-
-至于修辞学，他一开嘴，
-
-必有一个比喻飞出：
-
-倘若话说到一半，他忽然
-
-打住或咳嗽，
-
-他自有现成的术语说明缘由，
-
-指出这是依了哪条规则；
-
-不然，他说话时哪怕使足艺术，
-
-听着也同常人无异：
-
-因为修辞学家的一切规则，
-
-只教会人报出工具的名目。
-
-但他高兴露一手的时候，那谈吐，
-
-音调上便气象堂皇；
-
-一口巴别式的方言，10
-
-深受博学书生的钟爱。
-
-那是一袭花布衣裳，
-
-由打补丁、杂色的语言缝成；
-
-那是照希腊文拉丁文的裁式
-
-裁出的英文，正如从前
-
-粗斜纹布蒙在缎子上；
-
-音调古怪而混杂，
-
-仿佛一张嘴同时说三方话；
-
-以致有人听他哇里哇啦，
-
-只当撞见了三个巴别工地上的小工；
-
-或是刻耳柏洛斯本尊，11
-
-一口气宣诵三国的言语。
-
-他滔滔不绝地挥霍，
-
-好像存货永不枯竭；
-
-说真的，要撑住这份排场，
-
-他的补给也的确雄厚：
-
-因为他能够铸造、伪造
-
-新词，几乎不费一点机智：
-
-那些词低劣生硬到，
-
-再硬的砥石也磨它们不动：
-
-他急促地一嚷，
-
-无知的人便当真钱收下；
-
-当年那位演说家，12
-
-演说时满嘴含着卵石，
-
-若是领教过他的词章，
-
-保准另换一套办法。
-
-数学一道，他比
-
-第谷·布拉赫13或埃拉·佩特还高明：
-
-因为他能拿几何比例尺
-
-量出酒壶里麦酒的尺寸；
-
-能凭正弦正切，当场判定
-
-面包黄油够不够秤，
-
-还能用代数聪明地算出
-
-时钟敲的是几点钟。
-
-===Original===
-
-Beside, he was a shrewd philosopher,
-
-And had read ev’ry text and gloss over
-
-Whate’er the crabbed’st author hath,
-
-He understood b’ implicit faith:
-
-Whatever sceptic could inquire for,14
-
-For ev’ry why he had a wherefore;
-
-Knew more than forty of them do,
-
-As far as words and terms could go.
-
-All which he understood by rote,
-
-And, as occasion serv’d, would quote:
-
-No matter whether right or wrong,
-
-They might be either said or sung.
-
-His notions fitted things so well,
-
-That which was which he could not tell;
-
-But oftentimes mistook the one
-
-For th’ other, as great clerks have done.
-
-He could reduce all things to acts,15
-
-And knew their natures by abstracts;
-
-Where entity and quiddity,
-
-The ghosts of defunct bodies fly;
-
-Where truth in person does appear,16
-
-Like words congeal’d in northern air.17
-
-He knew what’s what, and that’s as high
-
-As metaphysic wit can fly.
-
-In school-divinity as able
-
-As he that hight, Irrefragable;18
-
-A second Thomas, or, at once,
-
-To name them all, another Dunce:19
-
-Profound in all the nominal
-
-And real ways, beyond them all;
-
-For he a rope of sand could twist
-
-As tough as learned Sorbonist;20
-
-And weave fine cobwebs, fit for skull
-
-That’s empty when the moon is full;
-
-Such as take lodgings in a head
-
-That’s to be let unfurnished.
-
-He could raise scruples dark and nice,
-
-And after solve ’em in a trice;
-
-As if Divinity had catch’d
-
-The itch on purpose to be scratch’d;
-
-Or, like a mountebank, did wound
-
-And stab herself with doubts profound,
-
-Only to show with how small pain
-
-The sores of Faith are cur’d again;
-
-Although by woeful proof we find
-
-They always leave a scar behind.
-
-He knew the seat of Paradise,21
-
-Could tell in what degree it lies;
-
-And, as he was dispos’d, could prove it,
-
-Below the moon, or else above it:
-
-What Adam dreamt of, when his bride
-
-Came from her closet in his side:
-
-Whether the devil tempted her
-
-By a High Dutch interpreter;22
-
-If either of them had a navel:23
-
-Who first made music malleable:24
-
-Whether the serpent, at the fall,
-
-Had cloven feet, or none at all.
-
-All this without a gloss or comment,
-
-He could unriddle in a moment,
-
-In proper terms, such as men smatter
-
-When they throw out, and miss the matter.
-For his religion, it was fit
-
-To match his learning and his wit:
-
-’Twas Presbyterian true blue;
-
-For he was of that stubborn crew
-
-Of errant saints, whom all men grant
-
-===Chinese===
-
-再者，他还是位精明的哲学家，
-
-通读了每一条正文和注疏；
-
-最艰深的作者写的无论什么，
-
-他都凭“默信”全盘领会：
-
-怀疑论者所能探问的一切，14
-
-每一个“为什么”他都有“因为所以”；
-
-论学问，胜过他们四十个，
-
-远到言辞和术语能达到的地方。
-
-这一切他都死记硬背，
-
-逢着场合便引上一段：
-
-对错一概不论，
-
-念也行，唱也行。
-
-他的概念同事物咬合得那样好，
-
-好到他分不清哪个是哪个；
-
-常常认错了甲乙，
-
-大学问家也免不了这个。
-
-他能把万物还原为“实现”，15
-
-凭“抽象”通晓万物的本性；
-
-在那里，“实体”和“本质”
-
-这两缕死躯体的鬼魂飞翔；
-
-在那里，真理亲自现身，16
-
-像北方空气里冻凝的字句。17
-
-他知道“什么是什么是”，
-
-这已是玄学智慧飞到的顶点。
-
-论经院神学，他的本事
-
-不让那位号称“驳不倒”的博士；18
-
-是第二个托马斯，或者，干脆
-
-一笔全算——又一个“蠢博士”：19
-
-唯名、实两路，路路精通，
-
-把前人尽数甩在身后；
-
-因为他搓的沙绳，
-
-同饱学的索邦博士搓的一样结实；20
-
-他织的蛛网精美，正好配
-
-月圆时空空如也的脑壳；
-
-正好在“招租、不带家具”
-
-的脑袋里包膳宿。
-
-他能挑起幽深精微的疑窦，
-
-转眼又把它一一化解；
-
-仿佛神学特意染上了疥疮，
-
-好让人括个痛快；
-
-又像江湖郎中，亲手拿深奥的
-
-疑问给信仰划口子捅刀子，
-
-只为表演信仰的疮伤
-
-复元得多么不费疼；
-
-虽然惨痛的经验告诉我们，
-
-它总会留下一块疤。
-
-他知道乐园坐落在哪方，21
-
-说得出它处的纬度；
-
-而且看他高兴，能证明它
-
-在月下，或在月上：
-
-亚当的新娘从他肋旁的
-
-小间里走出来时，他做了什么梦：
-
-魔鬼诱骗她时，用的是不是
-
-高地德语的通译；22
-
-他们两位有没有肚脐：23
-
-是谁先把音乐做成了锤子：24
-
-堕落时那条蛇
-
-到底有没有偶蹄。
-
-这一切，不消注疏帮忙，
-
-他当场便能破解，
-
-用的全是行话——正如人们
-
-信口开河、答非所问时的那种。
-
-===Original===
-
-To be the true church militant;
-
-Such as do build their faith upon
-
-The holy text of pike and gun;
-
-Decide all controversies by
-
-Infallible artillery;
-
-And prove their doctrine orthodox
-
-By apostolic blows and knocks;
-
-Call fire and sword and desolation,
-
-A godly thorough reformation,
-
-Which always must be carried on,
-
-And still be doing, never done:
-
-As if religion were intended
-
-For nothing else but to be mended.
-
-A sect, whose chief devotion lies
-
-In odd perverse antipathies;
-
-In falling out with that or this,
-
-And finding somewhat still amiss;
-
-More peevish, cross, and splenetick,
-
-Than dog distract, or monkey sick.
-
-That with more care keep holy-day
-
-The wrong, than others the right way;
-
-Compound for sins they are inclin’d to,
-
-By damning those they have no mind to:
-
-Still so perverse and opposite,
-
-As if they worshipp’d God for spite.
-
-The self-same thing they will abhor
-
-One way, and long another for.
-
-Free-will they one way disavow;
-
-Another, nothing else allow.
-
-All piety consists therein
-
-In them, in other men all sin.
-
-Rather than fail, they will decry
-
-That which they love most tenderly;
-
-Quarrel with minc’d-pies, and disparage
-
-Their best and dearest friend, plum-porridge.
-
-Fat pig and goose itself oppose,
-
-And blaspheme custard through the nose.
-
-Th’ apostles of this fierce religion,
-
-Like Mahomet’s, were ass and widgeon;25
-
-To whom our Knight, by fast instinct
-
-Of wit and temper, was so linkt,
-
-As if hypocrisy and nonsense
-
-Had got th’ advowson of his conscience.
-Thus was he gifted and accouter’d;
-
-We mean on th’ inside, not the outward;
-
-That next of all we shall discuss:
-
-Then listen, Sirs, it follows thus:
-
-His tawny beard was th’ equal grace
-
-Both of his wisdom and his face;
-
-In cut and dye so like a tile,
-
-A sudden view it would beguile:
-
-The upper part thereof was whey;
-
-The nether, orange mix’d with grey.
-
-This hairy meteor did denounce
-
-The fall of sceptres and of crowns;
-
-With grisly type did represent
-
-Declining age of government;
-
-And tell with hieroglyphick spade,
-
-Its own grave and the state’s were made.
-
-Like Samson’s heart-breakers, it grew
-
-In time to make a nation rue;
-
-Though it contributed its own fall,
-
-To wait upon the publick downfall:
-
-It was monastick, and did grow
-
-In holy orders by strict vow;26
-
-Of rule as sullen and severe
-
-As that of rigid Cordelier.
-
-’Twas bound to suffer persecution
-
-===Chinese===
-
-公认是正牌的战斗教会；
-
-那路人马把信仰建立在
-
-长枪火枪的圣经正文上；
-
-用万无一失的炮兵
-
-裁决一切争端；
-
-拿使徒式的拳脚
-
-证明自家教义的正统；
-
-把火与剑与生灵涂炭
-
-称作敬神的彻底改革，
-
-这改革必须永远进行，
-
-永远在路上，永远没个完：
-
-仿佛宗教被造出来，
-
-就专为着返修。
-
-这教派的主要虔诚，
-
-全用在种种别扭的憎恶上；
-
-一会儿同这个翻脸，一会儿同那个
-
-翻脸，永远能挑出错处；
-
-比发疯的狗、害病的猴
-
-还要乖张、拧巴、爱生气。
-
-过节偏不走正道，比人家走正道
-
-还要上心三分；
-
-用咒骂自己不想犯的罪，
-
-来抵偿自己想犯的罪：
-
-处处对着干，
-
-仿佛敬上帝专为怄气。
-
-同一样东西，从这边看
-
-憎恶，从那边看眼馋。
-
-意志自由，一头不认；
-
-另一头，除了宿命什么都不认。
-
-一切敬虔，在他们算数，
-
-在别人全是罪。
-
-走投无路时，连他们最疼爱的
-
-东西也肯糟践；
-
-同碎肉饼过不去，
-
-诋毁他们最好最亲的朋友——李子粥。
-
-抵制肥猪肥鹅本身，
-
-捂着鼻子咒骂蛋奶糕。
-
-这门凶猛宗教的使徒们，
-
-同穆罕默德的一样，是驴和鹅；25
-
-我们的骑士凭天性里
-
-那点机灵和脾气，同他们
-
-拴得死紧，仿佛伪善和胡话
-
-买通了他良心的圣职推荐权。
-
-他的天资与配备便是如此；
-
-说的是里子，不是外包装；
-
-外包装我们接着就来检阅：
-
-请听，诸君，下文便是：
-
-他那部黄褐色的胡须，同他的智慧
-
-和他的脸面相得益彰；
-
-修剪与染色酷似一片瓦，
-
-猛一瞧简直能骗过人：
-
-上半截是乳清色；
-
-下半截，橙黄掺灰。
-
-这部毛茸茸的彗星，预告了
-
-权杖和王冠的陨落；
-
-用狰狞的表征，预示了
-
-政府的老朽将倾；
-
-并拿一把象形的铁锹，宣告
-
-自家的坟和国家的坟都已掘好。
-
-像参孙那把揪心的头发，它日长夜大，
-
-终有一天要叫一个国家后悔；
-
-虽然它主动献出自家的倒台，
-
-好去随驾国家的倒台：
-
-它是修道院的产物，凭严誓26
-
-长在圣品班里；
-
-戒规阴沉严苛，
-
-赛过铁面方济各。
-
-它注定要受逼迫
-
-===Original===
-
-And martyrdom with resolution;
-
-T’ oppose itself against the hate
-
-And vengeance of th’ incensed state;
-
-In whose defiance it was worn,
-
-Still ready to be pull’d and torn;
-
-With red-hot irons to be tortur’d;
-
-Revil’d, and spit upon, and martyr’d.
-
-Maugre all which, ’twas to stand fast
-
-As long as monarchy should last;
-
-But when the state should hap to reel,
-
-’Twas to submit to fatal steel,
-
-And fall, as it was consecrate,
-
-A sacrifice to fall of state;
-
-Whose thread of life the fatal sisters
-
-Did twist together with its whiskers,
-
-And twine so close, that Time should never,
-
-In life or death, their fortunes sever;
-
-But with his rusty sickle mow
-
-Both down together at a blow.
-
-So learned Taliacotius27 from
-
-The brawny part of porter’s bum
-
-Cut supplemental noses, which
-
-Would last as long as parent breech;
-
-But when the date of nock was out,
-
-Off dropp’d the sympathetic snout.
-His back, or rather burthen, show’d,
-
-As if it stoop’d with its own load:
-
-For as Aeneas28 bore his sire
-
-Upon his shoulders thro’ the fire,
-
-Our Knight did bear no less a pack
-
-Of his own buttocks on his back;
-
-Which now had almost got the upper-
-
-Hand of his head, for want of crupper.
-
-To poise this equally, he bore
-
-A paunch of the same bulk before;
-
-Which still he had a special care
-
-To keep well-cramm’d with thrifty fare;
-
-As white-pot, butter-milk, and curds,
-
-Such as a country-house affords;
-
-With other vittle, which anon
-
-We farther shall dilate upon,
-
-When of his hose we come to treat,
-
-The cupboard where he kept his meat.
-His doublet was of sturdy buff,
-
-And though not sword, yet cudgel-proof;
-
-Whereby ’twas fitter for his use,
-
-Who fear’d no blows, but such as bruise.
-His breeches were of rugged woollen,
-
-And had been at the siege of Bullen;
-
-To old king Harry so well known,
-
-Some writers held they were his own.
-
-Thro’ they were lin’d with many a piece
-
-Of ammunition bread and cheese,
-
-And fat black-puddings, proper food
-
-For warriors that delight in blood.
-
-For, as we said, he always chose
-
-To carry vittle in his hose,
-
-That often tempted rats and mice
-
-The ammunition to surprise:
-
-And when he put a hand but in
-
-The one or t’ other magazine,
-
-They stoutly in defence on’t stood,
-
-And from the wounded foe drew blood;
-
-And till th’ were storm’d and beaten out,
-
-Ne’er left the fortify’d redoubt.
-
-And though knights-errant, as some think,
-
-Of old did neither eat nor drink,
-
-===Chinese===
-
-而且视殉道如常、决不动摇；
-
-要顶着震怒的国家的
-
-仇恨与报复，昂然而立；
-
-它就是顶着这份威风蓄下的，
-
-随时备好叫人拔、叫人撕；
-
-备好捱红烙铁的烤炙；
-
-备好捱骂、捱啐、殉道。
-
-尽管如此，它立志站牢，
-
-王权一日不倒一日不倒；
-
-可一旦国家晃了根基，
-
-它便听凭钢刀收去，
-
-作为献祭的牺牲倒下——
-
-它原是为国家之倒而祝圣的；
-
-命运三姐妹把国家
-
-同它的须髯捻在同一股线里，
-
-捻得这样紧，叫时间无论生死
-
-都拆不开两家的气数；
-
-只等他那把锈镰一挥，
-
-两颗头一齐落地。
-
-正如有学问的塔利亚科修斯27
-
-从脚夫屁股的筋肉上
-
-削下移植的鼻子，存活期
-
-同亲本的那条裤子一样长；
-
-可屁股的死期一到，
-
-那条同感应的鼻子应声脱落。
-
-他的背，不如说他的负重，
-
-看上去像被自家负荷压弯：
-
-因为正如埃涅阿斯28背着老父
-
-穿过火海，我们的骑士
-
-在背上驮的也是不小的一包——
-
-他自家的臀部；
-
-若不是缺一条后鞧，
-
-它险些爬到他头上去了。
-
-为了配平，他胸前又挺着
-
-同等容积的一具肚皮；
-
-这肚皮他素来精心保养，
-
-用节省的饭食填得瓷实：
-
-诸如白米布丁、酪乳和凝乳，
-
-都是庄户人家拿得出的；
-
-还有别的吃食，稍后
-
-我们还要细细铺陈，
-
-等讲到他的长袜——他存放
-
-肉食的碗柜——时再说。
-
-他的紧身上衣是结实的牛皮，
-
-挡不了剑，倒挡得住棍棒；
-
-因此反而更合他用，
-
-他不怕开花的伤，只怕淤血的打。
-
-他的马裤是粗纺呢的，
-
-上过布伦围城的前线；
-
-同老王哈利交情深到，
-
-有作家断言那就是老王本人的。
-
-裤子里衬着一层又一层的
-
-军用面包和干酪，
-
-还有肥黑的血肠——嗜血的
-
-武人正该吃的军粮。
-
-因为（如前所述）他向来主张
-
-把吃食装在裤裆里，
-
-常常引得老鼠们前来
-
-奇袭这批军需：
-
-每当他把手伸进
-
-左右任何一座弹药库，
-
-老鼠们便拼死守卫，
-
-从负伤的敌手身上抽血；
-
-不等火攻棒打赶尽杀绝，
-
-绝不放弃这筑垒的据点。
-
-虽说游侠骑士，按有些人的看法，
-
-从前不吃也不喝，
-
-===Original===
-
-Because, when thorough deserts vast,
-
-And regions desolate, they past,
-
-Where belly-timber above ground,
-
-Or under, was not to be found,
-
-Unless they graz’d, there’s not one word
-
-Of their provision on record;
-
-Which made some confidently write,
-
-They had no stomachs, but to fight.
-
-’Tis false: for Arthur29 wore in hall
-
-Round table like a farthingal,
-
-On which, with shirt pull’d out behind,
-
-And eke before, his good knights din’d.
-
-Though ’twas no table, some suppose,
-
-But a huge pair of round trunk hose;
-
-In which he carry’d as much meat
-
-As he and all the knights could eat,
-
-When, laying by their swords and truncheons,
-
-They took their breakfasts, or their nuncheons.
-
-But let that pass at present, lest
-
-We should forget where we digrest,
-
-As learned authors use, to whom
-
-We leave it, and to th’ purpose come,
-His puissant sword unto his side,
-
-Near his undaunted heart, was ty’d;
-
-With basket-hilt, that would hold broth,
-
-And serve for fight and dinner both.
-
-In it he melted lead for bullets,
-
-To shoot at foes, and sometimes pullets,
-
-To whom he bore so fell a grutch,
-
-He ne’er gave quarter t’ any such.
-
-The trenchant blade, Toledo trusty,30
-
-For want of fighting, was grown rusty,
-
-And ate unto itself, for lack
-
-Of somebody to hew and hack.
-
-The peaceful scabbard where it dwelt
-
-The rancour of its edge had felt;
-
-For of the lower end two handful
-
-It had devour’d, ’twas so manful;
-
-And so much scorn’d to lurk in case,
-
-As if it durst not shew its face.
-
-In many desperate attempts,
-
-Of warrants, exigents, contempts,
-
-It had appear’d with courage bolder
-
-Than Serjeant Bum invading shoulder.
-
-Oft had it ta’en possession,
-
-And pris’ners too, or made them run.
-This sword a dagger had t’ his page,
-
-That was but little for his age;
-
-And therefore waited on him so,
-
-As dwarfs upon knights-errant do.
-
-It was a serviceable dudgeon,
-
-Either for fighting or for drudging.
-
-When it had stabb’d, or broke a head,
-
-It would scrape trenchers, or chip bread;
-
-Toast cheese or bacon; though it were
-
-To bait a mouse-trap, ’twould not care.
-
-’Twould make clean shoes; and in the earth
-
-Set leeks and onions, and so forth.
-
-It had been ’prentice to a brewer,
-
-Where this and more it did endure;
-
-But left the trade, as many more
-
-Have lately done on the same score.31
-In th’ holsters, at his saddle-bow,
-
-Two aged pistols he did stow,
-
-Among the surplus of such meat
-
-===Chinese===
-
-因为，当年他们穿越浩瀚的荒漠
-
-与渺无人烟的地界，
-
-那里地面上、地面下，
-
-都寻不见果腹的"木材"，
-
-除非他们啃草——而史册之上
-
-对他们的给养只字未提；
-
-这便教某些人满怀自信地断言：
-
-他们压根没有肚肠，只会打仗。
-
-此话不真：因为亚瑟王29当年
-
-在大厅里罩着一面圆桌，形似裙撑，
-
-他的好骑士们便撩起前襟，
-
-也撩起后摆，就在那上头用膳。
-
-虽然有人猜想，那并非桌子，
-
-而是一条滚圆的灯笼裤；
-
-里面盛的肉食足够
-
-他和全体骑士放开吃用，
-
-只消把刀剑短棍一撂，
-
-他们便用早餐，或打尖。
-
-这话姑且按下，免得
-
-我们忘了岔到哪儿去了，
-
-学问家惯会这一手，就留给他们使；
-
-我们这就言归正传：
-
-他那把威武的剑拴在腰间，
-
-紧贴着他那无所畏惧的心；
-
-篮状的护手能盛下肉汤，
-
-打仗开饭两得其便。
-
-他就在护手里熔铅铸弹，
-
-打仇家，有时也打小母鸡，
-
-他对鸡们的积怨如此深重，
-
-从不曾饶过它们一命。
-
-那把锋刃，托莱多名产，30
-
-只因久疏战阵，锈迹斑斑，
-
-便自己啃起自己来，只因
-
-没人供它劈砍。
-
-它安居的那口太平剑鞘
-
-也领教过它刃口的毒辣；
-
-鞘尾足足被它啃掉两拃，
-
-它就是这么剽悍；
-
-它又是那样不屑龟缩在套里，
-
-仿佛露面便折了威风。
-
-在多少次铤而走险的出击里——
-
-拘票、扣押令、蔑视法庭罪——
-
-它冲锋陷阵的胆气，
-
-比法警扑上债务人肩头还要壮。
-
-它常常执行"占有"，
-
-还抓俘虏，要不就撵得他们逃。
-
-这把剑还有一柄匕首作侍童，
-
-论年纪个子忒小；
-
-因此它伺候剑老爷的差事，
-
-正如侏儒伺候游侠骑士。
-
-它是一柄百用的短刀，
-
-上阵厮杀与操持杂役两皆能。
-
-捅过人、开过瓢之后，
-
-它会刮盘子，或者切面包；
-
-烤奶酪或熏肉；哪怕叫它
-
-去给捕鼠夹上饵，它也无怨言。
-
-它会刷鞋子；还会往地里
-
-栽韭菜洋葱，诸如此类。
-
-它曾在一位酿酒师傅手下当学徒，
-
-这类苦差熬过不少；
-
-后来改了行——近来有很多人
-
-也为着同样的缘故弃了本行。31
-
-在鞍头的枪套里，
-
-他存放着两把上了年纪的短枪，
-
-夹塞着种种干粮的富余
-
-===Original===
-
-As in his hose he could not get.
-
-These would inveigle rats with th’ scent,
-
-To forage when the cocks were bent:
-
-And sometimes catch ’em with a snap
-
-As cleverly as th’ ablest trap.
-
-They were upon hard duty still,
-
-And ev’ry night stood sentinel,
-
-To guard the magazine i’ the hose
-
-From two-legg’d and from four-legg’d foes.
-Thus clad and fortify’d, Sir Knight
-
-From peaceful home set forth to fight.
-
-But first with nimble, active force
-
-He got on th’ outside of his horse;
-
-For having but one stirrup ty’d
-
-T’ his saddle, on the farther side,
-
-It was so short h’ had much ado
-
-To reach it with his desp’rate toe:
-
-But after many strains and heaves,
-
-He got up to the saddle-eaves,
-
-From whence he vaulted into th’ seat,
-
-With so much vigour, strength and heat,
-
-That he had almost tumbled over
-
-With his own weight, but did recover,
-
-By laying hold on tail and mane,
-
-Which oft he us’d instead of rein.
-But now we talk of mounting steed,
-
-Before we further do proceed,
-
-It doth behove us to say something
-
-Of that which bore our valiant bumpkin.
-
-The beast was sturdy, large, and tall,
-
-With mouth of meal, and eyes of wall.
-
-I would say eye; for h’ had but one,
-
-As most agree; though some say none.
-
-He was well stay’d; and in his gait
-
-Preserv’d a grave, majestick state.
-
-At spur or switch no more he skipt,
-
-Or mended pace, than Spaniard whipt;
-
-And yet so fiery, he would bound
-
-As if he griev’d to touch the ground:
-
-That Caesar’s horse who, as fame goes
-
-Had corns upon his feet and toes,32
-
-Was not by half so tender hooft,
-
-Nor trod upon the ground so soft.
-
-And as that beast would kneel and stoop
-
-(Some write) to take his rider up,
-
-So Hudibras his (’tis well known)
-
-Would often do to set him down.
-
-We shall not need to say what lack
-
-Of leather was upon his back;
-
-For that was hidden under pad,
-
-And breech of Knight, gall’d full as bad.
-
-His strutting ribs on both sides show’d
-
-Like furrows he himself had plow’d;
-
-For underneath the skirt of pannel,
-
-’Twixt ev’ry two there was a channel.
-
-His draggling tail hung in the dirt,
-
-Which on his rider he would flirt,
-
-Still as his tender side he prick’d,
-
-With arm’d heel, or with unarm’d, kick’d;
-
-For Hudibras wore but one spur;
-
-As wisely knowing, could he stir
-
-To active trot one side of ’s horse,
-
-The other would not hang an arse.
-A squire he had, whose name was Ralph,
-
-That in th’ adventure went his half:
-
-===Chinese===
-
-都是袜筒里塞不下的货。
-
-枪套里的肉香会诱来老鼠，
-
-趁着枪机扳起时前来打劫；
-
-有时"啪"地夹住一只，
-
-手法不输最精巧的捕鼠夹。
-
-它们常年值着苦差，
-
-每夜都站岗放哨，
-
-守卫袜筒里的军需库，
-
-防着两条腿的和四条腿的贼。
-
-爵士这般披挂齐整，武备森严，
-
-便从太平的家里出征开战。
-
-但首先得拿出敏捷的身手，
-
-他方才翻上了马背的外侧；
-
-原来鞍上只系了一只马镫，
-
-还拴在另外那一边，
-
-镫带又短，他那只拼死的脚尖
-
-费了九牛二虎之力方才够着：
-
-又经过几番挣扎撑举，
-
-他总算爬到了鞍檐，
-
-从那儿一跃跨进鞍座，
-
-那股劲头、力气与火气，
-
-险些教他自家的分量
-
-带个倒栽，好在他及时稳住，
-
-一把薅住马尾马鬃——
-
-这两样他常当缰绳使唤。
-
-不过既说到上马，
-
-在往下讲之前，
-
-我们理应交代几句，
-
-驮着我们勇汉的那头牲口。
-
-那牲口结实、高大、颀长，
-
-麸皮糊的嘴，墙头做的眼。
-
-我本想说"眼"，因为它只得一只，
-
-多数人对此没有异议；虽也有人断言一只也无。
-
-它骨架端正；步态之间
-
-一派庄重威严的气象。
-
-任你马刺抽、马鞭策，它也不肯
-
-蹦跶半步或加快一分，赛过挨鞭的西班牙人；
-
-可它又火爆得很，一路腾跃，
-
-仿佛脚沾了地就满心委屈：
-
-连凯撒那匹马——据传闻
-
-蹄趾上生着鸡眼32——
-
-蹄子也远不及它一半娇嫩，
-
-踏地也远不及它这般轻柔。
-
-又据某些人记载，那匹名驹
-
-会跪身俯首接主人上骑，
-
-休迪布拉斯的这匹（众所周知）
-
-也常有样学样——好送他下骑。
-
-它背上缺了几张皮，
-
-我们无须细表；
-
-因为那都藏在鞍垫底下，
-
-还有骑士的屁股底下，磨得同样见不得人。
-
-它两侧暴凸的肋条根根显现，
-
-像它自个儿犁出的垄沟；
-
-因为在鞍垫的裙裾底下，
-
-每两根肋条之间都夹着一条沟。
-
-它那条拖泥带水的尾巴耷拉在土里，
-
-时不时朝主人身上甩一把，
-
-专挑他用马刺扎它嫩肉、
-
-用没装刺的脚跟踢它的时候；
-
-原来休迪布拉斯只戴一只马刺；
-
-他明智地算到：只要策得
-
-马身一侧小跑起来，
-
-另一侧准保不会撂着屁股不动。
-
-他还带了一名侍从，名唤拉尔夫，
-
-冒险途中与他五五分担：
-
-===Original===
-
-Though writers, for more stately tone,
-
-Do call him Ralpho; ’tis all one;
-
-And when we can with metre safe,
-
-We’ll call him so; if not, plain Ralph.
-
-(For rhyme the rudder is of verses,
-
-With which like ships they steer their courses.)
-
-An equal stock of wit and valour
-
-He had laid in; by birth a tailor.
-
-The mighty Tyrian queen, that gain’d
-
-With subtle shreds a tract of land,33
-
-Did leave it with a castle fair
-
-To his great ancestor, her heir.
-
-From him descended cross-legg’d knights,
-
-Fam’d for their faith, and warlike fights
-
-Against the bloody cannibal,
-
-Whom they destroy’d both great and small.
-
-This sturdy Squire he had, as well
-
-As the bold Trojan knight, seen Hell;34
-
-Not with a counterfeited pass
-
-Of golden bough, but true gold-lace.
-
-His knowledge was not far behind
-
-The Knight’s, but of another kind,
-
-And he another way came by ’t:
-
-Some call it Gifts, and some New-Light;
-
-A liberal art that costs no pains
-
-Of study, industry, or brains.
-
-His wit was sent him for a token,
-
-But in the carriage crack’d and broken.
-
-Like commendation nine-pence crook’d,
-
-With﻿—To and from my love﻿—it look’d.
-
-He ne’er consider’d it, as loth
-
-To look a gift-horse in the mouth;
-
-And very wisely would lay forth
-
-No more upon it than ’twas worth.
-
-But as he got it freely, so
-
-He spent it frank and freely too.
-
-For Saints themselves will sometimes be
-
-Of gifts that cost them nothing, free.
-
-By means of this, with hem and cough,
-
-Prolongers to enlighten’d stuff,
-
-He could deep mysteries unriddle
-
-As easily as thread a needle.
-
-For as of vagabonds we say,
-
-That they are ne’er beside their way;
-
-Whate’er men speak by this New Light,
-
-Still they are sure to be i’ th’ right.
-
-’Tis a dark-lantern of the spirit,
-
-Which none see by but those that bear it:
-
-A light that falls down from on high,
-
-For spiritual trades to cozen by:
-
-An ignis fatuus, that bewitches
-
-And leads men into pools and ditches,
-
-To make them dip themselves, and sound
-
-For Christendom in dirty pond;
-
-To dive like wild-fowl for salvation,
-
-And fish to catch regeneration.
-
-This light inspires and plays upon
-
-The nose of saint like bag-pipe drone,
-
-And speaks through hollow empty soul,
-
-As through a trunk, or whisp’ring hole,
-
-Such language as no mortal ear
-
-But spirit’al eaves-droppers can hear:
-
-So Phoebus, or some friendly muse,
-
-Into small poets’ song infuse,
-
-Which they at second-hand rehearse,
-
-===Chinese===
-
-虽然作家们为了腔调庄重，
-
-管他叫拉尔福；反正一码事；
-
-韵脚宽裕的时候，
-
-我们就叫他拉尔福；不然就叫拉尔夫。
-
-（韵脚乃诗歌的舵，
-
-诗行如船，全靠它掌向。）
-
-他积攒下等量的机智与勇武，
-
-论出身本是个裁缝。
-
-那位伟大的泰尔女王，凭几条
-
-精巧的布片挣下一片国土，33
-
-临终把国土连同漂亮的城堡
-
-留给了他的先祖——她的继承人。
-
-从那一脉传下盘腿的骑士，
-
-以信仰坚定、武功赫赫著称，
-
-专讨伐那嗜血的食人番，
-
-将他们大大小小斩尽杀绝。
-
-这位壮实的侍从，同那位
-
-大胆的特洛伊骑士一样见过地狱；34
-
-只是他用的不是伪造的
-
-金枝通行证，而是真金的花边绶带。
-
-他的学识不比骑士逊色多少，
-
-只是门类不同，
-
-来路也别有一功：
-
-有人管它叫"天赋"，有人叫"新光"；
-
-一门豁达的学问，不费
-
-苦读、勤勉或脑筋。
-
-他的机智本是上天赏的凭证，
-
-只是寄到的路上磕碰碎了。
-
-像一枚掰弯的贺喜九便士，
-
-上面錾着——"赠我爱人与我爱"——瞧那德行。
-
-他从不计较成色，好比
-
-不肯掰开赠马的嘴看牙口；
-
-他也非常明智，断不肯
-
-在它身上花费超过身价的心思。
-
-不过既然是白得来的，
-
-他花起来也慷慨爽快。
-
-因为圣徒们自己，有时对
-
-不要本钱的馈赠也照样大方。
-
-凭这个本事，再加上清嗓的"嗯哼"咳嗽——
-
-点化之论的拖延腔——
-
-再深奥的玄机他也能解开，
-
-容易得像穿针引线。
-
-正如我们说起流浪汉，
-
-说他们从不偏离自己的路；
-
-凡凭这"新光"开口的人，
-
-句句必定占理。
-
-它是灵魂的暗灯，
-
-唯有提灯的人能借它照路：
-
-一道从天而降的光，
-
-专为灵界生意人行骗用：
-
-一团鬼火，蛊惑人心，
-
-把人引进泥塘水洼，
-
-教他们为基督世界
-
-潜进污水塘里扎猛子探深浅；
-
-救恩靠潜水去捞，
-
-重生靠下钩来钓。
-
-这光灵附在圣徒的鼻子上吹奏，
-
-好比风笛的持续低音，
-
-又借空洞的灵魂发声，
-
-如同穿过传声筒或窃听孔，
-
-说的是凡人耳朵听不懂、
-
-只有属灵的偷听者才通的言语：
-
-正如福玻斯或某位好心的缪斯
-
-把灵感注入小诗人的歌喉，
-
-他们再转手复述，
-
-隔着芦苇管或风笛，一句对一句。
-
-===Original===
-
-Thro’ reed or bag-pipe, verse for verse.
-Thus Ralph became infallible
-
-As three or four-legg’d oracle,35
-
-The ancient cup, or modern chair;
-
-Spoke truth point-blank, though unaware.
-For mystick learning, wondrous able
-
-In magick Talisman and Cabal,36
-
-Whose primitive tradition reaches
-
-As far as Adam’s first green breeches:37
-
-Deep sighted in intelligences,
-
-Ideas, atoms, influences;
-
-And much of terra incognita,
-
-Th’ intelligible world, could say:38
-
-A deep occult Philosopher,
-
-As learn’d as the wild Irish are,39
-
-Or Sir Agrippa; for profound40
-
-And solid lying much renown’d.
-
-He Anthroposophus, and Floud,
-
-And Jacob Behmen understood:41
-
-Knew many an amulet and charm,
-
-That would do neither good nor harm:
-
-In Rosy-crucian lore as learned,
-
-As he that *Vere adeptus* earned.42
-
-He understood the speech of birds
-
-As well as they themselves do words;
-
-Cou’d tell what subtlest parrots mean,
-
-That speak, and think contrary clean:
-
-What member ’tis of whom they talk,
-
-When they cry Rope, and Walk, knave, walk.
-
-He’d extract numbers out of matter,
-
-And keep them in a glass, like water;
-
-Of sov’reign pow’r to make men wise;
-
-For drop’d in blear thick-sighted eyes,
-
-They’d make them see in darkest night,
-
-Like owls, though purblind in the light.
-
-By help of these (as he profess’d)
-
-He had First Matter seen undress’d:
-
-He took her naked all alone,
-
-Before one rag of form was on.
-
-The Chaos too he had descry’d,
-
-And seen quite thro’, or else he ly’d:
-
-Not that of paste-board which men shew
-
-For groats, at fair of Barthol’mew;
-
-But its great grandsire, first o’ the name,
-
-Whence that and Reformation came;
-
-Both cousin-germans, and right able
-
-T’ inveigle and draw in the rabble.
-
-But Reformation was, some say,
-
-O’ th’ younger house to Puppet-play.
-
-He could foretel whats’ever was
-
-By consequence to come to pass;
-
-As death of great men, alterations,
-
-Diseases, battles, inundations,
-
-All this, without th’ eclipse o’ th’ sun,
-
-Or dreadful comet, he hath done,
-
-By inward light; away as good,
-
-And easy to be understood;
-
-But with more lucky hit than those
-
-That use to make the stars depose,
-
-Like knights o’ th’ post, and falsely charge
-
-Upon themselves what others forge:
-
-As if they were consenting to
-
-All mischiefs in the world men do:
-
-Or, like the Devil, did tempt and sway ’em
-
-To rogueries, and then betray ’em.
-
-They’ll search a planet’s house, to know
-
-===Chinese===
-
-拉尔夫就这样成了无误的先知，
-
-好比三条腿四条腿的神谕，35
-
-古时的神杯，如今的转桌；
-
-张口便命中真相，自己却懵然不知。
-
-论神秘之学，他神通广大，
-
-精通魔法护符与卡巴拉，36
-
-那门学问的上古传承
-
-直追亚当的第一条绿裤子：37
-
-对灵智、理念、原子、
-
-星气影响，目光如炬；
-
-对未知大陆——
-
-"理知世界"——也颇有高论：38
-
-一位高深的玄学哲学家，
-
-学问赛过蛮荒的爱尔兰人，39
-
-或阿格里帕爵士；毕竟他撒起
-
-深沉扎实的谎来名满天下。40
-
-他精通"人智大师"、弗路德
-
-和雅各布·伯麦的学问：41
-
-认得许多护身符和咒语，
-
-可惜既不灵验也无祸祟：
-
-论玫瑰十字会的秘传，他的造诣
-
-不下于挣得"*真传大师*"名号的行家。42
-
-他通晓鸟语，
-
-不亚于鸟儿们通晓人言；
-
-最刁钻的鹦鹉心口不一时，他也猜得出——
-
-那些口里说东心里想西的；
-
-它们喊"上吊""走，贱货，走"的时候，
-
-他晓得说的是哪个部位。
-
-他能从物质里萃取数字，
-
-像存水一样封在玻璃瓶里；
-
-药力通天，点开了便聪明：
-
-只要滴进昏花模糊的眼睛，
-
-黑夜里的东西看得分明，
-
-像猫头鹰一样——白天倒是睁眼瞎。
-
-靠这些玩意儿（他自称），
-
-他见过"第一物质"的裸体：
-
-趁她孤身一人衣衫未着，
-
-一根形式的布条也没披，便看了个仔细。
-
-混沌他也窥见过，
-
-而且看了一个通透，不然便是撒谎：
-
-不是巴托罗缪集市上
-
-花一个格罗特就能看的那种纸板货；
-
-而是混沌的老祖宗，这一名的初代，
-
-"改革"正是打它那儿传来；
-
-两个是嫡亲表兄弟，都极擅
-
-勾魂摄魄，引诱愚民上钩。
-
-不过据说"改革"这一支
-
-论辈分还是皮影戏家的小宗传的。
-
-凡是顺理成章要发生的事，
-
-他都能未卜先知：
-
-大人物之死、时局变动、
-
-瘟疫、战事、洪涝，
-
-这一切，不劳日食
-
-或骇人的彗星，他全办妥了，
-
-全凭内心之光；一样地灵验，
-
-也一样通俗易懂；
-
-只是比那些逼星辰作证的人
-
-命中率高些——那些人像买通的
-
-假证人，把别人编好的罪名
-
-硬栽到星辰自己头上：
-
-仿佛世间人干的种种恶事，
-
-它们全都点头应承过；
-
-又像魔鬼，先引人作恶，
-
-再把他们出卖。
-
-他们会搜查行星的宅邸，
-
-好查明底下谁家遭了撬被盗：
-
-===Original===
-
-Who broke and robb’d a house below:
-
-Examine Venus, and the Moon,
-
-Who stole a thimble or a spoon;
-
-And though they nothing will confess,
-
-Yet by their very looks can guess,
-
-And tell what guilty aspect bodes,
-
-Who stole, and who receiv’d the goods.
-
-They’ll question Mars, and by his look,
-
-Detect who ’twas that nimm’d a cloke;
-
-Make Mercury confess, and ’peach
-
-Those thieves which he himself did teach.
-
-They’ll find, i’ th’ physiognomies
-
-O’ th’ planets, all men’s destinies;
-
-Like him that took the doctor’s bill,
-
-And swallow’d it instead o’ th’ pill:
-
-Cast the nativity o’ th’ question,
-
-And from positions to be guess’d on,
-
-As sure as if they knew the moment
-
-Of natives birth, tell what will come on’t.
-
-They’ll feel the pulses of the stars,
-
-To find out agues, coughs, catarrhs;
-
-And tell what crisis does divine
-
-The rot in sheep, or mange in swine
-
-In men, what gives or cures the itch;
-
-What makes them cuckolds, poor or rich;
-
-What gains or loses, hangs or saves;
-
-What makes men great, what fools or knaves,
-
-But not what wise; for only of those
-
-The stars (they say) cannot dispose,
-
-No more than can the astrologians.
-
-There they say right, and like true Trojans.
-
-This Ralpho knew, and therefore took
-
-The other course, of which we spoke.
-Thus was the accomplish’d Squire endu’d
-
-With gifts and knowledge, per’lous shrewd.
-
-Never did trusty Squire with Knight,
-
-Or Knight with Squire, e’er jump more right.
-
-Their arms and equipage did fit,
-
-As well as virtues, parts, and wit.
-
-Their valours too were of a rate;
-
-And out they sally’d at the gate.
-
-Few miles on horseback had they jogged,
-
-But Fortune unto them turn’d dogged;
-
-For they a sad adventure met,
-
-Of which anon we mean to treat;
-
-But ere we venture to unfold
-
-Achievements so resolv’d and bold,
-
-We should as learned poets use,
-
-Invoke the assistance of some muse:
-
-However, critics count it sillier
-
-Than jugglers talking to familiar.
-
-We think ’tis no great matter which;
-
-They’re all alike; yet we shall pitch
-
-On one that fits our purpose most
-
-Whom therefore thus do we accost:
-Thou that with ale, or viler liquors,
-
-Did’st inspire Withers, Pryn, and Vickars,43
-
-And force them, though it was in spite
-
-Of nature and their stars, to write;
-
-Who, as we find in sullen writs,
-
-And cross-grain’d works of modern wits,
-
-With vanity, opinion, want,
-
-The wonder of the ignorant,
-
-The praises of the author, penn’d
-
-===Chinese===
-
-审问维纳斯和月亮，
-
-谁偷了顶针或调羹；
-
-虽则二位一句不招，
-
-可光瞧那脸色便能猜个八九，
-
-说得出哪副犯罪的天象主何事，
-
-谁是偷的，谁是销赃的。
-
-他们会盘问火星，凭他的脸色，
-
-侦破是谁顺走了斗篷；
-
-教水星招供，再让他
-
-告发自己亲手教出来的贼。
-
-他们能从行星的
-
-面相里，读出所有人的命盘；
-
-好比那位把大夫开的药方
-
-错当药丸吞下肚的仁兄：
-
-替问题本身排星盘，
-
-从几处星位推算祸福，
-
-说得笃定非常，仿佛掐准了
-
-问卦人的生辰，断得出后事如何。
-
-他们给星辰把脉，
-
-诊出疟疾、咳嗽和伤风；
-
-断定何种危象预兆着
-
-羊群的腐蹄病、猪的疥癣；
-
-人身上的痒病何来何去；
-
-什么教人当王八、受穷或发财；
-
-什么得利折本，什么吊命救命；
-
-什么教人显贵，什么教人犯傻使坏——
-
-唯独教不了人聪明；因为唯这一样，
-
-星辰（据说）无能为力，
-
-正如占星家自己也无能为力。
-
-这话他们说对了，不愧是特洛伊的好汉。
-
-这些道理拉尔夫都懂，于是
-
-走了我们方才说的另一条路。
-
-这位十项全能的侍从
-
-就这样兼备天赋与学识，精乖得吓人。
-
-忠仆随骑士，骑士伴忠仆，
-
-从没这般般配过的搭档。
-
-他们的兵甲行头彼此相称，
-
-德行、才具与机智也一样。
-
-两人的勇武也是同一档；
-
-于是双双杀出了城门。
-
-马上颠了没几英里，
-
-命运女神便对他们翻了脸；
-
-因为一桩倒霉的冒险正候着他们，
-
-我们这就打算细表；
-
-但在揭开这桩
-
-果决豪迈的功业之前，
-
-我们理当学学问诗人的做派，
-
-请某位缪斯出场帮忙：
-
-虽说批评家们觉得这比
-
-变戏法的跟小鬼攀谈还要蠢。
-
-我们想请哪位并不打紧；
-
-都是一个样；不过我们还是选定
-
-一位最合我们用途的，
-
-且如此向她开言：
-
-你啊，曾用麦酒或更贱的烧酒，
-
-灌醒威瑟斯、普林和维卡斯，43
-
-逼得他们罔顾天性
-
-和本命星辰的反对，提笔作诗；
-
-我们从那些阴郁的文字、
-
-当代才子拧巴的文章里发现，
-
-他们顶着虚荣、执念和贫乏，
-
-顶着愚民们的惊叹，
-
-和作者的自题自赞——
-
-===Original===
-
-B’ himself, or wit-ensuring friend;
-
-The itch of picture in the front,
-
-With bays and wicked rhyme upon’t;
-
-All that is left o’ th’ forked hill,
-
-To make men scribble without skill;
-
-Canst make a poet spite of fate,
-
-And teach all people to translate,
-
-Though out of languages in which
-
-They understand no part of speech;
-
-Assist me but this once, I ’mplore,
-
-And I shall trouble thee no more.
-In western clime there is a town,
-
-To those that dwell therein well known;
-
-Therefore there needs no more be said here;
-
-We unto them refer our reader;
-
-For brevity is very good,
-
-When w’ are, or are not, understood.
-
-To this town people did repair,
-
-On days of market, or of fair,
-
-And, to crack’d fiddle, and hoarse tabor,
-
-In merriment did drudge and labour.
-
-But now a sport more formidable
-
-Had rak’d together village rabble;
-
-’Twas an old way of recreating,
-
-Which learned butchers call bear-baiting:
-
-A bold advent’rous exercise,
-
-With ancient heroes in high prize:
-
-For authors do affirm it came
-
-From Isthmian or Nemean game:
-
-Others derive it from the bear
-
-That’s fix’d in northern hemisphere,
-
-And round about the pole does make
-
-A circle like a bear at stake,
-
-That at the chain’s end wheels about,
-
-And overturns the rabble-rout.
-
-For after solemn proclamation,
-
-In the bear’s name, (as is the fashion,
-
-According to the law of arms,
-
-To keep men from inglorious harms,)
-
-That none presume to come so near
-
-As forty foot of stake of bear,
-
-If any yet be so fool-hardy,
-
-T’ expose themselves to vain jeopardy,
-
-If they come wounded off, and lame,
-
-No honour’s got by such a maim;
-
-Altho’ the bear gain much, b’ing bound
-
-In honour to make good his ground,
-
-When he’s engag’d, and takes no notice,
-
-If any press upon him, who ’tis;
-
-But let’s them know, at their own cost,
-
-That he intends to keep his post.
-
-This to prevent, and other harms,
-
-Which always wait on feats of arms
-
-(For in the hurry of a fray
-
-’Tis hard to keep out of harm’s way,)
-
-Thither the Knight his course did steer,
-
-To keep the peace ’twixt dog and bear;
-
-As he believ’d he was bound to do
-
-In conscience, and commission too;
-
-And therefore thus bespoke the Squire:
-We that are wisely mounted higher44
-
-Than constables in curule wit,
-
-When on tribunal bench we sit,
-
-Like speculators should foresee,
-
-From Pharos of authority,
-
-Portended mischiefs farther then
-
-Low Proletarian tything-men:
-
-===Chinese===
-
-那些自题或由包票朋友代撰；
-
-还有卷首那幅痒人的画像，
-
-配着桂冠和歪诗一圈；
-
-那座双叉山头剩下的一切家当，
-
-专教人无才也能乱写；
-
-你能逆着命数造出诗人，
-
-还能教天下人搞翻译，
-
-哪怕所译的语言他们
-
-一个字也不认得；
-
-只求你帮我这一回，
-
-往后再不劳你大驾。
-
-西边有一座城镇，
-
-住在那儿的人无不知晓；
-
-因此此处不必多费笔墨；
-
-我们把读者托付给当地老乡；
-
-因为简洁本是美德，
-
-管你听得懂还是听不懂。
-
-逢集逢会的日子，
-
-人们便往这镇里涌，
-
-就着破提琴和哑嗓的手鼓，
-
-吭哧吭哧地寻欢卖力。
-
-不过此刻，一场更了不得的把戏
-
-把满村的闲汉都耙拢了来；
-
-那是一种古已有之的消遣，
-
-学问屠夫们称之为"纵犬斗熊"：
-
-一门胆大包天的运动，
-
-上古英雄们推崇备至：
-
-因为有作者言之凿凿，说它源出
-
-伊斯米亚或尼米亚的赛会：
-
-另一些人则考证它出自
-
-钉在北半天的那头熊，
-
-它绕着北极转出一个圈，
-
-活像一头拴在桩上的熊，
-
-扯着链子团团打转，
-
-掀翻围观的乌合之众。
-
-因为按照惯例，须先以熊的名义
-
-郑重宣令
-
-（这是战争法的规矩，
-
-免得人们白白挂彩）：
-
-任何人不得靠近
-
-拴熊的木桩四十英尺以内；
-
-倘有人偏偏不要命，
-
-把自己往无谓的险地里送，
-
-落得带伤下场、瘸腿而归，
-
-这种残废可挣不来半点名望；
-
-虽说熊占了大便宜——按荣誉法典，
-
-它有义务寸土不让，
-
-一旦开战，它也顾不上理会
-
-扑上来的是何方神圣；
-
-只是教他们自费明白：
-
-这岗位它守定了。
-
-为了防这个，也防刀兵之事
-
-常伴的种种祸殃
-
-（混战一起，
-
-祸事就难躲），——
-
-骑士便调转马头直奔那里，
-
-要在狗与熊之间主持和平；
-
-他相信凭良心和委任状，
-
-他都有义务管这一桩；
-
-于是对侍从如此吩咐：
-
-我们这等人，论执政官的智慧，44
-
-比治安官们高坐一头，
-
-既已登上裁判席，
-
-就该像瞭望人那样高瞻远瞩，
-
-从权威的法罗斯灯塔上，
-
-比下等平民的什长们
-
-望见更远的祸端隐现：
-
-===Original===
-
-And therefore being inform’d by bruit,
-
-That dog and bear are to dispute;
-
-For so of late men fighting name,
-
-Because they often prove the same
-
-(For where the first does hap to be,
-
-The last does coincidere;)
-
-*Quantum in nobis*, have thought good,
-
-To save th’ expense of Christian blood,
-
-And try if we, by mediation
-
-Of treaty and accommodation,
-
-Can end the quarrel and compose
-
-The bloody duel without blows.
-
-Are not our liberties, our lives,
-
-The laws, religion, and our wives,
-
-Enough at once to lie at stake
-
-For Cov’nant and the Cause’s sake?
-
-But in that quarrel dogs and bears,
-
-As well as we, must venture theirs
-
-This feud, by Jesuits invented,
-
-By evil counsel is fomented;
-
-There is a Machiavelian plot,
-
-(Though every nare olfact is not,)
-
-A deep design in’t, to divide
-
-The well-affected that confide,
-
-By setting brother against brother,
-
-To claw and curry one another.
-
-Have we not enemies, *plus satis*,
-
-That, *cane et angue pejus*, hate us?
-
-And shall we turn our fangs and claws
-
-Upon our own selves, without cause?
-
-That some occult design doth lie
-
-In bloody cynarctomachy,45
-
-Is plain enough to him that knows
-
-How saints lead brothers by the nose.
-
-I wish myself a pseudo-prophet,
-
-But sure some mischief will come of it;
-
-Unless by providential wit,
-
-Or force, we averruncate it.46
-
-For what design, what interest,
-
-Can beast have to encounter beast?
-
-They fight for no espoused cause,
-
-Frail privilege, fundamental laws,
-
-Not for a thorough reformation,
-
-Nor covenant, nor protestation,
-
-Nor liberty of consciences,
-
-Nor Lords and Commons’ ordinances;
-
-Nor for the church, nor for church-lands,
-
-To get them in their own no-hands;
-
-Nor evil counsellors to bring
-
-To justice that seduce the king;
-
-Nor for the worship of us men,
-
-Though we have done as much for them.
-
-Th’ Egyptians worshipp’d dogs, and for
-
-Their faith made internecine war.
-
-Others ador’d a rat, and some
-
-For that church suffer’d martyrdom.
-
-The Indians fought for the truth
-
-Of th’ elephant and monkey’s tooth,47
-
-And many, to defend that faith,
-
-Fought it out, *mordicus*, to death.
-
-But no beast ever was so slight,
-
-For man, as for his God, to fight.
-
-They have more wit, alas! and know
-
-Themselves and us better than so.
-
-But we, who only do infuse
-
-The rage in them like Boute-feus;48
-
-’Tis our example that instils
-
-In them th’ infection of our ills.
-
-For, as some late philosophers.
-
-===Chinese===
-
-因此，既经风闻
-
-狗与熊即将开辩；
-
-近来人们管打架就叫"辩论"，
-
-因为二者常是一回事
-
-（头一样一冒头，
-
-后一样便接踵而至；）
-
-*尽我等绵力*，我们认定
-
-宜乎省下基督徒的血，
-
-试试能否通过调停、
-
-条约与和解，
-
-了结这场争执，平息这场
-
-不见刀光的血腥决斗。
-
-我们的自由、性命、
-
-法律、宗教，还有老婆，
-
-一次全押上祭坛，
-
-难道还不够为圣约和"事业"撑场面？
-
-可那场争执里，狗和熊
-
-也得像我们一样押上它们的家当——
-
-这场世仇，耶稣会士所发明，
-
-经奸人进言愈演愈烈；
-
-其中藏着一个马基雅维利式的阴谋，
-
-（虽说并非每只鼻子都嗅得出来，）
-
-一个深沉的设计：教志同道合的
-
-忠义之士离心离德，
-
-唆使兄弟阋墙，
-
-互相抓挠撕咬。
-
-我们的仇家还少吗？*绰绰有余*，
-
-他们恨我们*比狗比蛇还毒*；
-
-难道还要我们掉转爪牙，
-
-无缘无故咬向自家弟兄？
-
-这血腥的"犬熊之战"45背后
-
-必有见不得人的图谋，
-
-凡晓得圣徒怎样牵着
-
-教友鼻子走的，一望便知。
-
-但愿我是妄作预言，
-
-只是此事必定要生出祸端；
-
-除非凭天赐的智谋，
-
-或者武力，把它剪除。46
-
-你想，畜生与畜生相斗，
-
-图的是什么设计，什么利益？
-
-它们不为认领的事业而战，
-
-不为脆弱的特权、根本大法，
-
-不为彻底的改革，
-
-不为圣约，不为誓约，
-
-不为良心的自由，
-
-不为两院的法令；
-
-不为教会，也不为教产，
-
-好把产业攥进自己那只"无主之手"；
-
-不为把奸邪枢密
-
-绳之以法、救君王于蛊惑；
-
-更不为敬拜我们人类——
-
-虽说我们为敬拜它们干过的也不少。
-
-埃及人崇拜狗，为着
-
-这份信仰打起了灭族战争。
-
-还有人尊奉老鼠，其中几位
-
-为那个教会殉了道。
-
-印度人为捍卫大象牙和
-
-猴子牙的真理而战，47
-
-许多人为护持那份信仰，
-
-*咬紧牙关*，血战到死。
-
-可从来没有哪头畜生贱到
-
-肯为人这个神明开战。
-
-它们的脑筋比这活络，天可怜见！
-
-它们了解自己也了解我们，没这么傻。
-
-该挨骂的是我们：是我们像纵火犯48
-
-一样把怒火灌进它们体内；
-
-是我们的以身作则，
-
-把我们的病气过给了它们。
-
-因为，正如晚近的哲学家们
-
-===Original===
-
-Have well observ’d, beasts that converse
-
-With man, take after him, as hogs
-
-Get pigs all th’ year, and bitches dogs.
-
-Just so, by our example, cattle
-
-Learn to give one another battle.
-
-We read, in Nero’s time, the heathen,
-
-When they destroy’d the Christian brethren,
-
-Did sew them in the skins of bears,
-
-And then set dogs about their ears:
-
-From thence, no doubt, th’ invention came
-
-Of this lewd antichristian game.
-To this, quoth Ralpho, Verily
-
-The point seems very plain to me.
-
-It is an antichristian game,
-
-Unlawful both in thing and name.
-
-First, for the name: the word, bear-baiting
-
-Is carnal, and of man’s creating:
-
-For certainly there’s no such word
-
-In all the Scripture on record;
-
-Therefore unlawful, and a sin;
-
-And so is (secondly) the thing.
-
-A vile assembly ’tis, that can
-
-No more be prov’d by Scripture than
-
-Provincial, classic, national;
-
-Mere human creature-cobwebs all.
-
-Thirdly, it is idolatrous;
-
-For when men run a whoring thus
-
-With their inventions, whatsoe’er
-
-The thing be, whether dog or bear,
-
-It is idolatrous and pagan,
-
-No less than worshipping of Dagon.
-Quoth Hudibras, I smell a rat:
-
-Ralpho, thou dost prevaricate;
-
-For though the thesis which thou lay’st
-
-Be true *ad amussim*, as thou say’st;
-
-(For that bear-baiting should appear
-
-*Jure divino*, lawfuller
-
-Than synods are, thou dost deny,
-
-Totidem verbis: so do I;)
-
-Yet there’s a fallacy in this;
-
-For if by sly homoeosis,
-
-*Tussis pro crepitu*, an art
-
-Under a cough to slur a fart,
-
-Thou wouldst sophistically imply
-
-Both are unlawful, I deny.
-And I (quoth Ralpho) do not doubt
-
-But bear-baiting may be made out,
-
-In gospel-times, as lawful as is
-
-Provincial or parochial classis;
-
-And that both are so near of kin,
-
-And like in all, as well as sin,
-
-That put them in a bag, and shake ’em,
-
-Yourself o’ th’ sudden would mistake ’em,
-
-And not know which is which, unless
-
-You measure by their wickedness:
-
-For ’tis not hard t’imagine whether
-
-O’ th’ two is worst; though I name neither.
-Quoth Hudibras, Thou offer’st much,
-
-But art not able to keep touch.
-
-*Mira de lente*, as ’tis i’ th’ adage,
-
-Id est, to make a leek a cabbage;
-
-Thou wilt at best but such a bull,
-
-Or shear-swine, all cry and no wool;
-
-For what can synods have at all
-
-With bear that’s analogical?
-
-Or what relation has debating
-
-Of church-affairs with bear-baiting?
-
-A just comparison still is
-
-Of things ejusdem generis;
-
-===Chinese===
-
-仔细观察过的：与人
-
-相处的畜生会学人的样，好比母猪
-
-一年到头下猪崽，母狗一窝下狗崽。
-
-正是这样，凭我们的言传身教，
-
-牲口们学会了自相开战。
-
-据记载，尼禄年间，异教徒
-
-残害基督徒弟兄时，
-
-曾把他们缝进熊皮里，
-
-再放狗去咬他们耳朵：
-
-这场下流的反基督教把戏，
-
-无疑便是打那儿发明的。
-
-对此拉尔福答道：说实在的，
-
-这道理我瞧得一清二楚。
-
-这是一场反基督教的游戏，
-
-名与实皆不合法。
-
-先说这名目："纵犬斗熊"一词
-
-属血气之事，出自人造：
-
-因为整部圣经有案可查，
-
-断然查不到这个词；
-
-故而不合法，便是罪；
-
-再者，这事本身也一样。
-
-这是一种下流的集会，
-
-圣经证明不了它，正如证明不了
-
-教区会、堂区会、全国总会；
-
-统统是凡人织就的蛛网。
-
-第三，它属拜偶像；
-
-因为人们如此这般
-
-与自家的发明行淫，管那东西
-
-是狗是熊，
-
-一律是拜偶像的异教行径，
-
-同供奉大衮神不相上下。
-
-休迪布拉斯道：我嗅出味儿来了：
-
-拉尔夫，你在支吾其词；
-
-虽说你立的论题
-
-确实*分毫不差*，如你所言；
-
-（因为斗熊若要显得
-
-比宗教会议更合乎*神法*，
-
-你断然否认——*一字不差*；我也否认；）
-
-可这里头藏个滑头：
-
-你若靠诡辩的"相似律"，
-
-*以咳嗽盖屁响*——一门借咳嗽
-
-掩饰屁声的巧艺——
-
-想顺势推出两样都不合法，我不答应。
-
-而我（拉尔福道）毫不怀疑，
-
-斗熊完全可以论证成
-
-福音时代里同教区会堂区会
-
-一样合法的营生；
-
-而且二者血缘之近、
-
-样样相似——连同罪过——
-
-以至于装进一条口袋摇一摇，
-
-您老自己一时也分不清，
-
-不知哪个是哪个，除非
-
-拿歹毒程度来量：
-
-两样里头哪个更歹毒，不难想见；
-
-虽然我谁也不点名。
-
-休迪布拉斯道：你口气不小，
-
-无奈接不住招。
-
-俗话说，*慢慢瞧*，
-
-也就是说，把韭菜说成白菜；
-
-你至多也就吹这么一头牛，
-
-或学那剪猪毛的——光听叫唤，不见下毛；
-
-宗教会议同熊之间，
-
-能有什么"类比"可言？
-
-商议教务与纵犬斗熊，
-
-又能扯上什么干系？
-
-正经的比方，须得两物同属*一类*；
-
-===Original===
-
-And then what genius rightly doth
-
-Include and comprehend them both?
-
-If animal, both of us may
-
-As justly pass for bears as they;
-
-For we are animals no less,
-
-Altho’ of different specieses.
-
-But, Ralpho, this is no fit place
-
-Nor time to argue out the case:
-
-For now the field is not far off,
-
-Where we must give the world a proof
-
-Of deeds, not words, and such as suit
-
-Another manner of dispute;
-
-A controversy that affords
-
-Actions for arguments, not words;
-
-Which we must manage at a rate
-
-Of prowess and conduct adequate
-
-To what our place and fame doth promise,
-
-And all the godly expect from us.
-
-Nor shall they be deceiv’d, unless
-
-We’re slurr’d and outed by success;
-
-Success, the mark no mortal wit,
-
-Or surest hand, can always hit:
-
-For whatsoe’er we perpetrate,
-
-We do but row, we’re steer’d by Fate,
-
-Which in success oft disinherits,
-
-For spurious causes, noblest merits.
-
-Great actions are not always true sons
-
-Of great and mighty resolutions;
-
-Nor do th’ boldest attempts bring forth
-
-Events still equal to their worth;
-
-But sometimes fail, and in their stead
-
-Fortune and cowardice succeed.
-
-Yet we have no great cause to doubt;
-
-Our actions still have borne us out;
-
-Which, though they’re known to be so ample,
-
-We need not copy from example.
-
-We’re not the only persons durst
-
-Attempt this province, nor the first.
-
-In northern clime a val’rous knight
-
-Did whilom kill his bear in fight,
-
-And wound a fiddler; we have both
-
-Of these the objects of our wroth,
-
-And equal fame and glory from
-
-Th’ attempt of victory to come.
-
-’Tis sung, there is a valiant Mamaluke49
-
-In foreign land, yclep’d﻿—
-
-To whom we have been oft compar’d
-
-For person, parts, address, and beard;
-
-Both equally reputed stout,
-
-And in the same cause both have fought;
-
-He oft in such attempts as these
-
-Came off with glory and success;
-
-Nor will we fail in th’ execution,
-
-For want of equal resolution.
-
-Honour is like a widow, won50
-
-With brisk attempt and putting on;
-
-With ent’ring manfully, and urging;
-
-Not slow approaches, like a virgin.
-’Tis said, as erst the Phrygian knight,
-
-So ours with rusty steel did smite
-
-His Trojan horse, and just as much
-
-He mended pace upon the touch;
-
-But from his empty stomach groan’d
-
-Just as that hollow beast did sound,
-
-And angry answer’d from behind,
-
-With brandish’d tail and blast of wind.
-
-So have I seen, with armed heel,
-
-A wight bestride a common-weal;
-
-===Chinese===
-
-那么，哪一路天才能
-
-把它们俩一网打尽、正当统摄？
-
-若论"动物"，我们俩
-
-尽可以同它们一样算作熊；
-
-我们也是动物，不差分毫，
-
-只不过种别不同罢了。
-
-不过拉尔夫，此处
-
-也不是辩论这桩公案的时地：
-
-前面的战场已不远，
-
-我们要在那里向世人证明
-
-何谓行动而非空谈，何谓
-
-另一种路数的争辩；
-
-那论战不费唇舌，
-
-全拿行动当论据；
-
-我们要拿出相称的
-
-胆略与身手来应付，
-
-方不辜负身份与名头，
-
-不辜负众敬神者的殷切期望。
-
-他们也不会失望，除非
-
-叫"成功"这东西半路搅了局；
-
-成功这靶子，凡人的智巧
-
-或最稳的手法也难回回命中：
-
-因为我们干的无论什么，
-
-划桨的只是我们，掌舵的是命运；
-
-它分起胜果来常常不讲道理，
-
-让顶高贵的功勋败给野种出身。
-
-伟大的行动未必是
-
-伟大决心的嫡出之子；
-
-最大胆的壮举也未必
-
-结得出等值的结果；
-
-有时反倒落空，由时运
-
-和怯懦捡了现成便宜。
-
-但我们没有多少可疑虑的；
-
-我们历来的行动都替我们作了保；
-
-那些事迹虽然名头响亮，
-
-我们却无须临摹范本。
-
-这片疆域，敢闯的
-
-不是只有我们，我们也不是头一个。
-
-北国从前有位骁勇的骑士，
-
-阵前杀过一头熊，还伤过一个琴师；
-
-这两样，正是我们此番
-
-泄愤的对象，
-
-一旦得胜，名声荣耀
-
-也同那位一样鼎盛。
-
-歌里唱道，异邦有一位
-
-勇猛的马穆鲁克49，名唤——
-
-论身条、才具、做派和胡须，
-
-人家常拿我们同他相比；
-
-两位都以剽悍著称，
-
-又都为同一桩事业打过仗；
-
-他干这类营生，回回
-
-凯旋而归、名利双收；
-
-我们此行也断不至于砸锅，
-
-缺的就是那份同等的决心。
-
-荣誉好比寡妇，50须凭
-
-麻利的猛攻和抖擞的排头去赢；
-
-要闯得猛、追得紧；
-
-不兴文火慢煨那一套——那是追处女的路数。
-
-据说，正像当年弗里吉亚骑士
-
-用锈剑拍打他的特洛伊木马，
-
-我们这位也用锈铁家伙
-
-磕了磕他的"特洛伊马"；
-
-马儿挨了这一磕，步子
-
-也恰好快了那么几分；
-
-可它空瘪的肚子里咕噜作响，
-
-同那匹空心的畜生一个动静，
-
-还从后头发了脾气作答，
-
-甩着尾巴，崩出一股风。
-
-我平生也见过这等景象：好汉
-
-穿着带刺的马靴，骑在"共和国"身上；
-
-===Original===
-
-While still the more he kick’d and spurr’d
-
-The less the sullen jade had stirr’d.
-
-===Chinese===
-
-他越是踢，越是刺，
-
-那头犟牲口越是不挪窝。
-
-### Canto II / 第二歌
-===Original===
-
-The catalogue and character
-
-Of th’ enemies best men of war;
-
-Whom, in bold harangue, the Knight
-
-Defies, and challenges to fight.
-
-H’ encounters Talgol, routs the Bear,
-
-And takes the Fiddler prisoner,
-
-Conveys him to enchanted castle;
-
-There shuts him fast in wooden bastile.
-There was an ancient sage philosopher,
-
-That had read Alexander Ross over,
-
-And swore the world, as he could prove,
-
-Was made of fighting and of love:
-
-Just so Romances are, for what else
-
-Is in them all, but love and battles?
-
-O’ th’ first of these we’ve no great matter
-
-To treat of, but a world o’ th’ latter;
-
-In which to do the injur’d right
-
-We mean, in what concerns just fight.
-
-Certes our authors are to blame,
-
-For to make some well-sounding name
-
-A pattern fit for modern knights
-
-To copy out in frays and fights;
-
-Like those that a whole street do raze
-
-To build a palace in the place.
-
-They never care how many others
-
-They kill, without regard of mothers,
-
-Or wives, or children, so they can
-
-Make up some fierce, dead-doing man,
-
-Compos’d of many ingredient valours,
-
-Just like the manhood of nine tailors.
-
-So a wild Tartar, when he spies
-
-A man that’s handsome, valiant, wise,
-
-If he can kill him, thinks t’ inherit
-
-His wit, his beauty, and his spirit;
-
-As if just so much he enjoy’d
-
-As in another is destroy’d.
-
-For when a giant’s slain in fight,
-
-And mow’d o’erthwart, or cleft downright,
-
-It is a heavy case, no doubt,
-
-A man should have his brains beat out
-
-Because he’s tall, and has large bones;
-
-As men kill beavers for their stones.
-
-But as for our part, we shall tell
-
-The naked truth of what befel;
-
-And as an equal friend to both
-
-The Knight and Bear, but more to troth,
-
-With neither faction shall take part,
-
-But give to each his due desert;
-
-And never coin a formal lie on’t,
-
-To make the Knight o’ercome the giant.
-
-This b’ing profest, we’ve hopes enough,
-
-And now go on where we left off.
-They rode; but authors having not
-
-Determin’d whether pace or trot,
-
-(That is to say, whether tollutation,
-
-As they do term’t, or succussation,)51
-
-We leave it, and go on, as now
-
-Suppose they did, no matter how;
-
-Yet some from subtle hints have got
-
-Mysterious light, it was a trot:
-
-But let that pass: they now begun
-
-To spur their living engines on.
-
-For as whipp’d tops, and bandy’d balls,
-
-The learned hold, are animals;
-
-So horses they affirm to be
-
-Mere engines made by geometry;
-
-===Chinese===
-
-敌军麾下最善战的诸位好汉，
-
-在此点名并一一品评；
-
-骑士慷慨陈词，向他们叫阵，
-
-挑战他们出马一战。
-
-他与塔尔戈尔交手，击溃大熊，
-
-又生擒了那提琴手，
-
-押解前往一座魔堡；
-
-把他牢牢关进木造的巴士底。
-
-从前有位年高的圣哲，
-
-把亚历山大·罗斯通读一过，
-
-他起誓说这个世界——他自有凭证——
-
-是由战斗与爱情构成：
-
-罗曼司正是如此，因为其中
-
-除了爱情与战斗还有何物？
-
-前一样我们没有多少材料
-
-可谈，后一样却有一大堆；
-
-为替受屈者主持公道，
-
-我们打算专论正当的战斗。
-
-说真的，我们的作家难辞其咎：
-
-他们为了炮制某个响亮的名号，
-
-好让现代骑士们依样描摹，
-
-在殴斗厮杀里照葫芦画瓢；
-
-竟像那种人，把整条街夷平，
-
-只为在原址盖起一座宫殿。
-
-他们从不管要死掉多少旁人，
-
-不顾多少母亲、妻子
-
-或孩童，只要能拼凑出
-
-某个凶悍的杀人猛男，
-
-由诸多勇武成分合成，
-
-恰似九个裁缝凑成的胆气。
-
-就像野蛮的鞑靼人，一旦瞅见
-
-谁生得俊美、勇敢、聪慧，
-
-只要能把那人杀死，便自认
-
-继承了对方的智慧、美貌和精气神；
-
-仿佛人家身上毁掉几分，
-
-他便恰好享用几分。
-
-因为巨人在战斗中丧命，
-
-被拦腰砍倒、当顶劈开，
-
-这无疑是桩惨案：
-
-一个人只因为个子高、骨架大，
-
-就该被砸出脑浆，
-
-正如人们为了那对睾丸宰杀海狸。
-
-至于我们，要原原本本
-
-讲出事情的真相；
-
-我们对骑士和大熊
-
-一体同视，但更忠于事实，
-
-不偏袒任何一党，
-
-是谁的功过就归谁；
-
-绝不编一套冠冕堂皇的谎，
-
-硬说骑士降伏了巨人。
-
-话既如此立誓，我们胜券在握，
-
-且接着先前搁下处往下讲。
-
-他们骑马赶路；但作家们
-
-不曾定论是缓步还是小跑，
-
-（也就是说，究竟是慢步摇行，
-
-还是颠簸的碎步疾跑，）51
-
-我们撇开不问，姑且
-
-任他们怎么走吧，无所谓；
-
-不过有人从蛛丝马迹里
-
-得了神秘的启示：那是小跑。
-
-但随它去吧：他们此刻开始
-
-策动自己的活机器向前。
-
-因为正如鞭抽的陀螺、拍击的皮球，
-
-学者们认定，皆属动物；
-
-同理他们断言，马不过是
-
-几何学造出的机器；
-
-===Original===
-
-And were invented first from engines,
-
-As Indian Britons were from Penguins.52
-
-So let them be; and, as I was saying,
-
-They their live engines ply’d, not staying
-
-Until they reach’d the fatal champaign,
-
-Which th’ enemy did then encamp on;
-
-The dire Pharsalian plain, where battle53
-
-Was to be wag’d ’twixt puissant cattle
-
-And fierce auxiliary men,
-
-That came to aid their brethren,
-
-Who now began to take the field,
-
-As Knight from ridge of steed beheld.
-
-For as our modern wits behold,
-
-Mounted a pick-back on the old,
-
-Much further oft; much further he,
-
-Rais’d on his aged beast could see;
-
-Yet not sufficient to descry
-
-All postures of the enemy;
-
-Wherefore he bids the Squire ride further,
-
-T’ observe their numbers, and their order;
-
-That when their motions he had known,
-
-He might know how to fit his own.
-
-Meanwhile he stopp’d his willing steed,
-
-To fit himself for martial deed.
-
-Both kinds of metal he prepar’d,
-
-Either to give blows, or to ward:
-
-Courage and steel, both of great force,
-
-Prepar’d for better or for worse.
-
-His death-charg’d pistols he did fit well,
-
-Drawn out from life-preserving vittle.
-
-These being prim’d, with force he labour’d
-
-To free ’s sword from retentive scabbard;
-
-And, after many a painful pluck,
-
-From rusty durance he bail’d tuck.
-
-Then shook himself, to see that prowess
-
-In scabbard of his arms sat loose;
-
-And, rais’d upon his desp’rate foot,
-
-On stirrup-side he gaz’d about,
-
-Portending blood, like blazing star,
-
-The beacon of approaching war.
-
-Ralpho rode on with no less speed
-
-Than Hugo in the forest did;
-
-But far more in returning made;
-
-For now the foe he had survey’d,
-
-Rang’d as to him they did appear,
-
-With van, main battle, wings, and rear.
-
-I’ the head of all this warlike rabble,
-
-Crowdero march’d, expert and able.
-
-Instead of trumpet and of drum,
-
-That makes the warrior’s stomach come,
-
-Whose noise whets valour sharp, like beer
-
-By thunder turn’d to vinegar,
-
-(For if a trumpet sound, or drum beat,
-
-Who has not a month’s mind to combat?)
-
-A squeaking engine he apply’d
-
-Unto his neck, on north-east side,
-
-Just where the hangman does dispose,
-
-To special friends, the knot of noose:
-
-For ’tis great grace, when statesmen straight
-
-Dispatch a friend, let others wait.
-
-His warped ear hung o’er the strings,
-
-Which was but souse to chitterlings:
-
-For guts, some write, ere they are sodden,
-
-Are fit for music, or for pudden;
-
-===Chinese===
-
-而且最初乃是从机器演变而来，
-
-正如不列颠的印第安人出自企鹅。52
-
-就算如此吧；且说我们方才讲到，
-
-他们策动活机器不停蹄，
-
-直到抵达那决定命运的平原，
-
-敌军正在那里扎营；
-
-那可怖的法萨罗平原，战役53
-
-将在威风凛凛的畜生
-
-与凶猛的人类义勇军之间展开，
-
-后者赶来驰援他们的教友，
-
-此刻开始列阵上场，
-
-骑士在马背上看得清楚。
-
-正如我们的现代才子
-
-骑在古人肩头，
-
-往往看得更远；他也是，
-
-骑在老马上望得更远；
-
-却仍不足以窥破
-
-敌军的一切部署；
-
-于是他命侍从再往前探，
-
-去查探对方的兵力和阵形；
-
-待摸清了他们的动向，
-
-他好定下自家的方略。
-
-这时他勒住那情愿的坐骑，
-
-好替自己整好武备。
-
-两种金属他都备齐——
-
-出手打击或举手招架皆宜：
-
-胆气与钢铁，两皆大力，
-
-不问吉凶都已备齐。
-
-他那装满死亡弹药的短枪，
-
-从保命干粮袋里掏出，装填妥当。
-
-装填完毕，他又费力
-
-把剑从紧抱不舍的剑鞘里解救；
-
-费了好一番生拉硬拽，
-
-才把直剑从锈牢中保释出狱。
-
-然后他抖擞身子，看看
-
-胳膊这副刀鞘里武艺可还合身；
-
-又单脚立上决死的马镫，
-
-在镫旁左右眺望，
-
-预示着流血，像一颗彗星，
-
-那是大战将临的信标。
-
-拉尔福纵马疾驰，速度
-
-不逊当年林中的雨果；
-
-不过归程更是快上几分；
-
-此刻敌阵他已侦察清楚，
-
-照他眼中所见一一部署：
-
-前卫、中军、两翼和后卫俱全。
-
-在这支尚武的乌合之众最前头，
-
-克劳德罗行进着，内行而干练。
-
-代替那催起战士胃口的
-
-军号和战鼓——
-
-那声响把勇气磨得锋利，好比雷声
-
-把啤酒激成的酸醋，
-
-（因为号角一响、战鼓一擂，
-
-谁不顿生厮杀之念？）——
-
-他把一件吱吱作响的家什
-
-架上了自己的脖子，在东北一侧，
-
-恰是刽子手给特别的交情
-
-安顿绞索结扣的地方：
-
-因为政治家们干脆利落，
-
-先送一位朋友上路、教旁人稍候，
-
-那可是天大的恩典。
-
-他那歪耳朵垂悬在琴弦上，
-
-那耳朵不过是配小肠的一碟卤猪耳：
-
-因为有作者写道，肠子
-
-还没下锅煮之前，
-
-要么拿来奏乐，要么灌做香肠；
-
-===Original===
-
-From whence men borrow ev’ry kind
-
-Of minstrelsy by string or wind.
-
-His grisly beard was long and thick,
-
-With which he strung his fiddle-stick;
-
-For he to horse-tail scorn’d to owe,
-
-For what on his own chin did grow.
-
-Chiron,54 the four-legg’d bard, had both
-
-A beard and tail of his own growth;
-
-And yet by authors ’tis averr’d,
-
-He made use only of his beard.
-
-In Staffordshire, where virtuous worth
-
-Does raise the minstrelsy, not birth;55
-
-Where bulls do choose the boldest king,
-
-And ruler, o’er the men of string;
-
-(As once in Persia, ’tis said,
-
-Kings were proclaim’d by a horse that neigh’d;)
-
-He bravely venturing at a crown,
-
-By chance of war was beaten down,
-
-And wounded sore. His leg then broke,
-
-Had got a deputy of oak:
-
-For when a shin in fight is cropp’d,
-
-The knee with one of timber’s propp’d,
-
-Esteem’d more honourable than the other,
-
-And takes place, though the younger brother.
-Next march’d brave Orsin, famous for
-
-Wise conduct, and success in war:
-
-A skilful leader, stout, severe,
-
-Now marshal to the champion bear.
-
-With truncheon, tipp’d with iron head,
-
-The warrior to the lists he led;
-
-With solemn march and stately pace,
-
-But far more grave and solemn face;
-
-Grave as the Emperor of Pegu56
-
-Or Spanish Potentate, Don Diego.
-
-This leader was of knowledge great,
-
-Either for charge or for retreat.
-
-He knew when to fall on pell-mell;
-
-To fall back and retreat as well.
-
-So lawyers, lest the bear defendant,
-
-And plaintiff dog, should make an end on’t,
-
-Do stave and tail with writs of error,
-
-Reverse of judgment, and demurrer,
-
-To let them breathe a while, and then
-
-Cry whoop, and set them on agen.
-
-As Romulus a wolf did rear,
-
-So he was dry-nurs’d by a bear,
-
-That fed him with the purchas’d prey
-
-Of many a fierce and bloody fray;
-
-Bred up, where discipline most rare is,
-
-In military Garden Paris.57
-
-For soldiers heretofore did grow
-
-In gardens just as weeds do now,
-
-Until some splay-foot politicians
-
-T’ Apollo offer’d up petitions
-
-For licensing a new invention
-
-They’d found out of an antique engine,
-
-To root out all the weeds that grow
-
-In public gardens at a blow,
-
-And leave th’ herbs standing. Quoth Sir Sun,
-
-My friends, that is not to be done.
-
-Not done! quoth Statesmen; yes, an’t please ye,
-
-When it’s once known, you’ll say ’tis easy.
-
-Why then let’s know it, quoth Apollo.
-
-We’ll beat a drum, and they’ll all follow.
-
-===Chinese===
-
-人类的一切丝竹管弦之乐，
-
-都是从那里借来的。
-
-他花白的胡须又长又密，
-
-琴弓的弦就取自那里；
-
-因为自家下巴上长出来的东西，
-
-他不屑去靠马尾凑合。
-
-喀戎，54那位四条腿的乐师，
-
-胡须和尾巴都是自家所长；
-
-然而据作家们言之凿凿，
-
-他只用了胡须那一项。
-
-在斯塔福德郡，那里凭德行
-
-而非出身抬高乐师的身价；55
-
-那里的公牛推选最勇猛者
-
-为王，统领弦乐诸君子；
-
-（正如据说古时候在波斯，
-
-国王是靠一匹嘶鸣的马拥立的；）
-
-他奋勇上场去争夺王冠，
-
-却因战阵无常被打翻在地，
-
-伤得不轻。他那条断了的腿
-
-于是请了位橡木代理：
-
-因为小腿在战斗中折了，
-
-膝盖就得靠木桩支撑，
-
-这条腿反倒比那条更体面，
-
-虽是弟弟，位次却在兄长之前。
-
-接着行来的是勇猛的奥辛，
-
-以善用兵、多胜仗著称：
-
-一位干练的统帅，剽悍而严厉，
-
-现任擂主大熊的元帅。
-
-他手持包铁头的短棍，
-
-把武士引进比武场；
-
-行军肃穆，步伐雍容，
-
-那张脸却更是庄重深沉；
-
-庄重得如同勃固的皇帝，56
-
-或西班牙的权贵堂迭戈。
-
-这位统领学识渊博，
-
-冲锋退却两皆精通。
-
-他懂得何时一拥而上乱斗一场；
-
-也懂得何时收兵从容退场。
-
-正如律师们，生怕被告熊
-
-和原告狗就此了结官司，
-
-便用错误令、撤销原判
-
-和抗辩状来拆解拖延，
-
-让它们喘口气，然后再
-
-一声唆哨，放它们重新咬起。
-
-正如罗慕路斯由母狼哺乳，
-
-他则由一头熊干养大，
-
-那熊用一场场凶残血战
-
-猎来的赃物喂养他；
-
-他受训之地军纪最为精良——
-
-在军校苗圃"巴黎园"。57
-
-因为从前的士兵就像如今的杂草
-
-长在园圃里，
-
-直到几位八字脚的政客
-
-向阿波罗递上呈文，
-
-申请给一项新发明颁发执照——
-
-他们从古董机械里琢磨出的——
-
-好把公立园林里的杂草一鼓作气
-
-连根拔尽，
-
-只留香草昂然挺立。太阳老爷说：
-
-朋友们，这个可办不到。
-
-办不到！政客们说；办得到的，您瞧着，
-
-一经知道，您就会说容易。
-
-那就让我们知道知道吧，阿波罗说。
-
-我们只消擂响战鼓，他们全会跟上来。
-
-===Original===
-
-A drum! (quoth Phoebus;) troth, that’s true;
-
-A pretty invention, quaint and new.
-
-But though of voice and instrument
-
-We are the undoubted president,
-
-We such loud music don’t profess:
-
-The devil’s master of that office,
-
-Where it must pass, if ’t be a drum;
-
-He’ll sign it with Cler. Parl. Dom. Com.
-
-To him apply yourselves, and he
-
-Will soon dispatch you for his fee.
-
-They did so; but it prov’d so ill,
-
-Th’ had better let ’em grow there still.
-
-But to resume what we discoursing
-
-Were on before, that is, stout Orsin:
-
-That which so oft, by sundry writers,
-
-Has been applied t’ almost all fighters,
-
-More justly may b’ ascrib’d to this
-
-Than any other warrior, (viz.)
-
-None ever acted both parts bolder,
-
-Both of a chieftain and a soldier.
-
-He was of great descent, and high
-
-For splendour and antiquity;
-
-And from celestial origine
-
-Deriv’d himself in a right line:
-
-Not as the ancient heroes did,
-
-Who, that their base births might be hid,
-
-(Knowing they were of doubtful gender,
-
-And that they came in at a windore,)
-
-Made Jupiter himself, and others
-
-O’ th’ gods, gallants to their own mothers,
-
-To get on them a race of champions
-
-(Of which old Homer first made lampoons.)
-
-Arctophylax, in northern sphere,
-
-Was his undoubted ancestor:
-
-From him his great forefathers came,
-
-And in all ages bore his name.
-
-Learned he was in med’c’nal lore;
-
-For by his side a pouch he wore,
-
-Replete with strange hermetic powder,
-
-That wounds nine miles point-blank would solder,
-
-By skilful chemist, with great cost,
-
-Extracted from a rotten post;
-
-But of a heav’nlier influence
-
-Than that which mountebanks dispense;
-
-Though by Promethean fire made,58
-
-As they do quack that drive that trade.
-
-For as when slovens do amiss
-
-At others doors, by stool or piss,
-
-The learned write, a red-hot spit
-
-B’ing prudently apply’d to it,
-
-Will convey mischief from the dung
-
-Unto the part that did the wrong,
-
-So this did healing; and as sure
-
-As that did mischief, this could cure.
-Thus virtuous Orsin was endu’d
-
-With learning, conduct, fortitude,
-
-Incomparable: and as the prince
-
-Of poets, Homer, sung long since,
-
-A skilful leech is better far
-
-Than half an hundred men of war,
-
-So he appear’d; and by his skill,
-
-No less than dint of sword, could kill.
-The gallant Bruin march’d next him,
-
-With visage formidably grim,
-
-And rugged as a Saracen,
-
-Or Turk of Mahomet’s own kin;
-
-===Chinese===
-
-战鼓！（福玻斯说；）老实讲，此言不差；
-
-一项可爱的发明，古怪又新颖。
-
-不过嗓音和乐器虽由我们
-
-执掌，是无可置疑的会长，
-
-这等吵闹的音乐我们可不治：
-
-那一司的正主是魔鬼，
-
-若果真是面战鼓，得经他核准；
-
-他会签上"Cler. Parl. Dom. Com."。
-
-诸位自去寻他，只要付足手续费，
-
-他很快便会给诸位办妥。
-
-他们照办了；可结果糟得很，
-
-还不如让它们照旧长在园里。
-
-且把话头捡起，方才我们
-
-正说到哪里？——勇猛的奥辛：
-
-历代形形色色的作家
-
-加在几乎所有武人头上的考语，
-
-用在他身上比用在
-
-任何别的武士身上都更贴切，那就是：
-
-从来无人把统帅和士兵
-
-两个行当都干得这般大胆。
-
-他出身显赫，家世
-
-论气派论古老都属顶尖；
-
-他从天界的渊源
-
-一脉直线传到自身：
-
-他不学古代英雄那一套：
-
-为遮掩自己卑贱的出身，
-
-（自知性别来历存疑，
-
-是从窗户里爬进娘胎的，）
-
-便教朱庇特本人连同别的
-
-天神，给自己的母亲当情郎，
-
-生下一窝冠军豪杰
-
-（老荷马头一个就此作讽刺诗）。
-
-北天球上的守熊星，
-
-是他确凿无疑的先祖：
-
-他那些显赫的列祖列宗都出自
-
-守熊星门下，历代承袭这姓氏。
-
-他还精通医道；
-
-腰间挂着一个药囊，
-
-装满奇妙的赫尔墨斯药粉，
-
-九英里外的伤口平射也能焊合，
-
-乃由高明的化学家
-
-耗费巨资从一根烂柱子上提炼；
-
-只是药力更为神圣，
-
-远非走方郎中所配可比；
-
-虽也是用普罗米修斯之火炼成，58
-
-同那些跑江湖的如出一辙。
-
-因为正如有学问的人写道：
-
-懒汉在人家门口拉屎撒尿，
-
-只要把一根烧红的通条
-
-审慎地戳将过去，
-
-就能把祸害从粪便
-
-转移到肇事的那一部分；
-
-这药粉也如此这般治病；那通条
-
-作恶有多灵验，这药粉疗伤就有多灵验。
-
-如此，贤德的奥辛兼备
-
-学识、将才与胆魄，
-
-举世无双：正如诗坛之王
-
-荷马早已吟唱：
-
-一个高明的医师
-
-抵得上五十个战阵武夫，
-
-他正是如此；凭他的医术，
-
-杀人不逊于剑锋之利。
-
-英武的布鲁因行在他身旁，
-
-那张脸狰狞可怖，
-
-粗砺得赛过萨拉森人，
-
-或是穆罕默德嫡亲的土耳其佬；
-
-===Original===
-
-Clad in a mantle *della guerre*
-
-Of rough impenetrable fur;
-
-And in his nose, like Indian king,
-
-He wore, for ornament, a ring;
-
-About his neck a threefold gorget,
-
-As rough as trebled leathern target;
-
-Armed, as heralds, cant, and langued;
-
-Or, as the vulgar say, sharp-fanged.
-
-For as the teeth in beasts of prey
-
-Are swords, with which they fight in fray;
-
-So swords, in men of war, are teeth,
-
-Which they do eat their vittle with.
-
-He was by birth, some authors write,
-
-A Russian; some, a Muscovite;
-
-And ’mong the Cossacks had been bred,59
-
-Of whom we in diurnals read,
-
-That serve to fill up pages here,
-
-As with their bodies ditches there.
-
-Scrimansky was his cousin-german,
-
-With whom he serv’d, and fed on vermin;
-
-And when these fail’d, he’d suck his claws,
-
-And quarter himself upon his paws.
-
-And though his countrymen, the Huns,60
-
-Did stew their meat between their bums
-
-And th’ horses backs o’er which they straddle,
-
-And ev’ry man eat up his saddle;
-
-He was not half so nice as they,
-
-But eat it raw when ’t came in’s way.
-
-He had trac’d countries far and near,
-
-More than Le Blanc, the traveller;
-
-Who writes, he spous’d in India,
-
-Of noble house, a lady gay,61
-
-And got on her a race of worthies,
-
-As stout as any upon earth is.
-
-Full many a fight for him between
-
-Talgol and Orsin oft had been
-
-Each striving to deserve the crown
-
-Of a sav’d citizen; the one
-
-To guard his bear; the other fought
-
-To aid his dog; both made more stout
-
-By sev’ral spurs of neighbourhood,
-
-Church-fellow-membership, and blood;
-
-But Talgol, mortal foe to cows,
-
-Never got aught of him but blows;
-
-Blows hard and heavy, such as he
-
-Had lent, repaid with usury.
-Yet Talgol was of courage stout,
-
-And vanquish’d oft’ner than he fought:
-
-Inur’d to labour, sweat and toil,
-
-And like a champion shone with oil.
-
-Right many a widow his keen blade,
-
-And many fatherless had made.
-
-He many a boar and huge dun-cow
-
-Did, like another Guy, o’erthrow;
-
-But Guy with him in fight compar’d,
-
-Had like the boar or dun-cow far’d.
-
-With greater troops of sheep h’ had fought
-
-Than Ajax or bold Don Quixote:
-
-And many a serpent of fell kind,
-
-With wings before and stings behind,
-
-Subdu’d, as poets say, long agone,
-
-Bold Sir George, St. George, did the dragon.
-
-Nor engine, nor device polemic,
-
-Disease, nor doctor epidemic,
-
-Though stor’d with deletory med’cines,
-
-(Which whosoever took is dead since,)
-
-===Chinese===
-
-身披一袭*战袍*，
-
-用粗硬不透的毛皮裁成；
-
-鼻子上像印度君王，
-
-戴着一枚环作装饰；
-
-颈间三叠的护颈，
-
-粗砺如同三层皮盾；
-
-按纹章官的说法，武装完备，齿舌鲜明；
-
-照俗话讲，就是獠牙尖利。
-
-因为猛兽在厮杀中使的
-
-牙齿便是刀剑；
-
-同样，武人的刀剑便是牙齿，
-
-他们就用它嚼饭吃。
-
-他的出身，有作者写道
-
-是俄罗斯人；也有人说是莫斯科人；
-
-他在哥萨克人中间长大，59
-
-日报上我们常读到这群人，
-
-在这里他们拿来填满版面，
-
-在那里他们拿身子填平壕沟。
-
-斯基曼斯基是他的嫡亲表兄，
-
-他曾随他吃粮当差，以虫豸为食；
-
-虫豸断顿的时候，他就嘬自己的爪子，
-
-靠四只脚掌屯粮自给。
-
-虽然他的同胞匈奴人，60
-
-把肉夹在屁股和
-
-胯下马背之间焖熟，
-
-然后每人吃掉自己的马鞍；
-
-他却连他们一半的讲究也没有，
-
-肉一入眼，生吞活剥。
-
-他跑过的国土又远又近，
-
-赛过旅行家勒布朗；
-
-勒布朗笔下写道，他在印度
-
-迎娶了名门的娇娘，61
-
-与她生下一窝英杰，
-
-世上任何豪杰都一般壮实。
-
-为了他，塔尔戈尔和奥辛之间
-
-打过多少回恶仗，
-
-人人争戴那顶
-
-救护市民的桂冠；一个
-
-为大熊而战；另一个
-
-为自己的狗效命；两人更因
-
-邻人之谊、教友之情和血脉
-
-愈发斗志昂扬；
-
-但塔尔戈尔，牛族的死敌，
-
-在他身上只讨到拳头；
-
-又狠又重的拳头，正照他
-
-借出的那般，连本带利奉还。
-
-不过塔尔戈尔勇气刚烈，
-
-不战而胜的次数多于实战：
-
-惯于劳苦、汗水和苦役，
-
-像角斗士一样油光锃亮。
-
-他那一柄快刀，造就了
-
-多少寡妇和孤儿。
-
-他撂倒过的野猪和灰牛
-
-不计其数，俨然又一个盖伊；
-
-但盖伊若与他真刀真枪比过，
-
-下场准跟那野猪灰牛一样。
-
-他大战过的羊群之众，
-
-超过埃阿斯或堂吉诃德：
-
-他还制服过许多毒蛇，
-
-前有翅膀后有毒刺，
-
-正如诗人们所说，很久以前
-
-勇猛的乔治爵士——圣乔治——屠过龙。
-
-任凭攻城器械、论战伎俩，
-
-任凭瘟疫、时疫大夫，
-
-哪怕库藏的尽是绝命的药，
-
-（谁吞下谁就得死，）
-
-===Original===
-
-E’er sent so vast a colony
-
-To both the underworlds as he:
-
-For he was of that noble trade
-
-That demi-gods and heroes made,
-
-Slaughter and knocking on the head,
-
-The trade to which they all were bred;
-
-And is, like others, glorious when
-
-’Tis great and large, but base if mean:
-
-The former rides in triumph for it,
-
-The latter in a two-wheel’d chariot,
-
-For daring to profane a thing
-
-So sacred with vile bungling.
-Next these the brave Magnano came;
-
-Magnano, great in martial fame.
-
-Yet when with Orsin he wag’d fight,
-
-’Tis sung, he got but little by ’t.
-
-Yet he was fierce as forest boar,
-
-Whose spoils upon his back he wore,
-
-As thick as Ajax’ seven-fold shield,
-
-Which o’er his brazen arms he held:
-
-But brass was feeble to resist
-
-The fury of his armed fist;
-
-Nor could the hardest ir’n hold out
-
-Against his blows, but they would through’t.
-In magic he was deeply read
-
-As he that made the brazen head;
-
-Profoundly skill’d in the black art,
-
-As English Merlin for his heart;62
-
-But far more skilful in the spheres
-
-Than he was at the sieve and shears.
-
-He could transform himself in colour
-
-As like the devil as a collier;
-
-As like as hypocrites in show
-
-Are to true saints, or crow to crow.
-
-Of warlike engines he was author,
-
-Devis’d for quick dispatch of slaughter:
-
-The cannon, blunderbuss, and saker,
-
-He was th’ inventor of, and maker:
-
-The trumpet, and the kettle-drum,
-
-Did both from his invention come.
-
-He was the first that e’er did teach
-
-To make, and how to stop, a breach.
-
-A lance he bore with iron pike;
-
-Th’ one half would thrust, the other strike;
-
-And when their forces he had join’d,
-
-He scorn’d to turn his parts behind.
-He Trulla lov’d; Trulla, more bright
-
-Than burnish’d armour of her knight:
-
-A bold virago, stout and tall
-
-As Joan of France, or English Mall,63
-
-Thro’ perils both of wind and limb,
-
-Thro’ thick and thin, she follow’d him,
-
-In ev’ry adventure h’ undertook,
-
-And never him or it forsook:
-
-At breach of wall, or hedge surprise,
-
-She shar’d i’ th’ hazard and the prize:
-
-At beating quarters up, or forage,
-
-Behav’d herself with matchless courage;
-
-And laid about in fight more busily
-
-Than the Amazonian dame Penthesile.64
-And though some critics here cry shame,
-
-And say our authors are to blame,
-
-That (spite of all philosophers,
-
-Who hold no females stout but bears,
-
-And heretofore did so abhor
-
-That women should pretend to war,
-
-===Chinese===
-
-也从未曾把这么庞大的一支
-
-殖民地送进两重冥府：
-
-因为他干的正是那门
-
-造就半神与英雄的高贵行当——
-
-屠杀，外加往脑袋上猛敲，
-
-他们全都是这行里养大的；
-
-这行当同别的一样，干得
-
-轰轰烈烈便荣耀，小打小闹便下贱：
-
-前者为此乘凯旋车，
-
-后者坐双轮囚车，
-
-因为竟敢用拙劣的糟蹋
-
-亵渎如此神圣的行业。
-
-随后到来的是勇猛的马尼亚诺；
-
-马尼亚诺，武名赫赫。
-
-可他与奥辛交手的时候，
-
-歌里唱道，他没讨到多少便宜。
-
-不过他凶悍如林中野猪，
-
-把猎获的战利品披挂背上，
-
-厚实得赛过埃阿斯的七层盾，
-
-罩在他青铜的臂铠外：
-
-可青铜太不顶事，挡不住
-
-他那铁拳的怒火；
-
-再硬的铁也扛不住他的拳头，
-
-一击之下便透体而过。
-
-论魔法，他钻研之深
-
-不亚于铸铜头的那位；
-
-论黑法造诣之精，
-
-丝毫不输英国的默林，这是心里话；62
-
-不过他推步星象的本事，
-
-远胜人家摆筛弄剪的占卜。
-
-他能把自己变得黑不溜秋，
-
-活像魔鬼，赛过运煤工；
-
-像戏台上的伪君子
-
-酷肖真圣徒，或乌鸦像乌鸦。
-
-他还是各式战争器械的祖师，
-
-专为从速料理杀戮而设计：
-
-大炮、大口径铳、攻城炮，
-
-都是他发明制造；
-
-军号和铜鼓，
-
-也都出自他的巧思。
-
-破城的缺口怎么开、怎么堵，
-
-头一个开课授业的就是他。
-
-他使一杆铁尖长矛；
-
-一半用来突刺，一半用来抡打；
-
-待他把两股力量合而为一，
-
-便再不肯让哪个部位殿后。
-
-他爱着特鲁拉；特鲁拉
-
-比她骑士的抛光铠甲更亮眼：
-
-一位大胆的悍女，又壮又高，
-
-赛过法兰西的贞德或英国的莫尔，63
-
-任凭风浪与肢体之险，
-
-赴汤蹈火，她都跟着他，
-
-他冒的每一趟险她都奉陪，
-
-从不曾把他或冒险抛下：
-
-破墙攻垣，或是树篱突袭，
-
-风险和彩头她都有一份；
-
-夜袭营地、四出打粮，
-
-她都表现得勇气无双；
-
-厮杀起来比亚马逊女杰
-
-彭忒西勒亚还要忙上三分。64
-
-尽管此处有些批评家大呼有伤风化，
-
-说是我们的作家难辞其咎：
-
-（居然无视哲学家们——
-
-他们认定雌的里头只有母熊够悍，
-
-而且自古如此厌恶
-
-女人胆敢觊觎战争，
-
-连最剽悍的夫人也不许
-
-以赫拉克勒斯之名起誓——）65
-
-竟让娇弱的夫人小姐们在书里
-
-泼妇和土耳其人似的开打；
-
-把娘家的兵器搁置一旁
-
-——她们的贞静——跨开腿骑马；
-
-挺矛冲向男人，在光天化日的
-
-旷野上挥舞赤裸的家伙；
-
-比如剽悍的阿尔米达、大胆的塔莱斯特里斯，66
-
-还有那位一心想当
-
-贡迪伯特情人的；67幸而他还有恩典，
-
-宁肯娶了个乡下姑娘；
-
-他们说，这纯属胡编，毫无道理，
-
-而且对政府贻害不浅——
-
-他们认定政府这东西
-
-靠散文是万万撑不住的；
-
-把自然剥到皮包骨，
-
-你也找不见这等事。
-
-也许如此；不过我们所讲
-
-特鲁拉的这些奇事，
-
-自有目击者出面作证，
-
-或者，同样顶用，白纸黑字印出来；
-
-若诸位还不肯信我们的话，
-
-我们自有档案记录为凭。
-
-===Original===
-
-They would not suffer the stoutest dame
-
-To swear by Hercules’s name)65
-
-Make feeble ladies in their works,
-
-To fight like termagants and Turks;
-
-To lay their native arms aside,
-
-Their modesty, and ride astride;
-
-To run a-tilt at men, and wield
-
-Their naked tools in open field;
-
-As stout Armida, bold Thalestris,66
-
-And she that would have been the mistress
-
-Of Gondibert;67 but he had grace,
-
-And rather took a country lass;
-
-They say, ’tis false, without all sense,
-
-But of pernicious consequence
-
-To government, which they suppose
-
-Can never be upheld in prose;
-
-Strip Nature naked to the skin,
-
-You’ll find about her no such thing.
-
-It may be so; yet what we tell
-
-Of Trulla that’s improbable,
-
-Shall be depos’d by those who’ve seen’t,
-
-Or, what’s as good, produc’d in print:
-
-And if they will not take our word,
-
-We’ll prove it true upon record.
-The upright Cerdon next advanc’t,
-
-Of all his race the valiant’st:
-
-Cerdon the Great, renown’d in song,
-
-Like Herc’les, for repair of wrong:
-
-He rais’d the low and fortify’d
-
-The weak against the strongest side:
-
-Ill has he read, that never hit
-
-On him in Muses’ deathless writ.
-
-He had a weapon keen and fierce,
-
-That through a bull-hide shield would pierce,
-
-And cut it in a thousand pieces,
-
-Though tougher than the Knight of Greece his,
-
-With whom his black-thumb’d ancestor
-
-Was comrade in the ten years war:
-
-For when the restless Greeks sat down
-
-So many years before Troy town,
-
-And were renown’d, as Homer writes,
-
-For well sol’d boots no less than fights,
-
-They ow’d that glory only to
-
-His ancestor, that made them so.
-
-Fast friend he was to Reformation,
-
-Until ’twas worn quite out of fashion.
-
-Next rectifier of wry law,
-
-And would make three to cure one flaw.
-
-Learned he was, and could take note,
-
-Transcribe, collect, translate, and quote.
-
-But preaching was his chiefest talent,
-
-Or argument, in which b’ing valiant,
-
-He us’d to lay about and stickle,
-
-Like ram or bull, at conventicle:
-
-For disputants, like rams and bulls,
-
-Do fight with arms that spring from skulls.
-Last Colon came, bold man of war,
-
-Destin’d to blows by fatal star;
-
-Right expert in command of horse,
-
-But cruel, and without remorse.
-
-That which of Centaur long ago
-
-Was said, and has been wrested to
-
-Some other knights, was true of this;
-
-He and his horse were of a piece.
-
-One spirit did inform them both;
-
-The self-same vigour, fury, wroth;
-
-===Chinese===
-
-接着上场的是刚正的塞尔东，
-
-全族里最英勇的那位：
-
-大塞尔东，歌谣里传颂，
-
-像赫剌克勒斯，专管平冤雪枉：
-
-他扶起卑贱者，替弱者撑腰，
-
-去对抗最强横的一方：
-
-谁若在缪斯不朽的文章里
-
-没读到过他，那书算白读了。
-
-他有一件兵器又快又猛，
-
-牛皮盾牌也能一穿到底，
-
-剁它个千儿八百片，
-
-哪怕比希腊骑士的那面更坚韧——
-
-他那黑拇指的先祖
-
-曾随那位英雄共赴十年征战：
-
-因为当年不知疲倦的希腊人
-
-围坐特洛伊城下这么多年，
-
-据荷马笔下所载，凭好靴底
-
-与凭恶战同样扬名，
-
-那荣耀全得归功于
-
-替他们纳靴底的先祖。
-
-他是改革派的铁杆朋友，
-
-直到这玩意儿彻底过了时。
-
-其次又是歪法律的矫正师，
-
-治一处毛病要新造三处。
-
-他学问渊博，会记笔记、
-
-誊抄、辑录、翻译、征引。
-
-但讲道才是他头号的本事，
-
-再就是论战，论战中他勇猛非常，
-
-惯于四处开火、死缠烂打，
-
-像公羊公牛那样顶角，
-
-就在教友聚会的场子上：
-
-因为论战家同公羊公牛一样，
-
-都是用脑壳上生出的兵器打架。
-
-最后登场的是科隆，剽悍的武人，
-
-命星注定要在棍棒下讨生活；
-
-指挥骑兵的行家里手，
-
-只是残忍，毫无恻隐。
-
-那句评半人马的老话，
-
-虽已被挪用到
-
-别的骑士头上，用在他身上才地道：
-
-他和他的马本是一体。
-
-同一个灵魂贯注两者；
-
-一样的劲头、狂暴、怒火；
-
-===Original===
-
-Yet he was much the rougher part,
-
-And always had a harder heart:
-
-Although his horse had been of those
-
-That fed on man’s flesh, as fame goes.
-
-Strange food for horse! and yet, alas!
-
-It may be true, for flesh is grass.
-
-Sturdy he was, and no less able
-
-Than Hercules to clean a stable;
-
-As great a drover, and as great
-
-A critic too, in hog or neat.
-
-He ripp’d the womb up of his mother,
-
-Dame Tellus, ’cause she wanted fother
-
-And provender wherewith to feed
-
-Himself, and his less cruel steed.
-
-It was a question, whether he
-
-Or ’s horse were of a family
-
-More worshipful: ’till antiquaries
-
-(After th’ had almost por’d out their eyes)
-
-Did very learnedly decide
-
-The business on the horse’s side;
-
-And prov’d not only horse, but cows,
-
-Nay, pigs, were of the elder house:
-
-For beasts, when man was but a piece
-
-Of earth himself, did th’ earth possess.
-These worthies were the chief that led
-
-The combatants, each in the head
-
-Of his command, with arms and rage,
-
-Ready and longing to engage.
-
-The numerous rabble was drawn out
-
-Of sev’ral counties round about,
-
-From villages remote, and shires,
-
-Of east and western hemispheres:
-
-From foreign parishes and regions,
-
-Of different manners, speech, religions,
-
-Came men and mastiffs; some to fight
-
-For fame and honour, some for sight.
-
-And now the field of death, the lists,
-
-Were enter’d by antagonists,
-
-And blood was ready to be broach’d,
-
-When Hudibras in haste approach’d,
-
-With Squire and weapons, to attack ’em;
-
-But first thus from his horse bespake ’em:
-What rage, O citizens! what fury
-
-Doth you to these dire actions hurry?
-
-What oestrum, what phrenetic mood,68
-
-Makes you thus lavish of your blood,
-
-While the proud Vies your trophies boast
-
-And unreveng’d walks﻿—ghost?
-
-What towns, what garrisons might you
-
-With hazard of this blood subdue,
-
-Which now y’ are bent to throw away
-
-In vain, untriumphable fray!
-
-Shall saints in civil bloodshed wallow
-
-Of saints, and let the Cause lie fallow?
-
-The Cause for which we fought and swore
-
-So boldly, shall we now give o’er?
-
-Then, because quarrels still are seen
-
-With oaths and swearings to begin,
-
-The solemn League and Covenant
-
-Will seem a mere God-dam-me rant;
-
-And we, that took it, and have fought,
-
-As lewd as drunkards that fall out.
-
-For as we make war for the king
-
-Against himself, the self-same thing,
-
-Some will not stick to swear, we do
-
-For God and for religion too:
-
-===Chinese===
-
-不过他属粗坯的那一半，
-
-心肠也总更硬上几分：
-
-虽然据传闻，他那匹马
-
-素来以人肉为食。
-
-马吃这个，怪哉！可是唉！
-
-兴许是真，因为血肉本是草。
-
-他身强力壮，打扫牛棚的能耐
-
-不输赫剌克勒斯；
-
-赶牲口是把好手，相起
-
-猪牛来更是行家。
-
-他剖开了母亲——
-
-特卢斯夫人——的肚子，
-
-只因她舍不得草料
-
-来喂养他自己
-
-和他那匹稍逊一筹的狠马。
-
-有一桩悬案：他和他的马
-
-到底谁的家世
-
-更尊贵：直到考据家们
-
-（眼睛差点看瞎了之后）
-
-以极渊博的学问断定
-
-此案马家胜诉；
-
-还证明不止马，连牛，
-
-连猪，都出自更古老的门第：
-
-因为人还不过是块土坷垃，
-
-走兽早已占有了大地。
-
-这些豪杰便是领头的统领，
-
-各自统率本部人马，
-
-兵械在手，怒火满膛，
-
-只待厮杀，望眼欲穿。
-
-那大队乌合之众则从
-
-周边各郡抽调而来，
-
-从僻远的村庄和州县，
-
-来自东西两半球的教区：
-
-从异乡的堂区和地界，
-
-习俗、语言、信仰各不相同，
-
-来的是人和猛犬：有的为
-
-名利厮杀，有的为看个热闹。
-
-此时，死亡之场、比武之围，
-
-已由对阵双方踏进，
-
-鲜血即将开闸，
-
-休迪布拉斯恰在此时
-
-带着侍从和兵器赶到；
-
-他先在马上如此开腔：
-
-哦公民们！是何等的狂怒，
-
-何等的暴戾，
-
-催逼你们干出这等凶事？
-
-是何种狂热，何种疯癫，68
-
-教你们如此挥霍热血，
-
-任凭骄横的胜利者夸耀
-
-你们的战利品，
-
-而你们含冤的鬼魂无人昭雪？
-
-凭冒这点血的风险，你们本可
-
-攻下多少城镇和要塞，
-
-如今却要把它白白抛洒
-
-在一场徒劳、无谓的混战里！
-
-难道圣徒们要在圣徒的
-
-内战血泊里打滚，
-
-却任"事业"的田地撂荒？
-
-我们曾为之奋战、
-
-赌咒发誓如此豪壮的"事业"，
-
-如今难道就此撒手？
-
-再者，因为争端向来
-
-都以赌咒发誓开场，
-
-那神圣庄严的《盟约与圣约》
-
-便要显得像一句"天杀的"醉话；
-
-而我们这些立约照办、
-
-当真开打的人，也就同
-
-撒酒疯的醉鬼一般下作。
-
-因为我们既为国王
-
-讨伐国王本人，那么同理，
-
-自会有人一口咬定：我们
-
-也是替上帝、替宗教而战：
-
-===Original===
-
-For if bear-baiting we allow,
-
-What good can Reformation do?
-
-The blood and treasure that’s laid out,
-
-Is thrown away, and goes for nought.
-
-Are these the fruits o’ th’ Protestation,
-
-The Prototype of Reformation,
-
-Which all the Saints, and some, since martyrs,
-
-Wore in their hats like wedding garters,69
-
-When ’twas resolv’d by either House
-
-Six Members quarrel to espouse?70
-
-Did they for this draw down the rabble,
-
-With zeal and noises formidable,
-
-And make all cries about the town
-
-Join throats to cry the bishops down?
-
-Who having round begirt the palace
-
-(As once a month they do the gallows,)
-
-As members gave the sign about,
-
-Set up their throats with hideous shout.
-
-When tinkers bawl’d aloud to settle
-
-Church discipline, for patching kettle:
-
-No sow-gelder did blow his horn
-
-To geld a cat, but cry’d Reform.
-
-The oyster-women lock’d their fish up,
-
-And trudg’d away, to cry, No bishop.
-
-The mouse-trap men laid save-alls by,
-
-And ’gainst ev’l counsellors did cry.
-
-Bothers left old clothes in the lurch,
-
-And fell to turn and patch the Church.
-
-Some cry’d the Covenant instead
-
-Of pudding-pies and ginger-bread;
-
-And some for brooms, old boots and shoes,
-
-Bawl’d out to purge the Commons’ House.
-
-Instead of kitchen-stuff, some cry,
-
-A gospel-preaching ministry;
-
-And some, for old suits, coats, or cloak,
-
-No Surplices nor Service-Book.
-
-A strange harmonious inclination
-
-Of all degrees to Reformation.
-
-And is this all? Is this the end
-
-To which these carr’ings on did tend?
-
-Hath public faith, like a young heir,
-
-For this ta’en up all sorts of ware,
-
-And run int’ every tradesman’s book,
-
-Till both turn’d bankrupts, and are broke?
-
-Did Saints for this bring in their plate,
-
-And crowd as if they came too late?
-
-For when they thought the Cause had need on’t,
-
-Happy was he that could be rid on’t.
-
-Did they coin piss-pots, bowls, and flagons,
-
-Int’ officers of horse and dragoons;
-
-And into pikes and musketeers
-
-Stamp beakers, cups, and porringers?
-
-A thimble, bodkin, and a spoon,
-
-Did start up living men as soon
-
-As in the furnace they were thrown,
-
-Just like the dragon’s teeth b’ing sown.
-
-Then was the Cause of gold and plate,
-
-The brethren’s off’rings, consecrate,
-
-Like th’ Hebrew calf, and down before it
-
-The saints fell prostrate, to adore it
-
-So say the wicked﻿—and will you
-
-Make that sarcasmus scandal true,71
-
-By running after dogs and bears,
-
-===Chinese===
-
-因为倘若纵狗斗熊都算合法，
-
-改革还能有什么好处？
-
-抛洒的血、耗费的财，
-
-便统统打了水漂。
-
-这些便是《誓约》结出的果子吗——
-
-那改革的母本原型，
-
-当年全体圣徒（其中几位
-
-如今已位列殉道者）把它
-
-像婚礼吊袜带一样别在帽上，69
-
-那时两院刚刚议决，
-
-要认领六位议员的争吵？70
-
-难道是为了这个，他们才把
-
-乌合之众鼓动下来，
-
-热忱如火，声势骇人，
-
-教满城的叫卖吆喝
-
-齐齐开嗓，把主教们轰下台？
-
-那伙人把宫殿团团围住
-
-（正如他们每月围绞架那样，）
-
-像议员们传出发难暗号，
-
-扯开嗓子发出可怖的吼叫。
-
-补锅匠大声吆喝着要整饬
-
-教会纪律，只为补一口破锅：
-
-阉猪匠还没吹响号角
-
-去骟一只猫，就先喊起了"改革"。
-
-卖牡蛎的婆娘锁起摊子，
-
-一路小跑，只喊：不要主教。
-
-卖捕鼠夹的撂下省油钱，
-
-改喊：打倒奸邪枢密。
-
-收破烂的扔下旧衣烂衫，
-
-动手翻新缝补起教会来。
-
-有人不叫卖布丁馅饼
-
-和姜饼，改叫卖圣约；
-
-有人本来卖扫帚、旧靴破鞋，
-
-高声叫嚷要荡平民院。
-
-有人撂下收破布的营生，
-
-改喊要传福音的教士；
-
-有人不吆喝旧衣外套斗篷，
-
-改喊：不要法衣，不要《公祷书》。
-
-好一派和谐的怪倾向，
-
-各行各业齐奔"改革"。
-
-难道就这些？这些前赴后继
-
-到头来就图这个？
-
-公信莫非像个阔少爷，
-
-为这个赊遍了各色货，
-
-欠满了每家铺子的账，
-
-直到两下里双双破产？
-
-圣徒们难道为此才献出
-
-金银器皿，唯恐来迟般踊跃？
-
-因为当他们觉得"事业"需要，
-
-能脱手的人就算走运。
-
-难道为此他们把尿壶、碗盏、酒壶
-
-铸成骑兵龙骑兵军官，
-
-又把大杯、小盏、粥碗
-
-冲压成长枪和火枪手？
-
-一枚顶针、一根长针、一把调羹，
-
-只要扔进熔炉，
-
-立刻就蹦出活人来，
-
-恰似龙牙落地生兵。
-
-那时"事业"便由金银器皿——
-
-教友们的奉献——祝圣而成，
-
-像希伯来的金牛犊，圣徒们
-
-匍匐在它跟前顶礼膜拜
-
-恶人们正是这么说——难道你们
-
-偏要追狗撵熊，教那讥诮
-
-坐实成丑闻，71
-
-===Original===
-
-Beasts more unclean than calves or steers?
-
-Have pow’rful preachers ply’d their tongues,
-
-And laid themselves out and their lungs;
-
-Us’d all means, both direct and sinister,
-
-I’ th’ pow’r of gospel-preaching minister?
-
-Have they invented tones to win
-
-The women, and make them draw in
-
-The men, as Indians with a female
-
-Tame elephant inveigle the male?
-
-Have they told Prov’dence what it must do,
-
-Whom to avoid, and whom to trust to?
-
-Discover’d th’ enemy’s design,
-
-And which way best to countermine?
-
-Prescrib’d what ways it hath to work,
-
-Or it will ne’er advance the kirk?
-
-Told it the news o’ th’ last express,
-
-And after good or bad success,
-
-Made prayers, not so like petitions
-
-As overtures and propositions
-
-(Such as the army did present
-
-To their creator, th’ Parliament,)
-
-In which they freely will confess
-
-They will not, cannot, acquiesce,
-
-Unless the work be carry’d on
-
-In the same way they have begun,
-
-By setting church and common-weal
-
-All on a flame, bright as their zeal,
-
-On which the saints were all agog,
-
-And all this for a bear and dog?
-
-The parliament drew up petitions
-
-To ’tself, and sent them, like commissions,
-
-To well-affected persons down,
-
-In ev’ry city and great town,
-
-With pow’r to levy horse and men,
-
-Only to bring them back agen;
-
-For this did many, many a mile,
-
-Ride manfully in rank and file,
-
-With papers in their hats, that show’d
-
-As if they to the pillory rode.
-
-Have all these courses, these efforts,
-
-Been try’d by people of all sorts,
-
-*Velis et remis, omnibus nervis,*
-
-And all t’ advance the Cause’s service?
-
-And shall all now be thrown, away
-
-In petulant intestine fray?
-
-Shall we that in the Cov’nant swore,
-
-Each man of us to run before
-
-Another, still in Reformation,
-
-Give dogs and bears a dispensation?
-
-How will Dissenting Brethren relish it?
-
-What will malignants say? videlicet,
-
-That each man swore to do his best,
-
-To damn and perjure all the rest!
-
-And bid the Devil take the hin’most,
-
-Which at this race is like to win most.
-
-They’ll say our bus’ness, to reform
-
-The church and state, is but a worm;
-
-For to subscribe, unsight, unseen,
-
-To an unknown church-discipline,
-
-What is it else, but before-hand
-
-T’ engage, and after understand?
-
-For when we swore to carry on
-
-The present Reformation,
-
-According to the purest mode
-
-Of Churches best reform’d abroad,
-
-What did we else, but make a vow
-
-To do we know not what, nor how?
-
-===Chinese===
-
-去追这些比牛犊阉牛
-
-更不洁的畜生？
-
-难道权能的布道家们磨破舌头，
-
-搭上了肺腑性命，
-
-用尽一切手段，正的邪的，
-
-凡传福音教士使得出的，都用上了？
-
-难道他们发明出种种腔调
-
-去哄住娘们，再教娘们
-
-把爷们钓上钩，像印度人
-
-用驯母象诱捕公象？
-
-难道他们指点过天意该怎么办，
-
-该躲着谁，该信得过谁？
-
-识破过敌人的图谋，
-
-选定过最妙的反制之策？
-
-规定过天意行事的门道，
-
-不然教会就永无进展？
-
-难道他们向天意呈报过
-
-快马来传的新闻，每逢
-
-胜败之后，做的祷告
-
-与其说是请愿，
-
-不如说是提案和照会
-
-（正如军队呈给
-
-他们的造物主——议会——的那样，）
-
-里面坦白承认
-
-他们不愿、也不能默许，
-
-除非大业照他们
-
-起头的老样子办下去：
-
-让教会和国家一齐烧起
-
-同他们的热忱一样亮的火，
-
-圣徒们一见便抓耳挠腮——
-
-而这一切，就为了一头熊一条狗？
-
-议会自己给自己拟好请愿书，
-
-再像颁敕令一般发下去，
-
-发给各城大镇的
-
-忠顺人士，
-
-授予募兵征马之权，
-
-只为再把请愿书递回来；
-
-为此多少人成列成行，
-
-威风凛凛骑行千里，
-
-帽里插着文书，瞧着
-
-倒像正往枷号台上去。
-
-难道这一切步骤、这一切奔忙，
-
-各色人等都已试遍，
-
-*Velis et remis, omnibus nervis*（帆桨并进，全力以赴），
-
-全为推进"事业"的功课？
-
-难道这一切如今都要白白
-
-扔进一场任性的内讧？
-
-我们既在圣约里赌过咒，
-
-人人争先，在"改革"的
-
-跑道上一路领跑，
-
-难道倒要给狗和熊颁发豁免？
-
-持异见的教友们将作何滋味？
-
-恶人们又会说什么？那就是：
-
-人人起誓要尽力而为，
-
-咒死伪誓害死其余各位！
-
-再叫魔鬼抓走最末一名，
-
-而这一场赛跑魔鬼准赢最多。
-
-他们会说：我们这桩
-
-改革教会国家的营生，原是条蛆虫；
-
-因为连蒙带猜，看不见摸不着，
-
-就签认一份不明底细的教规，
-
-这不就是先画押
-
-后过脑么？
-
-因为当我们立誓要把
-
-当下的改革推行到底，
-
-照着海外那些改得最纯粹的
-
-楷模教会的样子，
-
-我们这不就是赌咒发誓，
-
-去干一件自己也说不清、道不明的事？
-
-===Original===
-
-For no three of us will agree,
-
-Where or what churches these should be;
-
-And is indeed the self-same case
-
-With theirs that swore et ceteras:72
-
-Or the French League, in which men vow’d
-
-To fight to the last drop of blood.73
-
-These slanders will be thrown upon
-
-The cause and work we carry on,
-
-If we permit men to run headlong
-
-T’ exorbitances fit for bedlam
-
-Rather than gospel-walking times,
-
-When slightest sins are greatest crimes.
-
-But we the matter so shall handle,
-
-As to remove that odious scandal,
-
-In name of King and Parliament,
-
-I charge ye all no more foment
-
-This feud, but keep the peace between
-
-Your brethren and your countrymen;
-
-And to those places straight repair
-
-Where your respective dwellings are.
-
-But to that purpose first surrender
-
-The Fiddler, as the prime offender,
-
-Th’ incendiary vile, that is chief
-
-Author and engineer of mischief;
-
-That makes division between friends,
-
-For profane and malignant ends.
-
-He, and that engine of vile noise,
-
-On which illegally he plays,
-
-Shall (*dictum factum*) both be brought
-
-To condign punishment, as they ought.
-
-This must be done; and I would fain see
-
-Mortal so sturdy as to gainsay:
-
-For then I’ll take another course,
-
-And soon reduce you all by force.
-
-This said, he clapp’d his hand on sword,
-
-To shew he meant to keep his word.
-But Talgol, who had long supprest
-
-Inflamed wrath in glowing breast,
-
-Which now began to rage and burn as
-
-Implacably as flame in furnace,
-
-Thus answer’d him:﻿—Thou vermin wretched
-
-As e’er in measled pork was hatched;
-
-Thou tail of worship, that dost grow
-
-On rump of justice as of cow;
-
-How dar’st thou, with that sullen luggage
-
-O’ th’ self, old ir’n, and other baggage,
-
-With which thy steed of bones and leather
-
-Has broke his wind in halting hither;
-
-How durst th’, I say, adventure thus
-
-T’ oppose thy lumber against us?
-
-Could thine impertinence find out
-
-To work t’ employ itself about,
-
-Where thou, secure from wooden blow,
-
-Thy busy vanity might’st show?
-
-Was no dispute a-foot between
-
-The caterwauling brethren?
-
-No subtle question rais’d among
-
-Those out-o’-their wits, and those i’ th’ wrong?
-
-No prize between those combatants
-
-O’ th’ times, the land and water saints;
-
-Where thou might’st strickle without hazard
-
-Of outrage to thy hide and mazzard;
-
-And not for want of bus’ness come
-
-To us to be so troublesome,
-
-To interrupt our better sort
-
-===Chinese===
-
-因为我们中间随便哪三个
-
-都凑不拢，说不出
-
-哪些教会、在哪儿；这其实同
-
-那些赌咒只赌个"等等"的人72
-
-一模一样；或像法兰西同盟，
-
-人人起誓血战到最后一滴。73
-
-这些污名全会扣到
-
-我们正推行的大业头上，
-
-倘若我们放任人们一头
-
-扎进疯人院里才配的荒唐，
-
-而不顾如今是福音当道的年月，
-
-最轻的罪过也是滔天大罪。
-
-但我们自有办法处置，
-
-好除去那可憎的丑闻：
-
-奉国王与议会之名，
-
-我命你们众人，休再
-
-煽这把火，务要保全
-
-教友与同胞之间的和气；
-
-即刻各自回到
-
-你们安身立命的地方去。
-
-但为达此目的，先得交出
-
-那提琴手——首恶元凶，
-
-卑劣的纵火犯，一切祸殃的
-
-总作者兼总工程师；
-
-他在朋友之间挑拨离间，
-
-为的是亵渎神明、心怀不善的勾当。
-
-他本人，连同那架
-
-他非法操演的龌龊噪音机，
-
-都将（*说到做到*）一并
-
-领受应得的严惩。
-
-此事势在必行；我倒要看看
-
-哪个凡人胆敢说个不字：
-
-那样我就另想法子，
-
-顷刻教你们全体就范，凭武力。
-
-说罢，他一手按剑，
-
-表明自己说话算话。
-
-可塔尔戈尔，他胸中那团
-
-久经压制的怒火，
-
-此刻已像炉膛里的烈焰
-
-一般熊熊不可遏止，
-
-如此回敬道：——你这蛆虫，
-
-瘟猪肉里也孵不出更贱的货；
-
-你这根体面的尾巴，长在
-
-正义的屁股上，一如长在牛屁股上；
-
-你拖着那一堆死沉的行李，
-
-那一身老铁和别的破烂，
-
-你那皮包骨头的坐骑
-
-一路瘸拐到此，喘断了气；
-
-我说，你怎敢如此放胆，
-
-拿你这一堆破烂来对抗我们？
-
-难道你这没正形的找不出
-
-一桩正经营生，
-
-好让你那忙乱的虚荣
-
-在木棍够不着的地方施展？
-
-那些叫春的教友之间
-
-难道没有争执可吵？
-
-那些疯了的和那些理亏的
-
-中间，难道没掀什么刁钻的议题？
-
-当今的斗士、旱地圣徒
-
-和水上圣徒之间，
-
-难道没有彩头可争，
-
-好让你安心量裁，不至于
-
-伤了你的皮肉和脑袋；
-
-何苦没营生找营生，
-
-跑到我们这里来搅局，
-
-打搅我们这些上等的
-
-论战家，搅了我们的兴致？
-
-===Original===
-
-Of disputants, and spoil our sport?
-
-Was there no felony, no bawd,
-
-Cut-purse, no burglary abroad;
-
-No stolen pig, nor plunder’d goose,
-
-To tie thee up from breaking loose?
-
-No ale unlicens’d, broken hedge,
-
-For which thou statute might’st alledge,
-
-To keep thee busy from foul evil,
-
-And shame due to thee from the devil?
-
-Did no committee sit, where he
-
-Might cut out journey-work for thee?
-
-And set th’ a task, with subornation,
-
-To stitch up sale and sequestration;
-
-To cheat, with holiness and zeal,
-
-All parties, and the common weal?
-
-Much better had it been for thee,
-
-H’ had kept thee where th’ art us’d to be;
-
-Or sent th’ on bus’ness any whither,
-
-So he had never brought thee hither.
-
-But if th’ hast brain enough in skull
-
-To keep itself in lodging whole,
-
-And not provoke the rage of stones
-
-And cudgels to thy hide and bones
-
-Tremble, and vanish, while thou may’st,
-
-Which I’ll not promise if thou stay’st.
-
-At this the Knight grew high in wroth,
-
-And lifting hands and eyes up both,
-
-Three times he smote on stomach stout,
-
-From whence at length these words broke out:
-Was I for this entitled Sir,
-
-And girt with trusty sword and spur,
-
-For fame and honour to wage battle,
-
-Thus to be brav’d by foe to cattle?
-
-Not all that pride that makes thee swell
-
-As big as thou dost blown-up veal;
-
-Nor all thy tricks and sleights to cheat,
-
-And sell thy carrion for good meat;
-
-Not all thy magic to repair
-
-Decay’d old age in tough lean ware;
-
-Make nat’ral appear thy work,
-
-And stop the gangrene in stale pork;
-
-Not all that force that makes thee proud,
-
-Because by bullock ne’er withstood;
-
-Though arm’d with all thy cleavers, knives,
-
-And axes made to hew down lives,
-
-Shall save or help thee to evade
-
-The hand of Justice, or this blade,
-
-Which I, her sword-bearer, do carry,
-
-For civil deed and military.
-
-Nor shall those words of venom base,
-
-Which thou hast from their native place,
-
-Thy stomach pump’d to fling on me,
-
-Go unreveng’d, though I am free:
-
-Thou down the same throat shalt devour ’em,
-
-Like tainted beef, and pay dear for ’em.
-
-Nor shall it e’er be said, that wight
-
-With gantlet blue, and bases white,
-
-And round blunt truncheon by his side,
-
-So great a man at arms defy’d
-
-With words far bitterer than wormwood,
-
-That would in Job or Grizel stir mood.
-
-Dogs with their tongues their wounds do heal;
-
-===Chinese===
-
-难道外头没有重犯、没有老鸨、
-
-剪绺的扒手、没有夜盗；
-
-没有偷来的猪、遭抢的鹅，
-
-拴住你免得你乱窜？
-
-没有私酿的麦酒、扒塌的树篱，
-
-好让你援引条例问罪，
-
-让你忙个不停，免沾污秽，
-
-免领魔鬼该赏你的羞耻？
-
-难道没有哪个委员会开张，
-
-能替你裁些零活来干？
-
-派你个差事，教你收买串供，
-
-把变卖和充公缝补停当；
-
-教你打着圣洁和热忱的旗号，
-
-把各党各派连同共和国一齐坑骗？
-
-你要是待在老窝里，
-
-对你可就好多了；
-
-哪怕随便打发你出门办差，
-
-也强似把你带到这地方来。
-
-可你脑壳里若还剩点脑浆，
-
-够它自己守好那间客房，
-
-不去招惹石块和木棒
-
-冲你皮肉骨头发火——
-
-那就趁早发抖滚蛋；
-
-赖着不走，我可不敢担保。
-
-闻听此言，骑士怒冲牛斗，
-
-双手双眼一齐高举，
-
-在那壮实的胸口捶了三下，
-
-从那里终于迸出这样的话：
-
-难道我受封"爵士"头衔，
-
-佩上可靠的剑和马刺，
-
-为名利和荣誉上阵厮杀，
-
-就为了这般受牛群的仇家作践？
-
-任凭你那股胀肚的傲气，
-
-把你吹得像打气的牛犊；
-
-任凭你坑蒙拐骗的把戏，
-
-把臭肉当好肉出售；
-
-任凭你的法术替
-
-老朽的陈货返老还童，
-
-叫人工冒充天然，
-
-止住隔年猪肉的坏疽；
-
-任凭你仗着蛮力自大，
-
-说什么公牛从未顶得过你；
-
-任凭你抄起剁肉刀、剔骨刀，
-
-连同那些砍翻人命的板斧；
-
-你也休想逃脱、休想躲过
-
-正义之手，或我这一口剑，
-
-我是正义的掌剑官，
-
-文武两途都替她执法。
-
-至于那些下贱的毒话，
-
-你是从它们的老家——
-
-你那肚肠里抽出来泼我的，
-
-也休想不遭报应，尽管我清白无瑕：
-
-你要顺着原喉管把它们咽回去，
-
-像咽变质的牛肉，还得加倍偿还。
-
-更不许人说，竟有这号人物——
-
-戴蓝铁手套，穿白衬裙，
-
-腰里别根圆头钝棒——
-
-敢这般作弄一位堂堂武人，
-
-用比苦艾还毒三分的言语，
-
-那话连约伯和格丽泽都能点着火。
-
-狗用舌头舔好伤口；
-
-男人用拳头，你马上领教。
-
-===Original===
-
-But men with hands, as thou shalt feel.
-This said, with hasty rage he snatch’d
-
-His gun-shot, that in holsters watch’d;
-
-And bending cock, he levell’d full
-
-Against th’ outside of Talgol’s skull;
-
-Vowing that he should ne’er stir further,
-
-Nor henceforth cow nor bullock murther.
-
-But Pallas came in shape of rust,
-
-And ’twixt the spring and hammer thrust
-
-Her Gorgon shield, which made the cock
-
-Stand stiff, as ’twere transform’d to stock.
-
-Meanwhile fierce Talgol, gath’ring might,
-
-With rugged truncheon charg’d the Knight;
-
-But he with petronel upheav’d,
-
-Instead of shield, the blow receiv’d.
-
-The gun recoil’d, as well it might,
-
-Not us’d to such a kind of fight,
-
-And shrunk from its great master’s gripe,
-
-Knock’d down and stunn’d by mortal stripe.
-
-Then Hudibras, with furious haste,
-
-Drew out his sword; yet not so fast,
-
-But Talgol first, with hardy thwack,
-
-Twice bruis’d his head, and twice his back.
-
-But when his nut-brown sword was out,
-
-With stomach huge he laid about,
-
-Imprinting many a wound upon
-
-His mortal foe, the truncheon.
-
-The trusty cudgel did oppose
-
-Itself against dead-doing blows,
-
-To guard its leader from fell bane,
-
-And then reveng’d itself again.
-
-And though the sword (some understood)
-
-In force had much the odds of wood,
-
-’Twas nothing so; both sides were balanc’d
-
-So equal, none knew which was valiant’st:
-
-For wood with Honour b’ing engag’d,
-
-Is so implacably enrag’d,
-
-Though iron hew and mangle sore,
-
-Wood wounds and bruises honour more.
-
-And now both knights were out of breath,
-
-Tir’d in the hot pursuit of death;
-
-While all the rest amaz’d stood still,
-
-Expecting which should take or kill.
-
-This Hudibras observ’d; and fretting
-
-Conquest should be so long a getting,
-
-He drew up all his force into
-
-One body, and that into one blow.
-
-But Talgol wisely avoided it
-
-By cunning sleight; for had it hit,
-
-The upper part of him the blow
-
-Had slit as sure as that below.
-Meanwhile th’ incomparable Colon,
-
-To aid his friend, began to fall on.
-
-Him Ralph encounter’d, and straight grew
-
-A dismal combat ’twixt them two:
-
-Th’ one arm’d with metal, th’ other with wood;
-
-This fit for bruise, and that for blood.
-
-With many a stiff thwack, many a bang,
-
-Hard crab-tree and old iron rang;
-
-While none that saw them could divine
-
-To which side conquest would incline,
-
-Until Magnano, who did envy
-
-That two should with so many men vie,
-
-===Chinese===
-
-说罢，他怒气冲冲一把
-
-抽出枪套里守夜的短枪；
-
-扳起枪机，稳稳瞄准
-
-塔尔戈尔脑壳的外侧；
-
-发誓说他再也休想挪动半步，
-
-从此再杀不了牛。
-
-可帕拉斯化作铁锈降临，
-
-在弹簧和击锤之间
-
-塞进她的戈耳工盾牌，
-
-那枪机顿时僵住，
-
-仿佛点化成了一截木桩。
-
-与此同时，凶悍的塔尔戈尔
-
-攒足力气，抡起粗棍扑向骑士；
-
-骑士却举起短铳架隔，
-
-权当盾牌受了这一击。
-
-那枪应声弹开，也是难怪，
-
-它不惯这等打法，
-
-从主人大手里缩了下去，
-
-被这致命一棒打翻在地，晕了过去。
-
-于是休迪布拉斯火速
-
-拔剑出鞘；可还不够快，
-
-塔尔戈尔抢先一步，抡圆了
-
-在他头上砸了两记，背上捶了两记。
-
-可他那栗色的剑一到手，
-
-他便意气大盛，挥砍四方，
-
-在他那死敌——木棍——的身上
-
-印下了一处处创伤。
-
-那根忠心的大棒也奋勇
-
-迎住致命的劈砍，
-
-护住自家主帅免遭毒手，
-
-随后又自行报仇雪恨。
-
-虽说照某些人的算法，
-
-剑在劲道上远胜木器，
-
-其实不然：双方杀得
-
-旗鼓相当，谁勇谁怯难辨：
-
-因为木头一旦同"荣誉"交上了手，
-
-那是不共戴天的死仇，
-
-铁器虽然砍剁得狠，
-
-木头伤起"荣誉"来才更痛。
-
-此时两位骑士都喘作一团，
-
-在追逐死亡的热追里力竭；
-
-其余众人惊呆了，木立不动，
-
-单等着看谁生擒、谁结果谁。
-
-休迪布拉斯看在眼里；
-
-眼见胜利迟迟不到，
-
-心里焦躁，便把浑身气力
-
-收拢为一，再凝作一击。
-
-可塔尔戈尔乖觉，使个巧招
-
-躲了过去；因为那一击若是着身，
-
-他上半截准得被剖开，
-
-同下半截一样稳稳当当。
-
-与此同时，那盖世的科隆
-
-为助朋友一臂之力，杀奔前来。
-
-拉尔福迎住他，两人之间
-
-顿时展开一场恶斗：
-
-一个使铁，一个抡木；
-
-这个管见血，那个管淤青。
-
-一记记闷响，一记记重击，
-
-硬山楂木和老铁铿锵互撞；
-
-旁观者无人能掐算
-
-胜利的天平倒向哪边，
-
-直到马尼亚诺，他看不得
-
-两个人抢这么多人的风头，
-
-===Original===
-
-By subtle stratagem of brain,
-
-Perform’d what force could ne’er attain;
-
-For he, by foul hap, having found
-
-Where thistles grew on barren ground,
-
-In haste he drew his weapon out,
-
-And having cropp’d them from the root,
-
-He clapp’d them underneath the tail
-
-Of steed, with pricks as sharp as nail.
-
-The angry beast did straight resent
-
-The wrong done to his fundament;
-
-Began to kick, and fling, and wince,
-
-As if h’ had been beside his sense,
-
-Striving to disengage from thistle,
-
-That gall’d him sorely under his tail:
-
-Instead of which, he threw the pack
-
-Of Squire and baggage from his back;
-
-And blund’ring still with smarting rump,
-
-He gave the Knight’s steed such a thump
-
-As made him reel. The Knight did stoop,
-
-And sat on further side aslope.
-
-This Talgol viewing, who had now
-
-By sleight escap’d the fatal blow,
-
-He rally’d, and again fell to’t;
-
-For catching foe by nearer foot,
-
-He lifted with such might and strength,
-
-As would have hurl’d him thrice his length,
-
-And dash’d his brains (if any) out:
-
-But Mars, that still protects the stout,
-
-In pudding-time came to his aid,
-
-And under him the bear convey’d;
-
-The bear, upon whose soft fur-gown
-
-The Knight with all his weight fell down.
-
-The friendly rug preserv’d the ground,
-
-And headlong Knight, from bruise or wound:
-
-Like feather-bed betwixt a wall
-
-And heavy brunt of cannon-ball.
-
-As Sancho on a blanket fell,
-
-And had no hurt, ours far’d as well
-
-In body; though his mighty spirit,
-
-B’ing heavy, did not so well bear it.
-
-The bear was in a greater fright,
-
-Beat down and worsted by the Knight.
-
-He roar’d, and rag’d, and flung about,
-
-To shake off bondage from his snout.
-
-His wrath inflam’d, boil’d o’er, and from
-
-His jaws of death he threw the foam:
-
-Fury in stranger postures threw him,
-
-And more than herald ever drew him.
-
-He tore the earth which he had sav’d
-
-From squelch of Knight, and storm’d and rav’d,
-
-And vext the more because the harms
-
-He felt were ’gainst the law of arms:
-
-For men he always took to be
-
-His friends, and dogs the enemy;
-
-Who never so much hurt had done him,
-
-As his own side did falling on him.
-
-It griev’d him to the guts that they
-
-For whom h’ had fought so many a fray,
-
-And serv’d with loss of blood so long,
-
-Shou’d offer such inhuman wrong;
-
-Wrong of unsoldier-like condition:
-
-For which he flung down his commission;
-
-And laid about him, till his nose
-
-===Chinese===
-
-便凭脑瓜里一条妙计，
-
-办成了蛮力永远办不成的事；
-
-原来他时运不济，撞见
-
-一片薄地里长着蓟草，
-
-便急忙拔出兵器，
-
-齐根薅下一把，
-
-塞到一匹马的尾下，
-
-那刺尖利得赛过铁钉。
-
-那马儿顿时愤然发作，
-
-恨这奇耻大辱落在尊臀上；
-
-又是尥蹶子，又是狂跳，又是抽搐，
-
-仿佛魂儿都出了窍，
-
-拼命要摆脱那束蓟草——
-
-它把尾下扎得生疼：
-
-摆脱不成，倒把背上的
-
-侍从和行囊一股脑甩了下来；
-
-屁股还火辣辣地乱蹦乱撞，
-
-一头撞上骑士的坐骑，
-
-撞得那马直打趔趄。骑士身子一歪，
-
-斜坐到了鞍子另一头。
-
-塔尔戈尔看得分明——
-
-他方才侥幸躲过那致命一击，
-
-便重整旗鼓，再战一场；
-
-他瞅准敌人近处那只脚，一把抄住，
-
-奋力掀起，那力道
-
-足能把人掀出三倍远，
-
-把脑浆（如果有的话）摔出来：
-
-可战神马尔斯素来护佑勇士，
-
-正当节骨眼上赶来搭救，
-
-把那头熊送到骑士身下；
-
-骑士带着全身的重量，
-
-正正跌在熊那柔软的毛皮大氅上。
-
-那床友好的毛毯保全了地面，
-
-也保全了栽倒的骑士，免他伤筋动骨：
-
-好比一床羽褥垫在墙壁
-
-和炮弹的重击之间。
-
-桑丘当年跌在毯子上，
-
-毫发无伤，我们的骑士
-
-身子骨也同样安好；
-
-只是他那伟岸的精神
-
-分量太沉，扛得没这么轻松。
-
-那熊受的惊吓更甚，
-
-被骑士打翻制服在地。
-
-它咆哮、发狂、四处乱撞，
-
-要把口鼻上的枷锁甩脱。
-
-怒火中烧，沸腾四溢，从那
-
-死亡之颚里喷出白沫：
-
-狂怒把它扭成种种怪姿势，
-
-纹章官笔下也画不出那般狰狞。
-
-它抓挠着那片刚从
-
-骑士重压下救出的土地，暴跳如雷，
-
-愈发愤懑，因为它受的
-
-这些伤害全违了交战法：
-
-要知道它一向把人类
-
-当朋友，把狗当仇敌；
-
-可仇敌从不曾这样伤过它，
-
-倒是自己人一屁股坐了它。
-
-真真痛彻了肠胃：它为之
-
-血战经年、效力流血的
-
-这帮人，竟对它下此毒手；
-
-这等伤害全无军人的操行：
-
-一怒之下它摔了委任状；
-
-横冲直撞，左扑右击，直到鼻子
-
-===Original===
-
-From thrall of ring and cord broke loose.
-
-Soon as he felt himself enlarg’d,
-
-Through thickest of his foes he charg’d,
-
-And made way through th’ amazed crew;
-
-Some he o’erran, and some o’erthrew,
-
-But took none; for by hasty flight
-
-He strove t’ escape pursuit of Knight;
-
-From whom he fled with as much haste
-
-And dread as he the rabble chas’d.
-
-In haste he fled, and so did they;
-
-Each and his fear a several way.
-Crowdero only kept the field;
-
-Not stirring from the place he held,
-
-Though beaten down and wounded sore,
-
-I’ th’ fiddle, and a leg that bore
-
-One side of him; not that of bone,
-
-But much its better, th’ wooden one.
-
-He spying Hudibras lie strow’d
-
-Upon the ground, like log of wood,
-
-With fright of fall, supposed wound,
-
-And loss of urine, in a swound,
-
-In haste he snatch’d the wooden limb,
-
-That hurt i’ th’ ankle lay by him,
-
-And fitting it for sudden fight,
-
-Straight drew it up t’ attack the Knight;
-
-For getting up on stump and huckle,
-
-He with the foe began to buckle;
-
-Vowing to be reveng’d for breach
-
-Of crowd and skin upon the wretch,
-
-Sole author of all detriment
-
-He and his fiddle underwent.
-But Ralpho (who had now begun
-
-T’ adventure resurrection
-
-From heavy squelch, and had got up
-
-Upon his legs, with sprained crup)
-
-Looking about, beheld pernicion
-
-Approaching Knight from fell musician.
-
-He snatch’d his whinyard up, that fled
-
-When he was falling off his steed,
-
-(As rats do from a falling house,)
-
-To hide itself from rage of blows;
-
-And, wing’d with speed and fury, flew
-
-To rescue Knight from black and blue;
-
-Which, e’er he could achieve, his sconce
-
-The leg encounter’d twice and once;
-
-And now ’twas rais’d to smite agen,
-
-When Ralpho thrust himself between.
-
-He took the blow upon his arm,
-
-To shield the Knight from further harm;
-
-And, joining wrath with force, bestow’d
-
-On th’ wooden member such a load,
-
-That down it fell, and with it bore
-
-Crowdero, whom it propp’d before.
-
-To him the Squire right nimbly run,
-
-And setting conquering foot upon
-
-His trunk, thus spoke: What desp’rate frenzy
-
-Made thee (thou whelp of sin!) to fancy
-
-Thyself, and all that coward rabble,
-
-T’ encounter us in battle able?
-
-How durst th’, I say, oppose thy curship
-
-’Gainst arms, authority, and worship?
-
-And Hudibras or me provoke,
-
-Though all thy limbs, were heart of oak,
-
-And th’ other half of thee as good
-
-To bear out blows, as that of wood?
-
-===Chinese===
-
-挣脱了环圈和绳索的奴役。
-
-一觉身上松了绑，
-
-它便朝敌群最稠处猛冲，
-
-在呆若木鸡的众人里杀出血路；
-
-撞翻一些，压倒一些，
-
-却一个不拿；只顾亡命飞奔，
-
-好甩开骑士的追赶；
-
-它逃得有多急、多怕，
-
-先前追那群乌合之众时就有多急、多怕。
-
-它急急逃窜，众人也一样；
-
-各人跟着各人的恐惧，各奔一方。
-
-只有克劳德罗留在原地；
-
-寸步不离他坚守的阵位，
-
-虽已被打翻在地，伤得不轻：
-
-伤在提琴上，还伤在支撑他
-
-半边身子的一条腿上；不是那条
-
-骨头的，而是好得多的那条——木头的。
-
-他瞥见休迪布拉斯摊在
-
-地上，像截木头，
-
-摔得魂飞魄散，想必带了伤，
-
-惊尿了，昏死过去，
-
-便急忙抄起那条木腿——
-
-它伤了脚踝，正躺在一旁——
-
-把它收拾停当，以备急战，
-
-随即拖着它直取骑士；
-
-他单靠残桩和胯腿撑起身子，
-
-便同敌人短兵相接；
-
-发誓要向那恶棍讨还
-
-提琴和皮肉的血债，
-
-那恶棍是他和他的提琴
-
-所受一切损害的独一祸根。
-
-可拉尔福（他这时已开始
-
-从沉重的一压之下
-
-尝试复活，拖着扭伤的屁股
-
-重新站起了身）
-
-四下一望，只见毁灭
-
-正从那凶恶的乐师手里向骑士逼近。
-
-他一把抄起自己的短剑——那剑
-
-在他落马的当口早已
-
-（像耗子逃离塌房一般）
-
-躲开棍棒的怒火逃了；
-
-他脚底生风，挟着一腔怒气，
-
-飞身去救骑士免遭皮开肉绽；
-
-不等他赶到，骑士的脑壳
-
-已被那条腿招呼了一回又一回；
-
-那腿正抡圆了要再敲一下，
-
-拉尔福一跃挡在了中间。
-
-他挥臂硬接了这一击，
-
-护住骑士免再遭殃；
-
-随即怒气并入力气，赏给
-
-那条木腿好大一记，
-
-那腿应声倒下，连带压倒了
-
-它先前撑着的克劳德罗。
-
-侍从麻利地抢到他跟前，
-
-一只得胜的脚踩上
-
-他的躯干，开口喝道：
-
-是哪路疯魔作祟，竟教
-
-你这罪孽的崽子！自以为
-
-凭你和你那窝囊的乌合之众，
-
-就够同我们阵前见仗？
-
-我说，你这狗才怎敢
-
-对抗兵威、官威和贵人？
-
-怎敢招惹休迪布拉斯或是我？
-
-哪怕你四肢条条是橡木心，
-
-你那另一半身子也和
-
-木头这半一样经打，还能怎样？
-
-===Original===
-
-Could not the whipping-post prevail,
-
-With all its rhet’ric, nor the jail,
-
-To keep from flaying scourge thy skin,
-
-And ankle free from iron gin?
-
-Which now thou shalt﻿—But first our care
-
-Must see how Hudibras doth fare.
-
-This said, he gently rais’d the Knight,
-
-And set him on his bum upright.
-
-To rouse him from lethargic dump,
-
-He tweak’d his nose; with gentle thump
-
-Knock’d on his breast, as if ’t had been
-
-To raise the spirits lodg’d within.
-
-They, waken’d with the noise, did fly
-
-From inward room to window eye;
-
-And gently op’ning lid, the casement,
-
-Look’d out, but yet with some amazement.
-
-This gladded Ralpho much to see,
-
-Who thus bespoke the Knight: quoth he,
-
-Tweaking his nose, You are, great Sir,
-
-A self-denying conqueror;
-
-As high, victorious, and great,
-
-As e’er fought for the churches yet,
-
-If you will give yourself but leave
-
-To make out what y’ already have;
-
-That’s victory. The foe, for dread
-
-Of your nine-worthiness, is fled;
-
-All, save Crowdero, for whose sake
-
-You did th’ espous’d cause undertake;
-
-And he lies pris’ner at your feet,
-
-To be dispos’d as you think meet;
-
-Either for life, or death, or sale,
-
-The gallows, or perpetual jail;
-
-For one wink of your powerful eye
-
-Must sentence him to live or die.
-
-His fiddle is your proper purchase,
-
-Won in the service of the churches;
-
-And by your doom must be allow’d
-
-To be, or be no more, a crowd.
-
-For though success did not confer
-
-Just title on the conqueror;
-
-Though dispensations were not strong
-
-Conclusions, whether right or wrong;
-
-Although out-goings did confirm,
-
-And owning were but a mere term;
-
-Yet as the wicked have no right
-
-To th’ creature, though usurp’d by might,
-
-The property is in the saint,
-
-From whom th’ injuriously detain ’t;
-
-Of him they hold their luxuries,
-
-Their dogs, their horses, whores, and dice,
-
-Their riots, revels, masks, delights,
-
-Pimps, buffoons, fiddlers, parasites;
-
-All which the saints have title to,
-
-And ought t’ enjoy, if th’ had their due.
-
-What we take from them is no more
-
-Than what was our’s by right before;
-
-For we are their true landlords still,
-
-And they our tenants but at will.
-
-At this the Knight began to rouse,
-
-And by degrees grow valorous,
-
-He star’d about, and seeing none
-
-Of all his foes remain but one,
-
-He snatch’d his weapon, that lay near him,
-
-And from the ground began to rear him;
-
-Vowing to make Crowdero pay
-
-===Chinese===
-
-难道鞭笞柱连同它的
-
-全部雄辩，还有班房，
-
-都没能保住你的皮肉
-
-不挨剥皮的鞭子，脚脖子
-
-不进铁夹？这回你可要——
-
-不过先得看看
-
-休迪布拉斯老爷怎么样了。
-
-说罢，他轻轻扶起骑士，
-
-让他屁股着地坐直。
-
-为把他从昏沉的迷梦里唤醒，
-
-他拧了拧他的鼻子；又轻轻
-
-在胸口捶了两下，仿佛
-
-要叫醒住在里面的魂灵。
-
-魂灵们被吵醒，急忙
-
-从里屋飞奔到窗眼；
-
-轻轻推开窗扉，
-
-向外张望，却还带着几分惊惶。
-
-拉尔福见了大喜，
-
-便对骑士这般说道：他说，
-
-一面又拧了拧他的鼻子：
-
-伟大的爵士，您是
-
-一位克己的征服者；
-
-同历来为教会而战的人
-
-一样崇高、凯旋、伟大，
-
-只要您肯放任自己
-
-把既有的战果做足；
-
-那便是胜利。敌人慑于
-
-您九重的威仪，早已逃散；
-
-只有克劳德罗除外——正是为他，
-
-您才担起了认领的大业；
-
-如今他沦为阶下囚，躺在您脚边，
-
-任凭您发落：
-
-或生或死，或发卖，
-
-上绞架，或终身蹲监；
-
-您那只威力无边的眼睛
-
-眨上一眨，就得判他生死。
-
-他的提琴是您的合法战利品，
-
-是在教会的事功里赢来的；
-
-凭您的裁夺，得判定它
-
-还成不成其为一把古提琴。
-
-因为虽然胜利并不能
-
-给征服者加冕正当的名分；
-
-虽然特许豁免算不得
-
-强有力的定论，管它对错；
-
-虽然外出转移作不得数，
-
-"占有"不过是个空名词；
-
-可恶人对于受造之物
-
-本无权利，纵凭强力篡夺；
-
-产业权自归圣徒所有，
-
-恶人不过强占不还；
-
-他们的骄奢全是从他手里租的：
-
-他们的狗、马、娼妓和骰子，
-
-他们的纵酒、狂欢、假面、逸乐，
-
-拉皮条的、小丑、琴师、寄生虫；
-
-这一切圣徒都有权分得，
-
-若按应得，理当归圣徒享用。
-
-我们从他们手里拿来的，
-
-不过是原本就归我们的东西；
-
-因为我们始终是正牌地主，
-
-他们不过是租客，随时可撵。
-
-听了这话，骑士来了精神，
-
-一点一点豪勇起来，
-
-他环顾四周，眼见仇敌
-
-只剩一个还没跑，
-
-便抄起手边的兵器，
-
-从地上挣扎起身；
-
-发誓要让克劳德罗一并
-
-===Original===
-
-For all the rest that ran away.
-
-But Ralpho now, in colder blood,
-
-His fury mildly thus withstood:
-
-Great Sir, quoth he, your mighty spirit
-
-Is rais’d too high: this slave does merit
-
-To be the hangman’s business, sooner
-
-Than from your hand to have the honour
-
-Of his destruction. I, that am
-
-A nothingness in deed and name
-
-Did scorn to hurt his forfeit carcass,
-
-Or ill intreat his fiddle or case:
-
-Will you, great Sir, that glory blot
-
-In cold blood which you gain’d in hot?
-
-Will you employ your conqu’ring sword
-
-To break a fiddle and your word?
-
-For though I fought, and overcame,
-
-And quarter gave, ’twas in your name,
-
-For great commanders only own
-
-What’s prosperous by the soldier done.
-
-To save, where you have pow’r to kill,
-
-Argues your pow’r above your will;
-
-And that your will and pow’r have less
-
-Than both might have of selfishness.
-
-This pow’r which, now alive, with dread
-
-He trembles at, if he were dead,
-
-Would no more keep the slave in awe,
-
-Than if you were a knight of straw:
-
-For death would then be his conqueror;
-
-Not you, and free him from that terror.
-
-If danger from his life accrue,
-
-Or honour from his death, to you,
-
-’Twere policy, and honour too,
-
-To do as you resolv’d to do;
-
-But, Sir, ’twould wrong your valour much,
-
-To say it needs or fears a crutch.
-
-Great conquerors greater glory gain
-
-By foes in triumph led, than slain:
-
-The laurels that adorn their brows
-
-Are pull’d from living not dead boughs,
-
-And living foes: the greatest fame
-
-Of cripple slain can be but lame.
-
-One half of him’s already slain,
-
-The other is not worth your pain;
-
-Th’ honour can but on one side light,
-
-As worship did, when y’ were dubb’d knight.
-
-Wherefore I think it better far
-
-To keep him prisoner of war,
-
-And let him fast in bonds abide,
-
-At court of justice to be try’d;
-
-Where, if he appear so bold and crafty,
-
-There may be danger in his safety.
-
-If any member there dislike
-
-His face, or to his beard have pique;
-
-Or if his death will save or yield
-
-Revenge or fright, it is reveal’d,
-
-Though he has quarter, ne’er the less
-
-Y’ have power to hang him when you please.
-
-This has been often done by some
-
-Of our great conqu’rors, you know whom;
-
-And has by most of us been held
-
-Wise Justice, and to some reveal’d:
-
-For words and promises, that yoke
-
-The conqueror, are quickly broke;
-
-Like Samson’s cuffs, though by his own
-
-Direction and advice put on.
-
-===Chinese===
-
-偿还那帮逃兵的账。
-
-可拉尔福此刻血已冷却，
-
-温和地拦住了他的怒火：
-
-伟大的爵士，他说，您那
-
-盖世的豪气使得过了头：这奴才
-
-合该交由刽子手料理，犯不着
-
-从您手里领受
-
-被诛灭的体面。连我——
-
-论行事论名分都是个零——
-
-都不屑碰他这具死定的躯壳，
-
-也不肯糟践他的琴匣琴套：
-
-难道伟大的爵士，您倒要
-
-把热头上的荣光，冷下血来抹黑？
-
-难道您要用得胜的剑
-
-去劈一把提琴、毁一句诺言？
-
-虽然厮杀获胜、
-
-许下招降的是我，那可是奉您之名；
-
-因为士兵办得顺遂的功劳，
-
-只有大帅才好认领。
-
-手握生杀之权而肯饶人，
-
-足见权在欲上；
-
-也足见您的意志和权力
-
-都少了几分本可有的私心。
-
-这权势，如今他活着
-
-还吓得发抖；他若死了，
-
-便再也镇不住这奴才，
-
-同您是尊稻草骑士没有两样：
-
-因为那时死才是他的征服者；
-
-不是您，反倒把他从恐惧里解放。
-
-倘若他活着于您有险，
-
-他一死于您有荣，
-
-那么照您方才的心意办，
-
-既是权谋，也是光荣；
-
-可是爵士，说您的勇武
-
-还需要、还忌惮一根拐杖，
-
-那可是大大冤枉了它。
-
-伟大的征服者，押着敌人
-
-凯旋游街，比格杀更添荣光：
-
-装点他们额头的桂冠，
-
-采自活的而非枯死的枝头，
-
-采自活着的敌人：杀个瘸子
-
-赢得的至高名声，也终究跛脚。
-
-他已经死了一半，
-
-另一半不值您劳神；
-
-荣光只能落在单边，
-
-正如您受封那天，爵礼只碰了一边。
-
-因此我认为，远为上策是
-
-留他做个战俘，
-
-教他戴着镣铐蹲着，
-
-押到正义的法庭受审；
-
-在那里，他若显得
-
-这般大胆奸滑，安全里也藏着凶险。
-
-倘若哪位议员看不上
-
-他的长相，或对他的胡须有成见；
-
-或者他的死能换来
-
-报仇或震慑之效，自有昭示：
-
-纵然他已受降得保性命，
-
-您仍有权随时吊死他。
-
-这类事我们某些伟大的
-
-征服者干过不止一遭，您知道是谁；
-
-我们中间大多数人也一向
-
-视之为明智的正义，有人还参透了门道：
-
-因为捆缚征服者的
-
-言辞和诺言，转眼就能挣断；
-
-好比参孙的镣铐，虽是
-
-他亲自指点、亲自戴上。
-
-因为倘若我们为"事业"作战
-
-还要恪守军事法条，
-
-只做世人所谓的正当事，
-
-"事业"顷刻就得化为尘土。
-
-这话我们自己人关起门来讲；
-
-对外人，对恶人和弱者，
-
-我们须得谨慎，
-
-休要泄露这般圆满的真理。
-
-===Original===
-
-For if we should fight for the Cause
-
-By rules of military laws,
-
-And only do what they call just,
-
-The Cause would quickly fall to dust.
-
-This we among ourselves may speak;
-
-But to the wicked, or the weak,
-
-We must be cautious to declare
-
-Perfection-truths, such as these are.
-This said, the high outrageous mettle
-
-Of Knight began to cool and settle.
-
-He lik’d the Squire’s advice, and soon
-
-Resolv’d to see the business done;
-
-And therefore charg’d him first to bind
-
-Crowdero’s hands on rump behind,
-
-And to its former place and use
-
-The wooden member to reduce;
-
-But force it take an oath before,
-
-Ne’er to bear arms against him more.
-Ralpho dispatched with speedy haste,
-
-And having ty’d Crowdero fast,
-
-He gave Sir Knight the end of cord,
-
-To lead the captive of his sword
-
-In triumph, whilst the steeds he caught,
-
-And them to further service brought.
-
-The Squire in state rode on before,
-
-And on his nut-brown whinyard bore
-
-The trophy-fiddle and the case,
-
-Leaning on shoulder like a mace.
-
-The Knight himself did after ride,
-
-Leading Crowdero by his side;
-
-And tow’d him, if he lagg’d behind,
-
-Like boat against the tide and wind.
-
-Thus grave and solemn they march’d on
-
-Until quite thro’ the town th’ had gone;
-
-At further end of which there stands
-
-An ancient castle, that commands
-
-Th’ adjacent parts: in all the fabric
-
-You shall not see one stone nor a brick:
-
-But all of wood; by pow’rful spell
-
-Of magic made impregnable.
-
-There’s neither iron-bar nor gate,
-
-Portcullis, chain, nor bolt, nor grate,
-
-And yet men durance there abide,
-
-In dungeon scarce three inches wide;
-
-With roof so low, that under it
-
-They never stand, but lie or sit;
-
-And yet so foul, that whoso ’s in,
-
-Is to the middle-leg in prison;
-
-In circle magical confin’d,
-
-With walls of subtle air and wind,
-
-Which none are able to break thorough,
-
-Until they’re freed by head of borough.
-
-Thither arriv’d, th’ advent’rous Knight
-
-And bold Squire from their steeds alight
-
-At th’ outward wall, near which there stands
-
-A bastile, built to imprison hands;
-
-By strange enchantment made to fetter
-
-The lesser parts and free the greater;
-
-For though the body may creep through,
-
-The hands in grate are fast enough:
-
-And when a circle ’bout the wrist
-
-Is made by beadle exorcist,
-
-The body feels the spur and switch,
-
-As if ’twere ridden post by witch
-
-At twenty miles an hour pace,
-
-===Chinese===
-
-此话一出，骑士那股
-
-高昂的烈性凉了下来。
-
-他称许侍从的建言，当即
-
-打定主意办成这事；
-
-于是先吩咐他把
-
-克劳德罗双手反绑在身后，
-
-再把那条木腿
-
-复归原位、照旧使用；
-
-不过得先逼它起个誓，
-
-从此永不持械与骑士为敌。
-
-拉尔福手脚麻利地办完，
-
-把克劳德罗捆了个结实，
-
-把绳头递到爵士老爷手里，
-
-让这位剑下的俘虏
-
-随他凯旋；自己则去截住
-
-两匹马，牵来听候后续差遣。
-
-侍从摆足仪仗在前头开路，
-
-那把栗色的短剑上挑着
-
-战利品提琴和琴匣，
-
-斜倚肩头，好一柄权杖。
-
-骑士本人骑马殿后，
-
-克劳德罗牵在身侧；
-
-那厮一磨蹭，便被拖拽着走，
-
-像逆风逆水的一条船。
-
-他们就这样庄严郑重
-
-一路行军，直到穿城而过；
-
-城的那一头矗立着
-
-一座古堡，俯瞰着
-
-四郊八邻：整座建筑里
-
-你找不到一块石头一块砖：
-
-通体是木头；靠魔法
-
-的强大咒语炼成金刚不坏。
-
-那里没有铁栅也没有大门，
-
-没有吊闸、锁链、门闩、铁窗，
-
-可偏偏有人在那儿坐牢，
-
-牢房宽不过三英寸；
-
-房顶低得人待在里头
-
-休想站直，只能躺或坐；
-
-又脏得邪乎，谁要进去，
-
-半个身子就陷进了牢里；
-
-被一圈魔法禁制圈住，
-
-四壁皆是玄妙的气和风，
-
-任谁也休想破壁而出，
-
-除非镇长亲临开释。
-
-一行人到了那里，冒险的骑士
-
-和豪勇的侍从翻身下马，
-
-在外墙跟前，那里立着
-
-一座巴士底，专为囚禁双手而建；
-
-凭古怪的妖法缚住
-
-细小的部件，放行粗大的；
-
-因为身子虽可从容爬过，
-
-两手卡在栅栏里却动弹不得：
-
-待到教区差役画符作法，
-
-绕着手腕画上一圈，
-
-那身子便觉得挨了马刺和鞭子，
-
-仿佛叫巫婆骑着赶驿，
-
-一时速二十英里，
-
-===Original===
-
-And yet ne’er stirs out of the place.
-
-On top of this there is a spire,
-
-On which Sir Knight first bids the Squire
-
-The fiddle and its spoils, the case,
-
-In manner of a trophy place.
-
-That done, they ope the trap-door gate,
-
-And let Crowdero down thereat;
-
-Crowdero making doleful face,
-
-Like hermit poor in pensive place.
-
-To dungeon they the wretch commit,
-
-And the survivor of his feet:
-
-But th’ other, that had broke the peace
-
-And head of knighthood, they release;
-
-Though a delinquent false and forged,
-
-Yet, being a stranger he’s enlarged,
-
-While his comrade, that did no hurt,
-
-Is clapp’d up fast in prison for’t.
-
-So Justice, while she winks at crimes,
-
-Stumbles on innocence sometimes.
-
-===Chinese===
-
-却半步也没挪出原地。
-
-那顶上立着一座尖塔，
-
-爵士老爷先吩咐侍从
-
-把提琴连同它的战利品琴匣，
-
-按凯旋的规矩陈放上去。
-
-事毕，他们掀开活板门，
-
-把克劳德罗从那里放了下去；
-
-克劳德罗满脸苦相，
-
-像忧思之地里的穷隐士。
-
-他们把这恶棍押入地牢，
-
-连同他那双脚的幸存者：
-
-倒是另外那位，虽破坏了治安、
-
-砸了骑士的头，却被开释了；
-
-虽是个作伪的假悔罪分子，
-
-可他生人一个，便得了宽纵；
-
-而他的同伙，明明没伤分毫，
-
-反倒为此锁进了班房。
-
-正义便是这样：她冲着罪恶
-
-直眨眼，有时却一脚
-
-绊在无辜者的身上。
-
-### Canto III / 第三歌
-===Original===
-
-The scatter’d rout return and rally,
-
-Surround the place; the Knight does sally,
-
-And is made pris’ner: then they seize
-
-Th’ enchanted fort by storm, release
-
-Crowdero, and put th’ Squire in’s place;
-
-I should have first said Hudibras.
-Ah me! what perils do environ
-
-The man that meddles with cold iron;
-
-What plaguy mischiefs and mishaps
-
-Do dog him still with after-claps!
-
-For though dame Fortune seem to smile
-
-And leer upon him for a while,
-
-She’ll after show him, in the nick
-
-Of all his glories, a dog-trick.
-
-This any man may sing or say,
-
-I’ th’ ditty call’d, What if a Day?
-
-For Hudibras, who thought h’ had won
-
-The field, as certain as a gun;
-
-And having routed the whole troop,
-
-With victory was cock-a-hoop;
-
-Thinking h’ had done enough to purchase
-
-Thanksgiving-day among the churches,
-
-Wherein his mettle, and brave worth,
-
-Might be explain’d by Holder-forth,
-
-And register’d, by fame eternal,
-
-In deathless pages of diurnal;
-
-Found in few minutes, to his cost,
-
-He did but count without his host;
-
-And that a turnstile is more certain
-
-Than, in events of war, dame Fortune.
-For now the late faint-hearted rout,
-
-O’erthrown, and scatter’d round about,
-
-Chas’d by the horror of their fear,
-
-From bloody fray of Knight and Bear
-
-(All but the dogs, who, in pursuit
-
-Of the Knight’s victory, stood to’t,
-
-And most ignobly fought to get
-
-The honour of his blood and sweat.)
-
-Seeing the coast was free and clear
-
-O’ th’ conquer’d and the conqueror,
-
-Took heart again, and fac’d about,
-
-As if they meant to stand it out:
-
-For by this time the routed Bear,
-
-Attack’d by th’ enemy i’ th’ rear,
-
-Finding their number grew too great
-
-For him to make a safe retreat,
-
-Like a bold chieftain, fac’d about;
-
-But wisely doubting to hold out,
-
-Gave way to fortune, and with haste
-
-Fac’d the proud foe, and fled, and fac’d;
-
-Retiring still, until he found
-
-H’ had got the advantage of the ground;
-
-And then as valiantly made head
-
-To check the foe, and forthwith fled;
-
-Leaving no art untry’d, nor trick
-
-Of warrior stout and politic,
-
-Until, in spite of hot pursuit,
-
-He gain’d a pass, to hold dispute
-
-On better terms, and stop the course
-
-Of the proud foe. With all his force
-
-He bravely charg’d, and for a while
-
-Forc’d their whole body to recoil;
-
-But still their numbers so increas’d,
-
-He found himself at length oppress’d;
-
-And all evasions so uncertain,
-
-To save himself for better fortune,
-
-===Chinese===
-
-溃散的乌合之众卷土重来，
-
-团团围住那地方；骑士开门迎击，
-
-反倒被生擒；他们随即猛攻
-
-那座魔堡，一举拿下，放出
-
-克劳德罗（Crowdero），把侍从关进他的原位；
-
-不对，我该先说：关的是休迪布拉斯。
-
-唉！沾惹冰冷的铁家伙的人，
-
-四周埋伏着多少凶险；
-
-多少倒霉的祸事和意外，
-
-还追着他的脚后跟放冷箭！
-
-命运女神虽然满脸堆笑，
-
-对他眉目传情地瞟上一阵，
-
-偏要在他荣耀顶点的
-
-节骨眼上，耍他一条恶计。
-
-这事人人会唱也会讲，
-
-就在那支小调里——《倘若只此一天？》
-
-休迪布拉斯呢，本以为稳操胜券，
-
-这仗赢来如同板上钉钉；
-
-既然已把敌军全线击溃，
-
-就得意忘形，飘飘然起来；
-
-心想功劳已足换得
-
-各教堂里设一个感恩节，
-
-好在那天由宣讲师（Holder-forth）
-
-宣讲他的英气与胆略，
-
-再由不朽的声名登记在
-
-日报（diurnal）那永不磨灭的版页上；
-
-不出几分钟他就发觉——吃了亏才知道，
-
-他这是没跟店主对账就先报了总数；
-
-原来旋转栅门也比战场上的
-
-命运女神更靠得住几分。
-
-此刻那伙方才吓破了胆的溃兵，
-
-被杀得七零八落、四散奔逃，
-
-正被骑士与狗熊那场血战的恐怖
-
-追赶着——
-
-（只有群狗除外：它们咬住
-
-骑士的胜利不放，穷追到底，
-
-而且最不体面地缠斗，
-
-抢夺他血汗换来的荣誉。）
-
-一见得胜者和战败者
-
-双方都已人困马乏、地面清静，
-
-他们又壮起胆子转过身来，
-
-倒像真要一决雌雄：
-
-原来这时候那只落败的熊，
-
-背后遭到敌手攻击，
-
-眼见对方人数越聚越多，
-
-想全身而退已无指望，
-
-便像位大胆的统帅，掉转身来；
-
-可又精明地掂量，硬顶不是办法，
-
-就把脸面交给命运，急匆匆
-
-迎着骄敌、且战且退，退了又回身；
-
-一路且退且战，直到发现自己
-
-占住了地形的便宜；
-
-这才英勇地回师反击，
-
-挡一挡敌人，随即又飞跑；
-
-凡骁勇而多谋的战士
-
-会的功夫计策，一样不落，
-
-直到不顾追兵火急，
-
-抢到一处隘口，
-
-好据险周旋，挡住
-
-骄敌的势头。他倾尽全力，
-
-奋勇冲杀，一时间
-
-杀得对方全线后退；
-
-但敌兵仍源源不断地增援，
-
-他终于发觉自己陷入重围；
-
-一切脱身之计都这般渺茫，
-
-难保此身以待来日良机——
-
-===Original===
-
-That he resolv’d, rather than yield,
-
-To die with honour in the field,
-
-And sell his hide and carcase at
-
-A price as high and desperate
-
-As e’er he could. This resolution
-
-He forthwith put in execution,
-
-And bravely threw himself among
-
-The enemy i’ th’ greatest throng;
-
-But what could single valour do
-
-Against so numerous a foe?
-
-Yet much he did, indeed too much
-
-To be believ’d, where th’ odds were such.
-
-But one against a multitude
-
-Is more than mortal can make good:
-
-For while one party he oppos’d,
-
-His rear was suddenly enclosed;
-
-And no room left him for retreat,
-
-Or fight against a foe so great.
-
-For now the mastiffs, charging home,
-
-To blows and handy gripes were come:
-
-While manfully himself he bore,
-
-And setting his right foot before,
-
-He rais’d himself, to show how tall
-
-His person was above them all.
-
-This equal shame and envy stirr’d
-
-In th’ enemy, that one should beard
-
-So many warriors, and so stout,
-
-As he had done, and stav’d it out,
-
-Disdaining to lay down his arms,
-
-And yield on honourable terms.
-
-Enraged thus, some in the rear
-
-Attack’d him, and some ev’ry where,
-
-Till down he fell; yet falling fought,
-
-And, being down, still laid about;
-
-As Widdrington, in doleful dumps,
-
-Is said to light upon his stumps.
-But all, alas! had been in vain,
-
-And he inevitably slain,
-
-If Trulla and Cerdon, in the nick,
-
-To rescue him had not been quick;
-
-For Trulla, who was light of foot
-
-As shafts which long-field Parthians shoot,
-
-(But not so light as to be borne
-
-Upon the ears of standing corn,
-
-Or trip it o’er the water quicker
-
-Than witches, when their staves they liquor,
-
-As some report,) was got among
-
-The foremost of the martial throng:
-
-There pitying the vanquish’d bear,
-
-She call’d to Cerdon, who stood near,
-
-Viewing the bloody fight; to whom,
-
-Shall we (quoth she) stand still hum-drum,
-
-And see stout Bruin all alone,
-
-By numbers basely overthrown?
-
-Such feats already h’ has achiev’d,
-
-In story not to be believed;
-
-And ’twould to us be shame enough,
-
-Not to attempt to fetch him off.
-
-I would (quoth he) venture a limb
-
-To second thee, and rescue him;
-
-But then we must about it straight,
-
-Or else our aid will come too late.
-
-Quarter he scorns, he is so stout,
-
-And therefore cannot long hold out.
-
-This said, they wav’d their weapons round
-
-About their heads, to clear the ground;
-
-And joining forces, laid about
-
-So fiercely, that th’ amazed rout
-
-===Chinese===
-
-于是他打定主意，宁死不降，
-
-要在阵前死得体面，
-
-把自己的皮肉卖个
-
-尽可能高昂、
-
-不惜命的价钱。这决心
-
-他立刻付诸行动，
-
-英勇地一头扎进
-
-敌人最密的人堆；
-
-可孤胆纵然骁勇，
-
-怎敌得过人海茫茫？
-
-然而他干的也确实够多——
-
-多到叫人不敢信，众寡如此悬殊。
-
-毕竟一个对一大群，
-
-非凡人所能支撑：
-
-他正面挡住一头，
-
-背后突然已被包抄；
-
-退路全无，也无从
-
-同如此大军周旋。
-
-此时那些大獒犬直扑上来，
-
-拳脚交加、扭作一团：
-
-他昂然自守，
-
-右脚向前一踏，
-
-挺起身子，好显出
-
-自己比众敌高出多少。
-
-这同等的羞辱和妒火
-
-激起了敌方的怒气：竟有一人
-
-敢捋这么多猛士的虎须，
-
-硬撑到现在还不倒，
-
-还不肯撂下兵器、
-
-体体面面地投降。
-
-恼怒之下，有的从背后
-
-偷袭，有的四面围攻，
-
-直到他轰然倒地；倒下犹自苦斗，
-
-倒地了还四下挥击；
-
-正如悲摧的威德林顿（Widdrington），
-
-据说断了腿还用断桩撑着打。
-
-但这一切，唉！终归徒劳，
-
-他免不了要横死当场，
-
-若不是特鲁拉（Trulla）和塞尔东（Cerdon）来得及时，
-
-抢在千钧一发之际救他；
-
-特鲁拉腿脚轻快，
-
-赛过帕提亚人在旷野射出的箭
-
-（但还没轻到传闻里说的
-
-踏着直立麦穗的耳尖飞奔，
-
-也没快过巫婆把杖头
-
-往水里一浸便掠过水面，
-
-诸如此类的奇谈），她已挤进
-
-尚武人群的最前排；
-
-眼见落败的熊可怜，
-
-便招呼站在近旁
-
-观血战正酣的塞尔东：
-
-难道（她道）咱们就干站着发闷，
-
-眼睁睁看勇猛的布鲁因（Bruin）孤身一个，
-
-被一群鼠辈以多欺少地打倒？
-
-他立的战功已然太多，
-
-多到史书都不敢写；
-
-咱们若不设法救他出来，
-
-这份臊也够臊死人的。
-
-我（他道）豁出一条胳膊腿，
-
-也要助你一臂，救他出来；
-
-只是事不宜迟，说干就干，
-
-不然救援就来得太晚。
-
-他耻于受降，性子太硬，
-
-因此注定撑不了多久。
-
-说罢，两人抡起兵器，
-
-绕着头顶挥舞，扫清场子；
-
-合力杀入，左右开弓，
-
-杀得那伙人目瞪口呆
-
-===Original===
-
-Turn’d tail again, and straight begun,
-
-As if the Devil drove, to run.
-
-Meanwhile th’ approach’d th’ place where Bruin
-
-Was now engag’d to mortal ruin.
-
-The conqu’ring foe they soon assail’d;
-
-First Trulla stav’d, and Cerdon tail’d,74
-
-Until their mastiffs loos’d their hold:
-
-And yet, alas! do what they could,
-
-The worsted Bear came off with store
-
-Of bloody wounds, but all before:
-
-For as Achilles, dipt in pond,
-
-Was anabaptiz’d free from wound,
-
-Made proof against dead-doing steel
-
-All over, but the Pagan heel;
-
-So did our champion’s arms defend
-
-All of him, but the other end,
-
-His head and ears, which, in the martial
-
-Encounter, lost a leathern parcel:
-
-For as an Austrian archduke once
-
-Had one ear (which in ducatoons
-
-Is half the coin) in battle par’d
-
-Close to his head, so Bruin far’d;
-
-But tugg’d and pull’d on th’ other side,
-
-Like scriv’ner newly crucify’d;
-
-Or like the late corrected leathern
-
-Ears of the circumcised brethren.75
-
-But gentle Trulla into th’ ring
-
-He wore in’s nose, convey’d a string,
-
-With which she march’d before, and led
-
-The warrior to a grassy bed.
-
-As authors write, in a cool shade,
-
-Which eglantine and roses made;
-
-Close by a softly murm’ring stream,
-
-Where lovers us’d to loll and dream.
-
-There leaving him to his repose,
-
-Secured from pursuit of foes,
-
-And wanting nothing but a song,
-
-And a well-tun’d theorbo hung
-
-Upon a bough, to ease the pain
-
-His tugg’d ears suffer’d, with a strain,
-
-They both drew up, to march in quest
-
-Of his great leader and the rest.
-For Orsin (who was more renown’d
-
-For stout maintaining of his ground
-
-In standing fight, than for pursuit,
-
-As being not so quick of foot)
-
-Was not long able to keep pace
-
-With others that pursu’d the chase;
-
-But found himself left far behind,
-
-Both out of heart and out of wind:
-
-Griev’d to behold his bear pursu’d
-
-So basely by a multitude;
-
-And like to fall, not by the prowess,
-
-But numbers of his coward foes.
-
-He rag’d and kept as heavy a coil as
-
-Stout Hercules for loss of Hylas;
-
-Forcing the valleys to repeat
-
-The accents of his sad regret.
-
-He beat his breast, and tore his hair,
-
-For loss of his dear crony bear;
-
-That Echo, from the hollow ground,
-
-His doleful wailings did resound
-
-More wistfully, by many times,
-
-Than in small poets splay-foot rhymes
-
-That make her, in their rueful stories,
-
-To answer to int’rogatories,
-
-And most unconscionably depose
-
-===Chinese===
-
-那伙人又掉转屁股，撒腿就跑，
-
-活像有魔鬼在后头撵。
-
-两人转眼便赶到布鲁因
-
-正陷于生死关头的地方。
-
-得胜的敌手立时遭到夹击：
-
-特鲁拉攻其头，塞尔东袭其尾，74
-
-直到那些獒犬松开利齿：
-
-然而，唉！任凭他们尽力，
-
-败阵的熊还是带着一身
-
-血淋淋的创伤脱身，好在伤全在前半身：
-
-因为阿喀琉斯当年在池水里
-
-受了个不破金身的洗礼，
-
-浑身上下刀枪不入，
-
-只除了那异教徒的脚踵；
-
-我方勇士的臂膀也护住了
-
-他全身，只除了另一头——
-
-他的头和耳朵：在酣战中
-
-丢掉一小件皮制的附件：
-
-正如奥地利一位大公
-
-曾在战阵里被削去一只耳朵
-
-（那在银币上可值半壁钱），
-
-削得紧贴脑壳，布鲁因遭了同样的难；
-
-只是他在另一头拼命撕扯，
-
-像新近钉上十字架的代书先生；
-
-又像刚受过纠正的、行割礼的
-
-弟兄们那两只皮耳朵。75
-
-温柔的特鲁拉却往他鼻上
-
-套的环里穿进一条绳，
-
-牵着绳走在前头，把这位
-
-勇士领到一片草榻上。
-
-据作家们记载，那是一处清凉的树荫，
-
-由野蔷薇和玫瑰编成；
-
-紧傍一道低语的溪流，
-
-情人们惯在那里歪着做梦。
-
-他们把他留在那里休养，
-
-追兵也寻他不着，
-
-万事俱备，只欠一支歌，
-
-和一具挂在枝头、调好弦的
-
-提奥波琴，好舒缓他
-
-被揪过的耳朵的疼痛；
-
-随后两人整队开拔，
-
-去寻他那位伟大的首领和其余人等。
-
-原来奥辛（Orsin）素以立定死守、
-
-寸土不让的硬功夫闻名，
-
-追击却非其所长，
-
-腿脚本就不甚灵便；
-
-所以没多久就赶不上
-
-那些追击的人马；
-
-发觉自己被远远甩在后面，
-
-心也慌了，气也喘了：
-
-眼见自家熊被一群
-
-懦夫以众暴寡地追打，
-
-眼看要倒下——不是败于勇武，
-
-而是败于鼠辈的人数。
-
-他勃然大怒，闹腾得
-
-不亚于大力士赫拉克勒斯痛失海拉斯；
-
-逼得山谷一遍遍回荡
-
-他悲叹的腔调。
-
-他捶胸顿足、薅头发，
-
-痛惜他那亲密的熊伙伴；
-
-回声从空谷里
-
-把他凄凉的嚎哭
-
-放大许多倍地送还，
-
-远胜蹩脚诗人们跛脚的韵文里
-
-硬派她出场、逼她在
-
-哀艳故事里一句句对答、
-
-没完没了地作证——
-
-===Original===
-
-To things of which she nothing knows;
-
-And when she has said all she can say,
-
-’Tis wrested to the lover’s fancy.
-
-Quoth he, O whither, wicked Bruin
-
-Art thou fled? to my﻿—Echo, Ruin?
-
-I thought th’ hadst scorn’d to budge a step
-
-For fear. Quoth Echo, Marry guep.
-
-Am not I here to take thy part?
-
-Then what has quelled thy stubborn heart?
-
-Have these bones rattled, and this head
-
-So often in thy quarrel bled?
-
-Nor did I ever winch or grudge it,
-
-For thy dear sake. Quoth she, Mum budget.
-
-Think’st thou ’twill not be laid i’ th’ dish
-
-Thou turn’dst thy back? Quoth Echo, Pish.
-
-To run from those th’ hast overcome
-
-Thus cowardly? Quoth Echo, Mum.
-
-But what a vengeance makes thee fly
-
-From me, too, as thine enemy?
-
-Or if thou hast no thought of me,
-
-Nor what I have endur’d for thee,
-
-Yet shame and honour might prevail
-
-To keep thee thus from turning tail:
-
-For who would grudge to spend his blood in
-
-His honour’s cause? Quoth she, A puddin.
-
-This said, his grief to anger turn’d,
-
-Which in his manly stomach burn’d;
-
-Thirst of revenge, and wrath, in place
-
-Of sorrow, now began to blaze.
-
-He vow’d the authors of his woe
-
-Should equal vengeance undergo;
-
-And with their bones and flesh pay dear
-
-For what he suffer’d, and his bear.
-
-This b’ing resolv’d, with equal speed
-
-And rage he hasted to proceed
-
-To action straight; and giving o’er
-
-To search for Bruin any more,
-
-He went in quest of Hudibras,
-
-To find him out where’er he was;
-
-And, if he were above ground, vow’d
-
-He’d ferret him, lurk where he would.
-But scarce had he a furlong on
-
-This resolute adventure gone,
-
-When he encounter’d with that crew
-
-Whom Hudibras did late subdue.
-
-Honour, revenge, contempt, and shame,
-
-Did equally their breasts inflame.
-
-’Mong these the fierce Magnano was,
-
-And Talgol, foe to Hudibras;
-
-Cerdon and Colon, warriors stout,
-
-As resolute, as ever fought;
-
-Whom furious Orsin thus bespoke:
-
-Shall we (quoth he) thus basely brook
-
-The vile affront that paltry ass,
-
-And feeble scoundrel Hudibras,
-
-With that more paltry ragamuffin,
-
-Ralpho, with vapouring and huffing,
-
-Have put upon us like tame cattle,
-
-As if th’ had routed us in battle!
-
-For my part, it shall ne’er be said,
-
-I for the washing gave my head:
-
-Nor did I turn my back for fear
-
-O’ th’ rascals, but loss of my bear,
-
-Which now I’m like to undergo;
-
-For whether those fell wounds, or no,
-
-He has receiv’d in fight, are mortal,
-
-===Chinese===
-
-凡她一无所知的事务；
-
-她能说的都说尽了，
-
-还得随情人们的痴心去歪曲。
-
-他道：唉，无法无天的布鲁因，
-
-你逃到哪儿去了？逃进我——回声答：毁灭。
-
-我还道你天王老子来了也不肯
-
-挪动半步呢。回声答道：可不是嘛。
-
-难道我不在这里为你撑腰？
-
-那又是什么降服了你这颗倔心？
-
-这副骨头可曾为你的纠纷
-
-咯咯作响、这颗脑袋可曾为你流血？
-
-而我从不曾皱一下眉、
-
-叫一声苦。她答：免开尊口。
-
-你以为掉头就跑这桩事
-
-不会记进账本？回声：呸。
-
-从你手下的败将面前
-
-这样怂着跑？回声：不提。
-
-可究竟是什么邪火，连我
-
-你也躲，当仇人一般？
-
-就算你心里没了我，
-
-不念我为你受过的苦，
-
-也该顾全脸面和荣誉，
-
-不至于这样夹起尾巴：
-
-谁会舍不得为自己的荣誉
-
-流这点血？她答：血肠。
-
-话音落下，他的悲声化作怒火，
-
-在汉子胸膛里熊熊燃烧；
-
-复仇的渴望与暴怒，
-
-接替了悲伤，开始发威。
-
-他赌咒发誓，叫祸首们
-
-遭同等的报应；
-
-拿他们的骨头和肉来抵偿
-
-他和他的熊受的罪。
-
-主意打定，他同样迅猛、
-
-同样狂怒地立即
-
-投入行动；既然再找布鲁因
-
-已属徒劳，
-
-他便掉头去寻休迪布拉斯，
-
-天涯海角也要揪出来；
-
-只要那人还在地上，他就发誓
-
-掘地三尺也要把他抠出来。
-
-可这桩破釜沉舟的壮举
-
-才走出一弗隆，
-
-他就迎头撞上那一伙
-
-方才被休迪布拉斯降服的人。
-
-荣誉、复仇、轻蔑和耻辱，
-
-同样在他们胸中燃烧。
-
-这伙人里有凶悍的马尼亚诺（Magnano），
-
-还有休迪布拉斯的死对头塔尔戈尔（Talgol）；
-
-塞尔东和科伦（Colon），一勇当先，
-
-古今少有的硬汉；
-
-狂怒的奥辛冲他们喊话：
-
-难道（他道）咱们就这么窝囊地
-
-咽下这口恶气——那头一文不值的蠢驴、
-
-病秧子恶棍休迪布拉斯，
-
-外加那个更不值钱的小瘪三
-
-拉尔福，仗着咋咋呼呼、吹胡子瞪眼，
-
-把我们当牲口一般作践，
-
-好像真在阵前把我们打垮了！
-
-要说我这一份，绝不能让人讲，
-
-我这脑袋是叫洗脚水冲掉的：
-
-我也不是怕那帮无赖才掉头，
-
-是心疼我的熊丢了——
-
-这亏眼看我就要吃定；
-
-至于他在阵上挨的
-
-那些凶险的伤口致命不致命，
-
-===Original===
-
-Is more than all my skill can foretell
-
-Nor do I know what is become
-
-Of him, more than the pope of Rome.
-
-But if I can but find them out
-
-That caus’d it (as I shall, no doubt,
-
-Where’er th’ in hugger-mugger lurk)
-
-I’ll make them rue their handy-work;
-
-And wish that they had rather dar’d
-
-To pull the devil by the beard.
-Quoth Cerdon, Noble Orsin, th’ hast
-
-Great reason to do as thou say’st,
-
-And so has ev’ry body here,
-
-As well as thou hast or thy bear.
-
-Others may do as they see good;
-
-But if this twig be made of wood
-
-That will hold tack, I’ll make the fur
-
-Fly ’bout the ears of that old cur;
-
-And th’ other mongrel vermin, Ralph,
-
-That brav’d us all in his behalf.
-
-Thy bear is safe, and out of peril,
-
-Though lugg’d indeed, and wounded very ill;
-
-Myself and Trulla made a shift
-
-To help him out at a dead lift;
-
-And having brought him bravely off,
-
-Have left him where he’s safe enough:
-
-There let him rest; for if we stay,
-
-The slaves may hap to get away.
-This said, they all engag’d to join
-
-Their forces in the same design;
-
-And forthwith put themselves in search
-
-Of Hudibras upon their march.
-
-Where leave we awhile, to tell
-
-What the victorious knight befell:
-
-For such, Crowdero being fast
-
-In dungeon shut, we left him last.
-
-Triumphant laurels seem’d to grow
-
-No where so green as on his brow;
-
-Laden with which, as well as tir’d
-
-With conquering toil he now retir’d
-
-Unto a neighb’ring castle by,
-
-To rest his body, and apply
-
-Fit med’cines to each glorious bruise
-
-He got in fight, reds, blacks, and blues,
-
-To mollify the uneasy pang
-
-Of ev’ry honourable bang,
-
-Which b’ing by skilful midwife drest,
-
-He laid him down to take his rest.
-
-But all in vain. H’ had got a hurt
-
-O’ th’ inside, of a deadlier sort,
-
-By Cupid made, who took his stand
-
-Upon a widow’s jointure land,
-
-(For he, in all his am’rous battles,
-
-No ’dvantage finds like goods and chattels,)
-
-Drew home his bow, and, aiming right,
-
-Let fly an arrow at the Knight:
-
-The shaft against a rib did glance,
-
-And gall’d him in the purtenance.
-
-But time had somewhat ’suag’d his pain
-
-After he found his suit in vain.
-
-For that proud dame, for whom his soul
-
-Was burnt in ’s belly like a coal,
-
-(That belly which so oft did ake
-
-And suffer griping for her sake,
-
-Till purging comfits and ants’-eggs
-
-Had almost brought him off his legs,)
-
-Us’d him so like a base rascallion,
-
-===Chinese===
-
-凭我这点本事实在断不出来；
-
-他如今下落如何，
-
-我跟罗马教皇一样一无所知。
-
-但只要让我把祸根
-
-抠出来（这不难，管他们
-
-猫在哪个犄角旮旯），我定叫他们
-
-悔恨自家干的好事；
-
-叫他们宁可当初
-
-去捋魔鬼的胡子。
-
-塞尔东道：高贵的奥辛，
-
-你说得在理，理直气壮，
-
-这里人人都有份，
-
-不比你、不比你的熊轻。
-
-别人爱怎么办随他们；
-
-只消我这条枝条真是硬木头、
-
-经得住敲打，我定叫那老畜生
-
-耳朵边炸开一身毛；
-
-还有那条杂种恶狗拉尔福，
-
-他倒好替他狐假虎威地吠我们。
-
-你的熊没事了，脱险了，
-
-虽然耳朵确实被揪，伤得不轻；
-
-我和特鲁拉好一顿忙活，
-
-把他从鬼门关捞了回来；
-
-安安全全救出之后，
-
-把他安置在稳妥地方：
-
-让他在那儿歇着吧；咱们再耽搁，
-
-那俩奴才没准就溜了。
-
-说罢，众人立誓合兵一处，
-
-共图同一桩大业；
-
-即刻开拔，一路搜捕
-
-休迪布拉斯的行踪。
-
-我们且按下他们不表，
-
-回头交代得胜骑士的遭遇：
-
-上回说到，克劳德罗被押进
-
-地牢关押，骑士正意气昂扬。
-
-得胜的桂冠，似乎哪里
-
-都不如他额头上长得青翠；
-
-他顶着桂冠，也带着
-
-征战的疲惫，退到近旁
-
-一座城堡里歇脚，
-
-好叫身体歇息，再给
-
-浑身上下每一处光荣的淤伤——
-
-红的、黑的、青的——敷上
-
-对症的药，
-
-平复每一记荣誉的
-
-闷棍带来的酸楚；
-
-这些经过熟练接生婆的包扎，
-
-他便躺下安歇。
-
-但全属徒劳。他内里
-
-添了一处更凶险的伤，
-
-是丘比特一手造的：那小子的箭
-
-专在寡妇的遗产地上架起
-
-（因为他打的一切爱情仗里，
-
-再没有比动产不动产更妙的凭借），
-
-他拉满弓，瞄得又准，
-
-一箭朝骑士射去：
-
-箭头在一根肋骨上弹开，
-
-伤着了他贴身的要害。
-
-不过自从求婚无望，
-
-时间多少平复了些疼痛。
-
-原来那位高傲的贵妇——为她，
-
-他的魂儿像块炭在肚里烧
-
-（那个肚子为她绞过多少回痛、
-
-受过多少阵苦，
-
-直到泻药糖豆和蚂蚁卵
-
-几乎把他的腿都吃软了）——
-
-待他竟像对待
-
-下三滥的无赖，
-
-===Original===
-
-That old Pyg﻿—(what d’y’ call him) malion,76
-
-That cut his mistress out of stone,
-
-Had not so hard a hearted one.
-
-She had a thousand Jadish tricks,
-
-Worse than a mule that flings and kicks;
-
-’Mong which one cross-grain’d freak she had,
-
-As insolent as strange and mad;
-
-She could love none, but only such
-
-As scorn’d and hated her as much.
-
-’Twas a strange riddle of a lady:
-
-Not love, if any lov’d her! Hey-dey!
-
-So cowards never use their might,
-
-But against such as will not fight;
-
-So some diseases have been found
-
-Only to seize upon the sound.
-
-He that gets her by heart, must say her
-
-The back way, like a witch’s prayer.
-
-Meanwhile the Knight had no small task
-
-To compass what he durst not ask.
-
-He loves, but dares not make the motion;
-
-Her ignorance is his devotion:
-
-Like caitiff vile, that, for misdeed,
-
-Rides with his face to rump of steed,
-
-Or rowing scull, he’s fain to love,
-
-Look one way, and another move;
-
-Or like a tumbler, that does play
-
-His game, and look another way,
-
-Until he seize upon the cony;
-
-Just so he does by matrimony:
-
-But all in vain; her subtle snout
-
-Did quickly wind his meaning out;
-
-Which she return’d with too much scorn
-
-To be by man of honour borne:
-
-Yet much he bore, until the distress
-
-He suffer’d from his spiteful mistress
-
-Did stir his stomach; and the pain
-
-He had endur’d from her disdain,
-
-Turn’d to regret so resolute,
-
-That he resolv’d to wave his suit,
-
-And either to renounce her quite,
-
-Or for a while play least in sight.
-
-This resolution b’ing put on,
-
-He kept some months, and more had done,
-
-But being brought so nigh by fate,
-
-The victory he achiev’d so late
-
-Did set his thoughts agog, and ope
-
-A door to discontinu’d hope,
-
-That seem’d to promise he might win
-
-His dame too, now his hand was in;
-
-And that his valour, and the honour
-
-H’ had newly gain’d, might work upon her.
-
-These reasons made his mouth to water
-
-With am’rous longings to be at her.
-Quoth he, unto himself, Who knows,
-
-But this brave conquest o’er my foes
-
-May reach her heart, and make that stoop,
-
-As I but now have forc’d the troop?
-
-If nothing can oppugn love,
-
-And virtue invious ways can prove,
-
-What may he not confide to do
-
-That brings both love and virtue too?
-
-But thou bring’st valour too and wit:
-
-Two things that seldom fail to hit.
-
-Valour’s a mouse-trap, wit a gin,
-
-Which women oft are taken in.
-
-Then, Hudibras, why should’st thou fear
-
-===Chinese===
-
-连那位老皮格——那个谁来着——马力翁76，
-
-把意中人从石头里雕出来的那位，
-
-心都没有她这么硬。
-
-她有一千种骒马式的小性子，
-
-比尥蹶子踢腿的骡子还难缠；
-
-其中有一桩拧巴的怪癖，
-
-狂妄又古怪又疯癫：
-
-她谁也不爱，偏只肯爱
-
-那些把她同样不放在眼里的人。
-
-这可算贵妇里的一桩奇谜：
-
-有人爱她，她偏不爱！了不得！
-
-正如懦夫的本事，
-
-专拣不肯还手的人使；
-
-又如某些病症，
-
-偏只侵袭康健的人。
-
-想把她的心背熟的人，
-
-得倒着念她，像念巫婆的祷文。
-
-与此同时，骑士面临一桩大难题：
-
-想求得他不敢开口的东西。
-
-他爱着，却不敢求婚；
-
-她的装聋作哑，就是他的虔诚：
-
-像个作恶受罚的下流坯，
-
-倒骑马、脸冲着马屁股，
-
-又像个摇橹的，只好这般恋爱——
-
-眼睛望着一头，身子划向另一头；
-
-或者像耍把戏的，手上
-
-变着戏法，眼睛却看别处，
-
-冷不防一把攥住兔子；
-
-他搞婚姻大事正是如此：
-
-但全属徒劳；她那灵秀的鼻子
-
-一下就嗅出了他的用意；
-
-她回敬的轻蔑，分量重得
-
-叫有身份的男人吃不消：
-
-可他忍了又忍，直到那位
-
-刻薄情妇给他的苦楚
-
-终于搅动了脾胃；从她那儿
-
-咽下的冷眼化作怨悔，
-
-铁了心一般，于是他决意
-
-把这场求婚搁置起来，
-
-要么干脆一刀两断，
-
-要么先避一阵风头。
-
-这主意他保持了几个月，
-
-本可以保持得更久，
-
-无奈命运又把他送到跟前：
-
-新近到手的那场胜利
-
-撩得他心猿意马，重新推开了
-
-那扇早已搁下的希望之门，
-
-仿佛许诺他手气正旺，
-
-连人带心也能一并赢来；
-
-仿佛他的勇武、他新挣的
-
-荣誉，或能在她身上奏效。
-
-这些盘算叫他满口生津，
-
-情思汹涌，恨不能立时到她跟前。
-
-他自言自语道：谁知道呢，
-
-说不定这场痛快的胜利
-
-也能攻下她的心，叫它低头，
-
-就像我方才降服那队人马？
-
-既然爱情无可阻挡，
-
-而美德专会逢山开路，
-
-那么一个既有爱情又有美德的人，
-
-还有什么不敢指望？
-
-何况你还带上勇武和才智：
-
-这两样东西十拿九稳。
-
-勇武是捕鼠夹，才智是绊索，
-
-女人家常一头栽进去。
-
-那么，休迪布拉斯，你既已是
-
-一个征服者，还有什么可怕的？
-
-===Original===
-
-To be, that art a conqueror?
-
-Fortune th’ audacious doth *juvare*,
-
-But lets the timidous miscarry.
-
-Then while the honour thou hast got
-
-Is spick and span new, piping hot,
-
-Strike her up bravely, thou hadst best,
-
-And trust thy fortune with the rest.
-Such thoughts as these the Knight did keep,
-
-More than his bangs or fleas, from sleep.
-
-And as an owl, that in a barn
-
-Sees a mouse creeping in the corn,
-
-Sits still, and shuts his round blue eyes,
-
-As if he slept, until he spies
-
-The little beast within his reach,
-
-Then starts, and seizes on the wretch;
-
-So from his couch the Knight did start
-
-To seize upon the widow’s heart;
-
-Crying with hasty tone, and hoarse,
-
-Ralpho, dispatch; to horse, to horse.
-
-And ’twas but time; for now the rout,
-
-We left engag’d to seek him out,
-
-By speedy marches, were advanc’d
-
-Up to the fort, where he ensconc’d;
-
-And all th’ avenues had possest
-
-About the place, from east to west.
-That done, a while they made a halt,
-
-To view the ground, and where t’ assault:
-
-Then call’d a council, which was best,
-
-By siege or onslaught, to invest
-
-The enemy; and ’twas agreed,
-
-By storm and onslaught to proceed.
-
-This b’ing resolv’d, in comely sort
-
-They now drew up t’ attack the fort:
-
-When Hudibras, about to enter
-
-Upon another-gates adventure,
-
-To Ralpho call’d aloud to arm,
-
-Not dreaming of approaching storm.
-
-Whether dame Fortune, or the care
-
-Of angel bad or tutelar,
-
-Did arm, or thrust him on a danger
-
-To which he was an utter stranger,
-
-That foresight might, or might not, blot
-
-The glory he had newly got;
-
-For to his shame it might be said,
-
-They took him napping in his bed;
-
-To them we leave it to expound,
-
-That deal in sciences profound.
-His courser scarce he had bestrid,
-
-And Ralpho that on which he rid,
-
-When setting ope the postern gate,
-
-Which they thought best to sally at,
-
-The foe appear’d, drawn up and drill’d,
-
-Ready to charge them in the field.
-
-This somewhat startled the bold Knight,
-
-Surpris’d with th’ unexpected sight:
-
-The bruises of his bones and flesh
-
-He thought began to smart afresh;
-
-Till recollecting wonted courage,
-
-His fear was soon converted to rage,
-
-And thus he spoke: The coward foe,
-
-Whom we but now gave quarter to,
-
-Look, yonder’s rally’d, and appears
-
-As if they had outrun their fears.
-
-The glory we did lately get,
-
-The Fates command us to repeat;
-
-And to their wills we must succumb,
-
-===Chinese===
-
-命运女神成全的从来是胆大的（juvare），
-
-栽跟头的净是胆小的。
-
-趁你这份荣誉
-
-还崭新滚烫，
-
-放胆趁热打铁，最为上策，
-
-剩下的就托付给命运。
-
-这般念头缠着骑士，
-
-叫他比挨的闷棍和跳蚤还睡不着。
-
-正如仓房里的猫头鹰，
-
-瞅见老鼠在谷堆边溜，
-
-便一动不动，阖上蓝圆眼，
-
-装睡装到那小东西
-
-溜进够得着的地界，
-
-猛然扑出，一把揪住可怜虫；
-
-骑士也从卧榻上一跃而起，
-
-去擒寡妇的心；
-
-扯着嘶哑急促的嗓子喊：
-
-拉尔福，快，备马，备马。
-
-也正赶巧；那伙
-
-我们先前撇下、立誓要寻他的乱兵，
-
-正兼程疾进，已经推进到
-
-他据守的堡垒跟前；
-
-把那地方四面的通道
-
-尽数占据，从东到西。
-
-部署停当，他们稍事停顿，
-
-察看地形，选定强攻点：
-
-随即开会议事：究竟
-
-是围困还是强攻
-
-收拾敌人；末了议定：
-
-强攻猛打，一鼓而下。
-
-主意已定，他们排开
-
-齐整的阵势扑向堡垒：
-
-此刻休迪布拉斯，正要
-
-着手另一桩截然相反的冒险，
-
-高声唤拉尔福取兵器，
-
-做梦也没想到风暴已到门口。
-
-究竟是命运女神，还是哪位
-
-护佑或捣蛋的天使多事，
-
-替他披挂，还是把他推进
-
-一桩他全然生疏的险境，
-
-害得先见之明或可、或不可
-
-给他新得的荣誉抹上污点；
-
-因为说出去终究难听：
-
-人家把他堵在了被窝里；
-
-个中玄机，且留给那些
-
-钻研高深学问的人去考证。
-
-他刚跨上战马，
-
-拉尔福也上了坐骑，
-
-后门才开——他们估量此处
-
-出其不意最宜突围——
-
-敌军已然列阵在前，
-
-齐整待命，就要冲杀。
-
-这景象把大胆的骑士
-
-惊得打个趔趄：
-
-他只觉得骨头皮肉上
-
-那些淤伤一齐重新发作；
-
-直到定下神来，旧勇归位，
-
-惊惶随即化作怒火，
-
-于是他发话：瞧那伙懦夫，
-
-方才还蒙我们饶命，
-
-这会儿竟重新纠合，看那架势，
-
-倒像惊魂已经跑光了。
-
-我们刚挣下的荣耀，
-
-命运女神命我们再挣一遍；
-
-她的意志我们只能俯首，
-
-===Original===
-
-*Quocunque trahunt*, ’tis our doom.
-
-This is the same numeric crew
-
-Which we so lately did subdue;
-
-The self-same individuals that
-
-Did run as mice do from a cat,
-
-When we courageously did wield
-
-Our martial weapons in the field,
-
-To tug for victory; and when
-
-We shall our shining blades agen
-
-Brandish in terror o’er our heads,
-
-They’ll straight resume their wonted dreads.
-
-Fear is an ague, that forsakes
-
-And haunts by fits those whom it takes;
-
-And they’ll opine they feel the pain
-
-And blows they felt to-day again.
-
-Then let us boldly charge them home,
-
-And make no doubt to overcome.
-This said, his courage to inflame,
-
-He call’d upon his mistress’ name.
-
-His pistol next he cock’d anew,
-
-And out his nut-brown whinyard drew;
-
-And, placing Ralpho in the front,
-
-Reserv’d himself to bear the brunt,
-
-As expert warriors use: then ply’d
-
-With iron heel his courser’s side,
-
-Conveying sympathetic speed
-
-From heel of Knight to heel of steed.
-Meanwhile the foe, with equal rage
-
-And speed, advancing to engage;
-
-Both parties now were drawn so close,
-
-Almost to come to handy-blows;
-
-When Orsin first let fly a stone
-
-At Ralpho; not so huge a one
-
-As that which Diomed did maul
-
-Aeneas on the bum withal;
-
-Yet big enough, if rightly hurl’d,
-
-T’ have sent him to another world,
-
-Whether above-ground, or below,
-
-Which saints twice dipt are destin’d to.
-
-The danger startled the bold Squire,
-
-And made him some few steps retire;
-
-But Hudibras advanc’d to’ ’s aid,
-
-And rous’d his spirits, half dismay’d.
-
-He, wisely doubting lest the shot
-
-Of th’ enemy, now growing hot,
-
-Might at a distance gall, press’d close,
-
-To come pell-mell to handy-blows,
-
-And, that he might their aim decline,
-
-Advanc’d still in an oblique line;
-
-But prudently forbore to fire,
-
-Till breast to breast he had got nigher,
-
-As expert warriors use to do
-
-When hand to hand they charge their foe.
-
-This order the advent’rous Knight,
-
-Most soldier-like, observ’d in fight,
-
-When fortune (as she’s wont) turn’d fickle,
-
-And for the foe began to stickle.
-
-The more shame for her goodyship,
-
-To give so near a friend the slip.
-
-For Colon, choosing out a stone,
-
-Levell’d so right, it thump’d upon
-
-His manly paunch with such a force,
-
-As almost beat him off his horse.
-
-He lost his whinyard, and the rein;
-
-But, laying fast hold of the mane,
-
-Preserv’d his seat; and as a goose
-
-In death contracts his talons close,
-
-===Chinese===
-
-人家拉到哪儿咱跟到哪儿（quocunque trahunt），这就是命数。
-
-这仍是原班人马，
-
-方才被我们降服的那一批；
-
-还是那些原班好汉，
-
-先前像耗子躲猫一般逃窜，
-
-那时我们勇气百倍，在阵前
-
-挥舞兵刃，
-
-为胜利厮杀；只消我们
-
-再度把明晃晃的刀剑
-
-在头顶耀武扬威地一舞，
-
-他们立时会旧病复发。
-
-恐惧是种疟疾，一经缠身，
-
-便时发时退，纠缠不休；
-
-他们立刻会疑心今天
-
-挨过的疼痛和棍棒又找上门来。
-
-所以让我们放胆迎头痛击，
-
-稳操胜券，不必多虑。
-
-说罢，为给自家鼓劲，
-
-他高声呼唤情人的芳名。
-
-接着重新扳起手枪，
-
-又抽出栗色的大腰刀；
-
-把拉尔福派在头阵，
-
-自家压后扛硬仗，
-
-行家都是这般布阵：随即
-
-用铁靴跟狠磕马腹，
-
-把感应神速的速度
-
-从骑士的脚跟传到马蹄。
-
-与此同时，敌军也怀着
-
-同等的怒气与脚程压上来；
-
-两边人马越逼越近，
-
-几乎就要短兵相接；
-
-奥辛抢先朝拉尔福
-
-掷出一块石头；那石头
-
-虽不及狄俄墨得斯当年
-
-砸在埃涅阿斯屁股上的那块大，
-
-却也够分量，只要掷得正着，
-
-管保送他直奔另一个世界——
-
-管那世界在地面之上
-
-还是地面之下，反正圣徒两浸的都归那儿。
-
-这一险着惊得大胆的侍从
-
-倒退了好几步；
-
-休迪布拉斯赶上来接应，
-
-替他壮起一半吓泄了的胆子。
-
-他精明地掂量：敌方的
-
-石弹正越打越顺手，
-
-远距离要吃暗亏，不如贴身，
-
-乱军里直接拳脚见真章；
-
-又为避开对方的准头，
-
-一路斜线推进；
-
-却谨慎地按着不发，
-
-直逼近到胸膛贴胸膛，
-
-行家近身搏杀时
-
-都是这般章法。
-
-这位冒险骑士临阵，
-
-果然兵法烂熟，条条照办，
-
-不料命运（她惯常如此）又变了脸，
-
-偏袒起敌方来。
-
-好个命运老娘们儿，
-
-临阵脱逃，坑自家亲近人。
-
-原来科伦拣定一块石头，
-
-瞄得分毫不差，砰地砸在
-
-骑士雄健的肚皮上，
-
-力道之猛，差点把他掀下马。
-
-腰刀脱了手，缰绳也撒了；
-
-好在他死死抓住马鬃，
-
-这才没落鞍；正如大鹅
-
-临死时利爪紧缩，
-
-===Original===
-
-So did the Knight, and with one claw
-
-The trigger of his pistol draw.
-
-The gun went off: and as it was
-
-Still fatal to stout Hudibras,
-
-In all his feats of arms, when least
-
-He dreamt of it, to prosper best,
-
-So now he far’d: the shot, let fly
-
-At random ’mong the enemy,
-
-Pierc’d Talgol’s gaberdine, and grazing
-
-Upon his shoulder, in the passing,
-
-Lodg’d in Magnano’s brass habergeon,
-
-Who straight, A surgeon! cry’d, a surgeon!
-
-He tumbled down, and, as he fell,
-
-Did Murther! Murther! Murther! yell.
-
-This startled their whole body so,
-
-That if the Knight had not let go
-
-His arms, but been in warlike plight,
-
-H’ had won (the second time) the fight;
-
-As, if the Squire had but fall’n on,
-
-He had inevitably done:
-
-But he, diverted with the care
-
-Or Hudibras his hurt, forbare
-
-To press th’ advantage of his fortune,
-
-While danger did the rest dishearten:
-
-For he with Cerdon b’ing engag’d
-
-In close encounter, they both wag’d
-
-The fight so well, ’twas hard to say
-
-Which side was like to get the day.
-
-And now the busy work of death
-
-Had tir’d them, so th’ agreed to breathe,
-
-Preparing to renew the fight,
-
-When the disaster of the Knight,
-
-And th’ other party, did divert
-
-Their fell intent, and forc’d them part.
-
-Ralpho press’d up to Hudibras,
-
-And Cerdon where Magnano was;
-
-Each striving to confirm his party
-
-With stout encouragements and hearty.
-Quoth Ralpho, Courage, valiant Sir,
-
-And let revenge and honour stir
-
-Your spirits up: once more fall on,
-
-The shatter’d foe begins to run:
-
-For if but half so well you knew
-
-To use your victory as subdue,
-
-They durst not, after such a blow
-
-As you have given them, face us now;
-
-But from so formidable a soldier
-
-Had fled like crows when they smell powder.
-
-Thrice have they seen your sword aloft
-
-Wav’d o’er their heads, and fled as oft;
-
-But if you let them recollect
-
-Their spirits, now dismay’d and checkt,
-
-You’ll have a harder game to play
-
-Than yet y’ have had to get the day.
-Thus spoke the stout Squire; but was heard
-
-By Hudibras with small regard.
-
-His thoughts were fuller of the bang
-
-Be lately took, than Ralph’s harangue;
-
-To which he answer’d, Cruel Fate
-
-Tells me thy counsel comes too late.
-
-The knotted blood within my hose,
-
-That from my wounded body flows,
-
-With mortal crisis doth portend
-
-My days to appropinque an end.
-
-I am for action now unfit,
-
-Either of fortitude or wit:
-
-Fortune, my foe, begins to frown,
-
-===Chinese===
-
-骑士也是这般，独爪
-
-扣动了手枪的扳机。
-
-枪响了：说来也怪，休迪布拉斯
-
-每逢武功，凡是他
-
-最没抱指望的时候，
-
-偏偏最为得手，
-
-这次也不例外：那随手
-
-朝乱军里放的一枪，
-
-穿透塔尔戈尔的罩袍，擦过
-
-他的肩头，去势未衰，
-
-正嵌进马尼亚诺的黄铜护心镜，
-
-他登时大喊：外科医生！外科医生！
-
-一头栽倒，栽倒时
-
-还杀呀！杀呀！杀！地嚎。
-
-这一下把敌方全军
-
-唬得不轻：倘若骑士
-
-不曾撒手扔了兵器，
-
-尚在堪战之列，
-
-他险些就（第二度）赢得全胜；
-
-同样，侍从若趁势掩杀，
-
-也必稳操胜券：
-
-无奈他一心照看
-
-休迪布拉斯的伤情，顾不得
-
-乘胜追击，
-
-险情又叫其余人等丧了胆：
-
-原来他与塞尔东
-
-正杀作一团，两人
-
-斗得旗鼓相当，难说
-
-今天鹿死谁手。
-
-死神忙碌的功课
-
-做得二人都乏了，于是说好喘口气，
-
-各自准备重整旗鼓，
-
-恰在此时，骑士那边的
-
-祸事搅了局，
-
-迫使他们各自罢手。
-
-拉尔福赶到休迪布拉斯身边，
-
-塞尔东也奔向马尼亚诺；
-
-各自给自家阵营打气，
-
-鼓励的话说得豪气干云。
-
-拉尔福道：勇敢的先生，拿出胆来，
-
-让复仇和荣誉
-
-提振精神：再冲一回，
-
-溃敌已经开始逃窜：
-
-只要您把乘胜追击的本事
-
-学到克敌制胜本事的一半，
-
-吃了您这样一顿狠的，
-
-他们此刻断不敢照面；
-
-只会像嗅到火药味的乌鸦，
-
-从这般煞神面前
-
-一哄而散。
-
-他们三番目睹您的宝剑
-
-在头顶上挥舞，三番逃跑；
-
-可您若容他们缓过
-
-这口吓散的元气，
-
-再赢一局就要比先前
-
-费力百倍了。
-
-勇敢的侍从如此慷慨陈词，
-
-休迪布拉斯却只当耳旁风。
-
-他满脑子都是方才
-
-挨的那记闷棍，哪顾得上拉尔福的高谈；
-
-他答道：残酷的命运
-
-宣告你的良策来得太迟。
-
-裤腿里凝结的血，
-
-正从我受伤的躯体里流出，
-
-以致命的危象预示
-
-我的日子屈指可数。
-
-如今无论是勇是谋，
-
-我都上阵不得了：
-
-命运，我的仇家，已开始皱眉，
-
-===Original===
-
-Resolv’d to pull my stomach down.
-
-I am not apt, upon a wound,
-
-Or trivial basting, to despond:
-
-Yet I’d be loth my days to curtail:
-
-For if I thought my wounds not mortal,
-
-Or that we’d time enough as yet
-
-To make an hon’rable retreat,
-
-’Twere the best course: but if they find
-
-We fly, and leave our arms behind
-
-For them to seize on, the dishonour,
-
-And danger too, is such, I’ll sooner
-
-Stand to it boldly, and take quarter,
-
-To let them see I am no starter.
-
-In all the trade of war, no feat
-
-Is nobler than a brave retreat:
-
-For those that run away, and fly,
-
-Take place at least of th’ enemy.
-This said, the Squire with active speed
-
-Dismounted from his bony steed,
-
-To seize the arms, which, by mischance,
-
-Fell from the bold Knight in a trance.
-
-These being found out, and restor’d
-
-To Hudibras, their natural lord,
-
-As a man may say, with might and main
-
-He hasted to get up again.
-
-Thrice he assay’d to mount aloft,
-
-But, by his weighty bum, as oft
-
-He was pull’d back, till having found
-
-Th’ advantage of the rising ground,
-
-Thither he led his warlike steed,
-
-And having plac’d him right, with speed
-
-Prepar’d again to scale the beast;
-
-When Orsin, who had newly dress’d
-
-The bloody scar upon the shoulder
-
-Of Talgol with Promethean powder,
-
-And now was searching for the shot
-
-That laid Magnano on the spot,
-
-Beheld the sturdy Squire aforesaid
-
-Preparing to climb up his horse’ side.
-
-He left his cure, and laying hold
-
-Upon his arms, with courage bold,
-
-Cry’d out, ’Tis now no time to dally,
-
-The enemy begin to rally;
-
-Let us, that are unhurt and whole,
-
-Fall on, and happy man be’s dole.
-This said, like to a thunderbolt,
-
-He flew with fury to th’ assault,
-
-Striving the enemy to attack
-
-Before he reach’d his horse’s back.
-
-Ralpho was mounted now, and gotten
-
-O’erthwart his beast with active vau’ting,
-
-Wriggling his body to recover
-
-His seat, and cast his right leg over,
-
-When Orsin, rushing in, bestow’d
-
-On horse and man so heavy a load,
-
-The beast was startled, and begun
-
-To kick and fling like mad, and run,
-
-Bearing the tough Squire like a sack,
-
-Or stout king Richard, on his back;
-
-Till stumbling, he threw him down,
-
-Sore bruis’d, and cast into a swoon.
-
-Meanwhile the Knight began to rouse
-
-The sparkles of his wonted prowess:
-
-He thrust his hand into his hose,
-
-And found, both by his eyes and nose,
-
-’Twas only choler, and not blood,
-
-===Chinese===
-
-存心要灭我的威风。
-
-我并非那种受一点伤、
-
-挨几棍轻烤就泄气的人：
-
-却也舍不得把日子提前折了：
-
-倘若我断定伤不致命，
-
-或者估量还来得及
-
-体面地撤退，
-
-上策莫过于此：可一旦叫他们发觉
-
-我们弃阵而逃、兵器丢在原地
-
-任人拾取，那份耻辱，
-
-连同凶险，我不如索性
-
-硬顶着，谈个投降，
-
-也叫他们瞧瞧我不是临阵脱逃的种。
-
-行伍之中再没有哪桩功业
-
-比体面的撤退更高贵：
-
-因为掉头跑路的人，
-
-好歹把敌人甩在了身后。
-
-侍从说罢，手脚麻利地
-
-翻身下了那匹瘦马，
-
-去捡那副兵器——不巧方才
-
-骑士昏厥时失手落地的。
-
-兵器寻着了，物归
-
-原主休迪布拉斯，真可谓
-
-使出吃奶的力气，
-
-他急急地要重新上马。
-
-他三回想腾身上去，
-
-三回被沉重的屁股拽了回来，
-
-直到后来发现
-
-上坡的地形可以借力，
-
-这才把战马牵过去，
-
-摆正位置，赶忙
-
-又要攀登那头牲口；
-
-此时奥辛刚给塔尔戈尔
-
-肩上的血创
-
-敷完普罗米修斯药粉，
-
-又正低头找那颗放倒
-
-马尼亚诺的铅弹，
-
-一抬眼望见前述那位
-
-结实的侍从正要爬上马背。
-
-他撇下伤员，抄起
-
-兵器，胆气一壮，
-
-大喝：此刻不是磨蹭的时候，
-
-敌人要重整旗鼓了；
-
-咱们这些没挂彩的，
-
-冲啊，走运的拿赏。
-
-话音未落，他像一记炸雷
-
-挟着怒火扑向敌阵，
-
-一心要在骑士
-
-坐稳鞍子之前把他拿下。
-
-拉尔福此时刚翻上马，
-
-正横趴在马背上手脚并用地
-
-扭动身子，想把
-
-座位坐正，右腿往过甩，
-
-奥辛一头冲到，给这
-
-人马组合结结实实来了一下，
-
-牲口受惊，疯了一般
-
-又踢又尥，撒腿就跑，
-
-驮着硬朗的侍从像驮一袋
-
-粮食，又像驮着勇敢的理查王；
-
-跑着跑着一个趔趄，把他掀下马来，
-
-摔得遍体鳞伤，人事不省。
-
-与此同时，骑士开始唤醒
-
-旧日英武的星星之火：
-
-他伸手往裤裆里一探，
-
-眼睛鼻子一齐作证：
-
-流出来的只是怒火，不是血，
-
-===Original===
-
-That from his wounded body flow’d.
-
-This, with the hazard of the Squire,
-
-Inflam’d him with despiteful ire:
-
-Courageously he fac’d about,
-
-And drew his other pistol out,
-
-And now had half way bent the cock,
-
-When Cerdon gave so fierce a shock,
-
-With sturdy truncheon, ’thwart his arm,
-
-That down it fell, and did no harm:
-
-Then stoutly pressing on with speed,
-
-Assay’d to pull him off his steed.
-
-The Knight his sword had only left,
-
-With which he Cerdon’s head had cleft,
-
-Or at the least cropt off a limb,
-
-But Orsin came, and rescu’d him.
-
-He, with his lance, attack’d the Knight
-
-Upon his quarters opposite:
-
-But as a bark, that in foul weather,
-
-Toss’d by two adverse winds together,
-
-Is bruis’d, and beaten to and fro,
-
-And knows not which to turn him to;
-
-So far’d the Knight between two foes,
-
-And knew not which of them t’oppose;
-
-Till Orsin, charging with his lance
-
-At Hudibras, by spiteful chance,
-
-Hit Cerdon such a bang, as stunn’d
-
-And laid him flat upon the ground.
-
-At this the Knight began to cheer up,
-
-And, raising up himself on stirrup,
-
-Cry’d out, Victoria! lie thou there,
-
-And I shall straight dispatch another,
-
-To bear thee company in death;
-
-But first I’ll halt a while, and breathe:
-
-As well he might; for Orsin, griev’d
-
-At th’ wound that Cerdon had receiv’d,
-
-Ran to relieve him with his lore,
-
-And cure the hurt he gave before.
-
-Meanwhile the Knight had wheel’d about,
-
-To breathe himself, and next find out
-
-Th’ advantage of the ground, where best
-
-He might the ruffled foe infest.
-
-This b’ing resolv’d, he spurr’d his steed,
-
-To run at Orsin with full speed,
-
-While he was busy in the care
-
-Of Cerdon’s wound, and unaware;
-
-But he was quick, and had already
-
-Unto the part apply’d remedy;
-
-And, seeing th’ enemy prepar’d,
-
-Drew up, and stood upon his guard.
-
-Then, like a warrior right expert
-
-And skilful in the martial art,
-
-The subtle Knight straight made a halt,
-
-And judg’d it best to stay th’ assault,
-
-Until he had reliev’d the Squire,
-
-And then in order to retire;
-
-Or, as occasion should invite,
-
-With forces join’d renew the fight.
-
-Ralpho, by this time disentranc’d,
-
-Upon his bum himself advanc’d,
-
-Though sorely bruis’d; his limbs all o’er
-
-With ruthless bangs were stiff and sore.
-
-Right fain he would have got upon
-
-His feet again, to get him gone,
-
-When Hudibras to aid him came:
-
-Quoth he (and call’d him by his name,)
-
-===Chinese===
-
-不是从他受伤的躯体里淌出的血。
-
-这情形，加上侍从遇的险，
-
-点燃了他满腔怨毒的怒火：
-
-他勇猛地回转身，
-
-拔出另一支手枪，
-
-扳机都已扣到一半，
-
-塞尔东却抡起
-
-结实的短棍，狠狠一记
-
-横扫在他手臂上，
-
-枪掉了，未造杀孽：
-
-接着塞尔东脚下加劲，
-
-欺身直上，要拖他下马。
-
-骑士手里只剩宝剑，
-
-本可将塞尔东的天灵盖
-
-劈开，至少卸他一条腿，
-
-无奈奥辛赶来救场。
-
-他挺起长矛，专攻
-
-骑士的另一侧翼：
-
-恰似一叶扁舟赶上坏天气，
-
-被两股顶头风
-
-一齐撕扯，东颠西簸，
-
-不知该把船头调向哪边；
-
-骑士夹在两敌之间，
-
-也不知该先招架哪头；
-
-直到奥辛端着长矛
-
-冲休迪布拉斯突刺，偏是
-
-冤家路窄，这一记
-
-结结实实砸在塞尔东身上，
-
-砸得他天旋地转，
-
-直挺挺躺在地上。
-
-骑士见状精神大振，
-
-踩着马镫直起腰，
-
-高呼：胜利！你且躺好，
-
-我这就再打发一个来，
-
-到阴间与你作伴；
-
-不过先容我歇口气再杀：
-
-他也确实该歇；奥辛正为
-
-塞尔东挨的这一下
-
-痛心，跑过去用他的医道
-
-救治自家刚才创下的伤口。
-
-骑士趁此拨转马头，
-
-喘匀了气，再寻
-
-地形之利，看哪里
-
-最宜袭扰慌乱的敌手。
-
-主意拿定，他一夹马刺，
-
-趁奥辛埋头照看
-
-塞尔东伤势、无暇旁顾，
-
-全速冲杀过去；
-
-无奈奥辛手快，早把
-
-金疮药敷到了患处；
-
-一见敌将压来，
-
-立时收势，摆开守势。
-
-于是，像一位精通
-
-武艺阵法的行家，
-
-机灵的骑士当即收缰，
-
-判断最好暂缓攻击，
-
-先去接应侍从，
-
-再从容定退路；
-
-或者相机而动，
-
-合兵一处重开战局。
-
-拉尔福此时悠悠醒转，
-
-撑着屁股把身子挪起来，
-
-虽摔得七荤八素；四肢
-
-被无情的棍棒打得又僵又疼。
-
-他恨不得立时
-
-双脚站起，逃命要紧，
-
-恰逢休迪布拉斯赶来接应：
-
-他开口道（还唤着他的名字，）
-
-===Original===
-
-Courage! the day at length is ours;
-
-And we once more, as conquerors,
-
-Have both the field and honour won:
-
-The foe is profligate, and run.
-
-I mean all such as can; for some
-
-This hand hath sent to their long home;
-
-And some lie sprawling on the ground,
-
-With many a gash and bloody wound.
-
-Caesar himself could never say
-
-He got two victories in a day,
-
-As I have done, that can say, Twice I
-
-In one day, Veni, Vidi, Vici.
-
-The foe’s so numerous, that we
-
-Cannot so often *vincere*
-
-As they *perire*, and yet enow
-
-Be left to strike an after-blow;
-
-Then, lest they rally, and once more
-
-Put us to fight the bus’ness o’er,
-
-Get up, and mount thy steed: Dispatch,
-
-And let us both their motions watch.
-Quoth Ralph, I should not, if I were
-
-In case for action, now be here:
-
-Nor have I turn’d my back, or hang’d
-
-An arse, for fear of being bang’d.
-
-It was for you I got these harms,
-
-Advent’ring to fetch off your arms.
-
-The blows and drubs I have receiv’d
-
-Have bruis’d my body, and bereav’d
-
-My limbs of strength. Unless you stoop,
-
-And reach your hand to pull me up,
-
-I shall lie here, and be a prey
-
-To those who now are run away.
-That thou shalt not (quoth Hudibras;)
-
-We read the ancients held it was
-
-More honourable far, *servare*
-
-*Civem*, than slay an adversary:
-
-The one we oft to-day have done,
-
-The other shall dispatch anon:
-
-And though th’ art of a different church,
-
-I will not leave thee in the lurch.
-
-This said, he jogg’d his good steed nigher,
-
-And steer’d him gently towards the Squire;
-
-Then bowing down his body, stretch’d
-
-His hand out, and at Ralpho reach’d;
-
-When Trulla, whom he did not mind,
-
-Charg’d him like lightening behind.
-
-She had been long in search about
-
-Magnano’s wound, to find it out;
-
-But could find none, nor where the shot,
-
-That had so startled him, was got:
-
-But having found the worst was past,
-
-She fell to her own work at last,
-
-The pillage of the prisoners,
-
-Which in all feats of arms was hers;
-
-And now to plunder Ralph she flew,
-
-When Hudibras his hard fate drew
-
-To succour him; for, as he bow’d
-
-To help him up, she laid a load
-
-Of blows so heavy, and plac’d so well,
-
-On t’ other side, that down he fell.
-
-Yield, scoundrel base (quoth she,) or die:
-
-Thy life is mine, and liberty:
-
-But if thou think’st I took thee tardy,
-
-And dar’st presume to be so hardy,
-
-To try thy fortune o’er afresh,
-
-I’ll wave my title to thy flesh;
-
-===Chinese===
-
-拿出勇气！这一天终归是我们的；
-
-我们又以征服者的身份，
-
-把阵地和荣誉一并赢了回来：
-
-敌军溃不成军，逃了。
-
-我是说能逃的都逃了；有些
-
-已由这只手送去老家的长眠；
-
-还有些四仰八叉躺在地上，
-
-带着一道道豁开的血口。
-
-连恺撒本人也不敢夸口
-
-说一天赢过两场大捷，
-
-我做到了——我可以讲：今日之内，
-
-我两度 Veni, Vidi, Vici。
-
-只是敌众我寡，他们 *perire*（倒毙）的次数，
-
-我们 *vincere*（克敌）都赶不过来，
-
-倒下之余还大有人
-
-留着补上一刀；
-
-所以趁他们没缓过劲、
-
-没杀回来重演这一局，
-
-快起来，上马：麻利点，
-
-咱们一起盯住他们的动静。
-
-拉尔福道：我若是
-
-还动弹得了，此刻断不会瘫在这儿：
-
-我也不是吓破了胆才掉头，
-
-更不是怕挨棍子才撅着屁股装死。
-
-我是为你才落的这一身伤，
-
-冒险去捡你的兵器来着。
-
-我挨的这些棍棒捶打，
-
-砸伤了身子，也把
-
-四肢的力气夺走了。您若不肯
-
-俯身伸手拉我一把，
-
-我就只能瘫在这儿，给那伙
-
-方才逃跑的人当干粮。
-
-休迪布拉斯道：那倒不至于；
-
-古籍明载，*servare Civem*（救一个公民）
-
-远比杀死一名敌手光荣：
-
-前者今日我们已屡建其功，
-
-后者稍顷自会料理；
-
-况且你我虽宗派不同，
-
-我也不能见死不救。
-
-说罢，他催动良驹，
-
-轻轻拨转，缓缓挨近侍从；
-
-随即俯下身躯，探出
-
-手臂，朝拉尔福够去；
-
-不料特鲁拉正候在背后，
-
-闪电一般冲杀过来——他全然没把她放在心上。
-
-她方才围着马尼亚诺
-
-转了半天，要找出伤口；
-
-却一无所获，也寻不见那颗
-
-把他唬得魂飞的弹丸
-
-究竟去了哪里：
-
-眼见最凶险的已过，
-
-她终于拾起自家的老本行——
-
-一切武功里这桩洗劫俘虏的营生
-
-向来归她；
-
-她正扑向拉尔福打劫，
-
-偏巧休迪布拉斯的厄运
-
-把他牵来救主；他弯腰
-
-去搀之际，她结结实实
-
-的一顿好打，下在后腰另一侧，
-
-把他当场放翻。
-
-投降吧，下贱的恶棍（她道），不然受死：
-
-你的性命归我，自由也归我：
-
-不过你若以为我赢得侥幸，
-
-胆敢不自量力，
-
-要重开一局试试运气，
-
-我可以暂且豁免你这条贱命；
-
-===Original===
-
-Thy arms and baggage, now my right;
-
-And if thou hast the heart to try ’t,
-
-I’ll lend thee back thyself a while,
-
-And once more, for that carcass vile,
-
-Fight upon tick.﻿—Quoth Hudibras,
-
-Thou offer’st nobly, valiant lass,
-
-And I shall take thee at thy word.
-
-First let me rise and take my sword;
-
-That sword which has so oft this day
-
-Through squadrons of my foes made way,
-
-And some to other worlds dispatch’d,
-
-Now with a feeble spinster match’d,
-
-Will blush with blood ignoble stain’d,
-
-By which no honour’s to be gain’d.
-
-But if thou’lt take m’ advice in this,
-
-Consider whilst thou may’st, what ’tis
-
-To interrupt a victor’s course,
-
-B’ opposing such a trivial force:
-
-For if with conquest I come off,
-
-(And that I shall do, sure enough,)
-
-Quarter thou canst not have, nor grace,
-
-By law of arms, in such a case;
-
-Both which I now do offer freely.
-
-I scorn (quoth she) thou coxcomb silly,
-
-(Clapping her hand upon her breech,
-
-To show how much she priz’d his speech,)
-
-Quarter or counsel from a foe;
-
-If thou can’st force me to it, do.
-
-But lest it should again be said,
-
-When I have once more won thy head,
-
-I took thee napping, unprepar’d,
-
-Arm, and betake thee to thy guard.
-This said, she to her tackle fell,
-
-And on the Knight let fall a peal
-
-Of blows so fierce, and press’d so home,
-
-That he retir’d, and follow’d ’s bum.
-
-Stand to ’t (quoth she) or yield to mercy:
-
-It is not fighting arsie-versie
-
-Shall serve thy turn.﻿—This stirr’d his spleen
-
-More than the danger he was in,
-
-The blows he felt, or was to feel,
-
-Although th’ already made him reel.
-
-Honour, despight, revenge and shame,
-
-At once into his stomach came,
-
-Which fir’d it so, he rais’d his arm
-
-Above his head, and rain’d a storm
-
-Of blows so terrible and thick,
-
-As if he meant to hash her quick.
-
-But she upon her truncheon took them,
-
-And by oblique diversion broke them,
-
-Waiting an opportunity
-
-To pay all back with usury,
-
-Which long she fail’d not of; for now
-
-The Knight with one dead-doing blow
-
-Resolving to decide the fight,
-
-And she with quick and cunning slight,
-
-Avoiding it, the force and weight
-
-He charg’d upon it was so great,
-
-As almost sway’d him to the ground.
-
-No sooner she th’ advantage found,
-
-But in she flew; and seconding
-
-With home-made thrust the heavy swing,
-
-She laid him flat upon his side;
-
-And mounting on his trunk astride,
-
-Quoth she, I told thee what would come
-
-===Chinese===
-
-你的兵马辎重，就此归我所有；
-
-你若还有胆子一试，
-
-我可以把你这人暂时出借，
-
-为那副贱皮囊，
-
-再赊账打上一场。——休迪布拉斯道：
-
-姑娘，你开出的条件何等高贵，
-
-我就照单全收。
-
-先容我起身取剑；
-
-这柄剑今日屡屡
-
-在敌阵中开出通路，
-
-送了不少人去往彼岸，
-
-如今配上一个软弱的娘们儿，
-
-染上上不了台面的血污，
-
-实在有损它的体面。
-
-不过你若肯听我良言相劝，
-
-趁还来得及，掂量掂量
-
-拦截一位胜利者的师旅、
-
-只带这点微末兵力，是什么下场：
-
-我一旦凯旋
-
-（这是十拿九稳的），
-
-按兵法军律，你这样的
-
-既休想乞降，也休想蒙恩；
-
-这两样如今我倒可以免费奉送。
-
-我呸（她道），你这蠢公鸡，
-
-（说着往自家屁股上一拍，
-
-以示他的高见值几个大子儿，）
-
-休想从敌人手里讨饶讨主意；
-
-有本事你硬抢去。
-
-不过免得回头我再度
-
-赢下你的人头时，
-
-又有人说我是趁你打盹、
-
-不曾披挂下的手，起来吧，
-
-披挂齐整，摆好你的门户。
-
-说罢，她摆开架势，
-
-朝骑士倾泻起
-
-一阵拳脚，又急又狠，
-
-逼得他连连后退，用屁股开路。
-
-放对呀（她道），不然趁早求饶：
-
-倒退着打仗
-
-可赢不了人。——这话比他身陷的
-
-险境、挨过的和将挨的
-
-棍棒，更捅他的肝火，
-
-尽管那些已打得他东倒西歪。
-
-荣誉、怨毒、复仇和羞恼，
-
-一齐涌进他的胸膛，
-
-把火烧得旺极，他抡起臂膀
-
-高举过头，泼下一阵
-
-又狠又密的乱棒，
-
-存心把她剁成肉酱。
-
-她却用短棍一一接下，
-
-斜势化解来力，
-
-只等一个机会
-
-连本带利一并奉还；
-
-这机会没多久就到：骑士
-
-决意一棒定乾坤，
-
-她身法轻灵，一闪
-
-让过，他倾尽全力
-
-压上的那股狠劲，
-
-差点把自家拽倒在地。
-
-她一得手便欺身直进；
-
-趁着那记力竭的横扫，
-
-补上一记扎实的直捣，
-
-打得他侧身躺平；
-
-随即跨上他的躯干，
-
-她道：我可早告诉过你，
-
-===Original===
-
-Of all thy vapouring, base scum.
-
-Say, will the law of arms allow
-
-I may have grace and quarter now?
-
-Or wilt thou rather break thy word,
-
-And stain thine honour, than thy sword?
-
-A man of war to damn his soul,
-
-In basely breaking his parole;
-
-And when, before the fight, th’ had’st vow’d
-
-To give no quarter in cold blood
-
-Now thou hast got me for a Tartar,
-
-To make me ’gainst my will take quarter;
-
-Why dost not put me to the sword,
-
-But cowardly fly from thy word?
-Quoth Hudibras, The day’s thine own;
-
-Thou and thy stars have cast me down;
-
-My laurels are transplanted now,
-
-And flourish on thy conqu’ring brow:
-
-My loss of honour’s great enough,
-
-Thou need’st not brand it with a scoff:
-
-Sarcasms may eclipse thine own,
-
-But cannot blur my lost renown.
-
-I am not now in Fortune’s power;
-
-He that is down can fall no lower.
-
-The ancient heroes were illustrious
-
-For being benign, and not blustrous,
-
-Against a vanquish’d foe: their swords
-
-Were sharp and trenchant, not their words;
-
-And did in fight but cut work out
-
-T’ employ their courtesies about.
-Quoth she, Although thou hast deserv’d,
-
-Base slubberdegullion, to be serv’d
-
-As thou did’st vow to deal with me,
-
-If thou had’st got the victory;
-
-Yet I shall rather act a part
-
-That suits my fame than thy desert.
-
-Thy arms, thy liberty, beside
-
-All that’s on th’ outside of thy hide,
-
-Are mine by military law,
-
-Of which I will not hate one straw:
-
-The rest, thy life and limbs, once more,
-
-Though doubly forfeit, I restore,
-Quoth Hudibras, It is too late
-
-For me to treat or stipulate:
-
-What thou command’st, I must obey:
-
-Yet those whom I expugn’d to-day
-
-Of thine own party, I let go,
-
-And gave them life and freedom too:
-
-Both dogs and bear, upon their parole,
-
-Whom I took pris’ners in this quarrel.
-
-Quoth Trulla, Whether thou or they
-
-Let one another run away,
-
-Concerns not me: but was’t not thou
-
-That gave Crowdero quarter too?
-
-Crowdero, whom, in irons bound,
-
-Thou basely threw’st into Lob’s pound,
-
-Where still he lies, and with regret
-
-His gen’rous bowels rage and fret.
-
-But now thy carcass shall redeem
-
-And serve to be exchang’d for him.
-This said, the Knight did straight submit,
-
-And laid his weapons at her feet.
-
-Next he disrob’d his gaberdine,
-
-And with it did himself resign.
-
-She took it, and forthwith divesting
-
-The mantle that she wore, said jesting,
-
-Take that, and wear it for my sake;
-
-===Chinese===
-
-你这满嘴大话的贱坯是什么下场。
-
-说吧，如今按兵法军律，
-
-我可有乞降蒙恩的份儿？
-
-还是你宁可背信毁诺、
-
-脏了名声，也不肯脏了宝剑？
-
-堂堂武人出卖灵魂，
-
-下作地背弃降约；
-
-开战前你可是赌过咒，
-
-绝不留情、决不饶命，
-
-如今逮着我这块烫手山芋，
-
-倒逼我违背本意受降；
-
-你怎不干脆一剑把我了结，
-
-倒临阵脱逃了自己的誓言？
-
-休迪布拉斯道：这一天是你的；
-
-你和你的星宿把我掀翻了；
-
-我的桂冠如今移栽，
-
-在你得胜的额头上开得正旺：
-
-我丢的荣誉已经够多，
-
-不必再拿挖苦来戳记：
-
-讥讽抹黑得了你自己，
-
-却抹黑不了我丢掉的名声。
-
-我如今已不在命运的掌心；
-
-跌到谷底的人再跌不高。
-
-古时的英雄所以英名盖世，
-
-正因为他们对败将
-
-宽厚而不咆哮：锋利的是
-
-刀剑，不是舌头；
-
-厮杀不过是替礼数
-
-开出用武之地。
-
-她道：尽管你早就该领受，
-
-下流的草包，你赌咒说
-
-你若得胜要如何摆布我，
-
-如今就照那样子受一遍；
-
-我倒更愿意按配得上我名声的路子做事，
-
-不按你的德行。
-
-你的兵器，你的自由，外加
-
-你皮囊之外的一切，
-
-按军法都归了我，
-
-其中一根草我都不少要：
-
-至于其余——你的性命和四肢，
-
-虽是两度该没，我再饶你一回。
-
-休迪布拉斯道：事到如今，
-
-再讨价还价已属太迟：
-
-你吩咐什么，我只有服从：
-
-不过今日被我降服的
-
-那些你自家阵营的人，我都放了，
-
-还了他们性命和自由：
-
-狗和熊，都凭誓获释，
-
-那是我在这场纠纷里俘获的战利品。
-
-特鲁拉道：你和他们谁
-
-放谁逃命，
-
-与我无关：可你分明也是
-
-饶过克劳德罗的那一个？
-
-克劳德罗，被你上了镣铐，
-
-下作地扔进洛布的畜栏，
-
-至今还躺在那儿，一腔
-
-义肠翻滚、切齿悔恨。
-
-如今你这副皮囊正好去赎他，
-
-顶他的缺把他换出来。
-
-说罢，骑士当即屈服，
-
-把兵器搁在她脚边。
-
-接着又褪下罩袍，
-
-连人一齐交割。
-
-她接过来，随即解下
-
-自家披的斗篷，笑着道：
-
-拿去，看在我的份上穿上；
-
-===Original===
-
-Then threw it o’er his sturdy back,
-
-And as the French, we conquer’d once,
-
-Now give us laws for pantaloons,77
-
-The length of breeches, and the gathers,
-
-Port-cannons, periwigs, and feathers;
-
-Just so the proud insulting lass
-
-Array’d and dighted Hudibras.
-Meanwhile the other champions, yerst
-
-In hurry of the fight disperst,
-
-Arriv’d when Trulla won the day,
-
-To share in th’ honour and the prey,
-
-And out of Hudibras his hide
-
-With vengeance to be satisfy’d;
-
-Which now they were about to pour
-
-Upon him in a wooden show’r;
-
-But Trulla thrust herself between,
-
-And striding o’er his back agen,
-
-She brandish’d o’er her head his sword,
-
-And vow’d they should not break her word:
-
-Sh’ had giv’n him quarter, and her blood
-
-Or theirs should make that quarter good;
-
-For she was bound, by law of arms,
-
-To see him safe from further harms,
-
-In dungeon deep Crowdero, cast
-
-By Hudibras, as yet lay fast;
-
-Where, to the hard and ruthless stones,
-
-His great heart made perpetual moans:
-
-Him she resolv’d that Hudibras
-
-Should ransom, and supply his place.
-This stopp’d their fury, and the basting
-
-Which toward Hudibras was hasting.
-
-They thought it was but just and right
-
-That what she had achiev’d in fight
-
-She should dispose of how she pleas’d;
-
-Crowdero ought to be releas’d:
-
-Nor could that any way be done
-
-So well as this she pitch’d upon:
-
-For who a better could imagine?
-
-This therefore they resolv’d t’ engage in.
-
-The Knight and Squire first they made
-
-Rise from the ground where they were laid;
-
-Then mounted both upon their horses,
-
-But with their faces to the arses;
-
-Orsin led Hudibras’s beast,
-
-And Talgol that which Ralpho prest,
-
-Whom stout Magnano, valiant Cerdon,
-
-And Colon, waited as a guard on;
-
-All ush’ring Trulla in the rear,
-
-With th’ arms of either prisoner.
-
-In this proud order and array
-
-They put themselves upon their way,
-
-Striving to reach th’ enchanted castle,
-
-Where stout Crowdero in durance lay still.
-
-Thither with greater speed than shows
-
-And triumph over conquer’d foes
-
-Do use t’ allow, or than the bears
-
-Or pageants borne before lord mayors
-
-Are wont to use, they soon arriv’d
-
-In order, soldier-like contriv’d;
-
-Still marching in a warlike posture,
-
-As fit for battle as for muster.
-
-The Knight and Squire they first unhorse,
-
-And bending ’gainst the fort their force,
-
-They all advanc’d, and round about
-
-Begirt the magical redoubt.
-
-===Chinese===
-
-随手罩上他结实的脊背，
-
-正如我们当年征服的法国人，
-
-如今反过来给我们立裤子法，77
-
-裤长、打褶、翻边，
-
-假发和翎毛都有章程；
-
-这趾高气扬、得意洋洋的姑娘
-
-也这般给休迪布拉斯穿戴打扮。
-
-与此同时，其余几位好汉——
-
-方才在混战里失散的——
-
-赶到时正遇上特鲁拉大获全胜，
-
-便要分一杯荣誉和虏获，
-
-还要在休迪布拉斯的皮肉上
-
-泄尽这口冤仇；
-
-眼看一场棍棒的
-
-木雨就要当头浇下；
-
-特鲁拉却横身挡在中间，
-
-跨着他的背，
-
-把他的宝剑抡过头顶，
-
-发誓谁也别想叫她食言：
-
-她既饶了此人性命，她的血
-
-或他们的血，就得为这句话作保；
-
-因为按兵法军律她责无旁贷，
-
-须保他不再受更多伤害；
-
-至于休迪布拉斯投进
-
-深牢的克劳德罗，至今还锁得结实：
-
-在那儿，他伟大的心对着
-
-又冷又硬的石头哀鸣不停：
-
-她已拿定主意，由休迪布拉斯
-
-去赎他，顶他的缺。
-
-这一来浇灭了众怒，也拦下了
-
-正朝休迪布拉斯招呼过去的
-
-那顿好打。
-
-众人觉得天公地道：
-
-她在阵前挣来的东西，
-
-自当任凭她处置；
-
-克劳德罗理当释放：
-
-而这份人情再没有比
-
-她选的这条路更稳妥的走法：
-
-谁还能想出更高明的？
-
-于是众口一词，照此办理。
-
-他们先叫骑士和侍从
-
-从躺倒的地上爬起；
-
-随后两人都被扶上马，
-
-只是脸冲着马屁股；
-
-奥辛牵休迪布拉斯的牲口，
-
-塔尔戈尔牵拉尔福骑的那匹，
-
-勇敢的马尼亚诺、塞尔东
-
-和科伦随行押队；
-
-特鲁拉压后押阵，
-
-携着两名俘虏的兵器。
-
-他们便以这威风堂堂的
-
-行列次第开路，
-
-直奔那座魔堡——
-
-勇敢的克劳德罗还被囚在里面。
-
-一行人赶路的脚程，比戏台上
-
-凯旋的仪仗
-
-所能允许的更快，也比市长
-
-大人跟前的斗熊和彩车
-
-惯常的步子更急，不久便抵达，
-
-队列齐整，兵味十足；
-
-一路仍作行军姿态，
-
-既能上阅兵场，也能上战场。
-
-他们先请骑士和侍从下马，
-
-随即合力扑向堡垒，
-
-全军压上，团团
-
-围住那座魔堡。
-
-===Original===
-
-Magnan led up in this adventure,
-
-And made way for the rest to enter;
-
-For he was skilful in black art,
-
-No less than he that built the fort;
-
-And with an iron mace laid flat
-
-A breach, which straight all enter’d at,
-
-And in the wooden dungeon found
-
-Crowdero laid upon the ground.
-
-Him they release from durance base,
-
-Restor’d t’ his fiddle and his case,
-
-And liberty, his thirsty rage
-
-With luscious vengeance to assuage:
-
-For he no sooner was at large,
-
-But Trulla straight brought on the charge,
-
-And in the self-same limbo put
-
-The Knight and Squire where he was shut;
-
-Where leaving them in Hockley i’ th’ Hole,
-
-Their bangs and durance to condole,
-
-Confin’d and conjur’d into narrow
-
-Enchanted mansion to know sorrow,
-
-In the same order and array
-
-Which they advanc’d, they march’d away.
-
-But Hudibras who scorn’d to stoop
-
-To Fortune, or be said to droop,
-
-Cheer’d up himself with ends of verse,
-
-And sayings of philosophers.
-Quoth he, Th’ one half of man, his mind,
-
-Is, sui juris, unconfin’d,
-
-And cannot be laid by the heels,
-
-Whate’er the other moiety feels.
-
-’Tis not restraint or liberty
-
-That makes men prisoners or free;
-
-But perturbations that possess
-
-The mind, or aequanimities.
-
-The whole world was not half so wide
-
-To Alexander, when he cry’d,
-
-Because he had but one to subdue,
-
-As was a paltry narrow tub to
-
-Diogenes, who is not said
-
-(For aught that ever I could read)
-
-To whine, put finger i’ th’ eye, and sob,
-
-Because h’ had ne’er another tub.
-
-The ancients make two sev’ral kinds
-
-Of prowess in heroic minds;
-
-The active, and the passive valiant;
-
-Both which are *pari libra* gallant:
-
-For both to give blows, and to carry,
-
-In fights are equi-necessary:
-
-But in defeats, the passive stout
-
-Are always found to stand it out
-
-Most desp’rately, and to outdo
-
-The active ’gainst the conqu’ring foe.
-
-Though we with blacks and blues are suggill’d,
-
-Or, as the vulgar say, are cudgell’d;
-
-He that is valiant, and dares fight,
-
-Though drubb’d, can lose no honour by’t.
-
-Honour’s a lease for lives to come,
-
-And cannot be extended from
-
-The legal tenant; ’tis a chattel
-
-Not to be forfeited in battle.
-
-If he that in the field is slain,
-
-Be in the bed of honour lain,
-
-He that is beaten may be said
-
-To lie in honour’s truckle-bed.
-
-For as we see th’ eclipsed sun
-
-By mortals is more gaz’d upon,
-
-Than when, adorn’d with all his light,
-
-He shines in serene sky most bright;
-
-===Chinese===
-
-这一场攻坚由马尼亚诺打头，
-
-为众人开出进门的通道；
-
-他深谙黑法术，
-
-不输当年筑堡的那位；
-
-抡起铁锤一气砸平
-
-一道豁口，众人随即鱼贯而入，
-
-在木牢里寻见
-
-克劳德罗，直挺挺躺在地上。
-
-众人把他从下贱的囚禁里放出，
-
-把提琴和琴匣还给他，
-
-还他自由，好叫他干渴的怒火
-
-就着甜美的复仇一解渴：
-
-他这边才得脱身，
-
-特鲁拉那边立刻宣布罪名，
-
-把骑士和侍从扔进
-
-方才关他的同一座牢；
-
-就把他们撂在霍克利坑（Hockley i' th' Hole），
-
-慢慢消受棍伤和禁闭，
-
-被咒拘在这窄小的
-
-魔宅里修习愁苦；
-
-随后众人循着开来的
-
-那套仪仗原班次序，开拔而去。
-
-休迪布拉斯却不肯向
-
-命运屈膝，更不肯让人说蔫了，
-
-拿诗行的断章和哲学家的
-
-格言给自家打气。
-
-他道：人的一半——他的心智——
-
-是 sui juris，自有主权，不受拘管，
-
-任凭另一半如何感受，
-
-也套不上足枷。
-
-叫人成为囚徒或自由身的，
-
-不是捆绑或放开，
-
-而是攫住心灵的
-
-烦乱，或安之若素。
-
-当年亚历山大嚎哭，
-
-只因天下只剩一个可征服，
-
-那时整个世界在他眼里，
-
-还不及第欧根尼眼里
-
-一只破木桶的一半宽敞；
-
-而第欧根尼，据我所读过的
-
-一切记载，都不曾
-
-抽抽搭搭、揉眼抹泪，
-
-为世上再无第二只木桶悲叹。
-
-古人把英雄心智的勇武
-
-分为两品：
-
-主动之勇与被动之勇；
-
-两品 *pari libra*，平分秋色：
-
-因为挥拳与挨拳，
-
-在战阵中缺一不可：
-
-但一逢败绩，被动之勇
-
-总能咬牙撑到底，
-
-远胜主动之勇对付
-
-得胜之敌的本事。
-
-纵然我们被打得青一块紫一块，
-
-用俗话讲，挨了棍子；
-
-只要敢战敢斗，
-
-挨了打也丢不了荣誉。
-
-荣誉是一纸子孙后代的租契，
-
-依法不得从
-
-正主手里夺走；它是动产，
-
-战败也不致充公。
-
-阵亡的人既然算
-
-躺上荣誉的大床，
-
-那挨打的人便可以说
-
-睡在荣誉的吊铺上。
-
-正如日食时候的太阳，
-
-惹得凡人翘首张望，
-
-远胜它披挂着全部光辉
-
-在高天朗照的时候；
-
-===Original===
-
-So valour, in a low estate,
-
-Is most admir’d and wonder’d at.
-Quoth Ralph, How great I do not know
-
-We may by being beaten grow;
-
-But none, that see how here we sit,
-
-Will judge us overgrown with wit.
-
-As gifted brethren, preaching by
-
-A carnal hour-glass, do imply,
-
-Illumination can convey
-
-Into them what they have to say,
-
-But not how much; so well enough
-
-Know you to charge, but not draw off:
-
-For who, without a cap and bauble,
-
-Having subdu’d a bear and rabble,
-
-And might with honour have come off,
-
-Would put it to a second proof?
-
-A politic exploit, right fit
-
-For Presbyterian zeal and wit.
-Quoth Hudibras, That cuckoo’s tone,
-
-Ralpho, thou always harp’st upon.
-
-When thou at any thing would’st rail,
-
-Thou mak’st Presbytery the scale
-
-To take the height on’t, and explain
-
-To what degree it is profane:
-
-Whats’ever will not with (thy what d’ye call)
-
-Thy light jump right, thou call’st synodical;
-
-As if Presbytery were the standard
-
-To size whats’ever ’s to be slander’d.
-
-Dost not remember how this day,
-
-Thou to my beard wast bold to say,
-
-That thou coud’st prove bear-baiting equal
-
-With synods orthodox and legal?
-
-Do if thou canst; for I deny’t,
-
-And dare thee to ’t with all thy light.
-Quoth Ralpho, Truly that is no
-
-Hard matter for a man to do,
-
-That has but any guts in ’s brains,
-
-And could believe it worth his pains;
-
-But since you dare and urge me to it,
-
-You’ll find I’ve light enough to do it.
-Synods are mystical bear-gardens,
-
-Where elders, deputies, churchwardens,
-
-And other members of the court,
-
-Manage the Babylonish sport;
-
-For prolocutor, scribe, and bear-ward,
-
-Do differ only in a mere word;
-
-Both are but sev’ral synagogues
-
-Of carnal men, and bears, and dogs:
-
-Both anti-christian assemblies,
-
-To mischief bent, far as in them lies;
-
-Both stave and tail with fierce contests,
-
-The one with men, the other beasts.
-
-The diff’rence is, the one fights with
-
-The tongue, the other with the teeth;
-
-And that they bait but bears in this,
-
-In th’ other, souls and consciences;
-
-Where Saints themselves are brought to stake
-
-For gospel-light, and conscience’ sake;
-
-Expos’d to Scribes and Presbyters,
-
-Instead of mastiff dogs and curs,
-
-Than whom th’ have less humanity;
-
-For these at souls of men will fly.
-
-This to the prophet did appear,
-
-Who in a vision saw a bear,
-
-Prefiguring the beastly rage
-
-Of church-rule in this latter age:
-
-As is demonstrated at full
-
-===Chinese===
-
-同样，勇武跌到低谷时，
-
-最教人啧啧称奇。
-
-拉尔福道：咱们挨一顿打
-
-能长多少见识，我不敢说；
-
-但凡瞧见我们眼下这副坐姿的，
-
-都不会夸我们聪明过头。
-
-正如蒙恩的弟兄们借一只
-
-凡俗的沙漏讲道，暗示
-
-灵光既能把要讲的道
-
-灌进他们嘴里，
-
-却灌不进分寸；您也一样，
-
-冲锋您内行，收兵您外行：
-
-谁人不戴傻子帽、不带戏耍铃，
-
-降服过一头熊和一群乱民，
-
-本可体面收场，
-
-却偏要再验一遍成色？
-
-好一桩政治妙计，正配
-
-长老会式的热忱与机智。
-
-休迪布拉斯道：拉尔福，
-
-你这张嘴总念这本经。
-
-每逢要骂点什么，
-
-你就拿长老会当量尺，
-
-量它的高低，标定
-
-它渎神到了第几级：
-
-凡是同你那个——那个什么来着——
-
-你的灵光对不上榫的，一概斥为公议派；
-
-仿佛长老会就是公论的标准，
-
-一切该挨骂的都拿它量尺寸。
-
-你可记得今日，
-
-你当着我的胡子放胆说过，
-
-你能证明斗熊与
-
-正统合法的宗教会议半斤八两？
-
-有本事你就证；我不认账，
-
-凭你满身灵光，敢与你对质。
-
-拉尔福道：这实在算不得
-
-什么难事，只消那人
-
-脑髓里还有点脑子，
-
-又信得过这值得费神；
-
-既然您放话激将，
-
-就瞧我有的是灵光。
-
-宗教会议就是玄妙的斗熊场，
-
-长老、代表、教堂执事，
-
-连同议会其余的成员，
-
-操办这巴比伦式的游戏；
-
-主席、书记与熊倌，
-
-不过一字之差；
-
-两边都不过是
-
-凡俗之徒、熊和狗的会堂：
-
-都是反基督的集会，
-
-无恶不作，凡力所能及；
-
-都拿血腥的争斗开场收场，
-
-一边斗人，一边斗兽。
-
-分别只在：一边用
-
-舌头作战，一边用牙齿；
-
-这一边咬的不过是熊，
-
-那一边咬的是灵魂和良心；
-
-那边连圣徒本人也要绑上桩子，
-
-为福音之光的缘故、为良心的缘故；
-
-把他们丢给文士和长老，
-
-顶替獒犬和恶狗，
-
-论人性还不如狗；
-
-因为狗至少不咬人的灵魂。
-
-这事早向先知显明，
-
-他在异象里见到一头熊，
-
-预表这末世教会
-
-辖制的兽性凶焰：
-
-此理早有充分论证，
-
-===Original===
-
-By him that baited the Pope’s bull.78
-
-Bears nat’rally are beasts of prey,
-
-That live by rapine; so do they.
-
-What are their orders, constitutions,
-
-Church-censures, curses, absolutions,
-
-But sev’ral mystic chains they make,
-
-To tie poor Christians to the stake,
-
-And then set heathen officers,
-
-Instead of dogs, about their ears?
-
-For to prohibit and dispense;
-
-To find out or to make offence;
-
-Of hell and heaven to dispose;
-
-To play with souls at fast and loose;
-
-To set what characters they please,
-
-And mulcts on sin or godliness;
-
-Reduce the Church to gospel-order,
-
-By rapine, sacrilege, and murder;
-
-To make Presbytery supreme,
-
-And Kings themselves submit to them;
-
-And force all people, though against
-
-Their consciences, to turn saints;
-
-Must prove a pretty thriving trade,
-
-When Saints monopolists are made:
-
-When pious frauds, and holy shifts,
-
-Are dispensations and gifts,
-
-Their godliness becomes mere ware,
-
-And ev’ry synod but a fair.
-
-Synods are whelps of th’ Inquisition,
-
-A mongrel breed of like pernicion;
-
-And growing up, became the sires
-
-Of scribes, commissioners, and triers;
-
-Whose bus’ness is, by cunning sleight,
-
-To cast a figure for men’s light;
-
-To find, in lines of beard and face,
-
-The physiognomy of grace;
-
-And by the sound and twang of nose,
-
-If all be sound within disclose,
-
-Free from a crack or flaw of sinning,
-
-As men try pipkins by the ringing;
-
-By black caps, underlaid with white,
-
-Give certain guess at inward light.
-
-Which serjeants at the gospel wear,
-
-To make the spiritual calling clear;
-
-The handkerchief about the neck
-
-(Canonical cravat of Smeck,79
-
-From whom the institution came,
-
-When church and state they set on flame,
-
-And worn by them as badges then
-
-Of spiritual warfaring men)
-
-Judge rightly if regeneration
-
-Be of the newest cut in fashion.
-
-Sure ’tis an orthodox opinion,
-
-That grace is founded in dominion.
-
-Great piety consists in pride;
-
-To rule is to be sanctified:
-
-To domineer, and to control,
-
-Both o’er the body and the soul,
-
-Is the most perfect discipline
-
-Of church-rule, and by right divine.
-
-Bel and the Dragon’s chaplains were
-
-More moderate than these by far:
-
-For they (poor knaves) were glad to cheat,
-
-To get their wives and children meat;
-
-But these will not be fobb’d off so;
-
-They must have wealth and power too,
-
-Or else with blood and desolation
-
-===Chinese===
-
-出自那位斗过教皇牯牛的高人。78
-
-熊天性是猛兽，
-
-靠掠夺为生；他们正是。
-
-他们的教规、典章、
-
-教会惩戒、咒诅、赦罪，
-
-无非是打造的种种玄链，
-
-把可怜的基督徒捆上木桩，
-
-再派异教吏员
-
-顶替恶狗，围着他耳边转？
-
-因为要禁止又要豁免；
-
-要嗅出或栽出罪名；
-
-要把地狱和天堂
-
-玩弄于股掌；
-
-要拿灵魂耍套环的把戏；
-
-要随心给人定性，
-
-对罪与敬虔一律罚款；
-
-要用掠夺、渎圣和凶杀，
-
-把教会整顿回福音的秩序；
-
-要叫长老会至尊至上，
-
-连国王也向他们俯首；
-
-要强迫万民违着良心，
-
-一律成圣；
-
-这买卖准保兴隆发达，
-
-只要圣徒当上包买商：
-
-只要虔诚的欺诈、神圣的花招
-
-一概算作特恩和恩赐，
-
-他们的敬虔就成了现货，
-
-每次宗教会议不过一场集市。
-
-宗教会议是宗教裁判所的崽子，
-
-同窝的杂种，一样的歹毒；
-
-长大之后，又繁衍出
-
-文士、委员和审查官做后裔；
-
-这些人的营生，是凭狡黠手法
-
-为世人的灵光起课排盘；
-
-要从胡须和脸的纹路里，
-
-相出恩典的面相；
-
-要凭鼻音的腔调，
-
-验明内里是否健全，
-
-有无罪孽的裂纹暗伤，
-
-好比人们敲瓦罐听声；
-
-要凭白底上衬的黑帽，
-
-确切猜出内里的光。
-
-这帽子由福音的差役佩戴，
-
-好显明属灵的职分；
-
-还有脖子上那方巾
-
-（斯梅克（Smeck）定的法式领巾，79
-
-这典章就打他而来，
-
-当年他们一把火点着了
-
-教会与邦国，
-
-佩它作属灵战士的徽记），
-
-你且公正评评理：重生
-
-是不是当季最新式样。
-
-这确是正统的见解：
-
-恩典建立在权柄之上。
-
-大敬虔就在乎大骄傲；
-
-掌权即是成圣：
-
-要辖制，要管束，
-
-连肉体带灵魂一齐管，
-
-这才是教会治理
-
-最完美的纪律，且出于神权。
-
-彼勒与龙的众祭司
-
-可比这帮人温和多了：
-
-他们（可怜的穷措大）为叫
-
-妻儿吃上肉，甘愿作假；
-
-这帮人可打发不了；
-
-他们要的是财帛兼权势，
-
-不然就要用血与荒芜
-
-===Original===
-
-They’ll tear it out o’ th’ heart o’ th’ nation.
-Sure these themselves from primitive
-
-And Heathen Priesthood do derive,
-
-When butchers were the only clerks,
-
-Elders and presbyters of kirks;
-
-Whose directory was to kill;
-
-And some believe it is so still.
-
-The only diff’rence is, that then
-
-They slaughter’d only beasts, now men.
-
-For then to sacrifice a bullock,
-
-Or now and then a child to Moloch,
-
-They count a vile abomination,
-
-But not to slaughter a whole nation.
-
-Presbytery does but translate
-
-The Papacy to a free state;
-
-A commonwealth of Popery,
-
-Where ev’ry village is a See
-
-As well as Rome, and must maintain
-
-A tithe-pig metropolitan;
-
-Where ev’ry presbyter and deacon
-
-Commands the keys for cheese and bacon;
-
-And ev’ry hamlet’s governed
-
-By ’s Holiness, the church’s head;
-
-More haughty and severe in ’s place,
-
-Than Gregory or Boniface.
-
-Such Church must (surely) be a monster
-
-With many heads: for if we conster
-
-What in th’ Apocalypse we find,
-
-According to th’ apostle’s mind,
-
-’Tis that the whore of Babylon
-
-With many heads did ride upon;
-
-Which heads denote the sinful tribe
-
-Of deacon, priest, lay-elder, scribe.
-Lay-elder, Simeon to Levi,
-
-Whose little finger is as heavy
-
-As loins of patriarchs, prince-prelate,
-
-And bishop-secular. This zealot
-
-Is of a mongrel, diverse kind;
-
-Cleric before, and lay behind;
-
-A lawless linseywoolsey brother,
-
-Half of one order, half another;
-
-A creature of amphibious nature,
-
-On land a beast, a fish in water;
-
-That always preys on grace or sin;
-
-A sheep without, a wolf within.
-
-This fierce inquisitor has chief
-
-Dominion over men’s belief
-
-And manners; can pronounce a saint
-
-Idolatrous or ignorant,
-
-When superciliously he sifts
-
-Through coarsest boulter others’ gifts;
-
-For all men live and judge amiss,
-
-Whose talents jump not just with his.
-
-He’ll lay on gifts with hands, and place
-
-On dullest noddle light and grace,
-
-The manufacture of the kirk.
-
-Those pastors are but th’ handy-work
-
-Of his mechanic paws, instilling
-
-Divinity in them by feeling;
-
-From whence they start up chosen vessels,
-
-Made by contact, as men get measles.
-
-So cardinals, they say, do grope
-
-At th’ other end the new-made pope.80
-Hold, hold, quoth Hudibras; soft fire,
-
-They say, does make sweet malt. Good Squire,
-
-Festina lente, not too fast;
-
-For haste (the proverb says) makes waste.
-
-The quirks and cavils thou dost make
-
-===Chinese===
-
-从民族的胸腔里生生剜走。
-
-这帮人十有八九是从
-
-太古的异教祭司一脉相传，
-
-那时屠夫是唯一的教士，
-
-是教会的长老和监督；
-
-他们的教规手册只一个杀字；
-
-有人信如今仍是如此。
-
-分别只在于：那时
-
-宰的净是牲口，如今宰的是人。
-
-那时献一头牛犊，
-
-偶尔给摩洛献个孩子，
-
-他们便算作十恶不赦，
-
-宰掉整个国家倒不算。
-
-长老会不过是把教皇制
-
-搬进了共和政体；
-
-一场教皇制的共和国，
-
-每个村庄都是教区，
-
-与罗马分庭抗礼，都得供养
-
-一头什一税的猪大主教；
-
-每位长老和执事
-
-都掌管着奶酪和腌肉的钥匙；
-
-每个小村都归
-
-他圣尊——教会之首——治理，
-
-在其位而比格列高利、卜尼法斯
-
-更加倨傲严苛。
-
-这样的教会必定
-
-是多头怪物：因为若照
-
-使徒的本意来解
-
-《启示录》的记载，
-
-巴比伦的大淫妇骑的
-
-正是一头多头兽；
-
-那些头所表的罪裔，
-
-就是执事、祭司、平长老、文士。
-
-平长老，是利未遇见西缅，
-
-小指头比族长、亲王主教
-
-和在俗主教们的腰还粗。这位狂徒
-
-是杂交的另类，
-
-前半截教士，后半截俗人；
-
-一个无法无天的麻经布弟兄，
-
-一半属这教团，一半属那教团；
-
-一种两栖的造物，
-
-在陆是兽，在水是鱼；
-
-专以恩典或罪孽为食；
-
-外面是羊，里头是狼。
-
-这位凶悍的审判官，首要的
-
-权柄就是辖管世人的信仰
-
-和行为；能把一位圣徒
-
-断成拜偶像或无知，
-
-只消他居高临下，用
-
-最粗的筛子筛别人的恩赐；
-
-因为凡恩赐同他的合不上卯的，
-
-人人的生活和判断都不正经。
-
-他能亲手按立恩赐，在
-
-最迟钝的脑袋上安放
-
-光明和恩典，
-
-教会制造的产品。
-
-那些牧者不过是
-
-他机械的爪子的手工，凭
-
-一摸就把神性灌注进去；
-
-由此他们一跃而成拣选的器皿，
-
-一触即染，如同出麻疹。
-
-据说枢机主教们也是在
-
-另一头摸索新出炉的教皇。80
-
-打住，打住，休迪布拉斯道；文火，
-
-俗话说，才能熬出好麦芽。好侍从，
-
-Festina lente，慢慢地快，别太急；
-
-欲速（谚语说的）则不达。
-
-你抖的这些机灵和挑剔
-
-===Original===
-
-Are false, and built upon mistake:
-
-And I shall bring you, with your pack
-
-Of fallacies, t’ elenchi back;
-
-And put your arguments in mood
-
-And figure to be understood.
-
-I’ll force you, by right ratiocination,
-
-To leave your vitilitigation,81
-
-And make you keep to th’ question close,
-
-And argue dialecticos.
-The question then, to state it first,
-
-Is, Which is better, or which worst,
-
-Synods or bears? Bears I avow
-
-To be the worst, and synods thou.
-
-But to make good th’ assertion,
-
-Thou say’st they’re really all one.
-
-If so, not worst; for if th’ are idem
-
-Why then, *tantundem dat tantidem*.
-
-For if they are the same, by course,
-
-Neither is better, neither worse.
-
-But I deny they are the same,
-
-More than a maggot and I am.
-
-That both are animalia
-
-I grant, but not rationalia:
-
-For though they do agree in kind,
-
-Specific difference we find;
-
-And can no more make bears of these,
-
-Than prove my horse is Socrates.
-
-That synods are bear-gardens too,
-
-Thou dost affirm; but I say, No:
-
-And thus I prove it in a word;
-
-Whats’ver assembly’s not impow’r’d
-
-To censure, curse, absolve, and ordain,
-
-Can be no synod: but bear-garden
-
-Has no such pow’r; ergo, ’tis none:
-
-And so thy sophistry’s o’erthrown.
-But yet we are beside the question
-
-Which thou didst raise the first contest on;
-
-For that was, Whether bears are better
-
-Than synod-men? I say, *Negatur*.
-
-That bears are beasts, and synods men,
-
-Is held by all: they’re better then;
-
-For bears and dogs on four legs go,
-
-As beasts, but synod-men on two.
-
-’Tis true, they all have teeth and nails;
-
-But prove that synod-men have tails;
-
-Or that a rugged, shaggy fur
-
-Grows o’er the hide of presbyter;
-
-Or that his snout and spacious ears
-
-Do hold proportion with a bear’s.
-
-A bear’s a savage beast, of all
-
-Most ugly and unnatural
-
-Whelp’d without form, until the dam
-
-Has lick’d it into shape and frame:
-
-But all thy light can ne’er evict,
-
-That ever synod man was lick’d,
-
-Or brought to any other fashion
-
-Than his own will and inclination.
-But thou dost further yet in this
-
-Oppugn thyself and sense; that is,
-
-Thou would’st have presbyters to go
-
-For bears and dogs, and bear-wards too;
-
-A strange chimera of beasts and men,
-
-Made up of pieces heterogene;
-
-Such as in nature never met
-
-In *eodem subjecto* yet.
-
-Thy other arguments are all
-
-Supposures, hypothetical,
-
-That do but beg, and we may chose
-
-Either to grant them, or refuse.
-
-===Chinese===
-
-统统虚假，根基全在误会：
-
-我要带你连同你那一包袱
-
-诡辩，一道打回谬误录；
-
-再把你的论证装进
-
-格式的框子，叫人看得明白。
-
-我要用正当的推理逼你
-
-撇下你那套诉词缠讼，81
-
-叫你紧扣辩题，
-
-按辩证法开讲。
-
-那么先把辩题立起来：
-
-熊与宗教会议，孰优
-
-孰劣？熊劣，
-
-我认；会议劣，你认。
-
-而你要坐实这断言，
-
-便说二者本是一回事。
-
-若真是一回事，便无所谓劣；
-
-因为既是 idem（同一），
-
-*tantundem dat tantidem*，等量必生等量。
-
-既然二者相同，
-
-自然无分高下。
-
-可我否认二者相同，
-
-这话比否认蛆与我相同还难成立。
-
-二者皆属 animalia（动物），
-
-我认；rationalia（理性动物）则不敢恭维：
-
-因为虽然同属一纲，
-
-种差却历历可考；
-
-断不能把会议说成熊，
-
-正如不能证明我的马是苏格拉底。
-
-至于宗教会议也是斗熊场，
-
-你一口咬定；我说不然：
-
-一个字便可证明：
-
-凡集会而无权
-
-惩戒、咒诅、赦罪、按立的，
-
-就算不得宗教会议：而斗熊场
-
-并无这些权柄；所以它不是：
-
-你的诡辩就此倾覆。
-
-不过我们仍旧跑题了，
-
-你最初挑起争端的题面
-
-是：熊是否优于
-
-与会诸公？我说 Negatur，否。
-
-熊是兽，与会者是人，
-
-这是众所公认的；那么人更优；
-
-因为熊和狗四条腿走路，
-
-是兽；与会诸公却是两条腿。
-
-不错，二者都有牙有爪；
-
-但你且证明与会诸公有尾巴；
-
-证明长老皮上
-
-长着又粗又乱的毛；
-
-证明他的口鼻和招风耳
-
-同熊的比例相称。
-
-熊是猛兽，一切兽中
-
-最丑陋、最悖逆天性的，
-
-产下时没有形状，须得
-
-熊母亲把它舔出个模样：
-
-而你的灵光再亮，也证明不了
-
-哪位与会者曾被舔过，
-
-或被舔成过他自己
-
-意愿之外的任何形状。
-
-更有甚者，你在这上头
-
-自打耳光、违背常识；这就是说，
-
-你要长老们
-
-既算熊算狗，又算熊倌；
-
-一具人兽合体的怪物，
-
-由异质部件拼成；
-
-这样的东西，自然界
-
-从未在同一个体上凑齐过。
-
-===Original===
-
-Much thou hast said, which I know when
-
-And where thou stol’st from other men,
-
-Whereby ’tis plain thy light and gifts
-
-Are all but plagiary shifts;
-
-And is the same that Ranter said,
-
-Who, arguing with me, broke my head,
-
-And tore a handful of my beard:
-
-The self-same cavils then I heard,
-
-When, b’ing in hot dispute about
-
-This controversy, we fell out:
-
-And what thou know’st I answer’d then,
-
-Will serve to answer thee agen.
-Quoth Ralpho, Nothing but th’ abuse
-
-Of human learning you produce;
-
-Learning, that cobweb of the brain,
-
-Profane, erroneous, and vain;
-
-A trade of knowledge, as replete
-
-As others are with fraud and cheat;
-
-An art t’ encumber gifts and wit,
-
-And render both for nothing fit;
-
-Makes light unactive, dull, and troubled,
-
-Like little David in Saul’s doublet:
-
-A cheat that scholars put upon
-
-Other men’s reason and their own;
-
-A fort of error, to ensconce
-
-Absurdity and ignorance;
-
-That renders all the avenues
-
-To truth impervious and abstruse,
-
-By making plain things, in debate,
-
-By art, perplex’d, and intricate:
-
-For nothing goes for sense or light
-
-That will not with old rules jump right:
-
-As if rules were not in the schools
-
-Deriv’d from truth, but truth from rules.
-
-This Pagan heathenish invention
-
-Is good for nothing but contention.
-
-For as, in sword and buckler fight,
-
-All blows do on the target light;
-
-So when men argue, the great’st part
-
-O’ th’ contest falls on terms of art,
-
-Until the fustian stuff be spent,
-
-And then they fall to th’ argument.
-Quoth Hudibras, Friend Ralph, thou hast
-
-Out-run the constable at last:
-
-For thou art fallen on a new
-
-Dispute, as senseless as untrue,
-
-But to the former opposite
-
-And contrary as black to white;
-
-Mere disparata;82 that concerning
-
-Presbytery; this, human learning;
-
-Two things s’ averse, they never yet
-
-But in thy rambling fancy met.
-
-But I shall take a fit occasion
-
-T’ evince thee by ratiocination,
-
-Some other time, in place more proper
-
-Than this we’re in; therefore let’s stop here,
-
-And rest our weary’d bones a while,
-
-Already tir’d with other toil.
-
-===Chinese===
-
-你其余的论证全是
-
-假定之词、假设之法，
-
-不过乞题为论，我们尽可
-
-随意认下或驳回。
-
-你说的这一大套，我知道
-
-你是何时何处从别人那里偷来的，
-
-可见你的灵光和恩赐
-
-全是不折不扣的剽窃；
-
-同那位狂热派说的如出一辙，
-
-那人跟我辩论输了，
-
-打破了我的头，
-
-还薅走一把胡子：
-
-当时的那些歪缠我全听过，
-
-为这场争辩我们
-
-吵得不可开交：
-
-而你知道我当时如何回敬，
-
-拿来回敬你，绰绰有余。
-
-拉尔福道：您搬弄的
-
-无非是对人文学的诋毁；
-
-学问，那脑髓里的蛛网，
-
-渎神、谬误而空洞；
-
-一门知识的行当，同
-
-别的行当一样充斥欺瞒；
-
-一门捆住恩赐和才智的手艺，
-
-叫两样东西一齐报废；
-
-叫灵光呆滞、滞重、浑浊，
-
-像小大卫套上扫罗的战袍：
-
-是读书人加在
-
-别人的理性、也加在自家理性上的骗局；
-
-一座谬误的堡垒，专供
-
-荒唐与无知龟缩；
-
-它把通往真理的
-
-一切门径尽数堵死弄玄，
-
-办法是把明明白白的事，一到辩论
-
-就被手艺搅成乱麻：
-
-因为凡不合老规则的，
-
-一概不算理性和光：
-
-仿佛学堂里的规则
-
-不是从真理推来，倒是真理从规则推来。
-
-这项异教邪门的发明，
-
-除吵架外一无是处。
-
-正如剑盾之争，
-
-招招都落在盾上；
-
-世人辩论，十之八九
-
-也耗在行话上，
-
-等这匹粗糙的衣料扯完，
-
-才轮到正题登场。
-
-休迪布拉斯道：拉尔福老友，
-
-你这回可花过了手头的钱：
-
-因为你滑进了另一场
-
-新争端，同样荒谬失实，
-
-却同前一个争端针锋相对，
-
-黑白相反；
-
-纯然 disparata（不相干）；82那一个论的是
-
-长老会，这一个论的是人文学；
-
-两件事如此相克，素来
-
-只在你信马由缰的想象里相逢。
-
-且待我择个良机，
-
-用推理给你上一课，
-
-换个比眼下这地方
-
-更相宜的场合；就此打住吧，
-
-让劳乏的骨头歇一歇，
-
-它们早已被别的苦役拖乏了。
-
-## Endnotes / 尾注
-===Original===
-
-1. Poets are born, not made. ↩︎
-2. I have raised a memorial more lasting than bronze. ↩︎
-3. For I have raised a work which neither the rage of Jupiter,
-
-Nor fire, nor iron, nor consuming age can destroy.
-
-↩︎
-4. They do not easily rise whose virtues are held back by the
-
-straitened circumstances of their home
-
-↩︎
-5. Dudgeon. Who made the alterations in the last Edition of this poem I know not, but they are certainly sometimes for the worse; and I cannot believe the Author would have changed a word so proper in that place as dudgeon for that of fury, as it is in the last Edition. To take in dudgeon, is inwardly to resent some injury or affront; a sort of grumbling in the gizzard, and what is previous to actual fury. ↩︎
-6. Bind over to the Sessions as being a Justice of the Peace in his County, as well as Colonel of a Regiment of Foot in the Parliament’s army, and a committeeman. ↩︎
-7. Montaigne, in his Essays, supposes his cat thought him a fool, for losing his time in playing with her. ↩︎
-8. Here again is an alteration without any amendment; for the following lines,
-
-And truly, so he was, perhaps,
-
-Not as a proselyte, but for claps,
-
-Are thus changed:
-
-And truly so, perhaps, he was;
-
-’Tis many a pious Christian’s case.
-
-The Heathens had an odd opinion, and have a strange reason why Moses imposed the law of circumcision on the Jews, which, how untrue soever, I will give the learned reader an account of without translation, as I find it in the annotations upon Horace, wrote by my worthy and learned friend Mr. William Baxter, the great restorer of the ancient and promoter of modern learning.
-
-Curtis; quia pellicula imminuti sunt; quia Moses Rex Judaeorum, cujus Legibus reguntur, negligentia —﻿—﻿— medicinaliter exsectus est, et ne soles esset notabi omnes circumcidi voluit. Vet. Schol. Vocem —﻿—﻿— qua inscitia Librarii exciderat reposuimus ex conjectura, uti et medicinaliter exsectus pro medicinalis effectus quae nihil erant. Quis miretur ejusmodi convicia homini Epicureo atque Pagano excidisse? Jure igitur Henrico Glareano Diaboli Organum videtur. Etiam Satyra Quinta haec habet: Constat omnia miracula certa ratione fieri, de quibus Epicurei prudentissime disputant.
- Hor. Sat. 9. Sermon. Lib. i
-
-===Chinese===
-
-1. 诗人是天生的，不是造出来的。 ↩︎
-2. 我立起了一座比青铜更经久的纪念碑。 ↩︎
-3. 因为我造起了一部作品，朱庇特的震怒、
-
-烈火、刀剑，乃至吞噬一切的岁月，都无法将它毁掉。
-
- ↩︎
-4. 家境窘困拖住了德行的人，不容易出头 ↩︎
-5. Dudgeon（愠怒）。我不晓得是谁在这首诗的末版里作的改动，但有些改动确实越改越糟；我不信作者会把那个位置上如此贴切的 dudgeon 一词，换成末版的 fury。"Take in dudgeon"意为内心暗记某种伤害或冒犯；好比鸡嗉子里咕噜咕噜地憋火，是真正暴怒之前的那一道。 ↩︎
-6. 作为本郡治安法官具结押交季审法庭——他同时是议会军的一名步兵团上校，兼委员会委员。 ↩︎
-7. 蒙田在《随笔集》里猜想，他的猫准把他当成了傻瓜——竟把工夫浪费在陪它玩上。 ↩︎
-8. 这又是一处改而不善的改动；因为下面两行：
-
-And truly, so he was, perhaps,
-Not as a proselyte, but for claps,
-
-（说真的，他或许真是如此；／不为皈依，只为治花柳）
-被改成了：
-
-And truly so, perhaps, he was;
-'Tis many a pious Christian's case.
-
-（说真的，他或许真是如此；／多少虔诚的基督徒也有同样的隐情。）
-异教徒们有个古怪的看法，还对摩西为何给犹太人立割礼之律有一套离奇的理由；不管它多么不实，我且照原样、不加翻译，把它的原委奉告博学的读者——此语见于《贺拉斯评注》，出自我敬爱的博学友人威廉·巴克斯特先生之手，他是古学的伟大复兴者，也是今学的推进者。
-
-Curtis; quia pellicula imminuti sunt; quia Moses Rex Judaeorum, cujus Legibus reguntur, negligentia ——— medicinaliter exsectus est, et ne soles esset notabi omnes circumcidi voluit. Vet. Schol. Vocem ——— qua inscitia Librarii exciderat reposuimus ex conjectura, uti et medicinaliter exsectus pro medicinalis effectus quae nihil erant. Quis miretur ejusmodi convicia homini Epicureo atque Pagano excidisse? Jure igitur Henrico Glareano Diaboli Organum videtur. Etiam Satyra Quinta haec habet: Constat omnia miracula certa ratione fieri, de quibus Epicurei prudentissime disputant.
- Hor. Sat. 9. Sermon. Lib. i
-
-===Original===
-
-↩︎
-9. Analytic is a part of logic, that teaches to decline and construe reason, as grammar does words. ↩︎
-10. A confusion of languages, such as some of our modern virtuosi used to express themselves in. ↩︎
-11. Cerberus; a name which poets give a dog with three heads, which they feigned doorkeeper of hell, that caressed the unfortunate souls sent thither, and devoured them that would get out again; yet Hercules tied him up, and made him follow. This dog with three heads denotes the past, the present, and the time to come; which receive, and, as it were, devour all things. Hercules got the better of him, which shows that heroic actions are always victorious over time, because they are present in the memory of posterity. ↩︎
-12. Demosthenes, who is said to have had a defect in his pronunciation, which he cured by using to speak with little stones in his mouth. ↩︎
-13. Tycho Brahe was an eminent Danish mathematician. Quer. in Collier’s Dictionary, or elsewhere. ↩︎
-14. Sceptic. Pyrrho was the chief of the sceptic Philosophers, and was at first, as Apollodorus saith, a painter, then became the hearer of Driso, and at last the disciple of Anaxagoras, whom he followed into India, to see the Gymnosophists. He pretended that men did nothing but by custom; there was neither honesty nor dishonesty, justice nor injustice, good nor evil. He was very solitary, lived to be ninety years old, was highly esteemed in his country, and created chief priest. He lived in the time of Epicurus and Theophrastus, about the 120th Olympiad. His followers were called Phyrrhonians; besides which they were named the Ephecticks and Aphoreticks, but more generally sceptics. This sect made their chiefest good to consist in a sedateness of mind, exempt from all passions; in regulating their opinions, and moderating their passions, which they called Ataxia and Metriopathia; and in suspending their judgment in regard of good and evil, truth or falsehood, which they called Epechi. Sextus Empiricus, who lived in the second century, under the Emperor Antoninus Pius, writ ten books against the mathematicians or astrologers, and three of the Phyrrhonian opinion. The word is derived from the Greek σκέπτομαι, quod est, *considerare*, *speculare*. ↩︎
-15.
-
-===Chinese===
-
-↩︎
-9. 解析法是逻辑学的一部分，教人如何对"道理"变格与句读，正如语法之于字词。 ↩︎
-10. 一种语言的杂拌儿，我们某些当代的"博学君子"惯用这种腔调表意。 ↩︎
-11. 刻耳柏洛斯；诗人们给一条三头狗起的名字，并虚构它看守地狱之门：对被打发去的倒霉鬼曲意逢迎，把想逃出来的吞下肚去；可赫剌克勒斯还是把它捆住牵走了。这条三头狗喻指过去、现在与将来，三者收纳——也可说吞噬——万事万物。赫剌克勒斯降伏了它，足见英雄的功业永远胜过时间，因为它们活在后人的记忆里。 ↩︎
-12. 德摩斯梯尼，据说天生吐字有缺陷，靠含着小石子练习讲话才治好。 ↩︎
-13. 第谷·布拉赫是丹麦著名数学家。请查《科利尔词典》或其他辞书。 ↩︎
-14. 怀疑论者（Sceptic）。皮浪是怀疑派哲学家的翘楚，据阿波罗多罗斯说，他起先是个画家，继而在德里索门下听讲，终成阿那克萨戈拉的弟子，并随他远赴印度拜谒"裸形智者"。他声称人事全凭习惯：无所谓诚实与不诚实、正义与不义、善与恶。他极为孤僻，享年九十，在本邦深受敬重，还被推为大祭司。他与伊壁鸠鲁、泰奥弗拉斯托斯同时，约当第120届奥林匹克赛会之期。其追随者称皮浪派；此外还有"悬断派"（Ephecticks）与"搁置派"（Aphoreticks）之名，而以怀疑派通称。这一派把至善置于心灵的静定，超脱一切激情；置于节制意见、节制情欲，他们称之为 Ataxia 与 Metriopathia；置于对善恶真假悬置判断，称之为 Epechi。塞克斯都·恩披里柯生活于二世纪安东尼努斯·庇护帝之世，著有十卷驳数学家（即占星家）之书、三卷论皮浪派学说之书。此词源自希腊文 σκέπτομαι，意即*细察*（considerare）、*观照*（speculare）。 ↩︎
-15.
-
-===Original===
-
-The old philosophers thought to extract notions out of natural things, as chymists do spirits and essences; and, when they had refined them into the nicest subtleties, gave them as insignificant names as those operators do their extractions: But (as Seneca says) the subtler things are they are but the nearer to nothing. So are all their definitions of things by acts the nearer to nonsense. ↩︎
-16. Some authors have mistaken truth for a real thing, when it is nothing but a right method of putting those notions or images of things (in the understanding of man) into the same and order that their originals hold in nature, and therefore Aristotle says Unumquodque sicut habet secundum esse, ita se habet secundum veritatem. Met. L. ii. [As everything has a secondary essence, therefore it has a secondary truth] ↩︎
-17. Some report in Nova Zembla, and Greenland, mens’ words are wont to be frozen in the air, and at the thaw may heard. ↩︎
-18. Here again is another alteration of three or lines, as I think, for the worse.
- Some specific epithets were added to the title of some famous doctors, as Angelicus, Irrefragabilis, Subtilis, [Angelic, Unopposable, Discriminating] etc. Vide Vossi Etymolog. Baillet Jugemens de Scavans, & Possevin’s Apparatus ↩︎
-19. Thomas Aquinas, a Dominican friar, was born in 1224, and studied at Cologne and Paris. He new-modelled the school divinity, and was therefore called the Angelic Doctor, and Eagle of Divines. The most illustrious persons of his time were ambitious of his friendship, and put a high value on his merits, so that they offered him bishoprics, which he refused with as much ardour as others seek after them. He died in the fiftieth year of his age, and was canonized by Pope John XII. We have his works in eighteen volumes, several times printed.
- Johannes Dunscotas was a very learned man, who lived about the end of the thirteenth and beginning of the fourteenth century. The English and Scotch strive which of them shall have the honour of his birth. The English say, he was born in Northumberland: the Scots alledge he was born at Duns, in the Mers, the neighbouring county to Northumberland, and hence was called Dunscotas. Moreri, Buchanan, and other Scotch historians, are of this opinion, and for proof cite his epitaph:
-
-Scotia me genuit, Anglia suscepit,
-
-Gallia edocuit, Germania tenet.
-
-Scotland bore me, England reared me,
-
-===Chinese===
-
-旧时哲学家们想把"理念"从自然物里萃取出来，好比化学家蒸馏精气；待把理念提炼到至精至微，便给它们起上与那些蒸馏师给馏出物起的同样无意义的名字。可（如塞内加所言）事物越精微，便越接近于无。所以他们那套以"行为"界定事物的定义，也就越接近胡言。 ↩︎
-16. 有些作者误把真理当成一件实在之物，其实它不过是一种正当的安放之法：把（人心中的）事物理念或影像，安放得与其在自然中的原型同一次序、同一状态。所以亚里士多德说：Unumquodque sicut habet secundum esse, ita se habet secundum veritatem.（每一事物有怎样的存在，便有怎样的真理。）《形而上学》卷二。 ↩︎
-17. 据说在新地岛和格陵兰，人的话语会在半空冻住，化冻时才听得见。 ↩︎
-18. 这又是一处改动，约有三四行，我以为改坏了。
- 旧时给几位著名博士的头衔加有特定尊号，如"天使博士"（Angelicus）、"无可辩驳博士"（Irrefragabilis）、"精细博士"（Subtilis）等。参见沃西乌斯《词源学》、巴耶《学者评传》、波塞维诺《学识装备》。 ↩︎
-19. 托马斯·阿奎那，多明我会修士，生于1224年，求学于科隆与巴黎。他重塑了经院神学，故称"天使博士"、"神学家之鹰"。当时最显赫的人物都以结交为荣，对其才德评价极高，以致愿以主教之位相许；而他辞谢的热切，不下于旁人钻营的热切。他五十岁上去世，被教皇约翰二十二世封圣。其著作十八卷，屡经刊印。
- 约翰·邓斯·司各脱是一位极有学问的人，生活于十三世纪末、十四世纪初。英格兰人与苏格兰人争夺他出生地的荣誉。英格兰人说他生于诺森伯兰；苏格兰人则坚称他生于邓斯——与诺森伯兰毗邻的马尔斯郡的一个地方，"邓斯·司各脱"之名即由此而来。莫雷里、布坎南等苏格兰史家皆持此说，并引其墓志为证：
-
-Scotia me genuit, Anglia suscepit,
-Gallia edocuit, Germania tenet.
-
-（苏格兰生我，英格兰养我，）
-
-===Original===
-
-France instructed me, Germany kept me.
-
-He died at Cologne, November 8, 1308. In the Supplement to Dr. Cave’s *Historia Literaria*, he is said to be extraordinary learned in physics, metaphysics, mathematics, and astronomy; that his fame was so great when at Oxford, that 30,000 scholars came thither to hear his lectures: that when at Paris, his arguments and authority carried it for the immaculate conception of the Blessed Virgin; so that they appointed a festival on that account, and would admit us scholars to degrees but such as were of this mind. He was a great opposer of Thomas Aquinas’s doctrine; and, for being a very acute logician, was called Doctor Subtilis; [Discriminating (or, literally, Slender) Teacher] which was the reason also, that an old punster always called him the Lathy Doctor. ↩︎
-20. Sorbon was the first and most considerable college of the university of Paris, founded in time reign of St. Lewis, by Robert Sorbon, which name is sometimes given to the whole University of Paris, which was founded, about the year 741, by Charlemagne, at the persuasion of the learned Alcuinus, who was one of the first professors there; since which time it has been very famous. This college has been rebuilt with an extraordinary magnificence, at the charge of Cardinal Richlieu, and contains lodgings for thirty-six doctors, who are called the Society of Sorbon. Those which are received among them before they have received their doctor’s degree are only said to be of the Hospitality of Sorbon. Claud. Hemeraus de Acad. Paris. Spondan in Annal. ↩︎
-21. There is nothing more ridiculous than the various opinions of authors about the seat of Paradise. Sir Walter Raleigh has taken a great deal of pains to collect them, in the beginning of his *History of the World*; where those, who are unsatisfied, may be fully informed. ↩︎
-22. Goropius Becanus endeavours to prove that High Dutch was the language that Adam and Eve spoke in Paradise. ↩︎
-23. Adam and Eve being made, and not conceived and formed in the womb had no navels, as some learned men have supposed, because they had no need of them. ↩︎
-24. Music is said to be invented by Pythagoras, who first found out the proportion of notes from the sounds of hammers upon an anvil. ↩︎
-25. Muhammad had a tame dove, that used to pick seeds out of his ear that it might be thought to whisper and inspire him.
-
-===Chinese===
-
-（法兰西教我，德意志留我。）
-
-他于1308年11月8日卒于科隆。卡夫博士《文学史》补编说他于物理学、形而上学、数学、天文学淹博非常；在牛津执教时名声之大，竟致三万学子负笈听讲；在巴黎时，凭其论证与威望，使"圣母无染原罪"之说获判成立，为此特设节庆，并规定不持此说的学者不得授学位。他是托马斯·阿奎那学说的死对头；又因逻辑精微无比，人称"精细博士"（Doctor Subtilis）——也因此之故，一位老牌的打趣专家总管他叫"瘦杆博士"。 ↩︎
-20. 索邦是巴黎大学最早也最显赫的学院，建于圣路易王之世，创办人为罗贝尔·德·索邦；此名有时也用于指称整个巴黎大学。该大学约于741年由查理曼大帝听从博学的阿尔昆之劝而创立，阿尔昆即该校最早的教授之一；自此声誉不衰。此学院后由黎塞留红衣主教斥资重建，壮丽非凡，内设三十六位博士的居所，即所谓"索邦学社"；未得博士学位而先入社者，仅称"索邦客卿"。见克劳德·赫梅吕《巴黎学院考》、斯庞达《编年史》。 ↩︎
-21. 世上再没有比各家作者关于乐园方位的高论更可笑的了。沃尔特·雷利爵士在《世界史》卷首不辞辛苦广为搜集；尚不餍足者，尽可在彼处看个饱。 ↩︎
-22. 戈罗皮乌斯·贝卡努斯力图证明，亚当夏娃在乐园里讲的正是高地德语。 ↩︎
-23. 亚当夏娃是造出来的，并非在母腹中受孕成形，故而如某些学者所推想，他们没有肚脐——因为无须。 ↩︎
-24. 相传音乐为毕达哥拉斯所发明，他从铁锤敲砧的声响里首先悟出音符的比例。 ↩︎
-25. 穆罕默德养过一只驯鸽，惯于从他耳朵里啄食谷粒，好教人以为鸽子在向他低语、向他启示。
-
-===Original===
-
-His ass was so intimate with him, that the Muhammadans believed it carried him to heaven, and stays there with him to bring him back again. ↩︎
-26. He made a vow never to cut his beard until the Parliament had subdued the King; of which order of fanatic votaries there were many in those times. ↩︎
-27. Taliacotius was an Italian surgeon, that found out a way to repair lost and decayed noses. This Taliacotius was chief surgeon to the Great Duke of Tuscany, and wrote a treatise, *De Curtis Membris*, [Of Cutoff Parts] which he dedicates to his great master wherein he not only declares the models of his wonderful operations in restoring of lost members, but gives you cuts of the very instruments and ligatures he made use of therein; from hence our Author (*cum poetica licentia*) has taken his simile. ↩︎
-28. Aeneas was the son of Anchises and Venus; a Trojan, who, after long travels, came to Italy, and after the death of his father-in-law, Latinus, was made king of Latium, and reigned three years. His story is too long to insert here, and therefore I refer you to Virgil’s *Aeneids*. Troy being laid in ashes, he took his aged father Anchises upon his back, and rescued him from his enemies. But being too solicitous for his son and household gods, he lost his wife Creusa; which Mr. Dryden, in his excellent translation, thus expresseth:
-
-Haste my dear father (’tis no time to wait,)
-
-And load my shoulders with a willing freight.
-
-Whate’er befalls, your life shall be my care;
-
-One death, or one deliv’rance, we will share.
-
-My hand shall lead our little son; and you,
-
-My faithful consort, shall our steps pursue.
-
-===Chinese===
-
-他的驴与他亲昵无比，穆斯林们相信那驴驮他上了天，至今还在天上候着，好再驮他回来。 ↩︎
-26. 他曾立誓：议会一日不制服国王，便一日不剃须；当年这类狂热的许愿者大有人在。 ↩︎
-27. 塔利亚科齐乌斯是意大利外科医生，发明了修补残鼻之法。这位塔利亚科齐乌斯是托斯卡纳大公的首席外科医生，著有一部《论截断之肢体》（*De Curtis Membris*），题献给他的主公；书中不仅陈述他修补残缺肢体的种种奇妙手术的样式，还附有他所用器械与结扎法的图样；我们的作者（*凭诗家特许*）的譬喻即取材于此。 ↩︎
-28. 埃涅阿斯是安喀塞斯与维纳斯之子，特洛伊人；历经长久漂泊抵达意大利，岳父拉提努斯死后受立为拉丁姆王，在位三年。他的故事太长，此处不能备载，请径参维吉尔《埃涅阿斯纪》。特洛伊化作灰烬时，他把年迈的父亲安喀塞斯驮上背，从敌手中救出；只因过于挂念儿子与家神，反把妻子克列乌莎丢了；此事德莱顿先生在其出色的译本中是这样写的：
-
-"快，亲爱的父亲（此刻不是耽搁的时候），
-把甘愿的行装压上我的肩头。
-无论遭逢什么，您的性命由我照看；
-同死同生，一同得救。
-小儿子我亲手牵引；而你，
-我忠实的妻，请随我们的脚步。"
-
-===Original===
-
-↩︎
-29. Who this Arthur was and whether any ever reigned in Britain, has been doubted heretofore, and is by some to this very day. However, the history of him, which makes him one of the nine worthies of the world, is a subject, sufficient for the Poet to be pleasant upon. ↩︎
-30. The capital city of New Castile, in Spain, with an archbishopric and primacy. It was very famous, amongst other things, for tempering the best metal for swords, as Damascus was, and perhaps may be still. ↩︎
-31. Oliver Cromwell and Colonel Pride had been both brewers. ↩︎
-32. Julius Caesar had a horse with feet like a man’s. Utebatur equo insigni; pedibus prope humanis, et in modum digitorum ungulis fissis. [He rode a horse with this distinction; it had feet like a man’s, having the hooves split like toes] —﻿Suet., in Jul. Cap. 61 ↩︎
-33. Dido, Queen of Carthage, who bought as much land as she could compass with an ox’s hide, which she cut into small thongs, and cheated the owner of so much ground as served her to build Carthage upon. ↩︎
-34. Aeneas, whom Virgil reports to use a golden bough for a pass to hell; and tailors call that place hell where they put all they steal. ↩︎
-35. Read the great *Geographical Dictionary*, under that word. ↩︎
-36. Talisman is a device to destroy any sort of vermin, by casting their images in metal, in a precise minute, when the stars are perfectly inclined to do them all the mischief they can. This has been experienced by some modern virtuosi upon rats, mice, and fleas, and found (as they affirm) to produce the effect with admirable success.
- Raymund Lully interprets cabal, out of the Arabic, to signify *Scientia superabundans*; which his commentator, Cornelius Agrippa, by over-magnifying, has rendered a very superfluous foppery. ↩︎
-37. The author of *Magia Ademica* endeavours to prove the learning of the ancient Magi to be derived from that knowledge which God himself taught Adam in Paradise before the fall. ↩︎
-38. The intelligible world is a kind of Terra Del Fuego, or *Psittacorum Regio* [Land of Parrots], etc. discovered only by the philosophers, of which they talk, like parrots, what they do not understand. ↩︎
-39. No nation in the world is more addicted to this occult philosophy than the wild Irish are, as appears by the whole practice of their lives; of which see Camden in his description of Ireland. ↩︎
-40.
-
-===Chinese===
-
-29. 这位亚瑟究竟是谁、不列颠是否真有过这样一位在位之王，从前就有人疑，至今也仍有疑者。然而那段把他列为世界九杰之一的亚瑟史，对诗人说来已是足够有趣的题目。 ↩︎
-30. 西班牙新卡斯蒂利亚首府，设大主教区与首席主教权。它素以炼铸最上乘剑钢著称，堪与大马士革齐名，兴许至今犹然。 ↩︎
-31. 奥利弗·克伦威尔与普赖德上校都当过酿酒商。 ↩︎
-32. 尤利乌斯·凯撒有一匹马，蹄如人足。Utebatur equo insigni; pedibus prope humanis, et in modum digitorum ungulis fissis.（他乘一匹非凡之马；马足几近人足，蹄子如脚趾般分瓣。）——苏维托尼乌斯《神圣尤利乌斯传》第61章 ↩︎
-33. 迦太基女王狄多，买下了一块一张牛皮围得起的土地；她将牛皮切成细条，从原主手里诓得了足以兴筑迦太基的一片地。 ↩︎
-34. 维吉尔笔下的埃涅阿斯以金枝为地狱通行证；而裁缝们管他们窝藏偷来布料的地方也叫"地狱"。 ↩︎
-35. 请查《大地名词典》该词条。 ↩︎
-36. 护符（Talisman）是一种除灭各类害虫的装置：趁星辰恰对它们满怀恶意、极欲荼毒的那一刻，把它们的形象铸入金属。据几位近代博学之士在鼠、鼷与跳蚤身上的实验，（他们言之凿凿）功效惊人。
- 雷蒙德·柳立自阿拉伯语释"卡巴拉"（cabal）为"盈溢之学"（*Scientia superabundans*）；其评注者科内利乌斯·阿格里帕又将其愈捧愈高，末了捧成一种顶顶多余的浮华。 ↩︎
-37. 《亚当魔法》的作者力图证明，古玛戈斯之学源自上帝在人类堕落之前、于乐园中亲授亚当的知识。 ↩︎
-38. "理知世界"乃是一种火地岛，或曰"鹦鹉之邦"（*Psittacorum Regio*）之类，唯哲学家方能"发现"；他们在那里学舌般讲着自己也不解的话。 ↩︎
-39. 世上没有哪个民族比蛮荒的爱尔兰人更沉迷此道，其生活的全部实践可以为证；参见卡姆登《爱尔兰志》。 ↩︎
-40.
-
-===Original===
-
-They who would know more of Sir Cornelius Agrippa, here meant, may consult the *Great Dictionary*. ↩︎
-41. *Anthroposophus* is only a compound Greek word, which signifies a man that is wise in the knowledge of men, as is used by some anonymous author to conceal his true name.
- Dr. Floud was a sort of an English Rosy-crucian, whose works are extant, and as intelligible as those of Jacob Behmen. ↩︎
-42. The fraternity of the Rosy-crucians is very like the sect of the ancient Gnostici, who called themselves so from the excellent learning they pretended to, although they were really the most ridiculous sots of mankind.
- Vere Adeptus is one that has commenced in their fanatic extravagance. ↩︎
-43. This Vickars was a man of as great interest and authority in the late Reformation as Pryn or Withers, and as able a poet. He translated Virgil’s *Aeneids* into as horrible travesty in earnest, as the French Scaroon did in burlesque, and was only outdone in his way by the politic author of Oceana. ↩︎
-44. This speech is set down as it was delivered by the Knight, in his own words: But since it is below the gravity of heroical poetry to admit of humour, but all men are obliged to speak wisely alike, and too much of so extravagant a folly would become tedious and impertinent, the rest of his harangues have only his sense expressed in other words, unless in some few places, where his own words could not be so well avoided. ↩︎
-45. Cynarctomachy signifies no thing in the world but a fight between dogs and bears; though both the learned and ignorant agree that in such words very great knowledge is contained: and our Knight, as one, or both, of these, was of the same opinion. ↩︎
-46. Averruncate: Another of the same kind, which, though it appear ever so learned and profound, means nothing else but the weeding of corn. ↩︎
-47. *The History of the White Elephant and the Monkey’s Tooth*, which the Indians adored, is written by Mons. le Blanc. This monkey’s tooth was taken by the Portuguese from those that worshipped it; and though they offered a vast ransom for it, yet the Christians were persuaded by their priests rather to burn it. But as soon as the fire was kindled, all the people present were not able to endure the horrible stink that came from it, as if the fire had been made of the same ingredients with which seamen use to compose that kind of granados which they call stinkards.
-
-===Chinese===
-
-欲知此处所指科内利乌斯·阿格里帕爵士其详者，请查《大词典》。 ↩︎
-41. "人智学者"（*Anthroposophus*）不过是一个希腊复合词，指精通人性之学的人；某位匿名作者以之隐匿真名。
- 弗路德博士算得上英国式的玫瑰十字会士，其著作俱在，其通晓程度亦与雅各布·伯梅的著作相若。 ↩︎
-42. 玫瑰十字兄弟会与古时的"诺斯替派"（Gnostici）极为相似：他们以此自号，自诩学识超绝，其实全人类里数他们最可笑。
- "真传者"（Vere Adeptus）即在其狂热放诞中修成正果之人。 ↩︎
-43. 这位维卡斯在晚近的"改革"中，权势与名望不亚于普林或威瑟斯，诗才亦不相上下。他把维吉尔的《埃涅阿斯纪》正儿八经译成了一部同样骇人的"惨剧诗"——法国的斯卡龙好歹存心戏仿，他却是当真；在这条路上唯一胜过他的，是《大洋国》那位深谋远虑的作者。 ↩︎
-44. 这篇言辞一依骑士亲口原话记录：但英雄史诗端着架子也容不得诙谐，人人都有义务同样睿智地发言，而这种狂谬绝伦的傻话写得太满便成赘疣。故他此后的几番长篇大论，只存其意而另铸字面，唯寥寥数处他本人的措辞实在避不开，方照录原文。 ↩︎
-45. "犬熊之战"（Cynarctomachy）在世上除"狗与熊相斗"外别无他义；然而博学的与不学的一样认定，这样的词里必蕴大学问；我们的骑士身为其中一员（或身兼二者），亦持此见。 ↩︎
-46. "剪除"（Averruncate）：又一个同类词，任它显得多么高深莫测，意思不过是给庄稼除草。 ↩︎
-47. 印度人供奉的白象与猴牙，其事载于勒布朗先生的著作。那颗猴牙后被葡萄牙人从供奉者手中夺去；教徒们愿出巨资赎回，基督徒们却听信教士之言，宁可烧掉它。可火方点燃，在场众人便被那股恶臭熏得无处容身，仿佛那把火用的正是水手们调制"臭弹"的那路材料。
-
-===Original===
-
-↩︎
-48. *Boute-feus* is a French word, and therefore it were uncivil to suppose any English person (especially of quality) ignorant of it, or so ill-bred as to need an exposition. ↩︎
-49. Mamaluke is the name of the militia of the Sultans of Egypt. It signified a servant or soldier. They were commonly captives taken from amongst the Christians, and instructed in military discipline, and did not marry. Their power was great; for besides that the Sultans were chosen out of their body, they disposed of the most important offices of the kingdom. They were formidable about 200 years; ’till at last Selim, Sultan of the Turks, routed them, and killed their Sultan, near Aleppo, 1516, and so put an end to the empire of Mamalukes, which had lasted 267 years.
- No question but the rhyme to Mamaluke was meant Sir Samuel Luke, of whom in the preface. ↩︎
-50. Our English proverbs are not impertinent to this purpose:
-
-He that woos a maid, must seldom come in her sight:
-
-But he that woos a Widow, must woo her day and night.
-
-He that woos a maid, must feign, lie, and flatter:
-
-But he that woos a widow, must down with his breeches, and at her.
-
-===Chinese===
-
-↩︎
-48. *Boute-feus*（纵火者）是个法语词；因此，若设想哪位英国人（尤其体面人）不识此词、或教养差到需要人讲解，未免失礼。 ↩︎
-49. 马穆鲁克是埃及诸苏丹禁军之名，义为仆从或兵。他们多为自基督徒中掳来的俘虏，受军训而成，且不婚娶。其权势极大：苏丹不但从他们中间选立，王国的要职也由他们分派。他们煊赫约两百年，至1516年，土耳其苏丹塞利姆在阿勒颇附近将其击溃，杀其苏丹，遂终结了延续二百六十七年的马穆鲁克帝国。
- 不消说，与 Mamaluke 押韵所影射的，正是塞缪尔·卢克爵士，见序言。 ↩︎
-50. 我们的英语谚语正合此用：
-
-求姑娘，须少往她眼前凑；
-但求寡妇，须昼夜缠个不休。
-求姑娘，须装样、撒谎、灌迷汤；
-但求寡妇，须撩起裤裆，直捣当场。
-
-===Original===
-
-This proverb being somewhat immodest, Mr. Ray says he would not have inserted it in his collection, but that he met with it in a little book, entitled the *Quakers’ Spiritual Court Proclaimed*; written by Nathaniel Smith, student in Physic; wherein the author mentions it as counsel given him by Hilkiah Bedford, an eminent Quaker in London, who would have had him to have married a rich widow, in whose house he lodged. In case he could get her, this Nathaniel Smith had promised Hilkiah a chamber gratis. The whole narrative is worth the reading. ↩︎
-51. *Tullulation* and *succussation* are only Latin words for ambling and trotting; though I believe both were natural amongst the old Romans; since I never read they made use of the trammel or any other art, to pace their horses. ↩︎
-52. The American Indians call a great bird they have, with a white head, a penguin, which signifies the same thing in the British tongue: from whence (with other words of the same kind) some authors have endeavoured to prove, that the Americans are originally derived from the Britons. ↩︎
-53. Pharsalia is a city of Thessaly, famous for the battle won by Julius Caesar against Pompey the Great, in the neighbouring plains, in the 607th year of Rome, of which read Lucan’s *Pharsalia*. ↩︎
-54. Chiron, a Centaur, son to Saturn and Phillyris, living in the mountains, where, being much given to hunting, he became very knowing in the virtues of plants and one of the most famous physicians of his time. He imparted his skill to Aesculapius and was afterwards Apollo’s governor, until being wounded by Hercules, and desiring to die, Jupiter placed him in heaven, where he forms the sign of Sagittarius or the Archer. ↩︎
-55. The whole history of this ancient ceremony you may read at large in Dr. Plot’s *History of Staffordshire*, under the town Tutbury. ↩︎
-56. For the history of Pegu, read Mandelsa and Olearius’s *Travels*. ↩︎
-57. Paris Garden, in Southwark, took its name from the possessor. ↩︎
-58. Promethean fire.
-
-===Chinese===
-
-此谚稍嫌不雅，雷先生说他本不肯收进集子，只因在一本题为《贵格会灵界法庭宣示录》的小书里撞见了它——作者为习医的纳撒尼尔·史密斯；作者说这话是伦敦一位显赫的贵格会徒希尔基亚·贝德福德劝他的，那位想撮合他娶下他寄宿其家的有钱寡妇。事若办成，这位纳撒尼尔·史密斯曾允诺白送希尔基亚一间屋子。全篇纪事值得一读。 ↩︎
-51. *Tullulation* 与 *succussation* 不过是"溜蹄"与"小跑"的拉丁叫法；不过我相信两样在古罗马人那里皆是天生就会，因为我从未读到他们用束缚带或任何技艺来调教马步。 ↩︎
-52. 美洲印第安人把他们那里一种白头巨鸟称作 penguin，这词在不列颠语里义同：于是有作者以这个词（连同另一些同类的词）力证美洲人源出不列颠人。 ↩︎
-53. 法萨卢斯是色萨利之城，因尤利乌斯·凯撒在城郊平原大破庞培大帝的会战而闻名，时当罗马建城607年；其事详见卢坎《法萨利亚》。 ↩︎
-54. 喀戎，半人马，萨图恩与菲吕里斯之子；栖居山中，因酷嗜狩猎，遂深谙草木药性，为其时最著名的医者之一。他将医术传于阿斯克勒庇俄斯，后为阿波罗之师；后被赫剌克勒斯误伤，但求一死，朱庇特乃置诸天上，成射手座即弓手之象。 ↩︎
-55. 这一古老仪式的完整始末，可详读普洛特博士《斯塔福德郡志》图特伯里条。 ↩︎
-56. 勃固史事，请读曼德尔萨与奥列阿里乌斯《行纪》。 ↩︎
-57. 萨瑟克的"巴黎园"得名于其领主。 ↩︎
-58. 普罗米修斯之火。
-
-===Original===
-
-Prometheus was the son of Iapetus, and brother of Atlas, concerning whom the poets have feigned, that having first formed men of the earth and water, he stole fire from heaven to put life into them; and that having thereby displeased Jupiter, he commanded Vulcan to tie him to mount Caucasus with iron chains, and that a vulture should prey upon his liver continually: but the truth of the story is, that Prometheus was an astrologer, and constant in observing the stars upon that mountain; and, that, among other things, he found the art of making fire, either by the means of a flint, or by contracting the sunbeams in a glass. Bochart will have Magog, in the Scripture, to be the Prometheus of the Pagans.
- He here and before sarcastically derides those who were great admirers of the sympathetic powder and weapon salve, which were in great repute in those days, and much promoted by the great Sir Kenelm Digby, who wrote a treatise *ex professo* on that subject, and, I believe, thought what he wrote to be true, which since has been almost exploded out of the world. ↩︎
-59. Cossacks are a people that live near Poland. This name was given them for their extraordinary nimbleness; for *cosa*, or *kosa*, in the Polish tongue, signifies a goat. He that would know more of them, may read Le Laboreur and Thuldenus. ↩︎
-60. This custom of the Huns is described by Ammianus Marcellinus, Hunni semicruda cujusvis Pecoris carne vescuntur, quasi inter femora sua et equorum terga subsertam, calefacient brevi. p. 686. [The Huns stoutheartedly eat half-raw meat, which is warned briefly by being held between their thighs and their horses’ backs.] ↩︎
-61. The Story in Le Blanc, of a bear that married a king’s daughter, is no more strange than many others, in most travellers, that pass with allowance; for if they should write nothing but what is possible, or probable, they might appear to have lost their labour, and observed nothing but what they might have done as well at home. ↩︎
-62. Roger Bacon and Merlin. See *Collier’s Dictionary*. ↩︎
-63. Two notorious women; the last was known here by the name of Moll Cutpurse. ↩︎
-64. Penthesile, Queen of the Amazons, succeeded Orythia. She carried succours to the Trojans, and after having given noble proofs of her bravery, was killed by Achilles. Pliny saith, it was she that invented the battle-axe.
-
-===Chinese===
-
-普罗米修斯是伊阿佩托斯之子、阿特拉斯之弟。诗人们虚构他先以泥水造人，复自天上盗火赋人以生命；因此触怒朱庇特，朱庇特命伏尔甘以铁链锁其身于高加索山，并遣一鹫日夜啄食其肝。而故事的真相是：普罗米修斯乃星占学家，常年在山上观星；除其他发现外，他寻得取火之术——或击燧石，或以玻璃聚日光。博夏特则认定《圣经》中的玛各即异教徒的普罗米修斯。
- 作者此处及前文，皆在讥刺那些"同情粉"与"武器膏"的崇拜者——那两样在当日声望极高，复得显赫的肯内尔姆·迪格比爵士力挺；他就此题著有专论，我相信他落笔时是当真的，虽然此道如今几乎已被逐出人间。 ↩︎
-59. 哥萨克是居波兰附近的一族。其名得自超乎寻常的迅捷，因波兰语中 cosa 或 kosa 意为山羊。欲知其详，可读勒拉布尔与图尔登努斯。 ↩︎
-60. 匈奴人的这一风俗，阿米阿努斯·马尔切利努斯记之：Hunni semicruda cujusvis Pecoris carne vescuntur, quasi inter femora sua et equorum terga subsertam, calefacient brevi.（匈奴人以半生之内为食，几乎夹于自身大腿与马背之间，顷刻焐热。）第686页。 ↩︎
-61. 勒布朗书中熊娶王女的故事，并不比多数旅行家笔下那些照例放行的奇谈更怪；因为倘若他们只写可能或可信之事，倒显得白跑一趟，除了在家也能看到的东西一无所获。 ↩︎
-62. 罗吉尔·培根与默林。见《科利尔词典》。 ↩︎
-63. 两个出了名的女人；后一位在此地以"剪绫莫尔"（Moll Cutpurse）知名。 ↩︎
-64. 彭忒西勒亚，亚马逊女王，继俄里提亚而立。她驰援特洛伊人，英姿大显之后，死于阿喀琉斯之手。普林尼谓战斧即其所创。
-
-===Original===
-
-If anyone desire to know more of the Amazons, let him read Mr. Sanson. ↩︎
-65. The old Romans had particular oaths for men and women to swear by, and therefore Macrobius says, Viri per Castorum non jurabant antiquitus, nec Mulieres per Herculem; Aedepol autem juramentum erat tum mulieribus, quam viris commune, etc. [Men did not swear by Castor in ancient times, nor women by Hercules; however women swore by Aedepol as much as men did.] ↩︎
-66. Two formidable women at arms, in romances, that were cudgelled into love by their gallants. ↩︎
-67. Gundibert is a feigned name, made use of by Sir William d’Avenant in his famous epic poem, so called; wherein you may find also that of his mistress. This poem was designed by the author to be an imitation of the English drama: it being divided into five books, as the other is into five acts; the cantos to be parallel of the scenes, with this difference, that this is delivered narratively, the other dialoguewise. It was ushered into the world by a large preface, written by Mr. Hobbes, and by the pens of two of our best poets, viz. Mr. Waller and Mr. Cowley, which one would have thought might have proved a sufficient defence and protection against snarling critics. Notwithstanding which, four eminent wits of that age (two of which were Sir John Denham and Mr. Donne) published several copies of verses to Sir William’s discredit, under this title, Certain Verses written by several of the Author’s Friends, to be reprinted with the second Edition of *Gundibert* in 8vo Lond. 1653. These verses were as wittily answered by the author, under this title, *The Incomparable Poem of Gundibert Vindicated from the Wit Combat of Four Esquires, Clinias, Damoetas, Sancho, and Jack-Pudding*; printed in 8vo Lond. 1665, Vide Langbain’s *Account of Dramatic Poets*. ↩︎
-68. *Oestrum* is not only a Greek word for madness, but signifies also a gad-bee or horsefly, that torments cattle in the summer, and makes them run about as if they were mad. ↩︎
-69. Some few days after the King had accus’d the five members of treason in the House of Commons, great crowds of the rabble came down to Westminster Hall, with printed copies of the Protestation tied in their hats like favours. ↩︎
-70. The six members were the Lord Kimbolton, Mr. Pym, Mr. Hollis, Mr. Hampden, Sir Arthur Haslerig, and Mr.
-
-===Chinese===
-
-谁想更了解亚马逊人，请读桑松先生。 ↩︎
-65. 古罗马人男女起誓各有专神，故马克罗比乌斯说：Viri per Castorum non jurabant antiquitus, nec Mulieres per Herculem; Aedepol autem juramentum erat tum mulieribus, quam viris commune, etc.（古时男子不以卡斯托耳起誓，女子不以赫剌克勒斯起誓；而 Aedepol 之誓，当时女子与男子通用。） ↩︎
-66. 罗曼司里两位令人生畏的巾帼武人，都被情郎一顿棍棒打进了爱河。 ↩︎
-67. 贡迪伯特是威廉·达文南特爵士同名名作史诗中的虚构之名；其情娘之名亦见该书。作者原以此诗摹仿英国戏剧：全诗分五卷，如剧分五幕；歌拟场，所异者此以叙述出之，彼以对话出之。其问世有霍布斯先生长序开道，复有我们两位最佳诗人沃勒先生与考利先生执笔揄扬，照想足以抵御狂吠的批评家。虽如此，当年四位显赫才子（其二为约翰·德纳姆爵士与多恩先生）仍刊诗数首以损达文南特爵士，题曰《作者诸友所作诗若干》，随1653年伦敦八开本《贡迪伯特》二版重刊。作者以同样机智作答，题曰《无与伦比之诗〈贡迪伯特〉辩护，驳四骑士克利尼阿斯、达莫埃塔斯、桑丘与杰克布丁之才战》；1665年伦敦八开本。见朗贝恩《剧作家纪事》。 ↩︎
-68. *Oestrum*（狂热）不但是希腊语"疯狂"之词，也指牛虻、马蝇，夏日折磨牲口，害它们疯跑乱撞。 ↩︎
-69. 国王于下院控五议员叛国后不数日，乌合之众大批涌至威斯敏斯特厅，帽上如插彩带般别着印行的《誓约》。 ↩︎
-70. 六位议员为金博尔顿勋爵、皮姆先生、霍利斯先生、汉普登先生、阿瑟·哈斯勒里格爵士与
-
-===Original===
-
-Stroud, whom the King ordered to be apprehended, and their papers seized; charging them of plotting with the Scots, and favouring the late tumults; but the House voted against the arrest of their persons or papers; whereupon the King having preferred articles against those Members, he went with his guard to the House to demand them; but they, having notice, withdrew. ↩︎
-71. Abusive or insulting had been better; but our Knight believed the learned language more convenient to understand in than his own mother-tongue. ↩︎
-72. The Convocation, in one of the short Parliaments, that ushered in the long one (as dwarfs are wont to do knights-errant,) made an oath to be taken by the clergy for observing canonical obedience; in which they enjoined their brethren, out of the abundance of their consciences, to swear to articles with, etc. ↩︎
-73. The holy league in France, designed and made for the extirpation of the Protestant religion, was the original out of which the solemn league and covenant here was (with the difference only of circumstances) most faithfully transcribed. Nor did the success of both differ more than the intent and purpose; for after the destruction of vast numbers of people of all sorts, both ended with the murder of two kings, whom they had both sworn to defend: and as our covenanters swore every man to run one before another in the way of reformation, so did the French, in the holy league, to fight to the last drop of blood. ↩︎
-74. Staving and trailing are terms of art used in the Bear Garden, and signify there only the parting of dogs and bears: though they are used metaphorically in several other professions, for moderating; as law, divinity, hectoring, etc. ↩︎
-75. Pryn, Bastwick, and Burton, who laid down their ears as proxies for their profession of the godly party, not long after maintained their right and title to the pillory to be as good and lawful as theirs who first of all took possession of it in their names. ↩︎
-76. Pygmalion, king of Tyre, was the son of Margenus, or Mechres, whom he succeeded, and lived 56 years, whereof he reigned 47. Dido, his sister, was to have governed with him, but it was pretended the subjects thought it not convenient. She married Sichaeus, who was the king’s uncle, and very rich; wherefore he put him to death; and Dido soon after departed the kingdom.
-
-===Chinese===
-
-斯特劳德先生；国王下令缉拿并查抄其文件，指控他们与苏格兰人合谋、纵容近日骚乱；但下院表决反对拘捕其人或查抄文件；于是国王对其提出弹劾条款，亲率卫队赴下院索人；诸人得讯，先已退避。 ↩︎
-71. 用"恶语"或"侮辱"本更好；但我们的骑士相信，有学问的语言总比母语更易通晓。 ↩︎
-72. 在为长期议会开道的一次短期议会期间（正如侏儒之先行于游侠骑士），教士会议制定了一项教士宣誓遵守教规服从的誓词；他们在誓词中嘱托同道，本着良心的丰盈，对诸条文起誓，外加"等等"。 ↩︎
-73. 法兰西的神圣同盟，为根除新教而设计缔结，正是我们这纸神圣同盟与圣约的底本（仅情势细节有异）——抄录得忠忠实实。两者的收场也并不比其图谋差多少：在屠戮各阶层无数人命之后，都以两位国王的被弑告终——两位国王皆是他们宣誓捍卫过的；而正如我们的立约人个个起誓要在"改革"路上抢先，法兰西人在神圣同盟里也起誓血战到最后一滴。 ↩︎
-74. "拆解"（Staving）与"拖拽"（trailing）是斗熊场的行话，在那里专指将狗与熊分开；不过其他行当也取譬用之，作"劝解"解：法律、神学、泼皮等等皆然。 ↩︎
-75. 普林、巴斯特威克与伯顿，早早献出双耳，为他们归顺敬神党派的宣言作保；不久之后，他们便据理力争，证明自己对枷号台的权利与名分，与最先以他们之名占据该台的诸位同样正当合法。 ↩︎
-76. 推罗王皮格马利翁乃玛格努斯（或墨克瑞斯）之子，继父为王，寿五十六，在位四十七年。其姊狄多本应与之共治，却假托民意为不便。她嫁与国王之舅、巨富西卡埃乌斯；国王因此杀之；狄多旋即离国。
-
-===Original===
-
-Poets say, Pygmalion was punished for the hatred he bore to women with the love he had to a statue. ↩︎
-77. Pantaloons and port-cannons were some of the fantastic fashions wherein we aped the French.
-
-At quisquis Insula satus Britannica
-
-Sic patria insolens fastidiet suam,
-
-Ut more simiae laboret fingere,
-
-Et aemulari Gallicas ineptias,
-
-Et omni Gallo ego hunc opinor ebrium;
-
-Ergo ex Britanno, ut Gallus esse nititur,
-
-Sic Dii jubete, fiat ex Gallo Capus.
-
-—﻿Thomas More.
-
-===Chinese===
-
-诗人们说，皮格马利翁因憎恶女人而遭天罚，罚他爱上了一座雕像。 ↩︎
-77. "灯笼裤"与"宽筒袜"是我们亦步亦趋学法国人的怪时尚中的几样。
-
-At quisquis Insula satus Britannica
-Sic patria insolens fastidiet suam,
-Ut more simiae laboret fingere,
-Et aemulari Gallicas ineptias,
-Et omni Gallo ego hunc opinor ebrium;
-Ergo ex Britanno, ut Gallus esse nititur,
-Sic Dii jubete, fiat ex Gallo Capus.
-
-——托马斯·莫尔
-
-（凡不列颠海岛所生之人，
-如此倨傲而鄙弃自己的母邦，
-像猴子般苦心仿造，
-追逐高卢的种种荒唐，
-我看他比哪个高卢人都醉得深；
-故而天神们啊，请降旨：
-他既拼命要从布立吞人变作高卢人，
-就叫他再从高卢人变作阉鸡吧。）
-
-===Original===
-
-Gallus is a river in Phrygia; rising out of the mountains of Celenae, and discharging itself into the river Sanger, the water of which is of that admirable quality, that, being moderately drank, it purges the brain, and cures madness; but largely drank, it makes men frantic. Pliny, Horatius. ↩︎
-78. A learned divine in King James’s time wrote a polemic work against the Pope, and gave it that unlucky nickname of *The Pope’s Bull Baited*. ↩︎
-79. Smectymnuus was a club of five parlimentary holders-forth; the characters of whose names and talents were by themselves expressed in that senseless and insignificant word. They wore handkerchiefs about their necks for a mark of distinction (as the Officers of the Parliament Army then did) which afterwards degenerated into carnal cravats. About the beginning of the long Parliament, in the year 1641, these five wrote a book against Episcopacy and the Common Prayer, to which they all subscribed their names; being Stephen Marshal, Edmund Calamy, Thomas Young, Matthew Newcomen, and William Spurstow, and from thence they and their followers were called Smectymnians. They are remarkable for another pious book, which they wrote some time after that, entitled, *The King’s Cabinet Unlocked*, wherein all the chaste and endearing expressions, in the letters that passed betwixt his Majesty King Charles I and his Royal Consort are by these painful labourers in the devil’s vineyard turned into burlesque and ridicule. Their books were answered with as much calmness and genteelness of expression, and as much learning and honesty, by the Rev. Mr. Symonds, then a deprived clergyman, as theirs was stuffed with malice, spleen, and rascally invectives. ↩︎
-80. This relates to the story of Pope Joan, who was called John VIII. Platina saith she was of English extraction, but born at Mentz; who, having disguised herself like a man, travelled with her paramour to Athens, where she made such progress in learning, that coming to Rome, she met with few that could equal her; so that, on the death of Pope Leo IV she was chosen to succeed him; but being got with child by one of her domestics, her travail came upon her between the Colossian Theatre and St. Clement’s, as she was going to the Lateran Church, and died upon the place, having sat two years, one month, and four days, and was buried there without any pomp.
-
-===Chinese===
-
-加卢斯是弗里吉亚的一条河，发源塞勒奈群山，注入桑加里乌斯河；其水品质奇绝：适量饮之，涤脑清心，可疗癫狂；纵饮则反令人狂乱。见普林尼、贺拉斯。 ↩︎
-78. 詹姆斯王时代，有位博学的神学家著书攻讦教皇，却给书起了个倒霉的名字：《教皇之牛遭围猎》。 ↩︎
-79. 斯梅克提姆努斯是五位议会派布道人的班子；他们姓氏与才具的字母，被他们自己拼成了那个索然无义的词。他们颈间系手帕为记（一如当年议会军的军官），后来这手帕堕落成了肉身的领带。约当长期议会之初的1641年，五人合著一书攻主教制与《公祷书》，联署其名：斯蒂芬·马歇尔、埃德蒙·卡拉米、托马斯·扬、马修·纽科门、威廉·斯珀斯托；自此他们及其党徒被称为斯梅克提姆努斯派。他们另有一部"敬虔"之作亦颇可观，题曰《国王的内阁开启》：查理一世与王后通信中那些贞洁缱绻之语，被这批魔鬼葡萄园里的苦力一一化为笑柄。其书由可敬的赛蒙兹先生——其时一位被褫夺圣职的教士——作答，其从容儒雅之辞、渊博诚笃之学，恰与他们满纸的恶毒、怨毒与无赖谩骂两相对照。 ↩︎
-80. 此事关乎女教皇琼安，号约翰八世。普拉蒂纳言其为英格兰血统，生于美因茨；她男装与情夫同赴雅典，学问大进，至罗马几无敌手；故教皇利奥四世死后，被选为继任；后因与一仆珠胎暗结，于赴拉特兰教堂途中，在大竞技场与圣克莱门特教堂之间临产，当场殒命——在位二年一月又四日，就地草葬，了无仪卫。
-
-===Original===
-
-He owns that, for the shame of this, the Popes decline going through this street to the Lateran; and that, to avoid the like error, when any Pope is placed in the Porphyry Chair, his genitals are felt by the youngest deacon, through a hole made for that purpose; but he supposes the reason of that to be, to put him in mind that he is a man, and obnoxious to the necessities of nature, whence he will have the seat to be called Sedes Stercoraria. ↩︎
-81. Vitilitigation is a word the Knight was passionately in love with, and never failed to use it upon all occasions; and therefore to omit it, when it fell in the way, bad argued too great a neglect of his learning and parts; though it means no more than a perverse humour of wrangling. ↩︎
-82. Disparata are things separate and unlike, from the Latin word *dispare*. ↩︎
-83. The beginning of this Second Part may perhaps seem strange and abrupt to those who do not know that it was written on purpose in imitation of Virgil, who begins the IV Book of his *Aeneids* in the very same manner, “At Regina gravi,” etc. And this is enough to satisfy the curiosity of those who believe that invention and fancy ought to be measured (like cases in law) by precedents, or else they are in the power of the critic. ↩︎
-84. The history of the Duke of Saxony is not so strange as that of a bishop, his countryman, who was quite eaten up with rats and mice. ↩︎
-85. Pyrrhus, king of Epirus, as Pliny says, had this occult quality in his toe, Pollicis in dextro pede tactu lienosis medebatur, l. 7. c. 11. ↩︎
-86. Catasta is but a pair of stocks in English. But heroical poetry must not admit of any vulgar word (especially of paltry signification,) and therefore some of our modern authors are fain to import foreign words from abroad, that were never before heard of in our language. ↩︎
-87. Madam Bennet’s. ↩︎
-88. The ancient writers of the lives of saints were of the same sort of people who first writ of knight-errantry; and as in the one they rendered the brave actions of some great persons ridiculous, by their prodigious lies, and sottish way of describing them, so they have abused the piety of some devout persons, by imposing such stories on them as this upon St. Francis. ↩︎
-89.
-
-===Chinese===
-
-他自认，教皇们以此事为耻，皆不经此街赴拉特兰；又谓为免重蹈覆辙，凡教皇坐上斑岩宝座，由最年少的助祭自专开之孔探其私处；但他忖度其意，无非提醒他亦是人、亦难免自然之需——故他认定该座应名"粪溺之座"（Sedes Stercoraria）。 ↩︎
-81. "细究争讼"（Vitilitigation）是骑士热恋的一个词，凡遇场合从不放过；此时撞上了而竟不用，未免太怠慢他的学问与才具——尽管其义无非一种好辩成癖的怪脾气。 ↩︎
-82. "不相干者"（Disparata）即彼此分离、互不相类之物，源自拉丁词 dispare。 ↩︎
-83. 第二部的这个开头，在不知就里者看来或许突兀：它是刻意仿维吉尔而作——《埃涅阿斯纪》第四卷正是同样起头，"At Regina gravi"云云。这对那些相信想象须如法律判例般凭先例度量、否则便任批评家宰割的人，也该心满意足了。 ↩︎
-84. 萨克森公爵的故事，还不及他那位同乡主教离奇：那位主教是被老鼠耗子吃了个精光。 ↩︎
-85. 据普林尼，伊庇鲁斯王皮洛士足趾有隐秘德能：Pollicis in dextro pede tactu lienosis medebatur（其右足大趾一触，可疗脾疾），卷7章11。 ↩︎
-86. Catasta 在英语不过是"足枷"。但英雄史诗容不得俗词（尤其是意义寒碜的），于是我们几位当代作家只好从海外进口外语词，皆为我们语言中前所未闻。 ↩︎
-87. 本内特太太的馆子。 ↩︎
-88. 古代圣徒传的作者，与最早写游侠骑士小说的正是一路人物：在后者，他们以弥天大谎与蠢笨笔法，把若干大人物的功业写得可笑；在前者，他们又糟蹋了若干虔信者的虔诚，把诸如此类的荒唐故事栽到圣方济各头上。 ↩︎
-89.
-
-===Original===
-
-The history of Pasiphae is common enough: only this may be observed, that though she brought the bull a son and heir, yet the husband was fain to father it, as appears by the name; perhaps, because being an island, he was within the four seas when the infant was begotten. ↩︎
-90. Albertus Magnus was a Swedish bishop, who wrote a very learned work, *De Secretis Mulierum*. ↩︎
-91. Pliny in his *Natural History*, affirms, that, Uni animalium homini oculi depravantur, unde cognomina Strabonum et Paetorum. Lib 2. ↩︎
-92. The tradition of Friar Bacon and the Brazen Head is very commonly known; and, considering the times he lived in, is not much more strange than what another great philosopher of his name has delivered up of a ring, that being tied in a string, and held like a pendulum in the middle of a silver bowl, will vibrate of itself, and tell exactly against the sides of the divining cup, the same thing with, Time is, time was, etc. ↩︎
-93. American Indians, among whom (the same authors affirm) there are others whose skulls are so soft, to use their own words, Ut digito perforari possunt. ↩︎
-94. Jupiter’s oracle in Epirus, near the city of Dodona, Ubi nemus erat Jovis acrum. Querneum totum, in quo Jovis Dodonaei templum fuisse narratur. ↩︎
-95. Semiramis, queen of Assyria, is said to be the first that invented eunuchs. Semiramis teneros mares castravit omnium prima. Am. Marcel 1. 34. p. 12. Which is something strange in a lady of her constitution, who is said to have received horses into her embraces; but that, perhaps, may be the reason why she afterwards thought men not worth the while. ↩︎
-96. Sir K. D. in his *Book of Bodies*, who has this story of the German Boy, which he endeavours to make good by several natural reasons; by which those who have the dexterity to believe what they please may be fully satisfied of the probability of it. ↩︎
-97. Xerxes, who used to whip the seas and wind. In eorum atque Eurum solitus saevire flagellis. —﻿Juv. Sat. 10 ↩︎
-98. In porticu (Stoicorum Schola Athenis) Discipulorum Seditionibus mille Quadrigenti triginta Cives interfecti sunt. Diog. Laert. in *Vita Zenonis*, p. 383. [One thousand four hundred and thirty citizens were killed in the quarrels of the disciples in the porch (of the Stoic School of Athens).
-
-===Chinese===
-
-帕西法厄的故事尽人皆知：只须指出一点——她虽为那头公牛诞下一子，为夫者却不得不认下，名字便是明证；或因他身居海岛，婴儿成胎时他正在"四海之内"吧。 ↩︎
-90. 大阿尔伯特是瑞典主教，著有极为淹博的《论妇人隐秘》（*De Secretis Mulierum*）。 ↩︎
-91. 普林尼于《博物志》断言：Uni animalium homini oculi depravantur, unde cognomina Strabonum et Paetorum.（唯人这动物会坏眼睛，故有"斜眼""瞇眼"之诨名。）卷二。 ↩︎
-92. 培根修士与铜头的传说尽人皆知；念及他的年代，这也并不比另一位与他同名的大哲交出的一桩事更奇：一枚戒指系于绳端，如钟摆悬于银碗中央，能自行摆动，分毫不爽地碰响那神谕之碗的边沿——与"时间在，时间曾"云云同一路数。 ↩︎
-93. 美洲印第安人——同一批作者坚称——他们中间还有另一些人，颅骨软得（用他们自己的话说）Ut digito perforari possunt（手指可以戳穿）。 ↩︎
-94. 朱庇特在伊庇鲁斯的神谕所，近多多纳城，Ubi nemus erat Jovis acrum. Querneum totum, in quo Jovis Dodonaei templum fuisse narratur.（那里有朱庇特的神栎林，传云多多纳的朱庇特庙即在其中。） ↩︎
-95. 亚述女王塞米拉米斯据称为阉人之始作俑者：Semiramis teneros mares castravit omnium prima.（塞米拉米斯第一个阉割了柔嫩的男童。）阿米阿努斯卷一第34章第12页。这在她那样体格的贵妇说来有些出奇——相传她连马都肯纳入怀抱；不过，兴许正因如此，她后来才觉得男人不值得劳神。 ↩︎
-96. 肯·迪爵士于其《论身体》中载有这个德国男孩的故事，并力图以数条自然之理坐实；凡有本事信其所乐信者，尽可对其"或然"心满意足。 ↩︎
-97. 泽克西斯，惯于鞭笞海与风的那位。In eorum atque Eurum solitus saevire flagellis.（惯于挥鞭向东风与西风撒威。）——尤维纳利斯《讽刺诗》第10首 ↩︎
-98. In porticu（斯多葛派柱廊）Discipulorum Seditionibus mille Quadrigenti triginta Cives interfecti sunt.（弟子们作乱，一千四百三十名公民被杀。）第欧根尼·拉尔修《芝诺传》第383页。
-
-===Original===
-
-] Those old virtuosos were better proficients in those exercises than modern, who seldom improve higher than cuffing and kicking. ↩︎
-99. Bonum is such a kind of animal as our modern virtuosi from Don Quixote will have windmills under sail to be. The same authors are of opinion, that all ships are fishes while they are afloat; but when they are run on ground, or laid up in the dock, become ships again. ↩︎
-100. The history of the cobbler had been attested by persons of good credit, who were upon the place when it was done. ↩︎
-101. The Knight was kept prisoner in Exeter, and, after several exchanges proposed, but none accepted of, was at last released for a barrel of ale, as he often used to declare. ↩︎
-102. Et sibi Consul
-
-Me placeat, curru servus portatur eodem.
-
-===Chinese===
-
-那些老派博学君子在这类功课上的造诣高于今人：如今的博学之士，很少能精进到拳打脚踢之上。 ↩︎
-99. "至善"（Bonum）是这样一种动物，恰如我们当代才子据《堂吉诃德》认定的、鼓着风帆的风车。同几位作者还认为，一切船浮在水面时皆为鱼；一旦搁浅或入坞，便复为船。 ↩︎
-100. 那鞋匠的故事，有好几位信誉可靠、当时在场的证人作保。 ↩︎
-101. 骑士曾被囚于埃克塞特，几度提议换俘皆无人应，终以一桶麦酒赎出——此乃他生前惯常亲口声言者。 ↩︎
-102. Et sibi Consul
-Me placeat, curru servus portatur eodem.
-（执政官既中意于我，／便容我这奴隶同乘一车。）
-
-===Original===
-
-[And it pleased the Consul to have me carried as a slave in his chariot.] ↩︎
-103. Tunica Coccinia solebat pridie quam dimicandum esset, supra praetorium poni, quasi admonito, et indicium futurae pugnae. [The praetors wore scarlet tunics on the day before the battle, for a warning, and a portent of the future.] —﻿Lipsius in *Tacitus* p. 56 ↩︎
-104. That the Roman Emperors were wont to have torches borne before them (by day) appears by Herodian in *Pertinace*. Lipsius in *Tacitus* p. 16. ↩︎
-105. C. Caesar sucensens, propter curam verrendis viis non adhibitam, luto jussit oppleri congesto per milites in praetextae sinum.
- —﻿Sueton. in *Vespas.* c. 5
- ↩︎
-106. The witch-finder in Suffolk, who, in the Presbyterian times, had a commission to discover witches, of whom (right or wrong) he caused sixty to be hanged within the compass of year; and, among the rest, the old minister, who been a painful preacher for many years. ↩︎
-107. In the beginning of the civil wars of Flanders, the common people of Antwerp in a tumult broke open the cathedral church, to demolish images and shrines, and did so much mischief in a small time, that Strada writes, there were several devils seen very busy among them, otherwise it had been impossible. ↩︎
-108. This devil at Mascon delivered all his oracles, like his forefathers, in verse, which he sung to tunes. He made several lampoons upon the Huguenots, and foretold them many things which afterwards came to pass; as may be seen his *Memoirs*, written in French. ↩︎
-109. *The History of Dr. Dee and the Devil*, published by Mer Casaubon, Isaac Fil, prebendary of Canterbury, has a large account of all those passages, in which the stile of the true and false angels appears to be penned by one and the same person. The Nun of Loudon, in France, and all her tricks, have been seen by many persons of quality of this nation yet living, who have made very good observations upon the French book written on that occasion. ↩︎
-110. A committee of the Long Parliament, sitting in the king’s house in Woodstock Park, were terrified with several apparitions, the particulars whereof were then the news of the whole nation. ↩︎
-111. Withers has a long story, in doggerel, of a soldier in the king’s army, who being a prisoner at Salisbury, and drinking a health to the devil upon his knees, was carried away by him through a single pane of glass. ↩︎
-112.
-
-===Chinese===
-
-〔执政官乐意让一个奴隶与自己同乘一车。〕 ↩︎
-103. Tunica Coccinia solebat pridie quam dimicandum esset, supra praetorium poni, quasi admonito, et indicium futurae pugnae.（临战前一日，猩红之衣照例悬于主帅帐前，既是警示，亦是来日之战的预兆。）——利普西乌斯《塔西佗注》第56页 ↩︎
-104. 罗马诸帝惯于（白昼）命人执炬前导，见赫罗狄安《佩尔提纳克斯》；利普西乌斯《塔西佗注》第16页。 ↩︎
-105. C. Caesar sucensens, propter curam verrendis viis non adhibitam, luto jussit oppleri congesto per milites in praetextae sinum.（凯撒因无人上心扫街而动怒，命兵士捧泥灌满其外袍前襟。）——苏维托尼乌斯《维斯帕先传》第5章 ↩︎
-106. 萨福克的猎巫人，在长老会当道的年月领受查缉巫师的委任，一年之内（不问对错）绞毙六十人，其中竟有一位多年勤恳布道的老牧师。 ↩︎
-107. 佛兰德斯内战初起，安特卫普的平民作乱，砸开大教堂捣毁圣像圣龛，为祸一时不可胜计，以致斯特拉达写道：其间分明有几个魔鬼在里头忙碌张罗，否则断无可能。 ↩︎
-108. 马孔的那个魔鬼，同他祖师爷一样以诗句颁布全部神谕，且配乐而歌。他作歌谣数首攻讦胡格诺派，并向他们预言了许多后来应验之事；见其法文《回忆录》。 ↩︎
-109. 卡绍邦先生——即坎特伯雷司铎艾萨克——刊行之《迪伊博士与魔鬼记》，于诸情节记载甚详，其中真天使与假天使的文笔，分明出自一手。法国卢丹那位修女及其全部把戏，本国至今在世的许多贵人都曾亲见，并就当时所出的法文书记有极好的观察。 ↩︎
-110. 长期议会的一个委员会，在伍德斯托克苑的王家宅邸议事时，被数次鬼魂显形吓得不轻，其详情当时传遍全国。 ↩︎
-111. 威瑟斯有长长一首打油诗，讲王家军队的一名士兵：在索尔兹伯里被俘，跪着向魔鬼举杯祝饮，遂被魔鬼穿透一整块玻璃窗掳去。 ↩︎
-112.
-
-===Original===
-
-Roger Bacon, commonly called Friar Bacon, lived in the reign of Edward I and, for some little skill he had in the mathematics, was by the rabble accounted a conjurer, and had the sottish story of the brazen head fathered upon him by the ignorant monks of those days. Robert Grosthead was bishop of Lincoln in the of Henry III. He was a learned man for those times, and for that reason suspected by the clergy to be a conjurer; for which crime, being degraded by Pope Innocent IV and summoned to appear at Rome, he appealed to the tribunal of Christ; which our lawyers say is illegal, if not a praemunire, for offering to sue in a Foreign Court. ↩︎
-113. Aristophanes, in his comedy of *The Clouds*, brings in Socrates and Chaerephon, measuring the leap of a flea from the one’s beard to the other’s. ↩︎
-114. This Fisk was a famous astrologer, who flourished about the time of Subtile and Face, and was equally celebrated by Ben Jonson. ↩︎
-115. This experiment was tried by some foreign virtuosos, who planted a piece of ordnance point-blank against the zenith, and having fired it, the bullet never rebounded back again; which made them all conclude that it sticks in the mark: but Descartes was of opinion that it does but hang in the air. ↩︎
-116. This Sedgwick had many persons (and some of quality) that believed in him, and prepared to keep the day of judgment with him, but were disappointed; for which the false prophet was afterwards called by the name of Doomsday Sedgwick. ↩︎
-117. This compendious new way of magic is affirmed by Monsieur Le Blanc (in his travels) to be used in the East Indies. ↩︎
-118. Paracelsus is said to have kept a small devil prisoner in the pummel of his sword, which was the reason, perhaps, why he was so valiant in his drink. Howsoever, it was to better purpose than Hannibal carried poison in his, to dispatch himself; for the sword alone would have done the feat much better, and more soldier-like; and it was below the honour of so great a commander, to go out of the world like a rat. ↩︎
-119. Cornelius Agrippa had a dog which was suspected to be a spirit, for some tricks he was wont to do beyond the capacity of a dog, as it was thought; but the author of *Magia Ademica* has taken a great deal of pains to vindicate both the doctor and the dog from the aspersion, in which he has shown a very great respect and kindness for them both. ↩︎
-120.
-
-===Chinese===
-
-罗吉尔·培根，通称培根修士，生活于爱德华一世之世；只因略通数学，便被愚民当作巫师，"铜头"那桩蠢话也是当年无知的修士们栽给他的。罗伯特·格罗斯泰斯特为亨利三世时代的林肯主教。以当时而论，他是位有学问的人，也正因此被教士疑为巫师；为此罪被教皇英诺森四世褫职并传唤赴罗马，他遂上诉于基督的法庭；我们的法学家说这是非法的——若非"越诉"（praemunire），亦属向外国法庭兴讼。 ↩︎
-113. 阿里斯托芬在喜剧《云》中，让苏格拉底与凯瑞丰测量一只跳蚤从一人的胡子跳到另一人胡子的距离。 ↩︎
-114. 这位菲斯克是著名的星占学家，显赫于"微妙"与"脸面"二君之世，同受本·琼森的称扬。 ↩︎
-115. 此实验为几位外国博学之士所做：将一尊火炮垂直对准天顶发炮，炮弹再未弹回；众人遂断定它钉在了靶上；笛卡尔则谓其不过悬于空中。 ↩︎
-116. 这位塞奇威克信者甚众（且不乏贵胄），皆备好与他同守末日，结果落空；这位假先知从此得诨名"末日塞奇威克"。 ↩︎
-117. 这种简便的新魔法，勒布朗先生于其《游记》中断言东印度通行。 ↩︎
-118. 相传帕拉塞尔苏斯在剑柄头里囚着一个小魔鬼，这或许便是他酒后那般勇武的缘故。但无论如何，这总比汉尼拔在指环里藏毒自戕有用；单凭那口剑，本来可以办得更利落、更有军人气派；像老鼠那样离开人世，实在有辱这等大统帅的身份。 ↩︎
-119. 科内利乌斯·阿格里帕养过一条狗，因它惯会几手远逾狗类所能的把戏而遭疑为精灵；《亚当魔法》的作者却大费气力，为博士与狗二者洗刷此谤，可见他对两位都怀有极深的敬意与情谊。 ↩︎
-120.
-
-===Original===
-
-Averrhois Astronomium propter excentricos contempsit. [Averroes despised the eccentriciticites of astronomy]. —﻿Phil. Melanchthon in *Elem. Phil.* p. 781 ↩︎
-121. Astyages, king of Media, had this dream of his daughter Mandane, and the interpretation of the Magi, wherefore he married her to a Persian of mean quality, by whom she had Cyrus, who conquered all Asia, and translated the empire from the Medes to the Persians. Cf. Herodot. l. 1. ↩︎
-122. Fiant aliquando prodigiosi, et longiores solus defectus, quales occisa dictatore Caesare et Antoniano bello, totius anni pallore continuo. [Other miracles occurred, and the sun was dimmed for a longer time, for example, at the death of the Dictator Caesar, and the Antonine war, its dimness continued for a whole year] —﻿Phil. ↩︎
-123. Divus Augustus laevum sibi prodidit calceum praepostere indutum, qua die seditione militum prope afflictus est. [The Divine Augustus put on his left boot before the right one, that same day he was afflicted by a mutiny of the soldiers] —﻿Phil., l. 2 ↩︎
-124. Romani L. Crasso et C. Mario Coss. Bubone viso orbem lustrabant. [The Romans L. Crasso and Mario Coss. ritually purified the country from (the evil influence caused by) seeing the owl.] ↩︎
-125. Anaxagoras affirmabat solem candens ferrum esse, et Peloponneso majorem: lunam habitacula in se habere, et Colles, et valles. Fertur dixisse coelum omne ex lapidibus esse compositum; Damnatus et in exilium pulsus est, quod impie solem candentem luminam esse dixisset. [Anaxogaras stated that the sun was made of white-hot iron, and bigger than the Peloponnese: the moon had buildings, and hills, and valleys. He was so carried away that he said that the whole sky was made of stone. He was condemned and driven into exile, for speaking impiously about the pure white light of the sun] —﻿Diog. Laert. in *Anaxag.* p. 11, 13 ↩︎
-126. Egyptii decem millia annorum et amplius recensent; et observatum est in hoc tanto spatio, bis mutata esse loca ortuum et occasuum solis, ita ut sol bis ortus sit ubi nunc occidit, et bis descenderit ubi nunc oritur. [The Egyptians have records for ten thousand years and more, and it has been observed that during this space of time, the rising and setting places of the sun have changed twice, so that twice the sun has risen where it now sets, and twice set where it now rises] —﻿Phil. Melanct. Lib. 1, p. 60 ↩︎
-127.
-
-===Chinese===
-
-Averrhois Astronomium propter excentricos contempsit.（阿威罗伊因天文学的偏心圆而轻鄙之。）——菲利普·梅兰希顿《哲学原理》第781页 ↩︎
-121. 米底王阿斯提阿格斯得梦于其女曼丹妮，玛戈斯们为之圆梦，遂嫁女于一名位卑微的波斯人；她生下居鲁士——后征服全亚、将帝国自米底移于波斯的那位居鲁士。参阅希罗多德卷一。 ↩︎
-122. Fiant aliquando prodigiosi, et longiores solus defectus, quales occisa dictatore Caesare et Antoniano bello, totius anni pallore continuo.（有时亦有异象，日食更久：如独裁者凯撒被弑及安东尼战争之时，晦暗竟延绵经年。）——菲利普 ↩︎
-123. Divus Augustus laevum sibi prodidit calceum praepostere indutum, qua die seditione militum prope afflictus est.（神圣奥古斯都自曝：士兵哗变几遭不测之日，他把左脚的靴子倒穿在了脚上。）——菲利普卷二 ↩︎
-124. Romani L. Crasso et C. Mario Coss. Bubone viso orbem lustrabant.（路·克拉苏与盖·马略任执政官时，因见鸮鸟而举国祓除。） ↩︎
-125. Anaxagoras affirmabat solem candens ferrum esse, et Peloponneso majorem: lunam habitacula in se habere, et Colles, et valles. Fertur dixisse coelum omne ex lapidibus esse compositum; Damnatus et in exilium pulsus est, quod impie solem candentem luminam esse dixisset.（阿那克萨戈拉断言太阳乃白热之铁，大于伯罗奔尼撒：月有居所、山丘与溪谷。相传他还说过整个天穹由石头砌成；他因妄言太阳是白炽之光而获罪，被逐流亡。）——第欧根尼·拉尔修《阿那克萨戈拉传》第11、13页 ↩︎
-126. Egyptii decem millia annorum et amplius recensent; et observatum est in hoc tanto spatio, bis mutata esse loca ortuum et occasuum solis, ita ut sol bis ortus sit ubi nunc occidit, et bis descenderit ubi nunc oritur.（埃及人的纪年逾一万年；并已观察到，如此漫长的岁月中，日升日落之位两度改易：太阳两次于今日日落处升起，两次于今日日出处沉落。）——梅兰希顿卷一第60页 ↩︎
-127.
-
-===Original===
-
-Causa quare coelum non cadit (secundem Empedoclem) est velocitas sui motus. [The reason the sky does not fall is (according to Empedocles) the speed it is moving at.] —﻿Comment. in lib. 2, Arist. de Coelo ↩︎
-128. Plato solem et lunam caeteris planetis inferiores esse putavit. [Plato believed that the Sun and Moon were lower than the other planets.] —﻿G. Gunnin in *Cosmog.* L. 1, p. 11 ↩︎
-129. Copernicus in *Libris Revolutionem*, deinde Reinholdus, post etiam Stadius mathematici nobiles perspicuis demonstrationibus docuerunt, solis apsida terris esse propiorem, quam Ptolemaei aetate duodecem partibus, i.e. uno et triginta terrae semidiameteris. [Copernicus in his *Book of Revolutions*, and afterwards Reinholdus, very cleverly showed by mathematical means that the perihelion of the earth was (become) nearer in the twelve centuries since Ptolemy, that is, thirty-one times the radius of the earth.] —﻿*Jo. Bod. Met. Hist.* p. 455 ↩︎
-130. Putat Cardanus, ab extrema cauda Halices seu Majoris Ursae omne magnum Imperium pendere. [Cardanus believed that the fate of every great empire depended on the end of the tail of the Thumb or Great Bear] *—Jo. Bod. Met. Hist.* p. 325 ↩︎
-131. Chaldaei jactant se quadringinta septuaginta annorum millia in periclitandis, experiundisque puerorum animis possuisse. [The Chaldeans alleged that they were forty or seventy thousand years in experiments to possess the souls of boys] —﻿Cicero ↩︎
-132. Druidae pecuniam mutuo accipiebant in posteriore vita reddituri. [The Druids accepted money from one another to be repaid in the next life.] —﻿Patricius, tom. 2, p. 9 ↩︎
-133. There was a notorious idiot (that is here described by the name and character of Whachum) who counterfeited a second part of *Hudibras*, as untowardly as Captain Po, who could not write himself, and yet made a shift to stand on the pillory for forging other men’s hands, as his fellow Whachum no doubt deserved; in whose abominable doggerel this story of Hudibras and a French mountebank at Brentford fair is as properly described. ↩︎
-134. The device of the vibration of a pendulum was intended to settle a certain measure of ells and yards, etc.
-
-===Chinese===
-
-Causa quare coelum non cadit (secundem Empedoclem) est velocitas sui motus.（天之所以不塌（据恩培多克勒），是因它转得够快。）——《亚里士多德〈论天〉卷二评注》 ↩︎
-128. Plato solem et lunam caeteris planetis inferiores esse putavit.（柏拉图以为日月低于其余行星。）——冈宁《宇宙志》卷一第11页 ↩︎
-129. Copernicus in Libris Revolutionem, deinde Reinholdus, post etiam Stadius mathematici nobiles perspicuis demonstrationibus docuerunt, solis apsida terris esse propiorem, quam Ptolemaei aetate duodecem partibus, i.e. uno et triginta terrae semidiameteris.（哥白尼于《天球运行论》中，继以莱因霍尔德，再有斯泰迪乌斯，皆以明晰之证教人：太阳的近地点比托勒密之世近了十二分，即三十一个地球半径。）——博丹《方法史》第455页 ↩︎
-130. Putat Cardanus, ab extrema cauda Halices seu Majoris Ursae omne magnum Imperium pendere.（卡尔达诺认为，一切大帝国的命脉皆悬于大熊星座尾梢。）——博丹《方法史》第325页 ↩︎
-131. Chaldaei jactant se quadringinta septuaginta annorum millia in periclitandis, experiundisque puerorum animis possuisse.（迦勒底人自夸，以数万年之期试验、探测孩童的心魂。）——西塞罗 ↩︎
-132. Druidae pecuniam mutuo accipiebant in posteriore vita reddituri.（德鲁伊之间借钱，言定来世偿还。）——帕特里齐乌斯卷二第9页 ↩︎
-133. 有个声名狼藉的蠢材（此处以"瓦彻姆"之名与行状描摹的正是他），拙劣地伪造了《休迪布拉斯》的续篇，其拙劣不亚于波上尉——那位大字不识，居然还能因伪造他人笔迹站上枷号台；他的同道瓦彻姆无疑也当此殊荣；在那部可憎的打油诗里，休迪布拉斯与布伦特福德集市上一个法国走江湖郎中的这段故事，被写得"恰如其分"。 ↩︎
-134.
-
-===Original===
-
-(that should have its foundation in nature) all the world over: for by swinging a weight at the end of a string, and calculating by the motion of the sun, or any star, how long the vibration would last, in proportion to the length of the string, and the weight of the pendulum, they thought to reduce it back again, and from any part of time to compute the exact length of any string that must necessarily vibrate into so much space of time; so that if a man should ask in China for a quarter of an hour of satin, or taffeta, they would know perfectly what it meant; and all mankind learn a new way to measure things, no more by the yard, foot or inch, but by the hour, quarter, and minute. ↩︎
-135. As the devil is the spiritual prince of darkness, so is the constable the secular, who governs the night with as great authority as his colleague, but far more imperiously. ↩︎
-136. Caligula was one of the emperors of Rome, son of Germanicus and Agrippina. He would needs pass for a god, and had the heads of the ancient statues of the gods taken off; and his own placed on in their stead; and used to stand between the statues of Castor and Pollux to be worshipped; and often bragged of lying with the moon. ↩︎
-137. Philtres were love potions, reported to be much in request in former ages; but our true knight-errant hero made use of no other but what his noble achievements by his sword produced. ↩︎
-138. Ordeal trials were, when supposed criminals, to discover their innocence, went over several red-hot coulter irons. These were generally such whose chastity was suspected, as the vestal virgins, etc. ↩︎
-139. The young Spaniards signalize their valour before the Spanish ladies at bull feasts, which often prove very hazardous, and sometimes fatal to them. It is performed by attacking of a wild bull, kept on purpose, and let loose at the combatant; and he that kills most, carries the laurel, and dwells highest in the ladies’ favour. ↩︎
-140. His exterior ears were gone before, and so out of danger; but by inward ears is here meant his conscience. ↩︎
-141. Stentrophon: A speaking trumpet, by which the voice may be heard at a great distance, very useful at sea. ↩︎
-142. This alludes to some abject lechers, who used to be disciplined with amorous lashes by their mistresses. ↩︎
-143.
-
-===Chinese===
-
-那以自然为根基、放之四海皆准的尺码；因为只要在绳端吊一重物摆动，依太阳或任一恒星之运行，算出摆动历时几何、与绳长摆重成何比例，便可倒推回去：由任意一段时长，算出任何一根恰好摆动这么久的绳子的确切长度；如此一来，倘有人在中国要买"一刻钟的缎子"或"一刻钟的塔夫绸"，店家也全然明白何意；全人类便学会一种新的度量法——不再论码、论尺、论寸，而是论时、论刻、论分。 ↩︎
-135. 魔鬼是属灵的黑暗之君，治安官则是属世的：他辖治黑夜的权威与同僚一般大，而专横犹有过之。 ↩︎
-136. 卡里古拉是罗马皇帝之一，日耳曼尼库斯与阿格里皮娜之子。他执意要被尊为神，命人砍下古神像的头颅，换上自己的，居中受拜；又常自夸曾与月亮相拥同眠。 ↩︎
-137. 迷魂药（Philtres）是情药，据说前几个世代风行一时；但我们这位真正的游侠英雄所用的，不过是他的剑与赫赫功业自产的另一种"药"。 ↩︎
-138. 神判法者，嫌疑犯为自证清白，赤足踏过数块烧红犁铧之谓也。受此判者多为贞操遭疑之人，如维斯塔贞女等。 ↩︎
-139. 西班牙的青年们在斗牛会上向贵妇们炫耀勇武；此戏常极凶险，有时竟致丧命：其法为攻杀一头专门豢养、临场放出的野牛；杀牛最多者独占桂冠，最受贵妇们青眼。 ↩︎
-140. 他外层的耳朵早先已经没了，倒脱了危险；此处的"内耳"，指的是他的良心。 ↩︎
-141. 扩音号（Stentrophon）：一种传声筒，声可致远，海上至为有用。 ↩︎
-142. 此语影射若干下贱的好色之徒，惯于领受情妇们"恩爱"的鞭笞。 ↩︎
-143.
-
-===Original===
-
-Hermes Trismegistus, an Egyptian Philosopher, and said to have lived Anno Mundi 2076, in the reign of Ninus, after Moses. He was a wonderful philosopher and proved that there was but one God, the creator of all things; and was the author of several most excellent and useful inventions. But those Hermetic men here mentioned, though the pretended sectators of this great man, are nothing else but a wild and extravagant sort of enthusiasts, who make a hodgepodge of religion and philosophy, and produce nothing but what is the object of every considering person’s contempt. ↩︎
-144. Potosi is a city of Peru, the mountains whereof afford great quantities of the finest silver in all the Indies. ↩︎
-145. Villainage was an ancient tenure, by which the tenants were obliged to perform the most abject and slavish services for their lords. ↩︎
-146. The Indian women, richly attired, are carried in a splendid and pompous machine to the funeral pile where the bodies of their deceased husbands are to be consumed, and there voluntarily throw themselves into it, and expire; and such as refuse, their virtue is ever after suspected, and they live in the utmost contempt. ↩︎
-147. It was the opinion of Pythagoras and his followers, that, the soul transmigrated (as they termed it) into all the diverse species of animals; and so was differently disposed and affected, according to their different natures and constitutions. ↩︎
-148. The Chinese men of quality, when their wives are brought to bed, are nursed and tended with as much care as women here, and are supplied with the best strengthening and nourishing diet, in order to qualify them for future services. ↩︎
-149. The Sirens according to the poets, were three sea-monsters, half women and half fish; their names were Parthenope, Lignea and Leucosia. Their usual residence was about the island of Sicily, where, by the charming melody of their voices, they used to detain those that heard them, and then transform them into some sort of brute animals. ↩︎
-150. Naturalists report, that if a male and female Mandrake lie near each other, there will often be heard a sort of murmuring noise. ↩︎
-151. The equinoctial divides the globe into north and south. ↩︎
-152. The Amazons were women of Scythia, of heroic and great achievements.
-
-===Chinese===
-
-赫尔墨斯·特里斯墨吉斯忒斯，埃及哲人，相传生于创世后2076年，尼努斯王之世，后于摩西。他是位奇才，证明了万物唯有一位造物上帝，并有若干极精妙有用的发明。但此处提到的那些"赫尔墨斯之徒"，虽自命这位伟人的宗传，实则不过一群狂放无稽的痴迷者，把宗教与哲学炖作一锅杂烩，端出来的东西，凡会思考之人无不嗤之以鼻。 ↩︎
-144. 波托西为秘鲁之城，其群山所出，乃全印度成色最佳之白银，量亦浩巨。 ↩︎
-145. 农奴制（Villainage）为一种古老的佃保制：佃户依制须为领主服最早贱、最奴性的劳役。 ↩︎
-146. 印度妇人盛装华服，被抬上一乘煊赫的轿舆，送至焚化亡夫的柴堆前，自愿投火而绝；如有不肯者，其贞德从此见疑，于极度的鄙夷中了其余生。 ↩︎
-147. 毕达哥拉斯及其门徒持此说：灵魂（用他们的话说）轮回转生入万类动物之身；并随各类动物之天禀体质，而有不同的气质与感受。 ↩︎
-148. 中国的士绅，其妻坐褥之时，本人亦如这边的产妇般受尽照料看护，享用最滋补强身的饮食，以便为日后的"效力"养精蓄锐。 ↩︎
-149. 据诗人们说，塞壬是三个海怪，半女半鱼；名帕耳忒诺佩、利格埃亚与琉科西娅。她们惯栖西西里岛左近，以歌喉之魅，羁留闻声之人，继而将他们变作某种畜生。 ↩︎
-150. 博物学家言：若将一雄一雌两株曼德拉草置于相近之处，常可闻一种咕哝之声。 ↩︎
-151. 赤道将地球分作南北两半。 ↩︎
-152. 亚马逊人乃斯基泰之女子，功业英武宏大。
-
-===Original===
-
-They suffered no men to live among them; but once every year used to have conversation with men, of the neighbouring countries, by which if they had a male child, they presently either killed or crippled it; but if a female, they brought it up to the use of arms, and burnt off one breast, leaving the other to suckle girls. ↩︎
-153. Diana’s nymphs, all of whom vowed perpetual virginity, and were much celebrated for the exact observation of their vow. ↩︎
-154. Lewkner’s Lane some years ago swarmed with notoriously lascivious and profligate strumpets. ↩︎
-155. Demanding the clergy of her belly, which, for the reasons aforesaid, is pleaded in excuse by those who take the liberty to oblige themselves and friends. ↩︎
-156. Two famous and valiant princes of this country; the one a Saxon, the other a Dane. ↩︎
-157. The Lapland Magi. The Laplanders are an idolatrous people, far north: and it is very credibly reported, by authors and persons that have travelled in their country, that they do perform things incredible by what is vulgarly called magic. ↩︎
-158. An allusion to cauterizing in apoplexies, etc. ↩︎
-159. The moon influences the tides, and predominates over all humid bodies; and persons distempered in mind are called lunatics. ↩︎
-160. The Centaurs were a people of Thessaly, and supposed to be the first managers of horses; and the neighbouring inhabitants never having seen any such thing before, fabulously reported them monsters, half men and half horses. ↩︎
-161. Sophi is at present the name of the kings of Persia, not superadded, as Pharaoh was to the kings of Egypt, but the name of the family itself, and religion of Hali; whose descendants by Fatimas, Muhammad’s daughter, took the name of Sophi. ↩︎
-162. Peccadillos were stiff pieces that went about the neck; and round about the shoulders, to pin the band, worn by persons nice in dressing; but his wooden one is a pillory. ↩︎
-163. Criminals, in their indictments, are charged with not having the fear of God before their eyes, but being led by the instigation of the devil. ↩︎
-164. When they return the excommunication into the Chancery, there is issued out a writ against the person. ↩︎
-165. Excommunication, which deprives men from being members of the visible church, and formally delivers them up to the devil. ↩︎
-166. An insect breeze.
-
-===Chinese===
-
-她们不容男子居于族中；唯每年一度与邻国男子相会，若产男婴，随即杀之或废之；若产女婴，则养之习武，并灼去一乳，留另一乳以哺女婴。 ↩︎
-153. 狄安娜麾下诸宁芙，个个立誓终身守贞，并以持誓严丝合缝而名著于世。 ↩︎
-154. 卢克纳巷，数年之前满是出了名的淫荡泼妇。 ↩︎
-155. 追索"腹中教士俸"——因上述缘故，凡在此给自己与亲友行方便者，皆援此为辩。 ↩︎
-156. 本国两位著名的勇武君主；一为撒克逊人，一为丹麦人。 ↩︎
-157. 拉普兰的玛戈斯。拉普兰人乃极北拜偶像之族：据游历其国者与诸家作者极可凭信的记载，他们能以俗所谓魔法，行骇人听闻之事。 ↩︎
-158. 暗指中风诸症之烧烙法。 ↩︎
-159. 月亮影响潮汐，统摄一切含湿之体；心智失度之人遂称"月痴"（lunatics）。 ↩︎
-160. 半人马原为色萨利一族，据云最早驯马乘马；邻邦之民前所未睹，遂讹传其为半人半马之怪。 ↩︎
-161. "索菲"今为波斯诸王之号，然其非如"法老"之于埃及诸王为外加尊称，乃是家族之本名，出于阿里之教；其后裔经由穆罕默德之女法蒂玛一系，遂以索菲为氏。 ↩︎
-162. "小罪片"（Peccadillos）是围于颈间、绕肩别住领饰的硬片，为讲究穿戴者所用；而他那副木头的，则是枷号台。 ↩︎
-163. 罪犯之起诉书，照例控其"目中无对上帝之敬畏，唯受魔鬼之煽惑所驱"。 ↩︎
-164. 绝罚文书缴回大法官厅后，即对本人签发拘状。 ↩︎
-165. 绝罚：褫夺人为有形教会肢体之资格，并正式将其交付魔鬼。 ↩︎
-166. 一阵虫豸之风。
-
-===Original===
-
-Breezes often bring along with them great quantities of insects, which some are of opinion, are generated from viscous exhalations in the air; but our Author makes them proceed from a cow’s dung, and afterwards become a plague to that whence it received its original. ↩︎
-167. The Magi were priests and philosophers among the Persians, entrusted with the government both civil and ecclesiastic, much addicted to the observation of the stars. Zoroaster is reported to be their first author. They had this custom amongst them, to preserve and continue their families by incestuous copulation with their own mothers. Some are of opinion, that the three wise men that came out of the East to worship our Saviour were some of these. ↩︎
-168. St. Michael, an archangel; mentioned in St. Jude’s Epistle, verse 9. ↩︎
-169. William Prynne, of Lincoln’s Inn, Esq. born at Swanswick, who styled himself Utter Barrister, a very warm person, and voluminous writer; and after the Restoration, keeper of the records in the Tower. ↩︎
-170. It is reported of the Dutch women, that making so great use of stoves, and often putting them under their petticoats, they engender a kind of ugly monster, which is called a Sooterkin. ↩︎
-171. At the building of the Tower of Babel, when God made the confusion of languages. ↩︎
-172. At Oliver’s death was a most furious tempest, such as had not been known in the memory of man, or hardly ever recorded to have been in this nation.
- This Sterry reported something ridiculously fabulous concerning Oliver, not unlike what Proculus did of Romulus. ↩︎
-173. After the Restoration, Oliver’s body was dug up, and his head set at the farther end of Westminster Hall, near which place there is an house of entertainment, which is commonly known by the name of Heaven. ↩︎
-174. A Roman senator, whose name was Proculus, and much beloved by Romulus, made oath before the senate, that this prince appeared to him after his death, and predicted the future grandeur of that city, promising to be protector of it; and expressly charged him, that he should be adored there under the name of Quirinus; and he had his temple on Mount Quirinale. ↩︎
-175.
-
-===Chinese===
-
-微风每挟大量虫豸而至；或谓此虫生于空气中的黏腻蒸气；但我们的作者谓其出自一堆牛粪，随后又化作瘟殃，降祸于其所自出的本源。 ↩︎
-167. 玛戈斯为波斯之祭司兼哲人，执政教两权，酷嗜观星。相传琐罗亚斯德为其初祖。其族有俗：与亲生之母乱伦相合，以传宗延族。或谓自东方来拜我救主的三博士，即此辈中人。 ↩︎
-168. 圣米迦勒，总领天使；见《犹大书》第9节。 ↩︎
-169. 林肯律师学院之威廉·普林内绅士，生于斯旺威克，自号"外席律师"；其人火气极旺，著述极富；王政复辟后任伦敦塔档案守官。 ↩︎
-170. 相传荷兰妇人因太贪炉火，常置火炉于裙下，遂生养出一种丑怪，名曰"苏特金"。 ↩︎
-171. 指建巴别塔、上帝变乱天下语言之时。 ↩︎
-172. 奥利弗死时天降狂飙暴雨，人所未睹，此邦史乘殆亦罕载。此位斯特里关于奥利弗所言，荒唐无稽，与普罗库卢斯之说罗慕路斯如出一辙。 ↩︎
-173. 王政复辟后，奥利弗之尸被掘出，首级悬于威斯敏斯特厅另一端；近彼处有一酒肆，俗呼"天堂"。 ↩︎
-174. 罗马元老普罗库卢斯，深得罗慕路斯宠眷；他在元老院起誓，谓此君死后曾向其显灵，预言该城将来之伟大，允为护佑；并明令嘱托，当在城中以"奎里努斯"之名受祀；奎里纳勒山有其庙焉。 ↩︎
-175.
-
-===Original===
-
-Oliver’s eldest son Richard was, by him before his death, declared his successor; and, by order of privy-council, proclaimed Lord Protector, and received the compliments of congratulation and condolence, at the same time, from the lord mayor and court of aldermen: and addresses were presented to him from all parts of the nation, promising to stand by him with their lives and fortunes. He summoned a parliament to meet at Westminster, which recognized him Lord Protector: yet, notwithstanding, Fleetwood, Desborough, and their partisans, managed affairs so, that he was obliged to resign. ↩︎
-176. John of Leyden, whose name was Buckhold, was a butcher of the same place, but a crafty, eloquent, and seditious fellow and one of those called Anabaptists. He went and set up at Munster, where, with Knipperdoling, and others of the same faction, they spread their abominable errors, and run about the streets in enthusiastical raptures, crying, “Repent and be baptized,” pronouncing dismal woes against all those that would not embrace their tenets. About the year 1533 they broke out into an open insurrection, and seized the palace and magazines, and grew so formidable that it was very dangerous for those who were not of their persuasion to dwell in Munster; but at length he and his associates being subdued and taken, he was executed at Munster, had his flesh pulled off by two executioners with red-hot pincers for the space of an hour, and then run through with a sword. ↩︎
-177. This was the famous E. of S. who was endued with a particular faculty of undermining and subverting all sorts of government. ↩︎
-178. The famous Lord Napier, of Scotland, the first inventor of logarithms, contrived also a set of square pieces, with numbers on them, made generally of ivory, (which perform arithmetical and geometrical calculations,) and are commonly called Napier’s Bones. ↩︎
-179. The great Colonel John Lilbourn, whose trial is so remarkable, and well known at this time. ↩︎
-180.
-
-===Chinese===
-
-奥利弗长子理查，于其父身故之前即被定为嗣君；奉枢密院令宣告为护国公，同时受伦敦市长与市政议会所上贺辞与唁辞；全国各地表忠来投，誓以性命财产相拥。他召集议会于威斯敏斯特，议会承认其为护国公：尽管如此，弗利特伍德、德斯伯勒及其党羽把持局面，终逼其退位。 ↩︎
-176. 莱顿的约翰，本名巴克霍尔德，当地一屠夫，然狡黠善辩、工于煽惑，属所谓再洗礼派。他赴明斯特安身，与尼珀多林克等同党散布可憎谬说，狂奔于市，高呼"悔改受洗"，对不奉其说者一概宣告凶祸。约1533年公然举兵，据宫殿军械库，势焰之大，非其同教者居明斯特几无宁日；然终与其党同被讨平就擒，在明斯特伏诛：两名刽子手以烧红铁钳撕其肉，历一时辰，而后一剑贯胸。 ↩︎
-177. 此即那位著名的"S. 伯爵"（E. of S.），天赋异禀，专擅暗算倾覆各种政体。 ↩︎
-178. 苏格兰著名的纳皮尔勋爵，对数之首创者，又制一套刻数方筹（多以象牙为之，可行算术几何之算），通称"纳皮尔算筹"。 ↩︎
-179. 伟大概·利尔本上校，其审判案轰动一时，至今为人熟知。 ↩︎
-180.
-
-===Original===
-
-After the Grecians had spent ten years in the siege of Troy, without the least prospect of success, they bethought of a stratagem, and made a wooden horse capable of containing a considerable number of armed men: this they filled with the choicest of their army, and then pretended to raise the siege; upon which the credulous Trojans made a breach in the walls of the city to bring in this fatal plunder; but when it was brought in, the enclosed heroes soon appeared, and surprising the city, the rest entered in at the breach. ↩︎
-181. That parliament used to have public fasts kept in St. Margaret’s church, Westminster, as is done to this present time. ↩︎
-182. It is reported of Muhammad the great impostor, that having built a mosque, the roof whereof was of loadstone, and ordering his corpse, when he was dead, to be put into an iron coffin, and brought into that place, the loadstone soon attracted it near the top, where it still hangs in the air.
- No less fabulous is what the legend says of Ignatius Loyola, that his zeal and devotion transported him so, that at his prayers he has been seen to be raised from the ground for some considerable time together. ↩︎
-183. Naturalists report, that snakes, serpents, etc. cast their skins every year. ↩︎
-184. It is said that in the Islands of the Orcades, in Scotland, there are trees which bear those barnacles, which dropping off into the water, receive life, and become those birds called Soland geese. ↩︎
-185. The poets feign the dog Cerberus, that is the porter of hell, to have three heads. ↩︎
-186. Two great factions in Italy, distinguished by those names, miserably distracted and wasted it about the year 1130. ↩︎
-187. Burton, Prynn, and Bastwick, three notorious ringleaders of the factious, just at the beginning of the late horrid rebellion. ↩︎
-188. Fisher’s Folly, was where Devonshire-Square now stands, and was a great place of consultation in those days. ↩︎
-189. Plato’s year, or the grand revolution of the entire machine of the world, was accounted 4,000 years. ↩︎
-190. General Fairfax, who was soon laid aside after he had done some of their drudgery for them. ↩︎
-191. Two ridiculous scribblers, that were often pestering the world with nonsense. ↩︎
-192. The one a brewer, the other a shoemaker, and both colonels in the rebels’ army. ↩︎
-193.
-
-===Chinese===
-
-希腊人攻特洛伊十年而胜算全无，乃设奇计，造一木马，可容武装之士甚众；填以军中精锐，佯为撤围；轻信之特洛伊人竟凿城墙开豁口，以此致命之卤获曳入城中；马既入城，伏藏之英雄旋即杀出，奇袭全城，余众自豁口涌入。 ↩︎
-181. 该议会惯于威斯敏斯特圣玛格丽特教堂守公共斋戒，至今犹然。 ↩︎
-182. 相传大骗子穆罕默德建一清真寺，顶以磁石筑成；又嘱死后遗骸置铁棺中抬入寺内；磁石旋将铁棺吸近穹顶，至今悬于半空。
- 圣传中关于伊格纳修·罗耀拉的另一桩亦不相上下：谓其热忱虔笃至于出神，祷祝之际，人见其离地悬空，历可观之时辰。 ↩︎
-183. 博物学家言，蛇虺之类岁岁蜕皮。 ↩︎
-184. 相传在苏格兰之奥克尼群岛，有树生藤壶，坠水得活，化为所谓塘鹅之鸟。 ↩︎
-185. 诗人虚构守地狱之犬刻耳柏洛斯具三首。 ↩︎
-186. 意大利两大党派，即以此二名相标者，约当1130年，使全境惨遭荼毒，凋敝不堪。 ↩︎
-187. 伯顿、普林与巴斯特威克，晚近那场骇人叛乱甫起时三个著名的祸首。 ↩︎
-188. "费舍尔的荒唐宫"，在今德文郡广场旧址，为当年聚议之要地。 ↩︎
-189. 柏拉图大年，即世界整体机器之巨轮运转，计四千年。 ↩︎
-190. 费尔法克斯将军，为他们当了几桩苦差之后，旋遭闲置。 ↩︎
-191. 两个可笑的涂鸦客，常以呓语搅扰世人。 ↩︎
-192. 一为酿酒商，一为鞋匠，皆叛军上校。 ↩︎
-193.
-
-===Original===
-
-This is an accurate description of the mob’s burning rumps upon the admission of the secluded members, in contempt of the Rump Parliament. ↩︎
-194. The hangman’s name at that time was Dun. ↩︎
-195. Cook acted as solicitor-general against King Charles the First at his trial; and afterwards received his just reward for the same. Pride, a colonel in the Parliament’s army. ↩︎
-196. Ignatius Loyola, the founder of the society of the Jesuits, was a gentleman of Biscay, in Spain, and bred a soldier; was at Pampelune when it was besieged by the French in the year 1521, and was so very lame in both feet, by the damage he sustained there, that he was forced to keep his bed. ↩︎
-197. Athanasius Kircher, a Jesuit, hath wrote largely on the Egyptian mystical learning. ↩︎
-198. The Egyptians represented their kings, (many of whose names were Ptolemy) under the hieroglyphic of a bee, dispensing honey to the good and virtuous, and having a sting for the wicked and dissolute. ↩︎
-199. Alluding to the vulgar opinion, that witches have their imps, or familiar spirits, that are employed in their diabolical practices, and suck private teats they have about them. ↩︎
-200. The Rosicrucians were a sect that appeared in Germany in the beginning of the 17th age. They are also called the enlightened, immortal, and invisible. They are a very enthusiastical sort of men, and hold many wild and extravagant opinions. ↩︎
-201. He used to preach, as if they might expect legions to drop down from heaven, for the propagation of the good old cause. ↩︎
-202. A most Reverend Prelate, A. B. of Y. who sided with the disaffected party. ↩︎
-203. The Romans highly honoured, and nobly rewarded, those persons that were instrumental in the preservation of the lives of their citizens, either in battle or otherwise. ↩︎
-204. The author compares the arbitrary actings of the ungovernable mob to the Sultan or Grand Signior, who very seldom fails to sacrifice any of his chief commanders, called Bassas, if they prove unsuccessful in battle. ↩︎
-205. Homer wrote a poem of the war between the mice and the frogs. ↩︎
-206. A story in Tasso, an Italian Poet, of a hero that gained his mistress by conquering her party. ↩︎
-207. Prideux, a justice of peace, a very pragmatical busy person in those times, and a mercenary and cruel magistrate, infamous for the following methods of getting of money among many others. ↩︎
-208.
-
-===Chinese===
-
-这是对乱民焚烧"残臀"以嘲弄"残臀议会"——于被逐议员获准复职之时——的精确写照。 ↩︎
-194. 那时的刽子手名叫"邓"。 ↩︎
-195. 库克在对查理一世的审判中任副检察长主控，事后亦为此得了应得的报偿。普赖德，议会军之上校。 ↩︎
-196. 耶稣会创立者伊格纳修·罗耀拉，西班牙比斯开之绅士，行伍出身；1521年法军围潘普洛纳时在城中，双足伤重致残，只得卧床。 ↩︎
-197. 阿塔纳修斯·基歇尔，耶稣会士，于埃及玄学著述甚富。 ↩︎
-198. 埃及人以蜜蜂之圣书字象其君王（其中多名托勒密者）：向善良贞正者施蜜，为邪恶放荡者备螫。 ↩︎
-199. 暗指俗见：巫妪豢有小鬼，即所谓"使魔"（familiar），供其邪术驱遣，并吮其身上私生的乳头。 ↩︎
-200. 玫瑰十字会为十七世纪初现于德国之一派。又称"受光者""不朽者""隐形者"。其人极狂热，多持荒诞不经之见。 ↩︎
-201. 他布道惯作此等语，仿佛只须坐待天军兵团自天而降，为那桩"古老的好事业"开疆拓土。 ↩︎
-202. 一位至可敬的高级教士，Y. 教区之 A. B.，附从于心怀怨望的一党。 ↩︎
-203. 罗马人极尊崇并厚赏于战场或其他场合救民命有功之人。 ↩︎
-204. 作者以此较失控乱民之横暴于苏丹或大君：凡统兵大将（号"帕夏"）战而不利，鲜有不遭其祭刀者。 ↩︎
-205. 荷马著有鼠蛙之战一诗。 ↩︎
-206. 意大利诗人塔索书中故事：一英雄以降服情娘之党而赢得情娘。 ↩︎
-207. 普里达克斯，治安法官，当年一个极好事的忙人，贪财而酷虐的法官，其敛财之法甚多，以下数端尤著恶名。
-208.
-
-===Original===
-
-There was a gaol for puny offenders. ↩︎
-209. He extorted money from those that kept shows. ↩︎
-210. John a Nokes, and John a Stiles, are two fictitious names made use of in stating cases of law only. ↩︎
-211. Bongey was a Franciscan, and lived towards the end of the thirteenth century, a doctor of divinity in Oxford; and a particular acquaintance of Friar Bacon’s. In that ignorant age, everything that seemed extraordinary was reputed magic; and so both Bacon and Bongey went under the imputation of studying the black art. Bongey also, publishing a treatise of *Natural Magic*, confirmed some well-meaning credulous people in this opinion; but it was altogether groundless; for Bongey was chosen provincial of his order, being a person of most excellent parts and piety. ↩︎
-212. Metaphysicians are of opinion, that angels and souls departed, being divested of all gross matter, understand each other’s sentiments by intuition, and consequently maintain a sort of conversation without the organs of speech. ↩︎
-213. In regard children are capable of being inhabitants of heaven, therefore it should not resent it as a crime to supply store of inhabitants for it. ↩︎
-214. Parthians are the inhabitants of a province in Persia: They were excellent horsemen, and very exquisite at their bows; and it is reported of them, that they generally slew more on their retreat than they did in the engagement. ↩︎
-215. One of the assembly of divines, very remarkable for the singularity of his beard. ↩︎
-216. When Romulus had built Rome, he made it an asylum, or place of refuge, for all malefactors, and others obnoxious to the laws to retire to; by which means it soon came to be very populous; but when he began to consider, that, without propagation, it would soon be destitute of inhabitants, he invented several fine shows, and invited the young Sabine women, then neighbours to them; and when they had them secure, they ravished them; from whence proceeded so numerous an offspring. ↩︎
-217. Alimony is an allowance that the law gives the woman for her separate maintenance upon living from her husband. That and death are reckoned the only separations in a married state. ↩︎
-218. The poets feign Cupid to have two sorts of arrows; the one tipped with gold, and the other with lead.
-
-===Chinese===
-
-有一座专为轻罪小犯设的班房。 ↩︎
-209. 他向摆摊卖艺者勒索钱财。 ↩︎
-210. "张三"（John a Nokes）与"李四"（John a Stiles），乃两个虚构人名，唯用于法律拟例。 ↩︎
-211. 邦吉为方济各会修士，生活于十三世纪末，牛津神学博士，培根修士之至交。彼蒙昧之世，凡出寻常之事一概目为魔法；培根与邦吉遂同负研习黑法之名。邦吉又以刊行《自然魔法》一论，令若干善意轻信者愈信此说；实则全属无稽：邦吉后当选为本会省会长，乃才德俱优之人。 ↩︎
-212. 形而上学家谓：天使与亡魂既脱尽粗重之质，即以直觉互喻其意，故无需言语器官而能相通。 ↩︎
-213. 念及孩童皆有资格作天国之居民，则为天国广储居民，便不当引为罪过。 ↩︎
-214. 帕提亚人居波斯一省：精于骑射，矢术尤神；相传其退兵时所杀，每多于接战之时。 ↩︎
-215. 神学家会议之一员，以胡须之奇而大著其名。 ↩︎
-216. 罗慕路斯建成罗马，辟为逋逃之薮，凡罪犯及其他见忌于法者皆可来归；罗马由是骤盛。继而转念：无生聚则人烟将尽，乃巧设诸般盛会，邀邻邦萨宾之少女；及入彀中，遂行抢夺——由此乃育如许之众。 ↩︎
-217. 赡养费（Alimony）者，法律于妻离夫而居时判给其自立生计之谓。人谓婚姻之内，唯此与死别方称分居。 ↩︎
-218. 诗人虚构丘比特有两种箭：一为金镞，一为铅镞。
-
-===Original===
-
-The golden always inspire and inflame love in the persons he wounds with them: but, on the contrary, the leaden create the utmost aversion and hatred. With the first of these he shot Apollo, and with the other Daphne, according to Ovid. ↩︎
-219. Prester John, an absolute prince, emperor of Abyssinia or Ethiopia. One of them is reported to have had seventy kings for his vassals, and so superb and arrogant, that none durst look upon him without his permission. ↩︎
-220. Joan of Arc, called also the Pucelle, or Maid of Orleans. She was born at the town of Damremi, on the Meuse, daughter of James de Arc, and Isabella Romée; and was bred up a shepherdess in the country. At the age of eighteen or twenty she pretended to an express commission from God to go to the relief of Orleans, then besieged by the English, and defended by John Compte de Dennis, and almost reduced to the last extremity. She went to the coronation of Charles the Seventh, when he was almost ruined. She knew that prince in the midst of his nobles; though meanly habited. The doctors of divinity, and members of parliament, openly declared that there was some thing supernatural in her conduct. She sent for a sword, which lay in the tomb of a knight, which was behind the great altar of the church of St. Katharine de Forbois, upon the blade of which the cross and flower-de-luces were engraven, which put the king in a very great surprise, in regard none besides himself knew of it. Upon this he sent her with the command of some troops, with which she relieved Orleans, and drove the English from it, defeated Talbot at the battle of Pattai, and recovered Champagne. At last she was unfortunately taken prisoner in a sally at Champagne in 1430, and tried for a witch or sorceress, condemned, and burnt in Rouen marketplace in May, 1430. ↩︎
-221. The Salique law is a law in France, whereby it is enacted, that no female shall inherit that crown. ↩︎
-
-===Chinese===
-
-金镞所伤，无不被爱情所燃所灼；铅镞则反是，激起极度的憎嫌与怨毒。据奥维德，他以金镞射中阿波罗，以铅镞射中达芙妮。 ↩︎
-219. 祭司王约翰，专制之君，阿比西尼亚（埃塞俄比亚）之帝。相传其中一位坐拥七十藩王，骄横绝伦，未经其许可，无人敢仰视其面。 ↩︎
-220. 贞德，又称"少女"（la Pucelle），奥尔良之少女。生于默兹河畔栋雷米，雅克·德·阿克与伊莎贝拉·罗梅之女，自幼牧羊乡间。年十八九，自诩奉上帝明谕，往解被英军围困、由约翰·德尼伯爵死守、几近山穷水尽的奥尔良。她赴查理七世的加冕礼——其时君主已濒绝境。她能在满殿贵胄之中认出衣饰寒素的君王。神学博士与议会议员公开宣称，其行止有超自然者在。她遣人取来一剑，剑藏于一骑士墓中，在圣卡特琳·德福尔布瓦教堂大祭坛之后；剑刃镌有十字与百合花——国王为之大骇，盖此事除其本人外无人知晓。于是拨兵马付之；她解奥尔良之围，逐英军于城外，于帕提会战破塔尔博特，收复香槟。1430年终在香槟一次突围中不幸被俘，以女巫或妖术之罪受审定谳，1430年5月焚于鲁昂市集。 ↩︎
-221. 萨利克法乃法兰西之法：女子不得继承王冠。 ↩︎
-
-## Glossary / 词汇表
-===Original===
-
-Adultery.
-Animals.
-Upside-down.
-Prophesying, fortune-telling.
-Wine from Bacharach, in Germany.
-A bundle of firewood.
-Arsonist or (literal or metaphorical) firebrand.
-An evil Spirit.
-Cheated.
-The 1st or 2nd of the month.
-A carriage with two wheels and a folding hood.
-A giraffe.
-An attack by night, during which the attackers wore shirts over their armour so they could recognise one another.
-Worse than a dog or a snake.
-The stocks.
-Pulled off the hoods.
-A caprice.
-Thrashing, beating.
-A stately or luxurious carriage.
-The stocks.
-Soup or gruel.
-White lead used as a cosmetic.
-Champagne wine.
-Cheated.
-A cheat’s victim.
-The elders and pastors of all the Presbyterian congregations in a district.
-To come together.
-Bows, curtseys.
-Construe, explain.
-Secret or illegal religious meetings.
-Conspiracies.
-A stool to which a malefactor (often an unfaithful wife) was tied, to be exposed to public ridicule, or ducked in a pond or river.
-The title of being a cur﻿—pun on “worship.”
-An ivory chair used as a mayor’s throne.
-That which wipes out or destroys.
-In English law an article which had caused a man’s death was ordered by the court to be a forfeited as a deodand (Ad Deodandum﻿—to be given to God). Before the reformation it or its value was given to the Church; afterwards to the local landowner.
-A stupefying drink made from the Indian thorn-apple fruit.
-A philosophical point of argument.
-No sooner said than done.
-To separate.
-A young page or squire.
-A slut.
-An Italian silver coin, worth about 6 shillings.
-Of the same kind.
-To explain the meaning of.
-On behalf of.
-A religious establishment not under the authority of the local bishop.
-Fitting.
-A woman under the protection of a husband (a legal term)
-Beat, whip.
-Make haste slowly.
-A whimsical or fantastic idea.
-A cartload.
-Loaded dice.
-The birds which the hero of a popular romance harnessed to take him to the moon.
-A caster of horoscopes.
-Divination by interpreting the patterns of lines drawn at random on the ground or on paper.
-A spear or halberd.
-A grenade.
-Grilled.
-Syphilis.
-Go on!﻿—said to a horse or as an expression of derision.
-A chain-mail shirt.
-Tasty things.
-A constable.
-A nonsense word used by jugglers, conjurers etc., hence, any kind of trick or dishonest dealing.
-Called, named.
-Wine from Hochheim, in Germany.
-Hourly.
-The hip.
-French Calvinists.
-The upper abdomen, between the breastbone and the navel.
-That is.
-
-===Chinese===
-
-通奸。
-
-动物。
-
-颠倒过来。
-
-预言，占卜。
-
-德国巴哈拉赫产的葡萄酒。
-
-一捆柴火。
-
-纵火犯，或（实指或比喻的）煽动之火。
-
-恶灵。
-
-受骗了。
-
-每月一日或二日。
-
-双轮折叠篷马车。
-
-长颈鹿。
-
-夜袭：袭击者将罩衫披在盔甲外面，以便彼此相认。
-
-比狗或蛇更坏。
-
-足枷。
-
-掀掉了兜帽。
-
-一时兴起的怪念头。
-
-痛打，抽打。
-
-豪华气派的马车。
-
-足枷。
-
-汤或粥。
-
-用作化妆品的铅白。
-
-香槟酒。
-
-受骗了。
-
-受骗上当的人。
-
-一地区内所有长老会众的长老与牧师。
-
-聚到一起。
-
-鞠躬，屈膝礼。
-
-诠释，解释。
-
-秘密或非法的宗教集会。
-
-阴谋。
-
-一种凳子：将罪犯（常为不贞的妻子）绑于其上示众受嘲，或按入池塘河水中浸水。
-
-“恶犬阁下”的头衔——与“ worship（尊崇）”谐音双关。
-
-市长宝座用的象牙椅。
-
-能抹除或毁灭之物。
-
-英国法律中，凡致人死亡的物件，法庭判其作为“献神物”没收（deodand，拉丁语 Ad Deodandum——献给上帝）。宗教改革前，该物或其价值交予教会；此后归当地领主。
-
-用印度曼陀罗果制的致醉饮料。
-
-一个哲学论点。
-
-说做就做。
-
-分开。
-
-年轻的侍童或侍从。
-
-懒婆娘，荡妇。
-
-一种意大利银币，约值六先令。
-
-同类的。
-
-解释含义。
-
-代表。
-
-不受当地主教管辖的宗教机构。
-
-相宜的。
-
-受丈夫保护的女子（法律术语）。
-
-打，鞭笞。
-
-缓缓地赶快。
-
-异想天开的念头。
-
-一车之量。
-
-灌铅的骰子。
-
-通俗传奇中主人公套上车、载他飞往月亮的那种鸟。
-
-占星排盘师。
-
-随手在地上或纸上画线、凭其纹样占卜之术。
-
-长矛或戟。
-
-手榴弹。
-
-烤焦的。
-
-梅毒。
-
-驾！——对马的吆喝，或用作嘲弄语。
-
-锁子甲。
-
-好吃的东西。
-
-治安警官。
-
-变戏法者、术士等念的咒语空词，引申指任何骗术或不老实的手腕。
-
-被称作，名为。
-
-德国霍赫海姆产的葡萄酒。
-
-每小时的。
-
-髋部。
-
-法国加尔文宗信徒。
-
-上腹部，胸骨与肚脐之间。
-
-即，那就是。
-
-===Original===
-
-The same.
-Inference, deduction.
-Thrown together in the same place.
-Naked.
-A thick head or blockhead.
-By God’s law.
-Heraldic term meaning, with a tongue of a particular colour e.g. langued gules﻿—with a red tongue.
-Thin, like a lath.
-A cloth of mixed wool and linen threads.
-A stick for holding a gunner’s match.
-A card game.
-Lunges.
-Ceremonials of ritual purification by washing.
-To stand surety for someone.
-A plant (deadly nightshade) or its extract, believed to cause insanity when taken.
-A kind of woman’s loose gown.
-A swallow or martin.
-The head.
-A spot or pustule.
-Wonderfully slow.
-With the teeth.
-A crab-louse.
-Bad tobacco.
-Nostril.
-A calf or cow.
-It is denied.
-A petty thief.
-With every sinew.
-Attack or fight against.
-The Orkneys.
-Large wallet.
-A thief.
-Equally.
-Passively homosexual.
-Total ruin.
-A short carbine or large pistol.
-Skirmish or quarrel.
-A term of endearment for a woman, “darling.”
-More than enough.
-Poetry.
-Poultry.
-A bedbug.
-Rich.
-A tax or payment due quarterly.
-So far as (it is)
-Verbal points or quibbles.
-Ramparts.
-Thinking creatures.
-A bishop’s white gown or surplice.
-Enough.
-Jump.
-To know the appearance of.
-Filthier seat.
-A token of ownership, formally handed over when property is sold.
-A venereal sore, chancre.
-A dirty, slovenly person.
-Barnacle geese (*Branta leucopsis*)
-A footman.
-Loud, as from a megaphone.
-A mixture of wine and grape juice.
-Beaten severely.
-Independently.
-A swoon.
-Arising from or of the nature of a synod﻿—a meeting of bishops etc. of the Anglican Church.
-So much of that gives so much of this = they are exactly the same.
-A male falcon.
-A kind of lute with two necks.
-In just as many words.
-Tripes.
-To trap.
-A set of 3 signs of the Zodiac at 120-degree angles to each other.
-A cough for a fart.
-By sail and oar.
-I came, I saw, I conquered.
-Universal.
-That is, viz.
-Argument, quarrelling.
-A mask or disguise.
-The sky.
-A ceremonial guard who cleared the way for a mayor or other official.
-A short sword.
-Named.
-Erst, formerly.
-
-===Chinese===
-
-同上。
-
-推论，演绎。
-
-混掷在同一处。
-
-赤身裸体。
-
-笨脑袋，木头人。
-
-凭上帝之法。
-
-纹章术语，指（兽形）舌头呈特定颜色，如 langued gules——红舌。
-
-薄如板条。
-
-羊毛与亚麻线混织的布。
-
-夹炮手火绳用的短棍。
-
-一种纸牌戏。
-
-冲刺，突刺。
-
-沐浴净身的仪式。
-
-为某人作保。
-
-一种植物（颠茄）或其提取物，据信服之令人癫狂。
-
-一种女式宽松长袍。
-
-燕子或岩燕。
-
-脑袋。
-
-斑点或脓疱。
-
-慢得出奇。
-
-用牙齿。
-
-阴虱。
-
-劣质烟草。
-
-鼻孔。
-
-牛犊或母牛。
-
-予以否认。
-
-小偷小摸。
-
-使尽全身筋肉。
-
-攻击，与……交战。
-
-奥克尼群岛。
-
-大行囊。
-
-贼。
-
-相等地。
-
-扮演雌方的男色对象。
-
-彻底毁灭。
-
-短卡宾枪或大号手枪。
-
-小冲突，口角。
-
-对女子的爱称，“亲爱的”。
-
-绰绰有余。
-
-诗歌。
-
-家禽。
-
-臭虫。
-
-富有的。
-
-按季缴纳的税或款项。
-
-就……而言。
-
-咬文嚼字，遁词。
-
-壁垒。
-
-会思考的生灵。
-
-主教的白袍或白色圣职外衣。
-
-足够。
-
-跳。
-
-认得……的模样。
-
-更肮脏的座位。
-
-所有权的凭证，变卖财产时正式移交。
-
-梅毒性溃疡，下疳。
-
-邋遢窝囊的人。
-
-白额黑雁（*Branta leucopsis*）。
-
-随行仆从。
-
-洪亮如扩音喇叭。
-
-葡萄酒与葡萄汁的混合物。
-
-被痛打。
-
-独立地。
-
-昏厥。
-
-出自宗教会议或具其性质的——即安立甘宗主教等人的会议。
-
-等量的那个产生等量的这个＝二者完全相同。
-
-雄隼。
-
-一种双颈的琉特琴。
-
-恰好用那么多字。
-
-肚肠，废话。
-
-设阱捕捉。
-
-黄道十二宫中彼此相距 120 度的三个星座。
-
-用咳嗽掩饰放屁。
-
-靠帆与桨。
-
-我来了，我见了，我征服了。
-
-普遍的。
-
-即，也就是。
-
-争辩，吵嚷。
-
-面具或伪装。
-
-天空。
-
-为市长或其他官员开道的仪仗卫队。
-
-短剑。
-
-名为。
-
-昔日，从前。
-
-## Part I / 第一部
-===Original===
-
-
-
-===Chinese===
-
-〔第一部〕
-
-## Part II / 第二部
-===Original===
-
-
-
-===Chinese===
-
-〔第二部〕
-
-## Part III / 第三部
-===Original===
-
-
-
-===Chinese===
-
-〔第三部〕
-
-## The Author’s Life / 作者生平
-===Original===
-
-Samuel Butler, the Author of this excellent Poem, was born in the Parish of Strensham, in the county of Worcester, and baptized there the 13th of Feb. 1612. His father, who was of the same name, was an honest country farmer, who had some small estate of his own, but rented a much greater of the Lord of the Manor where he lived. However, perceiving in this son an early inclination to learning, he made a shift to have him educated in the free-school at Worcester, under Mr. Henry Bright; where having passed the usual time, and being become an excellent school-scholar, he went for some little time to Cambridge, but was never matriculated into that University, his father’s abilities not being sufficient to be at the charge of an academical education; so that our Author returned soon into his native county, and became clerk to one Mr. Jefferys, of Earl’s-Croom, an eminent Justice of the Peace for that County, with whom he lived some years, in an easy and no contemptible service. Here by the indulgence of a kind master, he had sufficient leisure to apply himself to whatever learning his inclinations led him, which were chiefly history and poetry; to which, for his diversion, he joined music and painting; and I have seen some pictures, said to be of his drawing, which remained in that family; which I mention not for the excellency of them, but to satisfy the reader of his early inclinations to that noble art; for which also he was afterwards entirely beloved by Mr. Samuel Cooper, one of the most eminent painters of his time.
-He was after this recommended to that great encourager of learning, Elizabeth Countess of Kent, where he had not only the opportunity to consult all manner of learned books, but to converse also with that living library of learning, the great Mr. Selden.
-Our Author lived some time also with Sir Samuel Luke, who was of an ancient family in Bedfordshire but, to his dishonour, an eminent commander under the usurper Oliver Cromwell: and then it was, as I am informed, he composed this loyal Poem. For, though fate, more than choice, seems to have placed him in the service of a Knight so notorious, both in his person and politics, yet, by the rule of contraries, one may observe throughout his whole Poem, that he was most orthodox, both in his religion and loyalty.
-
-===Chinese===
-
-塞缪尔·巴特勒（Samuel Butler），这部杰作的作者，生于伍斯特郡斯特伦舍姆教区，并于 1612 年 2 月 13 日在那里受洗。他的父亲与他同名，是个诚实的乡下庄稼人，自家有些薄产，但主要租种所居庄园领主的田地。不过，见这孩子早早显出向学的志趣，他还是设法送他进了伍斯特的免费学校，师从亨利·布莱特（Henry Bright）先生；在那里修完通常的年限、成为一名出色的学生之后，他又去剑桥逗留了短短一阵，但始终未在那所大学注册——父亲的家底供不起大学教育的开销。于是我们的作者不久便回到本郡，给厄尔斯克鲁姆的杰弗里斯先生（Mr. Jefferys）当文书；杰弗里斯是该郡有名的治安法官。作者在他门下过了几年，差事清闲而不失体面。在这里，承蒙主人宽厚，他有充裕的闲暇随心研习学问，主要是历史与诗歌；消遣之余，又兼习音乐与绘画。我见过几幅据说是他手笔的画，还留在那家人手里；提这一点并非说画得多好，只想让读者知道他早年对这门高贵艺术的志趣；也正因如此，他后来深得塞缪尔·库珀先生（Mr. Samuel Cooper）——他那个时代最负盛名的画家之一——的钟爱。
-
-此后经人引荐，他投到学问的大赞助人肯特伯爵夫人伊丽莎白（Elizabeth, Countess of Kent）门下；在那里他不但有机会翻检各种学术书籍，还能与那座活的藏书楼、伟大的塞尔登先生（Mr. Selden）交谈。
-
-我们的作者还在塞缪尔·卢克爵士（Sir Samuel Luke）府上待过一段时间。卢克家是贝德福德郡的旧族，只是很不光彩，他是篡位者奥利弗·克伦威尔麾下的一员显赫将领；而据我所知，作者正是在那段时间写成这首效忠王室的讽诗的。因为，尽管把他安插在这样一位无论人品还是政见都声名狼藉的骑士门下，与其说是他自己的选择，不如说是命运的摆布，然而按照“相反相成”的道理，通读全诗便可看出：他在宗教和忠诚两方面都是最正统的。
-
-===Original===
-
-And I am the more induced to believe he wrote it about that time, because he had then the opportunity to converse with those living characters of rebellion, nonsense, and hypocrisy, which he so livelily and pathetically exposes throughout the whole work.
-After the restoration of King Charles II those who were at the helm, minding money more than merit, our Author found that verse in Juvenal to be exactly verified in himself:
-
-> Haud facile emergunt, quorum virtutibus obstat
-
-Res angusta domi:4
-
-And being endued with that innate modesty, which rarely finds promotion in princes’ courts. He became Secretary to Richard Earl of Carbury, Lord President of the Principality of Wales, who made him Steward of Ludlow-Castle, when the Court there was revived. About this time he married one Mrs. Herbert, a gentlewoman of a very good family, but no widow, as the Oxford Antiquary has reported; she had a competent fortune, but it was most of it unfortunately lost, by being put out on ill securities, so that it was of little advantage to him. He is reported by the Antiquary to have been Secretary to his Grace George Duke of Buckingham, when he was Chancellor to the University of Cambridge; but whether that be true or no, it is certain, the Duke had a great kindness for him, and was often a benefactor to him. But no man was a more generous friend to him, than that Mecaenas of all learned and witty men, Charles Lord Buckhurst, the late Earl of Dorset and Middlesex, who, being himself an excellent poet, knew how to set a just value upon the ingenious performances of others, and has often taken care privately to relieve and supply the necessities of those, whose modesty would endeavour to conceal them; of which our author was a signal instance, as several others have been, who are now living. In fine the integrity of his life, the acuteness of his wit, and easiness of his conversation, had rendered him most acceptable to all men; yet he prudently avoided a multiplicity of acquaintance, and wisely chose such only whom his discerning judgment could distinguish (as Mr. Cowley expresseth it)
-
-> From the great vulgar or the small.
-
-===Chinese===
-
-我之所以更倾向于相信他就是在那段时间写成此诗，是因为他当时正好得以同那些活生生的叛逆、荒唐与虚伪的角色朝夕相处，而全书中被他揭露得如此活灵活现、鞭辟入里的，正是这类人物。
-
-查理二世复辟之后，当政诸公眼里只有钱、没有才，我们的作者发觉尤维纳利斯的诗句恰恰应在自己身上：
-
-> 家境窘迫，纵有美德也难出头（Haud facile emergunt, quorum virtutibus obstat res angusta domi）：4
-
-他天赋谦退，而这种品格在君王的宫廷里向来难得晋升。他做了威尔士亲王封国枢密院院长卡伯里伯爵理查（Richard, Earl of Carbury）的秘书；勒德洛城堡复设宫廷时，伯爵委任他为城堡总管。大约在这时，他娶了赫伯特夫人（Mrs. Herbert），一位出身极好人家的淑女——并非如牛津那位古物家所传是个寡妇；她带来一份可观的财产，可惜其中大半投在不可靠的担保上折损了，于他几乎无所助益。据那位古物家说，他还当过剑桥大学校长白金汉公爵乔治殿下的秘书；此说真伪姑且不论，公爵确乎对他青眼有加，时常周济他。但对他最慷慨的朋友，莫过于那位一切才智之士的梅塞纳斯——查理·萨克赫斯特勋爵（Charles, Lord Buckhurst），即已故的多塞特与米德尔塞克斯伯爵：他自己就是出色的诗人，深知如何公允掂量别人的精妙之作，而且常常暗中接济、贴补那些因自谦而羞于告贫之人的窘迫；我们的作者便是一个显著的例子，如今在世的此类人物还有好几位。总之，他立身的端正、才思的敏锐、谈吐的随和，使他人人乐于亲近；但他谨慎地不广交游，只择那些凭他慧眼足以甄别的人为友（用考利先生的话说），
-
-> 既不属大俗人，也不属小俗人。
-
-===Original===
-
-And having thus lived to a good old age, admired by all, though personally known to few, he departed this life in the year 1680, and was buried at the charge of his good friend Mr. Longuevil, of the Temple, in the yard belonging to the church of St. Paul’s Covent-garden, at the west-end of the said yard, on the north side, under the wall of the said church, and under that wall which parts the yard from the common highway. And since he has no monument yet set up for him, give me leave to borrow his epitaph from that of Michael Drayton, the poet, as the author of Mr. Cowley’s has partly done before me:
-
-> And though no monument can claim
-
-To be the treasurer of thy name;
-
-This work, which ne’er will die, shall be
-
-An everlasting monument to thee.
-
-===Chinese===
-
-他就这样活到高寿，人人敬慕而少有人亲识，于 1680 年辞世，由他的好友、律师公会的朗厄维尔先生（Mr. Longuevil）出资安葬，葬在科文特花园圣保罗教堂附属墓地的西端、北侧，在该教堂的墙下、墓地与公共大道隔墙相接之处。既然至今还没有人给他立碑，请容我借用诗人迈克尔·德雷顿（Michael Drayton）的墓志铭来作他的墓志，正如考利先生墓志的作者在我之前已经部分做过的那样：
-
-> 纵然没有碑石敢自称
->
-> 是你声名的保管人；
->
-> 这部永不会死的作品，将是你
->
-> 一座永远的纪念碑。
-
 ### The Lady’s Answer to the Knight / 贵妇对骑士的回答
 ===Original===
 
@@ -46146,54 +44892,1308 @@ As if they were the better women.
 
 仿佛他们才是更好的女人。
 
-## To the Reader / 致读者
+## Glossary / 词汇表
 ===Original===
 
-*Poeta nascitur non fit*,1 is a sentence of as great truth as antiquity; it being most certain, that all the acquired learning imaginable is insufficient to complete a poet, without a natural genius and propensity to so noble and sublime an art. And we may, without offence, observe, that many very learned men, who have been ambitious to be thought poets, have only rendered themselves obnoxious to that satyrical inspiration our Author wittily invokes:
-
-> Which made them, though it were in spite
-
-Of nature and their stars, to write.
-
-On the one side some who have had very little human learning, but were endued with a large share of natural wit and parts, have become the most celebrated (Shakespeare, D’Avenant, etc.) poets of the age they lived in. But, as these last are, *Rarae aves in terris*, so, when the muses have not disdained the assistances of other arts and sciences, we are then blessed with those lasting monuments of wit and learning, which may justly claim a kind of eternity upon earth. And our author, had his modesty permitted him, might, with Horace, have said,
-
-> Exegi monumentum aere perennius:2
-
-Or, with Ovid,
-
-> Jamque opus exegi, quod nec Jovis ira, nec ignis,
-
-Nec poterit ferrum, nec edax abolere vetustas.3
+Adultery.
+Animals.
+Upside-down.
+Prophesying, fortune-telling.
+Wine from Bacharach, in Germany.
+A bundle of firewood.
+Arsonist or (literal or metaphorical) firebrand.
+An evil Spirit.
+Cheated.
+The 1st or 2nd of the month.
+A carriage with two wheels and a folding hood.
+A giraffe.
+An attack by night, during which the attackers wore shirts over their armour so they could recognise one another.
+Worse than a dog or a snake.
+The stocks.
+Pulled off the hoods.
+A caprice.
+Thrashing, beating.
+A stately or luxurious carriage.
+The stocks.
+Soup or gruel.
+White lead used as a cosmetic.
+Champagne wine.
+Cheated.
+A cheat’s victim.
+The elders and pastors of all the Presbyterian congregations in a district.
+To come together.
+Bows, curtseys.
+Construe, explain.
+Secret or illegal religious meetings.
+Conspiracies.
+A stool to which a malefactor (often an unfaithful wife) was tied, to be exposed to public ridicule, or ducked in a pond or river.
+The title of being a cur﻿—pun on “worship.”
+An ivory chair used as a mayor’s throne.
+That which wipes out or destroys.
+In English law an article which had caused a man’s death was ordered by the court to be a forfeited as a deodand (Ad Deodandum﻿—to be given to God). Before the reformation it or its value was given to the Church; afterwards to the local landowner.
+A stupefying drink made from the Indian thorn-apple fruit.
+A philosophical point of argument.
+No sooner said than done.
+To separate.
+A young page or squire.
+A slut.
+An Italian silver coin, worth about 6 shillings.
+Of the same kind.
+To explain the meaning of.
+On behalf of.
+A religious establishment not under the authority of the local bishop.
+Fitting.
+A woman under the protection of a husband (a legal term)
+Beat, whip.
+Make haste slowly.
+A whimsical or fantastic idea.
+A cartload.
+Loaded dice.
+The birds which the hero of a popular romance harnessed to take him to the moon.
+A caster of horoscopes.
+Divination by interpreting the patterns of lines drawn at random on the ground or on paper.
+A spear or halberd.
+A grenade.
+Grilled.
+Syphilis.
+Go on!﻿—said to a horse or as an expression of derision.
+A chain-mail shirt.
+Tasty things.
+A constable.
+A nonsense word used by jugglers, conjurers etc., hence, any kind of trick or dishonest dealing.
+Called, named.
+Wine from Hochheim, in Germany.
+Hourly.
+The hip.
+French Calvinists.
+The upper abdomen, between the breastbone and the navel.
+That is.
 
 ===Chinese===
 
-*Poeta nascitur non fit*（诗人是天生的，不是造就的）1，这句话古旧而极真；因为可以断言：若无对这门高贵崇高艺术的天才与天性，任凭怎样后天的博学，都不足以成就一个诗人。我们也不妨不指名地指出：许多极有学问的人一心想被当作诗人，结果只是招来了我们作者机智祈请的那种讽刺的灵感：
+通奸。
 
-> 那灵感叫他们违着天性
->
-> 和星宿，硬要写诗。
+动物。
 
-另一方面，另一些人几乎未曾受过多少人文教育，却天赋着丰厚的天然才情，反而成了他们那个时代最负盛名的诗人（莎士比亚、达文南特等）。但正如后者是 *Rarae aves in terris*（世上的珍禽），所以当缪斯们不鄙薄其他艺术与科学的辅助时，我们便得享那些才学与智慧的不朽纪念碑——它们尽可在人间自称一种永恒。我们的作者，若非谦逊所限，本可像贺拉斯一样说：
+颠倒过来。
 
-> Exegi monumentum aere perennius（我建成了一座比青铜更永久的纪念碑）2
+预言，占卜。
 
-或者像奥维德一样：
+德国巴哈拉赫产的葡萄酒。
 
-> Jamque opus exegi, quod nec Jovis ira, nec ignis, nec poterit ferrum, nec edax abolere vetustas（如今我完成了这件作品，朱庇特的雷霆、烈火、铁刃和吞噬一切的岁月都不能将它销毁）3
+一捆柴火。
+
+纵火犯，或（实指或比喻的）煽动之火。
+
+恶灵。
+
+受骗了。
+
+每月一日或二日。
+
+双轮折叠篷马车。
+
+长颈鹿。
+
+夜袭：袭击者将罩衫披在盔甲外面，以便彼此相认。
+
+比狗或蛇更坏。
+
+足枷。
+
+掀掉了兜帽。
+
+一时兴起的怪念头。
+
+痛打，抽打。
+
+豪华气派的马车。
+
+足枷。
+
+汤或粥。
+
+用作化妆品的铅白。
+
+香槟酒。
+
+受骗了。
+
+受骗上当的人。
+
+一地区内所有长老会众的长老与牧师。
+
+聚到一起。
+
+鞠躬，屈膝礼。
+
+诠释，解释。
+
+秘密或非法的宗教集会。
+
+阴谋。
+
+一种凳子：将罪犯（常为不贞的妻子）绑于其上示众受嘲，或按入池塘河水中浸水。
+
+“恶犬阁下”的头衔——与“ worship（尊崇）”谐音双关。
+
+市长宝座用的象牙椅。
+
+能抹除或毁灭之物。
+
+英国法律中，凡致人死亡的物件，法庭判其作为“献神物”没收（deodand，拉丁语 Ad Deodandum——献给上帝）。宗教改革前，该物或其价值交予教会；此后归当地领主。
+
+用印度曼陀罗果制的致醉饮料。
+
+一个哲学论点。
+
+说做就做。
+
+分开。
+
+年轻的侍童或侍从。
+
+懒婆娘，荡妇。
+
+一种意大利银币，约值六先令。
+
+同类的。
+
+解释含义。
+
+代表。
+
+不受当地主教管辖的宗教机构。
+
+相宜的。
+
+受丈夫保护的女子（法律术语）。
+
+打，鞭笞。
+
+缓缓地赶快。
+
+异想天开的念头。
+
+一车之量。
+
+灌铅的骰子。
+
+通俗传奇中主人公套上车、载他飞往月亮的那种鸟。
+
+占星排盘师。
+
+随手在地上或纸上画线、凭其纹样占卜之术。
+
+长矛或戟。
+
+手榴弹。
+
+烤焦的。
+
+梅毒。
+
+驾！——对马的吆喝，或用作嘲弄语。
+
+锁子甲。
+
+好吃的东西。
+
+治安警官。
+
+变戏法者、术士等念的咒语空词，引申指任何骗术或不老实的手腕。
+
+被称作，名为。
+
+德国霍赫海姆产的葡萄酒。
+
+每小时的。
+
+髋部。
+
+法国加尔文宗信徒。
+
+上腹部，胸骨与肚脐之间。
+
+即，那就是。
 
 ===Original===
 
-The Author of this celebrated Poem was of this his last composition: for although he had not the happiness of an academical education, as some affirm, if may be perceived, throughout his whole Poem, that he had read much, and was very well accomplished in the most useful parts of human learning.
-Rapin (in his reflections) speaking of the necessary qualities belonging to a poet, tells us, he must have a genius extraordinary; great natural gifts; a wit just, fruitful, piercing, solid, and universal; an understanding clear and distinct; an imagination neat and pleasant; an elevation of soul, that depends not only on art or study, but is purely the gift of heaven, which must be sustained by a lively sense and vivacity; judgment to consider wisely of things, and vivacity for the beautiful expression of them, etc.
-Now, how justly this character is due to our Author, we leave to the impartial reader, and those of nicer judgment, who had the happiness to be more intimately acquainted with him.
-The reputation of this incomparable Poem is so thoroughly established in the world, that it would be superfluous, if not impertinent, to endeavour any panegyric upon it. King Charles II whom the judicious part of mankind will readily acknowledge to be a sovereign judge of wit, was so great an admirer of it, that he would often pleasantly quote it in his conversation. However, since most men have a curiosity to have some account of such anonymous authors, whose compositions have been eminent for wit or learning, we have, for their information, subjoined a short Life of the Author.
+The same.
+Inference, deduction.
+Thrown together in the same place.
+Naked.
+A thick head or blockhead.
+By God’s law.
+Heraldic term meaning, with a tongue of a particular colour e.g. langued gules﻿—with a red tongue.
+Thin, like a lath.
+A cloth of mixed wool and linen threads.
+A stick for holding a gunner’s match.
+A card game.
+Lunges.
+Ceremonials of ritual purification by washing.
+To stand surety for someone.
+A plant (deadly nightshade) or its extract, believed to cause insanity when taken.
+A kind of woman’s loose gown.
+A swallow or martin.
+The head.
+A spot or pustule.
+Wonderfully slow.
+With the teeth.
+A crab-louse.
+Bad tobacco.
+Nostril.
+A calf or cow.
+It is denied.
+A petty thief.
+With every sinew.
+Attack or fight against.
+The Orkneys.
+Large wallet.
+A thief.
+Equally.
+Passively homosexual.
+Total ruin.
+A short carbine or large pistol.
+Skirmish or quarrel.
+A term of endearment for a woman, “darling.”
+More than enough.
+Poetry.
+Poultry.
+A bedbug.
+Rich.
+A tax or payment due quarterly.
+So far as (it is)
+Verbal points or quibbles.
+Ramparts.
+Thinking creatures.
+A bishop’s white gown or surplice.
+Enough.
+Jump.
+To know the appearance of.
+Filthier seat.
+A token of ownership, formally handed over when property is sold.
+A venereal sore, chancre.
+A dirty, slovenly person.
+Barnacle geese (*Branta leucopsis*)
+A footman.
+Loud, as from a megaphone.
+A mixture of wine and grape juice.
+Beaten severely.
+Independently.
+A swoon.
+Arising from or of the nature of a synod﻿—a meeting of bishops etc. of the Anglican Church.
+So much of that gives so much of this = they are exactly the same.
+A male falcon.
+A kind of lute with two necks.
+In just as many words.
+Tripes.
+To trap.
+A set of 3 signs of the Zodiac at 120-degree angles to each other.
+A cough for a fart.
+By sail and oar.
+I came, I saw, I conquered.
+Universal.
+That is, viz.
+Argument, quarrelling.
+A mask or disguise.
+The sky.
+A ceremonial guard who cleared the way for a mayor or other official.
+A short sword.
+Named.
+Erst, formerly.
 
 ===Chinese===
 
-这部名诗的作者正属于最后这一类：因为尽管如某些人所言，他未曾有幸受大学教育，但通读全诗便可察觉，他读书极多，在人文之学最有用的各门上都有极好的修养。
+同上。
 
-拉潘（在其《反思录》中）谈到诗人必备的素质时告诉我们：他必须有超凡的天才；深厚的天然禀赋；一种公正、丰饶、犀利、扎实而通达的才智；清晰明澈的理解力；纯净可喜的想象力；一种灵魂的昂扬——它不单靠艺术或研习，而纯是上天的恩赐，还须有活跃的感受力和生气来支撑；有对事物深思熟虑的判断力，又有把它们漂亮表达出来的生气，等等。
+推论，演绎。
 
-至于这份赞辞用在我们的作者身上何等公允，我们留给公正的读者，以及那些有幸与他过从较密、眼光更精的评判者。
+混掷在同一处。
 
-这部无与伦比的诗的声誉早已在世上确立，再对它作任何颂扬，不说冒失，至少也是多余。查理二世国王——有识见的人们都乐于承认他是才智的最高裁判——就极爱此诗，常常在谈笑间信口援引。不过，既然多数人都好奇想知道这类匿名作者的来历——他们的作品以才智或学问著称——我们便为满足这份好奇心，附上了作者的一篇小传。
+赤身裸体。
+
+笨脑袋，木头人。
+
+凭上帝之法。
+
+纹章术语，指（兽形）舌头呈特定颜色，如 langued gules——红舌。
+
+薄如板条。
+
+羊毛与亚麻线混织的布。
+
+夹炮手火绳用的短棍。
+
+一种纸牌戏。
+
+冲刺，突刺。
+
+沐浴净身的仪式。
+
+为某人作保。
+
+一种植物（颠茄）或其提取物，据信服之令人癫狂。
+
+一种女式宽松长袍。
+
+燕子或岩燕。
+
+脑袋。
+
+斑点或脓疱。
+
+慢得出奇。
+
+用牙齿。
+
+阴虱。
+
+劣质烟草。
+
+鼻孔。
+
+牛犊或母牛。
+
+予以否认。
+
+小偷小摸。
+
+使尽全身筋肉。
+
+攻击，与……交战。
+
+奥克尼群岛。
+
+大行囊。
+
+贼。
+
+相等地。
+
+扮演雌方的男色对象。
+
+彻底毁灭。
+
+短卡宾枪或大号手枪。
+
+小冲突，口角。
+
+对女子的爱称，“亲爱的”。
+
+绰绰有余。
+
+诗歌。
+
+家禽。
+
+臭虫。
+
+富有的。
+
+按季缴纳的税或款项。
+
+就……而言。
+
+咬文嚼字，遁词。
+
+壁垒。
+
+会思考的生灵。
+
+主教的白袍或白色圣职外衣。
+
+足够。
+
+跳。
+
+认得……的模样。
+
+更肮脏的座位。
+
+所有权的凭证，变卖财产时正式移交。
+
+梅毒性溃疡，下疳。
+
+邋遢窝囊的人。
+
+白额黑雁（*Branta leucopsis*）。
+
+随行仆从。
+
+洪亮如扩音喇叭。
+
+葡萄酒与葡萄汁的混合物。
+
+被痛打。
+
+独立地。
+
+昏厥。
+
+出自宗教会议或具其性质的——即安立甘宗主教等人的会议。
+
+等量的那个产生等量的这个＝二者完全相同。
+
+雄隼。
+
+一种双颈的琉特琴。
+
+恰好用那么多字。
+
+肚肠，废话。
+
+设阱捕捉。
+
+黄道十二宫中彼此相距 120 度的三个星座。
+
+用咳嗽掩饰放屁。
+
+靠帆与桨。
+
+我来了，我见了，我征服了。
+
+普遍的。
+
+即，也就是。
+
+争辩，吵嚷。
+
+面具或伪装。
+
+天空。
+
+为市长或其他官员开道的仪仗卫队。
+
+短剑。
+
+名为。
+
+昔日，从前。
+
+## Endnotes / 尾注
+===Original===
+
+1. Poets are born, not made. ↩︎
+2. I have raised a memorial more lasting than bronze. ↩︎
+3. For I have raised a work which neither the rage of Jupiter,
+
+Nor fire, nor iron, nor consuming age can destroy.
+
+↩︎
+4. They do not easily rise whose virtues are held back by the
+
+straitened circumstances of their home
+
+↩︎
+5. Dudgeon. Who made the alterations in the last Edition of this poem I know not, but they are certainly sometimes for the worse; and I cannot believe the Author would have changed a word so proper in that place as dudgeon for that of fury, as it is in the last Edition. To take in dudgeon, is inwardly to resent some injury or affront; a sort of grumbling in the gizzard, and what is previous to actual fury. ↩︎
+6. Bind over to the Sessions as being a Justice of the Peace in his County, as well as Colonel of a Regiment of Foot in the Parliament’s army, and a committeeman. ↩︎
+7. Montaigne, in his Essays, supposes his cat thought him a fool, for losing his time in playing with her. ↩︎
+8. Here again is an alteration without any amendment; for the following lines,
+
+And truly, so he was, perhaps,
+
+Not as a proselyte, but for claps,
+
+Are thus changed:
+
+And truly so, perhaps, he was;
+
+’Tis many a pious Christian’s case.
+
+The Heathens had an odd opinion, and have a strange reason why Moses imposed the law of circumcision on the Jews, which, how untrue soever, I will give the learned reader an account of without translation, as I find it in the annotations upon Horace, wrote by my worthy and learned friend Mr. William Baxter, the great restorer of the ancient and promoter of modern learning.
+
+Curtis; quia pellicula imminuti sunt; quia Moses Rex Judaeorum, cujus Legibus reguntur, negligentia —﻿—﻿— medicinaliter exsectus est, et ne soles esset notabi omnes circumcidi voluit. Vet. Schol. Vocem —﻿—﻿— qua inscitia Librarii exciderat reposuimus ex conjectura, uti et medicinaliter exsectus pro medicinalis effectus quae nihil erant. Quis miretur ejusmodi convicia homini Epicureo atque Pagano excidisse? Jure igitur Henrico Glareano Diaboli Organum videtur. Etiam Satyra Quinta haec habet: Constat omnia miracula certa ratione fieri, de quibus Epicurei prudentissime disputant.
+ Hor. Sat. 9. Sermon. Lib. i
+
+===Chinese===
+
+1. 诗人是天生的，不是造出来的。 ↩︎
+2. 我立起了一座比青铜更经久的纪念碑。 ↩︎
+3. 因为我造起了一部作品，朱庇特的震怒、
+
+烈火、刀剑，乃至吞噬一切的岁月，都无法将它毁掉。
+
+ ↩︎
+4. 家境窘困拖住了德行的人，不容易出头 ↩︎
+5. Dudgeon（愠怒）。我不晓得是谁在这首诗的末版里作的改动，但有些改动确实越改越糟；我不信作者会把那个位置上如此贴切的 dudgeon 一词，换成末版的 fury。"Take in dudgeon"意为内心暗记某种伤害或冒犯；好比鸡嗉子里咕噜咕噜地憋火，是真正暴怒之前的那一道。 ↩︎
+6. 作为本郡治安法官具结押交季审法庭——他同时是议会军的一名步兵团上校，兼委员会委员。 ↩︎
+7. 蒙田在《随笔集》里猜想，他的猫准把他当成了傻瓜——竟把工夫浪费在陪它玩上。 ↩︎
+8. 这又是一处改而不善的改动；因为下面两行：
+
+And truly, so he was, perhaps,
+Not as a proselyte, but for claps,
+
+（说真的，他或许真是如此；／不为皈依，只为治花柳）
+被改成了：
+
+And truly so, perhaps, he was;
+'Tis many a pious Christian's case.
+
+（说真的，他或许真是如此；／多少虔诚的基督徒也有同样的隐情。）
+异教徒们有个古怪的看法，还对摩西为何给犹太人立割礼之律有一套离奇的理由；不管它多么不实，我且照原样、不加翻译，把它的原委奉告博学的读者——此语见于《贺拉斯评注》，出自我敬爱的博学友人威廉·巴克斯特先生之手，他是古学的伟大复兴者，也是今学的推进者。
+
+Curtis; quia pellicula imminuti sunt; quia Moses Rex Judaeorum, cujus Legibus reguntur, negligentia ——— medicinaliter exsectus est, et ne soles esset notabi omnes circumcidi voluit. Vet. Schol. Vocem ——— qua inscitia Librarii exciderat reposuimus ex conjectura, uti et medicinaliter exsectus pro medicinalis effectus quae nihil erant. Quis miretur ejusmodi convicia homini Epicureo atque Pagano excidisse? Jure igitur Henrico Glareano Diaboli Organum videtur. Etiam Satyra Quinta haec habet: Constat omnia miracula certa ratione fieri, de quibus Epicurei prudentissime disputant.
+ Hor. Sat. 9. Sermon. Lib. i
+
+===Original===
+
+↩︎
+9. Analytic is a part of logic, that teaches to decline and construe reason, as grammar does words. ↩︎
+10. A confusion of languages, such as some of our modern virtuosi used to express themselves in. ↩︎
+11. Cerberus; a name which poets give a dog with three heads, which they feigned doorkeeper of hell, that caressed the unfortunate souls sent thither, and devoured them that would get out again; yet Hercules tied him up, and made him follow. This dog with three heads denotes the past, the present, and the time to come; which receive, and, as it were, devour all things. Hercules got the better of him, which shows that heroic actions are always victorious over time, because they are present in the memory of posterity. ↩︎
+12. Demosthenes, who is said to have had a defect in his pronunciation, which he cured by using to speak with little stones in his mouth. ↩︎
+13. Tycho Brahe was an eminent Danish mathematician. Quer. in Collier’s Dictionary, or elsewhere. ↩︎
+14. Sceptic. Pyrrho was the chief of the sceptic Philosophers, and was at first, as Apollodorus saith, a painter, then became the hearer of Driso, and at last the disciple of Anaxagoras, whom he followed into India, to see the Gymnosophists. He pretended that men did nothing but by custom; there was neither honesty nor dishonesty, justice nor injustice, good nor evil. He was very solitary, lived to be ninety years old, was highly esteemed in his country, and created chief priest. He lived in the time of Epicurus and Theophrastus, about the 120th Olympiad. His followers were called Phyrrhonians; besides which they were named the Ephecticks and Aphoreticks, but more generally sceptics. This sect made their chiefest good to consist in a sedateness of mind, exempt from all passions; in regulating their opinions, and moderating their passions, which they called Ataxia and Metriopathia; and in suspending their judgment in regard of good and evil, truth or falsehood, which they called Epechi. Sextus Empiricus, who lived in the second century, under the Emperor Antoninus Pius, writ ten books against the mathematicians or astrologers, and three of the Phyrrhonian opinion. The word is derived from the Greek σκέπτομαι, quod est, *considerare*, *speculare*. ↩︎
+15.
+
+===Chinese===
+
+↩︎
+9. 解析法是逻辑学的一部分，教人如何对"道理"变格与句读，正如语法之于字词。 ↩︎
+10. 一种语言的杂拌儿，我们某些当代的"博学君子"惯用这种腔调表意。 ↩︎
+11. 刻耳柏洛斯；诗人们给一条三头狗起的名字，并虚构它看守地狱之门：对被打发去的倒霉鬼曲意逢迎，把想逃出来的吞下肚去；可赫剌克勒斯还是把它捆住牵走了。这条三头狗喻指过去、现在与将来，三者收纳——也可说吞噬——万事万物。赫剌克勒斯降伏了它，足见英雄的功业永远胜过时间，因为它们活在后人的记忆里。 ↩︎
+12. 德摩斯梯尼，据说天生吐字有缺陷，靠含着小石子练习讲话才治好。 ↩︎
+13. 第谷·布拉赫是丹麦著名数学家。请查《科利尔词典》或其他辞书。 ↩︎
+14. 怀疑论者（Sceptic）。皮浪是怀疑派哲学家的翘楚，据阿波罗多罗斯说，他起先是个画家，继而在德里索门下听讲，终成阿那克萨戈拉的弟子，并随他远赴印度拜谒"裸形智者"。他声称人事全凭习惯：无所谓诚实与不诚实、正义与不义、善与恶。他极为孤僻，享年九十，在本邦深受敬重，还被推为大祭司。他与伊壁鸠鲁、泰奥弗拉斯托斯同时，约当第120届奥林匹克赛会之期。其追随者称皮浪派；此外还有"悬断派"（Ephecticks）与"搁置派"（Aphoreticks）之名，而以怀疑派通称。这一派把至善置于心灵的静定，超脱一切激情；置于节制意见、节制情欲，他们称之为 Ataxia 与 Metriopathia；置于对善恶真假悬置判断，称之为 Epechi。塞克斯都·恩披里柯生活于二世纪安东尼努斯·庇护帝之世，著有十卷驳数学家（即占星家）之书、三卷论皮浪派学说之书。此词源自希腊文 σκέπτομαι，意即*细察*（considerare）、*观照*（speculare）。 ↩︎
+15.
+
+===Original===
+
+The old philosophers thought to extract notions out of natural things, as chymists do spirits and essences; and, when they had refined them into the nicest subtleties, gave them as insignificant names as those operators do their extractions: But (as Seneca says) the subtler things are they are but the nearer to nothing. So are all their definitions of things by acts the nearer to nonsense. ↩︎
+16. Some authors have mistaken truth for a real thing, when it is nothing but a right method of putting those notions or images of things (in the understanding of man) into the same and order that their originals hold in nature, and therefore Aristotle says Unumquodque sicut habet secundum esse, ita se habet secundum veritatem. Met. L. ii. [As everything has a secondary essence, therefore it has a secondary truth] ↩︎
+17. Some report in Nova Zembla, and Greenland, mens’ words are wont to be frozen in the air, and at the thaw may heard. ↩︎
+18. Here again is another alteration of three or lines, as I think, for the worse.
+ Some specific epithets were added to the title of some famous doctors, as Angelicus, Irrefragabilis, Subtilis, [Angelic, Unopposable, Discriminating] etc. Vide Vossi Etymolog. Baillet Jugemens de Scavans, & Possevin’s Apparatus ↩︎
+19. Thomas Aquinas, a Dominican friar, was born in 1224, and studied at Cologne and Paris. He new-modelled the school divinity, and was therefore called the Angelic Doctor, and Eagle of Divines. The most illustrious persons of his time were ambitious of his friendship, and put a high value on his merits, so that they offered him bishoprics, which he refused with as much ardour as others seek after them. He died in the fiftieth year of his age, and was canonized by Pope John XII. We have his works in eighteen volumes, several times printed.
+ Johannes Dunscotas was a very learned man, who lived about the end of the thirteenth and beginning of the fourteenth century. The English and Scotch strive which of them shall have the honour of his birth. The English say, he was born in Northumberland: the Scots alledge he was born at Duns, in the Mers, the neighbouring county to Northumberland, and hence was called Dunscotas. Moreri, Buchanan, and other Scotch historians, are of this opinion, and for proof cite his epitaph:
+
+Scotia me genuit, Anglia suscepit,
+
+Gallia edocuit, Germania tenet.
+
+Scotland bore me, England reared me,
+
+===Chinese===
+
+旧时哲学家们想把"理念"从自然物里萃取出来，好比化学家蒸馏精气；待把理念提炼到至精至微，便给它们起上与那些蒸馏师给馏出物起的同样无意义的名字。可（如塞内加所言）事物越精微，便越接近于无。所以他们那套以"行为"界定事物的定义，也就越接近胡言。 ↩︎
+16. 有些作者误把真理当成一件实在之物，其实它不过是一种正当的安放之法：把（人心中的）事物理念或影像，安放得与其在自然中的原型同一次序、同一状态。所以亚里士多德说：Unumquodque sicut habet secundum esse, ita se habet secundum veritatem.（每一事物有怎样的存在，便有怎样的真理。）《形而上学》卷二。 ↩︎
+17. 据说在新地岛和格陵兰，人的话语会在半空冻住，化冻时才听得见。 ↩︎
+18. 这又是一处改动，约有三四行，我以为改坏了。
+ 旧时给几位著名博士的头衔加有特定尊号，如"天使博士"（Angelicus）、"无可辩驳博士"（Irrefragabilis）、"精细博士"（Subtilis）等。参见沃西乌斯《词源学》、巴耶《学者评传》、波塞维诺《学识装备》。 ↩︎
+19. 托马斯·阿奎那，多明我会修士，生于1224年，求学于科隆与巴黎。他重塑了经院神学，故称"天使博士"、"神学家之鹰"。当时最显赫的人物都以结交为荣，对其才德评价极高，以致愿以主教之位相许；而他辞谢的热切，不下于旁人钻营的热切。他五十岁上去世，被教皇约翰二十二世封圣。其著作十八卷，屡经刊印。
+ 约翰·邓斯·司各脱是一位极有学问的人，生活于十三世纪末、十四世纪初。英格兰人与苏格兰人争夺他出生地的荣誉。英格兰人说他生于诺森伯兰；苏格兰人则坚称他生于邓斯——与诺森伯兰毗邻的马尔斯郡的一个地方，"邓斯·司各脱"之名即由此而来。莫雷里、布坎南等苏格兰史家皆持此说，并引其墓志为证：
+
+Scotia me genuit, Anglia suscepit,
+Gallia edocuit, Germania tenet.
+
+（苏格兰生我，英格兰养我，）
+
+===Original===
+
+France instructed me, Germany kept me.
+
+He died at Cologne, November 8, 1308. In the Supplement to Dr. Cave’s *Historia Literaria*, he is said to be extraordinary learned in physics, metaphysics, mathematics, and astronomy; that his fame was so great when at Oxford, that 30,000 scholars came thither to hear his lectures: that when at Paris, his arguments and authority carried it for the immaculate conception of the Blessed Virgin; so that they appointed a festival on that account, and would admit us scholars to degrees but such as were of this mind. He was a great opposer of Thomas Aquinas’s doctrine; and, for being a very acute logician, was called Doctor Subtilis; [Discriminating (or, literally, Slender) Teacher] which was the reason also, that an old punster always called him the Lathy Doctor. ↩︎
+20. Sorbon was the first and most considerable college of the university of Paris, founded in time reign of St. Lewis, by Robert Sorbon, which name is sometimes given to the whole University of Paris, which was founded, about the year 741, by Charlemagne, at the persuasion of the learned Alcuinus, who was one of the first professors there; since which time it has been very famous. This college has been rebuilt with an extraordinary magnificence, at the charge of Cardinal Richlieu, and contains lodgings for thirty-six doctors, who are called the Society of Sorbon. Those which are received among them before they have received their doctor’s degree are only said to be of the Hospitality of Sorbon. Claud. Hemeraus de Acad. Paris. Spondan in Annal. ↩︎
+21. There is nothing more ridiculous than the various opinions of authors about the seat of Paradise. Sir Walter Raleigh has taken a great deal of pains to collect them, in the beginning of his *History of the World*; where those, who are unsatisfied, may be fully informed. ↩︎
+22. Goropius Becanus endeavours to prove that High Dutch was the language that Adam and Eve spoke in Paradise. ↩︎
+23. Adam and Eve being made, and not conceived and formed in the womb had no navels, as some learned men have supposed, because they had no need of them. ↩︎
+24. Music is said to be invented by Pythagoras, who first found out the proportion of notes from the sounds of hammers upon an anvil. ↩︎
+25. Muhammad had a tame dove, that used to pick seeds out of his ear that it might be thought to whisper and inspire him.
+
+===Chinese===
+
+（法兰西教我，德意志留我。）
+
+他于1308年11月8日卒于科隆。卡夫博士《文学史》补编说他于物理学、形而上学、数学、天文学淹博非常；在牛津执教时名声之大，竟致三万学子负笈听讲；在巴黎时，凭其论证与威望，使"圣母无染原罪"之说获判成立，为此特设节庆，并规定不持此说的学者不得授学位。他是托马斯·阿奎那学说的死对头；又因逻辑精微无比，人称"精细博士"（Doctor Subtilis）——也因此之故，一位老牌的打趣专家总管他叫"瘦杆博士"。 ↩︎
+20. 索邦是巴黎大学最早也最显赫的学院，建于圣路易王之世，创办人为罗贝尔·德·索邦；此名有时也用于指称整个巴黎大学。该大学约于741年由查理曼大帝听从博学的阿尔昆之劝而创立，阿尔昆即该校最早的教授之一；自此声誉不衰。此学院后由黎塞留红衣主教斥资重建，壮丽非凡，内设三十六位博士的居所，即所谓"索邦学社"；未得博士学位而先入社者，仅称"索邦客卿"。见克劳德·赫梅吕《巴黎学院考》、斯庞达《编年史》。 ↩︎
+21. 世上再没有比各家作者关于乐园方位的高论更可笑的了。沃尔特·雷利爵士在《世界史》卷首不辞辛苦广为搜集；尚不餍足者，尽可在彼处看个饱。 ↩︎
+22. 戈罗皮乌斯·贝卡努斯力图证明，亚当夏娃在乐园里讲的正是高地德语。 ↩︎
+23. 亚当夏娃是造出来的，并非在母腹中受孕成形，故而如某些学者所推想，他们没有肚脐——因为无须。 ↩︎
+24. 相传音乐为毕达哥拉斯所发明，他从铁锤敲砧的声响里首先悟出音符的比例。 ↩︎
+25. 穆罕默德养过一只驯鸽，惯于从他耳朵里啄食谷粒，好教人以为鸽子在向他低语、向他启示。
+
+===Original===
+
+His ass was so intimate with him, that the Muhammadans believed it carried him to heaven, and stays there with him to bring him back again. ↩︎
+26. He made a vow never to cut his beard until the Parliament had subdued the King; of which order of fanatic votaries there were many in those times. ↩︎
+27. Taliacotius was an Italian surgeon, that found out a way to repair lost and decayed noses. This Taliacotius was chief surgeon to the Great Duke of Tuscany, and wrote a treatise, *De Curtis Membris*, [Of Cutoff Parts] which he dedicates to his great master wherein he not only declares the models of his wonderful operations in restoring of lost members, but gives you cuts of the very instruments and ligatures he made use of therein; from hence our Author (*cum poetica licentia*) has taken his simile. ↩︎
+28. Aeneas was the son of Anchises and Venus; a Trojan, who, after long travels, came to Italy, and after the death of his father-in-law, Latinus, was made king of Latium, and reigned three years. His story is too long to insert here, and therefore I refer you to Virgil’s *Aeneids*. Troy being laid in ashes, he took his aged father Anchises upon his back, and rescued him from his enemies. But being too solicitous for his son and household gods, he lost his wife Creusa; which Mr. Dryden, in his excellent translation, thus expresseth:
+
+Haste my dear father (’tis no time to wait,)
+
+And load my shoulders with a willing freight.
+
+Whate’er befalls, your life shall be my care;
+
+One death, or one deliv’rance, we will share.
+
+My hand shall lead our little son; and you,
+
+My faithful consort, shall our steps pursue.
+
+===Chinese===
+
+他的驴与他亲昵无比，穆斯林们相信那驴驮他上了天，至今还在天上候着，好再驮他回来。 ↩︎
+26. 他曾立誓：议会一日不制服国王，便一日不剃须；当年这类狂热的许愿者大有人在。 ↩︎
+27. 塔利亚科齐乌斯是意大利外科医生，发明了修补残鼻之法。这位塔利亚科齐乌斯是托斯卡纳大公的首席外科医生，著有一部《论截断之肢体》（*De Curtis Membris*），题献给他的主公；书中不仅陈述他修补残缺肢体的种种奇妙手术的样式，还附有他所用器械与结扎法的图样；我们的作者（*凭诗家特许*）的譬喻即取材于此。 ↩︎
+28. 埃涅阿斯是安喀塞斯与维纳斯之子，特洛伊人；历经长久漂泊抵达意大利，岳父拉提努斯死后受立为拉丁姆王，在位三年。他的故事太长，此处不能备载，请径参维吉尔《埃涅阿斯纪》。特洛伊化作灰烬时，他把年迈的父亲安喀塞斯驮上背，从敌手中救出；只因过于挂念儿子与家神，反把妻子克列乌莎丢了；此事德莱顿先生在其出色的译本中是这样写的：
+
+"快，亲爱的父亲（此刻不是耽搁的时候），
+把甘愿的行装压上我的肩头。
+无论遭逢什么，您的性命由我照看；
+同死同生，一同得救。
+小儿子我亲手牵引；而你，
+我忠实的妻，请随我们的脚步。"
+
+===Original===
+
+↩︎
+29. Who this Arthur was and whether any ever reigned in Britain, has been doubted heretofore, and is by some to this very day. However, the history of him, which makes him one of the nine worthies of the world, is a subject, sufficient for the Poet to be pleasant upon. ↩︎
+30. The capital city of New Castile, in Spain, with an archbishopric and primacy. It was very famous, amongst other things, for tempering the best metal for swords, as Damascus was, and perhaps may be still. ↩︎
+31. Oliver Cromwell and Colonel Pride had been both brewers. ↩︎
+32. Julius Caesar had a horse with feet like a man’s. Utebatur equo insigni; pedibus prope humanis, et in modum digitorum ungulis fissis. [He rode a horse with this distinction; it had feet like a man’s, having the hooves split like toes] —﻿Suet., in Jul. Cap. 61 ↩︎
+33. Dido, Queen of Carthage, who bought as much land as she could compass with an ox’s hide, which she cut into small thongs, and cheated the owner of so much ground as served her to build Carthage upon. ↩︎
+34. Aeneas, whom Virgil reports to use a golden bough for a pass to hell; and tailors call that place hell where they put all they steal. ↩︎
+35. Read the great *Geographical Dictionary*, under that word. ↩︎
+36. Talisman is a device to destroy any sort of vermin, by casting their images in metal, in a precise minute, when the stars are perfectly inclined to do them all the mischief they can. This has been experienced by some modern virtuosi upon rats, mice, and fleas, and found (as they affirm) to produce the effect with admirable success.
+ Raymund Lully interprets cabal, out of the Arabic, to signify *Scientia superabundans*; which his commentator, Cornelius Agrippa, by over-magnifying, has rendered a very superfluous foppery. ↩︎
+37. The author of *Magia Ademica* endeavours to prove the learning of the ancient Magi to be derived from that knowledge which God himself taught Adam in Paradise before the fall. ↩︎
+38. The intelligible world is a kind of Terra Del Fuego, or *Psittacorum Regio* [Land of Parrots], etc. discovered only by the philosophers, of which they talk, like parrots, what they do not understand. ↩︎
+39. No nation in the world is more addicted to this occult philosophy than the wild Irish are, as appears by the whole practice of their lives; of which see Camden in his description of Ireland. ↩︎
+40.
+
+===Chinese===
+
+29. 这位亚瑟究竟是谁、不列颠是否真有过这样一位在位之王，从前就有人疑，至今也仍有疑者。然而那段把他列为世界九杰之一的亚瑟史，对诗人说来已是足够有趣的题目。 ↩︎
+30. 西班牙新卡斯蒂利亚首府，设大主教区与首席主教权。它素以炼铸最上乘剑钢著称，堪与大马士革齐名，兴许至今犹然。 ↩︎
+31. 奥利弗·克伦威尔与普赖德上校都当过酿酒商。 ↩︎
+32. 尤利乌斯·凯撒有一匹马，蹄如人足。Utebatur equo insigni; pedibus prope humanis, et in modum digitorum ungulis fissis.（他乘一匹非凡之马；马足几近人足，蹄子如脚趾般分瓣。）——苏维托尼乌斯《神圣尤利乌斯传》第61章 ↩︎
+33. 迦太基女王狄多，买下了一块一张牛皮围得起的土地；她将牛皮切成细条，从原主手里诓得了足以兴筑迦太基的一片地。 ↩︎
+34. 维吉尔笔下的埃涅阿斯以金枝为地狱通行证；而裁缝们管他们窝藏偷来布料的地方也叫"地狱"。 ↩︎
+35. 请查《大地名词典》该词条。 ↩︎
+36. 护符（Talisman）是一种除灭各类害虫的装置：趁星辰恰对它们满怀恶意、极欲荼毒的那一刻，把它们的形象铸入金属。据几位近代博学之士在鼠、鼷与跳蚤身上的实验，（他们言之凿凿）功效惊人。
+ 雷蒙德·柳立自阿拉伯语释"卡巴拉"（cabal）为"盈溢之学"（*Scientia superabundans*）；其评注者科内利乌斯·阿格里帕又将其愈捧愈高，末了捧成一种顶顶多余的浮华。 ↩︎
+37. 《亚当魔法》的作者力图证明，古玛戈斯之学源自上帝在人类堕落之前、于乐园中亲授亚当的知识。 ↩︎
+38. "理知世界"乃是一种火地岛，或曰"鹦鹉之邦"（*Psittacorum Regio*）之类，唯哲学家方能"发现"；他们在那里学舌般讲着自己也不解的话。 ↩︎
+39. 世上没有哪个民族比蛮荒的爱尔兰人更沉迷此道，其生活的全部实践可以为证；参见卡姆登《爱尔兰志》。 ↩︎
+40.
+
+===Original===
+
+They who would know more of Sir Cornelius Agrippa, here meant, may consult the *Great Dictionary*. ↩︎
+41. *Anthroposophus* is only a compound Greek word, which signifies a man that is wise in the knowledge of men, as is used by some anonymous author to conceal his true name.
+ Dr. Floud was a sort of an English Rosy-crucian, whose works are extant, and as intelligible as those of Jacob Behmen. ↩︎
+42. The fraternity of the Rosy-crucians is very like the sect of the ancient Gnostici, who called themselves so from the excellent learning they pretended to, although they were really the most ridiculous sots of mankind.
+ Vere Adeptus is one that has commenced in their fanatic extravagance. ↩︎
+43. This Vickars was a man of as great interest and authority in the late Reformation as Pryn or Withers, and as able a poet. He translated Virgil’s *Aeneids* into as horrible travesty in earnest, as the French Scaroon did in burlesque, and was only outdone in his way by the politic author of Oceana. ↩︎
+44. This speech is set down as it was delivered by the Knight, in his own words: But since it is below the gravity of heroical poetry to admit of humour, but all men are obliged to speak wisely alike, and too much of so extravagant a folly would become tedious and impertinent, the rest of his harangues have only his sense expressed in other words, unless in some few places, where his own words could not be so well avoided. ↩︎
+45. Cynarctomachy signifies no thing in the world but a fight between dogs and bears; though both the learned and ignorant agree that in such words very great knowledge is contained: and our Knight, as one, or both, of these, was of the same opinion. ↩︎
+46. Averruncate: Another of the same kind, which, though it appear ever so learned and profound, means nothing else but the weeding of corn. ↩︎
+47. *The History of the White Elephant and the Monkey’s Tooth*, which the Indians adored, is written by Mons. le Blanc. This monkey’s tooth was taken by the Portuguese from those that worshipped it; and though they offered a vast ransom for it, yet the Christians were persuaded by their priests rather to burn it. But as soon as the fire was kindled, all the people present were not able to endure the horrible stink that came from it, as if the fire had been made of the same ingredients with which seamen use to compose that kind of granados which they call stinkards.
+
+===Chinese===
+
+欲知此处所指科内利乌斯·阿格里帕爵士其详者，请查《大词典》。 ↩︎
+41. "人智学者"（*Anthroposophus*）不过是一个希腊复合词，指精通人性之学的人；某位匿名作者以之隐匿真名。
+ 弗路德博士算得上英国式的玫瑰十字会士，其著作俱在，其通晓程度亦与雅各布·伯梅的著作相若。 ↩︎
+42. 玫瑰十字兄弟会与古时的"诺斯替派"（Gnostici）极为相似：他们以此自号，自诩学识超绝，其实全人类里数他们最可笑。
+ "真传者"（Vere Adeptus）即在其狂热放诞中修成正果之人。 ↩︎
+43. 这位维卡斯在晚近的"改革"中，权势与名望不亚于普林或威瑟斯，诗才亦不相上下。他把维吉尔的《埃涅阿斯纪》正儿八经译成了一部同样骇人的"惨剧诗"——法国的斯卡龙好歹存心戏仿，他却是当真；在这条路上唯一胜过他的，是《大洋国》那位深谋远虑的作者。 ↩︎
+44. 这篇言辞一依骑士亲口原话记录：但英雄史诗端着架子也容不得诙谐，人人都有义务同样睿智地发言，而这种狂谬绝伦的傻话写得太满便成赘疣。故他此后的几番长篇大论，只存其意而另铸字面，唯寥寥数处他本人的措辞实在避不开，方照录原文。 ↩︎
+45. "犬熊之战"（Cynarctomachy）在世上除"狗与熊相斗"外别无他义；然而博学的与不学的一样认定，这样的词里必蕴大学问；我们的骑士身为其中一员（或身兼二者），亦持此见。 ↩︎
+46. "剪除"（Averruncate）：又一个同类词，任它显得多么高深莫测，意思不过是给庄稼除草。 ↩︎
+47. 印度人供奉的白象与猴牙，其事载于勒布朗先生的著作。那颗猴牙后被葡萄牙人从供奉者手中夺去；教徒们愿出巨资赎回，基督徒们却听信教士之言，宁可烧掉它。可火方点燃，在场众人便被那股恶臭熏得无处容身，仿佛那把火用的正是水手们调制"臭弹"的那路材料。
+
+===Original===
+
+↩︎
+48. *Boute-feus* is a French word, and therefore it were uncivil to suppose any English person (especially of quality) ignorant of it, or so ill-bred as to need an exposition. ↩︎
+49. Mamaluke is the name of the militia of the Sultans of Egypt. It signified a servant or soldier. They were commonly captives taken from amongst the Christians, and instructed in military discipline, and did not marry. Their power was great; for besides that the Sultans were chosen out of their body, they disposed of the most important offices of the kingdom. They were formidable about 200 years; ’till at last Selim, Sultan of the Turks, routed them, and killed their Sultan, near Aleppo, 1516, and so put an end to the empire of Mamalukes, which had lasted 267 years.
+ No question but the rhyme to Mamaluke was meant Sir Samuel Luke, of whom in the preface. ↩︎
+50. Our English proverbs are not impertinent to this purpose:
+
+He that woos a maid, must seldom come in her sight:
+
+But he that woos a Widow, must woo her day and night.
+
+He that woos a maid, must feign, lie, and flatter:
+
+But he that woos a widow, must down with his breeches, and at her.
+
+===Chinese===
+
+↩︎
+48. *Boute-feus*（纵火者）是个法语词；因此，若设想哪位英国人（尤其体面人）不识此词、或教养差到需要人讲解，未免失礼。 ↩︎
+49. 马穆鲁克是埃及诸苏丹禁军之名，义为仆从或兵。他们多为自基督徒中掳来的俘虏，受军训而成，且不婚娶。其权势极大：苏丹不但从他们中间选立，王国的要职也由他们分派。他们煊赫约两百年，至1516年，土耳其苏丹塞利姆在阿勒颇附近将其击溃，杀其苏丹，遂终结了延续二百六十七年的马穆鲁克帝国。
+ 不消说，与 Mamaluke 押韵所影射的，正是塞缪尔·卢克爵士，见序言。 ↩︎
+50. 我们的英语谚语正合此用：
+
+求姑娘，须少往她眼前凑；
+但求寡妇，须昼夜缠个不休。
+求姑娘，须装样、撒谎、灌迷汤；
+但求寡妇，须撩起裤裆，直捣当场。
+
+===Original===
+
+This proverb being somewhat immodest, Mr. Ray says he would not have inserted it in his collection, but that he met with it in a little book, entitled the *Quakers’ Spiritual Court Proclaimed*; written by Nathaniel Smith, student in Physic; wherein the author mentions it as counsel given him by Hilkiah Bedford, an eminent Quaker in London, who would have had him to have married a rich widow, in whose house he lodged. In case he could get her, this Nathaniel Smith had promised Hilkiah a chamber gratis. The whole narrative is worth the reading. ↩︎
+51. *Tullulation* and *succussation* are only Latin words for ambling and trotting; though I believe both were natural amongst the old Romans; since I never read they made use of the trammel or any other art, to pace their horses. ↩︎
+52. The American Indians call a great bird they have, with a white head, a penguin, which signifies the same thing in the British tongue: from whence (with other words of the same kind) some authors have endeavoured to prove, that the Americans are originally derived from the Britons. ↩︎
+53. Pharsalia is a city of Thessaly, famous for the battle won by Julius Caesar against Pompey the Great, in the neighbouring plains, in the 607th year of Rome, of which read Lucan’s *Pharsalia*. ↩︎
+54. Chiron, a Centaur, son to Saturn and Phillyris, living in the mountains, where, being much given to hunting, he became very knowing in the virtues of plants and one of the most famous physicians of his time. He imparted his skill to Aesculapius and was afterwards Apollo’s governor, until being wounded by Hercules, and desiring to die, Jupiter placed him in heaven, where he forms the sign of Sagittarius or the Archer. ↩︎
+55. The whole history of this ancient ceremony you may read at large in Dr. Plot’s *History of Staffordshire*, under the town Tutbury. ↩︎
+56. For the history of Pegu, read Mandelsa and Olearius’s *Travels*. ↩︎
+57. Paris Garden, in Southwark, took its name from the possessor. ↩︎
+58. Promethean fire.
+
+===Chinese===
+
+此谚稍嫌不雅，雷先生说他本不肯收进集子，只因在一本题为《贵格会灵界法庭宣示录》的小书里撞见了它——作者为习医的纳撒尼尔·史密斯；作者说这话是伦敦一位显赫的贵格会徒希尔基亚·贝德福德劝他的，那位想撮合他娶下他寄宿其家的有钱寡妇。事若办成，这位纳撒尼尔·史密斯曾允诺白送希尔基亚一间屋子。全篇纪事值得一读。 ↩︎
+51. *Tullulation* 与 *succussation* 不过是"溜蹄"与"小跑"的拉丁叫法；不过我相信两样在古罗马人那里皆是天生就会，因为我从未读到他们用束缚带或任何技艺来调教马步。 ↩︎
+52. 美洲印第安人把他们那里一种白头巨鸟称作 penguin，这词在不列颠语里义同：于是有作者以这个词（连同另一些同类的词）力证美洲人源出不列颠人。 ↩︎
+53. 法萨卢斯是色萨利之城，因尤利乌斯·凯撒在城郊平原大破庞培大帝的会战而闻名，时当罗马建城607年；其事详见卢坎《法萨利亚》。 ↩︎
+54. 喀戎，半人马，萨图恩与菲吕里斯之子；栖居山中，因酷嗜狩猎，遂深谙草木药性，为其时最著名的医者之一。他将医术传于阿斯克勒庇俄斯，后为阿波罗之师；后被赫剌克勒斯误伤，但求一死，朱庇特乃置诸天上，成射手座即弓手之象。 ↩︎
+55. 这一古老仪式的完整始末，可详读普洛特博士《斯塔福德郡志》图特伯里条。 ↩︎
+56. 勃固史事，请读曼德尔萨与奥列阿里乌斯《行纪》。 ↩︎
+57. 萨瑟克的"巴黎园"得名于其领主。 ↩︎
+58. 普罗米修斯之火。
+
+===Original===
+
+Prometheus was the son of Iapetus, and brother of Atlas, concerning whom the poets have feigned, that having first formed men of the earth and water, he stole fire from heaven to put life into them; and that having thereby displeased Jupiter, he commanded Vulcan to tie him to mount Caucasus with iron chains, and that a vulture should prey upon his liver continually: but the truth of the story is, that Prometheus was an astrologer, and constant in observing the stars upon that mountain; and, that, among other things, he found the art of making fire, either by the means of a flint, or by contracting the sunbeams in a glass. Bochart will have Magog, in the Scripture, to be the Prometheus of the Pagans.
+ He here and before sarcastically derides those who were great admirers of the sympathetic powder and weapon salve, which were in great repute in those days, and much promoted by the great Sir Kenelm Digby, who wrote a treatise *ex professo* on that subject, and, I believe, thought what he wrote to be true, which since has been almost exploded out of the world. ↩︎
+59. Cossacks are a people that live near Poland. This name was given them for their extraordinary nimbleness; for *cosa*, or *kosa*, in the Polish tongue, signifies a goat. He that would know more of them, may read Le Laboreur and Thuldenus. ↩︎
+60. This custom of the Huns is described by Ammianus Marcellinus, Hunni semicruda cujusvis Pecoris carne vescuntur, quasi inter femora sua et equorum terga subsertam, calefacient brevi. p. 686. [The Huns stoutheartedly eat half-raw meat, which is warned briefly by being held between their thighs and their horses’ backs.] ↩︎
+61. The Story in Le Blanc, of a bear that married a king’s daughter, is no more strange than many others, in most travellers, that pass with allowance; for if they should write nothing but what is possible, or probable, they might appear to have lost their labour, and observed nothing but what they might have done as well at home. ↩︎
+62. Roger Bacon and Merlin. See *Collier’s Dictionary*. ↩︎
+63. Two notorious women; the last was known here by the name of Moll Cutpurse. ↩︎
+64. Penthesile, Queen of the Amazons, succeeded Orythia. She carried succours to the Trojans, and after having given noble proofs of her bravery, was killed by Achilles. Pliny saith, it was she that invented the battle-axe.
+
+===Chinese===
+
+普罗米修斯是伊阿佩托斯之子、阿特拉斯之弟。诗人们虚构他先以泥水造人，复自天上盗火赋人以生命；因此触怒朱庇特，朱庇特命伏尔甘以铁链锁其身于高加索山，并遣一鹫日夜啄食其肝。而故事的真相是：普罗米修斯乃星占学家，常年在山上观星；除其他发现外，他寻得取火之术——或击燧石，或以玻璃聚日光。博夏特则认定《圣经》中的玛各即异教徒的普罗米修斯。
+ 作者此处及前文，皆在讥刺那些"同情粉"与"武器膏"的崇拜者——那两样在当日声望极高，复得显赫的肯内尔姆·迪格比爵士力挺；他就此题著有专论，我相信他落笔时是当真的，虽然此道如今几乎已被逐出人间。 ↩︎
+59. 哥萨克是居波兰附近的一族。其名得自超乎寻常的迅捷，因波兰语中 cosa 或 kosa 意为山羊。欲知其详，可读勒拉布尔与图尔登努斯。 ↩︎
+60. 匈奴人的这一风俗，阿米阿努斯·马尔切利努斯记之：Hunni semicruda cujusvis Pecoris carne vescuntur, quasi inter femora sua et equorum terga subsertam, calefacient brevi.（匈奴人以半生之内为食，几乎夹于自身大腿与马背之间，顷刻焐热。）第686页。 ↩︎
+61. 勒布朗书中熊娶王女的故事，并不比多数旅行家笔下那些照例放行的奇谈更怪；因为倘若他们只写可能或可信之事，倒显得白跑一趟，除了在家也能看到的东西一无所获。 ↩︎
+62. 罗吉尔·培根与默林。见《科利尔词典》。 ↩︎
+63. 两个出了名的女人；后一位在此地以"剪绫莫尔"（Moll Cutpurse）知名。 ↩︎
+64. 彭忒西勒亚，亚马逊女王，继俄里提亚而立。她驰援特洛伊人，英姿大显之后，死于阿喀琉斯之手。普林尼谓战斧即其所创。
+
+===Original===
+
+If anyone desire to know more of the Amazons, let him read Mr. Sanson. ↩︎
+65. The old Romans had particular oaths for men and women to swear by, and therefore Macrobius says, Viri per Castorum non jurabant antiquitus, nec Mulieres per Herculem; Aedepol autem juramentum erat tum mulieribus, quam viris commune, etc. [Men did not swear by Castor in ancient times, nor women by Hercules; however women swore by Aedepol as much as men did.] ↩︎
+66. Two formidable women at arms, in romances, that were cudgelled into love by their gallants. ↩︎
+67. Gundibert is a feigned name, made use of by Sir William d’Avenant in his famous epic poem, so called; wherein you may find also that of his mistress. This poem was designed by the author to be an imitation of the English drama: it being divided into five books, as the other is into five acts; the cantos to be parallel of the scenes, with this difference, that this is delivered narratively, the other dialoguewise. It was ushered into the world by a large preface, written by Mr. Hobbes, and by the pens of two of our best poets, viz. Mr. Waller and Mr. Cowley, which one would have thought might have proved a sufficient defence and protection against snarling critics. Notwithstanding which, four eminent wits of that age (two of which were Sir John Denham and Mr. Donne) published several copies of verses to Sir William’s discredit, under this title, Certain Verses written by several of the Author’s Friends, to be reprinted with the second Edition of *Gundibert* in 8vo Lond. 1653. These verses were as wittily answered by the author, under this title, *The Incomparable Poem of Gundibert Vindicated from the Wit Combat of Four Esquires, Clinias, Damoetas, Sancho, and Jack-Pudding*; printed in 8vo Lond. 1665, Vide Langbain’s *Account of Dramatic Poets*. ↩︎
+68. *Oestrum* is not only a Greek word for madness, but signifies also a gad-bee or horsefly, that torments cattle in the summer, and makes them run about as if they were mad. ↩︎
+69. Some few days after the King had accus’d the five members of treason in the House of Commons, great crowds of the rabble came down to Westminster Hall, with printed copies of the Protestation tied in their hats like favours. ↩︎
+70. The six members were the Lord Kimbolton, Mr. Pym, Mr. Hollis, Mr. Hampden, Sir Arthur Haslerig, and Mr.
+
+===Chinese===
+
+谁想更了解亚马逊人，请读桑松先生。 ↩︎
+65. 古罗马人男女起誓各有专神，故马克罗比乌斯说：Viri per Castorum non jurabant antiquitus, nec Mulieres per Herculem; Aedepol autem juramentum erat tum mulieribus, quam viris commune, etc.（古时男子不以卡斯托耳起誓，女子不以赫剌克勒斯起誓；而 Aedepol 之誓，当时女子与男子通用。） ↩︎
+66. 罗曼司里两位令人生畏的巾帼武人，都被情郎一顿棍棒打进了爱河。 ↩︎
+67. 贡迪伯特是威廉·达文南特爵士同名名作史诗中的虚构之名；其情娘之名亦见该书。作者原以此诗摹仿英国戏剧：全诗分五卷，如剧分五幕；歌拟场，所异者此以叙述出之，彼以对话出之。其问世有霍布斯先生长序开道，复有我们两位最佳诗人沃勒先生与考利先生执笔揄扬，照想足以抵御狂吠的批评家。虽如此，当年四位显赫才子（其二为约翰·德纳姆爵士与多恩先生）仍刊诗数首以损达文南特爵士，题曰《作者诸友所作诗若干》，随1653年伦敦八开本《贡迪伯特》二版重刊。作者以同样机智作答，题曰《无与伦比之诗〈贡迪伯特〉辩护，驳四骑士克利尼阿斯、达莫埃塔斯、桑丘与杰克布丁之才战》；1665年伦敦八开本。见朗贝恩《剧作家纪事》。 ↩︎
+68. *Oestrum*（狂热）不但是希腊语"疯狂"之词，也指牛虻、马蝇，夏日折磨牲口，害它们疯跑乱撞。 ↩︎
+69. 国王于下院控五议员叛国后不数日，乌合之众大批涌至威斯敏斯特厅，帽上如插彩带般别着印行的《誓约》。 ↩︎
+70. 六位议员为金博尔顿勋爵、皮姆先生、霍利斯先生、汉普登先生、阿瑟·哈斯勒里格爵士与
+
+===Original===
+
+Stroud, whom the King ordered to be apprehended, and their papers seized; charging them of plotting with the Scots, and favouring the late tumults; but the House voted against the arrest of their persons or papers; whereupon the King having preferred articles against those Members, he went with his guard to the House to demand them; but they, having notice, withdrew. ↩︎
+71. Abusive or insulting had been better; but our Knight believed the learned language more convenient to understand in than his own mother-tongue. ↩︎
+72. The Convocation, in one of the short Parliaments, that ushered in the long one (as dwarfs are wont to do knights-errant,) made an oath to be taken by the clergy for observing canonical obedience; in which they enjoined their brethren, out of the abundance of their consciences, to swear to articles with, etc. ↩︎
+73. The holy league in France, designed and made for the extirpation of the Protestant religion, was the original out of which the solemn league and covenant here was (with the difference only of circumstances) most faithfully transcribed. Nor did the success of both differ more than the intent and purpose; for after the destruction of vast numbers of people of all sorts, both ended with the murder of two kings, whom they had both sworn to defend: and as our covenanters swore every man to run one before another in the way of reformation, so did the French, in the holy league, to fight to the last drop of blood. ↩︎
+74. Staving and trailing are terms of art used in the Bear Garden, and signify there only the parting of dogs and bears: though they are used metaphorically in several other professions, for moderating; as law, divinity, hectoring, etc. ↩︎
+75. Pryn, Bastwick, and Burton, who laid down their ears as proxies for their profession of the godly party, not long after maintained their right and title to the pillory to be as good and lawful as theirs who first of all took possession of it in their names. ↩︎
+76. Pygmalion, king of Tyre, was the son of Margenus, or Mechres, whom he succeeded, and lived 56 years, whereof he reigned 47. Dido, his sister, was to have governed with him, but it was pretended the subjects thought it not convenient. She married Sichaeus, who was the king’s uncle, and very rich; wherefore he put him to death; and Dido soon after departed the kingdom.
+
+===Chinese===
+
+斯特劳德先生；国王下令缉拿并查抄其文件，指控他们与苏格兰人合谋、纵容近日骚乱；但下院表决反对拘捕其人或查抄文件；于是国王对其提出弹劾条款，亲率卫队赴下院索人；诸人得讯，先已退避。 ↩︎
+71. 用"恶语"或"侮辱"本更好；但我们的骑士相信，有学问的语言总比母语更易通晓。 ↩︎
+72. 在为长期议会开道的一次短期议会期间（正如侏儒之先行于游侠骑士），教士会议制定了一项教士宣誓遵守教规服从的誓词；他们在誓词中嘱托同道，本着良心的丰盈，对诸条文起誓，外加"等等"。 ↩︎
+73. 法兰西的神圣同盟，为根除新教而设计缔结，正是我们这纸神圣同盟与圣约的底本（仅情势细节有异）——抄录得忠忠实实。两者的收场也并不比其图谋差多少：在屠戮各阶层无数人命之后，都以两位国王的被弑告终——两位国王皆是他们宣誓捍卫过的；而正如我们的立约人个个起誓要在"改革"路上抢先，法兰西人在神圣同盟里也起誓血战到最后一滴。 ↩︎
+74. "拆解"（Staving）与"拖拽"（trailing）是斗熊场的行话，在那里专指将狗与熊分开；不过其他行当也取譬用之，作"劝解"解：法律、神学、泼皮等等皆然。 ↩︎
+75. 普林、巴斯特威克与伯顿，早早献出双耳，为他们归顺敬神党派的宣言作保；不久之后，他们便据理力争，证明自己对枷号台的权利与名分，与最先以他们之名占据该台的诸位同样正当合法。 ↩︎
+76. 推罗王皮格马利翁乃玛格努斯（或墨克瑞斯）之子，继父为王，寿五十六，在位四十七年。其姊狄多本应与之共治，却假托民意为不便。她嫁与国王之舅、巨富西卡埃乌斯；国王因此杀之；狄多旋即离国。
+
+===Original===
+
+Poets say, Pygmalion was punished for the hatred he bore to women with the love he had to a statue. ↩︎
+77. Pantaloons and port-cannons were some of the fantastic fashions wherein we aped the French.
+
+At quisquis Insula satus Britannica
+
+Sic patria insolens fastidiet suam,
+
+Ut more simiae laboret fingere,
+
+Et aemulari Gallicas ineptias,
+
+Et omni Gallo ego hunc opinor ebrium;
+
+Ergo ex Britanno, ut Gallus esse nititur,
+
+Sic Dii jubete, fiat ex Gallo Capus.
+
+—﻿Thomas More.
+
+===Chinese===
+
+诗人们说，皮格马利翁因憎恶女人而遭天罚，罚他爱上了一座雕像。 ↩︎
+77. "灯笼裤"与"宽筒袜"是我们亦步亦趋学法国人的怪时尚中的几样。
+
+At quisquis Insula satus Britannica
+Sic patria insolens fastidiet suam,
+Ut more simiae laboret fingere,
+Et aemulari Gallicas ineptias,
+Et omni Gallo ego hunc opinor ebrium;
+Ergo ex Britanno, ut Gallus esse nititur,
+Sic Dii jubete, fiat ex Gallo Capus.
+
+——托马斯·莫尔
+
+（凡不列颠海岛所生之人，
+如此倨傲而鄙弃自己的母邦，
+像猴子般苦心仿造，
+追逐高卢的种种荒唐，
+我看他比哪个高卢人都醉得深；
+故而天神们啊，请降旨：
+他既拼命要从布立吞人变作高卢人，
+就叫他再从高卢人变作阉鸡吧。）
+
+===Original===
+
+Gallus is a river in Phrygia; rising out of the mountains of Celenae, and discharging itself into the river Sanger, the water of which is of that admirable quality, that, being moderately drank, it purges the brain, and cures madness; but largely drank, it makes men frantic. Pliny, Horatius. ↩︎
+78. A learned divine in King James’s time wrote a polemic work against the Pope, and gave it that unlucky nickname of *The Pope’s Bull Baited*. ↩︎
+79. Smectymnuus was a club of five parlimentary holders-forth; the characters of whose names and talents were by themselves expressed in that senseless and insignificant word. They wore handkerchiefs about their necks for a mark of distinction (as the Officers of the Parliament Army then did) which afterwards degenerated into carnal cravats. About the beginning of the long Parliament, in the year 1641, these five wrote a book against Episcopacy and the Common Prayer, to which they all subscribed their names; being Stephen Marshal, Edmund Calamy, Thomas Young, Matthew Newcomen, and William Spurstow, and from thence they and their followers were called Smectymnians. They are remarkable for another pious book, which they wrote some time after that, entitled, *The King’s Cabinet Unlocked*, wherein all the chaste and endearing expressions, in the letters that passed betwixt his Majesty King Charles I and his Royal Consort are by these painful labourers in the devil’s vineyard turned into burlesque and ridicule. Their books were answered with as much calmness and genteelness of expression, and as much learning and honesty, by the Rev. Mr. Symonds, then a deprived clergyman, as theirs was stuffed with malice, spleen, and rascally invectives. ↩︎
+80. This relates to the story of Pope Joan, who was called John VIII. Platina saith she was of English extraction, but born at Mentz; who, having disguised herself like a man, travelled with her paramour to Athens, where she made such progress in learning, that coming to Rome, she met with few that could equal her; so that, on the death of Pope Leo IV she was chosen to succeed him; but being got with child by one of her domestics, her travail came upon her between the Colossian Theatre and St. Clement’s, as she was going to the Lateran Church, and died upon the place, having sat two years, one month, and four days, and was buried there without any pomp.
+
+===Chinese===
+
+加卢斯是弗里吉亚的一条河，发源塞勒奈群山，注入桑加里乌斯河；其水品质奇绝：适量饮之，涤脑清心，可疗癫狂；纵饮则反令人狂乱。见普林尼、贺拉斯。 ↩︎
+78. 詹姆斯王时代，有位博学的神学家著书攻讦教皇，却给书起了个倒霉的名字：《教皇之牛遭围猎》。 ↩︎
+79. 斯梅克提姆努斯是五位议会派布道人的班子；他们姓氏与才具的字母，被他们自己拼成了那个索然无义的词。他们颈间系手帕为记（一如当年议会军的军官），后来这手帕堕落成了肉身的领带。约当长期议会之初的1641年，五人合著一书攻主教制与《公祷书》，联署其名：斯蒂芬·马歇尔、埃德蒙·卡拉米、托马斯·扬、马修·纽科门、威廉·斯珀斯托；自此他们及其党徒被称为斯梅克提姆努斯派。他们另有一部"敬虔"之作亦颇可观，题曰《国王的内阁开启》：查理一世与王后通信中那些贞洁缱绻之语，被这批魔鬼葡萄园里的苦力一一化为笑柄。其书由可敬的赛蒙兹先生——其时一位被褫夺圣职的教士——作答，其从容儒雅之辞、渊博诚笃之学，恰与他们满纸的恶毒、怨毒与无赖谩骂两相对照。 ↩︎
+80. 此事关乎女教皇琼安，号约翰八世。普拉蒂纳言其为英格兰血统，生于美因茨；她男装与情夫同赴雅典，学问大进，至罗马几无敌手；故教皇利奥四世死后，被选为继任；后因与一仆珠胎暗结，于赴拉特兰教堂途中，在大竞技场与圣克莱门特教堂之间临产，当场殒命——在位二年一月又四日，就地草葬，了无仪卫。
+
+===Original===
+
+He owns that, for the shame of this, the Popes decline going through this street to the Lateran; and that, to avoid the like error, when any Pope is placed in the Porphyry Chair, his genitals are felt by the youngest deacon, through a hole made for that purpose; but he supposes the reason of that to be, to put him in mind that he is a man, and obnoxious to the necessities of nature, whence he will have the seat to be called Sedes Stercoraria. ↩︎
+81. Vitilitigation is a word the Knight was passionately in love with, and never failed to use it upon all occasions; and therefore to omit it, when it fell in the way, bad argued too great a neglect of his learning and parts; though it means no more than a perverse humour of wrangling. ↩︎
+82. Disparata are things separate and unlike, from the Latin word *dispare*. ↩︎
+83. The beginning of this Second Part may perhaps seem strange and abrupt to those who do not know that it was written on purpose in imitation of Virgil, who begins the IV Book of his *Aeneids* in the very same manner, “At Regina gravi,” etc. And this is enough to satisfy the curiosity of those who believe that invention and fancy ought to be measured (like cases in law) by precedents, or else they are in the power of the critic. ↩︎
+84. The history of the Duke of Saxony is not so strange as that of a bishop, his countryman, who was quite eaten up with rats and mice. ↩︎
+85. Pyrrhus, king of Epirus, as Pliny says, had this occult quality in his toe, Pollicis in dextro pede tactu lienosis medebatur, l. 7. c. 11. ↩︎
+86. Catasta is but a pair of stocks in English. But heroical poetry must not admit of any vulgar word (especially of paltry signification,) and therefore some of our modern authors are fain to import foreign words from abroad, that were never before heard of in our language. ↩︎
+87. Madam Bennet’s. ↩︎
+88. The ancient writers of the lives of saints were of the same sort of people who first writ of knight-errantry; and as in the one they rendered the brave actions of some great persons ridiculous, by their prodigious lies, and sottish way of describing them, so they have abused the piety of some devout persons, by imposing such stories on them as this upon St. Francis. ↩︎
+89.
+
+===Chinese===
+
+他自认，教皇们以此事为耻，皆不经此街赴拉特兰；又谓为免重蹈覆辙，凡教皇坐上斑岩宝座，由最年少的助祭自专开之孔探其私处；但他忖度其意，无非提醒他亦是人、亦难免自然之需——故他认定该座应名"粪溺之座"（Sedes Stercoraria）。 ↩︎
+81. "细究争讼"（Vitilitigation）是骑士热恋的一个词，凡遇场合从不放过；此时撞上了而竟不用，未免太怠慢他的学问与才具——尽管其义无非一种好辩成癖的怪脾气。 ↩︎
+82. "不相干者"（Disparata）即彼此分离、互不相类之物，源自拉丁词 dispare。 ↩︎
+83. 第二部的这个开头，在不知就里者看来或许突兀：它是刻意仿维吉尔而作——《埃涅阿斯纪》第四卷正是同样起头，"At Regina gravi"云云。这对那些相信想象须如法律判例般凭先例度量、否则便任批评家宰割的人，也该心满意足了。 ↩︎
+84. 萨克森公爵的故事，还不及他那位同乡主教离奇：那位主教是被老鼠耗子吃了个精光。 ↩︎
+85. 据普林尼，伊庇鲁斯王皮洛士足趾有隐秘德能：Pollicis in dextro pede tactu lienosis medebatur（其右足大趾一触，可疗脾疾），卷7章11。 ↩︎
+86. Catasta 在英语不过是"足枷"。但英雄史诗容不得俗词（尤其是意义寒碜的），于是我们几位当代作家只好从海外进口外语词，皆为我们语言中前所未闻。 ↩︎
+87. 本内特太太的馆子。 ↩︎
+88. 古代圣徒传的作者，与最早写游侠骑士小说的正是一路人物：在后者，他们以弥天大谎与蠢笨笔法，把若干大人物的功业写得可笑；在前者，他们又糟蹋了若干虔信者的虔诚，把诸如此类的荒唐故事栽到圣方济各头上。 ↩︎
+89.
+
+===Original===
+
+The history of Pasiphae is common enough: only this may be observed, that though she brought the bull a son and heir, yet the husband was fain to father it, as appears by the name; perhaps, because being an island, he was within the four seas when the infant was begotten. ↩︎
+90. Albertus Magnus was a Swedish bishop, who wrote a very learned work, *De Secretis Mulierum*. ↩︎
+91. Pliny in his *Natural History*, affirms, that, Uni animalium homini oculi depravantur, unde cognomina Strabonum et Paetorum. Lib 2. ↩︎
+92. The tradition of Friar Bacon and the Brazen Head is very commonly known; and, considering the times he lived in, is not much more strange than what another great philosopher of his name has delivered up of a ring, that being tied in a string, and held like a pendulum in the middle of a silver bowl, will vibrate of itself, and tell exactly against the sides of the divining cup, the same thing with, Time is, time was, etc. ↩︎
+93. American Indians, among whom (the same authors affirm) there are others whose skulls are so soft, to use their own words, Ut digito perforari possunt. ↩︎
+94. Jupiter’s oracle in Epirus, near the city of Dodona, Ubi nemus erat Jovis acrum. Querneum totum, in quo Jovis Dodonaei templum fuisse narratur. ↩︎
+95. Semiramis, queen of Assyria, is said to be the first that invented eunuchs. Semiramis teneros mares castravit omnium prima. Am. Marcel 1. 34. p. 12. Which is something strange in a lady of her constitution, who is said to have received horses into her embraces; but that, perhaps, may be the reason why she afterwards thought men not worth the while. ↩︎
+96. Sir K. D. in his *Book of Bodies*, who has this story of the German Boy, which he endeavours to make good by several natural reasons; by which those who have the dexterity to believe what they please may be fully satisfied of the probability of it. ↩︎
+97. Xerxes, who used to whip the seas and wind. In eorum atque Eurum solitus saevire flagellis. —﻿Juv. Sat. 10 ↩︎
+98. In porticu (Stoicorum Schola Athenis) Discipulorum Seditionibus mille Quadrigenti triginta Cives interfecti sunt. Diog. Laert. in *Vita Zenonis*, p. 383. [One thousand four hundred and thirty citizens were killed in the quarrels of the disciples in the porch (of the Stoic School of Athens).
+
+===Chinese===
+
+帕西法厄的故事尽人皆知：只须指出一点——她虽为那头公牛诞下一子，为夫者却不得不认下，名字便是明证；或因他身居海岛，婴儿成胎时他正在"四海之内"吧。 ↩︎
+90. 大阿尔伯特是瑞典主教，著有极为淹博的《论妇人隐秘》（*De Secretis Mulierum*）。 ↩︎
+91. 普林尼于《博物志》断言：Uni animalium homini oculi depravantur, unde cognomina Strabonum et Paetorum.（唯人这动物会坏眼睛，故有"斜眼""瞇眼"之诨名。）卷二。 ↩︎
+92. 培根修士与铜头的传说尽人皆知；念及他的年代，这也并不比另一位与他同名的大哲交出的一桩事更奇：一枚戒指系于绳端，如钟摆悬于银碗中央，能自行摆动，分毫不爽地碰响那神谕之碗的边沿——与"时间在，时间曾"云云同一路数。 ↩︎
+93. 美洲印第安人——同一批作者坚称——他们中间还有另一些人，颅骨软得（用他们自己的话说）Ut digito perforari possunt（手指可以戳穿）。 ↩︎
+94. 朱庇特在伊庇鲁斯的神谕所，近多多纳城，Ubi nemus erat Jovis acrum. Querneum totum, in quo Jovis Dodonaei templum fuisse narratur.（那里有朱庇特的神栎林，传云多多纳的朱庇特庙即在其中。） ↩︎
+95. 亚述女王塞米拉米斯据称为阉人之始作俑者：Semiramis teneros mares castravit omnium prima.（塞米拉米斯第一个阉割了柔嫩的男童。）阿米阿努斯卷一第34章第12页。这在她那样体格的贵妇说来有些出奇——相传她连马都肯纳入怀抱；不过，兴许正因如此，她后来才觉得男人不值得劳神。 ↩︎
+96. 肯·迪爵士于其《论身体》中载有这个德国男孩的故事，并力图以数条自然之理坐实；凡有本事信其所乐信者，尽可对其"或然"心满意足。 ↩︎
+97. 泽克西斯，惯于鞭笞海与风的那位。In eorum atque Eurum solitus saevire flagellis.（惯于挥鞭向东风与西风撒威。）——尤维纳利斯《讽刺诗》第10首 ↩︎
+98. In porticu（斯多葛派柱廊）Discipulorum Seditionibus mille Quadrigenti triginta Cives interfecti sunt.（弟子们作乱，一千四百三十名公民被杀。）第欧根尼·拉尔修《芝诺传》第383页。
+
+===Original===
+
+] Those old virtuosos were better proficients in those exercises than modern, who seldom improve higher than cuffing and kicking. ↩︎
+99. Bonum is such a kind of animal as our modern virtuosi from Don Quixote will have windmills under sail to be. The same authors are of opinion, that all ships are fishes while they are afloat; but when they are run on ground, or laid up in the dock, become ships again. ↩︎
+100. The history of the cobbler had been attested by persons of good credit, who were upon the place when it was done. ↩︎
+101. The Knight was kept prisoner in Exeter, and, after several exchanges proposed, but none accepted of, was at last released for a barrel of ale, as he often used to declare. ↩︎
+102. Et sibi Consul
+
+Me placeat, curru servus portatur eodem.
+
+===Chinese===
+
+那些老派博学君子在这类功课上的造诣高于今人：如今的博学之士，很少能精进到拳打脚踢之上。 ↩︎
+99. "至善"（Bonum）是这样一种动物，恰如我们当代才子据《堂吉诃德》认定的、鼓着风帆的风车。同几位作者还认为，一切船浮在水面时皆为鱼；一旦搁浅或入坞，便复为船。 ↩︎
+100. 那鞋匠的故事，有好几位信誉可靠、当时在场的证人作保。 ↩︎
+101. 骑士曾被囚于埃克塞特，几度提议换俘皆无人应，终以一桶麦酒赎出——此乃他生前惯常亲口声言者。 ↩︎
+102. Et sibi Consul
+Me placeat, curru servus portatur eodem.
+（执政官既中意于我，／便容我这奴隶同乘一车。）
+
+===Original===
+
+[And it pleased the Consul to have me carried as a slave in his chariot.] ↩︎
+103. Tunica Coccinia solebat pridie quam dimicandum esset, supra praetorium poni, quasi admonito, et indicium futurae pugnae. [The praetors wore scarlet tunics on the day before the battle, for a warning, and a portent of the future.] —﻿Lipsius in *Tacitus* p. 56 ↩︎
+104. That the Roman Emperors were wont to have torches borne before them (by day) appears by Herodian in *Pertinace*. Lipsius in *Tacitus* p. 16. ↩︎
+105. C. Caesar sucensens, propter curam verrendis viis non adhibitam, luto jussit oppleri congesto per milites in praetextae sinum.
+ —﻿Sueton. in *Vespas.* c. 5
+ ↩︎
+106. The witch-finder in Suffolk, who, in the Presbyterian times, had a commission to discover witches, of whom (right or wrong) he caused sixty to be hanged within the compass of year; and, among the rest, the old minister, who been a painful preacher for many years. ↩︎
+107. In the beginning of the civil wars of Flanders, the common people of Antwerp in a tumult broke open the cathedral church, to demolish images and shrines, and did so much mischief in a small time, that Strada writes, there were several devils seen very busy among them, otherwise it had been impossible. ↩︎
+108. This devil at Mascon delivered all his oracles, like his forefathers, in verse, which he sung to tunes. He made several lampoons upon the Huguenots, and foretold them many things which afterwards came to pass; as may be seen his *Memoirs*, written in French. ↩︎
+109. *The History of Dr. Dee and the Devil*, published by Mer Casaubon, Isaac Fil, prebendary of Canterbury, has a large account of all those passages, in which the stile of the true and false angels appears to be penned by one and the same person. The Nun of Loudon, in France, and all her tricks, have been seen by many persons of quality of this nation yet living, who have made very good observations upon the French book written on that occasion. ↩︎
+110. A committee of the Long Parliament, sitting in the king’s house in Woodstock Park, were terrified with several apparitions, the particulars whereof were then the news of the whole nation. ↩︎
+111. Withers has a long story, in doggerel, of a soldier in the king’s army, who being a prisoner at Salisbury, and drinking a health to the devil upon his knees, was carried away by him through a single pane of glass. ↩︎
+112.
+
+===Chinese===
+
+〔执政官乐意让一个奴隶与自己同乘一车。〕 ↩︎
+103. Tunica Coccinia solebat pridie quam dimicandum esset, supra praetorium poni, quasi admonito, et indicium futurae pugnae.（临战前一日，猩红之衣照例悬于主帅帐前，既是警示，亦是来日之战的预兆。）——利普西乌斯《塔西佗注》第56页 ↩︎
+104. 罗马诸帝惯于（白昼）命人执炬前导，见赫罗狄安《佩尔提纳克斯》；利普西乌斯《塔西佗注》第16页。 ↩︎
+105. C. Caesar sucensens, propter curam verrendis viis non adhibitam, luto jussit oppleri congesto per milites in praetextae sinum.（凯撒因无人上心扫街而动怒，命兵士捧泥灌满其外袍前襟。）——苏维托尼乌斯《维斯帕先传》第5章 ↩︎
+106. 萨福克的猎巫人，在长老会当道的年月领受查缉巫师的委任，一年之内（不问对错）绞毙六十人，其中竟有一位多年勤恳布道的老牧师。 ↩︎
+107. 佛兰德斯内战初起，安特卫普的平民作乱，砸开大教堂捣毁圣像圣龛，为祸一时不可胜计，以致斯特拉达写道：其间分明有几个魔鬼在里头忙碌张罗，否则断无可能。 ↩︎
+108. 马孔的那个魔鬼，同他祖师爷一样以诗句颁布全部神谕，且配乐而歌。他作歌谣数首攻讦胡格诺派，并向他们预言了许多后来应验之事；见其法文《回忆录》。 ↩︎
+109. 卡绍邦先生——即坎特伯雷司铎艾萨克——刊行之《迪伊博士与魔鬼记》，于诸情节记载甚详，其中真天使与假天使的文笔，分明出自一手。法国卢丹那位修女及其全部把戏，本国至今在世的许多贵人都曾亲见，并就当时所出的法文书记有极好的观察。 ↩︎
+110. 长期议会的一个委员会，在伍德斯托克苑的王家宅邸议事时，被数次鬼魂显形吓得不轻，其详情当时传遍全国。 ↩︎
+111. 威瑟斯有长长一首打油诗，讲王家军队的一名士兵：在索尔兹伯里被俘，跪着向魔鬼举杯祝饮，遂被魔鬼穿透一整块玻璃窗掳去。 ↩︎
+112.
+
+===Original===
+
+Roger Bacon, commonly called Friar Bacon, lived in the reign of Edward I and, for some little skill he had in the mathematics, was by the rabble accounted a conjurer, and had the sottish story of the brazen head fathered upon him by the ignorant monks of those days. Robert Grosthead was bishop of Lincoln in the of Henry III. He was a learned man for those times, and for that reason suspected by the clergy to be a conjurer; for which crime, being degraded by Pope Innocent IV and summoned to appear at Rome, he appealed to the tribunal of Christ; which our lawyers say is illegal, if not a praemunire, for offering to sue in a Foreign Court. ↩︎
+113. Aristophanes, in his comedy of *The Clouds*, brings in Socrates and Chaerephon, measuring the leap of a flea from the one’s beard to the other’s. ↩︎
+114. This Fisk was a famous astrologer, who flourished about the time of Subtile and Face, and was equally celebrated by Ben Jonson. ↩︎
+115. This experiment was tried by some foreign virtuosos, who planted a piece of ordnance point-blank against the zenith, and having fired it, the bullet never rebounded back again; which made them all conclude that it sticks in the mark: but Descartes was of opinion that it does but hang in the air. ↩︎
+116. This Sedgwick had many persons (and some of quality) that believed in him, and prepared to keep the day of judgment with him, but were disappointed; for which the false prophet was afterwards called by the name of Doomsday Sedgwick. ↩︎
+117. This compendious new way of magic is affirmed by Monsieur Le Blanc (in his travels) to be used in the East Indies. ↩︎
+118. Paracelsus is said to have kept a small devil prisoner in the pummel of his sword, which was the reason, perhaps, why he was so valiant in his drink. Howsoever, it was to better purpose than Hannibal carried poison in his, to dispatch himself; for the sword alone would have done the feat much better, and more soldier-like; and it was below the honour of so great a commander, to go out of the world like a rat. ↩︎
+119. Cornelius Agrippa had a dog which was suspected to be a spirit, for some tricks he was wont to do beyond the capacity of a dog, as it was thought; but the author of *Magia Ademica* has taken a great deal of pains to vindicate both the doctor and the dog from the aspersion, in which he has shown a very great respect and kindness for them both. ↩︎
+120.
+
+===Chinese===
+
+罗吉尔·培根，通称培根修士，生活于爱德华一世之世；只因略通数学，便被愚民当作巫师，"铜头"那桩蠢话也是当年无知的修士们栽给他的。罗伯特·格罗斯泰斯特为亨利三世时代的林肯主教。以当时而论，他是位有学问的人，也正因此被教士疑为巫师；为此罪被教皇英诺森四世褫职并传唤赴罗马，他遂上诉于基督的法庭；我们的法学家说这是非法的——若非"越诉"（praemunire），亦属向外国法庭兴讼。 ↩︎
+113. 阿里斯托芬在喜剧《云》中，让苏格拉底与凯瑞丰测量一只跳蚤从一人的胡子跳到另一人胡子的距离。 ↩︎
+114. 这位菲斯克是著名的星占学家，显赫于"微妙"与"脸面"二君之世，同受本·琼森的称扬。 ↩︎
+115. 此实验为几位外国博学之士所做：将一尊火炮垂直对准天顶发炮，炮弹再未弹回；众人遂断定它钉在了靶上；笛卡尔则谓其不过悬于空中。 ↩︎
+116. 这位塞奇威克信者甚众（且不乏贵胄），皆备好与他同守末日，结果落空；这位假先知从此得诨名"末日塞奇威克"。 ↩︎
+117. 这种简便的新魔法，勒布朗先生于其《游记》中断言东印度通行。 ↩︎
+118. 相传帕拉塞尔苏斯在剑柄头里囚着一个小魔鬼，这或许便是他酒后那般勇武的缘故。但无论如何，这总比汉尼拔在指环里藏毒自戕有用；单凭那口剑，本来可以办得更利落、更有军人气派；像老鼠那样离开人世，实在有辱这等大统帅的身份。 ↩︎
+119. 科内利乌斯·阿格里帕养过一条狗，因它惯会几手远逾狗类所能的把戏而遭疑为精灵；《亚当魔法》的作者却大费气力，为博士与狗二者洗刷此谤，可见他对两位都怀有极深的敬意与情谊。 ↩︎
+120.
+
+===Original===
+
+Averrhois Astronomium propter excentricos contempsit. [Averroes despised the eccentriciticites of astronomy]. —﻿Phil. Melanchthon in *Elem. Phil.* p. 781 ↩︎
+121. Astyages, king of Media, had this dream of his daughter Mandane, and the interpretation of the Magi, wherefore he married her to a Persian of mean quality, by whom she had Cyrus, who conquered all Asia, and translated the empire from the Medes to the Persians. Cf. Herodot. l. 1. ↩︎
+122. Fiant aliquando prodigiosi, et longiores solus defectus, quales occisa dictatore Caesare et Antoniano bello, totius anni pallore continuo. [Other miracles occurred, and the sun was dimmed for a longer time, for example, at the death of the Dictator Caesar, and the Antonine war, its dimness continued for a whole year] —﻿Phil. ↩︎
+123. Divus Augustus laevum sibi prodidit calceum praepostere indutum, qua die seditione militum prope afflictus est. [The Divine Augustus put on his left boot before the right one, that same day he was afflicted by a mutiny of the soldiers] —﻿Phil., l. 2 ↩︎
+124. Romani L. Crasso et C. Mario Coss. Bubone viso orbem lustrabant. [The Romans L. Crasso and Mario Coss. ritually purified the country from (the evil influence caused by) seeing the owl.] ↩︎
+125. Anaxagoras affirmabat solem candens ferrum esse, et Peloponneso majorem: lunam habitacula in se habere, et Colles, et valles. Fertur dixisse coelum omne ex lapidibus esse compositum; Damnatus et in exilium pulsus est, quod impie solem candentem luminam esse dixisset. [Anaxogaras stated that the sun was made of white-hot iron, and bigger than the Peloponnese: the moon had buildings, and hills, and valleys. He was so carried away that he said that the whole sky was made of stone. He was condemned and driven into exile, for speaking impiously about the pure white light of the sun] —﻿Diog. Laert. in *Anaxag.* p. 11, 13 ↩︎
+126. Egyptii decem millia annorum et amplius recensent; et observatum est in hoc tanto spatio, bis mutata esse loca ortuum et occasuum solis, ita ut sol bis ortus sit ubi nunc occidit, et bis descenderit ubi nunc oritur. [The Egyptians have records for ten thousand years and more, and it has been observed that during this space of time, the rising and setting places of the sun have changed twice, so that twice the sun has risen where it now sets, and twice set where it now rises] —﻿Phil. Melanct. Lib. 1, p. 60 ↩︎
+127.
+
+===Chinese===
+
+Averrhois Astronomium propter excentricos contempsit.（阿威罗伊因天文学的偏心圆而轻鄙之。）——菲利普·梅兰希顿《哲学原理》第781页 ↩︎
+121. 米底王阿斯提阿格斯得梦于其女曼丹妮，玛戈斯们为之圆梦，遂嫁女于一名位卑微的波斯人；她生下居鲁士——后征服全亚、将帝国自米底移于波斯的那位居鲁士。参阅希罗多德卷一。 ↩︎
+122. Fiant aliquando prodigiosi, et longiores solus defectus, quales occisa dictatore Caesare et Antoniano bello, totius anni pallore continuo.（有时亦有异象，日食更久：如独裁者凯撒被弑及安东尼战争之时，晦暗竟延绵经年。）——菲利普 ↩︎
+123. Divus Augustus laevum sibi prodidit calceum praepostere indutum, qua die seditione militum prope afflictus est.（神圣奥古斯都自曝：士兵哗变几遭不测之日，他把左脚的靴子倒穿在了脚上。）——菲利普卷二 ↩︎
+124. Romani L. Crasso et C. Mario Coss. Bubone viso orbem lustrabant.（路·克拉苏与盖·马略任执政官时，因见鸮鸟而举国祓除。） ↩︎
+125. Anaxagoras affirmabat solem candens ferrum esse, et Peloponneso majorem: lunam habitacula in se habere, et Colles, et valles. Fertur dixisse coelum omne ex lapidibus esse compositum; Damnatus et in exilium pulsus est, quod impie solem candentem luminam esse dixisset.（阿那克萨戈拉断言太阳乃白热之铁，大于伯罗奔尼撒：月有居所、山丘与溪谷。相传他还说过整个天穹由石头砌成；他因妄言太阳是白炽之光而获罪，被逐流亡。）——第欧根尼·拉尔修《阿那克萨戈拉传》第11、13页 ↩︎
+126. Egyptii decem millia annorum et amplius recensent; et observatum est in hoc tanto spatio, bis mutata esse loca ortuum et occasuum solis, ita ut sol bis ortus sit ubi nunc occidit, et bis descenderit ubi nunc oritur.（埃及人的纪年逾一万年；并已观察到，如此漫长的岁月中，日升日落之位两度改易：太阳两次于今日日落处升起，两次于今日日出处沉落。）——梅兰希顿卷一第60页 ↩︎
+127.
+
+===Original===
+
+Causa quare coelum non cadit (secundem Empedoclem) est velocitas sui motus. [The reason the sky does not fall is (according to Empedocles) the speed it is moving at.] —﻿Comment. in lib. 2, Arist. de Coelo ↩︎
+128. Plato solem et lunam caeteris planetis inferiores esse putavit. [Plato believed that the Sun and Moon were lower than the other planets.] —﻿G. Gunnin in *Cosmog.* L. 1, p. 11 ↩︎
+129. Copernicus in *Libris Revolutionem*, deinde Reinholdus, post etiam Stadius mathematici nobiles perspicuis demonstrationibus docuerunt, solis apsida terris esse propiorem, quam Ptolemaei aetate duodecem partibus, i.e. uno et triginta terrae semidiameteris. [Copernicus in his *Book of Revolutions*, and afterwards Reinholdus, very cleverly showed by mathematical means that the perihelion of the earth was (become) nearer in the twelve centuries since Ptolemy, that is, thirty-one times the radius of the earth.] —﻿*Jo. Bod. Met. Hist.* p. 455 ↩︎
+130. Putat Cardanus, ab extrema cauda Halices seu Majoris Ursae omne magnum Imperium pendere. [Cardanus believed that the fate of every great empire depended on the end of the tail of the Thumb or Great Bear] *—Jo. Bod. Met. Hist.* p. 325 ↩︎
+131. Chaldaei jactant se quadringinta septuaginta annorum millia in periclitandis, experiundisque puerorum animis possuisse. [The Chaldeans alleged that they were forty or seventy thousand years in experiments to possess the souls of boys] —﻿Cicero ↩︎
+132. Druidae pecuniam mutuo accipiebant in posteriore vita reddituri. [The Druids accepted money from one another to be repaid in the next life.] —﻿Patricius, tom. 2, p. 9 ↩︎
+133. There was a notorious idiot (that is here described by the name and character of Whachum) who counterfeited a second part of *Hudibras*, as untowardly as Captain Po, who could not write himself, and yet made a shift to stand on the pillory for forging other men’s hands, as his fellow Whachum no doubt deserved; in whose abominable doggerel this story of Hudibras and a French mountebank at Brentford fair is as properly described. ↩︎
+134. The device of the vibration of a pendulum was intended to settle a certain measure of ells and yards, etc.
+
+===Chinese===
+
+Causa quare coelum non cadit (secundem Empedoclem) est velocitas sui motus.（天之所以不塌（据恩培多克勒），是因它转得够快。）——《亚里士多德〈论天〉卷二评注》 ↩︎
+128. Plato solem et lunam caeteris planetis inferiores esse putavit.（柏拉图以为日月低于其余行星。）——冈宁《宇宙志》卷一第11页 ↩︎
+129. Copernicus in Libris Revolutionem, deinde Reinholdus, post etiam Stadius mathematici nobiles perspicuis demonstrationibus docuerunt, solis apsida terris esse propiorem, quam Ptolemaei aetate duodecem partibus, i.e. uno et triginta terrae semidiameteris.（哥白尼于《天球运行论》中，继以莱因霍尔德，再有斯泰迪乌斯，皆以明晰之证教人：太阳的近地点比托勒密之世近了十二分，即三十一个地球半径。）——博丹《方法史》第455页 ↩︎
+130. Putat Cardanus, ab extrema cauda Halices seu Majoris Ursae omne magnum Imperium pendere.（卡尔达诺认为，一切大帝国的命脉皆悬于大熊星座尾梢。）——博丹《方法史》第325页 ↩︎
+131. Chaldaei jactant se quadringinta septuaginta annorum millia in periclitandis, experiundisque puerorum animis possuisse.（迦勒底人自夸，以数万年之期试验、探测孩童的心魂。）——西塞罗 ↩︎
+132. Druidae pecuniam mutuo accipiebant in posteriore vita reddituri.（德鲁伊之间借钱，言定来世偿还。）——帕特里齐乌斯卷二第9页 ↩︎
+133. 有个声名狼藉的蠢材（此处以"瓦彻姆"之名与行状描摹的正是他），拙劣地伪造了《休迪布拉斯》的续篇，其拙劣不亚于波上尉——那位大字不识，居然还能因伪造他人笔迹站上枷号台；他的同道瓦彻姆无疑也当此殊荣；在那部可憎的打油诗里，休迪布拉斯与布伦特福德集市上一个法国走江湖郎中的这段故事，被写得"恰如其分"。 ↩︎
+134.
+
+===Original===
+
+(that should have its foundation in nature) all the world over: for by swinging a weight at the end of a string, and calculating by the motion of the sun, or any star, how long the vibration would last, in proportion to the length of the string, and the weight of the pendulum, they thought to reduce it back again, and from any part of time to compute the exact length of any string that must necessarily vibrate into so much space of time; so that if a man should ask in China for a quarter of an hour of satin, or taffeta, they would know perfectly what it meant; and all mankind learn a new way to measure things, no more by the yard, foot or inch, but by the hour, quarter, and minute. ↩︎
+135. As the devil is the spiritual prince of darkness, so is the constable the secular, who governs the night with as great authority as his colleague, but far more imperiously. ↩︎
+136. Caligula was one of the emperors of Rome, son of Germanicus and Agrippina. He would needs pass for a god, and had the heads of the ancient statues of the gods taken off; and his own placed on in their stead; and used to stand between the statues of Castor and Pollux to be worshipped; and often bragged of lying with the moon. ↩︎
+137. Philtres were love potions, reported to be much in request in former ages; but our true knight-errant hero made use of no other but what his noble achievements by his sword produced. ↩︎
+138. Ordeal trials were, when supposed criminals, to discover their innocence, went over several red-hot coulter irons. These were generally such whose chastity was suspected, as the vestal virgins, etc. ↩︎
+139. The young Spaniards signalize their valour before the Spanish ladies at bull feasts, which often prove very hazardous, and sometimes fatal to them. It is performed by attacking of a wild bull, kept on purpose, and let loose at the combatant; and he that kills most, carries the laurel, and dwells highest in the ladies’ favour. ↩︎
+140. His exterior ears were gone before, and so out of danger; but by inward ears is here meant his conscience. ↩︎
+141. Stentrophon: A speaking trumpet, by which the voice may be heard at a great distance, very useful at sea. ↩︎
+142. This alludes to some abject lechers, who used to be disciplined with amorous lashes by their mistresses. ↩︎
+143.
+
+===Chinese===
+
+那以自然为根基、放之四海皆准的尺码；因为只要在绳端吊一重物摆动，依太阳或任一恒星之运行，算出摆动历时几何、与绳长摆重成何比例，便可倒推回去：由任意一段时长，算出任何一根恰好摆动这么久的绳子的确切长度；如此一来，倘有人在中国要买"一刻钟的缎子"或"一刻钟的塔夫绸"，店家也全然明白何意；全人类便学会一种新的度量法——不再论码、论尺、论寸，而是论时、论刻、论分。 ↩︎
+135. 魔鬼是属灵的黑暗之君，治安官则是属世的：他辖治黑夜的权威与同僚一般大，而专横犹有过之。 ↩︎
+136. 卡里古拉是罗马皇帝之一，日耳曼尼库斯与阿格里皮娜之子。他执意要被尊为神，命人砍下古神像的头颅，换上自己的，居中受拜；又常自夸曾与月亮相拥同眠。 ↩︎
+137. 迷魂药（Philtres）是情药，据说前几个世代风行一时；但我们这位真正的游侠英雄所用的，不过是他的剑与赫赫功业自产的另一种"药"。 ↩︎
+138. 神判法者，嫌疑犯为自证清白，赤足踏过数块烧红犁铧之谓也。受此判者多为贞操遭疑之人，如维斯塔贞女等。 ↩︎
+139. 西班牙的青年们在斗牛会上向贵妇们炫耀勇武；此戏常极凶险，有时竟致丧命：其法为攻杀一头专门豢养、临场放出的野牛；杀牛最多者独占桂冠，最受贵妇们青眼。 ↩︎
+140. 他外层的耳朵早先已经没了，倒脱了危险；此处的"内耳"，指的是他的良心。 ↩︎
+141. 扩音号（Stentrophon）：一种传声筒，声可致远，海上至为有用。 ↩︎
+142. 此语影射若干下贱的好色之徒，惯于领受情妇们"恩爱"的鞭笞。 ↩︎
+143.
+
+===Original===
+
+Hermes Trismegistus, an Egyptian Philosopher, and said to have lived Anno Mundi 2076, in the reign of Ninus, after Moses. He was a wonderful philosopher and proved that there was but one God, the creator of all things; and was the author of several most excellent and useful inventions. But those Hermetic men here mentioned, though the pretended sectators of this great man, are nothing else but a wild and extravagant sort of enthusiasts, who make a hodgepodge of religion and philosophy, and produce nothing but what is the object of every considering person’s contempt. ↩︎
+144. Potosi is a city of Peru, the mountains whereof afford great quantities of the finest silver in all the Indies. ↩︎
+145. Villainage was an ancient tenure, by which the tenants were obliged to perform the most abject and slavish services for their lords. ↩︎
+146. The Indian women, richly attired, are carried in a splendid and pompous machine to the funeral pile where the bodies of their deceased husbands are to be consumed, and there voluntarily throw themselves into it, and expire; and such as refuse, their virtue is ever after suspected, and they live in the utmost contempt. ↩︎
+147. It was the opinion of Pythagoras and his followers, that, the soul transmigrated (as they termed it) into all the diverse species of animals; and so was differently disposed and affected, according to their different natures and constitutions. ↩︎
+148. The Chinese men of quality, when their wives are brought to bed, are nursed and tended with as much care as women here, and are supplied with the best strengthening and nourishing diet, in order to qualify them for future services. ↩︎
+149. The Sirens according to the poets, were three sea-monsters, half women and half fish; their names were Parthenope, Lignea and Leucosia. Their usual residence was about the island of Sicily, where, by the charming melody of their voices, they used to detain those that heard them, and then transform them into some sort of brute animals. ↩︎
+150. Naturalists report, that if a male and female Mandrake lie near each other, there will often be heard a sort of murmuring noise. ↩︎
+151. The equinoctial divides the globe into north and south. ↩︎
+152. The Amazons were women of Scythia, of heroic and great achievements.
+
+===Chinese===
+
+赫尔墨斯·特里斯墨吉斯忒斯，埃及哲人，相传生于创世后2076年，尼努斯王之世，后于摩西。他是位奇才，证明了万物唯有一位造物上帝，并有若干极精妙有用的发明。但此处提到的那些"赫尔墨斯之徒"，虽自命这位伟人的宗传，实则不过一群狂放无稽的痴迷者，把宗教与哲学炖作一锅杂烩，端出来的东西，凡会思考之人无不嗤之以鼻。 ↩︎
+144. 波托西为秘鲁之城，其群山所出，乃全印度成色最佳之白银，量亦浩巨。 ↩︎
+145. 农奴制（Villainage）为一种古老的佃保制：佃户依制须为领主服最早贱、最奴性的劳役。 ↩︎
+146. 印度妇人盛装华服，被抬上一乘煊赫的轿舆，送至焚化亡夫的柴堆前，自愿投火而绝；如有不肯者，其贞德从此见疑，于极度的鄙夷中了其余生。 ↩︎
+147. 毕达哥拉斯及其门徒持此说：灵魂（用他们的话说）轮回转生入万类动物之身；并随各类动物之天禀体质，而有不同的气质与感受。 ↩︎
+148. 中国的士绅，其妻坐褥之时，本人亦如这边的产妇般受尽照料看护，享用最滋补强身的饮食，以便为日后的"效力"养精蓄锐。 ↩︎
+149. 据诗人们说，塞壬是三个海怪，半女半鱼；名帕耳忒诺佩、利格埃亚与琉科西娅。她们惯栖西西里岛左近，以歌喉之魅，羁留闻声之人，继而将他们变作某种畜生。 ↩︎
+150. 博物学家言：若将一雄一雌两株曼德拉草置于相近之处，常可闻一种咕哝之声。 ↩︎
+151. 赤道将地球分作南北两半。 ↩︎
+152. 亚马逊人乃斯基泰之女子，功业英武宏大。
+
+===Original===
+
+They suffered no men to live among them; but once every year used to have conversation with men, of the neighbouring countries, by which if they had a male child, they presently either killed or crippled it; but if a female, they brought it up to the use of arms, and burnt off one breast, leaving the other to suckle girls. ↩︎
+153. Diana’s nymphs, all of whom vowed perpetual virginity, and were much celebrated for the exact observation of their vow. ↩︎
+154. Lewkner’s Lane some years ago swarmed with notoriously lascivious and profligate strumpets. ↩︎
+155. Demanding the clergy of her belly, which, for the reasons aforesaid, is pleaded in excuse by those who take the liberty to oblige themselves and friends. ↩︎
+156. Two famous and valiant princes of this country; the one a Saxon, the other a Dane. ↩︎
+157. The Lapland Magi. The Laplanders are an idolatrous people, far north: and it is very credibly reported, by authors and persons that have travelled in their country, that they do perform things incredible by what is vulgarly called magic. ↩︎
+158. An allusion to cauterizing in apoplexies, etc. ↩︎
+159. The moon influences the tides, and predominates over all humid bodies; and persons distempered in mind are called lunatics. ↩︎
+160. The Centaurs were a people of Thessaly, and supposed to be the first managers of horses; and the neighbouring inhabitants never having seen any such thing before, fabulously reported them monsters, half men and half horses. ↩︎
+161. Sophi is at present the name of the kings of Persia, not superadded, as Pharaoh was to the kings of Egypt, but the name of the family itself, and religion of Hali; whose descendants by Fatimas, Muhammad’s daughter, took the name of Sophi. ↩︎
+162. Peccadillos were stiff pieces that went about the neck; and round about the shoulders, to pin the band, worn by persons nice in dressing; but his wooden one is a pillory. ↩︎
+163. Criminals, in their indictments, are charged with not having the fear of God before their eyes, but being led by the instigation of the devil. ↩︎
+164. When they return the excommunication into the Chancery, there is issued out a writ against the person. ↩︎
+165. Excommunication, which deprives men from being members of the visible church, and formally delivers them up to the devil. ↩︎
+166. An insect breeze.
+
+===Chinese===
+
+她们不容男子居于族中；唯每年一度与邻国男子相会，若产男婴，随即杀之或废之；若产女婴，则养之习武，并灼去一乳，留另一乳以哺女婴。 ↩︎
+153. 狄安娜麾下诸宁芙，个个立誓终身守贞，并以持誓严丝合缝而名著于世。 ↩︎
+154. 卢克纳巷，数年之前满是出了名的淫荡泼妇。 ↩︎
+155. 追索"腹中教士俸"——因上述缘故，凡在此给自己与亲友行方便者，皆援此为辩。 ↩︎
+156. 本国两位著名的勇武君主；一为撒克逊人，一为丹麦人。 ↩︎
+157. 拉普兰的玛戈斯。拉普兰人乃极北拜偶像之族：据游历其国者与诸家作者极可凭信的记载，他们能以俗所谓魔法，行骇人听闻之事。 ↩︎
+158. 暗指中风诸症之烧烙法。 ↩︎
+159. 月亮影响潮汐，统摄一切含湿之体；心智失度之人遂称"月痴"（lunatics）。 ↩︎
+160. 半人马原为色萨利一族，据云最早驯马乘马；邻邦之民前所未睹，遂讹传其为半人半马之怪。 ↩︎
+161. "索菲"今为波斯诸王之号，然其非如"法老"之于埃及诸王为外加尊称，乃是家族之本名，出于阿里之教；其后裔经由穆罕默德之女法蒂玛一系，遂以索菲为氏。 ↩︎
+162. "小罪片"（Peccadillos）是围于颈间、绕肩别住领饰的硬片，为讲究穿戴者所用；而他那副木头的，则是枷号台。 ↩︎
+163. 罪犯之起诉书，照例控其"目中无对上帝之敬畏，唯受魔鬼之煽惑所驱"。 ↩︎
+164. 绝罚文书缴回大法官厅后，即对本人签发拘状。 ↩︎
+165. 绝罚：褫夺人为有形教会肢体之资格，并正式将其交付魔鬼。 ↩︎
+166. 一阵虫豸之风。
+
+===Original===
+
+Breezes often bring along with them great quantities of insects, which some are of opinion, are generated from viscous exhalations in the air; but our Author makes them proceed from a cow’s dung, and afterwards become a plague to that whence it received its original. ↩︎
+167. The Magi were priests and philosophers among the Persians, entrusted with the government both civil and ecclesiastic, much addicted to the observation of the stars. Zoroaster is reported to be their first author. They had this custom amongst them, to preserve and continue their families by incestuous copulation with their own mothers. Some are of opinion, that the three wise men that came out of the East to worship our Saviour were some of these. ↩︎
+168. St. Michael, an archangel; mentioned in St. Jude’s Epistle, verse 9. ↩︎
+169. William Prynne, of Lincoln’s Inn, Esq. born at Swanswick, who styled himself Utter Barrister, a very warm person, and voluminous writer; and after the Restoration, keeper of the records in the Tower. ↩︎
+170. It is reported of the Dutch women, that making so great use of stoves, and often putting them under their petticoats, they engender a kind of ugly monster, which is called a Sooterkin. ↩︎
+171. At the building of the Tower of Babel, when God made the confusion of languages. ↩︎
+172. At Oliver’s death was a most furious tempest, such as had not been known in the memory of man, or hardly ever recorded to have been in this nation.
+ This Sterry reported something ridiculously fabulous concerning Oliver, not unlike what Proculus did of Romulus. ↩︎
+173. After the Restoration, Oliver’s body was dug up, and his head set at the farther end of Westminster Hall, near which place there is an house of entertainment, which is commonly known by the name of Heaven. ↩︎
+174. A Roman senator, whose name was Proculus, and much beloved by Romulus, made oath before the senate, that this prince appeared to him after his death, and predicted the future grandeur of that city, promising to be protector of it; and expressly charged him, that he should be adored there under the name of Quirinus; and he had his temple on Mount Quirinale. ↩︎
+175.
+
+===Chinese===
+
+微风每挟大量虫豸而至；或谓此虫生于空气中的黏腻蒸气；但我们的作者谓其出自一堆牛粪，随后又化作瘟殃，降祸于其所自出的本源。 ↩︎
+167. 玛戈斯为波斯之祭司兼哲人，执政教两权，酷嗜观星。相传琐罗亚斯德为其初祖。其族有俗：与亲生之母乱伦相合，以传宗延族。或谓自东方来拜我救主的三博士，即此辈中人。 ↩︎
+168. 圣米迦勒，总领天使；见《犹大书》第9节。 ↩︎
+169. 林肯律师学院之威廉·普林内绅士，生于斯旺威克，自号"外席律师"；其人火气极旺，著述极富；王政复辟后任伦敦塔档案守官。 ↩︎
+170. 相传荷兰妇人因太贪炉火，常置火炉于裙下，遂生养出一种丑怪，名曰"苏特金"。 ↩︎
+171. 指建巴别塔、上帝变乱天下语言之时。 ↩︎
+172. 奥利弗死时天降狂飙暴雨，人所未睹，此邦史乘殆亦罕载。此位斯特里关于奥利弗所言，荒唐无稽，与普罗库卢斯之说罗慕路斯如出一辙。 ↩︎
+173. 王政复辟后，奥利弗之尸被掘出，首级悬于威斯敏斯特厅另一端；近彼处有一酒肆，俗呼"天堂"。 ↩︎
+174. 罗马元老普罗库卢斯，深得罗慕路斯宠眷；他在元老院起誓，谓此君死后曾向其显灵，预言该城将来之伟大，允为护佑；并明令嘱托，当在城中以"奎里努斯"之名受祀；奎里纳勒山有其庙焉。 ↩︎
+175.
+
+===Original===
+
+Oliver’s eldest son Richard was, by him before his death, declared his successor; and, by order of privy-council, proclaimed Lord Protector, and received the compliments of congratulation and condolence, at the same time, from the lord mayor and court of aldermen: and addresses were presented to him from all parts of the nation, promising to stand by him with their lives and fortunes. He summoned a parliament to meet at Westminster, which recognized him Lord Protector: yet, notwithstanding, Fleetwood, Desborough, and their partisans, managed affairs so, that he was obliged to resign. ↩︎
+176. John of Leyden, whose name was Buckhold, was a butcher of the same place, but a crafty, eloquent, and seditious fellow and one of those called Anabaptists. He went and set up at Munster, where, with Knipperdoling, and others of the same faction, they spread their abominable errors, and run about the streets in enthusiastical raptures, crying, “Repent and be baptized,” pronouncing dismal woes against all those that would not embrace their tenets. About the year 1533 they broke out into an open insurrection, and seized the palace and magazines, and grew so formidable that it was very dangerous for those who were not of their persuasion to dwell in Munster; but at length he and his associates being subdued and taken, he was executed at Munster, had his flesh pulled off by two executioners with red-hot pincers for the space of an hour, and then run through with a sword. ↩︎
+177. This was the famous E. of S. who was endued with a particular faculty of undermining and subverting all sorts of government. ↩︎
+178. The famous Lord Napier, of Scotland, the first inventor of logarithms, contrived also a set of square pieces, with numbers on them, made generally of ivory, (which perform arithmetical and geometrical calculations,) and are commonly called Napier’s Bones. ↩︎
+179. The great Colonel John Lilbourn, whose trial is so remarkable, and well known at this time. ↩︎
+180.
+
+===Chinese===
+
+奥利弗长子理查，于其父身故之前即被定为嗣君；奉枢密院令宣告为护国公，同时受伦敦市长与市政议会所上贺辞与唁辞；全国各地表忠来投，誓以性命财产相拥。他召集议会于威斯敏斯特，议会承认其为护国公：尽管如此，弗利特伍德、德斯伯勒及其党羽把持局面，终逼其退位。 ↩︎
+176. 莱顿的约翰，本名巴克霍尔德，当地一屠夫，然狡黠善辩、工于煽惑，属所谓再洗礼派。他赴明斯特安身，与尼珀多林克等同党散布可憎谬说，狂奔于市，高呼"悔改受洗"，对不奉其说者一概宣告凶祸。约1533年公然举兵，据宫殿军械库，势焰之大，非其同教者居明斯特几无宁日；然终与其党同被讨平就擒，在明斯特伏诛：两名刽子手以烧红铁钳撕其肉，历一时辰，而后一剑贯胸。 ↩︎
+177. 此即那位著名的"S. 伯爵"（E. of S.），天赋异禀，专擅暗算倾覆各种政体。 ↩︎
+178. 苏格兰著名的纳皮尔勋爵，对数之首创者，又制一套刻数方筹（多以象牙为之，可行算术几何之算），通称"纳皮尔算筹"。 ↩︎
+179. 伟大概·利尔本上校，其审判案轰动一时，至今为人熟知。 ↩︎
+180.
+
+===Original===
+
+After the Grecians had spent ten years in the siege of Troy, without the least prospect of success, they bethought of a stratagem, and made a wooden horse capable of containing a considerable number of armed men: this they filled with the choicest of their army, and then pretended to raise the siege; upon which the credulous Trojans made a breach in the walls of the city to bring in this fatal plunder; but when it was brought in, the enclosed heroes soon appeared, and surprising the city, the rest entered in at the breach. ↩︎
+181. That parliament used to have public fasts kept in St. Margaret’s church, Westminster, as is done to this present time. ↩︎
+182. It is reported of Muhammad the great impostor, that having built a mosque, the roof whereof was of loadstone, and ordering his corpse, when he was dead, to be put into an iron coffin, and brought into that place, the loadstone soon attracted it near the top, where it still hangs in the air.
+ No less fabulous is what the legend says of Ignatius Loyola, that his zeal and devotion transported him so, that at his prayers he has been seen to be raised from the ground for some considerable time together. ↩︎
+183. Naturalists report, that snakes, serpents, etc. cast their skins every year. ↩︎
+184. It is said that in the Islands of the Orcades, in Scotland, there are trees which bear those barnacles, which dropping off into the water, receive life, and become those birds called Soland geese. ↩︎
+185. The poets feign the dog Cerberus, that is the porter of hell, to have three heads. ↩︎
+186. Two great factions in Italy, distinguished by those names, miserably distracted and wasted it about the year 1130. ↩︎
+187. Burton, Prynn, and Bastwick, three notorious ringleaders of the factious, just at the beginning of the late horrid rebellion. ↩︎
+188. Fisher’s Folly, was where Devonshire-Square now stands, and was a great place of consultation in those days. ↩︎
+189. Plato’s year, or the grand revolution of the entire machine of the world, was accounted 4,000 years. ↩︎
+190. General Fairfax, who was soon laid aside after he had done some of their drudgery for them. ↩︎
+191. Two ridiculous scribblers, that were often pestering the world with nonsense. ↩︎
+192. The one a brewer, the other a shoemaker, and both colonels in the rebels’ army. ↩︎
+193.
+
+===Chinese===
+
+希腊人攻特洛伊十年而胜算全无，乃设奇计，造一木马，可容武装之士甚众；填以军中精锐，佯为撤围；轻信之特洛伊人竟凿城墙开豁口，以此致命之卤获曳入城中；马既入城，伏藏之英雄旋即杀出，奇袭全城，余众自豁口涌入。 ↩︎
+181. 该议会惯于威斯敏斯特圣玛格丽特教堂守公共斋戒，至今犹然。 ↩︎
+182. 相传大骗子穆罕默德建一清真寺，顶以磁石筑成；又嘱死后遗骸置铁棺中抬入寺内；磁石旋将铁棺吸近穹顶，至今悬于半空。
+ 圣传中关于伊格纳修·罗耀拉的另一桩亦不相上下：谓其热忱虔笃至于出神，祷祝之际，人见其离地悬空，历可观之时辰。 ↩︎
+183. 博物学家言，蛇虺之类岁岁蜕皮。 ↩︎
+184. 相传在苏格兰之奥克尼群岛，有树生藤壶，坠水得活，化为所谓塘鹅之鸟。 ↩︎
+185. 诗人虚构守地狱之犬刻耳柏洛斯具三首。 ↩︎
+186. 意大利两大党派，即以此二名相标者，约当1130年，使全境惨遭荼毒，凋敝不堪。 ↩︎
+187. 伯顿、普林与巴斯特威克，晚近那场骇人叛乱甫起时三个著名的祸首。 ↩︎
+188. "费舍尔的荒唐宫"，在今德文郡广场旧址，为当年聚议之要地。 ↩︎
+189. 柏拉图大年，即世界整体机器之巨轮运转，计四千年。 ↩︎
+190. 费尔法克斯将军，为他们当了几桩苦差之后，旋遭闲置。 ↩︎
+191. 两个可笑的涂鸦客，常以呓语搅扰世人。 ↩︎
+192. 一为酿酒商，一为鞋匠，皆叛军上校。 ↩︎
+193.
+
+===Original===
+
+This is an accurate description of the mob’s burning rumps upon the admission of the secluded members, in contempt of the Rump Parliament. ↩︎
+194. The hangman’s name at that time was Dun. ↩︎
+195. Cook acted as solicitor-general against King Charles the First at his trial; and afterwards received his just reward for the same. Pride, a colonel in the Parliament’s army. ↩︎
+196. Ignatius Loyola, the founder of the society of the Jesuits, was a gentleman of Biscay, in Spain, and bred a soldier; was at Pampelune when it was besieged by the French in the year 1521, and was so very lame in both feet, by the damage he sustained there, that he was forced to keep his bed. ↩︎
+197. Athanasius Kircher, a Jesuit, hath wrote largely on the Egyptian mystical learning. ↩︎
+198. The Egyptians represented their kings, (many of whose names were Ptolemy) under the hieroglyphic of a bee, dispensing honey to the good and virtuous, and having a sting for the wicked and dissolute. ↩︎
+199. Alluding to the vulgar opinion, that witches have their imps, or familiar spirits, that are employed in their diabolical practices, and suck private teats they have about them. ↩︎
+200. The Rosicrucians were a sect that appeared in Germany in the beginning of the 17th age. They are also called the enlightened, immortal, and invisible. They are a very enthusiastical sort of men, and hold many wild and extravagant opinions. ↩︎
+201. He used to preach, as if they might expect legions to drop down from heaven, for the propagation of the good old cause. ↩︎
+202. A most Reverend Prelate, A. B. of Y. who sided with the disaffected party. ↩︎
+203. The Romans highly honoured, and nobly rewarded, those persons that were instrumental in the preservation of the lives of their citizens, either in battle or otherwise. ↩︎
+204. The author compares the arbitrary actings of the ungovernable mob to the Sultan or Grand Signior, who very seldom fails to sacrifice any of his chief commanders, called Bassas, if they prove unsuccessful in battle. ↩︎
+205. Homer wrote a poem of the war between the mice and the frogs. ↩︎
+206. A story in Tasso, an Italian Poet, of a hero that gained his mistress by conquering her party. ↩︎
+207. Prideux, a justice of peace, a very pragmatical busy person in those times, and a mercenary and cruel magistrate, infamous for the following methods of getting of money among many others. ↩︎
+208.
+
+===Chinese===
+
+这是对乱民焚烧"残臀"以嘲弄"残臀议会"——于被逐议员获准复职之时——的精确写照。 ↩︎
+194. 那时的刽子手名叫"邓"。 ↩︎
+195. 库克在对查理一世的审判中任副检察长主控，事后亦为此得了应得的报偿。普赖德，议会军之上校。 ↩︎
+196. 耶稣会创立者伊格纳修·罗耀拉，西班牙比斯开之绅士，行伍出身；1521年法军围潘普洛纳时在城中，双足伤重致残，只得卧床。 ↩︎
+197. 阿塔纳修斯·基歇尔，耶稣会士，于埃及玄学著述甚富。 ↩︎
+198. 埃及人以蜜蜂之圣书字象其君王（其中多名托勒密者）：向善良贞正者施蜜，为邪恶放荡者备螫。 ↩︎
+199. 暗指俗见：巫妪豢有小鬼，即所谓"使魔"（familiar），供其邪术驱遣，并吮其身上私生的乳头。 ↩︎
+200. 玫瑰十字会为十七世纪初现于德国之一派。又称"受光者""不朽者""隐形者"。其人极狂热，多持荒诞不经之见。 ↩︎
+201. 他布道惯作此等语，仿佛只须坐待天军兵团自天而降，为那桩"古老的好事业"开疆拓土。 ↩︎
+202. 一位至可敬的高级教士，Y. 教区之 A. B.，附从于心怀怨望的一党。 ↩︎
+203. 罗马人极尊崇并厚赏于战场或其他场合救民命有功之人。 ↩︎
+204. 作者以此较失控乱民之横暴于苏丹或大君：凡统兵大将（号"帕夏"）战而不利，鲜有不遭其祭刀者。 ↩︎
+205. 荷马著有鼠蛙之战一诗。 ↩︎
+206. 意大利诗人塔索书中故事：一英雄以降服情娘之党而赢得情娘。 ↩︎
+207. 普里达克斯，治安法官，当年一个极好事的忙人，贪财而酷虐的法官，其敛财之法甚多，以下数端尤著恶名。
+208.
+
+===Original===
+
+There was a gaol for puny offenders. ↩︎
+209. He extorted money from those that kept shows. ↩︎
+210. John a Nokes, and John a Stiles, are two fictitious names made use of in stating cases of law only. ↩︎
+211. Bongey was a Franciscan, and lived towards the end of the thirteenth century, a doctor of divinity in Oxford; and a particular acquaintance of Friar Bacon’s. In that ignorant age, everything that seemed extraordinary was reputed magic; and so both Bacon and Bongey went under the imputation of studying the black art. Bongey also, publishing a treatise of *Natural Magic*, confirmed some well-meaning credulous people in this opinion; but it was altogether groundless; for Bongey was chosen provincial of his order, being a person of most excellent parts and piety. ↩︎
+212. Metaphysicians are of opinion, that angels and souls departed, being divested of all gross matter, understand each other’s sentiments by intuition, and consequently maintain a sort of conversation without the organs of speech. ↩︎
+213. In regard children are capable of being inhabitants of heaven, therefore it should not resent it as a crime to supply store of inhabitants for it. ↩︎
+214. Parthians are the inhabitants of a province in Persia: They were excellent horsemen, and very exquisite at their bows; and it is reported of them, that they generally slew more on their retreat than they did in the engagement. ↩︎
+215. One of the assembly of divines, very remarkable for the singularity of his beard. ↩︎
+216. When Romulus had built Rome, he made it an asylum, or place of refuge, for all malefactors, and others obnoxious to the laws to retire to; by which means it soon came to be very populous; but when he began to consider, that, without propagation, it would soon be destitute of inhabitants, he invented several fine shows, and invited the young Sabine women, then neighbours to them; and when they had them secure, they ravished them; from whence proceeded so numerous an offspring. ↩︎
+217. Alimony is an allowance that the law gives the woman for her separate maintenance upon living from her husband. That and death are reckoned the only separations in a married state. ↩︎
+218. The poets feign Cupid to have two sorts of arrows; the one tipped with gold, and the other with lead.
+
+===Chinese===
+
+有一座专为轻罪小犯设的班房。 ↩︎
+209. 他向摆摊卖艺者勒索钱财。 ↩︎
+210. "张三"（John a Nokes）与"李四"（John a Stiles），乃两个虚构人名，唯用于法律拟例。 ↩︎
+211. 邦吉为方济各会修士，生活于十三世纪末，牛津神学博士，培根修士之至交。彼蒙昧之世，凡出寻常之事一概目为魔法；培根与邦吉遂同负研习黑法之名。邦吉又以刊行《自然魔法》一论，令若干善意轻信者愈信此说；实则全属无稽：邦吉后当选为本会省会长，乃才德俱优之人。 ↩︎
+212. 形而上学家谓：天使与亡魂既脱尽粗重之质，即以直觉互喻其意，故无需言语器官而能相通。 ↩︎
+213. 念及孩童皆有资格作天国之居民，则为天国广储居民，便不当引为罪过。 ↩︎
+214. 帕提亚人居波斯一省：精于骑射，矢术尤神；相传其退兵时所杀，每多于接战之时。 ↩︎
+215. 神学家会议之一员，以胡须之奇而大著其名。 ↩︎
+216. 罗慕路斯建成罗马，辟为逋逃之薮，凡罪犯及其他见忌于法者皆可来归；罗马由是骤盛。继而转念：无生聚则人烟将尽，乃巧设诸般盛会，邀邻邦萨宾之少女；及入彀中，遂行抢夺——由此乃育如许之众。 ↩︎
+217. 赡养费（Alimony）者，法律于妻离夫而居时判给其自立生计之谓。人谓婚姻之内，唯此与死别方称分居。 ↩︎
+218. 诗人虚构丘比特有两种箭：一为金镞，一为铅镞。
+
+===Original===
+
+The golden always inspire and inflame love in the persons he wounds with them: but, on the contrary, the leaden create the utmost aversion and hatred. With the first of these he shot Apollo, and with the other Daphne, according to Ovid. ↩︎
+219. Prester John, an absolute prince, emperor of Abyssinia or Ethiopia. One of them is reported to have had seventy kings for his vassals, and so superb and arrogant, that none durst look upon him without his permission. ↩︎
+220. Joan of Arc, called also the Pucelle, or Maid of Orleans. She was born at the town of Damremi, on the Meuse, daughter of James de Arc, and Isabella Romée; and was bred up a shepherdess in the country. At the age of eighteen or twenty she pretended to an express commission from God to go to the relief of Orleans, then besieged by the English, and defended by John Compte de Dennis, and almost reduced to the last extremity. She went to the coronation of Charles the Seventh, when he was almost ruined. She knew that prince in the midst of his nobles; though meanly habited. The doctors of divinity, and members of parliament, openly declared that there was some thing supernatural in her conduct. She sent for a sword, which lay in the tomb of a knight, which was behind the great altar of the church of St. Katharine de Forbois, upon the blade of which the cross and flower-de-luces were engraven, which put the king in a very great surprise, in regard none besides himself knew of it. Upon this he sent her with the command of some troops, with which she relieved Orleans, and drove the English from it, defeated Talbot at the battle of Pattai, and recovered Champagne. At last she was unfortunately taken prisoner in a sally at Champagne in 1430, and tried for a witch or sorceress, condemned, and burnt in Rouen marketplace in May, 1430. ↩︎
+221. The Salique law is a law in France, whereby it is enacted, that no female shall inherit that crown. ↩︎
+
+===Chinese===
+
+金镞所伤，无不被爱情所燃所灼；铅镞则反是，激起极度的憎嫌与怨毒。据奥维德，他以金镞射中阿波罗，以铅镞射中达芙妮。 ↩︎
+219. 祭司王约翰，专制之君，阿比西尼亚（埃塞俄比亚）之帝。相传其中一位坐拥七十藩王，骄横绝伦，未经其许可，无人敢仰视其面。 ↩︎
+220. 贞德，又称"少女"（la Pucelle），奥尔良之少女。生于默兹河畔栋雷米，雅克·德·阿克与伊莎贝拉·罗梅之女，自幼牧羊乡间。年十八九，自诩奉上帝明谕，往解被英军围困、由约翰·德尼伯爵死守、几近山穷水尽的奥尔良。她赴查理七世的加冕礼——其时君主已濒绝境。她能在满殿贵胄之中认出衣饰寒素的君王。神学博士与议会议员公开宣称，其行止有超自然者在。她遣人取来一剑，剑藏于一骑士墓中，在圣卡特琳·德福尔布瓦教堂大祭坛之后；剑刃镌有十字与百合花——国王为之大骇，盖此事除其本人外无人知晓。于是拨兵马付之；她解奥尔良之围，逐英军于城外，于帕提会战破塔尔博特，收复香槟。1430年终在香槟一次突围中不幸被俘，以女巫或妖术之罪受审定谳，1430年5月焚于鲁昂市集。 ↩︎
+221. 萨利克法乃法兰西之法：女子不得继承王冠。 ↩︎

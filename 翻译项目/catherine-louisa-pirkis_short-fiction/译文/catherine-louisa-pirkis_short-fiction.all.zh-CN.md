@@ -1,6 +1,304 @@
 ### I / 一
 
 ===Original===
+> "£200 Reward. Disappeared from her home, Amy, only daughter of Stephen Warden, Esq., of the High Elms, Harleyford. Age, 17; height, 5 ft. Dark hair and eyes, oval face, small nose, mouth, and chin; remarkably small hands and feet; dressed in dark blue silk walking costume, broad brimmed felt hat, with light-blue ostrich feather. Jewellery worn—a gold butterfly brooch, and butterfly earrings; on the third finger of left hand, an antique ruby ring—one large stone, surrounded with eight small diamonds, set in a garter with buckle; motto on garter, 'Sans espoir je meurs.' The young lady was last seen on the morning of the 14th of August, leaving the park lands, and entering the high road leading to Dunwich. Information to be given to Inspector Smythe, Dunwich Police Station, who will pay the above reward on the young lady's restoration to her family, or portions of the amount according to the value of the information received."
+
+===Chinese===
+> "悬赏 200 英镑。艾米（Amy），哈利福德（Harleyford）高榆庄（High Elms）斯蒂芬·沃登先生（Stephen Warden, Esq.）之独女，自家中失踪。年龄 17 岁；身高 5 英尺。黑发黑眸，鹅蛋脸，鼻、口、下颌均小巧；手足异常纤小；身穿深蓝色丝绸外出裙装，宽檐毡帽，缀以浅蓝色鸵鸟羽毛。所佩戴之首饰——一枚金质蝴蝶胸针及蝴蝶形耳环；左手无名指上一枚古董红宝石戒指——主石一颗，四周环绕八颗小钻石，镶嵌于带扣的吊袜带（garter）式样之中；袜带上有铭文：『无望而亡（Sans espoir je meurs）。』该少女最后于 8 月 14 日上午被人见到离开庄园林地，走上通往丹威奇（Dunwich）的大路。知情者请向丹威奇警察局史迈斯巡官（Inspector Smythe）禀报；待该少女交还其家人，即由其支付上述赏金，或视所获情报之价值，酌付部分赏金。"
+
+===Original===
+The above handbill appeared one bright summer's morning on the walls of Dunwich Police Station, and on all the principal buildings of that busy manufacturing town.
+
+Hardworking men of business found time, in the midst of their buying and selling, to stop and read, and wonder how it was possible that any young lady, well looked after, as Miss Warden undoubtedly was, well-known, too, in the neighbourhood, and surrounded by relations, friends, and servants, could thus disappear from their very midst, at noonday, and leave no trace of any sort.
+
+===Chinese===
+上述悬赏告示（handbill）在一个明媚的夏日清晨，出现在丹威奇警察局的墙上，以及那座繁忙的制造业集镇里所有主要建筑的墙面上。
+
+那些终日忙碌的商人们，在买卖的间隙中也抽出工夫驻足读上一读，心里纳闷：一位像沃登小姐（Miss Warden）那样显然备受呵护、在邻里间又有名望、身边围着亲戚、朋友和仆从的少女，怎么会在光天化日之下从他们当中就这样消失，连半点蛛丝马迹都不留下。
+
+===Original===
+Harleyford was situated about five miles from Dunwich, and Mr. Warden's house about three from the local railway station. A well-traversed high road led from his estate to the market town—Dunwich. This the young lady had been seen to enter about ten o'clock on the morning of the 14th of August, by some country people, with whom she exchanged greetings. From that moment nothing more had been seen nor heard of her, and it was, as the country people expressed it in their broad Leicestershire dialect, "as though the earth had opened, and swallowed her up," so completely had all traces of her been lost.
+
+Well-to-do tradesmen and thriving farmers, passing by, read the handbill with a sort of shudder. Here was a young lady taking her usual morning walk on a bright summer's day; she wishes her neighbours a gay good morning with a nod and a smile, goes on her way, and lo! nothing more is seen or heard of her. After this, who was safe? And with a sigh and a shiver, and a thought of their own young daughters at home, they went their way to ponder over the strange occurrence.
+
+The county people by scores left their cards on Mr. and Mrs. Warden; heard how they had waited breakfast for their daughter, then luncheon, then dinner—how they had sent their men far and near to scour the country—how every river had been dragged, every infirmary and hospital searched, every railway official questioned and cross-questioned as to whether the young lady had been seen entering either station—how the parents had racked their brains to discover any possible or impossible pretext which could drive their daughter from her home—how that now, well-nigh brokenhearted, after a fortnight of wearying suspense, they had folded their hands and prayed for any news, even the worst that might come.
+
+===Chinese===
+哈利福德距丹威奇约五英里，而沃登先生（Mr. Warden）的宅邸距当地火车站约三英里。一条行人往来不断的大路从他家庄园直通那座集镇——丹威奇。8 月 14 日上午十点左右，有人亲眼看见这位少女走上这条大路，几位与她相互寒暄过的乡下人可以作证。自那一刻起，再没有人见过她，也没有人听到过她半点音讯；正如那些乡下人用他们那口浓重的莱斯特郡（Leicestershire）方言所说，『简直就像大地裂开了口，把她给吞了下去』，她的形迹竟消失得如此干净。
+
+富裕的店主和日子兴旺的农夫们打这儿经过，读着这张告示，都不由打了个寒噤。一位少女，在一个明媚的夏日清晨像往常一样散步；她点头微笑，向邻里道一声愉快的早安，接着往前走去——瞧！此后就再没人见过她、再没听到她半点音讯。这等事一出，还有谁能保得平安？他们叹息着、战栗着，心里惦记着自家屋里的小女儿，一路走一路揣度着这桩蹊跷事。
+
+郡里的体面人家成群结队地到沃登先生和沃登太太（Mrs. Warden）府上留下名片；听人讲述他们如何等女儿下来吃早饭，又等她吃午餐，再等她吃晚饭——如何把家中的仆从派到四面八方去搜遍乡野——如何把每一条河都拖捞过，每一所救济院和医院都查寻过，每一个铁路职员都盘问再三，问她是否被人见着走进了哪一座车站——做父母的又如何绞尽脑汁，要找出任何一个或说得通或说不通的由头，好解释女儿为何会离家出走——而如今，在足足两个星期揪心的煎熬之后，他们几乎心碎，只能束起双手，祈求得到任何消息，哪怕是最坏的消息也好。
+
+===Original===
+"It is beyond mystery," said old Lady Nugent to her young lady companion, driving along the very same high road which had seen the last of poor Amy, and looking right and left in the hedges, as though she expected to find some traces of her there; "If the girl had had any love troubles, one could understand it better; for the young, foolish things at seventeen are often driven to some desperate folly by a man's wicked eyes. But everyone knows she could have made the best match in the county if she had liked. There's young Lord Hardcastle, who absolutely worships her—fastidious and faultfinding as he is; and as for Frank Varley, the rector's son, with his £10,000 a year, he is positively mad after her."
+
+"Yes, my lady," responded the companion, "and it is well known that neither Mr. nor Mrs. Warden cared in the least whom she chose. Ah! she was always a coquette, even in the schoolroom. Those young, bright things with so much money, and so many chances generally choose badly after all, and run away with some groom, or footman. Depend upon it, my lady—"
+
+"Don't be an idiot, Matthews," interrupts the dowager, "talk about things you understand. It has been ascertained beyond doubt that no one but Miss Warden is missing, far or near. Besides, the young lady, however playful and vivacious she might be with her equals in station, was too wellborn and well-bred to permit the slightest familiarity from an inferior. She would not have suffered such a thing any more than I should myself," with a withering glance at Matthews. "Tell George," she added, pulling violently at the check-string, "to drive past the police station. I want to see what they have put in the handbills."
+
+===Chinese===
+"这已不是寻常的蹊跷了，"年迈的纽金特夫人（Lady Nugent）对她的年轻女伴从说道——她正乘车驶过那条目睹可怜的艾米最后身影的大路，左顾右盼地查看路两旁的树篱，仿佛指望在那儿寻出些什么踪迹来；"这姑娘要是真有什么情场上的烦恼，倒还好理解些；因为十七岁的痴情丫头，常会被男人那双坏眼睛勾引得干出什么不顾死活的糊涂事来。可人人都知道，她要是乐意，全郡最好的一门亲事都随她挑。年轻的哈德卡斯尔勋爵（Lord Hardcastle）——尽管他那么挑剔、那么爱吹毛求疵——简直把她奉若神明；至于教区长（rector）的儿子弗兰克·瓦利（Frank Varley），一年有一万英镑（£10,000）的进账，追她追得简直都疯了。"
+
+"是啊，夫人，"女伴从应道，"而且大家都知道，沃登先生也好，沃登太太也好，对她挑中谁都毫不在意。唉！她打从在学堂里那会儿，就是个卖俏女子（coquette）了。那些又有钱、机会又多的年轻俏丫头，到头来往往挑得很糟，跟个马夫或者男仆私奔了事。您信我的话吧，夫人——"
+
+"别说傻话了，马修斯（Matthews），"这位太夫人（dowager）打断她，"讲点你懂的事儿吧。已经查得一清二楚，远近一带失踪的，只有沃登小姐一个人，再无他人。再者，这位小姐无论跟与她同等身份的人怎样嬉笑活泼、灵动俏皮，她的出身和教养都太好，断不会容许下等人有半分放肆。这种事她跟我一样，是断断忍受不了的。"说着，她朝马修斯投去一道令人难堪的目光。"告诉乔治（George），"她又补上一句，使劲扯了扯传话铃绳，"把车赶过警察局去。我要瞧瞧他们在告示上都写了些什么。"
+
+===Original===
+And, as the old lady drives through the crowd of stragglers gathered about the station-house doors, two others, with white, anxious faces, are standing there, reading the printed lines. Tall, fair, muscular Frank Varley, the rector's scapegrace son, the best rider, runner, and rower in the county—the first in all mischief—in all breakneck adventures—and yet more sought after at balls and garden parties, than the richest lord, or the most eligible unmarried baronet—his mother's darling and pride, and a constant source of anxiety and apprehension to his father.
+
+As he reads, his brow darkens. "By heaven!" he mutters through his set teeth, "there has been foul play somewhere. She held my hand for a moment only, at the ball the night before, under the large oleander tree, and called me her own Frank; and then, coquette as she is, the next minute she told me she meant her own brother Frank—I had been so good to her. Shall we all sit still with folded hands, and let a girl like that be stolen from our very midst? A thousand times, no!" And then aloud, with a full-drawn breath, "By heaven! no corner of the earth shall hide her from me; by land and by sea, by night and by day, I will search the whole world through, till I find her, living or dead."
+
+"You are right," exclaims a voice at his elbow, and Lord Hardcastle's dark pale face, with thin, clear-cut features, looks over his shoulder. ("Kid-gloved Hardcastle" he was sometimes called by his sporting and boating friends, on account of his super-refinement and dainty fastidiousness.) "You are right; there has been some foul play here—some deed of iniquity which must be brought to light. We, who have been rivals hitherto, may well join hands now." He extends his thin white hand, which Varley grasps in a strong, firm hold. "I repeat your own words; 'no corner of the earth shall hide her from me; by land and by sea, by night and by day, I will search the whole world through till I find her, living or dead.'"
+
+===Chinese===
+当老太太乘车穿过聚在警察局门口那群东张西望的闲人时，另有两个人，脸色苍白、神色焦灼，正站在那儿读着那印成的字行。高挑、金发、筋骨强健的弗兰克·瓦利，教区长那个浪荡子（scapegrace）儿子，全郡最出色的骑手、奔跑者和桨手——惹是生非样样拔头筹——玩命冒险回回冲在前——可是在舞会和花园茶会上，他比最阔绰的勋爵、最抢手的未婚从男爵（baronet）都更受人追捧——他是母亲的心肝宝贝和骄傲，却是父亲心中绵绵不绝的忧虑与担惊之源。
+
+他读着读着，眉头阴沉下来。"老天为证！"他咬紧牙关嘟囔道，"这中间必有阴谋鬼祟。就在前天晚上的舞会上，在那棵大夹竹桃树下，她只握了一下我的手，叫我做她的弗兰克；可她这卖俏女子（coquette），转眼工夫又告诉我，她指的是她的弗兰克兄弟——因为我待她太好了。难道我们都该袖手叠着手，眼睁睁看着那样一个姑娘从我们当中被人掳走吗？一千个不愿意！"接着他深吸一口气，大声说道："老天为证！天底下没有一个角落能把她藏住，不让我找到；无论陆上海上，无论白昼黑夜，我都要搜遍整个世界，直到找着她，是死是活都要找着。"
+
+"你说得对，"他肘边一个声音嚷道，哈德卡斯尔勋爵那张黝黑苍白的脸，带着瘦削、轮廓分明的五官，从他肩头探了过来。（他那帮赛马、划船的朋友有时管他叫"戴手套的哈德卡斯尔"（Kid-gloved Hardcastle），因为他过分讲究，又娇气又挑剔。）"你说得对；这儿必有阴谋鬼祟——必有某桩伤天害理的勾当，非得让它大白于天下不可。我们俩至今一直是情敌，如今倒大可携起手来。"他伸出那只瘦白的手，瓦利紧紧一握，握得结实有力。"我把你自己的话再说一遍：『天底下没有一个角落能把她藏住，不让我找到；无论陆上海上，无论白昼黑夜，我都要搜遍整个世界，直到找着她，是死是活都要找着。』"
+
+## I In the Nest / 一　巢中
+
+===Original===
+Buried among the Welsh mountains it was﻿—an old grey stone two-storied house, running into towers, and odd gables, and queer old-fashioned outbuildings with three-cornered windows and five-cornered doors. “The Eyrie” it was called in the liquid unpronounceable language of the district, and it seemed a not inappropriate title when looked at from the low-lying glen at the foot of the brown rugged mountains which shut in this quiet little homestead. For a homestead it was in every sense of the word; one need but cross the somewhat weedy lawn, where wild birds of all sorts and sizes, and squirrels also, loved to congregate, and enter the drawing-room by one of the long narrow French windows, to find tokens of comfort and refinement and a lady’s ruling hand in every nook and corner. An Erard’s grand piano, a harp, an easel in a good northern light, a sculptured group in pure marble, and a delicately-painted medallion on the walls, were the first things that met the eye. But hidden away in corners were greater treasures still: old and priceless books in the deep shelves of the library, rare prints and engravings in the capacious portfolios, and, hanging on the walls of the large central hall, were pictures which Owen Tremarten had spent a lifetime and a fortune in tracing out and purchasing. This hall was the favourite resort of the master of the house, and here stood in a deep recess his daughter’s favourite instrument, a magnificent deep-toned organ. Hour after hour would he pass here wandering among his pictures and listening to dreamy fugue or sonata, or some wild triumphal march which would come springing from under his daughter’s slight yet firm fingers. Perhaps as he sauntered up and down in the dim twilight or golden summer’s afternoon the bright fresh maiden of eighteen would fade into the image of the girl-mother laid so many years ago in her early grave, and his own romance of love and passion would be lived through once more﻿—who can tell?
+
+But now in this early spring morning the hall stands wide open and empty. Lettice Tremarten has too keen an appreciation of fresh air and sweet sights and sounds not to be among them when they are at their best. Besides, has she not a whole colony of friends and neighbours (feathered and otherwise) dependent upon her? There on the lawn in the very midst of them all she stands﻿—a slight tall figure with a small head crowned with a mass of curly, wavy brown hair﻿—hair which never could be reduced to order and submission, and which had a trick of defying hairpins and ribbons, and would tumble over the girl’s eyes whenever she turned up her face to meet yours, as she was rather fond of doing at times, or it would tumble the other way and hang like a thick veil over neck and shoulders as she stooped to gather the flowers for her fresh morning’s vases, or to feed the fat lazy blackbirds and robins which came trooping and twittering from all corners at her approach.
+
+That is what they are doing at the present moment, and the lawn, kept wild and untrimmed by Miss Lettice’s own orders, “because the squirrels like something rough and tangly under their little toes,” is literally alive with life and sound. The robins have ventured the nearest to her neat little garden-boots, and in close proximity to them balances itself a lame barndoor fowl, whose broken leg Lettice herself had bound up and mended, and who was consequently a special favourite, although for laying purposes absolutely useless. Behind these cluster and flutter a varied collection of wild singing-birds, linnets, thrushes, yellowhammers, and finches. Even tomtit leaves his pecking and insect-hunting on the down-side of the sycamore, and joins the twittering throng.
+===Chinese===
+它深藏于威尔士山区之中——一座灰色的古老两层石屋，向上延伸出塔楼、古怪的尖山墙，还有开着三角形窗户、装着五角形门的旧式厢房。用当地那种流水般婉转、却教人念不出口的语言，人们管它叫「鹰巢」（The Eyrie）；从褐色嶙峋群山脚下那道圈住这处僻静小家园的低谷望上去，这名字倒也算贴切。因为无论从哪个意义上说，这都是一个家园；只消走过那片略显杂草丛生的草坪——各色大小野鸟连同松鼠都爱在那里聚群——再从一扇狭长的落地长窗走进客厅，你便会在每个角落里发现舒适、雅致和一位女主人的治理之手。埃拉尔三角钢琴（Erard's grand piano）、一架竖琴、一架迎着良好北光的画架、一尊纯白大理石的群雕，还有墙上一枚彩绘精致的圆形饰章，最先映入眼帘。但藏在角落里的还有更贵重的珍宝：书房深深的书架上是年代久远、价值连城的古籍，宽大的画夹里是珍罕的版画与雕版画，而悬在中央大厅墙上的，是欧文·特雷马滕（Owen Tremarten）耗费一生心血与大半家财寻访、购得的画作。这大厅是宅子主人心爱的去处，就在一处深深的壁龛里，立着他女儿最心爱的乐器——一架音色深沉洪亮的管风琴。他会一连好几个钟头在这里流连，徜徉于自己的藏画之间，聆听如梦的赋格或奏鸣曲，或是某支狂放的凯旋进行曲从女儿那双瘦削却稳健的指下奔涌而出。也许是这样的：当他在朦胧的暮色或金色的夏日午后踱来踱去时，那位十八岁、明媚清新的少女会渐渐淡去，化作多年前早早躺进坟墓的年轻母亲的模样，他自己的那段爱与激情的罗曼史便会重历一遍——谁说得准呢？
+
+可是此刻，在这初春的早晨，大厅门户大开，空无一人。莱蒂丝·特雷马滕（Lettice Tremarten）对新鲜空气、悦目的景致和动听的声音实在敏感不过，它们正当最好的时候，她岂肯不置身其间？何况，她不是还有整整一族朋友和邻里（有翅膀的，也有没翅膀的）要仰仗她么？她就在草坪上、站在它们的正中央——一个瘦高纤细的身影，小小的头上顶着一蓬卷曲波浪般的棕色头发——那头发从来不肯服帖就范，惯于同发夹和缎带作对；每当地仰起脸来迎着你的目光——她时不时挺爱这样做——头发就扑到眼睛上；要不然就朝另一边泻下来，像一挂厚厚的面纱垂在颈间肩头，那时她正俯身采撷晨间瓶插的鲜花，或是喂那些肥肥胖胖、懒洋洋的乌鸫和知更鸟——她一走近，它们便从四面八方成群结队、叽叽喳喳地赶来。
+
+眼下它们干的就是这个。这片草坪奉莱蒂丝小姐亲自的吩咐不加修剪、任其野生，「因为松鼠们喜欢小脚爪底下有些毛糙缠结的东西」，此刻简直处处洋溢着生机和声响。知更鸟们大着胆子，凑得离她那双小巧的园艺靴最近；紧挨着它们，一只跛脚的院鸡勉强站稳——它的断腿是莱蒂丝亲手包扎治好的，因此格外得宠，尽管在下蛋这件事上全然无用。在这些鸟后面，聚着一群扑扑棱棱、五花八门的野鸣禽：朱顶雀、画眉、黄鹀，还有各类雀儿。连山雀也撇下梧桐树向阳一面的啄食和捉虫，加入了这片叽叽喳喳的鸟群。
+
+===Original===
+Into the very midst of them dashes old Brownie, Lettice’s curly retriever, scattering the little pensioners right and left with a heavy bark, intended, no doubt, for a ponderous “good morning.” “Down, Brownie, how dare you!” scolds Lettice, placing one little foot on old Brownie’s well-furred neck to enforce obedience. Then the crumb-scattering goes on for another ten minutes or so, Lettice amusing herself by making her feathered friends fly hither and thither for her favours, and throwing the last morsel at a chattering magpie, perched on the low bough of a mountain ash, who had somehow, so she judged, through timidity or cowardice, failed to secure for himself a proper portion.
+
+Then she turns her basket upside down.
+
+“They won’t believe it’s all gone, Brownie,” she says, releasing the dog, “till they see it bottom upwards.” The sunlight glances and quivers through the aspens and alders which skirt the lawn; behind them babbles and tumbles a narrow running brook, while the semicircle of the mountains in the distance forms a glorious background to the picture. The barndoor fowl cackles and flutters on to Lettice’s shoulder, and is very quickly fluttered off again with a reprimand from the young lady. Brownie released disperses the tiny feathered tribe in all directions, and finally starts off in full pursuit of a mischievous-looking squirrel, who, after a few bounds and gambols, ensconces himself in safety in a tall horse-chestnut, and curls up his tail in defiance at the dog’s vain efforts to dislodge him.
+===Chinese===
+老布朗尼（Brownie）——莱蒂丝的卷毛寻回犬——一个箭步冲进它们正中间，一声粗重的吠叫把那群小食客惊得左右四散，那叫声，不用说，是一句笨重的「早上好」。「趴下，布朗尼，你好大的胆子！」莱蒂丝呵斥道，把一只小脚踩在老布朗尼毛茸茸的脖子上，强令它服从。接着撒面包屑的活计又继续了十来分钟，莱蒂丝自得其乐地逗弄她的羽族朋友们，让它们为争她的恩宠飞来飞去，最后把一小块食物扔给停在花楸低枝上的一只喋喋不休的喜鹊——照她的判断，这家伙不知是脸皮薄还是胆子小，反正是没能给自己抢到像样的一份。
+
+然后她把篮子倒了个底朝天。
+
+「不见底儿朝上，它们是不会相信东西全没了的，布朗尼，」她松开狗，说道。阳光穿过环绕草坪的白杨和赤杨，闪烁颤动；树林后面一条窄窄的溪流潺潺奔涌，远处半环形的群山则为这幅图画衬上一道壮丽的背景。那只院鸡咯咯叫着扑上莱蒂丝的肩头，又很快挨了小姐一顿训斥，扑棱棱地给撵了下去。得了自由的布朗尼把小小的羽族驱向四面八方，最后撒开腿穷追一只看起来调皮捣蛋的松鼠；那松鼠蹦跳嬉闹了几下，便安然藏进一棵高大的马栗树，把尾巴往上一卷，对着狗那白费力气的驱赶摆出一副挑衅的架势。
+
+===Original===
+Lettice’s eyes sparkle with delight﻿—some said those eyes of hers were blue, some said they were grey, some hazel; anyhow, they were large, and changeful, and brilliant﻿—her pretty little mouth breaks into all sorts of pleasant smiles, and she nods her head at the blue hills now catching wonderful lights and shadows as the sun mounts higher in the heavens.
+
+“Oh, you dear little kids and goats up there!” she exclaims; “I’ll have some of you down here before long.”
+
+Of course she cannot see the “dear little kids and goats,” but she knows that halfway up the mountains there is fair pasturage for them, and no doubt at this very moment they are enjoying it, and she may just as well talk to them as to any other creature.
+
+Then for a few minutes she stands still and enjoys the freshness and beauty of the morning scene. All around her the earth seems full of sunlight and colour and song, the tangled verdure on the lawn never seemed greener nor fresher; surely the little brook never babbled so prettily before, and those delicious lilacs and violets never before gave out so lovely a perfume. She stoops to gather a few hyacinths for her waistbelt; Brownie picks up the empty basket, and stands patiently waiting for further orders. Lettice gives one upward farewell look at the blue hills, and something of sadness and longing passes over her face.
+
+“Yes, you dear old mountains,” she says aloud, “I have known and loved you a long time, but for all that I should like to see a little of what is going on on the other side of you.”
+===Chinese===
+莱蒂丝的眼睛喜得发亮——有人说她那双眼睛是蓝的，有人说是灰的，还有说是淡褐色的；反正它们又大、又多变、又明亮——她那张俏丽的小嘴绽出种种愉快的笑意，朝那几座青山频频点头；太阳升得越高，山上便越是明暗变幻、光景奇妙。
+
+「噢，上头那些可爱的小羊羔和小山羊！」她喊道，「用不了多久，我就会弄几只下来到这儿。」
+
+当然，「可爱的小羊羔和小山羊」她是看不见的，可她知道半山腰有一片不错的牧场，此刻它们必定正在那里受用，而跟它们说话，和跟任何别的生灵说话，反正都是一样的。
+
+随后她静静地站了几分钟，饱享清晨景色的清新与美丽。她周围的大地仿佛充满了阳光、色彩和歌唱，草坪上缠结的绿草从未显得这般青翠鲜嫩；那条小溪肯定也从未流淌得这般悦耳，那些香甜的丁香花和紫罗兰也从未散出这般可爱的芬芳。她俯身采了几枝风信子，预备别在腰带上；布朗尼叼起空篮子，耐心地站着等候下一步的吩咐。莱蒂丝朝青山投去告别的最后一瞥，脸上掠过一丝忧伤与渴望。
+
+「是的，你们这些亲爱的老山，」她大声说，「我认识你们、爱你们已经很久了，可尽管这样，我还是想看一看你们那一边正在发生些什么。」
+
+===Original===
+At this moment the sound of wheels is heard on the drive running round the house, as the coachman, throwing back the stable-door, brings out the pony-phaeton for the day.
+
+Lettice bounds forward to pat her favourite ponies and rub their “dear little noses.” An elderly gentleman comes down the front steps, followed by two elderly ladies, one tall and stout and the other tall and thin. Both are dressed in the latest London fashion.
+
+“Lettice, I am driving your aunts into the village; will you come?” inquires the gentleman.
+
+The tall stout lady interposes﻿—
+
+“Not in that dress, may I beg, Lettice. Dear me! each time I pay you a visit here you seem to me to be more unsophisticated and untidy than before. Owen, Owen, that girl sadly wants pruning and training!”
+===Chinese===
+正在此时，环绕宅子的车道上响起车轮声——车夫推开马厩的门，把当日用的小马双轮轻便车（pony-phaeton）赶了出来。
+
+莱蒂丝蹦上前去，抚摸她心爱的两匹小马，揉搓它们的「亲爱的小鼻子」。一位上了年纪的绅士走下门前台阶，身后跟着两位上了年纪的女士，一位高而丰满，一位高而清瘦。两人都穿着最时新的伦敦时装。
+
+「莱蒂丝，我驾车送你两位姑母到村里去；你来不来？」绅士问道。
+
+那位高大丰满的女士插话道——
+
+「可别穿这身去，我求你了，莱蒂丝。天哪！我每回来这儿看你，你在我眼里总比上回更不谙世事、更不修边幅。欧文，欧文，这丫头实在太需要修剪管教了！」
+
+===Original===
+Lettice flushes a little and laughs a little.
+
+“I hadn’t the least intention of going into the village this morning, Aunt Rosamond,” she replies; “I have so very much to do.”
+
+The tall thin lady, who is emotional in temperament and active in disposition, begins now.
+
+“I suppose ‘so very much to do,’ Lettice, means dawdling about the whole morning with a paintbrush in your hand and spoiling two or three sheets of good cardboard.” Then as the fresh spring breeze catches Lettice’s brown hair, and the aforesaid brown hair, in response to a somewhat impatient toss of the head from the young girl, tumbles en masse to her waist, the lady exclaims, “I wonder﻿—I wonder what would they say to you in a London drawing-room!”
+
+Lettice finishes rubbing the pony’s nose.
+
+“Dear old Fiddle!” she says, giving him a farewell pat. She goes to the other pony and repeats the operation, ending with a “Dear old Falstaff!” Then she looks up at her aunts. “Aunt Judith! Aunt Rosamond!” she exclaims, “I wish, instead of scolding me so much, you would take me back to London with you, and prune and train me there.” Here a start of surprise from papa. Lettice turns on him. “Yes, papa dear, I would really like to go up just for one short season and see what they would say to me in a London drawing-room. I wouldn’t stay a day after, and then I’d come back and settle down here forever and ever.”
+===Chinese===
+莱蒂丝微微红了脸，又微微笑了。
+
+「我今天早晨压根儿没打算进村，罗莎蒙德姑母，」她答道，「我有好多好多事要做呢。」
+
+那位清瘦的女士——天生感情外露、手脚又闲不住——此刻也开了腔。
+
+「我料想，所谓『好多好多事』，莱蒂丝，意思就是手里捏着支画笔晃荡一整个上午，糟蹋掉两三张好好的卡纸吧。」正说着，一阵清新的春风吹起莱蒂丝的棕色头发，而那前文说过的棕色头发又因姑娘有些不耐烦地一甩头，便整个儿泻到腰际，这位女士叫了起来：「我真不知道——真不知道伦敦客厅里的人见了你会说些什么！」
+
+莱蒂丝揉完了小马的鼻子。
+
+「亲爱的老费德尔（Fiddle）！」她说着，跟它道别似的拍了拍。她又走向另一匹小马，重复一遍这套功夫，末了一声「亲爱的老法尔斯塔夫（Falstaff）！」然后她抬头望向两位姑母。「朱迪思姑母！罗莎蒙德姑母！」她喊道，「我真希望你们别光顾着这么骂我，索性把我带回伦敦去，在那儿修剪管教我一番。」这话引得爸爸惊讶地一怔。莱蒂丝转过脸来对着他。「是的，亲爱的爸爸，我真想上去待短短一个社交季，看看伦敦客厅里的人会怎么议论我。一天也不多待，然后我就回来，在这儿永远永远住下去。」
+
+===Original===
+Papa touches up Fiddle and Falstaff impatiently with his whip.
+
+“Go in, pussy,” he says, “and don’t talk nonsense.”
+
+Lettice throws him a kiss and a bright smile. Aunt Rosamond begins sotto voce, but has to raise her voice above the crunching of the wheels on the gravel and the ring of the ponies’ hoofs, and Lettice hears her say distinctly, “The child is quite right, Owen. It is your duty to give her a season in London﻿—it is high time﻿—” But the rest of the sentence is lost to her as the phaeton whirls into the flinty high road.
+
+And Lettice stands silent and pensive in front of the long drawing-room windows. Shall she go in and have a quiet morning’s sketching, or bend her back over her embroidery frame, or wander away with Brownie to the clear lake into which falls the little babbling brook, and give him a good half-hour’s splashing and washing, or shall she﻿—But here her speculations and plannings are suddenly brought to a close by a quaintly-dressed stooping old figure with a basket of tools, who comes up from a side walk and salutes her with a respectful “Good morning, Miss Lettice, and what orders for the day, if you please?”
+===Chinese===
+爸爸不耐烦地用鞭子轻催费德尔和法尔斯塔夫。
+
+「进去吧，小猫儿，」他说，「别胡说八道。」
+
+莱蒂丝抛给他一个飞吻和一个明亮的微笑。罗莎蒙德姑母压低了嗓音开口，可不得不提高声音盖过车轮碾过砾石的声响和小马的蹄声，莱蒂丝清清楚楚听见她说：「这孩子说得一点儿不错，欧文。让她去伦敦过一个社交季是你的责任——正是时候——」可轻便车一拐上燧石铺的干硬大路，后半句话就再也听不见了。
+
+莱蒂丝站在长长的客厅窗前，默默出神。她是该进屋安安静静画一早晨的素描呢，还是伏在绣架上绣上几针，还是带着布朗尼溜达到那条潺潺小溪注入的清澈湖边，痛痛快快让它扑腾洗刷上半个钟头，再不然她是不是该——可她的盘算和计划忽然被打断了：一个衣着古怪、佝偻着身子的老头儿提着一篮工具，从旁侧的小径走上来，恭恭敬敬地向她行礼问安：「早上好，莱蒂丝小姐，请问今天有什么吩咐？」
+
+===Original===
+Lettice looks up vexed at having her meditations interrupted. “Oh, Roberts!” she exclaims, recognising the head gardener. “Orders? Oh, dear, no! I never give any when you startle me in this way﻿—just when I am so busy thinking.” The old man begins to apologise. “No, don’t do that, only don’t bother me again.” The old man touches his hat and turns to go away. “Oh, stay, Roberts, I forgot,” exclaims the young lady. “I have one very particular order to give. There is a quantity of chickweed and groundsel growing up in the violet-beds. On no account have it weeded out﻿—not the least morsel of it﻿—my canaries are quite pining for some. Now don’t grumble, Roberts, but go away as fast as you can, and leave me to finish my thinking.”
+
+Her “thinking,” however, seems doomed not to be finished this morning, for she hears the iron gate leading from the high road swing back and a firm quick footstep on the gravel.
+
+What is the matter with Brownie’s collar that at this particular moment Lettice must stoop down and adjust it so carefully with both hands? Brownie wags his tail gratefully, still keeping firm hold of his mistress’s basket. A kind frank voice at Lettice’s side wishes her “Good morning” and extends a hand towards her. Lettice looking up, and returning the “Good morning” in somewhat demure tones, sees a tall well-made young man of about eight-and-twenty or thirty﻿—a man with no particular beauty in face or figure, as plainly as words can speak, “I am doing my duty honestly and well, and there is nothing in this world worth the trouble of a lie.”
+
+Lettice does not take the offered hand; she is still (on her knees now) busy manipulating Brownie’s collar.
+
+“Brownie’s curls are too long, Dr. Herron,” she begins apologetically; “they almost hide his new collar; I think I must cut them off; he is looking quite effeminate.”
+===Chinese===
+莱蒂丝抬起头来，为沉思被打断而有些恼。「噢，罗伯茨（Roberts）！」她认出首席园丁，叫道。「吩咐？噢，天哪，没有！你这么吓我一跳的时候，我是从来不给什么吩咐的——偏偏赶上我正忙着想事情。」老头儿开始道歉。「不，别来那一套，只是别再打扰我了。」老头儿碰了碰帽子，转身要走。「噢，站住，罗伯茨，我忘了，」小姐喊道，「我倒有一道特别的吩咐。紫罗兰花坛里长了好些繁缕和千里光。千万别除掉——一点儿也不许动——我的金丝雀们正眼巴巴盼着呢。好了，别嘟囔了，罗伯茨，快走吧，让我把我的想头想完。」
+
+然而她的「想头」今早注定是想不完了，因为她听见通向大路的铁门荡了回来，砾石路上响起一阵沉稳而轻快的脚步声。
+
+布朗尼的项圈究竟出了什么毛病，偏偏在这个节骨眼上，莱蒂丝必须弯下腰去，用双手那么仔细地摆弄它？布朗尼感激地摇着尾巴，嘴里仍旧牢牢叼着女主人的篮子。莱蒂丝身旁一个和善爽朗的声音向她道「早上好」，并朝她伸出一只手。莱蒂丝抬起头，用几分端庄持重的语调回了声「早上好」，看见一个身材高挑、体格匀称的年轻人，年纪约莫二十八到三十岁——一个相貌身量都谈不上英俊的男人，却明明白白地写在脸上：「我在诚实而尽职地履行我的本分，这世上没有什么值得费心去撒一个谎。」
+
+莱蒂丝没有去接那只伸来的手；她还在（此刻已跪在地上）忙着摆弄布朗尼的项圈。
+
+「布朗尼的卷毛太长了，赫伦医生（Dr. Herron），」她带着歉意开口道，「都快把他的新项圈盖住了；我看我得把它们剪掉；他那样子看着简直脂粉气十足。」
+
+===Original===
+“Can I be of any service, Miss Tremarten?” asks the doctor, entering into the spirit of the thing, and he too goes down on his knees and commences fumbling about Brownie’s curls, and then somehow their eyes meet, and Lettice’s flash and then droop, and then somehow their hands get very close together, and then Lettice jumps up flushing and shy and yet intent on fun.
+
+“Dr. Herron,” she begins, “I have such glorious news to tell you﻿—I mean I would have told you if everyone hadn’t been out and if you could have come into the house for half-an-hour’s chat.”
+
+“This is the very place for glorious news,” says the doctor brightly, looking round at the pretty garden scene and the lovely mountain picture beyond, and then letting his gaze rest upon the sweet dimpling face in front of him.
+
+“Oh, I can’t stay out here a moment longer,” exclaims Lettice, “I have such a world of things waiting for me indoors, so the good news must keep for another time,” and she makes a little movement towards the house.
+
+“And I too,” says the doctor, again rising to the occasion, “have a world of things waiting for me﻿—not indoors but out﻿—and can only give you three minutes, Miss Tremarten, to hand over your list of sick poor people to be seen after, for I’m off for a long ride.”
+===Chinese===
+「要我帮忙吗，特雷马滕小姐？」医生问道，一副心领神会的样子，自己也跪了下去，动手翻弄起布朗尼的卷毛来；然后不知怎么的，两人的目光碰在了一起，莱蒂丝的眼睛一闪，随即垂了下去；然后又不知怎么的，两人的手凑得极近；再然后，莱蒂丝一下子跳了起来，红着脸，羞羞怯怯，却又一门心思要顽皮。
+
+「赫伦医生，」她开口道，「我有个天大的好消息要告诉你——我是说，要是家里不是一个人都不在、你要是能进屋来聊上半个钟头，我本来早就告诉你了。」
+
+「正是传报天大好消息的好地方，」医生喜滋滋地说，一边环顾这可爱的园中景致和更远处那幅秀美的山景图画，随后让自己的目光落在面前那张甜甜漾着酒窝的脸上。
+
+「噢，我在外头一刻也待不下去了，」莱蒂丝喊道，「屋里有一大堆事等着我呢，所以这个好消息只好留到下回再说了。」说着她朝宅子那边挪了一小步。
+
+「我也是，」医生随机应变地接住话头，说道，「也有一大堆事等着我——不在屋里，在外头——而且我只能给你三分钟，特雷马滕小姐，把你那份需要照看的贫病名单交给我，因为我马上要骑马出远门了。」
+
+===Original===
+Lettice is piqued, and determines to take good aim this time. “Oh, I can’t think about the poor people this morning,” she says, again adjusting Brownie’s collar; “they must find someone else to look after them now, for I’m going back with Aunt Rosamond to London for the season.”
+
+“To London!” echoes the doctor in blank amazement, and Lettice, with her hair rippling over her eyes, enjoys his surprise. “To London, Miss Tremarten! Do you really mean to tell me that your father has given his consent to your going?”
+
+“Oh no,” replies Lettice blithely, “no one has given any consent at present, for,” she adds slyly, “it hasn’t been asked; but of course I am going, because I have arranged it all in my own mind, and whatever I arrange always does happen.”
+
+Dr. Herron stands a long three minutes silent and thoughtful. Lettice, intolerant of silence and thought in other people, however much she may like to indulge in both herself, commences a long lecture to Brownie on the “disgraceful manner in which he has conducted himself towards the rabbits and squirrels of late.” Brownie, all respect and submission, elevates one ear and lowers the other as the discourse goes on.
+===Chinese===
+莱蒂丝有些着恼了，决定这回瞄得准一点。「噢，今天早晨我可顾不上什么穷人了，」她一边说，一边又去摆弄布朗尼的项圈，「他们如今得另请高明来照看了，因为我要跟罗莎蒙德姑母回伦敦去过社交季了。」
+
+「回伦敦！」医生目瞪口呆地应声重复，莱蒂丝让头发波浪似的泻在眼前，饶有兴味地欣赏着他的惊愕。「回伦敦，特雷马滕小姐！你当真要告诉我，你父亲已经答应你去了？」
+
+「噢，那倒没有，」莱蒂丝轻快地答道，「眼下还没有谁答应过什么，因为，」她狡黠地补了一句，「还没人问过呢；不过我当然是要去的，因为我在自己心里已经全都安排妥当了，而我心里安排好的事，从来都是会应验的。」
+
+赫伦医生足足站了三分钟，沉默而若有所思。莱蒂丝素来容忍不了别人沉默和思索，尽管这两样她自己多么乐于沉溺——于是开始对布朗尼发表一篇长长的训话，数落它「近来对兔子和松鼠们的行径何其不体面」。布朗尼毕恭毕敬、俯首帖耳，随着训话的进行，竖起一只耳朵，耷拉另一只。
+
+===Original===
+“Miss Tremarten,” says the doctor at length, drawing a full breath, “will you put aside fun for a little while and let me have a quiet five minutes’ talk with you? I have sometimes thought that such a contingency as this might arise, but certainly was not prepared to meet it so soon.”
+
+“I can’t stay another minute,” interrupts Lettice positively. “Are you coming in for a game of chess with papa tonight? Goodbye,” and she holds out her hand.
+
+The doctor takes the hand and keeps it.
+
+“Lettice,” he exclaims, “you know perfectly well what I have to say to you.”
+
+Lettice looks down demurely.
+===Chinese===
+「特雷马滕小姐，」医生终于开口，深深吸了一口气，「你能不能暂时收起玩笑，让我安安静静跟你谈上五分钟？我有时候也想到过这种意外也许会发生，可实在没料到这么快就撞上了。」
+
+「我连一分钟也待不下去了，」莱蒂丝斩钉截铁地打断他，「今晚你进不进来陪爸爸下棋？再见。」说着她伸出手来。
+
+医生握住那只手，不放。
+
+「莱蒂丝，」他喊道，「你完全清楚我要对你说的是什么。」
+
+莱蒂丝端庄地垂下眼睛。
+
+===Original===
+“I haven’t the slightest idea, Dr. Herron﻿—”
+
+“Now, do you mean to tell me,” he says in low earnest tones, and still retaining his hold on her hand, “that you have forgotten all about the letter I sent to you a short time ago, and which you have never condescended to answer?”
+
+Lettice is flushing and nervous now, but still puts a brave face on the matter.
+
+“Oh no, *I*”﻿—with marked emphasis﻿—“haven’t forgotten it, but I thought *you* had.”
+
+“What could make you imagine such a thing?” asks the doctor in downright sober earnest.
+
+“Because,” and here by a dexterous movement she releases her hand, “you never spoke about it after you had sent it, and I naturally thought you had forgotten it.”
+===Chinese===
+「我一点儿也摸不着头脑，赫伦医生——」
+
+「那么，你莫非是要告诉我，」他低声而恳切地说，仍旧握着她的手不放，「我不久前写给你的那封信，你已经忘得一干二净了？那封信你可从来不曾屈尊回复过。」
+
+莱蒂丝此刻脸红了，心里发慌，可表面上仍旧强装镇定。
+
+「噢，没有，*我*可没忘，」——这字咬得格外分明——「不过我以为*你*忘了呢。」
+
+「是什么让你生出这种念头的？」医生一本正经、郑重其事地问。
+
+「因为，」说到这里，她手巧地一抽，把手抽了回来，「你把信寄出去之后就再没提起过它，我自然就以为你忘了。」
+
+===Original===
+Dr. Herron bites his lip to keep back his own smiles now.
+
+“Will you never give over fun and teasing, Lettice?” he says. “But now you can answer me﻿—one little word will do,” and again somehow he gets possession of the hand, and his face is very close to hers.
+
+Lettice looks down on the gravel-path, unconquered still.
+
+“Please let me go, Dr. Herron. Let it be till I return from London. I couldn’t tie you down with any promises, you know. I’m quite sure you will have altered your mind by the time I come back, and I’ll really take your letter up to town with me, and﻿—and﻿—and”﻿—here she hesitates and stumbles and picks herself up again, shakes her hair over her eyes, and compels the doctor to release her hand so that she may fasten it back again, and then looking a little sideways at him, completes her sentence﻿—“and take great, great care of it. Goodbye, Dr. Herron.” And she is gone.
+
+And Dr. Herron, looking after her as she flutters across the sunlit lawn and disappears under the grey stone portico of the old house, wonders whether in any corner under heaven there ever existed, or could exist, so sweet and fascinating, and withal so wilful and untamed, a being as Lettice Tremarten.
+===Chinese===
+赫伦医生这会儿咬住嘴唇，才憋回了自己的笑意。
+
+「你就不能不闹、不逗了么，莱蒂丝？」他说，「不过现在你可以答复我了——一个字就够了。」不知怎么的，他又把那只手抓到了手里，他的脸凑得离她的脸极近。
+
+莱蒂丝低头望着砾石小径，依然不肯服输。
+
+「请放我走吧，赫伦医生。就等到我从伦敦回来再说吧。你知道，我不能拿任何许诺把你拴住。我敢肯定，等我回来的时候，你早就改变心意了，而我当真要把你的信带进城去，而且——而且——而且」——说到这里她迟疑、磕绊，又自己稳住，把头发甩到眼前，逼得医生松开她的手，好让她把头发重新拢回去，然后微微侧过脸瞥着他，把话说完——「而且好好地、好好地保存它。再见，赫伦医生。」说完她就走了。
+
+而赫伦医生望着她翩然掠过洒满阳光的草坪、消失在老宅灰石门廊底下，心里暗想：普天之下，不论哪个角落，从前可曾有过、将来又是否可能有这样一个又甜美又迷人、却又如此任性难驯的生灵——像莱蒂丝·特雷马滕这样的？
+
+### I / 一
+
+===Original===
 "'In this treatise,'" read Professor Thurstane, laying down his pen and taking up his manuscript, "'I desire to present the philosopher, not as a man destitute of emotion or passion, but as one having both under such perfect control that he can say to this or that emotion or passion "go," and it goeth, or "come," and it cometh.' Yes, I think that will do for a beginning." He broke off abruptly, exclaiming, "Confound it, who's that?" as a timid rap sounded at his door.
 
 ===Chinese===
@@ -288,65 +586,315 @@ Nellie and Cousin Lavinia looked at each other.
 
 "哦，务必要请他们留下！"内莉说着，朝那扇紧闭的门投去一个促狭的眼神，那位英俊的盖伊的身影仍历历在她心头。"我要是你的话，就告诉他们，约翰叔叔要是知道他们能来跟咱们住上个十天半个月的，准会高兴得不得了。"
 
-### I / 一
+# Rhea / 蕾娅
+
+## A Woman of the World / 世故女人
 
 ===Original===
-> "£200 Reward. Disappeared from her home, Amy, only daughter of Stephen Warden, Esq., of the High Elms, Harleyford. Age, 17; height, 5 ft. Dark hair and eyes, oval face, small nose, mouth, and chin; remarkably small hands and feet; dressed in dark blue silk walking costume, broad brimmed felt hat, with light-blue ostrich feather. Jewellery worn—a gold butterfly brooch, and butterfly earrings; on the third finger of left hand, an antique ruby ring—one large stone, surrounded with eight small diamonds, set in a garter with buckle; motto on garter, 'Sans espoir je meurs.' The young lady was last seen on the morning of the 14th of August, leaving the park lands, and entering the high road leading to Dunwich. Information to be given to Inspector Smythe, Dunwich Police Station, who will pay the above reward on the young lady's restoration to her family, or portions of the amount according to the value of the information received."
+“She is of the world﻿—worldly, I fear,” said the Bishop of St. Cheviot’s to his chaplain, with a solemn shake of the head; “however, you may as well bring the charity to her notice; I dare say she will put her name down as patroness and give you a cheque for a good round sum.”
+“Hm’m,” said Lord Chenevix musingly, as from the window of his club he watched Lady Glencross drive past in her neat Victoria, “if they admitted women into the diplomatic service she’d have made a name for herself. It passes my comprehension how that woman has managed to retain the family jewels and her enormous jointure, and yet keep on good terms with every member of the Glencross family﻿—her gouty old father-in-law included. Bless my soul! it seems only yesterday that I saw her in a brown holland pinafore, picking gooseberries in the vicarage garden, and today, she is a persona grata in the best sets!”
 
 ===Chinese===
-> "悬赏 200 英镑。艾米（Amy），哈利福德（Harleyford）高榆庄（High Elms）斯蒂芬·沃登先生（Stephen Warden, Esq.）之独女，自家中失踪。年龄 17 岁；身高 5 英尺。黑发黑眸，鹅蛋脸，鼻、口、下颌均小巧；手足异常纤小；身穿深蓝色丝绸外出裙装，宽檐毡帽，缀以浅蓝色鸵鸟羽毛。所佩戴之首饰——一枚金质蝴蝶胸针及蝴蝶形耳环；左手无名指上一枚古董红宝石戒指——主石一颗，四周环绕八颗小钻石，镶嵌于带扣的吊袜带（garter）式样之中；袜带上有铭文：『无望而亡（Sans espoir je meurs）。』该少女最后于 8 月 14 日上午被人见到离开庄园林地，走上通往丹威奇（Dunwich）的大路。知情者请向丹威奇警察局史迈斯巡官（Inspector Smythe）禀报；待该少女交还其家人，即由其支付上述赏金，或视所获情报之价值，酌付部分赏金。"
+“她是尘世里的人——恐怕，太尘世了，”圣切维奥特教区主教（Bishop of St. Cheviot’s）对他的随行牧师说，庄重地摇了摇头，“不过，你不妨把那桩慈善事业向她提一提；我敢说，她会乐意列名做赞助人，还会给你开一张数目可观的支票。”
+“嗯，”切内维克斯勋爵（Lord Chenevix）若有所思地说，一面从俱乐部窗口望着格伦克罗斯夫人（Lady Glencross）乘着她那辆精致的维多利亚式敞篷马车（Victoria）驶过，“要是他们肯让女人进外交界，她准能挣出一番名声来。这个女人究竟是怎么做到既保住了家族的珠宝和她那份巨额的寡居赡养产（jointure），又同格伦克罗斯家上上下下每一个人都相安无事——连她那位患痛风的老公公也不例外——这实在超出我的理解。天哪！仿佛还是昨天，我见她系着棕色荷兰麻布围裙，在牧师宅的花园里摘醋栗；今天呢，她已经是上流社交圈子里受欢迎的人（persona grata）了！”
 
 ===Original===
-The above handbill appeared one bright summer's morning on the walls of Dunwich Police Station, and on all the principal buildings of that busy manufacturing town.
-
-Hardworking men of business found time, in the midst of their buying and selling, to stop and read, and wonder how it was possible that any young lady, well looked after, as Miss Warden undoubtedly was, well-known, too, in the neighbourhood, and surrounded by relations, friends, and servants, could thus disappear from their very midst, at noonday, and leave no trace of any sort.
+Some persons in society were wont to aver that luck, pure and simple, had been a prime factor in Lady Glencross’s career from first to last. Luck, they said, had sent young Lord Glencross hunting over the glebe land; had made his horse throw him just outside the vicarage door; had broken his leg and kept him for six weeks a prisoner at the vicarage with Miss Rhea Crossley, the vicar’s daughter, in sole attendance on him, an attendance that eventually was to bring about the young lady’s marriage into the noble family.
+Here others would occasionally take up the parable and add: that luck had still further befriended the young lady by killing her scamp of a husband, within a year of the wedding-day, in a railway accident between Neuilly and Paris. And then they would hint at some disgraceful love episode connected with the affair and break off with a smile that seemed to say: “An’ if I would I could tell a tale.” Lady Glencross had passed upon herself and her career a slightly different verdict, when some eight years previously she had put off her widow’s weeds after wearing them for the conventional two years.
 
 ===Chinese===
-上述悬赏告示（handbill）在一个明媚的夏日清晨，出现在丹威奇警察局的墙上，以及那座繁忙的制造业集镇里所有主要建筑的墙面上。
-
-那些终日忙碌的商人们，在买卖的间隙中也抽出工夫驻足读上一读，心里纳闷：一位像沃登小姐（Miss Warden）那样显然备受呵护、在邻里间又有名望、身边围着亲戚、朋友和仆从的少女，怎么会在光天化日之下从他们当中就这样消失，连半点蛛丝马迹都不留下。
+社交界里有些人惯于断言：运气——不折不扣的运气——从头到尾都是格伦克罗斯夫人一生际遇中的头号因素。他们说，是运气把年轻的格伦克罗斯勋爵（Lord Glencross）引到牧师俸地（glebe）上打猎；是运气让他的马偏偏在牧师宅门口把他摔了下来；摔断了他的腿，把他在牧师宅里困了六个星期，由牧师的女儿蕾娅·克罗斯利小姐（Miss Rhea Crossley）独自一人侍奉左右——而这段侍奉，最终带来了这位年轻小姐嫁入贵族之家的结局。
+说到这里，另一些人偶尔会接过话头补充道：运气对这位年轻小姐还可算加倍眷顾——婚后不出一年，就让她的那个无赖丈夫死于讷伊（Neuilly）与巴黎（Paris）之间的一场铁路事故。接着他们便暗示这事牵扯着某段不体面的风流艳史，随即带着微笑煞住话头，那笑意仿佛在说：“只要我愿意，我还能讲出一段故事来。”而格伦克罗斯夫人对自己和自己的一生所下的评语，却略有不同——那是大约八年前，她按惯例守满两年寡、脱下寡妇丧服的时候。
 
 ===Original===
-Harleyford was situated about five miles from Dunwich, and Mr. Warden's house about three from the local railway station. A well-traversed high road led from his estate to the market town—Dunwich. This the young lady had been seen to enter about ten o'clock on the morning of the 14th of August, by some country people, with whom she exchanged greetings. From that moment nothing more had been seen nor heard of her, and it was, as the country people expressed it in their broad Leicestershire dialect, "as though the earth had opened, and swallowed her up," so completely had all traces of her been lost.
-
-Well-to-do tradesmen and thriving farmers, passing by, read the handbill with a sort of shudder. Here was a young lady taking her usual morning walk on a bright summer's day; she wishes her neighbours a gay good morning with a nod and a smile, goes on her way, and lo! nothing more is seen or heard of her. After this, who was safe? And with a sigh and a shiver, and a thought of their own young daughters at home, they went their way to ponder over the strange occurrence.
-
-The county people by scores left their cards on Mr. and Mrs. Warden; heard how they had waited breakfast for their daughter, then luncheon, then dinner—how they had sent their men far and near to scour the country—how every river had been dragged, every infirmary and hospital searched, every railway official questioned and cross-questioned as to whether the young lady had been seen entering either station—how the parents had racked their brains to discover any possible or impossible pretext which could drive their daughter from her home—how that now, well-nigh brokenhearted, after a fortnight of wearying suspense, they had folded their hands and prayed for any news, even the worst that might come.
+“I live on, the anticlimax to my own story,” she had said to herself as she donned her laces and jewellery once more. “From a poetic point of view I ought to have died when my love and my faith in man died. Yet here am I, never more alive than I am today; never before more ready to enjoy dress, dancing, opera, play, yachting﻿—everything! Perhaps, after all, those are happiest who get rid of that troublesome thing called a heart at the very outset of their career, and set themselves to make sensations do duty for it in the future.”
+“To make sensations do duty for a heart” had sounded very well in her ears. The sentence had a touch of epigram in it She took it for her text, so to speak, and based her daily life upon its doctrine. She swept her memory clean of all haunting images of the past, of her first early delirium of love, and of her terrible awakening from that delirium when her husband’s sudden death placed in her hands, together with his private papers, the records of his dissipations before and after his marriage. She rigidly excluded from her life alike friendships and enmities that threatened to throw roots beneath a surface soil, and filled her days with an easy round﻿—not treadmill grind﻿—of society pleasures. To be on good terms with all the world (including her husband’s relatives) was as distinctly productive of pleasurable sensations as it was to be well dressed and generally admired. So she spared no pains to achieve both results. Also a good-natured action now and again was apt to give her soothing, pleasant thoughts when she laid her head on her pillow at night; consequently, she was ready at any moment to open her purse-strings at the call of charity, and not at all unwilling to pose as “my lady bountiful” to the large circle of impecunious relatives whom she had left behind in her upward career.
 
 ===Chinese===
-哈利福德距丹威奇约五英里，而沃登先生（Mr. Warden）的宅邸距当地火车站约三英里。一条行人往来不断的大路从他家庄园直通那座集镇——丹威奇。8 月 14 日上午十点左右，有人亲眼看见这位少女走上这条大路，几位与她相互寒暄过的乡下人可以作证。自那一刻起，再没有人见过她，也没有人听到过她半点音讯；正如那些乡下人用他们那口浓重的莱斯特郡（Leicestershire）方言所说，『简直就像大地裂开了口，把她给吞了下去』，她的形迹竟消失得如此干净。
-
-富裕的店主和日子兴旺的农夫们打这儿经过，读着这张告示，都不由打了个寒噤。一位少女，在一个明媚的夏日清晨像往常一样散步；她点头微笑，向邻里道一声愉快的早安，接着往前走去——瞧！此后就再没人见过她、再没听到她半点音讯。这等事一出，还有谁能保得平安？他们叹息着、战栗着，心里惦记着自家屋里的小女儿，一路走一路揣度着这桩蹊跷事。
-
-郡里的体面人家成群结队地到沃登先生和沃登太太（Mrs. Warden）府上留下名片；听人讲述他们如何等女儿下来吃早饭，又等她吃午餐，再等她吃晚饭——如何把家中的仆从派到四面八方去搜遍乡野——如何把每一条河都拖捞过，每一所救济院和医院都查寻过，每一个铁路职员都盘问再三，问她是否被人见着走进了哪一座车站——做父母的又如何绞尽脑汁，要找出任何一个或说得通或说不通的由头，好解释女儿为何会离家出走——而如今，在足足两个星期揪心的煎熬之后，他们几乎心碎，只能束起双手，祈求得到任何消息，哪怕是最坏的消息也好。
+“我活了下去，成了自己故事里虎头蛇尾的续篇，”她重新披戴上花边与珠翠时对自己说。“从诗的角度看，我的爱情和对男人的信心死去的那一天，我也本该死去。可我如今还在这儿，从来没有像今天这样活得有生气；也从来没有像今天这样，随时预备享受衣裳、跳舞、歌剧、戏剧、游艇出海——一切！也许说到底，最幸福的还是那些在人生一开头就扔掉了心这件麻烦东西的人，从此打定主意，让种种感官刺激替它当差。”
+“让感官刺激替一颗心当差”，这话在她听来漂亮极了。这句话里带几分警句的机锋。可以说，她把它立作了箴言，把自己的日常生活建立在这条教义上。她把记忆打扫得干干净净，扫掉过去一切萦绕不去的旧影，扫掉她最初那阵爱情的迷醉，也扫掉从那迷醉中可怕醒来的经历——丈夫猝然死去，把他婚前婚后放荡生涯的记录，连同他的私人文件，一齐交到了她手里。凡是可能在这层浅土之下扎下根去的友谊与仇怨，她一概严格地摒除在自己的生活之外，再用一连串轻松——绝非苦役磨盘似的——社交享乐，把自己的日子填满。同全世界（包括她丈夫的那些亲戚）保持良好关系，分明同衣着考究、人人称羡一样，能生出愉悦的感受来。所以她不辞辛劳，务使两样都做到。再者，隔三差五行上一件善举，夜里头一挨着枕头，也容易给她带来安稳愉快的念头；因此，慈善一有呼唤，她随时乐于解囊，而且半点不勉强，甘愿在她一路高升途中撇下的那一大圈穷亲戚面前，摆出一副“大善人太太”（my lady bountiful）的姿态。
 
 ===Original===
-"It is beyond mystery," said old Lady Nugent to her young lady companion, driving along the very same high road which had seen the last of poor Amy, and looking right and left in the hedges, as though she expected to find some traces of her there; "If the girl had had any love troubles, one could understand it better; for the young, foolish things at seventeen are often driven to some desperate folly by a man's wicked eyes. But everyone knows she could have made the best match in the county if she had liked. There's young Lord Hardcastle, who absolutely worships her—fastidious and faultfinding as he is; and as for Frank Varley, the rector's son, with his £10,000 a year, he is positively mad after her."
-
-"Yes, my lady," responded the companion, "and it is well known that neither Mr. nor Mrs. Warden cared in the least whom she chose. Ah! she was always a coquette, even in the schoolroom. Those young, bright things with so much money, and so many chances generally choose badly after all, and run away with some groom, or footman. Depend upon it, my lady—"
-
-"Don't be an idiot, Matthews," interrupts the dowager, "talk about things you understand. It has been ascertained beyond doubt that no one but Miss Warden is missing, far or near. Besides, the young lady, however playful and vivacious she might be with her equals in station, was too wellborn and well-bred to permit the slightest familiarity from an inferior. She would not have suffered such a thing any more than I should myself," with a withering glance at Matthews. "Tell George," she added, pulling violently at the check-string, "to drive past the police station. I want to see what they have put in the handbills."
+Thus it came about that when, at the close of her tenth year of widowhood, certain of these relatives wrote to her on behalf of her little cousin, Dulcie Crossley, stating that she had been left well-nigh alone in the world by the death of her parents, and would stand no chance of getting an entrée into society unless she held out her hand, Lady Glencross wrote immediately in reply: “Send her up to me at once, and I will take care that she is well launched.”
+It had been all very well for Lady Glencross to congratulate herself on having got rid of “that troublesome thing called a heart.” Towards the end of that eventful tenth year of her widowhood, circumstances arose that made her a little doubtful as to whether that desirable result had been attained. Lord Carthewe, an old playfellow and early friend, returned to England after a long period of foreign diplomatic service: the old friendship was renewed, an easy intimacy was maintained, and eventually an offer of marriage was the result.
 
 ===Chinese===
-"这已不是寻常的蹊跷了，"年迈的纽金特夫人（Lady Nugent）对她的年轻女伴从说道——她正乘车驶过那条目睹可怜的艾米最后身影的大路，左顾右盼地查看路两旁的树篱，仿佛指望在那儿寻出些什么踪迹来；"这姑娘要是真有什么情场上的烦恼，倒还好理解些；因为十七岁的痴情丫头，常会被男人那双坏眼睛勾引得干出什么不顾死活的糊涂事来。可人人都知道，她要是乐意，全郡最好的一门亲事都随她挑。年轻的哈德卡斯尔勋爵（Lord Hardcastle）——尽管他那么挑剔、那么爱吹毛求疵——简直把她奉若神明；至于教区长（rector）的儿子弗兰克·瓦利（Frank Varley），一年有一万英镑（£10,000）的进账，追她追得简直都疯了。"
-
-"是啊，夫人，"女伴从应道，"而且大家都知道，沃登先生也好，沃登太太也好，对她挑中谁都毫不在意。唉！她打从在学堂里那会儿，就是个卖俏女子（coquette）了。那些又有钱、机会又多的年轻俏丫头，到头来往往挑得很糟，跟个马夫或者男仆私奔了事。您信我的话吧，夫人——"
-
-"别说傻话了，马修斯（Matthews），"这位太夫人（dowager）打断她，"讲点你懂的事儿吧。已经查得一清二楚，远近一带失踪的，只有沃登小姐一个人，再无他人。再者，这位小姐无论跟与她同等身份的人怎样嬉笑活泼、灵动俏皮，她的出身和教养都太好，断不会容许下等人有半分放肆。这种事她跟我一样，是断断忍受不了的。"说着，她朝马修斯投去一道令人难堪的目光。"告诉乔治（George），"她又补上一句，使劲扯了扯传话铃绳，"把车赶过警察局去。我要瞧瞧他们在告示上都写了些什么。"
+就这样，到了她守寡第十年将尽的时候，这些亲戚里有几位为了她的小表妹杜尔西·克罗斯利（Dulcie Crossley）写信给她，说这孩子因父母亡故，在这世上几乎孤身一人，除非她肯伸出援手，否则全无踏进社交界的指望。格伦克罗斯夫人当即回信道：“马上把她送到我这儿来，我保管让她顺顺当当地进入社交界。”
+格伦克罗斯夫人庆幸自己扔掉了“心这件麻烦东西”，这原也无可厚非。可在她那多事连连的守寡第十年临到末尾时，种种情形却叫她有些犯疑：那个称心如意的结果，究竟达成了没有。卡鲁勋爵（Lord Carthewe）——她旧日的游伴、早年之交——在国外外交界供职多年之后回到了英国：旧日的友谊重续起来，两人保持着一种轻松的亲密，最终的结局，便是一次求婚。
 
 ===Original===
-And, as the old lady drives through the crowd of stragglers gathered about the station-house doors, two others, with white, anxious faces, are standing there, reading the printed lines. Tall, fair, muscular Frank Varley, the rector's scapegrace son, the best rider, runner, and rower in the county—the first in all mischief—in all breakneck adventures—and yet more sought after at balls and garden parties, than the richest lord, or the most eligible unmarried baronet—his mother's darling and pride, and a constant source of anxiety and apprehension to his father.
-
-As he reads, his brow darkens. "By heaven!" he mutters through his set teeth, "there has been foul play somewhere. She held my hand for a moment only, at the ball the night before, under the large oleander tree, and called me her own Frank; and then, coquette as she is, the next minute she told me she meant her own brother Frank—I had been so good to her. Shall we all sit still with folded hands, and let a girl like that be stolen from our very midst? A thousand times, no!" And then aloud, with a full-drawn breath, "By heaven! no corner of the earth shall hide her from me; by land and by sea, by night and by day, I will search the whole world through, till I find her, living or dead."
-
-"You are right," exclaims a voice at his elbow, and Lord Hardcastle's dark pale face, with thin, clear-cut features, looks over his shoulder. ("Kid-gloved Hardcastle" he was sometimes called by his sporting and boating friends, on account of his super-refinement and dainty fastidiousness.) "You are right; there has been some foul play here—some deed of iniquity which must be brought to light. We, who have been rivals hitherto, may well join hands now." He extends his thin white hand, which Varley grasps in a strong, firm hold. "I repeat your own words; 'no corner of the earth shall hide her from me; by land and by sea, by night and by day, I will search the whole world through till I find her, living or dead.'"
+Lord Carthewe was a man of about five-and-thirty, handsome, distinguished and of refined tastes; his estates were unmortgaged, his reputation without reproach. Yet all that Lady Glencross could find to say to him, in place of the “yes” he so confidently expected, was, “Let me have time to think. I cannot give you an answer now. This day week will be my yearly ball. Come to me at the close of it and I will give you an answer, but, pray﻿—pray keep away from me till then.”
+An odd request this. It was born of a vague fear lest, after all that had come and gone in her life, she had not the love to give this man that he had a right to expect from the woman he made his wife. The fear grew upon her as the week ran its round. It brought a wail in its wake.
+“Ah! if he had but come to me at the first, when my heart was young and fresh and true,” she said to herself, as she stood before her mirror, wondering over the shining eyes and bright hair that had refused to endorse the record of her past experiences.
 
 ===Chinese===
-当老太太乘车穿过聚在警察局门口那群东张西望的闲人时，另有两个人，脸色苍白、神色焦灼，正站在那儿读着那印成的字行。高挑、金发、筋骨强健的弗兰克·瓦利，教区长那个浪荡子（scapegrace）儿子，全郡最出色的骑手、奔跑者和桨手——惹是生非样样拔头筹——玩命冒险回回冲在前——可是在舞会和花园茶会上，他比最阔绰的勋爵、最抢手的未婚从男爵（baronet）都更受人追捧——他是母亲的心肝宝贝和骄傲，却是父亲心中绵绵不绝的忧虑与担惊之源。
+卡鲁勋爵年约三十五，相貌英俊，气宇出众，趣味高雅；他的田产未曾抵押，他的名声无可訾议。然而，格伦克罗斯夫人面对他满心笃定等着的那声“好”字，所能说出口的，却只有：“让我有时间想想。眼下我还不能给您答复。下星期的今天是我的年度舞会。到舞会散场时您来找我，我便给您答复，可是求您——求您在那之前远远避开我。”
+这是个古怪的请求。它生自一种隐隐的恐惧：在她这一生经历了那么多来来去去之后，恐怕她已经拿不出这个男人有权指望从妻子那里得到的爱了。那一个星期一圈圈转过去，这恐惧在她心里也一分分长大。它还带来了一声哀叹。
+“啊！要是他一开始就来找我，趁我的心还年轻、还新鲜、还真挚的时候就好了，”她站在镜子跟前，暗自说道，一面惊异于那双明亮的眼睛和光泽的头发，竟不肯为她过去的经历作证。
 
-他读着读着，眉头阴沉下来。"老天为证！"他咬紧牙关嘟囔道，"这中间必有阴谋鬼祟。就在前天晚上的舞会上，在那棵大夹竹桃树下，她只握了一下我的手，叫我做她的弗兰克；可她这卖俏女子（coquette），转眼工夫又告诉我，她指的是她的弗兰克兄弟——因为我待她太好了。难道我们都该袖手叠着手，眼睁睁看着那样一个姑娘从我们当中被人掳走吗？一千个不愿意！"接着他深吸一口气，大声说道："老天为证！天底下没有一个角落能把她藏住，不让我找到；无论陆上海上，无论白昼黑夜，我都要搜遍整个世界，直到找着她，是死是活都要找着。"
+===Original===
+Lady Glencross’s ball﻿—the one and only ball that she was in the habit of giving at the height of the season, always marked a red-letter day in the calendar of ball-goers. Her house in Park Lane was large, and had been altered and adapted expressly for ball-giving, and she spared neither time, thought nor money to render the evening’s entertainment a brilliant success. The ball on this occasion was to be made specially interesting by the début of Miss Dulcie Crossley, the little country cousin.
+People had been somewhat startled by Lady Glencross’s good-nature towards her young relative, and were inclined to read a double motive in it﻿—a wish to set off cultured beauty and town-bred grace by juxtaposition with simplicity and (perhaps) gaucherie.
+“Muslin sets off brocade and muslin suffers proportionately,” they said. “Sweet seventeen cannot hold its own against thirty-one, backed up by Bond Street milliners and family diamonds.”
+The wiseacres were to be a little out in their reckoning. If sweet seventeen had to go to the wall, it would only be after a neck and neck race; it ran the milliners and the diamonds hard on the night of the ball, at any rate.
 
-"你说得对，"他肘边一个声音嚷道，哈德卡斯尔勋爵那张黝黑苍白的脸，带着瘦削、轮廓分明的五官，从他肩头探了过来。（他那帮赛马、划船的朋友有时管他叫"戴手套的哈德卡斯尔"（Kid-gloved Hardcastle），因为他过分讲究，又娇气又挑剔。）"你说得对；这儿必有阴谋鬼祟——必有某桩伤天害理的勾当，非得让它大白于天下不可。我们俩至今一直是情敌，如今倒大可携起手来。"他伸出那只瘦白的手，瓦利紧紧一握，握得结实有力。"我把你自己的话再说一遍：『天底下没有一个角落能把她藏住，不让我找到；无论陆上海上，无论白昼黑夜，我都要搜遍整个世界，直到找着她，是死是活都要找着。』"
+===Chinese===
+格伦克罗斯夫人的舞会——她在社交旺季鼎盛时分唯一惯常举办的舞会——历来是舞客们日历上的红字大日子。她那座帕克巷（Park Lane）的宅邸很宽大，又专为举办舞会改建增修过，而且无论是时间、心思还是金钱，她一概不惜，务求晚会办得辉煌成功。这一次的舞会，还要因乡下小表妹杜尔西·克罗斯利小姐的初次登场而格外引人瞩目。
+人们见了格伦克罗斯夫人对这位年轻亲戚的好心，不免有些吃惊，并且倾向于从中读出双重动机来——想拿朴实无华（也许还有生涩笨拙）作陪衬，好映衬出教养出来的美貌和都市养成的风韵。
+“细洋纱把锦缎衬得好看，细洋纱自己也就按比例吃了亏，”他们说。“甜美的十七岁敌不过三十一岁，何况背后还有邦德街（Bond Street）的女帽商和家族的钻石撑腰呢。”
+这些自作聪明的先生们，这回可要失算一点儿了。就算甜美的十七岁注定败下阵来，那也得先经过一场并驾齐驱的角逐；至少在舞会那晚，她是把女帽商和钻石逼得很紧的。
+
+===Original===
+“She is all violet eyes and white tulle,” was Lord Chenevix’s first verdict upon the débutante, as he bowed his introduction to her. Ten minutes later he had something else to say. It was: “She might be a little angel who has somehow fluttered out of Paradise, and can’t find her way back! There’s no dancing-master in this world who could have given her that grace and elegance, I’ll undertake to say. Anything more exquisite than that last round of cotillon I have never seen in any ballroom.”
+Lord Carthewe was Dulcie’s partner in that cotillon. He appeared bent on strictly carrying out Lady Glencross’s wish to the very letter, and, after his first shake hands with her at the drawing-room door, had drifted into the ballroom, and she had only caught an occasional glimpse of him over the heads or between the shoulders of the swaying crowd of dancers.
+
+===Chinese===
+“她整个人就是一双紫罗兰色的眼睛，一身白纱，”切内维克斯勋爵向这位初入社交界的少女躬身致意时，下的头一个评语便是如此。十分钟之后，他又有话要说了。那便是：“她活脱是个小天使，不知怎么从天堂里扑棱棱飞了出来，找不到回去的路了！我敢担保，这世上没有哪个舞蹈教师教得出她这份优雅和风姿。方才那一轮科蒂永舞（cotillon）的收尾，比我在任何舞会上见过的都更精美。”
+在那场科蒂永舞里，杜尔西的舞伴正是卡鲁勋爵。他仿佛铁了心，要把格伦克罗斯夫人的嘱咐一字不差地照办到底：在客厅门口同她初次握手之后，便一头漂进了舞厅，她只能隔着攒动舞客的头顶或肩背的缝隙，偶尔瞥见他一眼。
+
+===Original===
+“Can’t make it out﻿—think there must be something up between the two,” said young Hartley, of the Lancers, to a tall, slim, smooth-faced young fellow who stood beside him. “Twycross laid me a fiver the match would come off within six weeks﻿—fancy he’ll have to pay up, after all.”
+“I think you and Twycross might find something better to stake your fivers on than a lady’s private affairs,” answered the young man thus addressed.
+He spoke with a hot vehemence, that brought all the blood to his fair, boyish face. It was no secret that Trevor Yorke, aged exactly one-and-twenty, was more than “overshoes in love” with the fair widow of thirty-one.
+
+===Chinese===
+“真弄不明白——我看这两个人之间准有些名堂，”枪骑兵团的年轻哈特利（Hartley），对站在他身旁的一个高挑瘦削、脸面光洁的年轻人说道。“特威克罗斯（Twycross）跟我赌五英镑，说这门亲事不出六个星期准成——瞧着吧，到头来掏钱的还得是他。”
+“我看你和特威克罗斯，大可以把你们那五英镑押在比一位太太的私事更有意义的东西上，”被搭话的年轻人答道。
+他说这话时带着一股火辣辣的激愤，血全涌上了他那张白皙的、孩子气的脸。特雷弗·约克（Trevor Yorke）刚满二十一岁，他对这位三十一岁的俏丽寡妇爱得早已不止是“深陷情网”，这早不是什么秘密。
+
+===Original===
+Lady Glencross’s brocade made a pretty spot of colour against a background of greenery, as she stood for a few minutes watching the dancers. She was a tall, fair, pale woman, with keen, deep-seated eyes, and a pleasant “society smile.” She had taken special pains with her dress that night. It was of a delicate shade of salmon-pink, looped back with brown orchids, over a petticoat richly embroidered in silver. Her hair, drawn low on her forehead, was crowned with a diamond tiara, and the Glencross diamonds and emeralds sparkled on her white neck and arms.
+That “wind-waved tulip-bed” of swaying, many-tinted dancers, held but one form for Lady Glencross﻿—that of Lord Carthewe.
+“How kind it was of him,” she said to herself, “to single out little Dulcie in this way and show her such marked attention!” How loyal, too, to herself thus to carry out her wishes to the very letter and not distract her by attentions that might retard the answering of the difficult question which, although it had been before her mind all through the week, appeared as far off as ever from being set at rest. Amid all these surrounding distractions it kept its grip upon her mind.
+
+===Chinese===
+格伦克罗斯夫人站在那里看了几分钟舞客，她的锦缎裙衫在一片苍翠的底子上，成了一小团悦目的色彩。她是个高挑、白肤、面色苍白的女子，一双锐利的、深陷的眼睛，挂着一副讨人喜欢的“社交微笑”。那天晚上，她在衣装上格外下了功夫：一身娇嫩的鲑肉粉色，绾着棕色兰花，底下衬一条银线绣花的富丽衬裙。她的头发低低拢在额前，头顶钻石头冠，格伦克罗斯家的钻石和祖母绿，在她雪白的颈项和臂膀上熠熠放光。
+那片摇曳的、色彩缤纷的舞客，宛如风中起伏的郁金香花坛，可在格伦克罗斯夫人眼里，只盛得下一个身影——卡鲁勋爵的身影。
+“他多好啊，”她自忖道，“这样单单挑出小杜尔西来，对她这般殷勤眷顾！”他对她又多么忠心，就这样把她的嘱咐一字不差地照办到底，不用殷勤来搅扰她，免得妨碍她回答那个难题——这问题虽然整整一个星期都悬在她心头，此刻却同先前一样遥遥没有着落。四下里尽是纷扰，它却依旧牢牢攥住她的心思不放。
+
+===Original===
+“Shall it be ‘yes,’ shall it be ‘no?’ ” she found herself whispering to herself; and to her fancy the band in the gallery overhead caught up the words as a sort of refrain and gave it out in the light valse tune which before had seemed to her wordless.
+It was a variant on Marguerite’s question to the flower-petals: “he loves me, he loves me not.” Lady Glencross toyed nervously with the orchids in the bosom of her dress, half wondering if she interrogated them what answer they would give.
+“Lady Glencross,” said Lord Chenevix’s voice at her elbow; “may I find you a seat? Now, I must compliment you on your little cousin’s dancing. I have come to the conclusion that she must have learnt it in some other sphere. Anything more graceful and poetic I have never before seen. They say she has been staying with you for some little time; now tell me, how is it I have never before had the pleasure of meeting her?”
+
+===Chinese===
+“是‘好’，还是‘不好’呢？”她发觉自己在悄悄自语；在她的想象里，头顶楼座上的乐队把这几个字接了过去，当作一支叠句，用那支方才在她听来还无言的轻快华尔兹（valse）曲调，奏了出来。
+这不过是玛格丽特（Marguerite）问花瓣的那句问话的变体：“他爱我，他不爱我。”格伦克罗斯夫人神经质地捻弄着胸前衣襟上的兰花，心里半是纳闷，若她来问它们，它们会给出个什么答案。
+“格伦克罗斯夫人，”切内维克斯勋爵的声音在她肘边响起，“要我给您找个座位吗？哦，我可得恭维您这位小表妹的舞姿了。我已经得出结论：她这舞必定是在别的什么世界里学的。比这更优雅、更有诗意的，我从来没有见过。听说她在您这里小住了些时日；那么请告诉我，怎么我从前竟没有福气见到她呢？”
+
+===Original===
+Lady Glencross looked her satisfaction. She liked to feel that little Dulcie did credit to her blood relationship; that, surrounded as she was by some of the best-bred, best-dressed women that England numbered in her aristocracy, she yet shone out as a star among them all. Dulcie, she explained, had been staying with friends in Paris for the past three weeks; had, in fact, only returned on the previous day on purpose for the ball. Yes, she was graceful; and certainly had improved in her good looks during her stay in Paris. She was glad, too, to be able to say that Dulcie had instincts in the art of dress, and the good dresser, like the poet, must be born, not made.
+The cotillon came to an end; the dancers in a stream flowed past into the pleasanter atmosphere of corridors and conservatories.
+“Isn’t it possible to shake your resolve? Will you not give me one valse﻿—one, only one?” said a voice over her shoulder.
+
+===Chinese===
+格伦克罗斯夫人脸上流露出满意的神色。她乐于感到小杜尔西没有辱没她们的那点血亲之谊；乐于感到她纵然身处英国贵族门第里一些教养最好、衣着最出色的女人们中间，依然像一颗明星，在她们当中光彩夺目。她解释说，杜尔西先前在巴黎的朋友家住了三个星期；实际上，前一天才特意赶回来出席舞会。是的，她风姿优雅；在巴黎住过这一程，容貌也确实更出挑了。她也很高兴能说一句：杜尔西在穿着打扮这门艺术上颇有天分——而善于穿衣的人，同诗人一样，必须是天生的，不是造就得出来的。
+科蒂永舞到了尾声；舞客们汇成一道人流涌了过去，涌入走廊和暖房那更惬意的空气里。
+“难道没法子动摇您的决心吗？您不肯给我一支华尔兹——一支，只一支吗？”一个声音在她肩后说道。
+
+===Original===
+Lord Chenevix drew back to make way for Trevor Yorke.
+Something in the young man’s voice startled her, yet she could scarcely have said what.
+She answered a little coldly: “I dance only by deputy now. You will be fortunate if you can get Dulcie to give you a dance; she is very much in request tonight.” And the thought in her mind as she said this was: “Now what a good thing it would be if Dulcie were to take this foolish boy in hand, and make him fall in love with her. He was, in all respects, a good parti, except for a woman of one-and-thirty﻿—the very match she would desire for little Dulcie.”
+
+===Chinese===
+切内维克斯勋爵退后一步，给特雷弗·约克让路。
+这年轻人的声音里有什么东西让她吃了一惊，可她又几乎说不上来那是什么。
+她回答得有点冷淡：“如今我跳舞全凭‘代劳’了。您若能求得杜尔西赏您一支舞，就算您运气；今晚她可是抢手得很呢。”她说这话时心里的念头是：“要是杜尔西肯把这傻孩子接手过去，让他爱上她，那该是多好的事。他样样都算得一门好亲——只除了对一个三十一岁的女人而言；他正是我愿意许给小杜尔西的夫婿。”
+
+===Original===
+The tide of dancers, influx and reflux, brought Dulcie to her side, for a brief space, without a partner in her train.
+“Rhea,” said the girl suddenly and sharply, as if the words were startled out of her, “how beautiful you are! I never knew it till tonight! I do not wonder that﻿—” She broke off as abruptly as she had begun.
+Rhea was a little surprised. “It is very good of you to pay me compliments,” she answered. “I think my dress should have some of the credit of my good looks.”
+
+===Chinese===
+舞客的潮水一涨一落，把杜尔西送到了她身边，短短片刻，身后没有跟着舞伴。
+“蕾娅，”姑娘突然而急促地开了口，仿佛这些话是被惊出来的，“您多美啊！我到今晚才知道！难怪——”她像蓦然开头那样，又蓦然收住了。
+蕾娅有几分惊讶。“您肯夸我，真是客气，”她答道，“我想，我今晚的容貌，这身衣裳也该分上一半功劳。”
+
+===Original===
+Those two made “a picture fair to look on,” as, for a few seconds, they stood side by side; the elder woman tall, queenly in her delicately-tinted brocades, and the younger, in her soft, floating white draperies, with her rose-leaf complexion and large upturned eyes that seemed, to Rhea’s fancy, to have suddenly caught a strangely pathetic expression.
+Over their heads hung a life-size portrait of a Glencross ancestress, in early Victorian dress, with hair arranged *à l’Impératrice Eugénie*. The portrait was the work of a notable artist, but the living picture, standing beneath it, so to speak, took all the poetry out of it﻿—modernised it, vulgarised it.
+The band recommenced; Dulcie was carried off by an eager partner, and Rhea found her attention claimed now by this person, now by that. The music had changed from the smooth, gliding valse to a sprightly gavotte. All the same, however, to Rhea’s fancy, it held the old refrain﻿—there was no silencing it, no getting rid of it. It was in vain that she left the ballroom and went back to the drawing-rooms, the music seemed to follow and haunt her there, with its perpetual iteration of “Shall it be ‘yes’﻿—shall it be ‘no’?” Beneath the wearisome round of society platitudes, to which she was forced to listen and to reply, she found herself saying to herself vaguely, dreamily: “What is love? What is love? In the old, foolish, girlish days I knew, or thought I knew. But now﻿—” she broke off, mentally shrugging her shoulders at herself.
+
+===Chinese===
+这两位并肩立了几秒钟，真成了“一幅赏心悦目的图画”：年长的女子高挑、王后般端庄，一身色泽淡雅的锦缎；年轻的那位一身柔软飘拂的白纱，玫瑰花瓣似的脸色，一双仰望的大眼睛——在蕾娅看来，那双眼睛似乎突然染上了一种奇异的凄楚神情。
+她们头顶上悬着一幅真人尺寸的画像，画的是格伦克罗斯家的一位女祖先，一身早期维多利亚时代的装束，头发梳成欧仁妮皇后式（à l’Impératrice Eugénie）的发样。画像出自一位名家之手，可站在画下的这幅活图画，可以说，把画里的诗意夺取了个干净——把它现代化了，也把它俗气化了。
+乐队重新奏响；杜尔西被一位热切的舞伴携走，蕾娅发觉自己的注意力此刻被这个人占去，彼刻又被那个人占去。音乐已经从流畅滑行的华尔兹，换成了轻快活泼的加沃特舞曲（gavotte）。然而在蕾娅的想象里，那支老叠句依然盘踞不去——堵不住它，也甩不脱它。她离开舞厅、退回客厅也是枉然，那音乐仿佛一路跟到那里、缠到那里，无休无止地反复着“是‘好’——还是‘不好’？”在她不得不洗耳恭听、不得不随声应酬的那一套叫人厌倦的社交陈言底下，她发觉自己恍恍惚惚、如梦如痴地自问：“爱是什么？爱是什么？在从前那些愚蠢的少女时代，我知道，或者自以为知道。可如今——”她打住了，在心里对自己耸了耸肩。
+
+===Original===
+After a time, the society platitudes began to give place to society adieux﻿—a touch of the fingertips, or a nod, a smile. The rooms began to get empty; the hall below to become thronged; the roll of departing carriages became prolonged and ceaseless. The music seemed to float into the room in louder, fuller tones now that the hum of intervening voices had ceased; the band had had orders to play so long as there were half-a-dozen couples to stand up on the perfect floor; so Rhea conjectured that the ballroom was not as yet deserted. Here, however, in the empty drawing-room, her presence no longer seemed a necessity. In another quarter of an hour, at farthest, she knew that the last of her guests would have departed; and that Lord Carthewe, sure of finding her alone, would be making his way to her side to receive his final answer. Now, what was that answer to be? Five minutes alone in perfect quietude, to face her heart, to face herself, she felt was an absolute necessity to her.
+Outside, over the green park, she knew day was dawning. The cool air of the morning came flowing in through an open window. That window led into a covered verandah which ran round the side of the house and ended in the ballroom. It was lighted with Chinese lanterns and prettily furnished with lounge seats and big, flowering shrubs. It seemed to suggest to Rhea a cool retreat, where a few minutes of quiet thought could be indulged in.
+
+===Chinese===
+过了一阵，社交的陈言开始让位给社交的道别——指尖轻轻一触，或者一点头、一微笑。各个房间渐渐空了；楼下的门厅渐渐挤了；离去的车马声连绵不绝。如今隔着的人声嗡嗡歇了，音乐仿佛以更响亮、更饱满的调子飘进屋来；乐队原先得了吩咐，只要那完美的舞池地板上还站得起来半打舞伴，就得一直奏下去；所以蕾娅猜想，舞厅里此刻还未散尽。然而，在这间空下来的客厅里，她的在场已不再必要。至多再过一刻钟，她知道，她最后的客人也将告辞；而卡鲁勋爵，笃定能寻着她独自一人，将会走到她身边，听取他最后的答复。那么，这答复该是什么？在万籁俱寂里独自待上五分钟，直面自己的心，直面她自己，她觉得是绝对少不了的。
+屋外，隔着那片绿草如茵的园子，她知道天正在破晓。清晨凉爽的空气，从一扇敞开的窗子里流进来。那扇窗通向一道带顶的游廊；游廊绕着宅子一侧伸展，尽头便是舞厅。廊上点着一盏盏中国式彩灯，摆着舒适的躺椅和大株开花的灌木，布置得颇惹人爱。在蕾娅眼里，这里仿佛是一个清凉的退隐处，可以容她享受几分钟安静的思索。
+
+===Original===
+She took up the thread of her thinking where she had let it go half-an-hour previously. “In the old days,” she said to herself, moving slowly, dreamily, amid the big flower-jars and heavily-scented shrubs, “I knew what love was. It was to me, then, just a blind stretching forth of the hands to grasp, and then to hold and to keep against all heaven and all earth. But is it in me now thus to grasp, to hold, to keep﻿—” She broke off abruptly, coming to a standstill alike in thought and movement.
+Was that not someone or something moving among the shadows at the farther end of the verandah, where, by a small flight of steps, it led into the ballroom.
+A second glance showed that that someone was Trevor Yorke.
+
+===Chinese===
+她从半个钟头前放下的地方，接起了思绪的线头。“在从前，”她一面在巨大的花瓶和香气浓烈的灌木丛间缓缓地、梦一般地移动，一面自语道，“我知道爱是什么。那时候，它于我，只是一种盲目的伸手去抓取，然后握住、守住，逆着整个天、整个地去握住、守住。可如今我身上，还有这样的抓取、握守的力量吗——”她蓦地打住，思想与脚步一齐收住了。
+那是不是有什么人、什么东西，正在游廊那一头的暗影里移动？那边有一小段台阶，通进舞厅。
+再看一眼便看清了，那个人是特雷弗·约克。
+
+===Original===
+“I have been waiting here for the past two hours, to see and speak to you,” he said, in a low, nervous tone, as he advanced rapidly towards her. “No, no, not in there!” he added, as Rhea made a step forward as if to pass on to the ballroom. “I must, must see you alone tonight. I am going away tomorrow to Africa, for years, and perhaps forever, and I must﻿—I will say my goodbye to you before I go.”
+“Going away to Africa!” repeated Rhea blankly. “Do your people know﻿—do they like the idea?”
+“What does it matter to me what they like or don’t like,” he answered, almost fiercely. Then he suddenly caught both her hands in his, crying out passionately, “Rhea, Rhea, look at me﻿—don’t turn your face away! Do you not see that I am brokenhearted?”
+
+===Chinese===
+“我在这里等了整整两个钟头，就为了见您一面、同您说句话，”他一边急急朝她走来，一边低声而局促地说。“不，不，别到那边去！”蕾娅向前迈了一步，像要往舞厅去，他又添了一句。“今晚我必须、必须单独见您。我明天就要动身去非洲，一去经年，也许永不回来，我必须——我一定要在走之前，向您道一声别。”
+“动身去非洲！”蕾娅怔怔地重复道。“您家里人知道吗——他们乐意吗？”
+“他们乐意不乐意，与我什么相干！”他几乎是凶狠地答道。接着他忽然把她双手一齐攥进自己手里，激动地喊道：“蕾娅，蕾娅，看着我——别把脸转开！您难道看不出，我已经心碎了吗？”
+
+===Original===
+He stood beside her, a tall, slim figure, the figure that gives one the impression of having been only just emancipated from an Eton jacket﻿—the swinging Chinese lantern throwing a curious glare of colour on his haggard boyish face.
+Rhea made no effort to release her hands, feeling it was, indeed, a goodbye clasp.
+“My poor, poor boy!” was all she said, in a pitying tone.
+
+===Chinese===
+他站在她身旁，一副瘦长的身影——那种让人觉着他才刚刚脱下伊顿（Eton）校服的身形——摇曳的中国彩灯把他那张憔悴的、孩子气的脸，映得光影斑驳、异彩流转。
+蕾娅没有用力抽回自己的手，只觉得这确确实实是一次诀别的紧握。
+“我可怜的、可怜的孩子！”她只说了这一句，声调里满是怜惜。
+
+===Original===
+“Yes, always that,” he said bitterly. “Always your poor boy﻿—never anything else. You won’t give me credit for a man’s passion, a man’s heart! And when I am gone, you and everyone else will say ‘the best thing he could have done! He’ll come back cured in a year or so!’ But I’m not going away to get cured! No! And I’m not going away because you mean to marry Carthewe, and I can’t bear the sight of your happiness. I’m going away because﻿—” He broke off abruptly, then added, in a quieter tone, “Rhea, do you care enough about me to want to know the real reason why I am leaving home, friends, father, mother﻿—perhaps forever?”
+
+===Chinese===
+“是啊，永远是这一句，”他辛酸地说。“永远是您可怜的孩子——从来不是别的什么。您不肯承认我也有一个男人的激情、一颗男人的心！等我走了，您和所有别的人都会说：『他走这步走得再好没有了！过个一年光景，他准会治好了回来！』可我不是为了治什么才走的！不！也不是因为您要嫁给卡鲁，我受不住眼见您的幸福。我走，是因为——”他蓦地打住，然后换上平静些的声调，说道，“蕾娅，您对我可有足够的在乎，想要知道我离开家、离开朋友、离开父亲母亲——也许就此永不回来——的真正缘由吗？”
+
+===Original===
+Rhea released her hands; her rings seemed almost crushed into her fingers with the tightness of his clasp. She was strangely agitated. She sank into a chair that was half-hidden by two big, branching myrtles.
+“You have taken me so by surprise, I can scarcely get my thoughts together,” she said. “I had no idea that such a thing was in your mind!”
+He stood in front of her, with his arms folded on his breast, looking down on her.
+
+===Chinese===
+蕾娅抽回了自己的手；他的紧握那样用力，她的戒指几乎要嵌进指头里去。她激动得异乎寻常。她跌坐进一把椅子，那椅子半掩在两株枝杈繁茂的桃金娘之间。
+“您这一下太出我意料，我简直拢不起自己的思绪，”她说。“我压根儿没有想到，您心里竟存着这样一桩事！”
+他立在她面前，双臂交叠在胸前，低头俯视着她。
+
+===Original===
+“Did you think I should come to you day after day and say ‘going, going,’ till someone else said: ‘gone at last, thank Heaven!’ ” he asked bitterly.
+“But, must it be?” asked Rhea, of set purpose, making her tone as unemotional and matter-of-fact as possible. “You could keep out of my way without leaving England. You were not compelled to follow me about from house to house as you have been in the habit of doing of late. You need never have crossed my threshold again if to do so gave you pain.”
+“Gave me pain! Do you think I am going away in order to save myself pain?” he cried contemptuously. “Why, I would stand torture﻿—infinite torture in every part of my body just for a five minute’s glimpse of you! Rhea, Rhea! don’t you see﻿—can’t you understand that I am going away, not for my own sake, but for yours, because I won’t have you talked about in an intolerable fashion. I have never asked you to marry me. I never would ask you to marry me; I love you too well to ask you to put yourself in what the world would consider a ridiculous position. Two nights ago my mother came to me and told me certain remarks that had been made about you in consequence of my attentions to you; how that people said﻿—No! I won’t repeat the idiotic speeches. When I heard them I said to myself, it is time this was put a stop to; I love her so, I must leave her; I will quit at once and forever take myself out of her life.”
+
+===Chinese===
+“您以为我会一天又一天地到您跟前来，嘴里念着『要走啦，要走啦』，直到旁人说出：『总算走啦，谢天谢地！』吗？”他辛酸地质问道。
+“可是，非走不可吗？”蕾娅存心问道，竭力让声调听上去不动声色、就事论事。“您不出英国，也照样避得开我。您并不是非得像近来惯常的那样，一家一家地跟着我转悠。若是见我使您痛苦，您本可以从此不再跨进我的门槛。”
+“使我痛苦！您以为我是为了使自己免于痛苦才走的吗？”他轻蔑地喊道，“为什么，只求看您五分钟一眼，我甘愿受刑——全身上下每一处受无尽的酷刑！蕾娅，蕾娅！您难道看不见——您难道还不明白，我走，不是为我自己，而是为您，因为我不容人家用那种叫人受不了的腔调议论您。我从来没有求您嫁给我。我也永远不会求您嫁给我；我爱您爱得太深，不肯求您把自己放进一个会被世人看作荒唐可笑的境地。两夜之前，我母亲来找我，把人家因为我对您的殷勤而说您的那些话告诉了我；说人们怎么讲——不！那些蠢话我不要重复。我一听见，就对自己说：这事得就此了断；我这样爱她，我必须离开她；我这就走，永远从她的生命里退出去。”
+
+===Original===
+His words had come in a torrent; ended, they left him almost breathless.
+Rhea gazed up at him wonderingly. So, then, love might mean something other than a grasping, a holding and a keeping against all heaven and all earth! Sometimes it might mean a leaving and a letting go.
+Her hands clasped together nervously. “My poor, poor boy,” she began once more.
+
+===Chinese===
+他的话如山洪决堤般奔泻而出；说完时，他已几乎喘不过气来。
+蕾娅惊异地仰望着他。原来如此——爱的含义，除了逆着整个天、整个地去抓取、去握守之外，竟还可以是别的！有时候，它或许意味着离开，意味着放手。
+她的双手紧张地绞在一起。“我可怜的、可怜的孩子，”她重新开口道。
+
+===Original===
+He gave her no time to finish. He flung himself on the ground at her feet, kissing the hem of her dress, his hot tears falling here and there on its silver embroideries.
+“Rhea, Rhea,” he cried brokenly, “kiss me once, just once, on my forehead, and let me go!”
+Rhea bent forward, parted his fair curly hair, and lightly touched his forehead with her lips.
+
+===Chinese===
+他没有容她说完。他扑倒在她脚边的地上，亲吻她裙裾的边缘，滚烫的泪珠点点滴滴，落在裙上的银绣之间。
+“蕾娅，蕾娅，”他泣不成声地喊道，“吻我一次，就一次，吻在我的额头上，然后放我走吧！”
+蕾娅俯身向前，分开他浅色的鬈发，用自己的嘴唇轻轻触了触他的额头。
+
+===Original===
+The chair on which she sat stood immediately beneath a window of one of the smaller drawing-rooms. From that room, at that moment, there came a sound of movement and of voices, as if some persons had just entered it.
+Trevor sprang to his feet. “God bless you!” he said, in low, tremulous tones. “Forget me; it is all I have to ask of you now!”
+Then, with feet that stumbled as they went, he made his way along the verandah, back to the ballroom once more.
+
+===Chinese===
+她坐的那把椅子，正对着其中一间较小客厅的一扇窗子。就在那一刻，那间屋里传来一阵走动声和人语声，仿佛有几个人刚刚走进去。
+特雷弗一跃而起。“上帝保佑您！”他用低低的、发颤的声音说。“忘了我吧；这是我如今对您的全部请求！”
+随后，他迈着踉跄的脚步，沿着游廊，又回舞厅去了。
+
+===Original===
+Rhea leaned back in her chair, feeling dazed and stupefied. Here was her question﻿—“What is love?”﻿—answered with a vengeance. She felt as one might feel who, having questioned the oracle, expecting to hear the voice of the priest in reply, hears instead the voice of the god himself.
+The heavy, odourous air seemed to stifle her. The clanging of the band had ceased now; the roll of carriages in the street below was getting fainter. The golden-grey of the morning, that filtered in through the interstices of the Venetian shutter, fought with and died hard in the glare of the Chinese lantern over her head. Lord Carthewe, no doubt, was seeking her now in the deserted rooms, in order to claim her promise of an interview. She felt utterly unfit to face him and the momentous question whose answer might contain in itself the making or marring of two lives.
+
+===Chinese===
+蕾娅向后靠进椅背，只觉得神思恍惚、如痴如麻。她那个问题——“爱是什么？”——竟得到了这样彻底的回答。她此刻的感觉，就像一个人去求问神谕，满心以为答复的将是祭司的声音，听见的却是神自己的声音。
+那浓重馥郁的空气仿佛闷得她透不过气来。乐队的铿锵此刻已经停歇；楼下街上车马的辘辘声也渐行渐微。清晨金灰色的天光，从威尼斯软百叶窗（Venetian shutter）的缝隙里滤进来，同她头顶那盏中国彩灯的光焰搏斗着，久久不肯咽气。毫无疑问，卡鲁勋爵此刻正在那些空寂的房间里寻她，好来兑现她许下的那次相见。她觉得自己全然没有气力去面对他，去面对那个答案之中兴许系着两个人一生成败休咎的重大问题。
+
+===Original===
+Again the sound of voices came to her through the window beneath which she was seated. In a vague sort of way, she found herself listening to them, without knowing who they were, nor feeling much interest in what was being said, until suddenly three little words, “our last valse,” fell upon her ear, in tones that were unmistakably her cousin Dulcie’s.
+Yet how strangely unlike Dulcie’s usual tones they were! The words seemed to be sighed rather than spoken.
+Was it possible, Rhea asked herself, that the foolish little maiden had let her heart be taken captive at her very first ball by some possibly ineligible suitor? Now, who could be the person whom she was addressing in such a pathetic voice﻿—a landless younger son, an impecunious German princelet?
+
+===Chinese===
+她坐的窗子底下，又传来说话的声音。她恍恍惚惚地听着，不知道说话的是谁，也不大在意说的是什么，直到忽然间，“我们最后一支华尔兹”几个字轻轻落进她的耳中，那声调分明是她表妹杜尔西的。
+然而这声调又是多么异样，全不像杜尔西平日的口气！那些话不像是说出来的，倒像是叹息出来的。
+蕾娅自问，莫非这个傻乎乎的小姑娘，在生平第一场舞会上，就把一颗心交了出去，交给了某个未必可取的追求者？那么，此刻用这样凄楚的声调对她说话的，又会是谁呢——一个没有产业的次子？一位囊中空空的德意志小王子？
+
+===Original===
+Rhea did not have long to wait for an answer to her question. Slow, distinct and charged with passion, came a masculine voice in reply. “Our last valse! Yes. Life comes to an end for me tonight. Oh! my darling, my darling, why did we ever meet thus, only to part?”
+“My darling! my darling!” And the voice in which these words were said was that of Reginald, Lord Carthewe!
+Rhea put her hand to her forehead. Was she dreaming﻿—what did it all mean? There fell a silence; then Dulcie’s voice was heard again.
+
+===Chinese===
+蕾娅没有等多久，便得到了答案。一个男人的声音传来作答，缓慢、清晰、满含激情：“我们最后一支华尔兹！是啊。今晚，我的生命就到了尽头。噢！我的爱人，我的爱人，我们为什么偏要这样相遇，却只能彼此分离？”
+“我的爱人！我的爱人！”——而用这声音说话的，正是雷金纳德（Reginald）·卡鲁勋爵！
+蕾娅把手举到额头上。她是在做梦吗——这一切究竟是什么意思？一阵沉默落了下来；接着又响起了杜尔西的声音。
+
+===Original===
+“It has been all Rhea’s doing from first to last,” she said, speaking falteringly and with the sound of tears in her voice. “She made me go to Paris, and﻿—”
+“Yes,” interrupted Lord Carthewe, “and she forbade me her house for a week, and thus virtually sent me over there to pass the time! Oh, my love, my love! Fate has indeed been cruel to us! I curse these chains of honour, I curse the folly that made me forge them for myself, but it is utterly, utterly beyond my power to break them!”
+Rhea’s hand fell limply to her side. Her brain was on fire, yet she felt frozen, benumbed, half-paralyzed.
+
+===Chinese===
+“从头到尾，这一切全是蕾娅一手安排的，”她断断续续地说，声音里带着泪音。“是她让我去巴黎的，而且——”
+“是啊，”卡鲁勋爵打断道，“她还一个星期不许我登她的门，这不分明是把我打发到那边去消磨光阴嘛！噢，我的爱人，我的爱人！命运对我们实在残忍！我诅咒这荣誉的锁链，我诅咒那使我亲手为自己锻造锁链的痴愚，可要挣断它们，实在、实在超出了我的能力！”
+蕾娅的手无力地垂到身侧。她的脑子烧得发烫，可她却又觉得周身冰凉、麻木，半身瘫软。
+
+===Original===
+“Utterly out of his power to break his chains,” did he say? Oh, then it lay in her power to keep him true to his spoken word; to “grasp, to hold, to keep him against all heaven and all earth.” The Chinese lantern over her head went out with a splutter. The golden grey of the morning poured in now through the half-turned Venetian shutter. One long, narrow ray slanted to Rhea’s feet and setting her jewelled shoe-buckles glittering, found out an ugly tarnished spot on the silver embroideries of her dress.
+Rhea looked down on it curiously. Left there by a man’s tears, was it? And once more there seemed to sound in her ears the passionate, boyish voice saying, “I love her so I must leave her. I will quit at once, and forever take myself out of her life.”
+She rose slowly, unsteadily to her feet, feeling less like a living, breathing woman than a walking marble statue.
+
+===Chinese===
+“实在超出了他的能力，挣不断他的锁链”，他是这么说的？哦，那么，要叫他信守他说出口的话，这力量如今就在她的手里；去“抓取，握住，守住他，逆着整个天、整个地”。她头顶那盏中国彩灯噗地一声熄了。清晨金灰色的天光，如今从半转开的百叶窗里涌了进来。一道细长的光线斜斜照到蕾娅脚上，照得她鞋上的宝石扣熠熠生光，也照出了她裙上银绣里一块难看的、黯淡的泪渍。
+蕾娅好奇地低头望着它。那是一个男人的眼泪留下的，是吗？于是那热烈而稚气的声音，仿佛又在她耳边响起：“我这样爱她，我必须离开她。我这就走，永远从她的生命里退出去。”
+她缓缓地、摇摇晃晃地站起身来，觉得自己与其说是一个有生命、会呼吸的女人，不如说是一尊行走的石像。
+
+===Original===
+As she entered the principal drawing-room, Dulcie, with averted face, fluttered across it at the further end and went out by another door.
+The rooms showed disordered and desolate now, with their faded flowers and drooping greenery and candles here and there flickering in their sockets as Rhea passed on to the room where she felt sure Lord Carthewe still lingered. Yes, there he was, leaning back on a large settee, in a listless, dreamy attitude, with one hand covering his eyes.
+He started to his feet as she entered and began a somewhat disjointed series of apologies.
+
+===Chinese===
+她走进正客厅时，杜尔西背过了脸，从客厅那一头轻轻掠过，由另一道门出去了。
+此刻各个房间都显得零落荒凉：花儿蔫了，绿植垂了，东一支西一支的蜡烛在烛台上摇曳，蕾娅一路走向那间屋子——她笃信卡鲁勋爵还在那里流连。是的，他就在那儿，仰靠在一张宽大的长靠椅上，一副无精打采、如梦如痴的姿势，一只手遮着眼睛。
+她一进门，他便霍地站起，开始了一串颇不连贯的道歉。
+
+===Original===
+“It is so late﻿—I fancied you must have retired﻿—I was thinking that, perhaps, after all, you would rather see me in the morning,” he said, then broke off abruptly, for the man was too innately true and honest to be a ready fabricator of glib society lies. Rhea was very white, but her grace of manner had come back to her, together with her sweet, measured-out “society smile.”
+“Pray don’t apologise,” she said. “I am glad to be able to save you the trouble of calling tomorrow. I told you, don’t you know, that I would give you your answer tonight.”
+Lord Carthewe drew a step nearer. His attitude was not that of a hopeful or expectant lover. His head was bowed; his fingers were clenched into the palms of his hands with the restraint he put upon himself.
+
+===Chinese===
+“这么晚啦——我还以为您想必已经歇下了——我正在想，也许您究竟还是宁可明天早上见我，”他说，随即蓦地煞住，因为这个人天性太过真诚老实，编不出圆滑顺口的社交谎话来。蕾娅脸色很白，可她的仪态风度又回到了她身上，连同她那甜美的、分寸拿捏得恰到好处的“社交微笑”。
+“请别道歉，”她说，“能替您省掉明天再跑一趟的麻烦，我很高兴。您不是知道的嘛，我说过今晚就给您答复。”
+卡鲁勋爵跨近一步。他那姿态，不是一个满怀指望、静候佳音的情人的姿态。他垂着头；由于强自克制，手指抠进了自己的掌心。
+
+===Original===
+“And that answer is﻿—?” he queried nervously.
+“I hope you’ll forgive me, I fear it must be a plain, unqualified ‘No,’ ” she answered, her pleasant smile still playing about her lips.
+“I have thought the matter well over; I feel sure you will not press me for a reason. I am very grateful for the compliment you have paid me I hope we shall always be friends. Now, if you do not mind, I will say ‘good night,’ or rather, ‘good morning.’ I am very tired﻿—almost tired to death.”
+It was after this, within six months of Dulcie’s marriage to Lord Carthewe that the Bishop of St. Cheviot’s passed judgment upon Lady Glencross as a woman of the world, and Lord Chenevix sighed his regrets that a diplomatic career had been denied her.
+
+===Chinese===
+“那么，那个答复是——？”他忐忑地问。
+“望您宽恕——恐怕只能是一个明明白白、毫不含糊的『不』字了，”她答道，愉快的微笑依然在唇边流转。
+“这件事我已经反复思量透了；我确信您不会逼我说出理由。您抬举我的这番情意，我很感激。我盼望我们永远是朋友。那么，您若不介意，我就道一声『晚安』了——或者不如说，『早安』。我累极了——简直累得要死。”
+这之后不出半年，杜尔西嫁给了卡鲁勋爵；圣切维奥特教区主教对格伦克罗斯夫人下了评断，称她是一个世故女人；切内维克斯勋爵则连声叹息，惋惜外交生涯与她无缘。
 
 ## Drifting / 随波逐流
 
@@ -1279,551 +1827,3 @@ Some day One will enter in with a message for him﻿—the Angel of Death.
 是的，他还活着，这老人，无伴无侣，孤身一人；街坊们尽其所能地照应他，如今他难得缺一条面包、一杯茶了。每天傍晚，时钟敲五点，他便从那把摇摇晃晃的椅子里起身，打开门，站在那里，侧耳等候老杰克的脚掌踏着没有地毯的楼梯嗒嗒上来的声响。傻气！你要这样说吗？——他是傻了！也许是这样的；我不知道。我们被叫作最愚蠢的时刻，往往最是聪明；被看作最聪明的时刻，倒往往最是愚蠢。我只知道，老迦勒每天站在他敞开的门口，一言不发，双目失明，侧耳等候那再也不会回来的脚步声。
 
 总有一天，会有那一位带着讯息进来——死亡天使（the Angel of Death）。
-
-# Rhea / 蕾娅
-
-## A Woman of the World / 世故女人
-
-===Original===
-“She is of the world﻿—worldly, I fear,” said the Bishop of St. Cheviot’s to his chaplain, with a solemn shake of the head; “however, you may as well bring the charity to her notice; I dare say she will put her name down as patroness and give you a cheque for a good round sum.”
-“Hm’m,” said Lord Chenevix musingly, as from the window of his club he watched Lady Glencross drive past in her neat Victoria, “if they admitted women into the diplomatic service she’d have made a name for herself. It passes my comprehension how that woman has managed to retain the family jewels and her enormous jointure, and yet keep on good terms with every member of the Glencross family﻿—her gouty old father-in-law included. Bless my soul! it seems only yesterday that I saw her in a brown holland pinafore, picking gooseberries in the vicarage garden, and today, she is a persona grata in the best sets!”
-
-===Chinese===
-“她是尘世里的人——恐怕，太尘世了，”圣切维奥特教区主教（Bishop of St. Cheviot’s）对他的随行牧师说，庄重地摇了摇头，“不过，你不妨把那桩慈善事业向她提一提；我敢说，她会乐意列名做赞助人，还会给你开一张数目可观的支票。”
-“嗯，”切内维克斯勋爵（Lord Chenevix）若有所思地说，一面从俱乐部窗口望着格伦克罗斯夫人（Lady Glencross）乘着她那辆精致的维多利亚式敞篷马车（Victoria）驶过，“要是他们肯让女人进外交界，她准能挣出一番名声来。这个女人究竟是怎么做到既保住了家族的珠宝和她那份巨额的寡居赡养产（jointure），又同格伦克罗斯家上上下下每一个人都相安无事——连她那位患痛风的老公公也不例外——这实在超出我的理解。天哪！仿佛还是昨天，我见她系着棕色荷兰麻布围裙，在牧师宅的花园里摘醋栗；今天呢，她已经是上流社交圈子里受欢迎的人（persona grata）了！”
-
-===Original===
-Some persons in society were wont to aver that luck, pure and simple, had been a prime factor in Lady Glencross’s career from first to last. Luck, they said, had sent young Lord Glencross hunting over the glebe land; had made his horse throw him just outside the vicarage door; had broken his leg and kept him for six weeks a prisoner at the vicarage with Miss Rhea Crossley, the vicar’s daughter, in sole attendance on him, an attendance that eventually was to bring about the young lady’s marriage into the noble family.
-Here others would occasionally take up the parable and add: that luck had still further befriended the young lady by killing her scamp of a husband, within a year of the wedding-day, in a railway accident between Neuilly and Paris. And then they would hint at some disgraceful love episode connected with the affair and break off with a smile that seemed to say: “An’ if I would I could tell a tale.” Lady Glencross had passed upon herself and her career a slightly different verdict, when some eight years previously she had put off her widow’s weeds after wearing them for the conventional two years.
-
-===Chinese===
-社交界里有些人惯于断言：运气——不折不扣的运气——从头到尾都是格伦克罗斯夫人一生际遇中的头号因素。他们说，是运气把年轻的格伦克罗斯勋爵（Lord Glencross）引到牧师俸地（glebe）上打猎；是运气让他的马偏偏在牧师宅门口把他摔了下来；摔断了他的腿，把他在牧师宅里困了六个星期，由牧师的女儿蕾娅·克罗斯利小姐（Miss Rhea Crossley）独自一人侍奉左右——而这段侍奉，最终带来了这位年轻小姐嫁入贵族之家的结局。
-说到这里，另一些人偶尔会接过话头补充道：运气对这位年轻小姐还可算加倍眷顾——婚后不出一年，就让她的那个无赖丈夫死于讷伊（Neuilly）与巴黎（Paris）之间的一场铁路事故。接着他们便暗示这事牵扯着某段不体面的风流艳史，随即带着微笑煞住话头，那笑意仿佛在说：“只要我愿意，我还能讲出一段故事来。”而格伦克罗斯夫人对自己和自己的一生所下的评语，却略有不同——那是大约八年前，她按惯例守满两年寡、脱下寡妇丧服的时候。
-
-===Original===
-“I live on, the anticlimax to my own story,” she had said to herself as she donned her laces and jewellery once more. “From a poetic point of view I ought to have died when my love and my faith in man died. Yet here am I, never more alive than I am today; never before more ready to enjoy dress, dancing, opera, play, yachting﻿—everything! Perhaps, after all, those are happiest who get rid of that troublesome thing called a heart at the very outset of their career, and set themselves to make sensations do duty for it in the future.”
-“To make sensations do duty for a heart” had sounded very well in her ears. The sentence had a touch of epigram in it She took it for her text, so to speak, and based her daily life upon its doctrine. She swept her memory clean of all haunting images of the past, of her first early delirium of love, and of her terrible awakening from that delirium when her husband’s sudden death placed in her hands, together with his private papers, the records of his dissipations before and after his marriage. She rigidly excluded from her life alike friendships and enmities that threatened to throw roots beneath a surface soil, and filled her days with an easy round﻿—not treadmill grind﻿—of society pleasures. To be on good terms with all the world (including her husband’s relatives) was as distinctly productive of pleasurable sensations as it was to be well dressed and generally admired. So she spared no pains to achieve both results. Also a good-natured action now and again was apt to give her soothing, pleasant thoughts when she laid her head on her pillow at night; consequently, she was ready at any moment to open her purse-strings at the call of charity, and not at all unwilling to pose as “my lady bountiful” to the large circle of impecunious relatives whom she had left behind in her upward career.
-
-===Chinese===
-“我活了下去，成了自己故事里虎头蛇尾的续篇，”她重新披戴上花边与珠翠时对自己说。“从诗的角度看，我的爱情和对男人的信心死去的那一天，我也本该死去。可我如今还在这儿，从来没有像今天这样活得有生气；也从来没有像今天这样，随时预备享受衣裳、跳舞、歌剧、戏剧、游艇出海——一切！也许说到底，最幸福的还是那些在人生一开头就扔掉了心这件麻烦东西的人，从此打定主意，让种种感官刺激替它当差。”
-“让感官刺激替一颗心当差”，这话在她听来漂亮极了。这句话里带几分警句的机锋。可以说，她把它立作了箴言，把自己的日常生活建立在这条教义上。她把记忆打扫得干干净净，扫掉过去一切萦绕不去的旧影，扫掉她最初那阵爱情的迷醉，也扫掉从那迷醉中可怕醒来的经历——丈夫猝然死去，把他婚前婚后放荡生涯的记录，连同他的私人文件，一齐交到了她手里。凡是可能在这层浅土之下扎下根去的友谊与仇怨，她一概严格地摒除在自己的生活之外，再用一连串轻松——绝非苦役磨盘似的——社交享乐，把自己的日子填满。同全世界（包括她丈夫的那些亲戚）保持良好关系，分明同衣着考究、人人称羡一样，能生出愉悦的感受来。所以她不辞辛劳，务使两样都做到。再者，隔三差五行上一件善举，夜里头一挨着枕头，也容易给她带来安稳愉快的念头；因此，慈善一有呼唤，她随时乐于解囊，而且半点不勉强，甘愿在她一路高升途中撇下的那一大圈穷亲戚面前，摆出一副“大善人太太”（my lady bountiful）的姿态。
-
-===Original===
-Thus it came about that when, at the close of her tenth year of widowhood, certain of these relatives wrote to her on behalf of her little cousin, Dulcie Crossley, stating that she had been left well-nigh alone in the world by the death of her parents, and would stand no chance of getting an entrée into society unless she held out her hand, Lady Glencross wrote immediately in reply: “Send her up to me at once, and I will take care that she is well launched.”
-It had been all very well for Lady Glencross to congratulate herself on having got rid of “that troublesome thing called a heart.” Towards the end of that eventful tenth year of her widowhood, circumstances arose that made her a little doubtful as to whether that desirable result had been attained. Lord Carthewe, an old playfellow and early friend, returned to England after a long period of foreign diplomatic service: the old friendship was renewed, an easy intimacy was maintained, and eventually an offer of marriage was the result.
-
-===Chinese===
-就这样，到了她守寡第十年将尽的时候，这些亲戚里有几位为了她的小表妹杜尔西·克罗斯利（Dulcie Crossley）写信给她，说这孩子因父母亡故，在这世上几乎孤身一人，除非她肯伸出援手，否则全无踏进社交界的指望。格伦克罗斯夫人当即回信道：“马上把她送到我这儿来，我保管让她顺顺当当地进入社交界。”
-格伦克罗斯夫人庆幸自己扔掉了“心这件麻烦东西”，这原也无可厚非。可在她那多事连连的守寡第十年临到末尾时，种种情形却叫她有些犯疑：那个称心如意的结果，究竟达成了没有。卡鲁勋爵（Lord Carthewe）——她旧日的游伴、早年之交——在国外外交界供职多年之后回到了英国：旧日的友谊重续起来，两人保持着一种轻松的亲密，最终的结局，便是一次求婚。
-
-===Original===
-Lord Carthewe was a man of about five-and-thirty, handsome, distinguished and of refined tastes; his estates were unmortgaged, his reputation without reproach. Yet all that Lady Glencross could find to say to him, in place of the “yes” he so confidently expected, was, “Let me have time to think. I cannot give you an answer now. This day week will be my yearly ball. Come to me at the close of it and I will give you an answer, but, pray﻿—pray keep away from me till then.”
-An odd request this. It was born of a vague fear lest, after all that had come and gone in her life, she had not the love to give this man that he had a right to expect from the woman he made his wife. The fear grew upon her as the week ran its round. It brought a wail in its wake.
-“Ah! if he had but come to me at the first, when my heart was young and fresh and true,” she said to herself, as she stood before her mirror, wondering over the shining eyes and bright hair that had refused to endorse the record of her past experiences.
-
-===Chinese===
-卡鲁勋爵年约三十五，相貌英俊，气宇出众，趣味高雅；他的田产未曾抵押，他的名声无可訾议。然而，格伦克罗斯夫人面对他满心笃定等着的那声“好”字，所能说出口的，却只有：“让我有时间想想。眼下我还不能给您答复。下星期的今天是我的年度舞会。到舞会散场时您来找我，我便给您答复，可是求您——求您在那之前远远避开我。”
-这是个古怪的请求。它生自一种隐隐的恐惧：在她这一生经历了那么多来来去去之后，恐怕她已经拿不出这个男人有权指望从妻子那里得到的爱了。那一个星期一圈圈转过去，这恐惧在她心里也一分分长大。它还带来了一声哀叹。
-“啊！要是他一开始就来找我，趁我的心还年轻、还新鲜、还真挚的时候就好了，”她站在镜子跟前，暗自说道，一面惊异于那双明亮的眼睛和光泽的头发，竟不肯为她过去的经历作证。
-
-===Original===
-Lady Glencross’s ball﻿—the one and only ball that she was in the habit of giving at the height of the season, always marked a red-letter day in the calendar of ball-goers. Her house in Park Lane was large, and had been altered and adapted expressly for ball-giving, and she spared neither time, thought nor money to render the evening’s entertainment a brilliant success. The ball on this occasion was to be made specially interesting by the début of Miss Dulcie Crossley, the little country cousin.
-People had been somewhat startled by Lady Glencross’s good-nature towards her young relative, and were inclined to read a double motive in it﻿—a wish to set off cultured beauty and town-bred grace by juxtaposition with simplicity and (perhaps) gaucherie.
-“Muslin sets off brocade and muslin suffers proportionately,” they said. “Sweet seventeen cannot hold its own against thirty-one, backed up by Bond Street milliners and family diamonds.”
-The wiseacres were to be a little out in their reckoning. If sweet seventeen had to go to the wall, it would only be after a neck and neck race; it ran the milliners and the diamonds hard on the night of the ball, at any rate.
-
-===Chinese===
-格伦克罗斯夫人的舞会——她在社交旺季鼎盛时分唯一惯常举办的舞会——历来是舞客们日历上的红字大日子。她那座帕克巷（Park Lane）的宅邸很宽大，又专为举办舞会改建增修过，而且无论是时间、心思还是金钱，她一概不惜，务求晚会办得辉煌成功。这一次的舞会，还要因乡下小表妹杜尔西·克罗斯利小姐的初次登场而格外引人瞩目。
-人们见了格伦克罗斯夫人对这位年轻亲戚的好心，不免有些吃惊，并且倾向于从中读出双重动机来——想拿朴实无华（也许还有生涩笨拙）作陪衬，好映衬出教养出来的美貌和都市养成的风韵。
-“细洋纱把锦缎衬得好看，细洋纱自己也就按比例吃了亏，”他们说。“甜美的十七岁敌不过三十一岁，何况背后还有邦德街（Bond Street）的女帽商和家族的钻石撑腰呢。”
-这些自作聪明的先生们，这回可要失算一点儿了。就算甜美的十七岁注定败下阵来，那也得先经过一场并驾齐驱的角逐；至少在舞会那晚，她是把女帽商和钻石逼得很紧的。
-
-===Original===
-“She is all violet eyes and white tulle,” was Lord Chenevix’s first verdict upon the débutante, as he bowed his introduction to her. Ten minutes later he had something else to say. It was: “She might be a little angel who has somehow fluttered out of Paradise, and can’t find her way back! There’s no dancing-master in this world who could have given her that grace and elegance, I’ll undertake to say. Anything more exquisite than that last round of cotillon I have never seen in any ballroom.”
-Lord Carthewe was Dulcie’s partner in that cotillon. He appeared bent on strictly carrying out Lady Glencross’s wish to the very letter, and, after his first shake hands with her at the drawing-room door, had drifted into the ballroom, and she had only caught an occasional glimpse of him over the heads or between the shoulders of the swaying crowd of dancers.
-
-===Chinese===
-“她整个人就是一双紫罗兰色的眼睛，一身白纱，”切内维克斯勋爵向这位初入社交界的少女躬身致意时，下的头一个评语便是如此。十分钟之后，他又有话要说了。那便是：“她活脱是个小天使，不知怎么从天堂里扑棱棱飞了出来，找不到回去的路了！我敢担保，这世上没有哪个舞蹈教师教得出她这份优雅和风姿。方才那一轮科蒂永舞（cotillon）的收尾，比我在任何舞会上见过的都更精美。”
-在那场科蒂永舞里，杜尔西的舞伴正是卡鲁勋爵。他仿佛铁了心，要把格伦克罗斯夫人的嘱咐一字不差地照办到底：在客厅门口同她初次握手之后，便一头漂进了舞厅，她只能隔着攒动舞客的头顶或肩背的缝隙，偶尔瞥见他一眼。
-
-===Original===
-“Can’t make it out﻿—think there must be something up between the two,” said young Hartley, of the Lancers, to a tall, slim, smooth-faced young fellow who stood beside him. “Twycross laid me a fiver the match would come off within six weeks﻿—fancy he’ll have to pay up, after all.”
-“I think you and Twycross might find something better to stake your fivers on than a lady’s private affairs,” answered the young man thus addressed.
-He spoke with a hot vehemence, that brought all the blood to his fair, boyish face. It was no secret that Trevor Yorke, aged exactly one-and-twenty, was more than “overshoes in love” with the fair widow of thirty-one.
-
-===Chinese===
-“真弄不明白——我看这两个人之间准有些名堂，”枪骑兵团的年轻哈特利（Hartley），对站在他身旁的一个高挑瘦削、脸面光洁的年轻人说道。“特威克罗斯（Twycross）跟我赌五英镑，说这门亲事不出六个星期准成——瞧着吧，到头来掏钱的还得是他。”
-“我看你和特威克罗斯，大可以把你们那五英镑押在比一位太太的私事更有意义的东西上，”被搭话的年轻人答道。
-他说这话时带着一股火辣辣的激愤，血全涌上了他那张白皙的、孩子气的脸。特雷弗·约克（Trevor Yorke）刚满二十一岁，他对这位三十一岁的俏丽寡妇爱得早已不止是“深陷情网”，这早不是什么秘密。
-
-===Original===
-Lady Glencross’s brocade made a pretty spot of colour against a background of greenery, as she stood for a few minutes watching the dancers. She was a tall, fair, pale woman, with keen, deep-seated eyes, and a pleasant “society smile.” She had taken special pains with her dress that night. It was of a delicate shade of salmon-pink, looped back with brown orchids, over a petticoat richly embroidered in silver. Her hair, drawn low on her forehead, was crowned with a diamond tiara, and the Glencross diamonds and emeralds sparkled on her white neck and arms.
-That “wind-waved tulip-bed” of swaying, many-tinted dancers, held but one form for Lady Glencross﻿—that of Lord Carthewe.
-“How kind it was of him,” she said to herself, “to single out little Dulcie in this way and show her such marked attention!” How loyal, too, to herself thus to carry out her wishes to the very letter and not distract her by attentions that might retard the answering of the difficult question which, although it had been before her mind all through the week, appeared as far off as ever from being set at rest. Amid all these surrounding distractions it kept its grip upon her mind.
-
-===Chinese===
-格伦克罗斯夫人站在那里看了几分钟舞客，她的锦缎裙衫在一片苍翠的底子上，成了一小团悦目的色彩。她是个高挑、白肤、面色苍白的女子，一双锐利的、深陷的眼睛，挂着一副讨人喜欢的“社交微笑”。那天晚上，她在衣装上格外下了功夫：一身娇嫩的鲑肉粉色，绾着棕色兰花，底下衬一条银线绣花的富丽衬裙。她的头发低低拢在额前，头顶钻石头冠，格伦克罗斯家的钻石和祖母绿，在她雪白的颈项和臂膀上熠熠放光。
-那片摇曳的、色彩缤纷的舞客，宛如风中起伏的郁金香花坛，可在格伦克罗斯夫人眼里，只盛得下一个身影——卡鲁勋爵的身影。
-“他多好啊，”她自忖道，“这样单单挑出小杜尔西来，对她这般殷勤眷顾！”他对她又多么忠心，就这样把她的嘱咐一字不差地照办到底，不用殷勤来搅扰她，免得妨碍她回答那个难题——这问题虽然整整一个星期都悬在她心头，此刻却同先前一样遥遥没有着落。四下里尽是纷扰，它却依旧牢牢攥住她的心思不放。
-
-===Original===
-“Shall it be ‘yes,’ shall it be ‘no?’ ” she found herself whispering to herself; and to her fancy the band in the gallery overhead caught up the words as a sort of refrain and gave it out in the light valse tune which before had seemed to her wordless.
-It was a variant on Marguerite’s question to the flower-petals: “he loves me, he loves me not.” Lady Glencross toyed nervously with the orchids in the bosom of her dress, half wondering if she interrogated them what answer they would give.
-“Lady Glencross,” said Lord Chenevix’s voice at her elbow; “may I find you a seat? Now, I must compliment you on your little cousin’s dancing. I have come to the conclusion that she must have learnt it in some other sphere. Anything more graceful and poetic I have never before seen. They say she has been staying with you for some little time; now tell me, how is it I have never before had the pleasure of meeting her?”
-
-===Chinese===
-“是‘好’，还是‘不好’呢？”她发觉自己在悄悄自语；在她的想象里，头顶楼座上的乐队把这几个字接了过去，当作一支叠句，用那支方才在她听来还无言的轻快华尔兹（valse）曲调，奏了出来。
-这不过是玛格丽特（Marguerite）问花瓣的那句问话的变体：“他爱我，他不爱我。”格伦克罗斯夫人神经质地捻弄着胸前衣襟上的兰花，心里半是纳闷，若她来问它们，它们会给出个什么答案。
-“格伦克罗斯夫人，”切内维克斯勋爵的声音在她肘边响起，“要我给您找个座位吗？哦，我可得恭维您这位小表妹的舞姿了。我已经得出结论：她这舞必定是在别的什么世界里学的。比这更优雅、更有诗意的，我从来没有见过。听说她在您这里小住了些时日；那么请告诉我，怎么我从前竟没有福气见到她呢？”
-
-===Original===
-Lady Glencross looked her satisfaction. She liked to feel that little Dulcie did credit to her blood relationship; that, surrounded as she was by some of the best-bred, best-dressed women that England numbered in her aristocracy, she yet shone out as a star among them all. Dulcie, she explained, had been staying with friends in Paris for the past three weeks; had, in fact, only returned on the previous day on purpose for the ball. Yes, she was graceful; and certainly had improved in her good looks during her stay in Paris. She was glad, too, to be able to say that Dulcie had instincts in the art of dress, and the good dresser, like the poet, must be born, not made.
-The cotillon came to an end; the dancers in a stream flowed past into the pleasanter atmosphere of corridors and conservatories.
-“Isn’t it possible to shake your resolve? Will you not give me one valse﻿—one, only one?” said a voice over her shoulder.
-
-===Chinese===
-格伦克罗斯夫人脸上流露出满意的神色。她乐于感到小杜尔西没有辱没她们的那点血亲之谊；乐于感到她纵然身处英国贵族门第里一些教养最好、衣着最出色的女人们中间，依然像一颗明星，在她们当中光彩夺目。她解释说，杜尔西先前在巴黎的朋友家住了三个星期；实际上，前一天才特意赶回来出席舞会。是的，她风姿优雅；在巴黎住过这一程，容貌也确实更出挑了。她也很高兴能说一句：杜尔西在穿着打扮这门艺术上颇有天分——而善于穿衣的人，同诗人一样，必须是天生的，不是造就得出来的。
-科蒂永舞到了尾声；舞客们汇成一道人流涌了过去，涌入走廊和暖房那更惬意的空气里。
-“难道没法子动摇您的决心吗？您不肯给我一支华尔兹——一支，只一支吗？”一个声音在她肩后说道。
-
-===Original===
-Lord Chenevix drew back to make way for Trevor Yorke.
-Something in the young man’s voice startled her, yet she could scarcely have said what.
-She answered a little coldly: “I dance only by deputy now. You will be fortunate if you can get Dulcie to give you a dance; she is very much in request tonight.” And the thought in her mind as she said this was: “Now what a good thing it would be if Dulcie were to take this foolish boy in hand, and make him fall in love with her. He was, in all respects, a good parti, except for a woman of one-and-thirty﻿—the very match she would desire for little Dulcie.”
-
-===Chinese===
-切内维克斯勋爵退后一步，给特雷弗·约克让路。
-这年轻人的声音里有什么东西让她吃了一惊，可她又几乎说不上来那是什么。
-她回答得有点冷淡：“如今我跳舞全凭‘代劳’了。您若能求得杜尔西赏您一支舞，就算您运气；今晚她可是抢手得很呢。”她说这话时心里的念头是：“要是杜尔西肯把这傻孩子接手过去，让他爱上她，那该是多好的事。他样样都算得一门好亲——只除了对一个三十一岁的女人而言；他正是我愿意许给小杜尔西的夫婿。”
-
-===Original===
-The tide of dancers, influx and reflux, brought Dulcie to her side, for a brief space, without a partner in her train.
-“Rhea,” said the girl suddenly and sharply, as if the words were startled out of her, “how beautiful you are! I never knew it till tonight! I do not wonder that﻿—” She broke off as abruptly as she had begun.
-Rhea was a little surprised. “It is very good of you to pay me compliments,” she answered. “I think my dress should have some of the credit of my good looks.”
-
-===Chinese===
-舞客的潮水一涨一落，把杜尔西送到了她身边，短短片刻，身后没有跟着舞伴。
-“蕾娅，”姑娘突然而急促地开了口，仿佛这些话是被惊出来的，“您多美啊！我到今晚才知道！难怪——”她像蓦然开头那样，又蓦然收住了。
-蕾娅有几分惊讶。“您肯夸我，真是客气，”她答道，“我想，我今晚的容貌，这身衣裳也该分上一半功劳。”
-
-===Original===
-Those two made “a picture fair to look on,” as, for a few seconds, they stood side by side; the elder woman tall, queenly in her delicately-tinted brocades, and the younger, in her soft, floating white draperies, with her rose-leaf complexion and large upturned eyes that seemed, to Rhea’s fancy, to have suddenly caught a strangely pathetic expression.
-Over their heads hung a life-size portrait of a Glencross ancestress, in early Victorian dress, with hair arranged *à l’Impératrice Eugénie*. The portrait was the work of a notable artist, but the living picture, standing beneath it, so to speak, took all the poetry out of it﻿—modernised it, vulgarised it.
-The band recommenced; Dulcie was carried off by an eager partner, and Rhea found her attention claimed now by this person, now by that. The music had changed from the smooth, gliding valse to a sprightly gavotte. All the same, however, to Rhea’s fancy, it held the old refrain﻿—there was no silencing it, no getting rid of it. It was in vain that she left the ballroom and went back to the drawing-rooms, the music seemed to follow and haunt her there, with its perpetual iteration of “Shall it be ‘yes’﻿—shall it be ‘no’?” Beneath the wearisome round of society platitudes, to which she was forced to listen and to reply, she found herself saying to herself vaguely, dreamily: “What is love? What is love? In the old, foolish, girlish days I knew, or thought I knew. But now﻿—” she broke off, mentally shrugging her shoulders at herself.
-
-===Chinese===
-这两位并肩立了几秒钟，真成了“一幅赏心悦目的图画”：年长的女子高挑、王后般端庄，一身色泽淡雅的锦缎；年轻的那位一身柔软飘拂的白纱，玫瑰花瓣似的脸色，一双仰望的大眼睛——在蕾娅看来，那双眼睛似乎突然染上了一种奇异的凄楚神情。
-她们头顶上悬着一幅真人尺寸的画像，画的是格伦克罗斯家的一位女祖先，一身早期维多利亚时代的装束，头发梳成欧仁妮皇后式（à l’Impératrice Eugénie）的发样。画像出自一位名家之手，可站在画下的这幅活图画，可以说，把画里的诗意夺取了个干净——把它现代化了，也把它俗气化了。
-乐队重新奏响；杜尔西被一位热切的舞伴携走，蕾娅发觉自己的注意力此刻被这个人占去，彼刻又被那个人占去。音乐已经从流畅滑行的华尔兹，换成了轻快活泼的加沃特舞曲（gavotte）。然而在蕾娅的想象里，那支老叠句依然盘踞不去——堵不住它，也甩不脱它。她离开舞厅、退回客厅也是枉然，那音乐仿佛一路跟到那里、缠到那里，无休无止地反复着“是‘好’——还是‘不好’？”在她不得不洗耳恭听、不得不随声应酬的那一套叫人厌倦的社交陈言底下，她发觉自己恍恍惚惚、如梦如痴地自问：“爱是什么？爱是什么？在从前那些愚蠢的少女时代，我知道，或者自以为知道。可如今——”她打住了，在心里对自己耸了耸肩。
-
-===Original===
-After a time, the society platitudes began to give place to society adieux﻿—a touch of the fingertips, or a nod, a smile. The rooms began to get empty; the hall below to become thronged; the roll of departing carriages became prolonged and ceaseless. The music seemed to float into the room in louder, fuller tones now that the hum of intervening voices had ceased; the band had had orders to play so long as there were half-a-dozen couples to stand up on the perfect floor; so Rhea conjectured that the ballroom was not as yet deserted. Here, however, in the empty drawing-room, her presence no longer seemed a necessity. In another quarter of an hour, at farthest, she knew that the last of her guests would have departed; and that Lord Carthewe, sure of finding her alone, would be making his way to her side to receive his final answer. Now, what was that answer to be? Five minutes alone in perfect quietude, to face her heart, to face herself, she felt was an absolute necessity to her.
-Outside, over the green park, she knew day was dawning. The cool air of the morning came flowing in through an open window. That window led into a covered verandah which ran round the side of the house and ended in the ballroom. It was lighted with Chinese lanterns and prettily furnished with lounge seats and big, flowering shrubs. It seemed to suggest to Rhea a cool retreat, where a few minutes of quiet thought could be indulged in.
-
-===Chinese===
-过了一阵，社交的陈言开始让位给社交的道别——指尖轻轻一触，或者一点头、一微笑。各个房间渐渐空了；楼下的门厅渐渐挤了；离去的车马声连绵不绝。如今隔着的人声嗡嗡歇了，音乐仿佛以更响亮、更饱满的调子飘进屋来；乐队原先得了吩咐，只要那完美的舞池地板上还站得起来半打舞伴，就得一直奏下去；所以蕾娅猜想，舞厅里此刻还未散尽。然而，在这间空下来的客厅里，她的在场已不再必要。至多再过一刻钟，她知道，她最后的客人也将告辞；而卡鲁勋爵，笃定能寻着她独自一人，将会走到她身边，听取他最后的答复。那么，这答复该是什么？在万籁俱寂里独自待上五分钟，直面自己的心，直面她自己，她觉得是绝对少不了的。
-屋外，隔着那片绿草如茵的园子，她知道天正在破晓。清晨凉爽的空气，从一扇敞开的窗子里流进来。那扇窗通向一道带顶的游廊；游廊绕着宅子一侧伸展，尽头便是舞厅。廊上点着一盏盏中国式彩灯，摆着舒适的躺椅和大株开花的灌木，布置得颇惹人爱。在蕾娅眼里，这里仿佛是一个清凉的退隐处，可以容她享受几分钟安静的思索。
-
-===Original===
-She took up the thread of her thinking where she had let it go half-an-hour previously. “In the old days,” she said to herself, moving slowly, dreamily, amid the big flower-jars and heavily-scented shrubs, “I knew what love was. It was to me, then, just a blind stretching forth of the hands to grasp, and then to hold and to keep against all heaven and all earth. But is it in me now thus to grasp, to hold, to keep﻿—” She broke off abruptly, coming to a standstill alike in thought and movement.
-Was that not someone or something moving among the shadows at the farther end of the verandah, where, by a small flight of steps, it led into the ballroom.
-A second glance showed that that someone was Trevor Yorke.
-
-===Chinese===
-她从半个钟头前放下的地方，接起了思绪的线头。“在从前，”她一面在巨大的花瓶和香气浓烈的灌木丛间缓缓地、梦一般地移动，一面自语道，“我知道爱是什么。那时候，它于我，只是一种盲目的伸手去抓取，然后握住、守住，逆着整个天、整个地去握住、守住。可如今我身上，还有这样的抓取、握守的力量吗——”她蓦地打住，思想与脚步一齐收住了。
-那是不是有什么人、什么东西，正在游廊那一头的暗影里移动？那边有一小段台阶，通进舞厅。
-再看一眼便看清了，那个人是特雷弗·约克。
-
-===Original===
-“I have been waiting here for the past two hours, to see and speak to you,” he said, in a low, nervous tone, as he advanced rapidly towards her. “No, no, not in there!” he added, as Rhea made a step forward as if to pass on to the ballroom. “I must, must see you alone tonight. I am going away tomorrow to Africa, for years, and perhaps forever, and I must﻿—I will say my goodbye to you before I go.”
-“Going away to Africa!” repeated Rhea blankly. “Do your people know﻿—do they like the idea?”
-“What does it matter to me what they like or don’t like,” he answered, almost fiercely. Then he suddenly caught both her hands in his, crying out passionately, “Rhea, Rhea, look at me﻿—don’t turn your face away! Do you not see that I am brokenhearted?”
-
-===Chinese===
-“我在这里等了整整两个钟头，就为了见您一面、同您说句话，”他一边急急朝她走来，一边低声而局促地说。“不，不，别到那边去！”蕾娅向前迈了一步，像要往舞厅去，他又添了一句。“今晚我必须、必须单独见您。我明天就要动身去非洲，一去经年，也许永不回来，我必须——我一定要在走之前，向您道一声别。”
-“动身去非洲！”蕾娅怔怔地重复道。“您家里人知道吗——他们乐意吗？”
-“他们乐意不乐意，与我什么相干！”他几乎是凶狠地答道。接着他忽然把她双手一齐攥进自己手里，激动地喊道：“蕾娅，蕾娅，看着我——别把脸转开！您难道看不出，我已经心碎了吗？”
-
-===Original===
-He stood beside her, a tall, slim figure, the figure that gives one the impression of having been only just emancipated from an Eton jacket﻿—the swinging Chinese lantern throwing a curious glare of colour on his haggard boyish face.
-Rhea made no effort to release her hands, feeling it was, indeed, a goodbye clasp.
-“My poor, poor boy!” was all she said, in a pitying tone.
-
-===Chinese===
-他站在她身旁，一副瘦长的身影——那种让人觉着他才刚刚脱下伊顿（Eton）校服的身形——摇曳的中国彩灯把他那张憔悴的、孩子气的脸，映得光影斑驳、异彩流转。
-蕾娅没有用力抽回自己的手，只觉得这确确实实是一次诀别的紧握。
-“我可怜的、可怜的孩子！”她只说了这一句，声调里满是怜惜。
-
-===Original===
-“Yes, always that,” he said bitterly. “Always your poor boy﻿—never anything else. You won’t give me credit for a man’s passion, a man’s heart! And when I am gone, you and everyone else will say ‘the best thing he could have done! He’ll come back cured in a year or so!’ But I’m not going away to get cured! No! And I’m not going away because you mean to marry Carthewe, and I can’t bear the sight of your happiness. I’m going away because﻿—” He broke off abruptly, then added, in a quieter tone, “Rhea, do you care enough about me to want to know the real reason why I am leaving home, friends, father, mother﻿—perhaps forever?”
-
-===Chinese===
-“是啊，永远是这一句，”他辛酸地说。“永远是您可怜的孩子——从来不是别的什么。您不肯承认我也有一个男人的激情、一颗男人的心！等我走了，您和所有别的人都会说：『他走这步走得再好没有了！过个一年光景，他准会治好了回来！』可我不是为了治什么才走的！不！也不是因为您要嫁给卡鲁，我受不住眼见您的幸福。我走，是因为——”他蓦地打住，然后换上平静些的声调，说道，“蕾娅，您对我可有足够的在乎，想要知道我离开家、离开朋友、离开父亲母亲——也许就此永不回来——的真正缘由吗？”
-
-===Original===
-Rhea released her hands; her rings seemed almost crushed into her fingers with the tightness of his clasp. She was strangely agitated. She sank into a chair that was half-hidden by two big, branching myrtles.
-“You have taken me so by surprise, I can scarcely get my thoughts together,” she said. “I had no idea that such a thing was in your mind!”
-He stood in front of her, with his arms folded on his breast, looking down on her.
-
-===Chinese===
-蕾娅抽回了自己的手；他的紧握那样用力，她的戒指几乎要嵌进指头里去。她激动得异乎寻常。她跌坐进一把椅子，那椅子半掩在两株枝杈繁茂的桃金娘之间。
-“您这一下太出我意料，我简直拢不起自己的思绪，”她说。“我压根儿没有想到，您心里竟存着这样一桩事！”
-他立在她面前，双臂交叠在胸前，低头俯视着她。
-
-===Original===
-“Did you think I should come to you day after day and say ‘going, going,’ till someone else said: ‘gone at last, thank Heaven!’ ” he asked bitterly.
-“But, must it be?” asked Rhea, of set purpose, making her tone as unemotional and matter-of-fact as possible. “You could keep out of my way without leaving England. You were not compelled to follow me about from house to house as you have been in the habit of doing of late. You need never have crossed my threshold again if to do so gave you pain.”
-“Gave me pain! Do you think I am going away in order to save myself pain?” he cried contemptuously. “Why, I would stand torture﻿—infinite torture in every part of my body just for a five minute’s glimpse of you! Rhea, Rhea! don’t you see﻿—can’t you understand that I am going away, not for my own sake, but for yours, because I won’t have you talked about in an intolerable fashion. I have never asked you to marry me. I never would ask you to marry me; I love you too well to ask you to put yourself in what the world would consider a ridiculous position. Two nights ago my mother came to me and told me certain remarks that had been made about you in consequence of my attentions to you; how that people said﻿—No! I won’t repeat the idiotic speeches. When I heard them I said to myself, it is time this was put a stop to; I love her so, I must leave her; I will quit at once and forever take myself out of her life.”
-
-===Chinese===
-“您以为我会一天又一天地到您跟前来，嘴里念着『要走啦，要走啦』，直到旁人说出：『总算走啦，谢天谢地！』吗？”他辛酸地质问道。
-“可是，非走不可吗？”蕾娅存心问道，竭力让声调听上去不动声色、就事论事。“您不出英国，也照样避得开我。您并不是非得像近来惯常的那样，一家一家地跟着我转悠。若是见我使您痛苦，您本可以从此不再跨进我的门槛。”
-“使我痛苦！您以为我是为了使自己免于痛苦才走的吗？”他轻蔑地喊道，“为什么，只求看您五分钟一眼，我甘愿受刑——全身上下每一处受无尽的酷刑！蕾娅，蕾娅！您难道看不见——您难道还不明白，我走，不是为我自己，而是为您，因为我不容人家用那种叫人受不了的腔调议论您。我从来没有求您嫁给我。我也永远不会求您嫁给我；我爱您爱得太深，不肯求您把自己放进一个会被世人看作荒唐可笑的境地。两夜之前，我母亲来找我，把人家因为我对您的殷勤而说您的那些话告诉了我；说人们怎么讲——不！那些蠢话我不要重复。我一听见，就对自己说：这事得就此了断；我这样爱她，我必须离开她；我这就走，永远从她的生命里退出去。”
-
-===Original===
-His words had come in a torrent; ended, they left him almost breathless.
-Rhea gazed up at him wonderingly. So, then, love might mean something other than a grasping, a holding and a keeping against all heaven and all earth! Sometimes it might mean a leaving and a letting go.
-Her hands clasped together nervously. “My poor, poor boy,” she began once more.
-
-===Chinese===
-他的话如山洪决堤般奔泻而出；说完时，他已几乎喘不过气来。
-蕾娅惊异地仰望着他。原来如此——爱的含义，除了逆着整个天、整个地去抓取、去握守之外，竟还可以是别的！有时候，它或许意味着离开，意味着放手。
-她的双手紧张地绞在一起。“我可怜的、可怜的孩子，”她重新开口道。
-
-===Original===
-He gave her no time to finish. He flung himself on the ground at her feet, kissing the hem of her dress, his hot tears falling here and there on its silver embroideries.
-“Rhea, Rhea,” he cried brokenly, “kiss me once, just once, on my forehead, and let me go!”
-Rhea bent forward, parted his fair curly hair, and lightly touched his forehead with her lips.
-
-===Chinese===
-他没有容她说完。他扑倒在她脚边的地上，亲吻她裙裾的边缘，滚烫的泪珠点点滴滴，落在裙上的银绣之间。
-“蕾娅，蕾娅，”他泣不成声地喊道，“吻我一次，就一次，吻在我的额头上，然后放我走吧！”
-蕾娅俯身向前，分开他浅色的鬈发，用自己的嘴唇轻轻触了触他的额头。
-
-===Original===
-The chair on which she sat stood immediately beneath a window of one of the smaller drawing-rooms. From that room, at that moment, there came a sound of movement and of voices, as if some persons had just entered it.
-Trevor sprang to his feet. “God bless you!” he said, in low, tremulous tones. “Forget me; it is all I have to ask of you now!”
-Then, with feet that stumbled as they went, he made his way along the verandah, back to the ballroom once more.
-
-===Chinese===
-她坐的那把椅子，正对着其中一间较小客厅的一扇窗子。就在那一刻，那间屋里传来一阵走动声和人语声，仿佛有几个人刚刚走进去。
-特雷弗一跃而起。“上帝保佑您！”他用低低的、发颤的声音说。“忘了我吧；这是我如今对您的全部请求！”
-随后，他迈着踉跄的脚步，沿着游廊，又回舞厅去了。
-
-===Original===
-Rhea leaned back in her chair, feeling dazed and stupefied. Here was her question﻿—“What is love?”﻿—answered with a vengeance. She felt as one might feel who, having questioned the oracle, expecting to hear the voice of the priest in reply, hears instead the voice of the god himself.
-The heavy, odourous air seemed to stifle her. The clanging of the band had ceased now; the roll of carriages in the street below was getting fainter. The golden-grey of the morning, that filtered in through the interstices of the Venetian shutter, fought with and died hard in the glare of the Chinese lantern over her head. Lord Carthewe, no doubt, was seeking her now in the deserted rooms, in order to claim her promise of an interview. She felt utterly unfit to face him and the momentous question whose answer might contain in itself the making or marring of two lives.
-
-===Chinese===
-蕾娅向后靠进椅背，只觉得神思恍惚、如痴如麻。她那个问题——“爱是什么？”——竟得到了这样彻底的回答。她此刻的感觉，就像一个人去求问神谕，满心以为答复的将是祭司的声音，听见的却是神自己的声音。
-那浓重馥郁的空气仿佛闷得她透不过气来。乐队的铿锵此刻已经停歇；楼下街上车马的辘辘声也渐行渐微。清晨金灰色的天光，从威尼斯软百叶窗（Venetian shutter）的缝隙里滤进来，同她头顶那盏中国彩灯的光焰搏斗着，久久不肯咽气。毫无疑问，卡鲁勋爵此刻正在那些空寂的房间里寻她，好来兑现她许下的那次相见。她觉得自己全然没有气力去面对他，去面对那个答案之中兴许系着两个人一生成败休咎的重大问题。
-
-===Original===
-Again the sound of voices came to her through the window beneath which she was seated. In a vague sort of way, she found herself listening to them, without knowing who they were, nor feeling much interest in what was being said, until suddenly three little words, “our last valse,” fell upon her ear, in tones that were unmistakably her cousin Dulcie’s.
-Yet how strangely unlike Dulcie’s usual tones they were! The words seemed to be sighed rather than spoken.
-Was it possible, Rhea asked herself, that the foolish little maiden had let her heart be taken captive at her very first ball by some possibly ineligible suitor? Now, who could be the person whom she was addressing in such a pathetic voice﻿—a landless younger son, an impecunious German princelet?
-
-===Chinese===
-她坐的窗子底下，又传来说话的声音。她恍恍惚惚地听着，不知道说话的是谁，也不大在意说的是什么，直到忽然间，“我们最后一支华尔兹”几个字轻轻落进她的耳中，那声调分明是她表妹杜尔西的。
-然而这声调又是多么异样，全不像杜尔西平日的口气！那些话不像是说出来的，倒像是叹息出来的。
-蕾娅自问，莫非这个傻乎乎的小姑娘，在生平第一场舞会上，就把一颗心交了出去，交给了某个未必可取的追求者？那么，此刻用这样凄楚的声调对她说话的，又会是谁呢——一个没有产业的次子？一位囊中空空的德意志小王子？
-
-===Original===
-Rhea did not have long to wait for an answer to her question. Slow, distinct and charged with passion, came a masculine voice in reply. “Our last valse! Yes. Life comes to an end for me tonight. Oh! my darling, my darling, why did we ever meet thus, only to part?”
-“My darling! my darling!” And the voice in which these words were said was that of Reginald, Lord Carthewe!
-Rhea put her hand to her forehead. Was she dreaming﻿—what did it all mean? There fell a silence; then Dulcie’s voice was heard again.
-
-===Chinese===
-蕾娅没有等多久，便得到了答案。一个男人的声音传来作答，缓慢、清晰、满含激情：“我们最后一支华尔兹！是啊。今晚，我的生命就到了尽头。噢！我的爱人，我的爱人，我们为什么偏要这样相遇，却只能彼此分离？”
-“我的爱人！我的爱人！”——而用这声音说话的，正是雷金纳德（Reginald）·卡鲁勋爵！
-蕾娅把手举到额头上。她是在做梦吗——这一切究竟是什么意思？一阵沉默落了下来；接着又响起了杜尔西的声音。
-
-===Original===
-“It has been all Rhea’s doing from first to last,” she said, speaking falteringly and with the sound of tears in her voice. “She made me go to Paris, and﻿—”
-“Yes,” interrupted Lord Carthewe, “and she forbade me her house for a week, and thus virtually sent me over there to pass the time! Oh, my love, my love! Fate has indeed been cruel to us! I curse these chains of honour, I curse the folly that made me forge them for myself, but it is utterly, utterly beyond my power to break them!”
-Rhea’s hand fell limply to her side. Her brain was on fire, yet she felt frozen, benumbed, half-paralyzed.
-
-===Chinese===
-“从头到尾，这一切全是蕾娅一手安排的，”她断断续续地说，声音里带着泪音。“是她让我去巴黎的，而且——”
-“是啊，”卡鲁勋爵打断道，“她还一个星期不许我登她的门，这不分明是把我打发到那边去消磨光阴嘛！噢，我的爱人，我的爱人！命运对我们实在残忍！我诅咒这荣誉的锁链，我诅咒那使我亲手为自己锻造锁链的痴愚，可要挣断它们，实在、实在超出了我的能力！”
-蕾娅的手无力地垂到身侧。她的脑子烧得发烫，可她却又觉得周身冰凉、麻木，半身瘫软。
-
-===Original===
-“Utterly out of his power to break his chains,” did he say? Oh, then it lay in her power to keep him true to his spoken word; to “grasp, to hold, to keep him against all heaven and all earth.” The Chinese lantern over her head went out with a splutter. The golden grey of the morning poured in now through the half-turned Venetian shutter. One long, narrow ray slanted to Rhea’s feet and setting her jewelled shoe-buckles glittering, found out an ugly tarnished spot on the silver embroideries of her dress.
-Rhea looked down on it curiously. Left there by a man’s tears, was it? And once more there seemed to sound in her ears the passionate, boyish voice saying, “I love her so I must leave her. I will quit at once, and forever take myself out of her life.”
-She rose slowly, unsteadily to her feet, feeling less like a living, breathing woman than a walking marble statue.
-
-===Chinese===
-“实在超出了他的能力，挣不断他的锁链”，他是这么说的？哦，那么，要叫他信守他说出口的话，这力量如今就在她的手里；去“抓取，握住，守住他，逆着整个天、整个地”。她头顶那盏中国彩灯噗地一声熄了。清晨金灰色的天光，如今从半转开的百叶窗里涌了进来。一道细长的光线斜斜照到蕾娅脚上，照得她鞋上的宝石扣熠熠生光，也照出了她裙上银绣里一块难看的、黯淡的泪渍。
-蕾娅好奇地低头望着它。那是一个男人的眼泪留下的，是吗？于是那热烈而稚气的声音，仿佛又在她耳边响起：“我这样爱她，我必须离开她。我这就走，永远从她的生命里退出去。”
-她缓缓地、摇摇晃晃地站起身来，觉得自己与其说是一个有生命、会呼吸的女人，不如说是一尊行走的石像。
-
-===Original===
-As she entered the principal drawing-room, Dulcie, with averted face, fluttered across it at the further end and went out by another door.
-The rooms showed disordered and desolate now, with their faded flowers and drooping greenery and candles here and there flickering in their sockets as Rhea passed on to the room where she felt sure Lord Carthewe still lingered. Yes, there he was, leaning back on a large settee, in a listless, dreamy attitude, with one hand covering his eyes.
-He started to his feet as she entered and began a somewhat disjointed series of apologies.
-
-===Chinese===
-她走进正客厅时，杜尔西背过了脸，从客厅那一头轻轻掠过，由另一道门出去了。
-此刻各个房间都显得零落荒凉：花儿蔫了，绿植垂了，东一支西一支的蜡烛在烛台上摇曳，蕾娅一路走向那间屋子——她笃信卡鲁勋爵还在那里流连。是的，他就在那儿，仰靠在一张宽大的长靠椅上，一副无精打采、如梦如痴的姿势，一只手遮着眼睛。
-她一进门，他便霍地站起，开始了一串颇不连贯的道歉。
-
-===Original===
-“It is so late﻿—I fancied you must have retired﻿—I was thinking that, perhaps, after all, you would rather see me in the morning,” he said, then broke off abruptly, for the man was too innately true and honest to be a ready fabricator of glib society lies. Rhea was very white, but her grace of manner had come back to her, together with her sweet, measured-out “society smile.”
-“Pray don’t apologise,” she said. “I am glad to be able to save you the trouble of calling tomorrow. I told you, don’t you know, that I would give you your answer tonight.”
-Lord Carthewe drew a step nearer. His attitude was not that of a hopeful or expectant lover. His head was bowed; his fingers were clenched into the palms of his hands with the restraint he put upon himself.
-
-===Chinese===
-“这么晚啦——我还以为您想必已经歇下了——我正在想，也许您究竟还是宁可明天早上见我，”他说，随即蓦地煞住，因为这个人天性太过真诚老实，编不出圆滑顺口的社交谎话来。蕾娅脸色很白，可她的仪态风度又回到了她身上，连同她那甜美的、分寸拿捏得恰到好处的“社交微笑”。
-“请别道歉，”她说，“能替您省掉明天再跑一趟的麻烦，我很高兴。您不是知道的嘛，我说过今晚就给您答复。”
-卡鲁勋爵跨近一步。他那姿态，不是一个满怀指望、静候佳音的情人的姿态。他垂着头；由于强自克制，手指抠进了自己的掌心。
-
-===Original===
-“And that answer is﻿—?” he queried nervously.
-“I hope you’ll forgive me, I fear it must be a plain, unqualified ‘No,’ ” she answered, her pleasant smile still playing about her lips.
-“I have thought the matter well over; I feel sure you will not press me for a reason. I am very grateful for the compliment you have paid me I hope we shall always be friends. Now, if you do not mind, I will say ‘good night,’ or rather, ‘good morning.’ I am very tired﻿—almost tired to death.”
-It was after this, within six months of Dulcie’s marriage to Lord Carthewe that the Bishop of St. Cheviot’s passed judgment upon Lady Glencross as a woman of the world, and Lord Chenevix sighed his regrets that a diplomatic career had been denied her.
-
-===Chinese===
-“那么，那个答复是——？”他忐忑地问。
-“望您宽恕——恐怕只能是一个明明白白、毫不含糊的『不』字了，”她答道，愉快的微笑依然在唇边流转。
-“这件事我已经反复思量透了；我确信您不会逼我说出理由。您抬举我的这番情意，我很感激。我盼望我们永远是朋友。那么，您若不介意，我就道一声『晚安』了——或者不如说，『早安』。我累极了——简直累得要死。”
-这之后不出半年，杜尔西嫁给了卡鲁勋爵；圣切维奥特教区主教对格伦克罗斯夫人下了评断，称她是一个世故女人；切内维克斯勋爵则连声叹息，惋惜外交生涯与她无缘。
-
-## I In the Nest / 一　巢中
-
-===Original===
-Buried among the Welsh mountains it was﻿—an old grey stone two-storied house, running into towers, and odd gables, and queer old-fashioned outbuildings with three-cornered windows and five-cornered doors. “The Eyrie” it was called in the liquid unpronounceable language of the district, and it seemed a not inappropriate title when looked at from the low-lying glen at the foot of the brown rugged mountains which shut in this quiet little homestead. For a homestead it was in every sense of the word; one need but cross the somewhat weedy lawn, where wild birds of all sorts and sizes, and squirrels also, loved to congregate, and enter the drawing-room by one of the long narrow French windows, to find tokens of comfort and refinement and a lady’s ruling hand in every nook and corner. An Erard’s grand piano, a harp, an easel in a good northern light, a sculptured group in pure marble, and a delicately-painted medallion on the walls, were the first things that met the eye. But hidden away in corners were greater treasures still: old and priceless books in the deep shelves of the library, rare prints and engravings in the capacious portfolios, and, hanging on the walls of the large central hall, were pictures which Owen Tremarten had spent a lifetime and a fortune in tracing out and purchasing. This hall was the favourite resort of the master of the house, and here stood in a deep recess his daughter’s favourite instrument, a magnificent deep-toned organ. Hour after hour would he pass here wandering among his pictures and listening to dreamy fugue or sonata, or some wild triumphal march which would come springing from under his daughter’s slight yet firm fingers. Perhaps as he sauntered up and down in the dim twilight or golden summer’s afternoon the bright fresh maiden of eighteen would fade into the image of the girl-mother laid so many years ago in her early grave, and his own romance of love and passion would be lived through once more﻿—who can tell?
-
-But now in this early spring morning the hall stands wide open and empty. Lettice Tremarten has too keen an appreciation of fresh air and sweet sights and sounds not to be among them when they are at their best. Besides, has she not a whole colony of friends and neighbours (feathered and otherwise) dependent upon her? There on the lawn in the very midst of them all she stands﻿—a slight tall figure with a small head crowned with a mass of curly, wavy brown hair﻿—hair which never could be reduced to order and submission, and which had a trick of defying hairpins and ribbons, and would tumble over the girl’s eyes whenever she turned up her face to meet yours, as she was rather fond of doing at times, or it would tumble the other way and hang like a thick veil over neck and shoulders as she stooped to gather the flowers for her fresh morning’s vases, or to feed the fat lazy blackbirds and robins which came trooping and twittering from all corners at her approach.
-
-That is what they are doing at the present moment, and the lawn, kept wild and untrimmed by Miss Lettice’s own orders, “because the squirrels like something rough and tangly under their little toes,” is literally alive with life and sound. The robins have ventured the nearest to her neat little garden-boots, and in close proximity to them balances itself a lame barndoor fowl, whose broken leg Lettice herself had bound up and mended, and who was consequently a special favourite, although for laying purposes absolutely useless. Behind these cluster and flutter a varied collection of wild singing-birds, linnets, thrushes, yellowhammers, and finches. Even tomtit leaves his pecking and insect-hunting on the down-side of the sycamore, and joins the twittering throng.
-===Chinese===
-它深藏于威尔士山区之中——一座灰色的古老两层石屋，向上延伸出塔楼、古怪的尖山墙，还有开着三角形窗户、装着五角形门的旧式厢房。用当地那种流水般婉转、却教人念不出口的语言，人们管它叫「鹰巢」（The Eyrie）；从褐色嶙峋群山脚下那道圈住这处僻静小家园的低谷望上去，这名字倒也算贴切。因为无论从哪个意义上说，这都是一个家园；只消走过那片略显杂草丛生的草坪——各色大小野鸟连同松鼠都爱在那里聚群——再从一扇狭长的落地长窗走进客厅，你便会在每个角落里发现舒适、雅致和一位女主人的治理之手。埃拉尔三角钢琴（Erard's grand piano）、一架竖琴、一架迎着良好北光的画架、一尊纯白大理石的群雕，还有墙上一枚彩绘精致的圆形饰章，最先映入眼帘。但藏在角落里的还有更贵重的珍宝：书房深深的书架上是年代久远、价值连城的古籍，宽大的画夹里是珍罕的版画与雕版画，而悬在中央大厅墙上的，是欧文·特雷马滕（Owen Tremarten）耗费一生心血与大半家财寻访、购得的画作。这大厅是宅子主人心爱的去处，就在一处深深的壁龛里，立着他女儿最心爱的乐器——一架音色深沉洪亮的管风琴。他会一连好几个钟头在这里流连，徜徉于自己的藏画之间，聆听如梦的赋格或奏鸣曲，或是某支狂放的凯旋进行曲从女儿那双瘦削却稳健的指下奔涌而出。也许是这样的：当他在朦胧的暮色或金色的夏日午后踱来踱去时，那位十八岁、明媚清新的少女会渐渐淡去，化作多年前早早躺进坟墓的年轻母亲的模样，他自己的那段爱与激情的罗曼史便会重历一遍——谁说得准呢？
-
-可是此刻，在这初春的早晨，大厅门户大开，空无一人。莱蒂丝·特雷马滕（Lettice Tremarten）对新鲜空气、悦目的景致和动听的声音实在敏感不过，它们正当最好的时候，她岂肯不置身其间？何况，她不是还有整整一族朋友和邻里（有翅膀的，也有没翅膀的）要仰仗她么？她就在草坪上、站在它们的正中央——一个瘦高纤细的身影，小小的头上顶着一蓬卷曲波浪般的棕色头发——那头发从来不肯服帖就范，惯于同发夹和缎带作对；每当地仰起脸来迎着你的目光——她时不时挺爱这样做——头发就扑到眼睛上；要不然就朝另一边泻下来，像一挂厚厚的面纱垂在颈间肩头，那时她正俯身采撷晨间瓶插的鲜花，或是喂那些肥肥胖胖、懒洋洋的乌鸫和知更鸟——她一走近，它们便从四面八方成群结队、叽叽喳喳地赶来。
-
-眼下它们干的就是这个。这片草坪奉莱蒂丝小姐亲自的吩咐不加修剪、任其野生，「因为松鼠们喜欢小脚爪底下有些毛糙缠结的东西」，此刻简直处处洋溢着生机和声响。知更鸟们大着胆子，凑得离她那双小巧的园艺靴最近；紧挨着它们，一只跛脚的院鸡勉强站稳——它的断腿是莱蒂丝亲手包扎治好的，因此格外得宠，尽管在下蛋这件事上全然无用。在这些鸟后面，聚着一群扑扑棱棱、五花八门的野鸣禽：朱顶雀、画眉、黄鹀，还有各类雀儿。连山雀也撇下梧桐树向阳一面的啄食和捉虫，加入了这片叽叽喳喳的鸟群。
-
-===Original===
-Into the very midst of them dashes old Brownie, Lettice’s curly retriever, scattering the little pensioners right and left with a heavy bark, intended, no doubt, for a ponderous “good morning.” “Down, Brownie, how dare you!” scolds Lettice, placing one little foot on old Brownie’s well-furred neck to enforce obedience. Then the crumb-scattering goes on for another ten minutes or so, Lettice amusing herself by making her feathered friends fly hither and thither for her favours, and throwing the last morsel at a chattering magpie, perched on the low bough of a mountain ash, who had somehow, so she judged, through timidity or cowardice, failed to secure for himself a proper portion.
-
-Then she turns her basket upside down.
-
-“They won’t believe it’s all gone, Brownie,” she says, releasing the dog, “till they see it bottom upwards.” The sunlight glances and quivers through the aspens and alders which skirt the lawn; behind them babbles and tumbles a narrow running brook, while the semicircle of the mountains in the distance forms a glorious background to the picture. The barndoor fowl cackles and flutters on to Lettice’s shoulder, and is very quickly fluttered off again with a reprimand from the young lady. Brownie released disperses the tiny feathered tribe in all directions, and finally starts off in full pursuit of a mischievous-looking squirrel, who, after a few bounds and gambols, ensconces himself in safety in a tall horse-chestnut, and curls up his tail in defiance at the dog’s vain efforts to dislodge him.
-===Chinese===
-老布朗尼（Brownie）——莱蒂丝的卷毛寻回犬——一个箭步冲进它们正中间，一声粗重的吠叫把那群小食客惊得左右四散，那叫声，不用说，是一句笨重的「早上好」。「趴下，布朗尼，你好大的胆子！」莱蒂丝呵斥道，把一只小脚踩在老布朗尼毛茸茸的脖子上，强令它服从。接着撒面包屑的活计又继续了十来分钟，莱蒂丝自得其乐地逗弄她的羽族朋友们，让它们为争她的恩宠飞来飞去，最后把一小块食物扔给停在花楸低枝上的一只喋喋不休的喜鹊——照她的判断，这家伙不知是脸皮薄还是胆子小，反正是没能给自己抢到像样的一份。
-
-然后她把篮子倒了个底朝天。
-
-「不见底儿朝上，它们是不会相信东西全没了的，布朗尼，」她松开狗，说道。阳光穿过环绕草坪的白杨和赤杨，闪烁颤动；树林后面一条窄窄的溪流潺潺奔涌，远处半环形的群山则为这幅图画衬上一道壮丽的背景。那只院鸡咯咯叫着扑上莱蒂丝的肩头，又很快挨了小姐一顿训斥，扑棱棱地给撵了下去。得了自由的布朗尼把小小的羽族驱向四面八方，最后撒开腿穷追一只看起来调皮捣蛋的松鼠；那松鼠蹦跳嬉闹了几下，便安然藏进一棵高大的马栗树，把尾巴往上一卷，对着狗那白费力气的驱赶摆出一副挑衅的架势。
-
-===Original===
-Lettice’s eyes sparkle with delight﻿—some said those eyes of hers were blue, some said they were grey, some hazel; anyhow, they were large, and changeful, and brilliant﻿—her pretty little mouth breaks into all sorts of pleasant smiles, and she nods her head at the blue hills now catching wonderful lights and shadows as the sun mounts higher in the heavens.
-
-“Oh, you dear little kids and goats up there!” she exclaims; “I’ll have some of you down here before long.”
-
-Of course she cannot see the “dear little kids and goats,” but she knows that halfway up the mountains there is fair pasturage for them, and no doubt at this very moment they are enjoying it, and she may just as well talk to them as to any other creature.
-
-Then for a few minutes she stands still and enjoys the freshness and beauty of the morning scene. All around her the earth seems full of sunlight and colour and song, the tangled verdure on the lawn never seemed greener nor fresher; surely the little brook never babbled so prettily before, and those delicious lilacs and violets never before gave out so lovely a perfume. She stoops to gather a few hyacinths for her waistbelt; Brownie picks up the empty basket, and stands patiently waiting for further orders. Lettice gives one upward farewell look at the blue hills, and something of sadness and longing passes over her face.
-
-“Yes, you dear old mountains,” she says aloud, “I have known and loved you a long time, but for all that I should like to see a little of what is going on on the other side of you.”
-===Chinese===
-莱蒂丝的眼睛喜得发亮——有人说她那双眼睛是蓝的，有人说是灰的，还有说是淡褐色的；反正它们又大、又多变、又明亮——她那张俏丽的小嘴绽出种种愉快的笑意，朝那几座青山频频点头；太阳升得越高，山上便越是明暗变幻、光景奇妙。
-
-「噢，上头那些可爱的小羊羔和小山羊！」她喊道，「用不了多久，我就会弄几只下来到这儿。」
-
-当然，「可爱的小羊羔和小山羊」她是看不见的，可她知道半山腰有一片不错的牧场，此刻它们必定正在那里受用，而跟它们说话，和跟任何别的生灵说话，反正都是一样的。
-
-随后她静静地站了几分钟，饱享清晨景色的清新与美丽。她周围的大地仿佛充满了阳光、色彩和歌唱，草坪上缠结的绿草从未显得这般青翠鲜嫩；那条小溪肯定也从未流淌得这般悦耳，那些香甜的丁香花和紫罗兰也从未散出这般可爱的芬芳。她俯身采了几枝风信子，预备别在腰带上；布朗尼叼起空篮子，耐心地站着等候下一步的吩咐。莱蒂丝朝青山投去告别的最后一瞥，脸上掠过一丝忧伤与渴望。
-
-「是的，你们这些亲爱的老山，」她大声说，「我认识你们、爱你们已经很久了，可尽管这样，我还是想看一看你们那一边正在发生些什么。」
-
-===Original===
-At this moment the sound of wheels is heard on the drive running round the house, as the coachman, throwing back the stable-door, brings out the pony-phaeton for the day.
-
-Lettice bounds forward to pat her favourite ponies and rub their “dear little noses.” An elderly gentleman comes down the front steps, followed by two elderly ladies, one tall and stout and the other tall and thin. Both are dressed in the latest London fashion.
-
-“Lettice, I am driving your aunts into the village; will you come?” inquires the gentleman.
-
-The tall stout lady interposes﻿—
-
-“Not in that dress, may I beg, Lettice. Dear me! each time I pay you a visit here you seem to me to be more unsophisticated and untidy than before. Owen, Owen, that girl sadly wants pruning and training!”
-===Chinese===
-正在此时，环绕宅子的车道上响起车轮声——车夫推开马厩的门，把当日用的小马双轮轻便车（pony-phaeton）赶了出来。
-
-莱蒂丝蹦上前去，抚摸她心爱的两匹小马，揉搓它们的「亲爱的小鼻子」。一位上了年纪的绅士走下门前台阶，身后跟着两位上了年纪的女士，一位高而丰满，一位高而清瘦。两人都穿着最时新的伦敦时装。
-
-「莱蒂丝，我驾车送你两位姑母到村里去；你来不来？」绅士问道。
-
-那位高大丰满的女士插话道——
-
-「可别穿这身去，我求你了，莱蒂丝。天哪！我每回来这儿看你，你在我眼里总比上回更不谙世事、更不修边幅。欧文，欧文，这丫头实在太需要修剪管教了！」
-
-===Original===
-Lettice flushes a little and laughs a little.
-
-“I hadn’t the least intention of going into the village this morning, Aunt Rosamond,” she replies; “I have so very much to do.”
-
-The tall thin lady, who is emotional in temperament and active in disposition, begins now.
-
-“I suppose ‘so very much to do,’ Lettice, means dawdling about the whole morning with a paintbrush in your hand and spoiling two or three sheets of good cardboard.” Then as the fresh spring breeze catches Lettice’s brown hair, and the aforesaid brown hair, in response to a somewhat impatient toss of the head from the young girl, tumbles en masse to her waist, the lady exclaims, “I wonder﻿—I wonder what would they say to you in a London drawing-room!”
-
-Lettice finishes rubbing the pony’s nose.
-
-“Dear old Fiddle!” she says, giving him a farewell pat. She goes to the other pony and repeats the operation, ending with a “Dear old Falstaff!” Then she looks up at her aunts. “Aunt Judith! Aunt Rosamond!” she exclaims, “I wish, instead of scolding me so much, you would take me back to London with you, and prune and train me there.” Here a start of surprise from papa. Lettice turns on him. “Yes, papa dear, I would really like to go up just for one short season and see what they would say to me in a London drawing-room. I wouldn’t stay a day after, and then I’d come back and settle down here forever and ever.”
-===Chinese===
-莱蒂丝微微红了脸，又微微笑了。
-
-「我今天早晨压根儿没打算进村，罗莎蒙德姑母，」她答道，「我有好多好多事要做呢。」
-
-那位清瘦的女士——天生感情外露、手脚又闲不住——此刻也开了腔。
-
-「我料想，所谓『好多好多事』，莱蒂丝，意思就是手里捏着支画笔晃荡一整个上午，糟蹋掉两三张好好的卡纸吧。」正说着，一阵清新的春风吹起莱蒂丝的棕色头发，而那前文说过的棕色头发又因姑娘有些不耐烦地一甩头，便整个儿泻到腰际，这位女士叫了起来：「我真不知道——真不知道伦敦客厅里的人见了你会说些什么！」
-
-莱蒂丝揉完了小马的鼻子。
-
-「亲爱的老费德尔（Fiddle）！」她说着，跟它道别似的拍了拍。她又走向另一匹小马，重复一遍这套功夫，末了一声「亲爱的老法尔斯塔夫（Falstaff）！」然后她抬头望向两位姑母。「朱迪思姑母！罗莎蒙德姑母！」她喊道，「我真希望你们别光顾着这么骂我，索性把我带回伦敦去，在那儿修剪管教我一番。」这话引得爸爸惊讶地一怔。莱蒂丝转过脸来对着他。「是的，亲爱的爸爸，我真想上去待短短一个社交季，看看伦敦客厅里的人会怎么议论我。一天也不多待，然后我就回来，在这儿永远永远住下去。」
-
-===Original===
-Papa touches up Fiddle and Falstaff impatiently with his whip.
-
-“Go in, pussy,” he says, “and don’t talk nonsense.”
-
-Lettice throws him a kiss and a bright smile. Aunt Rosamond begins sotto voce, but has to raise her voice above the crunching of the wheels on the gravel and the ring of the ponies’ hoofs, and Lettice hears her say distinctly, “The child is quite right, Owen. It is your duty to give her a season in London﻿—it is high time﻿—” But the rest of the sentence is lost to her as the phaeton whirls into the flinty high road.
-
-And Lettice stands silent and pensive in front of the long drawing-room windows. Shall she go in and have a quiet morning’s sketching, or bend her back over her embroidery frame, or wander away with Brownie to the clear lake into which falls the little babbling brook, and give him a good half-hour’s splashing and washing, or shall she﻿—But here her speculations and plannings are suddenly brought to a close by a quaintly-dressed stooping old figure with a basket of tools, who comes up from a side walk and salutes her with a respectful “Good morning, Miss Lettice, and what orders for the day, if you please?”
-===Chinese===
-爸爸不耐烦地用鞭子轻催费德尔和法尔斯塔夫。
-
-「进去吧，小猫儿，」他说，「别胡说八道。」
-
-莱蒂丝抛给他一个飞吻和一个明亮的微笑。罗莎蒙德姑母压低了嗓音开口，可不得不提高声音盖过车轮碾过砾石的声响和小马的蹄声，莱蒂丝清清楚楚听见她说：「这孩子说得一点儿不错，欧文。让她去伦敦过一个社交季是你的责任——正是时候——」可轻便车一拐上燧石铺的干硬大路，后半句话就再也听不见了。
-
-莱蒂丝站在长长的客厅窗前，默默出神。她是该进屋安安静静画一早晨的素描呢，还是伏在绣架上绣上几针，还是带着布朗尼溜达到那条潺潺小溪注入的清澈湖边，痛痛快快让它扑腾洗刷上半个钟头，再不然她是不是该——可她的盘算和计划忽然被打断了：一个衣着古怪、佝偻着身子的老头儿提着一篮工具，从旁侧的小径走上来，恭恭敬敬地向她行礼问安：「早上好，莱蒂丝小姐，请问今天有什么吩咐？」
-
-===Original===
-Lettice looks up vexed at having her meditations interrupted. “Oh, Roberts!” she exclaims, recognising the head gardener. “Orders? Oh, dear, no! I never give any when you startle me in this way﻿—just when I am so busy thinking.” The old man begins to apologise. “No, don’t do that, only don’t bother me again.” The old man touches his hat and turns to go away. “Oh, stay, Roberts, I forgot,” exclaims the young lady. “I have one very particular order to give. There is a quantity of chickweed and groundsel growing up in the violet-beds. On no account have it weeded out﻿—not the least morsel of it﻿—my canaries are quite pining for some. Now don’t grumble, Roberts, but go away as fast as you can, and leave me to finish my thinking.”
-
-Her “thinking,” however, seems doomed not to be finished this morning, for she hears the iron gate leading from the high road swing back and a firm quick footstep on the gravel.
-
-What is the matter with Brownie’s collar that at this particular moment Lettice must stoop down and adjust it so carefully with both hands? Brownie wags his tail gratefully, still keeping firm hold of his mistress’s basket. A kind frank voice at Lettice’s side wishes her “Good morning” and extends a hand towards her. Lettice looking up, and returning the “Good morning” in somewhat demure tones, sees a tall well-made young man of about eight-and-twenty or thirty﻿—a man with no particular beauty in face or figure, as plainly as words can speak, “I am doing my duty honestly and well, and there is nothing in this world worth the trouble of a lie.”
-
-Lettice does not take the offered hand; she is still (on her knees now) busy manipulating Brownie’s collar.
-
-“Brownie’s curls are too long, Dr. Herron,” she begins apologetically; “they almost hide his new collar; I think I must cut them off; he is looking quite effeminate.”
-===Chinese===
-莱蒂丝抬起头来，为沉思被打断而有些恼。「噢，罗伯茨（Roberts）！」她认出首席园丁，叫道。「吩咐？噢，天哪，没有！你这么吓我一跳的时候，我是从来不给什么吩咐的——偏偏赶上我正忙着想事情。」老头儿开始道歉。「不，别来那一套，只是别再打扰我了。」老头儿碰了碰帽子，转身要走。「噢，站住，罗伯茨，我忘了，」小姐喊道，「我倒有一道特别的吩咐。紫罗兰花坛里长了好些繁缕和千里光。千万别除掉——一点儿也不许动——我的金丝雀们正眼巴巴盼着呢。好了，别嘟囔了，罗伯茨，快走吧，让我把我的想头想完。」
-
-然而她的「想头」今早注定是想不完了，因为她听见通向大路的铁门荡了回来，砾石路上响起一阵沉稳而轻快的脚步声。
-
-布朗尼的项圈究竟出了什么毛病，偏偏在这个节骨眼上，莱蒂丝必须弯下腰去，用双手那么仔细地摆弄它？布朗尼感激地摇着尾巴，嘴里仍旧牢牢叼着女主人的篮子。莱蒂丝身旁一个和善爽朗的声音向她道「早上好」，并朝她伸出一只手。莱蒂丝抬起头，用几分端庄持重的语调回了声「早上好」，看见一个身材高挑、体格匀称的年轻人，年纪约莫二十八到三十岁——一个相貌身量都谈不上英俊的男人，却明明白白地写在脸上：「我在诚实而尽职地履行我的本分，这世上没有什么值得费心去撒一个谎。」
-
-莱蒂丝没有去接那只伸来的手；她还在（此刻已跪在地上）忙着摆弄布朗尼的项圈。
-
-「布朗尼的卷毛太长了，赫伦医生（Dr. Herron），」她带着歉意开口道，「都快把他的新项圈盖住了；我看我得把它们剪掉；他那样子看着简直脂粉气十足。」
-
-===Original===
-“Can I be of any service, Miss Tremarten?” asks the doctor, entering into the spirit of the thing, and he too goes down on his knees and commences fumbling about Brownie’s curls, and then somehow their eyes meet, and Lettice’s flash and then droop, and then somehow their hands get very close together, and then Lettice jumps up flushing and shy and yet intent on fun.
-
-“Dr. Herron,” she begins, “I have such glorious news to tell you﻿—I mean I would have told you if everyone hadn’t been out and if you could have come into the house for half-an-hour’s chat.”
-
-“This is the very place for glorious news,” says the doctor brightly, looking round at the pretty garden scene and the lovely mountain picture beyond, and then letting his gaze rest upon the sweet dimpling face in front of him.
-
-“Oh, I can’t stay out here a moment longer,” exclaims Lettice, “I have such a world of things waiting for me indoors, so the good news must keep for another time,” and she makes a little movement towards the house.
-
-“And I too,” says the doctor, again rising to the occasion, “have a world of things waiting for me﻿—not indoors but out﻿—and can only give you three minutes, Miss Tremarten, to hand over your list of sick poor people to be seen after, for I’m off for a long ride.”
-===Chinese===
-「要我帮忙吗，特雷马滕小姐？」医生问道，一副心领神会的样子，自己也跪了下去，动手翻弄起布朗尼的卷毛来；然后不知怎么的，两人的目光碰在了一起，莱蒂丝的眼睛一闪，随即垂了下去；然后又不知怎么的，两人的手凑得极近；再然后，莱蒂丝一下子跳了起来，红着脸，羞羞怯怯，却又一门心思要顽皮。
-
-「赫伦医生，」她开口道，「我有个天大的好消息要告诉你——我是说，要是家里不是一个人都不在、你要是能进屋来聊上半个钟头，我本来早就告诉你了。」
-
-「正是传报天大好消息的好地方，」医生喜滋滋地说，一边环顾这可爱的园中景致和更远处那幅秀美的山景图画，随后让自己的目光落在面前那张甜甜漾着酒窝的脸上。
-
-「噢，我在外头一刻也待不下去了，」莱蒂丝喊道，「屋里有一大堆事等着我呢，所以这个好消息只好留到下回再说了。」说着她朝宅子那边挪了一小步。
-
-「我也是，」医生随机应变地接住话头，说道，「也有一大堆事等着我——不在屋里，在外头——而且我只能给你三分钟，特雷马滕小姐，把你那份需要照看的贫病名单交给我，因为我马上要骑马出远门了。」
-
-===Original===
-Lettice is piqued, and determines to take good aim this time. “Oh, I can’t think about the poor people this morning,” she says, again adjusting Brownie’s collar; “they must find someone else to look after them now, for I’m going back with Aunt Rosamond to London for the season.”
-
-“To London!” echoes the doctor in blank amazement, and Lettice, with her hair rippling over her eyes, enjoys his surprise. “To London, Miss Tremarten! Do you really mean to tell me that your father has given his consent to your going?”
-
-“Oh no,” replies Lettice blithely, “no one has given any consent at present, for,” she adds slyly, “it hasn’t been asked; but of course I am going, because I have arranged it all in my own mind, and whatever I arrange always does happen.”
-
-Dr. Herron stands a long three minutes silent and thoughtful. Lettice, intolerant of silence and thought in other people, however much she may like to indulge in both herself, commences a long lecture to Brownie on the “disgraceful manner in which he has conducted himself towards the rabbits and squirrels of late.” Brownie, all respect and submission, elevates one ear and lowers the other as the discourse goes on.
-===Chinese===
-莱蒂丝有些着恼了，决定这回瞄得准一点。「噢，今天早晨我可顾不上什么穷人了，」她一边说，一边又去摆弄布朗尼的项圈，「他们如今得另请高明来照看了，因为我要跟罗莎蒙德姑母回伦敦去过社交季了。」
-
-「回伦敦！」医生目瞪口呆地应声重复，莱蒂丝让头发波浪似的泻在眼前，饶有兴味地欣赏着他的惊愕。「回伦敦，特雷马滕小姐！你当真要告诉我，你父亲已经答应你去了？」
-
-「噢，那倒没有，」莱蒂丝轻快地答道，「眼下还没有谁答应过什么，因为，」她狡黠地补了一句，「还没人问过呢；不过我当然是要去的，因为我在自己心里已经全都安排妥当了，而我心里安排好的事，从来都是会应验的。」
-
-赫伦医生足足站了三分钟，沉默而若有所思。莱蒂丝素来容忍不了别人沉默和思索，尽管这两样她自己多么乐于沉溺——于是开始对布朗尼发表一篇长长的训话，数落它「近来对兔子和松鼠们的行径何其不体面」。布朗尼毕恭毕敬、俯首帖耳，随着训话的进行，竖起一只耳朵，耷拉另一只。
-
-===Original===
-“Miss Tremarten,” says the doctor at length, drawing a full breath, “will you put aside fun for a little while and let me have a quiet five minutes’ talk with you? I have sometimes thought that such a contingency as this might arise, but certainly was not prepared to meet it so soon.”
-
-“I can’t stay another minute,” interrupts Lettice positively. “Are you coming in for a game of chess with papa tonight? Goodbye,” and she holds out her hand.
-
-The doctor takes the hand and keeps it.
-
-“Lettice,” he exclaims, “you know perfectly well what I have to say to you.”
-
-Lettice looks down demurely.
-===Chinese===
-「特雷马滕小姐，」医生终于开口，深深吸了一口气，「你能不能暂时收起玩笑，让我安安静静跟你谈上五分钟？我有时候也想到过这种意外也许会发生，可实在没料到这么快就撞上了。」
-
-「我连一分钟也待不下去了，」莱蒂丝斩钉截铁地打断他，「今晚你进不进来陪爸爸下棋？再见。」说着她伸出手来。
-
-医生握住那只手，不放。
-
-「莱蒂丝，」他喊道，「你完全清楚我要对你说的是什么。」
-
-莱蒂丝端庄地垂下眼睛。
-
-===Original===
-“I haven’t the slightest idea, Dr. Herron﻿—”
-
-“Now, do you mean to tell me,” he says in low earnest tones, and still retaining his hold on her hand, “that you have forgotten all about the letter I sent to you a short time ago, and which you have never condescended to answer?”
-
-Lettice is flushing and nervous now, but still puts a brave face on the matter.
-
-“Oh no, *I*”﻿—with marked emphasis﻿—“haven’t forgotten it, but I thought *you* had.”
-
-“What could make you imagine such a thing?” asks the doctor in downright sober earnest.
-
-“Because,” and here by a dexterous movement she releases her hand, “you never spoke about it after you had sent it, and I naturally thought you had forgotten it.”
-===Chinese===
-「我一点儿也摸不着头脑，赫伦医生——」
-
-「那么，你莫非是要告诉我，」他低声而恳切地说，仍旧握着她的手不放，「我不久前写给你的那封信，你已经忘得一干二净了？那封信你可从来不曾屈尊回复过。」
-
-莱蒂丝此刻脸红了，心里发慌，可表面上仍旧强装镇定。
-
-「噢，没有，*我*可没忘，」——这字咬得格外分明——「不过我以为*你*忘了呢。」
-
-「是什么让你生出这种念头的？」医生一本正经、郑重其事地问。
-
-「因为，」说到这里，她手巧地一抽，把手抽了回来，「你把信寄出去之后就再没提起过它，我自然就以为你忘了。」
-
-===Original===
-Dr. Herron bites his lip to keep back his own smiles now.
-
-“Will you never give over fun and teasing, Lettice?” he says. “But now you can answer me﻿—one little word will do,” and again somehow he gets possession of the hand, and his face is very close to hers.
-
-Lettice looks down on the gravel-path, unconquered still.
-
-“Please let me go, Dr. Herron. Let it be till I return from London. I couldn’t tie you down with any promises, you know. I’m quite sure you will have altered your mind by the time I come back, and I’ll really take your letter up to town with me, and﻿—and﻿—and”﻿—here she hesitates and stumbles and picks herself up again, shakes her hair over her eyes, and compels the doctor to release her hand so that she may fasten it back again, and then looking a little sideways at him, completes her sentence﻿—“and take great, great care of it. Goodbye, Dr. Herron.” And she is gone.
-
-And Dr. Herron, looking after her as she flutters across the sunlit lawn and disappears under the grey stone portico of the old house, wonders whether in any corner under heaven there ever existed, or could exist, so sweet and fascinating, and withal so wilful and untamed, a being as Lettice Tremarten.
-===Chinese===
-赫伦医生这会儿咬住嘴唇，才憋回了自己的笑意。
-
-「你就不能不闹、不逗了么，莱蒂丝？」他说，「不过现在你可以答复我了——一个字就够了。」不知怎么的，他又把那只手抓到了手里，他的脸凑得离她的脸极近。
-
-莱蒂丝低头望着砾石小径，依然不肯服输。
-
-「请放我走吧，赫伦医生。就等到我从伦敦回来再说吧。你知道，我不能拿任何许诺把你拴住。我敢肯定，等我回来的时候，你早就改变心意了，而我当真要把你的信带进城去，而且——而且——而且」——说到这里她迟疑、磕绊，又自己稳住，把头发甩到眼前，逼得医生松开她的手，好让她把头发重新拢回去，然后微微侧过脸瞥着他，把话说完——「而且好好地、好好地保存它。再见，赫伦医生。」说完她就走了。
-
-而赫伦医生望着她翩然掠过洒满阳光的草坪、消失在老宅灰石门廊底下，心里暗想：普天之下，不论哪个角落，从前可曾有过、将来又是否可能有这样一个又甜美又迷人、却又如此任性难驯的生灵——像莱蒂丝·特雷马滕这样的？

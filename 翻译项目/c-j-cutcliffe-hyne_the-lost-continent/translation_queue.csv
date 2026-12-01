@@ -1,4 +1,5 @@
 file,size_kb,status
+prologue.md,20.1,done
 chapter-1.md,22.5,done
 chapter-2.md,19.8,done
 chapter-3.md,17.6,done
@@ -20,4 +21,3 @@ chapter-18.md,28.6,done
 chapter-19.md,22.8,done
 chapter-20.md,6.4,done
 endnotes.md,0.4,done
-prologue.md,20.1,done

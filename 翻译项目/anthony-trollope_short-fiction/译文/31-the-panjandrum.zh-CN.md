@@ -11,26 +11,6 @@
 
 ## Part /
 
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
 ## Part / 
 ===Original===
 
@@ -371,14 +351,6 @@ As I walked home alone﻿—for I had no spirits to join Regan and Jack Hallam, 
 独自走回家的路上——我无意气陪里根和杰克·哈勒姆去干草市场找宵夜——我把史密斯的话在心里翻了又翻，决意要谦卑、坚忍、锲而不舍——好歹做成点事，哪怕如他所说，事情再小。我仍要挣扎。虽然一切都要按同我自己的想法与愿望相左的方式经营，我仍要挣扎。我仍要指望《潘詹德鲁姆》成为我国文学中的一件大事。
 
 ## Part / 第二部
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
 
 ## Part /
 

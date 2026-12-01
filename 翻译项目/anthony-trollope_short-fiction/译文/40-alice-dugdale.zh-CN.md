@@ -11,14 +11,6 @@
 
 ## I The Doctor’s Family /
 
-## I The Doctor’s Family /
-
-## I The Doctor’s Family /
-
-## I The Doctor’s Family /
-
-## I The Doctor’s Family /
-
 ## I The Doctor’s Family / 
 ===Original===
 
@@ -142,26 +134,6 @@ Alice, as she walked home, was low in spirits, and angry with herself because it
 「自然会这样。」她对自己说。「如今我看清了。我也想他是对的。可他实在不该上这儿来。不过他来，说不定是为着——看万利斯小姐。」她回家路上绕了点道，不光为抹掉一滴眼泪，也为抹掉它留下的痕迹；随后把下半晌都花在花园里，推着弟弟妹妹们荡秋千。
 
 ## II Major Rossiter / 二、罗西特少校
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
-
-## II Major Rossiter /
 
 ## II Major Rossiter /
 
@@ -316,24 +288,6 @@ When the Major was almost immediately invited to return to Brook Park, he could 
 
 ## III Lady Wanless /
 
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
-## III Lady Wanless /
-
 ## III Lady Wanless / 
 ===Original===
 
@@ -453,22 +407,6 @@ Who could have told this of him already? “Yes; there was a party of us went ov
 「你的事我全听说了。那位小伯密斯顿在特威德太太家，把你怎么受宠说给了他们听。若是真的，我可要道喜了，因为我实在觉得，这位小姐是我生平见过的顶美的姑娘。」她笑着说，还欢欢喜喜摇了一摇头。倘若她的心注定要碎，至少不叫他知道。而且她还存着指望，还想着：只消死死守着她的活计，这事兴许就熬过去了。
 
 ## IV The Beethamites / 四、比瑟姆人
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
-
-## IV The Beethamites /
 
 ## IV The Beethamites /
 
@@ -605,20 +543,6 @@ Then she was left alone among the children. She could dry her tears and suppress
 
 ## V The Invitation /
 
-## V The Invitation /
-
-## V The Invitation /
-
-## V The Invitation /
-
-## V The Invitation /
-
-## V The Invitation /
-
-## V The Invitation /
-
-## V The Invitation /
-
 ## V The Invitation / 
 ===Original===
 
@@ -713,18 +637,6 @@ Then he drove himself over to Brook Park, and, as he made his way by one of the 
 随后他自己赶车往布鲁克庄园去；出了比瑟姆数不清的岔口，走到一处拐角，他看见爱丽丝——还是带着孩子们，还是推着摇篮车。他经过时只举了举帽子，没有停车说话。
 
 ## VI The Archery Meeting / 六、射箭会
-
-## VI The Archery Meeting /
-
-## VI The Archery Meeting /
-
-## VI The Archery Meeting /
-
-## VI The Archery Meeting /
-
-## VI The Archery Meeting /
-
-## VI The Archery Meeting /
 
 ## VI The Archery Meeting /
 
@@ -872,16 +784,6 @@ Lady Wanless, before she went to bed, was closeted for awhile with the eldest da
 万利斯夫人就寝之前，同大小姐密谈了一阵。索菲娅如今几乎算得已婚的人了，得的机密也比别的女儿深一层。「伯密斯顿成了；——至于那个骑兵，他连椅子那样的诚意都没有。」可惜的是：伯密斯顿不用射箭会本也拿得下；花在少校身上的钱，全掷了水里。
 
 ## VII After the Party / 七、盛会之后
-
-## VII After the Party /
-
-## VII After the Party /
-
-## VII After the Party /
-
-## VII After the Party /
-
-## VII After the Party /
 
 ## VII After the Party /
 
@@ -1042,10 +944,6 @@ He had been most anxious to tell her that he was not going to marry that girl, b
 
 ## VIII Sir Walter Up in London /
 
-## VIII Sir Walter Up in London /
-
-## VIII Sir Walter Up in London /
-
 ## VIII Sir Walter Up in London / 
 ===Original===
 
@@ -1182,8 +1080,6 @@ But she took pride to herself as she walked alone that she had already overcome 
 
 于是爱丽丝摇摇头，叹口气，独自出门，在小巷子里走了几分钟。他怎么竟会同她认定的那个人这样两样！如今是九月；她还记得五月里一个初晚，树叶刚要长满，春天的空气清清爽爽地围着他俩——他俩正并肩走着，就在她此刻独自徘徊的地方，只有秋色更圆满、却欠清鲜地围着她。如今他在她眼里多像另一个人啊，同那时判若两人；——两样不在于他不爱她，两样在于他不配被人爱！「爱丽丝，」他那时说过，「你我在这一点上相像：朴素而合用的东西，于你于我都是亲爱的。」这句话于她分量那样重，她从没有忘掉。她可算得朴素而合用，好叫他亲爱么？她那时拿得稳他是朴素的、合用的，所以她能爱他。她对自己就是这样讲他的，自以为把他的品性拿得死稳。如今夏天还没有过完，他已经同乔治亚娜·万利斯这样的人订了婚，要去做一场时髦婚礼的主角了！
 可是她独自走着，心头自有几分得意：那场病的苦汁，她已经先期咽下了——有那么一两天，它沉得她几乎怕把自己压垮。园门口道别之后的一两天里，她拿一道铁的宗旨把自己拴在每一件职守上——连在父亲眼里显出愉快、参加孩子们的游戏、搭着继母说闲话，也都算职守。可她这样做时，苦得几乎把自己碾碎。如今她已经闯过来了，看得清前面的路。心上的伤并没有全好；可她已向自己担保：往后日子照样过，那伤再作不了梗。
-
-## IX Lady Deepbell / 九、迪普贝尔夫人
 
 ## IX Lady Deepbell / 九、迪普贝尔夫人
 
@@ -1341,8 +1237,6 @@ As she went back to Slowbridge that afternoon, and then home to Brook Park, she 
 「我希望不至于，万利斯夫人；可不论她怎样死，罪不在。」绅士说这话时眉头一皱，连这位夫人也被镇住了。
 那天下午她回斯洛桥、再回布鲁克庄园，一路上终于认定：这局棋只好算下完了。再没有可以立足鏖战的阵地。当夜就寝之前，她把乔治亚娜叫来。「我的心肝宝贝，」她说，「那个人配不上你。」
 「我一向就知道他配不上。」乔治亚娜说。万利斯家的这段小插曲，就此了结。
-
-## X The Bird That Pecked at the Window / 十、啄窗的鸟
 
 ## X The Bird That Pecked at the Window / 十、啄窗的鸟
 ===Original===

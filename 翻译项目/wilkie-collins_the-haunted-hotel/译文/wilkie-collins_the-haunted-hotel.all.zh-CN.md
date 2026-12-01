@@ -1,3 +1,29 @@
+===Original===
+To
+
+Mr. & Mrs. Sebastian Schlesinger
+
+in Remembrance of Much Kindness
+
+and of Many Happy Days
+
+===Chinese===
+谨以此书
+
+赠予塞巴斯蒂安·施莱辛格（Sebastian Schlesinger）先生及夫人
+
+铭记诸多善意
+
+与许多欢乐时光
+
+## The First Part / 第一部
+
+===Original===
+The First Part
+
+===Chinese===
+第一部
+
 ### I / 第一章
 
 ===Original===
@@ -184,14 +210,6 @@ She sat down again. In the plainest possible words, she began the strangest and 
 
 她重新坐下。用最直白的话，她开始讲述那位医生有生以来听到过的最离奇、最骇人的供述。
 
-## The First Part / 第一部
-
-===Original===
-The First Part
-
-===Chinese===
-第一部
-
 ## II / 第二章
 
 ===Original===
@@ -338,14 +356,6 @@ The most easily deteriorated of all the moral qualities is the quality called "c
 
 所有道德品质中最容易变质的，就是所谓的"良心"。在一个人精神状态的某种模式下，他的良心是对他最严厉的审判官；在另一种模式下，他与他的良心则以共犯的身份相处得无比融洽。当怀布罗医生第二次走出家门时，他甚至不想对自己隐瞒：他去俱乐部用餐的唯一目的，就是打听世人对纳罗娜伯爵夫人的评价。
 
-## The Second Part / 第二部
-
-===Original===
-The Second Part
-
-===Chinese===
-第二部
-
 ### III / 第三章
 
 ===Original===
@@ -479,14 +489,6 @@ The members constituted themselves into a club conclave on the church steps. The
 这群人在教堂台阶上组成了一个俱乐部临时议会。他们从男爵开始评头论足。"模样可真够丑的混蛋！"然后说到蒙巴里。"他打算把那个可怕的女人带到爱尔兰去？""才不会！他没法面对那些佃户；他们都知道阿格尼丝·洛克伍德的事。""那他到底要去哪儿？""苏格兰。""*她*乐意吗？""只去两个星期；然后他们回伦敦，再出国。""他们再也不会回英国了，是吧？""谁知道呢？你看见她掀起面纱看蒙巴里的那个样子了吗？换作是我，早撒腿跑了。医生，你*看见*她了吗？"这时，怀布罗医生已经想起了自己的病人，关于俱乐部的闲话也听得够多了。他效法里瓦尔男爵的榜样，转身走了。
 
 "你看，离终点又近了一步，"他在回家的路上反复咀嚼着这句话。"什么终点？"
-
-## The Third Part / 第三部
-
-===Original===
-The Third Part
-
-===Chinese===
-第三部
 
 ## IV / 第四章
 
@@ -732,13 +734,13 @@ Two days later, the post brought a few grateful lines from Emily. Her husband ha
 
 两天后，邮差送来了埃米莉几行感恩的话。她的丈夫得到了那个职位。法拉利被正式聘为蒙巴里勋爵的随行侍从，为期至少六个月。
 
-## The Fourth Part / 第四部
+## The Second Part / 第二部
 
 ===Original===
-The Fourth Part
+The Second Part
 
 ===Chinese===
-第四部
+第二部
 
 ### V / 第五章
 
@@ -2327,6 +2329,14 @@ On the first day in the new week, Agnes left London on her way to Ireland. As th
 
 新的一周的第一天，阿格尼丝离开伦敦前往爱尔兰。事实证明，这注定不是她旅程的终点。去爱尔兰的路只是曲折道路的第一段——通向威尼斯宫殿的路。
 
+## The Third Part / 第三部
+
+===Original===
+The Third Part
+
+===Chinese===
+第三部
+
 ### XIII / 第十三章
 
 ===Original===
@@ -2778,6 +2788,14 @@ She rang the bell, and sent for her little pupils, and announced their approachi
 ===Chinese===
 
 她按铃叫来她的小学生们，并向全家人宣布他们即将出发。孩子们的喧闹喜悦，匆忙收拾行装带来的振奋努力，激起了她所有的精力。她带着应有的轻蔑，抛弃了自己那些荒谬的疑虑。她工作起来，就像只有当女人*全身心投入*时才能做到的那样。旅行者们当天抵达都柏林，赶上了去英格兰的船。两天后，他们与蒙巴里勋爵和夫人在巴黎会合了。
+
+## The Fourth Part / 第四部
+
+===Original===
+The Fourth Part
+
+===Chinese===
+第四部
 
 ## XVI / 第十六章
 
@@ -5640,24 +5658,6 @@ So Lord Montbarry disposed of the mystery of The Haunted Hotel.
 蒙巴里勋爵平静地拿起手稿，投入火中。"让这堆废物发挥点用处吧，"他说着，用拨火棍把纸页按下去。"房间有些冷了——伯爵夫人的剧本能让这些烧焦的木头重新燃起火焰。"他在壁炉前站了一会儿，回到弟弟身边。"好了，亨利，我最后说一句话，说完就不再提了。我愿意承认，你偶然发现了一桩多年前发生在旧宫殿中的犯罪证据，那是谁都无法追溯的久远往事。我只让步这一点，其余一切我都不认同。与其赞同你得出的结论，我宁愿不相信发生过的任何事情。我们有些人刚在这旅馆住下时感受到的超自然力量——你的食欲不振、我们妹妹的可怕噩梦、令弗朗西斯（Francis）窒息的气味、出现在阿格尼丝面前的头颅——我宣布这一切统统都是幻觉！我什么也不信，什么也不信，什么也不信！"他打开门准备出去，又回头望了一眼房间。"是的，"他接着说，"有一件事我信。我妻子背叛了信任——我相信阿格尼丝会嫁给你。晚安，亨利。我们明早第一件事就是离开威尼斯。"
 
 蒙巴里勋爵就这样打发了闹鬼的旅馆之谜。
-
-===Original===
-To
-
-Mr. & Mrs. Sebastian Schlesinger
-
-in Remembrance of Much Kindness
-
-and of Many Happy Days
-
-===Chinese===
-谨以此书
-
-赠予塞巴斯蒂安·施莱辛格（Sebastian Schlesinger）先生及夫人
-
-铭记诸多善意
-
-与许多欢乐时光
 
 ### Postscript / 后记
 

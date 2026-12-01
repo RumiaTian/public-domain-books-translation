@@ -15,16 +15,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -79,16 +69,6 @@ These tales, of course, are obsolete and ridiculous; because they come down from
 这些故事当然陈腐可笑；因为它们传自很古的年代。敦威治确实老得可笑——比方圆三十英里内任何村镇都老得多。村南还看得见古老的毕晓普宅的地窖墙和烟囱，那宅子建于1700年之前；瀑布处磨坊的废墟建于1806年，竟是本地可见的最新式的建筑。工业在此没有兴过，十九世纪的建厂运动也只昙花一现。最古老的是山顶那些粗凿石柱的大圆圈，但人们多归于印第安人而非移民。圈内和哨兵山那块桌面似的大石四周发现过成堆的颅骨与骸骨，坐实了流行的说法：这类地方从前是波卡姆塔克人的墓地；尽管许多民族学家不顾此说的荒诞，仍坚认那些遗骸是高加索人种的。
 
 ### II / 二
-
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II /
 
 ### II /
 
@@ -147,16 +127,6 @@ The next January gossips were mildly interested in the fact that “Lavinny’s 
 
 ### III /
 
-### III /
-
-### III /
-
-### III /
-
-### III /
-
-### III /
-
 ### III / 
 ===Original===
 
@@ -197,16 +167,6 @@ In 1917 the war came, and Squire Sawyer Whateley, as chairman of the local draft
 那所宅子的稀客，常常见拉维尼娅独自在楼下，而钉死的二层楼上响着古怪的喊声和脚步。她从不肯说她父亲和那孩子在上面干什么，只有一次，一个爱开玩笑的鱼贩子去捾那道通往楼梯的锁着的门，她脸都白了，露出反常的恐惧。那贩子对敦威治村杂货店的闲人说，他好像听见上面那层楼有马在刨蹄。闲人们想了想那扇门、那条坡道，又想了想消失得那样快的牛，不由得寒毛直竖，记起老惠特利年轻时那些传说，想起按时辰向某些异教神献祭公牛时、从地里召出来的那些怪东西。有一阵子大家已注意到，狗对整座惠特利宅子的恨与怕，已经同恨和怕小威尔伯本人一样凶了。
 
 ### IV / 四
-
-### IV /
-
-### IV /
-
-### IV /
-
-### IV /
-
-### IV /
 
 ### IV /
 
@@ -295,14 +255,6 @@ In the summer of 1927 Wilbur repaired two sheds in the farmyard and began moving
 
 ### V /
 
-### V /
-
-### V /
-
-### V /
-
-### V /
-
 ### V / 
 ===Original===
 
@@ -372,14 +324,6 @@ During the ensuing weeks Dr. Armitage set about to collect all possible data on
 
 ### VI /
 
-### VI /
-
-### VI /
-
-### VI /
-
-### VI /
-
 ### VI / 
 ===Original===
 
@@ -436,14 +380,6 @@ Meanwhile frightful changes were taking place on the floor. One need not describ
 三个人的在场似乎唤醒了那垂死的东西，它头也不抬、身也不转地咕哝起来。阿米蒂奇博士没有笔录那些呓语，却斩钉截铁地说，里面没有一个英文字。起初那些音节同地球上任何语言都对不上号，到末了却出来几句不连贯的残片，分明出自《死灵之书》——那东西正是为了这部渎神巨著丧的命。阿米蒂奇记得的残片，大致是“恩盖……恩戛戛……伯格-绍戈格，耶哈；犹格-索托斯，犹格-索托斯。……”三声夜鹰以不圣洁的期待一浪浪有节奏地尖啸，那声音便消散在虚无里。
 
 ### VII / 七
-
-### VII /
-
-### VII /
-
-### VII /
-
-### VII /
 
 ### VII /
 
@@ -555,12 +491,6 @@ Thursday night began much like the others, but it ended less happily. The whippo
 ### VIII / 八
 
 ### VIII /
-
-### VIII /
-
-### VIII /
-
-### VIII / 八
 
 ### VIII / 八
 ===Original===
@@ -791,8 +721,6 @@ Then the germ of panic seemed to spread among the seekers. It was one thing to c
 随后，恐慌的胚芽仿佛在寻踪的人们中间散开了。追那无名之物是一回事，找见它是另一回事。咒语兴许灵——可万一不灵呢？人们开始七嘴八舌地问阿米蒂奇，这东西他都知道些什么；怎么答，似乎都没人真个儿满意。人人仿佛都觉得，自己正贴着自然与存在的某些断面站着——那全然被禁的、全然在人类清明经验之外的断面。
 
 ### X / 十
-
-### X /
 
 ### X /
 

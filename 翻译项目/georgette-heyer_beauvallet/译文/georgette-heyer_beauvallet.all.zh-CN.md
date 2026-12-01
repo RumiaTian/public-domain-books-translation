@@ -8,102 +8,6 @@ To
 
  F. D. H.
 
-## Epilogue / 尾声
-
-===Original===
-“And so we came off,” says Joshua Dimmock, sure of the last word. “You say a miracle? Ho, we do not count such trifles as miraculous in my master’s service! Yet I allow it to have been a feat, and do not look upon my own part in it as contemptible. Sir Nicholas owned himself to be somewhat in my debt: a very unusual thing in him, I may say. However, we had some talk together whiles I was trussing his points that next day in his cabin, and ‘Joshua, my man,’ says he, ‘be sure you are a rogue and a windbag, but I owe you some thanks for this month’s work.’ This was very acceptable to me, as you may be sure, not less so than a certain token that went with it. I wear it upon my finger to this day. Ay, a rare stone: it came out of the Indies.
-
-“But I run on. Sir Nicholas having said as much, and more, and maybe puffed me up a very little in mine own esteem﻿—for I took no account of certain holiday terms such as toss-pot and hemp-seed that went with his words, these being no more than the genial way he uses﻿—he did me the honour to inform me that he was to be married that morning.
-
-“A rare morning’s work, I warrant you! with the crew grinning and looking slyly﻿—until I spoke with them. It was enough. I was become a man of some account, which was not marvellous.
-
-===Chinese===
-“于是我们就这么脱身回来啦，”约书亚·迪莫克说道，末了的话头稳稳攥在他自己手里。“您说这是奇迹？嗬，在我主人手下当差，这样的小事可算不得什么奇迹！不过我承认，这确是一桩壮举，而我自己在其中出的那份力，我也不觉得无足轻重。尼古拉斯爵士自己都承认欠了我几分情：这在他可是件稀罕事，我敢说。且说第二天，在他船舱里，我正替他系衣裤上的绑带，我们俩有过一番交谈。‘约书亚，我的伙计，’他说，‘你确确实实是个无赖，兼一个牛皮筒子，可这一个月的差事，我欠你几分谢意。’这话我听着自然受用，您想也知道；随话一同来的还有一件信物，受用也不下于此。我到今天还把它戴在指头上。可不，一颗难得的好宝石：它是从西印度来的。
-
-“不过我这就絮叨上了。尼古拉斯爵士说了这许多，还多说了一些，兴许把我在我自家心目中的体面捧高了一星半点——因为他话里夹带的酒罐子、绞架胚子之类打趣的字眼，我一概不与计较，那些无非是他待人亲热的老路数——随后他赏下脸来，通知我说：当天上午他就要成亲了。
-
-“好一桩漂亮的晨间差事，我担保您！船员们个个咧着嘴笑，挤眉弄眼——直到我同他们谈了一谈。这一谈就够了。我成了个有分量的人物，这倒也不足为奇。
-
-===Original===
-“There was Master Dangerfield at that bridal, the ship’s Master, our surgeon, and myself. Be sure I was bidden, and rightly so, for setting aside some other small matters, I was so near to being my mistress’s tire woman in those last few days as makes no matter. A very mettlesome lady, that; I do not deny it. She was married in her riding-dress, for she had none other, and a strange sight it was to see the bride so shabby and the groom so point-de-vice. But I regret that murry taffeta doublet and the new trunk hosen. However, let it go. You may say my lips are sealed as to that lost pack, for there was that other pack I was bound to leave behind at that smuggling port. I warrant you Sir Nicholas made merry work over that: I bore all with a patient countenance.
-
-“I talk more and no more. The marriage over there was some feasting, and the crew in high fettle. We made all speed for Plymouth Sound, but I doubt my master and mistress cared little when they came there.
-
-“At Plymouth I bestirred myself a little, as I know how, bought some slight matters for my lady, which she was pleased to approve, and call me a proper tire woman, and set about the ordering of horses and a coach. My lady stayed aboard till all was ready. She was in no case, says she, to show herself to England. Yet I never saw her own herself put out by the loss of her wardrobe. She took all as it came, and made merry over it, and I am bound to say I was very much her servant before that voyage was over.
-
-===Chinese===
-“那场婚礼上，有丹杰菲尔德先生——就是船上的航海长，有咱们的医师，还有我本人。不用说，我准受了礼请，这本也应当：撇开旁的小事不谈，那最后几天里，我简直就近乎当上了我家小姐的梳妆侍女，不差分毫。那是位性子刚烈的小姐，这个我不否认。她穿着骑马裙成的亲，因为她再没有旁的衣裳；新娘子这般寒素，新郎官却从头到脚光鲜齐整，那光景着实少见。只是我至今心疼那件桑葚红塔夫绸紧身上衣，还有那条新的灯笼马裤。罢了，不提也罢。你们尽可以说，对那只丢失的行李包我嘴上把得严——因为在那处走私口岸，我还不得不撇下另一只呢。我担保，尼古拉斯爵士拿这事开了一场好玩笑：我全凭一副忍耐的面孔，一一承受了下来。
-
-“瞧我，闲话说个没完。婚礼过后有一番小宴，船员们个个兴头十足。我们全速赶往普利茅斯湾，可我疑心，我的主人和小姐到埠的时候，心里哪还顾得上这个。
-
-“到了普利茅斯，我稍稍张罗了一番——这个我自有手段——给夫人买了些零星衣物，蒙她垂青认可，还夸我是个称职的梳妆侍女；随后又着手置办马匹与车驾。夫人一直待在船上，直到诸事齐备。她说，她这副光景可没法在英国人跟前露脸。可我从没见她为丢了整箱衣裳自家着恼。事事她都随遇而安，还拿这个打趣说笑；我必须说一句：不等那趟航程了结，我早已死心塌地做她的仆人了。
-
-===Original===
-“We pushed on to Alreston in rare style, my lady in the coach, Sir Nicholas riding close beside, and myself a little behind. My lady must needs have the curtains drawn back to look about her on our countryside. So she would have it known, but my reading of the matter is that she wanted to look upon my master. And he upon her, God wot!
-
-“You may be sure our homecoming fetched up a rare gallimaufry at Alreston. There was never a one there had thought ever to see Sir Nicholas again. I believe my lord mourned him already as one dead. But in we swept at the gates, up the avenue to the house, and fetched up there with something of a flourish. It is our way. The good-year! We had the whole household about us in a trice, and I make bold to say that I have never before or since seen my lord in such a taking of joy. For he is not one of those who wear the heart upon the sleeve, as the saying is. He had not near done wringing my master’s hand and hugging him about the shoulders when Sir Nicholas puts him off and begs leave to present his lady-wife. A rare thing it was to see my lord’s jaw drop! ‘What!’ quotha. ‘You have never brought her off, Nick?’
-
-“Sir Nicholas handed my mistress out of the coach. I warrant you he looked proudly, with that gleam of the eye and that cock of the pointed beard we all know. Well he might throw up his chin! She was a very lovely piece﻿—with all proper respect I say so, be it understood.
-
-===Chinese===
-“我们一路风风光光，进发奥尔雷斯顿：夫人坐在车里，尼古拉斯爵士骑马紧傍车旁，我自己缀在后头些许。夫人非要人把车帘撩开不可，好把咱们这一乡的景物看个遍。她是这么要人知道的，可依我对这桩事的解读，她是想看我的主人。而他也在看她，天知道！
-
-“您尽可相信，我们这一趟还家，在奥尔雷斯顿搅起了一场少见的大杂烩热闹。宅子里没有一个人想过这辈子还能再见着尼古拉斯爵士。我看老爷早把他当亡故之人悼念起来了。可我们一进大门便长驱直入，顺着林荫道直抵宅前，好一阵意气扬扬的排场方才收势。这就是我们的做派。好家伙！转眼之间，满宅上下就把我们围了个水泄不通。我斗胆说一句：从前不曾、往后也没再见过，老爷欢喜成那副模样。要知道，他可不是那种把心挂在袖口上给人看的人，俗话说得好。他拧着我主人的手、搂着他的肩膀，还没折腾个够，尼古拉斯爵士便把他轻轻推开，请求许可，引见自己的妻子。看老爷的下巴颏掉下来，真是一景！‘什么！’他这么一嚷。‘尼克，你莫不是真把她带出来了？’
-
-“尼古拉斯爵士把我家小姐搀下马车。我担保，他那一副神情得意得很：眼里闪着咱们人人都熟的那道光，尖胡子上翘着咱们人人都熟的那个弧度。他也当得起扬起下巴！她真是个可人儿——我说这话怀着十足的敬意，这须得讲个明白。
-
-===Original===
-“She was colouring up finely and holding tight to my master’s hand. She felt herself stared at it, and maybe feared they might look coldly on her. But my lady had the word then. ‘Oh, my dear!’ cries she out, and took my mistress into her arms and well-nigh wept over her. You ask me why she should do so? I am bound to say I do not understand these women’s coils. She bore my mistress off into the house, and that was the last I saw of them until the dinner-hour.
-
-“My lord had me in then to the winter-parlour. It was pretty to see my mistress, pranked out in a gown of my lady’s, lisping her broken English to my lord, and ever and anon looking to Sir Nicholas to give her a word she needed.
-
-“My lord was pleased to speak me very comfortable words, which had not often been his wont towards me. I had a fat purse from him at a more convenient time, but at this present he gave me thanks for having brought his brother off safe. You may lay your life my master let out a laugh at this, but my mistress gave me a rare smile, and vowed my lord had reason. When I consider, I must allow he had. But modesty forbids me to dwell on this.
-
-===Chinese===
-“她红晕上颊，红得正好看，一只手紧紧攥着我主人。她觉出自己正被人打量，兴许还怕人家待她冷淡。可这当口，夫人先得了话头。‘哦，我亲爱的！’她喊出声来，把我家小姐搂进怀中，险些伏在她肩头落泪。您问我她何必这样？我必须说，这些娘儿们的百转心肠，我可参不透。她挽着我家小姐往宅子里去了，直到开晚饭，我才再见到她们俩。
-
-“随后老爷把我唤进冬厅。我家小姐穿着夫人的一身裙裳，打扮得花团锦簇，对着老爷娇声说着她那磕磕绊绊的英语，时不时望向尼古拉斯爵士，讨要一个她正短缺的词——那光景煞是好看。
-
-“老爷赏脸，向我说了几句熨帖话，他待我素来可少有这样的惯例。更合宜的时机，他还给过我一只饱满的钱袋；不过眼下这一遭，他谢了我把他的兄弟平安带回。您拿性命打赌都成：我的主人听了这个准放声大笑；可我家小姐赏了我一个难得的微笑，还一口咬定老爷说得在理。细细思量，我不得不承认他确在理。只是谦虚之心不许我在这上头流连忘返。
-
-===Original===
-“What more? Little enough. We were off to London not so long after, and I leave you to judge what Sir Francis said when he heard our tale. I speak of Drake, the Admiral: you will have heard of him, maybe. What my master told Master Secretary is a matter not revealed to me. Suffice it that lean Walsingham rubbed his hands over it. Of that I am assured.
-
-“As I remember, the Court lay at Nonesuch, and thither we went. I warrant you the Queen’s Grace fairly crowed to see my master back, and, as I heard, thought it a rare jest he should lay down Don Cristobal’s Golden Fleece at her feet.
-
-“ ‘Is this the best that Spain can show, rogue?’ says she. She hath a merry, boisterous way when she is in the humour.
-
-===Chinese===
-“还有什么？乏善可陈。没过多久我们就动身去了伦敦，弗朗西斯爵士听了我们这段故事说了些什么，我留给您自己品评。我说的是德雷克，那位海军统帅：您多半听说过他。我的主人对国务大臣说了些什么，那可没透露给我。只消说一句：清瘦的沃尔辛厄姆听了这事直搓手。这一点我拿得准。
-
-“我记得那阵子朝廷驻在无双宫（Nonesuch），我们也就去了。我担保，女王陛下见我的主人回来，简直乐得直打鸣；而且我听说，他竟把唐·克里斯托瓦尔的金羊毛领链放到她脚边，陛下只道这是一桩绝妙的笑谈。
-
-“‘这就是西班牙拿得出手的最好的货色么，小无赖？’她说。她兴头上来的时候，自有那一副快活泼辣的做派。
-
-===Original===
-“ ‘Why, no, madam,’ says my master, and brings her up his lady. ‘This is the best, madam, and as such I present her to you: your Grace’s newest subject.’
-
-“Maybe she was not so well pleased with that. I have heard it said that her Grace never liked to see a personable man wed. Be that as it may, she could not well turn pettish now. My mistress had a hand to kiss, and got a tap on the cheek from her Grace’s fan. ‘How now, mistress?’ says her Grace. ‘Do you shackle my bold mad Beauvallet?’
-
-“After which she had very little more to say to my lady, but kept my master beside her a full hour, telling her how it had fared with us in Spain.
-
-===Chinese===
-“‘哪里，陛下，不是这个，’我的主人说，随即把他的妻子引上前来。‘这位才是最好的，陛下，我便以这样的身份将她引见给您：陛下最新的一名臣民。
-
-“这一下嘛，陛下兴许就不那么受用了。我听人说过，女王陛下从来不爱见一表人才的男人成家。就算如此，这会儿她也不便使起小性子来。我家小姐吻过了陛下的手，还得陛下用扇子在腮上轻轻敲了一下。‘这是怎么说呀，小姐？’陛下说。‘你把我那胆大包天的疯子博瓦莱拴住啦？’
-
-“打那以后，她对夫人便几乎无话可说，却把我的主人留在身畔足足一个钟头，听他讲述我们在西班牙的种种遭际。
-
-===Original===
-“In my opinion, the affair passed off better than might have been hoped for, considering her Grace’s high temper.
-
-“We were off soon after to Basing, where you see me now. Ay, we lie snug enough, and if you remark that I am become a personage of some note I am not to deny you. I do not say that my master shows this to the world, for that is not at all his way, but I am bold to tell you that I am very indispensable both to him and to my mistress. Which is not at all to be wondered at, I hold. But we have never found a pair of stocks with gold quirks about the ankles to match with those we lost at Vasconosa, and I cannot but deem the throwing of them to the winds, as it were, a very wanton piece of work. But thus it is always upon Sir Nicholas’ affairs.”
-
-===Chinese===
-“依我看，考虑到女王陛下那副火爆性子，这一桩事应付过去得比所能指望的还要顺当。
-
-“没过多久，我们便动身去了贝辛，也就是您如今瞧见我的地方。可不，我们过得够安适的了。您若说我如今成了个薄有声名的人物，我也不来驳您。我并不是说，我的主人把这一节向世人张扬——那全然不是他的做派——可我斗胆告诉您：对他也好，对我家小姐也好，我都是万万缺不得的。依我看，这没有什么可奇怪的。只是我们始终再没能寻到一双踝上缀着金线绣饰的长袜，比得上我们在瓦斯科诺萨丢掉的那双；所以我免不了认定，把它们那样子往风里一撒，实在是一桩任性的营生。可尼古拉斯爵士的事儿，从来就是这个样子。”
-
 ## I / 一
 
 ===Original===
@@ -1873,600 +1777,6 @@ Don Manuel seemed to shrug his shoulders. “I see, señor, there is to be no ho
 “我当然敢，先生。”尼古拉斯爵士平静地说。
 
 唐·曼努埃尔仿佛耸了耸肩。“我明白了，先生，跟您是拦不住、也劝不住的了。您兴许不过是个夸夸其谈的吹牛客，要么就是个疯子，如人们所说——我不知道。我倒愿意您是个西班牙人。再没有什么可说的了。”
-
-## IX / 第九章
-
-===Original===
-
-It was an easy matter to cross the Frontier, armed with the Chevalier de Guise’s credentials. From as much of the despatch to Philip as he could read, or was not sealed, Beauvallet had learned that the youthful Frenchman was some sort of a cousin to the Duc de Guise, and it seemed probable from so particular a mention of him that he had not been employed on an errand into Spain before. Beauvallet did not doubt that he could brave out the imposture, but he knew that he carried his life in his hand. One evil chance, one Frenchman in Madrid to whom the Chevalier was known, and he might expect to find himself sped. The knowledge made him set his horse caracolling on the road, never so keenly enjoying life as when he stood in danger of losing it. He tossed his sword up in the air, and caught it deftly as it fell. The sunlight glinted all along the shimmering blade. Between eight crowns the name Andrea Ferrara was inscribed, and beneath it a pungent motto:﻿—My bite is sure. “A sword and my wits against all Spain!” sang out Beauvallet, and whistled a catch between his teeth. Then he fell to thinking of her whom he went to seek, and the leagues passed uncounted.
-
-There was time enough for meditation during these long days upon the road, for it took them close on two weeks to come within sight of Madrid, a white town perched on a spur above a vast plateau, looking north over many windy leagues to the Guadarrama Mountains, and south to the grand chain that guarded Toledo.
-
-===Chinese===
-
-凭着吉斯骑士（Chevalier de Guise）的通关文牒，越过边境本是件轻而易举的事。博瓦莱从那份呈交腓力的急件中他读得懂、或未经封缄的部分得知，这位年轻的法国人同吉斯公爵（Duc de Guise）沾着几分表亲，而从函中对他那般细致的提及来看，此人先前多半不曾承乏过出使西班牙的差事。博瓦莱毫不怀疑这场冒名顶替自己硬撑得下来，但他心里明白，性命是提在自己手上的。只消一个倒霉的机缘，只消马德里有一个识得这位骑士的法国人，他就等着束手就毙吧。这份明知，反倒叫他在路上纵马腾跃回旋——他从没有像身处险境、眼看要丢命时那样，把人生咀嚼得如此有滋有味。他把剑抛上半空，又轻巧地接住坠下的剑身。日光沿着微微泛光的剑刃一路闪烁。八顶王冠纹样之间镌着安德烈亚·费拉拉（Andrea Ferrara）的名号，名号之下是一句辛辣的铭文：——我这一咬，必不落空。“凭一柄剑加我的智谋，单斗全西班牙！”博瓦莱朗声唱道，又从齿间吹出一支小调。随后他想起此行要寻的她，一里格又一里格的路程，便在不知不觉间抛在了身后。
-
-漫漫长路，自有的是冥想的光阴：他们走了将近两个星期，才望见马德里（Madrid）——一座白花花的小城，蹲踞在浩瀚高原上一道山嘴的顶上，向北越过许多里格风声萧萧的旷野可遥望瓜达拉马山脉（Guadarrama Mountains），向南则是一道环卫着托莱多（Toledo）的巍峨山链。
-
-===Original===
-
-The roads called forth curses from Joshua, struggling with the led sumpter. Years ago he had journeyed into Spain with Beauvallet, but he protested that he had forgotten long since how incomparably bad were the roads. He rode to the rear, and observed all with bright, calculating eyes. “Naught but sheep!” he grunted. “Enough to ravage the land. God’s Life, but this is a poor country! Ruin stares us in the face, master, from all sides. Here are no crops, no snug farmers. Naught but bare rocks, and dust. And sheep﻿—I forget the sheep, which you would have thought hardly possible. Why, call you this a road? Ho, we Englishmen can still teach the Spaniards some few matters, it seems!”
-
-“Set a guard on that tongue of yours,” Beauvallet said sharply. “Let me hear no talk of Englishmen. Ay, this is a waste country. Now, how might a runner go at speed, to the Frontier, let us say?”
-
-“He might not, master, on these roads, without foundering. It’s a land of the Dark Ages, one would say. Bethink you of the fair manor my lord has built him in Alreston, and look on these grim fortresses!” He spoke of a gloomy castle seen some miles back along the road, and shuddered. “Nay, I like not this land. It frowns, master! Mark what I say, it frowns!”
-
-===Chinese===
-
-糟糕的道路引得约书亚一路咒骂，他牵着那匹驮马跟得辛苦。多年以前他曾随博瓦莱游历过西班牙，可他一口咬定，这道路糟糕得无出其右，自己早忘了个干净。他殿在队尾骑行，一双精亮的、打着算盘的眼睛把一切尽收眼底。“光剩下羊了！”他咕哝道。“把这片地方祸害个干净都绰绰有余。上帝在上，这可真是个穷国！毁灭打四面八方瞪眼瞧着咱们呢，主子。这儿没有庄稼，没有安生的庄稼人。光剩下秃石头，加上尘土。还有羊——我竟把羊给忘了，您准以为这不大可能吧。哎呀，您管这个也叫路？嚯，看来咱们英格兰人到底还能教西班牙人几样东西！”
-
-“把你那条舌头给我看牢了，”博瓦莱厉声道。“别叫我再听见什么英格兰人。是，这是个荒瘠的国度。那么，倘若有信使要赶急脚——比如说，赶到边境去——能走多快？”
-
-“走不成的，主子，在这种路上，非把马跑垮不可。照我说，这就是个黑暗时代的国度。您想想老爷在奥尔雷斯顿给自己盖的那座漂亮庄宅，再瞧瞧这些阴森森的要塞！”他说的是几英里前来路上望见的一座阴郁的城堡，说着打了个寒噤。“不，我不喜欢这地方。它绷着一张凶脸，主子！您记住我的话，它绷着一张凶脸呢！”
-
-===Original===
-
-Over the Guadarrama Mountains they climbed, and dropped on to the great, parched plateau. They rode league upon weary league, and at last saw Madrid ahead, and came to it in the cold of the evening. Joshua shivered on his horse, and muttered against a climate so extreme. He was roasted by day, he swore, but when evening fell Arctic winds arose that were like to lay him low of a fever.
-
-Beauvallet knew Madrid of old, but found it grown since his day. He made his way to the inn of the Rising Sun, lying some paces off the Puerta del Sol. It was not necessary to caution Joshua again. That wiry individual ceased complaining as they climbed the steep streets into the heart of the town, and might be trusted to carry all off with a bold front. Beauvallet had no fear of unwitting betrayal from him. French he spoke fluently, if roughly, and Spanish very fairly. He was not likely to slip into his own tongue through inability to find words in a foreign language.
-
-Sir Nicholas bespoke a private room at the inn, and supped there that evening, waited on by Joshua. “Since it is very certain that the French Ambassador is not privy to this correspondence I carry, you will say, Joshua, that I am travelling for my pleasure. You know naught of secret documents.”
-
-===Chinese===
-
-他们翻过瓜达拉马山脉，下到那片广袤干渴的高原上。一里格又一里格疲惫地赶路，终于望见马德里就在前方，抵达时已是傍晚的寒气里。约书亚在马上直打哆嗦，嘴里咕哝着抱怨这酷烈的天候。他赌咒发誓说，白天他简直被烤熟了，可一到傍晚，北极般凛冽的风便刮将起来，险些要叫他害上一场热病趴下。
-
-博瓦莱早年就熟识马德里，只觉得自他那个年头以来，此城又见长大了。他径直投宿到旭日客栈（Rising Sun），离太阳门（Puerta del Sol）不过几十步路。不必再叮嘱约书亚第二遍。这个筋骨结实的家伙，随着他们登上陡峭的街道进到城中心，便住了口不再抱怨，大可放心让他拿一派堂堂的架势把一切应付过去。博瓦莱不怕他会无心走漏。他的法语说得流利——虽说粗陋了些——西班牙语也相当过得去。他不至于因为在外语里找不着词，一时无措而漏出本国话来。
-
-尼古拉斯爵士在客栈里包下一个独用的房间，当晚就在房中用饭，由约书亚伺候着。“既然十拿九稳，法国大使并不知情于我携带的这趟密信，你就一口咬定，约书亚，说我是出来游历散心的。什么密函文书，你一概不知。”
-
-===Original===
-
-“Master, what will you do with those papers?” Joshua asked uneasily.
-
-The corners of Sir Nicholas’ mouth lifted under the trim moustachio. “Why, present them to his Catholic Majesty! What else?”
-
-“ ’S death, sir, will you go into the lion’s den?” quaked Joshua.
-
-“I know of only one lion, sirrah, and that one is not to be found in Spain!” Beauvallet said. “I am bound on the morrow for the Alcazar. Lay me out a rich suit of the French cut.” He brought out the stolen papers from his bosom, and laid them on the table. “And stitch me these safe in a length of silk.” His eyes twinkled. “What, do you tremble still? Cross yourself, and say Jesu! It’s in the part.”
-
-===Chinese===
-
-“主子，那些文书您打算怎么处置？”约书亚不安地问。
-
-尼古拉斯爵士修剪齐整的髭须底下，嘴角翘了起来。“自然是呈递给他的天主教陛下喽！还能怎样？”
-
-“上帝之死啊，先生，您这是要往狮穴里钻？”约书亚吓得直打颤。
-
-“我只认得一头狮子，小子，偏偏那一头在西班牙可寻不见！”博瓦莱说。“明天一早我就要进阿尔卡萨王宫（Alcazar）。给我备出一身法国式样的华贵衣裳。”他从怀里掏出那窃来的文书，搁在桌上。“再给我用一段丝绸，把这些缝得妥妥帖帖。”他眼睛一亮。“怎么，你还抖个不住？画个十字，念一声耶稣！这本是戏中人的正经做派。”
-
-===Original===
-
-Access to the Alcazar was not found to be so easy as access to any of Queen Elizabeth’s palaces. There was a long delay, many questions, and the pseudo-Chevalier’s credentials were taken from him while he was left to cool his heels in the great austere hall.
-
-He sat down on a carved chair of cypress wood, and looked about him with interest. There was much sombre marble, much rich brocade, and hangings of Flanders tapestry depicting the martyrdoms of various saints. A statue in bronze stood at the foot of the wide stairway; there were Turkey carpets on the floor, strange sight to an English eye, so that footsteps fell muffled. Certain, there was no sound in the Alcazar. Lackeys stood graven on either side the great door; sundry personages passed across the hall from time to time, but they spoke no word. There was a courtier, all in silk and velvet; a soberly clad individual whom Beauvallet took to be a secretary; a priest of the Dominican order with his cowl shading his face, and his hands hidden in the wide sleeves of his habit; an elderly man who looked curiously at Beauvallet; an officer of the guard, a hurrying woman who might be a maid of honour.
-
-It was oppressive in the lofty hall; the very hush of the place might have preyed on nerves less hardy than Beauvallet’s. Here, to an Englishman, was a place of grim foreboding, of lurking terror. It did not need the sight of that dark priest to conjure up hideous pictures to the mind.
-
-===Chinese===
-
-要进阿尔卡萨王宫，可不像进伊丽莎白女王的任何一座宫殿那般容易。等了好半天，盘问了一大串，这位冒牌骑士的文牒也被收了去，人却被撇在森严的大殿里干晾着。
-
-他在一把丝柏木的雕花椅上坐下，饶有兴味地四下打量。触目多是阴沉的大理石、华贵的织锦，还有一幅幅法兰德斯挂毯，织绘着诸位圣徒的殉难。宽阔的楼梯脚下立着一尊青铜雕像；地上铺着土耳其地毯，这在英格兰人眼里是桩奇景，人踩上去连脚步声都是闷的。千真万确，阿尔卡萨王宫里没有一点声息。仆役在大门两侧站得如同雕像一般；各色人物不时穿过大殿，却全都一言不发。有一位遍体丝绸天鹅绒的廷臣；有一个衣着素净的人物，博瓦莱猜是个秘书；有一个多明我会的教士，兜帽遮着脸，双手笼在法衣的宽袖里；有一个上了年纪的人，好奇地朝博瓦莱张望；有一名卫队军官，还有一个匆匆而过的妇人，许是位宫廷女官。
-
-高敞的殿堂里气氛压人；单是这满室的死寂，落在神经不如博瓦莱坚强的人身上，怕就够折磨的了。在一个英格兰人看来，这是个凶兆丛生、杀机潜伏的地方。用不着看见那个黑衣教士，脑海里也自会浮起一幅幅骇人的图景。
-
-===Original===
-
-But Sir Nicholas saw no hideous pictures, and his pulse beat as steadily as ever. A false step, and he would never again see England: with a kind of brazen daredevilry he was confident there would be no false step. In Paris, a month ago, the Marquis de Belrémy had said aghast:﻿—“*Mon Dieu, quel sangfroid!*” Could he have set eyes on his kinsman now he would have been still more aghast, and might have repeated with even more conviction, that Nicholas would sit jesting in hell’s mouth itself.
-
-===Chinese===
-
-可是尼古拉斯爵士眼里并没有什么骇人的图景，脉搏也一如既往地平稳。一步踏错，他就再也见不着英格兰了：可他凭着一种脸皮厚到家的亡命之胆，笃信自己绝不会踏错。一个月前在巴黎，贝尔雷米侯爵（Marquis de Belrémy）曾骇然叹道：“*我的上帝，好冷的胆色！*（*Mon Dieu, quel sangfroid!*）”倘若他此刻得见他的这位亲眷，只怕更要骇然，说不定还会更加斩钉截铁地重申那句断语：尼古拉斯便是坐在地狱口上，也照样谈笑自若。
-
-===Original===
-
-After a full half-hour’s wait the lackey came back with a long-gowned, close shaven secretary who looked keenly at Beauvallet. “You are the Chevalier de Guise?” he asked in French.
-
-Sir Nicholas was swinging his golden pomander. He did not think, from his knowledge of them, that the Guise would rise out of their seats for a mere scrivener. Gravely he bowed his head.
-
-“You have letters for his Majesty?” pursued the secretary.
-
-Again Beauvallet bowed, and knew that he was creating a good impression. Privately he thought: “Our sovereign keeps men of better blood than this about her, God wot!” He was very quick to nose out the parvenu.
-
-The secretary bowed in his turn, and held out his hand. “I will deliver them to his Majesty, señor.”
-
-At that Beauvallet raised his black brows delicately. Maybe he thought it more in the part, maybe it was the audacity of the man, or a mere curiosity to see this far-famed Philip, but he said gently: “My orders, señor, are to deliver these letters into his Majesty’s own hands.”
-
-===Chinese===
-
-足足等了半个钟头，那仆役才回来，领来一位长袍曳地、脸刮得精光的秘书，正目光锐利地打量博瓦莱。“您就是吉斯骑士？”他用法语问道。
-
-尼古拉斯爵士正悠着他的金香丸盒。以他对吉斯一门的了解，这家人断不至于为一个区区刀笔吏起身离座。他庄重地颔首为礼。
-
-“您带有呈递陛下的信函？”秘书追问。
-
-博瓦莱再度躬身，自知给人留下的印象不坏。心里却在嘀咕：“上帝知道，咱们的女王陛下跟前使唤的，可都比这号人血统高贵！”他嗅暴发户的鼻子一向灵光。
-
-那秘书也躬身还礼，伸出手来。“我自会将信呈交陛下，先生。”
-
-一听这话，博瓦莱把两道黑眉毛微微一挑。或许是觉得这样做更合戏路，或许是嫌这厮胆子忒大，又或许不过是想亲眼见一见这位名闻遐迩的腓力，总之他温言道：“我的指令是，先生，这些信件须得呈进陛下的御手亲接。”
-
-===Original===
-
-The secretary bowed again. “All goes very well,” thought Beauvallet, watching him like a lynx, in spite of his careless demeanour.
-
-“Follow me, señor, if you please,” said the secretary, and led the way up the stairs to a long gallery above.
-
-Down a labyrinth of corridors they seemed to walk, until they came to a curtained doorway. Beauvallet went through into a severely furnished chamber, and was left there to wait again.
-
-More martyrdoms hung on the walls. Sir Nicholas grimaced at them, and deplored his Catholic Majesty’s taste. Another half-hour passed; King Philip was in no hurry, it seemed. Sir Nicholas looked out of the window on to a paved court, and yawned from time to time.
-
-Back came the secretary at last. “His Majesty will receive you, señor,” he said, and gave back the Chevalier’s credentials into his keeping. “This way, if you please.” He held back the curtain for Beauvallet to pass out, and led him across the corridor to double doors. These opened at his scratch upon the solid panels; Sir Nicholas found himself in an antechamber where two men sat writing at a table, and two guards stood beside the doors. He followed the secretary across the room to a curtained archway; the curtain was swung back by a guard there, and the secretary went through. “The Chevalier de Guise, sire,” he said, bowing very low, and drew back a little against the wall.
-
-===Chinese===
-
-秘书又躬了一躬。“一切顺遂得很，”博瓦莱心想；他外表一派漫不经心，暗地里却如山猫般盯死了此人。
-
-“请随我来，先生，”秘书说着，在前引路，登上楼梯，来到楼上一条长廊。
-
-两人仿佛穿行在一座迷宫般的回廊里，最后走到一挂着帷幔的门前。博瓦莱迈进一间陈设简朴得近乎冷峻的屋子，又被留在那儿等候。
-
-墙上挂的还是殉难图。尼古拉斯爵士朝它们做了个鬼脸，为他那位天主教陛下的品味暗暗叫屈。又过去了半个钟头；腓力国王看样子并不着急。尼古拉斯爵士望着窗外一方石板铺就的庭院，不时打个呵欠。
-
-秘书终于回来了。“陛下准许觐见，先生，”他说着，把骑士的文牒交还本人保管。“这边请。”他替博瓦莱撩起帷幔请他出去，领着他穿过走廊，来到一对双扇门前。他在厚实的门板上叩了叩，门应声而开；尼古拉斯爵士发觉自己置身于一间前厅，两个男人正坐在一张桌前书写，两名卫兵侍立门侧。他跟着秘书穿过屋子，来到一道挂着帷幔的拱门前；那儿的卫兵把帷幔掀开，秘书走了进去。“吉斯骑士觐见，陛下，”他说，深深一躬，退后一点，靠墙站定。
-
-===Original===
-
-Sir Nicholas came coolly in, paused a moment as the curtain fell back into place behind him, and in one swift glance noted the contents of this bare, cell-like apartment. There was little enough to note. A chest, an escritoire, a priest by the window, a table in the middle of the room, and behind it, seated in a high-backed chair with arms, with his foot upon a velvet stool, a pallid man with sparse yellow locks, flecked with grey; and a yellow beard, scant as his meagre thatch; and hooded eyes, sombre and vulturine under the puckered lids.
-
-Sir Nicholas sank gracefully down on to his knee; the plumes in his hat swept the ground before him. “God’s my life!” was his irrepressible thought. “The two of us in one small room, and he does not know it!”
-
-“The Chevalier de Guise,” repeated Philip in a slow, harsh voice. “We bid you welcome, señor.”
-
-But there was no kindliness in the expressionless tone, nor any life in those dull eyes. “There would be less kindliness if he knew how he bade Nick Beauvallet welcome,” thought Sir Nicholas, as he rose to his feet.
-
-Philip, sitting so still in his chair, seemed to study him for a moment. It was tense, that moment, fraught with peril. Sir Nicholas stood calmly under the scrutiny; they were not to know how ready to be out was the sword at his side. The moment passed. “You have letters for us,” said the slow voice.
-
-===Chinese===
-
-尼古拉斯爵士从容走进去，待身后的帷幔重新合拢，他略停了一停，眼光飞快一扫，把这间囚室般光秃秃的屋子里的一切收在眼底。实在也没什么可收的。一口箱子，一张写字台，窗边一个教士，屋子正中一张桌子，桌后一把带扶手的高背椅里坐着一个人，一只脚踏在天鹅绒脚凳上——是个面色苍白的人，头上稀疏的黄头发斑驳掺灰；一部黄胡子，同那片贫瘠的头顶毛一样稀少；眼皮松弛耷拉着，罩住底下那双阴沉的、秃鹫般的眼睛。
-
-尼古拉斯爵士姿势优雅地屈膝跪下，帽上的羽翎在他身前扫过地面。“上帝在上！”这是他按捺不住的心声。“咱们两个同处一间小屋，他竟浑然不知！”
-
-“吉斯骑士，”腓力用一种缓慢、粗厉的嗓音重复道。“我们欢迎你，先生。”
-
-可那没有起伏的声调里听不出半点善意，那双呆滞的眼里也没有半分生气。“他若是知道自己是怎样迎候尼克·博瓦莱的，这点善意还要打个折扣呢，”尼古拉斯爵士起身时想道。
-
-腓力纹丝不动地坐在椅中，似乎端详了他片刻。那一刻好生吃紧，凶险四伏。尼古拉斯爵士在对方的审视下安然站立；他们无从知道，他身侧那柄剑随时都巴不得出鞘。那一刻过去了。“你带有呈给我们的信件，”那缓慢的嗓音说。
-
-===Original===
-
-Beauvallet brought the silken packet out from the breast of his doublet, came to the table, knelt again, and so offered it.
-
-The King’s hand touched his as he took the packet; the fingers felt cold and slightly damp. He gave the packet to the secretary, and made a movement to Beauvallet to rise. “Your first visit to Spain, señor?”
-
-“My first, sire.”
-
-Philip inclined his head. The secretary had slit the silken wrapper, and now spread crackling sheets before his master. Philip’s eyes travelled slowly over the first page, but never changed in their lacklustre expression. “I see you are cousin to the Duc de Guise, señor,” he remarked, and pushed the sheets away from him on the table’s polished surface. “We will look over these matters, and have an answer for you in a week or so.” Haste was a word not in his Majesty’s vocabulary. He spoke to the secretary. “Vasquez, if Don Diaz de Losa is in the palace you will send to fetch him.” He brought his gaze back to Beauvallet. “Don Diaz will look to your entertainment, señor. Your lodging?”
-
-===Chinese===
-
-博瓦莱从紧身上衣的怀里取出那个丝绸小包，走到桌前，再度跪下，双手呈上。
-
-国王接包时，手指触到了他的手；那手指摸上去冰凉，还微微带着潮气。他把包递给秘书，朝博瓦莱做了个示意起身的手势。“你是头一回来西班牙吧，先生？”
-
-“头一回，陛下。”
-
-腓力点了点头。秘书已经裁开丝绸封套，这时把几张窸窣作响的信纸在主人面前摊开。腓力的目光在第一页上缓缓移过，那黯淡无光的表情却没有丝毫变化。“我知道了，你是吉斯公爵的表亲，先生，”他说罢，把那几张纸从自己面前推开，推在光可鉴人的桌面上。“这些事务我们会过目，一星期左右给你答复。”“仓促”一词，原不在陛下的词汇里。他吩咐秘书：“巴斯克斯，唐·迪亚斯·德·洛萨（Don Diaz de Losa）若在宫中，派人去把他请来。”他把目光移回博瓦莱身上。“唐·迪亚斯会照应你的游乐接待，先生。你下榻何处？”
-
-===Original===
-
-Beauvallet gave the name of his inn. Philip seemed to consider it. “Yes, it is best,” he said. “You are not here officially.”
-
-“I give out, sire, that I am travelling for my pleasure.”
-
-“That is well,” said Philip. “You will contrive to pass the time pleasantly, I trust. Madrid has much to show.”
-
-“I have promised myself a ride out to see the great Escorial, sire,” said Sir Nicholas, assuming reverential tones.
-
-Some spark of life entered Philip’s eyes, enthusiasm into his dead voice. He began to talk of his vast palace, nearing its completion, he said. He talked as one absorbed in his theme, as in a holy matter, and was still talking when Matteo de Vasquez came back into the room. He was accompanied by a stately gentleman of middle years, dressed very magnificently, in contrast to the black-garbed King.
-
-The brief enthusiasm left Philip. He presented Don Diaz de Losa, and consigned the Chevalier to his care. In the wake of this nobleman Beauvallet bowed himself out of the King’s cabinet.
-
-===Chinese===
-
-博瓦莱报了客栈的名号。腓力似乎掂量了一下。“嗯，这样最好，”他说。“你此行并非官方身份。”
-
-“我对外只说，陛下，自己是出来游历散心的。”
-
-“那很好，”腓力说。“我相信你能把日子打发得惬意。马德里颇有些可观的东西。”
-
-“我还一心打算骑马去看看伟大的埃斯科里亚尔（Escorial）呢，陛下，”尼古拉斯爵士说，语气里装出一片敬慕。
-
-腓力的眼里迸出些许生气的火花，死气沉沉的嗓音里也添了热忱。他开始谈起他那座宏大的宫殿——他说，行将落成了。他谈得如痴如醉，仿佛谈的是一桩神圣的事业，一直谈到马特奥·德·巴斯克斯（Matteo de Vasquez）回到屋里还在谈。同来的还有一位气度庄重的中年贵绅，衣着极尽华美，与一身黑衣的国王恰成对照。
-
-那阵短暂的热忱从腓力身上退了下去。他引见了唐·迪亚斯·德·洛萨，把骑士托付给他照管。博瓦莱随着这位贵人身后，一躬到底，退出了国王的私人书斋。
-
-===Original===
-
-It seemed that Don Diaz was in the King’s confidence, for he asked none but the most trivial questions. He had a grave Castilian courtesy, and begged that the Chevalier would call on him for any needs he might have. He escorted him through the corridors to a gallery, where a fair sprinkling of gentlemen were gathered, and presented him punctiliously to all who were present. The Chevalier was a gentleman from the French Court, travelling to enlarge his knowledge of the world. Thus Beauvallet was sponsored into society. Don Diaz requested his company at a party at his house that evening, Beauvallet accepted without hesitation. He stayed some while in the gallery talking to these grandees of Spain, and presently took his leave. Don Diaz went with him to the hall, and they parted with great politeness.
-
-Joshua was anxiously awaiting his master’s return, and heaved a large sigh of relief upon seeing him come in, Sir Nicholas flung himself into a chair. “God’s Death, what a court!” he said. Then he began to laugh. “What a king! what a graven king! If one had but whispered *El Beauvallet* in his ear! Only to see him start!”
-
-===Chinese===
-
-唐·迪亚斯看来深得国王信任，因为除了一些最无关痛痒的问题，他一概不问。他有一副卡斯蒂利亚人持重讲礼的做派，恳请骑士但凡有所需，尽管找他。他陪着博瓦莱穿过重重回廊，来到一条长廊，那里聚着为数可观的绅士们，他把来客一丝不苟地向在场诸人一一引见。这位骑士是法兰西宫廷来的一位绅士，出外游历以增广见闻。博瓦莱就这样被引荐进了当地的社交场。唐·迪亚斯邀请他当晚光临自己府上的聚会作陪，博瓦莱毫不迟疑地应承了。他在长廊里盘桓了一阵，同这些西班牙的显贵们谈笑，随后告辞。唐·迪亚斯送他到大厅，两人礼数周全地道了别。
-
-约书亚正焦急地候着主人回来，一见他进门，长长地舒了一口气。尼古拉斯爵士一屁股跌进椅子里。“上帝之死啊，好一座宫廷！”他说。随即他放声大笑。“好一个国王！好一尊刻出来似的国王！方才要是有人在他耳边悄声说一句*埃尔·博瓦莱*！单瞧他惊跳那一下也值了！”
-
-===Original===
-
-“God forbid!” said Joshua devoutly. “Hey, but this likes me not at all!” He looked anxiously. “How long do we remain, master?”
-
-“Who knows? What a tale for Drake! God send I win through to tell it him!”
-
-“God send so indeed, sir,” said Joshua glumly.
-
-“Comfort you, knave: in three short weeks the *Venture* will cruise off that smuggling port we wot of, and every night she will creep in towards the coast, and watch for my signal.”
-
-===Chinese===
-
-“千万使不得，上帝拦住才好！”约书亚虔诚地说。“嘿，可这桩事我一点儿也不喜欢！”他一脸愁容。“咱们还要待多久，主子？”
-
-“谁知道？这可是讲给德雷克听的好故事！上帝保佑我能活着回去讲给他听！”
-
-“上帝保佑如此才好，先生，”约书亚阴郁地说。
-
-“宽心吧，小子：再过短短三个星期，*冒险号*就会巡弋到咱们知道的那个走私港外海，每夜悄悄贴近海岸，守望我的信号。”
-
-===Original===
-
-“What use if you be clapped up?” said Joshua rather tartly.
-
-“I shall win free, don’t doubt it. Hearken, my man, a moment! This plot grows thicker still, and there are pitfalls. If I should fall into one.﻿ ﻿…” He paused, and sniffed at his pomander, eyes narrowed and meditative. “Ay. If I be taken, Joshua, remove on the instant from this place, with all my traps. Go look for an obscure tavern against our needs. I shall then know where to find you. When you hear of my death﻿—or if I come not inside ten days﻿—make all speed to that port, and signal with a lantern after dark, as you know how. That’s in case of need. Trust yet awhile in Beauvallet’s luck. Go now, and nose me out the house of Don Diaz de Losa. I visit there this evening. If you can get news of Don Manuel de Rada, call me your debtor.”
-
-“A plague on all women!” Joshua said. But he said it on the other side of the door.
-
-===Chinese===
-
-“您要是给关押起来了，那还有什么用？”约书亚的话音里带上了几分尖刻。
-
-“我会脱身的，别瞎疑心。听着，伙计，就一句！这出戏越编越复杂，处处是陷阱。万一我掉进一个去……”他顿了顿，嗅了嗅香丸盒，眯起眼睛沉吟。“是了。我若是被拿了，约书亚，你即刻撤离此地，带上我全部的行囊。去找一家不起眼的小客栈，以备咱们不时之需。我自然就知道上哪儿寻你。你若听闻我的死讯——或是十天内我不见人影——即刻兼程赶往那处港口，入夜后打灯发信号，那套手法你是会的。这是以防万一。再信一阵子博瓦莱的运气。去吧，替我嗅出唐·迪亚斯·德·洛萨的宅子在哪儿。今晚我要登门造访。你要能打听到唐·曼努埃尔·德·拉达的消息，就算我欠你一份情。”
-
-“女人都是祸水！”约书亚说。只是这话，他是走出门外才说的。
-
-===Original===
-
-Don Diaz de Losa’s apartments were crowded when Beauvallet arrived that evening. There was dicing going forward in one room, where a great many young caballeros were gathered, but the function seemed to have more the nature of a cold reception. Magnificent gentlemen strolled from group to group; there were ladies amongst them, not so discreet as had been the ladies of Spain in a bygone age. Serving men in the de Losa livery, each one bearing his master’s cognizance offered refreshments on heavy silver trays to the guests. There was wine in glasses of Venetian ware: Valdepeñas from Morena, red wine of Vinaroz and Benicarlo; Manzanilla, lightest of sherris-wines from San Lucar. With these went sweetmeats and fruit: Asturian pomegranates and grapes from Malaga, but other refreshment there was none. To an English taste this might seem meagre, to be sure, in the face of so much ostentatious display. Don Diaz’s house had carpets to tread upon, chairs lined with cut velvet, candelabras of wrought silver, a Toledo clock of rare design, hangings of silk and tapestry, but it did not seem to be the Spanish custom to entertain guests with banquets, as would have been done in kindlier England.
-
-There was an oppressive grandeur over all, as though each man, were mindful of his high degree, and the canons of polite behaviour. No voice was raised lightheartedly; all talk was measured and punctilious, so that Beauvallet’s laugh sounded strangely in this sedate gathering, and men turned their heads to see whence came the carefree sound.
-
-===Chinese===
-
-当晚博瓦莱到时，唐·迪亚斯·德·洛萨的府上已是宾客盈门。一间屋里正开着骰局，聚着一大群年轻的西班牙绅士，只是这场合瞧着，倒更像一场冷冷清清的招待会。衣饰华贵的绅士们在人群间来回踱步；其中也有女眷，不似旧年月里西班牙的闺秀们那般矜持端谨。身穿洛萨家号衣的仆役，个个佩着家主的徽记，捧着沉重的银托盘向宾客奉上饮食。杯盏是威尼斯玻璃器，斟的是各色酒：莫雷纳来的瓦尔德佩尼亚斯，比纳罗兹和贝尼卡洛的红葡萄酒；还有曼萨尼利亚，圣卢卡尔出产的雪利酒中最清淡的一种。佐酒的是甜食和果品：阿斯图里亚斯的石榴、马拉加的葡萄，除此之外别无他物。在如此炫耀铺张的排场里，这份吃食落在英格兰人的口味上，未免显得寒酸。唐·迪亚斯府上有地毯可踩，有裁绒天鹅绒衬里的座椅，有银制的枝形烛台，有一座样式奇巧的托莱多钟，有丝绸和挂毯的帷饰，可拿宴席款待宾客，似乎不是西班牙人的风俗，不像较为好客的英格兰那样。
-
-满场笼罩着一种压人的雍容气度，仿佛人人都惦着自己的尊贵身份，惦着礼数规矩的条条框框。没有谁轻快地扬起嗓门；言谈皆有分寸、拘谨客气，以致博瓦莱的笑声在这肃静的聚会里显得格格不入，人们纷纷回头，要看这一串无所挂碍的声音从何而来。
-
-===Original===
-
-It had been provoked by a gentleman from Andalusia, to whom Don Diaz had made the Chevalier known. This Southerner had a gaiety lacking in the grave Castilians, or the proud Aragonese, and had cracked some joke for the Chevalier’s delectation. They stood chatting easily enough, so easily that Don Juan was moved to congratulate the Chevalier on the excellence of his Spanish. No doubt the señor had been in Spain before, or had at least Spanish friends?
-
-Beauvallet owned to a Spanish friend, and said that this one had enjoyed the acquaintance of Don Manuel de Rada y Sylva. Had he the name aright?
-
-“Ah, the late Governor of Santiago!” Don Juan said, and shook his head.
-
-===Chinese===
-
-引出这笑声的，是一位安达卢西亚（Andalusia）来的绅士，唐·迪亚斯已将骑士引见给他。这位南方人自有一股快活劲儿，是持重的卡斯蒂利亚人和倨傲的阿拉贡人所欠缺的，方才还说了句笑话给骑士佐兴。两人站着闲谈，谈得够随和了，随和得让这位唐·胡安忍不住夸赞骑士的西班牙语说得地道。这位先生想必来过西班牙，或者至少，总交着几位西班牙朋友吧？
-
-博瓦莱承认有这么一位西班牙朋友，又说这一位与唐·曼努埃尔·德·拉达-席尔瓦有过一段交往。这名字他没记错吧？
-
-“啊，圣地亚哥的那位前任总督！”唐·胡安说着摇了摇头。
-
-===Original===
-
-The golden pomander was held to the Chevalier’s nose. Over it his eyes were watchful. “I had thought to present myself to him,” Beauvallet said.
-
-“You have not heard, señor: Don Manuel is dead these three months. A strange tale!”
-
-“Dead!” Beauvallet said. “How is that?”
-
-“The West Indian climate, señor. Treacherous! ah, but treacherous! But there was more to it: a tale to take one’s breath away!”
-
-“But let me hear it, señor, of your kindness!”
-
-===Chinese===
-
-金香丸盒举到了骑士的鼻端。目光在盒子上方警惕地观望着。“我本想登门拜会他的，”博瓦莱说。
-
-“您还不知道吧，先生：唐·曼努埃尔已经过世三个月了。说来是一桩奇事！”
-
-“过世了！”博瓦莱说。“这是怎么回事？”
-
-“西印度的气候闹的，先生。凶险哪！唉，真是凶险！可这事还有下文：那故事能叫人屏住呼吸！”
-
-“那就请先生行个好，讲给我听吧！”
-
-===Original===
-
-The Southerner spread out his hands. “Have you in France heard of a certain English pirate? One named El Beauvallet?”
-
-“Assuredly!” Sir Nicholas’ eyes danced. “Who has not heard of him? The Scourge of Spain I have heard him called. Am I right?”
-
-“Very right, señor. Alas! They say the man uses witchcraft.” Don Juan crossed himself, and was swiftly imitated. Sir Nicholas’ black lashes hid the laughter in his downcast eyes. When he raised them again they were grave, if you could discount the merriness that must always lurk at the back of them. Don Juan, absorbed in his tale, did not notice it. “He sacked and sank the ship that bore Don Manuel home, and﻿—you will scarce credit it﻿—took Don Manuel and his daughter aboard his own vessel.”
-
-“So!” Beauvallet raised politely surprised eyebrows. “But wherefor?”
-
-===Chinese===
-
-这位南方人摊开了双手。“你们法兰西可听说过一个英格兰海盗？一个名叫埃尔·博瓦莱的？”
-
-“那还用说！”尼古拉斯爵士的眼里闪着光。“谁没听说过他？我听人管他叫‘西班牙之祸’。我叫得对吗？”
-
-“对极了，先生。唉！他们说那人会使妖法。”唐·胡安画了个十字，旁边的人也立刻跟着画。尼古拉斯爵士垂下的眼睛里藏着的笑意，被黑睫毛遮了个严实。待他再抬起眼时，那双眼已是一派庄重——倘若你肯把那总归潜伏在眼底的一点快活劲儿撇去不算的话。唐·胡安讲得入神，没有留意这些。“他抢掠一空又击沉了载唐·曼努埃尔回国的船，还——您几乎不会相信——把唐·曼努埃尔和他的女儿掳上了他自己的船。”
-
-“原来如此！”博瓦莱恭恭敬敬地扬起吃惊的眉毛。“可这是图什么？”
-
-===Original===
-
-“Who shall say, señor? A mad whim one would suppose, for one can hardly credit such a man with chivalrous intent. They say he is mad, who have had traffic with him. But he had the effrontery, señor, to put into a port of Spain, and there to set Don Manuel ashore!”
-
-“You astonish me, señor,” said Sir Nicholas. “I suppose he bore off the daughter to England, this famous freebooter?”
-
-“One might have expected it, but no. Doña Dominica took no hurt, though her father died soon after his landing. She is under the guardianship of her good aunt, Doña Beatrice de Carvalho.”
-
-“Thank you for that information,” thought Sir Nicholas, and made a mental note of the name. Aloud he said: “But this is a wonder that you recount, señor! To escape unhurt from the clutches of so desperate a villain as this Beauvallet!” His shoulders shook ever so slightly.
-
-===Chinese===
-
-“谁说得上来呢，先生？照理说是一时兴起的疯念，因为很难相信这种人也怀什么骑士心肠。同他打过交道的人都说，他是个疯子。可他竟有那份厚脸皮，先生，把船开进了西班牙的一处港口，就在那儿放唐·曼努埃尔上了岸！”
-
-“您真叫我吃惊，先生，”尼古拉斯爵士说。“我猜，这位大名鼎鼎的海盗把那位女儿掳回英格兰去了吧？”
-
-“照说本该如此，可并没有。多米尼卡小姐安然无恙，只是她父亲上岸后不久便死了。她如今由她的好姑母贝阿特丽丝·德·卡瓦略（Doña Beatrice de Carvalho）监护着。”
-
-“多谢您这一番见告，”尼古拉斯爵士心想，把那名字牢牢记在心里。嘴上却说：“您讲的这事可真是一桩奇闻哪，先生！竟从这样一个穷凶极恶的恶棍、这个博瓦莱的爪子里全身而退！”他的肩膀极轻微地耸动了一下。
-
-===Original===
-
-A gentleman standing close to them turned his head and looked keenly. He bowed to Don Juan, and again to the Chevalier. “Your pardon, señor, but you spoke a certain name. Has that freebooter been taken at last?”
-
-Don Juan made the introduction, but it was Beauvallet who answered. “Nay, nay, señor! Surely he bears a charmed life? I have heard men say so.”
-
-“As to that, we shall see, señor,” said the newcomer. “You have set eyes on him, maybe?”
-
-“I have seen him, yes,” Sir Nicholas answered. The long fingers that swung his pomander gently to and fro never quivered. “In Paris, where he sometimes visits.”
-
-===Chinese===
-
-站在他们近旁的一位绅士回过头来，目光锐利地望了过来。他先向唐·胡安一躬，又向骑士一躬。“得罪了，先生，方才您说起了一个名字。那个海盗终于落网了吗？”
-
-唐·胡安替两人通了姓名，答话的却是博瓦莱。“没有的事，没有的事，先生！他想必是有神明护体、刀枪不入的吧？我可听人这么说过。”
-
-“这个嘛，咱们走着瞧，先生，”那位新来的人说。“您见过他，或许？”
-
-“见过，确实见过，”尼古拉斯爵士答道。悠着香丸盒轻轻来回晃动的修长手指，一丝儿也不曾颤动。“在巴黎，他有时到那边走动。”
-
-===Original===
-
-Don Juan displayed a lively curiosity. “Is it so indeed? And is he as mad as they say? They tell us, who have had dealings with him, that he is a man with black hair who laughs.”
-
-White teeth gleamed for a moment. “Yes, he laughs, señor,” said Sir Nicholas. A chuckle came, they little knew how audacious. “I dare swear if he stood in this room surrounded by his enemies at this moment, he would still laugh. It is a habit with him.”
-
-“One hardly credits it, señor,” the stately gentleman replied. “There would very soon be an end to his laughter.” He bowed slightly, and passed on.
-
-===Chinese===
-
-唐·胡安显出一副活泛的好奇。“当真如此？他也像他们说的那样疯吗？同他打过交道的人告诉我们，那是个黑头发的、爱笑的男人。”
-
-一口白牙闪了一闪。“是啊，他爱笑，先生，”尼古拉斯爵士说。一声轻笑逸出，他们哪里知道这一笑有多大胆。“我敢起誓，他此刻哪怕站在这间屋里、四面围满了仇敌，也照样会笑。这是他的老习惯了。”
-
-“这可叫人难以相信，先生，”那位气度庄重的绅士答道。“他那笑声，很快就会有个了断的。”他微微一躬，径自走开了。
-
-===Original===
-
-Don Diaz came up at that moment, and laid his hand on Beauvallet’s arm. “I have been searching for you, Chevalier. I would present you to a countryman of yours: your ambassador, M. de Lauvinière.”
-
-Not by the flicker of an eyelash did Beauvallet betray how unwelcome this courtesy was to him. Danger crouched before him; he went smiling towards it: Beauvallet’s way!
-
-Don Diaz led him across the room, and spoke in a soft undertone. “It is judged best, señor, that no secret should be made of your visit to Madrid. M. de Lauvinière might then suspect. I need not warn you to be on your guard with him. There he stands, near the door.”
-
-The Frenchman was a man with grey hair and a hook nose. His eyes were deep-set, and he looked piercingly. Upon Don Diaz’s presentation of the Chevalier he bowed, and looked with a keenness that probed deep. “A cousin of the Duc de Guise?” he said. “I do not think.﻿ ﻿…” He frowned a little, and his eyes never wavered from Beauvallet’s face. “But I claim the very slightest acquaintance with the Guises.”
-
-===Chinese===
-
-唐·迪亚斯这时走了过来，一只手搭上博瓦莱的手臂。“我正四处找您呢，骑士。我想把您引见给一位您的同胞：贵国大使，德·洛维尼埃尔先生（M. de Lauvinière）。”
-
-这份好意有多么不受欢迎，博瓦莱连睫毛都没颤一下地遮掩了过去。危险蹲伏在他面前；他含笑向它走去：博瓦莱的做派！
-
-唐·迪亚斯领他穿过屋子，压低嗓音柔声道：“上头斟酌下来，先生，您此番来马德里，以不故作隐秘为宜。否则德·洛维尼埃尔先生便要起疑了。用不着我提醒您对他多加提防。他就在那儿站着，靠近门边。”
-
-那法国人灰头发，鹰钩鼻。一双眼睛深陷，看人时目光逼人。唐·迪亚斯引见骑士时，他躬了躬身，随即用一种直往深处钻探的锐利打量来客。“吉斯公爵的表亲？”他说。“我怎么想不起……”他微微皱眉，目光死死钉在博瓦莱脸上，片刻不移。“不过，同吉斯一家，我也就攀得上一星半点的交情。”
-
-===Original===
-
-Therein lay a certain safeguard, thought Beauvallet. It was not to be expected that a member of the Court party would be on terms of friendship with the great Guise family.
-
-“I am a distant cousin of the Duc’s, monsieur,” said Sir Nicholas.
-
-“So?” De Lauvinière looked still more searchingly. “Of what branch of the family, monsieur, if one may ask?”
-
-It would not do to hesitate. “Of the junior branch, monsieur. The Duc is my cousin in the second degree.”
-
-===Chinese===
-
-这里面倒有一重保障，博瓦莱心想。宫廷党的人同权势煊赫的吉斯一家素无深交，原在意料之中。
-
-“我是公爵大人的一门远亲，先生，”尼古拉斯爵士说。
-
-“是吗？”德·洛维尼埃尔看得愈发仔细了。“是哪一房的，先生，可否请问？”
-
-迟疑不得。“幼支那一房，先生。论辈分，公爵是我的二等表亲。”
-
-===Original===
-
-“I have heard of you, monsieur,” the ambassador said. “I had thought you a younger man. Do you make a long stay in Madrid?”
-
-“Why no, monsieur, I believe not. I have a desire to visit Sevilla and Toledo.”
-
-“Ah yes, you should certainly journey south,” nodded de Lauvinière.
-
-===Chinese===
-
-“我听说过您，先生，”大使说。“我原以为您更年轻些。您打算在马德里久住吗？”
-
-“哦不，先生，我想不会。我倒有意去塞维利亚（Sevilla）和托莱多走走。”
-
-“啊，是的，您实在该往南边游一趟，”德·洛维尼埃尔点头道。
-
-===Original===
-
-A lady came up on the arm of her husband to claim his attention. Beauvallet drew back thankfully. Had he been vouchsafed a glimpse of a postscript added to de Lauvinière’s letter home, and despatched upon the morrow, it might have shaken his nerve.
-
-“*I should be glad*,” wrote his excellency, “*if you would discover what age man is the Chevalier Claude de Guise, cousin to the present Duc. Let me have what news you can hear of him, in especial of what like he is, of what height, and of what lineaments. Your assured friend, Henri de Lauvinière.*”
-
-===Chinese===
-
-一位夫人挽着丈夫的手臂走上前来，劳他分神照应。博瓦莱感激地退开了。倘若上天容他看上一眼德·洛维尼埃尔次日发往国内的信上添的那段附言，他的胆色说不定也要为之动摇。
-
-“*倘蒙查明*，”阁下大人写道，“*当今公爵的表亲、那位克洛德·德·吉斯骑士（Chevalier Claude de Guise）年岁几何，我将不胜欣慰。凡您能探得的消息，望一并见告，尤其是他生得何等品貌、身量几许、五官何似。您可靠的朋友，亨利·德·洛维尼埃尔。*”
-
-## List of Illustrations / 插图目录
-
-===Original===
-1. Pedigree of the House of Beauvallet for those Readers who are Interested in the Fortunes of the Descendants of Simon the Coldheart, 1st Baron Beauvallet.
-
-===Chinese===
-1. 博瓦莱家族族谱——为关注「铁石心肠」西蒙（博瓦莱家首代男爵）后裔际遇的读者而作。
-
-## Pedigree of the House of Beauvallet / 博瓦莱家族族谱
-
-===Original===
-Pedigree of the House of Beauvallet for those readers who are interested in the fortunes of the descendants of **Simon the Coldheart**, 1st Baron Beauvallet.
-
-===Chinese===
-博瓦莱家族族谱——为关注博瓦莱家首代男爵**「铁石心肠」西蒙**后裔际遇的读者而作。
-
-===Original===
-[1] b. 1385, out of wedlock. Son of Geoffrey, Earl of Malvallet and of Jehanne, a peasant. Fought at Shewsbury as Squire to Fulk, Earl of Montlice, and was Knighted 1403. Later acquired Barony of Beauvallet in Bedfordsiire. Was present at Battle of Agincourt, and accompanied Henry V on his Second Campaign to France. Captured Town and Castle of Belrémy. m. 1421, Margaret, Countess of Belrémy, and returned with her later to England. Domestic life somewhat Disturbed by Uncertain Temper of Margaret and Unruly Behavour of his heir, Geoffrey (q. v.). Was Greatly Addicted in Old Age to the Recounting of his Early Reminiscences, and derived Considerable Enjoyment from the Perusal of the Chronicles of his close friend Alan, Earl of Montlice. Was frequently heard to Deplore the Effeminacy of the Younger Generation. d. 1452, of the Stone, which he Suffered with Great Fortitude.
-
-===Chinese===
-[1] 生于 1385 年，系私生出身。父为马尔瓦莱伯爵杰弗里，母为农妇让娜。曾在什鲁斯伯里一役中充任蒙利斯伯爵富尔克的扈从，1403 年受封骑士。其后获授贝德福德郡的博瓦莱男爵领。曾亲历阿金库尔战役，并随亨利五世二度出征法兰西，攻克贝尔雷米城及城堡。1421 年迎娶贝尔雷米女伯爵玛格丽特，其后携她返回英格兰。家宅生活因玛格丽特阴晴不定的性情与继承人杰弗里（参见该条）的顽劣行止而颇受搅扰。晚年极耽于追述早年旧忆，并从披阅挚友蒙利斯伯爵阿兰所撰编年史中获致相当乐趣。时或听闻他慨叹年轻一辈的阴柔无刚。卒于 1452 年，患结石之症，坚忍承受。
-
-===Original===
-[2.1] b. 1423. Early exhibited signs of his Mother’s Violent Disposition, and Rebelled frequently against the Iron Rule of his Father. Quarrelled with his brother Henry (q. v.) and Bitterly Resented County of Belrémy being bestowed on him. m. 1445, Alys, daughter of a Gentleman of Inferior Lineage, thus enraging his Father. Soon became Permanently Estranged from Simon as the Consequence of Embracing the Yorkist Party. Steered a Perilous and Intricate Course through the Wars of the Roses, and finally Deserted the Yorkist Cause upon the Mysterious Demise of the Nephews of Richard III, which event he felt needed an Explanation which was not Forthcoming. Opened communications with Henry, Earl of Richmond but becoming Exasperated by the Cautious Policy of Henry, he retired from Public Life, and spent the Remainder of his life upon his Estates. d. 1486, of the Sweating-Sickness.
-
-===Chinese===
-[2.1] 生于 1423 年。早年即显露其母暴烈脾性的迹象，屡屡反叛父亲的铁腕治家。与弟弟亨利（参见该条）争执不睦，对贝尔雷米伯爵领被封授于亨利一事切齿衔恨。1445 年迎娶门第低微的绅士之女艾丽斯，因而触怒其父。因归附约克党，不久便与西蒙永久决裂。在玫瑰战争中周旋于凶险错综的政局，及至理查三世的侄子们神秘殒命，终于弃约克党大业而去——他觉得此事需要一番解释，而解释始终未曾到来。其后与里士满伯爵亨利互通音问，但终因亨利谨小慎微的政策而忍无可忍，遂退出公共事务，在自家领地上度过余生。卒于 1486 年，死于汗热病。
-
-===Original===
-[2.2] b. 1425. Believed firmly in the infallibility of his Father and was always an Appreciative Auditor of his anecdotes. In consequence of this Display of Filial Piety the lands and title of Belrémy were Bestowed upon him. Made a Prudent Marriage in France and Maintained a Dutiful Correspondence with his Father until the latter’s Death in 1452. Disgusted with his Elder Brother’s Vacillating Policy during the Wars in England he cut off all Communication with him. The date of his death is uncertain, but he left a Numerous Progeny, and was Universally Lamented.
-
-===Chinese===
-[2.2] 生于 1425 年。坚信父亲一贯无谬，向来是父亲掌故的一位赏识的听客。因这番孝心的表现，贝尔雷米的领地与爵号被封授于他。在法兰西缔结了一门审慎的婚姻，并与父亲保持着恭谨的通信，直至后者于 1452 年谢世。因厌恶长兄在英格兰战乱期间的摇摆政策，与其断绝一切往来。卒年不详，然身后子嗣众多，举世同声哀悼。
-
-===Original===
-[2.3] b. 1426. Sided with her Eldest Brother against her Father and Second Brother, and Quarrelled Incessantly with her Mother. m., by arrangement between Simon and Alan, Earl of Montlice, John, eldest son of Alan. Several children were the result of this marriage, but John died soon after his Accession to the title, and is Reported to have met his End with a Smile on his Lips.
-
-===Chinese===
-[2.3] 生于 1426 年。站在长兄一边对抗父亲与二哥，且与母亲争吵不休。由西蒙与蒙利斯伯爵阿兰二人议定，嫁与阿兰的长子约翰。此段婚姻育有数名子女，但约翰袭爵后不久即去世，据传他临终之际唇边犹带微笑。
-
-===Original===
-[2.4] b. 1429. Tried to enact the part of Peacemaker between his Father and Eldest Brother. He became a Priest and died (date unknown), in the Obscurity of a Monastery. s. p.
-
-===Chinese===
-[2.4] 生于 1429 年。曾在父亲与长兄之间力任调停之职。后成为司铎，殁于一座修道院的湮没无闻之中（卒年不详）。无后。
-
-===Original===
-[3.1] b. 1446. Led a Retired Life throughout the Wars of the Roses and devoted himself to the Study of Astrology. This so Preyed on his mind that he died only three years after his Father, leaving no issue. s. p.
-
-===Chinese===
-[3.1] 生于 1446 年。整个玫瑰战争期间深居简出，潜心钻研占星之学。此学萦心蚀神，以致他仅在父亲身后三年便溘然长逝，未留子嗣。无后。
-
-===Original===
-[3.2] b. 1447. Was renowned for the beauty of her Person, and the Mildness of her Disposition. m. Robert, Lord Pounceby, and by him had several children. But the Tranquillity of her Married Life was Disturbed soon by the Execution of her Husband, 1471, after the Battle of Barnet. She then Dedicated her Life to the Performance of Good Works, and died, lamented by all, 1489.
-
-===Chinese===
-[3.2] 生于 1447 年。以容貌之美与性情之温婉闻名。嫁与罗伯特·庞斯比勋爵，与之育有数名子女。然婚后安宁未几即遭搅乱：1471 年巴尼特战役之后，其夫被处决。她自此献身于善行的践行，卒于 1489 年，为人人哀恸。
-
-===Original===
-[3.3] Called the “Iron-Handed.” b. 1450. Reputed to favour his Grandfather. Early joined Henry, Earl of Richmond, in France, and afterwards accompanied him to England. Took a prominent part in the Battle of Bosworth, but was very Meagrely Rewarded for his services. To amend this Oversight on the part of Henry, he took as his 2nd Wife, Eleanor, heiress of James, Earl of Malvallet, his 1st Wife having died without issue. d. 1515, as the Result of a Fatal Fall in the Jousting Field, to which Sport, even in old age, he was Extremely Partial.
-
-===Chinese===
-[3.3] 人称「铁手」。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
-
-===Original===
-[4.1]d. 1487. Became a Nun, in consequence of an Indiscretion.
-
-===Chinese===
-[4.1] 卒于 1487 年。因一桩失检之行而入修道院当了修女。
-
-===Original===
-[4.2] b. 1488. Displayed signs of Impetuosity in early youth, and during one of her Father’s absences from Home. Eloped with a Mere Esquire. Soon found life Insupportable, and was Attacked by Melancholy, and passed into a Decline. s. p.
-
-===Chinese===
-[4.2] 生于 1488 年。少时便显露鲁莽冲动的迹象，且正值父亲某次离家在外之际。与一个区区从骑士私奔。旋即发觉生活难以忍受，忧郁缠身，日渐沉衰。无后。
-
-===Original===
-[4.3] Called the “Good Baron.” b. 1490. Led a Life of Great Piety, and married, 1512, Joanna, daughter and co-heiress of Henry, Lord Alreston. Formed various plans for the Advancement of the Family, but these were Unhappily Frustrated. He ended his life on Tower Hill, 1539, as an outcome of a Misunderstanding with Henry VIII.
-
-===Chinese===
-[4.3] 人称「好男爵」。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
-
-===Original===
-[4.4] b. 1491. Died in Infancy, owing to Overtight Swaddling-Bands.
-
-===Chinese===
-[4.4] 生于 1491 年。夭亡于襁褓，缘于襁褓带缠裹过紧。
-
-===Original===
-[5.1] b. 1513. Her Pious Disposition and Wise Judgment early led her Father to Predict that she was Destined to be the Prop of his Declining Years. This Prediction remained Unfulfilled (see 5th Baron), and the lady, upon hearing the Dreadful News of her Father’s Death, fell into a Succession of Fits, which Permanently Impaired her Intellect. s. p.
-
-===Chinese===
-[5.1] 生于 1513 年。其虔敬的性情与明智的判断，早年便令父亲预言她注定要成为自己垂暮之年的倚靠。此一预言终未应验（参见第五代男爵）；这位女士闻悉父亲死讯的噩耗后，连连昏厥，心智因此永久受损。无后。
-
-===Original===
-[5.2] b. 1514. Shared his Father’s Ambitions for the Advancement of the Family, and Cherished Schemes for the Acquisition of an Earldom. These being Frustrated by the Untimely End of his Father, and the Confiscation of the Estates and Title, he shut himself off from the World, and Dedicated the Remainder of his Life to Science. This was not of long Duration, as he shortly afterwards met his End, owing to the Unfortunate Outcome of the Combination of two Hitherto Undiscovered Chemicals. s. p.
-
-===Chinese===
-[5.2] 生于 1514 年。怀有与父亲相同的家族显达之志，并孜孜谋划博取一个伯爵爵位。父亲的不寿而终与领地爵号的籍没令诸般筹划尽成泡影，他遂与世隔绝，将余生奉献给科学。此余生为期不长——不久之后，他便因两种迄今无人知晓的化学物质相化合的不幸后果而殒命。无后。
-
-===Original===
-[5.3] b. 1516. Married when still a Child to a Gentleman of Respectable Lineage. Her Calmness of Temper and Philosophical Outlook were the Admiration of her Acquaintances. Upon hearing the News of her Father’s End she is Reported to have said: “There goes Joanna’s Mission. God’s Will be done.” Her brother’s Fate, as a Martyr to Science, induced her to remark that it might have been Foreseen from the First.
-
-===Chinese===
-[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：「乔安娜的使命就此完结。愿上帝的旨意成就。」其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
-
-===Original===
-[5.4] b. 1517. Upon the death of his Father he Prudently withdrew to the Continent, but returned on hearing of his Brother’s End, and by Careful Policy won back the confiscated Title and Estates. m. 1547, Adela, daughter of a Nobleman of Large Fortune, and managed to Survive the Reigns of Edward VI and Mary I. His Foresight led him secretly to Forsake the Old Religion during the latter years of Mary’s reign, and to open Tentative Communications with the Protestant Party. Owing to an Unfortunate Remark he fell into Disfavour under Elizabeth, but managed to reinstate himself by the Judicious Tender of a Handsome Present. He afterwards withdrew to his Estates, but his latter years were Disturbed by the Impetuous Conduct of his Younger Son, whose Daring Spirit, and Astonishing Exploits occasioned him Grave Misgivings. He passed away, 1580, in the arms of his heir, Gerard, who was said greatly to resemble him.
-
-===Chinese===
-[5.4] 生于 1517 年。父亲死后，他审慎地避走欧陆；及闻兄长的死讯，方才归国，凭审慎的经营收回被籍没的爵号与领地。1547 年迎娶一位豪富贵族之女阿德拉，并设法安然度过了爱德华六世与玛丽一世两朝。他的先见之明促使他在玛丽朝末年暗中弃绝旧教，并试探性地与新教党开启通问。因一句不慎之言，他在伊丽莎白治下失宠，但通过得体地奉上一份厚礼重新赢回圣眷。其后他退居领地，然而晚年因幼子的鲁莽行径而不得安宁——此子的胆大心气与惊人事功，令他深怀忧惧。1580 年，他在继承人杰拉德的臂弯中溘然长逝；据云杰拉德酷肖其父。
-
-===Original===
-[5.5] b. 1518. He was Destined for the Church, but displayed so Vehement a Repugnance for the Vocation that the Project was abandoned. He Devoted his Life to the Consumption of Sack, and died of a Surfeit upon the Occasion of his Brother’s Marriage. s. p.
-
-===Chinese===
-[5.5] 生于 1518 年。家中原定让他投身教会，但他对这一圣职表现出如此激烈的憎恶，此议只得作罢。他毕生致力于饮用萨克酒，并在兄长完婚之场合因纵饮过度而殒命。无后。
-
-===Original===
-[6.1] b. 1546.
-
-===Chinese===
-[6.1] 生于 1546 年。
-
-===Original===
-[6.2] b. 1549.
-
-===Chinese===
-[6.2] 生于 1549 年。
-
-===Original===
-[6.3] b. 1551.
-
-===Chinese===
-[6.3] 生于 1551 年。
 
 ## V / 第五章
 
@@ -4520,6 +3830,464 @@ Joshua threw out his chest. “Ho, pretty speaking! I follow to the end. Moreove
 
 “那就前进。”尼古拉斯爵士说着，笑了。“前进，无所顾忌！”
 
+## IX / 第九章
+
+===Original===
+
+It was an easy matter to cross the Frontier, armed with the Chevalier de Guise’s credentials. From as much of the despatch to Philip as he could read, or was not sealed, Beauvallet had learned that the youthful Frenchman was some sort of a cousin to the Duc de Guise, and it seemed probable from so particular a mention of him that he had not been employed on an errand into Spain before. Beauvallet did not doubt that he could brave out the imposture, but he knew that he carried his life in his hand. One evil chance, one Frenchman in Madrid to whom the Chevalier was known, and he might expect to find himself sped. The knowledge made him set his horse caracolling on the road, never so keenly enjoying life as when he stood in danger of losing it. He tossed his sword up in the air, and caught it deftly as it fell. The sunlight glinted all along the shimmering blade. Between eight crowns the name Andrea Ferrara was inscribed, and beneath it a pungent motto:﻿—My bite is sure. “A sword and my wits against all Spain!” sang out Beauvallet, and whistled a catch between his teeth. Then he fell to thinking of her whom he went to seek, and the leagues passed uncounted.
+
+There was time enough for meditation during these long days upon the road, for it took them close on two weeks to come within sight of Madrid, a white town perched on a spur above a vast plateau, looking north over many windy leagues to the Guadarrama Mountains, and south to the grand chain that guarded Toledo.
+
+===Chinese===
+
+凭着吉斯骑士（Chevalier de Guise）的通关文牒，越过边境本是件轻而易举的事。博瓦莱从那份呈交腓力的急件中他读得懂、或未经封缄的部分得知，这位年轻的法国人同吉斯公爵（Duc de Guise）沾着几分表亲，而从函中对他那般细致的提及来看，此人先前多半不曾承乏过出使西班牙的差事。博瓦莱毫不怀疑这场冒名顶替自己硬撑得下来，但他心里明白，性命是提在自己手上的。只消一个倒霉的机缘，只消马德里有一个识得这位骑士的法国人，他就等着束手就毙吧。这份明知，反倒叫他在路上纵马腾跃回旋——他从没有像身处险境、眼看要丢命时那样，把人生咀嚼得如此有滋有味。他把剑抛上半空，又轻巧地接住坠下的剑身。日光沿着微微泛光的剑刃一路闪烁。八顶王冠纹样之间镌着安德烈亚·费拉拉（Andrea Ferrara）的名号，名号之下是一句辛辣的铭文：——我这一咬，必不落空。“凭一柄剑加我的智谋，单斗全西班牙！”博瓦莱朗声唱道，又从齿间吹出一支小调。随后他想起此行要寻的她，一里格又一里格的路程，便在不知不觉间抛在了身后。
+
+漫漫长路，自有的是冥想的光阴：他们走了将近两个星期，才望见马德里（Madrid）——一座白花花的小城，蹲踞在浩瀚高原上一道山嘴的顶上，向北越过许多里格风声萧萧的旷野可遥望瓜达拉马山脉（Guadarrama Mountains），向南则是一道环卫着托莱多（Toledo）的巍峨山链。
+
+===Original===
+
+The roads called forth curses from Joshua, struggling with the led sumpter. Years ago he had journeyed into Spain with Beauvallet, but he protested that he had forgotten long since how incomparably bad were the roads. He rode to the rear, and observed all with bright, calculating eyes. “Naught but sheep!” he grunted. “Enough to ravage the land. God’s Life, but this is a poor country! Ruin stares us in the face, master, from all sides. Here are no crops, no snug farmers. Naught but bare rocks, and dust. And sheep﻿—I forget the sheep, which you would have thought hardly possible. Why, call you this a road? Ho, we Englishmen can still teach the Spaniards some few matters, it seems!”
+
+“Set a guard on that tongue of yours,” Beauvallet said sharply. “Let me hear no talk of Englishmen. Ay, this is a waste country. Now, how might a runner go at speed, to the Frontier, let us say?”
+
+“He might not, master, on these roads, without foundering. It’s a land of the Dark Ages, one would say. Bethink you of the fair manor my lord has built him in Alreston, and look on these grim fortresses!” He spoke of a gloomy castle seen some miles back along the road, and shuddered. “Nay, I like not this land. It frowns, master! Mark what I say, it frowns!”
+
+===Chinese===
+
+糟糕的道路引得约书亚一路咒骂，他牵着那匹驮马跟得辛苦。多年以前他曾随博瓦莱游历过西班牙，可他一口咬定，这道路糟糕得无出其右，自己早忘了个干净。他殿在队尾骑行，一双精亮的、打着算盘的眼睛把一切尽收眼底。“光剩下羊了！”他咕哝道。“把这片地方祸害个干净都绰绰有余。上帝在上，这可真是个穷国！毁灭打四面八方瞪眼瞧着咱们呢，主子。这儿没有庄稼，没有安生的庄稼人。光剩下秃石头，加上尘土。还有羊——我竟把羊给忘了，您准以为这不大可能吧。哎呀，您管这个也叫路？嚯，看来咱们英格兰人到底还能教西班牙人几样东西！”
+
+“把你那条舌头给我看牢了，”博瓦莱厉声道。“别叫我再听见什么英格兰人。是，这是个荒瘠的国度。那么，倘若有信使要赶急脚——比如说，赶到边境去——能走多快？”
+
+“走不成的，主子，在这种路上，非把马跑垮不可。照我说，这就是个黑暗时代的国度。您想想老爷在奥尔雷斯顿给自己盖的那座漂亮庄宅，再瞧瞧这些阴森森的要塞！”他说的是几英里前来路上望见的一座阴郁的城堡，说着打了个寒噤。“不，我不喜欢这地方。它绷着一张凶脸，主子！您记住我的话，它绷着一张凶脸呢！”
+
+===Original===
+
+Over the Guadarrama Mountains they climbed, and dropped on to the great, parched plateau. They rode league upon weary league, and at last saw Madrid ahead, and came to it in the cold of the evening. Joshua shivered on his horse, and muttered against a climate so extreme. He was roasted by day, he swore, but when evening fell Arctic winds arose that were like to lay him low of a fever.
+
+Beauvallet knew Madrid of old, but found it grown since his day. He made his way to the inn of the Rising Sun, lying some paces off the Puerta del Sol. It was not necessary to caution Joshua again. That wiry individual ceased complaining as they climbed the steep streets into the heart of the town, and might be trusted to carry all off with a bold front. Beauvallet had no fear of unwitting betrayal from him. French he spoke fluently, if roughly, and Spanish very fairly. He was not likely to slip into his own tongue through inability to find words in a foreign language.
+
+Sir Nicholas bespoke a private room at the inn, and supped there that evening, waited on by Joshua. “Since it is very certain that the French Ambassador is not privy to this correspondence I carry, you will say, Joshua, that I am travelling for my pleasure. You know naught of secret documents.”
+
+===Chinese===
+
+他们翻过瓜达拉马山脉，下到那片广袤干渴的高原上。一里格又一里格疲惫地赶路，终于望见马德里就在前方，抵达时已是傍晚的寒气里。约书亚在马上直打哆嗦，嘴里咕哝着抱怨这酷烈的天候。他赌咒发誓说，白天他简直被烤熟了，可一到傍晚，北极般凛冽的风便刮将起来，险些要叫他害上一场热病趴下。
+
+博瓦莱早年就熟识马德里，只觉得自他那个年头以来，此城又见长大了。他径直投宿到旭日客栈（Rising Sun），离太阳门（Puerta del Sol）不过几十步路。不必再叮嘱约书亚第二遍。这个筋骨结实的家伙，随着他们登上陡峭的街道进到城中心，便住了口不再抱怨，大可放心让他拿一派堂堂的架势把一切应付过去。博瓦莱不怕他会无心走漏。他的法语说得流利——虽说粗陋了些——西班牙语也相当过得去。他不至于因为在外语里找不着词，一时无措而漏出本国话来。
+
+尼古拉斯爵士在客栈里包下一个独用的房间，当晚就在房中用饭，由约书亚伺候着。“既然十拿九稳，法国大使并不知情于我携带的这趟密信，你就一口咬定，约书亚，说我是出来游历散心的。什么密函文书，你一概不知。”
+
+===Original===
+
+“Master, what will you do with those papers?” Joshua asked uneasily.
+
+The corners of Sir Nicholas’ mouth lifted under the trim moustachio. “Why, present them to his Catholic Majesty! What else?”
+
+“ ’S death, sir, will you go into the lion’s den?” quaked Joshua.
+
+“I know of only one lion, sirrah, and that one is not to be found in Spain!” Beauvallet said. “I am bound on the morrow for the Alcazar. Lay me out a rich suit of the French cut.” He brought out the stolen papers from his bosom, and laid them on the table. “And stitch me these safe in a length of silk.” His eyes twinkled. “What, do you tremble still? Cross yourself, and say Jesu! It’s in the part.”
+
+===Chinese===
+
+“主子，那些文书您打算怎么处置？”约书亚不安地问。
+
+尼古拉斯爵士修剪齐整的髭须底下，嘴角翘了起来。“自然是呈递给他的天主教陛下喽！还能怎样？”
+
+“上帝之死啊，先生，您这是要往狮穴里钻？”约书亚吓得直打颤。
+
+“我只认得一头狮子，小子，偏偏那一头在西班牙可寻不见！”博瓦莱说。“明天一早我就要进阿尔卡萨王宫（Alcazar）。给我备出一身法国式样的华贵衣裳。”他从怀里掏出那窃来的文书，搁在桌上。“再给我用一段丝绸，把这些缝得妥妥帖帖。”他眼睛一亮。“怎么，你还抖个不住？画个十字，念一声耶稣！这本是戏中人的正经做派。”
+
+===Original===
+
+Access to the Alcazar was not found to be so easy as access to any of Queen Elizabeth’s palaces. There was a long delay, many questions, and the pseudo-Chevalier’s credentials were taken from him while he was left to cool his heels in the great austere hall.
+
+He sat down on a carved chair of cypress wood, and looked about him with interest. There was much sombre marble, much rich brocade, and hangings of Flanders tapestry depicting the martyrdoms of various saints. A statue in bronze stood at the foot of the wide stairway; there were Turkey carpets on the floor, strange sight to an English eye, so that footsteps fell muffled. Certain, there was no sound in the Alcazar. Lackeys stood graven on either side the great door; sundry personages passed across the hall from time to time, but they spoke no word. There was a courtier, all in silk and velvet; a soberly clad individual whom Beauvallet took to be a secretary; a priest of the Dominican order with his cowl shading his face, and his hands hidden in the wide sleeves of his habit; an elderly man who looked curiously at Beauvallet; an officer of the guard, a hurrying woman who might be a maid of honour.
+
+It was oppressive in the lofty hall; the very hush of the place might have preyed on nerves less hardy than Beauvallet’s. Here, to an Englishman, was a place of grim foreboding, of lurking terror. It did not need the sight of that dark priest to conjure up hideous pictures to the mind.
+
+===Chinese===
+
+要进阿尔卡萨王宫，可不像进伊丽莎白女王的任何一座宫殿那般容易。等了好半天，盘问了一大串，这位冒牌骑士的文牒也被收了去，人却被撇在森严的大殿里干晾着。
+
+他在一把丝柏木的雕花椅上坐下，饶有兴味地四下打量。触目多是阴沉的大理石、华贵的织锦，还有一幅幅法兰德斯挂毯，织绘着诸位圣徒的殉难。宽阔的楼梯脚下立着一尊青铜雕像；地上铺着土耳其地毯，这在英格兰人眼里是桩奇景，人踩上去连脚步声都是闷的。千真万确，阿尔卡萨王宫里没有一点声息。仆役在大门两侧站得如同雕像一般；各色人物不时穿过大殿，却全都一言不发。有一位遍体丝绸天鹅绒的廷臣；有一个衣着素净的人物，博瓦莱猜是个秘书；有一个多明我会的教士，兜帽遮着脸，双手笼在法衣的宽袖里；有一个上了年纪的人，好奇地朝博瓦莱张望；有一名卫队军官，还有一个匆匆而过的妇人，许是位宫廷女官。
+
+高敞的殿堂里气氛压人；单是这满室的死寂，落在神经不如博瓦莱坚强的人身上，怕就够折磨的了。在一个英格兰人看来，这是个凶兆丛生、杀机潜伏的地方。用不着看见那个黑衣教士，脑海里也自会浮起一幅幅骇人的图景。
+
+===Original===
+
+But Sir Nicholas saw no hideous pictures, and his pulse beat as steadily as ever. A false step, and he would never again see England: with a kind of brazen daredevilry he was confident there would be no false step. In Paris, a month ago, the Marquis de Belrémy had said aghast:﻿—“*Mon Dieu, quel sangfroid!*” Could he have set eyes on his kinsman now he would have been still more aghast, and might have repeated with even more conviction, that Nicholas would sit jesting in hell’s mouth itself.
+
+===Chinese===
+
+可是尼古拉斯爵士眼里并没有什么骇人的图景，脉搏也一如既往地平稳。一步踏错，他就再也见不着英格兰了：可他凭着一种脸皮厚到家的亡命之胆，笃信自己绝不会踏错。一个月前在巴黎，贝尔雷米侯爵（Marquis de Belrémy）曾骇然叹道：“*我的上帝，好冷的胆色！*（*Mon Dieu, quel sangfroid!*）”倘若他此刻得见他的这位亲眷，只怕更要骇然，说不定还会更加斩钉截铁地重申那句断语：尼古拉斯便是坐在地狱口上，也照样谈笑自若。
+
+===Original===
+
+After a full half-hour’s wait the lackey came back with a long-gowned, close shaven secretary who looked keenly at Beauvallet. “You are the Chevalier de Guise?” he asked in French.
+
+Sir Nicholas was swinging his golden pomander. He did not think, from his knowledge of them, that the Guise would rise out of their seats for a mere scrivener. Gravely he bowed his head.
+
+“You have letters for his Majesty?” pursued the secretary.
+
+Again Beauvallet bowed, and knew that he was creating a good impression. Privately he thought: “Our sovereign keeps men of better blood than this about her, God wot!” He was very quick to nose out the parvenu.
+
+The secretary bowed in his turn, and held out his hand. “I will deliver them to his Majesty, señor.”
+
+At that Beauvallet raised his black brows delicately. Maybe he thought it more in the part, maybe it was the audacity of the man, or a mere curiosity to see this far-famed Philip, but he said gently: “My orders, señor, are to deliver these letters into his Majesty’s own hands.”
+
+===Chinese===
+
+足足等了半个钟头，那仆役才回来，领来一位长袍曳地、脸刮得精光的秘书，正目光锐利地打量博瓦莱。“您就是吉斯骑士？”他用法语问道。
+
+尼古拉斯爵士正悠着他的金香丸盒。以他对吉斯一门的了解，这家人断不至于为一个区区刀笔吏起身离座。他庄重地颔首为礼。
+
+“您带有呈递陛下的信函？”秘书追问。
+
+博瓦莱再度躬身，自知给人留下的印象不坏。心里却在嘀咕：“上帝知道，咱们的女王陛下跟前使唤的，可都比这号人血统高贵！”他嗅暴发户的鼻子一向灵光。
+
+那秘书也躬身还礼，伸出手来。“我自会将信呈交陛下，先生。”
+
+一听这话，博瓦莱把两道黑眉毛微微一挑。或许是觉得这样做更合戏路，或许是嫌这厮胆子忒大，又或许不过是想亲眼见一见这位名闻遐迩的腓力，总之他温言道：“我的指令是，先生，这些信件须得呈进陛下的御手亲接。”
+
+===Original===
+
+The secretary bowed again. “All goes very well,” thought Beauvallet, watching him like a lynx, in spite of his careless demeanour.
+
+“Follow me, señor, if you please,” said the secretary, and led the way up the stairs to a long gallery above.
+
+Down a labyrinth of corridors they seemed to walk, until they came to a curtained doorway. Beauvallet went through into a severely furnished chamber, and was left there to wait again.
+
+More martyrdoms hung on the walls. Sir Nicholas grimaced at them, and deplored his Catholic Majesty’s taste. Another half-hour passed; King Philip was in no hurry, it seemed. Sir Nicholas looked out of the window on to a paved court, and yawned from time to time.
+
+Back came the secretary at last. “His Majesty will receive you, señor,” he said, and gave back the Chevalier’s credentials into his keeping. “This way, if you please.” He held back the curtain for Beauvallet to pass out, and led him across the corridor to double doors. These opened at his scratch upon the solid panels; Sir Nicholas found himself in an antechamber where two men sat writing at a table, and two guards stood beside the doors. He followed the secretary across the room to a curtained archway; the curtain was swung back by a guard there, and the secretary went through. “The Chevalier de Guise, sire,” he said, bowing very low, and drew back a little against the wall.
+
+===Chinese===
+
+秘书又躬了一躬。“一切顺遂得很，”博瓦莱心想；他外表一派漫不经心，暗地里却如山猫般盯死了此人。
+
+“请随我来，先生，”秘书说着，在前引路，登上楼梯，来到楼上一条长廊。
+
+两人仿佛穿行在一座迷宫般的回廊里，最后走到一挂着帷幔的门前。博瓦莱迈进一间陈设简朴得近乎冷峻的屋子，又被留在那儿等候。
+
+墙上挂的还是殉难图。尼古拉斯爵士朝它们做了个鬼脸，为他那位天主教陛下的品味暗暗叫屈。又过去了半个钟头；腓力国王看样子并不着急。尼古拉斯爵士望着窗外一方石板铺就的庭院，不时打个呵欠。
+
+秘书终于回来了。“陛下准许觐见，先生，”他说着，把骑士的文牒交还本人保管。“这边请。”他替博瓦莱撩起帷幔请他出去，领着他穿过走廊，来到一对双扇门前。他在厚实的门板上叩了叩，门应声而开；尼古拉斯爵士发觉自己置身于一间前厅，两个男人正坐在一张桌前书写，两名卫兵侍立门侧。他跟着秘书穿过屋子，来到一道挂着帷幔的拱门前；那儿的卫兵把帷幔掀开，秘书走了进去。“吉斯骑士觐见，陛下，”他说，深深一躬，退后一点，靠墙站定。
+
+===Original===
+
+Sir Nicholas came coolly in, paused a moment as the curtain fell back into place behind him, and in one swift glance noted the contents of this bare, cell-like apartment. There was little enough to note. A chest, an escritoire, a priest by the window, a table in the middle of the room, and behind it, seated in a high-backed chair with arms, with his foot upon a velvet stool, a pallid man with sparse yellow locks, flecked with grey; and a yellow beard, scant as his meagre thatch; and hooded eyes, sombre and vulturine under the puckered lids.
+
+Sir Nicholas sank gracefully down on to his knee; the plumes in his hat swept the ground before him. “God’s my life!” was his irrepressible thought. “The two of us in one small room, and he does not know it!”
+
+“The Chevalier de Guise,” repeated Philip in a slow, harsh voice. “We bid you welcome, señor.”
+
+But there was no kindliness in the expressionless tone, nor any life in those dull eyes. “There would be less kindliness if he knew how he bade Nick Beauvallet welcome,” thought Sir Nicholas, as he rose to his feet.
+
+Philip, sitting so still in his chair, seemed to study him for a moment. It was tense, that moment, fraught with peril. Sir Nicholas stood calmly under the scrutiny; they were not to know how ready to be out was the sword at his side. The moment passed. “You have letters for us,” said the slow voice.
+
+===Chinese===
+
+尼古拉斯爵士从容走进去，待身后的帷幔重新合拢，他略停了一停，眼光飞快一扫，把这间囚室般光秃秃的屋子里的一切收在眼底。实在也没什么可收的。一口箱子，一张写字台，窗边一个教士，屋子正中一张桌子，桌后一把带扶手的高背椅里坐着一个人，一只脚踏在天鹅绒脚凳上——是个面色苍白的人，头上稀疏的黄头发斑驳掺灰；一部黄胡子，同那片贫瘠的头顶毛一样稀少；眼皮松弛耷拉着，罩住底下那双阴沉的、秃鹫般的眼睛。
+
+尼古拉斯爵士姿势优雅地屈膝跪下，帽上的羽翎在他身前扫过地面。“上帝在上！”这是他按捺不住的心声。“咱们两个同处一间小屋，他竟浑然不知！”
+
+“吉斯骑士，”腓力用一种缓慢、粗厉的嗓音重复道。“我们欢迎你，先生。”
+
+可那没有起伏的声调里听不出半点善意，那双呆滞的眼里也没有半分生气。“他若是知道自己是怎样迎候尼克·博瓦莱的，这点善意还要打个折扣呢，”尼古拉斯爵士起身时想道。
+
+腓力纹丝不动地坐在椅中，似乎端详了他片刻。那一刻好生吃紧，凶险四伏。尼古拉斯爵士在对方的审视下安然站立；他们无从知道，他身侧那柄剑随时都巴不得出鞘。那一刻过去了。“你带有呈给我们的信件，”那缓慢的嗓音说。
+
+===Original===
+
+Beauvallet brought the silken packet out from the breast of his doublet, came to the table, knelt again, and so offered it.
+
+The King’s hand touched his as he took the packet; the fingers felt cold and slightly damp. He gave the packet to the secretary, and made a movement to Beauvallet to rise. “Your first visit to Spain, señor?”
+
+“My first, sire.”
+
+Philip inclined his head. The secretary had slit the silken wrapper, and now spread crackling sheets before his master. Philip’s eyes travelled slowly over the first page, but never changed in their lacklustre expression. “I see you are cousin to the Duc de Guise, señor,” he remarked, and pushed the sheets away from him on the table’s polished surface. “We will look over these matters, and have an answer for you in a week or so.” Haste was a word not in his Majesty’s vocabulary. He spoke to the secretary. “Vasquez, if Don Diaz de Losa is in the palace you will send to fetch him.” He brought his gaze back to Beauvallet. “Don Diaz will look to your entertainment, señor. Your lodging?”
+
+===Chinese===
+
+博瓦莱从紧身上衣的怀里取出那个丝绸小包，走到桌前，再度跪下，双手呈上。
+
+国王接包时，手指触到了他的手；那手指摸上去冰凉，还微微带着潮气。他把包递给秘书，朝博瓦莱做了个示意起身的手势。“你是头一回来西班牙吧，先生？”
+
+“头一回，陛下。”
+
+腓力点了点头。秘书已经裁开丝绸封套，这时把几张窸窣作响的信纸在主人面前摊开。腓力的目光在第一页上缓缓移过，那黯淡无光的表情却没有丝毫变化。“我知道了，你是吉斯公爵的表亲，先生，”他说罢，把那几张纸从自己面前推开，推在光可鉴人的桌面上。“这些事务我们会过目，一星期左右给你答复。”“仓促”一词，原不在陛下的词汇里。他吩咐秘书：“巴斯克斯，唐·迪亚斯·德·洛萨（Don Diaz de Losa）若在宫中，派人去把他请来。”他把目光移回博瓦莱身上。“唐·迪亚斯会照应你的游乐接待，先生。你下榻何处？”
+
+===Original===
+
+Beauvallet gave the name of his inn. Philip seemed to consider it. “Yes, it is best,” he said. “You are not here officially.”
+
+“I give out, sire, that I am travelling for my pleasure.”
+
+“That is well,” said Philip. “You will contrive to pass the time pleasantly, I trust. Madrid has much to show.”
+
+“I have promised myself a ride out to see the great Escorial, sire,” said Sir Nicholas, assuming reverential tones.
+
+Some spark of life entered Philip’s eyes, enthusiasm into his dead voice. He began to talk of his vast palace, nearing its completion, he said. He talked as one absorbed in his theme, as in a holy matter, and was still talking when Matteo de Vasquez came back into the room. He was accompanied by a stately gentleman of middle years, dressed very magnificently, in contrast to the black-garbed King.
+
+The brief enthusiasm left Philip. He presented Don Diaz de Losa, and consigned the Chevalier to his care. In the wake of this nobleman Beauvallet bowed himself out of the King’s cabinet.
+
+===Chinese===
+
+博瓦莱报了客栈的名号。腓力似乎掂量了一下。“嗯，这样最好，”他说。“你此行并非官方身份。”
+
+“我对外只说，陛下，自己是出来游历散心的。”
+
+“那很好，”腓力说。“我相信你能把日子打发得惬意。马德里颇有些可观的东西。”
+
+“我还一心打算骑马去看看伟大的埃斯科里亚尔（Escorial）呢，陛下，”尼古拉斯爵士说，语气里装出一片敬慕。
+
+腓力的眼里迸出些许生气的火花，死气沉沉的嗓音里也添了热忱。他开始谈起他那座宏大的宫殿——他说，行将落成了。他谈得如痴如醉，仿佛谈的是一桩神圣的事业，一直谈到马特奥·德·巴斯克斯（Matteo de Vasquez）回到屋里还在谈。同来的还有一位气度庄重的中年贵绅，衣着极尽华美，与一身黑衣的国王恰成对照。
+
+那阵短暂的热忱从腓力身上退了下去。他引见了唐·迪亚斯·德·洛萨，把骑士托付给他照管。博瓦莱随着这位贵人身后，一躬到底，退出了国王的私人书斋。
+
+===Original===
+
+It seemed that Don Diaz was in the King’s confidence, for he asked none but the most trivial questions. He had a grave Castilian courtesy, and begged that the Chevalier would call on him for any needs he might have. He escorted him through the corridors to a gallery, where a fair sprinkling of gentlemen were gathered, and presented him punctiliously to all who were present. The Chevalier was a gentleman from the French Court, travelling to enlarge his knowledge of the world. Thus Beauvallet was sponsored into society. Don Diaz requested his company at a party at his house that evening, Beauvallet accepted without hesitation. He stayed some while in the gallery talking to these grandees of Spain, and presently took his leave. Don Diaz went with him to the hall, and they parted with great politeness.
+
+Joshua was anxiously awaiting his master’s return, and heaved a large sigh of relief upon seeing him come in, Sir Nicholas flung himself into a chair. “God’s Death, what a court!” he said. Then he began to laugh. “What a king! what a graven king! If one had but whispered *El Beauvallet* in his ear! Only to see him start!”
+
+===Chinese===
+
+唐·迪亚斯看来深得国王信任，因为除了一些最无关痛痒的问题，他一概不问。他有一副卡斯蒂利亚人持重讲礼的做派，恳请骑士但凡有所需，尽管找他。他陪着博瓦莱穿过重重回廊，来到一条长廊，那里聚着为数可观的绅士们，他把来客一丝不苟地向在场诸人一一引见。这位骑士是法兰西宫廷来的一位绅士，出外游历以增广见闻。博瓦莱就这样被引荐进了当地的社交场。唐·迪亚斯邀请他当晚光临自己府上的聚会作陪，博瓦莱毫不迟疑地应承了。他在长廊里盘桓了一阵，同这些西班牙的显贵们谈笑，随后告辞。唐·迪亚斯送他到大厅，两人礼数周全地道了别。
+
+约书亚正焦急地候着主人回来，一见他进门，长长地舒了一口气。尼古拉斯爵士一屁股跌进椅子里。“上帝之死啊，好一座宫廷！”他说。随即他放声大笑。“好一个国王！好一尊刻出来似的国王！方才要是有人在他耳边悄声说一句*埃尔·博瓦莱*！单瞧他惊跳那一下也值了！”
+
+===Original===
+
+“God forbid!” said Joshua devoutly. “Hey, but this likes me not at all!” He looked anxiously. “How long do we remain, master?”
+
+“Who knows? What a tale for Drake! God send I win through to tell it him!”
+
+“God send so indeed, sir,” said Joshua glumly.
+
+“Comfort you, knave: in three short weeks the *Venture* will cruise off that smuggling port we wot of, and every night she will creep in towards the coast, and watch for my signal.”
+
+===Chinese===
+
+“千万使不得，上帝拦住才好！”约书亚虔诚地说。“嘿，可这桩事我一点儿也不喜欢！”他一脸愁容。“咱们还要待多久，主子？”
+
+“谁知道？这可是讲给德雷克听的好故事！上帝保佑我能活着回去讲给他听！”
+
+“上帝保佑如此才好，先生，”约书亚阴郁地说。
+
+“宽心吧，小子：再过短短三个星期，*冒险号*就会巡弋到咱们知道的那个走私港外海，每夜悄悄贴近海岸，守望我的信号。”
+
+===Original===
+
+“What use if you be clapped up?” said Joshua rather tartly.
+
+“I shall win free, don’t doubt it. Hearken, my man, a moment! This plot grows thicker still, and there are pitfalls. If I should fall into one.﻿ ﻿…” He paused, and sniffed at his pomander, eyes narrowed and meditative. “Ay. If I be taken, Joshua, remove on the instant from this place, with all my traps. Go look for an obscure tavern against our needs. I shall then know where to find you. When you hear of my death﻿—or if I come not inside ten days﻿—make all speed to that port, and signal with a lantern after dark, as you know how. That’s in case of need. Trust yet awhile in Beauvallet’s luck. Go now, and nose me out the house of Don Diaz de Losa. I visit there this evening. If you can get news of Don Manuel de Rada, call me your debtor.”
+
+“A plague on all women!” Joshua said. But he said it on the other side of the door.
+
+===Chinese===
+
+“您要是给关押起来了，那还有什么用？”约书亚的话音里带上了几分尖刻。
+
+“我会脱身的，别瞎疑心。听着，伙计，就一句！这出戏越编越复杂，处处是陷阱。万一我掉进一个去……”他顿了顿，嗅了嗅香丸盒，眯起眼睛沉吟。“是了。我若是被拿了，约书亚，你即刻撤离此地，带上我全部的行囊。去找一家不起眼的小客栈，以备咱们不时之需。我自然就知道上哪儿寻你。你若听闻我的死讯——或是十天内我不见人影——即刻兼程赶往那处港口，入夜后打灯发信号，那套手法你是会的。这是以防万一。再信一阵子博瓦莱的运气。去吧，替我嗅出唐·迪亚斯·德·洛萨的宅子在哪儿。今晚我要登门造访。你要能打听到唐·曼努埃尔·德·拉达的消息，就算我欠你一份情。”
+
+“女人都是祸水！”约书亚说。只是这话，他是走出门外才说的。
+
+===Original===
+
+Don Diaz de Losa’s apartments were crowded when Beauvallet arrived that evening. There was dicing going forward in one room, where a great many young caballeros were gathered, but the function seemed to have more the nature of a cold reception. Magnificent gentlemen strolled from group to group; there were ladies amongst them, not so discreet as had been the ladies of Spain in a bygone age. Serving men in the de Losa livery, each one bearing his master’s cognizance offered refreshments on heavy silver trays to the guests. There was wine in glasses of Venetian ware: Valdepeñas from Morena, red wine of Vinaroz and Benicarlo; Manzanilla, lightest of sherris-wines from San Lucar. With these went sweetmeats and fruit: Asturian pomegranates and grapes from Malaga, but other refreshment there was none. To an English taste this might seem meagre, to be sure, in the face of so much ostentatious display. Don Diaz’s house had carpets to tread upon, chairs lined with cut velvet, candelabras of wrought silver, a Toledo clock of rare design, hangings of silk and tapestry, but it did not seem to be the Spanish custom to entertain guests with banquets, as would have been done in kindlier England.
+
+There was an oppressive grandeur over all, as though each man, were mindful of his high degree, and the canons of polite behaviour. No voice was raised lightheartedly; all talk was measured and punctilious, so that Beauvallet’s laugh sounded strangely in this sedate gathering, and men turned their heads to see whence came the carefree sound.
+
+===Chinese===
+
+当晚博瓦莱到时，唐·迪亚斯·德·洛萨的府上已是宾客盈门。一间屋里正开着骰局，聚着一大群年轻的西班牙绅士，只是这场合瞧着，倒更像一场冷冷清清的招待会。衣饰华贵的绅士们在人群间来回踱步；其中也有女眷，不似旧年月里西班牙的闺秀们那般矜持端谨。身穿洛萨家号衣的仆役，个个佩着家主的徽记，捧着沉重的银托盘向宾客奉上饮食。杯盏是威尼斯玻璃器，斟的是各色酒：莫雷纳来的瓦尔德佩尼亚斯，比纳罗兹和贝尼卡洛的红葡萄酒；还有曼萨尼利亚，圣卢卡尔出产的雪利酒中最清淡的一种。佐酒的是甜食和果品：阿斯图里亚斯的石榴、马拉加的葡萄，除此之外别无他物。在如此炫耀铺张的排场里，这份吃食落在英格兰人的口味上，未免显得寒酸。唐·迪亚斯府上有地毯可踩，有裁绒天鹅绒衬里的座椅，有银制的枝形烛台，有一座样式奇巧的托莱多钟，有丝绸和挂毯的帷饰，可拿宴席款待宾客，似乎不是西班牙人的风俗，不像较为好客的英格兰那样。
+
+满场笼罩着一种压人的雍容气度，仿佛人人都惦着自己的尊贵身份，惦着礼数规矩的条条框框。没有谁轻快地扬起嗓门；言谈皆有分寸、拘谨客气，以致博瓦莱的笑声在这肃静的聚会里显得格格不入，人们纷纷回头，要看这一串无所挂碍的声音从何而来。
+
+===Original===
+
+It had been provoked by a gentleman from Andalusia, to whom Don Diaz had made the Chevalier known. This Southerner had a gaiety lacking in the grave Castilians, or the proud Aragonese, and had cracked some joke for the Chevalier’s delectation. They stood chatting easily enough, so easily that Don Juan was moved to congratulate the Chevalier on the excellence of his Spanish. No doubt the señor had been in Spain before, or had at least Spanish friends?
+
+Beauvallet owned to a Spanish friend, and said that this one had enjoyed the acquaintance of Don Manuel de Rada y Sylva. Had he the name aright?
+
+“Ah, the late Governor of Santiago!” Don Juan said, and shook his head.
+
+===Chinese===
+
+引出这笑声的，是一位安达卢西亚（Andalusia）来的绅士，唐·迪亚斯已将骑士引见给他。这位南方人自有一股快活劲儿，是持重的卡斯蒂利亚人和倨傲的阿拉贡人所欠缺的，方才还说了句笑话给骑士佐兴。两人站着闲谈，谈得够随和了，随和得让这位唐·胡安忍不住夸赞骑士的西班牙语说得地道。这位先生想必来过西班牙，或者至少，总交着几位西班牙朋友吧？
+
+博瓦莱承认有这么一位西班牙朋友，又说这一位与唐·曼努埃尔·德·拉达-席尔瓦有过一段交往。这名字他没记错吧？
+
+“啊，圣地亚哥的那位前任总督！”唐·胡安说着摇了摇头。
+
+===Original===
+
+The golden pomander was held to the Chevalier’s nose. Over it his eyes were watchful. “I had thought to present myself to him,” Beauvallet said.
+
+“You have not heard, señor: Don Manuel is dead these three months. A strange tale!”
+
+“Dead!” Beauvallet said. “How is that?”
+
+“The West Indian climate, señor. Treacherous! ah, but treacherous! But there was more to it: a tale to take one’s breath away!”
+
+“But let me hear it, señor, of your kindness!”
+
+===Chinese===
+
+金香丸盒举到了骑士的鼻端。目光在盒子上方警惕地观望着。“我本想登门拜会他的，”博瓦莱说。
+
+“您还不知道吧，先生：唐·曼努埃尔已经过世三个月了。说来是一桩奇事！”
+
+“过世了！”博瓦莱说。“这是怎么回事？”
+
+“西印度的气候闹的，先生。凶险哪！唉，真是凶险！可这事还有下文：那故事能叫人屏住呼吸！”
+
+“那就请先生行个好，讲给我听吧！”
+
+===Original===
+
+The Southerner spread out his hands. “Have you in France heard of a certain English pirate? One named El Beauvallet?”
+
+“Assuredly!” Sir Nicholas’ eyes danced. “Who has not heard of him? The Scourge of Spain I have heard him called. Am I right?”
+
+“Very right, señor. Alas! They say the man uses witchcraft.” Don Juan crossed himself, and was swiftly imitated. Sir Nicholas’ black lashes hid the laughter in his downcast eyes. When he raised them again they were grave, if you could discount the merriness that must always lurk at the back of them. Don Juan, absorbed in his tale, did not notice it. “He sacked and sank the ship that bore Don Manuel home, and﻿—you will scarce credit it﻿—took Don Manuel and his daughter aboard his own vessel.”
+
+“So!” Beauvallet raised politely surprised eyebrows. “But wherefor?”
+
+===Chinese===
+
+这位南方人摊开了双手。“你们法兰西可听说过一个英格兰海盗？一个名叫埃尔·博瓦莱的？”
+
+“那还用说！”尼古拉斯爵士的眼里闪着光。“谁没听说过他？我听人管他叫‘西班牙之祸’。我叫得对吗？”
+
+“对极了，先生。唉！他们说那人会使妖法。”唐·胡安画了个十字，旁边的人也立刻跟着画。尼古拉斯爵士垂下的眼睛里藏着的笑意，被黑睫毛遮了个严实。待他再抬起眼时，那双眼已是一派庄重——倘若你肯把那总归潜伏在眼底的一点快活劲儿撇去不算的话。唐·胡安讲得入神，没有留意这些。“他抢掠一空又击沉了载唐·曼努埃尔回国的船，还——您几乎不会相信——把唐·曼努埃尔和他的女儿掳上了他自己的船。”
+
+“原来如此！”博瓦莱恭恭敬敬地扬起吃惊的眉毛。“可这是图什么？”
+
+===Original===
+
+“Who shall say, señor? A mad whim one would suppose, for one can hardly credit such a man with chivalrous intent. They say he is mad, who have had traffic with him. But he had the effrontery, señor, to put into a port of Spain, and there to set Don Manuel ashore!”
+
+“You astonish me, señor,” said Sir Nicholas. “I suppose he bore off the daughter to England, this famous freebooter?”
+
+“One might have expected it, but no. Doña Dominica took no hurt, though her father died soon after his landing. She is under the guardianship of her good aunt, Doña Beatrice de Carvalho.”
+
+“Thank you for that information,” thought Sir Nicholas, and made a mental note of the name. Aloud he said: “But this is a wonder that you recount, señor! To escape unhurt from the clutches of so desperate a villain as this Beauvallet!” His shoulders shook ever so slightly.
+
+===Chinese===
+
+“谁说得上来呢，先生？照理说是一时兴起的疯念，因为很难相信这种人也怀什么骑士心肠。同他打过交道的人都说，他是个疯子。可他竟有那份厚脸皮，先生，把船开进了西班牙的一处港口，就在那儿放唐·曼努埃尔上了岸！”
+
+“您真叫我吃惊，先生，”尼古拉斯爵士说。“我猜，这位大名鼎鼎的海盗把那位女儿掳回英格兰去了吧？”
+
+“照说本该如此，可并没有。多米尼卡小姐安然无恙，只是她父亲上岸后不久便死了。她如今由她的好姑母贝阿特丽丝·德·卡瓦略（Doña Beatrice de Carvalho）监护着。”
+
+“多谢您这一番见告，”尼古拉斯爵士心想，把那名字牢牢记在心里。嘴上却说：“您讲的这事可真是一桩奇闻哪，先生！竟从这样一个穷凶极恶的恶棍、这个博瓦莱的爪子里全身而退！”他的肩膀极轻微地耸动了一下。
+
+===Original===
+
+A gentleman standing close to them turned his head and looked keenly. He bowed to Don Juan, and again to the Chevalier. “Your pardon, señor, but you spoke a certain name. Has that freebooter been taken at last?”
+
+Don Juan made the introduction, but it was Beauvallet who answered. “Nay, nay, señor! Surely he bears a charmed life? I have heard men say so.”
+
+“As to that, we shall see, señor,” said the newcomer. “You have set eyes on him, maybe?”
+
+“I have seen him, yes,” Sir Nicholas answered. The long fingers that swung his pomander gently to and fro never quivered. “In Paris, where he sometimes visits.”
+
+===Chinese===
+
+站在他们近旁的一位绅士回过头来，目光锐利地望了过来。他先向唐·胡安一躬，又向骑士一躬。“得罪了，先生，方才您说起了一个名字。那个海盗终于落网了吗？”
+
+唐·胡安替两人通了姓名，答话的却是博瓦莱。“没有的事，没有的事，先生！他想必是有神明护体、刀枪不入的吧？我可听人这么说过。”
+
+“这个嘛，咱们走着瞧，先生，”那位新来的人说。“您见过他，或许？”
+
+“见过，确实见过，”尼古拉斯爵士答道。悠着香丸盒轻轻来回晃动的修长手指，一丝儿也不曾颤动。“在巴黎，他有时到那边走动。”
+
+===Original===
+
+Don Juan displayed a lively curiosity. “Is it so indeed? And is he as mad as they say? They tell us, who have had dealings with him, that he is a man with black hair who laughs.”
+
+White teeth gleamed for a moment. “Yes, he laughs, señor,” said Sir Nicholas. A chuckle came, they little knew how audacious. “I dare swear if he stood in this room surrounded by his enemies at this moment, he would still laugh. It is a habit with him.”
+
+“One hardly credits it, señor,” the stately gentleman replied. “There would very soon be an end to his laughter.” He bowed slightly, and passed on.
+
+===Chinese===
+
+唐·胡安显出一副活泛的好奇。“当真如此？他也像他们说的那样疯吗？同他打过交道的人告诉我们，那是个黑头发的、爱笑的男人。”
+
+一口白牙闪了一闪。“是啊，他爱笑，先生，”尼古拉斯爵士说。一声轻笑逸出，他们哪里知道这一笑有多大胆。“我敢起誓，他此刻哪怕站在这间屋里、四面围满了仇敌，也照样会笑。这是他的老习惯了。”
+
+“这可叫人难以相信，先生，”那位气度庄重的绅士答道。“他那笑声，很快就会有个了断的。”他微微一躬，径自走开了。
+
+===Original===
+
+Don Diaz came up at that moment, and laid his hand on Beauvallet’s arm. “I have been searching for you, Chevalier. I would present you to a countryman of yours: your ambassador, M. de Lauvinière.”
+
+Not by the flicker of an eyelash did Beauvallet betray how unwelcome this courtesy was to him. Danger crouched before him; he went smiling towards it: Beauvallet’s way!
+
+Don Diaz led him across the room, and spoke in a soft undertone. “It is judged best, señor, that no secret should be made of your visit to Madrid. M. de Lauvinière might then suspect. I need not warn you to be on your guard with him. There he stands, near the door.”
+
+The Frenchman was a man with grey hair and a hook nose. His eyes were deep-set, and he looked piercingly. Upon Don Diaz’s presentation of the Chevalier he bowed, and looked with a keenness that probed deep. “A cousin of the Duc de Guise?” he said. “I do not think.﻿ ﻿…” He frowned a little, and his eyes never wavered from Beauvallet’s face. “But I claim the very slightest acquaintance with the Guises.”
+
+===Chinese===
+
+唐·迪亚斯这时走了过来，一只手搭上博瓦莱的手臂。“我正四处找您呢，骑士。我想把您引见给一位您的同胞：贵国大使，德·洛维尼埃尔先生（M. de Lauvinière）。”
+
+这份好意有多么不受欢迎，博瓦莱连睫毛都没颤一下地遮掩了过去。危险蹲伏在他面前；他含笑向它走去：博瓦莱的做派！
+
+唐·迪亚斯领他穿过屋子，压低嗓音柔声道：“上头斟酌下来，先生，您此番来马德里，以不故作隐秘为宜。否则德·洛维尼埃尔先生便要起疑了。用不着我提醒您对他多加提防。他就在那儿站着，靠近门边。”
+
+那法国人灰头发，鹰钩鼻。一双眼睛深陷，看人时目光逼人。唐·迪亚斯引见骑士时，他躬了躬身，随即用一种直往深处钻探的锐利打量来客。“吉斯公爵的表亲？”他说。“我怎么想不起……”他微微皱眉，目光死死钉在博瓦莱脸上，片刻不移。“不过，同吉斯一家，我也就攀得上一星半点的交情。”
+
+===Original===
+
+Therein lay a certain safeguard, thought Beauvallet. It was not to be expected that a member of the Court party would be on terms of friendship with the great Guise family.
+
+“I am a distant cousin of the Duc’s, monsieur,” said Sir Nicholas.
+
+“So?” De Lauvinière looked still more searchingly. “Of what branch of the family, monsieur, if one may ask?”
+
+It would not do to hesitate. “Of the junior branch, monsieur. The Duc is my cousin in the second degree.”
+
+===Chinese===
+
+这里面倒有一重保障，博瓦莱心想。宫廷党的人同权势煊赫的吉斯一家素无深交，原在意料之中。
+
+“我是公爵大人的一门远亲，先生，”尼古拉斯爵士说。
+
+“是吗？”德·洛维尼埃尔看得愈发仔细了。“是哪一房的，先生，可否请问？”
+
+迟疑不得。“幼支那一房，先生。论辈分，公爵是我的二等表亲。”
+
+===Original===
+
+“I have heard of you, monsieur,” the ambassador said. “I had thought you a younger man. Do you make a long stay in Madrid?”
+
+“Why no, monsieur, I believe not. I have a desire to visit Sevilla and Toledo.”
+
+“Ah yes, you should certainly journey south,” nodded de Lauvinière.
+
+===Chinese===
+
+“我听说过您，先生，”大使说。“我原以为您更年轻些。您打算在马德里久住吗？”
+
+“哦不，先生，我想不会。我倒有意去塞维利亚（Sevilla）和托莱多走走。”
+
+“啊，是的，您实在该往南边游一趟，”德·洛维尼埃尔点头道。
+
+===Original===
+
+A lady came up on the arm of her husband to claim his attention. Beauvallet drew back thankfully. Had he been vouchsafed a glimpse of a postscript added to de Lauvinière’s letter home, and despatched upon the morrow, it might have shaken his nerve.
+
+“*I should be glad*,” wrote his excellency, “*if you would discover what age man is the Chevalier Claude de Guise, cousin to the present Duc. Let me have what news you can hear of him, in especial of what like he is, of what height, and of what lineaments. Your assured friend, Henri de Lauvinière.*”
+
+===Chinese===
+
+一位夫人挽着丈夫的手臂走上前来，劳他分神照应。博瓦莱感激地退开了。倘若上天容他看上一眼德·洛维尼埃尔次日发往国内的信上添的那段附言，他的胆色说不定也要为之动摇。
+
+“*倘蒙查明*，”阁下大人写道，“*当今公爵的表亲、那位克洛德·德·吉斯骑士（Chevalier Claude de Guise）年岁几何，我将不胜欣慰。凡您能探得的消息，望一并见告，尤其是他生得何等品貌、身量几许、五官何似。您可靠的朋友，亨利·德·洛维尼埃尔。*”
+
 ## X / 第十章
 
 ===Original===
@@ -6530,340 +6298,6 @@ He went out, close-guarded, but his voice echoed still in Dominica’s ears: “
 
 他被重重看守着走了出去，可他的声音还在多米尼卡耳边回响：“往后日子里的那些约会，是笃定要一一践约的……笃定要一一践约的。”
 
-## XIX / 第十九章
-
-===Original===
-Outside the wall that enclosed the Governor’s garden Joshua waited, safe in the shadows. He had a coil of rope in his hand, and had hitched his dagger round so that he might easily come at it. He shivered from time to time, started at small noises, and was finely scared by a marauding black cat. Recovering from this fright he watched the cat slink off, and was moved to shake his fist at it. “What, you doxy! You’ll creep up to give me a fright, will you? You may thank my need for quiet that I do not spit you on the end of my knife.” The cat disappeared over the wall. “Ay, over you go, featly as you please, upon your naughty business,” said Joshua bitterly. “If a man might get over that wall so easily I should be the better pleased.” He set himself to listen again, but could hear only the rustle of the light wind through the trees. “Can he make it?” muttered Joshua. “I do not doubt, no, but I confess I shall be the more at ease when I see you safe beside me, master. Ha, what’s this?”
-
-He listened intently, heard the sound of voices on the other side, but could not catch what was said. A door slammed, he heard the gravel scrunch under a heavy boot, a sound as of a grounded halberd, and a murmur of voices.
-
-Dismay consumed him; he was in a fret to be gone from his post, to be up and doing, at least to know more. If Sir Nicholas had broken free he could never escape this way, with men posted in the garden. And how to warn him? Joshua wrung his hands in impotent despair. “God’s me, God’s me, this is to ruin all! I am in no doubt now that you have broken free, master, but why so slow? Ah, why, why? You will walk into this trap. This is not Mad Nick’s way to let others be before him. What mischance? Trapped, trapped!” He looked right and left. “To warn you—think, Joshua, think! I am no loose-living cat to go jumping walls.” He bit his nails in a frenzy, glanced up at the wall, shook his head hopelessly. “Naught to do but to wait. But if he hath broken loose what makes he there? Will he fall upon these men in the garden? What, weaponless to pit his strength against I know not how many men with pikes? And here stand I mammering! Nor dare do else!”
-
-He stood still, listening, sweating, dreading at once the sound of a capture in the garden, and the approach of some loiterer, or, worse, a guard in the street.
-
-===Chinese===
-约书亚守在兵营总督花园的围墙外，藏身暗影里，安全无虞。他手中提着一卷绳索，又把匕首挪到随手可及的位置。他不时打个寒噤，一点细碎声响都叫他惊跳，一只夜游的黑猫更是把他结结实实吓了一大跳。这阵惊魂稍定，他瞧着那猫溜开去，忍不住朝它挥了挥拳头。“怎么，你这贱蹄子！偷偷摸到我跟前来吓我，是吧？全亏我眼下非安静不可，才没把你串上我的刀尖。”那猫翻墙没了影。“嗬，你倒是过去了，要多利索有多利索，去干你那桩不良勾当，”约书亚恨恨地说。“人要是也能这么容易翻过那堵墙，我才高兴呢。”他又凝神听去，却只听得轻风穿过树梢的沙沙声。“他过得去么？”约书亚喃喃自语。“我不怀疑，不，可我承认，等见您平平安安到了我身边，我这颗心才能落回肚里，主人。哈，这是什么？”
-
-他凝神细听，听见墙那边有人语声，却听不清说的什么。一扇门砰地关上，他听见沉重的靴子踩得砾石咯吱作响，又有戟柄顿地的一声闷响，还有一阵嘈杂的低语。
-
-惊惶把他整个吞没了；他焦躁难耐，只想离开这个位置，想动起来做点什么，至少也再多探得些消息。尼古拉斯爵士若是已经脱身，花园里既派了人把守，他就绝无可能从这条路逃出去。可怎么示警呢？约书亚搓着双手，徒然绝望。“老天爷，老天爷，这下全完了！主人您脱了身，这我如今再不怀疑了，可为什么这样慢？啊，为什么，为什么？您要一头撞进这圈套里去了。疯子尼克可从来不是任凭旁人抢在前头的做派。出了什么岔子？中了圈套，中了圈套！”他左顾右盼。“要给您报信——想啊，约书亚，想啊！我又不是那只浪荡猫，说翻墙就能翻墙。”他狂乱地咬着指甲，抬眼望了望那堵墙，绝望地摇头。“没法子，只有等。可他若是脱了身，在那边磨蹭什么？他要扑向花园里那些人么？什么，赤手空拳，去同不知多少持长矛的人较劲？我倒站在这儿干着急！偏又不敢轻举妄动！”
-
-他一动不动地站着，听着，冒着汗，一面怕花园里传来被拿住的动静，一面怕街上有什么游荡的人走近，更怕来的是巡兵。
-
-===Original===
-He stiffened suddenly, and peered into the darkness. A light step sounded, approaching fast. He began to walk away down the street, as though bound upon some errand.
-
-The footsteps were coming closer, rapidly overhauling him. He stole a hand to his dagger, and went steadily on his way. If this was a guard he was coming on his death.
-
-He was overtaken, felt a grip on his shoulder, and spun round, dagger out. A hand caught his wrist in midair, and held it clamped hard. “Death on thy soul, Joshua! learn to know your master!” hissed Sir Nicholas.
-
-Joshua almost fell to his knees. “Master! Safe! safe!” he whispered ecstatically.
-
-“Of course I am safe, fat-wit. Put up that knife. A horse is all my need.”
-
-===Chinese===
-他猛地绷紧了身子，朝黑暗里张望。一阵轻快的脚步声传来，来得飞快。他迈开步子顺着街往前走去，仿佛身负什么差事。
-
-脚步声越来越近，飞快地追过他来。他悄悄把手挪到匕首上，脚下不慌不忙地继续走。来人若是个巡兵，那便是自己撞死路来了。
-
-他被人赶上，肩头一紧被人攥住，猛地旋身，匕首已然出鞘。一只手半空里扣住他的手腕，死死钳牢。“你这讨死的，约书亚！学着点，认认你的主人！”尼古拉斯爵士低声呵斥。
-
-约书亚险些跪倒。“主人！平安！平安无事了！”他狂喜地低语。
-
-“我自然平安，蠢脑子。收起那刀子。我如今就缺一匹马。”
-
-===Original===
-“Said I not so!” Joshua was moved to kiss his hand. “Said I, what will be my master’s cry? Why, what but Horses, Joshua! They are hard by, sir, saddled and ready.”
-
-“God ’ild you, then. Lead me to them. The hunt is up in good sooth, and we must win clear away tonight.” He gave a little chuckle. “A rare night’s work! Where’s my lady?”
-
-“Gone these four days, master, and that squirting ahead of her.” Joshua led him down a side-alley, walking fast. “I had speech with the noble lady, and bade her be of good cheer, and keep faith. Then I saw her leave Madrid with the old lady, and learned they were to waste no time upon the journey. I warrant I have been about the town a little! How came you out of that hold, master?”
-
-He was told, very briefly, and rubbed his hands over it. “Ay, that is the way it goes. Ho-ho, they have our measure now, if they had it not before! But I submit, master that we have to consider a little. Having lost their prisoner what will they do?”
-
-===Chinese===
-“我不是早说了么！”约书亚感动得直想去亲他的手。“我说过，我主人开口头一句喊的会是什么？嗐，除了‘马，约书亚！’还能有什么。就在近旁，老爷，鞍子都备好了，随时能走。”
-
-“那愿上帝赐福你。带我去。猎犬当真已经放出去了，咱们今夜非得远远脱身不可。”他轻笑了一声。“好一场漂亮的夜工！我的小姐呢？”
-
-“走了四天了，主人，那位老夫人还一路连催带赶呢。”约书亚引着他拐进一条小巷，脚下走得飞快。“我跟那位高贵的夫人说过话，嘱咐她宽心，守着信义。后来我看着她同老夫人离开马德里，又打听到她们一路上不肯耽搁。我敢说，这座城我可没少转悠！主人，您是怎么从那座牢里出来的？”
-
-尼古拉斯爵士三言两语把经过说了，约书亚听得直搓手。“嗬，事情就是这么个走势。嚯嚯，他们如今总算摸清咱们的底细了，若说从前还没摸清的话！不过依我之见，主人，咱们得略琢磨一下。丢了囚徒，他们接下来会怎么样？”
-
-===Original===
-“Send hotfoot to the Frontier, and the ports,” said Sir Nicholas.
-
-“True, master, and we take the Frontier road as far as Burgos.” He shook his head. “Still very barful. But we will not be amort. We have the start of them, and they will not look for us at Vasconosa. Tarry here awhile, sir. No need to show yourself.” He had stopped at a street turning. “I go to fetch the horses.”
-
-He was back soon with two fine jennets, each with a light pack strapped to the saddle.
-
-“Boots, man!” said Sir Nicholas. “Have you my sword safe?”
-
-“Never doubt me, sir!” said Joshua complacently, unbuckling a pack. “Your boots are at hand. I have thought of everything. I am not one to be bestraught by disaster.” He unearthed a pair of top-boots, caught up the shoon Sir Nicholas had kicked off, and stowed them away.
-
-The long boots were pulled on, the spurs swiftly fastened. Sir Nicholas vaulted lightly into the saddle. “On then, my Joshua!” He laughed, and Joshua saw that his eyes were alight. “A race for life this time!” he said, wheeled about, and drove in his heels.
-
-===Chinese===
-“火速派人去边境，还有各个港口。”尼古拉斯爵士说。
-
-“说得是，主人，咱们就走边境官道，先赶到布尔戈斯再说。”他摇了摇头。“还是棘手得很。可咱们也不必垂头丧气。咱们抢在他们前头，他们怎么也想不到去瓦斯科诺萨寻咱们。您在这儿稍待片刻，老爷，用不着露面。”他已在一处街角站住。“我去牵马。”
-
-不多时他便牵了两匹上好的西班牙小马回来，鞍上各捆着一只轻便的行囊。
-
-“靴子呢，伙计！”尼古拉斯爵士说。“我的剑你妥当收着没有？”
-
-“这您还不放心我，老爷！”约书亚扬扬自得地说，动手去解行囊。“您的靴子就在手边。我样样都想到了。我可不是那种一遭了难就方寸大乱的人。”他翻出一双长筒马靴，又拾起尼古拉斯爵士踢掉的那双便鞋，收拾妥当。
-
-长靴穿好，马刺飞快扣紧。尼古拉斯爵士轻身一纵上了鞍。“走吧，我的约书亚！”他放声而笑，约书亚看见他双目光彩灼灼。“这一回可是拿性命赛马了！”说罢他拨转马头，脚跟一磕马腹。
-
----
-
-===Original===
-The two sentries came panting back to the barracks, and to Cruza, feverishly awaiting them. “Gone, señor!” they gasped.
-
-“Fools! Dolts! He was in that coach!”
-
-“He was gone, señor.”
-
-Cruza fell back. “Holy Virgin, witchcraft!” He hurried in to where his superior waited. Don Cristobal, unbound now, shaken, but composed, received him with a questioning lift of the brows.
-
-===Chinese===
-两名哨兵气喘吁吁地奔回兵营，奔回焦灼等候他们的克鲁萨（Cruza）跟前。“人没了，先生！”他们喘着气说。
-
-“蠢材！笨蛋！他就在那辆马车里！”
-
-“人真没了，先生。”
-
-克鲁萨倒退一步。“圣母啊，这是妖术！”他疾步进去，到上官等候之处。唐·克里斯托瓦尔（Don Cristobal）此时已经解了绑，虽受惊不小，神色却已镇定，见他进来，疑问地扬了扬眉。
-
-===Original===
-“Señor, he was not in the coach when the guards came up with it. It is witchcraft, foul devil’s work!”
-
-Don Cristobal smiled contemptuously. “If you would say we have been finely tricked you speak nothing but the truth,” he said acidly. “Would he sit still in the coach to await capture? Turn out the guard!”
-
-Cruza shot an order to a goggle-eyed sergeant, waiting close by. “Señor, can it be that it is El Beauvallet indeed?”
-
-Don Cristobal slightly rubbed his bruised wrists. “He did me the honour of telling me so with his own lips,” he said. He moved to the table, and dipped a quill in the inkhorn. “One man to take this writing to Don Luis de Fermosa, to request him order out the alguazils to search the town. The prisoner cannot have gone far.”
-
-===Chinese===
-“先生，卫兵追上那辆马车时，里头根本没有他。这是妖术，是恶魔的邪法！”
-
-唐·克里斯托瓦尔轻蔑地一笑。“你若想说咱们叫人结结实实耍了一道，那倒是一句不假的实话，”他尖刻地说。“他难道会安坐车里等着被擒？集合卫队！”
-
-克鲁萨朝近旁一名瞪圆了眼的军士厉声传令。“先生，莫非当真是埃尔·博瓦莱？”
-
-唐·克里斯托瓦尔轻轻揉了揉腕上的瘀伤。“他倒是赏脸，亲口对我说了。”说着他走到桌前，把鹅毛笔往墨水瓶里一蘸。“派一个人把这文书送去给唐·路易斯·德·费尔莫萨（Don Luis de Fermosa），请他调集捕役，搜查全城。那囚徒走不远。”
-
-===Original===
-Cruza wrinkled his brow at that. “Señor, will he not make for the Frontier?”
-
-Don Cristobal dusted his paper with sand, and read it over before he answered. As he folded and sealed it he said calmly:—“He must procure a horse for that, Cruza, and we know that he has no money.” He gave the paper into his lieutenant’s hands, and turned to his valet. “A hat and a cloak, Juan.”
-
-The valet hurried away. Cruza ventured another question. “Señor, where do you go?”
-
-“To the Alcazar,” replied the Governor. “To learn his Majesty’s pleasure in this matter.”
-
-===Chinese===
-克鲁萨听了，皱起眉头。“先生，他难道不会奔边境去？”
-
-唐·克里斯托瓦尔往纸上撒了沙吸墨，通读一遍才作答。他一面把信折好封上，一面从容说道：“要去那儿，他就得先弄到一匹马，克鲁萨，而咱们知道他身无分文。”他把信交到副官手里，转向自己的侍仆。“拿帽子和斗篷来，胡安。”
-
-侍仆匆匆去了。克鲁萨壮着胆子再问一句。“先生，您上哪儿去？”
-
-“去阿尔卡萨王宫，”总督答道。“去听陛下对这件事的圣裁。”
-
-===Original===
-Access to Philip was at first denied him. The King was private in his closet, and would see no one. A word in the King’s valet’s ear produced the required effect. That privileged person went off in a hurry, and presently Don Cristobal was summoned to the presence.
-
-The news had been told Philip, but he displayed his habitual equanimity to Don Cristobal, deeply bowing before him. He let his apathetic gaze run over the Governor, but said nothing.
-
-“Sire”—Don Cristobal made the shortest work he could of it—“I have to inform your Majesty, to my shame, that my prisoner has escaped.”
-
-Philip folded his cool hands. “This is a very strange thing that you tell me, Don Cristobal.”
-
-The Governor flushed. “I do not know what to say, sire. I am myself overwhelmed.”
-
-===Chinese===
-起初他求见腓力被拒。国王独自待在书斋里，谁也不见。他在国王贴身侍仆耳边低语了一句，立见成效。那位有脸面的人物赶忙去了，不多时，唐·克里斯托瓦尔便蒙召入见。
-
-消息已经奏明了腓力，可对着深深躬身行礼的唐·克里斯托瓦尔，他只露出一贯的恬然神色。他任由那漠然的目光在总督身上扫过一遭，一言不发。
-
-“陛下，”唐·克里斯托瓦尔把话尽量说得简短，“臣怀着羞愧禀告陛下，臣的囚徒越狱了。”
-
-腓力交叠起他那双冰凉的手。“你告诉我的是一桩咄咄怪事啊，唐·克里斯托瓦尔。”
-
-总督涨红了脸。“臣不知该说什么才好，陛下。臣自己也心乱如麻。”
-
-===Original===
-“Compose yourself. When did the prisoner escape?”
-
-“Not an hour ago, sire. He overpowered the guard who brought his supper to him, stabbed the sentry without; by some means unknown to me slipped through the hands of two parties of guards who thought they had him trapped between them, and by means equally unknown to me reached my own chamber. I, entering and knowing nothing of the affair, was taken by surprise, sire.” His hand went involuntarily to the bruise on his chin. “The prisoner struck me down, sire, before I was aware, and when I came to myself I was gagged and bound upon the floor. The prisoner put on him my hat and cloak, my insignia of the Golden Fleece, my sword, and thus disguised, sire, went down to the coach that waited to take me to the house of a friend. My lieutenant, suspecting some mischief, sent after the coach hotfoot, but when the guards came up with it the prisoner had vanished.”
-
-Silence fell. The lids dropped over Philip’s eyes, hiding whatever chagrin or anger he might be feeling. After a pause he raised them again. It was characteristic of him that he chose to dwell upon one of the smaller points of the matter. “This would seem to show that he is El Beauvallet, by his own confession,” he said weightily.
-
-“Sire, the prisoner spoke his name out boldly to me. He said, sire, when he took my sword from me, that I might keep his in exchange, and boast that I was the only man who ever took aught from El Beauvallet against his will.”
-
-There was another pause. “He must be captured,” said the King at length, and struck a silver handbell at his side.
-
-===Chinese===
-“且请镇定。囚徒是何时逃脱的？”
-
-“不出一个钟头，陛下。他制服了给他送晚饭的看守，刺伤了外边的哨兵；又不知使了什么手段，从自以为已把他两头堵死的两队卫兵手心里滑了出去；又同样不知使了什么手段，闯进了臣自己的房间。臣进门时对这变故一无所知，猝然着了道儿，陛下。”他的手不由自主地摸向下巴上的瘀伤。“臣还没回过神来，那囚徒便一击把臣打倒，陛下；等臣苏醒过来，已被堵了嘴，捆倒在地板上。那囚徒穿上了臣的帽子和斗篷、臣的金羊毛勋章、臣的佩剑，就这样乔装改扮，陛下，下楼上了那辆本要送臣去一位友人府上的马车。臣的副官疑心有诈，火速派人追赶那辆马车，可等卫兵追上时，囚徒已经无影无踪。”
-
-屋内一阵沉默。腓力的眼睑垂了下来，遮住他心头无论是懊恼还是愠怒。停了片刻，他才重新抬起眼帘。他的脾性便是如此：偏偏拣定这件事里一桩细枝末节来盘算。“这么看来，此人自认是埃尔·博瓦莱了，这是他亲口招认的。”他郑重其事地说。
-
-“陛下，那囚徒对臣直言不讳地报出了自己的名号。他说，陛下，就在他夺去臣的佩剑时，说臣可以留下他的剑作为交换，还可夸口说，臣是唯一一个曾违背埃尔·博瓦莱的本意、从他手里拿走过东西的人。”
-
-又是一阵停顿。“必须将他缉拿归案。”国王终于开口，敲了敲手边的一只银铃。
-
-===Original===
-“Remembering, sire, that he has no money wherewith to buy him a horse, and must therefore be hiding in Madrid, I sent at once to Fermosa to request him to search the town.”
-
-Philip inclined his head. “You did well, señor.”
-
-A man came in, and stood attentively at the King’s elbow. Philip was already writing a laborious memorandum. His pen moved unhurriedly. He remarked without raising his eyes from the paper: “Yet so desperate a man as this might not hesitate to steal a horse. A runner must be sent to the Frontier.”
-
-From what he had seen of Beauvallet Don Cristobal did not think that he would hesitate for a moment. “With submission, sire, I would suggest that a runner be sent to the ports, in especial Vigo and Santander.”
-
-===Chinese===
-“臣想到，陛下，他身无分文，买不起马，因此必然还藏在马德里，便即刻派人去见费尔莫萨，请他搜查全城。”
-
-腓力颔首。“你办得好，先生。”
-
-一名侍从进来，恭候在国王肘边。腓力已在费力地书写一份备忘录，笔尖不疾不徐。他眼睛不离纸面，说道：“不过，这般亡命之徒，未必不会铤而走险去偷一匹马。须得派快差去边境。”
-
-以唐·克里斯托瓦尔对博瓦莱的所见而论，此人说干便干，半刻也不会迟疑。“臣冒昧进言，陛下，臣以为还应派快差去各港口，尤其是维哥和桑坦德。”
-
-===Original===
-“Runners will be sent at once,” said Philip calmly, “to all the ports with orders to the Alcaldes to apprehend this man. But we shall do well to remember, Don Cristobal, that we have to do with one who has evil arts at command.”
-
-Whatever doubts Don Cristobal might cherish as to Beauvallet’s supposed wizardry he merely bowed his head respectfully.
-
-Father Allen, until now a silent listener over against the window, came forward. “Your Majesty has forgotten that there is the servant to be reckoned with.”
-
-The King’s brain did not work fast, but it never forgot. “The servant fled, Father,” he said positively.
-
-Father Allen bowed. “So we were led to believe, sire.”
-
-Philip had to digest this. A shade of annoyance crossed his face. “I cannot think that I have been well-served in this,” he said, and motioned to the secretary to write at his dictation.
-
-The various despatches were at last ready; messengers were to ride to the Frontier, and to any port of size. Through the length and breadth of Spain would run the news that a famous pirate was at large. Philip leaned back in his chair with a thin-lipped smile of satisfaction. “He will run into a net,” he said with unwonted urbanity. “We shall presently draw the strings tight.”
-
-===Chinese===
-“快差即刻便派，”腓力平静地说，“派往各个港口，命令各港市长缉拿此人。但我们最好记住，唐·克里斯托瓦尔，我们面对的这个人，是会使妖法的。”
-
-无论唐·克里斯托瓦尔心里对博瓦莱所谓的妖术存着怎样的怀疑，他也只是恭恭敬敬地低下了头。
-
-阿伦神父（Father Allen）直到此刻还默默倚窗旁听，这时走上前来。“陛下忘记了，还有那个仆人需要计较。”
-
-国王的脑子转得不快，却从不忘事。“那仆人已经逃了，神父。”他斩钉截铁地说。
-
-阿伦神父躬了躬身。“大家原先都是这么认为的，陛下。”
-
-腓力得把这层意思消化一番。一丝愠色掠过他的脸。“依我看，这桩事上我的臣仆可没好好效力。”他说着，示意秘书按他的口授笔录。
-
-各项公文终于拟就；信使们将分头驰往边境，并驰往每一座稍具规模的港口。一个赫赫有名的海盗在逃的消息，将传遍西班牙的四境八方。腓力向后靠进椅背，抿着薄薄的嘴唇，露出满意的微笑。“他自会一头撞进网里，”他带着难得的温文说道。“我们不久便将把网绳收紧。”
-
-===Original===
-This was all very well, but there were others who did not share the King’s optimism. Perinat, when he heard next day of the escape, fairly danced with mortification, and predicted disaster to an awestruck circle.
-
-“To hold him and to let him slip through the fingers!” raved Perinat. “He should have been shackled and handcuffed, and never left! What do you know of him? Nothing! I knew, ah, I knew! but I was not heeded. Oh devil and fiend! oh warlock, you are away yet once again!”
-
-Noveli cut into this impassioned outburst. “He cannot get away. Every port will be stopped, and none allowed to set sail on any vessel. The Frontier will be barred before he can reach it, and even if it were not you forget that he has no pass.”
-
-Perinat pointed a prophetic finger. “You may stop the ports, you may bar the Frontier, but he will slip through your guards, and laugh at you as he does so! Ah, to have had him, and to let him go!” His fierce gaze swept the group. “The ports! the Frontier! Why came he into Spain? Heard you not the true reason from Carvalho’s lips? Where is Doña Dominica de Rada?”
-
-===Chinese===
-这话固然不错，可旁人却未必同国王一样乐观。佩里纳特第二天听说越狱的消息，懊恼得简直跳起脚来，对着一圈听得屏气敛息的人大预言灾祸。
-
-“明明拿住了他，竟叫他从指缝里溜走！”佩里纳特咆哮如雷。“本该给他戴上镣铐枷锁，寸步不离地看着！你们了解他什么？什么都不了解！我早知道，啊，我早知道！可没人肯听我的。噢，恶魔！噢，妖人，你又一次脱身而去了！”
-
-诺韦利打断了这场激愤的长篇大论。“他逃不出去的。每个港口都会封锁，任何船只都不得出航。不等他赶到，边境便会设卡封死；就算没有，你也忘了他没有通行文书。”
-
-佩里纳特伸出一根手指，俨然先知一般。“你们封得住港口，锁得住边境，可他会从你们的守卫眼皮底下滑过去，还要一边溜一边笑话你们！啊，分明到手的人，竟放他走了！”他凶狠的目光扫过众人。“港口！边境！他到西班牙来究竟为的什么？你们不是亲耳从卡瓦略嘴里听过真情么？多米尼卡·德·拉达小姐（Doña Dominica de Rada）如今在哪里？”
-
-===Original===
-“Why, on the road to Vasconosa,” said someone. “But—”
-
-“Then let the King send there for him!” said Perinat. “And still he will be too late! The villain’s away, I tell you!”
-
-Another gentleman came to join the group, one whose eyes were restless and uneasy, and whose fingers twitched rather nervously. Don Rodriguez de Carvalho, on whom the news had fallen like a thunderbolt, was in a sorry case. Sharing to the full the popular dread of El Beauvallet, he did not know what to do. He feared for his son’s life, he feared for his niece’s safety, and he dared not divulge Beauvallet’s probable destination for fear of implicating Dominica, and seeing her and her wealth swallowed up by the Holy Inquisition. He came now, fussy and fidgeting, to hear what was being said of the escape, and was in time to catch Perinat’s last words.
-
-Perinat pounced on him at once. “Ah, in a good hour, Carvalho! Tell me, will not this pirate be after your niece?”
-
-===Chinese===
-“可不是在去瓦斯科诺萨的路上么，”有人答道。“可是——”
-
-“那就叫国王上那儿抓他去！”佩里纳特说。“可这样也还是太迟了！那恶棍已经远走高飞了，我告诉你们！”
-
-又一位绅士凑到人群中来，此君目光游移不定，手指也紧张地抽动。唐·罗德里格斯·德·卡瓦略被这消息惊得如遭雷击，眼下正是狼狈不堪。他与世人一样，对埃尔·博瓦莱怕了个十足十分，一时不知如何是好。他既担心儿子的性命，又挂念侄女的安全，还不敢说破博瓦莱可能要去的地方，唯恐连累多米尼卡，看着她和她那份家财被宗教裁判所一口吞没。他这时心浮气躁、坐立不安地赶来，想听听人们怎么议论这场越狱，恰好赶上听见佩里纳特的最后几句。
-
-佩里纳特立刻扑住了他。“啊，来得正好，卡瓦略！告诉我，这海盗难道不会去追你的侄女么？”
-
-===Original===
-Don Rodriguez looked startled. He stammered:—“I do not think it—I cannot suppose it. She was resolute in denying him. Maybe we mistake—what should El Beauvallet hope to make in Spain?”
-
-“He is self-declared,” interposed Aranda. “That evening when I first met him he dared to speak his own name! Do you remember, Losa? He said that if El Beauvallet stood where he stood then he would still laugh. What impudence! What daring! One gasps at it.”
-
-Perinat, obsessed by the one idea, brushed this aside. “You waste time! The King should be told of this. It is for you, Carvalho, to warn him.”
-
-Don Rodriguez hesitated and was lost. “If you think it wise, señors. … But I cannot agree with you. I cannot suppose that my niece would suffer him. She is headstrong indeed, but she does not forget—in short, señors, if El Beauvallet seeks her indeed it is against her will.”
-
-===Chinese===
-唐·罗德里格斯露出吃惊的样子。他结结巴巴地说：“我不以为然——我不敢这么设想。她拒不承认认识他，态度决绝。兴许是我们弄错了——埃尔·博瓦莱到西班牙来还能图个什么呢？”
-
-“他可是自报过家门的，”阿兰达插话道。“我头一回见他那晚，他竟敢说出自己的真名！你记得么，洛萨？他说，纵然埃尔·博瓦莱站在他那时站的地方，他也照样笑得出来。好大的狂妄！好狂的气魄！听着叫人屏气咋舌。”
-
-佩里纳特满脑子只有这一个念头，把这些撇在一边。“你们是白费工夫！这事应当奏明国王。该由你去提醒，卡瓦略。”
-
-唐·罗德里格斯迟疑起来，这一迟疑便乱了阵脚。“诸位先生若以为这样才算稳妥……可我不敢苟同。我不信我的侄女会容得下他。她固然任性，却不忘本分——简而言之，诸位先生，埃尔·博瓦莱若当真去寻她，那也是违背她的意愿。”
-
-===Original===
-“Against her will when she declared she knew him not?” burst out Perinat. “The girl’s besotted!”
-
-Losa lifted a finger to silence Perinat. “I think that the King should be told that Doña Dominica de Rada is on her way to Vasconosa, and that El Beauvallet may well be on her heels,” he said.
-
-“Well, señor, well. … If you do not think it is to waste his Majesty’s time,” Don Rodriguez said unhappily.
-
-He went to the King, and found Don Cristobal de Porres there, announcing failure to find El Beauvallet in Madrid. He blurted out his mission as best he could, and was at pains to tell the King that he himself was no believer in the wild tale.
-
-===Chinese===
-“违背她的意愿？她不是一口咬定不认识他么？”佩里纳特脱口嚷道。“这丫头是鬼迷心窍了！”
-
-洛萨竖起一根手指，叫佩里纳特噤声。“我以为应当奏明国王：多米尼卡·德·拉达小姐正在去瓦斯科诺萨的路上，而埃尔·博瓦莱多半会紧随其后。”他说。
-
-“好吧，先生，好吧……只要您不觉得这是白白耽搁陛下的时间。”唐·罗德里格斯闷闷不乐地说。
-
-他去觐见国王，到时唐·克里斯托瓦尔·德·波雷斯（Don Cristobal de Porres）正在御前，奏称在马德里遍寻埃尔·博瓦莱不获。他把来意尽量一股脑倒了出来，还煞费苦心地向国王表白，他自己并不信这荒诞无稽的说法。
-
-===Original===
-Philip gave it his slow consideration. The first thing he said was:—“If this is so it casts grave doubts on Doña Dominica’s faith. This must be looked into. Why was I not told that Doña Dominica had left Madrid?”
-
-Don Rodriguez made haste to say that he had come with the news the instant he had heard of El Beauvallet’s escape.
-
-Followed a lengthy conference. Slowly, methodically Philip pieced the whole thing together in his careful head, and when that was done turned to Porres, who was fretting to set matters in train. “We shall entrust this charge to you, señor,” he said.
-
-===Chinese===
-腓力慢条斯理地斟酌此事。他说的头一句话是：“倘若如此，那便叫多米尼卡小姐的信德蒙上重大疑点了。此事必须查究。多米尼卡小姐离了马德里，为何无人奏闻？”
-
-唐·罗德里格斯赶紧分辩，说自己一听说埃尔·博瓦莱越狱，便即刻带着消息赶来了。
-
-接着是一场冗长的廷议。腓力在他那颗缜密的头颅里，慢慢腾腾、有条不紊地把整件事拼凑齐全；完事之后，才转向早已心急难耐、只等着手布置的波雷斯。“这项差事，我们就托付给你了，先生。”他说。
-
-===Original===
-Don Cristobal bowed. “I thank your Majesty. I will have a party ride north at once. Give me leave to withdraw, sire!”
-
-Philip waved him away; the Governor kissed his hand, went out sedately backwards, but once clear of the King’s closet wasted no time.
-
-A party of guards was despatched within half an hour, with orders to spare neither themselves nor their horses, but at all costs to reach Vasconosa ahead of El Beauvallet. Changes of horses they must have, and could get easily enough at the various post-stages; or if none were to be had there they were on the King’s business, and might commandeer what mounts they pleased. Cruza, burning to capture the man who had slipped so easily through his fingers, was sent in charge of the little party, and swore to bring the pirate back in bonds. There would be little rest allowed to Cruza’s men on this wild ride north.
-
-===Chinese===
-唐·克里斯托瓦尔躬身行礼。“臣谢陛下。臣即刻点一队人马北上。恳请陛下恩准臣告退！”
-
-腓力挥手让他退下；总督吻了国王的手，倒退着步履庄重地出了书斋，可一离开国王的书斋，便一刻也不耽搁了。
-
-不过半点钟，一队卫兵便奉命出发，军令是人马皆不得惜力，无论如何也要赶在埃尔·博瓦莱之前抵达瓦斯科诺萨。沿途换马是少不得的，各处驿站都不难换到；即便某处无马可换，他们办的是国王的差事，尽可随意征用中意的坐骑。克鲁萨——那个一心要擒回轻易从他指缝间溜走之人的克鲁萨——奉命统带这支小队，立誓要把那海盗锁绑押回。这一趟向北的狂奔急驰，克鲁萨的部下是得不着多少歇息的。
-
 ## XV / 第十五章
 
 ===Original===
@@ -8150,6 +7584,340 @@ But when two labouring soldiers came up with the slow-moving coach there was no 
 “上帝之血（*Sangre de Dios*），他跑啦！”副官喊道，飞身冲出拱门。“豁出性命也要追上那马车！”他朝哨兵们厉喝。“囚徒就在车里！快去！”
 
 可待两个气喘吁吁的士兵追上那辆慢吞吞的马车，车里已空无一人。埃尔·博瓦莱消失得无影无踪。
+
+## XIX / 第十九章
+
+===Original===
+Outside the wall that enclosed the Governor’s garden Joshua waited, safe in the shadows. He had a coil of rope in his hand, and had hitched his dagger round so that he might easily come at it. He shivered from time to time, started at small noises, and was finely scared by a marauding black cat. Recovering from this fright he watched the cat slink off, and was moved to shake his fist at it. “What, you doxy! You’ll creep up to give me a fright, will you? You may thank my need for quiet that I do not spit you on the end of my knife.” The cat disappeared over the wall. “Ay, over you go, featly as you please, upon your naughty business,” said Joshua bitterly. “If a man might get over that wall so easily I should be the better pleased.” He set himself to listen again, but could hear only the rustle of the light wind through the trees. “Can he make it?” muttered Joshua. “I do not doubt, no, but I confess I shall be the more at ease when I see you safe beside me, master. Ha, what’s this?”
+
+He listened intently, heard the sound of voices on the other side, but could not catch what was said. A door slammed, he heard the gravel scrunch under a heavy boot, a sound as of a grounded halberd, and a murmur of voices.
+
+Dismay consumed him; he was in a fret to be gone from his post, to be up and doing, at least to know more. If Sir Nicholas had broken free he could never escape this way, with men posted in the garden. And how to warn him? Joshua wrung his hands in impotent despair. “God’s me, God’s me, this is to ruin all! I am in no doubt now that you have broken free, master, but why so slow? Ah, why, why? You will walk into this trap. This is not Mad Nick’s way to let others be before him. What mischance? Trapped, trapped!” He looked right and left. “To warn you—think, Joshua, think! I am no loose-living cat to go jumping walls.” He bit his nails in a frenzy, glanced up at the wall, shook his head hopelessly. “Naught to do but to wait. But if he hath broken loose what makes he there? Will he fall upon these men in the garden? What, weaponless to pit his strength against I know not how many men with pikes? And here stand I mammering! Nor dare do else!”
+
+He stood still, listening, sweating, dreading at once the sound of a capture in the garden, and the approach of some loiterer, or, worse, a guard in the street.
+
+===Chinese===
+约书亚守在兵营总督花园的围墙外，藏身暗影里，安全无虞。他手中提着一卷绳索，又把匕首挪到随手可及的位置。他不时打个寒噤，一点细碎声响都叫他惊跳，一只夜游的黑猫更是把他结结实实吓了一大跳。这阵惊魂稍定，他瞧着那猫溜开去，忍不住朝它挥了挥拳头。“怎么，你这贱蹄子！偷偷摸到我跟前来吓我，是吧？全亏我眼下非安静不可，才没把你串上我的刀尖。”那猫翻墙没了影。“嗬，你倒是过去了，要多利索有多利索，去干你那桩不良勾当，”约书亚恨恨地说。“人要是也能这么容易翻过那堵墙，我才高兴呢。”他又凝神听去，却只听得轻风穿过树梢的沙沙声。“他过得去么？”约书亚喃喃自语。“我不怀疑，不，可我承认，等见您平平安安到了我身边，我这颗心才能落回肚里，主人。哈，这是什么？”
+
+他凝神细听，听见墙那边有人语声，却听不清说的什么。一扇门砰地关上，他听见沉重的靴子踩得砾石咯吱作响，又有戟柄顿地的一声闷响，还有一阵嘈杂的低语。
+
+惊惶把他整个吞没了；他焦躁难耐，只想离开这个位置，想动起来做点什么，至少也再多探得些消息。尼古拉斯爵士若是已经脱身，花园里既派了人把守，他就绝无可能从这条路逃出去。可怎么示警呢？约书亚搓着双手，徒然绝望。“老天爷，老天爷，这下全完了！主人您脱了身，这我如今再不怀疑了，可为什么这样慢？啊，为什么，为什么？您要一头撞进这圈套里去了。疯子尼克可从来不是任凭旁人抢在前头的做派。出了什么岔子？中了圈套，中了圈套！”他左顾右盼。“要给您报信——想啊，约书亚，想啊！我又不是那只浪荡猫，说翻墙就能翻墙。”他狂乱地咬着指甲，抬眼望了望那堵墙，绝望地摇头。“没法子，只有等。可他若是脱了身，在那边磨蹭什么？他要扑向花园里那些人么？什么，赤手空拳，去同不知多少持长矛的人较劲？我倒站在这儿干着急！偏又不敢轻举妄动！”
+
+他一动不动地站着，听着，冒着汗，一面怕花园里传来被拿住的动静，一面怕街上有什么游荡的人走近，更怕来的是巡兵。
+
+===Original===
+He stiffened suddenly, and peered into the darkness. A light step sounded, approaching fast. He began to walk away down the street, as though bound upon some errand.
+
+The footsteps were coming closer, rapidly overhauling him. He stole a hand to his dagger, and went steadily on his way. If this was a guard he was coming on his death.
+
+He was overtaken, felt a grip on his shoulder, and spun round, dagger out. A hand caught his wrist in midair, and held it clamped hard. “Death on thy soul, Joshua! learn to know your master!” hissed Sir Nicholas.
+
+Joshua almost fell to his knees. “Master! Safe! safe!” he whispered ecstatically.
+
+“Of course I am safe, fat-wit. Put up that knife. A horse is all my need.”
+
+===Chinese===
+他猛地绷紧了身子，朝黑暗里张望。一阵轻快的脚步声传来，来得飞快。他迈开步子顺着街往前走去，仿佛身负什么差事。
+
+脚步声越来越近，飞快地追过他来。他悄悄把手挪到匕首上，脚下不慌不忙地继续走。来人若是个巡兵，那便是自己撞死路来了。
+
+他被人赶上，肩头一紧被人攥住，猛地旋身，匕首已然出鞘。一只手半空里扣住他的手腕，死死钳牢。“你这讨死的，约书亚！学着点，认认你的主人！”尼古拉斯爵士低声呵斥。
+
+约书亚险些跪倒。“主人！平安！平安无事了！”他狂喜地低语。
+
+“我自然平安，蠢脑子。收起那刀子。我如今就缺一匹马。”
+
+===Original===
+“Said I not so!” Joshua was moved to kiss his hand. “Said I, what will be my master’s cry? Why, what but Horses, Joshua! They are hard by, sir, saddled and ready.”
+
+“God ’ild you, then. Lead me to them. The hunt is up in good sooth, and we must win clear away tonight.” He gave a little chuckle. “A rare night’s work! Where’s my lady?”
+
+“Gone these four days, master, and that squirting ahead of her.” Joshua led him down a side-alley, walking fast. “I had speech with the noble lady, and bade her be of good cheer, and keep faith. Then I saw her leave Madrid with the old lady, and learned they were to waste no time upon the journey. I warrant I have been about the town a little! How came you out of that hold, master?”
+
+He was told, very briefly, and rubbed his hands over it. “Ay, that is the way it goes. Ho-ho, they have our measure now, if they had it not before! But I submit, master that we have to consider a little. Having lost their prisoner what will they do?”
+
+===Chinese===
+“我不是早说了么！”约书亚感动得直想去亲他的手。“我说过，我主人开口头一句喊的会是什么？嗐，除了‘马，约书亚！’还能有什么。就在近旁，老爷，鞍子都备好了，随时能走。”
+
+“那愿上帝赐福你。带我去。猎犬当真已经放出去了，咱们今夜非得远远脱身不可。”他轻笑了一声。“好一场漂亮的夜工！我的小姐呢？”
+
+“走了四天了，主人，那位老夫人还一路连催带赶呢。”约书亚引着他拐进一条小巷，脚下走得飞快。“我跟那位高贵的夫人说过话，嘱咐她宽心，守着信义。后来我看着她同老夫人离开马德里，又打听到她们一路上不肯耽搁。我敢说，这座城我可没少转悠！主人，您是怎么从那座牢里出来的？”
+
+尼古拉斯爵士三言两语把经过说了，约书亚听得直搓手。“嗬，事情就是这么个走势。嚯嚯，他们如今总算摸清咱们的底细了，若说从前还没摸清的话！不过依我之见，主人，咱们得略琢磨一下。丢了囚徒，他们接下来会怎么样？”
+
+===Original===
+“Send hotfoot to the Frontier, and the ports,” said Sir Nicholas.
+
+“True, master, and we take the Frontier road as far as Burgos.” He shook his head. “Still very barful. But we will not be amort. We have the start of them, and they will not look for us at Vasconosa. Tarry here awhile, sir. No need to show yourself.” He had stopped at a street turning. “I go to fetch the horses.”
+
+He was back soon with two fine jennets, each with a light pack strapped to the saddle.
+
+“Boots, man!” said Sir Nicholas. “Have you my sword safe?”
+
+“Never doubt me, sir!” said Joshua complacently, unbuckling a pack. “Your boots are at hand. I have thought of everything. I am not one to be bestraught by disaster.” He unearthed a pair of top-boots, caught up the shoon Sir Nicholas had kicked off, and stowed them away.
+
+The long boots were pulled on, the spurs swiftly fastened. Sir Nicholas vaulted lightly into the saddle. “On then, my Joshua!” He laughed, and Joshua saw that his eyes were alight. “A race for life this time!” he said, wheeled about, and drove in his heels.
+
+===Chinese===
+“火速派人去边境，还有各个港口。”尼古拉斯爵士说。
+
+“说得是，主人，咱们就走边境官道，先赶到布尔戈斯再说。”他摇了摇头。“还是棘手得很。可咱们也不必垂头丧气。咱们抢在他们前头，他们怎么也想不到去瓦斯科诺萨寻咱们。您在这儿稍待片刻，老爷，用不着露面。”他已在一处街角站住。“我去牵马。”
+
+不多时他便牵了两匹上好的西班牙小马回来，鞍上各捆着一只轻便的行囊。
+
+“靴子呢，伙计！”尼古拉斯爵士说。“我的剑你妥当收着没有？”
+
+“这您还不放心我，老爷！”约书亚扬扬自得地说，动手去解行囊。“您的靴子就在手边。我样样都想到了。我可不是那种一遭了难就方寸大乱的人。”他翻出一双长筒马靴，又拾起尼古拉斯爵士踢掉的那双便鞋，收拾妥当。
+
+长靴穿好，马刺飞快扣紧。尼古拉斯爵士轻身一纵上了鞍。“走吧，我的约书亚！”他放声而笑，约书亚看见他双目光彩灼灼。“这一回可是拿性命赛马了！”说罢他拨转马头，脚跟一磕马腹。
+
+---
+
+===Original===
+The two sentries came panting back to the barracks, and to Cruza, feverishly awaiting them. “Gone, señor!” they gasped.
+
+“Fools! Dolts! He was in that coach!”
+
+“He was gone, señor.”
+
+Cruza fell back. “Holy Virgin, witchcraft!” He hurried in to where his superior waited. Don Cristobal, unbound now, shaken, but composed, received him with a questioning lift of the brows.
+
+===Chinese===
+两名哨兵气喘吁吁地奔回兵营，奔回焦灼等候他们的克鲁萨（Cruza）跟前。“人没了，先生！”他们喘着气说。
+
+“蠢材！笨蛋！他就在那辆马车里！”
+
+“人真没了，先生。”
+
+克鲁萨倒退一步。“圣母啊，这是妖术！”他疾步进去，到上官等候之处。唐·克里斯托瓦尔（Don Cristobal）此时已经解了绑，虽受惊不小，神色却已镇定，见他进来，疑问地扬了扬眉。
+
+===Original===
+“Señor, he was not in the coach when the guards came up with it. It is witchcraft, foul devil’s work!”
+
+Don Cristobal smiled contemptuously. “If you would say we have been finely tricked you speak nothing but the truth,” he said acidly. “Would he sit still in the coach to await capture? Turn out the guard!”
+
+Cruza shot an order to a goggle-eyed sergeant, waiting close by. “Señor, can it be that it is El Beauvallet indeed?”
+
+Don Cristobal slightly rubbed his bruised wrists. “He did me the honour of telling me so with his own lips,” he said. He moved to the table, and dipped a quill in the inkhorn. “One man to take this writing to Don Luis de Fermosa, to request him order out the alguazils to search the town. The prisoner cannot have gone far.”
+
+===Chinese===
+“先生，卫兵追上那辆马车时，里头根本没有他。这是妖术，是恶魔的邪法！”
+
+唐·克里斯托瓦尔轻蔑地一笑。“你若想说咱们叫人结结实实耍了一道，那倒是一句不假的实话，”他尖刻地说。“他难道会安坐车里等着被擒？集合卫队！”
+
+克鲁萨朝近旁一名瞪圆了眼的军士厉声传令。“先生，莫非当真是埃尔·博瓦莱？”
+
+唐·克里斯托瓦尔轻轻揉了揉腕上的瘀伤。“他倒是赏脸，亲口对我说了。”说着他走到桌前，把鹅毛笔往墨水瓶里一蘸。“派一个人把这文书送去给唐·路易斯·德·费尔莫萨（Don Luis de Fermosa），请他调集捕役，搜查全城。那囚徒走不远。”
+
+===Original===
+Cruza wrinkled his brow at that. “Señor, will he not make for the Frontier?”
+
+Don Cristobal dusted his paper with sand, and read it over before he answered. As he folded and sealed it he said calmly:—“He must procure a horse for that, Cruza, and we know that he has no money.” He gave the paper into his lieutenant’s hands, and turned to his valet. “A hat and a cloak, Juan.”
+
+The valet hurried away. Cruza ventured another question. “Señor, where do you go?”
+
+“To the Alcazar,” replied the Governor. “To learn his Majesty’s pleasure in this matter.”
+
+===Chinese===
+克鲁萨听了，皱起眉头。“先生，他难道不会奔边境去？”
+
+唐·克里斯托瓦尔往纸上撒了沙吸墨，通读一遍才作答。他一面把信折好封上，一面从容说道：“要去那儿，他就得先弄到一匹马，克鲁萨，而咱们知道他身无分文。”他把信交到副官手里，转向自己的侍仆。“拿帽子和斗篷来，胡安。”
+
+侍仆匆匆去了。克鲁萨壮着胆子再问一句。“先生，您上哪儿去？”
+
+“去阿尔卡萨王宫，”总督答道。“去听陛下对这件事的圣裁。”
+
+===Original===
+Access to Philip was at first denied him. The King was private in his closet, and would see no one. A word in the King’s valet’s ear produced the required effect. That privileged person went off in a hurry, and presently Don Cristobal was summoned to the presence.
+
+The news had been told Philip, but he displayed his habitual equanimity to Don Cristobal, deeply bowing before him. He let his apathetic gaze run over the Governor, but said nothing.
+
+“Sire”—Don Cristobal made the shortest work he could of it—“I have to inform your Majesty, to my shame, that my prisoner has escaped.”
+
+Philip folded his cool hands. “This is a very strange thing that you tell me, Don Cristobal.”
+
+The Governor flushed. “I do not know what to say, sire. I am myself overwhelmed.”
+
+===Chinese===
+起初他求见腓力被拒。国王独自待在书斋里，谁也不见。他在国王贴身侍仆耳边低语了一句，立见成效。那位有脸面的人物赶忙去了，不多时，唐·克里斯托瓦尔便蒙召入见。
+
+消息已经奏明了腓力，可对着深深躬身行礼的唐·克里斯托瓦尔，他只露出一贯的恬然神色。他任由那漠然的目光在总督身上扫过一遭，一言不发。
+
+“陛下，”唐·克里斯托瓦尔把话尽量说得简短，“臣怀着羞愧禀告陛下，臣的囚徒越狱了。”
+
+腓力交叠起他那双冰凉的手。“你告诉我的是一桩咄咄怪事啊，唐·克里斯托瓦尔。”
+
+总督涨红了脸。“臣不知该说什么才好，陛下。臣自己也心乱如麻。”
+
+===Original===
+“Compose yourself. When did the prisoner escape?”
+
+“Not an hour ago, sire. He overpowered the guard who brought his supper to him, stabbed the sentry without; by some means unknown to me slipped through the hands of two parties of guards who thought they had him trapped between them, and by means equally unknown to me reached my own chamber. I, entering and knowing nothing of the affair, was taken by surprise, sire.” His hand went involuntarily to the bruise on his chin. “The prisoner struck me down, sire, before I was aware, and when I came to myself I was gagged and bound upon the floor. The prisoner put on him my hat and cloak, my insignia of the Golden Fleece, my sword, and thus disguised, sire, went down to the coach that waited to take me to the house of a friend. My lieutenant, suspecting some mischief, sent after the coach hotfoot, but when the guards came up with it the prisoner had vanished.”
+
+Silence fell. The lids dropped over Philip’s eyes, hiding whatever chagrin or anger he might be feeling. After a pause he raised them again. It was characteristic of him that he chose to dwell upon one of the smaller points of the matter. “This would seem to show that he is El Beauvallet, by his own confession,” he said weightily.
+
+“Sire, the prisoner spoke his name out boldly to me. He said, sire, when he took my sword from me, that I might keep his in exchange, and boast that I was the only man who ever took aught from El Beauvallet against his will.”
+
+There was another pause. “He must be captured,” said the King at length, and struck a silver handbell at his side.
+
+===Chinese===
+“且请镇定。囚徒是何时逃脱的？”
+
+“不出一个钟头，陛下。他制服了给他送晚饭的看守，刺伤了外边的哨兵；又不知使了什么手段，从自以为已把他两头堵死的两队卫兵手心里滑了出去；又同样不知使了什么手段，闯进了臣自己的房间。臣进门时对这变故一无所知，猝然着了道儿，陛下。”他的手不由自主地摸向下巴上的瘀伤。“臣还没回过神来，那囚徒便一击把臣打倒，陛下；等臣苏醒过来，已被堵了嘴，捆倒在地板上。那囚徒穿上了臣的帽子和斗篷、臣的金羊毛勋章、臣的佩剑，就这样乔装改扮，陛下，下楼上了那辆本要送臣去一位友人府上的马车。臣的副官疑心有诈，火速派人追赶那辆马车，可等卫兵追上时，囚徒已经无影无踪。”
+
+屋内一阵沉默。腓力的眼睑垂了下来，遮住他心头无论是懊恼还是愠怒。停了片刻，他才重新抬起眼帘。他的脾性便是如此：偏偏拣定这件事里一桩细枝末节来盘算。“这么看来，此人自认是埃尔·博瓦莱了，这是他亲口招认的。”他郑重其事地说。
+
+“陛下，那囚徒对臣直言不讳地报出了自己的名号。他说，陛下，就在他夺去臣的佩剑时，说臣可以留下他的剑作为交换，还可夸口说，臣是唯一一个曾违背埃尔·博瓦莱的本意、从他手里拿走过东西的人。”
+
+又是一阵停顿。“必须将他缉拿归案。”国王终于开口，敲了敲手边的一只银铃。
+
+===Original===
+“Remembering, sire, that he has no money wherewith to buy him a horse, and must therefore be hiding in Madrid, I sent at once to Fermosa to request him to search the town.”
+
+Philip inclined his head. “You did well, señor.”
+
+A man came in, and stood attentively at the King’s elbow. Philip was already writing a laborious memorandum. His pen moved unhurriedly. He remarked without raising his eyes from the paper: “Yet so desperate a man as this might not hesitate to steal a horse. A runner must be sent to the Frontier.”
+
+From what he had seen of Beauvallet Don Cristobal did not think that he would hesitate for a moment. “With submission, sire, I would suggest that a runner be sent to the ports, in especial Vigo and Santander.”
+
+===Chinese===
+“臣想到，陛下，他身无分文，买不起马，因此必然还藏在马德里，便即刻派人去见费尔莫萨，请他搜查全城。”
+
+腓力颔首。“你办得好，先生。”
+
+一名侍从进来，恭候在国王肘边。腓力已在费力地书写一份备忘录，笔尖不疾不徐。他眼睛不离纸面，说道：“不过，这般亡命之徒，未必不会铤而走险去偷一匹马。须得派快差去边境。”
+
+以唐·克里斯托瓦尔对博瓦莱的所见而论，此人说干便干，半刻也不会迟疑。“臣冒昧进言，陛下，臣以为还应派快差去各港口，尤其是维哥和桑坦德。”
+
+===Original===
+“Runners will be sent at once,” said Philip calmly, “to all the ports with orders to the Alcaldes to apprehend this man. But we shall do well to remember, Don Cristobal, that we have to do with one who has evil arts at command.”
+
+Whatever doubts Don Cristobal might cherish as to Beauvallet’s supposed wizardry he merely bowed his head respectfully.
+
+Father Allen, until now a silent listener over against the window, came forward. “Your Majesty has forgotten that there is the servant to be reckoned with.”
+
+The King’s brain did not work fast, but it never forgot. “The servant fled, Father,” he said positively.
+
+Father Allen bowed. “So we were led to believe, sire.”
+
+Philip had to digest this. A shade of annoyance crossed his face. “I cannot think that I have been well-served in this,” he said, and motioned to the secretary to write at his dictation.
+
+The various despatches were at last ready; messengers were to ride to the Frontier, and to any port of size. Through the length and breadth of Spain would run the news that a famous pirate was at large. Philip leaned back in his chair with a thin-lipped smile of satisfaction. “He will run into a net,” he said with unwonted urbanity. “We shall presently draw the strings tight.”
+
+===Chinese===
+“快差即刻便派，”腓力平静地说，“派往各个港口，命令各港市长缉拿此人。但我们最好记住，唐·克里斯托瓦尔，我们面对的这个人，是会使妖法的。”
+
+无论唐·克里斯托瓦尔心里对博瓦莱所谓的妖术存着怎样的怀疑，他也只是恭恭敬敬地低下了头。
+
+阿伦神父（Father Allen）直到此刻还默默倚窗旁听，这时走上前来。“陛下忘记了，还有那个仆人需要计较。”
+
+国王的脑子转得不快，却从不忘事。“那仆人已经逃了，神父。”他斩钉截铁地说。
+
+阿伦神父躬了躬身。“大家原先都是这么认为的，陛下。”
+
+腓力得把这层意思消化一番。一丝愠色掠过他的脸。“依我看，这桩事上我的臣仆可没好好效力。”他说着，示意秘书按他的口授笔录。
+
+各项公文终于拟就；信使们将分头驰往边境，并驰往每一座稍具规模的港口。一个赫赫有名的海盗在逃的消息，将传遍西班牙的四境八方。腓力向后靠进椅背，抿着薄薄的嘴唇，露出满意的微笑。“他自会一头撞进网里，”他带着难得的温文说道。“我们不久便将把网绳收紧。”
+
+===Original===
+This was all very well, but there were others who did not share the King’s optimism. Perinat, when he heard next day of the escape, fairly danced with mortification, and predicted disaster to an awestruck circle.
+
+“To hold him and to let him slip through the fingers!” raved Perinat. “He should have been shackled and handcuffed, and never left! What do you know of him? Nothing! I knew, ah, I knew! but I was not heeded. Oh devil and fiend! oh warlock, you are away yet once again!”
+
+Noveli cut into this impassioned outburst. “He cannot get away. Every port will be stopped, and none allowed to set sail on any vessel. The Frontier will be barred before he can reach it, and even if it were not you forget that he has no pass.”
+
+Perinat pointed a prophetic finger. “You may stop the ports, you may bar the Frontier, but he will slip through your guards, and laugh at you as he does so! Ah, to have had him, and to let him go!” His fierce gaze swept the group. “The ports! the Frontier! Why came he into Spain? Heard you not the true reason from Carvalho’s lips? Where is Doña Dominica de Rada?”
+
+===Chinese===
+这话固然不错，可旁人却未必同国王一样乐观。佩里纳特第二天听说越狱的消息，懊恼得简直跳起脚来，对着一圈听得屏气敛息的人大预言灾祸。
+
+“明明拿住了他，竟叫他从指缝里溜走！”佩里纳特咆哮如雷。“本该给他戴上镣铐枷锁，寸步不离地看着！你们了解他什么？什么都不了解！我早知道，啊，我早知道！可没人肯听我的。噢，恶魔！噢，妖人，你又一次脱身而去了！”
+
+诺韦利打断了这场激愤的长篇大论。“他逃不出去的。每个港口都会封锁，任何船只都不得出航。不等他赶到，边境便会设卡封死；就算没有，你也忘了他没有通行文书。”
+
+佩里纳特伸出一根手指，俨然先知一般。“你们封得住港口，锁得住边境，可他会从你们的守卫眼皮底下滑过去，还要一边溜一边笑话你们！啊，分明到手的人，竟放他走了！”他凶狠的目光扫过众人。“港口！边境！他到西班牙来究竟为的什么？你们不是亲耳从卡瓦略嘴里听过真情么？多米尼卡·德·拉达小姐（Doña Dominica de Rada）如今在哪里？”
+
+===Original===
+“Why, on the road to Vasconosa,” said someone. “But—”
+
+“Then let the King send there for him!” said Perinat. “And still he will be too late! The villain’s away, I tell you!”
+
+Another gentleman came to join the group, one whose eyes were restless and uneasy, and whose fingers twitched rather nervously. Don Rodriguez de Carvalho, on whom the news had fallen like a thunderbolt, was in a sorry case. Sharing to the full the popular dread of El Beauvallet, he did not know what to do. He feared for his son’s life, he feared for his niece’s safety, and he dared not divulge Beauvallet’s probable destination for fear of implicating Dominica, and seeing her and her wealth swallowed up by the Holy Inquisition. He came now, fussy and fidgeting, to hear what was being said of the escape, and was in time to catch Perinat’s last words.
+
+Perinat pounced on him at once. “Ah, in a good hour, Carvalho! Tell me, will not this pirate be after your niece?”
+
+===Chinese===
+“可不是在去瓦斯科诺萨的路上么，”有人答道。“可是——”
+
+“那就叫国王上那儿抓他去！”佩里纳特说。“可这样也还是太迟了！那恶棍已经远走高飞了，我告诉你们！”
+
+又一位绅士凑到人群中来，此君目光游移不定，手指也紧张地抽动。唐·罗德里格斯·德·卡瓦略被这消息惊得如遭雷击，眼下正是狼狈不堪。他与世人一样，对埃尔·博瓦莱怕了个十足十分，一时不知如何是好。他既担心儿子的性命，又挂念侄女的安全，还不敢说破博瓦莱可能要去的地方，唯恐连累多米尼卡，看着她和她那份家财被宗教裁判所一口吞没。他这时心浮气躁、坐立不安地赶来，想听听人们怎么议论这场越狱，恰好赶上听见佩里纳特的最后几句。
+
+佩里纳特立刻扑住了他。“啊，来得正好，卡瓦略！告诉我，这海盗难道不会去追你的侄女么？”
+
+===Original===
+Don Rodriguez looked startled. He stammered:—“I do not think it—I cannot suppose it. She was resolute in denying him. Maybe we mistake—what should El Beauvallet hope to make in Spain?”
+
+“He is self-declared,” interposed Aranda. “That evening when I first met him he dared to speak his own name! Do you remember, Losa? He said that if El Beauvallet stood where he stood then he would still laugh. What impudence! What daring! One gasps at it.”
+
+Perinat, obsessed by the one idea, brushed this aside. “You waste time! The King should be told of this. It is for you, Carvalho, to warn him.”
+
+Don Rodriguez hesitated and was lost. “If you think it wise, señors. … But I cannot agree with you. I cannot suppose that my niece would suffer him. She is headstrong indeed, but she does not forget—in short, señors, if El Beauvallet seeks her indeed it is against her will.”
+
+===Chinese===
+唐·罗德里格斯露出吃惊的样子。他结结巴巴地说：“我不以为然——我不敢这么设想。她拒不承认认识他，态度决绝。兴许是我们弄错了——埃尔·博瓦莱到西班牙来还能图个什么呢？”
+
+“他可是自报过家门的，”阿兰达插话道。“我头一回见他那晚，他竟敢说出自己的真名！你记得么，洛萨？他说，纵然埃尔·博瓦莱站在他那时站的地方，他也照样笑得出来。好大的狂妄！好狂的气魄！听着叫人屏气咋舌。”
+
+佩里纳特满脑子只有这一个念头，把这些撇在一边。“你们是白费工夫！这事应当奏明国王。该由你去提醒，卡瓦略。”
+
+唐·罗德里格斯迟疑起来，这一迟疑便乱了阵脚。“诸位先生若以为这样才算稳妥……可我不敢苟同。我不信我的侄女会容得下他。她固然任性，却不忘本分——简而言之，诸位先生，埃尔·博瓦莱若当真去寻她，那也是违背她的意愿。”
+
+===Original===
+“Against her will when she declared she knew him not?” burst out Perinat. “The girl’s besotted!”
+
+Losa lifted a finger to silence Perinat. “I think that the King should be told that Doña Dominica de Rada is on her way to Vasconosa, and that El Beauvallet may well be on her heels,” he said.
+
+“Well, señor, well. … If you do not think it is to waste his Majesty’s time,” Don Rodriguez said unhappily.
+
+He went to the King, and found Don Cristobal de Porres there, announcing failure to find El Beauvallet in Madrid. He blurted out his mission as best he could, and was at pains to tell the King that he himself was no believer in the wild tale.
+
+===Chinese===
+“违背她的意愿？她不是一口咬定不认识他么？”佩里纳特脱口嚷道。“这丫头是鬼迷心窍了！”
+
+洛萨竖起一根手指，叫佩里纳特噤声。“我以为应当奏明国王：多米尼卡·德·拉达小姐正在去瓦斯科诺萨的路上，而埃尔·博瓦莱多半会紧随其后。”他说。
+
+“好吧，先生，好吧……只要您不觉得这是白白耽搁陛下的时间。”唐·罗德里格斯闷闷不乐地说。
+
+他去觐见国王，到时唐·克里斯托瓦尔·德·波雷斯（Don Cristobal de Porres）正在御前，奏称在马德里遍寻埃尔·博瓦莱不获。他把来意尽量一股脑倒了出来，还煞费苦心地向国王表白，他自己并不信这荒诞无稽的说法。
+
+===Original===
+Philip gave it his slow consideration. The first thing he said was:—“If this is so it casts grave doubts on Doña Dominica’s faith. This must be looked into. Why was I not told that Doña Dominica had left Madrid?”
+
+Don Rodriguez made haste to say that he had come with the news the instant he had heard of El Beauvallet’s escape.
+
+Followed a lengthy conference. Slowly, methodically Philip pieced the whole thing together in his careful head, and when that was done turned to Porres, who was fretting to set matters in train. “We shall entrust this charge to you, señor,” he said.
+
+===Chinese===
+腓力慢条斯理地斟酌此事。他说的头一句话是：“倘若如此，那便叫多米尼卡小姐的信德蒙上重大疑点了。此事必须查究。多米尼卡小姐离了马德里，为何无人奏闻？”
+
+唐·罗德里格斯赶紧分辩，说自己一听说埃尔·博瓦莱越狱，便即刻带着消息赶来了。
+
+接着是一场冗长的廷议。腓力在他那颗缜密的头颅里，慢慢腾腾、有条不紊地把整件事拼凑齐全；完事之后，才转向早已心急难耐、只等着手布置的波雷斯。“这项差事，我们就托付给你了，先生。”他说。
+
+===Original===
+Don Cristobal bowed. “I thank your Majesty. I will have a party ride north at once. Give me leave to withdraw, sire!”
+
+Philip waved him away; the Governor kissed his hand, went out sedately backwards, but once clear of the King’s closet wasted no time.
+
+A party of guards was despatched within half an hour, with orders to spare neither themselves nor their horses, but at all costs to reach Vasconosa ahead of El Beauvallet. Changes of horses they must have, and could get easily enough at the various post-stages; or if none were to be had there they were on the King’s business, and might commandeer what mounts they pleased. Cruza, burning to capture the man who had slipped so easily through his fingers, was sent in charge of the little party, and swore to bring the pirate back in bonds. There would be little rest allowed to Cruza’s men on this wild ride north.
+
+===Chinese===
+唐·克里斯托瓦尔躬身行礼。“臣谢陛下。臣即刻点一队人马北上。恳请陛下恩准臣告退！”
+
+腓力挥手让他退下；总督吻了国王的手，倒退着步履庄重地出了书斋，可一离开国王的书斋，便一刻也不耽搁了。
+
+不过半点钟，一队卫兵便奉命出发，军令是人马皆不得惜力，无论如何也要赶在埃尔·博瓦莱之前抵达瓦斯科诺萨。沿途换马是少不得的，各处驿站都不难换到；即便某处无马可换，他们办的是国王的差事，尽可随意征用中意的坐骑。克鲁萨——那个一心要擒回轻易从他指缝间溜走之人的克鲁萨——奉命统带这支小队，立誓要把那海盗锁绑押回。这一趟向北的狂奔急驰，克鲁萨的部下是得不着多少歇息的。
 
 ## XX / 第二十章
 
@@ -10208,3 +9976,235 @@ Beauvallet shouldered a way for himself and his lady through this excited crowd 
 "尼古拉斯爵士"——那位齐整的绅士紧握住他的手——"我把这次脱险看作不逊于上帝的奇迹，是降给这些西班牙天主教徒的一个征兆——一个真真正正的征兆！我能为您效什么劳？"
 
 "那就有劳你为我主婚吧，牧师先生，"尼古拉斯·博瓦莱爵士说。
+
+## Epilogue / 尾声
+
+===Original===
+“And so we came off,” says Joshua Dimmock, sure of the last word. “You say a miracle? Ho, we do not count such trifles as miraculous in my master’s service! Yet I allow it to have been a feat, and do not look upon my own part in it as contemptible. Sir Nicholas owned himself to be somewhat in my debt: a very unusual thing in him, I may say. However, we had some talk together whiles I was trussing his points that next day in his cabin, and ‘Joshua, my man,’ says he, ‘be sure you are a rogue and a windbag, but I owe you some thanks for this month’s work.’ This was very acceptable to me, as you may be sure, not less so than a certain token that went with it. I wear it upon my finger to this day. Ay, a rare stone: it came out of the Indies.
+
+“But I run on. Sir Nicholas having said as much, and more, and maybe puffed me up a very little in mine own esteem﻿—for I took no account of certain holiday terms such as toss-pot and hemp-seed that went with his words, these being no more than the genial way he uses﻿—he did me the honour to inform me that he was to be married that morning.
+
+“A rare morning’s work, I warrant you! with the crew grinning and looking slyly﻿—until I spoke with them. It was enough. I was become a man of some account, which was not marvellous.
+
+===Chinese===
+“于是我们就这么脱身回来啦，”约书亚·迪莫克说道，末了的话头稳稳攥在他自己手里。“您说这是奇迹？嗬，在我主人手下当差，这样的小事可算不得什么奇迹！不过我承认，这确是一桩壮举，而我自己在其中出的那份力，我也不觉得无足轻重。尼古拉斯爵士自己都承认欠了我几分情：这在他可是件稀罕事，我敢说。且说第二天，在他船舱里，我正替他系衣裤上的绑带，我们俩有过一番交谈。‘约书亚，我的伙计，’他说，‘你确确实实是个无赖，兼一个牛皮筒子，可这一个月的差事，我欠你几分谢意。’这话我听着自然受用，您想也知道；随话一同来的还有一件信物，受用也不下于此。我到今天还把它戴在指头上。可不，一颗难得的好宝石：它是从西印度来的。
+
+“不过我这就絮叨上了。尼古拉斯爵士说了这许多，还多说了一些，兴许把我在我自家心目中的体面捧高了一星半点——因为他话里夹带的酒罐子、绞架胚子之类打趣的字眼，我一概不与计较，那些无非是他待人亲热的老路数——随后他赏下脸来，通知我说：当天上午他就要成亲了。
+
+“好一桩漂亮的晨间差事，我担保您！船员们个个咧着嘴笑，挤眉弄眼——直到我同他们谈了一谈。这一谈就够了。我成了个有分量的人物，这倒也不足为奇。
+
+===Original===
+“There was Master Dangerfield at that bridal, the ship’s Master, our surgeon, and myself. Be sure I was bidden, and rightly so, for setting aside some other small matters, I was so near to being my mistress’s tire woman in those last few days as makes no matter. A very mettlesome lady, that; I do not deny it. She was married in her riding-dress, for she had none other, and a strange sight it was to see the bride so shabby and the groom so point-de-vice. But I regret that murry taffeta doublet and the new trunk hosen. However, let it go. You may say my lips are sealed as to that lost pack, for there was that other pack I was bound to leave behind at that smuggling port. I warrant you Sir Nicholas made merry work over that: I bore all with a patient countenance.
+
+“I talk more and no more. The marriage over there was some feasting, and the crew in high fettle. We made all speed for Plymouth Sound, but I doubt my master and mistress cared little when they came there.
+
+“At Plymouth I bestirred myself a little, as I know how, bought some slight matters for my lady, which she was pleased to approve, and call me a proper tire woman, and set about the ordering of horses and a coach. My lady stayed aboard till all was ready. She was in no case, says she, to show herself to England. Yet I never saw her own herself put out by the loss of her wardrobe. She took all as it came, and made merry over it, and I am bound to say I was very much her servant before that voyage was over.
+
+===Chinese===
+“那场婚礼上，有丹杰菲尔德先生——就是船上的航海长，有咱们的医师，还有我本人。不用说，我准受了礼请，这本也应当：撇开旁的小事不谈，那最后几天里，我简直就近乎当上了我家小姐的梳妆侍女，不差分毫。那是位性子刚烈的小姐，这个我不否认。她穿着骑马裙成的亲，因为她再没有旁的衣裳；新娘子这般寒素，新郎官却从头到脚光鲜齐整，那光景着实少见。只是我至今心疼那件桑葚红塔夫绸紧身上衣，还有那条新的灯笼马裤。罢了，不提也罢。你们尽可以说，对那只丢失的行李包我嘴上把得严——因为在那处走私口岸，我还不得不撇下另一只呢。我担保，尼古拉斯爵士拿这事开了一场好玩笑：我全凭一副忍耐的面孔，一一承受了下来。
+
+“瞧我，闲话说个没完。婚礼过后有一番小宴，船员们个个兴头十足。我们全速赶往普利茅斯湾，可我疑心，我的主人和小姐到埠的时候，心里哪还顾得上这个。
+
+“到了普利茅斯，我稍稍张罗了一番——这个我自有手段——给夫人买了些零星衣物，蒙她垂青认可，还夸我是个称职的梳妆侍女；随后又着手置办马匹与车驾。夫人一直待在船上，直到诸事齐备。她说，她这副光景可没法在英国人跟前露脸。可我从没见她为丢了整箱衣裳自家着恼。事事她都随遇而安，还拿这个打趣说笑；我必须说一句：不等那趟航程了结，我早已死心塌地做她的仆人了。
+
+===Original===
+“We pushed on to Alreston in rare style, my lady in the coach, Sir Nicholas riding close beside, and myself a little behind. My lady must needs have the curtains drawn back to look about her on our countryside. So she would have it known, but my reading of the matter is that she wanted to look upon my master. And he upon her, God wot!
+
+“You may be sure our homecoming fetched up a rare gallimaufry at Alreston. There was never a one there had thought ever to see Sir Nicholas again. I believe my lord mourned him already as one dead. But in we swept at the gates, up the avenue to the house, and fetched up there with something of a flourish. It is our way. The good-year! We had the whole household about us in a trice, and I make bold to say that I have never before or since seen my lord in such a taking of joy. For he is not one of those who wear the heart upon the sleeve, as the saying is. He had not near done wringing my master’s hand and hugging him about the shoulders when Sir Nicholas puts him off and begs leave to present his lady-wife. A rare thing it was to see my lord’s jaw drop! ‘What!’ quotha. ‘You have never brought her off, Nick?’
+
+“Sir Nicholas handed my mistress out of the coach. I warrant you he looked proudly, with that gleam of the eye and that cock of the pointed beard we all know. Well he might throw up his chin! She was a very lovely piece﻿—with all proper respect I say so, be it understood.
+
+===Chinese===
+“我们一路风风光光，进发奥尔雷斯顿：夫人坐在车里，尼古拉斯爵士骑马紧傍车旁，我自己缀在后头些许。夫人非要人把车帘撩开不可，好把咱们这一乡的景物看个遍。她是这么要人知道的，可依我对这桩事的解读，她是想看我的主人。而他也在看她，天知道！
+
+“您尽可相信，我们这一趟还家，在奥尔雷斯顿搅起了一场少见的大杂烩热闹。宅子里没有一个人想过这辈子还能再见着尼古拉斯爵士。我看老爷早把他当亡故之人悼念起来了。可我们一进大门便长驱直入，顺着林荫道直抵宅前，好一阵意气扬扬的排场方才收势。这就是我们的做派。好家伙！转眼之间，满宅上下就把我们围了个水泄不通。我斗胆说一句：从前不曾、往后也没再见过，老爷欢喜成那副模样。要知道，他可不是那种把心挂在袖口上给人看的人，俗话说得好。他拧着我主人的手、搂着他的肩膀，还没折腾个够，尼古拉斯爵士便把他轻轻推开，请求许可，引见自己的妻子。看老爷的下巴颏掉下来，真是一景！‘什么！’他这么一嚷。‘尼克，你莫不是真把她带出来了？’
+
+“尼古拉斯爵士把我家小姐搀下马车。我担保，他那一副神情得意得很：眼里闪着咱们人人都熟的那道光，尖胡子上翘着咱们人人都熟的那个弧度。他也当得起扬起下巴！她真是个可人儿——我说这话怀着十足的敬意，这须得讲个明白。
+
+===Original===
+“She was colouring up finely and holding tight to my master’s hand. She felt herself stared at it, and maybe feared they might look coldly on her. But my lady had the word then. ‘Oh, my dear!’ cries she out, and took my mistress into her arms and well-nigh wept over her. You ask me why she should do so? I am bound to say I do not understand these women’s coils. She bore my mistress off into the house, and that was the last I saw of them until the dinner-hour.
+
+“My lord had me in then to the winter-parlour. It was pretty to see my mistress, pranked out in a gown of my lady’s, lisping her broken English to my lord, and ever and anon looking to Sir Nicholas to give her a word she needed.
+
+“My lord was pleased to speak me very comfortable words, which had not often been his wont towards me. I had a fat purse from him at a more convenient time, but at this present he gave me thanks for having brought his brother off safe. You may lay your life my master let out a laugh at this, but my mistress gave me a rare smile, and vowed my lord had reason. When I consider, I must allow he had. But modesty forbids me to dwell on this.
+
+===Chinese===
+“她红晕上颊，红得正好看，一只手紧紧攥着我主人。她觉出自己正被人打量，兴许还怕人家待她冷淡。可这当口，夫人先得了话头。‘哦，我亲爱的！’她喊出声来，把我家小姐搂进怀中，险些伏在她肩头落泪。您问我她何必这样？我必须说，这些娘儿们的百转心肠，我可参不透。她挽着我家小姐往宅子里去了，直到开晚饭，我才再见到她们俩。
+
+“随后老爷把我唤进冬厅。我家小姐穿着夫人的一身裙裳，打扮得花团锦簇，对着老爷娇声说着她那磕磕绊绊的英语，时不时望向尼古拉斯爵士，讨要一个她正短缺的词——那光景煞是好看。
+
+“老爷赏脸，向我说了几句熨帖话，他待我素来可少有这样的惯例。更合宜的时机，他还给过我一只饱满的钱袋；不过眼下这一遭，他谢了我把他的兄弟平安带回。您拿性命打赌都成：我的主人听了这个准放声大笑；可我家小姐赏了我一个难得的微笑，还一口咬定老爷说得在理。细细思量，我不得不承认他确在理。只是谦虚之心不许我在这上头流连忘返。
+
+===Original===
+“What more? Little enough. We were off to London not so long after, and I leave you to judge what Sir Francis said when he heard our tale. I speak of Drake, the Admiral: you will have heard of him, maybe. What my master told Master Secretary is a matter not revealed to me. Suffice it that lean Walsingham rubbed his hands over it. Of that I am assured.
+
+“As I remember, the Court lay at Nonesuch, and thither we went. I warrant you the Queen’s Grace fairly crowed to see my master back, and, as I heard, thought it a rare jest he should lay down Don Cristobal’s Golden Fleece at her feet.
+
+“ ‘Is this the best that Spain can show, rogue?’ says she. She hath a merry, boisterous way when she is in the humour.
+
+===Chinese===
+“还有什么？乏善可陈。没过多久我们就动身去了伦敦，弗朗西斯爵士听了我们这段故事说了些什么，我留给您自己品评。我说的是德雷克，那位海军统帅：您多半听说过他。我的主人对国务大臣说了些什么，那可没透露给我。只消说一句：清瘦的沃尔辛厄姆听了这事直搓手。这一点我拿得准。
+
+“我记得那阵子朝廷驻在无双宫（Nonesuch），我们也就去了。我担保，女王陛下见我的主人回来，简直乐得直打鸣；而且我听说，他竟把唐·克里斯托瓦尔的金羊毛领链放到她脚边，陛下只道这是一桩绝妙的笑谈。
+
+“‘这就是西班牙拿得出手的最好的货色么，小无赖？’她说。她兴头上来的时候，自有那一副快活泼辣的做派。
+
+===Original===
+“ ‘Why, no, madam,’ says my master, and brings her up his lady. ‘This is the best, madam, and as such I present her to you: your Grace’s newest subject.’
+
+“Maybe she was not so well pleased with that. I have heard it said that her Grace never liked to see a personable man wed. Be that as it may, she could not well turn pettish now. My mistress had a hand to kiss, and got a tap on the cheek from her Grace’s fan. ‘How now, mistress?’ says her Grace. ‘Do you shackle my bold mad Beauvallet?’
+
+“After which she had very little more to say to my lady, but kept my master beside her a full hour, telling her how it had fared with us in Spain.
+
+===Chinese===
+“‘哪里，陛下，不是这个，’我的主人说，随即把他的妻子引上前来。‘这位才是最好的，陛下，我便以这样的身份将她引见给您：陛下最新的一名臣民。
+
+“这一下嘛，陛下兴许就不那么受用了。我听人说过，女王陛下从来不爱见一表人才的男人成家。就算如此，这会儿她也不便使起小性子来。我家小姐吻过了陛下的手，还得陛下用扇子在腮上轻轻敲了一下。‘这是怎么说呀，小姐？’陛下说。‘你把我那胆大包天的疯子博瓦莱拴住啦？’
+
+“打那以后，她对夫人便几乎无话可说，却把我的主人留在身畔足足一个钟头，听他讲述我们在西班牙的种种遭际。
+
+===Original===
+“In my opinion, the affair passed off better than might have been hoped for, considering her Grace’s high temper.
+
+“We were off soon after to Basing, where you see me now. Ay, we lie snug enough, and if you remark that I am become a personage of some note I am not to deny you. I do not say that my master shows this to the world, for that is not at all his way, but I am bold to tell you that I am very indispensable both to him and to my mistress. Which is not at all to be wondered at, I hold. But we have never found a pair of stocks with gold quirks about the ankles to match with those we lost at Vasconosa, and I cannot but deem the throwing of them to the winds, as it were, a very wanton piece of work. But thus it is always upon Sir Nicholas’ affairs.”
+
+===Chinese===
+“依我看，考虑到女王陛下那副火爆性子，这一桩事应付过去得比所能指望的还要顺当。
+
+“没过多久，我们便动身去了贝辛，也就是您如今瞧见我的地方。可不，我们过得够安适的了。您若说我如今成了个薄有声名的人物，我也不来驳您。我并不是说，我的主人把这一节向世人张扬——那全然不是他的做派——可我斗胆告诉您：对他也好，对我家小姐也好，我都是万万缺不得的。依我看，这没有什么可奇怪的。只是我们始终再没能寻到一双踝上缀着金线绣饰的长袜，比得上我们在瓦斯科诺萨丢掉的那双；所以我免不了认定，把它们那样子往风里一撒，实在是一桩任性的营生。可尼古拉斯爵士的事儿，从来就是这个样子。”
+
+## Pedigree of the House of Beauvallet / 博瓦莱家族族谱
+
+===Original===
+Pedigree of the House of Beauvallet for those readers who are interested in the fortunes of the descendants of **Simon the Coldheart**, 1st Baron Beauvallet.
+
+===Chinese===
+博瓦莱家族族谱——为关注博瓦莱家首代男爵**「铁石心肠」西蒙**后裔际遇的读者而作。
+
+===Original===
+[1] b. 1385, out of wedlock. Son of Geoffrey, Earl of Malvallet and of Jehanne, a peasant. Fought at Shewsbury as Squire to Fulk, Earl of Montlice, and was Knighted 1403. Later acquired Barony of Beauvallet in Bedfordsiire. Was present at Battle of Agincourt, and accompanied Henry V on his Second Campaign to France. Captured Town and Castle of Belrémy. m. 1421, Margaret, Countess of Belrémy, and returned with her later to England. Domestic life somewhat Disturbed by Uncertain Temper of Margaret and Unruly Behavour of his heir, Geoffrey (q. v.). Was Greatly Addicted in Old Age to the Recounting of his Early Reminiscences, and derived Considerable Enjoyment from the Perusal of the Chronicles of his close friend Alan, Earl of Montlice. Was frequently heard to Deplore the Effeminacy of the Younger Generation. d. 1452, of the Stone, which he Suffered with Great Fortitude.
+
+===Chinese===
+[1] 生于 1385 年，系私生出身。父为马尔瓦莱伯爵杰弗里，母为农妇让娜。曾在什鲁斯伯里一役中充任蒙利斯伯爵富尔克的扈从，1403 年受封骑士。其后获授贝德福德郡的博瓦莱男爵领。曾亲历阿金库尔战役，并随亨利五世二度出征法兰西，攻克贝尔雷米城及城堡。1421 年迎娶贝尔雷米女伯爵玛格丽特，其后携她返回英格兰。家宅生活因玛格丽特阴晴不定的性情与继承人杰弗里（参见该条）的顽劣行止而颇受搅扰。晚年极耽于追述早年旧忆，并从披阅挚友蒙利斯伯爵阿兰所撰编年史中获致相当乐趣。时或听闻他慨叹年轻一辈的阴柔无刚。卒于 1452 年，患结石之症，坚忍承受。
+
+===Original===
+[2.1] b. 1423. Early exhibited signs of his Mother’s Violent Disposition, and Rebelled frequently against the Iron Rule of his Father. Quarrelled with his brother Henry (q. v.) and Bitterly Resented County of Belrémy being bestowed on him. m. 1445, Alys, daughter of a Gentleman of Inferior Lineage, thus enraging his Father. Soon became Permanently Estranged from Simon as the Consequence of Embracing the Yorkist Party. Steered a Perilous and Intricate Course through the Wars of the Roses, and finally Deserted the Yorkist Cause upon the Mysterious Demise of the Nephews of Richard III, which event he felt needed an Explanation which was not Forthcoming. Opened communications with Henry, Earl of Richmond but becoming Exasperated by the Cautious Policy of Henry, he retired from Public Life, and spent the Remainder of his life upon his Estates. d. 1486, of the Sweating-Sickness.
+
+===Chinese===
+[2.1] 生于 1423 年。早年即显露其母暴烈脾性的迹象，屡屡反叛父亲的铁腕治家。与弟弟亨利（参见该条）争执不睦，对贝尔雷米伯爵领被封授于亨利一事切齿衔恨。1445 年迎娶门第低微的绅士之女艾丽斯，因而触怒其父。因归附约克党，不久便与西蒙永久决裂。在玫瑰战争中周旋于凶险错综的政局，及至理查三世的侄子们神秘殒命，终于弃约克党大业而去——他觉得此事需要一番解释，而解释始终未曾到来。其后与里士满伯爵亨利互通音问，但终因亨利谨小慎微的政策而忍无可忍，遂退出公共事务，在自家领地上度过余生。卒于 1486 年，死于汗热病。
+
+===Original===
+[2.2] b. 1425. Believed firmly in the infallibility of his Father and was always an Appreciative Auditor of his anecdotes. In consequence of this Display of Filial Piety the lands and title of Belrémy were Bestowed upon him. Made a Prudent Marriage in France and Maintained a Dutiful Correspondence with his Father until the latter’s Death in 1452. Disgusted with his Elder Brother’s Vacillating Policy during the Wars in England he cut off all Communication with him. The date of his death is uncertain, but he left a Numerous Progeny, and was Universally Lamented.
+
+===Chinese===
+[2.2] 生于 1425 年。坚信父亲一贯无谬，向来是父亲掌故的一位赏识的听客。因这番孝心的表现，贝尔雷米的领地与爵号被封授于他。在法兰西缔结了一门审慎的婚姻，并与父亲保持着恭谨的通信，直至后者于 1452 年谢世。因厌恶长兄在英格兰战乱期间的摇摆政策，与其断绝一切往来。卒年不详，然身后子嗣众多，举世同声哀悼。
+
+===Original===
+[2.3] b. 1426. Sided with her Eldest Brother against her Father and Second Brother, and Quarrelled Incessantly with her Mother. m., by arrangement between Simon and Alan, Earl of Montlice, John, eldest son of Alan. Several children were the result of this marriage, but John died soon after his Accession to the title, and is Reported to have met his End with a Smile on his Lips.
+
+===Chinese===
+[2.3] 生于 1426 年。站在长兄一边对抗父亲与二哥，且与母亲争吵不休。由西蒙与蒙利斯伯爵阿兰二人议定，嫁与阿兰的长子约翰。此段婚姻育有数名子女，但约翰袭爵后不久即去世，据传他临终之际唇边犹带微笑。
+
+===Original===
+[2.4] b. 1429. Tried to enact the part of Peacemaker between his Father and Eldest Brother. He became a Priest and died (date unknown), in the Obscurity of a Monastery. s. p.
+
+===Chinese===
+[2.4] 生于 1429 年。曾在父亲与长兄之间力任调停之职。后成为司铎，殁于一座修道院的湮没无闻之中（卒年不详）。无后。
+
+===Original===
+[3.1] b. 1446. Led a Retired Life throughout the Wars of the Roses and devoted himself to the Study of Astrology. This so Preyed on his mind that he died only three years after his Father, leaving no issue. s. p.
+
+===Chinese===
+[3.1] 生于 1446 年。整个玫瑰战争期间深居简出，潜心钻研占星之学。此学萦心蚀神，以致他仅在父亲身后三年便溘然长逝，未留子嗣。无后。
+
+===Original===
+[3.2] b. 1447. Was renowned for the beauty of her Person, and the Mildness of her Disposition. m. Robert, Lord Pounceby, and by him had several children. But the Tranquillity of her Married Life was Disturbed soon by the Execution of her Husband, 1471, after the Battle of Barnet. She then Dedicated her Life to the Performance of Good Works, and died, lamented by all, 1489.
+
+===Chinese===
+[3.2] 生于 1447 年。以容貌之美与性情之温婉闻名。嫁与罗伯特·庞斯比勋爵，与之育有数名子女。然婚后安宁未几即遭搅乱：1471 年巴尼特战役之后，其夫被处决。她自此献身于善行的践行，卒于 1489 年，为人人哀恸。
+
+===Original===
+[3.3] Called the “Iron-Handed.” b. 1450. Reputed to favour his Grandfather. Early joined Henry, Earl of Richmond, in France, and afterwards accompanied him to England. Took a prominent part in the Battle of Bosworth, but was very Meagrely Rewarded for his services. To amend this Oversight on the part of Henry, he took as his 2nd Wife, Eleanor, heiress of James, Earl of Malvallet, his 1st Wife having died without issue. d. 1515, as the Result of a Fatal Fall in the Jousting Field, to which Sport, even in old age, he was Extremely Partial.
+
+===Chinese===
+[3.3] 人称「铁手」。生于 1450 年。据传样貌酷肖其祖父。早岁赴法兰西投效里士满伯爵亨利，其后随他重返英格兰。于博斯沃思战役中功勋卓著，所得酬庸却甚微薄。为弥补亨利这边的这一疏忽，他续娶马尔瓦莱伯爵詹姆斯的继承人埃莉诺为第二任妻子——元配已故，身后无出。卒于 1515 年，缘于比武场上一场致命的坠马；对这项竞技，他纵至暮年仍酷嗜殊深。
+
+===Original===
+[4.1]d. 1487. Became a Nun, in consequence of an Indiscretion.
+
+===Chinese===
+[4.1] 卒于 1487 年。因一桩失检之行而入修道院当了修女。
+
+===Original===
+[4.2] b. 1488. Displayed signs of Impetuosity in early youth, and during one of her Father’s absences from Home. Eloped with a Mere Esquire. Soon found life Insupportable, and was Attacked by Melancholy, and passed into a Decline. s. p.
+
+===Chinese===
+[4.2] 生于 1488 年。少时便显露鲁莽冲动的迹象，且正值父亲某次离家在外之际。与一个区区从骑士私奔。旋即发觉生活难以忍受，忧郁缠身，日渐沉衰。无后。
+
+===Original===
+[4.3] Called the “Good Baron.” b. 1490. Led a Life of Great Piety, and married, 1512, Joanna, daughter and co-heiress of Henry, Lord Alreston. Formed various plans for the Advancement of the Family, but these were Unhappily Frustrated. He ended his life on Tower Hill, 1539, as an outcome of a Misunderstanding with Henry VIII.
+
+===Chinese===
+[4.3] 人称「好男爵」。生于 1490 年。度着极为虔敬的一生，1512 年迎娶亨利·阿尔雷斯顿勋爵之女兼共同继承人乔安娜。曾为家族的显达擘画种种方略，惜乎尽皆不幸受挫。他于 1539 年殒命塔丘，起因是与亨利八世的一场误会。
+
+===Original===
+[4.4] b. 1491. Died in Infancy, owing to Overtight Swaddling-Bands.
+
+===Chinese===
+[4.4] 生于 1491 年。夭亡于襁褓，缘于襁褓带缠裹过紧。
+
+===Original===
+[5.1] b. 1513. Her Pious Disposition and Wise Judgment early led her Father to Predict that she was Destined to be the Prop of his Declining Years. This Prediction remained Unfulfilled (see 5th Baron), and the lady, upon hearing the Dreadful News of her Father’s Death, fell into a Succession of Fits, which Permanently Impaired her Intellect. s. p.
+
+===Chinese===
+[5.1] 生于 1513 年。其虔敬的性情与明智的判断，早年便令父亲预言她注定要成为自己垂暮之年的倚靠。此一预言终未应验（参见第五代男爵）；这位女士闻悉父亲死讯的噩耗后，连连昏厥，心智因此永久受损。无后。
+
+===Original===
+[5.2] b. 1514. Shared his Father’s Ambitions for the Advancement of the Family, and Cherished Schemes for the Acquisition of an Earldom. These being Frustrated by the Untimely End of his Father, and the Confiscation of the Estates and Title, he shut himself off from the World, and Dedicated the Remainder of his Life to Science. This was not of long Duration, as he shortly afterwards met his End, owing to the Unfortunate Outcome of the Combination of two Hitherto Undiscovered Chemicals. s. p.
+
+===Chinese===
+[5.2] 生于 1514 年。怀有与父亲相同的家族显达之志，并孜孜谋划博取一个伯爵爵位。父亲的不寿而终与领地爵号的籍没令诸般筹划尽成泡影，他遂与世隔绝，将余生奉献给科学。此余生为期不长——不久之后，他便因两种迄今无人知晓的化学物质相化合的不幸后果而殒命。无后。
+
+===Original===
+[5.3] b. 1516. Married when still a Child to a Gentleman of Respectable Lineage. Her Calmness of Temper and Philosophical Outlook were the Admiration of her Acquaintances. Upon hearing the News of her Father’s End she is Reported to have said: “There goes Joanna’s Mission. God’s Will be done.” Her brother’s Fate, as a Martyr to Science, induced her to remark that it might have been Foreseen from the First.
+
+===Chinese===
+[5.3] 生于 1516 年。尚在稚龄便嫁与一位门第体面的绅士。其性情之恬静与达观之胸怀，为相识诸人所激赏。据传闻悉父亲死讯时，她曾言：「乔安娜的使命就此完结。愿上帝的旨意成就。」其兄殉身科学的命运，令她评说道，此事或许从一开始便可以预见。
+
+===Original===
+[5.4] b. 1517. Upon the death of his Father he Prudently withdrew to the Continent, but returned on hearing of his Brother’s End, and by Careful Policy won back the confiscated Title and Estates. m. 1547, Adela, daughter of a Nobleman of Large Fortune, and managed to Survive the Reigns of Edward VI and Mary I. His Foresight led him secretly to Forsake the Old Religion during the latter years of Mary’s reign, and to open Tentative Communications with the Protestant Party. Owing to an Unfortunate Remark he fell into Disfavour under Elizabeth, but managed to reinstate himself by the Judicious Tender of a Handsome Present. He afterwards withdrew to his Estates, but his latter years were Disturbed by the Impetuous Conduct of his Younger Son, whose Daring Spirit, and Astonishing Exploits occasioned him Grave Misgivings. He passed away, 1580, in the arms of his heir, Gerard, who was said greatly to resemble him.
+
+===Chinese===
+[5.4] 生于 1517 年。父亲死后，他审慎地避走欧陆；及闻兄长的死讯，方才归国，凭审慎的经营收回被籍没的爵号与领地。1547 年迎娶一位豪富贵族之女阿德拉，并设法安然度过了爱德华六世与玛丽一世两朝。他的先见之明促使他在玛丽朝末年暗中弃绝旧教，并试探性地与新教党开启通问。因一句不慎之言，他在伊丽莎白治下失宠，但通过得体地奉上一份厚礼重新赢回圣眷。其后他退居领地，然而晚年因幼子的鲁莽行径而不得安宁——此子的胆大心气与惊人事功，令他深怀忧惧。1580 年，他在继承人杰拉德的臂弯中溘然长逝；据云杰拉德酷肖其父。
+
+===Original===
+[5.5] b. 1518. He was Destined for the Church, but displayed so Vehement a Repugnance for the Vocation that the Project was abandoned. He Devoted his Life to the Consumption of Sack, and died of a Surfeit upon the Occasion of his Brother’s Marriage. s. p.
+
+===Chinese===
+[5.5] 生于 1518 年。家中原定让他投身教会，但他对这一圣职表现出如此激烈的憎恶，此议只得作罢。他毕生致力于饮用萨克酒，并在兄长完婚之场合因纵饮过度而殒命。无后。
+
+===Original===
+[6.1] b. 1546.
+
+===Chinese===
+[6.1] 生于 1546 年。
+
+===Original===
+[6.2] b. 1549.
+
+===Chinese===
+[6.2] 生于 1549 年。
+
+===Original===
+[6.3] b. 1551.
+
+===Chinese===
+[6.3] 生于 1551 年。
+
+## List of Illustrations / 插图目录
+
+===Original===
+1. Pedigree of the House of Beauvallet for those Readers who are Interested in the Fortunes of the Descendants of Simon the Coldheart, 1st Baron Beauvallet.
+
+===Chinese===
+1. 博瓦莱家族族谱——为关注「铁石心肠」西蒙（博瓦莱家首代男爵）后裔际遇的读者而作。

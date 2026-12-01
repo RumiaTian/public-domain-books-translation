@@ -1,3 +1,33 @@
+===Original===
+For Vivienne, my wife in wonder.
+
+===Chinese===
+致薇薇安，与我共怀惊奇的妻子。
+
+===Original===
+> As common chests encasing wares of price,
+> Are borne with tenderness through halls of state,
+> For what they cover, so the poor device
+> Of homely wording I could tolerate,
+> Knowing its unadornment held as freight,
+> The sweetest image outside Paradise.
+
+===Chinese===
+> 正如寻常的箱匣装着贵重的珍货，
+> 便被温柔捧护，穿行过巍峨的殿堂，
+> 为着其中覆藏的珍宝，这寒素的设计——
+> 朴实言辞的简陋外观——我也能安然容忍，
+> 深知它素朴无饰的躯壳所承载的，
+> 是天堂以外最甜美的形象。
+
+===Original===
+> There’s another man within me that’s angry with me.
+
+===Chinese===
+> 我内心另有一个人在向我发怒。（罗伯特·勃朗宁《巴拉塞尔士》）
+
+## Part I / 第一部
+
 ### I / 一
 
 ===Original===
@@ -1923,6 +1953,8 @@ She went to the window and pulled the curtain across it. “The fog has gone,”
 “晚安。”
 
 “晚安。”
+
+## Part II / 第二部
 
 ### VI / 六
 
@@ -5191,6 +5223,8 @@ He shook himself a little, like a dog. He was becoming foolish. I will get break
 
 他像狗一样抖了抖身子。他这是快要犯傻了。我来做早饭，他想，给她一个惊喜。洗涤槽上头挂着一排杯子。他取下一只，随即站着不动，指尖抚着杯沿，心神却在往昔，双眼定在一个钥匙孔上，心颤抖着，仿佛面对一位圣徒。这时，通往楼上的那扇小门开了，他抬起头来。“终于是你了？”他说。在一个神秘跟前，他的声音又低又颤。满屋都是金色的阳光，可他直到这会儿才留意到。
 
+## Part III / 第三部
+
 ### X / 十
 
 ===Original===
@@ -6201,37 +6235,3 @@ It was the men around him who seemed overweighted with a kind of despair for the
 安德鲁斯没有回头看那座小屋。悔恨已经去了，连抛在那里的那具不具风姿的身体，也不再记起。连他自己都吃惊的是，他感到幸福而安宁，因为父亲已经被杀死了，而仍有一个自我存留了下来——一个不知肉欲、不知渎神、也不知怯懦的自我，只知道安宁，和对那正在他四周愈来愈深的黑暗的好奇。你向来是对的，他说，怀着盼望——还不是信仰——盼着这夜里有什么会听见他：第四次终于带来了安宁。父亲的魂灵原是个执拗的鬼，但如今终于给镇住了，他不必再被撕裂成两半，一边是那魂灵，一边是那个惯于出声的、冷峻而不肯休歇的批评者。我就是那批评者，他说，带着一种发现的快意与振奋。
 
 倒是他四周的这些人，像被一种为死者而生的绝望压得抬不起头。他们脚步沉重而神经紧张，被这桩行径的恐怖攫住，把囚犯都忘了。他们不知道，自己离另一桩行径已何等切近。他们觉察到他安安稳稳就在自己中间，都把眼睛从他身上挪开，怀着一种羞耻：世上竟有人能这样冷酷。此刻在安德鲁斯的感觉里，围绕他的夜色中有两颗星，或者毋宁说两支黄蜡烛。一颗是月亮唯一的侣伴，另一支在他前面那老军官的腰带扣上闪烁得更亮，上面刻着他自己的名字。他的手慢慢地、不为人察觉地伸了出去，去办一桩至高无上的差事，因为在那两支烛光之间，有一张苍白而凝定的脸，正望着他，没有怜悯，也没有非难，有的是智慧，与清明。
-
-===Original===
-For Vivienne, my wife in wonder.
-
-===Chinese===
-致薇薇安，与我共怀惊奇的妻子。
-
-===Original===
-> As common chests encasing wares of price,
-> Are borne with tenderness through halls of state,
-> For what they cover, so the poor device
-> Of homely wording I could tolerate,
-> Knowing its unadornment held as freight,
-> The sweetest image outside Paradise.
-
-===Chinese===
-> 正如寻常的箱匣装着贵重的珍货，
-> 便被温柔捧护，穿行过巍峨的殿堂，
-> 为着其中覆藏的珍宝，这寒素的设计——
-> 朴实言辞的简陋外观——我也能安然容忍，
-> 深知它素朴无饰的躯壳所承载的，
-> 是天堂以外最甜美的形象。
-
-===Original===
-> There’s another man within me that’s angry with me.
-
-===Chinese===
-> 我内心另有一个人在向我发怒。（罗伯特·勃朗宁《巴拉塞尔士》）
-
-## Part I / 第一部
-
-## Part II / 第二部
-
-## Part III / 第三部

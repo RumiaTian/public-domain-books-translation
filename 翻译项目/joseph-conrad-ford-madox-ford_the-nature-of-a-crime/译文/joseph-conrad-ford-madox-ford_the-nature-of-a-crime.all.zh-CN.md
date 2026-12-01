@@ -1,3 +1,87 @@
+## Preface I / 序一
+
+===Original===
+For years my consciousness of this small piece of collaboration has been very vague, almost impalpable, like fleeting visits from a ghost. If I ever thought of it, and I must confess that I can hardly remember ever doing it on purpose till it was brought definitely to my notice by my Collaborator, I always regarded it as something in the nature of a fragment. I was surprised and even shocked to discover that it was rounded. But I need not have been. Rounded as it is in form, using the word form in its simplest sense—printed form—it remains yet a fragment from its very nature and also from necessity. It could never have become anything else. And even as a fragment it is but a fragment of something else that might have been—of a mere intention.
+
+===Chinese===
+多年来，我对这次小小合作的意识一直十分模糊，几乎不可捉摸，如同幽灵的匆匆造访。我若曾想起过它——我必须承认，在合作者明确提请我注意之前，我几乎记不起自己曾有意这样做过——我总把它当作某种片段性质的东西。发现它竟已成形，我既惊讶，甚至有些震动。但其实不必如此。它就形式而言确已成形——这里取"形式"最简单的含义，即印刷形式——但从其本性及必然性看，它仍不过是一个片段。它永远也不可能变成别的什么。而即便作为片段，它也只是某种本可能成为别的东西的片段——不过是一个意图的片段。
+
+===Original===
+But, as it stands, what impresses me most is the amount this fragment contains of the crudely materialistic atmosphere of the time of its origin, the time when the *English Review* was founded. It emerges from the depths of a past as distant from us now as the square-skirted, long frock-coats in which unscrupulous, cultivated, high-minded *jouisseurs* like ours here attended to their strange business activities and cultivated the little blue flower of sentiment. No doubt our man was conceived for purposes of irony; but our conception of him, I fear, is too fantastic.
+
+===Chinese===
+但就其现状而言，最令我印象深刻的是，这个片段中弥漫着它诞生时代那种粗陋的唯物主义气息——那是《英国评论》（*English Review*）创刊的年代。它从一段往事的深处浮现，那段往事如今距我们已遥远，正如那种方下摆、长下摆的礼服大衣——我们这里这位不讲道德、有教养、格调甚高的享乐者（*jouisseur*），正是穿着这样的衣服去打理他那古怪的生意营生，去培育那朵多愁善感的小蓝花。毫无疑问，我们笔下的这个人物是出于讽刺的目的而构思的；但我担心，我们对他的构想太过离奇了。
+
+===Original===
+Yet the most fantastic thing of all, it seems to me, is that we two who had so often discussed soberly the limits and methods of literary composition should have believed for a moment that a piece of work in the nature of an analytical confession (produced *in articulo mortis* as it were) could have been developed and achieved in collaboration!
+
+===Chinese===
+然而在我看来，最离奇的事情莫过于：我们两个曾如此清醒地反复讨论文学创作的边界与方法的人，竟会在某个瞬间相信，一件本质上属于剖析性自白的作品（可以说是在死亡边缘产出的——*in articulo mortis*），竟然能够通过合作来展开和完成！
+
+===Original===
+What optimism! But it did not last long. I seem to remember a moment when I burst into earnest entreaties that all these people should be thrown overboard without more ado. This, I believe, *is* the real nature of the crime. Overboard. The neatness and dispatch with which it is done in Chapter VIII was wholly the act of my Collaborator’s good nature in the face of my panic.
+
+===Chinese===
+何等乐观！但这并未持续多久。我似乎记得有那么一个时刻，我热切地恳求把所有这些人物统统抛到船外，干脆了事。我相信，这*才*是罪之本性。抛到船外。而第八章中把它做得那样干净利落、毫不拖泥带水，则全然是我这位合作者面对我的恐慌时大发善心的举动。
+
+===Original===
+After signing these few prefatory words I will pass the pen to him in the hope that he may be moved to contradict me on every point of fact, impression, and appreciation. I said "the hope." Yes, eager hope. For it would be delightful to catch the echo of the desperate, earnest and funny quarrels which enlivened those old days. The pity of it is that there comes a time when all the fun of one’s life must be looked for in the past.
+
+J. C.
+
+===Chinese===
+签罢这短短几句序言，我便把笔交给他，希望他会受触动，在每一个事实、印象和评价的要点上与我针锋相对。我说的是"希望"。是的，热切的希望。因为若能捕捉到那些曾为旧日增添生气的、绝望而认真的滑稽争吵的回声，那将是件乐事。可惜的是，总会到那样一个时刻：一个人生命中所有的乐趣，都只能到过去里去寻找了。
+
+J. C.
+
+## Preface II / 序二
+
+===Original===
+No, I find nothing to contradict, for, the existence of this story having been recalled to my mind by a friend, the details of its birth and its attendant circumstances remain for me completely forgotten, a dark, blind-spot on the brain. I cannot remember the houses in which the writing took place, the view from the windows, the pen, the table cloth. At a given point in my life I forgot, literally, all the books I had ever written; but, if nowadays I reread one of them, though I possess next to none and have reread few, nearly all the phrases come back startlingly to my memory and I see glimpses of Kent, of Sussex, of Carcassonne—of New York, even; and fragments of furniture, mirrors, who knows what? So that, if I didn’t happen to retain, almost by a miracle, for me, of retention, the marked up copy of *Romance* from which was made the analysis lately published in a certain periodical, I am certain that I could have identified the phrases exactly as they there stand. Looking at the book now I can hear our voices as we read one passage or another aloud for purposes of correction. Moreover I could say: This passage was written in Kent and hammered over in Sussex; this, written in Sussex and worked on in Kent; or this again was written in the downstairs café and hammered in the sitting room on the first-floor, of an hotel that faces the sea on the Belgian coast.
+
+===Chinese===
+不，我发现没有什么可反驳的，因为一位朋友使我想起了这个小说的存在之后，关于它诞生的种种细节及伴随的境况，对我来说已全然忘却，成了大脑上一个漆黑的盲点。我记不得写作是在哪些房子里进行的，记不得窗外的景致，记不得那支笔，那块桌布。在我生命中的某一时刻，我竟真真切切地忘掉了自己曾写过的所有书；但如今我若重读其中一本——尽管我几乎一本也不曾留存，重读过的更是寥寥——几乎所有句子都会惊人地回到我的记忆中，我瞥见肯特、苏塞克斯、卡尔卡松的片段——甚至纽约；还有家具的碎片、镜子，天知道还有什么？所以，要不是我碰巧——对我来说简直是奇迹般地——留存了那本做了标记的《传奇》（*Romance*），也就是最近某刊物上发表的那篇分析所依据的版本，我确信自己本可以一字不差地认出那里的每一句话。如今看着这本书，我能听见我们为修改而高声朗读某个段落时彼此的声音。而且我能说：这一段写于肯特，在苏塞克斯反复锤炼过；这一段写于苏塞克斯，在肯特加工过；又或者这一段写于楼下咖啡馆，在比利时海岸一家面海旅馆一楼的起居室里反复锤炼过。
+
+===Original===
+But of *The Nature of a Crime* no phrase at all suggests either the tones of a voice or the colour of a day. When an old friend, last year, on a Parisian Boulevard said: "Isn’t there a story by yourself and Collaborator buried in the So & So?" I repediated the idea with a great deal of heat. Eventually I had to admit the, as it were, dead fact. And, having admitted that to myself, and my Collaborator having corroborated it, I was at once possessed by a sort of morbid craving to get the story republished in a definitive and acknowledged form. One may care infinitely little for the fate of one’s work and yet be almost hypochondriacally anxious as to the form its publication shall take—if the publication is likely to occur posthumously. I became at once dreadfully afraid that some philologist of that Posterity for which one writes, might, in the course of his hyena occupations, disinter these poor bones and, attributing sentence one to writer A and sentence two to B, maul at least one of our memories. With the nature of *those* crimes one is only too well acquainted. Besides, though one may never read comments one desires to get them over. It is indeed agreeable to hear a storm rage in the distance and rumble eventually away.
+
+===Chinese===
+但关于《罪之本性》（*The Nature of a Crime*），没有任何一句话能唤起某种嗓音的调子或某一天的色彩。去年，一位老朋友在巴黎的一条大道上说："你不是和你的合作者在某某刊物上埋了一篇小说吗？"我极其激烈地否定了这个说法。最终我不得不承认这个仿佛已经死去的事实。而在向自己承认了这一点、合作者也加以证实之后，我立刻被一种病态的渴望攫住，想要以一个确定的、被认可的形式把这篇小说重新出版。一个人可能对自己作品的命运毫不在意，却对它出版时将采取的形式近乎疑病症般地焦虑——如果这次出版很可能发生在身后的话。我立刻变得极为恐惧，生怕我们所写作的那个"后代"中的某个语文学家，在他那鬣狗般的营生中，会把这些可怜的骨头挖掘出来，把第一句归于作者甲、第二句归于作者乙，从而糟蹋我们至少一人的身后之名。对于*这类*罪行的本性，人们实在太了解了。况且，虽然一个人也许永远不会去读那些评论，他却希望能把它们熬过去。能在远处听一场风暴肆虐、最终隆隆远去，确实令人愉快。
+
+===Original===
+Let me, however, since my Collaborator wishes it and in the name of Fun that is today hardly an echo, differ from him for a shade as to the nature of those passages of time. I protest against the word: quarrels. There were not any. And I should like to make the note that our collaboration was almost purely oral. We wrote and read aloud the one to the other. Possibly in the end we even wrote *to* read aloud the one to the other: for it strikes me very forcibly that *The Nature of a Crime* is for the most part prose meant for recitation, or of that type.
+
+===Chinese===
+不过，既然我的合作者愿意，看在今天几乎连回声都不剩的"乐趣"的份上，请允许我在那些时光片断的性质上与他略有一点点分歧。我反对"争吵"这个词。根本没有什么争吵。而且我愿记下一笔：我们的合作几乎纯粹是口头的。我们写下来，然后互相朗读给对方听。也许到后来，我们甚至是为了朗读给对方听而写作：因为我十分强烈地感到，《罪之本性》在很大程度上是为朗诵而写的散文，或属于那一类。
+
+===Original===
+Anyhow, as the memory comes back to me overwhelmingly, I would read on and read on. One begins with a fine propulsion. Sometimes that would last to the end. But, as often as not, by a real telepathy, with my eyes on the page and my voice going on I would grow aware of an exaggerated stillness on the part of my Collaborator in the shadows. It was an extraordinary kind of stillness: not of death: not of an ice age. Yes, it was the stillness of a prisoner on the rack determined to conceal an agony. I would read on, my voice gradually sticking to my jaws. When it became unbearable I would glance up. On the other side of the hearth I would have a glimpse of a terribly sick man, of a convulsed face, of fingers contorted. Guido Fawkes beneath the *peine forte et dure* looked like that. You are to remember that we were very serious about writing. I would read on. After a long time it would come: "Oh!… Oh, oh!… Oh my God.… My dear Ford.… My dear faller.…" (That in those days was the fashionable pronunciation of "fellow.")
+
+===Chinese===
+不管怎样，随着回忆汹涌地涌回，我记得自己会一直读下去、读下去。一开始总有一股不错的冲劲。有时那股劲能一直撑到最后。但常常，凭借一种真正的心电感应，我眼睛盯着书页、嘴里读着，便会觉察到暗影中合作者那异乎寻常的安静。那是一种非同寻常的安静：不是死亡的安静，不是冰河世纪的安静。是的，那是拉肢刑架上一个囚犯决心隐忍剧痛时的安静。我会继续读下去，嗓音渐渐地黏在了颌骨上。等到无法忍受时，我便抬眼瞥一下。在壁炉的另一边，我会瞥见一个病得可怕的人，一张抽搐的脸，扭曲的手指。盖伊·福克斯（Guido Fawkes）在承受"重刑苛罚"（*peine forte et dure*）时大概就是这副模样。要知道，我们对待写作是非常认真的。我会继续读下去。过了很久，那句话才会来："哦！……哦，哦！……哦，我的天。……我亲爱的福特。……我亲爱的法勒。"（在那些日子里，这是"fellow"一词时髦的发音。）
+
+===Original===
+For myself, I would listen always with admiration. Always with an admiration that I have never since recaptured. And if there were admirablenesses that did not seem to me to fit in with the given scene I could at least, at the end of the reading, say with perfect sincerity: "Wonderful! *How* you do things!…" before beginning on: "But don’t you perhaps think.…"
+
+===Chinese===
+至于我自己，我总是怀着钦佩去倾听。总是怀着一种此后我再也没能重新获得的钦佩。即便其中有一些在我看来与既定场景不相称的精彩之处，在朗读结束时，我至少也能完全真诚地说："妙极了！你写得*真*好！……"然后才开始说："不过，你难道不觉得……"
+
+===Original===
+And I really do not believe that either my Collaborator or myself ever made an objection which was not jointly sustained. That is not quarrels. When I last looked through the bound proofs of *Romance* I was struck with the fact that whereas my Collaborator eliminated almost every word of action and eighty percent of the conversations by myself, I supplied almost all the descriptive passages of the really collaborated parts—and such softer sentiment as was called for. And my Collaborator let them get through.
+
+===Chinese===
+而我确实不相信，我的合作者或我曾提出过任何一个不被共同支持的异议。那不是争吵。上次我翻阅《传奇》的装订样书时，有一件事令我印象深刻：我的合作者删去了我写的几乎每一个动作描写和百分之八十的对话，而我则提供了真正合作部分几乎所有描写性段落——以及所需要的那些较柔和的情感。而我的合作者让它们保留了下来。
+
+===Original===
+All this took place long ago; most of it in another century during another reign; whilst an earlier but not less haughty and proud generation were passing away.
+
+F. M. F.
+
+===Chinese===
+这一切都发生在很久以前；其中大部分发生在另一个世纪、另一个王朝；那时，一个更早但不减其倨傲与自尊的一代人正在逝去。
+
+F. M. F.
+
 ## I / 一
 
 ===Original===
@@ -385,90 +469,6 @@ But Edward Burden, whilst he shilly-shallied with "Shall I?" and "Shan't I?" cou
 
 ===Chinese===
 但爱德华·伯登，在他"要不要呢？""不要吧？"地犹豫不决之际，可以津津有味地把*全部*人际关系引入这件事中来。他可以想到我、想到他的母亲、想到他实际上正把自己存在的理由抛到九霄云外。因为可以肯定，假如爱德华·伯登有一个存在的理由，那就是他无论在道德上还是身体上，都不应做任何有损他结一门好姻缘的事。于是，在可能有的任何肉体快感之外，他还获得了一种巨大的兴奋——孤注一掷的兴奋，连同此前内心那场辩论所带来的巨大亢奋。因为他实际上是在拿自己的一切去赌：赌他既能得到他所渴望的，事后又能与自己的良心和解、结下一门好亲。好吧，他赌了，也赢了。那才是真正的放荡。在某种意义上，那正是清教主义所获得的补偿性快感。
-
-## Preface I / 序一
-
-===Original===
-For years my consciousness of this small piece of collaboration has been very vague, almost impalpable, like fleeting visits from a ghost. If I ever thought of it, and I must confess that I can hardly remember ever doing it on purpose till it was brought definitely to my notice by my Collaborator, I always regarded it as something in the nature of a fragment. I was surprised and even shocked to discover that it was rounded. But I need not have been. Rounded as it is in form, using the word form in its simplest sense—printed form—it remains yet a fragment from its very nature and also from necessity. It could never have become anything else. And even as a fragment it is but a fragment of something else that might have been—of a mere intention.
-
-===Chinese===
-多年来，我对这次小小合作的意识一直十分模糊，几乎不可捉摸，如同幽灵的匆匆造访。我若曾想起过它——我必须承认，在合作者明确提请我注意之前，我几乎记不起自己曾有意这样做过——我总把它当作某种片段性质的东西。发现它竟已成形，我既惊讶，甚至有些震动。但其实不必如此。它就形式而言确已成形——这里取"形式"最简单的含义，即印刷形式——但从其本性及必然性看，它仍不过是一个片段。它永远也不可能变成别的什么。而即便作为片段，它也只是某种本可能成为别的东西的片段——不过是一个意图的片段。
-
-===Original===
-But, as it stands, what impresses me most is the amount this fragment contains of the crudely materialistic atmosphere of the time of its origin, the time when the *English Review* was founded. It emerges from the depths of a past as distant from us now as the square-skirted, long frock-coats in which unscrupulous, cultivated, high-minded *jouisseurs* like ours here attended to their strange business activities and cultivated the little blue flower of sentiment. No doubt our man was conceived for purposes of irony; but our conception of him, I fear, is too fantastic.
-
-===Chinese===
-但就其现状而言，最令我印象深刻的是，这个片段中弥漫着它诞生时代那种粗陋的唯物主义气息——那是《英国评论》（*English Review*）创刊的年代。它从一段往事的深处浮现，那段往事如今距我们已遥远，正如那种方下摆、长下摆的礼服大衣——我们这里这位不讲道德、有教养、格调甚高的享乐者（*jouisseur*），正是穿着这样的衣服去打理他那古怪的生意营生，去培育那朵多愁善感的小蓝花。毫无疑问，我们笔下的这个人物是出于讽刺的目的而构思的；但我担心，我们对他的构想太过离奇了。
-
-===Original===
-Yet the most fantastic thing of all, it seems to me, is that we two who had so often discussed soberly the limits and methods of literary composition should have believed for a moment that a piece of work in the nature of an analytical confession (produced *in articulo mortis* as it were) could have been developed and achieved in collaboration!
-
-===Chinese===
-然而在我看来，最离奇的事情莫过于：我们两个曾如此清醒地反复讨论文学创作的边界与方法的人，竟会在某个瞬间相信，一件本质上属于剖析性自白的作品（可以说是在死亡边缘产出的——*in articulo mortis*），竟然能够通过合作来展开和完成！
-
-===Original===
-What optimism! But it did not last long. I seem to remember a moment when I burst into earnest entreaties that all these people should be thrown overboard without more ado. This, I believe, *is* the real nature of the crime. Overboard. The neatness and dispatch with which it is done in Chapter VIII was wholly the act of my Collaborator’s good nature in the face of my panic.
-
-===Chinese===
-何等乐观！但这并未持续多久。我似乎记得有那么一个时刻，我热切地恳求把所有这些人物统统抛到船外，干脆了事。我相信，这*才*是罪之本性。抛到船外。而第八章中把它做得那样干净利落、毫不拖泥带水，则全然是我这位合作者面对我的恐慌时大发善心的举动。
-
-===Original===
-After signing these few prefatory words I will pass the pen to him in the hope that he may be moved to contradict me on every point of fact, impression, and appreciation. I said "the hope." Yes, eager hope. For it would be delightful to catch the echo of the desperate, earnest and funny quarrels which enlivened those old days. The pity of it is that there comes a time when all the fun of one’s life must be looked for in the past.
-
-J. C.
-
-===Chinese===
-签罢这短短几句序言，我便把笔交给他，希望他会受触动，在每一个事实、印象和评价的要点上与我针锋相对。我说的是"希望"。是的，热切的希望。因为若能捕捉到那些曾为旧日增添生气的、绝望而认真的滑稽争吵的回声，那将是件乐事。可惜的是，总会到那样一个时刻：一个人生命中所有的乐趣，都只能到过去里去寻找了。
-
-J. C.
-
-## Preface II / 序二
-
-===Original===
-No, I find nothing to contradict, for, the existence of this story having been recalled to my mind by a friend, the details of its birth and its attendant circumstances remain for me completely forgotten, a dark, blind-spot on the brain. I cannot remember the houses in which the writing took place, the view from the windows, the pen, the table cloth. At a given point in my life I forgot, literally, all the books I had ever written; but, if nowadays I reread one of them, though I possess next to none and have reread few, nearly all the phrases come back startlingly to my memory and I see glimpses of Kent, of Sussex, of Carcassonne—of New York, even; and fragments of furniture, mirrors, who knows what? So that, if I didn’t happen to retain, almost by a miracle, for me, of retention, the marked up copy of *Romance* from which was made the analysis lately published in a certain periodical, I am certain that I could have identified the phrases exactly as they there stand. Looking at the book now I can hear our voices as we read one passage or another aloud for purposes of correction. Moreover I could say: This passage was written in Kent and hammered over in Sussex; this, written in Sussex and worked on in Kent; or this again was written in the downstairs café and hammered in the sitting room on the first-floor, of an hotel that faces the sea on the Belgian coast.
-
-===Chinese===
-不，我发现没有什么可反驳的，因为一位朋友使我想起了这个小说的存在之后，关于它诞生的种种细节及伴随的境况，对我来说已全然忘却，成了大脑上一个漆黑的盲点。我记不得写作是在哪些房子里进行的，记不得窗外的景致，记不得那支笔，那块桌布。在我生命中的某一时刻，我竟真真切切地忘掉了自己曾写过的所有书；但如今我若重读其中一本——尽管我几乎一本也不曾留存，重读过的更是寥寥——几乎所有句子都会惊人地回到我的记忆中，我瞥见肯特、苏塞克斯、卡尔卡松的片段——甚至纽约；还有家具的碎片、镜子，天知道还有什么？所以，要不是我碰巧——对我来说简直是奇迹般地——留存了那本做了标记的《传奇》（*Romance*），也就是最近某刊物上发表的那篇分析所依据的版本，我确信自己本可以一字不差地认出那里的每一句话。如今看着这本书，我能听见我们为修改而高声朗读某个段落时彼此的声音。而且我能说：这一段写于肯特，在苏塞克斯反复锤炼过；这一段写于苏塞克斯，在肯特加工过；又或者这一段写于楼下咖啡馆，在比利时海岸一家面海旅馆一楼的起居室里反复锤炼过。
-
-===Original===
-But of *The Nature of a Crime* no phrase at all suggests either the tones of a voice or the colour of a day. When an old friend, last year, on a Parisian Boulevard said: "Isn’t there a story by yourself and Collaborator buried in the So & So?" I repediated the idea with a great deal of heat. Eventually I had to admit the, as it were, dead fact. And, having admitted that to myself, and my Collaborator having corroborated it, I was at once possessed by a sort of morbid craving to get the story republished in a definitive and acknowledged form. One may care infinitely little for the fate of one’s work and yet be almost hypochondriacally anxious as to the form its publication shall take—if the publication is likely to occur posthumously. I became at once dreadfully afraid that some philologist of that Posterity for which one writes, might, in the course of his hyena occupations, disinter these poor bones and, attributing sentence one to writer A and sentence two to B, maul at least one of our memories. With the nature of *those* crimes one is only too well acquainted. Besides, though one may never read comments one desires to get them over. It is indeed agreeable to hear a storm rage in the distance and rumble eventually away.
-
-===Chinese===
-但关于《罪之本性》（*The Nature of a Crime*），没有任何一句话能唤起某种嗓音的调子或某一天的色彩。去年，一位老朋友在巴黎的一条大道上说："你不是和你的合作者在某某刊物上埋了一篇小说吗？"我极其激烈地否定了这个说法。最终我不得不承认这个仿佛已经死去的事实。而在向自己承认了这一点、合作者也加以证实之后，我立刻被一种病态的渴望攫住，想要以一个确定的、被认可的形式把这篇小说重新出版。一个人可能对自己作品的命运毫不在意，却对它出版时将采取的形式近乎疑病症般地焦虑——如果这次出版很可能发生在身后的话。我立刻变得极为恐惧，生怕我们所写作的那个"后代"中的某个语文学家，在他那鬣狗般的营生中，会把这些可怜的骨头挖掘出来，把第一句归于作者甲、第二句归于作者乙，从而糟蹋我们至少一人的身后之名。对于*这类*罪行的本性，人们实在太了解了。况且，虽然一个人也许永远不会去读那些评论，他却希望能把它们熬过去。能在远处听一场风暴肆虐、最终隆隆远去，确实令人愉快。
-
-===Original===
-Let me, however, since my Collaborator wishes it and in the name of Fun that is today hardly an echo, differ from him for a shade as to the nature of those passages of time. I protest against the word: quarrels. There were not any. And I should like to make the note that our collaboration was almost purely oral. We wrote and read aloud the one to the other. Possibly in the end we even wrote *to* read aloud the one to the other: for it strikes me very forcibly that *The Nature of a Crime* is for the most part prose meant for recitation, or of that type.
-
-===Chinese===
-不过，既然我的合作者愿意，看在今天几乎连回声都不剩的"乐趣"的份上，请允许我在那些时光片断的性质上与他略有一点点分歧。我反对"争吵"这个词。根本没有什么争吵。而且我愿记下一笔：我们的合作几乎纯粹是口头的。我们写下来，然后互相朗读给对方听。也许到后来，我们甚至是为了朗读给对方听而写作：因为我十分强烈地感到，《罪之本性》在很大程度上是为朗诵而写的散文，或属于那一类。
-
-===Original===
-Anyhow, as the memory comes back to me overwhelmingly, I would read on and read on. One begins with a fine propulsion. Sometimes that would last to the end. But, as often as not, by a real telepathy, with my eyes on the page and my voice going on I would grow aware of an exaggerated stillness on the part of my Collaborator in the shadows. It was an extraordinary kind of stillness: not of death: not of an ice age. Yes, it was the stillness of a prisoner on the rack determined to conceal an agony. I would read on, my voice gradually sticking to my jaws. When it became unbearable I would glance up. On the other side of the hearth I would have a glimpse of a terribly sick man, of a convulsed face, of fingers contorted. Guido Fawkes beneath the *peine forte et dure* looked like that. You are to remember that we were very serious about writing. I would read on. After a long time it would come: "Oh!… Oh, oh!… Oh my God.… My dear Ford.… My dear faller.…" (That in those days was the fashionable pronunciation of "fellow.")
-
-===Chinese===
-不管怎样，随着回忆汹涌地涌回，我记得自己会一直读下去、读下去。一开始总有一股不错的冲劲。有时那股劲能一直撑到最后。但常常，凭借一种真正的心电感应，我眼睛盯着书页、嘴里读着，便会觉察到暗影中合作者那异乎寻常的安静。那是一种非同寻常的安静：不是死亡的安静，不是冰河世纪的安静。是的，那是拉肢刑架上一个囚犯决心隐忍剧痛时的安静。我会继续读下去，嗓音渐渐地黏在了颌骨上。等到无法忍受时，我便抬眼瞥一下。在壁炉的另一边，我会瞥见一个病得可怕的人，一张抽搐的脸，扭曲的手指。盖伊·福克斯（Guido Fawkes）在承受"重刑苛罚"（*peine forte et dure*）时大概就是这副模样。要知道，我们对待写作是非常认真的。我会继续读下去。过了很久，那句话才会来："哦！……哦，哦！……哦，我的天。……我亲爱的福特。……我亲爱的法勒。"（在那些日子里，这是"fellow"一词时髦的发音。）
-
-===Original===
-For myself, I would listen always with admiration. Always with an admiration that I have never since recaptured. And if there were admirablenesses that did not seem to me to fit in with the given scene I could at least, at the end of the reading, say with perfect sincerity: "Wonderful! *How* you do things!…" before beginning on: "But don’t you perhaps think.…"
-
-===Chinese===
-至于我自己，我总是怀着钦佩去倾听。总是怀着一种此后我再也没能重新获得的钦佩。即便其中有一些在我看来与既定场景不相称的精彩之处，在朗读结束时，我至少也能完全真诚地说："妙极了！你写得*真*好！……"然后才开始说："不过，你难道不觉得……"
-
-===Original===
-And I really do not believe that either my Collaborator or myself ever made an objection which was not jointly sustained. That is not quarrels. When I last looked through the bound proofs of *Romance* I was struck with the fact that whereas my Collaborator eliminated almost every word of action and eighty percent of the conversations by myself, I supplied almost all the descriptive passages of the really collaborated parts—and such softer sentiment as was called for. And my Collaborator let them get through.
-
-===Chinese===
-而我确实不相信，我的合作者或我曾提出过任何一个不被共同支持的异议。那不是争吵。上次我翻阅《传奇》的装订样书时，有一件事令我印象深刻：我的合作者删去了我写的几乎每一个动作描写和百分之八十的对话，而我则提供了真正合作部分几乎所有描写性段落——以及所需要的那些较柔和的情感。而我的合作者让它们保留了下来。
-
-===Original===
-All this took place long ago; most of it in another century during another reign; whilst an earlier but not less haughty and proud generation were passing away.
-
-F. M. F.
-
-===Chinese===
-这一切都发生在很久以前；其中大部分发生在另一个世纪、另一个王朝；那时，一个更早但不减其倨傲与自尊的一代人正在逝去。
-
-F. M. F.
 
 ## V / 五
 

@@ -1,260 +1,106 @@
-## XVII A Famous Victory / XVII 一场著名的胜利
+## Introduction / 引言
 
 ===Original===
-It was a great day for baseball when the far-famed Calumet club came to Catalpa to play the home nine. The visitors arrived by the evening train and were met at the station by the greater part of the Catalpa club, who escorted their friends to the hotel in which quarters had been engaged. To say that the strangers were objects of curiosity to the youths and lassies of the town would only faintly describe the enthusiasm with which they were received by the people of Catalpa. The morrow was to witness the final game of the struggle, already made sufficiently notable by the narrowness of the margin left for the two contestants, and by the notoriety given to it by the treachery of Ben Burton, now town-talk, but (thanks to the discretion of the players) not known outside of Catalpa.
+When we consider how strong a hold the pastime of baseball playing has upon our people, it is a little surprising that more frequent use of the game, as a framework, has not been made by writers of fiction. There are very few Americans, certainly very few of the younger generation, who are not only familiar with the nomenclature and rules of baseball, but are enthusiastic lovers of the sport. Even among the gentler sex, who may be regarded as spectators only of the game, there is to be found much sound information and an intelligent acquaintance with the details of baseball playing; while every hearty and wholesomely taught boy knows everything worth knowing about the game, the famous players, the historic contests, and the notable features of the sport, as practiced in various sections of the republic.
 
-So high ran the excitement that there were many sleepless youngsters in Catalpa, that night, although the seasoned veterans who were the actors in the drama slept as soundly as though the next day would not dawn, big with the fate of rival baseball clubs. Tom Selby, as his father reported, arose at frequent intervals through the night, looked out on the cloudless sky across which the harvest moon was riding, and went back to his bed with a deep-drawn sigh of satisfaction at the prospect of another fine day for the great match.
+To write an introduction to a story whose slender plot should be threaded on a baseball match seems to be an almost superfluous work. But I am glad that Mr. Brooks has undertaken to illustrate "The National Game" by a story of outdoor life, founded on fact and incidentally introducing personages which are not wholly creatures of his imagination. The tale here told very cleverly gives the reader a glimpse of the ups and downs, the trials and the triumphs of a baseball club. It is written by one who is thoroughly well informed of the things concerning which he gives such vivid pictures, and, while nothing is really needed to popularize the game, I am sure the story will commend itself to every lover of pure and wholesome literature.
 
-It was a beautiful day that lighted up the valley of Stone River; and the mellow October sun flooded the scene with splendor, when the crowds began to flow towards the Agricultural Fair Grounds, now refurbished with great care, and decorated with every available bit of bunting in the place. An enormous throng greeted the sight of the players as they entered the enclosure and made their way directly to the officers’ old rooms, now set apart for the use of the members of the two nines. Special trains had been run on the two railroads entering the town, and from the country round about came long lines of farm-wagons filled with rustic belles and beaux, stalwart young fellows from the rural districts, elder people from outlying villages, and small boys who had heard from afar the news of the great event that was about to happen, and had trudged into town from distant homes, carrying their frugal luncheons with them﻿—all bound to see the sport.
+A. G. Spalding
 
 ===Chinese===
-声名远播的卡柳梅特俱乐部（Calumet club）来到卡塔帕（Catalpa），与本地九人队交锋，这对棒球而言是个盛大的日子。客队乘傍晚的火车抵达，卡塔帕俱乐部的大部人马到车站迎接，把这些朋友护送到早已订好房间的旅馆。若说这些外乡人不过是镇上少男少女们好奇的对象，那还远远不足以形容卡塔帕人迎接他们的热情。翌日将见证这场较量的最后一战——留给两支参赛队伍的余地已如此之窄，加之本·伯顿（Ben Burton）的叛卖行径又为它平添了恶名，此事早已成了镇上街谈巷议的话题，只是（多亏球员们口风紧）还没有传出卡塔帕之外。
+想到棒球这项消遣在我们的国民心中占据着何等牢固的地位，小说作家们竟没有更频繁地借这项运动搭建故事框架，便多少令人感到意外。几乎没有哪个美国人不熟悉棒球的术语和规则——在年轻一代中更是如此，他们无一不是这项运动的热忱爱好者。即便是在通常只被看作比赛看客的女性中间，也不乏对棒球打法素有真知灼见、深谙其中门道的人；而每一个身心康健、教养有方的男孩，对于这项运动的一切值得知晓之事——著名的球员、历史性的赛事，以及共和全国各地开展这项运动的种种特色——无不了然于胸。
 
-当晚，群情激动之下，卡塔帕有许多孩子兴奋得睡不着觉；而那些久经沙场、真正登台唱主角的老将们却睡得香甜，仿佛明天根本不会到来——尽管那个日子满载着两家敌对棒球俱乐部的命运。据汤姆·塞尔比（Tom Selby）的父亲说，汤姆夜里屡屡起身，望着万里无云的夜空和空中高悬的收获月，然后回到床上，深深舒一口气，为大赛又将迎来一个大晴天而心满意足。
+为一部情节单薄、以一场棒球赛为线索的故事撰写引言，几乎是件多此一举的事。但布鲁克斯先生（Mr. Brooks）肯以一个取材于真实生活的户外故事来描绘“国家游戏”，并顺带引出几位并非全凭想象虚构的人物，这令我深感欣幸。书中所讲的这个故事，十分巧妙地让读者得以一窥一个棒球俱乐部的起起落落、磨砺与荣光。执笔者对他所生动描绘的事物无不了然于心；况且，这项运动本不需要任何人为它推广张目，但我确信，这个故事定会赢得每一位喜爱纯正健康文学的读者的青睐。
 
-照亮斯通河（Stone River）山谷的，是一个大好的晴天；十月醇美的阳光把满目景象洒照得灿烂辉煌，人群开始朝农业博览会场地涌去——场地如今已被精心修葺一新，镇上找得到的小旗子全被拿来做了装点。球员们走进围场、径直前往场地职员们的旧屋（如今辟作两支九人队队员的专用房间）时，一大群人迎着他们的身影张望。进出本镇的两条铁路都加开了专列，四乡则驶来一长列一长列的农用马车，车上坐满乡下的俊俏姑娘和小伙子、乡间来的结实青年、周边村庄的长者，还有那些从老远听说了即将举行的盛事、揣着简便的午饭从遥远的家中一路步行进镇的小男孩们——全都一心要来看这场比赛。
+A. G. 斯伯丁（A. G. Spalding）
+
+## I Great Expectations / I 远大前程
 
 ===Original===
-There was Judge Howell’s carriage, you may be sure, with the Judge, his pretty daughter, and his prim sister, eager for the sight, even Miss Anstress grimly admitting, as if under great mental pressure, that she did hope that the Catalpas would beat and so have done with what she thought a long and very unnecessary contest for the championship of the State. There, too, was old Rough and Ready, alert and spry as a lad of nineteen, making himself very busy trimming the flags, inspecting the grounds, and running of errands for the players, conscious that but for him the game could not go on. There was a great and tumultuous cheer when the two nines, clad in their uniforms, finally emerged from the unpainted little buildings near the judges’ stand in which they had made ready for the game. Hank Jackson, with what some thought was unparalleled impudence, under the circumstances, but which may have been prompted by a spasm of repentance, stood up on his seat and proposed “three rousing cheers for the Catalpa nine” as that famous organization filed into the Diamond Field. Whereupon, Mr. Heaton, fixing his fond paternal eye on his son, now wearing the uniform of the home club, waved his tall hat and asked for three cheers for the visitors, and these were given with a will.
+Alice Howell was flattening her pretty nose against the window pane as she looked ruefully out into the misty atmosphere that surrounded her father’s house in North Catalpa. It was eight o’clock in the morning, and the great baseball match was set for two o’clock, that afternoon. As soon as she had risen, Alice had run to the window to see what were the signs of the sky, for Alice was an ardent lover of the American game, and her heart was set on the great match that was to come off on the Agricultural Grounds, near Catalpa, that day. The sky was dull and lowering, and there was little chance that the game would be called.
+
+“Your father, the Judge, says you should come to breakfast right away, miss,” said the little handmaid of the house.
+
+Alice turned from the window with an impatient sigh, saying “Oh dear, Jessie, do you suppose the Jonesville Nine will come up to play the Catalpas, this afternoon?”
+
+“ ’Deed I don’t know, miss. I hope so, for Miss Anstress has promised me that I shall go over to see the game if it is played, and goodness only knows when I shall get off again to see a baseball match if I don’t go today.”
 
 ===Chinese===
-你尽可以相信，豪厄尔法官（Judge Howell）的马车也到了，车上坐着法官、他漂亮的女儿和他古板拘谨的妹妹，都一心想看这场比赛；就连安斯特丽丝小姐（Miss Anstress）也板着脸承认——仿佛承受着巨大的思想压力——她确实希望卡塔帕队能赢，好早点结束这场在她看来旷日持久且大可不必的州冠军争夺战。「老硬汉」（Rough and Ready）也在那儿，机敏矫健得像个十九岁的小伙子，忙不迭地修整旗子、检查场地、替球员们跑腿，深信若没有他，这比赛就办不成。当两支九人队身穿队服、终于从裁判台旁那几间未上漆的小屋里走出时（他们就是在那儿更衣备赛的），场中爆发出一阵惊天动地的欢呼。汉克·杰克逊（Hank Jackson）站到座位上，提议「为卡塔帕九人队三呼喝彩」——在那样的情形下，有人觉得这脸皮厚得无以复加，不过这也可能是一时悔悟使然——此时那支赫赫有名的队伍正鱼贯步入内场。紧接着，希顿先生（Mr. Heaton）把他慈父般的目光落在身穿主队队服的儿子身上，挥起那顶大礼帽，请众人为客队三呼喝彩，大家也痛痛快快地喊了三嗓子。
+爱丽丝·豪厄尔把她那俊俏的鼻子贴在窗玻璃上，愁眉苦脸地望着北卡塔帕她父亲家周围雾蒙蒙的天色。此时是早晨八点，那场盛大的棒球赛定在当天下午两点。爱丽丝一起床就跑到窗前看天象，因为她是这项美国运动的狂热爱好者，一心惦记着那天要在卡塔帕近旁农业场地举行的大赛。天色阴沉压抑，比赛能开场的希望微乎其微。
+
+「小姐，您父亲法官老爷说，请您马上过来用早餐。」家里的小女仆说。
+
+爱丽丝不耐烦地叹了口气，从窗前转过身来，说：「哎呀，杰茜（Jessie），你说琼斯维尔九人队今天下午会来跟卡塔帕队打吗？」
+
+「俺可不知道，小姐。俺盼着来，因为安斯特丽丝小姐答应过俺，要是比赛开得成，就让俺过去看。天知道，今儿要不去，俺下回再有机会看棒球比赛得等到什么时候。」
 
 ===Original===
-“Ah!” sighed Alice, as the Catalpas lost the toss and went to the bat at the direction of their antagonists, “that is a bad sign; but I have made up my mind not to notice any more signs, good, bad, or indifferent.”
+“But look at the weather! It’s as dark as a pocket, and it looks as if it might rain at any moment. Oh dear! oh dear! it’s too bad, so it is. And this is to be the last game of the season, and the decisive one, too.” And so, more talking to herself than to the small servant who trotted behind her, with a sympathetic air, the pretty Miss Alice went to the breakfast-table where her father waited for her with an aspect of amused dignity.
 
-“A sensible conclusion, child,” said the aunt. “I have heard that baseball players are as superstitious as sailors, and that is one reason why I think that the game must be debasing to the morals of the players.”
+“One cannot see across the river for the fog, papa,” said the girl, with a disconsolate tone, as she seated herself. “The fences are dripping with moisture, and the dam roars just as it always does when there is a rainstorm coming up. How very provoking!”
 
-Alice laughed loud and long at this, and even the Judge relaxed his face into a smile as he heard the sage observation of the elderly lady before him.
+“Well, and has my little girl forgotten that it was the day before yesterday that Farmer Boggs was in here from Sugar Grove and said that unless they had more rain before the frosts set in, it would be a hard year for winter wheat? And wasn’t it my little girl who said that she wanted Stone River running full, this fall, in order that she might enjoy her new club skates when the ice came?”
 
-“Pay attention, Alice,” said her friend Ida, “there goes that handsome Larry to the bat!”
+“But, papa, the crops can wait a day or two for the fall rains, I am sure, and I should be willing to give up a whole winter’s skating if the Catalpas would only beat the Jonesville Nine﻿—the horrid fellows! And I am sure they would beat them, if they only played them today, for they are in capital form now.”
 
 ===Chinese===
-「啊！」卡塔帕队掷币猜输、按对方的裁定率先上场击球时，爱丽丝（Alice）叹道，「这是个凶兆；不过我已下定决心，什么兆头都不再理会了，管它是吉是凶还是不好不坏。」
+「可你瞧这天气！黑得像口锅底，随时都可能下起雨来。哎呀！哎呀！真是太糟了，真是的。这可是本赛季最后一场比赛，还是定胜负的一战呢。」漂亮的爱丽丝小姐就这样自言自语——倒不是说给那个满脸同情、小步跟在她身后的小女仆听——一路走到早餐桌前，她父亲正带着几分觉得有趣的庄重神气等她。
 
-「这才是明理的结论，孩子。」姑母说。「我听说棒球球员跟水手一样迷信，这也是我认为这项比赛必然败坏球员道德的原因之一。」
+「雾大得连河对岸都望不见，爸爸。」姑娘落座时郁郁地说。「栅栏上凝着水珠直往下滴，拦河坝轰轰作响，每逢暴雨将至它都是这样。真叫人生气！」
 
-爱丽丝听了大笑不止，就连法官听见眼前这位老太太的高论，绷着的脸也松开成了微笑。
+「唔，我的小姑娘忘了没有，前天博格斯农夫（Farmer Boggs）从舒格格罗夫来这儿，说过霜降之前要是没有更多雨水，今年的冬小麦就难过了？再说，想要斯通河今年秋天涨满水、好等上冻时穿她那双新冰鞋痛痛快快滑一场的，不正是我的小姑娘吗？」
 
-「留神，爱丽丝。」她的朋友艾达（Ida）说，「那位英俊的拉里（Larry）上场击球了！」
+「可是，爸爸，庄稼等秋雨，晚一两天总是等得起的，我敢肯定；只要卡塔帕队能打赢琼斯维尔九人队——那帮可恶的家伙！——哪怕让我放弃整整一冬的滑冰我也心甘情愿。而且我敢说，只要今天就同他们打，卡塔帕队准能赢，因为他们现在的状态好极了。」
 
 ===Original===
-But it was needless to direct attention to the player. Every eye was fixed on the favorite as he lifted his bat jauntily and took his position with a knowing smile to Sam Morse, the Calumets’ pitcher, as if in recognition of their former contests. But Larry, and Sam Morrison, who succeeded him, failed to hit the ball safely. And Neddie Ellis, who came next to the bat, secured his base only by an error on the part of Captain Ayres, at first base. There was then a chance for the Catalpas to score, but this was destroyed by Charlie King’s going out on a fly. Equally unsuccessful were the Calumets, who now came to the bat with high hopes. Darius Ayres hit a fly to John Brubaker, in the right field, and that vigorous young man neatly captured the ball amid the plaudits of his fellow townsmen, who were plainly glad of the least occasion for hilarity. Sam Morse was retired at first base, and John Handy hit a skyscraper to Neddie Ellis, ending the first inning without a run.
+“Hush! hush! my daughter,” said Judge Howell, with a little shudder, “that is slang that you are using, and I shall have to curtail your baseball amusement if you are so ready to pick up the jargon of what they call, I believe, ‘The Diamond Field,’ for I do not want my daughter to mingle the slang of the game with her mother’s mode of speech.”
+
+The Judge was somewhat prosy and not at all in love with the noble game which his daughter, in common with all of the girls of Catalpa, and of the whole Stone River country, for that matter, followed with so much enthusiasm.
 
 ===Chinese===
-不过，根本用不着提醒大家去注意这位球员。这位众人的宠儿轻快地举起球棒，朝卡柳梅特队的投手萨姆·莫尔斯（Sam Morse）会心一笑，摆好了击球姿势，仿佛在追认两人昔日交锋的旧谊，此时全场每一双眼睛都盯在他身上。然而拉里，以及随后上场的萨姆·莫里森（Sam Morrison），都没能击出安全的安打。再接下来上场的内迪·埃利斯（Neddie Ellis），也只是靠一垒的艾尔斯队长（Captain Ayres）一次失误才上了垒。这时卡塔帕队本有得分之机，却因查利·金（Charlie King）击出高飞球被接杀而化为泡影。卡柳梅特队满怀希望上场击球，同样一无所获。达赖厄斯·艾尔斯（Darius Ayres）击出一记高飞球飞向右野的约翰·布鲁贝克（John Brubaker），这位精壮的小伙子利落地把球接住，赢得同城乡亲们的喝彩——他们显然巴不得有个由头热闹一番。萨姆·莫尔斯被杀出局于一垒，约翰·汉迪（John Handy）朝内迪·埃利斯击出一记冲天高球，第一局就此结束，双方均无一分。
+「嘘！嘘！我的女儿。」豪厄尔法官微微打了个寒噤说。「你这是在用俚语了。你要是这么轻易就学会了那个被他们——我记得——称作『内场』的行当里的行话，我就不得不削减你看棒球的乐趣了，我可不想让我的女儿把球场上的俚语，掺进她母亲那一路的谈吐里。」
+
+这位法官有点迂阔乏味，对这项高尚的运动全然不来电；而他的女儿，同卡塔帕乃至整个斯通河地区的所有姑娘一样，追起这项运动来可是热情如火。
 
 ===Original===
-Again both clubs, watching each other with rigid scrutiny, failed to score a run. Each of the nines played a model fielding game and the result was that not a player reached first base in safety. For the Catalpas, Hart Stirling struck out; John Brubaker hit a slow ball to Jamie Kennedy who fielded him out at first base, and Hiram Porter went out on a fly to James McWilliams.
+The baseball club of Catalpa was made up of some of the finest young fellows in the town. Catalpa was situated on both sides of Stone River, in northern Illinois. It was a busy manufacturing and milling community, and from its homes had gone many a stalwart young chap to fight his country’s battles in the southwest. The survivors of the company that went out and came back, decimated as to numbers and not all sound in body, founded the first baseball club of the region. The members of the club called themselves “The Catalpas,” after their town. Most of the players lived on the north side of the river, and were soon dubbed “The North Catalpas” by their rivals who, living on the other side of the stream, and in the main portion of the town, and forming another club, arrogated to themselves the title of “Catalpa’s Champions.”
 
-The Calumets were retired with equal precision and celerity, Rob Peabody being thrown out at first base by Albert Heaton, Tom Shoff meeting his fate at the same point at the hands of Hart Stirling, while Glenn Otto failed to hit the ball, although he made three mighty strokes at it.
+Gradually, the membership of the two organizations changed. The old soldiers retired in favor of their sons and nephews. The club on the south side of the river was reorganized and an entirely new set of young men came into it. The name of “The Dean County Nine,” was given to the southside club, and, as it was largely composed of young men who worked in the flouring mills and the lumberyards along the river front, it was famous for the brawn and muscle of its players.
 
-The third inning began without a run to the credit of either club, and it ended in like manner. The Catalpas went to work with a will that promised to achieve something for their success, but they were forced to yield to the strong fielding game played by the visitors. Al Heaton made his first appearance at the bat, and a little rustle of applause ran around the crowded seats as he stepped lightly to his position. He had been “a little shaky,” as he expressed it confidentially to his friend Larry, but the welcome he received from the spectators gave him a bracing of the muscles, and he hit a hard ball to the right field, where it was captured neatly by Rob Peabody. “The Lily” next tried his best to hit the ball, but he could not send it out of the diamond, and, as Deputy Sheriff Wheeler remarked, “he died at first base.” Larry Boyne fared no better than his predecessors, as he hit up a very easy fly which fell to the lot of Shoff. It was the work of a few minutes to dispose of the Calumets. Jamie Kennedy struck out; Charlie Webb was retired at first base, after hitting a hot ball to Hart Stirling, and McWilliams went down before the deceptive curves of the Catalpas’ pitcher.
+The Catalpa Nine, on the other hand, was made up of students in the Seminary, young fellows in the law and county offices of the town, and sons of gentlemen of leisure. There was a chasm as wide as Stone River fixed between the Dean County Nine and the Catalpa Nine, so far as social relations were concerned. The Dean County players called the Catalpas “Aristocrats” and the Catalpas retorted with the epithet of “Stalwarts” applied to their town rivals. When it is added that the finest residences were built on the north side of the river dividing the town, and that the men of more moderate means dwelt on the business side of the stream, the reason for the imaginary line of separation betwixt the two ball clubs will be more apparent.
 
 ===Chinese===
-第二局，两队依旧以严苛的目光互相盯防，谁也没能得分。两支九人队的防守都堪称模范，结果竟没有一个球员能安全踏上一垒。卡塔帕队这边，哈特·斯特林（Hart Stirling）三振出局；约翰·布鲁贝克击出一记慢速地滚球，被杰米·肯尼迪（Jamie Kennedy）接起传杀于一垒；海勒姆·波特（Hiram Porter）击出高飞球，被詹姆斯·麦克威廉斯（James McWilliams）接杀出局。
+卡塔帕的棒球俱乐部由镇上一些最出色的年轻人组成。卡塔帕坐落在伊利诺伊北部、斯通河的两岸。这是一个以制造业和磨坊业为主的繁忙市镇，从这里的家家户户，曾走出许多结实的小伙子，去西南边疆为国征战。当年出征又归来的人们中，那些虽然折损大半、身体也不尽完好的幸存者，创立了本地区第一个棒球俱乐部。俱乐部成员以自己镇子的名字，自称「卡塔帕队」。大多数球员住在河的北岸，很快就被对手们戏称为「北卡塔帕队」；那些对手住在河对岸、镇子的主体部分，另立了一支俱乐部，自封为「卡塔帕冠军队」。
 
-卡柳梅特队也同样精准利落地被解决掉：罗布·皮博迪（Rob Peabody）被阿尔伯特·希顿（Albert Heaton）传杀于一垒，汤姆·肖夫（Tom Shoff）在同一地点栽在哈特·斯特林手里，格伦·奥托（Glenn Otto）虽然挥了三记猛棒，却连球都没碰着。
+渐渐地，两个组织的成员都换了血。老兵们退了下来，把位置让给儿子和侄子。河南岸的俱乐部经过改组，进来了全新的一批年轻人，得了「迪安县九人队」的名字；由于队员大多是河滨面粉厂和木材场上干活的年轻人，它以球员的膂力和筋骨闻名。
 
-第三局开始时双方账上都没有一分，结束时也是如此。卡塔帕队鼓足干劲上场，一副要为胜利干出一番名堂的架势，却被客队坚固的防守逼得无从施展。阿尔·希顿（Al Heaton）头一回上场击球，当他轻快地走向自己的位置时，拥挤的看台四周响起一阵细碎的掌声。他曾私下对朋友拉里说自己「有点发怵」，但观众给他的欢迎使他浑身筋骨为之一振，他击出一记又急又猛的球飞向右野，被罗布·皮博迪利落地接住。「百合」（The Lily）接着奋力挥棒，却无法把球打出内场，正如惠勒副治安官（Deputy Sheriff Wheeler）所说，「他死在一垒上」。拉里·博因（Larry Boyne）也不比前几位走运，他击出一记极易接杀的高飞球，落进了肖夫的手心。打发卡柳梅特队出场只花了几分钟工夫：杰米·肯尼迪三振出局；查利·韦伯（Charlie Webb）击出一记烫手的急球飞向哈特·斯特林后，被杀出局于一垒；麦克威廉斯则败倒在卡塔帕队投手变幻莫测的弧线球下。
+卡塔帕九人队则由学院（Seminary）的学生、镇上法律界和县署机关里的年轻人，以及有闲绅士人家的子弟组成。论社交往来，迪安县九人队同卡塔帕九人队之间隔着一道同斯通河一样宽的鸿沟。迪安县球员称卡塔帕队为「贵族队」，卡塔帕队则回敬镇上对手一个「壮汉队」的诨名。再补上一句——分剖全镇的那条河，北岸盖着最气派的宅邸，家道次一些的人则住在商肆所在的南岸——两家球会之间那条无形的分界线缘何而来，就更清楚了。
 
 ===Original===
-“Three innings and not a run yet!” was the exclamation of Miss Ida Boardman. “Why, both clubs seem to be watching each other as a cat would watch a mouse! I wonder if either will score a run in this game? If they don’t, I shall feel as if my time was wasted, shan’t you, Alice?”
-
-But Miss Alice, with a demure glance at her aunt, who beheld the field with a listless manner, declared that the playing was simply splendid, and she pitied anybody who could not appreciate the wonderful fielding of the two clubs. She wished victory for the home nine; but she could not withhold her generous praise for the fine playing of the visitors.
+After repeated and not always friendly matches between the rival clubs, they were drawn together by the appearance of a common enemy. From the little town of Jonesville, situated eighteen miles down the river, came the Jonesvillians, as they called themselves, a powerful and well-trained nine. They had challenged and vanquished the nine of Dry Plains, the Blue Falls Nine, and their own Home Club, commonly known through the Stone River region as “The Jonesville Scrubs.” Flushed with victory, the Jonesvillians had challenged and played two games with the Catalpas, contesting the championship of northern Illinois. It must be admitted that the record of neither of the two Catalpa clubs was one of which the people of the town had any right to be proud. Both clubs, while closely contesting with each other, had been repeatedly beaten by visitors from the surrounding region. Naturally the sympathies of the “Stalwarts” was with the “Aristocrats” when an out-of-town club came to try conclusions. Every true son and daughter of the town of Catalpa was hotly enlisted for the home nine in any contest that might be fought out for the championship. It was aggravating that the Jonesville Nine, most of whom were rough and loud-talking fellows, should conquer the whole country, from the Wisconsin line to Lasalle, and from Chicago to the Mississippi River.
 
 ===Chinese===
-「三局了，还一分没得！」艾达·博德曼小姐（Miss Ida Boardman）叫了起来。「哎呀，这两支队简直像猫盯着耗子似的互相盯着！我倒要看看，这场球里还有没有人能得上一分？要是再不得分，我就觉得我这工夫算白费了，你不觉得吗，爱丽丝？」
-
-爱丽丝小姐却端庄地瞥了一眼懒洋洋望着球场的姑母，宣称这场球打得实在精彩，谁要是不懂得欣赏两队出神入化的防守，她真要替那人惋惜。她盼着主队获胜，但对客队的漂亮球艺，她也毫不吝惜慷慨的赞美。
+两支对头球会你来我往交手多次，彼此也并非总是客客气气，后来一个共同敌人的出现，把它们拉到了一处。从河下游十八英里的小镇琼斯维尔，来了自称「琼斯维尔佬」的一支人马——一支实力强大、训练有素的九人队。他们先向德赖普莱恩斯（Dry Plains）的球队、蓝瀑九人队（Blue Falls Nine）以及他们自己的本乡俱乐部下了战书并一一击败——那支本乡俱乐部在斯通河一带通称「琼斯维尔杂牌军」（The Jonesville Scrubs）。凯歌高奏的琼斯维尔佬又向卡塔帕队挑战，打了两场，争夺伊利诺伊北部的冠军。必须承认，卡塔帕这两家球会的战绩，都谈不上让镇民有什么可夸口的。两家球会互相咬得紧，却都屡屡败给周边地区来访的球队。外乡球队前来一决高下时，「壮汉队」的人心自然向着「贵族队」。凡是为冠军衔可能开打的比赛，卡塔帕镇每一个真正的儿女，无不踊跃站在主队一边。令人憋气的是，琼斯维尔九人队——其中大多是大嗓门的粗鲁家伙——竟横扫了从威斯康星州界到拉萨尔（Lasalle）、从芝加哥到密西西比河的整个地界。
 
 ===Original===
-When Sam Morrison went to the bat for the Catalpas, there was on his face a look of determination that indicated mischief, as his admirers said among themselves. “The Lily” said, “It is high time that something was done, and we must be the first to send a man across the plate.” Sam hit a difficult grounder to Handy, who allowed the base runner to reach the first bag in safety, by making a poor throw to Ayres, after accomplishing a first-rate stop, at third base. Neddie Ellis made his first base hit of the game, and this advanced Morrison to third base.
-
-The next two strikers, Charlie King and Hart Stirling, threw a gloom over the spirits of the Catalpas and their allies sitting in rapt silence in the benches around, by going out at first base. As John Brubaker, the redoubtable, handled his bat in this inning, the attention of the spectators was fixed on him when he took his position. The eyes of Sam Morrison and Neddie Ellis were also riveted on John; the former was on third base, and Neddie had succeeded in reaching the second bag in safety. Anxiously did they wait to be sent around homewards. John hit a ball over the head of Tom Shoff which secured him two bases and his club the same number of runs, as Morrison and Neddie finished the circuit of the bases on this timely hit of the right fielder of the home nine. A great roar of applause went up from the assemblage, and the moisture gathered in the eyes of some of the more impressionable of the fair ones among the spectators. It was an auspicious moment for the Catalpas. The spirits of the onlookers were slightly dampened, however, by Captain Hiram’s being put out, which ended this half of the inning.
+That was the reason why Miss Alice Howell, the only daughter and the spoiled child of the eminent and widowed district Judge, should be downcast and fidgety when she looked out and saw, on this fateful morning, that the weather gave signs of being unfit for the decisive game for the championship. The Jonesville Nine had won the first game. The Catalpas were victors in the second game. Today, if all went well, would give the championship to the Catalpas. The Catalpas had regularly whitewashed the Dean County Nine, in spite of their stalwart strength. But they had failed to hold their own against many another club from other portions of the country roundabout. In the first game for the championship, the Catalpas had beaten the Jonesvillians by a score of 24 to 13﻿—an overwhelming defeat for the downriver club. But the Jonesville men had carried off the second game with a score of 14 to 13, which was a close game, and was lost by the Catalpas, as their friends all said, by the Catalpas being in bad condition. Albert Heaton, the catcher, was afflicted with blistered hands and could do very little effective work behind the bat; and George Buckner, center fielder, had been obliged to leave the field just before game was called, on account of a sudden sickness in his own home; and this necessitated sundry changes that demoralized the Nine, and disarranged their plans.
 
 ===Chinese===
-轮到萨姆·莫里森为卡塔帕队上场击球时，他脸上那副坚决的神色透着一股不怀好意——他的崇拜者们私下这么议论。「百合」说：「早该有点动静了，送人踏过本垒的必须是我们先来。」萨姆朝汉迪击出一记刁钻的地滚球，汉迪在三垒边完成了一次一流的扑接，随后传给艾尔斯的球却失了准头，让跑垒员安然踏上一垒。内迪·埃利斯击出本场自己的第一支安打，把莫里森送上了三垒。
-
-接下来的两名击球员查利·金和哈特·斯特林双双被杀于一垒，让卡塔帕队以及屏息默坐在四周看台上的拥护者们心头一沉。轮到威名赫赫的约翰·布鲁贝克在本局执棒时，他一站上击球位置，观众的目光便都聚在他身上。萨姆·莫里森和内迪·埃利斯的眼睛也紧盯着约翰：前者在三垒上，内迪也已安然上到二垒。两人焦灼地等着被送绕垒回本。约翰击出一记越过汤姆·肖夫头顶的球，为自己挣得两个垒，也为俱乐部挣得同样数目的两分——随着主队右野手这记及时安打，莫里森和内迪一口气跑完了绕垒全程。全场爆发出雷鸣般的掌声，观众中几位心软易感的女士眼里都湿润了。这对卡塔帕队是个吉利的时刻。不过，海勒姆队长的被封杀出局让旁观者的兴致稍稍受挫，这半局也随之结束。
+正因如此，在这个要紧的早晨，爱丽丝·豪厄尔小姐——这位丧偶的名门地区法官的独女、掌上明珠——望着窗外，见天气分明不宜举行这场定冠军归属的大赛，才会垂头丧气、坐立不安。第一场琼斯维尔九人队赢了。第二场卡塔帕队取胜。今天，倘若一切顺利，冠军就将归卡塔帕队所有。卡塔帕队虽面对迪安县九人队壮汉般的膂力，却总能把对方剃成光头；可对四乡八里来的其他球会，他们就没法稳占上风。冠军争夺的第一场，卡塔帕队以 24 比 13 击败琼斯维尔佬——对这支下游球队是一场惨败。但第二场琼斯维尔人以 14 比 13 险胜，那是一场咬得极紧的比赛；正如卡塔帕队的朋友们众口一词所说，他们输在状态不佳。捕手阿尔伯特·希顿双手磨出了水泡，在本垒板后面几乎派不上用场；中外野手乔治·巴克纳（George Buckner）又在临开赛前因家中突染急病不得不离场；这就免不了种种临时调动，把全队搞得方寸大乱，部署尽失。
 
 ===Original===
-Nor was the scoring of runs to be confined to one club. The Calumets, in their half of the inning, also “broke the ice,” as Rob Peabody expressed it to Shoff. Captain Darius hit the first ball pitched and it yielded him a base hit. Sam Morse struck up an easy fly which fell before the skillful fielding of Sam Morrison. Next to the bat came John Handy, who imitated the example of John Brubaker, sending home his captain on a two-base hit. Rob Peabody took his base on called balls, but was put out by a neat double play. Tom Shoff hit a ball to Al Heaton who threw it to Stirling, who put out Peabody and then threw it to first base in time to head off Thomas; and the fourth inning was closed with the Catalpas two to one for their competitors. Whereat there was a thundering round of applause from the partial spectators.
+“And after all,” said Alice, exultantly, as she recounted these facts to her father, on the morning of the fateful day, “after all, the Jonesvillians only beat by one run. Today, the Catalpas are in splendid form﻿—condition, I mean, and if it only would clear off, I am sure they will send the Jonesville fellows down the river with what Ben Burton calls ‘a basket of goose eggs,’﻿—I beg pardon, papa, for this bit of slang; but you will observe that it is a quotation.”
 
-Inspired by this token of their success, the sons of Catalpa went cheerily to the bat and began what proved to be a fruitless attempt to increase the lead of their club. Albert Heaton, their first striker, made a base hit and reached second base on a bad throw by Charlie Webb, but he was left there, as “The Lily,” Larry Boyne, and Sam Morrison were all retired at first base. Here the Calumets played a first-rate game and ran the bases in fine style, taking advantage of two errors committed by their opponents, which allowed them to score the single run needed to put them on even terms. Glenn Otto, the first striker, went out on a fly to Larry Boyne. The next man to the bat was Jamie Kennedy, who hit a line ball to Sam Morrison, who fumbled it and allowed the base runner to reach the first bag safely. Kennedy then succeeded in reaching the second base by a passed ball, and was sent across the home plate by Charlie Webb, who struck the ball for a base hit. McWilliams went out on a foul fly to “The Lily,” and Darius Ayres ended the inning, being fielded out at first base.
+“Yes, from a favorite author,” said the Judge, rising from the breakfast table, with a shrewd smile.
 
-===Chinese===
-得分也不独归一队。卡柳梅特队在自己的半局里同样「打破了坚冰」——罗布·皮博迪对肖夫如此形容。达赖厄斯队长击中投来的头一记球，得了一支安打。萨姆·莫尔斯击出一记轻易的高飞球，落进萨姆·莫里森娴熟的防守之手。接下来上场击球的是约翰·汉迪，他效法约翰·布鲁贝克的榜样，以一支二垒安打把队长送回了本垒。罗布·皮博迪靠坏球保送上了一垒，却在一记干净利落的双杀中被杀出局。汤姆·肖夫把球击向阿尔·希顿，希顿传给斯特林，斯特林封杀皮博迪，随即又及时把球传往一垒，赶在托马斯之前把他堵杀出局；第四局就此结束，卡塔帕队两分，对手一分。偏袒主队的观众闻声爆出一阵雷霆般的掌声。
-
-受这一成功之兆的鼓舞，卡塔帕的子弟们欢欢喜喜地执棒上阵，开始了一番为本队扩大领先的尝试，结果却证明是徒劳。他们的第一位击球员阿尔伯特·希顿击出安打，又借查利·韦伯一次传坏球上了二垒，却被晾在了那里——「百合」、拉里·博因和萨姆·莫里森接连被杀出局于一垒。这一局里卡柳梅特队打得极为出色，跑垒跑得漂亮，利用对手的两次失误，拿下了把比分拉平所必需的那一分。他们的第一位击球员格伦·奥托击出高飞球，被拉里·博因接杀。下一个上场击球的是杰米·肯尼迪，他击出一记平直球飞向萨姆·莫里森，莫里森接球失手，让跑垒员安然上了一垒。肯尼迪又借一次捕手漏接上了二垒，随后查利·韦伯击出安打，把他送过了本垒。麦克威廉斯击出界外高飞球被「百合」接杀，达赖厄斯·艾尔斯被防守传杀于一垒，这一局到此结束。
-
-===Original===
-In the sixth inning, the Catalpas once more took the lead. Neddie Ellis led off with a base hit and was followed by Charlie King, who secured his base by an error on the part of Glenn Otto. Hart Stirling went out on a fly to Rob Peabody and was followed at the bat by John Brubaker, who hit safely and so sent in Neddie Ellis amidst the cheers of the excited spectators, now fairly alive with enthusiasm. Hiram Porter was thrown out at first base, and Al Heaton hit a long fly to McWilliams, which the latter deftly captured, and the crowd, apparently anxious to seem impartial, loudly applauded the catch.
-
-The Calumets failed to tally one in their half of this inning. Sam Morrison made a base hit and Peabody went to first on a trifling error by Captain Porter, but Handy, Shoff and Glenn Otto were retired in quick succession, the first-named at first base and the other two on high flies to the outfielders.
+Alice flushed, a little angrily, perhaps, for she did not like Burton, although he was her cousin and was said to be a suitor for her favor.
 
 ===Chinese===
-第六局，卡塔帕队再次取得领先。内迪·埃利斯以一支安打开局，随后是查利·金，他借格伦·奥托的一次失误上了垒。哈特·斯特林击出高飞球被罗布·皮博迪接杀，接着上场击球的是约翰·布鲁贝克，他击出安全安打，把内迪·埃利斯送回了本垒，兴奋的观众齐声欢呼，此刻他们的热情已全然沸腾。海勒姆·波特被传杀于一垒，阿尔·希顿朝麦克威廉斯击出一记长远的高飞球，被后者灵巧地接住，人群显然急于显得不偏不倚，也为这次接球大声喝彩。
+「说到底，」在那个关系重大的早晨，爱丽丝向父亲细数这些旧账时喜形于色地说，「说到底，琼斯维尔佬也只赢了一分。今天，卡塔帕队状态好极了——我是说『状态』——只要天能放晴，我敢保证，他们准会用本·伯顿说的那句『一篮子鸭蛋』，把琼斯维尔那帮家伙打发回河下游去——请您原谅，爸爸，这是一句俚语；不过您得承认，这可是引用来的。」
 
-卡柳梅特队在他们这半局里一分未得。萨姆·莫里森击出一支安打，皮博迪借波特队长一次微小的失误上了一垒，但汉迪、肖夫和格伦·奥托接连被杀出局——头一位被杀于一垒，后两位击出的高飞球都被外野手接杀。
+「是啊，还是从一位心爱的作家笔下引用来的呢。」法官从早餐桌旁站起身，露出一个会心的微笑。
 
-===Original===
-Once more the Catalpas added to their score, the glory of making a home run falling this time to “The Lily.” Coming to the square, he swung his ashen bat over his shoulder, and selecting a “drop ball,” he hit with a will and with all his might, and the sphere flew far over the center fielder’s head, giving the gratified catcher of the home nine the first and only home run of the game. Before the ball could be returned to the diamond, Van Orman had cleared the circuit of the bases, and, as he seated himself breathlessly on the players’ bench, he was greeted with a hearty round of cheers from the excited throng. Cries of “Good for ‘The Lily’ of Catalpa!” burst from the multitude, and Ida Boardman waved her scarf at the bashful William, who detected the compliment from his post on the opposite side of the amphitheater.
-
-“Get up, Bill, and show yourself proud!” cried Neddie Ellis. “You have won an encore.” At this, Bill heaved up his burly form, doffed his cap and grimly bowed to the spectators, who cheered him more wildly than ever.
-
-===Chinese===
-卡塔帕队再度添分，这次立下本垒打功勋的是「百合」。他走上击球位置，把白蜡木球棒抡过肩头，瞅准一记「下坠球」，全力以赴、使出浑身力气猛然一击，那白球远远飞越中外野手的头顶，让主队的捕手心满意足地收获了本场比赛第一支也是唯一一支本垒打。球还没能传回内场，范奥曼（Van Orman）已经跑完了绕垒一周，气喘吁吁地在球员席上坐下，激动的人群朝他爆出一阵由衷的欢呼。「好样的，卡塔帕的『百合』！」的喊声从人群中迸出，艾达·博德曼朝那位腼腆的威廉（William）挥动围巾，而他正从环形看台对面自己的位置上察觉到了这份恭维。
-
-「起来呀，比尔，昂首挺胸让大家瞧瞧！」内迪·埃利斯喊道。「你可赢得了一次返场。」闻言，比尔撑起他魁伟的身躯，脱下帽子，一本正经地向观众们鞠了一躬，观众们欢呼得比先前更狂热了。
-
-===Original===
-But Larry, who now took his bat to the square, was the cynosure of all eyes. Somehow, the confidence of the great assembly was with him always, even as their affection seemed lavished on peachy-cheeked Neddie Ellis. But Larry failed to win the plaudits that would have readily followed the least pretext for a burst of applause. He made a single hit, but did not score a run, as Sam Morrison, Neddie Ellis and Charlie King were rapidly retired, one after another. In this inning, the Calumets succeeded in keeping themselves within one run of their opponents. Jamie Kennedy made a two-base hit, and, after Charlie Webb and James McWilliams were retired at first base, they scored a run which was achieved by Captain Darius Ayres making a base hit. Sam Morrison ended the inning by going out on a liner to Larry Boyne.
-
-===Chinese===
-这时执棒走上击球位置的拉里，成了全场万众瞩目的焦点。不知怎的，广大观众的信心总是寄托在他身上，正如他们的疼爱似乎都倾注在面若桃腮的内迪·埃利斯身上。然而拉里这回没能赢得喝彩——哪怕给他一星半点的由头，掌声都会毫不迟疑地响起。他击出一支一垒安打，却没有得分，因为萨姆·莫里森、内迪·埃利斯和查利·金被接连迅速地杀出局。在这一局里，卡柳梅特队成功把自己与对手的差距保持在一分之内。杰米·肯尼迪击出一支二垒安打，在查利·韦伯和詹姆斯·麦克威廉斯先后被杀出局于一垒之后，达赖厄斯·艾尔斯队长以一支安打为他们拿下一分。萨姆·莫里森击出一记平直球落到拉里·博因手中，被接杀出局，这一局方告结束。
-
-===Original===
-The score now stood four to three in favor of the Catalpas, and as “The Lily” sagely remarked, “It’s anybody’s game.” The home club tried every possible maneuver to increase their lead; but all was in vain. The contest was now drawing to a close, and the least bit of luck falling into the hands of the visiting nine would carry them so far ahead that defeat would be inevitable for the Catalpa club. Hart Stirling, John Brubaker, and Hiram Porter, the first three strikers for the home club, went out very quickly in the order named. Then the Calumets came to the bat with high hopes of securing at least the one run needed to bring them up to an even score with their adversaries. But they, too, were doomed to disappointment. John Handy, Rob Peabody, and Tom Shoff were put out in “one-two-three order,” so skillful was the fielding and so accurate the throwing of Larry Boyne, Hart Stirling, and Al Heaton.
-
-===Chinese===
-比分现在是四比三，卡塔帕队领先，正如「百合」颇为在理地说的：「鹿死谁手，犹未可知。」主队想尽一切办法扩大领先优势，却都徒劳无功。比赛此时已近尾声，哪怕一丁点运气落入客队手中，都会让他们遥遥领先，卡塔帕队的败局将不可避免。主队的前三位击球员哈特·斯特林、约翰·布鲁贝克和海勒姆·波特，按这个次序很快便先后出局。随后卡柳梅特队满怀希望地上场击球，指望至少拿下把比分追平所需的那一分。但他们也注定要失望。约翰·汉迪、罗布·皮博迪和汤姆·肖夫被「一二三」接连解决——拉里·博因、哈特·斯特林和阿尔·希顿的防守如此娴熟，传球如此精准。
-
-===Original===
-“The last inning! The last inning!” cried Miss Alice, gleefully clapping her hands, “and the Catalpas are first at the bat with a lead of one to their credit! Oh, I do hope that Albert will make a run! I know he will! Look at him where he stands! Isn’t he handsome, Aunt Anstress?”
-
-Miss Anstress Howell turned her cool glance in the direction of the Diamond Field, and looking at Albert, said that she was not sure whether a young man could be called good-looking in those singularly ill-fitting and peculiar clothes that ballplayers wore; but she was interested in the game, as a whole, she said, without any special interest in the players as individuals. She took in the performance without any thought for the men who carried it forward. “You are a kind of overseeing providence, Anstress?” said the Judge.
-
-===Chinese===
-「最后一局！最后一局！」爱丽丝小姐欢呼着拍手，「卡塔帕队先上场击球，账上还带着一分的领先！哦，我真希望阿尔伯特能得一分！我知道他一定行！瞧他站在那儿的模样！他是不是很英俊，安斯特丽丝姑妈？」
-
-安斯特丽丝·豪厄尔小姐把冷淡的目光转向内场，看了看阿尔伯特，说一个年轻人穿着棒球球员那种出奇不合身又古里古怪的衣服，还能不能称得上英俊，她可拿不准；不过就整体而言，她对这场比赛是有兴趣的——她说——只是对球员个人并无特别的兴趣。她观看着这场比赛，对推动比赛进行的那些人毫无挂怀。「你可真像一位总揽全局的天意啊，安斯特丽丝。」法官说。
-
-===Original===
-While they were talking, a murmur, only a murmur, of conversation swept around the crowded enclosure, and everybody seemed to be saying to his neighbor that this was the conclusive and crucial moment in the struggle. All eyes were intent on Al Heaton, and even grown men held their breath, as, with close tension of every nerve, they watched the movements of the players in the field. Tom Selby, attended by his faithful satellite, Mike Costigan, who had a holiday, gazed with admiring eyes at his demigod, Albert Heaton, and so still was the air, now soft and warm and dimmed by the lustrous October haze, that one might have heard a leaf drop, as Bill Van Orman eloquently expressed it, afterwards.
-
-===Chinese===
-他们说话的当口，一阵低语——只是低语——掠过拥挤的围场，人人似乎都在对邻座说，这正是这场较量的定局关头。所有的目光都聚在阿尔·希顿身上，就连成年汉子也屏住了呼吸，每根神经都紧紧绷着，盯住场上球员的一举一动。汤姆·塞尔比由他忠实的跟班迈克·科斯蒂根（Mike Costigan）陪着——迈克这天放假——满怀仰慕地凝望着他的半人神阿尔伯特·希顿；四下静得——正如比尔·范奥曼（Bill Van Orman）事后雄辩地形容的那样——十月辉煌的薄雾使空气变得柔暖朦胧，连一片叶子落地都听得见。
-
-===Original===
-Albert patiently waited for a good ball, and when he saw one come, at last, he sent the sphere out of the reach of Glenn Otto and placed a base hit to his credit. Next came “The Lily” who hit the very first ball pitched, for two bases, and, with a volley of ah‑h‑h‑s following him, sent in Al Heaton to the home plate. Larry came next in order, and pretty Alice Howell felt a quickening of her pulse and her color glowing as she saw the resolute and sturdy figure of the favorite of the club shouldering his bat and striding to position. Larry made a safe hit to the right field, sending in “The Lily,” and securing his own base. Sam Morrison was put out at first while Larry shot to second base. Then Neddie Ellis went out on a fly to Rob Peabody, and Charlie King ended the inning for the Catalpas, by striking out, leaving Larry on third base, to which he had stolen meanwhile.
-
-===Chinese===
-阿尔伯特耐心地等候一记好球，终于等到一记来球时，他把白球击到格伦·奥托够不着的地方，为自己记上了一支安打。接下来是「百合」，他把投来的头一记球就打了出去，击出一支二垒安打，在一串「啊——啊——」的喊声护送下，把阿尔·希顿送回了本垒。按顺序轮到拉里，俊俏的爱丽丝·豪厄尔看见俱乐部这位宠儿扛起球棒、大步走向击球位置的那坚定结实的身影，只觉脉搏加速、双颊发烫。拉里朝右野击出一记安全的安打，把「百合」送回本垒，自己也稳稳占住了垒包。萨姆·莫里森被杀出局于一垒之际，拉里已蹿上了二垒。随后内迪·埃利斯击出高飞球被罗布·皮博迪接杀，查利·金三振出局，卡塔帕队的这一局到此结束——把在此期间已盗上三垒的拉里留在了垒上。
-
-===Original===
-The Catalpas now had a lead of three, and the Calumets came to the bat with lugubrious faces. “But I have seen sicker children than this get well,” was Captain Ayres’s philosophical remark, as Glenn Otto went to the bat for the visiting club.
-
-The Catalpas went to the field with an elation which they could hardly conceal, and with a tolerably firm belief in their victory. They handled the ball with a dexterity almost unexampled, even for them, and speedily put a damper on any hopes that the Calumets might have cherished. Glenn Otto went out on a fly to John Brubaker. Jamie Kennedy was thrown out at first base by Hart Stirling, and Charlie Webb ended the game by hitting a hot ball to Larry Boyne who made a lightning throw to first base, before any of the spectators could see what had become of the ball, so swift and agile were his motions.
-
-===Chinese===
-卡塔帕队现在领先三分，卡柳梅特队愁眉苦脸地上场击球。「不过，我可见过病得比这更重的孩子又活蹦乱跳了呢。」格伦·奥托替客队走上击球位置时，艾尔斯队长说了这么一句达观的话。
-
-卡塔帕队上场防守时几乎掩不住内心的欢腾，对胜利怀着相当坚定的信念。他们处理球的手法之娴熟，即便对他们自己也近乎空前，很快就浇灭了卡柳梅特队可能还抱有的一切希望。格伦·奥托击出高飞球，被约翰·布鲁贝克接杀。杰米·肯尼迪被哈特·斯特林传杀于一垒，查利·韦伯击出一记烫手的急球飞向拉里·博因，为比赛画上了句号——拉里闪电般把球传向一垒，观众还没看清球的去向，球已到了，他的动作就是这般迅捷灵巧。
-
-===Original===
-A great cheer burst forth from the multitude. The umpire superfluously cried “Game” in the midst of a deafening uproar, and, as the two captains advanced towards each other to clasp hands, the Catalpas, relieving their pent-up enthusiasm with a wild yell, swooped down upon Larry Boyne, whose brilliant play had terminated the game, and, seizing him bodily, carried him above their heads, shouting “Hurrah for the ‘Curly-headed Cat!’ ” as they swung around and round the Diamond Field. Men and boys whooped and shouted, women waved handkerchiefs and parasols, and numberless small boys shrilly added to the din. Truly it was a great day for Catalpa.
-
-===Chinese===
-人群爆发出巨大的欢呼。裁判在震耳欲聋的喧嚣声中多此一举地喊了声「比赛结束」，两位队长相向趋前握手之际，卡塔帕队员们一声狂吼，宣泄出胸中积压的热情，朝拉里·博因猛扑过去——正是他辉煌的一守为比赛画上了句号——他们把他整个人抱起来，举过头顶，一边绕着内场转了一圈又一圈，一边高喊「为『卷毛猫』三呼万岁！」男人和男孩们又吼又叫，女士们挥舞着手帕和阳伞，数不清的小孩尖声添着热闹。对卡塔帕来说，这真是盛大的日子。
-
-===Original===
-For a moment, Alice could not trust herself to speak. And when, with unsteady voice, she responded to her father’s delighted comments, he looked at her with surprise and said,
-
-“Why, Alice, my child, I believe you are crying!”
-
-“For joy, papa,” was all she said. Just then, the lads, still carrying Larry, with flushed face and sparkling eyes, his curly hair ruffled by his unwonted treatment, surged towards the Judge’s carriage. Alice extended her hand, and their eyes met with one swift glance of unspeakable elation. The Judge looked on with benignant approbation, an unusual lump rising in his throat as he regarded with unaffected admiration the young athlete who had carried off the honors of the day.
-
-===Chinese===
-有一会儿，爱丽丝不敢让自己开口说话。待她声音发颤地回应父亲喜滋滋的议论时，父亲诧异地看着她，说：
-
-「哎呀，爱丽丝，我的孩子，我看你是哭了！」
-
-「这是喜极而泣，爸爸。」她只说了这一句。就在这时，小伙子们还抬着拉里，朝法官的马车涌来。拉里满脸通红、双眼放光，卷发被这番不寻常的待遇弄得蓬乱。爱丽丝伸出手去，两人的目光相碰，交换了一个难以言喻的欢喜眼神。法官慈祥而赞许地望着这一幕，喉咙里涌起一阵不寻常的哽咽，以毫不掩饰的钦佩注视着这位赢得了当日全部荣耀的年轻球员。
-
-===Original===
-“You are to be congratulated very heartily, Mr. Boyne,” he said. “Our club has won a famous victory, and it is a proud thing for you that your associates fix upon you as the noblest warrior of them all.”
-
-With more cheers and congratulations, the assembly slowly dispersed, the booming of an anvil salute falling on their ears as the men, women and children of Catalpa descended the hill to the town. And in the records of that proud community was written this score:—
-
-===Chinese===
-「应当向你致以最衷心的祝贺，博因先生。」他说。「我们的俱乐部赢得了一场著名的胜利，而你的伙伴们推举你为他们当中最英勇的战士，这对你可是件值得自豪的事。」
-
-在更多的欢呼和道贺声中，人群缓缓散去，卡塔帕的男男女女和孩子下山回镇时，耳边回荡着铁砧礼炮的轰鸣。在这个自豪的社区的史册上，记下了这样一份比分：——
-
-===Original===
-> 0
-> 0
-> 0
-> 2
-> 0
-> 1
-> 1
-> 0
-> 2
-> =
-> 6
-> 0
-> 0
-> 0
-> 1
-> 1
-> 0
-> 1
-> 0
-> 0
-> =
-> 3
-> Runs earned﻿—**Catalpas**, 3; **Calumets**, 2.
-> Base hits﻿—**Catalpas**, 10; **Calumets**, 5.
-> Errors﻿—**Catalpas**, 3; **Calumets**, 4.
-> Umpire, **Mr. John E. O’Neill**.
-
-===Chinese===
-> 0
-> 0
-> 0
-> 2
-> 0
-> 1
-> 1
-> 0
-> 2
-> =
-> 6
-> 0
-> 0
-> 0
-> 1
-> 1
-> 0
-> 1
-> 0
-> 0
-> =
-> 3
-> 实得分——**卡塔帕队**，3；**卡柳梅特队**，2。
-> 安打——**卡塔帕队**，10；**卡柳梅特队**，5。
-> 失误——**卡塔帕队**，3；**卡柳梅特队**，4。
-> 裁判：**约翰·E. 奥尼尔先生（Mr. John E. O’Neill）**。
-
----
-
-===Original===
-All these things happened years ago. It would be difficult for any inquiring stranger to gather the threads of the narrative herein set forth. Even the name of the Calumet baseball club disappeared from the roll of the League, after that once-famous organization had been reconstructed, merged, and re-reconstructed. The title of the Catalpa Baseball Club has survived time’s changes, but the founders of the club are now sedate upholders of the dignity and credit of their city, with little time or inclination for athletic sports. Their successors cherish with just pride the traditions of the early achievements of the club, and the titles of the original nine are carried with due respect for those who first wore them. The visitor in Catalpa would note many changes in the busy western town from which the famous baseball club went forth to conquer. Judge Howell has left the bench; and he and his daughter Alice have taken to themselves a partner, whose name appears on a signboard bearing the inscription—
-
-> **Howell & Boyne**, Attorneys at Law.
-
-===Chinese===
-这一切都是多年前的事了。任何好奇的外乡人都难以把本书所述故事的线索收拢齐全。就连卡柳梅特棒球俱乐部的名字，也在那个曾经显赫一时的组织几经改组、合并、再改组之后，从联盟的名册上消失了。卡塔帕棒球俱乐部的名号历经岁月变迁而犹存，但俱乐部的创始人们如今已是端庄持重的体面人士，支撑着本市的尊严与信誉，既无时间也无兴致顾及体育运动。他们的后继者怀着应有的自豪，珍视俱乐部早年战绩的传统，原班九人队的名号也带着对最初佩戴它们的人的应有敬意而沿用至今。来到卡塔帕的游客会注意到，这座走出著名棒球俱乐部去夺取胜利的繁忙西部城镇已经变了许多。豪厄尔法官已离开法官席；他和女儿爱丽丝给自己添了一位合伙人，此人的名字出现在一块招牌上，招牌上写着——
-
-> **豪厄尔—博因，律师事务所（Howell & Boyne, Attorneys at Law）**。
-
-===Original===
-Of a summer afternoon, when the cares of business may be laid down for a while, ’Squire Boyne, as he is called by his fellow-townsmen, may sometimes be found seated in the outer rim of the well-appointed amphitheater of the Catalpa grounds, with other battle-scarred veterans around him, watching the mimic combat in the field below, and telling once more **How our Baseball Club won the Championship**.
-
-===Chinese===
-夏日午后，当生意上的操劳可以暂且搁下时，镇民们口中的博因老爷（’Squire Boyne）有时会坐在卡塔帕球场那设施精良的环形看台的外圈，身边围着一群久经战阵、伤痕累累的老将，望着下方场中那演习般的战斗，再一次讲起**我们的棒球俱乐部是怎样赢得冠军的**。
+爱丽丝脸红了，也许带一点恼意，因为她并不喜欢伯顿，尽管他是她的表哥，而且据说正在向她求好。
 
 ## II A Scrub Game / 第二章 一场杂牌赛
 
@@ -616,272 +462,6 @@ Judge Howell, with his grandest manner, said, “If there is any movement to ret
 
 豪厄尔法官摆出他最堂皇的气派，说道：“若有什么重振卡塔帕棒球场上的荣誉的举动，请务必算上我的一份协助和支持。”
 
-## XIV A Strange Message from Home / XIV 来自家乡的奇怪消息
-
-===Original===
-“Well,” cried Neddie Ellis, cheerily, as the nine filed into Captain Hiram Porter’s room, which had been used as a rallying-place, as it was the largest assigned to any member of the club, “well, we have one more chance at the Calumets, and there is hope while there’s life. Hey, Larry?”
-
-Larry did not immediately reply. He was regarding Ben Burton with suspicion. That individual had received a telegram from the hands of a messenger, as he came into the house, which, having read, he tore into very small pieces and threw away with a disturbed expression of countenance. Ben’s eyes were now fixed on Hiram, who, on coming into the room, had noticed on the mantelpiece a telegram addressed to himself. Ben Burton’s face grew white as his captain, tearing open the envelope, read the despatch with astonishment and wrath depicted on his usually pleasant visage.
-
-===Chinese===
-「好啦，」九人鱼贯走进海勒姆·波特队长的房间时，内迪·埃利斯欢快地喊道——那房间一直被用作集会之所，因为它是分给俱乐部成员的房间中最大的一间——「好啦，我们还有一次跟卡柳梅特队较量的机会，留得青山在，不怕没柴烧。哎，拉里？」
-
-拉里没有立刻答话。他正满腹狐疑地打量着本·伯顿。这个人进屋时刚从信差手里接过一份电报，读完便把它撕得粉碎扔掉，脸上神色不定。此刻本的眼睛紧盯着海勒姆——海勒姆一进房间就注意到壁炉台上有一份写给他自己的电报。队长拆开信封，读着电文，平日和悦的面容上现出惊愕与怒火，本·伯顿的脸随之变得煞白。
-
-===Original===
-“Read her out, Captain,” cried “The Lily.” “Read her out and let us divide the bad news with you. I’m sure it’s bad news, isn’t it, Neddie?”
-
-Without stopping to consider whether it were discreet or not to divulge the message that was causing him so much perturbation, Hiram, casting a sharp glance at Ben Burton, said, “It is bad news, boys, for it accuses one of our number of treachery. It is from Tom Selby, and it reads thus:—
-
-> Look out for Ben Burton; he has sold the game.
-
-===Chinese===
-「念出来吧，队长，」「百合」喊道。「念出来，让我们跟你分担这个坏消息吧。我敢肯定是个坏消息，是不是，内迪？」
-
-海勒姆顾不上斟酌，把这份令他如此心绪不宁的电文公之于众是否妥当，只朝本·伯顿投去锐利的一瞥，说：「是个坏消息，伙计们，它指控我们中的一员犯有叛卖行径。电报是汤姆·塞尔比发来的，内容如下：——
-
-> 提防本·伯顿；他把比赛卖了。
-
-===Original===
-“It’s an infernal lie!” shouted Ben, passionately, and very red in the face, and shaky in the limbs. “What does Tom Selby know about the game, and how could I sell the game in Catalpa? I’ll thrash Tom Selby as quick as I get home; see if I don’t!”
-
-“No you won’t,” said Albert Heaton, who entered the room at this moment. “No you won’t. Hear this, Mr. Burton. It’s a despatch from Dr. Selby, dated at Catalpa, 5:20 p.m. You see they had then got the news that the game was lost:—
-
-> I am afraid you did not get Tom’s despatch to the captain, for we hear that the game is gone. Hunt up despatch to Hiram, sent to lodgings.
-
-===Chinese===
-「这是卑鄙无耻的谎言！」本激愤地吼道，脸涨得通红，四肢发颤。「汤姆·塞尔比懂什么比赛？我又怎么可能把卡塔帕这边的比赛卖了？我一到家就要揍汤姆·塞尔比一顿；不信走着瞧！」
-
-「不，你不会的。」阿尔伯特·希顿这时走进屋来。「不，你不会的。听听这个，伯顿先生。这是塞尔比医生（Dr. Selby）发来的电报，发自卡塔帕，下午五点二十分。你瞧，那时他们已经得知比赛输了：——
-
-> 恐怕你们没有收到汤姆发给队长的电报，因为我们听说比赛已经丢了。去找一找发给海勒姆、寄到住处的电报。
-
-===Original===
-“What’s that despatch you’ve got there Hi? Is it Tom’s?”
-
-“Yes,” answered the captain. “It is from Tom. Read it.”
-
-Albert read the despatch deliberately and said: “I see it all now. My despatch was sent to Judge Morris’s office, where I found it when I stopped in there on my way back from seeing the ladies on board of a streetcar for the north side. Your despatch should have been sent to the ball grounds, and the idiots here have kept it until it was too late. Oh, this is too bad!” and Albert fairly groaned.
-
-“They couldn’t tell what was in the despatch, Al,” said Larry, soothingly. “There’s no use crying over spilt milk. But what I should like is an explanation from Mr. Burton.”
-
-===Chinese===
-「你手里那份电报是怎么回事，海伊（Hi）？是汤姆发的吗？」
-
-「是的。」队长答道。「是汤姆发来的。念念吧。」
-
-阿尔伯特从容地把电报读完，说：「这下我全明白了。我那份电报被送到了莫里斯法官（Judge Morris）的办公室，我送几位女士上有轨电车去北区之后，回去的路上顺便进去，才在那儿找到了它。你这份电报本该送到球场去的，这儿的蠢货们却把它一直压着，直到为时已晚。唉，真是太糟糕了！」阿尔伯特简直发出了呻吟。
-
-「他们又不知道电报里写的是什么，阿尔。」拉里宽解道。「覆水难收，哭也无益。不过我想听的，是伯顿先生给个解释。」
-
-===Original===
-All eyes were now turned on Burton, who defiantly faced his accusers. He was evidently determined to brave out the charge made against him from Catalpa. His cheek grew red and pale by turns, and he failed to keep the serenity that he attempted.
-
-“See him shake,” said “The Lily,” with bitter contempt. “Did any man ever shake like that when he was innocent. Oh, no, Bennie did not play a muffing game, this afternoon, for nothing!”
-
-“I tell you that’s a lie!” roared Ben, furious with rage. “Any man who says I threw the game is a slanderer and I’ll fight him. Any man would show feeling and shake, as you call it, Bill Van Orman, if accused of doing such a mean thing as selling out his club, and you know it.”
-
-More in sorrow than in anger, Captain Hiram ordered the boys to drop the matter for the present. It could not be determined, in the absence of specific testimony, what amount of truth would be found in the startling charge made against a member of the club. They must wait until they reached home, he said, before it would be worth while to take any steps in the matter. Meantime, he would advise (but not order) that the members of the club drop the business and say nothing about it, especially not to any outsider.
-
-===Chinese===
-此刻所有的目光都转向伯顿，而他毫不畏缩地迎着指控他的人。他显然打定主意，要硬扛下这桩从卡塔帕传来的指控。他的脸颊一阵红一阵白，怎么也装不出他想装出的那份镇定。
-
-「瞧他抖的，」「百合」满含刻薄的轻蔑说道。「哪个清白无辜的人会抖成这样？哦，没错，本尼（Bennie）今天下午那通接球漏接，可不是白漏的！」
-
-「我告诉你们，那是谎言！」本怒不可遏地咆哮。「谁说我打假球，谁就是造谣中伤，我要跟他干一架。换了任何人，被指控干出出卖自己俱乐部这种下作勾当时，都会动容发抖——照你们的说法——比尔·范奥曼，你自己心里也清楚。」
-
-海勒姆队长与其说是恼怒，不如说是痛心，他吩咐伙计们眼下暂且放下这件事。在缺乏具体证词的情况下，这桩加在俱乐部一名成员头上的惊人指控里有多少实情，还无从判定。他说，必须等回到家里，再着手处理此事才有意义。在此期间，他建议（但不是命令）俱乐部成员们放下这件事，对它只字不提，尤其不要对外人提起。
-
-===Original===
-It was good advice that the captain gave, and the members of the club all followed it so far as speaking of the matter to outsiders was concerned. It was asking too much that they should not talk it over among themselves. By common consent, however, Ben Burton was avoided by all hands. He stood about the house until after supper, then, without leaving any word as to his intentions, he quietly disappeared and was seen no more.
-
-“What a wretched streak of luck!” murmured Larry Boyne to Neddie Ellis. “If that despatch had been sent to Al Heaton, or to Hiram at the ball grounds, all would have been well. We could have withdrawn Ben Burton and put Will Sprague, or Al Heaton, in his place, before the game began. Oh, why did Tom do such a foolish thing as to send the message here?”
-
-“Tom is an idiot!” said Neddie, indignantly. “He’s a feather-head; always was, and always will be! Let’s look at that despatch again, captain.”
-
-===Chinese===
-队长的忠告很中肯，就不同外人谈论此事而言，俱乐部成员们都照办了。至于要他们彼此之间也绝不议论，那就强人所难了。不过大家心照不宣，人人都躲着本·伯顿。他在屋子内外挨到晚饭之后，随后没留下一句交代去向的话，便悄悄消失了，再没人见过他。
-
-「运气真是糟透了！」拉里·博因低声对内迪·埃利斯说。「要是那份电报送到了阿尔·希顿手里，或者送到球场交到海勒姆手上，一切都会安然无事。我们本可以在比赛开始前撤下本·伯顿，换威尔·斯普拉格（Will Sprague）或者阿尔·希顿顶他的位置。唉，汤姆干吗做这样的傻事，把电报发到这里来？」
-
-「汤姆是个蠢货！」内迪愤愤地说。「他是个没脑子的轻浮家伙；从前是，以后也永远是！队长，咱们再看看那份电报。」
-
-===Original===
-Critical examination of the message showed that it was received in Chicago at half-past one o’clock. It had left Catalpa at half-past eleven o’clock in the forenoon.
-
-“Two hours to send that little message!” almost shrieked Neddie Ellis. “It’s that giddy, flirting girl that works the telegraph office in Catalpa! That’s what’s the matter with the message. Now you just remember that, boys.”
-
-“Softly! softly! Neddie,” said Larry. “You mustn’t accuse the operator. Perhaps the line was down, or somebody else blundered. At any rate, the mischief is done. We’ll wait until we get home before we try to find out what it all means.”
-
-===Chinese===
-对电报仔细一查，发现它是下午一点半到达芝加哥的，而上午十一点半才从卡塔帕发出。
-
-「拍这么一条小电报竟用了两个钟头！」内迪·埃利斯几乎尖声叫了起来。「准是卡塔帕电报局那个轻浮爱调笑的丫头干的！电报就是坏在她手里。伙计们，你们可都给我记住这一条。」
-
-「轻点儿！轻点儿！内迪。」拉里说。「可不能随口指摘报务员。也许是线路断了，也许是别人出了差错。无论如何，祸事已经铸成。咱们等回了家，再想法弄清这一切的来龙去脉。」
-
-===Original===
-“Aha!” cried “The Lily,” as if he had seen a sudden burst of light. “Now we know why Ben was late in the field. Don’t you remember he stole out after we had got through practicing, this noon, and was gone half an hour, or so? Where was he? Why, he looked as if he had been stealing sheep when he came back. I’ll tell you where he had been. He had been to the telegraph office on the corner below the grounds, telegraphing to some confederate in Catalpa.”
-
-“Smart boy, Bill; but why should he go to the next block below the grounds when there is an office in the building? And how could his telegram to his confederate, if he has one, get back here in Tom Selby’s message?”
-
-“That’s more than I know, Cap, but I should say that he wouldn’t dare to send any crooked message from the ball grounds, where he is known.”
-
-“There is good sense in that, Billy boy,” said Charlie King, who had joined the party while the discussion was going on. “There is plausibility in it, too, for I remember seeing Ben go into that office and make some inquiries, as we were going to the grounds, day before yesterday, to practice.”
-
-===Chinese===
-「啊哈！」「百合」叫了起来，仿佛眼前豁然亮起一道光。「这下我们知道本为什么迟迟才上场了。你们不记得今天中午我们练完球后，他溜了出去，约莫去了半个钟头吗？他去哪儿了？嗐，他回来时那副模样，活像刚偷了羊。我来告诉你们他去了哪儿。他去了球场下面拐角处的电报局，给卡塔帕的某个同伙发电报去了。」
-
-「聪明的小伙子，比尔；可楼里就有电报局，他干吗还要跑到球场下面隔一个街区的地方去？再说，他当真有同伙的话，他发给同伙的电报，又怎么会兜回来落进汤姆·塞尔比的电文里？」
-
-「这我可就不知道了，队长；不过要我说，他不敢从球场那儿发任何见不得人的电报，那儿人人都认得他。」
-
-「这话很有道理，比尔小子。」查利·金说——讨论进行时他也加入了这一伙。「而且说得也像真有那么回事，因为我记得前天我们去球场练球的路上，看见本进过那家电报局，还打听了些什么。」
-
-===Original===
-Meanwhile, Mr. Heaton was trying to comfort the young ladies in Judge Morris’s family, but his well-meant efforts were discouragingly received by the fair champions of the Catalpa club. Miss Alice was perfectly certain, she averred, that Ben Burton had purposely thrown the game. She had watched him narrowly, and had been, at times, half inclined to send down word to Mr. Boyne, or to the captain, rather (and this was said with a blush), that Burton was playing false. The players could not see it, but she could, and she knew him so well that she could not keep her eyes off him while he was playing, whether it was in the field, at the bat, or base-running.
-
-Later in the evening, Albert came in with two or three of the Catalpa men, bearing the doleful news from Tom Selby. “Didn’t I tell you so?” demanded Alice, with animation. “Didn’t I tell you, Larry Boyne, to beware of that young man?”
-
-===Chinese===
-与此同时，希顿先生正在安慰莫里斯法官家的几位年轻小姐，然而这番好心好意，在那几位卡塔帕俱乐部的漂亮女拥趸那里得到的回应却令人泄气。爱丽丝小姐一口咬定——她如是断言——本·伯顿是存心打的假球。她一直紧紧盯着他，有几次都半想传话下去给博因先生，或者不如说给队长（说这话时她红着脸），说伯顿打球不老实。球员们看不出来，她却看得出；她太了解他了，以至于他在场上打球时——无论防守、击球还是跑垒——她的眼睛就没法从他身上挪开。
-
-晚间迟些时候，阿尔伯特带着两三名卡塔帕队员进来，带来了汤姆·塞尔比那封令人沮丧的电讯。「我不是跟你们说过了吗？」爱丽丝兴冲冲地质问。「我不是跟你说过吗，拉里·博因，要提防那个年轻人？」
-
-===Original===
-“You did indeed, Miss Howell,” replied Larry, with mock dejection. “And we would have looked out for him, as you suggested, if we had had any tangible suspicion, or any proof whatsoever, that he was crooked. But how could we make a stand against one of our own number, merely on so vague a hint as that which we had?”
-
-“If *I* were a member of the Catalpa club,” said the girl, with spirit, “I would not have so evil a young man as Ben Burton in it, evidence or no evidence.”
-
-“Miss Alice is right,” said Neddie Ellis, “I always did dislike Ben Burton, and I would have voted against him, if it had not been that he was such a good man at shortstop that I couldn’t think of putting my little prejudices against what seemed to be the good of the nine.”
-
-===Chinese===
-「你确实说过，豪厄尔小姐。」拉里装出一副垂头丧气的样子答道。「倘若我们当时有任何切实的怀疑，或任何一点证据，证明他手脚不干净，我们自然会同你建议的那样提防他。可我们手里只有那么一点含含糊糊的暗示，怎么好凭它跟自己队里的人过不去呢？」
-
-「要是*我*是卡塔帕俱乐部的一员，」姑娘意气激昂地说，「我才不会让本·伯顿这么恶毒的年轻人留在队里，管它有没有证据。」
-
-「爱丽丝小姐说得对。」内迪·埃利斯说。「我从来就不喜欢本·伯顿，我本会投票反对他入队的，要不是他守游击手守得实在太出色，我实在没法把自己那点小小的偏见，摆在看似关乎全队利益的天平上。」
-
-===Original===
-Once more it was agreed that it was useless to discuss the matter until the party had reached home, when the charges against Burton, and the evidence, if there were any, would be brought up in due form.
-
-By the time the players and their friends had embarked on the westbound train, next day, they had recovered somewhat their usual high spirits. The buoyancy of youth and the natural hopefulness of healthy young fellows like these came to their relief, and the gay, chattering party that took possession of one end of a railway car, that morning, could hardly have been compared with the depressed and angry knot of youngsters that had discussed defeat and treachery, the night before. If they had been sold out, they argued to themselves, and had still fairly held their own against the famed Calumets, what was not possible for the team when purged of an unworthy member?
-
-===Chinese===
-大家再次商定，在回到家乡之前讨论此事毫无用处；等到了家，对伯顿的指控，以及证据——如果有的话——自会按正当程序提出。
-
-第二天，等到球员们和他们的朋友们登上西行的火车时，他们已多少恢复了平日的高昂兴致。青春的轻盈快活和这些健壮小伙子天生的乐观帮了他们的忙；那天早晨，这支欢声笑语、占了车厢一头的队伍，同前一天晚上那群议论着败绩与叛卖、又沮丧又愤怒的少年们相比，简直判若两队。他们心里盘算着：要是被人出卖了，还能同赫赫有名的卡柳梅特队拼个旗鼓相当，那么等清除掉一个不配留队的成员之后，这支队伍还有什么办不到的呢？
-
-===Original===
-So they neared home with hearts lightened of a grievous burden and were once more cheered with the reflection that they had achieved one notable victory, at least, since their departure for Chicago, although a defeat counterbalanced that triumph.
-
-And when the train drew up before the Catalpa depot, the returning adventurers were gladdened by the sight of innumerable flags flying over the town in the distance. They were to be received with congratulations, after all, not as humiliated captives.
-
-“That is because we come home neck and neck, I s’pose,” said “The Lily,” as the notes of a brass band startled his ample ear.
-
-“It’s because we are not so badly off as we might be, Billy boy,” replied Larry Boyne.
-
-===Chinese===
-就这样，他们卸下心头一副沉重的负担，临近家门，一想到自出征芝加哥以来至少已赢得一场可观的胜利，便重新振奋起来——尽管一场败绩抵消了那份荣光。
-
-当火车停在卡塔帕站前，凯旋而归的冒险者远远望见镇上飘扬着的无数旗帜，不由得喜上心头。他们到底是要受人祝贺的，而不是作为蒙受羞辱的俘虏回来。
-
-「我猜，这是因为我们不分胜负地打平了回家。」「百合」说，铜管乐队的乐声惊动了他那对大耳朵。
-
-「这是因为我们的处境还不算糟到无可救药，比尔小子。」拉里·博因答道。
-
-## VIII A Turn of the Tide / VIII 潮势逆转
-
-===Original===
-Defeat, utter and overwhelming, followed the Catalpas to Bluford, where they played the “Zoo-Zoo Nine” of that city. The “Zoo-Zoos” were picked players, the lineal descendants of a company of Illinois Zouaves renowned in the Civil War for their bravery, dash, and skill as skirmishers. The original founders of the club had long since disappeared from the field of action, but their successors bore up the banner of their illustrious namesakes with infinite credit. None of the Catalpa people had gone to Bluford to witness the game, Al Heaton being sick at home and the other immediate friends of the Nine being too busy with their farms and merchandise. And so it happened that the only news that came to the town from Bluford dribbled in from the Keokuck evening papers, sent by wire to the editor of *The Catalpa Leaf*, late at night. Mr. Downey did not think it worth while to post on his bulletin board the discouraging news that the “Zoo-Zoo Nine” had beaten the Catalpas by a score of eleven to one. But the news got out, of course, for the whole town was on the alert to hear the result from Bluford.
-
-Albert Heaton was sitting up in bed, alternately shaken with ague and parched with fever, when his little sister brought him the unwelcome tidings. He groaned aloud and asked if Alice Howell had heard the news. Mrs. Heaton, a motherly woman who had no patience with baseball players that go about the country, like circus-riders, remarked, with some asperity, that she should suppose that Judge Howell would put a stop to Alice’s giving so much time and attention to baseball. For herself, if she had a grown-up daughter, she would try and put something else into her head than baseball and such mannish and vulgar doings. If Alice’s mother was alive, it would be mighty different in the Howell family. As it was, the Judge allowed Alice to do just about as she pleased, and it was a shame, so it was, for a nice young girl like Alice to be permitted to make a tomboy of herself. Flirting with that young Irish fellow from Sugar Grove! Did anybody ever hear of the like?
-
-===Chinese===
-彻底而惨重的失败，一路跟着卡塔帕队到了布卢福德（Bluford），他们在那儿同该市的「祖祖九人队」（Zoo-Zoo Nine）交了手。「祖祖队」是精选出来的好手，是一支伊利诺伊祖阿夫连队的嫡系传人——那支连队在南北战争中以骁勇、剽悍和散兵战的技艺闻名。俱乐部的创始人们早已从征场上消失，但他们的后继者把那响亮名号的旗帜扛得光彩照人。卡塔帕没有人去布卢福德观战，阿尔·希顿在家病着，九人队的其他至交好友又都忙于农场和买卖。于是，从布卢福德传回镇上的唯一消息，是从基奥卡克（Keokuck）的晚报上一点一滴渗漏来的——电报深夜拍给了《卡塔帕叶报》（*The Catalpa Leaf*）的编辑。唐尼先生（Mr. Downey）觉得，把「祖祖九人队」以十一比一击败卡塔帕队这个令人丧气的消息贴上公告栏，实在不值得。可消息当然还是传开了，因为全镇的人都竖着耳朵等着布卢福德的战报。
-
-阿尔伯特·希顿正靠坐在床上，一会儿疟疾发作抖个不停，一会儿又烧得口干舌燥，他的小妹妹给他带来了这个不受欢迎的消息。他大声呻吟起来，问爱丽丝·豪厄尔听说了没有。希顿太太是位慈母般的妇人，对那些像马戏团骑手一样四处闯荡的棒球球员毫无耐心；她语带尖刻地说，她倒以为，豪厄尔法官早该制止爱丽丝把这么多时间和心思花在棒球上。换成她自己，若有个成年女儿，她定要设法往女儿脑袋里装点别的东西，而不是棒球这类男人气的粗俗玩意儿。爱丽丝的母亲若是还在世，豪厄尔家绝不会是这个样子。如今呢，法官任由爱丽丝想干什么就干什么，这真是丢脸事——千真万确是丢脸事——像爱丽丝这样一个好端端的年轻姑娘，竟被纵容成了个野丫头。还跟舒格格罗夫（Sugar Grove）来的那个爱尔兰小伙子眉来眼去！谁听说过这种事？
-
-===Original===
-“Oh, mother,” sighed poor Albert. “If you only knew how sick and sore I am for the boys, you would let up on Larry. If you had let me go with the Nine, perhaps I might have helped them out of the defeat. At any rate, it might have been less of a clean-out than it is. Dear me! How cold I am! Cover me up and let me be.”
-
-With a pang of remorse at having added unwittingly to Albert’s sufferings, his mother soothed the sick boy and left him to sorrowful meditations. “And I was fool enough to think that the boys would be able to challenge the Calumets.” With these repentant meditations, Albert sunk into a feverish and uneasy sleep. He might have dreamed (perhaps he did) that at that very moment, Alice Howell was looking out into the gloom of the moist summer night and lamenting with bitterness the defeat of “our nine.”
-
-===Chinese===
-「唉，妈妈，」可怜的阿尔伯特叹道。「您要是知道我为伙计们有多难受、多痛心，就不会再数落拉里了。您要是让我跟九人队一起去，说不定我还能帮他们跳出这场败局。至少，也不至于输得像现在这样一败涂地。天哪！我好冷！给我盖好被子，别管我了。」
-
-母亲想到自己无意中加重了阿尔伯特的病痛，一阵悔恨袭上心头，她安抚了病中的孩子，留下他独自黯然神伤。「我竟然傻到以为，伙计们能有本事向卡柳梅特队挑战。」怀着这些懊悔的念头，阿尔伯特沉入了燥热不安的睡眠。他也许梦见了（说不定真梦见了）——就在那一刻，爱丽丝·豪厄尔正望着潮湿夏夜的幽暗出神，为「我们九人队」的败绩黯然神伤。
-
-===Original===
-Next day, when *The Leaf* came out, and fuller particulars of the game were made known in a despatch from Charlie King, there was nothing to mitigate the gloom of the friends of the Catalpas. Singularly enough, some of the Dean County Nine, who had been among the most enthusiastic boomers of the Catalpa Nine, now assumed a most discouraging attitude. They were sure, so they said, that the Catalpas would be defeated all along the line. They had won the game at Sandy Key by a scratch. They had found their true level in Bluford. They would be beaten along the river, for it was well known that the nines in the river towns were far ahead of those in the interior of the state.
-
-===Chinese===
-第二天，《叶报》出来了，查利·金发来的电讯披露了比赛的更多细节，可没有什么能减轻卡塔帕队朋友们的阴郁。奇怪的是，迪安县九人队（Dean County Nine）里的一些人——他们本是卡塔帕九人队最起劲的吹鼓手——如今却摆出一副大泼冷水的架势。他们说，卡塔帕队准会一路输到底。他们在桑迪基（Sandy Key）那场球赢得侥幸。他们在布卢福德才现出了真实的斤两。到了沿河一带他们还要输，因为河畔城镇的九人队远比本州内陆的高明，这是人所共知的。
-
-===Original===
-Something of this talk reached the ears of Al Heaton, who was still suffering from fever-and-ague. He took up his bottle of cholagogue and shook it at his terrified little brother (who had retailed the gossip of the drug store, where he had been sent on an errand), and said, “If you hear any such infernal nonsense as that, downtown, Dan, you go and tell Tom Selby that I want him to lick the first fellow that says anything against our nine. Do you mind me?”
-
-Little Dan promised stoutly that he would give Tom the message. Whether he did or not, it came to pass that Henry Jackson and Thomas Selby had a discussion, that very night, and that Dr. Selby sent his son home with strict injunctions to cover his face with brown paper and vinegar, while the big-fisted Henry went to bed with a bit of raw beef on his eye.
-
-===Chinese===
-这些闲话有几句传到了阿尔·希顿的耳朵里，他的寒热病还没有好利索。他抓起那瓶驱胆药水，朝吓坏了的小弟弟晃着（这孩子是被打发去药店办事的，把那边的闲话学舌了回来），说：「丹（Dan），你要是在街上再听见这种混账胡话，就去告诉汤姆·塞尔比，我要他狠揍第一个说咱们九人队坏话的家伙。听明白了没有？」
-
-小丹一口应承，说一定把话带到。不管他带没带到，反正当天夜里，亨利·杰克逊（Henry Jackson）和托马斯·塞尔比（Thomas Selby）果然「理论」了一番：塞尔比医生严令儿子回家用棕纸蘸醋敷脸，而那位拳头硕大的亨利则贴着一片生牛肉上了床，敷在眼睛上。
-
-===Original===
-There is nothing like news from the field of battle to bring out the partisan feelings of a community far from the scene of strife. Catalpa was stirred to its very depths by the ill tidings brought from Bluford. Those who disapproved of baseball asserted themselves in the most unexpected and exasperating manner. Nobody had suspected that there were in Catalpa so many who sympathized not with the home nine and who secretly wished that they might be defeated. But the fact that the nine had met with disaster only stimulated their friends to new courage and stronger hopes for the future. This was a time, they said, for the friends of the nine to show themselves. Mr. Heaton sent an encouraging despatch to Larry Boyne, assuring him that the temporary reverse had only strengthened the confidence of home friends of the club. Even Judge Howell, who was greatly concerned lest the nine should be unduly depressed by their reverses, authorized Lewis Morris to write to Hiram Porter, as Captain of the club, and say to him that the club must be prepared for occasional defeats and that the next news from “the front” would undoubtedly be inspiring to the many supporters of the Catalpas.
-
-===Chinese===
-再没有什么比战场传来的消息，更能激发远离战场的乡镇的党派情绪了。布卢福德传来的噩耗把卡塔帕从底到面搅了个透。那些不赞成棒球的人，以最出人意料、最叫人冒火的方式跳了出来。谁也没想到，卡塔帕竟有这么多不向着主队、暗地里巴不得他们输球的人。然而九人队遭遇惨败这一事实，反倒激发他们的朋友们鼓起了新的勇气、怀着更强烈的希望。他们说，如今正是九人队的朋友们挺身而出的时候。希顿先生给拉里·博因发去一封鼓舞人心的电报，向他保证，这一时的挫败只会增强俱乐部家乡友人对它的信心。就连豪厄尔法官——他十分挂念，唯恐九人队被连番失利压垮——也授权刘易斯·莫里斯（Lewis Morris）写信给俱乐部队长海勒姆·波特，告诉他俱乐部必须做好偶尝败绩的准备，而「前线」传来的下一个消息，无疑将令卡塔帕队众多的支持者为之一振。
-
-===Original===
-“The Judge is a brick!” said Larry Boyne, when this message was read to the members of the club, as they lounged in one of the bedrooms of Quapaw House, in Galena, where the boys were waiting to begin the championship series of games with the Red Stockings.
-
-“That’s just what he is!” exclaimed “The Lily,” bringing his somewhat battered fist down with emphasis on a convenient pillow. Bill had had hard luck in the late contest. His fingers had been badly sprained and twisted, and he had played with infinite difficulty on account of the battering that he had received in a game played with the Fulton City Nine, when the Catalpas were on their way to Bluford from Sandy Key. But he was still confident and determined.
-
-===Chinese===
-「这位法官真是条汉子！」有人向全体队员念这封信时，拉里·博因说。他们正懒散地躺在加利纳（Galena）夸帕旅馆（Quapaw House）的一间卧室里，小伙子们在那儿等着同红袜队（Red Stockings）拉开冠军系列赛的战幕。
-
-「他正是这样的人！」「百合」喊道，把他那只吃了些苦头的拳头重重地砸在顺手的一只枕头上。比尔在最近那场比赛里运气糟透了。他的手指扭伤得不轻，都有些变形了；卡塔帕队从桑迪基前往布卢福德途中同富尔顿城九人队（Fulton City Nine）打了一场比赛，他在那场球里挨了不少磕碰，打起球来困难重重。但他依然信心十足、意志坚定。
-
-===Original===
-“I suppose some of the folks at home think that we are going to get beaten right along, every day from this out,” he continued, with a scornful laugh. “They don’t know us, do they, Larry? They don’t know what we had to contend with in Bluford, what with being used up with that hard ride on the strap-iron railroad and the lame fingers of your humble servant. Oh, yes, I suppose there is downheartedness among the boys at home.”
-
-“But I know one chap who is not downhearted,” said Larry Boyne, cheerfully, “and that is Al Heaton. He will never get discouraged, whatever happens. And then there is his father, his despatch shows where he stands. Al is clear grit and so is his father; you may depend on that, boys.”
-
-===Chinese===
-「我猜家里有些人以为，从今往后我们天天都要吃败仗。」他带着轻蔑的笑继续说。「他们不了解我们，对吧，拉里？他们不知道我们在布卢福德吃了什么苦头——乘那条铁带铁路一路颠簸得筋疲力尽，外加鄙人这双残废的手指。哦，是啊，我看家乡的伙伴们中间准是有人灰心丧气了。」
-
-「可是有一个人我知道他绝不灰心。」拉里·博因欢快地说，「那就是阿尔·希顿。无论出了什么事，他绝不会泄气。还有他父亲，他那封电报表明了他的立场。阿尔是条硬汉，他父亲也是；这一点你们尽管放心，伙计们。」
-
-===Original===
-Ben Burton, who had virtually lost the game in Bluford by his repeated muffing of the ball, as well as by his failure at the bat, sneered as he said, “I suppose a certain young lady in North Catalpa prompted the Judge’s despatch, didn’t she, Larry?”
-
-Larry, with reddening cheeks, protested that he had no idea that Judge Howell needed any prompting from anybody to send a good word to the boys when they were away from home; he was too kindhearted a man, although a little stiff, to require any hint from outsiders to do the fair thing by the Baseball Club in whose welfare he had already shown great interest.
-
-“I didn’t say ‘outsiders,’ Larry,” replied Burton, persistently. “I said that he was probably prompted by a young lady.”
-
-At this, Larry deliberately rose and walked out of the room, without a word.
-
-===Chinese===
-本·伯顿在布卢福德那场球里，接二连三地漏接球，击球又尽皆落空，等于是他把比赛输掉的。他冷笑着说：「我猜，法官那封电报是北卡塔帕某位年轻小姐授意的吧，是不是，拉里？」
-
-拉里涨红了脸，抗议说他绝不相信豪厄尔法官还需要谁来授意，才会给出门在外的伙计们捎句好话；他是个心肠太好的人——尽管有点古板——绝不需要外人提点，才会善待他早已深切关怀的棒球俱乐部。
-
-「我可没说『外人』，拉里。」伯顿不依不饶地答道。「我是说，多半是位年轻小姐授意的。」
-
-听了这话，拉里不慌不忙地站起身，一言不发地走出了房间。
-
-===Original===
-“I say, Ben, can’t you quit your everlasting nagging of Larry,” broke in Hiram Porter, as the door closed with a bang behind that indignant young man. “What’s the use of your getting into a debate, every day or two, about some mysterious young lady that you two fellows are thinking about? Let up! I wish you would.”
-
-Ben muttered something about the Captain’s showing his little brief authority in matters that did not concern the club, when, by general consent, the meeting was broken up for the more important business of practice on the Galena Baseball Grounds, placed at the disposal of the visitors by the managers of the championship series.
-
-===Chinese===
-「我说，本，你就不能别没完没了地挖苦拉里吗？」那位愤然的年轻人砰地一声带上门出去后，海勒姆·波特插话道。「隔三差五就为你们俩惦记着的那位神秘年轻小姐抬一通杠，有什么意思？收敛点吧！我求你了。」
-
-本咕哝了几句，说队长这是在不关俱乐部的事务上耍他那一星半点的威风；这时大家一致同意散会，去干更要紧的正事——到加利纳棒球场练球，那场地是冠军系列赛的主办者们拨给客队使用的。
-
 ## III After the Battle / III 大战之后
 
 ===Original===
@@ -958,133 +538,305 @@ Around many an evening fire and in many a lounging-place in the town, the questi
 ===Chinese===
 随着秋去冬来，大多数户外运动渐渐不合时令，这个问题在镇上许多夜晚的炉火边、许多闲坐的场所被热烈地讨论着。以西部社区处理内部事务那种不拘一格的方式，大家议定了：卡塔帕必须有一支一流的棒球九人队，而且必须在春天到来之前组织起来。
 
-## XII After the Victory / XII 胜利之后
+## IV Reorganization Begins / 第四章 重组开始了
 
 ===Original===
-“The boss says he would be obliged to you if you would make less noise.”
+“Where now, Larry?” asked ’Squire Mead, meeting Larry Boyne, on Stone River bridge, one wintry day in November. Cold weather had set in early, and huge cakes of ice had already formed on the edge of the dam, and a light fall of snow gave promise of sleighing for Thanksgiving week, then not far off. Larry was mounted on a sorry-looking nag, borrowed from a Sugar Grove neighbor, and he carried behind him a big bundle of knitted mittens, the handiwork of his mother and sisters, to be exchanged for goods at one of the stores in town.
 
-It was a tall and red-faced young man who brought this message to the Catalpa Nine, as they were gathered in the room of Captain Hiram Porter, in their lodging-house, after the great match game. Al Heaton had hurried to join the boys, as soon as he had sent to Catalpa his despatch announcing the result of the contest in the most glowing terms consistent with the rate of telegraph tolls and the needed conciseness of a despatch. All hands were in that flow of animal spirits that might have been expected from nearly a dozen young fellows who are elated over a great victory and who have laboriously repressed their jubilation until they are alone.
+“Oh, I’m just going to town to trade a bit, and I have a message from Al Heaton that he and his father want to see me about joining a new baseball club to be gotten up here. Know anything about it, ’Squire?”
+
+“Well, yes,” replied the ’Squire, “I’m told that there is something of a stir in town about the matter.” The crafty old lawyer did not say how much the stir was indebted to him for its existence. “Quite a stir, Larry, and they do say that they will get up a new nine; even if they have to hire players to go into it.”
 
 ===Chinese===
-「老板说，劳驾诸位，能不能少弄出点动静。」
+“上哪儿去呀，拉里？”十一月一个冬日，米德老爷（'Squire Mead）在斯通河桥上遇见拉里·博因，问道。寒冬来得早，坝边已经结出大块大块的冰，一场小雪预示着感恩节那个星期有雪橇可坐——感恩节已经不远了。拉里骑着一匹向舒格格罗夫的邻居借来的、模样寒碜的老马，马背上驮着一大包织好的连指手套，是他母亲和姐妹们的手艺，要拿到镇上一家铺子去换货。
 
-给卡塔帕九人队捎来这话的，是个高个子红脸膛的年轻人；此时大赛方歇，他们正聚在寄宿旅馆里海勒姆·波特队长的房间里。阿尔·希顿早已给卡塔帕发完了电报——在电报资费与电文必需的简洁所容许的范围内，用最热烈的字眼宣告了比赛的结果——便赶忙来同伙计们会合。一屋子人都处在那股血气方刚的兴头上：将近一打年轻人为一场大胜欢腾鼓舞，又一直苦苦按捺着庆祝的冲动，直到只剩自家人时才爆发出来。
+“哦，我就是进城做点小买卖。阿尔·希顿捎了话，说他和他的父亲想见见我，商量加入一个要在这儿组建的新棒球俱乐部的事。这事您听说什么了吗，老爷？”
+
+“嗯，听说了点，”老爷答道，“我听说镇上为这事闹腾得不轻。”这位精明的老律师没说这场热闹有多少是他一手操办出来的。“闹腾得不轻啊，拉里，人们都说了，他们要组建一支新九人队，哪怕得雇球员进来也在所不惜。”
 
 ===Original===
-“There! I told you, boys, that your skylarking would bring up the landlord. Oh, I say, Neddie, quit your fooling. You can’t throw ‘The Lily,’ if you try all night; and we are making such a racket that the whole house is disturbed.” This was Captain Porter’s admonition.
+Larry’s cheeks flushed even deeper red as he replied, “There is no disgrace in hiring players to help out, I suppose, ’Squire? I was paid a share of the gate money while I was with the Jonesville Nine, and they have offered me a regular salary if I go with them next season. But I wouldn’t touch a penny of it if I thought it was the least bit off-color for a fellow to take pay for his services.”
 
-“Besides,” said Larry Boyne, who was panting with the unwonted exertion of boosting Charlie King over the headboard of the bedstead, where Charlie was determined he would not go, “besides all that, it’s time for you and me, Hi, to get ready to go out to dinner.”
+“No, no,” said the ’Squire, warmly, “there is nothing in that that an honorable and high-toned young fellow like you are could object to; and if I were you, I would make the very best terms I could for next year. You have been obliged to give up studying law, I hear, on account of the death of your father. If you do well in the ball-field, next summer, you might save up enough to set you right next year, so far as studying is concerned. And, between you and me and the gatepost, Al Heaton and his father are bound to have you in the new nine. So make as good a bargain for yourself as you can. Al can’t play next season.”
 
-“Where are you two fellows going to dinner?” demanded half a dozen voices at once. “Are you going to throw off on us in that way?”
-
-Captain Hiram explained that he and Larry had accepted an invitation to take dinner with Judge Morris, with whose family Mr. Heaton and Albert were staying during the progress of the games in Chicago. The Morrises, he added, lived on the north side of the river, and he and Larry should be ready to start, instead of “cutting up” to show how tickled they were with their recent victory.
+“Why, what is the matter with Al? Why can’t he play any more?”
 
 ===Chinese===
-「瞧！我早说过吧，伙计们，你们这么胡闹会把房东招上来的。哎呀，我说，内迪，别犯傻了。你就是折腾一整夜也摔不倒『百合』；再说咱们闹出的动静太大，整座房子都被吵得不安生了。」这是波特队长的告诫。
+拉里的脸颊涨得更红了，答道：“雇球员帮忙，我想这不算什么丢人的事吧，老爷？我在琼斯维尔九人队那阵子就拿过一份门票收入，他们还提出，下个赛季我要是跟着他们干，就给我一份正式薪水。可我要是觉得小伙子凭力气换钱有半点儿不体面，我一个子儿也不会碰。”
 
-「再说，」拉里·博因说——他正费着不寻常的力气，把查利·金往床架的床头板那边推举，累得直喘，而查利打定主意死也不肯过去——「再说，海伊，你我都该收拾收拾，准备出门赴宴了。」
+“不丢人，不丢人，”老爷热情地说，“像你这样正派体面的年轻人，对这事没什么可挑的；我要是你，就给明年争个最好的价钱。听说你父亲去世，你只好放弃了读法律。要是明年夏天你在球场上干得漂亮，攒下的钱没准够你明年把学业续上。还有一句，天知地知你知我知：阿尔·希顿爷儿俩铁了心要你进新九人队。所以，你能争多好的条件就争多好的条件。阿尔下个赛季打不成了。”
 
-「你们两个家伙要去哪儿吃饭？」半打声音同时质问。「就这么把我们甩下不管了？」
-
-海勒姆队长解释说，他和拉里已经应了莫里斯法官的邀请，要去他家吃晚饭；芝加哥赛事进行期间，希顿先生和阿尔伯特就寄住在莫里斯家。他补充说，莫里斯家住在河的北岸，他和拉里该动身了，不该再这样「闹腾」来显示他们对刚到手的胜利有多高兴。
+“咦，阿尔怎么了？他为什么打不成了？”
 
 ===Original===
-“But ’twas a famous victory,” quoted Larry, “for all that, and I would just as soon stay with the boys and celebrate it as go out to dine with Judge Morris, who, they say, is a heavy swell.”
+“It’s mighty cold standing here talking on the bridge, Larry, and I don’t know that I have any right to give Al’s reasons, but I have a notion that his mother objects to his going around the country playing baseball. She’s got high and mighty airs since her Uncle George was elected to Congress from the Sangamon District, and I reckon that that is what is the matter with Al’s baseball business. Pity ’tis, too, for Al is a first-rate catcher. Nobody like him, unless it is Larry Boyne,” he added with a kindly smile.
 
-“I happen to know that Miss Alice Howell and her friend Miss Ida are stopping with the Morrises, Larry,” said Ben Burton, with an unpleasant leer, “and you and Hiram will be in clover; so you can afford to shake us until the next game.”
+Larry thanked the ’Squire, and, with a hearty “goodbye,” went thoughtfully on his way across the bridge. As his steed climbed Bridge Street, Larry was conscious that he had several new ideas in his head. And when, his little errands done, he found his way to Mr. Heaton’s counting-room in the mills near the dam, he had made up his mind that Jonesville had no claim on him and that he belonged no more to Jonesville than he did to Catalpa. In other words, he was in the market for employment. The mortgage on the farm must be paid off; his sisters and the little brother must be kept at school, and he had his own way to make in the world. To take one season’s compensation as a baseball player would help matters at home very much. It was a gleam of hope in an otherwise gloomy outlook for the young man.
 
-Larry grew very red in the face at this, and there was a dangerous gleam in Hiram Porter’s eye as he noted the ill-natured scowl on Burton’s countenance. He restrained himself, however, and said, “Why do you continually harp on the Judge’s daughter, Ben? The young lady is from our own town, and she is more interested in the success of the Catalpas than some of its members, I reckon; at least, I think so, judging from appearances.”
+“Glad to see you, Larry,” said Mr. Heaton, heartily. “Al’s been waiting for you this some time, and we may as well go right to business. The boys are talking of getting up a first-class nine, and as my son cannot very well go into it, next year, he has coaxed me to turn in and help the others. And so I will, for I want to see old Catalpa come out ahead at the end of the season.”
 
 ===Chinese===
-「不过，这确是一场著名的胜利，」拉里引了一句诗，「尽管如此，我倒宁可同伙计们留下来庆祝，也不愿出去陪莫里斯法官吃饭——听说他还是个了不起的大阔佬呢。」
+“站在桥上说话可真够冷的，拉里。阿尔的缘由，我未必有资格往外说，不过我琢磨着，是他母亲反对他满乡跑着打棒球。自打她那位乔治伯伯从桑加蒙选区（Sangamon District）当选了国会议员，她就摆起高门大户的谱儿来了，我估摸着，阿尔棒球这档子事坏就坏在这儿。可惜呀，阿尔可是个一流的捕手。除了拉里·博因，没人比得上他。”他补了一句，慈祥地笑着。
 
-「我恰好知道，爱丽丝·豪厄尔小姐和她的朋友艾达小姐眼下正住在莫里斯家，拉里，」本·伯顿面带不善的斜睨说，「你跟海勒姆这下要掉进福窝里了；所以嘛，你们大可以把我们晾到下一场比赛再理会。」
+拉里谢过老爷，道了一声热诚的“再见”，一路思忖着过了桥。他的坐骑爬上桥头街时，拉里自觉脑子里多了好几个新念头。等他把几件小事办完，寻到坝边磨坊里希顿先生的账房时，他已经打定了主意：琼斯维尔对他没有任何权利，他不属于琼斯维尔，正如他不属于卡塔帕一样。换句话说，他正待价而沽。农场上的抵押借款必须还清；姐妹们和小弟弟必须留在学校念书；他也得自己闯出一条路。当一季职业棒球手，拿一季报酬，家里的日子就会好过许多。对这个年轻人来说，这是一片灰暗前景中的一线希望。
 
-听了这话，拉里的脸涨得通红；海勒姆·波特注意到伯顿脸上那副恶狠狠的神色，眼里也闪过一丝危险的光。不过他忍住了，说：「你干吗老是揪着法官的女儿不放，本？这位小姐是咱们镇上的人，依我看，她对卡塔帕队成败的关切，比队里某些成员还要多；至少从种种迹象看，我是这么想的。」
+“见到你真高兴，拉里，”希顿先生热诚地说。“阿尔等你有些时候了，咱们不妨直接谈正事。小伙子们正商量组建一支一流的九人队；我儿子明年不便入队，便磨着我出手帮帮大伙儿。我愿意帮，因为我想看着老卡塔帕在赛季结束时打个头名。”
 
 ===Original===
-“What do you mean by that, Hi Porter?” demanded Ben, hotly. “You have insinuated that sort of thing too many times in my hearing. And I want you to understand that you can’t put on any captain’s airs over me, now that we are off the field. I am my own master for tonight anyway.”
+Young Heaton, with evident regret, told Larry that he would be unable to play in the Catalpa nine, but that it was his dearest wish that the club should be the champion club of the state. “So,” said he, “with my father’s consent, I have agreed to give my monthly allowance for the benefit of the club, and that will help make up a pool to pay expenses. We can’t get good players (I mean players to compete with Chicago and Springfield, and other large cities), without paying them something﻿—gate-money anyhow, and perhaps more.”
 
-“Come, come, boys,” interposed Larry, soothingly. “Don’t let us mar the enjoyment of this evening by lugging in any old quarrels or little differences. We shall all have to pull together tomorrow, if we are to beat the Calumets. They are going to give us a stiff brush, and you may depend on that. Come, Hiram, let’s be off.”
+Larry said not a word. It was yet a new proposition, this of earning money as a professional ball player. Somehow it did not strike him pleasantly. But he listened respectfully while Mr. Heaton unfolded the plans that had been slowly matured since the signal defeat of the Catalpas, last October. They must organize a new nine. Some of the old players must be dropped, and two, Al and Lewis Morris, had already declined to play any longer. New men must be found to take their places. Would Larry join the new nine? Did he recommend any other players in the vicinity?
+
+Larry’s ruddy face glowed as he walked up and down the little counting-room, thinking over the situation. Mr. Heaton watched the young man’s well-knit and graceful figure with admiration, and winked at Albert, as if to say, “That is your man. Get him if you can.”
 
 ===Chinese===
-「你这话什么意思，海伊·波特？」本火辣辣地质问。「这种含沙射影的话，我耳朵里听得太多了。我告诉你，现在下了球场，你休想再拿队长的架子压我。反正今晚我自己做自己的主。」
+小希顿带着明显的遗憾告诉拉里，他打不成卡塔帕九人队了，但他最大的心愿，就是让这支俱乐部成为全州的冠军俱乐部。“所以，”他说，“我征得父亲同意，已经答应把我每月的零花钱都捐给俱乐部，好凑起一笔付开销的款子。不掏点钱——至少分点门票收入，兴许还要更多——是请不来好球员的（我是说，能跟芝加哥、斯普林菲尔德（Springfield）这些大城市较量的球员）。”
 
-「好了，好了，伙计们。」拉里打圆场说。「别把陈年旧怨和小是小非扯进来，搅了今晚的兴致。明天要想打赢卡柳梅特队，咱们大伙儿都得齐心协力。他们准会给咱们来一场硬仗，这一点你们尽管放心。走吧，海勒姆，咱们出发。」
+拉里一言不发。当职业棒球手挣钱，这对他还是个新课题，不知怎么的，他觉得不是滋味。但他恭恭敬敬地听着希顿先生铺陈那些计划——自打去年十月卡塔帕队惨败之后，这些计划便在慢慢酝酿成熟。他们必须重组一支新九人队。有些老队员必须裁掉，而阿尔和刘易斯·莫里斯两位已经宣布不再打了。必须找新人补他们的缺。拉里愿意加入新九人队吗？他可知道附近还有什么好手可以举荐？
+
+拉里红润的脸放着光，在小账房里踱来踱去，把眼下的处境掂量来掂量去。希顿先生钦慕地打量着这年轻人结实的漂亮身板，朝阿尔伯特眨眨眼，仿佛在说：“这就是你要的人。能弄到手就弄到手。”
 
 ===Original===
-Burton said something, sullenly and indistinctly, about the certainty of the defeat of the Catalpas, tomorrow, which caught the ear of “The Lily,” who, still puffing with the effects of his tussle with Neddie Ellis, was regarding the malcontent Ben with an expression of wonder on his good-natured face. He slowly dropped out a few words of comment, in his usual fashion, upon Burton’s unfriendly attitude and then added:
+“I’ll consider any offer that you make in behalf of the new nine, Mr. Heaton,” said Larry, “and if I were to suggest any other players from the Jonesvilles, I should like to say a good word for Sam Morrison and Neddie Ellis. Morrison is our first baseman, and Neddie is as good a pitcher as there is in the country, unless it is Charlie King. I hope your men don’t think of letting out Charlie?”
 
-“I say, I wonder why you don’t give up playing baseball, since you find so little fun in it. ’Pears to me you are all the time out ’o sorts-like. You don’t enjoy good health, Ben, and that’s what is the matter along of you. Now, why do you think that the Calumets are going to get away with us, tomorrow?”
+“Oh, no,” replied young Heaton, “they want him to stay, and he says that he’ll not only stay but will give in his share of the gate-money for the use of the club. Oh, Charlie’s clear grit, he is, and he’ll stand by the club,” said the young man, with friendly warmth, dashed with a little regret, perhaps, that family complications forbade him a similar sacrifice.
 
-But before Ben could form a reply and cover the confusion that crept over his face, Neddie Ellis, who was the universal favorite of the club, broke in with, “Oh, I say, boys, do you know what these Chicago people call us? why they call us ‘The Cats.’ That’s short for Catalpas, I suppose. We ought to call the Calumets ‘The Cads,’ and I guess that would be getting even.”
+The details of the bargain could not be settled at once. Mr. Heaton and his son were the representatives of a company of public-spirited citizens who were bent on getting up a good baseball club. They could only secure Larry’s promise to wait for terms from them before accepting any other engagement, and to give them some hint as to what compensation he should expect. This last, however, Larry resolutely declined to do; and, after some debate, young Heaton exclaimed, “Well, hang it all, Larry! What’s the use beating round the bush! I think our folks have made up their minds that they will give you a share of the gate-money, say one eighth, and a salary of a thousand dollars for the season. Does that strike you favorably?”
 
 ===Chinese===
-伯顿阴沉着脸、含含糊糊地咕哝了几句，说明天卡塔帕队必败无疑，这话落进了「百合」的耳朵——他同内迪·埃利斯角力一番还没喘匀气，正用那张憨厚的脸带着诧异的神情打量这个满腹牢骚的本。他以惯常的慢条斯理的腔调，对伯顿这副不友好的态度评论了几句，接着又说：
+“你们代表新九人队提出的任何条件，我都愿意考虑，希顿先生，”拉里说，“要我从琼斯维尔队里举荐球员的话，我想替萨姆·莫里森和内迪·埃利斯说句好话。莫里森是我们的一垒手，内迪是全国数得着的投手，除了查利·金。你们的人没打算放走查利吧？”
 
-「我说，真不明白你既然觉得打棒球这么没意思，干吗不干脆撂挑子不打了。依我看，你好像老是提不起精神似的。你身子骨不爽利，本，毛病就出在这上头。倒是说说，你凭什么觉得卡柳梅特队明天准能收拾了咱们？」
+“哦，没有，”小希顿答道，“大伙儿都想留他，他自己也说了，不但留下，还把自己那份门票收入也让给俱乐部用。哦，查利是条真汉子，他会跟俱乐部共进退的。”年轻人说着，语气友好而热切，或许又掺着一丝遗憾——家门里的牵绊，让他做不出同样的牺牲。
 
-可本还没来得及想出答话、遮住爬上脸去的慌乱，内迪·埃利斯——他是全队上下人见人爱的宝贝——就插进嘴来：「哎呀，我说，伙计们，你们知道这些芝加哥人管咱们叫什么吗？他们叫咱们『猫队』（The Cats）。我猜是卡塔帕队的简称吧。咱们该管卡柳梅特队叫『痞子队』（The Cads），我琢磨着这就算扯平了。」
+条件的细节不是马上能敲定的。希顿先生父子是一群热心公益、一心要办起一支好棒球俱乐部的镇民的代表。他们只求拉里答应：在接下别的聘约之前，先等他们的条件；再给他透个口风，说他想要多少报酬。这后一条，拉里断然回绝了；推让了一阵，小希顿嚷道：“咳，见鬼，拉里！拐弯抹角有什么用！我想我们那几位已经打定主意，要分给你一份门票收入，就说是八分之一吧，外加一赛季一千美元的薪水。这个你觉得怎么样？”
 
 ===Original===
-Under cover of the laugh which this sally raised, Hiram, Larry, and young Heaton departed to fulfil their engagement on the north side, Ben Burton looking after them with a darkened countenance.
+Larry’s eyes shone as he said, “It strikes me as being more than I am worth.”
 
-“Ben is angry because he is not invited to Judge Morris’s,” said Larry, as the three young fellows stepped lightly off in search of a street car. “He has a jealous temper, and the least thing that looks like a slight sets him off.”
+“Well, this is all informal and entirely between us, you know,” said Mr. Heaton. “You will keep the matter to yourself until we have reported to the rest of the committee, for there is a committee,” he added with a smile. And so the matter was concluded, and Larry, mounting his horse, with a cheery salutation to father and son standing in the mill-door, rode across the bridge into the November twilight, with a light heart.
 
-“Well,” said Albert, “Alice said that the Judge would have liked to have invited the whole nine, if he had had room to entertain them properly; but he hadn’t, and so he invited only those with whom the governor was most acquainted.”
-
-“To say nothing of Miss Alice?” added Hiram, slyly.
-
-Albert admitted that Miss Alice’s wishes were consulted in the matter, and that it was only natural that she, being a visitor, should indicate her preferences in the matter.
+The next day, Lewis Morris rode over to Sugar Grove to expostulate with Larry. He had heard that the Heatons had offered Larry one thousand dollars and one-eighth of the gate-money. “Now,” said he to Larry, “I cannot play with the nine, next season, neither can Al Heaton, and the chances are that Will Sprague will drop out, too. Charlie King does not need any pay or any income from the playing to induce him to go. So he will not want any gate-money. Geo. Buckner says he will go along as an extra man, and he will take neither salary nor gate-money. If we get Sam Morrison and Neddie Ellis, we shall have to pay them gate-money at least. But there will be, according to my figuring, only seven out of ten to draw on the gate-money, for Hiram Porter, I am sure, will decline to take anything for his services.”
 
 ===Chinese===
-趁着这句妙语激起的一片哄笑，海勒姆、拉里和小希顿动身去赴河北岸的约，本·伯顿阴沉着脸目送他们离去。
+拉里的眼睛亮了起来，说：“我觉得这超出我的身价了。”
 
-「本生气是因为没请他去莫里斯法官家。」三个小伙子轻快地出发去找有轨电车时，拉里说。「他性好嫉妒，一丁点看似怠慢的小事就能点着他的火。」
+“咳，这都还不算数，天知地知你知我知，你明白的，”希顿先生说。“等我们向委员会其余的人汇报之前，这事你自己先搁在心里——是有一个委员会的。”他笑着补了一句。事情就这样定了。拉里翻身上马，向站在磨坊门口的父子俩欢快地道了别，轻快地打桥上骑进十一月的暮色里去。
 
-「唉，」阿尔伯特说，「爱丽丝说，法官倒是想请全体九人，倘若他有地方像样地款待他们的话；可他没有，所以就只请了那些同我家老爷子最熟的人。」
-
-「更别说还有爱丽丝小姐的意思呢？」海勒姆狡黠地补了一句。
-
-阿尔伯特承认，这件事上也征求过爱丽丝小姐的意思；她既是客人，在这件事上表露一下自己的偏好，本是再自然不过。
+第二天，刘易斯·莫里斯骑马到舒格格罗夫来劝拉里。他听说希顿父子给拉里开了一千美元外加八分之一门票收入的价码。“你听我说，”他对拉里说，“下个赛季我打不成球，阿尔·希顿也打不成，威尔·斯普拉格多半也要退出。查利·金用不着什么报酬或打球收入来劝他入伙，所以他不会要门票分成。乔治·巴克纳说，他愿意当个替补跟着走，薪水门票一概不要。咱们要是把萨姆·莫里森和内迪·埃利斯弄来，至少得分他们门票收入。可按我的算法，十个人里头顶多七个人分门票，因为海勒姆·波特，我敢肯定，会分文不取。”
 
 ===Original===
-“What does it signify, anyhow?” said Larry, a little impatiently. “It seems to me that Ben Burton is ready to fly out at the least provocation. I almost wish we had never thought of going over to Judge Morris’s. I am sure I have tried my level best to keep the peace with Ben, but he seems to grow more and more cantankerous every day. To think of raising a breeze over such a trifle as this of our going out to dinner without him! It makes me ashamed of my companionship with him.”
+Larry expressed his entire satisfaction with the terms offered him by Mr. Heaton, on behalf of the new club. He was willing to do what he could, short of any great sacrifice, to make up a strong nine. He would take less salary, or less of the income of the club, if that were necessary to induce the best men to join it.
 
-The conversation was stopped by their entering a street car where they were entertained by the audible comments of the passengers on the wonderful game that had been played that afternoon. Baseball in Chicago is one of the favorite pastimes of the people. But there was so much of the element of unexpectedness in the result of that day’s game that it set the tongues of everybody to wagging. Unknown and in silence, the champions of the Catalpa Nine heard themselves and their playing discussed with great freedom and animation. The general verdict was that “The Cats” would, next day, receive their reward in the shape of a “basket of goose eggs” with which they would depart for home, sadder and wiser for their visit.
+“That’s very good of you, Larry, old boy,” said Morris, heartily, “but you can’t afford to waste your summer playing baseball for nothing. I want them to take Bill Van Orman from the Dean County boys. How do you think he would do?”
+
+“First-rate! First-rate!” cried Larry, with enthusiasm. “I do not think of another fellow on the river as good as he is as catcher, unless it is Al Heaton, and he is out of the question.”
 
 ===Chinese===
-「这到底有什么要紧的？」拉里有点不耐烦地说。「在我看来，本·伯顿简直是一点就着。我几乎后悔不该想着去莫里斯法官家。我敢说，我已经尽了最大努力同本和睦相处，可他好像一天比一天难缠。竟为咱们没带他出去吃饭这样的鸡毛蒜皮闹一场风波！这让我都为同他做伴感到羞臊。」
+拉里表示，希顿先生代表新俱乐部开的条件，他完全满意。只要不做出大牺牲，他愿意尽其所能帮着凑成一支强硬的九人队。若非如此不能请来最好的人手，他情愿少拿些薪水，或少分些俱乐部的收入。
 
-谈话被上电车打断了；车厢里乘客们高声议论着那天下午的精彩比赛，正好给他们解闷。棒球是芝加哥人最喜爱的消遣之一。可那天比赛的结果太出人意料，惹得人人的舌头都动了起来。卡塔帕九人队的冠军们默默无闻地坐在那里，听着人们毫无顾忌、兴致勃勃地议论他们自己和他们的球艺。大家的一致结论是：「猫队」明天将领到应有的报偿——「一篮子鸭蛋」，然后揣着这趟做客换来的教训和明白，灰溜溜地打道回府。
+“你真够意思，拉里，老伙计，”莫里斯衷心地说，“可你不能把一个夏天白白赔在打棒球上。我想让他们从迪安县的小伙子里把比尔·范奥曼要过来。你看他行不行？”
+
+“一流！一流！”拉里起劲地喊道。“这条河上下，除了阿尔·希顿，我想不出还有谁的捕手功夫赶得上他，而阿尔已经不可能了。”
 
 ===Original===
-“What do you think of that for an opinion, Larry?” asked Hiram, laughingly, as they alighted from the car, one block from their destination. “What do you think of the woman in the corner who said that the Calumets were only encouraging us on to our defeat?”
+“Unless it is Larry Boyne,” said Morris, reproachfully. “You are a great sight better catcher than Bill Van Orman, and I should hope you would take that place if you were to go into the new Catalpa Nine.”
 
-Larry replied that that was precisely what Ben Burton thought, and Hiram ejaculated, “Oh, he does, does he? Then it seems that our shortstop and our adversaries, or the friends of our adversaries, agree as to what is going to happen tomorrow.”
+Larry protested that he had watched Van Orman’s catching for two seasons, and had made up his mind that he was the best man in that position that could be got, now that Al Heaton was out of the field. Would Van Orman serve at all?
 
-“Perhaps they are right,” said Albert, cheerily. “But here we are,” and stopping before a handsome house, he darted up the steps and rang the door bell.
-
-While the lads waited for admission, Larry turned and looked westward, with wistful eyes, and said,
-
-“I wonder how they are taking the news in Catalpa, about now?”
+“Oh, yes,” replied Morris. “All of the Dean County boys are just wild to get into the new nine. They are willing to play for Catalpa, and they don’t care whether they are in their own nine or in a new one. They drop all thoughts of rivalry, so far as the future is concerned.”
 
 ===Chinese===
-「你对这个高论有何见教，拉里？」他们在离目的地一个街区的地方下了车，海勒姆笑着问。「你觉得角落里那位太太怎么样？她说卡柳梅特队不过是在纵着咱们，好把咱们往败局里送。」
+“除非还有个拉里·博因，”莫里斯嗔怪道。“你当捕手比比尔·范奥曼强出一大截，你要是进新的卡塔帕九人队，我还指望你占那个位置呢。”
 
-拉里回答说，这恰恰就是本·伯顿的想法，海勒姆脱口而出：「哦，他是这么想的，是吗？那看来，咱们的游击手同咱们的对手——或者说对手的朋友们——对明天会发生什么，倒是意见一致。」
+拉里坚持说，范奥曼的捕球他看了两个赛季，早已有数：既然阿尔·希顿退出了球场，他就是能请到的那个位置上最好的人。范奥曼到底肯不肯来？
 
-「说不定他们说得对呢。」阿尔伯特乐呵呵地说。「反正咱们到了。」他在一幢漂亮的宅子前停住，蹬蹬蹬奔上台阶，按响了门铃。
-
-小伙子们等着开门的当口，拉里转过身，怅然望向西方，说：
-
-「不知这会儿，卡塔帕那边收到消息是什么光景？」
+“哦，肯，”莫里斯答道。“迪安县的小伙子们一个个都发疯似的想进新九人队。他们愿意为卡塔帕打球，不在乎是待在自家队里还是新队里。往后的日子长着呢，什么争强斗胜的心思，他们全撂下了。”
 
 ===Original===
-Albert’s reply that they were probably having a jollification really described what was at that moment taking place. Tom Selby was the happy recipient of early telegrams from Larry, and the editor of *The Leaf* sustained his reputation by putting out bulletins from Al Heaton and his father, at frequent intervals during the progress of the game. The excitement waxed high as the contest proceeded, and when the final result was reached, the town was fairly mad with joy. The event had eclipsed everything of the kind that had happened during the season. Every man who had a flag hung it out to the breeze. Jedediah Van Orman, “The Lily’s” father, took up a collection from the willing shopkeepers and bought a supply of powder, with which he proceeded to fire a salute from four anvils, the only artillery then accessible in the town. Victory brooded over Catalpa, and in every house as the red sun went down, that night, there was but one theme of conversation﻿—baseball.
+As Lewis Morris cantered back from his visit to Sugar Grove, he met Cyrus Ayres, driving homeward from town, his lumber-wagon making a great din as it rattled and rumbled over the rough, frozen road. The two young men exchanged greetings as they passed, and Cyrus call out to Lewis something which the noise of the wagon drowned; so, turning back, he said, “What was that you were saying about Bill Van Orman?”
+
+“Oh, I only said that Bill is to be catcher in the new nine. I was in Jase Elderkin’s store, just now, and he allowed that Bill would take anything the boys had a mind to give him. But Charlie King and Ben Burton said that Larry Boyne wouldn’t want to serve as catcher, if he did go into the new nine, and that Bill would be the next best man, and Larry would go on one of the bases. Say first base. How’s that, think ye?”
+
+“I don’t like it,” said Lewis, “but we’ll see what we shall see. I am willing, so far as I am concerned, to leave it all to Larry. He has got a level head, and don’t you forget it.”
 
 ===Chinese===
-阿尔伯特回答说，那边多半正在欢庆——这话还真说中了此刻正在发生的事。汤姆·塞尔比幸运地最先收到了拉里拍来的几封电报；《叶报》的编辑也不负众望，在比赛进行期间频频张贴阿尔·希顿和他父亲发来的战报。随着比赛推进，群情越发热烈，等最终结果传来，全镇简直欣喜若狂。这场赛事压倒了本赛季同类事件中的一切。家有旗帜的人家，都把旗子挂出来迎风招展。「百合」的父亲杰代迪亚·范奥曼（Jedediah Van Orman）从一呼百应的店主们那里凑了一笔钱，买下一批火药，用它从四座铁砧上放起了礼炮——那是当时镇上唯一弄得着的炮火。胜利的气氛笼罩着卡塔帕，那天晚上，当红日西沉，家家户户谈论的话题只有一个——棒球。
+刘易斯·莫里斯从舒格格罗夫回来，小跑着马，路上遇见赛勒斯·艾尔斯（Cyrus Ayres）赶着车从镇上回家，运木料的大车在那条冻得坑坑洼洼的路上咣当咣当，响成一片。两个年轻人错车时互相打了招呼，赛勒斯冲刘易斯喊了句什么，全被大车的响动淹了；于是他回过头喊道：“你刚才说比尔·范奥曼什么来着？”
+
+“哦，我就是说，比尔要在新九人队里当捕手。方才我在贾森·埃尔德金（Jase Elderkin）的铺子里，他说比尔这人，小伙子们想给什么他就拿什么。可查利·金和本·伯顿说，拉里·博因就算进了新九人队，也不会想干捕手，比尔就是下一号最好的人选，拉里去守个垒——比方说一垒。你看这样着怎么样？”
+
+“我不喜欢这样，”刘易斯说，“不过咱们走着瞧。就我而言，我愿意把这事全交给拉里。他脑袋清醒得很，你可别忘了这一点。”
+
+===Original===
+“Right you are,” responded Cyrus, as, giving the reins to his impatient team, he rattled noisily down the river road.
+
+As he passed Judge Howell’s handsome house, Lewis looked up and caught the glance of Miss Alice, who was sitting in the window-seat, curled up on a big cushion, and scribbling something that seemed to puzzle her very much. The girl wrote, rewrote, erased and wrote again. Finally she held her work, somewhat blurred and scratchy as it was, at arm’s length, and said in soliloquy,
+
+“I really think that is the very best thing that could be done! But I wonder what I put that young Irishman’s name at the head of the list for?”
+
+===Chinese===
+“说得对，”赛勒斯应道，把缰绳交给等得不耐烦的马队，一路轰隆隆地顺河边的路去了。
+
+路过豪厄尔法官那座漂亮的宅子时，刘易斯抬头一望，正碰上爱丽丝小姐的目光。她坐在窗座上，蜷在一个大靠垫里，正涂写着什么把她难住了的东西。姑娘写了又写，改了又改，擦了再写。最后，她把那张已经涂得模糊潦草的纸拿到一臂远，自言自语道：
+
+“我真觉得这是再好不过的安排了！可我干吗把那个爱尔兰小伙子的名字放在单子头一名呢？”
+
+===Original===
+With a faint pink tint suffusing her cheek, she drew a line through the name at the top of the page, wrote it at the bottom, and then laughed softly to herself. Just then Lewis Morris rode by, gallantly taking off his cap as he passed the house. If Mr. Lewis could have looked over Alice’s shoulder, he would have read this list of names:
+
+- **S. Morrison**, L.F.
+
+- **Neddie Ellis**, C.F.
+
+- **Charlie King**, P.
+
+- **Hart Stirling**, 2nd B.
+
+- **John Brubaker**, R.F.
+
+- **Hiram Porter**, 1st B.
+
+- **Ben Burton**, S.S.
+
+- **Wm. Van Orman**, 3rd B.
+
+- **Lawrence Boyne**, Catcher
+
+===Chinese===
+一抹浅红浮上她的脸颊。她把页首的名字划掉，写到了最底下，然后自己轻轻笑了。恰在此时，刘易斯·莫里斯骑马经过，风度翩翩地摘帽向这座宅子致意。要是刘易斯先生能从爱丽丝肩后望上一眼，他就会看到这样一张名单：
+
+- **萨姆·莫里森**，左野手
+
+- **内迪·埃利斯**，中外野手
+
+- **查利·金**，投手
+
+- **哈特·斯特林**，二垒手
+
+- **约翰·布鲁贝克**，右野手
+
+- **海勒姆·波特**，一垒手
+
+- **本·伯顿**，游击手
+
+- **威廉·范奥曼**，三垒手
+
+- **劳伦斯·博因**，捕手
+
+===Original===
+Alice concealed the paper in her pocket, as she saw her father drive up the road from the bridge. Then she took it out again with a pretty little air of determination, saying to herself. “My papa knows that I am so much interested in the new nine scheme, why shouldn’t I tell him that this is what I think about the reorganization?”
+
+So, when the Judge, that night, drew his motherless child to his knee, she brought to him the list of players which she had made out.
+
+“Perhaps you will think it mannish in me, papa,” she said, “but I have made out a list of the players in the new Catalpa nine. I have a whim that this is about the way they will be placed.”
+
+===Chinese===
+看见父亲的车从桥那头沿路驶来，爱丽丝把纸藏进了口袋。随即她又把它掏了出来，带着一副可爱的小小的决断神气，对自己说：“爸爸知道我对新九人队的事这么上心，我为什么不告诉他，这就是我对重组的想法呢？”
+
+于是，当晚法官把没了娘的孩子搂到膝头时，她便把拟好的球员名单拿给了他。
+
+“也许您会觉得我这份心思像个男孩子，爸爸，”她说，“可我把新卡塔帕九人队的球员名单拟出来了。我有个直觉，他们的位置差不多就会这么排。”
+
+===Original===
+The Judge took the crumpled and blurred paper, and running his eyes over it, said, “That is a good cast, as they say in the theaters, Alice; but don’t you think you are a little premature? The new nine is not yet formed, and until they begin to practice they can hardly tell where each player should be placed. I don’t pretend to know much about the game; not so much as my little daughter does, for example, but isn’t that about the way it strikes you?”
+
+Alice admitted that her father was right. But she had given a great deal of thought to the matter. Everybody in the town was discussing this absorbing topic. And, out of all that she had heard, she had evolved this cast of characters, so to speak. Anticipating the story of the Catalpa nine a little, it may be said that Alice Howell’s list, although its features were known only to herself and her father, was adopted with two exceptions, Larry Boyne was chosen to the third base and Bill Van Orman took the position of catcher. But this was not done until far later in the winter, when the new nine was finally organized for the summer campaign.
+
+===Chinese===
+法官接过那张皱巴巴、涂得模糊的纸，目光扫了一遍，说：“阵容排得好，爱丽丝——用戏园子里的话说；不过你不觉得你有点操之过急吗？新九人队还没组建起来，不开始练球，谁也说不准每个球员该守哪个位置。我并不装作多懂这项运动；比方说，懂不过我的小女儿——可你不就是这么个看法吗？”
+
+爱丽丝承认父亲说得对。可这件事她已琢磨了很久。镇上人人都在议论这个抓人的话题。可以说，从她听来的一切当中，她排出了这套出场人物。这里不妨把卡塔帕九人队的故事稍稍往前透一点：爱丽丝·豪厄尔的这份名单，尽管只有她自己和父亲知道内容，后来几乎全被采纳，只有两处例外——拉里·博因被安排到了三垒，捕手的位置给了比尔·范奥曼。不过那是那年冬天晚得多的时候才定下的，那时新九人队为夏季赛季完成了最后的组建。
+
+## V Notes of Preparation / 第五章 备战记事
+
+===Original===
+On the ridge above the town of Catalpa stands a huge building known as “The Fair Building.” When the Northern District Agricultural Fair was held in Catalpa, this structure was used for displays of mammoth squashes, women’s handiwork, exhibits of flax, wheat, flour, and the other products of the fertile region of Northern Illinois. Now it was given over to desolation and neglect. The men who had helped to pay for its erection were not willing to signify by tearing it down that they had given up all hope of ever winning back to Catalpa the institution that had moved away up to the northern part of the state. Some of these days, they said, the Fair would come back to Catalpa, and then the building would be ready for the show, as of old.
+
+The promoters of the new baseball club scheme had no difficulty in securing permission for the players to practice in the building. Accordingly, when the leisure days of winter came on, the lads betook themselves to the lonesome and barnlike structure and warmed themselves with the exercise that pitching, catching and running made needful.
+
+“If we had had this old ark built for us,” said Hiram Porter, whose father was one of the Directors of the Agricultural Society, “it couldn’t have been better planned. Suppose we call a ball sent up there where Marm Deyo used to spread out her wonderful bed-quilts a foul ball? And then we might imagine that the lower gallery is full of girls looking on at Larry’s scientific pitching. Gals﻿—gallery; see?” and the boys all laughed at Hiram’s small joke, for their spirits rose as they warmed to their work.
+
+===Chinese===
+卡塔帕镇上方的山脊上，矗立着一座巨大的建筑，人称“博览会馆”（The Fair Building）。北区农业博览会还在卡塔帕举办的时候，这座房子用来陈列巨型南瓜、妇女们的针线活，以及亚麻、小麦、面粉和北伊利诺伊沃土区其他物产的展品。如今它只剩荒凉冷落。当年出资兴建的人们，不愿用把它拆掉的方式来表明：他们对把那项已北迁到本州北部的机构重新夺回卡塔帕，已经不抱任何指望。他们说，总有一天，农博会还会回到卡塔帕，到那时，这座馆舍还照旧可以派上用场。
+
+新棒球俱乐部方案的发起人们没费什么劲，就获得了让球员在这座馆里练球的许可。于是，等到冬日闲暇的日子来临，小伙子们便钻进这座冷清清、谷仓似的大房子，靠投球、接球和奔跑练出来的必要运动来暖和身子。
+
+“要是这艘老方舟是专门给我们造的，”海勒姆·波特说——他父亲是农业协会的董事之一——“那设计得也再好不过了。咱们干脆把打到德约大娘（Marm Deyo）从前铺展她那些精美床被的地方的球，判作界外球怎么样？然后咱们还可以想象，楼下回廊里坐满了姑娘，正观看拉里的科学投球。姑娘——回廊；瞧，正好押韵？”小伙子们都为海勒姆的小笑话哈哈大笑，因为一练起活儿来，他们的兴致便高涨起来。
+
+===Original===
+Thither went, also, occasionally, a favored few of the townspeople who were very much waked up now over the work of the Nine that was to be the champion of the region, if not of the State. To such an extent had the men, women and children of Catalpa been aroused by what was going on, that a stranger coming into town and hearing the gossip around the street corners and in the more comfortable stores and shops, would have supposed that Catalpa was devoting itself exclusively to the practice of baseball. It was the dead of winter, and, except a few teams slowly pulling in from the outlying country, with a few farmers in quest of the necessaries of life from the town stores, very little life was visible about the place. Occasionally, a fierce snow storm would sweep over the town, blocking the streets, and cutting it off from all communication except by railroad. The main street would be desolate, and the bridge show only a solitary passenger whom dire necessity brought out in such a cold and wintry gale as the blizzard proved to be.
+
+At such times, however, up in the big Fair Building whose yawning cracks let in the driving snow, and on whose roof the shingles rattled merrily, a party of hardy and stalwart young fellows was sure to be found practicing arduously for the work of the coming summer. Around the hot stoves in the lounging-places, downtown, grown men were talking of baseball, and small boys, hanging eagerly on the outer edges of the groups, drank in with silent intelligence the words of wisdom that dropped from the lips of their elders. For a time, at least, it looked as if nothing would ever be done in that town but to prepare for the baseball season of the next year.
+
+But the winter wore away and the regular industries of the Stone River Valley began to revive. The ice went out of the river with the usual rush, and people wondered, as they always had, if the bridge would stand the pressure of the ice-flood. The roads were once more channels of bottomless mud, and eastern people, whom business errands brought out into that part of the country, sourly berated a country “in which everything depended on the state of the roads.” The blue jays were calling from the treetops and the meadow larks were whistling along the fences. The prairies were gradually growing green, and the low places and hollows where the snow lately lingered became shining pools reflecting the tender blue of the spring sky.
+
+===Chinese===
+镇民中受优待的少数人，偶尔也上那儿去；如今这支九人队纵然当不上全州冠军，也要当本地区冠军，它的备战让这少数人热心极了。卡塔帕的男女老少被眼下的动静撩拨到了这般地步：一个外地人进了镇，听见街角上和那几家暖和舒适的店铺里的闲谈，准会以为卡塔帕全镇上下专心致志干的唯一一件事就是练棒球。时值隆冬，除了几挂大车从四乡缓缓进城、几个庄稼人到镇上店铺采买生活必需品之外，镇上几乎见不到什么生气。偶尔一场暴风雪横扫全镇，堵死街道，除了铁路之外切断一切交通。大街一片荒凉，桥上只偶尔闪出一个行人——是万不得已的事，才把他逼到这样一场严冬狂风里出来的。
+
+然而每逢这种时候，在山上那座大博览会馆里——墙上张开的大裂缝灌进漫天飞雪，屋顶的木瓦片刮得欢快作响——准能找到一伙吃苦耐劳、体格健壮的年轻人，正在为来年夏天的战斗刻苦练球。市中心歇脚处的火炉边，大人们谈的也是棒球；小男孩们急切地扒在人群外圈，默不作声又心领神会地吞咽着从长辈嘴里滴落的字字珠玑。至少有一阵子，这镇子看上去除了备战来年的棒球赛季，再不会干别的什么事了。
+
+但是冬天渐渐过去，斯通河流域的各项正当营生开始复苏。河里的冰照例轰隆一声解冻顺流而下，人们一如既往地担心桥能不能扛住冰洪的压力。道路又一次变成了深不见底的泥浆河道，因公务被派到这一带来的东部人，没好气地咒骂这个“一切都得看路况脸色”的地方。蓝松鸦在树梢上啼叫，野云雀沿着栅栏婉转。草原渐渐泛绿，不久前还积着残雪的低洼处，变成了一汪汪亮闪闪的水塘，映出春日天空柔嫩的蓝。
+
+===Original===
+One day, Bill Van Orman, after carefully going over the Agricultural Fair Grounds in company with Al Heaton, reported that it was about time to begin practicing out of doors. For months, the members of the new nine had been wishing for the day to come when they could get out into the open air and put some of their indoor practice into actual work. So, with the assistance of a few of their associates who were not members of the new club, they organized two nines and went to work in earnest.
+
+The long winter had borne its fruit. The talk and gossip of the town had run almost altogether to baseball. There was nobody in Catalpa, unless it was poor old Father Bickerby, who was stone deaf, who had not heard the smallest particulars of the progress of the new nine discussed. Did Larry Boyne make a particularly fine running, one-hand catch in the practice of a winter’s afternoon? It was minutely described that night over a hundred tea-tables in Catalpa. Did Charlie King bewilder everybody, someday, by the dexterity and rapidity of the balls that he delivered, so that even the players, always reluctant to praise each other, applauded him? Sage old men hanging over the open fire in the drug store would say that Charlie King “would warm those Jonesvillers, next summer.”
+
+And, what was of more immediate importance, the financial arrangements necessary to start the club prosperously on its way were perfected while the dull times of a western winter pervaded the town of Catalpa. Judge Howell, himself, with an air of great condescension, headed a list of gentlemen who agreed to give a certain sum to enable the club to carry out their campaign. Others followed the great man of the town, according to their ability. And others, again, pledged themselves to lend any sum that might be required to make up a possible deficiency. But, so many who were able to give outright to what they called “the good cause” came forward with their gifts, there was no chance for any deficiency. Since the outbreak of the war, when everybody was scraping lint, making “comforts” for the soldiers, or marching to the front, there had not been so hot a fever of enthusiasm in Catalpa.
+
+===Chinese===
+一天，比尔·范奥曼同阿尔·希顿一起，把农业博览会场地里里外外仔细察看了一遍，回来报告说，该到户外开始练球了。几个月来，新九人队的队员们一直盼着这一天——好到露天地里，把室内练的一些功夫用到实战中去。于是，在几位没参加新俱乐部的伙伴协助下，他们组起两支九人队，正经八百地干了起来。
+
+漫长的冬天结出了果实。镇上的谈资和闲话几乎全跑到了棒球上。卡塔帕镇上，除了完全耳聋的可怜的比克比老爹（Father Bickerby），再没有谁不曾听人细谈过新九人队进展的点点滴滴。某个冬日的午后，拉里·博因练球时来了一记特别漂亮的奔跑单手接球？当天晚上，卡塔帕一百张茶桌上就会把这个动作描述得纤毫毕现。哪天查利·金的投球又以那手疾球把大家弄糊涂了，连一向吝于相互夸奖的球员们都为他鼓起掌来？药店里的智慧老人们俯身对着炉火就会说，查利·金“明年夏天要让那些琼斯维尔佬吃点热乎的”。
+
+而且，更要紧的是，趁西部萧索的冬季笼罩卡塔帕镇的当口，把俱乐部顺顺当当送上路所需的经费安排也筹措停当了。豪厄尔法官亲自出面，带着十足屈尊纡贵的气派，在一份绅士名单上领头签名——名单上的人认捐一笔款项，供俱乐部开展整个赛季。镇上这位大人物带了头，其余的人便各按财力跟上。还有一些人则承诺，万一出现亏空，需要多少就借出多少。但是，肯为他们所谓“这项善举”慷慨解囊的人纷纷送来捐助，亏空根本无从谈起。自打内战爆发那些日子——人人刮绒卷、给士兵缝“慰问包”、或开赴前线——以来，卡塔帕还从没发过这么高的热。
+
+===Original===
+The soldiers of this new campaign were the lusty young heroes up in the Agricultural Fair Grounds who were doing battle, every day, with imaginary foes and making ready to face the real antagonists who could not now be very far off; for the baseball season would open in a few weeks. There was a little jealousy over the choice of a captain. Gradually, the place of each man in the nine had been settled without much debate. As we have seen, the list that Alice Howell had made up, in the privacy of her own solitude, became that which the players finally fixed upon, except that Larry Boyne went to third base and Bill Van Orman took the place of catcher, instead of the positions which the fair Alice had assigned them in her draft of an ideal nine.
+
+Ben Burton was supported for the captaincy of the club by several of the members, all of the new players, except Larry Boyne, being in favor of choosing him. Ben was a warm champion of his own claims to the place. Larry, on the other hand, modestly, but very decidedly, supported Hiram Porter for the post of Captain. He was in every way fit for it, and he and his father had done more for the new club than any others. Besides all that, the Porters held a first-rate social position in Dean County and that would count for something in the organizing of the campaign. The young men considered the withdrawal of Al Heaton, and the cause of his loss to them, and they laughed at the thought. Ben Burton was very savage at the suggestion that his family was not just as good as the Porters. What had family to do with baseball, anyway?
+
+The discussion grew warm, after a while, and Larry and Ben were brought into sharp antagonism. There had been rumors that Larry Boyne had dared to show to Miss Alice Howell some of the little attentions with which the young swains of the region were wont to manifest their admiration for a young lady of their choice. He had even gone so far as to ask her to allow him to drive her to a little dancing party given in Darville, one of the numerous rivals of Catalpa, a little prairie town on the Rush River Railroad, twelve miles distant. Alice, warned by a suggestion from her father, who exhibited a species of panic at the bare idea of the invitation, had declined the young man’s kindly offer, and had stayed at home to murmur at her hard fate. Ben Burton could not seriously cherish a belief that Larry Boyne was “paying attention” to the Judge’s daughter; but he felt that he, somehow, owed him a grudge.
+
+===Chinese===
+这场新赛季的士兵们，就是农业博览会场地里那帮生龙活虎的年轻英雄；他们天天同假想的敌人交战，随时准备迎战真正的对手——如今那对手已不会太远，因为棒球赛季再过几个星期就要开打了。选队长的事闹了点小小的醋意。九人队里每个人的位置，早已不声不响地定妥了。如前所见，爱丽丝·豪厄尔独自一人关起门来拟出的那份名单，最后竟成了队员们拍板的阵容，只是拉里·博因改去了三垒，比尔·范奥曼顶了捕手的位置，没有沿用美丽的爱丽丝在她那份理想九人队草稿里分派给他们的位置。
+
+有几位队员推举本·伯顿当俱乐部队长，新队员里除了拉里·博因，全都赞成选他。本是自己争这个位子的一员热辣辣的干将。拉里呢，则谦逊然而十分坚决地支持海勒姆·波特当队长。海勒姆无论哪方面都称职，而且他爷儿俩为新俱乐部出的力比谁都多。再说，波特家在迪安县有一流的门第声望，组织赛季时这总归算得上一份分量。年轻人们想起阿尔·希顿的退出，以及他们失去他的缘由，想到这儿便都笑了。本·伯顿听人暗示他家门第不如波特家，火气大得很。话说回来，打棒球跟门第有什么相干？
+
+讨论了一会儿便热起来，拉里和本也随之针锋相对。外头早有风声，说拉里·博因竟敢对爱丽丝·豪厄尔小姐献些小殷勤——本地的小伙子们惯用这一套来表白对自己选中的姑娘的爱慕。他甚至进一步请她允许自己驾车送她去达维尔（Darville）参加一个小舞会。达维尔是卡塔帕众多对手镇之一，是拉什河铁路（Rush River Railroad）线上一座草原小镇，距此十二英里。爱丽丝得到父亲的一点暗示——那位法官一想到这桩邀请便露出某种惊惶之色——便谢绝了年轻人的一片好意，闷在家里抱怨自己命苦。本·伯顿倒未必真信拉里·博因在“打”法官小姐的“主意”；可他总觉得，不知怎么着，自己跟他有一笔账要算。
+
+===Original===
+The impending storm, if any really did impend, blew over when it was ascertained by ballot that Hiram Porter was the choice of the club. And Hiram, who was tall, dark, strong, long of limb, handsome and skillful, was accordingly chosen captain of the Catalpa nine. Ben Burton, with some show of generous magnanimity, clapped Hiram on the back and boisterously congratulated him on his having secured the coveted honor of the captaincy. But Larry, with a manly air, said, “You’ll find that all the boys will take orders from you, Hi, with as much cheerfulness as if we were soldiers in the field and you were leading them to battle. Isn’t that so, fellows?”
+
+The rest of the young men noisily and heartily asserted their allegiance to their chief, and the new club began their final preparations for the field with enthusiasm and harmonious goodwill.
+
+By the evening lamp, that night, in Judge Howell’s house, the matter was discussed by the Judge and his daughter. “It is an excellent choice, Alice, my child, don’t you think so?”
+
+===Chinese===
+这场眼看要来的风波——倘若真有风波的话——在俱乐部投票表决、海勒姆·波特当选之后，便烟消云散了。海勒姆个子高挑，肤色黝黑，身强力壮，四肢修长，英俊能干，就这样当上了卡塔帕九人队的队长。本·伯顿摆出一副宽宏大量的姿态，拍着海勒姆的后背，大呼小叫地祝贺他赢得了人人艳羡的队长殊荣。拉里则一副男子汉气派，说道：“海伊（Hi），你会发现弟兄们个个都乐呵呵地听你号令，就像我们是战场上的士兵、你正领着大伙儿冲锋陷阵一样。是不是这样，伙计们？”
+
+其余的年轻人闹闹嚷嚷、真心实意地表了忠心，新俱乐部便在一团热忱与和睦的好意中，开始了上场前的最后准备。
+
+当晚，在豪厄尔法官家的灯下，法官和女儿讨论起了这件事。“选得好极了，爱丽丝，我的孩子，你不这么想吗？”
+
+===Original===
+“Certainly, papa, but it is not of very great importance, after all, who is captain of the nine. ‘The play’s the thing,’ as Hamlet says; isn’t it Hamlet, papa?”
+
+“I don’t know about that, my little girl, I am somewhat rusty in my Shakespeare; but the play is the thing, I suppose. Nevertheless, since social rank does not go for much in baseball, I should have been glad to see Larry Boyne made the captain of the new nine.”
+
+“Oh, papa, that was not to be thought of. He is a new recruit. Who knows how he may turn out? He may be a secret emissary from Jonesville to throw the game, someday.”
+
+===Chinese===
+“当然好，爸爸；不过说到底，谁当九人队的队长并没有多大的要紧。‘要紧的是戏本身，’哈姆雷特（Hamlet）是这么说的吧；是哈姆雷特说的吧，爸爸？”
+
+“这我可说不好，我的小姑娘，我这点莎士比亚早生锈了；不过要紧的想必确实是戏本身。话虽如此，既然在棒球场上门第算不得什么，我倒乐见拉里·博因当上新九人队的队长。”
+
+“哦，爸爸，那是想都不要想的。他是个新兵。谁知道他往后会怎样？说不定哪天他就是琼斯维尔派来打假球的密探呢。”
+
+===Original===
+“Bless my life!” cried the Judge, “I never thought of that.”
+
+===Chinese===
+“我的老天！”法官叫道，“我可从没往那儿想过。”
 
 ## VI An Interesting Episode / 六 一段有趣的插曲
 
@@ -1224,93 +976,401 @@ The blacksmith looked after him and muttered to himself, "He is smart enough to 
 
 铁匠目送他远去，喃喃自语：「论当律师，这一带有什么样的律师，他就当得了什么样的律师，他够聪明。要是他对法官家的闺女眉目传起情来——对谁家的闺女都一样——我压根儿相信，早晚有一天他能把她娶到手。他就有那么一股招人喜欢的劲儿。」诚实的托马斯·阿姆斯特朗（Thomas Armstrong）重新干起活来，一想到拉里·博因和他的前程，一阵淡淡的喜悦悄悄涌上心头。
 
-## I Great Expectations / I 远大前程
+## VII In the Field / 七 出征赛场
 
 ===Original===
-Alice Howell was flattening her pretty nose against the window pane as she looked ruefully out into the misty atmosphere that surrounded her father’s house in North Catalpa. It was eight o’clock in the morning, and the great baseball match was set for two o’clock, that afternoon. As soon as she had risen, Alice had run to the window to see what were the signs of the sky, for Alice was an ardent lover of the American game, and her heart was set on the great match that was to come off on the Agricultural Grounds, near Catalpa, that day. The sky was dull and lowering, and there was little chance that the game would be called.
+It was an impressive occasion when the Catalpa club started on their first pilgrimage. They had arranged a practice game with the Black Hawk Nine, of Sandy Key, in the central part of the State, to begin the season with. Other games were arranged for later work, but this match, which was partly for practice, and partly to test the material of the new nine, was felt to be one of the most important. From Sandy Key the Nine were to go to Bluford to play the famous "Zoo-zoo Nine," as they called themselves, of that city, and then they were to begin a struggle for the championship of Northern Illinois with the Red Stockings of Galena. How much depended on the result of the meeting of the Black Hawks and the Catalpas, you who have followed the career of a baseball nine can best reckon.
 
-“Your father, the Judge, says you should come to breakfast right away, miss,” said the little handmaid of the house.
+In Catalpa, at least, the game would be watched with great, although distant, interest and absorption. Two or three of the more active promoters of the Baseball scheme were to go down to Sandy Key, which is on the Illinois Central Railroad, to witness the struggle of their favorite champions with the strangers. The Black Hawks were renowned as fielders. They had acquired a reputation that inspired terror among the baseball players of the southern portion of the state; and when it was noised abroad that a new nine from Dean County, heretofore unknown in the Diamond Field, had actually challenged the Black Hawks, experienced amateurs and professional players made remarks about the assurance of the new men from the North that were not intended to be complimentary or encouraging.
 
-Alice turned from the window with an impatient sigh, saying “Oh dear, Jessie, do you suppose the Jonesville Nine will come up to play the Catalpas, this afternoon?”
+The Catalpas had adopted blue as their standard color, and a uniform of blue and white, with a pennant of white, edged and lettered with blue, carried the colors of the club into new and untried fields. Great was the enthusiasm of the townspeople when the club, packed into two big omnibuses, with their friends, finally departed for the railway station, which was on the outer and upper edge of the town. A vast number of sympathizing friends and well-wishers attended the party to the station, and those who remained in town watched with a certain impressiveness the coming train as it skirted North Catalpa, crossed the tall trestle work that spanned the river below the town and finally disappeared in the grove of trees near the depot.
 
-“ ’Deed I don’t know, miss. I hope so, for Miss Anstress has promised me that I shall go over to see the game if it is played, and goodness only knows when I shall get off again to see a baseball match if I don’t go today.”
+It had been told all abroad that the new nine was to make its first sally on that train, and the jaded and dusty passengers from the North looked from the windows with languid interest as the lusty young fellows made a final rush for the cars, followed by the irregular cheers of the bystanders and accompanied by a goodly number of their old associates who were "going to see fair play." The conductor, with an affectation of indifference that he did not feel, disdained to look at the surging and animated crowd, but turned his face toward the engine, waved his hand, and shouted "all aboard!" just as if he did not carry Catalpa and its fortunes with him. The train rolled away, innumerable handkerchiefs and caps waving from its windows, and hearty and long resounding cheers flying after it. A cloud of yellow dust, a hollow rumble of the train on the culvert beyond, a tall column of blackness floating from the engine over the woods, and the Catalpa Nine were gone.
 
 ===Chinese===
-爱丽丝·豪厄尔把她那俊俏的鼻子贴在窗玻璃上，愁眉苦脸地望着北卡塔帕她父亲家周围雾蒙蒙的天色。此时是早晨八点，那场盛大的棒球赛定在当天下午两点。爱丽丝一起床就跑到窗前看天象，因为她是这项美国运动的狂热爱好者，一心惦记着那天要在卡塔帕近旁农业场地举行的大赛。天色阴沉压抑，比赛能开场的希望微乎其微。
+卡塔帕俱乐部踏上首次征途的那一天，场面颇为动人。他们已和本州中部桑迪基（Sandy Key）的黑鹰九人队（Black Hawk Nine）约好一场练兵赛，作为赛季的开端。后面的比赛另有安排，但这场半为练兵、半为检验新九人队成色的较量，被大家看作顶顶要紧的一战。按计划，九人队将从桑迪基转赴布卢福德，迎战该城那支自称「祖祖九人队」（Zoo-zoo Nine）的名队；随后再同加利纳的红袜队（Red Stockings）展开北伊利诺伊冠军的争夺。黑鹰队与卡塔帕队这一战关系着多少成败，凡追踪过一支棒球九人队历程的读者，自能掂量得最清楚。
 
-「小姐，您父亲法官老爷说，请您马上过来用早餐。」家里的小女仆说。
+至少在卡塔帕，这场比赛虽隔着远，也会被人满怀兴致、全神贯注地牵挂着。棒球计划里两三位最活跃的发起人要南下桑迪基——那地方在伊利诺伊中央铁路线上——亲眼观瞧他们心爱的冠军与生客的较量。黑鹰队以守备闻名。他们挣下的一份威名，令本州南部的棒球手闻风丧胆；风声传开，说迪安县一支新九人队——迄今在棒球场上默默无闻——竟真的向黑鹰队下了战书，老练的业余好手和职业球员纷纷议论起这些北方新人的自负，话里可没有半点恭维或鼓励的意思。
 
-爱丽丝不耐烦地叹了口气，从窗前转过身来，说：「哎呀，杰茜（Jessie），你说琼斯维尔九人队今天下午会来跟卡塔帕队打吗？」
+卡塔帕队选定蓝色为标志色；一身蓝白相间的队服，一面镶着蓝边、缀着蓝字的白色锦旗，把俱乐部的颜色带进了未曾涉足的新天地。全队偕朋友们挤进两辆大马车，终于向镇子外缘高处的火车站进发时，镇民的热情高涨到了极点。一大群同声相应的好友和祝愿者把队伍送到车站；留在镇上的人，怀着几分庄严之感，目送火车驶近北卡塔帕，驶过镇子下方横跨大河的高架木桥，最后消失在车站附近的树丛里。
 
-「俺可不知道，小姐。俺盼着来，因为安斯特丽丝小姐答应过俺，要是比赛开得成，就让俺过去看。天知道，今儿要不去，俺下回再有机会看棒球比赛得等到什么时候。」
+新九人队要乘这趟车首度出征的消息早已传遍四方；从北边来的、疲惫蒙尘的旅客们带着懒洋洋的兴趣，从车窗里望着这群生龙活虎的年轻人朝车厢做最后的冲刺，身后跟着旁观者七零八落的欢呼，还有一大帮「要去看着公平」的老伙伴随行。列车长装出一副满不在乎的架势——其实他心里并非如此——不屑一顾那涌动欢腾的人群，只把脸转向机车，一挥手，喊了声「全体上车！」倒仿佛他车上载的不是卡塔帕和卡塔帕的命运似的。火车滚动着远去，数不清的手帕和帽子从车窗里挥舞，发自肺腑、久久回荡的欢呼追着车尾飞。一团黄尘，火车驶过远处涵洞时一阵空洞的隆隆声，机车拖着一柱高高的黑烟飘过树林上空——卡塔帕九人队走远了。
 
 ===Original===
-“But look at the weather! It’s as dark as a pocket, and it looks as if it might rain at any moment. Oh dear! oh dear! it’s too bad, so it is. And this is to be the last game of the season, and the decisive one, too.” And so, more talking to herself than to the small servant who trotted behind her, with a sympathetic air, the pretty Miss Alice went to the breakfast-table where her father waited for her with an aspect of amused dignity.
+"I never felt so wrought up in all my life," said Alice Howell, confidentially, to her friend Ida Boardman, as they descended the hill toward the town. "It seems, sometimes, as if I was sure that our Nine would win, and then, again, I am almost certain that they will be beaten by the Black Hawks. I saw the Black Hawks play the Springfields, last summer, and they were glorious players; such fielding! Oh, I am almost sure they will outfield our boys."
 
-“One cannot see across the river for the fog, papa,” said the girl, with a disconsolate tone, as she seated herself. “The fences are dripping with moisture, and the dam roars just as it always does when there is a rainstorm coming up. How very provoking!”
+"If our nine were all like that Larry Boyne; why, isn't he just splendid? If they were all like him, I should have no fears for Catalpa. And then there's Hiram Porter, how beautifully he does handle the bat! Don't you think Larry Boyne is the handsomest young fellow in the Nine, Alice?"
 
-“Well, and has my little girl forgotten that it was the day before yesterday that Farmer Boggs was in here from Sugar Grove and said that unless they had more rain before the frosts set in, it would be a hard year for winter wheat? And wasn’t it my little girl who said that she wanted Stone River running full, this fall, in order that she might enjoy her new club skates when the ice came?”
+Alice colored, she knew not why, as she made answer: "I don't see what good looks have to do with playing. You are so illogical, Ida. What do you think of Ben Burton, for example. Don't you think he is handsome enough to make a good player?"
 
-“But, papa, the crops can wait a day or two for the fall rains, I am sure, and I should be willing to give up a whole winter’s skating if the Catalpas would only beat the Jonesville Nine﻿—the horrid fellows! And I am sure they would beat them, if they only played them today, for they are in capital form now.”
+"Ben Burton! why he is perfectly horrid, and so disagreeable and high and mighty in his ways. I detest him, and if anybody loses the game, tomorrow, I hope it will be he. No, I take that back, for I cannot bear to think that anybody will lose the game for our Nine. Do you, Ally?"
+
+Alice agreed most heartily with her friend that it would be a strange and lamentable catastrophe if the game at Sandy Key should be lost by the Catalpas.
+
+"But I am afraid, I am afraid," the girl repeated as the twain slowly paced down the plank walk leading to the town. Her words were reechoed, that day, many times by the people of Catalpa who would have given a great deal if "the boys" could have been thereby assured of success on the morrow.
 
 ===Chinese===
-「可你瞧这天气！黑得像口锅底，随时都可能下起雨来。哎呀！哎呀！真是太糟了，真是的。这可是本赛季最后一场比赛，还是定胜负的一战呢。」漂亮的爱丽丝小姐就这样自言自语——倒不是说给那个满脸同情、小步跟在她身后的小女仆听——一路走到早餐桌前，她父亲正带着几分觉得有趣的庄重神气等她。
+「我这辈子从没这么心悬过，」爱丽丝·豪厄尔往山下朝镇子走时，推心置腹地对朋友艾达·博德曼说。「有时候，我好像确信咱们的九人队会赢；可一转眼，又几乎肯定他们会输给黑鹰队。去年夏天我看过黑鹰队打斯普林菲尔德队，打得太漂亮了；那防守！哦，我几乎敢说，论守场他们要压过咱们的小伙子。」
 
-「雾大得连河对岸都望不见，爸爸。」姑娘落座时郁郁地说。「栅栏上凝着水珠直往下滴，拦河坝轰轰作响，每逢暴雨将至它都是这样。真叫人生气！」
+「要是咱们的九人队个个都像那个拉里·博因——嗐，他岂不是棒极了？要是都像他，我就一点儿不为卡塔帕担心。还有海勒姆·波特，他使棒使得多漂亮！你不觉得拉里·博因是九人队里最英俊的小伙子吗，爱丽丝？」
 
-「唔，我的小姑娘忘了没有，前天博格斯农夫（Farmer Boggs）从舒格格罗夫来这儿，说过霜降之前要是没有更多雨水，今年的冬小麦就难过了？再说，想要斯通河今年秋天涨满水、好等上冻时穿她那双新冰鞋痛痛快快滑一场的，不正是我的小姑娘吗？」
+爱丽丝红了脸，自己也不知道为什么，答道：「我不明白长相好坏跟打球有什么相干。你这人真不讲逻辑，艾达。你看本·伯顿怎么样？举个例子。你不觉得他英俊得足以当个好球员吗？」
 
-「可是，爸爸，庄稼等秋雨，晚一两天总是等得起的，我敢肯定；只要卡塔帕队能打赢琼斯维尔九人队——那帮可恶的家伙！——哪怕让我放弃整整一冬的滑冰我也心甘情愿。而且我敢说，只要今天就同他们打，卡塔帕队准能赢，因为他们现在的状态好极了。」
+「本·伯顿！嗐，他可讨厌死了，那副做派又讨人嫌又傲气冲天。我恨透他了；明天要是有人要输掉这场球，我倒希望是他。不，这话我收回，因为一想到有谁会替咱们的九人队输掉比赛，我就受不了。你呢，爱丽丝？」
+
+爱丽丝打心底里赞同朋友的话：卡塔帕队若在桑迪基输了球，那真是一场离奇而可悲的大祸。
+
+「可是我怕，我怕，」两人沿着通向镇子的木板路缓步下行时，姑娘又念叨了一遍。那天，这句话在卡塔帕人嘴里不知回响了多少遍；只要能保佑「小伙子们」明日旗开得胜，他们情愿付出很大的代价。
 
 ===Original===
-“Hush! hush! my daughter,” said Judge Howell, with a little shudder, “that is slang that you are using, and I shall have to curtail your baseball amusement if you are so ready to pick up the jargon of what they call, I believe, ‘The Diamond Field,’ for I do not want my daughter to mingle the slang of the game with her mother’s mode of speech.”
+Meantime, as the train was speeding onward, the nine were in high spirits and full of fun. For a time, at least, their thoughts were with those left behind rather than with the unknown adversaries that were before them. They were too young and buoyant to borrow trouble. Their spirits rose as they plunged forward into new scenes, and all suggestions of possible defeats were left unheeded for today. Only Larry, "older than his years," felt a little foreboding at the entrance of this most important crisis of his young life. But his cheery face showed no sign of distrust or anxiety. He was, as usual, the center of a lively and talkative group of his comrades. He wore in his buttonhole a delicate knot of flowers which had come there so mysteriously that none of the noisy fellows about him could guess who had put it there.
 
-The Judge was somewhat prosy and not at all in love with the noble game which his daughter, in common with all of the girls of Catalpa, and of the whole Stone River country, for that matter, followed with so much enthusiasm.
+"Who is she? Why didn't we see her?" queried the laughing boys as they pressed around Larry, affecting to sniff great delight from his nosegay. Larry's face beamed as he told them that this was a reminder that every Irishman must do his duty, and that he was going to carry the little bouquet to the field of victory for the Catalpas.
+
+"Those pansies grew in Judge Howell's garden," said Ben Burton, surlily, from his seat. Larry's eyes flashed at the covert insult that he thought he saw under Ben's sneer. But he said not a word.
+
+"For shame, Ben Burton!" cried Al Heaton, "for shame to call names like that!"
+
+There was a little cloud over the sun for a fleeting moment. But Larry's bright face and cheery voice soon dispelled the transient shadow, and the talk was turned into merrier channels. Ben Burton grumbled to himself, and, as he saw how his fellows clustered around Larry, whose brown and shining curls were only now and again visible among the lads who pranced about him, he said to Bill Van Orman, "Thinks he's the biggest toad in the puddle; don't he, Bill?" Bill, whose nickname was "The Lily," because he was so big, and red, and beefy, only opened his eyes in surprise.
 
 ===Chinese===
-「嘘！嘘！我的女儿。」豪厄尔法官微微打了个寒噤说。「你这是在用俚语了。你要是这么轻易就学会了那个被他们——我记得——称作『内场』的行当里的行话，我就不得不削减你看棒球的乐趣了，我可不想让我的女儿把球场上的俚语，掺进她母亲那一路的谈吐里。」
+这边火车一路飞驰，九人队欢天喜地，满车厢的乐子。至少有一阵子，他们的心思还在留在身后的人身上，而不是在前头陌生的对手身上。他们年纪轻、心气足，不懂得自寻烦恼。人往新天地里闯，兴致越发高涨，什么可能的败绩，今天一概丢在了脑后。只有拉里——「比他的岁数老成」——站上他年轻生命里这个最要紧的关口时，心里掠过一丝不祥的预感。但他那张开朗的脸上没有露出半点疑虑或不安。他照旧是伙伴们那一圈有说有笑的中心。他扣眼里簪着一小束精致的花，来得那么神秘，身边吵吵嚷嚷的家伙们没有一个猜得出是谁放上去的。
 
-这位法官有点迂阔乏味，对这项高尚的运动全然不来电；而他的女儿，同卡塔帕乃至整个斯通河地区的所有姑娘一样，追起这项运动来可是热情如火。
+「她是哪位？咱们怎么没瞧见她？」笑闹的小伙子们围着拉里追问，装模作样地凑到他那束花前猛嗅，嗅出满心的欢喜。拉里满面春风地告诉他们，这是个提醒：每个爱尔兰人都必须尽他的本分；他要把这小小的花束带往卡塔帕的胜利战场。
+
+「那些三色堇是豪厄尔法官家花园里长的。」本·伯顿坐在座位上，阴沉沉地说。拉里眼睛一闪——他在本的冷笑底下，自以为看到了那层暗藏的侮辱。但他一句话也没说。
+
+「真不害臊，本·伯顿！」阿尔·希顿喊道，「说这种含沙射影的话，不害臊吗！」
+
+日头上一小片云倏地飘过。可拉里明亮的脸庞和欢快的嗓音很快驱散了这转瞬即逝的阴影，谈话转上了更欢快的道儿。本·伯顿独自咕咕哝哝；眼见伙伴们团团围住拉里——在那群围着他蹦跳的小伙子中间，他那头棕色发亮的鬈发只是偶尔露一露——他对比尔·范奥曼说：「他自以为是水洼里顶大的蛤蟆呢，是不是，比尔？」比尔的诨名叫「百合」（The Lily），因为他人高马大、红光满面、膀阔腰圆；他听了只惊讶地睁大眼睛。
 
 ===Original===
-The baseball club of Catalpa was made up of some of the finest young fellows in the town. Catalpa was situated on both sides of Stone River, in northern Illinois. It was a busy manufacturing and milling community, and from its homes had gone many a stalwart young chap to fight his country’s battles in the southwest. The survivors of the company that went out and came back, decimated as to numbers and not all sound in body, founded the first baseball club of the region. The members of the club called themselves “The Catalpas,” after their town. Most of the players lived on the north side of the river, and were soon dubbed “The North Catalpas” by their rivals who, living on the other side of the stream, and in the main portion of the town, and forming another club, arrogated to themselves the title of “Catalpa’s Champions.”
+The telegraph office in Catalpa was in the second story of Niles's building, a brick structure on the main street of the town and chiefly occupied by lawyers and doctors. The narrow stairway was found too narrow for the throngs of people who flocked thither, next day, to learn the news from the contest in Sandy Key. Arrangements had been made by *The Catalpa Leaf*, the only daily paper in the place, to publish bulletins from the baseball ground, as fast as received. To all inquirers, Miss Millicent Murch, "the accomplished lady operator," as the local newspapers called her, stiffly replied that the telegraph office had no news to give away and that the editor of *The Leaf* would distribute his intelligence as soon as received.
 
-Gradually, the membership of the two organizations changed. The old soldiers retired in favor of their sons and nephews. The club on the south side of the river was reorganized and an entirely new set of young men came into it. The name of “The Dean County Nine,” was given to the southside club, and, as it was largely composed of young men who worked in the flouring mills and the lumberyards along the river front, it was famous for the brawn and muscle of its players.
+Even to so great a personage as Judge Howell, who early appeared in search of information, the young lady gave her one unvarying answer. But public excitement ran high when, about two o'clock in the afternoon, a despatch from Al Heaton was received by his father, saying that the game had been called and that "the boys were in tip-top condition." Mr. Heaton signified his intention of staying at the office or thereabouts, until the game was over, in order to receive Al's despatches.
 
-The Catalpa Nine, on the other hand, was made up of students in the Seminary, young fellows in the law and county offices of the town, and sons of gentlemen of leisure. There was a chasm as wide as Stone River fixed between the Dean County Nine and the Catalpa Nine, so far as social relations were concerned. The Dean County players called the Catalpas “Aristocrats” and the Catalpas retorted with the epithet of “Stalwarts” applied to their town rivals. When it is added that the finest residences were built on the north side of the river dividing the town, and that the men of more moderate means dwelt on the business side of the stream, the reason for the imaginary line of separation betwixt the two ball clubs will be more apparent.
+"Is Albert going to send despatches from the ball ground, all day, Mr. Heaton?" asked Alice Howell, who, with sparkling eyes, was eagerly waiting for news from the absent company.
+
+"Indeed he is, Alice," said Mr. Heaton. "That is what he went down to Sandy Key for, and I think you know my boy well enough to believe that he will keep us informed. Al is as much of an enthusiast in baseball matters as you and I are, my dear, and if he is alive and well we will hear from him until the fortunes of the day are decided." Mr. Heaton smiled in a kindly way as he looked down into the bright face of the young lady, and added, "And I believe and hope that he will send us a pleasant message before the day is done. Depend upon that."
+
+"I hope so too, Mr. Heaton," Alice replied, with a slight cloud passing over her countenance, "but somehow, I feel as if we were to be defeated this time. I don't know why. But that is my superstitious notion about it."
+
+Meantime, the telegraph machine had been industriously ticking and Miss Millicent writing as industriously, while the bystanders were talking in low tones.
 
 ===Chinese===
-卡塔帕的棒球俱乐部由镇上一些最出色的年轻人组成。卡塔帕坐落在伊利诺伊北部、斯通河的两岸。这是一个以制造业和磨坊业为主的繁忙市镇，从这里的家家户户，曾走出许多结实的小伙子，去西南边疆为国征战。当年出征又归来的人们中，那些虽然折损大半、身体也不尽完好的幸存者，创立了本地区第一个棒球俱乐部。俱乐部成员以自己镇子的名字，自称「卡塔帕队」。大多数球员住在河的北岸，很快就被对手们戏称为「北卡塔帕队」；那些对手住在河对岸、镇子的主体部分，另立了一支俱乐部，自封为「卡塔帕冠军队」。
+卡塔帕的电报局设在奈尔斯大楼（Niles's building）的二楼，那是主街上的一座砖楼，租户多是律师和医生。第二天，成群的人涌到那里打听桑迪基战况，那道窄楼梯嫌太窄了。《卡塔帕叶报》——本地唯一的日报——早已安排妥当，一收到球场消息就张榜公布。对所有打听的人，「干练的女报务员」——本地报纸这么称呼她——米莉森特·默奇小姐（Miss Millicent Murch）一板一眼地答道：电报局没有可以奉送的消息，等消息一到，《叶报》编辑自会分发他的情报。
 
-渐渐地，两个组织的成员都换了血。老兵们退了下来，把位置让给儿子和侄子。河南岸的俱乐部经过改组，进来了全新的一批年轻人，得了「迪安县九人队」的名字；由于队员大多是河滨面粉厂和木材场上干活的年轻人，它以球员的膂力和筋骨闻名。
+连豪厄尔法官这样的大人物一早赶来探问，年轻小姐给他的也还是这一成不变的答复。可到了下午两点来钟，阿尔·希顿的一封电报送到了他父亲手里，说比赛已经开打、「小伙子们状态好极了」，公众的兴奋顿时烧了起来。希顿先生表示，他要守在电报局里或左近，等球赛打完，好接收阿尔的电报。
 
-卡塔帕九人队则由学院（Seminary）的学生、镇上法律界和县署机关里的年轻人，以及有闲绅士人家的子弟组成。论社交往来，迪安县九人队同卡塔帕九人队之间隔着一道同斯通河一样宽的鸿沟。迪安县球员称卡塔帕队为「贵族队」，卡塔帕队则回敬镇上对手一个「壮汉队」的诨名。再补上一句——分剖全镇的那条河，北岸盖着最气派的宅邸，家道次一些的人则住在商肆所在的南岸——两家球会之间那条无形的分界线缘何而来，就更清楚了。
+「阿尔伯特要一整天都从球场拍电报来吗，希顿先生？」爱丽丝·豪厄尔问，她正亮着眼睛，急切地等着出征一行的消息。
+
+「正是，爱丽丝，」希顿先生说。「他去桑迪基就是干这个的；我想你很了解我那孩子，相信他会随时给咱们报信。亲爱的，阿尔对棒球的热乎劲儿不比你我差；只要他活蹦乱跳、安然无恙，今天的胜负没个结果，咱们就断不了他的信儿。」希顿先生慈祥地笑着，低头望着年轻小姐那张喜盈盈的脸，又添了一句：「而且我相信，也盼着，天黑之前他会给咱们拍来一个喜信儿。这你放心。」
+
+「我也盼着呢，希顿先生，」爱丽丝答道，脸上掠过一丝轻云，「可是不知怎么的，我总觉得这回咱们要输。我说不上为什么。反正我对这事有这么个迷信的念头。」
+
+这边电报机一直勤勤恳恳地滴答着，米莉森特小姐也一直勤勤恳恳地写着，旁观的人们低声交谈。
 
 ===Original===
-After repeated and not always friendly matches between the rival clubs, they were drawn together by the appearance of a common enemy. From the little town of Jonesville, situated eighteen miles down the river, came the Jonesvillians, as they called themselves, a powerful and well-trained nine. They had challenged and vanquished the nine of Dry Plains, the Blue Falls Nine, and their own Home Club, commonly known through the Stone River region as “The Jonesville Scrubs.” Flushed with victory, the Jonesvillians had challenged and played two games with the Catalpas, contesting the championship of northern Illinois. It must be admitted that the record of neither of the two Catalpa clubs was one of which the people of the town had any right to be proud. Both clubs, while closely contesting with each other, had been repeatedly beaten by visitors from the surrounding region. Naturally the sympathies of the “Stalwarts” was with the “Aristocrats” when an out-of-town club came to try conclusions. Every true son and daughter of the town of Catalpa was hotly enlisted for the home nine in any contest that might be fought out for the championship. It was aggravating that the Jonesville Nine, most of whom were rough and loud-talking fellows, should conquer the whole country, from the Wisconsin line to Lasalle, and from Chicago to the Mississippi River.
+"A message for Mr. Heaton," said the operator, with perfect composure, as she folded and placed in an envelope, duly addressed, a telegraph despatch which she handed to Mr. Heaton.
+
+"Hateful old thing!" murmured Miss Ida Boardman, "she has had that message all the time and said nothing about it until she got good and ready."
+
+"Hush!" said Alice, in a sort of stage whisper, "let us hear the news."
+
+Mr. Heaton, having glanced hurriedly over the despatch, cried, "Good news from the boys! Hear this!" A dead silence prevailed in the office as the beaming miller read:—
+
+> Hurrah for our side! First two innings over. Catalpas score two. Black Hawks none. Great excitement in Sandy Key. Everything lovely.
+> Albert.
+
+"Hooray!" broke from many lips, and the waiting crowd below the windows, hearing the cry, took it up and a fusillade of irregular and scattering hurrahs scattered along the street. Judge Howell, who had lingered during the noonday recess of his court, admonished the crowd that the lady at the telegraph desk would be embarrassed by the confusion, whereupon the company went out and added their joy to that of the assemblage that crowded around a bulletin that was at once posted by the door of *The Catalpa Leaf* office.
 
 ===Chinese===
-两支对头球会你来我往交手多次，彼此也并非总是客客气气，后来一个共同敌人的出现，把它们拉到了一处。从河下游十八英里的小镇琼斯维尔，来了自称「琼斯维尔佬」的一支人马——一支实力强大、训练有素的九人队。他们先向德赖普莱恩斯（Dry Plains）的球队、蓝瀑九人队（Blue Falls Nine）以及他们自己的本乡俱乐部下了战书并一一击败——那支本乡俱乐部在斯通河一带通称「琼斯维尔杂牌军」（The Jonesville Scrubs）。凯歌高奏的琼斯维尔佬又向卡塔帕队挑战，打了两场，争夺伊利诺伊北部的冠军。必须承认，卡塔帕这两家球会的战绩，都谈不上让镇民有什么可夸口的。两家球会互相咬得紧，却都屡屡败给周边地区来访的球队。外乡球队前来一决高下时，「壮汉队」的人心自然向着「贵族队」。凡是为冠军衔可能开打的比赛，卡塔帕镇每一个真正的儿女，无不踊跃站在主队一边。令人憋气的是，琼斯维尔九人队——其中大多是大嗓门的粗鲁家伙——竟横扫了从威斯康星州界到拉萨尔（Lasalle）、从芝加哥到密西西比河的整个地界。
+「希顿先生的电报，」报务员不动声色地说，一边把一封电报折好、装进写好地址的信封，递给希顿先生。
+
+「讨厌的老东西！」艾达·博德曼小姐咕哝道，「她早就攥着这封电报了，偏一声不吭，非等她自己称心乐意了才拿出来。」
+
+「嘘！」爱丽丝用一种舞台腔的耳语说，「听消息吧。」
+
+希顿先生匆匆扫了一眼电文，喊道：「小伙子们的好消息！听着！」这位红光满面的磨坊主念的时候，报馆里一片死寂：
+
+> 为咱们这边欢呼！头两局打完。卡塔帕队得两分。黑鹰队零分。桑迪基群情激动。万事大吉。
+> 阿尔伯特。
+
+「好哇！」许多张嘴一齐迸出这一声；窗下等着的人群听得这声喊，跟着接了上去，一阵杂乱零落的欢呼沿着街道撒了开去。豪厄尔法官趁着法庭午休滞留在此，告诫大家：电报台前的那位小姐会被这乱哄哄的场面弄得局促不安。于是这伙人走了出去，把他们的欢喜汇入挤在《卡塔帕叶报》报馆门口那块公告四周的人群里——公告是随到随贴的。
 
 ===Original===
-That was the reason why Miss Alice Howell, the only daughter and the spoiled child of the eminent and widowed district Judge, should be downcast and fidgety when she looked out and saw, on this fateful morning, that the weather gave signs of being unfit for the decisive game for the championship. The Jonesville Nine had won the first game. The Catalpas were victors in the second game. Today, if all went well, would give the championship to the Catalpas. The Catalpas had regularly whitewashed the Dean County Nine, in spite of their stalwart strength. But they had failed to hold their own against many another club from other portions of the country roundabout. In the first game for the championship, the Catalpas had beaten the Jonesvillians by a score of 24 to 13﻿—an overwhelming defeat for the downriver club. But the Jonesville men had carried off the second game with a score of 14 to 13, which was a close game, and was lost by the Catalpas, as their friends all said, by the Catalpas being in bad condition. Albert Heaton, the catcher, was afflicted with blistered hands and could do very little effective work behind the bat; and George Buckner, center fielder, had been obliged to leave the field just before game was called, on account of a sudden sickness in his own home; and this necessitated sundry changes that demoralized the Nine, and disarranged their plans.
+"What did I tell you, Alice," said Miss Ida, regardless of the fact that she had told her nothing. "Didn't I say that the Catalpas would win?"
+
+"But the game has only just begun," said Alice. "I am still hoping and fearing, and I am not going to be put off of my base, so to speak, by the first news which happens to be good. Only two innings, Ida; remember that."
+
+The cheering of the small boys and the excited comments of the still smaller girls, however, proved infectious. One would think that a great battle had been fought, and that victory was already assured to the household troops. The dry-goods man laid down his yardstick; the carpenter dropped his plane, and even the old bridge-tender forsook his post long enough to stroll into the nearest barbershop and ask for the news from "the boys" in Sandy Key.
+
+"Another bulletin!" cried Hank Jackson, the burly shortstop of the Dean County Nine, as the tall form of Mr. Heaton emerged from the telegraph office. This time, the face of the ardent champion of Catalpa's prowess was not illuminated by a smile. Mounting a convenient dry-goods box, he announced that two more innings had been played and that the score then stood two and two, the Black Hawks having made two runs, and the Catalpas having added nothing to their score. A blank silence fell on the assemblage and Henry Jackson vengefully planted his big fist, with a tremendous thud, upon the short ribs of a side of beef that hung from the doorway of Adee's butcher shop. "That for the Black Hawks," he muttered, with clenched teeth.
+
+But a great triumph was in store for the friends of the absent sons of Catalpa. Even while Alice Howell was trying to cheer her despondent friend Ida with the suggestion that the game was "yet young," the Editor of *The Leaf*, whose despatches were sent to him across the street in a flying box attached to a wire, put his dishevelled head out of his office window and excitedly cried, "Three cheers for the Catalpa Nine! Fifth inning, Catalpas, five; Black Hawks, one!"
+
+There was something like a little groan for the discomfited Black Hawks and then a wild yell broke out for the home nine. The small boys hurrahed shrilly and lustily, and even the street dogs, sharing in the general joy, barked noisily and aimlessly around the edges of the crowd. Miss Anstress Howell, scanning the joyful mob from the windows of her brother's office, remarked to herself, with aggravated sourness, that it was perfectly ridiculous to see Alice mixing herself up there in the street with a lot of lunatics who were making themselves absurd over a pesky baseball game, away down in Sangamon County. It was unaccountable.
 
 ===Chinese===
-正因如此，在这个要紧的早晨，爱丽丝·豪厄尔小姐——这位丧偶的名门地区法官的独女、掌上明珠——望着窗外，见天气分明不宜举行这场定冠军归属的大赛，才会垂头丧气、坐立不安。第一场琼斯维尔九人队赢了。第二场卡塔帕队取胜。今天，倘若一切顺利，冠军就将归卡塔帕队所有。卡塔帕队虽面对迪安县九人队壮汉般的膂力，却总能把对方剃成光头；可对四乡八里来的其他球会，他们就没法稳占上风。冠军争夺的第一场，卡塔帕队以 24 比 13 击败琼斯维尔佬——对这支下游球队是一场惨败。但第二场琼斯维尔人以 14 比 13 险胜，那是一场咬得极紧的比赛；正如卡塔帕队的朋友们众口一词所说，他们输在状态不佳。捕手阿尔伯特·希顿双手磨出了水泡，在本垒板后面几乎派不上用场；中外野手乔治·巴克纳（George Buckner）又在临开赛前因家中突染急病不得不离场；这就免不了种种临时调动，把全队搞得方寸大乱，部署尽失。
+「我怎么跟你说的，爱丽丝，」艾达小姐说，全然不顾她其实什么也没跟爱丽丝说过。「我不是说过卡塔帕队会赢吗？」
+
+「可比赛才刚刚开场呢，」爱丽丝说。「我还在又盼又怕；这头一个消息碰巧是好消息，可不能就这么把我撵出我的垒位——可以这么说。才两局，艾达；记住这个。」
+
+小男孩们的欢呼和更小的女孩子们兴奋的议论，却证明是有传染性的。谁都会以为打了一场大仗、家军已是稳操胜券。绸布店老板撂下了他的码尺；木匠放下了刨子；连老看桥人也撂下岗位，抽空溜达进最近的理发店，打听桑迪基「小伙子们」的消息。
+
+「又出公告了！」迪安县九人队膀大腰圆的游击手汉克·杰克逊喊道——希顿先生高大的身影正从电报局里出来。这一回，这位卡塔帕威名的热心斗士脸上并不见笑容。他蹬上一只现成的绸布货箱，宣布又打完两局，比分二比二——黑鹰队拿了两分，卡塔帕队一分未添。人群里落下一片哑然；亨利·杰克逊咬牙切齿，抡起大拳头咚的一声，狠狠砸在阿迪肉铺门口挂着的一片牛肋肉上。「这是给黑鹰队的，」他从牙缝里挤出一句。
+
+可留守的卡塔帕儿子们的亲朋好友，还有一场大捷在等着呢。就在爱丽丝·豪厄尔还在用「比赛还早着呢」宽慰她丧气的朋友艾达时，《叶报》编辑——电报隔着街由一只挂在钢丝上的飞盒递到他手里——把他那颗头发蓬乱的脑袋探出报馆窗户，激动地喊：「为卡塔帕九人队三呼！第五局，卡塔帕队五分；黑鹰队一分！」
+
+先是为吃了瘪的黑鹰队发出一小声叹息似的呻吟，随即为主队爆出一阵狂呼。小男孩们尖着嗓子拼命欢呼，连街上的狗也分享着普天同庆的欢喜，在人群边上没头没脑地乱吠。安斯特蕾丝·豪厄尔小姐从她兄弟办公室的窗口打量着这群欢喜若狂的乌合之众，愈发酸溜溜地自言自语：眼见爱丽丝混在街上那帮疯子堆里——为一场远在桑加蒙县的讨厌棒球赛丑态百出——真是荒唐透顶。没法理解。
 
 ===Original===
-“And after all,” said Alice, exultantly, as she recounted these facts to her father, on the morning of the fateful day, “after all, the Jonesvillians only beat by one run. Today, the Catalpas are in splendid form﻿—condition, I mean, and if it only would clear off, I am sure they will send the Jonesville fellows down the river with what Ben Burton calls ‘a basket of goose eggs,’﻿—I beg pardon, papa, for this bit of slang; but you will observe that it is a quotation.”
+Judge Howell, sitting on his judicial bench in the courthouse on the hill, heard the pother in the town below and covertly smiled behind his large white hand to think that the home nine was undoubtedly doing well in Sandy Key.
 
-“Yes, from a favorite author,” said the Judge, rising from the breakfast table, with a shrewd smile.
+Once more the traditional enterprise of the daily press vindicated itself with the earliest news, and Editor Downey put out of his office window his uncovered head, every hair of which stood up with excitement, as he bawled, "Sixth inning, Catalpas, none; Black Hawks, two. Seventh inning, no runs scored."
 
-Alice flushed, a little angrily, perhaps, for she did not like Burton, although he was her cousin and was said to be a suitor for her favor.
+"Now you yoost keep your big fists out of my beef!" said Jake Adee, with his wrathful eye fixed on Hank Jackson, who was looking around for some enemy to punch. There was depression in the crowd, but Alice Howell smiled cheerfully in the rueful face of Mr. Heaton and said that she felt her spirits rising. She was getting more confident as the rest of the party became despondent.
+
+The innings had been made rapidly. Scarcely an hour had passed, and, so intense was the interest in the game, that everybody thought the despatches had trodden upon each other in their hurry to tumble into Catalpa. It was a warm, bright day, and the prairie wind blew softly down the hill above the town. To look into the knots of people standing about the street corners, one would suppose that it was an August noon. Everybody was perspiring. It was a warm engagement down there in Sandy Key where the boys were vigorously doing battle for the honor of old Catalpa. But it seemed even hot in the town where the people waited for the news.
+
+So when Mr. Heaton, radiant with joy, and without waiting to come down the stairs of the telegraph office, put his leg and his head out of the window of the building and cried "Good news again!" everybody stood breathless. As Miss Anstress Howell afterwards remarked, with disdain, one might have heard a pin drop.
 
 ===Chinese===
-「说到底，」在那个关系重大的早晨，爱丽丝向父亲细数这些旧账时喜形于色地说，「说到底，琼斯维尔佬也只赢了一分。今天，卡塔帕队状态好极了——我是说『状态』——只要天能放晴，我敢保证，他们准会用本·伯顿说的那句『一篮子鸭蛋』，把琼斯维尔那帮家伙打发回河下游去——请您原谅，爸爸，这是一句俚语；不过您得承认，这可是引用来的。」
+豪厄尔法官坐在山上法院自己的法官席上，听见山下镇里的喧腾，躲在那只大白手掌后头偷偷地笑——心里想着，主队九人无疑正在桑迪基打得风生水起。
 
-「是啊，还是从一位心爱的作家笔下引用来的呢。」法官从早餐桌旁站起身，露出一个会心的微笑。
+日报的传统进取精神再一次用最快的消息为自己正了名：唐尼编辑把他那颗没戴帽子的脑袋探出报馆窗外——每一根头发都激动得竖着——扯着嗓子喊：「第六局，卡塔帕队零分；黑鹰队两分。第七局，双方均未得分。」
 
-爱丽丝脸红了，也许带一点恼意，因为她并不喜欢伯顿，尽管他是她的表哥，而且据说正在向她求好。
+「喂，你把你那大拳头从我的牛肉上拿开！」杰克·阿迪（Jake Adee）说，怒冲冲的眼睛盯着汉克·杰克逊——他正四下里找哪个仇人揍一顿出气。人群里一片低沉；可爱丽丝·豪厄尔对着希顿先生那张哭丧的脸笑吟吟的，说只觉得自己兴致越来越高。旁人越丧气，她的信心越足。
+
+各局打得飞快。个把钟头还没过；大家对这场球赛的心思太切，都觉着这些电报是你踩着我、我绊着你，抢着跌进卡塔帕来的。天气和暖晴朗，草原的风从镇子上方的山坡轻轻吹下来。看看街角一堆堆站着的人，谁都会当那是八月正午。人人冒着汗。桑迪基那边是一场热战，小伙子们正在为老卡塔帕的荣誉奋力厮杀；可这等着听信儿的镇子里，似乎比那边还热。
+
+于是，当希顿先生喜气洋洋，等不及下电报局的楼梯，先把一条腿、再一颗脑袋伸出那座楼的窗户，喊了一声「又有好消息！」时，人人都屏住了呼吸。用安斯特蕾丝·豪厄尔小姐事后不屑的说法：掉根针都听得见。
+
+===Original===
+> Victory! victory! Eighth inning, Catalpas, nine; Black Hawks, none. Glory enough for one day. Your loving son,
+> Albert.
+
+Then went up a shout that reached the jury in the case of the *County of Dean against Jeremiah Stowell*, shut up in the close room provided in the courthouse for jurors and other criminals, and which startled Judge Howell, who, looking out of the window from his private room, beheld his daughter, flushed and almost tearful with joy, hurrying across the courthouse green, eager to tell her father the good news. The solitary horse-thief in the jail heard that hurrah and wondered if relief was coming to him from his long-delayed accomplices. Dr. Everett, reining his sturdy steed at the next street corner above the telegraph office, asked a wandering small boy what had happened, but got no answer, for the urchin was off like a shot to tell his mates who were bathing prematurely down under the mill dam. And careful housewives, making ready their early suppers, in houses beyond the railroad track, heard the yell of triumph, and softly laughed to be told in this far-off way that the Catalpa nine were victorious over their adversaries in Sandy Key.
+
+The game was virtually decided. The ninth and last inning showed one run for the Catalpas and a "goose egg" for the Black Hawks. There was more cheering in the street under the windows of the telegraph office. Somebody suggested that the flag should be hoisted on the Court House, but fears of Judge Howell's displeasure and veto prevailed, and the proposition fell dead. Hiram Porter's father, however, raised the stars and stripes over the Catalpa House of which he was proprietor. Editor Downey flung out from his third story window the red bunting with the white Catalpa Leaf that symbolized his standard sheet to the world below.
+
+Later on, when the wild shower of despatches from Al Heaton, Hiram Porter, and others of the home nine, had ceased for a time, this bulletin appeared on the board of *The Catalpa Leaf*.
+
+===Chinese===
+> 胜利了！胜利了！第八局，卡塔帕队九分；黑鹰队零分。这一天的荣耀够受用的。爱你们的儿子，
+> 阿尔伯特。
+
+随后腾起的一声欢呼，直传到《迪安县诉杰里迈亚·斯托威尔案》（County of Dean against Jeremiah Stowell）陪审团的耳朵里——他们被关在法院为陪审员及其他罪犯备下的闷屋里——也惊动了豪厄尔法官；他从自己办公室的窗口望出去，看见女儿满脸通红、欢喜得几乎带泪，匆匆穿过法院前的草坪，急着要给父亲报喜。监狱里那个孤单的马贼听见了那阵欢呼，纳闷是不是他那迟迟不来的同伙终于来救他了。埃弗雷特医生（Dr. Everett）在电报局上方第一个街角勒住他那匹壮实的坐骑，问一个乱跑的小男孩出了什么事，却没得到回答——那小家伙一溜烟跑了，去告诉他那些等不及、早已跑到磨坊水坝下游洗澡的伙伴去了。铁路那头的人家里，当心的主妇们正置办早早的晚饭，听得这声胜利的欢呼，都轻轻笑了起来——用这样一条遥远的讯息，她们得知卡塔帕九人队在桑迪基战胜了对手。
+
+胜负实际已成定局。第九局、也是最后一局，卡塔帕队再得一分，黑鹰队得了一个「鸭蛋」。电报局窗下的街道上又是一阵欢呼。有人提议在法院升起旗子，可一想到豪厄尔法官会不悦、会否决，这提议就没了声息。海勒姆·波特的父亲却在卡塔帕旅馆（Catalpa House）的房顶上升起了星条旗——他就是这家旅馆的老板。唐尼编辑从三层楼的窗口甩出那面缀着白色卡塔帕叶的红布——它向楼下世人昭示着他这份招牌报纸。
+
+稍后，阿尔·希顿、海勒姆·波特和主队九人其他人等那阵电报的疾风骤雨暂告停歇之后，《卡塔帕叶报》的公告板上贴出了这样一张榜：
+
+===Original===
+> 2
+> 0
+> 0
+> 0
+> 5
+> 0
+> 0
+> 9
+> 1
+> =
+> 17
+> 0
+> 0
+> 0
+> 2
+> 1
+> 2
+> 0
+> 0
+> 0
+> =
+> 15
+> *First Base by errors*, **Catalpas, 8; Black Hawks, 1**.
+> *Earned Runs*, **Catalpas, 7; Black Hawks, 1**.
+> *Struck out*, **Catalpas, 2; Black Hawks, 5**.
+> Our esteemed fellow citizen, Benjamin F. Burton, especially distinguished himself with his fine play at shortstop, and Larry Boyne, of Sugar Grove, did some of the most brilliant work in the game, having made the highest number of runs of any man in the Nine, and being "like lightning" as a third baseman. Great excitement prevails in Sandy Key, but our men have been treated with distinguished courtesy by the citizens. The receipts at the gate were nearly $1,000.
+
+===Chinese===
+> 2
+> 0
+> 0
+> 0
+> 5
+> 0
+> 0
+> 9
+> 1
+> =
+> 17
+> 0
+> 0
+> 0
+> 2
+> 1
+> 2
+> 0
+> 0
+> 0
+> =
+> 15
+> *因对方失误上一垒*（First Base by errors）：**卡塔帕队 8；黑鹰队 1**。
+> *实得分数*（Earned Runs）：**卡塔帕队 7；黑鹰队 1**。
+> *三振出局*（Struck out）：**卡塔帕队 2；黑鹰队 5**。
+> 本城受人敬重的公民本杰明·F·伯顿（Benjamin F. Burton）以其游击手位置的精彩表现尤放异彩；舒格格罗夫的拉里·博因则打出了全场数一数二的漂亮球：他得的分数为九人队中任何人之最，而且身为三垒手「快如闪电」。桑迪基群情鼎沸，但我方将士备受市民隆重礼遇。门票收入近 1000 美元。
+
+===Original===
+When Al Heaton came home, next day, he was the hero and oracle of the hour. By reflection, he was shining with the honors of the Catalpa Nine. Wherever he went about the town, he was sure to become the center of an admiring knot of fellow-citizens and small boys, eager to learn how the absent ballplayers bore themselves in the arena at Sandy Key.
+
+"I tell you what it is, fellows," said Albert, "you should have seen 'The Lily,' as they call Bill Van Orman, get on the home base in the fifth inning. He never stopped to look for the ball. He seemed to have eyes in the back of his head, and just as he was on the point of being caught out, when he was at least ten feet from the home base, he gave a lunge and threw himself flat on his stomach, ploughed up the turf as he plunged forwards, and, reaching out, grabbed the bag with his hands before he could be put out. Ten feet did I say? Well, I should say it was nearer fifteen feet. And you should have seen 'The Lily's' track where he scooted along that turf."
+
+"The *Leaf*'s correspondent telegraphed that Ben Burton covered himself all over with glory," remarked Jason Elderkin. "How was that?"
+
+"Well, you see that Ben, being at shortstop, had many opportunities to do good work, and he put in some very fine licks at different times. For instance, in the first play he put out Harris, the Black Hawk's pitcher, after having muffed the ball, and then picked it up on the run. Everybody said it was one of the best infield plays of the day. And in the eighth inning, he made a beautiful run, stealing two bases just as easy as falling off a log. Oh, I tell you, Ben is a first-rate player, and they say that the Captain of the Chicago Calumets was down there and wanted to know if Ben would go into their Nine, next season. Ben was very high and mighty about something, and I guess that that was what was the matter with him. He was very much set up about something."
+
+===Chinese===
+第二天阿尔·希顿回到家，成了当日的英雄和先知。借着反射的光，他也分享着卡塔帕九人队的荣光。他在镇上走到哪儿，哪儿准围上一圈钦慕的同胞和小孩子，急着打听远征的球员们在桑迪基竞技场上的风采。
+
+「跟你们说吧，伙计们，」阿尔伯特说，「你们真该看看『百合』——他们都这么叫比尔·范奥曼——第五局是怎么踩上本垒板的。他根本不停下来找球。他脑袋后头好像也长着眼；眼看就要在离本垒板至少十英尺的地方被封杀，他一个猛扑，整个人肚子着地扑出去，往前冲的当口把草皮犁开一道沟，胳膊一伸，赶在被杀出局之前，双手抓住了垒包。十英尺？我说的是十英尺吗？嗯，要我说，靠近十五英尺了。你们真该瞧瞧『百合』贴着那片草皮蹿过去留下的一道印子。」
+
+「《叶报》的通讯员电告说，本·伯顿浑身挂满了荣光，」贾森·埃尔德金说，「是怎么回事？」
+
+「嗐，你们知道，本守游击，有的是建功的机会，他也着实看准时机卖了几手好力气。比方说，头一打，他先把黑鹰队投手哈里斯（Harris）的球漏接了，又跑动中把球捡起来，照样把他杀了出局。人人都说那是当天内场最漂亮的一手。第八局，他又跑了一记漂亮的，盗两个垒，容易得跟从木头上掉下来似的。哦，我跟你们说，本是顶呱呱的球员；据说芝加哥卡柳梅特队的队长当时就在场，想问本下个赛季愿不愿进他们的九人队。本为着什么事儿摆架子来着，我猜就是这么回事。他为了什么事儿美得很呢。」
+
+===Original===
+The mention of the famous Calumets evoked much enthusiasm among the baseball connoisseurs of Catalpa, and it was noised about the town that that club might be induced to accept a challenge from the Catalpa Nine. Albert Heaton, when asked what he thought of the possibility of such an event, shook his head.
+
+"I tell you what, Doctor," he said to Dr. Selby, "we all thought it pretty cheeky in our boys to accept a challenge from the Black Hawks, and it is astonishing that we got out of the scrape as well as we did. To be sure, we came off with flying colors, and we have made a great reputation, that is to say, the boys have, for I am not in the Nine. But the Calumets are the champions of the State, and I suppose they will be to the end of the season; to the end of the chapter, unless something very unexpected happens. I guess our boys had better be contented with the laurels they will win outside of Chicago, this year, at any rate."
+
+But that very day while Albert was strolling across the bridge with Miss Alice Howell, and pouring into her ear a glowing account of Larry Boyne's prowess in the field at Sandy Key, he told her, in the strictest confidence, that the Catalpas would never be satisfied until they had measured their strength with the famous Chicago nine, the Calumets.
+
+Alice's eyes sparkled, whether with the excitement stirred by Albert's narrative of Larry's exploits, or at the prospect of so bold a dash for fame as that proposed by the Catalpas, it is not easy to say. The young girl's ardor cooled when she considered the chances against the success of the Catalpas in so unequal a contest.
+
+"I did not believe that we should beat the Black Hawks," said she. "I was almost sure that we should be defeated, and when the tide began to turn in favor of the Catalpas, I could not bring myself to believe that we were actually going to carry off the honors of the day. It was a famous victory, to be sure, and I hope that the Nine will be able to do as well through the season, and then, if all goes well, another season may see them pitted against the best nine in the state, even the best in the country; who knows? They have made a glorious beginning, haven't they, Albert?"
+
+Of course this was conceded by so fast a friend of the absent Nine as Al Heaton certainly was, and it was also clear to even an impartial observer that the Nine had made something of a name for themselves, at the very outset of their career, by defeating the Black Hawks, a Nine of established reputation, victors in many fields.
+
+===Chinese===
+一提到大名鼎鼎的卡柳梅特，卡塔帕的棒球行家们顿时来了劲；镇上风传，那家俱乐部说不定肯接受卡塔帕九人队的挑战。阿尔伯特·希顿被问到对这桩事的可能性怎么看时，摇了摇头。
+
+「跟你说吧，医生，」他对塞尔比医生说，「咱们的小伙子们敢接黑鹰队的战书，我们就都觉得够胆大的了；咱们能这样囫囵着脱身，已属万幸。不错，咱们是凯旋而归，也挣下了一份大名——我是说小伙子们，因为我可不在九人队里。可卡柳梅特是全州的冠军，我看这地位要保到赛季末；要保到这一章的末尾，除非出什么非常意外的事。我看咱们的小伙子们最好还是知足，无论如何，今年就在芝加哥地界之外摘取他们的桂冠吧。」
+
+可就在那天，阿尔伯特挽着爱丽丝·豪厄尔小姐走过桥去，往她耳朵里滔滔不绝地讲着拉里·博因在桑迪基球场上的英姿时，他极其机密地告诉她：卡塔帕队不跟大名鼎鼎的芝加哥九人队卡柳梅特较量较量力量，是永远不会甘心的。
+
+爱丽丝的眼睛亮了——是阿尔讲述拉里功绩勾起的兴奋使然，还是卡塔帕队这番问鼎名声的大胆进击的前景使然，不好说。可一掂量这场实力悬殊的较量里卡塔帕队取胜的几率，姑娘的热劲儿又凉了下去。
+
+「我本来不相信咱们能打赢黑鹰队，」她说。「我几乎笃定咱们要输；等到风向开始朝卡塔帕这边转，我又怎么也不敢相信，咱们真能把这一天的荣誉捧回家。这确是一场赫赫大捷；我盼着九人队整个赛季都能打得这么好；那样的话，若一切顺遂，来年也许就能看他们同全州最好的九人队过招了，甚至是全国最好的——谁知道呢？他们这个开头开得够风光的了，是不是，阿尔伯特？」
+
+像阿尔·希顿这样九人队的铁杆朋友，当然一口应承；而且连不偏不倚的旁观者也看得明白：九人队一出山就战败了久负盛名、屡尝胜果的黑鹰队，给自己挣下了响亮的名号。
+
+===Original===
+"What would you think if our nine were to play the Calumets, papa?" asked Alice that night, as they lingered over the tea-table.
+
+"Think?" said the Judge. "I should think that it was a great piece of assurance."
+
+"So should I!" replied Alice; "but I wish they could do it."
+
+===Chinese===
+「爸爸，要是咱们的九人队去跟卡柳梅特打，您会怎么想？」那天夜里，父女俩还流连在茶桌边时，爱丽丝问。
+
+「怎么想？」法官说。「我会觉得，那可是好大的胆子。」
+
+「我也是！」爱丽丝答道，「可我盼着他们能打上一场。」
+
+## VIII A Turn of the Tide / VIII 潮势逆转
+
+===Original===
+Defeat, utter and overwhelming, followed the Catalpas to Bluford, where they played the “Zoo-Zoo Nine” of that city. The “Zoo-Zoos” were picked players, the lineal descendants of a company of Illinois Zouaves renowned in the Civil War for their bravery, dash, and skill as skirmishers. The original founders of the club had long since disappeared from the field of action, but their successors bore up the banner of their illustrious namesakes with infinite credit. None of the Catalpa people had gone to Bluford to witness the game, Al Heaton being sick at home and the other immediate friends of the Nine being too busy with their farms and merchandise. And so it happened that the only news that came to the town from Bluford dribbled in from the Keokuck evening papers, sent by wire to the editor of *The Catalpa Leaf*, late at night. Mr. Downey did not think it worth while to post on his bulletin board the discouraging news that the “Zoo-Zoo Nine” had beaten the Catalpas by a score of eleven to one. But the news got out, of course, for the whole town was on the alert to hear the result from Bluford.
+
+Albert Heaton was sitting up in bed, alternately shaken with ague and parched with fever, when his little sister brought him the unwelcome tidings. He groaned aloud and asked if Alice Howell had heard the news. Mrs. Heaton, a motherly woman who had no patience with baseball players that go about the country, like circus-riders, remarked, with some asperity, that she should suppose that Judge Howell would put a stop to Alice’s giving so much time and attention to baseball. For herself, if she had a grown-up daughter, she would try and put something else into her head than baseball and such mannish and vulgar doings. If Alice’s mother was alive, it would be mighty different in the Howell family. As it was, the Judge allowed Alice to do just about as she pleased, and it was a shame, so it was, for a nice young girl like Alice to be permitted to make a tomboy of herself. Flirting with that young Irish fellow from Sugar Grove! Did anybody ever hear of the like?
+
+===Chinese===
+彻底而惨重的失败，一路跟着卡塔帕队到了布卢福德（Bluford），他们在那儿同该市的「祖祖九人队」（Zoo-Zoo Nine）交了手。「祖祖队」是精选出来的好手，是一支伊利诺伊祖阿夫连队的嫡系传人——那支连队在南北战争中以骁勇、剽悍和散兵战的技艺闻名。俱乐部的创始人们早已从征场上消失，但他们的后继者把那响亮名号的旗帜扛得光彩照人。卡塔帕没有人去布卢福德观战，阿尔·希顿在家病着，九人队的其他至交好友又都忙于农场和买卖。于是，从布卢福德传回镇上的唯一消息，是从基奥卡克（Keokuck）的晚报上一点一滴渗漏来的——电报深夜拍给了《卡塔帕叶报》（*The Catalpa Leaf*）的编辑。唐尼先生（Mr. Downey）觉得，把「祖祖九人队」以十一比一击败卡塔帕队这个令人丧气的消息贴上公告栏，实在不值得。可消息当然还是传开了，因为全镇的人都竖着耳朵等着布卢福德的战报。
+
+阿尔伯特·希顿正靠坐在床上，一会儿疟疾发作抖个不停，一会儿又烧得口干舌燥，他的小妹妹给他带来了这个不受欢迎的消息。他大声呻吟起来，问爱丽丝·豪厄尔听说了没有。希顿太太是位慈母般的妇人，对那些像马戏团骑手一样四处闯荡的棒球球员毫无耐心；她语带尖刻地说，她倒以为，豪厄尔法官早该制止爱丽丝把这么多时间和心思花在棒球上。换成她自己，若有个成年女儿，她定要设法往女儿脑袋里装点别的东西，而不是棒球这类男人气的粗俗玩意儿。爱丽丝的母亲若是还在世，豪厄尔家绝不会是这个样子。如今呢，法官任由爱丽丝想干什么就干什么，这真是丢脸事——千真万确是丢脸事——像爱丽丝这样一个好端端的年轻姑娘，竟被纵容成了个野丫头。还跟舒格格罗夫（Sugar Grove）来的那个爱尔兰小伙子眉来眼去！谁听说过这种事？
+
+===Original===
+“Oh, mother,” sighed poor Albert. “If you only knew how sick and sore I am for the boys, you would let up on Larry. If you had let me go with the Nine, perhaps I might have helped them out of the defeat. At any rate, it might have been less of a clean-out than it is. Dear me! How cold I am! Cover me up and let me be.”
+
+With a pang of remorse at having added unwittingly to Albert’s sufferings, his mother soothed the sick boy and left him to sorrowful meditations. “And I was fool enough to think that the boys would be able to challenge the Calumets.” With these repentant meditations, Albert sunk into a feverish and uneasy sleep. He might have dreamed (perhaps he did) that at that very moment, Alice Howell was looking out into the gloom of the moist summer night and lamenting with bitterness the defeat of “our nine.”
+
+===Chinese===
+「唉，妈妈，」可怜的阿尔伯特叹道。「您要是知道我为伙计们有多难受、多痛心，就不会再数落拉里了。您要是让我跟九人队一起去，说不定我还能帮他们跳出这场败局。至少，也不至于输得像现在这样一败涂地。天哪！我好冷！给我盖好被子，别管我了。」
+
+母亲想到自己无意中加重了阿尔伯特的病痛，一阵悔恨袭上心头，她安抚了病中的孩子，留下他独自黯然神伤。「我竟然傻到以为，伙计们能有本事向卡柳梅特队挑战。」怀着这些懊悔的念头，阿尔伯特沉入了燥热不安的睡眠。他也许梦见了（说不定真梦见了）——就在那一刻，爱丽丝·豪厄尔正望着潮湿夏夜的幽暗出神，为「我们九人队」的败绩黯然神伤。
+
+===Original===
+Next day, when *The Leaf* came out, and fuller particulars of the game were made known in a despatch from Charlie King, there was nothing to mitigate the gloom of the friends of the Catalpas. Singularly enough, some of the Dean County Nine, who had been among the most enthusiastic boomers of the Catalpa Nine, now assumed a most discouraging attitude. They were sure, so they said, that the Catalpas would be defeated all along the line. They had won the game at Sandy Key by a scratch. They had found their true level in Bluford. They would be beaten along the river, for it was well known that the nines in the river towns were far ahead of those in the interior of the state.
+
+===Chinese===
+第二天，《叶报》出来了，查利·金发来的电讯披露了比赛的更多细节，可没有什么能减轻卡塔帕队朋友们的阴郁。奇怪的是，迪安县九人队（Dean County Nine）里的一些人——他们本是卡塔帕九人队最起劲的吹鼓手——如今却摆出一副大泼冷水的架势。他们说，卡塔帕队准会一路输到底。他们在桑迪基（Sandy Key）那场球赢得侥幸。他们在布卢福德才现出了真实的斤两。到了沿河一带他们还要输，因为河畔城镇的九人队远比本州内陆的高明，这是人所共知的。
+
+===Original===
+Something of this talk reached the ears of Al Heaton, who was still suffering from fever-and-ague. He took up his bottle of cholagogue and shook it at his terrified little brother (who had retailed the gossip of the drug store, where he had been sent on an errand), and said, “If you hear any such infernal nonsense as that, downtown, Dan, you go and tell Tom Selby that I want him to lick the first fellow that says anything against our nine. Do you mind me?”
+
+Little Dan promised stoutly that he would give Tom the message. Whether he did or not, it came to pass that Henry Jackson and Thomas Selby had a discussion, that very night, and that Dr. Selby sent his son home with strict injunctions to cover his face with brown paper and vinegar, while the big-fisted Henry went to bed with a bit of raw beef on his eye.
+
+===Chinese===
+这些闲话有几句传到了阿尔·希顿的耳朵里，他的寒热病还没有好利索。他抓起那瓶驱胆药水，朝吓坏了的小弟弟晃着（这孩子是被打发去药店办事的，把那边的闲话学舌了回来），说：「丹（Dan），你要是在街上再听见这种混账胡话，就去告诉汤姆·塞尔比，我要他狠揍第一个说咱们九人队坏话的家伙。听明白了没有？」
+
+小丹一口应承，说一定把话带到。不管他带没带到，反正当天夜里，亨利·杰克逊（Henry Jackson）和托马斯·塞尔比（Thomas Selby）果然「理论」了一番：塞尔比医生严令儿子回家用棕纸蘸醋敷脸，而那位拳头硕大的亨利则贴着一片生牛肉上了床，敷在眼睛上。
+
+===Original===
+There is nothing like news from the field of battle to bring out the partisan feelings of a community far from the scene of strife. Catalpa was stirred to its very depths by the ill tidings brought from Bluford. Those who disapproved of baseball asserted themselves in the most unexpected and exasperating manner. Nobody had suspected that there were in Catalpa so many who sympathized not with the home nine and who secretly wished that they might be defeated. But the fact that the nine had met with disaster only stimulated their friends to new courage and stronger hopes for the future. This was a time, they said, for the friends of the nine to show themselves. Mr. Heaton sent an encouraging despatch to Larry Boyne, assuring him that the temporary reverse had only strengthened the confidence of home friends of the club. Even Judge Howell, who was greatly concerned lest the nine should be unduly depressed by their reverses, authorized Lewis Morris to write to Hiram Porter, as Captain of the club, and say to him that the club must be prepared for occasional defeats and that the next news from “the front” would undoubtedly be inspiring to the many supporters of the Catalpas.
+
+===Chinese===
+再没有什么比战场传来的消息，更能激发远离战场的乡镇的党派情绪了。布卢福德传来的噩耗把卡塔帕从底到面搅了个透。那些不赞成棒球的人，以最出人意料、最叫人冒火的方式跳了出来。谁也没想到，卡塔帕竟有这么多不向着主队、暗地里巴不得他们输球的人。然而九人队遭遇惨败这一事实，反倒激发他们的朋友们鼓起了新的勇气、怀着更强烈的希望。他们说，如今正是九人队的朋友们挺身而出的时候。希顿先生给拉里·博因发去一封鼓舞人心的电报，向他保证，这一时的挫败只会增强俱乐部家乡友人对它的信心。就连豪厄尔法官——他十分挂念，唯恐九人队被连番失利压垮——也授权刘易斯·莫里斯（Lewis Morris）写信给俱乐部队长海勒姆·波特，告诉他俱乐部必须做好偶尝败绩的准备，而「前线」传来的下一个消息，无疑将令卡塔帕队众多的支持者为之一振。
+
+===Original===
+“The Judge is a brick!” said Larry Boyne, when this message was read to the members of the club, as they lounged in one of the bedrooms of Quapaw House, in Galena, where the boys were waiting to begin the championship series of games with the Red Stockings.
+
+“That’s just what he is!” exclaimed “The Lily,” bringing his somewhat battered fist down with emphasis on a convenient pillow. Bill had had hard luck in the late contest. His fingers had been badly sprained and twisted, and he had played with infinite difficulty on account of the battering that he had received in a game played with the Fulton City Nine, when the Catalpas were on their way to Bluford from Sandy Key. But he was still confident and determined.
+
+===Chinese===
+「这位法官真是条汉子！」有人向全体队员念这封信时，拉里·博因说。他们正懒散地躺在加利纳（Galena）夸帕旅馆（Quapaw House）的一间卧室里，小伙子们在那儿等着同红袜队（Red Stockings）拉开冠军系列赛的战幕。
+
+「他正是这样的人！」「百合」喊道，把他那只吃了些苦头的拳头重重地砸在顺手的一只枕头上。比尔在最近那场比赛里运气糟透了。他的手指扭伤得不轻，都有些变形了；卡塔帕队从桑迪基前往布卢福德途中同富尔顿城九人队（Fulton City Nine）打了一场比赛，他在那场球里挨了不少磕碰，打起球来困难重重。但他依然信心十足、意志坚定。
+
+===Original===
+“I suppose some of the folks at home think that we are going to get beaten right along, every day from this out,” he continued, with a scornful laugh. “They don’t know us, do they, Larry? They don’t know what we had to contend with in Bluford, what with being used up with that hard ride on the strap-iron railroad and the lame fingers of your humble servant. Oh, yes, I suppose there is downheartedness among the boys at home.”
+
+“But I know one chap who is not downhearted,” said Larry Boyne, cheerfully, “and that is Al Heaton. He will never get discouraged, whatever happens. And then there is his father, his despatch shows where he stands. Al is clear grit and so is his father; you may depend on that, boys.”
+
+===Chinese===
+「我猜家里有些人以为，从今往后我们天天都要吃败仗。」他带着轻蔑的笑继续说。「他们不了解我们，对吧，拉里？他们不知道我们在布卢福德吃了什么苦头——乘那条铁带铁路一路颠簸得筋疲力尽，外加鄙人这双残废的手指。哦，是啊，我看家乡的伙伴们中间准是有人灰心丧气了。」
+
+「可是有一个人我知道他绝不灰心。」拉里·博因欢快地说，「那就是阿尔·希顿。无论出了什么事，他绝不会泄气。还有他父亲，他那封电报表明了他的立场。阿尔是条硬汉，他父亲也是；这一点你们尽管放心，伙计们。」
+
+===Original===
+Ben Burton, who had virtually lost the game in Bluford by his repeated muffing of the ball, as well as by his failure at the bat, sneered as he said, “I suppose a certain young lady in North Catalpa prompted the Judge’s despatch, didn’t she, Larry?”
+
+Larry, with reddening cheeks, protested that he had no idea that Judge Howell needed any prompting from anybody to send a good word to the boys when they were away from home; he was too kindhearted a man, although a little stiff, to require any hint from outsiders to do the fair thing by the Baseball Club in whose welfare he had already shown great interest.
+
+“I didn’t say ‘outsiders,’ Larry,” replied Burton, persistently. “I said that he was probably prompted by a young lady.”
+
+At this, Larry deliberately rose and walked out of the room, without a word.
+
+===Chinese===
+本·伯顿在布卢福德那场球里，接二连三地漏接球，击球又尽皆落空，等于是他把比赛输掉的。他冷笑着说：「我猜，法官那封电报是北卡塔帕某位年轻小姐授意的吧，是不是，拉里？」
+
+拉里涨红了脸，抗议说他绝不相信豪厄尔法官还需要谁来授意，才会给出门在外的伙计们捎句好话；他是个心肠太好的人——尽管有点古板——绝不需要外人提点，才会善待他早已深切关怀的棒球俱乐部。
+
+「我可没说『外人』，拉里。」伯顿不依不饶地答道。「我是说，多半是位年轻小姐授意的。」
+
+听了这话，拉里不慌不忙地站起身，一言不发地走出了房间。
+
+===Original===
+“I say, Ben, can’t you quit your everlasting nagging of Larry,” broke in Hiram Porter, as the door closed with a bang behind that indignant young man. “What’s the use of your getting into a debate, every day or two, about some mysterious young lady that you two fellows are thinking about? Let up! I wish you would.”
+
+Ben muttered something about the Captain’s showing his little brief authority in matters that did not concern the club, when, by general consent, the meeting was broken up for the more important business of practice on the Galena Baseball Grounds, placed at the disposal of the visitors by the managers of the championship series.
+
+===Chinese===
+「我说，本，你就不能别没完没了地挖苦拉里吗？」那位愤然的年轻人砰地一声带上门出去后，海勒姆·波特插话道。「隔三差五就为你们俩惦记着的那位神秘年轻小姐抬一通杠，有什么意思？收敛点吧！我求你了。」
+
+本咕哝了几句，说队长这是在不关俱乐部的事务上耍他那一星半点的威风；这时大家一致同意散会，去干更要紧的正事——到加利纳棒球场练球，那场地是冠军系列赛的主办者们拨给客队使用的。
 
 ## IX Hope and Suspense / 九 希望与悬念
 
@@ -2118,529 +2178,133 @@ The visitors gave three cheers and a tiger for their opponents, and then retired
 > 裁判：**托马斯·沃尔什先生（Mr. Thomas Walsh）**。
 > 比赛用时：两个半小时。
 
-## VII In the Field / 七 出征赛场
+## XII After the Victory / XII 胜利之后
 
 ===Original===
-It was an impressive occasion when the Catalpa club started on their first pilgrimage. They had arranged a practice game with the Black Hawk Nine, of Sandy Key, in the central part of the State, to begin the season with. Other games were arranged for later work, but this match, which was partly for practice, and partly to test the material of the new nine, was felt to be one of the most important. From Sandy Key the Nine were to go to Bluford to play the famous "Zoo-zoo Nine," as they called themselves, of that city, and then they were to begin a struggle for the championship of Northern Illinois with the Red Stockings of Galena. How much depended on the result of the meeting of the Black Hawks and the Catalpas, you who have followed the career of a baseball nine can best reckon.
+“The boss says he would be obliged to you if you would make less noise.”
 
-In Catalpa, at least, the game would be watched with great, although distant, interest and absorption. Two or three of the more active promoters of the Baseball scheme were to go down to Sandy Key, which is on the Illinois Central Railroad, to witness the struggle of their favorite champions with the strangers. The Black Hawks were renowned as fielders. They had acquired a reputation that inspired terror among the baseball players of the southern portion of the state; and when it was noised abroad that a new nine from Dean County, heretofore unknown in the Diamond Field, had actually challenged the Black Hawks, experienced amateurs and professional players made remarks about the assurance of the new men from the North that were not intended to be complimentary or encouraging.
-
-The Catalpas had adopted blue as their standard color, and a uniform of blue and white, with a pennant of white, edged and lettered with blue, carried the colors of the club into new and untried fields. Great was the enthusiasm of the townspeople when the club, packed into two big omnibuses, with their friends, finally departed for the railway station, which was on the outer and upper edge of the town. A vast number of sympathizing friends and well-wishers attended the party to the station, and those who remained in town watched with a certain impressiveness the coming train as it skirted North Catalpa, crossed the tall trestle work that spanned the river below the town and finally disappeared in the grove of trees near the depot.
-
-It had been told all abroad that the new nine was to make its first sally on that train, and the jaded and dusty passengers from the North looked from the windows with languid interest as the lusty young fellows made a final rush for the cars, followed by the irregular cheers of the bystanders and accompanied by a goodly number of their old associates who were "going to see fair play." The conductor, with an affectation of indifference that he did not feel, disdained to look at the surging and animated crowd, but turned his face toward the engine, waved his hand, and shouted "all aboard!" just as if he did not carry Catalpa and its fortunes with him. The train rolled away, innumerable handkerchiefs and caps waving from its windows, and hearty and long resounding cheers flying after it. A cloud of yellow dust, a hollow rumble of the train on the culvert beyond, a tall column of blackness floating from the engine over the woods, and the Catalpa Nine were gone.
+It was a tall and red-faced young man who brought this message to the Catalpa Nine, as they were gathered in the room of Captain Hiram Porter, in their lodging-house, after the great match game. Al Heaton had hurried to join the boys, as soon as he had sent to Catalpa his despatch announcing the result of the contest in the most glowing terms consistent with the rate of telegraph tolls and the needed conciseness of a despatch. All hands were in that flow of animal spirits that might have been expected from nearly a dozen young fellows who are elated over a great victory and who have laboriously repressed their jubilation until they are alone.
 
 ===Chinese===
-卡塔帕俱乐部踏上首次征途的那一天，场面颇为动人。他们已和本州中部桑迪基（Sandy Key）的黑鹰九人队（Black Hawk Nine）约好一场练兵赛，作为赛季的开端。后面的比赛另有安排，但这场半为练兵、半为检验新九人队成色的较量，被大家看作顶顶要紧的一战。按计划，九人队将从桑迪基转赴布卢福德，迎战该城那支自称「祖祖九人队」（Zoo-zoo Nine）的名队；随后再同加利纳的红袜队（Red Stockings）展开北伊利诺伊冠军的争夺。黑鹰队与卡塔帕队这一战关系着多少成败，凡追踪过一支棒球九人队历程的读者，自能掂量得最清楚。
+「老板说，劳驾诸位，能不能少弄出点动静。」
 
-至少在卡塔帕，这场比赛虽隔着远，也会被人满怀兴致、全神贯注地牵挂着。棒球计划里两三位最活跃的发起人要南下桑迪基——那地方在伊利诺伊中央铁路线上——亲眼观瞧他们心爱的冠军与生客的较量。黑鹰队以守备闻名。他们挣下的一份威名，令本州南部的棒球手闻风丧胆；风声传开，说迪安县一支新九人队——迄今在棒球场上默默无闻——竟真的向黑鹰队下了战书，老练的业余好手和职业球员纷纷议论起这些北方新人的自负，话里可没有半点恭维或鼓励的意思。
-
-卡塔帕队选定蓝色为标志色；一身蓝白相间的队服，一面镶着蓝边、缀着蓝字的白色锦旗，把俱乐部的颜色带进了未曾涉足的新天地。全队偕朋友们挤进两辆大马车，终于向镇子外缘高处的火车站进发时，镇民的热情高涨到了极点。一大群同声相应的好友和祝愿者把队伍送到车站；留在镇上的人，怀着几分庄严之感，目送火车驶近北卡塔帕，驶过镇子下方横跨大河的高架木桥，最后消失在车站附近的树丛里。
-
-新九人队要乘这趟车首度出征的消息早已传遍四方；从北边来的、疲惫蒙尘的旅客们带着懒洋洋的兴趣，从车窗里望着这群生龙活虎的年轻人朝车厢做最后的冲刺，身后跟着旁观者七零八落的欢呼，还有一大帮「要去看着公平」的老伙伴随行。列车长装出一副满不在乎的架势——其实他心里并非如此——不屑一顾那涌动欢腾的人群，只把脸转向机车，一挥手，喊了声「全体上车！」倒仿佛他车上载的不是卡塔帕和卡塔帕的命运似的。火车滚动着远去，数不清的手帕和帽子从车窗里挥舞，发自肺腑、久久回荡的欢呼追着车尾飞。一团黄尘，火车驶过远处涵洞时一阵空洞的隆隆声，机车拖着一柱高高的黑烟飘过树林上空——卡塔帕九人队走远了。
+给卡塔帕九人队捎来这话的，是个高个子红脸膛的年轻人；此时大赛方歇，他们正聚在寄宿旅馆里海勒姆·波特队长的房间里。阿尔·希顿早已给卡塔帕发完了电报——在电报资费与电文必需的简洁所容许的范围内，用最热烈的字眼宣告了比赛的结果——便赶忙来同伙计们会合。一屋子人都处在那股血气方刚的兴头上：将近一打年轻人为一场大胜欢腾鼓舞，又一直苦苦按捺着庆祝的冲动，直到只剩自家人时才爆发出来。
 
 ===Original===
-"I never felt so wrought up in all my life," said Alice Howell, confidentially, to her friend Ida Boardman, as they descended the hill toward the town. "It seems, sometimes, as if I was sure that our Nine would win, and then, again, I am almost certain that they will be beaten by the Black Hawks. I saw the Black Hawks play the Springfields, last summer, and they were glorious players; such fielding! Oh, I am almost sure they will outfield our boys."
+“There! I told you, boys, that your skylarking would bring up the landlord. Oh, I say, Neddie, quit your fooling. You can’t throw ‘The Lily,’ if you try all night; and we are making such a racket that the whole house is disturbed.” This was Captain Porter’s admonition.
 
-"If our nine were all like that Larry Boyne; why, isn't he just splendid? If they were all like him, I should have no fears for Catalpa. And then there's Hiram Porter, how beautifully he does handle the bat! Don't you think Larry Boyne is the handsomest young fellow in the Nine, Alice?"
+“Besides,” said Larry Boyne, who was panting with the unwonted exertion of boosting Charlie King over the headboard of the bedstead, where Charlie was determined he would not go, “besides all that, it’s time for you and me, Hi, to get ready to go out to dinner.”
 
-Alice colored, she knew not why, as she made answer: "I don't see what good looks have to do with playing. You are so illogical, Ida. What do you think of Ben Burton, for example. Don't you think he is handsome enough to make a good player?"
+“Where are you two fellows going to dinner?” demanded half a dozen voices at once. “Are you going to throw off on us in that way?”
 
-"Ben Burton! why he is perfectly horrid, and so disagreeable and high and mighty in his ways. I detest him, and if anybody loses the game, tomorrow, I hope it will be he. No, I take that back, for I cannot bear to think that anybody will lose the game for our Nine. Do you, Ally?"
-
-Alice agreed most heartily with her friend that it would be a strange and lamentable catastrophe if the game at Sandy Key should be lost by the Catalpas.
-
-"But I am afraid, I am afraid," the girl repeated as the twain slowly paced down the plank walk leading to the town. Her words were reechoed, that day, many times by the people of Catalpa who would have given a great deal if "the boys" could have been thereby assured of success on the morrow.
+Captain Hiram explained that he and Larry had accepted an invitation to take dinner with Judge Morris, with whose family Mr. Heaton and Albert were staying during the progress of the games in Chicago. The Morrises, he added, lived on the north side of the river, and he and Larry should be ready to start, instead of “cutting up” to show how tickled they were with their recent victory.
 
 ===Chinese===
-「我这辈子从没这么心悬过，」爱丽丝·豪厄尔往山下朝镇子走时，推心置腹地对朋友艾达·博德曼说。「有时候，我好像确信咱们的九人队会赢；可一转眼，又几乎肯定他们会输给黑鹰队。去年夏天我看过黑鹰队打斯普林菲尔德队，打得太漂亮了；那防守！哦，我几乎敢说，论守场他们要压过咱们的小伙子。」
+「瞧！我早说过吧，伙计们，你们这么胡闹会把房东招上来的。哎呀，我说，内迪，别犯傻了。你就是折腾一整夜也摔不倒『百合』；再说咱们闹出的动静太大，整座房子都被吵得不安生了。」这是波特队长的告诫。
 
-「要是咱们的九人队个个都像那个拉里·博因——嗐，他岂不是棒极了？要是都像他，我就一点儿不为卡塔帕担心。还有海勒姆·波特，他使棒使得多漂亮！你不觉得拉里·博因是九人队里最英俊的小伙子吗，爱丽丝？」
+「再说，」拉里·博因说——他正费着不寻常的力气，把查利·金往床架的床头板那边推举，累得直喘，而查利打定主意死也不肯过去——「再说，海伊，你我都该收拾收拾，准备出门赴宴了。」
 
-爱丽丝红了脸，自己也不知道为什么，答道：「我不明白长相好坏跟打球有什么相干。你这人真不讲逻辑，艾达。你看本·伯顿怎么样？举个例子。你不觉得他英俊得足以当个好球员吗？」
+「你们两个家伙要去哪儿吃饭？」半打声音同时质问。「就这么把我们甩下不管了？」
 
-「本·伯顿！嗐，他可讨厌死了，那副做派又讨人嫌又傲气冲天。我恨透他了；明天要是有人要输掉这场球，我倒希望是他。不，这话我收回，因为一想到有谁会替咱们的九人队输掉比赛，我就受不了。你呢，爱丽丝？」
-
-爱丽丝打心底里赞同朋友的话：卡塔帕队若在桑迪基输了球，那真是一场离奇而可悲的大祸。
-
-「可是我怕，我怕，」两人沿着通向镇子的木板路缓步下行时，姑娘又念叨了一遍。那天，这句话在卡塔帕人嘴里不知回响了多少遍；只要能保佑「小伙子们」明日旗开得胜，他们情愿付出很大的代价。
+海勒姆队长解释说，他和拉里已经应了莫里斯法官的邀请，要去他家吃晚饭；芝加哥赛事进行期间，希顿先生和阿尔伯特就寄住在莫里斯家。他补充说，莫里斯家住在河的北岸，他和拉里该动身了，不该再这样「闹腾」来显示他们对刚到手的胜利有多高兴。
 
 ===Original===
-Meantime, as the train was speeding onward, the nine were in high spirits and full of fun. For a time, at least, their thoughts were with those left behind rather than with the unknown adversaries that were before them. They were too young and buoyant to borrow trouble. Their spirits rose as they plunged forward into new scenes, and all suggestions of possible defeats were left unheeded for today. Only Larry, "older than his years," felt a little foreboding at the entrance of this most important crisis of his young life. But his cheery face showed no sign of distrust or anxiety. He was, as usual, the center of a lively and talkative group of his comrades. He wore in his buttonhole a delicate knot of flowers which had come there so mysteriously that none of the noisy fellows about him could guess who had put it there.
+“But ’twas a famous victory,” quoted Larry, “for all that, and I would just as soon stay with the boys and celebrate it as go out to dine with Judge Morris, who, they say, is a heavy swell.”
 
-"Who is she? Why didn't we see her?" queried the laughing boys as they pressed around Larry, affecting to sniff great delight from his nosegay. Larry's face beamed as he told them that this was a reminder that every Irishman must do his duty, and that he was going to carry the little bouquet to the field of victory for the Catalpas.
+“I happen to know that Miss Alice Howell and her friend Miss Ida are stopping with the Morrises, Larry,” said Ben Burton, with an unpleasant leer, “and you and Hiram will be in clover; so you can afford to shake us until the next game.”
 
-"Those pansies grew in Judge Howell's garden," said Ben Burton, surlily, from his seat. Larry's eyes flashed at the covert insult that he thought he saw under Ben's sneer. But he said not a word.
-
-"For shame, Ben Burton!" cried Al Heaton, "for shame to call names like that!"
-
-There was a little cloud over the sun for a fleeting moment. But Larry's bright face and cheery voice soon dispelled the transient shadow, and the talk was turned into merrier channels. Ben Burton grumbled to himself, and, as he saw how his fellows clustered around Larry, whose brown and shining curls were only now and again visible among the lads who pranced about him, he said to Bill Van Orman, "Thinks he's the biggest toad in the puddle; don't he, Bill?" Bill, whose nickname was "The Lily," because he was so big, and red, and beefy, only opened his eyes in surprise.
+Larry grew very red in the face at this, and there was a dangerous gleam in Hiram Porter’s eye as he noted the ill-natured scowl on Burton’s countenance. He restrained himself, however, and said, “Why do you continually harp on the Judge’s daughter, Ben? The young lady is from our own town, and she is more interested in the success of the Catalpas than some of its members, I reckon; at least, I think so, judging from appearances.”
 
 ===Chinese===
-这边火车一路飞驰，九人队欢天喜地，满车厢的乐子。至少有一阵子，他们的心思还在留在身后的人身上，而不是在前头陌生的对手身上。他们年纪轻、心气足，不懂得自寻烦恼。人往新天地里闯，兴致越发高涨，什么可能的败绩，今天一概丢在了脑后。只有拉里——「比他的岁数老成」——站上他年轻生命里这个最要紧的关口时，心里掠过一丝不祥的预感。但他那张开朗的脸上没有露出半点疑虑或不安。他照旧是伙伴们那一圈有说有笑的中心。他扣眼里簪着一小束精致的花，来得那么神秘，身边吵吵嚷嚷的家伙们没有一个猜得出是谁放上去的。
+「不过，这确是一场著名的胜利，」拉里引了一句诗，「尽管如此，我倒宁可同伙计们留下来庆祝，也不愿出去陪莫里斯法官吃饭——听说他还是个了不起的大阔佬呢。」
 
-「她是哪位？咱们怎么没瞧见她？」笑闹的小伙子们围着拉里追问，装模作样地凑到他那束花前猛嗅，嗅出满心的欢喜。拉里满面春风地告诉他们，这是个提醒：每个爱尔兰人都必须尽他的本分；他要把这小小的花束带往卡塔帕的胜利战场。
+「我恰好知道，爱丽丝·豪厄尔小姐和她的朋友艾达小姐眼下正住在莫里斯家，拉里，」本·伯顿面带不善的斜睨说，「你跟海勒姆这下要掉进福窝里了；所以嘛，你们大可以把我们晾到下一场比赛再理会。」
 
-「那些三色堇是豪厄尔法官家花园里长的。」本·伯顿坐在座位上，阴沉沉地说。拉里眼睛一闪——他在本的冷笑底下，自以为看到了那层暗藏的侮辱。但他一句话也没说。
-
-「真不害臊，本·伯顿！」阿尔·希顿喊道，「说这种含沙射影的话，不害臊吗！」
-
-日头上一小片云倏地飘过。可拉里明亮的脸庞和欢快的嗓音很快驱散了这转瞬即逝的阴影，谈话转上了更欢快的道儿。本·伯顿独自咕咕哝哝；眼见伙伴们团团围住拉里——在那群围着他蹦跳的小伙子中间，他那头棕色发亮的鬈发只是偶尔露一露——他对比尔·范奥曼说：「他自以为是水洼里顶大的蛤蟆呢，是不是，比尔？」比尔的诨名叫「百合」（The Lily），因为他人高马大、红光满面、膀阔腰圆；他听了只惊讶地睁大眼睛。
+听了这话，拉里的脸涨得通红；海勒姆·波特注意到伯顿脸上那副恶狠狠的神色，眼里也闪过一丝危险的光。不过他忍住了，说：「你干吗老是揪着法官的女儿不放，本？这位小姐是咱们镇上的人，依我看，她对卡塔帕队成败的关切，比队里某些成员还要多；至少从种种迹象看，我是这么想的。」
 
 ===Original===
-The telegraph office in Catalpa was in the second story of Niles's building, a brick structure on the main street of the town and chiefly occupied by lawyers and doctors. The narrow stairway was found too narrow for the throngs of people who flocked thither, next day, to learn the news from the contest in Sandy Key. Arrangements had been made by *The Catalpa Leaf*, the only daily paper in the place, to publish bulletins from the baseball ground, as fast as received. To all inquirers, Miss Millicent Murch, "the accomplished lady operator," as the local newspapers called her, stiffly replied that the telegraph office had no news to give away and that the editor of *The Leaf* would distribute his intelligence as soon as received.
+“What do you mean by that, Hi Porter?” demanded Ben, hotly. “You have insinuated that sort of thing too many times in my hearing. And I want you to understand that you can’t put on any captain’s airs over me, now that we are off the field. I am my own master for tonight anyway.”
 
-Even to so great a personage as Judge Howell, who early appeared in search of information, the young lady gave her one unvarying answer. But public excitement ran high when, about two o'clock in the afternoon, a despatch from Al Heaton was received by his father, saying that the game had been called and that "the boys were in tip-top condition." Mr. Heaton signified his intention of staying at the office or thereabouts, until the game was over, in order to receive Al's despatches.
-
-"Is Albert going to send despatches from the ball ground, all day, Mr. Heaton?" asked Alice Howell, who, with sparkling eyes, was eagerly waiting for news from the absent company.
-
-"Indeed he is, Alice," said Mr. Heaton. "That is what he went down to Sandy Key for, and I think you know my boy well enough to believe that he will keep us informed. Al is as much of an enthusiast in baseball matters as you and I are, my dear, and if he is alive and well we will hear from him until the fortunes of the day are decided." Mr. Heaton smiled in a kindly way as he looked down into the bright face of the young lady, and added, "And I believe and hope that he will send us a pleasant message before the day is done. Depend upon that."
-
-"I hope so too, Mr. Heaton," Alice replied, with a slight cloud passing over her countenance, "but somehow, I feel as if we were to be defeated this time. I don't know why. But that is my superstitious notion about it."
-
-Meantime, the telegraph machine had been industriously ticking and Miss Millicent writing as industriously, while the bystanders were talking in low tones.
+“Come, come, boys,” interposed Larry, soothingly. “Don’t let us mar the enjoyment of this evening by lugging in any old quarrels or little differences. We shall all have to pull together tomorrow, if we are to beat the Calumets. They are going to give us a stiff brush, and you may depend on that. Come, Hiram, let’s be off.”
 
 ===Chinese===
-卡塔帕的电报局设在奈尔斯大楼（Niles's building）的二楼，那是主街上的一座砖楼，租户多是律师和医生。第二天，成群的人涌到那里打听桑迪基战况，那道窄楼梯嫌太窄了。《卡塔帕叶报》——本地唯一的日报——早已安排妥当，一收到球场消息就张榜公布。对所有打听的人，「干练的女报务员」——本地报纸这么称呼她——米莉森特·默奇小姐（Miss Millicent Murch）一板一眼地答道：电报局没有可以奉送的消息，等消息一到，《叶报》编辑自会分发他的情报。
+「你这话什么意思，海伊·波特？」本火辣辣地质问。「这种含沙射影的话，我耳朵里听得太多了。我告诉你，现在下了球场，你休想再拿队长的架子压我。反正今晚我自己做自己的主。」
 
-连豪厄尔法官这样的大人物一早赶来探问，年轻小姐给他的也还是这一成不变的答复。可到了下午两点来钟，阿尔·希顿的一封电报送到了他父亲手里，说比赛已经开打、「小伙子们状态好极了」，公众的兴奋顿时烧了起来。希顿先生表示，他要守在电报局里或左近，等球赛打完，好接收阿尔的电报。
-
-「阿尔伯特要一整天都从球场拍电报来吗，希顿先生？」爱丽丝·豪厄尔问，她正亮着眼睛，急切地等着出征一行的消息。
-
-「正是，爱丽丝，」希顿先生说。「他去桑迪基就是干这个的；我想你很了解我那孩子，相信他会随时给咱们报信。亲爱的，阿尔对棒球的热乎劲儿不比你我差；只要他活蹦乱跳、安然无恙，今天的胜负没个结果，咱们就断不了他的信儿。」希顿先生慈祥地笑着，低头望着年轻小姐那张喜盈盈的脸，又添了一句：「而且我相信，也盼着，天黑之前他会给咱们拍来一个喜信儿。这你放心。」
-
-「我也盼着呢，希顿先生，」爱丽丝答道，脸上掠过一丝轻云，「可是不知怎么的，我总觉得这回咱们要输。我说不上为什么。反正我对这事有这么个迷信的念头。」
-
-这边电报机一直勤勤恳恳地滴答着，米莉森特小姐也一直勤勤恳恳地写着，旁观的人们低声交谈。
+「好了，好了，伙计们。」拉里打圆场说。「别把陈年旧怨和小是小非扯进来，搅了今晚的兴致。明天要想打赢卡柳梅特队，咱们大伙儿都得齐心协力。他们准会给咱们来一场硬仗，这一点你们尽管放心。走吧，海勒姆，咱们出发。」
 
 ===Original===
-"A message for Mr. Heaton," said the operator, with perfect composure, as she folded and placed in an envelope, duly addressed, a telegraph despatch which she handed to Mr. Heaton.
+Burton said something, sullenly and indistinctly, about the certainty of the defeat of the Catalpas, tomorrow, which caught the ear of “The Lily,” who, still puffing with the effects of his tussle with Neddie Ellis, was regarding the malcontent Ben with an expression of wonder on his good-natured face. He slowly dropped out a few words of comment, in his usual fashion, upon Burton’s unfriendly attitude and then added:
 
-"Hateful old thing!" murmured Miss Ida Boardman, "she has had that message all the time and said nothing about it until she got good and ready."
+“I say, I wonder why you don’t give up playing baseball, since you find so little fun in it. ’Pears to me you are all the time out ’o sorts-like. You don’t enjoy good health, Ben, and that’s what is the matter along of you. Now, why do you think that the Calumets are going to get away with us, tomorrow?”
 
-"Hush!" said Alice, in a sort of stage whisper, "let us hear the news."
-
-Mr. Heaton, having glanced hurriedly over the despatch, cried, "Good news from the boys! Hear this!" A dead silence prevailed in the office as the beaming miller read:—
-
-> Hurrah for our side! First two innings over. Catalpas score two. Black Hawks none. Great excitement in Sandy Key. Everything lovely.
-> Albert.
-
-"Hooray!" broke from many lips, and the waiting crowd below the windows, hearing the cry, took it up and a fusillade of irregular and scattering hurrahs scattered along the street. Judge Howell, who had lingered during the noonday recess of his court, admonished the crowd that the lady at the telegraph desk would be embarrassed by the confusion, whereupon the company went out and added their joy to that of the assemblage that crowded around a bulletin that was at once posted by the door of *The Catalpa Leaf* office.
+But before Ben could form a reply and cover the confusion that crept over his face, Neddie Ellis, who was the universal favorite of the club, broke in with, “Oh, I say, boys, do you know what these Chicago people call us? why they call us ‘The Cats.’ That’s short for Catalpas, I suppose. We ought to call the Calumets ‘The Cads,’ and I guess that would be getting even.”
 
 ===Chinese===
-「希顿先生的电报，」报务员不动声色地说，一边把一封电报折好、装进写好地址的信封，递给希顿先生。
+伯顿阴沉着脸、含含糊糊地咕哝了几句，说明天卡塔帕队必败无疑，这话落进了「百合」的耳朵——他同内迪·埃利斯角力一番还没喘匀气，正用那张憨厚的脸带着诧异的神情打量这个满腹牢骚的本。他以惯常的慢条斯理的腔调，对伯顿这副不友好的态度评论了几句，接着又说：
 
-「讨厌的老东西！」艾达·博德曼小姐咕哝道，「她早就攥着这封电报了，偏一声不吭，非等她自己称心乐意了才拿出来。」
+「我说，真不明白你既然觉得打棒球这么没意思，干吗不干脆撂挑子不打了。依我看，你好像老是提不起精神似的。你身子骨不爽利，本，毛病就出在这上头。倒是说说，你凭什么觉得卡柳梅特队明天准能收拾了咱们？」
 
-「嘘！」爱丽丝用一种舞台腔的耳语说，「听消息吧。」
-
-希顿先生匆匆扫了一眼电文，喊道：「小伙子们的好消息！听着！」这位红光满面的磨坊主念的时候，报馆里一片死寂：
-
-> 为咱们这边欢呼！头两局打完。卡塔帕队得两分。黑鹰队零分。桑迪基群情激动。万事大吉。
-> 阿尔伯特。
-
-「好哇！」许多张嘴一齐迸出这一声；窗下等着的人群听得这声喊，跟着接了上去，一阵杂乱零落的欢呼沿着街道撒了开去。豪厄尔法官趁着法庭午休滞留在此，告诫大家：电报台前的那位小姐会被这乱哄哄的场面弄得局促不安。于是这伙人走了出去，把他们的欢喜汇入挤在《卡塔帕叶报》报馆门口那块公告四周的人群里——公告是随到随贴的。
+可本还没来得及想出答话、遮住爬上脸去的慌乱，内迪·埃利斯——他是全队上下人见人爱的宝贝——就插进嘴来：「哎呀，我说，伙计们，你们知道这些芝加哥人管咱们叫什么吗？他们叫咱们『猫队』（The Cats）。我猜是卡塔帕队的简称吧。咱们该管卡柳梅特队叫『痞子队』（The Cads），我琢磨着这就算扯平了。」
 
 ===Original===
-"What did I tell you, Alice," said Miss Ida, regardless of the fact that she had told her nothing. "Didn't I say that the Catalpas would win?"
+Under cover of the laugh which this sally raised, Hiram, Larry, and young Heaton departed to fulfil their engagement on the north side, Ben Burton looking after them with a darkened countenance.
 
-"But the game has only just begun," said Alice. "I am still hoping and fearing, and I am not going to be put off of my base, so to speak, by the first news which happens to be good. Only two innings, Ida; remember that."
+“Ben is angry because he is not invited to Judge Morris’s,” said Larry, as the three young fellows stepped lightly off in search of a street car. “He has a jealous temper, and the least thing that looks like a slight sets him off.”
 
-The cheering of the small boys and the excited comments of the still smaller girls, however, proved infectious. One would think that a great battle had been fought, and that victory was already assured to the household troops. The dry-goods man laid down his yardstick; the carpenter dropped his plane, and even the old bridge-tender forsook his post long enough to stroll into the nearest barbershop and ask for the news from "the boys" in Sandy Key.
+“Well,” said Albert, “Alice said that the Judge would have liked to have invited the whole nine, if he had had room to entertain them properly; but he hadn’t, and so he invited only those with whom the governor was most acquainted.”
 
-"Another bulletin!" cried Hank Jackson, the burly shortstop of the Dean County Nine, as the tall form of Mr. Heaton emerged from the telegraph office. This time, the face of the ardent champion of Catalpa's prowess was not illuminated by a smile. Mounting a convenient dry-goods box, he announced that two more innings had been played and that the score then stood two and two, the Black Hawks having made two runs, and the Catalpas having added nothing to their score. A blank silence fell on the assemblage and Henry Jackson vengefully planted his big fist, with a tremendous thud, upon the short ribs of a side of beef that hung from the doorway of Adee's butcher shop. "That for the Black Hawks," he muttered, with clenched teeth.
+“To say nothing of Miss Alice?” added Hiram, slyly.
 
-But a great triumph was in store for the friends of the absent sons of Catalpa. Even while Alice Howell was trying to cheer her despondent friend Ida with the suggestion that the game was "yet young," the Editor of *The Leaf*, whose despatches were sent to him across the street in a flying box attached to a wire, put his dishevelled head out of his office window and excitedly cried, "Three cheers for the Catalpa Nine! Fifth inning, Catalpas, five; Black Hawks, one!"
-
-There was something like a little groan for the discomfited Black Hawks and then a wild yell broke out for the home nine. The small boys hurrahed shrilly and lustily, and even the street dogs, sharing in the general joy, barked noisily and aimlessly around the edges of the crowd. Miss Anstress Howell, scanning the joyful mob from the windows of her brother's office, remarked to herself, with aggravated sourness, that it was perfectly ridiculous to see Alice mixing herself up there in the street with a lot of lunatics who were making themselves absurd over a pesky baseball game, away down in Sangamon County. It was unaccountable.
+Albert admitted that Miss Alice’s wishes were consulted in the matter, and that it was only natural that she, being a visitor, should indicate her preferences in the matter.
 
 ===Chinese===
-「我怎么跟你说的，爱丽丝，」艾达小姐说，全然不顾她其实什么也没跟爱丽丝说过。「我不是说过卡塔帕队会赢吗？」
+趁着这句妙语激起的一片哄笑，海勒姆、拉里和小希顿动身去赴河北岸的约，本·伯顿阴沉着脸目送他们离去。
 
-「可比赛才刚刚开场呢，」爱丽丝说。「我还在又盼又怕；这头一个消息碰巧是好消息，可不能就这么把我撵出我的垒位——可以这么说。才两局，艾达；记住这个。」
+「本生气是因为没请他去莫里斯法官家。」三个小伙子轻快地出发去找有轨电车时，拉里说。「他性好嫉妒，一丁点看似怠慢的小事就能点着他的火。」
 
-小男孩们的欢呼和更小的女孩子们兴奋的议论，却证明是有传染性的。谁都会以为打了一场大仗、家军已是稳操胜券。绸布店老板撂下了他的码尺；木匠放下了刨子；连老看桥人也撂下岗位，抽空溜达进最近的理发店，打听桑迪基「小伙子们」的消息。
+「唉，」阿尔伯特说，「爱丽丝说，法官倒是想请全体九人，倘若他有地方像样地款待他们的话；可他没有，所以就只请了那些同我家老爷子最熟的人。」
 
-「又出公告了！」迪安县九人队膀大腰圆的游击手汉克·杰克逊喊道——希顿先生高大的身影正从电报局里出来。这一回，这位卡塔帕威名的热心斗士脸上并不见笑容。他蹬上一只现成的绸布货箱，宣布又打完两局，比分二比二——黑鹰队拿了两分，卡塔帕队一分未添。人群里落下一片哑然；亨利·杰克逊咬牙切齿，抡起大拳头咚的一声，狠狠砸在阿迪肉铺门口挂着的一片牛肋肉上。「这是给黑鹰队的，」他从牙缝里挤出一句。
+「更别说还有爱丽丝小姐的意思呢？」海勒姆狡黠地补了一句。
 
-可留守的卡塔帕儿子们的亲朋好友，还有一场大捷在等着呢。就在爱丽丝·豪厄尔还在用「比赛还早着呢」宽慰她丧气的朋友艾达时，《叶报》编辑——电报隔着街由一只挂在钢丝上的飞盒递到他手里——把他那颗头发蓬乱的脑袋探出报馆窗户，激动地喊：「为卡塔帕九人队三呼！第五局，卡塔帕队五分；黑鹰队一分！」
-
-先是为吃了瘪的黑鹰队发出一小声叹息似的呻吟，随即为主队爆出一阵狂呼。小男孩们尖着嗓子拼命欢呼，连街上的狗也分享着普天同庆的欢喜，在人群边上没头没脑地乱吠。安斯特蕾丝·豪厄尔小姐从她兄弟办公室的窗口打量着这群欢喜若狂的乌合之众，愈发酸溜溜地自言自语：眼见爱丽丝混在街上那帮疯子堆里——为一场远在桑加蒙县的讨厌棒球赛丑态百出——真是荒唐透顶。没法理解。
+阿尔伯特承认，这件事上也征求过爱丽丝小姐的意思；她既是客人，在这件事上表露一下自己的偏好，本是再自然不过。
 
 ===Original===
-Judge Howell, sitting on his judicial bench in the courthouse on the hill, heard the pother in the town below and covertly smiled behind his large white hand to think that the home nine was undoubtedly doing well in Sandy Key.
+“What does it signify, anyhow?” said Larry, a little impatiently. “It seems to me that Ben Burton is ready to fly out at the least provocation. I almost wish we had never thought of going over to Judge Morris’s. I am sure I have tried my level best to keep the peace with Ben, but he seems to grow more and more cantankerous every day. To think of raising a breeze over such a trifle as this of our going out to dinner without him! It makes me ashamed of my companionship with him.”
 
-Once more the traditional enterprise of the daily press vindicated itself with the earliest news, and Editor Downey put out of his office window his uncovered head, every hair of which stood up with excitement, as he bawled, "Sixth inning, Catalpas, none; Black Hawks, two. Seventh inning, no runs scored."
-
-"Now you yoost keep your big fists out of my beef!" said Jake Adee, with his wrathful eye fixed on Hank Jackson, who was looking around for some enemy to punch. There was depression in the crowd, but Alice Howell smiled cheerfully in the rueful face of Mr. Heaton and said that she felt her spirits rising. She was getting more confident as the rest of the party became despondent.
-
-The innings had been made rapidly. Scarcely an hour had passed, and, so intense was the interest in the game, that everybody thought the despatches had trodden upon each other in their hurry to tumble into Catalpa. It was a warm, bright day, and the prairie wind blew softly down the hill above the town. To look into the knots of people standing about the street corners, one would suppose that it was an August noon. Everybody was perspiring. It was a warm engagement down there in Sandy Key where the boys were vigorously doing battle for the honor of old Catalpa. But it seemed even hot in the town where the people waited for the news.
-
-So when Mr. Heaton, radiant with joy, and without waiting to come down the stairs of the telegraph office, put his leg and his head out of the window of the building and cried "Good news again!" everybody stood breathless. As Miss Anstress Howell afterwards remarked, with disdain, one might have heard a pin drop.
+The conversation was stopped by their entering a street car where they were entertained by the audible comments of the passengers on the wonderful game that had been played that afternoon. Baseball in Chicago is one of the favorite pastimes of the people. But there was so much of the element of unexpectedness in the result of that day’s game that it set the tongues of everybody to wagging. Unknown and in silence, the champions of the Catalpa Nine heard themselves and their playing discussed with great freedom and animation. The general verdict was that “The Cats” would, next day, receive their reward in the shape of a “basket of goose eggs” with which they would depart for home, sadder and wiser for their visit.
 
 ===Chinese===
-豪厄尔法官坐在山上法院自己的法官席上，听见山下镇里的喧腾，躲在那只大白手掌后头偷偷地笑——心里想着，主队九人无疑正在桑迪基打得风生水起。
+「这到底有什么要紧的？」拉里有点不耐烦地说。「在我看来，本·伯顿简直是一点就着。我几乎后悔不该想着去莫里斯法官家。我敢说，我已经尽了最大努力同本和睦相处，可他好像一天比一天难缠。竟为咱们没带他出去吃饭这样的鸡毛蒜皮闹一场风波！这让我都为同他做伴感到羞臊。」
 
-日报的传统进取精神再一次用最快的消息为自己正了名：唐尼编辑把他那颗没戴帽子的脑袋探出报馆窗外——每一根头发都激动得竖着——扯着嗓子喊：「第六局，卡塔帕队零分；黑鹰队两分。第七局，双方均未得分。」
-
-「喂，你把你那大拳头从我的牛肉上拿开！」杰克·阿迪（Jake Adee）说，怒冲冲的眼睛盯着汉克·杰克逊——他正四下里找哪个仇人揍一顿出气。人群里一片低沉；可爱丽丝·豪厄尔对着希顿先生那张哭丧的脸笑吟吟的，说只觉得自己兴致越来越高。旁人越丧气，她的信心越足。
-
-各局打得飞快。个把钟头还没过；大家对这场球赛的心思太切，都觉着这些电报是你踩着我、我绊着你，抢着跌进卡塔帕来的。天气和暖晴朗，草原的风从镇子上方的山坡轻轻吹下来。看看街角一堆堆站着的人，谁都会当那是八月正午。人人冒着汗。桑迪基那边是一场热战，小伙子们正在为老卡塔帕的荣誉奋力厮杀；可这等着听信儿的镇子里，似乎比那边还热。
-
-于是，当希顿先生喜气洋洋，等不及下电报局的楼梯，先把一条腿、再一颗脑袋伸出那座楼的窗户，喊了一声「又有好消息！」时，人人都屏住了呼吸。用安斯特蕾丝·豪厄尔小姐事后不屑的说法：掉根针都听得见。
+谈话被上电车打断了；车厢里乘客们高声议论着那天下午的精彩比赛，正好给他们解闷。棒球是芝加哥人最喜爱的消遣之一。可那天比赛的结果太出人意料，惹得人人的舌头都动了起来。卡塔帕九人队的冠军们默默无闻地坐在那里，听着人们毫无顾忌、兴致勃勃地议论他们自己和他们的球艺。大家的一致结论是：「猫队」明天将领到应有的报偿——「一篮子鸭蛋」，然后揣着这趟做客换来的教训和明白，灰溜溜地打道回府。
 
 ===Original===
-> Victory! victory! Eighth inning, Catalpas, nine; Black Hawks, none. Glory enough for one day. Your loving son,
-> Albert.
+“What do you think of that for an opinion, Larry?” asked Hiram, laughingly, as they alighted from the car, one block from their destination. “What do you think of the woman in the corner who said that the Calumets were only encouraging us on to our defeat?”
 
-Then went up a shout that reached the jury in the case of the *County of Dean against Jeremiah Stowell*, shut up in the close room provided in the courthouse for jurors and other criminals, and which startled Judge Howell, who, looking out of the window from his private room, beheld his daughter, flushed and almost tearful with joy, hurrying across the courthouse green, eager to tell her father the good news. The solitary horse-thief in the jail heard that hurrah and wondered if relief was coming to him from his long-delayed accomplices. Dr. Everett, reining his sturdy steed at the next street corner above the telegraph office, asked a wandering small boy what had happened, but got no answer, for the urchin was off like a shot to tell his mates who were bathing prematurely down under the mill dam. And careful housewives, making ready their early suppers, in houses beyond the railroad track, heard the yell of triumph, and softly laughed to be told in this far-off way that the Catalpa nine were victorious over their adversaries in Sandy Key.
+Larry replied that that was precisely what Ben Burton thought, and Hiram ejaculated, “Oh, he does, does he? Then it seems that our shortstop and our adversaries, or the friends of our adversaries, agree as to what is going to happen tomorrow.”
 
-The game was virtually decided. The ninth and last inning showed one run for the Catalpas and a "goose egg" for the Black Hawks. There was more cheering in the street under the windows of the telegraph office. Somebody suggested that the flag should be hoisted on the Court House, but fears of Judge Howell's displeasure and veto prevailed, and the proposition fell dead. Hiram Porter's father, however, raised the stars and stripes over the Catalpa House of which he was proprietor. Editor Downey flung out from his third story window the red bunting with the white Catalpa Leaf that symbolized his standard sheet to the world below.
+“Perhaps they are right,” said Albert, cheerily. “But here we are,” and stopping before a handsome house, he darted up the steps and rang the door bell.
 
-Later on, when the wild shower of despatches from Al Heaton, Hiram Porter, and others of the home nine, had ceased for a time, this bulletin appeared on the board of *The Catalpa Leaf*.
+While the lads waited for admission, Larry turned and looked westward, with wistful eyes, and said,
+
+“I wonder how they are taking the news in Catalpa, about now?”
 
 ===Chinese===
-> 胜利了！胜利了！第八局，卡塔帕队九分；黑鹰队零分。这一天的荣耀够受用的。爱你们的儿子，
-> 阿尔伯特。
+「你对这个高论有何见教，拉里？」他们在离目的地一个街区的地方下了车，海勒姆笑着问。「你觉得角落里那位太太怎么样？她说卡柳梅特队不过是在纵着咱们，好把咱们往败局里送。」
 
-随后腾起的一声欢呼，直传到《迪安县诉杰里迈亚·斯托威尔案》（County of Dean against Jeremiah Stowell）陪审团的耳朵里——他们被关在法院为陪审员及其他罪犯备下的闷屋里——也惊动了豪厄尔法官；他从自己办公室的窗口望出去，看见女儿满脸通红、欢喜得几乎带泪，匆匆穿过法院前的草坪，急着要给父亲报喜。监狱里那个孤单的马贼听见了那阵欢呼，纳闷是不是他那迟迟不来的同伙终于来救他了。埃弗雷特医生（Dr. Everett）在电报局上方第一个街角勒住他那匹壮实的坐骑，问一个乱跑的小男孩出了什么事，却没得到回答——那小家伙一溜烟跑了，去告诉他那些等不及、早已跑到磨坊水坝下游洗澡的伙伴去了。铁路那头的人家里，当心的主妇们正置办早早的晚饭，听得这声胜利的欢呼，都轻轻笑了起来——用这样一条遥远的讯息，她们得知卡塔帕九人队在桑迪基战胜了对手。
+拉里回答说，这恰恰就是本·伯顿的想法，海勒姆脱口而出：「哦，他是这么想的，是吗？那看来，咱们的游击手同咱们的对手——或者说对手的朋友们——对明天会发生什么，倒是意见一致。」
 
-胜负实际已成定局。第九局、也是最后一局，卡塔帕队再得一分，黑鹰队得了一个「鸭蛋」。电报局窗下的街道上又是一阵欢呼。有人提议在法院升起旗子，可一想到豪厄尔法官会不悦、会否决，这提议就没了声息。海勒姆·波特的父亲却在卡塔帕旅馆（Catalpa House）的房顶上升起了星条旗——他就是这家旅馆的老板。唐尼编辑从三层楼的窗口甩出那面缀着白色卡塔帕叶的红布——它向楼下世人昭示着他这份招牌报纸。
+「说不定他们说得对呢。」阿尔伯特乐呵呵地说。「反正咱们到了。」他在一幢漂亮的宅子前停住，蹬蹬蹬奔上台阶，按响了门铃。
 
-稍后，阿尔·希顿、海勒姆·波特和主队九人其他人等那阵电报的疾风骤雨暂告停歇之后，《卡塔帕叶报》的公告板上贴出了这样一张榜：
+小伙子们等着开门的当口，拉里转过身，怅然望向西方，说：
+
+「不知这会儿，卡塔帕那边收到消息是什么光景？」
 
 ===Original===
-> 2
-> 0
-> 0
-> 0
-> 5
-> 0
-> 0
-> 9
-> 1
-> =
-> 17
-> 0
-> 0
-> 0
-> 2
-> 1
-> 2
-> 0
-> 0
-> 0
-> =
-> 15
-> *First Base by errors*, **Catalpas, 8; Black Hawks, 1**.
-> *Earned Runs*, **Catalpas, 7; Black Hawks, 1**.
-> *Struck out*, **Catalpas, 2; Black Hawks, 5**.
-> Our esteemed fellow citizen, Benjamin F. Burton, especially distinguished himself with his fine play at shortstop, and Larry Boyne, of Sugar Grove, did some of the most brilliant work in the game, having made the highest number of runs of any man in the Nine, and being "like lightning" as a third baseman. Great excitement prevails in Sandy Key, but our men have been treated with distinguished courtesy by the citizens. The receipts at the gate were nearly $1,000.
+Albert’s reply that they were probably having a jollification really described what was at that moment taking place. Tom Selby was the happy recipient of early telegrams from Larry, and the editor of *The Leaf* sustained his reputation by putting out bulletins from Al Heaton and his father, at frequent intervals during the progress of the game. The excitement waxed high as the contest proceeded, and when the final result was reached, the town was fairly mad with joy. The event had eclipsed everything of the kind that had happened during the season. Every man who had a flag hung it out to the breeze. Jedediah Van Orman, “The Lily’s” father, took up a collection from the willing shopkeepers and bought a supply of powder, with which he proceeded to fire a salute from four anvils, the only artillery then accessible in the town. Victory brooded over Catalpa, and in every house as the red sun went down, that night, there was but one theme of conversation﻿—baseball.
 
 ===Chinese===
-> 2
-> 0
-> 0
-> 0
-> 5
-> 0
-> 0
-> 9
-> 1
-> =
-> 17
-> 0
-> 0
-> 0
-> 2
-> 1
-> 2
-> 0
-> 0
-> 0
-> =
-> 15
-> *因对方失误上一垒*（First Base by errors）：**卡塔帕队 8；黑鹰队 1**。
-> *实得分数*（Earned Runs）：**卡塔帕队 7；黑鹰队 1**。
-> *三振出局*（Struck out）：**卡塔帕队 2；黑鹰队 5**。
-> 本城受人敬重的公民本杰明·F·伯顿（Benjamin F. Burton）以其游击手位置的精彩表现尤放异彩；舒格格罗夫的拉里·博因则打出了全场数一数二的漂亮球：他得的分数为九人队中任何人之最，而且身为三垒手「快如闪电」。桑迪基群情鼎沸，但我方将士备受市民隆重礼遇。门票收入近 1000 美元。
-
-===Original===
-When Al Heaton came home, next day, he was the hero and oracle of the hour. By reflection, he was shining with the honors of the Catalpa Nine. Wherever he went about the town, he was sure to become the center of an admiring knot of fellow-citizens and small boys, eager to learn how the absent ballplayers bore themselves in the arena at Sandy Key.
-
-"I tell you what it is, fellows," said Albert, "you should have seen 'The Lily,' as they call Bill Van Orman, get on the home base in the fifth inning. He never stopped to look for the ball. He seemed to have eyes in the back of his head, and just as he was on the point of being caught out, when he was at least ten feet from the home base, he gave a lunge and threw himself flat on his stomach, ploughed up the turf as he plunged forwards, and, reaching out, grabbed the bag with his hands before he could be put out. Ten feet did I say? Well, I should say it was nearer fifteen feet. And you should have seen 'The Lily's' track where he scooted along that turf."
-
-"The *Leaf*'s correspondent telegraphed that Ben Burton covered himself all over with glory," remarked Jason Elderkin. "How was that?"
-
-"Well, you see that Ben, being at shortstop, had many opportunities to do good work, and he put in some very fine licks at different times. For instance, in the first play he put out Harris, the Black Hawk's pitcher, after having muffed the ball, and then picked it up on the run. Everybody said it was one of the best infield plays of the day. And in the eighth inning, he made a beautiful run, stealing two bases just as easy as falling off a log. Oh, I tell you, Ben is a first-rate player, and they say that the Captain of the Chicago Calumets was down there and wanted to know if Ben would go into their Nine, next season. Ben was very high and mighty about something, and I guess that that was what was the matter with him. He was very much set up about something."
-
-===Chinese===
-第二天阿尔·希顿回到家，成了当日的英雄和先知。借着反射的光，他也分享着卡塔帕九人队的荣光。他在镇上走到哪儿，哪儿准围上一圈钦慕的同胞和小孩子，急着打听远征的球员们在桑迪基竞技场上的风采。
-
-「跟你们说吧，伙计们，」阿尔伯特说，「你们真该看看『百合』——他们都这么叫比尔·范奥曼——第五局是怎么踩上本垒板的。他根本不停下来找球。他脑袋后头好像也长着眼；眼看就要在离本垒板至少十英尺的地方被封杀，他一个猛扑，整个人肚子着地扑出去，往前冲的当口把草皮犁开一道沟，胳膊一伸，赶在被杀出局之前，双手抓住了垒包。十英尺？我说的是十英尺吗？嗯，要我说，靠近十五英尺了。你们真该瞧瞧『百合』贴着那片草皮蹿过去留下的一道印子。」
-
-「《叶报》的通讯员电告说，本·伯顿浑身挂满了荣光，」贾森·埃尔德金说，「是怎么回事？」
-
-「嗐，你们知道，本守游击，有的是建功的机会，他也着实看准时机卖了几手好力气。比方说，头一打，他先把黑鹰队投手哈里斯（Harris）的球漏接了，又跑动中把球捡起来，照样把他杀了出局。人人都说那是当天内场最漂亮的一手。第八局，他又跑了一记漂亮的，盗两个垒，容易得跟从木头上掉下来似的。哦，我跟你们说，本是顶呱呱的球员；据说芝加哥卡柳梅特队的队长当时就在场，想问本下个赛季愿不愿进他们的九人队。本为着什么事儿摆架子来着，我猜就是这么回事。他为了什么事儿美得很呢。」
-
-===Original===
-The mention of the famous Calumets evoked much enthusiasm among the baseball connoisseurs of Catalpa, and it was noised about the town that that club might be induced to accept a challenge from the Catalpa Nine. Albert Heaton, when asked what he thought of the possibility of such an event, shook his head.
-
-"I tell you what, Doctor," he said to Dr. Selby, "we all thought it pretty cheeky in our boys to accept a challenge from the Black Hawks, and it is astonishing that we got out of the scrape as well as we did. To be sure, we came off with flying colors, and we have made a great reputation, that is to say, the boys have, for I am not in the Nine. But the Calumets are the champions of the State, and I suppose they will be to the end of the season; to the end of the chapter, unless something very unexpected happens. I guess our boys had better be contented with the laurels they will win outside of Chicago, this year, at any rate."
-
-But that very day while Albert was strolling across the bridge with Miss Alice Howell, and pouring into her ear a glowing account of Larry Boyne's prowess in the field at Sandy Key, he told her, in the strictest confidence, that the Catalpas would never be satisfied until they had measured their strength with the famous Chicago nine, the Calumets.
-
-Alice's eyes sparkled, whether with the excitement stirred by Albert's narrative of Larry's exploits, or at the prospect of so bold a dash for fame as that proposed by the Catalpas, it is not easy to say. The young girl's ardor cooled when she considered the chances against the success of the Catalpas in so unequal a contest.
-
-"I did not believe that we should beat the Black Hawks," said she. "I was almost sure that we should be defeated, and when the tide began to turn in favor of the Catalpas, I could not bring myself to believe that we were actually going to carry off the honors of the day. It was a famous victory, to be sure, and I hope that the Nine will be able to do as well through the season, and then, if all goes well, another season may see them pitted against the best nine in the state, even the best in the country; who knows? They have made a glorious beginning, haven't they, Albert?"
-
-Of course this was conceded by so fast a friend of the absent Nine as Al Heaton certainly was, and it was also clear to even an impartial observer that the Nine had made something of a name for themselves, at the very outset of their career, by defeating the Black Hawks, a Nine of established reputation, victors in many fields.
-
-===Chinese===
-一提到大名鼎鼎的卡柳梅特，卡塔帕的棒球行家们顿时来了劲；镇上风传，那家俱乐部说不定肯接受卡塔帕九人队的挑战。阿尔伯特·希顿被问到对这桩事的可能性怎么看时，摇了摇头。
-
-「跟你说吧，医生，」他对塞尔比医生说，「咱们的小伙子们敢接黑鹰队的战书，我们就都觉得够胆大的了；咱们能这样囫囵着脱身，已属万幸。不错，咱们是凯旋而归，也挣下了一份大名——我是说小伙子们，因为我可不在九人队里。可卡柳梅特是全州的冠军，我看这地位要保到赛季末；要保到这一章的末尾，除非出什么非常意外的事。我看咱们的小伙子们最好还是知足，无论如何，今年就在芝加哥地界之外摘取他们的桂冠吧。」
-
-可就在那天，阿尔伯特挽着爱丽丝·豪厄尔小姐走过桥去，往她耳朵里滔滔不绝地讲着拉里·博因在桑迪基球场上的英姿时，他极其机密地告诉她：卡塔帕队不跟大名鼎鼎的芝加哥九人队卡柳梅特较量较量力量，是永远不会甘心的。
-
-爱丽丝的眼睛亮了——是阿尔讲述拉里功绩勾起的兴奋使然，还是卡塔帕队这番问鼎名声的大胆进击的前景使然，不好说。可一掂量这场实力悬殊的较量里卡塔帕队取胜的几率，姑娘的热劲儿又凉了下去。
-
-「我本来不相信咱们能打赢黑鹰队，」她说。「我几乎笃定咱们要输；等到风向开始朝卡塔帕这边转，我又怎么也不敢相信，咱们真能把这一天的荣誉捧回家。这确是一场赫赫大捷；我盼着九人队整个赛季都能打得这么好；那样的话，若一切顺遂，来年也许就能看他们同全州最好的九人队过招了，甚至是全国最好的——谁知道呢？他们这个开头开得够风光的了，是不是，阿尔伯特？」
-
-像阿尔·希顿这样九人队的铁杆朋友，当然一口应承；而且连不偏不倚的旁观者也看得明白：九人队一出山就战败了久负盛名、屡尝胜果的黑鹰队，给自己挣下了响亮的名号。
-
-===Original===
-"What would you think if our nine were to play the Calumets, papa?" asked Alice that night, as they lingered over the tea-table.
-
-"Think?" said the Judge. "I should think that it was a great piece of assurance."
-
-"So should I!" replied Alice; "but I wish they could do it."
-
-===Chinese===
-「爸爸，要是咱们的九人队去跟卡柳梅特打，您会怎么想？」那天夜里，父女俩还流连在茶桌边时，爱丽丝问。
-
-「怎么想？」法官说。「我会觉得，那可是好大的胆子。」
-
-「我也是！」爱丽丝答道，「可我盼着他们能打上一场。」
-
-## Introduction / 引言
-
-===Original===
-When we consider how strong a hold the pastime of baseball playing has upon our people, it is a little surprising that more frequent use of the game, as a framework, has not been made by writers of fiction. There are very few Americans, certainly very few of the younger generation, who are not only familiar with the nomenclature and rules of baseball, but are enthusiastic lovers of the sport. Even among the gentler sex, who may be regarded as spectators only of the game, there is to be found much sound information and an intelligent acquaintance with the details of baseball playing; while every hearty and wholesomely taught boy knows everything worth knowing about the game, the famous players, the historic contests, and the notable features of the sport, as practiced in various sections of the republic.
-
-To write an introduction to a story whose slender plot should be threaded on a baseball match seems to be an almost superfluous work. But I am glad that Mr. Brooks has undertaken to illustrate "The National Game" by a story of outdoor life, founded on fact and incidentally introducing personages which are not wholly creatures of his imagination. The tale here told very cleverly gives the reader a glimpse of the ups and downs, the trials and the triumphs of a baseball club. It is written by one who is thoroughly well informed of the things concerning which he gives such vivid pictures, and, while nothing is really needed to popularize the game, I am sure the story will commend itself to every lover of pure and wholesome literature.
-
-A. G. Spalding
-
-===Chinese===
-想到棒球这项消遣在我们的国民心中占据着何等牢固的地位，小说作家们竟没有更频繁地借这项运动搭建故事框架，便多少令人感到意外。几乎没有哪个美国人不熟悉棒球的术语和规则——在年轻一代中更是如此，他们无一不是这项运动的热忱爱好者。即便是在通常只被看作比赛看客的女性中间，也不乏对棒球打法素有真知灼见、深谙其中门道的人；而每一个身心康健、教养有方的男孩，对于这项运动的一切值得知晓之事——著名的球员、历史性的赛事，以及共和全国各地开展这项运动的种种特色——无不了然于胸。
-
-为一部情节单薄、以一场棒球赛为线索的故事撰写引言，几乎是件多此一举的事。但布鲁克斯先生（Mr. Brooks）肯以一个取材于真实生活的户外故事来描绘“国家游戏”，并顺带引出几位并非全凭想象虚构的人物，这令我深感欣幸。书中所讲的这个故事，十分巧妙地让读者得以一窥一个棒球俱乐部的起起落落、磨砺与荣光。执笔者对他所生动描绘的事物无不了然于心；况且，这项运动本不需要任何人为它推广张目，但我确信，这个故事定会赢得每一位喜爱纯正健康文学的读者的青睐。
-
-A. G. 斯伯丁（A. G. Spalding）
-
-## List of Illustrations / 插图目录
-
-===Original===
-1. A torn, crumpled telegraph from the Mutual Union Telegraph Company.
-
-===Chinese===
-1. 一张撕破揉皱的电报，来自互助联合电报公司（Mutual Union Telegraph Company）。
-
-## XV Mike Costigan’s Discovery / 第十五章 迈克·科斯蒂根的发现
-
-===Original===
-Meantime, strange things had happened in Catalpa. The town was in a ferment on the morning of the great day when the Catalpa nine were to play their second game with the Calumets. The glory of the first day’s victory shone brightly to encourage the friends of the club as they loitered towards the telegraph office and clustered under the windows of the office of *The Leaf*, when the time for calling the game drew near.
-
-In the office of that influential sheet there was much commotion, as every printer at the case and every member of the slender editorial staff, even down to the young lady who wrote fashion articles out of the Chicago newspapers, was in some way interested in baseball. Those who were not members of a nine were in training, or were represented by men who were active players. Therefore, while the expectant crowd in the street below was hungry for news from the Diamond Field, the smaller convocation in the printing office above was even hungrier for the opportunity to hang out the banner of victory which all were sure would wave from the roof of *The Leaf* before the day was done.
-
-A few despatches, vague and dealing only in glittering generalities, as the editor said, were sent early by Albert Heaton and were duly bulletined by “The Leaflet,” as Mr. Downey’s office boy was generally called. There were many inquiries at the telegraph office for news, but “the lady operator,” with needless asperity, referred all applicants to the editor of *The Leaf*.
-
-===Chinese===
-与此同时，卡塔帕镇出了些怪事。在卡塔帕九人队与卡柳梅特队（Calumets）进行第二场比赛的那个大日子的早晨，全镇沸沸扬扬。开赛时刻临近，首日大捷的荣光熠熠生辉，鼓舞着俱乐部的朋友们，他们三三两两晃向电报局，聚在《叶报》（The Leaf）编辑部的窗下。
-
-这家有影响的大报馆里一片忙乱：排字机旁的每个印刷工、编辑部那几位为数不多的成员，甚至包括那位从芝加哥报纸上摘编写时装文章的年轻小姐，人人都有自己的棒球牵挂。不是九人队队员的，要么正在练球，要么有现役球员替他们撑着门面。因此，楼下街上望眼欲穿的人群渴望着来自内场的消息，楼上印务间里这一小群人的心情更是急切——他们巴不得马上把那面胜利的旗帜挂出去，人人都确信，不等今天天黑，这面旗就会在《叶报》的屋顶上飘扬。
-
-阿尔伯特·希顿一早发回了几封电报，用那位编辑的话说，含含糊糊，净是些闪闪发光的空话，由人称“小叶子”（The Leaflet）的唐尼先生（Mr. Downey）办公室的小听差按时张贴了出来。电报局里有许多人来打听消息，可“女报务员”没好气地把来问的人一概打发去找《叶报》的编辑。
-
-===Original===
-Mike Costigan, the telegraph messenger, and Hank Jackson, the ex-champion of the Dean County Nine, were the greatest trials which the long-suffering lady at the telegraph desk had to endure. Mike had put his whole soul, which was large for his small body, into the baseball championship, and he was ready to weep if the Catalpas should not return with what he called “the skelps of them Chicago fellers” at their belts. As for Hank, he pretended to be in momentary expectation of a telegraphic despatch. As early as nine o’clock in the morning, he had begun to haunt the telegraph office and demand a message that did not come. Mike was sure that Jackson would have early news from the seat of war, and, wisely fearing Hank’s heavy hand and rough tongue, he followed him at a respectful distance, waiting to hear something to encourage his fond hopes of the Catalpa club.
-
-The lad had been hurrying out with a message to Heaton’s flouring mills, and he bounced up the stairs of the telegraph office, three at a time, and flew into the room where the hard-worked operator was rattling at the instrument. A swift look from Mike took in the whole situation. Henry Jackson was seated on a bench in a corner of the office, with his back to the door, puzzling over a little book and a telegraphic despatch. He inspected the pages of the book, then scanned the message, and then, licking the end of a lead-pencil, wrote something on the paper containing the despatch.
-
-“Here, hurry with this message, Mike,” said the lady in the office, “and be quick about it; you are always loitering about the corner when you are wanted.”
-
-===Chinese===
-电报局的送报童迈克·科斯蒂根（Mike Costigan）和迪安县九人队的前王牌汉克·杰克逊（Hank Jackson），是电报台前那位长期忍气吞声的女报务员最难忍受的两大磨难。迈克把他那颗相对于小身板来说过于庞大的灵魂整个儿押在了棒球冠军赛上，卡塔帕队要是没能带着他所谓的“那些芝加哥佬的头皮”凯旋，他随时都哭得出来。至于汉克，他装出一副随时会有一封电报送达的样子。早晨九点刚过，他就开始泡在电报局里，催问一封迟迟不来的电报。迈克断定杰克逊准会早早得到前线的战报，又机灵地怕汉克那沉重的巴掌和刻薄的舌头，便隔着一段恭敬的距离跟着他，盼着听到点什么，好给他对卡塔帕俱乐部的痴心指望添一把火。
-
-这小伙子刚给希顿家磨坊送完一封电报回来，一蹦三级地蹿上电报局的楼梯，飞进那间屋子——操劳过度的女报务员正在电键前嗒嗒地忙活着。迈克眼风一扫，全局在握。亨利·杰克逊坐在电报局角落一条长凳上，背对着门，对着一本小书和一封电报苦苦琢磨。他翻看那书页，又扫一眼电文，然后舔了舔铅笔头，在写着电报的纸上写了点什么。
-
-“喂，赶紧把这封电报送出去，迈克，”屋里的女士说，“手脚麻利点儿；一叫你，你就总在墙角那儿磨蹭。”
-
-===Original===
-Almost wild at being sent out before he could get an opportunity to extract a bit of news from Hank Jackson, Mike flew out on his errand, astonished the receiver of the message by telling him to hurry up with his signature, and then went back to the office on the wings of the wind. Alas! when Mike reentered the room, breathless and hot, Hank had departed without leaving any trace of the quality of the news that he might have received. No, not quite so bad as that, thought Mike, as he ruefully surveyed the empty bench, for there in a corner, tossed under the bench on which Henry had been sitting, was a wad of crumpled paper which the boy’s experienced eyes told him was from the telegraph company’s stores of stationery.
-
-Pouncing upon the ragged ball with the hunger of a small boy in pursuit of information concerning a baseball match, Mike drew forth a “receiving blank,” torn and crumpled, on which was written an incomprehensible message. Kneeling on the floor, his stubby hands shaking with excitement, Mike smoothed out the torn despatch, joining the two larger fragments so as to get the meaning of the words. And this, after some botheration, was what was revealed to Mike’s distended eyes:﻿—
-
-“Gosh all hemlock!” this was Mike’s extreme of profanity, “if Ben Burton hasn’t gone and sold the game!” The lad, who was shrewd beyond his years, carefully put the pieces of paper inside of his jacket, buttoned it up tightly, and, after ascertaining that no message was coming over the wires, and that he might decamp without fear, bolted out of the office, threw himself downstairs, and darted into Dr. Selby’s shop like a shot.
-
-===Chinese===
-还没来得及从汉克·杰克逊嘴里抠出一点消息就被支了出去，迈克差点儿没疯；他飞奔出去办事，催收报人赶紧签字，签得人家一愣一愣的，随后脚底生风地赶回电报局。唉！等迈克气喘吁吁、满头大汗地重新跨进屋门，汉克早已走了，没留下半点线索说明他可能收到的消息是好是坏。不过，也没有那么糟——迈克懊恼地打量着空长凳时想道——因为就在角落里，亨利坐过的那条长凳底下，扔着一团揉皱的纸，这孩子老练的眼睛一看便知，那是电报公司的信笺。
-
-迈克怀着一个小男孩追查棒球赛消息的饥饿劲儿扑向那团破纸，抽出一张撕破揉皱的“收报纸”，上面写着一段叫人看不懂的电文。他跪在地板上，胖乎乎的小手激动得发抖，把撕破的电报抚平，将两片较大的碎片拼在一起，好弄清那些字的意思。费了一番周折之后，映入迈克瞪圆的双眼的是这样一封电文：——
-
-“天老爷哟！”——这是迈克骂人骂到顶格的话——“本·伯顿这小子居然把比赛给卖啦！”这孩子机灵得远超他的年纪，他把碎纸片小心地塞进外套里，把扣子扣得严严实实，又确认电线上没有新电报进来、自己可以放心开溜，便冲出电报局，三级并作一级滚下楼梯，一溜烟射进了塞尔比医生的铺子。
-
-===Original===
-“Here! here! Tom,” he gasped, almost beside himself with anxiety and alarm. “Ben Burton’s goin’ to sell the game! Leastways, here’s somethin’ crooked! Look at it!”
-
-Thomas, who was keeping shop while his father was absent for a moment, took the paper, with a puzzled look at Mike, then spreading it out on the counter, scrutinized it carefully, and, as he felt a cold chill running down his back at the revelation of an unsuspected rascality, he smote the walnut plank of the counter and cried, “By ginger!” This was Tom’s extreme of profanity.
-
-“Where did you get this?” he demanded of the excited Mike.
-
-===Chinese===
-“喂！喂！汤姆（Tom），”他喘着气喊道，又急又怕，几乎乱了方寸。“本·伯顿要把比赛卖啦！至少，这里有鬼！你瞧！”
-
-汤姆（Thomas）正趁父亲走开一会儿看着铺子，接过纸，狐疑地看了迈克一眼，把它摊在柜台上细细察看；当一桩始料未及的无耻勾当昭然眼前，他觉得一股寒气顺着脊梁骨往下淌，一巴掌拍在胡桃木的柜台板上，喊了声：“我的天！”——这是汤姆骂人骂到顶格的话。
-
-“你这是从哪儿弄来的？”他质问激动不已的迈克。
-
-===Original===
-“In the office, under the bench there by the stove, where Hank throwed it. I seen him readin’ it, and then lookin’ into a little book﻿—one of them books that has the meanin’ of words into ’em.”
-
-“Dictionary?” suggested Tom.
-
-“Yes, dictionary, that’s what it is. And he’d get a word outen that, then put it down. I had to get out on a message to ’Squire Dewey, and when I got back he was gone; but I got the message. Don’t you think it’s crooked?”
-
-===Chinese===
-“在电报局，炉子边那条长凳底下，汉克扔的。俺瞅见他念这个，又翻一本小书——就是那种写着字是啥意思的书。”
-
-“字典？”汤姆提示道。
-
-“对，字典，就是那玩意儿。他从里头抠出一个词，就记下来。俺那会儿得给迪尤老爷（'Squire Dewey）送电报，回来他就不见影儿了；可俺把电报弄到手了。你说这里头是不是有鬼？”
-
-===Original===
-“Of course I do; and be sure you don’t let on to a living soul what you have seen. We’ll circumvent him yet.”
-
-Mike rushed back to his post, sober with a sense of the important secret that he carried under his ragged jacket.
-
-As soon as Dr. Selby returned, Tom laid the matter before him. The old gentleman was astounded and grieved. No time was to be lost. Tom must hasten to the telegraph office and send a warning message to Captain Hiram Porter. The lad hurried away, stopping on the sidewalk below the office long enough to note Hank Jackson offering “two to one,” as he phrased it, against the Catalpas. The despatch was sent and Tom sauntered back, half-tempted to take up one of the offers of the presumptuous and boastful Hank; but he refrained. He knew that the game of the conspirators had been circumvented. It would be his day’s delight to stand by and see the dishonest scheme recoil upon the heads of its promoters.
-
-===Chinese===
-“我当然觉得有鬼；还有，你看见的事，千万别对任何活人露半个字。咱们总有法子挫败他。”
-
-迈克飞奔回自己的岗位，破外套底下揣着这么重大的秘密，人都变得庄重起来。
-
-塞尔比医生一回来，汤姆就把这件事摆到了他面前。老先生大为震惊，痛心不已。这事一刻也耽搁不得。汤姆必须赶紧去电报局，给海勒姆·波特队长发一封警示电报。小伙子匆匆走了，在电报局楼下的便道上稍停了片刻，正好听见汉克·杰克逊正按他的说法开“二赔一”的盘口，赌卡塔帕队输。电报发出后，汤姆缓步往回走，一时动了心，想接一手那个狂妄自大、满嘴大话的汉克开的盘；但他忍住了。他知道，密谋者的把戏已经被挫败。站在一旁，眼看这无耻的算计反过来砸在策划者自己的脑袋上，将是他这一天最大的乐事。
-
-===Original===
-But as the day wore on and despatches from the ball ground (at first favorable and conclusive proof to the Selbys that they had nipped the conspiracy in the bud) grew more and more discouraging, Tom became desperate; he longed for wings that he might fly to Chicago and reveal the depth of infamy into which one of the club had fallen. Later in the day, when defeat seemed certain, yielding to the boy’s importunities, Dr. Selby sent a message to Albert Heaton, in care of Judge Morris.
-
-“Where did you send Hiram’s despatch to?” he asked of Tom, suddenly, as if a new suspicion crossed his mind.
-
-“To the Lavalette House, of course. They all stop there!”
-
-“Oh, you idiot!” groaned his father. “They had gone to the ball ground before your despatch could reach Chicago!”
-
-===Chinese===
-可是随着时间推移，球场那边发来的电报（起初很有利，让塞尔比父子确信他们已把阴谋掐死在了萌芽里）越来越叫人泄气，汤姆急得走投无路；他恨不得长出翅膀飞到芝加哥去，揭露俱乐部里一名队员堕入的不知廉耻的深渊。当天晚些时候，败局似乎已定，塞尔比医生拗不过儿子的死缠硬磨，给阿尔伯特·希顿发了一封电报，请莫里斯法官（Judge Morris）转交。
-
-“你把给海勒姆的电报发到哪儿了？”他突然问汤姆，仿佛一个新的疑念掠过心头。
-
-“当然是拉瓦莱特旅馆（Lavalette House）。他们都住那儿！”
-
-“哦，你这个笨蛋！”他父亲呻吟道。“你的电报还没到芝加哥，人家早就去球场了！”
-
-## V Notes of Preparation / 第五章 备战记事
-
-===Original===
-On the ridge above the town of Catalpa stands a huge building known as “The Fair Building.” When the Northern District Agricultural Fair was held in Catalpa, this structure was used for displays of mammoth squashes, women’s handiwork, exhibits of flax, wheat, flour, and the other products of the fertile region of Northern Illinois. Now it was given over to desolation and neglect. The men who had helped to pay for its erection were not willing to signify by tearing it down that they had given up all hope of ever winning back to Catalpa the institution that had moved away up to the northern part of the state. Some of these days, they said, the Fair would come back to Catalpa, and then the building would be ready for the show, as of old.
-
-The promoters of the new baseball club scheme had no difficulty in securing permission for the players to practice in the building. Accordingly, when the leisure days of winter came on, the lads betook themselves to the lonesome and barnlike structure and warmed themselves with the exercise that pitching, catching and running made needful.
-
-“If we had had this old ark built for us,” said Hiram Porter, whose father was one of the Directors of the Agricultural Society, “it couldn’t have been better planned. Suppose we call a ball sent up there where Marm Deyo used to spread out her wonderful bed-quilts a foul ball? And then we might imagine that the lower gallery is full of girls looking on at Larry’s scientific pitching. Gals﻿—gallery; see?” and the boys all laughed at Hiram’s small joke, for their spirits rose as they warmed to their work.
-
-===Chinese===
-卡塔帕镇上方的山脊上，矗立着一座巨大的建筑，人称“博览会馆”（The Fair Building）。北区农业博览会还在卡塔帕举办的时候，这座房子用来陈列巨型南瓜、妇女们的针线活，以及亚麻、小麦、面粉和北伊利诺伊沃土区其他物产的展品。如今它只剩荒凉冷落。当年出资兴建的人们，不愿用把它拆掉的方式来表明：他们对把那项已北迁到本州北部的机构重新夺回卡塔帕，已经不抱任何指望。他们说，总有一天，农博会还会回到卡塔帕，到那时，这座馆舍还照旧可以派上用场。
-
-新棒球俱乐部方案的发起人们没费什么劲，就获得了让球员在这座馆里练球的许可。于是，等到冬日闲暇的日子来临，小伙子们便钻进这座冷清清、谷仓似的大房子，靠投球、接球和奔跑练出来的必要运动来暖和身子。
-
-“要是这艘老方舟是专门给我们造的，”海勒姆·波特说——他父亲是农业协会的董事之一——“那设计得也再好不过了。咱们干脆把打到德约大娘（Marm Deyo）从前铺展她那些精美床被的地方的球，判作界外球怎么样？然后咱们还可以想象，楼下回廊里坐满了姑娘，正观看拉里的科学投球。姑娘——回廊；瞧，正好押韵？”小伙子们都为海勒姆的小笑话哈哈大笑，因为一练起活儿来，他们的兴致便高涨起来。
-
-===Original===
-Thither went, also, occasionally, a favored few of the townspeople who were very much waked up now over the work of the Nine that was to be the champion of the region, if not of the State. To such an extent had the men, women and children of Catalpa been aroused by what was going on, that a stranger coming into town and hearing the gossip around the street corners and in the more comfortable stores and shops, would have supposed that Catalpa was devoting itself exclusively to the practice of baseball. It was the dead of winter, and, except a few teams slowly pulling in from the outlying country, with a few farmers in quest of the necessaries of life from the town stores, very little life was visible about the place. Occasionally, a fierce snow storm would sweep over the town, blocking the streets, and cutting it off from all communication except by railroad. The main street would be desolate, and the bridge show only a solitary passenger whom dire necessity brought out in such a cold and wintry gale as the blizzard proved to be.
-
-At such times, however, up in the big Fair Building whose yawning cracks let in the driving snow, and on whose roof the shingles rattled merrily, a party of hardy and stalwart young fellows was sure to be found practicing arduously for the work of the coming summer. Around the hot stoves in the lounging-places, downtown, grown men were talking of baseball, and small boys, hanging eagerly on the outer edges of the groups, drank in with silent intelligence the words of wisdom that dropped from the lips of their elders. For a time, at least, it looked as if nothing would ever be done in that town but to prepare for the baseball season of the next year.
-
-But the winter wore away and the regular industries of the Stone River Valley began to revive. The ice went out of the river with the usual rush, and people wondered, as they always had, if the bridge would stand the pressure of the ice-flood. The roads were once more channels of bottomless mud, and eastern people, whom business errands brought out into that part of the country, sourly berated a country “in which everything depended on the state of the roads.” The blue jays were calling from the treetops and the meadow larks were whistling along the fences. The prairies were gradually growing green, and the low places and hollows where the snow lately lingered became shining pools reflecting the tender blue of the spring sky.
-
-===Chinese===
-镇民中受优待的少数人，偶尔也上那儿去；如今这支九人队纵然当不上全州冠军，也要当本地区冠军，它的备战让这少数人热心极了。卡塔帕的男女老少被眼下的动静撩拨到了这般地步：一个外地人进了镇，听见街角上和那几家暖和舒适的店铺里的闲谈，准会以为卡塔帕全镇上下专心致志干的唯一一件事就是练棒球。时值隆冬，除了几挂大车从四乡缓缓进城、几个庄稼人到镇上店铺采买生活必需品之外，镇上几乎见不到什么生气。偶尔一场暴风雪横扫全镇，堵死街道，除了铁路之外切断一切交通。大街一片荒凉，桥上只偶尔闪出一个行人——是万不得已的事，才把他逼到这样一场严冬狂风里出来的。
-
-然而每逢这种时候，在山上那座大博览会馆里——墙上张开的大裂缝灌进漫天飞雪，屋顶的木瓦片刮得欢快作响——准能找到一伙吃苦耐劳、体格健壮的年轻人，正在为来年夏天的战斗刻苦练球。市中心歇脚处的火炉边，大人们谈的也是棒球；小男孩们急切地扒在人群外圈，默不作声又心领神会地吞咽着从长辈嘴里滴落的字字珠玑。至少有一阵子，这镇子看上去除了备战来年的棒球赛季，再不会干别的什么事了。
-
-但是冬天渐渐过去，斯通河流域的各项正当营生开始复苏。河里的冰照例轰隆一声解冻顺流而下，人们一如既往地担心桥能不能扛住冰洪的压力。道路又一次变成了深不见底的泥浆河道，因公务被派到这一带来的东部人，没好气地咒骂这个“一切都得看路况脸色”的地方。蓝松鸦在树梢上啼叫，野云雀沿着栅栏婉转。草原渐渐泛绿，不久前还积着残雪的低洼处，变成了一汪汪亮闪闪的水塘，映出春日天空柔嫩的蓝。
-
-===Original===
-One day, Bill Van Orman, after carefully going over the Agricultural Fair Grounds in company with Al Heaton, reported that it was about time to begin practicing out of doors. For months, the members of the new nine had been wishing for the day to come when they could get out into the open air and put some of their indoor practice into actual work. So, with the assistance of a few of their associates who were not members of the new club, they organized two nines and went to work in earnest.
-
-The long winter had borne its fruit. The talk and gossip of the town had run almost altogether to baseball. There was nobody in Catalpa, unless it was poor old Father Bickerby, who was stone deaf, who had not heard the smallest particulars of the progress of the new nine discussed. Did Larry Boyne make a particularly fine running, one-hand catch in the practice of a winter’s afternoon? It was minutely described that night over a hundred tea-tables in Catalpa. Did Charlie King bewilder everybody, someday, by the dexterity and rapidity of the balls that he delivered, so that even the players, always reluctant to praise each other, applauded him? Sage old men hanging over the open fire in the drug store would say that Charlie King “would warm those Jonesvillers, next summer.”
-
-And, what was of more immediate importance, the financial arrangements necessary to start the club prosperously on its way were perfected while the dull times of a western winter pervaded the town of Catalpa. Judge Howell, himself, with an air of great condescension, headed a list of gentlemen who agreed to give a certain sum to enable the club to carry out their campaign. Others followed the great man of the town, according to their ability. And others, again, pledged themselves to lend any sum that might be required to make up a possible deficiency. But, so many who were able to give outright to what they called “the good cause” came forward with their gifts, there was no chance for any deficiency. Since the outbreak of the war, when everybody was scraping lint, making “comforts” for the soldiers, or marching to the front, there had not been so hot a fever of enthusiasm in Catalpa.
-
-===Chinese===
-一天，比尔·范奥曼同阿尔·希顿一起，把农业博览会场地里里外外仔细察看了一遍，回来报告说，该到户外开始练球了。几个月来，新九人队的队员们一直盼着这一天——好到露天地里，把室内练的一些功夫用到实战中去。于是，在几位没参加新俱乐部的伙伴协助下，他们组起两支九人队，正经八百地干了起来。
-
-漫长的冬天结出了果实。镇上的谈资和闲话几乎全跑到了棒球上。卡塔帕镇上，除了完全耳聋的可怜的比克比老爹（Father Bickerby），再没有谁不曾听人细谈过新九人队进展的点点滴滴。某个冬日的午后，拉里·博因练球时来了一记特别漂亮的奔跑单手接球？当天晚上，卡塔帕一百张茶桌上就会把这个动作描述得纤毫毕现。哪天查利·金的投球又以那手疾球把大家弄糊涂了，连一向吝于相互夸奖的球员们都为他鼓起掌来？药店里的智慧老人们俯身对着炉火就会说，查利·金“明年夏天要让那些琼斯维尔佬吃点热乎的”。
-
-而且，更要紧的是，趁西部萧索的冬季笼罩卡塔帕镇的当口，把俱乐部顺顺当当送上路所需的经费安排也筹措停当了。豪厄尔法官亲自出面，带着十足屈尊纡贵的气派，在一份绅士名单上领头签名——名单上的人认捐一笔款项，供俱乐部开展整个赛季。镇上这位大人物带了头，其余的人便各按财力跟上。还有一些人则承诺，万一出现亏空，需要多少就借出多少。但是，肯为他们所谓“这项善举”慷慨解囊的人纷纷送来捐助，亏空根本无从谈起。自打内战爆发那些日子——人人刮绒卷、给士兵缝“慰问包”、或开赴前线——以来，卡塔帕还从没发过这么高的热。
-
-===Original===
-The soldiers of this new campaign were the lusty young heroes up in the Agricultural Fair Grounds who were doing battle, every day, with imaginary foes and making ready to face the real antagonists who could not now be very far off; for the baseball season would open in a few weeks. There was a little jealousy over the choice of a captain. Gradually, the place of each man in the nine had been settled without much debate. As we have seen, the list that Alice Howell had made up, in the privacy of her own solitude, became that which the players finally fixed upon, except that Larry Boyne went to third base and Bill Van Orman took the place of catcher, instead of the positions which the fair Alice had assigned them in her draft of an ideal nine.
-
-Ben Burton was supported for the captaincy of the club by several of the members, all of the new players, except Larry Boyne, being in favor of choosing him. Ben was a warm champion of his own claims to the place. Larry, on the other hand, modestly, but very decidedly, supported Hiram Porter for the post of Captain. He was in every way fit for it, and he and his father had done more for the new club than any others. Besides all that, the Porters held a first-rate social position in Dean County and that would count for something in the organizing of the campaign. The young men considered the withdrawal of Al Heaton, and the cause of his loss to them, and they laughed at the thought. Ben Burton was very savage at the suggestion that his family was not just as good as the Porters. What had family to do with baseball, anyway?
-
-The discussion grew warm, after a while, and Larry and Ben were brought into sharp antagonism. There had been rumors that Larry Boyne had dared to show to Miss Alice Howell some of the little attentions with which the young swains of the region were wont to manifest their admiration for a young lady of their choice. He had even gone so far as to ask her to allow him to drive her to a little dancing party given in Darville, one of the numerous rivals of Catalpa, a little prairie town on the Rush River Railroad, twelve miles distant. Alice, warned by a suggestion from her father, who exhibited a species of panic at the bare idea of the invitation, had declined the young man’s kindly offer, and had stayed at home to murmur at her hard fate. Ben Burton could not seriously cherish a belief that Larry Boyne was “paying attention” to the Judge’s daughter; but he felt that he, somehow, owed him a grudge.
-
-===Chinese===
-这场新赛季的士兵们，就是农业博览会场地里那帮生龙活虎的年轻英雄；他们天天同假想的敌人交战，随时准备迎战真正的对手——如今那对手已不会太远，因为棒球赛季再过几个星期就要开打了。选队长的事闹了点小小的醋意。九人队里每个人的位置，早已不声不响地定妥了。如前所见，爱丽丝·豪厄尔独自一人关起门来拟出的那份名单，最后竟成了队员们拍板的阵容，只是拉里·博因改去了三垒，比尔·范奥曼顶了捕手的位置，没有沿用美丽的爱丽丝在她那份理想九人队草稿里分派给他们的位置。
-
-有几位队员推举本·伯顿当俱乐部队长，新队员里除了拉里·博因，全都赞成选他。本是自己争这个位子的一员热辣辣的干将。拉里呢，则谦逊然而十分坚决地支持海勒姆·波特当队长。海勒姆无论哪方面都称职，而且他爷儿俩为新俱乐部出的力比谁都多。再说，波特家在迪安县有一流的门第声望，组织赛季时这总归算得上一份分量。年轻人们想起阿尔·希顿的退出，以及他们失去他的缘由，想到这儿便都笑了。本·伯顿听人暗示他家门第不如波特家，火气大得很。话说回来，打棒球跟门第有什么相干？
-
-讨论了一会儿便热起来，拉里和本也随之针锋相对。外头早有风声，说拉里·博因竟敢对爱丽丝·豪厄尔小姐献些小殷勤——本地的小伙子们惯用这一套来表白对自己选中的姑娘的爱慕。他甚至进一步请她允许自己驾车送她去达维尔（Darville）参加一个小舞会。达维尔是卡塔帕众多对手镇之一，是拉什河铁路（Rush River Railroad）线上一座草原小镇，距此十二英里。爱丽丝得到父亲的一点暗示——那位法官一想到这桩邀请便露出某种惊惶之色——便谢绝了年轻人的一片好意，闷在家里抱怨自己命苦。本·伯顿倒未必真信拉里·博因在“打”法官小姐的“主意”；可他总觉得，不知怎么着，自己跟他有一笔账要算。
-
-===Original===
-The impending storm, if any really did impend, blew over when it was ascertained by ballot that Hiram Porter was the choice of the club. And Hiram, who was tall, dark, strong, long of limb, handsome and skillful, was accordingly chosen captain of the Catalpa nine. Ben Burton, with some show of generous magnanimity, clapped Hiram on the back and boisterously congratulated him on his having secured the coveted honor of the captaincy. But Larry, with a manly air, said, “You’ll find that all the boys will take orders from you, Hi, with as much cheerfulness as if we were soldiers in the field and you were leading them to battle. Isn’t that so, fellows?”
-
-The rest of the young men noisily and heartily asserted their allegiance to their chief, and the new club began their final preparations for the field with enthusiasm and harmonious goodwill.
-
-By the evening lamp, that night, in Judge Howell’s house, the matter was discussed by the Judge and his daughter. “It is an excellent choice, Alice, my child, don’t you think so?”
-
-===Chinese===
-这场眼看要来的风波——倘若真有风波的话——在俱乐部投票表决、海勒姆·波特当选之后，便烟消云散了。海勒姆个子高挑，肤色黝黑，身强力壮，四肢修长，英俊能干，就这样当上了卡塔帕九人队的队长。本·伯顿摆出一副宽宏大量的姿态，拍着海勒姆的后背，大呼小叫地祝贺他赢得了人人艳羡的队长殊荣。拉里则一副男子汉气派，说道：“海伊（Hi），你会发现弟兄们个个都乐呵呵地听你号令，就像我们是战场上的士兵、你正领着大伙儿冲锋陷阵一样。是不是这样，伙计们？”
-
-其余的年轻人闹闹嚷嚷、真心实意地表了忠心，新俱乐部便在一团热忱与和睦的好意中，开始了上场前的最后准备。
-
-当晚，在豪厄尔法官家的灯下，法官和女儿讨论起了这件事。“选得好极了，爱丽丝，我的孩子，你不这么想吗？”
-
-===Original===
-“Certainly, papa, but it is not of very great importance, after all, who is captain of the nine. ‘The play’s the thing,’ as Hamlet says; isn’t it Hamlet, papa?”
-
-“I don’t know about that, my little girl, I am somewhat rusty in my Shakespeare; but the play is the thing, I suppose. Nevertheless, since social rank does not go for much in baseball, I should have been glad to see Larry Boyne made the captain of the new nine.”
-
-“Oh, papa, that was not to be thought of. He is a new recruit. Who knows how he may turn out? He may be a secret emissary from Jonesville to throw the game, someday.”
-
-===Chinese===
-“当然好，爸爸；不过说到底，谁当九人队的队长并没有多大的要紧。‘要紧的是戏本身，’哈姆雷特（Hamlet）是这么说的吧；是哈姆雷特说的吧，爸爸？”
-
-“这我可说不好，我的小姑娘，我这点莎士比亚早生锈了；不过要紧的想必确实是戏本身。话虽如此，既然在棒球场上门第算不得什么，我倒乐见拉里·博因当上新九人队的队长。”
-
-“哦，爸爸，那是想都不要想的。他是个新兵。谁知道他往后会怎样？说不定哪天他就是琼斯维尔派来打假球的密探呢。”
-
-===Original===
-“Bless my life!” cried the Judge, “I never thought of that.”
-
-===Chinese===
-“我的老天！”法官叫道，“我可从没往那儿想过。”
+阿尔伯特回答说，那边多半正在欢庆——这话还真说中了此刻正在发生的事。汤姆·塞尔比幸运地最先收到了拉里拍来的几封电报；《叶报》的编辑也不负众望，在比赛进行期间频频张贴阿尔·希顿和他父亲发来的战报。随着比赛推进，群情越发热烈，等最终结果传来，全镇简直欣喜若狂。这场赛事压倒了本赛季同类事件中的一切。家有旗帜的人家，都把旗子挂出来迎风招展。「百合」的父亲杰代迪亚·范奥曼（Jedediah Van Orman）从一呼百应的店主们那里凑了一笔钱，买下一批火药，用它从四座铁砧上放起了礼炮——那是当时镇上唯一弄得着的炮火。胜利的气氛笼罩着卡塔帕，那天晚上，当红日西沉，家家户户谈论的话题只有一个——棒球。
 
 ## XIII Pride Has a Fall / 第十三章 骄者必败
 
@@ -3036,213 +2700,283 @@ It had been agreed that the third and concluding game of the championship series
 
 > 比赛用时，两小时十分钟。
 
-## IV Reorganization Begins / 第四章 重组开始了
+## XIV A Strange Message from Home / XIV 来自家乡的奇怪消息
 
 ===Original===
-“Where now, Larry?” asked ’Squire Mead, meeting Larry Boyne, on Stone River bridge, one wintry day in November. Cold weather had set in early, and huge cakes of ice had already formed on the edge of the dam, and a light fall of snow gave promise of sleighing for Thanksgiving week, then not far off. Larry was mounted on a sorry-looking nag, borrowed from a Sugar Grove neighbor, and he carried behind him a big bundle of knitted mittens, the handiwork of his mother and sisters, to be exchanged for goods at one of the stores in town.
+“Well,” cried Neddie Ellis, cheerily, as the nine filed into Captain Hiram Porter’s room, which had been used as a rallying-place, as it was the largest assigned to any member of the club, “well, we have one more chance at the Calumets, and there is hope while there’s life. Hey, Larry?”
 
-“Oh, I’m just going to town to trade a bit, and I have a message from Al Heaton that he and his father want to see me about joining a new baseball club to be gotten up here. Know anything about it, ’Squire?”
-
-“Well, yes,” replied the ’Squire, “I’m told that there is something of a stir in town about the matter.” The crafty old lawyer did not say how much the stir was indebted to him for its existence. “Quite a stir, Larry, and they do say that they will get up a new nine; even if they have to hire players to go into it.”
+Larry did not immediately reply. He was regarding Ben Burton with suspicion. That individual had received a telegram from the hands of a messenger, as he came into the house, which, having read, he tore into very small pieces and threw away with a disturbed expression of countenance. Ben’s eyes were now fixed on Hiram, who, on coming into the room, had noticed on the mantelpiece a telegram addressed to himself. Ben Burton’s face grew white as his captain, tearing open the envelope, read the despatch with astonishment and wrath depicted on his usually pleasant visage.
 
 ===Chinese===
-“上哪儿去呀，拉里？”十一月一个冬日，米德老爷（'Squire Mead）在斯通河桥上遇见拉里·博因，问道。寒冬来得早，坝边已经结出大块大块的冰，一场小雪预示着感恩节那个星期有雪橇可坐——感恩节已经不远了。拉里骑着一匹向舒格格罗夫的邻居借来的、模样寒碜的老马，马背上驮着一大包织好的连指手套，是他母亲和姐妹们的手艺，要拿到镇上一家铺子去换货。
+「好啦，」九人鱼贯走进海勒姆·波特队长的房间时，内迪·埃利斯欢快地喊道——那房间一直被用作集会之所，因为它是分给俱乐部成员的房间中最大的一间——「好啦，我们还有一次跟卡柳梅特队较量的机会，留得青山在，不怕没柴烧。哎，拉里？」
 
-“哦，我就是进城做点小买卖。阿尔·希顿捎了话，说他和他的父亲想见见我，商量加入一个要在这儿组建的新棒球俱乐部的事。这事您听说什么了吗，老爷？”
-
-“嗯，听说了点，”老爷答道，“我听说镇上为这事闹腾得不轻。”这位精明的老律师没说这场热闹有多少是他一手操办出来的。“闹腾得不轻啊，拉里，人们都说了，他们要组建一支新九人队，哪怕得雇球员进来也在所不惜。”
+拉里没有立刻答话。他正满腹狐疑地打量着本·伯顿。这个人进屋时刚从信差手里接过一份电报，读完便把它撕得粉碎扔掉，脸上神色不定。此刻本的眼睛紧盯着海勒姆——海勒姆一进房间就注意到壁炉台上有一份写给他自己的电报。队长拆开信封，读着电文，平日和悦的面容上现出惊愕与怒火，本·伯顿的脸随之变得煞白。
 
 ===Original===
-Larry’s cheeks flushed even deeper red as he replied, “There is no disgrace in hiring players to help out, I suppose, ’Squire? I was paid a share of the gate money while I was with the Jonesville Nine, and they have offered me a regular salary if I go with them next season. But I wouldn’t touch a penny of it if I thought it was the least bit off-color for a fellow to take pay for his services.”
+“Read her out, Captain,” cried “The Lily.” “Read her out and let us divide the bad news with you. I’m sure it’s bad news, isn’t it, Neddie?”
 
-“No, no,” said the ’Squire, warmly, “there is nothing in that that an honorable and high-toned young fellow like you are could object to; and if I were you, I would make the very best terms I could for next year. You have been obliged to give up studying law, I hear, on account of the death of your father. If you do well in the ball-field, next summer, you might save up enough to set you right next year, so far as studying is concerned. And, between you and me and the gatepost, Al Heaton and his father are bound to have you in the new nine. So make as good a bargain for yourself as you can. Al can’t play next season.”
+Without stopping to consider whether it were discreet or not to divulge the message that was causing him so much perturbation, Hiram, casting a sharp glance at Ben Burton, said, “It is bad news, boys, for it accuses one of our number of treachery. It is from Tom Selby, and it reads thus:—
 
-“Why, what is the matter with Al? Why can’t he play any more?”
+> Look out for Ben Burton; he has sold the game.
 
 ===Chinese===
-拉里的脸颊涨得更红了，答道：“雇球员帮忙，我想这不算什么丢人的事吧，老爷？我在琼斯维尔九人队那阵子就拿过一份门票收入，他们还提出，下个赛季我要是跟着他们干，就给我一份正式薪水。可我要是觉得小伙子凭力气换钱有半点儿不体面，我一个子儿也不会碰。”
+「念出来吧，队长，」「百合」喊道。「念出来，让我们跟你分担这个坏消息吧。我敢肯定是个坏消息，是不是，内迪？」
 
-“不丢人，不丢人，”老爷热情地说，“像你这样正派体面的年轻人，对这事没什么可挑的；我要是你，就给明年争个最好的价钱。听说你父亲去世，你只好放弃了读法律。要是明年夏天你在球场上干得漂亮，攒下的钱没准够你明年把学业续上。还有一句，天知地知你知我知：阿尔·希顿爷儿俩铁了心要你进新九人队。所以，你能争多好的条件就争多好的条件。阿尔下个赛季打不成了。”
+海勒姆顾不上斟酌，把这份令他如此心绪不宁的电文公之于众是否妥当，只朝本·伯顿投去锐利的一瞥，说：「是个坏消息，伙计们，它指控我们中的一员犯有叛卖行径。电报是汤姆·塞尔比发来的，内容如下：——
 
-“咦，阿尔怎么了？他为什么打不成了？”
+> 提防本·伯顿；他把比赛卖了。
 
 ===Original===
-“It’s mighty cold standing here talking on the bridge, Larry, and I don’t know that I have any right to give Al’s reasons, but I have a notion that his mother objects to his going around the country playing baseball. She’s got high and mighty airs since her Uncle George was elected to Congress from the Sangamon District, and I reckon that that is what is the matter with Al’s baseball business. Pity ’tis, too, for Al is a first-rate catcher. Nobody like him, unless it is Larry Boyne,” he added with a kindly smile.
+“It’s an infernal lie!” shouted Ben, passionately, and very red in the face, and shaky in the limbs. “What does Tom Selby know about the game, and how could I sell the game in Catalpa? I’ll thrash Tom Selby as quick as I get home; see if I don’t!”
 
-Larry thanked the ’Squire, and, with a hearty “goodbye,” went thoughtfully on his way across the bridge. As his steed climbed Bridge Street, Larry was conscious that he had several new ideas in his head. And when, his little errands done, he found his way to Mr. Heaton’s counting-room in the mills near the dam, he had made up his mind that Jonesville had no claim on him and that he belonged no more to Jonesville than he did to Catalpa. In other words, he was in the market for employment. The mortgage on the farm must be paid off; his sisters and the little brother must be kept at school, and he had his own way to make in the world. To take one season’s compensation as a baseball player would help matters at home very much. It was a gleam of hope in an otherwise gloomy outlook for the young man.
+“No you won’t,” said Albert Heaton, who entered the room at this moment. “No you won’t. Hear this, Mr. Burton. It’s a despatch from Dr. Selby, dated at Catalpa, 5:20 p.m. You see they had then got the news that the game was lost:—
 
-“Glad to see you, Larry,” said Mr. Heaton, heartily. “Al’s been waiting for you this some time, and we may as well go right to business. The boys are talking of getting up a first-class nine, and as my son cannot very well go into it, next year, he has coaxed me to turn in and help the others. And so I will, for I want to see old Catalpa come out ahead at the end of the season.”
+> I am afraid you did not get Tom’s despatch to the captain, for we hear that the game is gone. Hunt up despatch to Hiram, sent to lodgings.
 
 ===Chinese===
-“站在桥上说话可真够冷的，拉里。阿尔的缘由，我未必有资格往外说，不过我琢磨着，是他母亲反对他满乡跑着打棒球。自打她那位乔治伯伯从桑加蒙选区（Sangamon District）当选了国会议员，她就摆起高门大户的谱儿来了，我估摸着，阿尔棒球这档子事坏就坏在这儿。可惜呀，阿尔可是个一流的捕手。除了拉里·博因，没人比得上他。”他补了一句，慈祥地笑着。
+「这是卑鄙无耻的谎言！」本激愤地吼道，脸涨得通红，四肢发颤。「汤姆·塞尔比懂什么比赛？我又怎么可能把卡塔帕这边的比赛卖了？我一到家就要揍汤姆·塞尔比一顿；不信走着瞧！」
 
-拉里谢过老爷，道了一声热诚的“再见”，一路思忖着过了桥。他的坐骑爬上桥头街时，拉里自觉脑子里多了好几个新念头。等他把几件小事办完，寻到坝边磨坊里希顿先生的账房时，他已经打定了主意：琼斯维尔对他没有任何权利，他不属于琼斯维尔，正如他不属于卡塔帕一样。换句话说，他正待价而沽。农场上的抵押借款必须还清；姐妹们和小弟弟必须留在学校念书；他也得自己闯出一条路。当一季职业棒球手，拿一季报酬，家里的日子就会好过许多。对这个年轻人来说，这是一片灰暗前景中的一线希望。
+「不，你不会的。」阿尔伯特·希顿这时走进屋来。「不，你不会的。听听这个，伯顿先生。这是塞尔比医生（Dr. Selby）发来的电报，发自卡塔帕，下午五点二十分。你瞧，那时他们已经得知比赛输了：——
 
-“见到你真高兴，拉里，”希顿先生热诚地说。“阿尔等你有些时候了，咱们不妨直接谈正事。小伙子们正商量组建一支一流的九人队；我儿子明年不便入队，便磨着我出手帮帮大伙儿。我愿意帮，因为我想看着老卡塔帕在赛季结束时打个头名。”
+> 恐怕你们没有收到汤姆发给队长的电报，因为我们听说比赛已经丢了。去找一找发给海勒姆、寄到住处的电报。
 
 ===Original===
-Young Heaton, with evident regret, told Larry that he would be unable to play in the Catalpa nine, but that it was his dearest wish that the club should be the champion club of the state. “So,” said he, “with my father’s consent, I have agreed to give my monthly allowance for the benefit of the club, and that will help make up a pool to pay expenses. We can’t get good players (I mean players to compete with Chicago and Springfield, and other large cities), without paying them something﻿—gate-money anyhow, and perhaps more.”
+“What’s that despatch you’ve got there Hi? Is it Tom’s?”
 
-Larry said not a word. It was yet a new proposition, this of earning money as a professional ball player. Somehow it did not strike him pleasantly. But he listened respectfully while Mr. Heaton unfolded the plans that had been slowly matured since the signal defeat of the Catalpas, last October. They must organize a new nine. Some of the old players must be dropped, and two, Al and Lewis Morris, had already declined to play any longer. New men must be found to take their places. Would Larry join the new nine? Did he recommend any other players in the vicinity?
+“Yes,” answered the captain. “It is from Tom. Read it.”
 
-Larry’s ruddy face glowed as he walked up and down the little counting-room, thinking over the situation. Mr. Heaton watched the young man’s well-knit and graceful figure with admiration, and winked at Albert, as if to say, “That is your man. Get him if you can.”
+Albert read the despatch deliberately and said: “I see it all now. My despatch was sent to Judge Morris’s office, where I found it when I stopped in there on my way back from seeing the ladies on board of a streetcar for the north side. Your despatch should have been sent to the ball grounds, and the idiots here have kept it until it was too late. Oh, this is too bad!” and Albert fairly groaned.
+
+“They couldn’t tell what was in the despatch, Al,” said Larry, soothingly. “There’s no use crying over spilt milk. But what I should like is an explanation from Mr. Burton.”
 
 ===Chinese===
-小希顿带着明显的遗憾告诉拉里，他打不成卡塔帕九人队了，但他最大的心愿，就是让这支俱乐部成为全州的冠军俱乐部。“所以，”他说，“我征得父亲同意，已经答应把我每月的零花钱都捐给俱乐部，好凑起一笔付开销的款子。不掏点钱——至少分点门票收入，兴许还要更多——是请不来好球员的（我是说，能跟芝加哥、斯普林菲尔德（Springfield）这些大城市较量的球员）。”
+「你手里那份电报是怎么回事，海伊（Hi）？是汤姆发的吗？」
 
-拉里一言不发。当职业棒球手挣钱，这对他还是个新课题，不知怎么的，他觉得不是滋味。但他恭恭敬敬地听着希顿先生铺陈那些计划——自打去年十月卡塔帕队惨败之后，这些计划便在慢慢酝酿成熟。他们必须重组一支新九人队。有些老队员必须裁掉，而阿尔和刘易斯·莫里斯两位已经宣布不再打了。必须找新人补他们的缺。拉里愿意加入新九人队吗？他可知道附近还有什么好手可以举荐？
+「是的。」队长答道。「是汤姆发来的。念念吧。」
 
-拉里红润的脸放着光，在小账房里踱来踱去，把眼下的处境掂量来掂量去。希顿先生钦慕地打量着这年轻人结实的漂亮身板，朝阿尔伯特眨眨眼，仿佛在说：“这就是你要的人。能弄到手就弄到手。”
+阿尔伯特从容地把电报读完，说：「这下我全明白了。我那份电报被送到了莫里斯法官（Judge Morris）的办公室，我送几位女士上有轨电车去北区之后，回去的路上顺便进去，才在那儿找到了它。你这份电报本该送到球场去的，这儿的蠢货们却把它一直压着，直到为时已晚。唉，真是太糟糕了！」阿尔伯特简直发出了呻吟。
+
+「他们又不知道电报里写的是什么，阿尔。」拉里宽解道。「覆水难收，哭也无益。不过我想听的，是伯顿先生给个解释。」
 
 ===Original===
-“I’ll consider any offer that you make in behalf of the new nine, Mr. Heaton,” said Larry, “and if I were to suggest any other players from the Jonesvilles, I should like to say a good word for Sam Morrison and Neddie Ellis. Morrison is our first baseman, and Neddie is as good a pitcher as there is in the country, unless it is Charlie King. I hope your men don’t think of letting out Charlie?”
+All eyes were now turned on Burton, who defiantly faced his accusers. He was evidently determined to brave out the charge made against him from Catalpa. His cheek grew red and pale by turns, and he failed to keep the serenity that he attempted.
 
-“Oh, no,” replied young Heaton, “they want him to stay, and he says that he’ll not only stay but will give in his share of the gate-money for the use of the club. Oh, Charlie’s clear grit, he is, and he’ll stand by the club,” said the young man, with friendly warmth, dashed with a little regret, perhaps, that family complications forbade him a similar sacrifice.
+“See him shake,” said “The Lily,” with bitter contempt. “Did any man ever shake like that when he was innocent. Oh, no, Bennie did not play a muffing game, this afternoon, for nothing!”
 
-The details of the bargain could not be settled at once. Mr. Heaton and his son were the representatives of a company of public-spirited citizens who were bent on getting up a good baseball club. They could only secure Larry’s promise to wait for terms from them before accepting any other engagement, and to give them some hint as to what compensation he should expect. This last, however, Larry resolutely declined to do; and, after some debate, young Heaton exclaimed, “Well, hang it all, Larry! What’s the use beating round the bush! I think our folks have made up their minds that they will give you a share of the gate-money, say one eighth, and a salary of a thousand dollars for the season. Does that strike you favorably?”
+“I tell you that’s a lie!” roared Ben, furious with rage. “Any man who says I threw the game is a slanderer and I’ll fight him. Any man would show feeling and shake, as you call it, Bill Van Orman, if accused of doing such a mean thing as selling out his club, and you know it.”
+
+More in sorrow than in anger, Captain Hiram ordered the boys to drop the matter for the present. It could not be determined, in the absence of specific testimony, what amount of truth would be found in the startling charge made against a member of the club. They must wait until they reached home, he said, before it would be worth while to take any steps in the matter. Meantime, he would advise (but not order) that the members of the club drop the business and say nothing about it, especially not to any outsider.
 
 ===Chinese===
-“你们代表新九人队提出的任何条件，我都愿意考虑，希顿先生，”拉里说，“要我从琼斯维尔队里举荐球员的话，我想替萨姆·莫里森和内迪·埃利斯说句好话。莫里森是我们的一垒手，内迪是全国数得着的投手，除了查利·金。你们的人没打算放走查利吧？”
+此刻所有的目光都转向伯顿，而他毫不畏缩地迎着指控他的人。他显然打定主意，要硬扛下这桩从卡塔帕传来的指控。他的脸颊一阵红一阵白，怎么也装不出他想装出的那份镇定。
 
-“哦，没有，”小希顿答道，“大伙儿都想留他，他自己也说了，不但留下，还把自己那份门票收入也让给俱乐部用。哦，查利是条真汉子，他会跟俱乐部共进退的。”年轻人说着，语气友好而热切，或许又掺着一丝遗憾——家门里的牵绊，让他做不出同样的牺牲。
+「瞧他抖的，」「百合」满含刻薄的轻蔑说道。「哪个清白无辜的人会抖成这样？哦，没错，本尼（Bennie）今天下午那通接球漏接，可不是白漏的！」
 
-条件的细节不是马上能敲定的。希顿先生父子是一群热心公益、一心要办起一支好棒球俱乐部的镇民的代表。他们只求拉里答应：在接下别的聘约之前，先等他们的条件；再给他透个口风，说他想要多少报酬。这后一条，拉里断然回绝了；推让了一阵，小希顿嚷道：“咳，见鬼，拉里！拐弯抹角有什么用！我想我们那几位已经打定主意，要分给你一份门票收入，就说是八分之一吧，外加一赛季一千美元的薪水。这个你觉得怎么样？”
+「我告诉你们，那是谎言！」本怒不可遏地咆哮。「谁说我打假球，谁就是造谣中伤，我要跟他干一架。换了任何人，被指控干出出卖自己俱乐部这种下作勾当时，都会动容发抖——照你们的说法——比尔·范奥曼，你自己心里也清楚。」
+
+海勒姆队长与其说是恼怒，不如说是痛心，他吩咐伙计们眼下暂且放下这件事。在缺乏具体证词的情况下，这桩加在俱乐部一名成员头上的惊人指控里有多少实情，还无从判定。他说，必须等回到家里，再着手处理此事才有意义。在此期间，他建议（但不是命令）俱乐部成员们放下这件事，对它只字不提，尤其不要对外人提起。
 
 ===Original===
-Larry’s eyes shone as he said, “It strikes me as being more than I am worth.”
+It was good advice that the captain gave, and the members of the club all followed it so far as speaking of the matter to outsiders was concerned. It was asking too much that they should not talk it over among themselves. By common consent, however, Ben Burton was avoided by all hands. He stood about the house until after supper, then, without leaving any word as to his intentions, he quietly disappeared and was seen no more.
 
-“Well, this is all informal and entirely between us, you know,” said Mr. Heaton. “You will keep the matter to yourself until we have reported to the rest of the committee, for there is a committee,” he added with a smile. And so the matter was concluded, and Larry, mounting his horse, with a cheery salutation to father and son standing in the mill-door, rode across the bridge into the November twilight, with a light heart.
+“What a wretched streak of luck!” murmured Larry Boyne to Neddie Ellis. “If that despatch had been sent to Al Heaton, or to Hiram at the ball grounds, all would have been well. We could have withdrawn Ben Burton and put Will Sprague, or Al Heaton, in his place, before the game began. Oh, why did Tom do such a foolish thing as to send the message here?”
 
-The next day, Lewis Morris rode over to Sugar Grove to expostulate with Larry. He had heard that the Heatons had offered Larry one thousand dollars and one-eighth of the gate-money. “Now,” said he to Larry, “I cannot play with the nine, next season, neither can Al Heaton, and the chances are that Will Sprague will drop out, too. Charlie King does not need any pay or any income from the playing to induce him to go. So he will not want any gate-money. Geo. Buckner says he will go along as an extra man, and he will take neither salary nor gate-money. If we get Sam Morrison and Neddie Ellis, we shall have to pay them gate-money at least. But there will be, according to my figuring, only seven out of ten to draw on the gate-money, for Hiram Porter, I am sure, will decline to take anything for his services.”
+“Tom is an idiot!” said Neddie, indignantly. “He’s a feather-head; always was, and always will be! Let’s look at that despatch again, captain.”
 
 ===Chinese===
-拉里的眼睛亮了起来，说：“我觉得这超出我的身价了。”
+队长的忠告很中肯，就不同外人谈论此事而言，俱乐部成员们都照办了。至于要他们彼此之间也绝不议论，那就强人所难了。不过大家心照不宣，人人都躲着本·伯顿。他在屋子内外挨到晚饭之后，随后没留下一句交代去向的话，便悄悄消失了，再没人见过他。
 
-“咳，这都还不算数，天知地知你知我知，你明白的，”希顿先生说。“等我们向委员会其余的人汇报之前，这事你自己先搁在心里——是有一个委员会的。”他笑着补了一句。事情就这样定了。拉里翻身上马，向站在磨坊门口的父子俩欢快地道了别，轻快地打桥上骑进十一月的暮色里去。
+「运气真是糟透了！」拉里·博因低声对内迪·埃利斯说。「要是那份电报送到了阿尔·希顿手里，或者送到球场交到海勒姆手上，一切都会安然无事。我们本可以在比赛开始前撤下本·伯顿，换威尔·斯普拉格（Will Sprague）或者阿尔·希顿顶他的位置。唉，汤姆干吗做这样的傻事，把电报发到这里来？」
 
-第二天，刘易斯·莫里斯骑马到舒格格罗夫来劝拉里。他听说希顿父子给拉里开了一千美元外加八分之一门票收入的价码。“你听我说，”他对拉里说，“下个赛季我打不成球，阿尔·希顿也打不成，威尔·斯普拉格多半也要退出。查利·金用不着什么报酬或打球收入来劝他入伙，所以他不会要门票分成。乔治·巴克纳说，他愿意当个替补跟着走，薪水门票一概不要。咱们要是把萨姆·莫里森和内迪·埃利斯弄来，至少得分他们门票收入。可按我的算法，十个人里头顶多七个人分门票，因为海勒姆·波特，我敢肯定，会分文不取。”
+「汤姆是个蠢货！」内迪愤愤地说。「他是个没脑子的轻浮家伙；从前是，以后也永远是！队长，咱们再看看那份电报。」
 
 ===Original===
-Larry expressed his entire satisfaction with the terms offered him by Mr. Heaton, on behalf of the new club. He was willing to do what he could, short of any great sacrifice, to make up a strong nine. He would take less salary, or less of the income of the club, if that were necessary to induce the best men to join it.
+Critical examination of the message showed that it was received in Chicago at half-past one o’clock. It had left Catalpa at half-past eleven o’clock in the forenoon.
 
-“That’s very good of you, Larry, old boy,” said Morris, heartily, “but you can’t afford to waste your summer playing baseball for nothing. I want them to take Bill Van Orman from the Dean County boys. How do you think he would do?”
+“Two hours to send that little message!” almost shrieked Neddie Ellis. “It’s that giddy, flirting girl that works the telegraph office in Catalpa! That’s what’s the matter with the message. Now you just remember that, boys.”
 
-“First-rate! First-rate!” cried Larry, with enthusiasm. “I do not think of another fellow on the river as good as he is as catcher, unless it is Al Heaton, and he is out of the question.”
+“Softly! softly! Neddie,” said Larry. “You mustn’t accuse the operator. Perhaps the line was down, or somebody else blundered. At any rate, the mischief is done. We’ll wait until we get home before we try to find out what it all means.”
 
 ===Chinese===
-拉里表示，希顿先生代表新俱乐部开的条件，他完全满意。只要不做出大牺牲，他愿意尽其所能帮着凑成一支强硬的九人队。若非如此不能请来最好的人手，他情愿少拿些薪水，或少分些俱乐部的收入。
+对电报仔细一查，发现它是下午一点半到达芝加哥的，而上午十一点半才从卡塔帕发出。
 
-“你真够意思，拉里，老伙计，”莫里斯衷心地说，“可你不能把一个夏天白白赔在打棒球上。我想让他们从迪安县的小伙子里把比尔·范奥曼要过来。你看他行不行？”
+「拍这么一条小电报竟用了两个钟头！」内迪·埃利斯几乎尖声叫了起来。「准是卡塔帕电报局那个轻浮爱调笑的丫头干的！电报就是坏在她手里。伙计们，你们可都给我记住这一条。」
 
-“一流！一流！”拉里起劲地喊道。“这条河上下，除了阿尔·希顿，我想不出还有谁的捕手功夫赶得上他，而阿尔已经不可能了。”
+「轻点儿！轻点儿！内迪。」拉里说。「可不能随口指摘报务员。也许是线路断了，也许是别人出了差错。无论如何，祸事已经铸成。咱们等回了家，再想法弄清这一切的来龙去脉。」
 
 ===Original===
-“Unless it is Larry Boyne,” said Morris, reproachfully. “You are a great sight better catcher than Bill Van Orman, and I should hope you would take that place if you were to go into the new Catalpa Nine.”
+“Aha!” cried “The Lily,” as if he had seen a sudden burst of light. “Now we know why Ben was late in the field. Don’t you remember he stole out after we had got through practicing, this noon, and was gone half an hour, or so? Where was he? Why, he looked as if he had been stealing sheep when he came back. I’ll tell you where he had been. He had been to the telegraph office on the corner below the grounds, telegraphing to some confederate in Catalpa.”
 
-Larry protested that he had watched Van Orman’s catching for two seasons, and had made up his mind that he was the best man in that position that could be got, now that Al Heaton was out of the field. Would Van Orman serve at all?
+“Smart boy, Bill; but why should he go to the next block below the grounds when there is an office in the building? And how could his telegram to his confederate, if he has one, get back here in Tom Selby’s message?”
 
-“Oh, yes,” replied Morris. “All of the Dean County boys are just wild to get into the new nine. They are willing to play for Catalpa, and they don’t care whether they are in their own nine or in a new one. They drop all thoughts of rivalry, so far as the future is concerned.”
+“That’s more than I know, Cap, but I should say that he wouldn’t dare to send any crooked message from the ball grounds, where he is known.”
+
+“There is good sense in that, Billy boy,” said Charlie King, who had joined the party while the discussion was going on. “There is plausibility in it, too, for I remember seeing Ben go into that office and make some inquiries, as we were going to the grounds, day before yesterday, to practice.”
 
 ===Chinese===
-“除非还有个拉里·博因，”莫里斯嗔怪道。“你当捕手比比尔·范奥曼强出一大截，你要是进新的卡塔帕九人队，我还指望你占那个位置呢。”
+「啊哈！」「百合」叫了起来，仿佛眼前豁然亮起一道光。「这下我们知道本为什么迟迟才上场了。你们不记得今天中午我们练完球后，他溜了出去，约莫去了半个钟头吗？他去哪儿了？嗐，他回来时那副模样，活像刚偷了羊。我来告诉你们他去了哪儿。他去了球场下面拐角处的电报局，给卡塔帕的某个同伙发电报去了。」
 
-拉里坚持说，范奥曼的捕球他看了两个赛季，早已有数：既然阿尔·希顿退出了球场，他就是能请到的那个位置上最好的人。范奥曼到底肯不肯来？
+「聪明的小伙子，比尔；可楼里就有电报局，他干吗还要跑到球场下面隔一个街区的地方去？再说，他当真有同伙的话，他发给同伙的电报，又怎么会兜回来落进汤姆·塞尔比的电文里？」
 
-“哦，肯，”莫里斯答道。“迪安县的小伙子们一个个都发疯似的想进新九人队。他们愿意为卡塔帕打球，不在乎是待在自家队里还是新队里。往后的日子长着呢，什么争强斗胜的心思，他们全撂下了。”
+「这我可就不知道了，队长；不过要我说，他不敢从球场那儿发任何见不得人的电报，那儿人人都认得他。」
+
+「这话很有道理，比尔小子。」查利·金说——讨论进行时他也加入了这一伙。「而且说得也像真有那么回事，因为我记得前天我们去球场练球的路上，看见本进过那家电报局，还打听了些什么。」
 
 ===Original===
-As Lewis Morris cantered back from his visit to Sugar Grove, he met Cyrus Ayres, driving homeward from town, his lumber-wagon making a great din as it rattled and rumbled over the rough, frozen road. The two young men exchanged greetings as they passed, and Cyrus call out to Lewis something which the noise of the wagon drowned; so, turning back, he said, “What was that you were saying about Bill Van Orman?”
+Meanwhile, Mr. Heaton was trying to comfort the young ladies in Judge Morris’s family, but his well-meant efforts were discouragingly received by the fair champions of the Catalpa club. Miss Alice was perfectly certain, she averred, that Ben Burton had purposely thrown the game. She had watched him narrowly, and had been, at times, half inclined to send down word to Mr. Boyne, or to the captain, rather (and this was said with a blush), that Burton was playing false. The players could not see it, but she could, and she knew him so well that she could not keep her eyes off him while he was playing, whether it was in the field, at the bat, or base-running.
 
-“Oh, I only said that Bill is to be catcher in the new nine. I was in Jase Elderkin’s store, just now, and he allowed that Bill would take anything the boys had a mind to give him. But Charlie King and Ben Burton said that Larry Boyne wouldn’t want to serve as catcher, if he did go into the new nine, and that Bill would be the next best man, and Larry would go on one of the bases. Say first base. How’s that, think ye?”
-
-“I don’t like it,” said Lewis, “but we’ll see what we shall see. I am willing, so far as I am concerned, to leave it all to Larry. He has got a level head, and don’t you forget it.”
+Later in the evening, Albert came in with two or three of the Catalpa men, bearing the doleful news from Tom Selby. “Didn’t I tell you so?” demanded Alice, with animation. “Didn’t I tell you, Larry Boyne, to beware of that young man?”
 
 ===Chinese===
-刘易斯·莫里斯从舒格格罗夫回来，小跑着马，路上遇见赛勒斯·艾尔斯（Cyrus Ayres）赶着车从镇上回家，运木料的大车在那条冻得坑坑洼洼的路上咣当咣当，响成一片。两个年轻人错车时互相打了招呼，赛勒斯冲刘易斯喊了句什么，全被大车的响动淹了；于是他回过头喊道：“你刚才说比尔·范奥曼什么来着？”
+与此同时，希顿先生正在安慰莫里斯法官家的几位年轻小姐，然而这番好心好意，在那几位卡塔帕俱乐部的漂亮女拥趸那里得到的回应却令人泄气。爱丽丝小姐一口咬定——她如是断言——本·伯顿是存心打的假球。她一直紧紧盯着他，有几次都半想传话下去给博因先生，或者不如说给队长（说这话时她红着脸），说伯顿打球不老实。球员们看不出来，她却看得出；她太了解他了，以至于他在场上打球时——无论防守、击球还是跑垒——她的眼睛就没法从他身上挪开。
 
-“哦，我就是说，比尔要在新九人队里当捕手。方才我在贾森·埃尔德金（Jase Elderkin）的铺子里，他说比尔这人，小伙子们想给什么他就拿什么。可查利·金和本·伯顿说，拉里·博因就算进了新九人队，也不会想干捕手，比尔就是下一号最好的人选，拉里去守个垒——比方说一垒。你看这样着怎么样？”
-
-“我不喜欢这样，”刘易斯说，“不过咱们走着瞧。就我而言，我愿意把这事全交给拉里。他脑袋清醒得很，你可别忘了这一点。”
+晚间迟些时候，阿尔伯特带着两三名卡塔帕队员进来，带来了汤姆·塞尔比那封令人沮丧的电讯。「我不是跟你们说过了吗？」爱丽丝兴冲冲地质问。「我不是跟你说过吗，拉里·博因，要提防那个年轻人？」
 
 ===Original===
-“Right you are,” responded Cyrus, as, giving the reins to his impatient team, he rattled noisily down the river road.
+“You did indeed, Miss Howell,” replied Larry, with mock dejection. “And we would have looked out for him, as you suggested, if we had had any tangible suspicion, or any proof whatsoever, that he was crooked. But how could we make a stand against one of our own number, merely on so vague a hint as that which we had?”
 
-As he passed Judge Howell’s handsome house, Lewis looked up and caught the glance of Miss Alice, who was sitting in the window-seat, curled up on a big cushion, and scribbling something that seemed to puzzle her very much. The girl wrote, rewrote, erased and wrote again. Finally she held her work, somewhat blurred and scratchy as it was, at arm’s length, and said in soliloquy,
+“If *I* were a member of the Catalpa club,” said the girl, with spirit, “I would not have so evil a young man as Ben Burton in it, evidence or no evidence.”
 
-“I really think that is the very best thing that could be done! But I wonder what I put that young Irishman’s name at the head of the list for?”
+“Miss Alice is right,” said Neddie Ellis, “I always did dislike Ben Burton, and I would have voted against him, if it had not been that he was such a good man at shortstop that I couldn’t think of putting my little prejudices against what seemed to be the good of the nine.”
 
 ===Chinese===
-“说得对，”赛勒斯应道，把缰绳交给等得不耐烦的马队，一路轰隆隆地顺河边的路去了。
+「你确实说过，豪厄尔小姐。」拉里装出一副垂头丧气的样子答道。「倘若我们当时有任何切实的怀疑，或任何一点证据，证明他手脚不干净，我们自然会同你建议的那样提防他。可我们手里只有那么一点含含糊糊的暗示，怎么好凭它跟自己队里的人过不去呢？」
 
-路过豪厄尔法官那座漂亮的宅子时，刘易斯抬头一望，正碰上爱丽丝小姐的目光。她坐在窗座上，蜷在一个大靠垫里，正涂写着什么把她难住了的东西。姑娘写了又写，改了又改，擦了再写。最后，她把那张已经涂得模糊潦草的纸拿到一臂远，自言自语道：
+「要是*我*是卡塔帕俱乐部的一员，」姑娘意气激昂地说，「我才不会让本·伯顿这么恶毒的年轻人留在队里，管它有没有证据。」
 
-“我真觉得这是再好不过的安排了！可我干吗把那个爱尔兰小伙子的名字放在单子头一名呢？”
+「爱丽丝小姐说得对。」内迪·埃利斯说。「我从来就不喜欢本·伯顿，我本会投票反对他入队的，要不是他守游击手守得实在太出色，我实在没法把自己那点小小的偏见，摆在看似关乎全队利益的天平上。」
 
 ===Original===
-With a faint pink tint suffusing her cheek, she drew a line through the name at the top of the page, wrote it at the bottom, and then laughed softly to herself. Just then Lewis Morris rode by, gallantly taking off his cap as he passed the house. If Mr. Lewis could have looked over Alice’s shoulder, he would have read this list of names:
+Once more it was agreed that it was useless to discuss the matter until the party had reached home, when the charges against Burton, and the evidence, if there were any, would be brought up in due form.
 
-- **S. Morrison**, L.F.
-
-- **Neddie Ellis**, C.F.
-
-- **Charlie King**, P.
-
-- **Hart Stirling**, 2nd B.
-
-- **John Brubaker**, R.F.
-
-- **Hiram Porter**, 1st B.
-
-- **Ben Burton**, S.S.
-
-- **Wm. Van Orman**, 3rd B.
-
-- **Lawrence Boyne**, Catcher
+By the time the players and their friends had embarked on the westbound train, next day, they had recovered somewhat their usual high spirits. The buoyancy of youth and the natural hopefulness of healthy young fellows like these came to their relief, and the gay, chattering party that took possession of one end of a railway car, that morning, could hardly have been compared with the depressed and angry knot of youngsters that had discussed defeat and treachery, the night before. If they had been sold out, they argued to themselves, and had still fairly held their own against the famed Calumets, what was not possible for the team when purged of an unworthy member?
 
 ===Chinese===
-一抹浅红浮上她的脸颊。她把页首的名字划掉，写到了最底下，然后自己轻轻笑了。恰在此时，刘易斯·莫里斯骑马经过，风度翩翩地摘帽向这座宅子致意。要是刘易斯先生能从爱丽丝肩后望上一眼，他就会看到这样一张名单：
+大家再次商定，在回到家乡之前讨论此事毫无用处；等到了家，对伯顿的指控，以及证据——如果有的话——自会按正当程序提出。
 
-- **萨姆·莫里森**，左野手
-
-- **内迪·埃利斯**，中外野手
-
-- **查利·金**，投手
-
-- **哈特·斯特林**，二垒手
-
-- **约翰·布鲁贝克**，右野手
-
-- **海勒姆·波特**，一垒手
-
-- **本·伯顿**，游击手
-
-- **威廉·范奥曼**，三垒手
-
-- **劳伦斯·博因**，捕手
+第二天，等到球员们和他们的朋友们登上西行的火车时，他们已多少恢复了平日的高昂兴致。青春的轻盈快活和这些健壮小伙子天生的乐观帮了他们的忙；那天早晨，这支欢声笑语、占了车厢一头的队伍，同前一天晚上那群议论着败绩与叛卖、又沮丧又愤怒的少年们相比，简直判若两队。他们心里盘算着：要是被人出卖了，还能同赫赫有名的卡柳梅特队拼个旗鼓相当，那么等清除掉一个不配留队的成员之后，这支队伍还有什么办不到的呢？
 
 ===Original===
-Alice concealed the paper in her pocket, as she saw her father drive up the road from the bridge. Then she took it out again with a pretty little air of determination, saying to herself. “My papa knows that I am so much interested in the new nine scheme, why shouldn’t I tell him that this is what I think about the reorganization?”
+So they neared home with hearts lightened of a grievous burden and were once more cheered with the reflection that they had achieved one notable victory, at least, since their departure for Chicago, although a defeat counterbalanced that triumph.
 
-So, when the Judge, that night, drew his motherless child to his knee, she brought to him the list of players which she had made out.
+And when the train drew up before the Catalpa depot, the returning adventurers were gladdened by the sight of innumerable flags flying over the town in the distance. They were to be received with congratulations, after all, not as humiliated captives.
 
-“Perhaps you will think it mannish in me, papa,” she said, “but I have made out a list of the players in the new Catalpa nine. I have a whim that this is about the way they will be placed.”
+“That is because we come home neck and neck, I s’pose,” said “The Lily,” as the notes of a brass band startled his ample ear.
+
+“It’s because we are not so badly off as we might be, Billy boy,” replied Larry Boyne.
 
 ===Chinese===
-看见父亲的车从桥那头沿路驶来，爱丽丝把纸藏进了口袋。随即她又把它掏了出来，带着一副可爱的小小的决断神气，对自己说：“爸爸知道我对新九人队的事这么上心，我为什么不告诉他，这就是我对重组的想法呢？”
+就这样，他们卸下心头一副沉重的负担，临近家门，一想到自出征芝加哥以来至少已赢得一场可观的胜利，便重新振奋起来——尽管一场败绩抵消了那份荣光。
 
-于是，当晚法官把没了娘的孩子搂到膝头时，她便把拟好的球员名单拿给了他。
+当火车停在卡塔帕站前，凯旋而归的冒险者远远望见镇上飘扬着的无数旗帜，不由得喜上心头。他们到底是要受人祝贺的，而不是作为蒙受羞辱的俘虏回来。
 
-“也许您会觉得我这份心思像个男孩子，爸爸，”她说，“可我把新卡塔帕九人队的球员名单拟出来了。我有个直觉，他们的位置差不多就会这么排。”
+「我猜，这是因为我们不分胜负地打平了回家。」「百合」说，铜管乐队的乐声惊动了他那对大耳朵。
+
+「这是因为我们的处境还不算糟到无可救药，比尔小子。」拉里·博因答道。
+
+## XV Mike Costigan’s Discovery / 第十五章 迈克·科斯蒂根的发现
 
 ===Original===
-The Judge took the crumpled and blurred paper, and running his eyes over it, said, “That is a good cast, as they say in the theaters, Alice; but don’t you think you are a little premature? The new nine is not yet formed, and until they begin to practice they can hardly tell where each player should be placed. I don’t pretend to know much about the game; not so much as my little daughter does, for example, but isn’t that about the way it strikes you?”
+Meantime, strange things had happened in Catalpa. The town was in a ferment on the morning of the great day when the Catalpa nine were to play their second game with the Calumets. The glory of the first day’s victory shone brightly to encourage the friends of the club as they loitered towards the telegraph office and clustered under the windows of the office of *The Leaf*, when the time for calling the game drew near.
 
-Alice admitted that her father was right. But she had given a great deal of thought to the matter. Everybody in the town was discussing this absorbing topic. And, out of all that she had heard, she had evolved this cast of characters, so to speak. Anticipating the story of the Catalpa nine a little, it may be said that Alice Howell’s list, although its features were known only to herself and her father, was adopted with two exceptions, Larry Boyne was chosen to the third base and Bill Van Orman took the position of catcher. But this was not done until far later in the winter, when the new nine was finally organized for the summer campaign.
+In the office of that influential sheet there was much commotion, as every printer at the case and every member of the slender editorial staff, even down to the young lady who wrote fashion articles out of the Chicago newspapers, was in some way interested in baseball. Those who were not members of a nine were in training, or were represented by men who were active players. Therefore, while the expectant crowd in the street below was hungry for news from the Diamond Field, the smaller convocation in the printing office above was even hungrier for the opportunity to hang out the banner of victory which all were sure would wave from the roof of *The Leaf* before the day was done.
+
+A few despatches, vague and dealing only in glittering generalities, as the editor said, were sent early by Albert Heaton and were duly bulletined by “The Leaflet,” as Mr. Downey’s office boy was generally called. There were many inquiries at the telegraph office for news, but “the lady operator,” with needless asperity, referred all applicants to the editor of *The Leaf*.
 
 ===Chinese===
-法官接过那张皱巴巴、涂得模糊的纸，目光扫了一遍，说：“阵容排得好，爱丽丝——用戏园子里的话说；不过你不觉得你有点操之过急吗？新九人队还没组建起来，不开始练球，谁也说不准每个球员该守哪个位置。我并不装作多懂这项运动；比方说，懂不过我的小女儿——可你不就是这么个看法吗？”
+与此同时，卡塔帕镇出了些怪事。在卡塔帕九人队与卡柳梅特队（Calumets）进行第二场比赛的那个大日子的早晨，全镇沸沸扬扬。开赛时刻临近，首日大捷的荣光熠熠生辉，鼓舞着俱乐部的朋友们，他们三三两两晃向电报局，聚在《叶报》（The Leaf）编辑部的窗下。
 
-爱丽丝承认父亲说得对。可这件事她已琢磨了很久。镇上人人都在议论这个抓人的话题。可以说，从她听来的一切当中，她排出了这套出场人物。这里不妨把卡塔帕九人队的故事稍稍往前透一点：爱丽丝·豪厄尔的这份名单，尽管只有她自己和父亲知道内容，后来几乎全被采纳，只有两处例外——拉里·博因被安排到了三垒，捕手的位置给了比尔·范奥曼。不过那是那年冬天晚得多的时候才定下的，那时新九人队为夏季赛季完成了最后的组建。
+这家有影响的大报馆里一片忙乱：排字机旁的每个印刷工、编辑部那几位为数不多的成员，甚至包括那位从芝加哥报纸上摘编写时装文章的年轻小姐，人人都有自己的棒球牵挂。不是九人队队员的，要么正在练球，要么有现役球员替他们撑着门面。因此，楼下街上望眼欲穿的人群渴望着来自内场的消息，楼上印务间里这一小群人的心情更是急切——他们巴不得马上把那面胜利的旗帜挂出去，人人都确信，不等今天天黑，这面旗就会在《叶报》的屋顶上飘扬。
+
+阿尔伯特·希顿一早发回了几封电报，用那位编辑的话说，含含糊糊，净是些闪闪发光的空话，由人称“小叶子”（The Leaflet）的唐尼先生（Mr. Downey）办公室的小听差按时张贴了出来。电报局里有许多人来打听消息，可“女报务员”没好气地把来问的人一概打发去找《叶报》的编辑。
+
+===Original===
+Mike Costigan, the telegraph messenger, and Hank Jackson, the ex-champion of the Dean County Nine, were the greatest trials which the long-suffering lady at the telegraph desk had to endure. Mike had put his whole soul, which was large for his small body, into the baseball championship, and he was ready to weep if the Catalpas should not return with what he called “the skelps of them Chicago fellers” at their belts. As for Hank, he pretended to be in momentary expectation of a telegraphic despatch. As early as nine o’clock in the morning, he had begun to haunt the telegraph office and demand a message that did not come. Mike was sure that Jackson would have early news from the seat of war, and, wisely fearing Hank’s heavy hand and rough tongue, he followed him at a respectful distance, waiting to hear something to encourage his fond hopes of the Catalpa club.
+
+The lad had been hurrying out with a message to Heaton’s flouring mills, and he bounced up the stairs of the telegraph office, three at a time, and flew into the room where the hard-worked operator was rattling at the instrument. A swift look from Mike took in the whole situation. Henry Jackson was seated on a bench in a corner of the office, with his back to the door, puzzling over a little book and a telegraphic despatch. He inspected the pages of the book, then scanned the message, and then, licking the end of a lead-pencil, wrote something on the paper containing the despatch.
+
+“Here, hurry with this message, Mike,” said the lady in the office, “and be quick about it; you are always loitering about the corner when you are wanted.”
+
+===Chinese===
+电报局的送报童迈克·科斯蒂根（Mike Costigan）和迪安县九人队的前王牌汉克·杰克逊（Hank Jackson），是电报台前那位长期忍气吞声的女报务员最难忍受的两大磨难。迈克把他那颗相对于小身板来说过于庞大的灵魂整个儿押在了棒球冠军赛上，卡塔帕队要是没能带着他所谓的“那些芝加哥佬的头皮”凯旋，他随时都哭得出来。至于汉克，他装出一副随时会有一封电报送达的样子。早晨九点刚过，他就开始泡在电报局里，催问一封迟迟不来的电报。迈克断定杰克逊准会早早得到前线的战报，又机灵地怕汉克那沉重的巴掌和刻薄的舌头，便隔着一段恭敬的距离跟着他，盼着听到点什么，好给他对卡塔帕俱乐部的痴心指望添一把火。
+
+这小伙子刚给希顿家磨坊送完一封电报回来，一蹦三级地蹿上电报局的楼梯，飞进那间屋子——操劳过度的女报务员正在电键前嗒嗒地忙活着。迈克眼风一扫，全局在握。亨利·杰克逊坐在电报局角落一条长凳上，背对着门，对着一本小书和一封电报苦苦琢磨。他翻看那书页，又扫一眼电文，然后舔了舔铅笔头，在写着电报的纸上写了点什么。
+
+“喂，赶紧把这封电报送出去，迈克，”屋里的女士说，“手脚麻利点儿；一叫你，你就总在墙角那儿磨蹭。”
+
+===Original===
+Almost wild at being sent out before he could get an opportunity to extract a bit of news from Hank Jackson, Mike flew out on his errand, astonished the receiver of the message by telling him to hurry up with his signature, and then went back to the office on the wings of the wind. Alas! when Mike reentered the room, breathless and hot, Hank had departed without leaving any trace of the quality of the news that he might have received. No, not quite so bad as that, thought Mike, as he ruefully surveyed the empty bench, for there in a corner, tossed under the bench on which Henry had been sitting, was a wad of crumpled paper which the boy’s experienced eyes told him was from the telegraph company’s stores of stationery.
+
+Pouncing upon the ragged ball with the hunger of a small boy in pursuit of information concerning a baseball match, Mike drew forth a “receiving blank,” torn and crumpled, on which was written an incomprehensible message. Kneeling on the floor, his stubby hands shaking with excitement, Mike smoothed out the torn despatch, joining the two larger fragments so as to get the meaning of the words. And this, after some botheration, was what was revealed to Mike’s distended eyes:﻿—
+
+“Gosh all hemlock!” this was Mike’s extreme of profanity, “if Ben Burton hasn’t gone and sold the game!” The lad, who was shrewd beyond his years, carefully put the pieces of paper inside of his jacket, buttoned it up tightly, and, after ascertaining that no message was coming over the wires, and that he might decamp without fear, bolted out of the office, threw himself downstairs, and darted into Dr. Selby’s shop like a shot.
+
+===Chinese===
+还没来得及从汉克·杰克逊嘴里抠出一点消息就被支了出去，迈克差点儿没疯；他飞奔出去办事，催收报人赶紧签字，签得人家一愣一愣的，随后脚底生风地赶回电报局。唉！等迈克气喘吁吁、满头大汗地重新跨进屋门，汉克早已走了，没留下半点线索说明他可能收到的消息是好是坏。不过，也没有那么糟——迈克懊恼地打量着空长凳时想道——因为就在角落里，亨利坐过的那条长凳底下，扔着一团揉皱的纸，这孩子老练的眼睛一看便知，那是电报公司的信笺。
+
+迈克怀着一个小男孩追查棒球赛消息的饥饿劲儿扑向那团破纸，抽出一张撕破揉皱的“收报纸”，上面写着一段叫人看不懂的电文。他跪在地板上，胖乎乎的小手激动得发抖，把撕破的电报抚平，将两片较大的碎片拼在一起，好弄清那些字的意思。费了一番周折之后，映入迈克瞪圆的双眼的是这样一封电文：——
+
+“天老爷哟！”——这是迈克骂人骂到顶格的话——“本·伯顿这小子居然把比赛给卖啦！”这孩子机灵得远超他的年纪，他把碎纸片小心地塞进外套里，把扣子扣得严严实实，又确认电线上没有新电报进来、自己可以放心开溜，便冲出电报局，三级并作一级滚下楼梯，一溜烟射进了塞尔比医生的铺子。
+
+===Original===
+“Here! here! Tom,” he gasped, almost beside himself with anxiety and alarm. “Ben Burton’s goin’ to sell the game! Leastways, here’s somethin’ crooked! Look at it!”
+
+Thomas, who was keeping shop while his father was absent for a moment, took the paper, with a puzzled look at Mike, then spreading it out on the counter, scrutinized it carefully, and, as he felt a cold chill running down his back at the revelation of an unsuspected rascality, he smote the walnut plank of the counter and cried, “By ginger!” This was Tom’s extreme of profanity.
+
+“Where did you get this?” he demanded of the excited Mike.
+
+===Chinese===
+“喂！喂！汤姆（Tom），”他喘着气喊道，又急又怕，几乎乱了方寸。“本·伯顿要把比赛卖啦！至少，这里有鬼！你瞧！”
+
+汤姆（Thomas）正趁父亲走开一会儿看着铺子，接过纸，狐疑地看了迈克一眼，把它摊在柜台上细细察看；当一桩始料未及的无耻勾当昭然眼前，他觉得一股寒气顺着脊梁骨往下淌，一巴掌拍在胡桃木的柜台板上，喊了声：“我的天！”——这是汤姆骂人骂到顶格的话。
+
+“你这是从哪儿弄来的？”他质问激动不已的迈克。
+
+===Original===
+“In the office, under the bench there by the stove, where Hank throwed it. I seen him readin’ it, and then lookin’ into a little book﻿—one of them books that has the meanin’ of words into ’em.”
+
+“Dictionary?” suggested Tom.
+
+“Yes, dictionary, that’s what it is. And he’d get a word outen that, then put it down. I had to get out on a message to ’Squire Dewey, and when I got back he was gone; but I got the message. Don’t you think it’s crooked?”
+
+===Chinese===
+“在电报局，炉子边那条长凳底下，汉克扔的。俺瞅见他念这个，又翻一本小书——就是那种写着字是啥意思的书。”
+
+“字典？”汤姆提示道。
+
+“对，字典，就是那玩意儿。他从里头抠出一个词，就记下来。俺那会儿得给迪尤老爷（'Squire Dewey）送电报，回来他就不见影儿了；可俺把电报弄到手了。你说这里头是不是有鬼？”
+
+===Original===
+“Of course I do; and be sure you don’t let on to a living soul what you have seen. We’ll circumvent him yet.”
+
+Mike rushed back to his post, sober with a sense of the important secret that he carried under his ragged jacket.
+
+As soon as Dr. Selby returned, Tom laid the matter before him. The old gentleman was astounded and grieved. No time was to be lost. Tom must hasten to the telegraph office and send a warning message to Captain Hiram Porter. The lad hurried away, stopping on the sidewalk below the office long enough to note Hank Jackson offering “two to one,” as he phrased it, against the Catalpas. The despatch was sent and Tom sauntered back, half-tempted to take up one of the offers of the presumptuous and boastful Hank; but he refrained. He knew that the game of the conspirators had been circumvented. It would be his day’s delight to stand by and see the dishonest scheme recoil upon the heads of its promoters.
+
+===Chinese===
+“我当然觉得有鬼；还有，你看见的事，千万别对任何活人露半个字。咱们总有法子挫败他。”
+
+迈克飞奔回自己的岗位，破外套底下揣着这么重大的秘密，人都变得庄重起来。
+
+塞尔比医生一回来，汤姆就把这件事摆到了他面前。老先生大为震惊，痛心不已。这事一刻也耽搁不得。汤姆必须赶紧去电报局，给海勒姆·波特队长发一封警示电报。小伙子匆匆走了，在电报局楼下的便道上稍停了片刻，正好听见汉克·杰克逊正按他的说法开“二赔一”的盘口，赌卡塔帕队输。电报发出后，汤姆缓步往回走，一时动了心，想接一手那个狂妄自大、满嘴大话的汉克开的盘；但他忍住了。他知道，密谋者的把戏已经被挫败。站在一旁，眼看这无耻的算计反过来砸在策划者自己的脑袋上，将是他这一天最大的乐事。
+
+===Original===
+But as the day wore on and despatches from the ball ground (at first favorable and conclusive proof to the Selbys that they had nipped the conspiracy in the bud) grew more and more discouraging, Tom became desperate; he longed for wings that he might fly to Chicago and reveal the depth of infamy into which one of the club had fallen. Later in the day, when defeat seemed certain, yielding to the boy’s importunities, Dr. Selby sent a message to Albert Heaton, in care of Judge Morris.
+
+“Where did you send Hiram’s despatch to?” he asked of Tom, suddenly, as if a new suspicion crossed his mind.
+
+“To the Lavalette House, of course. They all stop there!”
+
+“Oh, you idiot!” groaned his father. “They had gone to the ball ground before your despatch could reach Chicago!”
+
+===Chinese===
+可是随着时间推移，球场那边发来的电报（起初很有利，让塞尔比父子确信他们已把阴谋掐死在了萌芽里）越来越叫人泄气，汤姆急得走投无路；他恨不得长出翅膀飞到芝加哥去，揭露俱乐部里一名队员堕入的不知廉耻的深渊。当天晚些时候，败局似乎已定，塞尔比医生拗不过儿子的死缠硬磨，给阿尔伯特·希顿发了一封电报，请莫里斯法官（Judge Morris）转交。
+
+“你把给海勒姆的电报发到哪儿了？”他突然问汤姆，仿佛一个新的疑念掠过心头。
+
+“当然是拉瓦莱特旅馆（Lavalette House）。他们都住那儿！”
+
+“哦，你这个笨蛋！”他父亲呻吟道。“你的电报还没到芝加哥，人家早就去球场了！”
 
 ## XVI The Conspiracy Laid Open / 第十六章 阴谋大白
 
@@ -3343,3 +3077,269 @@ The good lady surrendered. What Judge Howell thought and said seemed to her like
 用阿尔伯特·希顿顶替渎职的本·伯顿，也不是没经过一番争斗。他母亲坚信棒球不是贵族运动，任凭丈夫和儿子怎么劝都不松口；直到有一天，豪厄尔法官在街上偶然遇见她，耍了个心眼儿对她说，他真希望自己也有个够个子打棒球的儿子，这才把她争取了过来。法官确信，打败全州王牌棒球俱乐部的荣誉与光彩，这回非卡塔帕九人队莫属。到那一天，将是卡塔帕盛大的日子。
 
 这位好心的太太投降了。豪厄尔法官所想所说，在她听来就像社会与道德层面的法律和福音。阿尔伯特欢天喜地地得到了随九人队打球的许可——“就这一次。”
+
+## XVII A Famous Victory / XVII 一场著名的胜利
+
+===Original===
+It was a great day for baseball when the far-famed Calumet club came to Catalpa to play the home nine. The visitors arrived by the evening train and were met at the station by the greater part of the Catalpa club, who escorted their friends to the hotel in which quarters had been engaged. To say that the strangers were objects of curiosity to the youths and lassies of the town would only faintly describe the enthusiasm with which they were received by the people of Catalpa. The morrow was to witness the final game of the struggle, already made sufficiently notable by the narrowness of the margin left for the two contestants, and by the notoriety given to it by the treachery of Ben Burton, now town-talk, but (thanks to the discretion of the players) not known outside of Catalpa.
+
+So high ran the excitement that there were many sleepless youngsters in Catalpa, that night, although the seasoned veterans who were the actors in the drama slept as soundly as though the next day would not dawn, big with the fate of rival baseball clubs. Tom Selby, as his father reported, arose at frequent intervals through the night, looked out on the cloudless sky across which the harvest moon was riding, and went back to his bed with a deep-drawn sigh of satisfaction at the prospect of another fine day for the great match.
+
+It was a beautiful day that lighted up the valley of Stone River; and the mellow October sun flooded the scene with splendor, when the crowds began to flow towards the Agricultural Fair Grounds, now refurbished with great care, and decorated with every available bit of bunting in the place. An enormous throng greeted the sight of the players as they entered the enclosure and made their way directly to the officers’ old rooms, now set apart for the use of the members of the two nines. Special trains had been run on the two railroads entering the town, and from the country round about came long lines of farm-wagons filled with rustic belles and beaux, stalwart young fellows from the rural districts, elder people from outlying villages, and small boys who had heard from afar the news of the great event that was about to happen, and had trudged into town from distant homes, carrying their frugal luncheons with them﻿—all bound to see the sport.
+
+===Chinese===
+声名远播的卡柳梅特俱乐部（Calumet club）来到卡塔帕（Catalpa），与本地九人队交锋，这对棒球而言是个盛大的日子。客队乘傍晚的火车抵达，卡塔帕俱乐部的大部人马到车站迎接，把这些朋友护送到早已订好房间的旅馆。若说这些外乡人不过是镇上少男少女们好奇的对象，那还远远不足以形容卡塔帕人迎接他们的热情。翌日将见证这场较量的最后一战——留给两支参赛队伍的余地已如此之窄，加之本·伯顿（Ben Burton）的叛卖行径又为它平添了恶名，此事早已成了镇上街谈巷议的话题，只是（多亏球员们口风紧）还没有传出卡塔帕之外。
+
+当晚，群情激动之下，卡塔帕有许多孩子兴奋得睡不着觉；而那些久经沙场、真正登台唱主角的老将们却睡得香甜，仿佛明天根本不会到来——尽管那个日子满载着两家敌对棒球俱乐部的命运。据汤姆·塞尔比（Tom Selby）的父亲说，汤姆夜里屡屡起身，望着万里无云的夜空和空中高悬的收获月，然后回到床上，深深舒一口气，为大赛又将迎来一个大晴天而心满意足。
+
+照亮斯通河（Stone River）山谷的，是一个大好的晴天；十月醇美的阳光把满目景象洒照得灿烂辉煌，人群开始朝农业博览会场地涌去——场地如今已被精心修葺一新，镇上找得到的小旗子全被拿来做了装点。球员们走进围场、径直前往场地职员们的旧屋（如今辟作两支九人队队员的专用房间）时，一大群人迎着他们的身影张望。进出本镇的两条铁路都加开了专列，四乡则驶来一长列一长列的农用马车，车上坐满乡下的俊俏姑娘和小伙子、乡间来的结实青年、周边村庄的长者，还有那些从老远听说了即将举行的盛事、揣着简便的午饭从遥远的家中一路步行进镇的小男孩们——全都一心要来看这场比赛。
+
+===Original===
+There was Judge Howell’s carriage, you may be sure, with the Judge, his pretty daughter, and his prim sister, eager for the sight, even Miss Anstress grimly admitting, as if under great mental pressure, that she did hope that the Catalpas would beat and so have done with what she thought a long and very unnecessary contest for the championship of the State. There, too, was old Rough and Ready, alert and spry as a lad of nineteen, making himself very busy trimming the flags, inspecting the grounds, and running of errands for the players, conscious that but for him the game could not go on. There was a great and tumultuous cheer when the two nines, clad in their uniforms, finally emerged from the unpainted little buildings near the judges’ stand in which they had made ready for the game. Hank Jackson, with what some thought was unparalleled impudence, under the circumstances, but which may have been prompted by a spasm of repentance, stood up on his seat and proposed “three rousing cheers for the Catalpa nine” as that famous organization filed into the Diamond Field. Whereupon, Mr. Heaton, fixing his fond paternal eye on his son, now wearing the uniform of the home club, waved his tall hat and asked for three cheers for the visitors, and these were given with a will.
+
+===Chinese===
+你尽可以相信，豪厄尔法官（Judge Howell）的马车也到了，车上坐着法官、他漂亮的女儿和他古板拘谨的妹妹，都一心想看这场比赛；就连安斯特丽丝小姐（Miss Anstress）也板着脸承认——仿佛承受着巨大的思想压力——她确实希望卡塔帕队能赢，好早点结束这场在她看来旷日持久且大可不必的州冠军争夺战。「老硬汉」（Rough and Ready）也在那儿，机敏矫健得像个十九岁的小伙子，忙不迭地修整旗子、检查场地、替球员们跑腿，深信若没有他，这比赛就办不成。当两支九人队身穿队服、终于从裁判台旁那几间未上漆的小屋里走出时（他们就是在那儿更衣备赛的），场中爆发出一阵惊天动地的欢呼。汉克·杰克逊（Hank Jackson）站到座位上，提议「为卡塔帕九人队三呼喝彩」——在那样的情形下，有人觉得这脸皮厚得无以复加，不过这也可能是一时悔悟使然——此时那支赫赫有名的队伍正鱼贯步入内场。紧接着，希顿先生（Mr. Heaton）把他慈父般的目光落在身穿主队队服的儿子身上，挥起那顶大礼帽，请众人为客队三呼喝彩，大家也痛痛快快地喊了三嗓子。
+
+===Original===
+“Ah!” sighed Alice, as the Catalpas lost the toss and went to the bat at the direction of their antagonists, “that is a bad sign; but I have made up my mind not to notice any more signs, good, bad, or indifferent.”
+
+“A sensible conclusion, child,” said the aunt. “I have heard that baseball players are as superstitious as sailors, and that is one reason why I think that the game must be debasing to the morals of the players.”
+
+Alice laughed loud and long at this, and even the Judge relaxed his face into a smile as he heard the sage observation of the elderly lady before him.
+
+“Pay attention, Alice,” said her friend Ida, “there goes that handsome Larry to the bat!”
+
+===Chinese===
+「啊！」卡塔帕队掷币猜输、按对方的裁定率先上场击球时，爱丽丝（Alice）叹道，「这是个凶兆；不过我已下定决心，什么兆头都不再理会了，管它是吉是凶还是不好不坏。」
+
+「这才是明理的结论，孩子。」姑母说。「我听说棒球球员跟水手一样迷信，这也是我认为这项比赛必然败坏球员道德的原因之一。」
+
+爱丽丝听了大笑不止，就连法官听见眼前这位老太太的高论，绷着的脸也松开成了微笑。
+
+「留神，爱丽丝。」她的朋友艾达（Ida）说，「那位英俊的拉里（Larry）上场击球了！」
+
+===Original===
+But it was needless to direct attention to the player. Every eye was fixed on the favorite as he lifted his bat jauntily and took his position with a knowing smile to Sam Morse, the Calumets’ pitcher, as if in recognition of their former contests. But Larry, and Sam Morrison, who succeeded him, failed to hit the ball safely. And Neddie Ellis, who came next to the bat, secured his base only by an error on the part of Captain Ayres, at first base. There was then a chance for the Catalpas to score, but this was destroyed by Charlie King’s going out on a fly. Equally unsuccessful were the Calumets, who now came to the bat with high hopes. Darius Ayres hit a fly to John Brubaker, in the right field, and that vigorous young man neatly captured the ball amid the plaudits of his fellow townsmen, who were plainly glad of the least occasion for hilarity. Sam Morse was retired at first base, and John Handy hit a skyscraper to Neddie Ellis, ending the first inning without a run.
+
+===Chinese===
+不过，根本用不着提醒大家去注意这位球员。这位众人的宠儿轻快地举起球棒，朝卡柳梅特队的投手萨姆·莫尔斯（Sam Morse）会心一笑，摆好了击球姿势，仿佛在追认两人昔日交锋的旧谊，此时全场每一双眼睛都盯在他身上。然而拉里，以及随后上场的萨姆·莫里森（Sam Morrison），都没能击出安全的安打。再接下来上场的内迪·埃利斯（Neddie Ellis），也只是靠一垒的艾尔斯队长（Captain Ayres）一次失误才上了垒。这时卡塔帕队本有得分之机，却因查利·金（Charlie King）击出高飞球被接杀而化为泡影。卡柳梅特队满怀希望上场击球，同样一无所获。达赖厄斯·艾尔斯（Darius Ayres）击出一记高飞球飞向右野的约翰·布鲁贝克（John Brubaker），这位精壮的小伙子利落地把球接住，赢得同城乡亲们的喝彩——他们显然巴不得有个由头热闹一番。萨姆·莫尔斯被杀出局于一垒，约翰·汉迪（John Handy）朝内迪·埃利斯击出一记冲天高球，第一局就此结束，双方均无一分。
+
+===Original===
+Again both clubs, watching each other with rigid scrutiny, failed to score a run. Each of the nines played a model fielding game and the result was that not a player reached first base in safety. For the Catalpas, Hart Stirling struck out; John Brubaker hit a slow ball to Jamie Kennedy who fielded him out at first base, and Hiram Porter went out on a fly to James McWilliams.
+
+The Calumets were retired with equal precision and celerity, Rob Peabody being thrown out at first base by Albert Heaton, Tom Shoff meeting his fate at the same point at the hands of Hart Stirling, while Glenn Otto failed to hit the ball, although he made three mighty strokes at it.
+
+The third inning began without a run to the credit of either club, and it ended in like manner. The Catalpas went to work with a will that promised to achieve something for their success, but they were forced to yield to the strong fielding game played by the visitors. Al Heaton made his first appearance at the bat, and a little rustle of applause ran around the crowded seats as he stepped lightly to his position. He had been “a little shaky,” as he expressed it confidentially to his friend Larry, but the welcome he received from the spectators gave him a bracing of the muscles, and he hit a hard ball to the right field, where it was captured neatly by Rob Peabody. “The Lily” next tried his best to hit the ball, but he could not send it out of the diamond, and, as Deputy Sheriff Wheeler remarked, “he died at first base.” Larry Boyne fared no better than his predecessors, as he hit up a very easy fly which fell to the lot of Shoff. It was the work of a few minutes to dispose of the Calumets. Jamie Kennedy struck out; Charlie Webb was retired at first base, after hitting a hot ball to Hart Stirling, and McWilliams went down before the deceptive curves of the Catalpas’ pitcher.
+
+===Chinese===
+第二局，两队依旧以严苛的目光互相盯防，谁也没能得分。两支九人队的防守都堪称模范，结果竟没有一个球员能安全踏上一垒。卡塔帕队这边，哈特·斯特林（Hart Stirling）三振出局；约翰·布鲁贝克击出一记慢速地滚球，被杰米·肯尼迪（Jamie Kennedy）接起传杀于一垒；海勒姆·波特（Hiram Porter）击出高飞球，被詹姆斯·麦克威廉斯（James McWilliams）接杀出局。
+
+卡柳梅特队也同样精准利落地被解决掉：罗布·皮博迪（Rob Peabody）被阿尔伯特·希顿（Albert Heaton）传杀于一垒，汤姆·肖夫（Tom Shoff）在同一地点栽在哈特·斯特林手里，格伦·奥托（Glenn Otto）虽然挥了三记猛棒，却连球都没碰着。
+
+第三局开始时双方账上都没有一分，结束时也是如此。卡塔帕队鼓足干劲上场，一副要为胜利干出一番名堂的架势，却被客队坚固的防守逼得无从施展。阿尔·希顿（Al Heaton）头一回上场击球，当他轻快地走向自己的位置时，拥挤的看台四周响起一阵细碎的掌声。他曾私下对朋友拉里说自己「有点发怵」，但观众给他的欢迎使他浑身筋骨为之一振，他击出一记又急又猛的球飞向右野，被罗布·皮博迪利落地接住。「百合」（The Lily）接着奋力挥棒，却无法把球打出内场，正如惠勒副治安官（Deputy Sheriff Wheeler）所说，「他死在一垒上」。拉里·博因（Larry Boyne）也不比前几位走运，他击出一记极易接杀的高飞球，落进了肖夫的手心。打发卡柳梅特队出场只花了几分钟工夫：杰米·肯尼迪三振出局；查利·韦伯（Charlie Webb）击出一记烫手的急球飞向哈特·斯特林后，被杀出局于一垒；麦克威廉斯则败倒在卡塔帕队投手变幻莫测的弧线球下。
+
+===Original===
+“Three innings and not a run yet!” was the exclamation of Miss Ida Boardman. “Why, both clubs seem to be watching each other as a cat would watch a mouse! I wonder if either will score a run in this game? If they don’t, I shall feel as if my time was wasted, shan’t you, Alice?”
+
+But Miss Alice, with a demure glance at her aunt, who beheld the field with a listless manner, declared that the playing was simply splendid, and she pitied anybody who could not appreciate the wonderful fielding of the two clubs. She wished victory for the home nine; but she could not withhold her generous praise for the fine playing of the visitors.
+
+===Chinese===
+「三局了，还一分没得！」艾达·博德曼小姐（Miss Ida Boardman）叫了起来。「哎呀，这两支队简直像猫盯着耗子似的互相盯着！我倒要看看，这场球里还有没有人能得上一分？要是再不得分，我就觉得我这工夫算白费了，你不觉得吗，爱丽丝？」
+
+爱丽丝小姐却端庄地瞥了一眼懒洋洋望着球场的姑母，宣称这场球打得实在精彩，谁要是不懂得欣赏两队出神入化的防守，她真要替那人惋惜。她盼着主队获胜，但对客队的漂亮球艺，她也毫不吝惜慷慨的赞美。
+
+===Original===
+When Sam Morrison went to the bat for the Catalpas, there was on his face a look of determination that indicated mischief, as his admirers said among themselves. “The Lily” said, “It is high time that something was done, and we must be the first to send a man across the plate.” Sam hit a difficult grounder to Handy, who allowed the base runner to reach the first bag in safety, by making a poor throw to Ayres, after accomplishing a first-rate stop, at third base. Neddie Ellis made his first base hit of the game, and this advanced Morrison to third base.
+
+The next two strikers, Charlie King and Hart Stirling, threw a gloom over the spirits of the Catalpas and their allies sitting in rapt silence in the benches around, by going out at first base. As John Brubaker, the redoubtable, handled his bat in this inning, the attention of the spectators was fixed on him when he took his position. The eyes of Sam Morrison and Neddie Ellis were also riveted on John; the former was on third base, and Neddie had succeeded in reaching the second bag in safety. Anxiously did they wait to be sent around homewards. John hit a ball over the head of Tom Shoff which secured him two bases and his club the same number of runs, as Morrison and Neddie finished the circuit of the bases on this timely hit of the right fielder of the home nine. A great roar of applause went up from the assemblage, and the moisture gathered in the eyes of some of the more impressionable of the fair ones among the spectators. It was an auspicious moment for the Catalpas. The spirits of the onlookers were slightly dampened, however, by Captain Hiram’s being put out, which ended this half of the inning.
+
+===Chinese===
+轮到萨姆·莫里森为卡塔帕队上场击球时，他脸上那副坚决的神色透着一股不怀好意——他的崇拜者们私下这么议论。「百合」说：「早该有点动静了，送人踏过本垒的必须是我们先来。」萨姆朝汉迪击出一记刁钻的地滚球，汉迪在三垒边完成了一次一流的扑接，随后传给艾尔斯的球却失了准头，让跑垒员安然踏上一垒。内迪·埃利斯击出本场自己的第一支安打，把莫里森送上了三垒。
+
+接下来的两名击球员查利·金和哈特·斯特林双双被杀于一垒，让卡塔帕队以及屏息默坐在四周看台上的拥护者们心头一沉。轮到威名赫赫的约翰·布鲁贝克在本局执棒时，他一站上击球位置，观众的目光便都聚在他身上。萨姆·莫里森和内迪·埃利斯的眼睛也紧盯着约翰：前者在三垒上，内迪也已安然上到二垒。两人焦灼地等着被送绕垒回本。约翰击出一记越过汤姆·肖夫头顶的球，为自己挣得两个垒，也为俱乐部挣得同样数目的两分——随着主队右野手这记及时安打，莫里森和内迪一口气跑完了绕垒全程。全场爆发出雷鸣般的掌声，观众中几位心软易感的女士眼里都湿润了。这对卡塔帕队是个吉利的时刻。不过，海勒姆队长的被封杀出局让旁观者的兴致稍稍受挫，这半局也随之结束。
+
+===Original===
+Nor was the scoring of runs to be confined to one club. The Calumets, in their half of the inning, also “broke the ice,” as Rob Peabody expressed it to Shoff. Captain Darius hit the first ball pitched and it yielded him a base hit. Sam Morse struck up an easy fly which fell before the skillful fielding of Sam Morrison. Next to the bat came John Handy, who imitated the example of John Brubaker, sending home his captain on a two-base hit. Rob Peabody took his base on called balls, but was put out by a neat double play. Tom Shoff hit a ball to Al Heaton who threw it to Stirling, who put out Peabody and then threw it to first base in time to head off Thomas; and the fourth inning was closed with the Catalpas two to one for their competitors. Whereat there was a thundering round of applause from the partial spectators.
+
+Inspired by this token of their success, the sons of Catalpa went cheerily to the bat and began what proved to be a fruitless attempt to increase the lead of their club. Albert Heaton, their first striker, made a base hit and reached second base on a bad throw by Charlie Webb, but he was left there, as “The Lily,” Larry Boyne, and Sam Morrison were all retired at first base. Here the Calumets played a first-rate game and ran the bases in fine style, taking advantage of two errors committed by their opponents, which allowed them to score the single run needed to put them on even terms. Glenn Otto, the first striker, went out on a fly to Larry Boyne. The next man to the bat was Jamie Kennedy, who hit a line ball to Sam Morrison, who fumbled it and allowed the base runner to reach the first bag safely. Kennedy then succeeded in reaching the second base by a passed ball, and was sent across the home plate by Charlie Webb, who struck the ball for a base hit. McWilliams went out on a foul fly to “The Lily,” and Darius Ayres ended the inning, being fielded out at first base.
+
+===Chinese===
+得分也不独归一队。卡柳梅特队在自己的半局里同样「打破了坚冰」——罗布·皮博迪对肖夫如此形容。达赖厄斯队长击中投来的头一记球，得了一支安打。萨姆·莫尔斯击出一记轻易的高飞球，落进萨姆·莫里森娴熟的防守之手。接下来上场击球的是约翰·汉迪，他效法约翰·布鲁贝克的榜样，以一支二垒安打把队长送回了本垒。罗布·皮博迪靠坏球保送上了一垒，却在一记干净利落的双杀中被杀出局。汤姆·肖夫把球击向阿尔·希顿，希顿传给斯特林，斯特林封杀皮博迪，随即又及时把球传往一垒，赶在托马斯之前把他堵杀出局；第四局就此结束，卡塔帕队两分，对手一分。偏袒主队的观众闻声爆出一阵雷霆般的掌声。
+
+受这一成功之兆的鼓舞，卡塔帕的子弟们欢欢喜喜地执棒上阵，开始了一番为本队扩大领先的尝试，结果却证明是徒劳。他们的第一位击球员阿尔伯特·希顿击出安打，又借查利·韦伯一次传坏球上了二垒，却被晾在了那里——「百合」、拉里·博因和萨姆·莫里森接连被杀出局于一垒。这一局里卡柳梅特队打得极为出色，跑垒跑得漂亮，利用对手的两次失误，拿下了把比分拉平所必需的那一分。他们的第一位击球员格伦·奥托击出高飞球，被拉里·博因接杀。下一个上场击球的是杰米·肯尼迪，他击出一记平直球飞向萨姆·莫里森，莫里森接球失手，让跑垒员安然上了一垒。肯尼迪又借一次捕手漏接上了二垒，随后查利·韦伯击出安打，把他送过了本垒。麦克威廉斯击出界外高飞球被「百合」接杀，达赖厄斯·艾尔斯被防守传杀于一垒，这一局到此结束。
+
+===Original===
+In the sixth inning, the Catalpas once more took the lead. Neddie Ellis led off with a base hit and was followed by Charlie King, who secured his base by an error on the part of Glenn Otto. Hart Stirling went out on a fly to Rob Peabody and was followed at the bat by John Brubaker, who hit safely and so sent in Neddie Ellis amidst the cheers of the excited spectators, now fairly alive with enthusiasm. Hiram Porter was thrown out at first base, and Al Heaton hit a long fly to McWilliams, which the latter deftly captured, and the crowd, apparently anxious to seem impartial, loudly applauded the catch.
+
+The Calumets failed to tally one in their half of this inning. Sam Morrison made a base hit and Peabody went to first on a trifling error by Captain Porter, but Handy, Shoff and Glenn Otto were retired in quick succession, the first-named at first base and the other two on high flies to the outfielders.
+
+===Chinese===
+第六局，卡塔帕队再次取得领先。内迪·埃利斯以一支安打开局，随后是查利·金，他借格伦·奥托的一次失误上了垒。哈特·斯特林击出高飞球被罗布·皮博迪接杀，接着上场击球的是约翰·布鲁贝克，他击出安全安打，把内迪·埃利斯送回了本垒，兴奋的观众齐声欢呼，此刻他们的热情已全然沸腾。海勒姆·波特被传杀于一垒，阿尔·希顿朝麦克威廉斯击出一记长远的高飞球，被后者灵巧地接住，人群显然急于显得不偏不倚，也为这次接球大声喝彩。
+
+卡柳梅特队在他们这半局里一分未得。萨姆·莫里森击出一支安打，皮博迪借波特队长一次微小的失误上了一垒，但汉迪、肖夫和格伦·奥托接连被杀出局——头一位被杀于一垒，后两位击出的高飞球都被外野手接杀。
+
+===Original===
+Once more the Catalpas added to their score, the glory of making a home run falling this time to “The Lily.” Coming to the square, he swung his ashen bat over his shoulder, and selecting a “drop ball,” he hit with a will and with all his might, and the sphere flew far over the center fielder’s head, giving the gratified catcher of the home nine the first and only home run of the game. Before the ball could be returned to the diamond, Van Orman had cleared the circuit of the bases, and, as he seated himself breathlessly on the players’ bench, he was greeted with a hearty round of cheers from the excited throng. Cries of “Good for ‘The Lily’ of Catalpa!” burst from the multitude, and Ida Boardman waved her scarf at the bashful William, who detected the compliment from his post on the opposite side of the amphitheater.
+
+“Get up, Bill, and show yourself proud!” cried Neddie Ellis. “You have won an encore.” At this, Bill heaved up his burly form, doffed his cap and grimly bowed to the spectators, who cheered him more wildly than ever.
+
+===Chinese===
+卡塔帕队再度添分，这次立下本垒打功勋的是「百合」。他走上击球位置，把白蜡木球棒抡过肩头，瞅准一记「下坠球」，全力以赴、使出浑身力气猛然一击，那白球远远飞越中外野手的头顶，让主队的捕手心满意足地收获了本场比赛第一支也是唯一一支本垒打。球还没能传回内场，范奥曼（Van Orman）已经跑完了绕垒一周，气喘吁吁地在球员席上坐下，激动的人群朝他爆出一阵由衷的欢呼。「好样的，卡塔帕的『百合』！」的喊声从人群中迸出，艾达·博德曼朝那位腼腆的威廉（William）挥动围巾，而他正从环形看台对面自己的位置上察觉到了这份恭维。
+
+「起来呀，比尔，昂首挺胸让大家瞧瞧！」内迪·埃利斯喊道。「你可赢得了一次返场。」闻言，比尔撑起他魁伟的身躯，脱下帽子，一本正经地向观众们鞠了一躬，观众们欢呼得比先前更狂热了。
+
+===Original===
+But Larry, who now took his bat to the square, was the cynosure of all eyes. Somehow, the confidence of the great assembly was with him always, even as their affection seemed lavished on peachy-cheeked Neddie Ellis. But Larry failed to win the plaudits that would have readily followed the least pretext for a burst of applause. He made a single hit, but did not score a run, as Sam Morrison, Neddie Ellis and Charlie King were rapidly retired, one after another. In this inning, the Calumets succeeded in keeping themselves within one run of their opponents. Jamie Kennedy made a two-base hit, and, after Charlie Webb and James McWilliams were retired at first base, they scored a run which was achieved by Captain Darius Ayres making a base hit. Sam Morrison ended the inning by going out on a liner to Larry Boyne.
+
+===Chinese===
+这时执棒走上击球位置的拉里，成了全场万众瞩目的焦点。不知怎的，广大观众的信心总是寄托在他身上，正如他们的疼爱似乎都倾注在面若桃腮的内迪·埃利斯身上。然而拉里这回没能赢得喝彩——哪怕给他一星半点的由头，掌声都会毫不迟疑地响起。他击出一支一垒安打，却没有得分，因为萨姆·莫里森、内迪·埃利斯和查利·金被接连迅速地杀出局。在这一局里，卡柳梅特队成功把自己与对手的差距保持在一分之内。杰米·肯尼迪击出一支二垒安打，在查利·韦伯和詹姆斯·麦克威廉斯先后被杀出局于一垒之后，达赖厄斯·艾尔斯队长以一支安打为他们拿下一分。萨姆·莫里森击出一记平直球落到拉里·博因手中，被接杀出局，这一局方告结束。
+
+===Original===
+The score now stood four to three in favor of the Catalpas, and as “The Lily” sagely remarked, “It’s anybody’s game.” The home club tried every possible maneuver to increase their lead; but all was in vain. The contest was now drawing to a close, and the least bit of luck falling into the hands of the visiting nine would carry them so far ahead that defeat would be inevitable for the Catalpa club. Hart Stirling, John Brubaker, and Hiram Porter, the first three strikers for the home club, went out very quickly in the order named. Then the Calumets came to the bat with high hopes of securing at least the one run needed to bring them up to an even score with their adversaries. But they, too, were doomed to disappointment. John Handy, Rob Peabody, and Tom Shoff were put out in “one-two-three order,” so skillful was the fielding and so accurate the throwing of Larry Boyne, Hart Stirling, and Al Heaton.
+
+===Chinese===
+比分现在是四比三，卡塔帕队领先，正如「百合」颇为在理地说的：「鹿死谁手，犹未可知。」主队想尽一切办法扩大领先优势，却都徒劳无功。比赛此时已近尾声，哪怕一丁点运气落入客队手中，都会让他们遥遥领先，卡塔帕队的败局将不可避免。主队的前三位击球员哈特·斯特林、约翰·布鲁贝克和海勒姆·波特，按这个次序很快便先后出局。随后卡柳梅特队满怀希望地上场击球，指望至少拿下把比分追平所需的那一分。但他们也注定要失望。约翰·汉迪、罗布·皮博迪和汤姆·肖夫被「一二三」接连解决——拉里·博因、哈特·斯特林和阿尔·希顿的防守如此娴熟，传球如此精准。
+
+===Original===
+“The last inning! The last inning!” cried Miss Alice, gleefully clapping her hands, “and the Catalpas are first at the bat with a lead of one to their credit! Oh, I do hope that Albert will make a run! I know he will! Look at him where he stands! Isn’t he handsome, Aunt Anstress?”
+
+Miss Anstress Howell turned her cool glance in the direction of the Diamond Field, and looking at Albert, said that she was not sure whether a young man could be called good-looking in those singularly ill-fitting and peculiar clothes that ballplayers wore; but she was interested in the game, as a whole, she said, without any special interest in the players as individuals. She took in the performance without any thought for the men who carried it forward. “You are a kind of overseeing providence, Anstress?” said the Judge.
+
+===Chinese===
+「最后一局！最后一局！」爱丽丝小姐欢呼着拍手，「卡塔帕队先上场击球，账上还带着一分的领先！哦，我真希望阿尔伯特能得一分！我知道他一定行！瞧他站在那儿的模样！他是不是很英俊，安斯特丽丝姑妈？」
+
+安斯特丽丝·豪厄尔小姐把冷淡的目光转向内场，看了看阿尔伯特，说一个年轻人穿着棒球球员那种出奇不合身又古里古怪的衣服，还能不能称得上英俊，她可拿不准；不过就整体而言，她对这场比赛是有兴趣的——她说——只是对球员个人并无特别的兴趣。她观看着这场比赛，对推动比赛进行的那些人毫无挂怀。「你可真像一位总揽全局的天意啊，安斯特丽丝。」法官说。
+
+===Original===
+While they were talking, a murmur, only a murmur, of conversation swept around the crowded enclosure, and everybody seemed to be saying to his neighbor that this was the conclusive and crucial moment in the struggle. All eyes were intent on Al Heaton, and even grown men held their breath, as, with close tension of every nerve, they watched the movements of the players in the field. Tom Selby, attended by his faithful satellite, Mike Costigan, who had a holiday, gazed with admiring eyes at his demigod, Albert Heaton, and so still was the air, now soft and warm and dimmed by the lustrous October haze, that one might have heard a leaf drop, as Bill Van Orman eloquently expressed it, afterwards.
+
+===Chinese===
+他们说话的当口，一阵低语——只是低语——掠过拥挤的围场，人人似乎都在对邻座说，这正是这场较量的定局关头。所有的目光都聚在阿尔·希顿身上，就连成年汉子也屏住了呼吸，每根神经都紧紧绷着，盯住场上球员的一举一动。汤姆·塞尔比由他忠实的跟班迈克·科斯蒂根（Mike Costigan）陪着——迈克这天放假——满怀仰慕地凝望着他的半人神阿尔伯特·希顿；四下静得——正如比尔·范奥曼（Bill Van Orman）事后雄辩地形容的那样——十月辉煌的薄雾使空气变得柔暖朦胧，连一片叶子落地都听得见。
+
+===Original===
+Albert patiently waited for a good ball, and when he saw one come, at last, he sent the sphere out of the reach of Glenn Otto and placed a base hit to his credit. Next came “The Lily” who hit the very first ball pitched, for two bases, and, with a volley of ah‑h‑h‑s following him, sent in Al Heaton to the home plate. Larry came next in order, and pretty Alice Howell felt a quickening of her pulse and her color glowing as she saw the resolute and sturdy figure of the favorite of the club shouldering his bat and striding to position. Larry made a safe hit to the right field, sending in “The Lily,” and securing his own base. Sam Morrison was put out at first while Larry shot to second base. Then Neddie Ellis went out on a fly to Rob Peabody, and Charlie King ended the inning for the Catalpas, by striking out, leaving Larry on third base, to which he had stolen meanwhile.
+
+===Chinese===
+阿尔伯特耐心地等候一记好球，终于等到一记来球时，他把白球击到格伦·奥托够不着的地方，为自己记上了一支安打。接下来是「百合」，他把投来的头一记球就打了出去，击出一支二垒安打，在一串「啊——啊——」的喊声护送下，把阿尔·希顿送回了本垒。按顺序轮到拉里，俊俏的爱丽丝·豪厄尔看见俱乐部这位宠儿扛起球棒、大步走向击球位置的那坚定结实的身影，只觉脉搏加速、双颊发烫。拉里朝右野击出一记安全的安打，把「百合」送回本垒，自己也稳稳占住了垒包。萨姆·莫里森被杀出局于一垒之际，拉里已蹿上了二垒。随后内迪·埃利斯击出高飞球被罗布·皮博迪接杀，查利·金三振出局，卡塔帕队的这一局到此结束——把在此期间已盗上三垒的拉里留在了垒上。
+
+===Original===
+The Catalpas now had a lead of three, and the Calumets came to the bat with lugubrious faces. “But I have seen sicker children than this get well,” was Captain Ayres’s philosophical remark, as Glenn Otto went to the bat for the visiting club.
+
+The Catalpas went to the field with an elation which they could hardly conceal, and with a tolerably firm belief in their victory. They handled the ball with a dexterity almost unexampled, even for them, and speedily put a damper on any hopes that the Calumets might have cherished. Glenn Otto went out on a fly to John Brubaker. Jamie Kennedy was thrown out at first base by Hart Stirling, and Charlie Webb ended the game by hitting a hot ball to Larry Boyne who made a lightning throw to first base, before any of the spectators could see what had become of the ball, so swift and agile were his motions.
+
+===Chinese===
+卡塔帕队现在领先三分，卡柳梅特队愁眉苦脸地上场击球。「不过，我可见过病得比这更重的孩子又活蹦乱跳了呢。」格伦·奥托替客队走上击球位置时，艾尔斯队长说了这么一句达观的话。
+
+卡塔帕队上场防守时几乎掩不住内心的欢腾，对胜利怀着相当坚定的信念。他们处理球的手法之娴熟，即便对他们自己也近乎空前，很快就浇灭了卡柳梅特队可能还抱有的一切希望。格伦·奥托击出高飞球，被约翰·布鲁贝克接杀。杰米·肯尼迪被哈特·斯特林传杀于一垒，查利·韦伯击出一记烫手的急球飞向拉里·博因，为比赛画上了句号——拉里闪电般把球传向一垒，观众还没看清球的去向，球已到了，他的动作就是这般迅捷灵巧。
+
+===Original===
+A great cheer burst forth from the multitude. The umpire superfluously cried “Game” in the midst of a deafening uproar, and, as the two captains advanced towards each other to clasp hands, the Catalpas, relieving their pent-up enthusiasm with a wild yell, swooped down upon Larry Boyne, whose brilliant play had terminated the game, and, seizing him bodily, carried him above their heads, shouting “Hurrah for the ‘Curly-headed Cat!’ ” as they swung around and round the Diamond Field. Men and boys whooped and shouted, women waved handkerchiefs and parasols, and numberless small boys shrilly added to the din. Truly it was a great day for Catalpa.
+
+===Chinese===
+人群爆发出巨大的欢呼。裁判在震耳欲聋的喧嚣声中多此一举地喊了声「比赛结束」，两位队长相向趋前握手之际，卡塔帕队员们一声狂吼，宣泄出胸中积压的热情，朝拉里·博因猛扑过去——正是他辉煌的一守为比赛画上了句号——他们把他整个人抱起来，举过头顶，一边绕着内场转了一圈又一圈，一边高喊「为『卷毛猫』三呼万岁！」男人和男孩们又吼又叫，女士们挥舞着手帕和阳伞，数不清的小孩尖声添着热闹。对卡塔帕来说，这真是盛大的日子。
+
+===Original===
+For a moment, Alice could not trust herself to speak. And when, with unsteady voice, she responded to her father’s delighted comments, he looked at her with surprise and said,
+
+“Why, Alice, my child, I believe you are crying!”
+
+“For joy, papa,” was all she said. Just then, the lads, still carrying Larry, with flushed face and sparkling eyes, his curly hair ruffled by his unwonted treatment, surged towards the Judge’s carriage. Alice extended her hand, and their eyes met with one swift glance of unspeakable elation. The Judge looked on with benignant approbation, an unusual lump rising in his throat as he regarded with unaffected admiration the young athlete who had carried off the honors of the day.
+
+===Chinese===
+有一会儿，爱丽丝不敢让自己开口说话。待她声音发颤地回应父亲喜滋滋的议论时，父亲诧异地看着她，说：
+
+「哎呀，爱丽丝，我的孩子，我看你是哭了！」
+
+「这是喜极而泣，爸爸。」她只说了这一句。就在这时，小伙子们还抬着拉里，朝法官的马车涌来。拉里满脸通红、双眼放光，卷发被这番不寻常的待遇弄得蓬乱。爱丽丝伸出手去，两人的目光相碰，交换了一个难以言喻的欢喜眼神。法官慈祥而赞许地望着这一幕，喉咙里涌起一阵不寻常的哽咽，以毫不掩饰的钦佩注视着这位赢得了当日全部荣耀的年轻球员。
+
+===Original===
+“You are to be congratulated very heartily, Mr. Boyne,” he said. “Our club has won a famous victory, and it is a proud thing for you that your associates fix upon you as the noblest warrior of them all.”
+
+With more cheers and congratulations, the assembly slowly dispersed, the booming of an anvil salute falling on their ears as the men, women and children of Catalpa descended the hill to the town. And in the records of that proud community was written this score:—
+
+===Chinese===
+「应当向你致以最衷心的祝贺，博因先生。」他说。「我们的俱乐部赢得了一场著名的胜利，而你的伙伴们推举你为他们当中最英勇的战士，这对你可是件值得自豪的事。」
+
+在更多的欢呼和道贺声中，人群缓缓散去，卡塔帕的男男女女和孩子下山回镇时，耳边回荡着铁砧礼炮的轰鸣。在这个自豪的社区的史册上，记下了这样一份比分：——
+
+===Original===
+> 0
+> 0
+> 0
+> 2
+> 0
+> 1
+> 1
+> 0
+> 2
+> =
+> 6
+> 0
+> 0
+> 0
+> 1
+> 1
+> 0
+> 1
+> 0
+> 0
+> =
+> 3
+> Runs earned﻿—**Catalpas**, 3; **Calumets**, 2.
+> Base hits﻿—**Catalpas**, 10; **Calumets**, 5.
+> Errors﻿—**Catalpas**, 3; **Calumets**, 4.
+> Umpire, **Mr. John E. O’Neill**.
+
+===Chinese===
+> 0
+> 0
+> 0
+> 2
+> 0
+> 1
+> 1
+> 0
+> 2
+> =
+> 6
+> 0
+> 0
+> 0
+> 1
+> 1
+> 0
+> 1
+> 0
+> 0
+> =
+> 3
+> 实得分——**卡塔帕队**，3；**卡柳梅特队**，2。
+> 安打——**卡塔帕队**，10；**卡柳梅特队**，5。
+> 失误——**卡塔帕队**，3；**卡柳梅特队**，4。
+> 裁判：**约翰·E. 奥尼尔先生（Mr. John E. O’Neill）**。
+
+---
+
+===Original===
+All these things happened years ago. It would be difficult for any inquiring stranger to gather the threads of the narrative herein set forth. Even the name of the Calumet baseball club disappeared from the roll of the League, after that once-famous organization had been reconstructed, merged, and re-reconstructed. The title of the Catalpa Baseball Club has survived time’s changes, but the founders of the club are now sedate upholders of the dignity and credit of their city, with little time or inclination for athletic sports. Their successors cherish with just pride the traditions of the early achievements of the club, and the titles of the original nine are carried with due respect for those who first wore them. The visitor in Catalpa would note many changes in the busy western town from which the famous baseball club went forth to conquer. Judge Howell has left the bench; and he and his daughter Alice have taken to themselves a partner, whose name appears on a signboard bearing the inscription—
+
+> **Howell & Boyne**, Attorneys at Law.
+
+===Chinese===
+这一切都是多年前的事了。任何好奇的外乡人都难以把本书所述故事的线索收拢齐全。就连卡柳梅特棒球俱乐部的名字，也在那个曾经显赫一时的组织几经改组、合并、再改组之后，从联盟的名册上消失了。卡塔帕棒球俱乐部的名号历经岁月变迁而犹存，但俱乐部的创始人们如今已是端庄持重的体面人士，支撑着本市的尊严与信誉，既无时间也无兴致顾及体育运动。他们的后继者怀着应有的自豪，珍视俱乐部早年战绩的传统，原班九人队的名号也带着对最初佩戴它们的人的应有敬意而沿用至今。来到卡塔帕的游客会注意到，这座走出著名棒球俱乐部去夺取胜利的繁忙西部城镇已经变了许多。豪厄尔法官已离开法官席；他和女儿爱丽丝给自己添了一位合伙人，此人的名字出现在一块招牌上，招牌上写着——
+
+> **豪厄尔—博因，律师事务所（Howell & Boyne, Attorneys at Law）**。
+
+===Original===
+Of a summer afternoon, when the cares of business may be laid down for a while, ’Squire Boyne, as he is called by his fellow-townsmen, may sometimes be found seated in the outer rim of the well-appointed amphitheater of the Catalpa grounds, with other battle-scarred veterans around him, watching the mimic combat in the field below, and telling once more **How our Baseball Club won the Championship**.
+
+===Chinese===
+夏日午后，当生意上的操劳可以暂且搁下时，镇民们口中的博因老爷（’Squire Boyne）有时会坐在卡塔帕球场那设施精良的环形看台的外圈，身边围着一群久经战阵、伤痕累累的老将，望着下方场中那演习般的战斗，再一次讲起**我们的棒球俱乐部是怎样赢得冠军的**。
+
+## List of Illustrations / 插图目录
+
+===Original===
+1. A torn, crumpled telegraph from the Mutual Union Telegraph Company.
+
+===Chinese===
+1. 一张撕破揉皱的电报，来自互助联合电报公司（Mutual Union Telegraph Company）。

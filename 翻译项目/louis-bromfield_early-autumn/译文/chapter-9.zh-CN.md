@@ -11,16 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -530,14 +520,6 @@ John Pentland rose slowly, painfully, for he had grown stiff and brittle with th
 
 ### II /
 
-### II /
-
-### II /
-
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -696,12 +678,6 @@ When she reached the house she found it dark save for the light which burned per
 到了宅子跟前，她发现里面黑着，只有大厅里那盏长明的灯，幽幽照着一列列画像；也静着，只有老宅在夜的岑寂里那些憋不住的吱呀。
 
 ### III / 三
-
-### III /
-
-### III /
-
-### III /
 
 ### III /
 

@@ -1,3 +1,1102 @@
+## Dedication / 献词
+
+===Original===
+To the most beautiful of our four-footed friends in the green forest with the hope that this little volume may in some degree aid in the protection of the innocent and helpless
+
+===Chinese===
+献给我们绿森林中最美丽的四足朋友们，希望这本小书能在一定程度上，帮助保护那些天真无邪的无助小生灵。
+
+## Lightfoot the Deer / 白尾鹿轻足
+
+## I Peter Rabbit Meets Lightfoot / 彼得兔遇见轻足
+
+===Original===
+Peter Rabbit was on his way back from the pond of Paddy the Beaver deep in the Green Forest. He had just seen Mr. and Mrs. Quack start toward the Big River for a brief visit before leaving on their long, difficult journey to the faraway Southland. Farewells are always rather sad, and this particular farewell had left Peter with a lump in his throat — a queer, choky feeling.
+"If I were sure that they would return next spring, it wouldn't be so bad," he muttered. "It's those terrible guns. I know what it is to have to watch out for them. Farmer Brown's boy used to hunt me with one of them, but he doesn't any more. But even when he did hunt me it wasn't anything like what the Ducks have to go through. If I kept my eyes and ears open, I could tell when a hunter was coming and could hide in a hole if I wanted to. I never had to worry about my meals. But with the Ducks it is a thousand times worse. They've got to eat while making that long journey, and they can eat only where there is the right kind of food. Hunters with terrible guns know where those places are and hide there until the Ducks come, and the Ducks have no way of knowing whether the hunters are waiting for them or not. That isn't hunting. It's — it's —"
+"Well, what is it? What are you talking to yourself about, Peter Rabbit?"
+Peter looked up with a start to find the soft, beautiful eyes of Lightfoot the Deer gazing down at him over the top of a little hemlock tree.
+"It's awful," declared Peter. "It's worse than unfair. It doesn't give them any chance at all."
+"I suppose it must be so if you say so," replied Lightfoot, "but you might tell me what all this awfulness is about."
+===Chinese===
+彼得兔正从绿森林深处海狸帕迪的池塘往回走。他刚刚看到鸭先生和鸭太太朝大河出发，去做一次短暂的拜访，然后就要踏上前往遥远南方的漫长艰难旅程了。告别总是让人伤感的，这次告别尤其让彼得心里堵得慌——一种说不出的、憋闷的感觉。
+
+"要是我能确定他们明年春天会回来，那还好些，"他嘀咕道，"都怪那些可怕的枪。我最知道躲避它们是什么滋味了。布朗农夫的男孩以前用枪追过我，不过现在不了。可就算他追我，那也远比不上鸭子们要经历的一切。只要我眼观六路、耳听八方，就能发现猎人来了，然后躲进洞里。我从来不用担心吃饭的问题。可鸭子们的情况要糟糕一千倍。他们在漫长的旅途中必须吃东西，而且只能在有合适食物的地方吃。拿着可怕枪支的猎人知道那些地方在哪里，就藏在那里等鸭子们来。鸭子们根本没法知道猎人是不是在等着他们。那根本不是打猎，那是——那是——"
+
+"那是什么？你在自言自语些什么呢，彼得兔？"
+
+彼得猛地抬起头，发现白尾鹿轻足温柔美丽的眼睛正从一棵小铁杉树顶上望着他。
+
+"太可怕了，"彼得说，"简直比不公平还要可怕。他们一点机会都没有。"
+
+"你说是这样，那一定是这样了，"轻足回答道，"不过你能不能告诉我，这些可怕的事情到底是怎么回事？"
+
+===Original===
+Peter grinned. Then he began at the beginning and told Lightfoot all about Mr. and Mrs. Quack and the many dangers they must face on their long journey to the faraway Southland and back again in the spring, all because of the heartless hunters with terrible guns. Lightfoot listened and his great soft eyes were filled with pity for the Quack family.
+"I hope they will get through all right," said he, "and I hope they will get back in the spring. It is bad enough to be hunted by men at one time of the year, as no one knows better than I do, but to be hunted in the spring as well as in the fall is more than twice as bad. Men are strange creatures. I do not understand them at all. None of the people of the Green Forest would think of doing such terrible things. I suppose it is quite right to hunt others in order to get enough to eat, though I am thankful to say that I never have had to do that, but to hunt others just for the fun of hunting is something I cannot understand at all. And yet that is what men seem to do it for. I guess the trouble is they never have been hunted themselves and don't know how it feels. Sometimes I think I'll hunt one some day just to teach him a lesson. What are you laughing at, Peter?"
+"At the idea of you hunting a man," replied Peter. "Your heart is all right, Lightfoot, but you are too timid and gentle to frighten anyone. Big as you are I wouldn't fear you."
+With a single swift bound Lightfoot sprang out in front of Peter. He stamped his sharp hoofs, lowered his handsome head until the sharp points of his antlers, which people call horns, pointed straight at Peter, lifted the hair along the back of his neck, and made a motion as if to plunge at him. His eyes, which Peter had always thought so soft and gentle, seemed to flash fire.
+"Oh!" cried Peter in a faint, frightened-sounding voice and leaped to one side before it entered his foolish little head that Lightfoot was just pretending.
+Lightfoot chuckled. "Did you say I couldn't frighten anyone?" he demanded.
+"I — I didn't know you could look so terribly fierce," stammered Peter. "Those antlers look really dangerous when you point them that way. Why — why — what is that hanging to them? It looks like bits of old fur. Have you been tearing somebody's coat, Lightfoot?" Peter's eyes were wide with wonder and suspicion.
+===Chinese===
+彼得咧嘴笑了。然后他从头讲起，把鸭先生和鸭太太的故事全都告诉了轻足——他们在前往遥远南方的漫长旅途中要面对多少危险，春天回来时也是如此，而这一切都是因为那些拿着可怕枪支的冷酷猎人。轻足静静地听着，他那双温柔的大眼睛里充满了对鸭子一家的同情。
+
+"我希望他们能平安到达，"他说，"我也希望他们春天能回来。一年中有一个时期被猎人追猎已经够糟糕了，没有人比我更清楚这一点。可是春天和秋天都要被追猎，那就糟糕两倍都不止了。人类真是奇怪的生物。我完全搞不懂他们。绿森林里的居民们谁都不会做出这样可怕的事。为了填饱肚子去猎杀别人，我觉得倒也情有可原——谢天谢地我从来没有这样做过——可是为了猎杀的乐趣去猎杀别人，这是我完全无法理解的。但人类看起来就是这么做的。我猜问题在于他们自己从来没有被猎杀过，不知道那是什么感觉。有时候我想，总有一天我要去追猎一个人，给他一个教训。你在笑什么，彼得？"
+
+"笑你去追猎人这个想法，"彼得回答，"你的心肠是好的，轻足，可你太胆小温和了，吓不了任何人。就算你个头那么大，我也不怕你。"
+
+轻足猛地一下跳到彼得前面。他用力跺着尖尖的蹄子，低下漂亮的头，直到鹿角——人们管那叫"角"——的尖端直直地指向彼得，还竖起脖子后面的毛，做出要朝他冲去的动作。他的眼睛——彼得一直觉得那么温柔柔和的眼睛——似乎在冒火。
+
+"哦！"彼得用虚弱的、带着恐惧的声音叫了一声，跳到一边，半天才反应过来轻足只是在假装。
+
+轻足轻声笑了。"你刚说我吓不了任何人？"他问道。
+
+"我——我不知道你还能变得这么可怕，"彼得结结巴巴地说，"你那样用角指着人的时候，看起来真的很危险。那——那——那上面挂着的是什么？看起来像破旧的皮毛。轻足，你是不是撕了谁的外套？"彼得的眼睛瞪得大大的，又好奇又怀疑。
+
+## II Lightfoot's New Antlers / 轻足的新鹿角
+
+===Original===
+Peter Rabbit was puzzled. He stared at Lightfoot the Deer a wee bit suspiciously. "Have you been tearing somebody's coat?" he asked again. He didn't like to think it of Lightfoot, whom he always had believed quite as gentle, harmless, and timid as himself. But what else could he think?
+Lightfoot slowly shook his head. "No," said he, "I haven't torn anybody's coat."
+"Then what are those rags hanging on your antlers?" demanded Peter.
+Lightfoot chuckled. "They are what is left of the coverings of my new antlers," he explained.
+"What's that? What do you mean by new antlers?" Peter was sitting up very straight, with his eyes fixed on Lightfoot's antlers as though he never had seen them before.
+"Just what I said," retorted Lightfoot. "What do you think of them? I think they are the finest antlers I've ever had. When I get the rest of those rags off, they will be as handsome a set as ever was grown in the Green Forest."
+Lightfoot rubbed his antlers against the trunk of a tree till some of the rags hanging to them dropped off.
+Peter blinked very hard. He was trying to understand and he couldn't. Finally he said so.
+===Chinese===
+
+## II Lightfoot's New Antlers / 轻足的新鹿角
+
+彼得兔满心困惑。他有点怀疑地盯着白尾鹿轻足。"你是不是撕了谁的外套？"他又问了一遍。他不想这样想轻足——他一直觉得轻足和自己一样温和、无害、胆小。可他还能怎么想呢？
+
+轻足慢慢摇了摇头。"没有，"他说，"我没有撕任何人的外套。"
+
+"那你鹿角上挂着的那些破布是什么？"彼得追问道。
+
+轻足轻声笑了。"那是我新鹿角外面那层保护罩的残留物，"他解释道。
+
+"什么？你说的新鹿角是什么意思？"彼得坐得直直的，眼睛一眨不眨地盯着轻足的鹿角，好像从来没有见过似的。
+
+"就是我说的意思，"轻足回答，"你觉得它们怎么样？我觉得它们是我有过的最好的鹿角。等我把那些破布都弄掉了，它们就会是绿森林里长过的最漂亮的一对鹿角了。"
+
+轻足把鹿角在树干上蹭来蹭去，直到上面挂着的一些破布掉了下来。
+
+彼得使劲眨了眨眼。他想弄明白，可就是弄不明白。最后他干脆说了出来。
+
+===Original===
+"What kind of a story are you trying to fill me up with?" he demanded indignantly. "Do you mean to tell me that those are not the antlers that you have had as long as I've known you? How can anything hard like those antlers grow? And if those are new ones, where are the old ones? Show me the old ones, and perhaps I'll believe that these are new ones. The idea of trying to make me believe that antlers grow just like plants! I've seen Bossy the Cow all summer and I know she has got the same horns she had last summer. New antlers indeed!"
+"You are quite right, Peter, quite right about Bossy the Cow. She never has new horns, but that isn't any reason why I shouldn't have new antlers, is it?" replied Lightfoot patiently. "Her horns are quite different from my antlers. I have a new pair every year. You haven't seen me all summer, have you, Peter?"
+"No, I don't remember that I have," replied Peter, trying very hard to remember when he had last seen Lightfoot.
+"I *know* you haven't," retorted Lightfoot. "I know it because I have been hiding in a place you never visit."
+"What have you been hiding for?" demanded Peter.
+"For my new antlers to grow," replied Lightfoot. "When my new antlers are growing, I want to be away by myself. I don't like to be seen without them or with halfgrown ones. Besides, I am very uncomfortable while the new antlers are growing and I want to be alone."
+Lightfoot spoke as if he really meant every word he said, but still Peter couldn't, he just *couldn't* believe that those wonderful great antlers had grown out of Lightfoot's head in a single summer. "Where did you leave your old ones and when did they come off?" he asked, and there was doubt in the very tone of his voice.
+"They dropped off last spring, but I don't remember just where," replied Lightfoot. "I was too glad to be rid of them to notice where they dropped. You see they were loose and uncomfortable, and I hadn't any more use for them because I knew that my new ones would be bigger and better. I've got one more point on each than I had last year." Lightfoot began once more to rub his antlers against the tree to get off the queer rags hanging to them and to polish the points. Peter watched in silence for a few minutes. Then, all his suspicions returning, he said:
+"But you haven't told me anything about those rags hanging to your antlers."
+"And you haven't believed what I have already told you," retorted Lightfoot. "I don't like telling things to people who won't believe me."
+===Chinese===
+"你在编什么故事来糊弄我？"他气呼呼地说，"你是要告诉我这些不是你从我认识你以来就一直有的鹿角吗？像鹿角这么硬的东西怎么可能长出来呢？如果这些是新的，那旧的在哪儿？把旧的拿给我看看，也许我就会相信这些是新的了。居然想让我相信鹿角像植物一样长出来！我一整个夏天都见过奶牛波西，我知道她的角跟去年夏天一模一样。还说新鹿角呢！"
+
+"你说得很对，彼得，关于奶牛波西你说得很对。她从来没有新角，但这并不意味着我就不能有新鹿角，对吧？"轻足耐心地回答，"她的角和我的鹿角完全不同。我每年换一对新的。整个夏天你都没有见过我，对吧，彼得？"
+
+"没有，我想不起来见过你，"彼得回答，使劲回忆上次见到轻足是什么时候。
+
+"我*知道*你没有见过我，"轻足回答说，"我知道，因为我一直躲在一个你从不去的地方。"
+
+"你躲起来干什么？"彼得追问。
+
+"让我的新鹿角长出来，"轻足回答，"新鹿角在长的时候，我想一个人待着。我不喜欢被人看到没有鹿角或者鹿角只长了一半的样子。而且，新鹿角在长的时候我非常不舒服，我想一个人待着。"
+
+轻足说话的样子，好像他说的每个字都是认真的，可彼得就是不相信——他就是*不能*相信那些了不起的大鹿角是一个夏天里从轻足头上长出来的。"你把旧鹿角丢在哪儿了？什么时候掉的？"他问道，语气里满是怀疑。
+
+"去年春天掉的，不过我不记得具体在哪儿了，"轻足回答，"我太高兴摆脱它们了，根本没注意掉在哪里。你知道它们又松又不舒服，而且我已经不需要它们了，因为我知道新的会更大更好。今年的每只都比去年多了一个分叉。"轻足又开始在树上蹭他的鹿角，把那些奇怪的破布弄掉，把尖端磨得更亮。彼得静静地看了一会儿。然后他所有的怀疑又回来了，说道：
+
+"你还没有告诉我鹿角上那些破布是怎么回事呢。"
+
+"可你也不相信我已经告诉你的那些，"轻足回答，"我不喜欢跟不相信我的人说话。"
+
+## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
+
+===Original===
+It is hard to believe what seems impossible. And yet what seems impossible to you may be a very commonplace matter to someone else. So it does not do to say that a thing cannot be possible just because you cannot understand how it can be. Peter Rabbit wanted to believe what Lightfoot the Deer had just told him, but somehow he couldn't. If he had seen those antlers growing, it would have been another matter. But he hadn't seen Lightfoot since the very last of winter, and then Lightfoot had worn just such handsome antlers as he now had. So Peter really couldn't be blamed for not being able to believe that those old ones had been lost and in their place new ones had grown in just the few months of spring and summer.
+But Peter didn't blame Lightfoot in the least, because he had told Peter that he didn't like to tell things to people who wouldn't believe what he told them when Peter had asked him about the rags hanging to his antlers. "I'm trying to believe it," he said, quite humbly.
+"It's all true," broke in another voice.
+Peter jumped and turned to find his big cousin, Jumper the Hare. Unseen and unheard, he had stolen up and had overheard what Peter and Lightfoot had said.
+"How do you know it is true?" snapped Peter a little crossly, for Jumper had startled him.
+"Because I saw Lightfoot's old antlers after they had fallen off, and I often saw Lightfoot while his new ones were growing," retorted Jumper.
+"All right! I'll believe anything that Lightfoot tells me if you say it is true," declared Peter, who greatly admires his cousin, Jumper. "Now tell me about those rags, Lightfoot. Please do."
+===Chinese===
+
+## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
+
+相信看似不可能的事情是很难的。然而，在你看来不可能的事，在别人看来也许稀松平常。所以，不能仅仅因为你无法理解一件事是怎么发生的，就说它不可能。彼得兔想相信白尾鹿轻足刚才告诉他的话，可他就是做不到。如果他亲眼看着那些鹿角长出来，那就另当别论了。可是从冬末到现在他都没有见过轻足，而那时轻足戴着和现在一样漂亮的鹿角。所以，彼得确实不能怪他无法相信旧鹿角掉了，在短短几个月的春天和夏天里就长出了新的。
+
+但彼得一点也不怪轻足，因为当彼得问他鹿角上那些破布是怎么回事时，轻足说过他不喜欢跟不相信他的人说话。"我在努力相信，"彼得很谦虚地说。
+
+"这全都是真的，"另一个声音插了进来。
+
+彼得吓了一跳，转过身来，发现是他的大表哥——野兔跳跳。他悄无声息地溜了过来，偷听到了彼得和轻足的对话。
+
+"你怎么知道是真的？"彼得有点生气地厉声问道，因为跳跳吓了他一跳。
+
+"因为我见过轻足掉下来的旧鹿角，而且新鹿角在长的时候我经常见到轻足，"跳跳回答。
+
+"好吧！只要你说是真的，轻足说什么我都信，"彼得宣布道，他非常崇拜他的表哥跳跳。"现在告诉我那些破布的事吧，轻足。求你了。"
+
+===Original===
+Lightfoot couldn't resist that "please." "Those rags are what is left of a kind of covering which protected the antlers while they were growing, as I told you before," said he. "Very soon after my old ones dropped off the new ones began to grow. They were not hard, not at all like they are now. They were soft and very tender, and the blood ran through them just as it does through our bodies. They were covered with a sort of skin with hairs on it like thin fur. The ends were not sharply pointed as they now are, but were big and rounded, like knobs. They were not like antlers at all, and they made my head hot and were very uncomfortable. That is why I hid away. They grew very fast, so fast that every day I could see by looking at my reflection in water that they were a little longer. It seemed to me sometimes as if all my strength went into those new antlers. And I had to be very careful not to hit them against anything. In the first place it would have hurt, and in the second place it might have spoiled the shape of them."
+"When they had grown to the length you now see, they began to shrink and grow hard. The knobs on the ends shrank until they became pointed. As soon as they stopped growing the blood stopped flowing up in them, and as they became hard they were no longer tender. The skin which had covered them grew dry and split, and I rubbed it off on trees and bushes. The little rags you see are what is left, but I will soon be rid of those. Then I shall be ready to fight if need be and will fear no one save man, and will fear him only when he has a terrible gun with him."
+Lightfoot tossed his head proudly and rattled his wonderful antlers against the nearest tree. "Isn't he handsome," whispered Peter to Jumper the Hare; "and did you ever hear of anything so wonderful as the growing of those new antlers in such a short time? It is hard to believe, but I suppose it must be true."
+"It is," replied Jumper, "and I tell you, Peter, I would hate to have Lightfoot try those antlers on me, even though I were big as a man. You've always thought of Lightfoot as timid and afraid, but you should see him when he is angry. Few people care to face him then."
+===Chinese===
+轻足没法抗拒那句"求你了"。"那些破布是一种保护罩的残留物，我之前说过，它们在鹿角生长的时候保护着它们，"他说，"旧鹿角掉下来后不久，新的就开始长了。它们不硬，完全不像现在这样。它们是软的，很娇嫩，血液在里面流淌，就像在我们身体里流淌一样。它们外面覆盖着一层带毛的皮，像薄薄的绒毛。尖端不像现在这样锋利，而是又大又圆，像疙瘩。它们一点都不像鹿角，而且让我的头很热、很不舒服。所以我才躲起来。它们长得很快，快到我每天从水里的倒影都能看到它们又长了一点。有时候我觉得好像我所有的力气都跑到那些新鹿角里去了。我还得非常小心不让它们撞到任何东西。首先那样会很疼，其次可能会弄坏它们的形状。"
+
+"等它们长到你现在看到的长度，就开始收缩变硬了。尖端的疙瘩缩了回去，变成了尖头。它们一停止生长，血液就不再往上流了，等它们变硬了，就不再娇嫩了。覆盖着它们的那层皮变干裂开了，我就在树上和灌木丛上把它蹭掉了。你看到的那些小破布就是剩下的残留物，不过我很快就会把它们也弄掉的。到那时，我就能准备好在需要的时候去战斗了，除了人谁都不怕，而且只在他带着可怕枪支的时候才怕他。"
+
+轻足骄傲地扬了扬头，把那对了不起的鹿角在最近的树上撞得哗哗响。"他多英俊啊，"彼得对野兔跳跳悄悄说，"你听说过比这更了不起的事情吗——这么短的时间里就长出了这么棒的新鹿角？虽然难以相信，但我想这一定是真的。"
+
+"是真的，"跳跳回答，"我告诉你，彼得，我可不想让轻足拿那对鹿角冲我来，就算我像人那么大也不行。你一直觉得轻足胆小怕事，可你应该看看他生气的时候。那时候没几个人敢面对他。"
+
+## IV The Spirit of Fear / 恐惧之灵
+
+===Original===
+> When the days grow cold and the nights are clear,
+
+ There stalks abroad the spirit of fear.
+> — Lightfoot the Deer
+
+It is sad but true. Autumn is often called the sad time of the year, and it *is* the sad time. But it shouldn't be. Old Mother Nature never intended that it should be. She meant it to be the *glad* time. It is the time when all the little people of the Green Forest and the Green Meadows have got over the cares and worries of bringing up families and teaching their children how to look out for themselves. It is the season when food is plentiful, and everyone is fat and is, or ought to be, care free. It is the season when Old Mother Nature intended all her little people to be happy, to have nothing to worry them for the little time before the coming of cold weather and the hard times which cold weather always brings.
+But instead of this, a grim, dark figure goes stalking over the Green Meadows and through the Green Forest, and it is called the Spirit of Fear. It peers into every hiding-place and wherever it finds one of the little people it sends little cold chills over him, little chills which jolly, round, bright Mr. Sun cannot chase away, though he shine his brightest. All night as well as all day the Spirit of Fear searches out the little people of the Green Meadows and the Green Forest. It will not let them sleep. It will not let them eat in peace. It drives them to seek new hiding-places and then drives them out of those. It keeps them ever ready to fly or run at the slightest sound.
+===Chinese===
+> 当白日渐短，黑夜清朗，
+
+恐惧之灵四处游荡。
+> ——白尾鹿轻足
+
+这是悲伤的事实。秋天常常被称作一年中悲伤的季节，它*确实*是悲伤的季节。但它不应该是。老自然妈妈从来就没打算让它这样。她本意是要让它成为*快乐*的季节。这是绿森林和绿草地上的所有小家伙们都已经度过了养育家庭、教孩子们学会照顾自己的烦恼和忧虑的时候。这是食物充裕的季节，大家都吃得胖胖的，或者应该说是无忧无虑的。这是老自然妈妈希望她所有的小家伙们都快快乐乐的季节，在寒冷天气和它总是带来的艰苦日子到来之前的这段短暂时间里，让他们没有任何烦恼。
+
+可恰恰相反，一个阴沉黑暗的身影在绿草地上和绿森林里游荡，它叫做恐惧之灵。它窥探每一个藏身之处，只要在那儿找到一个小家伙，就会让他浑身发冷，一阵阵小小的寒颤，即使快乐、圆滚滚、明亮的太阳先生使出浑身解数也赶不走。恐惧之灵日日夜夜都在搜寻绿草地和绿森林上的小家伙们。它不让他们睡觉，不让他们安安静静地吃东西。它逼着他们去找新的藏身之处，然后又把他们从那些地方赶出来。它让他们时刻准备着一有动静就飞跑。
+
+===Original===
+Peter Rabbit was thinking of this as he sat at the edge of the dear Old Briar-patch, looking over to the Green Forest. The Green Forest was no longer just green; it was of many colors, for Old Mother Nature had set Jack Frost to painting the leaves of the maple-trees and the beech-trees, and the birch-trees and the poplar-trees and the chestnut-trees, and he had done his work well. Very, very lovely were the reds and yellows and browns against the dark green of the pines and the spruces and the hemlocks. The Purple Hills were more softly purple than at any other season of the year. It was all very, very beautiful.
+But Peter had no thought for the beauty of it all, for the Spirit of Fear had visited even the dear Old Briar-patch, and Peter was afraid. It wasn't fear of Reddy Fox, or Redtail the Hawk, or Hooty the Owl, or Old Man Coyote. They were forever trying to catch him, but they did not strike terror to his heart because he felt quite smart enough to keep out of their clutches. To be sure, they gave him sudden frights sometimes, when they happened to surprise him, but these frights lasted only until he reached the nearest bramble-tangle or hollow log where they could not get at him. But the fear that chilled his heart now never left him even for a moment.
+And Peter knew that this same fear was clutching at the hearts of Bob White, hiding in the brown stubble; of Mrs. Grouse, squatting in the thickest bramble-tangle in the Green Forest; of Uncle Billy Possum and Bobby Coon in their hollow trees; of Jerry Muskrat in the Smiling Pool; of Happy Jack Squirrel, hiding in the tree tops; of Lightfoot the Deer, lying in the closest thicket he could find. It was even clutching at the hearts of Granny and Reddy Fox and of great, big Buster Bear. It seemed to Peter that no one was so big or so small that this terrible Spirit of Fear had not searched him out.
+Far in the distance sounded a sudden bang. Peter jumped and shivered. He knew that everyone else who had heard that bang had jumped and shivered just as he had. It was the season of hunters with terrible guns. It was man who had sent this terrible Spirit of Fear to chill the hearts of the little meadow and forest people at this very time when Old Mother Nature had made all things so beautiful and had intended that they should be happiest and most free from care and worry. It was man who had made the autumn a sad time instead of a glad time, the very saddest time of all the year, when Old Mother Nature had done her best to make it the most beautiful.
+"I don't understand these men creatures," said Peter to little Mrs. Peter, as they stared fearfully out from the dear Old Briar-patch. "They seem to find pleasure, actually find pleasure, in trying to kill us. I don't understand them at all. They haven't any hearts. That must be the reason; they haven't any hearts."
+===Chinese===
+彼得兔坐在亲爱的老荆棘丛边，望着绿森林，心里想的就是这些。绿森林不再只是绿色的了；它有着五彩缤纷的颜色，因为老自然妈妈派了杰克·霜冻去给枫树、山毛榉、桦树、杨树和栗树的叶子上色，而他干得非常好。在松树、云杉和铁杉深绿的衬托下，那些红色、黄色和棕色显得格外美丽。紫山比一年中任何时候都更加柔和地泛着紫色。一切都非常非常美丽。
+
+可彼得一点也没有欣赏这美景，因为恐惧之灵甚至光顾了亲爱的老荆棘丛，彼得害怕了。他害怕的不是狐狸雷迪，不是红尾鹰，不是猫头鹰胡蒂，也不是老郊狼。他们总想抓住他，但他们并没有让他感到恐惧，因为他觉得自己足够聪明，可以躲开他们的魔爪。确实，他们有时会突然吓他一跳，但那些惊吓只持续到他钻进最近的荆棘丛或空心树干里——那些他们够不到的地方。但现在让他心寒的恐惧一刻也不曾离开过他。
+
+彼得知道，同样的恐惧也在攫取着躲在褐色残茬里的鲍勃·白翅的心，在攫取着蹲在绿森林最密荆棘丛里的松鸡太太的心，在攫取着空心树里的比利·负鼠大叔和博比·浣熊的心，在攫取着微笑池塘里的杰瑞·麝鼠的心，在攫取着躲在树梢上的松鼠快乐杰克的心，在攫取着躺在最密灌木丛里的白尾鹿轻足的心。它甚至在攫取着狐狸奶奶和狐狸雷迪，以及大大的巴斯特熊的心。在彼得看来，无论谁，无论多大多小，都逃不过这个可怕的恐惧之灵的搜寻。
+
+远处突然传来一声枪响。彼得跳了起来，浑身发抖。他知道所有听到这声枪响的人都和他一样跳了起来、浑身发抖。这是猎人带着可怕枪支出没的季节。正是人类把这个可怕的恐惧之灵派来，在老自然妈妈把一切都装扮得如此美丽、本应让小家伙们最快乐最无忧无虑的时候，让他们心寒。正是人类把秋天变成了一个悲伤的季节，而不是快乐的季节，变成了老自然妈妈费尽心思把它装扮成最美丽的季节时，一年中最悲伤的季节。
+
+"我不明白这些人类，"彼得对小彼得太太说，他们恐惧地从亲爱的老荆棘丛里往外张望。"他们好像在追杀我们的过程中找到了乐趣，真的找到了乐趣。我完全搞不懂他们。他们没有心。这一定就是原因——他们没有心。"
+
+## V Sammy Jay Brings Lightfoot Word / 松鸦萨米给轻足报信
+
+===Original===
+Sammy Jay is one of those who believe in the wisdom of the old saying, "Early to bed and early to rise." Sammy needs no alarm clock to get up early in the morning. He is awake as soon as it is light enough to see and wastes no time wishing he could sleep a little longer. His stomach wouldn't let him if he wanted to. Sammy always wakes up hungry. In this he is no different from all his feathered neighbors.
+So the minute Sammy gets his eyes open he makes his toilet, for Sammy is very neat, and starts out to hunt for his breakfast. Long ago Sammy discovered that there is no safer time of day to visit the dooryards of those two-legged creatures called men than very early in the morning. On this particular morning he had planned to fly over to Farmer Brown's dooryard, but at the last minute he changed his mind. Instead, he flew over to the dooryard of another farm. It was so very early in the morning that Sammy didn't expect to find anybody stirring, so you can guess how surprised he was when, just as he came in sight of that dooryard, he saw the door of the house open and a man step out.
+Sammy stopped on the top of the nearest tree. "Now what is that man doing up as early as this?" muttered Sammy. Then he caught sight of something under the man's arm. He didn't have to look twice to know what it was. It was a gun! Yes, sir, it was a gun, a terrible gun.
+"Ha!" exclaimed Sammy, and quite forgot that his stomach was empty. "Now who can that fellow be after so early in the morning? I wonder if he is going to the dear Old Briar-patch to look for Peter Rabbit, or if he is going to the Old Pasture in search of Reddy Fox, or if it is Mr. and Mrs. Grouse he hopes to kill. I think I'll sit right here and watch."
+===Chinese===
+松鸦萨米是相信那句老话"早睡早起"的人之一。萨米不需要闹钟来早起。天一亮他就醒了，不会浪费时间希望能多睡一会儿。就算他想多睡，他的肚子也不答应。萨米总是饿着醒来的。在这一点上，他和所有长羽毛的邻居们没什么不同。
+
+所以萨米一睁开眼就开始梳洗打扮——萨米非常爱干净——然后就出去找早餐了。萨米很久以前就发现，在那些叫做人类的两腿动物的院子里转悠，一天中最安全的时候就是一大早。这天早上他原本计划飞去布朗农夫的院子，但在最后一刻改变了主意。相反，他飞去了另一个农场的院子。那天早上实在太早了，萨米不指望会有人活动，所以你可以想象他有多惊讶——就在他看到那个院子的时候，他看见房门打开了，一个人走了出来。
+
+萨米停在最近的一棵树顶上。"这么一大早，那个人在干什么？"萨米嘀咕道。然后他看到了那个人腋下的东西。他只看了一眼就知道那是什么。那是一把枪！没错，先生，那是一把枪，一把可怕的枪。
+
+"哈！"萨米叫了一声，完全忘了自己肚子空空的。"这么一大早，那家伙要找谁的麻烦？不知道他是要去亲爱的老荆棘丛找彼得兔，还是去老牧场找狐狸雷迪，还是想找松鸡先生和松鸡太太。我想我就坐在这里看着吧。"
+
+===Original===
+So Sammy sat in the top of the tree and watched the hunter with the terrible gun. He saw him head straight for the Green Forest. "It's Mr. and Mrs. Grouse after all, I guess," thought Sammy. "If I knew just where they were I'd go over and warn them." But Sammy didn't know just where they were and he knew that it might take him a long time to find them, so he once more began to think of breakfast and then, right then, another thought popped into his head. He thought of Lightfoot the Deer.
+Sammy watched the hunter enter the Green Forest, then he silently followed him. From the way the hunter moved, Sammy decided that he wasn't thinking of Mr. and Mrs. Grouse. "It's Lightfoot the Deer, sure as I live," muttered Sammy. "He ought to be warned. He certainly ought to be warned. I know right where he is. I believe I'll warn him myself."
+Sammy found Lightfoot right where he had expected to. "He's coming!" cried Sammy. "A hunter with a terrible gun is coming!"
+===Chinese===
+于是萨米坐在树顶上，看着那个拿着可怕枪支的猎人。他看到猎人径直朝绿森林走去。"我猜到底还是冲松鸡先生和松鸡太太去的，"萨米想，"要是我知道他们的确切位置，我就去警告他们。"但萨米并不知道他们的确切位置，而且他知道找他们可能要花很长时间，于是他又开始想早餐的事。就在这时，另一个念头跳进了他的脑袋。他想到了白尾鹿轻足。
+
+萨米看着猎人走进绿森林，然后他悄悄地跟了上去。从猎人走路的样子，萨米断定他不是在想松鸡先生和松鸡太太。"是冲白尾鹿轻足去的，千真万确，"萨米嘀咕道，"他应该被警告。他当然应该被警告。我知道他在哪里。我想我自己去警告他。"
+
+萨米在预期的地方找到了轻足。"他来了！"萨米喊道，"一个拿着可怕枪支的猎人来了！"
+
+## VI A Game of Hide and Seek / 一场捉迷藏游戏
+
+===Original===
+There was a game of hide and seek that Danny Meadow Mouse once played with Buster Bear. It was a very dreadful game for Danny. But hard as it was for Danny, it didn't begin to be as hard as the game Lightfoot the Deer was playing with the hunter in the Green Forest.
+In the case of Buster Bear and Danny, the latter had simply to keep out of reach of Buster. As long as Buster didn't get his great paws on Danny, the latter was safe. Then, too, Danny is a very small person. He is so small that he can hide under two or three leaves. Wherever he is, he is pretty sure to find a hiding-place of some sort. His small size gives him advantages in a game of hide and seek. It certainly does. But Lightfoot the Deer is big. He is one of the largest of the people who live in the Green Forest. Being so big, it is not easy to hide.
+Moreover, a hunter with a terrible gun does not have to get close in order to kill. Lightfoot knew all this as he waited for the coming of the hunter of whom Sammy Jay had warned him. He had learned many lessons in the hunting season of the year before and he remembered every one of them. He knew that to forget even one of them might cost him his life. So, standing motionless behind a tangle of fallen trees, Lightfoot listened and watched.
+Presently over in the distance he heard Sammy Jay screaming, "Thief, thief, thief!" A little sigh of relief escaped Lightfoot. He knew that that screaming of Sammy Jay's was a warning to tell him where the hunter was. Knowing just where the hunter was made it easier for Lightfoot to know what to do.
+===Chinese===
+草地鼠丹尼和巴斯特熊曾经玩过一场捉迷藏游戏。对丹尼来说，那是一场非常可怕的游戏。但即使对丹尼来说很艰难，那也远比不上白尾鹿轻足在绿森林里和猎人玩的那场游戏。
+
+在巴斯特熊和丹尼的游戏中，后者只需要躲开巴斯特就行了。只要巴斯特的大爪子抓不到丹尼，丹尼就是安全的。而且丹尼是个非常小的家伙。他小到可以躲在两三片叶子下面。无论他在哪里，他几乎总能找到某种藏身之处。他的小个子在捉迷藏游戏中给了他优势。确实如此。但白尾鹿轻足是个大家伙。他是绿森林里最大的居民之一。个子这么大，要躲起来可不容易。
+
+而且，拿着可怕枪支的猎人不需要靠近就能杀死猎物。轻足在等待松鸦萨米警告他的那个猎人到来时，知道这一切。他在去年的猎季里学到了很多教训，而且他记得每一个。他知道哪怕忘记一个都可能要了他的命。于是，他一动不动地站在一堆倒下的树木后面，仔细倾听、观察。
+
+不久，他听到远处松鸦萨米在尖叫："小偷！小偷！小偷！"轻足轻轻舒了一口气。他知道松鸦萨米的尖叫是在警告他猎人在哪里。知道猎人的确切位置让轻足更容易决定该怎么做。
+
+===Original===
+A Merry Little Breeze came stealing through the Green Forest. It came from behind Lightfoot and danced on towards the hunter with the terrible gun. Instantly Lightfoot began to steal softly away through the Green Forest. He took the greatest care to make no sound. He went in a half-circle, stopping every few steps to listen and test the air with his wonderful nose. Can you guess what Lightfoot was trying to do? He was trying to get behind the hunter so that the Merry Little Breezes would bring to him the dreaded man-scent. So long as Lightfoot could get that scent, he would know where the hunter was, though he could neither see nor hear him. If he had remained where Sammy Jay had found him, the hunter might have come within shooting distance before Lightfoot could have located him.
+So the hunter with the terrible gun walked noiselessly through the Green Forest, stepping with the greatest care to avoid snapping a stick underfoot, searching with keen eye every thicket and likely hiding-place for a glimpse of Lightfoot, and studying the ground for traces to show that Lightfoot had been there.
+===Chinese===
+一阵快乐的小微风悄悄地穿过绿森林。它从轻足身后吹来，朝着拿着可怕枪支的猎人舞去。轻足立刻开始轻轻地在绿森林里穿行。他格外小心不发出任何声音。他走了一个半圆弧，每走几步就停下来倾听，用他那了不起的鼻子测试空气。你能猜到轻足想做什么吗？他想绕到猎人身后去，这样快乐的小微风就会把那可怕的、人的气味带到他面前。只要轻足能闻到那种气味，他就能知道猎人在哪里，即使他既看不见也听不见猎人。如果他留在松鸦萨米找到他的地方，猎人可能会在他定位之前就进入射程。
+
+于是，拿着可怕枪支的猎人无声无息地穿过绿森林，小心翼翼地迈步，避免踩断脚下的树枝，用锐利的眼睛搜寻每一个灌木丛和可能的藏身之处，希望能瞥见轻足，同时仔细研究地面，寻找轻足曾经来过的痕迹。
+
+## VII The Merry Little Breezes Help Lightfoot / 快乐的小微风帮助轻足
+
+===Original===
+Could you have seen the hunter with the terrible gun and Lightfoot the Deer that morning on which the hunting season opened you might have thought that Lightfoot was hunting the hunter instead of the hunter hunting Lightfoot. You see, Lightfoot was behind the hunter instead of in front of him. He was following the hunter, so as to keep track of him. As long as he knew just where the hunter was, he felt reasonably safe.
+The Merry Little Breezes are Lightfoot's best friends. They always bring to him all the different scents they find as they wander through the Green Forest. And Lightfoot's delicate nose is so wonderful that he can take these scents, even though they be very faint, and tell just who or what has made them. So, though he makes the best possible use of his big ears and his beautiful eyes, he trusts more to his nose to warn him of danger. For this reason, during the hunting season when he moves about, he moves in the direction from which the Merry Little Breezes may be blowing. He knows that they will bring to him warning of any danger which may lie in that direction.
+Now the hunter with the terrible gun who was looking for Lightfoot knew all this, for he was wise in the ways of Lightfoot and of the other little people of the Green Forest. When he had entered the Green Forest that morning he had first of all made sure of the direction from which the Merry Little Breezes were coming. Then he had begun to hunt in that direction, knowing that thus his scent would be carried behind him. It is more than likely that he would have reached the hiding-place of Lightfoot the Deer before the latter would have known that he was in the Green Forest, had it not been for Sammy Jay's warning.
+When he reached the tangle of fallen trees behind which Lightfoot had been hiding, he worked around it slowly and with the greatest care, holding his terrible gun ready to use instantly should Lightfoot leap out. Presently he found Lightfoot's footprints in the soft ground and studying them he knew that Lightfoot had known of his coming.
+"It was that confounded Jay," muttered the hunter. "Lightfoot heard him and knew what it meant. I know what he has done; he has circled round so as to get behind me and get my scent. It is a clever trick, a very clever trick, but two can play at that game. I'll just try that little trick myself."
+So the hunter in his turn made a wide circle back, and presently there was none of the dreaded man-smell among the scents which the Merry Little Breezes brought to Lightfoot. Lightfoot had lost track of the hunter.
+===Chinese===
+如果你在猎季开放的那天早上看到了拿着可怕枪支的猎人和白尾鹿轻足，你也许会以为是轻足在猎人，而不是猎人在猎轻足。你看，轻足在猎人后面，而不是前面。他跟着猎人，以便掌握他的行踪。只要他知道猎人的确切位置，他就觉得相当安全。
+
+快乐的小微风是轻足最好的朋友。他们总是在穿越绿森林的时候，把找到的各种气味带给他。轻足那灵敏的鼻子非常了不起，他能分辨出这些气味——即使它们非常微弱——并准确地知道是谁或什么东西留下的。所以，尽管他充分利用了他那双大耳朵和漂亮的眼睛，但他更信赖鼻子来警告他危险。因此，在猎季里他四处走动时，他总是朝着快乐的小微风吹来的方向移动。他知道他们会把可能潜伏在那个方向的危险警告带给他。
+
+现在，那个寻找轻足的拿着可怕枪支的猎人知道这一切，因为他精通轻足和绿森林其他小家伙们的习性。那天早上他进入绿森林时，首先确认了快乐的小微风从哪个方向吹来。然后他开始朝那个方向搜索，知道这样他的气味就会被吹到身后。如果不是松鸦萨米的警告，他很可能在轻足知道他在绿森林里之前就到达了轻足的藏身之处。
+
+当他到达轻足藏身的那堆倒下的树木时，他非常缓慢、非常小心地绕着它走，随时准备在轻足跳出来时立刻使用他的可怕枪支。很快他在松软的地面上发现了轻足的脚印，仔细研究后他知道轻足已经知道他来了。
+
+"是那只该死的松鸦，"猎人嘀咕道，"轻足听到了他的叫声，知道那是什么意思。我知道他做了什么；他绕了一圈到我身后来闻我的气味。这是一个聪明的把戏，非常聪明的把戏，但两个人也能玩这个游戏。我也来试试这个小把戏。"
+
+于是猎人也绕了一个大圈回来，很快快乐的小微风带给轻足的气味中就不再有那可怕的人的气味了。轻足失去了猎人的踪迹。
+
+## VIII Wit Against Wit / 斗智斗勇
+
+===Original===
+It was a dreadful game the hunter with the terrible gun and Lightfoot the Deer were playing in the Green Forest. It was a matching of wit against wit, the hunter seeking to take Lightfoot's life, and Lightfoot seeking to save it. The experience of other years had taught Lightfoot much of the ways of hunters and not one of the things he had learned about them was forgotten. But the hunter in his turn knew much of the ways of Deer. So it was that each was trying his best to outguess the other.
+When the hunter found the hiding-place Lightfoot had left at the warning of Sammy Jay he followed Lightfoot's tracks for a short distance. It was slow work, and only one whose eyes had been trained to notice little things could have done it. You see, there was no snow, and only now and then, when he had stepped on a bit of soft ground, had Lightfoot left a footprint. But there were other signs which the hunter knew how to read — a freshly upturned leaf here, and here, a bit of moss lightly crushed. These things told the hunter which way Lightfoot had gone.
+Slowly, patiently, watchfully, the hunter followed. After a while he stopped with a satisfied grin. "I thought as much," he muttered. "He heard that pesky Jay and circled around so as to get my scent. I'll just cut across to my old trail and unless I am greatly mistaken, I'll find his tracks there."
+So, swiftly but silently, the hunter cut across to his old trail, and in a few moments he found just what he expected — one of Lightfoot's footprints. Once more he grinned.
+"Well, old fellow, I've outguessed you this time," said he to himself. "I am behind you and the wind is from you to me, so that you cannot get my scent. I wouldn't be a bit surprised if you're back right where you started from, behind that old windfall." He at once began to move forward silently and cautiously, with eyes and ears alert and his terrible gun ready for instant use.
+===Chinese===
+拿着可怕枪支的猎人和白尾鹿轻足在绿森林里玩着一场可怕的游戏。这是一场斗智斗勇的较量，猎人要夺走轻足的生命，轻足要保住自己的生命。多年的经历教会了轻足许多猎人的伎俩，他学到的每一样都没有忘记。而猎人同样也精通鹿的习性。于是双方都竭尽全力想猜透对方的心思。
+
+当猎人找到轻足在松鸦萨米警告下离开的藏身之处时，他沿着轻足的足迹跟踪了一小段距离。这是一项缓慢的工作，只有那些眼睛经过训练、能注意到微小细节的人才能做到。你看，没有雪，只有偶尔当轻足踩到一小块松软地面时才会留下脚印。但还有其他猎人懂得辨认的痕迹——这里一片刚翻过来的叶子，那里一小块被轻轻压碎的苔藓。这些告诉了猎人轻足往哪个方向去了。
+
+猎人缓慢地、耐心地、警觉地跟踪着。过了一会儿，他带着满意的笑容停了下来。"果然如此，"他嘀咕道，"他听到了那只讨厌的松鸦的叫声，绕了一圈来闻我的气味。我只要抄近路回到我原来的路上去，除非我大错特错，我就会在那里发现他的脚印。"
+
+于是猎人迅速而无声地抄近路回到了他原来的路上，不一会儿他就发现了他预期的东西——轻足的一个脚印。他又一次咧嘴笑了。
+
+"好了，老伙计，这次我比你聪明，"他自言自语道，"我在你后面，风从你那边吹向我这边，所以你闻不到我的气味。如果你回到你出发的地方——那棵倒下的老树后面，我一点也不会惊讶。"他立刻开始无声地、谨慎地向前移动，眼睛和耳朵警觉着，可怕的枪随时准备使用。
+
+===Original===
+Now when Lightfoot, following behind the hunter, had lost the scent of the latter, he guessed right away that the latter had found his tracks and had started to follow them. Lightfoot stood still and listened with all his might for some little sound to tell him where the hunter was. But there was no sound and after a little Lightfoot began to move on. He didn't dare remain still, lest the hunter should creep up within shooting distance. There was only one direction in which it was safe for Lightfoot to move, and that was the direction from which the Merry Little Breezes were blowing. So long as they brought him none of the dreaded man-smell, he knew that he was safe. The hunter might be behind him — probably he was — but ahead of him, so long as the Merry Little Breezes were blowing in his face and brought no man-smell, was safety.
+===Chinese===
+现在，当跟在猎人身后的轻足闻不到猎人的气味时，他立刻猜到猎人发现了他的足迹并开始跟踪了。轻足站住不动，拼命倾听任何能告诉他猎人位置的微小声音。但什么声音也没有，过了一会儿轻足开始继续走动。他不敢一直站着不动，以免猎人悄悄爬到射击距离之内。轻足只有一个安全的移动方向，那就是快乐的小微风吹来的方向。只要他们没有给他带来那可怕的人的气味，他就知道自己是安全的。猎人可能在他身后——很可能就在身后——但在他前面，只要快乐的小微风迎面吹来，没有带来人的气味，那就是安全。
+
+## IX Lightfoot Becomes Uncertain / 轻足变得犹豫不决
+
+===Original===
+Lightfoot the Deer traveled on through the Green Forest, straight ahead in the direction from which the Merry Little Breezes were blowing. Every few steps he would raise his delicate nose and test all the scents that the Merry Little Breezes were bringing. So long as he kept the Merry Little Breezes blowing in his face, he could be sure whether or not there was danger ahead of him.
+Lightfoot uses his nose very much as you and I use our eyes. It tells him the things he wants to know. He knew that Reddy Fox had been along ahead of him, although he didn't get so much as a glimpse of Reddy's red coat. Once he caught just the faintest of scents which caused him to stop abruptly and test the air more carefully than ever. It was the scent of Buster Bear. But it was so very faint that Lightfoot knew Buster was not near, so he went ahead again, but even more carefully than before. After a little he couldn't smell Buster at all, so he knew then that Buster had merely passed that way when he was going to some other part of the Green Forest.
+Lightfoot knew that he had nothing to fear in that direction so long as the Merry Little Breezes brought him none of the dreaded man-scent, and he knew that he could trust the Merry Little Breezes to bring him that scent if there should be a man anywhere in front of him. You know the Merry Little Breezes are Lightfoot's best friends. But Lightfoot didn't want to keep going in that direction all day.
+It would take him far away from that part of the Green Forest with which he was familiar and which he called home. It might in time take him out of the Green Forest and that wouldn't do at all. So after a while Lightfoot became uncertain. He didn't know just what to do. You see, he couldn't tell whether or not that hunter with the terrible gun was still following him.
+Every once in a while he would stop in a thicket of young trees or behind a tangle of fallen trees uprooted by the wind. There he would stand, facing the direction from which he had come, and watch and listen for some sign that the hunter was still following. But after a few minutes of this he would grow uneasy and then bound away in the direction from which the Merry Little Breezes were blowing, so as to be sure of not running into danger.
+"If only I could know if that hunter is still following, I would know better what to do," thought Lightfoot. "I've got to find out."
+===Chinese===
+
+## IX Lightfoot Becomes Uncertain / 轻足变得犹豫不决
+
+白尾鹿轻足继续在绿森林里前行，径直朝着快乐的小微风吹来的方向走。每走几步，他就会抬起灵敏的鼻子，测试快乐的小微风带来的所有气味。只要他让快乐的小微风迎面吹来，他就能确定前方是否有危险。
+
+轻足用鼻子的方式，就像你我用眼睛一样。鼻子告诉他他想知道的事情。他知道狐狸雷迪在他前面走过，尽管他连雷迪红红的皮毛的影子都没看到。有一次他闻到了极其微弱的气味，让他立刻停下来比以往更仔细地测试空气。那是巴斯特熊的气味。但气味非常微弱，轻足知道巴斯特不在附近，于是他又继续前进，但比之前更加小心了。过了一会儿他完全闻不到巴斯特的气味了，于是他明白巴斯特只是路过这里，去了绿森林的其他地方。
+
+轻足知道只要快乐的小微风没有给他带来那可怕的人的气味，在这个方向他就没有什么好怕的。他也知道，如果前方有任何人类，快乐的小微风会把那种气味带给他。你知道的，快乐的小微风是轻足最好的朋友。但轻足不想整天都朝这个方向走。
+
+这会把他带到远离他熟悉的、称之为家的那部分绿森林。最终可能会把他带出绿森林，那可不行。所以过了一会儿，轻足变得犹豫不决了。他不知道该怎么办。你看，他无法判断那个拿着可怕枪支的猎人是否还在跟踪他。
+
+他时不时会在一片小树丛里或一堆被风连根拔起的倒树后面停下来。他站在那里，面朝来时的方向，观察和倾听是否有猎人仍在跟踪的迹象。但过几分钟后他就会变得不安起来，然后朝着快乐的小微风吹来的方向跳走，以确保不会撞上危险。
+
+"要是我能知道那个猎人是否还在跟踪我，我就能更好地决定该怎么办了，"轻足想，"我得弄清楚。"
+
+## X Lightfoot's Clever Trick / 轻足的聪明把戏
+
+===Original===
+Lightfoot the Deer is smart. Yes, sir, Lightfoot the Deer is smart. He has to be, especially in the hunting season, to save his life. If he were not smart he would have been killed long ago. He never makes the foolish mistake of thinking that other people are not smart. He knew that the hunter who had started out to follow him early that morning was not one to be easily discouraged or to be fooled by simple tricks. He had a very great respect for the smartness of that hunter. He knew that he couldn't afford to be careless for one little minute.
+The certainty of danger is sometimes easier to bear than the uncertainty of not knowing whether or not there really is any danger. Lightfoot felt that if he could know just where the hunter was, he himself would know better what to do. The hunter might have become discouraged and given up following him. In that case he could rest and stop worrying. It would be better to know that he was being followed than not to know. But how was he to find out? Lightfoot kept turning this over and over in his mind as he traveled through the Green Forest. Then an idea came to him.
+"I know what I'll do. I know just what I'll do," said Lightfoot to himself. "I'll find out whether or not that hunter is still following me and I'll get a little rest. Goodness knows, I need a rest."
+Lightfoot bounded away swiftly and ran for some distance, then he turned and quickly, but very, very quietly, returned in the direction from which he had just come but a little to one side of his old trail. After a while he saw what he was looking for, a pile of branches which woodchoppers had left when they had trimmed the trees they had cut down. This was near the top of a little hill. Lightfoot went up the hill and stopped behind the pile of brush. For a few moments he stood there perfectly still, looking and listening. Then, with a little sigh of relief, he lay down, where, without being in any danger of being seen himself, he could watch his old trail through the hollow at the bottom of the hill. If the hunter were still following him, he would pass through that hollow in plain sight.
+===Chinese===
+
+## X Lightfoot's Clever Trick / 轻足的聪明把戏
+
+白尾鹿轻足很聪明。是的，先生，白尾鹿轻足很聪明。他必须聪明，尤其是在猎季里，才能保住性命。如果他不聪明，他早就被杀了。他从不犯那种自以为别人不聪明的愚蠢错误。他知道那天一大早就开始跟踪他的猎人不是一个容易气馁或会被简单把戏愚弄的人。他对那个猎人的聪明才智非常尊敬。他知道他不能有一刻的疏忽。
+
+确定的危险有时候比不确定是否真的有危险更容易承受。轻足觉得，如果他能知道猎人的确切位置，他自己就能更好地决定该怎么办。猎人可能已经气馁放弃了跟踪。那样的话他就可以休息，不用再担心了。知道有人在跟踪比不知道要好。但他怎么才能弄清楚呢？轻足在穿过绿森林的时候，一遍又一遍地想着这个问题。然后一个主意冒了出来。
+
+"我知道该怎么做了。我知道该怎么做了，"轻足自言自语道，"我要弄清楚那个猎人是否还在跟踪我，然后我休息一下。天知道，我需要休息。"
+
+轻足迅速跑开，跑了一段距离，然后他转过身来，很快但非常非常安静地回到了他刚才来的方向，但稍微偏离了他原来的路线。过了一会儿他看到了他要找的东西——一堆伐木工人修剪砍倒的树木时留下的树枝。这在一座小山丘的顶部附近。轻足上了山，停在那堆灌木后面。他在那里一动不动地站了一会儿，观察和倾听。然后，他轻轻舒了一口气，躺了下来。在这个位置，他自己不会被发现，却可以通过山丘底部的空地观察他原来的路线。如果猎人还在跟踪他，他就会穿过那片空地，一览无余。
+
+===Original===
+For a long tune Lightfoot rested comfortably behind the pile of brush. There was not a suspicious movement or a suspicious sound to show that danger was abroad in the Green Forest. He saw Mr. and Mrs. Grouse fly down across the hollow and disappear among the trees on the other side. He saw Unc' Billy Possum looking over a hollow tree and guessed that Unc' Billy was getting ready to go into winter quarters. He saw Jumper the Hare squat down under a low-hanging branch of a hemlock-tree and prepare to take a nap. He heard Drummer the Woodpecker at work drilling after worms in a tree not far away. Little by little Lightfoot grew easy in his mind. It must be that that hunter had become discouraged and was no longer following him.
+===Chinese===
+轻足在那堆灌木后面舒舒服服地休息了很长时间。没有可疑的动静或可疑的声音表明绿森林里有危险。他看见松鸡先生和松鸡太太飞过空地，消失在对面的树林里。他看见比利·负鼠大叔在查看一棵空心树，猜到比利大叔是在准备进入越冬住所。他看见野兔跳跳蹲在一棵铁杉树低垂的树枝下，准备打个盹。他听见啄木鸟鼓手在不远处的一棵树上忙着钻洞找虫子。轻足的心情渐渐放松了。那个猎人一定已经气馁了，不再跟踪他了。
+
+## XI The Hunted Watches the Hunter / 被猎者观察猎人
+
+===Original===
+It was so quiet and peaceful and altogether lovely there in the Green Forest, where Lightfoot the Deer lay resting behind a pile of brush near the top of a little hill, that it didn't seem possible such a thing as sudden death could be anywhere near. It didn't seem possible that there could be any need for watchfulness. But Lightfoot long ago had learned that often danger is nearest when it seems least to be expected. So, though he would have liked very much to have taken a nap, Lightfoot was too wise to do anything so foolish. He kept his beautiful, great, soft eyes fixed in the direction from which the hunter with the terrible gun would come if he were still following that trail. He kept his great ears gently moving to catch every little sound.
+Lightfoot had about decided that the hunter had given up hunting for that day, but he didn't let this keep him from being any the less watchful. It was better to be overwatchful than the least bit careless. By and by, Lightfoot's keen ears caught the sound of the snapping of a little stick in the distance. It was so faint a sound that you or I would have missed it altogether. But Lightfoot heard it and instantly he was doubly alert, watching in the direction from which that faint sound had come. After what seemed a long, long time he saw something moving, and a moment later a man came into view. It was the hunter and across one arm he carried the terrible gun.
+Lightfoot knew now that this hunter had patience and perseverance and had not yet given up hope of getting near enough to shoot Lightfoot. He moved forward slowly, setting each foot down with the greatest care, so as not to snap a stick or rustle the leaves. He was watching sharply ahead, ready to shoot should he catch a glimpse of Lightfoot within range.
+Right along through the hollow at the foot of the little hill below Lightfoot the hunter passed. He was no longer studying the ground for Lightfoot's tracks, because the ground was so hard and dry down there that Lightfoot had left no tracks. He was simply hunting in the direction from which the Merry Little Breezes were blowing because he knew that Lightfoot had gone in that direction, and he also knew that if Lightfoot were still ahead of him, his scent could not be carried to Lightfoot. He was doing what is called "hunting upwind."
+Lightfoot kept perfectly still and watched the hunter disappear among the trees. Then he silently got to his feet, shook himself lightly, and noiselessly stole away over the hilltop towards another part of the Green Forest. He felt sure that that hunter would not find him again that day.
+===Chinese===
+
+## XI The Hunted Watches the Hunter / 被猎者观察猎人
+
+绿森林里那么安静祥和、那么可爱，白尾鹿轻足在小山丘顶上一堆灌木后面休息着，似乎不可能有什么突然死亡的事情会发生在附近。似乎根本不需要警觉。但轻足早就学会了，危险往往在最意想不到的时候离你最近。所以，尽管他非常想打个盹，轻足足够聪明，不会做这么傻的事。他那美丽、温柔的大眼睛一直盯着拿着可怕枪支的猎人可能来的方向——如果猎人还在跟踪的话。他那双大耳朵轻轻转动着，捕捉每一个细微的声音。
+
+轻足几乎已经认定猎人那天放弃了打猎，但他并没有因此而减少警惕。宁可过度警觉，也不能有一点点疏忽。终于，轻足敏锐的耳朵捕捉到了远处一根小树枝折断的声音。那声音非常微弱，你我根本听不到。但轻足听到了，他立刻加倍警觉起来，注视着那微弱声音传来的方向。过了仿佛很长很长的时间，他看到有什么东西在动，不一会儿一个人出现在视野里。是那个猎人，一只胳膊上挎着那把可怕的枪。
+
+轻足现在知道这个猎人有耐心和毅力，还没有放弃靠近到能射杀轻足的希望。他缓慢地向前移动，每一步都极其小心地放下，以免踩断树枝或弄响树叶。他锐利地注视着前方，准备在看到轻足进入射程时立刻开枪。
+
+猎人径直从轻足下方小山丘底部的空地走了过去。他不再研究地面寻找轻足的足迹，因为那里的地面又硬又干，轻足没有留下任何足迹。他只是朝着快乐的小微风吹来的方向搜索，因为他知道轻足往那个方向去了，而且他也知道如果轻足还在他前面，他的气味不可能被吹到轻足那里。他正在做所谓的"逆风追猎"。
+
+轻足一动不动地看着猎人消失在树林中。然后他无声地站起来，轻轻抖了抖身子，悄无声息地翻过山顶，朝绿森林的另一个方向走去。他确信那个猎人那天不会再找到他了。
+
+## XII Lightfoot Visits Paddy the Beaver / 轻足拜访海狸帕迪
+
+===Original===
+Deep in the Green Forest is the pond where lives Paddy the Beaver. It is Paddy's own pond, for he made it himself. He made it by building a dam across the Laughing Brook.
+When Lightfoot bounded away through the Green Forest, after watching the hunter pass through the hollow below him, he remembered Paddy's pond. "That's where I'll go," thought Lightfoot. "It is such a lonesome part of the Green Forest that I do not believe that hunter will come there. I'll just run over and make Paddy a friendly call."
+So Lightfoot bounded along deeper and deeper into the Green Forest. Presently through the trees he caught the gleam of water. It was Paddy's pond. Lightfoot approached it cautiously. He felt sure he was rid of the hunter who had followed him so far that day, but he knew that there might be other hunters in the Green Forest. He knew that he couldn't afford to be careless for even one little minute. Lightfoot had lived long enough to know that most of the sad things and dreadful things that happen in the Green Forest and on the Green Meadows are due to carelessness. No one who is hunted, be he big or little, can afford ever to be careless.
+Now Lightfoot had known of hunters hiding near water, hoping to shoot him when he came to drink. That always seemed to Lightfoot a dreadful thing, an unfair thing. But hunters had done it before and they might do it again. So Lightfoot was careful to approach Paddy's pond upwind. That is, he approached the side of the pond from which the Merry Little Breezes were blowing toward him, and all the time he kept his nose working. He knew that if any hunters were hidden there, the Merry Little Breezes would bring him their scent and thus warn him.
+He had almost reached the edge of Paddy's pond when from the farther shore there came a sudden crash. It startled Lightfoot terribly for just an instant. Then he guessed what it meant. That crash was the falling of a tree. There wasn't enough wind to blow over even the most shaky dead tree. There had been no sound of axes, so he knew it could not have been chopped down by men. It must be that Paddy the Beaver had cut it, and if Paddy had been working in daylight, it was certain that no one had been around that pond for a long time.
+So Lightfoot hurried forward eagerly, cautiously. When he reached the bank he looked across towards where the sound of that falling tree had come from; a branch of a tree was moving along in the water and half hidden by it was a brown head. It was Paddy the Beaver taking the branch to his food pile.
+===Chinese===
+
+## XII Lightfoot Visits Paddy the Beaver / 轻足拜访海狸帕迪
+
+绿森林深处是海狸帕迪住的池塘。这是帕迪自己的池塘，因为他自己建造的。他在笑溪上筑了一道水坝造了这个池塘。
+
+当轻足在看着猎人从下方的空地走过之后，朝绿森林深处跳去时，他想起了帕迪的池塘。"我就去那里，"轻足想，"那是绿森林里一个偏僻的地方，我不相信那个猎人会去那里。我去拜访一下帕迪，跟他打个招呼。"
+
+于是轻足跳着走，越来越深入绿森林。不久，透过树木他看到了水面的闪光。那是帕迪的池塘。轻足谨慎地靠近。他确信已经甩掉了那天跟踪他那么远的猎人，但他知道绿森林里可能还有其他猎人。他知道他不能有一刻的疏忽。轻足活了这么久，知道绿森林和绿草地上发生的大多数悲伤和可怕的事情都是因为粗心大意。被追猎的家伙，无论大小，都不能有丝毫的粗心。
+
+轻足知道猎人会藏在水源附近，希望在他来喝水时射杀他。轻足总觉得这是件可怕的事，不公平的事。但猎人以前这么做过，他们可能还会再做。所以轻足小心地逆风靠近帕迪的池塘。也就是说，他从快乐的小微风吹向他的那一侧靠近池塘，而且他一直让鼻子不停地工作。他知道如果那里藏着任何猎人，快乐的小微风会把他们的气味带给他，从而警告他。
+
+他几乎到达帕迪池塘的边缘时，对岸突然传来一声巨响。那一瞬间轻足被吓坏了。然后他猜到了那是什么意思。那声巨响是一棵树倒下的声音。风不够大，连最摇晃的枯树都吹不倒。也没有斧头的声音，所以他知道不是人砍倒的。一定是海狸帕迪砍的，如果帕迪在白天干活，那肯定是说已经很久没有人来过这个池塘了。
+
+于是轻足急切而谨慎地向前走去。当他到达岸边时，他朝那棵倒下的树发出声音的方向望去——一根树枝在水里移动着，半掩在树枝后面的是一个棕色的脑袋。那是海狸帕迪正把树枝拖向他的食物堆。
+
+## XIII Lightfoot and Paddy Become Partners / 轻足和帕迪结成伙伴
+
+===Original===
+The instant Lightfoot saw Paddy the Beaver he knew that for the time being, at least, there was no danger. He knew that Paddy is one of the shyest of all the little people of the Green Forest and that when he is found working in the daytime it means that he has been undisturbed for a long time; otherwise he would work only at night.
+Paddy saw Lightfoot almost as soon as he stepped out on the bank. He kept right on swimming with the branch of a poplar-tree until he reached his food pile, which, you know, is in the water. There he forced the branch down until it was held by other branches already sunken in the pond. This done, he swam over to where Lightfoot was watching. "Hello, Lightfoot!" he exclaimed. "You are looking handsomer than ever. How are you feeling these fine autumn days?"
+"Anxious," replied Lightfoot. "I am feeling terribly anxious. Do you know what day this is?"
+"No," replied Paddy, "I don't know what day it is, and I don't particularly care. It is enough for me that it is one of the finest days we've had for a long time."
+"I wish I could feel that way," said Lightfoot wistfully. "I wish I could feel that way, Paddy, but I can't. No, sir, I can't. You see, this is the first of the most dreadful days in all the year for me. The hunters started looking for me before Mr. Sun was really out of bed. At least one hunter did, and I don't doubt there are others. I fooled that one, but from now to the end of the hunting season there will not be a single moment of daylight when I will feel absolutely safe."
+Paddy crept out on the bank and chewed a little twig of poplar thoughtfully. Paddy says he can always think better if he is chewing something. "That's bad news, Lightfoot. I'm sorry to hear it. I certainly am sorry to hear it," said Paddy. "Why anybody wants to hunt such a handsome fellow as you are, I cannot understand. My, but that's a beautiful set of antlers you have!"
+"They are the best I've ever had; but do you know, Paddy, I suspect that they may be one of the reasons I am hunted so," replied Lightfoot a little sadly. "Good looks are not always to be desired. Have you seen any hunters around here lately?"
+Paddy shook his Lead. "Not a single hunter," he replied. "I tell you what it is, Lightfoot, let's be partners for a while. You stay right around my pond. If I see or hear or smell anything suspicious, I'll warn you. You do the same for me. Two sets of eyes, ears and noses are better than one. What do you say, Lightfoot?"
+"I'll do it," replied Lightfoot.
+===Chinese===
+
+## XIII Lightfoot and Paddy Become Partners / 轻足和帕迪结成伙伴
+
+轻足一看到海狸帕迪，就知道至少暂时没有危险了。他知道帕迪是绿森林里最害羞的小家伙之一，如果在白天被发现他在干活，那就意味着他已经很久没有被打扰了；否则他只在夜间工作。
+
+帕迪几乎在轻足踏上岸的同时就看到了他。他继续拖着一根白杨树枝游到他的食物堆——你知道的，食物堆在水里——然后他把树枝按下去，让它被已经沉在池塘里的其他树枝压住。做完这些后，他游到轻足正在观看的地方。"你好，轻足！"他喊道，"你看起来比以前更英俊了。这些美好的秋日你感觉怎么样？"
+
+"焦虑，"轻足回答，"我感到非常焦虑。你知道今天是什么日子吗？"
+
+"不知道，"帕迪回答，"我不知道今天是什么日子，我也不太在意。对我来说，只要知道这是我们很久以来最好的日子之一就够了。"
+
+"我希望我能那样想，"轻足渴望地说，"我希望我能那样想，帕迪，可我做不到。不，先生，我做不到。你看，今天是一年中对我来说最可怕的日子的开始。猎人们在太阳先生还没真正起床的时候就开始找我了。至少有一个猎人这么做了，我不怀疑还有其他人。我骗过了那一个，但从现在到猎季结束，白天的每一刻我都不会感到绝对安全。"
+
+帕迪爬到岸上，若有所思地嚼着一小根白杨树枝。帕迪说他总是在嚼东西的时候想事情想得更好。"这是个坏消息，轻足。听到这个我很遗憾。我真的很遗憾，"帕迪说，"我不明白为什么有人想追猎像你这样英俊的家伙。哎呀，你那对鹿角可真漂亮！"
+
+"它们是我有过的最好的；但你知道吗，帕迪，我怀疑它们可能就是我被这么多人追猎的原因之一，"轻足有点悲伤地回答，"好看并不总是好事。你最近在附近看到过猎人吗？"
+
+帕迪摇了摇头。"一个猎人也没有，"他回答，"我跟你说，轻足，我们做一段时间的伙伴吧。你就待在我的池塘周围。如果我看到、听到或闻到任何可疑的东西，我就警告你。你也为我做同样的事。两双眼睛、两对耳朵、两个鼻子比一个好。你说呢，轻足？"
+
+"我同意，"轻足回答。
+
+## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
+
+===Original===
+It was a queer partnership, that partnership between Lightfoot and Paddy, but it was a good partnership. They had been the best of friends for a long time. Paddy had always been glad to have Lightfoot visit his pond. To tell the truth, he was rather fond of handsome Lightfoot. You know Paddy is himself not at all handsome. On land he is a rather clumsy-looking fellow and really homely. So he admired Lightfoot greatly. That is one reason why he proposed that they be partners.
+Lightfoot himself thought the idea a splendid one. He spent that night browsing not far from Paddy's pond. With the coming of daylight he lay down in a thicket of young hemlock-trees near the upper end of the pond. It was a quiet, peaceful day. It was so quiet and peaceful and beautiful it was hard to believe that hunters with terrible guns were searching the Green Forest for beautiful Lightfoot. But they were, and Lightfoot knew that sooner or later one of them would be sure to visit Paddy's pond. So, though he rested and took short naps all through that beautiful day, he was anxious. He couldn't help but be.
+The next morning found Lightfoot back in the same place. But this morning he took no naps. He rested, but all the time he was watchful and alert. A feeling of uneasiness possessed him. He felt in his bones that danger in the shape of a hunter with a terrible gun was not far distant.
+But the hours slipped away, and little by little he grew less uneasy. He began to hope that that day would prove as peaceful as the previous day had been. Then suddenly there was a sharp report from the farther end of Paddy's pond. It was almost like a pistol shot. However, it wasn't a pistol shot. It wasn't a shot at all. It was the slap of Paddy's broad tail on the surface of the water. Instantly Lightfoot was on his feet. He knew just what that meant. He knew that Paddy had seen or heard or smelled a hunter.
+It was even so. Paddy had heard a dry stick snap. It was a very tiny snap, but it was enough to warn Paddy. With only his head above water he had watched in the direction from which that sound had come. Presently, stealing quietly along towards the pond, a hunter had come in view. Instantly Paddy had brought his broad tail down on the water with all his force. He knew that Lightfoot would know that that meant danger. Then Paddy had dived, and swimming under water, had sought the safety of his house. He had done his part, and there was nothing more he could do.
+===Chinese===
+
+## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
+
+轻足和帕迪之间的伙伴关系很奇特，但却是很好的伙伴关系。他们做了很长时间的好朋友了。帕迪一直很高兴轻足来拜访他的池塘。说实话，他挺喜欢英俊的轻足的。你知道帕迪自己一点也不英俊。在陆地上他看起来笨笨的，确实不好看。所以他非常羡慕轻足。这是他提议做伙伴的原因之一。
+
+轻足自己也觉得这个主意棒极了。那天晚上他在帕迪池塘附近吃草。天一亮，他就躺在池塘上端附近的一片小铁杉树丛里。那是安静、祥和的一天。那么安静、祥和、美丽，很难相信拿着可怕枪支的猎人正在绿森林里搜索美丽的轻足。但他们确实在搜索，轻足知道他们中迟早有人一定会来帕迪的池塘。所以，尽管他整个美丽的白天都在休息、打盹，他还是焦虑不安。他忍不住焦虑。
+
+第二天早上轻足回到了同一个地方。但今天早上他没有打盹。他休息着，但一直保持着警觉和警惕。一种不安的感觉笼罩着他。他凭直觉感到，一个拿着可怕枪支的猎人的危险并不遥远。
+
+但时间一点点过去，他渐渐不那么不安了。他开始希望那天会像前一天一样平静。然后突然，帕迪池塘的远端传来一声清脆的响声。几乎像是一声枪响。不过那不是枪响。那根本不是枪响。那是帕迪的宽尾巴拍打水面的声音。轻足立刻站了起来。他知道那是什么意思。他知道帕迪看到了或听到了或闻到了一个猎人。
+
+确实如此。帕迪听到了一根干树枝折断的声音。那声音非常微小，但足以警告帕迪。他只露出脑袋在水面上，朝声音传来的方向观察。不久，一个猎人正悄悄地朝池塘走来，出现在视野里。帕迪立刻用尽全力把宽尾巴拍在水面上。他知道轻足会明白那意味着危险。然后帕迪潜入水中，游到了他的房子里寻求安全。他已经做了他该做的，再没有别的事可做了。
+
+## XV The Three Watchers / 三个观察者
+
+===Original===
+When Paddy the Beaver slapped the water with his broad tail, making a noise like a pistol shot, Lightfoot understood that this was meant as a warning of danger. He was on his feet instantly, with eyes, ears and nose seeking the cause of Paddy's warning. After a moment or two he stole softly up to the top of a little ridge some distance back from Paddy's pond, but from the top of which he could see the whole of the pond. There he hid among some close-growing young hemlock-trees. It wasn't long before he saw a hunter with a terrible gun come down to the shore of the pond.
+Now the hunter had heard Paddy slap the water with his broad tail. Of course. There would have been something very wrong with his ears had he failed to hear it.
+"Confound that Beaver!" muttered the hunter crossly. "If there was a Deer anywhere around this pond, he probably is on his way now. I'll have a look around and see if there are any signs."
+So the hunter went on to the edge of Paddy's pond and then began to walk around it, studying the ground as he walked. Presently he found the footprints of Lightfoot in the mud where Lightfoot had gone down to the pond to drink.
+"I thought as much," muttered the hunter. "Those tracks were made last night. That Deer probably was lying down somewhere near here, and I might have had a shot but for that pesky Beaver. I'll just look the land over, and then I think I'll wait here awhile. If that Deer isn't too badly scared, he may come back."
+So the hunter went quite around the pond, looking into all likely hiding-places. He found where Lightfoot had been lying, and he knew that in all probability Lightfoot had been there when Paddy gave the danger signal.
+"It's of no use for me to try to follow him," thought the hunter. "It is too dry for me to track him. He may not be so badly scared, after all. I'll just find a good place and wait."
+So the hunter found an old log behind some small trees and there sat down. He could see all around Paddy's pond. He sat perfectly still. He was a clever hunter and he knew that so long as he did not move he was not likely to be noticed by any sharp eyes that might come that way. What he didn't know was that Lightfoot had been watching him all the time and was even then standing where he could see him. And another thing he didn't know was that Paddy the Beaver had come out of his house and, swimming under water, had reached a hiding-place on the opposite shore from which he too had seen the hunter sit down on the log. So the hunter watched for Lightfoot, and Lightfoot and Paddy watched the hunter.
+===Chinese===
+
+## XV The Three Watchers / 三个观察者
+
+当海狸帕迪用他的宽尾巴拍打水面，发出像枪响一样的声音时，轻足明白这是在警告危险。他立刻站了起来，眼睛、耳朵和鼻子都在搜寻帕迪发出警告的原因。过了一会儿，他悄悄地溜到帕迪池塘后面一段距离的一座小山脊顶上，从那里可以看到整个池塘。他躲在一些密密生长的小铁杉树丛里。没过多久，他就看到一个拿着可怕枪支的猎人来到了池塘边。
+
+猎人当然听到了帕迪用宽尾巴拍打水面的声音。当然。如果他的耳朵没听到，那他的耳朵一定出了大问题。
+
+"该死的海狸！"猎人气呼呼地嘀咕道，"如果这池塘附近有任何鹿，他现在大概已经在逃跑了。我去看看有没有什么痕迹。"
+
+于是猎人走到帕迪池塘的边缘，开始绕着池塘走，一边走一边研究地面。很快他在轻足下去喝水的泥地里发现了轻足的脚印。
+
+"果然如此，"猎人嘀咕道，"这些脚印是昨晚留下的。那只鹿大概就躺在附近什么地方，要不是那只讨厌的海狸，我可能已经开了一枪了。我去看看周围的地形，然后我想我在这里等一会儿。如果那只鹿没有被吓得太厉害，他可能会回来。"
+
+于是猎人绕着池塘走了一圈，查看所有可能的藏身之处。他找到了轻足躺过的地方，他知道轻足很可能在帕迪发出危险信号时就躺在那里。
+
+"试图跟踪他是没用的，"猎人想，"太干了，我没法追踪他。也许他没有被吓得太厉害。我还是找个好地方等着吧。"
+
+于是猎人找到了一些小树后面的一根旧原木，坐在了那里。他可以看到帕迪池塘的四周。他一动不动地坐着。他是一个聪明的猎人，他知道只要他不动，即使有敏锐的眼睛朝这边看，也不太可能注意到他。他不知道的是，轻足一直在监视着他，而且就站在能看到他的地方。他不知道的另一件事是，海狸帕迪已经从他的房子里出来，游到了对岸的一个藏身处，从那里他也看到了猎人坐在原木上。于是猎人等着轻足，而轻足和帕迪看着猎人。
+
+## XVI Visitors to Paddy's Pond / 帕迪池塘的访客
+
+===Original===
+That hunter was a man of patience. Also he was a man who understood the little people of the Green Forest and the Green Meadows. He knew that if he would not be seen he must not move. So he didn't move. He kept as motionless as if he were a part of the very log on which he was sitting.
+For some time there was no sign of any living thing. Then, from over the tree tops in the direction of the Big River, came the whistle of swift wings, and Mr. and Mrs. Quack alighted with a splash in the pond. For a few moments they sat on the water, a picture of watchful suspicion. They were looking and listening to make sure that no danger was near. Satisfied at last, they began to clean their feathers. It was plain that they felt safe. Paddy the Beaver was tempted to warn them that they were not as safe as they thought, but as long as the hunter did not move Paddy decided to wait.
+Now the hunter was sorely tempted to shoot these Ducks, but he knew that if he did he would have no chance that day to get Lightfoot the Deer, and it was Lightfoot he wanted. So Mr. and Mrs. Quack swam about within easy range of that terrible gun without once suspecting that danger was anywhere near.
+By and by the hunter's keen eyes caught a movement at one end of Paddy's dam. An instant later Bobby Coon appeared. It was clear that Bobby was quite unsuspicious. He carried something, but just what the hunter could not make out. He took it down to the edge of the water and there carefully washed it. Then he climbed up on Paddy's dam and began to eat. You know Bobby Coon is very particular about his food. Whenever there is water near, Bobby washes his food before eating. Once more the hunter was tempted, but did not yield to the temptation, which was a very good thing for Bobby Coon.
+All this Lightfoot saw as he stood among the little hemlock-trees at the top of the ridge behind the hunter. He saw and he understood. "It is because he wants to kill me that he doesn't shoot at Mr. and Mrs. Quack or Bobby Coon," thought Lightfoot a little bitterly. "What have I ever done that he should be so anxious to kill me?"
+Still the hunter sat without moving. Mr. and Mrs. Quack contentedly hunted for food in the mud at the bottom of Paddy's pond. Bobby Coon finished his meal, crossed the dam and disappeared in the Green Forest. He had gone off to take a nap somewhere. Time slipped away. The hunter continued to watch patiently for Lightfoot, and Lightfoot and Paddy the Beaver watched the hunter. Finally, another visitor appeared at the upper end of the pond — a visitor in a wonderful coat of red. It was Reddy Fox.
+===Chinese===
+
+## XVI Visitors to Paddy's Pond / 帕迪池塘的访客
+
+那个猎人是个有耐心的人。而且他是一个了解绿森林和绿草地上小家伙们的人。他知道如果不想被发现，就不能动。所以他没有动。他一动不动，好像他就是他坐着的那根原木的一部分。
+
+有一段时间没有任何生物的迹象。然后，从大河方向的树梢上传来翅膀急速扇动的声音，鸭先生和鸭太太扑通一声落在了池塘里。他们在水面上坐了一会儿，一副警惕而多疑的样子。他们四处张望、倾听，确保没有危险。终于放心了，他们开始清理羽毛。显然他们觉得安全了。海狸帕迪很想警告他们他们没有想象的那么安全，但只要猎人不动，帕迪决定等着。
+
+猎人非常想射杀这些鸭子，但他知道如果他那样做，那天他就没有机会射杀白尾鹿轻足了，而他想要的是轻足。于是鸭先生和鸭太太在那把可怕枪支的射程内游来游去，丝毫没有怀疑危险就在附近。
+
+不久，猎人锐利的目光捕捉到了帕迪水坝一端的动静。不一会儿，博比·浣熊出现了。很明显博比完全没有起疑。他拿着什么东西，但猎人看不清是什么。他把它拿到水边仔细地洗了洗。然后他爬上帕迪的水坝开始吃起来。你知道博比·浣熊对食物很讲究。只要有水在附近，博比总是在吃之前把食物洗一遍。猎人又动了心，但没有屈服于诱惑，这对博比·浣熊来说是件大好事。
+
+这一切轻足都看在眼里，他站在猎人身后山脊顶上的小铁杉树丛中。他看到了，他也明白了。"他不射鸭先生和鸭太太或博比·浣熊，是因为他想杀我，"轻足有点苦涩地想，"我做了什么让他这么急切地想杀我？"
+
+猎人依然坐着不动。鸭先生和鸭太太在帕迪池塘底部的泥地里满足地觅食。博比·浣熊吃完了他的饭，穿过水坝消失在绿森林里。他去某个地方打盹了。时间悄悄过去。猎人继续耐心地等着轻足，而轻足和海狸帕迪看着猎人。终于，另一个访客出现在池塘的上端——一个穿着奇妙红色外套的访客。是狐狸雷迪。
+
+## XVII Sammy Jay Arrives / 松鸦萨米到来
+
+===Original===
+When Reddy Fox arrived at the pond of Paddy the Beaver, the hunter who was hiding there saw him instantly. So did Lightfoot. But no one else did. He approached in that cautious, careful way that he always uses when he is hunting. The instant he reached a place where he could see all over Paddy's pond, he stopped as suddenly as if he had been turned to stone. He stopped with one foot lifted in the act of taking a step. He had seen Mr. and Mrs. Quack.
+Now you know there is nothing Reddy Fox likes better for a dinner than a Duck. The instant he saw Mr. and Mrs. Quack, a gleam of longing crept into his eyes and his mouth began to water. He stood motionless until both Mr. and Mrs. Quack had their heads under water as they searched for food in the mud in the bottom of the pond. Then like a red flash he bounded out of sight behind the dam of Paddy the Beaver.
+Presently the hunter saw Reddy's black nose at the end of the dam as Reddy peeped around it to watch Mr. and Mrs. Quack. The latter were slowly moving along in that direction as they fed. Reddy was quick to see this. If he remained right where he was, and Mr. And Mrs. Quack kept on feeding in that direction, the chances were that he would have a dinner of fat Duck. All he need do was to be patient and wait. So, with his eyes fixed fast on Mr. and Mrs. Quack, Reddy Fox crouched behind Paddy's dam and waited.
+Watching Reddy and the Ducks, the hunter almost forgot Lightfoot the Deer. Mr. and Mrs. Quack were getting very near to where Reddy was waiting for them. The hunter was tempted to get up and frighten those Ducks. He didn't want Reddy Fox to have them, because he hoped some day to get them himself.
+"I suppose," thought he, "I was foolish not to shoot them when I had the chance. They are too far away now, and it looks very much as if that red rascal will get one of them. I believe I'll spoil that red scamp's plans by frightening them away. I don't believe that Deer will be back here today anyway, so I may as well save those Ducks."
+But the hunter did nothing of the kind. You see, just as he was getting ready to step out from his hiding-place, Sammy Jay arrived. He perched in a tree close to the end of Paddy's dam and at once he spied Reddy Fox. It didn't take him a second to discover what Reddy was hiding there for. "Thief, thief, thief!" screamed Sammy, and then looked down at Reddy with a mischievous look in his sharp eyes. There is nothing Sammy Jay delights in more than in upsetting the plans of Reddy Fox. At the sound of Sammy's voice, Mr. and Mrs. Quack swam hurriedly towards the middle of the pond. They knew exactly what that warning meant. Reddy Fox looked up at Sammy Jay and snarled angrily. Then, knowing it was useless to hide longer, he bounded away through the Green Forest to hunt elsewhere.
+===Chinese===
+
+## XVII Sammy Jay Arrives / 松鸦萨米到来
+
+当狐狸雷迪到达海狸帕迪的池塘时，藏在那里的猎人立刻看到了他。轻足也看到了。但没有其他人看到。雷迪以他猎食时惯用的那种谨慎、小心翼翼的方式走近。他一到达能俯瞰帕迪池塘全境的地方，就突然停了下来，好像变成了石头一样。他停下来时一只脚正抬起准备迈步。他看到了鸭先生和鸭太太。
+
+你知道没有什么比鸭子更合狐狸雷迪的胃口了。他一看到鸭先生和鸭太太，眼中就闪过一丝渴望，嘴巴开始流口水。他一动不动地站着，直到鸭先生和鸭太太都把头埋在水里，在池塘底部的泥地里觅食。然后他像一道红色的闪光一样跳到了帕迪水坝后面，消失不见了。
+
+不久猎人看到了雷迪黑色的鼻子出现在水坝的末端，雷迪正探出头来观察鸭先生和鸭太太。后者正在朝那个方向慢慢移动觅食。雷迪很快就注意到了这一点。如果他就待在原地不动，鸭先生和鸭太太继续朝那个方向觅食，他很有可能吃上一顿肥鸭大餐。他只需要耐心等待就行了。于是，眼睛紧紧盯着鸭先生和鸭太太，狐狸雷迪蹲在帕迪的水坝后面等着。
+
+看着雷迪和鸭子们，猎人几乎忘了白尾鹿轻足。鸭先生和鸭太太离雷迪等着他们的地方越来越近了。猎人很想站起来吓走那些鸭子。他不想让狐狸雷迪得到它们，因为他希望自己有一天能抓到它们。
+
+"我想，"他想，"我当时真傻，有机会的时候没有射它们。它们现在太远了，看起来那个红毛混蛋很可能会抓住其中一只。我想我应该吓走它们，破坏那个红毛骗子的计划。反正我相信那只鹿今天不会再回到这里了，我不如救下那些鸭子。"
+
+但猎人什么也没做。你看，就在他准备从藏身处走出来的时候，松鸦萨米到了。他停在帕迪水坝末端附近的一棵树上，立刻发现了狐狸雷迪。他只用了一秒钟就明白了雷迪藏在那里是为了什么。"小偷！小偷！小偷！"萨米尖叫着，然后低头看着雷迪，眼中闪烁着调皮的光芒。没有什么比破坏狐狸雷迪的计划更让松鸦萨米高兴的了。听到萨米的声音，鸭先生和鸭太太急忙朝池塘中央游去。他们完全明白那个警告的意思。狐狸雷迪抬头看着松鸦萨米，愤怒地咆哮着。然后，知道再躲也没有用了，他跳着穿过绿森林去别处觅食了。
+
+## XVIII The Hunter Loses His Temper / 猎人发了脾气
+
+===Original===
+The hunter, hidden near the pond of Paddy the Beaver, chuckled silently. That is to say, he laughed without making any sound. The hunter thought the warning of Mr. and Mrs. Quack by Sammy Jay was a great joke on Reddy. To tell the truth, he was very much pleased. As you know, he wanted those Ducks himself. He suspected that they would stay in that little pond for some days, and he planned to return there and shoot them after he had got Lightfoot the Deer. He wanted to get Lightfoot first, and he knew that to shoot at anything else might spoil his chance of getting a shot at Lightfoot.
+"Sammy Jay did me a good turn," thought the hunter, "although he doesn't know it. Reddy Fox certainly would have caught one of those Ducks had Sammy not come along just when he did. It would have been a shame to have had one of them caught by that Fox. I mean to get one, and I hope both of them, myself."
+Now when you come to think of it, it would have been a far greater shame for the hunter to have killed Mr. and Mrs. Quack than for Reddy Fox to have done so. Reddy was hunting them because he was hungry. The hunter would have shot them for sport. He didn't need them. He had plenty of other food. Reddy Fox doesn't kill just for the pleasure of killing.
+So the hunter continued to sit in his hiding-place with very friendly feelings for Sammy Jay. Sammy watched Reddy Fox disappear and then flew over to that side of the pond where the hunter was. Mr. and Mrs. Quack called their thanks to Sammy, to which he replied, that he had done no more for them than he would do for anybody, or than they would have done for him.
+For some time Sammy sat quietly in the top of the tree, but all the time his sharp eyes were very busy. By and by he spied the hunter sitting on the log. At first he couldn't make out just what it was he was looking at. It didn't move, but nevertheless Sammy was suspicious. Presently he flew over to a tree where he could see better. Right away he spied the terrible gun, and he knew just what that was. Once more he began to yell, "Thief! thief! thief!" at the top of his lungs. It was then that the hunter lost his temper. He knew that now he had been discovered by Sammy Jay, and it was useless to remain there longer. He was angry clear through.
+===Chinese===
+
+## XVIII The Hunter Loses His Temper / 猎人发了脾气
+
+猎人藏在海狸帕迪的池塘附近，默默地笑了。也就是说，他笑出声来但没有发出任何声音。猎人觉得松鸦萨米警告鸭先生和鸭太太是对雷迪的一个大玩笑。说实话，他非常高兴。你知道的，他自己也想要那些鸭子。他怀疑它们会在那个小池塘里待几天，他计划在射杀白尾鹿轻足之后再回来射它们。他想先抓到轻足，他知道朝其他东西开枪可能会毁掉他射杀轻足的机会。
+
+"松鸦萨米帮了我一个忙，"猎人想，"虽然他自己不知道。要不是萨米恰好在那个时候出现，狐狸雷迪肯定会抓住其中一只鸭子。让那只狐狸抓住一只鸭子就太可惜了。我打算自己抓一只，最好两只都抓。"
+
+现在你想想，猎人射杀鸭先生和鸭太太比狐狸雷迪这样做要更加令人遗憾。雷迪猎杀它们是因为他饿了。猎人射杀它们是为了运动。他不需要它们。他有充足的食物。狐狸雷迪不会仅仅为了杀戮的快感而杀戮。
+
+于是猎人继续坐在他的藏身处，对松鸦萨米怀有非常友好的感情。萨米看着狐狸雷迪消失，然后飞到了猎人所在的池塘那一边。鸭先生和鸭太太向萨米表达了感谢，萨米回答说他对他们做的不过是对任何人都会做的事，或者他们也会为他做的事。
+
+萨米在树顶上静静地坐了一段时间，但他那双锐利的眼睛一直在忙碌着。终于他发现了坐在原木上的猎人。起初他看不清他看到的是什么。那东西不动，但萨米还是起了疑心。他飞到一棵能看得更清楚的树上。他立刻发现了那把可怕的枪，他知道那是什么。他又开始扯着嗓子大叫："小偷！小偷！小偷！"就在那时猎人发了脾气。他知道自己已经被松鸦萨米发现了，再留在那里也没有用了。他气得七窍生烟。
+
+## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
+
+===Original===
+As soon as the angry hunter with the terrible gun had disappeared among the trees of the Green Forest, and Lightfoot was sure that he had gone for good, Lightfoot came out from his hiding-place on top of the ridge and walked down to the pond of Paddy the Beaver for a drink. He knew that it was quite safe to do so, for Sammy Jay had followed the hunter, all the time screaming, "Thief! thief! thief!" Everyone within hearing could tell just where that hunter was by Sammy's voice. It kept growing fainter and fainter, and by that Lightfoot knew that the hunter was getting farther and farther away.
+Paddy the Beaver swam out from his hiding-place and climbed out on the bank near Lightfoot. There was a twinkle in his eyes. "That blue-coated mischief-maker isn't such a bad fellow at heart, after all, is he?" said he.
+Lightfoot lifted his beautiful head and set his ears forward to catch the sound of Sammy's voice in the distance.
+"Sammy Jay may be a mischief-maker, as some people say," said he, "but you can always count on him to prove a true friend in time of danger. He brought me warning of the coming of the hunter the other morning. You saw him save Mr. and Mrs. Quack a little while ago, and then he actually drove that hunter away. I suppose Sammy Jay has saved more lives than anyone I know of. I wish he would come back here and let me thank him."
+Some time later Sammy Jay did come back. "Well," said he, as he smoothed his feathers, "I chased that fellow clear to the edge of the Green Forest, so I guess there will be nothing more to fear from him today. I'm glad to see he hasn't got you yet, Lightfoot. I've been a bit worried about you."
+"Sammy," said Lightfoot, "you are one of the best friends I have. I don't know how I can ever thank you for what you have done for me."
+"Don't try," replied Sammy shortly. "I haven't done anything but what anybody else would have done. Old Mother Nature gave me a pair of good eyes and a strong voice. I simply make the best use of them I can. Just to see a hunter with a terrible gun makes me angry clear through. I'd rather spoil his hunting than eat."
+"You want to watch out, Sammy. One of these days a hunter will lose his temper and shoot you, just to get even with you," warned Paddy the Beaver.
+"Don't worry about me," replied Sammy. "I know just how far those terrible guns can shoot, and I don't take any chances. By the way, Lightfoot, the Green Forest is full of hunters looking for you. I've seen a lot of them, and I know they are looking for you because they do not shoot at anybody else even when they have a chance."
+===Chinese===
+
+## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
+
+愤怒的猎人带着他的可怕枪支一消失在绿森林的树木中，轻足确信他已经走了，就从山脊顶上的藏身之处出来，走到海狸帕迪的池塘边喝水。他知道这样做很安全，因为松鸦萨米一直跟着猎人，不停地尖叫："小偷！小偷！小偷！"所有能听到的人都能从萨米的声音判断猎人的位置。声音越来越小，轻足由此知道猎人越来越远了。
+
+海狸帕迪从他的藏身处游了出来，爬到轻足附近的岸上。他的眼中闪烁着光芒。"那个穿蓝外套的捣蛋鬼骨子里其实不算太坏，对吧？"他说。
+
+轻足抬起他美丽的头，竖起耳朵去捕捉远处萨米的声音。
+
+"松鸦萨米也许是个捣蛋鬼，像有些人说的那样，"他说，"但你永远可以指望他在危险时刻证明自己是一个真正的朋友。那天早上是他给我带来了猎人要来的警告。你刚才也看到他救了鸭先生和鸭太太，然后他真的把那个猎人赶走了。我想松鸦萨米救过的命比我认识的任何人都多。我希望他能回来让我感谢他。"
+
+过了一会儿松鸦萨米果然回来了。"嗯，"他一边整理羽毛一边说，"我把那家伙一直追到了绿森林的边缘，所以我想今天不用担心他了。我很高兴看到他还没有抓到你，轻足。我有点担心你。"
+
+"萨米，"轻足说，"你是我最好的朋友之一。我不知道该怎么感谢你为我做的一切。"
+
+"别客气，"萨米简短地回答，"我做的不过是任何人都会做的事。老自然妈妈给了我一双好眼睛和一个洪亮的声音。我只是尽量好好利用它们。光是看到一个拿着可怕枪支的猎人就让我气得七窍生烟。我宁可破坏他的打猎也不愿意吃东西。"
+
+"你要小心，萨米。总有一天猎人会发脾气，朝你开枪来报复你的，"海狸帕迪警告道。
+
+"别担心我，"萨米回答，"我知道那些可怕枪支的射程有多远，我不会冒任何风险。对了，轻足，绿森林里到处都是在找你的猎人。我看到了很多，我知道他们在找你，因为即使有机会他们也不朝别人开枪。"
+
+## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
+
+===Original===
+Day after day, Lightfoot the Deer played hide and seek for his life with the hunters who were seeking to kill him. He saw them many times, though not one of them saw him. More than once a hunter passed close to Lightfoot's hiding-place without once suspecting it.
+But poor Lightfoot was feeling the strain. He was growing thin, and he was so nervous that the falling of a dead leaf from a tree would startle him. There is nothing quite so terrible as being continually hunted. It was getting so that Lightfoot half expected a hunter to step out from behind every tree. Only when the Black Shadows wrapped the Green Forest in darkness did he know a moment of peace. And those hours of safety were filled with dread of what the next day might bring.
+Early one morning a terrible sound rang through the Green Forest and brought Lightfoot to his feet with a startled jump. It was the baying of hounds following a trail. At first it did not sound so terrible. Lightfoot had often heard it before. Many times he had listened to the baying of Bowser the Hound, as he followed Reddy Fox. It had not sounded so terrible then because it meant no danger to Lightfoot.
+At first, as he listened early that morning, he took it for granted that those hounds were after Reddy, and so, though startled, he was not worried. But suddenly a dreadful suspicion came to him and he grew more and more anxious as he listened. In a few minutes there was no longer any doubt in his mind. Those hounds were following his trail. It was then that the sound of that baying became terrible. He must run for his life! Those hounds would give him no rest. And he knew that in running from them, he would no longer be able to watch so closely for the hunters with terrible guns. He would no longer be able to hide in thickets. At any time he might be driven right past one of those hunters.
+Lightfoot bounded away with such leaps as only Lightfoot can make. In a little while the voices of the hounds grew fainter. Lightfoot stopped to get his breath and stood trembling as he listened. The baying of the hounds again grew louder and louder. Those wonderful noses of theirs were following his trail without the least difficulty. In a panic of fear, Lightfoot bounded away again. As he crossed an old road, the Green Forest rang with the roar of a terrible gun. Something tore a strip of bark from the trunk of a tree just above Lightfoot's back. It was a bullet and it had just missed Lightfoot. It added to his terror and this in turn added to his speed.
+So Lightfoot ran and ran, and behind him the voices of the hounds continued to ring through the Green Forest.
+===Chinese===
+
+## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
+
+日复一日，白尾鹿轻足和那些想要杀死他的猎人玩着关乎性命的捉迷藏游戏。他多次看到他们，但他们没有一个人看到他。不止一次，猎人从轻足的藏身之处附近经过，却丝毫没有察觉。
+
+但可怜的轻足感受到了压力。他越来越瘦，而且他非常紧张，连一片枯叶从树上掉下来都会吓他一跳。没有什么比不断被追猎更可怕的了。渐渐地，轻足几乎期望每个树后面都会走出一个猎人。只有当黑影把绿森林笼罩在黑暗中时，他才能获得片刻的安宁。而那些安全的时光又充满了对第二天可能带来什么的恐惧。
+
+一天清晨，一声可怕的声音响彻绿森林，轻足被吓得跳了起来。那是猎犬追踪气味时的吠叫声。起初听起来并不那么可怕。轻足以前经常听到。他多次听过猎犬鲍泽追赶狐狸雷迪时的吠叫。那时听起来并不可怕，因为对轻足来说没有危险。
+
+那天清晨他一开始听到时，想当然地以为那些猎犬是在追雷迪，所以虽然被吓了一跳，但并不担心。但突然一个可怕的念头闪过脑海，他越听越焦虑。几分钟后他心中不再有任何疑问了。那些猎犬在追踪他的气味。就在那时，那吠叫声变得可怕起来。他必须拼命逃跑！那些猎犬不会让他休息的。他知道在躲避猎犬的同时，他就无法那么紧密地监视拿着可怕枪支的猎人了。他将无法再躲在灌木丛里。随时都可能被赶到某个猎人面前。
+
+轻足以只有轻足能做出的大步跳跃奔跑着。过了一会儿猎犬的声音变小了。轻足停下来喘口气，站着发抖，仔细倾听。猎犬的吠叫声又越来越响了。他们那了不起的鼻子正毫不费力地追踪着他的气味。在恐慌中，轻足再次跳着逃跑了。当他穿过一条旧路时，绿森林响起了可怕枪支的轰鸣。有什么东西从轻足背上上方的一棵树干上撕下了一条树皮。那是一颗子弹，差一点就打中了轻足。这增加了他的恐惧，而恐惧又增加了他的速度。
+
+于是轻足跑啊跑，身后猎犬的声音继续在绿森林中回荡。
+
+## XXI How Lightfoot Got Rid of the Hounds / 轻足如何摆脱猎犬
+
+===Original===
+Poor Lightfoot! It seemed to him that there were no such things as justice and fair play. Had it been just one hunter at a time against whom he had to match his wits it would not have been so bad. But there were many hunters with terrible guns looking for him, and in dodging one he was likely at any time to meet another. This in itself seemed terribly unfair and unjust. But now, added to this was the greater unfairness of being trailed by hounds.
+Do you wonder that Lightfoot thought of men as utterly heartless? You see, he could not know that those hounds had not been put on his trail, but had left home to hunt for their own pleasure. He could not know that it was against the law to hunt him with dogs. But though none of those hunters looking for him were guilty of having put the hounds on his trail, each one of them was willing and eager to take advantage of the fact that the hounds were on his trail. Already he had been shot at once and he knew that he would be shot at again if he should be driven where a hunter was hidden.
+The ground was damp and scent always lies best on damp ground. This made it easy for the hounds to follow him with their wonderful noses. Lightfoot tried every trick he could think of to make those hounds lose the scent.
+"If only I could make them lose it long enough for me to get a little rest, it would help," panted Lightfoot, as he paused for just an instant to listen to the baying of the hounds.
+But he couldn't. They allowed him no rest. He was becoming very, very tired. He could no longer bound lightly over fallen logs or brush, as he had done at first. His lungs ached as he panted for breath. He realized that even though he should escape the hunters he would meet an even more terrible death unless he could get rid of those hounds. There would come a time when he would have to stop. Then those hounds would catch up with him and tear him to pieces.
+It was then that he remembered the Big River. He turned towards it. It was his only chance and he knew it. Straight through the Green Forest, out across the Green Meadows to the bank of the Big River, Lightfoot ran. For just a second he paused to look behind. The hounds were almost at his heels. Lightfoot hesitated no longer but plunged into the Big River and began to swim. On the banks the hounds stopped and bayed their disappointment, for they did not dare follow Lightfoot out into the Big River.
+===Chinese===
+
+## XXI How Lightfoot Got Rid of the Hounds / 轻足如何摆脱猎犬
+
+可怜的轻足！在他看来，似乎没有什么公平和公正可言。如果每次只面对一个猎人，和他斗智斗勇，那还不算太糟。但有很多拿着可怕枪支的猎人在找他，躲过一个，随时可能撞上另一个。这本身就已经很不公平了。而现在，在这之上又多了一层更大的不公平——被猎犬追踪。
+
+你惊讶轻足认为人类是完全冷酷无情的吗？你看，他不知道那些猎犬不是被放来追踪他的，而是自己跑出来打猎取乐的。他不知道用狗追他是违法的。但尽管那些找他的猎人没有一个有罪把猎犬放到他的踪迹上，他们每一个都愿意并且急切地利用猎犬正在追踪他的事实。他已经挨过一枪了，他知道如果被赶到一个猎人藏身的地方，他还会再挨一枪。
+
+地面很潮湿，而气味在潮湿的地面上最容易留下。这使得猎犬用他们那了不起的鼻子追踪他变得很容易。轻足尝试了他能想到的每一个把戏来让那些猎犬失去气味。
+
+"要是我能让他们失去气味，哪怕只够我休息一会儿也好，"轻足停下来喘口气，听猎犬的吠叫声时想道。
+
+但他做不到。他们不给他任何休息的机会。他变得非常非常累了。他不能再像一开始那样轻松地跳过倒下的原木或灌木丛了。他喘着粗气，肺都疼了。他意识到即使他逃脱了猎人，除非他能摆脱那些猎犬，否则他会遇到更可怕的死亡。总会有不得不停下来的时刻。到那时那些猎犬就会追上他，把他撕成碎片。
+
+就在那时他想起了大河。他朝大河跑去。这是他唯一的机会，他知道。轻足径直穿过绿森林，跑过绿草地来到大河岸边。他停了一秒钟回头看了看。猎犬几乎就在他脚后跟了。轻足不再犹豫，一头扎进大河开始游泳。岸上的猎犬停下来，失望地吠叫着，因为他们不敢跟着轻足进入大河。
+
+## XXII Lightfoot's Long Swim / 轻足的漫长游泳
+
+===Original===
+The Big River was very wide. It would have been a long swim for Lightfoot had he been fresh and at his best. Strange as it may seem, Lightfoot is a splendid swimmer, despite his small, delicate feet. He enjoys swimming.
+But now Lightfoot was terribly tired from his long run ahead of the hounds. For a time he swam rapidly, but those weary muscles grew still more weary, and by the time he reached the middle of the Big River it seemed to him that he was not getting ahead at all. At first he had tried to swim towards a clump of trees he could see on the opposite bank above the point where he had entered the water, but to do this he had to swim against the current and he soon found that he hadn't the strength to do this. Then he turned and headed for a point down the Big River. This made the swimming easier, for the current helped him instead of hindering him.
+Even then he could feel his strength leaving him. Had he escaped those hounds and the terrible hunters only to be drowned in the Big River? This new fear gave him more strength for a little while. But it did not last long. He was three fourths of the way across the Big River but still that other shore seemed a long distance away. Little by little hope died in the heart of Lightfoot the Deer. He would keep on just as long as he could and then — well, it was better to drown than to be torn to pieces by dogs.
+Just as Lightfoot felt that he could not take another stroke and that the end was at hand, one foot touched something. Then, all four feet touched. A second later he had found solid footing and was standing with the water only up to his knees. He had found a little sand bar out in the Big River. With a little gasp of returning hope, Lightfoot waded along until the water began to grow deeper again. He had hoped that he would be able to wade ashore, but he saw now that he would have to swim again.
+So for a long time he remained right where he was. He was so tired that he trembled all over, and he was as frightened as he was tired. He knew that standing out there in the water he could be seen for a long distance, and that made him nervous and fearful. Supposing a hunter on the shore he was trying to reach should see him. Then he would have no chance at all, for the hunter would simply wait for him and shoot him as he came out of the water.
+But rest he must, and so he stood for a long time on the little sand bar in the Big River. And little by little he felt his strength returning.
+===Chinese===
+
+## XXII Lightfoot's Long Swim / 轻足的漫长游泳
+
+大河非常宽阔。即使轻足精力充沛、状态最佳，游过去也是一段漫长的游泳。说来也许令人惊讶，尽管轻足的脚小而精致，他却是一个出色的游泳者。他喜欢游泳。
+
+但现在轻足因为之前被猎犬追赶的长途奔跑而精疲力竭了。一开始他游得很快，但那些疲惫的肌肉越来越疲惫，等他游到大河中央时，他觉得自己根本没有前进。起初他试图朝对岸他入水点上方能看到的一片树林游去，但这样做他必须逆流而上，他很快就发现没有力气这样做。然后他转过身来，朝大河下游的一个方向游去。这样游泳容易多了，因为水流在帮他而不是阻碍他。
+
+即便如此，他还是能感觉到自己的力气在流失。他难道逃脱了那些猎犬和可怕的猎人，只是为了淹死在大河里吗？这个新的恐惧给了他一点额外的力量。但那并没有持续多久。他已经游了四分之三的距离，但对岸似乎仍然很远。白尾鹿轻足心中的希望一点一点地消逝了。他会尽可能坚持下去，然后——嗯，淹死总比被狗撕成碎片好。
+
+就在轻足觉得自己再也划不动一下、生命就要终结的时候，一只脚碰到了什么东西。然后，四只脚都碰到了。一秒钟后他找到了坚实的地面，水只到他的膝盖。他在大河里找到了一个小沙洲。带着一丝希望重燃的喘息，轻足涉水前行，直到水又开始变深了。他原本希望能涉水上岸，但现在他看到他又得游泳了。
+
+于是他在原地待了很长时间。他累得浑身发抖，又害怕又疲惫。他知道站在水里会被远处看到，这让他紧张而恐惧。万一他试图到达的岸上有个猎人看到他怎么办？那他就一点机会都没有了，猎人会等着他，等他出水时射杀他。
+
+但他必须休息，于是在大河里的小沙洲上站了很长时间。渐渐地他感觉力气在恢复。
+
+## XXIII Lightfoot Finds a Friend / 轻足找到一个朋友
+
+===Original===
+As Lightfoot rested, trying to recover his breath, out there on the little sand bar in the Big River, his great, soft, beautiful eyes watched first one bank and then the other. On the bank he had left, he could see two black-and-white specks moving about, and across the water came the barking of dogs. Those two specks were the hounds who had driven him into the Big River. They were barking now, instead of baying. Presently a brown form joined the black-and-white specks. It was a hunter drawn there by the barking of the dogs. He was too far away to be dangerous, but the mere sight of him filled Lightfoot with terror again. He watched the hunter walk along the bank and disappear in the bushes.
+Presently out of the bushes came a boat, and in it was the hunter. He headed straight towards Lightfoot, and then Lightfoot knew that his brief rest was at an end. He must once more swim or be shot by the hunter in the boat. So Lightfoot again struck out for the shore. His rest had given him new strength, but still he was very, very tired and swimming was hard work.
+Slowly, oh so slowly, he drew nearer to the bank. What new dangers might be waiting there, he did not know. He had never been on that side of the Big River. He knew nothing of the country on that side. But the uncertainty was better than the certainty behind him. He could hear the sound of the oars as the hunter in the boat did his best to get to him before he should reach the shore.
+On Lightfoot struggled. At last he felt bottom beneath his feet. He staggered up through some bushes along the bank and then for an instant it seemed to him his heart stopped beating. Right in front of him stood a man. He had come out into the back yard of the home of that man. It is doubtful which was the more surprised, Lightfoot or the man. Right then and there Lightfoot gave up in despair. He couldn't run. It was all he could do to walk. The long chase by the hounds on the other side of the Big River and the long swim across the Big River had taken all his strength.
+Not a spark of hope remained to Lightfoot. He simply stood still and trembled, partly with fear and partly with weariness. Then a surprising thing happened. The man spoke softly. He advanced, not threateningly but slowly, and in a friendly way. He walked around back of Lightfoot and then straight towards him. Lightfoot walked on a few steps, and the man followed, still talking softly. Little by little he urged Lightfoot on, driving him towards an open shed in which was a pile of hay. Without understanding just how, Lightfoot knew that he had found a friend. So he entered the open shed and with a long sigh lay down in the soft hay.
+===Chinese===
+
+## XXIII Lightfoot Finds a Friend / 轻足找到一个朋友
+
+当轻足在大河里的小沙洲上休息、试图恢复呼吸时，他那双温柔美丽的大眼睛一会儿望望这边的河岸，一会儿望望那边的河岸。在他离开的那边河岸上，他能看到两个黑白相间的小点在移动，水面上还传来狗叫声。那两个小点就是把他赶进大河的猎犬。他们现在在叫，而不是在吠。不一会儿，一个棕色的身影加入了那两个黑白相间的小点。是一个被狗叫声吸引来的猎人。他太远了，构不成危险，但光是看到他就让轻足再次充满了恐惧。他看着猎人沿着河岸走，消失在灌木丛中。
+
+不久，一艘船从灌木丛中出来，船上就是那个猎人。他径直朝轻足划来，轻足知道他短暂的休息结束了。他必须再次游泳，否则就会被船上的猎人射杀。于是轻足再次朝岸边游去。休息给了他新的力量，但他仍然非常非常累，游泳是一件辛苦的事。
+
+慢慢地，哦，太慢了，他离岸边越来越近。那里可能有什么新的危险在等着他，他不知道。他从来没有到过大河的这一边。他对这一边的情况一无所知。但不确定总比身后确定的危险好。他能听到船桨的声音，猎人正尽力在他到达岸边之前追上他。
+
+轻足挣扎着。终于他的脚碰到了水底。他踉踉跄跄地穿过岸边的一些灌木丛走上岸来，然后有那么一瞬间他觉得自己的心停止了跳动。正前方站着一个人。他来到了那个人家的后院。很难说谁更惊讶，轻足还是那个人。就在那一刻，轻足绝望地放弃了。他跑不动了。他连走路都勉强。大河对岸被猎犬长距离追赶，加上大河里的漫长游泳，已经耗尽了他所有的力气。
+
+轻足心中没有一丝希望了。他只是站在那里发抖，一半是因为恐惧，一半是因为疲惫。然后一件令人惊讶的事情发生了。那个人轻声说话了。他走过来，不是威胁性的，而是慢慢的，带着友好的方式。他走到轻足身后，然后径直朝他走来。轻足又走了几步，那个人跟在后面，仍然轻声说着话。他慢慢地引导轻足往前走，把他赶向一个敞开的棚子，里面有一堆干草。轻足不知怎么就明白了他找到了一个朋友。于是他走进敞开的棚子，长叹一声，躺在了柔软的干草上。
+
+## XXIV The Hunter Is Disappointed / 猎人失望了
+
+===Original===
+How he knew he was safe, Lightfoot the Deer couldn't have told you. He just knew it, that was all. He couldn't understand a word said by the man in whose yard he found himself when he climbed the bank after his long swim across the Big River. But he didn't have to understand words to know that he had found a friend. So he allowed the man to drive him gently over to an open shed where there was a pile of soft hay and there he lay down, so tired that it seemed to him he couldn't move another step.
+It was only a few minutes later that the hunter who had followed Lightfoot across the River reached the bank and scrambled out of his boat. Lightfoot's friend was waiting just at the top of the bank. Of course the hunter saw him at once.
+"Hello, Friend!" cried the hunter. "Did you see a Deer pass this way a few minutes ago? He swam across the river, and if I know anything about it he's too tired to travel far now. I've been hunting that fellow for several days, and if I have any luck at all I ought to get him this time."
+"I'm afraid you won't have any luck at all," said Lightfoot's friend. "You see, I don't allow any hunting on my land."
+The hunter looked surprised, and then his surprise gave way to anger. "You mean," said he, "that you intend to get that Deer yourself."
+Lightfoot's friend shook his head. "No," said he, "I don't mean anything of the kind. I mean that that Deer is not to be killed if I can prevent it, and while it is on my land, I think I can. The best thing for you to do, my friend, is to get into your boat and row back where you came from. Are those your hounds barking over there?"
+"No," replied the hunter promptly. "I know the law just as well as you do, and it is against the law to hunt Deer with dogs. I don't even know who owns those two hounds over there."
+"That may be true," replied Lightfoot's friend. "I don't doubt it is true. But you are willing to take advantage of the fact that the dogs of someone else have broken the law. You knew that those dogs had driven that Deer into the Big River and you promptly took advantage of the fact to try to reach that Deer before he could get across. You are not hunting for the pleasure of hunting but just to kill. You don't know the meaning of justice or fairness. Now get off my land. Get back into your boat and off my land as quick as you can. That Deer is not very far from here and so tired that he cannot move. Just as long as he will stay here, he will be safe, and I hope he will stay until this miserable hunting season is ended. Now go."
+Muttering angrily, the hunter got back into his boat and pushed off, but he didn't row back across the river.
+===Chinese===
+
+## XXIV The Hunter Is Disappointed / 猎人失望了
+
+白尾鹿轻足怎么知道自己安全了，他自己也说不出来。他就是知道，仅此而已。他听不懂在他渡过大河爬上岸后所在的那个院子里的人说的话。但他不需要理解语言就知道他找到了一个朋友。于是他让那个人轻轻地把他赶到一个敞开的棚子里，那里有一堆柔软的干草，他在那里躺下来，累得好像再也走不动一步了。
+
+仅仅几分钟后，跟踪轻足渡过大河的猎人到达了岸边，从船上爬了上来。轻足的朋友就在岸顶上等着。猎人当然立刻看到了他。
+
+"你好，朋友！"猎人喊道，"你几分钟前有没有看到一只鹿从这里经过？他游过了大河，如果我了解情况的话，他现在太累了走不了多远。我追那个家伙好几天了，如果运气好的话，这次我应该能抓到他。"
+
+"恐怕你一点运气也不会有，"轻足的朋友说，"你看，我不允许在我的土地上打猎。"
+
+猎人看起来很惊讶，然后惊讶变成了愤怒。"你的意思是，"他说，"你自己打算抓住那只鹿。"
+
+轻足的朋友摇了摇头。"不，"他说，"我不是那个意思。我的意思是，只要我能阻止，那只鹿就不会被杀死，而它在我的土地上，我想我能阻止。你最好做的事，朋友，就是回到你的船上，划回你来的地方。那边那些猎犬是你的吗？"
+
+"不是，"猎人立刻回答，"我和你一样清楚法律，用狗追鹿是违法的。我甚至不知道那边那两只猎犬是谁的。"
+
+"那可能是真的，"轻足的朋友回答，"我不怀疑那是真的。但你愿意利用别人的狗违法的事实。你知道那些狗把那只鹿赶进了大河，你立刻利用这个事实试图在那只鹿渡河之前追上他。你不是为了打猎的乐趣而打猎，只是为了杀戮。你不懂什么是公正或公平。现在离开我的土地。回到你的船上，尽快离开我的土地。那只鹿离这里不远，而且累得走不动了。只要他待在这里，他就是安全的，我希望他能待到这个悲惨的猎季结束。现在走吧。"
+
+猎人愤怒地嘀咕着，回到了船上划走了，但他没有划回对岸。
+
+## XXV The Hunter Lies in Wait / 猎人埋伏等待
+
+===Original===
+If ever there was an angry hunter, it was the one who had followed Lightfoot the Deer across the Big River. When he was ordered to get off the land where Lightfoot had climbed out, he got back into his boat, but he didn't row back to the other side. Instead, he rowed down the river, finally landing on the same side but on land which Lightfoot's friend did not own.
+"When that Deer has become rested he'll become uneasy," thought the hunter. "He won't stay on that man's land. He'll start for the nearest woods. I'll go up there and wait for him. I'll get that Deer if only to spite that fellow back there who drove me off. Had it not been for him, I'd have that Deer right now. He was too tired to have gone far. He's got the handsomest pair of antlers I've seen for years. I can sell that head of his for a good price."
+So the hunter tied his boat to a tree and once more climbed out. He climbed up the bank and studied the land. Across a wide meadow he could see a brushy old pasture and back of that some thick woods. He grinned.
+"That's where that Deer will head for," he decided. "There isn't any other place for him to go. All I've got to do is be patient and wait."
+So the hunter took his terrible gun and tramped across the meadow to the brush-grown pasture. There he hid among the bushes where he could peep out and watch the land of Lightfoot's friend. He was still angry because he had been prevented from shooting Lightfoot. At the same time he chuckled, because he thought himself very smart. Lightfoot couldn't possibly reach the shelter of the woods without giving him a shot, and he hadn't the least doubt that Lightfoot would start for the woods just as soon as he felt able to travel. So he made himself comfortable and prepared to wait the rest of the day, if necessary.
+Now Lightfoot's friend who had driven the hunter off had seen him row down the river and he had guessed just what was in that hunter's mind. "We'll fool him," said he, chuckling to himself, as he walked back towards the shed where poor Lightfoot was resting.
+He did not go too near Lightfoot, for he did not want to alarm him. He just kept within sight of Lightfoot, paying no attention to him but going about his work. You see, this man loved and understood the little people of the Green Forest and the Green Meadows, and he knew that there was no surer way of winning Lightfoot's confidence and trust than by appearing to take no notice of him. Lightfoot, watching him, understood. He knew that this man was a friend and would do him no harm. Little by little, the wonderful, blessed feeling of safety crept over Lightfoot. No hunter could harm him here.
+===Chinese===
+
+## XXV The Hunter Lies in Wait / 猎人埋伏等待
+
+如果说有过愤怒的猎人的话，那就是那个跟踪白尾鹿轻足渡过大河的猎人。当他被赶下轻足上岸的那片土地时，他回到了船上，但他没有划回对岸。相反，他沿河划了下去，最终在同一侧上了岸，但在轻足朋友不拥有的土地上。
+
+"等那只鹿休息够了，他就会不安了，"猎人想，"他不会待在那个人的土地上。他会朝最近的树林走去。我去那里等着他。我要抓住那只鹿，就为了报复那个把我赶走的家伙。要不是他，我早就抓住那只鹿了。他太累了走不远。他有一对这么多年来我见过的最漂亮的鹿角。我可以用他的鹿头卖个好价钱。"
+
+于是猎人把船拴在树上，再次爬了上来。他爬上岸，研究地形。穿过一片宽阔的草地，他可以看到一片长满灌木的旧牧场，牧场后面是一些茂密的树林。他咧嘴笑了。
+
+"那只鹿一定会朝那里去，"他断定，"他没有别的地方可去。我要做的就是耐心等待。"
+
+于是猎人拿起他那把可怕的枪，穿过草地来到长满灌木的旧牧场。他藏在灌木丛中，可以偷偷观察轻足朋友的土地。他仍然因为被阻止射杀轻足而愤怒。同时他又暗自得意，因为他觉得自己很聪明。轻足不可能在不给他一个射击机会的情况下到达树林的庇护所，他毫不怀疑轻足一旦觉得能走动了就会朝树林走去。于是他安顿下来，准备在必要时等上一整天。
+
+那个赶走猎人的轻足的朋友看到他沿河划下去了，他猜到了那个猎人心里在想什么。"我们来骗骗他，"他一边朝可怜的轻足休息的棚子走去，一边暗自嘀咕道。
+
+他没有太靠近轻足，因为他不想惊动他。他只是保持在轻足能看到的范围内，不去打扰他，只是干自己的活。你看，这个人热爱并了解绿森林和绿草地上的小家伙们，他知道赢得轻足的信任没有比假装不去注意他更可靠的方法了。轻足观察着他，明白了。他知道这个人是朋友，不会伤害他。渐渐地，那种美妙的、幸福的安全感笼罩了轻足。在这里没有猎人能伤害他。
+
+## XXVI Lightfoot Does the Wise Thing / 轻足做了明智的事
+
+===Original===
+All the rest of that day the hunter with the terrible gun lay hidden in the bushes of the pasture where he could watch for Lightfoot the Deer to leave the place of safety he had found. It required a lot of patience on the part of the hunter, but the hunter had plenty of patience. It sometimes seems as if hunters have more patience than any other people.
+But this hunter waited in vain. Jolly, round, red Mr. Sun sank down in the west to his bed behind the Purple Hills. The Black Shadows crept out and grew blacker. One by one the stars began to twinkle. Still the hunter waited, and still there was no sign of Lightfoot. At last it became so dark that it was useless for the hunter to remain longer. Disappointed and once more becoming angry, he tramped back to the Big River, climbed into his boat and rowed across to the other side. Then he tramped home and his thoughts were very bitter. He knew that he could have shot Lightfoot had it not been for the man who had protected the Deer. He even began to suspect that this man had himself killed Lightfoot, for he had been sure that as soon as he had become rested Lightfoot would start for the woods, and Lightfoot had done nothing of the kind. In fact, the hunter had not had so much as another glimpse of Lightfoot.
+The reason that the hunter had been so disappointed was that Lightfoot was smart. He was smart enough to understand that the man who was saving him from the hunter had done it because he was a true friend. All the afternoon Lightfoot had rested on a bed of soft hay in an open shed and had watched this man going about his work and taking the utmost care to do nothing to frighten Lightfoot.
+"He not only will let no one else harm me, but he himself will not harm me," thought Lightfoot. "As long as he is near, I am safe. I'll stay right around here until the hunting season is over, then I'll swim back across the Big River to my home in the dear Green Forest."
+So all afternoon Lightfoot rested and did not so much as put his nose outside that open shed. That is why the hunter got no glimpse of him. When it became dark, so dark that he knew there was no longer danger, Lightfoot got up and stepped out under the stars. He was feeling quite himself again. His splendid strength had returned. He bounded lightly across the meadow and up into the brushy pasture where the hunter had been hidden. There and in the woods back of the pasture he browsed, but at the first hint of the coming of another day, Lightfoot turned back, and when his friend, the farmer, came out early in the morning to milk the cows, there was Lightfoot back in the open shed. The farmer smiled. "You are as wise as you are handsome, old fellow," said he.
+===Chinese===
+
+## XXVI Lightfoot Does the Wise Thing / 轻足做了明智的事
+
+那天余下的时间里，拿着可怕枪支的猎人一直藏在牧场的灌木丛中，等着白尾鹿轻足离开他找到的安全之地。这需要很大的耐心，但猎人有足够的耐心。有时候猎人似乎比其他任何人都更有耐心。
+
+但这个猎人白等了。快乐、圆滚滚、红彤彤的太阳先生在西边沉到了紫山后面。黑影悄悄蔓延，越来越黑。星星一颗一颗地开始闪烁。猎人还在等，但仍然没有轻足的迹象。终于天黑得猎人再待下去也没用了。失望而又一次愤怒起来的他，踏上了回大河的路，爬上了船，划到了对岸。然后他走回家，心中满是苦涩。他知道要不是那个保护鹿的人，他本可以射杀轻足的。他甚至开始怀疑这个人自己杀了轻足，因为他确信轻足一旦休息够了就会朝树林走去，而轻足根本没有这样做。事实上，猎人连轻足的影子都没有再看到。
+
+猎人如此失望的原因是轻足很聪明。他聪明到明白那个从猎人手中救了他的人这样做是因为他是真正的朋友。整个下午轻足都在敞开的棚子里柔软的干草上休息，看着这个人干他的活，格外小心不做任何惊吓轻足的事。
+
+"他不仅不会让任何人伤害我，他自己也不会伤害我，"轻足想，"只要他在附近，我就是安全的。我就待在这里附近，直到猎季结束，然后我再游过大河回到我在亲爱的绿森林里的家。"
+
+于是整个下午轻足都在休息，连鼻子都没有伸出那个敞开的棚子。这就是为什么猎人连他的影子都没有看到。天黑了，黑到他知道不再有危险时，轻足站起来走到星空下。他感觉完全恢复了。他那出色的力量回来了。他轻快地跳过草地，来到猎人藏身的长满灌木的旧牧场。在那里和牧场后面的树林里他吃草，但一有迹象表明新的一天即将来临，轻足就往回走，当他的朋友——那个农夫——一早出来挤奶时，轻足已经回到了敞开的棚子里。农夫笑了。"你和你一样英俊一样聪明，老伙计，"他说。
+
+## XXVII Sammy Jay Worries / 松鸦萨米担心
+
+===Original===
+It isn't often Sammy Jay worries about anybody but himself. Truth to tell, he doesn't worry about himself very often. You see, Sammy is smart, and he knows he is smart. Under that pointed cap of his are some of the cleverest wits in all the Green Forest. Sammy seldom worries about himself because he feels quite able to take care of himself.
+But Sammy Jay was worrying now. He was worrying about Lightfoot the Deer. Yes, sir, Sammy Jay was worrying about Lightfoot the Deer. For two days he had been unable to find Lightfoot or any trace of Lightfoot. But he did find plenty of hunters with terrible guns. It seemed to him that they were everywhere in the Green Forest. Sammy began to suspect that one of them must have succeeded in killing Lightfoot the Deer.
+Sammy knew all of Lightfoot's hiding-places. He visited every one of them. Lightfoot wasn't to be found, and no one whom Sammy met had seen Lightfoot for two days.
+Sammy felt badly. You see, he was very fond of Lightfoot. You remember it was Sammy who warned Lightfoot of the coming of the hunter on the morning when the dreadful hunting season began. Ever since the hunting season had opened, Sammy had done his best to make trouble for the hunters. Whenever he had found one of them he had screamed at the top of his voice to warn everyone within hearing just where that hunter was. Once a hunter had lost his temper and shot at Sammy, but Sammy had suspected that something of the kind might happen, and he had taken care to keep just out of reach. Sammy had known all about the chasing of Lightfoot by the hounds. Everybody in the Green Forest had known about it. You see, everybody had heard the voices of those hounds. Once, Lightfoot had passed right under the tree in which Sammy was sitting, and a few moments later the two hounds had passed with their noses to the ground as they followed Lightfoot's trail. That was the last Sammy had seen of Lightfoot. He had been able to save Lightfoot from the hunters, but he couldn't save him from the hounds.
+The more Sammy thought things over, the more he worried. "I am afraid those hounds drove him out where a hunter could get a shot and kill him, or else that they tired him out and killed him themselves," thought Sammy. "If he were alive, somebody certainly would have seen him and nobody has, since the day those hounds chased him. I declare, I have quite lost my appetite worrying about him. If Lightfoot is dead, and I am almost sure he is, the Green Forest will never seem the same."
+===Chinese===
+
+## XXVII Sammy Jay Worries / 松鸦萨米担心
+
+松鸦萨米很少为除自己以外的任何人担心。说实话，他连自己都很少担心。你看，萨米很聪明，而且他知道他很聪明。在他那尖尖的帽子下面有着绿森林里最聪明的头脑。萨米很少为自己担心，因为他觉得自己完全能照顾好自己。
+
+但松鸦萨米现在正在担心。他在担心白尾鹿轻足。是的，先生，松鸦萨米在担心白尾鹿轻足。两天来他一直找不到轻足或轻足的任何踪迹。但他确实找到了很多拿着可怕枪支的猎人。在他看来，他们到处都是，在绿森林的每个角落。萨米开始怀疑他们中一定有人成功杀死了白尾鹿轻足。
+
+萨米知道轻足所有的藏身之处。他每一个都去找过了。找不到轻足，萨米遇到的人也都没有在两天内见过轻足。
+
+萨米很难过。你看，他非常喜欢轻足。你还记得那个可怕的猎季开始的那天早上，正是萨米警告了轻足猎人要来。从猎季开放以来，萨米就一直尽力给猎人制造麻烦。每次他发现一个猎人，他就扯着嗓子尖叫，警告所有能听到的人猎人在哪里。有一次一个猎人生气了，朝萨米开枪，但萨米早就怀疑这种事情可能发生，他小心地保持在射程之外。萨米知道猎犬追赶轻足的全部经过。绿森林里的每个人都知道。你看，每个人都听到了那些猎犬的声音。有一次，轻足正好从萨米坐的树下经过，不一会儿两只猎犬鼻子贴着地面追踪轻足的气味经过了。那是萨米最后一次看到轻足。他能把轻足从猎人手中救出来，但他无法把他从猎犬手中救出来。
+
+萨米越想越担心。"我怕那些猎犬把他赶到了一个猎人能开枪射杀他的地方，或者把他累坏了自己杀死了他，"萨米想，"如果他还活着，肯定会有人看到他，但自从那些猎犬追赶他的那天起，没有人看到过他。我发誓，担心他我已经完全没有胃口了。如果轻足死了——我几乎可以肯定他死了——绿森林就再也不会像从前一样了。"
+
+## XXVIII The Hunting Season Ends / 猎季结束了
+
+===Original===
+The very worst things come to an end at last. No matter how bad a thing is, it cannot last forever. So it was with the hunting season for Lightfoot the Deer. There came a day when the law protected all Deer — a day when the hunters could no longer go searching for Lightfoot.
+Usually there was great rejoicing among the little people of the Green Forest and the Green Meadows when the hunting season ended and they knew that Lightfoot would be in no more danger until the next hunting season. But this year there was no rejoicing. You see, no one could find Lightfoot. The last seen of him was when he was running for his life with two hounds baying on his trail and the Green Forest filled with hunters watching for a chance to shoot him.
+Sammy Jay had hunted everywhere through the Green Forest. Blacky the Crow, whose eyes are quite as sharp as those of Sammy Jay, had joined in the search. They had found no trace of Lightfoot. Paddy the Beaver said that for three days Lightfoot had not visited his pond for a drink. Billy Mink, who travels up and down the Laughing Brook, had looked for Lightfoot's footprints in the soft earth along the banks and had found only old ones. Jumper the Hare had visited Lightfoot's favorite eating places at night, but Lightfoot had not been in any of them.
+"I tell you what it is," said Sammy Jay to Bobby Coon, "something has happened to Lightfoot. Either those hounds caught him and killed him, or he was shot by one of those hunters. The Green Forest will never be the same without him. I don't think I shall want to come over here very much. There isn't one of all the other people who live in the Green Forest who would be missed as Lightfoot will be."
+Bobby Coon nodded. "That's true, Sammy," said he. "Without Lightfoot, the Green Forest will never be the same. He never harmed anybody. Why those hunters should have been so anxious to kill one so beautiful is something I can't understand. For that matter, I don't understand why they want to kill any of us. If they really needed us for food, it would be a different matter, but they don't. Have you been up in the Old Pasture and asked Old Man Coyote if he has seen anything of Lightfoot?"
+Sammy nodded. "I've been up there twice," said he. "Old Man Coyote has been lying very low during the days, but nights he has done a lot of traveling. You know Old Man Coyote has a mighty good nose, but not once since the day those hounds chased Lightfoot has he found so much as a tiny whiff of Lightfoot's scent. I thought he might have found the place where Lightfoot was killed, but he hasn't, although he has looked for it. Well, the hunting season for Lightfoot is over, but I am afraid it has ended too late."
+===Chinese===
+
+## XXVIII The Hunting Season Ends / 猎季结束了
+
+最糟糕的事情终究会结束。无论一件事多么糟糕，它都不会永远持续下去。白尾鹿轻足的猎季也是如此。终于有一天法律保护了所有的鹿——猎人不能再搜寻轻足了。
+
+通常当猎季结束，大家知道轻足在下一个猎季之前不会再有危险时，绿森林和绿草地上的小家伙们会非常高兴。但今年没有高兴。你看，没有人能找到轻足。最后一次看到他是他为了保命奔跑的时候，两只猎犬在他身后吠叫，绿森林里到处都是等着机会射杀他的猎人。
+
+松鸦萨米搜遍了绿森林的每个角落。乌鸦布莱基——他的眼睛和松鸦萨米一样锐利——也加入了搜索。他们没有找到轻足的任何踪迹。海狸帕迪说轻足三天没有来他的池塘喝水了。在笑溪上下游活动的水貂比利在河岸的松软泥土里寻找轻足的脚印，只找到了旧的。野兔跳跳在夜里去了轻足常去的觅食场所，但轻足不在任何一个地方。
+
+"我跟你说，"松鸦萨米对博比·浣熊说，"轻足出事了。要么那些猎犬抓住了他杀了他，要么他被哪个猎人射杀了。没有他，绿森林再也不会和从前一样了。我想我不会太想来这里了。绿森林里住着的所有其他居民，没有一个会像轻足那样让人想念。"
+
+博比·浣熊点了点头。"没错，萨米，"他说，"没有轻足，绿森林再也不会和从前一样了。他从来没有伤害过任何人。那些猎人为什么这么急切地想杀死这么美丽的一个家伙，我搞不明白。其实，我搞不懂他们为什么想杀我们中的任何一个。如果他们真的需要我们当食物，那是另一回事，但他们不需要。你去过老牧场问老郊狼 有没有看到轻足吗？"
+
+萨米点了点头。"我去过两次，"他说，"老郊狼 白天一直躲着不出来，但夜里他走了很多路。你知道老郊狼 的鼻子很灵，但自从那些猎犬追赶轻足的那天起，他连轻足的一丝气味都没有找到。我以为他可能找到了轻足被杀的地方，但他没有找到，尽管他一直在找。唉，轻足的猎季结束了，但我怕结束得太迟了。"
+
+## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
+
+===Original===
+It was the evening of the day after the closing of the hunting season for Lightfoot the Deer. Jolly, round, red Mr. Sun had gone to bed behind the Purple Hills, and the Black Shadows had crept out across the Big River. Mr. and Mrs. Quack were getting their evening meal among the brown stalks of the wild rice along the edge of the Big River. They took turns in searching for the rice grains in the mud. While Mrs. Quack tipped up and seemed to stand on her head as she searched in the mud for rice, Mr. Quack kept watch for possible danger. Then Mrs. Quack took her turn at keeping watch, while Mr. Quack stood on his head and hunted for rice.
+It was wonderfully quiet and peaceful. There was not even a ripple on the Big River. It was so quiet that they could hear the barking of a dog at a farmhouse a mile away. They were far enough out from the bank to have nothing to fear from Reddy Fox or Old Man Coyote. So they had nothing to fear from anyone save Hooty the Owl. It was for Hooty that they took turns in watching. It was just the hour when Hooty likes best to hunt.
+By and by they heard Hooty's hunting call. It was far away in the Green Forest. Then Mr. and Mrs. Quack felt easier, and they talked in low, contented voices. They felt that for a while at least there was nothing to fear.
+Suddenly a little splash out in the Big River caught Mr. Quack's quick ear. As Mrs. Quack brought her head up out of the water, Mr. Quack warned her to keep quiet. Noiselessly they swam among the brown stalks until they could see out across the Big River. There was another little splash out there in the middle. It wasn't the splash made by a fish; it was a splash made by something much bigger than any fish. Presently they made out a silver line moving towards them from the Black Shadows. They knew exactly what it meant. It meant that someone was out there in the Big River moving towards them. Could it be a boat containing a hunter?
+With their necks stretched high, Mr. and Mrs. Quack watched. They were ready to take to their strong wings the instant they discovered danger. But they did not want to fly until they were sure that it *was* danger approaching. They were startled, very much startled.
+Presently they made out what looked like the branch of a tree moving over the water towards them. That was queer, very queer. Mr. Quack said so. Mrs. Quack said so. Both were growing more and more suspicious. They couldn't understand it at all, and it is always best to be suspicious of things you cannot understand. Mr. and Mrs. Quack half lifted their wings to fly.
+===Chinese===
+
+## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
+
+那是白尾鹿轻足猎季结束后的第二天傍晚。快乐、圆滚滚、红彤彤的太阳先生已经到紫山后面睡觉去了，黑影已经蔓延到了大河上。鸭先生和鸭太太在大河岸边野生稻的褐色茎秆间觅食晚餐。他们轮流在泥地里寻找稻粒。当鸭太太倒立着、似乎头朝下站在泥地里找稻米时，鸭先生负责警戒可能的危险。然后鸭太太接班警戒，鸭先生则头朝下找稻米。
+
+非常安静祥和。大河上连一丝涟漪都没有。安静得能听到一英里外农舍里狗的叫声。他们离岸边足够远，不用担心狐狸雷迪或老郊狼。所以除了猫头鹰胡蒂，他们谁都不用怕。他们轮流警戒的就是胡蒂。正是胡蒂最喜欢打猎的时候。
+
+终于他们听到了胡蒂的猎叫声。声音在绿森林的远处。鸭先生和鸭太太觉得轻松了些，低声说着满足的话。他们觉得至少在一段时间内没什么好怕的了。
+
+突然大河上的一声轻微溅水声被鸭先生敏锐的耳朵捕捉到了。鸭太太刚把头从水里抬起来，鸭先生就警告她保持安静。他们无声地在褐色茎秆间游动，直到能看到大河对岸。大河中央又传来一声轻微的溅水声。那不是鱼溅起的水花；那是比任何鱼都大得多的东西溅起的水花。不久他们辨认出一条银色的线从黑影中朝他们移动。他们完全明白那意味着什么。意味着有什么东西在大河里朝他们移动。会不会是一艘载着猎人的船？
+
+鸭先生和鸭太太伸长脖子观察着。一旦发现危险，他们随时准备展翅高飞。但他们不想在确定那*确实*是危险逼近之前就飞走。他们受了惊，非常受惊。
+
+不久他们辨认出看起来像一根树枝的东西在水面上朝他们移动。这很奇怪，非常奇怪。鸭先生这么说了。鸭太太也这么说了。他们都越来越起疑了。他们完全搞不懂，对搞不懂的东西总是保持怀疑为好。鸭先生和鸭太太半展开翅膀准备飞走。
+
+## XXX The Mystery Is Solved / 谜团解开了
+
+===Original===
+It was very mysterious. Yes, sir, it was very mysterious. Mr. Quack thought so. Mrs. Quack thought so. There, out in the Big River, in the midst of the Black Shadows, was something which looked like the branch of a tree. But instead of moving down the river, as the branch of a tree would if it were floating, this was coming straight across the river as if it were swimming. But how could the branch of a tree swim? That was too much for Mr. Quack. It was too much for Mrs. Quack.
+So they sat perfectly still among the brown stalks of the wild rice along the edge of the Big River, and not for a second did they take their eyes from that strange thing moving towards them. They were ready to spring into the air and trust to their swift wings the instant they should detect danger. But they did not want to fly unless they had to. Besides, they were curious. They were very curious indeed. They wanted to find out what that mysterious thing moving through the water towards them was.
+So Mr. and Mrs. Quack watched that thing that looked like a swimming branch draw nearer and nearer, and the nearer it drew the more they were puzzled, and the more curious they felt. If it had been the pond of Paddy the Beaver instead of the Big River, they would have thought it was Paddy swimming with a branch for his winter food pile. But Paddy the Beaver was way back in his own pond, deep in the Green Forest, and they knew it. So this thing became more and more of a mystery. The nearer it came, the more nervous and anxious they grew, and at the same time the greater became their curiosity.
+At last Mr. Quack felt that not even to gratify his curiosity would it be safe to wait longer. He prepared to spring into the air, knowing that Mrs. Quack would follow him. It was just then that a funny little sound reached him. It was half snort, half cough, as if someone had sniffed some water up his nose. There was something familiar about that sound. Mr. Quack decided to wait a few minutes longer.
+"I'll wait," thought Mr. Quack, "until that thing, whatever it is, comes out of those Black Shadows into the moonlight. Somehow I have a feeling that we are in no danger."
+So Mr. and Mrs. Quack waited and watched. In a few minutes the thing that looked like the branch of a tree came out of the Black Shadows into the moonlight, and then the mystery was solved. It was a mystery no longer. They saw that they had mistaken the antlers of Lightfoot the Deer for the branch of a tree. Lightfoot was swimming across the Big River on his way back to his home in the Green Forest. At once Mr. and Mrs. Quack swam out to meet him and to tell him how glad they were that he was alive and safe.
+===Chinese===
+
+## XXX The Mystery Is Solved / 谜团解开了
+
+非常神秘。是的，先生，非常神秘。鸭先生这么认为。鸭太太也这么认为。在大河中央，黑影之中，有一个看起来像树枝的东西。但它没有像漂浮的树枝那样顺流而下，而是径直横穿大河，好像在游泳。但树枝怎么可能游泳呢？鸭先生搞不懂。鸭太太也搞不懂。
+
+于是他们一动不动地坐在大河岸边野生稻的褐色茎秆间，一秒钟也没有把目光从那个朝他们移动的奇怪东西上移开。一旦发现危险，他们随时准备弹射到空中，依靠他们快速的翅膀逃生。但他们不想在万不得已之前飞走。而且他们很好奇。他们确实非常好奇。他们想弄清楚那个在水里朝他们移动的神秘东西到底是什么。
+
+于是鸭先生和鸭太太看着那个看起来像一根游泳的树枝的东西越来越近，它越近他们就越困惑，也越好奇。如果这里是海狸帕迪的池塘而不是大河，他们会以为是帕迪拖着一根树枝去他的冬季食物堆。但海狸帕迪在他自己池塘的深处，在绿森林里，他们知道这一点。所以这个东西变得越来越神秘。它越近，他们就越紧张越焦虑，同时好奇心也越大。
+
+终于鸭先生觉得即使为了满足好奇心也不能再等下去了。他准备弹射到空中，知道鸭太太会跟着他。就在这时，一个奇怪的小声音传到他耳中。那声音半是喷鼻息，半是咳嗽，好像有人把水吸进了鼻子里。这声音有点熟悉。鸭先生决定再等几分钟。
+
+"我等等，"鸭先生想，"等那个东西——不管它是什么——从那些黑影里出来到月光下。不知怎么的，我觉得我们没有危险。"
+
+于是鸭先生和鸭太太等着看着。不一会儿，那个看起来像树枝的东西从黑影中出来到了月光下，谜团就解开了。它不再是谜了。他们发现他们把白尾鹿轻足的鹿角误认为是一根树枝。轻足正在游过大河，回到他在绿森林里的家。鸭先生和鸭太太立刻游过去迎接他，告诉他他们多么高兴他还活着、平安无事。
+
+## XXXI A Surprising Discovery / 一个惊人的发现
+
+===Original===
+Probably there was no happier Thanksgiving in all the Great World than the Thanksgiving of Lightfoot the Deer, when the dreadful hunting season ended and he was once more back in his beloved Green Forest with nothing to fear. All his neighbors called on him to tell him how glad they were that he had escaped and how the Green Forest would not have been the same if he had not returned. So Lightfoot roamed about without fear and was happy. It seemed to him that he could not be happier. There was plenty to eat and that blessed feeling of nothing to fear. What more could anyone ask? He began to grow sleek and fat and handsomer than ever. The days were growing colder and the frosty air made him feel good.
+Just at dusk one evening he went down to his favorite drinking place at the Laughing Brook. As he put down his head to drink he saw something which so surprised him that he quite forgot he was thirsty. What do you think it was he saw? It was a footprint in the soft mud. Yes, sir, it was a footprint.
+For a long time Lightfoot stood staring at that footprint. In his great, soft eyes was a look of wonder and surprise. You see, that footprint was exactly like one of his own, only smaller. To Lightfoot it was a very wonderful footprint. He was quite sure that never had he seen such a dainty footprint. He forgot to drink. Instead, he began to search for other footprints, and presently he found them. Each was as dainty as that first one.
+Who could have made them? That is what Lightfoot wanted to know and what he meant to find out. It was clear to him that there was a stranger in the Green Forest, and somehow he didn't resent it in the least. In fact, he was glad. He couldn't have told why, but it was true.
+Lightfoot put his nose to the footprints and sniffed of them. Even had he not known by looking at those prints that they had been made by a stranger, his nose would have told him this. A great longing to find the maker of those footprints took possession of him. He lifted his handsome head and listened for some slight sound which might show that the stranger was near. With his delicate nostrils he tested the wandering little Night Breezes for a stray whiff of scent to tell him which way to go. But there was no sound and the wandering little Night Breezes told him nothing. Lightfoot followed the dainty footprints up the bank. There they disappeared, for the ground was hard. Lightfoot paused, undecided which way to go.
+===Chinese===
+
+## XXXI A Surprising Discovery / 一个惊人的发现
+
+大概整个大世界上没有比白尾鹿轻足更快乐的感恩节了——可怕的猎季结束了，他又回到了心爱的绿森林，什么都不用怕了。所有的邻居都来看他，告诉他他们多么高兴他逃过了劫难，如果他没有回来绿森林会多么不一样。于是轻足无所畏惧地四处漫游，非常快乐。在他看来他不可能更快乐了。有充足的食物和那种什么都不用怕的幸福感觉。还能要求什么呢？他开始变得毛色光滑、胖乎乎的，比以前更英俊了。天气越来越冷，清新的空气让他感觉很好。
+
+一天傍晚黄昏时分，他来到笑溪边他最爱的喝水处。当他低下头喝水时，他看到了一样东西，惊讶得完全忘了口渴。你猜他看到了什么？泥地里的一个脚印。是的，先生，一个脚印。
+
+轻足站在那里盯着那个脚印看了很长时间。他那双温柔的大眼睛里充满了惊奇和惊讶。你看，那个脚印和他自己的完全一样，只是更小。对轻足来说，这是一个非常奇妙的脚印。他确信他从来没有见过如此精致的脚印。他忘了喝水。相反，他开始寻找其他的脚印，不久他就找到了。每一个都和第一个一样精致。
+
+是谁留下的呢？这是轻足想知道的，也是他要弄清楚的。他清楚地知道绿森林里有一个陌生人，而且他不知怎么一点也不反感。事实上，他很高兴。他说不出为什么，但这是真的。
+
+轻足把鼻子凑到那些脚印上嗅了嗅。即使他不看那些脚印就知道它们是陌生人留下的，他的鼻子也会告诉他。一种强烈的渴望占据了他——找到这些脚印的主人。他抬起英俊的头，倾听任何可能表明陌生人就在附近的声音。他用灵敏的鼻孔测试游荡的夜风，寻找一缕气味告诉他该往哪里走。但没有声音，游荡的夜风什么也没告诉他。轻足沿着精致的脚印上了岸。在那里脚印消失了，因为地面很硬。轻足停下来，犹豫着该往哪走。
+
+## XXXII Lightfoot Sees the Stranger / 轻足看到了陌生人
+
+===Original===
+Lightfoot the Deer was unhappy. It was a strange unhappiness, an unhappiness such as he had never known before. You see, he had discovered that there was a stranger in the Green Forest, a stranger of his own kind, another Deer. He knew it by dainty footprints in the mud along the Laughing Brook and on the edge of the pond of Paddy the Beaver. He knew it by other signs which he ran across every now and then. But search as he would, he was unable to find that newcomer. He had searched everywhere but always he was just too late. The stranger had been and gone.
+Now there was no anger in Lightfoot's desire to find that stranger. Instead, there was a great longing. For the first time in his life Lightfoot felt lonely. So he hunted and hunted and was unhappy. He lost his appetite. He slept little. He roamed about uneasily, looking, listening, testing every Merry Little Breeze, but all in vain.
+Then, one never-to-be-forgotten night, as he drank at the Laughing Brook, a strange feeling swept over him. It was the feeling of being watched. Lightfoot lifted his beautiful head and a slight movement caught his quick eye and drew it to a thicket not far away. The silvery light of gentle Mistress Moon fell full on that thicket, and thrust out from it was the most beautiful head in all the Great World. At least, that is the way it seemed to Lightfoot, though to tell the truth it was not as beautiful as his own, for it was uncrowned by antlers. For a long minute Lightfoot stood gazing. A pair of wonderful, great, soft eyes gazed back at him. Then that beautiful head disappeared.
+With a mighty bound, Lightfoot cleared the Laughing Brook and rushed over to the thicket in which that beautiful head had disappeared. He plunged in, but there was no one there. Frantically he searched, but that thicket was empty. Then he stood still and listened. Not a sound reached him. It was as still as if there were no other living things in all the Green Forest. The beautiful stranger had slipped away as silently as a shadow.
+All the rest of that night Lightfoot searched through the Green Forest but his search was in vain. The longing to find that beautiful stranger had become so great that he fairly ached with it. It seemed to him that until he found her he could know no happiness.
+===Chinese===
+
+## XXXII Lightfoot Sees the Stranger / 轻足看到了陌生人
+
+白尾鹿轻足不快乐了。那是一种奇怪的不快乐，一种他从未经历过的不快乐。你看，他发现绿森林里有一个陌生人，一个和他同类的陌生人，另一只鹿。他在笑溪边和帕迪池塘边的泥地里精致的脚印上知道了这一点。他在偶尔遇到的其他痕迹上也知道了这一点。但他怎么找也找不到那个新来者。他到处搜寻，但总是来迟一步。那个陌生人来了又走了。
+
+现在轻足寻找那个陌生人时没有愤怒。相反，他有一种强烈的渴望。轻足一生中第一次感到了孤独。所以他不停地寻找，不停地寻找，非常不快乐。他没了胃口。他睡得很少。他不安地四处漫游，观察、倾听、测试每一缕快乐的小微风，但都是徒劳。
+
+然后，在一个永生难忘的夜晚，当他在笑溪边喝水时，一种奇怪的感觉笼罩了他。那是被注视的感觉。轻足抬起头，一丝轻微的动静吸引了他敏捷的目光，把他引向不远处的一片灌木丛。温柔的月亮夫人银色的光芒洒满了那片灌木丛，从灌木丛中伸出的是整个大世界中最美丽的脑袋。至少，在轻足看来是这样，虽然说实话它没有他自己的美丽，因为它没有鹿角。轻足凝视了长长的一分钟。一双奇妙的、温柔的大眼睛回望着他。然后那个美丽的脑袋消失了。
+
+轻足猛地一跳，越过笑溪，冲向那个美丽脑袋消失的灌木丛。他冲进去，但那里没有人。他疯狂地搜索，但灌木丛是空的。然后他站着倾听。什么声音也没有传到他耳中。那么安静，好像整个绿森林里没有其他生物一样。那个美丽的陌生人像影子一样悄无声息地溜走了。
+
+那天晚上余下的时间里，轻足搜遍了绿森林，但他的搜索是徒劳的。找到那个美丽的陌生人的渴望变得如此强烈，他几乎为此感到疼痛。在他看来，直到找到她之前，他无法感受到任何快乐。
+
+## XXXIII A Different Game of Hide and Seek / 一场不同的捉迷藏游戏
+
+===Original===
+Once more Lightfoot the Deer was playing hide and seek in the Green Forest. But it was a very different game from the one he had played just a short time before. You remember that then it had been for his life that he had played, and he was the one who had done all the hiding. Now, he was "it," and someone else was doing the hiding. Instead of the dreadful fear which had filled him in that other game, he was now filled with longing — longing to find and make friends with the beautiful stranger of whom he had just once caught a glimpse, but of whom every day he found tracks.
+At times Lightfoot would lose his temper. Yes, sir, Lightfoot would lose his temper. That was a foolish thing to do, but it seemed to him that he just couldn't help it. He would stamp his feet angrily and thrash the bushes with his great spreading antlers as if they were an enemy with whom he was fighting. More than once when he did this a pair of great, soft, gentle eyes were watching him, though he didn't know it. If he could have seen them and the look of admiration in them, he would have been more eager than ever to find that beautiful stranger.
+At other times Lightfoot would steal about through the Green Forest as noiselessly as a shadow. He would peer into thickets and behind tangles of fallen trees and brush piles, hoping to surprise the one he sought. He would be very, very patient. Perhaps he would come to the thicket which he knew from the signs the stranger had left only a few moments before. Then his patience would vanish in impatience, and he would dash ahead, eager to catch up with the shy stranger. But always it was in vain. He had thought himself very clever but this stranger was proving herself more clever.
+Of course it wasn't long before all the little people in the Green Forest knew what was going on. They knew all about that game of hide and seek just as they had known all about that other game of hide and seek with the hunters. But now, instead of trying to help Lightfoot as they did then, they gave him no help at all. The fact is, they were enjoying that game. Mischievous Sammy Jay even went so far as to warn the stranger several times when Lightfoot was approaching. Of course Lightfoot knew when Sammy did this, and each time he lost his temper. For the time being, he quite forgot all that Sammy had done for him when he was the one that was being hunted.
+Once Lightfoot almost ran smack into Buster Bear and was so provoked by his own carelessness that instead of bounding away he actually threatened to fight Buster. But when Buster grinned good-naturedly at him, Lightfoot thought better of it and bounded away to continue his search.
+Then there were times when Lightfoot would sulk and would declare over and over to himself, "I don't care anything about that stranger. I won't spend another minute looking for her." And then within five minutes he would be watching, listening and seeking some sign that she was still in the Green Forest.
+===Chinese===
+
+## XXXIII A Different Game of Hide and Seek / 一场不同的捉迷藏游戏
+
+白尾鹿轻足又在绿森林里玩捉迷藏了。但这和他不久前玩的那场非常不同。你还记得那一次他是为了生命在玩，而他是唯一躲藏的那一个。现在，他是"鬼"，而另一个人在躲藏。在那场游戏中充满了可怕的恐惧，而现在他充满了渴望——渴望找到并和那个美丽的陌生人交朋友，他只瞥见过她一眼，但每天都发现她的脚印。
+
+有时候轻足会发脾气。是的，先生，轻足会发脾气。那是一件愚蠢的事，但他觉得自己就是忍不住。他会愤怒地跺脚，用他那对大大的展开的鹿角抽打灌木丛，好像它们是他正在搏斗的敌人。不止一次当他这样做时，一双温柔的大眼睛在注视着他，虽然他不知道。如果他能看到那些眼睛和里面钦佩的目光，他会比以往任何时候都更急切地找到那个美丽的陌生人。
+
+其他时候轻足会像影子一样悄无声息地在绿森林里穿行。他会窥视灌木丛和倒树缠绕的后面、灌木堆的后面，希望能吓到他寻找的那个人。他会非常非常有耐心。也许他会来到他知道那个陌生人片刻之前留过痕迹的灌木丛。然后他的耐心会变成不耐烦，他会冲向前去，渴望追上那个害羞的陌生人。但总是徒劳。他以为自己很聪明，但这个陌生人证明她更聪明。
+
+不用多久绿森林里的所有小家伙们就知道发生了什么。他们对那场捉迷藏游戏了如指掌，就像他们对和猎人的那场捉迷藏游戏了如指掌一样。但现在，他们不像那时那样试图帮助轻足，他们一点也不帮他。事实上，他们很享受那场游戏。调皮的松鸦萨米甚至在轻足靠近时好几次警告了那个陌生人。轻足当然知道萨米什么时候这么做，每次他都发脾气。暂时地，他完全忘记了萨米在他被猎杀时为他做的一切。
+
+有一次轻足差点撞上了巴斯特熊，他对自己粗心大意非常恼火，不但没有跳开，反而真的威胁要和巴斯特打架。但当巴斯特和善地对他咧嘴一笑时，轻足改变了主意，跳开去继续他的搜索了。
+
+还有些时候轻足会赌气，一遍又一遍地对自己说："我才不在乎那个陌生人呢。我一分钟也不会再花在找她上面了。"然后不到五分钟，他就会又在观察、倾听，寻找她还在绿森林里的迹象。
+
+## XXXIV A Startling New Footprint / 一个惊人的新脚印
+
+===Original===
+The game of hide and seek between Lightfoot the Deer and the beautiful stranger whose dainty footprints had first started Lightfoot to seeking her had been going on for several days and nights when Lightfoot found something which gave him a shock. He had stolen very softly down to the Laughing Brook, hoping to surprise the beautiful stranger drinking there. She wasn't to be seen. Lightfoot wondered if she had been there, so looked in the mud at the edge of the Laughing Brook to see if there were any fresh prints of those dainty feet. Almost at once he discovered fresh footprints. They were not the prints he was looking for. No, sir, they were not the dainty prints he had learned to know so well. They were prints very near the size of his own big ones, and they had been made only a short time before.
+The finding of those prints was a dreadful shock to Lightfoot. He understood instantly what they meant. They meant that a second stranger had come into the Green Forest, one who had antlers like his own. Jealousy took possession of Lightfoot the Deer; jealousy that filled his heart with rage.
+"He has come here to seek that beautiful stranger I have been hunting for," thought Lightfoot. "He has come here to try to steal her away from me. He has no right here in my Green Forest. He belongs back up on the Great Mountain from which he must have come, for there is no other place he could have come from. That is where that beautiful stranger must have come from, too. I want her to stay, but I must drive this fellow out. I'll make him fight. That's what I'll do; I'll make him fight! I'm not afraid of him, but I'll make him fear me."
+Lightfoot stamped his feet and with his great antlers thrashed the bushes as if he felt that they were the enemy he sought. Could you have looked into his great eyes then, you would have found nothing soft and beautiful about them. They became almost red with anger. Lightfoot quivered all over with rage. The hair on the back of his neck stood up. Lightfoot the Deer looked anything but gentle.
+After he had vented his spite for a few minutes on the harmless, helpless bushes, he threw his head high in the air and whistled angrily. Then he leaped over the Laughing Brook and once more began to search through the Green Forest. But this time it was not for the beautiful stranger with the dainty feet. He had no time to think of her now. He must first find this newcomer and he meant to waste no time in doing it.
+===Chinese===
+
+## XXXIV A Startling New Footprint / 一个惊人的新脚印
+
+白尾鹿轻足和那个美丽的陌生人——她精致的脚印最初促使轻足开始寻找她——之间的捉迷藏游戏已经进行了好几天好几夜，这时轻足发现了一样东西，给了他一个震惊。他悄悄地溜到笑溪边，希望能吓到在那里喝水的美丽的陌生人。她不在那里。轻足想知道她是否来过，所以他在笑溪边的泥地里查看有没有那些精致脚印的新鲜印记。他几乎立刻发现了新的脚印。那不是他要找的脚印。不，先生，那不是他已经非常熟悉的精致脚印。那些脚印和他自己的大脚印差不多大小，而且是不久前留下的。
+
+发现这些脚印给了轻足一个可怕的震惊。他立刻明白了它们的含义。它们意味着第二个陌生人来到了绿森林，一个和他一样有鹿角的陌生人。嫉妒占据了白尾鹿轻足的心；嫉妒让他的心中充满了愤怒。
+
+"他是来找那个我一直在寻找的美丽的陌生人的，"轻足想，"他是来试图把她从我身边偷走的。他没有权利在我的绿森林里。他应该回到大山上去——他一定是从那里来的，因为他不可能从别的地方来。那个美丽的陌生人也一定是从那里来的。我想让她留下来，但我必须把这个家伙赶出去。我要和他打一架。我就这么做；我要和他打一架！我不怕他，但我会让他怕我。"
+
+轻足跺着脚，用他那对大鹿角抽打灌木丛，好像它们就是他寻找的敌人似的。如果你那时能看到他的大眼睛，你会发现里面没有任何温柔和美丽。它们几乎变成了红色，因为愤怒。轻足浑身因愤怒而颤抖。脖子后面的毛竖了起来。白尾鹿轻足看起来一点也不温和。
+
+在那些无辜的、无助的灌木丛上发泄了几分钟怒气之后，他高高地扬起头，愤怒地嘶叫了一声。然后他跳过笑溪，又开始在绿森林里搜寻。但这一次不是为了那个脚印精致的美丽的陌生人。他现在没有时间想她。他必须先找到这个新来者，而且他打算不浪费任何时间。
+
+## XXXV Lightfoot Is Reckless / 轻足不顾一切
+
+===Original===
+In his search for the new stranger who had come to the Green Forest, Lightfoot the Deer was wholly reckless. He no longer stole like a gray shadow from thicket to thicket as he had done when searching for the beautiful stranger with the dainty feet. He bounded along, careless of how much noise he made. From time to time he would stop to whistle a challenge and to clash his horns against the trees and stamp the ground with his feet.
+After such exhibitions of anger he would pause to listen, hoping to hear some sound which would tell him where the stranger was. Now and then he found the stranger's tracks, and from them he knew that this stranger was doing just what he had been doing, seeking to find the beautiful newcomer with the dainty feet. Each time he found these signs Lightfoot's rage increased.
+Of course it didn't take Sammy Jay long to discover what was going on. There is little that escapes those sharp eyes of Sammy Jay. As you know, he had early discovered the game of hide and seek Lightfoot had been playing with the beautiful young visitor who had come down to the Green Forest from the Great Mountain. Then, by chance, Sammy had visited the Laughing Brook just as the big stranger had come down there to drink. For once Sammy had kept his tongue still. "There is going to be excitement here when Lightfoot discovers this fellow," thought Sammy. "If they ever meet, and I have a feeling that they will, there is going to be a fight worth seeing. I must pass the word around."
+So Sammy Jay hunted up his cousin, Blacky the Crow, and told him what he had discovered. Then he hunted up Bobby Coon and told him. He saw Unc' Billy Possum sitting in the doorway of his hollow tree and told him. He discovered Jumper the Hare sitting under a little hemlock-tree and told him. Then he flew over to the dear Old Briar-patch to tell Peter Rabbit. Of course he told Drummer the Woodpecker, Tommy Tit the Chickadee, and Yank Yank the Nuthatch, who were over in the Old Orchard, and they at once hurried to the Green Forest, for they couldn't think of missing anything so exciting as would be the meeting between Lightfoot and the big stranger from the Great Mountain.
+Sammy didn't forget to tell Paddy the Beaver, but it was no news to Paddy. Paddy had seen the big stranger on the edge of his pond early the night before.
+Of course, Lightfoot knew nothing about all this. His one thought was to find that big stranger and drive him from the Green Forest, and so he continued his search tirelessly.
+===Chinese===
+
+## XXXV Lightfoot Is Reckless / 轻足不顾一切
+
+在寻找那个来到绿森林的新陌生人的过程中，白尾鹿轻足完全不顾一切了。他不再像寻找那个脚印精致的美丽的陌生人时那样像灰色的影子一样悄悄地从一个灌木丛溜到另一个灌木丛。他跳跃着前进，不在乎制造了多大的声响。时不时地他会停下来嘶叫发出挑战，用他的角撞击树木，用脚跺地面。
+
+在这样发泄了愤怒之后，他会停下来倾听，希望能听到什么声音告诉他陌生人在哪里。他时不时会发现陌生人的脚印，从脚印上他知道这个陌生人正在做和他一样的事——寻找那个脚印精致的美丽的陌生人。每次他发现这些迹象，轻足的愤怒就会增加。
+
+松鸦萨米当然很快就发现了正在发生的事情。几乎没有什么能逃过萨米那双锐利的眼睛。你知道的，他很早就发现了轻足和那个从大山来到绿森林的美丽的年轻访客玩的捉迷藏游戏。然后，碰巧，萨米去了笑溪，恰好那个大陌生人也去那里喝水。萨米难得一次管住了自己的舌头。"等轻足发现这个家伙的时候，这里就有好戏看了，"萨米想，"如果他们相遇——我有预感他们会——那将是一场值得一看的战斗。我得把消息传出去。"
+
+于是松鸦萨米找到了他的表弟乌鸦布莱基，告诉他他发现的事情。然后他找到了博比·浣熊告诉了他。他看到比利·负鼠大叔坐在他的空心树门口，告诉了他。他发现野兔跳跳坐在一棵小铁杉树下，告诉了他。然后他飞到亲爱的老荆棘丛去告诉彼得兔。他当然也告诉了在老果园里的啄木鸟鼓手、山雀汤米·提特和旋木雀扬克·扬克，他们立刻赶往绿森林，因为他们不想错过轻足和大山来的那个大陌生人相遇这样激动人心的事。
+
+萨米没有忘记告诉海狸帕迪，但对帕迪来说这并不是新闻。帕迪前一天夜里早些时候就看到了那个大陌生人在他的池塘边。
+
+当然，轻足对此一无所知。他一心想着找到那个大陌生人并把他赶出绿森林，于是他不知疲倦地继续搜寻。
+
+## XXXVI Sammy Jay Takes a Hand / 松鸦萨米插手了
+
+===Original===
+Sammy Jay was bubbling over with excitement as he flew about through the Green Forest, following Lightfoot the Deer. He was so excited he wanted to scream. But he didn't. He kept his tongue still. You see, he didn't want Lightfoot to know that he was being followed. Under that pointed cap of Sammy Jay's are quick wits. It didn't take him long to discover that the big stranger whom Lightfoot was seeking was doing his best to keep out of Lightfoot's way and that he was having no difficulty in doing so because of the reckless way in which Lightfoot was searching for him. Lightfoot made so much noise that it was quite easy to know just where he was and so keep out of his sight.
+"That stranger is nearly as big as Lightfoot, but it is very plain that he doesn't want to fight," thought Sammy. "He must be a coward."
+Now the truth is, the stranger was not a coward. He was ready and willing to fight if he had to, but if he could avoid fighting he meant to. You see, big as he was, he wasn't quite so big as Lightfoot, and he knew it. He had seen Lightfoot's big footprints, and from their size he knew that Lightfoot must be bigger and heavier than he. Then, too, he knew that he really had no right to be there in the Green Forest. That was Lightfoot's home and so he was an intruder. He knew that Lightfoot would feel this way about it and that this would make him fight all the harder. So the big stranger wanted to avoid a fight if possible. But he wanted still more to find that beautiful young visitor with the dainty feet for whom Lightfoot had been looking. He wanted to find her just as Lightfoot wanted to find her, and he hoped that if he did find her, he could take her away with him back to the Great Mountain. If he had to, he would fight for her, but until he had to he would keep out of the fight. So he dodged Lightfoot and at the same time looked for the beautiful stranger.
+All this Sammy Jay guessed, and after a while he grew tired of following Lightfoot for nothing. "I'll have to take a hand in this thing myself," muttered Sammy. "At this rate, Lightfoot never will find that big stranger!"
+So Sammy stopped following Lightfoot and began to search through the Green Forest for the big stranger. It didn't take very long to find him. He was over near the pond of Paddy the Beaver. As soon as he saw him, Sammy began to scream at the top of his lungs. At once he heard the sound of snapping twigs at the top of a little ridge back of Paddy's pond and knew that Lightfoot had heard and understood.
+===Chinese===
+
+## XXXVI Sammy Jay Takes a Hand / 松鸦萨米插手了
+
+松鸦萨米在绿森林里飞来飞去，跟着白尾鹿轻足，兴奋得不得了。他太兴奋了，想尖叫。但他没有。他管住了自己的舌头。你看，他不想让轻足知道他在跟踪他。在萨米那顶尖尖的帽子下面是敏捷的头脑。他很快就发现轻足正在寻找的那个大陌生人正尽力避开轻足，而且因为轻足寻找他时那种不顾一切的方式，他这样做一点也不困难。轻足制造了太大的声响，很容易就知道他在哪里，从而避开他的视线。
+
+"那个陌生人几乎和轻足一样大，但很明显他不想打架，"萨米想，"他一定是个胆小鬼。"
+
+事实是，那个陌生人不是胆小鬼。如果不得不打，他准备好也愿意打，但如果能避免打架，他打算避免。你看，他虽然很大，但没有轻足那么大，他知道这一点。他看到了轻足的大脚印，从脚印的大小他知道轻足一定比他更大更重。而且，他也知道他确实没有权利待在绿森林里。那是轻足的家，所以他是入侵者。他知道轻足会这么想，而这会让轻足打起来更凶。所以大陌生人想尽可能避免打架。但他更想找到那个轻足一直在寻找的脚印精致的美丽的年轻访客。他想找到她，就像轻足想找到她一样，而且他希望如果找到她，他能带她一起回到大山去。如果必须的话，他会为她而战，但在必须之前他会避开战斗。所以他躲避着轻足，同时也在寻找那个美丽的陌生人。
+
+松鸦萨米猜到了这一切，过了一会儿他厌倦了白白跟着轻足。"我得自己插手这件事了，"萨米嘀咕道，"照这个速度，轻足永远也找不到那个大陌生人！"
+
+于是萨米不再跟踪轻足，开始在绿森林里搜寻那个大陌生人。没花多长时间就找到了他。他在海狸帕迪的池塘附近。一看到他，萨米就开始扯着嗓子大叫。他立刻听到帕迪池塘后面一座小山脊顶上树枝折断的声音，知道轻足听到了并且明白了。
+
+## XXXVII The Great Fight / 大战
+
+===Original===
+Down from the top of the ridge back of the pond of Paddy the Beaver plunged Lightfoot the Deer, his eyes blazing with rage. He had understood the screaming of Sammy Jay. He knew that somewhere down there was the big stranger he had been looking for.
+The big stranger had understood Sammy's screaming quite as well as Lightfoot. He knew that to run away now would be to prove himself a coward and forever disgrace himself in the eyes of Miss Daintyfoot, for that was the name of the beautiful stranger he had been seeking. He *must* fight. There was no way out of it, he *must* fight. The hair on the back of his neck stood up with anger just as did the hair on the neck of Lightfoot. His eyes also blazed. He bounded out into a little open place by the pond of Paddy the Beaver and there he waited.
+Meanwhile Sammy Jay was flying about in the greatest excitement, screaming at the top of his lungs, "A fight! A fight! A fight!" Blacky the Crow, over in another part of the Green Forest, heard him and took up the cry and at once hurried over to Paddy's pond. Everybody who was near enough hurried there. Bobby Coon and Unc' Billy Possum climbed trees from which they could see and at the same time be safe. Billy Mink hurried to a safe place on the dam of Paddy the Beaver. Paddy himself climbed up on the roof of his house out in the pond. Peter Rabbit and Jumper the Hare, who happened to be not far away, hurried over where they could peep out from under some young hemlock-trees. Buster Bear shuffled down the hill and watched from the other side of the pond. Reddy and Granny Fox were both there.
+For what seemed like the longest time, but which was for only a minute, Lightfoot and the big stranger stood still, glaring at each other. Then, snorting with rage, they lowered their heads and plunged together. Their antlers clashed with a noise that rang through the Green Forest, and both fell to their knees. There they pushed and struggled. Then they separated and backed away, to repeat the movement over again. It was a terrible fight. Everybody said so. If they had not known before, everybody knew now what those great antlers were for. Once the big stranger managed to reach Lightfoot's right shoulder with one of the sharp points of his antlers and made a long tear in Lightfoot's gray coat. It only made Lightfoot fight harder.
+Sometimes they would rear up and strike with their sharp hoofs. Back and forth they plunged, and the ground was torn up by their feet. Both were getting out of breath, and from time to time they had to stop for a moment's rest. Then they would come together again more fiercely than ever. Never had such a fight been seen in the Green Forest.
+===Chinese===
+
+## XXXVII The Great Fight / 大战
+
+白尾鹿轻足从帕迪池塘后面的山脊顶上冲了下来，眼中燃烧着愤怒。他明白了松鸦萨米的尖叫。他知道下面某个地方就是他一直在找的那个大陌生人。
+
+大陌生人也和轻足一样明白了萨米的尖叫。他知道现在逃跑就等于证明自己是个胆小鬼，会在美丽的陌生人——他一直在寻找的那个美丽的陌生人的名字叫轻足小姐——面前永远丢脸。他*必须*战斗。没有别的出路，他*必须*战斗。他脖子后面的毛因愤怒而竖了起来，就像轻足脖子后面的毛一样。他的眼睛也冒着火。他跳到帕迪池塘边的一片小空地上，在那里等着。
+
+与此同时松鸦萨米兴奋得不得了，扯着嗓子大叫："打架了！打架了！打架了！"绿森林另一部分的乌鸦布莱基听到了，也跟着叫起来，立刻赶往帕迪的池塘。所有够得着的人都赶来了。博比·浣熊和比利·负鼠大叔爬上了既能看清又能安全的树。水貂比利赶到了帕迪水坝上的一个安全位置。帕迪自己爬到了池塘里他房子的屋顶上。彼得兔和野兔跳跳碰巧就在不远处，赶来躲在一些小铁杉树下偷看。巴斯特熊拖着脚步下了山，在池塘的另一边观看。狐狸雷迪和狐狸奶奶都在那里。
+
+在仿佛最漫长但实际上只有一分钟的时间里，轻足和大陌生人站着不动，怒视着对方。然后，愤怒地喷着鼻息，他们低下头，猛冲到一起。他们的鹿角碰撞发出响彻绿森林的声音，双方都跪倒在地。他们在那儿推搡、挣扎。然后他们分开后退，再次重复这一动作。这是一场可怕的战斗。所有人都这么说。如果他们以前不知道，现在所有人都知道那些大鹿角是干什么用的了。有一次大陌生人用一只鹿角的尖端刺到了轻足的右肩，在轻足灰色的皮毛上撕开了一道长长的口子。这只会让轻足打得更凶。
+
+有时他们会后腿站立，用尖尖的蹄子互相踢打。他们来回冲撞，地面被他们的脚刨开了。双方都喘不过气来，不时不得不停下来休息片刻。然后他们会更加凶猛地再次冲到一起。绿森林里从未见过这样的战斗。
+
+## XXXVIII An Unseen Watcher / 一个看不见的观察者
+
+===Original===
+As Lightfoot the Deer and the big stranger from the Great Mountain fought in the little opening near the pond of Paddy the Beaver, neither knew or cared who saw them. Each was filled fully with rage and determined to drive the other from the Green Forest. Each was fighting for the right to win the love of Miss Daintyfoot.
+Neither of them knew that Miss Daintyfoot herself was watching them. But she was. She had heard the clash of their great antlers as they had come together the first time, and she had known exactly what it meant. Timidly she had stolen forward to a thicket where, safely hidden, she could watch that terrible fight. She knew that they were fighting for her. Of course. She knew it just as she had known how both had been hunting for her. What she didn't know for some time was which one she wanted to win that fight.
+Both Lightfoot and the big stranger were handsome. Yes, indeed, they were very handsome. Lightfoot was just a little bit the bigger and it seemed to her just a little bit the handsomer. She almost wanted him to win. Then, when she saw how bravely the big stranger was fighting and how well he was holding his own, even though he was a little smaller than Lightfoot, she almost hoped he would win.
+That great fight lasted a long time. To pretty Miss Daintyfoot it seemed that it never would end. But after a while Lightfoot's greater size and strength began to tell. Little by little the big stranger was forced back towards the edge of the open place. Now he would be thrown to his knees when Lightfoot wasn't. As Lightfoot saw this, he seemed to gain new strength. At last he caught the stranger in such a way that he threw him over. While the stranger struggled to get to his feet again, Lightfoot's sharp antlers made long tears in his gray coat. The stranger was beaten and he knew it. The instant he succeeded in getting to his feet he turned tail and plunged for the shelter of the Green Forest. With a snort of triumph, Lightfoot plunged after him.
+But now that he was beaten, fear took possession of the stranger. All desire to fight left him. His one thought was to get away, and fear gave him speed. Straight back towards the Great Mountain from which he had come the stranger headed. Lightfoot followed only a short distance. He knew that that stranger was going for good and would not come back. Then Lightfoot turned back to the open place where they had fought. There he threw up his beautiful head, crowned by its great antlers, and whistled a challenge to all the Green Forest. As she looked at him, Miss Daintyfoot knew that she had wanted him to win. She knew that there simply couldn't be anybody else so handsome and strong and brave in all the Great World.
+===Chinese===
+
+## XXXVIII An Unseen Watcher / 一个看不见的观察者
+
+当白尾鹿轻足和大山来的大陌生人在帕迪池塘边的小空地上战斗时，双方都不知道也不在乎谁在看他们。双方都充满了愤怒，决心把对方赶出绿森林。双方都在为赢得轻足小姐的爱的权利而战。
+
+双方都不知道轻足小姐自己正在看着他们。但她确实在看。她听到了他们第一次冲到一起时鹿角碰撞的声音，她完全明白了那意味着什么。她怯怯地溜到一片灌木丛前，在那里安全地躲藏起来，观看着那场可怕的战斗。她知道他们在为她而战。当然。她知道，就像她知道双方都在寻找她一样。她好一阵子不知道的是她希望谁赢得那场战斗。
+
+轻足和大陌生人都很英俊。是的，确实如此，他们非常英俊。轻足稍微大一点，在她看来也稍微英俊一点。她几乎希望他赢。然后，当她看到大陌生人打得多么勇敢，即使他比轻足小一点，他也能很好地守住自己时，她几乎希望他赢。
+
+那场大战持续了很长时间。对美丽的轻足小姐来说好像永远不会结束。但过了一会儿，轻足更大的体型和力量开始发挥优势。大陌生人一点一点地被逼退到空地的边缘。现在他会先被摔倒在地，而轻足不会。轻足看到这一点，似乎获得了新的力量。终于他用一种方式抓住了陌生人，把他掀翻了。当陌生人挣扎着想站起来时，轻足锋利的鹿角在他灰色的皮毛上撕开了长长的口子。陌生人被打败了，他知道这一点。他一成功站起来就转身朝绿森林的庇护所冲去。轻足胜利地喷了一声鼻息，追了上去。
+
+但被打败后，恐惧占据了陌生人的心。所有战斗的欲望都离开了他。他一心想着逃跑，恐惧给了他速度。他径直朝来时的大山方向跑去。轻足只追了一小段距离。他知道那个陌生人是永远走了，不会再回来了。然后轻足回到了他们战斗过的空地。在那里他扬起他美丽的头——被那对大鹿角加冕的头——向整个绿森林嘶叫发出挑战。轻足小姐看着他，知道她一直希望他赢。她知道在整个大世界中不可能有任何人比他更英俊、更强壮、更勇敢了。
+
+## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
+
+===Original===
+Wonderfully handsome was Lightfoot the Deer as he stood in the little opening by the pond of Paddy the Beaver, his head thrown back proudly, as he received the congratulations of his neighbors of the Green Forest who had seen him win the great fight with the big stranger who had come down from the Great Mountain. To beautiful Miss Daintyfoot, peeping out from the thicket where she had hidden to watch the great fight, Lightfoot was the most wonderful person in all the Great World. She adored him, which means that she loved him just as much as it was possible for her to love.
+But Lightfoot didn't know this. In fact, he didn't know that Miss Daintyfoot was there. His one thought had been to drive out of the Green Forest the big stranger who had come down from the Great Mountain. He had been jealous of that big stranger, though he hadn't known that he was jealous. The real cause of his anger and desire to fight had been the fear that the big stranger would find Miss Daintyfoot and take her away. Of course this was nothing but jealousy.
+Now that the great fight was over, and he knew that the big stranger was hurrying back to the Great Mountain, all Lightfoot's anger melted away. In its place was a great longing to find Miss Daintyfoot. His great eyes became once more soft and beautiful. In them was a look of wistfulness. Lightfoot walked down to the edge of the water and drank, for he was very, very thirsty. Then he turned, intending to take up once more his search for beautiful Miss Daintyfoot.
+When he turned he faced the thicket in which Miss Daintyfoot was hiding. His keen eyes caught a little movement of the branches. A beautiful head was slowly thrust out, and Lightfoot gazed again into a pair of soft eyes which he was sure were the most beautiful eyes in all the Great World. He wondered if she would disappear and run away as she had the last time he saw her.
+He took a step or two forward. The beautiful head was withdrawn. Lightfoot's heart sank. Then he bounded forward into that thicket. He more than half expected to find no one there, but when he entered that thicket he received the most wonderful surprise in all his life. There stood Miss Daintyfoot, timid, bashful, but with a look in her eyes which Lightfoot could not mistake. In that instant Light-foot understood the meaning of that longing which had kept him hunting for her and of the rage which had filled him when he had discovered the presence of the big stranger from the Great Mountain. It was love. Lightfoot knew that he loved Miss Daintyfoot and, looking into her soft, gentle eyes, he knew that Miss Daintyfoot loved him.
+===Chinese===
+
+## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
+
+白尾鹿轻足站在帕迪池塘边的小空地上，英俊得令人惊叹，他的头骄傲地扬起，接受绿森林邻居们的祝贺——他们看到了他赢得和大山来的大陌生人的那场大战。对从藏身的灌木丛中偷看那场大战的美丽的轻足小姐来说，轻足是整个大世界中最了不起的人。她爱慕他，这意味着她尽可能地爱着他。
+
+但轻足不知道这一点。事实上，他不知道轻足小姐在那里。他一心想着把大山来的大陌生人赶出绿森林。他曾经嫉妒过那个大陌生人，虽然他当时并不知道自己在嫉妒。他愤怒和渴望战斗的真正原因是他害怕大陌生人会找到轻足小姐并把她带走。当然这不过是嫉妒。
+
+现在大战结束了，他知道大陌生人正匆忙赶回大山，轻足所有的愤怒都烟消云散了。取而代之的是找到轻足小姐的强烈渴望。他的大眼睛再次变得温柔美丽。眼中带着一种渴望的神情。轻足走到水边喝水，因为他非常非常渴。然后他转过身来，打算重新开始寻找美丽的轻足小姐。
+
+当他转过身时，他面对着轻足小姐藏身的那片灌木丛。他锐利的眼睛捕捉到了树枝的一丝轻微晃动。一个美丽的脑袋慢慢伸了出来，轻足再次凝视着一双温柔的眼睛，他确信那是整个大世界中最美丽的眼睛。他想知道她是否会像上次那样消失跑开。
+
+他向前走了一两步。那个美丽的脑袋缩了回去。轻足的心沉了下去。然后他跳着冲进了那片灌木丛。他几乎以为那里没有人，但当他进入那片灌木丛时，他得到了一生中最了不起的惊喜。轻足小姐站在那里，害羞、忸怩，但她眼中的神情轻足不会误解。那一刻轻足明白了那种一直驱使他寻找她的渴望的含义，也明白了当他发现大山来的大陌生人时充满心中的愤怒的含义。那是爱情。轻足知道他爱轻足小姐，看着她温柔柔和的眼睛，他知道轻足小姐也爱他。
+
+## XL Happy Days in the Green Forest / 绿森林里的快乐日子
+
+===Original===
+These were happy days in the Green Forest. At least, they were happy for Lightfoot the Deer. They were the happiest days he had ever known. You see, he had won beautiful, slender, young Miss Daintyfoot, and now she was no longer Miss Daintyfoot but Mrs. Lightfoot. Lightfoot was sure that there was no one anywhere so beautiful as she, and Mrs. Lightfoot knew that there was no one so handsome and brave as he.
+Wherever Lightfoot went, Mrs. Lightfoot went. He showed her all his favorite hiding-places. He led her to his favorite eating-places. She did not tell him that she was already acquainted with every one of them, that she knew the Green Forest quite as well as he did. If he had stopped to think how day after day she had managed to keep out of his sight while he hunted for her, he would have realized that there was little he could show her which she did not already know. But he didn't stop to think and proudly led her from place to place. And Mrs. Lightfoot wisely expressed delight with all she saw quite as if it were all new.
+Of course, all the little people of the Green Forest hurried to pay their respects to Mrs. Lightfoot and to tell Lightfoot how glad they felt for him. And they really did feel glad. You see, they all loved Lightfoot and they knew that now he would be happier than ever, and that there would be no danger of his leaving the Green Forest because of loneliness. The Green Forest would not be the same at all without Lightfoot the Deer.
+Lightfoot told Mrs. Lightfoot all about the terrible days of the hunting season and how glad he was that she had not been in the Green Forest then. He told her how the hunters with terrible guns had given him no rest and how he had had to swim the Big River to get away from the hounds.
+"I know," replied Mrs. Lightfoot softly. "I know all about it. You see, there were hunters on the Great Mountain. In fact, that is how I happened to come down to the Green Forest. They hunted me so up there that I did not dare stay, and I came down here thinking that there might be fewer hunters. I wouldn't have believed that I could ever be thankful to hunters for anything, but I am, truly I am."
+There was a puzzled look on Lightfoot's face. "What for?" he demanded. "I can't imagine anybody being thankful to hunters for anything."
+"Oh, you stupid," cried Mrs. Lightfoot. "Don't you see that if I hadn't been driven down from the Great Mountain, I never would have found *you*?"
+"You mean, I never would have found *you*," retorted Lightfoot. "I guess I owe these hunters more than you do. I owe them the greatest happiness I have ever known, but I never would have thought of it myself. Isn't it queer how things which seem the very worst possible sometimes turn out to be the very best possible?"
+Blacky the Crow is one of Lightfoot's friends, but sometimes even friends are envious. It is so with Blacky. He insists that he is quite as important in the Green Forest as is Lightfoot and that his doings are quite as interesting. Therefore just to please him the next book is to be Blacky the Crow.
+===Chinese===
+
+## XL Happy Days in the Green Forest / 绿森林里的快乐日子
+
+那是绿森林里的快乐日子。至少，对白尾鹿轻足来说是快乐的。那是他有过的最快乐的日子。你看，他赢得了美丽的、苗条的、年轻的轻足小姐，现在她不再是轻足小姐而是轻足太太了。轻足确信没有任何地方有比她更美丽的了，而轻足太太知道没有任何地方有比他更英俊、更勇敢的了。
+
+轻足去哪里，轻足太太就跟到哪里。他带她看了他所有最爱的藏身之处。他带她去了他最爱的觅食地点。她没有告诉他她对每一个地方都已经很熟悉了，她对绿森林的了解和他一样多。如果他停下来想想，在他寻找她的那些日子里，她如何每天设法避开他的视线，他就会意识到他几乎没有什么能带给她看而她还不知道的。但他没有停下来想，而是骄傲地带她从一个地方到另一个地方。轻足太太明智地对她看到的一切都表示了高兴，好像一切都是新的。
+
+当然，绿森林里所有的小家伙们都赶来看望轻足太太，告诉轻足他们多么为他高兴。他们确实很高兴。你看，他们都喜欢轻足，他们知道他现在会比以前更快乐了，而且他不会因为孤独而离开绿森林了。没有白尾鹿轻足，绿森林就完全不一样了。
+
+轻足告诉了轻足太太猎季里那些可怕的日子，以及他多么高兴她当时不在绿森林里。他告诉她拿着可怕枪支的猎人如何不让他休息，以及他如何不得不游过大河来摆脱猎犬。
+
+"我知道，"轻足太太柔声回答，"我全都知道。你看，大山上也有猎人。事实上，这就是我来到绿森林的原因。他们在那里追猎我，我不敢待在那里，就来到这里，想着这里猎人可能少一些。我以前绝不会相信我会对猎人有任何感激，但我确实感激他们，真的。"
+
+轻足脸上露出困惑的表情。"感激什么？"他问道，"我想象不出有人会对猎人有任何感激。"
+
+"哦，你这个傻瓜，"轻足太太喊道，"你看不出来吗？如果我没有被从大山上赶下来，我就永远不会找到*你*？"
+
+"你的意思是，我永远不会找到*你*，"轻足反驳道，"我想我欠这些猎人比你更多。我欠他们我所知道的最大幸福，但我自己永远不会想到这一点。看起来最糟糕的事情有时竟然变成了最好的事情，这是不是很奇怪？"
+
+乌鸦布莱基是轻足的朋友之一，但有时候即使朋友也会嫉妒。布莱基就是这样。他坚持认为他在绿森林里和轻足一样重要，他的事迹也一样有趣。因此，为了让他高兴，下一本书就是乌鸦布莱基。
+
 ## Blacky the Crow / 乌鸦布莱基
 
 ## I Blacky the Crow Makes a Discovery / 乌鸦布莱基有了新发现
@@ -1014,6 +2113,1020 @@ Blacky has had very many other adventures, but it would take another book to tel
 他又一次展开黑色的翅膀，飞到了那个蛋旁边。他把头歪向一边看了看它。他又把头歪向另一边看了看它。他绕着它走了一圈又一圈，咯咯地笑着，自言自语道："漂亮，漂亮，漂亮，漂亮，全都是我的，我的，我的，我的！漂亮，漂亮，全是我的！"
 然后他狡猾地四处张望，确认没有人在看着他。完全确认之后，他把蛋翻过来转过去，心满意足地欣赏个够。最后他叼起蛋，把它带到了他的宝贝屋，非常小心地盖好。那个瓷器巢蛋——他偷来的就是这个——至今仍然是他最珍贵的宝贝，布莱基有时还在想是哪种母鸡下了这样一个硬壳蛋。
 布莱基还有许多其他的冒险故事，但要讲完所有的故事还需要另一本书。那对其他一些也经历过冒险、想让你知道他们故事的小动物们来说不太公平。其中一位就是住在绿森林里的美丽小家伙，所以下一本书将是《林鼠白足》。
+
+## Whitefoot the Wood Mouse / 林鼠白足
+
+===Original===
+## I Whitefoot Spends a Happy Winter / I 林鼠白足度过了一个快乐的冬天
+In all his short life Whitefoot the Wood Mouse never had spent such a happy winter. Whitefoot is one of those wise little people who never allow unpleasant things of the past to spoil their present happiness, and who never borrow trouble from the future. Whitefoot believes in getting the most from the present. The things which are past are past, and that is all there is to it. There is no use in thinking about them. As for the things of the future, it will be time enough to think about them when they happen.
+If you and I had as many things to worry about as does Whitefoot the Wood Mouse, we probably never would be happy at all. But Whitefoot is happy whenever he has a chance to be, and in this he is wiser than most human beings. You see, there is not one of all the little people in the Green Forest who has so many enemies to watch out for as has Whitefoot. There are ever so many who would like nothing better than to dine on plump little Whitefoot. There are Buster Bear and Billy Mink and Shadow the Weasel and Unc' Billy Possum and Hooty the Owl and all the members of the Hawk family, not to mention Blacky the Crow in times when other food is scarce. Reddy and Granny Fox and Old Man Coyote are always looking for him.
+So you see Whitefoot never knows at what instant he may have to run for his life. That is why he is such a timid little fellow and is always running away at the least little unexpected sound. In spite of all this he is a happy little chap.
+It was early in the winter that Whitefoot found a little hole in a corner of Farmer Brown's sugar-house and crept inside to see what it was like in there. It didn't take him long to decide that it was the most delightful place he ever had found. He promptly decided to move in and spend the winter. In one end of the sugar-house was a pile of wood. Down under this Whitefoot made himself a warm, comfortable nest. It was a regular castle to Whitefoot. He moved over to it the store of seeds he had laid up for winter use.
+Not one of his enemies ever thought of visiting the sugar-house in search of Whitefoot, and they wouldn't have been able to get in if they had. When rough Brother North Wind howled outside, and sleet and snow were making other little people shiver, Whitefoot was warm and comfortable. There was all the room he needed or wanted in which to run about and play. He could go outside when he chose to, but he didn't choose to very often. For days at a time he didn't have a single fright. Yes indeed, Whitefoot spent a happy winter.
+
+===Chinese===
+## I Whitefoot Spends a Happy Winter / I 林鼠白足度过了一个快乐的冬天
+在林鼠白足短短的一生中，他从来没有度过这么快乐的一个冬天。林鼠白足是一个聪明的小家伙，他从不让过去的不愉快破坏当下的幸福，也从不为将来借来烦恼。林鼠白足相信要好好享受当下。过去的事情已经过去了，就是这样。想它也没有用。至于将来的事，等它发生了再想也不迟。
+要是你和我有林鼠白足那么多需要操心的事，我们大概永远都不会快乐了。可是林鼠白足只要有机会就快乐，在这一点上，他比大多数人类都聪明。要知道，在绿森林里所有的小动物当中，没有谁像林鼠白足那样需要提防那么多的敌人。有好多好多家伙最乐意做的事情，就是把胖乎乎的小白足当美餐。有巴斯特熊、水貂比利、黄鼠狼影子、比利大叔负鼠、猫头鹰胡蒂，还有鹰家族的所有成员，更别提食物紧缺的时候乌鸦布莱基也会来凑热闹。狐狸雷迪、狐狸奶奶和老郊狼也总在找他的麻烦。
+所以你看，林鼠白足永远不知道下一刻自己是不是就得逃命。这就是为什么他是那么一个胆小的小家伙，一听到一点意外的声响就赶紧逃跑。尽管如此，他还是一个快乐的小家伙。
+冬天刚来的时候，林鼠白足在布朗农夫的糖坊角落里发现了一个小洞，就钻进去看看里面是什么样子。没过多久，他就断定这是他见过的最舒服的地方。他立刻决定搬进来过冬。糖坊的一头堆着一堆木头。林鼠白足就在这堆木头底下给自己做了一个温暖舒适的小窝。对林鼠白足来说，这简直就是一座城堡。他把自己储存的过冬种子都搬了过来。
+他的敌人谁也没想到去糖坊找林鼠白足，就算想到了也进不去。当粗暴的北风兄弟在外面呼啸、冻雨和大雪让其他小家伙瑟瑟发抖的时候，林鼠白足又温暖又舒适。他有足够大的地方可以跑来跑去地玩耍。他想出去的时候可以出去，不过他不常出去。有时候好几天他都不会受到一次惊吓。没错，林鼠白足度过了一个快乐的冬天。
+
+===Original===
+## II Whitefoot Sees Queer Things / II 林鼠白足看到了奇怪的事情
+Whitefoot had spent the winter undisturbed in Farmer Brown's sugar-house. He had almost forgotten the meaning of fear. He had come to look on that sugar-house as belonging to him. It wasn't until Farmer Brown's boy came over to prepare things for sugaring that Whitefoot got a single real fright. The instant Farmer Brown's boy opened the door, Whitefoot scampered down under the pile of wood to his snug little nest, and there he lay, listening to the strange sounds. At last he could stand it no longer and crept to a place where he could peep out and see what was going on. It didn't take him long to discover that this great two-legged creature was not looking for him, and right away he felt better. After a while Farmer Brown's boy went away, and Whitefoot had the little sugar-house to himself again.
+But Farmer Brown's boy had carelessly left the door wide open. Whitefoot didn't like that open door. It made him nervous. There was nothing to prevent those who hunt him from walking right in. So the rest of that night Whitefoot felt uncomfortable and anxious.
+He felt still more anxious when next day Farmer Brown's boy returned and became very busy putting things to right. Then Farmer Brown himself came and strange things began to happen. It became as warm as in summer. You see Farmer Brown had built a fire under the evaporator. Whitefoot's curiosity kept him at a place where he could peep out and watch all that was done. He saw Farmer Brown and Farmer Brown's boy pour pails of sap into a great pan. By and by a delicious odor filled the sugar-house. It didn't take him a great while to discover that these two-legged creatures were so busy that he had nothing to fear from them, and so he crept out to watch. He saw them draw the golden syrup from one end of the evaporator and fill shining tin cans with it. Day after day they did the same thing. At night when they had left and all was quiet inside the sugar-house, Whitefoot stole out and found delicious crumbs where they had eaten their lunch. He tasted that thick golden stuff and found it sweet and good. Later he watched them make sugar and nearly made himself sick that night when they had gone home, for they had left some of that sugar where he could get at it. He didn't understand these queer doings at all. But he was no longer afraid.
+
+===Chinese===
+## II Whitefoot Sees Queer Things / II 林鼠白足看到了奇怪的事情
+林鼠白足在布朗农夫的糖坊里安安静静地度过了整个冬天，几乎没有受到任何打扰。他几乎忘记了害怕是什么滋味。他已经把那座糖坊当成了自己的家。直到有一天，布朗农夫的儿子过来准备制糖的东西，林鼠白足才第一次受到了真正的惊吓。布朗农夫的儿子一打开门，林鼠白足就飞快地跑到木头堆底下自己的小窝里，趴在那儿听着那些奇怪的声音。最后他实在忍不住了，就悄悄爬到一个地方偷偷地看外面在干什么。没过多久，他就发现这个两条腿的大家伙并不是在找他，心里马上好受了许多。过了一会儿，布朗农夫的儿子走了，林鼠白足又可以独自享用这座小糖坊了。
+可是布朗农夫的儿子粗心地把门大敞着。林鼠白足不喜欢那扇开着的门。这让他很不安。那些追捕他的家伙随时可以大摇大摆地走进来。所以那天晚上剩下的时间里，林鼠白足一直感到不舒服和焦虑。
+第二天，布朗农夫的儿子又回来了，开始忙着收拾东西，林鼠白足变得更加焦虑了。接着布朗农夫自己也来了，奇怪的事情开始发生了。这里变得像夏天一样暖和。原来是布朗农夫在蒸发器下面生了火。林鼠白足的好奇心让他待在一个能偷偷观察一切的地方。他看到布朗农夫和布朗农夫的儿子把一桶桶的树液倒进一口大锅里。不一会儿，一股好闻的香味充满了整个糖坊。没过多久他就发现这两个两条腿的家伙忙得不可开交，根本不会伤害到他，于是他就爬出来看热闹。他看到他们从蒸发器的一端放出金黄色的糖浆，装进闪闪发亮的铁皮罐里。一天又一天，他们做着同样的事情。到了晚上他们走了，糖坊里安安静静的时候，林鼠白足就偷偷溜出来，在他们吃午饭的地方找到美味的面包屑。他尝了尝那浓稠的金黄色的东西，觉得又甜又好。后来他又看着他们做糖，那天晚上他们回家以后，他差点把自己吃坏了肚子，因为他们留下了一些糖，他够得到。他完全不明白这些奇怪的事情。但他不再害怕了。
+
+===Original===
+## III Farmer Brown's Boy Becomes Acquainted / III 布朗农夫的儿子和白足成了朋友
+It didn't take Farmer Brown's boy long to discover that Whitefoot the Wood Mouse was living in the little sugar-house. He caught glimpses of Whitefoot peeping out at him. Now Farmer Brown's boy is wise in the ways of the little people of the Green Forest. Right away he made up his mind to get acquainted with Whitefoot. He knew that not in all the Green Forest is there a more timid little fellow than Whitefoot, and he thought it would be a fine thing to be able to win the confidence of such a shy little chap.
+So at first Farmer Brown's boy paid no attention whatever to Whitefoot. He took care that Whitefoot shouldn't even know that he had been seen. Every day when he ate his lunch, Farmer Brown's boy scattered a lot of crumbs close to the pile of wood under which Whitefoot had made his home. Then he and Farmer Brown would go out to collect sap. When they returned not a crumb would be left.
+One day Farmer Brown's boy scattered some particularly delicious crumbs. Then, instead of going out, he sat down on a bench and kept perfectly still. Farmer Brown and Bowser the Hound went out. Of course Whitefoot heard them go out, and right away he poked his little head out from under the pile of wood to see if the way was clear. Farmer Brown's boy sat there right in plain sight, but Whitefoot didn't see him. That was because Farmer Brown's boy didn't move the least bit. Whitefoot ran out and at once began to eat those delicious crumbs. When he had filled his little stomach, he began to carry the remainder back to his storehouse underneath the woodpile. While he was gone on one of these trips, Farmer Brown's boy scattered more crumbs in a line that led right up to his foot. Right there he placed a big piece of bread crust.
+Whitefoot was working so hard and so fast to get all those delicious bits of food that he took no notice of anything else until he reached that piece of crust. Then he happened to look up right into the eyes of Farmer Brown's boy. With a frightened little squeak Whitefoot darted back, and for a long time he was afraid to come out again.
+But Farmer Brown's boy didn't move, and at last Whitefoot could stand the temptation no longer. He darted out halfway, scurried back, came out again, and at last ventured right up to the crust. Then he began to drag it back to the woodpile. Still Farmer Brown's boy did not move.
+For two or three days the same thing happened. By this time, Whitefoot had lost all fear. He knew that Farmer Brown's boy would not harm him, and it was not long before he ventured to take a bit of food from Farmer Brown's boy's hand. After that Farmer Brown's boy took care that no crumbs should be scattered on the ground. Whitefoot had to come to him for his food, and always Farmer Brown's boy had something delicious for him.
+
+===Chinese===
+## III Farmer Brown's Boy Becomes Acquainted / III 布朗农夫的儿子和白足成了朋友
+没过多久，布朗农夫的儿子就发现林鼠白足住在小糖坊里。他几次瞥见白足偷偷探出头来看他。布朗农夫的儿子对绿森林里小动物们的习性很了解。他立刻就下定决心要和白足交朋友。他知道在整个绿森林里，没有谁比白足更胆小了，他觉得如果能让这么害羞的小家伙信任他，那将是一件很棒的事。
+所以一开始，布朗农夫的儿子完全不理会白足。他小心地不让白足知道自己被看到了。每天吃午饭的时候，布朗农夫的儿子都会在白足安家的木头堆附近撒一大堆面包屑。然后他和布朗农夫就出去收集树液。等他们回来的时候，面包屑一个也不剩了。
+有一天，布朗农夫的儿子撒了一些特别美味的面包屑。然后他没有出去，而是坐在一条长凳上，一动不动。布朗农夫和猎犬鲍泽出去了。白足当然听到了他们出门的声音，立刻从木头堆底下探出小脑袋，看看外面是不是安全。布朗农夫的儿子就坐在那里，明明白白地在白足的视野里，可是白足没有看见他。那是因为布朗农夫的儿子一点儿也没有动。白足跑出来，立刻开始吃那些美味的面包屑。他把小肚子填饱以后，就把剩下的叼回木头堆底下的储藏室里去。在他跑来跑去搬食物的时候，布朗农夫的儿子又撒了一排面包屑，一直排到他的脚边，还在那里放了一大块面包皮。
+白足太专注、太拼命地搬运那些美味的食物了，根本没有注意到别的事情，直到他碰到了那块面包皮。然后他一抬头，正好对上了布朗农夫的儿子的眼睛。白足吓得吱地叫了一声，飞快地缩了回去，好长时间都不敢再出来。
+但是布朗农夫的儿子一动不动，最后白足实在抵挡不住诱惑了。他冲出来一半，又飞快地跑回去，再出来，最后鼓起勇气走到了面包皮跟前。然后他开始把面包皮拖回木头堆去。布朗农夫的儿子还是没有动。
+这样过了两三天。到了这时候，白足已经完全不害怕了。他知道布朗农夫的儿子不会伤害他，没过多久他就敢从布朗农夫的儿子手里拿食物了。从那以后，布朗农夫的儿子就不再往地上撒面包屑了。白足必须到他跟前去拿吃的，而布朗农夫的儿子总是有好吃的给他。
+
+===Original===
+## IV Whitefoot Grows Anxious / IV 林鼠白足开始焦虑了
+
+'Tis sad indeed to trust a friend
+Then have that trust abruptly end.
+- Whitefoot
+
+I know of nothing that is more sad than to feel that a friend is no longer to be trusted. There came a time when Whitefoot the Wood Mouse almost had this feeling. It was a very, very anxious time for Whitefoot.
+You see, Whitefoot and Farmer Brown's boy had become the very best of friends there in the little sugar-house. They had become such good friends that Whitefoot did not hesitate to take food from the hands of Farmer Brown's boy. Never in all his life had he had so much to eat or such good things to eat. He was getting so fat that his handsome little coat was uncomfortably tight. He ran about fearlessly while Farmer Brown and Farmer Brown's boy were making maple syrup and maple sugar. He had even lost his fear of Bowser the Hound, for Bowser had paid no attention to him whatever.
+Now you remember that Whitefoot had made his home way down beneath the great pile of wood in the sugar-house. Of course Farmer Brown and Farmer Brown's boy used that wood for the fire to boil the sap to make the syrup and sugar. Whitefoot thought nothing of this until one day he discovered that his little home was no longer as dark as it had been. A little ray of light crept down between the sticks. Presently another little ray of light crept down between the sticks.
+It was then that Whitefoot began to grow anxious. It was then he realized that that pile of wood was growing smaller and smaller, and if it kept on growing smaller, by and by there wouldn't be any pile of wood and his little home wouldn't be hidden at all. Of course Whitefoot didn't understand why that wood was slipping away. In spite of himself he began to grow suspicious. He couldn't think of any reason why that wood should be taken away, unless it was to look for his little home. Farmer Brown's boy was just as kind and friendly as ever, but all the time more and more light crept in, as the wood vanished.
+"Oh dear, what does it mean?" cried Whitefoot to himself. "They must be looking for my home, yet they have been so good to me that it is hard to believe they mean any harm. I do hope they will stop taking this wood away. I won't have any hiding-place at all, and then I will have to go outside back to my old home in the hollow stump. I don't want to do that. Oh, dear! Oh, dear! I was so happy and now I am so worried! Why can't happy times last always?"
+
+===Chinese===
+## IV Whitefoot Grows Anxious / IV 林鼠白足开始焦虑了
+
+> 信任一个朋友实在可悲，
+> 那份信任却突然中断。
+> ——林鼠白足
+
+没有什么比感觉一个朋友不再值得信任更令人悲伤的了。林鼠白足差一点就经历了这种感觉。那是一段非常非常焦虑的时光。
+要知道，白足和布朗农夫的儿子在小糖坊里已经成了最好的朋友。他们的关系好得不得了，白足毫不犹豫地从布朗农夫的儿子手里接食物。他一辈子从来没有吃过那么多好东西，也从来没有吃过这么好吃的东西。他长得越来越胖，漂亮的外衣紧得都不舒服了。当布朗农夫和布朗农夫的儿子制作枫糖浆和枫糖的时候，他毫无顾忌地跑来跑去。他甚至不再害怕猎犬鲍泽了，因为鲍泽根本不理他。
+你还记得白足在糖坊里把家安在那一大堆木头底下吧。当然，布朗农夫和布朗农夫的儿子把那些木头烧火来煮树液，做糖浆和糖。白足一开始并不在意这件事，直到有一天他发现他的小家不像以前那么暗了。一缕小光线从木头缝里钻了进来。不一会儿，又一缕小光线从木头缝里钻了进来。
+就在那时，白足开始焦虑了。就在那时，他意识到那堆木头正在变得越来越小，如果继续变小下去，迟早会一点木头都不剩，他的小家就会完全暴露。白足当然不明白为什么木头在减少。他不由自主地开始起了疑心。他想不出那些木头被搬走有什么理由，除非是有人要找他的小家。布朗农夫的儿子还像以前一样和蔼友善，可是随着木头越来越少，越来越多的光线钻了进来。
+"天哪，这是怎么回事？"白足自言自语地叫道。"他们一定是在找我的家，可是他们对我那么好，我很难相信他们有什么恶意。我真希望他们别再搬走这些木头了。那样我就一点藏身的地方也没有了，我只好到外面回到我那个老树桩洞里的旧家去。我不想到那儿去。天哪！天哪！我本来那么快乐，现在却这么担心！为什么快乐的日子不能永远持续下去呢？"
+
+===Original===
+## V The End of Whitefoot's Worries / V 林鼠白足的烦恼结束了
+
+You never can tell! You never can tell!
+Things going wrong will often end well.
+- Whitefoot
+
+The next time you meet him just ask Whitefoot if this isn't so. Things had been going very wrong for Whitefoot. It had begun to look to Whitefoot as if he would no longer have a snug, hidden little home in Farmer Brown's sugar-house. The pile of wood under which he had made that snug little home was disappearing so fast that it began to look as if in a little while there would be no wood at all.
+Whitefoot quite lost his appetite. He no longer came out to take food from Farmer Brown's boy's hand. He stayed right in his snug little home and worried.
+Now Farmer Brown's boy had not once thought of the trouble he was making. He wondered what had become of Whitefoot, and in his turn he began to worry. He was afraid that something had happened to his little friend. He was thinking of this as he fed the sticks of wood to the fire for boiling the sap to make syrup and sugar. Finally, as he pulled away two big sticks, he saw something that made him whistle with surprise. It was Whitefoot's nest which he had so cleverly hidden way down underneath that pile of wood when he had first moved into the sugar-house. With a frightened little squeak, Whitefoot ran out, scurried across the little sugar-house and out though the open door.
+Farmer Brown's boy understood. He understood perfectly that little people like Whitefoot want their homes hidden away in the dark. "Poor little chap," said Farmer Brown's boy. "He had a regular castle here and we have destroyed it. He's got the snuggest kind of a little nest here, but he won't come back to it so long as it is right out in plain sight. He probably thinks we have been hunting for this little home of his. Hello! Here's his storehouse! I've often wondered how the little rascal could eat so much, but now I understand. He stored away here more than half of the good things I have given him. I am glad he did. If he hadn't, he might not come back, but I feel sure that tonight, when all is quiet, he will come back to take away all his food. I must do something to keep him here."
+Farmer Brown's boy sat down to think things over. Then he got an old box and made a little round hole in one end of it. Very carefully he took up Whitefoot's nest and placed it under the old box in the darkest corner of the sugar-house. Then he carried all Whitefoot's supplies over there and put them under the box. He went outside, and got some branches of hemlock and threw these in a little pile over the box. After this he scattered some crumbs just outside.
+Late that night Whitefoot did come back. The crumbs led him to the old box. He crept inside. There was his snug little home! All in a second Whitefoot understood, and trust and happiness returned.
+
+===Chinese===
+## V The End of Whitefoot's Worries / V 林鼠白足的烦恼结束了
+
+> 你永远说不准！你永远说不准！
+> 事情出了差错，往往结局却很好。
+> ——林鼠白足
+
+下次你见到他，就问问白足这是不是真的。白足的事情变得越来越糟。白足开始觉得他恐怕不能再在布朗农夫的糖坊里拥有一个温暖隐蔽的小家了。他做窝的那堆木头消失得越来越快，看起来好像过不了多久就一根木头也不剩了。
+白足完全没了胃口。他不再出来从布朗农夫的儿子手里接食物了。他就待在温暖的小窝里发愁。
+布朗农夫的儿子一点也没有想到自己惹了麻烦。他纳闷白足怎么了，也开始担心起来。他害怕他的小朋友出了什么事。他一边往火里添木头煮树液做糖浆和糖，一边想着这件事。最后，当他抽走两根大木头的时候，他看到了一样东西，惊讶得吹了声口哨。那是白足的窝——白足刚搬进糖坊的时候，聪明地把它藏在那堆木头底下。白足吓得吱地叫了一声，飞快地跑出来，穿过小糖坊，从敞开的门冲了出去。
+布朗农夫的儿子明白了。他完全明白像白足这样的小家伙想要把家藏在黑暗的地方。"可怜的小家伙，"布朗农夫的儿子说。"他在这里有一座真正的城堡，我们却把它毁了。他有一个顶舒服的小窝，只要它暴露在明处，他就不会回来了。他大概以为我们是在找他的小家呢。嘿！这是他的储藏室！我老纳闷这小家伙怎么能吃那么多，现在我明白了。他把我给他的好东西藏起来了一大半。他这样做我很高兴。要是他没藏，他可能就不会回来了，但我相信今晚夜深人静的时候，他会回来把他的食物全部搬走。我得做点什么把他留住。"
+布朗农夫的儿子坐下来想了想。然后他找来一个旧箱子，在一端挖了一个小圆洞。他小心翼翼地把白足的窝拿起来，放在糖坊最暗的角落里的旧箱子底下。然后他把白足所有的储备都搬过去，放在箱子底下。他到外面去，找来一些铁杉树枝，堆在箱子上面。之后他又在箱子外面撒了一些面包屑。
+那天深夜，白足果然回来了。面包屑引他来到了旧箱子跟前。他爬了进去。他的温暖小窝就在那里！白足一下子全明白了，信任和幸福又回来了。
+
+===Original===
+## VI A Very Careless Jump / VI 一次非常粗心的跳跃
+Whitefoot once more was happy. When he found his snug little nest and his store of food under that old box in the darkest corner of Farmer Brown's sugar-house, he knew that Farmer Brown's boy must have placed them there. It was better than the old place under the woodpile. It was the best place for a home Whitefoot ever had had. It didn't take him long to change his mind about leaving the little sugar-house. Somehow he seemed to know right down inside that his home would not again be disturbed.
+So he proceeded to rearrange his nest and to put all his supplies of food in one corner of the old box. When everything was placed to suit him he ventured out, for now that he no longer feared Farmer Brown's boy he wanted to see all that was going on. He liked to jump up on the bench where Farmer Brown's boy sometimes sat. He would climb up to where Farmer Brown's boy's coat hung and explore the pockets of it. Once he stole Farmer Brown's boy's handkerchief. He wanted it to add to the material his nest was made of. Farmer Brown's boy discovered it just as it was disappearing, and how he laughed as he pulled it away.
+So, what with eating and sleeping and playing about, secure in the feeling that no harm could come to him, Whitefoot was happier than ever before in his little life. He knew that Farmer Brown's boy and Farmer Brown and Bowser the Hound were his friends. He knew, too, that so long as they were about, none of his enemies would dare come near. This being so, of course there was nothing to be afraid of. No harm could possibly come to him. At least, that is what Whitefoot thought.
+But you know, enemies are not the only dangers to watch out for. Accidents will happen. When they do happen, it is very likely to be when the possibility of them is farthest from your thoughts. Almost always they are due to heedlessness or carelessness. It was heedlessness that got Whitefoot into one of the worst mishaps of his whole life.
+He had been running and jumping all around the inside of the little sugar-house. He loves to run and jump, and he had been having just the best time ever. Finally Whitefoot ran along the old bench and jumped from the end of it for a box standing on end, which Farmer Brown's boy sometimes used to sit on. It wasn't a very long jump, but somehow Whitefoot misjudged it. He was heedless, and he didn't jump quite far enough. Right beside that box was a tin pail half filled with sap. Instead of landing on the box, Whitefoot landed with a splash in that pail of sap.
+
+===Chinese===
+## VI A Very Careless Jump / VI 一次非常粗心的跳跃
+林鼠白足又快乐起来了。当他在布朗农夫糖坊最暗的角落里找到他的温暖小窝和储藏的食物时，他就知道这一定是布朗农夫的儿子放在这里的。这里比木头堆底下的老地方好多了。这是白足有过的最好的家。没过多久，他就改变了离开小糖坊的主意。不知怎的，他内心深处似乎知道他的家不会再被打扰了。
+于是他开始整理自己的窝，把所有的食物储备放在旧箱子的一个角落里。等一切都安置好了，他才敢出去走走，因为现在他不再害怕布朗农夫的儿子了，他想看看外面正在发生什么。他喜欢跳到布朗农夫的儿子有时坐的那条长凳上。他会爬到布朗农夫的儿子挂外套的地方，翻翻他的口袋。有一次他偷走了布朗农夫的儿子的手帕。他想用它来做窝。布朗农夫的儿子发现手帕正在消失，他一边把手帕拉走一边哈哈大笑。
+就这样，吃吃喝喝、睡睡玩玩，安全地感觉着没有什么能伤害到他，白足比他短短一生中任何时候都要快乐。他知道布朗农夫的儿子、布朗农夫和猎犬鲍泽都是他的朋友。他也知道，只要他们在这里，他的敌人就不敢靠近。既然如此，当然就没有什么好害怕的了。不可能有什么会伤害到他。至少，白足是这么想的。
+可是你要知道，敌人并不是唯一需要提防的危险。意外总会发生的。当意外发生的时候，往往是在你最想不到的时候。几乎总是因为粗心或大意。正是粗心大意让白足遭遇了他一生中最糟糕的不幸之一。
+他一直在小糖坊里面跑来跑去跳来跳去。他喜欢跑和跳，他玩得开心极了。最后白足沿着旧长凳跑，从尽头跳向一个竖着放的箱子——布朗农夫的儿子有时坐在上面。这不是一次很长的跳跃，但不知怎的白足跳得不够远。他太粗心了，没有跳够距离。那个箱子旁边正好放着半桶树液。白足没有落在箱子上，而是扑通一声掉进了那桶树液里。
+
+===Original===
+## VII Whitefoot Gives Up Hope / VII 林鼠白足放弃了希望
+Whitefoot had been in many tight places. Yes, indeed, Whitefoot had been in many tight places. He had had narrow escapes of all kinds. But never had he felt so utterly hopeless as now. The moment he landed in that sap, Whitefoot began to swim frantically. He isn't a particularly good swimmer, but he could swim well enough to keep afloat for a while. His first thought was to scramble up the side of the tin pail, but when he reached it and tried to fasten his sharp little claws into it in order to climb, he discovered that he couldn't. Sharp as they were, his little claws just slipped, and his struggles to get up only resulted in tiring him out and in plunging him wholly beneath the sap. He came up choking and gasping. Then round and round inside that pail he paddled, stopping every two or three seconds to try to climb up that hateful, smooth, shiny wall.
+The more he tried to climb out, the more frightened he became.
+He was in a perfect panic of fear. He quite lost his head, did Whitefoot. The harder he struggled, the more tired he became, and the greater was his danger of drowning.
+Whitefoot squeaked pitifully. He didn't want to drown. Of course not. He wanted to live. But unless he could get out of that pail very soon, he would drown. He knew it. He knew that he couldn't hold on much longer. He knew that just as soon as he stopped paddling, he would sink. Already he was so tired from his frantic efforts to escape that it seemed to him that he couldn't hold out any longer. But somehow he kept his legs moving, and so kept afloat.
+Just why he kept struggling, Whitefoot couldn't have told. It wasn't because he had any hope. He didn't have the least bit of hope. He knew now that he couldn't climb the sides of that pail, and there was no other way of getting out. Still he kept on paddling. It was the only way to keep from drowning, and though he felt sure that he had got to drown at last, he just wouldn't until he actually had to. And all the time Whitefoot squeaked hopelessly, despairingly, pitifully. He did it without knowing that he did it, just as he kept paddling round and round.
+
+===Chinese===
+## VII Whitefoot Gives Up Hope / VII 林鼠白足放弃了希望
+白足遇到过很多危险。是的，确实如此，白足遇到过很多危险。他有过各种各样死里逃生的经历。但他从来没有像现在这样感到彻底的绝望。他一掉进那桶树液里，就开始拼命地游泳。他并不是一个特别好的游泳者，但他游得足够好，可以暂时浮在水面上。他第一个念头是爬上铁皮桶的壁，可是当他爬到桶壁上，试着把锋利的小爪子扎进去好往上爬的时候，他发现他做不到。他的小爪子虽然很锋利，却在桶壁上直打滑，他越挣扎越累，反而整个身子沉到了树液下面。他呛着气、喘着粗气浮上来。然后他在桶里一圈一圈地划水，每隔两三秒就停下来试着爬上那面可恶的、光滑的、亮闪闪的墙壁。
+他越想爬出来，就越害怕。
+他完全陷入了恐惧的恐慌中。白足完全失去了理智。他越是挣扎，就越累，溺水的危险就越大。
+白足可怜巴巴地吱吱叫。他不想淹死。当然不想。他想活下去。但如果他不能很快从桶里出去，他就会淹死。他知道这一点。他知道自己撑不了多久了。他知道只要他一停止划水，他就会沉下去。他已经因为拼命挣扎着想逃出来而累坏了，觉得自己快要撑不住了。可是不知怎的，他的腿还在动，所以他还能浮在水面上。
+白足自己也说不清为什么还在挣扎。并不是因为他还有什么希望。他一丝一毫的希望都没有了。他知道自己爬不出那个桶壁，也没有别的办法出去。可他还是不停地划水。这是不让自己沉下去的唯一办法，虽然他觉得自己最终一定会淹死，但他就是不肯放弃，直到真的不得不放弃为止。白足一直在绝望地、绝望地、可怜巴巴地吱吱叫。他一边叫一边一圈一圈地划水，自己都不知道在叫。
+
+===Original===
+## VIII The Rescue / VIII 获救
+When Whitefoot made the heedless jump that landed him in a pail half filled with sap, no one else was in the little sugar-house. Whitefoot was quite alone. You see, Farmer Brown and Farmer Brown's boy were out collecting sap from the trees, and Bowser the Hound was with them.
+Farmer Brown's boy was the first to return. He came in just after Whitefoot had given up all hope. He went at once to the fire to put more wood on. As he finished this job he heard the faintest of little squeaks. It was a very pitiful little squeak. Farmer Brown's boy stood perfectly still and listened. He heard it again. He knew right away that it was the voice of Whitefoot.
+"Hello!" exclaimed Farmer Brown's boy. "That sounds as if Whitefoot is in trouble of some kind. I wonder where the little rascal is. I wonder what can have happened to him. I must look into this." Again Farmer Brown's boy heard that faint little squeak. It was so faint that he couldn't tell where it came from. Hurriedly and anxiously he looked all over the little sugar-house, stopping every few seconds to listen for that pitiful little squeak. It seemed to come from nowhere in particular. Also it was growing fainter.
+At last Farmer Brown's boy happened to stand still close to that tin pail half filled with sap. He heard the faint little squeak again and with it a little splash. It was the sound of the little splash that led him to look down. In a flash he understood what had happened. He saw poor little Whitefoot struggling feebly, and even as he looked Whitefoot's head went under. He was very nearly drowned.
+Stooping quickly, Farmer Brown's boy grabbed Whitefoot's long tail and pulled him out. Whitefoot was so nearly drowned that he didn't have strength enough to even kick. A great pity filled the eyes of Farmer Brown's boy as he held Whitefoot's head down and gently shook him. He was trying to shake some of the sap out of Whitefoot. It ran out of Whitefoot's nose and out of his mouth. Whitefoot began to gasp. Then Farmer Brown's boy spread his coat close by the fire, rolled Whitefoot up in his handkerchief and gently placed him on the coat. For some time Whitefoot lay just gasping. But presently his breath came easier, and after a while he was breathing naturally. But he was too weak and tired to move, so he just lay there while Farmer Brown's boy gently stroked his head and told him how sorry he was.
+Little by little Whitefoot recovered his strength. At last he could sit up, and finally he began to move about a little, although he was still wobbly on his legs. Farmer Brown's boy put some bits of food where Whitefoot could get them, and as he ate, Whitefoot's beautiful soft eyes were filled with gratitude.
+
+===Chinese===
+## VIII The Rescue / VIII 获救
+当白足粗心地跳进那半桶树液里的时候，小糖坊里没有别人。白足完全是一个人。你知道，布朗农夫和布朗农夫的儿子到树林里收集树液去了，猎犬鲍泽也跟着去了。
+布朗农夫的儿子第一个回来。他进来的时候，白足刚好已经放弃了所有的希望。他立刻走到火堆旁添木头。干完这活儿，他听到了一声非常微弱的吱吱叫。那是非常可怜的叫声。布朗农夫的儿子站着一动不动地听。他又听到了。他立刻听出那是白足的声音。
+"嘿！"布朗农夫的儿子叫道。"听起来白足好像出了什么麻烦。不知道这小家伙在哪里。不知道他出了什么事。我得去看看。"布朗农夫的儿子又听到了那微弱的吱吱叫。声音太小了，他听不出是从哪里来的。他焦急地在小糖坊里到处找，每隔几秒钟就停下来听听那可怜的叫声。那声音似乎从四面八方传来，又好像哪儿都没有。而且声音越来越弱了。
+最后，布朗农夫的儿子碰巧站在那半桶树液旁边。他又听到了那微弱的吱吱叫，同时还有一声小小的扑通声。正是那声扑通让他低头看了看。他一下子明白了发生了什么。他看到可怜的小白足虚弱地挣扎着，就在他看的时候，白足的头沉了下去。他快要淹死了。
+布朗农夫的儿子赶紧弯下腰，抓住白足的长尾巴把他拽了出来。白足差一点就淹死了，他连蹬腿的力气都没有了。布朗农夫的儿子眼中充满了深深的怜悯，他把白足的头朝下，轻轻地晃动他。他想把白足身上的树液晃出来。树液从白足的鼻子和嘴里流了出来。白足开始喘气了。然后布朗农夫的儿子把外套铺在火堆旁边，用手帕把白足裹起来，轻轻地放在外套上。白足躺在那里好半天只是喘气。不过渐渐地，他的呼吸顺畅了一些，过了一阵子就呼吸正常了。但他太虚弱太累了，动弹不了，就那么躺着，布朗农夫的儿子轻轻地抚摸他的头，告诉他多么抱歉。
+一点一点地，白足恢复了力气。最后他能坐起来了，终于开始活动一下，虽然腿还有些打晃。布朗农夫的儿子在白足够得着的地方放了一些食物，白足吃着东西，美丽温柔的眼睛里充满了感激。
+
+===Original===
+## IX Two Timid Persons Meet / IX 两个胆小的家伙相遇了
+
+Thus always you will meet life's test-
+To do the thing you can do best.
+- Whitefoot
+
+Jumper the Hare sat crouched at the foot of a tree in the Green Forest. Had you happened along there, you would not have seen him. At least, I doubt if you would. If you had seen him, you probably wouldn't have known it. You see, in his white coat Jumper was so exactly the color of the snow that he looked like nothing more than a little heap of snow.
+Just in front of Jumper was a little round hole. He gave it no attention. It didn't interest him in the least. All through the Green Forest were little holes in the snow. Jumper was so used to them that he seldom noticed them. So he took no notice of this one until something moved down in that hole. Jumper's eyes opened a little wider and he watched. A sharp little face with very bright eyes filled that little round hole. Jumper moved just the tiniest bit, and in a flash that sharp little face with the bright eyes disappeared.
+Jumper sat still and waited. After a long wait the sharp little face with bright eyes appeared again. "Don't be frightened, Whitefoot," said Jumper softly.
+At the first word the sharp little face disappeared, but in a moment it was back, and the sharp little eyes were fixed on Jumper suspiciously. After a long stare the suspicion left them, and out of the little round hole came trim little Whitefoot in a soft brown coat with white waistcoat and with white feet and a long, slim tail. This winter he was not living in Farmer Brown's sugarhouse.
+"Gracious, Jumper, how you did scare me!" said he.
+Jumper chuckled. "Whitefoot, I believe you are more timid than I am," he replied.
+"Why shouldn't I be? I'm ever so much smaller, and I have more enemies," retorted Whitefoot.
+"It is true you are smaller, but I am not so sure that you have more enemies," replied Jumper thoughtfully. "It sometimes seems to me that I couldn't have more, especially in winter."
+"Name them," commanded Whitefoot.
+"Hooty the Great Horned Owl, Yowler the Bob Cat, Old Man Coyote, Reddy Fox, Terror the Goshawk, Shadow the Weasel, Billy Mink." Jumper paused.
+"Is that all?" demanded Whitefoot.
+"Isn't that enough?" retorted Jumper rather sharply.
+"I have all of those and Blacky the Crow and Butcher the Shrike and Sammy Jay in winter, and Buster Bear and Jimmy Skunk and several of the Snake family in summer," replied Whitefoot. "It seems to me sometimes as if I need eyes and ears all over me. Night and day there is always someone hunting for poor little me. And then some folks wonder why I am so timid. If I were not as timid as I am, I wouldn't be alive now; I would have been caught long ago. Folks may laugh at me for being so easily frightened, but I don't care. That is what saves my life a dozen times a day."
+Jumper looked interested. "I hadn't thought of that," said he. "I'm a very timid person myself, and sometimes I have been ashamed of being so easily frightened. But come to think of it, I guess you are right; the more timid I am, the longer I am likely to live."
+Whitefoot suddenly darted into his hole. Jumper didn't move, but his eyes widened with fear. A great white bird had just alighted on a stump a short distance away. It was Whitey the Snowy Owl, down from the Far North.
+"There is another enemy we both forgot," thought Jumper, and tried not to shiver.
+
+===Chinese===
+## IX Two Timid Persons Meet / IX 两个胆小的家伙相遇了
+
+> 这样你总能经受住生活的考验——
+> 做好你最擅长的事情。
+> ——林鼠白足
+
+野兔蹦蹦蹲在绿森林里一棵树的脚下。如果你碰巧经过那里，你不会看到他。至少，我怀疑你不会。即使你看到了他，你可能也不知道。因为穿着白色外套的蹦蹦和雪的颜色一模一样，看起来就像一小堆雪。
+就在蹦蹦面前有一个小圆洞。他没有在意。他一点也不感兴趣。整个绿森林里到处都是雪地上的小洞。蹦蹦对这些洞太熟悉了，很少注意到它们。所以他没有注意到这个洞，直到洞里有什么东西在动。蹦蹦的眼睛睁大了一点，他看着。一张尖尖的小脸，有一双非常明亮的眼睛，填满了那个小圆洞。蹦蹦只动了一丁点儿，那张长着明亮眼睛的尖尖小脸就一眨眼消失了。
+蹦蹦一动不动地等着。等了很久以后，那张尖尖的小脸又带着明亮的眼睛出现了。"别害怕，白足，"蹦蹦轻声说。
+第一个字还没说完，那张尖尖小脸就消失了，但是一眨眼又回来了，尖尖的小眼睛带着怀疑的目光盯着蹦蹦。盯了好一会儿以后，怀疑消退了，小圆洞里走出了整洁的小白足，穿着柔软的棕色外衣和白色背心，白色的脚，还有一条又长又细的尾巴。这个冬天他没有住在布朗农夫的糖坊里。
+"天哪，蹦蹦，你可把我吓坏了！"他说。
+蹦蹦咯咯笑了。"白足，我觉得你比我更胆小呢，"他回答。
+"我怎么能不胆小？我比你小多了，敌人也比你多，"白足反驳道。
+"你确实比我小，但我不太确定你的敌人比我多，"蹦蹦若有所思地回答。"有时候我觉得我的敌人不可能更多了，尤其是在冬天。"
+"数数看，"白足命令道。
+"大角猫头鹰胡蒂、山猫约勒、老郊狼、狐狸雷迪、苍鹰恐怖、黄鼠狼影子、水貂比利。"蹦蹦停了下来。
+"就这些？"白足问。
+"还不够吗？"蹦蹦有点尖锐地反驳。
+"我有你说的所有那些，冬天还有乌鸦布莱基、伯劳屠夫鸟和松鸦萨米，夏天还有巴斯特熊、臭鼬吉米和好几个蛇家族的成员，"白足回答。"有时候我觉得我身上需要长满眼睛和耳朵。白天黑夜总有人在追捕可怜的我。然后有些人还奇怪我为什么这么胆小。如果我不像现在这么胆小，我现在就不会还活着了；我早被抓走了。人们可能会笑话我这么容易受惊，但我不在乎。那正是每天救我十几次命的东西。"
+蹦蹦看起来很感兴趣。"我从没想过这一点，"他说。"我自己也是一个非常胆小的人，有时候还为这么容易受惊感到害羞。但仔细想想，我觉得你说得对；我越胆小，可能活得越久。"
+白足突然钻进了他的洞里。蹦蹦没有动，但他的眼睛因为恐惧睁大了。一只白色的大鸟刚刚落在不远处的一个树桩上。那是雪鸮白逸，从遥远的北方下来的。
+"我们俩都忘了还有一个敌人，"蹦蹦想，努力不让自己发抖。
+
+===Original===
+## X The White Watchers / X 白色的守望者
+
+Much may be gained by sitting still
+If you but have the strength of will.
+- Whitefoot
+
+Jumper the Hare crouched at the foot of a tree in the Green Forest, and a little way from him on a stump sat Whitey the Snowy Owl. Had you been there to see them, both would have appeared as white as the snow around them unless you had looked very closely. Then you might have seen two narrow black lines back of Jumper's head. They were the tips of his ears, for these remain black. And near the upper part of the white mound which was Whitey you might have seen two round yellow spots, his eyes.
+There they were for all the world like two little heaps of snow. Jumper didn't move so much as a hair. Whitey didn't move so much as a feather. Both were waiting and watching. Jumper didn't move because he knew that Whitey was there. Whitey didn't move because he didn't want anyone to know he was there, and didn't know that Jumper was there. Jumper was sitting still because he was afraid. Whitey was sitting still because he was hungry.
+So there they sat, each in plain sight of the other but only one seeing the other. This was because Jumper had been fortunate enough to see Whitey alight on that stump. Jumper had been sitting still when Whitey arrived, and so those fierce yellow eyes had not yet seen him. But had Jumper so much as lifted one of those long ears, Whitey would have seen, and his great claws would have been reaching for Jumper.
+Jumper didn't want to sit still. No, indeed! He wanted to run. You know it is on those long legs of his that Jumper depends almost wholly for safety. But there are times for running and times for sitting still, and this was a time for sitting still. He knew that Whitey didn't know that he was anywhere near. But just the same it was hard, very hard to sit there with one he so greatly feared watching so near. It seemed as if those fierce yellow eyes of Whitey must see him. They seemed to look right through him. They made him shake inside.
+"I want to run. I want to run. I want to run," Jumper kept saying to himself. Then he would say, "But I mustn't. I mustn't. I mustn't."
+And so Jumper did the hardest thing in the world-sat still and stared danger in the face. He was sitting still to save his life.
+Whitey the Snowy Owl was sitting still to catch a dinner. I know that sounds queer, but it was so. He knew that so long as he sat still, he was not likely to be seen. It was for this purpose that Old Mother Nature had given him that coat of white. In the Far North, which was his real home, everything is white for months and months, and anyone dressed in a dark suit can be seen a long distance. So Whitey had been given that white coat that he might have a better chance to catch food enough to keep him alive.
+And he had learned how to make the best use of it. Yes, indeed, he knew how to make the best use of it. It was by doing just what he was doing now-sitting perfectly still. Just before he had alighted on that stump he had seen something move at the entrance to a little round hole in the snow. He was sure of it.
+"A Mouse," thought Whitey, and alighted on that stump. "He saw me flying, but he'll forget about it after a while and will come out again. He won't see me then if I don't move. And I won't move until he is far enough from that hole for me to catch him before he can get back to it."
+So the two watchers in white sat without moving for the longest time, one watching for a dinner and the other watching the other watcher.
+
+===Chinese===
+## X The White Watchers / X 白色的守望者
+
+> 安静地坐着可以收获很多，
+> 只要你有足够的意志力。
+> ——林鼠白足
+
+野兔蹦蹦蹲在绿森林里一棵树的脚下，不远处的一个树桩上坐着雪鸮白逸。如果你在那里看到他们两个，除非你仔细看，否则会觉得他们和周围的雪一样白。如果你仔细看，你可能会看到蹦蹦脑袋后面有两条细细的黑线。那是他耳朵的尖端，因为耳朵尖是黑色的。在白逸那白色的圆丘般的身体上方，你可能会看到两个圆圆的黄点，那是他的眼睛。
+他们两个看起来就像两小堆雪。蹦蹦一动不动，一根毛都没动。白逸也一动不动，一根羽毛都没动。两个都在等待和观察。蹦蹦不动是因为他知道白逸在那里。白逸不动是因为他不想让任何人知道他在这里，而且不知道蹦蹦在那里。蹦蹦坐着不动是因为他害怕。白逸坐着不动是因为他饿了。
+所以他们就那么坐着，彼此都在对方的视线里，但只有一个人看到了另一个人。这是因为蹦蹦碰巧看到了白逸落在那个树桩上。白逸来的时候蹦蹦正坐着不动，所以那双凶猛的黄色眼睛还没有看到他。可是如果蹦蹦哪怕动了一下耳朵，白逸就会看到，他的大爪子就会向蹦蹦伸过去。
+蹦蹦不想坐着不动。不，他不想！他想跑。你知道蹦蹦几乎完全靠他那双长腿来保命。但有些时候适合跑，有些时候适合坐着不动，而这个时候适合坐着不动。他知道白逸不知道他就在附近。但尽管如此，坐着不动还是非常困难，非常困难，因为他害怕的家伙就在附近看着。白逸那双凶猛的黄色眼睛似乎一定看到了他。它们好像能看穿他似的。它们让他从心底发抖。
+"我想跑。我想跑。我想跑，"蹦蹦不停地对自己说。然后他又说，"但我不能。我不能。我不能。"
+就这样，蹦蹦做了世界上最困难的事——坐着不动，直面危险。他坐着不动是为了保命。
+雪鸮白逸坐着不动是为了捉晚餐。我知道这听起来很奇怪，但确实如此。他知道只要他坐着不动，就不太可能被看到。大自然妈妈给他这件白色外衣就是为了这个目的。在遥远的北方——他真正的家——有好几个月到处都是白色，穿深色衣服的人在很远的地方就能被看到。所以白逸得到了这件白色外衣，这样他就能有更好的机会捕捉到足够的食物来维持生命。
+而且他学会了如何充分利用它。是的，确实如此，他非常懂得如何充分利用它。方法就是他现在正在做的事——坐着一动不动。就在他落在那个树桩之前，他看到雪地上的一个小圆洞口有什么东西在动。他很确定。
+"一只老鼠，"白逸想，落在了那个树桩上。"他看到了我飞过，但过一会儿他就会忘记，然后就会出来。如果我不动，他就看不到我。我就不动，等他离那个洞足够远了，我就能在他回到洞里之前抓住他。"
+于是这两个白色的守望者坐了很长时间，一动不动，一个在等着捉晚餐，另一个在盯着那个等着捉晚餐的。
+
+===Original===
+## XI Jumper Is in Doubt / XI 蹦蹦犹豫不决
+
+When doubtful what course to pursue
+'Tis sometimes best to nothing do.
+- Whitefoot
+
+Jumper the Hare was beginning to feel easier in his mind. He was no longer shaking inside. In fact, he was beginning to feel quite safe. There he was in plain sight of Whitey the Snowy Owl, sitting motionless on a stump only a short distance away, yet Whitey hadn't seen him. Whitey had looked straight at him many times, but because Jumper had not moved so much as a hair Whitey had mistaken him for a little heap of snow.
+"All I have to do is to keep right on sitting perfectly still, and I'll be as safe as if Whitey were nowhere about. Yes, sir, I will," thought Jumper. "By and by he will become tired and fly away. I do hope he'll do that before Whitefoot comes out again. If Whitefoot should come out, I couldn't warn him because that would draw Whitey's attention to me, and he wouldn't look twice at a Wood Mouse when there was a chance to get a Hare for his dinner.
+"This is a queer world. It is so. Old Mother Nature does queer things. Here she has given me a white coat in winter so that I may not be easily seen when there is snow on the ground, and at the same time she has given one of those I fear most a white coat so that he may not be easily seen, either. It certainly is a queer world."
+Jumper forgot that Whitey was only a chance visitor from the Far North and that it was only once in a great while that he came down there, while up in the Far North where he belonged nearly everybody was dressed in white.
+Jumper hadn't moved once, but once in a while Whitey turned his great round head for a look all about in every direction. But it was done in such a way that only eyes watching him sharply would have noticed it. Most of the time he kept his fierce yellow eyes fixed on the little hole in the snow in which Whitefoot had disappeared. You know Whitey can see by day quite as well as any other bird.
+Jumper, having stopped worrying about himself, began to worry about Whitefoot. He knew that Whitefoot had seen Whitey arrive on that stump and that was why he had dodged back into his hole and since then had not even poked his nose out. But that had been so long ago that by this time Whitefoot must think that Whitey had gone on about his business, and Jumper expected to see Whitefoot appear any moment. What Jumper didn't know was that Whitefoot's bright little eyes had all the time been watching Whitey from another little hole in the snow some distance away. A tunnel led from this little hole to the first little hole.
+Suddenly off among the trees something moved. At least, Jumper thought he saw something move. Yes, there it was, a little black spot moving swiftly this way and that way over the snow. Jumper stared very hard. And then his heart seemed to jump right up in his throat. It did so. He felt as if he would choke. That black spot was the tip end of a tail, the tail of a small, very slim fellow dressed all in white, the only other one in all the Green Forest who dresses all in white. It was Shadow the Weasel! In his white winter coat he is called Ermine.
+He was running this way and that way, back and forth, with his nose to the snow. He was hunting, and Jumper knew that sooner or later Shadow would find him. Safety from Shadow lay in making the best possible use of those long legs of his, but to do that would bring Whitey the Owl swooping after him. What to do Jumper didn't know. And so he did nothing. It happened to be the wisest thing he could do.
+
+===Chinese===
+## XI Jumper Is in Doubt / XI 蹦蹦犹豫不决
+
+> 当你不确定该怎么做时，
+> 有时候最好的办法是什么都不做。
+> ——林鼠白足
+
+野兔蹦蹦开始觉得心里轻松了一些。他不再发抖了。事实上，他开始觉得挺安全的。他就在雪鸮白逸的视线里，坐在离他不远的一个树桩上一动不动，可白逸就是没有看到他。白逸好几次直直地看着他的方向，但因为蹦蹦一根毛都没动，白逸就把他当成了一个小雪堆。
+"我只需要继续坐着不动，就会像白逸根本不在附近一样安全。是的，先生，一定会的，"蹦蹦想。"等一会儿他就会厌烦飞走的。我真希望他在白足出来之前就走。如果白足出来了，我就不能警告他，因为那样会把白逸的注意力引到我身上，而当他有机会抓一只野兔当晚餐的时候，他是不会多看林鼠一眼的。
+"这个世界真奇怪。确实如此。大自然妈妈做事情真奇怪。她在冬天给了我一件白色外衣，这样地上有雪的时候我就不会容易被看到，可同时她也给了我最害怕的家伙之一一件白色外衣，这样他也不会容易被看到。这个世界确实很奇怪。"
+蹦蹦忘了白逸只是一个从遥远北方偶然来客，他只是偶尔才来到这里，而在遥远的北方他所属的地方，几乎每个人都穿着白色的衣服。
+蹦蹦一次也没有动过，但白逸偶尔会转转他那圆圆的大脑袋，朝四面八方看看。但他做得非常隐蔽，只有紧盯着他看的眼睛才会注意到。大部分时间里，他那双凶猛的黄色眼睛都盯着白足消失的那个雪地小洞。你知道白逸白天的视力和其他鸟一样好。
+蹦蹦不再担心自己了，开始担心白足。他知道白足看到了白逸落在那个树桩上，所以他才缩回了洞里，而且从那以后连鼻子都没露出来。但那是很久以前的事了，到了现在白足一定以为白逸已经办他的事去了，蹦蹦随时都可能看到白足出现。蹦蹦不知道的是，白足明亮的小眼睛一直从远处的另一个小洞里看着白逸。有一条地道从这个小洞通到第一个小洞。
+突然，树林深处有什么东西在动。至少，蹦蹦觉得他看到了什么东西在动。没错，就是一个小黑点在雪地上快速地东奔西跑。蹦蹦使劲地盯着看。然后他的心好像一下子跳到了嗓子眼儿。确实如此。他觉得自己快要窒息了。那个小黑点是一条尾巴的尖端，属于一个全身雪白、身材矮小瘦小的家伙——他是绿森林里唯一另一个全身雪白的家伙。那是黄鼠狼影子！他穿着白色冬装的时候叫做白鼬。
+他东跑西跑，跑来跑去，鼻子贴着地面。他在追踪猎物，蹦蹦知道影子迟早会找到他。躲避影子的安全办法就是充分利用他那双长腿，但那样做就会引来猫头鹰白逸追他。蹦蹦不知道该怎么办。所以他什么也没做。这恰好是他能做的最聪明的事。
+
+===Original===
+## XII Whitey the Owl Saves Jumper / XII 猫头鹰白逸救了蹦蹦
+
+It often happens in the end
+An enemy may prove a friend.
+- Whitefoot
+
+Was ever anyone in a worse position than Jumper the Hare? To move would be to give himself away to Whitey the Snowy Owl. If he remained where he was very likely Shadow the Weasel would find him, and the result would be the same as if he were caught by Whitey the Owl. Neither Whitey nor Shadow knew he was there, but it would be only a few minutes before one of them knew it. At least, that is the way it looked to Jumper.
+Whitey wouldn't know it unless he moved, but Shadow the Weasel would find his tracks, and his nose would lead him straight there. Back and forth, back and forth, this way, that way and the other way, just a little distance off, Shadow was running with his nose to the snow. He was hunting-hunting for the scent of someone whom he could kill. In a few minutes he would be sure to find where Jumper had been, and then his nose would lead him straight to that tree at the foot of which Jumper was crouching.
+Nearer and nearer came Shadow. He was slim and trim and didn't look at all terrible. Yet there was no one in all the Green Forest more feared by the little people in fur, by Jumper, by Peter Rabbit, by Whitefoot, even by Chatterer the Red Squirrel.
+"Perhaps," thought Jumper, "he won't find my scent after all. Perhaps he'll go in another direction." But all the time Jumper felt in his bones that Shadow would find that scent. "When he does, I'll run," said Jumper to himself. "I'll have at least a chance to dodge Whitey. I am afraid he will catch me, but I'll have a chance. I won't have any chance at all if Shadow finds me."
+Suddenly Shadow stopped running and sat up to look about with fierce little eyes, all the time testing the air with his nose. Jumper's heart sank. He knew that Shadow had caught a faint scent of someone. Then Shadow began to run back and forth once more, but more carefully than before. And then he started straight for where Jumper was crouching! Jumper knew then that Shadow had found his trail.
+Jumper drew a long breath and settled his long hind feet for a great jump, hoping to so take Whitey the Owl by surprise that he might be able to get away. And as Jumper did this, he looked over to that stump where Whitey had been sitting so long. Whitey was just leaving it on his great silent wings, and his fierce yellow eyes were fixed in the direction of Shadow the Weasel. He had seen that moving black spot which was the tip of Shadow's tail.
+Jumper didn't have time to jump before Whitey was swooping down at Shadow. So Jumper just kept still and watched with eyes almost popping from his head with fear and excitement.
+Shadow hadn't seen Whitey until just as Whitey was reaching for him with his great cruel claws. Now if there is anyone who can move more quickly than Shadow the Weasel I don't know who it is. Whitey's claws closed on nothing but snow; Shadow had dodged. Then began a game, Whitey swooping and Shadow dodging, and all the time they were getting farther and farther from where Jumper was.
+The instant it was safe to do so, Jumper took to his long heels and the way he disappeared, lipperty-lipperty-lip, was worth seeing. Whitey the Snowy Owl had saved him from Shadow the Weasel and didn't know it. An enemy had proved to be a friend.
+
+===Chinese===
+## XII Whitey the Owl Saves Jumper / XII 猫头鹰白逸救了蹦蹦
+
+> 最终常常会发生这样的事——
+> 一个敌人可能变成朋友。
+> ——林鼠白足
+
+还有谁的处境比野兔蹦蹦更糟糕吗？如果他动了，就会暴露给雪鸮白逸。如果他继续待在原地，很可能黄鼠狼影子会找到他，结果就和被白逸抓住一样。白逸和影子都不知道他在那里，但只要几分钟，其中一个就会知道了。至少，在蹦蹦看来是这样的。
+白逸不会知道，除非他动了，但黄鼠狼影子会找到他的足迹，他的鼻子会把他直接带到那里。影子东跑西跑，跑来跑去，就在不远处，鼻子贴着雪地跑来跑去。他在追踪——寻找可以杀死的猎物的气味。再过几分钟，他肯定能找到蹦蹦待过的地方，然后他的鼻子就会把他直接带到蹦蹦蹲着的那棵树那里。
+影子越来越近了。他身材苗条，看上去一点也不可怕。然而在绿森林里，没有谁比他更让毛皮小动物们害怕了——蹦蹦怕他，彼得兔怕他，林鼠白足怕他，甚至红松鼠恰特勒也怕他。
+"也许，"蹦蹦想，"他最后找不到我的气味。也许他会往另一个方向走。"但蹦蹦总觉得影子会找到那个气味。"等他找到的时候，我就跑，"蹦蹦对自己说。"至少还有机会躲开白逸。我怕他会抓住我，但我还是有机会的。如果影子找到我，我就一点机会都没有了。"
+突然影子停下来，用凶猛的小眼睛四处张望，一边用鼻子嗅着空气。蹦蹦的心沉了下去。他知道影子闻到了某个人的微弱气味。然后影子又开始跑来跑去，但比之前更加小心了。接着他径直朝蹦蹦蹲着的地方跑来！蹦蹦这才明白影子找到了他的踪迹。
+蹦蹦深吸一口气，收好他那双长后腿准备大跳一下，希望能出其不意地躲开白逸。就在蹦蹦这样做的时候，他朝白逸待了很久的那个树桩看去。白逸正展开他那对大大的无声翅膀离开那里，他那双凶猛的黄色眼睛正盯着黄鼠狼影子的方向。他看到了那个移动的小黑点——影子尾巴的尖端。
+蹦蹦还没来得及跳，白逸就已经向影子俯冲下去了。于是蹦蹦就静静地待着，看着这一切，眼睛因为恐惧和兴奋几乎要蹦出来了。
+影子直到白逸伸出大爪子抓他的时候才看到白逸。如果有什么人能比黄鼠狼影子动得更快，我不知道是谁。白逸的爪子什么都没抓到，只抓到了雪；影子已经闪开了。接着一场追逐开始了，白逸俯冲，影子闪避，他们离蹦蹦待的地方越来越远。
+一确认安全了，蹦蹦立刻撒开长腿飞奔而去，他消失的速度，嗒嗒嗒嗒嗒，真是值得一看。雪鸮白逸在不知不觉中把他从黄鼠狼影子手中救了出来。一个敌人变成了朋友。
+
+===Original===
+## XIII Whitefoot Decides Quickly / XIII 林鼠白足迅速做出了决定
+
+Your mind made up a certain way
+Be swift to act; do not delay.
+- Whitefoot
+
+When Whitefoot had discovered Whitey the Snowy Owl, he had dodged down in the little hole in the snow beside which he had been sitting. He had not been badly frightened. But he was somewhat upset. Yes, sir, he was somewhat upset. You see, he had so many enemies to watch out for, and here was another.
+"Just as if I didn't have troubles enough without having this white robber to add to them," grumbled Whitefoot. "Why doesn't he stay where he belongs, way up in the Far North? It must be that food is scarce up there. Well, now that I know he is here, he will have to be smarter than I think he is to catch me. I hope Jumper the Hare will have sense enough to keep perfectly still. I've sometimes envied him his long legs, but I guess I am better off than he is, at that. Once he has been seen by an enemy, only those long legs of his can save him, but I have a hundred hiding-places down under the snow. Whitey is watching the hole where I disappeared; he thinks I'll come out there again after a while. I'll fool him."
+Whitefoot scampered along through a little tunnel and presently very cautiously peeped out of another little round hole in the snow. Sure enough, there was Whitey the Snowy Owl back to him on a stump, watching the hole down which he had disappeared a few minutes before. Whitefoot grinned. Then he looked over to where he had last seen Jumper. Jumper was still there; it was clear that he hadn't moved, and so Whitey hadn't seen him. Again Whitefoot grinned. Then he settled himself to watch patiently for Whitey to become tired of watching that hole and fly away.
+So it was that Whitefoot saw all that happened. He saw Whitey suddenly sail out on silent wings from that stump and swoop with great claws reaching for someone. And then he saw who that someone was-shadow the Weasel! He saw Shadow dodge in the very nick of time. Then he watched Whitey swoop again and again as Shadow dodged this way and that way. Finally both disappeared amongst the trees. Then he turned just in time to see Jumper the Hare bounding away with all the speed of his wonderful, long legs.
+Fear, the greatest fear he had known for a long time, took possession of Whitefoot. "Shadow the Weasel!" he gasped and had such a thing been possible he certainly would have turned pale. "Whitey won't catch him; Shadow is too quick for him. And when Whitey has given up and flown away, Shadow will come back. He probably had found the tracks of Jumper the Hare and he will come back. I know him; he'll come back. Jumper is safe enough from him now, because he has such a long start, but Shadow will be sure to find one of my holes in the snow. Oh, dear! Oh, dear! What shall I do?"
+You see Shadow the Weasel is the one enemy that can follow Whitefoot into most of his hiding-places.
+For a minute or two Whitefoot sat there, shaking with fright. Then he made up his mind. "I'll get away from here before he returns," thought Whitefoot. "I've got to. I've spent a comfortable winter here so far, but there will be no safety for me here any longer. I don't know where to go, but anywhere will be better than here now."
+Without waiting another second, Whitefoot scampered away. And how he did hope that his scent would have disappeared by the time Shadow returned. If it hadn't, there would be little hope for him and he knew it.
+
+===Chinese===
+## XIII Whitefoot Decides Quickly / XIII 林鼠白足迅速做出了决定
+
+> 一旦下定了决心，
+> 就要赶快行动；不要拖延。
+> ——林鼠白足
+
+当林鼠白足发现雪鸮白逸的时候，他钻进了身旁雪地上的一个小洞里。他没有太害怕。但他确实有些不安。是的，先生，他有些不安。你知道，他有那么多敌人需要提防，现在又多了一个。
+"就好像我的麻烦还不够多似的，还得加上这个白色的强盗，"白足嘟囔着。"他为什么不待在他该待的地方，大老远的北方呢？一定是那里的食物不够了。好吧，现在我知道他在这里了，他必须比我想象的还要聪明才能抓到我。我希望野兔蹦蹦有足够的理智保持一动不动。我有时羡慕他那双长腿，但我觉得其实我比他更好。一旦被敌人看到了，只有他那双长腿能救他，但我有一百个藏身的地方在雪地底下。白逸正盯着我消失的那个洞；他以为我过一会儿还会从那里出来。我要骗过他。"
+白足沿着一条小地道跑过去，不一会儿就非常小心地从另一个小圆洞探出头来。果然，雪鸮白逸正背对着他坐在一个树桩上，盯着他几分钟前消失的那个洞。白足咧嘴笑了。然后他朝最后看到蹦蹦的方向看去。蹦蹦还在那里；很明显他没有动，所以白逸没有看到他。白足又咧嘴笑了。然后他安顿下来，耐心地等着白逸厌倦了盯着那个洞然后飞走。
+就这样，白足看到了发生的一切。他看到白逸突然展开无声的翅膀从那个树桩上飞起来，伸出大爪子向某个目标俯冲而去。然后他看到那个目标是谁——黄鼠狼影子！他看到影子在千钧一发之际闪开了。然后他看着白逸一次又一次地俯冲，影子左闪右避。最后他们都消失在了树林中。然后他转过头，刚好看到野兔蹦蹦用他那双神奇的长腿飞快地蹦远了。
+一种恐惧——很长时间以来最强烈的恐惧——攫住了林鼠白足。"黄鼠狼影子！"他倒吸了一口冷气，如果可能的话他一定会脸色煞白。"白逸抓不到他；影子比他快。等白逸放弃飞走以后，影子会回来的。他很可能已经找到了野兔蹦蹦的足迹，他会回来的。我了解他；他一定会回来的。蹦蹦现在离他足够安全，因为他逃了很远了，但影子一定会找到我雪地里的洞。天哪！天哪！我该怎么办？"
+你知道，黄鼠狼影子是唯一能跟着林鼠白足钻进他大部分藏身之处的敌人。
+白足坐在那里抖了一两分钟。然后他下定了决心。"在他回来之前我要离开这里，"白足想。"我必须走。我在这里度过了一个舒服的冬天，但这里对我来说已经不安全了。我不知道该去哪里，但哪里都比现在这里好。"
+白足一秒钟也没有多等，飞快地跑走了。他多么希望在他回来之前他的气味已经散去了。如果没有散去，他就没什么希望了，他知道这一点。
+
+===Original===
+## XIV Shadow's Return / XIV 影子的回归
+
+He little gains and has no pride
+Who from his purpose turns aside.
+- Whitefoot
+
+Shadow the Weasel believes in persistence. When he sets out to do a thing, he keeps at it until it is done or he knows for a certainty it cannot be done. He is not easily discouraged. This is one reason he is so feared by the little people he delights to hunt. They know that once he gets on their trail, they will be fortunate indeed if they escape him.
+When Whitey the Snowy Owl swooped at him and so nearly caught him, he was not afraid as he dodged this way and that way. Any other of the little people with the exception of his cousin, Billy Mink, would have been frightened half to death. But Shadow was simply angry. He was angry that anyone should try to catch him. He was still more angry because his hunt for Jumper the Hare was interfered with. You see, he had just found Jumper's trail when Whitey swooped at him.
+So Shadow's little eyes grew red with rage as he dodged this way and that and was gradually driven away from the place where he had found the trail of Jumper the Hare. At last he saw a hole in an old log and into this he darted. Whitey couldn't get him there. Whitey knew this and he knew, too, that waiting for Shadow to come out again would be a waste of time. So Whitey promptly flew away.
+Hardly had he disappeared when Shadow popped out of that hole, for he had been peeping out and watching Whitey. Without a moment's pause he turned straight back for the place where he had found the trail of Jumper the Hare. He had no intention of giving up that hunt just because he had been driven away. Straight to the very spot where Whitey had first swooped at him he ran, and there once more his keen little nose took up the trail of Jumper. It led him straight to the foot of the tree where Jumper had crouched so long.
+But, as you know, Jumper wasn't there then. Shadow ran in a circle and presently he found where Jumper had landed on the snow at the end of that first bound. Shadow snarled. He understood exactly what had happened.
+"Jumper was under that tree when that white robber from the Far North tried to catch me, and he took that chance to leave in a hurry. I can tell that by the length of this jump. Probably he is still going. It is useless to follow him because he has too long a start," said Shadow, and he snarled again in rage and disappointment.
+Then, for such is his way, he wasted no more time or thought on Jumper the Hare. Instead he began to look for other trails. So it was that he found one of the little holes of Whitefoot the Wood Mouse.
+"Ha! So this is where Whitefoot has been living this winter!" he exclaimed. Once more his eyes glowed red, but this time with eagerness and the joy of the hunt. He plunged down into that little hole in the snow. Down there the scent of Whitefoot was strong. Shadow followed it until it led out of another little hole in the snow. But there he lost it. You see, it was so long since Whitefoot had hurriedly left that the scent on the surface had disappeared.
+Shadow ran swiftly this way and that way in a big circle, but he couldn't find Whitefoot's trail again. Snarling with anger and disappointment, he returned to the little hole in the snow and vanished. Then he followed all Whitefoot's little tunnels. He found Whitefoot's nest. He found his store of seeds. But he didn't find Whitefoot.
+"He'll come back," muttered Shadow, and curled up in Whitefoot's nest to wait.
+
+===Chinese===
+## XIV Shadow's Return / XIV 影子的回归
+
+> 半途而废的人
+> 一无所获，也毫无尊严。
+> ——林鼠白足
+
+黄鼠狼影子相信坚持不懈。当他开始做一件事时，他会一直做到完成，或者确定不可能完成为止。他不会轻易气馁。这是他让那些他喜欢追捕的小动物们如此害怕的一个原因。他们知道一旦他追踪上了他们的足迹，如果能逃脱那真是太幸运了。
+当雪鸮白逸向他俯冲下来差点抓住他的时候，他在左闪右避中并没有害怕。除了他的表弟水貂比利以外，任何一个其他小动物都会吓得半死。可影子只是生气了。他生气有人竟然想抓他。他更生气的是他追捕野兔蹦蹦的行动被打扰了。要知道，他刚找到蹦蹦的踪迹，白逸就朝他俯冲下来了。
+影子的小眼睛因为愤怒变得通红，他在左闪右避中被逐渐赶离了发现蹦蹦踪迹的地方。最后他看到一根旧木头上有个洞，就一头钻了进去。白逸抓不到他了。白逸知道这一点，也知道等着影子再出来是浪费时间。于是白逸马上飞走了。
+白逸刚消失，影子就从那个洞里冒了出来，因为他一直在偷偷地看着白逸。他一刻也没有耽搁，转身直奔他发现蹦蹦踪迹的地方。他可没有因为被赶走就放弃追踪。他径直跑到了白逸最初向他俯冲的地方，用他敏锐的小鼻子重新追踪起蹦蹦的踪迹。这条踪迹把他径直带到了蹦蹦蹲了很久的那棵树脚下。
+但是，你知道，蹦蹦已经不在那里了。影子绕着跑了一圈，不一会儿就找到了蹦蹦第一次跳跃落在雪地上的地方。影子咆哮了一声。他完全明白了发生了什么。
+"白逸从北方来抓我的时候，蹦蹦就躲在那棵树下，他趁机溜走了。我可以从这个跳跃的长度看出来。他大概还在跑。追他是没用的，因为他跑得太远了，"影子说，他又咆哮了一声，又愤怒又失望。
+然后，因为这就是他的作风，他不再浪费时间去想野兔蹦蹦了。相反，他开始寻找其他踪迹。就这样，他找到了林鼠白足的一个小洞。
+"哈！原来白足这个冬天一直住在这里！"他叫道。他的眼睛又一次闪着红光，但这一次是出于急切和追踪的兴奋。他一头扎进雪地上的那个小洞里。地底下白足的气味很浓。影子循着气味追踪，直到它通向雪地上的另一个小洞。但在那里他失去了踪迹。要知道，白足匆忙离开已经很久了，地面上的气味已经消散了。
+影子东跑西跑，在一个大圈子里快速奔跑，但再也找不到白足的踪迹了。他愤怒失望地咆哮着，回到雪地上的那个小洞，消失在里面。然后他追踪了白足所有的地道。他找到了白足的窝。他找到了他储藏的种子。但他没有找到白足。
+"他会回来的，"影子嘟囔着，蜷缩在白足的窝里等着。
+
+===Original===
+## XV Whitefoot's Dreadful Journey / XV 林鼠白足可怕的旅程
+
+Danger may be anywhere,
+So I expect it everywhere.
+- Whitefoot
+
+Whitefoot the Wood Mouse was terribly frightened. Yes, sir, he was terribly frightened. It was a long, long time since he had been as frightened as he now was. He is used to frights, is Whitefoot. He has them every day and every night, but usually they are sudden frights, quickly over and as quickly forgotten.
+This fright was different. You see Whitefoot had caught a glimpse of Shadow the Weasel. And he knew that if Shadow returned he would be sure to find the little round holes in the snow that led down to Whitefoot's private little tunnels underneath.
+The only thing for Whitefoot to do was to get just as far from that place as he could before Shadow should return. And so poor little Whitefoot started out on a journey that was to take him he knew not where. All he could do was to go and go and go until he could find a safe hiding-place.
+My, my, but that was a dreadful journey! Every time a twig snapped, Whitefoot's heart seemed to jump right up in his throat. Every time he saw a moving shadow, and the branches of the trees moving in the wind were constantly making moving shadows on the snow, he dodged behind a tree trunk or under a piece of bark or wherever he could find a hiding-place.
+You see, Whitefoot has so many enemies always looking for him that he hides whenever he sees anything moving. When at home, he is forever dodging in and out of his hiding-places. So, because everything was strange to him, and because of the great fear of Shadow the Weasel, he suspected everything that moved and every sound he heard. For a long way no one saw him, for no one was about. Yet all that way Whitefoot twisted and dodged and darted from place to place and was just as badly frightened as if there had been enemies all about.
+"Oh, dear! Oh, dear me!" he kept saying over and over to himself. "Wherever shall I go? What ever shall I do? However shall I get enough to eat? I won't dare go back to get food from my little storehouses, and I shall have to live in a strange place where I won't know where to look for food. I am getting tired. My legs ache. I'm getting hungry. I want my nice, warm, soft bed. Oh, dear! Oh, dear! Oh, dear me!"
+But in spite of his frights, Whitefoot kept on. You see, he was more afraid to stop than he was to go on. He just had to get as far from Shadow the Weasel as he could. Being such a little fellow, what would be a short distance for you or me is a long distance for Whitefoot.
+And so that journey was to him very long indeed. Of course, it seemed longer because of the constant frights which came one right after another. It really was a terrible journey. Yet if he had only known it, there wasn't a thing along the whole way to be afraid of. You know it often happens that people are frightened more by what they don't know than by what they do know.
+
+===Chinese===
+## XV Whitefoot's Dreadful Journey / XV 林鼠白足可怕的旅程
+
+> 危险可能在任何地方，
+> 所以我随时随地都做好了准备。
+> ——林鼠白足
+
+林鼠白足吓坏了。是的，先生，他吓坏了。他很久很久没有像现在这样害怕了。白足习惯了受惊。他每天每夜都会受到惊吓，但通常都是突然的惊吓，很快就过去了，也很快就忘记了。
+这次的恐惧不一样。白足瞥见了黄鼠狼影子。他知道如果影子回来，一定会找到雪地上那些通往他地底下私人地道的小圆洞。
+白足唯一能做的就是在影子回来之前，尽可能远地离开那个地方。于是可怜的小白足开始了一段旅程，他不知道要去哪里。他只能一直走，一直走，一直走，直到找到一个安全的藏身之处。
+天哪，天哪，那真是一段可怕的旅程！每次树枝咔嚓一声折断，白足的心都好像要跳到嗓子眼里去。每次他看到一个移动的影子——树枝在风中摇动，总是在雪地上投下移动的影子——他就躲到树干后面，或者一块树皮底下，或者任何他能找到的藏身之处。
+要知道，白足有那么多敌人总在找他，所以只要他看到任何东西在动就躲起来。在家里，他总是不停地在藏身之处进进出出。所以，因为一切都是陌生的，再加上对黄鼠狼影子的巨大恐惧，他怀疑一切在动的东西，怀疑他听到的每一个声音。走了好长一段路，没有人看到他，因为附近没有人。但尽管如此，白足一路扭来扭去、左闪右避、窜来窜去，吓得不轻，就好像到处都是敌人一样。
+"天哪！天哪！"他一遍又一遍地自言自语。"我该去哪里？我该怎么办？我怎么才能找到足够的吃的？我不敢回去从我的小储藏室里拿食物了，我只好住在一个陌生的地方，不知道去哪里找吃的。我好累。我的腿好疼。我好饿。我想念我那又舒服又温暖又柔软的床。天哪！天哪！天哪！"
+但尽管害怕，白足还是坚持走了下去。你要知道，他比继续走更害怕停下来。他必须尽可能远离黄鼠狼影子。他是个这么小的家伙，对你我来说很短的一段距离，对白足来说就是很长的一段路。
+所以那段旅程对他来说确实非常长。当然，因为一个接一个不断的惊吓，感觉更加漫长了。那真是一段可怕的旅程。但如果他知道的话，一路上根本没有一样东西值得害怕。你知道，人们常常对自己不了解的东西比对自己了解的东西更害怕。
+
+===Original===
+## XVI Whitefoot Climbs a Tree / XVI 林鼠白足爬上了一棵树
+
+I'd rather be frightened
+With no cause for fear
+Than fearful of nothing
+When danger is near.
+- Whitefoot
+
+Whitefoot kept on going and going. Every time he thought that he was so tired he must stop, he would think of Shadow the Weasel and then go on again. By and by he became so tired that not even the thought of Shadow the Weasel could make him go much farther. So he began to look about for a safe hiding-place in which to rest.
+Now the home which he had left had been a snug little room beneath the roots of a certain old stump. There he had lived for a long time in the greatest comfort. Little tunnels led to his storehouses and up to the surface of the snow. It had been a splendid place and one in which he had felt perfectly safe until Shadow the Weasel had appeared. Had you seen him playing about there, you would have thought him one of the little people of the ground, like his cousin Danny Meadow Mouse.
+But Whitefoot is quite as much at home in trees as on the ground. In fact, he is quite as much at home in trees as is Chatterer the Red Squirrel, and a lot more at home in trees than is Striped Chipmunk, although Striped Chipmunk belongs to the Squirrel family. So now that he must find a hiding-place, Whitefoot decided that he would feel much safer in a tree than on the ground.
+"If only I can find a hollow tree," whimpered Whitefoot. "I will feel ever so much safer in a tree than hiding in or near the ground in a strange place."
+So Whitefoot began to look for a dead tree. You see, he knew that there was more likely to be a hollow in a dead tree than in a living tree. By and by he came to a tall, dead tree. He knew it was a dead tree, because there was no bark on it. But, of course, he couldn't tell whether or not that tree was hollow. I mean he couldn't tell from the ground.
+"Oh, dear!" he whimpered again. "Oh, dear! I suppose I will have to climb this, and I am so tired. It ought to be hollow. There ought to be splendid holes in it. It is just the kind of a tree that Drummer the Woodpecker likes to make his house in. I shall be terribly disappointed if I don't find one of his houses somewhere in it, but I wish I hadn't got to climb it to find out. Well, here goes."
+He looked anxiously this way. He looked anxiously that way. He looked anxiously the other way. In fact, he looked anxiously every way. But he saw no one and nothing to be afraid of, and so he started up the tree.
+He was halfway up when, glancing down, he saw a shadow moving across the snow. Once more Whitefoot's heart seemed to jump right up in his throat. That shadow was the shadow of someone flying. There couldn't be the least bit of doubt about it. Whitefoot flattened himself against the side of the tree and peeked around it. He was just in time to see a gray and black and white bird almost the size of Sammy Jay alight in the very next tree. He had come along near the ground and then risen sharply into the tree. His bill was black, and there was just a tiny hook on the end of it. Whitefoot knew who it was. It was Butcher the Shrike. Whitefoot shivered.
+
+===Chinese===
+## XVI Whitefoot Climbs a Tree / XVI 林鼠白足爬上了一棵树
+
+> 我宁愿在没有理由害怕的时候受惊，
+> 也不愿在危险逼近的时候毫不畏惧。
+> ——林鼠白足
+
+白足不停地走着。每次他觉得自己太累了必须停下来的时候，他就会想到黄鼠狼影子，然后又继续往前走。渐渐地，他累得连想到黄鼠狼影子都不能让他再走多远了。于是他开始四处寻找一个安全的藏身之处来休息。
+他离开的那个家曾经是某个老树桩根底下的一间舒适的小房间。他在那里住了很长一段时间，非常舒服。小地道通向他的储藏室，也通向雪地表面。那曾是一个极好的地方，他曾觉得绝对安全，直到黄鼠狼影子出现了。如果你看到他在那里玩耍，你会以为他是像他的表弟草地鼠丹尼一样的地面小动物。
+但白足在树上和在地面上一样自在。事实上，他在树上的自在程度和红松鼠恰特勒一样，而且比花栗鼠条纹自在得多，虽然花栗鼠条纹属于松鼠家族。所以现在他必须找一个藏身之处，白足决定在树上会比在地面上安全得多。
+"只要我能找到一棵空心树就好了，"白足呜咽着说。"在树上藏身会比在一个陌生地方的地面或地下安全多了。"
+于是白足开始寻找一棵枯树。你知道，他知道枯树比活树更可能有洞。走着走着，他来到了一棵高高的枯树前。他知道这是一棵枯树，因为树上没有树皮。但是，他当然不知道这棵树里面是不是空的。我是说他从地面上看不出来。
+"天哪！"他又呜咽起来。"天哪！看来我得爬上去看了，可我好累。它应该是空的。里面应该有漂亮的洞。它就是那种啄木鸟鼓手喜欢做窝的树。如果在里面找不到他做的窝，我会非常失望的，但我真希望不用爬上去就知道。好吧，我上去了。"
+他焦急地朝这边看看，又焦急地朝那边看看，又焦急地朝另一边看看。事实上，他焦急地朝每一个方向都看了看。但他没有看到任何人或任何东西值得害怕，于是他开始爬树。
+他爬到一半的时候，朝下一看，看到一个影子在雪地上移动。白足的心再一次好像跳到了嗓子眼里。那个影子是某个正在飞行的东西的影子。这一点毫无疑问。白足把自己紧贴在树干上，偷偷地探头去看。他刚好看到一只灰黑白三色的鸟，差不多有松鸦萨米那么大，落在了紧挨着的下一棵树上。他是从地面附近飞过来的，然后突然升到树上。他的喙是黑色的，尖端有一个小小的钩子。白足知道他是谁。那是伯劳屠夫鸟。白足打了个冷战。
+
+===Original===
+## XVII Whitefoot Finds a Hole Just in Time / XVII 林鼠白足及时找到了一个洞
+
+Just in time, not just too late,
+Will make you master of your fate.
+- Whitefoot
+
+Whitefoot, halfway up that dead tree, flattened himself against the trunk and, with his heart going pit-a-pat, pit-a-pat with fright, peered around the tree at an enemy he had not seen for so long that he had quite forgotten there was such a one. It was Butcher the Shrike. Often he is called just Butcher Bird. He did not look at all terrible. He was not quite as big as Sammy Jay. He had no terrible claws like the Hawks and Owls. There was a tiny hook at the end of his black bill, but it wasn't big enough to look very dreadful. But you can not always judge a person by looks, and Whitefoot knew that Butcher was one to be feared.
+So his heart went pit-a-pat, pit-a-pat as he wondered if Butcher had seen him. He didn't have to wait long to find out. Butcher flew to a tree back of Whitefoot and then straight at him. Whitefoot dodged around to the other side of the tree. Then began a dreadful game. At least, it was dreadful to Whitefoot. This way and that way around the trunk of that tree he dodged, while Butcher did his best to catch him.
+Whitefoot would not have minded this so much, had he not been so tired, and had he known of a hiding-place close at hand. But he was tired, very tired, for you remember he had had what was a very long and terrible journey to him. He had felt almost too tired to climb that tree in the first place to see if it had any holes in it higher up. Now he didn't know whether to keep on going up or to go down. Two or three times he dodged around the tree without doing either. Then he decided to go up.
+Now Butcher was enjoying this game of dodge. If he should catch Whitefoot, he would have a good dinner. If he didn't catch Whitefoot, he would simply go hungry a little longer. So you see, there was a very big difference in the feelings of Whitefoot and Butcher. Whitefoot had his life to lose, while Butcher had only a dinner to lose.
+Dodging this way and dodging that way, Whitefoot climbed higher and higher. Twice he whisked around that tree trunk barely in time. All the time he was growing more and more tired, and more and more discouraged. Supposing he should find no hole in that tree!
+"There must be one. There must be one," he kept saying over and over to himself, to keep his courage up. "I can't keep dodging much longer. If I don't find a hole pretty soon, Butcher will surely catch me. Oh, dear! Oh, dear!"
+Just above Whitefoot was a broken branch. Only the stub of it remained. The next time he dodged around the trunk he found himself just below that stub. Oh, joy! There, close under that stub, was a round hole. Whitefoot didn't hesitate a second. He didn't wait to find out whether or not anyone was in that hole. He didn't even think that there might be someone in there. With a tiny little squeak of relief he darted in.
+He was just in time. He was just in the nick of time. Butcher struck at him and just missed him as he disappeared in that hole. Whitefoot had saved his life and Butcher had missed a dinner.
+
+===Chinese===
+## XVII Whitefoot Finds a Hole Just in Time / XVII 林鼠白足及时找到了一个洞
+
+> 及时而至，而非姗姗来迟，
+> 你就是自己命运的主宰。
+> ——林鼠白足
+
+白足在这棵枯树半腰，把自己紧贴在树干上，心怦怦地跳着，惊恐地绕着树干偷看一个他已经很久没见过、几乎忘了他存在的敌人。那是伯劳屠夫鸟。他常常被称为屠夫鸟。他看起来一点也不可怕。他没有松鸦萨米那么大。他没有鹰和猫头鹰那样可怕的爪子。他的黑色喙尖上有一个小小的钩子，但还不够大，看起来不怎么吓人。但你不能总是以貌取人，白足知道屠夫是一个需要害怕的家伙。
+所以他的心怦怦地跳着，不知道屠夫有没有看到他。他不用等太久就知道了。屠夫飞到白足身后的一棵树上，然后径直朝他飞来。白足闪到了树的另一边。于是开始了一场可怕的游戏。至少，对白足来说是可怕的。他在树干的这边躲来躲去，屠夫则尽力想抓住他。
+白足本来不会太在意这个，如果他不是这么累的话，如果他知道附近有一个藏身之处的话。但他很累，非常累，因为你要记得他刚刚经历了一段对他来说非常漫长可怕的旅程。他觉得自己爬这棵树都快没力气了，本来是想看看上面有没有洞。现在他不知道该继续往上爬还是往下去。两三次他绕着树转圈，哪边也没去。然后他决定往上爬。
+屠夫正在享受这场捉迷藏的游戏。如果他抓住了白足，就能吃一顿美餐。如果没抓住，他只不过再饿一会儿。所以你看，白足和屠夫的感受差别很大。白足要失去的是他的生命，而屠夫要失去的只不过是一顿晚餐。
+白足左闪右避，越爬越高。两次他险些来不及绕过树干。他越来越累，越来越灰心。如果这棵树上找不到洞怎么办！
+"一定有的。一定有的，"他一遍又一遍地对自己说，给自己打气。"我不能再躲多久了。如果我不赶快找到一个洞，屠夫一定会抓住我的。天哪！天哪！"
+就在白足上方，有一根折断的树枝。只剩下短短一截。下一次他绕过树干的时候，发现自己正好在那截树桩下面。太好了！就在那截树桩底下，有一个圆洞。白足一秒钟也没有犹豫。他没有去弄清楚里面有没有人。他甚至没有想过里面可能有人。他如释重负地吱了一声，钻了进去。
+他刚好赶上了。就在千钧一发之际。屠夫向他扑过来，就在他消失在洞里的那一刻擦身而过。白足救了自己的命，屠夫错过了一顿晚餐。
+
+===Original===
+## XVIII An Unpleasant Surprise / XVIII 一个不愉快的惊喜
+
+Be careful never to be rude
+Enough to thoughtlessly intrude.
+- Whitefoot
+
+If ever anybody in the Great World felt relief and thankfulness, it was Whitefoot when he dodged into that hole in the dead tree just as Butcher the Shrike all but caught him. For a few minutes he did nothing but pant, for he was quite out of breath.
+"I was right," he said over and over to himself, "I was right. I was sure there must be a hole in this tree. It is one of the old houses of Drummer the Woodpecker. Now I am safe."
+Presently he peeped out. He wanted to see if Butcher was watching outside. He was just in time to see Butcher's gray and black and white coat disappearing among the trees. Butcher was not foolish enough to waste time watching for Whitefoot to come out. Whitefoot sighed happily. For the first time since he had started on his dreadful journey he felt safe. Nothing else mattered. He was hungry, but he didn't mind that. He was willing to go hungry for the sake of being safe.
+Whitefoot watched until Butcher was out of sight. Then he turned to see what that house was like. Right away he discovered that there was a soft, warm bed in it. It was made of leaves, grass, moss, and the lining of bark. It was a very fine bed indeed.
+"My, my, my, but I am lucky," said Whitefoot to himself. "I wonder who could have made this fine bed. I certainly shall sleep comfortably here. Goodness knows, I need a rest. If I can find food enough near here, I'll make this my home. I couldn't ask for a better one."
+Chuckling happily, Whitefoot began to pull away the top of that bed so as to get to the middle of it. And then he got a surprise. It was an unpleasant surprise. It was a most unpleasant surprise. There was someone in that bed! Yes, sir, there was someone curled up in a little round ball in the middle of that fine bed. It was someone with a coat of the softest, finest fur. Can you guess who it was? It was Timmy the Flying Squirrel.
+It seemed to Whitefoot as if his heart flopped right over. You see at first he didn't recognize Timmy. Whitefoot is himself so very timid that his thought was to run; to get out of there as quickly as possible. But he had no place to run to, so he hesitated. Never in all his life had Whitefoot had a greater disappointment. He knew now that this splendid house was not for him.
+Timmy the Flying Squirrel didn't move. He remained curled up in a soft little ball. He was asleep. Whitefoot remembered that Timmy sleeps during the day and seldom comes out until the Black Shadows come creeping out from the Purple Hills at the close of day. Whitefoot felt easier in his mind then. Timmy was so sound asleep that he knew nothing of his visitor. And so Whitefoot felt safe in staying long enough to get rested. Then he would go out and hunt for another home.
+So down in the middle of that soft, warm bed Timmy the Flying Squirrel, curled up in a little round ball with his flat tail wrapped around him, slept peacefully, and on top of that soft bed Whitefoot the Wood Mouse rested and wondered what he should do next. Not in all the Green Forest could two more timid little people be found than the two in that old home of Drummer the Woodpecker.
+
+===Chinese===
+## XVIII An Unpleasant Surprise / XVIII 一个不愉快的惊喜
+
+> 永远不要粗鲁到
+> 鲁莽地闯入别人的地盘。
+> ——林鼠白足
+
+如果大世界里有谁感到过如释重负和感激万分，那就是林鼠白足了。就在伯劳屠夫鸟差点抓住他的那一刻，他钻进了枯树上的那个洞里。好几分钟他只是在喘气，因为他完全喘不过气来了。
+"我是对的，"他一遍又一遍地对自己说，"我是对的。我早就知道这棵树上一定有个洞。它是啄木鸟鼓手留下的一个旧窝。现在我安全了。"
+过了一会儿，他偷偷地往外看了看。他想看看屠夫是不是还在外面等着。他刚好看到屠夫那灰黑白三色的身影消失在树林中。屠夫可没那么傻，傻到浪费时间等着白足出来。白足幸福地叹了口气。自从他开始那段可怕的旅程以来，这是他第一次觉得安全。其他一切都不重要了。他很饿，但他不在乎。为了安全，他宁愿挨饿。
+白足看着屠夫消失在视线之外。然后他转身看看这个窝是什么样的。他立刻发现里面有一张柔软温暖的床。这张床是用树叶、草、苔藓和树皮的内衬做的。这是一张非常好的床。
+"天哪，天哪，天哪，我真幸运，"白足自言自语。"不知道是谁做了这张漂亮的床。我一定要在这里舒舒服服地睡一觉。天知道，我需要休息。如果我能在附近找到足够的食物，我就把这里当家了。再找不到比这更好的家了。"
+白足开心地笑着，开始把床顶拨开，想钻到床中间去。然后他吃了一惊。是一个不愉快的惊喜。是一个非常不愉快的惊喜。这张床上有人！是的，先生，有人蜷缩成一个小圆球，躺在这张好床的中间。这个人穿着最柔软最漂亮的毛皮外套。你能猜出他是谁吗？他就是飞鼠提米。
+白足觉得自己的心一下子翻了个个儿。要知道，他一开始没有认出提米来。白足自己非常胆小，他的第一个念头就是跑；尽快离开这里。但他没有地方可以跑，所以他犹豫了。白足一生中从来没有过更大的失望了。他现在知道这座漂亮的房子不是他的了。
+飞鼠提米没有动。他仍然蜷缩成一个柔软的小球。他在睡觉。白足记得提米白天睡觉，通常要等到黄昏时分黑影从紫山爬出来的时候才出来。白足心里踏实了一些。提米睡得很沉，对他的来访者一无所知。于是白足觉得安全了，可以待在这里休息够了再出去找另一个家。
+就这样，在那张柔软温暖的床中间，飞鼠提米蜷缩成一个小圆球，扁平的尾巴裹在身上，安详地睡着；而在那张软床的上面，林鼠白足歇息着，想着下一步该怎么办。在整个绿森林里，恐怕找不到比啄木鸟鼓手这座旧家里的两位更胆小的小家伙了。
+
+===Original===
+## XIX Whitefoot Finds a Home at Last / XIX 林鼠白足终于找到了一个家
+
+True independence he has known
+Whose home has been his very own.
+- Whitefoot
+
+Curled up in his splendid warm bed, Timmy the Flying Squirrel slept peacefully. He didn't know he had a visitor. He didn't know that on top of that same bed lay Whitefoot the Wood Mouse. Whitefoot wasn't asleep. No, indeed! Whitefoot was too worried to sleep. He knew he couldn't stay in that fine house because it belonged to Timmy. He knew that as soon as Timmy awoke, he, Whitefoot, would have to get out. Where should he go? He wished he knew. How he did long for the old home he had left. But when he thought of that, he remembered Shadow the Weasel. It was better to be homeless than to feel that at any minute Shadow the Weasel might appear.
+It was getting late in the afternoon. Before long, jolly, round, red Mr. Sun would go to bed behind the Purple Hills, and the Black Shadows would come creeping through the Green Forest. Then Timmy the Flying Squirrel would awake. "It won't do for me to be here then," said Whitefoot to himself. "I must find some other place before he wakes. If only I knew this part of the Green Forest I might know where to go. As it is, I shall have to go hunt for a new home and trust to luck. Did ever a poor little Mouse have so much trouble?"
+After awhile Whitefoot felt rested and peeped out of the doorway. No enemy was to be seen anywhere. Whitefoot crept out and climbed a little higher up in the tree. Presently he found another hole. He peeped inside and listened long and carefully. He didn't intend to make the mistake of going into another house where someone might be living.
+At last, sure that there was no one in there, he crept in. Then he made a discovery. There were beech nuts in there and there were seeds.
+It was a storehouse! Whitefoot knew at once that it must be Timmy's storehouse. Right away he realized how very, very hungry he was. Of course, he had no right to any of those seeds or nuts. Certainly not! That is, he wouldn't have had any right had he been a boy or girl. But it is the law of the Green Forest that whatever anyone finds he may help himself to if he can.
+So Whitefoot began to fill his empty little stomach with some of those seeds. He ate and ate and ate and quite forgot all his troubles. Just as he felt that he hadn't room for another seed, he heard the sound of claws outside on the trunk of the tree. In a flash he knew that Timmy the Flying Squirrel was awake, and that it wouldn't do to be found in there by him. In a jiffy Whitefoot was outside. He was just in time. Timmy was almost up to the entrance.
+"Hi, there!" cried Timmy. "What were you doing in my storehouse?"
+"I--I--I was looking for a new home," stammered Whitefoot.
+"You mean you were stealing some of my food," snapped Timmy suspiciously.
+"I--I--I did take a few seeds because I was almost starved. But truly I was looking for a new home," replied Whitefoot.
+"What was the matter with your old home?" demanded Timmy.
+Then Whitefoot told Timmy all about how he had been obliged to leave his old home because of Shadow the Weasel, of the terrible journey he had had, and how he didn't know where to go or what to do. Timmy listened suspiciously at first, but soon he made up his mind that Whitefoot was telling the truth. The mere mention of Shadow the Weasel made him very sober.
+He scratched his nose thoughtfully. "Over in that tall, dead stub you can see from here is an old home of mine," said he. "No one lives in it now. I guess you can live there until you can find a better home. But remember to keep away from my storehouse."
+So it was that Whitefoot found a new home.
+
+===Chinese===
+## XIX Whitefoot Finds a Home at Last / XIX 林鼠白足终于找到了一个家
+
+> 真正的独立，
+> 是拥有一座完全属于自己的家。
+> ——林鼠白足
+
+飞鼠提米蜷缩在他漂亮温暖的床上安详地睡着。他不知道自己有了一位访客。他不知道同一张床上还躺着林鼠白足。白足没有睡。不，确实没有！白足太担心了，睡不着。他知道他不能待在这座好房子里，因为它是提米的。他知道提米一醒，他就得走。他该去哪里？他真希望自己知道。他多么想念他离开的那个老家啊。但是一想到那个家，他就想起了黄鼠狼影子。无家可归也好过觉得黄鼠狼影子随时可能出现。
+天色已经很晚了。不久，快乐的、圆圆的、红红的太阳先生就要到紫山后面去睡觉了，黑影就会爬过绿森林。然后飞鼠提米就会醒来。"到那时候我不能待在这里了，"白足自言自语。"我必须在他醒来之前找到另一个地方。要是我熟悉绿森林这一片就好了，我可能知道该去哪里。可是现在，我只好去找一个新的家，碰碰运气了。一只可怜的小老鼠什么时候遇到过这么多麻烦？"
+过了一会儿，白足觉得休息够了，从门口偷偷看了看。四面八方都看不到敌人。白足悄悄地爬出来，又往树上爬了一点。不一会儿他找到了另一个洞。他偷偷地往里看了看，又听了很久，很仔细。他可不想再犯走进别人住的房子里的错误。
+最后，他确定里面没有人才爬了进去。然后他有了一个发现。里面有山毛榉坚果和种子。
+这是一个储藏室！白足立刻知道这一定是提米的储藏室。他马上意识到自己有多么多么饿了。当然，他没有权利吃这些种子或坚果。当然没有！如果是人类男孩或女孩的话确实没有权利。但绿森林的法则是，任何人找到的东西，只要有能力就可以享用。
+于是白足开始往空空的小肚子里塞那些种子。他吃啊吃啊吃啊，把所有的烦恼都忘得一干二净。就在他觉得再也吃不下一颗种子的时候，他听到了树干外面爪子抓挠的声音。一瞬间他就知道飞鼠提米醒了，被他发现在这里是不行的。白足一溜烟就出去了。他刚好来得及。提米几乎已经爬到了洞口。
+"嘿，你！"提米叫道。"你在我的储藏室里干什么？"
+"我——我——我在找一个新的家，"白足结结巴巴地说。
+"你是说你在偷我的食物，"提米怀疑地厉声说道。
+"我——我——我确实拿了几颗种子，因为我快饿死了。但真的是在找新的家，"白足回答。
+"你的老家怎么了？"提米问。
+于是白足把一切都告诉了提米：他因为黄鼠狼影子不得不离开老家，他经历了多么可怕的旅程，他不知道该去哪里该怎么办。提米一开始还带着怀疑听，但很快就确定白足说的是实话。仅仅提到黄鼠狼影子就让他变得非常严肃。
+他若有所思地挠了挠鼻子。"从这里可以看到的那棵高高的枯树桩上，有一个我的旧家，"他说。"现在没人住了。我想你可以住在那里，直到找到更好的家。但记住别靠近我的储藏室。"
+就这样，林鼠白足找到了一个新家。
+
+===Original===
+## XX Whitefoot Makes Himself at Home / XX 林鼠白足安顿了下来
+
+Look not too much on that behind
+Lest to the future you be blind.
+- Whitefoot
+
+Whitefoot didn't wait to be told twice of that empty house. He thanked Timmy and then scampered over to that stub as fast as his legs would take him. Up the stub he climbed, and near the top he found a little round hole. Timmy had said no one was living there now, and so Whitefoot didn't hesitate to pop inside.
+There was even a bed in there. It was an old bed, but it was dry and soft. It was quite clear that no one had been in there for a long time. With a little sigh of pure happiness, Whitefoot curled up in that bed for the sleep he so much needed. His stomach was full, and once more he felt safe. The very fact that this was an old house in which no one had lived for a long time made it safer. Whitefoot knew that those who lived in that part of the Green Forest probably knew that no one lived in that old stub, and so no one was likely to visit it.
+He was so tired that he slept all night. Whitefoot is one of those who sleeps when he feels sleepy, whether it be by day or night. He prefers the night to be out and about in, because he feels safer then, but he often comes out by day. So when he awoke in the early morning, he promptly went out for a look about and to get acquainted with his new surroundings.
+Just a little way off was the tall, dead tree in which Timmy the Flying Squirrel had his home. Timmy was nowhere to be seen. You see, he had been out most of the night and had gone to bed to sleep through the day. Whitefoot thought longingly of the good things in Timmy's storehouse in that same tree, but decided that it would be wisest to keep away from there. So he scurried about to see what he could find for a breakfast. It didn't take him long to find some pine cones in which a few seeds were still clinging. These would do nicely. Whitefoot ate what he wanted and then carried some of them back to his new home in the tall stub.
+Then he went to work to tear to pieces the old bed in there and make it over to suit himself. It was an old bed of Timmy the Flying Squirrel, for you know this was Timmy's old house.
+Whitefoot soon had the bed made over to suit him. And when this was done he felt quite at home. Then he started out to explore all about within a short distance of the old stub. He wanted to know every hole and every possible hiding-place all around, for it is on such knowledge that his life depends.
+When at last he returned home he was very well satisfied. "It is going to be a good place to live," said he to himself. "There are plenty of hiding-places and I am going to be able to find enough to eat. It will be very nice to have Timmy the Flying Squirrel for a neighbor. I am sure he and I will get along together very nicely. I don't believe Shadow the Weasel, even if he should come around here, would bother to climb up this old stub. He probably would expect to find me living down in the ground or close to it, anyway. I certainly am glad that I am such a good climber. Now if Buster Bear doesn't come along in the spring and pull this old stub over, I'll have as fine a home as anyone could ask for."
+And then, because happily it is the way with the little people of the Green Forest and the Green Meadows, Whitefoot forgot all about his terrible journey and the dreadful time he had had in finding his new home.
+
+===Chinese===
+## XX Whitefoot Makes Himself at Home / XX 林鼠白足安顿了下来
+
+> 不要过多地回望过去，
+> 以免对未来看不清楚。
+> ——林鼠白足
+
+白足没有等人请第二遍去住那个空房子。他谢过提米，然后用最快的速度跑到那个树桩那里。他爬上树桩，在靠近顶部的地方找到了一个小圆洞。提米说过现在没人住在那里，所以白足毫不犹豫地钻了进去。
+里面甚至有一张床。是一张旧床，但干燥又柔软。很明显很久没有人来过了。白足满足地轻轻叹了口气，蜷缩在那张床上，沉沉地睡去。他的肚子饱了，又一次感到安全了。正因为这是一座很久没有人住过的旧房子，反而更安全了。白足知道住在绿森林这一片的家伙们大概都知道这个旧树桩没人住，所以不太可能有人来拜访。
+他太累了，一觉睡到天亮。白足是那种困了就睡的家伙，不管白天还是黑夜。他更喜欢晚上出来活动，因为那时更安全，但他也经常白天出来。所以当他在清早醒来的时候，他立刻出去看了看周围，熟悉一下新环境。
+不远处就是飞鼠提米住的那棵高高的枯树。提米哪里也看不到。你知道，他大半夜都在外面，现在回去睡觉了，要睡一整天。白足想念着同一棵树上提米储藏室里的好东西，但决定还是离那里远一点比较明智。于是他到处跑，看看能找点什么当早餐。没多久他就找到了一些松果，上面还挂着几颗种子。这些正合适。白足吃了他想要的，然后把一些带回了他在高树桩上的新家。
+然后他开始动手把那张旧床拆散，重新铺成自己喜欢的样子。那是飞鼠提米的旧床，因为你要知道这里原来是提米的旧家。
+白足很快就按自己的喜好把床铺好了。等这一切做完，他觉得自己已经完全安顿下来了。然后他开始在旧树桩附近探索。他想了解周围每一个洞和每一个可能的藏身之处，因为他的生命就依赖于这样的了解。
+等他终于回到家的时候，他非常满意。"这将是一个住着很舒服的地方，"他自言自语。"有很多藏身之处，我也能找到足够的吃的。有飞鼠提米做邻居会非常好。我相信他和我会相处得很好的。我不相信黄鼠狼影子即使到了这里附近，也会费事爬上这个旧树桩。他大概会觉得我是住在地下或者靠近地面的地方。我确实很高兴我是一个这么好的爬树能手。只要巴斯特熊春天不来把这个旧树桩推倒，我就能拥有一个再好不过的家了。"
+然后，因为绿森林和绿草地的小动物们天生就有这种本事，林鼠白足把那段可怕的旅程和寻找新家的痛苦经历全都忘得干干净净了。
+
+===Original===
+## XXI Whitefoot Envies Timmy / XXI 林鼠白足羡慕提米
+
+A useless thing is envy;
+A foolish thing to boot.
+Why should a Fox who has a bark
+Want like an Owl to hoot?
+
+Whitefoot was beginning to feel quite at home. He would have been wholly contented but for one thing-he had no well-filled storehouse. This meant that each day he must hunt for his food.
+It wasn't that Whitefoot minded hunting for food. He would have done that anyway, even though he had had close at hand a storehouse with plenty in it. But he would have felt easier in his mind. He would have had the comfortable feeling that if the weather turned so bad that he could not easily get out and about, he would not have to go hungry.
+But Whitefoot is a happy little fellow and wisely made the best of things. At first he came out very little by day. He knew that there were many sharp eyes watching for him, and that he was more likely to be seen in the light of day than when the Black Shadows had crept all through the Green Forest.
+He would peek out of his doorway and watch for chance visitors in the daytime. Twice he saw Butcher the Shrike alight a short distance from the tree in which Timmy lived. He knew Butcher had not forgotten that he had chased a badly frightened Mouse into a hole in that tree. Once he saw Whitey the Snowy Owl and so knew that Whitey had not yet returned to the Far North. Once Reddy Fox trotted along right past the foot of the old stub in which Whitefoot lived, and didn't even suspect that he was anywhere near. Twice he saw Old Man Coyote trotting past, and once Terror the Goshawk alighted on that very stub, and sat there for half an hour.
+So Whitefoot formed the habit of doing just what Timmy the Flying Squirrel did; he remained in his house for most of the day and came out when the Black Shadows began to creep in among the trees. Timmy came out about the same time, and they had become the best of friends.
+Now Whitefoot is not much given to envying others, but as night after night he watched Timmy a little envy crept into his heart in spite of all he could do. Timmy would nimbly climb to the top of a tree and then jump. Down he would come in a long beautiful glide, for all the world as if he were sliding on the air.
+The first time Whitefoot saw him do it he held his breath. He really didn't know what to make of it. The nearest tree to the one from which Timmy had jumped was so far away that it didn't seem possible anyone without wings could reach it without first going to the ground.
+"Oh!" squeaked Whitefoot. "Oh! he'll kill himself! He surely will kill himself! He'll break his neck!" But Timmy did nothing of the kind. He sailed down, down, down and alighted on that distant tree a foot or two from the bottom; and without stopping a second scampered up to the top of that tree and once more jumped. Whitefoot had hard work to believe his own eyes. Timmy seemed to be jumping just for the pleasure of it. As a matter of fact, he was. He was getting his evening exercise.
+Whitefoot sighed. "I wish I could jump like that," said he to himself. "I wouldn't ever be afraid of anybody if I could jump like that. I envy Timmy. I do so."
+
+===Chinese===
+## XXI Whitefoot Envies Timmy / XXI 林鼠白足羡慕提米
+
+> 羡慕是无用的东西；
+> 还是愚蠢的东西。
+> 为什么一只会吠的狐狸
+> 想像猫头鹰那样咕咕叫呢？
+
+白足开始觉得完全安顿下来了。如果不是因为一件事——他没有一个装满食物的储藏室——他就会完全满足了。这意味着他每天必须出去找吃的。
+并不是白足介意出去找吃的。即使他手边有一个装满食物的储藏室，他也会出去找。但他心里会更踏实一些。他会有一种安心的感觉，如果天气变得很坏，他不能轻松地出去活动，他也不会挨饿。
+但白足是一个快乐的小家伙，他很明智地把事情往好的方面想。一开始他白天很少出来。他知道有很多锐利的眼睛在盯着他，在白天的光线下他比在黑影爬满绿森林的时候更容易被看到。
+他会从门口偷偷往外看，留意白天偶尔路过的家伙。两次他看到伯劳屠夫鸟落在离提米住的那棵树不远的地方。他知道屠夫没有忘记他曾经追着一只吓坏了的老鼠跑到那棵树的洞里去。一次他看到了雪鸮白逸，知道白逸还没有回到遥远的北方。一次狐狸雷迪正好从白足住的旧树桩脚下跑过，甚至不知道附近有他。两次他看到老郊狼小跑着经过，还有一次苍鹰恐怖落在了那个树桩上，坐了半个小时。
+所以白足养成了和飞鼠提米一样的习惯；白天大部分时间待在家里，等黑影开始爬进树林的时候才出来。提米也差不多那个时候出来，他们已经成了最好的朋友。
+白足不太羡慕别人，但随着他一夜又一夜地看着提米，一丝嫉妒不知不觉地钻进了他的心里，尽管他竭力克制。提米会灵巧地爬到树顶，然后跳下去。他会优雅地滑翔很远，就好像在空中滑行一样。
+白足第一次看到他这样做的时候屏住了呼吸。他真不知道该怎么理解这件事。提米跳离的那棵树最近的一棵树离得那么远，似乎没有翅膀的人不可能不先落到地上就到达那里。
+"啊！"白足尖叫。"啊！他会摔死的！他一定会摔死的！他会摔断脖子的！"但提米什么也没摔。他滑啊滑啊滑，落在了远处那棵树离地一两英尺的地方；然后一刻不停地窜到那棵树的顶上，又跳了一次。白足简直不敢相信自己的眼睛。提米似乎跳着玩只是为了开心。事实上，他确实是在玩。他在做他的晚间运动。
+白足叹了口气。"我真希望我能那样跳，"他自言自语。"如果我能那样跳，我就永远不用害怕任何人了。我真羡慕提米。真的。"
+
+===Original===
+## XXII Timmy Proves to Be a True Neighbor / XXII 提米证明了自己是一个真正的好邻居
+
+He proves himself a neighbor true
+Who seeks a kindly deed to do.
+- Whitefoot
+
+Occasionally Timmy the Flying Squirrel came over to visit Whitefoot. If Whitefoot was in his house he always knew when Timmy arrived. He would hear a soft thump down near the bottom of the tall stub. He would know instantly that thump was made by Timmy striking the foot of the stub after a long jump from the top of a tree. Whitefoot would poke his head out of his doorway and there, sure enough, would be Timmy scrambling up towards him.
+Whitefoot had grown to admire Timmy with all his might. It seemed to him that Timmy was the most wonderful of all the people he knew. You see there was none of the others who could jump as Timmy could. Timmy on his part enjoyed having Whitefoot for a neighbor. Few of the little people of the Green Forest are more timid than Timmy the Flying Squirrel, but here was one beside whom Timmy actually felt bold. It was such a new feeling that Timmy enjoyed it.
+So it was that in the dusk of early evening, just after the Black Shadows had come creeping out from the Purple Hills across the Green Meadows and through the Green Forest, these two little neighbors would start out to hunt for food. Whitefoot never went far from the tall, dead stub in which he was now living. He didn't dare to. He wanted to be where at the first sign of danger he could scamper back there to safety. Timmy would go some distance, but he was seldom gone long. He liked to be where he could watch and talk with Whitefoot. You see Timmy is very much like other people-he likes to gossip a little.
+One evening Whitefoot had found it hard work to find enough food to fill his stomach. He had kept going a little farther and a little farther from home. Finally he was farther from it than he had ever been before. Timmy had filled his stomach and from near the top of a tree was watching Whitefoot. Suddenly what seemed like a great Black Shadow floated right over the tree in which Timmy was sitting, and stopped on the top of a tall, dead tree. It was Hooty the Owl, and it was simply good fortune that Timmy happened to see him. Timmy did not move. He knew that he was safe so long as he kept perfectly still. He knew that Hooty didn't know he was there. Unless he moved, those great eyes of Hooty's, wonderful as they were, would not see him.
+Timmy looked over to where he had last seen Whitefoot. There he was picking out seeds from a pine cone on the ground. The trunk of a tree was between him and Hooty. But Timmy knew that Whitefoot hadn't seen Hooty, and that any minute he might run out from behind that tree. If he did Hooty would see him, and silently as a shadow would swoop down and catch him. What was to be done?
+"It's no business of mine," said Timmy to himself. "Whitefoot must look out for himself. It is no business of mine at all. Perhaps Hooty will fly away before Whitefoot moves. I don't want anything to happen to Whitefoot, but if something does, it will be his own fault; he should keep better watch."
+For a few minutes nothing happened. Then Whitefoot finished the last seed in that cone and started to look for more. Timmy knew that in a moment Hooty would see Whitefoot. What do you think Timmy did? He jumped. Yes, sir, he jumped. Down, down, down, straight past the tree on which sat Hooty the Owl, Timmy sailed. Hooty saw him. Of course. He couldn't help but see him. He spread his great wings and was after Timmy in an instant. Timmy struck near the foot of a tree and without wasting a second darted around to the other side. He was just in time. Hooty was already reaching for him. Up the tree ran Timmy and jumped again. Again Hooty was too late. And so Timmy led Hooty the Owl away from Whitefoot the Wood Mouse.
+
+===Chinese===
+## XXII Timmy Proves to Be a True Neighbor / XXII 提米证明了自己是一个真正的好邻居
+
+> 他证明了自己是一个真正的好邻居，
+> 总是想着做些善事。
+> ——林鼠白足
+
+飞鼠提米偶尔会过来看望白足。如果白足在家里，他总能知道提米什么时候来了。他会听到高树桩底部传来一声轻轻的"咚"。他立刻知道那是提米从树顶上跳了很长一段距离落在树桩脚下发出的声音。白足会从门口探出头去，果然，提米正朝他爬过来。
+白足越来越佩服提米了。在他看来，提米是他认识的所有人中最了不起的。你看，其他人都不能像提米那样跳。提米自己也喜欢有白足做邻居。绿森林里的小动物当中，很少有比飞鼠提米更胆小的了，但这里有一个家伙让提米实际上觉得自己很勇敢。这种感觉太新奇了，提米很喜欢。
+就这样，在黄昏时分，就在黑影从紫山爬过绿草地和绿森林之后，这两个小邻居就会一起出发去找吃的。白足从不走远，他住在这个高高的枯树桩里。他不敢走远。他想待在一个一有危险迹象就能立刻跑回家的安全之处。提米会走远一些，但他很少离开很久。他喜欢待在一个既能观察又能和白足说话的地方。你知道提米和其他人很像——他喜欢聊聊天。
+一天晚上，白足很难找到足够的食物来填饱肚子。他一直往离家越来越远的地方跑。最后他离家的距离比以前任何时候都远。提米已经吃饱了，坐在一棵树的顶上看着白足。突然，一个巨大的黑色影子似乎飘过了提米坐的那棵树的上方，停在一棵高高的枯树顶上。那是猫头鹰胡蒂，提米碰巧看到了他，真是幸运。提米没有动。他知道只要他一动不动就是安全的。他知道胡蒂不知道他在那里。除非他动了，否则胡蒂那双了不起的大眼睛也看不到他。
+提米朝最后看到白足的方向看去。白足正在地上从松果里挑种子吃。一棵树的树干挡在他和胡蒂之间。但提米知道白足没有看到胡蒂，他随时可能从那棵树后面跑出来。如果他跑出来，胡蒂就会看到他，像影子一样无声地俯冲下来抓住他。该怎么办呢？
+"这不关我的事，"提米对自己说。"白足得自己照顾自己。这完全不关我的事。也许胡蒂会在白足动之前飞走。我不想白足出什么事，但如果真出了什么事，那是他自己的错；他应该更好地留意才对。"
+几分钟过去了，什么也没发生。然后白足吃完了那个松果里的最后一颗种子，开始找更多的。提米知道胡蒂马上就会看到白足。你猜提米做了什么？他跳了。是的，先生，他跳了。滑啊滑啊滑，直接从猫头鹰胡蒂坐的那棵树旁边掠过。胡蒂看到了他。当然看到了。他忍不住不看。他展开大翅膀，一瞬间就追了过去。提米落在一棵树的附近，一刻不停地窜到了树的另一边。他刚好来得及。胡蒂已经在伸手抓他了。提米跑上树，又跳了。胡蒂又来晚了。就这样，提米把猫头鹰胡蒂从林鼠白足身边引开了。
+
+===Original===
+## XXIII Whitefoot Spends a Dreadful Night / XXIII 林鼠白足度过了一个可怕的夜晚
+
+Pity those who suffer fright
+In the dark and stilly night.
+- Whitefoot
+
+One night of his life Whitefoot will never forget so long as he lives. Even now it makes him shiver just to think of it. Yes, sir, he shivers even now whenever he thinks of that night. The Black Shadows had come early that evening, so that it was quite dusk when Whitefoot crept out of his snug little bed and climbed up to the round hole which was the doorway of his home. He had just poked his nose out that little round doorway when there was the most terrible sound. It seemed to him as if it was in his very ears, so loud and terrible was it. It frightened him so that he simply let go and tumbled backward down inside his house. Of course it didn't hurt him any, for he landed on his soft bed.
+"Whooo-hoo-hoo, whooo-hoo!" came that terrible sound again, and Whitefoot shook until his little teeth rattled. At least, that is the way it seemed to him. It was the voice of Hooty the Owl, and Whitefoot knew that Hooty was sitting on the top of that very stub. He was, so to speak, on the roof of Whitefoot's house.
+Now in all the Green Forest there is no sound that strikes terror to the hearts of the little people of feathers and fur equal to the hunting call of Hooty the Owl. Hooty knows this. No one knows it better than he does. That is why he uses it. He knows that many of the little people are asleep, safely hidden away. He knows that it would be quite useless for him to simply look for them. He would starve before he could find a dinner in that way. But he knows that anyone wakened from sleep in great fright is sure to move, and if they do this they are almost equally sure to make some little sound. His ears are so wonderful that they can catch the faintest sound and tell exactly where it comes from. So he uses that terrible hunting cry to frighten the little people and make them move.
+Now Whitefoot knew that he was safe. Hooty couldn't possibly get at him, even should he find out that he was in there. There was nothing to fear, but just the same, Whitefoot shivered and shook and jumped almost out of his skin every time that Hooty hooted. He just couldn't help it.
+"He can't get me. I know he can't get me. I'm perfectly safe. I'm just as safe as if he were miles away. There's nothing to be afraid of. It is silly to be afraid. Probably Hooty doesn't even know I am inside here. Even if he does, it doesn't really matter." Whitefoot said these things to himself over and over again. Then Hooty would send out that fierce, terrible hunting call and Whitefoot would jump and shake just as before.
+After awhile all was still. Gradually Whitefoot stopped trembling. He guessed that Hooty had flown away. Still he remained right where he was for a very long time. He didn't intend to foolishly take any chances. So he waited and waited and waited.
+At last he was sure that Hooty had left. Once more he climbed up to his little round doorway and there he waited some time before poking even his nose outside. Then, just as he had made up his mind to go out, that terrible sound rang out again, and just as before he tumbled heels over head down on his bed.
+Whitefoot didn't go out that night at all. It was a moonlight night and just the kind of a night to be out. Instead Whitefoot lay in his little bed and shivered and shook, for all through that long night every once in a while Hooty the Owl would hoot from the top of that stub.
+
+===Chinese===
+## XXIII Whitefoot Spends a Dreadful Night / XXIII 林鼠白足度过了一个可怕的夜晚
+
+> 同情那些在黑暗寂静的夜晚
+> 遭受惊吓的人。
+> ——林鼠白足
+
+白足一生中有一个夜晚永远不会忘记。即使现在想起来他还会打冷战。是的，先生，每当他想起那个夜晚，他至今还会打冷战。那天晚上黑影来得很早，所以当白足从温暖的小床上爬出来，爬到那个圆形洞口——他的家门口——的时候，天已经相当暗了。他刚把鼻子探出那个小圆门，就听到了一个最可怕的声音。那个声音又大又可怕，好像就在他耳朵里响。他吓得松开了爪子，骨碌碌滚回了屋里。当然没有伤到他，因为他落在了柔软的床上。
+"呜——呜呜，呜——呜！"那个可怕的声音又响了起来，白足抖得牙齿咯咯作响。至少他觉得是这样。那是猫头鹰胡蒂的声音，白足知道胡蒂就坐在那个树桩的顶上。可以说，他就在白足家的屋顶上。
+在绿森林里，没有什么声音比猫头鹰胡蒂的狩猎叫声更能吓到羽毛和毛皮小动物的心了。胡蒂知道这一点。没有人比他更清楚了。这就是为什么他使用这个叫声。他知道很多小动物都睡着了，安全地藏了起来。他知道光靠眼睛去找他们是完全没用的。那样他还没找到晚餐就会饿死。但他知道，任何人在极度恐惧中被从睡梦中惊醒，一定会动的，而如果他们动了，几乎一定会发出一点声音。他的耳朵太厉害了，能捕捉到最微弱的声音并准确判断声音从哪里来。所以他用那可怕的狩猎叫声来吓唬小动物们，让他们动起来。
+白足知道他是安全的。胡蒂不可能抓到他，即使发现了他在里面。没有什么好害怕的，但尽管如此，每次胡蒂叫的时候，白足还是会浑身发抖，几乎要从皮肤里跳出来。他就是忍不住。
+"他抓不到我。我知道他抓不到我。我非常安全。就像他在几英里以外一样安全。没什么好害怕的。害怕是愚蠢的。也许胡蒂根本不知道我在这里面。即使知道了，也没关系。"白足一遍又一遍地对自己说这些话。然后胡蒂又发出那凶猛可怕的狩猎叫声，白足又像之前一样跳起来发抖。
+过了一段时间，一切安静了。白足渐渐不再发抖了。他猜胡蒂已经飞走了。但他仍然在原来的地方待了很长时间。他不打算傻傻地冒险。所以他就等啊等啊等啊。
+最后他确信胡蒂已经走了。他又爬到他的小圆门口，在那里等了好一会儿才把鼻子伸到外面去。就在他下定决心要出去的时候，那个可怕的声音又响了起来，和之前一样，他骨碌碌滚回了床上。
+那天晚上白足根本没有出去。那是一个月光之夜，正是出去活动的好时候。可白足只是躺在他的小床上打冷战发抖，因为整个漫长的夜晚，猫头鹰胡蒂时不时地从那个树桩顶上叫几声。
+
+===Original===
+## XXIV Whitefoot the Wood Mouse Is Unhappy / XXIV 林鼠白足不快乐了
+
+Unhappiness without a cause you never, never find;
+It may be in the stomach, or it may be in the mind.
+- Whitefoot
+
+Whitefoot the Wood Mouse should have been happy, but he wasn't. Winter had gone and sweet Mistress Spring had brought joy to all the Green Forest. Everyone was happy, Whitefoot no less so than his neighbors at first. Up from the Sunny South came the feathered friends and at once began planning new homes. Twitterings and songs filled the air. Joy was everywhere. Food became plentiful, and Whitefoot became sleek and fat. That is, he became as fat as a lively Wood Mouse ever does become. None of his enemies had discovered his new home, and he had little to worry about.
+But by and by Whitefoot began to feel less joyous. Day by day he grew more and more unhappy. He no longer took pleasure in his fine home. He began to wander about for no particular reason. He wandered much farther from home than he had ever been in the habit of doing. At times he would sit and listen, but what he was listening for he didn't know. "There is something the matter with me, and I don't know what it is," said Whitefoot to himself forlornly. "It can't be anything I have eaten. I have nothing to worry about. Yet there is something wrong with me. I'm losing my appetite. Nothing tastes good any more. I want something, but I don't know what it is I want."
+He tried to tell his troubles to his nearest neighbor, Timmy the Flying Squirrel, but Timmy was too busy to listen. When Peter Rabbit happened along, Whitefoot tried to tell him. But Peter himself was too happy and too eager to learn all the news in the Green Forest to listen. No one had any interest in Whitefoot's troubles. Everyone was too busy with his own affairs.
+So day by day Whitefoot the Wood Mouse grew more and more unhappy, and when the dusk of early evening came creeping through the Green Forest, he sat about and moped instead of running about and playing as he had been in the habit of doing. The beautiful song of Melody the Wood Thrush somehow filled him with sadness instead of with the joy he had always felt before. The very happiness of those about him seemed to make him more unhappy.
+Once he almost decided to go hunt for another home, but somehow he couldn't get interested even in this. He did start out, but he had not gone far before he had forgotten all about what he had started for. Always he had loved to run about and climb and jump for the pure pleasure of it, but now he no longer did these things. He was unhappy, was Whitefoot. Yes, sir, he was unhappy; and for no cause at all so far as he could see.
+
+===Chinese===
+## XXIV Whitefoot the Wood Mouse Is Unhappy / XXIV 林鼠白足不快乐了
+
+> 无缘无故的不快乐你永远、永远找不到；
+> 它可能在肚子里，也可能在心里。
+> ——林鼠白足
+
+林鼠白足本应该快乐，但他没有。冬天已经过去了，甜美的春姑娘给整个绿森林带来了欢乐。每个人都很快乐，白足一开始也和邻居们一样快乐。从阳光明媚的南方飞来的长翅膀的朋友们立刻开始建造新家。啁啾声和歌声充满了空气。到处都是欢乐。食物变得充裕起来，白足也变得油光水滑、胖乎乎的。也就是说，他胖得像一只活泼的林鼠能胖到的程度。他的敌人谁也没有发现他的新家，他几乎没有什么可担心的。
+但渐渐地，白足开始觉得不那么快乐了。一天比一天不快乐。他不再享受他那漂亮的房子了。他开始漫无目的地四处游荡。他游荡得比以前任何时候都远。有时候他会坐下来听，但他不知道自己在听什么。"我身上出了什么毛病，可我不知道是什么，"白足孤零零地自言自语。"不会是我吃了什么东西。我没什么好担心的。但我就是有什么不对劲。我吃不下东西了。什么东西都不好吃了。我想要什么，可我不知道我想要什么。"
+他试着把他的烦恼告诉最近的邻居飞鼠提米，但提米太忙了没空听。当彼得兔碰巧路过的时候，白足试着告诉他。但彼得兔自己太快乐了，太急于了解绿森林里的所有新闻了，没有心思听。没有人对白足的烦恼感兴趣。每个人都太忙了，忙着自己的事。
+所以林鼠白足一天比一天不快乐，当黄昏的暮色爬进绿森林的时候，他不是像以前那样跑来跑去玩耍，而是坐在那里闷闷不乐。啄木鸟鼓手旋律优美的歌声不知怎么的让他感到悲伤，而不是像以前那样感到快乐。他周围人的快乐似乎反而让他更不快乐了。
+有一次他差点决定去找另一个家，但不知怎的他连这个也提不起兴趣。他确实出发了，但没走多远就忘了自己出来是为了什么。他以前总是喜欢为了纯粹的乐趣而跑来跑去、爬来爬去、跳来跳去，但现在他不再做这些事了。白足不快乐。是的，先生，他不快乐；而且从他看来，毫无原因。
+
+===Original===
+## XXV Whitefoot Finds Out What the Matter Was / XXV 林鼠白足发现了问题所在
+
+Pity the lonely, for deep in the heart
+Is an ache that no doctor can heal by his art.
+- Whitefoot
+
+Of all the little people of the Green Forest Whitefoot seemed to be the only one who was unhappy. And because he didn't know why he felt so he became day by day more unhappy. Perhaps I should say that night by night he became more unhappy, for during the brightness of the day he slept most of the time.
+"There is something wrong, something wrong," he would say over and over to himself.
+"It must be with me, because everybody else is happy, and this is the happiest time of all the year. I wish someone would tell me what ails me. I want to be happy, but somehow I just can't be."
+One evening he wandered a little farther from home than usual. He wasn't going anywhere in particular. He had nothing in particular to do. He was just wandering about because somehow he couldn't remain at home. Not far away Melody the Wood Thrush was pouring out his beautiful evening song. Whitefoot stopped to listen. Somehow it made him more unhappy than ever. Melody stopped singing for a few moments. It was just then that Whitefoot heard a faint sound. It was a gentle drumming. Whitefoot pricked up his ears and listened. There it was again. He knew instantly how that sound was made. It was made by dainty little feet beating very fast on an old log. Whitefoot had drummed that way himself many times. It was soft, but clear, and it lasted only a moment.
+Right then something very strange happened to Whitefoot. Yes, sir, something very strange happened to Whitefoot. All in a flash he felt better. At first he didn't know why. He just did, that was all. Without thinking what he was doing, he began to drum himself. Then he listened. At first he heard nothing. Then, soft and low, came that drumming sound again. Whitefoot replied to it. All the time he kept feeling better. He ran a little nearer to the place from which that drumming sound had come and then once more drummed. At first he got no reply.
+Then in a few minutes he heard it again, only this time it came from a different place. Whitefoot became quite excited. He knew that that drumming was done by another Wood Mouse, and all in a flash it came over him what had been the matter with him.
+"I have been lonely!" exclaimed Whitefoot. "That is all that has been the trouble with me. I have been lonely and didn't know it. I wonder if that other Wood Mouse has felt the same way."
+Again he drummed and again came that soft reply. Once more Whitefoot hurried in the direction of it, and once more he was disappointed when the next reply came from a different place. By now he was getting quite excited. He was bound to find that other Wood Mouse. Every time he heard that drumming, funny little thrills ran all over him. He didn't know why. They just did, that was all. He simply must find that other Wood Mouse. He forgot everything else. He didn't even notice where he was going. He would drum, then wait for a reply. As soon as he heard it, he would scamper in the direction of it, and then pause to drum again. Sometimes the reply would be very near, then again it would be so far away that a great fear would fill Whitefoot's heart that the stranger was running away.
+
+===Chinese===
+## XXV Whitefoot Finds Out What the Matter Was / XXV 林鼠白足发现了问题所在
+
+> 同情孤独的人吧，因为内心深处
+> 有一种医生的医术无法治愈的痛。
+> ——林鼠白足
+
+在绿森林里所有的小动物当中，白足似乎是唯一一个不快乐的。正因为他不知道自己为什么会这样，他一天比一天更不快乐了。也许我应该说他一夜比一夜更不快乐，因为在明亮的白天他大部分时间都在睡觉。
+"有什么不对劲，有什么不对劲，"他一遍又一遍地对自己说。
+"一定是我自己的问题，因为每个人都很快乐，这是一年中最快乐的时光。真希望有人能告诉我出了什么毛病。我想快乐，可不知怎么的就是快乐不起来。"
+一天晚上，他比平时多走了一点。他不是要去什么特别的地方。他没什么特别的事要做。他只是到处游荡，因为不知怎的他待不住。不远处，啄木鸟旋律正在唱着他优美的晚间歌曲。白足停下来听。不知怎的，这让他比以前更不快乐了。旋律停了一会儿不唱了。就在那一刻，白足听到了一个微弱的声音。那是一种轻轻的敲击声。白足竖起耳朵听着。又响了一次。他立刻知道那个声音是怎么发出来的。那是灵巧的小脚在一棵老木头上飞快地敲打发出的声音。白足自己也这样敲过很多次。声音很轻，但很清楚，只持续了一小会儿。
+就在那一刻，白足身上发生了一件非常奇怪的事情。是的，先生，一件非常奇怪的事情发生在白足身上。一瞬间他就觉得好受多了。起初他不知道为什么。他只是觉得好受了，就是这样。他没有想自己在做什么，就开始自己也敲打起来。然后他听着。一开始什么也没听到。然后，轻轻地，那个敲击声又响了。白足回应了他。他一直感觉好受多了。他朝敲击声传来的地方跑近了一点，又敲了起来。一开始没有回应。
+过了一会儿他又听到了，只是这次来自另一个地方。白足变得相当兴奋了。他知道那个敲击声是另一只林鼠发出的，他一下子明白了自己出了什么毛病。
+"我一直很孤独！"白足叫道。"这就是我一直不舒服的原因。我一直很孤独，自己却不知道。不知道那只林鼠是不是也有同样的感觉。"
+他又敲了敲，那个柔和的回应又传来了。白足又急忙朝声音的方向跑去，但当回应从另一个方向传来的时候，他又失望了。此时他变得相当兴奋了。他下定决心要找到那只林鼠。每次他听到那个敲击声，奇妙的小颤栗就传遍全身。他不知道为什么。就是这样，他只是必须找到那只林鼠。他忘了一切。他甚至没有注意到自己在往哪里走。他会敲一下，然后等着回应。一听到回应，他就朝那个方向跑过去，然后再停下来敲一下。有时候回应很近，有时候又很远，白足的心里充满恐惧，害怕那个陌生人跑走了。
+
+===Original===
+## XXVI Love Fills the Heart of Whitefoot / XXVI 爱充满了林鼠白足的心
+
+Joyous all the winds that blow
+To the heart with love aglow.
+- Whitefoot
+
+It was a wonderful game of hide-and-seek that Whitefoot the Wood Mouse was playing in the dusk of early evening. Whitefoot was "it" all the time. That is, he was the one who had to do all the hunting. Just who he was hunting for he didn't know. He knew it was another Wood Mouse, but it was a stranger, and do what he would, he couldn't get so much as a glimpse of this little stranger. He would drum with his feet and after a slight pause there would be an answering drum. Then Whitefoot would run as fast as he could in that direction only to find no one at all. Then he would drum again and the reply would come from another direction.
+Every moment Whitefoot became more excited. He forgot everything, even danger, in his desire to see that little drummer. Once or twice he actually lost his temper in his disappointment. But this was only for a moment. He was too eager to find that little drummer to be angry very long.
+At last there came a time when there was no reply to his drumming. He drummed and listened, then drummed again and listened. Nothing was to be heard. There was no reply. Whitefoot's heart sank.
+All the old lonesomeness crept over him again. He didn't know which way to turn to look for that stranger. When he had drummed until he was tired, he sat on the end of an old log, a perfect picture of disappointment. He was so disappointed that he could have cried if it would have done any good.
+Just as he had about made up his mind that there was nothing to do but to try to find his way home, his keen little ears caught the faintest rustle of dry leaves. Instantly Whitefoot was alert and watchful. Long ago he had learned to be suspicious of rustling leaves. They might have been rustled by the feet of an enemy stealing up on him. No Wood Mouse who wants to live long is ever heedless of rustling leaves. As still as if he couldn't move, Whitefoot sat staring at the place from which that faint sound had seemed to come. For two or three minutes he heard and saw nothing. Then another leaf rustled a little bit to one side. Whitefoot turned like a flash, his feet gathered under him ready for a long jump for safety.
+At first he saw nothing. Then he became aware of two bright, soft little eyes watching him. He stared at them very hard and then all over him crept those funny thrills he had felt when he had first heard the drumming of the stranger. He knew without being told that those eyes belonged to the little drummer with whom he had been playing hide and seek so long.
+Whitefoot held his breath, he was so afraid that those eyes would vanish. Finally he rather timidly jumped down from the log and started toward those two soft eyes. They vanished. Whitefoot's heart sank. He was tempted to rush forward, but he didn't. He sat still. There was a slight rustle off to the right. A little ray of moonlight made its way down through the branches of the trees just there, and in the middle of the light spot it made sat a timid little person. It seemed to Whitefoot that he was looking at the most beautiful Wood Mouse in all the Great World. Suddenly he felt very shy and timid himself.
+"Who--who--who are you?" he stammered.
+"I am little Miss Dainty," replied the stranger bashfully.
+Right then and there Whitefoot's heart was filled so full of something that it seemed as if it would burst. It was love. All in that instant he knew that he had found the most wonderful thing in all the Great World, which of course is love. He knew that he just couldn't live without little Miss Dainty.
+
+===Chinese===
+## XXVI Love Fills the Heart of Whitefoot / XXVI 爱充满了林鼠白足的心
+
+> 所有吹过的风都欢欣鼓舞，
+> 因为心中燃起了爱的火焰。
+> ——林鼠白足
+
+在黄昏的暮色中，林鼠白足正在玩一场精彩的捉迷藏游戏。白足一直是"捉的人"。也就是说，他是那个要到处找的人。他找的是谁，他并不完全清楚。他知道是另一只林鼠，但那是一个陌生人，无论他怎么做，他连那个小陌生人的影子都看不到。他会用脚敲一敲，稍微停顿一下，就会有回应的敲击声。然后白足就拼命朝那个方向跑去，却一个人也找不到。然后他又敲一敲，回应又从另一个方向传来。
+白足越来越兴奋了。他忘了一切，甚至忘记了危险，只想见到那个小鼓手。有一两次他甚至因为失望而发了脾气。但那只持续了一小会儿。他太渴望找到那个小鼓手了，气不了多久。
+终于有一次，他敲了以后没有回应了。他敲了又听，又敲了又听。什么也听不到。没有回应。白足的心沉了下去。
+所有的孤独感又悄悄地爬回了他身上。他不知道该往哪个方向去找那个陌生人。当他敲得筋疲力尽的时候，他坐在一棵老木头的末端，一副失望透顶的样子。他太失望了，如果哭有用的话他真想哭出来。
+就在他差不多要放弃，觉得只能试着找路回家的时候，他敏锐的小耳朵捕捉到了枯叶最轻微的沙沙声。白足立刻警觉起来。他早就学会了对沙沙作响的树叶保持警惕。那可能是敌人蹑手蹑脚靠近他的脚踩出来的。任何想活得长的林鼠都不会忽视沙沙作响的树叶。白足一动不动地坐着，盯着声音似乎传来的方向。两三分钟里他什么也没听到，什么也没看到。然后另一片树叶在旁边轻轻响了一下。白足像闪电一样转过身，把脚收在身体下面，准备大跳一步逃命。
+一开始他什么也没看到。然后他注意到两只明亮温柔的小眼睛在看着他。他使劲地盯着看，然后那种奇妙的颤栗感又传遍了他全身，就像他第一次听到陌生人敲击声时一样。他不用别人告诉他，就知道那双眼睛属于那个和他玩了好久捉迷藏的小鼓手。
+白足屏住了呼吸，他太害怕那双眼睛消失了。最后他有点怯怯地从木头上跳下来，朝那双温柔的眼睛走去。那双眼睛消失了。白足的心沉了下去。他很想冲过去，但他没有。他坐在那里不动。右边传来一阵轻微的沙沙声。一缕月光从头顶的树枝间照下来，月光照亮的地方，坐着一个胆怯的小家伙。在白足看来，他正在看整个大世界里最美丽的林鼠。他突然感到自己又害羞又胆怯。
+"你——你——你是谁？"他结结巴巴地问。
+"我是小巧玲珑小姐，"陌生人害羞地回答。
+就在那一刻，白足的心被某种东西填得满满的，好像要爆开了。那是爱。就在那一瞬间，他知道自己找到了整个大世界里最奇妙的东西——当然就是爱了。他知道自己不能没有小巧玲珑小姐就活下去。
+
+===Original===
+## XXVII Mr. and Mrs. Whitefoot / XXVII 白足先生和白足太太
+
+When all is said and all is done
+'Tis only love of two makes one.
+- Whitefoot
+
+Little Miss Dainty, the most beautiful and wonderful Wood Mouse in all the Great World, according to Whitefoot, was very shy and very timid. It took Whitefoot a long time to make her believe that he really couldn't live without her. At least, she pretended not to believe it. If the truth were known, little Miss Dainty felt just the same way about Whitefoot. But Whitefoot didn't know this, and I am afraid she teased him a great deal before she told him that she loved him just as he loved her.
+But at last little Miss Dainty shyly admitted that she loved Whitefoot just as much as he loved her and was willing to become Mrs. Whitefoot. Secretly she thought Whitefoot the most wonderful Wood Mouse in the Great World, but she didn't tell him so. The truth is, she made him feel as if she were doing him a great favor.
+As for Whitefoot, he was so happy that he actually tried to sing. Yes, sir, Whitefoot tried to sing, and he really did very well for a Mouse. He was ready and eager to do anything that Mrs. Whitefoot wanted to do. Together they scampered about in the moonlight, hunting for good things to eat, and poking their inquisitive little noses into every little place they could find. Whitefoot forgot that he had ever been sad and lonely. He raced about and did all sorts of funny things from pure joy, but he never once forgot to watch out for danger. In fact he was more watchful than ever, for now he was watching for Mrs. Whitefoot as well as for himself.
+At last Whitefoot rather timidly suggested that they should go see his fine home in a certain hollow stub. Mrs. Whitefoot insisted that they should go to her home. Whitefoot agreed on condition that she would afterwards visit his home. So together they went back to Mrs. Whitefoot's home. Whitefoot pretended that he liked it very much, but in his heart he thought his own home was very much better, and he felt quite sure that Mrs. Whitefoot would agree with him once she had seen it.
+But Mrs. Whitefoot was very well satisfied with her old home and not at all anxious to leave it. It was in an old hollow stump close to the ground. It was just such a place as Shadow the Weasel would be sure to visit should he happen along that way. It didn't seem at all safe to Whitefoot. In fact it worried him. Then, too, it was not in such a pleasant place as was his own home. Of course he didn't say this, but pretended to admire everything.
+Two days and nights they spent there. Then Whitefoot suggested that they should visit his home. "Of course, my dear, we will not have to live there unless you want to, but I want you to see it," said he.
+Mrs. Whitefoot didn't appear at all anxious to go. She began to make excuses for staying right where they were. You see, she had a great love for that old home. They were sitting just outside the doorway talking about the matter when Whitefoot caught a glimpse of a swiftly moving form not far off. It was Shadow the Weasel. Neither of them breathed. Shadow passed without looking in their direction. When he was out of sight, Mrs. Whitefoot shivered.
+"Let's go over to your home right away," she whispered. "I've never seen Shadow about here before, but now that he has been here once, he may come again."
+"We'll start at once," replied Whitefoot, and for once he was glad that Shadow the Weasel was about.
+
+===Chinese===
+## XXVII Mr. and Mrs. Whitefoot / XXVII 白足先生和白足太太
+
+> 当一切都说完了做完了，
+> 只有两个人的爱才能合为一体。
+> ——林鼠白足
+
+小巧玲珑小姐——在白足看来是整个大世界里最美丽最奇妙的林鼠——非常害羞，非常胆小。白足花了很长时间才让她相信他真的不能没有她就活下去。至少，她假装不相信。说实话，小巧玲珑小姐对白足也有同样的感觉。但白足不知道这一点，而且恐怕在告诉他她爱他就像他爱她一样之前，她捉弄了他好一阵子。
+但最后小巧玲珑小姐害羞地承认她爱白足就像白足爱她一样，而且愿意成为白足太太。她心里偷偷地认为白足是整个大世界里最奇妙的林鼠，但她没有告诉他。事实上，她让他觉得她是在给他一个天大的恩惠。
+至于白足，他快乐得居然试着唱歌了。是的，先生，白足试着唱歌，对一只老鼠来说确实唱得不错。他随时准备着、渴望着做白足太太想做的任何事。他们一起在月光下跑来跑去，寻找好吃的东西，把好奇的小鼻子伸进他们能找到的每一个小角落里。白足忘了自己曾经悲伤和孤独。他跑来跑去，纯粹因为快乐而做各种有趣的事情，但他一次也没有忘记提防危险。事实上，他比以前更加警惕了，因为他现在不仅要看护自己，还要看护白足太太。
+最后白足有点怯怯地提出去看看他在某个空心树桩里的漂亮房子。白足太太坚持要去她自己的家。白足同意了，条件是她之后要去看看他的家。于是他们一起回到了白足太太的家。白足假装非常喜欢这里，但他心里觉得自己的家要好得多，他确信白足太太看了以后一定会同意他的。
+但白足太太对自己的旧家非常满意，一点也不想离开。它在一个靠近地面的旧空心树桩里。正是黄鼠狼影子路过时一定会来拜访的那种地方。在白足看来一点也不安全。事实上这让他担心。而且，这里也不如他自己的家那么令人愉快。当然他没有说出来，只是假装什么都好。
+他们在那里待了两天两夜。然后白足提出去看看他的家。"当然，亲爱的，我们不一定要住在那里，如果你不想的话，但我想让你看看，"他说。
+白足太太看起来一点也不想走。她开始找借口就待在原来的地方。你知道，她非常热爱那个旧家。他们就坐在家门口聊这件事的时候，白足瞥见不远处有一个快速移动的身影。是黄鼠狼影子。他们俩都屏住了呼吸。影子没有朝他们的方向看就走了。等他走远了，白足太太打了个冷战。
+"我们赶快去你家吧，"她小声说。"我以前没在这里见过影子，但他既然来过一次了，可能还会再来。"
+"我们马上出发，"白足回答，这一次他很高兴黄鼠狼影子出现了。
+
+===Original===
+## XXVIII Mrs. Whitefoot Decides on a Home / XXVIII 白足太太决定选一个家
+
+When Mrs. Mouse makes up her mind
+Then Mr. Mouse best get behind.
+- Whitefoot
+
+Whitefoot the Wood Mouse was very proud of his home. He showed it as he led Mrs. Whitefoot there. He felt sure that she would say at once that that would be the place for them to live. You remember that it was high up in a tall, dead stub and had once been the home of Timmy the Flying Squirrel.
+"There, my dear, what do you think of that?" said Whitefoot proudly as they reached the little round doorway.
+Mrs. Whitefoot said nothing, but at once went inside. She was gone what seemed a long time to Whitefoot, anxiously waiting outside. You see, Mrs. Whitefoot is a very thorough small person, and she was examining the inside of that house from top to bottom. At last she appeared at the doorway.
+"Don't you think this is a splendid house?" asked Whitefoot rather timidly.
+"It is very good of its kind," replied Mrs. Whitefoot.
+Whitefoot's heart sank. He didn't like the tone in which Mrs. Whitefoot had said that.
+"Just what do you mean, my dear?" Whitefoot asked.
+"I mean," replied Mrs. Whitefoot, in a most decided way, "that it is a very good house for winter, but it won't do at all for summer. That is, it won't do for me. In the first place it is so high up that if we should have babies, I would worry all the time for fear the darlings would have a bad fall. Besides, I don't like an inside house for summer. I think, Whitefoot, we must look around and find a new home."
+As she spoke Mrs. Whitefoot was already starting down the stub. Whitefoot followed.
+"All right, my dear, all right," said he meekly. "You know best. This seems to me like a very fine home, but of course, if you don't like it we'll look for another."
+Mrs. Whitefoot said nothing, but led the way down the tree with Whitefoot meekly following. Then began a patient search all about. Mrs. Whitefoot appeared to know just what she wanted and turned up her nose at several places Whitefoot thought would make fine homes. She hardly glanced at a fine hollow log Whitefoot found. She merely poked her nose in at a splendid hole beneath the roots of an old stump. Whitefoot began to grow tired from running about and climbing stumps and trees and bushes.
+He stopped to rest and lost sight of Mrs. Whitefoot. A moment later he heard her calling excitedly. When he found her, she was up in a small tree, sitting on the edge of an old nest a few feet above the ground. It was a nest that had once belonged to Melody the Wood Thrush. Mrs. Whitefoot was sitting on the edge of it, and her bright eyes snapped with excitement and pleasure.
+"I've found it!" she cried. "I've found it! It is just what I have been looking for."
+"Found what?" Whitefoot asked. "I don't see anything but an old nest of Melody's."
+"I've found the home we've been looking for, stupid," retorted Mrs. Whitefoot.
+Still Whitefoot stared. "I don't see any house," said he.
+Mrs. Whitefoot stamped her feet impatiently. "Right here, stupid," said she. "This old nest will make us the finest and safest home that ever was. No one will ever think of looking for us here. We must get busy at once and fix it up."
+Even then Whitefoot didn't understand. Always he had lived either in a hole in the ground, or in a hollow stump or tree. How they were to live in that old nest he couldn't see at all.
+
+===Chinese===
+## XXVIII Mrs. Whitefoot Decides on a Home / XXVIII 白足太太决定选一个家
+
+> 当白足太太拿定主意，
+> 白足先生最好乖乖听话。
+> ——林鼠白足
+
+林鼠白足为自己的家感到非常自豪。他领着白足太太去的时候就展示给她看了。他确信她会立刻说这就是他们该住的地方。你还记得它在一个高高的枯树桩顶上，曾经是飞鼠提米的家。
+"亲爱的，你觉得怎么样？"当他们到达小圆门口的时候，白足自豪地问道。
+白足太太什么也没说，立刻走了进去。她去了好久好久，白足在外面焦急地等着。你知道，白足太太是一个非常仔细的小家伙，她从上到下检查了这座房子的里里外外。最后她出现在门口。
+"你不觉得这是一座很棒的房子吗？"白足有点怯怯地问。
+"就这类房子来说，它确实不错，"白足太太回答。
+白足的心沉了下去。他不喜欢白足太太说话的那种语气。
+"你到底是什么意思，亲爱的？"白足问。
+"我是说，"白足太太以非常果断的方式回答，"这是一座非常好的冬天的房子，但夏天根本不合适。也就是说，它不适合我。首先，它太高了，如果我们有了宝宝，我会一直担心他们会掉下来。而且，我不喜欢夏天住在房子里。我觉得，白足，我们必须到处找找，找一个新的家。"
+白足太太说着就开始往下爬。白足跟着。
+"好吧，亲爱的，好吧，"他顺从地说。"你最清楚。我觉得这是一个非常好的家，但当然，如果你不喜欢，我们就去找另一个。"
+白足太太什么也没说，领头下了树，白足乖乖地跟在后面。然后他们开始了耐心的搜索。白足太太似乎很清楚自己要什么，白足觉得好几个地方都能做很好的家，她都瞧不上。白足找到的一根好的空心木头她几乎看都没看。一个旧树桩根下有一个好洞，她只是把鼻子探进去看了看。白足跑来跑去、爬上爬下，已经开始累了。
+他停下来休息，和白足太太走散了。过了一会儿，他听到她兴奋地叫他。他找到她的时候，她正坐在离地几英尺高的一棵小树上，坐在一个旧鸟巢的边缘。那是啄木鸟旋律曾经住过的巢。白足太太坐在巢的边缘，明亮的眼睛里闪着兴奋和快乐的光芒。
+"我找到了！"她叫道。"我找到了！这正是我在找的东西。"
+"找到什么？"白足问。"我只看到旋律的一个旧巢。"
+"我找到了我们在找的家，笨蛋，"白足太太反驳道。
+白足还是瞪着眼睛。"我没看到什么房子，"他说。
+白足太太不耐烦地跺了跺脚。"就在这里，笨蛋，"她说。"这个旧巢会给我们一个有史以来最好最安全的家。没有人会想到在这里找我们。我们必须马上动手把它整理好。"
+即使到了这时，白足还是不明白。他一直住在地洞里，或者空心树桩或空心树干里。他完全看不出他们怎么能住在这个旧鸟巢里。
+
+===Original===
+## XXIX Making Over an Old House / XXIX 改造一座旧房子
+
+A home is always what you make it.
+With love there you will ne'er forsake it.
+- Whitefoot
+
+Whitefoot climbed up to the old nest of Melody the Wood Thrush over the edge of which little Mrs. Whitefoot was looking down at him. It took Whitefoot hardly a moment to get up there, for the nest was only a few feet above the ground in a young tree, and you know Whitefoot is a very good climber.
+He found Mrs. Whitefoot very much excited. She was delighted with that old nest and she showed it. For his part, Whitefoot couldn't see anything but a deserted old house of no use to anyone. To be sure, it had been a very good home in its time. It had been made of tiny twigs, stalks of old weeds, leaves, little fine roots and mud. It was still quite solid, and was firmly fixed in a crotch of the young tree. But Whitefoot couldn't see how it could be turned into a home for a Mouse. He said as much.
+Little Mrs. Whitefoot became more excited than ever. "You dear old stupid," said she, "whatever is the matter with you? Don't you see that all we need do is to put a roof on, make an entrance on the under side, and make a soft comfortable bed inside to make it a delightful home?"
+"I don't see why we don't make a new home altogether," protested Whitefoot. "It seems to me that hollow stub of mine is ever so much better than this. That has good solid walls, and we won't have to do a thing to it."
+"I told you once before that it doesn't suit me for summer," replied little Mrs. Whitefoot rather sharply, because she was beginning to lose patience. "It will be all right for winter, but winter is a long way off. It may suit you for summer, but it doesn't suit me, and this place does. So this is where we are going to live."
+"Certainly, my dear. Certainly," replied Whitefoot very meekly. "If you want to live here, here we will live. But I must confess it isn't clear to me yet how we are going to make a decent home out of this old nest."
+"Don't you worry about that," replied Mrs. Whitefoot. "You can get the material, and I'll attend to the rest. Let us waste no time about it. I am anxious to get our home finished and to feel a little bit settled. I have already planned just what has got to be done and how we will do it. Now you go look for some nice soft, dry weed stalks and strips of soft bark, and moss and any other soft, tough material that you can find. Just get busy and don't stop to talk."
+Of course Whitefoot did as he was told. He ran down to the ground and began to hunt for the things Mrs. Whitefoot wanted. He was very particular about it. He still didn't think much of her idea of making over that old home of Melody's, but if she would do it, he meant that she should have the very best of materials to do it with.
+So back and forth from the ground to the old nest in the tree Whitefoot hurried, and presently there was quite a pile of weed stalks and soft grass and strips of bark in the old nest. Mrs. Whitefoot joined Whitefoot in hunting for just the right things, but she spent more time in arranging the material. Over that old nest she made a fine high roof. Down through the lower side she cut a little round doorway just big enough for them to pass through. Unless you happened to be underneath looking up, you never would have guessed there was an entrance at all. Inside was a snug, round room, and in this she made the softest and most comfortable of beds. As it began to look more and more like a home, Whitefoot himself became as excited and eager as Mrs. Whitefoot had been from the beginning. "It certainly is going to be a fine home," said Whitefoot.
+"Didn't I tell you it would be?" retorted Mrs. Whitefoot.
+
+===Chinese===
+## XXIX Making Over an Old House / XXIX 改造一座旧房子
+
+> 家永远是你建造的样子。
+> 有爱在那里，你永远不会抛弃它。
+> ——林鼠白足
+
+白足爬上了啄木鸟旋律的旧巢，小巧的白足太太正从巢的边缘俯视着他。白足爬上去几乎没花什么时间，因为鸟巢就在一棵小树上离地几英尺的地方，你知道白足是一个很好的爬树能手。
+他发现白足太太非常兴奋。她对那个旧巢非常满意，而且展示给了他看。在白足看来，他只看到一座被遗弃的旧房子，谁也用不了。当然，它曾经是一个非常好的家。它是用细小的树枝、旧杂草的茎、树叶、细小的根须和泥土做的。它仍然很结实，牢牢地卡在小树的树杈里。但白足看不出怎么能把它改造成一个老鼠的家。他把这说了出来。
+白足太太变得更加兴奋了。"你这个亲爱的老笨蛋，"她说，"你怎么回事？你没看出来我们只需要加个屋顶，在底下开个入口，在里面铺一张柔软舒适的床，就能变成一个可爱的家了吗？"
+"我看不出我们为什么不干脆造一个新家，"白足抗议道。"我觉得我的那个空心树桩比这个好多了。它有结实的墙壁，什么都不用做。"
+"我早就告诉过你它不适合夏天住，"白足太太有点尖锐地回答，因为她开始失去耐心了。"冬天住没问题，但冬天还很远。它也许适合你夏天住，但不适合我，而这个地方适合。所以这就是我们要住的地方。"
+"当然，亲爱的。当然，"白足非常顺从地回答。"如果你想住在这里，我们就住在这里。但我必须承认，我还是不明白我们怎么能把这个旧巢改造成一个像样的家。"
+"你不用担心那个，"白足太太回答。"你去弄材料，剩下的我来管。我们别浪费时间了。我想赶快把我们的家弄好，安顿下来。我已经计划好了要做什么和怎么做。现在你去找一些又软又干的草茎、柔软的树皮条、苔藓，还有你能找到的其他柔软又结实的东西。赶快动手，别停下来说话。"
+白足当然照她说的做了。他跑到地上，开始找白足太太要的东西。他非常仔细。他仍然不太赞成她改造旋律旧家的主意，但如果她要做，他要确保她用最好的材料。
+于是白足在地面和树上的旧巢之间来回跑，不一会儿旧巢里就堆了一堆草茎、柔软的草和树皮条。白足太太和白足一起找合适的东西，但她花更多时间在整理材料上。她在旧巢上面做了一个漂亮的高屋顶。在底下那一侧，她开了一个刚好够他们通过的小圆洞。除非你碰巧在下面往上看，否则你永远猜不到那里有个入口。里面是一个舒适的圆形房间，她在里面做了最柔软最舒适的床。当它越来越像一个家的时候，白足自己也变得和白足太太一开始一样兴奋和急切。"这一定会是一个非常好的家，"白足说。
+"我不是告诉过你会是这样的吗？"白足太太反驳道。
+
+===Original===
+## XXX The Whitefoots Enjoy Their New Home / XXX 白足一家享受他们的新家
+
+No home is ever mean or poor
+Where love awaits you at the door.
+- Whitefoot
+
+"There," said Mrs. Whitefoot, as she worked a strip of white birch bark into the roof of the new home she and Whitefoot had been building out of the old home of Melody the Wood Thrush, "this finishes the roof. I don't think any water will get through it even in the hardest rain."
+"It is wonderful," declared Whitefoot admiringly. "Wherever did you learn to build such a house as this?"
+"From my mother," replied Mrs. Whitefoot. "I was born in just such a home. It makes the finest kind of a home for Wood Mouse babies."
+"You don't think there is danger that the wind will blow it down, do you?" ventured Whitefoot.
+"Of course I don't," retorted little Mrs. Whitefoot scornfully. "Hasn't this old nest remained right where it is for over a year? Do you suppose that if I had thought there was the least bit of danger that it would blow down, I would have used it? Do credit me with a little sense, my dear."
+"Yes'm, I do," replied Whitefoot meekly. "You are the most sensible person in all the Great World. I wasn't finding fault. You see, I have always lived in a hole in the ground or a hollow stump, or a hole in a tree, and I have not yet become used to a home that moves about and rocks as this one does when the wind blows. But if you say it is all right, why of course it is all right. Probably I will get used to it after awhile."
+Whitefoot did get used to it. After living in it for a few days, it no longer seemed strange, and he no longer minded its swaying when the wind blew. The fact is, he rather enjoyed it. So Whitefoot and Mrs. Whitefoot settled down to enjoy their new home. Now and then they added a bit to it here and there.
+Somehow Whitefoot felt unusually safe, safer than he had ever felt in any of his other homes. You see, he had seen several feathered folk alight close to it and not give it a second look. He knew that they had seen that home, but had mistaken it for what it had once been, the deserted home of one of their own number.
+Whitefoot had chuckled. He had chuckled long and heartily. "If they make that mistake," said he to himself, "everybody else is likely to make it. That home of ours is right in plain sight, yet I do believe it is safer than the best hidden home I ever had before. Shadow the Weasel never will think of climbing up this little tree to look at an old nest, and Shadow is the one I am most afraid of."
+It was only a day or two later that Buster Bear happened along that way. Now Buster is very fond of tender Wood Mouse. More than once Whitefoot had had a narrow escape from Buster's big claws as they tore open an old stump or dug into the ground after him. He saw Buster glance up at the new home without the slightest interest in those shrewd little eyes of his. Then Buster shuffled on to roll over an old log and lick up the ants he found under it. Again Whitefoot chuckled. "Yes, sir," said he. "It is the safest home I've ever had."
+So Whitefoot and little Mrs. Whitefoot were very happy in the home which they had built, and for once in his life Whitefoot did very little worrying. Life seemed more beautiful than it had ever been before. And he almost forgot that there was such a thing as a hungry enemy.
+
+===Chinese===
+## XXX The Whitefoots Enjoy Their New Home / XXX 白足一家享受他们的新家
+
+> 没有家是卑鄙或贫穷的，
+> 如果有爱在门口等候。
+> ——林鼠白足
+
+"好了，"白足太太一边把一条白桦树皮编进她和白足一起用啄木鸟旋律的旧巢建造的新家的屋顶里，一边说，"屋顶完成了。我觉得即使下最大的雨，水也渗不进来。"
+"太棒了，"白足赞赏地说。"你是在哪里学会造这样的房子的？"
+"从我妈妈那里学的，"白足太太回答。"我就出生在这样一个家里。这是给林鼠宝宝最好的家。"
+"你不担心风会把它吹倒吧？"白足试探着问。
+"当然不担心，"小巧的白足太太轻蔑地反驳。"这个旧巢不是已经在原来的地方待了一年多了吗？你真的以为如果我觉得它有一点点被吹倒的危险，我还会用它吗？你对我有点信心好不好，亲爱的。"
+"是的，夫人，我有信心，"白足顺从地回答。"你是整个大世界里最明智的人。我不是在挑毛病。你知道，我一直住在地洞里、空心树桩里或者树洞里，我还不习惯一个在风中会摇晃移动的家。但如果你说没问题，那当然没问题了。也许过一阵子我就会习惯的。"
+白足确实习惯了。住了几天以后，它看起来不再陌生了，他也不再介意风把它吹得摇晃了。事实上，他反而有点喜欢这样了。于是白足和白足太太安顿下来享受他们的新家。他们时不时地在这里那里添上一些东西。
+白足不知怎的感到特别安全，比他住过的任何其他家都安全。你知道，他看到好几只长翅膀的家伙落在附近，看都没多看一眼。他知道他们看到了那个家，但把它当成了它曾经的样子——他们同类中的某一个被遗弃的家。
+白足咯咯地笑了。他笑得又长又开心。"如果他们搞错了，"他自言自语，"其他人很可能也会搞错。我们的家就在明处，但我真的相信它比我以前隐藏得最好的家还要安全。黄鼠狼影子绝不会想到爬上这棵小树来看一个旧巢，而影子是我最害怕的家伙。"
+就一两天以后，巴斯特熊碰巧路过那里。巴斯特熊非常喜欢嫩嫩的林鼠肉。白足不止一次死里逃生，巴斯特的大爪子撕开老树桩或者在地上追他的时候。他看到巴斯特抬头看了一眼新家，精明的小眼睛里没有丝毫兴趣。然后巴斯特慢悠悠地走过去，翻倒一根旧木头，舔他发现的蚂蚁。白足又咯咯笑了。"是的，先生，"他说。"这是我住过的最安全的家。"
+就这样，白足和小巧的白足太太在他们建造的家里非常快乐，白足有生以来第一次几乎不怎么担心了。生活似乎比以前任何时候都要美好。他几乎忘了世上还有饥饿的敌人这种东西。
+
+===Original===
+## XXXI Whitefoot Is Hurt / XXXI 林鼠白足受伤了
+
+The hurts that hardest are to bear
+Come from those for whom we care.
+- Whitefoot
+
+Whitefoot was hurt. Yes, sir, Whitefoot was hurt. He was very much hurt. It wasn't a bodily hurt; it was an inside hurt. It was a hurt that made his heart ache. And to make it worse, he couldn't understand it at all. One evening he had been met at the little round doorway by little Mrs. Whitefoot.
+"You can't come in," said she.
+"Why can't I?" demanded Whitefoot, in the greatest surprise.
+"Never mind why. You can't, and that is all there is to it," replied Mrs. Whitefoot.
+"You mean I can't ever come in any more?" asked Whitefoot.
+"I don't know about that," replied Mrs. Whitefoot, "but you can't come in now, nor for some time. I think the best thing you can do is to go back to your old home in the hollow stub."
+Whitefoot stared at little Mrs. Whitefoot quite as if he thought she had gone crazy. Then he lost his temper. "I guess I'll come in if I want to," said he. "This home is quite as much my home as it is yours. You have no right to keep me out of it. Just you get out of my way."
+But little Mrs. Whitefoot didn't get out of his way, and do what he would, Whitefoot couldn't get in. You see she quite filled that little round doorway. Finally, he had to give up trying. Three times he came back and each time he found little Mrs. Whitefoot in the doorway. And each time she drove him away. Finally, for lack of any other place to go to, he returned to his old home in the old stub. Once he had thought this the finest home possible, but now somehow it didn't suit him at all. The truth is he missed little Mrs. Whitefoot, and so what had once been a home was now only a place in which to hide and sleep.
+Whitefoot's anger did not last long. It was replaced by that hurt feeling. He felt that he must have done something little Mrs. Whitefoot did not like, but though he thought and thought he couldn't remember a single thing. Several times he went back to see if Mrs. Whitefoot felt any differently, but found she didn't. Finally she told him rather sharply to go away and stay away. After that Whitefoot didn't venture over to the new home. He would sometimes sit a short distance away and gaze at it longingly. All the joy had gone out of the beautiful springtime for him. He was quite as unhappy as he had been before he met little Mrs. Whitefoot. You see, he was even more lonely than he had been then. And added to this loneliness was that hurt feeling, which made it ever and ever so much worse. It was very hard to bear.
+"If I could understand it, it wouldn't be so bad," he kept saying over and over again to himself, "but I don't understand it. I don't understand why Mrs. Whitefoot doesn't love me any more."
+
+===Chinese===
+## XXXI Whitefoot Is Hurt / XXXI 林鼠白足受伤了
+
+> 最难承受的伤害
+> 来自我们在乎的人。
+> ——林鼠白足
+
+白足受伤了。是的，先生，白足受伤了。他伤得很重。那不是身体上的伤；是内心的伤。是一种让他的心痛的伤。更糟糕的是，他完全不明白这是怎么回事。一天晚上，他在小圆门口被白足太太拦住了。
+"你不能进来，"她说。
+"为什么不能？"白足非常惊讶地问。
+"别管为什么。你就是不能，就是这样，"白足太太回答。
+"你的意思是我再也不能进来了？"白足问。
+"那倒不一定，"白足太太回答，"但你现在不能进来，一段时间内也不行。我觉得你能做的最好的事就是回到你在空心树桩里的旧家去。"
+白足瞪着白足太太，好像觉得她疯了。然后他发了脾气。"我想进来就会进来的，"他说。"这个家是我的家，和你的一样。你没有权利把我关在外面。你给我让开。"
+但白足太太没有让开，无论他怎么做，白足就是进不去。你知道她完全堵住了那个小圆门。最后他不得不放弃了。他三次回来，每次都发现白足太太堵在门口。每次都把他赶走。最后因为没有别的地方可去，他回到了他在旧树桩里的旧家。他曾以为这是最好的家，但现在不知怎的它一点也不适合他了。事实上他想念白足太太，所以曾经是家的地方现在只是一个藏身和睡觉的地方。
+白足的愤怒没有持续多久。取而代之的是那种受伤的感觉。他觉得他一定是做了什么白足太太不喜欢的事，但无论怎么想他都想不起来。好几次他回去看看白足太太是不是改变了想法，但发现她没有。最后她相当严厉地叫他走开别再来了。从那以后白足不敢再去新家了。他有时会坐在不远处，渴望地凝望着它。美丽的春天对他来说已经没有了快乐。他和遇到白足太太之前一样不快乐。你要知道，他甚至比那时更孤独了。再加上这种受伤的感觉，让一切变得更加糟糕。实在难以承受。
+"如果我能弄明白就不会这么难受了，"他一遍又一遍地对自己说，"但我弄不明白。我不明白白足太太为什么不再爱我了。"
+
+===Original===
+## XXXII The Surprise / XXXII 惊喜
+
+Surprises sometimes are so great
+You're tempted to believe in fate.
+- Whitefoot
+
+One never-to-be forgotten evening Whitefoot met Mrs. Whitefoot and she invited him to come back to their home. Of course Whitefoot was delighted.
+"Sh-h-h," said little Mrs. Whitefoot, as Whitefoot entered the snug little room of the house they had built in the old nest of Melody the Wood Thrush. Whitefoot hesitated. In the first place, it was dark in there. In the second place, he had the feeling that somehow that little bedroom seemed crowded. It hadn't been that way the last time he was there. Mrs. Whitefoot was right in front of him, and she seemed very much excited about something.
+Presently she crowded to one side. "Come here and look," said she.
+Whitefoot looked. In the middle of a soft bed of moss was a squirming mass of legs and funny little heads. At first that was all Whitefoot could make out.
+"Don't you think this is the most wonderful surprise that ever was?" whispered little Mrs. Whitefoot. "Aren't they darlings? Aren't you proud of them?"
+By this time Whitefoot had made out that that squirming mass of legs and heads was composed of baby Mice. He counted them. There were four. "Whose are they, and what are they doing here?" Whitefoot asked in a queer voice.
+"Why, you old stupid, they are yours-yours and mine," declared little Mrs. Whitefoot. "Did you ever, ever see such beautiful babies? Now I guess you understand why I kept you away from here."
+Whitefoot shook his head. "No," said he, "I don't understand at all. I don't see yet what you drove me away for."
+"Why, you blessed old dear, there wasn't room for you when those babies came; I had to have all the room there was. It wouldn't have done to have had you running in and out and disturbing them when they were so tiny. I had to be alone with them, and that is why I made you go off and live by yourself. I am so proud of them, I don't know what to do. Aren't you proud, Whitefoot? Aren't you the proudest Wood Mouse in all the Green Forest?"
+Of course Whitefoot should have promptly said that he was, but the truth is, Whitefoot wasn't proud at all. You see, he was so surprised that he hadn't yet had time to feel that they were really his. In fact, just then he felt a wee bit jealous of them. It came over him that they would take all the time and attention of little Mrs. Whitefoot. So Whitefoot didn't answer that question. He simply sat and stared at those four squirming babies.
+Finally little Mrs. Whitefoot gently pushed him out and followed him. "Of course," said she, "there isn't room for you to stay here now. You will have to sleep in your old home because there isn't room in here for both of us and the babies too."
+Whitefoot's heart sank. He had thought that he was to stay and that everything would be just as it had been before. "Can't I come over here any more?" he asked rather timidly.
+"What a foolish question!" cried little Mrs. Whitefoot. "Of course you can. You will have to help take care of these babies. Just as soon as they are big enough, you will have to help teach them how to hunt for food and how to watch out for danger, and all the things that a wise Wood Mouse knows. Why, they couldn't get along without you. Neither could I," she added softly.
+At that Whitefoot felt better. And suddenly there was a queer swelling in his heart. It was the beginning of pride, pride in those wonderful babies.
+"You have given me the best surprise that ever was, my dear," said Whitefoot softly. "Now I think I will go and look for some supper."
+So now we will leave Whitefoot and his family. You see there are two very lively little people of the Green Forest who demand attention and insist on having it. They are Buster Bear's Twins, and this is to be the title of the next book.
+
+===Chinese===
+## XXXII The Surprise / XXXII 惊喜
+
+> 有时候惊喜如此之大，
+> 让你忍不住相信命运。
+> ——林鼠白足
+
+一个永生难忘的夜晚，白足遇到了白足太太，她邀请他回到他们的家。白足当然很高兴。
+"嘘——"当白足走进他们在啄木鸟旋律旧巢里建造的房子的温暖小房间时，白足太太轻声说。白足犹豫了。首先，里面很暗。其次，他有一种感觉，不知怎的那个小卧室好像很拥挤。他上次来的时候不是这样的。白足太太就站在他面前，她似乎对什么事情非常兴奋。
+过了一会儿，她挪到了一边。"过来看看，"她说。
+白足看了看。在一张柔软的苔藓床中间，有一团蠕动着的小腿和搞笑的小脑袋。一开始白足只看到这些。
+"你不觉得这是有史以来最了不起的惊喜吗？"白足太太小声说。"他们是不是很可爱？你是不是为他们感到骄傲？"
+到了这时白足才看出来那团蠕动着的小腿和小脑袋是小老鼠宝宝。他数了数。有四只。"他们是谁的？他们在这里做什么？"白足用一种奇怪的声音问。
+"哎呀，你这个老笨蛋，他们是你的——你和我的，"白足太太宣布。"你见过这么漂亮的宝宝吗？现在你大概明白为什么我把你赶出去了吧。"
+白足摇了摇头。"不，"他说，"我一点也不明白。我还是不明白你为什么要赶我走。"
+"哎呀，你这个亲爱的老宝贝，那些宝宝来的时候没地方给你待了；我需要所有的空间。他们在那么小的时候，不能让你跑进跑出打扰他们。我必须和他们单独在一起，这就是为什么我让你自己去住。我太为他们骄傲了，简直不知道该怎么办。你不骄傲吗，白足？你不是整个绿森林里最骄傲的林鼠吗？"
+白足本应该立刻说他是的，但事实上白足一点也不骄傲。你要知道，他太惊讶了，还没有来得及感受到他们真的是他的。事实上，那一刻他还有点嫉妒他们。他想到他们会占用白足太太所有的时间和注意力。所以白足没有回答那个问题。他就那么坐着，盯着那四个蠕动着的小宝宝。
+最后白足太太轻轻地把他推了出去，自己也跟了出来。"当然，"她说，"现在没有地方让你待在这里了。你得睡在你自己的旧家里，因为这里没有地方容纳我们俩加上宝宝们了。"
+白足的心沉了下去。他原以为他会留下来，一切都会和以前一样。"我不能到这边来了吗？"他有点怯怯地问。
+"多傻的问题啊！"白足太太叫道。"你当然可以。你还得帮忙照顾这些宝宝呢。等他们长大一点，你就要帮忙教他们怎么找吃的，怎么提防危险，以及一只聪明的林鼠知道的所有事情。他们不能没有你。我也不能，"她柔声补充道。
+听到这些，白足觉得好受多了。突然一种奇怪的膨胀感在他心里升起。那是骄傲的开始，对那些了不起的宝宝的骄傲。
+"你给了我有史以来最好的惊喜，亲爱的，"白足温柔地说。"现在我想去找点晚餐了。"
+现在我们就要离开白足和他的家人了。你知道绿森林里有两个非常活泼的小家伙，他们需要关注，而且坚持要得到关注。他们是巴斯特熊的双胞胎，这就是下一本书的书名。
 
 ## Buster Bear's Twins / 巴斯特熊的双胞胎
 
@@ -2365,2116 +4478,3 @@ Billy Mink says that these cubs have received attention enough and that there ar
 终于，拳拳的惩罚结束了。熊妈妈好好训了他一顿，说希望这会成为他永远不会忘记的教训。"是的，妈妈，会的，"他非常温顺地回答，他知道这确实会。然后他重新回到了原来的位置，只不过现在他不再跟在熊妈妈脚后跟后面，而是让汪汪去做，他跟在汪汪后面。虽然汪汪没有察觉，但他更喜欢这样。
 于是巴斯特熊的双胞胎长大了又长大，直到大家都说他们是绿森林里见过的最好的年轻熊。
 比利水貂说这些熊崽已经受到够多的关注了，应该考虑考虑别人了。也许比利是对的，虽然我猜他想的是自己。不管怎样，绿森林系列到此结束，下一本书将是笑池系列的第一本。书名将是《比利水貂》。
-
-## Dedication / 献词
-
-===Original===
-To the most beautiful of our four-footed friends in the green forest with the hope that this little volume may in some degree aid in the protection of the innocent and helpless
-
-===Chinese===
-献给我们绿森林中最美丽的四足朋友们，希望这本小书能在一定程度上，帮助保护那些天真无邪的无助小生灵。
-
-## Lightfoot the Deer / 白尾鹿轻足
-
-## I Peter Rabbit Meets Lightfoot / 彼得兔遇见轻足
-
-===Original===
-Peter Rabbit was on his way back from the pond of Paddy the Beaver deep in the Green Forest. He had just seen Mr. and Mrs. Quack start toward the Big River for a brief visit before leaving on their long, difficult journey to the faraway Southland. Farewells are always rather sad, and this particular farewell had left Peter with a lump in his throat — a queer, choky feeling.
-"If I were sure that they would return next spring, it wouldn't be so bad," he muttered. "It's those terrible guns. I know what it is to have to watch out for them. Farmer Brown's boy used to hunt me with one of them, but he doesn't any more. But even when he did hunt me it wasn't anything like what the Ducks have to go through. If I kept my eyes and ears open, I could tell when a hunter was coming and could hide in a hole if I wanted to. I never had to worry about my meals. But with the Ducks it is a thousand times worse. They've got to eat while making that long journey, and they can eat only where there is the right kind of food. Hunters with terrible guns know where those places are and hide there until the Ducks come, and the Ducks have no way of knowing whether the hunters are waiting for them or not. That isn't hunting. It's — it's —"
-"Well, what is it? What are you talking to yourself about, Peter Rabbit?"
-Peter looked up with a start to find the soft, beautiful eyes of Lightfoot the Deer gazing down at him over the top of a little hemlock tree.
-"It's awful," declared Peter. "It's worse than unfair. It doesn't give them any chance at all."
-"I suppose it must be so if you say so," replied Lightfoot, "but you might tell me what all this awfulness is about."
-===Chinese===
-彼得兔正从绿森林深处海狸帕迪的池塘往回走。他刚刚看到鸭先生和鸭太太朝大河出发，去做一次短暂的拜访，然后就要踏上前往遥远南方的漫长艰难旅程了。告别总是让人伤感的，这次告别尤其让彼得心里堵得慌——一种说不出的、憋闷的感觉。
-
-"要是我能确定他们明年春天会回来，那还好些，"他嘀咕道，"都怪那些可怕的枪。我最知道躲避它们是什么滋味了。布朗农夫的男孩以前用枪追过我，不过现在不了。可就算他追我，那也远比不上鸭子们要经历的一切。只要我眼观六路、耳听八方，就能发现猎人来了，然后躲进洞里。我从来不用担心吃饭的问题。可鸭子们的情况要糟糕一千倍。他们在漫长的旅途中必须吃东西，而且只能在有合适食物的地方吃。拿着可怕枪支的猎人知道那些地方在哪里，就藏在那里等鸭子们来。鸭子们根本没法知道猎人是不是在等着他们。那根本不是打猎，那是——那是——"
-
-"那是什么？你在自言自语些什么呢，彼得兔？"
-
-彼得猛地抬起头，发现白尾鹿轻足温柔美丽的眼睛正从一棵小铁杉树顶上望着他。
-
-"太可怕了，"彼得说，"简直比不公平还要可怕。他们一点机会都没有。"
-
-"你说是这样，那一定是这样了，"轻足回答道，"不过你能不能告诉我，这些可怕的事情到底是怎么回事？"
-
-===Original===
-Peter grinned. Then he began at the beginning and told Lightfoot all about Mr. and Mrs. Quack and the many dangers they must face on their long journey to the faraway Southland and back again in the spring, all because of the heartless hunters with terrible guns. Lightfoot listened and his great soft eyes were filled with pity for the Quack family.
-"I hope they will get through all right," said he, "and I hope they will get back in the spring. It is bad enough to be hunted by men at one time of the year, as no one knows better than I do, but to be hunted in the spring as well as in the fall is more than twice as bad. Men are strange creatures. I do not understand them at all. None of the people of the Green Forest would think of doing such terrible things. I suppose it is quite right to hunt others in order to get enough to eat, though I am thankful to say that I never have had to do that, but to hunt others just for the fun of hunting is something I cannot understand at all. And yet that is what men seem to do it for. I guess the trouble is they never have been hunted themselves and don't know how it feels. Sometimes I think I'll hunt one some day just to teach him a lesson. What are you laughing at, Peter?"
-"At the idea of you hunting a man," replied Peter. "Your heart is all right, Lightfoot, but you are too timid and gentle to frighten anyone. Big as you are I wouldn't fear you."
-With a single swift bound Lightfoot sprang out in front of Peter. He stamped his sharp hoofs, lowered his handsome head until the sharp points of his antlers, which people call horns, pointed straight at Peter, lifted the hair along the back of his neck, and made a motion as if to plunge at him. His eyes, which Peter had always thought so soft and gentle, seemed to flash fire.
-"Oh!" cried Peter in a faint, frightened-sounding voice and leaped to one side before it entered his foolish little head that Lightfoot was just pretending.
-Lightfoot chuckled. "Did you say I couldn't frighten anyone?" he demanded.
-"I — I didn't know you could look so terribly fierce," stammered Peter. "Those antlers look really dangerous when you point them that way. Why — why — what is that hanging to them? It looks like bits of old fur. Have you been tearing somebody's coat, Lightfoot?" Peter's eyes were wide with wonder and suspicion.
-===Chinese===
-彼得咧嘴笑了。然后他从头讲起，把鸭先生和鸭太太的故事全都告诉了轻足——他们在前往遥远南方的漫长旅途中要面对多少危险，春天回来时也是如此，而这一切都是因为那些拿着可怕枪支的冷酷猎人。轻足静静地听着，他那双温柔的大眼睛里充满了对鸭子一家的同情。
-
-"我希望他们能平安到达，"他说，"我也希望他们春天能回来。一年中有一个时期被猎人追猎已经够糟糕了，没有人比我更清楚这一点。可是春天和秋天都要被追猎，那就糟糕两倍都不止了。人类真是奇怪的生物。我完全搞不懂他们。绿森林里的居民们谁都不会做出这样可怕的事。为了填饱肚子去猎杀别人，我觉得倒也情有可原——谢天谢地我从来没有这样做过——可是为了猎杀的乐趣去猎杀别人，这是我完全无法理解的。但人类看起来就是这么做的。我猜问题在于他们自己从来没有被猎杀过，不知道那是什么感觉。有时候我想，总有一天我要去追猎一个人，给他一个教训。你在笑什么，彼得？"
-
-"笑你去追猎人这个想法，"彼得回答，"你的心肠是好的，轻足，可你太胆小温和了，吓不了任何人。就算你个头那么大，我也不怕你。"
-
-轻足猛地一下跳到彼得前面。他用力跺着尖尖的蹄子，低下漂亮的头，直到鹿角——人们管那叫"角"——的尖端直直地指向彼得，还竖起脖子后面的毛，做出要朝他冲去的动作。他的眼睛——彼得一直觉得那么温柔柔和的眼睛——似乎在冒火。
-
-"哦！"彼得用虚弱的、带着恐惧的声音叫了一声，跳到一边，半天才反应过来轻足只是在假装。
-
-轻足轻声笑了。"你刚说我吓不了任何人？"他问道。
-
-"我——我不知道你还能变得这么可怕，"彼得结结巴巴地说，"你那样用角指着人的时候，看起来真的很危险。那——那——那上面挂着的是什么？看起来像破旧的皮毛。轻足，你是不是撕了谁的外套？"彼得的眼睛瞪得大大的，又好奇又怀疑。
-
-## II Lightfoot's New Antlers / 轻足的新鹿角
-
-===Original===
-Peter Rabbit was puzzled. He stared at Lightfoot the Deer a wee bit suspiciously. "Have you been tearing somebody's coat?" he asked again. He didn't like to think it of Lightfoot, whom he always had believed quite as gentle, harmless, and timid as himself. But what else could he think?
-Lightfoot slowly shook his head. "No," said he, "I haven't torn anybody's coat."
-"Then what are those rags hanging on your antlers?" demanded Peter.
-Lightfoot chuckled. "They are what is left of the coverings of my new antlers," he explained.
-"What's that? What do you mean by new antlers?" Peter was sitting up very straight, with his eyes fixed on Lightfoot's antlers as though he never had seen them before.
-"Just what I said," retorted Lightfoot. "What do you think of them? I think they are the finest antlers I've ever had. When I get the rest of those rags off, they will be as handsome a set as ever was grown in the Green Forest."
-Lightfoot rubbed his antlers against the trunk of a tree till some of the rags hanging to them dropped off.
-Peter blinked very hard. He was trying to understand and he couldn't. Finally he said so.
-===Chinese===
-
-## II Lightfoot's New Antlers / 轻足的新鹿角
-
-彼得兔满心困惑。他有点怀疑地盯着白尾鹿轻足。"你是不是撕了谁的外套？"他又问了一遍。他不想这样想轻足——他一直觉得轻足和自己一样温和、无害、胆小。可他还能怎么想呢？
-
-轻足慢慢摇了摇头。"没有，"他说，"我没有撕任何人的外套。"
-
-"那你鹿角上挂着的那些破布是什么？"彼得追问道。
-
-轻足轻声笑了。"那是我新鹿角外面那层保护罩的残留物，"他解释道。
-
-"什么？你说的新鹿角是什么意思？"彼得坐得直直的，眼睛一眨不眨地盯着轻足的鹿角，好像从来没有见过似的。
-
-"就是我说的意思，"轻足回答，"你觉得它们怎么样？我觉得它们是我有过的最好的鹿角。等我把那些破布都弄掉了，它们就会是绿森林里长过的最漂亮的一对鹿角了。"
-
-轻足把鹿角在树干上蹭来蹭去，直到上面挂着的一些破布掉了下来。
-
-彼得使劲眨了眨眼。他想弄明白，可就是弄不明白。最后他干脆说了出来。
-
-===Original===
-"What kind of a story are you trying to fill me up with?" he demanded indignantly. "Do you mean to tell me that those are not the antlers that you have had as long as I've known you? How can anything hard like those antlers grow? And if those are new ones, where are the old ones? Show me the old ones, and perhaps I'll believe that these are new ones. The idea of trying to make me believe that antlers grow just like plants! I've seen Bossy the Cow all summer and I know she has got the same horns she had last summer. New antlers indeed!"
-"You are quite right, Peter, quite right about Bossy the Cow. She never has new horns, but that isn't any reason why I shouldn't have new antlers, is it?" replied Lightfoot patiently. "Her horns are quite different from my antlers. I have a new pair every year. You haven't seen me all summer, have you, Peter?"
-"No, I don't remember that I have," replied Peter, trying very hard to remember when he had last seen Lightfoot.
-"I *know* you haven't," retorted Lightfoot. "I know it because I have been hiding in a place you never visit."
-"What have you been hiding for?" demanded Peter.
-"For my new antlers to grow," replied Lightfoot. "When my new antlers are growing, I want to be away by myself. I don't like to be seen without them or with halfgrown ones. Besides, I am very uncomfortable while the new antlers are growing and I want to be alone."
-Lightfoot spoke as if he really meant every word he said, but still Peter couldn't, he just *couldn't* believe that those wonderful great antlers had grown out of Lightfoot's head in a single summer. "Where did you leave your old ones and when did they come off?" he asked, and there was doubt in the very tone of his voice.
-"They dropped off last spring, but I don't remember just where," replied Lightfoot. "I was too glad to be rid of them to notice where they dropped. You see they were loose and uncomfortable, and I hadn't any more use for them because I knew that my new ones would be bigger and better. I've got one more point on each than I had last year." Lightfoot began once more to rub his antlers against the tree to get off the queer rags hanging to them and to polish the points. Peter watched in silence for a few minutes. Then, all his suspicions returning, he said:
-"But you haven't told me anything about those rags hanging to your antlers."
-"And you haven't believed what I have already told you," retorted Lightfoot. "I don't like telling things to people who won't believe me."
-===Chinese===
-"你在编什么故事来糊弄我？"他气呼呼地说，"你是要告诉我这些不是你从我认识你以来就一直有的鹿角吗？像鹿角这么硬的东西怎么可能长出来呢？如果这些是新的，那旧的在哪儿？把旧的拿给我看看，也许我就会相信这些是新的了。居然想让我相信鹿角像植物一样长出来！我一整个夏天都见过奶牛波西，我知道她的角跟去年夏天一模一样。还说新鹿角呢！"
-
-"你说得很对，彼得，关于奶牛波西你说得很对。她从来没有新角，但这并不意味着我就不能有新鹿角，对吧？"轻足耐心地回答，"她的角和我的鹿角完全不同。我每年换一对新的。整个夏天你都没有见过我，对吧，彼得？"
-
-"没有，我想不起来见过你，"彼得回答，使劲回忆上次见到轻足是什么时候。
-
-"我*知道*你没有见过我，"轻足回答说，"我知道，因为我一直躲在一个你从不去的地方。"
-
-"你躲起来干什么？"彼得追问。
-
-"让我的新鹿角长出来，"轻足回答，"新鹿角在长的时候，我想一个人待着。我不喜欢被人看到没有鹿角或者鹿角只长了一半的样子。而且，新鹿角在长的时候我非常不舒服，我想一个人待着。"
-
-轻足说话的样子，好像他说的每个字都是认真的，可彼得就是不相信——他就是*不能*相信那些了不起的大鹿角是一个夏天里从轻足头上长出来的。"你把旧鹿角丢在哪儿了？什么时候掉的？"他问道，语气里满是怀疑。
-
-"去年春天掉的，不过我不记得具体在哪儿了，"轻足回答，"我太高兴摆脱它们了，根本没注意掉在哪里。你知道它们又松又不舒服，而且我已经不需要它们了，因为我知道新的会更大更好。今年的每只都比去年多了一个分叉。"轻足又开始在树上蹭他的鹿角，把那些奇怪的破布弄掉，把尖端磨得更亮。彼得静静地看了一会儿。然后他所有的怀疑又回来了，说道：
-
-"你还没有告诉我鹿角上那些破布是怎么回事呢。"
-
-"可你也不相信我已经告诉你的那些，"轻足回答，"我不喜欢跟不相信我的人说话。"
-
-## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
-
-===Original===
-It is hard to believe what seems impossible. And yet what seems impossible to you may be a very commonplace matter to someone else. So it does not do to say that a thing cannot be possible just because you cannot understand how it can be. Peter Rabbit wanted to believe what Lightfoot the Deer had just told him, but somehow he couldn't. If he had seen those antlers growing, it would have been another matter. But he hadn't seen Lightfoot since the very last of winter, and then Lightfoot had worn just such handsome antlers as he now had. So Peter really couldn't be blamed for not being able to believe that those old ones had been lost and in their place new ones had grown in just the few months of spring and summer.
-But Peter didn't blame Lightfoot in the least, because he had told Peter that he didn't like to tell things to people who wouldn't believe what he told them when Peter had asked him about the rags hanging to his antlers. "I'm trying to believe it," he said, quite humbly.
-"It's all true," broke in another voice.
-Peter jumped and turned to find his big cousin, Jumper the Hare. Unseen and unheard, he had stolen up and had overheard what Peter and Lightfoot had said.
-"How do you know it is true?" snapped Peter a little crossly, for Jumper had startled him.
-"Because I saw Lightfoot's old antlers after they had fallen off, and I often saw Lightfoot while his new ones were growing," retorted Jumper.
-"All right! I'll believe anything that Lightfoot tells me if you say it is true," declared Peter, who greatly admires his cousin, Jumper. "Now tell me about those rags, Lightfoot. Please do."
-===Chinese===
-
-## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
-
-相信看似不可能的事情是很难的。然而，在你看来不可能的事，在别人看来也许稀松平常。所以，不能仅仅因为你无法理解一件事是怎么发生的，就说它不可能。彼得兔想相信白尾鹿轻足刚才告诉他的话，可他就是做不到。如果他亲眼看着那些鹿角长出来，那就另当别论了。可是从冬末到现在他都没有见过轻足，而那时轻足戴着和现在一样漂亮的鹿角。所以，彼得确实不能怪他无法相信旧鹿角掉了，在短短几个月的春天和夏天里就长出了新的。
-
-但彼得一点也不怪轻足，因为当彼得问他鹿角上那些破布是怎么回事时，轻足说过他不喜欢跟不相信他的人说话。"我在努力相信，"彼得很谦虚地说。
-
-"这全都是真的，"另一个声音插了进来。
-
-彼得吓了一跳，转过身来，发现是他的大表哥——野兔跳跳。他悄无声息地溜了过来，偷听到了彼得和轻足的对话。
-
-"你怎么知道是真的？"彼得有点生气地厉声问道，因为跳跳吓了他一跳。
-
-"因为我见过轻足掉下来的旧鹿角，而且新鹿角在长的时候我经常见到轻足，"跳跳回答。
-
-"好吧！只要你说是真的，轻足说什么我都信，"彼得宣布道，他非常崇拜他的表哥跳跳。"现在告诉我那些破布的事吧，轻足。求你了。"
-
-===Original===
-Lightfoot couldn't resist that "please." "Those rags are what is left of a kind of covering which protected the antlers while they were growing, as I told you before," said he. "Very soon after my old ones dropped off the new ones began to grow. They were not hard, not at all like they are now. They were soft and very tender, and the blood ran through them just as it does through our bodies. They were covered with a sort of skin with hairs on it like thin fur. The ends were not sharply pointed as they now are, but were big and rounded, like knobs. They were not like antlers at all, and they made my head hot and were very uncomfortable. That is why I hid away. They grew very fast, so fast that every day I could see by looking at my reflection in water that they were a little longer. It seemed to me sometimes as if all my strength went into those new antlers. And I had to be very careful not to hit them against anything. In the first place it would have hurt, and in the second place it might have spoiled the shape of them."
-"When they had grown to the length you now see, they began to shrink and grow hard. The knobs on the ends shrank until they became pointed. As soon as they stopped growing the blood stopped flowing up in them, and as they became hard they were no longer tender. The skin which had covered them grew dry and split, and I rubbed it off on trees and bushes. The little rags you see are what is left, but I will soon be rid of those. Then I shall be ready to fight if need be and will fear no one save man, and will fear him only when he has a terrible gun with him."
-Lightfoot tossed his head proudly and rattled his wonderful antlers against the nearest tree. "Isn't he handsome," whispered Peter to Jumper the Hare; "and did you ever hear of anything so wonderful as the growing of those new antlers in such a short time? It is hard to believe, but I suppose it must be true."
-"It is," replied Jumper, "and I tell you, Peter, I would hate to have Lightfoot try those antlers on me, even though I were big as a man. You've always thought of Lightfoot as timid and afraid, but you should see him when he is angry. Few people care to face him then."
-===Chinese===
-轻足没法抗拒那句"求你了"。"那些破布是一种保护罩的残留物，我之前说过，它们在鹿角生长的时候保护着它们，"他说，"旧鹿角掉下来后不久，新的就开始长了。它们不硬，完全不像现在这样。它们是软的，很娇嫩，血液在里面流淌，就像在我们身体里流淌一样。它们外面覆盖着一层带毛的皮，像薄薄的绒毛。尖端不像现在这样锋利，而是又大又圆，像疙瘩。它们一点都不像鹿角，而且让我的头很热、很不舒服。所以我才躲起来。它们长得很快，快到我每天从水里的倒影都能看到它们又长了一点。有时候我觉得好像我所有的力气都跑到那些新鹿角里去了。我还得非常小心不让它们撞到任何东西。首先那样会很疼，其次可能会弄坏它们的形状。"
-
-"等它们长到你现在看到的长度，就开始收缩变硬了。尖端的疙瘩缩了回去，变成了尖头。它们一停止生长，血液就不再往上流了，等它们变硬了，就不再娇嫩了。覆盖着它们的那层皮变干裂开了，我就在树上和灌木丛上把它蹭掉了。你看到的那些小破布就是剩下的残留物，不过我很快就会把它们也弄掉的。到那时，我就能准备好在需要的时候去战斗了，除了人谁都不怕，而且只在他带着可怕枪支的时候才怕他。"
-
-轻足骄傲地扬了扬头，把那对了不起的鹿角在最近的树上撞得哗哗响。"他多英俊啊，"彼得对野兔跳跳悄悄说，"你听说过比这更了不起的事情吗——这么短的时间里就长出了这么棒的新鹿角？虽然难以相信，但我想这一定是真的。"
-
-"是真的，"跳跳回答，"我告诉你，彼得，我可不想让轻足拿那对鹿角冲我来，就算我像人那么大也不行。你一直觉得轻足胆小怕事，可你应该看看他生气的时候。那时候没几个人敢面对他。"
-
-## IV The Spirit of Fear / 恐惧之灵
-
-===Original===
-> When the days grow cold and the nights are clear,
-
- There stalks abroad the spirit of fear.
-> — Lightfoot the Deer
-
-It is sad but true. Autumn is often called the sad time of the year, and it *is* the sad time. But it shouldn't be. Old Mother Nature never intended that it should be. She meant it to be the *glad* time. It is the time when all the little people of the Green Forest and the Green Meadows have got over the cares and worries of bringing up families and teaching their children how to look out for themselves. It is the season when food is plentiful, and everyone is fat and is, or ought to be, care free. It is the season when Old Mother Nature intended all her little people to be happy, to have nothing to worry them for the little time before the coming of cold weather and the hard times which cold weather always brings.
-But instead of this, a grim, dark figure goes stalking over the Green Meadows and through the Green Forest, and it is called the Spirit of Fear. It peers into every hiding-place and wherever it finds one of the little people it sends little cold chills over him, little chills which jolly, round, bright Mr. Sun cannot chase away, though he shine his brightest. All night as well as all day the Spirit of Fear searches out the little people of the Green Meadows and the Green Forest. It will not let them sleep. It will not let them eat in peace. It drives them to seek new hiding-places and then drives them out of those. It keeps them ever ready to fly or run at the slightest sound.
-===Chinese===
-> 当白日渐短，黑夜清朗，
-
-恐惧之灵四处游荡。
-> ——白尾鹿轻足
-
-这是悲伤的事实。秋天常常被称作一年中悲伤的季节，它*确实*是悲伤的季节。但它不应该是。老自然妈妈从来就没打算让它这样。她本意是要让它成为*快乐*的季节。这是绿森林和绿草地上的所有小家伙们都已经度过了养育家庭、教孩子们学会照顾自己的烦恼和忧虑的时候。这是食物充裕的季节，大家都吃得胖胖的，或者应该说是无忧无虑的。这是老自然妈妈希望她所有的小家伙们都快快乐乐的季节，在寒冷天气和它总是带来的艰苦日子到来之前的这段短暂时间里，让他们没有任何烦恼。
-
-可恰恰相反，一个阴沉黑暗的身影在绿草地上和绿森林里游荡，它叫做恐惧之灵。它窥探每一个藏身之处，只要在那儿找到一个小家伙，就会让他浑身发冷，一阵阵小小的寒颤，即使快乐、圆滚滚、明亮的太阳先生使出浑身解数也赶不走。恐惧之灵日日夜夜都在搜寻绿草地和绿森林上的小家伙们。它不让他们睡觉，不让他们安安静静地吃东西。它逼着他们去找新的藏身之处，然后又把他们从那些地方赶出来。它让他们时刻准备着一有动静就飞跑。
-
-===Original===
-Peter Rabbit was thinking of this as he sat at the edge of the dear Old Briar-patch, looking over to the Green Forest. The Green Forest was no longer just green; it was of many colors, for Old Mother Nature had set Jack Frost to painting the leaves of the maple-trees and the beech-trees, and the birch-trees and the poplar-trees and the chestnut-trees, and he had done his work well. Very, very lovely were the reds and yellows and browns against the dark green of the pines and the spruces and the hemlocks. The Purple Hills were more softly purple than at any other season of the year. It was all very, very beautiful.
-But Peter had no thought for the beauty of it all, for the Spirit of Fear had visited even the dear Old Briar-patch, and Peter was afraid. It wasn't fear of Reddy Fox, or Redtail the Hawk, or Hooty the Owl, or Old Man Coyote. They were forever trying to catch him, but they did not strike terror to his heart because he felt quite smart enough to keep out of their clutches. To be sure, they gave him sudden frights sometimes, when they happened to surprise him, but these frights lasted only until he reached the nearest bramble-tangle or hollow log where they could not get at him. But the fear that chilled his heart now never left him even for a moment.
-And Peter knew that this same fear was clutching at the hearts of Bob White, hiding in the brown stubble; of Mrs. Grouse, squatting in the thickest bramble-tangle in the Green Forest; of Uncle Billy Possum and Bobby Coon in their hollow trees; of Jerry Muskrat in the Smiling Pool; of Happy Jack Squirrel, hiding in the tree tops; of Lightfoot the Deer, lying in the closest thicket he could find. It was even clutching at the hearts of Granny and Reddy Fox and of great, big Buster Bear. It seemed to Peter that no one was so big or so small that this terrible Spirit of Fear had not searched him out.
-Far in the distance sounded a sudden bang. Peter jumped and shivered. He knew that everyone else who had heard that bang had jumped and shivered just as he had. It was the season of hunters with terrible guns. It was man who had sent this terrible Spirit of Fear to chill the hearts of the little meadow and forest people at this very time when Old Mother Nature had made all things so beautiful and had intended that they should be happiest and most free from care and worry. It was man who had made the autumn a sad time instead of a glad time, the very saddest time of all the year, when Old Mother Nature had done her best to make it the most beautiful.
-"I don't understand these men creatures," said Peter to little Mrs. Peter, as they stared fearfully out from the dear Old Briar-patch. "They seem to find pleasure, actually find pleasure, in trying to kill us. I don't understand them at all. They haven't any hearts. That must be the reason; they haven't any hearts."
-===Chinese===
-彼得兔坐在亲爱的老荆棘丛边，望着绿森林，心里想的就是这些。绿森林不再只是绿色的了；它有着五彩缤纷的颜色，因为老自然妈妈派了杰克·霜冻去给枫树、山毛榉、桦树、杨树和栗树的叶子上色，而他干得非常好。在松树、云杉和铁杉深绿的衬托下，那些红色、黄色和棕色显得格外美丽。紫山比一年中任何时候都更加柔和地泛着紫色。一切都非常非常美丽。
-
-可彼得一点也没有欣赏这美景，因为恐惧之灵甚至光顾了亲爱的老荆棘丛，彼得害怕了。他害怕的不是狐狸雷迪，不是红尾鹰，不是猫头鹰胡蒂，也不是老郊狼。他们总想抓住他，但他们并没有让他感到恐惧，因为他觉得自己足够聪明，可以躲开他们的魔爪。确实，他们有时会突然吓他一跳，但那些惊吓只持续到他钻进最近的荆棘丛或空心树干里——那些他们够不到的地方。但现在让他心寒的恐惧一刻也不曾离开过他。
-
-彼得知道，同样的恐惧也在攫取着躲在褐色残茬里的鲍勃·白翅的心，在攫取着蹲在绿森林最密荆棘丛里的松鸡太太的心，在攫取着空心树里的比利·负鼠大叔和博比·浣熊的心，在攫取着微笑池塘里的杰瑞·麝鼠的心，在攫取着躲在树梢上的松鼠快乐杰克的心，在攫取着躺在最密灌木丛里的白尾鹿轻足的心。它甚至在攫取着狐狸奶奶和狐狸雷迪，以及大大的巴斯特熊的心。在彼得看来，无论谁，无论多大多小，都逃不过这个可怕的恐惧之灵的搜寻。
-
-远处突然传来一声枪响。彼得跳了起来，浑身发抖。他知道所有听到这声枪响的人都和他一样跳了起来、浑身发抖。这是猎人带着可怕枪支出没的季节。正是人类把这个可怕的恐惧之灵派来，在老自然妈妈把一切都装扮得如此美丽、本应让小家伙们最快乐最无忧无虑的时候，让他们心寒。正是人类把秋天变成了一个悲伤的季节，而不是快乐的季节，变成了老自然妈妈费尽心思把它装扮成最美丽的季节时，一年中最悲伤的季节。
-
-"我不明白这些人类，"彼得对小彼得太太说，他们恐惧地从亲爱的老荆棘丛里往外张望。"他们好像在追杀我们的过程中找到了乐趣，真的找到了乐趣。我完全搞不懂他们。他们没有心。这一定就是原因——他们没有心。"
-
-## V Sammy Jay Brings Lightfoot Word / 松鸦萨米给轻足报信
-
-===Original===
-Sammy Jay is one of those who believe in the wisdom of the old saying, "Early to bed and early to rise." Sammy needs no alarm clock to get up early in the morning. He is awake as soon as it is light enough to see and wastes no time wishing he could sleep a little longer. His stomach wouldn't let him if he wanted to. Sammy always wakes up hungry. In this he is no different from all his feathered neighbors.
-So the minute Sammy gets his eyes open he makes his toilet, for Sammy is very neat, and starts out to hunt for his breakfast. Long ago Sammy discovered that there is no safer time of day to visit the dooryards of those two-legged creatures called men than very early in the morning. On this particular morning he had planned to fly over to Farmer Brown's dooryard, but at the last minute he changed his mind. Instead, he flew over to the dooryard of another farm. It was so very early in the morning that Sammy didn't expect to find anybody stirring, so you can guess how surprised he was when, just as he came in sight of that dooryard, he saw the door of the house open and a man step out.
-Sammy stopped on the top of the nearest tree. "Now what is that man doing up as early as this?" muttered Sammy. Then he caught sight of something under the man's arm. He didn't have to look twice to know what it was. It was a gun! Yes, sir, it was a gun, a terrible gun.
-"Ha!" exclaimed Sammy, and quite forgot that his stomach was empty. "Now who can that fellow be after so early in the morning? I wonder if he is going to the dear Old Briar-patch to look for Peter Rabbit, or if he is going to the Old Pasture in search of Reddy Fox, or if it is Mr. and Mrs. Grouse he hopes to kill. I think I'll sit right here and watch."
-===Chinese===
-松鸦萨米是相信那句老话"早睡早起"的人之一。萨米不需要闹钟来早起。天一亮他就醒了，不会浪费时间希望能多睡一会儿。就算他想多睡，他的肚子也不答应。萨米总是饿着醒来的。在这一点上，他和所有长羽毛的邻居们没什么不同。
-
-所以萨米一睁开眼就开始梳洗打扮——萨米非常爱干净——然后就出去找早餐了。萨米很久以前就发现，在那些叫做人类的两腿动物的院子里转悠，一天中最安全的时候就是一大早。这天早上他原本计划飞去布朗农夫的院子，但在最后一刻改变了主意。相反，他飞去了另一个农场的院子。那天早上实在太早了，萨米不指望会有人活动，所以你可以想象他有多惊讶——就在他看到那个院子的时候，他看见房门打开了，一个人走了出来。
-
-萨米停在最近的一棵树顶上。"这么一大早，那个人在干什么？"萨米嘀咕道。然后他看到了那个人腋下的东西。他只看了一眼就知道那是什么。那是一把枪！没错，先生，那是一把枪，一把可怕的枪。
-
-"哈！"萨米叫了一声，完全忘了自己肚子空空的。"这么一大早，那家伙要找谁的麻烦？不知道他是要去亲爱的老荆棘丛找彼得兔，还是去老牧场找狐狸雷迪，还是想找松鸡先生和松鸡太太。我想我就坐在这里看着吧。"
-
-===Original===
-So Sammy sat in the top of the tree and watched the hunter with the terrible gun. He saw him head straight for the Green Forest. "It's Mr. and Mrs. Grouse after all, I guess," thought Sammy. "If I knew just where they were I'd go over and warn them." But Sammy didn't know just where they were and he knew that it might take him a long time to find them, so he once more began to think of breakfast and then, right then, another thought popped into his head. He thought of Lightfoot the Deer.
-Sammy watched the hunter enter the Green Forest, then he silently followed him. From the way the hunter moved, Sammy decided that he wasn't thinking of Mr. and Mrs. Grouse. "It's Lightfoot the Deer, sure as I live," muttered Sammy. "He ought to be warned. He certainly ought to be warned. I know right where he is. I believe I'll warn him myself."
-Sammy found Lightfoot right where he had expected to. "He's coming!" cried Sammy. "A hunter with a terrible gun is coming!"
-===Chinese===
-于是萨米坐在树顶上，看着那个拿着可怕枪支的猎人。他看到猎人径直朝绿森林走去。"我猜到底还是冲松鸡先生和松鸡太太去的，"萨米想，"要是我知道他们的确切位置，我就去警告他们。"但萨米并不知道他们的确切位置，而且他知道找他们可能要花很长时间，于是他又开始想早餐的事。就在这时，另一个念头跳进了他的脑袋。他想到了白尾鹿轻足。
-
-萨米看着猎人走进绿森林，然后他悄悄地跟了上去。从猎人走路的样子，萨米断定他不是在想松鸡先生和松鸡太太。"是冲白尾鹿轻足去的，千真万确，"萨米嘀咕道，"他应该被警告。他当然应该被警告。我知道他在哪里。我想我自己去警告他。"
-
-萨米在预期的地方找到了轻足。"他来了！"萨米喊道，"一个拿着可怕枪支的猎人来了！"
-
-## VI A Game of Hide and Seek / 一场捉迷藏游戏
-
-===Original===
-There was a game of hide and seek that Danny Meadow Mouse once played with Buster Bear. It was a very dreadful game for Danny. But hard as it was for Danny, it didn't begin to be as hard as the game Lightfoot the Deer was playing with the hunter in the Green Forest.
-In the case of Buster Bear and Danny, the latter had simply to keep out of reach of Buster. As long as Buster didn't get his great paws on Danny, the latter was safe. Then, too, Danny is a very small person. He is so small that he can hide under two or three leaves. Wherever he is, he is pretty sure to find a hiding-place of some sort. His small size gives him advantages in a game of hide and seek. It certainly does. But Lightfoot the Deer is big. He is one of the largest of the people who live in the Green Forest. Being so big, it is not easy to hide.
-Moreover, a hunter with a terrible gun does not have to get close in order to kill. Lightfoot knew all this as he waited for the coming of the hunter of whom Sammy Jay had warned him. He had learned many lessons in the hunting season of the year before and he remembered every one of them. He knew that to forget even one of them might cost him his life. So, standing motionless behind a tangle of fallen trees, Lightfoot listened and watched.
-Presently over in the distance he heard Sammy Jay screaming, "Thief, thief, thief!" A little sigh of relief escaped Lightfoot. He knew that that screaming of Sammy Jay's was a warning to tell him where the hunter was. Knowing just where the hunter was made it easier for Lightfoot to know what to do.
-===Chinese===
-草地鼠丹尼和巴斯特熊曾经玩过一场捉迷藏游戏。对丹尼来说，那是一场非常可怕的游戏。但即使对丹尼来说很艰难，那也远比不上白尾鹿轻足在绿森林里和猎人玩的那场游戏。
-
-在巴斯特熊和丹尼的游戏中，后者只需要躲开巴斯特就行了。只要巴斯特的大爪子抓不到丹尼，丹尼就是安全的。而且丹尼是个非常小的家伙。他小到可以躲在两三片叶子下面。无论他在哪里，他几乎总能找到某种藏身之处。他的小个子在捉迷藏游戏中给了他优势。确实如此。但白尾鹿轻足是个大家伙。他是绿森林里最大的居民之一。个子这么大，要躲起来可不容易。
-
-而且，拿着可怕枪支的猎人不需要靠近就能杀死猎物。轻足在等待松鸦萨米警告他的那个猎人到来时，知道这一切。他在去年的猎季里学到了很多教训，而且他记得每一个。他知道哪怕忘记一个都可能要了他的命。于是，他一动不动地站在一堆倒下的树木后面，仔细倾听、观察。
-
-不久，他听到远处松鸦萨米在尖叫："小偷！小偷！小偷！"轻足轻轻舒了一口气。他知道松鸦萨米的尖叫是在警告他猎人在哪里。知道猎人的确切位置让轻足更容易决定该怎么做。
-
-===Original===
-A Merry Little Breeze came stealing through the Green Forest. It came from behind Lightfoot and danced on towards the hunter with the terrible gun. Instantly Lightfoot began to steal softly away through the Green Forest. He took the greatest care to make no sound. He went in a half-circle, stopping every few steps to listen and test the air with his wonderful nose. Can you guess what Lightfoot was trying to do? He was trying to get behind the hunter so that the Merry Little Breezes would bring to him the dreaded man-scent. So long as Lightfoot could get that scent, he would know where the hunter was, though he could neither see nor hear him. If he had remained where Sammy Jay had found him, the hunter might have come within shooting distance before Lightfoot could have located him.
-So the hunter with the terrible gun walked noiselessly through the Green Forest, stepping with the greatest care to avoid snapping a stick underfoot, searching with keen eye every thicket and likely hiding-place for a glimpse of Lightfoot, and studying the ground for traces to show that Lightfoot had been there.
-===Chinese===
-一阵快乐的小微风悄悄地穿过绿森林。它从轻足身后吹来，朝着拿着可怕枪支的猎人舞去。轻足立刻开始轻轻地在绿森林里穿行。他格外小心不发出任何声音。他走了一个半圆弧，每走几步就停下来倾听，用他那了不起的鼻子测试空气。你能猜到轻足想做什么吗？他想绕到猎人身后去，这样快乐的小微风就会把那可怕的、人的气味带到他面前。只要轻足能闻到那种气味，他就能知道猎人在哪里，即使他既看不见也听不见猎人。如果他留在松鸦萨米找到他的地方，猎人可能会在他定位之前就进入射程。
-
-于是，拿着可怕枪支的猎人无声无息地穿过绿森林，小心翼翼地迈步，避免踩断脚下的树枝，用锐利的眼睛搜寻每一个灌木丛和可能的藏身之处，希望能瞥见轻足，同时仔细研究地面，寻找轻足曾经来过的痕迹。
-
-## VII The Merry Little Breezes Help Lightfoot / 快乐的小微风帮助轻足
-
-===Original===
-Could you have seen the hunter with the terrible gun and Lightfoot the Deer that morning on which the hunting season opened you might have thought that Lightfoot was hunting the hunter instead of the hunter hunting Lightfoot. You see, Lightfoot was behind the hunter instead of in front of him. He was following the hunter, so as to keep track of him. As long as he knew just where the hunter was, he felt reasonably safe.
-The Merry Little Breezes are Lightfoot's best friends. They always bring to him all the different scents they find as they wander through the Green Forest. And Lightfoot's delicate nose is so wonderful that he can take these scents, even though they be very faint, and tell just who or what has made them. So, though he makes the best possible use of his big ears and his beautiful eyes, he trusts more to his nose to warn him of danger. For this reason, during the hunting season when he moves about, he moves in the direction from which the Merry Little Breezes may be blowing. He knows that they will bring to him warning of any danger which may lie in that direction.
-Now the hunter with the terrible gun who was looking for Lightfoot knew all this, for he was wise in the ways of Lightfoot and of the other little people of the Green Forest. When he had entered the Green Forest that morning he had first of all made sure of the direction from which the Merry Little Breezes were coming. Then he had begun to hunt in that direction, knowing that thus his scent would be carried behind him. It is more than likely that he would have reached the hiding-place of Lightfoot the Deer before the latter would have known that he was in the Green Forest, had it not been for Sammy Jay's warning.
-When he reached the tangle of fallen trees behind which Lightfoot had been hiding, he worked around it slowly and with the greatest care, holding his terrible gun ready to use instantly should Lightfoot leap out. Presently he found Lightfoot's footprints in the soft ground and studying them he knew that Lightfoot had known of his coming.
-"It was that confounded Jay," muttered the hunter. "Lightfoot heard him and knew what it meant. I know what he has done; he has circled round so as to get behind me and get my scent. It is a clever trick, a very clever trick, but two can play at that game. I'll just try that little trick myself."
-So the hunter in his turn made a wide circle back, and presently there was none of the dreaded man-smell among the scents which the Merry Little Breezes brought to Lightfoot. Lightfoot had lost track of the hunter.
-===Chinese===
-如果你在猎季开放的那天早上看到了拿着可怕枪支的猎人和白尾鹿轻足，你也许会以为是轻足在猎人，而不是猎人在猎轻足。你看，轻足在猎人后面，而不是前面。他跟着猎人，以便掌握他的行踪。只要他知道猎人的确切位置，他就觉得相当安全。
-
-快乐的小微风是轻足最好的朋友。他们总是在穿越绿森林的时候，把找到的各种气味带给他。轻足那灵敏的鼻子非常了不起，他能分辨出这些气味——即使它们非常微弱——并准确地知道是谁或什么东西留下的。所以，尽管他充分利用了他那双大耳朵和漂亮的眼睛，但他更信赖鼻子来警告他危险。因此，在猎季里他四处走动时，他总是朝着快乐的小微风吹来的方向移动。他知道他们会把可能潜伏在那个方向的危险警告带给他。
-
-现在，那个寻找轻足的拿着可怕枪支的猎人知道这一切，因为他精通轻足和绿森林其他小家伙们的习性。那天早上他进入绿森林时，首先确认了快乐的小微风从哪个方向吹来。然后他开始朝那个方向搜索，知道这样他的气味就会被吹到身后。如果不是松鸦萨米的警告，他很可能在轻足知道他在绿森林里之前就到达了轻足的藏身之处。
-
-当他到达轻足藏身的那堆倒下的树木时，他非常缓慢、非常小心地绕着它走，随时准备在轻足跳出来时立刻使用他的可怕枪支。很快他在松软的地面上发现了轻足的脚印，仔细研究后他知道轻足已经知道他来了。
-
-"是那只该死的松鸦，"猎人嘀咕道，"轻足听到了他的叫声，知道那是什么意思。我知道他做了什么；他绕了一圈到我身后来闻我的气味。这是一个聪明的把戏，非常聪明的把戏，但两个人也能玩这个游戏。我也来试试这个小把戏。"
-
-于是猎人也绕了一个大圈回来，很快快乐的小微风带给轻足的气味中就不再有那可怕的人的气味了。轻足失去了猎人的踪迹。
-
-## VIII Wit Against Wit / 斗智斗勇
-
-===Original===
-It was a dreadful game the hunter with the terrible gun and Lightfoot the Deer were playing in the Green Forest. It was a matching of wit against wit, the hunter seeking to take Lightfoot's life, and Lightfoot seeking to save it. The experience of other years had taught Lightfoot much of the ways of hunters and not one of the things he had learned about them was forgotten. But the hunter in his turn knew much of the ways of Deer. So it was that each was trying his best to outguess the other.
-When the hunter found the hiding-place Lightfoot had left at the warning of Sammy Jay he followed Lightfoot's tracks for a short distance. It was slow work, and only one whose eyes had been trained to notice little things could have done it. You see, there was no snow, and only now and then, when he had stepped on a bit of soft ground, had Lightfoot left a footprint. But there were other signs which the hunter knew how to read — a freshly upturned leaf here, and here, a bit of moss lightly crushed. These things told the hunter which way Lightfoot had gone.
-Slowly, patiently, watchfully, the hunter followed. After a while he stopped with a satisfied grin. "I thought as much," he muttered. "He heard that pesky Jay and circled around so as to get my scent. I'll just cut across to my old trail and unless I am greatly mistaken, I'll find his tracks there."
-So, swiftly but silently, the hunter cut across to his old trail, and in a few moments he found just what he expected — one of Lightfoot's footprints. Once more he grinned.
-"Well, old fellow, I've outguessed you this time," said he to himself. "I am behind you and the wind is from you to me, so that you cannot get my scent. I wouldn't be a bit surprised if you're back right where you started from, behind that old windfall." He at once began to move forward silently and cautiously, with eyes and ears alert and his terrible gun ready for instant use.
-===Chinese===
-拿着可怕枪支的猎人和白尾鹿轻足在绿森林里玩着一场可怕的游戏。这是一场斗智斗勇的较量，猎人要夺走轻足的生命，轻足要保住自己的生命。多年的经历教会了轻足许多猎人的伎俩，他学到的每一样都没有忘记。而猎人同样也精通鹿的习性。于是双方都竭尽全力想猜透对方的心思。
-
-当猎人找到轻足在松鸦萨米警告下离开的藏身之处时，他沿着轻足的足迹跟踪了一小段距离。这是一项缓慢的工作，只有那些眼睛经过训练、能注意到微小细节的人才能做到。你看，没有雪，只有偶尔当轻足踩到一小块松软地面时才会留下脚印。但还有其他猎人懂得辨认的痕迹——这里一片刚翻过来的叶子，那里一小块被轻轻压碎的苔藓。这些告诉了猎人轻足往哪个方向去了。
-
-猎人缓慢地、耐心地、警觉地跟踪着。过了一会儿，他带着满意的笑容停了下来。"果然如此，"他嘀咕道，"他听到了那只讨厌的松鸦的叫声，绕了一圈来闻我的气味。我只要抄近路回到我原来的路上去，除非我大错特错，我就会在那里发现他的脚印。"
-
-于是猎人迅速而无声地抄近路回到了他原来的路上，不一会儿他就发现了他预期的东西——轻足的一个脚印。他又一次咧嘴笑了。
-
-"好了，老伙计，这次我比你聪明，"他自言自语道，"我在你后面，风从你那边吹向我这边，所以你闻不到我的气味。如果你回到你出发的地方——那棵倒下的老树后面，我一点也不会惊讶。"他立刻开始无声地、谨慎地向前移动，眼睛和耳朵警觉着，可怕的枪随时准备使用。
-
-===Original===
-Now when Lightfoot, following behind the hunter, had lost the scent of the latter, he guessed right away that the latter had found his tracks and had started to follow them. Lightfoot stood still and listened with all his might for some little sound to tell him where the hunter was. But there was no sound and after a little Lightfoot began to move on. He didn't dare remain still, lest the hunter should creep up within shooting distance. There was only one direction in which it was safe for Lightfoot to move, and that was the direction from which the Merry Little Breezes were blowing. So long as they brought him none of the dreaded man-smell, he knew that he was safe. The hunter might be behind him — probably he was — but ahead of him, so long as the Merry Little Breezes were blowing in his face and brought no man-smell, was safety.
-===Chinese===
-现在，当跟在猎人身后的轻足闻不到猎人的气味时，他立刻猜到猎人发现了他的足迹并开始跟踪了。轻足站住不动，拼命倾听任何能告诉他猎人位置的微小声音。但什么声音也没有，过了一会儿轻足开始继续走动。他不敢一直站着不动，以免猎人悄悄爬到射击距离之内。轻足只有一个安全的移动方向，那就是快乐的小微风吹来的方向。只要他们没有给他带来那可怕的人的气味，他就知道自己是安全的。猎人可能在他身后——很可能就在身后——但在他前面，只要快乐的小微风迎面吹来，没有带来人的气味，那就是安全。
-
-## IX Lightfoot Becomes Uncertain / 轻足变得犹豫不决
-
-===Original===
-Lightfoot the Deer traveled on through the Green Forest, straight ahead in the direction from which the Merry Little Breezes were blowing. Every few steps he would raise his delicate nose and test all the scents that the Merry Little Breezes were bringing. So long as he kept the Merry Little Breezes blowing in his face, he could be sure whether or not there was danger ahead of him.
-Lightfoot uses his nose very much as you and I use our eyes. It tells him the things he wants to know. He knew that Reddy Fox had been along ahead of him, although he didn't get so much as a glimpse of Reddy's red coat. Once he caught just the faintest of scents which caused him to stop abruptly and test the air more carefully than ever. It was the scent of Buster Bear. But it was so very faint that Lightfoot knew Buster was not near, so he went ahead again, but even more carefully than before. After a little he couldn't smell Buster at all, so he knew then that Buster had merely passed that way when he was going to some other part of the Green Forest.
-Lightfoot knew that he had nothing to fear in that direction so long as the Merry Little Breezes brought him none of the dreaded man-scent, and he knew that he could trust the Merry Little Breezes to bring him that scent if there should be a man anywhere in front of him. You know the Merry Little Breezes are Lightfoot's best friends. But Lightfoot didn't want to keep going in that direction all day.
-It would take him far away from that part of the Green Forest with which he was familiar and which he called home. It might in time take him out of the Green Forest and that wouldn't do at all. So after a while Lightfoot became uncertain. He didn't know just what to do. You see, he couldn't tell whether or not that hunter with the terrible gun was still following him.
-Every once in a while he would stop in a thicket of young trees or behind a tangle of fallen trees uprooted by the wind. There he would stand, facing the direction from which he had come, and watch and listen for some sign that the hunter was still following. But after a few minutes of this he would grow uneasy and then bound away in the direction from which the Merry Little Breezes were blowing, so as to be sure of not running into danger.
-"If only I could know if that hunter is still following, I would know better what to do," thought Lightfoot. "I've got to find out."
-===Chinese===
-
-## IX Lightfoot Becomes Uncertain / 轻足变得犹豫不决
-
-白尾鹿轻足继续在绿森林里前行，径直朝着快乐的小微风吹来的方向走。每走几步，他就会抬起灵敏的鼻子，测试快乐的小微风带来的所有气味。只要他让快乐的小微风迎面吹来，他就能确定前方是否有危险。
-
-轻足用鼻子的方式，就像你我用眼睛一样。鼻子告诉他他想知道的事情。他知道狐狸雷迪在他前面走过，尽管他连雷迪红红的皮毛的影子都没看到。有一次他闻到了极其微弱的气味，让他立刻停下来比以往更仔细地测试空气。那是巴斯特熊的气味。但气味非常微弱，轻足知道巴斯特不在附近，于是他又继续前进，但比之前更加小心了。过了一会儿他完全闻不到巴斯特的气味了，于是他明白巴斯特只是路过这里，去了绿森林的其他地方。
-
-轻足知道只要快乐的小微风没有给他带来那可怕的人的气味，在这个方向他就没有什么好怕的。他也知道，如果前方有任何人类，快乐的小微风会把那种气味带给他。你知道的，快乐的小微风是轻足最好的朋友。但轻足不想整天都朝这个方向走。
-
-这会把他带到远离他熟悉的、称之为家的那部分绿森林。最终可能会把他带出绿森林，那可不行。所以过了一会儿，轻足变得犹豫不决了。他不知道该怎么办。你看，他无法判断那个拿着可怕枪支的猎人是否还在跟踪他。
-
-他时不时会在一片小树丛里或一堆被风连根拔起的倒树后面停下来。他站在那里，面朝来时的方向，观察和倾听是否有猎人仍在跟踪的迹象。但过几分钟后他就会变得不安起来，然后朝着快乐的小微风吹来的方向跳走，以确保不会撞上危险。
-
-"要是我能知道那个猎人是否还在跟踪我，我就能更好地决定该怎么办了，"轻足想，"我得弄清楚。"
-
-## X Lightfoot's Clever Trick / 轻足的聪明把戏
-
-===Original===
-Lightfoot the Deer is smart. Yes, sir, Lightfoot the Deer is smart. He has to be, especially in the hunting season, to save his life. If he were not smart he would have been killed long ago. He never makes the foolish mistake of thinking that other people are not smart. He knew that the hunter who had started out to follow him early that morning was not one to be easily discouraged or to be fooled by simple tricks. He had a very great respect for the smartness of that hunter. He knew that he couldn't afford to be careless for one little minute.
-The certainty of danger is sometimes easier to bear than the uncertainty of not knowing whether or not there really is any danger. Lightfoot felt that if he could know just where the hunter was, he himself would know better what to do. The hunter might have become discouraged and given up following him. In that case he could rest and stop worrying. It would be better to know that he was being followed than not to know. But how was he to find out? Lightfoot kept turning this over and over in his mind as he traveled through the Green Forest. Then an idea came to him.
-"I know what I'll do. I know just what I'll do," said Lightfoot to himself. "I'll find out whether or not that hunter is still following me and I'll get a little rest. Goodness knows, I need a rest."
-Lightfoot bounded away swiftly and ran for some distance, then he turned and quickly, but very, very quietly, returned in the direction from which he had just come but a little to one side of his old trail. After a while he saw what he was looking for, a pile of branches which woodchoppers had left when they had trimmed the trees they had cut down. This was near the top of a little hill. Lightfoot went up the hill and stopped behind the pile of brush. For a few moments he stood there perfectly still, looking and listening. Then, with a little sigh of relief, he lay down, where, without being in any danger of being seen himself, he could watch his old trail through the hollow at the bottom of the hill. If the hunter were still following him, he would pass through that hollow in plain sight.
-===Chinese===
-
-## X Lightfoot's Clever Trick / 轻足的聪明把戏
-
-白尾鹿轻足很聪明。是的，先生，白尾鹿轻足很聪明。他必须聪明，尤其是在猎季里，才能保住性命。如果他不聪明，他早就被杀了。他从不犯那种自以为别人不聪明的愚蠢错误。他知道那天一大早就开始跟踪他的猎人不是一个容易气馁或会被简单把戏愚弄的人。他对那个猎人的聪明才智非常尊敬。他知道他不能有一刻的疏忽。
-
-确定的危险有时候比不确定是否真的有危险更容易承受。轻足觉得，如果他能知道猎人的确切位置，他自己就能更好地决定该怎么办。猎人可能已经气馁放弃了跟踪。那样的话他就可以休息，不用再担心了。知道有人在跟踪比不知道要好。但他怎么才能弄清楚呢？轻足在穿过绿森林的时候，一遍又一遍地想着这个问题。然后一个主意冒了出来。
-
-"我知道该怎么做了。我知道该怎么做了，"轻足自言自语道，"我要弄清楚那个猎人是否还在跟踪我，然后我休息一下。天知道，我需要休息。"
-
-轻足迅速跑开，跑了一段距离，然后他转过身来，很快但非常非常安静地回到了他刚才来的方向，但稍微偏离了他原来的路线。过了一会儿他看到了他要找的东西——一堆伐木工人修剪砍倒的树木时留下的树枝。这在一座小山丘的顶部附近。轻足上了山，停在那堆灌木后面。他在那里一动不动地站了一会儿，观察和倾听。然后，他轻轻舒了一口气，躺了下来。在这个位置，他自己不会被发现，却可以通过山丘底部的空地观察他原来的路线。如果猎人还在跟踪他，他就会穿过那片空地，一览无余。
-
-===Original===
-For a long tune Lightfoot rested comfortably behind the pile of brush. There was not a suspicious movement or a suspicious sound to show that danger was abroad in the Green Forest. He saw Mr. and Mrs. Grouse fly down across the hollow and disappear among the trees on the other side. He saw Unc' Billy Possum looking over a hollow tree and guessed that Unc' Billy was getting ready to go into winter quarters. He saw Jumper the Hare squat down under a low-hanging branch of a hemlock-tree and prepare to take a nap. He heard Drummer the Woodpecker at work drilling after worms in a tree not far away. Little by little Lightfoot grew easy in his mind. It must be that that hunter had become discouraged and was no longer following him.
-===Chinese===
-轻足在那堆灌木后面舒舒服服地休息了很长时间。没有可疑的动静或可疑的声音表明绿森林里有危险。他看见松鸡先生和松鸡太太飞过空地，消失在对面的树林里。他看见比利·负鼠大叔在查看一棵空心树，猜到比利大叔是在准备进入越冬住所。他看见野兔跳跳蹲在一棵铁杉树低垂的树枝下，准备打个盹。他听见啄木鸟鼓手在不远处的一棵树上忙着钻洞找虫子。轻足的心情渐渐放松了。那个猎人一定已经气馁了，不再跟踪他了。
-
-## XI The Hunted Watches the Hunter / 被猎者观察猎人
-
-===Original===
-It was so quiet and peaceful and altogether lovely there in the Green Forest, where Lightfoot the Deer lay resting behind a pile of brush near the top of a little hill, that it didn't seem possible such a thing as sudden death could be anywhere near. It didn't seem possible that there could be any need for watchfulness. But Lightfoot long ago had learned that often danger is nearest when it seems least to be expected. So, though he would have liked very much to have taken a nap, Lightfoot was too wise to do anything so foolish. He kept his beautiful, great, soft eyes fixed in the direction from which the hunter with the terrible gun would come if he were still following that trail. He kept his great ears gently moving to catch every little sound.
-Lightfoot had about decided that the hunter had given up hunting for that day, but he didn't let this keep him from being any the less watchful. It was better to be overwatchful than the least bit careless. By and by, Lightfoot's keen ears caught the sound of the snapping of a little stick in the distance. It was so faint a sound that you or I would have missed it altogether. But Lightfoot heard it and instantly he was doubly alert, watching in the direction from which that faint sound had come. After what seemed a long, long time he saw something moving, and a moment later a man came into view. It was the hunter and across one arm he carried the terrible gun.
-Lightfoot knew now that this hunter had patience and perseverance and had not yet given up hope of getting near enough to shoot Lightfoot. He moved forward slowly, setting each foot down with the greatest care, so as not to snap a stick or rustle the leaves. He was watching sharply ahead, ready to shoot should he catch a glimpse of Lightfoot within range.
-Right along through the hollow at the foot of the little hill below Lightfoot the hunter passed. He was no longer studying the ground for Lightfoot's tracks, because the ground was so hard and dry down there that Lightfoot had left no tracks. He was simply hunting in the direction from which the Merry Little Breezes were blowing because he knew that Lightfoot had gone in that direction, and he also knew that if Lightfoot were still ahead of him, his scent could not be carried to Lightfoot. He was doing what is called "hunting upwind."
-Lightfoot kept perfectly still and watched the hunter disappear among the trees. Then he silently got to his feet, shook himself lightly, and noiselessly stole away over the hilltop towards another part of the Green Forest. He felt sure that that hunter would not find him again that day.
-===Chinese===
-
-## XI The Hunted Watches the Hunter / 被猎者观察猎人
-
-绿森林里那么安静祥和、那么可爱，白尾鹿轻足在小山丘顶上一堆灌木后面休息着，似乎不可能有什么突然死亡的事情会发生在附近。似乎根本不需要警觉。但轻足早就学会了，危险往往在最意想不到的时候离你最近。所以，尽管他非常想打个盹，轻足足够聪明，不会做这么傻的事。他那美丽、温柔的大眼睛一直盯着拿着可怕枪支的猎人可能来的方向——如果猎人还在跟踪的话。他那双大耳朵轻轻转动着，捕捉每一个细微的声音。
-
-轻足几乎已经认定猎人那天放弃了打猎，但他并没有因此而减少警惕。宁可过度警觉，也不能有一点点疏忽。终于，轻足敏锐的耳朵捕捉到了远处一根小树枝折断的声音。那声音非常微弱，你我根本听不到。但轻足听到了，他立刻加倍警觉起来，注视着那微弱声音传来的方向。过了仿佛很长很长的时间，他看到有什么东西在动，不一会儿一个人出现在视野里。是那个猎人，一只胳膊上挎着那把可怕的枪。
-
-轻足现在知道这个猎人有耐心和毅力，还没有放弃靠近到能射杀轻足的希望。他缓慢地向前移动，每一步都极其小心地放下，以免踩断树枝或弄响树叶。他锐利地注视着前方，准备在看到轻足进入射程时立刻开枪。
-
-猎人径直从轻足下方小山丘底部的空地走了过去。他不再研究地面寻找轻足的足迹，因为那里的地面又硬又干，轻足没有留下任何足迹。他只是朝着快乐的小微风吹来的方向搜索，因为他知道轻足往那个方向去了，而且他也知道如果轻足还在他前面，他的气味不可能被吹到轻足那里。他正在做所谓的"逆风追猎"。
-
-轻足一动不动地看着猎人消失在树林中。然后他无声地站起来，轻轻抖了抖身子，悄无声息地翻过山顶，朝绿森林的另一个方向走去。他确信那个猎人那天不会再找到他了。
-
-## XII Lightfoot Visits Paddy the Beaver / 轻足拜访海狸帕迪
-
-===Original===
-Deep in the Green Forest is the pond where lives Paddy the Beaver. It is Paddy's own pond, for he made it himself. He made it by building a dam across the Laughing Brook.
-When Lightfoot bounded away through the Green Forest, after watching the hunter pass through the hollow below him, he remembered Paddy's pond. "That's where I'll go," thought Lightfoot. "It is such a lonesome part of the Green Forest that I do not believe that hunter will come there. I'll just run over and make Paddy a friendly call."
-So Lightfoot bounded along deeper and deeper into the Green Forest. Presently through the trees he caught the gleam of water. It was Paddy's pond. Lightfoot approached it cautiously. He felt sure he was rid of the hunter who had followed him so far that day, but he knew that there might be other hunters in the Green Forest. He knew that he couldn't afford to be careless for even one little minute. Lightfoot had lived long enough to know that most of the sad things and dreadful things that happen in the Green Forest and on the Green Meadows are due to carelessness. No one who is hunted, be he big or little, can afford ever to be careless.
-Now Lightfoot had known of hunters hiding near water, hoping to shoot him when he came to drink. That always seemed to Lightfoot a dreadful thing, an unfair thing. But hunters had done it before and they might do it again. So Lightfoot was careful to approach Paddy's pond upwind. That is, he approached the side of the pond from which the Merry Little Breezes were blowing toward him, and all the time he kept his nose working. He knew that if any hunters were hidden there, the Merry Little Breezes would bring him their scent and thus warn him.
-He had almost reached the edge of Paddy's pond when from the farther shore there came a sudden crash. It startled Lightfoot terribly for just an instant. Then he guessed what it meant. That crash was the falling of a tree. There wasn't enough wind to blow over even the most shaky dead tree. There had been no sound of axes, so he knew it could not have been chopped down by men. It must be that Paddy the Beaver had cut it, and if Paddy had been working in daylight, it was certain that no one had been around that pond for a long time.
-So Lightfoot hurried forward eagerly, cautiously. When he reached the bank he looked across towards where the sound of that falling tree had come from; a branch of a tree was moving along in the water and half hidden by it was a brown head. It was Paddy the Beaver taking the branch to his food pile.
-===Chinese===
-
-## XII Lightfoot Visits Paddy the Beaver / 轻足拜访海狸帕迪
-
-绿森林深处是海狸帕迪住的池塘。这是帕迪自己的池塘，因为他自己建造的。他在笑溪上筑了一道水坝造了这个池塘。
-
-当轻足在看着猎人从下方的空地走过之后，朝绿森林深处跳去时，他想起了帕迪的池塘。"我就去那里，"轻足想，"那是绿森林里一个偏僻的地方，我不相信那个猎人会去那里。我去拜访一下帕迪，跟他打个招呼。"
-
-于是轻足跳着走，越来越深入绿森林。不久，透过树木他看到了水面的闪光。那是帕迪的池塘。轻足谨慎地靠近。他确信已经甩掉了那天跟踪他那么远的猎人，但他知道绿森林里可能还有其他猎人。他知道他不能有一刻的疏忽。轻足活了这么久，知道绿森林和绿草地上发生的大多数悲伤和可怕的事情都是因为粗心大意。被追猎的家伙，无论大小，都不能有丝毫的粗心。
-
-轻足知道猎人会藏在水源附近，希望在他来喝水时射杀他。轻足总觉得这是件可怕的事，不公平的事。但猎人以前这么做过，他们可能还会再做。所以轻足小心地逆风靠近帕迪的池塘。也就是说，他从快乐的小微风吹向他的那一侧靠近池塘，而且他一直让鼻子不停地工作。他知道如果那里藏着任何猎人，快乐的小微风会把他们的气味带给他，从而警告他。
-
-他几乎到达帕迪池塘的边缘时，对岸突然传来一声巨响。那一瞬间轻足被吓坏了。然后他猜到了那是什么意思。那声巨响是一棵树倒下的声音。风不够大，连最摇晃的枯树都吹不倒。也没有斧头的声音，所以他知道不是人砍倒的。一定是海狸帕迪砍的，如果帕迪在白天干活，那肯定是说已经很久没有人来过这个池塘了。
-
-于是轻足急切而谨慎地向前走去。当他到达岸边时，他朝那棵倒下的树发出声音的方向望去——一根树枝在水里移动着，半掩在树枝后面的是一个棕色的脑袋。那是海狸帕迪正把树枝拖向他的食物堆。
-
-## XIII Lightfoot and Paddy Become Partners / 轻足和帕迪结成伙伴
-
-===Original===
-The instant Lightfoot saw Paddy the Beaver he knew that for the time being, at least, there was no danger. He knew that Paddy is one of the shyest of all the little people of the Green Forest and that when he is found working in the daytime it means that he has been undisturbed for a long time; otherwise he would work only at night.
-Paddy saw Lightfoot almost as soon as he stepped out on the bank. He kept right on swimming with the branch of a poplar-tree until he reached his food pile, which, you know, is in the water. There he forced the branch down until it was held by other branches already sunken in the pond. This done, he swam over to where Lightfoot was watching. "Hello, Lightfoot!" he exclaimed. "You are looking handsomer than ever. How are you feeling these fine autumn days?"
-"Anxious," replied Lightfoot. "I am feeling terribly anxious. Do you know what day this is?"
-"No," replied Paddy, "I don't know what day it is, and I don't particularly care. It is enough for me that it is one of the finest days we've had for a long time."
-"I wish I could feel that way," said Lightfoot wistfully. "I wish I could feel that way, Paddy, but I can't. No, sir, I can't. You see, this is the first of the most dreadful days in all the year for me. The hunters started looking for me before Mr. Sun was really out of bed. At least one hunter did, and I don't doubt there are others. I fooled that one, but from now to the end of the hunting season there will not be a single moment of daylight when I will feel absolutely safe."
-Paddy crept out on the bank and chewed a little twig of poplar thoughtfully. Paddy says he can always think better if he is chewing something. "That's bad news, Lightfoot. I'm sorry to hear it. I certainly am sorry to hear it," said Paddy. "Why anybody wants to hunt such a handsome fellow as you are, I cannot understand. My, but that's a beautiful set of antlers you have!"
-"They are the best I've ever had; but do you know, Paddy, I suspect that they may be one of the reasons I am hunted so," replied Lightfoot a little sadly. "Good looks are not always to be desired. Have you seen any hunters around here lately?"
-Paddy shook his Lead. "Not a single hunter," he replied. "I tell you what it is, Lightfoot, let's be partners for a while. You stay right around my pond. If I see or hear or smell anything suspicious, I'll warn you. You do the same for me. Two sets of eyes, ears and noses are better than one. What do you say, Lightfoot?"
-"I'll do it," replied Lightfoot.
-===Chinese===
-
-## XIII Lightfoot and Paddy Become Partners / 轻足和帕迪结成伙伴
-
-轻足一看到海狸帕迪，就知道至少暂时没有危险了。他知道帕迪是绿森林里最害羞的小家伙之一，如果在白天被发现他在干活，那就意味着他已经很久没有被打扰了；否则他只在夜间工作。
-
-帕迪几乎在轻足踏上岸的同时就看到了他。他继续拖着一根白杨树枝游到他的食物堆——你知道的，食物堆在水里——然后他把树枝按下去，让它被已经沉在池塘里的其他树枝压住。做完这些后，他游到轻足正在观看的地方。"你好，轻足！"他喊道，"你看起来比以前更英俊了。这些美好的秋日你感觉怎么样？"
-
-"焦虑，"轻足回答，"我感到非常焦虑。你知道今天是什么日子吗？"
-
-"不知道，"帕迪回答，"我不知道今天是什么日子，我也不太在意。对我来说，只要知道这是我们很久以来最好的日子之一就够了。"
-
-"我希望我能那样想，"轻足渴望地说，"我希望我能那样想，帕迪，可我做不到。不，先生，我做不到。你看，今天是一年中对我来说最可怕的日子的开始。猎人们在太阳先生还没真正起床的时候就开始找我了。至少有一个猎人这么做了，我不怀疑还有其他人。我骗过了那一个，但从现在到猎季结束，白天的每一刻我都不会感到绝对安全。"
-
-帕迪爬到岸上，若有所思地嚼着一小根白杨树枝。帕迪说他总是在嚼东西的时候想事情想得更好。"这是个坏消息，轻足。听到这个我很遗憾。我真的很遗憾，"帕迪说，"我不明白为什么有人想追猎像你这样英俊的家伙。哎呀，你那对鹿角可真漂亮！"
-
-"它们是我有过的最好的；但你知道吗，帕迪，我怀疑它们可能就是我被这么多人追猎的原因之一，"轻足有点悲伤地回答，"好看并不总是好事。你最近在附近看到过猎人吗？"
-
-帕迪摇了摇头。"一个猎人也没有，"他回答，"我跟你说，轻足，我们做一段时间的伙伴吧。你就待在我的池塘周围。如果我看到、听到或闻到任何可疑的东西，我就警告你。你也为我做同样的事。两双眼睛、两对耳朵、两个鼻子比一个好。你说呢，轻足？"
-
-"我同意，"轻足回答。
-
-## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
-
-===Original===
-It was a queer partnership, that partnership between Lightfoot and Paddy, but it was a good partnership. They had been the best of friends for a long time. Paddy had always been glad to have Lightfoot visit his pond. To tell the truth, he was rather fond of handsome Lightfoot. You know Paddy is himself not at all handsome. On land he is a rather clumsy-looking fellow and really homely. So he admired Lightfoot greatly. That is one reason why he proposed that they be partners.
-Lightfoot himself thought the idea a splendid one. He spent that night browsing not far from Paddy's pond. With the coming of daylight he lay down in a thicket of young hemlock-trees near the upper end of the pond. It was a quiet, peaceful day. It was so quiet and peaceful and beautiful it was hard to believe that hunters with terrible guns were searching the Green Forest for beautiful Lightfoot. But they were, and Lightfoot knew that sooner or later one of them would be sure to visit Paddy's pond. So, though he rested and took short naps all through that beautiful day, he was anxious. He couldn't help but be.
-The next morning found Lightfoot back in the same place. But this morning he took no naps. He rested, but all the time he was watchful and alert. A feeling of uneasiness possessed him. He felt in his bones that danger in the shape of a hunter with a terrible gun was not far distant.
-But the hours slipped away, and little by little he grew less uneasy. He began to hope that that day would prove as peaceful as the previous day had been. Then suddenly there was a sharp report from the farther end of Paddy's pond. It was almost like a pistol shot. However, it wasn't a pistol shot. It wasn't a shot at all. It was the slap of Paddy's broad tail on the surface of the water. Instantly Lightfoot was on his feet. He knew just what that meant. He knew that Paddy had seen or heard or smelled a hunter.
-It was even so. Paddy had heard a dry stick snap. It was a very tiny snap, but it was enough to warn Paddy. With only his head above water he had watched in the direction from which that sound had come. Presently, stealing quietly along towards the pond, a hunter had come in view. Instantly Paddy had brought his broad tail down on the water with all his force. He knew that Lightfoot would know that that meant danger. Then Paddy had dived, and swimming under water, had sought the safety of his house. He had done his part, and there was nothing more he could do.
-===Chinese===
-
-## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
-
-轻足和帕迪之间的伙伴关系很奇特，但却是很好的伙伴关系。他们做了很长时间的好朋友了。帕迪一直很高兴轻足来拜访他的池塘。说实话，他挺喜欢英俊的轻足的。你知道帕迪自己一点也不英俊。在陆地上他看起来笨笨的，确实不好看。所以他非常羡慕轻足。这是他提议做伙伴的原因之一。
-
-轻足自己也觉得这个主意棒极了。那天晚上他在帕迪池塘附近吃草。天一亮，他就躺在池塘上端附近的一片小铁杉树丛里。那是安静、祥和的一天。那么安静、祥和、美丽，很难相信拿着可怕枪支的猎人正在绿森林里搜索美丽的轻足。但他们确实在搜索，轻足知道他们中迟早有人一定会来帕迪的池塘。所以，尽管他整个美丽的白天都在休息、打盹，他还是焦虑不安。他忍不住焦虑。
-
-第二天早上轻足回到了同一个地方。但今天早上他没有打盹。他休息着，但一直保持着警觉和警惕。一种不安的感觉笼罩着他。他凭直觉感到，一个拿着可怕枪支的猎人的危险并不遥远。
-
-但时间一点点过去，他渐渐不那么不安了。他开始希望那天会像前一天一样平静。然后突然，帕迪池塘的远端传来一声清脆的响声。几乎像是一声枪响。不过那不是枪响。那根本不是枪响。那是帕迪的宽尾巴拍打水面的声音。轻足立刻站了起来。他知道那是什么意思。他知道帕迪看到了或听到了或闻到了一个猎人。
-
-确实如此。帕迪听到了一根干树枝折断的声音。那声音非常微小，但足以警告帕迪。他只露出脑袋在水面上，朝声音传来的方向观察。不久，一个猎人正悄悄地朝池塘走来，出现在视野里。帕迪立刻用尽全力把宽尾巴拍在水面上。他知道轻足会明白那意味着危险。然后帕迪潜入水中，游到了他的房子里寻求安全。他已经做了他该做的，再没有别的事可做了。
-
-## XV The Three Watchers / 三个观察者
-
-===Original===
-When Paddy the Beaver slapped the water with his broad tail, making a noise like a pistol shot, Lightfoot understood that this was meant as a warning of danger. He was on his feet instantly, with eyes, ears and nose seeking the cause of Paddy's warning. After a moment or two he stole softly up to the top of a little ridge some distance back from Paddy's pond, but from the top of which he could see the whole of the pond. There he hid among some close-growing young hemlock-trees. It wasn't long before he saw a hunter with a terrible gun come down to the shore of the pond.
-Now the hunter had heard Paddy slap the water with his broad tail. Of course. There would have been something very wrong with his ears had he failed to hear it.
-"Confound that Beaver!" muttered the hunter crossly. "If there was a Deer anywhere around this pond, he probably is on his way now. I'll have a look around and see if there are any signs."
-So the hunter went on to the edge of Paddy's pond and then began to walk around it, studying the ground as he walked. Presently he found the footprints of Lightfoot in the mud where Lightfoot had gone down to the pond to drink.
-"I thought as much," muttered the hunter. "Those tracks were made last night. That Deer probably was lying down somewhere near here, and I might have had a shot but for that pesky Beaver. I'll just look the land over, and then I think I'll wait here awhile. If that Deer isn't too badly scared, he may come back."
-So the hunter went quite around the pond, looking into all likely hiding-places. He found where Lightfoot had been lying, and he knew that in all probability Lightfoot had been there when Paddy gave the danger signal.
-"It's of no use for me to try to follow him," thought the hunter. "It is too dry for me to track him. He may not be so badly scared, after all. I'll just find a good place and wait."
-So the hunter found an old log behind some small trees and there sat down. He could see all around Paddy's pond. He sat perfectly still. He was a clever hunter and he knew that so long as he did not move he was not likely to be noticed by any sharp eyes that might come that way. What he didn't know was that Lightfoot had been watching him all the time and was even then standing where he could see him. And another thing he didn't know was that Paddy the Beaver had come out of his house and, swimming under water, had reached a hiding-place on the opposite shore from which he too had seen the hunter sit down on the log. So the hunter watched for Lightfoot, and Lightfoot and Paddy watched the hunter.
-===Chinese===
-
-## XV The Three Watchers / 三个观察者
-
-当海狸帕迪用他的宽尾巴拍打水面，发出像枪响一样的声音时，轻足明白这是在警告危险。他立刻站了起来，眼睛、耳朵和鼻子都在搜寻帕迪发出警告的原因。过了一会儿，他悄悄地溜到帕迪池塘后面一段距离的一座小山脊顶上，从那里可以看到整个池塘。他躲在一些密密生长的小铁杉树丛里。没过多久，他就看到一个拿着可怕枪支的猎人来到了池塘边。
-
-猎人当然听到了帕迪用宽尾巴拍打水面的声音。当然。如果他的耳朵没听到，那他的耳朵一定出了大问题。
-
-"该死的海狸！"猎人气呼呼地嘀咕道，"如果这池塘附近有任何鹿，他现在大概已经在逃跑了。我去看看有没有什么痕迹。"
-
-于是猎人走到帕迪池塘的边缘，开始绕着池塘走，一边走一边研究地面。很快他在轻足下去喝水的泥地里发现了轻足的脚印。
-
-"果然如此，"猎人嘀咕道，"这些脚印是昨晚留下的。那只鹿大概就躺在附近什么地方，要不是那只讨厌的海狸，我可能已经开了一枪了。我去看看周围的地形，然后我想我在这里等一会儿。如果那只鹿没有被吓得太厉害，他可能会回来。"
-
-于是猎人绕着池塘走了一圈，查看所有可能的藏身之处。他找到了轻足躺过的地方，他知道轻足很可能在帕迪发出危险信号时就躺在那里。
-
-"试图跟踪他是没用的，"猎人想，"太干了，我没法追踪他。也许他没有被吓得太厉害。我还是找个好地方等着吧。"
-
-于是猎人找到了一些小树后面的一根旧原木，坐在了那里。他可以看到帕迪池塘的四周。他一动不动地坐着。他是一个聪明的猎人，他知道只要他不动，即使有敏锐的眼睛朝这边看，也不太可能注意到他。他不知道的是，轻足一直在监视着他，而且就站在能看到他的地方。他不知道的另一件事是，海狸帕迪已经从他的房子里出来，游到了对岸的一个藏身处，从那里他也看到了猎人坐在原木上。于是猎人等着轻足，而轻足和帕迪看着猎人。
-
-## XVI Visitors to Paddy's Pond / 帕迪池塘的访客
-
-===Original===
-That hunter was a man of patience. Also he was a man who understood the little people of the Green Forest and the Green Meadows. He knew that if he would not be seen he must not move. So he didn't move. He kept as motionless as if he were a part of the very log on which he was sitting.
-For some time there was no sign of any living thing. Then, from over the tree tops in the direction of the Big River, came the whistle of swift wings, and Mr. and Mrs. Quack alighted with a splash in the pond. For a few moments they sat on the water, a picture of watchful suspicion. They were looking and listening to make sure that no danger was near. Satisfied at last, they began to clean their feathers. It was plain that they felt safe. Paddy the Beaver was tempted to warn them that they were not as safe as they thought, but as long as the hunter did not move Paddy decided to wait.
-Now the hunter was sorely tempted to shoot these Ducks, but he knew that if he did he would have no chance that day to get Lightfoot the Deer, and it was Lightfoot he wanted. So Mr. and Mrs. Quack swam about within easy range of that terrible gun without once suspecting that danger was anywhere near.
-By and by the hunter's keen eyes caught a movement at one end of Paddy's dam. An instant later Bobby Coon appeared. It was clear that Bobby was quite unsuspicious. He carried something, but just what the hunter could not make out. He took it down to the edge of the water and there carefully washed it. Then he climbed up on Paddy's dam and began to eat. You know Bobby Coon is very particular about his food. Whenever there is water near, Bobby washes his food before eating. Once more the hunter was tempted, but did not yield to the temptation, which was a very good thing for Bobby Coon.
-All this Lightfoot saw as he stood among the little hemlock-trees at the top of the ridge behind the hunter. He saw and he understood. "It is because he wants to kill me that he doesn't shoot at Mr. and Mrs. Quack or Bobby Coon," thought Lightfoot a little bitterly. "What have I ever done that he should be so anxious to kill me?"
-Still the hunter sat without moving. Mr. and Mrs. Quack contentedly hunted for food in the mud at the bottom of Paddy's pond. Bobby Coon finished his meal, crossed the dam and disappeared in the Green Forest. He had gone off to take a nap somewhere. Time slipped away. The hunter continued to watch patiently for Lightfoot, and Lightfoot and Paddy the Beaver watched the hunter. Finally, another visitor appeared at the upper end of the pond — a visitor in a wonderful coat of red. It was Reddy Fox.
-===Chinese===
-
-## XVI Visitors to Paddy's Pond / 帕迪池塘的访客
-
-那个猎人是个有耐心的人。而且他是一个了解绿森林和绿草地上小家伙们的人。他知道如果不想被发现，就不能动。所以他没有动。他一动不动，好像他就是他坐着的那根原木的一部分。
-
-有一段时间没有任何生物的迹象。然后，从大河方向的树梢上传来翅膀急速扇动的声音，鸭先生和鸭太太扑通一声落在了池塘里。他们在水面上坐了一会儿，一副警惕而多疑的样子。他们四处张望、倾听，确保没有危险。终于放心了，他们开始清理羽毛。显然他们觉得安全了。海狸帕迪很想警告他们他们没有想象的那么安全，但只要猎人不动，帕迪决定等着。
-
-猎人非常想射杀这些鸭子，但他知道如果他那样做，那天他就没有机会射杀白尾鹿轻足了，而他想要的是轻足。于是鸭先生和鸭太太在那把可怕枪支的射程内游来游去，丝毫没有怀疑危险就在附近。
-
-不久，猎人锐利的目光捕捉到了帕迪水坝一端的动静。不一会儿，博比·浣熊出现了。很明显博比完全没有起疑。他拿着什么东西，但猎人看不清是什么。他把它拿到水边仔细地洗了洗。然后他爬上帕迪的水坝开始吃起来。你知道博比·浣熊对食物很讲究。只要有水在附近，博比总是在吃之前把食物洗一遍。猎人又动了心，但没有屈服于诱惑，这对博比·浣熊来说是件大好事。
-
-这一切轻足都看在眼里，他站在猎人身后山脊顶上的小铁杉树丛中。他看到了，他也明白了。"他不射鸭先生和鸭太太或博比·浣熊，是因为他想杀我，"轻足有点苦涩地想，"我做了什么让他这么急切地想杀我？"
-
-猎人依然坐着不动。鸭先生和鸭太太在帕迪池塘底部的泥地里满足地觅食。博比·浣熊吃完了他的饭，穿过水坝消失在绿森林里。他去某个地方打盹了。时间悄悄过去。猎人继续耐心地等着轻足，而轻足和海狸帕迪看着猎人。终于，另一个访客出现在池塘的上端——一个穿着奇妙红色外套的访客。是狐狸雷迪。
-
-## XVII Sammy Jay Arrives / 松鸦萨米到来
-
-===Original===
-When Reddy Fox arrived at the pond of Paddy the Beaver, the hunter who was hiding there saw him instantly. So did Lightfoot. But no one else did. He approached in that cautious, careful way that he always uses when he is hunting. The instant he reached a place where he could see all over Paddy's pond, he stopped as suddenly as if he had been turned to stone. He stopped with one foot lifted in the act of taking a step. He had seen Mr. and Mrs. Quack.
-Now you know there is nothing Reddy Fox likes better for a dinner than a Duck. The instant he saw Mr. and Mrs. Quack, a gleam of longing crept into his eyes and his mouth began to water. He stood motionless until both Mr. and Mrs. Quack had their heads under water as they searched for food in the mud in the bottom of the pond. Then like a red flash he bounded out of sight behind the dam of Paddy the Beaver.
-Presently the hunter saw Reddy's black nose at the end of the dam as Reddy peeped around it to watch Mr. and Mrs. Quack. The latter were slowly moving along in that direction as they fed. Reddy was quick to see this. If he remained right where he was, and Mr. And Mrs. Quack kept on feeding in that direction, the chances were that he would have a dinner of fat Duck. All he need do was to be patient and wait. So, with his eyes fixed fast on Mr. and Mrs. Quack, Reddy Fox crouched behind Paddy's dam and waited.
-Watching Reddy and the Ducks, the hunter almost forgot Lightfoot the Deer. Mr. and Mrs. Quack were getting very near to where Reddy was waiting for them. The hunter was tempted to get up and frighten those Ducks. He didn't want Reddy Fox to have them, because he hoped some day to get them himself.
-"I suppose," thought he, "I was foolish not to shoot them when I had the chance. They are too far away now, and it looks very much as if that red rascal will get one of them. I believe I'll spoil that red scamp's plans by frightening them away. I don't believe that Deer will be back here today anyway, so I may as well save those Ducks."
-But the hunter did nothing of the kind. You see, just as he was getting ready to step out from his hiding-place, Sammy Jay arrived. He perched in a tree close to the end of Paddy's dam and at once he spied Reddy Fox. It didn't take him a second to discover what Reddy was hiding there for. "Thief, thief, thief!" screamed Sammy, and then looked down at Reddy with a mischievous look in his sharp eyes. There is nothing Sammy Jay delights in more than in upsetting the plans of Reddy Fox. At the sound of Sammy's voice, Mr. and Mrs. Quack swam hurriedly towards the middle of the pond. They knew exactly what that warning meant. Reddy Fox looked up at Sammy Jay and snarled angrily. Then, knowing it was useless to hide longer, he bounded away through the Green Forest to hunt elsewhere.
-===Chinese===
-
-## XVII Sammy Jay Arrives / 松鸦萨米到来
-
-当狐狸雷迪到达海狸帕迪的池塘时，藏在那里的猎人立刻看到了他。轻足也看到了。但没有其他人看到。雷迪以他猎食时惯用的那种谨慎、小心翼翼的方式走近。他一到达能俯瞰帕迪池塘全境的地方，就突然停了下来，好像变成了石头一样。他停下来时一只脚正抬起准备迈步。他看到了鸭先生和鸭太太。
-
-你知道没有什么比鸭子更合狐狸雷迪的胃口了。他一看到鸭先生和鸭太太，眼中就闪过一丝渴望，嘴巴开始流口水。他一动不动地站着，直到鸭先生和鸭太太都把头埋在水里，在池塘底部的泥地里觅食。然后他像一道红色的闪光一样跳到了帕迪水坝后面，消失不见了。
-
-不久猎人看到了雷迪黑色的鼻子出现在水坝的末端，雷迪正探出头来观察鸭先生和鸭太太。后者正在朝那个方向慢慢移动觅食。雷迪很快就注意到了这一点。如果他就待在原地不动，鸭先生和鸭太太继续朝那个方向觅食，他很有可能吃上一顿肥鸭大餐。他只需要耐心等待就行了。于是，眼睛紧紧盯着鸭先生和鸭太太，狐狸雷迪蹲在帕迪的水坝后面等着。
-
-看着雷迪和鸭子们，猎人几乎忘了白尾鹿轻足。鸭先生和鸭太太离雷迪等着他们的地方越来越近了。猎人很想站起来吓走那些鸭子。他不想让狐狸雷迪得到它们，因为他希望自己有一天能抓到它们。
-
-"我想，"他想，"我当时真傻，有机会的时候没有射它们。它们现在太远了，看起来那个红毛混蛋很可能会抓住其中一只。我想我应该吓走它们，破坏那个红毛骗子的计划。反正我相信那只鹿今天不会再回到这里了，我不如救下那些鸭子。"
-
-但猎人什么也没做。你看，就在他准备从藏身处走出来的时候，松鸦萨米到了。他停在帕迪水坝末端附近的一棵树上，立刻发现了狐狸雷迪。他只用了一秒钟就明白了雷迪藏在那里是为了什么。"小偷！小偷！小偷！"萨米尖叫着，然后低头看着雷迪，眼中闪烁着调皮的光芒。没有什么比破坏狐狸雷迪的计划更让松鸦萨米高兴的了。听到萨米的声音，鸭先生和鸭太太急忙朝池塘中央游去。他们完全明白那个警告的意思。狐狸雷迪抬头看着松鸦萨米，愤怒地咆哮着。然后，知道再躲也没有用了，他跳着穿过绿森林去别处觅食了。
-
-## XVIII The Hunter Loses His Temper / 猎人发了脾气
-
-===Original===
-The hunter, hidden near the pond of Paddy the Beaver, chuckled silently. That is to say, he laughed without making any sound. The hunter thought the warning of Mr. and Mrs. Quack by Sammy Jay was a great joke on Reddy. To tell the truth, he was very much pleased. As you know, he wanted those Ducks himself. He suspected that they would stay in that little pond for some days, and he planned to return there and shoot them after he had got Lightfoot the Deer. He wanted to get Lightfoot first, and he knew that to shoot at anything else might spoil his chance of getting a shot at Lightfoot.
-"Sammy Jay did me a good turn," thought the hunter, "although he doesn't know it. Reddy Fox certainly would have caught one of those Ducks had Sammy not come along just when he did. It would have been a shame to have had one of them caught by that Fox. I mean to get one, and I hope both of them, myself."
-Now when you come to think of it, it would have been a far greater shame for the hunter to have killed Mr. and Mrs. Quack than for Reddy Fox to have done so. Reddy was hunting them because he was hungry. The hunter would have shot them for sport. He didn't need them. He had plenty of other food. Reddy Fox doesn't kill just for the pleasure of killing.
-So the hunter continued to sit in his hiding-place with very friendly feelings for Sammy Jay. Sammy watched Reddy Fox disappear and then flew over to that side of the pond where the hunter was. Mr. and Mrs. Quack called their thanks to Sammy, to which he replied, that he had done no more for them than he would do for anybody, or than they would have done for him.
-For some time Sammy sat quietly in the top of the tree, but all the time his sharp eyes were very busy. By and by he spied the hunter sitting on the log. At first he couldn't make out just what it was he was looking at. It didn't move, but nevertheless Sammy was suspicious. Presently he flew over to a tree where he could see better. Right away he spied the terrible gun, and he knew just what that was. Once more he began to yell, "Thief! thief! thief!" at the top of his lungs. It was then that the hunter lost his temper. He knew that now he had been discovered by Sammy Jay, and it was useless to remain there longer. He was angry clear through.
-===Chinese===
-
-## XVIII The Hunter Loses His Temper / 猎人发了脾气
-
-猎人藏在海狸帕迪的池塘附近，默默地笑了。也就是说，他笑出声来但没有发出任何声音。猎人觉得松鸦萨米警告鸭先生和鸭太太是对雷迪的一个大玩笑。说实话，他非常高兴。你知道的，他自己也想要那些鸭子。他怀疑它们会在那个小池塘里待几天，他计划在射杀白尾鹿轻足之后再回来射它们。他想先抓到轻足，他知道朝其他东西开枪可能会毁掉他射杀轻足的机会。
-
-"松鸦萨米帮了我一个忙，"猎人想，"虽然他自己不知道。要不是萨米恰好在那个时候出现，狐狸雷迪肯定会抓住其中一只鸭子。让那只狐狸抓住一只鸭子就太可惜了。我打算自己抓一只，最好两只都抓。"
-
-现在你想想，猎人射杀鸭先生和鸭太太比狐狸雷迪这样做要更加令人遗憾。雷迪猎杀它们是因为他饿了。猎人射杀它们是为了运动。他不需要它们。他有充足的食物。狐狸雷迪不会仅仅为了杀戮的快感而杀戮。
-
-于是猎人继续坐在他的藏身处，对松鸦萨米怀有非常友好的感情。萨米看着狐狸雷迪消失，然后飞到了猎人所在的池塘那一边。鸭先生和鸭太太向萨米表达了感谢，萨米回答说他对他们做的不过是对任何人都会做的事，或者他们也会为他做的事。
-
-萨米在树顶上静静地坐了一段时间，但他那双锐利的眼睛一直在忙碌着。终于他发现了坐在原木上的猎人。起初他看不清他看到的是什么。那东西不动，但萨米还是起了疑心。他飞到一棵能看得更清楚的树上。他立刻发现了那把可怕的枪，他知道那是什么。他又开始扯着嗓子大叫："小偷！小偷！小偷！"就在那时猎人发了脾气。他知道自己已经被松鸦萨米发现了，再留在那里也没有用了。他气得七窍生烟。
-
-## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
-
-===Original===
-As soon as the angry hunter with the terrible gun had disappeared among the trees of the Green Forest, and Lightfoot was sure that he had gone for good, Lightfoot came out from his hiding-place on top of the ridge and walked down to the pond of Paddy the Beaver for a drink. He knew that it was quite safe to do so, for Sammy Jay had followed the hunter, all the time screaming, "Thief! thief! thief!" Everyone within hearing could tell just where that hunter was by Sammy's voice. It kept growing fainter and fainter, and by that Lightfoot knew that the hunter was getting farther and farther away.
-Paddy the Beaver swam out from his hiding-place and climbed out on the bank near Lightfoot. There was a twinkle in his eyes. "That blue-coated mischief-maker isn't such a bad fellow at heart, after all, is he?" said he.
-Lightfoot lifted his beautiful head and set his ears forward to catch the sound of Sammy's voice in the distance.
-"Sammy Jay may be a mischief-maker, as some people say," said he, "but you can always count on him to prove a true friend in time of danger. He brought me warning of the coming of the hunter the other morning. You saw him save Mr. and Mrs. Quack a little while ago, and then he actually drove that hunter away. I suppose Sammy Jay has saved more lives than anyone I know of. I wish he would come back here and let me thank him."
-Some time later Sammy Jay did come back. "Well," said he, as he smoothed his feathers, "I chased that fellow clear to the edge of the Green Forest, so I guess there will be nothing more to fear from him today. I'm glad to see he hasn't got you yet, Lightfoot. I've been a bit worried about you."
-"Sammy," said Lightfoot, "you are one of the best friends I have. I don't know how I can ever thank you for what you have done for me."
-"Don't try," replied Sammy shortly. "I haven't done anything but what anybody else would have done. Old Mother Nature gave me a pair of good eyes and a strong voice. I simply make the best use of them I can. Just to see a hunter with a terrible gun makes me angry clear through. I'd rather spoil his hunting than eat."
-"You want to watch out, Sammy. One of these days a hunter will lose his temper and shoot you, just to get even with you," warned Paddy the Beaver.
-"Don't worry about me," replied Sammy. "I know just how far those terrible guns can shoot, and I don't take any chances. By the way, Lightfoot, the Green Forest is full of hunters looking for you. I've seen a lot of them, and I know they are looking for you because they do not shoot at anybody else even when they have a chance."
-===Chinese===
-
-## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
-
-愤怒的猎人带着他的可怕枪支一消失在绿森林的树木中，轻足确信他已经走了，就从山脊顶上的藏身之处出来，走到海狸帕迪的池塘边喝水。他知道这样做很安全，因为松鸦萨米一直跟着猎人，不停地尖叫："小偷！小偷！小偷！"所有能听到的人都能从萨米的声音判断猎人的位置。声音越来越小，轻足由此知道猎人越来越远了。
-
-海狸帕迪从他的藏身处游了出来，爬到轻足附近的岸上。他的眼中闪烁着光芒。"那个穿蓝外套的捣蛋鬼骨子里其实不算太坏，对吧？"他说。
-
-轻足抬起他美丽的头，竖起耳朵去捕捉远处萨米的声音。
-
-"松鸦萨米也许是个捣蛋鬼，像有些人说的那样，"他说，"但你永远可以指望他在危险时刻证明自己是一个真正的朋友。那天早上是他给我带来了猎人要来的警告。你刚才也看到他救了鸭先生和鸭太太，然后他真的把那个猎人赶走了。我想松鸦萨米救过的命比我认识的任何人都多。我希望他能回来让我感谢他。"
-
-过了一会儿松鸦萨米果然回来了。"嗯，"他一边整理羽毛一边说，"我把那家伙一直追到了绿森林的边缘，所以我想今天不用担心他了。我很高兴看到他还没有抓到你，轻足。我有点担心你。"
-
-"萨米，"轻足说，"你是我最好的朋友之一。我不知道该怎么感谢你为我做的一切。"
-
-"别客气，"萨米简短地回答，"我做的不过是任何人都会做的事。老自然妈妈给了我一双好眼睛和一个洪亮的声音。我只是尽量好好利用它们。光是看到一个拿着可怕枪支的猎人就让我气得七窍生烟。我宁可破坏他的打猎也不愿意吃东西。"
-
-"你要小心，萨米。总有一天猎人会发脾气，朝你开枪来报复你的，"海狸帕迪警告道。
-
-"别担心我，"萨米回答，"我知道那些可怕枪支的射程有多远，我不会冒任何风险。对了，轻足，绿森林里到处都是在找你的猎人。我看到了很多，我知道他们在找你，因为即使有机会他们也不朝别人开枪。"
-
-## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
-
-===Original===
-Day after day, Lightfoot the Deer played hide and seek for his life with the hunters who were seeking to kill him. He saw them many times, though not one of them saw him. More than once a hunter passed close to Lightfoot's hiding-place without once suspecting it.
-But poor Lightfoot was feeling the strain. He was growing thin, and he was so nervous that the falling of a dead leaf from a tree would startle him. There is nothing quite so terrible as being continually hunted. It was getting so that Lightfoot half expected a hunter to step out from behind every tree. Only when the Black Shadows wrapped the Green Forest in darkness did he know a moment of peace. And those hours of safety were filled with dread of what the next day might bring.
-Early one morning a terrible sound rang through the Green Forest and brought Lightfoot to his feet with a startled jump. It was the baying of hounds following a trail. At first it did not sound so terrible. Lightfoot had often heard it before. Many times he had listened to the baying of Bowser the Hound, as he followed Reddy Fox. It had not sounded so terrible then because it meant no danger to Lightfoot.
-At first, as he listened early that morning, he took it for granted that those hounds were after Reddy, and so, though startled, he was not worried. But suddenly a dreadful suspicion came to him and he grew more and more anxious as he listened. In a few minutes there was no longer any doubt in his mind. Those hounds were following his trail. It was then that the sound of that baying became terrible. He must run for his life! Those hounds would give him no rest. And he knew that in running from them, he would no longer be able to watch so closely for the hunters with terrible guns. He would no longer be able to hide in thickets. At any time he might be driven right past one of those hunters.
-Lightfoot bounded away with such leaps as only Lightfoot can make. In a little while the voices of the hounds grew fainter. Lightfoot stopped to get his breath and stood trembling as he listened. The baying of the hounds again grew louder and louder. Those wonderful noses of theirs were following his trail without the least difficulty. In a panic of fear, Lightfoot bounded away again. As he crossed an old road, the Green Forest rang with the roar of a terrible gun. Something tore a strip of bark from the trunk of a tree just above Lightfoot's back. It was a bullet and it had just missed Lightfoot. It added to his terror and this in turn added to his speed.
-So Lightfoot ran and ran, and behind him the voices of the hounds continued to ring through the Green Forest.
-===Chinese===
-
-## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
-
-日复一日，白尾鹿轻足和那些想要杀死他的猎人玩着关乎性命的捉迷藏游戏。他多次看到他们，但他们没有一个人看到他。不止一次，猎人从轻足的藏身之处附近经过，却丝毫没有察觉。
-
-但可怜的轻足感受到了压力。他越来越瘦，而且他非常紧张，连一片枯叶从树上掉下来都会吓他一跳。没有什么比不断被追猎更可怕的了。渐渐地，轻足几乎期望每个树后面都会走出一个猎人。只有当黑影把绿森林笼罩在黑暗中时，他才能获得片刻的安宁。而那些安全的时光又充满了对第二天可能带来什么的恐惧。
-
-一天清晨，一声可怕的声音响彻绿森林，轻足被吓得跳了起来。那是猎犬追踪气味时的吠叫声。起初听起来并不那么可怕。轻足以前经常听到。他多次听过猎犬鲍泽追赶狐狸雷迪时的吠叫。那时听起来并不可怕，因为对轻足来说没有危险。
-
-那天清晨他一开始听到时，想当然地以为那些猎犬是在追雷迪，所以虽然被吓了一跳，但并不担心。但突然一个可怕的念头闪过脑海，他越听越焦虑。几分钟后他心中不再有任何疑问了。那些猎犬在追踪他的气味。就在那时，那吠叫声变得可怕起来。他必须拼命逃跑！那些猎犬不会让他休息的。他知道在躲避猎犬的同时，他就无法那么紧密地监视拿着可怕枪支的猎人了。他将无法再躲在灌木丛里。随时都可能被赶到某个猎人面前。
-
-轻足以只有轻足能做出的大步跳跃奔跑着。过了一会儿猎犬的声音变小了。轻足停下来喘口气，站着发抖，仔细倾听。猎犬的吠叫声又越来越响了。他们那了不起的鼻子正毫不费力地追踪着他的气味。在恐慌中，轻足再次跳着逃跑了。当他穿过一条旧路时，绿森林响起了可怕枪支的轰鸣。有什么东西从轻足背上上方的一棵树干上撕下了一条树皮。那是一颗子弹，差一点就打中了轻足。这增加了他的恐惧，而恐惧又增加了他的速度。
-
-于是轻足跑啊跑，身后猎犬的声音继续在绿森林中回荡。
-
-## XXI How Lightfoot Got Rid of the Hounds / 轻足如何摆脱猎犬
-
-===Original===
-Poor Lightfoot! It seemed to him that there were no such things as justice and fair play. Had it been just one hunter at a time against whom he had to match his wits it would not have been so bad. But there were many hunters with terrible guns looking for him, and in dodging one he was likely at any time to meet another. This in itself seemed terribly unfair and unjust. But now, added to this was the greater unfairness of being trailed by hounds.
-Do you wonder that Lightfoot thought of men as utterly heartless? You see, he could not know that those hounds had not been put on his trail, but had left home to hunt for their own pleasure. He could not know that it was against the law to hunt him with dogs. But though none of those hunters looking for him were guilty of having put the hounds on his trail, each one of them was willing and eager to take advantage of the fact that the hounds were on his trail. Already he had been shot at once and he knew that he would be shot at again if he should be driven where a hunter was hidden.
-The ground was damp and scent always lies best on damp ground. This made it easy for the hounds to follow him with their wonderful noses. Lightfoot tried every trick he could think of to make those hounds lose the scent.
-"If only I could make them lose it long enough for me to get a little rest, it would help," panted Lightfoot, as he paused for just an instant to listen to the baying of the hounds.
-But he couldn't. They allowed him no rest. He was becoming very, very tired. He could no longer bound lightly over fallen logs or brush, as he had done at first. His lungs ached as he panted for breath. He realized that even though he should escape the hunters he would meet an even more terrible death unless he could get rid of those hounds. There would come a time when he would have to stop. Then those hounds would catch up with him and tear him to pieces.
-It was then that he remembered the Big River. He turned towards it. It was his only chance and he knew it. Straight through the Green Forest, out across the Green Meadows to the bank of the Big River, Lightfoot ran. For just a second he paused to look behind. The hounds were almost at his heels. Lightfoot hesitated no longer but plunged into the Big River and began to swim. On the banks the hounds stopped and bayed their disappointment, for they did not dare follow Lightfoot out into the Big River.
-===Chinese===
-
-## XXI How Lightfoot Got Rid of the Hounds / 轻足如何摆脱猎犬
-
-可怜的轻足！在他看来，似乎没有什么公平和公正可言。如果每次只面对一个猎人，和他斗智斗勇，那还不算太糟。但有很多拿着可怕枪支的猎人在找他，躲过一个，随时可能撞上另一个。这本身就已经很不公平了。而现在，在这之上又多了一层更大的不公平——被猎犬追踪。
-
-你惊讶轻足认为人类是完全冷酷无情的吗？你看，他不知道那些猎犬不是被放来追踪他的，而是自己跑出来打猎取乐的。他不知道用狗追他是违法的。但尽管那些找他的猎人没有一个有罪把猎犬放到他的踪迹上，他们每一个都愿意并且急切地利用猎犬正在追踪他的事实。他已经挨过一枪了，他知道如果被赶到一个猎人藏身的地方，他还会再挨一枪。
-
-地面很潮湿，而气味在潮湿的地面上最容易留下。这使得猎犬用他们那了不起的鼻子追踪他变得很容易。轻足尝试了他能想到的每一个把戏来让那些猎犬失去气味。
-
-"要是我能让他们失去气味，哪怕只够我休息一会儿也好，"轻足停下来喘口气，听猎犬的吠叫声时想道。
-
-但他做不到。他们不给他任何休息的机会。他变得非常非常累了。他不能再像一开始那样轻松地跳过倒下的原木或灌木丛了。他喘着粗气，肺都疼了。他意识到即使他逃脱了猎人，除非他能摆脱那些猎犬，否则他会遇到更可怕的死亡。总会有不得不停下来的时刻。到那时那些猎犬就会追上他，把他撕成碎片。
-
-就在那时他想起了大河。他朝大河跑去。这是他唯一的机会，他知道。轻足径直穿过绿森林，跑过绿草地来到大河岸边。他停了一秒钟回头看了看。猎犬几乎就在他脚后跟了。轻足不再犹豫，一头扎进大河开始游泳。岸上的猎犬停下来，失望地吠叫着，因为他们不敢跟着轻足进入大河。
-
-## XXII Lightfoot's Long Swim / 轻足的漫长游泳
-
-===Original===
-The Big River was very wide. It would have been a long swim for Lightfoot had he been fresh and at his best. Strange as it may seem, Lightfoot is a splendid swimmer, despite his small, delicate feet. He enjoys swimming.
-But now Lightfoot was terribly tired from his long run ahead of the hounds. For a time he swam rapidly, but those weary muscles grew still more weary, and by the time he reached the middle of the Big River it seemed to him that he was not getting ahead at all. At first he had tried to swim towards a clump of trees he could see on the opposite bank above the point where he had entered the water, but to do this he had to swim against the current and he soon found that he hadn't the strength to do this. Then he turned and headed for a point down the Big River. This made the swimming easier, for the current helped him instead of hindering him.
-Even then he could feel his strength leaving him. Had he escaped those hounds and the terrible hunters only to be drowned in the Big River? This new fear gave him more strength for a little while. But it did not last long. He was three fourths of the way across the Big River but still that other shore seemed a long distance away. Little by little hope died in the heart of Lightfoot the Deer. He would keep on just as long as he could and then — well, it was better to drown than to be torn to pieces by dogs.
-Just as Lightfoot felt that he could not take another stroke and that the end was at hand, one foot touched something. Then, all four feet touched. A second later he had found solid footing and was standing with the water only up to his knees. He had found a little sand bar out in the Big River. With a little gasp of returning hope, Lightfoot waded along until the water began to grow deeper again. He had hoped that he would be able to wade ashore, but he saw now that he would have to swim again.
-So for a long time he remained right where he was. He was so tired that he trembled all over, and he was as frightened as he was tired. He knew that standing out there in the water he could be seen for a long distance, and that made him nervous and fearful. Supposing a hunter on the shore he was trying to reach should see him. Then he would have no chance at all, for the hunter would simply wait for him and shoot him as he came out of the water.
-But rest he must, and so he stood for a long time on the little sand bar in the Big River. And little by little he felt his strength returning.
-===Chinese===
-
-## XXII Lightfoot's Long Swim / 轻足的漫长游泳
-
-大河非常宽阔。即使轻足精力充沛、状态最佳，游过去也是一段漫长的游泳。说来也许令人惊讶，尽管轻足的脚小而精致，他却是一个出色的游泳者。他喜欢游泳。
-
-但现在轻足因为之前被猎犬追赶的长途奔跑而精疲力竭了。一开始他游得很快，但那些疲惫的肌肉越来越疲惫，等他游到大河中央时，他觉得自己根本没有前进。起初他试图朝对岸他入水点上方能看到的一片树林游去，但这样做他必须逆流而上，他很快就发现没有力气这样做。然后他转过身来，朝大河下游的一个方向游去。这样游泳容易多了，因为水流在帮他而不是阻碍他。
-
-即便如此，他还是能感觉到自己的力气在流失。他难道逃脱了那些猎犬和可怕的猎人，只是为了淹死在大河里吗？这个新的恐惧给了他一点额外的力量。但那并没有持续多久。他已经游了四分之三的距离，但对岸似乎仍然很远。白尾鹿轻足心中的希望一点一点地消逝了。他会尽可能坚持下去，然后——嗯，淹死总比被狗撕成碎片好。
-
-就在轻足觉得自己再也划不动一下、生命就要终结的时候，一只脚碰到了什么东西。然后，四只脚都碰到了。一秒钟后他找到了坚实的地面，水只到他的膝盖。他在大河里找到了一个小沙洲。带着一丝希望重燃的喘息，轻足涉水前行，直到水又开始变深了。他原本希望能涉水上岸，但现在他看到他又得游泳了。
-
-于是他在原地待了很长时间。他累得浑身发抖，又害怕又疲惫。他知道站在水里会被远处看到，这让他紧张而恐惧。万一他试图到达的岸上有个猎人看到他怎么办？那他就一点机会都没有了，猎人会等着他，等他出水时射杀他。
-
-但他必须休息，于是在大河里的小沙洲上站了很长时间。渐渐地他感觉力气在恢复。
-
-## XXIII Lightfoot Finds a Friend / 轻足找到一个朋友
-
-===Original===
-As Lightfoot rested, trying to recover his breath, out there on the little sand bar in the Big River, his great, soft, beautiful eyes watched first one bank and then the other. On the bank he had left, he could see two black-and-white specks moving about, and across the water came the barking of dogs. Those two specks were the hounds who had driven him into the Big River. They were barking now, instead of baying. Presently a brown form joined the black-and-white specks. It was a hunter drawn there by the barking of the dogs. He was too far away to be dangerous, but the mere sight of him filled Lightfoot with terror again. He watched the hunter walk along the bank and disappear in the bushes.
-Presently out of the bushes came a boat, and in it was the hunter. He headed straight towards Lightfoot, and then Lightfoot knew that his brief rest was at an end. He must once more swim or be shot by the hunter in the boat. So Lightfoot again struck out for the shore. His rest had given him new strength, but still he was very, very tired and swimming was hard work.
-Slowly, oh so slowly, he drew nearer to the bank. What new dangers might be waiting there, he did not know. He had never been on that side of the Big River. He knew nothing of the country on that side. But the uncertainty was better than the certainty behind him. He could hear the sound of the oars as the hunter in the boat did his best to get to him before he should reach the shore.
-On Lightfoot struggled. At last he felt bottom beneath his feet. He staggered up through some bushes along the bank and then for an instant it seemed to him his heart stopped beating. Right in front of him stood a man. He had come out into the back yard of the home of that man. It is doubtful which was the more surprised, Lightfoot or the man. Right then and there Lightfoot gave up in despair. He couldn't run. It was all he could do to walk. The long chase by the hounds on the other side of the Big River and the long swim across the Big River had taken all his strength.
-Not a spark of hope remained to Lightfoot. He simply stood still and trembled, partly with fear and partly with weariness. Then a surprising thing happened. The man spoke softly. He advanced, not threateningly but slowly, and in a friendly way. He walked around back of Lightfoot and then straight towards him. Lightfoot walked on a few steps, and the man followed, still talking softly. Little by little he urged Lightfoot on, driving him towards an open shed in which was a pile of hay. Without understanding just how, Lightfoot knew that he had found a friend. So he entered the open shed and with a long sigh lay down in the soft hay.
-===Chinese===
-
-## XXIII Lightfoot Finds a Friend / 轻足找到一个朋友
-
-当轻足在大河里的小沙洲上休息、试图恢复呼吸时，他那双温柔美丽的大眼睛一会儿望望这边的河岸，一会儿望望那边的河岸。在他离开的那边河岸上，他能看到两个黑白相间的小点在移动，水面上还传来狗叫声。那两个小点就是把他赶进大河的猎犬。他们现在在叫，而不是在吠。不一会儿，一个棕色的身影加入了那两个黑白相间的小点。是一个被狗叫声吸引来的猎人。他太远了，构不成危险，但光是看到他就让轻足再次充满了恐惧。他看着猎人沿着河岸走，消失在灌木丛中。
-
-不久，一艘船从灌木丛中出来，船上就是那个猎人。他径直朝轻足划来，轻足知道他短暂的休息结束了。他必须再次游泳，否则就会被船上的猎人射杀。于是轻足再次朝岸边游去。休息给了他新的力量，但他仍然非常非常累，游泳是一件辛苦的事。
-
-慢慢地，哦，太慢了，他离岸边越来越近。那里可能有什么新的危险在等着他，他不知道。他从来没有到过大河的这一边。他对这一边的情况一无所知。但不确定总比身后确定的危险好。他能听到船桨的声音，猎人正尽力在他到达岸边之前追上他。
-
-轻足挣扎着。终于他的脚碰到了水底。他踉踉跄跄地穿过岸边的一些灌木丛走上岸来，然后有那么一瞬间他觉得自己的心停止了跳动。正前方站着一个人。他来到了那个人家的后院。很难说谁更惊讶，轻足还是那个人。就在那一刻，轻足绝望地放弃了。他跑不动了。他连走路都勉强。大河对岸被猎犬长距离追赶，加上大河里的漫长游泳，已经耗尽了他所有的力气。
-
-轻足心中没有一丝希望了。他只是站在那里发抖，一半是因为恐惧，一半是因为疲惫。然后一件令人惊讶的事情发生了。那个人轻声说话了。他走过来，不是威胁性的，而是慢慢的，带着友好的方式。他走到轻足身后，然后径直朝他走来。轻足又走了几步，那个人跟在后面，仍然轻声说着话。他慢慢地引导轻足往前走，把他赶向一个敞开的棚子，里面有一堆干草。轻足不知怎么就明白了他找到了一个朋友。于是他走进敞开的棚子，长叹一声，躺在了柔软的干草上。
-
-## XXIV The Hunter Is Disappointed / 猎人失望了
-
-===Original===
-How he knew he was safe, Lightfoot the Deer couldn't have told you. He just knew it, that was all. He couldn't understand a word said by the man in whose yard he found himself when he climbed the bank after his long swim across the Big River. But he didn't have to understand words to know that he had found a friend. So he allowed the man to drive him gently over to an open shed where there was a pile of soft hay and there he lay down, so tired that it seemed to him he couldn't move another step.
-It was only a few minutes later that the hunter who had followed Lightfoot across the River reached the bank and scrambled out of his boat. Lightfoot's friend was waiting just at the top of the bank. Of course the hunter saw him at once.
-"Hello, Friend!" cried the hunter. "Did you see a Deer pass this way a few minutes ago? He swam across the river, and if I know anything about it he's too tired to travel far now. I've been hunting that fellow for several days, and if I have any luck at all I ought to get him this time."
-"I'm afraid you won't have any luck at all," said Lightfoot's friend. "You see, I don't allow any hunting on my land."
-The hunter looked surprised, and then his surprise gave way to anger. "You mean," said he, "that you intend to get that Deer yourself."
-Lightfoot's friend shook his head. "No," said he, "I don't mean anything of the kind. I mean that that Deer is not to be killed if I can prevent it, and while it is on my land, I think I can. The best thing for you to do, my friend, is to get into your boat and row back where you came from. Are those your hounds barking over there?"
-"No," replied the hunter promptly. "I know the law just as well as you do, and it is against the law to hunt Deer with dogs. I don't even know who owns those two hounds over there."
-"That may be true," replied Lightfoot's friend. "I don't doubt it is true. But you are willing to take advantage of the fact that the dogs of someone else have broken the law. You knew that those dogs had driven that Deer into the Big River and you promptly took advantage of the fact to try to reach that Deer before he could get across. You are not hunting for the pleasure of hunting but just to kill. You don't know the meaning of justice or fairness. Now get off my land. Get back into your boat and off my land as quick as you can. That Deer is not very far from here and so tired that he cannot move. Just as long as he will stay here, he will be safe, and I hope he will stay until this miserable hunting season is ended. Now go."
-Muttering angrily, the hunter got back into his boat and pushed off, but he didn't row back across the river.
-===Chinese===
-
-## XXIV The Hunter Is Disappointed / 猎人失望了
-
-白尾鹿轻足怎么知道自己安全了，他自己也说不出来。他就是知道，仅此而已。他听不懂在他渡过大河爬上岸后所在的那个院子里的人说的话。但他不需要理解语言就知道他找到了一个朋友。于是他让那个人轻轻地把他赶到一个敞开的棚子里，那里有一堆柔软的干草，他在那里躺下来，累得好像再也走不动一步了。
-
-仅仅几分钟后，跟踪轻足渡过大河的猎人到达了岸边，从船上爬了上来。轻足的朋友就在岸顶上等着。猎人当然立刻看到了他。
-
-"你好，朋友！"猎人喊道，"你几分钟前有没有看到一只鹿从这里经过？他游过了大河，如果我了解情况的话，他现在太累了走不了多远。我追那个家伙好几天了，如果运气好的话，这次我应该能抓到他。"
-
-"恐怕你一点运气也不会有，"轻足的朋友说，"你看，我不允许在我的土地上打猎。"
-
-猎人看起来很惊讶，然后惊讶变成了愤怒。"你的意思是，"他说，"你自己打算抓住那只鹿。"
-
-轻足的朋友摇了摇头。"不，"他说，"我不是那个意思。我的意思是，只要我能阻止，那只鹿就不会被杀死，而它在我的土地上，我想我能阻止。你最好做的事，朋友，就是回到你的船上，划回你来的地方。那边那些猎犬是你的吗？"
-
-"不是，"猎人立刻回答，"我和你一样清楚法律，用狗追鹿是违法的。我甚至不知道那边那两只猎犬是谁的。"
-
-"那可能是真的，"轻足的朋友回答，"我不怀疑那是真的。但你愿意利用别人的狗违法的事实。你知道那些狗把那只鹿赶进了大河，你立刻利用这个事实试图在那只鹿渡河之前追上他。你不是为了打猎的乐趣而打猎，只是为了杀戮。你不懂什么是公正或公平。现在离开我的土地。回到你的船上，尽快离开我的土地。那只鹿离这里不远，而且累得走不动了。只要他待在这里，他就是安全的，我希望他能待到这个悲惨的猎季结束。现在走吧。"
-
-猎人愤怒地嘀咕着，回到了船上划走了，但他没有划回对岸。
-
-## XXV The Hunter Lies in Wait / 猎人埋伏等待
-
-===Original===
-If ever there was an angry hunter, it was the one who had followed Lightfoot the Deer across the Big River. When he was ordered to get off the land where Lightfoot had climbed out, he got back into his boat, but he didn't row back to the other side. Instead, he rowed down the river, finally landing on the same side but on land which Lightfoot's friend did not own.
-"When that Deer has become rested he'll become uneasy," thought the hunter. "He won't stay on that man's land. He'll start for the nearest woods. I'll go up there and wait for him. I'll get that Deer if only to spite that fellow back there who drove me off. Had it not been for him, I'd have that Deer right now. He was too tired to have gone far. He's got the handsomest pair of antlers I've seen for years. I can sell that head of his for a good price."
-So the hunter tied his boat to a tree and once more climbed out. He climbed up the bank and studied the land. Across a wide meadow he could see a brushy old pasture and back of that some thick woods. He grinned.
-"That's where that Deer will head for," he decided. "There isn't any other place for him to go. All I've got to do is be patient and wait."
-So the hunter took his terrible gun and tramped across the meadow to the brush-grown pasture. There he hid among the bushes where he could peep out and watch the land of Lightfoot's friend. He was still angry because he had been prevented from shooting Lightfoot. At the same time he chuckled, because he thought himself very smart. Lightfoot couldn't possibly reach the shelter of the woods without giving him a shot, and he hadn't the least doubt that Lightfoot would start for the woods just as soon as he felt able to travel. So he made himself comfortable and prepared to wait the rest of the day, if necessary.
-Now Lightfoot's friend who had driven the hunter off had seen him row down the river and he had guessed just what was in that hunter's mind. "We'll fool him," said he, chuckling to himself, as he walked back towards the shed where poor Lightfoot was resting.
-He did not go too near Lightfoot, for he did not want to alarm him. He just kept within sight of Lightfoot, paying no attention to him but going about his work. You see, this man loved and understood the little people of the Green Forest and the Green Meadows, and he knew that there was no surer way of winning Lightfoot's confidence and trust than by appearing to take no notice of him. Lightfoot, watching him, understood. He knew that this man was a friend and would do him no harm. Little by little, the wonderful, blessed feeling of safety crept over Lightfoot. No hunter could harm him here.
-===Chinese===
-
-## XXV The Hunter Lies in Wait / 猎人埋伏等待
-
-如果说有过愤怒的猎人的话，那就是那个跟踪白尾鹿轻足渡过大河的猎人。当他被赶下轻足上岸的那片土地时，他回到了船上，但他没有划回对岸。相反，他沿河划了下去，最终在同一侧上了岸，但在轻足朋友不拥有的土地上。
-
-"等那只鹿休息够了，他就会不安了，"猎人想，"他不会待在那个人的土地上。他会朝最近的树林走去。我去那里等着他。我要抓住那只鹿，就为了报复那个把我赶走的家伙。要不是他，我早就抓住那只鹿了。他太累了走不远。他有一对这么多年来我见过的最漂亮的鹿角。我可以用他的鹿头卖个好价钱。"
-
-于是猎人把船拴在树上，再次爬了上来。他爬上岸，研究地形。穿过一片宽阔的草地，他可以看到一片长满灌木的旧牧场，牧场后面是一些茂密的树林。他咧嘴笑了。
-
-"那只鹿一定会朝那里去，"他断定，"他没有别的地方可去。我要做的就是耐心等待。"
-
-于是猎人拿起他那把可怕的枪，穿过草地来到长满灌木的旧牧场。他藏在灌木丛中，可以偷偷观察轻足朋友的土地。他仍然因为被阻止射杀轻足而愤怒。同时他又暗自得意，因为他觉得自己很聪明。轻足不可能在不给他一个射击机会的情况下到达树林的庇护所，他毫不怀疑轻足一旦觉得能走动了就会朝树林走去。于是他安顿下来，准备在必要时等上一整天。
-
-那个赶走猎人的轻足的朋友看到他沿河划下去了，他猜到了那个猎人心里在想什么。"我们来骗骗他，"他一边朝可怜的轻足休息的棚子走去，一边暗自嘀咕道。
-
-他没有太靠近轻足，因为他不想惊动他。他只是保持在轻足能看到的范围内，不去打扰他，只是干自己的活。你看，这个人热爱并了解绿森林和绿草地上的小家伙们，他知道赢得轻足的信任没有比假装不去注意他更可靠的方法了。轻足观察着他，明白了。他知道这个人是朋友，不会伤害他。渐渐地，那种美妙的、幸福的安全感笼罩了轻足。在这里没有猎人能伤害他。
-
-## XXVI Lightfoot Does the Wise Thing / 轻足做了明智的事
-
-===Original===
-All the rest of that day the hunter with the terrible gun lay hidden in the bushes of the pasture where he could watch for Lightfoot the Deer to leave the place of safety he had found. It required a lot of patience on the part of the hunter, but the hunter had plenty of patience. It sometimes seems as if hunters have more patience than any other people.
-But this hunter waited in vain. Jolly, round, red Mr. Sun sank down in the west to his bed behind the Purple Hills. The Black Shadows crept out and grew blacker. One by one the stars began to twinkle. Still the hunter waited, and still there was no sign of Lightfoot. At last it became so dark that it was useless for the hunter to remain longer. Disappointed and once more becoming angry, he tramped back to the Big River, climbed into his boat and rowed across to the other side. Then he tramped home and his thoughts were very bitter. He knew that he could have shot Lightfoot had it not been for the man who had protected the Deer. He even began to suspect that this man had himself killed Lightfoot, for he had been sure that as soon as he had become rested Lightfoot would start for the woods, and Lightfoot had done nothing of the kind. In fact, the hunter had not had so much as another glimpse of Lightfoot.
-The reason that the hunter had been so disappointed was that Lightfoot was smart. He was smart enough to understand that the man who was saving him from the hunter had done it because he was a true friend. All the afternoon Lightfoot had rested on a bed of soft hay in an open shed and had watched this man going about his work and taking the utmost care to do nothing to frighten Lightfoot.
-"He not only will let no one else harm me, but he himself will not harm me," thought Lightfoot. "As long as he is near, I am safe. I'll stay right around here until the hunting season is over, then I'll swim back across the Big River to my home in the dear Green Forest."
-So all afternoon Lightfoot rested and did not so much as put his nose outside that open shed. That is why the hunter got no glimpse of him. When it became dark, so dark that he knew there was no longer danger, Lightfoot got up and stepped out under the stars. He was feeling quite himself again. His splendid strength had returned. He bounded lightly across the meadow and up into the brushy pasture where the hunter had been hidden. There and in the woods back of the pasture he browsed, but at the first hint of the coming of another day, Lightfoot turned back, and when his friend, the farmer, came out early in the morning to milk the cows, there was Lightfoot back in the open shed. The farmer smiled. "You are as wise as you are handsome, old fellow," said he.
-===Chinese===
-
-## XXVI Lightfoot Does the Wise Thing / 轻足做了明智的事
-
-那天余下的时间里，拿着可怕枪支的猎人一直藏在牧场的灌木丛中，等着白尾鹿轻足离开他找到的安全之地。这需要很大的耐心，但猎人有足够的耐心。有时候猎人似乎比其他任何人都更有耐心。
-
-但这个猎人白等了。快乐、圆滚滚、红彤彤的太阳先生在西边沉到了紫山后面。黑影悄悄蔓延，越来越黑。星星一颗一颗地开始闪烁。猎人还在等，但仍然没有轻足的迹象。终于天黑得猎人再待下去也没用了。失望而又一次愤怒起来的他，踏上了回大河的路，爬上了船，划到了对岸。然后他走回家，心中满是苦涩。他知道要不是那个保护鹿的人，他本可以射杀轻足的。他甚至开始怀疑这个人自己杀了轻足，因为他确信轻足一旦休息够了就会朝树林走去，而轻足根本没有这样做。事实上，猎人连轻足的影子都没有再看到。
-
-猎人如此失望的原因是轻足很聪明。他聪明到明白那个从猎人手中救了他的人这样做是因为他是真正的朋友。整个下午轻足都在敞开的棚子里柔软的干草上休息，看着这个人干他的活，格外小心不做任何惊吓轻足的事。
-
-"他不仅不会让任何人伤害我，他自己也不会伤害我，"轻足想，"只要他在附近，我就是安全的。我就待在这里附近，直到猎季结束，然后我再游过大河回到我在亲爱的绿森林里的家。"
-
-于是整个下午轻足都在休息，连鼻子都没有伸出那个敞开的棚子。这就是为什么猎人连他的影子都没有看到。天黑了，黑到他知道不再有危险时，轻足站起来走到星空下。他感觉完全恢复了。他那出色的力量回来了。他轻快地跳过草地，来到猎人藏身的长满灌木的旧牧场。在那里和牧场后面的树林里他吃草，但一有迹象表明新的一天即将来临，轻足就往回走，当他的朋友——那个农夫——一早出来挤奶时，轻足已经回到了敞开的棚子里。农夫笑了。"你和你一样英俊一样聪明，老伙计，"他说。
-
-## XXVII Sammy Jay Worries / 松鸦萨米担心
-
-===Original===
-It isn't often Sammy Jay worries about anybody but himself. Truth to tell, he doesn't worry about himself very often. You see, Sammy is smart, and he knows he is smart. Under that pointed cap of his are some of the cleverest wits in all the Green Forest. Sammy seldom worries about himself because he feels quite able to take care of himself.
-But Sammy Jay was worrying now. He was worrying about Lightfoot the Deer. Yes, sir, Sammy Jay was worrying about Lightfoot the Deer. For two days he had been unable to find Lightfoot or any trace of Lightfoot. But he did find plenty of hunters with terrible guns. It seemed to him that they were everywhere in the Green Forest. Sammy began to suspect that one of them must have succeeded in killing Lightfoot the Deer.
-Sammy knew all of Lightfoot's hiding-places. He visited every one of them. Lightfoot wasn't to be found, and no one whom Sammy met had seen Lightfoot for two days.
-Sammy felt badly. You see, he was very fond of Lightfoot. You remember it was Sammy who warned Lightfoot of the coming of the hunter on the morning when the dreadful hunting season began. Ever since the hunting season had opened, Sammy had done his best to make trouble for the hunters. Whenever he had found one of them he had screamed at the top of his voice to warn everyone within hearing just where that hunter was. Once a hunter had lost his temper and shot at Sammy, but Sammy had suspected that something of the kind might happen, and he had taken care to keep just out of reach. Sammy had known all about the chasing of Lightfoot by the hounds. Everybody in the Green Forest had known about it. You see, everybody had heard the voices of those hounds. Once, Lightfoot had passed right under the tree in which Sammy was sitting, and a few moments later the two hounds had passed with their noses to the ground as they followed Lightfoot's trail. That was the last Sammy had seen of Lightfoot. He had been able to save Lightfoot from the hunters, but he couldn't save him from the hounds.
-The more Sammy thought things over, the more he worried. "I am afraid those hounds drove him out where a hunter could get a shot and kill him, or else that they tired him out and killed him themselves," thought Sammy. "If he were alive, somebody certainly would have seen him and nobody has, since the day those hounds chased him. I declare, I have quite lost my appetite worrying about him. If Lightfoot is dead, and I am almost sure he is, the Green Forest will never seem the same."
-===Chinese===
-
-## XXVII Sammy Jay Worries / 松鸦萨米担心
-
-松鸦萨米很少为除自己以外的任何人担心。说实话，他连自己都很少担心。你看，萨米很聪明，而且他知道他很聪明。在他那尖尖的帽子下面有着绿森林里最聪明的头脑。萨米很少为自己担心，因为他觉得自己完全能照顾好自己。
-
-但松鸦萨米现在正在担心。他在担心白尾鹿轻足。是的，先生，松鸦萨米在担心白尾鹿轻足。两天来他一直找不到轻足或轻足的任何踪迹。但他确实找到了很多拿着可怕枪支的猎人。在他看来，他们到处都是，在绿森林的每个角落。萨米开始怀疑他们中一定有人成功杀死了白尾鹿轻足。
-
-萨米知道轻足所有的藏身之处。他每一个都去找过了。找不到轻足，萨米遇到的人也都没有在两天内见过轻足。
-
-萨米很难过。你看，他非常喜欢轻足。你还记得那个可怕的猎季开始的那天早上，正是萨米警告了轻足猎人要来。从猎季开放以来，萨米就一直尽力给猎人制造麻烦。每次他发现一个猎人，他就扯着嗓子尖叫，警告所有能听到的人猎人在哪里。有一次一个猎人生气了，朝萨米开枪，但萨米早就怀疑这种事情可能发生，他小心地保持在射程之外。萨米知道猎犬追赶轻足的全部经过。绿森林里的每个人都知道。你看，每个人都听到了那些猎犬的声音。有一次，轻足正好从萨米坐的树下经过，不一会儿两只猎犬鼻子贴着地面追踪轻足的气味经过了。那是萨米最后一次看到轻足。他能把轻足从猎人手中救出来，但他无法把他从猎犬手中救出来。
-
-萨米越想越担心。"我怕那些猎犬把他赶到了一个猎人能开枪射杀他的地方，或者把他累坏了自己杀死了他，"萨米想，"如果他还活着，肯定会有人看到他，但自从那些猎犬追赶他的那天起，没有人看到过他。我发誓，担心他我已经完全没有胃口了。如果轻足死了——我几乎可以肯定他死了——绿森林就再也不会像从前一样了。"
-
-## XXVIII The Hunting Season Ends / 猎季结束了
-
-===Original===
-The very worst things come to an end at last. No matter how bad a thing is, it cannot last forever. So it was with the hunting season for Lightfoot the Deer. There came a day when the law protected all Deer — a day when the hunters could no longer go searching for Lightfoot.
-Usually there was great rejoicing among the little people of the Green Forest and the Green Meadows when the hunting season ended and they knew that Lightfoot would be in no more danger until the next hunting season. But this year there was no rejoicing. You see, no one could find Lightfoot. The last seen of him was when he was running for his life with two hounds baying on his trail and the Green Forest filled with hunters watching for a chance to shoot him.
-Sammy Jay had hunted everywhere through the Green Forest. Blacky the Crow, whose eyes are quite as sharp as those of Sammy Jay, had joined in the search. They had found no trace of Lightfoot. Paddy the Beaver said that for three days Lightfoot had not visited his pond for a drink. Billy Mink, who travels up and down the Laughing Brook, had looked for Lightfoot's footprints in the soft earth along the banks and had found only old ones. Jumper the Hare had visited Lightfoot's favorite eating places at night, but Lightfoot had not been in any of them.
-"I tell you what it is," said Sammy Jay to Bobby Coon, "something has happened to Lightfoot. Either those hounds caught him and killed him, or he was shot by one of those hunters. The Green Forest will never be the same without him. I don't think I shall want to come over here very much. There isn't one of all the other people who live in the Green Forest who would be missed as Lightfoot will be."
-Bobby Coon nodded. "That's true, Sammy," said he. "Without Lightfoot, the Green Forest will never be the same. He never harmed anybody. Why those hunters should have been so anxious to kill one so beautiful is something I can't understand. For that matter, I don't understand why they want to kill any of us. If they really needed us for food, it would be a different matter, but they don't. Have you been up in the Old Pasture and asked Old Man Coyote if he has seen anything of Lightfoot?"
-Sammy nodded. "I've been up there twice," said he. "Old Man Coyote has been lying very low during the days, but nights he has done a lot of traveling. You know Old Man Coyote has a mighty good nose, but not once since the day those hounds chased Lightfoot has he found so much as a tiny whiff of Lightfoot's scent. I thought he might have found the place where Lightfoot was killed, but he hasn't, although he has looked for it. Well, the hunting season for Lightfoot is over, but I am afraid it has ended too late."
-===Chinese===
-
-## XXVIII The Hunting Season Ends / 猎季结束了
-
-最糟糕的事情终究会结束。无论一件事多么糟糕，它都不会永远持续下去。白尾鹿轻足的猎季也是如此。终于有一天法律保护了所有的鹿——猎人不能再搜寻轻足了。
-
-通常当猎季结束，大家知道轻足在下一个猎季之前不会再有危险时，绿森林和绿草地上的小家伙们会非常高兴。但今年没有高兴。你看，没有人能找到轻足。最后一次看到他是他为了保命奔跑的时候，两只猎犬在他身后吠叫，绿森林里到处都是等着机会射杀他的猎人。
-
-松鸦萨米搜遍了绿森林的每个角落。乌鸦布莱基——他的眼睛和松鸦萨米一样锐利——也加入了搜索。他们没有找到轻足的任何踪迹。海狸帕迪说轻足三天没有来他的池塘喝水了。在笑溪上下游活动的水貂比利在河岸的松软泥土里寻找轻足的脚印，只找到了旧的。野兔跳跳在夜里去了轻足常去的觅食场所，但轻足不在任何一个地方。
-
-"我跟你说，"松鸦萨米对博比·浣熊说，"轻足出事了。要么那些猎犬抓住了他杀了他，要么他被哪个猎人射杀了。没有他，绿森林再也不会和从前一样了。我想我不会太想来这里了。绿森林里住着的所有其他居民，没有一个会像轻足那样让人想念。"
-
-博比·浣熊点了点头。"没错，萨米，"他说，"没有轻足，绿森林再也不会和从前一样了。他从来没有伤害过任何人。那些猎人为什么这么急切地想杀死这么美丽的一个家伙，我搞不明白。其实，我搞不懂他们为什么想杀我们中的任何一个。如果他们真的需要我们当食物，那是另一回事，但他们不需要。你去过老牧场问老郊狼 有没有看到轻足吗？"
-
-萨米点了点头。"我去过两次，"他说，"老郊狼 白天一直躲着不出来，但夜里他走了很多路。你知道老郊狼 的鼻子很灵，但自从那些猎犬追赶轻足的那天起，他连轻足的一丝气味都没有找到。我以为他可能找到了轻足被杀的地方，但他没有找到，尽管他一直在找。唉，轻足的猎季结束了，但我怕结束得太迟了。"
-
-## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
-
-===Original===
-It was the evening of the day after the closing of the hunting season for Lightfoot the Deer. Jolly, round, red Mr. Sun had gone to bed behind the Purple Hills, and the Black Shadows had crept out across the Big River. Mr. and Mrs. Quack were getting their evening meal among the brown stalks of the wild rice along the edge of the Big River. They took turns in searching for the rice grains in the mud. While Mrs. Quack tipped up and seemed to stand on her head as she searched in the mud for rice, Mr. Quack kept watch for possible danger. Then Mrs. Quack took her turn at keeping watch, while Mr. Quack stood on his head and hunted for rice.
-It was wonderfully quiet and peaceful. There was not even a ripple on the Big River. It was so quiet that they could hear the barking of a dog at a farmhouse a mile away. They were far enough out from the bank to have nothing to fear from Reddy Fox or Old Man Coyote. So they had nothing to fear from anyone save Hooty the Owl. It was for Hooty that they took turns in watching. It was just the hour when Hooty likes best to hunt.
-By and by they heard Hooty's hunting call. It was far away in the Green Forest. Then Mr. and Mrs. Quack felt easier, and they talked in low, contented voices. They felt that for a while at least there was nothing to fear.
-Suddenly a little splash out in the Big River caught Mr. Quack's quick ear. As Mrs. Quack brought her head up out of the water, Mr. Quack warned her to keep quiet. Noiselessly they swam among the brown stalks until they could see out across the Big River. There was another little splash out there in the middle. It wasn't the splash made by a fish; it was a splash made by something much bigger than any fish. Presently they made out a silver line moving towards them from the Black Shadows. They knew exactly what it meant. It meant that someone was out there in the Big River moving towards them. Could it be a boat containing a hunter?
-With their necks stretched high, Mr. and Mrs. Quack watched. They were ready to take to their strong wings the instant they discovered danger. But they did not want to fly until they were sure that it *was* danger approaching. They were startled, very much startled.
-Presently they made out what looked like the branch of a tree moving over the water towards them. That was queer, very queer. Mr. Quack said so. Mrs. Quack said so. Both were growing more and more suspicious. They couldn't understand it at all, and it is always best to be suspicious of things you cannot understand. Mr. and Mrs. Quack half lifted their wings to fly.
-===Chinese===
-
-## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
-
-那是白尾鹿轻足猎季结束后的第二天傍晚。快乐、圆滚滚、红彤彤的太阳先生已经到紫山后面睡觉去了，黑影已经蔓延到了大河上。鸭先生和鸭太太在大河岸边野生稻的褐色茎秆间觅食晚餐。他们轮流在泥地里寻找稻粒。当鸭太太倒立着、似乎头朝下站在泥地里找稻米时，鸭先生负责警戒可能的危险。然后鸭太太接班警戒，鸭先生则头朝下找稻米。
-
-非常安静祥和。大河上连一丝涟漪都没有。安静得能听到一英里外农舍里狗的叫声。他们离岸边足够远，不用担心狐狸雷迪或老郊狼。所以除了猫头鹰胡蒂，他们谁都不用怕。他们轮流警戒的就是胡蒂。正是胡蒂最喜欢打猎的时候。
-
-终于他们听到了胡蒂的猎叫声。声音在绿森林的远处。鸭先生和鸭太太觉得轻松了些，低声说着满足的话。他们觉得至少在一段时间内没什么好怕的了。
-
-突然大河上的一声轻微溅水声被鸭先生敏锐的耳朵捕捉到了。鸭太太刚把头从水里抬起来，鸭先生就警告她保持安静。他们无声地在褐色茎秆间游动，直到能看到大河对岸。大河中央又传来一声轻微的溅水声。那不是鱼溅起的水花；那是比任何鱼都大得多的东西溅起的水花。不久他们辨认出一条银色的线从黑影中朝他们移动。他们完全明白那意味着什么。意味着有什么东西在大河里朝他们移动。会不会是一艘载着猎人的船？
-
-鸭先生和鸭太太伸长脖子观察着。一旦发现危险，他们随时准备展翅高飞。但他们不想在确定那*确实*是危险逼近之前就飞走。他们受了惊，非常受惊。
-
-不久他们辨认出看起来像一根树枝的东西在水面上朝他们移动。这很奇怪，非常奇怪。鸭先生这么说了。鸭太太也这么说了。他们都越来越起疑了。他们完全搞不懂，对搞不懂的东西总是保持怀疑为好。鸭先生和鸭太太半展开翅膀准备飞走。
-
-## XXX The Mystery Is Solved / 谜团解开了
-
-===Original===
-It was very mysterious. Yes, sir, it was very mysterious. Mr. Quack thought so. Mrs. Quack thought so. There, out in the Big River, in the midst of the Black Shadows, was something which looked like the branch of a tree. But instead of moving down the river, as the branch of a tree would if it were floating, this was coming straight across the river as if it were swimming. But how could the branch of a tree swim? That was too much for Mr. Quack. It was too much for Mrs. Quack.
-So they sat perfectly still among the brown stalks of the wild rice along the edge of the Big River, and not for a second did they take their eyes from that strange thing moving towards them. They were ready to spring into the air and trust to their swift wings the instant they should detect danger. But they did not want to fly unless they had to. Besides, they were curious. They were very curious indeed. They wanted to find out what that mysterious thing moving through the water towards them was.
-So Mr. and Mrs. Quack watched that thing that looked like a swimming branch draw nearer and nearer, and the nearer it drew the more they were puzzled, and the more curious they felt. If it had been the pond of Paddy the Beaver instead of the Big River, they would have thought it was Paddy swimming with a branch for his winter food pile. But Paddy the Beaver was way back in his own pond, deep in the Green Forest, and they knew it. So this thing became more and more of a mystery. The nearer it came, the more nervous and anxious they grew, and at the same time the greater became their curiosity.
-At last Mr. Quack felt that not even to gratify his curiosity would it be safe to wait longer. He prepared to spring into the air, knowing that Mrs. Quack would follow him. It was just then that a funny little sound reached him. It was half snort, half cough, as if someone had sniffed some water up his nose. There was something familiar about that sound. Mr. Quack decided to wait a few minutes longer.
-"I'll wait," thought Mr. Quack, "until that thing, whatever it is, comes out of those Black Shadows into the moonlight. Somehow I have a feeling that we are in no danger."
-So Mr. and Mrs. Quack waited and watched. In a few minutes the thing that looked like the branch of a tree came out of the Black Shadows into the moonlight, and then the mystery was solved. It was a mystery no longer. They saw that they had mistaken the antlers of Lightfoot the Deer for the branch of a tree. Lightfoot was swimming across the Big River on his way back to his home in the Green Forest. At once Mr. and Mrs. Quack swam out to meet him and to tell him how glad they were that he was alive and safe.
-===Chinese===
-
-## XXX The Mystery Is Solved / 谜团解开了
-
-非常神秘。是的，先生，非常神秘。鸭先生这么认为。鸭太太也这么认为。在大河中央，黑影之中，有一个看起来像树枝的东西。但它没有像漂浮的树枝那样顺流而下，而是径直横穿大河，好像在游泳。但树枝怎么可能游泳呢？鸭先生搞不懂。鸭太太也搞不懂。
-
-于是他们一动不动地坐在大河岸边野生稻的褐色茎秆间，一秒钟也没有把目光从那个朝他们移动的奇怪东西上移开。一旦发现危险，他们随时准备弹射到空中，依靠他们快速的翅膀逃生。但他们不想在万不得已之前飞走。而且他们很好奇。他们确实非常好奇。他们想弄清楚那个在水里朝他们移动的神秘东西到底是什么。
-
-于是鸭先生和鸭太太看着那个看起来像一根游泳的树枝的东西越来越近，它越近他们就越困惑，也越好奇。如果这里是海狸帕迪的池塘而不是大河，他们会以为是帕迪拖着一根树枝去他的冬季食物堆。但海狸帕迪在他自己池塘的深处，在绿森林里，他们知道这一点。所以这个东西变得越来越神秘。它越近，他们就越紧张越焦虑，同时好奇心也越大。
-
-终于鸭先生觉得即使为了满足好奇心也不能再等下去了。他准备弹射到空中，知道鸭太太会跟着他。就在这时，一个奇怪的小声音传到他耳中。那声音半是喷鼻息，半是咳嗽，好像有人把水吸进了鼻子里。这声音有点熟悉。鸭先生决定再等几分钟。
-
-"我等等，"鸭先生想，"等那个东西——不管它是什么——从那些黑影里出来到月光下。不知怎么的，我觉得我们没有危险。"
-
-于是鸭先生和鸭太太等着看着。不一会儿，那个看起来像树枝的东西从黑影中出来到了月光下，谜团就解开了。它不再是谜了。他们发现他们把白尾鹿轻足的鹿角误认为是一根树枝。轻足正在游过大河，回到他在绿森林里的家。鸭先生和鸭太太立刻游过去迎接他，告诉他他们多么高兴他还活着、平安无事。
-
-## XXXI A Surprising Discovery / 一个惊人的发现
-
-===Original===
-Probably there was no happier Thanksgiving in all the Great World than the Thanksgiving of Lightfoot the Deer, when the dreadful hunting season ended and he was once more back in his beloved Green Forest with nothing to fear. All his neighbors called on him to tell him how glad they were that he had escaped and how the Green Forest would not have been the same if he had not returned. So Lightfoot roamed about without fear and was happy. It seemed to him that he could not be happier. There was plenty to eat and that blessed feeling of nothing to fear. What more could anyone ask? He began to grow sleek and fat and handsomer than ever. The days were growing colder and the frosty air made him feel good.
-Just at dusk one evening he went down to his favorite drinking place at the Laughing Brook. As he put down his head to drink he saw something which so surprised him that he quite forgot he was thirsty. What do you think it was he saw? It was a footprint in the soft mud. Yes, sir, it was a footprint.
-For a long time Lightfoot stood staring at that footprint. In his great, soft eyes was a look of wonder and surprise. You see, that footprint was exactly like one of his own, only smaller. To Lightfoot it was a very wonderful footprint. He was quite sure that never had he seen such a dainty footprint. He forgot to drink. Instead, he began to search for other footprints, and presently he found them. Each was as dainty as that first one.
-Who could have made them? That is what Lightfoot wanted to know and what he meant to find out. It was clear to him that there was a stranger in the Green Forest, and somehow he didn't resent it in the least. In fact, he was glad. He couldn't have told why, but it was true.
-Lightfoot put his nose to the footprints and sniffed of them. Even had he not known by looking at those prints that they had been made by a stranger, his nose would have told him this. A great longing to find the maker of those footprints took possession of him. He lifted his handsome head and listened for some slight sound which might show that the stranger was near. With his delicate nostrils he tested the wandering little Night Breezes for a stray whiff of scent to tell him which way to go. But there was no sound and the wandering little Night Breezes told him nothing. Lightfoot followed the dainty footprints up the bank. There they disappeared, for the ground was hard. Lightfoot paused, undecided which way to go.
-===Chinese===
-
-## XXXI A Surprising Discovery / 一个惊人的发现
-
-大概整个大世界上没有比白尾鹿轻足更快乐的感恩节了——可怕的猎季结束了，他又回到了心爱的绿森林，什么都不用怕了。所有的邻居都来看他，告诉他他们多么高兴他逃过了劫难，如果他没有回来绿森林会多么不一样。于是轻足无所畏惧地四处漫游，非常快乐。在他看来他不可能更快乐了。有充足的食物和那种什么都不用怕的幸福感觉。还能要求什么呢？他开始变得毛色光滑、胖乎乎的，比以前更英俊了。天气越来越冷，清新的空气让他感觉很好。
-
-一天傍晚黄昏时分，他来到笑溪边他最爱的喝水处。当他低下头喝水时，他看到了一样东西，惊讶得完全忘了口渴。你猜他看到了什么？泥地里的一个脚印。是的，先生，一个脚印。
-
-轻足站在那里盯着那个脚印看了很长时间。他那双温柔的大眼睛里充满了惊奇和惊讶。你看，那个脚印和他自己的完全一样，只是更小。对轻足来说，这是一个非常奇妙的脚印。他确信他从来没有见过如此精致的脚印。他忘了喝水。相反，他开始寻找其他的脚印，不久他就找到了。每一个都和第一个一样精致。
-
-是谁留下的呢？这是轻足想知道的，也是他要弄清楚的。他清楚地知道绿森林里有一个陌生人，而且他不知怎么一点也不反感。事实上，他很高兴。他说不出为什么，但这是真的。
-
-轻足把鼻子凑到那些脚印上嗅了嗅。即使他不看那些脚印就知道它们是陌生人留下的，他的鼻子也会告诉他。一种强烈的渴望占据了他——找到这些脚印的主人。他抬起英俊的头，倾听任何可能表明陌生人就在附近的声音。他用灵敏的鼻孔测试游荡的夜风，寻找一缕气味告诉他该往哪里走。但没有声音，游荡的夜风什么也没告诉他。轻足沿着精致的脚印上了岸。在那里脚印消失了，因为地面很硬。轻足停下来，犹豫着该往哪走。
-
-## XXXII Lightfoot Sees the Stranger / 轻足看到了陌生人
-
-===Original===
-Lightfoot the Deer was unhappy. It was a strange unhappiness, an unhappiness such as he had never known before. You see, he had discovered that there was a stranger in the Green Forest, a stranger of his own kind, another Deer. He knew it by dainty footprints in the mud along the Laughing Brook and on the edge of the pond of Paddy the Beaver. He knew it by other signs which he ran across every now and then. But search as he would, he was unable to find that newcomer. He had searched everywhere but always he was just too late. The stranger had been and gone.
-Now there was no anger in Lightfoot's desire to find that stranger. Instead, there was a great longing. For the first time in his life Lightfoot felt lonely. So he hunted and hunted and was unhappy. He lost his appetite. He slept little. He roamed about uneasily, looking, listening, testing every Merry Little Breeze, but all in vain.
-Then, one never-to-be-forgotten night, as he drank at the Laughing Brook, a strange feeling swept over him. It was the feeling of being watched. Lightfoot lifted his beautiful head and a slight movement caught his quick eye and drew it to a thicket not far away. The silvery light of gentle Mistress Moon fell full on that thicket, and thrust out from it was the most beautiful head in all the Great World. At least, that is the way it seemed to Lightfoot, though to tell the truth it was not as beautiful as his own, for it was uncrowned by antlers. For a long minute Lightfoot stood gazing. A pair of wonderful, great, soft eyes gazed back at him. Then that beautiful head disappeared.
-With a mighty bound, Lightfoot cleared the Laughing Brook and rushed over to the thicket in which that beautiful head had disappeared. He plunged in, but there was no one there. Frantically he searched, but that thicket was empty. Then he stood still and listened. Not a sound reached him. It was as still as if there were no other living things in all the Green Forest. The beautiful stranger had slipped away as silently as a shadow.
-All the rest of that night Lightfoot searched through the Green Forest but his search was in vain. The longing to find that beautiful stranger had become so great that he fairly ached with it. It seemed to him that until he found her he could know no happiness.
-===Chinese===
-
-## XXXII Lightfoot Sees the Stranger / 轻足看到了陌生人
-
-白尾鹿轻足不快乐了。那是一种奇怪的不快乐，一种他从未经历过的不快乐。你看，他发现绿森林里有一个陌生人，一个和他同类的陌生人，另一只鹿。他在笑溪边和帕迪池塘边的泥地里精致的脚印上知道了这一点。他在偶尔遇到的其他痕迹上也知道了这一点。但他怎么找也找不到那个新来者。他到处搜寻，但总是来迟一步。那个陌生人来了又走了。
-
-现在轻足寻找那个陌生人时没有愤怒。相反，他有一种强烈的渴望。轻足一生中第一次感到了孤独。所以他不停地寻找，不停地寻找，非常不快乐。他没了胃口。他睡得很少。他不安地四处漫游，观察、倾听、测试每一缕快乐的小微风，但都是徒劳。
-
-然后，在一个永生难忘的夜晚，当他在笑溪边喝水时，一种奇怪的感觉笼罩了他。那是被注视的感觉。轻足抬起头，一丝轻微的动静吸引了他敏捷的目光，把他引向不远处的一片灌木丛。温柔的月亮夫人银色的光芒洒满了那片灌木丛，从灌木丛中伸出的是整个大世界中最美丽的脑袋。至少，在轻足看来是这样，虽然说实话它没有他自己的美丽，因为它没有鹿角。轻足凝视了长长的一分钟。一双奇妙的、温柔的大眼睛回望着他。然后那个美丽的脑袋消失了。
-
-轻足猛地一跳，越过笑溪，冲向那个美丽脑袋消失的灌木丛。他冲进去，但那里没有人。他疯狂地搜索，但灌木丛是空的。然后他站着倾听。什么声音也没有传到他耳中。那么安静，好像整个绿森林里没有其他生物一样。那个美丽的陌生人像影子一样悄无声息地溜走了。
-
-那天晚上余下的时间里，轻足搜遍了绿森林，但他的搜索是徒劳的。找到那个美丽的陌生人的渴望变得如此强烈，他几乎为此感到疼痛。在他看来，直到找到她之前，他无法感受到任何快乐。
-
-## XXXIII A Different Game of Hide and Seek / 一场不同的捉迷藏游戏
-
-===Original===
-Once more Lightfoot the Deer was playing hide and seek in the Green Forest. But it was a very different game from the one he had played just a short time before. You remember that then it had been for his life that he had played, and he was the one who had done all the hiding. Now, he was "it," and someone else was doing the hiding. Instead of the dreadful fear which had filled him in that other game, he was now filled with longing — longing to find and make friends with the beautiful stranger of whom he had just once caught a glimpse, but of whom every day he found tracks.
-At times Lightfoot would lose his temper. Yes, sir, Lightfoot would lose his temper. That was a foolish thing to do, but it seemed to him that he just couldn't help it. He would stamp his feet angrily and thrash the bushes with his great spreading antlers as if they were an enemy with whom he was fighting. More than once when he did this a pair of great, soft, gentle eyes were watching him, though he didn't know it. If he could have seen them and the look of admiration in them, he would have been more eager than ever to find that beautiful stranger.
-At other times Lightfoot would steal about through the Green Forest as noiselessly as a shadow. He would peer into thickets and behind tangles of fallen trees and brush piles, hoping to surprise the one he sought. He would be very, very patient. Perhaps he would come to the thicket which he knew from the signs the stranger had left only a few moments before. Then his patience would vanish in impatience, and he would dash ahead, eager to catch up with the shy stranger. But always it was in vain. He had thought himself very clever but this stranger was proving herself more clever.
-Of course it wasn't long before all the little people in the Green Forest knew what was going on. They knew all about that game of hide and seek just as they had known all about that other game of hide and seek with the hunters. But now, instead of trying to help Lightfoot as they did then, they gave him no help at all. The fact is, they were enjoying that game. Mischievous Sammy Jay even went so far as to warn the stranger several times when Lightfoot was approaching. Of course Lightfoot knew when Sammy did this, and each time he lost his temper. For the time being, he quite forgot all that Sammy had done for him when he was the one that was being hunted.
-Once Lightfoot almost ran smack into Buster Bear and was so provoked by his own carelessness that instead of bounding away he actually threatened to fight Buster. But when Buster grinned good-naturedly at him, Lightfoot thought better of it and bounded away to continue his search.
-Then there were times when Lightfoot would sulk and would declare over and over to himself, "I don't care anything about that stranger. I won't spend another minute looking for her." And then within five minutes he would be watching, listening and seeking some sign that she was still in the Green Forest.
-===Chinese===
-
-## XXXIII A Different Game of Hide and Seek / 一场不同的捉迷藏游戏
-
-白尾鹿轻足又在绿森林里玩捉迷藏了。但这和他不久前玩的那场非常不同。你还记得那一次他是为了生命在玩，而他是唯一躲藏的那一个。现在，他是"鬼"，而另一个人在躲藏。在那场游戏中充满了可怕的恐惧，而现在他充满了渴望——渴望找到并和那个美丽的陌生人交朋友，他只瞥见过她一眼，但每天都发现她的脚印。
-
-有时候轻足会发脾气。是的，先生，轻足会发脾气。那是一件愚蠢的事，但他觉得自己就是忍不住。他会愤怒地跺脚，用他那对大大的展开的鹿角抽打灌木丛，好像它们是他正在搏斗的敌人。不止一次当他这样做时，一双温柔的大眼睛在注视着他，虽然他不知道。如果他能看到那些眼睛和里面钦佩的目光，他会比以往任何时候都更急切地找到那个美丽的陌生人。
-
-其他时候轻足会像影子一样悄无声息地在绿森林里穿行。他会窥视灌木丛和倒树缠绕的后面、灌木堆的后面，希望能吓到他寻找的那个人。他会非常非常有耐心。也许他会来到他知道那个陌生人片刻之前留过痕迹的灌木丛。然后他的耐心会变成不耐烦，他会冲向前去，渴望追上那个害羞的陌生人。但总是徒劳。他以为自己很聪明，但这个陌生人证明她更聪明。
-
-不用多久绿森林里的所有小家伙们就知道发生了什么。他们对那场捉迷藏游戏了如指掌，就像他们对和猎人的那场捉迷藏游戏了如指掌一样。但现在，他们不像那时那样试图帮助轻足，他们一点也不帮他。事实上，他们很享受那场游戏。调皮的松鸦萨米甚至在轻足靠近时好几次警告了那个陌生人。轻足当然知道萨米什么时候这么做，每次他都发脾气。暂时地，他完全忘记了萨米在他被猎杀时为他做的一切。
-
-有一次轻足差点撞上了巴斯特熊，他对自己粗心大意非常恼火，不但没有跳开，反而真的威胁要和巴斯特打架。但当巴斯特和善地对他咧嘴一笑时，轻足改变了主意，跳开去继续他的搜索了。
-
-还有些时候轻足会赌气，一遍又一遍地对自己说："我才不在乎那个陌生人呢。我一分钟也不会再花在找她上面了。"然后不到五分钟，他就会又在观察、倾听，寻找她还在绿森林里的迹象。
-
-## XXXIV A Startling New Footprint / 一个惊人的新脚印
-
-===Original===
-The game of hide and seek between Lightfoot the Deer and the beautiful stranger whose dainty footprints had first started Lightfoot to seeking her had been going on for several days and nights when Lightfoot found something which gave him a shock. He had stolen very softly down to the Laughing Brook, hoping to surprise the beautiful stranger drinking there. She wasn't to be seen. Lightfoot wondered if she had been there, so looked in the mud at the edge of the Laughing Brook to see if there were any fresh prints of those dainty feet. Almost at once he discovered fresh footprints. They were not the prints he was looking for. No, sir, they were not the dainty prints he had learned to know so well. They were prints very near the size of his own big ones, and they had been made only a short time before.
-The finding of those prints was a dreadful shock to Lightfoot. He understood instantly what they meant. They meant that a second stranger had come into the Green Forest, one who had antlers like his own. Jealousy took possession of Lightfoot the Deer; jealousy that filled his heart with rage.
-"He has come here to seek that beautiful stranger I have been hunting for," thought Lightfoot. "He has come here to try to steal her away from me. He has no right here in my Green Forest. He belongs back up on the Great Mountain from which he must have come, for there is no other place he could have come from. That is where that beautiful stranger must have come from, too. I want her to stay, but I must drive this fellow out. I'll make him fight. That's what I'll do; I'll make him fight! I'm not afraid of him, but I'll make him fear me."
-Lightfoot stamped his feet and with his great antlers thrashed the bushes as if he felt that they were the enemy he sought. Could you have looked into his great eyes then, you would have found nothing soft and beautiful about them. They became almost red with anger. Lightfoot quivered all over with rage. The hair on the back of his neck stood up. Lightfoot the Deer looked anything but gentle.
-After he had vented his spite for a few minutes on the harmless, helpless bushes, he threw his head high in the air and whistled angrily. Then he leaped over the Laughing Brook and once more began to search through the Green Forest. But this time it was not for the beautiful stranger with the dainty feet. He had no time to think of her now. He must first find this newcomer and he meant to waste no time in doing it.
-===Chinese===
-
-## XXXIV A Startling New Footprint / 一个惊人的新脚印
-
-白尾鹿轻足和那个美丽的陌生人——她精致的脚印最初促使轻足开始寻找她——之间的捉迷藏游戏已经进行了好几天好几夜，这时轻足发现了一样东西，给了他一个震惊。他悄悄地溜到笑溪边，希望能吓到在那里喝水的美丽的陌生人。她不在那里。轻足想知道她是否来过，所以他在笑溪边的泥地里查看有没有那些精致脚印的新鲜印记。他几乎立刻发现了新的脚印。那不是他要找的脚印。不，先生，那不是他已经非常熟悉的精致脚印。那些脚印和他自己的大脚印差不多大小，而且是不久前留下的。
-
-发现这些脚印给了轻足一个可怕的震惊。他立刻明白了它们的含义。它们意味着第二个陌生人来到了绿森林，一个和他一样有鹿角的陌生人。嫉妒占据了白尾鹿轻足的心；嫉妒让他的心中充满了愤怒。
-
-"他是来找那个我一直在寻找的美丽的陌生人的，"轻足想，"他是来试图把她从我身边偷走的。他没有权利在我的绿森林里。他应该回到大山上去——他一定是从那里来的，因为他不可能从别的地方来。那个美丽的陌生人也一定是从那里来的。我想让她留下来，但我必须把这个家伙赶出去。我要和他打一架。我就这么做；我要和他打一架！我不怕他，但我会让他怕我。"
-
-轻足跺着脚，用他那对大鹿角抽打灌木丛，好像它们就是他寻找的敌人似的。如果你那时能看到他的大眼睛，你会发现里面没有任何温柔和美丽。它们几乎变成了红色，因为愤怒。轻足浑身因愤怒而颤抖。脖子后面的毛竖了起来。白尾鹿轻足看起来一点也不温和。
-
-在那些无辜的、无助的灌木丛上发泄了几分钟怒气之后，他高高地扬起头，愤怒地嘶叫了一声。然后他跳过笑溪，又开始在绿森林里搜寻。但这一次不是为了那个脚印精致的美丽的陌生人。他现在没有时间想她。他必须先找到这个新来者，而且他打算不浪费任何时间。
-
-## XXXV Lightfoot Is Reckless / 轻足不顾一切
-
-===Original===
-In his search for the new stranger who had come to the Green Forest, Lightfoot the Deer was wholly reckless. He no longer stole like a gray shadow from thicket to thicket as he had done when searching for the beautiful stranger with the dainty feet. He bounded along, careless of how much noise he made. From time to time he would stop to whistle a challenge and to clash his horns against the trees and stamp the ground with his feet.
-After such exhibitions of anger he would pause to listen, hoping to hear some sound which would tell him where the stranger was. Now and then he found the stranger's tracks, and from them he knew that this stranger was doing just what he had been doing, seeking to find the beautiful newcomer with the dainty feet. Each time he found these signs Lightfoot's rage increased.
-Of course it didn't take Sammy Jay long to discover what was going on. There is little that escapes those sharp eyes of Sammy Jay. As you know, he had early discovered the game of hide and seek Lightfoot had been playing with the beautiful young visitor who had come down to the Green Forest from the Great Mountain. Then, by chance, Sammy had visited the Laughing Brook just as the big stranger had come down there to drink. For once Sammy had kept his tongue still. "There is going to be excitement here when Lightfoot discovers this fellow," thought Sammy. "If they ever meet, and I have a feeling that they will, there is going to be a fight worth seeing. I must pass the word around."
-So Sammy Jay hunted up his cousin, Blacky the Crow, and told him what he had discovered. Then he hunted up Bobby Coon and told him. He saw Unc' Billy Possum sitting in the doorway of his hollow tree and told him. He discovered Jumper the Hare sitting under a little hemlock-tree and told him. Then he flew over to the dear Old Briar-patch to tell Peter Rabbit. Of course he told Drummer the Woodpecker, Tommy Tit the Chickadee, and Yank Yank the Nuthatch, who were over in the Old Orchard, and they at once hurried to the Green Forest, for they couldn't think of missing anything so exciting as would be the meeting between Lightfoot and the big stranger from the Great Mountain.
-Sammy didn't forget to tell Paddy the Beaver, but it was no news to Paddy. Paddy had seen the big stranger on the edge of his pond early the night before.
-Of course, Lightfoot knew nothing about all this. His one thought was to find that big stranger and drive him from the Green Forest, and so he continued his search tirelessly.
-===Chinese===
-
-## XXXV Lightfoot Is Reckless / 轻足不顾一切
-
-在寻找那个来到绿森林的新陌生人的过程中，白尾鹿轻足完全不顾一切了。他不再像寻找那个脚印精致的美丽的陌生人时那样像灰色的影子一样悄悄地从一个灌木丛溜到另一个灌木丛。他跳跃着前进，不在乎制造了多大的声响。时不时地他会停下来嘶叫发出挑战，用他的角撞击树木，用脚跺地面。
-
-在这样发泄了愤怒之后，他会停下来倾听，希望能听到什么声音告诉他陌生人在哪里。他时不时会发现陌生人的脚印，从脚印上他知道这个陌生人正在做和他一样的事——寻找那个脚印精致的美丽的陌生人。每次他发现这些迹象，轻足的愤怒就会增加。
-
-松鸦萨米当然很快就发现了正在发生的事情。几乎没有什么能逃过萨米那双锐利的眼睛。你知道的，他很早就发现了轻足和那个从大山来到绿森林的美丽的年轻访客玩的捉迷藏游戏。然后，碰巧，萨米去了笑溪，恰好那个大陌生人也去那里喝水。萨米难得一次管住了自己的舌头。"等轻足发现这个家伙的时候，这里就有好戏看了，"萨米想，"如果他们相遇——我有预感他们会——那将是一场值得一看的战斗。我得把消息传出去。"
-
-于是松鸦萨米找到了他的表弟乌鸦布莱基，告诉他他发现的事情。然后他找到了博比·浣熊告诉了他。他看到比利·负鼠大叔坐在他的空心树门口，告诉了他。他发现野兔跳跳坐在一棵小铁杉树下，告诉了他。然后他飞到亲爱的老荆棘丛去告诉彼得兔。他当然也告诉了在老果园里的啄木鸟鼓手、山雀汤米·提特和旋木雀扬克·扬克，他们立刻赶往绿森林，因为他们不想错过轻足和大山来的那个大陌生人相遇这样激动人心的事。
-
-萨米没有忘记告诉海狸帕迪，但对帕迪来说这并不是新闻。帕迪前一天夜里早些时候就看到了那个大陌生人在他的池塘边。
-
-当然，轻足对此一无所知。他一心想着找到那个大陌生人并把他赶出绿森林，于是他不知疲倦地继续搜寻。
-
-## XXXVI Sammy Jay Takes a Hand / 松鸦萨米插手了
-
-===Original===
-Sammy Jay was bubbling over with excitement as he flew about through the Green Forest, following Lightfoot the Deer. He was so excited he wanted to scream. But he didn't. He kept his tongue still. You see, he didn't want Lightfoot to know that he was being followed. Under that pointed cap of Sammy Jay's are quick wits. It didn't take him long to discover that the big stranger whom Lightfoot was seeking was doing his best to keep out of Lightfoot's way and that he was having no difficulty in doing so because of the reckless way in which Lightfoot was searching for him. Lightfoot made so much noise that it was quite easy to know just where he was and so keep out of his sight.
-"That stranger is nearly as big as Lightfoot, but it is very plain that he doesn't want to fight," thought Sammy. "He must be a coward."
-Now the truth is, the stranger was not a coward. He was ready and willing to fight if he had to, but if he could avoid fighting he meant to. You see, big as he was, he wasn't quite so big as Lightfoot, and he knew it. He had seen Lightfoot's big footprints, and from their size he knew that Lightfoot must be bigger and heavier than he. Then, too, he knew that he really had no right to be there in the Green Forest. That was Lightfoot's home and so he was an intruder. He knew that Lightfoot would feel this way about it and that this would make him fight all the harder. So the big stranger wanted to avoid a fight if possible. But he wanted still more to find that beautiful young visitor with the dainty feet for whom Lightfoot had been looking. He wanted to find her just as Lightfoot wanted to find her, and he hoped that if he did find her, he could take her away with him back to the Great Mountain. If he had to, he would fight for her, but until he had to he would keep out of the fight. So he dodged Lightfoot and at the same time looked for the beautiful stranger.
-All this Sammy Jay guessed, and after a while he grew tired of following Lightfoot for nothing. "I'll have to take a hand in this thing myself," muttered Sammy. "At this rate, Lightfoot never will find that big stranger!"
-So Sammy stopped following Lightfoot and began to search through the Green Forest for the big stranger. It didn't take very long to find him. He was over near the pond of Paddy the Beaver. As soon as he saw him, Sammy began to scream at the top of his lungs. At once he heard the sound of snapping twigs at the top of a little ridge back of Paddy's pond and knew that Lightfoot had heard and understood.
-===Chinese===
-
-## XXXVI Sammy Jay Takes a Hand / 松鸦萨米插手了
-
-松鸦萨米在绿森林里飞来飞去，跟着白尾鹿轻足，兴奋得不得了。他太兴奋了，想尖叫。但他没有。他管住了自己的舌头。你看，他不想让轻足知道他在跟踪他。在萨米那顶尖尖的帽子下面是敏捷的头脑。他很快就发现轻足正在寻找的那个大陌生人正尽力避开轻足，而且因为轻足寻找他时那种不顾一切的方式，他这样做一点也不困难。轻足制造了太大的声响，很容易就知道他在哪里，从而避开他的视线。
-
-"那个陌生人几乎和轻足一样大，但很明显他不想打架，"萨米想，"他一定是个胆小鬼。"
-
-事实是，那个陌生人不是胆小鬼。如果不得不打，他准备好也愿意打，但如果能避免打架，他打算避免。你看，他虽然很大，但没有轻足那么大，他知道这一点。他看到了轻足的大脚印，从脚印的大小他知道轻足一定比他更大更重。而且，他也知道他确实没有权利待在绿森林里。那是轻足的家，所以他是入侵者。他知道轻足会这么想，而这会让轻足打起来更凶。所以大陌生人想尽可能避免打架。但他更想找到那个轻足一直在寻找的脚印精致的美丽的年轻访客。他想找到她，就像轻足想找到她一样，而且他希望如果找到她，他能带她一起回到大山去。如果必须的话，他会为她而战，但在必须之前他会避开战斗。所以他躲避着轻足，同时也在寻找那个美丽的陌生人。
-
-松鸦萨米猜到了这一切，过了一会儿他厌倦了白白跟着轻足。"我得自己插手这件事了，"萨米嘀咕道，"照这个速度，轻足永远也找不到那个大陌生人！"
-
-于是萨米不再跟踪轻足，开始在绿森林里搜寻那个大陌生人。没花多长时间就找到了他。他在海狸帕迪的池塘附近。一看到他，萨米就开始扯着嗓子大叫。他立刻听到帕迪池塘后面一座小山脊顶上树枝折断的声音，知道轻足听到了并且明白了。
-
-## XXXVII The Great Fight / 大战
-
-===Original===
-Down from the top of the ridge back of the pond of Paddy the Beaver plunged Lightfoot the Deer, his eyes blazing with rage. He had understood the screaming of Sammy Jay. He knew that somewhere down there was the big stranger he had been looking for.
-The big stranger had understood Sammy's screaming quite as well as Lightfoot. He knew that to run away now would be to prove himself a coward and forever disgrace himself in the eyes of Miss Daintyfoot, for that was the name of the beautiful stranger he had been seeking. He *must* fight. There was no way out of it, he *must* fight. The hair on the back of his neck stood up with anger just as did the hair on the neck of Lightfoot. His eyes also blazed. He bounded out into a little open place by the pond of Paddy the Beaver and there he waited.
-Meanwhile Sammy Jay was flying about in the greatest excitement, screaming at the top of his lungs, "A fight! A fight! A fight!" Blacky the Crow, over in another part of the Green Forest, heard him and took up the cry and at once hurried over to Paddy's pond. Everybody who was near enough hurried there. Bobby Coon and Unc' Billy Possum climbed trees from which they could see and at the same time be safe. Billy Mink hurried to a safe place on the dam of Paddy the Beaver. Paddy himself climbed up on the roof of his house out in the pond. Peter Rabbit and Jumper the Hare, who happened to be not far away, hurried over where they could peep out from under some young hemlock-trees. Buster Bear shuffled down the hill and watched from the other side of the pond. Reddy and Granny Fox were both there.
-For what seemed like the longest time, but which was for only a minute, Lightfoot and the big stranger stood still, glaring at each other. Then, snorting with rage, they lowered their heads and plunged together. Their antlers clashed with a noise that rang through the Green Forest, and both fell to their knees. There they pushed and struggled. Then they separated and backed away, to repeat the movement over again. It was a terrible fight. Everybody said so. If they had not known before, everybody knew now what those great antlers were for. Once the big stranger managed to reach Lightfoot's right shoulder with one of the sharp points of his antlers and made a long tear in Lightfoot's gray coat. It only made Lightfoot fight harder.
-Sometimes they would rear up and strike with their sharp hoofs. Back and forth they plunged, and the ground was torn up by their feet. Both were getting out of breath, and from time to time they had to stop for a moment's rest. Then they would come together again more fiercely than ever. Never had such a fight been seen in the Green Forest.
-===Chinese===
-
-## XXXVII The Great Fight / 大战
-
-白尾鹿轻足从帕迪池塘后面的山脊顶上冲了下来，眼中燃烧着愤怒。他明白了松鸦萨米的尖叫。他知道下面某个地方就是他一直在找的那个大陌生人。
-
-大陌生人也和轻足一样明白了萨米的尖叫。他知道现在逃跑就等于证明自己是个胆小鬼，会在美丽的陌生人——他一直在寻找的那个美丽的陌生人的名字叫轻足小姐——面前永远丢脸。他*必须*战斗。没有别的出路，他*必须*战斗。他脖子后面的毛因愤怒而竖了起来，就像轻足脖子后面的毛一样。他的眼睛也冒着火。他跳到帕迪池塘边的一片小空地上，在那里等着。
-
-与此同时松鸦萨米兴奋得不得了，扯着嗓子大叫："打架了！打架了！打架了！"绿森林另一部分的乌鸦布莱基听到了，也跟着叫起来，立刻赶往帕迪的池塘。所有够得着的人都赶来了。博比·浣熊和比利·负鼠大叔爬上了既能看清又能安全的树。水貂比利赶到了帕迪水坝上的一个安全位置。帕迪自己爬到了池塘里他房子的屋顶上。彼得兔和野兔跳跳碰巧就在不远处，赶来躲在一些小铁杉树下偷看。巴斯特熊拖着脚步下了山，在池塘的另一边观看。狐狸雷迪和狐狸奶奶都在那里。
-
-在仿佛最漫长但实际上只有一分钟的时间里，轻足和大陌生人站着不动，怒视着对方。然后，愤怒地喷着鼻息，他们低下头，猛冲到一起。他们的鹿角碰撞发出响彻绿森林的声音，双方都跪倒在地。他们在那儿推搡、挣扎。然后他们分开后退，再次重复这一动作。这是一场可怕的战斗。所有人都这么说。如果他们以前不知道，现在所有人都知道那些大鹿角是干什么用的了。有一次大陌生人用一只鹿角的尖端刺到了轻足的右肩，在轻足灰色的皮毛上撕开了一道长长的口子。这只会让轻足打得更凶。
-
-有时他们会后腿站立，用尖尖的蹄子互相踢打。他们来回冲撞，地面被他们的脚刨开了。双方都喘不过气来，不时不得不停下来休息片刻。然后他们会更加凶猛地再次冲到一起。绿森林里从未见过这样的战斗。
-
-## XXXVIII An Unseen Watcher / 一个看不见的观察者
-
-===Original===
-As Lightfoot the Deer and the big stranger from the Great Mountain fought in the little opening near the pond of Paddy the Beaver, neither knew or cared who saw them. Each was filled fully with rage and determined to drive the other from the Green Forest. Each was fighting for the right to win the love of Miss Daintyfoot.
-Neither of them knew that Miss Daintyfoot herself was watching them. But she was. She had heard the clash of their great antlers as they had come together the first time, and she had known exactly what it meant. Timidly she had stolen forward to a thicket where, safely hidden, she could watch that terrible fight. She knew that they were fighting for her. Of course. She knew it just as she had known how both had been hunting for her. What she didn't know for some time was which one she wanted to win that fight.
-Both Lightfoot and the big stranger were handsome. Yes, indeed, they were very handsome. Lightfoot was just a little bit the bigger and it seemed to her just a little bit the handsomer. She almost wanted him to win. Then, when she saw how bravely the big stranger was fighting and how well he was holding his own, even though he was a little smaller than Lightfoot, she almost hoped he would win.
-That great fight lasted a long time. To pretty Miss Daintyfoot it seemed that it never would end. But after a while Lightfoot's greater size and strength began to tell. Little by little the big stranger was forced back towards the edge of the open place. Now he would be thrown to his knees when Lightfoot wasn't. As Lightfoot saw this, he seemed to gain new strength. At last he caught the stranger in such a way that he threw him over. While the stranger struggled to get to his feet again, Lightfoot's sharp antlers made long tears in his gray coat. The stranger was beaten and he knew it. The instant he succeeded in getting to his feet he turned tail and plunged for the shelter of the Green Forest. With a snort of triumph, Lightfoot plunged after him.
-But now that he was beaten, fear took possession of the stranger. All desire to fight left him. His one thought was to get away, and fear gave him speed. Straight back towards the Great Mountain from which he had come the stranger headed. Lightfoot followed only a short distance. He knew that that stranger was going for good and would not come back. Then Lightfoot turned back to the open place where they had fought. There he threw up his beautiful head, crowned by its great antlers, and whistled a challenge to all the Green Forest. As she looked at him, Miss Daintyfoot knew that she had wanted him to win. She knew that there simply couldn't be anybody else so handsome and strong and brave in all the Great World.
-===Chinese===
-
-## XXXVIII An Unseen Watcher / 一个看不见的观察者
-
-当白尾鹿轻足和大山来的大陌生人在帕迪池塘边的小空地上战斗时，双方都不知道也不在乎谁在看他们。双方都充满了愤怒，决心把对方赶出绿森林。双方都在为赢得轻足小姐的爱的权利而战。
-
-双方都不知道轻足小姐自己正在看着他们。但她确实在看。她听到了他们第一次冲到一起时鹿角碰撞的声音，她完全明白了那意味着什么。她怯怯地溜到一片灌木丛前，在那里安全地躲藏起来，观看着那场可怕的战斗。她知道他们在为她而战。当然。她知道，就像她知道双方都在寻找她一样。她好一阵子不知道的是她希望谁赢得那场战斗。
-
-轻足和大陌生人都很英俊。是的，确实如此，他们非常英俊。轻足稍微大一点，在她看来也稍微英俊一点。她几乎希望他赢。然后，当她看到大陌生人打得多么勇敢，即使他比轻足小一点，他也能很好地守住自己时，她几乎希望他赢。
-
-那场大战持续了很长时间。对美丽的轻足小姐来说好像永远不会结束。但过了一会儿，轻足更大的体型和力量开始发挥优势。大陌生人一点一点地被逼退到空地的边缘。现在他会先被摔倒在地，而轻足不会。轻足看到这一点，似乎获得了新的力量。终于他用一种方式抓住了陌生人，把他掀翻了。当陌生人挣扎着想站起来时，轻足锋利的鹿角在他灰色的皮毛上撕开了长长的口子。陌生人被打败了，他知道这一点。他一成功站起来就转身朝绿森林的庇护所冲去。轻足胜利地喷了一声鼻息，追了上去。
-
-但被打败后，恐惧占据了陌生人的心。所有战斗的欲望都离开了他。他一心想着逃跑，恐惧给了他速度。他径直朝来时的大山方向跑去。轻足只追了一小段距离。他知道那个陌生人是永远走了，不会再回来了。然后轻足回到了他们战斗过的空地。在那里他扬起他美丽的头——被那对大鹿角加冕的头——向整个绿森林嘶叫发出挑战。轻足小姐看着他，知道她一直希望他赢。她知道在整个大世界中不可能有任何人比他更英俊、更强壮、更勇敢了。
-
-## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
-
-===Original===
-Wonderfully handsome was Lightfoot the Deer as he stood in the little opening by the pond of Paddy the Beaver, his head thrown back proudly, as he received the congratulations of his neighbors of the Green Forest who had seen him win the great fight with the big stranger who had come down from the Great Mountain. To beautiful Miss Daintyfoot, peeping out from the thicket where she had hidden to watch the great fight, Lightfoot was the most wonderful person in all the Great World. She adored him, which means that she loved him just as much as it was possible for her to love.
-But Lightfoot didn't know this. In fact, he didn't know that Miss Daintyfoot was there. His one thought had been to drive out of the Green Forest the big stranger who had come down from the Great Mountain. He had been jealous of that big stranger, though he hadn't known that he was jealous. The real cause of his anger and desire to fight had been the fear that the big stranger would find Miss Daintyfoot and take her away. Of course this was nothing but jealousy.
-Now that the great fight was over, and he knew that the big stranger was hurrying back to the Great Mountain, all Lightfoot's anger melted away. In its place was a great longing to find Miss Daintyfoot. His great eyes became once more soft and beautiful. In them was a look of wistfulness. Lightfoot walked down to the edge of the water and drank, for he was very, very thirsty. Then he turned, intending to take up once more his search for beautiful Miss Daintyfoot.
-When he turned he faced the thicket in which Miss Daintyfoot was hiding. His keen eyes caught a little movement of the branches. A beautiful head was slowly thrust out, and Lightfoot gazed again into a pair of soft eyes which he was sure were the most beautiful eyes in all the Great World. He wondered if she would disappear and run away as she had the last time he saw her.
-He took a step or two forward. The beautiful head was withdrawn. Lightfoot's heart sank. Then he bounded forward into that thicket. He more than half expected to find no one there, but when he entered that thicket he received the most wonderful surprise in all his life. There stood Miss Daintyfoot, timid, bashful, but with a look in her eyes which Lightfoot could not mistake. In that instant Light-foot understood the meaning of that longing which had kept him hunting for her and of the rage which had filled him when he had discovered the presence of the big stranger from the Great Mountain. It was love. Lightfoot knew that he loved Miss Daintyfoot and, looking into her soft, gentle eyes, he knew that Miss Daintyfoot loved him.
-===Chinese===
-
-## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
-
-白尾鹿轻足站在帕迪池塘边的小空地上，英俊得令人惊叹，他的头骄傲地扬起，接受绿森林邻居们的祝贺——他们看到了他赢得和大山来的大陌生人的那场大战。对从藏身的灌木丛中偷看那场大战的美丽的轻足小姐来说，轻足是整个大世界中最了不起的人。她爱慕他，这意味着她尽可能地爱着他。
-
-但轻足不知道这一点。事实上，他不知道轻足小姐在那里。他一心想着把大山来的大陌生人赶出绿森林。他曾经嫉妒过那个大陌生人，虽然他当时并不知道自己在嫉妒。他愤怒和渴望战斗的真正原因是他害怕大陌生人会找到轻足小姐并把她带走。当然这不过是嫉妒。
-
-现在大战结束了，他知道大陌生人正匆忙赶回大山，轻足所有的愤怒都烟消云散了。取而代之的是找到轻足小姐的强烈渴望。他的大眼睛再次变得温柔美丽。眼中带着一种渴望的神情。轻足走到水边喝水，因为他非常非常渴。然后他转过身来，打算重新开始寻找美丽的轻足小姐。
-
-当他转过身时，他面对着轻足小姐藏身的那片灌木丛。他锐利的眼睛捕捉到了树枝的一丝轻微晃动。一个美丽的脑袋慢慢伸了出来，轻足再次凝视着一双温柔的眼睛，他确信那是整个大世界中最美丽的眼睛。他想知道她是否会像上次那样消失跑开。
-
-他向前走了一两步。那个美丽的脑袋缩了回去。轻足的心沉了下去。然后他跳着冲进了那片灌木丛。他几乎以为那里没有人，但当他进入那片灌木丛时，他得到了一生中最了不起的惊喜。轻足小姐站在那里，害羞、忸怩，但她眼中的神情轻足不会误解。那一刻轻足明白了那种一直驱使他寻找她的渴望的含义，也明白了当他发现大山来的大陌生人时充满心中的愤怒的含义。那是爱情。轻足知道他爱轻足小姐，看着她温柔柔和的眼睛，他知道轻足小姐也爱他。
-
-## XL Happy Days in the Green Forest / 绿森林里的快乐日子
-
-===Original===
-These were happy days in the Green Forest. At least, they were happy for Lightfoot the Deer. They were the happiest days he had ever known. You see, he had won beautiful, slender, young Miss Daintyfoot, and now she was no longer Miss Daintyfoot but Mrs. Lightfoot. Lightfoot was sure that there was no one anywhere so beautiful as she, and Mrs. Lightfoot knew that there was no one so handsome and brave as he.
-Wherever Lightfoot went, Mrs. Lightfoot went. He showed her all his favorite hiding-places. He led her to his favorite eating-places. She did not tell him that she was already acquainted with every one of them, that she knew the Green Forest quite as well as he did. If he had stopped to think how day after day she had managed to keep out of his sight while he hunted for her, he would have realized that there was little he could show her which she did not already know. But he didn't stop to think and proudly led her from place to place. And Mrs. Lightfoot wisely expressed delight with all she saw quite as if it were all new.
-Of course, all the little people of the Green Forest hurried to pay their respects to Mrs. Lightfoot and to tell Lightfoot how glad they felt for him. And they really did feel glad. You see, they all loved Lightfoot and they knew that now he would be happier than ever, and that there would be no danger of his leaving the Green Forest because of loneliness. The Green Forest would not be the same at all without Lightfoot the Deer.
-Lightfoot told Mrs. Lightfoot all about the terrible days of the hunting season and how glad he was that she had not been in the Green Forest then. He told her how the hunters with terrible guns had given him no rest and how he had had to swim the Big River to get away from the hounds.
-"I know," replied Mrs. Lightfoot softly. "I know all about it. You see, there were hunters on the Great Mountain. In fact, that is how I happened to come down to the Green Forest. They hunted me so up there that I did not dare stay, and I came down here thinking that there might be fewer hunters. I wouldn't have believed that I could ever be thankful to hunters for anything, but I am, truly I am."
-There was a puzzled look on Lightfoot's face. "What for?" he demanded. "I can't imagine anybody being thankful to hunters for anything."
-"Oh, you stupid," cried Mrs. Lightfoot. "Don't you see that if I hadn't been driven down from the Great Mountain, I never would have found *you*?"
-"You mean, I never would have found *you*," retorted Lightfoot. "I guess I owe these hunters more than you do. I owe them the greatest happiness I have ever known, but I never would have thought of it myself. Isn't it queer how things which seem the very worst possible sometimes turn out to be the very best possible?"
-Blacky the Crow is one of Lightfoot's friends, but sometimes even friends are envious. It is so with Blacky. He insists that he is quite as important in the Green Forest as is Lightfoot and that his doings are quite as interesting. Therefore just to please him the next book is to be Blacky the Crow.
-===Chinese===
-
-## XL Happy Days in the Green Forest / 绿森林里的快乐日子
-
-那是绿森林里的快乐日子。至少，对白尾鹿轻足来说是快乐的。那是他有过的最快乐的日子。你看，他赢得了美丽的、苗条的、年轻的轻足小姐，现在她不再是轻足小姐而是轻足太太了。轻足确信没有任何地方有比她更美丽的了，而轻足太太知道没有任何地方有比他更英俊、更勇敢的了。
-
-轻足去哪里，轻足太太就跟到哪里。他带她看了他所有最爱的藏身之处。他带她去了他最爱的觅食地点。她没有告诉他她对每一个地方都已经很熟悉了，她对绿森林的了解和他一样多。如果他停下来想想，在他寻找她的那些日子里，她如何每天设法避开他的视线，他就会意识到他几乎没有什么能带给她看而她还不知道的。但他没有停下来想，而是骄傲地带她从一个地方到另一个地方。轻足太太明智地对她看到的一切都表示了高兴，好像一切都是新的。
-
-当然，绿森林里所有的小家伙们都赶来看望轻足太太，告诉轻足他们多么为他高兴。他们确实很高兴。你看，他们都喜欢轻足，他们知道他现在会比以前更快乐了，而且他不会因为孤独而离开绿森林了。没有白尾鹿轻足，绿森林就完全不一样了。
-
-轻足告诉了轻足太太猎季里那些可怕的日子，以及他多么高兴她当时不在绿森林里。他告诉她拿着可怕枪支的猎人如何不让他休息，以及他如何不得不游过大河来摆脱猎犬。
-
-"我知道，"轻足太太柔声回答，"我全都知道。你看，大山上也有猎人。事实上，这就是我来到绿森林的原因。他们在那里追猎我，我不敢待在那里，就来到这里，想着这里猎人可能少一些。我以前绝不会相信我会对猎人有任何感激，但我确实感激他们，真的。"
-
-轻足脸上露出困惑的表情。"感激什么？"他问道，"我想象不出有人会对猎人有任何感激。"
-
-"哦，你这个傻瓜，"轻足太太喊道，"你看不出来吗？如果我没有被从大山上赶下来，我就永远不会找到*你*？"
-
-"你的意思是，我永远不会找到*你*，"轻足反驳道，"我想我欠这些猎人比你更多。我欠他们我所知道的最大幸福，但我自己永远不会想到这一点。看起来最糟糕的事情有时竟然变成了最好的事情，这是不是很奇怪？"
-
-乌鸦布莱基是轻足的朋友之一，但有时候即使朋友也会嫉妒。布莱基就是这样。他坚持认为他在绿森林里和轻足一样重要，他的事迹也一样有趣。因此，为了让他高兴，下一本书就是乌鸦布莱基。
-
-## Whitefoot the Wood Mouse / 林鼠白足
-
-===Original===
-## I Whitefoot Spends a Happy Winter / I 林鼠白足度过了一个快乐的冬天
-In all his short life Whitefoot the Wood Mouse never had spent such a happy winter. Whitefoot is one of those wise little people who never allow unpleasant things of the past to spoil their present happiness, and who never borrow trouble from the future. Whitefoot believes in getting the most from the present. The things which are past are past, and that is all there is to it. There is no use in thinking about them. As for the things of the future, it will be time enough to think about them when they happen.
-If you and I had as many things to worry about as does Whitefoot the Wood Mouse, we probably never would be happy at all. But Whitefoot is happy whenever he has a chance to be, and in this he is wiser than most human beings. You see, there is not one of all the little people in the Green Forest who has so many enemies to watch out for as has Whitefoot. There are ever so many who would like nothing better than to dine on plump little Whitefoot. There are Buster Bear and Billy Mink and Shadow the Weasel and Unc' Billy Possum and Hooty the Owl and all the members of the Hawk family, not to mention Blacky the Crow in times when other food is scarce. Reddy and Granny Fox and Old Man Coyote are always looking for him.
-So you see Whitefoot never knows at what instant he may have to run for his life. That is why he is such a timid little fellow and is always running away at the least little unexpected sound. In spite of all this he is a happy little chap.
-It was early in the winter that Whitefoot found a little hole in a corner of Farmer Brown's sugar-house and crept inside to see what it was like in there. It didn't take him long to decide that it was the most delightful place he ever had found. He promptly decided to move in and spend the winter. In one end of the sugar-house was a pile of wood. Down under this Whitefoot made himself a warm, comfortable nest. It was a regular castle to Whitefoot. He moved over to it the store of seeds he had laid up for winter use.
-Not one of his enemies ever thought of visiting the sugar-house in search of Whitefoot, and they wouldn't have been able to get in if they had. When rough Brother North Wind howled outside, and sleet and snow were making other little people shiver, Whitefoot was warm and comfortable. There was all the room he needed or wanted in which to run about and play. He could go outside when he chose to, but he didn't choose to very often. For days at a time he didn't have a single fright. Yes indeed, Whitefoot spent a happy winter.
-
-===Chinese===
-## I Whitefoot Spends a Happy Winter / I 林鼠白足度过了一个快乐的冬天
-在林鼠白足短短的一生中，他从来没有度过这么快乐的一个冬天。林鼠白足是一个聪明的小家伙，他从不让过去的不愉快破坏当下的幸福，也从不为将来借来烦恼。林鼠白足相信要好好享受当下。过去的事情已经过去了，就是这样。想它也没有用。至于将来的事，等它发生了再想也不迟。
-要是你和我有林鼠白足那么多需要操心的事，我们大概永远都不会快乐了。可是林鼠白足只要有机会就快乐，在这一点上，他比大多数人类都聪明。要知道，在绿森林里所有的小动物当中，没有谁像林鼠白足那样需要提防那么多的敌人。有好多好多家伙最乐意做的事情，就是把胖乎乎的小白足当美餐。有巴斯特熊、水貂比利、黄鼠狼影子、比利大叔负鼠、猫头鹰胡蒂，还有鹰家族的所有成员，更别提食物紧缺的时候乌鸦布莱基也会来凑热闹。狐狸雷迪、狐狸奶奶和老郊狼也总在找他的麻烦。
-所以你看，林鼠白足永远不知道下一刻自己是不是就得逃命。这就是为什么他是那么一个胆小的小家伙，一听到一点意外的声响就赶紧逃跑。尽管如此，他还是一个快乐的小家伙。
-冬天刚来的时候，林鼠白足在布朗农夫的糖坊角落里发现了一个小洞，就钻进去看看里面是什么样子。没过多久，他就断定这是他见过的最舒服的地方。他立刻决定搬进来过冬。糖坊的一头堆着一堆木头。林鼠白足就在这堆木头底下给自己做了一个温暖舒适的小窝。对林鼠白足来说，这简直就是一座城堡。他把自己储存的过冬种子都搬了过来。
-他的敌人谁也没想到去糖坊找林鼠白足，就算想到了也进不去。当粗暴的北风兄弟在外面呼啸、冻雨和大雪让其他小家伙瑟瑟发抖的时候，林鼠白足又温暖又舒适。他有足够大的地方可以跑来跑去地玩耍。他想出去的时候可以出去，不过他不常出去。有时候好几天他都不会受到一次惊吓。没错，林鼠白足度过了一个快乐的冬天。
-
-===Original===
-## II Whitefoot Sees Queer Things / II 林鼠白足看到了奇怪的事情
-Whitefoot had spent the winter undisturbed in Farmer Brown's sugar-house. He had almost forgotten the meaning of fear. He had come to look on that sugar-house as belonging to him. It wasn't until Farmer Brown's boy came over to prepare things for sugaring that Whitefoot got a single real fright. The instant Farmer Brown's boy opened the door, Whitefoot scampered down under the pile of wood to his snug little nest, and there he lay, listening to the strange sounds. At last he could stand it no longer and crept to a place where he could peep out and see what was going on. It didn't take him long to discover that this great two-legged creature was not looking for him, and right away he felt better. After a while Farmer Brown's boy went away, and Whitefoot had the little sugar-house to himself again.
-But Farmer Brown's boy had carelessly left the door wide open. Whitefoot didn't like that open door. It made him nervous. There was nothing to prevent those who hunt him from walking right in. So the rest of that night Whitefoot felt uncomfortable and anxious.
-He felt still more anxious when next day Farmer Brown's boy returned and became very busy putting things to right. Then Farmer Brown himself came and strange things began to happen. It became as warm as in summer. You see Farmer Brown had built a fire under the evaporator. Whitefoot's curiosity kept him at a place where he could peep out and watch all that was done. He saw Farmer Brown and Farmer Brown's boy pour pails of sap into a great pan. By and by a delicious odor filled the sugar-house. It didn't take him a great while to discover that these two-legged creatures were so busy that he had nothing to fear from them, and so he crept out to watch. He saw them draw the golden syrup from one end of the evaporator and fill shining tin cans with it. Day after day they did the same thing. At night when they had left and all was quiet inside the sugar-house, Whitefoot stole out and found delicious crumbs where they had eaten their lunch. He tasted that thick golden stuff and found it sweet and good. Later he watched them make sugar and nearly made himself sick that night when they had gone home, for they had left some of that sugar where he could get at it. He didn't understand these queer doings at all. But he was no longer afraid.
-
-===Chinese===
-## II Whitefoot Sees Queer Things / II 林鼠白足看到了奇怪的事情
-林鼠白足在布朗农夫的糖坊里安安静静地度过了整个冬天，几乎没有受到任何打扰。他几乎忘记了害怕是什么滋味。他已经把那座糖坊当成了自己的家。直到有一天，布朗农夫的儿子过来准备制糖的东西，林鼠白足才第一次受到了真正的惊吓。布朗农夫的儿子一打开门，林鼠白足就飞快地跑到木头堆底下自己的小窝里，趴在那儿听着那些奇怪的声音。最后他实在忍不住了，就悄悄爬到一个地方偷偷地看外面在干什么。没过多久，他就发现这个两条腿的大家伙并不是在找他，心里马上好受了许多。过了一会儿，布朗农夫的儿子走了，林鼠白足又可以独自享用这座小糖坊了。
-可是布朗农夫的儿子粗心地把门大敞着。林鼠白足不喜欢那扇开着的门。这让他很不安。那些追捕他的家伙随时可以大摇大摆地走进来。所以那天晚上剩下的时间里，林鼠白足一直感到不舒服和焦虑。
-第二天，布朗农夫的儿子又回来了，开始忙着收拾东西，林鼠白足变得更加焦虑了。接着布朗农夫自己也来了，奇怪的事情开始发生了。这里变得像夏天一样暖和。原来是布朗农夫在蒸发器下面生了火。林鼠白足的好奇心让他待在一个能偷偷观察一切的地方。他看到布朗农夫和布朗农夫的儿子把一桶桶的树液倒进一口大锅里。不一会儿，一股好闻的香味充满了整个糖坊。没过多久他就发现这两个两条腿的家伙忙得不可开交，根本不会伤害到他，于是他就爬出来看热闹。他看到他们从蒸发器的一端放出金黄色的糖浆，装进闪闪发亮的铁皮罐里。一天又一天，他们做着同样的事情。到了晚上他们走了，糖坊里安安静静的时候，林鼠白足就偷偷溜出来，在他们吃午饭的地方找到美味的面包屑。他尝了尝那浓稠的金黄色的东西，觉得又甜又好。后来他又看着他们做糖，那天晚上他们回家以后，他差点把自己吃坏了肚子，因为他们留下了一些糖，他够得到。他完全不明白这些奇怪的事情。但他不再害怕了。
-
-===Original===
-## III Farmer Brown's Boy Becomes Acquainted / III 布朗农夫的儿子和白足成了朋友
-It didn't take Farmer Brown's boy long to discover that Whitefoot the Wood Mouse was living in the little sugar-house. He caught glimpses of Whitefoot peeping out at him. Now Farmer Brown's boy is wise in the ways of the little people of the Green Forest. Right away he made up his mind to get acquainted with Whitefoot. He knew that not in all the Green Forest is there a more timid little fellow than Whitefoot, and he thought it would be a fine thing to be able to win the confidence of such a shy little chap.
-So at first Farmer Brown's boy paid no attention whatever to Whitefoot. He took care that Whitefoot shouldn't even know that he had been seen. Every day when he ate his lunch, Farmer Brown's boy scattered a lot of crumbs close to the pile of wood under which Whitefoot had made his home. Then he and Farmer Brown would go out to collect sap. When they returned not a crumb would be left.
-One day Farmer Brown's boy scattered some particularly delicious crumbs. Then, instead of going out, he sat down on a bench and kept perfectly still. Farmer Brown and Bowser the Hound went out. Of course Whitefoot heard them go out, and right away he poked his little head out from under the pile of wood to see if the way was clear. Farmer Brown's boy sat there right in plain sight, but Whitefoot didn't see him. That was because Farmer Brown's boy didn't move the least bit. Whitefoot ran out and at once began to eat those delicious crumbs. When he had filled his little stomach, he began to carry the remainder back to his storehouse underneath the woodpile. While he was gone on one of these trips, Farmer Brown's boy scattered more crumbs in a line that led right up to his foot. Right there he placed a big piece of bread crust.
-Whitefoot was working so hard and so fast to get all those delicious bits of food that he took no notice of anything else until he reached that piece of crust. Then he happened to look up right into the eyes of Farmer Brown's boy. With a frightened little squeak Whitefoot darted back, and for a long time he was afraid to come out again.
-But Farmer Brown's boy didn't move, and at last Whitefoot could stand the temptation no longer. He darted out halfway, scurried back, came out again, and at last ventured right up to the crust. Then he began to drag it back to the woodpile. Still Farmer Brown's boy did not move.
-For two or three days the same thing happened. By this time, Whitefoot had lost all fear. He knew that Farmer Brown's boy would not harm him, and it was not long before he ventured to take a bit of food from Farmer Brown's boy's hand. After that Farmer Brown's boy took care that no crumbs should be scattered on the ground. Whitefoot had to come to him for his food, and always Farmer Brown's boy had something delicious for him.
-
-===Chinese===
-## III Farmer Brown's Boy Becomes Acquainted / III 布朗农夫的儿子和白足成了朋友
-没过多久，布朗农夫的儿子就发现林鼠白足住在小糖坊里。他几次瞥见白足偷偷探出头来看他。布朗农夫的儿子对绿森林里小动物们的习性很了解。他立刻就下定决心要和白足交朋友。他知道在整个绿森林里，没有谁比白足更胆小了，他觉得如果能让这么害羞的小家伙信任他，那将是一件很棒的事。
-所以一开始，布朗农夫的儿子完全不理会白足。他小心地不让白足知道自己被看到了。每天吃午饭的时候，布朗农夫的儿子都会在白足安家的木头堆附近撒一大堆面包屑。然后他和布朗农夫就出去收集树液。等他们回来的时候，面包屑一个也不剩了。
-有一天，布朗农夫的儿子撒了一些特别美味的面包屑。然后他没有出去，而是坐在一条长凳上，一动不动。布朗农夫和猎犬鲍泽出去了。白足当然听到了他们出门的声音，立刻从木头堆底下探出小脑袋，看看外面是不是安全。布朗农夫的儿子就坐在那里，明明白白地在白足的视野里，可是白足没有看见他。那是因为布朗农夫的儿子一点儿也没有动。白足跑出来，立刻开始吃那些美味的面包屑。他把小肚子填饱以后，就把剩下的叼回木头堆底下的储藏室里去。在他跑来跑去搬食物的时候，布朗农夫的儿子又撒了一排面包屑，一直排到他的脚边，还在那里放了一大块面包皮。
-白足太专注、太拼命地搬运那些美味的食物了，根本没有注意到别的事情，直到他碰到了那块面包皮。然后他一抬头，正好对上了布朗农夫的儿子的眼睛。白足吓得吱地叫了一声，飞快地缩了回去，好长时间都不敢再出来。
-但是布朗农夫的儿子一动不动，最后白足实在抵挡不住诱惑了。他冲出来一半，又飞快地跑回去，再出来，最后鼓起勇气走到了面包皮跟前。然后他开始把面包皮拖回木头堆去。布朗农夫的儿子还是没有动。
-这样过了两三天。到了这时候，白足已经完全不害怕了。他知道布朗农夫的儿子不会伤害他，没过多久他就敢从布朗农夫的儿子手里拿食物了。从那以后，布朗农夫的儿子就不再往地上撒面包屑了。白足必须到他跟前去拿吃的，而布朗农夫的儿子总是有好吃的给他。
-
-===Original===
-## IV Whitefoot Grows Anxious / IV 林鼠白足开始焦虑了
-
-'Tis sad indeed to trust a friend
-Then have that trust abruptly end.
-- Whitefoot
-
-I know of nothing that is more sad than to feel that a friend is no longer to be trusted. There came a time when Whitefoot the Wood Mouse almost had this feeling. It was a very, very anxious time for Whitefoot.
-You see, Whitefoot and Farmer Brown's boy had become the very best of friends there in the little sugar-house. They had become such good friends that Whitefoot did not hesitate to take food from the hands of Farmer Brown's boy. Never in all his life had he had so much to eat or such good things to eat. He was getting so fat that his handsome little coat was uncomfortably tight. He ran about fearlessly while Farmer Brown and Farmer Brown's boy were making maple syrup and maple sugar. He had even lost his fear of Bowser the Hound, for Bowser had paid no attention to him whatever.
-Now you remember that Whitefoot had made his home way down beneath the great pile of wood in the sugar-house. Of course Farmer Brown and Farmer Brown's boy used that wood for the fire to boil the sap to make the syrup and sugar. Whitefoot thought nothing of this until one day he discovered that his little home was no longer as dark as it had been. A little ray of light crept down between the sticks. Presently another little ray of light crept down between the sticks.
-It was then that Whitefoot began to grow anxious. It was then he realized that that pile of wood was growing smaller and smaller, and if it kept on growing smaller, by and by there wouldn't be any pile of wood and his little home wouldn't be hidden at all. Of course Whitefoot didn't understand why that wood was slipping away. In spite of himself he began to grow suspicious. He couldn't think of any reason why that wood should be taken away, unless it was to look for his little home. Farmer Brown's boy was just as kind and friendly as ever, but all the time more and more light crept in, as the wood vanished.
-"Oh dear, what does it mean?" cried Whitefoot to himself. "They must be looking for my home, yet they have been so good to me that it is hard to believe they mean any harm. I do hope they will stop taking this wood away. I won't have any hiding-place at all, and then I will have to go outside back to my old home in the hollow stump. I don't want to do that. Oh, dear! Oh, dear! I was so happy and now I am so worried! Why can't happy times last always?"
-
-===Chinese===
-## IV Whitefoot Grows Anxious / IV 林鼠白足开始焦虑了
-
-> 信任一个朋友实在可悲，
-> 那份信任却突然中断。
-> ——林鼠白足
-
-没有什么比感觉一个朋友不再值得信任更令人悲伤的了。林鼠白足差一点就经历了这种感觉。那是一段非常非常焦虑的时光。
-要知道，白足和布朗农夫的儿子在小糖坊里已经成了最好的朋友。他们的关系好得不得了，白足毫不犹豫地从布朗农夫的儿子手里接食物。他一辈子从来没有吃过那么多好东西，也从来没有吃过这么好吃的东西。他长得越来越胖，漂亮的外衣紧得都不舒服了。当布朗农夫和布朗农夫的儿子制作枫糖浆和枫糖的时候，他毫无顾忌地跑来跑去。他甚至不再害怕猎犬鲍泽了，因为鲍泽根本不理他。
-你还记得白足在糖坊里把家安在那一大堆木头底下吧。当然，布朗农夫和布朗农夫的儿子把那些木头烧火来煮树液，做糖浆和糖。白足一开始并不在意这件事，直到有一天他发现他的小家不像以前那么暗了。一缕小光线从木头缝里钻了进来。不一会儿，又一缕小光线从木头缝里钻了进来。
-就在那时，白足开始焦虑了。就在那时，他意识到那堆木头正在变得越来越小，如果继续变小下去，迟早会一点木头都不剩，他的小家就会完全暴露。白足当然不明白为什么木头在减少。他不由自主地开始起了疑心。他想不出那些木头被搬走有什么理由，除非是有人要找他的小家。布朗农夫的儿子还像以前一样和蔼友善，可是随着木头越来越少，越来越多的光线钻了进来。
-"天哪，这是怎么回事？"白足自言自语地叫道。"他们一定是在找我的家，可是他们对我那么好，我很难相信他们有什么恶意。我真希望他们别再搬走这些木头了。那样我就一点藏身的地方也没有了，我只好到外面回到我那个老树桩洞里的旧家去。我不想到那儿去。天哪！天哪！我本来那么快乐，现在却这么担心！为什么快乐的日子不能永远持续下去呢？"
-
-===Original===
-## V The End of Whitefoot's Worries / V 林鼠白足的烦恼结束了
-
-You never can tell! You never can tell!
-Things going wrong will often end well.
-- Whitefoot
-
-The next time you meet him just ask Whitefoot if this isn't so. Things had been going very wrong for Whitefoot. It had begun to look to Whitefoot as if he would no longer have a snug, hidden little home in Farmer Brown's sugar-house. The pile of wood under which he had made that snug little home was disappearing so fast that it began to look as if in a little while there would be no wood at all.
-Whitefoot quite lost his appetite. He no longer came out to take food from Farmer Brown's boy's hand. He stayed right in his snug little home and worried.
-Now Farmer Brown's boy had not once thought of the trouble he was making. He wondered what had become of Whitefoot, and in his turn he began to worry. He was afraid that something had happened to his little friend. He was thinking of this as he fed the sticks of wood to the fire for boiling the sap to make syrup and sugar. Finally, as he pulled away two big sticks, he saw something that made him whistle with surprise. It was Whitefoot's nest which he had so cleverly hidden way down underneath that pile of wood when he had first moved into the sugar-house. With a frightened little squeak, Whitefoot ran out, scurried across the little sugar-house and out though the open door.
-Farmer Brown's boy understood. He understood perfectly that little people like Whitefoot want their homes hidden away in the dark. "Poor little chap," said Farmer Brown's boy. "He had a regular castle here and we have destroyed it. He's got the snuggest kind of a little nest here, but he won't come back to it so long as it is right out in plain sight. He probably thinks we have been hunting for this little home of his. Hello! Here's his storehouse! I've often wondered how the little rascal could eat so much, but now I understand. He stored away here more than half of the good things I have given him. I am glad he did. If he hadn't, he might not come back, but I feel sure that tonight, when all is quiet, he will come back to take away all his food. I must do something to keep him here."
-Farmer Brown's boy sat down to think things over. Then he got an old box and made a little round hole in one end of it. Very carefully he took up Whitefoot's nest and placed it under the old box in the darkest corner of the sugar-house. Then he carried all Whitefoot's supplies over there and put them under the box. He went outside, and got some branches of hemlock and threw these in a little pile over the box. After this he scattered some crumbs just outside.
-Late that night Whitefoot did come back. The crumbs led him to the old box. He crept inside. There was his snug little home! All in a second Whitefoot understood, and trust and happiness returned.
-
-===Chinese===
-## V The End of Whitefoot's Worries / V 林鼠白足的烦恼结束了
-
-> 你永远说不准！你永远说不准！
-> 事情出了差错，往往结局却很好。
-> ——林鼠白足
-
-下次你见到他，就问问白足这是不是真的。白足的事情变得越来越糟。白足开始觉得他恐怕不能再在布朗农夫的糖坊里拥有一个温暖隐蔽的小家了。他做窝的那堆木头消失得越来越快，看起来好像过不了多久就一根木头也不剩了。
-白足完全没了胃口。他不再出来从布朗农夫的儿子手里接食物了。他就待在温暖的小窝里发愁。
-布朗农夫的儿子一点也没有想到自己惹了麻烦。他纳闷白足怎么了，也开始担心起来。他害怕他的小朋友出了什么事。他一边往火里添木头煮树液做糖浆和糖，一边想着这件事。最后，当他抽走两根大木头的时候，他看到了一样东西，惊讶得吹了声口哨。那是白足的窝——白足刚搬进糖坊的时候，聪明地把它藏在那堆木头底下。白足吓得吱地叫了一声，飞快地跑出来，穿过小糖坊，从敞开的门冲了出去。
-布朗农夫的儿子明白了。他完全明白像白足这样的小家伙想要把家藏在黑暗的地方。"可怜的小家伙，"布朗农夫的儿子说。"他在这里有一座真正的城堡，我们却把它毁了。他有一个顶舒服的小窝，只要它暴露在明处，他就不会回来了。他大概以为我们是在找他的小家呢。嘿！这是他的储藏室！我老纳闷这小家伙怎么能吃那么多，现在我明白了。他把我给他的好东西藏起来了一大半。他这样做我很高兴。要是他没藏，他可能就不会回来了，但我相信今晚夜深人静的时候，他会回来把他的食物全部搬走。我得做点什么把他留住。"
-布朗农夫的儿子坐下来想了想。然后他找来一个旧箱子，在一端挖了一个小圆洞。他小心翼翼地把白足的窝拿起来，放在糖坊最暗的角落里的旧箱子底下。然后他把白足所有的储备都搬过去，放在箱子底下。他到外面去，找来一些铁杉树枝，堆在箱子上面。之后他又在箱子外面撒了一些面包屑。
-那天深夜，白足果然回来了。面包屑引他来到了旧箱子跟前。他爬了进去。他的温暖小窝就在那里！白足一下子全明白了，信任和幸福又回来了。
-
-===Original===
-## VI A Very Careless Jump / VI 一次非常粗心的跳跃
-Whitefoot once more was happy. When he found his snug little nest and his store of food under that old box in the darkest corner of Farmer Brown's sugar-house, he knew that Farmer Brown's boy must have placed them there. It was better than the old place under the woodpile. It was the best place for a home Whitefoot ever had had. It didn't take him long to change his mind about leaving the little sugar-house. Somehow he seemed to know right down inside that his home would not again be disturbed.
-So he proceeded to rearrange his nest and to put all his supplies of food in one corner of the old box. When everything was placed to suit him he ventured out, for now that he no longer feared Farmer Brown's boy he wanted to see all that was going on. He liked to jump up on the bench where Farmer Brown's boy sometimes sat. He would climb up to where Farmer Brown's boy's coat hung and explore the pockets of it. Once he stole Farmer Brown's boy's handkerchief. He wanted it to add to the material his nest was made of. Farmer Brown's boy discovered it just as it was disappearing, and how he laughed as he pulled it away.
-So, what with eating and sleeping and playing about, secure in the feeling that no harm could come to him, Whitefoot was happier than ever before in his little life. He knew that Farmer Brown's boy and Farmer Brown and Bowser the Hound were his friends. He knew, too, that so long as they were about, none of his enemies would dare come near. This being so, of course there was nothing to be afraid of. No harm could possibly come to him. At least, that is what Whitefoot thought.
-But you know, enemies are not the only dangers to watch out for. Accidents will happen. When they do happen, it is very likely to be when the possibility of them is farthest from your thoughts. Almost always they are due to heedlessness or carelessness. It was heedlessness that got Whitefoot into one of the worst mishaps of his whole life.
-He had been running and jumping all around the inside of the little sugar-house. He loves to run and jump, and he had been having just the best time ever. Finally Whitefoot ran along the old bench and jumped from the end of it for a box standing on end, which Farmer Brown's boy sometimes used to sit on. It wasn't a very long jump, but somehow Whitefoot misjudged it. He was heedless, and he didn't jump quite far enough. Right beside that box was a tin pail half filled with sap. Instead of landing on the box, Whitefoot landed with a splash in that pail of sap.
-
-===Chinese===
-## VI A Very Careless Jump / VI 一次非常粗心的跳跃
-林鼠白足又快乐起来了。当他在布朗农夫糖坊最暗的角落里找到他的温暖小窝和储藏的食物时，他就知道这一定是布朗农夫的儿子放在这里的。这里比木头堆底下的老地方好多了。这是白足有过的最好的家。没过多久，他就改变了离开小糖坊的主意。不知怎的，他内心深处似乎知道他的家不会再被打扰了。
-于是他开始整理自己的窝，把所有的食物储备放在旧箱子的一个角落里。等一切都安置好了，他才敢出去走走，因为现在他不再害怕布朗农夫的儿子了，他想看看外面正在发生什么。他喜欢跳到布朗农夫的儿子有时坐的那条长凳上。他会爬到布朗农夫的儿子挂外套的地方，翻翻他的口袋。有一次他偷走了布朗农夫的儿子的手帕。他想用它来做窝。布朗农夫的儿子发现手帕正在消失，他一边把手帕拉走一边哈哈大笑。
-就这样，吃吃喝喝、睡睡玩玩，安全地感觉着没有什么能伤害到他，白足比他短短一生中任何时候都要快乐。他知道布朗农夫的儿子、布朗农夫和猎犬鲍泽都是他的朋友。他也知道，只要他们在这里，他的敌人就不敢靠近。既然如此，当然就没有什么好害怕的了。不可能有什么会伤害到他。至少，白足是这么想的。
-可是你要知道，敌人并不是唯一需要提防的危险。意外总会发生的。当意外发生的时候，往往是在你最想不到的时候。几乎总是因为粗心或大意。正是粗心大意让白足遭遇了他一生中最糟糕的不幸之一。
-他一直在小糖坊里面跑来跑去跳来跳去。他喜欢跑和跳，他玩得开心极了。最后白足沿着旧长凳跑，从尽头跳向一个竖着放的箱子——布朗农夫的儿子有时坐在上面。这不是一次很长的跳跃，但不知怎的白足跳得不够远。他太粗心了，没有跳够距离。那个箱子旁边正好放着半桶树液。白足没有落在箱子上，而是扑通一声掉进了那桶树液里。
-
-===Original===
-## VII Whitefoot Gives Up Hope / VII 林鼠白足放弃了希望
-Whitefoot had been in many tight places. Yes, indeed, Whitefoot had been in many tight places. He had had narrow escapes of all kinds. But never had he felt so utterly hopeless as now. The moment he landed in that sap, Whitefoot began to swim frantically. He isn't a particularly good swimmer, but he could swim well enough to keep afloat for a while. His first thought was to scramble up the side of the tin pail, but when he reached it and tried to fasten his sharp little claws into it in order to climb, he discovered that he couldn't. Sharp as they were, his little claws just slipped, and his struggles to get up only resulted in tiring him out and in plunging him wholly beneath the sap. He came up choking and gasping. Then round and round inside that pail he paddled, stopping every two or three seconds to try to climb up that hateful, smooth, shiny wall.
-The more he tried to climb out, the more frightened he became.
-He was in a perfect panic of fear. He quite lost his head, did Whitefoot. The harder he struggled, the more tired he became, and the greater was his danger of drowning.
-Whitefoot squeaked pitifully. He didn't want to drown. Of course not. He wanted to live. But unless he could get out of that pail very soon, he would drown. He knew it. He knew that he couldn't hold on much longer. He knew that just as soon as he stopped paddling, he would sink. Already he was so tired from his frantic efforts to escape that it seemed to him that he couldn't hold out any longer. But somehow he kept his legs moving, and so kept afloat.
-Just why he kept struggling, Whitefoot couldn't have told. It wasn't because he had any hope. He didn't have the least bit of hope. He knew now that he couldn't climb the sides of that pail, and there was no other way of getting out. Still he kept on paddling. It was the only way to keep from drowning, and though he felt sure that he had got to drown at last, he just wouldn't until he actually had to. And all the time Whitefoot squeaked hopelessly, despairingly, pitifully. He did it without knowing that he did it, just as he kept paddling round and round.
-
-===Chinese===
-## VII Whitefoot Gives Up Hope / VII 林鼠白足放弃了希望
-白足遇到过很多危险。是的，确实如此，白足遇到过很多危险。他有过各种各样死里逃生的经历。但他从来没有像现在这样感到彻底的绝望。他一掉进那桶树液里，就开始拼命地游泳。他并不是一个特别好的游泳者，但他游得足够好，可以暂时浮在水面上。他第一个念头是爬上铁皮桶的壁，可是当他爬到桶壁上，试着把锋利的小爪子扎进去好往上爬的时候，他发现他做不到。他的小爪子虽然很锋利，却在桶壁上直打滑，他越挣扎越累，反而整个身子沉到了树液下面。他呛着气、喘着粗气浮上来。然后他在桶里一圈一圈地划水，每隔两三秒就停下来试着爬上那面可恶的、光滑的、亮闪闪的墙壁。
-他越想爬出来，就越害怕。
-他完全陷入了恐惧的恐慌中。白足完全失去了理智。他越是挣扎，就越累，溺水的危险就越大。
-白足可怜巴巴地吱吱叫。他不想淹死。当然不想。他想活下去。但如果他不能很快从桶里出去，他就会淹死。他知道这一点。他知道自己撑不了多久了。他知道只要他一停止划水，他就会沉下去。他已经因为拼命挣扎着想逃出来而累坏了，觉得自己快要撑不住了。可是不知怎的，他的腿还在动，所以他还能浮在水面上。
-白足自己也说不清为什么还在挣扎。并不是因为他还有什么希望。他一丝一毫的希望都没有了。他知道自己爬不出那个桶壁，也没有别的办法出去。可他还是不停地划水。这是不让自己沉下去的唯一办法，虽然他觉得自己最终一定会淹死，但他就是不肯放弃，直到真的不得不放弃为止。白足一直在绝望地、绝望地、可怜巴巴地吱吱叫。他一边叫一边一圈一圈地划水，自己都不知道在叫。
-
-===Original===
-## VIII The Rescue / VIII 获救
-When Whitefoot made the heedless jump that landed him in a pail half filled with sap, no one else was in the little sugar-house. Whitefoot was quite alone. You see, Farmer Brown and Farmer Brown's boy were out collecting sap from the trees, and Bowser the Hound was with them.
-Farmer Brown's boy was the first to return. He came in just after Whitefoot had given up all hope. He went at once to the fire to put more wood on. As he finished this job he heard the faintest of little squeaks. It was a very pitiful little squeak. Farmer Brown's boy stood perfectly still and listened. He heard it again. He knew right away that it was the voice of Whitefoot.
-"Hello!" exclaimed Farmer Brown's boy. "That sounds as if Whitefoot is in trouble of some kind. I wonder where the little rascal is. I wonder what can have happened to him. I must look into this." Again Farmer Brown's boy heard that faint little squeak. It was so faint that he couldn't tell where it came from. Hurriedly and anxiously he looked all over the little sugar-house, stopping every few seconds to listen for that pitiful little squeak. It seemed to come from nowhere in particular. Also it was growing fainter.
-At last Farmer Brown's boy happened to stand still close to that tin pail half filled with sap. He heard the faint little squeak again and with it a little splash. It was the sound of the little splash that led him to look down. In a flash he understood what had happened. He saw poor little Whitefoot struggling feebly, and even as he looked Whitefoot's head went under. He was very nearly drowned.
-Stooping quickly, Farmer Brown's boy grabbed Whitefoot's long tail and pulled him out. Whitefoot was so nearly drowned that he didn't have strength enough to even kick. A great pity filled the eyes of Farmer Brown's boy as he held Whitefoot's head down and gently shook him. He was trying to shake some of the sap out of Whitefoot. It ran out of Whitefoot's nose and out of his mouth. Whitefoot began to gasp. Then Farmer Brown's boy spread his coat close by the fire, rolled Whitefoot up in his handkerchief and gently placed him on the coat. For some time Whitefoot lay just gasping. But presently his breath came easier, and after a while he was breathing naturally. But he was too weak and tired to move, so he just lay there while Farmer Brown's boy gently stroked his head and told him how sorry he was.
-Little by little Whitefoot recovered his strength. At last he could sit up, and finally he began to move about a little, although he was still wobbly on his legs. Farmer Brown's boy put some bits of food where Whitefoot could get them, and as he ate, Whitefoot's beautiful soft eyes were filled with gratitude.
-
-===Chinese===
-## VIII The Rescue / VIII 获救
-当白足粗心地跳进那半桶树液里的时候，小糖坊里没有别人。白足完全是一个人。你知道，布朗农夫和布朗农夫的儿子到树林里收集树液去了，猎犬鲍泽也跟着去了。
-布朗农夫的儿子第一个回来。他进来的时候，白足刚好已经放弃了所有的希望。他立刻走到火堆旁添木头。干完这活儿，他听到了一声非常微弱的吱吱叫。那是非常可怜的叫声。布朗农夫的儿子站着一动不动地听。他又听到了。他立刻听出那是白足的声音。
-"嘿！"布朗农夫的儿子叫道。"听起来白足好像出了什么麻烦。不知道这小家伙在哪里。不知道他出了什么事。我得去看看。"布朗农夫的儿子又听到了那微弱的吱吱叫。声音太小了，他听不出是从哪里来的。他焦急地在小糖坊里到处找，每隔几秒钟就停下来听听那可怜的叫声。那声音似乎从四面八方传来，又好像哪儿都没有。而且声音越来越弱了。
-最后，布朗农夫的儿子碰巧站在那半桶树液旁边。他又听到了那微弱的吱吱叫，同时还有一声小小的扑通声。正是那声扑通让他低头看了看。他一下子明白了发生了什么。他看到可怜的小白足虚弱地挣扎着，就在他看的时候，白足的头沉了下去。他快要淹死了。
-布朗农夫的儿子赶紧弯下腰，抓住白足的长尾巴把他拽了出来。白足差一点就淹死了，他连蹬腿的力气都没有了。布朗农夫的儿子眼中充满了深深的怜悯，他把白足的头朝下，轻轻地晃动他。他想把白足身上的树液晃出来。树液从白足的鼻子和嘴里流了出来。白足开始喘气了。然后布朗农夫的儿子把外套铺在火堆旁边，用手帕把白足裹起来，轻轻地放在外套上。白足躺在那里好半天只是喘气。不过渐渐地，他的呼吸顺畅了一些，过了一阵子就呼吸正常了。但他太虚弱太累了，动弹不了，就那么躺着，布朗农夫的儿子轻轻地抚摸他的头，告诉他多么抱歉。
-一点一点地，白足恢复了力气。最后他能坐起来了，终于开始活动一下，虽然腿还有些打晃。布朗农夫的儿子在白足够得着的地方放了一些食物，白足吃着东西，美丽温柔的眼睛里充满了感激。
-
-===Original===
-## IX Two Timid Persons Meet / IX 两个胆小的家伙相遇了
-
-Thus always you will meet life's test-
-To do the thing you can do best.
-- Whitefoot
-
-Jumper the Hare sat crouched at the foot of a tree in the Green Forest. Had you happened along there, you would not have seen him. At least, I doubt if you would. If you had seen him, you probably wouldn't have known it. You see, in his white coat Jumper was so exactly the color of the snow that he looked like nothing more than a little heap of snow.
-Just in front of Jumper was a little round hole. He gave it no attention. It didn't interest him in the least. All through the Green Forest were little holes in the snow. Jumper was so used to them that he seldom noticed them. So he took no notice of this one until something moved down in that hole. Jumper's eyes opened a little wider and he watched. A sharp little face with very bright eyes filled that little round hole. Jumper moved just the tiniest bit, and in a flash that sharp little face with the bright eyes disappeared.
-Jumper sat still and waited. After a long wait the sharp little face with bright eyes appeared again. "Don't be frightened, Whitefoot," said Jumper softly.
-At the first word the sharp little face disappeared, but in a moment it was back, and the sharp little eyes were fixed on Jumper suspiciously. After a long stare the suspicion left them, and out of the little round hole came trim little Whitefoot in a soft brown coat with white waistcoat and with white feet and a long, slim tail. This winter he was not living in Farmer Brown's sugarhouse.
-"Gracious, Jumper, how you did scare me!" said he.
-Jumper chuckled. "Whitefoot, I believe you are more timid than I am," he replied.
-"Why shouldn't I be? I'm ever so much smaller, and I have more enemies," retorted Whitefoot.
-"It is true you are smaller, but I am not so sure that you have more enemies," replied Jumper thoughtfully. "It sometimes seems to me that I couldn't have more, especially in winter."
-"Name them," commanded Whitefoot.
-"Hooty the Great Horned Owl, Yowler the Bob Cat, Old Man Coyote, Reddy Fox, Terror the Goshawk, Shadow the Weasel, Billy Mink." Jumper paused.
-"Is that all?" demanded Whitefoot.
-"Isn't that enough?" retorted Jumper rather sharply.
-"I have all of those and Blacky the Crow and Butcher the Shrike and Sammy Jay in winter, and Buster Bear and Jimmy Skunk and several of the Snake family in summer," replied Whitefoot. "It seems to me sometimes as if I need eyes and ears all over me. Night and day there is always someone hunting for poor little me. And then some folks wonder why I am so timid. If I were not as timid as I am, I wouldn't be alive now; I would have been caught long ago. Folks may laugh at me for being so easily frightened, but I don't care. That is what saves my life a dozen times a day."
-Jumper looked interested. "I hadn't thought of that," said he. "I'm a very timid person myself, and sometimes I have been ashamed of being so easily frightened. But come to think of it, I guess you are right; the more timid I am, the longer I am likely to live."
-Whitefoot suddenly darted into his hole. Jumper didn't move, but his eyes widened with fear. A great white bird had just alighted on a stump a short distance away. It was Whitey the Snowy Owl, down from the Far North.
-"There is another enemy we both forgot," thought Jumper, and tried not to shiver.
-
-===Chinese===
-## IX Two Timid Persons Meet / IX 两个胆小的家伙相遇了
-
-> 这样你总能经受住生活的考验——
-> 做好你最擅长的事情。
-> ——林鼠白足
-
-野兔蹦蹦蹲在绿森林里一棵树的脚下。如果你碰巧经过那里，你不会看到他。至少，我怀疑你不会。即使你看到了他，你可能也不知道。因为穿着白色外套的蹦蹦和雪的颜色一模一样，看起来就像一小堆雪。
-就在蹦蹦面前有一个小圆洞。他没有在意。他一点也不感兴趣。整个绿森林里到处都是雪地上的小洞。蹦蹦对这些洞太熟悉了，很少注意到它们。所以他没有注意到这个洞，直到洞里有什么东西在动。蹦蹦的眼睛睁大了一点，他看着。一张尖尖的小脸，有一双非常明亮的眼睛，填满了那个小圆洞。蹦蹦只动了一丁点儿，那张长着明亮眼睛的尖尖小脸就一眨眼消失了。
-蹦蹦一动不动地等着。等了很久以后，那张尖尖的小脸又带着明亮的眼睛出现了。"别害怕，白足，"蹦蹦轻声说。
-第一个字还没说完，那张尖尖小脸就消失了，但是一眨眼又回来了，尖尖的小眼睛带着怀疑的目光盯着蹦蹦。盯了好一会儿以后，怀疑消退了，小圆洞里走出了整洁的小白足，穿着柔软的棕色外衣和白色背心，白色的脚，还有一条又长又细的尾巴。这个冬天他没有住在布朗农夫的糖坊里。
-"天哪，蹦蹦，你可把我吓坏了！"他说。
-蹦蹦咯咯笑了。"白足，我觉得你比我更胆小呢，"他回答。
-"我怎么能不胆小？我比你小多了，敌人也比你多，"白足反驳道。
-"你确实比我小，但我不太确定你的敌人比我多，"蹦蹦若有所思地回答。"有时候我觉得我的敌人不可能更多了，尤其是在冬天。"
-"数数看，"白足命令道。
-"大角猫头鹰胡蒂、山猫约勒、老郊狼、狐狸雷迪、苍鹰恐怖、黄鼠狼影子、水貂比利。"蹦蹦停了下来。
-"就这些？"白足问。
-"还不够吗？"蹦蹦有点尖锐地反驳。
-"我有你说的所有那些，冬天还有乌鸦布莱基、伯劳屠夫鸟和松鸦萨米，夏天还有巴斯特熊、臭鼬吉米和好几个蛇家族的成员，"白足回答。"有时候我觉得我身上需要长满眼睛和耳朵。白天黑夜总有人在追捕可怜的我。然后有些人还奇怪我为什么这么胆小。如果我不像现在这么胆小，我现在就不会还活着了；我早被抓走了。人们可能会笑话我这么容易受惊，但我不在乎。那正是每天救我十几次命的东西。"
-蹦蹦看起来很感兴趣。"我从没想过这一点，"他说。"我自己也是一个非常胆小的人，有时候还为这么容易受惊感到害羞。但仔细想想，我觉得你说得对；我越胆小，可能活得越久。"
-白足突然钻进了他的洞里。蹦蹦没有动，但他的眼睛因为恐惧睁大了。一只白色的大鸟刚刚落在不远处的一个树桩上。那是雪鸮白逸，从遥远的北方下来的。
-"我们俩都忘了还有一个敌人，"蹦蹦想，努力不让自己发抖。
-
-===Original===
-## X The White Watchers / X 白色的守望者
-
-Much may be gained by sitting still
-If you but have the strength of will.
-- Whitefoot
-
-Jumper the Hare crouched at the foot of a tree in the Green Forest, and a little way from him on a stump sat Whitey the Snowy Owl. Had you been there to see them, both would have appeared as white as the snow around them unless you had looked very closely. Then you might have seen two narrow black lines back of Jumper's head. They were the tips of his ears, for these remain black. And near the upper part of the white mound which was Whitey you might have seen two round yellow spots, his eyes.
-There they were for all the world like two little heaps of snow. Jumper didn't move so much as a hair. Whitey didn't move so much as a feather. Both were waiting and watching. Jumper didn't move because he knew that Whitey was there. Whitey didn't move because he didn't want anyone to know he was there, and didn't know that Jumper was there. Jumper was sitting still because he was afraid. Whitey was sitting still because he was hungry.
-So there they sat, each in plain sight of the other but only one seeing the other. This was because Jumper had been fortunate enough to see Whitey alight on that stump. Jumper had been sitting still when Whitey arrived, and so those fierce yellow eyes had not yet seen him. But had Jumper so much as lifted one of those long ears, Whitey would have seen, and his great claws would have been reaching for Jumper.
-Jumper didn't want to sit still. No, indeed! He wanted to run. You know it is on those long legs of his that Jumper depends almost wholly for safety. But there are times for running and times for sitting still, and this was a time for sitting still. He knew that Whitey didn't know that he was anywhere near. But just the same it was hard, very hard to sit there with one he so greatly feared watching so near. It seemed as if those fierce yellow eyes of Whitey must see him. They seemed to look right through him. They made him shake inside.
-"I want to run. I want to run. I want to run," Jumper kept saying to himself. Then he would say, "But I mustn't. I mustn't. I mustn't."
-And so Jumper did the hardest thing in the world-sat still and stared danger in the face. He was sitting still to save his life.
-Whitey the Snowy Owl was sitting still to catch a dinner. I know that sounds queer, but it was so. He knew that so long as he sat still, he was not likely to be seen. It was for this purpose that Old Mother Nature had given him that coat of white. In the Far North, which was his real home, everything is white for months and months, and anyone dressed in a dark suit can be seen a long distance. So Whitey had been given that white coat that he might have a better chance to catch food enough to keep him alive.
-And he had learned how to make the best use of it. Yes, indeed, he knew how to make the best use of it. It was by doing just what he was doing now-sitting perfectly still. Just before he had alighted on that stump he had seen something move at the entrance to a little round hole in the snow. He was sure of it.
-"A Mouse," thought Whitey, and alighted on that stump. "He saw me flying, but he'll forget about it after a while and will come out again. He won't see me then if I don't move. And I won't move until he is far enough from that hole for me to catch him before he can get back to it."
-So the two watchers in white sat without moving for the longest time, one watching for a dinner and the other watching the other watcher.
-
-===Chinese===
-## X The White Watchers / X 白色的守望者
-
-> 安静地坐着可以收获很多，
-> 只要你有足够的意志力。
-> ——林鼠白足
-
-野兔蹦蹦蹲在绿森林里一棵树的脚下，不远处的一个树桩上坐着雪鸮白逸。如果你在那里看到他们两个，除非你仔细看，否则会觉得他们和周围的雪一样白。如果你仔细看，你可能会看到蹦蹦脑袋后面有两条细细的黑线。那是他耳朵的尖端，因为耳朵尖是黑色的。在白逸那白色的圆丘般的身体上方，你可能会看到两个圆圆的黄点，那是他的眼睛。
-他们两个看起来就像两小堆雪。蹦蹦一动不动，一根毛都没动。白逸也一动不动，一根羽毛都没动。两个都在等待和观察。蹦蹦不动是因为他知道白逸在那里。白逸不动是因为他不想让任何人知道他在这里，而且不知道蹦蹦在那里。蹦蹦坐着不动是因为他害怕。白逸坐着不动是因为他饿了。
-所以他们就那么坐着，彼此都在对方的视线里，但只有一个人看到了另一个人。这是因为蹦蹦碰巧看到了白逸落在那个树桩上。白逸来的时候蹦蹦正坐着不动，所以那双凶猛的黄色眼睛还没有看到他。可是如果蹦蹦哪怕动了一下耳朵，白逸就会看到，他的大爪子就会向蹦蹦伸过去。
-蹦蹦不想坐着不动。不，他不想！他想跑。你知道蹦蹦几乎完全靠他那双长腿来保命。但有些时候适合跑，有些时候适合坐着不动，而这个时候适合坐着不动。他知道白逸不知道他就在附近。但尽管如此，坐着不动还是非常困难，非常困难，因为他害怕的家伙就在附近看着。白逸那双凶猛的黄色眼睛似乎一定看到了他。它们好像能看穿他似的。它们让他从心底发抖。
-"我想跑。我想跑。我想跑，"蹦蹦不停地对自己说。然后他又说，"但我不能。我不能。我不能。"
-就这样，蹦蹦做了世界上最困难的事——坐着不动，直面危险。他坐着不动是为了保命。
-雪鸮白逸坐着不动是为了捉晚餐。我知道这听起来很奇怪，但确实如此。他知道只要他坐着不动，就不太可能被看到。大自然妈妈给他这件白色外衣就是为了这个目的。在遥远的北方——他真正的家——有好几个月到处都是白色，穿深色衣服的人在很远的地方就能被看到。所以白逸得到了这件白色外衣，这样他就能有更好的机会捕捉到足够的食物来维持生命。
-而且他学会了如何充分利用它。是的，确实如此，他非常懂得如何充分利用它。方法就是他现在正在做的事——坐着一动不动。就在他落在那个树桩之前，他看到雪地上的一个小圆洞口有什么东西在动。他很确定。
-"一只老鼠，"白逸想，落在了那个树桩上。"他看到了我飞过，但过一会儿他就会忘记，然后就会出来。如果我不动，他就看不到我。我就不动，等他离那个洞足够远了，我就能在他回到洞里之前抓住他。"
-于是这两个白色的守望者坐了很长时间，一动不动，一个在等着捉晚餐，另一个在盯着那个等着捉晚餐的。
-
-===Original===
-## XI Jumper Is in Doubt / XI 蹦蹦犹豫不决
-
-When doubtful what course to pursue
-'Tis sometimes best to nothing do.
-- Whitefoot
-
-Jumper the Hare was beginning to feel easier in his mind. He was no longer shaking inside. In fact, he was beginning to feel quite safe. There he was in plain sight of Whitey the Snowy Owl, sitting motionless on a stump only a short distance away, yet Whitey hadn't seen him. Whitey had looked straight at him many times, but because Jumper had not moved so much as a hair Whitey had mistaken him for a little heap of snow.
-"All I have to do is to keep right on sitting perfectly still, and I'll be as safe as if Whitey were nowhere about. Yes, sir, I will," thought Jumper. "By and by he will become tired and fly away. I do hope he'll do that before Whitefoot comes out again. If Whitefoot should come out, I couldn't warn him because that would draw Whitey's attention to me, and he wouldn't look twice at a Wood Mouse when there was a chance to get a Hare for his dinner.
-"This is a queer world. It is so. Old Mother Nature does queer things. Here she has given me a white coat in winter so that I may not be easily seen when there is snow on the ground, and at the same time she has given one of those I fear most a white coat so that he may not be easily seen, either. It certainly is a queer world."
-Jumper forgot that Whitey was only a chance visitor from the Far North and that it was only once in a great while that he came down there, while up in the Far North where he belonged nearly everybody was dressed in white.
-Jumper hadn't moved once, but once in a while Whitey turned his great round head for a look all about in every direction. But it was done in such a way that only eyes watching him sharply would have noticed it. Most of the time he kept his fierce yellow eyes fixed on the little hole in the snow in which Whitefoot had disappeared. You know Whitey can see by day quite as well as any other bird.
-Jumper, having stopped worrying about himself, began to worry about Whitefoot. He knew that Whitefoot had seen Whitey arrive on that stump and that was why he had dodged back into his hole and since then had not even poked his nose out. But that had been so long ago that by this time Whitefoot must think that Whitey had gone on about his business, and Jumper expected to see Whitefoot appear any moment. What Jumper didn't know was that Whitefoot's bright little eyes had all the time been watching Whitey from another little hole in the snow some distance away. A tunnel led from this little hole to the first little hole.
-Suddenly off among the trees something moved. At least, Jumper thought he saw something move. Yes, there it was, a little black spot moving swiftly this way and that way over the snow. Jumper stared very hard. And then his heart seemed to jump right up in his throat. It did so. He felt as if he would choke. That black spot was the tip end of a tail, the tail of a small, very slim fellow dressed all in white, the only other one in all the Green Forest who dresses all in white. It was Shadow the Weasel! In his white winter coat he is called Ermine.
-He was running this way and that way, back and forth, with his nose to the snow. He was hunting, and Jumper knew that sooner or later Shadow would find him. Safety from Shadow lay in making the best possible use of those long legs of his, but to do that would bring Whitey the Owl swooping after him. What to do Jumper didn't know. And so he did nothing. It happened to be the wisest thing he could do.
-
-===Chinese===
-## XI Jumper Is in Doubt / XI 蹦蹦犹豫不决
-
-> 当你不确定该怎么做时，
-> 有时候最好的办法是什么都不做。
-> ——林鼠白足
-
-野兔蹦蹦开始觉得心里轻松了一些。他不再发抖了。事实上，他开始觉得挺安全的。他就在雪鸮白逸的视线里，坐在离他不远的一个树桩上一动不动，可白逸就是没有看到他。白逸好几次直直地看着他的方向，但因为蹦蹦一根毛都没动，白逸就把他当成了一个小雪堆。
-"我只需要继续坐着不动，就会像白逸根本不在附近一样安全。是的，先生，一定会的，"蹦蹦想。"等一会儿他就会厌烦飞走的。我真希望他在白足出来之前就走。如果白足出来了，我就不能警告他，因为那样会把白逸的注意力引到我身上，而当他有机会抓一只野兔当晚餐的时候，他是不会多看林鼠一眼的。
-"这个世界真奇怪。确实如此。大自然妈妈做事情真奇怪。她在冬天给了我一件白色外衣，这样地上有雪的时候我就不会容易被看到，可同时她也给了我最害怕的家伙之一一件白色外衣，这样他也不会容易被看到。这个世界确实很奇怪。"
-蹦蹦忘了白逸只是一个从遥远北方偶然来客，他只是偶尔才来到这里，而在遥远的北方他所属的地方，几乎每个人都穿着白色的衣服。
-蹦蹦一次也没有动过，但白逸偶尔会转转他那圆圆的大脑袋，朝四面八方看看。但他做得非常隐蔽，只有紧盯着他看的眼睛才会注意到。大部分时间里，他那双凶猛的黄色眼睛都盯着白足消失的那个雪地小洞。你知道白逸白天的视力和其他鸟一样好。
-蹦蹦不再担心自己了，开始担心白足。他知道白足看到了白逸落在那个树桩上，所以他才缩回了洞里，而且从那以后连鼻子都没露出来。但那是很久以前的事了，到了现在白足一定以为白逸已经办他的事去了，蹦蹦随时都可能看到白足出现。蹦蹦不知道的是，白足明亮的小眼睛一直从远处的另一个小洞里看着白逸。有一条地道从这个小洞通到第一个小洞。
-突然，树林深处有什么东西在动。至少，蹦蹦觉得他看到了什么东西在动。没错，就是一个小黑点在雪地上快速地东奔西跑。蹦蹦使劲地盯着看。然后他的心好像一下子跳到了嗓子眼儿。确实如此。他觉得自己快要窒息了。那个小黑点是一条尾巴的尖端，属于一个全身雪白、身材矮小瘦小的家伙——他是绿森林里唯一另一个全身雪白的家伙。那是黄鼠狼影子！他穿着白色冬装的时候叫做白鼬。
-他东跑西跑，跑来跑去，鼻子贴着地面。他在追踪猎物，蹦蹦知道影子迟早会找到他。躲避影子的安全办法就是充分利用他那双长腿，但那样做就会引来猫头鹰白逸追他。蹦蹦不知道该怎么办。所以他什么也没做。这恰好是他能做的最聪明的事。
-
-===Original===
-## XII Whitey the Owl Saves Jumper / XII 猫头鹰白逸救了蹦蹦
-
-It often happens in the end
-An enemy may prove a friend.
-- Whitefoot
-
-Was ever anyone in a worse position than Jumper the Hare? To move would be to give himself away to Whitey the Snowy Owl. If he remained where he was very likely Shadow the Weasel would find him, and the result would be the same as if he were caught by Whitey the Owl. Neither Whitey nor Shadow knew he was there, but it would be only a few minutes before one of them knew it. At least, that is the way it looked to Jumper.
-Whitey wouldn't know it unless he moved, but Shadow the Weasel would find his tracks, and his nose would lead him straight there. Back and forth, back and forth, this way, that way and the other way, just a little distance off, Shadow was running with his nose to the snow. He was hunting-hunting for the scent of someone whom he could kill. In a few minutes he would be sure to find where Jumper had been, and then his nose would lead him straight to that tree at the foot of which Jumper was crouching.
-Nearer and nearer came Shadow. He was slim and trim and didn't look at all terrible. Yet there was no one in all the Green Forest more feared by the little people in fur, by Jumper, by Peter Rabbit, by Whitefoot, even by Chatterer the Red Squirrel.
-"Perhaps," thought Jumper, "he won't find my scent after all. Perhaps he'll go in another direction." But all the time Jumper felt in his bones that Shadow would find that scent. "When he does, I'll run," said Jumper to himself. "I'll have at least a chance to dodge Whitey. I am afraid he will catch me, but I'll have a chance. I won't have any chance at all if Shadow finds me."
-Suddenly Shadow stopped running and sat up to look about with fierce little eyes, all the time testing the air with his nose. Jumper's heart sank. He knew that Shadow had caught a faint scent of someone. Then Shadow began to run back and forth once more, but more carefully than before. And then he started straight for where Jumper was crouching! Jumper knew then that Shadow had found his trail.
-Jumper drew a long breath and settled his long hind feet for a great jump, hoping to so take Whitey the Owl by surprise that he might be able to get away. And as Jumper did this, he looked over to that stump where Whitey had been sitting so long. Whitey was just leaving it on his great silent wings, and his fierce yellow eyes were fixed in the direction of Shadow the Weasel. He had seen that moving black spot which was the tip of Shadow's tail.
-Jumper didn't have time to jump before Whitey was swooping down at Shadow. So Jumper just kept still and watched with eyes almost popping from his head with fear and excitement.
-Shadow hadn't seen Whitey until just as Whitey was reaching for him with his great cruel claws. Now if there is anyone who can move more quickly than Shadow the Weasel I don't know who it is. Whitey's claws closed on nothing but snow; Shadow had dodged. Then began a game, Whitey swooping and Shadow dodging, and all the time they were getting farther and farther from where Jumper was.
-The instant it was safe to do so, Jumper took to his long heels and the way he disappeared, lipperty-lipperty-lip, was worth seeing. Whitey the Snowy Owl had saved him from Shadow the Weasel and didn't know it. An enemy had proved to be a friend.
-
-===Chinese===
-## XII Whitey the Owl Saves Jumper / XII 猫头鹰白逸救了蹦蹦
-
-> 最终常常会发生这样的事——
-> 一个敌人可能变成朋友。
-> ——林鼠白足
-
-还有谁的处境比野兔蹦蹦更糟糕吗？如果他动了，就会暴露给雪鸮白逸。如果他继续待在原地，很可能黄鼠狼影子会找到他，结果就和被白逸抓住一样。白逸和影子都不知道他在那里，但只要几分钟，其中一个就会知道了。至少，在蹦蹦看来是这样的。
-白逸不会知道，除非他动了，但黄鼠狼影子会找到他的足迹，他的鼻子会把他直接带到那里。影子东跑西跑，跑来跑去，就在不远处，鼻子贴着雪地跑来跑去。他在追踪——寻找可以杀死的猎物的气味。再过几分钟，他肯定能找到蹦蹦待过的地方，然后他的鼻子就会把他直接带到蹦蹦蹲着的那棵树那里。
-影子越来越近了。他身材苗条，看上去一点也不可怕。然而在绿森林里，没有谁比他更让毛皮小动物们害怕了——蹦蹦怕他，彼得兔怕他，林鼠白足怕他，甚至红松鼠恰特勒也怕他。
-"也许，"蹦蹦想，"他最后找不到我的气味。也许他会往另一个方向走。"但蹦蹦总觉得影子会找到那个气味。"等他找到的时候，我就跑，"蹦蹦对自己说。"至少还有机会躲开白逸。我怕他会抓住我，但我还是有机会的。如果影子找到我，我就一点机会都没有了。"
-突然影子停下来，用凶猛的小眼睛四处张望，一边用鼻子嗅着空气。蹦蹦的心沉了下去。他知道影子闻到了某个人的微弱气味。然后影子又开始跑来跑去，但比之前更加小心了。接着他径直朝蹦蹦蹲着的地方跑来！蹦蹦这才明白影子找到了他的踪迹。
-蹦蹦深吸一口气，收好他那双长后腿准备大跳一下，希望能出其不意地躲开白逸。就在蹦蹦这样做的时候，他朝白逸待了很久的那个树桩看去。白逸正展开他那对大大的无声翅膀离开那里，他那双凶猛的黄色眼睛正盯着黄鼠狼影子的方向。他看到了那个移动的小黑点——影子尾巴的尖端。
-蹦蹦还没来得及跳，白逸就已经向影子俯冲下去了。于是蹦蹦就静静地待着，看着这一切，眼睛因为恐惧和兴奋几乎要蹦出来了。
-影子直到白逸伸出大爪子抓他的时候才看到白逸。如果有什么人能比黄鼠狼影子动得更快，我不知道是谁。白逸的爪子什么都没抓到，只抓到了雪；影子已经闪开了。接着一场追逐开始了，白逸俯冲，影子闪避，他们离蹦蹦待的地方越来越远。
-一确认安全了，蹦蹦立刻撒开长腿飞奔而去，他消失的速度，嗒嗒嗒嗒嗒，真是值得一看。雪鸮白逸在不知不觉中把他从黄鼠狼影子手中救了出来。一个敌人变成了朋友。
-
-===Original===
-## XIII Whitefoot Decides Quickly / XIII 林鼠白足迅速做出了决定
-
-Your mind made up a certain way
-Be swift to act; do not delay.
-- Whitefoot
-
-When Whitefoot had discovered Whitey the Snowy Owl, he had dodged down in the little hole in the snow beside which he had been sitting. He had not been badly frightened. But he was somewhat upset. Yes, sir, he was somewhat upset. You see, he had so many enemies to watch out for, and here was another.
-"Just as if I didn't have troubles enough without having this white robber to add to them," grumbled Whitefoot. "Why doesn't he stay where he belongs, way up in the Far North? It must be that food is scarce up there. Well, now that I know he is here, he will have to be smarter than I think he is to catch me. I hope Jumper the Hare will have sense enough to keep perfectly still. I've sometimes envied him his long legs, but I guess I am better off than he is, at that. Once he has been seen by an enemy, only those long legs of his can save him, but I have a hundred hiding-places down under the snow. Whitey is watching the hole where I disappeared; he thinks I'll come out there again after a while. I'll fool him."
-Whitefoot scampered along through a little tunnel and presently very cautiously peeped out of another little round hole in the snow. Sure enough, there was Whitey the Snowy Owl back to him on a stump, watching the hole down which he had disappeared a few minutes before. Whitefoot grinned. Then he looked over to where he had last seen Jumper. Jumper was still there; it was clear that he hadn't moved, and so Whitey hadn't seen him. Again Whitefoot grinned. Then he settled himself to watch patiently for Whitey to become tired of watching that hole and fly away.
-So it was that Whitefoot saw all that happened. He saw Whitey suddenly sail out on silent wings from that stump and swoop with great claws reaching for someone. And then he saw who that someone was-shadow the Weasel! He saw Shadow dodge in the very nick of time. Then he watched Whitey swoop again and again as Shadow dodged this way and that way. Finally both disappeared amongst the trees. Then he turned just in time to see Jumper the Hare bounding away with all the speed of his wonderful, long legs.
-Fear, the greatest fear he had known for a long time, took possession of Whitefoot. "Shadow the Weasel!" he gasped and had such a thing been possible he certainly would have turned pale. "Whitey won't catch him; Shadow is too quick for him. And when Whitey has given up and flown away, Shadow will come back. He probably had found the tracks of Jumper the Hare and he will come back. I know him; he'll come back. Jumper is safe enough from him now, because he has such a long start, but Shadow will be sure to find one of my holes in the snow. Oh, dear! Oh, dear! What shall I do?"
-You see Shadow the Weasel is the one enemy that can follow Whitefoot into most of his hiding-places.
-For a minute or two Whitefoot sat there, shaking with fright. Then he made up his mind. "I'll get away from here before he returns," thought Whitefoot. "I've got to. I've spent a comfortable winter here so far, but there will be no safety for me here any longer. I don't know where to go, but anywhere will be better than here now."
-Without waiting another second, Whitefoot scampered away. And how he did hope that his scent would have disappeared by the time Shadow returned. If it hadn't, there would be little hope for him and he knew it.
-
-===Chinese===
-## XIII Whitefoot Decides Quickly / XIII 林鼠白足迅速做出了决定
-
-> 一旦下定了决心，
-> 就要赶快行动；不要拖延。
-> ——林鼠白足
-
-当林鼠白足发现雪鸮白逸的时候，他钻进了身旁雪地上的一个小洞里。他没有太害怕。但他确实有些不安。是的，先生，他有些不安。你知道，他有那么多敌人需要提防，现在又多了一个。
-"就好像我的麻烦还不够多似的，还得加上这个白色的强盗，"白足嘟囔着。"他为什么不待在他该待的地方，大老远的北方呢？一定是那里的食物不够了。好吧，现在我知道他在这里了，他必须比我想象的还要聪明才能抓到我。我希望野兔蹦蹦有足够的理智保持一动不动。我有时羡慕他那双长腿，但我觉得其实我比他更好。一旦被敌人看到了，只有他那双长腿能救他，但我有一百个藏身的地方在雪地底下。白逸正盯着我消失的那个洞；他以为我过一会儿还会从那里出来。我要骗过他。"
-白足沿着一条小地道跑过去，不一会儿就非常小心地从另一个小圆洞探出头来。果然，雪鸮白逸正背对着他坐在一个树桩上，盯着他几分钟前消失的那个洞。白足咧嘴笑了。然后他朝最后看到蹦蹦的方向看去。蹦蹦还在那里；很明显他没有动，所以白逸没有看到他。白足又咧嘴笑了。然后他安顿下来，耐心地等着白逸厌倦了盯着那个洞然后飞走。
-就这样，白足看到了发生的一切。他看到白逸突然展开无声的翅膀从那个树桩上飞起来，伸出大爪子向某个目标俯冲而去。然后他看到那个目标是谁——黄鼠狼影子！他看到影子在千钧一发之际闪开了。然后他看着白逸一次又一次地俯冲，影子左闪右避。最后他们都消失在了树林中。然后他转过头，刚好看到野兔蹦蹦用他那双神奇的长腿飞快地蹦远了。
-一种恐惧——很长时间以来最强烈的恐惧——攫住了林鼠白足。"黄鼠狼影子！"他倒吸了一口冷气，如果可能的话他一定会脸色煞白。"白逸抓不到他；影子比他快。等白逸放弃飞走以后，影子会回来的。他很可能已经找到了野兔蹦蹦的足迹，他会回来的。我了解他；他一定会回来的。蹦蹦现在离他足够安全，因为他逃了很远了，但影子一定会找到我雪地里的洞。天哪！天哪！我该怎么办？"
-你知道，黄鼠狼影子是唯一能跟着林鼠白足钻进他大部分藏身之处的敌人。
-白足坐在那里抖了一两分钟。然后他下定了决心。"在他回来之前我要离开这里，"白足想。"我必须走。我在这里度过了一个舒服的冬天，但这里对我来说已经不安全了。我不知道该去哪里，但哪里都比现在这里好。"
-白足一秒钟也没有多等，飞快地跑走了。他多么希望在他回来之前他的气味已经散去了。如果没有散去，他就没什么希望了，他知道这一点。
-
-===Original===
-## XIV Shadow's Return / XIV 影子的回归
-
-He little gains and has no pride
-Who from his purpose turns aside.
-- Whitefoot
-
-Shadow the Weasel believes in persistence. When he sets out to do a thing, he keeps at it until it is done or he knows for a certainty it cannot be done. He is not easily discouraged. This is one reason he is so feared by the little people he delights to hunt. They know that once he gets on their trail, they will be fortunate indeed if they escape him.
-When Whitey the Snowy Owl swooped at him and so nearly caught him, he was not afraid as he dodged this way and that way. Any other of the little people with the exception of his cousin, Billy Mink, would have been frightened half to death. But Shadow was simply angry. He was angry that anyone should try to catch him. He was still more angry because his hunt for Jumper the Hare was interfered with. You see, he had just found Jumper's trail when Whitey swooped at him.
-So Shadow's little eyes grew red with rage as he dodged this way and that and was gradually driven away from the place where he had found the trail of Jumper the Hare. At last he saw a hole in an old log and into this he darted. Whitey couldn't get him there. Whitey knew this and he knew, too, that waiting for Shadow to come out again would be a waste of time. So Whitey promptly flew away.
-Hardly had he disappeared when Shadow popped out of that hole, for he had been peeping out and watching Whitey. Without a moment's pause he turned straight back for the place where he had found the trail of Jumper the Hare. He had no intention of giving up that hunt just because he had been driven away. Straight to the very spot where Whitey had first swooped at him he ran, and there once more his keen little nose took up the trail of Jumper. It led him straight to the foot of the tree where Jumper had crouched so long.
-But, as you know, Jumper wasn't there then. Shadow ran in a circle and presently he found where Jumper had landed on the snow at the end of that first bound. Shadow snarled. He understood exactly what had happened.
-"Jumper was under that tree when that white robber from the Far North tried to catch me, and he took that chance to leave in a hurry. I can tell that by the length of this jump. Probably he is still going. It is useless to follow him because he has too long a start," said Shadow, and he snarled again in rage and disappointment.
-Then, for such is his way, he wasted no more time or thought on Jumper the Hare. Instead he began to look for other trails. So it was that he found one of the little holes of Whitefoot the Wood Mouse.
-"Ha! So this is where Whitefoot has been living this winter!" he exclaimed. Once more his eyes glowed red, but this time with eagerness and the joy of the hunt. He plunged down into that little hole in the snow. Down there the scent of Whitefoot was strong. Shadow followed it until it led out of another little hole in the snow. But there he lost it. You see, it was so long since Whitefoot had hurriedly left that the scent on the surface had disappeared.
-Shadow ran swiftly this way and that way in a big circle, but he couldn't find Whitefoot's trail again. Snarling with anger and disappointment, he returned to the little hole in the snow and vanished. Then he followed all Whitefoot's little tunnels. He found Whitefoot's nest. He found his store of seeds. But he didn't find Whitefoot.
-"He'll come back," muttered Shadow, and curled up in Whitefoot's nest to wait.
-
-===Chinese===
-## XIV Shadow's Return / XIV 影子的回归
-
-> 半途而废的人
-> 一无所获，也毫无尊严。
-> ——林鼠白足
-
-黄鼠狼影子相信坚持不懈。当他开始做一件事时，他会一直做到完成，或者确定不可能完成为止。他不会轻易气馁。这是他让那些他喜欢追捕的小动物们如此害怕的一个原因。他们知道一旦他追踪上了他们的足迹，如果能逃脱那真是太幸运了。
-当雪鸮白逸向他俯冲下来差点抓住他的时候，他在左闪右避中并没有害怕。除了他的表弟水貂比利以外，任何一个其他小动物都会吓得半死。可影子只是生气了。他生气有人竟然想抓他。他更生气的是他追捕野兔蹦蹦的行动被打扰了。要知道，他刚找到蹦蹦的踪迹，白逸就朝他俯冲下来了。
-影子的小眼睛因为愤怒变得通红，他在左闪右避中被逐渐赶离了发现蹦蹦踪迹的地方。最后他看到一根旧木头上有个洞，就一头钻了进去。白逸抓不到他了。白逸知道这一点，也知道等着影子再出来是浪费时间。于是白逸马上飞走了。
-白逸刚消失，影子就从那个洞里冒了出来，因为他一直在偷偷地看着白逸。他一刻也没有耽搁，转身直奔他发现蹦蹦踪迹的地方。他可没有因为被赶走就放弃追踪。他径直跑到了白逸最初向他俯冲的地方，用他敏锐的小鼻子重新追踪起蹦蹦的踪迹。这条踪迹把他径直带到了蹦蹦蹲了很久的那棵树脚下。
-但是，你知道，蹦蹦已经不在那里了。影子绕着跑了一圈，不一会儿就找到了蹦蹦第一次跳跃落在雪地上的地方。影子咆哮了一声。他完全明白了发生了什么。
-"白逸从北方来抓我的时候，蹦蹦就躲在那棵树下，他趁机溜走了。我可以从这个跳跃的长度看出来。他大概还在跑。追他是没用的，因为他跑得太远了，"影子说，他又咆哮了一声，又愤怒又失望。
-然后，因为这就是他的作风，他不再浪费时间去想野兔蹦蹦了。相反，他开始寻找其他踪迹。就这样，他找到了林鼠白足的一个小洞。
-"哈！原来白足这个冬天一直住在这里！"他叫道。他的眼睛又一次闪着红光，但这一次是出于急切和追踪的兴奋。他一头扎进雪地上的那个小洞里。地底下白足的气味很浓。影子循着气味追踪，直到它通向雪地上的另一个小洞。但在那里他失去了踪迹。要知道，白足匆忙离开已经很久了，地面上的气味已经消散了。
-影子东跑西跑，在一个大圈子里快速奔跑，但再也找不到白足的踪迹了。他愤怒失望地咆哮着，回到雪地上的那个小洞，消失在里面。然后他追踪了白足所有的地道。他找到了白足的窝。他找到了他储藏的种子。但他没有找到白足。
-"他会回来的，"影子嘟囔着，蜷缩在白足的窝里等着。
-
-===Original===
-## XV Whitefoot's Dreadful Journey / XV 林鼠白足可怕的旅程
-
-Danger may be anywhere,
-So I expect it everywhere.
-- Whitefoot
-
-Whitefoot the Wood Mouse was terribly frightened. Yes, sir, he was terribly frightened. It was a long, long time since he had been as frightened as he now was. He is used to frights, is Whitefoot. He has them every day and every night, but usually they are sudden frights, quickly over and as quickly forgotten.
-This fright was different. You see Whitefoot had caught a glimpse of Shadow the Weasel. And he knew that if Shadow returned he would be sure to find the little round holes in the snow that led down to Whitefoot's private little tunnels underneath.
-The only thing for Whitefoot to do was to get just as far from that place as he could before Shadow should return. And so poor little Whitefoot started out on a journey that was to take him he knew not where. All he could do was to go and go and go until he could find a safe hiding-place.
-My, my, but that was a dreadful journey! Every time a twig snapped, Whitefoot's heart seemed to jump right up in his throat. Every time he saw a moving shadow, and the branches of the trees moving in the wind were constantly making moving shadows on the snow, he dodged behind a tree trunk or under a piece of bark or wherever he could find a hiding-place.
-You see, Whitefoot has so many enemies always looking for him that he hides whenever he sees anything moving. When at home, he is forever dodging in and out of his hiding-places. So, because everything was strange to him, and because of the great fear of Shadow the Weasel, he suspected everything that moved and every sound he heard. For a long way no one saw him, for no one was about. Yet all that way Whitefoot twisted and dodged and darted from place to place and was just as badly frightened as if there had been enemies all about.
-"Oh, dear! Oh, dear me!" he kept saying over and over to himself. "Wherever shall I go? What ever shall I do? However shall I get enough to eat? I won't dare go back to get food from my little storehouses, and I shall have to live in a strange place where I won't know where to look for food. I am getting tired. My legs ache. I'm getting hungry. I want my nice, warm, soft bed. Oh, dear! Oh, dear! Oh, dear me!"
-But in spite of his frights, Whitefoot kept on. You see, he was more afraid to stop than he was to go on. He just had to get as far from Shadow the Weasel as he could. Being such a little fellow, what would be a short distance for you or me is a long distance for Whitefoot.
-And so that journey was to him very long indeed. Of course, it seemed longer because of the constant frights which came one right after another. It really was a terrible journey. Yet if he had only known it, there wasn't a thing along the whole way to be afraid of. You know it often happens that people are frightened more by what they don't know than by what they do know.
-
-===Chinese===
-## XV Whitefoot's Dreadful Journey / XV 林鼠白足可怕的旅程
-
-> 危险可能在任何地方，
-> 所以我随时随地都做好了准备。
-> ——林鼠白足
-
-林鼠白足吓坏了。是的，先生，他吓坏了。他很久很久没有像现在这样害怕了。白足习惯了受惊。他每天每夜都会受到惊吓，但通常都是突然的惊吓，很快就过去了，也很快就忘记了。
-这次的恐惧不一样。白足瞥见了黄鼠狼影子。他知道如果影子回来，一定会找到雪地上那些通往他地底下私人地道的小圆洞。
-白足唯一能做的就是在影子回来之前，尽可能远地离开那个地方。于是可怜的小白足开始了一段旅程，他不知道要去哪里。他只能一直走，一直走，一直走，直到找到一个安全的藏身之处。
-天哪，天哪，那真是一段可怕的旅程！每次树枝咔嚓一声折断，白足的心都好像要跳到嗓子眼里去。每次他看到一个移动的影子——树枝在风中摇动，总是在雪地上投下移动的影子——他就躲到树干后面，或者一块树皮底下，或者任何他能找到的藏身之处。
-要知道，白足有那么多敌人总在找他，所以只要他看到任何东西在动就躲起来。在家里，他总是不停地在藏身之处进进出出。所以，因为一切都是陌生的，再加上对黄鼠狼影子的巨大恐惧，他怀疑一切在动的东西，怀疑他听到的每一个声音。走了好长一段路，没有人看到他，因为附近没有人。但尽管如此，白足一路扭来扭去、左闪右避、窜来窜去，吓得不轻，就好像到处都是敌人一样。
-"天哪！天哪！"他一遍又一遍地自言自语。"我该去哪里？我该怎么办？我怎么才能找到足够的吃的？我不敢回去从我的小储藏室里拿食物了，我只好住在一个陌生的地方，不知道去哪里找吃的。我好累。我的腿好疼。我好饿。我想念我那又舒服又温暖又柔软的床。天哪！天哪！天哪！"
-但尽管害怕，白足还是坚持走了下去。你要知道，他比继续走更害怕停下来。他必须尽可能远离黄鼠狼影子。他是个这么小的家伙，对你我来说很短的一段距离，对白足来说就是很长的一段路。
-所以那段旅程对他来说确实非常长。当然，因为一个接一个不断的惊吓，感觉更加漫长了。那真是一段可怕的旅程。但如果他知道的话，一路上根本没有一样东西值得害怕。你知道，人们常常对自己不了解的东西比对自己了解的东西更害怕。
-
-===Original===
-## XVI Whitefoot Climbs a Tree / XVI 林鼠白足爬上了一棵树
-
-I'd rather be frightened
-With no cause for fear
-Than fearful of nothing
-When danger is near.
-- Whitefoot
-
-Whitefoot kept on going and going. Every time he thought that he was so tired he must stop, he would think of Shadow the Weasel and then go on again. By and by he became so tired that not even the thought of Shadow the Weasel could make him go much farther. So he began to look about for a safe hiding-place in which to rest.
-Now the home which he had left had been a snug little room beneath the roots of a certain old stump. There he had lived for a long time in the greatest comfort. Little tunnels led to his storehouses and up to the surface of the snow. It had been a splendid place and one in which he had felt perfectly safe until Shadow the Weasel had appeared. Had you seen him playing about there, you would have thought him one of the little people of the ground, like his cousin Danny Meadow Mouse.
-But Whitefoot is quite as much at home in trees as on the ground. In fact, he is quite as much at home in trees as is Chatterer the Red Squirrel, and a lot more at home in trees than is Striped Chipmunk, although Striped Chipmunk belongs to the Squirrel family. So now that he must find a hiding-place, Whitefoot decided that he would feel much safer in a tree than on the ground.
-"If only I can find a hollow tree," whimpered Whitefoot. "I will feel ever so much safer in a tree than hiding in or near the ground in a strange place."
-So Whitefoot began to look for a dead tree. You see, he knew that there was more likely to be a hollow in a dead tree than in a living tree. By and by he came to a tall, dead tree. He knew it was a dead tree, because there was no bark on it. But, of course, he couldn't tell whether or not that tree was hollow. I mean he couldn't tell from the ground.
-"Oh, dear!" he whimpered again. "Oh, dear! I suppose I will have to climb this, and I am so tired. It ought to be hollow. There ought to be splendid holes in it. It is just the kind of a tree that Drummer the Woodpecker likes to make his house in. I shall be terribly disappointed if I don't find one of his houses somewhere in it, but I wish I hadn't got to climb it to find out. Well, here goes."
-He looked anxiously this way. He looked anxiously that way. He looked anxiously the other way. In fact, he looked anxiously every way. But he saw no one and nothing to be afraid of, and so he started up the tree.
-He was halfway up when, glancing down, he saw a shadow moving across the snow. Once more Whitefoot's heart seemed to jump right up in his throat. That shadow was the shadow of someone flying. There couldn't be the least bit of doubt about it. Whitefoot flattened himself against the side of the tree and peeked around it. He was just in time to see a gray and black and white bird almost the size of Sammy Jay alight in the very next tree. He had come along near the ground and then risen sharply into the tree. His bill was black, and there was just a tiny hook on the end of it. Whitefoot knew who it was. It was Butcher the Shrike. Whitefoot shivered.
-
-===Chinese===
-## XVI Whitefoot Climbs a Tree / XVI 林鼠白足爬上了一棵树
-
-> 我宁愿在没有理由害怕的时候受惊，
-> 也不愿在危险逼近的时候毫不畏惧。
-> ——林鼠白足
-
-白足不停地走着。每次他觉得自己太累了必须停下来的时候，他就会想到黄鼠狼影子，然后又继续往前走。渐渐地，他累得连想到黄鼠狼影子都不能让他再走多远了。于是他开始四处寻找一个安全的藏身之处来休息。
-他离开的那个家曾经是某个老树桩根底下的一间舒适的小房间。他在那里住了很长一段时间，非常舒服。小地道通向他的储藏室，也通向雪地表面。那曾是一个极好的地方，他曾觉得绝对安全，直到黄鼠狼影子出现了。如果你看到他在那里玩耍，你会以为他是像他的表弟草地鼠丹尼一样的地面小动物。
-但白足在树上和在地面上一样自在。事实上，他在树上的自在程度和红松鼠恰特勒一样，而且比花栗鼠条纹自在得多，虽然花栗鼠条纹属于松鼠家族。所以现在他必须找一个藏身之处，白足决定在树上会比在地面上安全得多。
-"只要我能找到一棵空心树就好了，"白足呜咽着说。"在树上藏身会比在一个陌生地方的地面或地下安全多了。"
-于是白足开始寻找一棵枯树。你知道，他知道枯树比活树更可能有洞。走着走着，他来到了一棵高高的枯树前。他知道这是一棵枯树，因为树上没有树皮。但是，他当然不知道这棵树里面是不是空的。我是说他从地面上看不出来。
-"天哪！"他又呜咽起来。"天哪！看来我得爬上去看了，可我好累。它应该是空的。里面应该有漂亮的洞。它就是那种啄木鸟鼓手喜欢做窝的树。如果在里面找不到他做的窝，我会非常失望的，但我真希望不用爬上去就知道。好吧，我上去了。"
-他焦急地朝这边看看，又焦急地朝那边看看，又焦急地朝另一边看看。事实上，他焦急地朝每一个方向都看了看。但他没有看到任何人或任何东西值得害怕，于是他开始爬树。
-他爬到一半的时候，朝下一看，看到一个影子在雪地上移动。白足的心再一次好像跳到了嗓子眼里。那个影子是某个正在飞行的东西的影子。这一点毫无疑问。白足把自己紧贴在树干上，偷偷地探头去看。他刚好看到一只灰黑白三色的鸟，差不多有松鸦萨米那么大，落在了紧挨着的下一棵树上。他是从地面附近飞过来的，然后突然升到树上。他的喙是黑色的，尖端有一个小小的钩子。白足知道他是谁。那是伯劳屠夫鸟。白足打了个冷战。
-
-===Original===
-## XVII Whitefoot Finds a Hole Just in Time / XVII 林鼠白足及时找到了一个洞
-
-Just in time, not just too late,
-Will make you master of your fate.
-- Whitefoot
-
-Whitefoot, halfway up that dead tree, flattened himself against the trunk and, with his heart going pit-a-pat, pit-a-pat with fright, peered around the tree at an enemy he had not seen for so long that he had quite forgotten there was such a one. It was Butcher the Shrike. Often he is called just Butcher Bird. He did not look at all terrible. He was not quite as big as Sammy Jay. He had no terrible claws like the Hawks and Owls. There was a tiny hook at the end of his black bill, but it wasn't big enough to look very dreadful. But you can not always judge a person by looks, and Whitefoot knew that Butcher was one to be feared.
-So his heart went pit-a-pat, pit-a-pat as he wondered if Butcher had seen him. He didn't have to wait long to find out. Butcher flew to a tree back of Whitefoot and then straight at him. Whitefoot dodged around to the other side of the tree. Then began a dreadful game. At least, it was dreadful to Whitefoot. This way and that way around the trunk of that tree he dodged, while Butcher did his best to catch him.
-Whitefoot would not have minded this so much, had he not been so tired, and had he known of a hiding-place close at hand. But he was tired, very tired, for you remember he had had what was a very long and terrible journey to him. He had felt almost too tired to climb that tree in the first place to see if it had any holes in it higher up. Now he didn't know whether to keep on going up or to go down. Two or three times he dodged around the tree without doing either. Then he decided to go up.
-Now Butcher was enjoying this game of dodge. If he should catch Whitefoot, he would have a good dinner. If he didn't catch Whitefoot, he would simply go hungry a little longer. So you see, there was a very big difference in the feelings of Whitefoot and Butcher. Whitefoot had his life to lose, while Butcher had only a dinner to lose.
-Dodging this way and dodging that way, Whitefoot climbed higher and higher. Twice he whisked around that tree trunk barely in time. All the time he was growing more and more tired, and more and more discouraged. Supposing he should find no hole in that tree!
-"There must be one. There must be one," he kept saying over and over to himself, to keep his courage up. "I can't keep dodging much longer. If I don't find a hole pretty soon, Butcher will surely catch me. Oh, dear! Oh, dear!"
-Just above Whitefoot was a broken branch. Only the stub of it remained. The next time he dodged around the trunk he found himself just below that stub. Oh, joy! There, close under that stub, was a round hole. Whitefoot didn't hesitate a second. He didn't wait to find out whether or not anyone was in that hole. He didn't even think that there might be someone in there. With a tiny little squeak of relief he darted in.
-He was just in time. He was just in the nick of time. Butcher struck at him and just missed him as he disappeared in that hole. Whitefoot had saved his life and Butcher had missed a dinner.
-
-===Chinese===
-## XVII Whitefoot Finds a Hole Just in Time / XVII 林鼠白足及时找到了一个洞
-
-> 及时而至，而非姗姗来迟，
-> 你就是自己命运的主宰。
-> ——林鼠白足
-
-白足在这棵枯树半腰，把自己紧贴在树干上，心怦怦地跳着，惊恐地绕着树干偷看一个他已经很久没见过、几乎忘了他存在的敌人。那是伯劳屠夫鸟。他常常被称为屠夫鸟。他看起来一点也不可怕。他没有松鸦萨米那么大。他没有鹰和猫头鹰那样可怕的爪子。他的黑色喙尖上有一个小小的钩子，但还不够大，看起来不怎么吓人。但你不能总是以貌取人，白足知道屠夫是一个需要害怕的家伙。
-所以他的心怦怦地跳着，不知道屠夫有没有看到他。他不用等太久就知道了。屠夫飞到白足身后的一棵树上，然后径直朝他飞来。白足闪到了树的另一边。于是开始了一场可怕的游戏。至少，对白足来说是可怕的。他在树干的这边躲来躲去，屠夫则尽力想抓住他。
-白足本来不会太在意这个，如果他不是这么累的话，如果他知道附近有一个藏身之处的话。但他很累，非常累，因为你要记得他刚刚经历了一段对他来说非常漫长可怕的旅程。他觉得自己爬这棵树都快没力气了，本来是想看看上面有没有洞。现在他不知道该继续往上爬还是往下去。两三次他绕着树转圈，哪边也没去。然后他决定往上爬。
-屠夫正在享受这场捉迷藏的游戏。如果他抓住了白足，就能吃一顿美餐。如果没抓住，他只不过再饿一会儿。所以你看，白足和屠夫的感受差别很大。白足要失去的是他的生命，而屠夫要失去的只不过是一顿晚餐。
-白足左闪右避，越爬越高。两次他险些来不及绕过树干。他越来越累，越来越灰心。如果这棵树上找不到洞怎么办！
-"一定有的。一定有的，"他一遍又一遍地对自己说，给自己打气。"我不能再躲多久了。如果我不赶快找到一个洞，屠夫一定会抓住我的。天哪！天哪！"
-就在白足上方，有一根折断的树枝。只剩下短短一截。下一次他绕过树干的时候，发现自己正好在那截树桩下面。太好了！就在那截树桩底下，有一个圆洞。白足一秒钟也没有犹豫。他没有去弄清楚里面有没有人。他甚至没有想过里面可能有人。他如释重负地吱了一声，钻了进去。
-他刚好赶上了。就在千钧一发之际。屠夫向他扑过来，就在他消失在洞里的那一刻擦身而过。白足救了自己的命，屠夫错过了一顿晚餐。
-
-===Original===
-## XVIII An Unpleasant Surprise / XVIII 一个不愉快的惊喜
-
-Be careful never to be rude
-Enough to thoughtlessly intrude.
-- Whitefoot
-
-If ever anybody in the Great World felt relief and thankfulness, it was Whitefoot when he dodged into that hole in the dead tree just as Butcher the Shrike all but caught him. For a few minutes he did nothing but pant, for he was quite out of breath.
-"I was right," he said over and over to himself, "I was right. I was sure there must be a hole in this tree. It is one of the old houses of Drummer the Woodpecker. Now I am safe."
-Presently he peeped out. He wanted to see if Butcher was watching outside. He was just in time to see Butcher's gray and black and white coat disappearing among the trees. Butcher was not foolish enough to waste time watching for Whitefoot to come out. Whitefoot sighed happily. For the first time since he had started on his dreadful journey he felt safe. Nothing else mattered. He was hungry, but he didn't mind that. He was willing to go hungry for the sake of being safe.
-Whitefoot watched until Butcher was out of sight. Then he turned to see what that house was like. Right away he discovered that there was a soft, warm bed in it. It was made of leaves, grass, moss, and the lining of bark. It was a very fine bed indeed.
-"My, my, my, but I am lucky," said Whitefoot to himself. "I wonder who could have made this fine bed. I certainly shall sleep comfortably here. Goodness knows, I need a rest. If I can find food enough near here, I'll make this my home. I couldn't ask for a better one."
-Chuckling happily, Whitefoot began to pull away the top of that bed so as to get to the middle of it. And then he got a surprise. It was an unpleasant surprise. It was a most unpleasant surprise. There was someone in that bed! Yes, sir, there was someone curled up in a little round ball in the middle of that fine bed. It was someone with a coat of the softest, finest fur. Can you guess who it was? It was Timmy the Flying Squirrel.
-It seemed to Whitefoot as if his heart flopped right over. You see at first he didn't recognize Timmy. Whitefoot is himself so very timid that his thought was to run; to get out of there as quickly as possible. But he had no place to run to, so he hesitated. Never in all his life had Whitefoot had a greater disappointment. He knew now that this splendid house was not for him.
-Timmy the Flying Squirrel didn't move. He remained curled up in a soft little ball. He was asleep. Whitefoot remembered that Timmy sleeps during the day and seldom comes out until the Black Shadows come creeping out from the Purple Hills at the close of day. Whitefoot felt easier in his mind then. Timmy was so sound asleep that he knew nothing of his visitor. And so Whitefoot felt safe in staying long enough to get rested. Then he would go out and hunt for another home.
-So down in the middle of that soft, warm bed Timmy the Flying Squirrel, curled up in a little round ball with his flat tail wrapped around him, slept peacefully, and on top of that soft bed Whitefoot the Wood Mouse rested and wondered what he should do next. Not in all the Green Forest could two more timid little people be found than the two in that old home of Drummer the Woodpecker.
-
-===Chinese===
-## XVIII An Unpleasant Surprise / XVIII 一个不愉快的惊喜
-
-> 永远不要粗鲁到
-> 鲁莽地闯入别人的地盘。
-> ——林鼠白足
-
-如果大世界里有谁感到过如释重负和感激万分，那就是林鼠白足了。就在伯劳屠夫鸟差点抓住他的那一刻，他钻进了枯树上的那个洞里。好几分钟他只是在喘气，因为他完全喘不过气来了。
-"我是对的，"他一遍又一遍地对自己说，"我是对的。我早就知道这棵树上一定有个洞。它是啄木鸟鼓手留下的一个旧窝。现在我安全了。"
-过了一会儿，他偷偷地往外看了看。他想看看屠夫是不是还在外面等着。他刚好看到屠夫那灰黑白三色的身影消失在树林中。屠夫可没那么傻，傻到浪费时间等着白足出来。白足幸福地叹了口气。自从他开始那段可怕的旅程以来，这是他第一次觉得安全。其他一切都不重要了。他很饿，但他不在乎。为了安全，他宁愿挨饿。
-白足看着屠夫消失在视线之外。然后他转身看看这个窝是什么样的。他立刻发现里面有一张柔软温暖的床。这张床是用树叶、草、苔藓和树皮的内衬做的。这是一张非常好的床。
-"天哪，天哪，天哪，我真幸运，"白足自言自语。"不知道是谁做了这张漂亮的床。我一定要在这里舒舒服服地睡一觉。天知道，我需要休息。如果我能在附近找到足够的食物，我就把这里当家了。再找不到比这更好的家了。"
-白足开心地笑着，开始把床顶拨开，想钻到床中间去。然后他吃了一惊。是一个不愉快的惊喜。是一个非常不愉快的惊喜。这张床上有人！是的，先生，有人蜷缩成一个小圆球，躺在这张好床的中间。这个人穿着最柔软最漂亮的毛皮外套。你能猜出他是谁吗？他就是飞鼠提米。
-白足觉得自己的心一下子翻了个个儿。要知道，他一开始没有认出提米来。白足自己非常胆小，他的第一个念头就是跑；尽快离开这里。但他没有地方可以跑，所以他犹豫了。白足一生中从来没有过更大的失望了。他现在知道这座漂亮的房子不是他的了。
-飞鼠提米没有动。他仍然蜷缩成一个柔软的小球。他在睡觉。白足记得提米白天睡觉，通常要等到黄昏时分黑影从紫山爬出来的时候才出来。白足心里踏实了一些。提米睡得很沉，对他的来访者一无所知。于是白足觉得安全了，可以待在这里休息够了再出去找另一个家。
-就这样，在那张柔软温暖的床中间，飞鼠提米蜷缩成一个小圆球，扁平的尾巴裹在身上，安详地睡着；而在那张软床的上面，林鼠白足歇息着，想着下一步该怎么办。在整个绿森林里，恐怕找不到比啄木鸟鼓手这座旧家里的两位更胆小的小家伙了。
-
-===Original===
-## XIX Whitefoot Finds a Home at Last / XIX 林鼠白足终于找到了一个家
-
-True independence he has known
-Whose home has been his very own.
-- Whitefoot
-
-Curled up in his splendid warm bed, Timmy the Flying Squirrel slept peacefully. He didn't know he had a visitor. He didn't know that on top of that same bed lay Whitefoot the Wood Mouse. Whitefoot wasn't asleep. No, indeed! Whitefoot was too worried to sleep. He knew he couldn't stay in that fine house because it belonged to Timmy. He knew that as soon as Timmy awoke, he, Whitefoot, would have to get out. Where should he go? He wished he knew. How he did long for the old home he had left. But when he thought of that, he remembered Shadow the Weasel. It was better to be homeless than to feel that at any minute Shadow the Weasel might appear.
-It was getting late in the afternoon. Before long, jolly, round, red Mr. Sun would go to bed behind the Purple Hills, and the Black Shadows would come creeping through the Green Forest. Then Timmy the Flying Squirrel would awake. "It won't do for me to be here then," said Whitefoot to himself. "I must find some other place before he wakes. If only I knew this part of the Green Forest I might know where to go. As it is, I shall have to go hunt for a new home and trust to luck. Did ever a poor little Mouse have so much trouble?"
-After awhile Whitefoot felt rested and peeped out of the doorway. No enemy was to be seen anywhere. Whitefoot crept out and climbed a little higher up in the tree. Presently he found another hole. He peeped inside and listened long and carefully. He didn't intend to make the mistake of going into another house where someone might be living.
-At last, sure that there was no one in there, he crept in. Then he made a discovery. There were beech nuts in there and there were seeds.
-It was a storehouse! Whitefoot knew at once that it must be Timmy's storehouse. Right away he realized how very, very hungry he was. Of course, he had no right to any of those seeds or nuts. Certainly not! That is, he wouldn't have had any right had he been a boy or girl. But it is the law of the Green Forest that whatever anyone finds he may help himself to if he can.
-So Whitefoot began to fill his empty little stomach with some of those seeds. He ate and ate and ate and quite forgot all his troubles. Just as he felt that he hadn't room for another seed, he heard the sound of claws outside on the trunk of the tree. In a flash he knew that Timmy the Flying Squirrel was awake, and that it wouldn't do to be found in there by him. In a jiffy Whitefoot was outside. He was just in time. Timmy was almost up to the entrance.
-"Hi, there!" cried Timmy. "What were you doing in my storehouse?"
-"I--I--I was looking for a new home," stammered Whitefoot.
-"You mean you were stealing some of my food," snapped Timmy suspiciously.
-"I--I--I did take a few seeds because I was almost starved. But truly I was looking for a new home," replied Whitefoot.
-"What was the matter with your old home?" demanded Timmy.
-Then Whitefoot told Timmy all about how he had been obliged to leave his old home because of Shadow the Weasel, of the terrible journey he had had, and how he didn't know where to go or what to do. Timmy listened suspiciously at first, but soon he made up his mind that Whitefoot was telling the truth. The mere mention of Shadow the Weasel made him very sober.
-He scratched his nose thoughtfully. "Over in that tall, dead stub you can see from here is an old home of mine," said he. "No one lives in it now. I guess you can live there until you can find a better home. But remember to keep away from my storehouse."
-So it was that Whitefoot found a new home.
-
-===Chinese===
-## XIX Whitefoot Finds a Home at Last / XIX 林鼠白足终于找到了一个家
-
-> 真正的独立，
-> 是拥有一座完全属于自己的家。
-> ——林鼠白足
-
-飞鼠提米蜷缩在他漂亮温暖的床上安详地睡着。他不知道自己有了一位访客。他不知道同一张床上还躺着林鼠白足。白足没有睡。不，确实没有！白足太担心了，睡不着。他知道他不能待在这座好房子里，因为它是提米的。他知道提米一醒，他就得走。他该去哪里？他真希望自己知道。他多么想念他离开的那个老家啊。但是一想到那个家，他就想起了黄鼠狼影子。无家可归也好过觉得黄鼠狼影子随时可能出现。
-天色已经很晚了。不久，快乐的、圆圆的、红红的太阳先生就要到紫山后面去睡觉了，黑影就会爬过绿森林。然后飞鼠提米就会醒来。"到那时候我不能待在这里了，"白足自言自语。"我必须在他醒来之前找到另一个地方。要是我熟悉绿森林这一片就好了，我可能知道该去哪里。可是现在，我只好去找一个新的家，碰碰运气了。一只可怜的小老鼠什么时候遇到过这么多麻烦？"
-过了一会儿，白足觉得休息够了，从门口偷偷看了看。四面八方都看不到敌人。白足悄悄地爬出来，又往树上爬了一点。不一会儿他找到了另一个洞。他偷偷地往里看了看，又听了很久，很仔细。他可不想再犯走进别人住的房子里的错误。
-最后，他确定里面没有人才爬了进去。然后他有了一个发现。里面有山毛榉坚果和种子。
-这是一个储藏室！白足立刻知道这一定是提米的储藏室。他马上意识到自己有多么多么饿了。当然，他没有权利吃这些种子或坚果。当然没有！如果是人类男孩或女孩的话确实没有权利。但绿森林的法则是，任何人找到的东西，只要有能力就可以享用。
-于是白足开始往空空的小肚子里塞那些种子。他吃啊吃啊吃啊，把所有的烦恼都忘得一干二净。就在他觉得再也吃不下一颗种子的时候，他听到了树干外面爪子抓挠的声音。一瞬间他就知道飞鼠提米醒了，被他发现在这里是不行的。白足一溜烟就出去了。他刚好来得及。提米几乎已经爬到了洞口。
-"嘿，你！"提米叫道。"你在我的储藏室里干什么？"
-"我——我——我在找一个新的家，"白足结结巴巴地说。
-"你是说你在偷我的食物，"提米怀疑地厉声说道。
-"我——我——我确实拿了几颗种子，因为我快饿死了。但真的是在找新的家，"白足回答。
-"你的老家怎么了？"提米问。
-于是白足把一切都告诉了提米：他因为黄鼠狼影子不得不离开老家，他经历了多么可怕的旅程，他不知道该去哪里该怎么办。提米一开始还带着怀疑听，但很快就确定白足说的是实话。仅仅提到黄鼠狼影子就让他变得非常严肃。
-他若有所思地挠了挠鼻子。"从这里可以看到的那棵高高的枯树桩上，有一个我的旧家，"他说。"现在没人住了。我想你可以住在那里，直到找到更好的家。但记住别靠近我的储藏室。"
-就这样，林鼠白足找到了一个新家。
-
-===Original===
-## XX Whitefoot Makes Himself at Home / XX 林鼠白足安顿了下来
-
-Look not too much on that behind
-Lest to the future you be blind.
-- Whitefoot
-
-Whitefoot didn't wait to be told twice of that empty house. He thanked Timmy and then scampered over to that stub as fast as his legs would take him. Up the stub he climbed, and near the top he found a little round hole. Timmy had said no one was living there now, and so Whitefoot didn't hesitate to pop inside.
-There was even a bed in there. It was an old bed, but it was dry and soft. It was quite clear that no one had been in there for a long time. With a little sigh of pure happiness, Whitefoot curled up in that bed for the sleep he so much needed. His stomach was full, and once more he felt safe. The very fact that this was an old house in which no one had lived for a long time made it safer. Whitefoot knew that those who lived in that part of the Green Forest probably knew that no one lived in that old stub, and so no one was likely to visit it.
-He was so tired that he slept all night. Whitefoot is one of those who sleeps when he feels sleepy, whether it be by day or night. He prefers the night to be out and about in, because he feels safer then, but he often comes out by day. So when he awoke in the early morning, he promptly went out for a look about and to get acquainted with his new surroundings.
-Just a little way off was the tall, dead tree in which Timmy the Flying Squirrel had his home. Timmy was nowhere to be seen. You see, he had been out most of the night and had gone to bed to sleep through the day. Whitefoot thought longingly of the good things in Timmy's storehouse in that same tree, but decided that it would be wisest to keep away from there. So he scurried about to see what he could find for a breakfast. It didn't take him long to find some pine cones in which a few seeds were still clinging. These would do nicely. Whitefoot ate what he wanted and then carried some of them back to his new home in the tall stub.
-Then he went to work to tear to pieces the old bed in there and make it over to suit himself. It was an old bed of Timmy the Flying Squirrel, for you know this was Timmy's old house.
-Whitefoot soon had the bed made over to suit him. And when this was done he felt quite at home. Then he started out to explore all about within a short distance of the old stub. He wanted to know every hole and every possible hiding-place all around, for it is on such knowledge that his life depends.
-When at last he returned home he was very well satisfied. "It is going to be a good place to live," said he to himself. "There are plenty of hiding-places and I am going to be able to find enough to eat. It will be very nice to have Timmy the Flying Squirrel for a neighbor. I am sure he and I will get along together very nicely. I don't believe Shadow the Weasel, even if he should come around here, would bother to climb up this old stub. He probably would expect to find me living down in the ground or close to it, anyway. I certainly am glad that I am such a good climber. Now if Buster Bear doesn't come along in the spring and pull this old stub over, I'll have as fine a home as anyone could ask for."
-And then, because happily it is the way with the little people of the Green Forest and the Green Meadows, Whitefoot forgot all about his terrible journey and the dreadful time he had had in finding his new home.
-
-===Chinese===
-## XX Whitefoot Makes Himself at Home / XX 林鼠白足安顿了下来
-
-> 不要过多地回望过去，
-> 以免对未来看不清楚。
-> ——林鼠白足
-
-白足没有等人请第二遍去住那个空房子。他谢过提米，然后用最快的速度跑到那个树桩那里。他爬上树桩，在靠近顶部的地方找到了一个小圆洞。提米说过现在没人住在那里，所以白足毫不犹豫地钻了进去。
-里面甚至有一张床。是一张旧床，但干燥又柔软。很明显很久没有人来过了。白足满足地轻轻叹了口气，蜷缩在那张床上，沉沉地睡去。他的肚子饱了，又一次感到安全了。正因为这是一座很久没有人住过的旧房子，反而更安全了。白足知道住在绿森林这一片的家伙们大概都知道这个旧树桩没人住，所以不太可能有人来拜访。
-他太累了，一觉睡到天亮。白足是那种困了就睡的家伙，不管白天还是黑夜。他更喜欢晚上出来活动，因为那时更安全，但他也经常白天出来。所以当他在清早醒来的时候，他立刻出去看了看周围，熟悉一下新环境。
-不远处就是飞鼠提米住的那棵高高的枯树。提米哪里也看不到。你知道，他大半夜都在外面，现在回去睡觉了，要睡一整天。白足想念着同一棵树上提米储藏室里的好东西，但决定还是离那里远一点比较明智。于是他到处跑，看看能找点什么当早餐。没多久他就找到了一些松果，上面还挂着几颗种子。这些正合适。白足吃了他想要的，然后把一些带回了他在高树桩上的新家。
-然后他开始动手把那张旧床拆散，重新铺成自己喜欢的样子。那是飞鼠提米的旧床，因为你要知道这里原来是提米的旧家。
-白足很快就按自己的喜好把床铺好了。等这一切做完，他觉得自己已经完全安顿下来了。然后他开始在旧树桩附近探索。他想了解周围每一个洞和每一个可能的藏身之处，因为他的生命就依赖于这样的了解。
-等他终于回到家的时候，他非常满意。"这将是一个住着很舒服的地方，"他自言自语。"有很多藏身之处，我也能找到足够的吃的。有飞鼠提米做邻居会非常好。我相信他和我会相处得很好的。我不相信黄鼠狼影子即使到了这里附近，也会费事爬上这个旧树桩。他大概会觉得我是住在地下或者靠近地面的地方。我确实很高兴我是一个这么好的爬树能手。只要巴斯特熊春天不来把这个旧树桩推倒，我就能拥有一个再好不过的家了。"
-然后，因为绿森林和绿草地的小动物们天生就有这种本事，林鼠白足把那段可怕的旅程和寻找新家的痛苦经历全都忘得干干净净了。
-
-===Original===
-## XXI Whitefoot Envies Timmy / XXI 林鼠白足羡慕提米
-
-A useless thing is envy;
-A foolish thing to boot.
-Why should a Fox who has a bark
-Want like an Owl to hoot?
-
-Whitefoot was beginning to feel quite at home. He would have been wholly contented but for one thing-he had no well-filled storehouse. This meant that each day he must hunt for his food.
-It wasn't that Whitefoot minded hunting for food. He would have done that anyway, even though he had had close at hand a storehouse with plenty in it. But he would have felt easier in his mind. He would have had the comfortable feeling that if the weather turned so bad that he could not easily get out and about, he would not have to go hungry.
-But Whitefoot is a happy little fellow and wisely made the best of things. At first he came out very little by day. He knew that there were many sharp eyes watching for him, and that he was more likely to be seen in the light of day than when the Black Shadows had crept all through the Green Forest.
-He would peek out of his doorway and watch for chance visitors in the daytime. Twice he saw Butcher the Shrike alight a short distance from the tree in which Timmy lived. He knew Butcher had not forgotten that he had chased a badly frightened Mouse into a hole in that tree. Once he saw Whitey the Snowy Owl and so knew that Whitey had not yet returned to the Far North. Once Reddy Fox trotted along right past the foot of the old stub in which Whitefoot lived, and didn't even suspect that he was anywhere near. Twice he saw Old Man Coyote trotting past, and once Terror the Goshawk alighted on that very stub, and sat there for half an hour.
-So Whitefoot formed the habit of doing just what Timmy the Flying Squirrel did; he remained in his house for most of the day and came out when the Black Shadows began to creep in among the trees. Timmy came out about the same time, and they had become the best of friends.
-Now Whitefoot is not much given to envying others, but as night after night he watched Timmy a little envy crept into his heart in spite of all he could do. Timmy would nimbly climb to the top of a tree and then jump. Down he would come in a long beautiful glide, for all the world as if he were sliding on the air.
-The first time Whitefoot saw him do it he held his breath. He really didn't know what to make of it. The nearest tree to the one from which Timmy had jumped was so far away that it didn't seem possible anyone without wings could reach it without first going to the ground.
-"Oh!" squeaked Whitefoot. "Oh! he'll kill himself! He surely will kill himself! He'll break his neck!" But Timmy did nothing of the kind. He sailed down, down, down and alighted on that distant tree a foot or two from the bottom; and without stopping a second scampered up to the top of that tree and once more jumped. Whitefoot had hard work to believe his own eyes. Timmy seemed to be jumping just for the pleasure of it. As a matter of fact, he was. He was getting his evening exercise.
-Whitefoot sighed. "I wish I could jump like that," said he to himself. "I wouldn't ever be afraid of anybody if I could jump like that. I envy Timmy. I do so."
-
-===Chinese===
-## XXI Whitefoot Envies Timmy / XXI 林鼠白足羡慕提米
-
-> 羡慕是无用的东西；
-> 还是愚蠢的东西。
-> 为什么一只会吠的狐狸
-> 想像猫头鹰那样咕咕叫呢？
-
-白足开始觉得完全安顿下来了。如果不是因为一件事——他没有一个装满食物的储藏室——他就会完全满足了。这意味着他每天必须出去找吃的。
-并不是白足介意出去找吃的。即使他手边有一个装满食物的储藏室，他也会出去找。但他心里会更踏实一些。他会有一种安心的感觉，如果天气变得很坏，他不能轻松地出去活动，他也不会挨饿。
-但白足是一个快乐的小家伙，他很明智地把事情往好的方面想。一开始他白天很少出来。他知道有很多锐利的眼睛在盯着他，在白天的光线下他比在黑影爬满绿森林的时候更容易被看到。
-他会从门口偷偷往外看，留意白天偶尔路过的家伙。两次他看到伯劳屠夫鸟落在离提米住的那棵树不远的地方。他知道屠夫没有忘记他曾经追着一只吓坏了的老鼠跑到那棵树的洞里去。一次他看到了雪鸮白逸，知道白逸还没有回到遥远的北方。一次狐狸雷迪正好从白足住的旧树桩脚下跑过，甚至不知道附近有他。两次他看到老郊狼小跑着经过，还有一次苍鹰恐怖落在了那个树桩上，坐了半个小时。
-所以白足养成了和飞鼠提米一样的习惯；白天大部分时间待在家里，等黑影开始爬进树林的时候才出来。提米也差不多那个时候出来，他们已经成了最好的朋友。
-白足不太羡慕别人，但随着他一夜又一夜地看着提米，一丝嫉妒不知不觉地钻进了他的心里，尽管他竭力克制。提米会灵巧地爬到树顶，然后跳下去。他会优雅地滑翔很远，就好像在空中滑行一样。
-白足第一次看到他这样做的时候屏住了呼吸。他真不知道该怎么理解这件事。提米跳离的那棵树最近的一棵树离得那么远，似乎没有翅膀的人不可能不先落到地上就到达那里。
-"啊！"白足尖叫。"啊！他会摔死的！他一定会摔死的！他会摔断脖子的！"但提米什么也没摔。他滑啊滑啊滑，落在了远处那棵树离地一两英尺的地方；然后一刻不停地窜到那棵树的顶上，又跳了一次。白足简直不敢相信自己的眼睛。提米似乎跳着玩只是为了开心。事实上，他确实是在玩。他在做他的晚间运动。
-白足叹了口气。"我真希望我能那样跳，"他自言自语。"如果我能那样跳，我就永远不用害怕任何人了。我真羡慕提米。真的。"
-
-===Original===
-## XXII Timmy Proves to Be a True Neighbor / XXII 提米证明了自己是一个真正的好邻居
-
-He proves himself a neighbor true
-Who seeks a kindly deed to do.
-- Whitefoot
-
-Occasionally Timmy the Flying Squirrel came over to visit Whitefoot. If Whitefoot was in his house he always knew when Timmy arrived. He would hear a soft thump down near the bottom of the tall stub. He would know instantly that thump was made by Timmy striking the foot of the stub after a long jump from the top of a tree. Whitefoot would poke his head out of his doorway and there, sure enough, would be Timmy scrambling up towards him.
-Whitefoot had grown to admire Timmy with all his might. It seemed to him that Timmy was the most wonderful of all the people he knew. You see there was none of the others who could jump as Timmy could. Timmy on his part enjoyed having Whitefoot for a neighbor. Few of the little people of the Green Forest are more timid than Timmy the Flying Squirrel, but here was one beside whom Timmy actually felt bold. It was such a new feeling that Timmy enjoyed it.
-So it was that in the dusk of early evening, just after the Black Shadows had come creeping out from the Purple Hills across the Green Meadows and through the Green Forest, these two little neighbors would start out to hunt for food. Whitefoot never went far from the tall, dead stub in which he was now living. He didn't dare to. He wanted to be where at the first sign of danger he could scamper back there to safety. Timmy would go some distance, but he was seldom gone long. He liked to be where he could watch and talk with Whitefoot. You see Timmy is very much like other people-he likes to gossip a little.
-One evening Whitefoot had found it hard work to find enough food to fill his stomach. He had kept going a little farther and a little farther from home. Finally he was farther from it than he had ever been before. Timmy had filled his stomach and from near the top of a tree was watching Whitefoot. Suddenly what seemed like a great Black Shadow floated right over the tree in which Timmy was sitting, and stopped on the top of a tall, dead tree. It was Hooty the Owl, and it was simply good fortune that Timmy happened to see him. Timmy did not move. He knew that he was safe so long as he kept perfectly still. He knew that Hooty didn't know he was there. Unless he moved, those great eyes of Hooty's, wonderful as they were, would not see him.
-Timmy looked over to where he had last seen Whitefoot. There he was picking out seeds from a pine cone on the ground. The trunk of a tree was between him and Hooty. But Timmy knew that Whitefoot hadn't seen Hooty, and that any minute he might run out from behind that tree. If he did Hooty would see him, and silently as a shadow would swoop down and catch him. What was to be done?
-"It's no business of mine," said Timmy to himself. "Whitefoot must look out for himself. It is no business of mine at all. Perhaps Hooty will fly away before Whitefoot moves. I don't want anything to happen to Whitefoot, but if something does, it will be his own fault; he should keep better watch."
-For a few minutes nothing happened. Then Whitefoot finished the last seed in that cone and started to look for more. Timmy knew that in a moment Hooty would see Whitefoot. What do you think Timmy did? He jumped. Yes, sir, he jumped. Down, down, down, straight past the tree on which sat Hooty the Owl, Timmy sailed. Hooty saw him. Of course. He couldn't help but see him. He spread his great wings and was after Timmy in an instant. Timmy struck near the foot of a tree and without wasting a second darted around to the other side. He was just in time. Hooty was already reaching for him. Up the tree ran Timmy and jumped again. Again Hooty was too late. And so Timmy led Hooty the Owl away from Whitefoot the Wood Mouse.
-
-===Chinese===
-## XXII Timmy Proves to Be a True Neighbor / XXII 提米证明了自己是一个真正的好邻居
-
-> 他证明了自己是一个真正的好邻居，
-> 总是想着做些善事。
-> ——林鼠白足
-
-飞鼠提米偶尔会过来看望白足。如果白足在家里，他总能知道提米什么时候来了。他会听到高树桩底部传来一声轻轻的"咚"。他立刻知道那是提米从树顶上跳了很长一段距离落在树桩脚下发出的声音。白足会从门口探出头去，果然，提米正朝他爬过来。
-白足越来越佩服提米了。在他看来，提米是他认识的所有人中最了不起的。你看，其他人都不能像提米那样跳。提米自己也喜欢有白足做邻居。绿森林里的小动物当中，很少有比飞鼠提米更胆小的了，但这里有一个家伙让提米实际上觉得自己很勇敢。这种感觉太新奇了，提米很喜欢。
-就这样，在黄昏时分，就在黑影从紫山爬过绿草地和绿森林之后，这两个小邻居就会一起出发去找吃的。白足从不走远，他住在这个高高的枯树桩里。他不敢走远。他想待在一个一有危险迹象就能立刻跑回家的安全之处。提米会走远一些，但他很少离开很久。他喜欢待在一个既能观察又能和白足说话的地方。你知道提米和其他人很像——他喜欢聊聊天。
-一天晚上，白足很难找到足够的食物来填饱肚子。他一直往离家越来越远的地方跑。最后他离家的距离比以前任何时候都远。提米已经吃饱了，坐在一棵树的顶上看着白足。突然，一个巨大的黑色影子似乎飘过了提米坐的那棵树的上方，停在一棵高高的枯树顶上。那是猫头鹰胡蒂，提米碰巧看到了他，真是幸运。提米没有动。他知道只要他一动不动就是安全的。他知道胡蒂不知道他在那里。除非他动了，否则胡蒂那双了不起的大眼睛也看不到他。
-提米朝最后看到白足的方向看去。白足正在地上从松果里挑种子吃。一棵树的树干挡在他和胡蒂之间。但提米知道白足没有看到胡蒂，他随时可能从那棵树后面跑出来。如果他跑出来，胡蒂就会看到他，像影子一样无声地俯冲下来抓住他。该怎么办呢？
-"这不关我的事，"提米对自己说。"白足得自己照顾自己。这完全不关我的事。也许胡蒂会在白足动之前飞走。我不想白足出什么事，但如果真出了什么事，那是他自己的错；他应该更好地留意才对。"
-几分钟过去了，什么也没发生。然后白足吃完了那个松果里的最后一颗种子，开始找更多的。提米知道胡蒂马上就会看到白足。你猜提米做了什么？他跳了。是的，先生，他跳了。滑啊滑啊滑，直接从猫头鹰胡蒂坐的那棵树旁边掠过。胡蒂看到了他。当然看到了。他忍不住不看。他展开大翅膀，一瞬间就追了过去。提米落在一棵树的附近，一刻不停地窜到了树的另一边。他刚好来得及。胡蒂已经在伸手抓他了。提米跑上树，又跳了。胡蒂又来晚了。就这样，提米把猫头鹰胡蒂从林鼠白足身边引开了。
-
-===Original===
-## XXIII Whitefoot Spends a Dreadful Night / XXIII 林鼠白足度过了一个可怕的夜晚
-
-Pity those who suffer fright
-In the dark and stilly night.
-- Whitefoot
-
-One night of his life Whitefoot will never forget so long as he lives. Even now it makes him shiver just to think of it. Yes, sir, he shivers even now whenever he thinks of that night. The Black Shadows had come early that evening, so that it was quite dusk when Whitefoot crept out of his snug little bed and climbed up to the round hole which was the doorway of his home. He had just poked his nose out that little round doorway when there was the most terrible sound. It seemed to him as if it was in his very ears, so loud and terrible was it. It frightened him so that he simply let go and tumbled backward down inside his house. Of course it didn't hurt him any, for he landed on his soft bed.
-"Whooo-hoo-hoo, whooo-hoo!" came that terrible sound again, and Whitefoot shook until his little teeth rattled. At least, that is the way it seemed to him. It was the voice of Hooty the Owl, and Whitefoot knew that Hooty was sitting on the top of that very stub. He was, so to speak, on the roof of Whitefoot's house.
-Now in all the Green Forest there is no sound that strikes terror to the hearts of the little people of feathers and fur equal to the hunting call of Hooty the Owl. Hooty knows this. No one knows it better than he does. That is why he uses it. He knows that many of the little people are asleep, safely hidden away. He knows that it would be quite useless for him to simply look for them. He would starve before he could find a dinner in that way. But he knows that anyone wakened from sleep in great fright is sure to move, and if they do this they are almost equally sure to make some little sound. His ears are so wonderful that they can catch the faintest sound and tell exactly where it comes from. So he uses that terrible hunting cry to frighten the little people and make them move.
-Now Whitefoot knew that he was safe. Hooty couldn't possibly get at him, even should he find out that he was in there. There was nothing to fear, but just the same, Whitefoot shivered and shook and jumped almost out of his skin every time that Hooty hooted. He just couldn't help it.
-"He can't get me. I know he can't get me. I'm perfectly safe. I'm just as safe as if he were miles away. There's nothing to be afraid of. It is silly to be afraid. Probably Hooty doesn't even know I am inside here. Even if he does, it doesn't really matter." Whitefoot said these things to himself over and over again. Then Hooty would send out that fierce, terrible hunting call and Whitefoot would jump and shake just as before.
-After awhile all was still. Gradually Whitefoot stopped trembling. He guessed that Hooty had flown away. Still he remained right where he was for a very long time. He didn't intend to foolishly take any chances. So he waited and waited and waited.
-At last he was sure that Hooty had left. Once more he climbed up to his little round doorway and there he waited some time before poking even his nose outside. Then, just as he had made up his mind to go out, that terrible sound rang out again, and just as before he tumbled heels over head down on his bed.
-Whitefoot didn't go out that night at all. It was a moonlight night and just the kind of a night to be out. Instead Whitefoot lay in his little bed and shivered and shook, for all through that long night every once in a while Hooty the Owl would hoot from the top of that stub.
-
-===Chinese===
-## XXIII Whitefoot Spends a Dreadful Night / XXIII 林鼠白足度过了一个可怕的夜晚
-
-> 同情那些在黑暗寂静的夜晚
-> 遭受惊吓的人。
-> ——林鼠白足
-
-白足一生中有一个夜晚永远不会忘记。即使现在想起来他还会打冷战。是的，先生，每当他想起那个夜晚，他至今还会打冷战。那天晚上黑影来得很早，所以当白足从温暖的小床上爬出来，爬到那个圆形洞口——他的家门口——的时候，天已经相当暗了。他刚把鼻子探出那个小圆门，就听到了一个最可怕的声音。那个声音又大又可怕，好像就在他耳朵里响。他吓得松开了爪子，骨碌碌滚回了屋里。当然没有伤到他，因为他落在了柔软的床上。
-"呜——呜呜，呜——呜！"那个可怕的声音又响了起来，白足抖得牙齿咯咯作响。至少他觉得是这样。那是猫头鹰胡蒂的声音，白足知道胡蒂就坐在那个树桩的顶上。可以说，他就在白足家的屋顶上。
-在绿森林里，没有什么声音比猫头鹰胡蒂的狩猎叫声更能吓到羽毛和毛皮小动物的心了。胡蒂知道这一点。没有人比他更清楚了。这就是为什么他使用这个叫声。他知道很多小动物都睡着了，安全地藏了起来。他知道光靠眼睛去找他们是完全没用的。那样他还没找到晚餐就会饿死。但他知道，任何人在极度恐惧中被从睡梦中惊醒，一定会动的，而如果他们动了，几乎一定会发出一点声音。他的耳朵太厉害了，能捕捉到最微弱的声音并准确判断声音从哪里来。所以他用那可怕的狩猎叫声来吓唬小动物们，让他们动起来。
-白足知道他是安全的。胡蒂不可能抓到他，即使发现了他在里面。没有什么好害怕的，但尽管如此，每次胡蒂叫的时候，白足还是会浑身发抖，几乎要从皮肤里跳出来。他就是忍不住。
-"他抓不到我。我知道他抓不到我。我非常安全。就像他在几英里以外一样安全。没什么好害怕的。害怕是愚蠢的。也许胡蒂根本不知道我在这里面。即使知道了，也没关系。"白足一遍又一遍地对自己说这些话。然后胡蒂又发出那凶猛可怕的狩猎叫声，白足又像之前一样跳起来发抖。
-过了一段时间，一切安静了。白足渐渐不再发抖了。他猜胡蒂已经飞走了。但他仍然在原来的地方待了很长时间。他不打算傻傻地冒险。所以他就等啊等啊等啊。
-最后他确信胡蒂已经走了。他又爬到他的小圆门口，在那里等了好一会儿才把鼻子伸到外面去。就在他下定决心要出去的时候，那个可怕的声音又响了起来，和之前一样，他骨碌碌滚回了床上。
-那天晚上白足根本没有出去。那是一个月光之夜，正是出去活动的好时候。可白足只是躺在他的小床上打冷战发抖，因为整个漫长的夜晚，猫头鹰胡蒂时不时地从那个树桩顶上叫几声。
-
-===Original===
-## XXIV Whitefoot the Wood Mouse Is Unhappy / XXIV 林鼠白足不快乐了
-
-Unhappiness without a cause you never, never find;
-It may be in the stomach, or it may be in the mind.
-- Whitefoot
-
-Whitefoot the Wood Mouse should have been happy, but he wasn't. Winter had gone and sweet Mistress Spring had brought joy to all the Green Forest. Everyone was happy, Whitefoot no less so than his neighbors at first. Up from the Sunny South came the feathered friends and at once began planning new homes. Twitterings and songs filled the air. Joy was everywhere. Food became plentiful, and Whitefoot became sleek and fat. That is, he became as fat as a lively Wood Mouse ever does become. None of his enemies had discovered his new home, and he had little to worry about.
-But by and by Whitefoot began to feel less joyous. Day by day he grew more and more unhappy. He no longer took pleasure in his fine home. He began to wander about for no particular reason. He wandered much farther from home than he had ever been in the habit of doing. At times he would sit and listen, but what he was listening for he didn't know. "There is something the matter with me, and I don't know what it is," said Whitefoot to himself forlornly. "It can't be anything I have eaten. I have nothing to worry about. Yet there is something wrong with me. I'm losing my appetite. Nothing tastes good any more. I want something, but I don't know what it is I want."
-He tried to tell his troubles to his nearest neighbor, Timmy the Flying Squirrel, but Timmy was too busy to listen. When Peter Rabbit happened along, Whitefoot tried to tell him. But Peter himself was too happy and too eager to learn all the news in the Green Forest to listen. No one had any interest in Whitefoot's troubles. Everyone was too busy with his own affairs.
-So day by day Whitefoot the Wood Mouse grew more and more unhappy, and when the dusk of early evening came creeping through the Green Forest, he sat about and moped instead of running about and playing as he had been in the habit of doing. The beautiful song of Melody the Wood Thrush somehow filled him with sadness instead of with the joy he had always felt before. The very happiness of those about him seemed to make him more unhappy.
-Once he almost decided to go hunt for another home, but somehow he couldn't get interested even in this. He did start out, but he had not gone far before he had forgotten all about what he had started for. Always he had loved to run about and climb and jump for the pure pleasure of it, but now he no longer did these things. He was unhappy, was Whitefoot. Yes, sir, he was unhappy; and for no cause at all so far as he could see.
-
-===Chinese===
-## XXIV Whitefoot the Wood Mouse Is Unhappy / XXIV 林鼠白足不快乐了
-
-> 无缘无故的不快乐你永远、永远找不到；
-> 它可能在肚子里，也可能在心里。
-> ——林鼠白足
-
-林鼠白足本应该快乐，但他没有。冬天已经过去了，甜美的春姑娘给整个绿森林带来了欢乐。每个人都很快乐，白足一开始也和邻居们一样快乐。从阳光明媚的南方飞来的长翅膀的朋友们立刻开始建造新家。啁啾声和歌声充满了空气。到处都是欢乐。食物变得充裕起来，白足也变得油光水滑、胖乎乎的。也就是说，他胖得像一只活泼的林鼠能胖到的程度。他的敌人谁也没有发现他的新家，他几乎没有什么可担心的。
-但渐渐地，白足开始觉得不那么快乐了。一天比一天不快乐。他不再享受他那漂亮的房子了。他开始漫无目的地四处游荡。他游荡得比以前任何时候都远。有时候他会坐下来听，但他不知道自己在听什么。"我身上出了什么毛病，可我不知道是什么，"白足孤零零地自言自语。"不会是我吃了什么东西。我没什么好担心的。但我就是有什么不对劲。我吃不下东西了。什么东西都不好吃了。我想要什么，可我不知道我想要什么。"
-他试着把他的烦恼告诉最近的邻居飞鼠提米，但提米太忙了没空听。当彼得兔碰巧路过的时候，白足试着告诉他。但彼得兔自己太快乐了，太急于了解绿森林里的所有新闻了，没有心思听。没有人对白足的烦恼感兴趣。每个人都太忙了，忙着自己的事。
-所以林鼠白足一天比一天不快乐，当黄昏的暮色爬进绿森林的时候，他不是像以前那样跑来跑去玩耍，而是坐在那里闷闷不乐。啄木鸟鼓手旋律优美的歌声不知怎么的让他感到悲伤，而不是像以前那样感到快乐。他周围人的快乐似乎反而让他更不快乐了。
-有一次他差点决定去找另一个家，但不知怎的他连这个也提不起兴趣。他确实出发了，但没走多远就忘了自己出来是为了什么。他以前总是喜欢为了纯粹的乐趣而跑来跑去、爬来爬去、跳来跳去，但现在他不再做这些事了。白足不快乐。是的，先生，他不快乐；而且从他看来，毫无原因。
-
-===Original===
-## XXV Whitefoot Finds Out What the Matter Was / XXV 林鼠白足发现了问题所在
-
-Pity the lonely, for deep in the heart
-Is an ache that no doctor can heal by his art.
-- Whitefoot
-
-Of all the little people of the Green Forest Whitefoot seemed to be the only one who was unhappy. And because he didn't know why he felt so he became day by day more unhappy. Perhaps I should say that night by night he became more unhappy, for during the brightness of the day he slept most of the time.
-"There is something wrong, something wrong," he would say over and over to himself.
-"It must be with me, because everybody else is happy, and this is the happiest time of all the year. I wish someone would tell me what ails me. I want to be happy, but somehow I just can't be."
-One evening he wandered a little farther from home than usual. He wasn't going anywhere in particular. He had nothing in particular to do. He was just wandering about because somehow he couldn't remain at home. Not far away Melody the Wood Thrush was pouring out his beautiful evening song. Whitefoot stopped to listen. Somehow it made him more unhappy than ever. Melody stopped singing for a few moments. It was just then that Whitefoot heard a faint sound. It was a gentle drumming. Whitefoot pricked up his ears and listened. There it was again. He knew instantly how that sound was made. It was made by dainty little feet beating very fast on an old log. Whitefoot had drummed that way himself many times. It was soft, but clear, and it lasted only a moment.
-Right then something very strange happened to Whitefoot. Yes, sir, something very strange happened to Whitefoot. All in a flash he felt better. At first he didn't know why. He just did, that was all. Without thinking what he was doing, he began to drum himself. Then he listened. At first he heard nothing. Then, soft and low, came that drumming sound again. Whitefoot replied to it. All the time he kept feeling better. He ran a little nearer to the place from which that drumming sound had come and then once more drummed. At first he got no reply.
-Then in a few minutes he heard it again, only this time it came from a different place. Whitefoot became quite excited. He knew that that drumming was done by another Wood Mouse, and all in a flash it came over him what had been the matter with him.
-"I have been lonely!" exclaimed Whitefoot. "That is all that has been the trouble with me. I have been lonely and didn't know it. I wonder if that other Wood Mouse has felt the same way."
-Again he drummed and again came that soft reply. Once more Whitefoot hurried in the direction of it, and once more he was disappointed when the next reply came from a different place. By now he was getting quite excited. He was bound to find that other Wood Mouse. Every time he heard that drumming, funny little thrills ran all over him. He didn't know why. They just did, that was all. He simply must find that other Wood Mouse. He forgot everything else. He didn't even notice where he was going. He would drum, then wait for a reply. As soon as he heard it, he would scamper in the direction of it, and then pause to drum again. Sometimes the reply would be very near, then again it would be so far away that a great fear would fill Whitefoot's heart that the stranger was running away.
-
-===Chinese===
-## XXV Whitefoot Finds Out What the Matter Was / XXV 林鼠白足发现了问题所在
-
-> 同情孤独的人吧，因为内心深处
-> 有一种医生的医术无法治愈的痛。
-> ——林鼠白足
-
-在绿森林里所有的小动物当中，白足似乎是唯一一个不快乐的。正因为他不知道自己为什么会这样，他一天比一天更不快乐了。也许我应该说他一夜比一夜更不快乐，因为在明亮的白天他大部分时间都在睡觉。
-"有什么不对劲，有什么不对劲，"他一遍又一遍地对自己说。
-"一定是我自己的问题，因为每个人都很快乐，这是一年中最快乐的时光。真希望有人能告诉我出了什么毛病。我想快乐，可不知怎么的就是快乐不起来。"
-一天晚上，他比平时多走了一点。他不是要去什么特别的地方。他没什么特别的事要做。他只是到处游荡，因为不知怎的他待不住。不远处，啄木鸟旋律正在唱着他优美的晚间歌曲。白足停下来听。不知怎的，这让他比以前更不快乐了。旋律停了一会儿不唱了。就在那一刻，白足听到了一个微弱的声音。那是一种轻轻的敲击声。白足竖起耳朵听着。又响了一次。他立刻知道那个声音是怎么发出来的。那是灵巧的小脚在一棵老木头上飞快地敲打发出的声音。白足自己也这样敲过很多次。声音很轻，但很清楚，只持续了一小会儿。
-就在那一刻，白足身上发生了一件非常奇怪的事情。是的，先生，一件非常奇怪的事情发生在白足身上。一瞬间他就觉得好受多了。起初他不知道为什么。他只是觉得好受了，就是这样。他没有想自己在做什么，就开始自己也敲打起来。然后他听着。一开始什么也没听到。然后，轻轻地，那个敲击声又响了。白足回应了他。他一直感觉好受多了。他朝敲击声传来的地方跑近了一点，又敲了起来。一开始没有回应。
-过了一会儿他又听到了，只是这次来自另一个地方。白足变得相当兴奋了。他知道那个敲击声是另一只林鼠发出的，他一下子明白了自己出了什么毛病。
-"我一直很孤独！"白足叫道。"这就是我一直不舒服的原因。我一直很孤独，自己却不知道。不知道那只林鼠是不是也有同样的感觉。"
-他又敲了敲，那个柔和的回应又传来了。白足又急忙朝声音的方向跑去，但当回应从另一个方向传来的时候，他又失望了。此时他变得相当兴奋了。他下定决心要找到那只林鼠。每次他听到那个敲击声，奇妙的小颤栗就传遍全身。他不知道为什么。就是这样，他只是必须找到那只林鼠。他忘了一切。他甚至没有注意到自己在往哪里走。他会敲一下，然后等着回应。一听到回应，他就朝那个方向跑过去，然后再停下来敲一下。有时候回应很近，有时候又很远，白足的心里充满恐惧，害怕那个陌生人跑走了。
-
-===Original===
-## XXVI Love Fills the Heart of Whitefoot / XXVI 爱充满了林鼠白足的心
-
-Joyous all the winds that blow
-To the heart with love aglow.
-- Whitefoot
-
-It was a wonderful game of hide-and-seek that Whitefoot the Wood Mouse was playing in the dusk of early evening. Whitefoot was "it" all the time. That is, he was the one who had to do all the hunting. Just who he was hunting for he didn't know. He knew it was another Wood Mouse, but it was a stranger, and do what he would, he couldn't get so much as a glimpse of this little stranger. He would drum with his feet and after a slight pause there would be an answering drum. Then Whitefoot would run as fast as he could in that direction only to find no one at all. Then he would drum again and the reply would come from another direction.
-Every moment Whitefoot became more excited. He forgot everything, even danger, in his desire to see that little drummer. Once or twice he actually lost his temper in his disappointment. But this was only for a moment. He was too eager to find that little drummer to be angry very long.
-At last there came a time when there was no reply to his drumming. He drummed and listened, then drummed again and listened. Nothing was to be heard. There was no reply. Whitefoot's heart sank.
-All the old lonesomeness crept over him again. He didn't know which way to turn to look for that stranger. When he had drummed until he was tired, he sat on the end of an old log, a perfect picture of disappointment. He was so disappointed that he could have cried if it would have done any good.
-Just as he had about made up his mind that there was nothing to do but to try to find his way home, his keen little ears caught the faintest rustle of dry leaves. Instantly Whitefoot was alert and watchful. Long ago he had learned to be suspicious of rustling leaves. They might have been rustled by the feet of an enemy stealing up on him. No Wood Mouse who wants to live long is ever heedless of rustling leaves. As still as if he couldn't move, Whitefoot sat staring at the place from which that faint sound had seemed to come. For two or three minutes he heard and saw nothing. Then another leaf rustled a little bit to one side. Whitefoot turned like a flash, his feet gathered under him ready for a long jump for safety.
-At first he saw nothing. Then he became aware of two bright, soft little eyes watching him. He stared at them very hard and then all over him crept those funny thrills he had felt when he had first heard the drumming of the stranger. He knew without being told that those eyes belonged to the little drummer with whom he had been playing hide and seek so long.
-Whitefoot held his breath, he was so afraid that those eyes would vanish. Finally he rather timidly jumped down from the log and started toward those two soft eyes. They vanished. Whitefoot's heart sank. He was tempted to rush forward, but he didn't. He sat still. There was a slight rustle off to the right. A little ray of moonlight made its way down through the branches of the trees just there, and in the middle of the light spot it made sat a timid little person. It seemed to Whitefoot that he was looking at the most beautiful Wood Mouse in all the Great World. Suddenly he felt very shy and timid himself.
-"Who--who--who are you?" he stammered.
-"I am little Miss Dainty," replied the stranger bashfully.
-Right then and there Whitefoot's heart was filled so full of something that it seemed as if it would burst. It was love. All in that instant he knew that he had found the most wonderful thing in all the Great World, which of course is love. He knew that he just couldn't live without little Miss Dainty.
-
-===Chinese===
-## XXVI Love Fills the Heart of Whitefoot / XXVI 爱充满了林鼠白足的心
-
-> 所有吹过的风都欢欣鼓舞，
-> 因为心中燃起了爱的火焰。
-> ——林鼠白足
-
-在黄昏的暮色中，林鼠白足正在玩一场精彩的捉迷藏游戏。白足一直是"捉的人"。也就是说，他是那个要到处找的人。他找的是谁，他并不完全清楚。他知道是另一只林鼠，但那是一个陌生人，无论他怎么做，他连那个小陌生人的影子都看不到。他会用脚敲一敲，稍微停顿一下，就会有回应的敲击声。然后白足就拼命朝那个方向跑去，却一个人也找不到。然后他又敲一敲，回应又从另一个方向传来。
-白足越来越兴奋了。他忘了一切，甚至忘记了危险，只想见到那个小鼓手。有一两次他甚至因为失望而发了脾气。但那只持续了一小会儿。他太渴望找到那个小鼓手了，气不了多久。
-终于有一次，他敲了以后没有回应了。他敲了又听，又敲了又听。什么也听不到。没有回应。白足的心沉了下去。
-所有的孤独感又悄悄地爬回了他身上。他不知道该往哪个方向去找那个陌生人。当他敲得筋疲力尽的时候，他坐在一棵老木头的末端，一副失望透顶的样子。他太失望了，如果哭有用的话他真想哭出来。
-就在他差不多要放弃，觉得只能试着找路回家的时候，他敏锐的小耳朵捕捉到了枯叶最轻微的沙沙声。白足立刻警觉起来。他早就学会了对沙沙作响的树叶保持警惕。那可能是敌人蹑手蹑脚靠近他的脚踩出来的。任何想活得长的林鼠都不会忽视沙沙作响的树叶。白足一动不动地坐着，盯着声音似乎传来的方向。两三分钟里他什么也没听到，什么也没看到。然后另一片树叶在旁边轻轻响了一下。白足像闪电一样转过身，把脚收在身体下面，准备大跳一步逃命。
-一开始他什么也没看到。然后他注意到两只明亮温柔的小眼睛在看着他。他使劲地盯着看，然后那种奇妙的颤栗感又传遍了他全身，就像他第一次听到陌生人敲击声时一样。他不用别人告诉他，就知道那双眼睛属于那个和他玩了好久捉迷藏的小鼓手。
-白足屏住了呼吸，他太害怕那双眼睛消失了。最后他有点怯怯地从木头上跳下来，朝那双温柔的眼睛走去。那双眼睛消失了。白足的心沉了下去。他很想冲过去，但他没有。他坐在那里不动。右边传来一阵轻微的沙沙声。一缕月光从头顶的树枝间照下来，月光照亮的地方，坐着一个胆怯的小家伙。在白足看来，他正在看整个大世界里最美丽的林鼠。他突然感到自己又害羞又胆怯。
-"你——你——你是谁？"他结结巴巴地问。
-"我是小巧玲珑小姐，"陌生人害羞地回答。
-就在那一刻，白足的心被某种东西填得满满的，好像要爆开了。那是爱。就在那一瞬间，他知道自己找到了整个大世界里最奇妙的东西——当然就是爱了。他知道自己不能没有小巧玲珑小姐就活下去。
-
-===Original===
-## XXVII Mr. and Mrs. Whitefoot / XXVII 白足先生和白足太太
-
-When all is said and all is done
-'Tis only love of two makes one.
-- Whitefoot
-
-Little Miss Dainty, the most beautiful and wonderful Wood Mouse in all the Great World, according to Whitefoot, was very shy and very timid. It took Whitefoot a long time to make her believe that he really couldn't live without her. At least, she pretended not to believe it. If the truth were known, little Miss Dainty felt just the same way about Whitefoot. But Whitefoot didn't know this, and I am afraid she teased him a great deal before she told him that she loved him just as he loved her.
-But at last little Miss Dainty shyly admitted that she loved Whitefoot just as much as he loved her and was willing to become Mrs. Whitefoot. Secretly she thought Whitefoot the most wonderful Wood Mouse in the Great World, but she didn't tell him so. The truth is, she made him feel as if she were doing him a great favor.
-As for Whitefoot, he was so happy that he actually tried to sing. Yes, sir, Whitefoot tried to sing, and he really did very well for a Mouse. He was ready and eager to do anything that Mrs. Whitefoot wanted to do. Together they scampered about in the moonlight, hunting for good things to eat, and poking their inquisitive little noses into every little place they could find. Whitefoot forgot that he had ever been sad and lonely. He raced about and did all sorts of funny things from pure joy, but he never once forgot to watch out for danger. In fact he was more watchful than ever, for now he was watching for Mrs. Whitefoot as well as for himself.
-At last Whitefoot rather timidly suggested that they should go see his fine home in a certain hollow stub. Mrs. Whitefoot insisted that they should go to her home. Whitefoot agreed on condition that she would afterwards visit his home. So together they went back to Mrs. Whitefoot's home. Whitefoot pretended that he liked it very much, but in his heart he thought his own home was very much better, and he felt quite sure that Mrs. Whitefoot would agree with him once she had seen it.
-But Mrs. Whitefoot was very well satisfied with her old home and not at all anxious to leave it. It was in an old hollow stump close to the ground. It was just such a place as Shadow the Weasel would be sure to visit should he happen along that way. It didn't seem at all safe to Whitefoot. In fact it worried him. Then, too, it was not in such a pleasant place as was his own home. Of course he didn't say this, but pretended to admire everything.
-Two days and nights they spent there. Then Whitefoot suggested that they should visit his home. "Of course, my dear, we will not have to live there unless you want to, but I want you to see it," said he.
-Mrs. Whitefoot didn't appear at all anxious to go. She began to make excuses for staying right where they were. You see, she had a great love for that old home. They were sitting just outside the doorway talking about the matter when Whitefoot caught a glimpse of a swiftly moving form not far off. It was Shadow the Weasel. Neither of them breathed. Shadow passed without looking in their direction. When he was out of sight, Mrs. Whitefoot shivered.
-"Let's go over to your home right away," she whispered. "I've never seen Shadow about here before, but now that he has been here once, he may come again."
-"We'll start at once," replied Whitefoot, and for once he was glad that Shadow the Weasel was about.
-
-===Chinese===
-## XXVII Mr. and Mrs. Whitefoot / XXVII 白足先生和白足太太
-
-> 当一切都说完了做完了，
-> 只有两个人的爱才能合为一体。
-> ——林鼠白足
-
-小巧玲珑小姐——在白足看来是整个大世界里最美丽最奇妙的林鼠——非常害羞，非常胆小。白足花了很长时间才让她相信他真的不能没有她就活下去。至少，她假装不相信。说实话，小巧玲珑小姐对白足也有同样的感觉。但白足不知道这一点，而且恐怕在告诉他她爱他就像他爱她一样之前，她捉弄了他好一阵子。
-但最后小巧玲珑小姐害羞地承认她爱白足就像白足爱她一样，而且愿意成为白足太太。她心里偷偷地认为白足是整个大世界里最奇妙的林鼠，但她没有告诉他。事实上，她让他觉得她是在给他一个天大的恩惠。
-至于白足，他快乐得居然试着唱歌了。是的，先生，白足试着唱歌，对一只老鼠来说确实唱得不错。他随时准备着、渴望着做白足太太想做的任何事。他们一起在月光下跑来跑去，寻找好吃的东西，把好奇的小鼻子伸进他们能找到的每一个小角落里。白足忘了自己曾经悲伤和孤独。他跑来跑去，纯粹因为快乐而做各种有趣的事情，但他一次也没有忘记提防危险。事实上，他比以前更加警惕了，因为他现在不仅要看护自己，还要看护白足太太。
-最后白足有点怯怯地提出去看看他在某个空心树桩里的漂亮房子。白足太太坚持要去她自己的家。白足同意了，条件是她之后要去看看他的家。于是他们一起回到了白足太太的家。白足假装非常喜欢这里，但他心里觉得自己的家要好得多，他确信白足太太看了以后一定会同意他的。
-但白足太太对自己的旧家非常满意，一点也不想离开。它在一个靠近地面的旧空心树桩里。正是黄鼠狼影子路过时一定会来拜访的那种地方。在白足看来一点也不安全。事实上这让他担心。而且，这里也不如他自己的家那么令人愉快。当然他没有说出来，只是假装什么都好。
-他们在那里待了两天两夜。然后白足提出去看看他的家。"当然，亲爱的，我们不一定要住在那里，如果你不想的话，但我想让你看看，"他说。
-白足太太看起来一点也不想走。她开始找借口就待在原来的地方。你知道，她非常热爱那个旧家。他们就坐在家门口聊这件事的时候，白足瞥见不远处有一个快速移动的身影。是黄鼠狼影子。他们俩都屏住了呼吸。影子没有朝他们的方向看就走了。等他走远了，白足太太打了个冷战。
-"我们赶快去你家吧，"她小声说。"我以前没在这里见过影子，但他既然来过一次了，可能还会再来。"
-"我们马上出发，"白足回答，这一次他很高兴黄鼠狼影子出现了。
-
-===Original===
-## XXVIII Mrs. Whitefoot Decides on a Home / XXVIII 白足太太决定选一个家
-
-When Mrs. Mouse makes up her mind
-Then Mr. Mouse best get behind.
-- Whitefoot
-
-Whitefoot the Wood Mouse was very proud of his home. He showed it as he led Mrs. Whitefoot there. He felt sure that she would say at once that that would be the place for them to live. You remember that it was high up in a tall, dead stub and had once been the home of Timmy the Flying Squirrel.
-"There, my dear, what do you think of that?" said Whitefoot proudly as they reached the little round doorway.
-Mrs. Whitefoot said nothing, but at once went inside. She was gone what seemed a long time to Whitefoot, anxiously waiting outside. You see, Mrs. Whitefoot is a very thorough small person, and she was examining the inside of that house from top to bottom. At last she appeared at the doorway.
-"Don't you think this is a splendid house?" asked Whitefoot rather timidly.
-"It is very good of its kind," replied Mrs. Whitefoot.
-Whitefoot's heart sank. He didn't like the tone in which Mrs. Whitefoot had said that.
-"Just what do you mean, my dear?" Whitefoot asked.
-"I mean," replied Mrs. Whitefoot, in a most decided way, "that it is a very good house for winter, but it won't do at all for summer. That is, it won't do for me. In the first place it is so high up that if we should have babies, I would worry all the time for fear the darlings would have a bad fall. Besides, I don't like an inside house for summer. I think, Whitefoot, we must look around and find a new home."
-As she spoke Mrs. Whitefoot was already starting down the stub. Whitefoot followed.
-"All right, my dear, all right," said he meekly. "You know best. This seems to me like a very fine home, but of course, if you don't like it we'll look for another."
-Mrs. Whitefoot said nothing, but led the way down the tree with Whitefoot meekly following. Then began a patient search all about. Mrs. Whitefoot appeared to know just what she wanted and turned up her nose at several places Whitefoot thought would make fine homes. She hardly glanced at a fine hollow log Whitefoot found. She merely poked her nose in at a splendid hole beneath the roots of an old stump. Whitefoot began to grow tired from running about and climbing stumps and trees and bushes.
-He stopped to rest and lost sight of Mrs. Whitefoot. A moment later he heard her calling excitedly. When he found her, she was up in a small tree, sitting on the edge of an old nest a few feet above the ground. It was a nest that had once belonged to Melody the Wood Thrush. Mrs. Whitefoot was sitting on the edge of it, and her bright eyes snapped with excitement and pleasure.
-"I've found it!" she cried. "I've found it! It is just what I have been looking for."
-"Found what?" Whitefoot asked. "I don't see anything but an old nest of Melody's."
-"I've found the home we've been looking for, stupid," retorted Mrs. Whitefoot.
-Still Whitefoot stared. "I don't see any house," said he.
-Mrs. Whitefoot stamped her feet impatiently. "Right here, stupid," said she. "This old nest will make us the finest and safest home that ever was. No one will ever think of looking for us here. We must get busy at once and fix it up."
-Even then Whitefoot didn't understand. Always he had lived either in a hole in the ground, or in a hollow stump or tree. How they were to live in that old nest he couldn't see at all.
-
-===Chinese===
-## XXVIII Mrs. Whitefoot Decides on a Home / XXVIII 白足太太决定选一个家
-
-> 当白足太太拿定主意，
-> 白足先生最好乖乖听话。
-> ——林鼠白足
-
-林鼠白足为自己的家感到非常自豪。他领着白足太太去的时候就展示给她看了。他确信她会立刻说这就是他们该住的地方。你还记得它在一个高高的枯树桩顶上，曾经是飞鼠提米的家。
-"亲爱的，你觉得怎么样？"当他们到达小圆门口的时候，白足自豪地问道。
-白足太太什么也没说，立刻走了进去。她去了好久好久，白足在外面焦急地等着。你知道，白足太太是一个非常仔细的小家伙，她从上到下检查了这座房子的里里外外。最后她出现在门口。
-"你不觉得这是一座很棒的房子吗？"白足有点怯怯地问。
-"就这类房子来说，它确实不错，"白足太太回答。
-白足的心沉了下去。他不喜欢白足太太说话的那种语气。
-"你到底是什么意思，亲爱的？"白足问。
-"我是说，"白足太太以非常果断的方式回答，"这是一座非常好的冬天的房子，但夏天根本不合适。也就是说，它不适合我。首先，它太高了，如果我们有了宝宝，我会一直担心他们会掉下来。而且，我不喜欢夏天住在房子里。我觉得，白足，我们必须到处找找，找一个新的家。"
-白足太太说着就开始往下爬。白足跟着。
-"好吧，亲爱的，好吧，"他顺从地说。"你最清楚。我觉得这是一个非常好的家，但当然，如果你不喜欢，我们就去找另一个。"
-白足太太什么也没说，领头下了树，白足乖乖地跟在后面。然后他们开始了耐心的搜索。白足太太似乎很清楚自己要什么，白足觉得好几个地方都能做很好的家，她都瞧不上。白足找到的一根好的空心木头她几乎看都没看。一个旧树桩根下有一个好洞，她只是把鼻子探进去看了看。白足跑来跑去、爬上爬下，已经开始累了。
-他停下来休息，和白足太太走散了。过了一会儿，他听到她兴奋地叫他。他找到她的时候，她正坐在离地几英尺高的一棵小树上，坐在一个旧鸟巢的边缘。那是啄木鸟旋律曾经住过的巢。白足太太坐在巢的边缘，明亮的眼睛里闪着兴奋和快乐的光芒。
-"我找到了！"她叫道。"我找到了！这正是我在找的东西。"
-"找到什么？"白足问。"我只看到旋律的一个旧巢。"
-"我找到了我们在找的家，笨蛋，"白足太太反驳道。
-白足还是瞪着眼睛。"我没看到什么房子，"他说。
-白足太太不耐烦地跺了跺脚。"就在这里，笨蛋，"她说。"这个旧巢会给我们一个有史以来最好最安全的家。没有人会想到在这里找我们。我们必须马上动手把它整理好。"
-即使到了这时，白足还是不明白。他一直住在地洞里，或者空心树桩或空心树干里。他完全看不出他们怎么能住在这个旧鸟巢里。
-
-===Original===
-## XXIX Making Over an Old House / XXIX 改造一座旧房子
-
-A home is always what you make it.
-With love there you will ne'er forsake it.
-- Whitefoot
-
-Whitefoot climbed up to the old nest of Melody the Wood Thrush over the edge of which little Mrs. Whitefoot was looking down at him. It took Whitefoot hardly a moment to get up there, for the nest was only a few feet above the ground in a young tree, and you know Whitefoot is a very good climber.
-He found Mrs. Whitefoot very much excited. She was delighted with that old nest and she showed it. For his part, Whitefoot couldn't see anything but a deserted old house of no use to anyone. To be sure, it had been a very good home in its time. It had been made of tiny twigs, stalks of old weeds, leaves, little fine roots and mud. It was still quite solid, and was firmly fixed in a crotch of the young tree. But Whitefoot couldn't see how it could be turned into a home for a Mouse. He said as much.
-Little Mrs. Whitefoot became more excited than ever. "You dear old stupid," said she, "whatever is the matter with you? Don't you see that all we need do is to put a roof on, make an entrance on the under side, and make a soft comfortable bed inside to make it a delightful home?"
-"I don't see why we don't make a new home altogether," protested Whitefoot. "It seems to me that hollow stub of mine is ever so much better than this. That has good solid walls, and we won't have to do a thing to it."
-"I told you once before that it doesn't suit me for summer," replied little Mrs. Whitefoot rather sharply, because she was beginning to lose patience. "It will be all right for winter, but winter is a long way off. It may suit you for summer, but it doesn't suit me, and this place does. So this is where we are going to live."
-"Certainly, my dear. Certainly," replied Whitefoot very meekly. "If you want to live here, here we will live. But I must confess it isn't clear to me yet how we are going to make a decent home out of this old nest."
-"Don't you worry about that," replied Mrs. Whitefoot. "You can get the material, and I'll attend to the rest. Let us waste no time about it. I am anxious to get our home finished and to feel a little bit settled. I have already planned just what has got to be done and how we will do it. Now you go look for some nice soft, dry weed stalks and strips of soft bark, and moss and any other soft, tough material that you can find. Just get busy and don't stop to talk."
-Of course Whitefoot did as he was told. He ran down to the ground and began to hunt for the things Mrs. Whitefoot wanted. He was very particular about it. He still didn't think much of her idea of making over that old home of Melody's, but if she would do it, he meant that she should have the very best of materials to do it with.
-So back and forth from the ground to the old nest in the tree Whitefoot hurried, and presently there was quite a pile of weed stalks and soft grass and strips of bark in the old nest. Mrs. Whitefoot joined Whitefoot in hunting for just the right things, but she spent more time in arranging the material. Over that old nest she made a fine high roof. Down through the lower side she cut a little round doorway just big enough for them to pass through. Unless you happened to be underneath looking up, you never would have guessed there was an entrance at all. Inside was a snug, round room, and in this she made the softest and most comfortable of beds. As it began to look more and more like a home, Whitefoot himself became as excited and eager as Mrs. Whitefoot had been from the beginning. "It certainly is going to be a fine home," said Whitefoot.
-"Didn't I tell you it would be?" retorted Mrs. Whitefoot.
-
-===Chinese===
-## XXIX Making Over an Old House / XXIX 改造一座旧房子
-
-> 家永远是你建造的样子。
-> 有爱在那里，你永远不会抛弃它。
-> ——林鼠白足
-
-白足爬上了啄木鸟旋律的旧巢，小巧的白足太太正从巢的边缘俯视着他。白足爬上去几乎没花什么时间，因为鸟巢就在一棵小树上离地几英尺的地方，你知道白足是一个很好的爬树能手。
-他发现白足太太非常兴奋。她对那个旧巢非常满意，而且展示给了他看。在白足看来，他只看到一座被遗弃的旧房子，谁也用不了。当然，它曾经是一个非常好的家。它是用细小的树枝、旧杂草的茎、树叶、细小的根须和泥土做的。它仍然很结实，牢牢地卡在小树的树杈里。但白足看不出怎么能把它改造成一个老鼠的家。他把这说了出来。
-白足太太变得更加兴奋了。"你这个亲爱的老笨蛋，"她说，"你怎么回事？你没看出来我们只需要加个屋顶，在底下开个入口，在里面铺一张柔软舒适的床，就能变成一个可爱的家了吗？"
-"我看不出我们为什么不干脆造一个新家，"白足抗议道。"我觉得我的那个空心树桩比这个好多了。它有结实的墙壁，什么都不用做。"
-"我早就告诉过你它不适合夏天住，"白足太太有点尖锐地回答，因为她开始失去耐心了。"冬天住没问题，但冬天还很远。它也许适合你夏天住，但不适合我，而这个地方适合。所以这就是我们要住的地方。"
-"当然，亲爱的。当然，"白足非常顺从地回答。"如果你想住在这里，我们就住在这里。但我必须承认，我还是不明白我们怎么能把这个旧巢改造成一个像样的家。"
-"你不用担心那个，"白足太太回答。"你去弄材料，剩下的我来管。我们别浪费时间了。我想赶快把我们的家弄好，安顿下来。我已经计划好了要做什么和怎么做。现在你去找一些又软又干的草茎、柔软的树皮条、苔藓，还有你能找到的其他柔软又结实的东西。赶快动手，别停下来说话。"
-白足当然照她说的做了。他跑到地上，开始找白足太太要的东西。他非常仔细。他仍然不太赞成她改造旋律旧家的主意，但如果她要做，他要确保她用最好的材料。
-于是白足在地面和树上的旧巢之间来回跑，不一会儿旧巢里就堆了一堆草茎、柔软的草和树皮条。白足太太和白足一起找合适的东西，但她花更多时间在整理材料上。她在旧巢上面做了一个漂亮的高屋顶。在底下那一侧，她开了一个刚好够他们通过的小圆洞。除非你碰巧在下面往上看，否则你永远猜不到那里有个入口。里面是一个舒适的圆形房间，她在里面做了最柔软最舒适的床。当它越来越像一个家的时候，白足自己也变得和白足太太一开始一样兴奋和急切。"这一定会是一个非常好的家，"白足说。
-"我不是告诉过你会是这样的吗？"白足太太反驳道。
-
-===Original===
-## XXX The Whitefoots Enjoy Their New Home / XXX 白足一家享受他们的新家
-
-No home is ever mean or poor
-Where love awaits you at the door.
-- Whitefoot
-
-"There," said Mrs. Whitefoot, as she worked a strip of white birch bark into the roof of the new home she and Whitefoot had been building out of the old home of Melody the Wood Thrush, "this finishes the roof. I don't think any water will get through it even in the hardest rain."
-"It is wonderful," declared Whitefoot admiringly. "Wherever did you learn to build such a house as this?"
-"From my mother," replied Mrs. Whitefoot. "I was born in just such a home. It makes the finest kind of a home for Wood Mouse babies."
-"You don't think there is danger that the wind will blow it down, do you?" ventured Whitefoot.
-"Of course I don't," retorted little Mrs. Whitefoot scornfully. "Hasn't this old nest remained right where it is for over a year? Do you suppose that if I had thought there was the least bit of danger that it would blow down, I would have used it? Do credit me with a little sense, my dear."
-"Yes'm, I do," replied Whitefoot meekly. "You are the most sensible person in all the Great World. I wasn't finding fault. You see, I have always lived in a hole in the ground or a hollow stump, or a hole in a tree, and I have not yet become used to a home that moves about and rocks as this one does when the wind blows. But if you say it is all right, why of course it is all right. Probably I will get used to it after awhile."
-Whitefoot did get used to it. After living in it for a few days, it no longer seemed strange, and he no longer minded its swaying when the wind blew. The fact is, he rather enjoyed it. So Whitefoot and Mrs. Whitefoot settled down to enjoy their new home. Now and then they added a bit to it here and there.
-Somehow Whitefoot felt unusually safe, safer than he had ever felt in any of his other homes. You see, he had seen several feathered folk alight close to it and not give it a second look. He knew that they had seen that home, but had mistaken it for what it had once been, the deserted home of one of their own number.
-Whitefoot had chuckled. He had chuckled long and heartily. "If they make that mistake," said he to himself, "everybody else is likely to make it. That home of ours is right in plain sight, yet I do believe it is safer than the best hidden home I ever had before. Shadow the Weasel never will think of climbing up this little tree to look at an old nest, and Shadow is the one I am most afraid of."
-It was only a day or two later that Buster Bear happened along that way. Now Buster is very fond of tender Wood Mouse. More than once Whitefoot had had a narrow escape from Buster's big claws as they tore open an old stump or dug into the ground after him. He saw Buster glance up at the new home without the slightest interest in those shrewd little eyes of his. Then Buster shuffled on to roll over an old log and lick up the ants he found under it. Again Whitefoot chuckled. "Yes, sir," said he. "It is the safest home I've ever had."
-So Whitefoot and little Mrs. Whitefoot were very happy in the home which they had built, and for once in his life Whitefoot did very little worrying. Life seemed more beautiful than it had ever been before. And he almost forgot that there was such a thing as a hungry enemy.
-
-===Chinese===
-## XXX The Whitefoots Enjoy Their New Home / XXX 白足一家享受他们的新家
-
-> 没有家是卑鄙或贫穷的，
-> 如果有爱在门口等候。
-> ——林鼠白足
-
-"好了，"白足太太一边把一条白桦树皮编进她和白足一起用啄木鸟旋律的旧巢建造的新家的屋顶里，一边说，"屋顶完成了。我觉得即使下最大的雨，水也渗不进来。"
-"太棒了，"白足赞赏地说。"你是在哪里学会造这样的房子的？"
-"从我妈妈那里学的，"白足太太回答。"我就出生在这样一个家里。这是给林鼠宝宝最好的家。"
-"你不担心风会把它吹倒吧？"白足试探着问。
-"当然不担心，"小巧的白足太太轻蔑地反驳。"这个旧巢不是已经在原来的地方待了一年多了吗？你真的以为如果我觉得它有一点点被吹倒的危险，我还会用它吗？你对我有点信心好不好，亲爱的。"
-"是的，夫人，我有信心，"白足顺从地回答。"你是整个大世界里最明智的人。我不是在挑毛病。你知道，我一直住在地洞里、空心树桩里或者树洞里，我还不习惯一个在风中会摇晃移动的家。但如果你说没问题，那当然没问题了。也许过一阵子我就会习惯的。"
-白足确实习惯了。住了几天以后，它看起来不再陌生了，他也不再介意风把它吹得摇晃了。事实上，他反而有点喜欢这样了。于是白足和白足太太安顿下来享受他们的新家。他们时不时地在这里那里添上一些东西。
-白足不知怎的感到特别安全，比他住过的任何其他家都安全。你知道，他看到好几只长翅膀的家伙落在附近，看都没多看一眼。他知道他们看到了那个家，但把它当成了它曾经的样子——他们同类中的某一个被遗弃的家。
-白足咯咯地笑了。他笑得又长又开心。"如果他们搞错了，"他自言自语，"其他人很可能也会搞错。我们的家就在明处，但我真的相信它比我以前隐藏得最好的家还要安全。黄鼠狼影子绝不会想到爬上这棵小树来看一个旧巢，而影子是我最害怕的家伙。"
-就一两天以后，巴斯特熊碰巧路过那里。巴斯特熊非常喜欢嫩嫩的林鼠肉。白足不止一次死里逃生，巴斯特的大爪子撕开老树桩或者在地上追他的时候。他看到巴斯特抬头看了一眼新家，精明的小眼睛里没有丝毫兴趣。然后巴斯特慢悠悠地走过去，翻倒一根旧木头，舔他发现的蚂蚁。白足又咯咯笑了。"是的，先生，"他说。"这是我住过的最安全的家。"
-就这样，白足和小巧的白足太太在他们建造的家里非常快乐，白足有生以来第一次几乎不怎么担心了。生活似乎比以前任何时候都要美好。他几乎忘了世上还有饥饿的敌人这种东西。
-
-===Original===
-## XXXI Whitefoot Is Hurt / XXXI 林鼠白足受伤了
-
-The hurts that hardest are to bear
-Come from those for whom we care.
-- Whitefoot
-
-Whitefoot was hurt. Yes, sir, Whitefoot was hurt. He was very much hurt. It wasn't a bodily hurt; it was an inside hurt. It was a hurt that made his heart ache. And to make it worse, he couldn't understand it at all. One evening he had been met at the little round doorway by little Mrs. Whitefoot.
-"You can't come in," said she.
-"Why can't I?" demanded Whitefoot, in the greatest surprise.
-"Never mind why. You can't, and that is all there is to it," replied Mrs. Whitefoot.
-"You mean I can't ever come in any more?" asked Whitefoot.
-"I don't know about that," replied Mrs. Whitefoot, "but you can't come in now, nor for some time. I think the best thing you can do is to go back to your old home in the hollow stub."
-Whitefoot stared at little Mrs. Whitefoot quite as if he thought she had gone crazy. Then he lost his temper. "I guess I'll come in if I want to," said he. "This home is quite as much my home as it is yours. You have no right to keep me out of it. Just you get out of my way."
-But little Mrs. Whitefoot didn't get out of his way, and do what he would, Whitefoot couldn't get in. You see she quite filled that little round doorway. Finally, he had to give up trying. Three times he came back and each time he found little Mrs. Whitefoot in the doorway. And each time she drove him away. Finally, for lack of any other place to go to, he returned to his old home in the old stub. Once he had thought this the finest home possible, but now somehow it didn't suit him at all. The truth is he missed little Mrs. Whitefoot, and so what had once been a home was now only a place in which to hide and sleep.
-Whitefoot's anger did not last long. It was replaced by that hurt feeling. He felt that he must have done something little Mrs. Whitefoot did not like, but though he thought and thought he couldn't remember a single thing. Several times he went back to see if Mrs. Whitefoot felt any differently, but found she didn't. Finally she told him rather sharply to go away and stay away. After that Whitefoot didn't venture over to the new home. He would sometimes sit a short distance away and gaze at it longingly. All the joy had gone out of the beautiful springtime for him. He was quite as unhappy as he had been before he met little Mrs. Whitefoot. You see, he was even more lonely than he had been then. And added to this loneliness was that hurt feeling, which made it ever and ever so much worse. It was very hard to bear.
-"If I could understand it, it wouldn't be so bad," he kept saying over and over again to himself, "but I don't understand it. I don't understand why Mrs. Whitefoot doesn't love me any more."
-
-===Chinese===
-## XXXI Whitefoot Is Hurt / XXXI 林鼠白足受伤了
-
-> 最难承受的伤害
-> 来自我们在乎的人。
-> ——林鼠白足
-
-白足受伤了。是的，先生，白足受伤了。他伤得很重。那不是身体上的伤；是内心的伤。是一种让他的心痛的伤。更糟糕的是，他完全不明白这是怎么回事。一天晚上，他在小圆门口被白足太太拦住了。
-"你不能进来，"她说。
-"为什么不能？"白足非常惊讶地问。
-"别管为什么。你就是不能，就是这样，"白足太太回答。
-"你的意思是我再也不能进来了？"白足问。
-"那倒不一定，"白足太太回答，"但你现在不能进来，一段时间内也不行。我觉得你能做的最好的事就是回到你在空心树桩里的旧家去。"
-白足瞪着白足太太，好像觉得她疯了。然后他发了脾气。"我想进来就会进来的，"他说。"这个家是我的家，和你的一样。你没有权利把我关在外面。你给我让开。"
-但白足太太没有让开，无论他怎么做，白足就是进不去。你知道她完全堵住了那个小圆门。最后他不得不放弃了。他三次回来，每次都发现白足太太堵在门口。每次都把他赶走。最后因为没有别的地方可去，他回到了他在旧树桩里的旧家。他曾以为这是最好的家，但现在不知怎的它一点也不适合他了。事实上他想念白足太太，所以曾经是家的地方现在只是一个藏身和睡觉的地方。
-白足的愤怒没有持续多久。取而代之的是那种受伤的感觉。他觉得他一定是做了什么白足太太不喜欢的事，但无论怎么想他都想不起来。好几次他回去看看白足太太是不是改变了想法，但发现她没有。最后她相当严厉地叫他走开别再来了。从那以后白足不敢再去新家了。他有时会坐在不远处，渴望地凝望着它。美丽的春天对他来说已经没有了快乐。他和遇到白足太太之前一样不快乐。你要知道，他甚至比那时更孤独了。再加上这种受伤的感觉，让一切变得更加糟糕。实在难以承受。
-"如果我能弄明白就不会这么难受了，"他一遍又一遍地对自己说，"但我弄不明白。我不明白白足太太为什么不再爱我了。"
-
-===Original===
-## XXXII The Surprise / XXXII 惊喜
-
-Surprises sometimes are so great
-You're tempted to believe in fate.
-- Whitefoot
-
-One never-to-be forgotten evening Whitefoot met Mrs. Whitefoot and she invited him to come back to their home. Of course Whitefoot was delighted.
-"Sh-h-h," said little Mrs. Whitefoot, as Whitefoot entered the snug little room of the house they had built in the old nest of Melody the Wood Thrush. Whitefoot hesitated. In the first place, it was dark in there. In the second place, he had the feeling that somehow that little bedroom seemed crowded. It hadn't been that way the last time he was there. Mrs. Whitefoot was right in front of him, and she seemed very much excited about something.
-Presently she crowded to one side. "Come here and look," said she.
-Whitefoot looked. In the middle of a soft bed of moss was a squirming mass of legs and funny little heads. At first that was all Whitefoot could make out.
-"Don't you think this is the most wonderful surprise that ever was?" whispered little Mrs. Whitefoot. "Aren't they darlings? Aren't you proud of them?"
-By this time Whitefoot had made out that that squirming mass of legs and heads was composed of baby Mice. He counted them. There were four. "Whose are they, and what are they doing here?" Whitefoot asked in a queer voice.
-"Why, you old stupid, they are yours-yours and mine," declared little Mrs. Whitefoot. "Did you ever, ever see such beautiful babies? Now I guess you understand why I kept you away from here."
-Whitefoot shook his head. "No," said he, "I don't understand at all. I don't see yet what you drove me away for."
-"Why, you blessed old dear, there wasn't room for you when those babies came; I had to have all the room there was. It wouldn't have done to have had you running in and out and disturbing them when they were so tiny. I had to be alone with them, and that is why I made you go off and live by yourself. I am so proud of them, I don't know what to do. Aren't you proud, Whitefoot? Aren't you the proudest Wood Mouse in all the Green Forest?"
-Of course Whitefoot should have promptly said that he was, but the truth is, Whitefoot wasn't proud at all. You see, he was so surprised that he hadn't yet had time to feel that they were really his. In fact, just then he felt a wee bit jealous of them. It came over him that they would take all the time and attention of little Mrs. Whitefoot. So Whitefoot didn't answer that question. He simply sat and stared at those four squirming babies.
-Finally little Mrs. Whitefoot gently pushed him out and followed him. "Of course," said she, "there isn't room for you to stay here now. You will have to sleep in your old home because there isn't room in here for both of us and the babies too."
-Whitefoot's heart sank. He had thought that he was to stay and that everything would be just as it had been before. "Can't I come over here any more?" he asked rather timidly.
-"What a foolish question!" cried little Mrs. Whitefoot. "Of course you can. You will have to help take care of these babies. Just as soon as they are big enough, you will have to help teach them how to hunt for food and how to watch out for danger, and all the things that a wise Wood Mouse knows. Why, they couldn't get along without you. Neither could I," she added softly.
-At that Whitefoot felt better. And suddenly there was a queer swelling in his heart. It was the beginning of pride, pride in those wonderful babies.
-"You have given me the best surprise that ever was, my dear," said Whitefoot softly. "Now I think I will go and look for some supper."
-So now we will leave Whitefoot and his family. You see there are two very lively little people of the Green Forest who demand attention and insist on having it. They are Buster Bear's Twins, and this is to be the title of the next book.
-
-===Chinese===
-## XXXII The Surprise / XXXII 惊喜
-
-> 有时候惊喜如此之大，
-> 让你忍不住相信命运。
-> ——林鼠白足
-
-一个永生难忘的夜晚，白足遇到了白足太太，她邀请他回到他们的家。白足当然很高兴。
-"嘘——"当白足走进他们在啄木鸟旋律旧巢里建造的房子的温暖小房间时，白足太太轻声说。白足犹豫了。首先，里面很暗。其次，他有一种感觉，不知怎的那个小卧室好像很拥挤。他上次来的时候不是这样的。白足太太就站在他面前，她似乎对什么事情非常兴奋。
-过了一会儿，她挪到了一边。"过来看看，"她说。
-白足看了看。在一张柔软的苔藓床中间，有一团蠕动着的小腿和搞笑的小脑袋。一开始白足只看到这些。
-"你不觉得这是有史以来最了不起的惊喜吗？"白足太太小声说。"他们是不是很可爱？你是不是为他们感到骄傲？"
-到了这时白足才看出来那团蠕动着的小腿和小脑袋是小老鼠宝宝。他数了数。有四只。"他们是谁的？他们在这里做什么？"白足用一种奇怪的声音问。
-"哎呀，你这个老笨蛋，他们是你的——你和我的，"白足太太宣布。"你见过这么漂亮的宝宝吗？现在你大概明白为什么我把你赶出去了吧。"
-白足摇了摇头。"不，"他说，"我一点也不明白。我还是不明白你为什么要赶我走。"
-"哎呀，你这个亲爱的老宝贝，那些宝宝来的时候没地方给你待了；我需要所有的空间。他们在那么小的时候，不能让你跑进跑出打扰他们。我必须和他们单独在一起，这就是为什么我让你自己去住。我太为他们骄傲了，简直不知道该怎么办。你不骄傲吗，白足？你不是整个绿森林里最骄傲的林鼠吗？"
-白足本应该立刻说他是的，但事实上白足一点也不骄傲。你要知道，他太惊讶了，还没有来得及感受到他们真的是他的。事实上，那一刻他还有点嫉妒他们。他想到他们会占用白足太太所有的时间和注意力。所以白足没有回答那个问题。他就那么坐着，盯着那四个蠕动着的小宝宝。
-最后白足太太轻轻地把他推了出去，自己也跟了出来。"当然，"她说，"现在没有地方让你待在这里了。你得睡在你自己的旧家里，因为这里没有地方容纳我们俩加上宝宝们了。"
-白足的心沉了下去。他原以为他会留下来，一切都会和以前一样。"我不能到这边来了吗？"他有点怯怯地问。
-"多傻的问题啊！"白足太太叫道。"你当然可以。你还得帮忙照顾这些宝宝呢。等他们长大一点，你就要帮忙教他们怎么找吃的，怎么提防危险，以及一只聪明的林鼠知道的所有事情。他们不能没有你。我也不能，"她柔声补充道。
-听到这些，白足觉得好受多了。突然一种奇怪的膨胀感在他心里升起。那是骄傲的开始，对那些了不起的宝宝的骄傲。
-"你给了我有史以来最好的惊喜，亲爱的，"白足温柔地说。"现在我想去找点晚餐了。"
-现在我们就要离开白足和他的家人了。你知道绿森林里有两个非常活泼的小家伙，他们需要关注，而且坚持要得到关注。他们是巴斯特熊的双胞胎，这就是下一本书的书名。

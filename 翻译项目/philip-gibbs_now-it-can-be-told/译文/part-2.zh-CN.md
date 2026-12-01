@@ -19,12 +19,6 @@ II
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -67,12 +61,6 @@ So I salute in spirit those battalion officers of the Old Army who fulfilled the
 所以我在精神上向旧陆军的那些营级军官致敬，他们守住了自己的遗产，直到被新势力淹没；就连想起参谋学院那些人——用他们的红头文件和一般命令当新军的宗教裁判官和刑讯吏——的傲慢愚蠢、狭窄想象和那深厚、顽固、不容异己的无知，我也能找出情有可原之处。理解一切即是宽恕一切。他们是旧体制铸出来的，改不了他们的老套。
 
 ### II / 二
-
-### II /
-
-### II /
-
-### II /
 
 ### II /
 
@@ -122,12 +110,6 @@ So they disappeared from their familiar haunts﻿—more and more of them as the
 于是他们从熟惯的角落里消失了——一个月又一个月，越来越多。他们被塞进训练营，在肮脏谷仓的肮脏稻草上「挤猪窝」，吃不好，装备差，由满嘴脏话的军士们训练——为一桩正义事业行凶耍霸的暴君——直到他们听到口令就像机器人，仿佛把灵魂丢在了军事训练那台磨盘里，咒骂自己的命。只有伙伴情谊帮着他们——如果他们的阶级比同伴高出一等、道德上高出满口脏话的贫民窟居民和邋遢习惯的人一等，那也不总是愉快的；可若在自家那群正派、爱笑、合群的小伙子中间，就再好不过。十一个月的训练！他们到底去不去前线？等他们在法国上岸，仗早打完了……然后，终于，他们来了。
 
 ### III / 三
-
-### III /
-
-### III /
-
-### III /
 
 ### III /
 
@@ -356,10 +338,6 @@ Death had missed him by a foot or two, but he laughed at the fluke of his escape
 
 ### IV /
 
-### IV /
-
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -429,10 +407,6 @@ Yes, all was well then, as far as human courage and the spirit of a splendid you
 
 ### V /
 
-### V /
-
-### V /
-
 ### V / 
 ===Original===
 
@@ -483,10 +457,6 @@ There was an officer of the Coldstream Guards who sat in one of these holes, lik
 有个近卫冷溪团的军官，同许多别人一样，就坐在这样一个洞里。一个和气的好人，爱音乐，精于品酒，是老家具和美食的行家。把这样的人放进地洞里，像放进哈根贝克动物园的猿舍，是残忍。他过惯了舒适，过惯了宫廷生活的小小奢华。在运河岸上，他拒绝沉进那摊狼藉。夜里他上铺前穿上睡衣——绸的——等早饭时抽他自备的金嘴香烟，直到一天早晨一发大炮弹掀掉他地洞的后墙，把他埋进一堆土和木料底下。他爬出来，字斟句酌地大声咒骂，然后又点上一支金嘴烟，喊他的勤务兵开早饭。他的勤务兵是个好小伙子，按服侍近卫军官的老传统调教出来，供应出色的小餐，火候精到，直到别的事发生——他被活埋在离主人几码远的地方……每次去运河岸——我去了许多次（当疾飞而至、永远吃不饱的高速炮弹也在寻一顿机会饭的时候）——我就想起我那位近卫团的朋友，想起我认得的、在最坏的日子里住在那儿的另一些人，有的死在了那里。他们恨那条运河岸，怕它，可他们在地洞里说笑，那种笑声属于把恐惧藏进心里、「撑得住」的人——直到哪块钢片给他们塞进一个张开的大口子，或把他们血肉撕成碎条。
 
 ### VI / 六
-
-### VI /
-
-### VI /
 
 ### VI /
 
@@ -647,10 +617,6 @@ The rats, the lice that lived on the bodies of our men, the waterlogged trenches
 
 ### VII /
 
-### VII /
-
-### VII /
-
 ### VII / 
 ===Original===
 
@@ -789,8 +755,6 @@ There was a Town Major of Ypres. Men said it was a sentence of death to any offi
 伊普尔有一位「城防官」。士兵们说，谁被派上这个差，就是死刑判决。我遇见的一位，我想前任已有十一位。他坐在老监狱的一间地窖里，两边沙袋墙，可他不能一连久坐，因为按炮火调度交通是他的职责。他有个癖好是留一本访客签名簿，直到监狱塌下来埋了它。他是个热忱快活的人，不顾死亡总在身边打转。
 
 ### VIII / 八
-
-### VIII /
 
 ### VIII /
 
@@ -1034,8 +998,6 @@ As one strapped on one’s steel helmet and shortened the strap of one’s gas-m
 人一面扣紧钢盔、一面收短防毒面具的带子，伊普尔的精神便冰冷地触上人的灵魂。
 
 ### IX / 九
-
-### IX /
 
 ### IX /
 

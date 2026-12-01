@@ -191,8 +191,6 @@ Leads back to golden morn.
 又把金色的清晨领回。
 
 ### Songs of the Summer Nights / 夏日夜晚之歌
-
-### Songs of the Summer Nights / 夏日夜晚之歌
 ===Original===
 
 I
@@ -734,8 +732,6 @@ Till I am old no more.
 愿你做我夏天的门；
 替我守着我全部年轻的欢喜，
 直到我不再年老。
-
-### Songs of the Winter Days / 冬日白昼之歌
 
 ### Songs of the Winter Days / 冬日白昼之歌
 ===Original===
@@ -1281,8 +1277,6 @@ That we desire no more?
 门口站着夏天吗？
 还是有一天，我们要对那里的王说：
 我们别无所求？
-
-### Songs of the Spring Nights / 春日夜晚之歌
 
 ### Songs of the Spring Nights / 春日夜晚之歌
 ===Original===

@@ -1,4 +1,5 @@
 file,size_kb,status
+dedication.md,0.1,done
 part-1.md,0.0,done
 chapter-1-1.md,12.3,done
 chapter-1-2.md,18.8,done
@@ -33,5 +34,4 @@ chapter-2-18.md,10.0,done
 chapter-2-19.md,6.1,done
 chapter-2-20.md,9.9,done
 chapter-2-21.md,11.3,done
-dedication.md,0.1,done
 endnotes.md,0.2,done

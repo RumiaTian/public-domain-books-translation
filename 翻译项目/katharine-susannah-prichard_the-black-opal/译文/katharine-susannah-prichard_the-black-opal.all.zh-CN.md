@@ -1,3 +1,3071 @@
+## Part I / 第一部
+===Original===
+
+
+
+===Chinese===
+
+第一部
+
+### I / 一
+===Original===
+
+A string of vehicles moved slowly out of the New Town, taking the road over the long, low slope of the Ridge to the plains.
+Nothing was moving on the wide stretch of the plains or under the fine, clear blue sky of early spring, except this train of shabby, dust-covered vehicles. The road, no more than a track of wheels on shingly earth, wound lazily through paper daisies growing in drifts beside it, and throwing a white coverlet to the dim, circling horizon. The faint, dry fragrance of paper daisies was in the air; a native cuckoo calling.
+The little girl sitting beside Michael Brady in Newton’s buggy glanced behind her now and then. Michael was driving the old black horse from the coach stables and Newton’s bay mare, and Sophie and her father were sitting beside him on the front seat. In the open back of the buggy behind them lay a long box with wreaths and bunches of paper daisies and budda blossoms over it.
+Sophie knew all the people on the road, and to whom the horses and buggies they had borrowed belonged. Jun Johnson and Charley Heathfield were riding together in the Afghan storekeeper’s sulky with his fat white pony before them. Anwah Kaked and Mrs. Kaked had the store cart themselves. Watty and Mrs. Frost were on the coach. Ed Ventry was driving them and had put up the second seat for George and Mrs. Woods and Maggie Grant. Peter Newton and Cash Wilson followed in Newton’s newly varnished black sulky. Sam Nancarrow had given Martha M’Cready a lift, and Pony-Fence Inglewood was driving Mrs. Archie and Mrs. Ted Cross in Robb’s old heavy buggy, with the shaggy draught mare used for carting water in the township during the summer, in the shafts. The Flails’ homemade jinker, whose body was painted a dull yellow, came last of the vehicles on the road. Sophie could just see Arthur Henty and two or three stockmen from Warria riding through a thin haze of red dust. But she knew men were walking two abreast behind the vehicles and horsemen﻿—Bill Grant, Archie and Ted Cross, and a score of miners from the Three Mile and the Punti rush. At a curve of the road she had seen Snowshoes and Potch straggling along behind the others, the old man stooping to pick wild flowers by the roadside, and Potch plodding on, looking straight in front of him.
+Buggies, horses, and people, they had come all the way from her home at the Old Town.
+
+===Chinese===
+
+一列车马慢慢驶出新镇，上了大路，越过里奇长长的缓坡，往平原去。
+早春晴空湛蓝、明净；广阔的平原上、天底下，再没有别的动静，只有这一列褴褛、蒙尘的车马。那大路，不过是碎石地上两道车辙，懒懒地蜿蜒穿行在两旁成片生长的纸雏菊里，给昏茫、环合的地平线抛上一条白被单。空气里是纸雏菊淡淡的干香；一只本地杜鹃在啼。
+坐在牛顿家轻便马车里、迈克尔·布雷迪身旁的小姑娘，不时回头望。迈克尔赶着一对牲口：车马行的老黑马和牛顿家的栗色母马；苏菲和她父亲并他坐在前座。他们身后敞开的车斗里，平放着一只长匣，上面覆着花圈和一束束纸雏菊与布达花。
+路上这些人、这些借来的牲口和马车是谁家的，苏菲全认得。琼·约翰逊同查利·希思菲尔德同坐一辆单座轻马车——阿富汗店家的车，拉车的是他那匹肥肥的小白矮马。安瓦·卡克德（Anwah Kaked）同卡克德太太亲自赶着铺子的运货车。瓦蒂同弗罗斯特太太坐在长途马车上；埃德·文特里赶车，还加装了第二排座，给乔治、伍兹太太和玛吉·格兰特坐。彼得·牛顿同卡什·威尔逊坐着牛顿家新上过漆的黑色单座车跟在后头。萨姆·南卡罗（Sam Nancarrow）捎了玛莎·麦克里迪一段；马栏·英格尔伍德赶着罗布家那辆笨重的老轻便马车，载着阿奇·克罗斯太太和特德·克罗斯太太，辕里套的是夏天给镇上拉水的那匹长毛挽马。弗莱尔家自造的黄色小双轮车，漆得暗黄，走在车队的末尾。苏菲还望得见阿瑟·亨蒂同沃里亚的两三个牧工，正骑行在一层薄薄的红尘里。可她知道，车马和骑手后头，还走着两两并排的汉子——比尔·格兰特、阿奇同特德·克罗斯，还有三里和波恩蒂抢地场来的二十来个矿工。在路的一个拐弯处，她望见雪鞋同波奇缀在最后，老人佝偻着，在路边采野花；波奇闷头赶路，眼睛只看正前方。
+这些马车、马和人是打她老镇的家一路跟来的。
+
+===Original===
+
+Almost everybody who lived on Fallen Star Ridge was there, driving, riding, or walking on the road across the plains behind Michael, her father, and herself. It was all so strange to Sophie; she felt so strange in the black dress she had on and which Mrs. Grant had cut down from one of her own. There was a black ribbon on her old yellow straw hat too, and she had on a pair of black cotton gloves.
+Sophie could not believe her mother was what they called “dead”; that it was her mother in the box with flowers on just behind her. They had walked along this very road, singing and gathering wild flowers, and had waited to watch the sun set, or the moon rise, so often.
+She glanced at her father. He was sitting beside her, a piece of black stuff on his arm and a strip of the same material round his old felt hat. The tears poured down his cheeks, and he shook out the large, new, white handkerchief he had bought at Chassy Robb’s store that morning, and blew his nose every few minutes. He spoke sometimes to Michael; but Michael did not seem to hear him. Michael sat staring ahead, his face as though cut in wood.
+Sophie remembered Michael had been with her when Mrs. Grant said.﻿ ﻿… Her mind went back over that.
+“She’s dead, Michael,” Mrs. Grant had said.
+And she had leaned against the window beside her mother’s bed, crying. Michael was on his knees by the bed. Sophie had thought Michael looked so funny, kneeling like that, with his head in his hands, his great heavy boots jutting up from the floor. The light, coming in through the window near the head of the bed, shone on the nails in the soles of his boots. It was so strange to see these two people whom she knew quite well, and whom she had only seen doing quite ordinary, everyday things, behaving like this. Sophie had gazed at her mother who seemed to be sleeping. Then Mrs. Grant had come to her, her face working, tears streaming down her cheeks. She had taken her hand and they had gone out of the room together. Sophie could not remember what Mrs. Grant had said to her then.﻿ ﻿… After a little while Mrs. Grant had gone back to the room where her mother was, and Sophie went out to the lean-to where Potch was milking the goats.
+She told him what Mrs. Grant had said about her mother, and he stopped milking.
+
+===Chinese===
+
+住在落星里奇的人，差不多全到齐了：赶车的、骑马的、走路的，都在平原的大路上，跟在迈克尔、她父亲和她身后。这一切于苏菲这样陌生；她穿着一身黑衣——格兰特太太用自己一身旧衣改的——也觉得自己这样陌生。她那顶旧黄草帽上系了黑缎带，手上戴一副黑棉手套。
+苏菲不能相信，母亲成了他们所说的“死了的人”；不能相信在她身后那只覆着鲜花的匣子里的是母亲。她们曾多少次一同走在这条路上，唱着歌，采着野花，守着看太阳落山、月亮升起。
+她瞥了父亲一眼。他坐在她旁边，臂上一块黑布，旧毡帽上箍了一圈同样的料子。眼泪顺着他的两腮直淌；他不时抖开早晨在查西·罗布（Chassy Robb）铺子里新买的大白手帕，隔几分钟擤一次鼻子。他有时同迈克尔说话；迈克尔却像没听见。迈克尔坐着直望前方，那张脸像木头上刻出来的。
+苏菲记起，格兰特太太说那句话时，迈克尔正在她身边。她的心思倒回去，把那一幕又过了一遍。
+“她去了，迈克尔。”格兰特太太说。
+那时她倚着母亲床边的窗子哭。迈克尔跪在床边。苏菲觉得迈克尔跪成那样很好笑：头埋在手里，两只沉重的大靴子从地上翘起。光从床头近旁的窗子照进来，照在他靴底的钉子上。看着这两个她熟识的人——她只见他们做过顶寻常的日常事的人——这般模样，实在太古怪了。苏菲望着母亲，母亲像是睡着。随后格兰特太太朝她走来，脸抽动着，泪顺着腮往下淌。她牵起她的手，两人一同出了屋。格兰特太太那时对她说了什么，苏菲记不得了。……过了一小会儿，格兰特太太回母亲屋里去了，苏菲便出到披屋那儿，波奇正在挤羊奶。
+她把格兰特太太说的母亲的事告诉他，他停下了挤奶的手。
+
+===Original===
+
+They had gazed at each other with inquiry and bewilderment in their eyes; then Potch turned his face away as he sat on the milking-stool, and Sophie knew he was crying. She wondered why other people had cried so much and she had not cried at all.
+When Potch was taking the bucket of milk across the yard, her father had come round the corner of the house. His heavy figure with its broad, stooping shoulders was outlined against the twilight sky. He made for the door, shouting incoherently. Sophie and Potch stood still as they saw him.
+Catching sight of them, he had turned and come towards them.
+“We’re on opal,” he cried; “on opal!”
+There was a feverish light in his eyes; he was trembling with excitement.
+He had pulled a small, washed oatmeal bag from his pocket, untied the string, tumbled some stones on to the outstretched palm of his hand, and held them for Potch to look at.
+“Not a bad bit in the lot.﻿ ﻿… Look at the fire, there in the black potch!﻿ ﻿… And there’s green and gold for you. A lovely bit of pattern! And look at this﻿ ﻿… and this!” he cried eagerly, going over the two or three small knobbies in his hand.
+Potch looked at him dazedly.
+“Didn’t they tell you﻿—?” he began.
+Her father had closed his hands over the stones and opal dirt.
+“I’m going in now,” he said, thrusting the opals into the bag.
+He had gone towards the house again, shouting: “We’re on opal! On opal!”
+Sophie followed him indoors. Mrs. Grant had met her father on the threshold of the room where her mother was.
+“Why didn’t you come when I sent for you?” she asked.
+“I didn’t think it could be as bad as you made out﻿—that she was really dying,” Sophie could hear her father saying again. “And we’d just struck opal, me and Jun, struck it rich. Got two or three stones already﻿—great stuff, lovely pattern, green and orange, and fire all through the black potch. And there’s more of it! Heaps more where it came from, Jun says. We’re next Watty and George Woods﻿—and no end of good stuff’s come out of that claim.”
+Mrs. Grant stared at him as Potch had done. Then she stood back from the doorway of the room behind her.
+Every gesture of her father’s, of Mrs. Grant’s, and of Michael’s, was photographed on Sophie’s brain.
+
+===Chinese===
+
+两人对望着，眼睛里都是探问和茫然；随后波奇坐在挤奶凳上，把脸扭了过去，苏菲知道他在哭。她纳闷，别人都哭了那么多，她怎么一滴泪也没有。
+波奇提着奶桶穿过院子时，她父亲从屋角转了出来。他宽肩佝背的沉重身影，衬在暮色天上。他直奔门口，语无伦次地喊。苏菲同波奇一见，站住了。
+他瞥见他们，转过身朝他们走来。
+“我们撞上欧珀了，”他喊；“撞上欧珀了！”
+他眼睛里烧着热病似的光；兴奋得浑身发抖。
+他从口袋里掏出一只洗得发白的燕麦袋，解开绳，往摊开的手心里倒出几块石头，举给波奇看。
+“块块不赖。……瞧这火彩，就黑在母岩里！……这是绿的，金的。多俊的一路花纹！再看这块……还有这块！”他急切地喊着，把手心里两三块小结核翻来覆去。
+波奇怔怔地望他。
+“他们没告诉你——？”他开口。
+她父亲两手一合，扣住了石头和矿土。
+“我这就进去。”他说，把欧珀塞回袋里。
+他又朝屋子走去，一路喊着：“我们撞上欧珀了！撞上欧珀了！”
+苏菲跟进屋。格兰特太太在母亲那间屋的门槛上迎住了她父亲。
+“我打发人叫你，你怎么不来？”她问。
+“我没想到有那么糟——没想到她真要不行了，”父亲的话，苏菲后来听见他又说了一遍。“我们刚撞上欧珀，我同琼，撞上大的了。已经得了两三块——好货，俊花纹，绿的橙的，火彩满黑母岩都是。后头还有！这一窝往外还有一大片，琼说的。咱们的地挨着瓦蒂和乔治·伍兹——那块矿地出的好货还少吗。”
+格兰特太太像波奇方才那样，直瞪着他。随后她从身后那间屋的门口退开了一步。
+父亲的一举一动、格兰特太太的一举一动、迈克尔的一举一动，都像照片一样印在苏菲脑子里。
+
+===Original===
+
+She could see that room again﻿—the quiet figure on the bed, light golden-brown hair, threaded with silver, lying in thin plaits beside the face of yellow ivory; bare, thin arms and hands lying over grey blankets and a counterpane of faded red twill; the window still framing a square of twilight sky on which stars were glittering. Mrs. Grant had brought a candle and put it on the box near the bed, and the candle light had flared on Mrs. Grant’s figure, showing it, gaunt and accusing, against the shadows of the room. It had showed Sophie her father, also, between Michael and Mrs. Grant, looking from one to the other of them, and to the still figure on the bed, with a dazed, penitent expression.﻿ ﻿…
+The horses jogged slowly on the long, winding road. Sophie was conscious of the sunshine, warm and bright, over the plains, the fragrance of paper daisies in the air; the cuckoos calling in the distance. Her father snuffled and wiped his eyes and nose with his new handkerchief as he sat beside her.
+“She was so good, Michael,” he said, “too good for this world.”
+Michael did not reply.
+“Too good for this world!” Paul murmured again.
+He had said that at least a score of times this morning. Sophie had heard him say it to people down at the house before they started. She had never heard him talk of her mother like that before. She looked at him, sensing vaguely, and resenting the banality. She thought of him as he had always been with her mother and with her, querulous and complaining, or noisy and rough when he had been drinking. They had spent the night in a shed at the back of the house sometimes when he was like that.﻿ ﻿…
+And her mother had said:
+“You’ll take care of Sophie, Michael?”
+Sophie remembered how she had stood in the doorway of her mother’s room, that afternoon﻿—How long ago was it? Not only a day surely? She had stood there until her mother had seen her, awed without knowing why, reluctant to move, afraid almost. Michael had nodded without speaking.
+“As though she were your own child?”
+“So help me, God,” Michael said.
+Her-mother’s eyes had rested on Michael’s face. She had smiled at him. Sophie did not think she had ever seen her smile like that before, although her smile had always been like a light on her face.
+“Don’t let him take her away,” her mother had said after a moment. “I want her to grow up in this place﻿ ﻿… in the quiet﻿ ﻿…
+
+===Chinese===
+
+那间屋子她又看见了——床上安安静静的人影，金褐色的头发里缀着银丝，编成细细的辫子，偎在象牙黄的 face 旁边；裸露的瘦胳膊和手，搭在灰毯子和一床褪色的红斜纹布床罩上；窗框里仍嵌着一方暮色的天，星星在上面闪。格兰特太太端来一支蜡烛，放在床边的木箱上；烛光腾起来，照出格兰特太太的身影——精瘦，带着指摘——衬在屋子的暗影上。它也照出苏菲的父亲：夹在迈克尔同格兰特太太中间，从这张脸望到那张脸，又望向床上不动的人影，一脸怔忡而愧悔的神气。…
+马在长长的、曲折的路上缓缓碎步走着。苏菲觉出平原上暖亮的太阳，空气里纸雏菊的香；远处杜鹃啼着。父亲坐在她旁边，抽着鼻子，用新手帕抹眼睛擤鼻子。
+“她太好了，迈克尔，”他说，“好得这世上容不下。”
+迈克尔不答。
+“好得这世上容不下！”保罗又喃喃一遍。
+这话一早晨他至少说了二十遍。动身前，苏菲就听他在屋里对人这么说。她从没听他这样讲过母亲。她望他，隐隐觉出、也暗暗反感这份平庸。她想起他一向待母亲、待她的样子：不是怨天怨地、啰啰嗦嗦，就是喝多了的大呼小叫、粗声粗气。他那样的时候，母女俩有时就躲到屋后的披屋里过夜。…
+而母亲说过：
+“你会照看苏菲的吧，迈克尔？”
+苏菲记起那天下午她怎样立在母亲房门口——多久以前的事了？总不止一天吧？她在那儿立到母亲看见她：不知为什么就敬畏起来，挪不动，几乎有些怕。迈克尔点了点头，没有说话。
+“就像她是你自己的孩子？”
+“上帝助我。”迈克尔说。
+母亲的眼睛停在迈克尔脸上。她朝他笑了笑。苏菲不记得从前见过她那样笑，虽说她的笑一向像脸上点起一盏灯。
+“别让他带她走，”过了一刻母亲说。“我要她在这儿长大……在安静里……
+
+===Original===
+
+never to know the treacherous﻿ ﻿… whirlpool﻿ ﻿… of life beyond the Ridge.”
+Then her mother had seen and called to her.
+Sophie glanced back at the slowly-moving train of vehicles. They had a dreary, dreamlike aspect. She felt as if she were moving in a dream. Everything she saw, and heard, and did, was invested with unreality; she had a vague, unfeeling curiosity about everything.
+“You see, Michael,” her father was saying when she heard him talking again, “we’d just got out that big bit when Potch came and said that Marya﻿ ﻿… that Marya.﻿ ﻿… I couldn’t believe it was true﻿ ﻿… and there was the opal! And when I got home in the evening she was gone. My poor Marya! And I’d brought some of the stones to show her.”
+He broke down and wept. “Do you think she knows about the opal, Michael?”
+Michael did not reply. Sophie looked up at him. The pain of his face, a sudden passionate grieving that wrung it, translated to her what this dying of her mother meant. She huddled against Michael; in all her trouble and bewilderment there seemed nothing to do but to keep close to Michael.
+And so they came to the gate of a fenced plot which was like a quiet garden on the plains. Several young coolebahs, and two or three older trees standing in it, scattered light shade; and a few headstones and wooden crosses, painted white or bleached by the weather, showed above the waving grass and wild flowers.
+Sophie held the reins when Michael got down to open the gate. Then he took his seat again and they drove in through the gateway. Other people tied their horses and buggies to the fence outside.
+When all the people who had been driving, riding, or walking on the road went towards an old coolebah under which the earth had been thrown up and a grave had been dug, Michael told Sophie to go with her father and stand beside them. She did so, and dull, grieving eyes were turned to her; glances of pitiful sympathy. But Snowshoes came towards the little crowd beside the tree, singing.
+He was the last person to come into the cemetery, and everybody stared at him. An old man in worn white moleskins and cotton shirt, an old white felt hat on his head, the wrappings of bag and leather, which gave him his name, on his feet﻿—although snow never fell on the Ridge﻿—he swung towards them.
+
+===Chinese===
+
+别去尝那凶险的……漩涡……里奇外头的生活。”
+随后母亲看见了她，唤她。
+苏菲回头望那列缓缓移动的车马。它们有一副凄凉、梦似的面目。她觉得自己在梦里走。她看见的、听见的、做的一切，都披着一层不真实；她对万事怀着一种茫茫的、无动于衷的好奇。
+“你瞧，迈克尔，”她再听见父亲说话时，他正说着，“我们刚把那大块起出来，波奇就来了，说玛丽娅……说玛丽娅。……我不信是真的……可欧珀就在那儿！晚上我到家，她已经去了。我可怜的玛丽娅！我还带了几块石头要给她看呢。”
+他垮下来，哭了。“你说她知道欧珀的事吗，迈克尔？”
+迈克尔不答。苏菲抬眼望他。他脸上的痛，一阵突然绞住面容的灼热的哀恸，向她译出了母亲的死究竟意味着什么。她偎紧迈克尔；在满心的哀伤与惶乱里，除了贴着迈克尔，再没有别的可做。
+就这样，他们到了一方围起来的园地的门前——平原上一座安静的园子。园里立着几株年轻的库利巴树，两三棵更老的，筛下疏疏的荫；几块墓碑和木十字架，漆白的或风吹得发白的，露出在摇曳的草和野花上头。
+迈克尔下去开门时，苏菲握住缰绳。他回到座位上，车驶进园门。其余的人把马和车拴在外头栅栏上。
+赶车的、骑马的、走路的都走向一棵老库利巴树——树下土已翻开，墓穴已掘好——迈克尔叫苏菲随父亲过去，站在众人旁边。她照办了；一双双沉痛的眼睛转向她，投来怜惜的一瞥。可雪鞋却一路唱着，朝树下那小小的一群人走来。
+他是最末一个进墓园的，人人都盯着他看。一个穿旧白鼹鼠皮裤和棉布衬衫的老人，头上一顶旧白毡帽，脚上裹着麻袋和皮革——他的诨名便由此而来，虽说里奇从不落雪——他晃着朝众人走来。
+
+===Original===
+
+The flowers he had gathered as he came along, not otilypaper daisies, but the blue flowers of crowsfoot, gold buttons, and creamy and lavender, sweet-scented budda blossoms, were done up in a tight little bunch in his hand. He drew nearer still singing under his breath, and Sophie realised he was going over and over the fragment of a song that her mother had loved and used often to sing herself.
+There was a curious smile in his eyes as he came to a standstill beside her. The leaves of the coolebah were bronze and gold in the sunshine, a whitetail in its branches reiterating plaintively: “Sweet pretty creature! Sweet pretty creature!” Michael, George Woods, Archie Cross, and Cash Wilson, came towards the tree, their shoulders bowed beneath the burden they were carrying; but Snowshoes smiled at everybody as though this were really a joyous occasion, and they did not understand. Only he understood, and smiled because of his secret knowledge.
+
+===Chinese===
+
+他一路采来的花——不是纸雏菊，而是鸦脚印草的蓝花、金纽扣，还有奶白与淡紫、香甜的布达花——扎成紧紧的一小束，攥在手里。他越走越近，嘴里还在低低地唱；苏菲听出来了，他把母亲生前最爱、常自己唱的那支歌的一个片段，翻来覆去地哼。
+他在她身旁站定时，眼睛里含着一丝古怪的笑。库利巴树的叶子在阳光里铜一片金一片；一根枝上，一只白尾鸟哀哀地频呼：“俏丽的小东西！俏丽的小东西！”迈克尔、乔治·伍兹、阿奇·克罗斯同卡什·威尔逊抬着肩上的重负朝树走来；雪鞋却朝人人微笑，仿佛这实在是一场喜事，只是他们不懂。只有他懂；他笑，是为了他心里那点秘密。
+
+### II / 二
+===Original===
+
+In a week or two Mrs. Rouminof’s name had dropped out of Ridge life almost as if she had never been part of it.
+At first people talked of her, of Paul, of Sophie, and of Michael. They gossiped of her looks and manner, of her strange air of serenity and content, although her life on the Ridge was, they surmised, a hard one, and different from the life she had come from. But her death caused no more disturbance than a stone thrown into quiet water, falling to the bottom, does. No one was surprised, when it was known Paul and Sophie had gone to live with Michael. Everyone expected Michael would try to look after them for a while, although they could not imagine where he was going to find room for them in his small house filled with books.
+It was natural enough that Michael should have taken charge of Sophie and Rouminof, and that he should have made all arrangements for Mrs. Rouminof’s funeral. If it had been left to Paul to bury his wife, people agreed, she would not have been buried at all; or, at least, not until the community insisted. And Michael would have done as much for any shiftless man. He was next-of-kin to all lonely and helpless men and women on the Ridge, Michael Brady.
+Every man, woman, or child on the Ridge knew Michael. His lean figure in shabby blue dungarees, faded shirt, and weathered felt hat, with no more than a few threads of its band left, was as familiar as any tree, shed, or dump on the fields. He walked with a slight stoop, a pipe in his mouth always, his head bent as though he were thinking hard; but there was no hard thought in his eyes, only meditativeness, and a faint smile if he were stopped and spoken to unexpectedly.
+“You’re a regular ’cyclopaedia, Michael,” the men said sometimes when he, had given information on a subject they were discussing.
+“Not me,” Michael would reply as often as not. “I just came across that in a book I was reading the other day.”
+Ridge folk were proud of Michael’s books, and strangers who saw his miscellaneous collection﻿—mostly of cheap editions, old school books, and shilling, sixpenny, and penny publications of literary masterpieces, poetry, and works on industrial and religious subjects﻿—did not wonder that it impressed Ridge folk, or that Michael’s knowledge of the world and affairs was what it was. He had tracts, leaflets, and small books on almost every subject under the sun.
+
+===Chinese===
+
+一两个星期后，鲁米诺夫太太的名字就从里奇的生活里退了出去，几乎像她从没做过其中的一部分。
+起初人们还谈论她，谈论保罗、苏菲和迈克尔。他们议论她的相貌举止，她那份奇特的安详与自足——虽说照他们揣想，她在里奇的日子过得苦，同她原先过的生活不一样。可她的死，不过像一块石头落进静水、沉到水底，没激起多大波纹。保罗和苏菲搬去同迈克尔一起住了，谁也不奇怪。人人都料到迈克尔会照应他们一阵子，虽说想不出他那间塞满书的小屋，哪里腾得出地方给他们。
+迈克尔照管苏菲和鲁米诺夫、一手操办鲁米诺夫太太的丧事，再自然不过。人们都说，这事若撒手给保罗，他老婆只怕根本入不了土；至少，也得等大伙儿逼着才成。而迈克尔替任何一个没算计的男人做这些，都是同样痛快。他，迈克尔·布雷迪，是里奇上所有孤苦无依的男女的最近亲属。
+里奇上的男人、女人、孩子，没有不认识迈克尔的。他那个瘦瘦的身影——褴褛的蓝粗布工装、褪色的衬衫、风吹雨打的毡帽，帽带只剩几缕线——同矿场上的任何一棵树、一间棚、一座废石堆一样熟。他走路微微佝偻，嘴里总叼着烟斗，头低着，像在苦苦思索；可他眼睛里没有苦思，只有沉思，路上被人突然叫住说话，还会浮起一丝浅笑。
+“你真是一部活百科全书，迈克尔，”有时他为他们正议论的题目讲了一通之后，汉子们这样说。
+“不是我，”十回有八回迈克尔这样答。“前几天读一本书，恰好撞见的。”
+里奇人以迈克尔的书自豪；外人见了他那套杂七杂八的收藏——多半是廉价版、旧课本，还有先令本、六便士本、一便士本的文学名著、诗歌和工业、宗教小册子——也就不奇怪它如何镇住了里奇人，不奇怪迈克尔对世界与时事的知识是怎么来的。太阳底下几乎每一门学问的小册子、传单、小书，他都有。
+
+===Original===
+
+Books were regarded as his weakness, and, remembering it, some of the men, when they had struck opal and left the town, occasionally sent a box of any old books they happened to come across to Michael, knowing that a printed page was a printed page to him in the long evenings when he lay on the sofa under his window. Michael himself had spent all the money he could, after satisfying the needs of his everyday life, on those tracts, pamphlets, and cheap books he hoarded in his hut on shelves made from wooden boxes and old fruit-cases.
+But there was nothing of the schoolmaster about him. He rarely gave information unless he was asked for it. The men appreciated that, although they were proud of his erudition and books. They knew dimly but surely that Michael used his books for, not against, themselves; and he was attached to books and learning, chiefly for what they could do for them, his mates. In all community discussions his opinion carried considerable weight. A matter was often talked over with more or less heat, differences of opinion thrashed out while Michael smoked and listened, weighing the arguments. He rarely spoke until his view was asked for. Then in a couple of minutes he would straighten out the subject of controversy, show what was to be said for and against a proposition, sum up, and give his conclusions, for or against it.
+Michael Brady, however, was much more the general utility man than encyclopaedia of Fallen Star Ridge. If a traveller﻿—swagman﻿—died on the road, it was Michael who saw he got a decent burial; Michael who was sent for if a man had his head smashed in a brawl, or a wife died unexpectedly. He was the court of final appeal in quarrels and disagreements between mates; and once when Martha M’Cready was away in Sydney, he had even brought a baby into the world. He was something of a dentist, too, honorary dentist to anyone on the Ridge who wanted a tooth pulled out; and the friend of any man, woman, or child in distress.
+And he did things so quietly, so much as a matter of course, that people did not notice what he did for them, or for the rest of the Ridge. They took it for granted he liked doing what he did; that he liked helping them.
+
+===Chinese===
+
+书被人当作他的癖好。记得这一条，有几个汉子发了欧珀财、离开镇子以后，碰巧撞见什么旧书，还会给迈克尔捎一箱来——他们知道，在他窗下沙发上捱过的长夜里，一页印出来的字就是一页印出来的字。迈克尔自己呢，除了日常生计，能省下的钱全花在这些小册子、小书上了——它们堆满他那间小屋，架上是用木箱和旧水果篓钉的。
+可他身上没有半点教书先生的气味。不到有人问，他很少主动给学问。汉子们敬重这一点，虽说他们为他的博学和藏书得意。他们隐隐约约、却又确确实实地知道：迈克尔的书是为他们用的，不是用来对付他们的；他爱书、爱学问，头一条是为这些——他的伙计们——能从中得到什么。公议大事时，他的话分量很重。一件事常被争得面红耳赤，双方把道理抖搂个够，迈克尔抽着烟听，掂着各方的论。不到他的看法被问起，他难得开口。一开口，几分钟里，他就把争端理直，把一个提案正反两面的道理摆清，归拢，给出结论，赞成或反对。
+迈克尔·布雷迪与其说是落星里奇的百科全书，不如说是杂役万事通。哪个流浪汉倒毙在路上，是迈克尔看着他得一场体面的安葬；谁在打斗里打破了头，谁家女人暴病死了，都是去请迈克尔。伙计之间吵了架、生了嫌隙，他是终审法庭；有一回玛莎·麦克里迪去了悉尼，他甚至接过生。他还算得上半个牙医——里奇上谁要拔牙，他义务出手；也是一切遭难的男女孩子的朋友。
+而这些他做得那样悄不作声、那样理所当然，以致人们反而留意不到他为他们、为整个里奇做了什么。大家想当然地以为他喜欢做这些，喜欢帮他们。
+
+===Original===
+
+It was his sympathy, the sense of his oneness with all their lives, and his shy, whimsical humour and innate refusal to be anything more than they were, despite his books and the wisdom with which they were quite willing to credit him, that gained for Michael the regard of the people of the Ridge, and made him the unconscious power he was in the community.
+Of about middle height, and sparely built, Michael was forty-five, or thereabouts, when Mrs. Rouminof died. He looked older, yet had the vigour and energy of a much younger man. Crowsfeet had gathered at the corners of his eyes, and there were the fines beneath them which all back-country men have from screwing their sight against the brilliant sunshine of the northwest. But the white of his eyes was as clear as the shell of a bird’s egg, the irises grey, flecked with hazel and green, luminous, and ringed with fine black lines. When he pushed back his hat, half a dozen lines from frowning against the glare were on his forehead too. His thin, black hair, streaked with grey, lay flat across and close to his head. He had a well-shaped nose and the sensitive nostrils of a thoroughbred, although Michael himself said he was no breed to speak of, but plain Australian﻿—and proud of it. His father was born in the country, and so was his mother. His father had been a teemster, and his mother a storekeeper’s daughter. Michael had wandered from one mining field to another in his young days. He had worked in Bendigo and Gippsland; later in Silver Town; and from the Barrier Ranges had migrated to Chalk Cliffs, and from the Cliffs to Fallen Star Ridge. He had been one of the first comers to the Ridge when opal was discovered there.
+The Rouminofs had been on Chalk Cliffs too, and had come to the Ridge in the early days of the rush. Paul had set up at the Cliffs as an opal buyer, it was said; but he knew very little about opal. Anybody could sell him a stone for twice as much as it was worth, and he could never get a price from other buyers for the stones he bought. He soon lost any money he possessed, and had drifted and swung with the careless life of the place. He had worked as a gouger for a while when the blocks were bought up. Then when the rush to the Ridge started, and most of the men tramped north to try their luck on the new fields, he went with them; and Mrs.
+
+===Chinese===
+
+是他的同情心，是他同所有人的日子连成一片的那份感觉，是他那羞怯而古怪的幽默，以及——尽管有那一屋子书、尽管他们乐于归给他的那些智慧——他天生不肯高出他们一头的脾气，为迈克尔赢得了里奇人的敬重，使他成为共同体里那股他自己都不自知的势力。
+迈克尔中等个头，身材精瘦。鲁米诺夫太太去世时，他四十五岁上下。看着显老，可浑身是比他年轻得多的人才有的劲头与活力。眼角攒起了鱼尾纹，眼睛底下也有细纹——内地汉子顶着西北晃眼的烈日眯出来的，谁都有。可他眼白清亮得像鸟蛋壳，虹膜灰色，缀着榛色和绿的碎点，莹莹有光，描着一圈细细的黑线。他把帽子往后一推，额头上也是六道对着强光皱出来的纹。他又黑又薄的头发，夹着灰色，伏伏贴贴覆在头上。他鼻子生得端正，鼻孔像纯血良驹的那样灵敏——虽说迈克尔自己说，他谈不上什么血统，是地道的澳大利亚人——而且以此为荣。他父亲生在这块土地上，母亲也是。父亲赶过畜力大车，母亲是铺子老板的女儿。年轻时，迈克尔从一个矿场漂到另一个矿场。他在本迪戈（Bendigo）和吉普斯兰（Gippsland）干过；后来在银镇（Silver Town）；再从屏障岭（Barrier Ranges）迁到白垩崖（Chalk Cliffs），又从白垩崖到了落星里奇。里奇发现欧珀时，他是最早来的一批人。
+鲁米诺夫一家也在白垩崖待过，赶着抢地潮的早期来到里奇。据说保罗在白垩崖干过欧珀收购；可他对欧珀懂得极少。随便什么人都能把一块石头按双倍价钱卖给他，而他买下的石头，从来卖不出价。不多久他把钱折腾光了，便随着那地方散漫的日子漂着荡着。矿段被人收购那阵，他当过一阵掘矿人。后来里奇抢地潮起，多数汉子徒步北上，去新矿场碰运气，他也跟着去了；鲁米诺夫太太同苏菲随后一点，搭埃德·文特里的牛车上来——那趟埃德正给抢地场运货。
+
+===Original===
+
+Rouminof and Sophie followed a little later on Ed Ventry’s bullock wagon, when Ed was taking stores to the rush.
+Mrs. Rouminof had lived in a hut at the Old Town even after the township was moved to the eastern slope of the Ridge. She had learnt a good deal about opal on the Cliffs, and soon after she came to the Ridge set up a cutting-wheel, and started cutting and polishing stones. Several of the men brought her their stones, and after a while she was so good at her work that she often added a couple of pounds to the value of a stone. She kept a few goats too, to assure a means of livelihood when there was no opal about, and she sold goats’ milk and butter in the township. She had never depended on Rouminof to earn a living, which was just as well, Fallen Star folk agreed, since, as long as they had known him, he had never done so. For a long time he had drifted between the mines and Newton’s, cadging drinks or borrowing money from anybody who would lend to him. Sometimes he did odd jobs at Newton’s or the mail stables for the price of a few drinks; but no man who knew him would take up a claim, or try working a mine with him.
+His first mate on the Ridge had been Pony-Fence Inglewood. They sank a hole on a likely spot behind the Old Town; but Paul soon got tired of it. When they had not seen anything but bony potch for a while, Paul made up his mind there was nothing in the place. Pony-Fence rather liked it. He was for working a little longer, but to oblige his mate he agreed to sink again. Soon after they had started, Paul began to appear at the dump when the morning was half through, or not at all. Or, as often as not, when he did decide to sling a pick, or dig a bit, he groaned so about the pains in his back or his head that as often as not Pony-Fence told him to go home and get the missus to give him something for it.
+The mildest man on the fields, Pony-Fence Inglewood did not discover for some time what the boys said was correct. There was nothing the matter with Rum-Enough but a dislike of shifting mullock if he could get anyone to shift it for him. When he did discover he was doing the work of the firm, Pony-Fence and Paul had it out with each other, and parted company. Pony-Fence took a new mate, Bully Bryant, a youngster from Budda, who was anxious to put any amount of elbow grease into his search for a fortune, and Paul drifted.
+
+===Chinese===
+
+鲁米诺夫太太一直住在老镇的小屋里，直到镇子迁到里奇东坡之后。她在白垩崖学了不少欧珀的门道；来里奇不久就装起一台切割轮，干起切割抛光的营生。有几个汉子把石头拿到她那儿，过了一阵，她手艺好得常常能给一块石头添上两三镑的身价。她还养了几只山羊，算欧珀断顿时的活路；她把羊奶和黄油卖到镇上。她从没指望靠鲁米诺夫糊口——这也好，落星人一致说——因为自打认识他，他就没有糊过口。很长一段时间里，他在矿上和牛顿家之间漂，讨酒喝，或是向肯借的人借钱。有时他在牛顿家或邮车马棚打点零工，换几杯酒钱；可认识他的男人，谁也不肯同他合矿、合伙开矿。
+他在里奇的头一个伙计是马栏·英格尔伍德。两人在老镇后面一处有指望的地皮打了口井；保罗很快腻了。一阵子只见到瘦骨嶙峋的母岩之后，保罗认定那地方什么也没有。马栏倒有点喜欢那儿。他主张再干一阵，可为了迁就伙计，同意换个地方再打。新井开工没多久，保罗便开始赶在上午过半才到废石堆，或者干脆不来。再不然，等他真决定抡两下镐、挖两锹，又哼哼唧唧叫唤背上疼、头疼，叫得马栏多半劝他：回家去，叫老婆给弄点什么吃吃。
+马栏·英格尔伍德是矿场上脾气最好的人，好一阵子才发现小伙子们说的是实情：“够醉”除了不想搬废渣——只要能找到人替他搬——身上什么毛病也没有。等他发觉这买卖的活全是他一个人在干，马栏同保罗摊开了算账，散了伙。马栏另找了个伙计——布利·布莱恩特，布达来的小伙子，正愁着一身力气没处使；保罗又漂下去了。
+
+===Original===
+
+He had several mates afterwards, newcomers to the fields, who wanted someone to work with them, but they were all of the same opinion about him.
+“Tell Rum-Enough there’s a bit of colour about, and he’ll work like a chow,” they said; “but if y’ don’t see anything for a day or two, he goes as flat as the day before yesterday.”
+If he had been working, and happened on a knobby, or a bit of black potch with a light or two in it, Paul was like a child, crazy with happiness. He could talk of nothing else. He thought of nothing else. He slung his pick and shovelled dirt as long as you would let him, with a devouring impatience, in a frenzy of eagerness. The smallest piece of stone with no more than sun-flash was sufficient to put him in a state of frantic excitement.
+Strangers to the Ridge sometimes wanted to know whether Rouminof had ever had a touch of the sun. But Ridge folk knew he was not mad. He had the opal fever all right, they said, but he was not mad.
+When Jun Johnson blew along at the end of one summer and could not get anyone to work with him, he took Paul on. The two chummed up and started to sink a hole together, and the men made bets as to the chance of their ever getting ten or a dozen feet below ground; but before long they were astounded to see the old saw of setting a thief to catch a thief working true in this instance. If anybody was loafing on the new claim, it was not Rouminof. He did every bit of his share of the first day’s hard pick work and shovelling. If anybody was slacking, it was Jun rather than Paul. Jun kept his mate’s nose to the grindstone, and worked more successfully with him than anyone else had ever done. He knew it, too, and was proud of his achievement. Joking over it at Newton’s in the evening, he would say:
+“Great mate I’ve got now! Work? Never saw a chow work like him! Work his fingers to the bone, he would, if I’d let him. It’s a great life, a gouger’s, if only you’ve got the right sort of mate!”
+Ordinarily, of course, mates shared their finds. There was no question of what partners would get out of the luck of one or the other. But Jun﻿—he had his own little way of doing business, everybody knew. He had been on the Ridge before. He and his mate did not have any sensational luck, but they had saved up two or three packets of opal and taken them down to Sydney to sell.
+
+===Chinese===
+
+后来他又有过几个伙计，都是初上矿场、想找个人搭伙的；可对他的看法，个个一样。
+“跟‘够醉’（Rum-Enough）说哪儿见了矿彩，他能干得像头牲口，”他们说；“可一两天不见东西，他就蔫了，蔫得像前天的汽水。”
+干着活的时候，若真撞上一块结核，或一块闪着一星半点光的黑母岩，保罗就像个孩子，欢喜得发疯。别的什么都不谈了。别的什么都不想了。你由着他，他能抡一辈子镐、铲一辈子土，带着一股吞人的急切，一阵热狂。最小的一块石头，哪怕只闪一星日光，也够把他烧得狂喜乱颤。
+初到里奇的人有时要问，鲁米诺夫是不是中过暑。可里奇人知道他不疯。他是染了欧珀热，不假，他们说得准，可他不疯。
+某年夏末，琼·约翰逊一路刮了过来，找不着人合伙，便收下了保罗。两人好成一团，合伙打井；汉子们打赌，说他们一辈子也别想钻到地下十来英尺。可没过多久，大家便惊奇地看到，以贼捉贼那句老话，在这一桩上应了验。要说新矿地上有谁偷懒，那绝不是鲁米诺夫。头一天抡大镐、铲土的重活，他一分不落全干了他的份。要说有谁磨洋工，那是琼，不是保罗。琼把伙计的鼻子按在磨盘上，同他合伙干出的成效，比谁都大。他自己也知道，还引以为豪。晚上在牛顿家，他拿这事打趣：
+“我现在这个伙计，棒吧！干活？没见过牲口像他这样干的！我要由着他，他能把手指头干到骨头！挖矿人的日子多美，就看你找没找对伙计！”
+照例，伙计自然均分所得。谁的运气，两人各得一半，这从没有二话。可琼——他做买卖有他自个儿的一套，人人知道。他先前就在里奇待过。他同伙计没发过什么轰动的大财，可攒下了两三包欧珀，带下悉尼去卖。
+
+===Original===
+
+Old Bill Olsen was his mate then, and, although Bill had said nothing of the business, the men guessed there had been something shady about it. Jun had his own story of what happened. He said the old chap had “got on his ear” in Sydney, and that “a couple of spielers had rooked him of his stones.” But Bill no longer noticed Jun if they passed each other on the same track on the Ridge, and Jun pretended to be sore about it.
+“It’s dirt,” he said, “the old boy treating me as if I had anything to do with his bad luck losin’ those stones!”
+“Why don’t you speak to him about it?” somebody asked.
+“Oh, we had it out in Sydney,” Jun replied, “and it’s no good raking the whole thing up again. Begones is bygones﻿—that’s my motto. But if any man wants to have a grudge against me, well, let him. It’s a free country. That’s all I’ve got to say. Besides, the poor old cuss isn’t all there, perhaps.”
+“Don’t you fret,” Michael had said, “he’s all right. He’s got as much there as you or me, or any of us for that matter.”
+“Oh well, you know, Michael,” Jun declared. He was not going to quarrel with Michael Brady. “What you say goes, anyhow!”
+That was how Jun established himself anywhere. He had an easy, plausible, good-natured way. All the men laughed and drank with him and gave him grudging admiration, notwithstanding the threads and shreds of resentments and distrusts which old stories of his dealings, even with mates, had put in their minds. None of those stories had been proved against him, his friends said, Charley Heathfield among them. That was a fact. But there were too many of them to be good for any man’s soul, Ridge men, who took Jun with a grain of salt, thought﻿—Michael Brady, George Woods, Archie Cross, and Watty Frost among them; but Charley Heathfield, Michael’s mate, had struck up a friendship with Jun since his return to the Ridge.
+George Woods and the Crosses said it was a case of birds of a feather, but they did not say that to Michael. They knew Michael had the sort of affection for Charley that a man has for a dog he has saved from drowning.
+Charley Heathfield had been down on his luck when he went to the Ridge, his wife and a small boy with him; and the rush which he had expected to bring him a couple of hundred pounds’ worth of opal at least, if it did not make his fortune, had left him worse off than it found him﻿—a piece of debris in its wake.
+
+===Chinese===
+
+那时他的伙计是老比尔·奥尔森。比尔对这桩买卖一个字没说，可汉子们猜，这里头有名堂。琼自己倒有一套说法。他说老家伙在悉尼“上了火”，叫“两个赌棍骗子把石头骗了个精光”。可比尔在里奇同他狭路相逢，连正眼也不瞧他了，琼还装出一副委屈相。
+“太埋汰人了，”他说，“老家伙丢了石头走了霉运，倒拿我当同谋看！”
+“那你怎么不找他说说？”有人问。
+“哦，在悉尼就摊开过了，”琼答，“再翻旧账没意思。过去的就过去——这是我的座右铭。谁要对我记仇，记去好了。这是个自由的国家。我就说这些。再说了，那可怜的老家伙，兴许脑子本来就不全乎。”
+“你少操心，”迈克尔说过，“他好得很。他脑子里有的，不比你、比我、比咱们谁都少。”
+“哦，呃，你知道，迈克尔，”琼赶紧声明。他可不想同迈克尔·布雷迪吵架。“反正你怎么说怎么是！”
+琼就是这么在哪儿都站住脚的。他有一副随和、圆滑、和气的做派。汉子人人都同他笑、同他喝，对他也存几分勉强的欣赏——尽管他那些老故事，连对伙计的算计，也在人们心里挂上了一缕一缕的怨与疑。那些故事没一桩在他身上坐实过，他的朋友们说——查利·希思菲尔德也在内。这是实情。可这样的故事太多了，对谁的灵魂都没好处，里奇人是这么看的——他们对琼总要打个折扣——迈克尔·布雷迪、乔治·伍兹、阿奇·克罗斯、瓦蒂·弗罗斯特都在内；而查利·希思菲尔德——迈克尔的伙计——回里奇以后，倒同琼结起了交情。
+乔治·伍兹和克罗斯家兄弟说，这是一桩物以类聚；这话可没当着迈克尔说。他们知道，迈克尔待查利的那份情，就像人待一条自己从水里救起来的狗。
+
+===Original===
+
+He and Rouminof had put down a shaft together, and as neither of them, after the first few weeks, did any more work than they could help, and were drunk or quarrelling half of their time, nothing came of their efforts.
+Charley, when his wife died, was ill himself, and living in a hut a few yards from Michael’s. She had been a waitress in a city restaurant, and he had married her, he said, because she could carry ten dishes of hot soup on one arm and four trays on the other. A tall, stolid, pale-faced woman, she had hated the back-country and her husband’s sense of humour, and had fretted herself to death rather than endure them. Charley had no particular opinion of himself or of her. He called his youngster Potch﻿—“a little bit of Potch,” he said, because the kid would never be anything better than poor opal at the best of times.
+Michael had nursed Charley while he was ill during that winter, and had taken him in hand when he was well enough to get about again. Charley was supposed to have weak lungs; but better food, steady habits, and the fine, dry air of a mild summer set him up wonderfully. Snowshoes had worked with Michael for a long time; he said that he was getting too old for the everyday toil of the mine, though, when Michael talked of taking on Charley to work with them. It would suit him all right if Michael found another mate. Michael and Charley Heathfield had worked together ever since, and Snowshoes had made his living as far as anybody knew by noodling on the dumps.
+But Charley and Michael had not come on a glimmer of opal worth speaking of for nearly twelve months. They were hanging on to their claim, hoping each day they would strike something good. There is a superstition among the miners that luck often changes when it seems at its worst. Both Charley and Michael had storekeeper’s accounts as long as their arms, and the men knew if their luck did not change soon, one or the other of them would have to go over to Warria, or to one of the other stations, and earn enough money there to keep the other going on the claim.
+They had no doubt it would be Michael who would have to go. Charley was not fond of work, and would be able to loaf away his time very pleasantly on the mine, making only a pretence of doing anything, until Michael returned. They wondered why Michael did not go and get a move into his affairs at once.
+
+===Chinese===
+
+查利·希思菲尔德到里奇来的时候正背时，带着老婆和一个很小的男孩；他指望这趟抢地潮就算不叫他发财，也总该给他带来至少两三百镑的欧珀，结果却把他撂得更惨——成了那股潮水退去时留下的一片碎屑。
+他同鲁米诺夫合伙下过一口井；可两三个星期之后，能不动手的谁也不动手，一半时间不是醉着就是吵着，自然一无所成。
+查利的老婆死时，他自己也病着，住在离迈克尔家几码远的一间小屋里。她生前是城里饭馆的女侍；查利说，他娶她，是因为她一条胳膊能端十碗热汤，另一只手还能托四个盘子。她是个高挑、木然、脸色苍白的女人，恨透了内地，也恨透了丈夫的幽默感，宁可把自己愁死，也不肯再忍。查利对自己、对她，都没有什么特别的看法。他管他的小家伙叫波奇——“一小块母岩”，他说，因为这孩子就是运气再好，也强不过一块劣等欧珀。
+查利那年冬天病着，是迈克尔看护的；他好利索能走动了，又是迈克尔把他收留下手的。查利的肺本算弱；可饭食好些、起居稳些，再加上一个温和夏天干燥的好空气，把他将养得焕然一新。雪鞋同迈克尔伙作了很久；迈克尔说想收查利一起干时，他说矿上日复一日的苦力自己上年纪干不动了。迈克尔另找伙计，他正好乐意。迈克尔同查利·希思菲尔德从此伙作至今；至于雪鞋，据人所知，就靠在废石堆上捡矿过活。
+可查利同迈克尔快十二个月没撞见一星值得一提的欧珀了。他们咬着矿地不放，指望哪天撞上好东西。矿工中间有个迷信：运气最坏的时候，常常就要转了。查利同迈克尔在铺子里的赊账都长得拖了地；汉子们知道，时运再不转，两人中总有一个得去沃里亚或别的牧站做工，挣了钱，回来养着另一个守矿地。
+谁都明白，去的只能是迈克尔。查利不爱干活，正好赖在矿上，装模作样地比划两下，逍遥自在，等迈克尔回来。他们纳闷，迈克尔怎么还不赶紧去、把这事办起来。
+
+===Original===
+
+Paul and Sophie might have something to do with his putting off going, they told each other; Michael was anxious how Paul and his luck would fare when it was a question of squaring up with Jun, and as to how the squaring up, when it came, would affect Sophie.
+Some of them had been concerning themselves on Paul’s account also. They did not like a good deal they had seen of the way Jun was using Paul, and they had resolved to see he got fair play when it was time for a settlement of his and Jun’s account. George Woods, Watty Frost, and Bill Grant went along to talk the matter over with Michael one evening, and found him fixing a shed at the back of the hut which he and Potch had put up for Sophie and her father, a few yards from Charley Heathfield’s, and in line with Michael’s own hut at the old Flash-in-the-Pan rush.
+“Paul says he’s going away if he gets a good thing out of his and Jun’s find,” George Woods said.
+“It’ll be a good thing﻿—if he gets a fair deal,” Michael replied.
+“He’ll get that﻿—if we can fix it,” Watty Frost said.
+“Yes,” Michael agreed.
+“Can’t think why you’re taking so much trouble with this place if Paul and Sophie are going away soon, Michael,” George Woods remarked at the end of their talk.
+“They’re not gone yet,” Michael said, and went on fastening a sapling across the brushwood he had laid over the roof of the shed.
+The men laughed. They knew Paul well enough to realise that there was no betting on what he would or would not do. They understood Michael did not approve of his plans for Sophie. Nobody did. But what was to be done? If Paul had the money and got the notion into his head that it would be a good thing to go away, Sophie and he would probably go away. But the money would not last, people thought; then Sophie and her father would come back to the Ridge again, or Michael would go to look for them. Being set adrift on the world with no one to look after her would be hard on Sophie, it was agreed, but nobody saw how Rouminof was to be prevented from taking her away if he wanted to.
+
+===Chinese===
+
+他们彼此说，保罗和苏菲多半就是他拖着不走的原因；他们又想，一到同琼清账的时候，保罗同他的运气会怎样，清账又会对苏菲有什么影响，迈克尔心里悬着。
+也有几个人为保罗操着心。琼使唤保罗的许多做派，他们看不入眼，决心到时候盯着一笔账清得公道。一天傍晚，乔治·伍兹、瓦蒂·弗罗斯特同比尔·格兰特过去同迈克尔商量这事，见他正在小屋后头修一间披屋——他和波奇搭的，给苏菲和她父亲住，离查利·希思菲尔德家几码远，同迈克尔自己那间排在一线，都在“昙花一现”老抢地场上。
+“保罗说，他同琼这份财要是分得好，他就要走了。”乔治·伍兹说。
+“分得好的话——是笔好财。”迈克尔答。
+“他分得到——只要咱们安排得成。”瓦蒂·弗罗斯特说。
+“嗯。”迈克尔应道。
+“保罗和苏菲要是快走了，你何必还这么张罗这地方，真想不通，迈克尔。”话谈到末了，乔治·伍兹说。
+“他们还没走呢。”迈克尔说，接着把一根小树干绑上披屋顶铺的枝条。
+汉子们笑了。他们太了解保罗，知道他做不做一件事，谁也赌不来。他们也明白，迈克尔不赞成他对苏菲的打算。谁都不赞成。可又有什么办法？保罗一旦有了钱，脑子里又认定走为上策，那他和苏菲多半就走了。钱撑不了多久，人们想；到时苏菲同她父亲还得回里奇来，要不就是迈克尔去寻他们。叫苏菲没个照应地漂流世上，苦了孩子，这大伙儿都认；可鲁米诺夫真要带她走，谁也看不出怎么拦得住。
+
+### III / 三
+===Original===
+
+The unwritten law of the Ridge was that mates pooled all the opal they found and shared equally, so that all Jun held was Rouminof’s, and all that he held was Jun’s. Ordinarily one man kept the lot, and as Jun was the better dealer and master spirit, it was natural enough he should hold the stones, or, at any rate, the best of them. But Rouminof was like a child with opal. He wanted some of the stones to handle, polish up a bit, and show round. Jun humoured him a good deal. He gave Paul a packet of the stuff they had won to carry round himself. He was better tempered and more easygoing with Rouminof, the men admitted, than most of them would have been; but they could not believe Jun was going to deal squarely by him.
+Jun and his mate seemed on the best of terms. Paul followed him about like a dog, referring to him, quoting him, and taking his word for everything. And Jun was openly genial with Paul, and talked of the times they were going to have when they went down to Sydney together to sell their opal.
+Paul was never tired of showing his stones, and almost every night at Newton’s he spread them out on a table, looked them over, and held them up to admiration. It was good stuff, but the men who had seen Jun’s package knew that he had kept the best stones.
+For a couple of weeks after they had come on their nest of knobbies, Jun and Paul had gouged and shovelled dirt enthusiastically; but the wisp fires, mysteriously and suddenly as they had come, had died out of the stone they moved. Paul searched frantically. He and Jun worked like bullocks; but the luck which had flashed on them was withdrawn. Although they broke new tunnels, went through tons of opal dirt with their hands, and tracked every trace of black potch through a reef of cement stone in the mine, not a spark of blue or green light had they seen for over a week. That was the way of black opal, everybody knew, and knew, too, that the men who had been on a good patch of fired stone would not work on a claim, shovelling dirt, long after it disappeared. They would be off down to Sydney, if no buyer was due to visit the fields, eager to make the most of the good time their luck and the opal would bring them. “Opal only brings you bad luck when you don’t get enough of it,” Ridge folk say.
+
+===Chinese===
+
+里奇的不成文法：伙计合伙，所得的欧珀归公，均分；所以琼手里的全是鲁米诺夫的，鲁米诺夫手里的也全是琼的。照例由一个人保管全部；琼是更好的生意人，又是主心骨，由他保管石头——至少保管最好的那几块——顺理成章。可鲁米诺夫拿着欧珀就像个孩子。他想留几块在手里盘一盘、擦一擦，拿给人看。琼将就他。他给了保罗一小包两人挖到的东西，让他自己揣着走。汉子们都承认，琼待鲁米诺夫的脾气和耐性，比他们多半人强；可谁也不信琼到头来会公平待他。
+琼同他的伙计亲热得没话说。保罗像条狗似的眼着他转，事事引他的话，拿他的话当圣旨。琼对保罗也公开地和和气气，大讲两人一同下悉尼卖欧珀时将要过的好日子。
+保罗炫耀他的石头，从不厌倦；几乎每晚在牛顿家，他都把石头摊上一张桌，翻检一遍，举起来给人赞叹。都是好货；可见过琼那一包的人都知道，最好的石头他留下了。
+撞上那窝结核之后的两个星期，琼和保罗起劲地又掘又铲；可那一星星火彩，来得神秘、来得突然，如今又从他们翻动的石头里熄了。保罗发疯似的找。他同琼干得像两头牛；可照到他们身上的运气又收走了。新巷道也打了，成吨的矿土用手筛过，矿里胶结岩的每一线黑母岩也追了，可一个多星期，再没见一星蓝光、绿光。黑欧珀就是这个脾性，谁都知道；大家还知道，撞过一片旺火石的汉子，等火一熄，不会赖在矿地上铲土太久。收购商若不来矿场，他们就下悉尼去，趁运气和欧珀带来的好时辰尽情快活。“欧珀只在你弄不够它的时候，才带给你坏运气。”里奇人说。
+
+===Original===
+
+George and Watty had a notion Jun would not stick to the claim much longer, when they arranged the night at Newton’s to settle his and Paul’s account with each other. Michael, the Crosses, Cash Wilson, Pony-Fence Inglewood, Bill Grant, Bully Bryant, old Bill Olsen, and most of the staunch Ridge men were in the bar, Charley Heathfield drinking with Jun, when George Woods strolled over to the table where Rouminof was showing Sam Nancarrow his stones. Sam was blacksmith, undertaker, and electoral registrar in Fallen Star, and occasionally did odd butchering jobs when there was no butcher in the township. He had the reputation, too, of being one of the best judges of black opal on the fields.
+Paul was holding up a good-looking knobby so that red, green, and gold lights glittered through its shining potch as he moved it.
+“That’s a nice bit of stone you’ve got, Rummy!” George exclaimed.
+Paul agreed. “But you should see her by candle light, George!” he said eagerly.
+He held up the stone again so that it caught the light of a lamp hanging over the bar where Peter Newton was standing. The eyes of two or three of the men followed the stone as Paul moved it, and its internal fires broke in showers of sparks.
+“Look, look!” Paul cried, “now she’s showin’!”
+“How much have you got on her?” Sam Nancarrow asked.
+“Jun thinks she’ll bring £50 or £60 at least.”
+Sam’s and George Woods’ eyes met: £50 was a liberal estimate of the stone’s value. If Paul got £10 or £15 for it he would be doing well, they knew.
+“They’re nice stones, aren’t they?” Paul demanded, sorting over the opals he had spread out on the table. He held up a piece of green potch with a sun-flash through it.
+“My oath!” George Woods exclaimed.
+“But where’s the big beaut?” Archie Cross asked, looking over the stones with George.
+“Oh, Jun’s got her,” Paul replied. “Jun!” he called, “the boys want to see the big stone.”
+“Right!” Jun swung across to the table. Several of the men by the bar followed him. “She’s all right,” he said.
+He sat down, pulled a shabby leather wallet from his pocket, opened it, and took out a roll of dirty flannel; he undid the flannel carefully, and spread the stones on the table. There were several pieces of opal in the packet. The men, who had seen them before separately, uttered soft oaths of admiration and surprise when they saw all the opals together.
+
+===Chinese===
+
+乔治同瓦蒂料着，琼在矿地上也待不了多久了；他们便安排了牛顿家的这个晚上，来清琼同保罗彼此的账。迈克尔、克罗斯家兄弟、卡什·威尔逊、马栏·英格尔伍德、比尔·格兰特、布利·布莱恩特、老比尔·奥尔森，还有多数忠实的里奇汉子都在酒吧间；查利·希思菲尔德正同琼对饮。这时乔治·伍兹踱到桌边——鲁米诺夫正在那儿把石头拿给萨姆·南卡罗看。萨姆在落星兼着铁匠、殡葬人、选民登记官，镇上没有屠夫的时候，偶尔还客串宰牲。他还有一手名气：矿场上鉴定黑欧珀最好的行家之一。
+保罗正举起一块好看的结核，一转动，红、绿、金的光透过亮莹莹的母岩闪出来。
+“这块石头不赖呀，‘酒鬼’！”乔治夸道。
+保罗同意。“可你该在烛光里瞧瞧她，乔治！”他急切地说。
+他又举起石头，去接吧台上空挂着的一盏灯的光——彼得·牛顿正站在吧台里。保罗转动石头，两三条汉子的眼睛跟着它，它体内的火彩迸成一蓬蓬火星。
+“看，看！”保罗喊，“她亮起来了！”
+“你们给她开的价多少？”萨姆·南卡罗问。
+“琼估她少说能卖五六十镑。”
+萨姆同乔治·伍兹对了一下眼色：五六十镑，这估价慷慨得很。真卖到十一二镑，保罗就算走运，他们心里有数。
+“都是好石头，是不是？”保罗逼着人答，翻拣着摊在桌上的欧珀。他举起一块绿母岩，中间一道日光般的闪。
+“没的说！”乔治·伍兹叹道。
+“可那块大的美人儿呢？”阿奇·克罗斯同乔治一起看着石头，问。
+“哦，在琼手里，”保罗答。“琼！”他喊，“小伙子们想看看那块大石头。”
+“就来！”琼一转身到了桌边。吧台边几条汉子跟了过来。“她好着呢，”他说。
+他坐下，从口袋里抽出一只破旧的皮夹，打开，取出一卷脏法兰绒；小心解开，把石头摊在桌上。包里是好几块欧珀。先前零散见过的汉子们，见了聚齐的这些欧珀，都低低地发出赞叹与惊奇的咒骂。
+
+===Original===
+
+Two knobbies were as big as almonds, and looked like black almonds, fossilised, with red fire glinting through their green and gold; a large flat stone had stars of red, green, amethyst, blue and gold shifting over and melting into each other; and several smaller stones, all good stuff, showed smouldering fire in depths of green and blue and gold-lit darkness.
+Jun held the biggest of the opals at arm’s length from the light of the hanging lamp. The men followed his movement, the light washing their faces as it did the stone.
+“There she goes!” Paul breathed.
+“What have you got on her?”
+“A hundred pounds, or thereabouts.”
+“You’ll get it easy!”
+Jun put the stone down. He took up another, a smaller piece of opal, of even finer quality. The stars were strewn over and over each other in its limpid black pool.
+“Nice pattern,” he said.
+“Yes,” Watty Frost murmured.
+“She’s not as big as the other﻿ ﻿… but better pattern,” Archie Cross said.
+“Reckon you’ll get £100 for her too, Jun?”
+“Yup!” Jun put down the stone.
+Then he held up each stone in turn, and the men gave it the same level, appraising glance. There was no envy in their admiration. In every man’s eyes was the same worshipful appreciation of black opal.
+Jun was drunk with his luck. His luck, as much as Newton’s beer, was in his head this night. He had shown his stones before, but never like this, the strength of his luck.
+“How much do you think there is in your packet, Jun?” Archie Cross asked.
+Jun stretched his legs under the table.
+“A thou’ if there’s a penny.”
+Archie whistled.
+“And how much do you reckon there is in Rum-Enough’s?” George Woods put the question.
+“Four or five hundred,” Jun said; “but we’re evens, of course.”
+He leaned across the table and winked at George.
+“Oh, I say,” Archie protested, “what’s the game?”
+They knew Jun wanted them to believe he was joking, humouring Paul. But that was not what they had arranged this party for.
+“Why not let Rum-Enough mind a few of the good stones, Jun?”
+“What?”
+Jun started and stared about him. It was so unusual for one man to suggest to another what he ought to do, or that there was anything like bad faith in his dealings with his mates, that his blood rose.
+“Why not let Rum-Enough mind a few of the good stones?” George repeated, mildly eyeing him over the bowl of his pipe.
+“Yes,” Watty butted in, “Rummy ought to hold a few of the good stones, Jun.
+
+===Chinese===
+
+两块结核有杏仁大，看着像黑杏仁、化石的杏仁，红火从绿与金里迸出来；一块大的扁石上，红、绿、紫水晶、蓝、金的星芒移动着、彼此交融；还有几块小的，也都是好货，绿与蓝的深处、金光照亮的幽暗里，闷着一层火。
+琼把最大那块举到离吊灯一臂远的地方。汉子们的眼睛跟着他的手，光在石头上流，也在他们脸上流。
+“瞧她亮了！”保罗屏着气说。
+“给她开的价多少？”
+“一百镑上下。”
+“准卖得到！”
+琼放下石头，又拿起另一块小些的，成色还更细。星星在那汪清亮的黑池里层层叠叠洒了一片。
+“好花纹。”他说。
+“是。”瓦蒂·弗罗斯特喃喃道。
+“块头不及那块……花纹更好。”阿奇·克罗斯说。
+“这块你也看一百镑，琼？”
+“嗯！”琼放下石头。
+随后他把每块石头依次举起，汉子们给每一块同样平正的、行家的一瞥。他们的赞叹里没有妒意。每双眼睛里，是对黑欧珀同一种膜拜的赏爱。
+琼叫他的运气灌醉了。这一晚，灌上他头的，与其说是牛顿家的啤酒，不如说是他的运气。石头他先前也给人看过，可从没这样看过——他那运气的分量。
+“你那一包里，你估有多少，琼？”阿奇·克罗斯问。
+琼在桌下伸直了腿。
+“少说一千镑。”
+阿奇吹了声口哨。
+“那‘够醉’那包里，你估多少？”乔治·伍兹把问题递过去。
+“四五百，”琼说；“不过咱们自然是均账。”
+他隔着桌子探过身，朝乔治眨了眨眼。
+“哦，我说，”阿奇抗议，“这是玩的哪一出？”
+他们知道，琼是要他们相信他在说笑，在哄保罗。可他们张罗这一场，为的不是这个。
+“干吗不让‘够醉’保管几块好石头呢，琼？”
+“什么？”
+琼一惊，四下瞪。一个人向另一个人指点他该怎么办、或暗示他待伙计有什么不地道，这在矿场上太反常了，他的血涌了上来。
+“干吗不让‘够醉’保管几块好石头？”乔治又说一遍，隔着烟斗锅温和地望着他。
+“是呀，”瓦蒂插进来，“‘酒鬼’也该拿几块好的，琼。
+
+===Original===
+
+Y’ see, you might be run into by rats﻿ ﻿… or get knocked out﻿—and have them shook off you, like Oily did down in Sydney﻿—and it’d be hard on Rummy, that﻿—”
+“When I want your advice about how me and my mate’s going to work things, I’ll ask you,” Jun snarled.
+“We don’t mind giving it before we’re asked, Jun,” Watty explained amiably.
+Archie Cross leaned across the table. “How about giving Paul a couple of those bits of decent pattern﻿—if you stick to the big stone?” he said.
+“What’s the game?” Jun demanded, sitting up angrily. His hand went over his stones.
+“Wait on, Jun!” Michael said. “We’re not thieves here. You don’t have to grab y’r stones.”
+Jun looked about him. He saw that men of the Ridge, in the bar, were all standing round the table. Only Peter Newton was left beside the bar, although Charley Heathfield, on the outer edge of the crowd, regarded him with a smile of faint sympathy and cynicism. Paul leaned over the table before him, and looked from Jun to the men who had fallen in round the table, a dazed expression broadening on his face.
+“What the hell’s the matter?” Jun cried, starting to his feet. “What are you chaps after? Can’t I manage me own affairs and me mate’s?”
+The crowd moved a little, closer to him. There was no chance of making a break for it.
+George Woods laughed.
+“Course you can’t, Jun!” he said. “Not on the Ridge, you can’t manage your affairs and your mate’s﻿ ﻿… your way﻿ ﻿… Not without a little helpful advice from the rest of us.﻿ ﻿… Sit down!”
+Jun glanced about him again; then, realising the intention on every face, and something of the purpose at the back of it, he sat down again.
+“Well, I’m jiggered!” he exclaimed. “I see﻿—you believe old Olsen’s story. That’s about the strength of it. Never thought﻿ ﻿… a kid, or a chicken, ’d believe that bloody yarn. Well, what’s the advice﻿ ﻿… boys? Let’s have it, and be done with it!”
+“We’ll let bygones be bygones, Jun. We won’t say anything about﻿ ﻿… why,” George remarked. “But the boys and I was just thinking it might be as well if you and Rum-Enough sort of shared up the goods now, and then﻿ ﻿… if he doesn’t want to go to Sydney same time as you, Jun, he can deal his goods here, or when he does go.”
+No one knew better than Jun the insult which all this seemingly good-natured talking covered.
+
+===Chinese===
+
+你想，你兴许叫矿耗子撞上……或者叫人打闷棍——石头被人摸走，像奥利（Oily）在悉尼那回——那‘酒鬼’就苦了，那一来——”
+“我和我伙计的事怎么办，用得着等你们指点？”琼咆哮。
+“不等问，我们也乐意说，琼。”瓦蒂和和气气地解释。
+阿奇·克罗斯隔着桌子探过来。“那就给保罗两三块像样花纹的——大石头你留着？”他说。
+“到底玩的哪一出？”琼质问，怒冲冲坐直了。他的手罩上他的石头。
+“别急，琼！”迈克尔说。“这儿没贼。用不着捂你的石头。”
+琼环顾四周。他看见酒吧里里奇的人都围到桌边来了。只剩彼得·牛顿还立在吧台旁；查利·希思菲尔德站在人圈外缘，带一丝淡淡的同情与讥诮望着他。保罗伏在面前的桌上，眼睛从琼转到围拢来的人，脸上慢慢铺开一片茫然。
+“到底他妈的怎么了？”琼喊，腾地站起。“你们这帮家伙要干什么？我自己的事、我伙计的事，我还管不得？”
+人群朝他逼近了一点。想夺门而逃，是没有指望了。
+乔治·伍兹笑了。
+“你当然管不得，琼！”他说。“在里奇，你就管不得——照你那个管法……少了咱们大伙儿一点有益的指点，你就管不得。……坐下！”
+琼又四下扫了一眼；随后，看清了每一张脸上的用意，也掂出了这用意背后的目的几分，他又坐下了。
+“好啊，活见鬼！”他喊。“我明白了——你们信了老奥尔森那套话。就是这么回事。没想到……三岁小孩、出壳的鸡娃都不会信那种屁话。好，什么指点……小伙子们？倒说出来，早完早了！”
+“过去的就过去，琼。我们不提……缘由。”乔治说。“不过我和小伙子们方才在想：你同‘够醉’不妨现在就把货分一分；这样……他若不想同你一道下悉尼，琼，他可以在这儿出手他的货，或者等他哪天自己去。”
+这一片貌似和气的谈话底下藏着怎样的羞辱，没有人比琼更清楚。
+
+===Original===
+
+He knew that neither he, nor any other man, would have dared to suggest that Watty, or George, or Michael, were not to be trusted to deal for their mates, to the death even. But then he knew, too, they were to be trusted; that there was not money enough in the world to buy their loyalty to each other and to their mates, and that he could measure their suspicion of his good faith by his knowledge of himself. To play their game as they would have played it was the only thing for him to do, he recognised.
+“Right!” he said, “I’m more than willing. In fact, I wouldn’t have the thing on me mind﻿—seein’ the way you chaps ’ve taken it. But ’d like to know which one of you wouldn’t ’ve done what I’ve done if Rum-Enough was your mate?”
+Every man was uneasily conscious that Jun was right. Any one of them, if he had Paul for a mate, would have taken charge of the most valuable stones, in Paul’s interest as well as his own. At the same time, every man felt pretty sure the thing was a horse of another colour where Jun was concerned.
+“Which one of us,” George Woods inquired, “if a mate’d been set on by a spieler in Sydney, would’ve let him stump his way to Brinarra and foot it out here﻿ ﻿… like you let old Olsen?”
+Jun’s expression changed; his features blenched, then a flame of blood rushed over his face.
+“It’s a lie,” he yelled. “He cleared out﻿—I never saw him afterwards!”
+“Oh well,” George said, “we’ll let bygones be bygones, Jun. Let’s have a look at that flat stone.”
+Jun handed him the stone.
+George held it to the light.
+“Nice bit of opal,” he said, letting the light play over it a moment, then passed it on to Michael and Watty.
+“You keep the big stone, and Paul’ll have this,” Archie Cross said.
+He put the stone beside Paul’s little heap of gems.
+Jun sat back in his chair: his eyes smouldering as the men went over his opals, appraising and allotting each one, putting some before Rouminof, and some back before him. They dealt as judicially with the stones as though they were a jury of experts, on the case﻿—as they really were. When their decisions were made, Jun had still rather the better of the stones, although the division had been as nearly fair as possible.
+Paul was too dazed and amazed to speak.
+
+===Chinese===
+
+他知道，无论他还是任何人，都绝不敢放半个屁说瓦蒂、乔治或迈克尔替伙计办事信不过——信到死也信得过。可他也知道，他们确实信得过；世上没有足够的钱，买得动他们彼此的、对伙计的忠义；而他们对他诚信的疑心有多深，他拿对自己心的了解一量就知。顺着他们的规矩把这局棋下完，是他唯一的出路，他明白。
+“好！”他说，“我求之不得。实话说，瞧你们这帮伙计把这事故在心上，我这一块石头才落了地——可我倒要问问：换了‘够醉’是你们的伙计，你们哪一位不会干我干的这些？”
+人人都不自在地觉出：琼说得对。他们中随便哪个，摊上保罗这样的伙计，也会把最值钱的石头收归自己保管——既为自己，也为保罗。可同时，人人也都笃定：事情到了琼头上，就是另一码事了。
+“我们中哪一位，”乔治·伍兹问，“伙计在悉尼叫骗子缠上了，会任他一路讨着走到布里纳拉（Brinarra）、再一步步蹭回这儿……像你任老奥尔森那样？”
+琼的脸色变了；五官白了白，一团血又轰地涌上脸。
+“放屁，”他吼。“他自己跑的——后来我压根没见着他！”
+“哦，也罢，”乔治说，“过去的就过去，琼。把那块扁石给我们瞧瞧。”
+琼把石头递给他。
+乔治把它举向灯光。
+“好一块欧珀，”他说，让光在石上流了一会儿，传给迈克尔和瓦蒂。
+“大的你留着，这块归保罗。”阿奇·克罗斯说。
+他把石头放到保罗那一小堆宝石旁边。
+琼往椅背上一靠：汉子们翻检他的欧珀、一块块估着、分着，有的摆到鲁米诺夫面前，有的又摆回他面前，他眼里闷着火。他们料理这些石头，公正得像一席专家陪审团断案——事实上他们就是。裁定完毕，琼那一头仍略占便宜，虽说这一份已分得再公平不过。
+保罗惊得、懵得说不出话。
+
+===Original===
+
+He glanced dubiously from his stones to Jun, who rolled his opals back in the strip of dirty flannel, folded it into his leather wallet, and dropped that into his coat pocket. Then he pushed back his chair and stood up.
+Big and swarthy, with eyes which took a deeper colour from the new blue shirt he had on, Jun stood an inch or so above the other men.
+“Well,” he said, “you boys have put it across me tonight. You’ve made a mistake﻿ ﻿… but I’m not one to bear malice. You done right if you thought I wasn’t going to deal square by Rum-Enough﻿ ﻿… but I’ll lay you any money you like I’d ’ve made more money for him by selling his stones than he’ll make himself﻿—Still, that’s your business﻿ ﻿… if you want it that way. But as far as I’m concerned, I’m just where I was﻿—in luck. And you chaps owe me something.﻿ ﻿… Come and have a drink.”
+Most of the men, who believed Jun was behaving with better grace than they had expected him to, moved off to have a drink with him. They were less sure than they had been earlier in the evening that they had done Rouminof a good turn by giving him possession of his share of the opals. It was just on the cards, they realised as Jun said, that instead of doing Rouminof a good turn, if Jun had been going to deal squarely by him, they had done him a rather bad one. Paul was pretty certain to make a mess of trading his own stones, and to get about half their value from an opal-buyer if he insisted on taking them down to Sydney to sell himself.
+“What’ll you do now your fortune’s fixed up, Rummy?” George Woods asked, jokingly, when he and two or three men were left with Paul by the table.
+“I’ll get out of this,” Paul said. “We’ll go down to Sydney﻿—me and Sophie﻿—and we’ll say goodbye to the Ridge for good.”
+The men laughed. It was the old song of an outsider who cared nothing for the life of the Ridge, when he got a couple of hundred pounds’ worth of opal. He thought he was made for life and would never come back to the Ridge; but he always did when his money was spent. Only Michael, standing a little behind George Woods, did not smile.
+“But you can’t live forever on three or four hundred quid,” Watty Frost said.
+“No,” Paul replied eagerly, “but I can always make a bit playing at dances, and Sophie’s going to be a singer. You wait till people hear her sing.﻿ ﻿… Her mother was a singer. She had a beautiful voice. When it went we came here.
+
+===Chinese===
+
+他狐疑地把眼睛从自己的石头挪到琼身上；琼正把欧珀卷回那条脏法兰绒，折进皮夹，揣进外衣口袋。随后他推开椅子站起来。
+琼高大黝黑，一身新蓝衬衫衬得那双眼颜色更深；他比别的汉子还高出一头挂零。
+“呃，”他说，“今晚你们整了我一道。你们办错了事……可我不是记仇的人。你们要真是当我打算黑‘够醉’的账，那你们办得对……可我敢跟你们打任何赌：他这些石头由我代卖，挣的准比他自己卖多……不过随你们……你们要这样就这样。至于我，我还是原样——运气在我这边。而且你们这帮伙计还欠着我点什么。……来，喝一杯。”
+多数人相信琼这副姿态，比他们预想的体面，便都过去同他喝了一杯。至于把属于他的那一份欧珀交到鲁米诺夫手里，算不算帮了他一个忙，他们已不如傍晚早些时候那样笃定了。正如琼所言，事情确实有另一个可能：琼若本打算公平待他，那他们非但没帮鲁米诺夫一个忙，倒坏了他一件好事。保罗自己做买卖，十有八九要砸锅；他若执意亲自带下悉尼去卖，从收购商手里多半只能拿回一半的价。
+“家底这就安顿下了，‘酒鬼’，往后打算干什么？”桌上只剩下乔治·伍兹和两三条汉子陪着保罗时，乔治打趣地问。
+“我离开这鬼地方，”保罗说。“我们下悉尼——我和苏菲——永远同里奇拜拜。”
+汉子们笑了。这是外路人的老调：不把里奇的日子当日子的外路人，一旦到手两三百镑的欧珀，就唱这一出。他自以为这辈子吃穿不愁、再不回里奇了；可钱一花完，他总会回来。只有站在乔治·伍兹身后一点的迈克尔，没有笑。
+“三四百镑可吃不了一辈子。”瓦蒂·弗罗斯特说。
+“是，”保罗急切地答，“可我在舞会上拉琴总能挣几个；苏菲要当歌唱家。你们等着，等人们听过她唱。……她母亲就是唱歌的，一副好嗓子。嗓子毁了，我们才到这儿来。
+
+===Original===
+
+﻿ ﻿… But Sophie can sing as well as her mother. And she’s young. She ought to make a name for herself.”
+He wrapped the stones before him in a piece of wadding, touching them reverently, and folded them into the tin cigarette box Michael had given him to carry about the first stones Jun had let him have. He was still mystified over the business of the evening, and why the boys had made Jun give him the other stones. He had been quite satisfied for Jun to hold most of the stones, and the best ones, as any man on the Ridge would be for his mate to take care of their common property. There was a newspaper lying on the table. He took it, wrapped it carefully about his precious box, tied a piece of strong string round it, and let the box down carefully into the big, loose pocket of his shabby coat.
+
+===Chinese===
+
+…可苏菲唱得同她母亲一样好。她还年轻。她该挣出个名头。”
+他把面前的石头用一块软棉包起来，动作虔敬，折进那只香烟铁罐——当初琼让他头一回拿石头，是迈克尔给他装着随身带的。今晚这一场，小伙子们干吗逼琼把其余的石头给他，他心里还是一团谜。石头大半、好石头全部由琼保管，他原本再满意不过——里奇上随便哪个男人，交托伙计保管两人共有的东西，都是这样。桌上有一张报纸。他拿起来，把心爱的铁罐仔仔细细裹上，拿一段结实的细绳捆好，把罐子小心放进他那件破外衣宽大的兜里。
+
+### IV / 四
+===Original===
+
+Watty and George were well satisfied with their night’s work when they went out of the bar into the street. Michael was with them. He said nothing, but they took it for granted he was as pleased as they were at what had been done and the way in which it had been done. Michael was always chary of words, and all night they had noticed that what they called his “considering cap” had been well drawn over his brows. He stood smoking beside them and listening abstractedly to what they were saying.
+“Well, that’s fixed him,” Watty remarked, glancing back into the room they had just left.
+Jun was leaning over the bar talking to Newton, the light from the lamp above, on his red, handsome face, and cutting the bulk of his head and shoulders from the gloom of the room and the rest of the men about him. Peter Newton was serving drinks, and Jun laughing and joking boisterously as he handed them on to the men.
+“He’s a clever devil!” George exclaimed.
+“Yes,” Michael said.
+“Shouldn’t wonder if he didn’t clear out by the coach tomorrow,” George said.
+“Nor me,” Watty grunted.
+“Well, he won’t be taking Paul with him.”
+“Not tomorrow.”
+“No.”
+“But Rummy’s going down to town soon as he can get, he says.”
+“Yes.”
+“Say, Michael, why don’t you try scarin’ him about losing his stones like Bill Olsen did?”
+“I have.”
+“What does he say?”
+“Says,” Michael smiled, “the sharks won’t get any of his money or opal.”
+Watty snuffed contemptuously by way of exclamation.
+“Well, I’ll be getting along,” Michael added, and walked away in the direction of his hut.
+George and Watty watched his spare figure sway down the road between the rows of huts which formed the Fallen Star township. It was a misty moonlight night, and the huts stood dark against the sheening screen of sky, with here and there a glow of light through open doorways, or small, square window panes.
+“It’s on Michael’s mind, Rum-Enough’s going and taking Sophie with him,” George, said.
+“I don’t wonder,” Watty replied. “He’ll come a cropper, sure as eggs.﻿ ﻿… And what’s to become of her? Michael ’d go to town with them if he had a bean﻿—but he hasn’t. He’s stony, I know.”
+Even to his mate he did not say why he knew, and George did not ask, understanding Watty’s silence. It was not very long since George himself had given Michael a couple of pounds; but he had a very good idea Michael had little to do with the use of that money.
+
+===Chinese===
+
+瓦蒂同乔治走出酒吧到了街上，对这一晚的活计相当满意。迈克尔同他们在一起。他没说话，可两人想当然地以为：事办了、办得这样漂亮，他同他们一样称心。迈克尔一向惜字如金；整晚他们都看得出，他那顶他们称作“思考帽”的东西，把眉头压得严严实实。他站在他们旁边抽烟，心不在焉地听他们说。
+“呃，这就把他安顿了。”瓦蒂回头朝刚离开的屋里望了一眼。
+琼正隔着吧台同牛顿说话；头顶那盏灯的光落在他那张红光焕发的俊脸上，把他大头大脑、宽肩膀的轮廓，从屋里的暗影和四围的人群中剜了出来。彼得·牛顿正配酒，琼把酒一杯杯递给众人，大声说笑。
+“这家伙，精得邪！”乔治叹道。
+“嗯。”迈克尔说。
+“说不定他明早就坐班车溜了。”乔治说。
+“我也这么想。”瓦蒂咕哝。
+“呃，他总不至于把保罗也带走。”
+“明早不会。”
+“不会。”
+“可‘酒鬼’说，他一脱开身就要下城。”
+“嗯。”
+“我说，迈克尔，你怎么不吓唬吓唬他，叫他防着丢石头，像比尔·奥尔森那样？”
+“吓过。”
+“他怎么说？”
+“他说，”迈克尔笑了笑，“鲨鱼甭想碰他一个子儿、一块石头。”
+瓦蒂轻蔑地哼了一声，算作评语。
+“呃，我回去了。”迈克尔补了一句，朝他小屋的方向走了。
+乔治同瓦蒂望着他精瘦的身影，在两边小屋夹出的大路上摇摇摆摆地远去——那一排排小屋，就是落星镇。那晚月色带雾，小屋黑黑地衬在泛光的天幕上，间或一处门洞里透出一点亮，或一扇小方窗亮着。
+“‘够醉’要走，还要带走苏菲，这事压在迈克尔心上。”乔治说。
+“难怪他。”瓦蒂答。“保罗准得栽跟头，板上钉钉。……到那时她怎么办？迈克尔要有半个子儿，早跟他们进城了——可他没有。他一个子儿也没有，我知道。”
+连对自己的伙计，他也没说怎么知道的；乔治也不问，懂他的沉默。就在不久前，乔治自己刚给过迈克尔两三镑；可那笔钱怎么花，他心里有数——没多少落在迈克尔自己身上。
+
+===Original===
+
+He guessed that he would have less to do with whatever he got from Watty.
+“Charley’s going over to Warria tomorrow, isn’t he?” he asked.
+Watty grunted. “About time he did something. Michael’s been grafting for him for a couple of years﻿ ﻿… and he’d have gone to the station himself﻿—only he didn’t want to go away till he knew what Paul was going to do. Been trying pretty hard to persuade him to leave Sophie﻿—till he’s fixed up down town﻿—but you wouldn’t believe how obstinate the idiot is. Thinks he can make a singer of her in no time﻿ ﻿… then she’ll keep her old dad till kingdom come.”
+Michael’s figure was lost to sight between the trees which encroached on the track beyond the town. Jun was singing in the hotel. His great rollicking voice came to George and Watty with shouts of laughter. George, looking back through the open door, saw Rouminof had joined the crowd round the bar.
+He was drinking as George’s glance fell on him.
+“Think he’s all right?” Watty asked.
+George did not reply.
+“You don’t suppose Jun ’d try to take the stones off of him, do you, George?” Watty inquired again. “You don’t think﻿—?”
+“I don’t suppose he’d dare, seein’ we’ve﻿ ﻿… let him know how we feel.”
+George spoke slowly, as if he were not quite sure of what he was saying.
+“He knows his hide’d suffer if he tried.”
+“That’s right.”
+Archie Cross came from the bar and joined them.
+“He’s trying to make up to the boys﻿—he likes people to think he’s Christmas, Jun,” he said, “and he just wants ’em to forget that anything’s been said﻿—detrimental to his character like.”
+George was inclined to agree with Archie. They went to the form against the wall of the hotel and sat there smoking for a while; then all three got up to go home.
+“You don’t think we ought to see Rummy home?” Watty inquired hesitatingly.
+He was ashamed to suggest that Rouminof, drunk, and with four or five hundred pounds’ worth of opal in his pockets, was not as safe as if his pockets were empty. But Jun had brought a curious unrest into the community. Watty, or Archie, or George, themselves would have walked about with the same stuff in their pockets without ever thinking anybody might try to put a finger on it.
+None of the three looked at each other as they thought over the proposition. Then Archie spoke:
+“I told Ted,” he murmured apologetically, “to keep an eye on Rummy, as he’s coming home.
+
+===Chinese===
+
+他猜，瓦蒂这次给他什么，他更沾不上边。
+“查利明天去沃里亚，是吧？”他问。
+瓦蒂哼了一声。“也该他干点什么了。迈克尔替他卖了两三年命……他自己本早该去牧站——只是保罗的事没个定局，他不想走。他一直死劝保罗把苏菲留下——等他在城里安顿好再说——可你真想不到那蠢货多舉。他当自己一转眼就能把苏菲调教成歌唱家……往后她就能养她老子到天荒地老。”
+迈克尔的身影没进镇外侵上路来的树影里。琼在酒店里唱起歌来。他那副大嗓门，夹着一阵阵哄笑，传到乔治同瓦蒂这儿。乔治从敞开的门望回去，看见鲁米诺夫也挤到了吧台边的人堆里。
+乔治的目光落上去时，他正喝着。
+“你看他没事吗？”瓦蒂问。
+乔治没答。
+“你不至于以为琼会打他石头的主意吧，乔治？”瓦蒂又问。“你不至于想——？”
+“谅他不敢，既然咱们……已经叫他知道了咱们的态度。”
+乔治说得很慢，像自己也不大有把握。
+“他知道，他敢动一动，皮就得受用。”
+“这就对了。”
+阿奇·克罗斯从吧台出来，加入他们。
+“他正讨好小伙子们呢——他就爱让人当他是个大善人，咱们的琼，”他说，“他就是要大伙儿忘了那些话……那些有损他令誉的话。”
+乔治倾向于同意阿奇。三人走到酒店墙边的长凳上坐下，抽了一阵烟；随后都起身回家。
+“你看咱们不用送‘酒鬼’回家吗？”瓦蒂迟疑着问。
+他不好意思明说：鲁米诺夫喝成这样，兜里揣着值四五百镑的欧珀，不像兜里空空那样稳当。可琼给共同体带来了一股说不出的不安。换了瓦蒂、阿奇或乔治自己，揣着同样的东西满街走，绝不会想到谁会伸一个指头。
+三人琢磨这个提议时，谁也不看谁。随后阿奇开口：
+“我交代过特德，”他抱歉似地低声说，“叫他盯着点‘酒鬼’，反正他也是回家这条路。”
+
+===Original===
+
+If there’s rats about, you never can tell what may happen. We ain’t discovered yet who put it over on Rummy and Jun on the day of Mrs. Rouminof’s funeral. So I just worded Ted to keep an eye on the old fool. He comes our track most of the way﻿ ﻿… And if he’s tight, he might start sheddin’ his stones out along the road﻿—you never can tell.”
+George Woods laughed. The big, genial soul of the man looked out of his eyes.
+“That’s true,” he said heartily.
+Archie and he smiled into each other’s eyes. They understood very well what lay behind Archie’s words; They could not bring themselves to admit there was any danger to the sacred principle of Ridge life, that a mate stands by a mate, in letting Rouminof wander home by himself. He might be in danger if there were rats about; they would admit that. But rats, the men who sneaked into other men’s mines when they were on good stuff, and took out their opal during the night, were never Ridge men. They were newcomers, outsiders, strangers on the rushes, who had not learnt or assimilated Ridge ideas.
+After a few minutes George turned away. “Well, good night, Archie,” he said.
+Watty moved after him.
+“ ’Night!” Archie replied.
+George and Watty went along the road together, and Archie walked off in the direction Michael had taken.
+But Michael had not gone home. When the trees screened him from sight, he had struck out across the Ridge, then, turning back on his tracks behind the town, had made towards the Warria road. He walked, thinking hard, without noticing where he was going, his mind full of Paul, of Sophie, and of his promise.
+Now that Paul had his opal, it was clear he would be able to do as he wished﻿—leave the Ridge and take Sophie with him. For the time being at least he was out of Jun Johnson’s hands﻿—but Michael was sure he would not stay out of them if he went to Sydney. How to prevent his going﻿—how, rather, to prevent Sophie going with him﻿—that was Michael’s problem. He did not know what he was going to do.
+He had asked Sophie not to go with her father. He had told her what her mother had said, and tried to explain to her why her mother had not wanted her to go away from the Ridge, or to become a public singer. But Sophie was as excited about her future as her father was. It was natural she should be, Michael assured himself.
+
+===Chinese===
+
+真有矿耗子在，天知道会出什么事。鲁米诺夫太太下葬那天，谁黑了‘酒鬼’和琼一道，咱们到今天也没查出来。所以我捎了话，叫特德盯着点这老傻瓜。他回家多半同咱们一条路……他要是一口喝瓷实了，兴许沿路把石头一颗颗撒下去也说不定——谁说得准。”
+乔治·伍兹笑了。他那个宽厚快活的魂灵从眼睛里望出来。
+“这话不假。”他诚心诚意地说。
+阿奇同他相视一笑。阿奇这话背后的意思，两人心照不宣：让鲁米诺夫自己摸黑回家，等于承认里奇生活的神圣原则——伙计护伙计——有危险；这话他们说不出。要是真有矿耗子，他兴许有危险——这他们认。可矿耗子——趁人守着旺矿夜里溜进人家矿井、盗走欧珀的那种人——从来不是里奇人。都是新来的、外路的、抢地场上的生面孔，还没学、也还没化进里奇的观念里。
+过了一会儿，乔治转开身。“呃，晚安，阿奇。”他说。
+瓦蒂跟着他动身。
+“晚安！”阿奇应道。
+乔治同瓦蒂沿大路走；阿奇朝迈克尔去的方向去了。
+可迈克尔没有回家。一进树影、避了人眼，他便斜插过里奇，又绕回镇子后头，折向沃里亚大路。他走着，苦苦地想，没留意脚往哪儿去；满脑子是保罗、是苏菲、是他的承诺。
+如今保罗有了欧珀，明摆着，他想干什么就能干什么了——离开里奇，带走苏菲。眼下至少他脱开了琼·约翰逊的手心——可迈克尔笃定：他一到悉尼，还得落回那手心里。怎么拦住他走——倒不如说，怎么拦住苏菲跟他走——这是迈克尔的难题。他还不知道自己要怎么办。
+他求过苏菲，别同父亲走。他把她母亲的话告诉了她，也试着解释，她母亲为什么不愿她离开里奇、不愿她去做卖唱的。可苏菲对自己的前程，同她父亲一样兴奋。她兴奋是自然的，迈克尔给自己吃定心丸。
+
+===Original===
+
+She was young, and had heard wonderful stories of Sydney and the world beyond the Ridge. Sydney was like the town in a fairy tale to her.
+It was not to be expected, Michael confessed to himself, that Sophie would choose to stay on Fallen Star Ridge. If she could only be prevailed upon to put off her departure until she was older and better able to take care of herself, he would be satisfied. If the worst came to the worst, and she went to Sydney with her father soon, Michael had decided to go with them. Peter Newton would give him a couple of pounds for his books, he believed, and he would find something to do down in Sydney. His roots were in the Ridge. Michael did not know how he was going to live away from the mines; but anything seemed better than that Sophie should be committed to what her mother had called “the treacherous whirlpool” of life in a great city, with no one but her father to look after her.
+And her mother had said:
+“Don’t let him take her away, Michael.”
+Michael believed that Marya Rouminof intended Sophie to choose for herself whether she would stay on the Ridge or not, when she was old enough. But now she was little more than a child, sixteen, nearly seventeen, young for her years in some ways and old in others. Michael knew her mother had wanted Sophie to grow up on the Ridge and to realise that all the potentialities of real and deep happiness were there.
+“They say there’s got to be a scapegoat in every family, Michael,” she had said once. “Someone has to pay for the happiness of the others. If all that led to my coming here will mean happiness for Sophie, it will not have been in vain.”
+“That’s where you’re wrong,” Michael had told her.
+“Looking for justice﻿—poetic justice, isn’t it, they call it?﻿—in the working out of things. There isn’t any of this poetic justice except by accident. The natural laws just go rolling on﻿—laying us out under them. All we can do is set our lives as far as possible in accordance with them and stand by the consequences as well as we know how.”
+“Of course, you’re right,” she had sighed, “but﻿—”
+It was for that “but” Michael was fighting now. He knew what lay beyond it﻿—a yearning for her child to fare a little better in the battle of life than she had.
+
+===Chinese===
+
+她年轻，又听够了悉尼和里奇外头那个世界的妙事。悉尼在她心里，就像童话里的城。
+指望苏菲自愿留在落星里奇，本来就不可能，迈克尔向自己认账。若能劝得她把行期推一推，等她大些、更能照看自己了再走，他就满足了。万一最坏，她不久就同父亲去了悉尼，迈克尔已打定主意跟去。他信得过彼得·牛顿会出两三镑买他那些书；悉尼城里，他总寻得着活路。他的根在里奇。离开矿山他可怎么活，迈克尔不知道；可无论什么，都好过把苏菲交进她母亲称为大城市“凶险漩涡”的那种生活里，身边只有她父亲一个人照应。
+而她母亲说过：
+“别让他带她走，迈克尔。”
+迈克尔相信，玛丽娅·鲁米诺夫的意思是：等苏菲到了岁数，去留由她自己拿主意。可眼下她不过比孩子大一点，十六岁，快十七了；有些方面比岁数嫩，有些方面又比岁数老。迈克尔知道，她母亲要苏菲在里奇长大，要她懂得：真正深挚的幸福的种种可能，全在这里。
+“人家说，家家都得有一个替罪的，迈克尔，”她有一回说。“总得有一个人，抵别人幸福的那份账。若是引我到这儿来的一切，能换来苏菲的幸福，那就不算白费。”
+“错就错在这儿，”迈克尔告诉她。
+“想在世事的账本里找公道——诗的公道，他们是这么叫的吧？天下没有那种诗的公道，除非碰巧。自然法则只管自己滚滚向前——把咱们碾在底下。咱们能做的，只有把自己的日子尽量摆得合法则，然后凭本分担住后果。”
+“当然，你对，”她叹道，“可是——”
+迈克尔此刻争的，正是那个“可是”。他知道它背后是什么——一个当娘的，盼孩子在人生的战场上，比自己走得好那么一点。
+
+===Original===
+
+Striding almost unconsciously over the loose, shingly ground, Michael was not aware what direction his steps were taking until he saw glimmering white shapes above the grass and herbage of the plains, and realised that he had walked to the gates of the cemetery.
+With an uncomfortable sense of broken faith, he turned away from the gate, unable to go in and sit under the tree there, to smoke and think, as he sometimes did. He had used every argument with Paul to prevent his taking Sophie away, he knew; but for the first time since Michael and he had been acquainted with each other, Paul had shown a steady will. He made up his mind he was “going to shake the dust of the Ridge off his feet,” he said. And that was the end of it. Michael almost wished the men had let Jun clear out with his stones. That would have settled the business. But, his instinct of an opal-miner asserting itself, he was unable to wish Paul the loss of his luck, and Jun what he would have to be to deprive Paul of it. He walked on chewing the cud of bitter and troubled reflections.
+“Don’t let him take her away!” a voice seemed to cry suddenly after him.
+Michael stopped; he snatched the hat from his head.
+“No!” he said, “he shan’t take her away!”
+Startled by the sound of his own voice, the intensity of thinking which had wrung it from him, dazed by the sudden strength of resolution which had come over him, he stood, his face turned to the sky. The stars rained their soft light over him. As he looked up to them, his soul went from him by force of will. How long he stood like that, he did not know; but when his eyes found the earth again he looked about him wonderingly. After a little while he put on his hat and turned away. All the pain and trouble were taken from his thinking; he was strangely soothed and comforted. He went back along the road to the town, and, skirting the trees and the houses on the far side, came again to the track below Newton’s.
+Lights were still shining in the hotel although it was well after midnight. Michael could hear voices in the clear air. A man was singing one of Jun’s choruses as he went down the road towards the Punti Rush. Michael kept on his way. He was still wondering what he could do to prevent Paul taking Sophie away; but he was no longer worried about it﻿—his brain was calm and clear; his step lighter than it had been for a long time.
+
+===Chinese===
+
+迈克尔几乎是下意识地大步跨着松散的碎石地，等望见平原的草丛上浮起一抹一抹白影，才发觉自己走到的竟是墓园门口。
+他心里掠过一阵失约般的不自在，从门口转开了身；他进不去，坐不成园里那棵树下抽烟、想事——他偶尔是那样的。他知道，能对保罗使的道理，他都使尽了；可自从两人相识以来，保罗头一回显出了一股子拗劲。他打定主意要“抖掉里奇的尘土”，他说。事情就这样定了。迈克尔几乎懊悔，早知如此，倒不如当晚任由琼卷了石头脱身。那样倒干净了事。可他身上那股子欧珀矿工的本能又冒了头：他咒不出让保罗丢掉运气的话，也咒不出让琼变成那种、能把保罗运气夺走的人。他一路走，一路倒着嘴里那口又苦又乱的嚼谷。
+“别让他带她走！”身后仿佛有个声音突地喊。
+迈克尔站住；一把从头上抓下帽子。
+“不！”他说，“他带不走她！”
+被自己的嗓音吓了一跳——被逼出这嗓音的那阵强烈的思索，又被心头蓦地立起的决心的力道震得发懵——他立着，脸仰向天。星星把柔光洒了他一身。他仰望它们，魂灵凭着一股意志离了壳。那样立了多久，他不知道；待眼睛再找到大地，他惶惑地四下打量。过了一会儿，他戴上帽子，转身走了。疼痛与烦乱都从他的思路里拿掉了；他奇异地被抚平、被安慰了。他顺大路回到镇上，绕开树和另一侧的屋群，又走到牛顿家下面那条小径。
+虽早已过了半夜，酒店还亮着灯。清冽的空气里传来说话声。一个人唱着琼的一支合唱曲，顺大路朝波恩蒂抢地场去了。迈克尔继续赶路。他还在琢磨，怎么拦住保罗带走苏菲；可他不再为这事焦心——脑子又清又静；脚步也轻了，多年来没这样轻过。
+
+===Original===
+
+He heard the voices laughing and calling to each other as he walked on.
+“Old Ted!” he commented to himself, recognising Ted Cross’s voice. “He’s blithered!”
+When he came to a fork in the tracks where one went off in the direction of his, Charley’s, and Rouminof’s huts, and the other towards the Crosses’, Michael saw Ted Cross lumbering along in the direction of his own hut.
+“Must ’ve been saying good night to Charley and Paul,” he thought. A little farther along the path he saw Charley and Paul, unsteady shadows ahead of him in the moonlight, and Charley had his arm under Paul’s, helping him home.
+“Good old Charley!” Michael thought, quickly appreciative of the man he loved.
+He could hear them talking, Rouminof’s voice thick and expostulatory, Charley’s even and clear.
+“Charley’s all right. He’s not showin’, anyhow,” Michael told himself. He wondered at that. Charley was not often more sober than his company, and he had been drinking a good deal, earlier in the evening.
+Michael was a few yards behind them and was just going to quicken his steps and hail Charley, when he saw the flash of white in Charley’s hand﻿—something small, rather longer than square, a cigarette box wrapped in newspaper, it might have been﻿—and Michael saw Charley drop it into the pocket of his coat.
+Paul wandered on, talking stupidly, drowsily. He wanted to go to sleep there on the roadside; but Charley led him on.
+“You’ll be better at home and in bed,” he said. “You’re nearly there now.”
+Instinctively, with that flash of white, Michael had drawn into the shadow of the trees which fringed the track. Charley, glancing back along it, had not seen him. Several moments passed before Michael moved. He knew what had happened, but the revelation was such a shock that his brain would not react to it. Charley, his mate, Charley Heathfield had stolen Paul’s opals. The thing no man on the Ridge had attempted, notwithstanding its easiness, Charley had done. Although he had seen, Michael could scarcely believe that what he had seen, had happened.
+The two men before him staggered and swayed together. Their huts stood only a few yards from each other, a little farther along the track.
+Charley took Paul to the door of his hut, opened it and pushed him in. He stood beside the door, listening and looking down the track for a second longer.
+
+===Chinese===
+
+他一路走，一路听着人们笑闹着相互招呼。
+“老特德！”他心里评了一句，听出了特德·克罗斯的嗓音。“喝糊涂了！”
+走到小径分岔处——一条通向他、查利和鲁米诺夫的小屋，一条通向克罗斯家——迈克尔看见特德·克罗斯正朝着自家小屋磕磕绊绊地走。
+“准是去同查利和保罗道过晚安了。”他想。再往前一点，他望见查利同保罗，月光里前面两团不稳的影子；查利一只胳膊架在保罗腋下，搀着他回家。
+“好样的查利！”迈克尔想，对他爱的这个人立时生出欣赏。
+他听得见两人说话：鲁米诺夫的嗓音又黏又辩，查利的又平又清。
+“查利没醉。反正没露醉相。”迈克尔对自己说。他有点奇怪。查利难得比同伴清醒，何况傍晚早些时候他喝得不少。
+迈克尔在他们身后几码，正要加快脚步招呼查利，忽见查利手里白光一闪——一件小东西，长方不方正，兴许正是一只报纸包着的香烟铁罐——又见查利把它塞进了自己的外衣口袋。
+保罗兀自晃晃悠悠走着，糊里糊涂、睡意沉沉地说着话。他想就在路边睡了；查利搀着他往前。
+“到家上床好多了，”他说。“这就快到了。”
+凭着那白光一闪，迈克尔本能地退进了小径边上的树影。查利回头扫了一眼小径，没看见他。好一阵，迈克尔没动。他知道出了什么事，可这一发现太震了，脑子转不动。查利，他的伙计，查利·希思菲尔德，偷了保罗的欧珀。里奇上没人做过的事——尽管它这样容易——查利做了。虽是亲眼所见，迈克尔仍几乎不能相信：他看见的这件事，真的发生了。
+前面两人一同摇晃、一同打晃。他们的小屋相隔不过几码，就在小径再往前一点。
+查利把保罗送到他小屋门口，推门把他送了进去。他在门边立了片刻，听着，又朝小径两头望了一眼。
+
+===Original===
+
+Michael imagined he would want to know whether Paul would discover his loss or just pitch forward and sleep where he lay. Then Charley went on to his own hut and disappeared.
+When the light glowed in his window, Michael went on up the track, keeping well to the cover of the trees. Opposite the hut he took off his boots. He put his feet down carefully, pressing the loose pebbles beneath him, as he crossed the road. It seemed almost impossible to move on that shingly ground without making a sound, and yet when he stood beside the bark wall of Charley’s room and could see through the smeared pane of its small window, Charley had not heard a pebble slip. He was sitting on the edge of his bed, the stub of a lighted candle in a saucer on the bed beside him, and the box containing the opals lying near it as if he were just going to cut the string and have a look at them. The wall creaked as Michael leaned against it.
+“Who’s there?” Charley cried sharply.
+He threw a blanket over the box on the bed and started to the door.
+Michael moved round the corner of the house. He heard Potch call sleepily:
+“That you?”
+Charley growled;
+“Oh, go to sleep, can’t you? Aren’t you asleep yet?”
+Potch murmured, and there was silence again.
+Michael heard Charley go to the door, look out along the road, and turn back into the hut. Then Michael moved along the wall to the window.
+Charley was taking down some clothes hanging from nails along the inner wall. He changed from the clothes he had on into them, picked up his hat, lying where he had thrown it on the floor beside the bed when he came in, rolled it up, straightened the brim and dinged the crown to his liking. Then he picked up the packet of opal, put it in his coat pocket, and went into the other room. Michael followed to the window which gave on it. He saw Charley glance at the sofa as though he were contemplating a stretch, but, thinking better of it, he settled into an easy, bag-bottomed old chair by the table, pulled a newspaper to him, and began to read by the guttering light of his candle.
+Michael guessed why Charley had dressed, and why he had chosen to sit and read rather than go to sleep. It was nearly morning, the first chill of dawn in the air. The coach left at seven o’clock, and Charley meant to catch the coach. He had no intention of going to Warria. Michael began to get a bird’s-eye view of the situation.
+
+===Chinese===
+
+迈克尔猜想，他是想看看保罗会不会发现丢了东西，还是一头栽倒、睡倒在哪儿算哪儿。随后查利回自己的小屋去了，不见了。
+等他窗里亮起灯，迈克尔才顺着小径上前，紧贴着树的掩护。走到小屋对面，他脱下靴子。过路时，他小心地把脚踩实，把脚底松动的卵石压住。这种碎石地上，走路几乎不可能不出声；可等他立到查利房间树皮墙外、望得见那扇小窗模糊的玻璃时，查利连一粒石子滑响也没听见。他坐在床沿上，一支点着的蜡烛头插在床边一只碟子里，装欧珀的铁罐就搁在近旁，像是马上就要割绳开看。迈克尔往墙上一靠，墙嘎吱一响。
+“谁？”查利尖声问。
+他抓过一条毯子盖住床上的铁罐，起身奔向门口。
+迈克尔绕到屋角。他听见波奇睡意惺忪地唤：
+“是你吗？”
+查利咕哝了一声；
+“哦，睡你的，行不行？你还没睡着？”
+波奇嘟囔了一句，又静了。
+迈克尔听见查利走到门口，朝路上望了望，转身回屋。随后迈克尔顺着墙根挪到窗下。
+查利正摘下挂在里墙一排钉子上的几件衣裳。他把身上的换下来，穿上那几件；拾起帽子——进屋时撂在床边地上的——卷一卷，把帽檐捋正，把帽顶捏出他中意的形状。随后他拿起那包欧珀，放进外衣口袋，进了另一间屋。迈克尔跟到通那间的窗下。他看见查利朝沙发瞟了一眼，像盘算躺一躺，转念作罢，坐进桌边一把底下磨成了袋状的旧安乐椅，扯过一张报纸，就着蜡头将熄的光读起来。
+迈克尔猜到了查利为什么换衣裳，为什么宁可坐着读也不睡。天快亮了，空气里有了黎明头一阵凉。班车七点开，查利要赶班车。他没打算去沃里亚。迈克尔开始对整个局面有了一个鸟瞰。
+
+===Original===
+
+He wondered whether Charley had ever intended going to Warria. He realised Charley would go off with the five pound note he had made him, Michael, get from Watty Frost, as well as with Paul’s opals. He began, to see clearly what that would mean, too﻿—Charley’s getting away with Paul’s opals. Paul would not be able to take Sophie away.﻿ ﻿…
+In the branches of a shrub nearby, a whitetail was crying plaintively: “Sweet pretty creature! Sweet pretty creature!” Michael remembered how it had cried like that on the day of Mrs. Rouminof’s funeral.
+Whether to go into the hut, tell Charley he knew what he had done, and demand the return of the opals, or let him get away with them, Michael had not decided, when Charley’s hand went to his pocket, and, as it closed over the package of opals, a smile of infantile satisfaction flitted across his face. That smile, criminal in its treachery, enraged Michael more than the deed itself. The candle Charley had been reading by guttered out. He stumbled about the room looking for another. After a while, as if he could not find one, he went back to his chair and settled into it. The room fell into darkness, lit only by the dim pane of the window by which Michael was standing.
+Michael’s mind seethed with resentment and anger. The thing he had prayed for, that his brain had ached over, had been arranged. Rouminof would not be able to take Sophie away. But Michael was too good a Ridge man not to detest Charley’s breach of the good faith of the Ridge. Charley had been accepted by men of the Ridge as one of themselves﻿—at least, Michael believed he had.
+George, Watty, the Crosses, and most of the other men would have confessed to reservations where Charley Heathfield was concerned. But as long as he had lived as a mate among them, they had been mates to him. Michael did not want Rouminof to have his stones if having them meant taking Sophie away, but he did not want him to lose them. He could not allow Charley to get away with them, with that smile of infantile satisfaction. If the men knew what he had done there would be little of that smile left on his face when they had finished with him. Their methods of dealing with rats were short and severe. And although he deserved all he got from them, Michael was not able to decide to hand Charley over to the justice of the men of the Ridge.
+
+===Chinese===
+
+他怀疑查利原本就压根没打算去沃里亚。他明白了：查利这一跑，卷走的不光有保罗的欧珀，还有那张五镑票子——他叫迈克尔、迈克尔出面从瓦蒂·弗罗斯特那儿支来的。这事会带来什么，他也渐渐看得清清楚楚——查利带着保罗的欧珀跑掉，保罗就带不走苏菲了。…
+近旁一丛灌木的枝上，一只白尾鸟哀哀地叫：“俏丽的小东西！俏丽的小东西！”迈克尔记起鲁米诺夫太太下葬那天，它也是这样叫。
+是进屋去，告诉查利他全知道了，逼他交出欧珀；还是任他卷了走——迈克尔还没拿定主意；这时，查利的手伸进口袋，往那包欧珀上一扣，脸上一抹孩子气的满足溜了过去。那一抹笑，背叛得那样罪，比偷窃本身更激怒了迈克尔。查利读书的那支蜡头烧尽，灭了。他在屋里跌跌撞撞另找蜡烛。找了一阵，像是没有，又回到椅子里坐下。屋子沉进黑暗，只剩迈克尔倚着的那扇窗透进来一点微光。
+迈克尔的心头翻煮着怨愤与怒火。他求过的、把他脑子都磨疼的事，居然这样成了。鲁米诺夫带不走苏菲了。可迈克尔到底是地道的里奇人：查利毁弃里奇的信义，叫他深恶。查利已被里奇人认作自己人——至少迈克尔信是。乔治、瓦蒂、克罗斯家和多数别的人，若被追问，都会认账：对查利·希思菲尔德存着保留；可只要他以伙计的身份在他们中间过活，他们便以伙计待他。迈克尔不愿鲁米诺夫拿回石头——若拿回意味着带走苏菲；可他也不愿他丢掉石头。他不能容查利揣着它们跑掉，脸上挂着一抹孩子气的满足。这事若让大伙儿知道了，等他们收拾完，他那张脸上就剩不下多少笑了。他们对矿耗子的办法，简短而狠。他罪有应得——这不错；可迈克尔下不了决心，把查利交到里奇人的公道手里。
+
+===Original===
+
+As he hesitated, wondering what to do, the sound of heavy, regular breathing came to him, and, looking through the window, he saw that Charley had done the last thing he intended to do﻿—he had fallen asleep in his chair.
+In a vivid, circling flash, Michael’s inspiration came to him. He went across to his hut, lighted a candle when he got indoors, and took the black pannikin he kept odd pieces of opal in, from the top of a bookshelf. There was nothing of any great value in the pannikin﻿—a few pieces of coloured potch which would have made a packet for an opal-buyer when he came along, and a rather good piece of stone in the rough he had kept as a mascot for a number of years﻿—that was all. Michael turned them over. He went to the corner shelf and returned to the table with a cigarette box the same size as the one Rouminof had kept his opals in. Michael took a piece of soiled wadding from a drawer in the table, rolled the stones in it, and fitted them into the box. He wrapped the tin in a piece of newspaper and tied it with string. Then he blew out his candle and went out of doors again.
+He made his way carefully over the shingles to Charley’s hut. When he reached it, he leaned against the wall, listening to hear whether Charley was still asleep. The sound of heavy breathing came slowly and regularly. Michael went to the back of the hut. There was no door to it. He went in, and slowly approached the chair in which Charley was sleeping.
+He could never come to any clear understanding with himself as to how he had done what he did. He knew only a sick fear possessed him that Charley would wake and find him, Michael, barefooted, like a thief in his house. But he was not a thief, he assured himself. It was not thieving to take from a thief.
+Charley stirred uneasily. His arm went out; in the dim light Michael saw it go over the pocket which held the packet of opal; his hand clutch at it unconsciously. Sweating with fear and the nervous tension he was under, Michael remained standing in the darkness. He waited, wondering whether he would throw off Charley’s hand and snatch the opal, or whether he would stand till morning, hesitating, and wondering what to do, and Charley would wake at last and find him there. He had decided to wrench Charley’s arm from the pocket, when Charley himself flung it out with a sudden restless movement.
+
+===Chinese===
+
+他正踌躇着不知怎么办，一阵沉厚的、匀净的鼾息传了过来；他从窗口望进去：查利把他打算做的最后一件事也做完了——他在椅子里睡着了。
+一道又亮又旋转的闪光，灵感落到了迈克尔头上。他回到自己屋里，进门点起蜡烛，从书架顶上取下那只装零碎欧珀的小黑铁罐。罐里没有值大钱的东西——几块带矿彩的母岩，收购商来了能打成一包；还有一块相当好的粗料，他当吉祥物留了多年——就这些。迈克尔把它们翻检了一遍。他走到墙角架子前，拿回来一只香烟铁罐，同鲁米诺夫装欧珀那只一般大小。迈克尔从桌子抽屉里取出一块用旧了的软棉，把石头卷起，装进罐里。他用报纸把铁罐包上，拿绳捆好。随后吹熄蜡烛，又出了门。
+他小心地踩着碎石走到查利屋前。到了墙根，他靠着听：查利还睡得沉吗？鼾息缓缓地、匀匀地传来。迈克尔绕到屋后。后头没有门。他进去，慢慢挨近查利睡着的那把椅子。
+他是怎么把事情做完的，他后来始终没能同自己说清。他只记得当时一股病态的怕攥着他：查利会醒，会发现他迈克尔赤着脚、像个贼似的站在他屋里。可他不是贼，他给自己断言。从贼手里拿回来，不算偷。
+查利不安生地动了动。一条胳膊伸了出去；微光里，迈克尔看见它搭上了揣着欧珀的口袋；那只手在睡梦里无意识地抓住了它。迈克尔出了一身汗——怕的汗，加上神经绷出来的汗——在黑暗里立着。他等着，不知自己是该掰开查利的手、把欧珀夺过来，还是就这样立到天亮，犹犹豫豫、不知如何是好，直到查利终于醒来、发现他站在这儿。他刚拿定主意要拧开那条胳膊，查利自己一个翻身，猛地把它甩了出去。
+
+===Original===
+
+In an instant, almost mechanically, Michael’s hand went to the pocket. He lifted the packet there and put his own in its place.
+The blood was booming in his ears when he turned to the door. A sense of triumph unnerved him more than the execution of his inspiration. Charley muttered and called out in his sleep as Michael passed through the doorway.
+Then the stars were over him. Michael drew a deep breath of the night air and crossed to his own hut, the package of opal under his coat. Just as he was entering he drew back, vaguely alarmed. A movement light as thistledown seemed to have caught his ear. He thought he had detected a faint shifting of the shingle nearby. He glanced about with quick apprehension, went back to Charley’s hut, listened, and looked around; but Charley was still sleeping. Michael walked back to his own hut. There was no sight or sound of a living thing in the wan, misty moonlight of the dawn, except the whitetail which was still crying from a wilga near Charley’s hut.
+The package under his coat felt very heavy and alive when he returned to his own hut. Michael was disturbed by that faint sound he had heard, or thought he had heard. He persuaded himself he had imagined it, that in the overwrought state of his sensibilities the sound of his own breath, and his step on the stones, had surprised and alarmed him. The tin of opals burned against his body, seeming to scar the skin where it pressed. Michael sickened at the thought of how what he had done might look to anyone who had seen him. But he put the thought from him. It was absurd. He had looked; there was no one about﻿—nothing. He was allowing his mind to play tricks with him. The success of what he had done made him seem like a thief. But he was not a thief. The stones were Rouminof’s. He had taken them from Charley for him, and he would not even look at them. He would keep them for Paul.
+If Charley got away without discovering the change of the packets, as he probably would, in the early morning and in his excitement to catch the coach, he would be considered the thief. Rouminof would accuse him; Charley would know his own guilt. He would not dare to confess what he had done, even when he found that his package of opal had been changed. He would not know when it had been changed. He would not know whether it had been changed, perhaps, before he took it from Rouminof.
+
+===Chinese===
+
+说时迟，迈克尔的手几乎是机械地探进了口袋。他拎出那包，把自己那包塞了进去。
+转身朝门口走时，血在他耳朵里轰鸣。一种得胜之感，比刚才那场灵感的执行，更抽空了他的力气。迈克尔穿过门洞时，查利在睡梦里咕哝、喊叫。
+随后星星又在他头顶了。迈克尔深深吸了一口夜气，回到自己屋里，那包欧珀揣在外衣底下。正进门，他猛地缩回，莫名地心惊。一阵轻得像蒲公英绒毛的动静，仿佛擦过他的耳朵。他觉得自己察觉到近旁碎石极轻地一响。他惊疑地四下扫了一眼，又折回查利屋前，听了听，看了看；查利还睡着。迈克尔走回自己屋里。黎明惨淡带雾的月光下，没有一个活物的影、一声活物的响，只有那只白尾鸟，还在查利屋旁一棵威尔加树（wilga）上哀叫。
+回到自己屋里，外衣底下那包东西沉甸甸的，像活的。迈克尔叫他听见、或自以为听见的那声轻响搅得心神不定。他说服自己是幻听：神经绷过了头，自己的呼吸、自己的脚步落在石头上，就把他惊了、吓了。那罐欧珀贴着身子发烫，像要把抵着的皮肤烙出印。一想到自己方才的作为落在旁人眼里会是什么样，迈克尔就发呕。可他把这念头推开。荒唐。他望过了；四下没人——什么也没有。他这是纵容自己的心变戏法。事情办成了，倒显得他自己像贼。可他不是贼。石头是鲁米诺夫的。他替他从查利手里拿了回来，连看都不会看一眼。他要替保罗存着。
+查利若没察觉两包对换——多半不会，清早手忙脚乱赶班车——那跑掉的贼，名头就落在查利头上。鲁米诺夫会告他；查利自己心里有鬼。等他发现那包欧珀换了，他也不敢声张自己干的事。他不会知道几时换的。说不定，他连是不是从鲁米诺夫身上拿的时候就换了，都不知道。
+
+===Original===
+
+Charley might recognise the stones in that packet he had done up, Michael realised; but he did not think so. Charley was not much of a judge of opal. Michael did not think he would remember the few scraps of sun-flash they had come on together, and Charley had never seen the mascot he had put into the packet, with a remnant of feeling for the memory of their working days together.
+Michael did not light the candle when he went into his hut again. He threw himself down on the bed in his clothes; he knew that he would not sleep as he lay there. His brain burned and whirled, turning over the happenings of the night and their consequences, likely and unlikely. The package of opal lay heavy in his pocket. He took it out and dropped it into a box of books at the end of the room.
+He did not like what he had done, and yet he was glad he had done it. When he could see more clearly, he was glad, too, that he had grasped this opportunity to control circumstances. A reader and dreamer all his days, he had begun to be doubtful of his own capacity for action. He could think and plan, but he doubted whether he had strength of will to carry out purposes he had dreamed a long time over. He was pleased, in an odd, fierce way, that he had been able to do what he thought should be done.
+“But I don’t want them.﻿ ﻿… I don’t want the cursed stones,” he argued with himself. “I’ll give them to him﻿—to Paul, as soon as I know what ought to be done about Sophie. She’s not old enough to go yet﻿—to know her own mind﻿—what she wants to do. When she’s older she can decide for herself. That’s what her mother meant. She didn’t mean for always﻿ ﻿… only while she’s a little girl. By and by, when she’s a woman, Sophie can decide for herself. Now, she’s got to stay here﻿ ﻿… that’s what I promised.”
+“And Charley,” he brooded. “He deserves all that’s coming to him﻿ ﻿… but I couldn’t give him away. The boys would half kill him if they got their hands on to him. When will he find out? In the train, perhaps﻿—or not till he gets to Sydney.﻿ ﻿… He’ll have my fiver, and the stones to go on with﻿—though they won’t bring much. Still, they’ll do to go on with.﻿ ﻿… Paul’ll be a raving lunatic when he knows﻿ ﻿… but he can’t go﻿—he can’t take Sophie away.”
+
+===Chinese===
+
+查利兴许认得出他包过的那些石头，迈克尔想；可他不认为。查利算不得鉴定欧珀的行家。他们俩一起撞见的那几片带日光闪的小料，迈克尔料他记不住；至于他塞进包里的那块吉祥石，查利更是从没见过——塞的时候，还带着一点对他们合伙岁月的念旧。
+迈克尔再进屋时，没有点蜡烛。他和衣往床上一倒；他知道这样躺着也睡不着。脑子烧着、旋着，把这一夜的事翻来覆去，把它们或近或远的后果翻来覆去。那包欧珀在口袋里沉甸甸的。他掏出来，丢进屋脚那箱书里。
+他不喜欢自己干下的事，可又庆幸干了。等看得更清了，他还庆幸自己抓住这个机会，把局面攥在了手里。他读了半辈子书、做了半辈子梦，早开始疑心自己没有行动的本事。他会想、会谋划；可一个盘算了很久的目的，他有没有意志的力气去兑现，他疑心。如今他办成了他认为该办的事，心里有一种古怪的、凶狠的痛快。
+“可我不要它们。……我不要这些倒霉石头，”他同自己争辩。“我会还给他的——还给保罗，等我把苏菲的事该拿的主意拿定。她还小，还不到走的年纪——还认不清自己的心思——认不清自己要什么。等她大了，她自己能定。她母亲就是这个意思。她不是要拦到永远……只在她还是小姑娘的时候。往后，等她成了女人，苏菲自己定。现在，她得留下……这是我答应了的。”
+“再说查利，”他又琢磨。“他落什么都是活该……可我不能把他交出去。小伙子们逮住他，不把他打个半死。他几时会发现呢？兴许在火车上——兴许到了悉尼才发现。……他手里还有我那张五镑，还有那包石头顶着——虽说卖不了几个钱，总够他撑一阵。……保罗知道了，准得疯。……可他走不成了——带不走苏菲了。”
+
+===Original===
+
+His brain surged over and over every phrase: his state of mind since he had seen Charley and Paul on the road together; every argument he had used with himself. He could not get away from the double sense of disquiet and satisfaction.
+An hour or two later he heard Charley moving about, then rush off down the track, sending the loose stones flying under his feet as he ran to catch the coach.
+
+===Chinese===
+
+脑子里，那一夜的心境、他对用过的每一条道理，一句句翻涌了又翻涌。他挣不脱那股又不安、又痛快的双重滋味。
+一两个钟头后，他听见查利起身走动，随后一阵风似的冲下小径，一路跑着赶班车，把松石子踢得四下乱飞。
+
+### V / 五
+===Original===
+
+Watty was winding dirt, standing by the windlass on the top of the dump over his and his mates’ mine, when he saw Paul coming along the track from the New Town. Paul was breaking into a run at every few yards, and calling out. Watty threw the mullock from his hide bucket as it came up, and lowered it again. He wound up another bucket. The creak of the windlass, and the fall of the stone and earth as he threw them over the dump, drowned the sound of Rouminof’s voice. As he came nearer, Watty saw that he was gibbering with rage, and crying like a child.
+While he was still some distance away, Watty heard him sobbing and calling out.
+He stopped work to listen as Paul came to the foot of Michael’s dump. Ted Cross, who was winding dirt on the top of Crosses’ mine, stopped to listen too. Old Olsen got up from where he lay noodling on Jun’s and Paul’s claim, and went across to Paul. Snowshoes, stretched across the slope near where Watty was standing, lifted his head, his turning of earth with a little blunt stick arrested for the moment.
+“They’ve took me stones!﻿ ﻿… Took me stones!” Watty heard Paul cry to Bill Olsen. And as he climbed the slope of Michael’s dump he went on crying: “Took me stones! Took me stones! Charley and Jun! Gone by the coach! Michael!﻿ ﻿… They’ve gone by the coach and took me stones!”
+Over and over again he said the same thing in an incoherent wail and howl. He went down the shaft of Michael’s mine, and Ted Cross came across from his dump to Watty.
+“Hear what he says, Watty?” he asked.
+“Yes,” Watty replied.
+“It gets y’r wind﻿—”
+“If it’s true,” Watty ventured slowly.
+“Seems to me it’s true all right,” Ted said. “Charley took him home last night. I went along with them as far as the turnoff. Paul was a bit on﻿ ﻿… and Archie asked me to keep an eye on him.﻿ ﻿… I was a bit on meself, too﻿ ﻿… but Charley came along with us﻿—so I thought he’d be all right.﻿ ﻿… Charley went off by the coach this morning.﻿ ﻿… Bill Olsen told me.﻿ ﻿… And Michael was reck’ning on him goin’ to Warria today, I know.”
+“That’s right!”
+“It’ll be hard on Michael!”
+Watty’s gesture, upward jerk of his chin, and gusty breath, denoted his agreement on that score.
+Ted went back to his own claim, and Watty slid down the rope with his next bucket to give his mates the news.
+
+===Chinese===
+
+瓦蒂正站在他和伙计们矿上废石堆顶的绞盘旁绞矿土，一眼望见保罗从新镇那头顺小径过来。保罗走不上几码就撒腿跑一段，一路喊。瓦蒂把皮桶绞上来倒掉废渣，又放下去；再绞上一桶。绞盘的吱呀声、石块泥土掀下废石堆的哗啦声，把鲁米诺夫的喊声全淹了。近了，瓦蒂才看清：他气得直哆嗦，又像个孩子似的哭。
+隔着一截路，瓦蒂就听见他又抽噎又喊。
+保罗走到迈克尔废石堆脚下，瓦蒂停了工听。特德·克罗斯——正绞着克罗斯家矿上的土——也停下听。老奥尔森从琼同保罗的矿地上趴着捡矿的地方爬起来，朝保罗走过去。雪鞋摊在瓦蒂近旁的坡上，抬起头，手里那根小钝棍翻土的动作停住了。
+“他们拿了我的石头！……拿了我的石头！”瓦蒂听见保罗同比尔·奥尔森哭喊。他爬着迈克尔废石堆的坡，一路哭喊：“拿了我的石头！拿了我的石头！查利和琼！坐班车跑了！迈克尔！……他们坐班车跑了，拿了我的石头！”
+同样这几句，他颠三倒四、嚎啕着说了一遍又一遍。他下到迈克尔的矿井里去了；特德·克罗斯从自家废石堆过来，到瓦蒂这边。
+“听见他说什么了吗，瓦蒂？”他问。
+“听见了。”瓦蒂答。
+“这口气堵得慌——”
+“要是真的。”瓦蒂慢慢地说。
+“我看假不了，”特德说。“昨晚是查利送他回家的。我陪他们走到岔口。保罗有点儿上头……阿奇又托我盯着他。……我自己也上了几分……可查利同我们一路——我想就该没事了。……查利今早坐班车走了。……比尔·奥尔森告诉我的。……再说迈克尔本打着他今天去沃里亚，我知道。”
+“可不！”
+“迈克尔可要难受了！”
+瓦蒂下巴一扬、长出一口气，表示在这一条上，他同意。
+特德回自己矿地去了；瓦蒂带着下一只桶溜下井绳，把这消息送给井下的伙计。
+
+===Original===
+
+It was nearly time to knock off for the midday meal, and before long men from all the claims were standing in groups hearing the story from Rouminof himself, or talking it over together.
+Michael had come up from his mine soon after Paul had gone down to him. The men had seen him go off down the track to the New Town, his head bent. They thought they knew why. Michael would feel his mate’s dishonour as though it were his own. He would not be able to believe that what Paul said was true. He would want to know from Peter Newton himself if it was a fact that Charley had gone out on the coach with Jun and two girls who had been at the hotel.
+Women were scarce on the opal fields, and the two girls who had come a week before to help Mrs. Newton with the work of the hotel had been having the time of their lives. Charley, Jun Johnson, and two or three other men, had been shouting drinks for them from the time of their arrival, and Mrs. Newton had made up her mind to send the girls back to town by the next coach. Jun had appropriated the younger of the two, a bright-eyed girl, and the elder, a full-bosomed, florid woman with straw-coloured hair, had, as the boys said, “taken a fancy to Charley.”
+Paul had already told his story once or twice when Cash Wilson, George, and Watty, went across to where he was standing, with half a dozen of the men about him. They were listening gravely and smoking over Paul’s recital. There had been ratting epidemics on the Ridge; but robbery of a mate by a mate had never occurred before. It struck at the fundamental principle of their life in common. There was no mistaking the grave, rather than indignant view men of the Ridge took of what Charley had done. The Ridge code affirmed simply that “a mate stands by a mate.” The men say: “You can’t go back on a mate.” By those two recognitions they had run their settlement. Far from all the ordinary institutions of law and order, they had lived and worked together without need of them, by appreciation of their relationship to each other as mates and as a fraternity of mates. No one, who had lived under and seemed to accept the principle of mateship, had ever before done as Charley had done.
+“But Charley Heathfield was never one of us really,” Ted Cross said. “He was always an outsider.”
+“That’s right, Ted,” George Woods replied. “We only stuck him on Michael’s account.”
+
+===Chinese===
+
+快到中午收工的时候了；不多久，各处矿地的人都三三两两站着，听鲁米诺夫本人讲这件事，或凑在一起议论。
+保罗下井不久，迈克尔就从矿里上来了。人们看见他低着头，顺小径下新镇去了。他们自以为知道为什么。伙计的耻辱，迈克尔会当成自己的。他不会相信保罗说的是真的。查利是不是真的同琼还有酒店里那两个姑娘一道坐班车走了，他要亲耳从彼得·牛顿嘴里问实。
+欧珀矿场上女人金贵；一星期前那两个来给牛顿太太帮工的姑娘，这几天享尽了福。打她们到，查利、琼·约翰逊和两三条汉子就轮着请她们喝；牛顿太太已拿定主意，下一班班车就把两个姑娘打发回城里去。琼占了小的那个——一个眼睛发亮的姑娘；大的那个——胸脯丰满、面色红润、一头麦黄色头发——用小伙子们的话说，“瞧上查利了”。
+卡什·威尔逊、乔治同瓦蒂过去时，保罗已把故事讲过一两遍；他站着，四周围了六七条汉子，都沉着脸听，抽着烟。里奇闹过矿耗子；可伙计偷伙计，开天辟地头一遭。这一刀，砍在他们共同生活的根本原则上。里奇人对查利这桩作为的观感，错不了：与其说是愤慨，不如说是凝重。里奇信条说得简单：“伙计护伙计。”汉子们说：“伙计，你背弃不得。”凭这两条认持，他们经营着这个定居点。远离寻常的法治与秩序，他们靠着对彼此这层伙计关系、这伙计兄弟会的体认，共同生活、共同劳作，不需要那些。而一个在伙计义气底下过活、看起来也认这份义气的人，从前谁也没干过查利干的这种事。
+“可查利·希思菲尔德本来就从来不是咱们一路人，”特德·克罗斯说。“他一向是个外路货。”
+“不假，特德，”乔治·伍兹应道。“咱们容他，全看迈克尔的面上。”
+
+===Original===
+
+Paul told George, Watty, and Cash the story he had been going over all the morning﻿—how he had gone home with Charley, how he remembered going along the road with him, and then how he had wakened on the floor of his own hut in the morning. Sophie was there. She was singing. He had thought it was her mother. He had called her﻿ ﻿… but Sophie had come to him. And she had abused him. She had called him “a dirty, fat pig,” and told him to get out of the way because she wanted to sweep the floor.
+He sobbed uncontrollably. The men sympathised with him. They knew the loss of opal came harder on Rouminof than it would have on the rest of them, because he was so mad about the stuff. They condoned the abandonment of his grief as natural enough in a foreigner, too; but after a while it irked them.
+“Take a pull at y’rself, Rummy, can’t you?” George Woods said irritably. “What did Michael say?”
+“Michael?” Paul looked at him, his eyes streaming.
+George nodded.
+“He did not say,” Paul replied. “He threw down his pick. He would not work any more﻿ ﻿… and then he went down to Newton’s to ask about Charley.”
+Two or three of the men exchanged glances. That was the way they had expected Michael to take the news. He would not have believed Paul’s story at first. They did not see Michael again that day. In the evening Peter Newton told them how Michael had come to him, asking if it was true Charley had gone on the coach with Jun Johnson and the girls. Peter told Michael, he said, that Charley had gone on the coach, and that he thought Rouminof’s story looked black against Charley.
+“Michael didn’t say much,” Peter explained, “but I don’t think he could help seeing what I said was true﻿—however much he didn’t want to.”
+Everybody knew Michael believed in Charley Heathfield. He had thought the worst that could be said of Charley was that he was a good-natured, rather shiftless fellow. All the men had responded to an odd attractive faculty Charley exercised occasionally. He had played it like a woman for Michael, and Michael had taken him on as a mate and worked with him when no one else would. And now, the men guessed, that Michael, who had done more than any of them to make the life of the Ridge what it was, would feel more deeply and bitterly than any of them that Charley had gone back on him and on what the Ridge stood for.
+
+===Chinese===
+
+保罗给乔治、瓦蒂和卡什，又讲了一遍他一上午翻来覆去讲的那套——他怎么同查利一路回家，怎么记得同他走在路上，又怎么清早在自己屋的地上醒来。苏菲在，正唱着歌。他还当是她母亲。他喊她……来的却是苏菲。她还骂了他，骂他“一头脏肥猪”，叫他让开，她要扫地。
+他抽噎得收不住。汉子们同情他。他们知道，丢了欧珀，落在鲁米诺夫身上，比落在他们谁身上都重，因为他迷这东西迷得疯。他们原也有他那点撒手不管的悲恸，算外国人使性子，情有可原；可时间一长，就叫他聒噪得心烦。
+“收一收你自己吧，‘酒鬼’，行不行？”乔治·伍兹没好气地说。“迈克尔怎么说？”
+“迈克尔？”保罗望着他，眼泪汪汪。
+乔治点头。
+“他什么也没说，”保罗答。“他把镐一撂。活也不干了……然后他就下牛顿家打听查利去了。”
+几条汉子交换了一下眼色。迈克尔是这个反应，他们早料到了。起初他不会信保罗的话。那天他们没再见到迈克尔。晚上，彼得·牛顿告诉他们：迈克尔来找过他，问查利是不是真同琼·约翰逊和那两个姑娘一道坐班车走了。彼得说，他告诉迈克尔：查利坐班车走了；鲁米诺夫这一状，他看对查利很黑。
+“迈克尔没多说什么，”彼得解释，“可我说的是实情，由不得他看不出——不管他多不愿意。”
+谁都知道，迈克尔信查利·希思菲尔德。他原以为查利顶多落人一句“好脾气、没算计”。查利偶尔放出一股奇异的讨喜劲儿，汉子们个个受过用。他对迈克尔，把这一手使得像个女人；迈克尔便收他做了伙计，在谁也不肯同他合伙的时候同他干。如今，汉子们猜想，这个把里奇生活造成今天这般、出力比谁都多的人，对查利背弃他、背弃里奇所代表的一切，会比他们谁都感得更深、更苦。
+
+===Original===
+
+All they imagined Michael was suffering in the grief and bitterness of spirit which come of misplaced faith, he was suffering. But they could not imagine the other considerations which had overshadowed grief and bitterness, the realisation that Sophie’s life had been saved from what looked like early wreckage, and the consciousness that the consequences of what Charley had done, had fallen, not on Charley, but on himself. Michael had lived like a child, with an open heart at the disposal of his mates always; and the sense of Charley’s guilt descending on him, had created a subtle ostracism, a remote alienation from them.
+He could not go to Newton’s in the evening and talk things over with the men as he ordinarily would have. He wandered over the dumps of deserted rushes at the Old Town, his eyes on the ground or on the distant horizons. He could still only believe he had done the best thing possible under the circumstances. If he had let Charlie go away with the stones, Sophie would have been saved, but Paul would have lost his stones. As it was, Sophie was saved, and Paul had not lost his stones. And Michael could not have given Charley away. Charley had been his mate; they had worked together. The men might suspect, but they could not convict him of being what he was unless they knew what Michael knew. Charley had played on the affection, the simplicity of Michael’s belief in him. He had used them, but Michael had still a lingering tenderness and sympathy for him. It was that which had made him put the one decent piece of opal he possessed into the parcel he had made up for Charley to take instead of Paul’s stones. It was the first piece of good stuff he had found on the Ridge, and he had kept it as a mascot﻿—something of a nest egg.
+Michael wondered at the fate which had sent him along the track just when Charley had taken Paul’s stones. He was perplexed and impatient of it. There would have been no complication, no conflict and turmoil if only he had gone along the track a little later, or a little earlier. But there was no altering what had happened. He had to bear the responsibility of it. He had to meet the men, encounter the eyes of his mates as he had never done before, with a reservation from them. If he could give the stones to Paul at once, Michael knew he would disembarass himself of any sense of guilt. But he could not do that.
+
+===Chinese===
+
+他们替迈克尔想见的那些苦——错付了信任才有的那种哀恸与辛酸——他一样不缺。可他们想不见另几重压过了哀恸与辛酸的心事：苏菲的一生，眼看要早早撞碎，如今被救下来了；还有那一层知觉：查利所为的后果，没有落在查利头上，落在了他自己头上。迈克尔活得像个孩子，一颗心永远向伙计们敞着；此刻，查利的罪压下来，在他心里造出了一种微妙的放逐，一种同他们的、远远的疏隔。
+晚上，他照旧不能去牛顿家同大伙儿议事。他在老镇那些废弃抢地场的废石堆间游荡，眼睛盯着地，或望着远远的地平线。他仍然只能相信：情势之下，他做的已是最好的。若任查利卷了石头走，苏菲保住了，保罗的石头却丢了。如今这样，苏菲保住了，保罗的石头也没丢。再说，迈克尔也不曾交得出查利。查利做过他的伙计；他们一同干过活。大伙儿可以疑，可不知道迈克尔知道的，就定不了他的罪。查利玩弄了迈克尔的感情、玩弄了他那份单纯的信任。他利用了它们；可迈克尔对他，至今还存着一缕温存与怜惜。正是它，叫迈克尔把自己仅有的那块像样的欧珀，塞进了他给查利顶替保罗石头的那一包。那是他在里奇找到的头一块好料，他留作吉祥物——也算一笔压箱底的家当。
+迈克尔纳罕命运：偏偏在查利拿保罗石头的当口，把他打发到那条小径上。他为此惶惑，为此烦躁。他只要晚走一步、或早走一步，哪来这些纠葛、这些冲突与煎熬。可事已如此，改不得了。他得扛起这份担。他得去见大伙儿，得迎着伙计们的眼睛——带着一桩瞒着他们的心事，这是从前没有过的。若能立刻把石头还给保罗，迈克尔知道，那身负罪之感便能卸下。可他做不到。
+
+===Original===
+
+He was afraid if Paul got possession of the opals again he would want to go away and take Sophie with him.
+Michael thought of taking Watty and George into his confidence, but to do so would necessitate explanations﻿—explanations which involved talking of the promise he had made Sophie’s mother and all that lay behind their relationship. He shrank from allowing even the sympathetic eyes of George and Watty to rest on what for him was wrapped in mystery and inexplicable reverence. Besides, they both had wives, and Watty was not permitted to know anything Mrs. Watty did not worm out of him sooner or later. Michael decided that if he could not keep his own confidence he could not expect anyone else to keep it. He must take the responsibility of what he had done, and of maintaining his position in respect to the opals until Sophie was older﻿—old enough to do as she wished with her life.
+As he walked, gazing ahead, a hut formed itself out of the distance before him, and then the dark shapes of bark huts huddled against the white cliff of dumps at the Three Mile, under a starry sky. A glow came from the interior of one or two of the houses. A chime of laughter, and shredded fragments of talking drifted along in the clear air. Michael felt strangely alone and outcast, hearing them and knowing that he could not respond to their invitation.
+In any one of those huts a place would be eagerly made for him if he went into it; eyes would lighten with a smile; warm, kindly greetings would go to his heart. But the talk would all be of the stealing of Rouminof’s opal, and of Charley and Jun, Michael knew. The people at the Three Mile would have seen the coach pass. They would be talking about it, about himself, and the girls who had driven away with Charley and Jun.
+Turning back, Michael walked again across the flat country towards the Ridge. He sat for a while on a log near the tank paddock. A drugging weariness permeated his body and brain, though his brain ticked ceaselessly. Now and again one or other of Rouminof’s opals flashed and scintillated before him in the darkness, or moved off in starry flight before his tired gaze. He was vaguely disturbed by the vision of them.
+When he rose and went back towards the town, his feet dragged wearily.
+
+===Chinese===
+
+他怕保罗一旦石头到手，又要走，又要带走苏菲。
+迈克尔想过把瓦蒂同乔治引为心腹；可那要解释——一解释，就得谈他对苏菲母亲许的诺，谈他们两人关系背后的一切。让乔治同瓦蒂那双再体谅不过的眼睛，落在他自己都觉得包裹着神秘与莫名的虔敬的东西上，他退缩了。再说，两人都有家室；瓦蒂太太迟早能从他嘴里套出的事，他一件也不许瓦蒂知道。迈克尔认定：连自己都守不住的机密，休想指望旁人守。他做的事，他担；在苏菲长大、大到能对自己的日子做主之前，他守着对这批欧珀的立场，也担。
+他走着，望着前方；远处的虚空里先凝出一间小屋，随后是三里矿区那面废石堆垒成的白崖下、挤作一团的树皮小屋的黑影，顶着满天星。一两间屋里透出光。一阵笑声、几缕碎语，在清夜里飘过来。听着它们、又知道自己应不了那份邀约，迈克尔感到奇异地孤单、被放逐。
+那些小屋，随便进哪一间，人家都会热切地给他腾地方；眼睛会亮起笑；温暖的问候会直落进他心里。可他知道，话头准是鲁米诺夫的欧珀被偷、查利和琼、还有同他们一道坐车跑掉的那两个姑娘。三里的人望得见班车驶过。他们正说这个，说他，说她们。
+迈克尔转身，又越过平坦的原野朝里奇走。他在蓄水塘围场近旁一根圆木上坐了一阵。一种麻醉似的倦透进他的身体和脑子，脑子却还在没完没了地走字。黑暗里，鲁米诺夫那些欧珀时不时有一块在他眼前闪亮、放光，或拖着星尾从他疲倦的眼前飞走。那幻影叫他隐隐不安。
+他起身回镇时，两只脚拖得沉重。
+
+===Original===
+
+There was a strange lightness at the back of his head, and he wondered whether he were walking in the fields of heaven, and smiled to think of that. At least one good thing would come of it all, he told himself over and over again﻿—Paul could not take Sophie away.
+The houses and stores of the New Town were all in darkness when he passed along the main street. Newton’s was closed. There were no lights in Rouminof’s or Charley’s huts as he went to his own door. Then a low cry caught his ear. He listened, and went to the back door of Charley’s hut. The cry rose again with shuddering gasps for breath. Michael stood in the doorway, listening. The sound came from the window. He went towards it, and found Potch lying there on the bunk with his face to the wall.
+He had not heard Michael enter, and lay moaning brokenly. Michael had not thought of Potch since the people at Newton’s told him that a few minutes, after the coach had gone Potch had come down to the hotel to cut wood and do odd jobs in the stable, as he usually did. Mrs. Newton said he stared at her, aghast, when she told him that his father had left on the coach. Then he had started off at a run, taking the shortcut across country to the Three Mile.
+Michael put out his hand. He could not endure that crying.
+“Potch!” he said.
+At the sound of his voice, Potch was silent. After a second he struggled to his feet, and stood facing Michael.
+“He’s gone, Michael!” he cried.
+“He might have taken you,” Michael said.
+“Taken me!” Potch’s exclamation did away with any idea Michael had that his son was grieving for Charley. “It wasn’t that I minded﻿—”
+Michael did not know what to say. Potch continued:
+“As soon as I knew, I went after him﻿—thought I’d catch up the coach at the Three Mile, and I did. I told him he’d have to come back﻿—or hand out that money. I saw you give it to him the other night and arrange about going to Warria.﻿ ﻿… Mr. Ventry pulled up. But *he*﻿ ﻿… set the horses going again. I tried to stop them, but the sandy bay let out a kick and they went on again.﻿ ﻿… The swine!”
+Michael had never imagined this stolid son of Charley’s could show such fire. He was trembling with rage and indignation. Michael rarely lost his temper, but the blood rushed to his head in response to Potch’s story. Restraint was second nature with him, though, and he waited until his own and Potch’s fury had ebbed.
+
+===Chinese===
+
+后脑勺那里，有一点古怪的轻飘；他疑心自己是不是正走在天国的田野上，想到这个，笑了。好歹有一桩好事会从这一切里出来，他一遍遍对自己说——保罗带不走苏菲了。
+他穿过大街时，新镇的住家铺子全黑着。牛顿家上了门。他走向自己家门时，鲁米诺夫同查利的小屋都没有灯。忽然，一声低低的哭喊进了他的耳朵。他立着听，然后走到查利小屋的后门口。哭声又起来了，夹着一阵阵地抽气。迈克尔立在门洞里听。声音在窗那头。他走过去，发现波奇趴在那边的铺板上，脸朝墙。
+他没听见迈克尔进来，还断断续续地哼着。自打牛顿家的人告诉他——班车开出去不过几分钟，波奇就照常到酒店劈柴、在马棚干零活——迈克尔就没想起过波奇。牛顿太太说，她告诉他他父亲坐班车走了，他瞪着她，吓傻了一样。随后他撒腿就跑，抄野地里的近道直奔三里。
+迈克尔伸出手。那哭声他受不了。
+“波奇！”他说。
+一听见他的嗓音，波奇静了。过了一秒，他挣扎着爬起来，立着面对迈克尔。
+“他走了，迈克尔！”他喊。
+“他本可以带上你的。”迈克尔说。
+“带上我！”波奇这一声，把迈克尔心里“儿子在哀悼查利”的念头扫了个干净。“我难受的不是这个——”
+迈克尔不知道说什么。波奇接着说：
+“我一知道，我就追去了——想着在三里能追上班车，也真追上了。我告诉他，他得回来——要不就把钱交出来。我瞧见你那晚给他钱了，还替他讲妥了去沃里亚的事。……文特里先生把车勒住了。可是*他*……又催马走。我想拦，那匹沙色马一脚踢开，车又走了。……畜生！”
+迈克尔从没想到，查利这个木讷的儿子能冒出这样的火。他气得、愤得直抖。迈克尔难得动火，可听着波奇的讲述，血也直往头上涌。不过克制是他的第二天性，他等着，等自己的和波奇的火都退了。
+
+===Original===
+
+Then he moved to leave the hut.
+“Come along,” he said.
+“Michael!”
+There was such breaking unbelief and joy in the cry. Michael turned and caught the boy’s expression.
+“You’re coming along with me, Potch,” he said.
+Potch still stood regarding him with a dazed expression of worshipful homage and gratitude. Michael put out his hand, and Potch clasped it.
+“You and me,” he said, “we both seem to be in the same boat, Potch.﻿ ﻿… Neither of us has got a mate. I’ll be wanting someone to work with now. We’d better be mates.”
+They went out of the hut together.
+
+===Chinese===
+
+随后他挪身要出屋。
+“跟我来。”他说。
+“迈克尔！”
+这一声里，有多少破碎的不敢信和欢喜。迈克尔回头，撞上了这孩子的神情。
+“你跟我一起来，波奇。”他说。
+波奇还立在那儿，用一种痴迷的、膜拜的、感激的神情望着他。迈克尔伸出手，波奇一把攥住。
+“你和我，”他说，“咱们俩看去是一条船上的人了，波奇。……俩人都没了伙计。往后我要人搭伙干活。咱们就做伙计吧。”
+两人一同走出了小屋。
+
+### VI / 六
+===Original===
+
+Michael and Potch were at work next morning as soon as the first cuckoos were calling. Michael had been at the windlass for an hour or thereabouts, when Watty Frost, who was going along to his claim with Pony-Fence Inglewood and Bully Bryant, saw Michael on the top of his dump, tossing mullock.
+“Who’s Michael working with?” he asked.
+Pony-Fence and Bully Bryant considered, and shook their heads, smoking thoughtfully.
+Snowshoes, where he lay sprawled across the slope of Crosses’ dump, glanced up at them, and the nickering wisp of a smile went through his bright eyes. The three were standing at the foot of the dump before separating.
+“Who’s Michael got with him?” Pony-Fence inquired, looking at Snowshoes.
+But the old man had turned his eyes back to the dump and was raking the earth with his stick again, as if he had not heard what was said. No one was deafer than Snowshoes when he did not want to hear.
+Watty watched Michael as he bent over the windlass, his lean, slight figure cut against the clear azure of the morning sky.
+“It’s to be hoped he’s got a decent mate this time﻿—that’s all,” he said.
+Pony-Fence and Bully were going off to their own claim when Potch came up on the rope and stood by the windlass while Michael went down into the mine.
+“Well!” Watty gasped, “if that don’t beat cockfighting!”
+Bully swore sympathetically, and watched Potch set to work. The three watched him winding and throwing mullock from the hide buckets over the dump with the jerky energy of a new chum, although Potch had done odd jobs on the mines for a good many years. He had often taken his father’s turn of winding dirt, and had managed to keep himself by doing all manner of scavenging in the township since he was quite a little chap, but no one had taken him on as a mate till now. He was a big fellow, too, Potch, seventeen or eighteen; and as they looked at him Watty and Pony-Fence realised it was time someone gave Potch a chance on the mines, although after the way his father had behaved Michael was about the last person who might have been expected to give him that chance﻿—much less take him on as mate.
+
+===Chinese===
+
+第二天早晨，头一声杜鹃刚啼，迈克尔同波奇就上了工。迈克尔在绞盘前干了一个钟头上下，瓦蒂·弗罗斯特——正同马栏·英格尔伍德和布利·布莱恩特往自家矿地去——望见迈克尔在废石堆顶上掀废渣。
+“迈克尔同谁搭伙呢？”他问。
+马栏同比利·布莱恩特想了想，摇摇头，若有所思地抽着烟。
+雪鞋摊在克罗斯家废石堆的坡上，抬眼扫了他们一下，那点笑意的细丝从明亮的眼睛里一掠而过。三人正立在废石堆脚下，还没分头。
+“迈克尔带了谁？”马栏问，望着雪鞋。
+可老人已把眼睛转回废石堆，又拿小棍扒土，像什么都没听见。不想听的雪鞋，天底下没有比他更聋的。
+瓦蒂望着迈克尔俯在绞盘上，瘦削的身影衬在清晨纯蓝的天上。
+“但愿这回他捞着个体面伙计——就这一句。”他说。
+马栏同比利刚要往自家矿地走，波奇顺井绳上来了，立在绞盘边，迈克尔下了井。
+“嚯！”瓦蒂倒抽一口气，“这可真开了眼了！”
+布利同情地骂了一句，看波奇开工。三人看着他绞土、掀废渣——那股子一阵一阵的猛劲，活像个新雏儿，虽说波奇在矿上打零工已有好些年。他常替父亲绞土；还从很小的时候起，就靠在镇上拾荒拾杂养活自己；可直到今天，没人收他做伙计。他还是个大个子，波奇，十七八了。望着他，瓦蒂同马栏都觉出来了：早该有人给波奇一个矿上的机会——虽说按他老子那番行径，天底下最不像会给他这个机会的，就是迈克尔；更别说收他做伙计了。
+
+===Original===
+
+Like father, like son, was one of those superstitions Ridge folk had not quite got away from, and the men who saw Potch working on Michael’s mine wondered that, having been let down by the father as badly as Charley had let Michael down, Michael could still work with Potch, and give him the confidence a mate was entitled to. But there was no piece of quixotism they did not think Michael capable of. The very forlornness of Potch’s position on the Ridge, and because he would have to face out and live down the fact of being Charley Heathfield’s son, were recognised as most likely Michael’s reasons for taking Potch on to work with him.
+Watty and Pony-Fence appreciated Michael’s move and the point of view it indicated. They knew men of the Ridge would endorse it and take Potch on his merits. But being Charley’s son, Potch would have to prove those merits. They knew, too, that what Michael had done would help him to tide over the first days of shame and difficulty as nothing else could have, and it would start Potch on a better track in life than his father had ever given him.
+Bully had already gone off to his claim when Watty and Pony-Fence separated. Watty broke the news to his mates when he joined them underground.
+“Who do y’ think’s Michael’s new mate?” he asked.
+George Woods rested on his pick.
+Cash looked up from the corner where he was crouched working a streak of green-fired stone from the red floor and lower wall of the mine.
+“Potch!” Watty threw out as George and Cash waited for the information.
+George swept the sweat from his forehead with a broad, steady gesture. “He was bound to do something nobody else’d ’ve thought of, Michael!” he said.
+“That’s right,” Watty replied. “Pony-Fence and Bully Bryant were saying,” he went on, “he’s had a pretty hard time, Potch, and it was about up to somebody to give him a leg-up﻿ ﻿… some sort of a start in life. He may be all right﻿ ﻿… on the other hand, there may not be much to him.﻿ ﻿…”
+“That’s right!” Cash muttered, beginning to work again.
+“But I reck’n he’s all right, Potch.” George swung his pick again. His blows echoed in the mine as they shattered the hard stone he was working on.
+Watty crawled off through a drive he was gouging in.
+At midday Michael and Charley had always eaten their lunches in the shelter where George Woods, Watty, and Cash Wilson ate theirs and noodled their opal.
+
+===Chinese===
+
+有其父必有其子——里奇人还没全甩掉这种迷信；看着波奇在迈克尔矿上干活的汉子们都想不透：叫老子坑得这样惨，迈克尔居然还能同波奇一起干，还把一个伙计应得的信任给他。可迈克尔身上，没有什么侠举是他们想不到的。波奇在里奇处境那份孤零，加上他必须硬着头皮活下去、活洗掉“查利·希思菲尔德之子”这个名分——这两条，大伙儿都认定，正是迈克尔收波奇搭伙的缘由。
+瓦蒂同马栏都激赏迈克尔这一手，激赏它背后的那副心肠。他们知道，里奇人会认可，会凭波奇本人待他。可他是查利的儿子，那点好处，他得自己证出来。他们也知道，迈克尔做的这件事，会帮波奇渡过头几天的羞耻与难关——别的什么都顶不上——还会把他引上一条比他父亲给过的都好的路。
+瓦蒂同马栏分头时，布利早去了自家矿地。瓦蒂下到井下伙计们那儿，把新闻一放。
+“猜猜迈克尔的新伙计是谁？”他问。
+乔治·伍兹拄着镐歇住。
+卡什从他那角落抬头——他正蹲着，从矿底红土和下层矿壁上剥一线绿火石。
+“波奇！”乔治同卡什等着下文，瓦蒂扚了出来。
+乔治一个宽宽的、稳稳的手势抹去额上的汗。“迈克尔嘛，总要干一件谁都想不到的事！”他说。
+“可不。”瓦蒂应道。“马栏同比利·布莱恩特方才还说，”他接着讲，“波奇这孩子够苦的，早该有人拉他一把……给他个人生里的一个起头。他也许行……话又说回来，他兴许也没多少货。…”
+“就是这话！”卡什咕哝，重新开了工。
+“可我看他行，波奇。”乔治又抡起镐。镐头砸碎他手底下那面硬石，在矿里铮铮回响。
+瓦蒂顺他掘的巷道爬走了。
+中午，迈克尔同查利一向是在那座凉棚里吃午饭的——乔治·伍兹、瓦蒂同卡什·威尔逊也在那儿吃、在那儿捡欧珀。
+
+===Original===
+
+They wondered whether Michael would join them this day. He strolled over to the shelter with Potch beside him as Watty and Cash, with a billy of steaming tea on a stick between them, came from the open fire built round with stones, a few yards from the mine.
+“Potch and me’s mates,” Michael explained to George as he sat down and spread out his lunch, his smile whimsical and serene over the information. “But we’re lookin’ for a third to the company. I reck’n a lot of you chaps’ luck is working on three. It’s a lucky number, three, they say.”
+Potch sat down beside him on the outer edge of the shelter’s scrap of shade.
+“See you get one not afraid to do a bit of work, next time﻿—that’s all I say,” Watty growled.
+The blood oozed slowly over Potch’s heavy, quiet face. Nothing more was said of Charley, but the men who saw his face realised that Potch was not the insensible youth they had imagined.
+Michael had watched him when they were below ground, and was surprised at the way Potch set about his work. He had taken up his father’s gouging pick and spider as if he had been used to take them every day, and he had set to work where Charley had left off. All the morning he hewed at a face of honeycombed sandstone, his face tense with concentration of energy, the sweat glistening on it as though it were oiled under the light of a candle in his spider, stuck in the red earth above him. Michael himself swung his pick in leisurely fashion, crumbled dirt, and knocked off for a smoke now and then.
+“Easy does it, Potch,” he remarked, watching the boy’s steady slogging. “We’ve got no reason to bust ourselves in this mine.”
+At four o’clock they put their tools back against the wall and went above ground. Michael fell in with the Crosses, who were noodling two or three good-looking pieces of opal Archie had taken out during the afternoon, and Potch streaked away through the scrub in the direction of the Old Town.
+Michael wondered where he was going. There was a purposeful hunch about his shoulders as if he had a definite goal in view. Michael had intended asking his new mate to go down to the New Town and get the meat for their tea, but he went himself after he had yarned with Archie and Ted Cross for a while.
+When he returned to the hut, Potch was not there.
+
+===Chinese===
+
+他们正嘀咕迈克尔今天还来不来。他踱了过来，波奇跟在身边；瓦蒂同卡什正从矿边几码外那座石头围起的露火上过来，两人抬着棍上的一罐滚烫的茶。
+“波奇同我做伙计了，”迈克尔在乔治身边坐下、摊开午饭时解释道，报出这个消息时，笑意古怪而安详。“不过公司还想招第三股。我看你们好些人的运气都是三个人干出来的。三，他们说，是个吉利数。”
+波奇在凉棚那一小片荫的外沿，挨着他坐下。
+“下一回，好歹找个肯出点力气的——我就这一句。”瓦蒂咕哝。
+血慢慢漫上波奇那张沉重的、安静的脸。谁也没再提查利；可看见他脸色的人，都明白了：波奇不是他们想的那种没心没肺的小子。
+井下时，迈克尔就留意过他，暗暗惊奇他开工的路数。他拿起他父亲的掘镐和“蜘蛛”绞车，像天天拿惯了似的，就在查利撂下的地方接着干。一上午，他砍着一面蜂窝状的砂岩，脸绷得紧紧的，全是攒下的力气；汗在脸上发亮，像抹了油——映着头顶红土里插着的、他“蜘蛛”上那支烛光。迈克尔自己不紧不慢抡着镐、碎着土，时不时歇一口烟。
+“悠着点儿，波奇，”他望着这孩子稳稳的猛干，说。“这矿里咱们犯不着玩命。”
+四点钟，两人把家伙靠回壁上，升上地面。迈克尔凑到克罗斯家那边——他们正翻捡阿奇下午挖出的两三块像样的欧珀；波奇一头扎进灌丛，朝老镇方向飞跑去了。
+迈克尔纳罕他去哪儿。他肩上拱着一股奔目的地的劲儿，像眼前有个明确的去处。迈克尔本想差这位新伙计下新镇买晚饭的肉；同阿奇、特德·克罗斯聊了一阵，还是自己去了。
+回到小屋，波奇不在。
+
+===Original===
+
+Michael made a fire, unwrapped his steak, hung it on a hook over the fire, and spread out the pannikins, tin plates and knives and forks for his meal, putting a plate and pannikin for Potch. He was kneeling before the fire giving the steak a turn when Potch came in. Potch stood in the doorway, looking at Michael as doubtfully as a stray kitten which did not know whether it might enter.
+“That you, Potch?” Michael called.
+“Yes,” Potch said.
+Michael got up from the fire and carried the grilled steak on a plate to the table.
+“Well, you were nearly late for dinner,” he remarked, as he cut the steak in half and put a piece on the other plate for Potch. “You better come along and tuck in now﻿ ﻿… there’s a great old crowd down at Nancarrow’s this evening. First time for nearly a month he’s killed a beast, and everybody wants a bit of steak. Sam gave me this as a sort of treat; and it smells good.”
+Potch came into the kitchen and sat on the box Michael had drawn up to the table for him.
+“Been bringing in the goats for Sophie,” he jerked out, looking at Michael as if there were some need of explanation.
+“Oh, that was it, was it?” Michael replied, getting on with his meal. “Thought you’d flitted!”
+Potch met his smile with a shadowy one. A big, clumsy-looking fellow, with a dull, colourless face and dingy hair, he sat facing Michael, his eyes anxious, as though he would like to explain further, but was afraid to, or could not find words. His eyes were beautiful; but they were his father’s eyes, and Michael recoiled to qualms of misgiving, a faint distrust, as he looked in them.
+It was Ed Ventry, however, who gave Potch his first claim to the respect of men of the Ridge.
+“How’s that boy of Charley Heathfield’s?” was his first question when the coach came in from Budda, the following week.
+“All right,” Newton said. “Why?”
+“He was near killed,” Mr. Ventry replied. “Stopped us up at the Three Mile that morning I was taking Charley and Jun down. He was all for Charley stopping﻿ ﻿… getting off the coach or something. I didn’t get what it was all about﻿—money Charley’d got from Michael, I think. That’s the worst of bein’ a bit hard of hearin’﻿ ﻿… and bein’ battered about by that yaller-bay horse I bought at Warria couple of months ago.”
+“Potch tried to stop Charley getting away, did he?” Newton asked with interest.
+“He did,” Ed Ventry declared.
+
+===Chinese===
+
+迈克尔生了火，解开牛排，挂上火上的钩子，摆出小铁罐、铁盘和刀叉，也给波奇摆了一份盘和罐。他正跪在火前给牛排翻身，波奇进来了。他立在门口，望着迈克尔，像一只拿不准能不能进门的流浪小猫。
+“是你吗，波奇？”迈克尔唤。
+“是。”波奇说。
+迈克尔从火前起身，把烤好的牛排端盘放上桌。
+“呃，晚饭你差点儿迟到，”他说，一面把牛排切成两半，把一块放到波奇那盘里。“你这就过来吃吧……今晚南卡罗家那儿挤破头了。快一个月他头一回宰牲，人人都要一块牛排。萨姆把这块给我，算特别优待；闻着真香。”
+波奇进了厨房，坐上迈克尔替他拖到桌边的木箱。
+“替苏菲把羊赶回来了。”他硬梆梆挤出一句，望着迈克尔，像这事需要交代。
+“哦，是这么回事啊？”迈克尔应着，接着吃饭。“我还当你飞了呢！”
+波奇对着他的笑，回了一个影子似的笑。一个大个子、看着笨手笨脚的小伙子，一张发暗的没血色的脸，一头灰扑扑的头发，坐在迈克尔对面，眼睛里一包着急，像还想再解释，又不敢，或找不到话。他那双眼睛很美；可那是他父亲的眼睛。望着它们，迈克尔心里缩了一下，泛起一阵疑——一种淡淡的不放心。
+不过，真正给波奇挣来里奇人头一份敬重的，是埃德·文特里。
+“查利·希思菲尔德家那小子怎么样了？”第二个星期，班车从布达进来，他头一句就问这个。
+“挺好，”牛顿说。“怎么？”
+“他险些送了命，”文特里先生答。“就是那天早上，我拉着查利同琼下三里。他非要查利留下……下车还是怎么的。到底为什么我没听真——好像是迈克尔给过查利钱。耳朵背就这点糟……再叫我两三个月前在沃里亚买的那匹黄骝马折腾的。”
+“波奇拦过查利跑，是吗？”牛顿饶有兴味地问。
+“拦过，”埃德·文特里断言。
+
+===Original===
+
+“I pulled up, seein’ something was wrong﻿ ﻿… but what does that goddamned blighter Charley do but give a lurch and grab me reins. Scared four months’ growth out of the horses﻿—and away they went. I’d a colt I was breakin’ in on the offside﻿—and he landed Potch one﻿—kicked him right out, I thought. As soon as I could, I pulled up, but I see Potch making off across the plain, and he didn’t look like he was much hurt.﻿ ﻿… But it was a plucky thing he did, all right﻿ ﻿… and it’s the last time I’ll drive Charley Heathfield. I told him straight. I’d as soon kill a man as not for putting a hand on me reins, like he done﻿—on me own coach, too!”
+Snowshoes had drifted up to them as the coach stopped and Newton went out to it. He stood beside Peter Newton while Mr. Ventry talked, rolling tobacco. Snowshoes’ eyes glimmered from one to the other of them when Ed Ventry had given the reason for his inquiry.
+“Potch!” he murmured. “A little bit of potch!” And marched off down the road, a straight, stately white figure, on the bare track under the azure of the sky.
+
+===Chinese===
+
+“我把车勒住了，瞧着不对劲……可查利那狗娘养的，身子一歪，一把抢我的缰。把马吓得掉了四个月的膘——一溜烟就窜了。我套的还有一匹正调教的小驹，在辕外那侧……它给了波奇一家伙——把他整个人踢飞了，我当时想。等我把车勒住，只见波奇已经撒腿穿平原跑了，瞧着不碍大事。……可这孩子干的是一桩有种的事，没跑……查利·希思菲尔德，我再也不拉了。我把话撂给他了。谁再敢把手搭上我的缰绳，我杀了他都不多——何况在我自己的班车上！”
+班车停下、牛顿出门去时，雪鞋已经踱到他们跟前。埃德·文特里讲话时，他站在彼得·牛顿身边，搓着烟叶。听埃德·文特里说明来由，雪鞋的眼睛在两人之间闪了闪。
+“波奇！”他喃喃道。“一小块母岩！”说罢迈开步子顺大路走去——一个笔直、庄重的白色身影，走在蓝天底下的空路上。
+
+### VII / 七
+===Original===
+
+“Give y’ three,” Watty said.
+“Take ’em.” George Woods did not turn. He was carefully working round a brilliantly fired seam through black potch in the shin cracker he had been breaking through two or three days before.
+It was about lunch time, and Watty had crawled from his drive to the centre of the mine. Cash was still at work, crouched against a corner of the alley, a hundred yards or so from George; but he laid down his pick when he heard Watty’s voice, and went towards him.
+“Who d’you think Michael’s got as third man?”
+“Snowshoes?”
+“No.”
+“Old Bill Olsen?”
+Watty could not contain himself to the third guess.
+“Rum-Enough!” he said.
+“He would.” George chipped at the stone round his colour. “It was bound to be a lame dog, anyhow﻿—and it might as well’ve been Rummy as anybody.”
+“That’s right,” Cash conceded.
+“Bill Andrews told me,” Watty said. “They’ve just broke through on the other side of that drive I’m in.﻿ ﻿…”
+“It would be all right,” he went on, “if Paul’d work for Michael like he did for Jun. But is Michael the man to make him? Not by long chalks. Potch is turning out all right, the boys say.﻿ ﻿… Michael says he works like a chow﻿ ﻿… has to make him put in the peg﻿ ﻿… but they’ll both be havin’ Rum-Enough on their hands before long﻿—that’s a sure thing.”
+Watty’s, George’s, and Cash’s mine was one of the best worked and best planned on the fields.
+Watty and Cash inspected the streak George was working, and speculated as to what it would yield. George leaned his pick against the wall, eager, too, about the chances of what the thread of fire glittering in the black potch would lead to. But he was proud of the mine as well as the stone it had produced. It represented the first attempt to work a claim systematically on the Ridge. George himself had planned and prospected every inch of it; and before he went above ground for the midday meal, he glanced about it as usual, affirming his pride and satisfaction; but his eyes fell on the broken white stone about his pitch.
+“As soon as we get her out, I’ll shift that stuff,” he said.
+When they went up for their meal, Michael did not join Watty, George, and Cash as usual. He spread out his lunch and sat with Paul and Potch in the shade of some wilgas beside his own mine.
+
+===Chinese===
+
+“跟你磨三天嘴皮子。”瓦蒂说。
+“不卖。”乔治·伍兹头也不回。他正小心地剔着一线火彩——亮得晃眼，穿在黑母岩里，就在他这两三天一直在凿的那面页岩中。
+快到午饭时了。瓦蒂从自己的巷道爬到矿中间。卡什还在干，蜷在巷道一个角落，离乔治一百码上下；可一听见瓦蒂的嗓音，他撂下镐，朝他走过去。
+“猜猜迈克尔添的第三股是谁？”
+“雪鞋？”
+“不是。”
+“老比尔·奥尔森？”
+瓦蒂憋不到第三猜。
+“‘够醉’！”他说。
+“准是。”乔治凿着矿彩四围的石头。“横竖得是条瘸腿狗——是谁都一样，赶巧是‘酒鬼’罢了。”
+“就是这话。”卡什认了。
+“比尔·安德鲁斯（Bill Andrews）告诉我的，”瓦蒂说。“他们刚从我那条巷道那头打穿了。…”
+“倒也罢了，”他接着说，“只要保罗肯照他给琼干的那样给迈克尔干。可迈克尔是逼得动人的人吗？差得远。波奇如今出息了，小伙子们说。……迈克尔说他干得像头牲口……得逼着他才肯歇手……可早晚他们俩得把‘够醉’驮上背——这是笃定的。”
+瓦蒂、乔治同卡什这座矿，是矿场上开得最好、规划得最好的矿之一。
+瓦蒂同卡什验看乔治正剔的那线矿彩，估摸它能出什么。乔治把镐靠上壁，也对那线在黑母岩里闪光的火的去向起了热望。可他既为石头骄傲，也为这座矿骄傲。这是里奇上头一回有人按章法系统地开一座矿。每一寸都是乔治自己规划、自己探的。上井吃午饭前，他照例环视一遍，掂着自己的骄傲与满意；目光却落到他掌子头四围那堆砸下来的白石头上。
+“等把这条起了，我就把那堆玩意儿清走。”他说。
+他们上去吃饭时，迈克尔没有照往常那样凑到瓦蒂、乔治同卡什那边。他摊开午饭，同保罗和波奇坐在自己矿边几棵威尔加树的荫下。
+
+===Original===
+
+He knew that Rouminof would not be welcome in George and Watty’s shelter, and that Paul and Potch would bring a certain reserve to the discussions of Ridge affairs which took place there.
+Potch saw Michael’s eyes wander to where George was sitting yarning with his mates. He knew Michael would rather have been over there; and yet Michael seemed pleased to have got his own mine in working order again. He talked over ways of developing it with Paul, asking his opinion, and explaining why he believed the claim was good enough to stick to for a while longer, although very little valuable stone had come out of it. Potch wondered why his eyes rested on Paul with that faint smile of satisfaction.
+The Ridge discussed Michael and his new partnership backwards and forth, and back again. Michael knew that, and was as amused as the rest of the Ridge at the company he was keeping. Although he sat with his own mates at midday, he was as often as not with the crowd under Newton’s veranda in the evening, discussing and settling the affairs of the Ridge and of the universe. After a while he was more like his old self than he had been for a long time﻿—since Mrs. Rouminof’s death﻿—people said, when they saw him going about again with a quiet smile and whimsical twist to his mouth.
+The gossips had talked a good deal about Michael and Mrs. Rouminof, but neither she nor he had bothered their heads about the gossips.
+Michael and Mrs. Rouminof had often been seen standing and talking together when she was going home from the New Town with stores, or when Michael was coming in from his hut. He had usually walked back along the road with her, she for the most part, if it was in the evening, with no hat on; he smoking the stubby black pipe that was rarely out of his mouth. There was something in the way Mrs. Rouminof walked beside Michael, in the way her hair blew out in tiny strands curling in the wind and taking stray glints of light, in the way she smiled with a vague underlying sweetness when she looked at Michael; there was something in the way Michael slouched and smoked beside Mrs. Rouminof, too, which made their meeting look more than any mere ordinary talking and walking home together of two people. That was what Mrs. Watty Frost said.
+Mrs. Watty believed it was her duty in life to maintain the prejudices of respectable society in Fallen Star township.
+
+===Chinese===
+
+他知道，乔治同瓦蒂的凉棚容不下鲁米诺夫；保罗同波奇一到，那边谈里奇大事的场面上，也难免拘束几分。
+波奇看见迈克尔的眼睛溜到乔治那边——他正同伙计们说笑。他知道，迈克尔宁可在那边；可迈克尔又像很高兴：自己的矿又转起来了。他同保罗商谈开矿的路数，问他的看法，解释为什么这块矿地虽然没出多少值钱的石头，还是值得再咬一阵。波奇纳罕，他望着保罗时，眼里为什么带着那丝淡淡的、满意的笑。
+里奇把迈克尔同他的新合伙翻来覆去地议论，议论了又翻回来。迈克尔知道，也同里奇一起，拿自己收的这班人马取乐。中午他虽同自家伙计坐，傍晚却多半在牛顿家游廊下那堆人里，议论、裁定里奇的事、宇宙的事。过了一阵，他比鲁米诺夫太太去世以来哪阵子都更像从前的他了——人们说，又见他四处走动，嘴边挂着静静的笑和那丝古怪的弯。
+长舌的人们把迈克尔同鲁米诺夫太太嚼了不少；可她也好、他也好，都没为这个伤过神。
+人们常见两人立着说话：她从新镇买了东西回家，或迈克尔从小屋那边进来。他多半陪她顺大路走回去；若是傍晚，她多半光着头；他抽着那支很少离嘴的黑色短烟斗。鲁米诺夫太太走在迈克尔身边的样子，她细碎的鬈发在风里飘起、绞出、偶尔接住一星光的样子，她望迈克尔时那一笑里沉着一层模糊的甜的样子；还有迈克尔在她身边懒懒溜达、喷着烟的样子——这里头有点什么，叫两人的相会看着不像两个寻常人一路说话回家。瓦蒂·弗罗斯特太太就是这么说的。
+瓦蒂太太相信，自己生来有一桩天职：在落星镇维护体面社会的种种成见。
+
+===Original===
+
+She had a constitutional respect for authority in whatever form it manifested itself. She stood for washing on Monday, spring-cleaning, keeping herself to herself, and uncompromising hostility to anything in the shape of a new idea which threatened the old order of domesticity on the Ridge. And she let everybody know it. She never went into the one street of the township even at night without a hat on, and wore gloves whenever she walked abroad. A little woman, with a mean, sour face, wrinkled like a walnut, and small, bead-bright eyes, Mrs. Watty was one of those women who are all energy and have no children to absorb their energies. She put all her energy into resentment of the Ridge and the conditions Watty had settled down to so comfortably and happily. She sighed for shops and a suburb of Sydney, and repeatedly told Watty how nice it would be to have a little milk shop near Sydney like her father and mother had had.
+But Watty would not hear of the milk shop. He loved the Ridge, and the milk shop was an evergreen bone of contention between him and his wife. The only peace he ever got was when Mrs. Watty went away to Sydney for a holiday, or he went with her, because she would rarely go away without him. She could not be happy without Watty, people said. She had no one to growl to and let off her irritation about things in general at, if he were not there. Watty grew fat, and was always whistling cheerily, nevertheless. Mrs. Watty cooked like an archangel, he said; and, to give her her due, the men admitted that although she had never pretended to approve of the life they led, Mrs. Watty had been a good wife to Watty.
+But everybody, even Mrs. Watty, was as pleased as if a little fortune had come to them, when, towards the end of their first week, Michael and his company came on a patch of good stone. Michael struck it, following the lead he had been working for some time, and, although not wonderful in colour or quality, the opal cut out at about ten ounces and brought £3 an ounce. Michael was able to wipe out some of his grocery score, so was Paul, and Potch had money to burn.
+Paul was very pleased with himself about it. The men began to call him a mascot and to say he had brought Michael luck, as he had Jun Johnson. There was no saying how the fortunes of the new partnership might flourish, if he stuck to it.
+
+===Chinese===
+
+她对权威——无论它以什么面目出现——有一种宪法般的敬畏。她主张：礼拜一洗衣、春天大扫除、自家过自家的日子，以及对一切模样像新观念、威胁里奇旧式家政的东西，不妥协的敌视。而且她要让每个人都知道。镇上就一条街，她夜里出门也要戴帽子，出门散步必戴手套。一个小个子女人，一张刻薄酸苦、核桃似的皱脸，一双小而亮如念珠的眼睛——瓦蒂太太属于那一类浑身是劲、又没有孩子消受这些劲的女人。她把全部的劲，都使在对里奇的怨气上——瓦蒂在这地方安身安得那样舒服、那样快活。她叹息商店，叹息悉尼的近郊，一遍遍同瓦蒂念叨：要是像她爹妈那样，在悉尼边上开一间小牛奶铺，该多好。
+可瓦蒂听都不听牛奶铺。他爱里奇；牛奶铺成了他们两口子之间一根四季常青的骨头。他唯一得到的太平，是瓦蒂太太去悉尼度假的时候，或他陪她去的时候——因为她轻易不肯一个人出门。没有瓦蒂她快活不成，人们说。他不在跟前，她连个念叨的对象都没有，一肚子对世道的火气没处撒。话虽如此，瓦蒂照旧长膘，照旧成天快快活活地吹口哨。他说瓦蒂太太烧菜烧得像总领天使；凭良心讲，汉子们也认账：虽说她从不曾装作赞成他们过的日子，瓦蒂太太对瓦蒂，算得上一个好老婆。
+可到了第一个星期快完的时候，迈克尔同他的公司撞上一片好石头，人人——连瓦蒂太太也在内——都欢喜得像自家发了笔小财。迈克尔顺他追了一阵的那条矿线打下去，中了。成色质地虽说不上神奇，这批欧珀切出来约有十盎司，一盎司卖了3镑。迈克尔能抹掉杂货账上几笔了，保罗也能了；波奇手里活泛得冒油。
+保罗为此得意极了。汉子们开始叫他吉祥物，说他给迈克尔带来了运气，就像他给琼·约翰逊带来过的一样。只要他守着这摊子，新合伙的财运能发到什么地步，没人说得上。
+
+===Original===
+
+Paul, responding to the expressions of goodwill and the inspiration of being on opal, put all his childish and bullocky energy into working with Michael and Potch.
+He still told everybody who would listen to him the story of the wonderful stones he had found when he was working with Jun, and how they had been stolen from him. They grew in number, value, and size every time he spoke of them. And he wailed over what he had been going to do, and what selling the stones would have meant to him and to Sophie. But the partnership was working better than anybody had expected, and people began to wonder whether, after all, Michael had done so badly for himself with his brace of deadbeat mates.
+
+===Chinese===
+
+保罗受了这些好话的鼓舞，又得了欧珀的灵感，把他那股孩子气的牛劲儿，全使进了同迈克尔、波奇的合伙活计里。
+他照旧逢人便讲那个故事：他同琼合伙时挖到的那批妙石，又如何被人偷了。谁肯听，他讲谁。每讲一遍，那批石头就多几块、贵几分、大几圈。他还哀叹自己本来打算怎样怎样，卖了那些石头对他同苏菲意味着什么什么。可这桩合伙干得比谁预想的都顺当；人们开始嘀咕：挑了这么一对窝囊伙计，迈克尔到底也算不得失算。
+
+### VIII / 八
+===Original===
+
+In a few weeks thought of the robbery had ceased greatly to disturb anybody. Michael settled down to working with his new mates, and the Ridge accepted the new partnership as the most natural thing in the world.
+Life on the Ridge is usually as still as an inland lake. The settlement is just that, a lake of life, in the country of wide plains stretching westwards for hundreds on hundreds of miles, broken only by shingly ridges to the sea, and eastwards, through pastoral districts, to the coastal ranges, and the seaboard with its busy towns, ports, and cities.
+In summer the plains are dead and dry; in a drought, deserts. The great coolebahs standing with their feet in the river ways are green, and scatter tattered shade. Their small, round leaves flash like mirrors in the sun, and when the river water vanishes from about their feet, they hold themselves in the sandy shallow bed of the rivers as if waiting with imperturbable faith for the return of the waters. The surface of the dry earth cracks. There are huge fissures where the water lay in clayey hollows during the winter and spring. Along the stock routes and beside the empty water-holes, sheep and cattle lie rotting. Their carcasses, disembowelled by the crows, put an odour of putrefaction in the air. The sky burns iron-grey with heat. The dust rises in heavy reddish mist about stockmen or cattle on the roads.
+But after the rains, in the winter or spring of a good season, the seeds break sheath in a few hours; they sprout overnight, and a green mantle is flung over the old earth which a few days before was as dead and dry as a desert. In a little time the country is a flowering wilderness. Trefoil, crow’s-foot, clover, mallow, and wild mustard riot, tangling and interweaving. The cattle browse through them lazily; stringing out across the flowering fields, they look in the distance no more than droves of mice; their red and black backs alone are visible above the herbage. In places, wild candytuft in blossom spreads a quilt of palest lavender in every direction on a wide circling horizon. Darling pea, the colour of violets and smelling like them, threads through the candytuft and lies in wedges, magenta and dark purple against the skyline, a hundred miles farther on. The sky is a wash of pale, exquisite blue, which deepens as it rises to the zenith.
+
+===Chinese===
+
+不出几个星期，那桩失窃已搅不动谁的心了。迈克尔同新伙计们安顿下来；里奇把这门新合伙，当作天底下再自然不过的事接受了。
+里奇的日子，一向静得像一面内陆湖。这个定居点正是这样：一泓生活之湖，坐落在向西铺开千百里的大平原上——中间只隔着碎石冈峦，直到海边；向东则穿过牧区，抵到沿海山脉和那些熙攘的城镇、港口与都市。
+夏天，平原死寂而干焦；一早，便是荒漠。巨型的库利巴树把脚立在河道里，一身绿，撒下破碎的荫。小小的圆叶在太阳里像面面小镜；河水从它们脚边退尽后，它们便守在沙质的浅河床上，仿佛怀着不为所动的信念，等水回来。干地龟裂。冬春积水的一处处泥洼，裂开巨大的缝。牧道旁、空水坑边，牛羊的尸身霉烂着；叫乌鸦掏空了膛的牲口残骸，把一股腐臭放上风。天空烧成铁灰。尘土在牧工和牲口四围腾起浓重的红雾。
+可雨后，在好年景的冬天或春天，种子几个钟头内破壳，一夜出苗；几天前还像荒漠一样死干的老地，被抛上一件绿斗篷。不多时，整个原野成了一片花的旷野。三叶草、鸦爪草、苜蓿、锦葵、野芥子恣意疯长，纠缠交编。牛群懒懒地穿行其中；散在花野上，远看不过一串串老鼠，牧草上头只露出一排红背黑背。一片片开花的野糖罐花，向四外宽阔环合的地平线铺开一床淡紫的被子。达令豌豆，紫罗兰的颜色、紫罗兰的香，穿行在糖罐花间，楔成一道道洋红与深紫，直抵百里外的天际线。天空是一层浅而精致的蓝，越向天顶越深。
+
+===Original===
+
+The herbage glows beneath it, so clear and pure is the light.
+Farther inland, for miles, bachelor’s buttons paint the earth raw gold. Not a hair’s breadth of colour shows on the plains except the dull red of the road winding through them and the blue of the sky overhead. Paper daisies fringe the gold, and then they lie, white as snow, for miles, under the bare blue sky. Sometimes the magenta, purple, lavender, gold and white of the herbage and wild flowers merge and mingle, and a tapestry of incomparable beauty﻿—a masterpiece of the Immortals﻿—is wrought on the bare earth.
+During the spring and early summer of a good season, the air is filled with the wild, thymey odour of herbs, and the dry, musky fragrance of paper daisies. The crying of lambs, the baaing of ewes, and the piping of mud-larks﻿—their thin, silvery notes﻿—go through the clear air and are lost over the flowering land and against the blue sky.
+Winter is rarely more than a season of rains on the Ridge. Cold winds blow from the inland plains for a week or two. There are nights of frost and sparkling stars. People shiver and crouch over their fires; but the days have rarely more than a fresh tang in the air.
+The rains as often as not are followed by floods. After a few days’ steady downpour, the shallow rivers and creeks on the plains overflow, and their waters stretch out over the plains for thirteen, fourteen, and sometimes twenty miles. Fords become impassable; bridges are washed away. Fallen Star Ridge is cut off from the rest of the world until the flood waters have soaked into the earth, as they do after a few days, and the coach can take to the road again.
+As spring passes into summer, the warmth of the sunshine loses its mildness, and settles to a heavy taciturnity. The light, losing its delicate brilliance, becomes a bared sword-blade striking the eyes. Everything shrinks from the full gaze and blaze of the sun. Eyes ache, the brain reels with the glare; mirages dance on the limitless horizons. The scorched herbage falls into dust; water is drawn off from rivers and water-holes. All day the air is heavy and still; the sky the colour of iron.
+Nights are heavy and still as the days, and people turn wearily from the glow in the east at dawn; but the days go on, for months, one after the other, hot, breathless, of dazzling radiance, or wrapped in the red haze of a dust storm.
+
+===Chinese===
+
+光是这样清澈、纯净，底下的牧草熠熠发亮。
+再往内陆去，一连几英里，单身汉纽扣花把大地涂成生金。平原上再无一丝杂色，只有大路一线暗红蜿蜒其间，头顶一片蓝。纸雏菊给这道金镶边，随后自己铺开——雪一样的白，一连几英里，裸露在蓝天底下。有时，草与野花的洋红、紫、淡紫、金与白交融漫漶，一件无与伦比的织锦——不朽者们的一幅杰作——便在大地上织成了。
+好年景的春天和初夏，空气里满是野草那股带百里香的野味，和纸雏菊干燥的麝香。羔羊的啼、母羊的咩，还有泥百灵的啭——细细的银音——穿过清亮的空气，散失在花野上、蓝天前。
+在里奇，冬天多半不过是雨季。内陆平原来的冷风刮一两个星期。有几个霜夜，星子晶亮。人们发着抖偎在炉边；可白天的空气，多半不过添一丝清冽。
+雨后十有八九跟着洪水。连下几天透雨，平原上浅浅的河溪便漫出来，水面往平原上铺开十三四英里，有时二十英里。涉场没顶，桥被冲垮。落星里奇同世界断了，直到洪水渗进地里——几天之后总是渗得掉——班车重又上路。
+春入夏，太阳的暖失了温厚，落成一种沉甸甸的缄默。光褪去精微的明丽，成了一柄出鞘的剑，直刺人眼。万物在太阳的正视与烈焰下缩起来。眼睛酸痛，头脑在白光里发晕；海市蜃楼在无边地平线上跳舞。烤焦的牧草碎成齑粉；河水坑水被汲尽。整日空气沉重而凝滞；天空是铁的颜色。
+夜同白昼一样沉重凝滞；黎明，人们厌倦地从东天的火光里转过身去；可日子一天天照旧过下去，一连数月：炎热、无风，亮得眩目，或是裹在尘暴的红霾里。
+
+===Original===
+
+Ridge folk take the heat as primitive people do most acts of God, as a matter of course, with stiff-lipped hardihood, which makes complaint the manifestation of a poor spirit. They meet their difficulties with a native humour which gives zest to flagging energies. Their houses, with roofs whitened to throw off the heat, the dumps of crumbling white clay, and the iron roofs of the billiard parlour, the hotel, and Watty Frost’s new house at the end of the town, shimmer in the intense light. At a little distance they seem all quivering and dancing together.
+Men like Michael, the Crosses, George Woods, Watty, and women like Maggie Grant and Martha M’Cready, who had been on the Ridge a long time, become inured to the heat. At least, they say that they “do not mind it.” No one hears a growl out of them, even when water is scarce and flies and mosquitoes a plague. Their good spirits and grit keep the community going through a trying summer. But even they raise their faces to heaven when an unexpected shower comes, or autumn rains fall a little earlier than usual.
+In the early days, before stations were fenced, Bill M’Gaffy, a Warria shepherd, grazing flocks on the plains, declared he had seen a star fall on the Ridge. When he went into the station he showed the scraps of marl and dark metallic stone he had picked up near where the star had fallen, to James Henty, who had taken up Warria Station. The Ridge lay within its boundary. James Henty had turned them over curiously, and surmised that some meteoric stone had fallen on the Ridge. The place had always been called Fallen Star Ridge after that; but opal was not found there, and it did not begin to be known as the black opal field until several years later.
+In the first days of the rush to the Ridge, men of restless, reckless temperament had foregathered at the Old Town. There had been wild nights at the shanty. But the wilder spirits soon drifted away to Pigeon Creek and the sapphire mines, and the sober and more serious of the miners had settled to life on the new fields.
+
+===Chinese===
+
+里奇人承受炎热，像原始人承受天降的大多数事情：理所当然，抿紧嘴唇硬挺——叫苦，在他们那儿是心气薄弱的表现。他们拿一副天生的幽默迎难，给疲塌的劲头添味。他们的屋子，顶刷白了隔热；坍碎的白土废石堆，还有弹子房、酒店和镇尾瓦蒂·弗罗斯特新宅的铁皮顶，都在烈光里微微发亮。隔着一点距离看，它们仿佛都在一齐颤动、起舞。
+像迈克尔、克罗斯家、乔治·伍兹、瓦蒂这样的人，像玛吉·格兰特同玛莎·麦克里迪这样的女人——在里奇住久了的，都熬成了铁打的热不坏。至少，他们自称“不介意”。水再缺、蝇蚋再成灾，也没人听他们哼过一声。他们那副好兴致和硬骨气，撑着共同体熬过一个个难熬的夏天。可就连他们，逢上一场不期而至的阵雨、或秋雨下得早了些，也会仰脸朝天。
+早年牧场还没圈围那阵，沃里亚的一个羊倌比尔·麦加菲（Bill M'Gaffy），在平原上放羊，声称他看见一颗星落在里奇上。回到牧场，他把在星落处附近拾的几块泥灰岩碎块和深色金属石头，拿给詹姆斯·亨蒂看——沃里亚牧场就是他拓下的，里奇正在界内。詹姆斯·亨蒂好奇地掂了掃，猜是哪块陨石落在了里奇。从此这地方就叫开了落星里奇；可欧珀是后来几年才找到的；再往后，它才开始以黑欧珀矿场闻名。
+抢地潮初起的日子，那些躁动鲁莽性子的人都聚在老镇。私酒棚里有过狂野的夜。可野性子们很快又漂去了鸽子溪和蓝宝石矿；清醒些、郑重些的矿工，在新矿场上安顿下来，过起了日子。
+
+===Original===
+
+The first gathering of huts on the clay pan below the Ridge was known as the Old Town; but it had been flooded so often, that, after people had been washed out of their homes, and had been forced to take to the Ridge for safety two or three times, it was decided to move the site of the township to the brow of the Ridge, above the range of the flood waters and near the new rush, where the most important mines on the field promised to be.
+A year or two ago, a score or so of bark and bag huts were ranged on either side of the wide, unmade road space overgrown with herbage, and a smithy, a weatherboard hotel with roof of corrugated iron, a billiard parlour, and a couple of stores, comprised the New Town. A wild cherry tree, gnarled and ancient, which had been left in the middle of the road near the hotel, bore the news of the district and public notices, nailed to it on sheets of paper. A little below the hotel, on the same side, Chassy Robb’s store served as post-office, and the nearest approach to a medicine shop in the township. Opposite was the Afghan’s emporium. And behind the stores and the miners’ huts, everywhere, were the dumps thrown up from mines and old rushes.
+There was no police station nearer than fifty miles, and although telegraph now links the New Town with Budda, the railway town, communication with it for a long time was only by coach once or twice a week; and even now all the fetching and carrying is done by a four or six horse-coach and bullock-wagons. The community to all intents and purposes governs itself according to popular custom and popular opinion, the seat of government being Newton’s big, earthen-floored bar, or the brushwood shelters near the mines in which the men sit at midday to eat their lunches and noodle﻿—, go over, snip, and examine﻿—the opal they have taken out of the mines during the morning.
+They hold their blocks of land by miner’s right, and their houses are their own. They formally recognise that they are citizens of the Commonwealth and of the State of New South Wales, by voting at elections and by accepting the Federal postal service. Some few of them, as well as Newton and the storekeepers, pay income tax as compensation for those privileges; but beyond that the Ridge lives its own life, and the enactments of external authority are respected or disregarded as best pleases it.
+
+===Chinese===
+
+里奇脚下泥盘洼地上最早聚起的那片小屋，人称老镇；可它淹了一回又一回，人家叫水冲出了屋、两三回逃上里奇避水之后，大家议定把镇址迁到里奇的坡口上——洪水够不着，又挨着新抢地场，矿场上最要紧的矿多半注定在那儿。
+一两年前，二十来间树皮麻袋小屋，分列在大路两侧——那路宽而未铺，长满了草；一座铁匠铺、一家铁皮顶的木板酒店、一间弹子房、两三爿铺子，这就是新镇。酒店近旁路当心留着一棵虬结的老野樱桃树，本区的新闻和官家告示，一页页钉在它身上。酒店下首一点、同侧，查西·罗布的铺子兼着邮局，也是镇上顶接近药铺的地方。对面是那家阿富汗人的百货铺。铺子和矿工小屋的背后，四面八方，是矿井和老抢地场翻出来的废石堆。
+五十英里内没有警察局；如今电报虽已把新镇连同布达——那个铁路镇子——连在一起，可长期以来，交通只有每星期一两班的马车；就是眼下，一切拉运仍靠四马六马的班车和牛车。这个共同体，实际上按民间习俗与民间舆论自治：政府所在地，是牛顿家那间泥地大酒吧，或是矿边那些树枝凉棚——中午，汉子们坐在里头吃午饭，捡矿——翻拣、检视、修剪、验看——上午从矿里带出来的欧珀。
+他们凭矿权证持有各自的矿地；房子是自家的。他们投上一票、受用联邦的邮政，算是正式承认自己是联邦和新南威尔士州的公民。少数几个人，连同牛顿和铺子老板们，为这些特权纳所得税；除此之外，里奇过自己的日子，外面的权威颁下的法令，尊不尊重，随它的高兴。
+
+===Original===
+
+A sober, easygoing crowd, the Ridge miners do not trouble themselves much about law. They have little need of it. They live in accord with certain fundamental instincts, on terms of good fellowship with each other.
+“To go back on a mate,” is recognised as the major crime of the Ridge code.
+Sometimes, during a rush, the wilder spirits who roam from one mining camp to another in the back-country, drift back, and “hit things up” on the Ridge, as the men say. But they soon drift away again. Sometimes, if one of them strikes a good patch of opal and outstays his kind, as often as not he sinks into the Ridge life, absorbs Ridge ways and ideas, and is accepted into the fellowship of men of the Ridge. There is no formality about the acceptance. It just happens naturally, that if a man identifies himself with the Ridge principle of mateship, and will stand by it as it will stand by him, he is recognised by Ridge men as one of themselves. But if his ways and ideas savour of those the Ridge has broken from, he remains an outsider, whatever good terms he may seem to be on with everybody.
+Sometimes a rush leaves a shiftless ne’er-do-well or two for the Ridge to reckon with, but even these rarely disregard the Ridge code. If claims are ratted it is said there are strangers about, and the miners deal with rats according to their own ideas of justice. On the last occasion it was applied, this justice had proved so effectual that there had been no repetition of the offence.
+Ridge miners find happiness in the sense of being free men. They are satisfied in their own minds that it is not good for a man to work all day at any mechanical toil; to use himself or allow anyone else to use him like a working bullock. A man must have time to think, leisure to enjoy being alive, they say. Is he alive only to work? To sleep worn out with toil, and work again? It is not good enough, Ridge men say. They have agreed between themselves that it is a fair thing to begin work about 6:30 or 7 o’clock and knock off about four, with a couple of hours above ground at noon for lunch﻿—a snack of bread and cheese and a cup of tea.
+At four o’clock they come up from the mines, noodle their opal, put on their coats, smoke and yarn, and saunter down to the town and their homes.
+
+===Chinese===
+
+里奇矿工是一伙清醒、随和的人，不怎样为法律操心。他们也用不着。他们顺着几条根本的天性生活，彼此以好交情相处。
+“背弃伙计”，是里奇信条认定的头号大罪。
+抢地潮里，那些从内地这个矿营漂到那个矿营的野性子，有时会漂回来，照汉子们的说法，在里奇“闹腾一阵”。可他们很快又漂走了。有时他们中间谁撞上一片好欧珀、又待得比同类久些，十有八九便沉进了里奇的生活，吸了里奇的路数与观念，被收进里奇人的兄弟会。这收纳没有任何手续，自然就成：一个人认同里奇的伙计义气，肯护它如它护他，里奇人便认他是自己人。可他的路数观念若带着里奇撇下的那一路味，任他同谁面上多好，也还是个外人。
+有时一场抢地潮给里奇撂下一两个没算计的窝囊废，可就连他们也很少踩里奇信条。矿地若遭了耗子，人们便说来了生人；矿工们按自家的正义对付耗子。上回动用这种正义，效果那样好，那桩罪再没重犯过。
+里奇矿工从做自由人的感觉里得幸福。他们心里笃定：一个人成天钉在机械的苦役上，使自己、或容别人使自己像头键牛，是不好的。人得有时间想事，得有闲暇受用活着，他们说。活着难道就为干活？为累得倒头睡、醒了再干？这说不过去，里奇人说。他们彼此议定：六点半、七点上下开工，四点上下收工，中午在地面上歇两个钟头吃午饭——面包奶酪垫一垫，一杯茶——这样才公道。
+四点钟，他们从矿里上来，捡欧珀，穿上外衣，抽烟，闲聊，溜溜达达下镇回家。
+
+===Original===
+
+And it is this leisure end of the day which has given life on the Ridge its tone of peace and quiet happiness, and has made Ridge miners the thoughtful, well-informed men most of them are.
+To a man they have decided against allowing any wealthy man or body of wealthy men forming themselves into a company to buy up the mines, put the men on a weekly wage, and work them, as the opal blocks at Chalk Cliffs had been worked. There might be more money in it, there would be a steadier means of livelihood; but the Ridge miners will not hear of it.
+“No,” they say; “we’ll put up with less money﻿—and be our own masters.”
+Most of them worked on Chalk Cliffs’ opal blocks, and they realised in the early days of the new field the difference between the conditions they had lived and worked under on the Cliffs and were living and working under on the Ridge, where every man was the proprietor of his own energies, worked as long as he liked, and was entitled to the full benefit of his labour. They had yarned over these differences of conditions at midday in the shelters beside the mines, discussed them in the long evenings at Newton’s, and without any committees, documents, or bond﻿—except the common interest of the individual and of the fraternity﻿—had come to the conclusion that at all costs they were going to remain masters of their own mines.
+Common thought and common experience were responsible for that recognition of economic independence as the first value of their new life together. Michael Brady had stood for it from the earliest days of the settlement. He had pointed out that the only things which could give joy in life, men might have on the Ridge, if they were satisfied to find their joy in these things, and not look for it in enjoyment of the superficial luxuries money could provide. Most of the real sources of joy were every man’s inheritance, but conditions of work, which wrung him of energy and spirit, deprived him of leisure to enjoy them until he was too weary to do more than sleep or seek the stimulus of alcohol. Besides, these conditions recruited him with the merest subsistence for his pains, very often﻿—did not even guarantee that﻿—and denied him the capacity to appreciate the real sources of joy. But the beauty of the world, the sky, and the stars, spring, summer, the grass, and the birds, were for every man, Michael said.
+
+===Chinese===
+
+一天里这份闲暇的尾巴，给了里奇生活那份安宁与静福的调子，也把里奇矿工造就成他们多半是的那些有心思、有见识的人。
+他们全体一致，不准任何富人、或富人们结成的公司，把矿买断、按周发饷、驱使他们干活——像白垩崖的欧珀矿段那样被开采。那样钱兴许更多，生计更稳；可里奇矿工听都不听。
+“不，”他们说；“我们宁肯少挣钱——也做自己的主人。”
+他们多半在白垩崖的矿段上干过；新矿场初年，他们就掂出了两边的分量：在白垩崖是怎样的活法，在里奇又是怎样的活法——这里人人是自己力气的东家，愿干多久干多久，自己劳动的好处一分不少归自己。这些不同，他们在晌午矿边的凉棚里聊过，在牛顿家漫漫的长夜里议过；不设委员会，不立文书，不画押——只凭个人和兄弟会共通的利益——便得出了结论：无论如何，矿山要攥在自己手里。
+是共同的思想和共同的经历，叫他们认下这条：经济上的自立，是他们新共同生活的第一价值。迈克尔·布雷迪从定居点初年就代表它。他指出：人一辈子能从中得欢喜的东西，里奇样样都有——只要人肯在这些东西里找欢喜，不去钱能买的那点浮面享受里找。欢喜的真正源头，多半是每个人的天赋产业；可那种榨干人气力精神的劳动条件，把人享受它们的闲暇都夺了，直到人累得只剩下睡、或者去酒里找刺激。何况那样的条件，人的辛苦十有八九只换回一口吊命饭——有时连这个都不保——还把人享用欢喜之源的能力也剥夺了。可世界的美、天空和星星、春夏、草和鸟，是每个人的，迈克尔说。
+
+===Original===
+
+Any and every man could have immortal happiness by hearing a bird sing, by gazing into the blue-dark depths of the sky on a starry night. No man could sell his joy of these things. No man could buy them. Love is for all men: no man can buy or sell love. Pleasure in work, in jolly gatherings with friends, peace at the end of the day, and satisfaction of his natural hungers, a man might have all these things on the Ridge, if he were content with essentials.
+Ridge miners’ live fearlessly, with the magic of adventure in their daily lives, the prospect of one day finding the great stone which is the grail of every opal-miner’s quest. They are satisfied if they get enough opal to make a parcel for a buyer when he puts up for a night or two at Newton’s. A young man who sells good stones usually goes off to Sydney to discover what life in other parts of the world is like, and to take a draught of the gay life of cities. A married man gives his wife and children a trip to the seaside or a holiday in town. But all drift back to the Ridge when the taste of city life has begun to cloy, or when all their money is spent. Once an opal miner, always an opal miner, the Ridge folk say.
+Among the men, only the shiftless and more worthless are not in sympathy with Ridge ideas, and talk of money and what money will buy as the things of first value in life. They describe the Fallen Star township as a Godforsaken hole, and promise each other, as soon as their luck has turned, they will leave it forever, and have the time of their lives in Sydney.
+Women like Maggie Grant share their husband’s minds. They read what the men read, have the men’s vision, and hold it with jealous enthusiasm. Others, women used to the rough and simple existence of the back-country, are satisfied with the life which gives them a husband, home, and children. Those who sympathise with Mrs. Watty Frost regard the men’s attitude as more than half cussedness, sheer selfishness or stick-in-the-mudness; and the more worthy and respectable they are, the more they fret and fume at the earthen floors and open hearths of the bark and bagging huts they live in, and pine for all the kickshaws of suburban villas. The discontented women are a minority, nevertheless.
+
+===Chinese===
+
+随便哪一个人，听一声鸟鸣、望一眼星夜蓝黑的深空，就能得到不朽的幸福。这份欢喜，谁也卖不掉；谁也买不来。爱归于一切人：谁也不能买卖爱。劳作之乐，同朋友欢聚之乐，一天过完的安宁，天然欲求的满足——一个人只要安于根本，这些在里奇样样都有。
+里奇矿工活得无畏，日子里带着冒险的魔性，带着有朝一日挖到那块大石头的指望——那是每个欧珀矿工追寻的圣杯。攒够一包欧珀、够收购商在牛顿家歇脚一两夜时卖一包，他们就满足了。卖了的好石头的年轻汉子，多半去悉尼见见世面，饮一口城里的快活日子。有家室的，带老婆孩子去海边玩一趟，或进城度个假。可等城里的味头尝腻了、或钱花光了，人又都漂回里奇。欧珀矿工干上了就是一辈子，里奇人说。
+汉子中间，只有那些没算计、不入流的，不同情里奇理想，张口闭口钱和钱能买的东西才是人生头等值。他们把落星镇骂作天杀的破窟窿，彼此许愿：时运一转就永远离开，到悉尼快活一辈子。
+玛吉·格兰特这样的女人，同丈夫一条心。男人读什么她们读什么，有男人的眼界，以一种护持的热忱守着它。另一些女人，过惯了内地粗简的日月，对这份给她们丈夫、家宅、儿女的生活，也就满足了。同情瓦蒂·弗罗斯特太太的那一些，则把男人们的态度看作多半是拗劲儿、纯粹的自私或老顽固；而且她们越体面、越正经，就越为树皮麻袋小屋的泥地、敞炉膛憋气窝火，越渴望城郊小别墅的一切花哨玩意儿。不过，不满的女人终究是少数。
+
+===Original===
+
+Ridge folk as a whole have set their compass and steer the course of their lives with unconscious philosophy, and yet a profound conviction as to the rightness of what they are doing.
+And the Ridge, which bears them, stands serenely under blue skies the year long, rising like a backbone from the plains that stretch for hundreds of miles on either side. A wide, dusty road crosses the plains. The huts of the Three Mile and Fallen Star crouch beside it, and everywhere on the rusty, shingle-strewn slopes of the Ridge, are the holes and thrown-up heaps of white and raddled clay or broken sandstone﻿—traces of the search for that “ecstasy in the heart of gloom,” black opal, which the Fallen Star earth holds.
+
+===Chinese===
+
+里奇人整体上定下了自己的罗盘，怀着对所行之路的不自觉的哲学、却又深刻的自信，掌着生活的舵。
+而承载着他们的里奇，终年在蓝天下安然肃立，像一根脊骨，从两侧绵延几百英里的平原上挺起。一条宽阔、尘土的大路横过平原。三里和落星的小屋偎在路边；里奇铺满碎石的锈色坡上，到处是井洞和翻起的白土堆、染红的土堆、砸碎的砂岩——那都是寻索的痕迹：寻索落星大地所藏的那“幽暗之心的狂喜”——黑欧珀。
+
+### IX / 九
+===Original===
+
+Darling pea was lying in purple and magenta patches through the long grass on the tank paddock when Sophie went with Ella and Mirry Flail to gather wild flowers there.
+Wild flowers did not grow anywhere on Fallen Star as they did in the tank paddock. It was almost a place of faery to children of the Ridge. The little ones were not allowed to go there by themselves for fear they might fall into the waterhole which lay like a great square lake in the middle of it, its steep, well-set-up banks of yellow clay, ruled with the precision of a diagram in geometry. The water was almost as yellow as the banks, thick and muddy looking; but it was good water, nothing on earth the matter with it when you had boiled it and the sediment had been allowed to settle, everybody on Fallen Star Ridge was prepared to swear. It had to be drawn up by a pump which was worked by a donkey engine, Sam Nancarrow, and his old fat roan draught mare, and carted to the township when rainwater in the iron tanks beside the houses in Fallen Star gave out.
+During a dry season, or a very hot summer, all hands turned out to roof the paddock tank with tarpaulins to prevent evaporation as far as possible and so conserve the township’s water supply. On a placard facing the roadway a “severe penalty” was promised to anyone using it without permission or making improper use of it.
+Ella and Mirry were gathering sago flower﻿—“wild sweet Alice,” as they called candytuft﻿—yellow eye-bright, tiny pink starry flowers, bluebells, small lavender daisies, taller white ones, and yellow daisies, as well as Darling pea; but Sophie picked only long, trailing stalks of the pea. She had as many as she could hold when she sat down to arrange them into a tighter bunch.
+Mirry and Ella Flail had always been good friends of Sophie’s. Potch and she had often gone on excursions with them, or to the swamp to cart water when it was scarce and very dear in the township. And since Potch had gone to work Sophie had no one to go about with but Mirry and Ella. She pleased their mother by trying to teach them to read and write, and they went noodling together, or gathering wild flowers. Sophie was three or four years older than Mirry, who was the elder of the two Flails; she felt much older since her mother’s death nearly a year ago, and in the black dress she had worn since then.
+
+===Chinese===
+
+苏菲同埃拉、米丽·弗莱尔到蓄水塘围场采野花时，长长的草丛里，一片紫一片洋红地铺着达令豌豆（Darling pea）。
+落星别处，野花都不如蓄水塘围场里长得盛。对里奇的孩子，那几乎是一处仙乡。小娃娃不许独自去，怕掉进围场正中那口大水塘——方方正正像一面湖，黄泥的塘壁又陡又齐整，画几何图一般精准。水色几乎同塘壁一样黄，浓浊带泥；可那是好水，烧开了、澄了底，天底下挑不出毛病——落星里奇人人愿意起誓。水得靠泵抽——泵由一台小驴油机、萨姆·南卡罗和他那匹肥肥的老沙色挽马拉着；落星各家的铁皮雨水罐见了底，水就用车拉进镇。
+旱季或酷暑，全体出动，拿帆布把塘口遮严，能少蒸发多少是多少，保住镇上的水。朝大路立着一块告示牌：擅用此水或用水不当者，“严惩不贷”。
+埃拉同米丽采的是西米花——她们管糖果花叫“野甜艾丽斯”——还有黄小米草、细粉的星形小花、风铃草、高些的白雏菊和黄雏菊，外加达令豌豆；苏菲单采豌豆那长长的、拖蔓的花枝。她采了满满一抱，坐下来把它们拢成一束更紧的。
+米丽同埃拉·弗莱尔一向是苏菲的好朋友。波奇同她常同她们结伴出游，或水金贵时同去沼泽拉水。波奇上工之后，苏菲能四处做伴的，就只有米丽同埃拉了。她教她们读书写字，讨得了她们母亲的欢心；她们一同去捡矿，或采野花。苏菲比米丽大三四岁——米丽是弗莱尔家两姐妹中的老大；母亲去世快一年了，她又一直穿着那身黑衣，觉得自己比米丽大了许多。
+
+===Original===
+
+She was just seventeen, and had put her hair up into a knot at the back of her head. That made her feel older, too. But she still liked to go for walks and wanderings with Ella and Mirry. They knew so much about the birds and flowers, the trees, and the ways of all the wild creatures: they were such wild creatures themselves.
+They came running to her, crying excitedly, their hands filled with flowers, shedding them as they ran. Then, collapsing in the grass beside Sophie, Mirry rolled over on her back and gazed up into the sky. Ella, squatting on her thin, sunburnt little sticks of legs, was arranging her flowers and glancing every now and then at Sophie with shy, loving glances.
+Sophie wondered why she had nothing of her old joyous zest in their enterprises together. She used to be as wild and happy as Mirry and Ella on an afternoon like this. But there was something of the shy, wild spirit of a primitive people about Mirry and Ella, she remembered, some of their blood, too. One of their mother’s people, it was said, had been a native of one of the river tribes.
+Mirry had her mother’s beautiful dark eyes, almost green in the light, and freckled with hazel, and her pale, sallow skin. Ella, younger and shyer, was more like her father. Her skin was not any darker than Sophie’s, and her eyes blue-grey, her features delicate, her hair golden-brown that glinted in the sun.
+“Sing to us, Sophie,” Mirry said.
+Sophie often sang to them when she and Ella and Mirry were out like this. As she sat with them, dreaming in the sunshine, she sang almost without any conscious effort; she just put up her chin, and the melodies poured from her. Hearing her voice, as it ran in ripples and eddies through the clear, warm air, hung and quivered and danced again, delighted her.
+Ella and Mirry listened in a trance of awe, reverence, and admiration. Sophie had a dim vision of them, wide-eyed and still, against the tall grass and flowers.
+“My! You can sing, Sophie! Can’t she, Ella?”
+Ella nodded, gazing at Sophie with eyes of worshipping love.
+“They say you’re going away with your father﻿ ﻿… and you’re going to be a great singer, Sophie,” Mirry said.
+“Yes,” Sophie murmured tranquilly, “I am.”
+A bevy of black and brown birds flashed past them, flew in a wide half-circle across the paddock, and alighted on a dead tree beyond the fence.
+“Look, look!” Mirry started to her feet.
+
+===Chinese===
+
+她刚满十七，头发已绾成髻盘在脑后。这也叫她觉得自己大了。可她仍然喜欢同埃拉、米丽一起散步、乱逛。她们懂那么多鸟和花、懂树、懂一切野物的习性：她们自己就是那样的野物。
+她们朝她跑来，兴奋地喊，满手的花，一路跑一路掉。跑到跟前，米丽一屁股摔进苏菲旁边的草里，四仰八叉望着天。埃拉蹲在两条晒得黢黑的细棍腿上，理着她的花，不时抬起眼，羞怯而爱慕地瞟一瞟苏菲。
+苏菲纳闷，自己从前同她们一起疯玩的那股快活劲，怎么一点也没有了。像这样的下午，她从前同米丽、埃拉一样野、一样乐。可米丽同埃拉身上，带着一种原始民族羞怯的野灵——她想起来——也带着那个民族的血。据说她们母亲一族里，有一位是河畔部落的原住民。
+米丽得了母亲那双美丽的黑眼睛——光里几乎发绿，缀着榛色碎点——同她那苍白蜡黄的脸色。埃拉小些、腼腆些，更像父亲：皮肤不比苏菲黑，眼睛蓝灰，眉眼细巧，金褐色的头发在太阳里发亮。
+“给我们唱一个吧，苏菲。”米丽说。
+苏菲同她们这样出来时，常给她们唱。她同她们坐在太阳地里出神，唱起来几乎不费一点心力；下巴一抬，调子便从她身上流出来。听自己的嗓音在清暖的空气里流成涟漪和涡旋、悬住、颤动、又舞起来，她自己心里也欢喜。
+埃拉同米丽听得入了定，敬畏、虔敬、叹慕。苏菲恍惚看见她们俩：睁大眼睛，一动不动，衬在高草和花上。
+“天哪！你真能唱，苏菲！是不是，埃拉？”
+埃拉点头，用崇拜爱慕的眼睛望着苏菲。
+“她们说你要同你爹走了……还说你要当大歌唱家呢，苏菲。”米丽说。
+“是，”苏菲安安静静地低声说，“我要当。”
+一群黑褐色的鸟儿掠过她们头顶，飞出一道大大的半圆，落在栅栏外一棵枯树上。
+“看，看！”米丽一跃而起。
+
+===Original===
+
+“A happy family! I wonder, are the whole twelve there?”
+She counted the birds, which were calling to each other with little shrill cries.
+“They’re all there!” she announced. “Twelve of them. Mother says in some parts they call them the twelve apostles. Sing again, Sophie,” she begged.
+Ella smiled at Sophie. Her lips parted as though she would like to have said that, too; but only her eyes entreated, and she went on putting her flowers together.
+As she sang, Sophie watched a pair of butterflies, white with black lines and splashes of yellow and scarlet on their wings, hovering over the flowered field of the paddock. She was so lost in her singing and watching the butterflies, and the children were so intent listening to her, that they did not hear a horseman coming slowly towards them along the track. As he came up to them, Sophie’s rippling notes broke and fell to earth. Ella saw him first, and was on her feet in an instant. Mirry and she, their wild instinct asserting itself, darted away and took cover behind the trunks of the nearest trees.
+Sophie looked after them, wondering whether she would follow them as she used to; but she felt older and more staid now than she had a year ago. She stood her ground, as the man, who was leading his horse, came to a standstill before her.
+She knew him well enough, Arthur Henty, the only son of old Henty of Warria Station. She had seen him riding behind cattle or sheep on the roads across the plains for years. Sometimes when Potch and she had met him riding across the Ridge, or at the swamp, he had stopped to talk to them. He had been at her mother’s funeral, too; but as he stood before her this afternoon, Sophie seemed to be seeing him for the first time.
+A tall, slightly-built young man, in riding breeches and leggings, a worn coat, and as weathered a felt hat as any man on the Ridge wore, his clothes the colour of dust on the roads, he stood before her, smiling slightly. His face was dark in the shadow of his hat, but the whole of him, cut against the sunshine, had gilded outlines. And he seemed to be seeing Sophie for the first time, too. She had jumped up and drawn back from the track when the Flails ran away.
+
+===Chinese===
+
+“一家子！我瞧瞧，十二只全在不在？”
+她数着那些鸟——它们正尖声细语地彼此呼叫。
+“全在！”她宣布。“十二只。妈说有些地方管它们叫十二使徒。再唱一个吧，苏菲。”她央求。
+埃拉朝苏菲笑。她嘴唇动了动，像也想说这一句；可只有眼睛在恳求，手上仍一朵一朵扎她的花。
+唱着歌，苏菲望着一对蝴蝶——白翅，翅上黑纹，泼着黄和猩红的斑点——在围场的花野上盘旋。她唱得太入神、看蝴蝶太入神，孩子们听得太专心，谁都没听见一个骑马人沿小径缓缓过来。他到跟前时，苏菲流水的歌声戛然跌落。埃拉头一个看见，一眨眼跳了起来。她同米丽野性发作，嗖地窜开，躲到最近几棵树的树干后头。
+苏菲望着她们，寻思自己要不要照从前那样跟了去；可她觉得自己比一年前大了、稳了。她站在原地——那人牵着他的马，在她面前停住。
+她认得他：阿瑟·亨蒂，沃里亚牧场的老板老亨蒂的独子。这些年，她常看见他赶着牛群羊群，走在平原的大路上。有时她同波奇在里奇、在沼泽边撞见他，他会停下来说几句。母亲的葬礼上他也在；可这天下午立在她面前，苏菲却像头一回看见他。
+一个瘦高条的年轻人，马裤绑腿，一件旧上衣，一顶同里奇任何汉子一样风霜的毡帽，一身衣裳是大路上尘土的颜色，立在她面前，微微地笑。他的脸在帽影里发暗，可整个人剪影在太阳上，轮廓镀着金边。他也像头一回看见苏菲。弗莱尔家姐妹跑开时，她已跳起来、从小径上退开。
+
+===Original===
+
+He could not believe that this tall girl in the black dress was the queer, elfish-like girl he had seen running about the Ridge, bare-legged, with feet in goatskin sandals, and in the cemetery on the Warria road, not much more than a year ago. Her elfish gaiety had deserted her. It was the black dress gave her face the warm pallor of ivory, he thought, made her look staider, and as if the sadness of all it symbolised had not left her. But her eyes, strange, beautiful eyes, the green and blue of opal, with black rings on the irises and great black pupils, had still the clear, unconscious gaze of youth; her lips the sweet, sucking curves of a child’s.
+They stood so, smiling and staring at each other, a spell of silence on each.
+Sophie had dropped half her flowers as she sprang up at the sound of someone approaching. She had clutched a few in one hand; the rest lay on the grass about her, her hat beside them. Henty’s eyes went to the trees round which Mirry and Ella were peeping.
+“They’re wild birds, aren’t they?” he said.
+Sophie smiled. She liked the way his eyes narrowed to slits of sunshine as he smiled.
+“Are you going to sing, again?” he asked hesitatingly.
+Sophie shook her head.
+“My mother’s awfully fond of that stuff,” Henty said, looking at the Darling pea Sophie had in her hand. “We haven’t got any near the homestead. I came into the paddock to get some for her.”
+Sophie held out her bunch.
+“Not all of it,” he said.
+“I can get more,” she said.
+He took the flowers, and his vague smile changed to one of shy and subtle understanding. Ella and Mirry found courage to join Sophie.
+“Where’s Potch?” Henty asked.
+“He’s working with Michael,” Sophie said.
+“Oh!” he exclaimed, and stood before her awkwardly, not knowing what to talk about.
+He was still thinking how different she was to the little girl he had seen chasing goats on the Ridge no time before, and wondering what had changed her so quickly, when Sophie stooped to pick up her hat. Then he saw her short, dark hair twisted up into a knot at the back of her head. Feeling intuitively that he was looking at the knot she was so proud of, Sophie put on her hat quickly. A delicate colour moved on her neck and cheeks. Arthur Henty found himself looking into her suffused eyes and smiling at her smile of confusion.
+“Well, we must be going now,” Sophie said, a little breathlessly.
+
+===Chinese===
+
+他不能相信，这个穿黑裙的高挑姑娘，就是他见过满里奇跑的那个古怪小妖精——光着腿，脚上一双羊皮凉鞋，一年多一点之前，还在沃里亚大路的墓园里见过。她那小妖精的欢快不见了。是这条黑裙给了她那张脸象牙的暖白，他想，叫她看着稳沉了，也像它所象征的那份哀伤，一直没有离开她。可她的眼睛——又奇又美的眼睛，欧珀的绿与蓝，虹膜上一圈黑线，瞳仁又大又黑——仍带着少年那种清亮无觉的注视；嘴唇还是孩子家那种甜甜的、微嘟的曲线。
+两人这样立着，相视而笑，又彼此打量，各带着一段沉静的着魔。
+听到有人来，苏菲跳起时撒了半怀的花。一只手里攒了几枝；其余的散在她四围草上，帽子也躺在旁边。亨蒂的眼睛瞟向米丽同埃拉探头探脑的那几棵树。
+“是两只野鸟，对吧？”他说。
+苏菲笑了。她喜欢他一笑、眼睛就眯成两道细缝的阳光的样子。
+“还要再唱吗？”他迟疑着问。
+苏菲摇头。
+“我母亲顶喜欢这花，”亨蒂说，看着苏菲手里的达令豌豆。“宅子附近一株也没有。我进这围场，就是给她采一点。”
+苏菲把花递过去。
+“全给我？”他说。
+“我再采就是。”她说。
+他接了花，脸上那含糊的笑，变成一丝羞怯而微妙的会心。埃拉同米丽壮起胆子凑了回来。
+“波奇呢？”亨蒂问。
+“他同迈克尔干活。”苏菲说。
+“哦！”他应了一声，局促地立在她面前，不知说什么好。
+他还在想，她同不久前他在里奇追山羊看的那小姑娘多么不一样，想是什么把她变得这样快；这时苏菲俯身去拾帽子。他看见她那头短短的黑发在脑后绾成了髻。苏菲直觉到他在看那个髻——她正得意的髻——赶紧把帽子扣上。一抹薄薄的红晕爬上她的脖颈和脸颊。阿瑟·亨蒂发觉自己正望进她微湿的眼睛，正对着她那份慌乱的笑而笑。
+“呃，我们该回去了。”苏菲说，微微有些气喘。
+
+===Original===
+
+Henty said that he was going into the New Town and would walk along part of the way with her. He tucked the flowers Sophie had given him into his saddlebag, and she and the children turned down the track. Ella, having found her tongue, chattered eagerly. Arthur Henty strolled beside them, smoking, his reins over his arm. Mirry wanted to ride his horse.
+“Nobody rides this horse but me,” Henty said. “She’d throw you into the middle of next week.”
+“I can ride,” Mirry said; “ride like a flea, the boys say.”
+She was used to straddling any pony or horse her brothers had in the yard, and they had a name as the best horse-breakers in the district.
+Henty laughed. “But you couldn’t ride Beeswing,” he said. “She doesn’t let anybody but me ride her. You can sit on, if you like; she won’t mind that so long as I’ve got hold of her.”
+The stirrup was too high for Mirry to reach, so he picked her up and put her across the saddle. The mare shivered and shrank under the light shock of Mirry’s landing upon her, but Arthur Henty talked to her and rubbed her head soothingly.
+“It’s all right﻿ ﻿… all right, old girl,” he muttered. “Think it was one of those stinging flies? But it isn’t, you see. It’s only Mirry Flail. She says she’s a flea of a rider. But you’d learn her, wouldn’t you, if you got off with her by yourself?”
+Ella giggled softly, peering at Mirry and Henty and at the beautiful golden-red chestnut he was leading. Ed Ventry had put Sophie on his coach horses sometimes. He had let her go for a scamper with Potch on an old horse or a likely colt now and then; but she knew she did not ride well﻿—not as Mirry rode.
+They walked along the dusty road together when they had left the tank paddock, Mirry chattering from Beeswing’s back, Sophie, with Ella clinging to one hand, on the other side of Henty. But Mirry soon tired of riding a led horse at a snail’s pace. When a sulphur-coloured butterfly fluttered for a few minutes over a wild tobacco plant, she slid from the saddle, on the far side, and was off over the plains to have another look at the butterfly.
+Ella was too shy or too frightened to get on the chestnut, even with Henty holding her bridle.
+“How about you, Sophie?” Arthur Henty asked.
+Sophie nodded, but before he could help her she had put her foot into the stirrup and swung into the saddle herself. Beeswing shivered again to the new, strange weight on her back.
+
+===Chinese===
+
+亨蒂说他要进新镇，可以陪她们走一段。他把苏菲给的花塞进鞍袋；她带着孩子们转下小径。埃拉开了口匣子，叽叽喳喳说个不停。阿瑟·亨蒂抽着烟，缰绳搭在胳膊上，缓步走在旁边。米丽想骑他的马。
+“这马除了我谁也不驮，”亨蒂说。“她能把你甩到下礼拜三去。”
+“我会骑，”米丽说；“骑得像跳蚤，小伙子们都这么说。”
+她惯了跨坐她哥哥们圈在院里的随便什么马驹，他们家是全区有名的最好的驯马手。
+亨蒂笑了。“可你骑不了‘蜂翼’（Beeswing），”他说。“除了我她谁也不让上背。你可以坐一坐；只要我牵着她，她不碍事。”
+马镫太高，米丽够不着；他把她抱起来，横放上马鞍。米丽轻轻一落，母马一颤、一缩；阿瑟·亨蒂同她说话，揉她的头，安抚她。
+“没事……没事，好姑娘，”他喃喃道。“当是那种叮人的蝇子了？可不是，你瞧。只是米丽·弗莱尔。她说她骑马像只跳蚤。可要是你自个儿带她出去遛遛，你准能教会她，对不对？”
+埃拉轻轻咯咯地笑，偷眼看米丽、亨蒂，还有他牵着的这匹金红色的俊俏栗毛马。埃德·文特里有时把苏菲抱上他的班车马；偶尔也让她同波奇骑一匹老马或一匹看好的驹子撒欢；可她知道自己骑得不精——不像米丽那样。
+出了蓄水塘围场，他们一同走上尘土的大路：米丽在“蜂翼”背上说个没完，苏菲牵着埃拉，走在亨蒂另一边。可骑着匹被人牵着、蜗牛似的马，米丽很快就腻了。一只硫磺色的蝴蝶在一株野烟树上盘桓了几分钟，她从另一侧滑下鞍，跑过平原，又追蝴蝶去了。
+埃拉太腼腆、也太害怕，不敢上那匹栗毛马，哪怕亨蒂替她攥着缰绳。
+“你呢，苏菲？”阿瑟·亨蒂问。
+苏菲点头；不等他扶，她一脚踩进马镫，自己荡进了鞍子。“蜂翼”背上又压上这个新的、陌生的分量，又是一颤。
+
+===Original===
+
+Henty held her, muttering soothingly. They went on again.
+After a while, with a shy glance, and as if to please him, Sophie began to sing, softly at first, so as not to startle the mare, and then letting her voice out so that it rippled as easily and naturally as a bird’s. Henty, walking with a hand on the horse’s bridle beside her, heard again the song she had been singing in the tank paddock.
+Ella was supposed to be carrying Sophie’s flowers. She did not know she had dropped nearly half of them, and that they were lying in a trail all along the dusty road.
+Henty did not speak when Sophie had finished. His pipe had gone out, and he put it in his pocket. The stillness of her audience of two was so intense that to escape it Sophie went on singing, and the chestnut did not flinch. She went quietly to the pace of the song, as though she, too, were enjoying its rapture and tenderness.
+Then through the clear air came a rattle of wheels and jingle of harness. Mirry, running towards them from the other side of the road, called eagerly:
+“It’s the coach.﻿ ﻿… Mr. Ventry’s got six horses in, and a man with him!”
+Six horses indicated that a person of some importance was on board the coach. Henty drew the chestnut to one side as the coach approached. Mr. Ventry jerked his head in Henty’s direction when he passed and saw Arthur Henty with the Flail children and Sophie. The stranger beside him eyed, with a faint smile of amusement, the cavalcade, the girl in the black dress on the fine chestnut horse, the children with the flowers, and the young man standing beside them. The man on the coach was a clean-shaved, well-groomed, rather good-looking man of forty, or thereabouts, and his clothes and appearance proclaimed him a man of the world beyond the Ridge. His smile and stare annoyed Henty.
+“It’s Mr. Armitage,” Mirry said. “The young one. He’s not as nice as the old man, my father says﻿—and he doesn’t know opal as well﻿—but he gives a good price.”
+They had reached the curve of the road where one arm turns to the town and the other goes over the plains to Warria. Sophie slipped from the horse.
+“We’ll take the shortcut here,” she said.
+She stood looking at Arthur Henty for a moment, and in that moment Henty knew that she had sensed his thought. She had guessed he was afraid of having looked ridiculous trailing along the road with these children. Sophie turned away.
+
+===Chinese===
+
+亨蒂挽住她，喃喃地安抚。一行人又往前走。
+过了一阵，苏菲羞怯地瞟了他一眼，像是存心讨好他，唱起歌来——起初放得很轻，怕惊了母马，随后放开了嗓，让它流得像鸟鸣一样轻快自然。亨蒂一手挽着马缰走在她旁边，又听到了她在蓄水塘围场唱的那支歌。
+埃拉本该替苏菲抱着花。她不知道自己掉了快一半，那花在尘土的大路上撒了一路。
+苏菲唱完，亨蒂没有说话。他的烟斗灭了，他把它收进口袋。两个听众静得那样彻底，苏菲为了躲开那份静，只得接着唱；栗毛马一步不乱。她合着歌的步子静静地走，仿佛也在受用这份狂喜与温柔。
+随后，清亮的空气里传来车轮的隆隆和马具的叮当。米丽从路那头朝他们跑来，急切地喊：
+“班车来了。……文特里先生上了六匹马，旁边还坐着个生人！”
+上六匹马，说明车上坐着位要人。班车驶近，亨蒂把栗毛马拉到一边。经过时，文特里先生朝亨蒂这边扬了扬下巴——他看见了阿瑟·亨蒂同弗莱尔家孩子和苏菲。他身边的生人饶有兴味地微微含笑，打量这一小队人马：黑裙姑娘骑在漂亮的栗毛马上，捧花的孩子们，立在旁边的年轻人。车上那是个刮得干干净净、衣着考究、相貌相当英俊的男人，四十岁上下；那一身衣裳、那副气派，都宣告他是里奇外头那个大世界的人。他的笑和凝视惹恼了亨蒂。
+“是阿米蒂奇先生，”米丽说。“小阿米蒂奇。我爹说，他不如老先生那么和气——看欧珀的眼力也差些——可他给的价好。”
+他们走到大路的拐弯处：一岔进镇，一岔过平原去沃里亚。苏菲从马上滑下来。
+“我们抄这儿近道。”她说。
+她立定，望了阿瑟·亨蒂一眼；就在那一眼里，亨蒂知道她猜到了他的心思。她猜着了：他怕同这一群孩子一路走，落人笑话。苏菲转过身去。
+
+===Original===
+
+The young Flails bounded after her. Henty could hear their laughter when he had ridden out some distance along the road.
+From the slope of a dump Sophie saw him﻿—the chestnut and her rider loping into the sunset, and, looking after him, she finished her song.
+
+> “Caro nome che il mio cor festi primo palpitar,
+
+Le delizie dell’ amor mi dei sempre rammentar!
+
+Col pensier il mio desir a te sempre volerà,
+
+A fin l’ultimo sospir, caro nome, tuo sarà!”1
+
+The long, sweet notes and rippled melody followed Arthur Henty over the plains in the quiet air of late afternoon. But the afternoon had been spoilt for him. He was self-conscious and ill at ease about it all.
+
+===Chinese===
+
+小弗莱尔姐妹蹦蹦跳跳地追她去了。亨蒂骑行出去老远，还听得见她们的笑声。
+苏菲从一座废石堆的坡上望见他——栗毛马载着骑手，缓缓跑进落日里；她目送着他，唱完了那支歌：
+
+> “Caro nome che il mio cor festi primo palpitar，
+
+Le delizie dell' amor mi dei sempre rammentar！
+
+Col pensier il mio desir a te sempre volerà，
+
+A fin l'ultimo sospir， caro nome， tuo sarà！”1
+
+那悠长甜润的音符、流水的旋律，追着阿瑟·亨蒂越过平原，在傍晚清凉的空气里。可这个下午，对他已经败了兴。他为这一切害臊，浑身不自在。
+
+### X / 十
+===Original===
+
+“Mr. Armitage is up at Newton’s!” Paul yelled to Michael, when he saw him at his back door a few minutes after Sophie had given him the news.
+“Not the old man?” Michael inquired.
+“No, the young ’un.”
+Word was quickly bruited over the fields that the American, one of the best buyers who came to the Ridge, had arrived by the evening coach. He invariably had a good deal of money to spend, and gave a better price than most of the local buyers.
+Dawe P. Armitage had visited Fallen Star Ridge from the first year of its existence as an opal field, and every year for years after that. But when he began to complain about aches and pains in his bones, which he refused to allow anybody to call rheumatism, and was assured he was well over seventy and that the long rail and sea journey from New York City to Fallen Star township were getting too much for him, he let his son, whom he had made a partner in his business, make the journey for him. John Lincoln Armitage had been going to the Ridge for two or three years, and although the men liked him well enough, he was not as popular with them as his father had been. And the old man, John Armitage said, although he was nearly crippled with rheumatism, still grudged him his yearly visit to the Ridge, and hated like poison letting anyone else do his opal-buying.
+Dawe Armitage had bought some of the best black opal found on the Ridge. He had been a hard man to deal with, but the men had a grudging admiration for him, a sort of fellow feeling of affection because of his oneness with them in a passion for black opal. A grim, sturdy old beggar, there was a certain quality about him, a gruff humour, sheer doggedness, strength of purpose, and dead honesty within his point of view, which kept an appreciative and kindly feeling for him in their hearts. They knew he had preyed on them; but he had done it bluntly, broadly, and in such an off-with-the-gloves-lads-style, that, after a good fight over a stone and price, they had sometimes given in to him for sheer amusement, and to let him have the satisfaction of thinking he had gained his point.
+Usually he set his price on a stone and would not budge from it. The gougers knew this, and if their price on a stone was not Dawe Armitage’s, they did not waste breath on argument, except to draw the old boy and get some diversion from his way of playing them.
+
+===Chinese===
+
+“阿米蒂奇先生到牛顿家了！”苏菲把消息告诉他几分钟之后，保罗看见迈克尔在后门口，朝他嚷。
+“不是老头儿吧？”迈克尔问。
+“不是，是小阿米蒂奇。”
+消息飞快传遍矿场：那个美国人——来里奇的最上等收购商之一——坐晚班车上来了。他照例带着一大笔要花的钱，给的价比本地多数收购商都好。
+落星里奇成为欧珀矿场的第一年起，道·P·阿米蒂奇年年来，一连来了许多年。后来他开始抱怨骨头里这里疼那里痛——又不许任何人管它叫风湿——又被人提醒他早过了七十、从纽约城到落星镇这一路火车加轮船的长途他吃不消了，才让他那入了伙的儿子替他跑。约翰·林肯·阿米蒂奇来里奇已两三年；汉子们虽也喜欢他，却不及喜欢他父亲。而老头儿，据约翰·阿米蒂奇说，虽然风湿得几乎瘸了，仍旧舍不得他一年一趟的里奇之行，恨得要命让人代他收欧珀。
+里奇出过的一些最好的黑欧珀，是道·阿米蒂奇买走的。他是个难对付的主；可汉子们对他存着一份勉强的敬慕，一种同气连枝的情分——因为他同他们一样为黑欧珀痴。一个严酷、硬扎的老家伙，他身上有某种东西——粗砺的幽默、十足的拗劲、意志的力气，和他那套立场之内的绝对诚实——叫人心里对他留着一份赏识与善意。他们知道他刮了他们的油；可他刮得直来直去、大手大脚，那副“撸起袖子来吧伙计们”的派头，叫人在一块石头、一个价钱的好斗之后，有时干脆让给他，只为图个乐，也让老头儿享受享受“赢家”的满足。
+照例，他给一块石头开好价，就一步不让。掘矿人都知道。若自己的价不是道·阿米蒂奇的价，他们也不费口舌，只拿老头儿逗个乐，从他摆布他们的路数里寻点消遣。
+
+===Original===
+
+If a man had a good stone and did not think anyone else was likely to give him his figure, sometimes he sold ten minutes before the coach Armitage was going down to town by, left Newton’s. But, three or four times, when a stone had taken his fancy and a miner was obdurate, the old man, with his mind’s eye full of the stone and the fires in its dazzling jet, had suddenly sent for it and its owner, paid his price, and pocketed the stone. He had wrapped up the gem, chuckling in defeat, and rejoicing to have it at any price. As a rule he made three or four times as much as he had given for opals he bought on the Ridge, but to Dawe Armitage the satisfaction of making money on a transaction was nothing like the joy of putting a coveted treasure into his wallet and driving off from Fallen Star with it.
+A gem merchant of considerable standing in the United States, Dawe Armitage’s collection of opals was world famous. He had put black opal on the market, and had been the first to extol the splendour of the stones found on Fallen Star Ridge. So different they were from the opal found on Chalk Cliffs, or in any other part of the world, with the fires in jetty potch rather than in the clear or milky medium people were accustomed to, that at first timid and conventional souls were disturbed and repelled by them. “They felt,” they said, “that there was something occultly evil about black opal.” They had a curious fear and dread of the stones as talismans of evil. Dawe Armitage scattered the quakers like chaff with his scorn. They could not, he said, accept the magnificent pessimism of black opal. They would not rejoice with pagan abandonment in the beauty of those fires in black opal, realising that, like the fires of life, they owed their brilliance, their transcendental glory, to the dark setting. But every day the opals made worshippers of sightseers. They mesmerised beholders who came to look at them.
+When the coach rattled to a standstill outside the hotel, Peter Newton went to the door of the bar. He knew John Armitage by the size and shape of his dust-covered overalls. Armitage dismounted and pulled off his gloves. Peter Newton went to meet him.
+Armitage gripped his hand.
+“Mighty glad to see you, Newton,” he said, “and glad to see the Ridge again. How are you all?”
+Newton smiled, giving him greeting in downright Ridge style.
+“Fine,” he said. “Glad to see you, Mr.
+
+===Chinese===
+
+谁有块好石头、又料定别人出不到他的数，有时就赶在阿米蒂奇回城的班车离店前十分钟卖给他。可有那么三四回，一块石头迷住了他、矿主义死硬，老头儿满脑子那块石头、那黑玉里跳动的火，忽然打发人把石头连同主人一起请了来，照价付钱，揣进兜里。他把宝石包起来，败阵的当口还咯咯地笑，庆幸不论什么价总算到手。照例，他在里奇收的欧珀，转手能挣三四倍；可对道·阿米蒂奇，一桩买卖挣钱的滋味，远远比不上把一件心尖上的宝贝塞进皮夹、带着它驶离落星的那份欢喜。
+在美国珠宝行里有相当地位的道·阿米蒂奇，他收藏的欧珀世界闻名。是他把黑欧珀推上市面；也是他头一个张扬落星里奇所出石头的华彩。这些石头同白垩崖或世上任何地方出的欧珀那样不同——火彩燃在黑玉的母岩里，不在人们看惯的清亮或乳白的底子里——起初，胆小守旧的人见了竟不安、竟排斥。“他们觉得，”他们说，“黑欧珀里有一种邪门的魔力。”他们对这种石头怀有一种古怪的惧怕，当它是恶的符咒。道·阿米蒂奇用他的轻蔑，把那些胆小鬼扬得像糠皮。他说，他们领受不了黑欧珀那份壮丽的悲观主义；不肯怀着异教的狂放，为黑欧珀里那些火的美而欢跃——不肯懂得：正如生命之火，它们的辉煌、它们的超凡的荣光，正归功于那黑色的底衬。而欧珀呢，天天把看客变成礼拜者。来观瞻的人，个个被它们施了催眠。
+班车在酒店外咔哒一声停住，彼得·牛顿走到酒吧门口。凭那身蒙尘的工装的大小形状，他就认出了约翰·阿米蒂奇。阿米蒂奇下了车，摘下手套。彼得·牛顿迎上去。
+阿米蒂奇攥住他的手。
+“见着你还真高兴，牛顿，”他说，“又见着里奇，也高兴。各位都好？”
+牛顿笑了，用里奇人直来直去的路数还礼。
+“好，”他说。“见着你也高兴，阿米蒂奇
+
+===Original===
+
+Armitage.”
+When he got indoors, Armitage threw off his coat. He and Peter had a drink together, and then he went to have a wash and brush up before dinner. Mrs. Newton came from the kitchen; she was pleased to see Mr. Armitage, she said, and he shook hands with her and made her feel that he was really quite delighted to see her. She spent a busy hour or so making the best of her preparations for the evening meal, so that he might repeat his usual little compliments about her cooking. Armitage had his dinner in a small private sitting-room, and strolled out afterwards to the veranda to smoke and yarn with the men.
+He spent the evening with them there, and in the bar, hearing the news of the Ridge and gossiping genially. He had come all the way from Sydney the day before, spent the night in the train, and had no head for business that night, he said. When he yarned with them, Fallen Star men had a downright sense of liking John Armitage. He was a good sort, they told each other; they appreciated his way of talking, and laughed over the stories he told and the rare and racy Americanisms with which he flavoured his speech for their benefit.
+When he exerted himself to entertain and amuse them, they were as pleased with him as a pack of women. And John Lincoln Armitage pleased women, men of the Ridge guessed, the women of his own kind as well as the women of Fallen Star who had talked to him now and then. His eyes had a mild caress when they rested on a woman; it was not in the least offensive, but carried challenge and appeal﻿—a suggestion of sympathy. He had a thousand little courtesies for women, the deference which comes naturally to “a man of the world” for a member of “the fair sex.” Mrs. Newton was always flattered and delighted after a talk with him. He asked her advice about opals he had bought or was going to buy, and, although he did not make use of it very often, she was always pleased by his manner of asking. Mrs. George Woods and Mrs. Archie Cross both confessed to a partiality for Mr. Armitage, and even Mrs. Watty agreed that he was “a real nice man”; and when he was in the township Mrs. Henty and one of the girls usually drove over from the station and took him back to Warria to stay a day or two before he went back to Sydney on his return journey to New York.
+
+===Chinese===
+
+先生。”
+进了屋，阿米蒂奇脱下外衣。他同比得喝了一杯，随后梳洗掸尘，预备吃晚饭。牛顿太太从厨房出来；她说见着阿米蒂奇先生真高兴；他同她握手，叫她觉出他是真见着她高兴。她忙了个把钟头，把晚饭拾掇到最好，好叫他照例再夸一夸她的手艺。阿米蒂奇在一间小起居间用了饭，随后踱到游廊上，同比子们抽烟闲聊。
+他同他们在游廊上、在酒吧里消磨了一晚：听里奇的新闻，和和气气地扯闲篇。他前一天从悉尼一路赶来，在火车上过的夜，当晚谈不得生意，他说。同他闲聊时，落星人对约翰·阿米蒂奇有一份直截的好感。他是把好手，他们彼此说；他们喜欢他说话的路数，笑他讲的故事，笑他为他们添的那些地道而够味的美国腔。
+他卖力气逗他们乐时，他们欢喜得像一群娘们儿。而约翰·林肯·阿米蒂奇讨娘们儿喜欢，里奇人都掂得出——他那一路的，同落星这些偶尔同他说过话的，一样。他的眼睛落在女人身上时，带着一层轻轻的爱抚；一点不冒犯，却含着挑逗与恳请——一丝体贴的暗示。对女人，他有一千种小殷勤，那种“场面人”对“脂粉队”自然而然的风光。牛顿太太每回同他谈过话，总是又得意又受用。他买了什么欧珀、要买什么，都来讨她的主意；虽说十次里用不上一回，可他讨主意的那副样子，回回叫她欢喜。乔治·伍兹太太同阿奇·克罗斯太太都认账偏爱阿米蒂奇先生几分；连瓦蒂太太也承认他“是个真正体面的人”；他到镇上时，亨蒂太太照例带着一位小姐从牧场赶车过来，接他回沃里亚住上一两天，再让他回悉尼、转纽约。
+
+===Original===
+
+Armitage was very keen to know whether there had been any sensational finds on the Ridge during the year, and all about them. He wanted to know who had been getting good stuff, and said that he had bought Jun’s stones in Sydney. The men exclaimed at that.
+“I was surprised to hear,” John Armitage said, “what happened to the other parcel. You don’t mean to say you think Charley Heathfield﻿—?”
+“We ain’t tried him yet,” Watty remarked cautiously, “but the evidence is all against him.”
+Rouminof thrust himself forward, eager to tell his story. Realising the proud position he might have been in this night with the opal-buyer if he had had his opals, tears gathered in his eyes as he went over it all again.
+Armitage listened intently.
+“Well, of all the rotten luck!” he exclaimed, when Paul had finished. “Have another whisky, Rouminof? But what I can’t make out,” he added, “is why, if he had the stones, Charley didn’t come to me with them.﻿ ﻿… I didn’t buy anything but Jun’s stuff before I came up here﻿ ﻿… and he just said it was half the find he was showing me. Nice bit of pattern in that big black piece, eh? If Charley had the stones, you’d think he’d ’ve come along to me, or got Jun, or somebody to come along for him.﻿ ﻿…”
+“I don’t know about that.” George Woods felt for his reasons. “He wouldn’t want you﻿—or anybody else to know he’d got them.”
+“That’s right,” Watty agreed.
+“He’s got them all right,” Ted Cross declared. “You see, I seen him taking Rummy home that night﻿—and he cleared out next morning.”
+“I guess you boys know best.” John Armitage sipped his whisky thoughtfully. “But I’m mad to get the rest of the stones. Tell you the truth, the old man hasn’t been too pleased with my buying lately﻿ ﻿… and it would put him in no end of a good humour if I could take home with me another packet of gems like the one I got from Jun. Jun knew I was keen to get the stones﻿ ﻿… and I can’t help thinking﻿ ﻿… if he knew they were about, he’d put me in the way of getting them﻿ ﻿… or them in my way﻿—somehow. You don’t think﻿ ﻿… anybody else could have been on the job, and﻿ ﻿… put it over on Charley, say.﻿ ﻿…”
+His eyes went over the faces of the men lounging against the bar, or standing in groups about him. Michael was lifting his glass to drink, and, for the fraction of a second the opal-buyer’s glance wavered on his face before it passed on.
+
+===Chinese===
+
+阿米蒂奇急于知道这一年里奇可有什么轰动的发现，前前后后都要知道。他打听谁挖到了好货，并说琼那批石头是他在悉尼买的。汉子们听了直咂嘴。
+“我倒听说，另一包出了事，叫我吃了一惊，”约翰·阿米蒂奇说。“你们不是要告诉我，你们疑查利·希思菲尔德——？”
+“还没审他呢，”瓦蒂谨慎地说，“可证据全冲着他。”
+鲁米诺夫挤上前来，急着要讲他的故事。想到若不是丢了欧珀、今晚他在收购商面前本可以站上的那份得意位置，他一路重讲，眼泪又聚上眼眶。
+阿米蒂奇凝神听着。
+“嚯，这运气烂得可以！”保罗讲完，他喊道。“再来一杯威士忌，鲁米诺夫？只是我闹不明白，”他接着说，“查利手里要真有那些石头，干吗不来找我。…我上来之前，除了琼那包，什么也没收……他也只说，给我看的这一包是那回的一半。那块大黑石头花纹不赖，呃？查利要真有那批石头，你们想，他该来找我，或者拉琼、拉谁替他来才对。…”
+“那可说不准。”乔治·伍兹找着话说。“他不会愿你——也不愿任何别人知道石头在他手里。”
+“正是。”瓦蒂附和。
+“石头笃定在他手里，”特德·克罗斯断言。“你们想，那晚是我看着他把‘酒鬼’送回家的——第二天一早他就跑了。”
+“你们各位最清楚。”约翰·阿米蒂奇若有所思地呷着威士忌。“可我想那批剩下的石头想得要命。跟你们说句实话，老头儿对我最近的收购不太痛快……要是我能再带一包琼那样的好货回去，保管他乐开花。琼知道我想那批石头想得紧……我总忍不住想……他要是知道石头就在近旁，他会给我指条道……或者把它们送到我道上——总有法子。你们不觉得……也可能是别人插的手，把查利……给黑了？”
+他的眼睛挨个扫过倚着吧台的、围成堆站着的脸。迈克尔正举杯要喝；这位收购商的目光在他脸上虚了一下——只一瞬——便滑了过去。
+
+===Original===
+
+“Not likely,” George Woods said dryly.
+Recognising the disfavour his suggestion raised, Armitage brushed it aside.
+“I don’t think so, of course,” he said.
+And although he did not speak to him, or even look at him closely again, John Armitage was thinking all the evening of the quiver, slight as the tremor of a moth’s wing, on Michael’s face, when that inquiry had been thrown out.
+
+===Chinese===
+
+“不至于。”乔治·伍兹干巴巴地说。
+见自己这个提议招人不待见，阿米蒂奇把它掸开了。
+“我当然也不这么想。”他说。
+整晚，他再没同迈克尔说话，甚至没再细看他一眼；可约翰·阿米蒂奇心里翻来覆去，全是那一颤——轻得像蛾翅的一抖——那句话抛出去时，迈克尔脸上的那一颤。
+
+### XI / 十一
+===Original===
+
+Armitage was busy going over parcels of stone and bargaining with the men for the greater part of the next day. He was beginning to have more of Dawe Armitage’s zest for the business; and, every time they met, Ridge men found him shrewder, keener. His manner was genial and easygoing with them; but there was a steel band in him somewhere, they were sure.
+The old man had been bluff, and as hard as nails; but they understood him better than his son. John Armitage, they knew, was only perfunctorily interested opal-buying at first; he had gone into it to please the old man, but gradually the thing had taken hold of him. He was not yet, however, anything like as good a judge of opal, and his last buying on the Ridge had displeased his father considerably. John Armitage had bought several parcels of good-looking opal; but one stone, which had cost £50 in the rough, was not worth £5 when it was cut. A grain of sand, Dawe Armitage swore he could have seen a mile away, went through it, and it cracked on the wheel. A couple of parcels had brought double what had been paid for them; but several stones John had given a good price for were not worth half the amount, his father had said.
+George Woods and Watty took John Armitage a couple of fine knobbies during the morning, and the Crosses had shown him a parcel containing two good green and blue stones with rippled lights; but they had more on the parcel than Armitage felt inclined to pay, remembering the stormy scene there had been with the old man over that last stone from Crosses’ mine which had cracked in the cutter’s hands. Towards the end of the day Mr. Armitage came to the conclusion, having gone over the stones the men brought him, and having bought all he fancied, that there was very little black opal of first quality about. He was meditating the fact, leaning back in his chair in the sitting-room Newton had reserved for him to see the gougers in, some pieces of opal, his scales and microscope on the table before him, when Michael knocked.
+Absorbed in his reflections, realising there would be little to show for the trouble and pains of his long journey, and reviewing a slowly germinating scheme and dream for the better output of opal from Fallen Star, John Armitage did not at first pay any attention to the knock.
+He had been thinking a good deal of Michael in connection with that scheme.
+
+===Chinese===
+
+第二天大半天，阿米蒂奇都在翻检一包包石头，同比子们讨价还价。他身上渐渐添了道·阿米蒂奇那份生意痴；里奇人每回碰见他，都觉得他更精、更锐。他对他们照旧随和好说话；可他们笃定，他身上哪儿有一道钢箍。
+老头儿直来直去，硬得像钉子；可他们比懂儿子更懂他。约翰·阿米蒂奇起先干收欧珀这行，他们知道，不过是敷衍；他是哄老头儿高兴才入的行，谁知渐渐叫这东西攥住了。可他看欧珀的眼力还差得远，上一回在里奇的收购，就叫他父亲相当不痛快。约翰·阿米蒂奇收过几包像样的欧珀；可有一块，粗料花了50镑，切出来值不了5镑。一粒沙——道·阿米蒂奇赌咒说他隔着一英里都看得见——穿心而过，上轮就裂了。有两包转手挣了一倍；可另几块他出了好价的石头，他父亲说，值不到半价。
+上午，乔治·伍兹同瓦蒂给他送去两块好结核；克罗斯家兄弟也给他看过一包，里面有两块蓝绿的好石，波光粼粼；可他们的要价超出了阿米蒂奇肯出的数——他记得为上一块克罗斯家矿上出的石头，老头儿同他们闹过一场多大的风波：那块石头在切割师傅手里裂了。这天快完时，阿米蒂奇先生把汉子们送来的石头翻检完毕，中意的也全买了，得出结论：市面上头等成色的黑欧珀，几乎没有。他正琢磨这个事实，仰在椅背上——就在牛顿专门给他接待掘矿人的那间起居间里，桌上摊着几件欧珀、他的天平和显微镜——迈克尔敲门了。
+约翰·阿米蒂奇想得入神：这一趟长途跋涉眼看收获寥寥；又在心里翻晒那个缓缓发芽的方案与梦——怎样让落星多出欧珀——一时没理会敲门声。
+为着那个方案，他想迈克尔已经想了很久了。
+
+===Original===
+
+Michael, he knew, would be his chief opponent, if ever he tried putting it into effect. When he had outlined his idea and vaguely formed plans to his father, Dawe Armitage would have nothing to do with them. He swept them aside uncompromisingly.
+“You don’t know what you’re up against,” he said. “There isn’t a man on the Ridge wouldn’t fight like a polecat if you tried it on ’em. Give ’em a word of it﻿—and we quit partnership, see? They wouldn’t stand for it﻿—not for a second﻿—and there’d be no more black opal for Armitage and Son, if they got any idea on the Ridge you’d that sort of notion at the back of your head.”
+But John Armitage refused to give up his idea. He went to it as a dog goes to a planted bone﻿—gnawed and chewed over it, contemplatively.
+He had made this trip to Fallen Star with little result, and he was sure a system of working the mines on scientific, up-to-date lines would ensure the production of more stone. He wanted to talk organisation and efficiency to men of the Ridge, to point out to them that organisation and efficiency were of first value in production, not realising Ridge men considered their methods both organised and efficient within their means and for their purposes.
+Michael knocked again, and Armitage called:
+“Come in!” When he saw who had come into the room, he rose and greeted Michael warmly.
+“Oh, it’s you, Michael!” he said, with a sense of guilt at the thoughts Michael had interrupted. “I wondered what on earth had become of you. The old man gave me no end of messages, and there are a couple of magazines for you in my grip.”
+“Thank you, Mr. Armitage,” Michael replied.
+“Well, I hope you’ve got some good stuff,” Armitage said.
+Michael took the chair opposite to him on the other side of the table. “I haven’t got much,” he said.
+“I remember Newton told me you’ve been having rotten luck.”
+“It’s looked up lately,” Michael said, the flickering wisp of a smile in his eyes. “The boys say Rummy’s a luck-bringer.﻿ ﻿… He’s working with me now, and we’ve been getting some nice stone.”
+He took a small packet of opal from his pocket and put it on the table. It was wrapped in newspaper. He unfastened the string, turned back the cotton-wool in which the pieces of opal were packed, and spread them out for Armitage to look at.
+Armitage went over the stones. He put them, one by one, under his microscope, and held them to and from the light.
+
+===Chinese===
+
+他知道，那方案真要推行，迈克尔就是他头号对头。他把想法向父亲摆过，也粗粗拟过计划；道·阿米蒂奇听都不听，一刀斩断。
+“你不知道你对付的是什么人，”他说。“真敢往里奇人身上试，里奇哪个不跟你玩命？给他们漏半个字——咱们就拆伙，明白？他们容不得这个——半秒也容不得——里奇人只要疑到你脑子里存着那种念头，阿米蒂奇父子就再别想见到黑欧珀。”
+可约翰·阿米蒂奇不肯撒手。他对它，就像狗对一根埋下的骨头——蹲在一旁，翻来覆去地咂。
+这一趟落星之行收成寥寥，他更确信：照科学的、时新的路子开矿，才保得了一定的产量。他想对里奇人讲组织、讲效率，想叫他们明白：组织与效率才是生产的第一价值——他不明白，里奇人早认为，就他们的财力、为他们的目的，他们的法子既有组织又有效率。
+迈克尔又敲了一回，阿米蒂奇唤：
+“进来！”看清进来的是谁，他起身热络地招呼迈克尔。
+“哦，是你，迈克尔！”他说，迈克尔撞断的那串念头，叫他心里微微一虚。“我还当你上哪儿去了。老头儿托我带的口信一大堆，提包里还有你的两本杂志。”
+“谢谢你，阿米蒂奇先生。”迈克尔应道。
+“呃，盼着你有好货，”阿米蒂奇说。
+迈克尔在桌子对面那张椅子上坐下。“没多少。”他说。
+“记得牛顿同我说过，你近来手气烂透了。”
+“这阵子抬头了，”迈克尔说，眼里一掠那丝闪动的笑。“小伙子们说‘酒鬼’是个招福的。……他如今同我搭伙，我们得了几块好石头。”
+他从口袋里掏出一小包欧珀放上桌，报纸包的。他解开绳，翻开包着的棉絮，把石头摊开给阿米蒂奇看。
+阿米蒂奇逐块过目。他把它们一块块放到显微镜下，又对着光移近移远。
+
+===Original===
+
+“That’s a nice bit of colour, Michael,” he said, admiring a small piece of grey potch with a black strain which flashed needling rays of green and gold. “A little bit more of that, and you’d be all right, eh?”
+Michael nodded. “We’re on a streak now,” he said. “It ought to work out all right.”
+“I hope it will.” Armitage held the piece of opal to the light and moved it slowly. “Rouminof’s working with you now﻿—and Potch, they tell me?”
+Michael nodded.
+“Pretty hard on him, Charley’s getting away with his stones like that!”
+John Armitage probed the quiet eyes of the man before him with a swift glance.
+“You’re right there, Mr. Armitage,” Michael said. “Harder on Paul than it would have been on anybody else. He’s got the fever pretty bad.”
+Armitage laughed, handling a stone thoughtfully.
+“I gave Jun a hundred pounds for his big stone. I’d give the same for the other﻿—if I could lay my hands on it, though the boys say it wasn’t quite as big, but better pattern.”
+“That’s right,” Michael said.
+Silence lay between them for a moment.
+“What have you got on the lot, Michael?” Armitage asked, picking up the stones before him and going over them absentmindedly.
+“A tenner,” Michael said.
+Usually a gouger asked several pounds more than he expected to get. John Armitage knew that; Michael knew he knew it. Armitage played with the stones, hesitated as though his mind were not made up. There was not much more than potch and colour in the bundle. He went over the stones with the glass again.
+“Oh well, Michael,” he said, “we’re old friends. I won’t haggle with you. Ten pounds﻿—your own valuation.”
+He would get twice as much for the parcel, but the price was a good one. Michael was surprised he had conceded it so easily.
+Armitage pulled out his chequebook and pushed a box of cigars across the table. Michael took out his pipe.
+“If you don’t mind, Mr. Armitage,” he said, “I’m more at home with this.”
+“Please yourself, Michael,” Armitage murmured, writing his cheque.
+When Michael had put the cheque in his pocket, Armitage took a cigar, nipped and lighted it, and leaned back in his chair again.
+“Not much big stuff about, Michael,” he remarked, conversationally.
+“George Woods had some good stones,” Michael said.
+Armitage was not enthusiastic. “Pretty fair. But the old man will be better pleased with the stuff I got from Jun Johnson than anything else this trip.﻿ ﻿…
+
+===Chinese===
+
+“这一小片矿彩不赖，迈克尔，”他夸的是一小块灰母岩，夹一道黑线，闪出针一样的绿光金光。“再多这么一点，你就翻身了，呃？”
+迈克尔点头。“我们正走一线，”他说。“该能出息。”
+“但愿如此。”阿米蒂奇举着那块欧珀对光，慢慢转动。“鲁米诺夫如今同你一起干——还有波奇，他们告诉我？”
+迈克尔点头。
+“查利那样卷走他的石头，够他受的！”
+约翰·阿米蒂奇飞快一瞥，探着面前这双沉静的眼睛。
+“这话不假，阿米蒂奇先生，”迈克尔说。“落在保罗身上，比落在谁身上都重。他的热病重得很。”
+阿米蒂奇笑了，若有所思地捻着一块石头。
+“琼那块大的，我给了100镑。另一块我出同样的价——只要摸得着它；虽说小伙子们说它块头不及那块，花纹更好。”
+“是这么回事。”迈克尔说。
+两人静了一刻。
+“这一堆你开的什么价，迈克尔？”阿米蒂奇问，拾起面前的石头，心不在焉地又过一遍。
+“十镑。”迈克尔说。
+掘矿人开价，照例要比心里数多几镑。约翰·阿米蒂奇懂；迈克尔也知道他懂。阿米蒂奇把玩着石头，迟疑着，像拿不定主意。这一包里，母岩和矿彩之外本没有多少货。他又拿镜片看了一遍。
+“呃，迈克尔，”他说，“咱们是老朋友了。我不同你磨牙。十镑——按你自己的估价。”
+这一包他转手能挣一倍；可这个价也算好价了。迈克尔倒意外他让得这样爽快。
+阿米蒂奇抽出支票簿，把一盒雪茄往桌对面一推。迈克尔掏出烟斗。
+“不介意吧，阿米蒂奇先生，”他说，“我使这个更顺手。”
+“随你，迈克尔。”阿米蒂奇咕哝着，写他的支票。
+迈克尔把支票收进口袋；阿米蒂奇取一支雪茄，剪了点上，又往椅背上一靠。
+“市面上大货不多，迈克尔。”他闲话道。
+“乔治·伍兹有几块好石头。”迈克尔说。
+阿米蒂奇不热心。“还凑合。可这一趟，最叫老头儿得意的，还得数我从琼·约翰逊手里收的那批。…
+
+===Original===
+
+I’d give a good deal to get the almond-shaped stone in that other parcel.”
+Michael realised Mr. Armitage had said the same thing to him before. He wondered why he had said it to him﻿—what he was driving at.
+“There were several good stones in Paul’s parcel,” he said.
+His clear, quiet eyes met John Armitage’s curious, inquiring gaze. He was vaguely discomfited by Armitage’s gaze, although he did not flinch from it. He wondered what Mr. Armitage knew, that he should look like that.
+“It’s been hard on Rouminof,” Armitage murmured again.
+Michael agreed.
+“After the boys making Jun shell out, too! It doesn’t seem to have been much use, does it?”
+“No,” Michael said.
+“And they say he was going to take that girl of his down to Sydney to have her trained as a singer. She can sing, too. But her mother, Michael﻿—I heard her in *Dinorah*﻿ ﻿… when I was a little chap.” Enthusiasm lighted John Armitage’s face. “She was wonderful.﻿ ﻿… The old man says people were mad about her when she was in New York.﻿ ﻿… It was said, you know, she belonged to some aristocratic Russian family, and ran away with a rascally violinist﻿—Rouminof. Can you believe it?﻿ ﻿… Went on the stage to keep him.﻿ ﻿… But she couldn’t stand the life. Soon after she was lost sight of.﻿ ﻿… I’ve often wondered how she drifted to Fallen Star. But she liked being here, the old man says.”
+Michael nodded. There was silence between them a moment; then Michael rose to go. The opal-buyer got up too, and flung out his arms, stretching with relief to be done with his day’s work.
+“I’ve been cooped in here all day,” he said. “I’ll come along with you, Michael. I’d like to have a look at the Punti Rush. Can you walk over there with me?”
+“ ’Course I can, Mr. Armitage,” Michael said heartily.
+They walked out of the hotel and through the town towards the rush, where half a dozen new claims had been pegged a few weeks before.
+Snowshoes passed then going out of the town to his hut, swinging along the track and gazing before him with the eyes of a seer, his fine old face set in a dream, serene dignity in every line of his erect and slowly-moving figure.
+Armitage looked after him.
+“What a great old chap he is, Michael,” he exclaimed. “You don’t know anything about him﻿ ﻿… who he is, or where he comes from, do you?”
+“No,” Michael said.
+“How does he live?”
+“Noodles.”
+“He’s never brought me any stone.”
+
+===Chinese===
+
+另一包里那块杏仁形的，我出大价钱也愿意。”
+迈克尔觉出，这话阿米蒂奇先生已对他说过一遍。他纳罕他为什么偏对他说——意在什么。
+“保罗那一包里，有好几块好石头。”他说。
+他那双清亮安静的眼睛，迎住约翰·阿米蒂奇那道古怪的、探询的注视。那注视叫他隐隐发窘，可他没有避开。他纳罕阿米蒂奇先生知道些什么，才拿这样一双眼睛看人。
+“鲁米诺夫够苦的。”阿米蒂奇又低声道。
+迈克尔同意。
+“何况小伙子们还逼着琼把账分清了！瞧着没起多大作用，是不是？”
+“是。”迈克尔说。
+“他们还说，他本要带他闺女下悉尼，培养她当歌唱家。她真能唱。还有她母亲，迈克尔——我小时候听过她的《狄诺拉》（*Dinorah*）……”热忱照亮了约翰·阿米蒂奇的脸。“真了不起。……老头儿说，她在纽约那阵，人们为她疯。……据说，你知道，她出身俄国哪个贵族门第，同一个无赖琴师——鲁米诺夫——私奔了。你信得过？……为养他登了台。……可她受不住那种日子。不久就没了音信。……我常想，她怎么漂到了落星。不过她喜欢这儿，老头儿说。”
+迈克尔点头。两人静了一刻；随后迈克尔起身要走。收购商也站起，张开双臂，伸了个懒腰——一天的活计总算完了。
+“在这屋里圈了一整天，”他说。“我同你一起走走，迈克尔。想去波恩蒂抢地场看看。能陪我走走吗？”
+“当然能，阿米蒂奇先生。”迈克尔爽快地说。
+他们出了酒店，穿过镇子朝抢地场走去——几个星期前，那儿新立了六七块矿桩。
+雪鞋正从镇上回他的小屋，顺着小径大步摇荡，一双眼睛像先知似地望着前方，那张清癯的老脸罩在梦里，挺直而徐缓的身影，每一道线都是安详的尊严。
+阿米蒂奇目送他。
+“多了不起的一个老家伙，迈克尔，”他叹道。“他的来历……你们谁也不知道——他是谁、打哪儿来，对吧？”
+“对。”迈克尔说。
+“他怎么过活？”
+“捡矿。”
+“他从来没给我送过一块石头。”
+
+===Original===
+
+“Trades it with the storekeepers﻿—though the boys do say”﻿—Michael looked with smiling eyes after Snowshoes﻿—“he may be a bit of a miser, loves opal more than the money it brings.”
+Armitage’s interest deepened. “There are chaps like that. I’ve heard the old man talk about a stone getting hold of a man sometimes﻿—mesmerising him. I believe the old man’s a bit like that himself, you know. There are two or three pieces of opal he’s got from Fallen Star nothing on earth will induce him to part with. We wanted a stone for an Indian nabob’s show tiara﻿—something of that sort﻿—not long ago. I fancied that big knobby we got from George Woods; do you remember? But the old man wouldn’t part with it; not he! Said he’d see all the nabobs in the world in﻿—Hades, before they got that opal out of him!”
+Michael laughed. The thought of hard-shelled old Dawe Armitage hoarding opals tickled him immensely.
+“Fact,” Armitage continued. “He’s got a couple of stones he’s like a kid over﻿—takes them out, rubs them, and plays with them. And you should hear him if I try to get them from him.﻿ ﻿… A packet of crackers isn’t in it with the old man.”
+“The boys’d like to hear that,” Michael said.
+“There’s no doubt about the fascination the stuff exercises,” John Armitage went on. “You people say, once an opal-miner, always an opal-miner; but I say, once an opal-buyer, always an opal-buyer. I wasn’t keen about this business when I came into it﻿ ﻿… but it’s got me all right. I can’t see myself coming to this Godforsaken part of the world of yours for anything but black opal.﻿ ﻿…”
+That expression, whimsical and enigmatic, which was never very far from them, had grown in Michael’s eyes. He began to sense a motive in Armitage’s seemingly casual talk, and to understand why the opal-buyer was so friendly.
+“The old man tells a story,” Armitage continued, “of that robbery up at Blue Pigeon. You know the yarn I mean﻿ ﻿… about sticking up a coach when there was a good parcel of opal on board. Somebody did the bush-ranging trick and got away with the opal.﻿ ﻿… The thief was caught, and the stuff put for safety in an iron safe at the post office. And sight of the opals corrupted one of the men in the post office.﻿ ﻿… He was caught﻿ ﻿… and then a mounted trooper took charge of them. And the stuff bewitched him, too.﻿ ﻿… He tried to get away with it.﻿ ﻿…”
+“That’s right,” Michael murmured serenely.
+
+===Chinese===
+
+“拿它同铺子老板们换东西……不过小伙子们倒真说过”——迈克尔含笑的眼睛送着雪鞋的背影——“他兴许有点守财，爱欧珀胜过爱钱。”
+阿米蒂奇的兴味深了。“是有这么一号人。听老头儿讲过：石头有时候会攥住一个人……给他施催眠。我看老头儿自己就有点这毛病，你知道。他从落星弄回去的两三块欧珀，天塌下来也不肯撒手。不久前我们想寻一块石头，镶一顶印度王公展用的冠冕……诸如此类。我瞧中了从乔治·伍兹那儿收的那块大结核；你记得吧？可老头儿不肯给；才不呢！说想让世上所有的王公从他手里抠走那块欧珀，先见他们的阎王去！”
+迈克尔笑了。想起铁壳子一样的老道·阿米蒂奇攒欧珀的模样，他乐不可支。
+“真事，”阿米蒂奇接着说。“他有那么两块石头，宝贝得像小孩——掏出来，摩挲，把玩。要听他怎的，等我试着要——……一挂鞭炮同老头儿比，都算闷的。”
+“小伙子们爱听这个。”迈克尔说。
+“这东西的魔力，没跑，”约翰·阿米蒂奇往下说。“你们的人说，欧珀矿工干上了就是一辈子；我说，欧珀收购商干上了，也是一辈子。我入这行的时候，本也不热心……可它把我攥住了，攥得结实。要不是为黑欧珀，我想不出自己为什么会跑到你们这个天杀的角落来。…”
+迈克尔眼里，那丝从不远离的、古怪而莫测的神情，又深了一层。他开始嗅出，阿米蒂奇这场看似随口的闲谈里藏着动机，也开始明白这位收购商为什么这样亲热。
+“老头儿讲过一个故事，”阿米蒂奇接着说，“蓝鸽溪那桩劫案。你知道我指哪一段……车上载着一包好欧珀，有人剪径，抢了就跑。……贼逮住了，货存进邮局一只铁保险柜。谁知看货的邮局职员见了欧珀就坏了心。……也逮住了……随后一个骑警接手看管。那批货也把他迷住了。……他卷着它想跑。…”
+“是这么回事。”迈克尔安然低语。
+
+===Original===
+
+Armitage eyed him keenly. He could scarcely believe the story he had got from Jun, that the second parcel of stones had been exchanged after Charley got them, or that they had been changed on Paul before Charley got them from him.
+Michael guessed Armitage was sounding him by talking so much of Rouminof’s stones and the robbery. He wondered what Armitage knew﻿—whether he knew anything which would attach him, Michael, to knowledge of what had become of Paul’s stones. There was always the chance that Charley had recognised some of the opal in the parcel substituted for Paul’s, although none of the scraps were significant enough to be remembered, Michael thought, and Charley was never keen enough to have taken any notice of the sun-flash and fragments of coloured potch they had taken out of the mine during the year. The brown knobby, which Michael had kept for something of a sentimental reason, because it was the first stone he had found on Fallen Star, Charley had never seen.
+But, probably, he remarked to himself, Armitage was only trying to get information from him because he thought that Michael Brady was the most likely man on the Ridge to know what had become of the stones, or to guess what might have become of them.
+As they walked and talked, these thoughts were an undercurrent in Michael’s mind. And the undercurrent of John Lincoln Armitage’s mind, through all his amiable and seemingly inconsequential gossip, was not whether Michael had taken the stones, but why he had, and what had become of them.
+Armitage could not, at first, bring himself to credit the half-formed suspicion which that quiver of Michael’s face, when he had spoken of what Jun said, had given him. Yet they were all more or less mad, people who dealt with opal, he believed. It might not be for the sake of profit Michael had taken the stones, if he had taken them﻿—there was still a shadow of doubt in his mind. John Armitage knew that any man on the Ridge would have knocked him down for harbouring such a thought. Michael was the little father, the knight without fear and without a stain, of the Ridge. He reflected that Michael had never brought him much stone. His father had often talked of Michael Brady and the way he had stuck to gouging opal with precious little luck for many years.
+
+===Chinese===
+
+阿米蒂奇锐利地打量他。琼给他讲的那个说法——第二包石头是查利到手之后被换的，或是查利下手之前就被人从保罗身上换了——他一时还不敢信。
+迈克尔猜到了：阿米蒂奇大谈鲁米诺夫的石头、大谈那桩失窃，是在探他。他纳罕阿米蒂奇知道些什么——是否知道任何能把迈克尔同保罗石头下落的知识拴在一起的东西。查利认出顶替那包里某块欧珀的可能，总归存在；虽说那些碎料，迈克尔想，没有一块大到叫人记得住；何况这一整年里他们从矿里起出的那些日光闪、那些带色母岩的碎块，以查利那份漫不经心，从没留意过。至于那块褐色结核——迈克尔为一点近乎念旧的缘由留下的、他在落星找到的头一块石头——查利更是从来没见过。
+不过，多半，他对自己说，阿米蒂奇不过是想从他嘴里套消息：想着迈克尔·布雷迪是里奇上最可能知道那批石头下落、或猜得出下落的人。
+两人一路走一路谈；这些念头在迈克尔心里，是一股潜流。而约翰·林肯·阿米蒂奇心里那股潜流，隔着这一片和气而貌似东拉西扯的闲话，倒不是“石头是不是迈克尔拿的”，而是“为什么拿、后来又到了哪里”。
+说起琼那番话时迈克尔脸上那一颤，给了他一个半成的疑心；起初他自己都不肯认。可他相信，同欧珀打交道的人，多多少少都疯。迈克尔若真拿了石头，未必是为利——他心里还存着一星疑影。约翰·阿米蒂奇知道，这话在里奇随便哪个汉子耳朵里，都要挨一拳。迈克尔是里奇的小父亲，是无畏无瑕的骑士。他又想到，迈克尔历来卖给他的石头不多。他父亲常念叨迈克尔·布雷迪，念叨他怎么多年死守着掘欧珀，运气薄得可怜。
+
+===Original===
+
+The parcel he had sold that day was perhaps the best Michael had traded with Armitage and Son for a long time. John Armitage wondered if any man could work so long without having found good stuff, without having realised the hopes which had materialised for so many other men of the Ridge.
+They went over the new rush, inspected “prospects,” and yarned with Pony-Fence Inglewood and Bully Bryant, who had pegged out a claim there. But as Armitage and he walked back to the town discussing the outlook of the new field and the colour and potch some of the men already had to show, Michael found himself in the undertow of an uneasy imagination. He protested to himself that he was unnecessarily apprehensive, that all Armitage was trying to get from him was any information which would throw light on the disappearance of Paul’s stones. And Armitage was wondering whether Michael might not be an opal miser﻿—whether the mysterious fires of black opal might not have eaten into his brain as they had into the brains of good men before him.
+If they had, and if he had found the flaw in Michael’s armour, John Armitage realised that the way to fulfilment of his schemes for buying the mines and working them on up-to-date lines, was opened up. If Michael could be proved unfaithful to the law and ideals of Ridge, John Armitage believed the men’s faith in the fabric of their common life would fall to pieces. He envisaged the eating of moths of doubt and disappointment into the philosophy of the Ridge, the disintegration of ideas which had held the men together, and made them stand together in matters of common interest and service, as one man. He had almost assured himself that if Michael was not the thief and hoarder of the lost opals, he at least knew something of them, when a ripple of laughter and gust of singing were flung into the air not far from them.
+To Armitage it was as though some blithe spirit was mocking the discovery he thought he had made, and the fruition it promised those secret hopes of his.
+“It’s Sophie,” Michael said.
+They had come across the Ridge to the back of the huts. The light was failing; the sky, from the earth upwards where the sunset had been, the frail, limpid green of a shallow lagoon, deepening to blue, darker than indigo.
+
+===Chinese===
+
+这一天迈克尔卖的那一包，兴许是他许久以来同阿米蒂奇父子公司成交的最好的一包。约翰·阿米蒂奇纳闷：一个人干了这么久，难道从没撞到过好货，从没兑现过那么多里奇人都兑现过的指望？
+他们看遍了新抢地场，验了“前苗”，同马栏·英格尔伍德和布利·布莱恩特聊了一阵——两人在那儿圈了块矿地。可往镇子回走的路上，两人议论着新矿场的前景、议论有些人已拿得出的矿彩和母岩时，迈克尔发觉自己叫一股不安的想象拖着走。他给自己辩：自己是多虑；阿米蒂奇想从他这儿掏的，无非是任何一点能照亮保罗石头下落的消息。而阿米蒂奇也在想：迈克尔会不会是个欧珀守财奴——黑欧珀那神秘的火，会不会也像啃过前头那些好人一样，啃进了他的脑子。
+若是啃进了，若是自己真找到了迈克尔甲胄上的这道缝，约翰·阿米蒂奇明白：他买矿、按新法开采的全盘计划，路就通了。只要能证明迈克尔对里奇的法度与理想不忠，约翰·阿米蒂奇相信，汉子们对共同生活这座建筑的信心就会塌。他仿佛看见蛀虫般的疑与失望，蛀进里奇的哲学；看见那些把汉子们拴在一起、叫他们在共同利益与共同事务上如一人行事的理念，一寸寸离散。他几乎已说服自己：迈克尔就算不是那批失窃欧珀的贼和窖主，至少也知一二——就在这时，一阵笑声、一浪歌声，从他们近旁抛上了天。
+在约翰·阿米蒂奇听来，这像一个欢快的精灵，在嘲弄他自以为有了的发现，嘲弄它给他那些秘密指望许下的收成。
+“是苏菲。”迈克尔说。
+他们已斜穿过里奇，到了小屋背后。天光将尽；从落日烧过的地方向上，天空是浅湖般清透的绿，渐深为蓝，蓝得比靛青还暗。
+
+===Original===
+
+The crescent of a moon, faintly gilded, swung in the sky above the dark shapes of the huts which stood by the track to the old Flash-in-the-pan rush. The smoke of sandalwood fires burning in the huts was in the air. A goat bell tinkled.﻿ ﻿…
+Potch and Sophie were talking behind the hut somewhere; their exclamations, laughter, a phrase or two of the song Sophie was singing went through the quietness.
+And it was all this he wanted to change! John Armitage caught the revelation of the moment as he stood to listen to Sophie singing. He understood as he had never done what the Ridge stood for﻿—association of people with the earth, their attachment to the primary needs of life, the joyous flight of youthful spirits, this quiet happiness and peace at evening when the work of the day was done.
+As he came from the dumps, having said good night to Michael, he saw Sophie, a slight, girlish figure, on the track ahead of him. Her dress flickered and flashed through the trees beside the track; it was a wraithlike streak in the twilight. She was taking the milk down to Newton’s, and singing to herself as she walked. John Armitage quickened his steps to overtake her.
+
+===Chinese===
+
+一弯淡金的新月，悬在小屋黑影的上空——那些小屋立在通往“昙花一现”老抢地场的小径边。屋里燃着檀香木，烟味漫在空气里。一只羊铃叮咚。…
+波奇同苏菲正在屋后什么地方说话；他们的惊叹、笑声，还有苏菲唱着的那支歌的一两句，穿过这片寂静。
+而他想要改变的，正是这一切！约翰·阿米蒂奇立着听苏菲唱歌，一把接住了这一刻的启示。他从未这样懂得过里奇代表着什么——人同土地的相守，人对生活根本所需的依恋，少年心气的欢快飞翔，以及一天活计做完后，这黄昏的静福与安宁。
+同迈克尔道过晚安、从废石堆那边过来，他望见苏菲，一个轻盈的少女身影，在前头小径上。她的裙子在小径旁的树间明明灭灭；在暮色里像一道幽灵似的白痕。她正把奶送到牛顿家去，一路走，一路自顾自唱着。约翰·阿米蒂奇加快脚步，追了上去。
+
+### XII / 十二
+===Original===
+
+The visit of an opal-buyer ruffled ever so slightly the still surface of life on the Ridge. When Armitage had gone, he was talked of for a few days; the stones he had bought, the prices he had given for them, were discussed. Some of his sayings, and the stories he had told, were laughed over. Tricks of speech he had used, tried at first half in fun, were adopted and dropped into the vernacular of the mines.
+“Sure!” the men said as easily as an American; and sometimes, talking with each other: “You’ve got another think coming to you”; or, “See, you’ve got your nerve with you!”
+For a night or two Michael went over the books and papers John Armitage had brought him. At first he just glanced here and there through them, and then he began to read systematically, and light glimmered in his windows far into the night. He soaked the contents of two or three reviews and several newspapers before giving himself to a book on international finance in which old Armitage had written his name.
+Michael thrilled to the stimulus of the book, the intellectual excitement of the ideas it brought forth. He lived tumultuously within the four bare walls of his room, arguing with himself, the author, the world at large. Wrong and injustice enthroned, he saw in this book describing the complexities of national and international systems of finance, the subtle weaving and interweaving of webs of the moneymakers.
+This was not the effect Dawe Armitage had expected his book to have; he had expected to overawe and daze Michael with its impressive arraignment of figures and its subtle and bewildering generalisations on credit and foreign exchange. Michael’s mind had cut through the fog raised by the financier’s jargon to the few small facts beneath it all. Neither dazed nor dazzled, his brain had swung true to the magnetic meridian of his faith. Far from the book having shown him the folly and futility of any attempt against the Money Power, as Dawe Armitage, in a moment of freakish humour had imagined it might, it had filled him with such an intensity of fury that for a moment he believed he alone could accomplish the regeneration of the world; that like St. Michael of old he would go forth and slay the dragon, this chimera which was ravaging the world, drawing the blood, beauty, and joy of youth, the peace and wisdom of age; breaking manhood and womanhood with its merciless claws.
+
+===Chinese===
+
+欧珀收购商一到，里奇生活的静水面上，总会漾起几圈细纹。阿米蒂奇走后，人们还谈论了他几天；他买的石头、给的价，都被掂量过；他的几句妙语、讲的故事，被人笑着复述。他的一些口头禅，起初半开玩笑地学着说，后来竟落进矿上的土话里，成了日常。
+“Sure！（可不！）”汉子们说得同美国人一样溜；有时彼此对话：“You've got another think coming to you！（你可想岔了！）”；或者：“See, you've got your nerve with you！（瞧你这份胆气！”）
+有一两个晚上，迈克尔把约翰·阿米蒂奇带给他的书报翻了出来。起初只是东翻翻西看看，后来索性按部就班读起来，他窗里的灯光亮到后半夜。两三份评论刊物、几张报纸，他先吞下去，然后才交给老阿米蒂奇题过名的那本国际金融的书。
+这本书的刺激、它翻出来的那些思想，叫迈克尔兴奋。他在自己四壁空空的屋里活得轰轰烈烈：同自己争，同作者争，同整个世界争。在这本描述各国及国际金融体系之纷繁、描述敛钱者们蛛网织来织去的书里，他看见的是错谬与不义高坐堂上。
+这不是道·阿米蒂奇指望这本书起的作用。他本想用它那一排吓人的数字、它对信贷与外汇那套微妙绕人的泛论，把迈克尔震住、震晕。迈克尔的头脑却穿过了金融行话扬起的雾，直取底下那几件小小的实情。他没晕，也没花眼；脑子仍稳稳地指在他信念的磁于线上。道·阿米蒂奇一时古怪的幽默里，还想象这本书会让迈克尔看清对抗金钱势力的愚蠢与徒劳；它反倒灌了他满腔的怒火，有一刻他相信自己单枪匹马就能再造这个世界；相信自己会像古时的圣米迦勒一样出阵屠龙——屠这头蹂躏世界的怪物：它抽着青年的血、美与欢，抽着老年的安宁与智慧，用无情的爪子摧折男人的骨、女人的骨。
+
+===Original===
+
+But falling back on a consciousness of self, as with broken wings he realised he was neither archangel, nor superman, but Michael Brady, an ordinary, ill-educated man who read and dreamed a great deal, and gouged for black opal on Fallen Star Ridge. He was a little bitter, and more humble, for having entertained that radiant vision of himself.
+John Armitage had been gone from the Ridge some weeks when Michael went over in his mind every phase and phrase of the talk they had had. His lips took a slight smile; it crept into his eyes, as he reviewed what he had said and what John Armitage had said, smoking unconsciously.
+Absorbed in his reading, he had thought little of John Armitage and that walk to the new rush with him. Occasionally the memory of it had nickered and glanced through his mind; but he was so obsessed by the ideas this new reading had stirred, that he went about his everyday jobs in the mine and in the hut, absentmindedly, automatically, because they were things he was in the habit of doing. Potch watched him anxiously; Rouminof growled to him; Sophie laughed and flitted and sang, before his eyes; but Michael had been only distantly conscious of what was going on about him. George Woods and Watty guessed what was the matter; they knew the symptoms of these reading and brooding bouts Michael was subject to. The moods wore off when they put questions likely to draw information and he began to talk out and discuss what he had been reading with them.
+He had talked this one off, when suddenly he remembered how John Armitage’s eyes had dived into his during that walk to the new rush. He could see Armitage’s eyes again, keen grey eyes they were. And his hands. Michael remembered how Armitage’s hands had played over the opals he had taken to show him. John Lincoln Armitage had the shrewd eyes of any man who lives by his wits﻿—lawyer, pickpocket, politician, or financier﻿—he decided; and the fine white hands of a woman. Only Michael did not know any woman whose hands were as finely shaped and as white as John Armitage’s. Images of his clean-shaven, hothouse face of a city dweller, slightly burned by his long journey on land and sea, recurred to him; expressions, gestures, inflections of voice.
+Michael smiled to himself in communion with his thoughts as he went over the substance of Armitage’s conversation, dissecting and shredding it critically.
+
+===Chinese===
+
+可他落回对自我的知觉里，像折了翅膀，认出自己既不是大天使，也不是超人，只是迈克尔·布雷迪：一个普普通通、没受多少教育的人，爱读书、爱做梦，在落星里奇挖黑欧珀。为自己纵容过那幅光芒四射的自画像，他有点苦，也更谦卑了。
+约翰·阿米蒂奇离开里奇几个星期了，迈克尔把他们那番谈话的每个阶段、每个措辞，在心里过了一遍。他不觉微微一笑；那笑意爬进眼睛里，一面不自觉地抽着烟，掂量自己说了什么、约翰·阿米蒂奇说了什么。
+埋头读书那阵，他很少想起约翰·阿米蒂奇，想起同他去新抢地场的那一路。偶尔那记忆也在脑子里闪一下；可这轮新阅读搅起的念头攥他攥得太紧，矿上、屋里那些日常活计，他都做得心不在焉、机械照旧——不过是习惯使然。波奇焦急地看着他；鲁米诺夫冲他咕哝；苏菲在他眼前笑着、飞着、唱着；可身边这些动静，迈克尔只远远地有点知觉。乔治·伍兹同瓦蒂猜到了缘故；迈克尔时不时发作的这路读书瘾、出神瘾，他们认得症状。等他们抛出几个能钓出学问的问题、他开口把这轮读的东西讲出来同他们议论，这阵也就退了。
+这一阵刚退，他忽然想起：同去新抢地场的那一路，约翰·阿米蒂奇的眼睛曾怎样扎进他的眼睛。他又看见那双眼睛了——锐利的灰眼睛。还有那双手。迈克尔记得，他带石头去给他看时，阿米蒂奇的手怎样在欧珀上游移。约翰·林肯·阿米蒂奇有一双靠心机吃饭的人的眼睛——律师、扒手、政客、金融家，全算上——他断定；外加一双女人似的又白又好看的手。只是迈克尔认得的任何女人，手都没有约翰·阿米蒂奇的这样秀、这样白。那张刮得干干净净的、城里人的温室似的脸——又叫陆路海路的长途稍稍晒过——那音容笑貌、一颦一动，不时回到他眼前。
+迈克尔咀嚼着阿米蒂奇那番话的实质，批评地剖它、撕它，同自己的心思神交，独自微笑。
+
+===Original===
+
+The more he thought of what Armitage had said, the more he found himself believing John Armitage had some information which caused him to think that he, Michael, knew something of the whereabouts of the stones. He could not convince himself Armitage believed he actually held the stones, or that he had stolen them. Armitage had certainly given him an opportunity to sell on the quiet if he had the stones; but his manner was too tentative, mingled with a subtle respect, to carry the notion of an overt suggestion of the sort, or the possession of incriminating knowledge. Then there was the story of the old Cliffs robbery. Michael wondered why Mr. Armitage had gone over that. On general principles, doubting the truth of his long run of bad luck﻿—or from curiosity merely, perhaps. But Michael did not deceive himself that Armitage might have told the story in order to discover whether there was something of the miser in him, and whether﻿—if Michael had anything to do with the taking of Paul’s opals﻿—he might prefer to hold rather than sell them.
+Michael was amused at the thought of himself as a miser. He went into the matter as honestly as he could. He knew the power opal had with him, the fascination of the search for it, which had brought him from the Cliffs to the Ridge, and which had held him to the place, although the life and ideas it had come to represent meant more to him now than black opal. Still, he was an opal miner, and through all his lean years on the Ridge he had been upheld by the thought of the stone he would find some day.
+He had dreamed of that stone. It had haunted his idle thoughts for years. He had seen it in the dark of the mine, deep in the ruddy earth, a mirror of jet with fires swarming, red, green, and gold in it.
+Dreams of the great opal he would one day discover had comforted him when storekeepers were asking for settlement of long-standing accounts. He did not altogether believe he would find it, that wonderful piece of black opal; but he dreamed, like a child, of finding it.
+As he thought of it, and of John Armitage, the smile in his eyes broadened. If Armitage knew of that stone of his dreams, he would certainly think his surmise was correct and believe that Michael Brady was a miser.
+
+===Chinese===
+
+阿米蒂奇的话想得越多，他越信：约翰·阿米蒂奇握着点什么消息，使他认定迈克尔知道那批石头的下落。可他说服不了自己，阿米蒂奇会相信石头真在他手里、或真是他偷的。阿米蒂奇固然给过他一个悄悄出手的门缝——若石头真在；可他那副样子太试探，又掺着一种微妙的敬意，不像有那种露骨的暗示，也不像握着什么定罪的知识。再说还有白垩崖那桩劫案的故事。迈克尔纳罕阿米蒂奇先生为什么偏偏翻出它。要么是照一般的道理，疑心他那长长的霉运有假——要么，兴许只是好奇。可迈克尔不自欺：阿米蒂奇讲那个故事，未必不是想探一探他身上有没有守财的性子；若迈克尔真同保罗那批欧珀有牵扯，他更爱藏而不卖，还是更爱卖。
+想到自己会是个守财奴，迈克尔失笑。他尽可能诚实地把这件事过了过堂。他知道自己身上欧珀的威力、寻它的魔力——正是它把他从白垩崖拽到里奇，又把他钉在这地方，虽说如今这地方所代表的生活与观念，于他已重过黑欧珀。可他到底是个欧珀矿工；在里奇那些荒年里，撑住他的，就是“有朝一日会找到那块石头”这一个念头。
+那块石头，他梦见过。它在他闲散的念头里出没了多年。他见过它在矿里的黑暗中、在深深的红土里：一面黑玉的镜子，里面蜂拥着火，红的、绿的、金的。
+铺子老板催结陈账的时候，安慰过他的，正是这个“有朝一日会发现那块大欧珀”的梦。那块奇妙的黑欧珀，他并不全信会找到；可他像个孩子似的，梦着找到它。
+想到它，又想到约翰·阿米蒂奇，他眼里的笑意宽了。阿米蒂奇若知道他梦里的那块石头，准会认定自己的猜测不差：迈克尔·布雷迪，一个守财奴。
+
+===Original===
+
+But he had held the dream in a dark and distant corner of his consciousness; had it out to mood and brood over only at rare and distant intervals; and no one was aware of its existence.
+Black opal had no more passionate lover than himself, Michael knew. He trembled with instinctive eagerness, reverence, and delight, when he saw a piece of beautiful stone; his eyes devoured it. But there was nothing personal in his love. He might have been high priest of some mysterious divinity; when she revealed herself he was consumed with adoration. In a vague, whimsical way Michael realised this of himself, and yet, too, that if ever he held the stone of his dreams in his hands, he would be filled with a glorious and flooding sense of accomplishment; an ecstasy would transport him. It would be beyond all value in money, that stone; but he would not want to keep it to gaze on alone, he would want to give it to the world as a thing of consummate beauty, for everybody to enjoy the sight of and adore.
+No, Michael assured himself, he was not a miser. And, he reflected, he had not even looked at Paul’s stones. For all he knew, the stones Paul had been showing that night at Newton’s might have been removed from the box before he left Newton’s. Someone might have done to Paul what he, Michael, had done to Charley Heathfield, as Armitage had suggested. Paul’s little tin box was well enough known. He had been opening and showing his stones at Newton’s a long time before the night when Jun had been induced to divide spoils. It would be just as well, Michael decided, to see what the box did contain; and he promised himself that he would open it and look over the stones﻿—some evening. But he was not inclined to hurry the engagement with himself to do so.
+He had been glad enough to forget that he had anything to do with that box of Paul’s: it still lay among the books where he had thrown it. The memory of the night on which he had seen Charley taking Paul home, and of all that had happened afterwards, was blurred in an ugly vision for him. It had become like the memory of a nightmare. He could scarcely believe he had done what he had done; yet he knew he had. He drew a deep breath of relief when he realised everything had worked out well so far.
+Paul was working with him; they had won that little bit of luck to carry them on; Sophie was growing up healthily, happily, on the Ridge.
+
+===Chinese===
+
+可这场梦，他一直扣在意识里一个又暗又远的角落；隔很久很久，才取出来出一次神；谁也不知道它的存在。
+黑欧珀再没有比他更痴的爱人，迈克尔知道。见到一块美石，他浑身为本能的渴望、虔敬与欢喜而颤；眼睛把它吞下去。可他的爱里没有私。他就像某个神秘神祇的大祭司；她一显形，他便被膜拜烧尽。迈克尔用一种模糊而古怪的方式，对自己看清了这一点；也看清了另一点：若有朝一日那块梦中之石真到他手里，他会被一种辉煌奔涌的成就感充满；一阵极乐会摄住他。那块石头，将超出一切价钱；可他不会想独自藏起来看，他要把它献给世界，当作一件至美之物，让人人得见、人人膜拜。
+不，迈克尔给自己断定，他不是守财奴。再说，他想起，保罗那批石头他连看都没看过。就他所知，保罗那晚在牛顿家给人看的那些石头，没准在他离开牛顿家之前就被人从罐里换过了。兴许真有人对保罗做了——正像阿米蒂奇暗示的——他迈克尔对查利·希思菲尔德做过的那事。保罗那只小铁罐，人人认得。早在琼被逼分赃的那晚之前许久，他就常在牛顿家开罐献宝了。迈克尔想，倒不如去看一眼那罐里到底装着什么；他给自己订了约：哪个晚上，打开它，把石头过一遍。可这个约会，他不急。
+能忘掉自己同保罗那只罐还有牵连，他高兴还来不及：罐子还扔在书堆里他丢下的地方。那晚——他看见查利送保罗回家的那晚，连同后来的一切，在他记忆里糊成一团难看的影像，已经像一场梦魇。他几乎不能相信自己做了自己做过的事；可他知道做了。意识到这一切到目前都顺顺当当，他宽慰地长出一口气。
+保罗同他一起干；他们挣下了那点小运气，足够往前带；苏菲在里奇健健康康、快快活活地长大。
+
+===Original===
+
+She was growing so quickly, too. Within the last few months Michael had noticed a subtle change in her. There was an indefinable air of a flower approaching its bloom about her. People were beginning to talk of her looks. Michael had seen eyes following her admiringly. Sophie walked with a light, lithe grace; she was slight and straight, not tall really, but she looked tall in the black dress she still wore and which came to her ankles. There was less of the eager sprite about her, a suggestion of some sobering experience in her eyes﻿—the shadow of her mother’s death﻿—which had banished her unthinking and careless childhood. But the eyes still had the purity and radiance of a child’s. And she seemed happy﻿—the happiest thing on the Ridge, Michael thought. The cadence of her laughter and a ripple of her singing were never long out of the air about her father’s hut. Wherever she went, people said now: “Sing to us, Sophie!”
+And she sang, whenever she was asked, without the slightest self-consciousness, and always those songs from old operas, or some of the folk-songs her mother had taught her, which were the only songs she knew.
+Michael had seen a number of neighbours in the township and their wives and children sitting round in one or other of their homes while Sophie sang. He had seen a glow of pleasure transfuse people as they listened to her pure and ringing notes. Singing, Sophie seemed actually to diffuse happiness, her own joy in the melodies she flung into the air. Oh, yes, Sophie was happy singing, Michael could permit himself to believe now. She could make people happy by her singing. He had feared her singing as a will-o’-the-wisp which would lead her away from him and the Ridge. But when he heard her enthralling people in the huts with it, he was not afraid.
+Paul sometimes moaned about the chances she was missing, and that she could be singing in theatres to great audiences. Sophie herself laughed at him. She was quite content with the Ridge, it seemed, and to sing to people on their verandas in the summer evenings or round the fires in the winter. She might have had greater and finer audiences, the Ridge folk said, but she could not have had more appreciative ones.
+If she was singing in the town, Michael always went to bring her home, and he was as pleased as Sophie to hear people say:
+“You’re not taking her away yet, Michael? The night’s a pup!”
+
+===Chinese===
+
+她还长得这样快。近几个月，迈克尔留意到她身上一种微妙的变化。她有一种说不出的、花将近开的气象。人们开始谈论她的模样了。迈克尔看见过倾慕的眼睛跟着她走。苏菲走起路来，轻盈、柔韧；她纤瘦、挺直，其实个子不高，可那身仍旧穿着的黑裙——长及脚踝——叫她看着高。她身上少了那急切的小精灵气，眼睛里有了一点经事的沉静——她母亲的死投下的影子——把那段不知愁的童年赶跑了。可那双眼睛，仍带着孩子似的纯净与光。她也快活——里奇上顶快活的活物，迈克尔想。她父亲小屋四围的空气里，她笑声的调子、歌声的涟漪，从没有断过很久。如今她走到哪儿，人们都说：“给我们唱一个，苏菲！”
+她逢请必唱，没有半点扭捏，唱的总是老歌剧里的歌，或她母亲教她的那几支民歌——她会的只有这些。
+迈克尔见过镇上多少邻居，带着老婆孩子，围坐在这一家或那一家屋里听苏菲唱。他见过一屋子人听她那纯净清越的嗓音，脸上泛起欢喜的光。唱着歌的苏菲，仿佛真在播撒幸福，把她对曲调的喜爱洒向空中。哦是的，苏菲唱歌是快活的，如今迈克尔容得自己这样信了。她能用歌声叫人快活。他曾怕她的歌是一点鬼火，会把她从他、从里奇引走；可听见她用歌声迷住一间间小屋，他不怕了。
+保罗有时哀叹她耽误了前程，说她本可以在剧院里唱给成千上万人听。苏菲自己笑他。她看上去对里奇十二分知足：夏夜在人家的游廊上唱，冬天围着炉火唱。她本可以拥有更大更堂皇的听众，里奇人说，可再不会有更知音的了。
+她在镇上唱了歌，总是迈克尔去接她回家；听见人们说：“你这就带她走啊，迈克尔？夜还早着呢！”
+
+===Original===
+
+or, “Another﻿ ﻿… just one more song, Sophie!”
+And if she had been singing at Newton’s, Michael liked to see the men come to the door of the bar, holding up their glasses, and to hear their call, as Sophie and he went down the road:
+“Sophie! Sophie!”
+“Skin off y’r nose!”
+“All the luck!”
+“Best respecks, Sophie!”
+When Sophie did not know what to do with herself all the hours Michael and Potch and her father were away at the mines, Michael had showed her how to use her mother’s cutting-wheel. He taught her all he knew of opals, and Sophie was delighted with the idea of learning to cut and polish gems as her mother had.
+Michael gave her rough stones to practise on, and in no time she learnt to handle them skilfully. George, Watty, and the Crosses brought her some gems to face and polish for them, and they were so pleased with her work that they promised to give her most of their stones to cut and polish. She had two or three accidents, and was very crestfallen about them; but Michael declared they were part of the education of an opal-cutter and would teach her more about her work than anyone could tell her.
+To Michael those days were of infinite blessedness. They proved again and again the right of what he had done. At first he was vaguely alarmed and uneasy when he saw younger men of the Ridge, Roy O’Mara or Bully Bryant, talking or walking with Sophie, or he saw her laughing and talking with them. There was something about Sophie’s bearing with them which disturbed him﻿—a subtle, unconscious witchery. Then he explained it to himself. He guessed that the woman in her was waking, or awake. On second thoughts he was not jealous or uneasy. It was natural enough the boys should like Sophie, that she should like them; he recognised the age-old call of sex in it all. And if Sophie loved and married a man of the Ridge, the future would be clear, Michael thought. He could give Paul the opals, and her husband could watch over Sophie and see no harm came to her if she left the Ridge.
+The uneasiness stirred again, though, one afternoon when he found her walking from the tank paddock with Arthur Henty beside her. There was a startled consciousness about them both when Michael joined them and walked along the road with them. He had seen Sophie talking to Henty in and about the township before, but it had not occurred to him there was anything unusual about that.
+
+===Chinese===
+
+或者：“再来一支……就一支，苏菲！”
+他同苏菲一样高兴。她若是在牛顿家唱的，迈克尔爱看汉子们端着酒杯拥到酒吧门口，听他们那一声声喊，目送两人走上大路：
+“苏菲！苏菲！”
+“娇娇女，百病不生！”
+“万事如意！”
+“谨致敬意，苏菲！”
+迈克尔、波奇和她父亲下矿的那许多钟头里，苏菲闲得没着没落；迈克尔就教她用她母亲那台切割轮。他把懂的有关欧珀的都教给她；想到要学会像母亲那样切割打磨宝石，苏菲欢喜得很。
+迈克尔给她粗石练手；没多久，她上手就熟了。乔治、瓦蒂同克罗斯家兄弟拿来几块好料请她磨面抛光；活干得他们那样满意，都许诺往后大部分石头交给她切、给她磨。她出过两三回事故，垂头丧气得很；迈克尔却断言：那是欧珀切割师傅必修的一课，比谁讲都教得多。
+在迈克尔，那些日子无限蒙福。它们一遍又一遍证明他做下的事是对的。起初，看见里奇的年轻人——罗伊·奥马拉或布利·布莱恩特——同苏菲说话、散步，或见她同他们说笑，他还有点隐隐的不安、不自在。苏菲待他们的那副神气里有什么搅动他——一种不自觉的、微妙的风情。随后他自己把它解释开了。他猜，是她身上的女人醒了，或正在醒。转念他就不妒、不慌了。小伙子们喜欢苏菲、苏菲喜欢他们，再自然不过；他认出其中那声自古的性的呼唤。而苏菲若爱上、嫁给一个里奇人，前程就清亮了，迈克尔想。他可以把欧珀还给保罗；她若离开里奇，自有她丈夫看护她，护她不受伤害。
+可有一天下午，他撞见她从蓄水塘围场走回来，身边走着阿瑟·亨蒂，那不自在又翻上来了。迈克尔赶上两人、同他们一路走时，两个人身上都有一种被撞破的知觉。他从前也见过苏菲同亨蒂在镇上镇外说话，可从没觉得那里头有什么不寻常。
+
+===Original===
+
+Sophie had gone about as she liked and talked to whom she liked since she was a child. She was on good terms with everyone in the countryside. No one knew where she went or what she did in the long day while the men were at the mines. Because the carillon of her laughter flew through those quiet days, Michael instinctively had put up a prayer of thanksgiving. Sophie was happy, he thought. He did not ask himself why; he was grateful; but a vague disquiet made itself felt when he remembered how he had found her walking with Arthur Henty, and the number of times he had seen her talking to Arthur Henty at Chassy Robb’s store, or on the tracks near the town.
+Fallen Star folk knew Arthur better than any of the Hentys. For years he had been coming through the township with cattle or sheep, and had put up at Newton’s with stockmen on his way home, or when he was going to an outstation beyond the Ridge.
+His father, James Henty, had taken up land in the back-country long before opal was found on Fallen Star Ridge. He had worked half a million square acres on an arm of the Darling in the days before runs were fenced, with only a few black shepherds and one white man, old Bill M’Gaffy, to help him for the first year or two. But, after an era of extraordinary prosperity, a series of droughts and misfortunes had overwhelmed the station and thrown it on the tender mercies of the banks.
+The Hentys lived much as they had always done. They entertained as usual, and there was no hint of a wolf near the door in the hearty, good-natured, and liberal hospitality of the homestead. A constitutional optimism enabled James Henty to believe Warria would ultimately throw off its debts and the good old days return. Only at the end of a season, when year after year he found there was no likelihood of being able to meet even the yearly interest on mortgages, did he lose some of his sanguine belief in the station’s ability to right itself, and become irritable beyond endurance, blaming any and everyone within hail for the unsatisfactory estimates.
+But usually Arthur bore the brunt of these outbursts.
+
+===Chinese===
+
+苏菲从小想去哪儿去哪儿、想同谁说话同谁说话。她同乡里人人交好。汉子们在矿上的漫长白日里，没人知道她去了哪儿、做了什么。那些安安静静的日子里，她笑声的钟乐一路飞洒，迈克尔便本能地涌起感恩的祷告。苏菲是快活的，他想。他不问自己为什么；他感激；可一想起撞见她同阿瑟·亨蒂并排走的那一幕，想起在查西·罗布铺子里、在镇边小径上多少次见她同阿瑟·亨蒂说话，一种模糊的不安还是渗了上来。
+落星人认阿瑟，胜过认亨蒂家任何一位。多年来他赶着牛羊穿镇而过，回家的路上、或去里奇更那边的边远牧站时，带着牧工在牛顿家落脚。
+他父亲詹姆斯·亨蒂，早在落星里奇发现欧珀之前很久，就在内地拓了地。围栏时代以前，他在达令河一条汊子上经营着五十万英亩，头一两年，身边只有几个黑人羊倌和一个白人——老比尔·麦加菲。可是，一程非凡的繁荣过后，连年的旱灾与厄运压垮了牧场，把它抛给了银行们的“慈悲”。
+亨蒂家的日子还照老样子过。照旧待客；宅子里那份热诚、宽厚的殷勤，一点看不出门外有狼。詹姆斯·亨蒂凭着一种体质里的乐观，笃信沃里亚终会甩掉债务、好日子终会回来。只有到季末、年复一年地发现连抵押的年息都还不上了，他对牧场自救的那点血气才褪几分，火气大到不可理喻，怪天怪地，凡喊得应的都怪。
+而这些火头，多半是阿瑟接着。
+
+===Original===
+
+Arthur Henty had gone from school to work on the station at the beginning of Warria’s decline from the years of plenty, and had borne the burden and not a little of the blame for heavy losses during the droughts, without ever attempting to shift or deny the responsibilities his father put upon him.
+“It does the old man good to have somebody to go off at,” he explained indifferently to his sister, Elizabeth, when she called him all the fools under the sun for taking so much blackguarding sitting down.
+Although James Henty’s only son and manager of the station under his father’s autocratic rule, Arthur Henty lived and worked among Warria stockmen as though he were one of them. His clothes were as worn and heavy with dust as theirs; his hat was as weathered, his hands as hard﻿—sunburnt and broken with sores when barcoo was in the air. A quiet, unassuming man, he never came the “Boss” over them. He passed on the old man’s orders, and, for the rest, worked as hard as any man on the station.
+He had never done anything remarkable that anyone could remember; but the men he worked with liked him. Everybody rather liked Arthur Henty, although nobody enthused about him. He had done man’s work ever since he was a boy, with no more than a couple of years’ schooling; he had done it steadily and as well as any other young man in the back-country. But there was a curious, almost feminine weakness in him somewhere. The men did not understand it. They thought he was too supine with his father; that he ought to stand up to him more.
+Arthur Henty preferred being out on the plains with them rather than in at the home station, the men said. He looked happier when he was with them; he whistled to them as they lay yarning round the campfire before turning in. They had never heard anything like his whistling. He seemed to be playing some small, fine, invisible flute as he gave them old-fashioned airs, ragtime tunes, songs from the comic operas, and miscellaneous melodies he had heard his sisters singing. No one had heard him whistling like that at the station. Out on the plains, or in the bar at Newton’s, he was a different man. Once or twice when he had been drinking, and a glass or two of beer or whisky had got to his head, he had shown more the spirit that it was thought he possessed﻿—as if, when the conscious will was relaxed, a submerged self had leapt forth.
+
+===Chinese===
+
+阿瑟·亨蒂从学堂直接上牧场做工，正赶上沃里亚从丰年滑落的开始；旱灾里那些惨重的亏损，重担他挑了，骂名也背了不少，却从没想过推卸或否认父亲压给他的责任。
+“老头儿有个出气筒，对他有好处，”妹妹伊丽莎白骂他傻、骂他白白挨咒不知还嘴时，他淡然对她解释。
+阿瑟·亨蒂虽是詹姆斯·亨蒂的独子、父亲专制之下的牧场管家，却同沃里亚的牧工们一起住、一起干，仿佛就是他们中的一个。衣裳同他们一样破旧、一样驮满尘土；帽子一样风霜；手一样硬——巴库热病起的时节，一样晒得黢黑、溃疡皲裂。一个安静、不摆架子的人，从不端“老板”的架子。他把老头儿的命令传下去；其余的，干得同牧场上任何人一样卖力。
+谁也想不起他干成过什么了不得的事；可同他干活的汉子喜欢他。人人都有点喜欢阿瑟·亨蒂，虽说没人为他起劲。他打从半大孩子起就干大人的活，统共上过一两年学；活干得踏实，不输内地任何一个年轻人。可他身上哪儿有一股古怪的、近乎女人的软弱。汉子们不懂这个。他们觉得他在父亲跟前太绵；该多顶几句才是。
+牧工们说，阿瑟·亨蒂宁可在平原上同他们待着，也不愿守在总宅。同他们在一起，他看着更快活；睡前围着营火闲躺，他给他们吹口哨。谁也没听过那样的口哨。他像吹着一支小小的、精巧的、看不见的笛：吹老调子，吹拉格泰姆，吹喜歌剧里的歌，还有从姐妹们那儿听来的杂曲。在牧场总宅，没人听他那样吹过。一到平原上，或是牛顿家的酒吧里，他就换了一个人。有一两回喝着了，一两杯啤酒或威士忌上了头，他倒显出几分人们本以为他有的血性——仿佛意志一松，一个沉在水底的自我跃了出来。
+
+===Original===
+
+Men who had known him a long time wondered whether time would not strengthen the fibres of that submerged self; but they had seen Arthur Henty lose the elastic, hopeful outlook of youth, and sink gradually into the place assigned him by his father, at first dutifully, then with an indifference which slowly became apathy.
+Mrs. Henty and the girls exclaimed with dismay and disgust when they returned to the station after two years in town, and saw how rough and unkempt-looking Arthur had become. They insisted on his having his hair and beard cut at once, and that he should manicure his fingernails. After he had dressed for dinner and was clipped and shaved, they said he looked more as if he belonged to them; but he was a shy, awkward boor, and they did not know what to make of him. In his mother’s hands, Arthur was still a child, though, and she brought him back to the fold of the family, drew his resistance﻿—an odd, sullen resentment he had acquired for the niceties of what she called “civilised society”﻿—and made him amenable to its discipline.
+Elizabeth was twice the man her brother was, James Henty was fond of declaring. She had all the vigour and dash he would have liked his son to possess. “My daughter Elizabeth,” he said as frequently as possible, and was always talking of her feats with horses, and the clearheaded and clever way she went about doing things, and getting her own way on all and every occasion.
+When the men rounded buck-jumpers into the yards on a Sunday morning, Elizabeth would ride any Chris Este, the head stockman, let her near; but Arthur never attempted to ride any of the warrigals. He steered clear of horse-breaking and rough horses whenever he could, although he broke and handled his own horses. In a curious way he shared a secret feeling of his mother’s for horses. She had never been able to overcome an indefinable apprehension of the raw, half-broken horses of the back-country, although her nerve had carried her through years of acquaintance with them, innumerable accidents and misadventures, and hundreds of miles of journeys at their mercy; and Arthur, although he had lived and worked among horses as long as he could remember, had not been able to lose something of the same feeling. His sister, suspecting it, was frankly contemptuous; so was his father. It was the reason of Henty’s low estimate of his son’s character generally.
+
+===Chinese===
+
+认识他多年的人纳闷：岁月会不会把那个沉在水底的自我磨硬些；可他们看见阿瑟·亨蒂丢了少年那副有弹性的、有指望的眼光，渐渐沉进父亲派给他的位置——起先出于本分，后来出于无所谓，那无所谓又慢慢变成了麻木。
+亨蒂太太同几位小姐在城里住了两年回到牧场，看见阿瑟出落得这样粗野邋遢，惊骇厌恶地叫起来。她们逼他立刻剪发剃须、修剪指甲。晚饭前他换了装、剃剪停当，她们说，这才有点自家人的样子；可他还是个又羞又笨的粗人，她们不知拿他怎么办。不过在母亲手里，阿瑟还是个孩子；她把他领回家族的栏里，磨掉他的抵触——他对她所谓的“文明社会”的那些讲究，学来的一股古怪的闷怨——把他驯服在它的规矩底下。
+“伊丽莎白抵得上她兄弟两个，”詹姆斯·亨蒂爱这么夸。她一身他巴不得儿子有的劲头与锐气。“我的女儿伊丽莎白，”他逮着机会就说，张口就是她骑马的英姿、办事的清爽利落，回回如愿的本事。
+星期天早晨，汉子们把烈马赶进围场，克里斯·埃斯特（Chris Este）——大头牧工——放她骑哪匹，她骑哪匹；阿瑟却从不去碰那些野马。凡是驯马、凡是烈马，能躲他就躲——虽说自己的马他也调教、也使唤。他身上有一点母亲对马的那份隐秘的心思，来得很古怪。那种内地半调教的生马，她始终没能克服一种说不清的惧；虽说凭着胆气，她同它们周旋了多年，经了数不清的闪失与祸事，几百里几百里地由着它们的性子驮；而阿瑟，虽说不记事起就同马一起生活干活，也没能全丢掉同一样的感觉。妹妹疑到了它，公然嗤之以鼻；父亲也一样。这正是亨蒂对儿子的为人素来看低的缘由。
+
+===Original===
+
+And the rumour that Arthur Henty was shy of tough propositions in horses﻿—“afraid of horses”﻿—had a good deal to do with the never more than lukewarm respect men of the station and countryside had for him.
+
+===Chinese===
+
+而“阿瑟·亨蒂怕硬马”——“怕马”——这一条风声，同牧场和乡邻对他那从来热不起来的敬意，大有干系。
+
+### XIII / 十三
+===Original===
+
+Sophie often met Arthur Henty on the road just out of the town. Usually it was going to or coming from the tank paddock, or in the paddock, on Friday afternoons, when he had been into Budda for the sales or to truck sheep or cattle. They did not arrange to meet, but Sophie expected to see Arthur when she went to the tank paddock, and she knew he expected to find her there. She did not know why she liked being with Arthur Henty so much, or why they were such golden occasions when she met him. They did not talk much when they were together. Their eyes met; they knew each other through their eyes﻿—a something remote from themselves was always working through their eyes. It drew them together.
+When she was with Arthur Henty, Sophie knew she was filled with an ineffable gaiety, a thing so delicate and ethereal that as she sang she seemed to be filling the air with it. And Henty looked at her sometimes as if he had discovered a new, strange, and beautiful creature, a butterfly, or gnat, with gauzy, resplendent wings, whose beauty he was bewildered and overcome by. The last time they had been together he had longed to draw her to him and kiss her so that the virgin innocence would leave her eyes; but fear or some conscientious scruple had restrained him. He had been reluctant to awaken her, to change the quality of her feeling towards him. He had let her go with a lingering handclasp. In all their tender intimacy there had been no more of the lovemaking of the flesh than the subtle interweavings of instincts and fibres which this handclasp gave. Ridge folk had seen them walking together. They had seen that subtle inclination of Sophie’s and Arthur’s figures towards each other as they walked﻿—the magnetic, gentle, irresistible swaying towards each other﻿—and the gossips began to whisper and nod smilingly when they came across Arthur and Sophie on the road. Sophie at first went her way unconscious of the whispers and smiles. Then words were dropped slyly﻿—people teased her about Arthur. She realised they thought he was her sweetheart. Was he? She began to wonder and think about it. He must be; she came to the conclusion happily. Only sweethearts went for walks together as she and Arthur did.
+“My mother says,” Mirry Flail remarked one day, “she wouldn’t be a bit surprised to see you marrying Arthur Henty, Sophie, and going over to live at Warria.”
+“Goodness!”
+
+===Chinese===
+
+出城不远的路上，苏菲（Sophie）常撞见亚瑟·亨蒂。多半是去蓄水围场或从那儿回来的路上，或者在围场里，逢星期五下午——他进布达赶集、或者发运牛羊的日子。他们并不相约，可苏菲去蓄水围场时，心里总盼着见亚瑟，她也知道他盼着在那儿找到她。她说不清为什么这样喜欢同亚瑟·亨蒂（Arthur Henty）在一起，也说不清为什么同他相遇总是黄金般的时辰。两人在一起时话不多。目光相接；他们通过眼睛相知——某种远离他们自身的东西，总在他们眼睛里运作着。它把他们拉到一处。
+同亚瑟·亨蒂在一起时，苏菲知道自己满怀一种难言的欢快，那东西微妙缥缈，她一唱歌，仿佛整个天空都被它充满了。亨蒂有时望着她，像发现了一只新奇而美丽的造物，一只蝴蝶，或一只小飞虫，张着薄纱般辉煌的翅膀，那美叫他迷惑、叫他无力。上回他们在一起，他曾渴望把她拉进怀里吻她，好让那童贞的纯净从她眼睛里退去；可恐惧，或是某种良心的顾忌，拦住了他。他不忍唤醒她，不忍改变她对他感情的性质。他放开她，只留一次缠绵的握手。他们全部的柔情密契里，肉体的爱抚从没多过这次握手所含的、本能与纤维的隐微交织。里奇的人见过他们并肩走路。他们见过苏菲与亚瑟并肩时彼此那种微妙的倾侧——那磁石般的、温柔的、无可抗拒的相向摇摆——于是长舌的人们在路上撞见亚瑟和苏菲，便开始交头接耳，笑意盈盈地点头。起初苏菲对这些耳语与微笑浑然不觉地走她的路。后来有人悄悄丢下话来——人们拿亚瑟同她打趣。她明白了，他们把他当作她的情郎。是吗？她开始纳闷，开始想。必是了；她快活地得出结论。只有情郎，才会像她和亚瑟这样一起散步。
+"我妈说，"一天米丽·弗莱尔说，"要是哪天看见你嫁给亚瑟·亨蒂、搬去瓦里阿住，她一点儿也不奇怪，苏菲。"
+"哎呀！"
+
+===Original===
+
+Sophie exclaimed, surprised and delighted that anybody should think such a thing.
+“Marry Arthur Henty and go over and live at Warria.” Her mind, like a delighted little beaver, began to build on the idea. It did not alter her bearing with Arthur. She was less shy and thoughtful with him, perhaps; but he did not notice it, and she was carelessly and childishly content to have found the meaning of why she and Arthur liked meeting and talking together. People only felt as she and Arthur felt about each other if they were going to marry and live “happy ever after,” she supposed.
+When Michael was aware of what was being said, and of the foundation there was for gossip, he was considerably disturbed. He went to talk to Maggie Grant about it. She, he thought, would know more of what was in the wind than he did, and be better able to gauge what the consequences were likely to be to Sophie.
+“I’ve been bothered about it myself, Michael,” she said. “But neither you nor me can live Sophie’s life for her.﻿ ﻿… I don’t see we can do anything. His crowd’ll do all the interfering, if I know anything about them.”
+“I suppose so,” Michael agreed.
+“And, as far as I can see, it won’t do any good our butting in,” Mrs. Grant continued. “You know Sophie’s got a will of her own﻿ ﻿… and she’s always had a good deal her own way. I’ve talked round the thing to her﻿ ﻿… and I think she understands.”
+“You’ve always been real good to her, Maggie,” Michael said gratefully.
+“As to that”﻿—the lines of Maggie Grant’s broad, plain face rucked to the strength of her feeling﻿—“I’ve done what I could. But then, I’m fond of her﻿—fond of her as you are, Michael. That’s saying a lot. And you know what I thought of her mother. But it’s no use us thinking we can buy Sophie’s experience for her. She’s got to live﻿ ﻿… and she’s got to suffer.”
+Busy with her opal-cutting, and happy with her thoughts, Sophie had no idea of the misgiving Michael and Maggie Grant had on her account, or that anyone was disturbed and unhappy because of her happiness. She sang as she worked. The whirr of her wheel, the chirr of sandstone and potch as they sheared away, made a small, busy noise, like the drone of an insect, in her house all day; and every day some of the men brought her stones to face and fix up.
+
+===Chinese===
+
+苏菲叫出声来，又惊又喜，居然有人会这样想。
+
+"嫁给亚瑟·亨蒂，搬去瓦里阿住。"她的头脑像一只欢快的小河狸，立刻在这念头上筑起坝来。这并没有改变她对亚瑟的态度。也许她同他相处少了些羞怯与沉思；可他没有察觉，而她也无忧无虑、孩子气地满足于找到了谜底：为什么她和亚瑟喜欢相会、喜欢倾谈。她想，只有将要结为夫妻、"从此永远幸福"地过活的人，才会像她和亚瑟这样彼此相待。
+
+迈克尔（Michael）听说了外面的风言风语，也知道了这些闲话的根由，心里大为不安。他去同玛吉·格兰特谈。他想，风里吹的是什么，她总比他清楚，也更能掂量这事对苏菲的后果。
+
+"我自己也为这事悬着心呢，迈克尔，"她说。"可你我都不能替苏菲过她的人生。……我看咱们无能为力。他那一伙人自会把闲事管个够——这路人我见得多了。"
+
+"怕是如此。"迈克尔同意。
+
+"再说了，照我看，咱们横插进去也没好处，"格兰特太太接着说。"你知道苏菲的脾气，自有主意……而且向来是说一不二惯了的。这事我绕着弯儿点过她……我想她心里明白。"
+
+"你对她一向是真好，玛吉。"迈克尔感激地说。
+
+"这怎么说呢——"玛吉·格兰特那张宽大的、平平的脸皱起层层纹理，是感情的力度攒出来的——"我尽了力。再说，我喜欢她——同你一样喜欢，迈克尔。这话说得不轻。你也知道我对她母亲是怎么看的。可咱们别妄想能替苏菲把经验买下来。她得自己去活……也得自己去受苦。"
+
+苏菲忙着切磨蛋白石，心里揣着欢喜的念头，全不知迈克尔和玛吉·格兰特为她悬着心，也不知有人为她的幸福而扰攘难过。她一边干活一边唱歌。砂轮的嗡嗡、砂岩与脉石剥落时的沙沙，整天在她屋里织成一片细碎而忙碌的声响，像虫鸣；每天总有矿工给她送石头来，请她磨面、修整。
+
+===Original===
+
+She had acquired such a reputation for making the most of stones committed to her care that men came from the Three Mile and from the Punti with opals for her to rough-out and polish.
+Bully Bryant and Roy O’Mara were often at Rouminof’s in the evening, and they heard about it when they looked in at Newton’s later on, now and then.
+“You must be striking it pretty good down at the Punti, Bull,” Watty Frost ventured genially one night. “See you takin’ stones for Sophie to fix up pretty near every evenin’.”
+“There’s some as sees too much,” Bully remarked significantly.
+“What you say, you say y’rself, Bull.” Watty pulled thoughtfully on his pipe, but his little blue eyes squinted over his fat, red-grained cheeks, not in the least abashed.
+“I do,” Bull affirmed. “And them as sees too much﻿ ﻿… won’t see much﻿ ﻿… when I’m through with ’em.”
+“Mmm,” Watty brooded. “That’s a good thing to know, isn’t it?”
+He and the rest of the men continued to “sling off,” as they said, at Bully and Roy O’Mara as they saw fit, nevertheless.
+The summer had been a mild one; it passed almost without a ripple of excitement. There were several hot days, but cool changes blew over, and the rains came before people had given up dreading the heat. Several new prospects had been made, and there were expectations that holes sunk on claims to the north of the Punti Rush would mean the opening up of a new field.
+Michael and Potch worked on in their old claim with very little to show for their pains. Paul had slackened and lost interest as soon as the fitful gleams of opal they were on had cut out. Michael was not the man to manage Rummy, the men said.
+Potch and Michael, however, seemed satisfied enough to regard Paul more or less as a sleeping partner; to do the work of the mine and share with him for keeping out of the way.
+“Shouldn’t wonder if they wouldn’t rather have his room than his company,” Watty ventured, “and they just go shares with him so as things’ll be all right for Sophie.”
+“That’s right!” Pony-Fence agreed.
+The year had made a great difference to Potch. Doing man’s work, going about on equal terms with the men, the change of status from being a youth at anybody’s beck and call to doing work which entitled him to the taken-for-granted dignity of being an independent individual, had made a man of him. His frame had thickened and hardened.
+
+===Chinese===
+
+她经手的石头总能出落得尽量出彩，名声传开，三英里和蓬蒂的人也带着蛋白石来找她开料、抛光。
+
+布利·布莱恩特和罗伊·奥马拉晚上常在鲁米诺夫家，随后到牛顿家的酒馆串门时，这事也就听在耳里。
+
+"你在蓬蒂那边想必捡着好货了吧，布利，"一天夜里瓦蒂（Watty）·弗罗斯特好心试探。"差不多天天傍晚都见你送石头给苏菲修整。"
+
+"有的人，眼睛太尖了点儿。"布利意味深长地说。
+
+"你说的话，你自己负责，布利。"瓦蒂若有所思地咂着烟斗，那双小小的蓝眼睛却从红纹密布的胖脸颊上斜瞟过来，毫不含羞。
+
+"我就是。"布利认了。"而且眼睛太尖的人……等我收拾完……就看不见多少东西了。"
+
+"唔，"瓦蒂沉吟。"这话值得记着，是不是？"
+
+话虽如此，他和其余的人照旧看他们顺眼不顺眼，对布利和罗伊·奥马拉"甩闲篇"。
+
+这个夏天温和，几乎没起过一丝波澜地过去了。热天有过几天，可凉风一场场吹过，人们还没来得及怕热，雨就来了。新开了几处探坑；大家预期，在蓬蒂热潮以北各矿权下凿的竖井，将意味着一片新矿场的开启。
+
+迈克尔和波奇（Potch）在老矿权上继续干，辛苦所得甚微。矿脉那点蛋白石的忽明忽灭一断，保罗（Paul）就松了劲，失了兴致。人们说，迈克尔不是管得住拉米的料。
+
+不过波奇和迈克尔似乎相当知足，多少把保罗当作一位睡觉的合伙人看待：矿上的活他们干，分成照分，只求他别碍事。
+
+"要我说，他们俩巴不得不想同他作伴、只想让他腾地方，"瓦蒂大胆说，"同他分账，不过是为着苏菲那头事事稳妥。"
+
+"正是！""马栏"附和。
+
+这一年给波奇带来的变化天翻地覆。干大人的活，同矿工们平起平坐地来去，从一个人人使唤的小伙计，变为凭活计挣得"独立个人"这份理所当然的尊严——这把他变了个男子汉。他的身架宽了、硬了。
+
+===Original===
+
+He looked years older than he was really, and took being Michael’s mate very seriously.
+Michael had put up a shelter for himself and his mates, thinking that Potch and Paul might not be welcome in George and Watty’s shelter; but George and Watty were loth to lose Michael’s word from their councils. They called him over nearly every day, on one pretext or another. Sometimes his mates followed Michael. But Rouminof soon wearied of a discussion on anything except opal, and wandered off to the other shelters to discover whether anybody had struck anything good that morning. Potch threw himself on the ground beside Michael when Michael had invited him to go across to George and Watty’s shelter with him, and after a while the men did not notice him there any more than Michael’s shadow. He lay beside Michael, quite still, throwing crumbs to the birds which came round the shelter, and did not seem to be listening to what was said. But always when a man was heatedly and with some difficulty trying to disentangle his mind on a subject of argument, he found Potch’s eyes on him, steady and absorbing, and knew from their intent expression that Potch was following all he had to say with quick, grave interest.
+Some people were staying at Warria during the winter, and when there was going to be a dance at the station Mrs. Henty wrote to ask Rouminof to play for it. She could manage the piano music, she said, and if he would tune his violin for the occasion, they would have a splendid band for the young people. And, her letter had continued: “We should be so pleased if your daughter would come with you.”
+Sophie was wildly excited at the invitation. She had been to Ridge race balls for the last two or three years, but she had never even seen Warria. Her father had played at a Warria ball once, years before, when she was little; but she and her mother had not gone with him to the station. She remembered quite well when he came home, how he had told them of all the wonderful things there had been to eat at the ball﻿—stuffed chickens and crystallised fruit, iced cakes, and all manner of sweets.
+Sophie had heard of the Warria homestead since she was a child, of its orange garden and great, cool rooms. It had loomed like the enchanted castle of a legend through all her youthful imaginings.
+
+===Chinese===
+
+他看上去比实际岁数老上好几岁，把当迈克尔的伙伴这件事看得极重。
+
+迈克尔为自己和伙伴们搭了一处凉棚，心想波奇和保罗在乔治与瓦蒂的棚子里也许不受待见；可乔治与瓦蒂舍不得迈克尔在他们的议事里缺席。他们几乎每天都找个由头把他唤过去。有时他的伙伴们跟着迈克尔过来。可鲁米诺夫一听议题不是蛋白石就腻了，晃到别的棚子去，看看那天早晨有没有谁撞上了好货。迈克尔邀波奇一同去乔治与瓦蒂的棚子时，波奇便往迈克尔身边一躺；过不多久，人们对躺在那儿的他就不比迈克尔的影子更多留意了。他躺在迈克尔身边，一动不动，撒着面包屑喂棚边来的鸟，似乎并不在听。可每逢有人激动地、结结巴巴地想在争论的题目上理清自己的思路，一抬眼总撞上波奇的眼睛，沉静而专注；从那副专注的神情里，他知道波奇正以敏捷的、庄重的兴致，跟住他说的每一句。
+
+整个冬天，有些人一直住在瓦里阿。牧场站上要开一次舞会，亨蒂太太写信来请鲁米诺夫去伴奏。钢琴她来对付，她说，只要他肯为这个场合调好他的小提琴，年轻人们就有了一支顶呱呱的乐队。信上接着写道："令嫒若能偕您同来，我们将万分欣喜。"
+
+苏菲为这请帖欢喜欲狂。近两三年来里奇的赛马舞会她都去过，可瓦里阿她连见也没见过。多年前她还是小娃娃时，她父亲在瓦里阿的舞会上拉过一回琴；可她和她母亲没有随他同去牧场站。他回家的那晚她记得清清楚楚：他给她们讲舞会上那些了不起的吃食——填馅的鸡、糖霜果子、冰过的蛋糕，还有各式各样的甜食。
+
+苏菲从小听着瓦里阿宅院的大名长大：它的橘园，它高大凉快的房间。在她全部少女的想象里，它像传说中一座魔宫般矗立着。
+
+===Original===
+
+And now, as she remembered what Mirry Flail had said, she was filled with delight and excitement at the thought of seeing it.
+She wondered whether Arthur had asked his mother to invite her to the dance. She thought he must have; and with naive conceit imagined happily that Arthur’s mother must want to know her because she knew that Arthur liked her. And Arthur’s sisters﻿—it would be nice to know them and to talk to them. She went over and over in her mind the talks she would have with Polly and Nina, and perhaps Elizabeth Henty, some day.
+A few weeks before the ball she had seen Arthur riding through the township with his sisters and a girl who was staying at Warria. He had not seen her, and Sophie was glad, because suddenly she had felt shy and confused at the thought of talking to him before a lot of people. Besides, they all looked so jolly, and were having such a good time, that she would not have known what to say to Arthur, or to his sisters, just then.
+When she told Mrs. Woods and Martha M’Cready about the invitation, they smiled and teased her.
+“Oh, that tells a tale!” they said.
+Sophie laughed. She felt silly, and she was blushing, they said. But she was very happy at having been asked to the ball. For weeks before she found herself singing “*Caro Nome*” as she sat at work, went about the house, or with Potch after the goats in the late afternoon.
+Arthur liked that song better than any other, and its melody had become mingled and interwoven with all her thoughts of him.
+The twilight was deepening, on the evening a few days before the dance, when Bully Bryant and Roy O’Mara came up to Rouminof’s hut, calling Sophie. She was washing milk tins and tea dishes, and went to the door singing to herself, a candle throwing a fluttering light before her.
+“Your father sent us along for you, Sophie,” Bully explained. “There’s a bit of a celebration on at Newton’s tonight, and the boys want you to sing for them.”
+Sophie turned from them, going into the house to put down her candle.
+“All right,” she said, pleased at the idea.
+Michael came into the hut through, the back door. From his own room he had heard Bully calling and then explaining why he and Roy O’Mara were there.
+“Don’t go, Sophie,” Michael said.
+“But why, Michael?” Disappointment clouded Sophie’s first bright pleasure that the men had sent for her to sing to them, and her eagerness to do as they asked.
+
+===Chinese===
+
+此刻，一想起米丽·弗莱尔说过的话，想到就要亲眼见它了，她满心欢喜与激动。
+
+她猜，是不是亚瑟求了他母亲来请她的。她想必是求了；而且带着天真的自负，快活地想：亚瑟的母亲准是因为知道亚瑟喜欢她，才想认识她。还有亚瑟的姐妹们——认识她们、同她们说话，一定很好。她在心里把将来同波莉和尼娜、也许还有伊丽莎白·亨蒂的谈话，一遍遍演练。
+
+舞会前几个星期，她见过亚瑟同他的姐妹们、还有一位住在瓦里阿的姑娘骑马穿过镇子。他没有看见她，苏菲也庆幸没被看见；因为一想到要当着一群人同他说话，她忽然又羞又乱。再说，他们那伙人看着那么快活、玩得那么尽兴，那一刻她真不知该对亚瑟、还是对他的姐妹们说什么。
+
+她把请帖的事告诉伍兹太太和玛莎·麦格里迪，她们笑着打趣她。
+
+"哦，这里面有文章！"她们说。
+
+苏菲笑了。她们说她傻样儿，说她脸红。可为这舞会之邀，她心里甜透了。此前几个星期，她发现自己坐着干活、在屋里走动、傍晚同波奇去赶山羊时，嘴上总哼着《我亲爱的名字》（*Caro Nome*）。
+
+亚瑟最爱这支歌胜过一切，它的旋律已同她关于他的全部思念交织缠绕在一起了。
+
+舞会前几天的一个傍晚，暮色四合，布利·布莱恩特和罗伊·奥马拉来到鲁米诺夫的小屋前，喊着苏菲。她正在洗奶罐和茶具，闻声往门口去，一路自顾自唱着，一支蜡烛在她身前投下颤动的光。
+
+"你父亲让我们来接你，苏菲，"布利解释道。"今晚牛顿家有个小小的庆贺，弟兄们想请你给他们唱歌。"
+
+苏菲转身进屋去放蜡烛。
+
+"好。"她说，为这主意感到高兴。
+
+迈克尔从后门进到屋里。在他自己的房间里，他听见了布利的喊声，也听明白了他和罗伊·奥马拉的来意。
+
+"别去，苏菲。"迈克尔说。
+
+"为什么，迈克尔？"失望给苏菲头一亮的欢喜——男人们派人来接她去唱歌、她也热望照办的心气——罩上了阴云。
+
+===Original===
+
+“It’s not right﻿ ﻿… not good for you to sing down there when the boys ’ve been drinking,” Michael said, unable to express clearly his opposition to her singing at Newton’s.
+“Don’t be a spoilsport, Michael,” the boys at the door called when they saw he was trying to dissuade Sophie.
+“Come along, Sophie,” Roy called.
+She looked from Bully and Roy to Michael, hesitating. Theirs was the call of youth to youth, of youth to gaiety and adventure. She turned away from Michael.
+“I’m going, Michael,” she said quickly, and swung to the door. Michael heard her laughing as she went off along the track with Bully and Roy.
+“Did you know Mr. Armitage is up?” Roy stopped to call back.
+“No,” Michael said.
+“Came up by the coach this evening,” Roy said, and ran after Bully and Sophie.
+It was a rowdy night at Newton’s. Shearing was just over at Warria sheds, and men with cheques to burn were crowding the bar and passages. Sophie was hailed with cheers as she neared the veranda. Her father staggered out towards her, waving his arms crazily. Sophie was surprised when she found the crowd waiting for her. There were so many strangers in it﻿—rough men with heavy, inflamed faces﻿—hardly one she knew among them. A murmur and boisterous clamour of voices came from the bar. The men on the veranda made way for her.
+Her heart quailed when she looked into the big earthen-floored bar, and saw its crowd of rough-haired, sun-red men, still wearing the clothes they had been working in, grey flannel shirts and dungarees, blood-splashed, grimy, and greasy with the “yolk” of fleeces they had been handling. The smell of sheep and the sweat of long days of shearing and struggling with restless beasts were in the air, with fumes of rank tobacco and the flat, stale smell of beer. The hanging lamp over the bar threw only a dim light through the fog of smoke the men had put up, and which from the doorway completely obscured Peter Newton where he stood behind the bar.
+Sophie hung back.
+“I’m not going in there,” she said.
+“Did you know Mr. Armitage was up?” Roy asked.
+“No,” she said.
+He explained how Mr. Armitage had come unexpectedly by the coach that evening. Sophie saw him among the men on the veranda.
+“I’ll sing here,” she told Bully and Roy, leaning against a veranda post.
+She was a little afraid.
+
+===Chinese===
+
+"这不合适……弟兄们喝了酒，你在那儿唱，对你不好。"迈克尔说，说不清自己何以反对她去牛顿家唱。
+
+"别扫兴嘛，迈克尔。"门口的小伙子们见他劝阻苏菲，喊了起来。
+
+"来吧，苏菲。"罗伊喊。
+
+她的目光从布利和罗伊移向迈克尔，踌躇着。那是青春向青春的呼唤，是青春向欢乐与历险的呼唤。她背过迈克尔。
+
+"我去了，迈克尔。"她急急说完，一转身到了门口。迈克尔听见她同布利和罗伊沿着小路走远时的笑声。
+
+"知道阿米蒂奇（Armitage）先生上来了吗？"罗伊停下脚，回头喊。
+
+"不知道。"迈克尔说。
+
+"今晚坐班车上来的。"罗伊说完，追布利和苏菲去了。
+
+牛顿家那晚闹哄哄的。瓦里阿剪羊毛刚结束，口袋里揣着刚兑现的支票、恨不能烧钱的人们挤满了酒吧和过道。苏菲走近游廊，迎来一片欢呼。她父亲摇摇晃晃地迎出来，疯狂地挥着两条胳膊。苏菲见人群在等她，吃了一惊。生面孔那么多——一张张粗糙、多肉、涨红的脸——几乎一个也不认得。酒吧里传出一阵阵咕哝与喧嚷。游廊上的男人们为她让开道。
+
+她朝那间泥地大酒吧里一望，心就缩了：满屋粗发蓬乱、晒得通红的汉子，还穿着干活的衣裳——灰法兰纶衬衫、粗蓝布工装，溅着血点，脏污油腻，沾满他们手上羊毛的"油汗"。空气里是羊膻味，是连日剪毛、同不肯安分的牲口较劲的汗味，混着呛人的烟草和啤酒那种发扁的馊味。吧台上方悬着的灯，隔着人们吐出的烟雾，只投下一片昏光；从门口望进去，站在吧台后的彼得·牛顿整个人都被遮没了。
+
+苏菲缩住了。
+
+"我不进去了。"她说。
+
+"知道阿米蒂奇先生上来了吗？"罗伊问。
+
+"不知道。"她说。
+
+他讲了阿米蒂奇先生今晚如何坐班车意外抵达。苏菲在游廊的人群里看见了他。
+
+"我就在这儿唱。"她对布利和罗伊说，倚住一根廊柱。
+
+她有一点儿怕。
+
+===Original===
+
+But she knew she had always pleased Ridge folk when she sang to them, so she put back her head and sang a song of youth and youthful happiness she had sung on the veranda at Newton’s before. It did not matter that the words were in Italian, which nobody understood. The dancing joyousness and laughing music of her notes carried the men with them. The applause was noisy and enthusiastic. Sophie laughed, delighted, yet almost afraid of her success.
+Big and broad-shouldered, Bully Bryant stood at a little distance from her, in front of everybody. Arthur Henty, leaning against the wall near the door of the bar, smiled softly, foolishly, when she glanced at him. He had been drinking, too, and was watching, and listening to her, with the same look in his eyes as Bully.
+Sophie caught the excitement about her. An exhilaration of pleasure thrilled her. It was crude wine which went to her head, this admiration and applause of strangers and of the men she had known since she was a child. There was a wonderful elation in having them beg her to sing. They looked actually hungry to hear her. She found Arthur Henty’s eyes resting on her with the expression she knew in them. An imp of recklessness entered her. Her father beat the air as if he were leading an orchestra, and she threw herself into the Shadow Song, singing with an abandonment that carried her beyond consciousness of her surroundings.
+She sang again and again, and always in response to an eager tumult of cheers, thudding of feet, joggling of glasses, chorus of broken cries: “Encore, encore, Sophie!” An instinct of mischief and coquetry urging, she glanced sometimes at Arthur, sometimes at Bully. Then with a glance at Arthur, and for a last number, she began “*Caro Nome*,” and gave to her singing all the glamour and tenderness, the wild sweetness, the aria had come to have for her, because she had sung it so often to Arthur when they met and were walking along the road together. She was so carried away by her singing, she did not realise what had happened until afterwards.
+She only knew that suddenly, roughly, she was grasped and lifted. She saw Bully’s face flaming before her own, gazed with terror and horror into his eyes. His face was thrown against hers﻿—and obliterated.
+“Are you all right?” someone asked after a moment.
+Awaking from the daze and bewilderment, Sophie looked up.
+
+===Chinese===
+
+可她知道，她的歌向来讨里奇人的欢心，于是她仰起头，唱起一支青春与青春欢愉的歌——一支她从前在牛顿家游廊上唱过的。词是意大利文，没人听得懂，那不要紧。她歌声里那舞蹈般的欢腾、那笑着流动的音乐，把男人们整个卷了进去。掌声又响又热烈。苏菲笑了，欢快极了，却又几乎怕自己的成功。
+
+布利·布莱恩特高大宽肩，站在离她稍远的地方，在所有人的前头。亚瑟·亨蒂倚在酒吧门边的墙上，她瞥他一眼时，他正温柔地、傻气地微笑。他也喝了酒，正带着同布利一模一样的眼神望着她、听她唱。
+
+苏菲被四周的兴奋攫住了。一阵欢悦的陶醉流过她全身。那是烈性的生酒，直冲上头——陌生人的、以及她自幼相识的男人们的倾慕与喝彩。他们央她再唱，那份滋味妙不可言。他们望她的样子，简直像饿着要听她。她看见亚瑟·亨蒂的眼睛落在她身上，带着她认得的那副神情。一个莽撞的小精怪钻进了她。她父亲挥着手臂打拍子，仿佛在统领一支乐队，她纵情唱起《影子之歌》，唱得忘乎所以，全然不觉身外之物。
+
+她唱了一支又一支，回应她的总是一片火热的沸腾——欢呼、跺脚、酒杯乱碰、一迭声碎裂的喊叫："再来一个，再来一个，苏菲！"一股顽皮与卖俏的本能撺掇着她，她一会儿望望亚瑟，一会儿望望布利。随后，她朝亚瑟望了一眼，选了最末一支，唱起《我亲爱的名字》，把这支咏叹调在她心里积下的全部光艳与温柔、全部狂野的甜美都倾进歌里——因为在他们相会、并肩走路的那些时辰，她给它唱过太多太多遍。她唱得太忘情，直到事后才明白出了什么事。
+
+她只知道，猛然间，她被一把抓住、举了起来。她看见布利的脸在她眼前烧着，她惊怖地瞪进他的眼睛。他的脸撞向她的脸——然后一切湮灭了。
+
+"没事吧？"片刻后有人问。
+
+苏菲从眩晕与迷乱中醒来，抬起头。
+
+===Original===
+
+John Armitage was standing beside her; Potch nearby. They were on the outskirts of the crowd on the veranda.
+“Yes,” she said.
+The men on the veranda had broken into two parties; one was surging towards the bar door, the other moving off down the road out of the town. Michael came towards her.
+“Thank you, Mr. Armitage,” he said.
+“Oh, Potch looked after her. I couldn’t get near,” John Armitage said.
+An extraordinary quiet took possession of Sophie. When she was going down the road with Potch and Michael, she said:
+“Did Bully kiss me, Michael?”
+“Yes,” he replied.
+“I don’t know what happened then?”
+“Arthur Henty knocked him down,” Michael said.
+She looked at him with scared eyes.
+“They want to fight it out﻿ ﻿… but they’re both drunk. The boys are trying to stop it.”
+“Oh, Michael!” Sophie cried on a little gasping breath; and looking into her eyes he read her contrition, asking forgiveness, understanding all that he had not been able to explain to her. She did not say, “I’ll never sing there, like that, any more.” Her feeling was too deep for words; but Michael knew she never would.
+
+===Chinese===
+
+约翰·阿米蒂奇立在她身边；波奇在近旁。他们在游廊人群的边缘。
+
+"没事。"她说。
+
+游廊上的男人们分成了两拨；一拨涌向酒吧的门，一拨沿大路出镇去了。迈克尔朝她走来。
+
+"谢谢您，阿米蒂奇先生。"他说。
+
+"哦，是波奇护着她。我根本挤不近前。"约翰·阿米蒂奇说。
+
+一种异样的安静占据了苏菲。她同波奇和迈克尔沿路往回走时，说：
+
+"布利吻了我吗，迈克尔？"
+
+"吻了。"他答。
+
+"后来出了什么，我不知道？"
+
+"亚瑟·亨蒂把他打倒了。"迈克尔说。
+
+她用惊恐的眼睛望着他。
+
+"他们要决个胜负……可两人都醉了。弟兄们正拦着呢。"
+
+"哦，迈克尔！"苏菲小小地抽了一口气喊出来；他望进她的眼睛，读出了她的悔意——那是在乞求原谅，也懂得了他一直无法向她讲明的一切。她没有说"我再也不去那儿那样唱歌了"。她的感情深得说不出；可迈克尔知道，她再也不会了。
+
+### XIV / 十四
+===Original===
+
+“It’s what I wore, meself, white muslin, when I went to me first ball,” Mrs. George Woods said, standing off to admire the frock of white muslin Sophie had on, and which she had just fastened up for her.
+Sophie was admiring her reflection in Mrs. Woods’ mirror, a square of glass which gave no more than her head and shoulders in brilliant sketchy outlines. She moved, trying to see more of herself and the new dress. Maggie Grant, who had helped with the making of the dress, was also gazing at her and at it admiringly.
+When it was a question of Sophie having a dress for the ball at Warria, Mrs. Grant had spoken to Michael about it.
+“Sophie’s got to have a decent dress to go to the station, Michael,” she said. “I’m not going to have people over there laughing at her, and she’s had nothing but her mother’s old dresses, cut down﻿—for goodness knows how long.”
+“Will you get it?” Michael inquired anxiously.
+Mrs. Grant nodded.
+“Bessie Woods and I were thinking it might be pinspot muslin, with a bit of lace on it,” she said. “We could get the stuff at Chassy Robb’s and make it up between us.”
+“Right!” Michael replied, looking immensely relieved to have the difficulty disposed of. “Tell Chassy to put it on my book.”
+So the pinspot muslin and some cheap creamy lace had been bought. Mrs. Woods and Sophie settled on a style they found illustrating an advertisement in a newspaper and which resembled a dress one of the Henty girls had worn at the race ball the year before. Maggie Grant had done all the plain sewing and Mrs. Woods the fixing and finishing touches. They had consulted over and over again about sleeves and the length of the skirt. The frock had been fitted at least a dozen times. They had wondered where they would put the lace as a bit of trimming, and had decided for frills at the elbows and a tucker in the V-shaped neck of the blouse. They marvelled at their audacity, but felt sure they had done the right thing when they cut the neck rather lower than they would have for a dress to be worn in the daytime.
+Martha M’Cready, insisting on having a finger in the pie, had pressed the dress when it was finished, and she had washed and ironed Mrs. George Woods’ best embroidered petticoat for Sophie to wear with it.
+And now Sophie was dressing in Mrs.
+
+===Chinese===
+
+“我头一回赴舞会，穿的也是这个，白细纱，我自己，”乔治·伍兹太太说着退开两步，端详苏菲身上这条白纱裙——刚替她扣好的。
+苏菲正对着伍兹太太的镜子自赏：一方玻璃，照出的头和肩，线条鲜亮而简略。她动了动，想多照见一点自己和新裙。玛吉·格兰特——裙子是她帮着做的——也在一边看她、看裙，看得欢喜。
+苏菲去沃里亚赴舞会要一条裙子的事，格兰特太太早就同迈克尔提过了。
+“苏菲去牧场，得有一条体面裙子，迈克尔，”她说。“我不能让人家那边笑话她。她除了她母亲的旧裙改的，什么都没有——天知道改了多少年了。”
+“您去办？”迈克尔急切地问。
+格兰特太太点头。
+“贝西·伍兹（Bessie Woods）同我想的是细点子纱，缀一点花边，”她说。“料子查西·罗布家有，咱们俩凑手做。”
+“好！”迈克尔应道，难事有了着落，一脸的宽慰。“叫查西记我账上。”
+于是细点子纱和一段便宜的米色花边买下了。伍兹太太同苏菲在报纸上的一幅广告画里选中一个样式，同亨蒂家哪位小姐去年赛马舞会上穿的相像。玛吉·格兰特包了全部平针活，伍兹太太包镶滚收尾。袖子和裙长，两人商量了一遍又一遍。这条裙子，前后试了至少十二回。花边缀在哪里，她们捉摸了好久，定在肘上做褶、在上衣的 V 领里垫一方小褶领。领口开得比白天穿的裙略低，她们为自己的大胆咂舌，却又笃定做得对。
+玛莎·麦克里迪非要插一手，裙子完工时是她熨的；还把乔治·伍兹太太最好的绣花衬裙洗了浆了，给苏菲衬在裙里。
+此刻，苏菲正在伍兹
+
+===Original===
+
+Woods’ bedroom because it had a bigger mirror than her own room, and the three women were watching her, giving little tugs and pats to the dress now and then, measuring it with appraising glances of conscious pride in their workmanship, and joy at Sophie’s appearance in it. Sophie, her face flushed, her eyes shining, turned to them every now and then, begging to know whether the skirt was not a little full here, or a little flat there; and they pinched and pulled, until it was thought nothing further could be done to improve it.
+Sophie was anxious about her hair. She had put it in plaits the night before, and had kept it in them all the morning. Her hair had never been in plaits before, and she had not liked the look of it when she saw it all crisp and frizzy, like Mirry Flail’s. She had used a wet brush to get the crinkle out, but there was still a suggestion of it in the heavy dark wave of her hair when she had done it up as usual.
+“Your hair looks very nice﻿—don’t worry any more about it, Sophie,” Martha M’Cready had said.
+“My mother used to say there was nothing nicer for a young girl to wear than white muslin,” Mrs. Woods remarked, “and that sash of your mother’s looks real nice as a belt, Sophie.”
+The sash, a broad piece of blue and green silk shot like a piece of poor opal, Sophie had found in a box of her mother’s, and it was wound round her waist as a belt and tied in a bow at the side.
+“Turn round and let me see if the skirt’s quite the same length all round, Sophie,” Mrs. Grant commanded.
+“Yes, Maggie,” Bessie Woods exclaimed complacently. “It’s quite right.”
+Sophie glanced at herself in the glass again. Mrs. Woods had lent her a pair of opal earrings, and Maggie Grant the one piece of finery she possessed﻿—a round piece of very fine black opal set in a rim of gold, which Bill had given her when first she came to the Ridge.
+Sophie had on for the first time, too, a necklace she had made herself of stones the miners had given her at different times. There was a piece of opal for almost every man on the fields, and she had strung them together, with a beautiful knobby Potch had made her a present of for her eighteenth birthday, a few days before, in the centre.
+Just as she had finished dressing, Mrs. Watty Frost called in the doorway: “Anybody at home?”
+“Come in,” Mrs. George Woods replied.
+Mrs. Watty walked into the bedroom.
+
+===Chinese===
+
+太太的卧房里穿衣，因为那屋的镜子比她自己的大。三个女人望着她，不时替裙子拽一拽、拍一拍，用行家得意的眼色打量它，为苏菲穿上它的模样欢喜。苏菲红着脸、亮着眼，不时转向她们，问裙子这儿是不是肥了点、那儿是不是平了点；她们又掐又拽，直到认定再没有可改进的了。
+苏菲为她的头发操心。头天夜里她把头发编了辫子，一上午都没拆。从前她从没编过辫子；看见满头又卷又毛、像米丽·弗莱尔那样，她不喜欢。她拿湿刷子把卷刷掉了些；可照往常那样挽起来时，那头浓密的黑发波里，还是留着一点卷的意思。
+“你的头发很好看——别再折腾了，苏菲。”玛莎·麦克里迪说过。
+“我母亲从前常说，姑娘家穿戴，没有比白细纱更好看的，”伍兹太太说，“你母亲那条腰带配着真俊，苏菲。”
+那条腰带——一幅宽宽的蓝绿闪绸，像一块劣等欧珀——是苏菲从母亲的一只盒子里翻出来的，缠在腰上，在身侧打了个结。
+“转一圈，我看看裙摆四周齐不齐，苏菲。”格兰特太太发令。
+“齐了，玛吉，”贝西·伍兹得意地说。“正好。”
+苏菲又照了照镜子。伍兹太太借她一副欧珀耳坠；玛吉·格兰特把她仅有的那件头面也借了她——一块上好的圆形黑欧珀，镶着一圈金边，她头一回来里奇时比尔送她的。
+苏菲也头一回戴上了自己做的项链——用矿工们先后送她的石头串的。矿场上几乎每个汉子都有一小块欧珀在里头；正当中，是波奇几天前送她当十八岁生日礼的一块漂亮的结核。
+她刚穿戴停当，瓦蒂·弗罗斯特太太在门口唤：“有人在家吗？”
+“进来。”乔治·伍兹太太应道。
+瓦蒂太太走进卧房。
+
+===Original===
+
+She had a long slender parcel wrapped in brown paper in her hand, but nobody noticed it at the time.
+“My!” she exclaimed, staring at Sophie; “we are fine, aren’t we?”
+Sophie caught up her long, cotton gloves and pirouetted in happy excitement.
+“Aren’t we?” she cried gaily. “Just look at my gloves! Did ever you see such lovely long gloves, Mrs. Watty? And don’t my earrings look nice? But it does feel funny wearing earrings, doesn’t it? I want to be shaking my head all the time to make them joggle!”
+She shook her head. The blue and green fires of the stones leapt and sparkled. Her eyes seemed to catch fire from them. The women exchanged admiring glances.
+“Where’s my handkerchief?” Sophie cried. “Father’s late, isn’t he? I’m sure we’ll be late! How long will it take to drive over to Warria?﻿—An hour? Goodness! And it’ll be almost time for the dance to begin then! Oh, don’t my shoes look nice, Maggie?”
+She looked down at her feet in the white cotton stockings and white canvas shoes, with ankle straps, which Maggie Grant had sent into Budda for. The hem of her skirt came just to her ankles. She played the new shoes in and out from under it in little dancing steps, and the women laughed at her, happy in her happiness.
+“But you haven’t got a fan, Sophie,” Mrs. Watty said.
+“A fan?” Sophie’s eyes widened.
+“You should oughter have a fan. In my young days it wasn’t considered decent to go to a ball without a fan,” Mrs. Watty remarked grimly.
+“Oh!” Sophie looked from one to the other of her advisers.
+Mrs. George Woods was just going to say that it was a long time since Mrs. Watty’s young days, when Mrs. Watty took the brown paper from the long, thin parcel she was carrying.
+“I thought most likely you wouldn’t have one,” she said, “so I brought this over.”
+She unfurled an old-fashioned, long-handled, sandalwood fan, with birds and flowers painted on the brown satin screen, and a little row of feathers along the top. Mrs. George Woods and Mrs. Grant exchanged glances that Mrs. Watty should pander to the vanity of an occasion.
+“Mrs. Watty!” Sophie took the fan with a little cry of delight.
+“My, aren’t you a grown-up young lady now, Sophie?” Mrs. Woods exclaimed, as Sophie unfurled the fan.
+“But mind you take care of it, Sophie,” Mrs. Watty said, stiffening against the relaxing atmosphere of goodwill and excitement.
+
+===Chinese===
+
+她手里拿着一个细长的牛皮纸包，当时谁也没留意。
+“天哪！”她打量着苏菲叫道，“咱们可真俊，是不是？”
+苏菲抓起她的长棉手套，欢喜兴奋地旋了个圈。
+“可不是吗？”她快活地喊。“瞧我这手套！您见过这么好看的长手套吗，瓦蒂太太？我这对耳坠好看不？戴耳坠可真古怪，是不是？我老想摇头，叫它们晃！”
+她摇了摇头。石头里蓝的绿的光跳动闪烁。她的眼睛像从它们那儿接了火。女人们交换着赞叹的一瞥。
+“我的手绢呢？”苏菲喊。“爹迟了，是不是？咱们准要迟了！赶到沃里亚要多久？——一个钟头？天哪！那就差不多赶上场舞开跳了！哦，我的鞋好看吗，玛吉？”
+她低头看脚上的白棉袜、白帆布鞋——带踝带的，玛吉·格兰特托人进布达买的。裙摆正齐脚踝。她迈着小小的舞步，让新鞋在裙摆底下一进一出，女人们被她逗笑了——为她的快乐而快乐。
+“可你还没有扇子，苏菲。”瓦蒂太太说。
+“扇子？”苏菲睁大了眼。
+“你该有一把。我年轻那阵，赴舞会不带扇子，不算体面。”瓦蒂太太板板地说。
+“哦！”苏菲的眼睛从这位顾问望到那位。
+乔治·伍兹太太正想说，瓦蒂太太的年轻时代早已是老黄历了，瓦蒂太太已把手里细长纸包的牛皮纸拆了开来。
+“我料着你多半没有，”她说，“就把它带来了。”
+她抖开一把老式的长柄檀香扇，棕缎的扇面上画着鸟和花，扇顶缀着一排小羽毛。乔治·伍兹太太同格兰特太太对了个眼色——瓦蒂太太竟也肯凑这种场合的虚荣了。
+“瓦蒂太太！”苏菲欢叫一声，接过了扇子。
+“哎哟，这可是个大姑娘了，苏菲！”苏菲抖开扇子时，伍兹太太叹道。
+“可你千万仔细着用它，苏菲。”瓦蒂太太说，硬梆梆地顶着满屋松快的好意与兴奋。
+
+===Original===
+
+“Watty got it for me last trip he made to sea, before we was married, and I set a good deal of store by it.”
+“Oh, I’ll be ever so careful!” Sophie declared. She opened the fan. “Isn’t it pretty?”
+Dropping into a chair, she murmured: “May I﻿—have this dance with you, Miss Rouminof?” And casting a shy upward glance over her fan, as if answering for herself, “I don’t mind if I do!”
+Martha and Mrs. Woods laughed heartily, recognising Arthur Henty’s way of talking in the voice Sophie had imitated.
+“That’s the way to do it, Sophie,” Mrs. Woods said; “only you shouldn’t say, ‘Don’t mind if I do,’ but, ‘It’s a pleasure, I’m sure.’ ”
+“It’s a pleasure, I’m sure,” Sophie mimed.
+“Is she going to wear the dress over?” Mrs. Watty asked anxiously.
+“Yes,” Maggie Grant said. “Bessie’s lending her a dust-coat. I don’t think it’ll get crushed very much. You see, they won’t arrive until it’s nearly time for the dance to begin, and we thought it’d be better for us to help her to get fixed up. Everybody’ll be so busy over at Warria﻿—and we thought she mightn’t be able to get anybody to do up her dress for her.”
+“That’s right,” Mrs. Watty said.
+There was a rattle of wheels on the rough shingle near the hut.
+“Here’s your father, Sophie,” Martha called.
+“And Michael and Potch are in the kitchen wanting to have a look at you before you go, Sophie,” Maggie Grant said.
+“Oh!” Sophie took the coat Mrs. Woods was lending her, and went out to the kitchen with it on her arm.
+Michael and Potch were there. They stared at her. But her radiant face, the shining eyes, and the little smile which hovered on her mouth, held their gaze more than the new white dress standing out in slight, stiff folds all round her. The vision of her﻿—incomparable youth and loveliness she was to Michael﻿—gripped him so that a moisture of love and reverence dimmed his eyes.﻿ ﻿… And Potch just stared and stared at her.
+Paul was bawling from the buggy outside:
+“Are you ready, Sophie? Sophie, are you ready?”
+Mrs. Woods held the dust-coat. Very carefully Sophie edged herself into it, and wrapped its nondescript buff-coloured folds over her dress. Then she put the pink woollen scarf Martha had brought over her head, and went out to the buggy.
+
+===Chinese===
+
+“还是瓦蒂上次跑海给我捎的，结婚以前的事了，我顶把它当个宝。”
+“哦，我保管仔细极了！”苏菲宣布。她打开扇子。“多好看？”
+她跌坐进一张椅子，低声下气地念白：“可否——赏光同我跳这一支，鲁米诺夫小姐？”随即隔着扇子飞快抬眼一瞟，像替自己回答：“却之不恭！”
+玛莎同伍兹太太放声大笑——听出苏菲学的正是阿瑟·亨蒂说话的路数。
+“就是这个路数，苏菲，”伍兹太太说，“只是不该说‘却之不恭’，该说：‘万分荣幸。’”
+“万分荣幸。”苏菲演了一遍。
+“裙子就这么穿过去吗？”瓦蒂太太不放心地问。
+“不，”玛吉·格兰特说，“贝西借她一件挡尘衣。我想压不出什么褶子。你想，她们到那边也差不多该开舞了；我们寻思，还是这边的人帮她拾掇妥当好。沃里亚那边人人都要忙——怕她找不着人替她理裙子。”
+“这话对。”瓦蒂太太说。
+小屋近旁的碎石路上响起车轮声。
+“你爹来了，苏菲。”玛莎唤。
+“迈克尔同波奇在厨房里，想趁你走前看你一眼呢，苏菲。”玛吉·格兰特说。
+“哦！”苏菲接过伍兹太太借她的挡尘衣，搭在胳膊上，出到厨房去了。
+迈克尔同波奇在那儿。两人瞪着她。可她那张光彩焕发的脸、那双发亮的眼睛、唇边那点若隐若现的笑，比那条周身撑出微微硬褶的新白裙，更拴住了他们的目光。她的样子——于迈克尔是无双的青春与可爱——攥住了他，一层爱与敬畏的湿意蒙住了他的眼。……而波奇，只是望着她，望着她，望个不够。
+保罗在外面马车上嚷：
+“好了没有，苏菲？苏菲，好了没有？”
+伍兹太太替她掀起挡尘衣。苏菲小心地侧身穿进去，用那件说不上什么颜色的土黄褶子把裙子裹严。又把玛莎带来的粉红羊毛围巾包头上一搭，出去上马车了。
+
+===Original===
+
+Her father was sitting aloft on the front seat, driving Sam Nancarrow’s old roan mare, and looking spruce and well turned out in a new baggy suit which Michael had arranged for him to get in order to look more of a credit to Sophie at the ball.
+“See you take good care of her, Paul,” Mrs. Grant called after him as they drove off.
+
+===Chinese===
+
+她父亲高高坐在前座上，赶着萨姆·南卡罗那匹老沙马；一身崭新的宽松西装，收拾得干净利落——是迈克尔张罗给他置的，好叫他站在舞会上，多为苏菲添几分体面。
+“照应好她，保罗。”车驶动时，格兰特太太在后面喊。
+
+### XV / 十五
+===Original===
+
+The drive across the plains seemed interminable to Sophie.
+Paul hummed and talked of the music he was going to play as they went along. He called to Sam Nancarrow’s old nag, quite pleased to be having a horse to drive as though it belonged to him, and gossiped genially about this and other balls he had been to.
+Sophie kept remembering what Mrs. Grant and Mrs. George Woods had said, and how she had looked in those glimpses of herself in the mirror. “I do look nice! I do look nice!” she assured herself.
+It was wonderful to be going to a ball at Warria. She had never thought she could look as she did in this new frock, with her necklace, and Mrs. Woods’ earrings, and that old sash of her mother’s. She was a little anxious, but very happy and excited.
+She remembered how Arthur had looked at her when she met him on the road or in the paddock sometimes. She only had on her old black dress then. He must like her in this new dress, she thought. Her mind had a subtle recoil from the too great joy of thinking how much more he must like her in this pretty, new, white frock; she sat in a delicious trance of happiness. Her father hummed and gossiped. All the stars came out. The sky was a wonderful blue where it met the horizon, and darkened to indigo as it climbed to the zenith.
+When they drove from the shadow of the coolebahs which formed an avenue from the gate of the home paddock to the veranda of the homestead, Ted Burton, the station bookkeeper, a porky, good-natured little man, with light, twinkling eyes, whose face looked as if it had been sandpapered, came out to meet them.
+“There you are, Rouminof!” he said. “Glad to see you. We were beginning to be afraid you weren’t coming!”
+Sophie got down from the buggy, and her father drove off to the stables. Passing the veranda steps with Mr. Burton, she glanced up. Several men were on the steps. Her eyes went instinctively to Arthur Henty, who was standing at the foot of them, a yellow puppy fawning at his feet. He did not look up as Sophie passed, pretending to be occupied with the pup. But in that fleeting glance her brain had photographed the bruise on his forehead where it had caught a veranda post when Bully Bryant, having regained his feet, hit out blindly.
+Potch had told Sophie what happened﻿—she had made him find out in order to tell her.
+
+===Chinese===
+
+横越平原的马车行程，在苏菲看来漫长得没有尽头。
+保罗（Paul）一路哼着歌，谈着他要演奏的曲子。他吆喝着萨姆·南卡罗那匹老鸳马，颇为得意能赶着一匹仿佛归了他所有的马，兴致很好地闲扯着他参加过的这场和那几场舞会。
+苏菲不住地想着格兰特太太和乔治·伍兹太太说过的话，想着镜子里一瞥又一瞥的自己。"我确实好看！我确实好看！"她给自己打气。
+能去瓦里阿赴一场舞会，真是妙极了。她从没想到自己能像穿上这件新裙子这样好看——戴着项链、伍兹太太的耳环，还有她母亲那条旧腰带。她有点儿忐忑，可非常快活、非常兴奋。
+她想起有时在路上、在围场里遇见亚瑟时，他望她的那副样子。那时她穿的不过是那条旧黑裙。他想必会喜欢她穿这条新裙子的样子，她想。一想到他见了这件漂亮的白色新裙该会更加多么喜欢她，那过大的欢喜让她的心微微一缩；她坐在一种甜美的出神般的幸福里。她父亲哼着歌、闲扯着。星星全出来了。天际相接处是一种奇妙的蓝，愈往上愈深，到天顶凝成靛青。
+当他们驶出库利巴树的浓荫——那些树从自家围场大门一路排到宅院游廊前——牧场站的账房特德·伯顿出来迎接。他是个矮胖和气的小个子，一双轻盈闪亮的眼，脸像打过砂纸。
+"你们可来了，鲁米诺夫！"他说。"真高兴。我们还当你们不来了呢！"
+苏菲下了马车，她父亲把车赶去马厩。她同伯顿先生走过游廊台阶时，抬眼一望。台阶上立着几个男人。她的眼睛本能地找到亚瑟·亨蒂，他站在台阶脚下，一只黄色的小狗在他脚边撒欢。苏菲走过时他没有抬头，装作忙着对付那小狗。可就那一瞥，她的脑子里已把他额上的淤痕拍了下来——布利·布莱恩特重新爬起来盲目挥拳时，他一头撞上游廊柱子留下的。
+出的事，是波奇告诉苏菲的——她让他去打听来讲给她听。
+
+===Original===
+
+Arthur and Bully had wanted to fight, but after the first exchange of blows the men had held them back. Bully was mad drunk, they said, and would have hammered Henty to pulp. And the next evening Bully came to Sophie, heavy with shame, and ready to cry for what he had done.
+“If anybody’d ’ve told me I’d treat you like that, Sophie, I’d ’ve killed him,” he said. “I’d ’ve killed him.﻿ ﻿… You know how I feel about you﻿—you know how we all feel about you﻿—and for me to have served you like that﻿—me that’d do anything in the world for you.﻿ ﻿… But it’s no good trying to say any more. It’s no good tryin’ to explain. It’s got me down.﻿ ﻿…”
+He sat with his head in his hands for a while, so ashamed and miserable, that Sophie could not retain her wrath and resentment against him. It was like having a brother in trouble and doing nothing to help him, to see Bully like this.
+“It’s all right, Bully,” she said. “I know﻿ ﻿… you weren’t yourself﻿ ﻿… and you didn’t mean it.”
+He started to his feet and came to stand beside her. Sophie put her hand in his; he gripped it hard, unable to say anything. Then, when he could control his voice, he said:
+“I went over to see Mr. Henty this morning﻿ ﻿… and told him if anybody else ’d done what I did, I’d ’ve done what he did.”
+Potch had said the men expected Bully would want to fight the thing out when he was sober, and it was a big thing for him to have done what he had. The punishing power of Bully’s fists was well known, and he had taken this way of punishing himself. Sophie understood that. She was grateful and reconciled to him.
+“I’m glad, Bully,” she said. “Let’s forget all about it.”
+So the matter ended. But it all came back to her as she saw the broken red line on Arthur Henty’s forehead.
+She did not know that because of it she was an object of interest to the crowd on the veranda. News of Arthur Henty’s bout with Bully Bryant had been very soon noised over the whole countryside. Most of the men who came to the ball from Langi-Eumina and other stations had gleaned varied and highly-coloured versions, and Arthur had been chaffed and twitted until he was sore and ashamed of the whole incident. He could not understand himself﻿—the rush of rage, instinctive and unreasoning, which had overwhelmed him when he hit out at Bully.
+
+===Chinese===
+
+亚瑟和布利本想打下去，可交手一个回合后，人们就把两人架开了。布利醉疯了，人们说，真放开打，会把亨蒂捣成肉泥的。第二天傍晚，布利来找苏菲，羞愧得沉沉的，为他干下的事几乎要哭。
+"要是早有人告诉我，说我会那样对你，苏菲，我杀了他都干，"他说。"我杀了他都干。……你知道我对你的心意——你知道我们大伙儿对你的心意——而我竟然那样对你——我这个情愿为你做天底下任何事的人。……可是再说什么也没用了。解释也没用了。这事把我压垮了。……"
+他双手抱头坐了一阵，羞惭、痛苦到那地步，苏菲对他再也存不住怒气与怨恨。看布利这样，就像眼看一个兄弟遭了难，却坐视不救。
+"没事的，布利，"她说。"我知道……那会儿不是你……你不是有意的。"
+他一跃而起，过来立在她身边。苏菲把手伸给他；他紧紧攥住，什么也说不出来。等他控制得住声音了，他说：
+"今天早上我去见了亨蒂先生……告诉他，要是这事换别人干的，他干了什么，我就干他干的那事。"
+波奇说过，大家原以为布利酒醒后要提出打到底；他能这样了结，对他算得上一件大事。布利那双拳头的分量是出了名的，他却拿这个法子惩罚了他自己。这层苏菲懂。她感激他，同他和解了。
+"我很高兴，布利，"她说。"咱们把它全忘了吧。"
+事情就这样了结。可此刻一看见亚瑟·亨蒂额上那道破了的红痕，一切又都涌回她心头。
+她不知道，正因这道痕，游廊上那群人才对她发生了兴趣。亚瑟·亨蒂同布利·布莱恩特那一仗，风声很快传遍了四乡。从兰吉-尤米纳等牧场来赴舞会的男人们，多半都听到了五花八门、添油加醋的版本；亚瑟被调侃、被奚落得又恼又臊，恨不得这桩事从没发生过。他弄不懂自己——那一阵狂怒，那种本能的、不由分说的怒潮，把他淹没，叫他朝布利挥出了拳头。
+
+===Original===
+
+His mother protested that it was a shame to give Arthur such a bad time for what was, after all, merely the chivalrous impulse of any decent young man when a girl was treated lightly in his presence; but the men and the girls who were staying at the station laughed and teased all the more for the explanation. They pretended he was a very heroic and quixotic young man, and asked about Sophie﻿—whether she was pretty, and whether it was true she sang well. They redoubled their efforts, and goaded him to a state of sulky silence, when they knew she was coming to the ball.
+Arthur Henty had been conscious for some time of an undercurrent within him drawing him to Sophie. He was afraid of, and resented it. He had not thought of loving her, or marrying her. He had gone to the tank paddock in the afternoons he knew she would be there, or had looked for her on the Warria road when she had been to the cemetery, with a sensation of drifting pleasantly. He had never before felt as he did when he was with Sophie, that life was a clear and simple thing﻿—pleasant, too; that nothing could be better than walking over the plains through the limpid twilight. He had liked to see the fires of opal run in her eyes when she looked at him; to note the black lines on the outer rim of their coloured orbs; the black lashes set in silken skin of purest ivory; the curve of her chin and neck; the lines of her mouth, and the way she walked; all these things he had loved. But he did not want to have the responsibility of loving Sophie: he could not contemplate what wanting to marry her would mean in tempests and turmoil with his family.
+He had thought sometimes of a medieval knight wandering through flowering fields with the girl on a horse beside him, in connection with Sophie and himself. A reproduction of the well-known picture of the knight and the girl hung in his mother’s sitting-room. She had cut it out of a magazine, and framed it, because it pleased her; and beneath the picture, in fine print, Arthur had often read:
+
+> “I met a lady in the meads,
+
+Full beautiful﻿—a fairy’s child;
+
+Her hair was long, her foot was light,
+
+And her eyes were wild.
+> “I set her on my pacing steed,
+
+And nothing else saw all day long;
+
+For sideways would she lean, and sing
+
+A faery’s song.”
+
+===Chinese===
+
+他母亲抗议说，为这样一件事——说到底，不过是个正派青年见姑娘当众受轻慢时任何有血性的人都有的侠义冲动——就这样折磨亚瑟，太不像话；可住在站上的男女客人听了这番解释，愈发笑闹打趣。他们装作他是位顶天立地、堂吉诃德式的青年，追问苏菲的事——她漂亮吗，她歌唱得好可是真的。等到知道她要来赴舞会，他们变本加厉，把亚瑟激成了一副愠怒的闭口不言。
+亚瑟·亨蒂有一阵子意识到，自己身内有一股潜流把他往苏菲那边拽。他怕它，也怨它。他没有想过爱她，更没有想过娶她。他知道她会在的那些下午去蓄水围场，或是估摸她去过了墓地，便到瓦里阿路上找她，怀着一种顺流漂荡的适意。同苏菲在一起时他有一种从未有过的感觉：人生是一件澄澈而简单的东西——也是件愉快的东西；没有什么能胜过穿过清朗的暮色走过平原。他爱看她望他时眼里流转的蛋白石之火；爱看她那双彩色眸子外缘的黑线；镶嵌在最纯象牙般丝润肌肤里的黑睫毛；她下颌与颈项的弧线；她唇形，她走路的样子；这一切他都爱。可他不想担下爱苏菲的责任：他不敢想娶她会意味着同家里怎样的一场风暴与折腾。
+他有时会想起一位中世纪的骑士，同骑在马上的姑娘并辔穿过繁花的原野——把它同苏菲和他自己联想到一处。他母亲客厅里就挂着一幅那幅名画——骑士与姑娘——的复制品。她从杂志上剪下来装了框，因为它赏心悦目；画底下有一行小字，亚瑟常念：
+
+> "我在草泽遇见一位女郎，
+> 美得出奇——是仙灵之女；
+> 她长发披垂，她足步轻盈，
+> 她双目狂野。"
+> "我扶她骑上我缓行的骏马，
+> 一整日里再看不见别的；
+> 因为她侧身偎着，唱起
+> 一支仙灵的歌。"
+
+===Original===
+
+As a small boy Arthur had been attracted by the picture, and his mother had told him its story, and had read him Keats’ poem. He had read it ever so many times since then himself, and after he met Sophie in the tank paddock that afternoon she had ridden home on his horse, some of the verses haunted him with the thought of her. One day when they were sitting by the track and she had been singing to him, he had made a daisy chain and thrown it over her, murmuring sheepishly, in a caprice of tenderness:
+
+> “I made a garland for her head,
+
+And bracelets too, and fragrant zone;
+
+She looked at me as she did love
+
+And made sweet moan.”
+
+===Chinese===
+
+亚瑟小时候就被这幅画迷住，母亲给他讲了画的故事，又给他念了济慈的诗。此后他自己读过不知多少遍；自从那天下午在蓄水围场遇见苏菲、她骑他的马回家之后，其中几节便缠上了他，句句牵着对她的思念。有一天，两人坐在小路边，她正给他唱歌，他用雏菊编了一条链子抛到她身上，在一阵温柔的任性里讷讷地念：
+
+> "我用鲜花为她编了花冠，
+> 还有手镯、芬芳的腰带；
+> 她望着我，如满怀爱意，
+> 发出甜蜜的轻叹。"
+
+===Original===
+
+Sophie had asked about the poem. She had wanted to hear more, and he had repeated as many verses as he could remember. When he had finished, she had looked at him “as she did love” indeed, with eyes of sweet confidence, yet withdrawing from him a little in shy and happy confusion that he should think of her as anyone like the lady of the meads, who was “full beautiful﻿—a fairy’s child.”
+But Arthur did not want to love her; he did not want to marry her. He did not want to have rows with his father, differences with his mother. The affair at Newton’s had shown him where he was going.
+Sophie was “a fairy’s child,” he decided. “Her hair as long, her foot was light, and her eyes were wild”; but he did not want to be “a wretched wight, alone and palely loitering” on her account; he did not want to marry her. He would close her eyes with “kisses four,” he told himself, smiling at the precision of the knight of the chronicle; “kisses four”﻿—no more﻿—and be done with the business.
+Meanwhile, he wished Sophie were not coming to the ball. He would have given anything to prevent her coming; but he could do nothing.
+He had thought of escaping from the ball by going to the outstation with the men; but his mother, foreseeing something of his intention, had given him so much to do at the homestead for her, that he could not go away. When the buggy with Sophie and her father drove up to the veranda, there was a chorus of suppressed exclamations among the assembled guests.
+“Here she is, Art!”
+“Buck up, old chap! None but the brave, etc.”
+Sophie did not hear the undertone of laughter and raillery which greeted her arrival. She was quite unconscious that the people on the veranda were interested in her at all, as she walked across the courtyard listening to Mr. Burton’s amiable commonplaces.
+When Mr. Burton left her in a small room with chintz-covered chairs and dressing-table, Sophie took off her old dust-coat and the pink scarf she had tied over her hair. The mirror was longer than Mrs. Woods’. Her dress looked very crushed when she saw it reflected. She tried to shake out the creases. Her hair, too, was flat, and had blown into stringy ends. A shade of disappointment dimmed the brightness of her mood as she realised she was not looking nearly as nice as she had when she left the Ridge.
+Someone said: “May I come in?” and Polly Henty and another girl entered the room.
+
+===Chinese===
+
+苏菲问起这首诗。她还想听，他便把记得起的几节都背了。背完，她望他，当真"如满怀爱意"，一双眼睛满含甜甜的信任，却又微微躲开他，又羞又喜地乱了心绪——他竟会把她想成草泽女郎那样的人，那个"美得出奇——仙灵之女"。
+可亚瑟不想爱她；不想娶她。他不想同父亲吵翻，不想同母亲生隙。牛顿家那一场，已把他的去向指给他看了。
+苏菲是"仙灵之女"，他断定。"她长发披垂，她足步轻盈，她双目狂野"；可他不想为她做"一个可怜人，苍白又孤独地徘徊"；他不想娶她。他要拿"四个吻"合上她的眼睛，他对自己说，一边为那位编年史骑士的分毫不爽而微笑；"四个吻"——不多一个——就此两讫。
+与此同时，他巴不得苏菲别来赴舞会。出什么代价他都肯，只要她不来；可他无能为力。
+他想过跟男人们去外站，借以逃掉这场舞会；可他母亲早窥出几分他的打算，派了那么多家务缠住他，使他走不脱。当载着苏菲和她父亲的马车驶到游廊前，聚着的宾客中响起一片压低的惊叹。
+"她来了，亚特！"
+"拿出劲头来，老弟！唯勇者，云云。"
+迎接她到来的这一阵低低的哄笑与打趣，苏菲没有听见。她走过院子、听特德·伯顿先生说着客气的场面话时，全然不觉得游廊上的人们对她有什么兴趣。
+伯顿先生把她安置在一间小屋里——印花布面的椅子，一张梳妆台——苏菲脱下旧防尘外套，解下包头发的粉红披巾。这面镜子比伍兹太太的长。镜子里的裙子皱得厉害。她抖了抖，想抖开褶子。头发也压平了，吹成了绺绺乱梢。一丝失望给她的兴头罩上暗色：她发现自己远不如出里奇镇时好看了。
+有人说："可以进来吗？"波莉·亨蒂同另一个姑娘进了屋。
+
+===Original===
+
+Polly Henty had just left school. She was a round-faced, jolly-looking girl of about Sophie’s own age, and the girl with her was not much older, pretty and sprightly, an inch or so taller than Polly, and slight. She had grey eyes, and a fluff of dry-grass coloured hair about a small, sharp-featured, fresh-complexioned face, neatly powdered.
+Sophie knew something was wrong with her clothes the moment she encountered the girls’ curious and patronising glances as they came into the room. Their appearance, too, took the skin from her vanity. Polly had on a frock of silky white crêpe, with no lace or decoration of any kind, except a small gold locket and chain which she was wearing. But her dress fell round her in graceful folds, showing her small, well-rounded bust and hips, and she had on silk stockings and white satin slippers. The other girl’s frock was of pale pink, misty material, so thin that her shoulders and arms showed through it as though there were nothing on them. She had pinned a pink rose in her hair, too, so that its petals just lay against the nape of her neck. Sophie thought she had never seen anyone look so nice. She had never dreamed of such a dress.
+“Oh, Miss Rouminof,” Polly said; “mother sent me to look for you. We’re just ready to start, and your father wants you to turn over his music for him.”
+Sophie stood up, conscious that her dress was nothing like as pretty as she had thought it. It stood out stiffly about her: the starched petticoat crackled as she moved. She knew the lace should not have been on her sleeves; that her shoes were of canvas, and creaked as she walked; that her cotton gloves, and even the heavy, old-fashioned fan she was carrying, were not what they ought to have been.
+“Miss Chelmsford﻿—Miss Rouminof,” Polly said, looking from Sophie to the girl in the pink dress.
+Sophie said: “How do you do?” gravely, and put out her hand.
+“Oh!﻿ ﻿… How do you do?” Miss Chelmsford responded hurriedly, and as if just remembering she, too, had a hand.
+Sophie went with Polly and her friend to the veranda, which was screened in on one side with hessian to form a ballroom. Behind the hessian the walls were draped with flags, sheaves of paper daisies, and bundles of Darling pea. Red paper lanterns swung from the roof, threw a rosy glare over the floor which had been polished until it shone like burnished metal.
+
+===Chinese===
+
+波莉·亨蒂刚离开学校。她是个圆脸、乐呵呵的姑娘，同苏菲年纪相仿；同来的那位姑娘稍大些，漂亮活泼，比波莉高一英寸光景，身条纤细。灰眼睛，一头干草色的茸茸乱发，衬着一张小巧、轮廓分明、敷粉匀净的脸。
+姑娘们一进屋，那好奇而居高临下的目光刚一落到苏菲身上，苏菲便知道自己的衣裳不对劲了。她们的样子，也把她的虚荣心剥了层皮。波莉穿一条丝光白绉纱裙，没有任何花边或装饰，只挂着一枚小小的金鸡心盒连链子。可那裙子在她周身垂出优美的褶，显出她小巧圆熟的胸与臀；她穿丝袜、白缎舞鞋。另一位姑娘的裙子是浅粉的，雾似的料子，薄得肩膀和手臂透出来，仿佛没穿。她还在发间别了一朵粉玫瑰，花瓣恰好贴着颈窝。苏菲想，自己从没见过谁这样好看。这样的裙子，她做梦也没梦见过。
+"哦，鲁米诺夫小姐，"波莉说，"妈妈让我来找您。马上要开始了，您父亲要您替他翻谱呢。"
+苏菲站起来，心里明白自己的裙子远不如她方才以为的漂亮。浆过的衬裙在她一动时窸窣作响，把裙子硬挺挺地撑在周身。她知道袖子上原不该缀花边；她的鞋是帆布的，走起来吱吱响；她的棉线手套，连手里那把老式大扇子，都全不是应有的一副行头。
+"切尔姆斯福德小姐——鲁米诺夫小姐。"波莉从苏菲看到粉裙姑娘，介绍道。
+"您好？"苏菲郑重地说，伸出手。
+"哦！……您好？"切尔姆斯福德小姐仓促应道，像才记起自己也有一只手。
+苏菲随波莉和她朋友来到游廊。游廊一侧用麻布围出了舞厅。麻布后头，墙上挂满了旗帜、一束束纸雏菊、一捆捆达令豌豆藤。红纸灯笼从屋顶荡下来，把打磨得如抛光金属般发亮的地板照得一片红光。
+
+===Original===
+
+Polly Henty took Sophie to the piano where Mrs. Henty was playing the opening bars of a waltz. Paul beside her, his violin under his arm, stood looking with eager interest over the room where men and girls were chatting in little groups.
+Mrs. Henty nodded and smiled to Sophie. Her father signalled to her, and she went to a seat near him.
+Holding her hands over the piano, Mrs. Henty looked to Paul to see if he were ready. He lifted his violin, tucked it under his chin, drew his bow, and the piano and violin broke gaily, irregularly, uncertainly, at first, into a measure which set and kept the couples swaying round the edge of the ballroom.
+Sophie watched them at first, dazed and interested. Under the glow of the lanterns, the figures of the dancers looked strange and solemn. Some of the dancers were moving without any conscious effort, just skimming the floor like swallows; others were working hard as they danced. Tom Henderson held Elizabeth Henty as if he never intended to let go of her, and worked her arm up and down as if it were a semaphore.
+Sophie had always admired Arthur’s eldest sister, and she thought Elizabeth the most beautiful-looking person she had ever seen this evening. And that pink dress﻿—how pretty it was! What had Polly said her name was﻿—the girl who wore it? Phyllis﻿ ﻿… Phyllis Chelmsford.﻿ ﻿… Sophie watched the dress flutter among the dancers some time before she noticed Miss Chelmsford was dancing with Arthur Henty.
+She watched the couples revolving, dazed, and thinking vaguely about them, noticing how pretty feet looked in satin slippers with high, curved heels, wondering why some men danced with stiff knees and others as if their knees had funny-bones like their elbows. The red light from the lanterns made the whole scene look unreal; she felt as if she were dreaming.
+“Sophie!” her father cried sharply.
+She turned his page. Her eyes wandered to Mrs. Henty, who sat with her back to her. Sophie contemplated the bow of her back in its black frock with Spanish lace scarf across it, the outline of the black lace on the wrinkled skin of Mrs. Henty’s neck, the loose, upward wave of her crisp white hair, glinting silverly where the light caught it. Her face was cobwebbed with wrinkles, but her features remained delicate and fine as sculpturings in ancient ivory. Her eyes were bright: the sparkle of youth still leapt in them.
+
+===Chinese===
+
+波莉·亨蒂领苏菲到钢琴边，亨蒂太太正弹着一支华尔兹的开头几小节。保罗立在她旁边，小提琴夹在腋下，兴冲冲地打量满屋三五成堆谈笑的男男女女。
+亨蒂太太朝苏菲点头微笑。她父亲朝她示意，她在近旁一张椅上坐了。
+亨蒂太太双手覆在琴上，望保罗好了没有。他举起琴，夹下颌，运弓；钢琴和小提琴欢快地、散漫地、起初还不无迟疑地闯进一支曲子，引着舞侣们沿舞厅四缘摇荡开去，一直不停。
+苏菲起初看呆了，看得入神。灯笼的红光下，舞者的身影显得陌生而庄严。有些人舞得毫不费力，只像燕子掠过地板；有些人则跳得着实卖力。汤姆·亨德森攥着伊丽莎白·亨蒂，像一辈子不打算撒手，把她的胳膊上上下下地抡，仿佛那是铁道上的信号臂。
+苏菲一向佩服亚瑟的大姐，今晚她觉得伊丽莎白是她见过的最美的人。还有那条粉裙——多好看啊！波莉说那穿粉裙的姑娘叫什么来着？菲莉斯……菲莉斯·切尔姆斯福德。……苏菲望着那条裙子在人堆里翻飞了好一阵，才发现切尔姆斯福德小姐正同亚瑟·亨蒂跳舞。
+她怔怔地看一对对舞侣回旋，心思散散地绕着他们转，留意到缎面高跟鞋里的脚多么好看，纳闷为什么有的男人跳舞膝盖僵直、有的却像膝盖上也有笑筋。灯笼的红光把整个场景照得不真实；她觉得自己像在做梦。
+"苏菲！"她父亲厉声喊。
+她替他翻过一页。她的目光溜到亨蒂太太背上。苏菲端详她黑裙上横一条西班牙花边披肩的背影，端详亨蒂太太颈上起皱皮肤外黑花边的轮廓，她那头蓬松上卷的白发，光一照便银亮。她的脸已织满皱纹，可五官依然精致，如古象牙上的雕工。她眼睛亮：青春的火花还在里面跳。
+
+===Original===
+
+Her eyes had a slight smile of secret sympathy and amusement as they flew over the roomful of people dancing.
+Sophie watched dance after dance, while the music jingled and jangled.
+Presently John Armitage appeared in the doorway with Nina Henty. Sophie heard him apologising to Mrs. Henty for being late, and explaining that he had stayed in the back-country a few days longer than usual for the express purpose of coming to the ball.
+Mrs. Henty replied that it was “better late than never,” and a pleasure to see Mr. Armitage at any time; and then he and Nina joined the throng of the dancers.
+Sophie drew her chair further back so that the piano screened her. The disappointment and stillness which had descended upon her since she came into the room tightened and settled. She had thought Arthur would surely come to ask her for this dance; but when the waltz began she saw he was dancing again with Phyllis Chelmsford. She sat very still, holding herself so that she should not feel a pain which was hovering in the background of her consciousness and waiting to grip her.
+It was different, this sitting on a chair by herself and watching other people dance, to anything that had ever happened to her. She had always been the centre of Ridge balls, courted and made a lot of from the moment she came into the hall. Even Arthur Henty had had to shoulder his way if he wanted a waltz with her.
+As the crowd brushed and swirled round the room, it became all blurred to Sophie. The last rag of that mood of tremulous joyousness which had invested her as she drove over the plains to the ball with her father, left her. She sat very still; she could not see for a moment. The waltz broke because she did not hear her father when he called her to turn the page of his music; he knocked over his stand trying to turn the page himself, and exclaimed angrily when Sophie did not jump to pick it up for him.
+After that she watched his book of music with an odd calm. She scarcely looked at the dancers, praying for the time to come when the ball would end and she could go home. The hours were heavy and dead; she thought it would never be midnight or morning again. She was conscious of her crushed dress and cotton gloves, and Mrs. Watty’s big, old-fashioned fan; but after the first shock of disappointment she was not ashamed of them.
+
+===Chinese===
+
+那双眼睛扫过满屋跳舞的人，浮着一丝秘而不宣的同情与好笑。
+一支接一支，苏菲看着，乐声叮叮咚咚。
+不多时，约翰·阿米蒂奇同尼娜·亨蒂出现在门口。苏菲听见他为迟到向亨蒂太太道歉，解释说他专为赴这场舞会，在后乡多盘桓了几天。
+亨蒂太太答道"迟来总比不来强"，又说随时乐见阿米蒂奇先生；随后他和尼娜汇进了舞侣的人潮。
+苏菲把椅子又往后挪了挪，让钢琴遮住自己。自进屋时便罩下来的那份失落与静，收紧了，沉定了。她原以为这支舞亚瑟准会来请她；可华尔兹一起，她看见他又在同菲莉斯·切尔姆斯福德跳。她坐得笔直不动，撑住自己，好不去觉出那阵在她意识边上游荡、只等攫住她的疼。
+这样独自坐在椅上看别人跳舞，是她生平没有过的滋味。在里奇的舞会上，她从来是中心，一进舞厅就被众星捧月。连亚瑟·亨蒂想同她跳一支华尔兹，都得挤开一条路。
+人潮在屋里推涌回旋，一切在她眼里渐渐模糊了。她同父亲赶车过平原赴舞会时裹着她的那身颤巍巍的欢喜，最后一片也离开了她。她坐得直直的；有一刻她什么也看不见。华尔兹断了拍——父亲喊她翻谱她没听见；他自己够谱，碰翻了谱架，见苏菲没抢上去替他捡，气呼呼地抱怨。
+此后她望着他那本谱，怀着一种古怪的平静。她几乎不看舞侣了，只盼着时候到了、舞会散了、好回家去。钟点又沉又死；她想再也不会有午夜、不会再有天亮了。她意识到自己皱巴巴的裙子、棉线手套、瓦蒂太太那把老式大扇子；可失望的第一阵过去之后，她并不为它们害臊。
+
+===Original===
+
+She sat very straight and still in the midst of her finery; but she put the fan on the chair behind her, and took off her gloves in order to turn over the pages of her father’s music more expertly.
+She knew now she was not going to dance. She understood she had not been invited as a guest like everybody else; but as the fiddler’s little girl to turn over his music for him. And when she was not watching the music, she sat down in her chair beyond the piano, hoping no one would see or speak to her.
+Mrs. Henty spoke to her occasionally. Once she called pleasantly:
+“Come here and let me look at your opals, child.”
+Sophie went to her, and Mrs. Henty lifted the necklace.
+“What splendid stones!” she said.
+Sophie looked into those bright eyes, very like Arthur’s, with the same shifting sands in them, but alien to her, she thought.
+“Yes,” she said quietly. She did not feel inclined to tell Mrs. Henty about the stones.
+Mrs. Henty admired the earrings, and looked appreciatively at the big flat stone in Mrs. Grant’s brooch. Sophie coloured under her attention. She wished she had not worn the opals that did not belong to her.
+Looking into Sophie’s face, Mrs. Henty became aware of its sensitive, unformed beauty, a beauty of expression rather than features, and of a something indefinable which cast a glamour over the girl. She had been considerably disturbed by Arthur’s share in the brawl at Newton’s. It was so unlike Arthur to show fight of any sort. If it had not happened after she had sent the invitation, Mrs. Henty would not have spoken of Sophie when she asked Rouminof to play at the ball. As it was, she was not sorry to see what manner of girl she was.
+But as Sophie held a small, quiet face before her, with chin slightly uplifted, and eyes steady and measuring, a little disdainful despite their pain and surprise, Mrs. Henty realised it was a shame to have brought this girl to the ball, in order to inspect her; to discover what Arthur thought of her, and not in order that she might have a good time like other girls. After all, she was young and used to having a good time. Mrs. Henty heard enough of Ridge gossip to know any man on the mines thought the world of Sophie Rouminof. She had seen them eager to dance with her at race balls. It was not fair to have sidetracked her about Arthur, Mrs. Henty confessed to herself.
+
+===Chinese===
+
+她周身盛装，端端正正坐着不动；她把扇子放到身后椅上，摘了手套，好更利落地替父亲翻谱。
+她如今明白自己不跳舞了。她懂得了：人家请她来，不是像请其他客人那样；是请拉琴人的小闺女，来替他翻谱的。不盯谱的时候，她就坐在钢琴那头的椅子里，巴望谁也别看见她、别同她说话。
+亨蒂太太偶尔同她说一句。有一回她和悦地喊：
+"过来，让我瞧瞧你的蛋白石，孩子。"
+苏菲走过去，亨蒂太太托起那串项链。
+"多好的石头！"她说。
+苏菲望进那双亮眼睛——极像亚瑟的，里面同样流转着变幻的沙光，她想，却同她隔着一层。
+"是。"她轻轻说。她无意给亨蒂太太讲这些石头的来历。
+亨蒂太太赏鉴了耳环，又以行家的眼光看格兰特太太胸针上那颗又大又扁的石头。在她的注视下苏菲红了脸。她懊悔戴了这些不属于她的蛋白石。
+端详着苏菲的脸，亨蒂太太看清了它那敏感的、尚未定型的美——那与其说是五官的美，不如说是神情的美——还有一种说不出的什么，给这姑娘笼上一层光晕。亚瑟在牛顿家那场殴斗里插的那一手，叫她着实不安。亚瑟向来不是个动拳的人。若不是请帖发出在先，她请鲁米诺夫来舞会伴奏时，本不会提苏菲的。事已如此，她也乐得看看这姑娘是何等人物。
+可苏菲把一张小小的、沉静的脸摆在她面前，下巴微微扬着，眼睛又稳又准，尽管含着痛与惊，仍透着一点轻蔑——亨蒂太太顿时明白：为着窥探她、为着查明亚瑟对她怎么想，而把这姑娘弄到舞会来，却不是让她像别的姑娘一样痛快玩一场，是一件亏心的事。她到底年轻，又惯了痛快玩。里奇的闲话亨蒂太太听得够多，知道矿上哪个男人不把苏菲·鲁米诺夫捧在心尖上。她在赛马舞会上见过他们抢着同她跳。就为亚瑟的事把她绊在这里，不公平，亨蒂太太向自己承认。
+
+===Original===
+
+The fine, clear innocence which looked from Sophie’s eyes accused her. It made her feel mean and cruel. She was disturbed by a sensation of guilt.
+Paul was fidgeting at the first bars of the next dance, and, knowing the long programme to go through, Mrs. Henty’s hand fell from Sophie’s necklace, and Sophie went back to her chair.
+But Mrs. Henty’s thoughts wandered on the themes she had raised. She played absentmindedly, her fingers skipping and skirling on the notes. She was realising what she had done. She had not meant to be cruel, she protested: she had just wished to know how Arthur felt about the girl. If he had wanted to dance with her, there was nothing to prevent him.
+Arthur was dancing again with Phyllis, she noticed. She was a little annoyed. He was overdoing the thing. And Phyllis was a minx! That was the fourth time she had slipped and Arthur had held her up, the rose in her hair brushing his cheek.
+“Mother!” Polly called. “For goodness’ sake﻿ ﻿… what are you dreaming of?”
+The music had gone to the pace of Mrs. Henty’s reverie until Polly called. Then Mrs. Henty splashed out her chords and marked her rhythm more briskly.
+After all, Mrs. Henty concluded, if Arthur and Phyllis had taken a fancy to each, other﻿—at last﻿—and were getting on, she could not afford to espouse the other girl’s cause. What good would it do? She wanted Arthur to marry Phyllis. His father did. Phyllis was the only daughter of old Chelmsford, of Yuina Yuina, whose cattle sales were the envy of pastoralists on both sides of the Queensland border. Phyllis’s inheritance and the knowledge that the interests of Warria were allied to those of Andrew Chelmsford of Yuina, would ensure a new lease of hope and opportunity for Warria.﻿ ﻿… Whereas it would be worse than awful if Arthur contemplated anything like marriage with this girl from the Ridge.
+Mrs. Henty’s conscience was uneasy all the same. When the dance was ended, she called Arthur to her.
+“For goodness’ sake, dear, ask that child to dance with you,” she said when he came to her. “She’s been sitting here all the evening by herself.”
+“I was just going to,” Sophie heard Arthur say.
+He came towards her.
+“Will you have the next dance with me, Sophie?” he asked.
+She did not look at him.
+“No,” she said.
+“Oh, I say﻿—” He sat down beside her. “I’ve had to dance with these people who are staying with us,” he added awkwardly.
+
+===Chinese===
+
+从苏菲眼睛里望出来的那澄澈无瑕的洁净，控诉着她。它叫她觉得自己小器、残忍。一种负罪感搅得她不安。
+下一支舞的头几小节上保罗已经坐不住了；想到还有长长的节目单要弹，亨蒂太太的手从苏菲项链上落下，苏菲回到自己椅上。
+可亨蒂太太的心思仍在那几个题目上打转。她心不在焉地弹着，手指在琴键上蹦跳、打旋。她正在看清自己干下的事。她不是有心的，她分辩：她不过想知道亚瑟对这姑娘是什么心思。他要真想同她跳，谁拦得住他。
+她又注意到，亚瑟又同菲莉斯跳上了。她有点恼。这孩子做得太过了。而菲莉斯是个小妖精！这是她第四回打滑、被亚瑟扶住，发间的玫瑰蹭上他的脸颊了。
+"妈！"波莉喊。"看在老天的份上……您梦游哪？"
+乐声一直随着亨蒂太太的出神越拖越慢，直到波莉这一喊。她随即哗啦啦砸出和弦，把节拍敲得爽利了些。
+归根结底，亨蒂太太归结道，亚瑟同菲莉斯若是两情相悦——总算——且处得火热，她就无法胳膊肘往外拐、帮另一个姑娘的腔。帮了有什么用？她要亚瑟娶菲莉斯。他父亲也要。菲莉斯是尤伊纳·尤伊纳的老切尔姆斯福德的独女，他家的肉牛拍卖，叫昆士兰界两边的牧场主人人眼红。菲莉斯的陪嫁，加上瓦里阿的利益同安德鲁·切尔姆斯福德结成同盟这一层，将为瓦里阿保来一线新生的希望与机会。……反之，亚瑟若是对这里奇姑娘起了什么结婚的念头，那就比糟还糟。
+尽管如此，亨蒂太太的良心还是不安。这支舞一完，她把亚瑟唤到跟前。
+"看在老天的份上，亲爱的，去请那孩子跳个舞，"他过来时她说。"她一晚上独自坐在这儿了。"
+"我正要去呢。"苏菲听见亚瑟说。
+他朝她走来。
+"下一支同我跳，好吗，苏菲？"他问。
+她不看他。
+"不好。"她说。
+"哦，我说——"他在她身边坐下。"我总得同住在我们家的这些人跳，"他讪讪地补了一句。
+
+===Original===
+
+Her eyes turned to him, all the stormy fires of opal running in them.
+“You don’t *have* to dance with me,” she said.
+He got up and stood indecisively a moment.
+“Of course not,” he said, “but I want to.”
+“I don’t want to dance with you,” Sophie said.
+He turned away from her, went down the ballroom, and out through the doorway in the hessian wall. Everyone had gone to supper. Mrs. Henty had left the piano. Paul himself had gone to have some refreshment which was being served in the dining-room across the courtyard. From the square, washed with the silver radiance of moonlight which she could see through the open space in the hessian, came a tinkle of glasses and spoons, fragments of talking and laughter. Sophie heard a clear, girlish voice cry: “Oh, Arthur!”
+She clenched her hands; she thought that she was going to cry; but stiffening against the inclination, she sat fighting down the pain which was gripping her, and longed for the time to come when she could go home and be out in the dark, alone.
+John Armitage entered the ballroom as if looking for someone. Glancing in the direction of the piano, he saw Sophie.
+“There you are, Sophie!” he exclaimed heartily. “And, would you believe it, I’ve only just discovered you were here.”
+He sat down beside her, and talked lightly, kindly, for a moment. But Sophie was in no mood for talking. John Armitage had guessed something of her crisis when he came into the room and found her sitting by herself. He had seen the affair at Newton’s, and knew enough of Fallen Star gossip to understand how Sophie would resent Arthur Henty’s treatment of her. He could see she was a sorely hurt little creature, holding herself together, but throbbing with pain and anger. She could not talk; she could only think of Arthur Henty, whose voice they heard occasionally out of doors. He was more than jolly after supper. Armitage had seen him swallow nearly a glassful of raw whisky. His face had gone a ghastly white after it. Rouminof had been drinking too. He came into the room unsteadily when Mrs. Henty took her seat at the piano again; but he played better.
+Armitage’s eyes went to her necklace.
+“What lovely stones, Sophie!” he said.
+Sophie looked up. “Yes, aren’t they? The men gave them to me﻿—there’s a stone for everyone. This is Michael’s!”﻿—she touched each stone as she named it﻿—“Potch gave me that, and Bully Bryant that.”
+
+===Chinese===
+
+她转过眼来望他，眼里滚动着蛋白石全部的风暴之火。
+"你*不是*总得同我跳。"她说。
+他站起来，踌躇地立了片刻。
+"当然不是，"他说，"可我想。"
+"我不想同你跳。"苏菲说。
+他扭头走了，沿舞厅下去，从麻布墙的门洞里出去。人人都赴夜宵去了。亨蒂太太离了钢琴。保罗自己也过院子去餐厅用点心了。从那方被月光的银辉洗亮的场院——透过麻布的豁口她望得见——传来玻璃与匙盏的叮当、断续的谈笑。苏菲听见一个清脆的姑娘嗓子喊："哦，亚瑟！"
+她攥紧双手；她想自己要哭了；可她硬顶住这势头，坐在那里同正攫住她的疼角力，只盼时候快到，好回家，好独自待在黑暗里。
+约翰·阿米蒂奇走进舞厅，像在找人。朝钢琴这头一望，他看见了苏菲。
+"你在这儿哪，苏菲！"他热诚地叫。"信不信，我刚刚才发现你来了。"
+他挨她坐下，轻快而和善地说了一阵话。可苏菲没有谈兴。约翰·阿米蒂奇一进门见她独自坐着，已猜到几分她的危境。牛顿家那一场他亲眼见过；流星岭的闲话他也听得够多，明白苏菲对亚瑟·亨蒂这样待她该有多怨恨。他看得出，这是一只伤得厉害的小动物，强自撑着，浑身为疼与怒打颤。她说不出话；她满脑子只有亚瑟·亨蒂——户外偶尔飘来他的嗓音。夜宵过后他快活得过了头。阿米蒂奇看见他差不多灌了一整杯纯威士忌，喝完脸刷地惨白。鲁米诺夫也喝多了。亨蒂太太重新落座钢琴前时，他脚步不稳地进来；琴却拉得更好了。
+阿米蒂奇的目光落到她项链上。
+"多美的石头，苏菲！"他说。
+苏菲抬起头。"是吧？弟兄们给我的——一颗石头一个人。这是迈克尔的！"——她念一颗、点一颗——"这颗是波奇给的，这颗是布利·布莱恩特。"
+
+===Original===
+
+Her eyes caught Armitage’s with a little smile.
+“It’s easy to see where good stones go on the Ridge,” he said. “And here am I﻿—come hundreds of miles﻿ ﻿… can’t get anything like that piece of stuff in your brooch.”
+“That’s Mrs. Grant’s,” Sophie confessed.
+“And your earrings, Sophie!” Armitage said. “ ‘Clare to goodness,’ as my old nurse used to say, I didn’t think you could look such a witch. But I always have said black opal earrings would make a witch of a New England spinster.”
+Sophie laughed. It was impossible not to respond to Mr. Armitage when he looked and smiled like that. His manner was so friendly and appreciative, Sophie was thawed and insensibly exhilarated by it.
+Armitage sat talking to her. Sophie had always interested him. There was an unusual quality about her; it was like the odour some flowers have, of indescribable attraction for certain insects, to him. And it was so extraordinary, to find anyone singing arias from old-fashioned operas in this out-of-the-way part of the world.
+John Lincoln Armitage had a man of the world’s contempt for churlish treatment of a woman, and he was indignant that the Hentys should have permitted a girl to be so humiliated in their house. He had been paying Nina Henty some mild attention during the evening, but Sophie in distress enlisted the instinct of that famous ancestor of his in her defence. He determined to make amends as far as possible for her disappointment of the earlier part of the evening.
+“May I have the next dance, Sophie?” he inquired.
+Sophie glanced up at him.
+“I’m not dancing,” she said.
+Her averted face, the quiver of her lips, confirmed him in his resolution. He took in her dress, the black opals in her earrings swinging against her black hair and white neck. She had never looked more attractive, he thought, than in this unlovely dress and with the opals in her ears. The music was beginning for another dance. Across the room Henty was hovering with a bevy of girls.
+“Why aren’t you dancing, Sophie?” John Armitage asked.
+His quiet, friendly tone brought the glitter of tears to her eyes.
+“No one asked me to, until the dance before supper﻿—then I didn’t want to,” she said.
+The dance was already in motion.
+“You’ll have this one with me, won’t you?”
+John Armitage put the question as if he were asking a favour. “Please!” he insisted.
+Putting her arm on his, Armitage led Sophie among the dancers.
+
+===Chinese===
+
+她的目光含着浅浅一笑，迎上阿米蒂奇的。
+"一看就知道里奇的好石头都流到哪儿去了，"他说。"瞧我——跑了几百英里……也寻不来你胸针上那样的一块料。"
+"那是格兰特太太的。"苏菲招认。
+"还有你的耳环，苏菲！"阿米蒂奇说。"'老天作证'——我老奶妈的口头禅——想不到你能妖成这样。可我一向就说，黑蛋白石耳环，能把个新英格兰老姑娘也变作妖女。"
+苏菲笑了。阿米蒂奇先生这副神情、这样笑，任谁也没法不接他的话。他那样友好、那样识货，苏菲被焐化了，不知不觉轻快起来。
+阿米蒂奇坐着同她谈天。苏菲向来引动他。她身上有种不寻常的气质；在他，它像某些花散出的气味，对特定的虫豸有种说不出的引诱力。何况，在这天涯海角的角落里，居然有人唱着老式歌剧的咏叹调，实在稀奇。
+约翰·林肯·阿米蒂奇抱一个阅世之人的鄙夷，最见不得慢待女人；亨蒂家竟容一个姑娘在他们宅子里受这等羞辱，他很愤慨。这晚上他原对尼娜·亨蒂略献些殷勤，可落难的苏菲唤起了他那位著名祖先的本能，挺身护她。他打定主意，尽其所能，补偿她上半晚的失意。
+"下一支舞能赏我吗，苏菲？"他问。
+苏菲抬眼望他。
+"我不跳。"她说。
+她别过去的脸、嘴唇的一颤，更坚了他的决心。他把她的装束收入眼底：黑发与白颈旁摇曳的黑蛋白石耳环。他觉得她从没像此刻这样动人——穿着这条并不好看的裙子、耳上坠着蛋白石。又一支舞的音乐起了。屋子那头，亨蒂正围着一群姑娘打转。
+"你怎么不跳，苏菲？"约翰·阿米蒂奇问。
+他安静、友好的语调，把泪光引到了她眼里。
+"没人请我，直到夜宵前那支——那时我又不想了。"她说。
+舞已经转起来了。
+"这支陪我，好不好？"
+约翰·阿米蒂奇这一问，像是在讨她一个情面。"求你了！"他坚持。
+苏菲把手搭上他的臂，阿米蒂奇领她进了舞侣中间。
+
+===Original===
+
+He held her so gently and firmly that she felt as if she were dancing by a will not her own. She and he glided and flew together; they did not talk, and when the music stopped, Mr. Armitage took her through the doorway into the moonlight with the other couples. They walked to the garden where, the orange trees were in blossom.
+“Oh!” Sophie breathed, her arm still on his, and a little giddy.
+The earth was steeped in purest radiance; the orange blossoms swam like stars on the dark bushes; their fragrance filled the air.
+Sophie held up her face as if to drink. “Isn’t it lovely?” she murmured.
+A black butterfly with white etchings on his wings hovered over an orange bush they were standing near, as if bewildered by the moonlight and mistaking it for the light of a strange day.
+Armitage spread his handkerchief on a wooden seat.
+“I thought you’d like it,” he said. “Let’s sit here﻿—I’ve put down my handkerchief because there’s a dew, although the air seems so dry.”
+When the music began again Sophie got up.
+“Don’t let us go in yet,” he begged.
+“But﻿—” she demurred.
+“We’ll stay here for this, and have the next dance,” Armitage said.
+Sophie hesitated. She wondered why Mr. Armitage was being so nice to her, understanding a little. She smiled into his eyes, dallying with the temptation. John Armitage had seen women’s eyes like that before; then fall to the appeal of his own. But in Sophie’s eyes he found something he had not seen very often﻿—a will-o’the-wisp of infinite wispishness which incited him to pursue and to insist, while it eluded and flew from him.
+When she danced with John Armitage again, Sophie looked up, laughed, and played her eyes and smiles for him as she had seen Phyllis Chelmsford do for Arthur. At first, shyly, she had exerted herself to please him, and Armitage had responded to her tentative efforts; but presently she found herself enjoying the game. And Armitage was so surprised at the charm she revealed as she exerted herself to please him, that he responded with an enthusiasm he had not contemplated. But their mutual success at this oldest diversion in the world, while it surprised and delighted them, did not delight their hosts. Mr. and Mrs. Henty were surprised; then frankly scandalised. Several young men asked Sophie to dance with them after she had danced with John Armitage.
+
+===Chinese===
+
+他搂得那样轻、那样稳，她觉得自己像凭着一种不属自己的意志在舞。两人一同滑翔、飞掠；他们不说话；乐声一停，阿米蒂奇先生便携她随众舞侣穿过门洞走进月光。他们走到花园，橘树正开花。
+"哦！"苏菲轻呼，手还在他臂上，微微地晕。
+大地浸在最纯的光辉里；橘花像星子浮在暗色的树上；芬芳满空气。
+苏菲仰起脸，像要饮下它。"多美啊！"她喃喃。
+一只翅上刻着白纹的黑蝴蝶，绕着他们近旁的一丛橘树徘徊，像被月光迷了眼，错把它当作一个陌生白昼的天光。
+阿米蒂奇把手绢铺在木凳上。
+"我就知道你会喜欢，"他说。"坐这儿——我铺上手绢，是因为有露水，虽然空气这么干。"
+乐声又起时苏菲站起来。
+"先别进去。"他央求。
+"可是——"她迟疑。
+"这支就在这儿过，下一支再跳。"阿米蒂奇说。
+苏菲踌躇。她纳闷阿米蒂奇先生为什么待她这样好，又懂得了几分。她朝他眼睛里笑，同这诱惑缠磨。这样的女人眼色，约翰·阿米蒂奇从前见过；随即她们都拜倒在他自己的眼色下。可在苏菲的眼里，他寻见一样他不常见的东西——一缕无限缥缈的鬼火，擦他追、撩他坚持，却又闪避开去、飞离他。
+再同约翰·阿米蒂奇跳时，苏菲仰起脸，笑着，把眼波与笑靥为他使出来，正如她见菲莉斯·切尔姆斯福德为亚瑟使过的那样。起初她羞怯怯地卖力讨他欢心，阿米蒂奇也回应她这试探性的殷勤；不多时她发觉自己玩上了瘾。她一用心，流露出那样的风致，阿米蒂奇大出意外，回应之热烈也超出了自己的预算。可两人在这世上最古老的消遣上双双得手，惊也好、喜也好，却叫主人家喜不起来。亨蒂先生和太太先是惊讶，继而公然起了反感。苏菲同约翰·阿米蒂奇跳过之后，好几个青年男子来请她。
+
+===Original===
+
+She thanked them, but refused, saying she did not wish to dance very much. She sat in her chair by the piano except when she was dancing with Mr. Armitage, or was in the garden with him.
+
+===Chinese===
+
+她道了谢，都辞了，说自己不想多跳。除同阿米蒂奇先生跳舞、或同他在花园里，她都坐在钢琴旁自己的椅子上。
+
+### XVI / 十六
+===Original===
+
+“See Ed means to do you well with a six-horse team this evening, Mr. Armitage,” Peter Newton said, while Armitage was having his early meal before starting on his all-night drive into Budda.
+Newton remembered afterwards that John Armitage did not seem as interested and jolly as usual. Ordinarily he was interested in everything, and cordial with everybody; but this evening he was quiet and preoccupied.
+“Hardly had a word to say for himself,” Peter Newton said.
+Armitage had watched Ed bring the old bone-shaking shandrydan he called a coach up to the hotel, and put a couple of young horses into it. He had a colt on the wheel he was breaking-in, and a sturdy old dark bay beside him, a pair of fine rusty bays ahead of them, and a sorrel, and chestnut youngster in the lead. He had got old Olsen and two men on the hotel veranda to help him harness-up, and it took them all their time to get the leaders into the traces. Bags had to be thrown over the heads of the young horses before anything could be done with them, and it took three men to hold on to the team until Ed Ventry got into his seat and gathered up the reins. Armitage put his valise on the coach and shook hands all round. He got into his seat beside Ed and wrapped a tarpaulin lined with possum skin over his knees.
+“Let her go, Olly,” Ed yelled.
+The men threw off the bags they had been holding over the horses’ heads. The leaders sprang out and swayed; the coach rocked to the shock; the steady old wheeler leapt forward. The colt under the whip, trying to throw himself down on the trace, leapt and kicked, but the leaders dashed forward; the coach lurched and was carried along with a rattle and clash of gear, Ed Ventry, the reins wrapped round his hands, pulling on them, and yelling:
+“I’ll warm yer.﻿ ﻿… Yer lazy, wobblin’ old adders﻿—yer! I’ll warm yer.﻿ ﻿… Yer wobble like a crosscut saw.﻿ ﻿… Kim ovah! Kim ovah, there! I’ll get alongside of yer! Kim ovah!”
+Swaying and rocking like a ship in a stormy sea, the coach turned out of the town. Armitage thought its timbers would be strewn along the road at any moment; but the young horses, under Mr. Ventry’s masterly grip, soon took the steady pace of the old roadsters; their freshness wore off, and they were going at a smart, even pace by the time the Three Mile was reached.
+“Seemed to have something on his mind,” Ed Ventry said afterwards.
+
+===Chinese===
+
+“瞧，埃德今晚要拿六驾马车送你一程，阿米蒂奇先生，”彼得·牛顿说。阿米蒂奇正赶在通宵赶路去布达之前用便饭。
+牛顿事后记得，约翰·阿米蒂奇那晚不像往常那样兴味十足、乐乐呵呵。平日里他对什么都来劲，对谁都热络；那晚却话少，心事重重。
+“简直没一句话。”彼得·牛顿说。
+阿米蒂奇看着埃德把他管叫“班车”的那辆浑身乱响的破车赶到酒店门口，往里套了两匹新马。辕上一匹正调教的小驹，旁边一匹结实的老暗骝；前头一对毛色锈红的骏骝，再前头一匹栗毛小马领班。他拉了老奥尔森同游廊上两个汉子帮忙套具；光是把领班马套进轭具，就费尽了他们的工夫。得先拿麻袋蒙住新马的头，才近得了身；三个人死死拽住全队，直到埃德·文特里落座、收好缰。阿米蒂奇把提包送上车，同人一一握手，在埃德身边落了座，膝上裹一条袋鼠皮衬里的帆布。
+“撒手吧，奥利。”埃德喊。
+汉子们把蒙马头的麻袋一掀。领班马窜出去、打着横；车身一震；稳重的老辕马向前一跃。鞭下的小驹挣着想往轭上倒，又蹦又踢；可领班马冲了出去；车身一歪，连人带马挂在一路哐啷作响的鞍具上去了。埃德·文特里，缰绳在手上缠了两道，死命拽着，一路吼：
+“我叫你们热乎起来。……你们这帮懒洋洋晃蛋的老长虫——说的就是你们！我叫你们热乎。……晃得跟拉大锯似的。……靠边儿！给我靠边儿！我要上来贴着你们了！靠边儿！”
+班车像风暴海里的船，摇着晃着出了镇。阿米蒂奇只觉它随时会散架，木头撒一路；可在文特里先生的老到手法下，新马很快归了老走马的匀步；野劲一退，到三里时，已是一路轻快。
+“像有心事。”埃德·文特里事后说。
+
+===Original===
+
+“Ordinarily, he’s keen to hear all the yarns you can tell him, but that day he was dead quiet.”
+“ ‘Not much doin’ on the Ridge just now, Mr. Armitage,’ I says.
+“ ‘No, Ed,’ he says.
+“ ‘Hardly worth y’r while comin’ all the way from America to get all you got this trip?’
+“ ‘No,’ he says. But, by God﻿—if I’d known what he got﻿—”
+It was an all-night trip. Ed and Mr. Armitage had left the Ridge at six o’clock and arrived in Budda township about an hour before the morning train left for Sydney. There was just time for Armitage to breakfast at the hotel before he went off in the hotel drag to the station. The train left at half-past six. But Ed Ventry had taken off his hat and scratched his grizzled thatch when he saw a young, baldy-faced gelding in the paddock with the other coach horses that evening.
+“Could’ve swore I left Baldy at the Ridge,” he said to the boy who looked after the stables at the Budda end of his journey.
+“Thought he was there meself,” the lad replied, imitating Ed’s perplexed head-scratching.
+At the Ridge, when he made his next trip, they were able to tell Mr. Ventry how the baldy-face happened to be at Budda when Ed thought he was at Fallen Star, although Ed heard some of the explanation from Potch and Michael a day or two later. Sophie had ridden the baldy-face into Budda the night he drove Mr. Armitage to catch the train for Sydney. No one discovered she had gone until the end of next day. Then Potch went to Michael.
+“Michael,” he said; “she’s gone.”
+During the evening Paul had been heard calling Sophie. He asked Potch whether he had seen her. Potch said he had not. But it was nothing unusual for Sophie to wander off for a day on an excursion with Ella or Mirry Flail, so neither he nor Michael thought much of not having seen her all day, until Paul remarked querulously to Potch that he did not know where Sophie was. Looking into her room Potch saw her bed had not been slept in, although the room was disordered. He went up to the town, to Mrs. Newton and to the Flails’, to ask whether they had seen anything of Sophie. Mirry Flail said she had seen her on one of the coach-stable horses, riding out towards the Three Mile the evening before. Potch knew instinctively that Sophie had gone away from the moment Paul had spoken to him.
+
+===Chinese===
+
+“平日里，你给他讲什么掌故他都巴不得听；那天他闷得死。”
+“‘这阵子里奇没什么动静吧，阿米蒂奇先生？’我说。
+“‘是没什么，埃德。’他说。
+“‘这一趟从美国大老远来，就收这么点，不大值当吧？’
+“‘不值当。’他说。可是老天——我要知道他那趟收了什么——”
+那是一趟通宵的路。埃德同阿米蒂奇先生六点钟离了里奇，约莫在开往悉尼的早班车发车前一个钟头到了布达镇。阿米蒂奇只够在酒店吃顿早饭，就搭酒店的班车去了车站。火车六点半开。可傍晚埃德·文特里看见围场里班车那几匹马中间多了一匹年轻的白脸骟马时，摘下帽子直挠他那头灰白的乱草。
+“我敢赌咒，‘白脸’我明明撂在里奇了。”他对照看布达这头马棚的孩子说。
+“我也当它在那儿呢。”小伙子答，学着他埃德那副挠头的迷惑。
+下一趟回来，里奇的人就把白脸马怎么会到了布达讲给了文特里先生听——虽说其中一段，埃德一两天后已从波奇同迈克尔嘴里听了个大概。送阿米蒂奇先生赶火车的那个夜里，苏菲就是骑着这匹白脸马进的布达。第二天过了一整天，人们才发现她走了。波奇去了迈克尔那儿。
+“迈克尔，”他说；“她走了。”
+傍晚就听保罗喊过苏菲。他问波奇见没见她。波奇说没见。苏菲同埃拉或米丽·弗莱尔搭伙出去晃一天，本是常事；所以一整天没见她，他同迈克尔起初都没多想，直到保罗怨声怨气地对波奇念叨，说不知道苏菲在哪儿。波奇往她屋里一看：床没睡过，屋里却乱着。他上镇去，到牛顿太太家和弗莱尔家问有没有见过苏菲。米丽·弗莱尔说，前天傍晚见她骑着车马行的一匹马，往三里那边去了。保罗一开口，波奇凭本能就知道：苏菲走了。
+
+===Original===
+
+She had lived away from him during the last few months; but watching her with always anxious, devout eyes, he had known more of her than anyone else.
+Lying full stretch on his sofa, Michael was reading when Potch came into the hut. His stricken face communicated the seriousness of his news. Michael had no reason to ask who the “she” Potch spoke of was: there was only one woman for whom Potch would look like that. But Michael’s mind was paralysed by the shock of the thing Potch had said. He could neither stir nor speak.
+“I’m riding into Budda, to find out if she went down by the train,” Potch said. “I think she did, Michael. She’s been talking about going to Sydney﻿ ﻿… a good deal lately.﻿ ﻿… She was asking me about it﻿—day before yesterday﻿ ﻿… but I never thought﻿—I never thought she wanted to go so soon﻿ ﻿… and that she’d go like this. But I think she has gone.﻿ ﻿… And she was afraid to tell us﻿—to let you know.﻿ ﻿… She said you’d made up your mind you didn’t want her to go﻿ ﻿… she’d heard her mother tell you not to let her go, and if ever she was going she wouldn’t tell you.﻿ ﻿…”
+Potch’s explanation, broken and incoherent as it was, gave Michael’s thought and feeling time to reassert themselves.
+He said: “See if Chassy can lend me his pony, and I’ll come with you, Potch.”
+They rode into Budda that night, and inquiry from the stationmaster gave them the information they sought. A girl in a black frock had taken a second-class ticket for Sydney. He did not notice very much what she was like. She had come to the window by herself; she had no luggage; he had seen her later sitting in a corner of a second-class compartment by herself. The boy, a stranger to the district, who had clipped her ticket, said she was crying when he asked for her ticket. He had asked why she was crying. She had said she was going away, and she did not like going away from the back-country. She was going away﻿—to study singing, she said, but would be coming back some day.
+Michael determined to go to Sydney by the morning train to try to find Sophie. He went to Ed Ventry and borrowed five pounds from him.
+“That explains how the baldy-face got here,” Ed said.
+Michael nodded. He could not talk about Sophie. Potch explained why they wanted the money as well as he could.
+
+===Chinese===
+
+这几个月她住得离他远了；可他一直用焦灼而虔诚的眼睛望着她，对她的知解，深过任何人。
+迈克尔正摊开身子躺在沙发上看书，波奇进了屋。他那张遭了殃的脸，把消息的分量直接递了过来。迈克尔不必问波奇口中的“她”是谁：能叫波奇露出这副脸的，天底下只有一个女人。可波奇那句话的震，把迈克尔的脑子震瘫了。他动不了，也说不出。
+“我这就骑去布达，查她是不是坐火车下去了，”波奇说。“我看是，迈克尔。她一直念叨去悉尼……近来念叨得勤。……前天还问过我……可我怎么也没想——没想到她想走得这样急……更没想到她会这样走。可我看她是走了。……她是不敢告诉我们——不敢让您知道。……她说您拿定了主意不放她走……她听见她母亲嘱咐过您，别放她走；她要是走，就不会告诉您。…”
+波奇这一篇磕磕绊绊的话，倒给了迈克尔的思绪同感情回魂的工夫。
+他说：“问问查西肯不肯把他的矮马借我，我同你一起去，波奇。”
+当夜他们骑进布达；站长一问，果然问出了要问的。一个穿黑裙的姑娘买了张去悉尼的二等票。她什么样，他没大留意。她一个人到的窗口；没有行李；后来他见她一个人坐在二等车厢一个角落里。剪票的伙计——外地来的——说，他问她要票时，她在哭。他问她哭什么。她说她要走了，舍不得离开内地。她要走了——去学唱歌，她说，往后有一天会回来。
+迈克尔决定坐早班车去悉尼寻苏菲。他找埃德·文特里借了五镑。
+“白脸马怎么会在这儿，这就对上了。”埃德说。
+迈克尔点头。苏菲的事，他开不了口。借钱的缘故，波奇替他尽可能解释了。
+
+===Original===
+
+“It’s no good trying to bring her back if she doesn’t want to come, Michael,” Potch had said before Michael left for Sydney.
+“No,” Michael agreed.
+“If you could get her fixed up with somebody to stay with,” Potch suggested; “and see she was all right for money﻿ ﻿… it might be the best thing to do. I’ve got a bit of dough put by, Michael.﻿ ﻿… I’ll send that down to you and go over to one of the stations for a while to keep us goin’﻿—if we want more.”
+Michael assented.
+“You might try round and see if you could find Mr. Armitage,” Potch said, just before the train went. “He might have seen something of her.”
+“Yes,” Michael replied, drearily.
+Potch waited until the train left, and started back to Fallen Star in the evening.
+A week later a letter came for Michael. It was in Sophie’s handwriting. Potch was beside himself with anxiety and excitement. He wrote to Michael, care of an opal-buyer they were on good terms with and who might know where Michael was staying. In the bewilderment of his going, Potch had not thought to ask Michael where he would live, or where a letter would find him.
+Michael came back to Fallen Star when he received the letter. He had not seen Sophie. No one he knew or had spoken to had seen anything of her after she left the train. Michael handed the letter to Potch as soon as he got back into the hut.
+Sophie wrote that she had gone away because she wanted to learn to be a singer, and that she would be on her way to America when they received it. She explained that she had made up her mind to go quite suddenly, and she had not wanted Michael to know because she remembered his promise to her mother. She knew he would not let her go away from the Ridge if he could help it. She had sold her necklace, she said, and had got £100 for it, so had plenty of money. Potch and Michael were not to worry about her. She would be all right, and when she had made a name for herself as a singer, she would come home to the Ridge to see them. “Don’t be angry, Michael dear,” the letter ended, “with your lovingest Sophie.”
+Potch looked at Michael; he wondered whether the thought in his own mind had reached Michael’s. But Michael was too dazed and overwhelmed to think at all.
+“There’s one thing, Potch,” he said; “if she’s gone to America, we could write to Mr. Armitage and ask him to keep an eye on her. And,” he added, “if she’s gone to America﻿ ﻿…
+
+===Chinese===
+
+“她要是不肯回来，硬接也不是办法，迈克尔。”迈克尔动身去悉尼前，波奇说过。
+“是。”迈克尔同意。
+“要是能替她安顿个落脚的人家，”波奇建议；“再看住她钱上不短……兴许倒最好。我攒了一小笔，迈克尔。……我把它汇下去，自己上哪个牧场干一阵，贴补着用——要再不够的话。”
+迈克尔应了。
+“你不妨各处问问，看能不能找着阿米蒂奇先生，”开车前，波奇说。“他兴许见过她。”
+“嗯。”迈克尔恹恹地应。
+波奇望着火车开走，当晚动身回落星。
+一是期后，迈克尔来了一封信。是苏菲的笔迹。波奇急得、兴奋得没了魂。他给迈克尔写信，托一位同他们交好的欧珀收购商转——那人兴许知道迈克尔落脚在哪儿。动身那天乱成一团，波奇竟忘了问迈克尔住哪儿、信寄哪儿能到。
+迈克尔收到信就回了落星。他没找见苏菲。他认得的、问过的人，谁也没在她下车后见过她。一进屋，迈克尔就把信递给了波奇。
+苏菲信里写：她走，是想学唱歌；他们收到信时，她已在去美国的路上。她说她拿主意拿得突然；不叫迈克尔知道，是因为记得他对她母亲的承诺。她知道，只要拦得住，他就不会放她离开里奇。项链卖掉了，卖了100镑，钱很宽裕。波奇同迈克尔不要挂心她。她会好好的；等她唱出了名，就回里奇看他们。“别生气，亲爱的迈克尔，”信末说，“你最最爱你的苏菲。”
+波奇看着迈克尔；心里那点念头，不知到了迈克尔那儿没有。可迈克尔已经震懵了、压垮了，什么都想不动。
+“有一件，波奇，”他说，“她若去了美国，咱们可以写信托阿米蒂奇先生照看她。还有，”他补了一句，“她若是去了美国……
+
+===Original===
+
+it’s just likely she may be on the same boat as Mr. Armitage, and he’d look after her.”
+Potch watched his face. The thought in his mind had not occurred to Michael, then, he surmised.
+“He’d see she came to no harm.”
+“Yes,” Potch said.
+But he had seen John Armitage talking to Sophie on the Ridge over near Snowshoes’ hut the afternoon after the dance at Warria. He knew Mr. Armitage had driven Sophie home after the dance, too. Paul had been too drunk to stand, much less drive. Potch had knocked off early in the mine to go across to the Three Mile that afternoon. Then it had surprised Potch to see Sophie sitting and talking to Mr. Armitage as though they were very good friends; but, beyond a vague, jealous alarm, he had not attached any importance to it until he knew Sophie had gone down to Sydney by the same train as Mr. Armitage. She had said she was going to America, too, and he was going there. Potch had lived all his days on the Ridge; he knew nothing of the world outside, and its ways, except what he had learnt from books. But an instinct where Sophie was concerned had warned him of a link between her going away and John Armitage. That meeting of theirs came to have an extraordinary significance in his mind. He had thought out the chances of Sophie’s having gone with Mr. Armitage as far as he could. But Michael had not associated her going with him, it was clear. It had never occurred to him that Mr. Armitage could have anything to do with Sophie’s going away. It had not occurred to the rest of the Ridge folk either.
+Paul was distracted. He made as great an outcry about Sophie’s going as he had about losing his stones. No one had thought he was as fond of her as he appeared to be. He wept and wailed continuously about her having gone away and left him. He went about begging for money in order to be able to go to America after Sophie; but no one would lend to him.
+“You wait till Sophie’s made a name for herself, Paul,” everybody said, “then she’ll send for you.”
+“Yes,” he assented eagerly. “But I don’t want to spend all that time here on the Ridge: I want to see something of life and the world again.”
+Paul got a touch of the sun during the ferment of those weeks, and then, for two or three days, Michael and Potch had their work cut out nursing him through the delirium of sunstroke.
+
+===Chinese===
+
+多半还同阿米蒂奇先生同一条船，他会照应她的。”
+波奇望着他的脸。他心里那点念头，看来迈克尔还没转到。
+“他会护着她不吃亏。”
+“嗯。”波奇说。
+可沃里亚舞会的第二天下午，他见过约翰·阿米蒂奇同苏菲说话——就在雪鞋小屋近旁。他还知道，舞会后是阿米蒂奇先生送苏菲回的家。保罗醉得站都站不住，更别说赶车。那天波奇提早歇了工，要过三里去；撞见苏菲坐着同阿米蒂奇先生说话、像一对顶熟的朋友，当时还吃了一惊；可除了那点说不清的、吃醋的惊，他没多想——直到知道苏菲同阿米蒂奇先生坐的是同一班火车下的悉尼。她说她去美国；他也去美国。波奇生在里奇、长在里奇；外面世界同它的路数，除了书本上读来的，他一概不知。可凡关涉苏菲，他那份本能早警示过他：她的出走同约翰·阿米蒂奇之间有一环。他们那一场相会，在他心里占了越来越重的分量。苏菲是否随阿米蒂奇先生走的，他把种种可能想到了头。可迈克尔没把她同阿米蒂奇连在一处，这是明摆着的。阿米蒂奇先生会同苏菲的出走有牵扯，这样的念头压根没进过他的脑子。里奇其余的人也没转过。
+保罗急疯了。苏菲这一走，他闹得同丢石头那回一样天翻地覆。谁也没想到他竟这样疼她。他哭哭啼啼没个完，念叨她撇下他走了。他四处讨钱，说要追去美国；谁也不借给他。
+“你等着，等苏菲唱出了名，保罗，”人人都这样说，“她会来接你的。”
+“是，”他急切地应。“可我不想把那么些年全耗在这里奇上：我还想再见见世面、见见生活呢。”
+那几周的折腾里，保罗又中了一回暑；有两三天，迈克尔同波奇看护着他，熬他的谵妄，忙得脚不沾地。
+
+===Original===
+
+A week or so later the coach brought unexpected passengers﻿—Jun Johnson and the bright-eyed girl who had gone down on the coach with him﻿—and Jun introduced her to the boys at Newton’s as his bride. He had been down in Sydney on his honeymoon, he said, that was all.
+When Michael went into the bar at Newton’s the same evening, he found Jun there, explaining as much to the boys.
+“I know what you chaps think,” he was saying when Michael entered. “You think I put up the checkmate on old Rum-Enough, Charley played. Well, you’re wrong. I didn’t know no more about it than you did; and the proof is﻿—here I am. If I’d ’a’ done it, d’y’r think I’d have come back? If I’d had any share in the business, d’y’r think I’d be showin’ me face round here for a bit? Not much.﻿ ﻿…”
+Silence hung between him and the men. Jun talked through it, warming to his task with the eloquence of virtue, liking his audience and the stage he had got all to himself, as an outraged and righteously indignant man.
+“I know you chaps﻿—I know how you feel about things; and quite right, too! A man that’d go back on a mate like that﻿—why, he’s not fit to wipe your boots on. He ain’t fit to be called a man; he ain’t fit to be let run with the rest.”
+He continued impressively; “I didn’t know no more about that business than any man-jack of you﻿—no more did Mrs. Jun.﻿ ﻿… Bygones is bygones﻿—that’s my motto. But I tell you﻿—and that’s the strength of it﻿—I didn’t know no more about those stones of Rummy’s than any man here. D’y’ believe me?”
+It was said in good earnest enough, even Watty and George had to admit. It was either the best bit of bluff they had ever listened to, or else Jun, for once in a way, was enjoying the luxury of telling the truth.
+“We’re all good triers here, Jun,” George said, “but we’re not as green as we’re painted.”
+Jun regarded his beer meditatively; then he said:
+“Look here, you chaps, suppose I put it to you straight: I ain’t always been what you might call the clean potato﻿ ﻿… but I ain’t always been married, either. Well, I’m married now﻿—married to the best little girl ever I struck.﻿ ﻿…”
+The idea of Jun taking married life seriously amused two or three of the men. Smiles began to go round, and broadened as he talked. That they did not please Jun was evident.
+“Well, seein’ I’ve taken on family responsibilities,” he went on﻿—“Was you smiling, Watty?”
+“Me?
+
+===Chinese===
+
+一是期后，班车捎来了不速之客——琼·约翰逊，还有那回同他一道坐班车下去的眼睛发亮的姑娘。琼在牛顿家把她介绍给小伙子们：他的新娘。他下悉尼度的蜜月，他说，就这么回事。
+当晚迈克尔进牛顿家的酒吧，正撞见琼在对小伙子们讲这件事。
+“我知道你们这帮家伙怎么想，”迈克尔进门时他正说着。“你们想，查利下的那步杀着，是我支的招。错了。这事我同你们一样不知道；证据就是——我人在这儿。真是我干的，你们当我肯回来？我若沾了这桩事一个指头，你们当我肯在这儿露脸？才怪。…”
+沉默横在他同众人之间。琼隔着沉默往下讲，越讲越起劲，一副委屈蒙冤、义愤填膺的口才，享受着他的听众、这座他独占的舞台。
+“我了解你们这帮伙计——我了解你们对事的看法；看法也对！那种背弃伙计的人——呸，给你们擦鞋都不配。他不配叫人；不配同大伙儿一起走道。”
+他煞有介事地接着讲；“那桩事，你们哪个知道多少，我就知道多少——琼太太也一样，一个字不多。…过去的就过去——这是我的座右铭。可我告诉你们——就这么个情形——‘酒鬼’那批石头的事，我知道的，同在场任何一个不多不少。你们信不信？”
+这话讲得够诚恳，连瓦蒂同乔治都只得认。要么这是他们平生听过的最漂亮的一手虚张声势；要么就是琼这一回破天荒，享受了一回说真话的奢侈。
+“咱们这儿个个都是好样的，琼，”乔治说，“可咱们也没绿到人家画的那个份上。”
+琼若有所思地端着他的啤酒；随后说：
+“这样吧，伙计们，我把话摆明：我从前，不一定算得上你们所说的清白人……可我从前也不总是结了婚的。如今我结了——娶的是我这辈子撞见的最最好的小媳妇。…”
+琼竟把婚姻当起真来，逗乐了两三条汉子。笑意一圈圈传开，越咧越大。这显然不合琼的意。
+“呃，既然我担起了家庭责任，”他接着讲——“你笑什么来着，瓦蒂？”
+“我？
+
+===Original===
+
+Oh, no, Jun,” the offender replied, meekly; “it was only the stummick-ache took me. It does that way sometimes. You mightn’t think so, but I always look as if I was smilin’ when I’ve got the stummick-ache.”
+George Woods, Pony-Fence Inglewood, and some of the others laughed, taking Watty’s explanation for what it was worth. But Jun continued solemnly, playing the reformed blackguard to his own satisfaction.
+“Seein’ I’ve taken on family responsibilities, I want to run straight. I don’t want my kids to think there was anything crook about their dad.”
+If he moved no one else, he contrived to feel deeply moved himself at the prospect of how his unborn children were going to regard him. The men who had always more or less believed in him managed to convince themselves that Jun meant what he said. George and Watty realised he had put up a good case, that he was getting at them in the only way possible.
+Michael moved out of the crowd round the door towards the bar. Peter Newton put his daily ration of beer on the bar.
+“ ’Lo, Michael,” Jun said.
+“ ’Lo, Jun,” Michael said.
+“Well,” Jun concluded, tossing off his beer; “that’s the way it is, boys. Believe me if y’r like, and if y’r don’t like﻿—lump it.
+“But there’s one thing more I’ve got to tell you,” he added; “and if you find what I’ve been saying hard to believe, you’ll find this harder: I don’t believe Charley got those stones of Rummy’s.”
+“What?”
+The query was like the crack of a whiplash. There was a restive, restless movement among the men.
+“I don’t believe Charley got those stones either,” Jun declared. “ ‘Got,’ I said, not ‘took.’ All I know is, he was like a sick fish when he reached Sydney﻿ ﻿… and sold all the opal he had with him. He was lively enough when we started out. I give you that. Maybe he took Rum-Enough’s stones all right; but somebody put it over on him. I thought it might be Emmy﻿—that yeller-haired tart, you remember, went down with us. She was a tart, and no mistake. My little girl, now﻿—she was never﻿ ﻿… like that! But Maud says she doesn’t think so, because Emmy turned Charley out neck and crop when she found he’d got no cash. He got mighty little for the bit of stone he had with him﻿ ﻿… I’ll take my oath. He came round to borrow from me a day or two after we arrived. And he was ragin’ mad about something.﻿ ﻿…
+
+===Chinese===
+
+哦，没笑，琼，”这位冒犯者恭顺地答；“是胃疼上了。它有时就这样。你们别看不出来——我胃疼的时候，模样就总像在笑。”
+乔治·伍兹、马栏·英格尔伍德和另几个人笑了，把瓦蒂的解释按它实值收下。琼却继续板板正正往下讲，把“改邪归正的浪子”演到自我陶醉。
+“既然担起了家庭责任，我就要走正道。我不想叫我的娃们往后觉得，他们老子身上有什么不干净。”
+就算打动不了别人，想到那些还没出世的孩子们将来怎么看他，他自己倒真感动了一场。那些本来多多少少信他的人，也总算说服了自己：琼这回说的是真话。乔治同瓦蒂明白，他这出戏搭得漂亮，是拿准了他们唯一的软处下的嘴。
+迈克尔从门口那堆人里出来，走向吧台。彼得·牛顿把他那份定量的啤酒放上吧台。
+“喂，迈克尔。”琼说。
+“喂，琼。”迈克尔说。
+“呃，”琼把酒一饮而尽，收了场；“就是这么回事，伙计们。爱信不信；不爱信——也给我受着。
+“不过还有一件要告诉你们，”他补上一句，“方才那些你们要是难信，这件更难信：我不信‘酒鬼’那批石头是查利得的。”
+“什么？”
+这一问，像鞭梢一炸。汉子堆里起了一阵骚动。
+“我不信石头是查利得的，”琼宣称。“我说的是‘得’，不是‘拿’。我只知道：他到悉尼时蔫得像条病鱼……把手里的欧珀全卖了。动身那会儿他倒精神。这条我认。‘酒鬼’的石头兴许是他拿了；可有人又黑了他。我原疑是埃米（Emmy）——那个黄毛货，记得吧，同我们一道下去的。她是个货，没跑。我这小媳妇，如今——她可从来……不是那路人！可莫德说不是：埃米见查利兜里没了钱，把他连人带铺盖撵了出去。他手里那一小片石头，卖了个针尖大点的价……我敢起誓。到后一两天，他还来找我借过钱。还为着什么气得暴跳。…
+
+===Original===
+
+If he shook the stones off Rum-Enough, it’s my belief somebody shook them off of him, either in the train or here﻿—or off of Rummy before he got them.﻿ ﻿…”
+Several of the men muttered and grunted their protest. But Jun held to his point, and the talk became more general. Jun asked for news of the fields: what had been done, and who was getting the stuff. Somebody said John Armitage had been up and had bought a few nice stones from the Crosses, Pony-Fence, and Bully Bryant.
+“Armitage?” Jun said. “He’s always a good man﻿—gives a fair price. He bought my stones, that last lot﻿ ﻿… gave me a hundred pounds for the big knobby. But it fair took my breath away to hear young Sophie Rouminof had gone off with him.”
+Michael was standing beside him before the words were well out of his mouth.
+“What did you say?” he demanded.
+“I’m sorry, Michael,” Jun replied, after a quick, scared glance at the faces of the men about him. “But I took it for granted you all knew, of course. We saw them a good bit together down in Sydney, Maud and me, and she said she saw Sophie on the *Zealanida* the day the boat sailed. Maud was down seeing a friend off, and she saw Sophie and Mr. Armitage on board. She said﻿—”
+Michael turned heavily, and swung out of the bar.
+Jun looked after him. In the faces of the men he read what a bomb his news had been among them.
+“I wouldn’t have said that for a lot,” he said, “if I’d ’ve thought Michael didn’t know. But, Lord, I thought he knew﻿ ﻿… I thought you all knew.”
+In the days which followed, as he wandered over the plains in the late afternoon and evening, Michael tried to come to some understanding with himself of what had happened. At first he had been too overcast by the sense of loss to realise more than that Sophie had gone away. But now, beyond her going, he could see the failure of his own effort to control circumstances. He had failed; Sophie had gone; she had left the Ridge.
+“God,” he groaned; “with the best intentions in the world, what an awful mess we make of things!”
+Michael wondered whether it would have been worse for Sophie if she had gone away with Paul when her mother died. At least, Sophie was older now and better able to take care of herself.
+He blamed himself because she had gone away as she had, all the same; the failure of the Ridge to hold her as well as his own failure beat him to the earth.
+
+===Chinese===
+
+要是他从‘酒鬼’手里晃走了石头，依我看，就有人又从他手里晃走了——不是在火车上，就是在这儿——再不就是没等他到手，先从‘酒鬼’身上被人晃走了。…”
+好几条汉子咕哝着、哼着抗议。可琼咬定不放，话头也越扯越开。琼问矿场的新闻：干了什么，谁挖着了东西。有人说约翰·阿米蒂奇上来过，从克罗斯家、马栏同比利·布莱恩特手里买了几块好石头。
+“阿米蒂奇？”琼说。“他向来是个好主顾——给的价公道。我那批石头是他买的，最后那批……那块大结核给了我一百镑。可小苏菲·鲁米诺夫竟随他跑了，这消息真叫我背过气去。”
+话音没落，迈克尔已立到他面前。
+“你说什么？”他逼问。
+“对不住，迈克尔，”琼飞快、心虚地扫了一圈四周的脸，答道。“可我以为你们当然都知道了。在悉尼，莫德同我常见他们俩在一起；她说开船那天，她在‘泽兰尼达号’（*Zealanida*）上看见苏菲了。莫德下船送朋友，看见苏菲同阿米蒂奇先生都在船上。她说——”
+迈克尔沉沉一转身，大步出了酒吧。
+琼望着他的背影。从汉子们的脸上，他读出了自己这条消息在人群里炸了多大的一个雷。
+“早知道迈克尔不知道，给我多少我也不说这一句，”他说。“可老天，我以为他知道……我以为你们全知道。”
+之后那几天，傍晚和夜里在平原上独自游荡时，迈克尔想同自己把发生的事理出个头绪。起初，失落的阴翳罩得太沉，他只明白一件事：苏菲走了。如今，隔着她的走，他又看见了自己控驭局面的努力的溃败。他败了；苏菲走了；她离开了里奇。
+“上帝，”他呻吟；“存着世上最好的心，我们把事情搅成多糟的一团！”
+迈克尔想：母亲死时，她若随保罗走了，会不会倒更糟。至少，苏菲如今大了些，更能照看自己了。
+话虽如此，她就这样说走就走，他还是怪自己；里奇没能留住她，同他自己的失败一起，把他击倒在地。
+
+===Original===
+
+He had hoped Sophie would care for the things her mother had cared for. He had tried to explain them to her. But Sophie, he thought now, had more the restless temperament of her father. He had not understood her young spirit, its craving for music, laughter, admiration, and the life that could give them to her. He had thought the Ridge would be enough for her, as it had been for her mother.
+Michael never thought of Mrs. Rouminof as dead. He thought of her as though she were living some distance from him, that was all. In the evening he looked up at the stars, and there was one in which she seemed to be. Always he felt as if she were looking at him when its mild radiance fell over him. And now he looked to that star as if trying to explain and beg forgiveness.
+His heart was sore because Sophie had left him without a word of affection or any explanation. His fear and anxiety for her gave him no peace. He sweated in agony with them for a long time, crying to her mother, praying her to believe he had not failed in his trust through lack of desire to serve her, but through a fault of understanding. If she had been near enough to talk to, he knew he could have explained that the girl was right: neither of them had any right to interfere with the course of her life. She had to go her own way; to learn joy and sorrow for herself.
+Too late Michael realised that he had done all the harm in the world by seeking to make Sophie go his own and her mother’s way. He had opposed the tide of her youth and enthusiasm, instead of sympathising with it; and by so doing he had made it possible for someone else to sympathise and help her to go her own way. Opposition had forced her life into channels which he was afraid would heap sorrows upon her, whereas identification with her feeling and aspirations might have saved her the hurt and turmoil he had sought to save her.
+Thought of what he had done to prevent Paul taking Sophie away haunted Michael. But, after all, he assured himself, he had not stolen from Paul. Charley had stolen from Paul, and he, Michael, was only holding Paul’s opals until he could give them to Paul when his having them would not do Sophie any harm.﻿ ﻿… His having them now could not injure Sophie.﻿ ﻿… Michael decided to give Paul the opals and explain how he came to have them, when the shock of what Jun had said left him.
+
+===Chinese===
+
+他原盼着苏菲会爱她母亲所爱的东西。他也试着讲给她听过。可如今想来，苏菲身上，父亲那副躁动的性子更多些。他没有懂她那颗少年心——它对音乐、欢笑、倾慕的饥渴，对能给她这些的那种生活的饥渴。他原以为，里奇于她也会够，像于她母亲那样。
+迈克尔从不把鲁米诺夫太太当作死者。他想她，只当她住在离他不远不近的一个地方，如此而已。晚上他仰望星星，其中一颗，她仿佛就在上面。它温润的光落下来时，他总觉得她在望着他。此刻他仰望那颗星，像要解释什么，像要讨一份宽恕。
+他心口发疼：苏菲走时，没留一句亲爱的话，没有半句解释。对她的怕与忧，叫他不得安生。他为这些淌汗熬煎了很久，朝她母亲哭喊，求她相信：他负了所托，不是不想践诺，而是错在识见。她若近得能说话，他知道他讲得清：这姑娘是对的；他们两个都无权拦她自己一生的路。她得走自己的路；自己尝欢喜，自己尝哀伤。
+太迟了，迈克尔才明白：他一心要苏菲走他同她母亲的路，把天下的害都做尽了。他抵了她青春与热望的潮头，而不是顺着它；这样一来，反倒给了另一个人顺着它、帮她走自己路的机会。对抗，把她的生活逼进了那些他生怕会给她堆上哀愁的河槽；而当初若认同她的感情与向往，本可以省下他原想替她省下的那些伤、那些乱。
+自己为拦保罗带走苏菲做过的一切，缠着迈克尔不放。可他到底给自己断了案：他没有偷保罗的东西。偷保罗的是查利；他迈克尔不过是替保罗把欧珀存着，等拿到手不再伤苏菲的那一天再还他。……如今他拿着它们，已伤不到苏菲。……迈克尔打定主意：等琼那句话的震退了，就把欧珀还给保罗，讲明它们的来历。
+
+===Original===
+
+He tried not to think of that, although a consciousness of it was always with him.﻿ ﻿… But Paul was delirious with sunstroke, he remembered; it would be foolish to give him the stones just then.﻿ ﻿… As soon as that touch of the sun had passed, Michael reflected, he would give Paul the opals and explain how he came to have them.﻿ ﻿…
+
+===Chinese===
+
+这件事他竭力不去想，虽说那知觉始终随着他。……可保罗正中着暑、说着胡话呢，他记起来；那当口把石头给他，是糊涂。……等这阵暑气一过，迈克尔想，他就把欧珀还给保罗，讲明它们的来历。…
+
+## Part II / 第二部
+===Original===
+
+
+
+===Chinese===
+
+第二部
+
 ### I / 一
 ===Original===
 
@@ -770,189 +3838,6 @@ Michael glanced at the photographer’s card of heavy grey paper, which Mr. Arm
 “她不肯给我一张给你的照片，迈克尔——说你反正认不出她了——所以我上回去她客厅时，顺手牵了一张。”
 迈克尔瞥了一眼阿米蒂奇先生手里那张沉重的灰色相馆卡纸。他自认无论何时、无论何处都认得出苏菲，他想；可等卡纸到了他手里，望着照片上那个装束入时、模样奇特的姑娘，他又承认她说得对。她同他认识的那个苏菲如此不像，以致他把眼睛从照片上闭上了；疼痛，还有那种纠缠不休的挫败与失意，又一次渗遍他的全部意识。
 
-### IX / 九
-===Original===
-
-Tenders had been called for, to clear the course for the annual race meeting. A notice posted on the old, wild cherry tree in the road opposite Newton’s, brought men and boys from every rush on Fallen Star to Ezra Smith’s billiard-room on the night appointed; and Ezra, constituted foreman by the meeting, detailed parties to clear and roll the track.
-A paddock at the back of the town, with several tall coolebahs at one side, was known as the racecourse. A table placed a little out from the trees served for a judge’s box; and because the station folk usually drew up their buggies and picnicked there, the shade of the coolebahs was called the grandstand. Farther along a saddling-paddock had been fenced off, and in it, on race-days, were collected a miscellaneous muster of the show horses of the district﻿—rough-haired nags, piebald and skewbald; rusty, dusty, big-boned old racers with famous reputations; wild-eyed, unbroken youngsters, green from the plains; Warria chestnuts, graceful as greyhounds, with quivering, scarlet nostrils; and the nuggety, deep-chested offspring of the Langi-Eumina stallion Black Harry.
-People came from far and near for the races, and for the ball which was held the same evening in the big, iron-roofed shed opposite Newton’s. Newton’s was filled to the brim with visitors, and there were not stables enough for the horses. But Ridge stables are never more than railed yards about the size of a room, with bark thatches, and as many of them as were needed were run up for the occasion.
-Horses and horsemen were heroes of the occasion The merits of every horse that was going to run were argued; histories, points, pedigrees, and performances discussed. Stories were told of the doings of strange horses brought from distant selections, the outstations of Warria, Langi-Eumina, or Darrawingee; yarns swapped of almost mythical warrigals, and warrigal hunting, the breaking of buck-jumpers, the enterprises and exploits of famous horsemen. Ridge meetings, since the course had been made and the function had become a yearly fixture, were gone over; and the chances of every horse and rider entered for the next day debated, until anticipation and interest attained their highest pitch.
-Everybody in the township went to the races; everybody was expected to go.
-
-===Chinese===
-
-赛马会的跑道清整工程已经招了标。贴在牛顿家对面路边那棵老野樱桃树上的告示，到了指定那晚，把落星各处矿地的大人小孩都引到了埃兹拉·史密斯（Ezra Smith）的弹子房；会上推举埃兹拉当工头，分派各组人马去清整、碾平跑道。
-镇子背后有一片围场，一侧立着几棵高大的库利巴树，便算赛马场。离树稍远处摆一张桌子，权充裁判席；因为牧场人家照例把轻便马车停在那儿野餐，库利巴树的树荫便得了个大看台的名号。再过去圈出一块备鞍围场，每逢赛马日，全区拿得出手的马匹都在那里聚齐：鬃毛蓬乱、花斑杂色的驽马；锈毛蒙尘、骨架粗大、名气赫赫的老赛马；从平原上新来、野着眼珠没调教过的驹子；沃里亚（Warria）的栗毛马，身姿矫捷如灵犬，猩红的鼻孔直翕动；还有朗吉-尤米纳（Langi-Eumina）种马黑哈利（Black Harry）那些敦实、深胸的后代。
-远乡近邻的人都赶来看赛马，也来参加当晚在牛顿家对面那座大铁皮棚里举行的舞会。牛顿家住满了客人，马棚都不够用了。不过里奇的马棚，无非是用栏杆圈出的一间屋子大小的围场，顶上苫着树皮；需要多少，临时赶起多少。
-马和骑手是这场盛事的英雄。每一匹要出赛的马的优劣，都被人拿来争辩；来历、品相、血统、战绩，一一议过。有人讲那些从远处选地农、从沃里亚、朗吉-尤米纳或达罗温吉（Darrawingee）边远牧站带来的生马的故事；有人换着讲几近神话的野马（warrigal）与猎野马、驯烈马的轶闻，讲名骑手们的胆略与壮举。自跑道修成、赛马会成了年例以来历届里奇赛会的旧账，都被翻了出来；第二天每一匹马、每一个骑手的胜算，都被争到期待与兴致的最顶点。
-镇上人人都去看赛马；人人也都被指望着去。
-
-===Original===
-
-Race-day was the Ridge gala day; the day upon which men, women, and children gave themselves up to the wholehearted, joyous excitement of an outing. The meeting brought a bookmaker or two from Sydney sometimes, and sometimes a man in the town made a book on the event. But nobody, it was rumoured, looked forward to, or enjoyed the races more than Mrs. Watty Frost, although she had begun by disapproving of them, and still maintained she did not “hold with betting.” She put up with it, however, so long as the Sydney men did not get away with Ridge money.
-Potch was disappointed, and so was Michael, that Sophie would not go to the races, which were held during the year of her return. They went, and Rouminof trotted off by himself, quite early. Sophie did not want to see all the strangers who would be in Fallen Star for race-day, she said﻿—people from the river selections, the stations, and country towns. Late in the afternoon, as she was going to see Ella Bryant, to offer to mind the baby while Ella and Bully went to the ball, she saw Martha was at home, a drift of smoke coming from the chimney of her hut.
-Sophie went to the back door of the hut and stood in the doorway.
-“Are you there, Martha?” she called.
-“That you, Sophie?” Martha queried. “Come in!”
-Sophie went into the kitchen. Martha had a big fire, and her room was full of its hot glare. She was ironing at a table against the wall, and freshly laundered, white clothes were hanging to a line stretched from above the window to a nail on the inner wall. She looked up happily as Sophie appeared, sweat streaming from her fat, jolly face.
-“I was just thinking of you, dearie,” she exclaimed, putting the iron on an upturned tin, and straightening out the flounces of the dress she was at work on. “Lovely day it’s been for the races, hasn’t it? Sit down. I’ll be done d’reckly, and am going to make a cup of tea before I go over to help Mrs. Newton a bit with dinner. My, she’s got her hands full over there﻿—with all the crowd up!﻿ ﻿… Don’t think I ever did see such a crowd at the races, Sophie.”
-Martha’s iron flashed and swung backwards and forth. Sophie watched the brawny forearm which wielded the iron.
-
-===Chinese===
-
-赛马日是里奇的节日；是男女老少尽情投入郊游之乐的一天。赛会有时会从悉尼招来一两个赌马经纪人，有时镇上也有人开盘收注。不过据人们说，谁也不及瓦蒂·弗罗斯特太太（Mrs. Watty Frost）那样盼着赛马、那样乐在其中——虽说她起先是反对的，至今还一口咬定自己“不赞成赌钱”。可只要悉尼人卷不走里奇的钱，她也就容忍了。
-苏菲回家那年的赛马会她不去，波奇很失望，迈克尔也是。他们去了，鲁米诺夫一大早就自己颠颠地走了。苏菲说，她不想见赛马日涌到落星来的那许多生人——河边选地农的、牧站的、乡下镇上的人。傍晚时分，她要去看埃拉·布莱恩特，提出替她看孩子，好让埃拉和布利去跳舞；路上瞧见玛莎在家，小屋的烟囱里飘着一缕烟。
-苏菲走到小屋后门口，站在门洞里。
-“在家吗，玛莎？”她喊。
-“是你呀，苏菲？”玛莎问。“进来！”
-苏菲进了厨房。玛莎生着一大炉火，满屋子都是腾腾的热光。她正贴着墙一张桌子熨衣裳，刚洗好的白衣裳挂在一根绳上，绳子从窗户上方拉到里墙的一颗钉子上。苏菲一露面，她快活地抬起头，胖乎乎的喜兴脸上淌着汗。
-“我正想着你呢，乖闺女，”她嚷道，把熨斗搁在一只翻扣的铁罐上，抚平手里那条裙子的荷叶边。“今儿赛马这天真好，是不是？坐。我这就完，烧杯茶，再过去给牛顿太太搭把手做晚饭。哎呀，那边她可够忙的——全镇的人都上来了！……我瞧着，苏菲，赛马会还从没来过这么多人。”
-玛莎的熨斗闪着光，一推一拉。苏菲望着那只挥动熨斗的粗壮前臂。
-
-===Original===
-
-Hard and as brown as the branch of a tree it was, from above the elbow where her sleeve was rolled back to the wrist; the hand fastened over the iron, red and dappled with great golden-brown freckles; the nails of its short, thick fingers, broken, dirt lying in thick, black wedges beneath them. As her other hand moved over the dress, preparing the way for the iron, Sophie saw its work-worn palm, the lines on it driven deep with scouring, scrubbing, and years of washing clothes, and cleaning other folks’ houses. She thought of the work those hands of Martha’s had done for Fallen Star; how Martha had looked after sick people, brought babies into the world, nursed the mothers, mended, washed, sewed, and darned, giving her help wherever it was needed. Always good-natured, hearty, healthy, and wholesome, what a wonderful woman she was, Mother M’Cready, Sophie exclaimed to herself.
-Martha was as excited as any girl on the Ridge, ironing her dress now, and getting ready for the ball. Sophie wondered how old she was. She did not look any older than when she first remembered her; but people said Martha must be sixty if she was a day. And she loved a dance, Sophie knew. She could dance, too, Mother M’Cready. The boys said she could dance like a two-year-old.
-“What are you going to wear to the ball, Sophie?” Martha asked. “I suppose you’ve got some real nice dresses you brought from America.”
-“I’m not going,” Sophie said,
-“Not going?” Martha’s iron came down with a bang, her blue eyes flashed wide with astonishment. “The idea! Not goin’ to the Ridge ball﻿—the first since you came home? I never heard of such a thing.﻿ ﻿… ‘Course you’re going, Sophie!”
-Sophie’s glance left Martha’s big, busy figure. It went through the open doorway. The sunshine was garish on the plains, although the afternoon was nearly over.
-“Why aren’t you goin’?” Martha pursued. “Why? What’ll your father say? And Michael? And Potch? We’d all been looking forward to seein’ you there like you used to be, Sophie. And﻿ ﻿… here was me doin’ up my dress extra special, thinkin’ Sophie’ll be that grand in the dresses she’s brought from America﻿ ﻿… we’ll all have to smarten a bit to keep up with her.﻿ ﻿…”
-Tears swam in Sophie’s eyes at the naive and genial admiration of what Martha had said.
-“It’ll spoil the ball if you’re not there,” Martha insisted, her iron flashing vigorously.
-
-===Chinese===
-
-那胳膊从挽起的袖口直到手腕，硬实得、褐得像一段树杈；攥住熨斗的那只手，红彤彤的，布满大片金褐色的雀斑；短粗手指的指甲都劈了，指甲缝里嵌着厚厚的黑泥。她的另一只手在裙子上抹过，替熨斗开路；苏菲看见那只手磨透了劳作的手掌，掌纹被刷锅、擦地、多年的洗衣裳、打扫别人的家，磨得深深塌陷。她想起玛莎这双手为落星做过的活计；玛莎怎样照看病人、接生、伺候产妇、缝补、浆洗、缝衣、织补，哪儿用得着就帮到哪儿。永远那样和气、热忱、健壮、爽利，她是个多了不起的女人啊，这位麦克里迪大妈（Mother M'Cready），苏菲心里赞叹。
-玛莎兴奋得同里奇任何姑娘一样，这会儿熨她的裙子，拾掇着要去舞会。苏菲心里琢磨她多大年纪了。她看上去不比自己记事初见时老；可人们说，玛莎少说也有六十了。她还爱跳舞，苏菲知道。她还跳得动，这位麦克里迪大妈。小伙子们说，她跳起来像匹两龄驹。
-“你打算穿什么去舞会，苏菲？”玛莎问。“我猜你从美国带回来几身真正漂亮的裙子。”
-“我不去。”苏菲说。
-“不去？”玛莎的熨斗咚地一声放下，蓝眼睛惊讶得睁圆了。“岂有此理！不去里奇的舞会——你回家后的头一场？这种事我头一回听说。……你当然要去，苏菲！”
-苏菲的目光离开玛莎那忙忙碌碌的大个子，穿过敞开的门口望出去。平原上阳光仍白得晃眼，虽然下午快过完了。
-“为什么不去？”玛莎追问。“为什么？你爹会怎么说？迈克尔呢？波奇呢？我们都一直盼着在那儿见到从前的你呢，苏菲。还有……我特意把裙子好好浆了，想着苏菲穿上她从美国带来的裙子该多气派……咱们都得拾掇光鲜点儿，才赶得上她。…”
-玛莎这番天真而热诚的夸赞，说得苏菲眼里泛起泪花。
-“你不去，舞会就不成其为舞会了。”玛莎坚持道，熨斗挥得刷刷的。
-
-===Original===
-
-“It just won’t be﻿—the ball﻿—and everything looking as if it were goin’ to be the biggest ball ever was on the Ridge. Everybody’ll be that disappointed﻿—”
-“Do you think they will, Martha?” Sophie queried.
-“I don’t think; I know.”
-A little smile, sceptical yet wistful, hovered in Sophie’s eyes.
-“And it don’t seem fair to Potch neither.”
-“Potch?”
-“Yes﻿ ﻿… you hidin’ yourself away as if you weren’t happy﻿—and going to marry the best lad in the country.” The iron came down emphatically, Martha working it as vigorously and intently as she was thinking.
-“There’s some says Potch isn’t a match for you now, Sophie. Not since you went away and got manners and all.﻿ ﻿… They can’t tell why you’re goin’ to marry Potch. But as I said to Mrs. Watty the other day, I said: ‘Sophie isn’t like that. She isn’t like that at all. It’s the man she goes for, and Potch is good enough for a princess to take up with.’ That’s what I said; and I don’t mind who knows it.﻿ ﻿…”
-Sophie had got up and gone to the door while Martha was talking. She was amused at the idea of Mrs. Watty having forgiven her sufficiently to think that Potch was not a good enough match for her.
-“Besides﻿ ﻿… I did want you to go, Sophie,” Martha continued. “They’re all coming over from Warria﻿—Mr. and Mrs. Henty and the girls, and Mrs. Arthur. They’ve got a party staying with them, up from Sydney﻿ ﻿… and most of them have put up at Newton’s for the night.﻿ ﻿…”
-She glanced at Sophie to see how she was taking this news. But no flicker of concern changed the thoughtful mask of Sophie’s features as she leaned in the doorway looking out to the blue fall of the afternoon sky.
-“They’re coming over to see how the natives of these parts amuse theirselves,” Martha declared scornfully. “They’ll have on all the fine dresses and things they buy down in Sydney﻿ ﻿… and I was lookin’ to you, Sophie, to keep up our end. I’ve been thinkin’ to meself, ‘They think they’re the salt of the earth, don’t they? Think they’re that smart﻿ ﻿… we dress so funny﻿ ﻿… and dance so funny, over at Fallen Star. But Sophie’ll show them; Sophie’ll take the shine out of them when they see her in one of the dresses she’s brought from America.’ ”
-As Martha talked, Sophie could see the ballroom at Warria as she had years before. She could see the people in it﻿—figures swaying down the long veranda, the Henty girls, Mrs.
-
-===Chinese===
-
-“就是不成了——这场舞会——瞧这架势，都要办成里奇空前最盛大的舞会了。人人都要失望透顶——”
-“你当真这么想吗，玛莎？”苏菲问。
-“我不是当真；我是拿得准。”
-一丝笑意在苏菲眼里浮动，将信将疑，又带着向往。
-“再说了，对波奇也不公平。”
-“波奇？”
-“是呀……你把自己这么藏起来，好像过得不快活似的——可你就要嫁全乡下最好的小伙子了。”熨斗笃地落下，玛莎手上熨得卖力，心里也想得起劲。
-“有人说，如今波奇配不上你了，苏菲。打你出门学了规矩回来。……他们想不通你为什么要嫁波奇。可我前几天跟瓦蒂太太就这么说来着，我说：‘苏菲不是那号人。她压根儿不是那号人。她相中的是人本身，波奇这样的，公主挑上也配得过。’我就这么说的；谁爱知道谁知道。…”
-玛莎说着，苏菲已起身走到门口。想到瓦蒂太太对她的气竟消得这样多，多到认为波奇都配不上她了，苏菲觉得有趣。
-“再说……我是真盼你去呀，苏菲，”玛莎接着说。“沃里亚的人全要过来——亨蒂先生和太太、几位小姐，还有阿瑟太太。家里还住着一批客人，悉尼来的……多半今晚就宿在牛顿家。…”
-她瞟了苏菲一眼，看她怎么消化这消息。可苏菲倚在门口，望着下午天际那一片沉沉的蓝，沉思的面容上没有一丝波动。
-“他们是过来看这地方的土人怎么取乐的，”玛莎不屑地说。“他们会把在悉尼置办的花衣裳、行头全都穿上……我可是指望你的，苏菲，指望你给咱们撑住场面。我一直在心里盘算：‘他们自以为是天字第一号的人物，是不是？自以为那么俊……咱们落星这边，穿得那么土……舞也跳得那么土。可苏菲会叫他们开眼；等他们瞧见苏菲穿上她从美国带来的裙子，保管把他们全盖下去。’”
-玛莎说着，苏菲眼前浮现出多年前沃里亚那间舞厅。她看见厅里的人——身影顺着长长的游廊摇曳，亨蒂家的小姐们，
-
-===Original===
-
-Henty, Phyllis Chelmsford﻿—their faces, the dresses they had worn; Arthur, John Armitage, James Henty, herself, as she had sat behind the piano, or turned the pages of her father’s music. She could hear the music he and Mrs. Henty played; the rhythm of a waltz swayed her. A twinge of the old wrath, hurt indignation, and disappointment, vibrated through her.﻿ ﻿… She smiled to think of it, and of all the long time which lay between that night and now.
-“I’d give anything for you to be there﻿—looking your best,” Martha continued. “I can’t bear that lot to think you’ve come home because you weren’t a success, as they say over there, or because.﻿ ﻿…”
-“Mr. Armitage wasn’t as fond of me﻿—as he used to be,” Sophie murmured.
-Martha caught the mocking of a gleam in her eyes as she spoke. No one knew why Sophie had come home; but Mrs. Newton had given Martha an American newspaper with a paragraph in it about Sophie. Martha had read and reread it, and given it to several other people to read. She put her iron on the hearth and disappeared into the bedroom which opened off her kitchen.
-“This is all I know about it, Sophie,” she said, returning with the paper.
-She handed the paper to Sophie, and Sophie glanced at a marked paragraph on its page.
-
-> “Of a truth, dark are the ways of women, and mysterious beyond human understanding,” she read. “Probably no young artist for a long time has had as meteoric a career on Broadway as Sophie Rouminof. Leaping from comparative obscurity, she has scintillated before us in revue and musical comedy for the last three or four years, and now, at the zenith of her success, when popularity is hers to do what she likes with, she goes back to her native element, the obscurity from which she sprang. Some first-rate artists have got religion, philanthropy, or love, and have renounced the footlights for them; but Sophie is doing so for no better reason, it is said, than that she is *écoeuré* of us and our life﻿—the life of any and all great cities. A well-known impresario informs us that a week or two ago he asked her to name her own terms for a new contract; but she would have nothing to do with one on any terms. And now she has slipped back into the darkness of space and time, like one of her own magnificent opals, and the bill and boards of the little Opera House will know her name and fascinating personality no more.”
-
-===Chinese===
-
-亨蒂太太，菲莉斯·切尔姆斯福德（Phyllis Chelmsford）——那些脸，那些她们穿过的裙子；阿瑟，约翰·阿米蒂奇，詹姆斯·亨蒂（James Henty），还有她自己，坐在钢琴后，或替父亲翻乐谱的样子。她听见他同亨蒂太太弹出的音乐；一支圆舞曲的节拍摇撼着她。旧日的愠怒、受了伤的愤懣与失望，一阵刺痛，又穿过全身。……她想起这些，想起那一夜与今朝之间隔着的漫长岁月，微微笑了。
-“你要是能到场——穿出你最俊的样子，叫我拿什么都愿意，”玛莎接着说。“我受不了那帮人瞎想，说你是混不下去了才回家的——照他们那边的话说——或者说是因为……”
-“阿米蒂奇先生不像从前那样喜欢我了——”苏菲低声说。
-玛莎捉住了她说话时眼里那一闪讥诮。谁也不知道苏菲为什么回家；可牛顿太太给了玛莎一张美国报纸，上面有一段讲苏菲的短文。玛莎读了又读，又拿给好些人看。她把熨斗搁上炉床，闪身进了厨房隔壁的卧室。
-“我满知道的就这么点儿了，苏菲。”她说，拿着报纸回来。
-她把报纸递给苏菲，苏菲扫了一眼页面上圈出的一段。
-
-> “女人的行径，委实幽暗，幽暗得超乎人的理解，”她读道，“很久以来，恐怕没有哪位年轻艺人，在百老汇的发迹比得上苏菲·鲁米诺夫这般流星之势。她从相对的无闻中一跃而起，三四年来在时事讽刺剧和音乐喜剧里在我们眼前熠熠生辉；如今正当成功的顶点，正当红得随心所欲之际，她却回到了她的本源——她从中跃出的无闻。有些一流的艺术家投向了宗教、慈善或爱情，为之告别了舞台灯火；而苏菲这样做，据说并没有更好的缘由，不过是她对咱们、对咱们这种生活——任何一座大都会的生活——腻烦了（*écoeuré*）。一位知名演出商告诉我们，一两个星期前，他曾请她自己开价新合同的条件；可什么条件她都不肯沾。如今她已滑回时空的黑暗里去了，像她那些绚丽的欧珀中的一块；小歌剧院的戏单和广告牌上，再不会见到她的名字和她那迷人的丰采了。”
-
-===Original===
-
-The faint smile deepened in Sophie’s eyes.
-“It’s true, isn’t it, Sophie?” Martha asked, as Sophie did not speak when she had finished reading.
-“I suppose it is,” Sophie said. “But your paper doesn’t say what made me *écoeuré*﻿—sick to the heart, that is﻿—of the life over there, Martha. And that’s the main thing.﻿ ﻿… It got me down so, I thought I’d never sing again. But there’s one thing I’d like you to tell people for me, Martha: Mr. Armitage was always goodness itself to me. He didn’t even ask me to go away with him. He did make love to me, and I was just a silly little girl. I didn’t know then men go on like that without meaning much.﻿ ﻿… I wanted to be a singer, and I made up my mind to go away when he did.﻿ ﻿… Afterwards I lost my voice. My heart wouldn’t sing any more. I wanted to come home.﻿ ﻿… That’s all I knew.﻿ ﻿… I wanted to come home.﻿ ﻿… And I came.”
-Martha went to her. Her arms went round Sophie’s neck.
-“My lamb,” she whispered.
-Sophie rested against her for a moment. Then she kissed one of the bare arms she had watched working the iron so vigorously.
-“We’d best not think of it, Mother M’Cready,” she said.
-“All right, dearie!”
-Martha withdrew her arms and went back to the hearth. She lifted another iron, held it to her face to judge its heat, and returned to the table. She rubbed the iron on a piece of hessian on a box there, dusted it with a soft rag, and went on with the ironing of her dress.
-“I wish I was as young as you, Martha,” Sophie said.
-“Lord, lovey, you will be when you’re my age,” Martha replied, with a swift, twinkling glance of her blue eyes. “But you’re coming﻿ ﻿… aren’t you? I won’t have the heart to wear my pink stockings if you don’t, Sophie. Mrs. Newton gave them to me for a Christmas-box﻿ ﻿… and I’m fair dying to wear them.”
-Sophie smiled at the pair of bright pink stockings pinned on the line beside a newly-starched petticoat.
-“You will, won’t you?”
-Sophie shook her head.
-“I don’t think so, Martha.”
-Sophie went out of the doorway. She was going home, and stood again a moment, looking through scattered trees to the waning afternoon sky. A couple of birds dashed across her line of vision with shrill, low, giggling cries.
-She heard people talking in the distance. Several men rode up to Newton’s. She saw them swing from their horses, put the reins over the pegs before the bar, and go into the hotel.
-
-===Chinese===
-
-苏菲眼里的浅笑深了。
-“是真的，对不对，苏菲？”苏菲读完没有作声，玛莎问。
-“我想是真的，”苏菲说。“可你的报纸没说出，是什么叫我对那边的生活腻烦（*écoeuré*）了——就是伤透了心，玛莎。这才是要紧的。……它把我压得那么狠，我以为自己再也不会唱了。不过有一件事，我想请你替我告诉大家，玛莎：阿米蒂奇先生对我向来好得不能再好。他甚至没开口让我跟他走。他确实向我求过爱，而我那时不过是个傻丫头。那时我不知道，男人可以那样殷勤，却未必有多少真心。……我想当歌唱家，他一走我就打定主意跟着走。……后来我倒了嗓子。我的心再唱不出来了。我想回家。……我只知道这一件。……我想回家。……我就回来了。”
-玛莎朝她走过去。两条胳膊搂住苏菲的脖子。
-“我的小羊羔。”她低声说。
-苏菲靠了她一会儿。然后吻了吻那双胳膊——方才她望着它们那么起劲地挥动熨斗。
-“咱们最好别想这些了，麦克里迪大妈。”她说。
-“好，乖闺女！”
-玛莎收回胳膊，回到炉边。她拾起另一只熨斗，凑到脸边试了试火候，回到桌前。她把熨斗在箱上一块麻布上蹭了蹭，又用软布掸了掸，接着熨她的裙子。
-“我要是跟你一样年轻就好了，玛莎。”苏菲说。
-“天哪，小亲亲，到我这个岁数你也会一样的，”玛莎答道，蓝眼睛飞快地俏皮一闪。“可你会去的……是不是？你不去，我那双粉红袜子都没心思穿了，苏菲。牛顿太太送我的圣诞礼……我简直急不可耐想穿上呢。”
-苏菲望着晾衣绳上那双鲜粉红的长袜笑了，旁边还挂着一条新浆的衬裙。
-“你会去的，对不对？”
-苏菲摇摇头。
-“我看不去，玛莎。”
-苏菲走出门洞。她要回家去，又站了一会儿，透过疏落的树木望着渐渐暗下去的午后天空。几只鸟尖叫着、低低地咯咯笑着，掠过她的视线。
-她听见远处有人说话。几条汉子骑马到了牛顿家。她看见他们翻身下马，把缰绳往酒吧前的木桩上一挂，进了酒店。
-
-===Original===
-
-Two or three children ran down the street chattering eagerly, excitedly. Roy O’Mara went across to the hall with some flags under his arm. From all the huts drifted ejaculations, fragments of laughter and calling. Excitement about the ball was in the air.
-Sophie remembered how happy and excited she used to be about the Ridge balls. She thought of it all vaguely at first, that lost girlish joy of hers, the free, careless gaiety which had swept her along as she danced. She remembered her father’s fiddling, Mrs. Newton’s playing; how the music had had a magic in it which set everybody’s feet flying and the boys singing to tunes they knew. The men polished the floor so that you could scarcely walk on it. One year they had spent hours working it up so that you slipped along like greased lightning as you danced.
-Sophie smiled at her reminiscences. The high tones of a man’s voice, eager and exultant, shouting to someone across the twilight; the twitter of a girl’s laughter﻿—they were all in the air now as they had been then. Her listlessness stirred; everybody was preparing for the ball, and getting ready to go to it. Excitement and eager looking forward to a good time were in the air. They were infectious. Sophie trembled to them﻿—they tempted her. Could she go to the ball, like everybody else? Could she drift again in the stream of easy and genial intercourse with all these people of the Ridge whom she loved and who loved her?
-Martha came to the door. Her eyes strained on the brooding young face, trying to read from the changing expressions which flitted across it what Sophie was thinking.
-“You’re coming, aren’t you, dearie?” she begged.
-Sophie’s eyes surprised the old woman, the brilliance of tears and light in them, their childish playing of hope beyond hope and fear, amazed her.
-“Do you think I could, Martha?” she cried. “Do you think I could?”
-“ ’Course you could, darling,” Martha said.
-Sophie’s arms went round her in an instant’s quick pressure; then she stood off from her.
-“Won’t it be lovely,” she cried, “to dance and sing﻿—and to be young again, Martha?”
-
-===Chinese===
-
-两三个孩子顺着街跑过，叽叽喳喳，又急又兴奋。罗伊·奥马拉夹着几面旗子穿过街去会堂。四面小屋里飘出一声声惊叹、一阵阵笑语和呼喊。舞会的兴奋漫在空气里。
-苏菲记起自己从前为里奇的舞会多么欢喜、多么兴奋。起初她只是恍恍惚惚地想起这一切：她那失去的少女的欢愉，那种推着她随舞步翻卷的自由自在的快活。她想起父亲拉琴，想起牛顿太太弹琴；那音乐里曾有一种魔力，叫每个人的脚都飞起来，叫小伙子们跟着熟识的调子唱起来。汉子们把地板擦得亮得几乎走不住人。有一年，他们打磨了几个钟头，跳起舞来，人就像抹了油的闪电一样滑过去。
-苏菲想起这些旧事，笑了。一个男人拔高的嗓音，急切而得意，隔着暮色朝谁喊话；一个姑娘笑声如鸟啭——此刻这一切都在空气里，同当年一样。她的慵懒被搅动了；人人都在为舞会张罗，都在拾掇着去赴会。兴奋和对好时光的热望浮在空气里。它们传染人。苏菲为之震颤——它们诱惑她。她能像别人一样去赴舞会吗？她能重新漂进这条与里奇乡亲们轻快、亲热的交往之流吗——这些她爱的、也爱她的人？
-玛莎走到门口。她竭力望着那张沉郁的年轻脸，想从上面掠过的神情里读出苏菲的心思。
-“你会去的，是不是，乖闺女？”她恳求。
-苏菲的眼睛让老太太吃了一惊：泪光与神采交映，孩子气地闪着万一会成的盼头和害怕，看得她怔住了。
-“你看我能去吗，玛莎？”她喊道。“你看我能去吗？”
-“当然能，宝贝。”玛莎说。
-苏菲的胳膊倏地搂住她，紧紧一按；随即又站开了。
-“那该多美啊，”她喊道，“又跳舞、又唱歌——又年轻一回，玛莎？”
-
 ### V / 五
 ===Original===
 
@@ -1710,6 +4595,189 @@ Sophie had a sensation of hunger satisfied in the life she was leading. Some ind
 “再听见这个，真好。”有一天迈克尔对他说——那笑声正从鲁米诺夫的小屋飞出来。
 波奇点头应时的一瞥，胜过千言万语。
 苏菲过着的这种生活，给她一种饥餍已足之感。灵魂里某种说不出的饥渴，因为重新呼吸里奇纯净安定的空气，因为感到自己的日子正同里奇别的女人的日子一样流淌，而得到了满足。她指望日子就这样过下去，一天天、一年年在身后无声落掉；她同波奇将一起劳作、生儿育女、永远做顶好的朋友，照里奇人那种简朴结实的活法过完一生，一起变老。
+
+### IX / 九
+===Original===
+
+Tenders had been called for, to clear the course for the annual race meeting. A notice posted on the old, wild cherry tree in the road opposite Newton’s, brought men and boys from every rush on Fallen Star to Ezra Smith’s billiard-room on the night appointed; and Ezra, constituted foreman by the meeting, detailed parties to clear and roll the track.
+A paddock at the back of the town, with several tall coolebahs at one side, was known as the racecourse. A table placed a little out from the trees served for a judge’s box; and because the station folk usually drew up their buggies and picnicked there, the shade of the coolebahs was called the grandstand. Farther along a saddling-paddock had been fenced off, and in it, on race-days, were collected a miscellaneous muster of the show horses of the district﻿—rough-haired nags, piebald and skewbald; rusty, dusty, big-boned old racers with famous reputations; wild-eyed, unbroken youngsters, green from the plains; Warria chestnuts, graceful as greyhounds, with quivering, scarlet nostrils; and the nuggety, deep-chested offspring of the Langi-Eumina stallion Black Harry.
+People came from far and near for the races, and for the ball which was held the same evening in the big, iron-roofed shed opposite Newton’s. Newton’s was filled to the brim with visitors, and there were not stables enough for the horses. But Ridge stables are never more than railed yards about the size of a room, with bark thatches, and as many of them as were needed were run up for the occasion.
+Horses and horsemen were heroes of the occasion The merits of every horse that was going to run were argued; histories, points, pedigrees, and performances discussed. Stories were told of the doings of strange horses brought from distant selections, the outstations of Warria, Langi-Eumina, or Darrawingee; yarns swapped of almost mythical warrigals, and warrigal hunting, the breaking of buck-jumpers, the enterprises and exploits of famous horsemen. Ridge meetings, since the course had been made and the function had become a yearly fixture, were gone over; and the chances of every horse and rider entered for the next day debated, until anticipation and interest attained their highest pitch.
+Everybody in the township went to the races; everybody was expected to go.
+
+===Chinese===
+
+赛马会的跑道清整工程已经招了标。贴在牛顿家对面路边那棵老野樱桃树上的告示，到了指定那晚，把落星各处矿地的大人小孩都引到了埃兹拉·史密斯（Ezra Smith）的弹子房；会上推举埃兹拉当工头，分派各组人马去清整、碾平跑道。
+镇子背后有一片围场，一侧立着几棵高大的库利巴树，便算赛马场。离树稍远处摆一张桌子，权充裁判席；因为牧场人家照例把轻便马车停在那儿野餐，库利巴树的树荫便得了个大看台的名号。再过去圈出一块备鞍围场，每逢赛马日，全区拿得出手的马匹都在那里聚齐：鬃毛蓬乱、花斑杂色的驽马；锈毛蒙尘、骨架粗大、名气赫赫的老赛马；从平原上新来、野着眼珠没调教过的驹子；沃里亚（Warria）的栗毛马，身姿矫捷如灵犬，猩红的鼻孔直翕动；还有朗吉-尤米纳（Langi-Eumina）种马黑哈利（Black Harry）那些敦实、深胸的后代。
+远乡近邻的人都赶来看赛马，也来参加当晚在牛顿家对面那座大铁皮棚里举行的舞会。牛顿家住满了客人，马棚都不够用了。不过里奇的马棚，无非是用栏杆圈出的一间屋子大小的围场，顶上苫着树皮；需要多少，临时赶起多少。
+马和骑手是这场盛事的英雄。每一匹要出赛的马的优劣，都被人拿来争辩；来历、品相、血统、战绩，一一议过。有人讲那些从远处选地农、从沃里亚、朗吉-尤米纳或达罗温吉（Darrawingee）边远牧站带来的生马的故事；有人换着讲几近神话的野马（warrigal）与猎野马、驯烈马的轶闻，讲名骑手们的胆略与壮举。自跑道修成、赛马会成了年例以来历届里奇赛会的旧账，都被翻了出来；第二天每一匹马、每一个骑手的胜算，都被争到期待与兴致的最顶点。
+镇上人人都去看赛马；人人也都被指望着去。
+
+===Original===
+
+Race-day was the Ridge gala day; the day upon which men, women, and children gave themselves up to the wholehearted, joyous excitement of an outing. The meeting brought a bookmaker or two from Sydney sometimes, and sometimes a man in the town made a book on the event. But nobody, it was rumoured, looked forward to, or enjoyed the races more than Mrs. Watty Frost, although she had begun by disapproving of them, and still maintained she did not “hold with betting.” She put up with it, however, so long as the Sydney men did not get away with Ridge money.
+Potch was disappointed, and so was Michael, that Sophie would not go to the races, which were held during the year of her return. They went, and Rouminof trotted off by himself, quite early. Sophie did not want to see all the strangers who would be in Fallen Star for race-day, she said﻿—people from the river selections, the stations, and country towns. Late in the afternoon, as she was going to see Ella Bryant, to offer to mind the baby while Ella and Bully went to the ball, she saw Martha was at home, a drift of smoke coming from the chimney of her hut.
+Sophie went to the back door of the hut and stood in the doorway.
+“Are you there, Martha?” she called.
+“That you, Sophie?” Martha queried. “Come in!”
+Sophie went into the kitchen. Martha had a big fire, and her room was full of its hot glare. She was ironing at a table against the wall, and freshly laundered, white clothes were hanging to a line stretched from above the window to a nail on the inner wall. She looked up happily as Sophie appeared, sweat streaming from her fat, jolly face.
+“I was just thinking of you, dearie,” she exclaimed, putting the iron on an upturned tin, and straightening out the flounces of the dress she was at work on. “Lovely day it’s been for the races, hasn’t it? Sit down. I’ll be done d’reckly, and am going to make a cup of tea before I go over to help Mrs. Newton a bit with dinner. My, she’s got her hands full over there﻿—with all the crowd up!﻿ ﻿… Don’t think I ever did see such a crowd at the races, Sophie.”
+Martha’s iron flashed and swung backwards and forth. Sophie watched the brawny forearm which wielded the iron.
+
+===Chinese===
+
+赛马日是里奇的节日；是男女老少尽情投入郊游之乐的一天。赛会有时会从悉尼招来一两个赌马经纪人，有时镇上也有人开盘收注。不过据人们说，谁也不及瓦蒂·弗罗斯特太太（Mrs. Watty Frost）那样盼着赛马、那样乐在其中——虽说她起先是反对的，至今还一口咬定自己“不赞成赌钱”。可只要悉尼人卷不走里奇的钱，她也就容忍了。
+苏菲回家那年的赛马会她不去，波奇很失望，迈克尔也是。他们去了，鲁米诺夫一大早就自己颠颠地走了。苏菲说，她不想见赛马日涌到落星来的那许多生人——河边选地农的、牧站的、乡下镇上的人。傍晚时分，她要去看埃拉·布莱恩特，提出替她看孩子，好让埃拉和布利去跳舞；路上瞧见玛莎在家，小屋的烟囱里飘着一缕烟。
+苏菲走到小屋后门口，站在门洞里。
+“在家吗，玛莎？”她喊。
+“是你呀，苏菲？”玛莎问。“进来！”
+苏菲进了厨房。玛莎生着一大炉火，满屋子都是腾腾的热光。她正贴着墙一张桌子熨衣裳，刚洗好的白衣裳挂在一根绳上，绳子从窗户上方拉到里墙的一颗钉子上。苏菲一露面，她快活地抬起头，胖乎乎的喜兴脸上淌着汗。
+“我正想着你呢，乖闺女，”她嚷道，把熨斗搁在一只翻扣的铁罐上，抚平手里那条裙子的荷叶边。“今儿赛马这天真好，是不是？坐。我这就完，烧杯茶，再过去给牛顿太太搭把手做晚饭。哎呀，那边她可够忙的——全镇的人都上来了！……我瞧着，苏菲，赛马会还从没来过这么多人。”
+玛莎的熨斗闪着光，一推一拉。苏菲望着那只挥动熨斗的粗壮前臂。
+
+===Original===
+
+Hard and as brown as the branch of a tree it was, from above the elbow where her sleeve was rolled back to the wrist; the hand fastened over the iron, red and dappled with great golden-brown freckles; the nails of its short, thick fingers, broken, dirt lying in thick, black wedges beneath them. As her other hand moved over the dress, preparing the way for the iron, Sophie saw its work-worn palm, the lines on it driven deep with scouring, scrubbing, and years of washing clothes, and cleaning other folks’ houses. She thought of the work those hands of Martha’s had done for Fallen Star; how Martha had looked after sick people, brought babies into the world, nursed the mothers, mended, washed, sewed, and darned, giving her help wherever it was needed. Always good-natured, hearty, healthy, and wholesome, what a wonderful woman she was, Mother M’Cready, Sophie exclaimed to herself.
+Martha was as excited as any girl on the Ridge, ironing her dress now, and getting ready for the ball. Sophie wondered how old she was. She did not look any older than when she first remembered her; but people said Martha must be sixty if she was a day. And she loved a dance, Sophie knew. She could dance, too, Mother M’Cready. The boys said she could dance like a two-year-old.
+“What are you going to wear to the ball, Sophie?” Martha asked. “I suppose you’ve got some real nice dresses you brought from America.”
+“I’m not going,” Sophie said,
+“Not going?” Martha’s iron came down with a bang, her blue eyes flashed wide with astonishment. “The idea! Not goin’ to the Ridge ball﻿—the first since you came home? I never heard of such a thing.﻿ ﻿… ‘Course you’re going, Sophie!”
+Sophie’s glance left Martha’s big, busy figure. It went through the open doorway. The sunshine was garish on the plains, although the afternoon was nearly over.
+“Why aren’t you goin’?” Martha pursued. “Why? What’ll your father say? And Michael? And Potch? We’d all been looking forward to seein’ you there like you used to be, Sophie. And﻿ ﻿… here was me doin’ up my dress extra special, thinkin’ Sophie’ll be that grand in the dresses she’s brought from America﻿ ﻿… we’ll all have to smarten a bit to keep up with her.﻿ ﻿…”
+Tears swam in Sophie’s eyes at the naive and genial admiration of what Martha had said.
+“It’ll spoil the ball if you’re not there,” Martha insisted, her iron flashing vigorously.
+
+===Chinese===
+
+那胳膊从挽起的袖口直到手腕，硬实得、褐得像一段树杈；攥住熨斗的那只手，红彤彤的，布满大片金褐色的雀斑；短粗手指的指甲都劈了，指甲缝里嵌着厚厚的黑泥。她的另一只手在裙子上抹过，替熨斗开路；苏菲看见那只手磨透了劳作的手掌，掌纹被刷锅、擦地、多年的洗衣裳、打扫别人的家，磨得深深塌陷。她想起玛莎这双手为落星做过的活计；玛莎怎样照看病人、接生、伺候产妇、缝补、浆洗、缝衣、织补，哪儿用得着就帮到哪儿。永远那样和气、热忱、健壮、爽利，她是个多了不起的女人啊，这位麦克里迪大妈（Mother M'Cready），苏菲心里赞叹。
+玛莎兴奋得同里奇任何姑娘一样，这会儿熨她的裙子，拾掇着要去舞会。苏菲心里琢磨她多大年纪了。她看上去不比自己记事初见时老；可人们说，玛莎少说也有六十了。她还爱跳舞，苏菲知道。她还跳得动，这位麦克里迪大妈。小伙子们说，她跳起来像匹两龄驹。
+“你打算穿什么去舞会，苏菲？”玛莎问。“我猜你从美国带回来几身真正漂亮的裙子。”
+“我不去。”苏菲说。
+“不去？”玛莎的熨斗咚地一声放下，蓝眼睛惊讶得睁圆了。“岂有此理！不去里奇的舞会——你回家后的头一场？这种事我头一回听说。……你当然要去，苏菲！”
+苏菲的目光离开玛莎那忙忙碌碌的大个子，穿过敞开的门口望出去。平原上阳光仍白得晃眼，虽然下午快过完了。
+“为什么不去？”玛莎追问。“为什么？你爹会怎么说？迈克尔呢？波奇呢？我们都一直盼着在那儿见到从前的你呢，苏菲。还有……我特意把裙子好好浆了，想着苏菲穿上她从美国带来的裙子该多气派……咱们都得拾掇光鲜点儿，才赶得上她。…”
+玛莎这番天真而热诚的夸赞，说得苏菲眼里泛起泪花。
+“你不去，舞会就不成其为舞会了。”玛莎坚持道，熨斗挥得刷刷的。
+
+===Original===
+
+“It just won’t be﻿—the ball﻿—and everything looking as if it were goin’ to be the biggest ball ever was on the Ridge. Everybody’ll be that disappointed﻿—”
+“Do you think they will, Martha?” Sophie queried.
+“I don’t think; I know.”
+A little smile, sceptical yet wistful, hovered in Sophie’s eyes.
+“And it don’t seem fair to Potch neither.”
+“Potch?”
+“Yes﻿ ﻿… you hidin’ yourself away as if you weren’t happy﻿—and going to marry the best lad in the country.” The iron came down emphatically, Martha working it as vigorously and intently as she was thinking.
+“There’s some says Potch isn’t a match for you now, Sophie. Not since you went away and got manners and all.﻿ ﻿… They can’t tell why you’re goin’ to marry Potch. But as I said to Mrs. Watty the other day, I said: ‘Sophie isn’t like that. She isn’t like that at all. It’s the man she goes for, and Potch is good enough for a princess to take up with.’ That’s what I said; and I don’t mind who knows it.﻿ ﻿…”
+Sophie had got up and gone to the door while Martha was talking. She was amused at the idea of Mrs. Watty having forgiven her sufficiently to think that Potch was not a good enough match for her.
+“Besides﻿ ﻿… I did want you to go, Sophie,” Martha continued. “They’re all coming over from Warria﻿—Mr. and Mrs. Henty and the girls, and Mrs. Arthur. They’ve got a party staying with them, up from Sydney﻿ ﻿… and most of them have put up at Newton’s for the night.﻿ ﻿…”
+She glanced at Sophie to see how she was taking this news. But no flicker of concern changed the thoughtful mask of Sophie’s features as she leaned in the doorway looking out to the blue fall of the afternoon sky.
+“They’re coming over to see how the natives of these parts amuse theirselves,” Martha declared scornfully. “They’ll have on all the fine dresses and things they buy down in Sydney﻿ ﻿… and I was lookin’ to you, Sophie, to keep up our end. I’ve been thinkin’ to meself, ‘They think they’re the salt of the earth, don’t they? Think they’re that smart﻿ ﻿… we dress so funny﻿ ﻿… and dance so funny, over at Fallen Star. But Sophie’ll show them; Sophie’ll take the shine out of them when they see her in one of the dresses she’s brought from America.’ ”
+As Martha talked, Sophie could see the ballroom at Warria as she had years before. She could see the people in it﻿—figures swaying down the long veranda, the Henty girls, Mrs.
+
+===Chinese===
+
+“就是不成了——这场舞会——瞧这架势，都要办成里奇空前最盛大的舞会了。人人都要失望透顶——”
+“你当真这么想吗，玛莎？”苏菲问。
+“我不是当真；我是拿得准。”
+一丝笑意在苏菲眼里浮动，将信将疑，又带着向往。
+“再说了，对波奇也不公平。”
+“波奇？”
+“是呀……你把自己这么藏起来，好像过得不快活似的——可你就要嫁全乡下最好的小伙子了。”熨斗笃地落下，玛莎手上熨得卖力，心里也想得起劲。
+“有人说，如今波奇配不上你了，苏菲。打你出门学了规矩回来。……他们想不通你为什么要嫁波奇。可我前几天跟瓦蒂太太就这么说来着，我说：‘苏菲不是那号人。她压根儿不是那号人。她相中的是人本身，波奇这样的，公主挑上也配得过。’我就这么说的；谁爱知道谁知道。…”
+玛莎说着，苏菲已起身走到门口。想到瓦蒂太太对她的气竟消得这样多，多到认为波奇都配不上她了，苏菲觉得有趣。
+“再说……我是真盼你去呀，苏菲，”玛莎接着说。“沃里亚的人全要过来——亨蒂先生和太太、几位小姐，还有阿瑟太太。家里还住着一批客人，悉尼来的……多半今晚就宿在牛顿家。…”
+她瞟了苏菲一眼，看她怎么消化这消息。可苏菲倚在门口，望着下午天际那一片沉沉的蓝，沉思的面容上没有一丝波动。
+“他们是过来看这地方的土人怎么取乐的，”玛莎不屑地说。“他们会把在悉尼置办的花衣裳、行头全都穿上……我可是指望你的，苏菲，指望你给咱们撑住场面。我一直在心里盘算：‘他们自以为是天字第一号的人物，是不是？自以为那么俊……咱们落星这边，穿得那么土……舞也跳得那么土。可苏菲会叫他们开眼；等他们瞧见苏菲穿上她从美国带来的裙子，保管把他们全盖下去。’”
+玛莎说着，苏菲眼前浮现出多年前沃里亚那间舞厅。她看见厅里的人——身影顺着长长的游廊摇曳，亨蒂家的小姐们，
+
+===Original===
+
+Henty, Phyllis Chelmsford﻿—their faces, the dresses they had worn; Arthur, John Armitage, James Henty, herself, as she had sat behind the piano, or turned the pages of her father’s music. She could hear the music he and Mrs. Henty played; the rhythm of a waltz swayed her. A twinge of the old wrath, hurt indignation, and disappointment, vibrated through her.﻿ ﻿… She smiled to think of it, and of all the long time which lay between that night and now.
+“I’d give anything for you to be there﻿—looking your best,” Martha continued. “I can’t bear that lot to think you’ve come home because you weren’t a success, as they say over there, or because.﻿ ﻿…”
+“Mr. Armitage wasn’t as fond of me﻿—as he used to be,” Sophie murmured.
+Martha caught the mocking of a gleam in her eyes as she spoke. No one knew why Sophie had come home; but Mrs. Newton had given Martha an American newspaper with a paragraph in it about Sophie. Martha had read and reread it, and given it to several other people to read. She put her iron on the hearth and disappeared into the bedroom which opened off her kitchen.
+“This is all I know about it, Sophie,” she said, returning with the paper.
+She handed the paper to Sophie, and Sophie glanced at a marked paragraph on its page.
+
+> “Of a truth, dark are the ways of women, and mysterious beyond human understanding,” she read. “Probably no young artist for a long time has had as meteoric a career on Broadway as Sophie Rouminof. Leaping from comparative obscurity, she has scintillated before us in revue and musical comedy for the last three or four years, and now, at the zenith of her success, when popularity is hers to do what she likes with, she goes back to her native element, the obscurity from which she sprang. Some first-rate artists have got religion, philanthropy, or love, and have renounced the footlights for them; but Sophie is doing so for no better reason, it is said, than that she is *écoeuré* of us and our life﻿—the life of any and all great cities. A well-known impresario informs us that a week or two ago he asked her to name her own terms for a new contract; but she would have nothing to do with one on any terms. And now she has slipped back into the darkness of space and time, like one of her own magnificent opals, and the bill and boards of the little Opera House will know her name and fascinating personality no more.”
+
+===Chinese===
+
+亨蒂太太，菲莉斯·切尔姆斯福德（Phyllis Chelmsford）——那些脸，那些她们穿过的裙子；阿瑟，约翰·阿米蒂奇，詹姆斯·亨蒂（James Henty），还有她自己，坐在钢琴后，或替父亲翻乐谱的样子。她听见他同亨蒂太太弹出的音乐；一支圆舞曲的节拍摇撼着她。旧日的愠怒、受了伤的愤懣与失望，一阵刺痛，又穿过全身。……她想起这些，想起那一夜与今朝之间隔着的漫长岁月，微微笑了。
+“你要是能到场——穿出你最俊的样子，叫我拿什么都愿意，”玛莎接着说。“我受不了那帮人瞎想，说你是混不下去了才回家的——照他们那边的话说——或者说是因为……”
+“阿米蒂奇先生不像从前那样喜欢我了——”苏菲低声说。
+玛莎捉住了她说话时眼里那一闪讥诮。谁也不知道苏菲为什么回家；可牛顿太太给了玛莎一张美国报纸，上面有一段讲苏菲的短文。玛莎读了又读，又拿给好些人看。她把熨斗搁上炉床，闪身进了厨房隔壁的卧室。
+“我满知道的就这么点儿了，苏菲。”她说，拿着报纸回来。
+她把报纸递给苏菲，苏菲扫了一眼页面上圈出的一段。
+
+> “女人的行径，委实幽暗，幽暗得超乎人的理解，”她读道，“很久以来，恐怕没有哪位年轻艺人，在百老汇的发迹比得上苏菲·鲁米诺夫这般流星之势。她从相对的无闻中一跃而起，三四年来在时事讽刺剧和音乐喜剧里在我们眼前熠熠生辉；如今正当成功的顶点，正当红得随心所欲之际，她却回到了她的本源——她从中跃出的无闻。有些一流的艺术家投向了宗教、慈善或爱情，为之告别了舞台灯火；而苏菲这样做，据说并没有更好的缘由，不过是她对咱们、对咱们这种生活——任何一座大都会的生活——腻烦了（*écoeuré*）。一位知名演出商告诉我们，一两个星期前，他曾请她自己开价新合同的条件；可什么条件她都不肯沾。如今她已滑回时空的黑暗里去了，像她那些绚丽的欧珀中的一块；小歌剧院的戏单和广告牌上，再不会见到她的名字和她那迷人的丰采了。”
+
+===Original===
+
+The faint smile deepened in Sophie’s eyes.
+“It’s true, isn’t it, Sophie?” Martha asked, as Sophie did not speak when she had finished reading.
+“I suppose it is,” Sophie said. “But your paper doesn’t say what made me *écoeuré*﻿—sick to the heart, that is﻿—of the life over there, Martha. And that’s the main thing.﻿ ﻿… It got me down so, I thought I’d never sing again. But there’s one thing I’d like you to tell people for me, Martha: Mr. Armitage was always goodness itself to me. He didn’t even ask me to go away with him. He did make love to me, and I was just a silly little girl. I didn’t know then men go on like that without meaning much.﻿ ﻿… I wanted to be a singer, and I made up my mind to go away when he did.﻿ ﻿… Afterwards I lost my voice. My heart wouldn’t sing any more. I wanted to come home.﻿ ﻿… That’s all I knew.﻿ ﻿… I wanted to come home.﻿ ﻿… And I came.”
+Martha went to her. Her arms went round Sophie’s neck.
+“My lamb,” she whispered.
+Sophie rested against her for a moment. Then she kissed one of the bare arms she had watched working the iron so vigorously.
+“We’d best not think of it, Mother M’Cready,” she said.
+“All right, dearie!”
+Martha withdrew her arms and went back to the hearth. She lifted another iron, held it to her face to judge its heat, and returned to the table. She rubbed the iron on a piece of hessian on a box there, dusted it with a soft rag, and went on with the ironing of her dress.
+“I wish I was as young as you, Martha,” Sophie said.
+“Lord, lovey, you will be when you’re my age,” Martha replied, with a swift, twinkling glance of her blue eyes. “But you’re coming﻿ ﻿… aren’t you? I won’t have the heart to wear my pink stockings if you don’t, Sophie. Mrs. Newton gave them to me for a Christmas-box﻿ ﻿… and I’m fair dying to wear them.”
+Sophie smiled at the pair of bright pink stockings pinned on the line beside a newly-starched petticoat.
+“You will, won’t you?”
+Sophie shook her head.
+“I don’t think so, Martha.”
+Sophie went out of the doorway. She was going home, and stood again a moment, looking through scattered trees to the waning afternoon sky. A couple of birds dashed across her line of vision with shrill, low, giggling cries.
+She heard people talking in the distance. Several men rode up to Newton’s. She saw them swing from their horses, put the reins over the pegs before the bar, and go into the hotel.
+
+===Chinese===
+
+苏菲眼里的浅笑深了。
+“是真的，对不对，苏菲？”苏菲读完没有作声，玛莎问。
+“我想是真的，”苏菲说。“可你的报纸没说出，是什么叫我对那边的生活腻烦（*écoeuré*）了——就是伤透了心，玛莎。这才是要紧的。……它把我压得那么狠，我以为自己再也不会唱了。不过有一件事，我想请你替我告诉大家，玛莎：阿米蒂奇先生对我向来好得不能再好。他甚至没开口让我跟他走。他确实向我求过爱，而我那时不过是个傻丫头。那时我不知道，男人可以那样殷勤，却未必有多少真心。……我想当歌唱家，他一走我就打定主意跟着走。……后来我倒了嗓子。我的心再唱不出来了。我想回家。……我只知道这一件。……我想回家。……我就回来了。”
+玛莎朝她走过去。两条胳膊搂住苏菲的脖子。
+“我的小羊羔。”她低声说。
+苏菲靠了她一会儿。然后吻了吻那双胳膊——方才她望着它们那么起劲地挥动熨斗。
+“咱们最好别想这些了，麦克里迪大妈。”她说。
+“好，乖闺女！”
+玛莎收回胳膊，回到炉边。她拾起另一只熨斗，凑到脸边试了试火候，回到桌前。她把熨斗在箱上一块麻布上蹭了蹭，又用软布掸了掸，接着熨她的裙子。
+“我要是跟你一样年轻就好了，玛莎。”苏菲说。
+“天哪，小亲亲，到我这个岁数你也会一样的，”玛莎答道，蓝眼睛飞快地俏皮一闪。“可你会去的……是不是？你不去，我那双粉红袜子都没心思穿了，苏菲。牛顿太太送我的圣诞礼……我简直急不可耐想穿上呢。”
+苏菲望着晾衣绳上那双鲜粉红的长袜笑了，旁边还挂着一条新浆的衬裙。
+“你会去的，对不对？”
+苏菲摇摇头。
+“我看不去，玛莎。”
+苏菲走出门洞。她要回家去，又站了一会儿，透过疏落的树木望着渐渐暗下去的午后天空。几只鸟尖叫着、低低地咯咯笑着，掠过她的视线。
+她听见远处有人说话。几条汉子骑马到了牛顿家。她看见他们翻身下马，把缰绳往酒吧前的木桩上一挂，进了酒店。
+
+===Original===
+
+Two or three children ran down the street chattering eagerly, excitedly. Roy O’Mara went across to the hall with some flags under his arm. From all the huts drifted ejaculations, fragments of laughter and calling. Excitement about the ball was in the air.
+Sophie remembered how happy and excited she used to be about the Ridge balls. She thought of it all vaguely at first, that lost girlish joy of hers, the free, careless gaiety which had swept her along as she danced. She remembered her father’s fiddling, Mrs. Newton’s playing; how the music had had a magic in it which set everybody’s feet flying and the boys singing to tunes they knew. The men polished the floor so that you could scarcely walk on it. One year they had spent hours working it up so that you slipped along like greased lightning as you danced.
+Sophie smiled at her reminiscences. The high tones of a man’s voice, eager and exultant, shouting to someone across the twilight; the twitter of a girl’s laughter﻿—they were all in the air now as they had been then. Her listlessness stirred; everybody was preparing for the ball, and getting ready to go to it. Excitement and eager looking forward to a good time were in the air. They were infectious. Sophie trembled to them﻿—they tempted her. Could she go to the ball, like everybody else? Could she drift again in the stream of easy and genial intercourse with all these people of the Ridge whom she loved and who loved her?
+Martha came to the door. Her eyes strained on the brooding young face, trying to read from the changing expressions which flitted across it what Sophie was thinking.
+“You’re coming, aren’t you, dearie?” she begged.
+Sophie’s eyes surprised the old woman, the brilliance of tears and light in them, their childish playing of hope beyond hope and fear, amazed her.
+“Do you think I could, Martha?” she cried. “Do you think I could?”
+“ ’Course you could, darling,” Martha said.
+Sophie’s arms went round her in an instant’s quick pressure; then she stood off from her.
+“Won’t it be lovely,” she cried, “to dance and sing﻿—and to be young again, Martha?”
+
+===Chinese===
+
+两三个孩子顺着街跑过，叽叽喳喳，又急又兴奋。罗伊·奥马拉夹着几面旗子穿过街去会堂。四面小屋里飘出一声声惊叹、一阵阵笑语和呼喊。舞会的兴奋漫在空气里。
+苏菲记起自己从前为里奇的舞会多么欢喜、多么兴奋。起初她只是恍恍惚惚地想起这一切：她那失去的少女的欢愉，那种推着她随舞步翻卷的自由自在的快活。她想起父亲拉琴，想起牛顿太太弹琴；那音乐里曾有一种魔力，叫每个人的脚都飞起来，叫小伙子们跟着熟识的调子唱起来。汉子们把地板擦得亮得几乎走不住人。有一年，他们打磨了几个钟头，跳起舞来，人就像抹了油的闪电一样滑过去。
+苏菲想起这些旧事，笑了。一个男人拔高的嗓音，急切而得意，隔着暮色朝谁喊话；一个姑娘笑声如鸟啭——此刻这一切都在空气里，同当年一样。她的慵懒被搅动了；人人都在为舞会张罗，都在拾掇着去赴会。兴奋和对好时光的热望浮在空气里。它们传染人。苏菲为之震颤——它们诱惑她。她能像别人一样去赴舞会吗？她能重新漂进这条与里奇乡亲们轻快、亲热的交往之流吗——这些她爱的、也爱她的人？
+玛莎走到门口。她竭力望着那张沉郁的年轻脸，想从上面掠过的神情里读出苏菲的心思。
+“你会去的，是不是，乖闺女？”她恳求。
+苏菲的眼睛让老太太吃了一惊：泪光与神采交映，孩子气地闪着万一会成的盼头和害怕，看得她怔住了。
+“你看我能去吗，玛莎？”她喊道。“你看我能去吗？”
+“当然能，宝贝。”玛莎说。
+苏菲的胳膊倏地搂住她，紧紧一按；随即又站开了。
+“那该多美啊，”她喊道，“又跳舞、又唱歌——又年轻一回，玛莎？”
 
 ### X / 十
 ===Original===
@@ -3203,3225 +6271,6 @@ There was a rumbling murmur, and staccato exclamations of assent. Men in back se
 “迈克尔请求伙计们审他——咱们就得给他这个，哪怕只为把这桩事整个了清，从此翻篇。……我提议明晚在这儿再聚，把这事定下来。”
 一阵隆隆的低语、一串短促的应和。后排的人朝门口挪；其余的人涌在后面。阿米蒂奇和他的提案，都被忘了个干净。
 
-## Endnotes / 尾注
-===Original===
-
-1. Dear name forever nursed in my memory thou shalt be,
-
-For my heart first stirred to the delight of love for thee!
-
-My thoughts and my desire will always be, dear name, toward thee,
-
-And my last breath will be for thee, dear name.
-
-↩︎
-
-===Chinese===
-
-1. 亲爱的名字，你将永远珍藏在我的记忆里，
-
-因为我的心最初为你萌动爱的欢愉！
-
-我的思念与渴望，将永远朝向你，亲爱的名字，
-而我最后的呼吸，也将为你，亲爱的名字。
-
-↩︎
-
-### I / 一
-===Original===
-
-A string of vehicles moved slowly out of the New Town, taking the road over the long, low slope of the Ridge to the plains.
-Nothing was moving on the wide stretch of the plains or under the fine, clear blue sky of early spring, except this train of shabby, dust-covered vehicles. The road, no more than a track of wheels on shingly earth, wound lazily through paper daisies growing in drifts beside it, and throwing a white coverlet to the dim, circling horizon. The faint, dry fragrance of paper daisies was in the air; a native cuckoo calling.
-The little girl sitting beside Michael Brady in Newton’s buggy glanced behind her now and then. Michael was driving the old black horse from the coach stables and Newton’s bay mare, and Sophie and her father were sitting beside him on the front seat. In the open back of the buggy behind them lay a long box with wreaths and bunches of paper daisies and budda blossoms over it.
-Sophie knew all the people on the road, and to whom the horses and buggies they had borrowed belonged. Jun Johnson and Charley Heathfield were riding together in the Afghan storekeeper’s sulky with his fat white pony before them. Anwah Kaked and Mrs. Kaked had the store cart themselves. Watty and Mrs. Frost were on the coach. Ed Ventry was driving them and had put up the second seat for George and Mrs. Woods and Maggie Grant. Peter Newton and Cash Wilson followed in Newton’s newly varnished black sulky. Sam Nancarrow had given Martha M’Cready a lift, and Pony-Fence Inglewood was driving Mrs. Archie and Mrs. Ted Cross in Robb’s old heavy buggy, with the shaggy draught mare used for carting water in the township during the summer, in the shafts. The Flails’ homemade jinker, whose body was painted a dull yellow, came last of the vehicles on the road. Sophie could just see Arthur Henty and two or three stockmen from Warria riding through a thin haze of red dust. But she knew men were walking two abreast behind the vehicles and horsemen﻿—Bill Grant, Archie and Ted Cross, and a score of miners from the Three Mile and the Punti rush. At a curve of the road she had seen Snowshoes and Potch straggling along behind the others, the old man stooping to pick wild flowers by the roadside, and Potch plodding on, looking straight in front of him.
-Buggies, horses, and people, they had come all the way from her home at the Old Town.
-
-===Chinese===
-
-一列车马慢慢驶出新镇，上了大路，越过里奇长长的缓坡，往平原去。
-早春晴空湛蓝、明净；广阔的平原上、天底下，再没有别的动静，只有这一列褴褛、蒙尘的车马。那大路，不过是碎石地上两道车辙，懒懒地蜿蜒穿行在两旁成片生长的纸雏菊里，给昏茫、环合的地平线抛上一条白被单。空气里是纸雏菊淡淡的干香；一只本地杜鹃在啼。
-坐在牛顿家轻便马车里、迈克尔·布雷迪身旁的小姑娘，不时回头望。迈克尔赶着一对牲口：车马行的老黑马和牛顿家的栗色母马；苏菲和她父亲并他坐在前座。他们身后敞开的车斗里，平放着一只长匣，上面覆着花圈和一束束纸雏菊与布达花。
-路上这些人、这些借来的牲口和马车是谁家的，苏菲全认得。琼·约翰逊同查利·希思菲尔德同坐一辆单座轻马车——阿富汗店家的车，拉车的是他那匹肥肥的小白矮马。安瓦·卡克德（Anwah Kaked）同卡克德太太亲自赶着铺子的运货车。瓦蒂同弗罗斯特太太坐在长途马车上；埃德·文特里赶车，还加装了第二排座，给乔治、伍兹太太和玛吉·格兰特坐。彼得·牛顿同卡什·威尔逊坐着牛顿家新上过漆的黑色单座车跟在后头。萨姆·南卡罗（Sam Nancarrow）捎了玛莎·麦克里迪一段；马栏·英格尔伍德赶着罗布家那辆笨重的老轻便马车，载着阿奇·克罗斯太太和特德·克罗斯太太，辕里套的是夏天给镇上拉水的那匹长毛挽马。弗莱尔家自造的黄色小双轮车，漆得暗黄，走在车队的末尾。苏菲还望得见阿瑟·亨蒂同沃里亚的两三个牧工，正骑行在一层薄薄的红尘里。可她知道，车马和骑手后头，还走着两两并排的汉子——比尔·格兰特、阿奇同特德·克罗斯，还有三里和波恩蒂抢地场来的二十来个矿工。在路的一个拐弯处，她望见雪鞋同波奇缀在最后，老人佝偻着，在路边采野花；波奇闷头赶路，眼睛只看正前方。
-这些马车、马和人是打她老镇的家一路跟来的。
-
-===Original===
-
-Almost everybody who lived on Fallen Star Ridge was there, driving, riding, or walking on the road across the plains behind Michael, her father, and herself. It was all so strange to Sophie; she felt so strange in the black dress she had on and which Mrs. Grant had cut down from one of her own. There was a black ribbon on her old yellow straw hat too, and she had on a pair of black cotton gloves.
-Sophie could not believe her mother was what they called “dead”; that it was her mother in the box with flowers on just behind her. They had walked along this very road, singing and gathering wild flowers, and had waited to watch the sun set, or the moon rise, so often.
-She glanced at her father. He was sitting beside her, a piece of black stuff on his arm and a strip of the same material round his old felt hat. The tears poured down his cheeks, and he shook out the large, new, white handkerchief he had bought at Chassy Robb’s store that morning, and blew his nose every few minutes. He spoke sometimes to Michael; but Michael did not seem to hear him. Michael sat staring ahead, his face as though cut in wood.
-Sophie remembered Michael had been with her when Mrs. Grant said.﻿ ﻿… Her mind went back over that.
-“She’s dead, Michael,” Mrs. Grant had said.
-And she had leaned against the window beside her mother’s bed, crying. Michael was on his knees by the bed. Sophie had thought Michael looked so funny, kneeling like that, with his head in his hands, his great heavy boots jutting up from the floor. The light, coming in through the window near the head of the bed, shone on the nails in the soles of his boots. It was so strange to see these two people whom she knew quite well, and whom she had only seen doing quite ordinary, everyday things, behaving like this. Sophie had gazed at her mother who seemed to be sleeping. Then Mrs. Grant had come to her, her face working, tears streaming down her cheeks. She had taken her hand and they had gone out of the room together. Sophie could not remember what Mrs. Grant had said to her then.﻿ ﻿… After a little while Mrs. Grant had gone back to the room where her mother was, and Sophie went out to the lean-to where Potch was milking the goats.
-She told him what Mrs. Grant had said about her mother, and he stopped milking.
-
-===Chinese===
-
-住在落星里奇的人，差不多全到齐了：赶车的、骑马的、走路的，都在平原的大路上，跟在迈克尔、她父亲和她身后。这一切于苏菲这样陌生；她穿着一身黑衣——格兰特太太用自己一身旧衣改的——也觉得自己这样陌生。她那顶旧黄草帽上系了黑缎带，手上戴一副黑棉手套。
-苏菲不能相信，母亲成了他们所说的“死了的人”；不能相信在她身后那只覆着鲜花的匣子里的是母亲。她们曾多少次一同走在这条路上，唱着歌，采着野花，守着看太阳落山、月亮升起。
-她瞥了父亲一眼。他坐在她旁边，臂上一块黑布，旧毡帽上箍了一圈同样的料子。眼泪顺着他的两腮直淌；他不时抖开早晨在查西·罗布（Chassy Robb）铺子里新买的大白手帕，隔几分钟擤一次鼻子。他有时同迈克尔说话；迈克尔却像没听见。迈克尔坐着直望前方，那张脸像木头上刻出来的。
-苏菲记起，格兰特太太说那句话时，迈克尔正在她身边。她的心思倒回去，把那一幕又过了一遍。
-“她去了，迈克尔。”格兰特太太说。
-那时她倚着母亲床边的窗子哭。迈克尔跪在床边。苏菲觉得迈克尔跪成那样很好笑：头埋在手里，两只沉重的大靴子从地上翘起。光从床头近旁的窗子照进来，照在他靴底的钉子上。看着这两个她熟识的人——她只见他们做过顶寻常的日常事的人——这般模样，实在太古怪了。苏菲望着母亲，母亲像是睡着。随后格兰特太太朝她走来，脸抽动着，泪顺着腮往下淌。她牵起她的手，两人一同出了屋。格兰特太太那时对她说了什么，苏菲记不得了。……过了一小会儿，格兰特太太回母亲屋里去了，苏菲便出到披屋那儿，波奇正在挤羊奶。
-她把格兰特太太说的母亲的事告诉他，他停下了挤奶的手。
-
-===Original===
-
-They had gazed at each other with inquiry and bewilderment in their eyes; then Potch turned his face away as he sat on the milking-stool, and Sophie knew he was crying. She wondered why other people had cried so much and she had not cried at all.
-When Potch was taking the bucket of milk across the yard, her father had come round the corner of the house. His heavy figure with its broad, stooping shoulders was outlined against the twilight sky. He made for the door, shouting incoherently. Sophie and Potch stood still as they saw him.
-Catching sight of them, he had turned and come towards them.
-“We’re on opal,” he cried; “on opal!”
-There was a feverish light in his eyes; he was trembling with excitement.
-He had pulled a small, washed oatmeal bag from his pocket, untied the string, tumbled some stones on to the outstretched palm of his hand, and held them for Potch to look at.
-“Not a bad bit in the lot.﻿ ﻿… Look at the fire, there in the black potch!﻿ ﻿… And there’s green and gold for you. A lovely bit of pattern! And look at this﻿ ﻿… and this!” he cried eagerly, going over the two or three small knobbies in his hand.
-Potch looked at him dazedly.
-“Didn’t they tell you﻿—?” he began.
-Her father had closed his hands over the stones and opal dirt.
-“I’m going in now,” he said, thrusting the opals into the bag.
-He had gone towards the house again, shouting: “We’re on opal! On opal!”
-Sophie followed him indoors. Mrs. Grant had met her father on the threshold of the room where her mother was.
-“Why didn’t you come when I sent for you?” she asked.
-“I didn’t think it could be as bad as you made out﻿—that she was really dying,” Sophie could hear her father saying again. “And we’d just struck opal, me and Jun, struck it rich. Got two or three stones already﻿—great stuff, lovely pattern, green and orange, and fire all through the black potch. And there’s more of it! Heaps more where it came from, Jun says. We’re next Watty and George Woods﻿—and no end of good stuff’s come out of that claim.”
-Mrs. Grant stared at him as Potch had done. Then she stood back from the doorway of the room behind her.
-Every gesture of her father’s, of Mrs. Grant’s, and of Michael’s, was photographed on Sophie’s brain.
-
-===Chinese===
-
-两人对望着，眼睛里都是探问和茫然；随后波奇坐在挤奶凳上，把脸扭了过去，苏菲知道他在哭。她纳闷，别人都哭了那么多，她怎么一滴泪也没有。
-波奇提着奶桶穿过院子时，她父亲从屋角转了出来。他宽肩佝背的沉重身影，衬在暮色天上。他直奔门口，语无伦次地喊。苏菲同波奇一见，站住了。
-他瞥见他们，转过身朝他们走来。
-“我们撞上欧珀了，”他喊；“撞上欧珀了！”
-他眼睛里烧着热病似的光；兴奋得浑身发抖。
-他从口袋里掏出一只洗得发白的燕麦袋，解开绳，往摊开的手心里倒出几块石头，举给波奇看。
-“块块不赖。……瞧这火彩，就黑在母岩里！……这是绿的，金的。多俊的一路花纹！再看这块……还有这块！”他急切地喊着，把手心里两三块小结核翻来覆去。
-波奇怔怔地望他。
-“他们没告诉你——？”他开口。
-她父亲两手一合，扣住了石头和矿土。
-“我这就进去。”他说，把欧珀塞回袋里。
-他又朝屋子走去，一路喊着：“我们撞上欧珀了！撞上欧珀了！”
-苏菲跟进屋。格兰特太太在母亲那间屋的门槛上迎住了她父亲。
-“我打发人叫你，你怎么不来？”她问。
-“我没想到有那么糟——没想到她真要不行了，”父亲的话，苏菲后来听见他又说了一遍。“我们刚撞上欧珀，我同琼，撞上大的了。已经得了两三块——好货，俊花纹，绿的橙的，火彩满黑母岩都是。后头还有！这一窝往外还有一大片，琼说的。咱们的地挨着瓦蒂和乔治·伍兹——那块矿地出的好货还少吗。”
-格兰特太太像波奇方才那样，直瞪着他。随后她从身后那间屋的门口退开了一步。
-父亲的一举一动、格兰特太太的一举一动、迈克尔的一举一动，都像照片一样印在苏菲脑子里。
-
-===Original===
-
-She could see that room again﻿—the quiet figure on the bed, light golden-brown hair, threaded with silver, lying in thin plaits beside the face of yellow ivory; bare, thin arms and hands lying over grey blankets and a counterpane of faded red twill; the window still framing a square of twilight sky on which stars were glittering. Mrs. Grant had brought a candle and put it on the box near the bed, and the candle light had flared on Mrs. Grant’s figure, showing it, gaunt and accusing, against the shadows of the room. It had showed Sophie her father, also, between Michael and Mrs. Grant, looking from one to the other of them, and to the still figure on the bed, with a dazed, penitent expression.﻿ ﻿…
-The horses jogged slowly on the long, winding road. Sophie was conscious of the sunshine, warm and bright, over the plains, the fragrance of paper daisies in the air; the cuckoos calling in the distance. Her father snuffled and wiped his eyes and nose with his new handkerchief as he sat beside her.
-“She was so good, Michael,” he said, “too good for this world.”
-Michael did not reply.
-“Too good for this world!” Paul murmured again.
-He had said that at least a score of times this morning. Sophie had heard him say it to people down at the house before they started. She had never heard him talk of her mother like that before. She looked at him, sensing vaguely, and resenting the banality. She thought of him as he had always been with her mother and with her, querulous and complaining, or noisy and rough when he had been drinking. They had spent the night in a shed at the back of the house sometimes when he was like that.﻿ ﻿…
-And her mother had said:
-“You’ll take care of Sophie, Michael?”
-Sophie remembered how she had stood in the doorway of her mother’s room, that afternoon﻿—How long ago was it? Not only a day surely? She had stood there until her mother had seen her, awed without knowing why, reluctant to move, afraid almost. Michael had nodded without speaking.
-“As though she were your own child?”
-“So help me, God,” Michael said.
-Her-mother’s eyes had rested on Michael’s face. She had smiled at him. Sophie did not think she had ever seen her smile like that before, although her smile had always been like a light on her face.
-“Don’t let him take her away,” her mother had said after a moment. “I want her to grow up in this place﻿ ﻿… in the quiet﻿ ﻿…
-
-===Chinese===
-
-那间屋子她又看见了——床上安安静静的人影，金褐色的头发里缀着银丝，编成细细的辫子，偎在象牙黄的 face 旁边；裸露的瘦胳膊和手，搭在灰毯子和一床褪色的红斜纹布床罩上；窗框里仍嵌着一方暮色的天，星星在上面闪。格兰特太太端来一支蜡烛，放在床边的木箱上；烛光腾起来，照出格兰特太太的身影——精瘦，带着指摘——衬在屋子的暗影上。它也照出苏菲的父亲：夹在迈克尔同格兰特太太中间，从这张脸望到那张脸，又望向床上不动的人影，一脸怔忡而愧悔的神气。…
-马在长长的、曲折的路上缓缓碎步走着。苏菲觉出平原上暖亮的太阳，空气里纸雏菊的香；远处杜鹃啼着。父亲坐在她旁边，抽着鼻子，用新手帕抹眼睛擤鼻子。
-“她太好了，迈克尔，”他说，“好得这世上容不下。”
-迈克尔不答。
-“好得这世上容不下！”保罗又喃喃一遍。
-这话一早晨他至少说了二十遍。动身前，苏菲就听他在屋里对人这么说。她从没听他这样讲过母亲。她望他，隐隐觉出、也暗暗反感这份平庸。她想起他一向待母亲、待她的样子：不是怨天怨地、啰啰嗦嗦，就是喝多了的大呼小叫、粗声粗气。他那样的时候，母女俩有时就躲到屋后的披屋里过夜。…
-而母亲说过：
-“你会照看苏菲的吧，迈克尔？”
-苏菲记起那天下午她怎样立在母亲房门口——多久以前的事了？总不止一天吧？她在那儿立到母亲看见她：不知为什么就敬畏起来，挪不动，几乎有些怕。迈克尔点了点头，没有说话。
-“就像她是你自己的孩子？”
-“上帝助我。”迈克尔说。
-母亲的眼睛停在迈克尔脸上。她朝他笑了笑。苏菲不记得从前见过她那样笑，虽说她的笑一向像脸上点起一盏灯。
-“别让他带她走，”过了一刻母亲说。“我要她在这儿长大……在安静里……
-
-===Original===
-
-never to know the treacherous﻿ ﻿… whirlpool﻿ ﻿… of life beyond the Ridge.”
-Then her mother had seen and called to her.
-Sophie glanced back at the slowly-moving train of vehicles. They had a dreary, dreamlike aspect. She felt as if she were moving in a dream. Everything she saw, and heard, and did, was invested with unreality; she had a vague, unfeeling curiosity about everything.
-“You see, Michael,” her father was saying when she heard him talking again, “we’d just got out that big bit when Potch came and said that Marya﻿ ﻿… that Marya.﻿ ﻿… I couldn’t believe it was true﻿ ﻿… and there was the opal! And when I got home in the evening she was gone. My poor Marya! And I’d brought some of the stones to show her.”
-He broke down and wept. “Do you think she knows about the opal, Michael?”
-Michael did not reply. Sophie looked up at him. The pain of his face, a sudden passionate grieving that wrung it, translated to her what this dying of her mother meant. She huddled against Michael; in all her trouble and bewilderment there seemed nothing to do but to keep close to Michael.
-And so they came to the gate of a fenced plot which was like a quiet garden on the plains. Several young coolebahs, and two or three older trees standing in it, scattered light shade; and a few headstones and wooden crosses, painted white or bleached by the weather, showed above the waving grass and wild flowers.
-Sophie held the reins when Michael got down to open the gate. Then he took his seat again and they drove in through the gateway. Other people tied their horses and buggies to the fence outside.
-When all the people who had been driving, riding, or walking on the road went towards an old coolebah under which the earth had been thrown up and a grave had been dug, Michael told Sophie to go with her father and stand beside them. She did so, and dull, grieving eyes were turned to her; glances of pitiful sympathy. But Snowshoes came towards the little crowd beside the tree, singing.
-He was the last person to come into the cemetery, and everybody stared at him. An old man in worn white moleskins and cotton shirt, an old white felt hat on his head, the wrappings of bag and leather, which gave him his name, on his feet﻿—although snow never fell on the Ridge﻿—he swung towards them.
-
-===Chinese===
-
-别去尝那凶险的……漩涡……里奇外头的生活。”
-随后母亲看见了她，唤她。
-苏菲回头望那列缓缓移动的车马。它们有一副凄凉、梦似的面目。她觉得自己在梦里走。她看见的、听见的、做的一切，都披着一层不真实；她对万事怀着一种茫茫的、无动于衷的好奇。
-“你瞧，迈克尔，”她再听见父亲说话时，他正说着，“我们刚把那大块起出来，波奇就来了，说玛丽娅……说玛丽娅。……我不信是真的……可欧珀就在那儿！晚上我到家，她已经去了。我可怜的玛丽娅！我还带了几块石头要给她看呢。”
-他垮下来，哭了。“你说她知道欧珀的事吗，迈克尔？”
-迈克尔不答。苏菲抬眼望他。他脸上的痛，一阵突然绞住面容的灼热的哀恸，向她译出了母亲的死究竟意味着什么。她偎紧迈克尔；在满心的哀伤与惶乱里，除了贴着迈克尔，再没有别的可做。
-就这样，他们到了一方围起来的园地的门前——平原上一座安静的园子。园里立着几株年轻的库利巴树，两三棵更老的，筛下疏疏的荫；几块墓碑和木十字架，漆白的或风吹得发白的，露出在摇曳的草和野花上头。
-迈克尔下去开门时，苏菲握住缰绳。他回到座位上，车驶进园门。其余的人把马和车拴在外头栅栏上。
-赶车的、骑马的、走路的都走向一棵老库利巴树——树下土已翻开，墓穴已掘好——迈克尔叫苏菲随父亲过去，站在众人旁边。她照办了；一双双沉痛的眼睛转向她，投来怜惜的一瞥。可雪鞋却一路唱着，朝树下那小小的一群人走来。
-他是最末一个进墓园的，人人都盯着他看。一个穿旧白鼹鼠皮裤和棉布衬衫的老人，头上一顶旧白毡帽，脚上裹着麻袋和皮革——他的诨名便由此而来，虽说里奇从不落雪——他晃着朝众人走来。
-
-===Original===
-
-The flowers he had gathered as he came along, not otilypaper daisies, but the blue flowers of crowsfoot, gold buttons, and creamy and lavender, sweet-scented budda blossoms, were done up in a tight little bunch in his hand. He drew nearer still singing under his breath, and Sophie realised he was going over and over the fragment of a song that her mother had loved and used often to sing herself.
-There was a curious smile in his eyes as he came to a standstill beside her. The leaves of the coolebah were bronze and gold in the sunshine, a whitetail in its branches reiterating plaintively: “Sweet pretty creature! Sweet pretty creature!” Michael, George Woods, Archie Cross, and Cash Wilson, came towards the tree, their shoulders bowed beneath the burden they were carrying; but Snowshoes smiled at everybody as though this were really a joyous occasion, and they did not understand. Only he understood, and smiled because of his secret knowledge.
-
-===Chinese===
-
-他一路采来的花——不是纸雏菊，而是鸦脚印草的蓝花、金纽扣，还有奶白与淡紫、香甜的布达花——扎成紧紧的一小束，攥在手里。他越走越近，嘴里还在低低地唱；苏菲听出来了，他把母亲生前最爱、常自己唱的那支歌的一个片段，翻来覆去地哼。
-他在她身旁站定时，眼睛里含着一丝古怪的笑。库利巴树的叶子在阳光里铜一片金一片；一根枝上，一只白尾鸟哀哀地频呼：“俏丽的小东西！俏丽的小东西！”迈克尔、乔治·伍兹、阿奇·克罗斯同卡什·威尔逊抬着肩上的重负朝树走来；雪鞋却朝人人微笑，仿佛这实在是一场喜事，只是他们不懂。只有他懂；他笑，是为了他心里那点秘密。
-
-### II / 二
-===Original===
-
-In a week or two Mrs. Rouminof’s name had dropped out of Ridge life almost as if she had never been part of it.
-At first people talked of her, of Paul, of Sophie, and of Michael. They gossiped of her looks and manner, of her strange air of serenity and content, although her life on the Ridge was, they surmised, a hard one, and different from the life she had come from. But her death caused no more disturbance than a stone thrown into quiet water, falling to the bottom, does. No one was surprised, when it was known Paul and Sophie had gone to live with Michael. Everyone expected Michael would try to look after them for a while, although they could not imagine where he was going to find room for them in his small house filled with books.
-It was natural enough that Michael should have taken charge of Sophie and Rouminof, and that he should have made all arrangements for Mrs. Rouminof’s funeral. If it had been left to Paul to bury his wife, people agreed, she would not have been buried at all; or, at least, not until the community insisted. And Michael would have done as much for any shiftless man. He was next-of-kin to all lonely and helpless men and women on the Ridge, Michael Brady.
-Every man, woman, or child on the Ridge knew Michael. His lean figure in shabby blue dungarees, faded shirt, and weathered felt hat, with no more than a few threads of its band left, was as familiar as any tree, shed, or dump on the fields. He walked with a slight stoop, a pipe in his mouth always, his head bent as though he were thinking hard; but there was no hard thought in his eyes, only meditativeness, and a faint smile if he were stopped and spoken to unexpectedly.
-“You’re a regular ’cyclopaedia, Michael,” the men said sometimes when he, had given information on a subject they were discussing.
-“Not me,” Michael would reply as often as not. “I just came across that in a book I was reading the other day.”
-Ridge folk were proud of Michael’s books, and strangers who saw his miscellaneous collection﻿—mostly of cheap editions, old school books, and shilling, sixpenny, and penny publications of literary masterpieces, poetry, and works on industrial and religious subjects﻿—did not wonder that it impressed Ridge folk, or that Michael’s knowledge of the world and affairs was what it was. He had tracts, leaflets, and small books on almost every subject under the sun.
-
-===Chinese===
-
-一两个星期后，鲁米诺夫太太的名字就从里奇的生活里退了出去，几乎像她从没做过其中的一部分。
-起初人们还谈论她，谈论保罗、苏菲和迈克尔。他们议论她的相貌举止，她那份奇特的安详与自足——虽说照他们揣想，她在里奇的日子过得苦，同她原先过的生活不一样。可她的死，不过像一块石头落进静水、沉到水底，没激起多大波纹。保罗和苏菲搬去同迈克尔一起住了，谁也不奇怪。人人都料到迈克尔会照应他们一阵子，虽说想不出他那间塞满书的小屋，哪里腾得出地方给他们。
-迈克尔照管苏菲和鲁米诺夫、一手操办鲁米诺夫太太的丧事，再自然不过。人们都说，这事若撒手给保罗，他老婆只怕根本入不了土；至少，也得等大伙儿逼着才成。而迈克尔替任何一个没算计的男人做这些，都是同样痛快。他，迈克尔·布雷迪，是里奇上所有孤苦无依的男女的最近亲属。
-里奇上的男人、女人、孩子，没有不认识迈克尔的。他那个瘦瘦的身影——褴褛的蓝粗布工装、褪色的衬衫、风吹雨打的毡帽，帽带只剩几缕线——同矿场上的任何一棵树、一间棚、一座废石堆一样熟。他走路微微佝偻，嘴里总叼着烟斗，头低着，像在苦苦思索；可他眼睛里没有苦思，只有沉思，路上被人突然叫住说话，还会浮起一丝浅笑。
-“你真是一部活百科全书，迈克尔，”有时他为他们正议论的题目讲了一通之后，汉子们这样说。
-“不是我，”十回有八回迈克尔这样答。“前几天读一本书，恰好撞见的。”
-里奇人以迈克尔的书自豪；外人见了他那套杂七杂八的收藏——多半是廉价版、旧课本，还有先令本、六便士本、一便士本的文学名著、诗歌和工业、宗教小册子——也就不奇怪它如何镇住了里奇人，不奇怪迈克尔对世界与时事的知识是怎么来的。太阳底下几乎每一门学问的小册子、传单、小书，他都有。
-
-===Original===
-
-Books were regarded as his weakness, and, remembering it, some of the men, when they had struck opal and left the town, occasionally sent a box of any old books they happened to come across to Michael, knowing that a printed page was a printed page to him in the long evenings when he lay on the sofa under his window. Michael himself had spent all the money he could, after satisfying the needs of his everyday life, on those tracts, pamphlets, and cheap books he hoarded in his hut on shelves made from wooden boxes and old fruit-cases.
-But there was nothing of the schoolmaster about him. He rarely gave information unless he was asked for it. The men appreciated that, although they were proud of his erudition and books. They knew dimly but surely that Michael used his books for, not against, themselves; and he was attached to books and learning, chiefly for what they could do for them, his mates. In all community discussions his opinion carried considerable weight. A matter was often talked over with more or less heat, differences of opinion thrashed out while Michael smoked and listened, weighing the arguments. He rarely spoke until his view was asked for. Then in a couple of minutes he would straighten out the subject of controversy, show what was to be said for and against a proposition, sum up, and give his conclusions, for or against it.
-Michael Brady, however, was much more the general utility man than encyclopaedia of Fallen Star Ridge. If a traveller﻿—swagman﻿—died on the road, it was Michael who saw he got a decent burial; Michael who was sent for if a man had his head smashed in a brawl, or a wife died unexpectedly. He was the court of final appeal in quarrels and disagreements between mates; and once when Martha M’Cready was away in Sydney, he had even brought a baby into the world. He was something of a dentist, too, honorary dentist to anyone on the Ridge who wanted a tooth pulled out; and the friend of any man, woman, or child in distress.
-And he did things so quietly, so much as a matter of course, that people did not notice what he did for them, or for the rest of the Ridge. They took it for granted he liked doing what he did; that he liked helping them.
-
-===Chinese===
-
-书被人当作他的癖好。记得这一条，有几个汉子发了欧珀财、离开镇子以后，碰巧撞见什么旧书，还会给迈克尔捎一箱来——他们知道，在他窗下沙发上捱过的长夜里，一页印出来的字就是一页印出来的字。迈克尔自己呢，除了日常生计，能省下的钱全花在这些小册子、小书上了——它们堆满他那间小屋，架上是用木箱和旧水果篓钉的。
-可他身上没有半点教书先生的气味。不到有人问，他很少主动给学问。汉子们敬重这一点，虽说他们为他的博学和藏书得意。他们隐隐约约、却又确确实实地知道：迈克尔的书是为他们用的，不是用来对付他们的；他爱书、爱学问，头一条是为这些——他的伙计们——能从中得到什么。公议大事时，他的话分量很重。一件事常被争得面红耳赤，双方把道理抖搂个够，迈克尔抽着烟听，掂着各方的论。不到他的看法被问起，他难得开口。一开口，几分钟里，他就把争端理直，把一个提案正反两面的道理摆清，归拢，给出结论，赞成或反对。
-迈克尔·布雷迪与其说是落星里奇的百科全书，不如说是杂役万事通。哪个流浪汉倒毙在路上，是迈克尔看着他得一场体面的安葬；谁在打斗里打破了头，谁家女人暴病死了，都是去请迈克尔。伙计之间吵了架、生了嫌隙，他是终审法庭；有一回玛莎·麦克里迪去了悉尼，他甚至接过生。他还算得上半个牙医——里奇上谁要拔牙，他义务出手；也是一切遭难的男女孩子的朋友。
-而这些他做得那样悄不作声、那样理所当然，以致人们反而留意不到他为他们、为整个里奇做了什么。大家想当然地以为他喜欢做这些，喜欢帮他们。
-
-===Original===
-
-It was his sympathy, the sense of his oneness with all their lives, and his shy, whimsical humour and innate refusal to be anything more than they were, despite his books and the wisdom with which they were quite willing to credit him, that gained for Michael the regard of the people of the Ridge, and made him the unconscious power he was in the community.
-Of about middle height, and sparely built, Michael was forty-five, or thereabouts, when Mrs. Rouminof died. He looked older, yet had the vigour and energy of a much younger man. Crowsfeet had gathered at the corners of his eyes, and there were the fines beneath them which all back-country men have from screwing their sight against the brilliant sunshine of the northwest. But the white of his eyes was as clear as the shell of a bird’s egg, the irises grey, flecked with hazel and green, luminous, and ringed with fine black lines. When he pushed back his hat, half a dozen lines from frowning against the glare were on his forehead too. His thin, black hair, streaked with grey, lay flat across and close to his head. He had a well-shaped nose and the sensitive nostrils of a thoroughbred, although Michael himself said he was no breed to speak of, but plain Australian﻿—and proud of it. His father was born in the country, and so was his mother. His father had been a teemster, and his mother a storekeeper’s daughter. Michael had wandered from one mining field to another in his young days. He had worked in Bendigo and Gippsland; later in Silver Town; and from the Barrier Ranges had migrated to Chalk Cliffs, and from the Cliffs to Fallen Star Ridge. He had been one of the first comers to the Ridge when opal was discovered there.
-The Rouminofs had been on Chalk Cliffs too, and had come to the Ridge in the early days of the rush. Paul had set up at the Cliffs as an opal buyer, it was said; but he knew very little about opal. Anybody could sell him a stone for twice as much as it was worth, and he could never get a price from other buyers for the stones he bought. He soon lost any money he possessed, and had drifted and swung with the careless life of the place. He had worked as a gouger for a while when the blocks were bought up. Then when the rush to the Ridge started, and most of the men tramped north to try their luck on the new fields, he went with them; and Mrs.
-
-===Chinese===
-
-是他的同情心，是他同所有人的日子连成一片的那份感觉，是他那羞怯而古怪的幽默，以及——尽管有那一屋子书、尽管他们乐于归给他的那些智慧——他天生不肯高出他们一头的脾气，为迈克尔赢得了里奇人的敬重，使他成为共同体里那股他自己都不自知的势力。
-迈克尔中等个头，身材精瘦。鲁米诺夫太太去世时，他四十五岁上下。看着显老，可浑身是比他年轻得多的人才有的劲头与活力。眼角攒起了鱼尾纹，眼睛底下也有细纹——内地汉子顶着西北晃眼的烈日眯出来的，谁都有。可他眼白清亮得像鸟蛋壳，虹膜灰色，缀着榛色和绿的碎点，莹莹有光，描着一圈细细的黑线。他把帽子往后一推，额头上也是六道对着强光皱出来的纹。他又黑又薄的头发，夹着灰色，伏伏贴贴覆在头上。他鼻子生得端正，鼻孔像纯血良驹的那样灵敏——虽说迈克尔自己说，他谈不上什么血统，是地道的澳大利亚人——而且以此为荣。他父亲生在这块土地上，母亲也是。父亲赶过畜力大车，母亲是铺子老板的女儿。年轻时，迈克尔从一个矿场漂到另一个矿场。他在本迪戈（Bendigo）和吉普斯兰（Gippsland）干过；后来在银镇（Silver Town）；再从屏障岭（Barrier Ranges）迁到白垩崖（Chalk Cliffs），又从白垩崖到了落星里奇。里奇发现欧珀时，他是最早来的一批人。
-鲁米诺夫一家也在白垩崖待过，赶着抢地潮的早期来到里奇。据说保罗在白垩崖干过欧珀收购；可他对欧珀懂得极少。随便什么人都能把一块石头按双倍价钱卖给他，而他买下的石头，从来卖不出价。不多久他把钱折腾光了，便随着那地方散漫的日子漂着荡着。矿段被人收购那阵，他当过一阵掘矿人。后来里奇抢地潮起，多数汉子徒步北上，去新矿场碰运气，他也跟着去了；鲁米诺夫太太同苏菲随后一点，搭埃德·文特里的牛车上来——那趟埃德正给抢地场运货。
-
-===Original===
-
-Rouminof and Sophie followed a little later on Ed Ventry’s bullock wagon, when Ed was taking stores to the rush.
-Mrs. Rouminof had lived in a hut at the Old Town even after the township was moved to the eastern slope of the Ridge. She had learnt a good deal about opal on the Cliffs, and soon after she came to the Ridge set up a cutting-wheel, and started cutting and polishing stones. Several of the men brought her their stones, and after a while she was so good at her work that she often added a couple of pounds to the value of a stone. She kept a few goats too, to assure a means of livelihood when there was no opal about, and she sold goats’ milk and butter in the township. She had never depended on Rouminof to earn a living, which was just as well, Fallen Star folk agreed, since, as long as they had known him, he had never done so. For a long time he had drifted between the mines and Newton’s, cadging drinks or borrowing money from anybody who would lend to him. Sometimes he did odd jobs at Newton’s or the mail stables for the price of a few drinks; but no man who knew him would take up a claim, or try working a mine with him.
-His first mate on the Ridge had been Pony-Fence Inglewood. They sank a hole on a likely spot behind the Old Town; but Paul soon got tired of it. When they had not seen anything but bony potch for a while, Paul made up his mind there was nothing in the place. Pony-Fence rather liked it. He was for working a little longer, but to oblige his mate he agreed to sink again. Soon after they had started, Paul began to appear at the dump when the morning was half through, or not at all. Or, as often as not, when he did decide to sling a pick, or dig a bit, he groaned so about the pains in his back or his head that as often as not Pony-Fence told him to go home and get the missus to give him something for it.
-The mildest man on the fields, Pony-Fence Inglewood did not discover for some time what the boys said was correct. There was nothing the matter with Rum-Enough but a dislike of shifting mullock if he could get anyone to shift it for him. When he did discover he was doing the work of the firm, Pony-Fence and Paul had it out with each other, and parted company. Pony-Fence took a new mate, Bully Bryant, a youngster from Budda, who was anxious to put any amount of elbow grease into his search for a fortune, and Paul drifted.
-
-===Chinese===
-
-鲁米诺夫太太一直住在老镇的小屋里，直到镇子迁到里奇东坡之后。她在白垩崖学了不少欧珀的门道；来里奇不久就装起一台切割轮，干起切割抛光的营生。有几个汉子把石头拿到她那儿，过了一阵，她手艺好得常常能给一块石头添上两三镑的身价。她还养了几只山羊，算欧珀断顿时的活路；她把羊奶和黄油卖到镇上。她从没指望靠鲁米诺夫糊口——这也好，落星人一致说——因为自打认识他，他就没有糊过口。很长一段时间里，他在矿上和牛顿家之间漂，讨酒喝，或是向肯借的人借钱。有时他在牛顿家或邮车马棚打点零工，换几杯酒钱；可认识他的男人，谁也不肯同他合矿、合伙开矿。
-他在里奇的头一个伙计是马栏·英格尔伍德。两人在老镇后面一处有指望的地皮打了口井；保罗很快腻了。一阵子只见到瘦骨嶙峋的母岩之后，保罗认定那地方什么也没有。马栏倒有点喜欢那儿。他主张再干一阵，可为了迁就伙计，同意换个地方再打。新井开工没多久，保罗便开始赶在上午过半才到废石堆，或者干脆不来。再不然，等他真决定抡两下镐、挖两锹，又哼哼唧唧叫唤背上疼、头疼，叫得马栏多半劝他：回家去，叫老婆给弄点什么吃吃。
-马栏·英格尔伍德是矿场上脾气最好的人，好一阵子才发现小伙子们说的是实情：“够醉”除了不想搬废渣——只要能找到人替他搬——身上什么毛病也没有。等他发觉这买卖的活全是他一个人在干，马栏同保罗摊开了算账，散了伙。马栏另找了个伙计——布利·布莱恩特，布达来的小伙子，正愁着一身力气没处使；保罗又漂下去了。
-
-===Original===
-
-He had several mates afterwards, newcomers to the fields, who wanted someone to work with them, but they were all of the same opinion about him.
-“Tell Rum-Enough there’s a bit of colour about, and he’ll work like a chow,” they said; “but if y’ don’t see anything for a day or two, he goes as flat as the day before yesterday.”
-If he had been working, and happened on a knobby, or a bit of black potch with a light or two in it, Paul was like a child, crazy with happiness. He could talk of nothing else. He thought of nothing else. He slung his pick and shovelled dirt as long as you would let him, with a devouring impatience, in a frenzy of eagerness. The smallest piece of stone with no more than sun-flash was sufficient to put him in a state of frantic excitement.
-Strangers to the Ridge sometimes wanted to know whether Rouminof had ever had a touch of the sun. But Ridge folk knew he was not mad. He had the opal fever all right, they said, but he was not mad.
-When Jun Johnson blew along at the end of one summer and could not get anyone to work with him, he took Paul on. The two chummed up and started to sink a hole together, and the men made bets as to the chance of their ever getting ten or a dozen feet below ground; but before long they were astounded to see the old saw of setting a thief to catch a thief working true in this instance. If anybody was loafing on the new claim, it was not Rouminof. He did every bit of his share of the first day’s hard pick work and shovelling. If anybody was slacking, it was Jun rather than Paul. Jun kept his mate’s nose to the grindstone, and worked more successfully with him than anyone else had ever done. He knew it, too, and was proud of his achievement. Joking over it at Newton’s in the evening, he would say:
-“Great mate I’ve got now! Work? Never saw a chow work like him! Work his fingers to the bone, he would, if I’d let him. It’s a great life, a gouger’s, if only you’ve got the right sort of mate!”
-Ordinarily, of course, mates shared their finds. There was no question of what partners would get out of the luck of one or the other. But Jun﻿—he had his own little way of doing business, everybody knew. He had been on the Ridge before. He and his mate did not have any sensational luck, but they had saved up two or three packets of opal and taken them down to Sydney to sell.
-
-===Chinese===
-
-后来他又有过几个伙计，都是初上矿场、想找个人搭伙的；可对他的看法，个个一样。
-“跟‘够醉’（Rum-Enough）说哪儿见了矿彩，他能干得像头牲口，”他们说；“可一两天不见东西，他就蔫了，蔫得像前天的汽水。”
-干着活的时候，若真撞上一块结核，或一块闪着一星半点光的黑母岩，保罗就像个孩子，欢喜得发疯。别的什么都不谈了。别的什么都不想了。你由着他，他能抡一辈子镐、铲一辈子土，带着一股吞人的急切，一阵热狂。最小的一块石头，哪怕只闪一星日光，也够把他烧得狂喜乱颤。
-初到里奇的人有时要问，鲁米诺夫是不是中过暑。可里奇人知道他不疯。他是染了欧珀热，不假，他们说得准，可他不疯。
-某年夏末，琼·约翰逊一路刮了过来，找不着人合伙，便收下了保罗。两人好成一团，合伙打井；汉子们打赌，说他们一辈子也别想钻到地下十来英尺。可没过多久，大家便惊奇地看到，以贼捉贼那句老话，在这一桩上应了验。要说新矿地上有谁偷懒，那绝不是鲁米诺夫。头一天抡大镐、铲土的重活，他一分不落全干了他的份。要说有谁磨洋工，那是琼，不是保罗。琼把伙计的鼻子按在磨盘上，同他合伙干出的成效，比谁都大。他自己也知道，还引以为豪。晚上在牛顿家，他拿这事打趣：
-“我现在这个伙计，棒吧！干活？没见过牲口像他这样干的！我要由着他，他能把手指头干到骨头！挖矿人的日子多美，就看你找没找对伙计！”
-照例，伙计自然均分所得。谁的运气，两人各得一半，这从没有二话。可琼——他做买卖有他自个儿的一套，人人知道。他先前就在里奇待过。他同伙计没发过什么轰动的大财，可攒下了两三包欧珀，带下悉尼去卖。
-
-===Original===
-
-Old Bill Olsen was his mate then, and, although Bill had said nothing of the business, the men guessed there had been something shady about it. Jun had his own story of what happened. He said the old chap had “got on his ear” in Sydney, and that “a couple of spielers had rooked him of his stones.” But Bill no longer noticed Jun if they passed each other on the same track on the Ridge, and Jun pretended to be sore about it.
-“It’s dirt,” he said, “the old boy treating me as if I had anything to do with his bad luck losin’ those stones!”
-“Why don’t you speak to him about it?” somebody asked.
-“Oh, we had it out in Sydney,” Jun replied, “and it’s no good raking the whole thing up again. Begones is bygones﻿—that’s my motto. But if any man wants to have a grudge against me, well, let him. It’s a free country. That’s all I’ve got to say. Besides, the poor old cuss isn’t all there, perhaps.”
-“Don’t you fret,” Michael had said, “he’s all right. He’s got as much there as you or me, or any of us for that matter.”
-“Oh well, you know, Michael,” Jun declared. He was not going to quarrel with Michael Brady. “What you say goes, anyhow!”
-That was how Jun established himself anywhere. He had an easy, plausible, good-natured way. All the men laughed and drank with him and gave him grudging admiration, notwithstanding the threads and shreds of resentments and distrusts which old stories of his dealings, even with mates, had put in their minds. None of those stories had been proved against him, his friends said, Charley Heathfield among them. That was a fact. But there were too many of them to be good for any man’s soul, Ridge men, who took Jun with a grain of salt, thought﻿—Michael Brady, George Woods, Archie Cross, and Watty Frost among them; but Charley Heathfield, Michael’s mate, had struck up a friendship with Jun since his return to the Ridge.
-George Woods and the Crosses said it was a case of birds of a feather, but they did not say that to Michael. They knew Michael had the sort of affection for Charley that a man has for a dog he has saved from drowning.
-Charley Heathfield had been down on his luck when he went to the Ridge, his wife and a small boy with him; and the rush which he had expected to bring him a couple of hundred pounds’ worth of opal at least, if it did not make his fortune, had left him worse off than it found him﻿—a piece of debris in its wake.
-
-===Chinese===
-
-那时他的伙计是老比尔·奥尔森。比尔对这桩买卖一个字没说，可汉子们猜，这里头有名堂。琼自己倒有一套说法。他说老家伙在悉尼“上了火”，叫“两个赌棍骗子把石头骗了个精光”。可比尔在里奇同他狭路相逢，连正眼也不瞧他了，琼还装出一副委屈相。
-“太埋汰人了，”他说，“老家伙丢了石头走了霉运，倒拿我当同谋看！”
-“那你怎么不找他说说？”有人问。
-“哦，在悉尼就摊开过了，”琼答，“再翻旧账没意思。过去的就过去——这是我的座右铭。谁要对我记仇，记去好了。这是个自由的国家。我就说这些。再说了，那可怜的老家伙，兴许脑子本来就不全乎。”
-“你少操心，”迈克尔说过，“他好得很。他脑子里有的，不比你、比我、比咱们谁都少。”
-“哦，呃，你知道，迈克尔，”琼赶紧声明。他可不想同迈克尔·布雷迪吵架。“反正你怎么说怎么是！”
-琼就是这么在哪儿都站住脚的。他有一副随和、圆滑、和气的做派。汉子人人都同他笑、同他喝，对他也存几分勉强的欣赏——尽管他那些老故事，连对伙计的算计，也在人们心里挂上了一缕一缕的怨与疑。那些故事没一桩在他身上坐实过，他的朋友们说——查利·希思菲尔德也在内。这是实情。可这样的故事太多了，对谁的灵魂都没好处，里奇人是这么看的——他们对琼总要打个折扣——迈克尔·布雷迪、乔治·伍兹、阿奇·克罗斯、瓦蒂·弗罗斯特都在内；而查利·希思菲尔德——迈克尔的伙计——回里奇以后，倒同琼结起了交情。
-乔治·伍兹和克罗斯家兄弟说，这是一桩物以类聚；这话可没当着迈克尔说。他们知道，迈克尔待查利的那份情，就像人待一条自己从水里救起来的狗。
-
-===Original===
-
-He and Rouminof had put down a shaft together, and as neither of them, after the first few weeks, did any more work than they could help, and were drunk or quarrelling half of their time, nothing came of their efforts.
-Charley, when his wife died, was ill himself, and living in a hut a few yards from Michael’s. She had been a waitress in a city restaurant, and he had married her, he said, because she could carry ten dishes of hot soup on one arm and four trays on the other. A tall, stolid, pale-faced woman, she had hated the back-country and her husband’s sense of humour, and had fretted herself to death rather than endure them. Charley had no particular opinion of himself or of her. He called his youngster Potch﻿—“a little bit of Potch,” he said, because the kid would never be anything better than poor opal at the best of times.
-Michael had nursed Charley while he was ill during that winter, and had taken him in hand when he was well enough to get about again. Charley was supposed to have weak lungs; but better food, steady habits, and the fine, dry air of a mild summer set him up wonderfully. Snowshoes had worked with Michael for a long time; he said that he was getting too old for the everyday toil of the mine, though, when Michael talked of taking on Charley to work with them. It would suit him all right if Michael found another mate. Michael and Charley Heathfield had worked together ever since, and Snowshoes had made his living as far as anybody knew by noodling on the dumps.
-But Charley and Michael had not come on a glimmer of opal worth speaking of for nearly twelve months. They were hanging on to their claim, hoping each day they would strike something good. There is a superstition among the miners that luck often changes when it seems at its worst. Both Charley and Michael had storekeeper’s accounts as long as their arms, and the men knew if their luck did not change soon, one or the other of them would have to go over to Warria, or to one of the other stations, and earn enough money there to keep the other going on the claim.
-They had no doubt it would be Michael who would have to go. Charley was not fond of work, and would be able to loaf away his time very pleasantly on the mine, making only a pretence of doing anything, until Michael returned. They wondered why Michael did not go and get a move into his affairs at once.
-
-===Chinese===
-
-查利·希思菲尔德到里奇来的时候正背时，带着老婆和一个很小的男孩；他指望这趟抢地潮就算不叫他发财，也总该给他带来至少两三百镑的欧珀，结果却把他撂得更惨——成了那股潮水退去时留下的一片碎屑。
-他同鲁米诺夫合伙下过一口井；可两三个星期之后，能不动手的谁也不动手，一半时间不是醉着就是吵着，自然一无所成。
-查利的老婆死时，他自己也病着，住在离迈克尔家几码远的一间小屋里。她生前是城里饭馆的女侍；查利说，他娶她，是因为她一条胳膊能端十碗热汤，另一只手还能托四个盘子。她是个高挑、木然、脸色苍白的女人，恨透了内地，也恨透了丈夫的幽默感，宁可把自己愁死，也不肯再忍。查利对自己、对她，都没有什么特别的看法。他管他的小家伙叫波奇——“一小块母岩”，他说，因为这孩子就是运气再好，也强不过一块劣等欧珀。
-查利那年冬天病着，是迈克尔看护的；他好利索能走动了，又是迈克尔把他收留下手的。查利的肺本算弱；可饭食好些、起居稳些，再加上一个温和夏天干燥的好空气，把他将养得焕然一新。雪鞋同迈克尔伙作了很久；迈克尔说想收查利一起干时，他说矿上日复一日的苦力自己上年纪干不动了。迈克尔另找伙计，他正好乐意。迈克尔同查利·希思菲尔德从此伙作至今；至于雪鞋，据人所知，就靠在废石堆上捡矿过活。
-可查利同迈克尔快十二个月没撞见一星值得一提的欧珀了。他们咬着矿地不放，指望哪天撞上好东西。矿工中间有个迷信：运气最坏的时候，常常就要转了。查利同迈克尔在铺子里的赊账都长得拖了地；汉子们知道，时运再不转，两人中总有一个得去沃里亚或别的牧站做工，挣了钱，回来养着另一个守矿地。
-谁都明白，去的只能是迈克尔。查利不爱干活，正好赖在矿上，装模作样地比划两下，逍遥自在，等迈克尔回来。他们纳闷，迈克尔怎么还不赶紧去、把这事办起来。
-
-===Original===
-
-Paul and Sophie might have something to do with his putting off going, they told each other; Michael was anxious how Paul and his luck would fare when it was a question of squaring up with Jun, and as to how the squaring up, when it came, would affect Sophie.
-Some of them had been concerning themselves on Paul’s account also. They did not like a good deal they had seen of the way Jun was using Paul, and they had resolved to see he got fair play when it was time for a settlement of his and Jun’s account. George Woods, Watty Frost, and Bill Grant went along to talk the matter over with Michael one evening, and found him fixing a shed at the back of the hut which he and Potch had put up for Sophie and her father, a few yards from Charley Heathfield’s, and in line with Michael’s own hut at the old Flash-in-the-Pan rush.
-“Paul says he’s going away if he gets a good thing out of his and Jun’s find,” George Woods said.
-“It’ll be a good thing﻿—if he gets a fair deal,” Michael replied.
-“He’ll get that﻿—if we can fix it,” Watty Frost said.
-“Yes,” Michael agreed.
-“Can’t think why you’re taking so much trouble with this place if Paul and Sophie are going away soon, Michael,” George Woods remarked at the end of their talk.
-“They’re not gone yet,” Michael said, and went on fastening a sapling across the brushwood he had laid over the roof of the shed.
-The men laughed. They knew Paul well enough to realise that there was no betting on what he would or would not do. They understood Michael did not approve of his plans for Sophie. Nobody did. But what was to be done? If Paul had the money and got the notion into his head that it would be a good thing to go away, Sophie and he would probably go away. But the money would not last, people thought; then Sophie and her father would come back to the Ridge again, or Michael would go to look for them. Being set adrift on the world with no one to look after her would be hard on Sophie, it was agreed, but nobody saw how Rouminof was to be prevented from taking her away if he wanted to.
-
-===Chinese===
-
-他们彼此说，保罗和苏菲多半就是他拖着不走的原因；他们又想，一到同琼清账的时候，保罗同他的运气会怎样，清账又会对苏菲有什么影响，迈克尔心里悬着。
-也有几个人为保罗操着心。琼使唤保罗的许多做派，他们看不入眼，决心到时候盯着一笔账清得公道。一天傍晚，乔治·伍兹、瓦蒂·弗罗斯特同比尔·格兰特过去同迈克尔商量这事，见他正在小屋后头修一间披屋——他和波奇搭的，给苏菲和她父亲住，离查利·希思菲尔德家几码远，同迈克尔自己那间排在一线，都在“昙花一现”老抢地场上。
-“保罗说，他同琼这份财要是分得好，他就要走了。”乔治·伍兹说。
-“分得好的话——是笔好财。”迈克尔答。
-“他分得到——只要咱们安排得成。”瓦蒂·弗罗斯特说。
-“嗯。”迈克尔应道。
-“保罗和苏菲要是快走了，你何必还这么张罗这地方，真想不通，迈克尔。”话谈到末了，乔治·伍兹说。
-“他们还没走呢。”迈克尔说，接着把一根小树干绑上披屋顶铺的枝条。
-汉子们笑了。他们太了解保罗，知道他做不做一件事，谁也赌不来。他们也明白，迈克尔不赞成他对苏菲的打算。谁都不赞成。可又有什么办法？保罗一旦有了钱，脑子里又认定走为上策，那他和苏菲多半就走了。钱撑不了多久，人们想；到时苏菲同她父亲还得回里奇来，要不就是迈克尔去寻他们。叫苏菲没个照应地漂流世上，苦了孩子，这大伙儿都认；可鲁米诺夫真要带她走，谁也看不出怎么拦得住。
-
-### III / 三
-===Original===
-
-The unwritten law of the Ridge was that mates pooled all the opal they found and shared equally, so that all Jun held was Rouminof’s, and all that he held was Jun’s. Ordinarily one man kept the lot, and as Jun was the better dealer and master spirit, it was natural enough he should hold the stones, or, at any rate, the best of them. But Rouminof was like a child with opal. He wanted some of the stones to handle, polish up a bit, and show round. Jun humoured him a good deal. He gave Paul a packet of the stuff they had won to carry round himself. He was better tempered and more easygoing with Rouminof, the men admitted, than most of them would have been; but they could not believe Jun was going to deal squarely by him.
-Jun and his mate seemed on the best of terms. Paul followed him about like a dog, referring to him, quoting him, and taking his word for everything. And Jun was openly genial with Paul, and talked of the times they were going to have when they went down to Sydney together to sell their opal.
-Paul was never tired of showing his stones, and almost every night at Newton’s he spread them out on a table, looked them over, and held them up to admiration. It was good stuff, but the men who had seen Jun’s package knew that he had kept the best stones.
-For a couple of weeks after they had come on their nest of knobbies, Jun and Paul had gouged and shovelled dirt enthusiastically; but the wisp fires, mysteriously and suddenly as they had come, had died out of the stone they moved. Paul searched frantically. He and Jun worked like bullocks; but the luck which had flashed on them was withdrawn. Although they broke new tunnels, went through tons of opal dirt with their hands, and tracked every trace of black potch through a reef of cement stone in the mine, not a spark of blue or green light had they seen for over a week. That was the way of black opal, everybody knew, and knew, too, that the men who had been on a good patch of fired stone would not work on a claim, shovelling dirt, long after it disappeared. They would be off down to Sydney, if no buyer was due to visit the fields, eager to make the most of the good time their luck and the opal would bring them. “Opal only brings you bad luck when you don’t get enough of it,” Ridge folk say.
-
-===Chinese===
-
-里奇的不成文法：伙计合伙，所得的欧珀归公，均分；所以琼手里的全是鲁米诺夫的，鲁米诺夫手里的也全是琼的。照例由一个人保管全部；琼是更好的生意人，又是主心骨，由他保管石头——至少保管最好的那几块——顺理成章。可鲁米诺夫拿着欧珀就像个孩子。他想留几块在手里盘一盘、擦一擦，拿给人看。琼将就他。他给了保罗一小包两人挖到的东西，让他自己揣着走。汉子们都承认，琼待鲁米诺夫的脾气和耐性，比他们多半人强；可谁也不信琼到头来会公平待他。
-琼同他的伙计亲热得没话说。保罗像条狗似的眼着他转，事事引他的话，拿他的话当圣旨。琼对保罗也公开地和和气气，大讲两人一同下悉尼卖欧珀时将要过的好日子。
-保罗炫耀他的石头，从不厌倦；几乎每晚在牛顿家，他都把石头摊上一张桌，翻检一遍，举起来给人赞叹。都是好货；可见过琼那一包的人都知道，最好的石头他留下了。
-撞上那窝结核之后的两个星期，琼和保罗起劲地又掘又铲；可那一星星火彩，来得神秘、来得突然，如今又从他们翻动的石头里熄了。保罗发疯似的找。他同琼干得像两头牛；可照到他们身上的运气又收走了。新巷道也打了，成吨的矿土用手筛过，矿里胶结岩的每一线黑母岩也追了，可一个多星期，再没见一星蓝光、绿光。黑欧珀就是这个脾性，谁都知道；大家还知道，撞过一片旺火石的汉子，等火一熄，不会赖在矿地上铲土太久。收购商若不来矿场，他们就下悉尼去，趁运气和欧珀带来的好时辰尽情快活。“欧珀只在你弄不够它的时候，才带给你坏运气。”里奇人说。
-
-===Original===
-
-George and Watty had a notion Jun would not stick to the claim much longer, when they arranged the night at Newton’s to settle his and Paul’s account with each other. Michael, the Crosses, Cash Wilson, Pony-Fence Inglewood, Bill Grant, Bully Bryant, old Bill Olsen, and most of the staunch Ridge men were in the bar, Charley Heathfield drinking with Jun, when George Woods strolled over to the table where Rouminof was showing Sam Nancarrow his stones. Sam was blacksmith, undertaker, and electoral registrar in Fallen Star, and occasionally did odd butchering jobs when there was no butcher in the township. He had the reputation, too, of being one of the best judges of black opal on the fields.
-Paul was holding up a good-looking knobby so that red, green, and gold lights glittered through its shining potch as he moved it.
-“That’s a nice bit of stone you’ve got, Rummy!” George exclaimed.
-Paul agreed. “But you should see her by candle light, George!” he said eagerly.
-He held up the stone again so that it caught the light of a lamp hanging over the bar where Peter Newton was standing. The eyes of two or three of the men followed the stone as Paul moved it, and its internal fires broke in showers of sparks.
-“Look, look!” Paul cried, “now she’s showin’!”
-“How much have you got on her?” Sam Nancarrow asked.
-“Jun thinks she’ll bring £50 or £60 at least.”
-Sam’s and George Woods’ eyes met: £50 was a liberal estimate of the stone’s value. If Paul got £10 or £15 for it he would be doing well, they knew.
-“They’re nice stones, aren’t they?” Paul demanded, sorting over the opals he had spread out on the table. He held up a piece of green potch with a sun-flash through it.
-“My oath!” George Woods exclaimed.
-“But where’s the big beaut?” Archie Cross asked, looking over the stones with George.
-“Oh, Jun’s got her,” Paul replied. “Jun!” he called, “the boys want to see the big stone.”
-“Right!” Jun swung across to the table. Several of the men by the bar followed him. “She’s all right,” he said.
-He sat down, pulled a shabby leather wallet from his pocket, opened it, and took out a roll of dirty flannel; he undid the flannel carefully, and spread the stones on the table. There were several pieces of opal in the packet. The men, who had seen them before separately, uttered soft oaths of admiration and surprise when they saw all the opals together.
-
-===Chinese===
-
-乔治同瓦蒂料着，琼在矿地上也待不了多久了；他们便安排了牛顿家的这个晚上，来清琼同保罗彼此的账。迈克尔、克罗斯家兄弟、卡什·威尔逊、马栏·英格尔伍德、比尔·格兰特、布利·布莱恩特、老比尔·奥尔森，还有多数忠实的里奇汉子都在酒吧间；查利·希思菲尔德正同琼对饮。这时乔治·伍兹踱到桌边——鲁米诺夫正在那儿把石头拿给萨姆·南卡罗看。萨姆在落星兼着铁匠、殡葬人、选民登记官，镇上没有屠夫的时候，偶尔还客串宰牲。他还有一手名气：矿场上鉴定黑欧珀最好的行家之一。
-保罗正举起一块好看的结核，一转动，红、绿、金的光透过亮莹莹的母岩闪出来。
-“这块石头不赖呀，‘酒鬼’！”乔治夸道。
-保罗同意。“可你该在烛光里瞧瞧她，乔治！”他急切地说。
-他又举起石头，去接吧台上空挂着的一盏灯的光——彼得·牛顿正站在吧台里。保罗转动石头，两三条汉子的眼睛跟着它，它体内的火彩迸成一蓬蓬火星。
-“看，看！”保罗喊，“她亮起来了！”
-“你们给她开的价多少？”萨姆·南卡罗问。
-“琼估她少说能卖五六十镑。”
-萨姆同乔治·伍兹对了一下眼色：五六十镑，这估价慷慨得很。真卖到十一二镑，保罗就算走运，他们心里有数。
-“都是好石头，是不是？”保罗逼着人答，翻拣着摊在桌上的欧珀。他举起一块绿母岩，中间一道日光般的闪。
-“没的说！”乔治·伍兹叹道。
-“可那块大的美人儿呢？”阿奇·克罗斯同乔治一起看着石头，问。
-“哦，在琼手里，”保罗答。“琼！”他喊，“小伙子们想看看那块大石头。”
-“就来！”琼一转身到了桌边。吧台边几条汉子跟了过来。“她好着呢，”他说。
-他坐下，从口袋里抽出一只破旧的皮夹，打开，取出一卷脏法兰绒；小心解开，把石头摊在桌上。包里是好几块欧珀。先前零散见过的汉子们，见了聚齐的这些欧珀，都低低地发出赞叹与惊奇的咒骂。
-
-===Original===
-
-Two knobbies were as big as almonds, and looked like black almonds, fossilised, with red fire glinting through their green and gold; a large flat stone had stars of red, green, amethyst, blue and gold shifting over and melting into each other; and several smaller stones, all good stuff, showed smouldering fire in depths of green and blue and gold-lit darkness.
-Jun held the biggest of the opals at arm’s length from the light of the hanging lamp. The men followed his movement, the light washing their faces as it did the stone.
-“There she goes!” Paul breathed.
-“What have you got on her?”
-“A hundred pounds, or thereabouts.”
-“You’ll get it easy!”
-Jun put the stone down. He took up another, a smaller piece of opal, of even finer quality. The stars were strewn over and over each other in its limpid black pool.
-“Nice pattern,” he said.
-“Yes,” Watty Frost murmured.
-“She’s not as big as the other﻿ ﻿… but better pattern,” Archie Cross said.
-“Reckon you’ll get £100 for her too, Jun?”
-“Yup!” Jun put down the stone.
-Then he held up each stone in turn, and the men gave it the same level, appraising glance. There was no envy in their admiration. In every man’s eyes was the same worshipful appreciation of black opal.
-Jun was drunk with his luck. His luck, as much as Newton’s beer, was in his head this night. He had shown his stones before, but never like this, the strength of his luck.
-“How much do you think there is in your packet, Jun?” Archie Cross asked.
-Jun stretched his legs under the table.
-“A thou’ if there’s a penny.”
-Archie whistled.
-“And how much do you reckon there is in Rum-Enough’s?” George Woods put the question.
-“Four or five hundred,” Jun said; “but we’re evens, of course.”
-He leaned across the table and winked at George.
-“Oh, I say,” Archie protested, “what’s the game?”
-They knew Jun wanted them to believe he was joking, humouring Paul. But that was not what they had arranged this party for.
-“Why not let Rum-Enough mind a few of the good stones, Jun?”
-“What?”
-Jun started and stared about him. It was so unusual for one man to suggest to another what he ought to do, or that there was anything like bad faith in his dealings with his mates, that his blood rose.
-“Why not let Rum-Enough mind a few of the good stones?” George repeated, mildly eyeing him over the bowl of his pipe.
-“Yes,” Watty butted in, “Rummy ought to hold a few of the good stones, Jun.
-
-===Chinese===
-
-两块结核有杏仁大，看着像黑杏仁、化石的杏仁，红火从绿与金里迸出来；一块大的扁石上，红、绿、紫水晶、蓝、金的星芒移动着、彼此交融；还有几块小的，也都是好货，绿与蓝的深处、金光照亮的幽暗里，闷着一层火。
-琼把最大那块举到离吊灯一臂远的地方。汉子们的眼睛跟着他的手，光在石头上流，也在他们脸上流。
-“瞧她亮了！”保罗屏着气说。
-“给她开的价多少？”
-“一百镑上下。”
-“准卖得到！”
-琼放下石头，又拿起另一块小些的，成色还更细。星星在那汪清亮的黑池里层层叠叠洒了一片。
-“好花纹。”他说。
-“是。”瓦蒂·弗罗斯特喃喃道。
-“块头不及那块……花纹更好。”阿奇·克罗斯说。
-“这块你也看一百镑，琼？”
-“嗯！”琼放下石头。
-随后他把每块石头依次举起，汉子们给每一块同样平正的、行家的一瞥。他们的赞叹里没有妒意。每双眼睛里，是对黑欧珀同一种膜拜的赏爱。
-琼叫他的运气灌醉了。这一晚，灌上他头的，与其说是牛顿家的啤酒，不如说是他的运气。石头他先前也给人看过，可从没这样看过——他那运气的分量。
-“你那一包里，你估有多少，琼？”阿奇·克罗斯问。
-琼在桌下伸直了腿。
-“少说一千镑。”
-阿奇吹了声口哨。
-“那‘够醉’那包里，你估多少？”乔治·伍兹把问题递过去。
-“四五百，”琼说；“不过咱们自然是均账。”
-他隔着桌子探过身，朝乔治眨了眨眼。
-“哦，我说，”阿奇抗议，“这是玩的哪一出？”
-他们知道，琼是要他们相信他在说笑，在哄保罗。可他们张罗这一场，为的不是这个。
-“干吗不让‘够醉’保管几块好石头呢，琼？”
-“什么？”
-琼一惊，四下瞪。一个人向另一个人指点他该怎么办、或暗示他待伙计有什么不地道，这在矿场上太反常了，他的血涌了上来。
-“干吗不让‘够醉’保管几块好石头？”乔治又说一遍，隔着烟斗锅温和地望着他。
-“是呀，”瓦蒂插进来，“‘酒鬼’也该拿几块好的，琼。
-
-===Original===
-
-Y’ see, you might be run into by rats﻿ ﻿… or get knocked out﻿—and have them shook off you, like Oily did down in Sydney﻿—and it’d be hard on Rummy, that﻿—”
-“When I want your advice about how me and my mate’s going to work things, I’ll ask you,” Jun snarled.
-“We don’t mind giving it before we’re asked, Jun,” Watty explained amiably.
-Archie Cross leaned across the table. “How about giving Paul a couple of those bits of decent pattern﻿—if you stick to the big stone?” he said.
-“What’s the game?” Jun demanded, sitting up angrily. His hand went over his stones.
-“Wait on, Jun!” Michael said. “We’re not thieves here. You don’t have to grab y’r stones.”
-Jun looked about him. He saw that men of the Ridge, in the bar, were all standing round the table. Only Peter Newton was left beside the bar, although Charley Heathfield, on the outer edge of the crowd, regarded him with a smile of faint sympathy and cynicism. Paul leaned over the table before him, and looked from Jun to the men who had fallen in round the table, a dazed expression broadening on his face.
-“What the hell’s the matter?” Jun cried, starting to his feet. “What are you chaps after? Can’t I manage me own affairs and me mate’s?”
-The crowd moved a little, closer to him. There was no chance of making a break for it.
-George Woods laughed.
-“Course you can’t, Jun!” he said. “Not on the Ridge, you can’t manage your affairs and your mate’s﻿ ﻿… your way﻿ ﻿… Not without a little helpful advice from the rest of us.﻿ ﻿… Sit down!”
-Jun glanced about him again; then, realising the intention on every face, and something of the purpose at the back of it, he sat down again.
-“Well, I’m jiggered!” he exclaimed. “I see﻿—you believe old Olsen’s story. That’s about the strength of it. Never thought﻿ ﻿… a kid, or a chicken, ’d believe that bloody yarn. Well, what’s the advice﻿ ﻿… boys? Let’s have it, and be done with it!”
-“We’ll let bygones be bygones, Jun. We won’t say anything about﻿ ﻿… why,” George remarked. “But the boys and I was just thinking it might be as well if you and Rum-Enough sort of shared up the goods now, and then﻿ ﻿… if he doesn’t want to go to Sydney same time as you, Jun, he can deal his goods here, or when he does go.”
-No one knew better than Jun the insult which all this seemingly good-natured talking covered.
-
-===Chinese===
-
-你想，你兴许叫矿耗子撞上……或者叫人打闷棍——石头被人摸走，像奥利（Oily）在悉尼那回——那‘酒鬼’就苦了，那一来——”
-“我和我伙计的事怎么办，用得着等你们指点？”琼咆哮。
-“不等问，我们也乐意说，琼。”瓦蒂和和气气地解释。
-阿奇·克罗斯隔着桌子探过来。“那就给保罗两三块像样花纹的——大石头你留着？”他说。
-“到底玩的哪一出？”琼质问，怒冲冲坐直了。他的手罩上他的石头。
-“别急，琼！”迈克尔说。“这儿没贼。用不着捂你的石头。”
-琼环顾四周。他看见酒吧里里奇的人都围到桌边来了。只剩彼得·牛顿还立在吧台旁；查利·希思菲尔德站在人圈外缘，带一丝淡淡的同情与讥诮望着他。保罗伏在面前的桌上，眼睛从琼转到围拢来的人，脸上慢慢铺开一片茫然。
-“到底他妈的怎么了？”琼喊，腾地站起。“你们这帮家伙要干什么？我自己的事、我伙计的事，我还管不得？”
-人群朝他逼近了一点。想夺门而逃，是没有指望了。
-乔治·伍兹笑了。
-“你当然管不得，琼！”他说。“在里奇，你就管不得——照你那个管法……少了咱们大伙儿一点有益的指点，你就管不得。……坐下！”
-琼又四下扫了一眼；随后，看清了每一张脸上的用意，也掂出了这用意背后的目的几分，他又坐下了。
-“好啊，活见鬼！”他喊。“我明白了——你们信了老奥尔森那套话。就是这么回事。没想到……三岁小孩、出壳的鸡娃都不会信那种屁话。好，什么指点……小伙子们？倒说出来，早完早了！”
-“过去的就过去，琼。我们不提……缘由。”乔治说。“不过我和小伙子们方才在想：你同‘够醉’不妨现在就把货分一分；这样……他若不想同你一道下悉尼，琼，他可以在这儿出手他的货，或者等他哪天自己去。”
-这一片貌似和气的谈话底下藏着怎样的羞辱，没有人比琼更清楚。
-
-===Original===
-
-He knew that neither he, nor any other man, would have dared to suggest that Watty, or George, or Michael, were not to be trusted to deal for their mates, to the death even. But then he knew, too, they were to be trusted; that there was not money enough in the world to buy their loyalty to each other and to their mates, and that he could measure their suspicion of his good faith by his knowledge of himself. To play their game as they would have played it was the only thing for him to do, he recognised.
-“Right!” he said, “I’m more than willing. In fact, I wouldn’t have the thing on me mind﻿—seein’ the way you chaps ’ve taken it. But ’d like to know which one of you wouldn’t ’ve done what I’ve done if Rum-Enough was your mate?”
-Every man was uneasily conscious that Jun was right. Any one of them, if he had Paul for a mate, would have taken charge of the most valuable stones, in Paul’s interest as well as his own. At the same time, every man felt pretty sure the thing was a horse of another colour where Jun was concerned.
-“Which one of us,” George Woods inquired, “if a mate’d been set on by a spieler in Sydney, would’ve let him stump his way to Brinarra and foot it out here﻿ ﻿… like you let old Olsen?”
-Jun’s expression changed; his features blenched, then a flame of blood rushed over his face.
-“It’s a lie,” he yelled. “He cleared out﻿—I never saw him afterwards!”
-“Oh well,” George said, “we’ll let bygones be bygones, Jun. Let’s have a look at that flat stone.”
-Jun handed him the stone.
-George held it to the light.
-“Nice bit of opal,” he said, letting the light play over it a moment, then passed it on to Michael and Watty.
-“You keep the big stone, and Paul’ll have this,” Archie Cross said.
-He put the stone beside Paul’s little heap of gems.
-Jun sat back in his chair: his eyes smouldering as the men went over his opals, appraising and allotting each one, putting some before Rouminof, and some back before him. They dealt as judicially with the stones as though they were a jury of experts, on the case﻿—as they really were. When their decisions were made, Jun had still rather the better of the stones, although the division had been as nearly fair as possible.
-Paul was too dazed and amazed to speak.
-
-===Chinese===
-
-他知道，无论他还是任何人，都绝不敢放半个屁说瓦蒂、乔治或迈克尔替伙计办事信不过——信到死也信得过。可他也知道，他们确实信得过；世上没有足够的钱，买得动他们彼此的、对伙计的忠义；而他们对他诚信的疑心有多深，他拿对自己心的了解一量就知。顺着他们的规矩把这局棋下完，是他唯一的出路，他明白。
-“好！”他说，“我求之不得。实话说，瞧你们这帮伙计把这事故在心上，我这一块石头才落了地——可我倒要问问：换了‘够醉’是你们的伙计，你们哪一位不会干我干的这些？”
-人人都不自在地觉出：琼说得对。他们中随便哪个，摊上保罗这样的伙计，也会把最值钱的石头收归自己保管——既为自己，也为保罗。可同时，人人也都笃定：事情到了琼头上，就是另一码事了。
-“我们中哪一位，”乔治·伍兹问，“伙计在悉尼叫骗子缠上了，会任他一路讨着走到布里纳拉（Brinarra）、再一步步蹭回这儿……像你任老奥尔森那样？”
-琼的脸色变了；五官白了白，一团血又轰地涌上脸。
-“放屁，”他吼。“他自己跑的——后来我压根没见着他！”
-“哦，也罢，”乔治说，“过去的就过去，琼。把那块扁石给我们瞧瞧。”
-琼把石头递给他。
-乔治把它举向灯光。
-“好一块欧珀，”他说，让光在石上流了一会儿，传给迈克尔和瓦蒂。
-“大的你留着，这块归保罗。”阿奇·克罗斯说。
-他把石头放到保罗那一小堆宝石旁边。
-琼往椅背上一靠：汉子们翻检他的欧珀、一块块估着、分着，有的摆到鲁米诺夫面前，有的又摆回他面前，他眼里闷着火。他们料理这些石头，公正得像一席专家陪审团断案——事实上他们就是。裁定完毕，琼那一头仍略占便宜，虽说这一份已分得再公平不过。
-保罗惊得、懵得说不出话。
-
-===Original===
-
-He glanced dubiously from his stones to Jun, who rolled his opals back in the strip of dirty flannel, folded it into his leather wallet, and dropped that into his coat pocket. Then he pushed back his chair and stood up.
-Big and swarthy, with eyes which took a deeper colour from the new blue shirt he had on, Jun stood an inch or so above the other men.
-“Well,” he said, “you boys have put it across me tonight. You’ve made a mistake﻿ ﻿… but I’m not one to bear malice. You done right if you thought I wasn’t going to deal square by Rum-Enough﻿ ﻿… but I’ll lay you any money you like I’d ’ve made more money for him by selling his stones than he’ll make himself﻿—Still, that’s your business﻿ ﻿… if you want it that way. But as far as I’m concerned, I’m just where I was﻿—in luck. And you chaps owe me something.﻿ ﻿… Come and have a drink.”
-Most of the men, who believed Jun was behaving with better grace than they had expected him to, moved off to have a drink with him. They were less sure than they had been earlier in the evening that they had done Rouminof a good turn by giving him possession of his share of the opals. It was just on the cards, they realised as Jun said, that instead of doing Rouminof a good turn, if Jun had been going to deal squarely by him, they had done him a rather bad one. Paul was pretty certain to make a mess of trading his own stones, and to get about half their value from an opal-buyer if he insisted on taking them down to Sydney to sell himself.
-“What’ll you do now your fortune’s fixed up, Rummy?” George Woods asked, jokingly, when he and two or three men were left with Paul by the table.
-“I’ll get out of this,” Paul said. “We’ll go down to Sydney﻿—me and Sophie﻿—and we’ll say goodbye to the Ridge for good.”
-The men laughed. It was the old song of an outsider who cared nothing for the life of the Ridge, when he got a couple of hundred pounds’ worth of opal. He thought he was made for life and would never come back to the Ridge; but he always did when his money was spent. Only Michael, standing a little behind George Woods, did not smile.
-“But you can’t live forever on three or four hundred quid,” Watty Frost said.
-“No,” Paul replied eagerly, “but I can always make a bit playing at dances, and Sophie’s going to be a singer. You wait till people hear her sing.﻿ ﻿… Her mother was a singer. She had a beautiful voice. When it went we came here.
-
-===Chinese===
-
-他狐疑地把眼睛从自己的石头挪到琼身上；琼正把欧珀卷回那条脏法兰绒，折进皮夹，揣进外衣口袋。随后他推开椅子站起来。
-琼高大黝黑，一身新蓝衬衫衬得那双眼颜色更深；他比别的汉子还高出一头挂零。
-“呃，”他说，“今晚你们整了我一道。你们办错了事……可我不是记仇的人。你们要真是当我打算黑‘够醉’的账，那你们办得对……可我敢跟你们打任何赌：他这些石头由我代卖，挣的准比他自己卖多……不过随你们……你们要这样就这样。至于我，我还是原样——运气在我这边。而且你们这帮伙计还欠着我点什么。……来，喝一杯。”
-多数人相信琼这副姿态，比他们预想的体面，便都过去同他喝了一杯。至于把属于他的那一份欧珀交到鲁米诺夫手里，算不算帮了他一个忙，他们已不如傍晚早些时候那样笃定了。正如琼所言，事情确实有另一个可能：琼若本打算公平待他，那他们非但没帮鲁米诺夫一个忙，倒坏了他一件好事。保罗自己做买卖，十有八九要砸锅；他若执意亲自带下悉尼去卖，从收购商手里多半只能拿回一半的价。
-“家底这就安顿下了，‘酒鬼’，往后打算干什么？”桌上只剩下乔治·伍兹和两三条汉子陪着保罗时，乔治打趣地问。
-“我离开这鬼地方，”保罗说。“我们下悉尼——我和苏菲——永远同里奇拜拜。”
-汉子们笑了。这是外路人的老调：不把里奇的日子当日子的外路人，一旦到手两三百镑的欧珀，就唱这一出。他自以为这辈子吃穿不愁、再不回里奇了；可钱一花完，他总会回来。只有站在乔治·伍兹身后一点的迈克尔，没有笑。
-“三四百镑可吃不了一辈子。”瓦蒂·弗罗斯特说。
-“是，”保罗急切地答，“可我在舞会上拉琴总能挣几个；苏菲要当歌唱家。你们等着，等人们听过她唱。……她母亲就是唱歌的，一副好嗓子。嗓子毁了，我们才到这儿来。
-
-===Original===
-
-﻿ ﻿… But Sophie can sing as well as her mother. And she’s young. She ought to make a name for herself.”
-He wrapped the stones before him in a piece of wadding, touching them reverently, and folded them into the tin cigarette box Michael had given him to carry about the first stones Jun had let him have. He was still mystified over the business of the evening, and why the boys had made Jun give him the other stones. He had been quite satisfied for Jun to hold most of the stones, and the best ones, as any man on the Ridge would be for his mate to take care of their common property. There was a newspaper lying on the table. He took it, wrapped it carefully about his precious box, tied a piece of strong string round it, and let the box down carefully into the big, loose pocket of his shabby coat.
-
-===Chinese===
-
-…可苏菲唱得同她母亲一样好。她还年轻。她该挣出个名头。”
-他把面前的石头用一块软棉包起来，动作虔敬，折进那只香烟铁罐——当初琼让他头一回拿石头，是迈克尔给他装着随身带的。今晚这一场，小伙子们干吗逼琼把其余的石头给他，他心里还是一团谜。石头大半、好石头全部由琼保管，他原本再满意不过——里奇上随便哪个男人，交托伙计保管两人共有的东西，都是这样。桌上有一张报纸。他拿起来，把心爱的铁罐仔仔细细裹上，拿一段结实的细绳捆好，把罐子小心放进他那件破外衣宽大的兜里。
-
-### IV / 四
-===Original===
-
-Watty and George were well satisfied with their night’s work when they went out of the bar into the street. Michael was with them. He said nothing, but they took it for granted he was as pleased as they were at what had been done and the way in which it had been done. Michael was always chary of words, and all night they had noticed that what they called his “considering cap” had been well drawn over his brows. He stood smoking beside them and listening abstractedly to what they were saying.
-“Well, that’s fixed him,” Watty remarked, glancing back into the room they had just left.
-Jun was leaning over the bar talking to Newton, the light from the lamp above, on his red, handsome face, and cutting the bulk of his head and shoulders from the gloom of the room and the rest of the men about him. Peter Newton was serving drinks, and Jun laughing and joking boisterously as he handed them on to the men.
-“He’s a clever devil!” George exclaimed.
-“Yes,” Michael said.
-“Shouldn’t wonder if he didn’t clear out by the coach tomorrow,” George said.
-“Nor me,” Watty grunted.
-“Well, he won’t be taking Paul with him.”
-“Not tomorrow.”
-“No.”
-“But Rummy’s going down to town soon as he can get, he says.”
-“Yes.”
-“Say, Michael, why don’t you try scarin’ him about losing his stones like Bill Olsen did?”
-“I have.”
-“What does he say?”
-“Says,” Michael smiled, “the sharks won’t get any of his money or opal.”
-Watty snuffed contemptuously by way of exclamation.
-“Well, I’ll be getting along,” Michael added, and walked away in the direction of his hut.
-George and Watty watched his spare figure sway down the road between the rows of huts which formed the Fallen Star township. It was a misty moonlight night, and the huts stood dark against the sheening screen of sky, with here and there a glow of light through open doorways, or small, square window panes.
-“It’s on Michael’s mind, Rum-Enough’s going and taking Sophie with him,” George, said.
-“I don’t wonder,” Watty replied. “He’ll come a cropper, sure as eggs.﻿ ﻿… And what’s to become of her? Michael ’d go to town with them if he had a bean﻿—but he hasn’t. He’s stony, I know.”
-Even to his mate he did not say why he knew, and George did not ask, understanding Watty’s silence. It was not very long since George himself had given Michael a couple of pounds; but he had a very good idea Michael had little to do with the use of that money.
-
-===Chinese===
-
-瓦蒂同乔治走出酒吧到了街上，对这一晚的活计相当满意。迈克尔同他们在一起。他没说话，可两人想当然地以为：事办了、办得这样漂亮，他同他们一样称心。迈克尔一向惜字如金；整晚他们都看得出，他那顶他们称作“思考帽”的东西，把眉头压得严严实实。他站在他们旁边抽烟，心不在焉地听他们说。
-“呃，这就把他安顿了。”瓦蒂回头朝刚离开的屋里望了一眼。
-琼正隔着吧台同牛顿说话；头顶那盏灯的光落在他那张红光焕发的俊脸上，把他大头大脑、宽肩膀的轮廓，从屋里的暗影和四围的人群中剜了出来。彼得·牛顿正配酒，琼把酒一杯杯递给众人，大声说笑。
-“这家伙，精得邪！”乔治叹道。
-“嗯。”迈克尔说。
-“说不定他明早就坐班车溜了。”乔治说。
-“我也这么想。”瓦蒂咕哝。
-“呃，他总不至于把保罗也带走。”
-“明早不会。”
-“不会。”
-“可‘酒鬼’说，他一脱开身就要下城。”
-“嗯。”
-“我说，迈克尔，你怎么不吓唬吓唬他，叫他防着丢石头，像比尔·奥尔森那样？”
-“吓过。”
-“他怎么说？”
-“他说，”迈克尔笑了笑，“鲨鱼甭想碰他一个子儿、一块石头。”
-瓦蒂轻蔑地哼了一声，算作评语。
-“呃，我回去了。”迈克尔补了一句，朝他小屋的方向走了。
-乔治同瓦蒂望着他精瘦的身影，在两边小屋夹出的大路上摇摇摆摆地远去——那一排排小屋，就是落星镇。那晚月色带雾，小屋黑黑地衬在泛光的天幕上，间或一处门洞里透出一点亮，或一扇小方窗亮着。
-“‘够醉’要走，还要带走苏菲，这事压在迈克尔心上。”乔治说。
-“难怪他。”瓦蒂答。“保罗准得栽跟头，板上钉钉。……到那时她怎么办？迈克尔要有半个子儿，早跟他们进城了——可他没有。他一个子儿也没有，我知道。”
-连对自己的伙计，他也没说怎么知道的；乔治也不问，懂他的沉默。就在不久前，乔治自己刚给过迈克尔两三镑；可那笔钱怎么花，他心里有数——没多少落在迈克尔自己身上。
-
-===Original===
-
-He guessed that he would have less to do with whatever he got from Watty.
-“Charley’s going over to Warria tomorrow, isn’t he?” he asked.
-Watty grunted. “About time he did something. Michael’s been grafting for him for a couple of years﻿ ﻿… and he’d have gone to the station himself﻿—only he didn’t want to go away till he knew what Paul was going to do. Been trying pretty hard to persuade him to leave Sophie﻿—till he’s fixed up down town﻿—but you wouldn’t believe how obstinate the idiot is. Thinks he can make a singer of her in no time﻿ ﻿… then she’ll keep her old dad till kingdom come.”
-Michael’s figure was lost to sight between the trees which encroached on the track beyond the town. Jun was singing in the hotel. His great rollicking voice came to George and Watty with shouts of laughter. George, looking back through the open door, saw Rouminof had joined the crowd round the bar.
-He was drinking as George’s glance fell on him.
-“Think he’s all right?” Watty asked.
-George did not reply.
-“You don’t suppose Jun ’d try to take the stones off of him, do you, George?” Watty inquired again. “You don’t think﻿—?”
-“I don’t suppose he’d dare, seein’ we’ve﻿ ﻿… let him know how we feel.”
-George spoke slowly, as if he were not quite sure of what he was saying.
-“He knows his hide’d suffer if he tried.”
-“That’s right.”
-Archie Cross came from the bar and joined them.
-“He’s trying to make up to the boys﻿—he likes people to think he’s Christmas, Jun,” he said, “and he just wants ’em to forget that anything’s been said﻿—detrimental to his character like.”
-George was inclined to agree with Archie. They went to the form against the wall of the hotel and sat there smoking for a while; then all three got up to go home.
-“You don’t think we ought to see Rummy home?” Watty inquired hesitatingly.
-He was ashamed to suggest that Rouminof, drunk, and with four or five hundred pounds’ worth of opal in his pockets, was not as safe as if his pockets were empty. But Jun had brought a curious unrest into the community. Watty, or Archie, or George, themselves would have walked about with the same stuff in their pockets without ever thinking anybody might try to put a finger on it.
-None of the three looked at each other as they thought over the proposition. Then Archie spoke:
-“I told Ted,” he murmured apologetically, “to keep an eye on Rummy, as he’s coming home.
-
-===Chinese===
-
-他猜，瓦蒂这次给他什么，他更沾不上边。
-“查利明天去沃里亚，是吧？”他问。
-瓦蒂哼了一声。“也该他干点什么了。迈克尔替他卖了两三年命……他自己本早该去牧站——只是保罗的事没个定局，他不想走。他一直死劝保罗把苏菲留下——等他在城里安顿好再说——可你真想不到那蠢货多舉。他当自己一转眼就能把苏菲调教成歌唱家……往后她就能养她老子到天荒地老。”
-迈克尔的身影没进镇外侵上路来的树影里。琼在酒店里唱起歌来。他那副大嗓门，夹着一阵阵哄笑，传到乔治同瓦蒂这儿。乔治从敞开的门望回去，看见鲁米诺夫也挤到了吧台边的人堆里。
-乔治的目光落上去时，他正喝着。
-“你看他没事吗？”瓦蒂问。
-乔治没答。
-“你不至于以为琼会打他石头的主意吧，乔治？”瓦蒂又问。“你不至于想——？”
-“谅他不敢，既然咱们……已经叫他知道了咱们的态度。”
-乔治说得很慢，像自己也不大有把握。
-“他知道，他敢动一动，皮就得受用。”
-“这就对了。”
-阿奇·克罗斯从吧台出来，加入他们。
-“他正讨好小伙子们呢——他就爱让人当他是个大善人，咱们的琼，”他说，“他就是要大伙儿忘了那些话……那些有损他令誉的话。”
-乔治倾向于同意阿奇。三人走到酒店墙边的长凳上坐下，抽了一阵烟；随后都起身回家。
-“你看咱们不用送‘酒鬼’回家吗？”瓦蒂迟疑着问。
-他不好意思明说：鲁米诺夫喝成这样，兜里揣着值四五百镑的欧珀，不像兜里空空那样稳当。可琼给共同体带来了一股说不出的不安。换了瓦蒂、阿奇或乔治自己，揣着同样的东西满街走，绝不会想到谁会伸一个指头。
-三人琢磨这个提议时，谁也不看谁。随后阿奇开口：
-“我交代过特德，”他抱歉似地低声说，“叫他盯着点‘酒鬼’，反正他也是回家这条路。”
-
-===Original===
-
-If there’s rats about, you never can tell what may happen. We ain’t discovered yet who put it over on Rummy and Jun on the day of Mrs. Rouminof’s funeral. So I just worded Ted to keep an eye on the old fool. He comes our track most of the way﻿ ﻿… And if he’s tight, he might start sheddin’ his stones out along the road﻿—you never can tell.”
-George Woods laughed. The big, genial soul of the man looked out of his eyes.
-“That’s true,” he said heartily.
-Archie and he smiled into each other’s eyes. They understood very well what lay behind Archie’s words; They could not bring themselves to admit there was any danger to the sacred principle of Ridge life, that a mate stands by a mate, in letting Rouminof wander home by himself. He might be in danger if there were rats about; they would admit that. But rats, the men who sneaked into other men’s mines when they were on good stuff, and took out their opal during the night, were never Ridge men. They were newcomers, outsiders, strangers on the rushes, who had not learnt or assimilated Ridge ideas.
-After a few minutes George turned away. “Well, good night, Archie,” he said.
-Watty moved after him.
-“ ’Night!” Archie replied.
-George and Watty went along the road together, and Archie walked off in the direction Michael had taken.
-But Michael had not gone home. When the trees screened him from sight, he had struck out across the Ridge, then, turning back on his tracks behind the town, had made towards the Warria road. He walked, thinking hard, without noticing where he was going, his mind full of Paul, of Sophie, and of his promise.
-Now that Paul had his opal, it was clear he would be able to do as he wished﻿—leave the Ridge and take Sophie with him. For the time being at least he was out of Jun Johnson’s hands﻿—but Michael was sure he would not stay out of them if he went to Sydney. How to prevent his going﻿—how, rather, to prevent Sophie going with him﻿—that was Michael’s problem. He did not know what he was going to do.
-He had asked Sophie not to go with her father. He had told her what her mother had said, and tried to explain to her why her mother had not wanted her to go away from the Ridge, or to become a public singer. But Sophie was as excited about her future as her father was. It was natural she should be, Michael assured himself.
-
-===Chinese===
-
-真有矿耗子在，天知道会出什么事。鲁米诺夫太太下葬那天，谁黑了‘酒鬼’和琼一道，咱们到今天也没查出来。所以我捎了话，叫特德盯着点这老傻瓜。他回家多半同咱们一条路……他要是一口喝瓷实了，兴许沿路把石头一颗颗撒下去也说不定——谁说得准。”
-乔治·伍兹笑了。他那个宽厚快活的魂灵从眼睛里望出来。
-“这话不假。”他诚心诚意地说。
-阿奇同他相视一笑。阿奇这话背后的意思，两人心照不宣：让鲁米诺夫自己摸黑回家，等于承认里奇生活的神圣原则——伙计护伙计——有危险；这话他们说不出。要是真有矿耗子，他兴许有危险——这他们认。可矿耗子——趁人守着旺矿夜里溜进人家矿井、盗走欧珀的那种人——从来不是里奇人。都是新来的、外路的、抢地场上的生面孔，还没学、也还没化进里奇的观念里。
-过了一会儿，乔治转开身。“呃，晚安，阿奇。”他说。
-瓦蒂跟着他动身。
-“晚安！”阿奇应道。
-乔治同瓦蒂沿大路走；阿奇朝迈克尔去的方向去了。
-可迈克尔没有回家。一进树影、避了人眼，他便斜插过里奇，又绕回镇子后头，折向沃里亚大路。他走着，苦苦地想，没留意脚往哪儿去；满脑子是保罗、是苏菲、是他的承诺。
-如今保罗有了欧珀，明摆着，他想干什么就能干什么了——离开里奇，带走苏菲。眼下至少他脱开了琼·约翰逊的手心——可迈克尔笃定：他一到悉尼，还得落回那手心里。怎么拦住他走——倒不如说，怎么拦住苏菲跟他走——这是迈克尔的难题。他还不知道自己要怎么办。
-他求过苏菲，别同父亲走。他把她母亲的话告诉了她，也试着解释，她母亲为什么不愿她离开里奇、不愿她去做卖唱的。可苏菲对自己的前程，同她父亲一样兴奋。她兴奋是自然的，迈克尔给自己吃定心丸。
-
-===Original===
-
-She was young, and had heard wonderful stories of Sydney and the world beyond the Ridge. Sydney was like the town in a fairy tale to her.
-It was not to be expected, Michael confessed to himself, that Sophie would choose to stay on Fallen Star Ridge. If she could only be prevailed upon to put off her departure until she was older and better able to take care of herself, he would be satisfied. If the worst came to the worst, and she went to Sydney with her father soon, Michael had decided to go with them. Peter Newton would give him a couple of pounds for his books, he believed, and he would find something to do down in Sydney. His roots were in the Ridge. Michael did not know how he was going to live away from the mines; but anything seemed better than that Sophie should be committed to what her mother had called “the treacherous whirlpool” of life in a great city, with no one but her father to look after her.
-And her mother had said:
-“Don’t let him take her away, Michael.”
-Michael believed that Marya Rouminof intended Sophie to choose for herself whether she would stay on the Ridge or not, when she was old enough. But now she was little more than a child, sixteen, nearly seventeen, young for her years in some ways and old in others. Michael knew her mother had wanted Sophie to grow up on the Ridge and to realise that all the potentialities of real and deep happiness were there.
-“They say there’s got to be a scapegoat in every family, Michael,” she had said once. “Someone has to pay for the happiness of the others. If all that led to my coming here will mean happiness for Sophie, it will not have been in vain.”
-“That’s where you’re wrong,” Michael had told her.
-“Looking for justice﻿—poetic justice, isn’t it, they call it?﻿—in the working out of things. There isn’t any of this poetic justice except by accident. The natural laws just go rolling on﻿—laying us out under them. All we can do is set our lives as far as possible in accordance with them and stand by the consequences as well as we know how.”
-“Of course, you’re right,” she had sighed, “but﻿—”
-It was for that “but” Michael was fighting now. He knew what lay beyond it﻿—a yearning for her child to fare a little better in the battle of life than she had.
-
-===Chinese===
-
-她年轻，又听够了悉尼和里奇外头那个世界的妙事。悉尼在她心里，就像童话里的城。
-指望苏菲自愿留在落星里奇，本来就不可能，迈克尔向自己认账。若能劝得她把行期推一推，等她大些、更能照看自己了再走，他就满足了。万一最坏，她不久就同父亲去了悉尼，迈克尔已打定主意跟去。他信得过彼得·牛顿会出两三镑买他那些书；悉尼城里，他总寻得着活路。他的根在里奇。离开矿山他可怎么活，迈克尔不知道；可无论什么，都好过把苏菲交进她母亲称为大城市“凶险漩涡”的那种生活里，身边只有她父亲一个人照应。
-而她母亲说过：
-“别让他带她走，迈克尔。”
-迈克尔相信，玛丽娅·鲁米诺夫的意思是：等苏菲到了岁数，去留由她自己拿主意。可眼下她不过比孩子大一点，十六岁，快十七了；有些方面比岁数嫩，有些方面又比岁数老。迈克尔知道，她母亲要苏菲在里奇长大，要她懂得：真正深挚的幸福的种种可能，全在这里。
-“人家说，家家都得有一个替罪的，迈克尔，”她有一回说。“总得有一个人，抵别人幸福的那份账。若是引我到这儿来的一切，能换来苏菲的幸福，那就不算白费。”
-“错就错在这儿，”迈克尔告诉她。
-“想在世事的账本里找公道——诗的公道，他们是这么叫的吧？天下没有那种诗的公道，除非碰巧。自然法则只管自己滚滚向前——把咱们碾在底下。咱们能做的，只有把自己的日子尽量摆得合法则，然后凭本分担住后果。”
-“当然，你对，”她叹道，“可是——”
-迈克尔此刻争的，正是那个“可是”。他知道它背后是什么——一个当娘的，盼孩子在人生的战场上，比自己走得好那么一点。
-
-===Original===
-
-Striding almost unconsciously over the loose, shingly ground, Michael was not aware what direction his steps were taking until he saw glimmering white shapes above the grass and herbage of the plains, and realised that he had walked to the gates of the cemetery.
-With an uncomfortable sense of broken faith, he turned away from the gate, unable to go in and sit under the tree there, to smoke and think, as he sometimes did. He had used every argument with Paul to prevent his taking Sophie away, he knew; but for the first time since Michael and he had been acquainted with each other, Paul had shown a steady will. He made up his mind he was “going to shake the dust of the Ridge off his feet,” he said. And that was the end of it. Michael almost wished the men had let Jun clear out with his stones. That would have settled the business. But, his instinct of an opal-miner asserting itself, he was unable to wish Paul the loss of his luck, and Jun what he would have to be to deprive Paul of it. He walked on chewing the cud of bitter and troubled reflections.
-“Don’t let him take her away!” a voice seemed to cry suddenly after him.
-Michael stopped; he snatched the hat from his head.
-“No!” he said, “he shan’t take her away!”
-Startled by the sound of his own voice, the intensity of thinking which had wrung it from him, dazed by the sudden strength of resolution which had come over him, he stood, his face turned to the sky. The stars rained their soft light over him. As he looked up to them, his soul went from him by force of will. How long he stood like that, he did not know; but when his eyes found the earth again he looked about him wonderingly. After a little while he put on his hat and turned away. All the pain and trouble were taken from his thinking; he was strangely soothed and comforted. He went back along the road to the town, and, skirting the trees and the houses on the far side, came again to the track below Newton’s.
-Lights were still shining in the hotel although it was well after midnight. Michael could hear voices in the clear air. A man was singing one of Jun’s choruses as he went down the road towards the Punti Rush. Michael kept on his way. He was still wondering what he could do to prevent Paul taking Sophie away; but he was no longer worried about it﻿—his brain was calm and clear; his step lighter than it had been for a long time.
-
-===Chinese===
-
-迈克尔几乎是下意识地大步跨着松散的碎石地，等望见平原的草丛上浮起一抹一抹白影，才发觉自己走到的竟是墓园门口。
-他心里掠过一阵失约般的不自在，从门口转开了身；他进不去，坐不成园里那棵树下抽烟、想事——他偶尔是那样的。他知道，能对保罗使的道理，他都使尽了；可自从两人相识以来，保罗头一回显出了一股子拗劲。他打定主意要“抖掉里奇的尘土”，他说。事情就这样定了。迈克尔几乎懊悔，早知如此，倒不如当晚任由琼卷了石头脱身。那样倒干净了事。可他身上那股子欧珀矿工的本能又冒了头：他咒不出让保罗丢掉运气的话，也咒不出让琼变成那种、能把保罗运气夺走的人。他一路走，一路倒着嘴里那口又苦又乱的嚼谷。
-“别让他带她走！”身后仿佛有个声音突地喊。
-迈克尔站住；一把从头上抓下帽子。
-“不！”他说，“他带不走她！”
-被自己的嗓音吓了一跳——被逼出这嗓音的那阵强烈的思索，又被心头蓦地立起的决心的力道震得发懵——他立着，脸仰向天。星星把柔光洒了他一身。他仰望它们，魂灵凭着一股意志离了壳。那样立了多久，他不知道；待眼睛再找到大地，他惶惑地四下打量。过了一会儿，他戴上帽子，转身走了。疼痛与烦乱都从他的思路里拿掉了；他奇异地被抚平、被安慰了。他顺大路回到镇上，绕开树和另一侧的屋群，又走到牛顿家下面那条小径。
-虽早已过了半夜，酒店还亮着灯。清冽的空气里传来说话声。一个人唱着琼的一支合唱曲，顺大路朝波恩蒂抢地场去了。迈克尔继续赶路。他还在琢磨，怎么拦住保罗带走苏菲；可他不再为这事焦心——脑子又清又静；脚步也轻了，多年来没这样轻过。
-
-===Original===
-
-He heard the voices laughing and calling to each other as he walked on.
-“Old Ted!” he commented to himself, recognising Ted Cross’s voice. “He’s blithered!”
-When he came to a fork in the tracks where one went off in the direction of his, Charley’s, and Rouminof’s huts, and the other towards the Crosses’, Michael saw Ted Cross lumbering along in the direction of his own hut.
-“Must ’ve been saying good night to Charley and Paul,” he thought. A little farther along the path he saw Charley and Paul, unsteady shadows ahead of him in the moonlight, and Charley had his arm under Paul’s, helping him home.
-“Good old Charley!” Michael thought, quickly appreciative of the man he loved.
-He could hear them talking, Rouminof’s voice thick and expostulatory, Charley’s even and clear.
-“Charley’s all right. He’s not showin’, anyhow,” Michael told himself. He wondered at that. Charley was not often more sober than his company, and he had been drinking a good deal, earlier in the evening.
-Michael was a few yards behind them and was just going to quicken his steps and hail Charley, when he saw the flash of white in Charley’s hand﻿—something small, rather longer than square, a cigarette box wrapped in newspaper, it might have been﻿—and Michael saw Charley drop it into the pocket of his coat.
-Paul wandered on, talking stupidly, drowsily. He wanted to go to sleep there on the roadside; but Charley led him on.
-“You’ll be better at home and in bed,” he said. “You’re nearly there now.”
-Instinctively, with that flash of white, Michael had drawn into the shadow of the trees which fringed the track. Charley, glancing back along it, had not seen him. Several moments passed before Michael moved. He knew what had happened, but the revelation was such a shock that his brain would not react to it. Charley, his mate, Charley Heathfield had stolen Paul’s opals. The thing no man on the Ridge had attempted, notwithstanding its easiness, Charley had done. Although he had seen, Michael could scarcely believe that what he had seen, had happened.
-The two men before him staggered and swayed together. Their huts stood only a few yards from each other, a little farther along the track.
-Charley took Paul to the door of his hut, opened it and pushed him in. He stood beside the door, listening and looking down the track for a second longer.
-
-===Chinese===
-
-他一路走，一路听着人们笑闹着相互招呼。
-“老特德！”他心里评了一句，听出了特德·克罗斯的嗓音。“喝糊涂了！”
-走到小径分岔处——一条通向他、查利和鲁米诺夫的小屋，一条通向克罗斯家——迈克尔看见特德·克罗斯正朝着自家小屋磕磕绊绊地走。
-“准是去同查利和保罗道过晚安了。”他想。再往前一点，他望见查利同保罗，月光里前面两团不稳的影子；查利一只胳膊架在保罗腋下，搀着他回家。
-“好样的查利！”迈克尔想，对他爱的这个人立时生出欣赏。
-他听得见两人说话：鲁米诺夫的嗓音又黏又辩，查利的又平又清。
-“查利没醉。反正没露醉相。”迈克尔对自己说。他有点奇怪。查利难得比同伴清醒，何况傍晚早些时候他喝得不少。
-迈克尔在他们身后几码，正要加快脚步招呼查利，忽见查利手里白光一闪——一件小东西，长方不方正，兴许正是一只报纸包着的香烟铁罐——又见查利把它塞进了自己的外衣口袋。
-保罗兀自晃晃悠悠走着，糊里糊涂、睡意沉沉地说着话。他想就在路边睡了；查利搀着他往前。
-“到家上床好多了，”他说。“这就快到了。”
-凭着那白光一闪，迈克尔本能地退进了小径边上的树影。查利回头扫了一眼小径，没看见他。好一阵，迈克尔没动。他知道出了什么事，可这一发现太震了，脑子转不动。查利，他的伙计，查利·希思菲尔德，偷了保罗的欧珀。里奇上没人做过的事——尽管它这样容易——查利做了。虽是亲眼所见，迈克尔仍几乎不能相信：他看见的这件事，真的发生了。
-前面两人一同摇晃、一同打晃。他们的小屋相隔不过几码，就在小径再往前一点。
-查利把保罗送到他小屋门口，推门把他送了进去。他在门边立了片刻，听着，又朝小径两头望了一眼。
-
-===Original===
-
-Michael imagined he would want to know whether Paul would discover his loss or just pitch forward and sleep where he lay. Then Charley went on to his own hut and disappeared.
-When the light glowed in his window, Michael went on up the track, keeping well to the cover of the trees. Opposite the hut he took off his boots. He put his feet down carefully, pressing the loose pebbles beneath him, as he crossed the road. It seemed almost impossible to move on that shingly ground without making a sound, and yet when he stood beside the bark wall of Charley’s room and could see through the smeared pane of its small window, Charley had not heard a pebble slip. He was sitting on the edge of his bed, the stub of a lighted candle in a saucer on the bed beside him, and the box containing the opals lying near it as if he were just going to cut the string and have a look at them. The wall creaked as Michael leaned against it.
-“Who’s there?” Charley cried sharply.
-He threw a blanket over the box on the bed and started to the door.
-Michael moved round the corner of the house. He heard Potch call sleepily:
-“That you?”
-Charley growled;
-“Oh, go to sleep, can’t you? Aren’t you asleep yet?”
-Potch murmured, and there was silence again.
-Michael heard Charley go to the door, look out along the road, and turn back into the hut. Then Michael moved along the wall to the window.
-Charley was taking down some clothes hanging from nails along the inner wall. He changed from the clothes he had on into them, picked up his hat, lying where he had thrown it on the floor beside the bed when he came in, rolled it up, straightened the brim and dinged the crown to his liking. Then he picked up the packet of opal, put it in his coat pocket, and went into the other room. Michael followed to the window which gave on it. He saw Charley glance at the sofa as though he were contemplating a stretch, but, thinking better of it, he settled into an easy, bag-bottomed old chair by the table, pulled a newspaper to him, and began to read by the guttering light of his candle.
-Michael guessed why Charley had dressed, and why he had chosen to sit and read rather than go to sleep. It was nearly morning, the first chill of dawn in the air. The coach left at seven o’clock, and Charley meant to catch the coach. He had no intention of going to Warria. Michael began to get a bird’s-eye view of the situation.
-
-===Chinese===
-
-迈克尔猜想，他是想看看保罗会不会发现丢了东西，还是一头栽倒、睡倒在哪儿算哪儿。随后查利回自己的小屋去了，不见了。
-等他窗里亮起灯，迈克尔才顺着小径上前，紧贴着树的掩护。走到小屋对面，他脱下靴子。过路时，他小心地把脚踩实，把脚底松动的卵石压住。这种碎石地上，走路几乎不可能不出声；可等他立到查利房间树皮墙外、望得见那扇小窗模糊的玻璃时，查利连一粒石子滑响也没听见。他坐在床沿上，一支点着的蜡烛头插在床边一只碟子里，装欧珀的铁罐就搁在近旁，像是马上就要割绳开看。迈克尔往墙上一靠，墙嘎吱一响。
-“谁？”查利尖声问。
-他抓过一条毯子盖住床上的铁罐，起身奔向门口。
-迈克尔绕到屋角。他听见波奇睡意惺忪地唤：
-“是你吗？”
-查利咕哝了一声；
-“哦，睡你的，行不行？你还没睡着？”
-波奇嘟囔了一句，又静了。
-迈克尔听见查利走到门口，朝路上望了望，转身回屋。随后迈克尔顺着墙根挪到窗下。
-查利正摘下挂在里墙一排钉子上的几件衣裳。他把身上的换下来，穿上那几件；拾起帽子——进屋时撂在床边地上的——卷一卷，把帽檐捋正，把帽顶捏出他中意的形状。随后他拿起那包欧珀，放进外衣口袋，进了另一间屋。迈克尔跟到通那间的窗下。他看见查利朝沙发瞟了一眼，像盘算躺一躺，转念作罢，坐进桌边一把底下磨成了袋状的旧安乐椅，扯过一张报纸，就着蜡头将熄的光读起来。
-迈克尔猜到了查利为什么换衣裳，为什么宁可坐着读也不睡。天快亮了，空气里有了黎明头一阵凉。班车七点开，查利要赶班车。他没打算去沃里亚。迈克尔开始对整个局面有了一个鸟瞰。
-
-===Original===
-
-He wondered whether Charley had ever intended going to Warria. He realised Charley would go off with the five pound note he had made him, Michael, get from Watty Frost, as well as with Paul’s opals. He began, to see clearly what that would mean, too﻿—Charley’s getting away with Paul’s opals. Paul would not be able to take Sophie away.﻿ ﻿…
-In the branches of a shrub nearby, a whitetail was crying plaintively: “Sweet pretty creature! Sweet pretty creature!” Michael remembered how it had cried like that on the day of Mrs. Rouminof’s funeral.
-Whether to go into the hut, tell Charley he knew what he had done, and demand the return of the opals, or let him get away with them, Michael had not decided, when Charley’s hand went to his pocket, and, as it closed over the package of opals, a smile of infantile satisfaction flitted across his face. That smile, criminal in its treachery, enraged Michael more than the deed itself. The candle Charley had been reading by guttered out. He stumbled about the room looking for another. After a while, as if he could not find one, he went back to his chair and settled into it. The room fell into darkness, lit only by the dim pane of the window by which Michael was standing.
-Michael’s mind seethed with resentment and anger. The thing he had prayed for, that his brain had ached over, had been arranged. Rouminof would not be able to take Sophie away. But Michael was too good a Ridge man not to detest Charley’s breach of the good faith of the Ridge. Charley had been accepted by men of the Ridge as one of themselves﻿—at least, Michael believed he had.
-George, Watty, the Crosses, and most of the other men would have confessed to reservations where Charley Heathfield was concerned. But as long as he had lived as a mate among them, they had been mates to him. Michael did not want Rouminof to have his stones if having them meant taking Sophie away, but he did not want him to lose them. He could not allow Charley to get away with them, with that smile of infantile satisfaction. If the men knew what he had done there would be little of that smile left on his face when they had finished with him. Their methods of dealing with rats were short and severe. And although he deserved all he got from them, Michael was not able to decide to hand Charley over to the justice of the men of the Ridge.
-
-===Chinese===
-
-他怀疑查利原本就压根没打算去沃里亚。他明白了：查利这一跑，卷走的不光有保罗的欧珀，还有那张五镑票子——他叫迈克尔、迈克尔出面从瓦蒂·弗罗斯特那儿支来的。这事会带来什么，他也渐渐看得清清楚楚——查利带着保罗的欧珀跑掉，保罗就带不走苏菲了。…
-近旁一丛灌木的枝上，一只白尾鸟哀哀地叫：“俏丽的小东西！俏丽的小东西！”迈克尔记起鲁米诺夫太太下葬那天，它也是这样叫。
-是进屋去，告诉查利他全知道了，逼他交出欧珀；还是任他卷了走——迈克尔还没拿定主意；这时，查利的手伸进口袋，往那包欧珀上一扣，脸上一抹孩子气的满足溜了过去。那一抹笑，背叛得那样罪，比偷窃本身更激怒了迈克尔。查利读书的那支蜡头烧尽，灭了。他在屋里跌跌撞撞另找蜡烛。找了一阵，像是没有，又回到椅子里坐下。屋子沉进黑暗，只剩迈克尔倚着的那扇窗透进来一点微光。
-迈克尔的心头翻煮着怨愤与怒火。他求过的、把他脑子都磨疼的事，居然这样成了。鲁米诺夫带不走苏菲了。可迈克尔到底是地道的里奇人：查利毁弃里奇的信义，叫他深恶。查利已被里奇人认作自己人——至少迈克尔信是。乔治、瓦蒂、克罗斯家和多数别的人，若被追问，都会认账：对查利·希思菲尔德存着保留；可只要他以伙计的身份在他们中间过活，他们便以伙计待他。迈克尔不愿鲁米诺夫拿回石头——若拿回意味着带走苏菲；可他也不愿他丢掉石头。他不能容查利揣着它们跑掉，脸上挂着一抹孩子气的满足。这事若让大伙儿知道了，等他们收拾完，他那张脸上就剩不下多少笑了。他们对矿耗子的办法，简短而狠。他罪有应得——这不错；可迈克尔下不了决心，把查利交到里奇人的公道手里。
-
-===Original===
-
-As he hesitated, wondering what to do, the sound of heavy, regular breathing came to him, and, looking through the window, he saw that Charley had done the last thing he intended to do﻿—he had fallen asleep in his chair.
-In a vivid, circling flash, Michael’s inspiration came to him. He went across to his hut, lighted a candle when he got indoors, and took the black pannikin he kept odd pieces of opal in, from the top of a bookshelf. There was nothing of any great value in the pannikin﻿—a few pieces of coloured potch which would have made a packet for an opal-buyer when he came along, and a rather good piece of stone in the rough he had kept as a mascot for a number of years﻿—that was all. Michael turned them over. He went to the corner shelf and returned to the table with a cigarette box the same size as the one Rouminof had kept his opals in. Michael took a piece of soiled wadding from a drawer in the table, rolled the stones in it, and fitted them into the box. He wrapped the tin in a piece of newspaper and tied it with string. Then he blew out his candle and went out of doors again.
-He made his way carefully over the shingles to Charley’s hut. When he reached it, he leaned against the wall, listening to hear whether Charley was still asleep. The sound of heavy breathing came slowly and regularly. Michael went to the back of the hut. There was no door to it. He went in, and slowly approached the chair in which Charley was sleeping.
-He could never come to any clear understanding with himself as to how he had done what he did. He knew only a sick fear possessed him that Charley would wake and find him, Michael, barefooted, like a thief in his house. But he was not a thief, he assured himself. It was not thieving to take from a thief.
-Charley stirred uneasily. His arm went out; in the dim light Michael saw it go over the pocket which held the packet of opal; his hand clutch at it unconsciously. Sweating with fear and the nervous tension he was under, Michael remained standing in the darkness. He waited, wondering whether he would throw off Charley’s hand and snatch the opal, or whether he would stand till morning, hesitating, and wondering what to do, and Charley would wake at last and find him there. He had decided to wrench Charley’s arm from the pocket, when Charley himself flung it out with a sudden restless movement.
-
-===Chinese===
-
-他正踌躇着不知怎么办，一阵沉厚的、匀净的鼾息传了过来；他从窗口望进去：查利把他打算做的最后一件事也做完了——他在椅子里睡着了。
-一道又亮又旋转的闪光，灵感落到了迈克尔头上。他回到自己屋里，进门点起蜡烛，从书架顶上取下那只装零碎欧珀的小黑铁罐。罐里没有值大钱的东西——几块带矿彩的母岩，收购商来了能打成一包；还有一块相当好的粗料，他当吉祥物留了多年——就这些。迈克尔把它们翻检了一遍。他走到墙角架子前，拿回来一只香烟铁罐，同鲁米诺夫装欧珀那只一般大小。迈克尔从桌子抽屉里取出一块用旧了的软棉，把石头卷起，装进罐里。他用报纸把铁罐包上，拿绳捆好。随后吹熄蜡烛，又出了门。
-他小心地踩着碎石走到查利屋前。到了墙根，他靠着听：查利还睡得沉吗？鼾息缓缓地、匀匀地传来。迈克尔绕到屋后。后头没有门。他进去，慢慢挨近查利睡着的那把椅子。
-他是怎么把事情做完的，他后来始终没能同自己说清。他只记得当时一股病态的怕攥着他：查利会醒，会发现他迈克尔赤着脚、像个贼似的站在他屋里。可他不是贼，他给自己断言。从贼手里拿回来，不算偷。
-查利不安生地动了动。一条胳膊伸了出去；微光里，迈克尔看见它搭上了揣着欧珀的口袋；那只手在睡梦里无意识地抓住了它。迈克尔出了一身汗——怕的汗，加上神经绷出来的汗——在黑暗里立着。他等着，不知自己是该掰开查利的手、把欧珀夺过来，还是就这样立到天亮，犹犹豫豫、不知如何是好，直到查利终于醒来、发现他站在这儿。他刚拿定主意要拧开那条胳膊，查利自己一个翻身，猛地把它甩了出去。
-
-===Original===
-
-In an instant, almost mechanically, Michael’s hand went to the pocket. He lifted the packet there and put his own in its place.
-The blood was booming in his ears when he turned to the door. A sense of triumph unnerved him more than the execution of his inspiration. Charley muttered and called out in his sleep as Michael passed through the doorway.
-Then the stars were over him. Michael drew a deep breath of the night air and crossed to his own hut, the package of opal under his coat. Just as he was entering he drew back, vaguely alarmed. A movement light as thistledown seemed to have caught his ear. He thought he had detected a faint shifting of the shingle nearby. He glanced about with quick apprehension, went back to Charley’s hut, listened, and looked around; but Charley was still sleeping. Michael walked back to his own hut. There was no sight or sound of a living thing in the wan, misty moonlight of the dawn, except the whitetail which was still crying from a wilga near Charley’s hut.
-The package under his coat felt very heavy and alive when he returned to his own hut. Michael was disturbed by that faint sound he had heard, or thought he had heard. He persuaded himself he had imagined it, that in the overwrought state of his sensibilities the sound of his own breath, and his step on the stones, had surprised and alarmed him. The tin of opals burned against his body, seeming to scar the skin where it pressed. Michael sickened at the thought of how what he had done might look to anyone who had seen him. But he put the thought from him. It was absurd. He had looked; there was no one about﻿—nothing. He was allowing his mind to play tricks with him. The success of what he had done made him seem like a thief. But he was not a thief. The stones were Rouminof’s. He had taken them from Charley for him, and he would not even look at them. He would keep them for Paul.
-If Charley got away without discovering the change of the packets, as he probably would, in the early morning and in his excitement to catch the coach, he would be considered the thief. Rouminof would accuse him; Charley would know his own guilt. He would not dare to confess what he had done, even when he found that his package of opal had been changed. He would not know when it had been changed. He would not know whether it had been changed, perhaps, before he took it from Rouminof.
-
-===Chinese===
-
-说时迟，迈克尔的手几乎是机械地探进了口袋。他拎出那包，把自己那包塞了进去。
-转身朝门口走时，血在他耳朵里轰鸣。一种得胜之感，比刚才那场灵感的执行，更抽空了他的力气。迈克尔穿过门洞时，查利在睡梦里咕哝、喊叫。
-随后星星又在他头顶了。迈克尔深深吸了一口夜气，回到自己屋里，那包欧珀揣在外衣底下。正进门，他猛地缩回，莫名地心惊。一阵轻得像蒲公英绒毛的动静，仿佛擦过他的耳朵。他觉得自己察觉到近旁碎石极轻地一响。他惊疑地四下扫了一眼，又折回查利屋前，听了听，看了看；查利还睡着。迈克尔走回自己屋里。黎明惨淡带雾的月光下，没有一个活物的影、一声活物的响，只有那只白尾鸟，还在查利屋旁一棵威尔加树（wilga）上哀叫。
-回到自己屋里，外衣底下那包东西沉甸甸的，像活的。迈克尔叫他听见、或自以为听见的那声轻响搅得心神不定。他说服自己是幻听：神经绷过了头，自己的呼吸、自己的脚步落在石头上，就把他惊了、吓了。那罐欧珀贴着身子发烫，像要把抵着的皮肤烙出印。一想到自己方才的作为落在旁人眼里会是什么样，迈克尔就发呕。可他把这念头推开。荒唐。他望过了；四下没人——什么也没有。他这是纵容自己的心变戏法。事情办成了，倒显得他自己像贼。可他不是贼。石头是鲁米诺夫的。他替他从查利手里拿了回来，连看都不会看一眼。他要替保罗存着。
-查利若没察觉两包对换——多半不会，清早手忙脚乱赶班车——那跑掉的贼，名头就落在查利头上。鲁米诺夫会告他；查利自己心里有鬼。等他发现那包欧珀换了，他也不敢声张自己干的事。他不会知道几时换的。说不定，他连是不是从鲁米诺夫身上拿的时候就换了，都不知道。
-
-===Original===
-
-Charley might recognise the stones in that packet he had done up, Michael realised; but he did not think so. Charley was not much of a judge of opal. Michael did not think he would remember the few scraps of sun-flash they had come on together, and Charley had never seen the mascot he had put into the packet, with a remnant of feeling for the memory of their working days together.
-Michael did not light the candle when he went into his hut again. He threw himself down on the bed in his clothes; he knew that he would not sleep as he lay there. His brain burned and whirled, turning over the happenings of the night and their consequences, likely and unlikely. The package of opal lay heavy in his pocket. He took it out and dropped it into a box of books at the end of the room.
-He did not like what he had done, and yet he was glad he had done it. When he could see more clearly, he was glad, too, that he had grasped this opportunity to control circumstances. A reader and dreamer all his days, he had begun to be doubtful of his own capacity for action. He could think and plan, but he doubted whether he had strength of will to carry out purposes he had dreamed a long time over. He was pleased, in an odd, fierce way, that he had been able to do what he thought should be done.
-“But I don’t want them.﻿ ﻿… I don’t want the cursed stones,” he argued with himself. “I’ll give them to him﻿—to Paul, as soon as I know what ought to be done about Sophie. She’s not old enough to go yet﻿—to know her own mind﻿—what she wants to do. When she’s older she can decide for herself. That’s what her mother meant. She didn’t mean for always﻿ ﻿… only while she’s a little girl. By and by, when she’s a woman, Sophie can decide for herself. Now, she’s got to stay here﻿ ﻿… that’s what I promised.”
-“And Charley,” he brooded. “He deserves all that’s coming to him﻿ ﻿… but I couldn’t give him away. The boys would half kill him if they got their hands on to him. When will he find out? In the train, perhaps﻿—or not till he gets to Sydney.﻿ ﻿… He’ll have my fiver, and the stones to go on with﻿—though they won’t bring much. Still, they’ll do to go on with.﻿ ﻿… Paul’ll be a raving lunatic when he knows﻿ ﻿… but he can’t go﻿—he can’t take Sophie away.”
-
-===Chinese===
-
-查利兴许认得出他包过的那些石头，迈克尔想；可他不认为。查利算不得鉴定欧珀的行家。他们俩一起撞见的那几片带日光闪的小料，迈克尔料他记不住；至于他塞进包里的那块吉祥石，查利更是从没见过——塞的时候，还带着一点对他们合伙岁月的念旧。
-迈克尔再进屋时，没有点蜡烛。他和衣往床上一倒；他知道这样躺着也睡不着。脑子烧着、旋着，把这一夜的事翻来覆去，把它们或近或远的后果翻来覆去。那包欧珀在口袋里沉甸甸的。他掏出来，丢进屋脚那箱书里。
-他不喜欢自己干下的事，可又庆幸干了。等看得更清了，他还庆幸自己抓住这个机会，把局面攥在了手里。他读了半辈子书、做了半辈子梦，早开始疑心自己没有行动的本事。他会想、会谋划；可一个盘算了很久的目的，他有没有意志的力气去兑现，他疑心。如今他办成了他认为该办的事，心里有一种古怪的、凶狠的痛快。
-“可我不要它们。……我不要这些倒霉石头，”他同自己争辩。“我会还给他的——还给保罗，等我把苏菲的事该拿的主意拿定。她还小，还不到走的年纪——还认不清自己的心思——认不清自己要什么。等她大了，她自己能定。她母亲就是这个意思。她不是要拦到永远……只在她还是小姑娘的时候。往后，等她成了女人，苏菲自己定。现在，她得留下……这是我答应了的。”
-“再说查利，”他又琢磨。“他落什么都是活该……可我不能把他交出去。小伙子们逮住他，不把他打个半死。他几时会发现呢？兴许在火车上——兴许到了悉尼才发现。……他手里还有我那张五镑，还有那包石头顶着——虽说卖不了几个钱，总够他撑一阵。……保罗知道了，准得疯。……可他走不成了——带不走苏菲了。”
-
-===Original===
-
-His brain surged over and over every phrase: his state of mind since he had seen Charley and Paul on the road together; every argument he had used with himself. He could not get away from the double sense of disquiet and satisfaction.
-An hour or two later he heard Charley moving about, then rush off down the track, sending the loose stones flying under his feet as he ran to catch the coach.
-
-===Chinese===
-
-脑子里，那一夜的心境、他对用过的每一条道理，一句句翻涌了又翻涌。他挣不脱那股又不安、又痛快的双重滋味。
-一两个钟头后，他听见查利起身走动，随后一阵风似的冲下小径，一路跑着赶班车，把松石子踢得四下乱飞。
-
-### IX / 九
-===Original===
-
-Darling pea was lying in purple and magenta patches through the long grass on the tank paddock when Sophie went with Ella and Mirry Flail to gather wild flowers there.
-Wild flowers did not grow anywhere on Fallen Star as they did in the tank paddock. It was almost a place of faery to children of the Ridge. The little ones were not allowed to go there by themselves for fear they might fall into the waterhole which lay like a great square lake in the middle of it, its steep, well-set-up banks of yellow clay, ruled with the precision of a diagram in geometry. The water was almost as yellow as the banks, thick and muddy looking; but it was good water, nothing on earth the matter with it when you had boiled it and the sediment had been allowed to settle, everybody on Fallen Star Ridge was prepared to swear. It had to be drawn up by a pump which was worked by a donkey engine, Sam Nancarrow, and his old fat roan draught mare, and carted to the township when rainwater in the iron tanks beside the houses in Fallen Star gave out.
-During a dry season, or a very hot summer, all hands turned out to roof the paddock tank with tarpaulins to prevent evaporation as far as possible and so conserve the township’s water supply. On a placard facing the roadway a “severe penalty” was promised to anyone using it without permission or making improper use of it.
-Ella and Mirry were gathering sago flower﻿—“wild sweet Alice,” as they called candytuft﻿—yellow eye-bright, tiny pink starry flowers, bluebells, small lavender daisies, taller white ones, and yellow daisies, as well as Darling pea; but Sophie picked only long, trailing stalks of the pea. She had as many as she could hold when she sat down to arrange them into a tighter bunch.
-Mirry and Ella Flail had always been good friends of Sophie’s. Potch and she had often gone on excursions with them, or to the swamp to cart water when it was scarce and very dear in the township. And since Potch had gone to work Sophie had no one to go about with but Mirry and Ella. She pleased their mother by trying to teach them to read and write, and they went noodling together, or gathering wild flowers. Sophie was three or four years older than Mirry, who was the elder of the two Flails; she felt much older since her mother’s death nearly a year ago, and in the black dress she had worn since then.
-
-===Chinese===
-
-苏菲同埃拉、米丽·弗莱尔到蓄水塘围场采野花时，长长的草丛里，一片紫一片洋红地铺着达令豌豆（Darling pea）。
-落星别处，野花都不如蓄水塘围场里长得盛。对里奇的孩子，那几乎是一处仙乡。小娃娃不许独自去，怕掉进围场正中那口大水塘——方方正正像一面湖，黄泥的塘壁又陡又齐整，画几何图一般精准。水色几乎同塘壁一样黄，浓浊带泥；可那是好水，烧开了、澄了底，天底下挑不出毛病——落星里奇人人愿意起誓。水得靠泵抽——泵由一台小驴油机、萨姆·南卡罗和他那匹肥肥的老沙色挽马拉着；落星各家的铁皮雨水罐见了底，水就用车拉进镇。
-旱季或酷暑，全体出动，拿帆布把塘口遮严，能少蒸发多少是多少，保住镇上的水。朝大路立着一块告示牌：擅用此水或用水不当者，“严惩不贷”。
-埃拉同米丽采的是西米花——她们管糖果花叫“野甜艾丽斯”——还有黄小米草、细粉的星形小花、风铃草、高些的白雏菊和黄雏菊，外加达令豌豆；苏菲单采豌豆那长长的、拖蔓的花枝。她采了满满一抱，坐下来把它们拢成一束更紧的。
-米丽同埃拉·弗莱尔一向是苏菲的好朋友。波奇同她常同她们结伴出游，或水金贵时同去沼泽拉水。波奇上工之后，苏菲能四处做伴的，就只有米丽同埃拉了。她教她们读书写字，讨得了她们母亲的欢心；她们一同去捡矿，或采野花。苏菲比米丽大三四岁——米丽是弗莱尔家两姐妹中的老大；母亲去世快一年了，她又一直穿着那身黑衣，觉得自己比米丽大了许多。
-
-===Original===
-
-She was just seventeen, and had put her hair up into a knot at the back of her head. That made her feel older, too. But she still liked to go for walks and wanderings with Ella and Mirry. They knew so much about the birds and flowers, the trees, and the ways of all the wild creatures: they were such wild creatures themselves.
-They came running to her, crying excitedly, their hands filled with flowers, shedding them as they ran. Then, collapsing in the grass beside Sophie, Mirry rolled over on her back and gazed up into the sky. Ella, squatting on her thin, sunburnt little sticks of legs, was arranging her flowers and glancing every now and then at Sophie with shy, loving glances.
-Sophie wondered why she had nothing of her old joyous zest in their enterprises together. She used to be as wild and happy as Mirry and Ella on an afternoon like this. But there was something of the shy, wild spirit of a primitive people about Mirry and Ella, she remembered, some of their blood, too. One of their mother’s people, it was said, had been a native of one of the river tribes.
-Mirry had her mother’s beautiful dark eyes, almost green in the light, and freckled with hazel, and her pale, sallow skin. Ella, younger and shyer, was more like her father. Her skin was not any darker than Sophie’s, and her eyes blue-grey, her features delicate, her hair golden-brown that glinted in the sun.
-“Sing to us, Sophie,” Mirry said.
-Sophie often sang to them when she and Ella and Mirry were out like this. As she sat with them, dreaming in the sunshine, she sang almost without any conscious effort; she just put up her chin, and the melodies poured from her. Hearing her voice, as it ran in ripples and eddies through the clear, warm air, hung and quivered and danced again, delighted her.
-Ella and Mirry listened in a trance of awe, reverence, and admiration. Sophie had a dim vision of them, wide-eyed and still, against the tall grass and flowers.
-“My! You can sing, Sophie! Can’t she, Ella?”
-Ella nodded, gazing at Sophie with eyes of worshipping love.
-“They say you’re going away with your father﻿ ﻿… and you’re going to be a great singer, Sophie,” Mirry said.
-“Yes,” Sophie murmured tranquilly, “I am.”
-A bevy of black and brown birds flashed past them, flew in a wide half-circle across the paddock, and alighted on a dead tree beyond the fence.
-“Look, look!” Mirry started to her feet.
-
-===Chinese===
-
-她刚满十七，头发已绾成髻盘在脑后。这也叫她觉得自己大了。可她仍然喜欢同埃拉、米丽一起散步、乱逛。她们懂那么多鸟和花、懂树、懂一切野物的习性：她们自己就是那样的野物。
-她们朝她跑来，兴奋地喊，满手的花，一路跑一路掉。跑到跟前，米丽一屁股摔进苏菲旁边的草里，四仰八叉望着天。埃拉蹲在两条晒得黢黑的细棍腿上，理着她的花，不时抬起眼，羞怯而爱慕地瞟一瞟苏菲。
-苏菲纳闷，自己从前同她们一起疯玩的那股快活劲，怎么一点也没有了。像这样的下午，她从前同米丽、埃拉一样野、一样乐。可米丽同埃拉身上，带着一种原始民族羞怯的野灵——她想起来——也带着那个民族的血。据说她们母亲一族里，有一位是河畔部落的原住民。
-米丽得了母亲那双美丽的黑眼睛——光里几乎发绿，缀着榛色碎点——同她那苍白蜡黄的脸色。埃拉小些、腼腆些，更像父亲：皮肤不比苏菲黑，眼睛蓝灰，眉眼细巧，金褐色的头发在太阳里发亮。
-“给我们唱一个吧，苏菲。”米丽说。
-苏菲同她们这样出来时，常给她们唱。她同她们坐在太阳地里出神，唱起来几乎不费一点心力；下巴一抬，调子便从她身上流出来。听自己的嗓音在清暖的空气里流成涟漪和涡旋、悬住、颤动、又舞起来，她自己心里也欢喜。
-埃拉同米丽听得入了定，敬畏、虔敬、叹慕。苏菲恍惚看见她们俩：睁大眼睛，一动不动，衬在高草和花上。
-“天哪！你真能唱，苏菲！是不是，埃拉？”
-埃拉点头，用崇拜爱慕的眼睛望着苏菲。
-“她们说你要同你爹走了……还说你要当大歌唱家呢，苏菲。”米丽说。
-“是，”苏菲安安静静地低声说，“我要当。”
-一群黑褐色的鸟儿掠过她们头顶，飞出一道大大的半圆，落在栅栏外一棵枯树上。
-“看，看！”米丽一跃而起。
-
-===Original===
-
-“A happy family! I wonder, are the whole twelve there?”
-She counted the birds, which were calling to each other with little shrill cries.
-“They’re all there!” she announced. “Twelve of them. Mother says in some parts they call them the twelve apostles. Sing again, Sophie,” she begged.
-Ella smiled at Sophie. Her lips parted as though she would like to have said that, too; but only her eyes entreated, and she went on putting her flowers together.
-As she sang, Sophie watched a pair of butterflies, white with black lines and splashes of yellow and scarlet on their wings, hovering over the flowered field of the paddock. She was so lost in her singing and watching the butterflies, and the children were so intent listening to her, that they did not hear a horseman coming slowly towards them along the track. As he came up to them, Sophie’s rippling notes broke and fell to earth. Ella saw him first, and was on her feet in an instant. Mirry and she, their wild instinct asserting itself, darted away and took cover behind the trunks of the nearest trees.
-Sophie looked after them, wondering whether she would follow them as she used to; but she felt older and more staid now than she had a year ago. She stood her ground, as the man, who was leading his horse, came to a standstill before her.
-She knew him well enough, Arthur Henty, the only son of old Henty of Warria Station. She had seen him riding behind cattle or sheep on the roads across the plains for years. Sometimes when Potch and she had met him riding across the Ridge, or at the swamp, he had stopped to talk to them. He had been at her mother’s funeral, too; but as he stood before her this afternoon, Sophie seemed to be seeing him for the first time.
-A tall, slightly-built young man, in riding breeches and leggings, a worn coat, and as weathered a felt hat as any man on the Ridge wore, his clothes the colour of dust on the roads, he stood before her, smiling slightly. His face was dark in the shadow of his hat, but the whole of him, cut against the sunshine, had gilded outlines. And he seemed to be seeing Sophie for the first time, too. She had jumped up and drawn back from the track when the Flails ran away.
-
-===Chinese===
-
-“一家子！我瞧瞧，十二只全在不在？”
-她数着那些鸟——它们正尖声细语地彼此呼叫。
-“全在！”她宣布。“十二只。妈说有些地方管它们叫十二使徒。再唱一个吧，苏菲。”她央求。
-埃拉朝苏菲笑。她嘴唇动了动，像也想说这一句；可只有眼睛在恳求，手上仍一朵一朵扎她的花。
-唱着歌，苏菲望着一对蝴蝶——白翅，翅上黑纹，泼着黄和猩红的斑点——在围场的花野上盘旋。她唱得太入神、看蝴蝶太入神，孩子们听得太专心，谁都没听见一个骑马人沿小径缓缓过来。他到跟前时，苏菲流水的歌声戛然跌落。埃拉头一个看见，一眨眼跳了起来。她同米丽野性发作，嗖地窜开，躲到最近几棵树的树干后头。
-苏菲望着她们，寻思自己要不要照从前那样跟了去；可她觉得自己比一年前大了、稳了。她站在原地——那人牵着他的马，在她面前停住。
-她认得他：阿瑟·亨蒂，沃里亚牧场的老板老亨蒂的独子。这些年，她常看见他赶着牛群羊群，走在平原的大路上。有时她同波奇在里奇、在沼泽边撞见他，他会停下来说几句。母亲的葬礼上他也在；可这天下午立在她面前，苏菲却像头一回看见他。
-一个瘦高条的年轻人，马裤绑腿，一件旧上衣，一顶同里奇任何汉子一样风霜的毡帽，一身衣裳是大路上尘土的颜色，立在她面前，微微地笑。他的脸在帽影里发暗，可整个人剪影在太阳上，轮廓镀着金边。他也像头一回看见苏菲。弗莱尔家姐妹跑开时，她已跳起来、从小径上退开。
-
-===Original===
-
-He could not believe that this tall girl in the black dress was the queer, elfish-like girl he had seen running about the Ridge, bare-legged, with feet in goatskin sandals, and in the cemetery on the Warria road, not much more than a year ago. Her elfish gaiety had deserted her. It was the black dress gave her face the warm pallor of ivory, he thought, made her look staider, and as if the sadness of all it symbolised had not left her. But her eyes, strange, beautiful eyes, the green and blue of opal, with black rings on the irises and great black pupils, had still the clear, unconscious gaze of youth; her lips the sweet, sucking curves of a child’s.
-They stood so, smiling and staring at each other, a spell of silence on each.
-Sophie had dropped half her flowers as she sprang up at the sound of someone approaching. She had clutched a few in one hand; the rest lay on the grass about her, her hat beside them. Henty’s eyes went to the trees round which Mirry and Ella were peeping.
-“They’re wild birds, aren’t they?” he said.
-Sophie smiled. She liked the way his eyes narrowed to slits of sunshine as he smiled.
-“Are you going to sing, again?” he asked hesitatingly.
-Sophie shook her head.
-“My mother’s awfully fond of that stuff,” Henty said, looking at the Darling pea Sophie had in her hand. “We haven’t got any near the homestead. I came into the paddock to get some for her.”
-Sophie held out her bunch.
-“Not all of it,” he said.
-“I can get more,” she said.
-He took the flowers, and his vague smile changed to one of shy and subtle understanding. Ella and Mirry found courage to join Sophie.
-“Where’s Potch?” Henty asked.
-“He’s working with Michael,” Sophie said.
-“Oh!” he exclaimed, and stood before her awkwardly, not knowing what to talk about.
-He was still thinking how different she was to the little girl he had seen chasing goats on the Ridge no time before, and wondering what had changed her so quickly, when Sophie stooped to pick up her hat. Then he saw her short, dark hair twisted up into a knot at the back of her head. Feeling intuitively that he was looking at the knot she was so proud of, Sophie put on her hat quickly. A delicate colour moved on her neck and cheeks. Arthur Henty found himself looking into her suffused eyes and smiling at her smile of confusion.
-“Well, we must be going now,” Sophie said, a little breathlessly.
-
-===Chinese===
-
-他不能相信，这个穿黑裙的高挑姑娘，就是他见过满里奇跑的那个古怪小妖精——光着腿，脚上一双羊皮凉鞋，一年多一点之前，还在沃里亚大路的墓园里见过。她那小妖精的欢快不见了。是这条黑裙给了她那张脸象牙的暖白，他想，叫她看着稳沉了，也像它所象征的那份哀伤，一直没有离开她。可她的眼睛——又奇又美的眼睛，欧珀的绿与蓝，虹膜上一圈黑线，瞳仁又大又黑——仍带着少年那种清亮无觉的注视；嘴唇还是孩子家那种甜甜的、微嘟的曲线。
-两人这样立着，相视而笑，又彼此打量，各带着一段沉静的着魔。
-听到有人来，苏菲跳起时撒了半怀的花。一只手里攒了几枝；其余的散在她四围草上，帽子也躺在旁边。亨蒂的眼睛瞟向米丽同埃拉探头探脑的那几棵树。
-“是两只野鸟，对吧？”他说。
-苏菲笑了。她喜欢他一笑、眼睛就眯成两道细缝的阳光的样子。
-“还要再唱吗？”他迟疑着问。
-苏菲摇头。
-“我母亲顶喜欢这花，”亨蒂说，看着苏菲手里的达令豌豆。“宅子附近一株也没有。我进这围场，就是给她采一点。”
-苏菲把花递过去。
-“全给我？”他说。
-“我再采就是。”她说。
-他接了花，脸上那含糊的笑，变成一丝羞怯而微妙的会心。埃拉同米丽壮起胆子凑了回来。
-“波奇呢？”亨蒂问。
-“他同迈克尔干活。”苏菲说。
-“哦！”他应了一声，局促地立在她面前，不知说什么好。
-他还在想，她同不久前他在里奇追山羊看的那小姑娘多么不一样，想是什么把她变得这样快；这时苏菲俯身去拾帽子。他看见她那头短短的黑发在脑后绾成了髻。苏菲直觉到他在看那个髻——她正得意的髻——赶紧把帽子扣上。一抹薄薄的红晕爬上她的脖颈和脸颊。阿瑟·亨蒂发觉自己正望进她微湿的眼睛，正对着她那份慌乱的笑而笑。
-“呃，我们该回去了。”苏菲说，微微有些气喘。
-
-===Original===
-
-Henty said that he was going into the New Town and would walk along part of the way with her. He tucked the flowers Sophie had given him into his saddlebag, and she and the children turned down the track. Ella, having found her tongue, chattered eagerly. Arthur Henty strolled beside them, smoking, his reins over his arm. Mirry wanted to ride his horse.
-“Nobody rides this horse but me,” Henty said. “She’d throw you into the middle of next week.”
-“I can ride,” Mirry said; “ride like a flea, the boys say.”
-She was used to straddling any pony or horse her brothers had in the yard, and they had a name as the best horse-breakers in the district.
-Henty laughed. “But you couldn’t ride Beeswing,” he said. “She doesn’t let anybody but me ride her. You can sit on, if you like; she won’t mind that so long as I’ve got hold of her.”
-The stirrup was too high for Mirry to reach, so he picked her up and put her across the saddle. The mare shivered and shrank under the light shock of Mirry’s landing upon her, but Arthur Henty talked to her and rubbed her head soothingly.
-“It’s all right﻿ ﻿… all right, old girl,” he muttered. “Think it was one of those stinging flies? But it isn’t, you see. It’s only Mirry Flail. She says she’s a flea of a rider. But you’d learn her, wouldn’t you, if you got off with her by yourself?”
-Ella giggled softly, peering at Mirry and Henty and at the beautiful golden-red chestnut he was leading. Ed Ventry had put Sophie on his coach horses sometimes. He had let her go for a scamper with Potch on an old horse or a likely colt now and then; but she knew she did not ride well﻿—not as Mirry rode.
-They walked along the dusty road together when they had left the tank paddock, Mirry chattering from Beeswing’s back, Sophie, with Ella clinging to one hand, on the other side of Henty. But Mirry soon tired of riding a led horse at a snail’s pace. When a sulphur-coloured butterfly fluttered for a few minutes over a wild tobacco plant, she slid from the saddle, on the far side, and was off over the plains to have another look at the butterfly.
-Ella was too shy or too frightened to get on the chestnut, even with Henty holding her bridle.
-“How about you, Sophie?” Arthur Henty asked.
-Sophie nodded, but before he could help her she had put her foot into the stirrup and swung into the saddle herself. Beeswing shivered again to the new, strange weight on her back.
-
-===Chinese===
-
-亨蒂说他要进新镇，可以陪她们走一段。他把苏菲给的花塞进鞍袋；她带着孩子们转下小径。埃拉开了口匣子，叽叽喳喳说个不停。阿瑟·亨蒂抽着烟，缰绳搭在胳膊上，缓步走在旁边。米丽想骑他的马。
-“这马除了我谁也不驮，”亨蒂说。“她能把你甩到下礼拜三去。”
-“我会骑，”米丽说；“骑得像跳蚤，小伙子们都这么说。”
-她惯了跨坐她哥哥们圈在院里的随便什么马驹，他们家是全区有名的最好的驯马手。
-亨蒂笑了。“可你骑不了‘蜂翼’（Beeswing），”他说。“除了我她谁也不让上背。你可以坐一坐；只要我牵着她，她不碍事。”
-马镫太高，米丽够不着；他把她抱起来，横放上马鞍。米丽轻轻一落，母马一颤、一缩；阿瑟·亨蒂同她说话，揉她的头，安抚她。
-“没事……没事，好姑娘，”他喃喃道。“当是那种叮人的蝇子了？可不是，你瞧。只是米丽·弗莱尔。她说她骑马像只跳蚤。可要是你自个儿带她出去遛遛，你准能教会她，对不对？”
-埃拉轻轻咯咯地笑，偷眼看米丽、亨蒂，还有他牵着的这匹金红色的俊俏栗毛马。埃德·文特里有时把苏菲抱上他的班车马；偶尔也让她同波奇骑一匹老马或一匹看好的驹子撒欢；可她知道自己骑得不精——不像米丽那样。
-出了蓄水塘围场，他们一同走上尘土的大路：米丽在“蜂翼”背上说个没完，苏菲牵着埃拉，走在亨蒂另一边。可骑着匹被人牵着、蜗牛似的马，米丽很快就腻了。一只硫磺色的蝴蝶在一株野烟树上盘桓了几分钟，她从另一侧滑下鞍，跑过平原，又追蝴蝶去了。
-埃拉太腼腆、也太害怕，不敢上那匹栗毛马，哪怕亨蒂替她攥着缰绳。
-“你呢，苏菲？”阿瑟·亨蒂问。
-苏菲点头；不等他扶，她一脚踩进马镫，自己荡进了鞍子。“蜂翼”背上又压上这个新的、陌生的分量，又是一颤。
-
-===Original===
-
-Henty held her, muttering soothingly. They went on again.
-After a while, with a shy glance, and as if to please him, Sophie began to sing, softly at first, so as not to startle the mare, and then letting her voice out so that it rippled as easily and naturally as a bird’s. Henty, walking with a hand on the horse’s bridle beside her, heard again the song she had been singing in the tank paddock.
-Ella was supposed to be carrying Sophie’s flowers. She did not know she had dropped nearly half of them, and that they were lying in a trail all along the dusty road.
-Henty did not speak when Sophie had finished. His pipe had gone out, and he put it in his pocket. The stillness of her audience of two was so intense that to escape it Sophie went on singing, and the chestnut did not flinch. She went quietly to the pace of the song, as though she, too, were enjoying its rapture and tenderness.
-Then through the clear air came a rattle of wheels and jingle of harness. Mirry, running towards them from the other side of the road, called eagerly:
-“It’s the coach.﻿ ﻿… Mr. Ventry’s got six horses in, and a man with him!”
-Six horses indicated that a person of some importance was on board the coach. Henty drew the chestnut to one side as the coach approached. Mr. Ventry jerked his head in Henty’s direction when he passed and saw Arthur Henty with the Flail children and Sophie. The stranger beside him eyed, with a faint smile of amusement, the cavalcade, the girl in the black dress on the fine chestnut horse, the children with the flowers, and the young man standing beside them. The man on the coach was a clean-shaved, well-groomed, rather good-looking man of forty, or thereabouts, and his clothes and appearance proclaimed him a man of the world beyond the Ridge. His smile and stare annoyed Henty.
-“It’s Mr. Armitage,” Mirry said. “The young one. He’s not as nice as the old man, my father says﻿—and he doesn’t know opal as well﻿—but he gives a good price.”
-They had reached the curve of the road where one arm turns to the town and the other goes over the plains to Warria. Sophie slipped from the horse.
-“We’ll take the shortcut here,” she said.
-She stood looking at Arthur Henty for a moment, and in that moment Henty knew that she had sensed his thought. She had guessed he was afraid of having looked ridiculous trailing along the road with these children. Sophie turned away.
-
-===Chinese===
-
-亨蒂挽住她，喃喃地安抚。一行人又往前走。
-过了一阵，苏菲羞怯地瞟了他一眼，像是存心讨好他，唱起歌来——起初放得很轻，怕惊了母马，随后放开了嗓，让它流得像鸟鸣一样轻快自然。亨蒂一手挽着马缰走在她旁边，又听到了她在蓄水塘围场唱的那支歌。
-埃拉本该替苏菲抱着花。她不知道自己掉了快一半，那花在尘土的大路上撒了一路。
-苏菲唱完，亨蒂没有说话。他的烟斗灭了，他把它收进口袋。两个听众静得那样彻底，苏菲为了躲开那份静，只得接着唱；栗毛马一步不乱。她合着歌的步子静静地走，仿佛也在受用这份狂喜与温柔。
-随后，清亮的空气里传来车轮的隆隆和马具的叮当。米丽从路那头朝他们跑来，急切地喊：
-“班车来了。……文特里先生上了六匹马，旁边还坐着个生人！”
-上六匹马，说明车上坐着位要人。班车驶近，亨蒂把栗毛马拉到一边。经过时，文特里先生朝亨蒂这边扬了扬下巴——他看见了阿瑟·亨蒂同弗莱尔家孩子和苏菲。他身边的生人饶有兴味地微微含笑，打量这一小队人马：黑裙姑娘骑在漂亮的栗毛马上，捧花的孩子们，立在旁边的年轻人。车上那是个刮得干干净净、衣着考究、相貌相当英俊的男人，四十岁上下；那一身衣裳、那副气派，都宣告他是里奇外头那个大世界的人。他的笑和凝视惹恼了亨蒂。
-“是阿米蒂奇先生，”米丽说。“小阿米蒂奇。我爹说，他不如老先生那么和气——看欧珀的眼力也差些——可他给的价好。”
-他们走到大路的拐弯处：一岔进镇，一岔过平原去沃里亚。苏菲从马上滑下来。
-“我们抄这儿近道。”她说。
-她立定，望了阿瑟·亨蒂一眼；就在那一眼里，亨蒂知道她猜到了他的心思。她猜着了：他怕同这一群孩子一路走，落人笑话。苏菲转过身去。
-
-===Original===
-
-The young Flails bounded after her. Henty could hear their laughter when he had ridden out some distance along the road.
-From the slope of a dump Sophie saw him﻿—the chestnut and her rider loping into the sunset, and, looking after him, she finished her song.
-
-> “Caro nome che il mio cor festi primo palpitar,
-
-Le delizie dell’ amor mi dei sempre rammentar!
-
-Col pensier il mio desir a te sempre volerà,
-
-A fin l’ultimo sospir, caro nome, tuo sarà!”1
-
-The long, sweet notes and rippled melody followed Arthur Henty over the plains in the quiet air of late afternoon. But the afternoon had been spoilt for him. He was self-conscious and ill at ease about it all.
-
-===Chinese===
-
-小弗莱尔姐妹蹦蹦跳跳地追她去了。亨蒂骑行出去老远，还听得见她们的笑声。
-苏菲从一座废石堆的坡上望见他——栗毛马载着骑手，缓缓跑进落日里；她目送着他，唱完了那支歌：
-
-> “Caro nome che il mio cor festi primo palpitar，
-
-Le delizie dell' amor mi dei sempre rammentar！
-
-Col pensier il mio desir a te sempre volerà，
-
-A fin l'ultimo sospir， caro nome， tuo sarà！”1
-
-那悠长甜润的音符、流水的旋律，追着阿瑟·亨蒂越过平原，在傍晚清凉的空气里。可这个下午，对他已经败了兴。他为这一切害臊，浑身不自在。
-
-## Part I / 第一部
-===Original===
-
-
-
-===Chinese===
-
-第一部
-
-## Part II / 第二部
-===Original===
-
-
-
-===Chinese===
-
-第二部
-
-### V / 五
-===Original===
-
-Watty was winding dirt, standing by the windlass on the top of the dump over his and his mates’ mine, when he saw Paul coming along the track from the New Town. Paul was breaking into a run at every few yards, and calling out. Watty threw the mullock from his hide bucket as it came up, and lowered it again. He wound up another bucket. The creak of the windlass, and the fall of the stone and earth as he threw them over the dump, drowned the sound of Rouminof’s voice. As he came nearer, Watty saw that he was gibbering with rage, and crying like a child.
-While he was still some distance away, Watty heard him sobbing and calling out.
-He stopped work to listen as Paul came to the foot of Michael’s dump. Ted Cross, who was winding dirt on the top of Crosses’ mine, stopped to listen too. Old Olsen got up from where he lay noodling on Jun’s and Paul’s claim, and went across to Paul. Snowshoes, stretched across the slope near where Watty was standing, lifted his head, his turning of earth with a little blunt stick arrested for the moment.
-“They’ve took me stones!﻿ ﻿… Took me stones!” Watty heard Paul cry to Bill Olsen. And as he climbed the slope of Michael’s dump he went on crying: “Took me stones! Took me stones! Charley and Jun! Gone by the coach! Michael!﻿ ﻿… They’ve gone by the coach and took me stones!”
-Over and over again he said the same thing in an incoherent wail and howl. He went down the shaft of Michael’s mine, and Ted Cross came across from his dump to Watty.
-“Hear what he says, Watty?” he asked.
-“Yes,” Watty replied.
-“It gets y’r wind﻿—”
-“If it’s true,” Watty ventured slowly.
-“Seems to me it’s true all right,” Ted said. “Charley took him home last night. I went along with them as far as the turnoff. Paul was a bit on﻿ ﻿… and Archie asked me to keep an eye on him.﻿ ﻿… I was a bit on meself, too﻿ ﻿… but Charley came along with us﻿—so I thought he’d be all right.﻿ ﻿… Charley went off by the coach this morning.﻿ ﻿… Bill Olsen told me.﻿ ﻿… And Michael was reck’ning on him goin’ to Warria today, I know.”
-“That’s right!”
-“It’ll be hard on Michael!”
-Watty’s gesture, upward jerk of his chin, and gusty breath, denoted his agreement on that score.
-Ted went back to his own claim, and Watty slid down the rope with his next bucket to give his mates the news.
-
-===Chinese===
-
-瓦蒂正站在他和伙计们矿上废石堆顶的绞盘旁绞矿土，一眼望见保罗从新镇那头顺小径过来。保罗走不上几码就撒腿跑一段，一路喊。瓦蒂把皮桶绞上来倒掉废渣，又放下去；再绞上一桶。绞盘的吱呀声、石块泥土掀下废石堆的哗啦声，把鲁米诺夫的喊声全淹了。近了，瓦蒂才看清：他气得直哆嗦，又像个孩子似的哭。
-隔着一截路，瓦蒂就听见他又抽噎又喊。
-保罗走到迈克尔废石堆脚下，瓦蒂停了工听。特德·克罗斯——正绞着克罗斯家矿上的土——也停下听。老奥尔森从琼同保罗的矿地上趴着捡矿的地方爬起来，朝保罗走过去。雪鞋摊在瓦蒂近旁的坡上，抬起头，手里那根小钝棍翻土的动作停住了。
-“他们拿了我的石头！……拿了我的石头！”瓦蒂听见保罗同比尔·奥尔森哭喊。他爬着迈克尔废石堆的坡，一路哭喊：“拿了我的石头！拿了我的石头！查利和琼！坐班车跑了！迈克尔！……他们坐班车跑了，拿了我的石头！”
-同样这几句，他颠三倒四、嚎啕着说了一遍又一遍。他下到迈克尔的矿井里去了；特德·克罗斯从自家废石堆过来，到瓦蒂这边。
-“听见他说什么了吗，瓦蒂？”他问。
-“听见了。”瓦蒂答。
-“这口气堵得慌——”
-“要是真的。”瓦蒂慢慢地说。
-“我看假不了，”特德说。“昨晚是查利送他回家的。我陪他们走到岔口。保罗有点儿上头……阿奇又托我盯着他。……我自己也上了几分……可查利同我们一路——我想就该没事了。……查利今早坐班车走了。……比尔·奥尔森告诉我的。……再说迈克尔本打着他今天去沃里亚，我知道。”
-“可不！”
-“迈克尔可要难受了！”
-瓦蒂下巴一扬、长出一口气，表示在这一条上，他同意。
-特德回自己矿地去了；瓦蒂带着下一只桶溜下井绳，把这消息送给井下的伙计。
-
-===Original===
-
-It was nearly time to knock off for the midday meal, and before long men from all the claims were standing in groups hearing the story from Rouminof himself, or talking it over together.
-Michael had come up from his mine soon after Paul had gone down to him. The men had seen him go off down the track to the New Town, his head bent. They thought they knew why. Michael would feel his mate’s dishonour as though it were his own. He would not be able to believe that what Paul said was true. He would want to know from Peter Newton himself if it was a fact that Charley had gone out on the coach with Jun and two girls who had been at the hotel.
-Women were scarce on the opal fields, and the two girls who had come a week before to help Mrs. Newton with the work of the hotel had been having the time of their lives. Charley, Jun Johnson, and two or three other men, had been shouting drinks for them from the time of their arrival, and Mrs. Newton had made up her mind to send the girls back to town by the next coach. Jun had appropriated the younger of the two, a bright-eyed girl, and the elder, a full-bosomed, florid woman with straw-coloured hair, had, as the boys said, “taken a fancy to Charley.”
-Paul had already told his story once or twice when Cash Wilson, George, and Watty, went across to where he was standing, with half a dozen of the men about him. They were listening gravely and smoking over Paul’s recital. There had been ratting epidemics on the Ridge; but robbery of a mate by a mate had never occurred before. It struck at the fundamental principle of their life in common. There was no mistaking the grave, rather than indignant view men of the Ridge took of what Charley had done. The Ridge code affirmed simply that “a mate stands by a mate.” The men say: “You can’t go back on a mate.” By those two recognitions they had run their settlement. Far from all the ordinary institutions of law and order, they had lived and worked together without need of them, by appreciation of their relationship to each other as mates and as a fraternity of mates. No one, who had lived under and seemed to accept the principle of mateship, had ever before done as Charley had done.
-“But Charley Heathfield was never one of us really,” Ted Cross said. “He was always an outsider.”
-“That’s right, Ted,” George Woods replied. “We only stuck him on Michael’s account.”
-
-===Chinese===
-
-快到中午收工的时候了；不多久，各处矿地的人都三三两两站着，听鲁米诺夫本人讲这件事，或凑在一起议论。
-保罗下井不久，迈克尔就从矿里上来了。人们看见他低着头，顺小径下新镇去了。他们自以为知道为什么。伙计的耻辱，迈克尔会当成自己的。他不会相信保罗说的是真的。查利是不是真的同琼还有酒店里那两个姑娘一道坐班车走了，他要亲耳从彼得·牛顿嘴里问实。
-欧珀矿场上女人金贵；一星期前那两个来给牛顿太太帮工的姑娘，这几天享尽了福。打她们到，查利、琼·约翰逊和两三条汉子就轮着请她们喝；牛顿太太已拿定主意，下一班班车就把两个姑娘打发回城里去。琼占了小的那个——一个眼睛发亮的姑娘；大的那个——胸脯丰满、面色红润、一头麦黄色头发——用小伙子们的话说，“瞧上查利了”。
-卡什·威尔逊、乔治同瓦蒂过去时，保罗已把故事讲过一两遍；他站着，四周围了六七条汉子，都沉着脸听，抽着烟。里奇闹过矿耗子；可伙计偷伙计，开天辟地头一遭。这一刀，砍在他们共同生活的根本原则上。里奇人对查利这桩作为的观感，错不了：与其说是愤慨，不如说是凝重。里奇信条说得简单：“伙计护伙计。”汉子们说：“伙计，你背弃不得。”凭这两条认持，他们经营着这个定居点。远离寻常的法治与秩序，他们靠着对彼此这层伙计关系、这伙计兄弟会的体认，共同生活、共同劳作，不需要那些。而一个在伙计义气底下过活、看起来也认这份义气的人，从前谁也没干过查利干的这种事。
-“可查利·希思菲尔德本来就从来不是咱们一路人，”特德·克罗斯说。“他一向是个外路货。”
-“不假，特德，”乔治·伍兹应道。“咱们容他，全看迈克尔的面上。”
-
-===Original===
-
-Paul told George, Watty, and Cash the story he had been going over all the morning﻿—how he had gone home with Charley, how he remembered going along the road with him, and then how he had wakened on the floor of his own hut in the morning. Sophie was there. She was singing. He had thought it was her mother. He had called her﻿ ﻿… but Sophie had come to him. And she had abused him. She had called him “a dirty, fat pig,” and told him to get out of the way because she wanted to sweep the floor.
-He sobbed uncontrollably. The men sympathised with him. They knew the loss of opal came harder on Rouminof than it would have on the rest of them, because he was so mad about the stuff. They condoned the abandonment of his grief as natural enough in a foreigner, too; but after a while it irked them.
-“Take a pull at y’rself, Rummy, can’t you?” George Woods said irritably. “What did Michael say?”
-“Michael?” Paul looked at him, his eyes streaming.
-George nodded.
-“He did not say,” Paul replied. “He threw down his pick. He would not work any more﻿ ﻿… and then he went down to Newton’s to ask about Charley.”
-Two or three of the men exchanged glances. That was the way they had expected Michael to take the news. He would not have believed Paul’s story at first. They did not see Michael again that day. In the evening Peter Newton told them how Michael had come to him, asking if it was true Charley had gone on the coach with Jun Johnson and the girls. Peter told Michael, he said, that Charley had gone on the coach, and that he thought Rouminof’s story looked black against Charley.
-“Michael didn’t say much,” Peter explained, “but I don’t think he could help seeing what I said was true﻿—however much he didn’t want to.”
-Everybody knew Michael believed in Charley Heathfield. He had thought the worst that could be said of Charley was that he was a good-natured, rather shiftless fellow. All the men had responded to an odd attractive faculty Charley exercised occasionally. He had played it like a woman for Michael, and Michael had taken him on as a mate and worked with him when no one else would. And now, the men guessed, that Michael, who had done more than any of them to make the life of the Ridge what it was, would feel more deeply and bitterly than any of them that Charley had gone back on him and on what the Ridge stood for.
-
-===Chinese===
-
-保罗给乔治、瓦蒂和卡什，又讲了一遍他一上午翻来覆去讲的那套——他怎么同查利一路回家，怎么记得同他走在路上，又怎么清早在自己屋的地上醒来。苏菲在，正唱着歌。他还当是她母亲。他喊她……来的却是苏菲。她还骂了他，骂他“一头脏肥猪”，叫他让开，她要扫地。
-他抽噎得收不住。汉子们同情他。他们知道，丢了欧珀，落在鲁米诺夫身上，比落在他们谁身上都重，因为他迷这东西迷得疯。他们原也有他那点撒手不管的悲恸，算外国人使性子，情有可原；可时间一长，就叫他聒噪得心烦。
-“收一收你自己吧，‘酒鬼’，行不行？”乔治·伍兹没好气地说。“迈克尔怎么说？”
-“迈克尔？”保罗望着他，眼泪汪汪。
-乔治点头。
-“他什么也没说，”保罗答。“他把镐一撂。活也不干了……然后他就下牛顿家打听查利去了。”
-几条汉子交换了一下眼色。迈克尔是这个反应，他们早料到了。起初他不会信保罗的话。那天他们没再见到迈克尔。晚上，彼得·牛顿告诉他们：迈克尔来找过他，问查利是不是真同琼·约翰逊和那两个姑娘一道坐班车走了。彼得说，他告诉迈克尔：查利坐班车走了；鲁米诺夫这一状，他看对查利很黑。
-“迈克尔没多说什么，”彼得解释，“可我说的是实情，由不得他看不出——不管他多不愿意。”
-谁都知道，迈克尔信查利·希思菲尔德。他原以为查利顶多落人一句“好脾气、没算计”。查利偶尔放出一股奇异的讨喜劲儿，汉子们个个受过用。他对迈克尔，把这一手使得像个女人；迈克尔便收他做了伙计，在谁也不肯同他合伙的时候同他干。如今，汉子们猜想，这个把里奇生活造成今天这般、出力比谁都多的人，对查利背弃他、背弃里奇所代表的一切，会比他们谁都感得更深、更苦。
-
-===Original===
-
-All they imagined Michael was suffering in the grief and bitterness of spirit which come of misplaced faith, he was suffering. But they could not imagine the other considerations which had overshadowed grief and bitterness, the realisation that Sophie’s life had been saved from what looked like early wreckage, and the consciousness that the consequences of what Charley had done, had fallen, not on Charley, but on himself. Michael had lived like a child, with an open heart at the disposal of his mates always; and the sense of Charley’s guilt descending on him, had created a subtle ostracism, a remote alienation from them.
-He could not go to Newton’s in the evening and talk things over with the men as he ordinarily would have. He wandered over the dumps of deserted rushes at the Old Town, his eyes on the ground or on the distant horizons. He could still only believe he had done the best thing possible under the circumstances. If he had let Charlie go away with the stones, Sophie would have been saved, but Paul would have lost his stones. As it was, Sophie was saved, and Paul had not lost his stones. And Michael could not have given Charley away. Charley had been his mate; they had worked together. The men might suspect, but they could not convict him of being what he was unless they knew what Michael knew. Charley had played on the affection, the simplicity of Michael’s belief in him. He had used them, but Michael had still a lingering tenderness and sympathy for him. It was that which had made him put the one decent piece of opal he possessed into the parcel he had made up for Charley to take instead of Paul’s stones. It was the first piece of good stuff he had found on the Ridge, and he had kept it as a mascot﻿—something of a nest egg.
-Michael wondered at the fate which had sent him along the track just when Charley had taken Paul’s stones. He was perplexed and impatient of it. There would have been no complication, no conflict and turmoil if only he had gone along the track a little later, or a little earlier. But there was no altering what had happened. He had to bear the responsibility of it. He had to meet the men, encounter the eyes of his mates as he had never done before, with a reservation from them. If he could give the stones to Paul at once, Michael knew he would disembarass himself of any sense of guilt. But he could not do that.
-
-===Chinese===
-
-他们替迈克尔想见的那些苦——错付了信任才有的那种哀恸与辛酸——他一样不缺。可他们想不见另几重压过了哀恸与辛酸的心事：苏菲的一生，眼看要早早撞碎，如今被救下来了；还有那一层知觉：查利所为的后果，没有落在查利头上，落在了他自己头上。迈克尔活得像个孩子，一颗心永远向伙计们敞着；此刻，查利的罪压下来，在他心里造出了一种微妙的放逐，一种同他们的、远远的疏隔。
-晚上，他照旧不能去牛顿家同大伙儿议事。他在老镇那些废弃抢地场的废石堆间游荡，眼睛盯着地，或望着远远的地平线。他仍然只能相信：情势之下，他做的已是最好的。若任查利卷了石头走，苏菲保住了，保罗的石头却丢了。如今这样，苏菲保住了，保罗的石头也没丢。再说，迈克尔也不曾交得出查利。查利做过他的伙计；他们一同干过活。大伙儿可以疑，可不知道迈克尔知道的，就定不了他的罪。查利玩弄了迈克尔的感情、玩弄了他那份单纯的信任。他利用了它们；可迈克尔对他，至今还存着一缕温存与怜惜。正是它，叫迈克尔把自己仅有的那块像样的欧珀，塞进了他给查利顶替保罗石头的那一包。那是他在里奇找到的头一块好料，他留作吉祥物——也算一笔压箱底的家当。
-迈克尔纳罕命运：偏偏在查利拿保罗石头的当口，把他打发到那条小径上。他为此惶惑，为此烦躁。他只要晚走一步、或早走一步，哪来这些纠葛、这些冲突与煎熬。可事已如此，改不得了。他得扛起这份担。他得去见大伙儿，得迎着伙计们的眼睛——带着一桩瞒着他们的心事，这是从前没有过的。若能立刻把石头还给保罗，迈克尔知道，那身负罪之感便能卸下。可他做不到。
-
-===Original===
-
-He was afraid if Paul got possession of the opals again he would want to go away and take Sophie with him.
-Michael thought of taking Watty and George into his confidence, but to do so would necessitate explanations﻿—explanations which involved talking of the promise he had made Sophie’s mother and all that lay behind their relationship. He shrank from allowing even the sympathetic eyes of George and Watty to rest on what for him was wrapped in mystery and inexplicable reverence. Besides, they both had wives, and Watty was not permitted to know anything Mrs. Watty did not worm out of him sooner or later. Michael decided that if he could not keep his own confidence he could not expect anyone else to keep it. He must take the responsibility of what he had done, and of maintaining his position in respect to the opals until Sophie was older﻿—old enough to do as she wished with her life.
-As he walked, gazing ahead, a hut formed itself out of the distance before him, and then the dark shapes of bark huts huddled against the white cliff of dumps at the Three Mile, under a starry sky. A glow came from the interior of one or two of the houses. A chime of laughter, and shredded fragments of talking drifted along in the clear air. Michael felt strangely alone and outcast, hearing them and knowing that he could not respond to their invitation.
-In any one of those huts a place would be eagerly made for him if he went into it; eyes would lighten with a smile; warm, kindly greetings would go to his heart. But the talk would all be of the stealing of Rouminof’s opal, and of Charley and Jun, Michael knew. The people at the Three Mile would have seen the coach pass. They would be talking about it, about himself, and the girls who had driven away with Charley and Jun.
-Turning back, Michael walked again across the flat country towards the Ridge. He sat for a while on a log near the tank paddock. A drugging weariness permeated his body and brain, though his brain ticked ceaselessly. Now and again one or other of Rouminof’s opals flashed and scintillated before him in the darkness, or moved off in starry flight before his tired gaze. He was vaguely disturbed by the vision of them.
-When he rose and went back towards the town, his feet dragged wearily.
-
-===Chinese===
-
-他怕保罗一旦石头到手，又要走，又要带走苏菲。
-迈克尔想过把瓦蒂同乔治引为心腹；可那要解释——一解释，就得谈他对苏菲母亲许的诺，谈他们两人关系背后的一切。让乔治同瓦蒂那双再体谅不过的眼睛，落在他自己都觉得包裹着神秘与莫名的虔敬的东西上，他退缩了。再说，两人都有家室；瓦蒂太太迟早能从他嘴里套出的事，他一件也不许瓦蒂知道。迈克尔认定：连自己都守不住的机密，休想指望旁人守。他做的事，他担；在苏菲长大、大到能对自己的日子做主之前，他守着对这批欧珀的立场，也担。
-他走着，望着前方；远处的虚空里先凝出一间小屋，随后是三里矿区那面废石堆垒成的白崖下、挤作一团的树皮小屋的黑影，顶着满天星。一两间屋里透出光。一阵笑声、几缕碎语，在清夜里飘过来。听着它们、又知道自己应不了那份邀约，迈克尔感到奇异地孤单、被放逐。
-那些小屋，随便进哪一间，人家都会热切地给他腾地方；眼睛会亮起笑；温暖的问候会直落进他心里。可他知道，话头准是鲁米诺夫的欧珀被偷、查利和琼、还有同他们一道坐车跑掉的那两个姑娘。三里的人望得见班车驶过。他们正说这个，说他，说她们。
-迈克尔转身，又越过平坦的原野朝里奇走。他在蓄水塘围场近旁一根圆木上坐了一阵。一种麻醉似的倦透进他的身体和脑子，脑子却还在没完没了地走字。黑暗里，鲁米诺夫那些欧珀时不时有一块在他眼前闪亮、放光，或拖着星尾从他疲倦的眼前飞走。那幻影叫他隐隐不安。
-他起身回镇时，两只脚拖得沉重。
-
-===Original===
-
-There was a strange lightness at the back of his head, and he wondered whether he were walking in the fields of heaven, and smiled to think of that. At least one good thing would come of it all, he told himself over and over again﻿—Paul could not take Sophie away.
-The houses and stores of the New Town were all in darkness when he passed along the main street. Newton’s was closed. There were no lights in Rouminof’s or Charley’s huts as he went to his own door. Then a low cry caught his ear. He listened, and went to the back door of Charley’s hut. The cry rose again with shuddering gasps for breath. Michael stood in the doorway, listening. The sound came from the window. He went towards it, and found Potch lying there on the bunk with his face to the wall.
-He had not heard Michael enter, and lay moaning brokenly. Michael had not thought of Potch since the people at Newton’s told him that a few minutes, after the coach had gone Potch had come down to the hotel to cut wood and do odd jobs in the stable, as he usually did. Mrs. Newton said he stared at her, aghast, when she told him that his father had left on the coach. Then he had started off at a run, taking the shortcut across country to the Three Mile.
-Michael put out his hand. He could not endure that crying.
-“Potch!” he said.
-At the sound of his voice, Potch was silent. After a second he struggled to his feet, and stood facing Michael.
-“He’s gone, Michael!” he cried.
-“He might have taken you,” Michael said.
-“Taken me!” Potch’s exclamation did away with any idea Michael had that his son was grieving for Charley. “It wasn’t that I minded﻿—”
-Michael did not know what to say. Potch continued:
-“As soon as I knew, I went after him﻿—thought I’d catch up the coach at the Three Mile, and I did. I told him he’d have to come back﻿—or hand out that money. I saw you give it to him the other night and arrange about going to Warria.﻿ ﻿… Mr. Ventry pulled up. But *he*﻿ ﻿… set the horses going again. I tried to stop them, but the sandy bay let out a kick and they went on again.﻿ ﻿… The swine!”
-Michael had never imagined this stolid son of Charley’s could show such fire. He was trembling with rage and indignation. Michael rarely lost his temper, but the blood rushed to his head in response to Potch’s story. Restraint was second nature with him, though, and he waited until his own and Potch’s fury had ebbed.
-
-===Chinese===
-
-后脑勺那里，有一点古怪的轻飘；他疑心自己是不是正走在天国的田野上，想到这个，笑了。好歹有一桩好事会从这一切里出来，他一遍遍对自己说——保罗带不走苏菲了。
-他穿过大街时，新镇的住家铺子全黑着。牛顿家上了门。他走向自己家门时，鲁米诺夫同查利的小屋都没有灯。忽然，一声低低的哭喊进了他的耳朵。他立着听，然后走到查利小屋的后门口。哭声又起来了，夹着一阵阵地抽气。迈克尔立在门洞里听。声音在窗那头。他走过去，发现波奇趴在那边的铺板上，脸朝墙。
-他没听见迈克尔进来，还断断续续地哼着。自打牛顿家的人告诉他——班车开出去不过几分钟，波奇就照常到酒店劈柴、在马棚干零活——迈克尔就没想起过波奇。牛顿太太说，她告诉他他父亲坐班车走了，他瞪着她，吓傻了一样。随后他撒腿就跑，抄野地里的近道直奔三里。
-迈克尔伸出手。那哭声他受不了。
-“波奇！”他说。
-一听见他的嗓音，波奇静了。过了一秒，他挣扎着爬起来，立着面对迈克尔。
-“他走了，迈克尔！”他喊。
-“他本可以带上你的。”迈克尔说。
-“带上我！”波奇这一声，把迈克尔心里“儿子在哀悼查利”的念头扫了个干净。“我难受的不是这个——”
-迈克尔不知道说什么。波奇接着说：
-“我一知道，我就追去了——想着在三里能追上班车，也真追上了。我告诉他，他得回来——要不就把钱交出来。我瞧见你那晚给他钱了，还替他讲妥了去沃里亚的事。……文特里先生把车勒住了。可是*他*……又催马走。我想拦，那匹沙色马一脚踢开，车又走了。……畜生！”
-迈克尔从没想到，查利这个木讷的儿子能冒出这样的火。他气得、愤得直抖。迈克尔难得动火，可听着波奇的讲述，血也直往头上涌。不过克制是他的第二天性，他等着，等自己的和波奇的火都退了。
-
-===Original===
-
-Then he moved to leave the hut.
-“Come along,” he said.
-“Michael!”
-There was such breaking unbelief and joy in the cry. Michael turned and caught the boy’s expression.
-“You’re coming along with me, Potch,” he said.
-Potch still stood regarding him with a dazed expression of worshipful homage and gratitude. Michael put out his hand, and Potch clasped it.
-“You and me,” he said, “we both seem to be in the same boat, Potch.﻿ ﻿… Neither of us has got a mate. I’ll be wanting someone to work with now. We’d better be mates.”
-They went out of the hut together.
-
-===Chinese===
-
-随后他挪身要出屋。
-“跟我来。”他说。
-“迈克尔！”
-这一声里，有多少破碎的不敢信和欢喜。迈克尔回头，撞上了这孩子的神情。
-“你跟我一起来，波奇。”他说。
-波奇还立在那儿，用一种痴迷的、膜拜的、感激的神情望着他。迈克尔伸出手，波奇一把攥住。
-“你和我，”他说，“咱们俩看去是一条船上的人了，波奇。……俩人都没了伙计。往后我要人搭伙干活。咱们就做伙计吧。”
-两人一同走出了小屋。
-
-### VI / 六
-===Original===
-
-Michael and Potch were at work next morning as soon as the first cuckoos were calling. Michael had been at the windlass for an hour or thereabouts, when Watty Frost, who was going along to his claim with Pony-Fence Inglewood and Bully Bryant, saw Michael on the top of his dump, tossing mullock.
-“Who’s Michael working with?” he asked.
-Pony-Fence and Bully Bryant considered, and shook their heads, smoking thoughtfully.
-Snowshoes, where he lay sprawled across the slope of Crosses’ dump, glanced up at them, and the nickering wisp of a smile went through his bright eyes. The three were standing at the foot of the dump before separating.
-“Who’s Michael got with him?” Pony-Fence inquired, looking at Snowshoes.
-But the old man had turned his eyes back to the dump and was raking the earth with his stick again, as if he had not heard what was said. No one was deafer than Snowshoes when he did not want to hear.
-Watty watched Michael as he bent over the windlass, his lean, slight figure cut against the clear azure of the morning sky.
-“It’s to be hoped he’s got a decent mate this time﻿—that’s all,” he said.
-Pony-Fence and Bully were going off to their own claim when Potch came up on the rope and stood by the windlass while Michael went down into the mine.
-“Well!” Watty gasped, “if that don’t beat cockfighting!”
-Bully swore sympathetically, and watched Potch set to work. The three watched him winding and throwing mullock from the hide buckets over the dump with the jerky energy of a new chum, although Potch had done odd jobs on the mines for a good many years. He had often taken his father’s turn of winding dirt, and had managed to keep himself by doing all manner of scavenging in the township since he was quite a little chap, but no one had taken him on as a mate till now. He was a big fellow, too, Potch, seventeen or eighteen; and as they looked at him Watty and Pony-Fence realised it was time someone gave Potch a chance on the mines, although after the way his father had behaved Michael was about the last person who might have been expected to give him that chance﻿—much less take him on as mate.
-
-===Chinese===
-
-第二天早晨，头一声杜鹃刚啼，迈克尔同波奇就上了工。迈克尔在绞盘前干了一个钟头上下，瓦蒂·弗罗斯特——正同马栏·英格尔伍德和布利·布莱恩特往自家矿地去——望见迈克尔在废石堆顶上掀废渣。
-“迈克尔同谁搭伙呢？”他问。
-马栏同比利·布莱恩特想了想，摇摇头，若有所思地抽着烟。
-雪鞋摊在克罗斯家废石堆的坡上，抬眼扫了他们一下，那点笑意的细丝从明亮的眼睛里一掠而过。三人正立在废石堆脚下，还没分头。
-“迈克尔带了谁？”马栏问，望着雪鞋。
-可老人已把眼睛转回废石堆，又拿小棍扒土，像什么都没听见。不想听的雪鞋，天底下没有比他更聋的。
-瓦蒂望着迈克尔俯在绞盘上，瘦削的身影衬在清晨纯蓝的天上。
-“但愿这回他捞着个体面伙计——就这一句。”他说。
-马栏同比利刚要往自家矿地走，波奇顺井绳上来了，立在绞盘边，迈克尔下了井。
-“嚯！”瓦蒂倒抽一口气，“这可真开了眼了！”
-布利同情地骂了一句，看波奇开工。三人看着他绞土、掀废渣——那股子一阵一阵的猛劲，活像个新雏儿，虽说波奇在矿上打零工已有好些年。他常替父亲绞土；还从很小的时候起，就靠在镇上拾荒拾杂养活自己；可直到今天，没人收他做伙计。他还是个大个子，波奇，十七八了。望着他，瓦蒂同马栏都觉出来了：早该有人给波奇一个矿上的机会——虽说按他老子那番行径，天底下最不像会给他这个机会的，就是迈克尔；更别说收他做伙计了。
-
-===Original===
-
-Like father, like son, was one of those superstitions Ridge folk had not quite got away from, and the men who saw Potch working on Michael’s mine wondered that, having been let down by the father as badly as Charley had let Michael down, Michael could still work with Potch, and give him the confidence a mate was entitled to. But there was no piece of quixotism they did not think Michael capable of. The very forlornness of Potch’s position on the Ridge, and because he would have to face out and live down the fact of being Charley Heathfield’s son, were recognised as most likely Michael’s reasons for taking Potch on to work with him.
-Watty and Pony-Fence appreciated Michael’s move and the point of view it indicated. They knew men of the Ridge would endorse it and take Potch on his merits. But being Charley’s son, Potch would have to prove those merits. They knew, too, that what Michael had done would help him to tide over the first days of shame and difficulty as nothing else could have, and it would start Potch on a better track in life than his father had ever given him.
-Bully had already gone off to his claim when Watty and Pony-Fence separated. Watty broke the news to his mates when he joined them underground.
-“Who do y’ think’s Michael’s new mate?” he asked.
-George Woods rested on his pick.
-Cash looked up from the corner where he was crouched working a streak of green-fired stone from the red floor and lower wall of the mine.
-“Potch!” Watty threw out as George and Cash waited for the information.
-George swept the sweat from his forehead with a broad, steady gesture. “He was bound to do something nobody else’d ’ve thought of, Michael!” he said.
-“That’s right,” Watty replied. “Pony-Fence and Bully Bryant were saying,” he went on, “he’s had a pretty hard time, Potch, and it was about up to somebody to give him a leg-up﻿ ﻿… some sort of a start in life. He may be all right﻿ ﻿… on the other hand, there may not be much to him.﻿ ﻿…”
-“That’s right!” Cash muttered, beginning to work again.
-“But I reck’n he’s all right, Potch.” George swung his pick again. His blows echoed in the mine as they shattered the hard stone he was working on.
-Watty crawled off through a drive he was gouging in.
-At midday Michael and Charley had always eaten their lunches in the shelter where George Woods, Watty, and Cash Wilson ate theirs and noodled their opal.
-
-===Chinese===
-
-有其父必有其子——里奇人还没全甩掉这种迷信；看着波奇在迈克尔矿上干活的汉子们都想不透：叫老子坑得这样惨，迈克尔居然还能同波奇一起干，还把一个伙计应得的信任给他。可迈克尔身上，没有什么侠举是他们想不到的。波奇在里奇处境那份孤零，加上他必须硬着头皮活下去、活洗掉“查利·希思菲尔德之子”这个名分——这两条，大伙儿都认定，正是迈克尔收波奇搭伙的缘由。
-瓦蒂同马栏都激赏迈克尔这一手，激赏它背后的那副心肠。他们知道，里奇人会认可，会凭波奇本人待他。可他是查利的儿子，那点好处，他得自己证出来。他们也知道，迈克尔做的这件事，会帮波奇渡过头几天的羞耻与难关——别的什么都顶不上——还会把他引上一条比他父亲给过的都好的路。
-瓦蒂同马栏分头时，布利早去了自家矿地。瓦蒂下到井下伙计们那儿，把新闻一放。
-“猜猜迈克尔的新伙计是谁？”他问。
-乔治·伍兹拄着镐歇住。
-卡什从他那角落抬头——他正蹲着，从矿底红土和下层矿壁上剥一线绿火石。
-“波奇！”乔治同卡什等着下文，瓦蒂扚了出来。
-乔治一个宽宽的、稳稳的手势抹去额上的汗。“迈克尔嘛，总要干一件谁都想不到的事！”他说。
-“可不。”瓦蒂应道。“马栏同比利·布莱恩特方才还说，”他接着讲，“波奇这孩子够苦的，早该有人拉他一把……给他个人生里的一个起头。他也许行……话又说回来，他兴许也没多少货。…”
-“就是这话！”卡什咕哝，重新开了工。
-“可我看他行，波奇。”乔治又抡起镐。镐头砸碎他手底下那面硬石，在矿里铮铮回响。
-瓦蒂顺他掘的巷道爬走了。
-中午，迈克尔同查利一向是在那座凉棚里吃午饭的——乔治·伍兹、瓦蒂同卡什·威尔逊也在那儿吃、在那儿捡欧珀。
-
-===Original===
-
-They wondered whether Michael would join them this day. He strolled over to the shelter with Potch beside him as Watty and Cash, with a billy of steaming tea on a stick between them, came from the open fire built round with stones, a few yards from the mine.
-“Potch and me’s mates,” Michael explained to George as he sat down and spread out his lunch, his smile whimsical and serene over the information. “But we’re lookin’ for a third to the company. I reck’n a lot of you chaps’ luck is working on three. It’s a lucky number, three, they say.”
-Potch sat down beside him on the outer edge of the shelter’s scrap of shade.
-“See you get one not afraid to do a bit of work, next time﻿—that’s all I say,” Watty growled.
-The blood oozed slowly over Potch’s heavy, quiet face. Nothing more was said of Charley, but the men who saw his face realised that Potch was not the insensible youth they had imagined.
-Michael had watched him when they were below ground, and was surprised at the way Potch set about his work. He had taken up his father’s gouging pick and spider as if he had been used to take them every day, and he had set to work where Charley had left off. All the morning he hewed at a face of honeycombed sandstone, his face tense with concentration of energy, the sweat glistening on it as though it were oiled under the light of a candle in his spider, stuck in the red earth above him. Michael himself swung his pick in leisurely fashion, crumbled dirt, and knocked off for a smoke now and then.
-“Easy does it, Potch,” he remarked, watching the boy’s steady slogging. “We’ve got no reason to bust ourselves in this mine.”
-At four o’clock they put their tools back against the wall and went above ground. Michael fell in with the Crosses, who were noodling two or three good-looking pieces of opal Archie had taken out during the afternoon, and Potch streaked away through the scrub in the direction of the Old Town.
-Michael wondered where he was going. There was a purposeful hunch about his shoulders as if he had a definite goal in view. Michael had intended asking his new mate to go down to the New Town and get the meat for their tea, but he went himself after he had yarned with Archie and Ted Cross for a while.
-When he returned to the hut, Potch was not there.
-
-===Chinese===
-
-他们正嘀咕迈克尔今天还来不来。他踱了过来，波奇跟在身边；瓦蒂同卡什正从矿边几码外那座石头围起的露火上过来，两人抬着棍上的一罐滚烫的茶。
-“波奇同我做伙计了，”迈克尔在乔治身边坐下、摊开午饭时解释道，报出这个消息时，笑意古怪而安详。“不过公司还想招第三股。我看你们好些人的运气都是三个人干出来的。三，他们说，是个吉利数。”
-波奇在凉棚那一小片荫的外沿，挨着他坐下。
-“下一回，好歹找个肯出点力气的——我就这一句。”瓦蒂咕哝。
-血慢慢漫上波奇那张沉重的、安静的脸。谁也没再提查利；可看见他脸色的人，都明白了：波奇不是他们想的那种没心没肺的小子。
-井下时，迈克尔就留意过他，暗暗惊奇他开工的路数。他拿起他父亲的掘镐和“蜘蛛”绞车，像天天拿惯了似的，就在查利撂下的地方接着干。一上午，他砍着一面蜂窝状的砂岩，脸绷得紧紧的，全是攒下的力气；汗在脸上发亮，像抹了油——映着头顶红土里插着的、他“蜘蛛”上那支烛光。迈克尔自己不紧不慢抡着镐、碎着土，时不时歇一口烟。
-“悠着点儿，波奇，”他望着这孩子稳稳的猛干，说。“这矿里咱们犯不着玩命。”
-四点钟，两人把家伙靠回壁上，升上地面。迈克尔凑到克罗斯家那边——他们正翻捡阿奇下午挖出的两三块像样的欧珀；波奇一头扎进灌丛，朝老镇方向飞跑去了。
-迈克尔纳罕他去哪儿。他肩上拱着一股奔目的地的劲儿，像眼前有个明确的去处。迈克尔本想差这位新伙计下新镇买晚饭的肉；同阿奇、特德·克罗斯聊了一阵，还是自己去了。
-回到小屋，波奇不在。
-
-===Original===
-
-Michael made a fire, unwrapped his steak, hung it on a hook over the fire, and spread out the pannikins, tin plates and knives and forks for his meal, putting a plate and pannikin for Potch. He was kneeling before the fire giving the steak a turn when Potch came in. Potch stood in the doorway, looking at Michael as doubtfully as a stray kitten which did not know whether it might enter.
-“That you, Potch?” Michael called.
-“Yes,” Potch said.
-Michael got up from the fire and carried the grilled steak on a plate to the table.
-“Well, you were nearly late for dinner,” he remarked, as he cut the steak in half and put a piece on the other plate for Potch. “You better come along and tuck in now﻿ ﻿… there’s a great old crowd down at Nancarrow’s this evening. First time for nearly a month he’s killed a beast, and everybody wants a bit of steak. Sam gave me this as a sort of treat; and it smells good.”
-Potch came into the kitchen and sat on the box Michael had drawn up to the table for him.
-“Been bringing in the goats for Sophie,” he jerked out, looking at Michael as if there were some need of explanation.
-“Oh, that was it, was it?” Michael replied, getting on with his meal. “Thought you’d flitted!”
-Potch met his smile with a shadowy one. A big, clumsy-looking fellow, with a dull, colourless face and dingy hair, he sat facing Michael, his eyes anxious, as though he would like to explain further, but was afraid to, or could not find words. His eyes were beautiful; but they were his father’s eyes, and Michael recoiled to qualms of misgiving, a faint distrust, as he looked in them.
-It was Ed Ventry, however, who gave Potch his first claim to the respect of men of the Ridge.
-“How’s that boy of Charley Heathfield’s?” was his first question when the coach came in from Budda, the following week.
-“All right,” Newton said. “Why?”
-“He was near killed,” Mr. Ventry replied. “Stopped us up at the Three Mile that morning I was taking Charley and Jun down. He was all for Charley stopping﻿ ﻿… getting off the coach or something. I didn’t get what it was all about﻿—money Charley’d got from Michael, I think. That’s the worst of bein’ a bit hard of hearin’﻿ ﻿… and bein’ battered about by that yaller-bay horse I bought at Warria couple of months ago.”
-“Potch tried to stop Charley getting away, did he?” Newton asked with interest.
-“He did,” Ed Ventry declared.
-
-===Chinese===
-
-迈克尔生了火，解开牛排，挂上火上的钩子，摆出小铁罐、铁盘和刀叉，也给波奇摆了一份盘和罐。他正跪在火前给牛排翻身，波奇进来了。他立在门口，望着迈克尔，像一只拿不准能不能进门的流浪小猫。
-“是你吗，波奇？”迈克尔唤。
-“是。”波奇说。
-迈克尔从火前起身，把烤好的牛排端盘放上桌。
-“呃，晚饭你差点儿迟到，”他说，一面把牛排切成两半，把一块放到波奇那盘里。“你这就过来吃吧……今晚南卡罗家那儿挤破头了。快一个月他头一回宰牲，人人都要一块牛排。萨姆把这块给我，算特别优待；闻着真香。”
-波奇进了厨房，坐上迈克尔替他拖到桌边的木箱。
-“替苏菲把羊赶回来了。”他硬梆梆挤出一句，望着迈克尔，像这事需要交代。
-“哦，是这么回事啊？”迈克尔应着，接着吃饭。“我还当你飞了呢！”
-波奇对着他的笑，回了一个影子似的笑。一个大个子、看着笨手笨脚的小伙子，一张发暗的没血色的脸，一头灰扑扑的头发，坐在迈克尔对面，眼睛里一包着急，像还想再解释，又不敢，或找不到话。他那双眼睛很美；可那是他父亲的眼睛。望着它们，迈克尔心里缩了一下，泛起一阵疑——一种淡淡的不放心。
-不过，真正给波奇挣来里奇人头一份敬重的，是埃德·文特里。
-“查利·希思菲尔德家那小子怎么样了？”第二个星期，班车从布达进来，他头一句就问这个。
-“挺好，”牛顿说。“怎么？”
-“他险些送了命，”文特里先生答。“就是那天早上，我拉着查利同琼下三里。他非要查利留下……下车还是怎么的。到底为什么我没听真——好像是迈克尔给过查利钱。耳朵背就这点糟……再叫我两三个月前在沃里亚买的那匹黄骝马折腾的。”
-“波奇拦过查利跑，是吗？”牛顿饶有兴味地问。
-“拦过，”埃德·文特里断言。
-
-===Original===
-
-“I pulled up, seein’ something was wrong﻿ ﻿… but what does that goddamned blighter Charley do but give a lurch and grab me reins. Scared four months’ growth out of the horses﻿—and away they went. I’d a colt I was breakin’ in on the offside﻿—and he landed Potch one﻿—kicked him right out, I thought. As soon as I could, I pulled up, but I see Potch making off across the plain, and he didn’t look like he was much hurt.﻿ ﻿… But it was a plucky thing he did, all right﻿ ﻿… and it’s the last time I’ll drive Charley Heathfield. I told him straight. I’d as soon kill a man as not for putting a hand on me reins, like he done﻿—on me own coach, too!”
-Snowshoes had drifted up to them as the coach stopped and Newton went out to it. He stood beside Peter Newton while Mr. Ventry talked, rolling tobacco. Snowshoes’ eyes glimmered from one to the other of them when Ed Ventry had given the reason for his inquiry.
-“Potch!” he murmured. “A little bit of potch!” And marched off down the road, a straight, stately white figure, on the bare track under the azure of the sky.
-
-===Chinese===
-
-“我把车勒住了，瞧着不对劲……可查利那狗娘养的，身子一歪，一把抢我的缰。把马吓得掉了四个月的膘——一溜烟就窜了。我套的还有一匹正调教的小驹，在辕外那侧……它给了波奇一家伙——把他整个人踢飞了，我当时想。等我把车勒住，只见波奇已经撒腿穿平原跑了，瞧着不碍大事。……可这孩子干的是一桩有种的事，没跑……查利·希思菲尔德，我再也不拉了。我把话撂给他了。谁再敢把手搭上我的缰绳，我杀了他都不多——何况在我自己的班车上！”
-班车停下、牛顿出门去时，雪鞋已经踱到他们跟前。埃德·文特里讲话时，他站在彼得·牛顿身边，搓着烟叶。听埃德·文特里说明来由，雪鞋的眼睛在两人之间闪了闪。
-“波奇！”他喃喃道。“一小块母岩！”说罢迈开步子顺大路走去——一个笔直、庄重的白色身影，走在蓝天底下的空路上。
-
-### VII / 七
-===Original===
-
-“Give y’ three,” Watty said.
-“Take ’em.” George Woods did not turn. He was carefully working round a brilliantly fired seam through black potch in the shin cracker he had been breaking through two or three days before.
-It was about lunch time, and Watty had crawled from his drive to the centre of the mine. Cash was still at work, crouched against a corner of the alley, a hundred yards or so from George; but he laid down his pick when he heard Watty’s voice, and went towards him.
-“Who d’you think Michael’s got as third man?”
-“Snowshoes?”
-“No.”
-“Old Bill Olsen?”
-Watty could not contain himself to the third guess.
-“Rum-Enough!” he said.
-“He would.” George chipped at the stone round his colour. “It was bound to be a lame dog, anyhow﻿—and it might as well’ve been Rummy as anybody.”
-“That’s right,” Cash conceded.
-“Bill Andrews told me,” Watty said. “They’ve just broke through on the other side of that drive I’m in.﻿ ﻿…”
-“It would be all right,” he went on, “if Paul’d work for Michael like he did for Jun. But is Michael the man to make him? Not by long chalks. Potch is turning out all right, the boys say.﻿ ﻿… Michael says he works like a chow﻿ ﻿… has to make him put in the peg﻿ ﻿… but they’ll both be havin’ Rum-Enough on their hands before long﻿—that’s a sure thing.”
-Watty’s, George’s, and Cash’s mine was one of the best worked and best planned on the fields.
-Watty and Cash inspected the streak George was working, and speculated as to what it would yield. George leaned his pick against the wall, eager, too, about the chances of what the thread of fire glittering in the black potch would lead to. But he was proud of the mine as well as the stone it had produced. It represented the first attempt to work a claim systematically on the Ridge. George himself had planned and prospected every inch of it; and before he went above ground for the midday meal, he glanced about it as usual, affirming his pride and satisfaction; but his eyes fell on the broken white stone about his pitch.
-“As soon as we get her out, I’ll shift that stuff,” he said.
-When they went up for their meal, Michael did not join Watty, George, and Cash as usual. He spread out his lunch and sat with Paul and Potch in the shade of some wilgas beside his own mine.
-
-===Chinese===
-
-“跟你磨三天嘴皮子。”瓦蒂说。
-“不卖。”乔治·伍兹头也不回。他正小心地剔着一线火彩——亮得晃眼，穿在黑母岩里，就在他这两三天一直在凿的那面页岩中。
-快到午饭时了。瓦蒂从自己的巷道爬到矿中间。卡什还在干，蜷在巷道一个角落，离乔治一百码上下；可一听见瓦蒂的嗓音，他撂下镐，朝他走过去。
-“猜猜迈克尔添的第三股是谁？”
-“雪鞋？”
-“不是。”
-“老比尔·奥尔森？”
-瓦蒂憋不到第三猜。
-“‘够醉’！”他说。
-“准是。”乔治凿着矿彩四围的石头。“横竖得是条瘸腿狗——是谁都一样，赶巧是‘酒鬼’罢了。”
-“就是这话。”卡什认了。
-“比尔·安德鲁斯（Bill Andrews）告诉我的，”瓦蒂说。“他们刚从我那条巷道那头打穿了。…”
-“倒也罢了，”他接着说，“只要保罗肯照他给琼干的那样给迈克尔干。可迈克尔是逼得动人的人吗？差得远。波奇如今出息了，小伙子们说。……迈克尔说他干得像头牲口……得逼着他才肯歇手……可早晚他们俩得把‘够醉’驮上背——这是笃定的。”
-瓦蒂、乔治同卡什这座矿，是矿场上开得最好、规划得最好的矿之一。
-瓦蒂同卡什验看乔治正剔的那线矿彩，估摸它能出什么。乔治把镐靠上壁，也对那线在黑母岩里闪光的火的去向起了热望。可他既为石头骄傲，也为这座矿骄傲。这是里奇上头一回有人按章法系统地开一座矿。每一寸都是乔治自己规划、自己探的。上井吃午饭前，他照例环视一遍，掂着自己的骄傲与满意；目光却落到他掌子头四围那堆砸下来的白石头上。
-“等把这条起了，我就把那堆玩意儿清走。”他说。
-他们上去吃饭时，迈克尔没有照往常那样凑到瓦蒂、乔治同卡什那边。他摊开午饭，同保罗和波奇坐在自己矿边几棵威尔加树的荫下。
-
-===Original===
-
-He knew that Rouminof would not be welcome in George and Watty’s shelter, and that Paul and Potch would bring a certain reserve to the discussions of Ridge affairs which took place there.
-Potch saw Michael’s eyes wander to where George was sitting yarning with his mates. He knew Michael would rather have been over there; and yet Michael seemed pleased to have got his own mine in working order again. He talked over ways of developing it with Paul, asking his opinion, and explaining why he believed the claim was good enough to stick to for a while longer, although very little valuable stone had come out of it. Potch wondered why his eyes rested on Paul with that faint smile of satisfaction.
-The Ridge discussed Michael and his new partnership backwards and forth, and back again. Michael knew that, and was as amused as the rest of the Ridge at the company he was keeping. Although he sat with his own mates at midday, he was as often as not with the crowd under Newton’s veranda in the evening, discussing and settling the affairs of the Ridge and of the universe. After a while he was more like his old self than he had been for a long time﻿—since Mrs. Rouminof’s death﻿—people said, when they saw him going about again with a quiet smile and whimsical twist to his mouth.
-The gossips had talked a good deal about Michael and Mrs. Rouminof, but neither she nor he had bothered their heads about the gossips.
-Michael and Mrs. Rouminof had often been seen standing and talking together when she was going home from the New Town with stores, or when Michael was coming in from his hut. He had usually walked back along the road with her, she for the most part, if it was in the evening, with no hat on; he smoking the stubby black pipe that was rarely out of his mouth. There was something in the way Mrs. Rouminof walked beside Michael, in the way her hair blew out in tiny strands curling in the wind and taking stray glints of light, in the way she smiled with a vague underlying sweetness when she looked at Michael; there was something in the way Michael slouched and smoked beside Mrs. Rouminof, too, which made their meeting look more than any mere ordinary talking and walking home together of two people. That was what Mrs. Watty Frost said.
-Mrs. Watty believed it was her duty in life to maintain the prejudices of respectable society in Fallen Star township.
-
-===Chinese===
-
-他知道，乔治同瓦蒂的凉棚容不下鲁米诺夫；保罗同波奇一到，那边谈里奇大事的场面上，也难免拘束几分。
-波奇看见迈克尔的眼睛溜到乔治那边——他正同伙计们说笑。他知道，迈克尔宁可在那边；可迈克尔又像很高兴：自己的矿又转起来了。他同保罗商谈开矿的路数，问他的看法，解释为什么这块矿地虽然没出多少值钱的石头，还是值得再咬一阵。波奇纳罕，他望着保罗时，眼里为什么带着那丝淡淡的、满意的笑。
-里奇把迈克尔同他的新合伙翻来覆去地议论，议论了又翻回来。迈克尔知道，也同里奇一起，拿自己收的这班人马取乐。中午他虽同自家伙计坐，傍晚却多半在牛顿家游廊下那堆人里，议论、裁定里奇的事、宇宙的事。过了一阵，他比鲁米诺夫太太去世以来哪阵子都更像从前的他了——人们说，又见他四处走动，嘴边挂着静静的笑和那丝古怪的弯。
-长舌的人们把迈克尔同鲁米诺夫太太嚼了不少；可她也好、他也好，都没为这个伤过神。
-人们常见两人立着说话：她从新镇买了东西回家，或迈克尔从小屋那边进来。他多半陪她顺大路走回去；若是傍晚，她多半光着头；他抽着那支很少离嘴的黑色短烟斗。鲁米诺夫太太走在迈克尔身边的样子，她细碎的鬈发在风里飘起、绞出、偶尔接住一星光的样子，她望迈克尔时那一笑里沉着一层模糊的甜的样子；还有迈克尔在她身边懒懒溜达、喷着烟的样子——这里头有点什么，叫两人的相会看着不像两个寻常人一路说话回家。瓦蒂·弗罗斯特太太就是这么说的。
-瓦蒂太太相信，自己生来有一桩天职：在落星镇维护体面社会的种种成见。
-
-===Original===
-
-She had a constitutional respect for authority in whatever form it manifested itself. She stood for washing on Monday, spring-cleaning, keeping herself to herself, and uncompromising hostility to anything in the shape of a new idea which threatened the old order of domesticity on the Ridge. And she let everybody know it. She never went into the one street of the township even at night without a hat on, and wore gloves whenever she walked abroad. A little woman, with a mean, sour face, wrinkled like a walnut, and small, bead-bright eyes, Mrs. Watty was one of those women who are all energy and have no children to absorb their energies. She put all her energy into resentment of the Ridge and the conditions Watty had settled down to so comfortably and happily. She sighed for shops and a suburb of Sydney, and repeatedly told Watty how nice it would be to have a little milk shop near Sydney like her father and mother had had.
-But Watty would not hear of the milk shop. He loved the Ridge, and the milk shop was an evergreen bone of contention between him and his wife. The only peace he ever got was when Mrs. Watty went away to Sydney for a holiday, or he went with her, because she would rarely go away without him. She could not be happy without Watty, people said. She had no one to growl to and let off her irritation about things in general at, if he were not there. Watty grew fat, and was always whistling cheerily, nevertheless. Mrs. Watty cooked like an archangel, he said; and, to give her her due, the men admitted that although she had never pretended to approve of the life they led, Mrs. Watty had been a good wife to Watty.
-But everybody, even Mrs. Watty, was as pleased as if a little fortune had come to them, when, towards the end of their first week, Michael and his company came on a patch of good stone. Michael struck it, following the lead he had been working for some time, and, although not wonderful in colour or quality, the opal cut out at about ten ounces and brought £3 an ounce. Michael was able to wipe out some of his grocery score, so was Paul, and Potch had money to burn.
-Paul was very pleased with himself about it. The men began to call him a mascot and to say he had brought Michael luck, as he had Jun Johnson. There was no saying how the fortunes of the new partnership might flourish, if he stuck to it.
-
-===Chinese===
-
-她对权威——无论它以什么面目出现——有一种宪法般的敬畏。她主张：礼拜一洗衣、春天大扫除、自家过自家的日子，以及对一切模样像新观念、威胁里奇旧式家政的东西，不妥协的敌视。而且她要让每个人都知道。镇上就一条街，她夜里出门也要戴帽子，出门散步必戴手套。一个小个子女人，一张刻薄酸苦、核桃似的皱脸，一双小而亮如念珠的眼睛——瓦蒂太太属于那一类浑身是劲、又没有孩子消受这些劲的女人。她把全部的劲，都使在对里奇的怨气上——瓦蒂在这地方安身安得那样舒服、那样快活。她叹息商店，叹息悉尼的近郊，一遍遍同瓦蒂念叨：要是像她爹妈那样，在悉尼边上开一间小牛奶铺，该多好。
-可瓦蒂听都不听牛奶铺。他爱里奇；牛奶铺成了他们两口子之间一根四季常青的骨头。他唯一得到的太平，是瓦蒂太太去悉尼度假的时候，或他陪她去的时候——因为她轻易不肯一个人出门。没有瓦蒂她快活不成，人们说。他不在跟前，她连个念叨的对象都没有，一肚子对世道的火气没处撒。话虽如此，瓦蒂照旧长膘，照旧成天快快活活地吹口哨。他说瓦蒂太太烧菜烧得像总领天使；凭良心讲，汉子们也认账：虽说她从不曾装作赞成他们过的日子，瓦蒂太太对瓦蒂，算得上一个好老婆。
-可到了第一个星期快完的时候，迈克尔同他的公司撞上一片好石头，人人——连瓦蒂太太也在内——都欢喜得像自家发了笔小财。迈克尔顺他追了一阵的那条矿线打下去，中了。成色质地虽说不上神奇，这批欧珀切出来约有十盎司，一盎司卖了3镑。迈克尔能抹掉杂货账上几笔了，保罗也能了；波奇手里活泛得冒油。
-保罗为此得意极了。汉子们开始叫他吉祥物，说他给迈克尔带来了运气，就像他给琼·约翰逊带来过的一样。只要他守着这摊子，新合伙的财运能发到什么地步，没人说得上。
-
-===Original===
-
-Paul, responding to the expressions of goodwill and the inspiration of being on opal, put all his childish and bullocky energy into working with Michael and Potch.
-He still told everybody who would listen to him the story of the wonderful stones he had found when he was working with Jun, and how they had been stolen from him. They grew in number, value, and size every time he spoke of them. And he wailed over what he had been going to do, and what selling the stones would have meant to him and to Sophie. But the partnership was working better than anybody had expected, and people began to wonder whether, after all, Michael had done so badly for himself with his brace of deadbeat mates.
-
-===Chinese===
-
-保罗受了这些好话的鼓舞，又得了欧珀的灵感，把他那股孩子气的牛劲儿，全使进了同迈克尔、波奇的合伙活计里。
-他照旧逢人便讲那个故事：他同琼合伙时挖到的那批妙石，又如何被人偷了。谁肯听，他讲谁。每讲一遍，那批石头就多几块、贵几分、大几圈。他还哀叹自己本来打算怎样怎样，卖了那些石头对他同苏菲意味着什么什么。可这桩合伙干得比谁预想的都顺当；人们开始嘀咕：挑了这么一对窝囊伙计，迈克尔到底也算不得失算。
-
-### VIII / 八
-===Original===
-
-In a few weeks thought of the robbery had ceased greatly to disturb anybody. Michael settled down to working with his new mates, and the Ridge accepted the new partnership as the most natural thing in the world.
-Life on the Ridge is usually as still as an inland lake. The settlement is just that, a lake of life, in the country of wide plains stretching westwards for hundreds on hundreds of miles, broken only by shingly ridges to the sea, and eastwards, through pastoral districts, to the coastal ranges, and the seaboard with its busy towns, ports, and cities.
-In summer the plains are dead and dry; in a drought, deserts. The great coolebahs standing with their feet in the river ways are green, and scatter tattered shade. Their small, round leaves flash like mirrors in the sun, and when the river water vanishes from about their feet, they hold themselves in the sandy shallow bed of the rivers as if waiting with imperturbable faith for the return of the waters. The surface of the dry earth cracks. There are huge fissures where the water lay in clayey hollows during the winter and spring. Along the stock routes and beside the empty water-holes, sheep and cattle lie rotting. Their carcasses, disembowelled by the crows, put an odour of putrefaction in the air. The sky burns iron-grey with heat. The dust rises in heavy reddish mist about stockmen or cattle on the roads.
-But after the rains, in the winter or spring of a good season, the seeds break sheath in a few hours; they sprout overnight, and a green mantle is flung over the old earth which a few days before was as dead and dry as a desert. In a little time the country is a flowering wilderness. Trefoil, crow’s-foot, clover, mallow, and wild mustard riot, tangling and interweaving. The cattle browse through them lazily; stringing out across the flowering fields, they look in the distance no more than droves of mice; their red and black backs alone are visible above the herbage. In places, wild candytuft in blossom spreads a quilt of palest lavender in every direction on a wide circling horizon. Darling pea, the colour of violets and smelling like them, threads through the candytuft and lies in wedges, magenta and dark purple against the skyline, a hundred miles farther on. The sky is a wash of pale, exquisite blue, which deepens as it rises to the zenith.
-
-===Chinese===
-
-不出几个星期，那桩失窃已搅不动谁的心了。迈克尔同新伙计们安顿下来；里奇把这门新合伙，当作天底下再自然不过的事接受了。
-里奇的日子，一向静得像一面内陆湖。这个定居点正是这样：一泓生活之湖，坐落在向西铺开千百里的大平原上——中间只隔着碎石冈峦，直到海边；向东则穿过牧区，抵到沿海山脉和那些熙攘的城镇、港口与都市。
-夏天，平原死寂而干焦；一早，便是荒漠。巨型的库利巴树把脚立在河道里，一身绿，撒下破碎的荫。小小的圆叶在太阳里像面面小镜；河水从它们脚边退尽后，它们便守在沙质的浅河床上，仿佛怀着不为所动的信念，等水回来。干地龟裂。冬春积水的一处处泥洼，裂开巨大的缝。牧道旁、空水坑边，牛羊的尸身霉烂着；叫乌鸦掏空了膛的牲口残骸，把一股腐臭放上风。天空烧成铁灰。尘土在牧工和牲口四围腾起浓重的红雾。
-可雨后，在好年景的冬天或春天，种子几个钟头内破壳，一夜出苗；几天前还像荒漠一样死干的老地，被抛上一件绿斗篷。不多时，整个原野成了一片花的旷野。三叶草、鸦爪草、苜蓿、锦葵、野芥子恣意疯长，纠缠交编。牛群懒懒地穿行其中；散在花野上，远看不过一串串老鼠，牧草上头只露出一排红背黑背。一片片开花的野糖罐花，向四外宽阔环合的地平线铺开一床淡紫的被子。达令豌豆，紫罗兰的颜色、紫罗兰的香，穿行在糖罐花间，楔成一道道洋红与深紫，直抵百里外的天际线。天空是一层浅而精致的蓝，越向天顶越深。
-
-===Original===
-
-The herbage glows beneath it, so clear and pure is the light.
-Farther inland, for miles, bachelor’s buttons paint the earth raw gold. Not a hair’s breadth of colour shows on the plains except the dull red of the road winding through them and the blue of the sky overhead. Paper daisies fringe the gold, and then they lie, white as snow, for miles, under the bare blue sky. Sometimes the magenta, purple, lavender, gold and white of the herbage and wild flowers merge and mingle, and a tapestry of incomparable beauty﻿—a masterpiece of the Immortals﻿—is wrought on the bare earth.
-During the spring and early summer of a good season, the air is filled with the wild, thymey odour of herbs, and the dry, musky fragrance of paper daisies. The crying of lambs, the baaing of ewes, and the piping of mud-larks﻿—their thin, silvery notes﻿—go through the clear air and are lost over the flowering land and against the blue sky.
-Winter is rarely more than a season of rains on the Ridge. Cold winds blow from the inland plains for a week or two. There are nights of frost and sparkling stars. People shiver and crouch over their fires; but the days have rarely more than a fresh tang in the air.
-The rains as often as not are followed by floods. After a few days’ steady downpour, the shallow rivers and creeks on the plains overflow, and their waters stretch out over the plains for thirteen, fourteen, and sometimes twenty miles. Fords become impassable; bridges are washed away. Fallen Star Ridge is cut off from the rest of the world until the flood waters have soaked into the earth, as they do after a few days, and the coach can take to the road again.
-As spring passes into summer, the warmth of the sunshine loses its mildness, and settles to a heavy taciturnity. The light, losing its delicate brilliance, becomes a bared sword-blade striking the eyes. Everything shrinks from the full gaze and blaze of the sun. Eyes ache, the brain reels with the glare; mirages dance on the limitless horizons. The scorched herbage falls into dust; water is drawn off from rivers and water-holes. All day the air is heavy and still; the sky the colour of iron.
-Nights are heavy and still as the days, and people turn wearily from the glow in the east at dawn; but the days go on, for months, one after the other, hot, breathless, of dazzling radiance, or wrapped in the red haze of a dust storm.
-
-===Chinese===
-
-光是这样清澈、纯净，底下的牧草熠熠发亮。
-再往内陆去，一连几英里，单身汉纽扣花把大地涂成生金。平原上再无一丝杂色，只有大路一线暗红蜿蜒其间，头顶一片蓝。纸雏菊给这道金镶边，随后自己铺开——雪一样的白，一连几英里，裸露在蓝天底下。有时，草与野花的洋红、紫、淡紫、金与白交融漫漶，一件无与伦比的织锦——不朽者们的一幅杰作——便在大地上织成了。
-好年景的春天和初夏，空气里满是野草那股带百里香的野味，和纸雏菊干燥的麝香。羔羊的啼、母羊的咩，还有泥百灵的啭——细细的银音——穿过清亮的空气，散失在花野上、蓝天前。
-在里奇，冬天多半不过是雨季。内陆平原来的冷风刮一两个星期。有几个霜夜，星子晶亮。人们发着抖偎在炉边；可白天的空气，多半不过添一丝清冽。
-雨后十有八九跟着洪水。连下几天透雨，平原上浅浅的河溪便漫出来，水面往平原上铺开十三四英里，有时二十英里。涉场没顶，桥被冲垮。落星里奇同世界断了，直到洪水渗进地里——几天之后总是渗得掉——班车重又上路。
-春入夏，太阳的暖失了温厚，落成一种沉甸甸的缄默。光褪去精微的明丽，成了一柄出鞘的剑，直刺人眼。万物在太阳的正视与烈焰下缩起来。眼睛酸痛，头脑在白光里发晕；海市蜃楼在无边地平线上跳舞。烤焦的牧草碎成齑粉；河水坑水被汲尽。整日空气沉重而凝滞；天空是铁的颜色。
-夜同白昼一样沉重凝滞；黎明，人们厌倦地从东天的火光里转过身去；可日子一天天照旧过下去，一连数月：炎热、无风，亮得眩目，或是裹在尘暴的红霾里。
-
-===Original===
-
-Ridge folk take the heat as primitive people do most acts of God, as a matter of course, with stiff-lipped hardihood, which makes complaint the manifestation of a poor spirit. They meet their difficulties with a native humour which gives zest to flagging energies. Their houses, with roofs whitened to throw off the heat, the dumps of crumbling white clay, and the iron roofs of the billiard parlour, the hotel, and Watty Frost’s new house at the end of the town, shimmer in the intense light. At a little distance they seem all quivering and dancing together.
-Men like Michael, the Crosses, George Woods, Watty, and women like Maggie Grant and Martha M’Cready, who had been on the Ridge a long time, become inured to the heat. At least, they say that they “do not mind it.” No one hears a growl out of them, even when water is scarce and flies and mosquitoes a plague. Their good spirits and grit keep the community going through a trying summer. But even they raise their faces to heaven when an unexpected shower comes, or autumn rains fall a little earlier than usual.
-In the early days, before stations were fenced, Bill M’Gaffy, a Warria shepherd, grazing flocks on the plains, declared he had seen a star fall on the Ridge. When he went into the station he showed the scraps of marl and dark metallic stone he had picked up near where the star had fallen, to James Henty, who had taken up Warria Station. The Ridge lay within its boundary. James Henty had turned them over curiously, and surmised that some meteoric stone had fallen on the Ridge. The place had always been called Fallen Star Ridge after that; but opal was not found there, and it did not begin to be known as the black opal field until several years later.
-In the first days of the rush to the Ridge, men of restless, reckless temperament had foregathered at the Old Town. There had been wild nights at the shanty. But the wilder spirits soon drifted away to Pigeon Creek and the sapphire mines, and the sober and more serious of the miners had settled to life on the new fields.
-
-===Chinese===
-
-里奇人承受炎热，像原始人承受天降的大多数事情：理所当然，抿紧嘴唇硬挺——叫苦，在他们那儿是心气薄弱的表现。他们拿一副天生的幽默迎难，给疲塌的劲头添味。他们的屋子，顶刷白了隔热；坍碎的白土废石堆，还有弹子房、酒店和镇尾瓦蒂·弗罗斯特新宅的铁皮顶，都在烈光里微微发亮。隔着一点距离看，它们仿佛都在一齐颤动、起舞。
-像迈克尔、克罗斯家、乔治·伍兹、瓦蒂这样的人，像玛吉·格兰特同玛莎·麦克里迪这样的女人——在里奇住久了的，都熬成了铁打的热不坏。至少，他们自称“不介意”。水再缺、蝇蚋再成灾，也没人听他们哼过一声。他们那副好兴致和硬骨气，撑着共同体熬过一个个难熬的夏天。可就连他们，逢上一场不期而至的阵雨、或秋雨下得早了些，也会仰脸朝天。
-早年牧场还没圈围那阵，沃里亚的一个羊倌比尔·麦加菲（Bill M'Gaffy），在平原上放羊，声称他看见一颗星落在里奇上。回到牧场，他把在星落处附近拾的几块泥灰岩碎块和深色金属石头，拿给詹姆斯·亨蒂看——沃里亚牧场就是他拓下的，里奇正在界内。詹姆斯·亨蒂好奇地掂了掃，猜是哪块陨石落在了里奇。从此这地方就叫开了落星里奇；可欧珀是后来几年才找到的；再往后，它才开始以黑欧珀矿场闻名。
-抢地潮初起的日子，那些躁动鲁莽性子的人都聚在老镇。私酒棚里有过狂野的夜。可野性子们很快又漂去了鸽子溪和蓝宝石矿；清醒些、郑重些的矿工，在新矿场上安顿下来，过起了日子。
-
-===Original===
-
-The first gathering of huts on the clay pan below the Ridge was known as the Old Town; but it had been flooded so often, that, after people had been washed out of their homes, and had been forced to take to the Ridge for safety two or three times, it was decided to move the site of the township to the brow of the Ridge, above the range of the flood waters and near the new rush, where the most important mines on the field promised to be.
-A year or two ago, a score or so of bark and bag huts were ranged on either side of the wide, unmade road space overgrown with herbage, and a smithy, a weatherboard hotel with roof of corrugated iron, a billiard parlour, and a couple of stores, comprised the New Town. A wild cherry tree, gnarled and ancient, which had been left in the middle of the road near the hotel, bore the news of the district and public notices, nailed to it on sheets of paper. A little below the hotel, on the same side, Chassy Robb’s store served as post-office, and the nearest approach to a medicine shop in the township. Opposite was the Afghan’s emporium. And behind the stores and the miners’ huts, everywhere, were the dumps thrown up from mines and old rushes.
-There was no police station nearer than fifty miles, and although telegraph now links the New Town with Budda, the railway town, communication with it for a long time was only by coach once or twice a week; and even now all the fetching and carrying is done by a four or six horse-coach and bullock-wagons. The community to all intents and purposes governs itself according to popular custom and popular opinion, the seat of government being Newton’s big, earthen-floored bar, or the brushwood shelters near the mines in which the men sit at midday to eat their lunches and noodle﻿—, go over, snip, and examine﻿—the opal they have taken out of the mines during the morning.
-They hold their blocks of land by miner’s right, and their houses are their own. They formally recognise that they are citizens of the Commonwealth and of the State of New South Wales, by voting at elections and by accepting the Federal postal service. Some few of them, as well as Newton and the storekeepers, pay income tax as compensation for those privileges; but beyond that the Ridge lives its own life, and the enactments of external authority are respected or disregarded as best pleases it.
-
-===Chinese===
-
-里奇脚下泥盘洼地上最早聚起的那片小屋，人称老镇；可它淹了一回又一回，人家叫水冲出了屋、两三回逃上里奇避水之后，大家议定把镇址迁到里奇的坡口上——洪水够不着，又挨着新抢地场，矿场上最要紧的矿多半注定在那儿。
-一两年前，二十来间树皮麻袋小屋，分列在大路两侧——那路宽而未铺，长满了草；一座铁匠铺、一家铁皮顶的木板酒店、一间弹子房、两三爿铺子，这就是新镇。酒店近旁路当心留着一棵虬结的老野樱桃树，本区的新闻和官家告示，一页页钉在它身上。酒店下首一点、同侧，查西·罗布的铺子兼着邮局，也是镇上顶接近药铺的地方。对面是那家阿富汗人的百货铺。铺子和矿工小屋的背后，四面八方，是矿井和老抢地场翻出来的废石堆。
-五十英里内没有警察局；如今电报虽已把新镇连同布达——那个铁路镇子——连在一起，可长期以来，交通只有每星期一两班的马车；就是眼下，一切拉运仍靠四马六马的班车和牛车。这个共同体，实际上按民间习俗与民间舆论自治：政府所在地，是牛顿家那间泥地大酒吧，或是矿边那些树枝凉棚——中午，汉子们坐在里头吃午饭，捡矿——翻拣、检视、修剪、验看——上午从矿里带出来的欧珀。
-他们凭矿权证持有各自的矿地；房子是自家的。他们投上一票、受用联邦的邮政，算是正式承认自己是联邦和新南威尔士州的公民。少数几个人，连同牛顿和铺子老板们，为这些特权纳所得税；除此之外，里奇过自己的日子，外面的权威颁下的法令，尊不尊重，随它的高兴。
-
-===Original===
-
-A sober, easygoing crowd, the Ridge miners do not trouble themselves much about law. They have little need of it. They live in accord with certain fundamental instincts, on terms of good fellowship with each other.
-“To go back on a mate,” is recognised as the major crime of the Ridge code.
-Sometimes, during a rush, the wilder spirits who roam from one mining camp to another in the back-country, drift back, and “hit things up” on the Ridge, as the men say. But they soon drift away again. Sometimes, if one of them strikes a good patch of opal and outstays his kind, as often as not he sinks into the Ridge life, absorbs Ridge ways and ideas, and is accepted into the fellowship of men of the Ridge. There is no formality about the acceptance. It just happens naturally, that if a man identifies himself with the Ridge principle of mateship, and will stand by it as it will stand by him, he is recognised by Ridge men as one of themselves. But if his ways and ideas savour of those the Ridge has broken from, he remains an outsider, whatever good terms he may seem to be on with everybody.
-Sometimes a rush leaves a shiftless ne’er-do-well or two for the Ridge to reckon with, but even these rarely disregard the Ridge code. If claims are ratted it is said there are strangers about, and the miners deal with rats according to their own ideas of justice. On the last occasion it was applied, this justice had proved so effectual that there had been no repetition of the offence.
-Ridge miners find happiness in the sense of being free men. They are satisfied in their own minds that it is not good for a man to work all day at any mechanical toil; to use himself or allow anyone else to use him like a working bullock. A man must have time to think, leisure to enjoy being alive, they say. Is he alive only to work? To sleep worn out with toil, and work again? It is not good enough, Ridge men say. They have agreed between themselves that it is a fair thing to begin work about 6:30 or 7 o’clock and knock off about four, with a couple of hours above ground at noon for lunch﻿—a snack of bread and cheese and a cup of tea.
-At four o’clock they come up from the mines, noodle their opal, put on their coats, smoke and yarn, and saunter down to the town and their homes.
-
-===Chinese===
-
-里奇矿工是一伙清醒、随和的人，不怎样为法律操心。他们也用不着。他们顺着几条根本的天性生活，彼此以好交情相处。
-“背弃伙计”，是里奇信条认定的头号大罪。
-抢地潮里，那些从内地这个矿营漂到那个矿营的野性子，有时会漂回来，照汉子们的说法，在里奇“闹腾一阵”。可他们很快又漂走了。有时他们中间谁撞上一片好欧珀、又待得比同类久些，十有八九便沉进了里奇的生活，吸了里奇的路数与观念，被收进里奇人的兄弟会。这收纳没有任何手续，自然就成：一个人认同里奇的伙计义气，肯护它如它护他，里奇人便认他是自己人。可他的路数观念若带着里奇撇下的那一路味，任他同谁面上多好，也还是个外人。
-有时一场抢地潮给里奇撂下一两个没算计的窝囊废，可就连他们也很少踩里奇信条。矿地若遭了耗子，人们便说来了生人；矿工们按自家的正义对付耗子。上回动用这种正义，效果那样好，那桩罪再没重犯过。
-里奇矿工从做自由人的感觉里得幸福。他们心里笃定：一个人成天钉在机械的苦役上，使自己、或容别人使自己像头键牛，是不好的。人得有时间想事，得有闲暇受用活着，他们说。活着难道就为干活？为累得倒头睡、醒了再干？这说不过去，里奇人说。他们彼此议定：六点半、七点上下开工，四点上下收工，中午在地面上歇两个钟头吃午饭——面包奶酪垫一垫，一杯茶——这样才公道。
-四点钟，他们从矿里上来，捡欧珀，穿上外衣，抽烟，闲聊，溜溜达达下镇回家。
-
-===Original===
-
-And it is this leisure end of the day which has given life on the Ridge its tone of peace and quiet happiness, and has made Ridge miners the thoughtful, well-informed men most of them are.
-To a man they have decided against allowing any wealthy man or body of wealthy men forming themselves into a company to buy up the mines, put the men on a weekly wage, and work them, as the opal blocks at Chalk Cliffs had been worked. There might be more money in it, there would be a steadier means of livelihood; but the Ridge miners will not hear of it.
-“No,” they say; “we’ll put up with less money﻿—and be our own masters.”
-Most of them worked on Chalk Cliffs’ opal blocks, and they realised in the early days of the new field the difference between the conditions they had lived and worked under on the Cliffs and were living and working under on the Ridge, where every man was the proprietor of his own energies, worked as long as he liked, and was entitled to the full benefit of his labour. They had yarned over these differences of conditions at midday in the shelters beside the mines, discussed them in the long evenings at Newton’s, and without any committees, documents, or bond﻿—except the common interest of the individual and of the fraternity﻿—had come to the conclusion that at all costs they were going to remain masters of their own mines.
-Common thought and common experience were responsible for that recognition of economic independence as the first value of their new life together. Michael Brady had stood for it from the earliest days of the settlement. He had pointed out that the only things which could give joy in life, men might have on the Ridge, if they were satisfied to find their joy in these things, and not look for it in enjoyment of the superficial luxuries money could provide. Most of the real sources of joy were every man’s inheritance, but conditions of work, which wrung him of energy and spirit, deprived him of leisure to enjoy them until he was too weary to do more than sleep or seek the stimulus of alcohol. Besides, these conditions recruited him with the merest subsistence for his pains, very often﻿—did not even guarantee that﻿—and denied him the capacity to appreciate the real sources of joy. But the beauty of the world, the sky, and the stars, spring, summer, the grass, and the birds, were for every man, Michael said.
-
-===Chinese===
-
-一天里这份闲暇的尾巴，给了里奇生活那份安宁与静福的调子，也把里奇矿工造就成他们多半是的那些有心思、有见识的人。
-他们全体一致，不准任何富人、或富人们结成的公司，把矿买断、按周发饷、驱使他们干活——像白垩崖的欧珀矿段那样被开采。那样钱兴许更多，生计更稳；可里奇矿工听都不听。
-“不，”他们说；“我们宁肯少挣钱——也做自己的主人。”
-他们多半在白垩崖的矿段上干过；新矿场初年，他们就掂出了两边的分量：在白垩崖是怎样的活法，在里奇又是怎样的活法——这里人人是自己力气的东家，愿干多久干多久，自己劳动的好处一分不少归自己。这些不同，他们在晌午矿边的凉棚里聊过，在牛顿家漫漫的长夜里议过；不设委员会，不立文书，不画押——只凭个人和兄弟会共通的利益——便得出了结论：无论如何，矿山要攥在自己手里。
-是共同的思想和共同的经历，叫他们认下这条：经济上的自立，是他们新共同生活的第一价值。迈克尔·布雷迪从定居点初年就代表它。他指出：人一辈子能从中得欢喜的东西，里奇样样都有——只要人肯在这些东西里找欢喜，不去钱能买的那点浮面享受里找。欢喜的真正源头，多半是每个人的天赋产业；可那种榨干人气力精神的劳动条件，把人享受它们的闲暇都夺了，直到人累得只剩下睡、或者去酒里找刺激。何况那样的条件，人的辛苦十有八九只换回一口吊命饭——有时连这个都不保——还把人享用欢喜之源的能力也剥夺了。可世界的美、天空和星星、春夏、草和鸟，是每个人的，迈克尔说。
-
-===Original===
-
-Any and every man could have immortal happiness by hearing a bird sing, by gazing into the blue-dark depths of the sky on a starry night. No man could sell his joy of these things. No man could buy them. Love is for all men: no man can buy or sell love. Pleasure in work, in jolly gatherings with friends, peace at the end of the day, and satisfaction of his natural hungers, a man might have all these things on the Ridge, if he were content with essentials.
-Ridge miners’ live fearlessly, with the magic of adventure in their daily lives, the prospect of one day finding the great stone which is the grail of every opal-miner’s quest. They are satisfied if they get enough opal to make a parcel for a buyer when he puts up for a night or two at Newton’s. A young man who sells good stones usually goes off to Sydney to discover what life in other parts of the world is like, and to take a draught of the gay life of cities. A married man gives his wife and children a trip to the seaside or a holiday in town. But all drift back to the Ridge when the taste of city life has begun to cloy, or when all their money is spent. Once an opal miner, always an opal miner, the Ridge folk say.
-Among the men, only the shiftless and more worthless are not in sympathy with Ridge ideas, and talk of money and what money will buy as the things of first value in life. They describe the Fallen Star township as a Godforsaken hole, and promise each other, as soon as their luck has turned, they will leave it forever, and have the time of their lives in Sydney.
-Women like Maggie Grant share their husband’s minds. They read what the men read, have the men’s vision, and hold it with jealous enthusiasm. Others, women used to the rough and simple existence of the back-country, are satisfied with the life which gives them a husband, home, and children. Those who sympathise with Mrs. Watty Frost regard the men’s attitude as more than half cussedness, sheer selfishness or stick-in-the-mudness; and the more worthy and respectable they are, the more they fret and fume at the earthen floors and open hearths of the bark and bagging huts they live in, and pine for all the kickshaws of suburban villas. The discontented women are a minority, nevertheless.
-
-===Chinese===
-
-随便哪一个人，听一声鸟鸣、望一眼星夜蓝黑的深空，就能得到不朽的幸福。这份欢喜，谁也卖不掉；谁也买不来。爱归于一切人：谁也不能买卖爱。劳作之乐，同朋友欢聚之乐，一天过完的安宁，天然欲求的满足——一个人只要安于根本，这些在里奇样样都有。
-里奇矿工活得无畏，日子里带着冒险的魔性，带着有朝一日挖到那块大石头的指望——那是每个欧珀矿工追寻的圣杯。攒够一包欧珀、够收购商在牛顿家歇脚一两夜时卖一包，他们就满足了。卖了的好石头的年轻汉子，多半去悉尼见见世面，饮一口城里的快活日子。有家室的，带老婆孩子去海边玩一趟，或进城度个假。可等城里的味头尝腻了、或钱花光了，人又都漂回里奇。欧珀矿工干上了就是一辈子，里奇人说。
-汉子中间，只有那些没算计、不入流的，不同情里奇理想，张口闭口钱和钱能买的东西才是人生头等值。他们把落星镇骂作天杀的破窟窿，彼此许愿：时运一转就永远离开，到悉尼快活一辈子。
-玛吉·格兰特这样的女人，同丈夫一条心。男人读什么她们读什么，有男人的眼界，以一种护持的热忱守着它。另一些女人，过惯了内地粗简的日月，对这份给她们丈夫、家宅、儿女的生活，也就满足了。同情瓦蒂·弗罗斯特太太的那一些，则把男人们的态度看作多半是拗劲儿、纯粹的自私或老顽固；而且她们越体面、越正经，就越为树皮麻袋小屋的泥地、敞炉膛憋气窝火，越渴望城郊小别墅的一切花哨玩意儿。不过，不满的女人终究是少数。
-
-===Original===
-
-Ridge folk as a whole have set their compass and steer the course of their lives with unconscious philosophy, and yet a profound conviction as to the rightness of what they are doing.
-And the Ridge, which bears them, stands serenely under blue skies the year long, rising like a backbone from the plains that stretch for hundreds of miles on either side. A wide, dusty road crosses the plains. The huts of the Three Mile and Fallen Star crouch beside it, and everywhere on the rusty, shingle-strewn slopes of the Ridge, are the holes and thrown-up heaps of white and raddled clay or broken sandstone﻿—traces of the search for that “ecstasy in the heart of gloom,” black opal, which the Fallen Star earth holds.
-
-===Chinese===
-
-里奇人整体上定下了自己的罗盘，怀着对所行之路的不自觉的哲学、却又深刻的自信，掌着生活的舵。
-而承载着他们的里奇，终年在蓝天下安然肃立，像一根脊骨，从两侧绵延几百英里的平原上挺起。一条宽阔、尘土的大路横过平原。三里和落星的小屋偎在路边；里奇铺满碎石的锈色坡上，到处是井洞和翻起的白土堆、染红的土堆、砸碎的砂岩——那都是寻索的痕迹：寻索落星大地所藏的那“幽暗之心的狂喜”——黑欧珀。
-
-### X / 十
-===Original===
-
-“Mr. Armitage is up at Newton’s!” Paul yelled to Michael, when he saw him at his back door a few minutes after Sophie had given him the news.
-“Not the old man?” Michael inquired.
-“No, the young ’un.”
-Word was quickly bruited over the fields that the American, one of the best buyers who came to the Ridge, had arrived by the evening coach. He invariably had a good deal of money to spend, and gave a better price than most of the local buyers.
-Dawe P. Armitage had visited Fallen Star Ridge from the first year of its existence as an opal field, and every year for years after that. But when he began to complain about aches and pains in his bones, which he refused to allow anybody to call rheumatism, and was assured he was well over seventy and that the long rail and sea journey from New York City to Fallen Star township were getting too much for him, he let his son, whom he had made a partner in his business, make the journey for him. John Lincoln Armitage had been going to the Ridge for two or three years, and although the men liked him well enough, he was not as popular with them as his father had been. And the old man, John Armitage said, although he was nearly crippled with rheumatism, still grudged him his yearly visit to the Ridge, and hated like poison letting anyone else do his opal-buying.
-Dawe Armitage had bought some of the best black opal found on the Ridge. He had been a hard man to deal with, but the men had a grudging admiration for him, a sort of fellow feeling of affection because of his oneness with them in a passion for black opal. A grim, sturdy old beggar, there was a certain quality about him, a gruff humour, sheer doggedness, strength of purpose, and dead honesty within his point of view, which kept an appreciative and kindly feeling for him in their hearts. They knew he had preyed on them; but he had done it bluntly, broadly, and in such an off-with-the-gloves-lads-style, that, after a good fight over a stone and price, they had sometimes given in to him for sheer amusement, and to let him have the satisfaction of thinking he had gained his point.
-Usually he set his price on a stone and would not budge from it. The gougers knew this, and if their price on a stone was not Dawe Armitage’s, they did not waste breath on argument, except to draw the old boy and get some diversion from his way of playing them.
-
-===Chinese===
-
-“阿米蒂奇先生到牛顿家了！”苏菲把消息告诉他几分钟之后，保罗看见迈克尔在后门口，朝他嚷。
-“不是老头儿吧？”迈克尔问。
-“不是，是小阿米蒂奇。”
-消息飞快传遍矿场：那个美国人——来里奇的最上等收购商之一——坐晚班车上来了。他照例带着一大笔要花的钱，给的价比本地多数收购商都好。
-落星里奇成为欧珀矿场的第一年起，道·P·阿米蒂奇年年来，一连来了许多年。后来他开始抱怨骨头里这里疼那里痛——又不许任何人管它叫风湿——又被人提醒他早过了七十、从纽约城到落星镇这一路火车加轮船的长途他吃不消了，才让他那入了伙的儿子替他跑。约翰·林肯·阿米蒂奇来里奇已两三年；汉子们虽也喜欢他，却不及喜欢他父亲。而老头儿，据约翰·阿米蒂奇说，虽然风湿得几乎瘸了，仍旧舍不得他一年一趟的里奇之行，恨得要命让人代他收欧珀。
-里奇出过的一些最好的黑欧珀，是道·阿米蒂奇买走的。他是个难对付的主；可汉子们对他存着一份勉强的敬慕，一种同气连枝的情分——因为他同他们一样为黑欧珀痴。一个严酷、硬扎的老家伙，他身上有某种东西——粗砺的幽默、十足的拗劲、意志的力气，和他那套立场之内的绝对诚实——叫人心里对他留着一份赏识与善意。他们知道他刮了他们的油；可他刮得直来直去、大手大脚，那副“撸起袖子来吧伙计们”的派头，叫人在一块石头、一个价钱的好斗之后，有时干脆让给他，只为图个乐，也让老头儿享受享受“赢家”的满足。
-照例，他给一块石头开好价，就一步不让。掘矿人都知道。若自己的价不是道·阿米蒂奇的价，他们也不费口舌，只拿老头儿逗个乐，从他摆布他们的路数里寻点消遣。
-
-===Original===
-
-If a man had a good stone and did not think anyone else was likely to give him his figure, sometimes he sold ten minutes before the coach Armitage was going down to town by, left Newton’s. But, three or four times, when a stone had taken his fancy and a miner was obdurate, the old man, with his mind’s eye full of the stone and the fires in its dazzling jet, had suddenly sent for it and its owner, paid his price, and pocketed the stone. He had wrapped up the gem, chuckling in defeat, and rejoicing to have it at any price. As a rule he made three or four times as much as he had given for opals he bought on the Ridge, but to Dawe Armitage the satisfaction of making money on a transaction was nothing like the joy of putting a coveted treasure into his wallet and driving off from Fallen Star with it.
-A gem merchant of considerable standing in the United States, Dawe Armitage’s collection of opals was world famous. He had put black opal on the market, and had been the first to extol the splendour of the stones found on Fallen Star Ridge. So different they were from the opal found on Chalk Cliffs, or in any other part of the world, with the fires in jetty potch rather than in the clear or milky medium people were accustomed to, that at first timid and conventional souls were disturbed and repelled by them. “They felt,” they said, “that there was something occultly evil about black opal.” They had a curious fear and dread of the stones as talismans of evil. Dawe Armitage scattered the quakers like chaff with his scorn. They could not, he said, accept the magnificent pessimism of black opal. They would not rejoice with pagan abandonment in the beauty of those fires in black opal, realising that, like the fires of life, they owed their brilliance, their transcendental glory, to the dark setting. But every day the opals made worshippers of sightseers. They mesmerised beholders who came to look at them.
-When the coach rattled to a standstill outside the hotel, Peter Newton went to the door of the bar. He knew John Armitage by the size and shape of his dust-covered overalls. Armitage dismounted and pulled off his gloves. Peter Newton went to meet him.
-Armitage gripped his hand.
-“Mighty glad to see you, Newton,” he said, “and glad to see the Ridge again. How are you all?”
-Newton smiled, giving him greeting in downright Ridge style.
-“Fine,” he said. “Glad to see you, Mr.
-
-===Chinese===
-
-谁有块好石头、又料定别人出不到他的数，有时就赶在阿米蒂奇回城的班车离店前十分钟卖给他。可有那么三四回，一块石头迷住了他、矿主义死硬，老头儿满脑子那块石头、那黑玉里跳动的火，忽然打发人把石头连同主人一起请了来，照价付钱，揣进兜里。他把宝石包起来，败阵的当口还咯咯地笑，庆幸不论什么价总算到手。照例，他在里奇收的欧珀，转手能挣三四倍；可对道·阿米蒂奇，一桩买卖挣钱的滋味，远远比不上把一件心尖上的宝贝塞进皮夹、带着它驶离落星的那份欢喜。
-在美国珠宝行里有相当地位的道·阿米蒂奇，他收藏的欧珀世界闻名。是他把黑欧珀推上市面；也是他头一个张扬落星里奇所出石头的华彩。这些石头同白垩崖或世上任何地方出的欧珀那样不同——火彩燃在黑玉的母岩里，不在人们看惯的清亮或乳白的底子里——起初，胆小守旧的人见了竟不安、竟排斥。“他们觉得，”他们说，“黑欧珀里有一种邪门的魔力。”他们对这种石头怀有一种古怪的惧怕，当它是恶的符咒。道·阿米蒂奇用他的轻蔑，把那些胆小鬼扬得像糠皮。他说，他们领受不了黑欧珀那份壮丽的悲观主义；不肯怀着异教的狂放，为黑欧珀里那些火的美而欢跃——不肯懂得：正如生命之火，它们的辉煌、它们的超凡的荣光，正归功于那黑色的底衬。而欧珀呢，天天把看客变成礼拜者。来观瞻的人，个个被它们施了催眠。
-班车在酒店外咔哒一声停住，彼得·牛顿走到酒吧门口。凭那身蒙尘的工装的大小形状，他就认出了约翰·阿米蒂奇。阿米蒂奇下了车，摘下手套。彼得·牛顿迎上去。
-阿米蒂奇攥住他的手。
-“见着你还真高兴，牛顿，”他说，“又见着里奇，也高兴。各位都好？”
-牛顿笑了，用里奇人直来直去的路数还礼。
-“好，”他说。“见着你也高兴，阿米蒂奇
-
-===Original===
-
-Armitage.”
-When he got indoors, Armitage threw off his coat. He and Peter had a drink together, and then he went to have a wash and brush up before dinner. Mrs. Newton came from the kitchen; she was pleased to see Mr. Armitage, she said, and he shook hands with her and made her feel that he was really quite delighted to see her. She spent a busy hour or so making the best of her preparations for the evening meal, so that he might repeat his usual little compliments about her cooking. Armitage had his dinner in a small private sitting-room, and strolled out afterwards to the veranda to smoke and yarn with the men.
-He spent the evening with them there, and in the bar, hearing the news of the Ridge and gossiping genially. He had come all the way from Sydney the day before, spent the night in the train, and had no head for business that night, he said. When he yarned with them, Fallen Star men had a downright sense of liking John Armitage. He was a good sort, they told each other; they appreciated his way of talking, and laughed over the stories he told and the rare and racy Americanisms with which he flavoured his speech for their benefit.
-When he exerted himself to entertain and amuse them, they were as pleased with him as a pack of women. And John Lincoln Armitage pleased women, men of the Ridge guessed, the women of his own kind as well as the women of Fallen Star who had talked to him now and then. His eyes had a mild caress when they rested on a woman; it was not in the least offensive, but carried challenge and appeal﻿—a suggestion of sympathy. He had a thousand little courtesies for women, the deference which comes naturally to “a man of the world” for a member of “the fair sex.” Mrs. Newton was always flattered and delighted after a talk with him. He asked her advice about opals he had bought or was going to buy, and, although he did not make use of it very often, she was always pleased by his manner of asking. Mrs. George Woods and Mrs. Archie Cross both confessed to a partiality for Mr. Armitage, and even Mrs. Watty agreed that he was “a real nice man”; and when he was in the township Mrs. Henty and one of the girls usually drove over from the station and took him back to Warria to stay a day or two before he went back to Sydney on his return journey to New York.
-
-===Chinese===
-
-先生。”
-进了屋，阿米蒂奇脱下外衣。他同比得喝了一杯，随后梳洗掸尘，预备吃晚饭。牛顿太太从厨房出来；她说见着阿米蒂奇先生真高兴；他同她握手，叫她觉出他是真见着她高兴。她忙了个把钟头，把晚饭拾掇到最好，好叫他照例再夸一夸她的手艺。阿米蒂奇在一间小起居间用了饭，随后踱到游廊上，同比子们抽烟闲聊。
-他同他们在游廊上、在酒吧里消磨了一晚：听里奇的新闻，和和气气地扯闲篇。他前一天从悉尼一路赶来，在火车上过的夜，当晚谈不得生意，他说。同他闲聊时，落星人对约翰·阿米蒂奇有一份直截的好感。他是把好手，他们彼此说；他们喜欢他说话的路数，笑他讲的故事，笑他为他们添的那些地道而够味的美国腔。
-他卖力气逗他们乐时，他们欢喜得像一群娘们儿。而约翰·林肯·阿米蒂奇讨娘们儿喜欢，里奇人都掂得出——他那一路的，同落星这些偶尔同他说过话的，一样。他的眼睛落在女人身上时，带着一层轻轻的爱抚；一点不冒犯，却含着挑逗与恳请——一丝体贴的暗示。对女人，他有一千种小殷勤，那种“场面人”对“脂粉队”自然而然的风光。牛顿太太每回同他谈过话，总是又得意又受用。他买了什么欧珀、要买什么，都来讨她的主意；虽说十次里用不上一回，可他讨主意的那副样子，回回叫她欢喜。乔治·伍兹太太同阿奇·克罗斯太太都认账偏爱阿米蒂奇先生几分；连瓦蒂太太也承认他“是个真正体面的人”；他到镇上时，亨蒂太太照例带着一位小姐从牧场赶车过来，接他回沃里亚住上一两天，再让他回悉尼、转纽约。
-
-===Original===
-
-Armitage was very keen to know whether there had been any sensational finds on the Ridge during the year, and all about them. He wanted to know who had been getting good stuff, and said that he had bought Jun’s stones in Sydney. The men exclaimed at that.
-“I was surprised to hear,” John Armitage said, “what happened to the other parcel. You don’t mean to say you think Charley Heathfield﻿—?”
-“We ain’t tried him yet,” Watty remarked cautiously, “but the evidence is all against him.”
-Rouminof thrust himself forward, eager to tell his story. Realising the proud position he might have been in this night with the opal-buyer if he had had his opals, tears gathered in his eyes as he went over it all again.
-Armitage listened intently.
-“Well, of all the rotten luck!” he exclaimed, when Paul had finished. “Have another whisky, Rouminof? But what I can’t make out,” he added, “is why, if he had the stones, Charley didn’t come to me with them.﻿ ﻿… I didn’t buy anything but Jun’s stuff before I came up here﻿ ﻿… and he just said it was half the find he was showing me. Nice bit of pattern in that big black piece, eh? If Charley had the stones, you’d think he’d ’ve come along to me, or got Jun, or somebody to come along for him.﻿ ﻿…”
-“I don’t know about that.” George Woods felt for his reasons. “He wouldn’t want you﻿—or anybody else to know he’d got them.”
-“That’s right,” Watty agreed.
-“He’s got them all right,” Ted Cross declared. “You see, I seen him taking Rummy home that night﻿—and he cleared out next morning.”
-“I guess you boys know best.” John Armitage sipped his whisky thoughtfully. “But I’m mad to get the rest of the stones. Tell you the truth, the old man hasn’t been too pleased with my buying lately﻿ ﻿… and it would put him in no end of a good humour if I could take home with me another packet of gems like the one I got from Jun. Jun knew I was keen to get the stones﻿ ﻿… and I can’t help thinking﻿ ﻿… if he knew they were about, he’d put me in the way of getting them﻿ ﻿… or them in my way﻿—somehow. You don’t think﻿ ﻿… anybody else could have been on the job, and﻿ ﻿… put it over on Charley, say.﻿ ﻿…”
-His eyes went over the faces of the men lounging against the bar, or standing in groups about him. Michael was lifting his glass to drink, and, for the fraction of a second the opal-buyer’s glance wavered on his face before it passed on.
-
-===Chinese===
-
-阿米蒂奇急于知道这一年里奇可有什么轰动的发现，前前后后都要知道。他打听谁挖到了好货，并说琼那批石头是他在悉尼买的。汉子们听了直咂嘴。
-“我倒听说，另一包出了事，叫我吃了一惊，”约翰·阿米蒂奇说。“你们不是要告诉我，你们疑查利·希思菲尔德——？”
-“还没审他呢，”瓦蒂谨慎地说，“可证据全冲着他。”
-鲁米诺夫挤上前来，急着要讲他的故事。想到若不是丢了欧珀、今晚他在收购商面前本可以站上的那份得意位置，他一路重讲，眼泪又聚上眼眶。
-阿米蒂奇凝神听着。
-“嚯，这运气烂得可以！”保罗讲完，他喊道。“再来一杯威士忌，鲁米诺夫？只是我闹不明白，”他接着说，“查利手里要真有那些石头，干吗不来找我。…我上来之前，除了琼那包，什么也没收……他也只说，给我看的这一包是那回的一半。那块大黑石头花纹不赖，呃？查利要真有那批石头，你们想，他该来找我，或者拉琼、拉谁替他来才对。…”
-“那可说不准。”乔治·伍兹找着话说。“他不会愿你——也不愿任何别人知道石头在他手里。”
-“正是。”瓦蒂附和。
-“石头笃定在他手里，”特德·克罗斯断言。“你们想，那晚是我看着他把‘酒鬼’送回家的——第二天一早他就跑了。”
-“你们各位最清楚。”约翰·阿米蒂奇若有所思地呷着威士忌。“可我想那批剩下的石头想得要命。跟你们说句实话，老头儿对我最近的收购不太痛快……要是我能再带一包琼那样的好货回去，保管他乐开花。琼知道我想那批石头想得紧……我总忍不住想……他要是知道石头就在近旁，他会给我指条道……或者把它们送到我道上——总有法子。你们不觉得……也可能是别人插的手，把查利……给黑了？”
-他的眼睛挨个扫过倚着吧台的、围成堆站着的脸。迈克尔正举杯要喝；这位收购商的目光在他脸上虚了一下——只一瞬——便滑了过去。
-
-===Original===
-
-“Not likely,” George Woods said dryly.
-Recognising the disfavour his suggestion raised, Armitage brushed it aside.
-“I don’t think so, of course,” he said.
-And although he did not speak to him, or even look at him closely again, John Armitage was thinking all the evening of the quiver, slight as the tremor of a moth’s wing, on Michael’s face, when that inquiry had been thrown out.
-
-===Chinese===
-
-“不至于。”乔治·伍兹干巴巴地说。
-见自己这个提议招人不待见，阿米蒂奇把它掸开了。
-“我当然也不这么想。”他说。
-整晚，他再没同迈克尔说话，甚至没再细看他一眼；可约翰·阿米蒂奇心里翻来覆去，全是那一颤——轻得像蛾翅的一抖——那句话抛出去时，迈克尔脸上的那一颤。
-
-### XI / 十一
-===Original===
-
-Armitage was busy going over parcels of stone and bargaining with the men for the greater part of the next day. He was beginning to have more of Dawe Armitage’s zest for the business; and, every time they met, Ridge men found him shrewder, keener. His manner was genial and easygoing with them; but there was a steel band in him somewhere, they were sure.
-The old man had been bluff, and as hard as nails; but they understood him better than his son. John Armitage, they knew, was only perfunctorily interested opal-buying at first; he had gone into it to please the old man, but gradually the thing had taken hold of him. He was not yet, however, anything like as good a judge of opal, and his last buying on the Ridge had displeased his father considerably. John Armitage had bought several parcels of good-looking opal; but one stone, which had cost £50 in the rough, was not worth £5 when it was cut. A grain of sand, Dawe Armitage swore he could have seen a mile away, went through it, and it cracked on the wheel. A couple of parcels had brought double what had been paid for them; but several stones John had given a good price for were not worth half the amount, his father had said.
-George Woods and Watty took John Armitage a couple of fine knobbies during the morning, and the Crosses had shown him a parcel containing two good green and blue stones with rippled lights; but they had more on the parcel than Armitage felt inclined to pay, remembering the stormy scene there had been with the old man over that last stone from Crosses’ mine which had cracked in the cutter’s hands. Towards the end of the day Mr. Armitage came to the conclusion, having gone over the stones the men brought him, and having bought all he fancied, that there was very little black opal of first quality about. He was meditating the fact, leaning back in his chair in the sitting-room Newton had reserved for him to see the gougers in, some pieces of opal, his scales and microscope on the table before him, when Michael knocked.
-Absorbed in his reflections, realising there would be little to show for the trouble and pains of his long journey, and reviewing a slowly germinating scheme and dream for the better output of opal from Fallen Star, John Armitage did not at first pay any attention to the knock.
-He had been thinking a good deal of Michael in connection with that scheme.
-
-===Chinese===
-
-第二天大半天，阿米蒂奇都在翻检一包包石头，同比子们讨价还价。他身上渐渐添了道·阿米蒂奇那份生意痴；里奇人每回碰见他，都觉得他更精、更锐。他对他们照旧随和好说话；可他们笃定，他身上哪儿有一道钢箍。
-老头儿直来直去，硬得像钉子；可他们比懂儿子更懂他。约翰·阿米蒂奇起先干收欧珀这行，他们知道，不过是敷衍；他是哄老头儿高兴才入的行，谁知渐渐叫这东西攥住了。可他看欧珀的眼力还差得远，上一回在里奇的收购，就叫他父亲相当不痛快。约翰·阿米蒂奇收过几包像样的欧珀；可有一块，粗料花了50镑，切出来值不了5镑。一粒沙——道·阿米蒂奇赌咒说他隔着一英里都看得见——穿心而过，上轮就裂了。有两包转手挣了一倍；可另几块他出了好价的石头，他父亲说，值不到半价。
-上午，乔治·伍兹同瓦蒂给他送去两块好结核；克罗斯家兄弟也给他看过一包，里面有两块蓝绿的好石，波光粼粼；可他们的要价超出了阿米蒂奇肯出的数——他记得为上一块克罗斯家矿上出的石头，老头儿同他们闹过一场多大的风波：那块石头在切割师傅手里裂了。这天快完时，阿米蒂奇先生把汉子们送来的石头翻检完毕，中意的也全买了，得出结论：市面上头等成色的黑欧珀，几乎没有。他正琢磨这个事实，仰在椅背上——就在牛顿专门给他接待掘矿人的那间起居间里，桌上摊着几件欧珀、他的天平和显微镜——迈克尔敲门了。
-约翰·阿米蒂奇想得入神：这一趟长途跋涉眼看收获寥寥；又在心里翻晒那个缓缓发芽的方案与梦——怎样让落星多出欧珀——一时没理会敲门声。
-为着那个方案，他想迈克尔已经想了很久了。
-
-===Original===
-
-Michael, he knew, would be his chief opponent, if ever he tried putting it into effect. When he had outlined his idea and vaguely formed plans to his father, Dawe Armitage would have nothing to do with them. He swept them aside uncompromisingly.
-“You don’t know what you’re up against,” he said. “There isn’t a man on the Ridge wouldn’t fight like a polecat if you tried it on ’em. Give ’em a word of it﻿—and we quit partnership, see? They wouldn’t stand for it﻿—not for a second﻿—and there’d be no more black opal for Armitage and Son, if they got any idea on the Ridge you’d that sort of notion at the back of your head.”
-But John Armitage refused to give up his idea. He went to it as a dog goes to a planted bone﻿—gnawed and chewed over it, contemplatively.
-He had made this trip to Fallen Star with little result, and he was sure a system of working the mines on scientific, up-to-date lines would ensure the production of more stone. He wanted to talk organisation and efficiency to men of the Ridge, to point out to them that organisation and efficiency were of first value in production, not realising Ridge men considered their methods both organised and efficient within their means and for their purposes.
-Michael knocked again, and Armitage called:
-“Come in!” When he saw who had come into the room, he rose and greeted Michael warmly.
-“Oh, it’s you, Michael!” he said, with a sense of guilt at the thoughts Michael had interrupted. “I wondered what on earth had become of you. The old man gave me no end of messages, and there are a couple of magazines for you in my grip.”
-“Thank you, Mr. Armitage,” Michael replied.
-“Well, I hope you’ve got some good stuff,” Armitage said.
-Michael took the chair opposite to him on the other side of the table. “I haven’t got much,” he said.
-“I remember Newton told me you’ve been having rotten luck.”
-“It’s looked up lately,” Michael said, the flickering wisp of a smile in his eyes. “The boys say Rummy’s a luck-bringer.﻿ ﻿… He’s working with me now, and we’ve been getting some nice stone.”
-He took a small packet of opal from his pocket and put it on the table. It was wrapped in newspaper. He unfastened the string, turned back the cotton-wool in which the pieces of opal were packed, and spread them out for Armitage to look at.
-Armitage went over the stones. He put them, one by one, under his microscope, and held them to and from the light.
-
-===Chinese===
-
-他知道，那方案真要推行，迈克尔就是他头号对头。他把想法向父亲摆过，也粗粗拟过计划；道·阿米蒂奇听都不听，一刀斩断。
-“你不知道你对付的是什么人，”他说。“真敢往里奇人身上试，里奇哪个不跟你玩命？给他们漏半个字——咱们就拆伙，明白？他们容不得这个——半秒也容不得——里奇人只要疑到你脑子里存着那种念头，阿米蒂奇父子就再别想见到黑欧珀。”
-可约翰·阿米蒂奇不肯撒手。他对它，就像狗对一根埋下的骨头——蹲在一旁，翻来覆去地咂。
-这一趟落星之行收成寥寥，他更确信：照科学的、时新的路子开矿，才保得了一定的产量。他想对里奇人讲组织、讲效率，想叫他们明白：组织与效率才是生产的第一价值——他不明白，里奇人早认为，就他们的财力、为他们的目的，他们的法子既有组织又有效率。
-迈克尔又敲了一回，阿米蒂奇唤：
-“进来！”看清进来的是谁，他起身热络地招呼迈克尔。
-“哦，是你，迈克尔！”他说，迈克尔撞断的那串念头，叫他心里微微一虚。“我还当你上哪儿去了。老头儿托我带的口信一大堆，提包里还有你的两本杂志。”
-“谢谢你，阿米蒂奇先生。”迈克尔应道。
-“呃，盼着你有好货，”阿米蒂奇说。
-迈克尔在桌子对面那张椅子上坐下。“没多少。”他说。
-“记得牛顿同我说过，你近来手气烂透了。”
-“这阵子抬头了，”迈克尔说，眼里一掠那丝闪动的笑。“小伙子们说‘酒鬼’是个招福的。……他如今同我搭伙，我们得了几块好石头。”
-他从口袋里掏出一小包欧珀放上桌，报纸包的。他解开绳，翻开包着的棉絮，把石头摊开给阿米蒂奇看。
-阿米蒂奇逐块过目。他把它们一块块放到显微镜下，又对着光移近移远。
-
-===Original===
-
-“That’s a nice bit of colour, Michael,” he said, admiring a small piece of grey potch with a black strain which flashed needling rays of green and gold. “A little bit more of that, and you’d be all right, eh?”
-Michael nodded. “We’re on a streak now,” he said. “It ought to work out all right.”
-“I hope it will.” Armitage held the piece of opal to the light and moved it slowly. “Rouminof’s working with you now﻿—and Potch, they tell me?”
-Michael nodded.
-“Pretty hard on him, Charley’s getting away with his stones like that!”
-John Armitage probed the quiet eyes of the man before him with a swift glance.
-“You’re right there, Mr. Armitage,” Michael said. “Harder on Paul than it would have been on anybody else. He’s got the fever pretty bad.”
-Armitage laughed, handling a stone thoughtfully.
-“I gave Jun a hundred pounds for his big stone. I’d give the same for the other﻿—if I could lay my hands on it, though the boys say it wasn’t quite as big, but better pattern.”
-“That’s right,” Michael said.
-Silence lay between them for a moment.
-“What have you got on the lot, Michael?” Armitage asked, picking up the stones before him and going over them absentmindedly.
-“A tenner,” Michael said.
-Usually a gouger asked several pounds more than he expected to get. John Armitage knew that; Michael knew he knew it. Armitage played with the stones, hesitated as though his mind were not made up. There was not much more than potch and colour in the bundle. He went over the stones with the glass again.
-“Oh well, Michael,” he said, “we’re old friends. I won’t haggle with you. Ten pounds﻿—your own valuation.”
-He would get twice as much for the parcel, but the price was a good one. Michael was surprised he had conceded it so easily.
-Armitage pulled out his chequebook and pushed a box of cigars across the table. Michael took out his pipe.
-“If you don’t mind, Mr. Armitage,” he said, “I’m more at home with this.”
-“Please yourself, Michael,” Armitage murmured, writing his cheque.
-When Michael had put the cheque in his pocket, Armitage took a cigar, nipped and lighted it, and leaned back in his chair again.
-“Not much big stuff about, Michael,” he remarked, conversationally.
-“George Woods had some good stones,” Michael said.
-Armitage was not enthusiastic. “Pretty fair. But the old man will be better pleased with the stuff I got from Jun Johnson than anything else this trip.﻿ ﻿…
-
-===Chinese===
-
-“这一小片矿彩不赖，迈克尔，”他夸的是一小块灰母岩，夹一道黑线，闪出针一样的绿光金光。“再多这么一点，你就翻身了，呃？”
-迈克尔点头。“我们正走一线，”他说。“该能出息。”
-“但愿如此。”阿米蒂奇举着那块欧珀对光，慢慢转动。“鲁米诺夫如今同你一起干——还有波奇，他们告诉我？”
-迈克尔点头。
-“查利那样卷走他的石头，够他受的！”
-约翰·阿米蒂奇飞快一瞥，探着面前这双沉静的眼睛。
-“这话不假，阿米蒂奇先生，”迈克尔说。“落在保罗身上，比落在谁身上都重。他的热病重得很。”
-阿米蒂奇笑了，若有所思地捻着一块石头。
-“琼那块大的，我给了100镑。另一块我出同样的价——只要摸得着它；虽说小伙子们说它块头不及那块，花纹更好。”
-“是这么回事。”迈克尔说。
-两人静了一刻。
-“这一堆你开的什么价，迈克尔？”阿米蒂奇问，拾起面前的石头，心不在焉地又过一遍。
-“十镑。”迈克尔说。
-掘矿人开价，照例要比心里数多几镑。约翰·阿米蒂奇懂；迈克尔也知道他懂。阿米蒂奇把玩着石头，迟疑着，像拿不定主意。这一包里，母岩和矿彩之外本没有多少货。他又拿镜片看了一遍。
-“呃，迈克尔，”他说，“咱们是老朋友了。我不同你磨牙。十镑——按你自己的估价。”
-这一包他转手能挣一倍；可这个价也算好价了。迈克尔倒意外他让得这样爽快。
-阿米蒂奇抽出支票簿，把一盒雪茄往桌对面一推。迈克尔掏出烟斗。
-“不介意吧，阿米蒂奇先生，”他说，“我使这个更顺手。”
-“随你，迈克尔。”阿米蒂奇咕哝着，写他的支票。
-迈克尔把支票收进口袋；阿米蒂奇取一支雪茄，剪了点上，又往椅背上一靠。
-“市面上大货不多，迈克尔。”他闲话道。
-“乔治·伍兹有几块好石头。”迈克尔说。
-阿米蒂奇不热心。“还凑合。可这一趟，最叫老头儿得意的，还得数我从琼·约翰逊手里收的那批。…
-
-===Original===
-
-I’d give a good deal to get the almond-shaped stone in that other parcel.”
-Michael realised Mr. Armitage had said the same thing to him before. He wondered why he had said it to him﻿—what he was driving at.
-“There were several good stones in Paul’s parcel,” he said.
-His clear, quiet eyes met John Armitage’s curious, inquiring gaze. He was vaguely discomfited by Armitage’s gaze, although he did not flinch from it. He wondered what Mr. Armitage knew, that he should look like that.
-“It’s been hard on Rouminof,” Armitage murmured again.
-Michael agreed.
-“After the boys making Jun shell out, too! It doesn’t seem to have been much use, does it?”
-“No,” Michael said.
-“And they say he was going to take that girl of his down to Sydney to have her trained as a singer. She can sing, too. But her mother, Michael﻿—I heard her in *Dinorah*﻿ ﻿… when I was a little chap.” Enthusiasm lighted John Armitage’s face. “She was wonderful.﻿ ﻿… The old man says people were mad about her when she was in New York.﻿ ﻿… It was said, you know, she belonged to some aristocratic Russian family, and ran away with a rascally violinist﻿—Rouminof. Can you believe it?﻿ ﻿… Went on the stage to keep him.﻿ ﻿… But she couldn’t stand the life. Soon after she was lost sight of.﻿ ﻿… I’ve often wondered how she drifted to Fallen Star. But she liked being here, the old man says.”
-Michael nodded. There was silence between them a moment; then Michael rose to go. The opal-buyer got up too, and flung out his arms, stretching with relief to be done with his day’s work.
-“I’ve been cooped in here all day,” he said. “I’ll come along with you, Michael. I’d like to have a look at the Punti Rush. Can you walk over there with me?”
-“ ’Course I can, Mr. Armitage,” Michael said heartily.
-They walked out of the hotel and through the town towards the rush, where half a dozen new claims had been pegged a few weeks before.
-Snowshoes passed then going out of the town to his hut, swinging along the track and gazing before him with the eyes of a seer, his fine old face set in a dream, serene dignity in every line of his erect and slowly-moving figure.
-Armitage looked after him.
-“What a great old chap he is, Michael,” he exclaimed. “You don’t know anything about him﻿ ﻿… who he is, or where he comes from, do you?”
-“No,” Michael said.
-“How does he live?”
-“Noodles.”
-“He’s never brought me any stone.”
-
-===Chinese===
-
-另一包里那块杏仁形的，我出大价钱也愿意。”
-迈克尔觉出，这话阿米蒂奇先生已对他说过一遍。他纳罕他为什么偏对他说——意在什么。
-“保罗那一包里，有好几块好石头。”他说。
-他那双清亮安静的眼睛，迎住约翰·阿米蒂奇那道古怪的、探询的注视。那注视叫他隐隐发窘，可他没有避开。他纳罕阿米蒂奇先生知道些什么，才拿这样一双眼睛看人。
-“鲁米诺夫够苦的。”阿米蒂奇又低声道。
-迈克尔同意。
-“何况小伙子们还逼着琼把账分清了！瞧着没起多大作用，是不是？”
-“是。”迈克尔说。
-“他们还说，他本要带他闺女下悉尼，培养她当歌唱家。她真能唱。还有她母亲，迈克尔——我小时候听过她的《狄诺拉》（*Dinorah*）……”热忱照亮了约翰·阿米蒂奇的脸。“真了不起。……老头儿说，她在纽约那阵，人们为她疯。……据说，你知道，她出身俄国哪个贵族门第，同一个无赖琴师——鲁米诺夫——私奔了。你信得过？……为养他登了台。……可她受不住那种日子。不久就没了音信。……我常想，她怎么漂到了落星。不过她喜欢这儿，老头儿说。”
-迈克尔点头。两人静了一刻；随后迈克尔起身要走。收购商也站起，张开双臂，伸了个懒腰——一天的活计总算完了。
-“在这屋里圈了一整天，”他说。“我同你一起走走，迈克尔。想去波恩蒂抢地场看看。能陪我走走吗？”
-“当然能，阿米蒂奇先生。”迈克尔爽快地说。
-他们出了酒店，穿过镇子朝抢地场走去——几个星期前，那儿新立了六七块矿桩。
-雪鞋正从镇上回他的小屋，顺着小径大步摇荡，一双眼睛像先知似地望着前方，那张清癯的老脸罩在梦里，挺直而徐缓的身影，每一道线都是安详的尊严。
-阿米蒂奇目送他。
-“多了不起的一个老家伙，迈克尔，”他叹道。“他的来历……你们谁也不知道——他是谁、打哪儿来，对吧？”
-“对。”迈克尔说。
-“他怎么过活？”
-“捡矿。”
-“他从来没给我送过一块石头。”
-
-===Original===
-
-“Trades it with the storekeepers﻿—though the boys do say”﻿—Michael looked with smiling eyes after Snowshoes﻿—“he may be a bit of a miser, loves opal more than the money it brings.”
-Armitage’s interest deepened. “There are chaps like that. I’ve heard the old man talk about a stone getting hold of a man sometimes﻿—mesmerising him. I believe the old man’s a bit like that himself, you know. There are two or three pieces of opal he’s got from Fallen Star nothing on earth will induce him to part with. We wanted a stone for an Indian nabob’s show tiara﻿—something of that sort﻿—not long ago. I fancied that big knobby we got from George Woods; do you remember? But the old man wouldn’t part with it; not he! Said he’d see all the nabobs in the world in﻿—Hades, before they got that opal out of him!”
-Michael laughed. The thought of hard-shelled old Dawe Armitage hoarding opals tickled him immensely.
-“Fact,” Armitage continued. “He’s got a couple of stones he’s like a kid over﻿—takes them out, rubs them, and plays with them. And you should hear him if I try to get them from him.﻿ ﻿… A packet of crackers isn’t in it with the old man.”
-“The boys’d like to hear that,” Michael said.
-“There’s no doubt about the fascination the stuff exercises,” John Armitage went on. “You people say, once an opal-miner, always an opal-miner; but I say, once an opal-buyer, always an opal-buyer. I wasn’t keen about this business when I came into it﻿ ﻿… but it’s got me all right. I can’t see myself coming to this Godforsaken part of the world of yours for anything but black opal.﻿ ﻿…”
-That expression, whimsical and enigmatic, which was never very far from them, had grown in Michael’s eyes. He began to sense a motive in Armitage’s seemingly casual talk, and to understand why the opal-buyer was so friendly.
-“The old man tells a story,” Armitage continued, “of that robbery up at Blue Pigeon. You know the yarn I mean﻿ ﻿… about sticking up a coach when there was a good parcel of opal on board. Somebody did the bush-ranging trick and got away with the opal.﻿ ﻿… The thief was caught, and the stuff put for safety in an iron safe at the post office. And sight of the opals corrupted one of the men in the post office.﻿ ﻿… He was caught﻿ ﻿… and then a mounted trooper took charge of them. And the stuff bewitched him, too.﻿ ﻿… He tried to get away with it.﻿ ﻿…”
-“That’s right,” Michael murmured serenely.
-
-===Chinese===
-
-“拿它同铺子老板们换东西……不过小伙子们倒真说过”——迈克尔含笑的眼睛送着雪鞋的背影——“他兴许有点守财，爱欧珀胜过爱钱。”
-阿米蒂奇的兴味深了。“是有这么一号人。听老头儿讲过：石头有时候会攥住一个人……给他施催眠。我看老头儿自己就有点这毛病，你知道。他从落星弄回去的两三块欧珀，天塌下来也不肯撒手。不久前我们想寻一块石头，镶一顶印度王公展用的冠冕……诸如此类。我瞧中了从乔治·伍兹那儿收的那块大结核；你记得吧？可老头儿不肯给；才不呢！说想让世上所有的王公从他手里抠走那块欧珀，先见他们的阎王去！”
-迈克尔笑了。想起铁壳子一样的老道·阿米蒂奇攒欧珀的模样，他乐不可支。
-“真事，”阿米蒂奇接着说。“他有那么两块石头，宝贝得像小孩——掏出来，摩挲，把玩。要听他怎的，等我试着要——……一挂鞭炮同老头儿比，都算闷的。”
-“小伙子们爱听这个。”迈克尔说。
-“这东西的魔力，没跑，”约翰·阿米蒂奇往下说。“你们的人说，欧珀矿工干上了就是一辈子；我说，欧珀收购商干上了，也是一辈子。我入这行的时候，本也不热心……可它把我攥住了，攥得结实。要不是为黑欧珀，我想不出自己为什么会跑到你们这个天杀的角落来。…”
-迈克尔眼里，那丝从不远离的、古怪而莫测的神情，又深了一层。他开始嗅出，阿米蒂奇这场看似随口的闲谈里藏着动机，也开始明白这位收购商为什么这样亲热。
-“老头儿讲过一个故事，”阿米蒂奇接着说，“蓝鸽溪那桩劫案。你知道我指哪一段……车上载着一包好欧珀，有人剪径，抢了就跑。……贼逮住了，货存进邮局一只铁保险柜。谁知看货的邮局职员见了欧珀就坏了心。……也逮住了……随后一个骑警接手看管。那批货也把他迷住了。……他卷着它想跑。…”
-“是这么回事。”迈克尔安然低语。
-
-===Original===
-
-Armitage eyed him keenly. He could scarcely believe the story he had got from Jun, that the second parcel of stones had been exchanged after Charley got them, or that they had been changed on Paul before Charley got them from him.
-Michael guessed Armitage was sounding him by talking so much of Rouminof’s stones and the robbery. He wondered what Armitage knew﻿—whether he knew anything which would attach him, Michael, to knowledge of what had become of Paul’s stones. There was always the chance that Charley had recognised some of the opal in the parcel substituted for Paul’s, although none of the scraps were significant enough to be remembered, Michael thought, and Charley was never keen enough to have taken any notice of the sun-flash and fragments of coloured potch they had taken out of the mine during the year. The brown knobby, which Michael had kept for something of a sentimental reason, because it was the first stone he had found on Fallen Star, Charley had never seen.
-But, probably, he remarked to himself, Armitage was only trying to get information from him because he thought that Michael Brady was the most likely man on the Ridge to know what had become of the stones, or to guess what might have become of them.
-As they walked and talked, these thoughts were an undercurrent in Michael’s mind. And the undercurrent of John Lincoln Armitage’s mind, through all his amiable and seemingly inconsequential gossip, was not whether Michael had taken the stones, but why he had, and what had become of them.
-Armitage could not, at first, bring himself to credit the half-formed suspicion which that quiver of Michael’s face, when he had spoken of what Jun said, had given him. Yet they were all more or less mad, people who dealt with opal, he believed. It might not be for the sake of profit Michael had taken the stones, if he had taken them﻿—there was still a shadow of doubt in his mind. John Armitage knew that any man on the Ridge would have knocked him down for harbouring such a thought. Michael was the little father, the knight without fear and without a stain, of the Ridge. He reflected that Michael had never brought him much stone. His father had often talked of Michael Brady and the way he had stuck to gouging opal with precious little luck for many years.
-
-===Chinese===
-
-阿米蒂奇锐利地打量他。琼给他讲的那个说法——第二包石头是查利到手之后被换的，或是查利下手之前就被人从保罗身上换了——他一时还不敢信。
-迈克尔猜到了：阿米蒂奇大谈鲁米诺夫的石头、大谈那桩失窃，是在探他。他纳罕阿米蒂奇知道些什么——是否知道任何能把迈克尔同保罗石头下落的知识拴在一起的东西。查利认出顶替那包里某块欧珀的可能，总归存在；虽说那些碎料，迈克尔想，没有一块大到叫人记得住；何况这一整年里他们从矿里起出的那些日光闪、那些带色母岩的碎块，以查利那份漫不经心，从没留意过。至于那块褐色结核——迈克尔为一点近乎念旧的缘由留下的、他在落星找到的头一块石头——查利更是从来没见过。
-不过，多半，他对自己说，阿米蒂奇不过是想从他嘴里套消息：想着迈克尔·布雷迪是里奇上最可能知道那批石头下落、或猜得出下落的人。
-两人一路走一路谈；这些念头在迈克尔心里，是一股潜流。而约翰·林肯·阿米蒂奇心里那股潜流，隔着这一片和气而貌似东拉西扯的闲话，倒不是“石头是不是迈克尔拿的”，而是“为什么拿、后来又到了哪里”。
-说起琼那番话时迈克尔脸上那一颤，给了他一个半成的疑心；起初他自己都不肯认。可他相信，同欧珀打交道的人，多多少少都疯。迈克尔若真拿了石头，未必是为利——他心里还存着一星疑影。约翰·阿米蒂奇知道，这话在里奇随便哪个汉子耳朵里，都要挨一拳。迈克尔是里奇的小父亲，是无畏无瑕的骑士。他又想到，迈克尔历来卖给他的石头不多。他父亲常念叨迈克尔·布雷迪，念叨他怎么多年死守着掘欧珀，运气薄得可怜。
-
-===Original===
-
-The parcel he had sold that day was perhaps the best Michael had traded with Armitage and Son for a long time. John Armitage wondered if any man could work so long without having found good stuff, without having realised the hopes which had materialised for so many other men of the Ridge.
-They went over the new rush, inspected “prospects,” and yarned with Pony-Fence Inglewood and Bully Bryant, who had pegged out a claim there. But as Armitage and he walked back to the town discussing the outlook of the new field and the colour and potch some of the men already had to show, Michael found himself in the undertow of an uneasy imagination. He protested to himself that he was unnecessarily apprehensive, that all Armitage was trying to get from him was any information which would throw light on the disappearance of Paul’s stones. And Armitage was wondering whether Michael might not be an opal miser﻿—whether the mysterious fires of black opal might not have eaten into his brain as they had into the brains of good men before him.
-If they had, and if he had found the flaw in Michael’s armour, John Armitage realised that the way to fulfilment of his schemes for buying the mines and working them on up-to-date lines, was opened up. If Michael could be proved unfaithful to the law and ideals of Ridge, John Armitage believed the men’s faith in the fabric of their common life would fall to pieces. He envisaged the eating of moths of doubt and disappointment into the philosophy of the Ridge, the disintegration of ideas which had held the men together, and made them stand together in matters of common interest and service, as one man. He had almost assured himself that if Michael was not the thief and hoarder of the lost opals, he at least knew something of them, when a ripple of laughter and gust of singing were flung into the air not far from them.
-To Armitage it was as though some blithe spirit was mocking the discovery he thought he had made, and the fruition it promised those secret hopes of his.
-“It’s Sophie,” Michael said.
-They had come across the Ridge to the back of the huts. The light was failing; the sky, from the earth upwards where the sunset had been, the frail, limpid green of a shallow lagoon, deepening to blue, darker than indigo.
-
-===Chinese===
-
-这一天迈克尔卖的那一包，兴许是他许久以来同阿米蒂奇父子公司成交的最好的一包。约翰·阿米蒂奇纳闷：一个人干了这么久，难道从没撞到过好货，从没兑现过那么多里奇人都兑现过的指望？
-他们看遍了新抢地场，验了“前苗”，同马栏·英格尔伍德和布利·布莱恩特聊了一阵——两人在那儿圈了块矿地。可往镇子回走的路上，两人议论着新矿场的前景、议论有些人已拿得出的矿彩和母岩时，迈克尔发觉自己叫一股不安的想象拖着走。他给自己辩：自己是多虑；阿米蒂奇想从他这儿掏的，无非是任何一点能照亮保罗石头下落的消息。而阿米蒂奇也在想：迈克尔会不会是个欧珀守财奴——黑欧珀那神秘的火，会不会也像啃过前头那些好人一样，啃进了他的脑子。
-若是啃进了，若是自己真找到了迈克尔甲胄上的这道缝，约翰·阿米蒂奇明白：他买矿、按新法开采的全盘计划，路就通了。只要能证明迈克尔对里奇的法度与理想不忠，约翰·阿米蒂奇相信，汉子们对共同生活这座建筑的信心就会塌。他仿佛看见蛀虫般的疑与失望，蛀进里奇的哲学；看见那些把汉子们拴在一起、叫他们在共同利益与共同事务上如一人行事的理念，一寸寸离散。他几乎已说服自己：迈克尔就算不是那批失窃欧珀的贼和窖主，至少也知一二——就在这时，一阵笑声、一浪歌声，从他们近旁抛上了天。
-在约翰·阿米蒂奇听来，这像一个欢快的精灵，在嘲弄他自以为有了的发现，嘲弄它给他那些秘密指望许下的收成。
-“是苏菲。”迈克尔说。
-他们已斜穿过里奇，到了小屋背后。天光将尽；从落日烧过的地方向上，天空是浅湖般清透的绿，渐深为蓝，蓝得比靛青还暗。
-
-===Original===
-
-The crescent of a moon, faintly gilded, swung in the sky above the dark shapes of the huts which stood by the track to the old Flash-in-the-pan rush. The smoke of sandalwood fires burning in the huts was in the air. A goat bell tinkled.﻿ ﻿…
-Potch and Sophie were talking behind the hut somewhere; their exclamations, laughter, a phrase or two of the song Sophie was singing went through the quietness.
-And it was all this he wanted to change! John Armitage caught the revelation of the moment as he stood to listen to Sophie singing. He understood as he had never done what the Ridge stood for﻿—association of people with the earth, their attachment to the primary needs of life, the joyous flight of youthful spirits, this quiet happiness and peace at evening when the work of the day was done.
-As he came from the dumps, having said good night to Michael, he saw Sophie, a slight, girlish figure, on the track ahead of him. Her dress flickered and flashed through the trees beside the track; it was a wraithlike streak in the twilight. She was taking the milk down to Newton’s, and singing to herself as she walked. John Armitage quickened his steps to overtake her.
-
-===Chinese===
-
-一弯淡金的新月，悬在小屋黑影的上空——那些小屋立在通往“昙花一现”老抢地场的小径边。屋里燃着檀香木，烟味漫在空气里。一只羊铃叮咚。…
-波奇同苏菲正在屋后什么地方说话；他们的惊叹、笑声，还有苏菲唱着的那支歌的一两句，穿过这片寂静。
-而他想要改变的，正是这一切！约翰·阿米蒂奇立着听苏菲唱歌，一把接住了这一刻的启示。他从未这样懂得过里奇代表着什么——人同土地的相守，人对生活根本所需的依恋，少年心气的欢快飞翔，以及一天活计做完后，这黄昏的静福与安宁。
-同迈克尔道过晚安、从废石堆那边过来，他望见苏菲，一个轻盈的少女身影，在前头小径上。她的裙子在小径旁的树间明明灭灭；在暮色里像一道幽灵似的白痕。她正把奶送到牛顿家去，一路走，一路自顾自唱着。约翰·阿米蒂奇加快脚步，追了上去。
-
-### XII / 十二
-===Original===
-
-The visit of an opal-buyer ruffled ever so slightly the still surface of life on the Ridge. When Armitage had gone, he was talked of for a few days; the stones he had bought, the prices he had given for them, were discussed. Some of his sayings, and the stories he had told, were laughed over. Tricks of speech he had used, tried at first half in fun, were adopted and dropped into the vernacular of the mines.
-“Sure!” the men said as easily as an American; and sometimes, talking with each other: “You’ve got another think coming to you”; or, “See, you’ve got your nerve with you!”
-For a night or two Michael went over the books and papers John Armitage had brought him. At first he just glanced here and there through them, and then he began to read systematically, and light glimmered in his windows far into the night. He soaked the contents of two or three reviews and several newspapers before giving himself to a book on international finance in which old Armitage had written his name.
-Michael thrilled to the stimulus of the book, the intellectual excitement of the ideas it brought forth. He lived tumultuously within the four bare walls of his room, arguing with himself, the author, the world at large. Wrong and injustice enthroned, he saw in this book describing the complexities of national and international systems of finance, the subtle weaving and interweaving of webs of the moneymakers.
-This was not the effect Dawe Armitage had expected his book to have; he had expected to overawe and daze Michael with its impressive arraignment of figures and its subtle and bewildering generalisations on credit and foreign exchange. Michael’s mind had cut through the fog raised by the financier’s jargon to the few small facts beneath it all. Neither dazed nor dazzled, his brain had swung true to the magnetic meridian of his faith. Far from the book having shown him the folly and futility of any attempt against the Money Power, as Dawe Armitage, in a moment of freakish humour had imagined it might, it had filled him with such an intensity of fury that for a moment he believed he alone could accomplish the regeneration of the world; that like St. Michael of old he would go forth and slay the dragon, this chimera which was ravaging the world, drawing the blood, beauty, and joy of youth, the peace and wisdom of age; breaking manhood and womanhood with its merciless claws.
-
-===Chinese===
-
-欧珀收购商一到，里奇生活的静水面上，总会漾起几圈细纹。阿米蒂奇走后，人们还谈论了他几天；他买的石头、给的价，都被掂量过；他的几句妙语、讲的故事，被人笑着复述。他的一些口头禅，起初半开玩笑地学着说，后来竟落进矿上的土话里，成了日常。
-“Sure！（可不！）”汉子们说得同美国人一样溜；有时彼此对话：“You've got another think coming to you！（你可想岔了！）”；或者：“See, you've got your nerve with you！（瞧你这份胆气！”）
-有一两个晚上，迈克尔把约翰·阿米蒂奇带给他的书报翻了出来。起初只是东翻翻西看看，后来索性按部就班读起来，他窗里的灯光亮到后半夜。两三份评论刊物、几张报纸，他先吞下去，然后才交给老阿米蒂奇题过名的那本国际金融的书。
-这本书的刺激、它翻出来的那些思想，叫迈克尔兴奋。他在自己四壁空空的屋里活得轰轰烈烈：同自己争，同作者争，同整个世界争。在这本描述各国及国际金融体系之纷繁、描述敛钱者们蛛网织来织去的书里，他看见的是错谬与不义高坐堂上。
-这不是道·阿米蒂奇指望这本书起的作用。他本想用它那一排吓人的数字、它对信贷与外汇那套微妙绕人的泛论，把迈克尔震住、震晕。迈克尔的头脑却穿过了金融行话扬起的雾，直取底下那几件小小的实情。他没晕，也没花眼；脑子仍稳稳地指在他信念的磁于线上。道·阿米蒂奇一时古怪的幽默里，还想象这本书会让迈克尔看清对抗金钱势力的愚蠢与徒劳；它反倒灌了他满腔的怒火，有一刻他相信自己单枪匹马就能再造这个世界；相信自己会像古时的圣米迦勒一样出阵屠龙——屠这头蹂躏世界的怪物：它抽着青年的血、美与欢，抽着老年的安宁与智慧，用无情的爪子摧折男人的骨、女人的骨。
-
-===Original===
-
-But falling back on a consciousness of self, as with broken wings he realised he was neither archangel, nor superman, but Michael Brady, an ordinary, ill-educated man who read and dreamed a great deal, and gouged for black opal on Fallen Star Ridge. He was a little bitter, and more humble, for having entertained that radiant vision of himself.
-John Armitage had been gone from the Ridge some weeks when Michael went over in his mind every phase and phrase of the talk they had had. His lips took a slight smile; it crept into his eyes, as he reviewed what he had said and what John Armitage had said, smoking unconsciously.
-Absorbed in his reading, he had thought little of John Armitage and that walk to the new rush with him. Occasionally the memory of it had nickered and glanced through his mind; but he was so obsessed by the ideas this new reading had stirred, that he went about his everyday jobs in the mine and in the hut, absentmindedly, automatically, because they were things he was in the habit of doing. Potch watched him anxiously; Rouminof growled to him; Sophie laughed and flitted and sang, before his eyes; but Michael had been only distantly conscious of what was going on about him. George Woods and Watty guessed what was the matter; they knew the symptoms of these reading and brooding bouts Michael was subject to. The moods wore off when they put questions likely to draw information and he began to talk out and discuss what he had been reading with them.
-He had talked this one off, when suddenly he remembered how John Armitage’s eyes had dived into his during that walk to the new rush. He could see Armitage’s eyes again, keen grey eyes they were. And his hands. Michael remembered how Armitage’s hands had played over the opals he had taken to show him. John Lincoln Armitage had the shrewd eyes of any man who lives by his wits﻿—lawyer, pickpocket, politician, or financier﻿—he decided; and the fine white hands of a woman. Only Michael did not know any woman whose hands were as finely shaped and as white as John Armitage’s. Images of his clean-shaven, hothouse face of a city dweller, slightly burned by his long journey on land and sea, recurred to him; expressions, gestures, inflections of voice.
-Michael smiled to himself in communion with his thoughts as he went over the substance of Armitage’s conversation, dissecting and shredding it critically.
-
-===Chinese===
-
-可他落回对自我的知觉里，像折了翅膀，认出自己既不是大天使，也不是超人，只是迈克尔·布雷迪：一个普普通通、没受多少教育的人，爱读书、爱做梦，在落星里奇挖黑欧珀。为自己纵容过那幅光芒四射的自画像，他有点苦，也更谦卑了。
-约翰·阿米蒂奇离开里奇几个星期了，迈克尔把他们那番谈话的每个阶段、每个措辞，在心里过了一遍。他不觉微微一笑；那笑意爬进眼睛里，一面不自觉地抽着烟，掂量自己说了什么、约翰·阿米蒂奇说了什么。
-埋头读书那阵，他很少想起约翰·阿米蒂奇，想起同他去新抢地场的那一路。偶尔那记忆也在脑子里闪一下；可这轮新阅读搅起的念头攥他攥得太紧，矿上、屋里那些日常活计，他都做得心不在焉、机械照旧——不过是习惯使然。波奇焦急地看着他；鲁米诺夫冲他咕哝；苏菲在他眼前笑着、飞着、唱着；可身边这些动静，迈克尔只远远地有点知觉。乔治·伍兹同瓦蒂猜到了缘故；迈克尔时不时发作的这路读书瘾、出神瘾，他们认得症状。等他们抛出几个能钓出学问的问题、他开口把这轮读的东西讲出来同他们议论，这阵也就退了。
-这一阵刚退，他忽然想起：同去新抢地场的那一路，约翰·阿米蒂奇的眼睛曾怎样扎进他的眼睛。他又看见那双眼睛了——锐利的灰眼睛。还有那双手。迈克尔记得，他带石头去给他看时，阿米蒂奇的手怎样在欧珀上游移。约翰·林肯·阿米蒂奇有一双靠心机吃饭的人的眼睛——律师、扒手、政客、金融家，全算上——他断定；外加一双女人似的又白又好看的手。只是迈克尔认得的任何女人，手都没有约翰·阿米蒂奇的这样秀、这样白。那张刮得干干净净的、城里人的温室似的脸——又叫陆路海路的长途稍稍晒过——那音容笑貌、一颦一动，不时回到他眼前。
-迈克尔咀嚼着阿米蒂奇那番话的实质，批评地剖它、撕它，同自己的心思神交，独自微笑。
-
-===Original===
-
-The more he thought of what Armitage had said, the more he found himself believing John Armitage had some information which caused him to think that he, Michael, knew something of the whereabouts of the stones. He could not convince himself Armitage believed he actually held the stones, or that he had stolen them. Armitage had certainly given him an opportunity to sell on the quiet if he had the stones; but his manner was too tentative, mingled with a subtle respect, to carry the notion of an overt suggestion of the sort, or the possession of incriminating knowledge. Then there was the story of the old Cliffs robbery. Michael wondered why Mr. Armitage had gone over that. On general principles, doubting the truth of his long run of bad luck﻿—or from curiosity merely, perhaps. But Michael did not deceive himself that Armitage might have told the story in order to discover whether there was something of the miser in him, and whether﻿—if Michael had anything to do with the taking of Paul’s opals﻿—he might prefer to hold rather than sell them.
-Michael was amused at the thought of himself as a miser. He went into the matter as honestly as he could. He knew the power opal had with him, the fascination of the search for it, which had brought him from the Cliffs to the Ridge, and which had held him to the place, although the life and ideas it had come to represent meant more to him now than black opal. Still, he was an opal miner, and through all his lean years on the Ridge he had been upheld by the thought of the stone he would find some day.
-He had dreamed of that stone. It had haunted his idle thoughts for years. He had seen it in the dark of the mine, deep in the ruddy earth, a mirror of jet with fires swarming, red, green, and gold in it.
-Dreams of the great opal he would one day discover had comforted him when storekeepers were asking for settlement of long-standing accounts. He did not altogether believe he would find it, that wonderful piece of black opal; but he dreamed, like a child, of finding it.
-As he thought of it, and of John Armitage, the smile in his eyes broadened. If Armitage knew of that stone of his dreams, he would certainly think his surmise was correct and believe that Michael Brady was a miser.
-
-===Chinese===
-
-阿米蒂奇的话想得越多，他越信：约翰·阿米蒂奇握着点什么消息，使他认定迈克尔知道那批石头的下落。可他说服不了自己，阿米蒂奇会相信石头真在他手里、或真是他偷的。阿米蒂奇固然给过他一个悄悄出手的门缝——若石头真在；可他那副样子太试探，又掺着一种微妙的敬意，不像有那种露骨的暗示，也不像握着什么定罪的知识。再说还有白垩崖那桩劫案的故事。迈克尔纳罕阿米蒂奇先生为什么偏偏翻出它。要么是照一般的道理，疑心他那长长的霉运有假——要么，兴许只是好奇。可迈克尔不自欺：阿米蒂奇讲那个故事，未必不是想探一探他身上有没有守财的性子；若迈克尔真同保罗那批欧珀有牵扯，他更爱藏而不卖，还是更爱卖。
-想到自己会是个守财奴，迈克尔失笑。他尽可能诚实地把这件事过了过堂。他知道自己身上欧珀的威力、寻它的魔力——正是它把他从白垩崖拽到里奇，又把他钉在这地方，虽说如今这地方所代表的生活与观念，于他已重过黑欧珀。可他到底是个欧珀矿工；在里奇那些荒年里，撑住他的，就是“有朝一日会找到那块石头”这一个念头。
-那块石头，他梦见过。它在他闲散的念头里出没了多年。他见过它在矿里的黑暗中、在深深的红土里：一面黑玉的镜子，里面蜂拥着火，红的、绿的、金的。
-铺子老板催结陈账的时候，安慰过他的，正是这个“有朝一日会发现那块大欧珀”的梦。那块奇妙的黑欧珀，他并不全信会找到；可他像个孩子似的，梦着找到它。
-想到它，又想到约翰·阿米蒂奇，他眼里的笑意宽了。阿米蒂奇若知道他梦里的那块石头，准会认定自己的猜测不差：迈克尔·布雷迪，一个守财奴。
-
-===Original===
-
-But he had held the dream in a dark and distant corner of his consciousness; had it out to mood and brood over only at rare and distant intervals; and no one was aware of its existence.
-Black opal had no more passionate lover than himself, Michael knew. He trembled with instinctive eagerness, reverence, and delight, when he saw a piece of beautiful stone; his eyes devoured it. But there was nothing personal in his love. He might have been high priest of some mysterious divinity; when she revealed herself he was consumed with adoration. In a vague, whimsical way Michael realised this of himself, and yet, too, that if ever he held the stone of his dreams in his hands, he would be filled with a glorious and flooding sense of accomplishment; an ecstasy would transport him. It would be beyond all value in money, that stone; but he would not want to keep it to gaze on alone, he would want to give it to the world as a thing of consummate beauty, for everybody to enjoy the sight of and adore.
-No, Michael assured himself, he was not a miser. And, he reflected, he had not even looked at Paul’s stones. For all he knew, the stones Paul had been showing that night at Newton’s might have been removed from the box before he left Newton’s. Someone might have done to Paul what he, Michael, had done to Charley Heathfield, as Armitage had suggested. Paul’s little tin box was well enough known. He had been opening and showing his stones at Newton’s a long time before the night when Jun had been induced to divide spoils. It would be just as well, Michael decided, to see what the box did contain; and he promised himself that he would open it and look over the stones﻿—some evening. But he was not inclined to hurry the engagement with himself to do so.
-He had been glad enough to forget that he had anything to do with that box of Paul’s: it still lay among the books where he had thrown it. The memory of the night on which he had seen Charley taking Paul home, and of all that had happened afterwards, was blurred in an ugly vision for him. It had become like the memory of a nightmare. He could scarcely believe he had done what he had done; yet he knew he had. He drew a deep breath of relief when he realised everything had worked out well so far.
-Paul was working with him; they had won that little bit of luck to carry them on; Sophie was growing up healthily, happily, on the Ridge.
-
-===Chinese===
-
-可这场梦，他一直扣在意识里一个又暗又远的角落；隔很久很久，才取出来出一次神；谁也不知道它的存在。
-黑欧珀再没有比他更痴的爱人，迈克尔知道。见到一块美石，他浑身为本能的渴望、虔敬与欢喜而颤；眼睛把它吞下去。可他的爱里没有私。他就像某个神秘神祇的大祭司；她一显形，他便被膜拜烧尽。迈克尔用一种模糊而古怪的方式，对自己看清了这一点；也看清了另一点：若有朝一日那块梦中之石真到他手里，他会被一种辉煌奔涌的成就感充满；一阵极乐会摄住他。那块石头，将超出一切价钱；可他不会想独自藏起来看，他要把它献给世界，当作一件至美之物，让人人得见、人人膜拜。
-不，迈克尔给自己断定，他不是守财奴。再说，他想起，保罗那批石头他连看都没看过。就他所知，保罗那晚在牛顿家给人看的那些石头，没准在他离开牛顿家之前就被人从罐里换过了。兴许真有人对保罗做了——正像阿米蒂奇暗示的——他迈克尔对查利·希思菲尔德做过的那事。保罗那只小铁罐，人人认得。早在琼被逼分赃的那晚之前许久，他就常在牛顿家开罐献宝了。迈克尔想，倒不如去看一眼那罐里到底装着什么；他给自己订了约：哪个晚上，打开它，把石头过一遍。可这个约会，他不急。
-能忘掉自己同保罗那只罐还有牵连，他高兴还来不及：罐子还扔在书堆里他丢下的地方。那晚——他看见查利送保罗回家的那晚，连同后来的一切，在他记忆里糊成一团难看的影像，已经像一场梦魇。他几乎不能相信自己做了自己做过的事；可他知道做了。意识到这一切到目前都顺顺当当，他宽慰地长出一口气。
-保罗同他一起干；他们挣下了那点小运气，足够往前带；苏菲在里奇健健康康、快快活活地长大。
-
-===Original===
-
-She was growing so quickly, too. Within the last few months Michael had noticed a subtle change in her. There was an indefinable air of a flower approaching its bloom about her. People were beginning to talk of her looks. Michael had seen eyes following her admiringly. Sophie walked with a light, lithe grace; she was slight and straight, not tall really, but she looked tall in the black dress she still wore and which came to her ankles. There was less of the eager sprite about her, a suggestion of some sobering experience in her eyes﻿—the shadow of her mother’s death﻿—which had banished her unthinking and careless childhood. But the eyes still had the purity and radiance of a child’s. And she seemed happy﻿—the happiest thing on the Ridge, Michael thought. The cadence of her laughter and a ripple of her singing were never long out of the air about her father’s hut. Wherever she went, people said now: “Sing to us, Sophie!”
-And she sang, whenever she was asked, without the slightest self-consciousness, and always those songs from old operas, or some of the folk-songs her mother had taught her, which were the only songs she knew.
-Michael had seen a number of neighbours in the township and their wives and children sitting round in one or other of their homes while Sophie sang. He had seen a glow of pleasure transfuse people as they listened to her pure and ringing notes. Singing, Sophie seemed actually to diffuse happiness, her own joy in the melodies she flung into the air. Oh, yes, Sophie was happy singing, Michael could permit himself to believe now. She could make people happy by her singing. He had feared her singing as a will-o’-the-wisp which would lead her away from him and the Ridge. But when he heard her enthralling people in the huts with it, he was not afraid.
-Paul sometimes moaned about the chances she was missing, and that she could be singing in theatres to great audiences. Sophie herself laughed at him. She was quite content with the Ridge, it seemed, and to sing to people on their verandas in the summer evenings or round the fires in the winter. She might have had greater and finer audiences, the Ridge folk said, but she could not have had more appreciative ones.
-If she was singing in the town, Michael always went to bring her home, and he was as pleased as Sophie to hear people say:
-“You’re not taking her away yet, Michael? The night’s a pup!”
-
-===Chinese===
-
-她还长得这样快。近几个月，迈克尔留意到她身上一种微妙的变化。她有一种说不出的、花将近开的气象。人们开始谈论她的模样了。迈克尔看见过倾慕的眼睛跟着她走。苏菲走起路来，轻盈、柔韧；她纤瘦、挺直，其实个子不高，可那身仍旧穿着的黑裙——长及脚踝——叫她看着高。她身上少了那急切的小精灵气，眼睛里有了一点经事的沉静——她母亲的死投下的影子——把那段不知愁的童年赶跑了。可那双眼睛，仍带着孩子似的纯净与光。她也快活——里奇上顶快活的活物，迈克尔想。她父亲小屋四围的空气里，她笑声的调子、歌声的涟漪，从没有断过很久。如今她走到哪儿，人们都说：“给我们唱一个，苏菲！”
-她逢请必唱，没有半点扭捏，唱的总是老歌剧里的歌，或她母亲教她的那几支民歌——她会的只有这些。
-迈克尔见过镇上多少邻居，带着老婆孩子，围坐在这一家或那一家屋里听苏菲唱。他见过一屋子人听她那纯净清越的嗓音，脸上泛起欢喜的光。唱着歌的苏菲，仿佛真在播撒幸福，把她对曲调的喜爱洒向空中。哦是的，苏菲唱歌是快活的，如今迈克尔容得自己这样信了。她能用歌声叫人快活。他曾怕她的歌是一点鬼火，会把她从他、从里奇引走；可听见她用歌声迷住一间间小屋，他不怕了。
-保罗有时哀叹她耽误了前程，说她本可以在剧院里唱给成千上万人听。苏菲自己笑他。她看上去对里奇十二分知足：夏夜在人家的游廊上唱，冬天围着炉火唱。她本可以拥有更大更堂皇的听众，里奇人说，可再不会有更知音的了。
-她在镇上唱了歌，总是迈克尔去接她回家；听见人们说：“你这就带她走啊，迈克尔？夜还早着呢！”
-
-===Original===
-
-or, “Another﻿ ﻿… just one more song, Sophie!”
-And if she had been singing at Newton’s, Michael liked to see the men come to the door of the bar, holding up their glasses, and to hear their call, as Sophie and he went down the road:
-“Sophie! Sophie!”
-“Skin off y’r nose!”
-“All the luck!”
-“Best respecks, Sophie!”
-When Sophie did not know what to do with herself all the hours Michael and Potch and her father were away at the mines, Michael had showed her how to use her mother’s cutting-wheel. He taught her all he knew of opals, and Sophie was delighted with the idea of learning to cut and polish gems as her mother had.
-Michael gave her rough stones to practise on, and in no time she learnt to handle them skilfully. George, Watty, and the Crosses brought her some gems to face and polish for them, and they were so pleased with her work that they promised to give her most of their stones to cut and polish. She had two or three accidents, and was very crestfallen about them; but Michael declared they were part of the education of an opal-cutter and would teach her more about her work than anyone could tell her.
-To Michael those days were of infinite blessedness. They proved again and again the right of what he had done. At first he was vaguely alarmed and uneasy when he saw younger men of the Ridge, Roy O’Mara or Bully Bryant, talking or walking with Sophie, or he saw her laughing and talking with them. There was something about Sophie’s bearing with them which disturbed him﻿—a subtle, unconscious witchery. Then he explained it to himself. He guessed that the woman in her was waking, or awake. On second thoughts he was not jealous or uneasy. It was natural enough the boys should like Sophie, that she should like them; he recognised the age-old call of sex in it all. And if Sophie loved and married a man of the Ridge, the future would be clear, Michael thought. He could give Paul the opals, and her husband could watch over Sophie and see no harm came to her if she left the Ridge.
-The uneasiness stirred again, though, one afternoon when he found her walking from the tank paddock with Arthur Henty beside her. There was a startled consciousness about them both when Michael joined them and walked along the road with them. He had seen Sophie talking to Henty in and about the township before, but it had not occurred to him there was anything unusual about that.
-
-===Chinese===
-
-或者：“再来一支……就一支，苏菲！”
-他同苏菲一样高兴。她若是在牛顿家唱的，迈克尔爱看汉子们端着酒杯拥到酒吧门口，听他们那一声声喊，目送两人走上大路：
-“苏菲！苏菲！”
-“娇娇女，百病不生！”
-“万事如意！”
-“谨致敬意，苏菲！”
-迈克尔、波奇和她父亲下矿的那许多钟头里，苏菲闲得没着没落；迈克尔就教她用她母亲那台切割轮。他把懂的有关欧珀的都教给她；想到要学会像母亲那样切割打磨宝石，苏菲欢喜得很。
-迈克尔给她粗石练手；没多久，她上手就熟了。乔治、瓦蒂同克罗斯家兄弟拿来几块好料请她磨面抛光；活干得他们那样满意，都许诺往后大部分石头交给她切、给她磨。她出过两三回事故，垂头丧气得很；迈克尔却断言：那是欧珀切割师傅必修的一课，比谁讲都教得多。
-在迈克尔，那些日子无限蒙福。它们一遍又一遍证明他做下的事是对的。起初，看见里奇的年轻人——罗伊·奥马拉或布利·布莱恩特——同苏菲说话、散步，或见她同他们说笑，他还有点隐隐的不安、不自在。苏菲待他们的那副神气里有什么搅动他——一种不自觉的、微妙的风情。随后他自己把它解释开了。他猜，是她身上的女人醒了，或正在醒。转念他就不妒、不慌了。小伙子们喜欢苏菲、苏菲喜欢他们，再自然不过；他认出其中那声自古的性的呼唤。而苏菲若爱上、嫁给一个里奇人，前程就清亮了，迈克尔想。他可以把欧珀还给保罗；她若离开里奇，自有她丈夫看护她，护她不受伤害。
-可有一天下午，他撞见她从蓄水塘围场走回来，身边走着阿瑟·亨蒂，那不自在又翻上来了。迈克尔赶上两人、同他们一路走时，两个人身上都有一种被撞破的知觉。他从前也见过苏菲同亨蒂在镇上镇外说话，可从没觉得那里头有什么不寻常。
-
-===Original===
-
-Sophie had gone about as she liked and talked to whom she liked since she was a child. She was on good terms with everyone in the countryside. No one knew where she went or what she did in the long day while the men were at the mines. Because the carillon of her laughter flew through those quiet days, Michael instinctively had put up a prayer of thanksgiving. Sophie was happy, he thought. He did not ask himself why; he was grateful; but a vague disquiet made itself felt when he remembered how he had found her walking with Arthur Henty, and the number of times he had seen her talking to Arthur Henty at Chassy Robb’s store, or on the tracks near the town.
-Fallen Star folk knew Arthur better than any of the Hentys. For years he had been coming through the township with cattle or sheep, and had put up at Newton’s with stockmen on his way home, or when he was going to an outstation beyond the Ridge.
-His father, James Henty, had taken up land in the back-country long before opal was found on Fallen Star Ridge. He had worked half a million square acres on an arm of the Darling in the days before runs were fenced, with only a few black shepherds and one white man, old Bill M’Gaffy, to help him for the first year or two. But, after an era of extraordinary prosperity, a series of droughts and misfortunes had overwhelmed the station and thrown it on the tender mercies of the banks.
-The Hentys lived much as they had always done. They entertained as usual, and there was no hint of a wolf near the door in the hearty, good-natured, and liberal hospitality of the homestead. A constitutional optimism enabled James Henty to believe Warria would ultimately throw off its debts and the good old days return. Only at the end of a season, when year after year he found there was no likelihood of being able to meet even the yearly interest on mortgages, did he lose some of his sanguine belief in the station’s ability to right itself, and become irritable beyond endurance, blaming any and everyone within hail for the unsatisfactory estimates.
-But usually Arthur bore the brunt of these outbursts.
-
-===Chinese===
-
-苏菲从小想去哪儿去哪儿、想同谁说话同谁说话。她同乡里人人交好。汉子们在矿上的漫长白日里，没人知道她去了哪儿、做了什么。那些安安静静的日子里，她笑声的钟乐一路飞洒，迈克尔便本能地涌起感恩的祷告。苏菲是快活的，他想。他不问自己为什么；他感激；可一想起撞见她同阿瑟·亨蒂并排走的那一幕，想起在查西·罗布铺子里、在镇边小径上多少次见她同阿瑟·亨蒂说话，一种模糊的不安还是渗了上来。
-落星人认阿瑟，胜过认亨蒂家任何一位。多年来他赶着牛羊穿镇而过，回家的路上、或去里奇更那边的边远牧站时，带着牧工在牛顿家落脚。
-他父亲詹姆斯·亨蒂，早在落星里奇发现欧珀之前很久，就在内地拓了地。围栏时代以前，他在达令河一条汊子上经营着五十万英亩，头一两年，身边只有几个黑人羊倌和一个白人——老比尔·麦加菲。可是，一程非凡的繁荣过后，连年的旱灾与厄运压垮了牧场，把它抛给了银行们的“慈悲”。
-亨蒂家的日子还照老样子过。照旧待客；宅子里那份热诚、宽厚的殷勤，一点看不出门外有狼。詹姆斯·亨蒂凭着一种体质里的乐观，笃信沃里亚终会甩掉债务、好日子终会回来。只有到季末、年复一年地发现连抵押的年息都还不上了，他对牧场自救的那点血气才褪几分，火气大到不可理喻，怪天怪地，凡喊得应的都怪。
-而这些火头，多半是阿瑟接着。
-
-===Original===
-
-Arthur Henty had gone from school to work on the station at the beginning of Warria’s decline from the years of plenty, and had borne the burden and not a little of the blame for heavy losses during the droughts, without ever attempting to shift or deny the responsibilities his father put upon him.
-“It does the old man good to have somebody to go off at,” he explained indifferently to his sister, Elizabeth, when she called him all the fools under the sun for taking so much blackguarding sitting down.
-Although James Henty’s only son and manager of the station under his father’s autocratic rule, Arthur Henty lived and worked among Warria stockmen as though he were one of them. His clothes were as worn and heavy with dust as theirs; his hat was as weathered, his hands as hard﻿—sunburnt and broken with sores when barcoo was in the air. A quiet, unassuming man, he never came the “Boss” over them. He passed on the old man’s orders, and, for the rest, worked as hard as any man on the station.
-He had never done anything remarkable that anyone could remember; but the men he worked with liked him. Everybody rather liked Arthur Henty, although nobody enthused about him. He had done man’s work ever since he was a boy, with no more than a couple of years’ schooling; he had done it steadily and as well as any other young man in the back-country. But there was a curious, almost feminine weakness in him somewhere. The men did not understand it. They thought he was too supine with his father; that he ought to stand up to him more.
-Arthur Henty preferred being out on the plains with them rather than in at the home station, the men said. He looked happier when he was with them; he whistled to them as they lay yarning round the campfire before turning in. They had never heard anything like his whistling. He seemed to be playing some small, fine, invisible flute as he gave them old-fashioned airs, ragtime tunes, songs from the comic operas, and miscellaneous melodies he had heard his sisters singing. No one had heard him whistling like that at the station. Out on the plains, or in the bar at Newton’s, he was a different man. Once or twice when he had been drinking, and a glass or two of beer or whisky had got to his head, he had shown more the spirit that it was thought he possessed﻿—as if, when the conscious will was relaxed, a submerged self had leapt forth.
-
-===Chinese===
-
-阿瑟·亨蒂从学堂直接上牧场做工，正赶上沃里亚从丰年滑落的开始；旱灾里那些惨重的亏损，重担他挑了，骂名也背了不少，却从没想过推卸或否认父亲压给他的责任。
-“老头儿有个出气筒，对他有好处，”妹妹伊丽莎白骂他傻、骂他白白挨咒不知还嘴时，他淡然对她解释。
-阿瑟·亨蒂虽是詹姆斯·亨蒂的独子、父亲专制之下的牧场管家，却同沃里亚的牧工们一起住、一起干，仿佛就是他们中的一个。衣裳同他们一样破旧、一样驮满尘土；帽子一样风霜；手一样硬——巴库热病起的时节，一样晒得黢黑、溃疡皲裂。一个安静、不摆架子的人，从不端“老板”的架子。他把老头儿的命令传下去；其余的，干得同牧场上任何人一样卖力。
-谁也想不起他干成过什么了不得的事；可同他干活的汉子喜欢他。人人都有点喜欢阿瑟·亨蒂，虽说没人为他起劲。他打从半大孩子起就干大人的活，统共上过一两年学；活干得踏实，不输内地任何一个年轻人。可他身上哪儿有一股古怪的、近乎女人的软弱。汉子们不懂这个。他们觉得他在父亲跟前太绵；该多顶几句才是。
-牧工们说，阿瑟·亨蒂宁可在平原上同他们待着，也不愿守在总宅。同他们在一起，他看着更快活；睡前围着营火闲躺，他给他们吹口哨。谁也没听过那样的口哨。他像吹着一支小小的、精巧的、看不见的笛：吹老调子，吹拉格泰姆，吹喜歌剧里的歌，还有从姐妹们那儿听来的杂曲。在牧场总宅，没人听他那样吹过。一到平原上，或是牛顿家的酒吧里，他就换了一个人。有一两回喝着了，一两杯啤酒或威士忌上了头，他倒显出几分人们本以为他有的血性——仿佛意志一松，一个沉在水底的自我跃了出来。
-
-===Original===
-
-Men who had known him a long time wondered whether time would not strengthen the fibres of that submerged self; but they had seen Arthur Henty lose the elastic, hopeful outlook of youth, and sink gradually into the place assigned him by his father, at first dutifully, then with an indifference which slowly became apathy.
-Mrs. Henty and the girls exclaimed with dismay and disgust when they returned to the station after two years in town, and saw how rough and unkempt-looking Arthur had become. They insisted on his having his hair and beard cut at once, and that he should manicure his fingernails. After he had dressed for dinner and was clipped and shaved, they said he looked more as if he belonged to them; but he was a shy, awkward boor, and they did not know what to make of him. In his mother’s hands, Arthur was still a child, though, and she brought him back to the fold of the family, drew his resistance﻿—an odd, sullen resentment he had acquired for the niceties of what she called “civilised society”﻿—and made him amenable to its discipline.
-Elizabeth was twice the man her brother was, James Henty was fond of declaring. She had all the vigour and dash he would have liked his son to possess. “My daughter Elizabeth,” he said as frequently as possible, and was always talking of her feats with horses, and the clearheaded and clever way she went about doing things, and getting her own way on all and every occasion.
-When the men rounded buck-jumpers into the yards on a Sunday morning, Elizabeth would ride any Chris Este, the head stockman, let her near; but Arthur never attempted to ride any of the warrigals. He steered clear of horse-breaking and rough horses whenever he could, although he broke and handled his own horses. In a curious way he shared a secret feeling of his mother’s for horses. She had never been able to overcome an indefinable apprehension of the raw, half-broken horses of the back-country, although her nerve had carried her through years of acquaintance with them, innumerable accidents and misadventures, and hundreds of miles of journeys at their mercy; and Arthur, although he had lived and worked among horses as long as he could remember, had not been able to lose something of the same feeling. His sister, suspecting it, was frankly contemptuous; so was his father. It was the reason of Henty’s low estimate of his son’s character generally.
-
-===Chinese===
-
-认识他多年的人纳闷：岁月会不会把那个沉在水底的自我磨硬些；可他们看见阿瑟·亨蒂丢了少年那副有弹性的、有指望的眼光，渐渐沉进父亲派给他的位置——起先出于本分，后来出于无所谓，那无所谓又慢慢变成了麻木。
-亨蒂太太同几位小姐在城里住了两年回到牧场，看见阿瑟出落得这样粗野邋遢，惊骇厌恶地叫起来。她们逼他立刻剪发剃须、修剪指甲。晚饭前他换了装、剃剪停当，她们说，这才有点自家人的样子；可他还是个又羞又笨的粗人，她们不知拿他怎么办。不过在母亲手里，阿瑟还是个孩子；她把他领回家族的栏里，磨掉他的抵触——他对她所谓的“文明社会”的那些讲究，学来的一股古怪的闷怨——把他驯服在它的规矩底下。
-“伊丽莎白抵得上她兄弟两个，”詹姆斯·亨蒂爱这么夸。她一身他巴不得儿子有的劲头与锐气。“我的女儿伊丽莎白，”他逮着机会就说，张口就是她骑马的英姿、办事的清爽利落，回回如愿的本事。
-星期天早晨，汉子们把烈马赶进围场，克里斯·埃斯特（Chris Este）——大头牧工——放她骑哪匹，她骑哪匹；阿瑟却从不去碰那些野马。凡是驯马、凡是烈马，能躲他就躲——虽说自己的马他也调教、也使唤。他身上有一点母亲对马的那份隐秘的心思，来得很古怪。那种内地半调教的生马，她始终没能克服一种说不清的惧；虽说凭着胆气，她同它们周旋了多年，经了数不清的闪失与祸事，几百里几百里地由着它们的性子驮；而阿瑟，虽说不记事起就同马一起生活干活，也没能全丢掉同一样的感觉。妹妹疑到了它，公然嗤之以鼻；父亲也一样。这正是亨蒂对儿子的为人素来看低的缘由。
-
-===Original===
-
-And the rumour that Arthur Henty was shy of tough propositions in horses﻿—“afraid of horses”﻿—had a good deal to do with the never more than lukewarm respect men of the station and countryside had for him.
-
-===Chinese===
-
-而“阿瑟·亨蒂怕硬马”——“怕马”——这一条风声，同牧场和乡邻对他那从来热不起来的敬意，大有干系。
-
-### XIII / 十三
-===Original===
-
-Sophie often met Arthur Henty on the road just out of the town. Usually it was going to or coming from the tank paddock, or in the paddock, on Friday afternoons, when he had been into Budda for the sales or to truck sheep or cattle. They did not arrange to meet, but Sophie expected to see Arthur when she went to the tank paddock, and she knew he expected to find her there. She did not know why she liked being with Arthur Henty so much, or why they were such golden occasions when she met him. They did not talk much when they were together. Their eyes met; they knew each other through their eyes﻿—a something remote from themselves was always working through their eyes. It drew them together.
-When she was with Arthur Henty, Sophie knew she was filled with an ineffable gaiety, a thing so delicate and ethereal that as she sang she seemed to be filling the air with it. And Henty looked at her sometimes as if he had discovered a new, strange, and beautiful creature, a butterfly, or gnat, with gauzy, resplendent wings, whose beauty he was bewildered and overcome by. The last time they had been together he had longed to draw her to him and kiss her so that the virgin innocence would leave her eyes; but fear or some conscientious scruple had restrained him. He had been reluctant to awaken her, to change the quality of her feeling towards him. He had let her go with a lingering handclasp. In all their tender intimacy there had been no more of the lovemaking of the flesh than the subtle interweavings of instincts and fibres which this handclasp gave. Ridge folk had seen them walking together. They had seen that subtle inclination of Sophie’s and Arthur’s figures towards each other as they walked﻿—the magnetic, gentle, irresistible swaying towards each other﻿—and the gossips began to whisper and nod smilingly when they came across Arthur and Sophie on the road. Sophie at first went her way unconscious of the whispers and smiles. Then words were dropped slyly﻿—people teased her about Arthur. She realised they thought he was her sweetheart. Was he? She began to wonder and think about it. He must be; she came to the conclusion happily. Only sweethearts went for walks together as she and Arthur did.
-“My mother says,” Mirry Flail remarked one day, “she wouldn’t be a bit surprised to see you marrying Arthur Henty, Sophie, and going over to live at Warria.”
-“Goodness!”
-
-===Chinese===
-
-出城不远的路上，苏菲（Sophie）常撞见亚瑟·亨蒂。多半是去蓄水围场或从那儿回来的路上，或者在围场里，逢星期五下午——他进布达赶集、或者发运牛羊的日子。他们并不相约，可苏菲去蓄水围场时，心里总盼着见亚瑟，她也知道他盼着在那儿找到她。她说不清为什么这样喜欢同亚瑟·亨蒂（Arthur Henty）在一起，也说不清为什么同他相遇总是黄金般的时辰。两人在一起时话不多。目光相接；他们通过眼睛相知——某种远离他们自身的东西，总在他们眼睛里运作着。它把他们拉到一处。
-同亚瑟·亨蒂在一起时，苏菲知道自己满怀一种难言的欢快，那东西微妙缥缈，她一唱歌，仿佛整个天空都被它充满了。亨蒂有时望着她，像发现了一只新奇而美丽的造物，一只蝴蝶，或一只小飞虫，张着薄纱般辉煌的翅膀，那美叫他迷惑、叫他无力。上回他们在一起，他曾渴望把她拉进怀里吻她，好让那童贞的纯净从她眼睛里退去；可恐惧，或是某种良心的顾忌，拦住了他。他不忍唤醒她，不忍改变她对他感情的性质。他放开她，只留一次缠绵的握手。他们全部的柔情密契里，肉体的爱抚从没多过这次握手所含的、本能与纤维的隐微交织。里奇的人见过他们并肩走路。他们见过苏菲与亚瑟并肩时彼此那种微妙的倾侧——那磁石般的、温柔的、无可抗拒的相向摇摆——于是长舌的人们在路上撞见亚瑟和苏菲，便开始交头接耳，笑意盈盈地点头。起初苏菲对这些耳语与微笑浑然不觉地走她的路。后来有人悄悄丢下话来——人们拿亚瑟同她打趣。她明白了，他们把他当作她的情郎。是吗？她开始纳闷，开始想。必是了；她快活地得出结论。只有情郎，才会像她和亚瑟这样一起散步。
-"我妈说，"一天米丽·弗莱尔说，"要是哪天看见你嫁给亚瑟·亨蒂、搬去瓦里阿住，她一点儿也不奇怪，苏菲。"
-"哎呀！"
-
-===Original===
-
-Sophie exclaimed, surprised and delighted that anybody should think such a thing.
-“Marry Arthur Henty and go over and live at Warria.” Her mind, like a delighted little beaver, began to build on the idea. It did not alter her bearing with Arthur. She was less shy and thoughtful with him, perhaps; but he did not notice it, and she was carelessly and childishly content to have found the meaning of why she and Arthur liked meeting and talking together. People only felt as she and Arthur felt about each other if they were going to marry and live “happy ever after,” she supposed.
-When Michael was aware of what was being said, and of the foundation there was for gossip, he was considerably disturbed. He went to talk to Maggie Grant about it. She, he thought, would know more of what was in the wind than he did, and be better able to gauge what the consequences were likely to be to Sophie.
-“I’ve been bothered about it myself, Michael,” she said. “But neither you nor me can live Sophie’s life for her.﻿ ﻿… I don’t see we can do anything. His crowd’ll do all the interfering, if I know anything about them.”
-“I suppose so,” Michael agreed.
-“And, as far as I can see, it won’t do any good our butting in,” Mrs. Grant continued. “You know Sophie’s got a will of her own﻿ ﻿… and she’s always had a good deal her own way. I’ve talked round the thing to her﻿ ﻿… and I think she understands.”
-“You’ve always been real good to her, Maggie,” Michael said gratefully.
-“As to that”﻿—the lines of Maggie Grant’s broad, plain face rucked to the strength of her feeling﻿—“I’ve done what I could. But then, I’m fond of her﻿—fond of her as you are, Michael. That’s saying a lot. And you know what I thought of her mother. But it’s no use us thinking we can buy Sophie’s experience for her. She’s got to live﻿ ﻿… and she’s got to suffer.”
-Busy with her opal-cutting, and happy with her thoughts, Sophie had no idea of the misgiving Michael and Maggie Grant had on her account, or that anyone was disturbed and unhappy because of her happiness. She sang as she worked. The whirr of her wheel, the chirr of sandstone and potch as they sheared away, made a small, busy noise, like the drone of an insect, in her house all day; and every day some of the men brought her stones to face and fix up.
-
-===Chinese===
-
-苏菲叫出声来，又惊又喜，居然有人会这样想。
-
-"嫁给亚瑟·亨蒂，搬去瓦里阿住。"她的头脑像一只欢快的小河狸，立刻在这念头上筑起坝来。这并没有改变她对亚瑟的态度。也许她同他相处少了些羞怯与沉思；可他没有察觉，而她也无忧无虑、孩子气地满足于找到了谜底：为什么她和亚瑟喜欢相会、喜欢倾谈。她想，只有将要结为夫妻、"从此永远幸福"地过活的人，才会像她和亚瑟这样彼此相待。
-
-迈克尔（Michael）听说了外面的风言风语，也知道了这些闲话的根由，心里大为不安。他去同玛吉·格兰特谈。他想，风里吹的是什么，她总比他清楚，也更能掂量这事对苏菲的后果。
-
-"我自己也为这事悬着心呢，迈克尔，"她说。"可你我都不能替苏菲过她的人生。……我看咱们无能为力。他那一伙人自会把闲事管个够——这路人我见得多了。"
-
-"怕是如此。"迈克尔同意。
-
-"再说了，照我看，咱们横插进去也没好处，"格兰特太太接着说。"你知道苏菲的脾气，自有主意……而且向来是说一不二惯了的。这事我绕着弯儿点过她……我想她心里明白。"
-
-"你对她一向是真好，玛吉。"迈克尔感激地说。
-
-"这怎么说呢——"玛吉·格兰特那张宽大的、平平的脸皱起层层纹理，是感情的力度攒出来的——"我尽了力。再说，我喜欢她——同你一样喜欢，迈克尔。这话说得不轻。你也知道我对她母亲是怎么看的。可咱们别妄想能替苏菲把经验买下来。她得自己去活……也得自己去受苦。"
-
-苏菲忙着切磨蛋白石，心里揣着欢喜的念头，全不知迈克尔和玛吉·格兰特为她悬着心，也不知有人为她的幸福而扰攘难过。她一边干活一边唱歌。砂轮的嗡嗡、砂岩与脉石剥落时的沙沙，整天在她屋里织成一片细碎而忙碌的声响，像虫鸣；每天总有矿工给她送石头来，请她磨面、修整。
-
-===Original===
-
-She had acquired such a reputation for making the most of stones committed to her care that men came from the Three Mile and from the Punti with opals for her to rough-out and polish.
-Bully Bryant and Roy O’Mara were often at Rouminof’s in the evening, and they heard about it when they looked in at Newton’s later on, now and then.
-“You must be striking it pretty good down at the Punti, Bull,” Watty Frost ventured genially one night. “See you takin’ stones for Sophie to fix up pretty near every evenin’.”
-“There’s some as sees too much,” Bully remarked significantly.
-“What you say, you say y’rself, Bull.” Watty pulled thoughtfully on his pipe, but his little blue eyes squinted over his fat, red-grained cheeks, not in the least abashed.
-“I do,” Bull affirmed. “And them as sees too much﻿ ﻿… won’t see much﻿ ﻿… when I’m through with ’em.”
-“Mmm,” Watty brooded. “That’s a good thing to know, isn’t it?”
-He and the rest of the men continued to “sling off,” as they said, at Bully and Roy O’Mara as they saw fit, nevertheless.
-The summer had been a mild one; it passed almost without a ripple of excitement. There were several hot days, but cool changes blew over, and the rains came before people had given up dreading the heat. Several new prospects had been made, and there were expectations that holes sunk on claims to the north of the Punti Rush would mean the opening up of a new field.
-Michael and Potch worked on in their old claim with very little to show for their pains. Paul had slackened and lost interest as soon as the fitful gleams of opal they were on had cut out. Michael was not the man to manage Rummy, the men said.
-Potch and Michael, however, seemed satisfied enough to regard Paul more or less as a sleeping partner; to do the work of the mine and share with him for keeping out of the way.
-“Shouldn’t wonder if they wouldn’t rather have his room than his company,” Watty ventured, “and they just go shares with him so as things’ll be all right for Sophie.”
-“That’s right!” Pony-Fence agreed.
-The year had made a great difference to Potch. Doing man’s work, going about on equal terms with the men, the change of status from being a youth at anybody’s beck and call to doing work which entitled him to the taken-for-granted dignity of being an independent individual, had made a man of him. His frame had thickened and hardened.
-
-===Chinese===
-
-她经手的石头总能出落得尽量出彩，名声传开，三英里和蓬蒂的人也带着蛋白石来找她开料、抛光。
-
-布利·布莱恩特和罗伊·奥马拉晚上常在鲁米诺夫家，随后到牛顿家的酒馆串门时，这事也就听在耳里。
-
-"你在蓬蒂那边想必捡着好货了吧，布利，"一天夜里瓦蒂（Watty）·弗罗斯特好心试探。"差不多天天傍晚都见你送石头给苏菲修整。"
-
-"有的人，眼睛太尖了点儿。"布利意味深长地说。
-
-"你说的话，你自己负责，布利。"瓦蒂若有所思地咂着烟斗，那双小小的蓝眼睛却从红纹密布的胖脸颊上斜瞟过来，毫不含羞。
-
-"我就是。"布利认了。"而且眼睛太尖的人……等我收拾完……就看不见多少东西了。"
-
-"唔，"瓦蒂沉吟。"这话值得记着，是不是？"
-
-话虽如此，他和其余的人照旧看他们顺眼不顺眼，对布利和罗伊·奥马拉"甩闲篇"。
-
-这个夏天温和，几乎没起过一丝波澜地过去了。热天有过几天，可凉风一场场吹过，人们还没来得及怕热，雨就来了。新开了几处探坑；大家预期，在蓬蒂热潮以北各矿权下凿的竖井，将意味着一片新矿场的开启。
-
-迈克尔和波奇（Potch）在老矿权上继续干，辛苦所得甚微。矿脉那点蛋白石的忽明忽灭一断，保罗（Paul）就松了劲，失了兴致。人们说，迈克尔不是管得住拉米的料。
-
-不过波奇和迈克尔似乎相当知足，多少把保罗当作一位睡觉的合伙人看待：矿上的活他们干，分成照分，只求他别碍事。
-
-"要我说，他们俩巴不得不想同他作伴、只想让他腾地方，"瓦蒂大胆说，"同他分账，不过是为着苏菲那头事事稳妥。"
-
-"正是！""马栏"附和。
-
-这一年给波奇带来的变化天翻地覆。干大人的活，同矿工们平起平坐地来去，从一个人人使唤的小伙计，变为凭活计挣得"独立个人"这份理所当然的尊严——这把他变了个男子汉。他的身架宽了、硬了。
-
-===Original===
-
-He looked years older than he was really, and took being Michael’s mate very seriously.
-Michael had put up a shelter for himself and his mates, thinking that Potch and Paul might not be welcome in George and Watty’s shelter; but George and Watty were loth to lose Michael’s word from their councils. They called him over nearly every day, on one pretext or another. Sometimes his mates followed Michael. But Rouminof soon wearied of a discussion on anything except opal, and wandered off to the other shelters to discover whether anybody had struck anything good that morning. Potch threw himself on the ground beside Michael when Michael had invited him to go across to George and Watty’s shelter with him, and after a while the men did not notice him there any more than Michael’s shadow. He lay beside Michael, quite still, throwing crumbs to the birds which came round the shelter, and did not seem to be listening to what was said. But always when a man was heatedly and with some difficulty trying to disentangle his mind on a subject of argument, he found Potch’s eyes on him, steady and absorbing, and knew from their intent expression that Potch was following all he had to say with quick, grave interest.
-Some people were staying at Warria during the winter, and when there was going to be a dance at the station Mrs. Henty wrote to ask Rouminof to play for it. She could manage the piano music, she said, and if he would tune his violin for the occasion, they would have a splendid band for the young people. And, her letter had continued: “We should be so pleased if your daughter would come with you.”
-Sophie was wildly excited at the invitation. She had been to Ridge race balls for the last two or three years, but she had never even seen Warria. Her father had played at a Warria ball once, years before, when she was little; but she and her mother had not gone with him to the station. She remembered quite well when he came home, how he had told them of all the wonderful things there had been to eat at the ball﻿—stuffed chickens and crystallised fruit, iced cakes, and all manner of sweets.
-Sophie had heard of the Warria homestead since she was a child, of its orange garden and great, cool rooms. It had loomed like the enchanted castle of a legend through all her youthful imaginings.
-
-===Chinese===
-
-他看上去比实际岁数老上好几岁，把当迈克尔的伙伴这件事看得极重。
-
-迈克尔为自己和伙伴们搭了一处凉棚，心想波奇和保罗在乔治与瓦蒂的棚子里也许不受待见；可乔治与瓦蒂舍不得迈克尔在他们的议事里缺席。他们几乎每天都找个由头把他唤过去。有时他的伙伴们跟着迈克尔过来。可鲁米诺夫一听议题不是蛋白石就腻了，晃到别的棚子去，看看那天早晨有没有谁撞上了好货。迈克尔邀波奇一同去乔治与瓦蒂的棚子时，波奇便往迈克尔身边一躺；过不多久，人们对躺在那儿的他就不比迈克尔的影子更多留意了。他躺在迈克尔身边，一动不动，撒着面包屑喂棚边来的鸟，似乎并不在听。可每逢有人激动地、结结巴巴地想在争论的题目上理清自己的思路，一抬眼总撞上波奇的眼睛，沉静而专注；从那副专注的神情里，他知道波奇正以敏捷的、庄重的兴致，跟住他说的每一句。
-
-整个冬天，有些人一直住在瓦里阿。牧场站上要开一次舞会，亨蒂太太写信来请鲁米诺夫去伴奏。钢琴她来对付，她说，只要他肯为这个场合调好他的小提琴，年轻人们就有了一支顶呱呱的乐队。信上接着写道："令嫒若能偕您同来，我们将万分欣喜。"
-
-苏菲为这请帖欢喜欲狂。近两三年来里奇的赛马舞会她都去过，可瓦里阿她连见也没见过。多年前她还是小娃娃时，她父亲在瓦里阿的舞会上拉过一回琴；可她和她母亲没有随他同去牧场站。他回家的那晚她记得清清楚楚：他给她们讲舞会上那些了不起的吃食——填馅的鸡、糖霜果子、冰过的蛋糕，还有各式各样的甜食。
-
-苏菲从小听着瓦里阿宅院的大名长大：它的橘园，它高大凉快的房间。在她全部少女的想象里，它像传说中一座魔宫般矗立着。
-
-===Original===
-
-And now, as she remembered what Mirry Flail had said, she was filled with delight and excitement at the thought of seeing it.
-She wondered whether Arthur had asked his mother to invite her to the dance. She thought he must have; and with naive conceit imagined happily that Arthur’s mother must want to know her because she knew that Arthur liked her. And Arthur’s sisters﻿—it would be nice to know them and to talk to them. She went over and over in her mind the talks she would have with Polly and Nina, and perhaps Elizabeth Henty, some day.
-A few weeks before the ball she had seen Arthur riding through the township with his sisters and a girl who was staying at Warria. He had not seen her, and Sophie was glad, because suddenly she had felt shy and confused at the thought of talking to him before a lot of people. Besides, they all looked so jolly, and were having such a good time, that she would not have known what to say to Arthur, or to his sisters, just then.
-When she told Mrs. Woods and Martha M’Cready about the invitation, they smiled and teased her.
-“Oh, that tells a tale!” they said.
-Sophie laughed. She felt silly, and she was blushing, they said. But she was very happy at having been asked to the ball. For weeks before she found herself singing “*Caro Nome*” as she sat at work, went about the house, or with Potch after the goats in the late afternoon.
-Arthur liked that song better than any other, and its melody had become mingled and interwoven with all her thoughts of him.
-The twilight was deepening, on the evening a few days before the dance, when Bully Bryant and Roy O’Mara came up to Rouminof’s hut, calling Sophie. She was washing milk tins and tea dishes, and went to the door singing to herself, a candle throwing a fluttering light before her.
-“Your father sent us along for you, Sophie,” Bully explained. “There’s a bit of a celebration on at Newton’s tonight, and the boys want you to sing for them.”
-Sophie turned from them, going into the house to put down her candle.
-“All right,” she said, pleased at the idea.
-Michael came into the hut through, the back door. From his own room he had heard Bully calling and then explaining why he and Roy O’Mara were there.
-“Don’t go, Sophie,” Michael said.
-“But why, Michael?” Disappointment clouded Sophie’s first bright pleasure that the men had sent for her to sing to them, and her eagerness to do as they asked.
-
-===Chinese===
-
-此刻，一想起米丽·弗莱尔说过的话，想到就要亲眼见它了，她满心欢喜与激动。
-
-她猜，是不是亚瑟求了他母亲来请她的。她想必是求了；而且带着天真的自负，快活地想：亚瑟的母亲准是因为知道亚瑟喜欢她，才想认识她。还有亚瑟的姐妹们——认识她们、同她们说话，一定很好。她在心里把将来同波莉和尼娜、也许还有伊丽莎白·亨蒂的谈话，一遍遍演练。
-
-舞会前几个星期，她见过亚瑟同他的姐妹们、还有一位住在瓦里阿的姑娘骑马穿过镇子。他没有看见她，苏菲也庆幸没被看见；因为一想到要当着一群人同他说话，她忽然又羞又乱。再说，他们那伙人看着那么快活、玩得那么尽兴，那一刻她真不知该对亚瑟、还是对他的姐妹们说什么。
-
-她把请帖的事告诉伍兹太太和玛莎·麦格里迪，她们笑着打趣她。
-
-"哦，这里面有文章！"她们说。
-
-苏菲笑了。她们说她傻样儿，说她脸红。可为这舞会之邀，她心里甜透了。此前几个星期，她发现自己坐着干活、在屋里走动、傍晚同波奇去赶山羊时，嘴上总哼着《我亲爱的名字》（*Caro Nome*）。
-
-亚瑟最爱这支歌胜过一切，它的旋律已同她关于他的全部思念交织缠绕在一起了。
-
-舞会前几天的一个傍晚，暮色四合，布利·布莱恩特和罗伊·奥马拉来到鲁米诺夫的小屋前，喊着苏菲。她正在洗奶罐和茶具，闻声往门口去，一路自顾自唱着，一支蜡烛在她身前投下颤动的光。
-
-"你父亲让我们来接你，苏菲，"布利解释道。"今晚牛顿家有个小小的庆贺，弟兄们想请你给他们唱歌。"
-
-苏菲转身进屋去放蜡烛。
-
-"好。"她说，为这主意感到高兴。
-
-迈克尔从后门进到屋里。在他自己的房间里，他听见了布利的喊声，也听明白了他和罗伊·奥马拉的来意。
-
-"别去，苏菲。"迈克尔说。
-
-"为什么，迈克尔？"失望给苏菲头一亮的欢喜——男人们派人来接她去唱歌、她也热望照办的心气——罩上了阴云。
-
-===Original===
-
-“It’s not right﻿ ﻿… not good for you to sing down there when the boys ’ve been drinking,” Michael said, unable to express clearly his opposition to her singing at Newton’s.
-“Don’t be a spoilsport, Michael,” the boys at the door called when they saw he was trying to dissuade Sophie.
-“Come along, Sophie,” Roy called.
-She looked from Bully and Roy to Michael, hesitating. Theirs was the call of youth to youth, of youth to gaiety and adventure. She turned away from Michael.
-“I’m going, Michael,” she said quickly, and swung to the door. Michael heard her laughing as she went off along the track with Bully and Roy.
-“Did you know Mr. Armitage is up?” Roy stopped to call back.
-“No,” Michael said.
-“Came up by the coach this evening,” Roy said, and ran after Bully and Sophie.
-It was a rowdy night at Newton’s. Shearing was just over at Warria sheds, and men with cheques to burn were crowding the bar and passages. Sophie was hailed with cheers as she neared the veranda. Her father staggered out towards her, waving his arms crazily. Sophie was surprised when she found the crowd waiting for her. There were so many strangers in it﻿—rough men with heavy, inflamed faces﻿—hardly one she knew among them. A murmur and boisterous clamour of voices came from the bar. The men on the veranda made way for her.
-Her heart quailed when she looked into the big earthen-floored bar, and saw its crowd of rough-haired, sun-red men, still wearing the clothes they had been working in, grey flannel shirts and dungarees, blood-splashed, grimy, and greasy with the “yolk” of fleeces they had been handling. The smell of sheep and the sweat of long days of shearing and struggling with restless beasts were in the air, with fumes of rank tobacco and the flat, stale smell of beer. The hanging lamp over the bar threw only a dim light through the fog of smoke the men had put up, and which from the doorway completely obscured Peter Newton where he stood behind the bar.
-Sophie hung back.
-“I’m not going in there,” she said.
-“Did you know Mr. Armitage was up?” Roy asked.
-“No,” she said.
-He explained how Mr. Armitage had come unexpectedly by the coach that evening. Sophie saw him among the men on the veranda.
-“I’ll sing here,” she told Bully and Roy, leaning against a veranda post.
-She was a little afraid.
-
-===Chinese===
-
-"这不合适……弟兄们喝了酒，你在那儿唱，对你不好。"迈克尔说，说不清自己何以反对她去牛顿家唱。
-
-"别扫兴嘛，迈克尔。"门口的小伙子们见他劝阻苏菲，喊了起来。
-
-"来吧，苏菲。"罗伊喊。
-
-她的目光从布利和罗伊移向迈克尔，踌躇着。那是青春向青春的呼唤，是青春向欢乐与历险的呼唤。她背过迈克尔。
-
-"我去了，迈克尔。"她急急说完，一转身到了门口。迈克尔听见她同布利和罗伊沿着小路走远时的笑声。
-
-"知道阿米蒂奇（Armitage）先生上来了吗？"罗伊停下脚，回头喊。
-
-"不知道。"迈克尔说。
-
-"今晚坐班车上来的。"罗伊说完，追布利和苏菲去了。
-
-牛顿家那晚闹哄哄的。瓦里阿剪羊毛刚结束，口袋里揣着刚兑现的支票、恨不能烧钱的人们挤满了酒吧和过道。苏菲走近游廊，迎来一片欢呼。她父亲摇摇晃晃地迎出来，疯狂地挥着两条胳膊。苏菲见人群在等她，吃了一惊。生面孔那么多——一张张粗糙、多肉、涨红的脸——几乎一个也不认得。酒吧里传出一阵阵咕哝与喧嚷。游廊上的男人们为她让开道。
-
-她朝那间泥地大酒吧里一望，心就缩了：满屋粗发蓬乱、晒得通红的汉子，还穿着干活的衣裳——灰法兰纶衬衫、粗蓝布工装，溅着血点，脏污油腻，沾满他们手上羊毛的"油汗"。空气里是羊膻味，是连日剪毛、同不肯安分的牲口较劲的汗味，混着呛人的烟草和啤酒那种发扁的馊味。吧台上方悬着的灯，隔着人们吐出的烟雾，只投下一片昏光；从门口望进去，站在吧台后的彼得·牛顿整个人都被遮没了。
-
-苏菲缩住了。
-
-"我不进去了。"她说。
-
-"知道阿米蒂奇先生上来了吗？"罗伊问。
-
-"不知道。"她说。
-
-他讲了阿米蒂奇先生今晚如何坐班车意外抵达。苏菲在游廊的人群里看见了他。
-
-"我就在这儿唱。"她对布利和罗伊说，倚住一根廊柱。
-
-她有一点儿怕。
-
-===Original===
-
-But she knew she had always pleased Ridge folk when she sang to them, so she put back her head and sang a song of youth and youthful happiness she had sung on the veranda at Newton’s before. It did not matter that the words were in Italian, which nobody understood. The dancing joyousness and laughing music of her notes carried the men with them. The applause was noisy and enthusiastic. Sophie laughed, delighted, yet almost afraid of her success.
-Big and broad-shouldered, Bully Bryant stood at a little distance from her, in front of everybody. Arthur Henty, leaning against the wall near the door of the bar, smiled softly, foolishly, when she glanced at him. He had been drinking, too, and was watching, and listening to her, with the same look in his eyes as Bully.
-Sophie caught the excitement about her. An exhilaration of pleasure thrilled her. It was crude wine which went to her head, this admiration and applause of strangers and of the men she had known since she was a child. There was a wonderful elation in having them beg her to sing. They looked actually hungry to hear her. She found Arthur Henty’s eyes resting on her with the expression she knew in them. An imp of recklessness entered her. Her father beat the air as if he were leading an orchestra, and she threw herself into the Shadow Song, singing with an abandonment that carried her beyond consciousness of her surroundings.
-She sang again and again, and always in response to an eager tumult of cheers, thudding of feet, joggling of glasses, chorus of broken cries: “Encore, encore, Sophie!” An instinct of mischief and coquetry urging, she glanced sometimes at Arthur, sometimes at Bully. Then with a glance at Arthur, and for a last number, she began “*Caro Nome*,” and gave to her singing all the glamour and tenderness, the wild sweetness, the aria had come to have for her, because she had sung it so often to Arthur when they met and were walking along the road together. She was so carried away by her singing, she did not realise what had happened until afterwards.
-She only knew that suddenly, roughly, she was grasped and lifted. She saw Bully’s face flaming before her own, gazed with terror and horror into his eyes. His face was thrown against hers﻿—and obliterated.
-“Are you all right?” someone asked after a moment.
-Awaking from the daze and bewilderment, Sophie looked up.
-
-===Chinese===
-
-可她知道，她的歌向来讨里奇人的欢心，于是她仰起头，唱起一支青春与青春欢愉的歌——一支她从前在牛顿家游廊上唱过的。词是意大利文，没人听得懂，那不要紧。她歌声里那舞蹈般的欢腾、那笑着流动的音乐，把男人们整个卷了进去。掌声又响又热烈。苏菲笑了，欢快极了，却又几乎怕自己的成功。
-
-布利·布莱恩特高大宽肩，站在离她稍远的地方，在所有人的前头。亚瑟·亨蒂倚在酒吧门边的墙上，她瞥他一眼时，他正温柔地、傻气地微笑。他也喝了酒，正带着同布利一模一样的眼神望着她、听她唱。
-
-苏菲被四周的兴奋攫住了。一阵欢悦的陶醉流过她全身。那是烈性的生酒，直冲上头——陌生人的、以及她自幼相识的男人们的倾慕与喝彩。他们央她再唱，那份滋味妙不可言。他们望她的样子，简直像饿着要听她。她看见亚瑟·亨蒂的眼睛落在她身上，带着她认得的那副神情。一个莽撞的小精怪钻进了她。她父亲挥着手臂打拍子，仿佛在统领一支乐队，她纵情唱起《影子之歌》，唱得忘乎所以，全然不觉身外之物。
-
-她唱了一支又一支，回应她的总是一片火热的沸腾——欢呼、跺脚、酒杯乱碰、一迭声碎裂的喊叫："再来一个，再来一个，苏菲！"一股顽皮与卖俏的本能撺掇着她，她一会儿望望亚瑟，一会儿望望布利。随后，她朝亚瑟望了一眼，选了最末一支，唱起《我亲爱的名字》，把这支咏叹调在她心里积下的全部光艳与温柔、全部狂野的甜美都倾进歌里——因为在他们相会、并肩走路的那些时辰，她给它唱过太多太多遍。她唱得太忘情，直到事后才明白出了什么事。
-
-她只知道，猛然间，她被一把抓住、举了起来。她看见布利的脸在她眼前烧着，她惊怖地瞪进他的眼睛。他的脸撞向她的脸——然后一切湮灭了。
-
-"没事吧？"片刻后有人问。
-
-苏菲从眩晕与迷乱中醒来，抬起头。
-
-===Original===
-
-John Armitage was standing beside her; Potch nearby. They were on the outskirts of the crowd on the veranda.
-“Yes,” she said.
-The men on the veranda had broken into two parties; one was surging towards the bar door, the other moving off down the road out of the town. Michael came towards her.
-“Thank you, Mr. Armitage,” he said.
-“Oh, Potch looked after her. I couldn’t get near,” John Armitage said.
-An extraordinary quiet took possession of Sophie. When she was going down the road with Potch and Michael, she said:
-“Did Bully kiss me, Michael?”
-“Yes,” he replied.
-“I don’t know what happened then?”
-“Arthur Henty knocked him down,” Michael said.
-She looked at him with scared eyes.
-“They want to fight it out﻿ ﻿… but they’re both drunk. The boys are trying to stop it.”
-“Oh, Michael!” Sophie cried on a little gasping breath; and looking into her eyes he read her contrition, asking forgiveness, understanding all that he had not been able to explain to her. She did not say, “I’ll never sing there, like that, any more.” Her feeling was too deep for words; but Michael knew she never would.
-
-===Chinese===
-
-约翰·阿米蒂奇立在她身边；波奇在近旁。他们在游廊人群的边缘。
-
-"没事。"她说。
-
-游廊上的男人们分成了两拨；一拨涌向酒吧的门，一拨沿大路出镇去了。迈克尔朝她走来。
-
-"谢谢您，阿米蒂奇先生。"他说。
-
-"哦，是波奇护着她。我根本挤不近前。"约翰·阿米蒂奇说。
-
-一种异样的安静占据了苏菲。她同波奇和迈克尔沿路往回走时，说：
-
-"布利吻了我吗，迈克尔？"
-
-"吻了。"他答。
-
-"后来出了什么，我不知道？"
-
-"亚瑟·亨蒂把他打倒了。"迈克尔说。
-
-她用惊恐的眼睛望着他。
-
-"他们要决个胜负……可两人都醉了。弟兄们正拦着呢。"
-
-"哦，迈克尔！"苏菲小小地抽了一口气喊出来；他望进她的眼睛，读出了她的悔意——那是在乞求原谅，也懂得了他一直无法向她讲明的一切。她没有说"我再也不去那儿那样唱歌了"。她的感情深得说不出；可迈克尔知道，她再也不会了。
-
-### XIV / 十四
-===Original===
-
-“It’s what I wore, meself, white muslin, when I went to me first ball,” Mrs. George Woods said, standing off to admire the frock of white muslin Sophie had on, and which she had just fastened up for her.
-Sophie was admiring her reflection in Mrs. Woods’ mirror, a square of glass which gave no more than her head and shoulders in brilliant sketchy outlines. She moved, trying to see more of herself and the new dress. Maggie Grant, who had helped with the making of the dress, was also gazing at her and at it admiringly.
-When it was a question of Sophie having a dress for the ball at Warria, Mrs. Grant had spoken to Michael about it.
-“Sophie’s got to have a decent dress to go to the station, Michael,” she said. “I’m not going to have people over there laughing at her, and she’s had nothing but her mother’s old dresses, cut down﻿—for goodness knows how long.”
-“Will you get it?” Michael inquired anxiously.
-Mrs. Grant nodded.
-“Bessie Woods and I were thinking it might be pinspot muslin, with a bit of lace on it,” she said. “We could get the stuff at Chassy Robb’s and make it up between us.”
-“Right!” Michael replied, looking immensely relieved to have the difficulty disposed of. “Tell Chassy to put it on my book.”
-So the pinspot muslin and some cheap creamy lace had been bought. Mrs. Woods and Sophie settled on a style they found illustrating an advertisement in a newspaper and which resembled a dress one of the Henty girls had worn at the race ball the year before. Maggie Grant had done all the plain sewing and Mrs. Woods the fixing and finishing touches. They had consulted over and over again about sleeves and the length of the skirt. The frock had been fitted at least a dozen times. They had wondered where they would put the lace as a bit of trimming, and had decided for frills at the elbows and a tucker in the V-shaped neck of the blouse. They marvelled at their audacity, but felt sure they had done the right thing when they cut the neck rather lower than they would have for a dress to be worn in the daytime.
-Martha M’Cready, insisting on having a finger in the pie, had pressed the dress when it was finished, and she had washed and ironed Mrs. George Woods’ best embroidered petticoat for Sophie to wear with it.
-And now Sophie was dressing in Mrs.
-
-===Chinese===
-
-“我头一回赴舞会，穿的也是这个，白细纱，我自己，”乔治·伍兹太太说着退开两步，端详苏菲身上这条白纱裙——刚替她扣好的。
-苏菲正对着伍兹太太的镜子自赏：一方玻璃，照出的头和肩，线条鲜亮而简略。她动了动，想多照见一点自己和新裙。玛吉·格兰特——裙子是她帮着做的——也在一边看她、看裙，看得欢喜。
-苏菲去沃里亚赴舞会要一条裙子的事，格兰特太太早就同迈克尔提过了。
-“苏菲去牧场，得有一条体面裙子，迈克尔，”她说。“我不能让人家那边笑话她。她除了她母亲的旧裙改的，什么都没有——天知道改了多少年了。”
-“您去办？”迈克尔急切地问。
-格兰特太太点头。
-“贝西·伍兹（Bessie Woods）同我想的是细点子纱，缀一点花边，”她说。“料子查西·罗布家有，咱们俩凑手做。”
-“好！”迈克尔应道，难事有了着落，一脸的宽慰。“叫查西记我账上。”
-于是细点子纱和一段便宜的米色花边买下了。伍兹太太同苏菲在报纸上的一幅广告画里选中一个样式，同亨蒂家哪位小姐去年赛马舞会上穿的相像。玛吉·格兰特包了全部平针活，伍兹太太包镶滚收尾。袖子和裙长，两人商量了一遍又一遍。这条裙子，前后试了至少十二回。花边缀在哪里，她们捉摸了好久，定在肘上做褶、在上衣的 V 领里垫一方小褶领。领口开得比白天穿的裙略低，她们为自己的大胆咂舌，却又笃定做得对。
-玛莎·麦克里迪非要插一手，裙子完工时是她熨的；还把乔治·伍兹太太最好的绣花衬裙洗了浆了，给苏菲衬在裙里。
-此刻，苏菲正在伍兹
-
-===Original===
-
-Woods’ bedroom because it had a bigger mirror than her own room, and the three women were watching her, giving little tugs and pats to the dress now and then, measuring it with appraising glances of conscious pride in their workmanship, and joy at Sophie’s appearance in it. Sophie, her face flushed, her eyes shining, turned to them every now and then, begging to know whether the skirt was not a little full here, or a little flat there; and they pinched and pulled, until it was thought nothing further could be done to improve it.
-Sophie was anxious about her hair. She had put it in plaits the night before, and had kept it in them all the morning. Her hair had never been in plaits before, and she had not liked the look of it when she saw it all crisp and frizzy, like Mirry Flail’s. She had used a wet brush to get the crinkle out, but there was still a suggestion of it in the heavy dark wave of her hair when she had done it up as usual.
-“Your hair looks very nice﻿—don’t worry any more about it, Sophie,” Martha M’Cready had said.
-“My mother used to say there was nothing nicer for a young girl to wear than white muslin,” Mrs. Woods remarked, “and that sash of your mother’s looks real nice as a belt, Sophie.”
-The sash, a broad piece of blue and green silk shot like a piece of poor opal, Sophie had found in a box of her mother’s, and it was wound round her waist as a belt and tied in a bow at the side.
-“Turn round and let me see if the skirt’s quite the same length all round, Sophie,” Mrs. Grant commanded.
-“Yes, Maggie,” Bessie Woods exclaimed complacently. “It’s quite right.”
-Sophie glanced at herself in the glass again. Mrs. Woods had lent her a pair of opal earrings, and Maggie Grant the one piece of finery she possessed﻿—a round piece of very fine black opal set in a rim of gold, which Bill had given her when first she came to the Ridge.
-Sophie had on for the first time, too, a necklace she had made herself of stones the miners had given her at different times. There was a piece of opal for almost every man on the fields, and she had strung them together, with a beautiful knobby Potch had made her a present of for her eighteenth birthday, a few days before, in the centre.
-Just as she had finished dressing, Mrs. Watty Frost called in the doorway: “Anybody at home?”
-“Come in,” Mrs. George Woods replied.
-Mrs. Watty walked into the bedroom.
-
-===Chinese===
-
-太太的卧房里穿衣，因为那屋的镜子比她自己的大。三个女人望着她，不时替裙子拽一拽、拍一拍，用行家得意的眼色打量它，为苏菲穿上它的模样欢喜。苏菲红着脸、亮着眼，不时转向她们，问裙子这儿是不是肥了点、那儿是不是平了点；她们又掐又拽，直到认定再没有可改进的了。
-苏菲为她的头发操心。头天夜里她把头发编了辫子，一上午都没拆。从前她从没编过辫子；看见满头又卷又毛、像米丽·弗莱尔那样，她不喜欢。她拿湿刷子把卷刷掉了些；可照往常那样挽起来时，那头浓密的黑发波里，还是留着一点卷的意思。
-“你的头发很好看——别再折腾了，苏菲。”玛莎·麦克里迪说过。
-“我母亲从前常说，姑娘家穿戴，没有比白细纱更好看的，”伍兹太太说，“你母亲那条腰带配着真俊，苏菲。”
-那条腰带——一幅宽宽的蓝绿闪绸，像一块劣等欧珀——是苏菲从母亲的一只盒子里翻出来的，缠在腰上，在身侧打了个结。
-“转一圈，我看看裙摆四周齐不齐，苏菲。”格兰特太太发令。
-“齐了，玛吉，”贝西·伍兹得意地说。“正好。”
-苏菲又照了照镜子。伍兹太太借她一副欧珀耳坠；玛吉·格兰特把她仅有的那件头面也借了她——一块上好的圆形黑欧珀，镶着一圈金边，她头一回来里奇时比尔送她的。
-苏菲也头一回戴上了自己做的项链——用矿工们先后送她的石头串的。矿场上几乎每个汉子都有一小块欧珀在里头；正当中，是波奇几天前送她当十八岁生日礼的一块漂亮的结核。
-她刚穿戴停当，瓦蒂·弗罗斯特太太在门口唤：“有人在家吗？”
-“进来。”乔治·伍兹太太应道。
-瓦蒂太太走进卧房。
-
-===Original===
-
-She had a long slender parcel wrapped in brown paper in her hand, but nobody noticed it at the time.
-“My!” she exclaimed, staring at Sophie; “we are fine, aren’t we?”
-Sophie caught up her long, cotton gloves and pirouetted in happy excitement.
-“Aren’t we?” she cried gaily. “Just look at my gloves! Did ever you see such lovely long gloves, Mrs. Watty? And don’t my earrings look nice? But it does feel funny wearing earrings, doesn’t it? I want to be shaking my head all the time to make them joggle!”
-She shook her head. The blue and green fires of the stones leapt and sparkled. Her eyes seemed to catch fire from them. The women exchanged admiring glances.
-“Where’s my handkerchief?” Sophie cried. “Father’s late, isn’t he? I’m sure we’ll be late! How long will it take to drive over to Warria?﻿—An hour? Goodness! And it’ll be almost time for the dance to begin then! Oh, don’t my shoes look nice, Maggie?”
-She looked down at her feet in the white cotton stockings and white canvas shoes, with ankle straps, which Maggie Grant had sent into Budda for. The hem of her skirt came just to her ankles. She played the new shoes in and out from under it in little dancing steps, and the women laughed at her, happy in her happiness.
-“But you haven’t got a fan, Sophie,” Mrs. Watty said.
-“A fan?” Sophie’s eyes widened.
-“You should oughter have a fan. In my young days it wasn’t considered decent to go to a ball without a fan,” Mrs. Watty remarked grimly.
-“Oh!” Sophie looked from one to the other of her advisers.
-Mrs. George Woods was just going to say that it was a long time since Mrs. Watty’s young days, when Mrs. Watty took the brown paper from the long, thin parcel she was carrying.
-“I thought most likely you wouldn’t have one,” she said, “so I brought this over.”
-She unfurled an old-fashioned, long-handled, sandalwood fan, with birds and flowers painted on the brown satin screen, and a little row of feathers along the top. Mrs. George Woods and Mrs. Grant exchanged glances that Mrs. Watty should pander to the vanity of an occasion.
-“Mrs. Watty!” Sophie took the fan with a little cry of delight.
-“My, aren’t you a grown-up young lady now, Sophie?” Mrs. Woods exclaimed, as Sophie unfurled the fan.
-“But mind you take care of it, Sophie,” Mrs. Watty said, stiffening against the relaxing atmosphere of goodwill and excitement.
-
-===Chinese===
-
-她手里拿着一个细长的牛皮纸包，当时谁也没留意。
-“天哪！”她打量着苏菲叫道，“咱们可真俊，是不是？”
-苏菲抓起她的长棉手套，欢喜兴奋地旋了个圈。
-“可不是吗？”她快活地喊。“瞧我这手套！您见过这么好看的长手套吗，瓦蒂太太？我这对耳坠好看不？戴耳坠可真古怪，是不是？我老想摇头，叫它们晃！”
-她摇了摇头。石头里蓝的绿的光跳动闪烁。她的眼睛像从它们那儿接了火。女人们交换着赞叹的一瞥。
-“我的手绢呢？”苏菲喊。“爹迟了，是不是？咱们准要迟了！赶到沃里亚要多久？——一个钟头？天哪！那就差不多赶上场舞开跳了！哦，我的鞋好看吗，玛吉？”
-她低头看脚上的白棉袜、白帆布鞋——带踝带的，玛吉·格兰特托人进布达买的。裙摆正齐脚踝。她迈着小小的舞步，让新鞋在裙摆底下一进一出，女人们被她逗笑了——为她的快乐而快乐。
-“可你还没有扇子，苏菲。”瓦蒂太太说。
-“扇子？”苏菲睁大了眼。
-“你该有一把。我年轻那阵，赴舞会不带扇子，不算体面。”瓦蒂太太板板地说。
-“哦！”苏菲的眼睛从这位顾问望到那位。
-乔治·伍兹太太正想说，瓦蒂太太的年轻时代早已是老黄历了，瓦蒂太太已把手里细长纸包的牛皮纸拆了开来。
-“我料着你多半没有，”她说，“就把它带来了。”
-她抖开一把老式的长柄檀香扇，棕缎的扇面上画着鸟和花，扇顶缀着一排小羽毛。乔治·伍兹太太同格兰特太太对了个眼色——瓦蒂太太竟也肯凑这种场合的虚荣了。
-“瓦蒂太太！”苏菲欢叫一声，接过了扇子。
-“哎哟，这可是个大姑娘了，苏菲！”苏菲抖开扇子时，伍兹太太叹道。
-“可你千万仔细着用它，苏菲。”瓦蒂太太说，硬梆梆地顶着满屋松快的好意与兴奋。
-
-===Original===
-
-“Watty got it for me last trip he made to sea, before we was married, and I set a good deal of store by it.”
-“Oh, I’ll be ever so careful!” Sophie declared. She opened the fan. “Isn’t it pretty?”
-Dropping into a chair, she murmured: “May I﻿—have this dance with you, Miss Rouminof?” And casting a shy upward glance over her fan, as if answering for herself, “I don’t mind if I do!”
-Martha and Mrs. Woods laughed heartily, recognising Arthur Henty’s way of talking in the voice Sophie had imitated.
-“That’s the way to do it, Sophie,” Mrs. Woods said; “only you shouldn’t say, ‘Don’t mind if I do,’ but, ‘It’s a pleasure, I’m sure.’ ”
-“It’s a pleasure, I’m sure,” Sophie mimed.
-“Is she going to wear the dress over?” Mrs. Watty asked anxiously.
-“Yes,” Maggie Grant said. “Bessie’s lending her a dust-coat. I don’t think it’ll get crushed very much. You see, they won’t arrive until it’s nearly time for the dance to begin, and we thought it’d be better for us to help her to get fixed up. Everybody’ll be so busy over at Warria﻿—and we thought she mightn’t be able to get anybody to do up her dress for her.”
-“That’s right,” Mrs. Watty said.
-There was a rattle of wheels on the rough shingle near the hut.
-“Here’s your father, Sophie,” Martha called.
-“And Michael and Potch are in the kitchen wanting to have a look at you before you go, Sophie,” Maggie Grant said.
-“Oh!” Sophie took the coat Mrs. Woods was lending her, and went out to the kitchen with it on her arm.
-Michael and Potch were there. They stared at her. But her radiant face, the shining eyes, and the little smile which hovered on her mouth, held their gaze more than the new white dress standing out in slight, stiff folds all round her. The vision of her﻿—incomparable youth and loveliness she was to Michael﻿—gripped him so that a moisture of love and reverence dimmed his eyes.﻿ ﻿… And Potch just stared and stared at her.
-Paul was bawling from the buggy outside:
-“Are you ready, Sophie? Sophie, are you ready?”
-Mrs. Woods held the dust-coat. Very carefully Sophie edged herself into it, and wrapped its nondescript buff-coloured folds over her dress. Then she put the pink woollen scarf Martha had brought over her head, and went out to the buggy.
-
-===Chinese===
-
-“还是瓦蒂上次跑海给我捎的，结婚以前的事了，我顶把它当个宝。”
-“哦，我保管仔细极了！”苏菲宣布。她打开扇子。“多好看？”
-她跌坐进一张椅子，低声下气地念白：“可否——赏光同我跳这一支，鲁米诺夫小姐？”随即隔着扇子飞快抬眼一瞟，像替自己回答：“却之不恭！”
-玛莎同伍兹太太放声大笑——听出苏菲学的正是阿瑟·亨蒂说话的路数。
-“就是这个路数，苏菲，”伍兹太太说，“只是不该说‘却之不恭’，该说：‘万分荣幸。’”
-“万分荣幸。”苏菲演了一遍。
-“裙子就这么穿过去吗？”瓦蒂太太不放心地问。
-“不，”玛吉·格兰特说，“贝西借她一件挡尘衣。我想压不出什么褶子。你想，她们到那边也差不多该开舞了；我们寻思，还是这边的人帮她拾掇妥当好。沃里亚那边人人都要忙——怕她找不着人替她理裙子。”
-“这话对。”瓦蒂太太说。
-小屋近旁的碎石路上响起车轮声。
-“你爹来了，苏菲。”玛莎唤。
-“迈克尔同波奇在厨房里，想趁你走前看你一眼呢，苏菲。”玛吉·格兰特说。
-“哦！”苏菲接过伍兹太太借她的挡尘衣，搭在胳膊上，出到厨房去了。
-迈克尔同波奇在那儿。两人瞪着她。可她那张光彩焕发的脸、那双发亮的眼睛、唇边那点若隐若现的笑，比那条周身撑出微微硬褶的新白裙，更拴住了他们的目光。她的样子——于迈克尔是无双的青春与可爱——攥住了他，一层爱与敬畏的湿意蒙住了他的眼。……而波奇，只是望着她，望着她，望个不够。
-保罗在外面马车上嚷：
-“好了没有，苏菲？苏菲，好了没有？”
-伍兹太太替她掀起挡尘衣。苏菲小心地侧身穿进去，用那件说不上什么颜色的土黄褶子把裙子裹严。又把玛莎带来的粉红羊毛围巾包头上一搭，出去上马车了。
-
-===Original===
-
-Her father was sitting aloft on the front seat, driving Sam Nancarrow’s old roan mare, and looking spruce and well turned out in a new baggy suit which Michael had arranged for him to get in order to look more of a credit to Sophie at the ball.
-“See you take good care of her, Paul,” Mrs. Grant called after him as they drove off.
-
-===Chinese===
-
-她父亲高高坐在前座上，赶着萨姆·南卡罗那匹老沙马；一身崭新的宽松西装，收拾得干净利落——是迈克尔张罗给他置的，好叫他站在舞会上，多为苏菲添几分体面。
-“照应好她，保罗。”车驶动时，格兰特太太在后面喊。
-
-### XIX / 十九
-===Original===
-
-It was one of those clear days of late spring, the sky exquisitely blue, the cuckoos calling, the paper daisies in blossom, their fragrance in the air; they lay across the plains, through the herbage, white to the dim, circling horizon.
-Horses and vehicles were tied up outside the grey palings of the cemetery on the Warria road. All the horses and shabby, or new and brightly-painted carts, sulkies, and buggies of Fallen Star and the Three Mile were there; and buggies from Warria, Langi-Eumina, and the river stations as well. Saddle horses, ranged along one side of the fence, reins over the stakes, whinnied and snapped at each other.
-The crowd of people standing in the tall grass and herbage on the other side of the fence was just breaking up when Sophie and Potch appeared, coming over the plains from the direction of the tank paddock, Sophie riding the chestnut Arthur Henty had left behind her house, and Potch walking beside the horse’s head. Sophie had been gathering Darling pea, and had a great sheaf in one hand. Potch was carrying some, too: he had picked up the flowers Sophie let fall, and had a little bunch of them. She was riding astride and gazing before her, her eyes wide with a vision beyond the distant horizon. The wind, a light breeze breathing now and then, blew her hair out in wisps from her bare head.
-All the men of Warria were in the sombre crowd in the cemetery. Old Henty, red-eyed and broken by the end of his only son, whom he found he had cared for now that he was dead; the stockmen, boundary-riders, servants, fencers, shearers from Darrawingee sheds who, a few weeks before had been on the Warria board, and men from other stations near enough to have heard of Arthur Henty’s death. None of the Henty women were there; but women of the Ridge, who were accustomed to pay last respects as their menfolk did, were with their husbands as usual. They would have thought it unnatural and unkind not to follow Arthur Henty to his resting-place; not to go as friends would to say goodbye to a friend who is making a long journey. And there was more than the ordinary reason for being present at Arthur Henty’s funeral. He was leaving them under a cloud, circumstances which might be interpreted unkindly, and it was necessary to be present to express sympathy with him and sorrow at his going. That was the way they regarded it.
-
-===Chinese===
-
-又是一个暮春的晴日，天空蓝得精致，杜鹃啼着，纸雏菊开着，香在空气里；它们横过平原、穿行在草丛间，一路白到昏茫环合的地平线。
-沃里亚大路墓园灰色的栅栏外，拴满了马匹车辆。落星同三里所有的马、那些旧的或崭新油亮的运货车、单座车、双轮马车都在；沃里亚、朗吉-尤米纳和河边各牧站的马车也来了。鞍马顺栅栏排成一路，缰绳搭在桩上，彼此打着响鼻、互咬。
-苏菲同波奇从蓄水塘围场方向越过平原过来时，栅栏那边立在深草里的人群刚刚散开。苏菲骑着那匹栗毛马——阿瑟·亨蒂留在她家门前的；波奇走在马头旁。苏菲一路采着达令豌豆，一只手里攥了大大一抱。波奇也捧着一点：苏菲掉落的花，他都拾了起来，攒成一小束。她跨骑在马上，望着前方，眼睛睁得大大的，装着地平线之外的一个幻象。风——时时轻换一口的微风——把她裸着头上的发丝一绺一绺吹起来。
-沃里亚的男人全在那片素服的人堆里。老亨蒂，红着眼圈，被独子的下场击垮了——人死了，他才发现自己是疼他的；还有牧工、围栏巡骑、仆役、栅栏匠，几个星期前还在沃里亚牧场董事会上的达罗温吉剪毛工，还有各处离得近、听得着阿瑟·亨蒂死讯的牧站的人。亨蒂家的女眷一个没来；可里奇的女人们——她们向来同自家男人一样去送最后一程——照旧伴着丈夫。她们会觉得：不送阿瑟·亨蒂到安息地，不修朋友远行那样去道个别，既不合情理，也狠心。而来送阿瑟·亨蒂，还有一层超乎寻常的缘由。他是带着阴云走的，情形难免叫人往坏处解读；那就更得到场，把同情给他，把惋惜给他。他们是这么看的。
-
-===Original===
-
-Martha had driven with Sam Nancarrow, as she always did to functions of the sort. No one remembered having seen Martha take a thing so to heart as she did Arthur Henty’s death. She was utterly shaken by it, and could not restrain her tears. They coursed down her cheeks all the time she was in that quiet place on the plains; her great, motherly bosom rose and fell with the tide of her grief. She tried to subdue it, but every now and then the sound of her crying could be heard, and in the end Sam took her, sobbing uncontrollably, back to his buggy.
-People knew she had seen further into the cause of Arthur Henty’s death than they had, and they understood that was why she Was so upset. Besides, Martha had always confessed to a soft corner for Arthur Henty: she had been with his mother when he was born, had nursed him during a hot summer and through several slight illnesses since then. And Arthur had been fond of her too. He had always called her Mother M’Cready as the Ridge folk did. Old Mr. Henty had driven over to see Martha the night before, to hear all she knew of what had happened, and Ridge folk had gathered something of the story from her broken exclamations and the reproaches with which she covered herself.
-She cried out over and over again that she could not have believed Arthur would shoot himself﻿—that he was the sort of man to do such a thing﻿—and blamed herself for not having foreseen what had occurred. She had never seen him like he was that night﻿—so strong, so much a man, so full of life and love for Sophie. He had begged Sophie to go with him as though his life depended on it﻿—and it had.
-If she had been a woman, and Sophie, and had loved him, Martha said, she would have had to go with him. She could never have withstood his pleading.﻿ ﻿… But Sophie had been good to him; she had been gentle﻿—only she wouldn’t go. Neither Sophie nor she believed, of course, he would do as he said﻿—but he had.
-Martha could not forgive herself that she had done nothing to soothe or pacify Arthur; that she had said nothing, given him neither kindly word nor gesture. But she had been so upset, so carried away. She had not known what to do or say. She abused and blackguarded herself; but she had sensed enough of the utter loneliness and darkness of Henty’s mind to realise that most likely she could have done nothing against it.
-
-===Chinese===
-
-玛莎是同萨姆·南卡罗一起赶来的——这类场合，她回回坐他的车。谁也不记得玛莎为哪桩事这样揪过心，像为阿瑟·亨蒂的死这样。她叫这件事彻底震垮了，眼泪收不住。在这片平原上的静地里的整个时辰，泪顺着她的两腮一直淌；那副伟大的、母亲似的胸脯，随她悲伤的潮起落。她竭力忍，可她的哭声还是时时听得见；最后是萨姆把她搀回车上，她已泣不成声。
-人们知道，阿瑟·亨蒂的死因，她看得比谁都深；也知道这就是她伤成这样的缘故。再说，玛莎一向认账，她对阿瑟·亨蒂存着一处软心：他出生时她在他母亲身边；一个酷暑她护理过他，后来几场小病也是。阿瑟也亲她。他一直像里奇人那样，唤她麦克里迪大妈。前一晚，老亨蒂先生赶车来看玛莎，想听她知道的全部；里奇人也从她断断续续的惊呼、和她拿来遮掩自己的那些自责里，拼出了事情的轮廓。
-她一遍遍哭喊：她怎么也不能信阿瑟会开枪打自己——不敢信他是干得出这种事的人；又怪自己没料到这一步。她从没见过他像那晚那样——那样有力，那样是个男人，那样满载着生命和对苏菲的爱。他求苏菲同他走，像拿性命作抵——而那也真是拿性命作的。
-玛莎说，她若是个女人，是苏菲，又爱他，那就只能跟他走。他那样恳求，人抵挡不住。……可苏菲待他不坏；她温柔——只是不肯走。她同苏菲当然都不信他真会说到做到——可他做了。
-玛莎不能饶恕自己：她没有安抚阿瑟，没有宽解他；一句话没说，一个好脸色一个好手势都没给他。可她当时那样乱、那样失控。她不知该做什么、说什么。她骂自己、作践自己；可亨蒂心头那片彻底的孤单与黑暗，她也咂摸够了，知道多半她什么也拦不住。
-
-===Original===
-
-He would have brushed her aside had she attempted to influence him; he would not have heard what, she said. She would have been as helpless as any other human consideration against the blinding, irresistibly engulfing forces of despair which had impelled him to put himself out of pain as he had put many a suffering animal. It was an act of self-defence, as Mother M’Cready saw it, Arthur Henty’s end, and that was all there was to it.
-As Sophie and Potch approached the cemetery, people exclaimed together in wonderment, awe﻿—almost fear.
-James Henty, when he saw them, turned away from the men he was talking to and walked to his buggy; Tom Henderson, his son-in-law, followed him. Although he would have been the last to forgive Sophie if she had done as Arthur wished, even to save his life, old Henty had to have a whipping-post, and he eased his own sense of responsibility for what had blighted his son’s life, by blaming Sophie for it. He assured himself, his family and friends, that she, and she alone, was responsible for Arthur’s death. She had played with Arthur; she had always played with him, old Henty said. She had driven him to distraction with her wiles﻿—and this was the end of it all.
-Sophie rode into the cemetery: she rode to where the broken earth was; but she did not dismount. The horse came to a standstill beside it, and she sat on him, her eyes closed. Potch stood bareheaded and bowed beside her. He put the flowers he had picked up as Sophie let them fall, on the grave. Sophie thrust the long, purple trails she was carrying into the saddlebag where Arthur had put the flowers she gave him that first day their eyes met and drank the love potion of each others’ being.
-People were already on the road, horses and buggies, dark, ant-like trains on the flowering plains, moving slowly in the direction of Warria and of Fallen Star, when Sophie and Potch turned away from the cemetery.
-The shadow of what had happened was heavy over everybody as they drove home. Arthur Henty had been well enough liked, and he had had much more to do with Fallen Star than most of the station people. He had gone about so much with his men they had almost ceased to think of him as not one of themselves. He was less the “Boss” than any man in the back-country. They recognised that, and yet he was the “Boss.”
-
-===Chinese===
-
-她若想劝，他一挥胳膊就把她挥开了；他根本不会听她的。在那阵把人劈头盖脸卷走的绝望之力面前——正是它驱着他把自己从疼痛里放出去，像他放走许多受苦的牲口一样——她同任何人间的牵挂一样无能为力。在麦克里迪大妈看来，阿瑟·亨蒂的结局，是一桩自卫。仅此而已。
-苏菲同波奇走近墓园时，人们齐声惊叹，敬畏——近乎害怕。
-詹姆斯·亨蒂一见他们，撇下正说话的汉子们，朝自己的马车走去；他女婿汤姆·亨德森跟在后面。倘若苏菲真照阿瑟的心愿做了——哪怕为救他一命——头一个不饶她的也是老亨蒂；可他又必得有一根鞭笞柱，便把儿子一生的毁坏归到苏菲头上，好卸下自己那份责任。他叫自己、叫家里人、叫朋友都信：阿瑟的死，怨她，只怨她一个。她耍弄了阿瑟；她一向耍弄他，老亨蒂说。她用手段把他逼疯了——这就是结局。
-苏菲骑进墓园：骑到那片新翻的土边；她没有下马。马在土边立住，她坐在马上，阖着眼。波奇光着头，垂着头，立在她旁边。他把苏菲掉落时拾起的花，放在了坟上。苏菲把她抱着的长长的紫花枝，插进鞍袋——当初他们初见、彼此的眼睛对饮下对方生命里的情药的那一天，阿瑟把她的花插进去的，正是这只鞍袋。
-苏菲同波奇从墓园转身高去时，路上已满是人和车马：一列列黑蚁似的队伍，行在花野上，缓缓分头向沃里亚、向落星去。
-回家的路上，那桩事的阴影压着每个人。阿瑟·亨蒂人缘不坏，同落星人的往来，又远过多数牧场人。他带着他的人四处走动得那样多，人们几乎忘了想他不是自己人。他比内地任何一个男人都少“老板”气。他们认这一条；可他到底是“老板”。
-
-===Original===
-
-He had lived like a half-caste, drifting between two races and belonging to neither. The people he had been born among cold-shouldered him because he had acquired the manners and habits of thought of men he lived and worked with; the men he had lived and worked with distrusted and disliked in him just those tag-ends of refinement, and odd graces which belonged to the crowd he had come to them from.
-The station hands, his workmates﻿—if he had any﻿—had had a slightly contemptuous feeling for him. They liked him﻿—they were always saying they liked him﻿—but it was clear they never had any great opinion of him. As a boy, when he began to work with them, to cover his shyness and nervousness, he had been silent and boorish; and he had never had the courage of his opinions﻿—courage for anything, it was suspected. It had always been hinted that he shirked any jobs where danger was to be expected.
-The stockmen told each other they would miss him, all the same. They would miss that wonderful whistling of his from the camp fires; and they were appalled at what he had done to himself. “The last man,” Charley Este said, “the last man you’d ever ’ve thought would ’ve come to that!” Most of them believed they had misjudged Arthur Henty﻿—that, after, all, he had had courage of a sort. A man must have courage to blow out his light, they said. And they were sorry. Every man in the crowd was heavy with sorrow.
-Ridge people gossiped pitifully, sentimentally, to each other as they drove home. Most of the women believed in the strength and fidelity of the old love between Sophie and Arthur Henty. But straight-dealing and honest themselves, they had no conception of the tricks complex personalities play each other; they did not understand how two people who had really cared for each other could have gone so astray from the natural impulse of their lives.
-They recalled the dance at Warria, and how they had teased Sophie when they thought she was going to marry Arthur Henty, and how happy and pleased she had looked about it. How different both their lives would have been if Sophie and Arthur had been true to that instinct of the mate for the mate, they reflected; and sighed at the futility of the thought. They realised in Arthur Henty’s drinking and rough ways of late, all his unhappiness. They imagined that they knew why he had become the uncouth-looking man he had.
-
-===Chinese===
-
-他活得像个半血种，漂在两个人种之间，哪边也不属。生他养他的那群人冷落他，因为他沾了同他一起干活、一起过活的人的做派和心思；而同他一起干活、一起过活的人，又恰恰看不惯、不喜欢他从那边带来的那几缕斯文、那几样零碎的雅致。
-牧场上的人手，他的工友——若算得上有——对他存着一点轻蔑。他们喜欢他——嘴上总说喜欢他——可明摆着从没大看得起他。少年时他刚同他们一起干活，为遮羞怯和慌张，他不吭声、粗声粗气；后来也始终没有坚持己见的胆气——什么胆气都存疑。一直有人影影绰绰点他：凡有危险的活计，他躲。
-牧工们彼此说，还是会想他的。会想营火边那手神乎其技的口哨；也都为他对自己干下的事骇然。“怎么也想不到，”查利·埃斯特说，“打死也想不到，他那种人会走到这一步！”多数人都信，他们从前看错了阿瑟·亨蒂——他到底有一种胆气，虽是别一种。一个人要吹灭自己的灯，总得有胆气，他们说。他们都难过。人群里个个沉甸甸地悲着。
-里奇人赶着车回家，一路怜惜地、伤感地彼此嚼念。多数女人相信苏菲同阿瑟·亨蒂之间旧情的深与真。可她们自己为人直道、实心，想象不出复杂的性情彼此玩的把戏；想不通两个真心相待的人，怎么会把各自生命的正路走失到这个地步。
-她们回想起沃里亚那场舞会，想起她们当年打趣苏菲、当她要嫁阿瑟·亨蒂时她那副欢喜得意的模样。她们叹：苏菲同阿瑟当初若守住了伙计配伙计的那份天性，两个人的命会是多么两样；又叹这念头的白费。她们从阿瑟·亨蒂近来的酗酒和粗野里，认出了他全部的不幸。她们自当知道，他怎么变成了这副粗野模样。
-
-===Original===
-
-They remembered him a slight, shy youth, with sun-bright, freckled eyes; then a man, lithe, graceful, and good to look at, with his face a clear, fine bronze, his hair taking a glint of copper in the sun. When he danced with them at the Ridge balls, that occasionally flashing, delightful way of his had made them realise why Sophie was in love with him. They remembered how he had looked at Sophie; how his eyes had followed her. They had heard of the Warria dance, and knew Arthur Henty had not behaved well to Sophie at it. They had been angry at the time. Then Sophie had gone away﻿ ﻿… and a little later he had married.
-His marriage had not been a success. Mrs. Arthur Henty had spent most of her time in Sydney; she was rarely seen on the Ridge now. So women of the Ridge, who had known Arthur Henty, went over all they knew of him until that night at the race ball when he and Sophie had met again. And then his end in the tank paddock brought them back to exclamations of dismay and grief at the mystery of it all.
-As she left the cemetery, Sophie began to sing, listlessly, dreamily at first. No one had heard her sing since her return to the Ridge. But her voice flew out over the plains, through the wide, clear air now, with the pure melody it had when she was a girl:
-
-> “Caro nome che il mio cor festi primo palpitar,
-
-Le delizie dell’ amor mi dei sempre rammentar!
-
-Col pensier il mio desir a te sempre volerà,
-
-E fin l’ultimo sospir, caro nome, tuo sarà!”
-
-Ella Bryant, driving home beside Bully, knew Sophie was singing as she had sung to Arthur Henty years before, when they were coming home from the tank paddock together. She wondered why Sophie was riding the horse Arthur had brought for her; why she had ridden him to the funeral; and why she was singing that song.
-Sophie sang on:
-
-> “Col pensier il mio desir a te sempre volerà,
-
-E fin l’ultimo sospir, caro nome, tuo sarà!”
-
-===Chinese===
-
-她们记得他先前是个瘦怯的少年，一双太阳晒亮的、雀斑点的眼睛；后来是个男人，轻捷、优雅、耐看，脸是一层干净的细铜色，头发在太阳里泛一线紫铜光。里奇舞会上他同她们跳舞时，他那偶尔一闪的、叫人欢喜的做派，曾叫她们明白苏菲为什么爱他。她们记得他望苏菲的样子；他的眼睛怎样一路跟着她。沃里亚舞会的事她们听说了，知道阿瑟·亨蒂在那场舞会上待苏菲不好。她们当时也恼。后来苏菲走了……不多久，他结了婚。
-他那桩婚事不成。阿瑟·亨蒂太太大半时候待在悉尼；里奇上如今难得见她。于是认识过阿瑟·亨蒂的里奇女人，把她们知道的他，从头捋到赛马舞会那一夜——他同苏菲重逢的那一夜。随后，他在蓄水塘围场的结局，又把她们抛回惊愕与哀恸里，为这一切的谜。
-离开墓园，苏菲唱起歌来，起初懒懒的、梦似的。回里奇以来，没人听她唱过。可此刻她的嗓音飞过平原，穿过宽阔清朗的空气，带着她少女时代那副纯净的旋律：
-
-> “Caro nome che il mio cor festi primo palpitar，
-
-Le delizie dell' amor mi dei sempre rammentar！
-
-Col pensier il mio desir a te sempre volerà，
-
-E fin l'ultimo sospir， caro nome， tuo sarà！”
-
-挨着布利赶车回家的埃拉·布莱恩特知道：苏菲这样唱，正像多年前她唱给阿瑟·亨蒂那样——那时他们也是从蓄水塘围场一道回家。她纳罕，苏菲为什么骑着阿瑟给她带来的马；为什么骑着它来赴葬礼；又为什么唱这一支歌。
-苏菲接着唱：
-
-> “Col pensier il mio desir a te sempre volerà，
-
-E fin l'ultimo sospir， caro nome， tuo sarà！”
-
-===Original===
-
-Looking back, people saw Potch walking beside her as Joseph walked beside Mary when they went down to Nazareth.
-“It’s hard on Potch,” somebody said.
-“Yes,” it was agreed; “it’s hard on Potch.”
-The buggies, carts, sulkies, and horsemen moving in opposite directions on the long, curving road over the plains grew dim in the distance.
-The notes of Sophie’s singing, with its undying tenderness triumphing over life and death, flowed fainter and fainter.
-When she and Potch came to the town again, the light was fading. Through the green, limpid veil of the sky, stars were glittering; huts of the township were darkening under the gathering shadow of night. A breath of sandalwood burning on kitchen hearths came to Sophie and Potch like a greeting. The notes of a goat-bell clanking dully sounded from beyond the dumps. There were lights in a few of the huts; a warm, friendly murmur of voices went up from them. For weeks troubled and disturbed thinking, arguments, and conflicting ideas, had created a depressed and unrestful atmosphere in every home in Fallen Star. But tonight it was different. The temptations, allurements and debris of Armitage’s scheme had been swept from the minds﻿—even of those who had been ready to accept it. Hope and pride in the purpose of the Ridge had been restored by Michael’s vindication and by reaffirmation of the principle he and all staunch men of the Ridge stood for as the mainstay of their life in common. Thought of Arthur Henty’s death, which had oppressed people during the day, seemed to have been put aside now that they had seen him laid to rest, and had returned to their homes again.
-Voices were heard exclaiming with the light cadence and rhythm of joy. The crisis which had come near to shattering the Ridge scheme of things, and all that it stood for, had ended by drawing dissenting factions of the community into closer sympathy and more intimate relationship. In everybody’s mind were the hope and enthusiasm of a new endeavour. As they went through the town again, neither Sophie nor Potch were conscious of them for the sorrow which had soaked into their lives. But these things were in the air they breathed, and sooner or later would claim them from all personal suffering; faith and loving service fill all their future﻿—the long twilight of their days.
-
-===Chinese===
-
-回头望去，人们看见波奇走在她身旁，像约瑟陪着马利亚下拿撒勒去。
-“波奇苦了。”有人说。
-“是，”众人应；“波奇苦了。”
-大路上，马车、货车、单座车和骑手相背着去，在平原长长的弯路上，渐渐淡进远处。
-苏菲的歌声，那副不肯死心的温柔，胜过了生与死——流得越来越细，越来越细。
-她同波奇再进镇时，天光淡了。隔着天空那层清透的绿纱，星星闪起来；镇上的小屋，在聚拢的夜影里暗下去。一缕厨房炉膛里燃着的檀香木的呼吸，迎面拂来，像一声问候。废石堆那边，闷闷传来一声羊铃的铛。几间小屋亮着灯；一浪温存的、朋友似的人语从屋里升起来。好几个星期，烦乱的思虑、争执、相左的意见，把落星家家户户的空气压得沉滞不安。今晚不一样了。阿米蒂奇方案的那些诱惑、诱饵和渣滓，都从人心上扫了出去——连那些本准备点头的人也扫净了。迈克尔的昭雪，加上他同里奇所有忠实汉子共同持守的那条共同生活的主心骨，重新得到申明，里奇宗旨里的希望与骄傲回来了。白天压着人们的阿瑟·亨蒂之死，如今看着他入了土、人回了家，仿佛也可以放下了。
-听得见一声声惊叹，带着轻快的、欢喜的节奏。那场险些击碎里奇秩序及其所代表的一切的危机，到头来反倒把共同体里相左的各派，拉得更亲、更近。人人心里，都有一股新事业的希望与热劲。苏菲同波奇再穿过镇子时，这两个都不觉得它们——浸进他们生命里的悲恸太满了。可这些就在他们呼吸的空气里，早晚会把他们从一切个人的伤痛里认领回去；信仰与爱的效劳，将盛满他们此后全部的日子——他们日子的漫长黄昏。
-
-### XV / 十五
-===Original===
-
-The drive across the plains seemed interminable to Sophie.
-Paul hummed and talked of the music he was going to play as they went along. He called to Sam Nancarrow’s old nag, quite pleased to be having a horse to drive as though it belonged to him, and gossiped genially about this and other balls he had been to.
-Sophie kept remembering what Mrs. Grant and Mrs. George Woods had said, and how she had looked in those glimpses of herself in the mirror. “I do look nice! I do look nice!” she assured herself.
-It was wonderful to be going to a ball at Warria. She had never thought she could look as she did in this new frock, with her necklace, and Mrs. Woods’ earrings, and that old sash of her mother’s. She was a little anxious, but very happy and excited.
-She remembered how Arthur had looked at her when she met him on the road or in the paddock sometimes. She only had on her old black dress then. He must like her in this new dress, she thought. Her mind had a subtle recoil from the too great joy of thinking how much more he must like her in this pretty, new, white frock; she sat in a delicious trance of happiness. Her father hummed and gossiped. All the stars came out. The sky was a wonderful blue where it met the horizon, and darkened to indigo as it climbed to the zenith.
-When they drove from the shadow of the coolebahs which formed an avenue from the gate of the home paddock to the veranda of the homestead, Ted Burton, the station bookkeeper, a porky, good-natured little man, with light, twinkling eyes, whose face looked as if it had been sandpapered, came out to meet them.
-“There you are, Rouminof!” he said. “Glad to see you. We were beginning to be afraid you weren’t coming!”
-Sophie got down from the buggy, and her father drove off to the stables. Passing the veranda steps with Mr. Burton, she glanced up. Several men were on the steps. Her eyes went instinctively to Arthur Henty, who was standing at the foot of them, a yellow puppy fawning at his feet. He did not look up as Sophie passed, pretending to be occupied with the pup. But in that fleeting glance her brain had photographed the bruise on his forehead where it had caught a veranda post when Bully Bryant, having regained his feet, hit out blindly.
-Potch had told Sophie what happened﻿—she had made him find out in order to tell her.
-
-===Chinese===
-
-横越平原的马车行程，在苏菲看来漫长得没有尽头。
-保罗（Paul）一路哼着歌，谈着他要演奏的曲子。他吆喝着萨姆·南卡罗那匹老鸳马，颇为得意能赶着一匹仿佛归了他所有的马，兴致很好地闲扯着他参加过的这场和那几场舞会。
-苏菲不住地想着格兰特太太和乔治·伍兹太太说过的话，想着镜子里一瞥又一瞥的自己。"我确实好看！我确实好看！"她给自己打气。
-能去瓦里阿赴一场舞会，真是妙极了。她从没想到自己能像穿上这件新裙子这样好看——戴着项链、伍兹太太的耳环，还有她母亲那条旧腰带。她有点儿忐忑，可非常快活、非常兴奋。
-她想起有时在路上、在围场里遇见亚瑟时，他望她的那副样子。那时她穿的不过是那条旧黑裙。他想必会喜欢她穿这条新裙子的样子，她想。一想到他见了这件漂亮的白色新裙该会更加多么喜欢她，那过大的欢喜让她的心微微一缩；她坐在一种甜美的出神般的幸福里。她父亲哼着歌、闲扯着。星星全出来了。天际相接处是一种奇妙的蓝，愈往上愈深，到天顶凝成靛青。
-当他们驶出库利巴树的浓荫——那些树从自家围场大门一路排到宅院游廊前——牧场站的账房特德·伯顿出来迎接。他是个矮胖和气的小个子，一双轻盈闪亮的眼，脸像打过砂纸。
-"你们可来了，鲁米诺夫！"他说。"真高兴。我们还当你们不来了呢！"
-苏菲下了马车，她父亲把车赶去马厩。她同伯顿先生走过游廊台阶时，抬眼一望。台阶上立着几个男人。她的眼睛本能地找到亚瑟·亨蒂，他站在台阶脚下，一只黄色的小狗在他脚边撒欢。苏菲走过时他没有抬头，装作忙着对付那小狗。可就那一瞥，她的脑子里已把他额上的淤痕拍了下来——布利·布莱恩特重新爬起来盲目挥拳时，他一头撞上游廊柱子留下的。
-出的事，是波奇告诉苏菲的——她让他去打听来讲给她听。
-
-===Original===
-
-Arthur and Bully had wanted to fight, but after the first exchange of blows the men had held them back. Bully was mad drunk, they said, and would have hammered Henty to pulp. And the next evening Bully came to Sophie, heavy with shame, and ready to cry for what he had done.
-“If anybody’d ’ve told me I’d treat you like that, Sophie, I’d ’ve killed him,” he said. “I’d ’ve killed him.﻿ ﻿… You know how I feel about you﻿—you know how we all feel about you﻿—and for me to have served you like that﻿—me that’d do anything in the world for you.﻿ ﻿… But it’s no good trying to say any more. It’s no good tryin’ to explain. It’s got me down.﻿ ﻿…”
-He sat with his head in his hands for a while, so ashamed and miserable, that Sophie could not retain her wrath and resentment against him. It was like having a brother in trouble and doing nothing to help him, to see Bully like this.
-“It’s all right, Bully,” she said. “I know﻿ ﻿… you weren’t yourself﻿ ﻿… and you didn’t mean it.”
-He started to his feet and came to stand beside her. Sophie put her hand in his; he gripped it hard, unable to say anything. Then, when he could control his voice, he said:
-“I went over to see Mr. Henty this morning﻿ ﻿… and told him if anybody else ’d done what I did, I’d ’ve done what he did.”
-Potch had said the men expected Bully would want to fight the thing out when he was sober, and it was a big thing for him to have done what he had. The punishing power of Bully’s fists was well known, and he had taken this way of punishing himself. Sophie understood that. She was grateful and reconciled to him.
-“I’m glad, Bully,” she said. “Let’s forget all about it.”
-So the matter ended. But it all came back to her as she saw the broken red line on Arthur Henty’s forehead.
-She did not know that because of it she was an object of interest to the crowd on the veranda. News of Arthur Henty’s bout with Bully Bryant had been very soon noised over the whole countryside. Most of the men who came to the ball from Langi-Eumina and other stations had gleaned varied and highly-coloured versions, and Arthur had been chaffed and twitted until he was sore and ashamed of the whole incident. He could not understand himself﻿—the rush of rage, instinctive and unreasoning, which had overwhelmed him when he hit out at Bully.
-
-===Chinese===
-
-亚瑟和布利本想打下去，可交手一个回合后，人们就把两人架开了。布利醉疯了，人们说，真放开打，会把亨蒂捣成肉泥的。第二天傍晚，布利来找苏菲，羞愧得沉沉的，为他干下的事几乎要哭。
-"要是早有人告诉我，说我会那样对你，苏菲，我杀了他都干，"他说。"我杀了他都干。……你知道我对你的心意——你知道我们大伙儿对你的心意——而我竟然那样对你——我这个情愿为你做天底下任何事的人。……可是再说什么也没用了。解释也没用了。这事把我压垮了。……"
-他双手抱头坐了一阵，羞惭、痛苦到那地步，苏菲对他再也存不住怒气与怨恨。看布利这样，就像眼看一个兄弟遭了难，却坐视不救。
-"没事的，布利，"她说。"我知道……那会儿不是你……你不是有意的。"
-他一跃而起，过来立在她身边。苏菲把手伸给他；他紧紧攥住，什么也说不出来。等他控制得住声音了，他说：
-"今天早上我去见了亨蒂先生……告诉他，要是这事换别人干的，他干了什么，我就干他干的那事。"
-波奇说过，大家原以为布利酒醒后要提出打到底；他能这样了结，对他算得上一件大事。布利那双拳头的分量是出了名的，他却拿这个法子惩罚了他自己。这层苏菲懂。她感激他，同他和解了。
-"我很高兴，布利，"她说。"咱们把它全忘了吧。"
-事情就这样了结。可此刻一看见亚瑟·亨蒂额上那道破了的红痕，一切又都涌回她心头。
-她不知道，正因这道痕，游廊上那群人才对她发生了兴趣。亚瑟·亨蒂同布利·布莱恩特那一仗，风声很快传遍了四乡。从兰吉-尤米纳等牧场来赴舞会的男人们，多半都听到了五花八门、添油加醋的版本；亚瑟被调侃、被奚落得又恼又臊，恨不得这桩事从没发生过。他弄不懂自己——那一阵狂怒，那种本能的、不由分说的怒潮，把他淹没，叫他朝布利挥出了拳头。
-
-===Original===
-
-His mother protested that it was a shame to give Arthur such a bad time for what was, after all, merely the chivalrous impulse of any decent young man when a girl was treated lightly in his presence; but the men and the girls who were staying at the station laughed and teased all the more for the explanation. They pretended he was a very heroic and quixotic young man, and asked about Sophie﻿—whether she was pretty, and whether it was true she sang well. They redoubled their efforts, and goaded him to a state of sulky silence, when they knew she was coming to the ball.
-Arthur Henty had been conscious for some time of an undercurrent within him drawing him to Sophie. He was afraid of, and resented it. He had not thought of loving her, or marrying her. He had gone to the tank paddock in the afternoons he knew she would be there, or had looked for her on the Warria road when she had been to the cemetery, with a sensation of drifting pleasantly. He had never before felt as he did when he was with Sophie, that life was a clear and simple thing﻿—pleasant, too; that nothing could be better than walking over the plains through the limpid twilight. He had liked to see the fires of opal run in her eyes when she looked at him; to note the black lines on the outer rim of their coloured orbs; the black lashes set in silken skin of purest ivory; the curve of her chin and neck; the lines of her mouth, and the way she walked; all these things he had loved. But he did not want to have the responsibility of loving Sophie: he could not contemplate what wanting to marry her would mean in tempests and turmoil with his family.
-He had thought sometimes of a medieval knight wandering through flowering fields with the girl on a horse beside him, in connection with Sophie and himself. A reproduction of the well-known picture of the knight and the girl hung in his mother’s sitting-room. She had cut it out of a magazine, and framed it, because it pleased her; and beneath the picture, in fine print, Arthur had often read:
-
-> “I met a lady in the meads,
-
-Full beautiful﻿—a fairy’s child;
-
-Her hair was long, her foot was light,
-
-And her eyes were wild.
-> “I set her on my pacing steed,
-
-And nothing else saw all day long;
-
-For sideways would she lean, and sing
-
-A faery’s song.”
-
-===Chinese===
-
-他母亲抗议说，为这样一件事——说到底，不过是个正派青年见姑娘当众受轻慢时任何有血性的人都有的侠义冲动——就这样折磨亚瑟，太不像话；可住在站上的男女客人听了这番解释，愈发笑闹打趣。他们装作他是位顶天立地、堂吉诃德式的青年，追问苏菲的事——她漂亮吗，她歌唱得好可是真的。等到知道她要来赴舞会，他们变本加厉，把亚瑟激成了一副愠怒的闭口不言。
-亚瑟·亨蒂有一阵子意识到，自己身内有一股潜流把他往苏菲那边拽。他怕它，也怨它。他没有想过爱她，更没有想过娶她。他知道她会在的那些下午去蓄水围场，或是估摸她去过了墓地，便到瓦里阿路上找她，怀着一种顺流漂荡的适意。同苏菲在一起时他有一种从未有过的感觉：人生是一件澄澈而简单的东西——也是件愉快的东西；没有什么能胜过穿过清朗的暮色走过平原。他爱看她望他时眼里流转的蛋白石之火；爱看她那双彩色眸子外缘的黑线；镶嵌在最纯象牙般丝润肌肤里的黑睫毛；她下颌与颈项的弧线；她唇形，她走路的样子；这一切他都爱。可他不想担下爱苏菲的责任：他不敢想娶她会意味着同家里怎样的一场风暴与折腾。
-他有时会想起一位中世纪的骑士，同骑在马上的姑娘并辔穿过繁花的原野——把它同苏菲和他自己联想到一处。他母亲客厅里就挂着一幅那幅名画——骑士与姑娘——的复制品。她从杂志上剪下来装了框，因为它赏心悦目；画底下有一行小字，亚瑟常念：
-
-> "我在草泽遇见一位女郎，
-> 美得出奇——是仙灵之女；
-> 她长发披垂，她足步轻盈，
-> 她双目狂野。"
-> "我扶她骑上我缓行的骏马，
-> 一整日里再看不见别的；
-> 因为她侧身偎着，唱起
-> 一支仙灵的歌。"
-
-===Original===
-
-As a small boy Arthur had been attracted by the picture, and his mother had told him its story, and had read him Keats’ poem. He had read it ever so many times since then himself, and after he met Sophie in the tank paddock that afternoon she had ridden home on his horse, some of the verses haunted him with the thought of her. One day when they were sitting by the track and she had been singing to him, he had made a daisy chain and thrown it over her, murmuring sheepishly, in a caprice of tenderness:
-
-> “I made a garland for her head,
-
-And bracelets too, and fragrant zone;
-
-She looked at me as she did love
-
-And made sweet moan.”
-
-===Chinese===
-
-亚瑟小时候就被这幅画迷住，母亲给他讲了画的故事，又给他念了济慈的诗。此后他自己读过不知多少遍；自从那天下午在蓄水围场遇见苏菲、她骑他的马回家之后，其中几节便缠上了他，句句牵着对她的思念。有一天，两人坐在小路边，她正给他唱歌，他用雏菊编了一条链子抛到她身上，在一阵温柔的任性里讷讷地念：
-
-> "我用鲜花为她编了花冠，
-> 还有手镯、芬芳的腰带；
-> 她望着我，如满怀爱意，
-> 发出甜蜜的轻叹。"
-
-===Original===
-
-Sophie had asked about the poem. She had wanted to hear more, and he had repeated as many verses as he could remember. When he had finished, she had looked at him “as she did love” indeed, with eyes of sweet confidence, yet withdrawing from him a little in shy and happy confusion that he should think of her as anyone like the lady of the meads, who was “full beautiful﻿—a fairy’s child.”
-But Arthur did not want to love her; he did not want to marry her. He did not want to have rows with his father, differences with his mother. The affair at Newton’s had shown him where he was going.
-Sophie was “a fairy’s child,” he decided. “Her hair as long, her foot was light, and her eyes were wild”; but he did not want to be “a wretched wight, alone and palely loitering” on her account; he did not want to marry her. He would close her eyes with “kisses four,” he told himself, smiling at the precision of the knight of the chronicle; “kisses four”﻿—no more﻿—and be done with the business.
-Meanwhile, he wished Sophie were not coming to the ball. He would have given anything to prevent her coming; but he could do nothing.
-He had thought of escaping from the ball by going to the outstation with the men; but his mother, foreseeing something of his intention, had given him so much to do at the homestead for her, that he could not go away. When the buggy with Sophie and her father drove up to the veranda, there was a chorus of suppressed exclamations among the assembled guests.
-“Here she is, Art!”
-“Buck up, old chap! None but the brave, etc.”
-Sophie did not hear the undertone of laughter and raillery which greeted her arrival. She was quite unconscious that the people on the veranda were interested in her at all, as she walked across the courtyard listening to Mr. Burton’s amiable commonplaces.
-When Mr. Burton left her in a small room with chintz-covered chairs and dressing-table, Sophie took off her old dust-coat and the pink scarf she had tied over her hair. The mirror was longer than Mrs. Woods’. Her dress looked very crushed when she saw it reflected. She tried to shake out the creases. Her hair, too, was flat, and had blown into stringy ends. A shade of disappointment dimmed the brightness of her mood as she realised she was not looking nearly as nice as she had when she left the Ridge.
-Someone said: “May I come in?” and Polly Henty and another girl entered the room.
-
-===Chinese===
-
-苏菲问起这首诗。她还想听，他便把记得起的几节都背了。背完，她望他，当真"如满怀爱意"，一双眼睛满含甜甜的信任，却又微微躲开他，又羞又喜地乱了心绪——他竟会把她想成草泽女郎那样的人，那个"美得出奇——仙灵之女"。
-可亚瑟不想爱她；不想娶她。他不想同父亲吵翻，不想同母亲生隙。牛顿家那一场，已把他的去向指给他看了。
-苏菲是"仙灵之女"，他断定。"她长发披垂，她足步轻盈，她双目狂野"；可他不想为她做"一个可怜人，苍白又孤独地徘徊"；他不想娶她。他要拿"四个吻"合上她的眼睛，他对自己说，一边为那位编年史骑士的分毫不爽而微笑；"四个吻"——不多一个——就此两讫。
-与此同时，他巴不得苏菲别来赴舞会。出什么代价他都肯，只要她不来；可他无能为力。
-他想过跟男人们去外站，借以逃掉这场舞会；可他母亲早窥出几分他的打算，派了那么多家务缠住他，使他走不脱。当载着苏菲和她父亲的马车驶到游廊前，聚着的宾客中响起一片压低的惊叹。
-"她来了，亚特！"
-"拿出劲头来，老弟！唯勇者，云云。"
-迎接她到来的这一阵低低的哄笑与打趣，苏菲没有听见。她走过院子、听特德·伯顿先生说着客气的场面话时，全然不觉得游廊上的人们对她有什么兴趣。
-伯顿先生把她安置在一间小屋里——印花布面的椅子，一张梳妆台——苏菲脱下旧防尘外套，解下包头发的粉红披巾。这面镜子比伍兹太太的长。镜子里的裙子皱得厉害。她抖了抖，想抖开褶子。头发也压平了，吹成了绺绺乱梢。一丝失望给她的兴头罩上暗色：她发现自己远不如出里奇镇时好看了。
-有人说："可以进来吗？"波莉·亨蒂同另一个姑娘进了屋。
-
-===Original===
-
-Polly Henty had just left school. She was a round-faced, jolly-looking girl of about Sophie’s own age, and the girl with her was not much older, pretty and sprightly, an inch or so taller than Polly, and slight. She had grey eyes, and a fluff of dry-grass coloured hair about a small, sharp-featured, fresh-complexioned face, neatly powdered.
-Sophie knew something was wrong with her clothes the moment she encountered the girls’ curious and patronising glances as they came into the room. Their appearance, too, took the skin from her vanity. Polly had on a frock of silky white crêpe, with no lace or decoration of any kind, except a small gold locket and chain which she was wearing. But her dress fell round her in graceful folds, showing her small, well-rounded bust and hips, and she had on silk stockings and white satin slippers. The other girl’s frock was of pale pink, misty material, so thin that her shoulders and arms showed through it as though there were nothing on them. She had pinned a pink rose in her hair, too, so that its petals just lay against the nape of her neck. Sophie thought she had never seen anyone look so nice. She had never dreamed of such a dress.
-“Oh, Miss Rouminof,” Polly said; “mother sent me to look for you. We’re just ready to start, and your father wants you to turn over his music for him.”
-Sophie stood up, conscious that her dress was nothing like as pretty as she had thought it. It stood out stiffly about her: the starched petticoat crackled as she moved. She knew the lace should not have been on her sleeves; that her shoes were of canvas, and creaked as she walked; that her cotton gloves, and even the heavy, old-fashioned fan she was carrying, were not what they ought to have been.
-“Miss Chelmsford﻿—Miss Rouminof,” Polly said, looking from Sophie to the girl in the pink dress.
-Sophie said: “How do you do?” gravely, and put out her hand.
-“Oh!﻿ ﻿… How do you do?” Miss Chelmsford responded hurriedly, and as if just remembering she, too, had a hand.
-Sophie went with Polly and her friend to the veranda, which was screened in on one side with hessian to form a ballroom. Behind the hessian the walls were draped with flags, sheaves of paper daisies, and bundles of Darling pea. Red paper lanterns swung from the roof, threw a rosy glare over the floor which had been polished until it shone like burnished metal.
-
-===Chinese===
-
-波莉·亨蒂刚离开学校。她是个圆脸、乐呵呵的姑娘，同苏菲年纪相仿；同来的那位姑娘稍大些，漂亮活泼，比波莉高一英寸光景，身条纤细。灰眼睛，一头干草色的茸茸乱发，衬着一张小巧、轮廓分明、敷粉匀净的脸。
-姑娘们一进屋，那好奇而居高临下的目光刚一落到苏菲身上，苏菲便知道自己的衣裳不对劲了。她们的样子，也把她的虚荣心剥了层皮。波莉穿一条丝光白绉纱裙，没有任何花边或装饰，只挂着一枚小小的金鸡心盒连链子。可那裙子在她周身垂出优美的褶，显出她小巧圆熟的胸与臀；她穿丝袜、白缎舞鞋。另一位姑娘的裙子是浅粉的，雾似的料子，薄得肩膀和手臂透出来，仿佛没穿。她还在发间别了一朵粉玫瑰，花瓣恰好贴着颈窝。苏菲想，自己从没见过谁这样好看。这样的裙子，她做梦也没梦见过。
-"哦，鲁米诺夫小姐，"波莉说，"妈妈让我来找您。马上要开始了，您父亲要您替他翻谱呢。"
-苏菲站起来，心里明白自己的裙子远不如她方才以为的漂亮。浆过的衬裙在她一动时窸窣作响，把裙子硬挺挺地撑在周身。她知道袖子上原不该缀花边；她的鞋是帆布的，走起来吱吱响；她的棉线手套，连手里那把老式大扇子，都全不是应有的一副行头。
-"切尔姆斯福德小姐——鲁米诺夫小姐。"波莉从苏菲看到粉裙姑娘，介绍道。
-"您好？"苏菲郑重地说，伸出手。
-"哦！……您好？"切尔姆斯福德小姐仓促应道，像才记起自己也有一只手。
-苏菲随波莉和她朋友来到游廊。游廊一侧用麻布围出了舞厅。麻布后头，墙上挂满了旗帜、一束束纸雏菊、一捆捆达令豌豆藤。红纸灯笼从屋顶荡下来，把打磨得如抛光金属般发亮的地板照得一片红光。
-
-===Original===
-
-Polly Henty took Sophie to the piano where Mrs. Henty was playing the opening bars of a waltz. Paul beside her, his violin under his arm, stood looking with eager interest over the room where men and girls were chatting in little groups.
-Mrs. Henty nodded and smiled to Sophie. Her father signalled to her, and she went to a seat near him.
-Holding her hands over the piano, Mrs. Henty looked to Paul to see if he were ready. He lifted his violin, tucked it under his chin, drew his bow, and the piano and violin broke gaily, irregularly, uncertainly, at first, into a measure which set and kept the couples swaying round the edge of the ballroom.
-Sophie watched them at first, dazed and interested. Under the glow of the lanterns, the figures of the dancers looked strange and solemn. Some of the dancers were moving without any conscious effort, just skimming the floor like swallows; others were working hard as they danced. Tom Henderson held Elizabeth Henty as if he never intended to let go of her, and worked her arm up and down as if it were a semaphore.
-Sophie had always admired Arthur’s eldest sister, and she thought Elizabeth the most beautiful-looking person she had ever seen this evening. And that pink dress﻿—how pretty it was! What had Polly said her name was﻿—the girl who wore it? Phyllis﻿ ﻿… Phyllis Chelmsford.﻿ ﻿… Sophie watched the dress flutter among the dancers some time before she noticed Miss Chelmsford was dancing with Arthur Henty.
-She watched the couples revolving, dazed, and thinking vaguely about them, noticing how pretty feet looked in satin slippers with high, curved heels, wondering why some men danced with stiff knees and others as if their knees had funny-bones like their elbows. The red light from the lanterns made the whole scene look unreal; she felt as if she were dreaming.
-“Sophie!” her father cried sharply.
-She turned his page. Her eyes wandered to Mrs. Henty, who sat with her back to her. Sophie contemplated the bow of her back in its black frock with Spanish lace scarf across it, the outline of the black lace on the wrinkled skin of Mrs. Henty’s neck, the loose, upward wave of her crisp white hair, glinting silverly where the light caught it. Her face was cobwebbed with wrinkles, but her features remained delicate and fine as sculpturings in ancient ivory. Her eyes were bright: the sparkle of youth still leapt in them.
-
-===Chinese===
-
-波莉·亨蒂领苏菲到钢琴边，亨蒂太太正弹着一支华尔兹的开头几小节。保罗立在她旁边，小提琴夹在腋下，兴冲冲地打量满屋三五成堆谈笑的男男女女。
-亨蒂太太朝苏菲点头微笑。她父亲朝她示意，她在近旁一张椅上坐了。
-亨蒂太太双手覆在琴上，望保罗好了没有。他举起琴，夹下颌，运弓；钢琴和小提琴欢快地、散漫地、起初还不无迟疑地闯进一支曲子，引着舞侣们沿舞厅四缘摇荡开去，一直不停。
-苏菲起初看呆了，看得入神。灯笼的红光下，舞者的身影显得陌生而庄严。有些人舞得毫不费力，只像燕子掠过地板；有些人则跳得着实卖力。汤姆·亨德森攥着伊丽莎白·亨蒂，像一辈子不打算撒手，把她的胳膊上上下下地抡，仿佛那是铁道上的信号臂。
-苏菲一向佩服亚瑟的大姐，今晚她觉得伊丽莎白是她见过的最美的人。还有那条粉裙——多好看啊！波莉说那穿粉裙的姑娘叫什么来着？菲莉斯……菲莉斯·切尔姆斯福德。……苏菲望着那条裙子在人堆里翻飞了好一阵，才发现切尔姆斯福德小姐正同亚瑟·亨蒂跳舞。
-她怔怔地看一对对舞侣回旋，心思散散地绕着他们转，留意到缎面高跟鞋里的脚多么好看，纳闷为什么有的男人跳舞膝盖僵直、有的却像膝盖上也有笑筋。灯笼的红光把整个场景照得不真实；她觉得自己像在做梦。
-"苏菲！"她父亲厉声喊。
-她替他翻过一页。她的目光溜到亨蒂太太背上。苏菲端详她黑裙上横一条西班牙花边披肩的背影，端详亨蒂太太颈上起皱皮肤外黑花边的轮廓，她那头蓬松上卷的白发，光一照便银亮。她的脸已织满皱纹，可五官依然精致，如古象牙上的雕工。她眼睛亮：青春的火花还在里面跳。
-
-===Original===
-
-Her eyes had a slight smile of secret sympathy and amusement as they flew over the roomful of people dancing.
-Sophie watched dance after dance, while the music jingled and jangled.
-Presently John Armitage appeared in the doorway with Nina Henty. Sophie heard him apologising to Mrs. Henty for being late, and explaining that he had stayed in the back-country a few days longer than usual for the express purpose of coming to the ball.
-Mrs. Henty replied that it was “better late than never,” and a pleasure to see Mr. Armitage at any time; and then he and Nina joined the throng of the dancers.
-Sophie drew her chair further back so that the piano screened her. The disappointment and stillness which had descended upon her since she came into the room tightened and settled. She had thought Arthur would surely come to ask her for this dance; but when the waltz began she saw he was dancing again with Phyllis Chelmsford. She sat very still, holding herself so that she should not feel a pain which was hovering in the background of her consciousness and waiting to grip her.
-It was different, this sitting on a chair by herself and watching other people dance, to anything that had ever happened to her. She had always been the centre of Ridge balls, courted and made a lot of from the moment she came into the hall. Even Arthur Henty had had to shoulder his way if he wanted a waltz with her.
-As the crowd brushed and swirled round the room, it became all blurred to Sophie. The last rag of that mood of tremulous joyousness which had invested her as she drove over the plains to the ball with her father, left her. She sat very still; she could not see for a moment. The waltz broke because she did not hear her father when he called her to turn the page of his music; he knocked over his stand trying to turn the page himself, and exclaimed angrily when Sophie did not jump to pick it up for him.
-After that she watched his book of music with an odd calm. She scarcely looked at the dancers, praying for the time to come when the ball would end and she could go home. The hours were heavy and dead; she thought it would never be midnight or morning again. She was conscious of her crushed dress and cotton gloves, and Mrs. Watty’s big, old-fashioned fan; but after the first shock of disappointment she was not ashamed of them.
-
-===Chinese===
-
-那双眼睛扫过满屋跳舞的人，浮着一丝秘而不宣的同情与好笑。
-一支接一支，苏菲看着，乐声叮叮咚咚。
-不多时，约翰·阿米蒂奇同尼娜·亨蒂出现在门口。苏菲听见他为迟到向亨蒂太太道歉，解释说他专为赴这场舞会，在后乡多盘桓了几天。
-亨蒂太太答道"迟来总比不来强"，又说随时乐见阿米蒂奇先生；随后他和尼娜汇进了舞侣的人潮。
-苏菲把椅子又往后挪了挪，让钢琴遮住自己。自进屋时便罩下来的那份失落与静，收紧了，沉定了。她原以为这支舞亚瑟准会来请她；可华尔兹一起，她看见他又在同菲莉斯·切尔姆斯福德跳。她坐得笔直不动，撑住自己，好不去觉出那阵在她意识边上游荡、只等攫住她的疼。
-这样独自坐在椅上看别人跳舞，是她生平没有过的滋味。在里奇的舞会上，她从来是中心，一进舞厅就被众星捧月。连亚瑟·亨蒂想同她跳一支华尔兹，都得挤开一条路。
-人潮在屋里推涌回旋，一切在她眼里渐渐模糊了。她同父亲赶车过平原赴舞会时裹着她的那身颤巍巍的欢喜，最后一片也离开了她。她坐得直直的；有一刻她什么也看不见。华尔兹断了拍——父亲喊她翻谱她没听见；他自己够谱，碰翻了谱架，见苏菲没抢上去替他捡，气呼呼地抱怨。
-此后她望着他那本谱，怀着一种古怪的平静。她几乎不看舞侣了，只盼着时候到了、舞会散了、好回家去。钟点又沉又死；她想再也不会有午夜、不会再有天亮了。她意识到自己皱巴巴的裙子、棉线手套、瓦蒂太太那把老式大扇子；可失望的第一阵过去之后，她并不为它们害臊。
-
-===Original===
-
-She sat very straight and still in the midst of her finery; but she put the fan on the chair behind her, and took off her gloves in order to turn over the pages of her father’s music more expertly.
-She knew now she was not going to dance. She understood she had not been invited as a guest like everybody else; but as the fiddler’s little girl to turn over his music for him. And when she was not watching the music, she sat down in her chair beyond the piano, hoping no one would see or speak to her.
-Mrs. Henty spoke to her occasionally. Once she called pleasantly:
-“Come here and let me look at your opals, child.”
-Sophie went to her, and Mrs. Henty lifted the necklace.
-“What splendid stones!” she said.
-Sophie looked into those bright eyes, very like Arthur’s, with the same shifting sands in them, but alien to her, she thought.
-“Yes,” she said quietly. She did not feel inclined to tell Mrs. Henty about the stones.
-Mrs. Henty admired the earrings, and looked appreciatively at the big flat stone in Mrs. Grant’s brooch. Sophie coloured under her attention. She wished she had not worn the opals that did not belong to her.
-Looking into Sophie’s face, Mrs. Henty became aware of its sensitive, unformed beauty, a beauty of expression rather than features, and of a something indefinable which cast a glamour over the girl. She had been considerably disturbed by Arthur’s share in the brawl at Newton’s. It was so unlike Arthur to show fight of any sort. If it had not happened after she had sent the invitation, Mrs. Henty would not have spoken of Sophie when she asked Rouminof to play at the ball. As it was, she was not sorry to see what manner of girl she was.
-But as Sophie held a small, quiet face before her, with chin slightly uplifted, and eyes steady and measuring, a little disdainful despite their pain and surprise, Mrs. Henty realised it was a shame to have brought this girl to the ball, in order to inspect her; to discover what Arthur thought of her, and not in order that she might have a good time like other girls. After all, she was young and used to having a good time. Mrs. Henty heard enough of Ridge gossip to know any man on the mines thought the world of Sophie Rouminof. She had seen them eager to dance with her at race balls. It was not fair to have sidetracked her about Arthur, Mrs. Henty confessed to herself.
-
-===Chinese===
-
-她周身盛装，端端正正坐着不动；她把扇子放到身后椅上，摘了手套，好更利落地替父亲翻谱。
-她如今明白自己不跳舞了。她懂得了：人家请她来，不是像请其他客人那样；是请拉琴人的小闺女，来替他翻谱的。不盯谱的时候，她就坐在钢琴那头的椅子里，巴望谁也别看见她、别同她说话。
-亨蒂太太偶尔同她说一句。有一回她和悦地喊：
-"过来，让我瞧瞧你的蛋白石，孩子。"
-苏菲走过去，亨蒂太太托起那串项链。
-"多好的石头！"她说。
-苏菲望进那双亮眼睛——极像亚瑟的，里面同样流转着变幻的沙光，她想，却同她隔着一层。
-"是。"她轻轻说。她无意给亨蒂太太讲这些石头的来历。
-亨蒂太太赏鉴了耳环，又以行家的眼光看格兰特太太胸针上那颗又大又扁的石头。在她的注视下苏菲红了脸。她懊悔戴了这些不属于她的蛋白石。
-端详着苏菲的脸，亨蒂太太看清了它那敏感的、尚未定型的美——那与其说是五官的美，不如说是神情的美——还有一种说不出的什么，给这姑娘笼上一层光晕。亚瑟在牛顿家那场殴斗里插的那一手，叫她着实不安。亚瑟向来不是个动拳的人。若不是请帖发出在先，她请鲁米诺夫来舞会伴奏时，本不会提苏菲的。事已如此，她也乐得看看这姑娘是何等人物。
-可苏菲把一张小小的、沉静的脸摆在她面前，下巴微微扬着，眼睛又稳又准，尽管含着痛与惊，仍透着一点轻蔑——亨蒂太太顿时明白：为着窥探她、为着查明亚瑟对她怎么想，而把这姑娘弄到舞会来，却不是让她像别的姑娘一样痛快玩一场，是一件亏心的事。她到底年轻，又惯了痛快玩。里奇的闲话亨蒂太太听得够多，知道矿上哪个男人不把苏菲·鲁米诺夫捧在心尖上。她在赛马舞会上见过他们抢着同她跳。就为亚瑟的事把她绊在这里，不公平，亨蒂太太向自己承认。
-
-===Original===
-
-The fine, clear innocence which looked from Sophie’s eyes accused her. It made her feel mean and cruel. She was disturbed by a sensation of guilt.
-Paul was fidgeting at the first bars of the next dance, and, knowing the long programme to go through, Mrs. Henty’s hand fell from Sophie’s necklace, and Sophie went back to her chair.
-But Mrs. Henty’s thoughts wandered on the themes she had raised. She played absentmindedly, her fingers skipping and skirling on the notes. She was realising what she had done. She had not meant to be cruel, she protested: she had just wished to know how Arthur felt about the girl. If he had wanted to dance with her, there was nothing to prevent him.
-Arthur was dancing again with Phyllis, she noticed. She was a little annoyed. He was overdoing the thing. And Phyllis was a minx! That was the fourth time she had slipped and Arthur had held her up, the rose in her hair brushing his cheek.
-“Mother!” Polly called. “For goodness’ sake﻿ ﻿… what are you dreaming of?”
-The music had gone to the pace of Mrs. Henty’s reverie until Polly called. Then Mrs. Henty splashed out her chords and marked her rhythm more briskly.
-After all, Mrs. Henty concluded, if Arthur and Phyllis had taken a fancy to each, other﻿—at last﻿—and were getting on, she could not afford to espouse the other girl’s cause. What good would it do? She wanted Arthur to marry Phyllis. His father did. Phyllis was the only daughter of old Chelmsford, of Yuina Yuina, whose cattle sales were the envy of pastoralists on both sides of the Queensland border. Phyllis’s inheritance and the knowledge that the interests of Warria were allied to those of Andrew Chelmsford of Yuina, would ensure a new lease of hope and opportunity for Warria.﻿ ﻿… Whereas it would be worse than awful if Arthur contemplated anything like marriage with this girl from the Ridge.
-Mrs. Henty’s conscience was uneasy all the same. When the dance was ended, she called Arthur to her.
-“For goodness’ sake, dear, ask that child to dance with you,” she said when he came to her. “She’s been sitting here all the evening by herself.”
-“I was just going to,” Sophie heard Arthur say.
-He came towards her.
-“Will you have the next dance with me, Sophie?” he asked.
-She did not look at him.
-“No,” she said.
-“Oh, I say﻿—” He sat down beside her. “I’ve had to dance with these people who are staying with us,” he added awkwardly.
-
-===Chinese===
-
-从苏菲眼睛里望出来的那澄澈无瑕的洁净，控诉着她。它叫她觉得自己小器、残忍。一种负罪感搅得她不安。
-下一支舞的头几小节上保罗已经坐不住了；想到还有长长的节目单要弹，亨蒂太太的手从苏菲项链上落下，苏菲回到自己椅上。
-可亨蒂太太的心思仍在那几个题目上打转。她心不在焉地弹着，手指在琴键上蹦跳、打旋。她正在看清自己干下的事。她不是有心的，她分辩：她不过想知道亚瑟对这姑娘是什么心思。他要真想同她跳，谁拦得住他。
-她又注意到，亚瑟又同菲莉斯跳上了。她有点恼。这孩子做得太过了。而菲莉斯是个小妖精！这是她第四回打滑、被亚瑟扶住，发间的玫瑰蹭上他的脸颊了。
-"妈！"波莉喊。"看在老天的份上……您梦游哪？"
-乐声一直随着亨蒂太太的出神越拖越慢，直到波莉这一喊。她随即哗啦啦砸出和弦，把节拍敲得爽利了些。
-归根结底，亨蒂太太归结道，亚瑟同菲莉斯若是两情相悦——总算——且处得火热，她就无法胳膊肘往外拐、帮另一个姑娘的腔。帮了有什么用？她要亚瑟娶菲莉斯。他父亲也要。菲莉斯是尤伊纳·尤伊纳的老切尔姆斯福德的独女，他家的肉牛拍卖，叫昆士兰界两边的牧场主人人眼红。菲莉斯的陪嫁，加上瓦里阿的利益同安德鲁·切尔姆斯福德结成同盟这一层，将为瓦里阿保来一线新生的希望与机会。……反之，亚瑟若是对这里奇姑娘起了什么结婚的念头，那就比糟还糟。
-尽管如此，亨蒂太太的良心还是不安。这支舞一完，她把亚瑟唤到跟前。
-"看在老天的份上，亲爱的，去请那孩子跳个舞，"他过来时她说。"她一晚上独自坐在这儿了。"
-"我正要去呢。"苏菲听见亚瑟说。
-他朝她走来。
-"下一支同我跳，好吗，苏菲？"他问。
-她不看他。
-"不好。"她说。
-"哦，我说——"他在她身边坐下。"我总得同住在我们家的这些人跳，"他讪讪地补了一句。
-
-===Original===
-
-Her eyes turned to him, all the stormy fires of opal running in them.
-“You don’t *have* to dance with me,” she said.
-He got up and stood indecisively a moment.
-“Of course not,” he said, “but I want to.”
-“I don’t want to dance with you,” Sophie said.
-He turned away from her, went down the ballroom, and out through the doorway in the hessian wall. Everyone had gone to supper. Mrs. Henty had left the piano. Paul himself had gone to have some refreshment which was being served in the dining-room across the courtyard. From the square, washed with the silver radiance of moonlight which she could see through the open space in the hessian, came a tinkle of glasses and spoons, fragments of talking and laughter. Sophie heard a clear, girlish voice cry: “Oh, Arthur!”
-She clenched her hands; she thought that she was going to cry; but stiffening against the inclination, she sat fighting down the pain which was gripping her, and longed for the time to come when she could go home and be out in the dark, alone.
-John Armitage entered the ballroom as if looking for someone. Glancing in the direction of the piano, he saw Sophie.
-“There you are, Sophie!” he exclaimed heartily. “And, would you believe it, I’ve only just discovered you were here.”
-He sat down beside her, and talked lightly, kindly, for a moment. But Sophie was in no mood for talking. John Armitage had guessed something of her crisis when he came into the room and found her sitting by herself. He had seen the affair at Newton’s, and knew enough of Fallen Star gossip to understand how Sophie would resent Arthur Henty’s treatment of her. He could see she was a sorely hurt little creature, holding herself together, but throbbing with pain and anger. She could not talk; she could only think of Arthur Henty, whose voice they heard occasionally out of doors. He was more than jolly after supper. Armitage had seen him swallow nearly a glassful of raw whisky. His face had gone a ghastly white after it. Rouminof had been drinking too. He came into the room unsteadily when Mrs. Henty took her seat at the piano again; but he played better.
-Armitage’s eyes went to her necklace.
-“What lovely stones, Sophie!” he said.
-Sophie looked up. “Yes, aren’t they? The men gave them to me﻿—there’s a stone for everyone. This is Michael’s!”﻿—she touched each stone as she named it﻿—“Potch gave me that, and Bully Bryant that.”
-
-===Chinese===
-
-她转过眼来望他，眼里滚动着蛋白石全部的风暴之火。
-"你*不是*总得同我跳。"她说。
-他站起来，踌躇地立了片刻。
-"当然不是，"他说，"可我想。"
-"我不想同你跳。"苏菲说。
-他扭头走了，沿舞厅下去，从麻布墙的门洞里出去。人人都赴夜宵去了。亨蒂太太离了钢琴。保罗自己也过院子去餐厅用点心了。从那方被月光的银辉洗亮的场院——透过麻布的豁口她望得见——传来玻璃与匙盏的叮当、断续的谈笑。苏菲听见一个清脆的姑娘嗓子喊："哦，亚瑟！"
-她攥紧双手；她想自己要哭了；可她硬顶住这势头，坐在那里同正攫住她的疼角力，只盼时候快到，好回家，好独自待在黑暗里。
-约翰·阿米蒂奇走进舞厅，像在找人。朝钢琴这头一望，他看见了苏菲。
-"你在这儿哪，苏菲！"他热诚地叫。"信不信，我刚刚才发现你来了。"
-他挨她坐下，轻快而和善地说了一阵话。可苏菲没有谈兴。约翰·阿米蒂奇一进门见她独自坐着，已猜到几分她的危境。牛顿家那一场他亲眼见过；流星岭的闲话他也听得够多，明白苏菲对亚瑟·亨蒂这样待她该有多怨恨。他看得出，这是一只伤得厉害的小动物，强自撑着，浑身为疼与怒打颤。她说不出话；她满脑子只有亚瑟·亨蒂——户外偶尔飘来他的嗓音。夜宵过后他快活得过了头。阿米蒂奇看见他差不多灌了一整杯纯威士忌，喝完脸刷地惨白。鲁米诺夫也喝多了。亨蒂太太重新落座钢琴前时，他脚步不稳地进来；琴却拉得更好了。
-阿米蒂奇的目光落到她项链上。
-"多美的石头，苏菲！"他说。
-苏菲抬起头。"是吧？弟兄们给我的——一颗石头一个人。这是迈克尔的！"——她念一颗、点一颗——"这颗是波奇给的，这颗是布利·布莱恩特。"
-
-===Original===
-
-Her eyes caught Armitage’s with a little smile.
-“It’s easy to see where good stones go on the Ridge,” he said. “And here am I﻿—come hundreds of miles﻿ ﻿… can’t get anything like that piece of stuff in your brooch.”
-“That’s Mrs. Grant’s,” Sophie confessed.
-“And your earrings, Sophie!” Armitage said. “ ‘Clare to goodness,’ as my old nurse used to say, I didn’t think you could look such a witch. But I always have said black opal earrings would make a witch of a New England spinster.”
-Sophie laughed. It was impossible not to respond to Mr. Armitage when he looked and smiled like that. His manner was so friendly and appreciative, Sophie was thawed and insensibly exhilarated by it.
-Armitage sat talking to her. Sophie had always interested him. There was an unusual quality about her; it was like the odour some flowers have, of indescribable attraction for certain insects, to him. And it was so extraordinary, to find anyone singing arias from old-fashioned operas in this out-of-the-way part of the world.
-John Lincoln Armitage had a man of the world’s contempt for churlish treatment of a woman, and he was indignant that the Hentys should have permitted a girl to be so humiliated in their house. He had been paying Nina Henty some mild attention during the evening, but Sophie in distress enlisted the instinct of that famous ancestor of his in her defence. He determined to make amends as far as possible for her disappointment of the earlier part of the evening.
-“May I have the next dance, Sophie?” he inquired.
-Sophie glanced up at him.
-“I’m not dancing,” she said.
-Her averted face, the quiver of her lips, confirmed him in his resolution. He took in her dress, the black opals in her earrings swinging against her black hair and white neck. She had never looked more attractive, he thought, than in this unlovely dress and with the opals in her ears. The music was beginning for another dance. Across the room Henty was hovering with a bevy of girls.
-“Why aren’t you dancing, Sophie?” John Armitage asked.
-His quiet, friendly tone brought the glitter of tears to her eyes.
-“No one asked me to, until the dance before supper﻿—then I didn’t want to,” she said.
-The dance was already in motion.
-“You’ll have this one with me, won’t you?”
-John Armitage put the question as if he were asking a favour. “Please!” he insisted.
-Putting her arm on his, Armitage led Sophie among the dancers.
-
-===Chinese===
-
-她的目光含着浅浅一笑，迎上阿米蒂奇的。
-"一看就知道里奇的好石头都流到哪儿去了，"他说。"瞧我——跑了几百英里……也寻不来你胸针上那样的一块料。"
-"那是格兰特太太的。"苏菲招认。
-"还有你的耳环，苏菲！"阿米蒂奇说。"'老天作证'——我老奶妈的口头禅——想不到你能妖成这样。可我一向就说，黑蛋白石耳环，能把个新英格兰老姑娘也变作妖女。"
-苏菲笑了。阿米蒂奇先生这副神情、这样笑，任谁也没法不接他的话。他那样友好、那样识货，苏菲被焐化了，不知不觉轻快起来。
-阿米蒂奇坐着同她谈天。苏菲向来引动他。她身上有种不寻常的气质；在他，它像某些花散出的气味，对特定的虫豸有种说不出的引诱力。何况，在这天涯海角的角落里，居然有人唱着老式歌剧的咏叹调，实在稀奇。
-约翰·林肯·阿米蒂奇抱一个阅世之人的鄙夷，最见不得慢待女人；亨蒂家竟容一个姑娘在他们宅子里受这等羞辱，他很愤慨。这晚上他原对尼娜·亨蒂略献些殷勤，可落难的苏菲唤起了他那位著名祖先的本能，挺身护她。他打定主意，尽其所能，补偿她上半晚的失意。
-"下一支舞能赏我吗，苏菲？"他问。
-苏菲抬眼望他。
-"我不跳。"她说。
-她别过去的脸、嘴唇的一颤，更坚了他的决心。他把她的装束收入眼底：黑发与白颈旁摇曳的黑蛋白石耳环。他觉得她从没像此刻这样动人——穿着这条并不好看的裙子、耳上坠着蛋白石。又一支舞的音乐起了。屋子那头，亨蒂正围着一群姑娘打转。
-"你怎么不跳，苏菲？"约翰·阿米蒂奇问。
-他安静、友好的语调，把泪光引到了她眼里。
-"没人请我，直到夜宵前那支——那时我又不想了。"她说。
-舞已经转起来了。
-"这支陪我，好不好？"
-约翰·阿米蒂奇这一问，像是在讨她一个情面。"求你了！"他坚持。
-苏菲把手搭上他的臂，阿米蒂奇领她进了舞侣中间。
-
-===Original===
-
-He held her so gently and firmly that she felt as if she were dancing by a will not her own. She and he glided and flew together; they did not talk, and when the music stopped, Mr. Armitage took her through the doorway into the moonlight with the other couples. They walked to the garden where, the orange trees were in blossom.
-“Oh!” Sophie breathed, her arm still on his, and a little giddy.
-The earth was steeped in purest radiance; the orange blossoms swam like stars on the dark bushes; their fragrance filled the air.
-Sophie held up her face as if to drink. “Isn’t it lovely?” she murmured.
-A black butterfly with white etchings on his wings hovered over an orange bush they were standing near, as if bewildered by the moonlight and mistaking it for the light of a strange day.
-Armitage spread his handkerchief on a wooden seat.
-“I thought you’d like it,” he said. “Let’s sit here﻿—I’ve put down my handkerchief because there’s a dew, although the air seems so dry.”
-When the music began again Sophie got up.
-“Don’t let us go in yet,” he begged.
-“But﻿—” she demurred.
-“We’ll stay here for this, and have the next dance,” Armitage said.
-Sophie hesitated. She wondered why Mr. Armitage was being so nice to her, understanding a little. She smiled into his eyes, dallying with the temptation. John Armitage had seen women’s eyes like that before; then fall to the appeal of his own. But in Sophie’s eyes he found something he had not seen very often﻿—a will-o’the-wisp of infinite wispishness which incited him to pursue and to insist, while it eluded and flew from him.
-When she danced with John Armitage again, Sophie looked up, laughed, and played her eyes and smiles for him as she had seen Phyllis Chelmsford do for Arthur. At first, shyly, she had exerted herself to please him, and Armitage had responded to her tentative efforts; but presently she found herself enjoying the game. And Armitage was so surprised at the charm she revealed as she exerted herself to please him, that he responded with an enthusiasm he had not contemplated. But their mutual success at this oldest diversion in the world, while it surprised and delighted them, did not delight their hosts. Mr. and Mrs. Henty were surprised; then frankly scandalised. Several young men asked Sophie to dance with them after she had danced with John Armitage.
-
-===Chinese===
-
-他搂得那样轻、那样稳，她觉得自己像凭着一种不属自己的意志在舞。两人一同滑翔、飞掠；他们不说话；乐声一停，阿米蒂奇先生便携她随众舞侣穿过门洞走进月光。他们走到花园，橘树正开花。
-"哦！"苏菲轻呼，手还在他臂上，微微地晕。
-大地浸在最纯的光辉里；橘花像星子浮在暗色的树上；芬芳满空气。
-苏菲仰起脸，像要饮下它。"多美啊！"她喃喃。
-一只翅上刻着白纹的黑蝴蝶，绕着他们近旁的一丛橘树徘徊，像被月光迷了眼，错把它当作一个陌生白昼的天光。
-阿米蒂奇把手绢铺在木凳上。
-"我就知道你会喜欢，"他说。"坐这儿——我铺上手绢，是因为有露水，虽然空气这么干。"
-乐声又起时苏菲站起来。
-"先别进去。"他央求。
-"可是——"她迟疑。
-"这支就在这儿过，下一支再跳。"阿米蒂奇说。
-苏菲踌躇。她纳闷阿米蒂奇先生为什么待她这样好，又懂得了几分。她朝他眼睛里笑，同这诱惑缠磨。这样的女人眼色，约翰·阿米蒂奇从前见过；随即她们都拜倒在他自己的眼色下。可在苏菲的眼里，他寻见一样他不常见的东西——一缕无限缥缈的鬼火，擦他追、撩他坚持，却又闪避开去、飞离他。
-再同约翰·阿米蒂奇跳时，苏菲仰起脸，笑着，把眼波与笑靥为他使出来，正如她见菲莉斯·切尔姆斯福德为亚瑟使过的那样。起初她羞怯怯地卖力讨他欢心，阿米蒂奇也回应她这试探性的殷勤；不多时她发觉自己玩上了瘾。她一用心，流露出那样的风致，阿米蒂奇大出意外，回应之热烈也超出了自己的预算。可两人在这世上最古老的消遣上双双得手，惊也好、喜也好，却叫主人家喜不起来。亨蒂先生和太太先是惊讶，继而公然起了反感。苏菲同约翰·阿米蒂奇跳过之后，好几个青年男子来请她。
-
-===Original===
-
-She thanked them, but refused, saying she did not wish to dance very much. She sat in her chair by the piano except when she was dancing with Mr. Armitage, or was in the garden with him.
-
-===Chinese===
-
-她道了谢，都辞了，说自己不想多跳。除同阿米蒂奇先生跳舞、或同他在花园里，她都坐在钢琴旁自己的椅子上。
-
-### XVI / 十六
-===Original===
-
-“See Ed means to do you well with a six-horse team this evening, Mr. Armitage,” Peter Newton said, while Armitage was having his early meal before starting on his all-night drive into Budda.
-Newton remembered afterwards that John Armitage did not seem as interested and jolly as usual. Ordinarily he was interested in everything, and cordial with everybody; but this evening he was quiet and preoccupied.
-“Hardly had a word to say for himself,” Peter Newton said.
-Armitage had watched Ed bring the old bone-shaking shandrydan he called a coach up to the hotel, and put a couple of young horses into it. He had a colt on the wheel he was breaking-in, and a sturdy old dark bay beside him, a pair of fine rusty bays ahead of them, and a sorrel, and chestnut youngster in the lead. He had got old Olsen and two men on the hotel veranda to help him harness-up, and it took them all their time to get the leaders into the traces. Bags had to be thrown over the heads of the young horses before anything could be done with them, and it took three men to hold on to the team until Ed Ventry got into his seat and gathered up the reins. Armitage put his valise on the coach and shook hands all round. He got into his seat beside Ed and wrapped a tarpaulin lined with possum skin over his knees.
-“Let her go, Olly,” Ed yelled.
-The men threw off the bags they had been holding over the horses’ heads. The leaders sprang out and swayed; the coach rocked to the shock; the steady old wheeler leapt forward. The colt under the whip, trying to throw himself down on the trace, leapt and kicked, but the leaders dashed forward; the coach lurched and was carried along with a rattle and clash of gear, Ed Ventry, the reins wrapped round his hands, pulling on them, and yelling:
-“I’ll warm yer.﻿ ﻿… Yer lazy, wobblin’ old adders﻿—yer! I’ll warm yer.﻿ ﻿… Yer wobble like a crosscut saw.﻿ ﻿… Kim ovah! Kim ovah, there! I’ll get alongside of yer! Kim ovah!”
-Swaying and rocking like a ship in a stormy sea, the coach turned out of the town. Armitage thought its timbers would be strewn along the road at any moment; but the young horses, under Mr. Ventry’s masterly grip, soon took the steady pace of the old roadsters; their freshness wore off, and they were going at a smart, even pace by the time the Three Mile was reached.
-“Seemed to have something on his mind,” Ed Ventry said afterwards.
-
-===Chinese===
-
-“瞧，埃德今晚要拿六驾马车送你一程，阿米蒂奇先生，”彼得·牛顿说。阿米蒂奇正赶在通宵赶路去布达之前用便饭。
-牛顿事后记得，约翰·阿米蒂奇那晚不像往常那样兴味十足、乐乐呵呵。平日里他对什么都来劲，对谁都热络；那晚却话少，心事重重。
-“简直没一句话。”彼得·牛顿说。
-阿米蒂奇看着埃德把他管叫“班车”的那辆浑身乱响的破车赶到酒店门口，往里套了两匹新马。辕上一匹正调教的小驹，旁边一匹结实的老暗骝；前头一对毛色锈红的骏骝，再前头一匹栗毛小马领班。他拉了老奥尔森同游廊上两个汉子帮忙套具；光是把领班马套进轭具，就费尽了他们的工夫。得先拿麻袋蒙住新马的头，才近得了身；三个人死死拽住全队，直到埃德·文特里落座、收好缰。阿米蒂奇把提包送上车，同人一一握手，在埃德身边落了座，膝上裹一条袋鼠皮衬里的帆布。
-“撒手吧，奥利。”埃德喊。
-汉子们把蒙马头的麻袋一掀。领班马窜出去、打着横；车身一震；稳重的老辕马向前一跃。鞭下的小驹挣着想往轭上倒，又蹦又踢；可领班马冲了出去；车身一歪，连人带马挂在一路哐啷作响的鞍具上去了。埃德·文特里，缰绳在手上缠了两道，死命拽着，一路吼：
-“我叫你们热乎起来。……你们这帮懒洋洋晃蛋的老长虫——说的就是你们！我叫你们热乎。……晃得跟拉大锯似的。……靠边儿！给我靠边儿！我要上来贴着你们了！靠边儿！”
-班车像风暴海里的船，摇着晃着出了镇。阿米蒂奇只觉它随时会散架，木头撒一路；可在文特里先生的老到手法下，新马很快归了老走马的匀步；野劲一退，到三里时，已是一路轻快。
-“像有心事。”埃德·文特里事后说。
-
-===Original===
-
-“Ordinarily, he’s keen to hear all the yarns you can tell him, but that day he was dead quiet.”
-“ ‘Not much doin’ on the Ridge just now, Mr. Armitage,’ I says.
-“ ‘No, Ed,’ he says.
-“ ‘Hardly worth y’r while comin’ all the way from America to get all you got this trip?’
-“ ‘No,’ he says. But, by God﻿—if I’d known what he got﻿—”
-It was an all-night trip. Ed and Mr. Armitage had left the Ridge at six o’clock and arrived in Budda township about an hour before the morning train left for Sydney. There was just time for Armitage to breakfast at the hotel before he went off in the hotel drag to the station. The train left at half-past six. But Ed Ventry had taken off his hat and scratched his grizzled thatch when he saw a young, baldy-faced gelding in the paddock with the other coach horses that evening.
-“Could’ve swore I left Baldy at the Ridge,” he said to the boy who looked after the stables at the Budda end of his journey.
-“Thought he was there meself,” the lad replied, imitating Ed’s perplexed head-scratching.
-At the Ridge, when he made his next trip, they were able to tell Mr. Ventry how the baldy-face happened to be at Budda when Ed thought he was at Fallen Star, although Ed heard some of the explanation from Potch and Michael a day or two later. Sophie had ridden the baldy-face into Budda the night he drove Mr. Armitage to catch the train for Sydney. No one discovered she had gone until the end of next day. Then Potch went to Michael.
-“Michael,” he said; “she’s gone.”
-During the evening Paul had been heard calling Sophie. He asked Potch whether he had seen her. Potch said he had not. But it was nothing unusual for Sophie to wander off for a day on an excursion with Ella or Mirry Flail, so neither he nor Michael thought much of not having seen her all day, until Paul remarked querulously to Potch that he did not know where Sophie was. Looking into her room Potch saw her bed had not been slept in, although the room was disordered. He went up to the town, to Mrs. Newton and to the Flails’, to ask whether they had seen anything of Sophie. Mirry Flail said she had seen her on one of the coach-stable horses, riding out towards the Three Mile the evening before. Potch knew instinctively that Sophie had gone away from the moment Paul had spoken to him.
-
-===Chinese===
-
-“平日里，你给他讲什么掌故他都巴不得听；那天他闷得死。”
-“‘这阵子里奇没什么动静吧，阿米蒂奇先生？’我说。
-“‘是没什么，埃德。’他说。
-“‘这一趟从美国大老远来，就收这么点，不大值当吧？’
-“‘不值当。’他说。可是老天——我要知道他那趟收了什么——”
-那是一趟通宵的路。埃德同阿米蒂奇先生六点钟离了里奇，约莫在开往悉尼的早班车发车前一个钟头到了布达镇。阿米蒂奇只够在酒店吃顿早饭，就搭酒店的班车去了车站。火车六点半开。可傍晚埃德·文特里看见围场里班车那几匹马中间多了一匹年轻的白脸骟马时，摘下帽子直挠他那头灰白的乱草。
-“我敢赌咒，‘白脸’我明明撂在里奇了。”他对照看布达这头马棚的孩子说。
-“我也当它在那儿呢。”小伙子答，学着他埃德那副挠头的迷惑。
-下一趟回来，里奇的人就把白脸马怎么会到了布达讲给了文特里先生听——虽说其中一段，埃德一两天后已从波奇同迈克尔嘴里听了个大概。送阿米蒂奇先生赶火车的那个夜里，苏菲就是骑着这匹白脸马进的布达。第二天过了一整天，人们才发现她走了。波奇去了迈克尔那儿。
-“迈克尔，”他说；“她走了。”
-傍晚就听保罗喊过苏菲。他问波奇见没见她。波奇说没见。苏菲同埃拉或米丽·弗莱尔搭伙出去晃一天，本是常事；所以一整天没见她，他同迈克尔起初都没多想，直到保罗怨声怨气地对波奇念叨，说不知道苏菲在哪儿。波奇往她屋里一看：床没睡过，屋里却乱着。他上镇去，到牛顿太太家和弗莱尔家问有没有见过苏菲。米丽·弗莱尔说，前天傍晚见她骑着车马行的一匹马，往三里那边去了。保罗一开口，波奇凭本能就知道：苏菲走了。
-
-===Original===
-
-She had lived away from him during the last few months; but watching her with always anxious, devout eyes, he had known more of her than anyone else.
-Lying full stretch on his sofa, Michael was reading when Potch came into the hut. His stricken face communicated the seriousness of his news. Michael had no reason to ask who the “she” Potch spoke of was: there was only one woman for whom Potch would look like that. But Michael’s mind was paralysed by the shock of the thing Potch had said. He could neither stir nor speak.
-“I’m riding into Budda, to find out if she went down by the train,” Potch said. “I think she did, Michael. She’s been talking about going to Sydney﻿ ﻿… a good deal lately.﻿ ﻿… She was asking me about it﻿—day before yesterday﻿ ﻿… but I never thought﻿—I never thought she wanted to go so soon﻿ ﻿… and that she’d go like this. But I think she has gone.﻿ ﻿… And she was afraid to tell us﻿—to let you know.﻿ ﻿… She said you’d made up your mind you didn’t want her to go﻿ ﻿… she’d heard her mother tell you not to let her go, and if ever she was going she wouldn’t tell you.﻿ ﻿…”
-Potch’s explanation, broken and incoherent as it was, gave Michael’s thought and feeling time to reassert themselves.
-He said: “See if Chassy can lend me his pony, and I’ll come with you, Potch.”
-They rode into Budda that night, and inquiry from the stationmaster gave them the information they sought. A girl in a black frock had taken a second-class ticket for Sydney. He did not notice very much what she was like. She had come to the window by herself; she had no luggage; he had seen her later sitting in a corner of a second-class compartment by herself. The boy, a stranger to the district, who had clipped her ticket, said she was crying when he asked for her ticket. He had asked why she was crying. She had said she was going away, and she did not like going away from the back-country. She was going away﻿—to study singing, she said, but would be coming back some day.
-Michael determined to go to Sydney by the morning train to try to find Sophie. He went to Ed Ventry and borrowed five pounds from him.
-“That explains how the baldy-face got here,” Ed said.
-Michael nodded. He could not talk about Sophie. Potch explained why they wanted the money as well as he could.
-
-===Chinese===
-
-这几个月她住得离他远了；可他一直用焦灼而虔诚的眼睛望着她，对她的知解，深过任何人。
-迈克尔正摊开身子躺在沙发上看书，波奇进了屋。他那张遭了殃的脸，把消息的分量直接递了过来。迈克尔不必问波奇口中的“她”是谁：能叫波奇露出这副脸的，天底下只有一个女人。可波奇那句话的震，把迈克尔的脑子震瘫了。他动不了，也说不出。
-“我这就骑去布达，查她是不是坐火车下去了，”波奇说。“我看是，迈克尔。她一直念叨去悉尼……近来念叨得勤。……前天还问过我……可我怎么也没想——没想到她想走得这样急……更没想到她会这样走。可我看她是走了。……她是不敢告诉我们——不敢让您知道。……她说您拿定了主意不放她走……她听见她母亲嘱咐过您，别放她走；她要是走，就不会告诉您。…”
-波奇这一篇磕磕绊绊的话，倒给了迈克尔的思绪同感情回魂的工夫。
-他说：“问问查西肯不肯把他的矮马借我，我同你一起去，波奇。”
-当夜他们骑进布达；站长一问，果然问出了要问的。一个穿黑裙的姑娘买了张去悉尼的二等票。她什么样，他没大留意。她一个人到的窗口；没有行李；后来他见她一个人坐在二等车厢一个角落里。剪票的伙计——外地来的——说，他问她要票时，她在哭。他问她哭什么。她说她要走了，舍不得离开内地。她要走了——去学唱歌，她说，往后有一天会回来。
-迈克尔决定坐早班车去悉尼寻苏菲。他找埃德·文特里借了五镑。
-“白脸马怎么会在这儿，这就对上了。”埃德说。
-迈克尔点头。苏菲的事，他开不了口。借钱的缘故，波奇替他尽可能解释了。
-
-===Original===
-
-“It’s no good trying to bring her back if she doesn’t want to come, Michael,” Potch had said before Michael left for Sydney.
-“No,” Michael agreed.
-“If you could get her fixed up with somebody to stay with,” Potch suggested; “and see she was all right for money﻿ ﻿… it might be the best thing to do. I’ve got a bit of dough put by, Michael.﻿ ﻿… I’ll send that down to you and go over to one of the stations for a while to keep us goin’﻿—if we want more.”
-Michael assented.
-“You might try round and see if you could find Mr. Armitage,” Potch said, just before the train went. “He might have seen something of her.”
-“Yes,” Michael replied, drearily.
-Potch waited until the train left, and started back to Fallen Star in the evening.
-A week later a letter came for Michael. It was in Sophie’s handwriting. Potch was beside himself with anxiety and excitement. He wrote to Michael, care of an opal-buyer they were on good terms with and who might know where Michael was staying. In the bewilderment of his going, Potch had not thought to ask Michael where he would live, or where a letter would find him.
-Michael came back to Fallen Star when he received the letter. He had not seen Sophie. No one he knew or had spoken to had seen anything of her after she left the train. Michael handed the letter to Potch as soon as he got back into the hut.
-Sophie wrote that she had gone away because she wanted to learn to be a singer, and that she would be on her way to America when they received it. She explained that she had made up her mind to go quite suddenly, and she had not wanted Michael to know because she remembered his promise to her mother. She knew he would not let her go away from the Ridge if he could help it. She had sold her necklace, she said, and had got £100 for it, so had plenty of money. Potch and Michael were not to worry about her. She would be all right, and when she had made a name for herself as a singer, she would come home to the Ridge to see them. “Don’t be angry, Michael dear,” the letter ended, “with your lovingest Sophie.”
-Potch looked at Michael; he wondered whether the thought in his own mind had reached Michael’s. But Michael was too dazed and overwhelmed to think at all.
-“There’s one thing, Potch,” he said; “if she’s gone to America, we could write to Mr. Armitage and ask him to keep an eye on her. And,” he added, “if she’s gone to America﻿ ﻿…
-
-===Chinese===
-
-“她要是不肯回来，硬接也不是办法，迈克尔。”迈克尔动身去悉尼前，波奇说过。
-“是。”迈克尔同意。
-“要是能替她安顿个落脚的人家，”波奇建议；“再看住她钱上不短……兴许倒最好。我攒了一小笔，迈克尔。……我把它汇下去，自己上哪个牧场干一阵，贴补着用——要再不够的话。”
-迈克尔应了。
-“你不妨各处问问，看能不能找着阿米蒂奇先生，”开车前，波奇说。“他兴许见过她。”
-“嗯。”迈克尔恹恹地应。
-波奇望着火车开走，当晚动身回落星。
-一是期后，迈克尔来了一封信。是苏菲的笔迹。波奇急得、兴奋得没了魂。他给迈克尔写信，托一位同他们交好的欧珀收购商转——那人兴许知道迈克尔落脚在哪儿。动身那天乱成一团，波奇竟忘了问迈克尔住哪儿、信寄哪儿能到。
-迈克尔收到信就回了落星。他没找见苏菲。他认得的、问过的人，谁也没在她下车后见过她。一进屋，迈克尔就把信递给了波奇。
-苏菲信里写：她走，是想学唱歌；他们收到信时，她已在去美国的路上。她说她拿主意拿得突然；不叫迈克尔知道，是因为记得他对她母亲的承诺。她知道，只要拦得住，他就不会放她离开里奇。项链卖掉了，卖了100镑，钱很宽裕。波奇同迈克尔不要挂心她。她会好好的；等她唱出了名，就回里奇看他们。“别生气，亲爱的迈克尔，”信末说，“你最最爱你的苏菲。”
-波奇看着迈克尔；心里那点念头，不知到了迈克尔那儿没有。可迈克尔已经震懵了、压垮了，什么都想不动。
-“有一件，波奇，”他说，“她若去了美国，咱们可以写信托阿米蒂奇先生照看她。还有，”他补了一句，“她若是去了美国……
-
-===Original===
-
-it’s just likely she may be on the same boat as Mr. Armitage, and he’d look after her.”
-Potch watched his face. The thought in his mind had not occurred to Michael, then, he surmised.
-“He’d see she came to no harm.”
-“Yes,” Potch said.
-But he had seen John Armitage talking to Sophie on the Ridge over near Snowshoes’ hut the afternoon after the dance at Warria. He knew Mr. Armitage had driven Sophie home after the dance, too. Paul had been too drunk to stand, much less drive. Potch had knocked off early in the mine to go across to the Three Mile that afternoon. Then it had surprised Potch to see Sophie sitting and talking to Mr. Armitage as though they were very good friends; but, beyond a vague, jealous alarm, he had not attached any importance to it until he knew Sophie had gone down to Sydney by the same train as Mr. Armitage. She had said she was going to America, too, and he was going there. Potch had lived all his days on the Ridge; he knew nothing of the world outside, and its ways, except what he had learnt from books. But an instinct where Sophie was concerned had warned him of a link between her going away and John Armitage. That meeting of theirs came to have an extraordinary significance in his mind. He had thought out the chances of Sophie’s having gone with Mr. Armitage as far as he could. But Michael had not associated her going with him, it was clear. It had never occurred to him that Mr. Armitage could have anything to do with Sophie’s going away. It had not occurred to the rest of the Ridge folk either.
-Paul was distracted. He made as great an outcry about Sophie’s going as he had about losing his stones. No one had thought he was as fond of her as he appeared to be. He wept and wailed continuously about her having gone away and left him. He went about begging for money in order to be able to go to America after Sophie; but no one would lend to him.
-“You wait till Sophie’s made a name for herself, Paul,” everybody said, “then she’ll send for you.”
-“Yes,” he assented eagerly. “But I don’t want to spend all that time here on the Ridge: I want to see something of life and the world again.”
-Paul got a touch of the sun during the ferment of those weeks, and then, for two or three days, Michael and Potch had their work cut out nursing him through the delirium of sunstroke.
-
-===Chinese===
-
-多半还同阿米蒂奇先生同一条船，他会照应她的。”
-波奇望着他的脸。他心里那点念头，看来迈克尔还没转到。
-“他会护着她不吃亏。”
-“嗯。”波奇说。
-可沃里亚舞会的第二天下午，他见过约翰·阿米蒂奇同苏菲说话——就在雪鞋小屋近旁。他还知道，舞会后是阿米蒂奇先生送苏菲回的家。保罗醉得站都站不住，更别说赶车。那天波奇提早歇了工，要过三里去；撞见苏菲坐着同阿米蒂奇先生说话、像一对顶熟的朋友，当时还吃了一惊；可除了那点说不清的、吃醋的惊，他没多想——直到知道苏菲同阿米蒂奇先生坐的是同一班火车下的悉尼。她说她去美国；他也去美国。波奇生在里奇、长在里奇；外面世界同它的路数，除了书本上读来的，他一概不知。可凡关涉苏菲，他那份本能早警示过他：她的出走同约翰·阿米蒂奇之间有一环。他们那一场相会，在他心里占了越来越重的分量。苏菲是否随阿米蒂奇先生走的，他把种种可能想到了头。可迈克尔没把她同阿米蒂奇连在一处，这是明摆着的。阿米蒂奇先生会同苏菲的出走有牵扯，这样的念头压根没进过他的脑子。里奇其余的人也没转过。
-保罗急疯了。苏菲这一走，他闹得同丢石头那回一样天翻地覆。谁也没想到他竟这样疼她。他哭哭啼啼没个完，念叨她撇下他走了。他四处讨钱，说要追去美国；谁也不借给他。
-“你等着，等苏菲唱出了名，保罗，”人人都这样说，“她会来接你的。”
-“是，”他急切地应。“可我不想把那么些年全耗在这里奇上：我还想再见见世面、见见生活呢。”
-那几周的折腾里，保罗又中了一回暑；有两三天，迈克尔同波奇看护着他，熬他的谵妄，忙得脚不沾地。
-
-===Original===
-
-A week or so later the coach brought unexpected passengers﻿—Jun Johnson and the bright-eyed girl who had gone down on the coach with him﻿—and Jun introduced her to the boys at Newton’s as his bride. He had been down in Sydney on his honeymoon, he said, that was all.
-When Michael went into the bar at Newton’s the same evening, he found Jun there, explaining as much to the boys.
-“I know what you chaps think,” he was saying when Michael entered. “You think I put up the checkmate on old Rum-Enough, Charley played. Well, you’re wrong. I didn’t know no more about it than you did; and the proof is﻿—here I am. If I’d ’a’ done it, d’y’r think I’d have come back? If I’d had any share in the business, d’y’r think I’d be showin’ me face round here for a bit? Not much.﻿ ﻿…”
-Silence hung between him and the men. Jun talked through it, warming to his task with the eloquence of virtue, liking his audience and the stage he had got all to himself, as an outraged and righteously indignant man.
-“I know you chaps﻿—I know how you feel about things; and quite right, too! A man that’d go back on a mate like that﻿—why, he’s not fit to wipe your boots on. He ain’t fit to be called a man; he ain’t fit to be let run with the rest.”
-He continued impressively; “I didn’t know no more about that business than any man-jack of you﻿—no more did Mrs. Jun.﻿ ﻿… Bygones is bygones﻿—that’s my motto. But I tell you﻿—and that’s the strength of it﻿—I didn’t know no more about those stones of Rummy’s than any man here. D’y’ believe me?”
-It was said in good earnest enough, even Watty and George had to admit. It was either the best bit of bluff they had ever listened to, or else Jun, for once in a way, was enjoying the luxury of telling the truth.
-“We’re all good triers here, Jun,” George said, “but we’re not as green as we’re painted.”
-Jun regarded his beer meditatively; then he said:
-“Look here, you chaps, suppose I put it to you straight: I ain’t always been what you might call the clean potato﻿ ﻿… but I ain’t always been married, either. Well, I’m married now﻿—married to the best little girl ever I struck.﻿ ﻿…”
-The idea of Jun taking married life seriously amused two or three of the men. Smiles began to go round, and broadened as he talked. That they did not please Jun was evident.
-“Well, seein’ I’ve taken on family responsibilities,” he went on﻿—“Was you smiling, Watty?”
-“Me?
-
-===Chinese===
-
-一是期后，班车捎来了不速之客——琼·约翰逊，还有那回同他一道坐班车下去的眼睛发亮的姑娘。琼在牛顿家把她介绍给小伙子们：他的新娘。他下悉尼度的蜜月，他说，就这么回事。
-当晚迈克尔进牛顿家的酒吧，正撞见琼在对小伙子们讲这件事。
-“我知道你们这帮家伙怎么想，”迈克尔进门时他正说着。“你们想，查利下的那步杀着，是我支的招。错了。这事我同你们一样不知道；证据就是——我人在这儿。真是我干的，你们当我肯回来？我若沾了这桩事一个指头，你们当我肯在这儿露脸？才怪。…”
-沉默横在他同众人之间。琼隔着沉默往下讲，越讲越起劲，一副委屈蒙冤、义愤填膺的口才，享受着他的听众、这座他独占的舞台。
-“我了解你们这帮伙计——我了解你们对事的看法；看法也对！那种背弃伙计的人——呸，给你们擦鞋都不配。他不配叫人；不配同大伙儿一起走道。”
-他煞有介事地接着讲；“那桩事，你们哪个知道多少，我就知道多少——琼太太也一样，一个字不多。…过去的就过去——这是我的座右铭。可我告诉你们——就这么个情形——‘酒鬼’那批石头的事，我知道的，同在场任何一个不多不少。你们信不信？”
-这话讲得够诚恳，连瓦蒂同乔治都只得认。要么这是他们平生听过的最漂亮的一手虚张声势；要么就是琼这一回破天荒，享受了一回说真话的奢侈。
-“咱们这儿个个都是好样的，琼，”乔治说，“可咱们也没绿到人家画的那个份上。”
-琼若有所思地端着他的啤酒；随后说：
-“这样吧，伙计们，我把话摆明：我从前，不一定算得上你们所说的清白人……可我从前也不总是结了婚的。如今我结了——娶的是我这辈子撞见的最最好的小媳妇。…”
-琼竟把婚姻当起真来，逗乐了两三条汉子。笑意一圈圈传开，越咧越大。这显然不合琼的意。
-“呃，既然我担起了家庭责任，”他接着讲——“你笑什么来着，瓦蒂？”
-“我？
-
-===Original===
-
-Oh, no, Jun,” the offender replied, meekly; “it was only the stummick-ache took me. It does that way sometimes. You mightn’t think so, but I always look as if I was smilin’ when I’ve got the stummick-ache.”
-George Woods, Pony-Fence Inglewood, and some of the others laughed, taking Watty’s explanation for what it was worth. But Jun continued solemnly, playing the reformed blackguard to his own satisfaction.
-“Seein’ I’ve taken on family responsibilities, I want to run straight. I don’t want my kids to think there was anything crook about their dad.”
-If he moved no one else, he contrived to feel deeply moved himself at the prospect of how his unborn children were going to regard him. The men who had always more or less believed in him managed to convince themselves that Jun meant what he said. George and Watty realised he had put up a good case, that he was getting at them in the only way possible.
-Michael moved out of the crowd round the door towards the bar. Peter Newton put his daily ration of beer on the bar.
-“ ’Lo, Michael,” Jun said.
-“ ’Lo, Jun,” Michael said.
-“Well,” Jun concluded, tossing off his beer; “that’s the way it is, boys. Believe me if y’r like, and if y’r don’t like﻿—lump it.
-“But there’s one thing more I’ve got to tell you,” he added; “and if you find what I’ve been saying hard to believe, you’ll find this harder: I don’t believe Charley got those stones of Rummy’s.”
-“What?”
-The query was like the crack of a whiplash. There was a restive, restless movement among the men.
-“I don’t believe Charley got those stones either,” Jun declared. “ ‘Got,’ I said, not ‘took.’ All I know is, he was like a sick fish when he reached Sydney﻿ ﻿… and sold all the opal he had with him. He was lively enough when we started out. I give you that. Maybe he took Rum-Enough’s stones all right; but somebody put it over on him. I thought it might be Emmy﻿—that yeller-haired tart, you remember, went down with us. She was a tart, and no mistake. My little girl, now﻿—she was never﻿ ﻿… like that! But Maud says she doesn’t think so, because Emmy turned Charley out neck and crop when she found he’d got no cash. He got mighty little for the bit of stone he had with him﻿ ﻿… I’ll take my oath. He came round to borrow from me a day or two after we arrived. And he was ragin’ mad about something.﻿ ﻿…
-
-===Chinese===
-
-哦，没笑，琼，”这位冒犯者恭顺地答；“是胃疼上了。它有时就这样。你们别看不出来——我胃疼的时候，模样就总像在笑。”
-乔治·伍兹、马栏·英格尔伍德和另几个人笑了，把瓦蒂的解释按它实值收下。琼却继续板板正正往下讲，把“改邪归正的浪子”演到自我陶醉。
-“既然担起了家庭责任，我就要走正道。我不想叫我的娃们往后觉得，他们老子身上有什么不干净。”
-就算打动不了别人，想到那些还没出世的孩子们将来怎么看他，他自己倒真感动了一场。那些本来多多少少信他的人，也总算说服了自己：琼这回说的是真话。乔治同瓦蒂明白，他这出戏搭得漂亮，是拿准了他们唯一的软处下的嘴。
-迈克尔从门口那堆人里出来，走向吧台。彼得·牛顿把他那份定量的啤酒放上吧台。
-“喂，迈克尔。”琼说。
-“喂，琼。”迈克尔说。
-“呃，”琼把酒一饮而尽，收了场；“就是这么回事，伙计们。爱信不信；不爱信——也给我受着。
-“不过还有一件要告诉你们，”他补上一句，“方才那些你们要是难信，这件更难信：我不信‘酒鬼’那批石头是查利得的。”
-“什么？”
-这一问，像鞭梢一炸。汉子堆里起了一阵骚动。
-“我不信石头是查利得的，”琼宣称。“我说的是‘得’，不是‘拿’。我只知道：他到悉尼时蔫得像条病鱼……把手里的欧珀全卖了。动身那会儿他倒精神。这条我认。‘酒鬼’的石头兴许是他拿了；可有人又黑了他。我原疑是埃米（Emmy）——那个黄毛货，记得吧，同我们一道下去的。她是个货，没跑。我这小媳妇，如今——她可从来……不是那路人！可莫德说不是：埃米见查利兜里没了钱，把他连人带铺盖撵了出去。他手里那一小片石头，卖了个针尖大点的价……我敢起誓。到后一两天，他还来找我借过钱。还为着什么气得暴跳。…
-
-===Original===
-
-If he shook the stones off Rum-Enough, it’s my belief somebody shook them off of him, either in the train or here﻿—or off of Rummy before he got them.﻿ ﻿…”
-Several of the men muttered and grunted their protest. But Jun held to his point, and the talk became more general. Jun asked for news of the fields: what had been done, and who was getting the stuff. Somebody said John Armitage had been up and had bought a few nice stones from the Crosses, Pony-Fence, and Bully Bryant.
-“Armitage?” Jun said. “He’s always a good man﻿—gives a fair price. He bought my stones, that last lot﻿ ﻿… gave me a hundred pounds for the big knobby. But it fair took my breath away to hear young Sophie Rouminof had gone off with him.”
-Michael was standing beside him before the words were well out of his mouth.
-“What did you say?” he demanded.
-“I’m sorry, Michael,” Jun replied, after a quick, scared glance at the faces of the men about him. “But I took it for granted you all knew, of course. We saw them a good bit together down in Sydney, Maud and me, and she said she saw Sophie on the *Zealanida* the day the boat sailed. Maud was down seeing a friend off, and she saw Sophie and Mr. Armitage on board. She said﻿—”
-Michael turned heavily, and swung out of the bar.
-Jun looked after him. In the faces of the men he read what a bomb his news had been among them.
-“I wouldn’t have said that for a lot,” he said, “if I’d ’ve thought Michael didn’t know. But, Lord, I thought he knew﻿ ﻿… I thought you all knew.”
-In the days which followed, as he wandered over the plains in the late afternoon and evening, Michael tried to come to some understanding with himself of what had happened. At first he had been too overcast by the sense of loss to realise more than that Sophie had gone away. But now, beyond her going, he could see the failure of his own effort to control circumstances. He had failed; Sophie had gone; she had left the Ridge.
-“God,” he groaned; “with the best intentions in the world, what an awful mess we make of things!”
-Michael wondered whether it would have been worse for Sophie if she had gone away with Paul when her mother died. At least, Sophie was older now and better able to take care of herself.
-He blamed himself because she had gone away as she had, all the same; the failure of the Ridge to hold her as well as his own failure beat him to the earth.
-
-===Chinese===
-
-要是他从‘酒鬼’手里晃走了石头，依我看，就有人又从他手里晃走了——不是在火车上，就是在这儿——再不就是没等他到手，先从‘酒鬼’身上被人晃走了。…”
-好几条汉子咕哝着、哼着抗议。可琼咬定不放，话头也越扯越开。琼问矿场的新闻：干了什么，谁挖着了东西。有人说约翰·阿米蒂奇上来过，从克罗斯家、马栏同比利·布莱恩特手里买了几块好石头。
-“阿米蒂奇？”琼说。“他向来是个好主顾——给的价公道。我那批石头是他买的，最后那批……那块大结核给了我一百镑。可小苏菲·鲁米诺夫竟随他跑了，这消息真叫我背过气去。”
-话音没落，迈克尔已立到他面前。
-“你说什么？”他逼问。
-“对不住，迈克尔，”琼飞快、心虚地扫了一圈四周的脸，答道。“可我以为你们当然都知道了。在悉尼，莫德同我常见他们俩在一起；她说开船那天，她在‘泽兰尼达号’（*Zealanida*）上看见苏菲了。莫德下船送朋友，看见苏菲同阿米蒂奇先生都在船上。她说——”
-迈克尔沉沉一转身，大步出了酒吧。
-琼望着他的背影。从汉子们的脸上，他读出了自己这条消息在人群里炸了多大的一个雷。
-“早知道迈克尔不知道，给我多少我也不说这一句，”他说。“可老天，我以为他知道……我以为你们全知道。”
-之后那几天，傍晚和夜里在平原上独自游荡时，迈克尔想同自己把发生的事理出个头绪。起初，失落的阴翳罩得太沉，他只明白一件事：苏菲走了。如今，隔着她的走，他又看见了自己控驭局面的努力的溃败。他败了；苏菲走了；她离开了里奇。
-“上帝，”他呻吟；“存着世上最好的心，我们把事情搅成多糟的一团！”
-迈克尔想：母亲死时，她若随保罗走了，会不会倒更糟。至少，苏菲如今大了些，更能照看自己了。
-话虽如此，她就这样说走就走，他还是怪自己；里奇没能留住她，同他自己的失败一起，把他击倒在地。
-
-===Original===
-
-He had hoped Sophie would care for the things her mother had cared for. He had tried to explain them to her. But Sophie, he thought now, had more the restless temperament of her father. He had not understood her young spirit, its craving for music, laughter, admiration, and the life that could give them to her. He had thought the Ridge would be enough for her, as it had been for her mother.
-Michael never thought of Mrs. Rouminof as dead. He thought of her as though she were living some distance from him, that was all. In the evening he looked up at the stars, and there was one in which she seemed to be. Always he felt as if she were looking at him when its mild radiance fell over him. And now he looked to that star as if trying to explain and beg forgiveness.
-His heart was sore because Sophie had left him without a word of affection or any explanation. His fear and anxiety for her gave him no peace. He sweated in agony with them for a long time, crying to her mother, praying her to believe he had not failed in his trust through lack of desire to serve her, but through a fault of understanding. If she had been near enough to talk to, he knew he could have explained that the girl was right: neither of them had any right to interfere with the course of her life. She had to go her own way; to learn joy and sorrow for herself.
-Too late Michael realised that he had done all the harm in the world by seeking to make Sophie go his own and her mother’s way. He had opposed the tide of her youth and enthusiasm, instead of sympathising with it; and by so doing he had made it possible for someone else to sympathise and help her to go her own way. Opposition had forced her life into channels which he was afraid would heap sorrows upon her, whereas identification with her feeling and aspirations might have saved her the hurt and turmoil he had sought to save her.
-Thought of what he had done to prevent Paul taking Sophie away haunted Michael. But, after all, he assured himself, he had not stolen from Paul. Charley had stolen from Paul, and he, Michael, was only holding Paul’s opals until he could give them to Paul when his having them would not do Sophie any harm.﻿ ﻿… His having them now could not injure Sophie.﻿ ﻿… Michael decided to give Paul the opals and explain how he came to have them, when the shock of what Jun had said left him.
-
-===Chinese===
-
-他原盼着苏菲会爱她母亲所爱的东西。他也试着讲给她听过。可如今想来，苏菲身上，父亲那副躁动的性子更多些。他没有懂她那颗少年心——它对音乐、欢笑、倾慕的饥渴，对能给她这些的那种生活的饥渴。他原以为，里奇于她也会够，像于她母亲那样。
-迈克尔从不把鲁米诺夫太太当作死者。他想她，只当她住在离他不远不近的一个地方，如此而已。晚上他仰望星星，其中一颗，她仿佛就在上面。它温润的光落下来时，他总觉得她在望着他。此刻他仰望那颗星，像要解释什么，像要讨一份宽恕。
-他心口发疼：苏菲走时，没留一句亲爱的话，没有半句解释。对她的怕与忧，叫他不得安生。他为这些淌汗熬煎了很久，朝她母亲哭喊，求她相信：他负了所托，不是不想践诺，而是错在识见。她若近得能说话，他知道他讲得清：这姑娘是对的；他们两个都无权拦她自己一生的路。她得走自己的路；自己尝欢喜，自己尝哀伤。
-太迟了，迈克尔才明白：他一心要苏菲走他同她母亲的路，把天下的害都做尽了。他抵了她青春与热望的潮头，而不是顺着它；这样一来，反倒给了另一个人顺着它、帮她走自己路的机会。对抗，把她的生活逼进了那些他生怕会给她堆上哀愁的河槽；而当初若认同她的感情与向往，本可以省下他原想替她省下的那些伤、那些乱。
-自己为拦保罗带走苏菲做过的一切，缠着迈克尔不放。可他到底给自己断了案：他没有偷保罗的东西。偷保罗的是查利；他迈克尔不过是替保罗把欧珀存着，等拿到手不再伤苏菲的那一天再还他。……如今他拿着它们，已伤不到苏菲。……迈克尔打定主意：等琼那句话的震退了，就把欧珀还给保罗，讲明它们的来历。
-
-===Original===
-
-He tried not to think of that, although a consciousness of it was always with him.﻿ ﻿… But Paul was delirious with sunstroke, he remembered; it would be foolish to give him the stones just then.﻿ ﻿… As soon as that touch of the sun had passed, Michael reflected, he would give Paul the opals and explain how he came to have them.﻿ ﻿…
-
-===Chinese===
-
-这件事他竭力不去想，虽说那知觉始终随着他。……可保罗正中着暑、说着胡话呢，他记起来；那当口把石头给他，是糊涂。……等这阵暑气一过，迈克尔想，他就把欧珀还给保罗，讲明它们的来历。…
-
 ### XVII / 十七
 ===Original===
 
@@ -6732,3 +6581,154 @@ He could not speak; old mates closed round to shake hands with him before the me
 欢呼冲上屋顶。迈克尔被情感与感激的风暴摇撼着，垂头立在满堂人前。等心里的风暴平息了些，他抬起头，望向众人，眼睛闪着泪光。
 他说不出话；散会前，老伙伴们围拢来同他握手。每个人都攥住他的手，用力摇着，说：
 "祝好运！祝你好运，迈克尔！"或者只是握住他的手，笑着，带着那份同志与善意的笃定——对迈克尔，它贵过世上一切。
+
+### XIX / 十九
+===Original===
+
+It was one of those clear days of late spring, the sky exquisitely blue, the cuckoos calling, the paper daisies in blossom, their fragrance in the air; they lay across the plains, through the herbage, white to the dim, circling horizon.
+Horses and vehicles were tied up outside the grey palings of the cemetery on the Warria road. All the horses and shabby, or new and brightly-painted carts, sulkies, and buggies of Fallen Star and the Three Mile were there; and buggies from Warria, Langi-Eumina, and the river stations as well. Saddle horses, ranged along one side of the fence, reins over the stakes, whinnied and snapped at each other.
+The crowd of people standing in the tall grass and herbage on the other side of the fence was just breaking up when Sophie and Potch appeared, coming over the plains from the direction of the tank paddock, Sophie riding the chestnut Arthur Henty had left behind her house, and Potch walking beside the horse’s head. Sophie had been gathering Darling pea, and had a great sheaf in one hand. Potch was carrying some, too: he had picked up the flowers Sophie let fall, and had a little bunch of them. She was riding astride and gazing before her, her eyes wide with a vision beyond the distant horizon. The wind, a light breeze breathing now and then, blew her hair out in wisps from her bare head.
+All the men of Warria were in the sombre crowd in the cemetery. Old Henty, red-eyed and broken by the end of his only son, whom he found he had cared for now that he was dead; the stockmen, boundary-riders, servants, fencers, shearers from Darrawingee sheds who, a few weeks before had been on the Warria board, and men from other stations near enough to have heard of Arthur Henty’s death. None of the Henty women were there; but women of the Ridge, who were accustomed to pay last respects as their menfolk did, were with their husbands as usual. They would have thought it unnatural and unkind not to follow Arthur Henty to his resting-place; not to go as friends would to say goodbye to a friend who is making a long journey. And there was more than the ordinary reason for being present at Arthur Henty’s funeral. He was leaving them under a cloud, circumstances which might be interpreted unkindly, and it was necessary to be present to express sympathy with him and sorrow at his going. That was the way they regarded it.
+
+===Chinese===
+
+又是一个暮春的晴日，天空蓝得精致，杜鹃啼着，纸雏菊开着，香在空气里；它们横过平原、穿行在草丛间，一路白到昏茫环合的地平线。
+沃里亚大路墓园灰色的栅栏外，拴满了马匹车辆。落星同三里所有的马、那些旧的或崭新油亮的运货车、单座车、双轮马车都在；沃里亚、朗吉-尤米纳和河边各牧站的马车也来了。鞍马顺栅栏排成一路，缰绳搭在桩上，彼此打着响鼻、互咬。
+苏菲同波奇从蓄水塘围场方向越过平原过来时，栅栏那边立在深草里的人群刚刚散开。苏菲骑着那匹栗毛马——阿瑟·亨蒂留在她家门前的；波奇走在马头旁。苏菲一路采着达令豌豆，一只手里攥了大大一抱。波奇也捧着一点：苏菲掉落的花，他都拾了起来，攒成一小束。她跨骑在马上，望着前方，眼睛睁得大大的，装着地平线之外的一个幻象。风——时时轻换一口的微风——把她裸着头上的发丝一绺一绺吹起来。
+沃里亚的男人全在那片素服的人堆里。老亨蒂，红着眼圈，被独子的下场击垮了——人死了，他才发现自己是疼他的；还有牧工、围栏巡骑、仆役、栅栏匠，几个星期前还在沃里亚牧场董事会上的达罗温吉剪毛工，还有各处离得近、听得着阿瑟·亨蒂死讯的牧站的人。亨蒂家的女眷一个没来；可里奇的女人们——她们向来同自家男人一样去送最后一程——照旧伴着丈夫。她们会觉得：不送阿瑟·亨蒂到安息地，不修朋友远行那样去道个别，既不合情理，也狠心。而来送阿瑟·亨蒂，还有一层超乎寻常的缘由。他是带着阴云走的，情形难免叫人往坏处解读；那就更得到场，把同情给他，把惋惜给他。他们是这么看的。
+
+===Original===
+
+Martha had driven with Sam Nancarrow, as she always did to functions of the sort. No one remembered having seen Martha take a thing so to heart as she did Arthur Henty’s death. She was utterly shaken by it, and could not restrain her tears. They coursed down her cheeks all the time she was in that quiet place on the plains; her great, motherly bosom rose and fell with the tide of her grief. She tried to subdue it, but every now and then the sound of her crying could be heard, and in the end Sam took her, sobbing uncontrollably, back to his buggy.
+People knew she had seen further into the cause of Arthur Henty’s death than they had, and they understood that was why she Was so upset. Besides, Martha had always confessed to a soft corner for Arthur Henty: she had been with his mother when he was born, had nursed him during a hot summer and through several slight illnesses since then. And Arthur had been fond of her too. He had always called her Mother M’Cready as the Ridge folk did. Old Mr. Henty had driven over to see Martha the night before, to hear all she knew of what had happened, and Ridge folk had gathered something of the story from her broken exclamations and the reproaches with which she covered herself.
+She cried out over and over again that she could not have believed Arthur would shoot himself﻿—that he was the sort of man to do such a thing﻿—and blamed herself for not having foreseen what had occurred. She had never seen him like he was that night﻿—so strong, so much a man, so full of life and love for Sophie. He had begged Sophie to go with him as though his life depended on it﻿—and it had.
+If she had been a woman, and Sophie, and had loved him, Martha said, she would have had to go with him. She could never have withstood his pleading.﻿ ﻿… But Sophie had been good to him; she had been gentle﻿—only she wouldn’t go. Neither Sophie nor she believed, of course, he would do as he said﻿—but he had.
+Martha could not forgive herself that she had done nothing to soothe or pacify Arthur; that she had said nothing, given him neither kindly word nor gesture. But she had been so upset, so carried away. She had not known what to do or say. She abused and blackguarded herself; but she had sensed enough of the utter loneliness and darkness of Henty’s mind to realise that most likely she could have done nothing against it.
+
+===Chinese===
+
+玛莎是同萨姆·南卡罗一起赶来的——这类场合，她回回坐他的车。谁也不记得玛莎为哪桩事这样揪过心，像为阿瑟·亨蒂的死这样。她叫这件事彻底震垮了，眼泪收不住。在这片平原上的静地里的整个时辰，泪顺着她的两腮一直淌；那副伟大的、母亲似的胸脯，随她悲伤的潮起落。她竭力忍，可她的哭声还是时时听得见；最后是萨姆把她搀回车上，她已泣不成声。
+人们知道，阿瑟·亨蒂的死因，她看得比谁都深；也知道这就是她伤成这样的缘故。再说，玛莎一向认账，她对阿瑟·亨蒂存着一处软心：他出生时她在他母亲身边；一个酷暑她护理过他，后来几场小病也是。阿瑟也亲她。他一直像里奇人那样，唤她麦克里迪大妈。前一晚，老亨蒂先生赶车来看玛莎，想听她知道的全部；里奇人也从她断断续续的惊呼、和她拿来遮掩自己的那些自责里，拼出了事情的轮廓。
+她一遍遍哭喊：她怎么也不能信阿瑟会开枪打自己——不敢信他是干得出这种事的人；又怪自己没料到这一步。她从没见过他像那晚那样——那样有力，那样是个男人，那样满载着生命和对苏菲的爱。他求苏菲同他走，像拿性命作抵——而那也真是拿性命作的。
+玛莎说，她若是个女人，是苏菲，又爱他，那就只能跟他走。他那样恳求，人抵挡不住。……可苏菲待他不坏；她温柔——只是不肯走。她同苏菲当然都不信他真会说到做到——可他做了。
+玛莎不能饶恕自己：她没有安抚阿瑟，没有宽解他；一句话没说，一个好脸色一个好手势都没给他。可她当时那样乱、那样失控。她不知该做什么、说什么。她骂自己、作践自己；可亨蒂心头那片彻底的孤单与黑暗，她也咂摸够了，知道多半她什么也拦不住。
+
+===Original===
+
+He would have brushed her aside had she attempted to influence him; he would not have heard what, she said. She would have been as helpless as any other human consideration against the blinding, irresistibly engulfing forces of despair which had impelled him to put himself out of pain as he had put many a suffering animal. It was an act of self-defence, as Mother M’Cready saw it, Arthur Henty’s end, and that was all there was to it.
+As Sophie and Potch approached the cemetery, people exclaimed together in wonderment, awe﻿—almost fear.
+James Henty, when he saw them, turned away from the men he was talking to and walked to his buggy; Tom Henderson, his son-in-law, followed him. Although he would have been the last to forgive Sophie if she had done as Arthur wished, even to save his life, old Henty had to have a whipping-post, and he eased his own sense of responsibility for what had blighted his son’s life, by blaming Sophie for it. He assured himself, his family and friends, that she, and she alone, was responsible for Arthur’s death. She had played with Arthur; she had always played with him, old Henty said. She had driven him to distraction with her wiles﻿—and this was the end of it all.
+Sophie rode into the cemetery: she rode to where the broken earth was; but she did not dismount. The horse came to a standstill beside it, and she sat on him, her eyes closed. Potch stood bareheaded and bowed beside her. He put the flowers he had picked up as Sophie let them fall, on the grave. Sophie thrust the long, purple trails she was carrying into the saddlebag where Arthur had put the flowers she gave him that first day their eyes met and drank the love potion of each others’ being.
+People were already on the road, horses and buggies, dark, ant-like trains on the flowering plains, moving slowly in the direction of Warria and of Fallen Star, when Sophie and Potch turned away from the cemetery.
+The shadow of what had happened was heavy over everybody as they drove home. Arthur Henty had been well enough liked, and he had had much more to do with Fallen Star than most of the station people. He had gone about so much with his men they had almost ceased to think of him as not one of themselves. He was less the “Boss” than any man in the back-country. They recognised that, and yet he was the “Boss.”
+
+===Chinese===
+
+她若想劝，他一挥胳膊就把她挥开了；他根本不会听她的。在那阵把人劈头盖脸卷走的绝望之力面前——正是它驱着他把自己从疼痛里放出去，像他放走许多受苦的牲口一样——她同任何人间的牵挂一样无能为力。在麦克里迪大妈看来，阿瑟·亨蒂的结局，是一桩自卫。仅此而已。
+苏菲同波奇走近墓园时，人们齐声惊叹，敬畏——近乎害怕。
+詹姆斯·亨蒂一见他们，撇下正说话的汉子们，朝自己的马车走去；他女婿汤姆·亨德森跟在后面。倘若苏菲真照阿瑟的心愿做了——哪怕为救他一命——头一个不饶她的也是老亨蒂；可他又必得有一根鞭笞柱，便把儿子一生的毁坏归到苏菲头上，好卸下自己那份责任。他叫自己、叫家里人、叫朋友都信：阿瑟的死，怨她，只怨她一个。她耍弄了阿瑟；她一向耍弄他，老亨蒂说。她用手段把他逼疯了——这就是结局。
+苏菲骑进墓园：骑到那片新翻的土边；她没有下马。马在土边立住，她坐在马上，阖着眼。波奇光着头，垂着头，立在她旁边。他把苏菲掉落时拾起的花，放在了坟上。苏菲把她抱着的长长的紫花枝，插进鞍袋——当初他们初见、彼此的眼睛对饮下对方生命里的情药的那一天，阿瑟把她的花插进去的，正是这只鞍袋。
+苏菲同波奇从墓园转身高去时，路上已满是人和车马：一列列黑蚁似的队伍，行在花野上，缓缓分头向沃里亚、向落星去。
+回家的路上，那桩事的阴影压着每个人。阿瑟·亨蒂人缘不坏，同落星人的往来，又远过多数牧场人。他带着他的人四处走动得那样多，人们几乎忘了想他不是自己人。他比内地任何一个男人都少“老板”气。他们认这一条；可他到底是“老板”。
+
+===Original===
+
+He had lived like a half-caste, drifting between two races and belonging to neither. The people he had been born among cold-shouldered him because he had acquired the manners and habits of thought of men he lived and worked with; the men he had lived and worked with distrusted and disliked in him just those tag-ends of refinement, and odd graces which belonged to the crowd he had come to them from.
+The station hands, his workmates﻿—if he had any﻿—had had a slightly contemptuous feeling for him. They liked him﻿—they were always saying they liked him﻿—but it was clear they never had any great opinion of him. As a boy, when he began to work with them, to cover his shyness and nervousness, he had been silent and boorish; and he had never had the courage of his opinions﻿—courage for anything, it was suspected. It had always been hinted that he shirked any jobs where danger was to be expected.
+The stockmen told each other they would miss him, all the same. They would miss that wonderful whistling of his from the camp fires; and they were appalled at what he had done to himself. “The last man,” Charley Este said, “the last man you’d ever ’ve thought would ’ve come to that!” Most of them believed they had misjudged Arthur Henty﻿—that, after, all, he had had courage of a sort. A man must have courage to blow out his light, they said. And they were sorry. Every man in the crowd was heavy with sorrow.
+Ridge people gossiped pitifully, sentimentally, to each other as they drove home. Most of the women believed in the strength and fidelity of the old love between Sophie and Arthur Henty. But straight-dealing and honest themselves, they had no conception of the tricks complex personalities play each other; they did not understand how two people who had really cared for each other could have gone so astray from the natural impulse of their lives.
+They recalled the dance at Warria, and how they had teased Sophie when they thought she was going to marry Arthur Henty, and how happy and pleased she had looked about it. How different both their lives would have been if Sophie and Arthur had been true to that instinct of the mate for the mate, they reflected; and sighed at the futility of the thought. They realised in Arthur Henty’s drinking and rough ways of late, all his unhappiness. They imagined that they knew why he had become the uncouth-looking man he had.
+
+===Chinese===
+
+他活得像个半血种，漂在两个人种之间，哪边也不属。生他养他的那群人冷落他，因为他沾了同他一起干活、一起过活的人的做派和心思；而同他一起干活、一起过活的人，又恰恰看不惯、不喜欢他从那边带来的那几缕斯文、那几样零碎的雅致。
+牧场上的人手，他的工友——若算得上有——对他存着一点轻蔑。他们喜欢他——嘴上总说喜欢他——可明摆着从没大看得起他。少年时他刚同他们一起干活，为遮羞怯和慌张，他不吭声、粗声粗气；后来也始终没有坚持己见的胆气——什么胆气都存疑。一直有人影影绰绰点他：凡有危险的活计，他躲。
+牧工们彼此说，还是会想他的。会想营火边那手神乎其技的口哨；也都为他对自己干下的事骇然。“怎么也想不到，”查利·埃斯特说，“打死也想不到，他那种人会走到这一步！”多数人都信，他们从前看错了阿瑟·亨蒂——他到底有一种胆气，虽是别一种。一个人要吹灭自己的灯，总得有胆气，他们说。他们都难过。人群里个个沉甸甸地悲着。
+里奇人赶着车回家，一路怜惜地、伤感地彼此嚼念。多数女人相信苏菲同阿瑟·亨蒂之间旧情的深与真。可她们自己为人直道、实心，想象不出复杂的性情彼此玩的把戏；想不通两个真心相待的人，怎么会把各自生命的正路走失到这个地步。
+她们回想起沃里亚那场舞会，想起她们当年打趣苏菲、当她要嫁阿瑟·亨蒂时她那副欢喜得意的模样。她们叹：苏菲同阿瑟当初若守住了伙计配伙计的那份天性，两个人的命会是多么两样；又叹这念头的白费。她们从阿瑟·亨蒂近来的酗酒和粗野里，认出了他全部的不幸。她们自当知道，他怎么变成了这副粗野模样。
+
+===Original===
+
+They remembered him a slight, shy youth, with sun-bright, freckled eyes; then a man, lithe, graceful, and good to look at, with his face a clear, fine bronze, his hair taking a glint of copper in the sun. When he danced with them at the Ridge balls, that occasionally flashing, delightful way of his had made them realise why Sophie was in love with him. They remembered how he had looked at Sophie; how his eyes had followed her. They had heard of the Warria dance, and knew Arthur Henty had not behaved well to Sophie at it. They had been angry at the time. Then Sophie had gone away﻿ ﻿… and a little later he had married.
+His marriage had not been a success. Mrs. Arthur Henty had spent most of her time in Sydney; she was rarely seen on the Ridge now. So women of the Ridge, who had known Arthur Henty, went over all they knew of him until that night at the race ball when he and Sophie had met again. And then his end in the tank paddock brought them back to exclamations of dismay and grief at the mystery of it all.
+As she left the cemetery, Sophie began to sing, listlessly, dreamily at first. No one had heard her sing since her return to the Ridge. But her voice flew out over the plains, through the wide, clear air now, with the pure melody it had when she was a girl:
+
+> “Caro nome che il mio cor festi primo palpitar,
+
+Le delizie dell’ amor mi dei sempre rammentar!
+
+Col pensier il mio desir a te sempre volerà,
+
+E fin l’ultimo sospir, caro nome, tuo sarà!”
+
+Ella Bryant, driving home beside Bully, knew Sophie was singing as she had sung to Arthur Henty years before, when they were coming home from the tank paddock together. She wondered why Sophie was riding the horse Arthur had brought for her; why she had ridden him to the funeral; and why she was singing that song.
+Sophie sang on:
+
+> “Col pensier il mio desir a te sempre volerà,
+
+E fin l’ultimo sospir, caro nome, tuo sarà!”
+
+===Chinese===
+
+她们记得他先前是个瘦怯的少年，一双太阳晒亮的、雀斑点的眼睛；后来是个男人，轻捷、优雅、耐看，脸是一层干净的细铜色，头发在太阳里泛一线紫铜光。里奇舞会上他同她们跳舞时，他那偶尔一闪的、叫人欢喜的做派，曾叫她们明白苏菲为什么爱他。她们记得他望苏菲的样子；他的眼睛怎样一路跟着她。沃里亚舞会的事她们听说了，知道阿瑟·亨蒂在那场舞会上待苏菲不好。她们当时也恼。后来苏菲走了……不多久，他结了婚。
+他那桩婚事不成。阿瑟·亨蒂太太大半时候待在悉尼；里奇上如今难得见她。于是认识过阿瑟·亨蒂的里奇女人，把她们知道的他，从头捋到赛马舞会那一夜——他同苏菲重逢的那一夜。随后，他在蓄水塘围场的结局，又把她们抛回惊愕与哀恸里，为这一切的谜。
+离开墓园，苏菲唱起歌来，起初懒懒的、梦似的。回里奇以来，没人听她唱过。可此刻她的嗓音飞过平原，穿过宽阔清朗的空气，带着她少女时代那副纯净的旋律：
+
+> “Caro nome che il mio cor festi primo palpitar，
+
+Le delizie dell' amor mi dei sempre rammentar！
+
+Col pensier il mio desir a te sempre volerà，
+
+E fin l'ultimo sospir， caro nome， tuo sarà！”
+
+挨着布利赶车回家的埃拉·布莱恩特知道：苏菲这样唱，正像多年前她唱给阿瑟·亨蒂那样——那时他们也是从蓄水塘围场一道回家。她纳罕，苏菲为什么骑着阿瑟给她带来的马；为什么骑着它来赴葬礼；又为什么唱这一支歌。
+苏菲接着唱：
+
+> “Col pensier il mio desir a te sempre volerà，
+
+E fin l'ultimo sospir， caro nome， tuo sarà！”
+
+===Original===
+
+Looking back, people saw Potch walking beside her as Joseph walked beside Mary when they went down to Nazareth.
+“It’s hard on Potch,” somebody said.
+“Yes,” it was agreed; “it’s hard on Potch.”
+The buggies, carts, sulkies, and horsemen moving in opposite directions on the long, curving road over the plains grew dim in the distance.
+The notes of Sophie’s singing, with its undying tenderness triumphing over life and death, flowed fainter and fainter.
+When she and Potch came to the town again, the light was fading. Through the green, limpid veil of the sky, stars were glittering; huts of the township were darkening under the gathering shadow of night. A breath of sandalwood burning on kitchen hearths came to Sophie and Potch like a greeting. The notes of a goat-bell clanking dully sounded from beyond the dumps. There were lights in a few of the huts; a warm, friendly murmur of voices went up from them. For weeks troubled and disturbed thinking, arguments, and conflicting ideas, had created a depressed and unrestful atmosphere in every home in Fallen Star. But tonight it was different. The temptations, allurements and debris of Armitage’s scheme had been swept from the minds﻿—even of those who had been ready to accept it. Hope and pride in the purpose of the Ridge had been restored by Michael’s vindication and by reaffirmation of the principle he and all staunch men of the Ridge stood for as the mainstay of their life in common. Thought of Arthur Henty’s death, which had oppressed people during the day, seemed to have been put aside now that they had seen him laid to rest, and had returned to their homes again.
+Voices were heard exclaiming with the light cadence and rhythm of joy. The crisis which had come near to shattering the Ridge scheme of things, and all that it stood for, had ended by drawing dissenting factions of the community into closer sympathy and more intimate relationship. In everybody’s mind were the hope and enthusiasm of a new endeavour. As they went through the town again, neither Sophie nor Potch were conscious of them for the sorrow which had soaked into their lives. But these things were in the air they breathed, and sooner or later would claim them from all personal suffering; faith and loving service fill all their future﻿—the long twilight of their days.
+
+===Chinese===
+
+回头望去，人们看见波奇走在她身旁，像约瑟陪着马利亚下拿撒勒去。
+“波奇苦了。”有人说。
+“是，”众人应；“波奇苦了。”
+大路上，马车、货车、单座车和骑手相背着去，在平原长长的弯路上，渐渐淡进远处。
+苏菲的歌声，那副不肯死心的温柔，胜过了生与死——流得越来越细，越来越细。
+她同波奇再进镇时，天光淡了。隔着天空那层清透的绿纱，星星闪起来；镇上的小屋，在聚拢的夜影里暗下去。一缕厨房炉膛里燃着的檀香木的呼吸，迎面拂来，像一声问候。废石堆那边，闷闷传来一声羊铃的铛。几间小屋亮着灯；一浪温存的、朋友似的人语从屋里升起来。好几个星期，烦乱的思虑、争执、相左的意见，把落星家家户户的空气压得沉滞不安。今晚不一样了。阿米蒂奇方案的那些诱惑、诱饵和渣滓，都从人心上扫了出去——连那些本准备点头的人也扫净了。迈克尔的昭雪，加上他同里奇所有忠实汉子共同持守的那条共同生活的主心骨，重新得到申明，里奇宗旨里的希望与骄傲回来了。白天压着人们的阿瑟·亨蒂之死，如今看着他入了土、人回了家，仿佛也可以放下了。
+听得见一声声惊叹，带着轻快的、欢喜的节奏。那场险些击碎里奇秩序及其所代表的一切的危机，到头来反倒把共同体里相左的各派，拉得更亲、更近。人人心里，都有一股新事业的希望与热劲。苏菲同波奇再穿过镇子时，这两个都不觉得它们——浸进他们生命里的悲恸太满了。可这些就在他们呼吸的空气里，早晚会把他们从一切个人的伤痛里认领回去；信仰与爱的效劳，将盛满他们此后全部的日子——他们日子的漫长黄昏。
+
+## Endnotes / 尾注
+===Original===
+
+1. Dear name forever nursed in my memory thou shalt be,
+
+For my heart first stirred to the delight of love for thee!
+
+My thoughts and my desire will always be, dear name, toward thee,
+
+And my last breath will be for thee, dear name.
+
+↩︎
+
+===Chinese===
+
+1. 亲爱的名字，你将永远珍藏在我的记忆里，
+
+因为我的心最初为你萌动爱的欢愉！
+
+我的思念与渴望，将永远朝向你，亲爱的名字，
+而我最后的呼吸，也将为你，亲爱的名字。
+
+↩︎

@@ -1,3 +1,861 @@
+===Original===
+To 
+
+ Rosamund Philippa Philips 
+
+ with 
+
+ 
+
+ E. Nesbit’s love
+
+===Chinese===
+致
+
+罗莎蒙德·菲莉帕·菲利普斯（Rosamund Philippa Philips）
+
+并致以
+
+ 
+
+E. 内斯比特（E. Nesbit）的爱
+
+## I Tinkler and the Moonflower / 第一章 叮铃与月光花
+
+===Original===
+Dickie lived at New Cross. At least the address was New Cross, but really the house where he lived was one of a row of horrid little houses built on the slope where once green fields ran down the hill to the river, and the old houses of the Deptford merchants stood stately in their pleasant gardens and fruitful orchards. All those good fields and happy gardens are built over now. It is as though some wicked giant had taken a big brush full of yellow ochre paint, and another full of mud color, and had painted out the green in streaks of dull yellow and filthy brown; and the brown is the roads and the yellow is the houses. Miles and miles and miles of them, and not a green thing to be seen except the cabbages in the greengrocers’ shops, and here and there some poor trails of creeping-jenny drooping from a dirty windowsill. There is a little yard at the back of each house; this is called “the garden,” and some of these show green﻿—but they only show it to the houses’ back windows. You cannot see it from the street. These gardens are green, because green is the color that most pleases and soothes men’s eyes; and however you may shut people up between bars of yellow and mud color, and however hard you may make them work, and however little wage you may pay them for working, there will always be found among those people some men who are willing to work a little longer, and for no wages at all, so that they may have green things growing near them.
+
+But there were no green things growing in the garden at the back of the house where Dickie lived with his aunt. There were stones and bones, and bits of brick, and dirty old dishcloths matted together with grease and mud, worn-out broom-heads and broken shovels, a bottomless pail, and the mouldy remains of a hutch where once rabbits had lived. But that was a very long time ago, and Dickie had never seen the rabbits. A boy had brought a brown rabbit to school once, buttoned up inside his jacket, and he had let Dickie hold it in his hands for several minutes before the teacher detected its presence and shut it up in a locker till school should be over. So Dickie knew what rabbits were like. And he was fond of the hutch for the sake of what had once lived there.
+
+And when his aunt sold the poor remains of the hutch to a man with a barrow who was ready to buy anything, and who took also the pails and the shovels, giving threepence for the lot, Dickie was almost as unhappy as though the hutch had really held a furry friend. And he hated the man who took the hutch away, all the more because there were empty rabbit-skins hanging sadly from the back of the barrow.
+
+===Chinese===
+迪基（Dickie）住在纽克罗斯（New Cross）。地址起码是纽克罗斯，可他真正住的那所房子，是一排恶心的小房子中的一座，盖在一面山坡上——想当年，青青的田野顺着山坡一路铺到河边，德普特福德（Deptford）商人们的老宅，端端正正立在宜人的花园和结满果子的果园里。那些好田野、好花园，如今统统盖了房子。就像某个坏心眼儿的巨人，拿一把蘸满赭黄颜料的大刷子，再拿另一把蘸满泥浆色的大刷子，把绿色一道道涂掉，涂成暗黄和脏褐；褐色是马路，黄色是房子。一英里又一英里，又一英里，满眼见不到一件绿东西，只有菜贩子铺子里的卷心菜，还有这儿那儿从脏窗台上垂下来的几绺可怜巴巴的过路黄。每所房子后头都有个小院子；人家管它叫「花园」，有些「花园」里确实见得着绿色——可只给房子的后窗看，从街上是瞧不见的。这些园子之所以绿，是因为绿色最能悦人眼、安人心；不论你把人们怎样关在黄色和泥浆色的栅栏中间，不论你叫他们做工做得多苦，也不论你付给他们的工钱多薄，那些人里头总找得出几个，肯再多干一会儿活，而且一个子儿工钱也不要，只为身边能有绿色的东西长着。
+
+可是迪基同他婶婶住的那所房子，后院里并没有什么绿东西生长。院里有石头有骨头，有碎砖，有叫油泥烂泥粘成一团的脏抹布，有磨秃了的笤帚头和断了柄的铁锹，有一只没底的木桶，还有一只兔笼的霉烂残余——从前有过兔子住在那儿。可那已经是很久很久以前的事，迪基从来没见过那些兔子。有一回，一个男孩把一只棕色兔子揣在夹克里、扣上扣子带到学校来，让迪基捧在手心里捧了好几分钟，才叫老师发觉，把兔子锁进柜子，直到放了学。所以迪基知道兔子长什么样。他疼爱那只兔笼，是为了那曾在笼里住过的东西。
+
+后来婶婶把兔笼那点可怜的残余，卖给了一个推小车收破烂的——那人来者不拒，什么都肯收，把木桶铁锹也一齐收走，统共给了三便士。迪基难过极了，仿佛笼里真住过一位毛茸茸的朋友。他恨那个把兔笼拉走的人，尤其因为小车后头，凄凄惨惨地挂着几张空兔皮。
+
+===Original===
+It is really with the going of that rabbit-hutch that this story begins. Because it was then that Dickie, having called his aunt a Beast, and hit at her with his little dirty fist, was well slapped and put out into the bereaved yard to “come to himself,” as his aunt said. He threw himself down on the ground and cried and wriggled with misery and pain, and wished﻿—ah, many things.
+
+“Wot’s the bloomin’ row now?” the Man Next Door suddenly asked; “been hittin’ of you?”
+
+“They’ve took away the ’utch,” said Dickie.
+
+“Well, there warn’t nothin’ in it.”
+
+“I diden want it took away,” wailed Dickie.
+
+“Leaves more room,” said the Man Next Door, leaning on his spade. It was Saturday afternoon and the next-door garden was one of the green ones. There were small grubby daffodils in it, and dirty-faced little primroses, and an arbor beside the water-butt, bare at this time of the year, but still a real arbor. And an elder-tree that in the hot weather had flat, white flowers on it big as tea-plates. And a lilac-tree with brown buds on it. Beautiful. “Say, matey, just you chuck it! Chuck it, I say! How in thunder can I get on with my digging with you ’owlin’ yer ’ead off?” inquired the Man Next Door. “You get up and peg along in an’ arst your aunt if she’d be agreeable for me to do up her garden a bit. I could do it odd times. You’d like that.”
+
+===Chinese===
+说真的，这个故事，就是从那只兔笼的离去开始的。因为就在那时候，迪基骂了婶婶一声「畜生」，还挥起他那只脏兮兮的小拳头打她，于是挨了结结实实的耳光，被撵到那伤心的院子里去「醒一醒神儿」——这是婶婶的话。他扑通躺在地上，又哭又扭，满心的痛苦委屈，盼着——啊，盼着好多好多东西。
+
+「又闹哪门子鬼呀？」隔壁的男人冷不丁问；「挨打啦？」
+
+「他们把兔笼拉走啦，」迪基说。
+
+「哼，那笼里本来也什么都没有。」
+
+「我就不愿意叫它拉走，」迪基哭道。
+
+「空出来倒宽敞，」隔壁的男人拄着铁锹说。那是星期六下午，隔壁的园子恰好是绿的那种。园里立着几株灰头土脸的小水仙，几朵脏脸蛋儿的小报春花，雨水桶旁边有一座凉亭——眼下光秃秃的，可到底是一座真凉亭。还有一棵接骨木，热天里开一嘟噜一嘟噜扁扁的白花，大得像茶碟。还有一棵丁香，缀着棕色的芽苞。真美。「我说，伙计，你给我打住！打住，听见没有！你嚎成这样，我这地还怎么挖哇？」隔壁的男人问。「你起来，撒开腿进屋去，问问你婶婶，肯不肯让我把她那园子拾掇拾掇。我抽空儿就能弄。你乐意吧。」
+
+===Original===
+“Not ’arf!” said Dickie, getting up.
+
+“Come to yourself, eh?” sneered the aunt. “You mind, and let it be the last time you come your games with me, my beauty. You and your tantrums!”
+
+Dickie said what it was necessary to say, and got back to the “garden.”
+
+“She says she ain’t got no time to waste, an’ if you ’ave she don’t care what you does with it.”
+
+===Chinese===
+「那还用说！」迪基说着爬起来。
+
+「醒过神儿来了，呃？」婶婶讥笑道。「你给我记着，往后再敢跟我耍这套把戏，就是末一回，我的小美人儿。瞧你那撒泼劲儿！」
+
+迪基把该说的话说了，回到那「花园」里。
+
+「她说她没工夫瞎耽误；她要是你有那工夫，你拿它干什么她也不管。」
+
+===Original===
+“There’s a dirty mug you’ve got on you,” said the Man Next Door, leaning over to give Dickie’s face a rub with a handkerchief hardly cleaner. “Now I’ll come over and make a start.” He threw his leg over the fence. “You just peg about an’ be busy pickin’ up all them fancy articles, and nex’ time your aunt goes to Buckingham Palace for the day we’ll have a bonfire.”
+
+“Fifth o’ November?” said Dickie, sitting down and beginning to draw to himself the rubbish that covered the ground.
+
+“Fifth of anything you like, so long as *she* ain’t about,” said he, driving in the spade. “ ’Ard as any old doorstep it is. Never mind, we’ll turn it over, and we’ll get some little seedses and some little plantses and we shan’t know ourselves.”
+
+“I got a ’apenny,” said Dickie.
+
+“Well, I’ll put one to it, and you leg ’long and buy seedses. That’s wot you do.”
+
+===Chinese===
+「瞧你那脏脸，活像个小泥碗，」隔壁的男人说着探过身来，拿一块手帕——那手帕也不见得干净多少——给迪基抹了把脸。「这就过来，先开个头。」他一抬腿跨过栅栏。「你就在这儿转悠，忙着把那些好宝贝拾掇到一块儿；下回你婶婶上白金汉宫玩一天去，咱们就生一堆大火。」
+
+「十一月五号？」迪基说着坐下来，开始把满地的破烂往自己跟前扒拉。
+
+「随便几号都行，只要*她*不在跟前，」那人说着一锹下去。「硬得跟哪家旧门口的石阶一样。不要紧，咱们把它翻个身，弄点儿小种子、小秧苗来种上，咱们就认不出这地方了。」
+
+「我有一个半便士，」迪基说。
+
+「好，我再添一个，你撒腿去买种子去。就这么办。」
+
+===Original===
+Dickie went. He went slowly, because he was lame. And he was lame because his “aunt” had dropped him when he was a baby. She was not a nice woman, and I am glad to say that she goes out of this story almost at once. But she did keep Dickie when his father died, and she might have sent him to the workhouse. For she was not really his aunt, but just the woman of the house where his father had lodged. It was good of her to keep Dickie, even if she wasn’t very kind to him. And as that is all the good I can find to say about her, I will say no more. With his little crutch, made out of a worn-out broom cut down to his little height, he could manage quite well in spite of his lameness.
+
+He found the corn-chandler’s﻿—a really charming shop that smelled like stables and had deep dusty bins where he would have liked to play. Above the bins were delightful little square-fronted drawers, labelled Rape, Hemp, Canary, Millet, Mustard, and so on; and above the drawers pictures of the kind of animals that were fed on the kind of things that the shop sold. Fat, oblong cows that had eaten Burley’s Cattle Food, stout pillows of wool that Ovis’s Sheep Spice had fed, and, brightest and best of all, an incredibly smooth-plumaged parrot, rainbow-colored, cocking a black eye bright with the intoxicating qualities of Perrokett’s Artistic Bird Seed.
+
+“Gimme,” said Dickie, leaning against the counter and pointing a grimy thumb at the wonder﻿—“gimme a penn’orth o’ that there!”
+
+“Got the penny?” the shopman asked carefully.
+
+Dickie displayed it, parted with it, and came home nursing a paper bag full of rustling promises.
+
+===Chinese===
+迪基去了。他走得慢，因为他瘸。他之所以瘸，是因为他还是个婴儿的时候，「婶婶」把他摔了。她不是个好人；我很高兴地说，她差不多马上就要从这个故事里退场了。可是迪基的爸爸死后，到底是她收留了迪基，要不然她本可以把他送进济贫院。因为她其实并不是他的婶婶，不过是他爸爸寄住那所房子里的女人。她肯收留迪基，这是她的好处，哪怕她待他并不怎么好。既然我能替她找出好处来的就只有这一条，我就再多说的没有了。拄着他那根小拐杖——一根磨秃了的旧笤帚柄，锯短到跟他小小的个头一般高——他虽然瘸，倒也对付得相当利索。
+
+他找到了那家谷物饲料铺——真是家招人喜欢的铺子，一股马厩味儿，深深的木柜子里积着灰，他真想钻进去玩耍。柜子上头是一排惹人喜爱的小抽屉，方方的脸儿，标着：油菜籽、大麻籽、金丝雀草籽、黍子、芥子，等等；抽屉再上头，画着些牲口，正是吃这铺子里所卖的东西长大的那种牲口：肥墩墩、长条条的牛，那是吃了「伯利牌牛饲料」的；一团团厚墩墩、枕头似的羊毛，那是「奥维斯牌绵羊香料」喂出来的；而最鲜亮、最好的一张，是一只羽毛光滑得叫人不肯相信的鹦鹉，虹彩流溢，歪着一只亮闪闪的黑眼睛——那眼神的得意劲儿，分明是叫「佩罗凯特牌艺术鸟食」（Perrokett’s Artistic Bird Seed）的美妙功效灌醉的。
+
+「给我来，」迪基倚着柜台，一只脏拇指直直指向那宝贝——「给我来一便士的那个！」
+
+「带着一便士呢？」店伙计小心地问。
+
+迪基把便士亮出来，交出去，回到家时怀里搂着一个纸袋，满袋窸窸窣窣的指望。
+
+===Original===
+“Why,” said the Man Next Door, “that ain’t seeds. It’s parrot food, that is.”
+
+“It said the Ar-something Bird Seed,” said Dickie, downcast; “I thought it ’ud come into flowers like birds-same colors as wot the poll parrot was, dontcherknow?”
+
+“And so it will like as not,” said the Man Next Door comfortably. “I’ll set it along this end soon’s I’ve got it turned over. I lay it’ll come up something pretty.”
+
+So the seed was sown. And the Man Next Door promised two more pennies later for *real* seed. Also he transplanted two of the primroses whose faces wanted washing.
+
+It was a grand day for Dickie. He told the whole story of it that night when he went to bed to his only confidant, from whom he hid nothing. The confidant made no reply, but Dickie was sure this was not because the confidant didn’t care about the story. The confidant was a blackened stick about five inches long, with little blackened bells to it like the bells on dogs’ collars. Also a rather crooked bit of something whitish and very hard, good to suck, or to stroke with your fingers, or to dig holes in the soap with. Dickie had no idea what it was. His father had given it to him in the hospital where Dickie was taken to say goodbye to him. Goodbye had to be said because of father having fallen off the scaffolding where he was at work and not getting better. “You stick to that,” father had said, looking dreadfully clean in the strange bed among all those other clean beds; “it’s yourn, your very own. My dad give it to me, and it belonged to his dad. Don’t you let anyone take it away. Some old lady told the old man it ’ud bring us luck. So long, old chap.”
+
+===Chinese===
+「咦，」隔壁的男人说，「这可不是种子。这是鹦鹉食，这是。」
+
+「上头写的是『阿——什么——鸟食』来着，」迪基耷拉着脑袋说；「我当它开起花来，准跟鸟儿似的——跟那只大鹦鹉一个颜色，您知道不？」
+
+「八成还真是这样，」隔壁的男人舒舒服服地说。「等我把这头翻好了，我马上把它种在这头儿。我保它长出个好看的东西来。」
+
+种子就这样下了地。隔壁的男人还许下，往后买*正经*种子，再添两个便士。他还移栽了两棵报春花——那两张小脸，正该洗一洗了。
+
+对迪基来说，这是了不起的一天。当天夜里上床，他把这一整天的故事，从头到尾讲给他唯一的知己听，什么事也不瞒着这位知己。知己没有答话，可迪基深信，这并不是因为知己不爱听这故事。这位知己是一根熏黑的小棍儿，约莫五英寸长，上头拴着些熏黑的小铃铛，跟狗项圈上的铃铛一个样。另外还有一段弯弯扭扭的白东西，又白又硬，可以含在嘴里吮，可以用手指头摩挲，还可以拿它在肥皂上钻窟窿。迪基全然不知道它是什么。那是他爸爸给他的，在迪基被带去同爸爸告别的那家医院里。告别是非说不可的了，因为爸爸从干活的脚手架上摔下来，再也不见好。「你把它攥住喽，」爸爸说，躺在那张陌生的床上，周围是别的那些干净的床，他显得干净得吓人；「它是你的，实实在在是你自个儿的。我爸爸给我，又是他爸爸传给他的。谁也别想从你手里拿走。有位老太太跟老头子说过，它能给咱们带来好运。再会吧，老伙计。」
+
+===Original===
+Dickie remembered every word of that speech, and he kept the treasure. There had been another thing with it, tied on with string. But Aunt Maud had found that, and taken it away “to take care of,” and he had never seen it again. It was brassy, with a white stone and some sort of pattern on it. He had the treasure, and he had not the least idea what it was, with its bells that jangled such pretty music, and its white spike so hard and smooth. He did not know﻿—but I know. It was a rattle-a baby’s old-fashioned rattle﻿—or, if you would rather call it that, a “coral and bells.”
+
+“And we shall ’ave the fairest flowers of hill and dale,” said Dickie, whispering comfortably in his dirty sheets, “and greensward. Oh! Tinkler dear, ’twill indeed be a fair scene. The gayest colors of the rainbow amid the Ague Able green of fresh leaves. I do love the Man Next Door. He has indeed a ’art of gold.”
+
+That was how Dickie talked to his friend Tinkler. You know how he talked to his aunt and the Man Next Door. I wonder whether you know that most children can speak at least two languages, even if they have never had a foreign nurse or been to foreign climes﻿—or whether you think that you are the only child who can do this.
+
+Believe me, you are not. Parents and guardians would be surprised to learn that dear little Charlie has a language quite different from the one he uses to them﻿—a language in which he talks to the cook and the housemaid. And yet another language﻿—spoken with the real accent too﻿—in which he converses with the boot-boy and the grooms.
+
+Dickie, however, had learned his second language from books. The teacher at his school had given him six﻿—*Children of the New Forest*, *Quentin Durward*, *Hereward the Wake*, and three others﻿—all paper-backed. They made a new world for Dickie. And since the people in books talked in this nice, if odd, way, he saw no reason why he should not﻿—to a friend whom he could trust.
+
+===Chinese===
+那段话，迪基一个字一个字全记得，宝贝他也一直留着。原本还有一样东西，用细绳跟它拴在一起。可莫德婶婶发现了，拿走「替他保管」去了，从此再没见过。那东西是黄铜色的，镶一块白石头，上头有些花纹。他留着这件宝贝，却压根儿不知道它是什么，只知道它的小铃铛摇起来是那样好听的音乐，那根白色的小尖锥又硬又滑。他不知道——可我知道。那是一只摇铃（rattle）——旧式的婴儿摇铃——或者说，你爱怎么叫就怎么叫，一副「珊瑚铃铛」。
+
+「咱们还要有山间谷地顶美的花儿呢，」迪基躺在脏床单里，舒舒服服地悄声说，「还有绿茵茵的草地。哦！亲爱的叮铃（Tinkler），那真要成一片美景了。彩虹顶鲜亮的颜色，开在嫩叶那种『阿格留布尔』——也就是宜人——的绿色里。我真喜欢隔壁的男人。他真真有一颗金子心。」
+
+迪基就是这样跟他的朋友叮铃说话的。他对婶婶和隔壁的男人怎么说话，你是知道的。可是大多数孩子至少会讲两种语言——哪怕他们从来没请过外国保姆，也没出过洋远门——这一点，你不知道吧？还是说，你以为天底下只有你一个孩子会这个？
+
+相信我，你不是。要是爸爸妈妈们、监护人老爷们知道，他们亲爱的小查理还另有一套语言，跟对他们讲的那套大不相同——那是用来对厨娘和女佣说话的——准会大吃一惊。可他还有第三套语言，也是一口地道腔调，专门用来跟擦靴子的小厮和马夫们交谈。
+
+不过，迪基的第二种语言是从书上学来的。学校里的老师送过他六本——*《新森林的孩子们》*、*《昆丁·达沃德》*、*《觉醒者赫里沃德》*，还有三本——全是纸皮封面的。它们给迪基开辟了一个新世界。既然书里的人物都这么说话——好听得紧，虽然怪里怪气——他觉得，他对一位信得过的朋友，也不妨这么说话。
+
+===Original===
+I hope you’re not getting bored with all this.
+
+You see, I must tell you a little about the kind of boy Dickie was and the kind of way he lived, or you won’t understand his adventures. And he had adventures﻿—no end of adventures﻿—as you will see presently.
+
+Dickie woke, gay as the spring sun that was trying to look in at him through his grimy windows.
+
+“Perhaps he’ll do some more to the garden today!” he said, and got up very quickly.
+
+He got up in the dirty, comfortless room and dressed himself. But in the evening he was undressed by kind, clean hands, and washed in a big bath half-full of hot, silvery water, with soap that smelled like the timber-yard at the end of the street. Because, going along to school, with his silly little head full of Artistic Bird Seeds and flowers rainbow-colored, he had let his crutch slip on a banana-skin and had tumbled down, and a butcher’s cart had gone over his poor lame foot. So they took the hurt foot to the hospital, and of course he had to go with it, and the hospital was much more like the heaven he read of in his books than anything he had ever come across before.
+
+===Chinese===
+我希望你们没让这些絮叨讲烦了。
+
+要知道，我必须先讲一讲迪基是个什么样的孩子、过的是什么样的日子，不然你们就不明白他后来那些奇遇。而奇遇他是有的——数也数不清的奇遇——你们马上就会看到。
+
+迪基醒来，快活得像春天的太阳——那太阳正努力从他的脏窗户里朝里张望呢。
+
+「说不定他今天还要弄园子呢！」他说着，一骨碌起了床。
+
+他是在那间又脏又不舒服的屋子里起床、自己穿的衣服。可是到晚上，替他脱衣服的是一双和和气气、干干净净的手，把他放进半桶热腾腾、亮银银的水里洗澡，用的肥皂有街尾木材场的那种气味。因为那天早晨上学去，他那颗傻乎乎的小脑袋里装满了艺术鸟食和虹彩的花朵，拐杖在一块香蕉皮上一滑，摔了个跟头，一辆肉铺的马车，正好从他那只可怜的瘸脚上碾了过去。于是人们把那只伤脚送进医院——他自然得跟着去——而那家医院，比他从前见过的任何东西，都更像他书里读到的那种天堂。
+
+===Original===
+He noticed that the nurses and the doctors spoke in the kind of words that he had found in his books, and in a voice that he had not found anywhere; so when on the second day a round-faced, smiling lady in a white cap said, “Well, Tommy, and how are we today?” he replied﻿—
+
+“My name is far from being Tommy, and I am in Lux Ury and Af Fluence, I thank you, gracious lady.”
+
+At which the lady laughed and pinched his cheek.
+
+When she grew to know him better, and found out where he had learned to talk like that, she produced more books. And from them he learned more new words. They were very nice to him at the hospital, but when they sent him home they put his lame foot into a thick boot with a horrid, clumpy sole and iron things that went up his leg.
+
+===Chinese===
+他留意到，护士们和医生们说话用的字眼儿，正是他在书里找到的那一种，而且用的是一种他从来没在别处听过的嗓音。所以到第二天，一位戴白帽子的圆脸太太笑眯眯地问：「喂，汤米，今天咱们怎么样啊？」他回答说——
+
+「我的名字远非汤米。我此刻正身在『奢·华』与『富·足』之中，谢谢您，尊贵的夫人。」
+
+太太听了哈哈大笑，拧了拧他的脸蛋。
+
+后来她跟他熟了，探明了他是打哪儿学来这样说话的，就又拿出更多的书来。他从这些书里又学到许多新字眼。在医院里，人人待他都极好；可是出院的时候，他们给他那只瘸脚套上了一只厚靴子，底子又笨又沉，还带着铁条，一直箍到腿上。
+
+===Original===
+His aunt and her friends said, “How kind!” but Dickie hated it. The boys at school made game of it﻿—they had got used to the crutch﻿—and that was worse than being called “Old Dot-and-go-one,” which was what Dickie had got used to﻿—so used that it seemed almost like a pet name.
+
+And on that first night of his return he found that he had been robbed. They had taken his Tinkler from the safe corner in his bed where the ticking was broken, and there was a soft flock nest for a boy’s best friend.
+
+He knew better than to ask what had become of it. Instead he searched and searched the house in all its five rooms. But he never found Tinkler.
+
+===Chinese===
+婶婶和她的朋友们都说：「多好的东西！」可迪基恨透了它。学校的男孩子们拿它取笑——拐杖他们原是习惯了——这比叫他「一颠一颠老头儿」还要难受；那绰号迪基本已听惯，惯得几乎像个爱称。
+
+而回家后的头一夜，他就发现自己遭了贼。他们从床铺里那个安全的角落——褥子破了个口子、絮窝软乎乎的地方，一个男孩子搁他顶好的朋友的地方——把他的叮铃偷走了。
+
+他懂得不该去问它落到哪儿了。他把全屋五间房搜了一遍又一遍。可是叮铃再没找回来。
+
+===Original===
+Instead he found next day, when his aunt had gone out shopping, a little square of cardboard at the back of the dresser drawer, among the dirty dusters and clothes pegs and string and corks and novelettes.
+
+It was a pawn-ticket﻿—“Rattle. One shilling.”
+
+Dickie knew all about pawn-tickets. You, of course, don’t. Well, ask some grown-up person to explain; I haven’t time. I want to get on with the story.
+
+Until he had found that ticket he had not been able to think of anything else. He had not even cared to think about his garden and wonder whether the Artistic Bird Seeds had come up parrot-colored. He had been a very long time in the hospital, and it was August now. And the nurses had assured him that the seeds must be up long ago﻿—he would find everything flowering, you see if he didn’t.
+
+===Chinese===
+倒是第二天，趁婶婶出门买东西，他在碗柜抽屉后头，脏掸子、衣夹、绳头、软木塞和小言情小说中间，找到一小方纸板。
+
+那是一张当票——「摇铃。一先令。」
+
+当票是怎么一回事，迪基全懂。你呢，当然不懂。那么，请哪位大人解释给你听吧；我没工夫，故事还得往下讲呢。
+
+在找到那张票以前，他什么心思都没有，别的什么都想不进去。他连自己的园子都顾不上想，顾不上琢磨艺术鸟食开没开出鹦鹉颜色的花来。他在医院里住了很久很久，如今已是八月。护士们早向他担保过：种子老早该出土了——回去一看，保管满园都在开花，不信你就瞧着。
+
+===Original===
+And now he went out to look. There was a tangle of green growth at the end of the garden, and the next garden was full of weeds. For the Man Next Door had gone off to look for work down Ashford way, where the hop-gardens are, and the house was to let.
+
+A few poor little pink and yellow flowers showed stunted among the green where he had sowed the Artistic Bird Seed. And, towering high above everything else-oh, three times as high as Dickie himself﻿—there was a flower﻿—a great flower like a sunflower, only white.
+
+“Why,” said Dickie, “it’s as big as a dinner-plate.”
+
+It was.
+
+===Chinese===
+如今他出去看了。园子头上乱蓬蓬长了一片绿；隔壁的园子已长满野草。因为隔壁的男人上阿什福德（Ashford）那边找活儿去了——那地方长啤酒花——房子也招了租。
+
+在他下种的地方，绿丛中间，可怜巴巴地探出几株又矮又蔫的粉红黄花。而在所有东西上头高高地耸着——哦，足有迪基本人三个高——有一朵花——一朵大花，像向日葵，只是白的。
+
+「咦，」迪基说，「跟一只菜盘子一样大。」
+
+的确是。
+
+===Original===
+It stood up, beautiful and stately, and turned its cream-white face towards the sun.
+
+“The stalk’s like a little tree,” said Dickie; and so it was.
+
+It had great drooping leaves, and a dozen smaller white flowers stood out below it on long stalks, thinner than that needed to support the moonflower itself.
+
+“It *is* a moonflower, of course,” he said, “if the other kind’s sunflowers. I love it! I love it! I love it!”
+
+===Chinese===
+它亭亭地立着，又美又庄严，把乳白的脸盘转向太阳。
+
+「这梗子活像一棵小树，」迪基说；果然像。
+
+它垂着大大的叶子，底下沿着长梗又挺出十几朵小白花，那梗比擎着月光花（moonflower）本朵的那根还要细。
+
+「它*就是*一朵月光花，准没错，」他说，「既然向日葵那一类叫葵。我爱它！我爱它！我爱它！」
+
+===Original===
+He did not allow himself much time for loving it, however; for he had business in hand. He had, somehow or other, to get a shilling. Because without a shilling he could not exchange that square of cardboard with “Rattle” on it for his one friend, Tinkler. And with the shilling he could. (This is part of the dismal magic of pawn-tickets which some grownup will kindly explain to you.)
+
+“I can’t get money by the sweat of my brow,” said Dickie to himself; “nobody would let me run their errands when they could get a boy with both legs to do them. Not likely. I wish I’d got something I could sell.”
+
+He looked round the yard﻿—dirtier and nastier than ever now in the parts that the Man Next Door had not had time to dig. There was certainly nothing there that anyone would want to buy, especially now the rabbit-hutch was gone. Except﻿… why, of course﻿—the moonflowers!
+
+He got the old worn-down knife out of the bowl on the back kitchen sink, where it nestled among potato peelings like a flower among foliage, and carefully cut half a dozen of the smaller flowers. Then he limped up to New Cross Station, and stood outside, leaning on his crutch, and holding out the flowers to the people who came crowding out of the station after the arrival of each train-thick, black crowds of tired people, in too great a hurry to get home to their teas to care much about him or his flowers. Everybody glanced at them, for they were wonderful flowers, as white as water-lilies, only flat﻿—the real sunflower shape﻿—and their centres were of the purest yellow gold color.
+
+===Chinese===
+可是他没舍得在「爱它」上头多花工夫；因为他手头有正事。他总得想办法弄到一先令。因为不有一先令，他就不能拿那方写着「摇铃」二字的纸板，换回他唯一的朋友叮铃；有了先令，就能换回来。（这便是当票那套愁人的魔法的一部分，回头哪位大人自会好心讲给你听。）
+
+「靠汗珠子挣饭吃，我是挣不来的，」迪基自言自语；「人家雇得着两条腿囫囵的男孩跑腿，就决不肯叫我。没门儿。我巴不得有样什么能卖的东西。」
+
+他环顾院子——隔壁的男人来不及挖的那些地方，如今比先前更脏更糟。那儿确实没有一样人肯买的东西，尤其如今兔笼也没了。除非——咦，对呀——月光花！
+
+他从后厨房水槽的盆里——那把刀窝在土豆皮中间，像一朵花窝在叶子里——摸出那把磨秃了的旧刀，小心地剪下五六朵小的。然后他一瘸一拐走到纽克罗斯车站，拄着拐杖站在外头，把花举给每趟车到站后从站里涌出来的人看——一群群又稠又黑的疲惫的人，急着赶回家吃茶点，顾不上多看他，也顾不上多看他的花。人人都要瞟一眼，因为那实在是奇花，白得像睡莲，只是平的——正经的向日葵形状——花心是最纯的金黄色。
+
+===Original===
+“Pretty, ain’t they?” one black-coated person would say to another. And the other would reply﻿—
+
+“No. Yes. I dunno! Hurry up, can’t you?”
+
+It was no good. Dickie was tired, and the flowers were beginning to droop. He turned to go home, when a sudden thought brought the blood to his face. He turned again quickly and went straight to the pawnbroker’s. You may be quite sure he had learned the address on the card by heart.
+
+He went boldly into the shop, which had three handsome gold balls hanging out above its door, and in its window all sorts of pretty things-rings, and chains, and brooches, and watches, and china, and silk handkerchiefs, and concertinas.
+
+===Chinese===
+「真俊，是不是？」一个黑衣人常对另一个这样说。另一个就回答——
+
+「不。是。我说不上！你就不能快着点儿？」
+
+没有用。迪基累了，花也开始蔫了。他转身要回家，忽然一个念头，叫他血一下子涌上脸。他霍地又转回身，直奔当铺而去。你可以十拿九稳，那张卡片上的地址，他早背得滚瓜烂熟。
+
+他大着胆子走进铺子。铺子门楣上头挑着三颗体面的金球，橱窗里摆着各式各样的漂亮东西——戒指、链子、胸针、表、瓷器、绸手帕，还有六角手风琴。
+
+===Original===
+“Well, young man,” said the stout gentleman behind the counter, “what can we do for you?”
+
+“I want to pawn my moonflowers,” said Dickie.
+
+The stout gentleman roared with laughter, and slapped a stout leg with a stout hand.
+
+“Well, that’s a good ’un!” he said, “as good a one as ever I heard. Why, you little duffer, they’d be dead long before you came back to redeem them, that’s certain.”
+
+===Chinese===
+「喂，小伙子，」柜台后头一位胖先生说，「我们能为你效点什么劳？」
+
+「我要当了这些月光花，」迪基说。
+
+胖先生放声大笑，一只有力的手直拍一条粗腿。
+
+「哈哈，这才叫妙事！」他说，「我活这么大听过的头一份儿妙事。嘿，你这个小傻瓜，等你回来赎它们，它们早死透啦，这是准的。」
+
+===Original===
+“You’d have them while they were alive, you know,” said Dickie gently.
+
+“What are they? Don’t seem up to much. Though I don’t know that I ever saw a flower just like them, come to think of it,” said the pawnbroker, who lived in a neat villa at Brockley and went in for gardening in a gentlemanly, you-needn’t-suppose-I-can’t-afford-a-real-gardener-if-I-like sort of way.
+
+“They’re moonflowers,” said Dickie, “and I want to pawn them and then get something else out with the money.”
+
+“Got the ticket?” said the gentleman, cleverly seeing that he meant “get out of pawn.”
+
+===Chinese===
+「可它们活着的时候，是归您的呀，您知道，」迪基轻轻地说。
+
+「这是什么花？瞧着不怎么样。不过说真的，细想起来，这样的花我还真没见过，」当铺老板说。他住在布罗克利（Brockley）一幢齐整的小洋房里，弄弄园艺，是那种绅士派头的弄法——你可别以为他要有兴致，还请不起一个正经园丁。
+
+「这是月光花，」迪基说，「我要把它们当了，再拿钱赎点别的出来。」
+
+「带着票呢？」先生说，他机灵，听懂了「赎出来」的意思。
+
+===Original===
+“Yes,” said Dickie; “and it’s my own Tinkler that my daddy gave me before he died, and my aunt Missa propagated it when I was in hospital.”
+
+The man looked carefully at the card.
+
+“All right,” he said at last; “hand over the flowers. They are not so bad,” he added, more willing to prize them now that they were his (things do look different when they are your own, don’t they?). “Here, Humphreys, put these in a jug of water till I go home. And get this out.”
+
+A pale young man in spectacles appeared from a sort of dark cave at the back of the shop, took flowers and ticket, and was swallowed up again in the darkness of the cave.
+
+===Chinese===
+「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶米莎给『侵吞』了。」
+
+那人把卡片仔细看了看。
+
+「行，」他终于说；「把花给我吧。还不赖，」他添了一句——如今花归了他，他倒乐意抬举它们了（东西一成了自己的，看着就两样，是不是？）。「喂，汉弗莱斯（Humphreys），把这些花插在一罐水里，搁到我回家。把这个赎出来。」
+
+一个戴眼镜的苍白年轻伙计，从铺子后头一个黑洞洞的窖窟里应声出来，接过花和当票，又一头没进那窖窟的黑暗里。
+
+===Original===
+“Oh, thank you!” said Dickie fervently. “I shall live but to repay your bounteous gen’rosity.”
+
+“None of your cheek,” said the pawnbroker, reddening, and there was an awkward pause.
+
+“It’s not cheek; I meant it,” said Dickie at last, speaking very earnestly. “You’ll see, some of these days. I read an interesting Nar Rataive about a Lion the King of Beasts and a Mouse, that small and Ty Morous animal, which if you have not heard it I will now Pur seed to relite.”
+
+“You’re a rum little kid, I don’t think,” said the man. “Where do you learn such talk?”
+
+===Chinese===
+「哦，谢谢您！」迪基满心热诚地说。「我这条命，往后就用来报答您的慷慨大恩。」
+
+「少跟我耍贫嘴，」当铺老板说，脸红了；跟着是一阵尴尬的冷场。
+
+「这不是耍贫嘴；我是真心话，」迪基终于说，说得极其恳切。「往后您就瞧着吧。我读过一篇有趣的『叙·述』，讲一头狮子——百兽之王——和一只耗子，那只小小的、『怯·懦』的动物；您要是还没听过，我这就『进·行』把它讲述一番。」
+
+「你这个小家伙可真够怪的，我看是不假。」那人说。「这种话你打哪儿学来的？」
+
+===Original===
+“It’s the wye they talk in books,” said Dickie, suddenly returning to the language of his aunt. “You bein’ a toff I thought you’d unnerstand. My mistike. No ’fense.”
+
+“Mean to say you can talk like a book when you like, and cut it off short like that?”
+
+“I can Con-vers like Lords and Lydies,” said Dickie, in the accents of the gutter, “and your noble benefacteriness made me seek to express my feelinks with the best words at me Command.”
+
+“Fond of books?”
+
+“I believe you,” said Dickie, and there were no more awkward pauses.
+
+===Chinese===
+「书里的人就这么说话呗，」迪基说，忽然又换回了跟他婶婶说话的那种腔调。「您是位上等人，我当您听得懂。我认错人了。没恶意。」
+
+「照你喜欢就能说书腔，说变又能一下掐断，是这意思吧？」
+
+「我能跟老爷太太们一个模样地『会·谈』，」迪基拖着贫民窟的腔调说，「您高贵的恩情，叫我恨不得拿我手头顶好的字眼儿，来表一表我的心意。」
+
+「爱读书？」
+
+「那还用说，」迪基说。从此再没有尴尬的冷场了。
+
+===Original===
+When the pale young man came back with something wrapped in a bit of clean rag, he said a whispered word or two to the pawnbroker, who unrolled the rag and looked closely at the rattle.
+
+“So it is,” he said, “and it’s a beauty too, let alone anything else.”
+
+“Isn’t he?” said Dickie, touched by this praise of his treasured Tinkler.
+
+“I’ve got something else here that’s got the same crest as your rattle.”
+
+===Chinese===
+苍白年轻伙计捧着一件用干净布片包着的东西回来了，凑着当铺老板的耳朵低低说了句什么，老板便把布解开，凑近细看那只摇铃。
+
+「没错，」他说，「还是件好东西，别的且不说。」
+
+「可不是嘛！」迪基说，他那宝贝叮铃得到这样一句夸奖，心里热乎乎的。
+
+「我这几儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
+
+===Original===
+“Crest?” said Dickie; “isn’t that what you wear on your helmet in the heat and press of the Tower Nament?”
+
+The pawnbroker explained that crests no longer live exclusively on helmets, but on all sorts of odd things. And the queer little animal, drawn in fine scratches on the side of the rattle, was, it seemed, a crest.
+
+“Here, Humphreys,” he added, “give it a rub up and bring that seal here.”
+
+The pale young man did something to Tinkler with some pinky powder and a brush and a wash-leather, while his master fitted together the two halves of a broken white cornelian.
+
+===Chinese===
+「纹章？」迪基说；「那不就是您在『图尔纳门特』——马上比武大会——的酷热酣战之中，戴在头盔顶上的那种东西吗？」
+
+当铺老板解释说，纹章如今早已不单住在头盔上，各样稀奇古怪的东西上头都住。摇铃侧面上用细细的刻痕画着的那只奇怪小兽，看来，就是个纹章。
+
+「喂，汉弗莱斯，」他又说，「给它擦一擦，把那枚印章拿来。」
+
+苍白年轻伙计拿一种粉红的粉子、一把刷子和一块麂皮，替叮铃做了些什么；他主人则把半枚碎成两半的白光玉髓拼到了一起。
+
+===Original===
+“It came out of a seal,” he said, “and I don’t mind making you a present of it.”
+
+“Oh!” said Dickie, “you are a real rightern.” And he rested his crutch against the counter expressly to clasp his hands in ecstasy as boys in books did.
+
+“My young man shall stick it together with cement,” the pawnbroker went on, “and put it in a little box. Don’t you take it out till tomorrow and it’ll be stuck fast. Only don’t go trying to seal with it, or the sealing-wax will melt the cement. It’ll bring you luck, I shouldn’t wonder.”
+
+(It did; and such luck as the kind pawnbroker never dreamed of. But that comes further on in the story.)
+
+===Chinese===
+「这是从一枚印章上取下来的，」他说，「白送给你，我不心疼。」
+
+「哦！」迪基说，「您真是个地地道道的大好人！」他把拐杖往柜台上一靠，像书里的男孩那样，特意双手一握，喜得出了神。
+
+「叫我的伙计用胶把它粘好，」当铺老板接着说，「搁进一个小匣子。明天以前别去动它，一宿就粘得牢牢的。只是千万别拿它去封火漆，火漆一热，胶就化了。我说不定，它还能给你带来好运呢。」
+
+（它果然带来了；而且是那位好心的当铺老板做梦也想不到的好运。可那是故事后头的事了。）
+
+===Original===
+Dickie left the shop without his moonflowers, indeed, but with his Tinkler now whitely shining, and declared to be “real silver, and mind you take care of it, my lad,” his white cornelian seal carefully packed in a strong little cardboard box with metal corners. Also a broken-backed copy of *Ingoldsby Legends* and one of “Mrs. Markham’s *English History*,” which had no back at all. “You must go on trying to improve your mind,” said the pawnbroker fussily. He was very pleased with himself for having been so kind. “And come back and see me﻿—say next month.”
+
+“I will,” said Dickie. “A thousand blessings from a grateful heart. I will come back. I say, you are good! Thank you, thank you﻿—I will come back next month, and tell you everything I have learned from the Perru Sal of your books.”
+
+“Perusal,” said the pawnbroker﻿—“that’s the way to pernounce it. Goodbye, my man, and next month.”
+
+But next month found Dickie in a very different place from the pawnbroker’s shop, and with a very different person from the pawnbroker who in his rural retirement at Brockley gardened in such a gentlemanly way.
+
+===Chinese===
+迪基离开铺子的时候，月光花固然没带上，叮铃却回来了，白亮白亮地闪着光，老板还郑重声明过：「是正经白银，你给我好好爱惜，我的孩子」；那枚白光玉髓印章（white seal），也仔细装进一个包着金属包角的小硬纸盒。此外还有一本散了脊的*《英戈兹比传说》*，和一本干脆没有脊的「马卡姆夫人的*《英国史》*」。「你可得接着修身进学呀，」当铺老板忙忙叨叨地说。他为自己这样仁义，心里十分受用。「过些日子再来看我——就说下个月吧。」
+
+「我一定来，」迪基说。「一颗感恩的心，献上千千万万的祝福。我一定来。我说，您太好啦！谢谢您，谢谢您——下个月我一定来，把我从『细·读』您这些书里学来的一切，全都讲给您听。」
+
+「是『细读』，」当铺老板说——「得这么念。再会吧，我的孩子，下个月见。」
+
+可是到了下个月，迪基已在一个同当铺老板的铺子大不相同的地方，同一个也大不相同的人在一起了——那位老板这时正在布罗克利的乡居里，那样绅士派头地弄着他的园艺呢。
+
+===Original===
+Dickie went home-his aunt was still out. His books told him that treasure is best hidden under loose boards, unless of course your house has a secret panel, which his had not. There was a loose board in his room, where the man “saw to” the gas. He got it up, and pushed his treasures as far in as he could-along the rough, crumbly surface of the lath and plaster.
+
+Not a moment too soon. For before the board was coaxed quite back into its place the voice of the aunt screamed up.
+
+“Come along down, can’t you? I can hear you pounding about up there. Come along down and fetch me a ha’porth o’ wood﻿—I can’t get the kettle to boil without a fire, can I?”
+
+When Dickie came down his aunt slightly slapped him, and he took the halfpenny and limped off obediently.
+
+===Chinese===
+迪基回了家——婶婶还没回来。他的书告诉过他，财宝顶好藏在活动地板底下，当然，除非你家有一块暗板，他家没有。他屋里就有一块活动的地板，在管煤气的人「照料」煤气表的地方。他把地板撬起来，把宝贝尽可能往里推——推过板条和灰泥那粗糙酥松的表面。
+
+一刻也不算早。因为那块地板还没哄回原处，婶婶的嗓门就在楼下尖叫上来了。
+
+「还不快下来？我听见你在楼上咚咚咚地砸呢。下来，给我捎半便士的柴火来——不生火，壶水能开吗？」
+
+迪基下来，婶婶轻轻给了他一个耳光，他接过那半便士，乖乖地一瘸一拐去了。
+
+===Original===
+It was a very long time indeed before he came back. Because before he got to the shop with no window to it, but only shutters that were put up at night, where the wood and coal were sold, he saw a Punch and Judy show. He had never seen one before, and it interested him extremely. He longed to see it unpack itself and display its wonders, and he followed it through more streets than he knew; and when he found that it was not going to unpack at all, but was just going home to its bed in an old coach-house, he remembered the firewood; and the halfpenny clutched tight and close in his hand seemed to reproach him warmly.
+
+He looked about him, and knew that he did not at all know where he was. There was a tall, thin, ragged man lounging against a stable door in the yard where the Punch and Judy show lived. He took his clay pipe out of his mouth to say﻿—
+
+“What’s up, matey? Lost your way?”
+
+Dickie explained.
+
+===Chinese===
+他实在去了好半天好半天。因为还没走到那家没有橱窗、只在夜里上窗板的柴炭铺，他先看见一场潘趣和朱迪木偶戏（Punch and Judy show）。他从没见过木偶戏，一下子给迷住了。他盼着看它拆开包袱、变出万般奇景，就跟着它走，走过了多少条他自己也数不清的街；后来他看出，它压根儿不打算拆包，只是要回老马车房里它的铺上去睡觉，他才想起柴火来；那半便士在他手心里攥得紧紧的，倒好像热辣辣地埋怨起他来。
+
+他四下张望，明白自己全然不知到了什么地方。在木偶戏安身的那座院子里，一个又高又瘦、衣衫褴褛的汉子，正懒洋洋地靠在一扇马厩门上。他从嘴里拿下陶土烟斗，说——
+
+「怎么啦，伙计？迷路啦？」
+
+迪基原原本本说了。
+
+===Original===
+“It’s Lavender Terrace where I live,” he ended﻿—“Lavender Terrace, Rosemary Street, Deptford.”
+
+“I’m going that way myself,” said the man, getting away from the wall. “We’ll go back by the boat if you like. Ever been on the boat?”
+
+“No,” said Dickie.
+
+“Like to?”
+
+“Don’t mind if I do,” said Dickie.
+
+===Chinese===
+「我家住在薰衣草台街，」他末了说——「德普特福德，薰衣草台街（Lavender Terrace），迷迭香街。」
+
+「我也正往那边去，」那人说，从墙边直起身来。「你要乐意，咱们坐船回去。坐过船没有？」
+
+「没有，」迪基说。
+
+「想坐不？」
+
+「坐坐也不碍事，」迪基说。
+
+===Original===
+It was very pleasant with the steamboat going along in such a hurry, pushing the water out of the way, and puffing and blowing, and something beating inside it like a giant’s heart. The wind blew freshly, and the ragged man found a sheltered corner behind the funnel. It was so sheltered, and the wind had been so strong that Dickie felt sleepy. When he said, “ ’Ave I bin asleep?” the steamer was stopping at a pier at a strange place with trees.
+
+“Here we are!” said the man. “ ’Ave you been asleep? Not ’alf! Stir yourself, my man; we get off here.”
+
+“Is this Deptford?” Dickie asked. And the people shoving and crushing to get off the steamer laughed when he said it.
+
+“Not exackly,” said the man, “but it’s all right. This ’ere’s where we get off. You ain’t had yer tea yet, my boy.”
+
+===Chinese===
+那真是舒服极了：汽船急急忙忙往前赶，把水推开，呼哧呼哧地喘，船身里头有什么东西咚咚地擂着，像一颗巨人的心。风迎面吹得爽利，褴褛汉子在烟囱后头寻了个避风的角落。那儿遮得严实，风又刮得猛，迪基竟瞌睡起来。等他说出「我睡着了吗？」，汽船已经靠上一处陌生地方的码头，四下里长着树。
+
+「到啦！」那人说。「你睡着啦？睡得死死的！打起精神来，我的好人；咱们在这儿下船。」
+
+「这儿是德普特福德吗？」迪基问。挤着搡着下船的人听了都笑了。
+
+「不全是，」那人说，「不过不要紧。咱们就在这儿下。你的茶点还没吃呢，我的孩子。」
+
+===Original===
+It was the most glorious tea Dickie had ever imagined. Fried eggs and bacon﻿—he had one egg and the man had three-bread and butter﻿—and if the bread was thick, so was the butter﻿—and as many cups of tea as you liked to say thank you for. When it was over the man asked Dickie if he could walk a little way, and when Dickie said he could they set out in the most friendly way side by side.
+
+“I like it very much, and thank you kindly,” said Dickie presently. “And the tea and all. An’ the egg. And this is the prettiest place ever I see. But I ought to be getting ’ome. I shall catch it a fair treat as it is. She was waitin’ for the wood to boil the kettle when I come out.”
+
+“Mother?”
+
+“Aunt. Not me real aunt. Only I calls her that.”
+
+===Chinese===
+那是迪基想都想不出的最阔气的一顿茶点。煎蛋和咸肉——他一个蛋，那人三个——面包抹黄油——面包厚，黄油也不含糊——还有茶，只要你肯道一声谢，就随你添。吃完了，那人问迪基还能不能走一小段路；迪基说能，两人便亲亲热热、肩并肩地上了路。
+
+「我打心眼儿里喜欢，多谢您的好意，」迪基走了不大一会儿说。「茶点也好，什么都好。还有那个蛋。这地方，是我见过的顶好看的地方。可我该回家了。如今这样回去，也少不了一顿好受的。我出来的时候，她正等柴火烧水呢。」
+
+「妈妈？」
+
+「婶婶。不是亲婶婶。我就是这么叫她。」
+
+===Original===
+“She any good?”
+
+“Ain’t bad when she’s in a good temper.”
+
+“That ain’t what she’ll be in when you gets back. Seems to me you’ve gone and done it, mate. Why, it’s hours and hours since you and me got acquainted. Look! the sun’s just going.”
+
+It was, over trees more beautiful than anything Dickie had ever seen, for they were now in a country road, with green hedges and green grass growing beside it, in which little round-faced flowers grew﻿—daisies they were﻿—even Dickie knew that.
+
+===Chinese===
+「她待人好吗？」
+
+「脾气好的时候不坏。」
+
+「等你回去，她那个脾气可好不了。依我看，伙计，你这一下可是把自己撂进去了。嗐，咱们认识，都有了好几个钟头啦。瞧！太阳正落呢。」
+
+正是落着呢，落在一片树梢后头——那树，是迪基生平见过的最美的东西，因为他们这会儿已走在一条乡间路上，路旁长着青青的树篱和青青的草地，草里开着些小小的圆脸蛋儿的花——是雏菊——连迪基都认得。
+
+===Original===
+“I got to stick it,” said Dickie sadly. “I’d best be getting home.”
+
+“I wouldn’t go ’ome, not if I was you,” said the man. “I’d go out and see the world a bit, I would.”
+
+“What﻿—me?” said Dickie.
+
+“Why not? Come, I’ll make you a fair offer. Ye come alonger me an’ see life! I’m a-goin’ to tramp as far as Brighton and back, all alongside the sea. Ever seed the sea?”
+
+“No,” said Dickie. “Oh, no﻿—no, I never.”
+
+===Chinese===
+「这一顿我挨定了，」迪基愁苦地说。「我顶好还是回家去。」
+
+「我要是你，就不回那个家，」那人说。「我就出去见见世面，我就会这么干。」
+
+「什么——叫我？」迪基说。
+
+「怎么不？来，我跟你公平交易。你跟我走，见见世面去！我打算一路徒步，走到布赖顿（Brighton）再走回来，全程贴着海边。见过海没有？」
+
+「没有，」迪基说。「哦，没有——没有，从来没有。」
+
+===Original===
+“Well, you come alonger me. I ain’t ’it yer, have I, like what yer aunt do? I give yer a ride in a pleasure boat, only you went to sleep, and I give you a tea fit for a hemperor. Ain’t I?”
+
+“You ’ave that,” said Dickie.
+
+“Well, that’ll show you the sort of man I am. So now I make you a fair offer. You come longer me, and be my little ’un, and I’ll be your daddy, and a better dad, I lay, nor if I’d been born so. What do you say, matey?”
+
+The man’s manner was so kind and hearty, the whole adventure was so wonderful and new﻿…
+
+===Chinese===
+「那好，你跟我走。我打过你没有？你婶婶可打过。我请你坐了游船，虽然你睡着了；我还请你吃了一顿皇帝吃了也够格的茶点。是不是？」
+
+「是这样，」迪基说。
+
+「这就叫你看看我是个什么人。所以现在我跟你公平交易。你跟我走，做我的小家伙，我给你当爸爸，我保准比亲生的还当得好。你说怎么样，伙计？」
+
+那人的态度那样和气、那样热心，这整个儿冒险又是那样奇妙、那样新鲜……
+
+===Original===
+“Is it country where you going?” said Dickie, looking at the green hedge.
+
+“All the way, pretty near,” said the man. “We’ll tramp it, taking it easy, all round the coast, where gents go for their outings. They’ve always got a bit to spare then. I lay you’ll get some color in them cheeks o’ yours. They’re like putty now. Come, now. What you say? Is it a bargain?”
+
+“It’s very kind of you,” said Dickie, “but what call you got to do it? It’ll cost a lot﻿—my victuals, I mean. What call you got to do it?”
+
+The man scratched his head and hesitated. Then he looked up at the sky and then down at the road﻿—they were resting on a heap of stones.
+
+===Chinese===
+「你要去的是乡下吗？」迪基望着青青的树篱说。
+
+「差不多一路都是，」那人说。「咱们不慌不忙地走，沿海绕一大圈，正是老爷们出门游玩的那条道。那时候他们手头总有富余。我保准叫你那张小脸吃上点血色。如今白得跟腻子似的。来吧。你说怎么样？就这么讲定了？」
+
+「您心眼儿真好，」迪基说，「可您图什么呀？得花好些钱呢——我是说我的饭食。您图什么呀？」
+
+那人挠了挠头皮，迟疑了。他抬头望了望天，又低头望了望路——他们正在一堆石头上歇脚。
+
+===Original===
+At last he said, “You’re a sharp lad, you are﻿—bloomin’ sharp. Well, I won’t deceive you, matey. I want company. Tramping alone ain’t no beano to me. An’ as I gets my living by the sweat of charitable ladies an’ gents it don’t do no harm to ’ave a little nipper alongside. They comes down ’andsomer if there’s a nipper. An’ I like nippers. Some blokes don’t, but I do.”
+
+Dickie felt that this was true. But﻿—“We’ll be beggars, you mean?” he said doubtfully.
+
+“Oh, don’t call names,” said the man; “we’ll take the road, and if kind people gives us a helping hand, well, so much the better for all parties, if wot they learned me at Sunday-school’s any good. Well, there it is. Take it or leave it.”
+
+The sun shot long golden beams through the gaps in the hedge. A bird paused in its flight on a branch quite close and clung there swaying. A real live bird. Dickie thought of the kitchen at home, the lamp that smoked, the dirty table, the fender full of ashes and dirty paper, the dry bread that tasted of mice, and the water out of the broken earthenware cup. That would be his breakfast, when he had gone to bed crying after his aunt had slapped him.
+
+===Chinese===
+末了他说：「你是个机灵孩子，你——机灵得冒尖儿。好吧，我不哄你，伙计。我要个伴儿。一个人徒步走，对我不是什么乐子。再说我这份生计，是靠行善的太太先生们出的汗珠子挣的，身边带个小家伙，只有好处没有坏处。有个小家伙，人家掏钱就痛快些。我又喜欢小家伙。有的家伙不喜欢，我可是喜欢。」
+
+迪基觉得这是实话。可是——「你是说，咱们要当叫花子？」他迟疑地说。
+
+「嗐，可别把话说得那么难听，」那人说；「咱们是赶路的，好心人肯搭把手，呢，只要主日学校教给我的那点道理还算数，那就各方都更好。好了，就是这样。干不干随你。」
+
+长长的金色光柱，从树篱的豁口里斜射进来。一只鸟儿飞着飞着，停在不远处一根枝条上，攀在那里摇摇晃晃。一只活生生的真鸟。迪基想起家里的厨房：冒烟的油灯，脏桌子，炉栏里满满一层炉灰和脏纸，带老鼠味儿的干面包，还有豁了口的瓦杯里的水。等他挨了婶婶的耳光、哭着上过床之后，明天早晨的早饭，就是这一份了。
+
+===Original===
+“I’ll come,” said he, “and thank you kindly.”
+
+“Mind you,” said the man carefully, “this ain’t no kidnapping. I ain’t ’ticed you away. You come on your own free wish, eh?”
+
+“Oh, yes.”
+
+“Can you write?”
+
+“Yes,” said Dickie, “if I got a pen.”
+
+===Chinese===
+「我跟您走，」他说，「多谢您的好心。」
+
+「你记着，」那人小心地说，「这可不是拐带。我没哄你走。你是自个儿情愿的，是不是？」
+
+「哦，是。」
+
+「会写字吗？」
+
+「会，」迪基说，「只要有笔。」
+
+===Original===
+“I got a pencil﻿—hold on a bit.” He took out of his pocket a new envelope, a new sheet of paper, and a new pencil ready sharpened by machinery. It almost looked, Dickie thought, as though he had brought them out for some special purpose. Perhaps he had.
+
+“Now,” said the man, “you take an’ write﻿—make it flat agin the sole of me boot.” He lay face downward on the road and turned up his boot, as though boots were the most natural writing-desks in the world.
+
+“Now write what I say: ‘Mr. Beale. Dear Sir. Will you please take me on tramp with you? I ’ave no father nor yet mother to be uneasy’ (Can you spell ‘uneasy’? That’s right﻿—you *are* a scholar!), ‘an’ I asks you let me come alonger you.’ (Got that? All right, I’ll stop a bit till you catch up. Then you say) ‘If you take me along I promise to give you all what I earns or gets anyhow, and be a good boy, and do what you say. And I shall be very glad if you will. Your obedient servant﻿—’ What’s your name, eh?”
+
+“Dickie Harding.”
+
+“Get it wrote down, then. Done? I’m glad I wasn’t born a table to be wrote on. Don’t it make yer legs stiff, neither!”
+
+===Chinese===
+「我有铅笔——你等一等。」他从衣袋里掏出一只新信封、一张新纸、一支机器削好的新铅笔。迪基心想，这简直像是特意为办某件大事置办的。兴许真是。
+
+「来，」那人说，「你写——拿我鞋底垫着写。」他脸朝下趴在路当中，把鞋底翻上来，仿佛天下的写字台原就该是靴子。
+
+「照我说的写：『比尔先生敬启。亲爱的先生。请您带我一齐赶路可好？我没有爸爸，也没有妈妈替我操心』（『操心』两个字你会写不会？这就对了——你*真*是个念过书的！），『我求您带我一块儿走。』」（记下了？好，我停一停，等你跟上。然后你写）『您若带我同行，我挣的讨的无论什么，全数归您，我做好孩子，您说什么我听什么。您若肯收留我，我高兴极了。您的恭顺的仆人——』你叫什么来着？」
+
+「迪基·哈丁（Dickie Harding）。」
+
+「那就写上。写完了？幸亏我没投生成一张桌子，叫人往上写字。这可真叫人腿麻，是不是！」
+
+===Original===
+He rolled over, took the paper and read it slowly and with difficulty. Then he folded it and put it in his pocket.
+
+“Now we’re square,” he said. “That’ll stand true and legal in any police-court in England, that will. And don’t you forget it.”
+
+To the people who live in Rosemary Terrace the words “police-court” are very alarming indeed. Dickie turned a little paler and said, “Why police? I ain’t done nothing wrong writin’ what you telled me?”
+
+“No, my boy,” said the man, “you ain’t done no wrong; you done right. But there’s bad people in the world﻿—police and such﻿—as might lay it up to me as I took you away against your will. They could put a man away for less than that.”
+
+“But it ain’t agin my will,” said Dickie; “I want to!”
+
+===Chinese===
+他一骨碌翻过身，接过纸，慢腾腾地、费劲地读了一遍。然后折起来，放进衣袋。
+
+「这下两清了，」他说。「不管英格兰哪座警察法庭，这张纸都真真作数、合法作数。你可别忘了。」
+
+对住在迷迭香台街的人们来说，「警察法庭」这几个字，实在吓人。迪基脸色白了一白，说：「怎么牵上警察了？我照您教的话写，没写错什么呀？」
+
+「没有，我的孩子，」那人说，「你没做错，你做得对。可是世上有坏人——警察那一流——会记我一笔账，一口咬定我硬把你带走的。比这再轻的事由，也够把一个人关起来。」
+
+「可这不是硬带我走的呀，」迪基说；「我是愿意的！」
+
+===Original===
+“That’s what *I* say,” said the man cheerfully. “So now we’re agreed upon it, if you’ll step it we’ll see about a doss for tonight; and tomorrow we’ll sleep in the bed with the green curtains.”
+
+“I see that there in a book,” said Dickie, charmed. “He Reward the Wake, the last of the English, and I wunnered what it stood for.”
+
+“It stands for laying out,” said the man (and so it does, though that’s not at all what the author of *Hereward* meant it to mean)﻿—“laying out under a ’edge or a ’aystack or such and lookin’ up at the stars till you goes bye-bye. An’ jolly good business, too, fine weather. An’ then you ’oofs it a bit and resties a bit, and someone gives you something to ’elp you along the road, and in the evening you ’as a glass of ale at the Publy Kows, and finds another set o’ green bed curtains. An’ on Saturday you gets in a extra lot of prog, and a Sunday you stays where you be and washes of your shirt.”
+
+“Do you have adventures?” asked Dick, recognizing in this description a rough sketch of the life of a modern knight-errant.
+
+===Chinese===
+「我*说*的正是这个，」那人欢天喜地地说。「好，这下说定了。你加紧点儿腿，咱们先去张罗今晚的铺位；明儿晚上，咱们就睡那张挂绿帐子的床。」
+
+「这话我在一本书里见过，」迪基说，心都醉了。「就在《赫里·沃德》里——觉醒者赫里·沃德，最后一名英格兰人——我老纳闷那话是什么意思。」
+
+「意思就是睡野地，」那人说（正是这个意思，虽然同那本《赫里沃德》的作者的本意全不相干）——「就是睡在树篱底下、干草堆底下之类的地方，仰脸看着星星，一直看着你睡着。好天气里，真是顶好的营生。然后你走一程，歇一程，总有谁搭把手，帮你赶路；到了晚上，到酒馆去喝上一杯麦酒，再寻一副新的绿床帐。到了礼拜六，多置办一份吃食；到了礼拜天，就在原地待着，把衬衫洗一洗。」
+
+「您有奇遇吗？」迪基问，从这番描绘里，认出了一幅当代游侠骑士生活的粗略草图。
+
+===Original===
+“ ’Ventures? I believe you!” said the man. “Why, only last month a brute of a dog bit me in the leg, at a back door Sutton way. An’ once I see a elephant.”
+
+“Wild?” asked Dickie, thrilling.
+
+“Not azackly wild﻿—with a circus ’e was. But big! Wild ones ain’t ’alf the size, I lay! And you meets soldiers, and parties in red coats ridin’ on horses, with spotted dawgs, and motors as run you down and take your ’ead off afore you know you’re dead if you don’t look alive. Adventures? I should think so!”
+
+“Ah!” said Dickie, and a full silence fell between them.
+
+===Chinese===
+「奇遇？那还用说！」那人说。「嗐，就上个月，萨顿（Sutton）那边一家的后门口，一条恶狗咬了我的腿。还有一回，我见过一头大象。」
+
+「野的？」迪基问，浑身都起了劲儿。
+
+「不算真野——是马戏团的。可大！野的保准没有一半大！你还会碰上大兵，碰上穿红号衣、骑着马、带着花斑狗的老爷们，还有汽车，你要是不打起精神，它就把你撞翻，脑袋都给你撞掉，你还不知道自己已经死了呢。奇遇？那还用说！」
+
+「啊！」迪基说。两人之间，落下来一片饱满的沉默。
+
+===Original===
+“Tired?” asked Mr. Beale presently.
+
+“Just a tiddy bit, p’raps,” said Dickie bravely, “but I can stick it.”
+
+“We’ll get summat with wheels for you tomorrow,” said the man, “if it’s only a sugar-box; an’ I can tie that leg of yours up to make it look like as if it was cut off.”
+
+“It’s this ’ere nasty boot as makes me tired,” said Dickie.
+
+“Hoff with it,” said the man obligingly; “down you sets on them stones and hoff with it! T’other too if you like. You can keep to the grass.”
+
+===Chinese===
+「累了？」比尔先生（Mr. Beale）过了一会儿问。
+
+「兴许有一丁点儿，」迪基硬撑着说，「不过我顶得住。」
+
+「明天给你弄个带轱辘的，」那人说，「哪怕是个糖箱也行；我还能把你那条腿绑起来，弄得看着就像锯掉了似的。」
+
+「就是这个要命的靴子，累得我慌，」迪基说。
+
+「脱了它，」那人痛快地说；「你就坐那些石头上，脱了它！另一只也脱了，随你。你可以拣着草走。」
+
+===Original===
+The dewy grass felt pleasantly cool and clean to Dickie’s tired little foot, and when they crossed the road where a water-cart had dripped it was delicious to feel the cool mud squeeze up between your toes. That was charming; but it was pleasant, too, to wash the mud off on the wet grass. Dickie always remembered that moment. It was the first time in his life that he really enjoyed being clean. In the hospital you were almost too clean; and you didn’t do it yourself. That made all the difference. Yet it was the memory of the hospital that made him say, “I wish I could ’ave a bath.”
+
+“So you shall,” said Mr. Beale; “a reg’ler wash all over﻿—this very night. I always like a wash meself. Some blokes think it pays to be dirty. But it don’t. If you’re clean they say ‘Honest Poverty,’ an’ if you’re dirty they say ‘Serve you right.’ We’ll get a pail or something this very night.”
+
+“You *are* good,” said Dickie. “I do like you.”
+
+Mr. Beale looked at him through the deepening twilight﻿—rather queerly, Dickie thought. Also he sighed heavily.
+
+===Chinese===
+带着露水的草地，贴着迪基那只疲惫的小脚，又凉快，又干净，舒服极了；走到洒水车淋过的那段路上，凉泥从脚趾缝里咕叽咕叽地挤上来，那才叫美。这已经够迷人的了；可在湿草上把泥洗净，也一样叫人痛快。迪基一辈子记得那一刻。这是他有生以来头一回真正喜欢「干净」这回事。在医院里，人几乎干净得过了分；而且不是你自己弄干净的。这一层，就全然两样了。可也正是医院的记忆，叫他开了口：「我要是能洗个澡就好了。」
+
+「你这就洗得上，」比尔先生说；「正经八百、从头到脚洗一个——就在今晚。我自己就爱洗。有的家伙以为脏着合算。其实不合算。你干净，人家说『穷得清白』；你邋遢，人家说『活该如此』。今晚就去弄一只木桶来，或是别的什么。」
+
+「您*真*好，」迪基说。「我真喜欢您。」
+
+比尔先生隔着渐渐浓下来的暮色望着他——迪基觉得，望得有点儿怪。而且他还重重地叹了一口气。
+
+===Original===
+“Oh, well﻿—all’s well as has no turning; and things don’t always﻿—What I mean to say, you be a good boy and I’ll do the right thing by you.”
+
+“I know you will,” said Dickie, with enthusiasm. “*I* know ’ow good you are!”
+
+“Bless me!” said Mr. Beale uncomfortably. “Well, there. Step out, sonny, or we’ll never get there this side Christmas.”
+
+---
+
+Now you see that Mr. Beale may be a cruel, wicked man who only wanted to get hold of Dickie so as to make money out of him; and he may be going to be very unkind indeed to Dickie when once he gets him away into the country, and is all alone with him﻿—and his having that paper and envelope and pencil all ready looks odd, doesn’t it? Or he may be a really benevolent person. Well, you’ll know all about it presently.
+
+===Chinese===
+「唉——没有波折，就样样太平；可事情也不总是——我是说，你做好孩子，我绝不亏待你。」
+
+「我知道您不会，」迪基热热乎乎地说。「我*知道*您多好！」
+
+「老天！」比尔先生不自在地说。「好了，好了。加紧走吧，乖儿子，不然到圣诞节也到不了。」
+
+---
+
+如今你瞧明白了：比尔先生也许是个狠心肠的恶人，一心只想抓住迪基，好从他身上赚钱；也许，等他真把迪基带到乡下、两人单独在一起的时候，他要待迪基坏得很很——他把那纸、信封和铅笔预备得那么现成，看着就蹊跷，是不是？要么，他也可能真是一位大善人。这个，你不久就会统统知道。
+
+===Original===
+---
+
+“And-here we are,” said Mr. Beale, stopping in a side-street at an open door from which yellow light streamed welcomingly. “Now mind you don’t contradict anything wot I say to people. And don’t you forget you’re my nipper, and you got to call me daddy.”
+
+“I’ll call you farver,” said Dickie. “I got a daddy of my own, you know.”
+
+“Why,” said Mr. Beale, stopping suddenly, “you said he was dead.”
+
+“So he is,” said Dickie; “but ’e’s my daddy all the same.”
+
+“Oh, come on,” said Mr. Beale impatiently. And they went in.
+
+===Chinese===
+---
+
+「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爸爸。」
+
+「我管您叫爸爸，」迪基说。「您知道，我自己有个爸爸。」
+
+「咦，」比尔先生猛地站住说，「你不是说他死了吗？」
+
+「是死了，」迪基说；「可他照样是我的爸爸。」
+
+「哦，走吧，」比尔先生不耐烦地说。他们走了进去。
+
 ## II Burglars / 第二章 盗贼
 
 ===Original===
@@ -821,6 +1679,2771 @@ Dickie’s clothes lay, a dusty, forlorn little heap, in a stately tapestry-cove
 那一夜，迪基睡在最细最细的亚麻被单里，带着薰衣草的香气。他软乎乎地陷在枕头中间，身上盖着一床鸭绒被，被面是蓝花的缎子。大床的床尾板上雕着一面盾牌，盾牌上刻着一条大狗。
 
 迪基的衣裳堆在一把铺着织锦套子的高背椅上，一小堆，灰扑扑的，孤零零的。他睡着了，梦见比尔先生，梦见荆豆丛中的小房子，梦见那张挂着绿帐子的床。
+
+## III The Escape / 第三章 出逃
+
+===Original===
+
+When Lady Talbot leaned over the side of the big bed to awaken Dickie Harding she wished with all her heart that she had just such a little boy of her own; and when Dickie awoke and looked in her kind eyes he felt quite sure that if he had had a mother she would have been like this lady.
+
+“Only about the face,” he told himself, “not the way she’s got up; nor yet her hair nor nuffink of that sort.”
+
+“Did you sleep well?” she asked him, stroking his hair with extraordinary gentleness.
+
+“A fair treat,” said he.
+
+===Chinese===
+
+塔尔博特夫人（Lady Talbot）俯下身来，靠在大床边上，唤醒迪基·哈丁（Dickie Harding）；她打心底里巴望，自己也能有这么一个小男孩。迪基醒来，望着她那双慈爱的眼睛，心里笃笃定定地想：他要是有一位妈妈，一定就是这位太太的模样。
+
+「单是脸那一处像，」他心里说，「她那身行头可不像；头发也不像，那些统统都不像。」
+
+「睡得好吗？」她问他，一面抚着他的头发，温柔得不像话。
+
+「好得不得了，」他说。
+
+===Original===
+
+“Was your bed comfortable?”
+
+“Ain’t it soft, neither,” he answered. “I don’t know as ever I felt of anythink quite as soft without it was the geese as ’angs up along the Broadway Christmas-time.”
+
+“Why, the bed’s made of goose-feathers,” she said, and Dickie was delighted by the coincidence.
+
+“ ’Ave you got e’er a little boy?” he asked, pursuing his first waking thought.
+
+===Chinese===
+
+「床睡着舒服吗？」
+
+「软和得很哪，」他答道。「这么软和的东西，我还真没摸过第二回——除非是圣诞节的时候，沿百老汇街（Broadway）挂起来的那些大白鹅。」
+
+「咦，这床就是拿鹅毛填的呀，」她说，迪基为这个巧劲儿乐开了花。
+
+「您有一个小男孩没有？」他问，紧追着他醒来头一个念头不放。
+
+===Original===
+
+“No, dear; if I had I could lend you some of his clothes. As it is, we shall have to put you into your own.” She spoke as though she were sorry.
+
+Dickie saw no matter for regret. “My father ’e bought me a little coat for when it was cold of a night lying out.”
+
+“Lying out? Where?”
+
+===Chinese===
+
+「没有，宝贝；要是有，我就能借几件他的衣裳给你穿。如今呢，只好让你穿你自己的了。」她说得好像满心过意不去。
+
+迪基看不出有什么可遗憾的。「我爸爸给我买过一件小外套，夜里睡在外头，天冷的时候穿的。」
+
+「睡在外头？睡在哪儿呀？」
+
+===Original===
+
+“In the bed with the green curtains,” said Dickie. This led to Here Ward, and Dickie would willingly have told the whole story of that hero in full detail, but the lady said after breakfast, and now it was time for our bath. And sure enough there was a bath of steaming water before the fireplace, which was in quite another part of the room, so that Dickie had not noticed the cans being brought in by a maid in a pink print dress and white cap and apron.
+
+“Come,” said the lady, turning back the bedclothes.
+
+Somehow Dickie could not bear to let that lady see him crawl clumsily across the floor, as he had to do when he moved without his crutch. It was not because he thought she would make fun of him; perhaps it was because he knew she would not. And yet without his crutch, how else was he to get to that bath? And for no reason that he could have given he began to cry.
+
+===Chinese===
+
+「睡在挂着绿帐子的那张床上，」迪基说。这就扯到赫里·沃德身上去了；那位好汉的整个故事，迪基巴不得细细地讲上一遍，可是太太说，等吃过早饭再讲，而眼下正是咱们洗澡的时候。果然，壁炉前摆好了一大盆热气腾腾的水；壁炉是在这屋里顶另一头的地方，所以女仆提着热水罐进进出出，迪基压根儿没有留意——那女仆穿着粉红印花布的连衫裙，戴着白帽子，系着白围裙。
+
+「来吧，」太太说着，掀开了被窝。
+
+不知怎么，迪基就是受不了让这位太太看见他笨拙地在地板上爬——没有拐杖，他一动就得那么爬。倒不是怕她笑话他；也许恰恰是因为他知道她不会笑话。可是没有拐杖，不爬的话，他又怎么能到澡盆跟前去呢？他说不出个所以然，就哭起来了。
+
+===Original===
+
+The lady’s arms were round him in an instant.
+
+“What is it, dear? Whatever is it?” she asked; and Dickie sobbed out﻿—
+
+“I ain’t got my crutch, and I can’t go to that there barf without I got it. Anything ’ud do﻿—if ’twas only an old broom cut down to me ’eighth. I’m a cripple, they call it, you see. I can’t walk like wot you can.”
+
+===Chinese===
+
+一眨眼的工夫，太太的胳膊已经把他搂住了。
+
+「怎么啦，宝贝？到底是什么事呀？」她问；迪基抽抽噎噎地说——
+
+「我的拐杖不在跟前，没有它，那个澡我去不成。随便什么都行——哪怕一把旧扫帚，锯得跟我一般高。我是个瘸子，人家都这么叫的，您瞧。我不能像您那样走路。」
+
+===Original===
+
+She carried him to the bath. There was scented soap, there was a sponge, and a warm, fluffy towel.
+
+“I ain’t had a barf since Gravesend,” said Dickie, and flushed at the indiscretion.
+
+“Since *when*, dear?”
+
+“Since Wednesday,” said Dickie anxiously.
+
+===Chinese===
+
+她抱着他到澡盆那边去。那儿有香皂，有海绵，还有一条又暖和又蓬软的浴巾。
+
+「打从格雷夫森德（Gravesend）起，我就没洗过澡，」迪基说，话一出口自觉失言，臊得满脸通红。
+
+「打*什么时候*起，宝贝？」
+
+「打礼拜三起，」迪基忐忑地说。
+
+===Original===
+
+He and the lady had breakfast together in a big room with long windows that the sun shone in at, and, outside, a green garden. There were a lot of things to eat in silver dishes, and the very eggs had silver cups to sit in, and all the spoons and forks had dogs scratched on them like the one that was carved on the footboard of the bed upstairs. All except the little slender spoon that Dickie had to eat his egg with. And on that there was no dog, but something quite different.
+
+“Why,” said he, his face brightening with joyous recognition, “my Tinkler’s got this on it﻿—just the very moral of it, so ’e ’as.”
+
+Then he had to tell all about Tinkler, and the lady looked thoughtful and interested; and when the gentleman came in and kissed her, and said, How were we this morning, Dickie had to tell about Tinkler all over again; and then the lady said several things very quickly, beginning with, “I told you so, Edward,” and ending with “I knew he wasn’t a common child.”
+
+Dickie missed the middle part of what she said because of the way his egg behaved, suddenly bursting all down one side and running over into the salt, which, of course, had to be stopped at all costs by some means or other. The tongue was the easiest.
+
+===Chinese===
+
+他和太太一起吃早饭，是在一间大屋里，长长的窗子，太阳照进来，窗外是一片绿茵茵的园子。吃的东西盛在银盘里，样样齐全，连鸡蛋都是坐在银蛋杯里的；所有的勺子和叉子上都錾着狗，跟楼上床尾板上雕的那只一个样。只有迪基吃蛋用的那把细长小勺不在其列。那上头没有狗，錾的是一样全然不同的东西。
+
+「咦，」他说，欢喜的相认把小脸都照亮了，「我的叮铃（Tinkler）上头就有这个——一模一样，活脱脱就是它，真个的。」
+
+于是他只好把叮铃的来历原原本本讲了一遍；太太听着，又像沉吟，又兴致勃勃。等那位先生进来，吻了她，问「咱们小家伙今儿早上怎么样哇」，迪基只好把叮铃的事从头再讲一遍；随后太太连珠炮似的说了好些话，起头一句是「我早跟你说过，爱德华」，收尾一句是「我就知道他不是个普通孩子」。
+
+她话中间那一段，迪基没有听着，因为他那只鸡蛋忽然使起性子来，哗啦一下从一边裂到底，淌进了盐碟里。这当然得不管什么代价，想个法子止住才行。用舌头最容易。
+
+===Original===
+
+The gentleman laughed. “Weh! don’t eat the eggcup,” he said. “We shall want it again. Have another egg.”
+
+But Dickie’s pride was hurt, and he wouldn’t. The gentleman must be very stupid, he thought, not to know the difference between licking and eating. And as if anybody could eat an eggcup, anyhow! He was glad when the gentleman went away.
+
+After breakfast Dickie was measured for a crutch﻿—that is to say, a broom was held up beside him and a piece cut off its handle. Then the lady wrapped flannel around the hairy part of the broom and sewed black velvet over that. It was a beautiful crutch, and Dickie said so. Also he showed his gratitude by inviting the lady to look “ ’ow spry ’e was on ’is pins,” but she only looked a very little while, and then turned and gazed out of the window. So Dickie had a good look at the room and the furniture﻿—it was all different from anything he ever remembered seeing, and yet he couldn’t help thinking he had seen them before, these high-backed chairs covered with flowers, like on carpets; the carved bookcases with rows on rows of golden-beaded books; the bow-fronted, shining sideboard, with handles that shone like gold, and the corner cupboard with glass doors and china inside, red and blue and goldy. It was a very odd feeling. I don’t think that I can describe it better than by saying that he looked at all these things with a double pleasure﻿—the pleasure of looking at new and beautiful things, and the pleasure of seeing again things old and beautiful which he had not seen for a very long time.
+
+His limping survey of the room ended at the windows, when the lady turned suddenly, knelt down, put her hand under his chin and looked into his eyes.
+
+===Chinese===
+
+先生笑了。「喂！别把蛋杯吃了，」他说。「待会儿还要用呢。再吃一个蛋。」
+
+可迪基的自尊心受了伤，他不肯再吃。这先生准是很笨，他想，连舔和吃都分不清。再说了，谁又能把蛋杯吃了去呢！等到先生走了，他才高兴起来。
+
+早饭过后，给迪基量了尺寸做拐杖——也就是说，把一把扫帚在他身旁比着竖起来，从扫帚柄上截下一段。然后太太在那截扫帚毛茸茸的地方裹上法兰绒，法兰绒外面再缝上黑丝绒。这真是一根漂亮的拐杖，迪基也这么说了。他还请太太瞧瞧「他这两条腿脚儿多利索」，以此表示感激；可太太只看了顶小的一会儿，就转过身去，望着窗外出了神。于是迪基把屋子和家具好好端详了一遍——样样都跟他记忆里见过的任何东西不同，可他又不由得觉得从前见过它们：这些蒙着花套子的高背椅，花色跟地毯上的一样；雕花的书柜，一排又一排金顶的书；凸肚面亮闪闪的餐具柜，柜把儿金晃晃的；还有角柜，玻璃门里头陈着红、蓝、金的瓷器。这感觉古怪极了。我想我顶好的说法是：他怀着双重的高兴看着这一切——一样是看着新鲜漂亮东西的高兴，一样是重见旧时漂亮东西的高兴，那些东西他已经很久很久没有见过了。
+
+他一瘸一拐地把屋子看到窗前，正好太太忽然转过身来，屈下一膝，一只手托起他的下巴，望着他的眼睛。
+
+===Original===
+
+“Dickie,” she said, “how would you like to stay here and be *my* little boy?”
+
+“I’d like it right enough,” said he, “only I got to go back to father.”
+
+“But if father says you may?”
+
+“ ’E won’t,” said Dickie, with certainty, “an’ besides, there’s Tinkler.”
+
+===Chinese===
+
+「迪基，」她说，「留下来做*我的*小男孩，你乐意不乐意？」
+
+「那敢情好，」他说，「只是我得回到爸爸那儿去。」
+
+「可要是爸爸说行呢？」
+
+「他不会的，」迪基一口咬定，「再说，还有叮铃呢。」
+
+===Original===
+
+“Well, you’re to stay here and be my little boy till we find out where father is. We shall let the police know. They’re sure to find him.”
+
+“The pleece!” Dickie cried in horror. “Why, father, ’e ain’t done nothing.”
+
+“No, no, of course not,” said the lady in a hurry; “but the police know all sorts of things﻿—about where people are, I know, and what they’re doing﻿—even when they haven’t *done* anything.”
+
+“The pleece knows a jolly sight too much,” said Dickie, in gloom.
+
+And now all Dickie’s little soul was filled with one longing; all his little brain awake to one only thought: the police were to be set on the track of Beale, the man whom he called father; the man who had been kind to him, had wheeled him in a perambulator for miles and miles through enchanted country; the man who had bought him a little coat “to put on o’ nights if it was cold or wet”; the man who had shown him the wonderful world to which he awakens who has slept in the bed with the green curtains.
+
+===Chinese===
+
+「这样吧，在咱们打听出爸爸在哪儿之前，你就留在这儿做我的小男孩。我们要告诉警察。他们准能把他找到。」
+
+「警察！」迪基吓得喊起来。「哎哟，爸爸，他可什么坏事也没干过呀。」
+
+「不不，当然没有，」太太慌忙说；「可是警察样样事情都知道——我知道，人家在哪儿啦、在干什么啦——哪怕人家什么坏事也没*干*过。」
+
+「警察知道得可太多啦，」迪基阴沉沉地说。
+
+这一下，迪基整个小小的心灵只装得下一桩渴望；他整个小小的脑瓜只醒着一个念头：警察要循踪去追比尔（Beale）——他叫爸爸的那个人；那个待他好、推着婴儿车带他穿过迷人的乡野、一英里又一英里的人；那个给他买小外套、「夜里天冷天潮就穿上」的人；那个让他看见了奇妙世界的人——凡是睡过那张挂着绿帐子的床的人，一觉醒来就能到那个世界里去。
+
+===Original===
+
+The lady’s house was more beautiful than anything he had ever imagined﻿—yet not more beautiful than certain things that he almost imagined that he remembered. The lady was better than beautiful, she was dear. Her eyes were the eyes to which it is good to laugh﻿—her arms were the arms in which it is good to cry. The tree-dotted parkland was to Dickie the Land of Heart’s Desire.
+
+But father﻿—Beale﻿—who had been kind, whom Dickie loved!﻿ ﻿…
+
+The lady left him alone with a book, beautiful beyond his dreams﻿—three great volumes with pictures of things that had happened and been since the days of Hereward himself. The author’s charming name was Green, and recalled curtains and nights under the stars.
+
+But even those beautiful pictures could not keep Dickie’s thoughts from Mr. Beale: “father” by adoption and love. If the police were set to find out “where he was and what he was doing?”﻿ ﻿… Somehow or other Dickie must get to Gravesend, to that house where there had been a bath, or something like it, in a pail, and where kindly tramp-people had toasted herrings and given apples to little boys who helped.
+
+===Chinese===
+
+太太的宅子比他想象过的任何东西都美——却又美不过他几乎觉得自己记得的某些东西。这位太太不止是美，她是可亲。她的眼睛，是让人对着笑才好的眼睛；她的怀抱，是让人在里头哭才好的怀抱。树木点点的庄园草地，在迪基眼里就是心愿之乡。
+
+可是爸爸——比尔——那个待他那么好、迪基那么爱着的人哪！……
+
+太太留他一个人看书。那书美得超出他的梦——三大卷，画着打从赫里沃德自己那个年代以来，人间发生过的、有过的种种事情。作者的名字很可爱，叫格林，叫人想起那顶绿帐子，想起星斗底下过夜的时辰。
+
+可就连那些美丽的画片，也拴不住迪基对比尔先生的想念：那位靠疼爱收下的「爸爸」。要是警察奉命去查他「在哪儿、正干什么」……不管怎么样，迪基总得赶到格雷夫森德去，赶到那座房子——那里头曾在木桶里盛着洗澡水，或者差不离的什么；那里心肠好的流浪人烤过鲱鱼，把苹果赏给帮了忙的小男孩。
+
+===Original===
+
+He had helped then. And by all the laws of fair play there ought to be someone now to help him.
+
+The beautiful book lay on the table before him, but he no longer saw it. He no longer cared for it. All he cared for was to find a friend who would help him. And he found one. And the friend who helped him was an enemy.
+
+The smart, pink-frocked, white-capped, white-aproned maid, who, unseen by Dickie, had brought the bath-water and the bath, came in with a duster. She looked malevolently at Dickie.
+
+“Shovin’ yourself in,” she said rudely.
+
+===Chinese===
+
+他那时候是帮了忙的。按一切公平的规矩，如今也该有人来帮帮他了。
+
+美丽的书摊在他面前的桌子上，可他不再看见它了。他也不再稀罕它了。他一心想要的，只是找一个肯帮他的朋友。他也真找着一个。而这帮助他的朋友，原来是个冤家。
+
+那个利落的侍女——粉红连衫裙、白帽子、白围裙——先前趁迪基不留神，把洗澡水和澡盆都送了进来的——拿着掸尘布进来了。她恶狠狠地瞪着迪基。
+
+「上赶着往里挤，」她粗声粗气地说。
+
+===Original===
+
+“I ain’t,” said he.
+
+“If she wants to make a fool of a kid, ain’t I got clever brothers and sisters?” inquired the maid, her chin in the air.
+
+“Nobody says you ain’t, and nobody ain’t makin’ a fool of me,” said Dickie.
+
+“Ho no. Course they ain’t,” the maid rejoined. “People comes ’ere without e’er a shirt to their backs and makes fools of their betters. That’s the way it is, ain’t it? Ain’t she arst you to stay and be ’er little boy?”
+
+“Yes,” said Dickie.
+
+“Ah, I thought she ’ad,” said the maid triumphantly; “and you’ll stay. But if I’m expected to call you Master Whatever-your-silly-name-is, I gives a month’s warning, so I tell you straight.”
+
+===Chinese===
+
+「我没有，」他说。
+
+「太太要是想拿个娃娃寻开心，难道我就没有一帮机灵的兄弟姐妹？」女仆下巴翘得老高，反问。
+
+「没人说你没有，也没人拿我寻开心，」迪基说。
+
+「哼，可不是嘛。当然没有，」女仆回敬道。「有的人连件衬衫都没得穿，就上这儿来，倒把比他们体面的人耍得团团转。世道就是这样，不是吗？太太是不是求过你，要你留下做她的小男孩来着？」
+
+「是，」迪基说。
+
+「啊，我就知道她求过，」女仆得意洋洋地说；「你也会留下的。不过要是还得叫我管你叫『什么傻名字的少爷』，我就提前一个月辞工——我把话直说了。」
+
+===Original===
+
+“I don’t want to stay,” said Dickie﻿—“at least﻿—”
+
+“Oh, tell me another,” said the girl impatiently, and left him, without having made the slightest use of the duster.
+
+Dickie was taken for a drive in a little carriage drawn by a cream-colored pony with a long tail﻿—a perfect dream of a pony, and the lady allowed him to hold the reins. But even amid this delight he remembered to ask whether she had put the police on to father yet, and was relieved to hear that she had not.
+
+It was Markham who was told to wash Dickie’s hands when the drive was over, and Markham was the enemy with the clever brothers and sisters.
+
+“Wash ’em yourself,” she said among the soap and silver and marble and sponges. “It ain’t my work.”
+
+===Chinese===
+
+「我不想留下，」迪基说——「至少——」
+
+「得了，别又来哄我，」姑娘不耐烦地说，丢下他走了，那掸尘布一下儿也没掸。
+
+有人带迪基坐着小马车去兜风，拉车的是一匹奶油色的小马，尾巴长长的——一匹完美得像梦的小马，太太还让他握着缰绳。可就在这欢喜里，他还惦记着问，警察是不是已经派去追爸爸了；听说还没有，他心里一松。
+
+兜风完了，被叫来给迪基洗手的是马卡姆（Markham），而马卡姆，就是那个有一帮机灵兄弟姐妹的冤家。
+
+「你自己洗，」她说，站在香皂、银盆、大理石和海绵中间。「这不是我的活儿。」
+
+===Original===
+
+“You’d better,” said Dickie, “or the lady’ll know the difference. It ain’t my work neither, and I ain’t so used to washing as what you are, and that’s the truth.”
+
+So she washed him, not very gently.
+
+“It’s no use your getting your knife into me,” he said as the towel was plied. “I didn’t *arst* to come ’ere, did I?”
+
+“No, you little thief!”
+
+“Stow that!” said Dickie, and after a quick glance at his set lips she said, “Well, next door to, anyhow. I should be ashamed to show my face ’ere, if I was you, after last night. There, you’re dry now. Cut along down to the dining-room. The servants’ hall’s good enough for honest people as don’t break into houses.”
+
+===Chinese===
+
+「你还是给洗吧，」迪基说，「不然太太瞧得出差在哪儿。这也不是我的活儿，再说我不像你，洗手洗惯了的，这是实话。」
+
+于是她给他洗了，下手可不大温柔。
+
+「你存心跟我过不去，也没用，」毛巾一下一下地抹着，他说。「又不是我*求*着要来的，对不对？」
+
+「可不是，你这个小贼！」
+
+「少来这套！」迪基说。她飞快地瞟了一眼他抿紧的嘴唇，说：「呃，反正也差不离儿。换了是我，昨儿夜里干了那号事，今天可没脸在这儿见人。好啦，你干爽了。快跑下楼，上饭厅去。仆人饭厅招待的是正经人，正经人可不撬人家的房子。」
+
+===Original===
+
+All through that day of wonder, which included real roses that you could pick and smell and real gooseberries that you could gather and eat, as well as picture-books, a clockwork bear, a musical box, and a doll’s house almost as big as a small villa, an idea kept on hammering at the other side of a locked door in Dickie’s mind, and when he was in bed it got the door open and came out and looked at him. And he recognized it at once as a really useful idea.
+
+“Markham will bring you some warm milk. Drink it up and sleep well, darling,” said the lady; and with the idea very near and plain he put his arms round her neck and hugged her.
+
+“Goodbye,” he said; “you *are* good. I do love you.” The lady went away very pleased.
+
+When Markham came with the milk Dickie said, “You want me gone, don’t you?”
+
+===Chinese===
+
+整整这个奇妙的日子——里头有真正摘得下来闻的玫瑰，真正摘得下来吃的醋栗，还有图画书、一只上发条的熊、一只音乐盒，和一座差不多赶得上小别墅的娃娃屋——一个念头始终隔着迪基心里一扇上了锁的门，咚咚地敲；等他上了床，那念头把门弄开了，走出来，望着他。他一眼就认出来，这是个真正管用的念头。
+
+「马卡姆会给你送热牛奶来。喝完了好好睡，宝贝，」太太说；念头近在手边、清清楚楚，他搂住她的脖子，紧紧抱了抱她。
+
+「再见，」他说；「您*真*是好。我是真心喜欢您。」太太欢欢喜喜地走了。
+
+马卡姆端着牛奶来了，迪基说：「你想让我走，是不是？」
+
+===Original===
+
+Markham said she didn’t care.
+
+“Well, but how am I to get away﻿—with my crutch?”
+
+“Mean to say you’d cut and run if you was the same as me﻿—about the legs, I mean?”
+
+“Yes,” said Dickie.
+
+“And not nick anything?”
+
+===Chinese===
+
+马卡姆说她才不在乎。
+
+「那好，可我怎么走得脱——拄着拐？」
+
+「你的意思是，要是腿脚跟我一样，你就拔腿就跑——我是说腿？」
+
+「是，」迪基说。
+
+「而且什么都不顺走？」
+
+===Original===
+
+“Not a bloomin’ thing,” said he.
+
+“Well,” said Markham, “you’ve got a spirit, I will say that.”
+
+“You see,” said Dickie, “I wants to get back to farver.”
+
+“Bless the child,” said Markham, quite affected by this.
+
+“Why don’t you help me get out? Once I was outside the park I’d do all right.”
+
+===Chinese===
+
+「一样也不顺走，半点儿也不，」他说。
+
+「行，」马卡姆说，「你这个人有骨气，这话我认。」
+
+「你瞧，」迪基说，「我要回到爸爸那儿去。」
+
+「这孩子哟，」马卡姆说，听得很有些动心。
+
+「你干嘛不帮我出去？只要出了庄园的地界儿，我自己就有法子了。」
+
+===Original===
+
+“Much as my place is worth,” said Markham; “don’t you say another word getting me into trouble.”
+
+But Dickie said a good many other words, and fell asleep quite satisfied with the last words that had fallen from Markham. These words were: “We’ll see.”
+
+It was only just daylight when Markham woke him. She dressed him hurriedly, and carried him and his crutch down the back stairs and into that very butler’s pantry through whose window he had crept at the bidding of the red-haired man. No one else seemed to be about.
+
+===Chinese===
+
+「这可抵得上我全部的差事了，」马卡姆说；「你再多说一个字，就是存心害我倒霉。」
+
+可迪基照样说了好多好多话，末了，马卡姆吐出的最后几个字叫他心满意足地睡着了。那几个字是：「再说吧。」
+
+天刚刚放亮，马卡姆就把他叫醒了。她急急忙忙给他穿好衣裳，抱着他，带着他的拐杖，从后楼梯下去，进了那间管家餐具室——正是他听那红头发家伙吩咐、从窗户爬进来的那一间。四下里似乎再没有别人。
+
+===Original===
+
+“Now,” she said, “the gardener he has got a few hampers ready﻿—fruit and flowers and the like﻿—and he drives ’em to the station ’fore anyone’s up. They’d only go to waste if ’e wasn’t to sell ’em. See? An’ he’s a particular friend of mine; and he won’t mind an extry hamper more or less. So out with you. Joe,” she whispered, “you there?”
+
+Joe, outside, whispered that he was. And Markham lifted Dickie to the window. As she did so she kissed him.
+
+“Cheer﻿—oh, old chap!” she said. “I’m sorry I was so short. An’ you do want to get out of it, don’t you?”
+
+“No error,” said Dickie; “an’ I’ll never split about him selling the vegetables and things.”
+
+===Chinese===
+
+「听着，」她说，「园丁备好了几只货筐——果子啦、鲜花啦什么的——赶在人家没起身就送去车站。他要不拿去卖，就全白糟蹋了。懂吗？他跟我交情不浅；多一筐少一筐，他不会计较的。所以你出去吧。乔（Joe），」她悄声说，「你在外头吗？」
+
+乔在外头悄声应了声在。马卡姆把迪基举到窗口。举起来的时候，她亲了他一下。
+
+「好走——哦，老伙计！」她说。「先前说话那么冲，对不住。你是真心想脱身，对不对？」
+
+「错不了，」迪基说；「他卖菜卖花那些事儿，打死我也不说出去。」
+
+===Original===
+
+“You’re too sharp to live,” Markham declared; and next moment he was through the window, and Joe was laying him in a long hamper half-filled with straw that stood waiting.
+
+“I’ll put you in the van along with the other hampers,” whispered Joe as he shut the lid. “Then when you’re in the train you just cut the string with this ’ere little knife I’ll make you a present of and out you gets. I’ll make it all right with the guard. He knows me. And he’ll put you down at whatever station you say.”
+
+“Here, don’t forget ’is breakfast,” said Markham, reaching her arm through the window. It was a wonderful breakfast. Five cold rissoles, a lot of bread and butter, two slices of cake, and a bottle of milk. And it was fun eating agreeable and unusual things, lying down in the roomy hamper among the smooth straw. The jolting of the cart did not worry Dickie at all. He was used to the perambulator; and he ate as much as he wanted to eat, and when that was done he put the rest in his pocket and curled up comfortably in the straw, for there was still quite a lot left of what ordinary people consider night, and also there was quite a lot left of the sleepiness with which he had gone to bed at the end of the wonderful day. It was not only just body-sleepiness: the kind you get after a long walk or a long play day. It was mind-sleepiness﻿—Dickie had gone through so much in the last thirty-six hours that his poor little brain felt quite worn out. He fell asleep among the straw, fingering the clasp-knife in his pocket, and thinking how smartly he would cut the string when the time came.
+
+And he slept for a very long time. Such a long time that when he did wake up there was no longer any need to cut the string of the hamper. Someone else had done that, and the lid of the basket was open, and three or four faces looked down at Dickie, and a girl’s voice said﻿—
+
+===Chinese===
+
+「你这机灵劲儿，都机灵得活不长啦，」马卡姆说；话音没落，他人已经出了窗，乔正把他放进一只等在那儿的长货筐，筐里垫着半筐稻草。
+
+「我把你连筐搁上大车，跟别的筐搁作一堆，」乔合上筐盖，悄声说。「等你上了火车，就用这把小刀把绳子割断——这刀是送你的——你就出得来了。列车员那头我会打点好，他认得我。你说在哪个站下，他就把你放哪儿。」
+
+「喂，别忘了他那份早饭，」马卡姆说着，把胳膊从窗口探进去。那真是一份了不起的早饭：五个冷炸肉饼，好些面包和黄油，两片蛋糕，外加一瓶牛奶。躺在宽宽敞敞的大货筐里，身子底下是滑溜溜的稻草，吃着这些香喷喷的稀罕东西，真是有趣。大车的颠簸一点也搅扰不着迪基——婴儿车他是坐惯了的；他痛快吃了个饱，剩下的都装进口袋，舒舒服服蜷进稻草里。因为平常人算作夜的这段光阴，这会儿还剩着好长一段；而那个奇妙的日子到头时他带去上床的那份睡意，也还剩着好大一团。那还不单是身子困——走了远路、疯玩了一天之后的那种困；那是脑筋困——这三十六个钟头里，迪基经过的事太多太多，可怜的小脑瓜实在累乏了。他在稻草里睡着了，手指头拨弄着兜里的折刀，心想到时候割绳子，一定要割得又利索又漂亮。
+
+他睡了好久好久。久到醒来的时候，筐绳已经不用他割了。早有别人割过了，筐盖敞开着，三四个面孔低头望着迪基，一个姑娘的声音说——
+
+===Original===
+
+“Why, it’s a little boy! And a crutch﻿—oh, dear!” Dickie sat up. The little crutch, which was lying corner-wise above him in the hamper, jerked out and rattled on the floor.
+
+“Well, I never did﻿—never!” said another voice. “Come out, dearie; don’t be frightened.”
+
+“How kind people are!” Dickie thought, and reached his hands to slender white hands that were held out to him. A lady in black﻿—her figure was as slender as her hands﻿—drew him up, put her arms round him, and lifted him on to a black bentwood chair.
+
+His eyes, turning swiftly here and there, showed him that he was in a shop﻿—a shop full of flowers and fruit.
+
+===Chinese===
+
+「哎呀，是个小男孩！还有一根拐杖——哎哟天哪！」迪基坐起来。那根小拐杖，方才在筐里斜横在他头顶上方，一下子蹦了出去，当啷啷落在地板上。
+
+「哎哟，真是活见——活见鬼了！」另一个声音说。「出来吧，小乖乖；别害怕。」
+
+「人们多好心呀！」迪基想，把自己的手伸向那双朝他伸来的纤细白手。一位黑衣太太——身段跟她的手一样纤细——把他拉了上来，搂住他，把他抱上一把黑色的曲木椅子。
+
+他的眼睛滴溜溜地四下一转，看出自己是在一家铺子里——一家满放着鲜花和水果的铺子。
+
+===Original===
+
+“Mr. Rosenberg,” said the slender lady﻿—“oh, do come here, please! This extra hamper﻿—”
+
+A dark, handsome, big-nosed man came towards them.
+
+“It’s a dear little boy,” said the slender lady, who had a pale, kind face, dark eyes, and very red lips.
+
+“It’th a practical joke, I shuppothe,” said the dark man. “Our gardening friend wanth a liththon: and I’ll thee he getth it.”
+
+“It wasn’t his fault,” said Dickie, wriggling earnestly in his high chair; “it was my fault. I fell asleep.”
+
+===Chinese===
+
+「罗森贝格先生（Mr. Rosenberg），」苗条的太太说——「哦，请您快过来！这只多出来的货筐——」
+
+一个黑脸膛、模样体面、大鼻子的男人朝他们走来。
+
+「是个招人疼的小男孩，」苗条的太太说。她有一张白净和善的脸，深色的眼睛，嘴唇红得很。
+
+「我看系个恶作剧，」那黑脸汉子咬着舌头说。「咱们那位种花的朋友系想要个教训：那我就成全他，叫他得着这个教训。」
+
+「这不怪他，」迪基在高高的椅子上着急地扭着身子说；「怪我。我睡着了。」
+
+===Original===
+
+The girls crowded round him with questions and caresses.
+
+“I ought to have cut the string in the train and told the guard﻿—he’s a friend of the gardener’s,” he said, “but I was asleep. I don’t know as ever I slep’ so sound afore. Like as if I’d had sleepy-stuff﻿—you know. Like they give me at the orspittle.”
+
+I should not like to think that Markham had gone so far as to put “sleepy-stuff” in that bottle of milk; but I am afraid she was not very particular, and she may have thought it best to send Dickie to sleep so that he could not betray her or her gardener friend until he was very far away from both of them.
+
+“But why,” asked the long-nosed gentleman﻿—“why put boyth in bathketth? Upthetting everybody like thith,” he added crossly.
+
+===Chinese===
+
+姑娘们把他团团围住，问长问短，又搂又摸。
+
+「我本该在火车上就把绳子割断，告诉列车员——他跟园丁是朋友，」他说；「可我睡着了。我从前还没睡得这么死过。就像吃过蒙汗药似的——你们知道的。就像医院里给我吃的那种。」
+
+我可不愿意往坏处想，说马卡姆居然在那瓶牛奶里搁了「蒙汗药」；不过我怕她这个人做事本就不大讲究，兴许她觉得，顶好的法子就是叫迪基睡死过去，这样，在离她和她那位园丁朋友都还近的时候，迪基就招不出她们俩来。
+
+「可是为什么，」长鼻子先生问——「为什么把男娃装进筐子里？像这样搅得人人心烦，」他没好气地补了一句。
+
+===Original===
+
+“It was,” said Dickie slowly, “a sort of joke. I don’t want to go upsetting of people. If you’ll lift me down and give me me crutch I’ll ’ook it.”
+
+But the young ladies would not hear of his hooking it.
+
+“We may keep him, mayn’t we, Mr. Rosenberg?” they said; and he judged that Mr. Rosenberg was a kind man or they would not have dared to speak so to him; “let’s keep him till closing-time, and then one of us will see him home. He lives in London. He says so.”
+
+Dickie had indeed murmured “words to this effect,” as policemen call it when they are not quite sure what people really *have* said.
+
+“Ath you like,” said Mr. Rosenberg, “only you muthn’t let him interfere with bithneth; thath all.”
+
+===Chinese===
+
+「那算是，」迪基慢慢地说，「一种玩笑吧。我不想搅得人家不安。你们要肯把我抱下来，把我的拐杖给我，我就开溜。」
+
+可小姐们说什么也不肯放他走。
+
+「咱们把他留下，行不行，罗森贝格先生？」她们说；他由此断定罗森贝格先生是个好心人，不然她们不敢这样跟他说话；「把他留到打烊，到时我们推一个人送他回家。他住在伦敦。他自己说的。」
+
+迪基确实咕哝过「大意如此的话」——警察们拿不准人家真正*说*过什么的时候，就是这么个叫法。
+
+「随你们的便，」罗森贝格先生说，「只系别叫他搅了买卖；就系这么回事。」
+
+===Original===
+
+They took him away to the back of the shop. They were dear girls, and they were very nice to Dickie. They gave him grapes, and a banana, and some Marie biscuits, and they folded sacks for him to lie on.
+
+And Dickie liked them and was grateful to them﻿—and watched his opportunity. Because, however kind people were, there was one thing he had to do﻿—to get back to the Gravesend lodging-house, as his “father” had told him to do.
+
+The opportunity did not come till late in the afternoon, when one of the girls was boiling a kettle on a spirit-lamp, and one had gone out to get cakes in Dickie’s honor, which made him uncomfortable, but duty is duty, and over the Gravesend lodging-house the star of duty shone and beckoned. The third young lady and Mr. Rosenberg were engaged in animated explanations with a fair young gentleman about a basket of roses that had been ordered, and had not been sent.
+
+===Chinese===
+
+她们把他带到铺子后头去。她们是招人疼的姑娘，待迪基好得很。她们给他葡萄，给他一只香蕉、几块玛丽饼干，还给他把麻袋铺叠起来躺。
+
+迪基喜欢她们，也感激她们——可他一直在守着机会。因为不论人家多好心，有一件事他非做不可——回到格雷夫森德那家客栈去，他的「爸爸」是这么嘱咐的。
+
+机会直到傍晚才来。一个姑娘在酒精灯上坐着水壶；另一个为着迪基的面子，出门买点心去了——这叫他心里老大不安，可是职责是职责，职责之星在格雷夫森德那家客栈的上空闪耀，向他招手。第三位小姐和罗森贝格先生，正跟一位白净脸儿的年轻先生起劲地交涉，为的是一篮订了却没送出去的玫瑰。
+
+===Original===
+
+“Cath,” Mr. Rosenberg was saying﻿—“cath down enthureth thpeedy delivery.”
+
+And the young lady was saying, “I am extremely sorry, sir; it was a misunderstanding.”
+
+And to the music of their two voices Dickie edged along close to the grapes and melons, holding on to the shelf on which they lay so as not to attract attention by the tap-tapping of his crutch.
+
+He passed silently and slowly between the rose-filled window and the heap of bananas that adorned the other side of the doorway, turned the corner, threw his arm over his crutch, and legged away for dear life down a sort of covered Arcade; turned its corner and found himself in a wilderness of baskets and carts and vegetables, threaded his way through them, in and out among the baskets, over fallen cabbage-leaves, under horses’ noses, found a quiet street, a still quieter archway, pulled out the knife﻿—however his adventure ended he was that knife to the good﻿—and prepared to cut the money out of the belt Mr. Beale had buckled round him.
+
+And the belt was not there! Had he dropped it somewhere? Or had he and Markham, in the hurry of that twilight dressing, forgotten to put it on? He did not know. All he knew was that the belt was not on him, and that he was alone in London, without money, and that at Gravesend his father was waiting for him﻿—waiting, waiting. Dickie knew what it meant to wait.
+
+He went out into the street, and asked the first good-natured-looking loafer he saw the way to Gravesend.
+
+===Chinese===
+
+「凯丝（Cath），」罗森贝格先生正说着——「凯丝，打发人送下去，『保证迅速送到』。」
+
+那位小姐正说着——「非常抱歉，先生；这是一个误会。」
+
+就在这两个人声音奏出的乐声里，迪基贴着葡萄和瓜悄悄往前挪，一手扒着搁它们的架子，免得拐杖笃笃的点地声招人注意。
+
+他悄悄地、慢慢地，从摆满玫瑰的橱窗和装点着门口另一侧的那一大堆香蕉中间过去，一拐弯，把胳膊架在拐杖上，拔腿就没命地顺着一条带顶棚的拱廊跑；拐过拱廊的弯，发现自己置身在一片筐子、大车和蔬菜的荒野里，便在筐子中间钻进钻出，踩过掉落的白菜叶，从马鼻子底下穿过去，找到一条僻静的街，一处更僻静的过街门洞，掏出小刀——这场冒险不管怎么收场，这把刀总归是白赚的——准备把比尔先生扣在他腰上的那条腰带里的钱割出来。
+
+可是腰带不在身上！是他掉在什么地方了？还是他和马卡姆在那蒙眬天色里匆匆忙忙穿衣裳，忘了给他系上？他不知道。他只晓得腰带没在他身上，他孤零零一个人在伦敦，身无分文，而在格雷夫森德，他的爸爸在等他——等着，等着。等待是什么滋味，迪基是懂的。
+
+他走到街上，看见头一个面相和善的游手好闲的家伙，就问去格雷夫森德的路。
+
+===Original===
+
+“Way to your grandmother,” said the loafer; “don’t you come saucing of me.”
+
+“But which is the way?” said Dickie.
+
+The man looked hard at him and then pointed with a grimy thumb over his shoulder.
+
+“It’s thirty mile if it’s a yard,” he said. “Got any chink?”
+
+“I lost it,” said Dickie. “My farver’s there awaitin’ for me.”
+
+===Chinese===
+
+「去问你奶奶吧，」那闲汉说；「少跑来跟我耍贫嘴。」
+
+「可到底是哪条道儿呀？」迪基说。
+
+那汉子使劲打量了他一番，然后用一只污黑的拇指朝肩膀后头一指。
+
+「少说也有三十英里，」他说。「身上有现钱吗？」
+
+「钱丢了，」迪基说。「我爸爸在那儿等着我呢。」
+
+===Original===
+
+“Garn!” said the man; “you don’t kid me so easy.”
+
+“I ain’t arstin’ you for anything except the way,” said Dickie.
+
+“More you ain’t,” said the man, hesitated, and pulled his hand out of his pocket. “Ain’t kiddin’? Sure? Father at Gravesend? Take your Bible?”
+
+“Yuss,” said Dickie.
+
+“Then you take the first to the right and the first to the left, and you’ll get a blue bus as’ll take you to the Elephant. That’s a bit of the way. Then you arst again. And ’ere﻿—this’ll pay for the bus.” He held out coppers.
+
+===Chinese===
+
+「去你的吧！」那汉子说；「你想哄我，可没那么容易。」
+
+「我不跟你讨别的，就讨条道儿，」迪基说。
+
+「你才不讨呢，」那汉子说着，犹豫了一下，把手从口袋里抽出来。「不是哄人？真格的？爸爸在格雷夫森德？敢按着圣经起誓？」
+
+「是，」迪基说。
+
+「那你见着头一条街往右拐，再一条往左拐，就能搭上一辆蓝色的公共汽车，把你拉到大象城堡（the Elephant and Castle）去。那能顶一段路。到了再问。喏——这个够你坐车了。」他掏出几枚铜子儿。
+
+===Original===
+
+This practical kindness went to Dickie’s heart more than all the kisses of the young ladies in the flower-shop. The tears came into his eyes.
+
+“Well, you *are* a pal, and no error,” he said. “Do the same for you some day,” he added.
+
+The lounging man laughed.
+
+“I’ll hold you to that, matey,” he said; “when you’re a-ridin’ in yer carriage an’ pair p’raps you’ll take me on ter be yer footman.”
+
+===Chinese===
+
+这份实实在在的好心，比花铺里那些小姐的亲吻更打动了迪基的心窝。他眼里涌上了泪水。
+
+「嘿，你*真*够朋友，错不了，」他说。「哪天我也照样帮你，」他添了一句。
+
+那个游游荡荡的汉子笑了。
+
+「这话我可记下了，好伙计，」他说；「等你坐上马车、套着一对马，说不定倒要我给你当跟班呢。」
+
+===Original===
+
+“When I am, I will,” said Dickie, quite seriously. And then they both laughed.
+
+The Elephant and Castle marks but a very short stage of the weary way between London and Gravesend. When he got out of the tram Dickie asked the way again, this time of a woman who was selling matches in the gutter. She pointed with the blue box she held in her hand.
+
+“It’s a long way,” she said, in a tired voice; “nigh on thirty mile.”
+
+===Chinese===
+
+「到那天我就这么办，」迪基说得一本正经。随后两个人都笑了。
+
+「大象城堡」不过是伦敦与格雷夫森德之间这条累人的长路上短短的一程。他下了电车，迪基又问路，这回问的是一个蹲在街沟里卖火柴的女人。她拿手里攥着的蓝色小匣子一指。
+
+「远着呢，」她用疲惫的声音说；「将近三十英里呢。」
+
+===Original===
+
+“Thank you, missis,” said Dickie, and set out, quite simply, to walk those miles﻿—nearly thirty. The way lay down the Old Kent Road, and presently Dickie was in familiar surroundings. For the Old Kent Road leads into the New Cross Road, and that runs right through the yellow brick wilderness where Dickie’s aunt lived. He dared not follow the road through those well-known scenes. At any moment he might meet his aunt. And if he met his aunt﻿ ﻿… he preferred not to think of it.
+
+Outside the Marquis of Granby stood a van, and the horses’ heads were turned away from London. If one could get a lift? Dickie looked anxiously to right and left, in front and behind. There were wooden boxes in the van, a lot of them, and on the canvas of the tilt was painted in fat, white letters﻿—
+
+> Fry’s Tonic
+> The Only Cure
+
+===Chinese===
+
+「谢谢您，太太，」迪基说，然后简简单单地上了路，要一步一步把那段路走完——将近三十英里。路顺着旧肯特路（the Old Kent Road）下去，不一会儿，迪基就置身在熟识的环境里了。因为旧肯特路通进纽克罗斯路（the New Cross Road），纽克罗斯路正穿过那片黄砖头的荒原，迪基的姨妈就住在那荒原里。他可不敢顺着大路穿过那些熟门熟路的地方。说不准哪一刻就会撞上姨妈。要是撞上了姨妈——他情愿不去想它。
+
+「格兰比侯爵」酒馆（the Marquis of Granby）门外停着一辆大篷车，马头背着伦敦的方向。要是能搭一段车呢？迪基焦急地左右前后张望。车上装着木箱，好大的一堆，篷车的帆布上用肥肥的白字漆着——
+
+> 弗里氏补药
+> 唯一特效药
+
+===Original===
+
+There would be room on the top of the boxes﻿—they did not reach within two feet of the tilt.
+
+Should he ask for a lift, when the carter came out of the Marquis? Or should he, if he could, climb up and hide on the boxes and take his chance of discovery on the lift? He laid a hand on the tailboard.
+
+“Hi, Dickie!” said a voice surprisingly in his ear; “that you?”
+
+Dickie owned that it was, with the feeling of a trapped wild animal, and turned and faced a boy of his own age, a schoolfellow﻿—the one, in fact, who had christened him “Dot-and-go-one.”
+
+===Chinese===
+
+木箱顶上还搁得下人——箱子顶离车篷还差着两英尺呢。
+
+等赶车的从「侯爵」酒馆里出来，他该开口讨个搭车呢？还是只要他能行，就自己爬上去，藏身在木箱上头，冒着被发觉的危险搭这一程？他一只手已经搭上了车尾挡板。
+
+「嘿，迪基！」一个声音出其不意地贴着他耳朵说；「是你吗？」
+
+迪基认下了是自己，心里像一头被堵进陷阱的野兽；一转身，面对的是个跟他同岁的男孩，一位同学——说起来，正是给他起「笃一步」（Dot-and-go-one）这个绰号的那一位。
+
+===Original===
+
+“Oh, what a turn you give me!” he said; “thought you was my aunt. Don’t you let on you seen me.”
+
+“Where you been?” asked the boy curiously.
+
+“Oh, all about,” Dickie answered vaguely. “Don’t you tell me aunt.”
+
+“Yer aunt? Don’t you know?” The boy was quite contemptuous with him for not knowing.
+
+“Know? No. Know what?”
+
+===Chinese===
+
+「哦，你倒吓了我好一大跳！」他说；「我还当是我姨妈呢。你可别露口风，说你见过我。」
+
+「你上哪儿去了？」男孩好奇地问。
+
+「哦，到处走了走，」迪基含含糊糊地答。「别告诉我姨妈。」
+
+「你姨妈？你不知道？」男孩见他连这都不知道，好生瞧不起他。
+
+「知道？不知道。知道什么？」
+
+===Original===
+
+“She shot the moon﻿—old Hurle moved her; says he don’t remember where to. She give him a pint to forget’s what I say.”
+
+“Who’s livin’ there now?” Dickie asked, interest in his aunt’s address swallowed up in a sudden desperate anxiety.
+
+“No one don’t live there. It’s shut up to let apply Roberts 796 Broadway,” said the boy. “I say, what’ll you do?”
+
+“I don’t know,” said Dickie, turning away from the van, which had abruptly become unimportant. “Which way you goin’?”
+
+“Down home﻿—go past your old shop. Coming?”
+
+===Chinese===
+
+「她来了个连夜开溜，房钱都没结——老赫尔（Hurle）把她撵走的；说是他自己也想不起来她搬去了哪儿。要我说呀，是她塞给他一品脱酒，才叫他记不起来的。」
+
+「如今谁住在那儿？」迪基问。他本来还惦着姨妈的去向，这会儿一股突然涌上来的、急得要命的焦灼把它整个儿吞没了。
+
+「谁也不在那儿住。房子锁了招租，要租去问百老汇街 796 号的罗伯茨（Roberts），」男孩说。「哎，你打算怎么办？」
+
+「不知道，」迪基说着，从大车旁边转过身去——那车忽然变得毫不相干了。「你往哪边走？」
+
+「回家去——打你那家老铺子门前过。一块儿走不？」
+
+===Original===
+
+“No,” said Dickie. “So long﻿—see you again some day. I got to go this way.” And he went it.
+
+All the same the twilight saw him creeping down the old road to the house whose backyard had held the rabbit-hutch, the garden where he had sowed the parrot food, and where the moonflowers had come up so white and beautiful. What a long time ago! It was only a month really, but all the same, what a long time!
+
+The news of his aunt’s departure had changed everything. The steadfast desire to get to Gravesend, to find his father, had given way, at any rate for the moment, to a burning anxiety about Tinkler and the white stone. Had his aunt found them and taken them away? If she hadn’t and they were still there, would it not be wise to get them at once? Because of course someone else might take the house and find the treasures. Yes, it would certainly be wise to go tonight, to get in by the front window﻿—the catch had always been broken﻿—to find his treasures, or at any rate to make quite sure whether he had lost them or not.
+
+No one noticed him as he came down the street, very close to the railings. There are so many boys in the streets in that part of the world. And the front window went up easily. He climbed in, dragging his crutch after him.
+
+===Chinese===
+
+「不走那边，」迪基说。「回见——往后总有再见面的一天。我得走这边。」他就走了这边。
+
+尽管如此，暮色还是看见他顺着那条老路，朝那座后院里搁过兔笼的房子溜溜地走去——他播过鹦鹉食（parrot food）的园子就在那儿，月光花就是从那园子里长出来的，长得又白又美。那是多久以前的事啦！其实不过一个月，可不管怎么说，多久啦！
+
+姨妈搬走的消息把一切全改变了。到格雷夫森德去、去找爸爸的那份铁定了的心愿，至少眼下这一时，已经让了位——让给对叮铃和白石头的那股火烧火燎的焦灼。姨妈是不是发现了它们、把它们拿走了？要是她没拿，东西还在那儿，立刻把它们取走，岂不是顶聪明的做法？因为当然啦，说不定别人就会住进这房子，把这些宝贝翻出来。对，今晚就去，那准是稳妥的：从前窗爬进去——那个插销从来就是坏的——把他的宝贝找回来，或者至少彻彻底底弄清楚，它们到底是丢了还是没丢。
+
+他贴着栏杆溜下街去，没有人留意他。在那片地界儿，街上的孩子多的是。前窗轻轻松松就推上去了。他拖着拐杖，爬了进去。
+
+===Original===
+
+He got upstairs very quickly, on hands and knees, went straight to the loose board, dislodged it, felt in the hollow below. Oh, joy! His hands found the soft bundle of rags that he knew held Tinkler and the seal. He put them inside the front of his shirt and shuffled down. It was not too late to do a mile or two of the Gravesend road. But the moonflower﻿—he would like to have one more look at that.
+
+He got out into the garden﻿—there stood the stalk of the flower very tall in the deepening dusk. He touched the stalk. It was dry and hard﻿—three or four little dry things fell from above and rattled on his head.
+
+“Seeds, o’ course,” said Dickie, who knew more about seeds now than he had done when he saved the parrot seeds. One does not tramp the country for a month, at Dickie’s age, without learning something about seeds.
+
+He got out the knife that should have cut the string of the basket in the train, opened it and cut the stalk of the moonflower, very carefully so that none of the seeds should be, and only a few were, lost. He crept into the house holding the stalk upright and steady as an acolyte carries a processional cross.
+
+===Chinese===
+
+他手脚并用地爬上楼，快得很，直奔那块松动的地板，把它撬开，往底下的空膛里摸索。哦，欢喜！他的手摸到了那团软软的破布包——他知道，里头包着叮铃和印章（the seal）。他把它们塞进衬衫前襟，趿趿地下了楼。这时候还来得及在格雷夫森德的路上走上三两英里。可是那株月光花——他想再多看它一眼。
+
+他走到园子里——暮色越来越沉，那株花的花茎直挺挺地立着，好高。他摸了摸花茎。干的，硬的——上头掉下三四个小干东西，在他头顶上刷刷直响。
+
+「是籽儿，这还用说，」迪基说。他如今懂得的籽儿上的学问，比他攒鹦鹉食那会儿多多了。像迪基这般年纪，在乡野间流浪上一个月，免不得要学下一些籽儿的道理。
+
+他掏出那把本该在火车上割筐绳的小刀，打开来，把月光花的花茎割下来，小心得不能再小心，务要一颗籽也不掉——到底掉下去的，也不过寥寥几颗。他擎着花茎，笔直，平稳，像辅祭捧着游行的十字架那样，悄悄进了屋。
+
+===Original===
+
+The house was quite dark now, but a street lamp threw its light into the front room, bare, empty, and dusty. There was a torn newspaper on the floor. He spread a sheet of it out, kneeled by it and shook the moonflower head over it. The seeds came rattling out﻿—dozens and dozens of them. They were bigger than sunflower seeds and flatter and rounder, and they shone like silver, or like the pods of the plant we call honesty.
+
+“Oh, beautiful, beautiful!” said Dickie, letting the smooth shapes slide through his fingers. Have you ever played with mother-of-pearl card counters? The seeds of the moonflower were like those.
+
+He pulled out Tinkler and the seal and laid them on the heap of seeds. And then knew quite suddenly that he was too tired to travel any further that night.
+
+===Chinese===
+
+屋里这会儿全黑了，可是街灯把光照进前屋——屋里空落落的，一无所物，蒙着灰。地上有一张破报纸。他铺开一页，跪在旁边，把月光花的头颅朝报纸上抖。籽儿哗啦啦地落下来——一打又一打。它们比葵花籽大些，更扁些，也更圆些，亮得像银子，或者像我们唤作「银扇」（honesty）的那种植物的荚壳。
+
+「哦，真美，真美！」迪基说，让那些光滑的小东西从指缝里滑过去。你玩过珠母贝的牌筹没有？月光花的籽儿就像那东西。
+
+他掏出叮铃和印章，摆在那一堆籽儿上。随后忽然明白过来：他累透了，今晚再也走不动了。
+
+===Original===
+
+“I’ll doss here,” he said; “there’s plenty papers”﻿—he knew by experience that, as bedclothes, newspapers are warm, if noisy﻿—“and get on in the morning afore people’s up.”
+
+He collected all the paper and straw﻿—there was a good deal littered about in the house﻿—and made a heap in the corner, out of the way of the window. He did not feel afraid of sleeping in an empty house, only very lordly and magnificent because he had a whole house to himself. The food still left in his pockets served for supper, and you could drink quite well at the washhouse tap by putting your head under and turning it on very slowly.
+
+And for a final enjoyment he laid out his treasures on the newspaper﻿—Tinkler and the seal in the middle and the pearly counters arranged in patterns round them, circles and squares and oblongs. The seeds lay very flat and fitted close together. They were excellent for making patterns with. And presently he made, with triple lines of silvery seeds, a six-pointed star, something like this﻿—
+
+with the rattle and the seal in the middle, and the light from the street lamp shone brightly on it all.
+
+“That’s the prettiest of the lot,” said Dickie Harding, alone in the empty house.
+
+And then the magic began.
+
+===Chinese===
+
+「我就在这儿过夜，」他说；「报纸多着呢」——凭经验他知道，报纸当被褥，暖和是暖和，就是吵人——「明儿一早，赶在人家起身之前就上路。」
+
+他把屋里的报纸和稻草归拢起来——屋里散落着好不少——在墙角堆作一堆，避着窗户。睡在一座空房子里，他并不害怕，只觉得自己好不威风、好不了得，因为整整一座房子都归了他一个人。口袋里剩下的吃食当了晚饭；水也喝得挺好——把头凑到洗衣房的水龙头底下，把开关拧得极慢极慢就行。
+
+最后一件乐子，是他把宝贝们在报纸上摆开——叮铃和印章摆在正当中，珠光光的籽儿在四周围出种种花样，圆形、方形、长条形。籽儿躺得平平的，挨得紧紧的，摆花样真是再好没有。不多一会儿，他用三道银亮亮的籽儿线摆出一颗六角星，就像这样——
+
+摇铃和印章摆在正中，街灯的光亮堂堂地照着这一切。
+
+「这一颗是里头顶美的，」迪基·哈丁说，独自一个人，在空房子里。
+
+接着，魔法开始了。
+
+## IV Which Was the Dream? / 第四章 哪一个才是梦？
+
+===Original===
+The two crossed triangles of white seeds, in the midst Tinkler and the white seal, lay on the floor of the little empty house, grew dim and faint before Dickie's eyes, and his eyes suddenly smarted and felt tired so that he was very glad to shut them. He had an absurd fancy that he could see, through his closed eyelids, something moving in the middle of the star that the two triangles made. But he knew that this must be nonsense, because, of course, you cannot see through your eyelids. His eyelids felt so heavy that he could not take the trouble to lift them even when a voice spoke quite near him. He had no doubt but that it was the policeman come to "take him up" for being in a house that was not his.
+
+"Let him," said Dickie to himself. He was too sleepy to be afraid.
+
+But for a policeman, who is usually of quite a large pattern, the voice was unusually soft and small. It said briskly—
+
+"Now, then, where do you want to go to?"
+
+"I ain't particular," said Dickie, who supposed himself to be listening to an offer of a choice of police-stations.
+
+===Chinese===
+两串白籽摆成的两只三角交叉叠在一处，正中间是叮铃（Tinkler）和白印章，躺在那座空空的小屋的地板上，在迪基（Dickie）眼前渐渐暗淡、模糊下去；他的眼睛忽然刺痛起来，又酸又乏，他巴不得赶紧闭上。他有个荒唐的幻想，觉得自己能隔着阖上的眼皮，看见两三角拼成的那颗星的中央有什么东西在动。可他知道这准是胡思乱想，因为隔着眼皮当然是看不见的。眼皮沉极了，他连费点力气抬一抬都懒得，就在一个声音在他近旁说话的时候也懒得抬。他毫不怀疑，那是警察来「抓他走」了——谁叫他在一栋不属于他的房子里待着。
+
+「随他去吧，」迪基自言自语。他困得连怕都怕不动了。
+
+只是警察向来是顶大一号的身量，这嗓音却出奇地又轻又细。它脆生生地说——
+
+「喏，说吧，你想上哪儿去？」
+
+「我无所谓，」迪基说，他只当人家是请他挑一家警察局。
+
+===Original===
+There were whispers—two small and soft voices. They made a sleepy music.
+
+"He's more yours than mine," said one.
+
+"You're more his than I am," said the other.
+
+"You're older than I am," said the first.
+
+"You're stronger than I am," said the second.
+
+"Let's spin for it," said the first voice, and there was a humming sound ending in a little tinkling fall.
+
+===Chinese===
+接着是悄悄话——两个又细又软的声音。它们合成一支催人入睡的音乐。
+
+「他属你的份儿多，属我的少，」一个说。
+
+「你属他的份儿多，属我的少，」另一个说。
+
+「你比我年长，」头一个说。
+
+「你比我有力气，」第二个说。
+
+「咱们转一下，凭运气定吧，」头一个声音说；跟着响起一阵嗡嗡声，末了「叮」的一声，轻轻落定。
+
+===Original===
+"That settles it," said the second voice—"here?"
+
+"And when?"
+
+"Three's a good number."
+
+Then everything was very quiet, and sleep wrapped Dickie like a soft cloak. When he awoke his eyelids no longer felt heavy, so he opened them. "That was a rum dream," he told himself, as he blinked in broad daylight.
+
+===Chinese===
+「就这么定了，」第二个声音说——「就在这儿？」
+
+「在什么时候？」
+
+「三是个好数目。」
+
+随后一切都静悄悄的，睡眠像一件柔软的斗篷，把迪基裹了起来。他醒来时眼皮不再发沉，便睁开了眼睛。「好一个怪梦，」他在大白天里眨着眼睛，对自己说。
+
+===Original===
+He lay in bed—a big, strange bed—in a room that he had never seen before. The windows were low and long, with small panes, and the light was broken by upright stone divisions. The floor was of dark wood, strewn strangely with flowers and green herbs, and the bed was a four-post bed like the one he had slept in at Talbot House; and in the green curtains was woven a white pattern, very like the thing that was engraved on Tinkler and on the white seal. On the coverlet lavender and other herbs were laid. And the wall was hung with pictures done in needlework—tapestry, in fact, though Dickie did not know that this was its name. All the furniture was heavily built of wood heavily carved. An enormous dark cupboard or wardrobe loomed against one wall. High-backed chairs with tapestry seats were ranged in a row against another. The third wall was almost all window, and in the fourth wall the fireplace was set with a high-hooded chimney and wide, open hearth.
+
+Near the bed stood a stool, or table, with cups and bottles on it, and on the necks of the bottles parchment labels were tied that stuck out stiffly. A stout woman in very full skirts sat in a large armchair at the foot of the bed. She wore a queer white cap, the like of which Dickie had never seen, and round her neck was a ruff which reminded him of the cut-paper frills in the ham and beef shops in the New Cross Road.
+
+"What a curious dream!" said Dickie.
+
+The woman looked at him.
+
+===Chinese===
+他躺在床上——一张又大又陌生的床——在一间他从来没有见过的屋子里。窗户又低又长，镶着小格玻璃，窗光被直立的石窗芯分割成一绺一绺。地板是深色的木头，奇怪地撒满了鲜花和青草；床是一张四柱大床，同他在塔尔博特府（Talbot House）睡过的那张一样；绿帐子上织着白色的花纹，同刻在叮铃上、刻在白印章上的那个图案非常相像。床罩上铺着薰衣草和别的香草。墙上挂着针线绣出来的画——其实那叫挂毯，只是迪基不知道它叫这个名字。所有的家具都是厚实的木头打成的，雕着繁重的花饰。一堵墙边阴沉沉地立着一个巨大的黑橱柜——或者叫衣橱。另一堵墙边摆着一列高背椅，椅面上绷着织锦。第三堵墙几乎全是窗户，第四堵墙里砌着壁炉，烟囱罩高高拱起，炉膛又宽又敞。
+
+床边立着一张小凳，或者说是小桌，上头放着杯子和瓶子；瓶颈上系着羊皮纸的标签，硬挺挺地戳出来。一个身材敦实的妇人坐在床脚的大扶手椅里，裙子鼓得非常饱满。她戴着一顶古怪的白帽子，迪基从没见过那样的帽子；脖子上围着一圈轮状皱领（ruff），让他想起纽克罗斯路（New Cross Road）上火腿牛肉铺里那种纸剪的荷叶边。
+
+「好古怪的梦！」迪基说。
+
+那妇人瞧着他。
+
+===Original===
+"So thou'st found thy tongue," she said; "folk must look to have curious dreams who fall sick of the fever. But thou'st found thy tongue at last—thine own tongue, not the wandering tongue that has wagged so fast these last days."
+
+"But I thought I was in the front room at—" Dickie began.
+
+"Thou'rt here," said she; "the other is the dream. Forget it. And do not talk of it. To talk of such dreams brings misfortune. And 'tis time for thy posset."
+
+She took a pipkin from the hearth, where a small fire burned, though it was summer weather, as Dickie could see by the green treetops that swayed and moved outside in the sun, poured some gruel out of it into a silver basin. It had wrought roses on it and "Drink me and drink again" in queer letters round the rim; but this Dickie only noticed later. She poured white wine into the gruel, and, having stirred it with a silver spoon, fed Dickie as one feeds a baby, blowing on each spoonful to cool it. The gruel was very sweet and pleasant. Dickie stretched in the downy bed, felt extremely comfortable, and fell asleep again.
+
+===Chinese===
+「你这会儿寻回自己的舌头了，」她说；「害热病的人，原就该当心做些古怪的梦。可你到底把舌头找回来了——找的是你自己的舌头，不是前几日那张嘀嘀咕咕、快得不得了的游荡舌头。」
+
+「可我记得我是在——的前屋里……」迪基刚开口。
+
+「你在这儿，」她说；「另一样才是梦。忘了它，也别去提它。提这样的梦要招灾的。你的甜奶糊（posset）也该喝了。」
+
+她从炉边取过一只小陶罐——炉膛里生着一小簇火，虽说时令正是夏天，这一点迪基从窗外阳光下摇曳摆动的绿树梢上看得出来——舀了几勺麦糊，倒进一只银盆。盆上錾着玫瑰花纹，盆沿一圈古怪的字：「喝我一口，再喝一口」；不过这是迪基后来才留心到的。她往麦糊里掺了白葡萄酒，拿银匙搅匀，然后像喂婴儿那样喂迪基，每一勺都先吹一吹，把它吹凉。麦糊又甜又可口。迪基在鸭绒床里伸了个懒腰，觉得舒服极了，随后又睡着了。
+
+===Original===
+Next time he awoke it was with many questions. "How'd I come 'ere? 'Ave I bin run over agen? Is it a hospital? Who are you?"
+
+"Now don't you begin to wander again," said the woman in the cap. "You're here at home in the best bed in your father's house at Deptford. And you've had the plague-fever. And you're better. Or ought to be. But if you don't know your own old nurse—"
+
+"I never 'ad no nurse," said Dickie, "old nor new. So there. You're a-takin' me for some other chap, that's what it is. Where did you get hold of me? I never bin here before."
+
+"Don't wander, I tell you," repeated the nurse briskly. "You lie still and think, and you'll see you'll remember me very well. Forget your old nurse—why, you will tell me next that you've forgotten your own name."
+
+===Chinese===
+下一回他醒来，带着一肚子的问题。「我怎么到这儿来的？我又让车轧了吗？这儿是医院吗？你是谁？」
+
+「喏，你可别又说胡话了，」戴帽子的妇人说。「你是在家里，睡在你爸爸德普特福德家里最好的那张床上。你害的是瘟热病。你好些了。或者说，该好些了。可你连自己的老奶妈都不认得——」
+
+「我从来就没有过奶妈，」迪基说，「老奶妈新奶妈都没有。就是这样。你是把我当成别的什么人了，就是这么回事。你打哪儿把我弄来的？我以前从来没来过这儿。」
+
+「叫你别胡说，」奶妈又干干脆脆地说了一遍。「你安安静静躺着想一想，就会明白你把奶妈记得清清楚楚。老奶妈都忘了——嘿，下一句你怕要跟我说，连自己的名字也忘了。」
+
+===Original===
+"No, I haven't," said Dickie.
+
+"What is it, then?" the nurse asked, laughing a fat, comfortable laugh.
+
+Dickie's reply was naturally "Dickie Harding."
+
+"Why," said the nurse, opening wide eyes at him under gray brows, "you *have* forgotten it. They do say that the fever hurts the memory, but this beats all. Dost mean to tell me the fever has mazed thy poor brains till thou don't know that thy name's Richard ————?" And Dickie heard her name a name that did not sound to him at all like Harding.
+
+===Chinese===
+「没有，名字我可没忘，」迪基说。
+
+「那你说是什么？」奶妈问，笑得又丰满又舒坦。
+
+迪基的回答自然是「迪基·哈丁（Dickie Harding）」。
+
+「哎呀，」奶妈说，灰眉毛底下睁圆了眼睛看他，「你*真的*把它忘了。人家都说热病伤记性，可你这伤得也太离谱了。你是要说，热病把你那可怜的脑子搅糊涂了，糊涂到连你叫理查德·——都不知道了？」迪基听见她说出一个名字，那名字在他听来，一点也不像「哈丁」。
+
+===Original===
+"Is that my name?" he asked.
+
+"It is indeed," she answered.
+
+Dickie felt an odd sensation of fixedness. He had expected when he went to sleep that the dream would, in sleep, end, and that he would wake to find himself alone in the empty house at New Cross. But he had wakened to the same dream once more, and now he began to wonder whether he really belonged here, and whether this were the real life, and the other—the old, sordid, dirty New Cross life—merely a horrid dream, the consequence of his fever. He lay and thought, and looked at the rich, pleasant room, the kind, clear face of the nurse, the green, green branches of the trees, the tapestry and the rushes. At last he spoke.
+
+===Chinese===
+「那是我的名字吗？」他问。
+
+「一点不错，」她答道。
+
+迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
+
+===Original===
+"Nurse," said he.
+
+"Ah! I thought you'd come to yourself," she said. "What is it, my dearie?"
+
+"If I am really the name you said, I've forgotten it. Tell me all about myself, will you, Nurse?"
+
+"I thought as much," she muttered, and then began to tell him wonderful things.
+
+She told him how his father was Sir Richard—the King had made him a knight only last year—and how this place where they now were was his father's country house. "It lies," said the nurse, "among the pleasant fields and orchards of Deptford." And how he, Dickie, had been very sick of the pestilential fever, but was now, thanks to the blessing and to the ministrations of good Dr. Carey, on the high road to health.
+
+===Chinese===
+「奶妈，」他说。
+
+「啊！我就说你要醒过神儿来了，」她说。「什么事，我的心肝儿？」
+
+「要是我真是你说的那个名字，那我把它忘了。把我自己的事从头讲给我听，好不好，奶妈？」
+
+「我就知道是这样，」她咕哝道，跟着便讲起一桩桩奇事来。
+
+她告诉他，他的爸爸是理查德爵士——那是国王去年才刚封的——如今他们待的这地方，是他爸爸的乡间宅邸。「它坐落，」奶妈说，「在德普特福德可爱的田野和果园当中。」还告诉他，他迪基害的那场瘟热病原本凶险得很，如今托上天的福，又蒙好心的凯里医生（Dr. Carey）精心调理，已经一天好似一天，眼看就要大好了。
+
+===Original===
+"And when you are strong enough," said she, "and the house purged of the contagion, your cousins from Sussex shall come and stay a while here with you, and afterwards you shall go with them to their town house, and see the sights of London. And now," she added, looking out of the window, "I spy the good doctor a-coming. Make the best of thyself, dear heart, lest he bleed thee and drench thee yet again, which I know in my heart thou'rt too weak for it. But what do these doctors know of babes? Their medicines are for strong men."
+
+The idea of bleeding was not pleasant to Dickie, though he did not at all know what it meant. He sat up in bed, and was surprised to find that he was not nearly so tired as he thought. The excitement of all these happenings had brought a pink flush to his face, and when the doctor, in a full black robe and black stockings and a pointed hat, stood by his bedside and felt his pulse, the doctor had to own that Dickie was almost well.
+
+"We have wrought a cure, Goody," he said; "thou and I, we have wrought a cure. Now kitchen physic it is that he needs—good broth and gruel and panada, and wine, the Rhenish and the French, and the juice of the orange and the lemon, or, failing those, fresh apple-juice squeezed from the fruit when you shall have brayed it in a mortar. Ha, my cure pleases thee? Well, smell to it, then. 'Tis many a day since thou hadst the heart to."
+
+He reached the gold knob of his cane to Dickie's nose, and Dickie was surprised to find that it smelled sweet and strong, something like grocers' shops and something like a chemist's. There were little holes in the gold knob, such as you see in the tops of pepper castors, and the scent seemed to come through them.
+
+===Chinese===
+「等你身子骨壮实了，」她说，「等宅子里的病气除干净了，你在萨塞克斯（Sussex）的表亲们就要来，跟你在这儿住上一阵子；往后你再跟他们回他们城里的宅子去，见识见识伦敦。瞧，」她朝窗外一望，又添了一句，「好医生来了。宝贝儿，把精神头儿抖擞起来，省得他又给你放血、又给你灌药——我心里明白，你那点力气受不了。可这些医生哪里懂得小孩子？他们的药是给壮汉配的。」
+
+放血这话叫迪基听着不痛快，虽然他压根儿不知道那是什么意思。他在床上坐起身来，吃惊地发现自己远不像原先想的那么乏。这一连串新鲜事让他脸上泛起了粉红的光；等到那位穿一身黑袍、黑袜、戴一顶尖帽子的医生站到床边替他号脉，医生也不得不承认，迪基差不多好了。
+
+「大娘，咱们把病治好了，」他说；「你和我，咱们把病治好了。眼下他要的是家常的补养——好肉汤、好麦糊、好面糊，还有酒，莱茵的酒、法兰西的酒，还有橙子汁、柠檬汁；要是没有这些，就把鲜苹果搁在臼里捣烂，现挤出苹果汁来。哈，我这手治法你可中意？那好，就闻闻这个吧。你有多少日子没这份兴致了。」
+
+他把手杖顶上的金球凑到迪基鼻子跟前，迪基奇怪地闻到一股又甜又冲的香气，有点像杂货铺子，又有点像药剂铺。金球上钻着一些小孔，就跟胡椒瓶盖上那种一样，香气仿佛就是打那些小孔里透出来的。
+
+===Original===
+"What is it?" Dickie asked.
+
+"He has forgotten everything," said the nurse quickly; "'tis the good doctor's pomander, with spices and perfumes in it to avert contagion."
+
+"As it warms in the hand the perfumes give forth," said the doctor. "Now the fever is past there must be a fumigatory. Make a good brew, Goody, make a good brew—amber and nitre and wormwood—vinegar and quinces and myrrh—with wormwood, camphor, and the fresh flowers of the camomile. And musk—forget not musk—a strong thing against contagion. Let the vapor of it pass to and fro through the chamber, burn the herbs from the floor and all sweepings on this hearth; strew fresh herbs and flowers, and set all clean and in order, and give thanks that you are not setting all in order for a burying."
+
+With which agreeable words the black-gowned doctor nodded and smiled at the little patient, and went out.
+
+===Chinese===
+「这是什么？」迪基问。
+
+「他什么都忘光了，」奶妈赶紧说；「这是好医生的金香丸（pomander），里头装着香料和香草，专避病气。」
+
+「金丸在手里一暖，香气就透出来了，」医生说。「热病既然退了，屋里还得上一样熏烟剂（fumigatory）。好好配一味，大娘，好好配——琥珀、硝石、苦艾——醋、榅桲、没药——再加上苦艾、樟脑和新鲜的洋甘菊花。还有麝香——麝香可别忘了——那是对付病气最厉害的东西。让它的热气在屋子里来来回回地走一遍；把地上的香草和一切扫拢来的碎屑，都在这炉膛里烧了；再铺上新鲜的香草和鲜花，把一切收拾得干干净净、齐齐整整，还得谢谢上苍——你们收拾这一切，不是为了出殡。」
+
+黑袍医生说完这些悦耳的话，朝小病人点点头，笑了笑，就出去了。
+
+===Original===
+And now Dickie literally did not know where he was. It was all so difficult. Was he Dickie Harding who had lived at New Cross, and sown the Artistic Parrot Seed, and taken the open road with Mr. Beale? Or was he that boy with the other name whose father was a knight, and who lived in a house in Deptford with green trees outside the windows? He could not remember any house in Deptford that had green trees in its garden. And the nurse had said something about the pleasant fields and orchards. Those, at any rate, were not in the Deptford he knew. Perhaps there were two Deptfords. He knew there were two Bromptons and two Richmonds (one in Yorkshire). There was something about the way things happened at this place that reminded him of that nice Lady Talbot who had wanted him to stay and be her little boy. Perhaps this new boy whose place he seemed to have taken had a real mother of his own, as nice as that nice lady.
+
+The nurse had dropped all sorts of things into an iron pot with three legs, and had set it to boil in the hot ashes. Now it had boiled, and two maids were carrying it to and fro in the room, as the doctor had said. Puffs of sweet, strong, spicy steam rose out of it as they jerked it this way and that.
+
+"Nurse," Dickie called; and she came quickly. "Nurse, have I got a mother?"
+
+===Chinese===
+到了这会儿，迪基是真的不知道自己在哪儿了。这一切太叫人为难。他是那个住在纽克罗斯、种下「艺术鹦鹉」花籽（Artistic Parrot Seed）、跟比尔先生（Mr. Beale）上大路的迪基·哈丁吗？还是那个另有个名字的男孩——爸爸是位爵士，住在德普特福德一栋窗子外头绿树掩映的宅子里？德普特福德哪座宅子的园子里长着绿树，他一个也记不起来。奶妈还说起过可爱的田野和果园。那些至少不在他认识的那个德普特福德。也许世上有两个德普特福德。他知道有两个布朗普顿、两个里士满（有一个在约克郡）。这地方事事发生的那股派头，总叫他想起那位好心的塔尔博特夫人（Lady Talbot）——她曾经要他留下来，做她的小男孩。也许这个他好像顶了位置的男孩，真有一位自己的妈妈，跟那位好心的太太一样和气。
+
+奶妈往一只三条腿的铁锅里投了各式各样的东西，埋在滚烫的灰里煮。这会儿煮开了，两个女仆照医生嘱咐的，抬着它在屋里来来回回地走。她们一颠一晃，锅里就腾起一股股又甜又冲、带着辛香的蒸汽。
+
+「奶妈，」迪基喊；她赶紧过来了。「奶妈，我有妈妈吗？」
+
+===Original===
+She hugged him. "Indeed thou hast," she said, "but she lies sick at your father's other house. And you have a baby brother, Richard."
+
+"Then," said Dickie, "I think I will stay here, and try to remember who I am—I mean who you say I am—and not try to dream any more about New Cross and Mr. Beale. If this is a dream, it's a better dream than the other. I want to stay here, Nurse. Let me stay here and see my mother and my little brother."
+
+"And shalt, my lamb—and shalt," the nurse said.
+
+===Chinese===
+她搂住他。「你自然有，」她说，「不过她害着病，躺在你爸爸另一处宅子里。你还有个小弟弟呢，理查德。」
+
+「那么，」迪基说，「我想我就留在这儿，好好想一想我是谁——我是说，照你说的我是谁——不再去梦见纽克罗斯和比尔先生了。要是这也是一场梦，那它可比另一样好。我要留在这儿，奶妈。让我留在这儿，见见我的妈妈和小弟弟。」
+
+「会的，我的小羊羔——会的，」奶妈说。
+===Original===
+And after that there was more food, and more sleep, and nights, and days, and talks, and silences, and very gradually, yet very quickly, Dickie learned about this new boy who was, and wasn't, himself. He told the nurse quite plainly that he remembered nothing about himself, and after he had told her she would sit by his side by the hour and tell him of things that had happened in the short life of the boy whose place he filled, the boy whose name was *not* Dickie Harding. And as soon as she had told him a thing he found he remembered it—not as one remembers a tale that is told, but as one remembers a real thing that has happened.
+
+And days went on, and he became surer and surer that he was really this other Richard, and that he had only dreamed all that old life in New Cross with his aunt and in the pleasant country roads with Mr. Beale. And he wondered how he could ever have dreamed such things.
+
+Quite soon came the day when the nurse dressed him in clothes strange, but strangely comfortable and fine, and carried him to the window, from which, as he sat in a big oak chair, he could see the green fields that sloped down to the river, and the rigging and the masts of the ships that went up and down. The rigging looked familiar, but the shape of the ships was quite different. They were shorter and broader than the ships that Dickie Harding had been used to see, and they, most of them, rose up much higher out of the water.
+
+===Chinese===
+打那以后，又是更多的吃食，更多的睡眠，一夜连一夜，一天接一天，有说话的时候，也有静默的时候；迪基就这样一点一点地、却又快得很地，弄清了这个新的男孩的事——那既是、又不是他自己的男孩。他老老实实告诉奶妈，他自己的事什么都不记得；说定之后，她就能一连几个钟头坐在他身旁，给他讲那个他顶了位置的男孩短短一生里的事——那个名字*不*叫迪基·哈丁的男孩。她讲过一件事，迪基立刻就发现自己记起来了——不是像记住一个听来的故事那样，而是像记住一桩实实在在发生过的事那样。
+
+日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟姨妈在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
+
+没过多久就到了那一天：奶妈给他换上一身陌生的衣裳，穿在身上却出奇地舒坦、出奇地体面，然后抱他到窗前。他坐在一把大橡木椅上，从窗口望出去，看见碧绿的田野一路斜到河边，看得见上上下下的船只的索具和桅杆。索具瞧着眼熟，船的样子却全然不同。它们比迪基·哈丁看惯的那些船又短又宽，而且大多数从水里拔出来高得多。
+
+===Original===
+"I should like to go and look at them closer," he told the nurse.
+
+"Once thou'rt healed," she said, "thou'lt be forever running down to the dockyard. Thy old way—I know thee, hearing the master mariners' tales, and setting thy purpose for a galleon of thine own and the golden South Americas."
+
+"What's a galleon?" said Dickie. And was told. The nurse was very patient with his forgettings.
+
+===Chinese===
+「我想走近了去看看它们，」他对奶妈说。
+
+「等你养好了，」她说，「你就要成天价往船厂跑了。你的老脾气——我知道你：听老船长们讲航海的故事，立下志向要有一条自己的大帆船（galleon），奔那黄金的南美洲去。」
+
+「大帆船是什么？」迪基问。于是有人讲给他听。奶妈对他这些健忘，一向极有耐心。
+
+===Original===
+He was very happy. There seemed somehow to be more room in this new life than in the old one, and more time. No one was in a hurry, and there was not another house within a quarter of a mile. All green fields. Also he was a person of consequence. The servants called him "Master Richard," and he felt, as he heard them, that being called Master Richard meant not only that the servants respected him as their master's son, but that he was somebody from whom great things were expected. That he had duties of kindness and protection to the servants; that he was expected to grow up brave and noble and generous and unselfish, to care for those who called him master. He felt now very fully, what he had felt vaguely and dimly at Talbot Court, that he was not the sort of person who ought to do anything mean and dishonorable, such as being a burglar, and climbing in at pantry windows; that when he grew up he would be expected to look after his servants and laborers, and all the men and women whom he would have under him—that their happiness and well-being would be his charge. And the thought swelled his heart, and it seemed that he was born to a great destiny. He—little lame Dickie Harding of Deptford—he would hold these people's lives in his hand. Well, he knew what poor people wanted; he had been poor—or he had dreamed that he was poor—it was all the same. Dreams and real life were so very much alike.
+
+So Dickie changed, every hour of every day and every moment of every hour, from the little boy who lived at New Cross among the yellow houses and the ugliness, who tramped the white roads, and slept at the Inn of the Silver Moon, to Richard of the other name who lived well and slept softly, and knew himself called to a destiny of power and helpful kindness. For his nurse had told him that his father was a rich man; and that father's riches would be his one day, to deal with for the good of the men under him, for their happiness and the glory of God. It was a great and beautiful thought, and Dickie loved it.
+
+He loved, indeed, everything in this new life—the shapes and colors of furniture and hangings, the kind old nurse, the friendly, laughing maids, the old doctor with his long speeches and short smiles, his bed, his room, the ships, the river, the trees, the gardens—the very sky seemed cleaner and brighter than the sky that had been over the Deptford that Dickie Harding had known.
+
+===Chinese===
+他快活极了。这新的生活不知怎么竟比旧的那一种宽敞些，时间也多些。没有谁急急忙忙，四分之一英里之内再没有第二户人家。放眼全是绿野。而且他成了个有身份的人。仆人们叫他「理查德少爷」，他听着听着便觉得，被叫作理查德少爷，不单是仆人们把他当主人的儿子敬着，还意味着他是个被人指望成大事的人：他对仆人们怀着仁爱与庇护的责任；人们指望他长大以后勇敢、高贵、慷慨、无私，去照应那些喊他主人的人。他在塔尔博特府（Talbot Court）里模模糊糊、隐隐约约有过的那种感觉，这会儿变得十分真切：他不是那种人，不该去做什么卑下可耻的事，比如当贼，从餐具室的窗户往里爬；人们指望他长大以后照管他的仆人和雇工，照管所有归他统辖的男男女女——他们的安乐康泰，都要交在他手上。这念头叫他心口涨得满满的，他仿佛生来就担着一番大的命数。他——德普特福德瘸腿的小迪基·哈丁——他要把这些人的性命握在自己手里。好啊，穷人缺什么他懂；他穷过——或者说他梦见自己穷过——反正是一回事。梦和实在的生活，原来这样相像。
+
+迪基就这样变化着，每一天的每一个时辰、每一个时辰的每一刻，从那个在纽克罗斯的黄房子和丑陋中间过活、走白土路、睡「银月客栈」的小男孩，变成另一个名字的理查德——住得体面，睡得安稳，知道自己蒙召去担当一种既有权势、又能济人急难的命数。因为奶妈告诉过他，他爸爸是个有钱人；那份家业早晚要归他，好用来造福他手底下的人，为大家的安乐，也为荣耀上帝。这是一个又大又美的念头，迪基爱它。
+
+他当真爱这新生活里的一切——家具和帷幔的样式与颜色，慈祥的老奶妈，亲热爱笑的女仆，那位话讲得长、笑容给得短的老医生，他的床，他的屋子，船，河，树，园子——连天也仿佛比迪基·哈丁认识的那个德普特福德头顶上的天，更干净、更明亮。
+
+===Original===
+And then came the day when the nurse, having dressed him, bade him walk to the window, instead of being carried, as, so far, he had been.
+
+"Where…" he asked, hesitatingly, "where's my…? Where have you put the crutch?"
+
+Then the old nurse laughed.
+
+"Crutch?" she said. "Come out of thy dreams. Thou silly boy! Thou wants no crutch with two fine, straight, strong legs like thou's got. Come, use them and walk."
+
+===Chinese===
+后来有一天，奶妈给他穿好衣裳，叫他不用人抱——像往常那样——自己走到窗前去。
+
+「哪儿……」他迟疑着问，「我的……呢？你把拐杖搁哪儿了？」
+
+老奶妈笑了起来。
+
+「拐杖？」她说，「快从梦里出来吧。傻孩子！你长着这么两条好腿，又直又有劲，要什么拐杖。来，使唤它们，走走看。」
+
+===Original===
+Dickie looked down at his feet. In the old New Cross days he had not liked to look at his feet. He had not looked at them in these new days. Now he looked. Hesitated.
+
+"Come," said the nurse encouragingly.
+
+He slid from the high bed. One might as well try. Nurse seemed to think… He touched the ground with both feet, felt the floor firm and even under them—as firm and even under the one foot as under the other. He stood up straight, moved the foot that he had been used to move—then the other, the one that he had never moved. He took two steps, three, four—and then he turned suddenly and flung himself against the side of the bed and hid his face in his arms.
+
+===Chinese===
+迪基低头看自己的脚。在旧日的纽克罗斯，他不爱看自己的脚。这些新日子里，他也没看过。这一刻他看了。迟疑着。
+
+「来，」奶妈给他鼓劲。
+
+他从高高的床上溜下来。试一试总使得。奶妈好像觉得……他两只脚都落在地上，觉得脚底下的地板又稳又平——一只脚底下跟另一只脚底下一样稳、一样平。他直直地站起身，先动了那只他一直会动的脚——再动另一只，那只他从来没动过的。他走了两步，三步，四步——随后突然转过身，扑在床边上，把脸埋进胳膊里。
+
+===Original===
+"What, weeping, my lamb?" the nurse said, and came to him.
+
+"Oh, Nurse," he cried, clinging to her with all his might. "I dreamed that I was lame! And I thought it was true. And it isn't!—it isn't!—it isn't!"
+
+===Chinese===
+「怎么，哭了吗，我的小羊羔？」奶妈说着走到他跟前。
+
+「哦，奶妈，」他喊道，使出全身力气搂着她。「我梦见自己是瘸腿！我还当它是真的。可它不是！——不是！——不是！」
+
+===Original===
+---
+
+Quite soon Dickie was able to walk downstairs and out into the garden along the grassy walks and long alleys where fruit trees trained over trellises made such pleasant green shade, and even to try to learn to play at bowls on the long bowling-green behind the house. The house was by far the finest house Dickie had ever been in, and the garden was more beautiful even than the garden at Talbot Court. But it was not only the beauty of the house and garden that made Dickie's life a new and full delight. To limp along the leafy ways, to crawl up and down the carved staircase would have been a pleasure greater than any Dickie had ever known; but he could leap up and down the stairs three at a time, he could run in the arched alleys—run and jump as he had seen other children do, and as he had never thought to do himself. Imagine what you would feel if you had lived wingless all your life among people who could fly. That is how lame people feel among us who can walk and run. And now Dickie was lame no more.
+
+His feet seemed not only to be strong and active, but clever on their own account. They carried him quite without mistake to the blacksmith's at the village on the hill—to the centre of the maze of clipped hedges that was the centre of the garden, and best of all they carried him to the dockyard.
+
+Girls like dolls and tea-parties and picture-books, but boys like to see things made and done; else how is it that any boy worth his salt will leave the newest and brightest toys to follow a carpenter or a plumber round the house, fiddle with his tools, ask him a thousand questions, and watch him ply his trade? Dickie at New Cross had spent many an hour watching those interesting men who open square trapdoors in the pavement and drag out from them yards and yards of wire. I do not know why the men do this, but every London boy who reads this will know.
+
+===Chinese===
+---
+
+没过多久，迪基就能自己走下楼，走进园子，沿着草径和一条条长长的绿廊散步了——果树攀着棚架，搭出多凉快的绿荫；他甚至试着学在后院那块长条的滚木球场上玩滚木球。这座宅子是迪基进过的宅子里顶好的一座，园子比塔尔博特府的还要美。可是叫迪基的日子焕然一新、处处欢喜的，还不单是宅子和园子的美。在浓荫夹道里慢慢走，在雕花楼梯上一步一级地爬上爬下，本已是迪基从没尝过的最大的乐子；可如今他能一步三级地蹦上蹦下，能在拱形的绿廊里奔跑——跑啊跳啊，就像他从前看别人家孩子那样，他自己从不敢想也能这样。你想想看：假如你一辈子没有翅膀，却活在会飞的人中间，你是什么滋味。瘸腿的人活在能走能跑的我们中间，就是那个滋味。而如今，迪基不再瘸了。
+
+他那两只脚，不但结实、灵便，仿佛自己就长了心眼儿。它们分毫不差地把他带到山冈上村子的铁匠铺——带到那座修剪绿篱拼成的迷宫的中心，那正是全园的心脏；而顶好的是，它们把他带去了船厂。
+
+女孩子喜欢洋娃娃、茶会和图画书，男孩子却喜欢看人造东西、看人做事情；不然的话，随便哪个像样的男孩，怎么会撇下最新最亮的玩具，跟着一个木匠或水管匠满宅子转，摆弄他的家伙什儿，问他一千个问题，看他做他的手艺？纽克罗斯的迪基从前就花了数不清的钟点，看那些有意思的人——他们在人行道上掀开方方的活板门，从里头拽出一码又一码的线缆。我不懂那些人为什么要干这个，可凡读到这里的小伦敦男孩都知道。
+
+===Original===
+And when he got to the dockyard his obliging feet carried him to a man in a great leather apron, busy with great beams of wood and tools that Dickie had never seen. And the man greeted him as an old friend, kissed him on both cheeks—which he didn't expect, and felt much too old for—and spread a sack for him that he might sit in the sun on a big baulk of timber.
+
+"Thou'rt a sight for sore eyes, Master Richard," he said; "it's many a long day since thou was here to pester me with thy questions. And all's strong again—no bones broken? And now I'll teach thee to make a galleon, like as I promised."
+
+"Will you, indeed?" said Dickie, trembling with joy and pride.
+
+"That will I," said the man, and threw up his pointed beard in a jolly laugh. "And see what I've made thee while thou'st been lazying in bed—a real English ship of war."
+
+===Chinese===
+他一进船厂，那双殷勤的脚就把他带到一条大皮围裙跟前：那人正忙着对付大木梁，手里的家伙什儿迪基一件也没见过。那人像老朋友似的招呼他，在他两边脸颊上各亲了一口——这叫他没提防，又觉得自己这么大的人了，受不起——随后给他铺开一条麻袋，好让他坐在太阳底下的一根大方木上。
+
+「理查德少爷，你一来真叫我眼睛发亮，」他说；「多少好日子没见你来缠着我问东问西了。这一回浑身又结实了——没伤着骨头吧？现在我就教你造一条大帆船，我说过的。」
+
+「当真肯教？」迪基说，欢喜和骄傲叫他直发颤。
+
+「自然肯教，」那人说，快活地大笑一声，尖尖的山羊胡直翘起来。「还有呢，你赖在床上的这些日子，瞧我给你做了什么——一条地地道道的大英国战船。」
+
+===Original===
+He laid down the auger he held and went into a low, rough shed, and next moment came out with a little ship in his hand—a perfect model of the strange high-built ships Dickie could see on the river.
+
+"'Tis the picture," said he, proudly, "of my old ship, *The Golden Venture*, that I sailed in with Master Raleigh, and help to sink the accursed Armada, and clip the King of Spain his wings, and singe his beard."
+
+"The Armada!" said Dickie, with a new and quite strange feeling, rather like going down unexpectedly in a lift. "The *Spanish* Armada?"
+
+"What other?" asked the shipbuilder. "Thou'st heard the story a thousand times."
+
+===Chinese===
+他放下手里的木钻，走进一间又矮又糙的棚屋，转眼就捧着一只小船出来——河上那些船楼高耸的怪船，造得一模一样的模型。
+
+「这是我那条老船，」他得意地说，「*金运号*（The Golden Venture）的模样儿。当年我跟罗利先生（Master Raleigh）同船，帮着打沉那该死的无敌舰队，剪了西班牙国王的翅膀，烧了烧他的胡子。」
+
+「无敌舰队！」迪基说，心头升起一种新的、说不出的奇异感觉，有点像突然坐上电梯往下坠。「*西班牙*无敌舰队？」
+
+「还能有哪个？」造船匠说。「这故事你听过一千遍了。」
+
+===Original===
+"I want to hear it again," Dickie said. And heard the story of England's great danger and her great escapes. It was just the same story as the one you read in your history book—and yet how different, when it was told by a man who had been there, who had felt the danger, known the escape. Dickie held his breath.
+
+"And so," the story ended, "the breath of the Lord went forth and the storm blew, and fell on the fleet of Spain, and scattered them; and they went down in our very waters, they and their arms and their treasure, their guns and their gunners, their mariners and their men-of-war. And the remnant was scattered and driven northward, and some were wrecked on the rocks, and some our ships met and dealt with, and some poor few made shift to get back across the sea, trailing home like wounded mallards, to tell the King their master what the Lord had done for England."
+
+"How long ago was it, all this?" Dickie asked. If his memory served it was hundreds of years ago—three, five—he could not remember how many, but hundreds. Could this man, whose hair was only just touched with gray, be hundreds of years old?
+
+"How long?—a matter of twenty years or thereabouts," said the shipbuilder. "See, the pretty little ship; and thy very own, for I made it for thee."
+
+===Chinese===
+「我要再听一遍，」迪基说。于是又听了英格兰那场大难和她那几番大脱险的故事。跟你在历史书上读到的那一个一模一样——可又多么不同啊，这是从一位亲历者嘴里说出来的：他尝过那份危险，也亲历了那场脱险。迪基屏住了呼吸。
+
+「就这样，」故事收了尾，「主的气息一吹，风暴大作，压到西班牙的舰队上，把它们吹散了；它们就沉在咱们家门口的这片水里——它们，连同它们的兵器和财宝，它们的大炮和炮手，它们的水手和战船，一并沉了。残部被吹得七零八落，逼着往北去；有的在礁石上撞得粉碎，有的叫我方的船追上，好生收拾了一顿；还有可怜的一小股，千方百计渡海逃回去，像一群带伤的野鸭，拖着身子挨到家门，好向它们的主子国王回禀：主为英格兰成全了什么。」
+
+「这些事，离现在有多久了？」迪基问。他记得的话，那该是几百年前——三百年，五百年——多少他记不清，反正是几百年。这位头发才刚刚见白的汉子，会有几百岁吗？
+
+「多久？——二十来年的事，」造船匠说。「瞧这漂亮的小船；还是你独一份儿的，因为是我给你造的。」
+
+===Original===
+It was indeed a pretty little ship, being a perfect model of an Elizabethan ship, built up high at bow and stern, "for," as Sebastian explained, "majesty and terror of the enemy," and with deck and orlop, waist and poop, hold and masts—all complete with forecastle and cabin, masts and spars, portholes and guns, sails, anchor, and carved figurehead. The woodwork was painted in white and green and red, and at bow and stern was richly carved and gilded.
+
+"For me," Dickie said—"really for me? And you made it yourself!"
+
+"Truth to tell, I began it long since in the long winter evenings," said his friend, "and now 'tis done and 'tis thine. See, I shall put an apron on thee and thou shalt be my 'prentice and learn to build another quaint ship like her—to be her consort; and we will sail them together in the pond in thy father's garden."
+
+Dickie, still devouring the little *Golden Venture* with his eyes, submitted to the leather apron, and felt in his hand the smooth handle of the tool Sebastian put there.
+
+===Chinese===
+这真是一只顶漂亮的小船：一艘伊丽莎白时代战船的完美模型，船头船尾都高高耸起——用塞巴斯蒂安（Sebastian）的话说，「为的是气派，也叫敌人害怕」——甲板和下甲板、船腰和船尾楼、货舱和桅杆，样样齐全：艏楼和舱房、桅杆和帆桁、炮眼和火炮、船帆、铁锚，还有雕花的船首像，一样不缺。木壳漆成白的、绿的、红的，船头船尾雕饰华美，还贴了金。
+
+「给我的，」迪基说——「真是给我的？还是你亲手做的！」
+
+「跟你说实话吧，早先漫长的冬夜里我就动了手，」他的朋友说，「如今做成了，就是你的了。瞧，我给你系上围裙，你就做我的学徒，学着再造一只像她这样的别致小船——给她做伴船；咱们就在你爸爸园子里的池塘里，叫她们俩一块儿下水。」
+
+迪基的眼睛还馋馋地黏在那只小小的*金运号*上，顺从地系上那条皮围裙，手里握住了塞巴斯蒂安塞过来的工具，握柄光溜溜的。
+===Original===
+"But," he said, "I don't understand. You remember the Armada—twenty years ago. I thought it was hundreds and hundreds."
+
+"Twenty years ago—or nearer eighteen," said Sebastian; "thou'lt have to learn to reckon better than that if thou'st to be my 'prentice. 'Twas in the year of grace 1588, and we are now in the year 1606. This makes it eighteen years, to my reckoning."
+
+"It was 1906 in my dream," said Dickie—"I mean in my fever."
+
+"In fever," Sebastian said, "folk travel far. Now, hold the wood so, and the knife thus."
+
+===Chinese===
+「可是，」他说，「我不明白。无敌舰队的事你还记得——才二十年前。我一直当它是好几百年、好几百年前呢。」
+
+「二十年——其实将近十八年，」塞巴斯蒂安说；「要做我的学徒，这样的账可不能算错。那是主历 1588 年，如今是 1606 年。照我的算法，这中间是一十八年。」
+
+「我那个梦里是 1906 年，」迪基说——「我是说，我发烧的时候。」
+
+「人发起热来，」塞巴斯蒂安说，「走得可远啦。来，木头这样扶着，刀这么使。」
+
+===Original===
+Then every day Dickie went down to the dockyard when lessons were done. For there were lessons now, with a sour-faced tutor in a black gown, whom Dickie disliked extremely. The tutor did not seem to like Dickie either. "The child hath forgot in his fever all that ever he learned of me," he complained to the old nurse, who nodded wisely and said he would soon learn all afresh. And he did, very quickly, learn a great deal, and always it was more like remembering than learning. And a second tutor, very smart in red velvet and gold, with breeches like balloons and a short cloak and a ruff, who was an extremely jolly fellow, came in the mornings to teach him to fence, to dance, and to run and to leap and to play bowls, and promised in due time to teach him wrestling, catching, archery, pall-mall, rackets, riding, tennis, and all sports and games proper for a youth of gentle blood.
+
+And weeks went by, and still his father and mother had not come, and he had learned a little Greek and more Latin, could carve a box with the arms of his house on the lid, and make that lid fit; could bow like a courtier and speak like a gentleman, and play a simple air on the viol that hung in the parlor for guests to amuse themselves with while they waited to see the master or mistress.
+
+And then came the day when old nurse dressed him in his best—a suit of cut velvet, purple slashed with gold-color, and a belt with a little sword to it, and a flat cap—and Master Henry, the games-master, took him in a little boat to a gilded galley full of gentlemen and ladies all finely dressed, who kissed him and made much of him and said how he was grown since the fever. And one gentleman, very fine indeed, appeared to be his uncle, and a most charming lady in blue and silver seemed to be his aunt, and a very jolly little boy and girl who sat by him and talked merrily all the while were his little cousins. Cups of wine and silver dishes of fruit and cakes were handed round: the galley was decked with fresh flowers, and from another boat quite near came the sound of music. The sun shone overhead and the clear river sparkled and more and more boats, all gilded and flower-wreathed, appeared on the water. Then there was a sound of shouting, the river suddenly grew alive with the glitter of drawn swords, the butterfly glitter of ladies waved scarves and handkerchiefs, and a great gilded barge came slowly downstream, followed by a procession of smaller craft. Everyone in the galley stood up: the gentlemen saluted with their drawn swords, the ladies fluttered their scarves.
+
+===Chinese===
+从此每天功课一完，迪基就下船厂去。因为他如今有功课了：一位穿黑袍、绷着脸的教师教他，迪基讨厌他讨厌到了极点。那位教师似乎也不喜欢迪基。「这孩子一场热病，把我从前教他的全忘光了，」他向老奶妈诉苦；老奶妈聪慧地点点头，说他很快就会从头学起来。他也果然很快学了许多，而且每一回都更像是在「想起来」，不像是在「学」。还有第二位教师，一身红丝绒滚金的衣裳，精神极了，马裤鼓得像两只气球，外罩短披风，脖子上围轮状皱领，是个顶快活的人，每天早晨来教他击剑、跳舞、跑步、跳跃、玩滚木球，还答应到时候再教他摔跤、抓人、射箭、帕尔马球戏（pall-mall）、拍球戏（rackets）、骑马、网球，以及世家子弟应当会的一切运动和游戏。
+
+一个星期又一个星期过去，爸爸妈妈还是没有来；他已会一点希腊文，拉丁文学得更多了；会雕一只小匣，匣盖上刻着他家的纹章，盖子还能严丝合缝地合上；会像朝臣那样行礼，像绅士那样说话；会弹客厅里挂着的那张维奥尔琴（viol），弹一支简单的小曲，给等候拜见主人或主母的客人解闷。
+
+后来有一天，老奶妈给他穿上最好的行头——一套镂花天鹅绒，紫底子镶金线开缝，配一条腰带，腰带上挂一柄小剑，头上戴一顶扁帽——那位教他游戏武艺的师傅亨利先生（Master Henry）便带他乘一只小船，登上一条鎏金画舫，满船都是衣冠楚楚的绅士淑女；他们亲他、疼他，说他害过热病之后长了这么高。有一位顶体面的先生，看来是他叔父；一位蓝银衣裳、妩媚极了的大人，看来是他姑妈；还有一男孩一女孩，快快活活地偎在他身边，一路叽叽喳喳，是他的小表弟表妹。斟满酒的杯子、盛着水果点心的银盘传了一圈：画舫缀满了鲜花，紧挨着的另一条船上传来乐声。太阳在头顶照着，清亮的河面闪闪烁烁，一条又一条鎏金的、簪花的船在水上出现了。忽然一阵吆喝，河面骤然被出鞘长剑的寒光点活了，太太们蝴蝶翅膀似的光影纷纷挥舞纱巾手帕，一条鎏金大御舟缓缓驶下河来，后头跟着一长列较小的船。画舫上人人起立：先生们举着出鞘的剑致敬，太太们摇曳着纱巾。
+
+===Original===
+"His Majesty and the Queen," the little cousins whispered as the State Barge went by.
+
+Then all the galleys fell into place behind the King's barge, and the long, beautiful procession went slowly on down the river.
+
+Dickie was very happy. The little cousins were so friendly and jolly, the grown-up people so kind—everything so beautiful and so clean. It was a perfect day.
+
+The river was very beautiful; it ran between banks of willows and alders where loosestrife and meadowsweet and willow-herb and yarrow grew tall and thick. There were water-lilies in shady backwaters, and beautiful gardens sloping down to the water.
+
+===Chinese===
+「国王陛下和王后陛下，」小表弟表妹们悄声说，御舟（State Barge）正从旁边驶过。
+
+于是所有的画舫依次排进御舟后头，那一长列美丽的船队顺着河，慢慢地往下游去了。
+
+迪基快活极了。小表弟表妹那么亲热、那么逗人，大人们那么和善——一切那么美，那么洁净。这是个十全十美的日子。
+
+这条河美极了：两岸是柳树和桤木，岸边千屈菜、绣线菊、柳兰和蓍草长得又高又密。荫凉的河汊里浮着睡莲，一座座美丽的园子斜斜地铺到水边。
+
+===Original===
+At last the boats came to a pretty little town among trees.
+
+"This is where we disembark," said the little girl cousin. "The King lies here tonight at Sir Thomas Bradbury's. And we lie at our grandfather's house. And tomorrow it is the Masque in Sir Thomas's Park. And we are to see it. I am glad thou'st well of thy fever, Richard. I shouldn't have liked it half so well if thou hadn't been here," she said, smiling. And of course that was a very nice thing to have said to one.
+
+"And then we go home to Deptford with thee," said the boy cousin. "We are to stay a month. And we'll see thy galleon, and get old Sebastian to make me one too.…"
+
+"Yes," said Dickie, as the boat came against the quay. "What *is* this place?"
+
+===Chinese===
+终于，船到了一座藏在树丛里的秀丽小镇。
+
+「我们就在这儿下船，」小姑娘表妹说。「国王今晚歇在这儿，歇在托马斯·布拉德伯里爵士（Sir Thomas Bradbury）府上。我们歇在爷爷家里。明天在托马斯爵士的园子里演假面剧（Masque），我们都要去看。我真高兴你热病好了，理查德。要是没有你，我能喜欢的那一半都没有，」她笑着说。当然，这种话说给人听，自然是最熨帖不过的。
+
+「然后我们跟你一道回德普特福德去，」小表弟说。「我们要住一个月。我们要看你那条大帆船，还要请老塞巴斯蒂安也给我造一条……」
+
+「好呀，」迪基说，小船正靠上码头。「这究竟是个什么地方？」
+
+===Original===
+"Gravesend, thou knowest that," said the little cousins, "or hadst thou forgotten that, too, in thy fever?"
+
+"Gravesend?" Dickie repeated, in quite a changed voice.
+
+"Come, children," said the aunt—oh, what a different aunt to the one who had slapped Dickie in Deptford, sold the rabbit-hutch, and shot the moon!—"you boys remember how I showed you to carry my train. And my girl will not forget how to fling the flowers from the gilt basket as the King and Queen come down the steps."
+
+===Chinese===
+「格雷夫森德（Gravesend），这你总知道吧，」小表弟表妹们说，「还是说你害了热病，连这个也忘了？」
+
+「格雷夫森德？」迪基跟着念了一遍，声音全变了。
+
+「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的姨妈！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
+
+===Original===
+The grandfather's house and garden—the stately, white-haired grandfather, whom they called My Lord, and who was, it seemed, the aunt's father—the banquet, the picture-gallery, the gardens lit up by little colored oil lamps hung in festoons from tree to tree, the blazing torches, the music, the Masque—a sort of play without words in which everyone wore the most wonderful and beautiful dresses, and the Queen herself took a part dressed all in gauze and jewels and white swan's feathers—all these things were like a dream to Dickie, and through it all the words kept on saying themselves to him very gently, very quietly, and quite without stopping—
+
+"Gravesend. That's where the lodging-house is where Beale is waiting for you—the man you called father. You promised to go there as soon as you could. Why haven't you gone? Gravesend. That's where the lodging-house is where Beale—" And so on, over and over again.
+
+And how can anyone enjoy anything when this sort of thing keeps on saying itself under and over and through and between everything he sees and hears and feels and thinks? And the worst of it was that now, for the first time since he had found that he was not lame, he felt—more than felt, he knew—that the old New Cross life had not been a fever dream, and that Beale, who had been kind to him and taken him through the pleasant country and slept with him in the bed with the green curtains, was really waiting for him at Gravesend.
+
+===Chinese===
+爷爷的宅子和园子——那位雍容威严、白发苍苍的爷爷，大家都称他「大人」（My Lord），看来就是姑妈的父亲——盛大的筵席，画廊，园子里从这棵树到那棵树挂着一串串彩色的小油灯，把夜照得通明；熊熊的火把，乐声，假面剧——那是一种不出声的戏，人人穿着最奇美绝伦的衣裳，连王后自己也扮了一个角色，一身薄纱、珠宝和白天鹅的羽毛——这一切对迪基都像一场梦；而在这一切中间，那些话始终在他耳边轻轻地、静静地说着，从不停歇——
+
+「格雷夫森德。那家寄宿所就在那儿，比尔在那儿等你——就是你喊过爸爸的那个人。你答应过，一有可能就上那儿去。你怎么还不去？格雷夫森德。那家寄宿所就在那儿，比尔在——」如此这般，一遍又一遍。
+
+这样的声音，在他看见的、听见的、感觉到的、想到的一切底下、顶上、当中、夹缝里，不停地自己说着自己，一个人还能从什么事情里得到快乐呢？最糟的是，此刻——自打发现自己不再瘸腿以来的头一回——他感觉到，不只是感觉到，他是*知道*了：旧的纽克罗斯生活并不是热病里的一场梦；比尔，那个待他好、带他走过可爱的乡野、跟他在那张挂着绿帐子的床上一起睡过觉的比尔，真的正在格雷夫森德等他。
+
+===Original===
+"And this is all a dream," said Dickie, "and I *must* wake up."
+
+But he couldn't wake up.
+
+And the trees and grass and lights and beautiful things, the kindly great people with their splendid dresses, the King and Queen, the aunts and uncles and the little cousins—all these things refused to fade away and jumble themselves up as things do in dreams. They remained solid and real. He knew that this must be a dream, and that Beale and Gravesend and New Cross and the old lame life were the real thing, and yet he could not wake up. All the same the light had gone out of everything, and it is small wonder that when he got home at last, very tired indeed, to his father's house at Deptford he burst into tears as nurse was undressing him.
+
+===Chinese===
+「这全是一场梦，」迪基说，「而我*必须*醒过来。」
+
+可他醒不过来。
+
+还有那些树和草和灯火和种种美丽的东西，那些和善的大人们和他们华美的衣裳，国王和王后，姑妈叔父和小表弟表妹们——这一切都不肯像梦里的事物那样淡去、揉碎、搅成一团。它们结结实实、真真切切地待在原处。他知道这准是一场梦，比尔和格雷夫森德和纽克罗斯和旧日瘸腿的生活才是真的，可他就是醒不过来。然而一切的光彩到底都熄了；所以等他终于回到家，累得不行，回到德普特福德爸爸的宅子里，奶妈给他脱衣裳的时候，他放声哭了出来，也就一点儿不奇怪了。
+
+===Original===
+"What ails my lamb?" she asked.
+
+"I can't explain; you wouldn't understand," said Dickie.
+
+"Try," said she, very earnestly.
+
+He looked round the room at the tapestries and the heavy furniture.
+
+"I can't," he said.
+
+"Try," she said again.
+
+===Chinese===
+「我的小羊羔怎么了？」她问。
+
+「我讲不清；你也不会懂的，」迪基说。
+
+「讲讲看，」她说，说得十分恳切。
+
+他环顾屋里的挂毯和厚重的家具。
+
+「讲不了，」他说。
+
+「讲讲看，」她又说。
+
+===Original===
+"It's… don't laugh, Nurse. There's a dream that feels real—about a dreadful place—oh, so different from this. But there's a man waiting there for me that was good to me when I was—when I wasn't… that was good to me; he's waiting in the dream and I want to get back to him. And I can't."
+
+"Thou'rt better here than in that dreadful place," said the nurse, stroking his hair.
+
+"Yes—but Beale. I know he's waiting there. I wish I could bring him here."
+
+"Not yet," said the nurse surprisingly; "'tis not easy to bring those we love from one dream to another."
+
+"One dream to another?"
+
+"Didst never hear that all life is a dream?" she asked him. "But thou shalt go. Heaven forbid that one of thy race should fail a friend. Look! there are fresh sheets on thy bed. Lie still and think of him that was good to thee."
+
+===Chinese===
+「是这么回事……别笑话我，奶妈。有一个梦，感觉跟真的似的——是一个可怕的地方——哦，跟这儿多不一样。可梦里有个男人在等我，他待我好，那时候我是——那时候我不是……总之他待我好；他在梦里等着我，我想回到他身边去。可我回不去。」
+
+「你在这儿，总比在那个可怕的地方好，」奶妈说着，抚他的头发。
+
+「是——可是比尔。我知道他在那儿等着。真恨不得能把他带到这儿来。」
+
+「还带不来呢，」奶妈出人意料地说；「把所爱的人从一个梦带到另一个梦里去，可不是容易的事。」
+
+「从一个梦到另一个梦？」
+
+「你从没听说过，人生在世原是一场梦么？」她问他。「可是你放心去。上天不容你这一族的人失信于朋友。瞧！你床上换了新被单。安安静静躺着，心里想着那个待你好的人。」
+
+===Original===
+He lay there, very still. He had decided to wake up—to wake up to the old, hard, cruel life—to poverty, dullness, lameness. There was no other thing to be done. He *must* wake up and keep his promise to Beale. But it was hard—hard—hard. The beautiful house, the beautiful garden, the games, the boat-building, the soft clothes, the kind people, the uplifting sense that he was Somebody… yet he must go. Yes, if he could he would.
+
+The nurse had taken burning wood from the hearth and set it on a silver plate. Now she strewed something on the glowing embers.
+
+"Lie straight and still," she said, "and wish thyself where thou wast when thou leftest that dream."
+
+He did so. A thick, sweet smoke rose from the little fire in the silver plate, and the nurse was chanting something in a very low voice.
+
+===Chinese===
+他躺在那儿，一动不动。他已经打定主意要醒——醒到旧日那种又硬又狠的生活里去——醒到贫穷、乏味、瘸腿里去。没有别的路可走。他*必须*醒过来，守他对比尔的诺言。可这太难了——太难——太难。美丽的宅子，美丽的园子，游戏，造船，柔软的衣裳，和善的人们，还有那种「我是个人物」的飘飘然的感觉……可他必须走。是的，只要他能，他就走。
+
+奶妈从炉膛里夹了烧着的木柴，搁在一只银盘上。这会儿她往那些发亮的余烬上撒了些东西。
+
+「身子放直，不要动，」她说，「心里想着：但愿自己回到离开那场梦的时候，你待的地方。」
+
+他照办了。银盘里那一小簇火升起一股又浓又甜的烟，奶妈用很低很低的声音吟诵起什么来。
+
+===Original===
+> “Men die,
+> Man dies not.
+> Times fly,
+> Time flies not.”
+
+That was all he heard, though he heard confusedly that there was more.
+
+===Chinese===
+> "世人会死，
+> 人类不死。
+> 时日会飞，
+> 时间不飞。"
+
+他听到的就这几句；不过他恍恍惚惚地听得出，后头还有。
+
+===Original===
+He seemed to sink deep into a soft sea of sleep, to be rocked on its tide, and then to be flung by its waves, roughly, suddenly, on some hard shore of awakening. He opened his eyes. He was in the little bare front room in New Cross. Tinkler and the white seal lay on the floor among white moonflower seeds confusedly scattered, and the gas lamp from the street shone through the dirty panes on the newspapers and sacking.
+
+"What a dream!" said Dickie, shivering, and very sleepy. "Oh, what a dream!" He put Tinkler and the seal in one pocket, gathered up the moonseeds and put them in the other, drew the old newspapers over him and went to sleep.
+
+===Chinese===
+他仿佛沉进了一片柔软的睡眠之海的深处，随着潮水轻轻摇晃，随后又被浪头猛地、重重地抛上某一块坚硬的醒来的岸。他睁开眼睛。他是在纽克罗斯那间四壁空空的前屋里。叮铃和白印章躺在地板上，四下里乱纷纷撒着一地白色的月光花籽；街上的煤气灯透过脏玻璃，照在报纸和麻布袋上。
+
+「好一个梦！」迪基说，浑身发抖，又困得要命。「哦，好一个梦！」他把叮铃和白印章装进一个口袋，把月籽（moonseeds）拢起来装进另一个口袋，把旧报纸拉过来盖在身上，睡着了。
+===Original===
+---
+
+The morning sun woke him.
+
+"How odd," said he, "to dream all that—weeks and weeks, in just a little bit of one little night! If it had only been true!"
+
+He jumped up, eager to start for Gravesend. Since he had wakened out of that wonderful dream on purpose to go to Gravesend, he might as well start at once. But his jump ended in a sickening sideways fall, and his head knocked against the wainscot.
+
+"I had forgotten," he said slowly. "I shouldn't have thought any dream could have made me forget about my foot."
+
+===Chinese===
+---
+
+早晨的太阳把他照醒了。
+
+「真怪，」他说，「那么些日子——几个星期、几个星期的事，只装进小小一夜里的一小截！要是那是真的，该多好！」
+
+他一蹦而起，急着要动身去格雷夫森德。既然他是为了上格雷夫森德去，才特意从那场好梦里醒过来的，那就索性立刻动身。可这一蹦落下来，竟是一个叫人恶心的歪摔，脑袋磕在护壁板上。
+
+「我把它忘了，」他慢慢地说。「我原想不到，一场梦竟能叫我忘了自己那只脚。」
+
+===Original===
+For he had indeed forgotten it, had leaped up, eagerly, confidently, as a sound child leaps, and the lame foot had betrayed him, thrown him down.
+
+He crawled across to where the crutch lay—the old broom, cut down, that Lady Talbot had covered with black velvet for him.
+
+"And now," he said, "I must get to Gravesend." He looked out of the window at the dismal, sordid street. "I wonder," he said, "if Deptford was ever really like it was in my dream—the gardens and the clean river and the fields?"
+
+He got out of the house when no one was looking, and went off down the street.
+
+===Chinese===
+因为他真的把它忘了：方才那一蹦，急切切的、笃笃定定的，跟健全的孩子蹦起来一个样，那只瘸脚却出卖了他，把他撂倒在地。
+
+他爬过去，爬到拐杖躺着的地方——那把截短了的旧扫帚，是塔尔博特夫人替他裹上黑丝绒的。
+
+「那么，」他说，「我得赶到格雷夫森德去。」他望望窗外那条阴惨惨、脏兮兮的街。「不知道，」他说，「德普特福德从前会不会真有我梦里那个样子——那些园子，那条干净的河，那些田野？」
+
+他趁没有人瞧见，溜出了屋子，顺着街走下去。
+
+===Original===
+"Clickety-clack" went the crutch on the dusty pavement.
+
+His back ached; his lame foot hurt; his "good" leg was tired and stiff, and his heart, too, was very tired. About this time, in the dream he had chosen to awaken from, for the sake of Beale, a bowl of porridge would be smoking at the end of a long oak table, and a great carved chair be set for a little boy who was not there.
+
+Dickie strode on manfully, but the pain in his back made him feel sick.
+
+"I don't know as I can do it," he said.
+
+===Chinese===
+「咔嗒咔嗒」，拐杖在积灰的人行道上响。
+
+背疼；瘸脚疼；那条「好」腿又酸又僵；他的心，也很累。就在这个时候，在他特意为了比尔而醒出来的那场梦里，一根长橡木桌的尽头，一碗麦粥正冒着热气，一把雕工精美的椅子端端正正摆着，空等一个不在场的小男孩。
+
+迪基男子汉似的迈开大步，可背上的疼叫他直发恶心。
+
+「我不知道自己撑不撑得到，」他说。
+
+===Original===
+Then he saw the three gold balls above the door of the friendly pawnbroker.
+
+He looked, hesitated, shrugged his shoulders, and went in.
+
+"Hullo!" said the pawnbroker, "here we are again. Want to pawn the rattle, eh?"
+
+"No," said Dickie, "but what'll you give me on the seal you gave me?"
+
+===Chinese===
+这时他望见了那位好说话的当铺老板门楣上的三只金球。
+
+他看了看，迟疑了一下，一耸肩，走了进去。
+
+「哟！」当铺老板说，「咱们又照面了。要当那把摇铃，是不是？」
+
+「不是，」迪基说，「可你送我的那枚印章，你能出多少钱？」
+
+===Original===
+The pawnbroker stared, frowned, and burst out laughing.
+
+"If you don't beat all!" he said. "I give you a present, and you come to pledge it with me! You should have been one of our people! So you want to pledge the seal. Well, well!"
+
+"I'd much rather not," said Dickie seriously, "because I love it very much. But I must have my fare to Gravesend. My father's there, waiting for me. And I don't want to leave Tinkler behind."
+
+He showed the rattle.
+
+===Chinese===
+当铺老板直瞪着他，皱起眉头，忽然放声大笑。
+
+「你真是天下独一份儿！」他说。「我送你一件礼，你倒拿来跟我押钱！你早该是咱们这一行的！这么说，你是要当那个印章。好，好！」
+
+「我实在不愿意，」迪基一本正经地说，「因为我非常爱它。可我必须有去格雷夫森德的车钱。我爸爸在那儿，等着我。我也舍不得把叮铃留下。」
+
+他亮出摇铃。
+
+===Original===
+"What's the fare to Gravesend?"
+
+"Don't know. I thought you'd know. Will you give me the fare for the seal?"
+
+The pawnbroker hesitated and looked hard at him. "No," he said, "no. The seal's not worth it. Not but what it's a very good seal," he added, "very good indeed."
+
+"See here," said Dickie suddenly, "I know what honor is now, and the word of a gentleman. You will not let me pledge the seal with you. Then let me pledge my word—my word of honor. Lend me the money to take me to Gravesend, and by the honor of a gentleman I will repay you within a month."
+
+===Chinese===
+「去格雷夫森德的车钱是多少？」
+
+「不知道。我还当你知道呢。肯拿印章换给我这笔车钱吗？」
+
+当铺老板迟疑着，紧盯着他看。「不行，」他说，「不行。那印章不值这个价。虽说它是个顶好的印章，」他又添了一句，「实在顶好。」
+
+「你听着，」迪基忽然说，「如今我知道什么叫荣誉了，也知道绅士的一句话是什么分量。你不肯收我押印章。那就让我押上我的话——我的荣誉之言。借钱给我，让我到格雷夫森德去；以绅士的荣誉起誓，不出一个月，我一定还你。」
+
+===Original===
+The voice was firm; the accent, though strange, was not the accent of Deptford street boys. It was the accent of the boy who had had two tutors and a big garden, a place in the King's water-party, and a knowledge of what it means to belong to a noble house.
+
+The pawnbroker looked at him. With the unerring instinct of his race, he knew that this was not playacting, that there was something behind it—something real. The sense of romance, of great things all about them transcending the ordinary things of life—this in the Jews has survived centuries of torment, shame, cruelty, and oppression. This inherited sense of romance in the pawnbroker now leaped to answer Dickie's appeal. (And I do hope I am not confusing you; stick to it; read it again if you don't understand. What I mean is that the Jews always see the big beautiful things; they don't just see that gray is made of black and white; they see how incredibly black black can be, and that there may be a whiteness transcending all the whitest dreams in the world.)
+
+"You're a rum little chap," was what the pawnbroker said, "but I like your pluck. Every man's got to make a fool of himself one time or the other," he added, apologizing to the spirit of business.
+
+===Chinese===
+那嗓音很坚定；那口音虽然奇怪，却不是德普特福德街头孩子的腔调。那是有过两位教师、一座大园子、在国王的水上游船队里占有一席、懂得生在高门大户意味着什么的孩子的口音。
+
+当铺老板看着他。凭他那一族从不出错的本能，他知道这不是做戏，这后头有点东西——有点真的东西。那种浪漫的气质，那种觉得日常生活四周处处有大事的感觉——这种气质，在犹太人身上熬过了几百年的苦难、屈辱、残暴和压迫，依然存活着。当铺老板身上这份继承来的浪漫气质，此刻一跃而起，回应了迪基的恳求。（但愿我没有把你们绕糊涂；咬住它别放，看不明白就再读一遍。我的意思是：犹太人总看得见那些又大又美的东西；他们并不只看见灰色是黑掺白调成的；他们看见黑可以黑到何等不可思议的地步，也看见世上或许有一种白，高过世界上一切最白的梦。）
+
+「你这小家伙真是个怪人，」当铺老板说的是这样的话，「可我喜欢你这股子胆气。人这一辈子，总有一回要犯傻，」他补了一句，像是给生意人的本分赔了个不是。
+
+===Original===
+"You mean you will?" said Dickie eagerly.
+
+"More fool me," said the Jew, feeling in his pocket.
+
+"You won't be sorry; not in the end you won't," said Dickie, as the pawnbroker laid certain monies before him on the mahogany counter. "You'll lend me this? You'll trust me?"
+
+"Looks like it," said the Jew.
+
+===Chinese===
+「你是说你肯了？」迪基急切地问。
+
+「那我就更傻啦，」那个犹太人说，一面在口袋里摸。
+
+「你不会后悔的；到底你不会后悔的，」迪基说，当铺老板把几笔钱摆在他面前的桃花心木柜台上。「你肯借给我？你肯信我？」
+
+「像是肯的，」犹太人说。
+
+===Original===
+"Then some day I shall do something for you. I don't know what, but something. We never forget, we—" He stopped. He remembered that he was poor little lame Dickie Harding, with no right to that other name which had been his in the dream.
+
+He picked up the coins, put them in his pocket—felt the moonseeds.
+
+"I cannot repay your kindness," he said, "though some day I will repay your silver. But these seeds—the moonseeds," he pulled out a handful. "You liked the flowers?" He handed a generous score across the red-brown polished wood.
+
+"Thank you, my lad," said the pawnbroker. "I'll raise them in gentle heat."
+
+"I think they grow best by moonlight," said Dickie.
+
+===Chinese===
+「那么有一天，我要为你做一件事。不知道是什么事，反正是件事。我们是不忘记的，我们——」他收住了。他记起自己不过是穷苦的小瘸子迪基·哈丁，没有名分用那另一个名字——梦里曾是他名字的那一个。
+
+他拾起钱币，放进衣袋——摸到了月籽。
+
+「您这份情，我报答不了，」他说，「不过您的钱，有一天我会还上。可这些籽儿——月籽，」他掏出一把来。「您喜欢那些花，是不是？」他从磨得红亮的木柜面上，宽宽厚厚地递过去二十来颗。
+
+「多谢你，孩子，」当铺老板说。「我会搁在温和的暖处，把它们催出来。」
+
+「我想它们在月光底下长得最好，」迪基说。
+
+===Original===
+---
+
+So he came to Gravesend and the common lodging-house, and a weary, sad, and very anxious man rose up from his place by the fire when the clickety-clack of the crutch sounded on the threshold.
+
+"It's the nipper!" he said; and came very quickly to the door and got his arm round Dickie's shoulders. "The little nipper, so it ain't! I thought you'd got pinched. No, I didn't, I knew your clever ways—I knew you was bound to turn up."
+
+"Yes," said Dickie, looking round the tramps' kitchen, and remembering the long, clean tapestry-hung dining-hall of his dream. "Yes, I was bound to turn up. You wanted me to, didn't you?" he added.
+
+===Chinese===
+---
+
+他就这样到了格雷夫森德，到了那家公共寄宿所；拐杖的咔嗒声一响在门槛上，一个又疲惫、又伤心、又焦急万分的男人，就从炉火边他坐的地方站了起来。
+
+「是小家伙！」他说；他快步迎到门口，一条胳膊搂住迪基的肩膀。「小家伙，可不是嘛！我还当你叫人逮住了。不，我没当，我知道你那机灵劲儿——我知道你准会露面。」
+
+「是，」迪基说，一面环顾这间流浪者的厨房，想起他梦里那间又长又洁净、挂满织锦的大饭厅。「是，我准会露面。你要我来的，对不对？」他又加了一句。
+
+===Original===
+"Wanted you to?" Beale answered, holding him close, and looking at him as men look at some rare treasure gained with much cost and after long seeking. "Wanted you? Not 'arf! I *don't* think," and drew him in and shut the door.
+
+"Then I'm glad I came," said Dickie. But in his heart he was not glad. In his heart he longed for that pleasant house where he was the young master, and was not lame any more. But in his soul he was glad, because the soul is greater than the heart, and knows greater things. And now Dickie loved Beale more than ever, because for him he had sacrificed his dream. So he had gained something. Because loving people is the best thing in the world—better even than being loved. Just think this out, will you, and see if I am not right.
+
+===Chinese===
+「要我你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要我？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
+
+「那我很高兴我来了，」迪基说。可在他心里，他并不高兴。他心里恋着那座可爱的宅子，那儿他是小主人，腿也不再瘸了。可在他的灵魂里，他是高兴的，因为灵魂比心大，懂得更大的事。如今迪基爱比尔，比从前更甚，因为他为比尔牺牲了自己的梦。这样，他也就得到了一点什么。因为爱人，是天底下最好的事——甚至比被爱还好。请你好好想一想这句话，看我说的对不对。
+
+===Original===
+There were herrings for tea. And in the hard bed, with his clothes and his boots under the pillows, Dickie slept soundly.
+
+But he did not dream.
+
+Yet when he woke in the morning, remembering many things, he said to himself—
+
+"Is this the dream? Or was the other the dream?"
+
+And it seemed a foolish question—with the feel of the coarse sheets and the smell of the close room, and Mr. Beale's voice saying, "Rouse up, nipper, there's sossingers for breakfast."
+
+===Chinese===
+茶点是鲱鱼。在硬板床上，衣裳和靴子都压在枕头底下，迪基睡得很沉。
+
+可他没有做梦。
+
+可是早晨醒来，记起了许许多多的事，他对自己说——
+
+「这是梦吗？还是那一样才是梦？」
+
+这似乎是个傻问题——粗糙的被单贴身的感觉还在，闷人的屋子有股味儿，比尔先生的声音还在说：「起来吧，小家伙，早饭有香肠。」
+
+## V “To Get Your Own Living” / 第五章 自食其力
+
+===Original===
+“No,” said Mr. Beale, “we ain’t a-goin’ to crack no more cribs. It’s low﻿—that’s what it is. I quite grant you it’s low. So I s’pose we’ll ’ave to take the road again.”
+
+Dickie and he were sitting in the sunshine on a sloping field. They had been sitting there all the morning, and Dickie had told Mr. Beale all his earthly adventures from the moment the redheaded man had lifted him up to the window of Talbot Court to the time when he had come in by the open door of the common lodging-house.
+
+“What a nipper it is, though!” said Mr. Beale regretfully. “For the burgling, I mean﻿—sharp﻿—clever﻿—no one to touch him. But I don’t cotton to it myself,” he added quickly, “not the burgling, I don’t. You’re always liable to get yourself into trouble over it, one way or the other﻿—that’s the worst of it. I don’t know how it is,” he ended pensively, “but somehow it *always* leads to trouble.”
+
+===Chinese===
+「不行，」比尔先生（Mr. Beale）说，「咱们再也不去撬人家门户了。那营生下作——下作，这我认。所以依我看，咱们只得又去跑路了。」
+
+迪基（Dickie）和他并肩坐在一片斜坡地里的阳光中。他们已经在那儿坐了一个上午；迪基把自己在人世间的种种奇遇，原原本本讲给了比尔先生听——从红头发男人（the redheaded man）把他举上塔尔博特府（Talbot Court）的窗子那一刻起，一直讲到他从一家公共寄宿所敞开的大门里走进去的时候为止。
+
+「可这小家伙真是个宝！」比尔先生不胜惋惜地说。「我是说入室行窃那一行——机灵——聪明——没人比得上他。不过我自己可不中意，」他赶紧补上一句，「入室行窃，我不中意。干这个，早晚要把自己搅进麻烦里去，不是这样就是那样——最糟的就是这个。我也说不清是怎么回事，」他闷闷地收了尾，「可它*总归*要通到麻烦上去，不知怎么就是。」
+
+===Original===
+Dickie picked up seven straws from among the stubble and idly plaited them together; the nurse had taught him this in the dream when he was still weak from the fever.
+
+“That’s very flash, that what you’re doing,” said Beale; “who learned you that?”
+
+“I learned it in a dream,” said Dickie slowly. “I dreamed I ’ad a fever﻿—and﻿—I’ll tell you if you like: it’s a good yarn﻿—good as Here Ward, very near.”
+
+Beale lay back on the dry stubble, his pipe between his teeth.
+
+“Fire away,” he said, and Dickie fired away.
+
+===Chinese===
+迪基从麦茬地里拾起七根麦秆，信手把它们编在一处；这是那位保姆在梦里教的，那时他大病初愈，身子还虚。
+
+「你这手活儿可真够花哨的，」比尔说；「谁教你的？」
+
+「我在梦里学的，」迪基慢慢地说。「我梦见自己害了一场热病——还有——你要听，我就讲给你：是个好故事——差不多跟『赫里·沃德』（Here Ward）一样好。」
+
+比尔往干麦茬上一躺，烟斗叼在牙缝里。
+
+「放胆讲吧，」他说，迪基就放胆讲了起来。
+
+===Original===
+When the long tale ended, the sun was beginning to go down towards its bed in the west. There was a pause.
+
+“You’d make a tidy bit on the ’alls,” said Beale, quite awestruck. “The things you think of! When did you make all that up?”
+
+“I dreamed it, I tell you,” said Dickie.
+
+“You always could stick it on,” said Mr. Beale admiringly.
+
+“I ain’t goin’ to stick it on never no more,” said Dickie. “They called it lying and cheating, where I was﻿—in my dream, I mean.”
+
+===Chinese===
+长故事讲完时，太阳已经开始往西边它睡觉的铺上落去了。静了片刻。
+
+「你上杂耍场准能挣大钱，」比尔说，佩服得五体投地。「你脑子里那些东西！这一套你都是什么时候编出来的？」
+
+「我跟你说了，是梦见的，」迪基说。
+
+「你这添油加醋的本事，从来就有，」比尔先生赞不绝口。
+
+「我再也不要添油加醋了，永远不添了，」迪基说。「在我那地方——我是说，在我梦里——人家管这个叫撒谎，叫骗人。」
+
+===Original===
+“Once let a nipper out of yer sight,” said Mr. Beale sadly, “and see what comes of it! ‘No. 2’ a-goin’ to stick it on no more! Then how’s us to get a honest living? Answer me that, young chap.”
+
+“I don’t know,” said Dickie, “but we got to do it som’ow.”
+
+“It ain’t to be done﻿—not with all the unemployed there is about,” said Mr. Beale. “Besides, you’ve got a regular gift for sticking it on﻿—a talent I call it. And now you want to throw it away. But you can’t. We *got* to live.”
+
+“In the dream,” said Dickie, “there didn’t seem to be no unemployed. Everyone was ’prenticed to a trade. I wish it was like that here.”
+
+“Well, it ain’t,” said Mr. Beale shortly. “I wasn’t never ’prenticed to no trade, no more’n what you’ll be.”
+
+===Chinese===
+「小家伙一离开你的眼皮底下，」比尔先生愁苦地说，「瞧瞧出了什么事！『二号』再也不要添油加醋啦！那咱们正派的生计打哪儿来？你回答回答我，小家伙。」
+
+「我不知道，」迪基说，「可咱们总得想法子办到。」
+
+「办不到——外头失业的人满街都是，轮不上咱们，」比尔先生说。「再说，你这添油加醋的本事是地道的天赋——我看就该叫天才。如今你倒要把它扔了。可扔不得。咱们*总得*活下去。」
+
+「在梦里，」迪基说，「好像就没有失业的人。人人都拜师学一门手艺。真希望这儿也是那样。」
+
+「哼，这儿偏不是，」比尔先生没好气地说。「我就没拜过师学过手艺，你也一样，谁也别想。」
+
+===Original===
+“Worse luck,” said Dickie. “But I started learning a lot of things﻿—games mostly, in the dream, I did﻿—and I started making a boat﻿—a galleon they called it. All the names is different there. And I carved a little box﻿—a fair treat it was﻿—with my father’s arms on it.”
+
+“Yer father’s *what*?”
+
+“Coat of arms. Gentlemen there all has different things﻿—patterns like; they calls ’em coats of arms, and they put it on their silver and on their carriages and their furniture.”
+
+“Put *what*?” Beale asked again.
+
+“The blazon. All gentlepeople have it.”
+
+===Chinese===
+「真倒霉，」迪基说。「可我已经学着做了好多东西——多半是游戏的玩意儿，在梦里学的——我还动手造一条船——人家管它叫『加利恩大帆船』（galleon）。那边的名字全都两样。我还雕了一只小盒子——地道的好东西——上头雕着我父亲的纹章。」
+
+「你父亲的*什么*？」
+
+「纹章。那边的绅士人人都有各不相同的东西——就是些花样图样；他们管它叫纹章，把它刻在银器上，画在马车上，烙在家具上。」
+
+「画*什么*？」比尔又问。
+
+「就是那纹章徽记。有身份的人个个都有。」
+
+===Original===
+“Don’t you come the blazing toff over me,” said Beale with sudden fierceness, “ ’cause I won’t ’ave it. See? It’s them bloomin’ Talbots put all this rot into your head.”
+
+“The Talbots?” said Dickie. “Oh! the Talbots ain’t been gentry more than a couple of hundred years. Our family’s as old as King Alfred.”
+
+“Stow it, I say!” said Beale, more fiercely still. “I see what you’re after; you want us to part company, that’s what you want. Well, go. Go back to yer old Talbots and be the nice lady’s little boy with velvet kicksies and a clean anky once a week. That’s what you do.”
+
+===Chinese===
+「不许拿你那摆谱的阔少爷架子来压我，」比尔忽然发起凶来，「我不吃这一套。听见没有？全是那帮该死的塔尔博特家（the Talbots）的人，把这套鬼话塞进你脑袋的。」
+
+「塔尔博特家？」迪基说。「哦！塔尔博特家顶多也才两百来年的绅士门户。我们家跟阿尔弗雷德大王（King Alfred）一样古老。」
+
+「住口，我叫你住口！」比尔愈发凶了。「我看透你打的什么算盘；你是要咱们散伙，你就是这个意思。那好，走哇。回你那些老塔尔博特家去，去做那位好太太的小少爷，穿天鹅绒裤子，一个礼拜换一块干净手绢。你就这么干去吧。」
+
+===Original===
+Dickie looked forlornly out over the river.
+
+“I can’t ’elp what I dreams, can I?” he said. “In the dream I’d got lots of things. Uncles and aunts an’ a little brother. I never seen him though. An’ a farver and muvver an’ all. It’s different ’ere. I ain’t got nobody but you ’ere﻿—farver.”
+
+“Well, then,” said Beale more gently, “what do you go settin’ of yourself up agin me for?”
+
+“I ain’t,” said Dickie. “I thought you liked me to tell you everythink.”
+
+===Chinese===
+迪基愁眉苦脸地朝河那边望去。
+
+「我梦见什么，我又管不住，是不是？」他说。「在梦里我样样都有。有舅舅，有姨妈，还有个小弟弟。不过我从没见过他。还有爸爸，妈妈，样样都有。这儿可不一样。在这儿，除了你我什么人也没有——爸爸。」
+
+「那么，」比尔的口气软了下来，「你干什么拿自己跟我对着比呢？」
+
+「我没有，」迪基说。「我还当你就爱听我什么都讲给你呢。」
+
+===Original===
+Silence. Dickie could not help noticing the dirty shirt, the dirty face, the three days’ beard, the filthy clothes of his friend, and he thought of his other friend, Sebastian of the Docks. He saw the pale blue reproachful eyes of Beale looking out of that dirty face, and he spoke aloud, quite without meaning to.
+
+“All that don’t make no difference,” he said.
+
+“Eh?” said Beale with miserable, angry eyes.
+
+“Look ’ere,” said Dickie desperately. “I’m a-goin’ to show you. This ’ere’s my Tinkler, what I told you about, what pawns for a bob. I wouldn’t show it to no one but you, swelp me, I wouldn’t.”
+
+He held the rattle out.
+
+Beale took it. “It’s a fancy bit, I will say,” he owned.
+
+===Chinese===
+沉默。迪基不由得注意到朋友那件脏衬衫、那张脏脸、三天没刮的胡子、那一身污秽的衣裳；他想起了另一位朋友——码头上的塞巴斯蒂安（Sebastian）。他看见比尔那双淡蓝的、含着委屈的眼睛从那张脏脸里望出来，就出了声，全然不是有意的。
+
+「那些都不打紧，」他说。
+
+「嗯？」比尔说，眼睛里又委屈又气恼。
+
+「你听着，」迪基豁出去似的说。「我拿给你看。这就是我的叮铃（Tinkler），我跟你讲过的那个，当了也只值一先令。除了你，谁的面我都不给看，老天爷作证，不给看。」
+
+他把摇铃递了过去。
+
+比尔接过去。「好一件精巧玩意儿，这话我认，」他承认道。
+
+===Original===
+“Look ’ere,” said Dickie, “what I mean to say﻿—”
+
+He stopped. What was the use of telling Beale that he had come back out of the dream just for *his* sake? Beale who did not believe in the dream﻿—did not understand it﻿—hated it?
+
+“Don’t you go turning agin me,” he said; “whether I dream or not, you and me’ll stand together. I’m not goin’ to do things wot’s wrong﻿—low, dirty tricks﻿—so I ain’t. But I knows we can get on without that. What would you *like* to do for your living if you could choose?”
+
+===Chinese===
+「你听着，」迪基说，「我想说的是——」
+
+他收住了。告诉比尔，他是为了*他*才从梦里回来的，这有什么用呢？比尔不信那场梦——不懂它——还恨它。
+
+「你可不许从此跟我离心，」他说；「管我做梦不做梦，你跟我总是一条心。错事我不干——下作、腌臜的勾当——我就是不干。可我知道，不靠那个咱们照样能过活。要是随你挑，谋生这碗饭，你*愿意*怎么吃？」
+
+===Original===
+“I warn’t never put to no trade,” said Beale, “ ’cept being ’andy with a ’orse. I was a wagoner’s mate when I was a boy. I likes a ’orse. Or a dawg,” he added. “I ain’t no good wiv me ’ands﻿—not at working, you know﻿—not to say working.”
+
+Dickie suppressed a wild notion he had had of getting into that dream again, learning some useful trade there, waking up and teaching it to Mr. Beale.
+
+“Ain’t there *nothing* else you’d like to do?” he asked.
+
+“I don’t know as there is,” said Mr. Beale drearily; “without it was pigeons.”
+
+===Chinese===
+「我打小就没拜过师，」比尔说，「就会摆弄马。小时候我给赶大车的当过伙计。我喜欢马。要么，狗也行，」他找补了一句。「我这双手不中用——不是干活的料，你明白——正经八百的活儿干不来。」
+
+迪基心里冒出过一个荒唐念头：再回到那个梦里去，在那边学一门顶用的手艺，醒来再教给比尔先生。他把这个念头压了下去。
+
+「就没有*别的*你乐意干的活儿？」他问。
+
+「我想不出有什么，」比尔先生没精打采地说；「除非说鸽子。」
+
+===Original===
+Then Dickie wondered whether things that you learned in dreams would “*stay* learned.” Things you learned to do with your hands. The Greek and the Latin “stayed learned” right enough and sang in his brain encouragingly.
+
+“Don’t you get shirty if I talks about that dream,” he said. “You dunno what a dream it was. I wasn’t kidding you. I did dream it, honor bright. I dreamed I could carve wood﻿—make boxes and things. I wish I ’ad a bit of fine-grained wood. I’d like to try. I’ve got the knife they give me to cut the string of the basket in the train. It’s jolly sharp.”
+
+“What sort o’ wood?” Beale asked.
+
+“It was mahogany I dreamed I made my box with,” said Dickie. “I would like to try.”
+
+“Off ’is poor chump,” Beale murmured with bitter self-reproach; “my doin’ too﻿—puttin’ ’im on to a job like Talbot Court, the nipper is.”
+
+===Chinese===
+于是迪基捉摸起来：梦里学会的东西，会不会也「学住了」不丢？用一双手学会的那些本事。希腊文和拉丁文倒是确确实实「学住了」，在他脑子里叮叮咚咚地唱着，给他打气。
+
+「我一提起那场梦，你可别上火，」他说。「你不知道那是场什么样的梦。我不是诓你。我真做了那个梦，我发誓。我梦见我会雕木头——做盒子什么的。要是有块纹理细的木料就好了。我想试一试。火车上人家给我割篮子绳的那把刀还在我身上。快着呢。」
+
+「什么木料？」比尔问。
+
+「我梦见做盒子用的是桃花心木，」迪基说。「我想试试。」
+
+「可怜的小脑瓜想魔怔了，」比尔喃喃地说，狠狠自责着；「这也怪我——是我把他领去干的塔尔博特府那桩活儿，这小家伙。」
+
+===Original===
+He stretched himself and got up.
+
+“I’ll get yer a bit of mahogany from somewheres,” he said very gently. “I didn’t mean nothing, old chap. You keep all on about yer dreams. I don’t mind. I likes it. Let’s get a brace o’ kippers and make a night of it.”
+
+So they went back to the Gravesend lodging-house.
+
+Next day Mr. Beale produced the lonely leg of a sofa﻿—mahogany, a fat round turned leg, old and seasoned.
+
+===Chinese===
+他伸了个懒腰，站起身来。
+
+「我去哪儿给你弄块桃花心木来，」他说得非常温柔。「我方才什么意思也没有，老伙计。你只管讲你的梦，讲个没完。我不嫌。我爱听。咱们买两条腌熏鲱鱼，今晚好好乐一乐。」
+
+于是他们回到格雷夫森德（Gravesend）的寄宿所去。
+
+第二天，比尔先生拿出一根无依无靠的沙发腿——桃花心木的，车成的一根胖墩墩的圆腿，又旧又干透。
+
+===Original===
+“This what you want?” he asked.
+
+Dickie took it eagerly. “I do wonder if I can,” he said. “I feel just exactly like as if I could. I say, farver, let’s get out in the woods somewheres quiet and take our grub along. Somewheres where nobody can’t say, ‘What you up to?’ and make a mock of me.”
+
+They found a place such as Dickie desired, a warm, sunny nest in the heart of a green wood, and all through the long, warm hours of the autumn day Mr. Beale lay lazy in the sunshine while Dickie, very pale and determined, sliced, chipped, and picked at the sofa leg with the knife the gardener had given him.
+
+It was hard to make him lay the work down even for dinner, which was of a delicious and extravagant kind﻿—new bread, German sausage, and beer in a flat bottle. For from the moment when the knife touched the wood Dickie knew that he had not forgotten, and that what he had done in the Deptford dockyard under the eyes of Sebastian, the shipwright who had helped to sink the Armada, he could do now alone in the woods beyond Gravesend.
+
+===Chinese===
+「你要的是这个？」他问。
+
+迪基急切地接过来。「我倒真想试试自己行不行，」他说。「我觉得自己简直是一准儿能行。我说，爸爸，咱们出去吧，找个清静的树林子，带上吃食。找个没人能说『你鼓捣什么呢？』、没人会笑话我的地方。」
+
+他们找到了一处正合迪基心意的地方：一座绿林深处暖融融、晒得着太阳的小窝。秋日暖洋洋的长长时光里，比尔先生懒洋洋地躺在阳光里；迪基呢，脸色苍白，心意已定，拿园丁送他的那把刀，在沙发腿上又削又凿又抠。
+
+就是为了吃饭，想叫他撂下活儿也难——那顿饭着实丰盛得近乎阔气：新出炉的面包、德国香肠，还有装在扁瓶里的啤酒。因为刀尖一碰上木头，迪基就知道自己没有忘；当年他在德普特福德（Deptford）船坞里、在塞巴斯蒂安——那个帮着击沉过无敌舰队的造船匠——眼皮底下学会的活计，如今在格雷夫森德城外的树林里，独自一人也做得出来。
+
+===Original===
+It was after dinner that Mr. Beale began to be interested.
+
+“Swelp me!” he said; “but you’ve got the hang of it somehow. A box, ain’t it?”
+
+“A box,” said Dickie, smoothing a rough corner; “a box with a lid that fits. And I’ll carve our arms on the top﻿—see, I’ve left that bit stickin’ up a purpose.”
+
+It was the hardest day’s work Dickie had ever done. He stuck to it and stuck to it and stuck to it till there was hardly light left to see it by. But before the light was wholly gone the box had wholly come﻿—with the carved coat of arms and the lid that fitted.
+
+===Chinese===
+直到饭后，比尔先生才来了兴致。
+
+「老天爷！」他说；「你还真摸着门道了。是只盒子，对吧？」
+
+「一只盒子，」迪基说着，磨平一个粗毛的棱角；「一只盒盖严丝合缝的盒子。顶上我要雕咱们的纹章——瞧见没有，那一块我是特意留着没削的。」
+
+这是迪基生平干得最苦的一天活。他钉着干，钉着干，钉着干，一直干到天光几乎照不见活儿了。可是趁着天光还没全黑，盒子完完全全成了——带着雕好的纹章，带着严丝合缝的盖。
+
+===Original===
+“Well,” said Mr. Beale, striking a match to look at it; “if that ain’t a fair treat! There’s many a swell bloke ’ud give ’arf a dollar for that to put ’is baccy in. You’ve got a trade, my son, that’s sure. Why didn’t you let on before as you could? Blow the beastly match! It’s burned me finger.”
+
+The match went out and Beale and Dickie went back to supper in the crowded, gas-lit room. When supper was over﻿—it was tripe and onions and fried potatoes, very luxurious﻿—Beale got up and stood before the fire.
+
+“I’m a-goin’ to ’ave a hauction, I am,” he said to the company at large. “Here’s a thing and a very pretty thing, a baccy-box, or a snuffbox, or a box to shut yer gold money in, or yer diamonds. What offers?”
+
+===Chinese===
+「好家伙，」比尔先生划着一根火柴照它说；「这可真是件地道的好东西！多少阔气的爷们儿肯出半个克朗买它装烟丝。你有一门手艺了，我的儿，这错不了。早先你怎么不说你会这个？该死的火柴！烫了我的手指头。」
+
+火柴灭了，比尔和迪基回到那间点着煤气灯、挤挤挨挨的屋子里去吃晚饭。晚饭吃罢——是牛肚煮洋葱、油炸土豆，阔气得很——比尔站起来，走到炉火跟前。
+
+「我要办一场拍卖，我这就要办了，」他冲满屋子的人说。「这儿有件东西，一件顶漂亮的东西：烟丝盒，鼻烟盒，要不就是装金币的盒子，装钻石的盒子。有人出价没有？」
+
+===Original===
+“ ’And it round,” said a black-browed woman, with a basket covered in American cloth no blacker than her eyes.
+
+“That I will,” said Beale readily. “I’ll ’and it round *in* me ’and. And I’ll do the ’andin’ meself.”
+
+He took it round from one to another, showed the neat corners, the neat carving, the neat fit of the square lid.
+
+===Chinese===
+「传着看吧，」一个黑眉毛的女人说，挎着一只罩美国漆布的篮子，那漆布黑得跟她的眼睛不相上下。
+
+「一定传，」比尔爽快地说。「我拿在*手里*传。传的事，我自己来。」
+
+他把盒子从这个人手里传到那个人手里，给人看那齐整的棱角、齐整的雕工、方盖子严丝合缝的密合。
+
+===Original===
+“Where’d yer nick that?” asked a man with a red handkerchief.
+
+“The nipper made it.”
+
+“Pinched it more likely,” someone said.
+
+“I see ’im make it,” said Beale, frowning a little.
+
+===Chinese===
+「你打哪儿顺来的？」一个系红手巾的汉子问。
+
+「小家伙做的。」
+
+「多半是偷来的吧，」有人说。
+
+「我亲眼见他做的，」比尔说，眉头微微一皱。
+
+===Original===
+“Let me ’ave a squint,” said a dingy gray old man sitting apart. For some reason of his own Beale let the old man take the box into his hand. But he kept very close to him and he kept his eyes on the box.
+
+“All outer one piece,” said the old man. “I dunno oo made it an’ I don’t care, but that was made by a workman as know’d his trade. I was a cabinetmaker once, though you wouldn’t think it to look at me. There ain’t nobody here to pay what that little hobjec’s worth. Hoil it up with a drop of cold linseed and leave it all night, and then in the morning you rub it on yer trouser leg to shine it, and then rub it in the mud to dirty it, and then hoil it again and dirty it again, and you’ll get ’arf a thick ’un for it as a genuwine hold antique. That’s wot you do.”
+
+“Thankee, daddy,” said Beale, “an’ so I will.”
+
+===Chinese===
+「让我瞅一眼，」一个黯淡花白的老人说，他坐在一边。出于自己的某种缘故，比尔让老人把盒子拿到了手里。可他紧挨着老人，眼睛不离那盒子。
+
+「整块料子做的，」老人说。「我不知道是谁做的，也不在乎；可这是出自一个懂行的工匠之手。我从前当过细木匠，虽然瞧着我这模样你不会信。这儿没有谁出得起这个小物件该值的价钱。拿一滴冷亚麻籽油给它上上光，搁一整夜；第二天早上，你在裤腿上把它蹭亮，再拿到泥里蹭脏，然后再上油，再蹭脏，就能当一件真真的老古董，卖它半个金镑。就这么个办法。」
+
+「多谢了，老爹爹，」比尔说；「我就照办。」
+
+===Original===
+He slipped the box in his pocket. When Dickie next saw the box it looked as old as any box need look.
+
+“Now we’ll look out for a shop where they sells these ’ere hold antics,” said Beale. They were on the road and their faces were set towards London. Dickie’s face looked pinched and white. Beale noticed it.
+
+“You don’t look up to much,” he said; “warn’t your bed to your liking?”
+
+“The bed was all right,” said Dickie, thinking of the bed in the dream. “I diden sleep much, though.”
+
+===Chinese===
+他把盒子揣进了衣袋。迪基再见到那盒子时，它已经旧得一只盒子所能旧到的地步了。
+
+「如今咱们就留神找一家卖这种老古董的铺子，」比尔说。他们又上了路，脸朝着伦敦的方向。迪基的脸看上去又瘦又白。比尔瞧出来了。
+
+「你气色不大好哇，」他说；「床不合意吗？」
+
+「床好得很，」迪基说，心里想着梦中那张床。「不过我没怎么睡着。」
+
+===Original===
+“Any more dreams?” Beale asked kindly enough.
+
+“No,” said Dickie. “I think p’raps it was me wanting so to dream it again kep’ me awake.”
+
+“I dessey,” said Beale, picking up a straw to chew.
+
+===Chinese===
+「还做梦吗？」比尔问，口气倒还算和善。
+
+「没有，」迪基说。「我想，兴许是我太想把那场梦再做一遍，反倒睡不着了。」
+
+「兴许是吧，」比尔说着，拾起一根草秆嚼了起来。
+
+===Original===
+Dickie limped along in the dust, the world seemed very big and hard. It was a long way to London and he had not been able to dream that dream again. Perhaps he would never be able to dream it. He stumbled on a big stone and would have fallen but that Beale caught him by the arm, and as he swung round by that arm Beale saw that the boy’s eyes were thick with tears.
+
+“Ain’t ’urt yerself, ’ave yer?” he said﻿—for in all their wanderings these were the first tears Dickie had shed.
+
+“No,” said Dickie, and hid his face against Beale’s coat sleeve. “It’s only﻿—”
+
+“What is it, then?” said Beale, in the accents of long-disused tenderness; “tell your old farver, then﻿—”
+
+“It’s silly,” sobbed Dickie.
+
+“Never you mind whether it’s silly or not,” said Beale. “You out with it.”
+
+===Chinese===
+迪基一瘸一拐地走在尘土里，世界显得又大又硬。到伦敦的路还长，而那场梦他没能再做一回。也许他永远做不成了。他在一块大石头上绊了一下，眼看要摔倒，比尔一把攥住了他的胳膊；他顺着那条胳膊打了个旋儿转过身来，比尔看见孩子的眼睛里蒙满了泪水。
+
+「没摔着自己吧，啊？」他说——因为他们一路漂泊，这还是迪基头一回掉眼泪。
+
+「没有，」迪基说着，把脸埋在比尔的衣袖上。「只是——」
+
+「那么是什么呢？」比尔说，用着一种久已生疏了的温柔的腔调；「那就讲给你老爸爸听——」
+
+「说出来傻气，」迪基抽噎着说。
+
+「傻气不傻气，你不用管，」比尔说。「你只管说出来。」
+
+===Original===
+“In that dream,” said Dickie, “I wasn’t lame.”
+
+“Think of that now,” said Beale admiringly. “You best dream that every night. Then you won’t mind so much of a daytime.”
+
+“But I mind more,” said Dickie, sniffing hard; “much, much more.”
+
+Beale, without more words, made room for him in the crowded perambulator, and they went on. Dickie’s sniffs subsided. Silence. Presently﻿—
+
+“I say, farver, I’m sorry I acted so silly. You never see me blub afore and you won’t again,” he said; and Beale said awkwardly, “That’s all right, mate.”
+
+===Chinese===
+「在那场梦里，」迪基说，「我不瘸。」
+
+「瞧瞧这个梦做的，」比尔赞叹道。「那你顶好夜夜都做这个梦。白天就不那么在乎了。」
+
+「可我更在乎了，」迪基使劲抽着鼻子说；「多得多，多得多的多。」
+
+比尔二话没说，在那挤挤挨挨的婴儿车里给他腾出地方，他们接着走。迪基的抽泣平息了。沉默。过了一会儿——
+
+「我说，爸爸，方才我闹得傻里傻气，对不住。你从前没见我哭过鼻子，往后也不会再见了，」他说；比尔笨嘴拙舌地答道：「这没什么，伙计。」
+
+===Original===
+“You pretty flush?” the boy asked later on.
+
+“Not so dusty,” said the man.
+
+“ ’Cause I wanter give that there little box to a chap I know wot lent me the money for the train to come to you at Gravesend.”
+
+“Pay ’im some other day when we’re flusher.”
+
+“I’d rather pay ’im now,” said Dickie. “I could make another box. There’s a bit of the sofer leg left, ain’t there?”
+
+===Chinese===
+「你手头活泛吗？」后来那孩子问。
+
+「还过得去，」那汉子说。
+
+「因为我想把那只好盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
+
+「等咱们手头更宽绰些，改日再还他。」
+
+「我情愿现在就还他，」迪基说。「我可以再做一只盒子。沙发腿还剩下一段呢，是不是？」
+
+===Original===
+There was, and Dickie worked away at it in the odd moments that cluster round meal times, the half-hours before bed and before the morning start. Mr. Beale begged of all likely foot-passengers, but he noted that the “nipper” no longer “stuck it on.” For the most part he was quite silent. Only when Beale appealed to him he would say, “Farver’s very good to me. I don’t know what I should do without farver.”
+
+And so at last they came to New Cross again, and Mr. Beale stepped in for half a pint at the Railway Hotel, while Dickie went clickety-clack along the pavement to his friend the pawnbroker.
+
+“Here we are again,” said that tradesman; “come to pawn the rattle?”
+
+===Chinese===
+是剩下了一段，迪基就抽空在它上面用功——吃饭点前后、睡前和清晨动身前的那半个钟头半个钟头的零碎时光。比尔先生向一切像样的过路人伸手讨钱，可他留意到，「小家伙」不再「添油加醋」了。他多半一声不响。只有比尔央他搭一句腔时，他才说：「爸爸待我很好。没了爸爸，我不知道可怎么办。」
+
+这样，他们终于又回到了纽克罗斯（New Cross），比尔先生走进「铁路酒店」（Railway Hotel）喝了半品脱酒，迪基则在人行道上咯噔咯噔地走向他的朋友——那个当铺老板。
+
+「咱们又见面啦，」那位老板说；「来当摇铃的？」
+
+===Original===
+Dickie laughed. Pawning the rattle seemed suddenly to have become a very old and good joke between them.
+
+“Look ’ere, mister,” he said; “that chink wot you lent me to get to Gravesend with.” He paused, and added in his other voice, “It was very good of you, sir.”
+
+“I’m not going to lend you any more, if that’s what you’re after,” said the Jew, who had already reproached himself for his confiding generosity.
+
+===Chinese===
+迪基笑了。当当摇铃，忽然之间成了他们俩之间一个又老又好的笑话。
+
+「你听我说，先生，」他说；「你借给我、好让我到格雷夫森德去的那笔钱。」他顿了顿，又用他另一种嗓音添上一句：「您那真是大善心，先生。」
+
+「要是你打的是这个主意，我可不会再借钱给你了，」那位犹太人说；他已经为着自己那回轻信的慷慨数落过自己了。
+
+===Original===
+“It’s not that I’m after,” said Dickie, with dignity. “I wish to repay you.”
+
+“Got the money?” said the Jew, laughing not unkindly.
+
+“No,” said Dickie; “but I’ve got this.” He handed the little box across the counter.
+
+“Where’d you get it?”
+
+“I made it.”
+
+===Chinese===
+「我打的不是那个主意，」迪基说，气度俨然。「我是来还您的。」
+
+「钱带来了？」那位犹太人说，笑着，倒并不刻薄。
+
+「没有，」迪基说；「可我带来了这个。」他把小盒子从柜台上递了过去。
+
+「你打哪儿弄来的？」
+
+「我自己做的。」
+
+===Original===
+The pawnbroker laughed again. “Well, well, I’ll ask no questions and you’ll tell me no lies, eh?”
+
+“I shall certainly tell you no lies,” said Dickie, with the dignity of the dream boy who was not a cripple and was heir to a great and gentle name; “will you take it instead of the money?”
+
+The pawnbroker turned the box over in his hands, while kindness and honesty struggled fiercely within him against the habits of a business life. Dickie eyed the china vases and concertinas and teaspoons tied together in fan shape, and waited silently.
+
+===Chinese===
+当铺老板又笑了。「好啦，好啦，我不问什么，你也不撒谎，是不是？」
+
+「我自然一句谎话也不对您说，」迪基说，带着梦里那个男孩的气派——那孩子不瘸，是一个伟大而高贵的姓氏的继承人；「您肯收下它，抵我的钱吗？」
+
+当铺老板把盒子在手里翻来覆去，心里的善良和诚实，正跟做买卖积下的老习惯激烈地搏斗。迪基望着那些扎成扇形的瓷瓶、六角手风琴和茶匙，一声不响地等着。
+
+===Original===
+“It’s worth more than what I lent you,” the man said at last with an effort; “and it isn’t everyone who would own that, mind you.”
+
+“I know it isn’t,” said Dickie; “will you please take it to pay my debt to you, and if it is worth more, accept it as a grateful gift from one who is still gratefully your debtor.”
+
+“You’d make your fortune on the halls,” said the man, as Beale had said; “the way you talk beats everything. All serene. I’ll take the box in full discharge of your debt. But you might as well tell me where you got it.”
+
+===Chinese===
+「它比借给你的钱还值钱，」那人好容易才说出口；「这一点可不是人人都肯认账的，记着。」
+
+「我知道不是人人都肯认，」迪基说；「请您收下它，抵我的债；要是它更值钱些，就请您把它当作一份感激的礼物收下——送礼的人至今感念您的恩情，还做着您的债户。」
+
+「你上杂耍场准能发财，」那人说，跟比尔说的一样；「你这副谈吐，天下无双。一言为定。我收下盒子，你的债一笔勾销。可你不妨告诉我，盒子是打哪儿来的。」
+
+===Original===
+“I made it,” said Dickie, and put his lips together very tightly.
+
+“You did﻿—did you? Then I’ll tell you what. I’ll give you four bob for every one of them you make and bring to me. You might do different coats of arms﻿—see?”
+
+“I was only taught to do one,” said Dickie.
+
+===Chinese===
+「我做的，」迪基说着，把嘴唇抿得紧紧的。
+
+「你做的——是吗？那我告诉你个主意。往后你做一只，送来一只，我每只给你四先令。你还可以雕些不一样的纹章——懂吗？」
+
+「人家只教过我一种，」迪基说。
+
+===Original===
+Just then a customer came in﻿—a woman with her Sunday dress and a pair of sheets to pawn because her man was out of work and the children were hungry.
+
+“Run along, now,” said the Jew, “I’ve nothing more for you today.” Dickie flushed and went.
+
+Three days later the crutch clattered in at the pawnbroker’s door, and Dickie laid two more little boxes on the counter.
+
+“Here you are,” he said. The pawnbroker looked and exclaimed and questioned and wondered, and Dickie went away with eight silver shillings in his pocket, the first coins he had ever carried in his life. They seemed to have been coined in some fairy mint; they were so different from any other money he had ever handled.
+
+===Chinese===
+恰在这时进来一位顾客——一个女人，拿她的礼拜天衣裳和一副床单来当，因为她的男人没了活儿，孩子们饿着肚子。
+
+「这会儿走吧，」犹太人说，「今天我没什么再给你了。」迪基红了脸，走了。
+
+三天以后，拐杖哒哒地敲着当铺的门进来了，迪基在柜台上又摆了两只小盒子。
+
+「给您送来了，」他说。当铺老板看了，又是惊叹，又是盘问，又是称奇；迪基口袋里揣着八枚银先令走了——那是他有生以来头一回身上带着钱币。这些钱币像是哪座仙家造币厂铸出来的；跟他从前经手的任何钱都那么两样。
+
+===Original===
+Mr. Beale, waiting for him by New Cross Station, put his empty pipe in his pocket and strolled down to meet him. Dickie drew him down a side street and held out the silver. “Two days’ work,” he said. “We ain’t no call to take the road ’cept for a pleasure trip. I got a trade, I ’ave. ’Ow much a week’s four bob a day? Twenty-four bob I make it.”
+
+“Lor!” said Mr. Beale, with his mouth open.
+
+“Now I tell you what, you get ’old of some more old sofy legs and a stone and a strap to sharpen my knife with. And there we are. Twenty-four shillings a week for a chap an’ ’is nipper ain’t so dusty, farver, is it? I’ve thought it all up and settled it all out. So long as the weather holds we’ll sleep in the bed with the green curtains, and I’ll ’ave a green wood for my workshop, and when the nights get cold we’ll rent a room of our very own and live like toffs, won’t us?”
+
+===Chinese===
+比尔先生在纽克罗斯车站旁等他，把空烟斗揣进衣袋，悠悠地下来迎他。迪基把他引到一条僻静的小街，把银子摊了出来。「两天的活儿，」他说。「往后除非是出去逛着玩，咱们犯不上再上路了。我有手艺了，我有了。一天四先令，一礼拜合多少？我算出来是二十四先令。」
+
+「老天爷！」比尔先生说，嘴张得老大。
+
+「现在我告诉你怎么办：你再去弄几条旧沙发腿来，再弄一块磨刀石、一条皮带，好磨我的刀。这就齐了。爷儿俩一礼拜二十四先令，不算寒碜吧，爸爸？这一切我都盘算好了，都定当了。只要天气好，咱们就睡那张挂绿帐子的床，我拿一片绿树林子当我的作坊；等夜里冷了，咱们就租一间完全归自己的屋子，像阔佬一样过活，好不好？」
+
+===Original===
+The child’s eyes were shining with excitement.
+
+“ ’Pon my sam, I believe you *like* work,” said Mr. Beale in tones of intense astonishment.
+
+“I like it better’n cadgin’,” said Dickie.
+
+They did as Dickie had said, and for two days Mr. Beale was content to eat and doze and wake and watch Dickie’s busy fingers and eat and doze again. But on the third day he announced that he was getting the fidgets in his legs.
+
+===Chinese===
+孩子的眼睛亮晶晶的，满是兴奋。
+
+「凭老天爷起誓，我看你*喜欢*干活，」比尔先生说，诧异得不得了。
+
+「比讨饭我喜欢，」迪基说。
+
+他们就照迪基说的做了；两天里，比尔先生甘心吃了睡，睡了醒，醒着看迪基那双忙碌的手，再吃，再睡。可到第三天，他宣称自己两条腿坐不住了。
+
+===Original===
+“I must do a prowl,” he said; “I’ll be back afore sundown. Don’t you forget to eat your dinner when the sun comes level the top of that high tree. So long, matey.”
+
+Mr. Beale slouched off in the sunshine in his filthy old clothes, and Dickie was left to work alone in the green and golden wood. It was very still. Dickie hardly moved at all, and the chips that fell from his work fell more softly than the twigs and acorns that dropped now and then from some high bough. A goldfinch swung on a swaying hazel branch and looked at him with bright eyes, unafraid; a grass snake slid swiftly by﻿—it was out on particular business of its own, so it was not afraid of Dickie nor he of it. A wood-pigeon swept rustling wings across the glade where he sat, and once a squirrel ran right along a bough to look down at him and chatter, thickening its tail as a cat does hers when she is angry.
+
+It was a long and very beautiful day, the first that Dickie had ever spent alone. He worked harder than ever, and when by the lessening light it was impossible to work any longer, he lay back against a tree root to rest his tired back and to gloat over the thought that he had made two boxes in one day﻿—eight shillings﻿—in one single day, eight splendid shillings.
+
+===Chinese===
+「我得出去转一圈，」他说；「日头落山前回来。太阳跟那棵大树顶平齐的时候，别忘了吃饭。再会，伙计。」
+
+比尔先生穿着他那一身又脏又旧的衣裳，在太阳底下拖拖沓沓地去了；树林里剩下迪基独自干活，一片绿中闪金的树林。静极了。迪基几乎一动也不动，活儿上掉下来的木屑，落得比高枝间时时坠下的细枝和橡子还要轻。一只金翅雀在摇曳的榛枝上打着秋千，用亮亮的眼睛望着他，一点儿也不怕；一条水游蛇飞快地溜了过去——它自有要紧的私事在身，所以不怕迪基，迪基也不怕它。一只林鸽扑扇着簌簌作响的翅膀，掠过他坐着的那片林中空地；还有一回，一只松鼠顺着树枝一路跑到他跟前，低头望着他吱吱地叫，尾巴蓬了起来，像母猫发怒时把尾巴蓬起那样。
+
+这是漫长而非常美好的一天，是迪基有生以来头一天独自度过的一天。他干得比什么时候都起劲；等天光淡下去，再干不动了，他就背靠一条树根躺下来，让累酸的脊背歇一歇，美滋滋地回味着一个念头：一天做了两只盒子——八先令——短短一天，八枚神气的先令。
+
+===Original===
+The sun was quite down before Mr. Beale returned. He looked unnaturally fat, and as he sat down on the moss something inside the front of his jacket moved and whined.
+
+“Oh! what is it?” Dickie asked, sitting up, alert in a moment; “not a dawg? Oh! farver, you don’t know how I’ve always wanted a dawg.”
+
+“Well, you’ve a-got yer want now, three times over, you ’ave,” said Beale, and, unbuttoning his jacket, took out a double handful of soft, fluffy sprawling arms and legs and heads and tails﻿—three little fat, white puppies.
+
+“Oh, the jolly little beasts!” said Dickie; “ain’t they fine? Where did you get them?”
+
+===Chinese===
+比尔先生回来时，太阳已经落尽了。他看上去胖得出格；他在青苔上坐下时，外套前襟里有个什么东西动了一动，呜呜地哼哼起来。
+
+「哦！是什么呀？」迪基问，一骨碌坐起来，霎时竖起了耳朵；「不会是狗吧？哦！爸爸，你不知道我打小就想要一只狗。」
+
+「得，你这心愿如今可了啦，还一了三桩，」比尔说着，解开外套，掏出满满两捧软乎乎、毛茸茸、四脚乱蹬的胳膊腿、脑袋和尾巴——三只肥嘟嘟的白毛小奶狗。
+
+「哦，这些欢蹦乱跳的小家伙！」迪基说；「多好啊，是不是？你打哪儿弄来的？」
+
+===Original===
+“They was give me,” said Mr. Beale, re-knotting his handkerchief, “by a lady in the country.”
+
+He fixed his eyes on the soft blue of the darkening sky.
+
+“Try another,” said Dickie calmly.
+
+“Ah! it ain’t no use trying to deceive the nipper﻿—that sharp he is,” said Beale, with a mixture of pride and confusion. “Well, then, not to deceive you, mate, I bought ’em.”
+
+===Chinese===
+「是乡下一位太太送给我的，」比尔先生说，重新系好他的手帕。
+
+他直勾勾地盯着暮色渐浓的天空那片柔和的青色。
+
+「再编一个，」迪基不慌不忙地说。
+
+「嗐！想糊弄这小家伙是白搭——他眼睛毒着呢，」比尔说，又是得意又是发窘。「那么好吧，伙计，不哄你，是我买的。」
+
+===Original===
+“What with?” said Dickie, lightning quick.
+
+“With﻿—with money, mate﻿—with money, of course.”
+
+“How’d you get it?”
+
+No answer.
+
+“You didn’t pinch it?”
+
+“No﻿—on my sacred sam, I didn’t,” said Beale eagerly; “pinching leads to trouble. I’ve ’ad my lesson.”
+
+===Chinese===
+「拿什么买的？」迪基闪电般快。
+
+「拿——拿钱买的，伙计——当然是拿钱。」
+
+「钱打哪儿来的？」
+
+没有回答。
+
+「不是偷的吧？」
+
+「不是——凭我神圣的老天爷起誓，不是，」比尔急忙说；「偷盗要招祸的。我受过教训了。」
+
+===Original===
+“You cadged it, then?” said Dickie.
+
+“Well,” said Beale sheepishly, “what if I did?”
+
+“You’ve spoiled everything,” said Dickie, furious, and he flung the two newly finished boxes violently to the ground, and sat frowning with eyes downcast.
+
+Beale, on all fours, retrieved the boxes.
+
+“Two,” he said, in awestruck tones; “there never was such a nipper!”
+
+“It doesn’t matter,” said Dickie in a heartbroken voice, “you’ve spoiled everything, and you lie to me, too. It’s all spoiled. I wish I’d never come back outer the dream, so I do.”
+
+===Chinese===
+「那就是讨来的？」迪基说。
+
+「呃，」比尔讪讪地说，「就算是讨来的，又怎么样？」
+
+「你把什么都毁了，」迪基怒不可遏。他把两只刚做好的盒子狠狠摔在地上，蹙着眉坐在那儿，眼睛望着地下。
+
+比尔手脚并用，把盒子捡了回来。
+
+「两只，」他说，声气里满是敬畏；「天底下就没见过这样的小家伙！」
+
+「不要紧的，」迪基说，声音里透着心碎；「你把什么都毁了，你还骗我。全毁了。我真恨不得从没从梦里回来，真的恨不得。」
+
+===Original===
+“Now lookee here,” said Beale sternly, “don’t you come this over us, ’cause I won’t stand it, d’y ’ear? Am I the master or is it you? D’ye think I’m going to put up with being bullied and druv by a little nipper like as I could lay out with one ’and as easy as what I could one of them pups?” He moved his foot among the soft, strong little things that were uttering baby-growls and biting at his broken boot with their little white teeth.
+
+“Do,” said Dickie bitterly, “lay me out if you want to. I don’t care.”
+
+“Now, now, matey”﻿—Beale’s tone changed suddenly to affectionate remonstrance﻿—“I was only kiddin’. Don’t take it like that. You know I wouldn’t ’urt a ’air of yer ’ed, so I wouldn’t.”
+
+“I wanted us to live honest by our work﻿—we was doing it. And you’ve lowered us to the cadgin’ again. That’s what I can’t stick,” said Dickie.
+
+===Chinese===
+「喂，你听好了，」比尔厉声说，「不许你这样摆布咱们，我不受这个，听见没有？到底当家的是我，还是你？你以为我受得了一个小家伙对我指手画脚、欺负作践吗？要知道我一只手就能把你撂倒，跟撂倒那几只狗崽一样容易。」他的脚在那几只软绵绵、力气挺足的小东西中间挪了挪，它们正奶声奶气地咆哮，用雪白的小牙咬他那破靴子。
+
+「撂吧，」迪基狠狠地说；「你乐意，就把我撂倒好了。我不在乎。」
+
+「好啦，好啦，老伙计」——比尔的声气忽然一转，变成亲亲热热的劝哄——「我不过逗你玩儿呢。别当真嘛。你晓得我连你一根头发也不肯伤的，真的。」
+
+「我要咱们凭手艺正正经经地过活——咱们本来正干着呢。可你又把咱们拖回讨饭的老路上去了。这个我受不住，」迪基说。
+
+===Original===
+“It wasn’t. I didn’t have to do a single bit of patter for it anyhow. It was a wedding, and I stopped to ’ave a squint, and there’d been a water-cart as ’ad stopped to ’ave a squint too, and made a puddle as big as a tea-tray, and all the path wet. An’ the lady in her white, she looks at the path and the gent ’e looks at ’er white boots﻿—an’ I off’s with me coat like that there Rally gent you yarned me about, and flops it down in the middle of the puddle, right in front of the gal. And she tips me a smile like a hangel and ’olds out ’er hand﻿—in ’er white glove and all﻿—and yer know what my ’ands is like, matey.”
+
+“Yes,” said Dickie, “go on.”
+
+“And she just touched me ’and and walks across me coat. And the people laughed and clapped﻿—silly apes! And the gent ’e tipped me a thick ’un, and I spotted the pups a month ago, and I knew I could have ’em for five bob, so I got ’em. And I’ll sell em for thribble the money, you see if I don’t. An’ I thought you’d be as pleased as pleased﻿—me actin’ so silly, like as if I was one of them yarns o’ yourn an’ all. And then first minute I gets ’ere, you sets on to me. But that’s always the way.”
+
+===Chinese===
+「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位雷利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
+
+「知道，」迪基说，「往下讲。」
+
+「她只用指尖碰了碰我的手，就从我的外套上走了过去。人们又笑又拍手——一群傻猿猴！那位先生赏了我一镑。还有那几只狗崽，一个月前我就相中了，知道五先令就能弄到手，就买了下来。我还要照三倍的价卖出去，你不信瞧着。我原想着你会高兴得不得了——瞧我演得那么傻里傻气，倒像你讲的那些故事里的一个人物似的。可我刚一到这儿，头一件事，你就数落起我来。可事情向来就是这个样。」
+
+===Original===
+“Please, please forgive me, father,” said Dickie, very much ashamed of himself; “I am so sorry. And it *was* nice of you and I am pleased﻿—and I do love the pups﻿—and we won’t sell all three, will us? I would so like to have one. I’d call it ‘True.’ One of the dogs in my dream was called that. You do forgive me, don’t you, father?”
+
+“Oh! that’s all right,” said Beale.
+
+Next day again a little boy worked alone in a wood, and yet not alone, for a small pup sprawled and yapped and scrapped and grunted round him as he worked. No squirrels or birds came that day to lighten Dickie’s solitude, but True was more to him than many birds or squirrels. A woman they had overtaken on the road had given him a bit of blue ribbon for the puppy’s neck, in return for the lift which Mr. Beale had given her basket on the perambulator. She was selling ribbons and cottons and needles from door to door, and made a poor thing of it, she told them. “An’ my grandfather ’e farmed ’is own land in Sussex,” she told them, looking with bleared eyes across the fields.
+
+===Chinese===
+「求您了，求您原谅我，爸爸，」迪基说，羞愧极了；「我太对不起了。您那*确实*是顶好的一番美意，我也高兴——我也真心疼这几只狗崽——咱们不把三只全卖了，好不好？我顶顶想留一只。我要给它起名叫『特鲁』。我梦里有一条狗就叫这个名字。您肯原谅我的，对吧，爸爸？」
+
+「哦！这没什么，」比尔说。
+
+第二天，又是一个小男孩独自在树林里干活——却又不全然独自，因为一只小狗崽在他干活时四脚朝天躺在旁边，汪汪地叫，扑扑腾腾，哼哼唧唧。那天没有松鼠，也没有鸟儿来给迪基排遣孤单；可有特鲁在，比多少鸟雀、多少松鼠都强。路上他们赶上来的一个女人，送了他一截蓝缎带拴小狗的脖子，作为比尔先生用婴儿车替她捎篮子的谢礼。她挨家挨户卖缎带、棉线和缝针，据她自己说，这营生做得够惨的。「俺爷爷当年在萨塞克斯（Sussex）自己有地种，」她对他们说，一双昏花的眼睛望着田野那边。
+
+===Original===
+Dickie only made a box and a part of a box that day. And while he sat making it, far away in London a respectable-looking man was walking up and down Regent Street among the shoppers and the motors and carriages, with a fluffy little white dog under each arm. And he sold both the dogs.
+
+“One was a lady in a carriage,” he told Dickie later on. “Arst ’er two thick ’uns, I did. Never turned a hair, no more I didn’t. She didn’t care what its price was, bless you. Said it was a dinky darling and she wanted it. Gent said he’d get her plenty better. No﻿—she wanted that. An’ she got it too. A fool and his money’s soon parted’s what I say. And t’other one I let ’im go cheap, for fourteen bob, to a black clergyman﻿—black as your hat he was, from foreign parts. So now we’re bloomin’ toffs, an’ I’ll get a pair of reach-me-downs this very bloomin’ night. And what price that there room you was talkin’ about?”
+
+It was the beginning of a new life. Dickie wrote out their accounts on a large flagstone near the horse trough by the “Chequers,” with a bit of billiard chalk that a man gave him.
+
+===Chinese===
+那天迪基只做成了一只盒子，还有半只。他坐着做盒子的时候，远在伦敦，一位模样体面的先生正两条胳膊各夹着一只毛茸茸的小白狗，在摄政街（Regent Street）上，在买东西的人、汽车和马车中间，来回踱步。他把两条狗都卖掉了。
+
+「一条卖给了一位坐马车的太太。我要了她两个金镑，面不改色，真真的。价钱她压根儿不在乎，老天保佑。说它是个顶可爱的小乖乖，她就要它。那位先生说，好的他还能给她弄到。不——她就要这一条。她还真把它买走了。我说呀，傻瓜跟他的钱，转眼就分家。另一条我贱卖了，十四先令，卖给一个黑人牧师——黑得跟你的帽子似的，是外国来的。这么着，咱们如今成了呱呱叫的阔佬，就在今儿这个呱呱叫的夜里，我就能置上一身现成衣裳。还有你先前说的那间屋子，如今要多少钱？」
+
+新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在『棋盘』（the "Chequers"）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
+
+===Original===
+It was like this:﻿—
+
+Got:
+
+Box
+
+4
+
+Box
+
+4
+
+Box
+
+4
+
+Box
+
+4
+
+Dog
+
+40
+
+Dog
+
+14
+
+70
+
+Spent:
+
+Dogs
+
+4
+
+Grub
+
+19
+
+Tram
+
+4
+
+Leg
+
+2
+
+29
+
+===Chinese===
+账是这样的：——
+
+收入：
+
+盒子
+
+4
+
+盒子
+
+4
+
+盒子
+
+4
+
+盒子
+
+4
+
+狗
+
+40
+
+狗
+
+14
+
+70
+
+支出：
+
+狗
+
+4
+
+吃食
+
+19
+
+电车
+
+4
+
+沙发腿
+
+2
+
+29
+
+===Original===
+and he made out before he rubbed the chalk off the stone that the difference between twenty-nine shillings and seventy was about two pounds﻿—and that was more than Dickie had ever had, or Beale either, for many a long year.
+
+Then Beale came, wiping his mouth, and they walked idly up the road. Lodgings. Or rather *a* lodging. A room. But when you have had what is called the key of the street for years enough, you hardly know where to look for the key of a room.
+
+“Where’d you like to be?” Beale asked anxiously. “You like country best, don’t yer?”
+
+===Chinese===
+趁还没拿袖子把石板上的粉笔字擦掉，他把账算明白了：二十九先令和七十先令之间，差着大约两镑——这比迪基有生以来手里任何一回的钱都多，也比比尔先生许多年来的哪一回都多。
+
+后来比尔回来了，抹着嘴；两人信步在大路上走着。住处。不如说是*一处*住处。一间屋子。可要是把那把人称「大街的钥匙」——也就是满街露宿——的东西在你手里拿够了年头，你简直不知道该上哪儿去找一间屋子的钥匙。
+
+「你想住哪儿？」比尔殷切地问。「你顶喜欢乡下，是不是？」
+
+===Original===
+“Yes,” said Dickie.
+
+“But in the wintertime?” Beale urged.
+
+“Well, town then,” said Dickie, who was trying to invent a box of a new and different shape to be carved next day.
+
+“I could keep a lookout for likely pups,” said Beale; “there’s a plenty here and there all about﻿—and you with your boxes. We might go to three bob a week for the room.”
+
+“I’d like a ’ouse with a garden,” said Dickie.
+
+===Chinese===
+「是，」迪基说。
+
+「可到了冬天呢？」比尔催问。
+
+「那——就住城里吧，」迪基说。他一心想设计一只新式的、样式不同的盒子，明天好雕。
+
+「我可以留神物色中用的狗崽，」比尔说；「这一带零零星星到处都有——你呢，配上你的盒子。咱们那间屋子，一礼拜三先令也租得起。」
+
+「我想要一座带园子的房子，」迪基说。
+
+===Original===
+“Go back to yer Talbots,” said Beale.
+
+“No﻿—but look ’ere,” said Dickie, “if we was to take a ’ouse﻿—just a little ’ouse, and let half of it.”
+
+“We ain’t got no sticks to put in it.”
+
+“Ain’t there some way you get furniture without payin’ for it?”
+
+“ ’Ire systim. But that’s for toffs on three quid a week, reg’lar wages. They wouldn’t look at us.”
+
+===Chinese===
+「回你那塔尔博特家去，」比尔说。
+
+「不——可是你听我说，」迪基说，「要是咱们租一座房子——就一座小房子，再把一半分租出去呢？」
+
+「咱们可没有家什往里搁。」
+
+「就没有什么法子，家具不用花钱就能得着？」
+
+「租借制呗。可那是给阔佬预备的——周薪三镑、拿正经工钱的主儿。他们连看也不看咱们一眼。」
+
+===Original===
+“We’ll get three quid right enough afore we done,” said Dickie firmly; “and if you want London, I’d like our old house because of the seeds I sowed in the garden; I lay they’ll keep on a-coming up, forever and ever. That’s what annuals means. The chap next door told me. It means flowers as comes up fresh every year. Let’s tramp up, and I’ll show it to you﻿—where we used to live.”
+
+And when they had tramped up and Dickie had shown Mr. Beale the sad-faced little house, Mr. Beale owned that it would do ’em a fair treat.
+
+“But we must ’ave some bits of sticks or else nobody won’t let us have no ’ouses.”
+
+===Chinese===
+「咱们还没干到头儿，三镑准就有了，」迪基说得斩钉截铁；「你要是想在伦敦，我倒愿意住咱们那座老房子，因为我在园子里撒过花籽；我敢说它们会一直往上冒，冒一辈子，冒到地老天荒。一年生的花就是这个意思。隔壁那个小伙子告诉我的。意思就是年年都冒出新鲜花来的花。咱们走着上去，我指给你看——咱们从前住的地方。」
+
+等他们一路走着到了，迪基把那座愁眉苦脸的小房子指给比尔先生看，比尔先生也承认，这房子对他们来说真是再合适不过。
+
+「可咱们总得有几样家什，不然谁也不肯把房子租给咱们。」
+
+===Original===
+They flattened their noses against the front window. The newspapers and dirty sackings still lay scattered on the floor as they had fallen from Dickie when he had got up in the morning after the night when he had had The Dream.
+
+The sight pulled at Dickie’s heartstrings. He felt as a man might feel who beheld once more the seaport from which in old and beautiful days he had set sail for the shores of romance, the golden splendor of The Fortunate Islands.
+
+“I could doss ’ere again,” he said wistfully; “it ’ud save fourpence. Both ’ouses both sides is empty. Nobody wouldn’t know.”
+
+===Chinese===
+他们把鼻子贴在前窗玻璃上往里瞧。报纸和脏麻袋片还满地摊着，还是那天早晨——做了那场梦的那一夜之后的早晨——迪基起床时蹬落下来的原样。
+
+这景象拽得迪基的心弦发疼。他就像一个人重又望见了当年的海港——往昔那些美好的日子里，他就是从那里扬帆起航，驶向传奇的彼岸，驶向幸福群岛（the Fortunate Islands）的金色光辉。
+
+「咱们可以再在这儿睡一夜，能省下四便士。两边邻屋全空着。谁也不会知道。」
+
+===Original===
+“We don’t need to look to our fourpences so sharp’s all that,” said Beale.
+
+“I’d like to.”
+
+“Wonder you ain’t afeared.”
+
+“I’m used to it,” said Dickie; “it was our own ’ouse, you see.”
+
+“You come along to yer supper,” said Beale; “don’t be so flash with yer own ’ouses.”
+
+===Chinese===
+「咱们如今用不着把四便士抠得那么紧了，」比尔说。
+
+「我愿意省。」
+
+「倒奇怪你竟不怕。」
+
+「我习惯了，」迪基说；「要知道，那到底是咱们自己的房子。」
+
+「你跟我吃晚饭去吧，」比尔说；「别拿你的房子显摆了。」
+
+===Original===
+They had supper at a coffee-shop in the Broadway.
+
+“Two mugs, four billiard balls, and ’arf a dozen doorsteps,” was Mr. Beale’s order. You or I, more polite if less picturesque, would perhaps have said, “Two cups of tea, four eggs, and some thick bread and butter.” It was a pleasant meal. Only just at the end it turned into something quite different. The shop was one of those old-fashioned ones, divided by partitions like the stalls in a stable, and over the top of this partition there suddenly appeared a head.
+
+Dickie’s mug paused in air halfway to his mouth, which remained open.
+
+===Chinese===
+他们在布罗德韦（the Broadway）的一家咖啡小吃店里吃了晚饭。
+
+「两杯茶，四个台球，再来半打门台阶儿」，这是比尔先生的点法。换上你或我，说得会更客气些，只是没那么有声有色：「来两杯茶，四个鸡蛋，再来点儿厚厚的黄油面包。」这顿饭吃得挺痛快。只是到了末尾，事情忽然全变了样。那店是老式的，用隔板隔成一格一格，跟马厩里的格子间一样；就在隔板上头，忽然探出一个脑袋来。
+
+迪基的杯子停在半空，离嘴还有一半的路，嘴张着合不拢。
+
+===Original===
+“What’s up?” Beale asked, trying to turn on the narrow seat and look up, which he couldn’t do.
+
+“It’s ’im,” whispered Dickie, setting down the mug. “That red’eaded chap wot I never see.”
+
+And then the redheaded man came round the partition and sat down beside Beale and talked to him, and Dickie wished he wouldn’t. He heard little of the conversation; only “better luck next time” from the redheaded man, and “I don’t know as I’m taking any” from Beale, and at the parting the redheaded man saying, “I’ll doss same shop as wot you do,” and Beale giving the name of the lodging-house where, on the way to the coffee-shop, Beale had left the perambulator and engaged their beds.
+
+“Tell you all about it in the morning” were the last words of the redheaded one as he slouched out, and Dickie and Beale were left to finish the doorsteps and drink the cold tea that had slopped into their saucers.
+
+===Chinese===
+「怎么啦？」比尔问，想在那条窄凳上转过身抬头看，可他转不过去。
+
+「是他，」迪基说着，放下杯子。「就是那个我从来没见过的红头发家伙。」
+
+随后那个红头发男人绕过隔板，在比尔身边坐下，跟他攀谈起来；迪基真巴不得他不这样。谈话的内容他没听进去多少：只听见红头发男人说了句「下回手气好点儿」，比尔回了句「我可没说我要沾手」；道别的时候，红头发男人说「我跟你在同一家客栈睡」，比尔就报出了那家寄宿所的名字——上小吃店来的路上，比尔已经把婴儿车寄在那儿，订下了两张床。
+
+「明儿一早细细讲给你听」——这是红头发家伙拖拖沓沓出了门留下的最后一句话；迪基和比尔只好把剩下的门台阶儿吃完，把淌到碟子里的凉茶喝掉。
+
+===Original===
+When they went out Dickie said﻿—
+
+“What did he want, farver﻿—that redheaded chap?”
+
+Beale did not at once answer.
+
+===Chinese===
+出门的时候，迪基说——
+
+「他要干什么，爸爸——那个红头发家伙？」
+
+比尔没有马上回答。
+
+===Original===
+“I wouldn’t if I was you,” said Dickie, looking straight in front of him as they walked.
+
+“Wouldn’t what?”
+
+“Whatever he wants to.”
+
+“Why, I ain’t told you yet what he *does* want.”
+
+===Chinese===
+「我要是你，就不干，」迪基说，眼睛直直地望着前头，两人一路走着。
+
+「不干什么？」
+
+「不管他要什么，都不干。」
+
+「咦，他*究竟*要干什么，我还没告诉你呢。」
+
+===Original===
+“ ’E ain’t up to no good﻿—I know that.”
+
+“ ’E’s full of notions, that’s wot ’e is,” said Beale. “If some of ’is notions come out right ’e’ll be a-ridin’ in ’is own cart and ’orse afore we know where we are﻿—and us a-tramping in ’is dust.”
+
+“Ridin’ in Black Maria, more like,” said Dickie.
+
+“Well, I ain’t askin’ *you* to do anything, am I?” said Beale.
+
+“No!﻿—you ain’t. But whatever you’re in, I’m a-goin’ to be in, that’s all.”
+
+===Chinese===
+「他没安好心——这个我知道。」
+
+「他一肚子鬼主意，就是这点毛病。他那主意里但凡有一条成了，不知不觉他就会坐上自己的马车，套上自己的马——咱们倒跟在他后头吃土。」
+
+「坐『黑玛丽』（Black Maria）囚车还差不多，」迪基说。
+
+「再说，我又没求*你*干什么，是不是？」比尔说。
+
+「对！——你没求我。可不管你搅进什么事里，我都跟你一道搅进去，就这样。」
+
+===Original===
+“Don’t you take on,” said Beale comfortably; “I ain’t said I’ll be in anything yet, ’ave I? Let’s ’ear what ’e says in the morning. If ’is lay ain’t a safe lay old Beale won’t be in it﻿—you may lay to that.”
+
+“Don’t let’s,” said Dickie earnestly. “Look ’ere, father, let us go, both two of us, and sleep in that there old ’ouse of ours. I don’t want that red’eaded chap. He’ll spoil everything﻿—I know ’e will, just as we’re a-gettin’ along so straight and gay. Don’t let’s go to that there doss; let’s lay in the old ’ouse.”
+
+“Ain’t I never to ’ave never a word with nobody without it’s you?” said Beale, but not angrily.
+
+“Not with ’im; ’e ain’t no class,” said Dickie firmly; “and oh! farver, I do so wanter sleep in that ’ouse, that was where I ’ad The Dream, you know.”
+
+===Chinese===
+「你别犯愁，」比尔宽心地说；「我还没答应搅和什么，对不对？先听听他明儿早上怎么说。他那路子要是不稳妥，老比尔就不掺和——这你可以放心。」
+
+「咱们别去，」迪基恳切地说。「你听我说，爸爸，咱们俩自己去，睡在咱们那座老房子里。我不要那个红头发家伙。他会把一切都搅坏的——我知道他会的，眼看咱们正过得又正派又快活。别上那个客栈了；咱们睡老房子去。」
+
+「难道我跟谁说句话，都非得经过你不可？」比尔说，但并不恼。
+
+「跟那号人不行；他不配，」迪基说得斩钉截铁；「哦！爸爸，我是那么想在那座房子里睡，你不知道，我就是在那儿做了那场梦的。」
+
+===Original===
+“Oh, well﻿—come on, then,” said Beale; “lucky we’ve got our thick coats on.”
+
+It was quite easy for Dickie to get into the house, just as he had done before, and to go along the passage and open the front door for Mr. Beale, who walked in as bold as brass. They made themselves comfortable with the sacking and old papers﻿—but one at least of the two missed the luxury of clean air and soft moss and a bed canopy strewn with stars. Mr. Beale was soon asleep and Dickie lay still, his heart beating to the tune of the hope that now at last, in this place where it had once come, his dream would come again. But it did not come﻿—even sleep, plain, restful, dreamless sleep, would not come to him. At last he could lie still no longer. He slipped from under the paper, whose rustling did not disturb Mr. Beale’s slumbers, and moved into the square of light thrown through the window by the street lamp. He felt in his pockets, pulled out Tinkler and the white seal, set them on the floor, and, moved by memories of the great night when his dream had come to him, arranged the moonseeds round them in the same pattern that they had lain in on that night of nights. And the moment that he had lain the last seed, completing the crossed triangles, the magic began again. All was as it had been before. The tired eyes that must close, the feeling that through his closed eyelids he could yet see something moving in the centre of the star that the two triangles made.
+
+===Chinese===
+「哦，好吧——那就走，」比尔说；「还好咱们身上穿着厚外衣。」
+
+迪基进那座房子易如反掌，跟先前那次一样；他顺着走廊走过去，替比尔先生打开前门，比尔先生大模大样地走了进去。他们拿麻袋片和旧报纸把自己安顿舒服——可这爷儿俩至少有一个，觉得少了那分清新的空气、柔软的青苔、缀满星星的床帐顶子的阔气。比尔先生很快就睡着了；迪基直挺挺地躺着，心跳打着这么一个希望的拍子：如今总算到了，就在这它曾经来过的地方，他的梦就要再来。可它没有来——连睡眠，那平平常常、安安稳稳、无梦的睡眠，也不肯到他跟前来。末了他再也躺不住了。他从报纸底下悄悄溜出来——报纸的窸窣并没有搅扰比尔先生的酣睡——挪到街灯从窗口投下来的那方光亮里。他在衣袋里摸索，掏出叮铃和白印章（the white seal），摆在地上；他想起那个了不起的夜晚——他的梦就是那晚来到他身上的——心潮一动，便照着那个至高之夜的原样，把月籽（the moonseeds）在他们四周摆开，摆成那一夜一模一样的图样。最后一粒月籽摆定，交叠的三角形拼合完整，魔法又开始了。一切同从前一样：那双倦得非闭上不可的眼睛，那种隔着合拢的眼皮仍能看见什么在两三角相叠的星形中心移动的感觉。
+
+===Original===
+“Where do you want to go to?” said the same soft small voice that had spoken before. But this time Dickie did not reply that he was “not particular.” Instead, he said, “Oh, *there*! I want to go there!” feeling quite sure that whoever owned that voice would know as well as he, or even better, where “there” was, and how to get to it.
+
+And as on that other night everything grew very quiet, and sleep wrapped Dickie round like a soft garment. When he awoke he lay in the big four-post bed with the green and white curtains; about him were the tapestry walls and the heavy furniture of The Dream.
+
+“Oh!” he cried aloud, “I’ve found it again!﻿—I’ve found it!﻿—I’ve found it!”
+
+===Chinese===
+「你要到哪儿去？」还是那个柔柔的、小小的声音说，先前开口的就是它。可这一回，迪基没有照先前那样回答说自己「随便哪儿都行」。他说：「哦，*那儿*！我要去那儿！」他满心笃定：那嗓音的主人一定跟他一样清楚，甚至更清楚，「那儿」在哪儿，怎么走得到。
+
+跟那一夜一样，四下里渐渐静透了，睡眠像一件柔软的袍子把迪基裹住。醒来时，他躺在那张挂着绿白帐子的高大四柱床上；身边是那场梦里的织锦墙帷和厚重家具。
+
+「哦！」他放声喊道，「我又找着它了！——找着了！——找着了！」
+
+===Original===
+And then the old nurse with the hooped petticoats and the queer cap and the white ruff was bending over him; her wrinkled face was alight with love and tenderness.
+
+“So thou’rt awake at last,” she said. “Did’st thou find thy friend in thy dreams?”
+
+Dickie hugged her.
+
+===Chinese===
+随后，那位穿圈环撑裙、戴怪帽子、围白色轮状皱领的老保姆俯下身来；她满脸皱纹的脸，被爱与温柔照亮了。
+
+「你这才醒过来，」她说。「你可在梦里找见了你的朋友？」
+
+迪基搂住了她。
+
+===Original===
+“I’ve found the way back,” he said; “I don’t know which is the dream and which is real﻿—but *you* know.”
+
+“Yes,” said the old nurse, “I know. The one is as real as the other.”
+
+He sprang out of bed and went leaping round the room, jumping on to chairs and off them, running and dancing.
+
+===Chinese===
+「我找着回去的路了，」他说；「我不知道哪一边是梦，哪一边是真——可*你*知道。」
+
+「是的，」老保姆说，「我知道。这一边跟那一边一样真。」
+
+他从床上跳下来，绕着屋子蹦来蹦去，跳上椅子又跳下来，又跑又跳。
+
+===Original===
+“What ails the child?” the nurse grumbled; “get thy hose on, for shame, taking a chill as like as not. What ails thee to act so?”
+
+“It’s the not being lame,” Dickie explained, coming to a standstill by the window that looked out on the good green garden. “You don’t know how wonderful it seems, just at first, you know, *not* to be lame.”
+
+===Chinese===
+「这孩子闹什么呀？」保姆咕哝着；「把长袜穿上，羞不羞，仔细着了凉。你这是闹的哪一出？」
+
+「是因为我不再瘸了，」迪基解释道，在窗前站定了，窗外是那座青翠宜人的园子。「你不知道，就在刚刚开头的时候，*不再瘸了*这件事，看起来有多奇妙。」
 
 ## VI Buried Treasure / 六 埋藏的宝藏
 
@@ -1741,28 +5364,6 @@ But he sighed as he said it, and he filled his pipe in a thoughtful silence.
 「说不好，」比尔说；「你知道，我向来是他的一大桩心事。再说，我也不愿意白跑一趟，发现他已经没了。什么都不知道，最好。我就是这个说法。」
 
 可他说这话的时候叹了口气，然后若有所思地沉默着，装起了烟斗。
-
-===Original===
-To 
-
- Rosamund Philippa Philips 
-
- with 
-
- 
-
- E. Nesbit’s love
-
-===Chinese===
-致
-
-罗莎蒙德·菲莉帕·菲利普斯（Rosamund Philippa Philips）
-
-并致以
-
- 
-
-E. 内斯比特（E. Nesbit）的爱
 
 ## VII Dickie Learns Many Things / 第七章 迪基学到许多事
 
@@ -3609,1540 +7210,6 @@ So he lay still, rigid with misery and despair. For neither of these voices was 
 
 他就这样躺着，痛苦和绝望把他冻僵了。因为这两个声音，他一个也不陌生。他太熟悉它们了——熟得不能再熟。
 
-## List of Illustrations / 插图清单
-
-===Original===
-1. A six-pointed star pattern made up of two overlapping triangles.
-
-===Chinese===
-1. 由两个相互交叠的三角形构成的六芒星图案。
-
-## XI Lord Arden / 第十一章 阿登勋爵
-
-===Original===
-There was a lot of talk and a lot of letter-writing before anyone seemed to be able to be sure who was Lord Arden. If the father of Edred and Elfrida had wanted to dispute about it no doubt there would have been enough work to keep the lawyers busy for years, and seas of ink would have been spilled and thunders of eloquence spent on the question. But as the present Lord Arden was an honest man and only too anxious that Dickie should have everything that belonged to him, even the lawyers had to cut their work short.
-
-When Edred saw how his father tried his best to find out the truth about Dickie’s birth, and how willing he was to give up what he had thought was his own, if it should prove to be *not* his, do you think he was not glad to know that he had done his duty, and rescued his cousin, and had not, by any meanness or any indecision, brought dishonor on the name of Arden? As for Elfrida, when she knew the whole story of that night of rescue, she admired her brother so much that it made him almost uncomfortable. However, she now looked up to him in all things and consulted him about everything, and, after all, this is very pleasant from your sister, especially when everyone has been rather in the habit of suggesting that she is better than you are, as well as cleverer.
-
-To Dickie Lord Arden said, “Of course, if anything *should* happen to show that I am really Lord Arden, you won’t desert us, Dickie. You shall go to school with Edred and be brought up like my very own son.”
-
-===Chinese===
-为了确定究竟谁才是阿登勋爵，人们谈论了许多，也写了许多信。倘若埃德雷德和埃尔弗里达的父亲存心要在这件事上争一争，无疑够律师们忙上好几年，海一样的墨水要泼洒出去，雷鸣般的雄辩也要耗在这一桩公案上。可如今的这位阿登勋爵是个老实人，一心只盼迪基（Dickie）把他名分下的东西一样不少地拿回去，连律师们也不得不把活儿收了尾。
-
-埃德雷德眼看父亲竭尽全力去查明迪基身世的真相，眼看父亲只要证实那原本以为自己所有的家业*并非*他的，便甘愿放手，你想，他难道不为自己尽了本分、救回了表哥、没有因任何卑劣或任何迟疑而玷辱阿登的姓氏而高兴吗？至于埃尔弗里达（Elfrida），等她知道了那个搭救之夜的整个经过，她对哥哥佩服得五体投地，倒叫哥哥几乎不好意思起来。不过打这以后，她事事都敬着他，样样都去请教他；说到底，妹妹这样待你，是很受用的——尤其是一向人人都习惯了暗示她比你更可爱、也更伶俐的时候。
-
-阿登勋爵对迪基说：「当然，万一有什么*果真*证明我才是真正的阿登勋爵，你可不能抛开我们，迪基。你跟埃德雷德一起去上学，就当我亲生的儿子一样教养成人。」
-
-===Original===
-And, like Lord Arden’s very own son, Dickie lived at the house in Arden Castle, and grew to love it more and more. He no longer wanted to get away from these present times to those old days when James the First was King. The times you are born in are always more homelike than any other times can be. When Dickie lived miserably at Deptford he always longed to go to those old times, as a man who is unhappy at home may wish to travel to other countries. But a man who is happy in his home does not want to leave it. And at Arden Dickie was happy. The training he had had in the old-world life enabled him to take his place and to be unembarrassed with the Ardens and their friends as he was with the Beales and theirs. “A little shy,” the Ardens’ friends told each other, “but what fine manners! And to think he was only a tramp! Lord Arden has certainly done wonders with him!”
-
-So Lord Arden got the credit of all that Dickie had learned from his tutors in James the First’s time.
-
-It is not in the nature of any child to brood continually on the past or the future. The child lives in the present. And Dickie lived at Arden and loved it, and enjoyed himself; and Lord Arden bought him a pony, so that his lame foot was hardly any drag at all. The other children had a donkey-cart, and the three made all sorts of interesting expeditions.
-
-Once they went over to Talbot Court, and saw the secret place where Edward Talbot had hidden his confession about having stolen the Arden baby, three generations before. Also they saw the portrait of the Lady Talbot who had been a Miss Arden. In rose-colored brocade she was, with a green silk petticoat and her powdered hair dressed high over a great cushion, but her eyes and her mouth were the eyes of Dickie of Deptford.
-
-===Chinese===
-于是，像阿登勋爵的亲生儿子一样，迪基住进了阿登城堡（Arden Castle）的宅子里，一天比一天爱它。他不再想逃离眼下的时代，回到詹姆斯一世做国王的那些旧年月里去。你生在其中的时代，总归比任何别的时代都更像家。当年迪基在德普特福德（Deptford）苦熬的时候，他一心向往那些旧时代，就像在家里过不快活的人向往去别国游历；可一个人若在家中过得快活，就舍不得离开它了。而在阿登，迪基过得快活。他在旧世界生活里受的那一番熏陶，使他能站稳自己的位置，同阿登家人及其朋友们相处自如，就像同比尔先生（Mr. Beale）一家及其朋友们相处一样。「有几分腼腆，」阿登家的朋友们彼此议论，「可这礼数多周正！想想吧，他原本不过是个小流浪汉！阿登勋爵在他身上真是创造了奇迹！」
-
-迪基在詹姆斯一世时代从几位导师那里学到的一切，功劳就这样全记在了阿登勋爵的账上。
-
-没有哪个孩子的天性会没完没了地惦念过去或未来。孩子活在当下。迪基住在阿登，爱着它，乐在其中；阿登勋爵还给他买了一匹小马，那条瘸腿便几乎不再是什么拖累。另外两个孩子有一辆驴车，三个人便做出种种有趣的远行来。
-
-有一回他们过河去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
-
-===Original===
-Lady Talbot was very charming to the children, played hide-and-seek with them, and gave them a delightful and varied tea in the yew arbor.
-
-“I’m glad you wouldn’t let me adopt you, Richard,” she said, when Elfrida and Edred had been sent to her garden to get a basket of peaches to take home with them, “because just when I had become entirely attached to you, you would have found out your real relations, and where would your poor foster-mother have been then?”
-
-“If I could have stayed with you I would,” said Dickie seriously. “I did like you most awfully, even then. You are very like the Lady Arden whose husband was shut up in the Tower for the Gunpowder Plot.”
-
-“So they tell me,” said Lady Talbot, “but how do you know it?”
-
-“I don’t know,” said Dickie confused, “but you *are* like her.”
-
-“You must have seen a portrait of her. There’s one in the National Portrait Gallery. She was a Delamere, and my name was Delamere, too, before I was married. She was one of the same family, you see, dear.”
-
-===Chinese===
-塔尔博特夫人（Lady Talbot）待孩子们极和气，跟他们捉迷藏，还在紫杉凉亭里请他们吃了一顿又丰盛又可口、花样百出的茶点。
-
-「理查德（Richard），你不肯让我收养你，我倒觉得庆幸，」她说——这话是在埃尔弗里达和埃德雷德被打发去她园里摘一篮桃子带回家之后——「因为等我对你舍不得放手了，你却会找见你真正的亲人，那时候你可怜的养母可往哪儿搁呢？」
-
-「当初要是能留下来，我是愿意的，」迪基认真地说。「就连那时候，我也着实喜欢你顶厉害的。你很像那位阿登夫人——她的丈夫就是为火药阴谋给关进伦敦塔的。」
-
-「人家都这么说，」塔尔博特夫人说，「可你是怎么知道的呢？」
-
-「我不知道，」迪基慌里慌张地说，「可你就是*像*她。」
-
-「你准是见过她的画像。国家肖像馆（National Portrait Gallery）里就挂着一幅。她娘家姓德拉梅尔（Delamere），我出嫁前也姓德拉梅尔。你瞧，亲爱的，她跟我原是一族的。」
-
-===Original===
-Dickie put his arms round her waist as she sat beside him, and laid his head on her shoulder.
-
-“I wish you’d really been my mother,” he said, and his thoughts were back in the other days with the mother who wore a ruff and hoop. Lady Talbot hugged him tenderly.
-
-“My dear little Dickie,” she said, “you don’t wish it as much as I do.”
-
-“There are all sorts of things a chap can’t be sure of—things you mustn’t tell anyone. Secrets, you know—honorable secrets. But if it was your own mother it would be different. But if you haven’t got a mother you have to decide everything for yourself.”
-
-“Won’t you let me help you?” she asked.
-
-===Chinese===
-迪基伸出两条胳膊，搂住坐在身旁的她，把头靠上她的肩。
-
-「我真希望你原本就是我妈妈，」他说；他的心思已经回到了往日的那些时光，回到那位戴皱领、撑裙环的母亲身边。塔尔博特夫人温柔地搂紧了他。
-
-「我亲爱的小迪基，」她说，「你盼得还没有我厉害呢。」
-
-「有些事情，人是没法子拿准的——那种事你谁也不能告诉。秘密，你懂的——体面的秘密。可要是换了自己的亲妈，那就两样了。可要是一个人没有妈，他就什么都得自己拿主意。」
-
-「你不肯让我帮你一把吗？」她问。
-
-===Original===
-Dickie, his head on her shoulder, was for one wild moment tempted to tell her everything—the whole story, from beginning to end. But he knew that she could not understand it—or even believe it. No grown-up person could. A chap’s own mother might have, perhaps—but perhaps not, too.
-
-“I can’t tell you,” he said at last, “only I don’t think I want to be Lord Arden. At least, I do, frightfully. It’s so splendid, all the things the Ardens did—in history, you know. But I don’t want to turn people out—and you know Edred came and saved me from those people. It feels hateful when I think perhaps they’ll have to turn out just because I happened to turn up. Sometimes I feel as if I simply couldn’t bear it.”
-
-“You dear child!” she said; “of course you feel that. But don’t let your mind dwell on it. Don’t think about it. You’re only a little boy. Be happy and jolly, and don’t worry about grown-up things. Leave grown-up things to the grownups.”
-
-===Chinese===
-迪基头靠着她的肩，有那么狂野的一瞬间，险些把一切都对她和盘托出——从头到尾的整个故事。可他知道，她不会懂，甚至不会信。哪个大人都不会信。自家亲妈兴许能信——可兴许也不能。
-
-「我不能说给你听，」他末了说，「只是我想，我不想当阿登勋爵。至少，怕是又想得不得了。那多光彩呀，阿登家干下的那些大事——史书上都有，你是知道的。可我不愿意把人家赶出去——你知道，是埃德雷德跑来，把我从那些人手里救出来的。一想到兴许就因为我撞上门来，他们反倒得搬走，我心里就堵得慌。有时候我觉得，这我实在受不了。」
-
-「你真是好孩子！」她说；「你自然会有这种感觉。可别让心思老拴在这上头。别去想它。你不过是个小孩子。快快活活的，别为大人的事操心。大人的事留给大人去操心吧。」
-
-===Original===
-“You see,” Dickie told her, “somehow I’ve always had to worry about grown-up things. What with Beale, and one thing and another.”
-
-“That was the man you ran away from me to go to?”
-
-“Yes,” said Dickie gravely; “you see, I was responsible for Beale.”
-
-“And now? Don’t you feel responsible any more?”
-
-“No,” said Dickie, in businesslike tones; “you see, I’ve settled Beale in life. You can’t be responsible for married people. They’re responsible for each other. So now I’ve got only my own affairs to think of. And the Ardens. I don’t know what to do.”
-
-===Chinese===
-「你瞧，」迪基对她说，「不知怎么，我总不得不为大人的事操心。一会儿是比尔，一会儿又这样那样。」
-
-「就是那个你从我身边逃出去投奔的人？」
-
-「是，」迪基郑重地说；「你瞧，我得对比尔负责任。」
-
-「那么现在呢？你就不再负这个责任了？」
-
-「不管了，」迪基办事人的口气说；「你瞧，比尔的生活我已安顿好了。结了婚的人，你是负不了责任的。他们彼此负责。所以如今我剩下的，只有自己的事要想了。还有阿登家的事。我不知道该怎么办。」
-
-===Original===
-“Do? why, there’s nothing *to* do except to enjoy yourself and learn your lessons and be happy,” she told him. “Don’t worry your little head. Just enjoy yourself, and forget that you ever had any responsibilities.”
-
-“I’ll try,” he told her, and then the others came back with their peaches, and there was nothing more to be said but “Thank you very much” and goodbye.
-
----
-
-Exploring the old smugglers’ caves was exciting and delightful, as exploring caves always is. It turned out that more than one old man in the village had heard from his father about the caves and the smuggling that had gone on in those parts in old ancient days. But they had not thought it their place to talk about such things, and I suspect that in their hearts they did not more than half believe them. Old Beale said—
-
-“Why didn’t you ask me? I could a-told you where they was. Only I shouldn’t a done fear you’d break your precious necks.”
-
-===Chinese===
-「怎么办？嗨，没什么可*办*的呀，只消你玩得开心、功课上进、日子快活，」她对他说。「别叫你那个小脑袋瓜操心。你只管快活去，忘掉你从前担过的那些担子吧。」
-
-「我试试看吧，」他应承她；随后那两个捧着桃子的回来了，剩下的也就只有「多谢多谢」和道别了。
-
----
-
-探访那些老私贩子的洞窟，本就像探访一切洞窟一样，又刺激又快活。原来村里不止一位老爷爷，曾听自己的父亲讲起过这些洞窟，讲起老早老早的年代里那一带干过的私贩营生。只是他们觉得，这种事不该由自己张口去讲；我还疑心，他们心底里对那些话本来就半信半疑。老比尔说——
-
-「你们怎么不问我？我早就能告诉你们洞在哪儿。只因怕你们摔断宝贝脖子，才一直没说。」
-
-===Original===
-Of course the children were desperately anxious to open up the brickwork and let the stream come out into the light of day; only their father thought it would be too expensive. But Edred and Elfrida worried and bothered in a perfectly gentle and polite way till at last a very jolly gentleman in spectacles, who came down to spend a couple of days, took their part. From the moment he owned himself an engineer Edred and Elfrida gave him no peace, and he seemed quite pleased to be taken to see the caves. He pointed out that the removal of the simple dam would send the water back into the old channel. It would be perfectly simple to have the brickwork knocked out, and to let the stream find its way back, if it could, to its old channel, and thence down the arched way which Edred and Elfrida told him they were certain was under a mound below the Castle.
-
-“You know a lot about it, don’t you?” he said good-humoredly.
-
-“Yes,” said Edred simply.
-
-Then they all went down to the mound, and the engineer then poked and prodded it and said he should not wonder if they were not so far out. And then Beale and another man came with spades, and presently there was the arch, as good as ever, and they exclaimed and admired and went back to the caves.
-
-===Chinese===
-孩子们自然急得不得了，一心要拆开砖砌的障壁，放溪水重见天日；只是他们的父亲嫌花费太大。埃德雷德和埃尔弗里达便温温和和、客客气气地缠磨不休，到头来，一位下来小住两天的、戴眼镜的快活绅士站到了他们一边。打从他自认是工程师的那一刻起，埃德雷德和埃尔弗里达就没让他安生过；而他被领去看洞窟，似乎也颇为乐意。他指出，只要拆掉那道简陋的坝，水就会流回故道。把砖砌部分敲开是再简单不过的事，让溪水自己寻路回去——倘若回得成——回到故道，再顺着那条拱洞往下流；据埃德雷德和埃尔弗里达告诉他的，那拱洞准是在城堡下面一座土丘底下。
-
-「你们对它知道得可不少，是不是？」他和颜悦色地说。
-
-「是，」埃德雷德老老实实地说。
-
-随后大家一齐下到土丘跟前，工程师这里戳戳、那里探探，说他们要真是弄错了，那倒叫人奇怪。接着比尔和另一个人扛着铁锹来了，不多时，那道拱券便现了形，完好如初；他们惊叹一番、赞叹一番，又回到洞窟去。
-
-===Original===
-It was a grand moment when the bricks had been taken out and daylight poured into the cave, and nothing remained but to break down the dam and let the water run out of the darkness into the sunshine. You can imagine with what mixed feelings the children wondered whether they would rather stay in the cave and see the dam demolished, or stay outside and see the stream rush out. In the end the boys stayed within, and it was only Elfrida and her father who saw the stream emerge. They sat on a hillock among the thin harebells and wild thyme and sweet lavender-colored gipsy roses, with their eyes fixed on the opening in the hillside, and waited and waited and waited for a very long time.
-
-“Won’t you mind frightfully, daddy,” Elfrida asked during this long waiting, “if it turns out that you’re not Lord Arden?”
-
-He paused a moment before he decided to answer her without reserve.
-
-“Yes,” he said, “I shall mind, frightfully. And that’s just why we must do everything we possibly can to prove that Dickie is the rightful heir, so that whether he has the title or I have it you and I may never have to reproach ourselves for having left a single stone unturned to give him his rights—whatever they are.”
-
-“And you, yours, daddy.”
-
-“And me, mine. Anyhow, if he is Lord Arden I shall probably be appointed his guardian, and we shall all live together here just the same. Only I shall go back to being plain Arden.”
-
-===Chinese===
-砖头拆出来，日光灌进洞里，剩下的只是砸掉坝，放水走出黑暗、奔进阳光——那是个了不起的时刻。你可以想象，孩子们怀着怎样五味杂陈的心情：是宁可留在洞里看坝被拆毁呢，还是留在洞外看溪水冲出来？到头来两个男孩留在了洞里，亲眼见溪水出山的只有埃尔弗里达和她的父亲。父女俩坐在一座小丘上，四下里开着稀疏的圆叶风铃草、野百里香和甜甜的淡紫色野雏菊，眼睛一眨不眨地盯着山坡上的那个豁口，等呀，等呀，等了老长一段时间。
-
-「爸爸，要是到头来你不是阿登勋爵，」在这漫长的等待里，埃尔弗里达问道，「你会非常非常难过吧？」
-
-他顿了一顿，才决定毫不掩饰地回答她。
-
-「是的，」他说，「我会难过，非常难过。可正因为这样，我们才必须竭尽一切可能去证明迪基是名正言顺的继承人。这样，无论名号归他还是归我，你我都可以不必责备自己——为着把他的权利还给他，我们不曾漏掉翻动一块石头——无论那权利是什么。」
-
-「还有你，你的权利，爸爸。」
-
-「还有我，我的。反正，他若是阿登勋爵，多半会指派我做他的监护人，我们仍旧一起住在这儿。只是我得退回去做一名无衔无位的阿登就是了。」
-
-===Original===
-“I believe Dickie *is* Lord Arden,” Elfrida began, and I am not at all sure that she would not have gone on to give her reasons, including the whole story which the Mouldiestwarp had told to Dickie; but at that moment there was a roaring, rushing sound from inside the cave, and a flash of shiny silver gleamed across that dark gap in the hillside. There was a burst of imprisoned splendor. The stream leaped out and flowed right and left over the dry grass, till it lapped in tiny waves against their hillock—“like sand castles,” as Elfrida observed. It spread out in a lake, wider and wider; but presently gathered itself together and began to creep down the hill, winding in and out among the hillocks in an ever-deepening stream.
-
-“Come on, childie, let’s make for the moat. We shall get there first, if we run our hardest,” Elfrida’s father said. And he ran, with his little daughter’s hand in his.
-
-They got there first. The stream, knowing its own mind better and better as it recognized its old road, reached the Castle, and by dinnertime all the grass round the Castle was under water. By teatime the water in the moat was a foot or more deep, and when they got up next morning the Castle was surrounded by a splendid moat fifty feet wide, and a stream ran from it, in a zigzag way it is true, but still it ran, to the lower arch under the mound, and disappeared there, to run underground into the sea. They enjoyed the moat for one whole day, and then the stream was dammed again and condemned to run underground till next spring, by which time the walls of the Castle would have been examined and concrete laid to their base, lest the water should creep through and sap the foundations.
-
-===Chinese===
-「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪耶斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
-
-「来，心肝儿，咱们往护城河那儿跑。拼足了劲儿跑，咱们准头一个到，」埃尔弗里达的父亲说。他牵着小女儿的手跑了起来。
-
-果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了下去年春天以前都在地底流刑；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
-
-===Original===
-“It’s going to be a very costly business, it seems,” Elfrida heard her father say to the engineer, “and I don’t know that I ought to do it. But I can’t resist the temptation. I shall have to economize in other directions, that’s all.”
-
-When Elfrida had heard this she went to Dickie and Edred, who were fishing in the cave, and told them what she had heard.
-
-“And we *must* have another try for the treasure,” she said. “Whoever has the Castle will want to restore it; they’ve got those pictures of it as it used to be. And then there are all the cottages to rebuild. Dear Dickie, you’re so clever, do think of some way to find the treasure.”
-
-So Dickie thought.
-
-And presently he said—
-
-“You once saw the treasure being carried to the secret room—in a picture, didn’t you?”
-
-They told him yes.
-
-“Then why didn’t you go back to that time and see it really?”
-
-“We hadn’t the clothes. Everything in our magic depended on clothes.”
-
-“Mine doesn’t. Shall we go?”
-
-===Chinese===
-「瞧这样子，这可是件费大钱的工程，」埃尔弗里达听见父亲对工程师说，「我都不知道该不该办。可这个诱惑我抵挡不住。只好在别的方面省一省，就是这么回事。」
-
-埃尔弗里达听见了这话，便去找正在洞里钓鱼的迪基和埃德雷德，把听见的话讲给他们。
-
-「咱们*务必*再试一回找宝藏，」她说。「不管城堡归了谁，人家都要把它修复起来；他们手里有从前模样的那些图样呢。再说还有满村的村舍要重建。亲爱的迪基，你最聪明，替我们想个法子找着宝藏吧。」
-
-于是迪基想。
-
-不一会儿他说——
-
-「你们从前见过宝藏运进密室——在一幅画里见过的，对不对？」
-
-他们说是。
-
-「那你们为什么不回到那个时代去，亲眼见一见呢？」
-
-「我们没有那时的衣裳。我们的魔法，样样都指着衣裳。」
-
-「我的魔法不指衣裳。咱们去不去？」
-===Original===
-“There were lots of soldiers in the picture,” said Edred, “and fighting.”
-
-“I’m not afraid of soldiers,” said Elfrida very quickly, “and you’re not afraid of *anything*, Edred—you know you aren’t.”
-
-“You can’t be or you couldn’t have come after me right into the cave in the middle of the night. Come on. Stand close together and I’ll spread out the moonseeds.”
-
-So Dickie said, and they stood, and he spread the moonseeds out, and he wished to be with the party of men who were hiding the treasure. But before he spread out the seeds he took certain other things in his left hand and held them closely. And instantly they were.
-
-They were standing very close together, all three of them, in a niche in a narrow, dark passage, and men went by them carrying heavy chests, and great sacks of leather, and bundles tied up in straw and in handkerchiefs. The men had long hair and the kind of clothes you know were worn when Charles the First was King. And the children wore the dresses of that time and the boys had little swords at their sides. When the last bundle had been carried, the last chest set down with a dump on the stone floor of some room beyond, the children heard a door shut and a key turned, and then the men came back all together along the passage, and the children followed them. Presently torchlight gave way to daylight as they came out into the open air. But they had to come on hands and knees, for the path sloped steeply up and the opening was very low. The chests must have been pushed or pulled through. They could never have been carried.
-
-The children turned and looked at the opening. It was in the courtyard wall, the courtyard that was now a smooth grass lawn and not the rough, daisied grass plot dotted with heaps of broken stone and masonry that they were used to see. And as they looked two men picked up a great stone and staggered forward with it and laid it on the stone floor of the secret passage just where it ended at the edge of the grass. Then another stone and another. The stones fitted into their places like bits of a Chinese puzzle. There was mortar or cement at their edges, and when the last stone was replaced no one could tell those stones from the other stones that formed the wall. Only the grass in front of them was trampled and broken.
-
-“Fetch food and break it about,” said the man who seemed to be in command, “that it may look as though the men had eaten here. And trample the grass at other places. I give the Roundhead dogs another hour to break down our last defense. Children, go to your mother. This is no place for you.”
-
-They knew the way. They had seen it in the picture. Edred and Elfrida turned to go. But Dickie whispered, “Don’t wait for me. I’ve something yet to do.”
-
-===Chinese===
-「画里头有许多兵，」埃德雷德说，「还在打呢。」
-
-「我不怕兵，」埃尔弗里达抢着说，「你可是什么都不怕的，埃德雷德——你自己知道你不怕。」
-
-「你不能怕，你不然怎么会在半夜里一路追我追进洞里来。来吧。站紧挨些，我来把月籽摊开。」
-
-迪基这么说；他们就站好了，他把月籽摊开，心里许愿要同那些藏匿宝藏的人待在一处。可在摊开月籽之前，他左手先拿了另一样东西，紧紧攥着。刹那间，他们果真到了。
-
-三个人紧紧挨着，立在一道又窄又暗的走廊的一个壁龛里；汉子们从他们身边经过，扛着沉重的木箱，扛着大皮的口袋，还有用稻草和手帕裹扎起来的包袱。那些汉子留着长发，穿的是查理一世在位时你熟知的那种衣裳。孩子们穿的也是那个时代的衣裳，两个男孩腰间还挂着小小的剑。末一只包袱扛过去了，末一只箱子咚的一声搁进里屋的石板地了，孩子们听见一扇门关上，一把钥匙拧过，随后那些汉子一齐顺着走廊折回来，孩子们跟在后面走。不多时，火把的光让给了天光，他们钻出洞口，到了露天。只是他们不得不手脚并用爬出来，因为小径陡陡地向上斜，洞口又矮。那些箱子想必当初是推着拽着弄进来的，扛是万万扛不进的。
-
-孩子们回身打量那洞口。洞口开在庭院墙里——那庭院如今是一方平平整整的草坪，再不是他们看惯的那一片粗陋的、点着雏菊、东一堆西一堆碎砖残石蒿草般的空地了。他们正看着，两个汉子抬起一块大石头，摇摇晃晃抬上前，搁在密道石板的地上，正搁在密道尽头、草地边缘的地方。接着又是一块，再一块。石头嵌进各自的位置，像中国拼图的一块块碎板。石头边缘抹了灰浆或水泥；末一块石头归了位，谁也认不出这些石头同砌墙的别的石头有什么两样。只是他们面前的草地叫人践踏得乱七八糟。
-
-「取些吃食来，掰碎了撒在这儿，」那个像是在发号施令的汉子说，「好叫人看着像士兵们在这儿吃过饭。再把别处的草地也踩踏一遍。我给圆颅党（Roundhead）的狗们再一个钟头工夫，去攻破我们这最后一道防线。孩子们，找你们母亲去。这儿不是你们待的地方。」
-
-他们认得路。他们在画里见过。埃德雷德和埃尔弗里达转身要走。可迪基悄声说：「别等我。我还有一件事要办。」
-
-===Original===
-And when the soldiers had gone to get food and strew it about, as they had been told to do, Dickie crept up to the stones that had been removed, from which he had never taken his eyes, knelt down and scratched on one of the stones with one of the big nails he had brought in his hand. It blunted over and he took another, hiding in the chapel doorway when the men came back with the food.
-
-“Every man to his post and God save us all!” cried the captain when the food was spread. They clattered off—they were in their armor now—and Dickie knelt down again and went on scratching with the nail.
-
-The air was full of shouting, and the sound of guns, and the clash of armor, and a shattering sound like a giant mallet striking a giant drum—a sound that came and came again at five-minute intervals—and the shrieks of wounded men. Dickie pressed up the grass to cover the marks he had made on the stone, so low as to be almost underground and quite hidden by the grass roots.
-
-Then he brushed the stone dust from his hands and stood up.
-
-The treasure was found and its hiding-place marked. Now he would find Edred and Elfrida, and they would go back. Whether he was Lord of Arden or no, it was he and no other who had restored the fallen fortunes of that noble house.
-
-===Chinese===
-士兵们奉命去取吃食、四下撒布的时候，迪基便爬到那几块挪开过的石头跟前——他的眼睛始终没离开过那里——双膝跪下，用他带来握在手里的粗铁钉，在其中一块石头上刻画起来。钉尖磨秃了，他就换一根；汉子们捧着吃食回来时，他躲进小礼拜堂的门洞里。
-
-吃食一摊开，队长便高喊：「人人各守岗位，愿上帝保佑我们大家！」他们哐哐啷啷地跑去了——这会儿都披挂了甲胄——迪基重新跪下，接着用铁钉刻画。
-
-空气里满是呐喊，是枪炮声，是甲叶的铿锵，还有一种震天裂地的声响，像巨人抡着大槌擂一面巨鼓——那声音每隔五分钟就回来一遍——还有伤兵的惨叫。迪基把草往石头上按了又按，盖住他在石上刻下的痕记；那道痕低得几乎贴着地皮，让草根掩得严严实实。
-
-然后他掸净手上的石粉，站起身来。
-
-宝藏寻着了，藏处也标下了。如今他要去寻埃德雷德和埃尔弗里达，一同回去。他是不是阿登勋爵且不论，叫那户贵族人家中兴复业、家道重振的，是他，不是别人。
-
-===Original===
-He turned to go the way his cousins had gone. He could see the men-at-arms crowding in the archway of the great gate tower. From a window to his right a lady leaned, pale with terror, and with her were Edred and Elfrida—he could just see their white faces. He made for the door below that window. But it was too late. That dull, thudding sound came again, and this time it was followed by a great crash and a great shouting. The blue sky showed through the archway where the tall gates had been and under the arch was a mass of men shouting, screaming, struggling, and the gleam of steel and the scarlet of brave blood.
-
-Dickie forgot all about the door below the window, forgot all about his cousins, forgot that he had found the treasure and that it was now his business to get himself and the others safely back to their own times. He only saw the house he loved broken into by men he hated; he saw the men he loved spending their blood like water to defend that house.
-
-He drew the little sword that hung at his side and shouting “An Arden! an Arden!” he rushed towards the swaying, staggering melee. He reached it just as the leader of the attacking party had hewn his way through the Arden men and taken his first step on the flagged path of the courtyard. The first step was his last. He stopped, a big, burly fellow in a leathern coat and steel round cap, and looked, bewildered, at the little figure coming at him with all the fire and courage of the Ardens burning in his blue eyes. The big man laughed, and as he laughed Dickie lunged with his sword—the way his tutor had taught him—and the little sword—no tailor’s ornament to a Court dress, but a piece of true steel—went straight and true up into the heart of that big rebel. The man fell, wrenching the blade from Dickie’s hand.
-
-A shout of fury went up from the enemy. A shout of pride and triumph from the Arden men. Men struggled and fought all about him. Next moment Dickie’s hands were tied with a handkerchief, and he stood there breathless and trembling with pride.
-
-“I have killed a man,” he said; “I have killed a man for the King and for Arden.”
-
-===Chinese===
-他转身要走堂兄妹们走过的那条路。他望得见大队甲士正涌进大门楼那道拱洞。右边一扇窗里倚着一位夫人，吓得脸色煞白；跟她在一起的还有埃德雷德和埃尔弗里达——他刚好能望见那两张白脸。他朝那扇窗底下的门奔去。可是迟了。那沉闷的、砰砰的撞城声又响起来，这一回，接着而来的是一声巨响的崩裂和一阵鼎沸的呐喊。高大的城门原本所在的那道拱洞里透出了蓝天；拱洞底下挤满了人，喊的，叫的，扭打的，还有钢铁的寒光和壮士热血的猩红。
-
-窗下的门、堂兄妹，迪基统统忘在了脑后；寻着宝藏、如今该把自己和同伴们平安送回自己的时代——这一层，他也忘了。他只看见他心爱的宅子叫他恨的人破门而入；只看见他爱的人正在像泼水一样抛洒热血，保卫那座宅子。
-
-他拔出挂在腰间的小剑，喊着「阿登在此！阿登在此！」朝那摇摇晃晃、跌跌撞撞的混战冲了过去。他冲到跟前时，恰是攻城的头目一路砍杀、穿过阿登家的甲士，在庭院的石板路上迈出第一步的当口。这第一步，也是他的最后一步。他站住了——一条穿皮外衣、戴钢圆盔的大汉，怔怔地望着朝自己扑来的那个小小身影，那双蓝眼睛里燃着阿登家满腔的火与胆气。大汉笑了；就在他笑的时候，迪基挺剑刺出——用的是导师教的架势——那柄小剑，可不是裁缝钉在朝服上做样子的饰物，而是一段真正的精钢，又直又准，扎进了那个大个子叛党的心窝。那汉子倒下了，把剑身从迪基手里拧了去。
-
-敌阵里腾起一声怒吼。阿登家的兵勇里腾起一声自豪与得胜的欢呼。四面八方的人扭作一团，厮杀不休。转瞬间，迪基的两手给一方手帕捆住了，他站在那里，屏着气，激动得直打颤。
-
-「我杀了一个人，」他说；「为了国王，为了阿登，我杀了一个人。」
-
-===Original===
-They shut him up in the fuel shed and locked the door. Pride and anger filled him. He could think of nothing but that one good thrust for the good cause. But presently he remembered.
-
-He had brought his cousins here—he must get them back safely. But how? On a quiet evening on the road Beale had taught him how to untie hands tied behind the back. He remembered the lesson now and set to work—but it was slow work. And all the time he was thinking, thinking. How could he get out? He knew the fuel shed well enough. The door was strong, there was a beech bar outside. But it was not roofed with tile or lead, as the rest of the Castle was. And Dickie knew something about thatch. Not for nothing had he watched the men thatching the oast-house by the Medway. When his hands were free he stood up and felt for the pins that fasten the thatch.
-
-Suddenly his hands fell by his side. Even if he got out, how could he find his cousins? He would only be found by the rebels and be locked away more securely. He lay down on the floor, lay quite still there. It was despair. This was the end of all his cleverness. He had brought Edred and Elfrida into danger, and he could not get them back again. His anger had led him to defy the Roundheads, and to gratify his hate of them he had sacrificed those two who trusted him. He lay there a long time, and if he cried a little it was very dark in the fuel house, and there was no one to see him.
-
-He was not crying, however, but thinking, thinking, thinking, and trying to find some way out, when he heard a little scratch, scratching on the corner of the shed. He sat up and listened. The scratching went on. He held his breath. Could it be that someone was trying to get in to help him? Nonsense, of course it was only a rat. Next moment a voice spoke so close to him that he started and all but cried out.
-
-===Chinese===
-他们把他关进柴棚，锁上了门。他心里满是骄傲，也满是愤怒。他满脑子只剩那一剑——为正义的缘由刺出的好剑。可不多时他想起来了。
-
-是他把堂兄妹带到这儿来的——他必须把他们平安带回去。可是怎么带呢？路上一个清静的晚上，比尔教过他怎么解开反绑在背后的手。这会儿他记起了那一课，便动手解起来——只是解得很慢。他一边解，一边想呀想呀。他怎么出去呢？柴棚他是再熟不过的。门很结实，外头上着一根山毛榉的门闩。可这柴棚的顶子，不像城堡其他屋顶那样盖着瓦，也不包着铅，而是苫的草。苫草顶的门道，迪基是懂的。他在梅德韦河（the Medway）边看人给烘花屋（oast-house）苫顶，那不是白看的。两手一得空，他站起来，摸索着去寻那些钉草用的木钉。
-
-忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此统统算数。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
-
-其实他并没有哭，他是在想，想，想，想找出一条活路，这时候，他听见棚子角落里响起窸窸窣窣轻轻的搔刮。他坐起来听。搔刮声继续着。他屏住了呼吸。会不会有人正设法进来救他？胡说，当然不过是一只耗子。可就在下一刻，一个声音贴着他响起来，惊得他浑身一哆嗦，险些叫出声来。
-
-===Original===
-“Bide where you be, lad, bide still; ’tis only me—old Mouldiwarp of Arden. You be a bold lad, by my faith, so you be. Never an Arden better. Never an Arden of them all.”
-
-“Oh, Mouldiwarp, dear Mouldiwarp, do help me! I led them into this—help me to get them back safe. Do, do, do!”
-
-“So I will, den—dere ain’t no reason in getting all of a fluster. It ain’t fitten for a lad as ’as faced death same’s what you ’ave,” said the voice. “I’ve made a liddle tunnel for ’e—so I ’ave—’ere in dis ’ere corner—you come caten wise crose the floor and you’ll feel it. You crawl down it, and outside you be sure enough.”
-
-Dickie went towards the voice, and sure enough, as the voice said, there was a hole in the ground, just big enough, it seemed, for him to crawl down on hands and knees.
-
-“I’ll go afore,” said the Mouldiwarp, “you come arter. Dere’s naught to be afeared on, Lord Arden.”
-
-“Am I really Lord Arden?” said Dickie, pausing.
-
-“Sure’s I’m alive you be,” the mole answered; “yer uncle’ll tell it you with all de lawyer’s reasons tomorrow morning as sure’s sure. Come along, den. Dere ain’t no time to lose.”
-
-So Dickie went down on his hands and knees, and crept down the mole tunnel of soft, sweet-smelling earth, and then along, and then up—and there they were in the courtyard. There, too, were Edred and Elfrida.
-
-The three children hugged each other, and then turned to the Mouldiwarp.
-
-“How can we get home?”
-
-“The old way,” he said; and from the sky above a swan carriage suddenly swooped. “In with you,” said the Mouldiwarp; “swan carriages can take you from one time to another just as well as one place to another. But we don’t often use ’em—’cause why? swans is dat contrary dey won’t go invisible not for no magic, dey won’t. So everybody can see ’em. Still we can’t pick nor choose when it’s danger like dis ’ere. In with you. Be off with you. This is the last you’ll see o’ me. Be off afore the soldiers sees you.”
-
-===Chinese===
-「待在原地，孩子，待着别动；是我呢——阿登家的老莫迪瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
-
-「哦，莫迪瓦普，亲爱的莫迪瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
-
-「我会的，那还用说——急得乱了方寸可没个道理。像你这样直面过死神的愣小子，犯不上失体统，」那声音说。「我给你掘了一条小地道——掘好了的——就在这个角落里——你猫着腰、贴着地皮摸过来，就能摸着它。你顺着它爬出去，外头保管太平无事。」
-
-迪基朝着声音摸过去；果然，一如那声音说的，地上有一个洞，大小恰够他手脚并用地钻下去。
-
-「我在前头走，」莫迪瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
-
-「我果真是阿登勋爵吗？」迪基停住问。
-
-「千真万确，我活着一天就作一天保，」那只鼹鼠答道；「明天一大早，你叔父自会把律师们的那些道理讲给你听，板钉钉一样确凿。走吧，那还用说。耽搁不得了。」
-
-于是迪基手脚并用，钻进那甜软芳香的泥土里鼹鼠掘出的地道，先往下爬，再往前走，然后往上爬——转眼他们已在庭院里了。埃德雷德和埃尔弗里达也在那儿。
-
-三个孩子抱作一团，随后一齐转向莫迪瓦普。
-
-「我们怎么回家呢？」
-
-「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫迪瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
-
-===Original===
-They squeezed into the swan carriage, all three. The white wings spread and the whole equipage rose into the air unseen by anyone but a Roundhead sentinel, who with great presence of mind gave the alarm, and was kicked for his pains, because when the guard turned out there was nothing to be seen.
-
-The swans flew far too fast for the children to see where they were going, and when the swans began to flap more slowly so that the children could have seen if there had been anything to see, there was nothing to be seen, because it was quite dark. And the air was very cold. But presently a light showed ahead, and next moment there they were in the cave, and stepped out of the carriage on the exact spot where Dickie had set out the moonseeds and Tinkler and the white seal.
-
-The swan carriage went back up the cave with a swish and rustle of wings, and the children went down the hill as quickly as they could—which was not very quickly because of Dickie’s poor lame foot. The boy who had killed a Cromwell’s man with his little sword had not been lame.
-
-Arrived in the courtyard, Dickie proudly led the way and stooped to examine the stones near the ruined arch that had been the chapel door. Alas! there was not a sign of the inscription which Dickie had scratched on the stone when the Roundheads were battering at the gates of Arden Castle.
-
-Then Edred said, “Aha!” in a tone of triumph.
-
-“*I* took notice, too,” he explained. “It’s the fifth stone from the chapel door under the little window with the Arden arms carved over it. There’s no other window with that over it. I’ll get the cold chisel.”
-
-He got it, and when he came back Dickie was on his knees by the wall, and he had dug with his hands and uncovered the stone where he had scratched with the nails. And there was the mark—19. R.D. 08. Only the nail had slipped once or twice while he was doing the 9, so that it looked much more like a five—15. R.D. 08.
-
-“There,” he said, “that’s what I scratched!”
-
-===Chinese===
-三个人都挤进了天鹅车。白翼一张，整个车驾腾空而起，谁也没有瞧见——只除了一个圆颅党哨兵。那哨兵机灵得很，当即发出警报，却为此白吃了一脚：卫队闻声赶到，天上什么也没有。
-
-天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白图章的那一小块地。
-
-天鹅车扇着翅膀，飒飒作响，回身往洞穴深处去了；孩子们尽快往山下走——其实快不了，因为迪基那条可怜的瘸腿。方才用小剑杀了一个克伦威尔部下的那个男孩，是不瘸的。
-
-回到庭院，迪基神气十足地领着头，弯下腰去查看小礼拜堂门那道残拱附近的石头。哎呀！圆颅党攻打阿登城堡大门的时候，他刻在石头上的那行字，连一点痕迹也没有了。
-
-这时埃德雷德得意洋洋地「啊哈！」了一声。
-
-「*我*也留了心，」他解释道。「在小礼拜堂门旁、刻着阿登家纹章的小窗底下，从门数过去第五块石头。别处再没有第二个窗，顶上刻着这个。我去取錾子。」
-
-錾子取来了；他回来的时候，迪基正跪在墙边，用手刨开土，把当年他用铁钉刻画的那块石头露了出来。痕记果然在那里——19. R.D. 08。只可惜刻那个「9」的时候，铁钉滑了一两回，看上去倒更像一个「五」——15. R.D. 08。
-
-「喏，」他说，「这就是我刻的！」
-
-===Original===
-“That?” said Edred. “Why, that’s always been there. We found that when we were digging about, trying to find the treasure. Quite at the beginning, didn’t we, Elf?”
-
-And Elfrida agreed that this was so.
-
-“Well, I scratched it, anyway,” said Dickie. “Now, then, let me go ahead with the chisel.”
-
-Edred let him: he knew how clever Dickie was with his hands, for had he not made a work-box for Elfrida and a tool-chest for Edred, both with lids that fitted?
-
-Dickie got the point of the chisel between the stones and pried and pressed—here and there, and at the other end—till the stone moved forward a little at a time, and they were able to get hold of it, and drag it out. Behind was darkness, a hollow—Dickie plunged his arm in.
-
-“I can feel the door,” he said; “it’s all right.”
-
-“Let’s fetch father,” suggested Elfrida; “he *will* enjoy it so.”
-
-So he was fetched. Elfrida burst into the library where her father was busy with many lawyers’ letters and papers, and also with the lawyer himself, a stout, jolly-looking gentleman in a tweed suit, not a bit like the long, lean, disagreeable, black-coated lawyers you read about in books.
-
-“Please, daddy,” she cried, “we’ve found the treasure. Come and look.”
-
-“What treasure? and how often have I told you not to interrupt me when I am busy?”
-
-“Oh, well,” said Elfrida, “I only thought it would amuse you, daddy. We’ve found a bricked-up place, and there’s a door behind, and I’m almost sure it’s where they hid the treasure when Cromwell’s wicked men took the Castle.”
-
-===Chinese===
-「那个？」埃德雷德说。「嘿，那早就有了。我们当初四处乱刨、寻宝藏的时候，就发现了它。开头头一天就发现了，是不是，艾尔夫（Elf）？」
-
-埃尔弗里达说正是这样。
-
-「反正是我刻的，横竖是了，」迪基说。「好，这回让我拿錾子来干。」
-
-埃德雷德依了他：他知道迪基的手有多巧，不然，他给埃尔弗里达做的那只针线盒、给埃德雷德做的那口工具箱，盖子怎会都严丝合缝？
-
-迪基把錾尖插进两块石头中间，又撬又压——这边，那边，再到另一头——石头一点一点地朝前挪，末了他们能抓住它，把它拖了出来。后头是黑黢黢的一个洞——迪基把胳膊探了进去。
-
-「我摸着门了，」他说；「没问题。」
-
-「去请爸爸来吧，」埃尔弗里达提议；「他*一定*乐坏了。」
-
-于是把父亲请了来。埃尔弗里达一头闯进书房——她父亲正在那里忙着一大堆律师的信件文件，还有律师本人：一个胖墩墩、一团和气的先生，穿一身花呢套装，同你在书上读到的那种又高又瘦、叫人厌烦的黑袍律师全然两样。
-
-「求求你，爸爸，」她喊道，「我们找着宝藏啦。快来瞧瞧。」
-
-「什么宝藏？我同你说过多少回，我忙着的时候不许打岔？」
-
-「哦，好啦，」埃尔弗里达说，「我只想着这能给你解闷儿嘛，爸爸。我们找着一处用砖封死的地方，后头有一扇门，我差不多敢肯定，就是克伦威尔的坏家伙们夺了城堡的时候，他们藏宝藏的地方。」
-
-===Original===
-“There is a legend to that effect,” said Elfrida’s father to the lawyer, who was looking interested. “You must forgive us if our family enthusiasms obliterate our manners. You have not said good morning to Mr. Roscoe, Elfrida.”
-
-“Good morning, Mr. Roscoe,” said Elfrida cheerfully. “I thought it was the engineer’s day and not the lawyer’s. I beg your pardon, you wouldn’t mind me bursting in if you knew how very important the treasure is to the fortunes of our house.”
-
-The lawyer laughed. “I am deeply interested in buried treasure. It would be a great treat to me if Lord Arden would allow me to assist in the search for it.”
-
-“There’s no search *now*,” said Elfrida, “because it’s found. We’ve been searching for ages. Oh, daddy, do come—you’ll be sorry afterwards if you don’t.”
-
-“If Mr. Roscoe doesn’t mind, then,” said her father indulgently. And the two followed Elfrida, believing that they were just going to be kind and to take part in some childish game of make-believe. Their feelings were very different when they peeped through the hole, where Dickie and Edred had removed two more stones, and saw the dusty gray of the wooden door beyond. Very soon all the stones were out, and the door was disclosed.
-
-The lock plate bore the arms of Arden, and the door was not to be shaken.
-
-“We must get a locksmith,” said Lord Arden.
-
-“The big key with the arms on it!” cried Elfrida; “one of those in the iron box. Mightn’t that—?” One flew to fetch it.
-
-A good deal of oil and more patience were needed before the key consented to turn in the lock, but it did turn—and the low passage was disclosed. It hardly seemed a passage at all, so thick and low hung the curtain of dusty cobwebs. But with brooms and lanterns and much sneezing and choking, the whole party got through to the door of the treasure room. And the other key unlocked that. And there in real fact was the treasure just as the children had seen it—the chests and the boxes and the leathern sacks and the bundles done up in straw and in handkerchiefs.
-
-===Chinese===
-「民间确实有这么一类的传说，」埃尔弗里达的父亲对那位律师说——律师正听得兴致勃勃。「我们要是家兴一起、礼数全忘了，还请你包涵。埃尔弗里达，你还没向罗斯科先生（Mr. Roscoe）道早安呢。」
-
-「罗斯科先生，早安，」埃尔弗里达欢欢喜喜地说。「我还当今天是工程师的日子，不是律师的日子呢。对不住；您要是知道这笔宝藏对我们全家的家运有多要紧，我这样闯进来，您绝不会见怪的。」
-
-律师笑了。「埋藏的宝藏，我是深感兴趣的。阿登勋爵若是肯让我帮着寻访，那对我真是天大的乐事。」
-
-「如今*不用*寻访了，」埃尔弗里达说，「因为已经寻着了。我们寻了多少年月了。哦，爸爸，快去吧——您要不走，回头要后悔的。」
-
-「只要罗斯科先生不介意，」她父亲溺爱地说。于是两人跟着埃尔弗里达去了，满心以为不过是发发善心，陪孩子们做一场小孩子装模作样的游戏。等他们凑近那个洞口往里一瞧——迪基和埃德雷德又挪开了两块石头——望见里头木质门那蒙尘的灰暗，两人的心情可就大不一样了。很快，石头全部搬空，那扇门露了形。
-
-锁牌上铸着阿登家的纹章，那门是摇撼不动的。
-
-「得请个锁匠来，」阿登勋爵说。
-
-「有家徽的那把大钥匙！」埃尔弗里达喊道；「铁盒里收着的那几把当中的一把。岂不正好——？」有人飞奔去取了。
-
-上了好些油，又添了加倍多的耐心，那钥匙才肯在锁里转动；到底转动了——一条低矮的夹道显现出来。说是夹道，简直不像夹道，蒙尘的蛛网结成一道又厚又低的帘幕。可是一行人拿了笤帚、提了灯笼，喷嚏连连、呛咳不止，总算穿过夹道，到了藏宝室门前。另一把钥匙又开了它。果不其然，宝藏就在那里，同孩子们见过的分毫不差——木箱、匣子、皮口袋，还有用稻草和手帕裹扎的包袱。
-
-===Original===
-The lawyer, who had come on a bicycle, went off on it, at racing speed, to tell the Bank at Cliffville to come and fetch the treasure, and to bring police to watch over it till it should be safe in the Bank vaults.
-
-“And I’m child enough,” he said before he went, “as well as cautious enough, to beg you not to bring any of it out till I come back, and not to leave guarding the entrance till the police are here.”
-
-So when the treasure at last saw the light of day it saw it under the eyes of policemen and Bank managers and all the servants and all the family and the Beales and True, and half the village beside, who had got wind of the strange happenings at the Castle and had crowded in through the now undefended gate.
-
-It was a glorious treasure—gold and silver plate, jewels and beautiful armor, along with a pile of old parchments which Mr. Roscoe said were worth more than all the rest put together, for they were the title-deeds of great estates.
-
-“And now,” cried Beale, “let’s ’ave a cheer for Lord Arden. Long may ’e enjoy ’is find, says I! ’Ip, ’ip, ’ooray!”
-
-The cheers went up, given with a good heart.
-
-“I thank you all,” said the father of Edred and Elfrida. “I thank you all from my heart. And you may be sure that you shall share in this good fortune. The old lands are in the market. They will be bought back. And every house on Arden land shall be made sound and weather-tight and comfortable. The Castle will be restored—almost certainly. And the fortunes of Arden’s tenantry will be the fortunes of Arden Castle.”
-
-===Chinese===
-那位律师是骑脚踏车来的，这会儿蹬上车，赛跑似的飞驰而去，去叫克利夫维尔（Cliffville）的银行来把宝藏运走，并带上警察来看守，直到宝藏安然进了银行的地下金库。
-
-「我这个人呢，」他临走前说，「胆子比孩子大，心思倒也够缜密，我要求你们：我回来之前，一件也别往外搬；警察没到，谁也别离开进口去守着。」
-
-于是，宝藏重见天日的那一刻，围着看的，有警察，有银行的经理们，有全体仆人，有全家上下，有比尔一家（the Beales）和特鲁（True），还有半个村子的人——他们听说城堡里出了稀奇事，早已从那扇如今无人把守的大门蜂拥而入。
-
-好一笔堂皇的宝藏——金银器皿，珠宝，精美的甲胄，还有一大摞旧羊皮文书；据罗斯科先生说，那些文书比其余的一切加起来还值钱，因为它们是大片田产的地契。
-
-「如今，」比尔喊道，「咱们给阿登勋爵喝一声彩吧。我说的：愿他享用他寻着的宝贝，长长久久！希普，希普，乌拉！」
-
-欢呼声腾起，出自真心实意。
-
-「我谢谢诸位，」埃德雷德和埃尔弗里达的父亲说。「我打心底里谢谢诸位。你们只管放心，这份好运自有你们一份。祖上的田产正在市面上出卖。我们要一一买回来。阿登地界上的每一所房子，都要修得结实、御得住风雨、住得舒坦。城堡要修复——差不多是肯定的了。阿登佃户们的家运，就是阿登城堡的家运。」
-===Original===
-Another cheer went up. But the speaker raised his hand, and silence waited his next words.
-
-“I have something else to tell you,” he said, “and as well now as later. This gentleman, Mr. Roscoe, my solicitor, has this morning brought me news that I am not Lord Arden!”
-
-Loud murmurs of dissatisfaction from the crowd.
-
-“I have no claim to the title,” he went on grimly; “my father was a younger son—the real heir was kidnapped, and supposed to be dead, so I inherited. It is the grandson of that kidnapped heir who is Lord Arden. I know his whole history. I know what he has done, to do honor to himself and to help others.” (“Hear, hear” from Beale.) “I know all his life, and I am proud that he is the head of our house. He will do for you, when he is of age, all that I would have done. And in the meantime I am his guardian. This is Lord Arden,” he said, throwing his arm round the shoulders of Dickie, little lame Dickie, who stood there leaning on his crutch, pale as death. “This is Lord Arden, come to his own. Cheer for him, men, as you never cheered before. Three cheers for Richard Lord Arden!”
-
-===Chinese===
-又一阵欢呼腾起。可是演讲的人举起了手，一屋子人静下来，等他接下去的话。
-
-「我还有一件事要告诉你们，」他说，「现在说，同往后说是一样。这位先生——罗斯科先生，我的事务律师——今天早晨给我带来了消息：我不是阿登勋爵！」
-
-人群里响起一片不平的嘟哝。
-
-「我无权承袭这个名号，」他板着脸接下去；「我的父亲是个幼子——真正的继承人当年叫人拐走，都以为死了，家业便传到了我手里。如今真正的阿登勋爵，是那位被拐走的继承人的孙子。他的整个身世我都知道。他做了些什么——为他自己增光，也扶助旁人——我都知道。」「说得对，说得对。」比尔应声。「他这一辈子的事我全知道，他做了我们这一家门的首领，我引以为荣。等他成年，我原本要为你们做的每一件事，他都会替你们做到。而在那之前，我是他的监护人。这一位，就是阿登勋爵，」他说着，一胳膊搂住迪基的肩——小小的、瘸腿的迪基，拄着拐杖站在那儿，脸白得像死人。「这一位，就是阿登勋爵，如今归返本家。乡亲们，给他喝彩吧，像从来没有喝过彩那样喝彩。为理查德·阿登勋爵，三呼万岁！」
-
-## XII The End / 第十二章 终局
-
-===Original===
-What a triumph for little lame Dickie of Deptford!
----
-You think, perhaps, that he was happy as well as proud, for proud he certainly was, with those words and those cheers ringing in his ears. He had just done the best he could, and tried to help Beale and the dogs, and the man who had thought himself to be Lord Arden had said, “I am proud that he should be the head of our house,” and all the Arden folk had cheered. It was worth having lived for.
-The unselfish kindness and affection of the man he had displaced, the love of his little cousins, the devotion of Beale, the fact that he was Lord of Arden, and would soon be lord of all the old acres﻿—the knowledge that now he would learn all he chose to learn and hold in his hand some day the destinies of these village folk, all loyal to the name of Arden, the thought of all that he could be and do﻿—all these things, you think, should have made him happy.
-
-===Chinese===
-德普特福德（Deptford）的瘸腿小迪基（Dickie），这是何等的荣耀啊！
----
-你也许会想，他不但骄傲，而且快活；骄傲是千真万确的——那些话、那些欢呼还在他耳边回响。他刚刚竭尽所能，去帮比尔（Beale）和那群狗，而那位原本自以为是阿登勋爵（Lord Arden）的先生说了：「由他来做我们家族的当家人，我骄傲。」于是全体阿登的人都为他欢呼。一生为了这个而活，也就值了。
-他挤掉了的那个人待他无私而恩厚；他的小堂弟堂妹们疼他；比尔对他忠心耿耿；他身为阿登勋爵，不久便要成为全部古老田产的主人；他知道，从此自己想学什么就能学什么，有朝一日还能把这些村人的命运握在自己手里，而他们都忠心于阿登这个名号；再加上对自己将来能成为什么、能成就什么的全部憧憬——你想，这一切本该让他快活的。
-
-===Original===
-They would have made him happy, but for one thing. All this was won at the expense of those whom he loved best﻿—the children who were his dear cousins and playfellows, the man, their father, who had moved heaven and earth to establish Dickie’s claim to the title, and had been content quietly to stand aside and give up title, castle, lands, and treasure to the little cripple from Deptford.
-Dickie thought of that, and almost only of that, in the days that followed.
-The life he had led in that dreamworld, when James the First was King, seemed to him now a very little thing compared with the present glory, of being the head of the house of Arden, of being the Providence, the loving overlord of all these good peasant folk, who loved his name.
-Yet the thought of those days when he was plain Richard Arden, son of Sir Richard Arden, living in the beautiful house at Deptford, fretted at all his joy in his present state. That, and the thought of all he owed to him who had been Lord of Arden until he came, with his lame foot and his heirship, fretted his soul as rust frets steel. These people had received him, loved him, been kind to him when he was only a tramp boy. And he was repaying them by taking away from them priceless possessions. For so he esteemed the lordship of Arden and the old lands and the old Castle.
-
-===Chinese===
-这一切本该让他快活的，只是有一样东西从中作梗。这一切，全是以他最爱的人为代价换来的——那几个孩子，是他亲爱的堂弟堂妹，也是他的玩伴；还有那个人，他们的父亲——为了证实迪基对这爵位的权利，他曾经上天入地，随后又心甘情愿地悄悄退到一旁，把爵位、城堡、田产和宝藏，统统让给了德普特福德来的小瘸子。
-在此后的日子里，迪基想着这件事，而且几乎满心只想着这件事。
-如今，比起眼前的荣光——做阿登家族的当家人，做这些善良乡民爱戴的守护天意、满怀仁爱的庇主——他当年在那个梦境之国里、詹姆斯一世在位时过的生活，就显得微末极了。
-可是一想到往昔——想到自己那时只是一个平平常常的理查德·阿登（Richard Arden），是理查德·阿登爵士的儿子，住在德普特福德那座美丽的宅子里——他眼下境况中的全部欢乐便被搅得不安。这心事，加上一想到自己欠下那个人的一切——在他拖着瘸腿、带着继承权到来之前，那人是阿登的领主——他的灵魂便受着侵蚀，像钢让锈蚀了。当年他不过是个流浪儿，这些人接待了他，疼爱他，待他好。而他的报答，却是把无价的家当从他们手里拿走。因为在他看来，阿登的领主权位、古老的田地、古老的城堡，正是这样的无价之宝。
-
-===Original===
-Suppose he gave them up﻿—the priceless possessions? Suppose he went away to that sure retreat that was still left him﻿—the past? It was a sacrifice. To give up the here and now, for the far off, the almost forgotten. All that happy other life, that had once held all for which he cared, seemed thin and dreamlike beside the vivid glories of the life here, now. Yet he remembered how once that life, in King James’s time, had seemed the best thing in the world, and how he had chosen to come back from it, to help a helpless middle-aged ne’er-do-weel of a tramp﻿—Beale. Well, he had helped Beale. He had done what he set out to do. For Beale’s sake he had given up the beautiful life for the sordid life. And Beale was a new man, a man that Dickie had made. Surely now he could give up one beautiful life for another﻿—for the sake of these, his flesh and blood, who had so readily, so kindly, so generously set him in the place that had been theirs?
-More and more it came home to Dickie that this was what he had to do. To go back to the times when James the First was King, and never to return to these times at all. It would be very bitter﻿—it would be like leaving home never to return. It was exile. Well, was Richard Lord Arden to be afraid of exile﻿—or of anything else? He must not just disappear either, or they would search and search for him, and never know that he was gone forever. He must slip away, and let the father of Edred and Elfrida be, as he had been, Lord Arden. He must make it appear that he, Richard Lord Arden, was dead. He thought over this very carefully. But if he seemed to be dead, Edred and Elfrida would be very unhappy. Well, they should not be unhappy. He would tell them. And then they would know that he had behaved well, and as an Arden should. Don’t be hard on him for longing for just this “little human praise.” There are very few of us who can do without it; who can bear not to let someone, very near and dear, know that we have behaved rather decently on those occasions when that is what we have done.
-It took Dickie a long time to think out all this, clearly, and with no mistakes. But at last his mind was made up.
-
-===Chinese===
-假如他把这些无价的家当放弃了，会怎样？假如他逃回到那处依然留给他的安稳退身之地——过去——去，又会怎样？那是一种牺牲。舍下此时此地的一切，去换那遥远的、几乎已被忘却的一切。那一段快乐的另一种生活，曾经盛着他所珍视的一切，如今在这边、在眼下这鲜明灿烂的生活映照之下，却显得单薄缥缈，像一场梦。可他记得，当年那段詹姆斯国王时代的生活，曾像是天底下最好的东西，而他是为了帮一个孤苦无依、人到中年还一事无成的流浪汉——比尔——才甘愿从那样的生活里回来的。好了，他帮了比尔。他要做的事做成了。为了比尔，他把美好的生活换成了污浊困顿的生活。而比尔如今是个新人，是迪基造就的人。那么如今，为了这些亲骨肉——他们那么爽快、那么和善、那么慷慨地把原本属于自己的位置让给了他——他自然也可以舍下一种美好生活，去换另一种美好生活，不是吗？
-迪基越来越真切地明白到，这就是他非做不可的事。回到詹姆斯一世在位的年代去，从此再也不回到这个年代来。那会十分苦楚——就像离家而去，永不回来。那是流放。可是，理查德·阿登勋爵难道会怕流放——会怕任何别的什么吗？他也不能只是凭空消失，否则他们会找呀找呀，永远不知道他已一去不返。他必须悄悄走开，让埃德雷德（Edred）和埃尔弗里达（Elfrida）的父亲像从前那样做阿登勋爵。他必须造成一种假象，让人以为他理查德·阿登勋爵已经死了。这件事他想了又想，极其仔细。可是，他若是显得死了，埃德雷德和埃尔弗里达会非常难过。那么，就不该让他们难过。他要告诉他们。这样他们就会知道，他行事端正，不愧是阿登家的人。不要因为他渴求这一点点「小小的人间褒奖」就苛责他。我们当中很少有人离了它还能活；很少有人能忍受不让某个至亲至爱的人知道：在那些我们确实做得体面的场合，我们做得体面。
-迪基花了很长时间，才把这一切想得清清楚楚、不出差错。但他终于拿定了主意。
-
-===Original===
-And then he asked Edred and Elfrida to come up to the cave with him, because he had something to tell them. When they were all there, sitting on the smooth sand by the underground stream, Dickie said﻿—
-“Look here. I’m not going on being Lord Arden.”
-“You can’t help it,” said Edred.
-
-===Chinese===
-于是他请埃德雷德和埃尔弗里达陪他一起到洞穴里去，说他有话要告诉他们。等大家都到了，坐在地下暗河旁平滑的沙地上，迪基说道——
-「听我说。我不打算继续做阿登勋爵了。」
-「这可由不得你，」埃德雷德说。
-
-===Original===
-“Yes, I can. You know how I went and lived in King James’s time. Well, I’m going there again﻿—for good.”
-“You shan’t,” said Elfrida. “I’ll tell father.”
-“I’ve thought of all that,” Dickie said, “and I’m going to ask the Mouldiwarps to make it so that you *can’t* tell. I can’t stay here and feel that I’m turning you and your father out. And think what Edred did for me, in this very cave. No, my mind’s made up.”
-
-===Chinese===
-「我由得了自己。你知道我是怎么到詹姆斯国王的时代去住过一段的。好，我要再去那边——永远住下去。」
-「不许你去，」埃尔弗里达说。「我要告诉爸爸。」
-「这些我都想过了，」迪基说，「我要去求诸位莫德瓦普（Mouldiwarps），把事情安排成你们*没法*告诉任何人。我不能留在这儿，心里总掂着是我把你们和你爸爸往外赶。再想想埃德雷德为我做过的事，就在这个洞穴里。不行，我的主意打定了。」
-
-===Original===
-It was, and they could not shake it.
-“But we shan’t ever see you again.”
-Dickie admitted that this was so.
-“And oh, Dickie,” said Elfrida, with deep concern, “you won’t ever see us again either. Think of that. Whatever will you do without us?”
-
-===Chinese===
-主意是打定了，他们怎么也动摇不了。
-「可我们再也见不着你了。」
-迪基承认确实如此。
-「还有啊，迪基，」埃尔弗里达深深担忧地说，「你也再见不着我们了呀。想想这个。没有我们，你到底怎么办呢？」
-
-===Original===
-“That,” said Dickie, “won’t be so bad as you think. The Elfrida and Edred who live in those times are as like you as two pins. No, they aren’t really! Oh, don’t make it any harder. I’ve got to do it.”
-There was that in his voice which silenced and convinced them. They felt that he had, indeed, to do it.
-“I could never be happy here﻿—never,” he went on; “but I shall be happy there. And you’ll never forget me, though there are one or two things I want you to forget. And I’m going now.”
-
-===Chinese===
-「那个嘛，」迪基说，「不像你想的那么糟。住在那个时代的埃尔弗里达和埃德雷德，跟你们俩像得就像两枚一模一样的别针。不，其实并不真是！哦，别把这件事弄得更难了。我非做不可。」
-他话音里有一种东西，叫他们没了言语，也叫他们信了。他们感觉到，他的确非做不可。
-「在这儿我永远不会快活——永远不会，」他接着说；「可在那边我会快活。你们永远不会忘了我，虽然有一两件事，我要你们忘掉。我现在就走了。」
-
-===Original===
-“Oh, not now; wait and think,” Elfrida implored.
-“I’ve thought of nothing else for a month,” said Dickie, and began to lay out the moonseeds on the smooth sand.
-“Now,” he said, when the pattern was complete, “I shall hold Tinkler and the white seal in my hand and take them with me. When I’ve gone, you can put the moonseeds in your pocket and go home. When they ask you where I am, say I am in the cave. They will come and find my clothes, and they’ll think I was bathing and got drowned.”
-
-===Chinese===
-「哦，别是现在；等一等，再想一想，」埃尔弗里达哀求道。
-「这一个月我想的没有别的，」迪基说着，开始在平滑的沙面上摆开月籽（moonseeds）。
-「好了，」图案摆齐的时候，他说，「我要把叮铃（Tinkler）和白印章（white seal）握在手心里，带着它们一起走。我走了之后，你们把月籽装进口袋，回家去。他们要是问起我在哪儿，就说我在洞穴里。他们会来找，找到我的衣裳，就会当我是下河洗澡淹死了。」
-
-===Original===
-“I can’t bear it,” said Elfrida, bursting into sobs. “I can’t, and I won’t.”
-“I shan’t be really dead, silly,” Richard told her. “We’re bound to meet again some day. People who love each other can’t help meeting again. Old nurse told me so, and she knows everything. Goodbye, Elfrida.” He kissed her. “Goodbye, Edred, old chap. I’d like to kiss you too, if you don’t mind. I know boys don’t, but in the times I’m going to men kiss each other. Raleigh and Drake did, you know.”
-The boys kissed shyly and awkwardly.
-
-===Chinese===
-「我受不了，」埃尔弗里达说，呜咽一下子涌了上来。「我受不了，我也不依。」
-「我又不是真死了，傻瓜，」理查德对她说。「我们总有一天一定要重逢的。彼此相爱的人，想不重逢都不成。老保姆就是这么跟我说的，她什么都知道。再见了，埃尔弗里达。」他吻了她。「再见，埃德雷德，老伙计。你若不介意，我也想亲亲你。我知道男孩儿们不兴这样，可在我要去的那种年代，男人跟男人是亲吻的。雷利和德雷克（Raleigh and Drake）就亲过，你知道的。」
-两个男孩儿又羞又怯、笨手笨脚地吻了他。
-
-===Original===
-“And now, goodbye,” said Richard, and stepped inside the crossed triangles of moonseeds.
-“I wish,” he said slowly, “oh, dear Mouldiwarps of Arden, grant me these last wishes. I wish Edred and Elfrida may never be able to tell what I have done. And I wish that in a year they may forget what I have done, and let them not be unhappy about me, because I shall be very happy. I know I shall,” he added doubtfully, and paused.
-“Oh, Dickie, *don’t*,” the other children cried out together. He went on﻿—
-
-===Chinese===
-「那么，再见了，」理查德说，一脚踏进了交叠的月籽三角当中。
-「我愿望，」他缓缓地说，「哦，阿登的亲爱的诸位莫德瓦普，准许我这些最后的愿望吧。我愿望埃德雷德和埃尔弗里达永远说不出我做过的事。我愿望一年之后他们忘掉我做过的事，也别为我难过，因为我会很快乐的。我知道我会的，」他有些迟疑地补上一句，顿住了。
-「哦，迪基，*别许了*，」另外两个孩子一齐喊出声来。他接着往下说——
-
-===Original===
-“I wish my uncle may restore the Castle, and take care of the poor people so that there *aren’t* any poor people, and everyone’s comfortable, just as I meant to do.”
-He took off his cap and coat and flung them outside the circle, his boots too.
-“I wish I may go back to James the First’s time, and live out my life there, and do honor in my life and death to the house of Arden.”
-
-===Chinese===
-「我愿望我的叔叔修复城堡，照拂穷人，好叫穷人*再*没有了，人人都过得舒舒坦坦，就像我本打算做的那样。」
-他摘下帽子，脱下外衣，抛到圈子外面，靴子也一并抛了出去。
-「我愿望我回到詹姆斯一世的年代去，在那里度过我的一生，生前死后，都为阿登家族增光。」
-
-===Original===
-The children blinked. Dickie and Tinkler and the white seal were gone, and only the empty ring of moonseeds lay on the sand.
----
-“Shocking bathing fatality,” the newspapers said. “Lord Arden drowned. The body not yet recovered.”
-It never was recovered, of course. Elfrida and Edred said nothing. No wonder, their elders said. The shock was too great and too sudden.
-
-===Chinese===
-两个孩子眨了眨眼。迪基、叮铃和白印章都不见了，沙地上只剩一圈空空的月籽。
----
-「一桩骇人的游泳惨案，」报纸上这样说。「阿登勋爵溺毙。尸体尚未寻获。」
-尸体当然永远没有寻获。埃尔弗里达和埃德雷德一声不响。这不奇怪，大人们说。打击太大，又来得太突然。
-
-===Original===
-The father of Edred and Elfrida is Lord Arden now. He has done all that Dickie would have done. He has made Arden the happiest and most prosperous village in England, and the stream beside which Dickie bade farewell to his cousins flows, a broad moat round the waters of the Castle, restored now to all its own splendor.
-There is a tablet in the church which tells of the death by drowning of Richard, Sixteenth Lord Arden. The children read it every Sunday for a year, and knew that it did not tell the truth. But by the time the moonseeds had grown and flowered and shed their seeds in the Castle garden they ceased to know this, and talked often, sadly and fondly, of dear cousin Dickie who was drowned. And at the same time they ceased to remember that they had ever been out of their own time into the past, so that if they were to read this book they would think it all nonsense and makeup, and not in the least recognize the story as their own.
-But whatever else is forgotten, Dickie is remembered. And he who gave up his life here for the sake of those he loved will live as long as life shall beat in the hearts of those who loved him.
-
-===Chinese===
-如今，埃德雷德和埃尔弗里达的父亲做了阿登勋爵。迪基本来会做的，他都做了。他把阿登治理成了英格兰最快乐、最兴旺的村庄；那条迪基曾与堂弟堂妹们在水边道别的溪流，如今流成了一道宽阔的护城河，环绕着城堡的水面；城堡已恢复了自己全部的昔日光彩。
-教堂里有一块石牌，记载着理查德——第十六代阿登勋爵——溺水身故的始末。整整一年，孩子们每个礼拜天都去读它，心里明白它说的不是实话。可是等月籽在城堡园子里长起来、开了花、又落了籽，他们就不再明白这一点了，时常忧伤而眷恋地谈起那位亲爱的、淹死了的堂哥迪基。同时他们也记不起自己曾经离开自己的年代去过往昔，因此哪怕他们哪天读到这本书，也只会觉得满纸无稽，全是胡编乱造，丝毫认不出那故事写的就是他们自己。
-可是无论别的什么会被忘掉，迪基总有人记得。这个为了所爱的人舍下此地生命的人，将活下去，活到爱他的人们心中还有生命在搏动的每一个日子。
-
-===Original===
----
-And Dickie himself. I see him in his ruff and cloak, with his little sword by his side, living out the life he has chosen in the old England when James the First was King. I see him growing in grace and favor, versed in book learning, expert in all noble sports and exercises. For Dickie is not lame now.
-I see the roots of his being taking fast hold of his chosen life, and the life that he renounced receding, receding till he can hardly see it any more.
-I see him, a tall youth, straight and strong, lending the old nurse his arm to walk in the trim, beautiful garden at Deptford. And I hear him say﻿—
-
-===Chinese===
----
-至于迪基本人。我看见他戴着轮状皱领，披着斗篷，胁下佩着一柄小小的剑，在詹姆斯一世为王的老英格兰，把他选定的那种生活一直过下去。我看见他在恩宠与眷顾中日渐长成，通晓书卷学问，一切高贵的技艺和运动无不精熟。因为迪基如今已经不瘸了。
-我看见他生命的根须在他选定的生活里牢牢扎住，而他舍弃的那一种生活却步步退去，步步退去，直到他几乎再也望不见它。
-我看见他，一个挺拔健壮的高个子青年，把胳膊伸给老保姆搀着，陪她在德普特福德那座整洁美丽的园子里散步。我听见他说——
-
-===Original===
-“When I was a little boy, nurse, I had mighty strange dreams﻿—of another life than this.”
-“Forget them,” she says; “dreams go to the making of all proper men. But now thou art a man; forget the dreams of thy childhood, and play the man to the glory of God and of the house of Arden. And let thy dreams be of the life to come, compared to which all lives on earth are only dreams. And in that life all those who have loved shall meet and be together forevermore, in that life when all the dear and noble dreams of the earthly life shall at last and forever be something more than dreams.”
-
-===Chinese===
-「保姆，我还是个小男孩的时候，做过古怪透顶的梦——梦见的是另一种生活，不是这样的。」
-「把它们忘了吧，」她说；「梦，能造就一切堂堂正正的男子汉。可如今你已是男子汉了；把童年的梦忘掉，拿出男子汉的样子来，归荣耀于上帝，归荣耀于阿登家族。让你的梦属于来生——比起那来生，尘世上的一切生命都只是梦。在那来生里，凡是相爱过的人都要重逢，永远相聚；在那来生里，尘世生活中一切亲爱而高贵的梦，到头来、到永远，都不再只是梦了。」
-
-## III The Escape / 第三章 出逃
-
-===Original===
-
-When Lady Talbot leaned over the side of the big bed to awaken Dickie Harding she wished with all her heart that she had just such a little boy of her own; and when Dickie awoke and looked in her kind eyes he felt quite sure that if he had had a mother she would have been like this lady.
-
-“Only about the face,” he told himself, “not the way she’s got up; nor yet her hair nor nuffink of that sort.”
-
-“Did you sleep well?” she asked him, stroking his hair with extraordinary gentleness.
-
-“A fair treat,” said he.
-
-===Chinese===
-
-塔尔博特夫人（Lady Talbot）俯下身来，靠在大床边上，唤醒迪基·哈丁（Dickie Harding）；她打心底里巴望，自己也能有这么一个小男孩。迪基醒来，望着她那双慈爱的眼睛，心里笃笃定定地想：他要是有一位妈妈，一定就是这位太太的模样。
-
-「单是脸那一处像，」他心里说，「她那身行头可不像；头发也不像，那些统统都不像。」
-
-「睡得好吗？」她问他，一面抚着他的头发，温柔得不像话。
-
-「好得不得了，」他说。
-
-===Original===
-
-“Was your bed comfortable?”
-
-“Ain’t it soft, neither,” he answered. “I don’t know as ever I felt of anythink quite as soft without it was the geese as ’angs up along the Broadway Christmas-time.”
-
-“Why, the bed’s made of goose-feathers,” she said, and Dickie was delighted by the coincidence.
-
-“ ’Ave you got e’er a little boy?” he asked, pursuing his first waking thought.
-
-===Chinese===
-
-「床睡着舒服吗？」
-
-「软和得很哪，」他答道。「这么软和的东西，我还真没摸过第二回——除非是圣诞节的时候，沿百老汇街（Broadway）挂起来的那些大白鹅。」
-
-「咦，这床就是拿鹅毛填的呀，」她说，迪基为这个巧劲儿乐开了花。
-
-「您有一个小男孩没有？」他问，紧追着他醒来头一个念头不放。
-
-===Original===
-
-“No, dear; if I had I could lend you some of his clothes. As it is, we shall have to put you into your own.” She spoke as though she were sorry.
-
-Dickie saw no matter for regret. “My father ’e bought me a little coat for when it was cold of a night lying out.”
-
-“Lying out? Where?”
-
-===Chinese===
-
-「没有，宝贝；要是有，我就能借几件他的衣裳给你穿。如今呢，只好让你穿你自己的了。」她说得好像满心过意不去。
-
-迪基看不出有什么可遗憾的。「我爸爸给我买过一件小外套，夜里睡在外头，天冷的时候穿的。」
-
-「睡在外头？睡在哪儿呀？」
-
-===Original===
-
-“In the bed with the green curtains,” said Dickie. This led to Here Ward, and Dickie would willingly have told the whole story of that hero in full detail, but the lady said after breakfast, and now it was time for our bath. And sure enough there was a bath of steaming water before the fireplace, which was in quite another part of the room, so that Dickie had not noticed the cans being brought in by a maid in a pink print dress and white cap and apron.
-
-“Come,” said the lady, turning back the bedclothes.
-
-Somehow Dickie could not bear to let that lady see him crawl clumsily across the floor, as he had to do when he moved without his crutch. It was not because he thought she would make fun of him; perhaps it was because he knew she would not. And yet without his crutch, how else was he to get to that bath? And for no reason that he could have given he began to cry.
-
-===Chinese===
-
-「睡在挂着绿帐子的那张床上，」迪基说。这就扯到赫里·沃德身上去了；那位好汉的整个故事，迪基巴不得细细地讲上一遍，可是太太说，等吃过早饭再讲，而眼下正是咱们洗澡的时候。果然，壁炉前摆好了一大盆热气腾腾的水；壁炉是在这屋里顶另一头的地方，所以女仆提着热水罐进进出出，迪基压根儿没有留意——那女仆穿着粉红印花布的连衫裙，戴着白帽子，系着白围裙。
-
-「来吧，」太太说着，掀开了被窝。
-
-不知怎么，迪基就是受不了让这位太太看见他笨拙地在地板上爬——没有拐杖，他一动就得那么爬。倒不是怕她笑话他；也许恰恰是因为他知道她不会笑话。可是没有拐杖，不爬的话，他又怎么能到澡盆跟前去呢？他说不出个所以然，就哭起来了。
-
-===Original===
-
-The lady’s arms were round him in an instant.
-
-“What is it, dear? Whatever is it?” she asked; and Dickie sobbed out﻿—
-
-“I ain’t got my crutch, and I can’t go to that there barf without I got it. Anything ’ud do﻿—if ’twas only an old broom cut down to me ’eighth. I’m a cripple, they call it, you see. I can’t walk like wot you can.”
-
-===Chinese===
-
-一眨眼的工夫，太太的胳膊已经把他搂住了。
-
-「怎么啦，宝贝？到底是什么事呀？」她问；迪基抽抽噎噎地说——
-
-「我的拐杖不在跟前，没有它，那个澡我去不成。随便什么都行——哪怕一把旧扫帚，锯得跟我一般高。我是个瘸子，人家都这么叫的，您瞧。我不能像您那样走路。」
-
-===Original===
-
-She carried him to the bath. There was scented soap, there was a sponge, and a warm, fluffy towel.
-
-“I ain’t had a barf since Gravesend,” said Dickie, and flushed at the indiscretion.
-
-“Since *when*, dear?”
-
-“Since Wednesday,” said Dickie anxiously.
-
-===Chinese===
-
-她抱着他到澡盆那边去。那儿有香皂，有海绵，还有一条又暖和又蓬软的浴巾。
-
-「打从格雷夫森德（Gravesend）起，我就没洗过澡，」迪基说，话一出口自觉失言，臊得满脸通红。
-
-「打*什么时候*起，宝贝？」
-
-「打礼拜三起，」迪基忐忑地说。
-
-===Original===
-
-He and the lady had breakfast together in a big room with long windows that the sun shone in at, and, outside, a green garden. There were a lot of things to eat in silver dishes, and the very eggs had silver cups to sit in, and all the spoons and forks had dogs scratched on them like the one that was carved on the footboard of the bed upstairs. All except the little slender spoon that Dickie had to eat his egg with. And on that there was no dog, but something quite different.
-
-“Why,” said he, his face brightening with joyous recognition, “my Tinkler’s got this on it﻿—just the very moral of it, so ’e ’as.”
-
-Then he had to tell all about Tinkler, and the lady looked thoughtful and interested; and when the gentleman came in and kissed her, and said, How were we this morning, Dickie had to tell about Tinkler all over again; and then the lady said several things very quickly, beginning with, “I told you so, Edward,” and ending with “I knew he wasn’t a common child.”
-
-Dickie missed the middle part of what she said because of the way his egg behaved, suddenly bursting all down one side and running over into the salt, which, of course, had to be stopped at all costs by some means or other. The tongue was the easiest.
-
-===Chinese===
-
-他和太太一起吃早饭，是在一间大屋里，长长的窗子，太阳照进来，窗外是一片绿茵茵的园子。吃的东西盛在银盘里，样样齐全，连鸡蛋都是坐在银蛋杯里的；所有的勺子和叉子上都錾着狗，跟楼上床尾板上雕的那只一个样。只有迪基吃蛋用的那把细长小勺不在其列。那上头没有狗，錾的是一样全然不同的东西。
-
-「咦，」他说，欢喜的相认把小脸都照亮了，「我的叮铃（Tinkler）上头就有这个——一模一样，活脱脱就是它，真个的。」
-
-于是他只好把叮铃的来历原原本本讲了一遍；太太听着，又像沉吟，又兴致勃勃。等那位先生进来，吻了她，问「咱们小家伙今儿早上怎么样哇」，迪基只好把叮铃的事从头再讲一遍；随后太太连珠炮似的说了好些话，起头一句是「我早跟你说过，爱德华」，收尾一句是「我就知道他不是个普通孩子」。
-
-她话中间那一段，迪基没有听着，因为他那只鸡蛋忽然使起性子来，哗啦一下从一边裂到底，淌进了盐碟里。这当然得不管什么代价，想个法子止住才行。用舌头最容易。
-
-===Original===
-
-The gentleman laughed. “Weh! don’t eat the eggcup,” he said. “We shall want it again. Have another egg.”
-
-But Dickie’s pride was hurt, and he wouldn’t. The gentleman must be very stupid, he thought, not to know the difference between licking and eating. And as if anybody could eat an eggcup, anyhow! He was glad when the gentleman went away.
-
-After breakfast Dickie was measured for a crutch﻿—that is to say, a broom was held up beside him and a piece cut off its handle. Then the lady wrapped flannel around the hairy part of the broom and sewed black velvet over that. It was a beautiful crutch, and Dickie said so. Also he showed his gratitude by inviting the lady to look “ ’ow spry ’e was on ’is pins,” but she only looked a very little while, and then turned and gazed out of the window. So Dickie had a good look at the room and the furniture﻿—it was all different from anything he ever remembered seeing, and yet he couldn’t help thinking he had seen them before, these high-backed chairs covered with flowers, like on carpets; the carved bookcases with rows on rows of golden-beaded books; the bow-fronted, shining sideboard, with handles that shone like gold, and the corner cupboard with glass doors and china inside, red and blue and goldy. It was a very odd feeling. I don’t think that I can describe it better than by saying that he looked at all these things with a double pleasure﻿—the pleasure of looking at new and beautiful things, and the pleasure of seeing again things old and beautiful which he had not seen for a very long time.
-
-His limping survey of the room ended at the windows, when the lady turned suddenly, knelt down, put her hand under his chin and looked into his eyes.
-
-===Chinese===
-
-先生笑了。「喂！别把蛋杯吃了，」他说。「待会儿还要用呢。再吃一个蛋。」
-
-可迪基的自尊心受了伤，他不肯再吃。这先生准是很笨，他想，连舔和吃都分不清。再说了，谁又能把蛋杯吃了去呢！等到先生走了，他才高兴起来。
-
-早饭过后，给迪基量了尺寸做拐杖——也就是说，把一把扫帚在他身旁比着竖起来，从扫帚柄上截下一段。然后太太在那截扫帚毛茸茸的地方裹上法兰绒，法兰绒外面再缝上黑丝绒。这真是一根漂亮的拐杖，迪基也这么说了。他还请太太瞧瞧「他这两条腿脚儿多利索」，以此表示感激；可太太只看了顶小的一会儿，就转过身去，望着窗外出了神。于是迪基把屋子和家具好好端详了一遍——样样都跟他记忆里见过的任何东西不同，可他又不由得觉得从前见过它们：这些蒙着花套子的高背椅，花色跟地毯上的一样；雕花的书柜，一排又一排金顶的书；凸肚面亮闪闪的餐具柜，柜把儿金晃晃的；还有角柜，玻璃门里头陈着红、蓝、金的瓷器。这感觉古怪极了。我想我顶好的说法是：他怀着双重的高兴看着这一切——一样是看着新鲜漂亮东西的高兴，一样是重见旧时漂亮东西的高兴，那些东西他已经很久很久没有见过了。
-
-他一瘸一拐地把屋子看到窗前，正好太太忽然转过身来，屈下一膝，一只手托起他的下巴，望着他的眼睛。
-
-===Original===
-
-“Dickie,” she said, “how would you like to stay here and be *my* little boy?”
-
-“I’d like it right enough,” said he, “only I got to go back to father.”
-
-“But if father says you may?”
-
-“ ’E won’t,” said Dickie, with certainty, “an’ besides, there’s Tinkler.”
-
-===Chinese===
-
-「迪基，」她说，「留下来做*我的*小男孩，你乐意不乐意？」
-
-「那敢情好，」他说，「只是我得回到爸爸那儿去。」
-
-「可要是爸爸说行呢？」
-
-「他不会的，」迪基一口咬定，「再说，还有叮铃呢。」
-
-===Original===
-
-“Well, you’re to stay here and be my little boy till we find out where father is. We shall let the police know. They’re sure to find him.”
-
-“The pleece!” Dickie cried in horror. “Why, father, ’e ain’t done nothing.”
-
-“No, no, of course not,” said the lady in a hurry; “but the police know all sorts of things﻿—about where people are, I know, and what they’re doing﻿—even when they haven’t *done* anything.”
-
-“The pleece knows a jolly sight too much,” said Dickie, in gloom.
-
-And now all Dickie’s little soul was filled with one longing; all his little brain awake to one only thought: the police were to be set on the track of Beale, the man whom he called father; the man who had been kind to him, had wheeled him in a perambulator for miles and miles through enchanted country; the man who had bought him a little coat “to put on o’ nights if it was cold or wet”; the man who had shown him the wonderful world to which he awakens who has slept in the bed with the green curtains.
-
-===Chinese===
-
-「这样吧，在咱们打听出爸爸在哪儿之前，你就留在这儿做我的小男孩。我们要告诉警察。他们准能把他找到。」
-
-「警察！」迪基吓得喊起来。「哎哟，爸爸，他可什么坏事也没干过呀。」
-
-「不不，当然没有，」太太慌忙说；「可是警察样样事情都知道——我知道，人家在哪儿啦、在干什么啦——哪怕人家什么坏事也没*干*过。」
-
-「警察知道得可太多啦，」迪基阴沉沉地说。
-
-这一下，迪基整个小小的心灵只装得下一桩渴望；他整个小小的脑瓜只醒着一个念头：警察要循踪去追比尔（Beale）——他叫爸爸的那个人；那个待他好、推着婴儿车带他穿过迷人的乡野、一英里又一英里的人；那个给他买小外套、「夜里天冷天潮就穿上」的人；那个让他看见了奇妙世界的人——凡是睡过那张挂着绿帐子的床的人，一觉醒来就能到那个世界里去。
-
-===Original===
-
-The lady’s house was more beautiful than anything he had ever imagined﻿—yet not more beautiful than certain things that he almost imagined that he remembered. The lady was better than beautiful, she was dear. Her eyes were the eyes to which it is good to laugh﻿—her arms were the arms in which it is good to cry. The tree-dotted parkland was to Dickie the Land of Heart’s Desire.
-
-But father﻿—Beale﻿—who had been kind, whom Dickie loved!﻿ ﻿…
-
-The lady left him alone with a book, beautiful beyond his dreams﻿—three great volumes with pictures of things that had happened and been since the days of Hereward himself. The author’s charming name was Green, and recalled curtains and nights under the stars.
-
-But even those beautiful pictures could not keep Dickie’s thoughts from Mr. Beale: “father” by adoption and love. If the police were set to find out “where he was and what he was doing?”﻿ ﻿… Somehow or other Dickie must get to Gravesend, to that house where there had been a bath, or something like it, in a pail, and where kindly tramp-people had toasted herrings and given apples to little boys who helped.
-
-===Chinese===
-
-太太的宅子比他想象过的任何东西都美——却又美不过他几乎觉得自己记得的某些东西。这位太太不止是美，她是可亲。她的眼睛，是让人对着笑才好的眼睛；她的怀抱，是让人在里头哭才好的怀抱。树木点点的庄园草地，在迪基眼里就是心愿之乡。
-
-可是爸爸——比尔——那个待他那么好、迪基那么爱着的人哪！……
-
-太太留他一个人看书。那书美得超出他的梦——三大卷，画着打从赫里沃德自己那个年代以来，人间发生过的、有过的种种事情。作者的名字很可爱，叫格林，叫人想起那顶绿帐子，想起星斗底下过夜的时辰。
-
-可就连那些美丽的画片，也拴不住迪基对比尔先生的想念：那位靠疼爱收下的「爸爸」。要是警察奉命去查他「在哪儿、正干什么」……不管怎么样，迪基总得赶到格雷夫森德去，赶到那座房子——那里头曾在木桶里盛着洗澡水，或者差不离的什么；那里心肠好的流浪人烤过鲱鱼，把苹果赏给帮了忙的小男孩。
-
-===Original===
-
-He had helped then. And by all the laws of fair play there ought to be someone now to help him.
-
-The beautiful book lay on the table before him, but he no longer saw it. He no longer cared for it. All he cared for was to find a friend who would help him. And he found one. And the friend who helped him was an enemy.
-
-The smart, pink-frocked, white-capped, white-aproned maid, who, unseen by Dickie, had brought the bath-water and the bath, came in with a duster. She looked malevolently at Dickie.
-
-“Shovin’ yourself in,” she said rudely.
-
-===Chinese===
-
-他那时候是帮了忙的。按一切公平的规矩，如今也该有人来帮帮他了。
-
-美丽的书摊在他面前的桌子上，可他不再看见它了。他也不再稀罕它了。他一心想要的，只是找一个肯帮他的朋友。他也真找着一个。而这帮助他的朋友，原来是个冤家。
-
-那个利落的侍女——粉红连衫裙、白帽子、白围裙——先前趁迪基不留神，把洗澡水和澡盆都送了进来的——拿着掸尘布进来了。她恶狠狠地瞪着迪基。
-
-「上赶着往里挤，」她粗声粗气地说。
-
-===Original===
-
-“I ain’t,” said he.
-
-“If she wants to make a fool of a kid, ain’t I got clever brothers and sisters?” inquired the maid, her chin in the air.
-
-“Nobody says you ain’t, and nobody ain’t makin’ a fool of me,” said Dickie.
-
-“Ho no. Course they ain’t,” the maid rejoined. “People comes ’ere without e’er a shirt to their backs and makes fools of their betters. That’s the way it is, ain’t it? Ain’t she arst you to stay and be ’er little boy?”
-
-“Yes,” said Dickie.
-
-“Ah, I thought she ’ad,” said the maid triumphantly; “and you’ll stay. But if I’m expected to call you Master Whatever-your-silly-name-is, I gives a month’s warning, so I tell you straight.”
-
-===Chinese===
-
-「我没有，」他说。
-
-「太太要是想拿个娃娃寻开心，难道我就没有一帮机灵的兄弟姐妹？」女仆下巴翘得老高，反问。
-
-「没人说你没有，也没人拿我寻开心，」迪基说。
-
-「哼，可不是嘛。当然没有，」女仆回敬道。「有的人连件衬衫都没得穿，就上这儿来，倒把比他们体面的人耍得团团转。世道就是这样，不是吗？太太是不是求过你，要你留下做她的小男孩来着？」
-
-「是，」迪基说。
-
-「啊，我就知道她求过，」女仆得意洋洋地说；「你也会留下的。不过要是还得叫我管你叫『什么傻名字的少爷』，我就提前一个月辞工——我把话直说了。」
-
-===Original===
-
-“I don’t want to stay,” said Dickie﻿—“at least﻿—”
-
-“Oh, tell me another,” said the girl impatiently, and left him, without having made the slightest use of the duster.
-
-Dickie was taken for a drive in a little carriage drawn by a cream-colored pony with a long tail﻿—a perfect dream of a pony, and the lady allowed him to hold the reins. But even amid this delight he remembered to ask whether she had put the police on to father yet, and was relieved to hear that she had not.
-
-It was Markham who was told to wash Dickie’s hands when the drive was over, and Markham was the enemy with the clever brothers and sisters.
-
-“Wash ’em yourself,” she said among the soap and silver and marble and sponges. “It ain’t my work.”
-
-===Chinese===
-
-「我不想留下，」迪基说——「至少——」
-
-「得了，别又来哄我，」姑娘不耐烦地说，丢下他走了，那掸尘布一下儿也没掸。
-
-有人带迪基坐着小马车去兜风，拉车的是一匹奶油色的小马，尾巴长长的——一匹完美得像梦的小马，太太还让他握着缰绳。可就在这欢喜里，他还惦记着问，警察是不是已经派去追爸爸了；听说还没有，他心里一松。
-
-兜风完了，被叫来给迪基洗手的是马卡姆（Markham），而马卡姆，就是那个有一帮机灵兄弟姐妹的冤家。
-
-「你自己洗，」她说，站在香皂、银盆、大理石和海绵中间。「这不是我的活儿。」
-
-===Original===
-
-“You’d better,” said Dickie, “or the lady’ll know the difference. It ain’t my work neither, and I ain’t so used to washing as what you are, and that’s the truth.”
-
-So she washed him, not very gently.
-
-“It’s no use your getting your knife into me,” he said as the towel was plied. “I didn’t *arst* to come ’ere, did I?”
-
-“No, you little thief!”
-
-“Stow that!” said Dickie, and after a quick glance at his set lips she said, “Well, next door to, anyhow. I should be ashamed to show my face ’ere, if I was you, after last night. There, you’re dry now. Cut along down to the dining-room. The servants’ hall’s good enough for honest people as don’t break into houses.”
-
-===Chinese===
-
-「你还是给洗吧，」迪基说，「不然太太瞧得出差在哪儿。这也不是我的活儿，再说我不像你，洗手洗惯了的，这是实话。」
-
-于是她给他洗了，下手可不大温柔。
-
-「你存心跟我过不去，也没用，」毛巾一下一下地抹着，他说。「又不是我*求*着要来的，对不对？」
-
-「可不是，你这个小贼！」
-
-「少来这套！」迪基说。她飞快地瞟了一眼他抿紧的嘴唇，说：「呃，反正也差不离儿。换了是我，昨儿夜里干了那号事，今天可没脸在这儿见人。好啦，你干爽了。快跑下楼，上饭厅去。仆人饭厅招待的是正经人，正经人可不撬人家的房子。」
-
-===Original===
-
-All through that day of wonder, which included real roses that you could pick and smell and real gooseberries that you could gather and eat, as well as picture-books, a clockwork bear, a musical box, and a doll’s house almost as big as a small villa, an idea kept on hammering at the other side of a locked door in Dickie’s mind, and when he was in bed it got the door open and came out and looked at him. And he recognized it at once as a really useful idea.
-
-“Markham will bring you some warm milk. Drink it up and sleep well, darling,” said the lady; and with the idea very near and plain he put his arms round her neck and hugged her.
-
-“Goodbye,” he said; “you *are* good. I do love you.” The lady went away very pleased.
-
-When Markham came with the milk Dickie said, “You want me gone, don’t you?”
-
-===Chinese===
-
-整整这个奇妙的日子——里头有真正摘得下来闻的玫瑰，真正摘得下来吃的醋栗，还有图画书、一只上发条的熊、一只音乐盒，和一座差不多赶得上小别墅的娃娃屋——一个念头始终隔着迪基心里一扇上了锁的门，咚咚地敲；等他上了床，那念头把门弄开了，走出来，望着他。他一眼就认出来，这是个真正管用的念头。
-
-「马卡姆会给你送热牛奶来。喝完了好好睡，宝贝，」太太说；念头近在手边、清清楚楚，他搂住她的脖子，紧紧抱了抱她。
-
-「再见，」他说；「您*真*是好。我是真心喜欢您。」太太欢欢喜喜地走了。
-
-马卡姆端着牛奶来了，迪基说：「你想让我走，是不是？」
-
-===Original===
-
-Markham said she didn’t care.
-
-“Well, but how am I to get away﻿—with my crutch?”
-
-“Mean to say you’d cut and run if you was the same as me﻿—about the legs, I mean?”
-
-“Yes,” said Dickie.
-
-“And not nick anything?”
-
-===Chinese===
-
-马卡姆说她才不在乎。
-
-「那好，可我怎么走得脱——拄着拐？」
-
-「你的意思是，要是腿脚跟我一样，你就拔腿就跑——我是说腿？」
-
-「是，」迪基说。
-
-「而且什么都不顺走？」
-
-===Original===
-
-“Not a bloomin’ thing,” said he.
-
-“Well,” said Markham, “you’ve got a spirit, I will say that.”
-
-“You see,” said Dickie, “I wants to get back to farver.”
-
-“Bless the child,” said Markham, quite affected by this.
-
-“Why don’t you help me get out? Once I was outside the park I’d do all right.”
-
-===Chinese===
-
-「一样也不顺走，半点儿也不，」他说。
-
-「行，」马卡姆说，「你这个人有骨气，这话我认。」
-
-「你瞧，」迪基说，「我要回到爸爸那儿去。」
-
-「这孩子哟，」马卡姆说，听得很有些动心。
-
-「你干嘛不帮我出去？只要出了庄园的地界儿，我自己就有法子了。」
-
-===Original===
-
-“Much as my place is worth,” said Markham; “don’t you say another word getting me into trouble.”
-
-But Dickie said a good many other words, and fell asleep quite satisfied with the last words that had fallen from Markham. These words were: “We’ll see.”
-
-It was only just daylight when Markham woke him. She dressed him hurriedly, and carried him and his crutch down the back stairs and into that very butler’s pantry through whose window he had crept at the bidding of the red-haired man. No one else seemed to be about.
-
-===Chinese===
-
-「这可抵得上我全部的差事了，」马卡姆说；「你再多说一个字，就是存心害我倒霉。」
-
-可迪基照样说了好多好多话，末了，马卡姆吐出的最后几个字叫他心满意足地睡着了。那几个字是：「再说吧。」
-
-天刚刚放亮，马卡姆就把他叫醒了。她急急忙忙给他穿好衣裳，抱着他，带着他的拐杖，从后楼梯下去，进了那间管家餐具室——正是他听那红头发家伙吩咐、从窗户爬进来的那一间。四下里似乎再没有别人。
-
-===Original===
-
-“Now,” she said, “the gardener he has got a few hampers ready﻿—fruit and flowers and the like﻿—and he drives ’em to the station ’fore anyone’s up. They’d only go to waste if ’e wasn’t to sell ’em. See? An’ he’s a particular friend of mine; and he won’t mind an extry hamper more or less. So out with you. Joe,” she whispered, “you there?”
-
-Joe, outside, whispered that he was. And Markham lifted Dickie to the window. As she did so she kissed him.
-
-“Cheer﻿—oh, old chap!” she said. “I’m sorry I was so short. An’ you do want to get out of it, don’t you?”
-
-“No error,” said Dickie; “an’ I’ll never split about him selling the vegetables and things.”
-
-===Chinese===
-
-「听着，」她说，「园丁备好了几只货筐——果子啦、鲜花啦什么的——赶在人家没起身就送去车站。他要不拿去卖，就全白糟蹋了。懂吗？他跟我交情不浅；多一筐少一筐，他不会计较的。所以你出去吧。乔（Joe），」她悄声说，「你在外头吗？」
-
-乔在外头悄声应了声在。马卡姆把迪基举到窗口。举起来的时候，她亲了他一下。
-
-「好走——哦，老伙计！」她说。「先前说话那么冲，对不住。你是真心想脱身，对不对？」
-
-「错不了，」迪基说；「他卖菜卖花那些事儿，打死我也不说出去。」
-
-===Original===
-
-“You’re too sharp to live,” Markham declared; and next moment he was through the window, and Joe was laying him in a long hamper half-filled with straw that stood waiting.
-
-“I’ll put you in the van along with the other hampers,” whispered Joe as he shut the lid. “Then when you’re in the train you just cut the string with this ’ere little knife I’ll make you a present of and out you gets. I’ll make it all right with the guard. He knows me. And he’ll put you down at whatever station you say.”
-
-“Here, don’t forget ’is breakfast,” said Markham, reaching her arm through the window. It was a wonderful breakfast. Five cold rissoles, a lot of bread and butter, two slices of cake, and a bottle of milk. And it was fun eating agreeable and unusual things, lying down in the roomy hamper among the smooth straw. The jolting of the cart did not worry Dickie at all. He was used to the perambulator; and he ate as much as he wanted to eat, and when that was done he put the rest in his pocket and curled up comfortably in the straw, for there was still quite a lot left of what ordinary people consider night, and also there was quite a lot left of the sleepiness with which he had gone to bed at the end of the wonderful day. It was not only just body-sleepiness: the kind you get after a long walk or a long play day. It was mind-sleepiness﻿—Dickie had gone through so much in the last thirty-six hours that his poor little brain felt quite worn out. He fell asleep among the straw, fingering the clasp-knife in his pocket, and thinking how smartly he would cut the string when the time came.
-
-And he slept for a very long time. Such a long time that when he did wake up there was no longer any need to cut the string of the hamper. Someone else had done that, and the lid of the basket was open, and three or four faces looked down at Dickie, and a girl’s voice said﻿—
-
-===Chinese===
-
-「你这机灵劲儿，都机灵得活不长啦，」马卡姆说；话音没落，他人已经出了窗，乔正把他放进一只等在那儿的长货筐，筐里垫着半筐稻草。
-
-「我把你连筐搁上大车，跟别的筐搁作一堆，」乔合上筐盖，悄声说。「等你上了火车，就用这把小刀把绳子割断——这刀是送你的——你就出得来了。列车员那头我会打点好，他认得我。你说在哪个站下，他就把你放哪儿。」
-
-「喂，别忘了他那份早饭，」马卡姆说着，把胳膊从窗口探进去。那真是一份了不起的早饭：五个冷炸肉饼，好些面包和黄油，两片蛋糕，外加一瓶牛奶。躺在宽宽敞敞的大货筐里，身子底下是滑溜溜的稻草，吃着这些香喷喷的稀罕东西，真是有趣。大车的颠簸一点也搅扰不着迪基——婴儿车他是坐惯了的；他痛快吃了个饱，剩下的都装进口袋，舒舒服服蜷进稻草里。因为平常人算作夜的这段光阴，这会儿还剩着好长一段；而那个奇妙的日子到头时他带去上床的那份睡意，也还剩着好大一团。那还不单是身子困——走了远路、疯玩了一天之后的那种困；那是脑筋困——这三十六个钟头里，迪基经过的事太多太多，可怜的小脑瓜实在累乏了。他在稻草里睡着了，手指头拨弄着兜里的折刀，心想到时候割绳子，一定要割得又利索又漂亮。
-
-他睡了好久好久。久到醒来的时候，筐绳已经不用他割了。早有别人割过了，筐盖敞开着，三四个面孔低头望着迪基，一个姑娘的声音说——
-
-===Original===
-
-“Why, it’s a little boy! And a crutch﻿—oh, dear!” Dickie sat up. The little crutch, which was lying corner-wise above him in the hamper, jerked out and rattled on the floor.
-
-“Well, I never did﻿—never!” said another voice. “Come out, dearie; don’t be frightened.”
-
-“How kind people are!” Dickie thought, and reached his hands to slender white hands that were held out to him. A lady in black﻿—her figure was as slender as her hands﻿—drew him up, put her arms round him, and lifted him on to a black bentwood chair.
-
-His eyes, turning swiftly here and there, showed him that he was in a shop﻿—a shop full of flowers and fruit.
-
-===Chinese===
-
-「哎呀，是个小男孩！还有一根拐杖——哎哟天哪！」迪基坐起来。那根小拐杖，方才在筐里斜横在他头顶上方，一下子蹦了出去，当啷啷落在地板上。
-
-「哎哟，真是活见——活见鬼了！」另一个声音说。「出来吧，小乖乖；别害怕。」
-
-「人们多好心呀！」迪基想，把自己的手伸向那双朝他伸来的纤细白手。一位黑衣太太——身段跟她的手一样纤细——把他拉了上来，搂住他，把他抱上一把黑色的曲木椅子。
-
-他的眼睛滴溜溜地四下一转，看出自己是在一家铺子里——一家满放着鲜花和水果的铺子。
-
-===Original===
-
-“Mr. Rosenberg,” said the slender lady﻿—“oh, do come here, please! This extra hamper﻿—”
-
-A dark, handsome, big-nosed man came towards them.
-
-“It’s a dear little boy,” said the slender lady, who had a pale, kind face, dark eyes, and very red lips.
-
-“It’th a practical joke, I shuppothe,” said the dark man. “Our gardening friend wanth a liththon: and I’ll thee he getth it.”
-
-“It wasn’t his fault,” said Dickie, wriggling earnestly in his high chair; “it was my fault. I fell asleep.”
-
-===Chinese===
-
-「罗森贝格先生（Mr. Rosenberg），」苗条的太太说——「哦，请您快过来！这只多出来的货筐——」
-
-一个黑脸膛、模样体面、大鼻子的男人朝他们走来。
-
-「是个招人疼的小男孩，」苗条的太太说。她有一张白净和善的脸，深色的眼睛，嘴唇红得很。
-
-「我看系个恶作剧，」那黑脸汉子咬着舌头说。「咱们那位种花的朋友系想要个教训：那我就成全他，叫他得着这个教训。」
-
-「这不怪他，」迪基在高高的椅子上着急地扭着身子说；「怪我。我睡着了。」
-
-===Original===
-
-The girls crowded round him with questions and caresses.
-
-“I ought to have cut the string in the train and told the guard﻿—he’s a friend of the gardener’s,” he said, “but I was asleep. I don’t know as ever I slep’ so sound afore. Like as if I’d had sleepy-stuff﻿—you know. Like they give me at the orspittle.”
-
-I should not like to think that Markham had gone so far as to put “sleepy-stuff” in that bottle of milk; but I am afraid she was not very particular, and she may have thought it best to send Dickie to sleep so that he could not betray her or her gardener friend until he was very far away from both of them.
-
-“But why,” asked the long-nosed gentleman﻿—“why put boyth in bathketth? Upthetting everybody like thith,” he added crossly.
-
-===Chinese===
-
-姑娘们把他团团围住，问长问短，又搂又摸。
-
-「我本该在火车上就把绳子割断，告诉列车员——他跟园丁是朋友，」他说；「可我睡着了。我从前还没睡得这么死过。就像吃过蒙汗药似的——你们知道的。就像医院里给我吃的那种。」
-
-我可不愿意往坏处想，说马卡姆居然在那瓶牛奶里搁了「蒙汗药」；不过我怕她这个人做事本就不大讲究，兴许她觉得，顶好的法子就是叫迪基睡死过去，这样，在离她和她那位园丁朋友都还近的时候，迪基就招不出她们俩来。
-
-「可是为什么，」长鼻子先生问——「为什么把男娃装进筐子里？像这样搅得人人心烦，」他没好气地补了一句。
-
-===Original===
-
-“It was,” said Dickie slowly, “a sort of joke. I don’t want to go upsetting of people. If you’ll lift me down and give me me crutch I’ll ’ook it.”
-
-But the young ladies would not hear of his hooking it.
-
-“We may keep him, mayn’t we, Mr. Rosenberg?” they said; and he judged that Mr. Rosenberg was a kind man or they would not have dared to speak so to him; “let’s keep him till closing-time, and then one of us will see him home. He lives in London. He says so.”
-
-Dickie had indeed murmured “words to this effect,” as policemen call it when they are not quite sure what people really *have* said.
-
-“Ath you like,” said Mr. Rosenberg, “only you muthn’t let him interfere with bithneth; thath all.”
-
-===Chinese===
-
-「那算是，」迪基慢慢地说，「一种玩笑吧。我不想搅得人家不安。你们要肯把我抱下来，把我的拐杖给我，我就开溜。」
-
-可小姐们说什么也不肯放他走。
-
-「咱们把他留下，行不行，罗森贝格先生？」她们说；他由此断定罗森贝格先生是个好心人，不然她们不敢这样跟他说话；「把他留到打烊，到时我们推一个人送他回家。他住在伦敦。他自己说的。」
-
-迪基确实咕哝过「大意如此的话」——警察们拿不准人家真正*说*过什么的时候，就是这么个叫法。
-
-「随你们的便，」罗森贝格先生说，「只系别叫他搅了买卖；就系这么回事。」
-
-===Original===
-
-They took him away to the back of the shop. They were dear girls, and they were very nice to Dickie. They gave him grapes, and a banana, and some Marie biscuits, and they folded sacks for him to lie on.
-
-And Dickie liked them and was grateful to them﻿—and watched his opportunity. Because, however kind people were, there was one thing he had to do﻿—to get back to the Gravesend lodging-house, as his “father” had told him to do.
-
-The opportunity did not come till late in the afternoon, when one of the girls was boiling a kettle on a spirit-lamp, and one had gone out to get cakes in Dickie’s honor, which made him uncomfortable, but duty is duty, and over the Gravesend lodging-house the star of duty shone and beckoned. The third young lady and Mr. Rosenberg were engaged in animated explanations with a fair young gentleman about a basket of roses that had been ordered, and had not been sent.
-
-===Chinese===
-
-她们把他带到铺子后头去。她们是招人疼的姑娘，待迪基好得很。她们给他葡萄，给他一只香蕉、几块玛丽饼干，还给他把麻袋铺叠起来躺。
-
-迪基喜欢她们，也感激她们——可他一直在守着机会。因为不论人家多好心，有一件事他非做不可——回到格雷夫森德那家客栈去，他的「爸爸」是这么嘱咐的。
-
-机会直到傍晚才来。一个姑娘在酒精灯上坐着水壶；另一个为着迪基的面子，出门买点心去了——这叫他心里老大不安，可是职责是职责，职责之星在格雷夫森德那家客栈的上空闪耀，向他招手。第三位小姐和罗森贝格先生，正跟一位白净脸儿的年轻先生起劲地交涉，为的是一篮订了却没送出去的玫瑰。
-
-===Original===
-
-“Cath,” Mr. Rosenberg was saying﻿—“cath down enthureth thpeedy delivery.”
-
-And the young lady was saying, “I am extremely sorry, sir; it was a misunderstanding.”
-
-And to the music of their two voices Dickie edged along close to the grapes and melons, holding on to the shelf on which they lay so as not to attract attention by the tap-tapping of his crutch.
-
-He passed silently and slowly between the rose-filled window and the heap of bananas that adorned the other side of the doorway, turned the corner, threw his arm over his crutch, and legged away for dear life down a sort of covered Arcade; turned its corner and found himself in a wilderness of baskets and carts and vegetables, threaded his way through them, in and out among the baskets, over fallen cabbage-leaves, under horses’ noses, found a quiet street, a still quieter archway, pulled out the knife﻿—however his adventure ended he was that knife to the good﻿—and prepared to cut the money out of the belt Mr. Beale had buckled round him.
-
-And the belt was not there! Had he dropped it somewhere? Or had he and Markham, in the hurry of that twilight dressing, forgotten to put it on? He did not know. All he knew was that the belt was not on him, and that he was alone in London, without money, and that at Gravesend his father was waiting for him﻿—waiting, waiting. Dickie knew what it meant to wait.
-
-He went out into the street, and asked the first good-natured-looking loafer he saw the way to Gravesend.
-
-===Chinese===
-
-「凯丝（Cath），」罗森贝格先生正说着——「凯丝，打发人送下去，『保证迅速送到』。」
-
-那位小姐正说着——「非常抱歉，先生；这是一个误会。」
-
-就在这两个人声音奏出的乐声里，迪基贴着葡萄和瓜悄悄往前挪，一手扒着搁它们的架子，免得拐杖笃笃的点地声招人注意。
-
-他悄悄地、慢慢地，从摆满玫瑰的橱窗和装点着门口另一侧的那一大堆香蕉中间过去，一拐弯，把胳膊架在拐杖上，拔腿就没命地顺着一条带顶棚的拱廊跑；拐过拱廊的弯，发现自己置身在一片筐子、大车和蔬菜的荒野里，便在筐子中间钻进钻出，踩过掉落的白菜叶，从马鼻子底下穿过去，找到一条僻静的街，一处更僻静的过街门洞，掏出小刀——这场冒险不管怎么收场，这把刀总归是白赚的——准备把比尔先生扣在他腰上的那条腰带里的钱割出来。
-
-可是腰带不在身上！是他掉在什么地方了？还是他和马卡姆在那蒙眬天色里匆匆忙忙穿衣裳，忘了给他系上？他不知道。他只晓得腰带没在他身上，他孤零零一个人在伦敦，身无分文，而在格雷夫森德，他的爸爸在等他——等着，等着。等待是什么滋味，迪基是懂的。
-
-他走到街上，看见头一个面相和善的游手好闲的家伙，就问去格雷夫森德的路。
-
-===Original===
-
-“Way to your grandmother,” said the loafer; “don’t you come saucing of me.”
-
-“But which is the way?” said Dickie.
-
-The man looked hard at him and then pointed with a grimy thumb over his shoulder.
-
-“It’s thirty mile if it’s a yard,” he said. “Got any chink?”
-
-“I lost it,” said Dickie. “My farver’s there awaitin’ for me.”
-
-===Chinese===
-
-「去问你奶奶吧，」那闲汉说；「少跑来跟我耍贫嘴。」
-
-「可到底是哪条道儿呀？」迪基说。
-
-那汉子使劲打量了他一番，然后用一只污黑的拇指朝肩膀后头一指。
-
-「少说也有三十英里，」他说。「身上有现钱吗？」
-
-「钱丢了，」迪基说。「我爸爸在那儿等着我呢。」
-
-===Original===
-
-“Garn!” said the man; “you don’t kid me so easy.”
-
-“I ain’t arstin’ you for anything except the way,” said Dickie.
-
-“More you ain’t,” said the man, hesitated, and pulled his hand out of his pocket. “Ain’t kiddin’? Sure? Father at Gravesend? Take your Bible?”
-
-“Yuss,” said Dickie.
-
-“Then you take the first to the right and the first to the left, and you’ll get a blue bus as’ll take you to the Elephant. That’s a bit of the way. Then you arst again. And ’ere﻿—this’ll pay for the bus.” He held out coppers.
-
-===Chinese===
-
-「去你的吧！」那汉子说；「你想哄我，可没那么容易。」
-
-「我不跟你讨别的，就讨条道儿，」迪基说。
-
-「你才不讨呢，」那汉子说着，犹豫了一下，把手从口袋里抽出来。「不是哄人？真格的？爸爸在格雷夫森德？敢按着圣经起誓？」
-
-「是，」迪基说。
-
-「那你见着头一条街往右拐，再一条往左拐，就能搭上一辆蓝色的公共汽车，把你拉到大象城堡（the Elephant and Castle）去。那能顶一段路。到了再问。喏——这个够你坐车了。」他掏出几枚铜子儿。
-
-===Original===
-
-This practical kindness went to Dickie’s heart more than all the kisses of the young ladies in the flower-shop. The tears came into his eyes.
-
-“Well, you *are* a pal, and no error,” he said. “Do the same for you some day,” he added.
-
-The lounging man laughed.
-
-“I’ll hold you to that, matey,” he said; “when you’re a-ridin’ in yer carriage an’ pair p’raps you’ll take me on ter be yer footman.”
-
-===Chinese===
-
-这份实实在在的好心，比花铺里那些小姐的亲吻更打动了迪基的心窝。他眼里涌上了泪水。
-
-「嘿，你*真*够朋友，错不了，」他说。「哪天我也照样帮你，」他添了一句。
-
-那个游游荡荡的汉子笑了。
-
-「这话我可记下了，好伙计，」他说；「等你坐上马车、套着一对马，说不定倒要我给你当跟班呢。」
-
-===Original===
-
-“When I am, I will,” said Dickie, quite seriously. And then they both laughed.
-
-The Elephant and Castle marks but a very short stage of the weary way between London and Gravesend. When he got out of the tram Dickie asked the way again, this time of a woman who was selling matches in the gutter. She pointed with the blue box she held in her hand.
-
-“It’s a long way,” she said, in a tired voice; “nigh on thirty mile.”
-
-===Chinese===
-
-「到那天我就这么办，」迪基说得一本正经。随后两个人都笑了。
-
-「大象城堡」不过是伦敦与格雷夫森德之间这条累人的长路上短短的一程。他下了电车，迪基又问路，这回问的是一个蹲在街沟里卖火柴的女人。她拿手里攥着的蓝色小匣子一指。
-
-「远着呢，」她用疲惫的声音说；「将近三十英里呢。」
-
-===Original===
-
-“Thank you, missis,” said Dickie, and set out, quite simply, to walk those miles﻿—nearly thirty. The way lay down the Old Kent Road, and presently Dickie was in familiar surroundings. For the Old Kent Road leads into the New Cross Road, and that runs right through the yellow brick wilderness where Dickie’s aunt lived. He dared not follow the road through those well-known scenes. At any moment he might meet his aunt. And if he met his aunt﻿ ﻿… he preferred not to think of it.
-
-Outside the Marquis of Granby stood a van, and the horses’ heads were turned away from London. If one could get a lift? Dickie looked anxiously to right and left, in front and behind. There were wooden boxes in the van, a lot of them, and on the canvas of the tilt was painted in fat, white letters﻿—
-
-> Fry’s Tonic
-> The Only Cure
-
-===Chinese===
-
-「谢谢您，太太，」迪基说，然后简简单单地上了路，要一步一步把那段路走完——将近三十英里。路顺着旧肯特路（the Old Kent Road）下去，不一会儿，迪基就置身在熟识的环境里了。因为旧肯特路通进纽克罗斯路（the New Cross Road），纽克罗斯路正穿过那片黄砖头的荒原，迪基的姨妈就住在那荒原里。他可不敢顺着大路穿过那些熟门熟路的地方。说不准哪一刻就会撞上姨妈。要是撞上了姨妈——他情愿不去想它。
-
-「格兰比侯爵」酒馆（the Marquis of Granby）门外停着一辆大篷车，马头背着伦敦的方向。要是能搭一段车呢？迪基焦急地左右前后张望。车上装着木箱，好大的一堆，篷车的帆布上用肥肥的白字漆着——
-
-> 弗里氏补药
-> 唯一特效药
-
-===Original===
-
-There would be room on the top of the boxes﻿—they did not reach within two feet of the tilt.
-
-Should he ask for a lift, when the carter came out of the Marquis? Or should he, if he could, climb up and hide on the boxes and take his chance of discovery on the lift? He laid a hand on the tailboard.
-
-“Hi, Dickie!” said a voice surprisingly in his ear; “that you?”
-
-Dickie owned that it was, with the feeling of a trapped wild animal, and turned and faced a boy of his own age, a schoolfellow﻿—the one, in fact, who had christened him “Dot-and-go-one.”
-
-===Chinese===
-
-木箱顶上还搁得下人——箱子顶离车篷还差着两英尺呢。
-
-等赶车的从「侯爵」酒馆里出来，他该开口讨个搭车呢？还是只要他能行，就自己爬上去，藏身在木箱上头，冒着被发觉的危险搭这一程？他一只手已经搭上了车尾挡板。
-
-「嘿，迪基！」一个声音出其不意地贴着他耳朵说；「是你吗？」
-
-迪基认下了是自己，心里像一头被堵进陷阱的野兽；一转身，面对的是个跟他同岁的男孩，一位同学——说起来，正是给他起「笃一步」（Dot-and-go-one）这个绰号的那一位。
-
-===Original===
-
-“Oh, what a turn you give me!” he said; “thought you was my aunt. Don’t you let on you seen me.”
-
-“Where you been?” asked the boy curiously.
-
-“Oh, all about,” Dickie answered vaguely. “Don’t you tell me aunt.”
-
-“Yer aunt? Don’t you know?” The boy was quite contemptuous with him for not knowing.
-
-“Know? No. Know what?”
-
-===Chinese===
-
-「哦，你倒吓了我好一大跳！」他说；「我还当是我姨妈呢。你可别露口风，说你见过我。」
-
-「你上哪儿去了？」男孩好奇地问。
-
-「哦，到处走了走，」迪基含含糊糊地答。「别告诉我姨妈。」
-
-「你姨妈？你不知道？」男孩见他连这都不知道，好生瞧不起他。
-
-「知道？不知道。知道什么？」
-
-===Original===
-
-“She shot the moon﻿—old Hurle moved her; says he don’t remember where to. She give him a pint to forget’s what I say.”
-
-“Who’s livin’ there now?” Dickie asked, interest in his aunt’s address swallowed up in a sudden desperate anxiety.
-
-“No one don’t live there. It’s shut up to let apply Roberts 796 Broadway,” said the boy. “I say, what’ll you do?”
-
-“I don’t know,” said Dickie, turning away from the van, which had abruptly become unimportant. “Which way you goin’?”
-
-“Down home﻿—go past your old shop. Coming?”
-
-===Chinese===
-
-「她来了个连夜开溜，房钱都没结——老赫尔（Hurle）把她撵走的；说是他自己也想不起来她搬去了哪儿。要我说呀，是她塞给他一品脱酒，才叫他记不起来的。」
-
-「如今谁住在那儿？」迪基问。他本来还惦着姨妈的去向，这会儿一股突然涌上来的、急得要命的焦灼把它整个儿吞没了。
-
-「谁也不在那儿住。房子锁了招租，要租去问百老汇街 796 号的罗伯茨（Roberts），」男孩说。「哎，你打算怎么办？」
-
-「不知道，」迪基说着，从大车旁边转过身去——那车忽然变得毫不相干了。「你往哪边走？」
-
-「回家去——打你那家老铺子门前过。一块儿走不？」
-
-===Original===
-
-“No,” said Dickie. “So long﻿—see you again some day. I got to go this way.” And he went it.
-
-All the same the twilight saw him creeping down the old road to the house whose backyard had held the rabbit-hutch, the garden where he had sowed the parrot food, and where the moonflowers had come up so white and beautiful. What a long time ago! It was only a month really, but all the same, what a long time!
-
-The news of his aunt’s departure had changed everything. The steadfast desire to get to Gravesend, to find his father, had given way, at any rate for the moment, to a burning anxiety about Tinkler and the white stone. Had his aunt found them and taken them away? If she hadn’t and they were still there, would it not be wise to get them at once? Because of course someone else might take the house and find the treasures. Yes, it would certainly be wise to go tonight, to get in by the front window﻿—the catch had always been broken﻿—to find his treasures, or at any rate to make quite sure whether he had lost them or not.
-
-No one noticed him as he came down the street, very close to the railings. There are so many boys in the streets in that part of the world. And the front window went up easily. He climbed in, dragging his crutch after him.
-
-===Chinese===
-
-「不走那边，」迪基说。「回见——往后总有再见面的一天。我得走这边。」他就走了这边。
-
-尽管如此，暮色还是看见他顺着那条老路，朝那座后院里搁过兔笼的房子溜溜地走去——他播过鹦鹉食（parrot food）的园子就在那儿，月光花就是从那园子里长出来的，长得又白又美。那是多久以前的事啦！其实不过一个月，可不管怎么说，多久啦！
-
-姨妈搬走的消息把一切全改变了。到格雷夫森德去、去找爸爸的那份铁定了的心愿，至少眼下这一时，已经让了位——让给对叮铃和白石头的那股火烧火燎的焦灼。姨妈是不是发现了它们、把它们拿走了？要是她没拿，东西还在那儿，立刻把它们取走，岂不是顶聪明的做法？因为当然啦，说不定别人就会住进这房子，把这些宝贝翻出来。对，今晚就去，那准是稳妥的：从前窗爬进去——那个插销从来就是坏的——把他的宝贝找回来，或者至少彻彻底底弄清楚，它们到底是丢了还是没丢。
-
-他贴着栏杆溜下街去，没有人留意他。在那片地界儿，街上的孩子多的是。前窗轻轻松松就推上去了。他拖着拐杖，爬了进去。
-
-===Original===
-
-He got upstairs very quickly, on hands and knees, went straight to the loose board, dislodged it, felt in the hollow below. Oh, joy! His hands found the soft bundle of rags that he knew held Tinkler and the seal. He put them inside the front of his shirt and shuffled down. It was not too late to do a mile or two of the Gravesend road. But the moonflower﻿—he would like to have one more look at that.
-
-He got out into the garden﻿—there stood the stalk of the flower very tall in the deepening dusk. He touched the stalk. It was dry and hard﻿—three or four little dry things fell from above and rattled on his head.
-
-“Seeds, o’ course,” said Dickie, who knew more about seeds now than he had done when he saved the parrot seeds. One does not tramp the country for a month, at Dickie’s age, without learning something about seeds.
-
-He got out the knife that should have cut the string of the basket in the train, opened it and cut the stalk of the moonflower, very carefully so that none of the seeds should be, and only a few were, lost. He crept into the house holding the stalk upright and steady as an acolyte carries a processional cross.
-
-===Chinese===
-
-他手脚并用地爬上楼，快得很，直奔那块松动的地板，把它撬开，往底下的空膛里摸索。哦，欢喜！他的手摸到了那团软软的破布包——他知道，里头包着叮铃和印章（the seal）。他把它们塞进衬衫前襟，趿趿地下了楼。这时候还来得及在格雷夫森德的路上走上三两英里。可是那株月光花——他想再多看它一眼。
-
-他走到园子里——暮色越来越沉，那株花的花茎直挺挺地立着，好高。他摸了摸花茎。干的，硬的——上头掉下三四个小干东西，在他头顶上刷刷直响。
-
-「是籽儿，这还用说，」迪基说。他如今懂得的籽儿上的学问，比他攒鹦鹉食那会儿多多了。像迪基这般年纪，在乡野间流浪上一个月，免不得要学下一些籽儿的道理。
-
-他掏出那把本该在火车上割筐绳的小刀，打开来，把月光花的花茎割下来，小心得不能再小心，务要一颗籽也不掉——到底掉下去的，也不过寥寥几颗。他擎着花茎，笔直，平稳，像辅祭捧着游行的十字架那样，悄悄进了屋。
-
-===Original===
-
-The house was quite dark now, but a street lamp threw its light into the front room, bare, empty, and dusty. There was a torn newspaper on the floor. He spread a sheet of it out, kneeled by it and shook the moonflower head over it. The seeds came rattling out﻿—dozens and dozens of them. They were bigger than sunflower seeds and flatter and rounder, and they shone like silver, or like the pods of the plant we call honesty.
-
-“Oh, beautiful, beautiful!” said Dickie, letting the smooth shapes slide through his fingers. Have you ever played with mother-of-pearl card counters? The seeds of the moonflower were like those.
-
-He pulled out Tinkler and the seal and laid them on the heap of seeds. And then knew quite suddenly that he was too tired to travel any further that night.
-
-===Chinese===
-
-屋里这会儿全黑了，可是街灯把光照进前屋——屋里空落落的，一无所物，蒙着灰。地上有一张破报纸。他铺开一页，跪在旁边，把月光花的头颅朝报纸上抖。籽儿哗啦啦地落下来——一打又一打。它们比葵花籽大些，更扁些，也更圆些，亮得像银子，或者像我们唤作「银扇」（honesty）的那种植物的荚壳。
-
-「哦，真美，真美！」迪基说，让那些光滑的小东西从指缝里滑过去。你玩过珠母贝的牌筹没有？月光花的籽儿就像那东西。
-
-他掏出叮铃和印章，摆在那一堆籽儿上。随后忽然明白过来：他累透了，今晚再也走不动了。
-
-===Original===
-
-“I’ll doss here,” he said; “there’s plenty papers”﻿—he knew by experience that, as bedclothes, newspapers are warm, if noisy﻿—“and get on in the morning afore people’s up.”
-
-He collected all the paper and straw﻿—there was a good deal littered about in the house﻿—and made a heap in the corner, out of the way of the window. He did not feel afraid of sleeping in an empty house, only very lordly and magnificent because he had a whole house to himself. The food still left in his pockets served for supper, and you could drink quite well at the washhouse tap by putting your head under and turning it on very slowly.
-
-And for a final enjoyment he laid out his treasures on the newspaper﻿—Tinkler and the seal in the middle and the pearly counters arranged in patterns round them, circles and squares and oblongs. The seeds lay very flat and fitted close together. They were excellent for making patterns with. And presently he made, with triple lines of silvery seeds, a six-pointed star, something like this﻿—
-
-with the rattle and the seal in the middle, and the light from the street lamp shone brightly on it all.
-
-“That’s the prettiest of the lot,” said Dickie Harding, alone in the empty house.
-
-And then the magic began.
-
-===Chinese===
-
-「我就在这儿过夜，」他说；「报纸多着呢」——凭经验他知道，报纸当被褥，暖和是暖和，就是吵人——「明儿一早，赶在人家起身之前就上路。」
-
-他把屋里的报纸和稻草归拢起来——屋里散落着好不少——在墙角堆作一堆，避着窗户。睡在一座空房子里，他并不害怕，只觉得自己好不威风、好不了得，因为整整一座房子都归了他一个人。口袋里剩下的吃食当了晚饭；水也喝得挺好——把头凑到洗衣房的水龙头底下，把开关拧得极慢极慢就行。
-
-最后一件乐子，是他把宝贝们在报纸上摆开——叮铃和印章摆在正当中，珠光光的籽儿在四周围出种种花样，圆形、方形、长条形。籽儿躺得平平的，挨得紧紧的，摆花样真是再好没有。不多一会儿，他用三道银亮亮的籽儿线摆出一颗六角星，就像这样——
-
-摇铃和印章摆在正中，街灯的光亮堂堂地照着这一切。
-
-「这一颗是里头顶美的，」迪基·哈丁说，独自一个人，在空房子里。
-
-接着，魔法开始了。
-
 ## X The Noble Deed / 第十章 高尚之举
 
 ===Original===
@@ -5919,2783 +7986,716 @@ When they all went a week later to explore the caves, they found a curious arran
 
 「这事回头再定，」他父亲说，口袋里装着一封律师写的长长的蓝色信函。
 
-## I Tinkler and the Moonflower / 第一章 叮铃与月光花
+## XI Lord Arden / 第十一章 阿登勋爵
 
 ===Original===
-Dickie lived at New Cross. At least the address was New Cross, but really the house where he lived was one of a row of horrid little houses built on the slope where once green fields ran down the hill to the river, and the old houses of the Deptford merchants stood stately in their pleasant gardens and fruitful orchards. All those good fields and happy gardens are built over now. It is as though some wicked giant had taken a big brush full of yellow ochre paint, and another full of mud color, and had painted out the green in streaks of dull yellow and filthy brown; and the brown is the roads and the yellow is the houses. Miles and miles and miles of them, and not a green thing to be seen except the cabbages in the greengrocers’ shops, and here and there some poor trails of creeping-jenny drooping from a dirty windowsill. There is a little yard at the back of each house; this is called “the garden,” and some of these show green﻿—but they only show it to the houses’ back windows. You cannot see it from the street. These gardens are green, because green is the color that most pleases and soothes men’s eyes; and however you may shut people up between bars of yellow and mud color, and however hard you may make them work, and however little wage you may pay them for working, there will always be found among those people some men who are willing to work a little longer, and for no wages at all, so that they may have green things growing near them.
+There was a lot of talk and a lot of letter-writing before anyone seemed to be able to be sure who was Lord Arden. If the father of Edred and Elfrida had wanted to dispute about it no doubt there would have been enough work to keep the lawyers busy for years, and seas of ink would have been spilled and thunders of eloquence spent on the question. But as the present Lord Arden was an honest man and only too anxious that Dickie should have everything that belonged to him, even the lawyers had to cut their work short.
 
-But there were no green things growing in the garden at the back of the house where Dickie lived with his aunt. There were stones and bones, and bits of brick, and dirty old dishcloths matted together with grease and mud, worn-out broom-heads and broken shovels, a bottomless pail, and the mouldy remains of a hutch where once rabbits had lived. But that was a very long time ago, and Dickie had never seen the rabbits. A boy had brought a brown rabbit to school once, buttoned up inside his jacket, and he had let Dickie hold it in his hands for several minutes before the teacher detected its presence and shut it up in a locker till school should be over. So Dickie knew what rabbits were like. And he was fond of the hutch for the sake of what had once lived there.
+When Edred saw how his father tried his best to find out the truth about Dickie’s birth, and how willing he was to give up what he had thought was his own, if it should prove to be *not* his, do you think he was not glad to know that he had done his duty, and rescued his cousin, and had not, by any meanness or any indecision, brought dishonor on the name of Arden? As for Elfrida, when she knew the whole story of that night of rescue, she admired her brother so much that it made him almost uncomfortable. However, she now looked up to him in all things and consulted him about everything, and, after all, this is very pleasant from your sister, especially when everyone has been rather in the habit of suggesting that she is better than you are, as well as cleverer.
 
-And when his aunt sold the poor remains of the hutch to a man with a barrow who was ready to buy anything, and who took also the pails and the shovels, giving threepence for the lot, Dickie was almost as unhappy as though the hutch had really held a furry friend. And he hated the man who took the hutch away, all the more because there were empty rabbit-skins hanging sadly from the back of the barrow.
+To Dickie Lord Arden said, “Of course, if anything *should* happen to show that I am really Lord Arden, you won’t desert us, Dickie. You shall go to school with Edred and be brought up like my very own son.”
 
 ===Chinese===
-迪基（Dickie）住在纽克罗斯（New Cross）。地址起码是纽克罗斯，可他真正住的那所房子，是一排恶心的小房子中的一座，盖在一面山坡上——想当年，青青的田野顺着山坡一路铺到河边，德普特福德（Deptford）商人们的老宅，端端正正立在宜人的花园和结满果子的果园里。那些好田野、好花园，如今统统盖了房子。就像某个坏心眼儿的巨人，拿一把蘸满赭黄颜料的大刷子，再拿另一把蘸满泥浆色的大刷子，把绿色一道道涂掉，涂成暗黄和脏褐；褐色是马路，黄色是房子。一英里又一英里，又一英里，满眼见不到一件绿东西，只有菜贩子铺子里的卷心菜，还有这儿那儿从脏窗台上垂下来的几绺可怜巴巴的过路黄。每所房子后头都有个小院子；人家管它叫「花园」，有些「花园」里确实见得着绿色——可只给房子的后窗看，从街上是瞧不见的。这些园子之所以绿，是因为绿色最能悦人眼、安人心；不论你把人们怎样关在黄色和泥浆色的栅栏中间，不论你叫他们做工做得多苦，也不论你付给他们的工钱多薄，那些人里头总找得出几个，肯再多干一会儿活，而且一个子儿工钱也不要，只为身边能有绿色的东西长着。
+为了确定究竟谁才是阿登勋爵，人们谈论了许多，也写了许多信。倘若埃德雷德和埃尔弗里达的父亲存心要在这件事上争一争，无疑够律师们忙上好几年，海一样的墨水要泼洒出去，雷鸣般的雄辩也要耗在这一桩公案上。可如今的这位阿登勋爵是个老实人，一心只盼迪基（Dickie）把他名分下的东西一样不少地拿回去，连律师们也不得不把活儿收了尾。
 
-可是迪基同他婶婶住的那所房子，后院里并没有什么绿东西生长。院里有石头有骨头，有碎砖，有叫油泥烂泥粘成一团的脏抹布，有磨秃了的笤帚头和断了柄的铁锹，有一只没底的木桶，还有一只兔笼的霉烂残余——从前有过兔子住在那儿。可那已经是很久很久以前的事，迪基从来没见过那些兔子。有一回，一个男孩把一只棕色兔子揣在夹克里、扣上扣子带到学校来，让迪基捧在手心里捧了好几分钟，才叫老师发觉，把兔子锁进柜子，直到放了学。所以迪基知道兔子长什么样。他疼爱那只兔笼，是为了那曾在笼里住过的东西。
+埃德雷德眼看父亲竭尽全力去查明迪基身世的真相，眼看父亲只要证实那原本以为自己所有的家业*并非*他的，便甘愿放手，你想，他难道不为自己尽了本分、救回了表哥、没有因任何卑劣或任何迟疑而玷辱阿登的姓氏而高兴吗？至于埃尔弗里达（Elfrida），等她知道了那个搭救之夜的整个经过，她对哥哥佩服得五体投地，倒叫哥哥几乎不好意思起来。不过打这以后，她事事都敬着他，样样都去请教他；说到底，妹妹这样待你，是很受用的——尤其是一向人人都习惯了暗示她比你更可爱、也更伶俐的时候。
 
-后来婶婶把兔笼那点可怜的残余，卖给了一个推小车收破烂的——那人来者不拒，什么都肯收，把木桶铁锹也一齐收走，统共给了三便士。迪基难过极了，仿佛笼里真住过一位毛茸茸的朋友。他恨那个把兔笼拉走的人，尤其因为小车后头，凄凄惨惨地挂着几张空兔皮。
+阿登勋爵对迪基说：「当然，万一有什么*果真*证明我才是真正的阿登勋爵，你可不能抛开我们，迪基。你跟埃德雷德一起去上学，就当我亲生的儿子一样教养成人。」
 
 ===Original===
-It is really with the going of that rabbit-hutch that this story begins. Because it was then that Dickie, having called his aunt a Beast, and hit at her with his little dirty fist, was well slapped and put out into the bereaved yard to “come to himself,” as his aunt said. He threw himself down on the ground and cried and wriggled with misery and pain, and wished﻿—ah, many things.
+And, like Lord Arden’s very own son, Dickie lived at the house in Arden Castle, and grew to love it more and more. He no longer wanted to get away from these present times to those old days when James the First was King. The times you are born in are always more homelike than any other times can be. When Dickie lived miserably at Deptford he always longed to go to those old times, as a man who is unhappy at home may wish to travel to other countries. But a man who is happy in his home does not want to leave it. And at Arden Dickie was happy. The training he had had in the old-world life enabled him to take his place and to be unembarrassed with the Ardens and their friends as he was with the Beales and theirs. “A little shy,” the Ardens’ friends told each other, “but what fine manners! And to think he was only a tramp! Lord Arden has certainly done wonders with him!”
 
-“Wot’s the bloomin’ row now?” the Man Next Door suddenly asked; “been hittin’ of you?”
+So Lord Arden got the credit of all that Dickie had learned from his tutors in James the First’s time.
 
-“They’ve took away the ’utch,” said Dickie.
+It is not in the nature of any child to brood continually on the past or the future. The child lives in the present. And Dickie lived at Arden and loved it, and enjoyed himself; and Lord Arden bought him a pony, so that his lame foot was hardly any drag at all. The other children had a donkey-cart, and the three made all sorts of interesting expeditions.
 
-“Well, there warn’t nothin’ in it.”
-
-“I diden want it took away,” wailed Dickie.
-
-“Leaves more room,” said the Man Next Door, leaning on his spade. It was Saturday afternoon and the next-door garden was one of the green ones. There were small grubby daffodils in it, and dirty-faced little primroses, and an arbor beside the water-butt, bare at this time of the year, but still a real arbor. And an elder-tree that in the hot weather had flat, white flowers on it big as tea-plates. And a lilac-tree with brown buds on it. Beautiful. “Say, matey, just you chuck it! Chuck it, I say! How in thunder can I get on with my digging with you ’owlin’ yer ’ead off?” inquired the Man Next Door. “You get up and peg along in an’ arst your aunt if she’d be agreeable for me to do up her garden a bit. I could do it odd times. You’d like that.”
+Once they went over to Talbot Court, and saw the secret place where Edward Talbot had hidden his confession about having stolen the Arden baby, three generations before. Also they saw the portrait of the Lady Talbot who had been a Miss Arden. In rose-colored brocade she was, with a green silk petticoat and her powdered hair dressed high over a great cushion, but her eyes and her mouth were the eyes of Dickie of Deptford.
 
 ===Chinese===
-说真的，这个故事，就是从那只兔笼的离去开始的。因为就在那时候，迪基骂了婶婶一声「畜生」，还挥起他那只脏兮兮的小拳头打她，于是挨了结结实实的耳光，被撵到那伤心的院子里去「醒一醒神儿」——这是婶婶的话。他扑通躺在地上，又哭又扭，满心的痛苦委屈，盼着——啊，盼着好多好多东西。
+于是，像阿登勋爵的亲生儿子一样，迪基住进了阿登城堡（Arden Castle）的宅子里，一天比一天爱它。他不再想逃离眼下的时代，回到詹姆斯一世做国王的那些旧年月里去。你生在其中的时代，总归比任何别的时代都更像家。当年迪基在德普特福德（Deptford）苦熬的时候，他一心向往那些旧时代，就像在家里过不快活的人向往去别国游历；可一个人若在家中过得快活，就舍不得离开它了。而在阿登，迪基过得快活。他在旧世界生活里受的那一番熏陶，使他能站稳自己的位置，同阿登家人及其朋友们相处自如，就像同比尔先生（Mr. Beale）一家及其朋友们相处一样。「有几分腼腆，」阿登家的朋友们彼此议论，「可这礼数多周正！想想吧，他原本不过是个小流浪汉！阿登勋爵在他身上真是创造了奇迹！」
 
-「又闹哪门子鬼呀？」隔壁的男人冷不丁问；「挨打啦？」
+迪基在詹姆斯一世时代从几位导师那里学到的一切，功劳就这样全记在了阿登勋爵的账上。
 
-「他们把兔笼拉走啦，」迪基说。
+没有哪个孩子的天性会没完没了地惦念过去或未来。孩子活在当下。迪基住在阿登，爱着它，乐在其中；阿登勋爵还给他买了一匹小马，那条瘸腿便几乎不再是什么拖累。另外两个孩子有一辆驴车，三个人便做出种种有趣的远行来。
 
-「哼，那笼里本来也什么都没有。」
-
-「我就不愿意叫它拉走，」迪基哭道。
-
-「空出来倒宽敞，」隔壁的男人拄着铁锹说。那是星期六下午，隔壁的园子恰好是绿的那种。园里立着几株灰头土脸的小水仙，几朵脏脸蛋儿的小报春花，雨水桶旁边有一座凉亭——眼下光秃秃的，可到底是一座真凉亭。还有一棵接骨木，热天里开一嘟噜一嘟噜扁扁的白花，大得像茶碟。还有一棵丁香，缀着棕色的芽苞。真美。「我说，伙计，你给我打住！打住，听见没有！你嚎成这样，我这地还怎么挖哇？」隔壁的男人问。「你起来，撒开腿进屋去，问问你婶婶，肯不肯让我把她那园子拾掇拾掇。我抽空儿就能弄。你乐意吧。」
+有一回他们过河去了塔尔博特府（Talbot Court），见到了那处密藏的地方——三代之前，爱德华·塔尔博特（Edward Talbot）曾把自己偷走阿登家婴儿的供状藏在里面。他们也见到了塔尔博特夫人的画像，她未出嫁时原是位阿登家的小姐。画上她穿一件玫瑰红的织锦袍，配着绿绸衬裙，扑了粉的头发架在大大的垫托上高高挽起；可她的眼睛、她的嘴，分明就是德普特福德的迪基的眼睛。
 
 ===Original===
-“Not ’arf!” said Dickie, getting up.
+Lady Talbot was very charming to the children, played hide-and-seek with them, and gave them a delightful and varied tea in the yew arbor.
 
-“Come to yourself, eh?” sneered the aunt. “You mind, and let it be the last time you come your games with me, my beauty. You and your tantrums!”
+“I’m glad you wouldn’t let me adopt you, Richard,” she said, when Elfrida and Edred had been sent to her garden to get a basket of peaches to take home with them, “because just when I had become entirely attached to you, you would have found out your real relations, and where would your poor foster-mother have been then?”
 
-Dickie said what it was necessary to say, and got back to the “garden.”
+“If I could have stayed with you I would,” said Dickie seriously. “I did like you most awfully, even then. You are very like the Lady Arden whose husband was shut up in the Tower for the Gunpowder Plot.”
 
-“She says she ain’t got no time to waste, an’ if you ’ave she don’t care what you does with it.”
+“So they tell me,” said Lady Talbot, “but how do you know it?”
+
+“I don’t know,” said Dickie confused, “but you *are* like her.”
+
+“You must have seen a portrait of her. There’s one in the National Portrait Gallery. She was a Delamere, and my name was Delamere, too, before I was married. She was one of the same family, you see, dear.”
 
 ===Chinese===
-「那还用说！」迪基说着爬起来。
+塔尔博特夫人（Lady Talbot）待孩子们极和气，跟他们捉迷藏，还在紫杉凉亭里请他们吃了一顿又丰盛又可口、花样百出的茶点。
 
-「醒过神儿来了，呃？」婶婶讥笑道。「你给我记着，往后再敢跟我耍这套把戏，就是末一回，我的小美人儿。瞧你那撒泼劲儿！」
+「理查德（Richard），你不肯让我收养你，我倒觉得庆幸，」她说——这话是在埃尔弗里达和埃德雷德被打发去她园里摘一篮桃子带回家之后——「因为等我对你舍不得放手了，你却会找见你真正的亲人，那时候你可怜的养母可往哪儿搁呢？」
 
-迪基把该说的话说了，回到那「花园」里。
+「当初要是能留下来，我是愿意的，」迪基认真地说。「就连那时候，我也着实喜欢你顶厉害的。你很像那位阿登夫人——她的丈夫就是为火药阴谋给关进伦敦塔的。」
 
-「她说她没工夫瞎耽误；她要是你有那工夫，你拿它干什么她也不管。」
+「人家都这么说，」塔尔博特夫人说，「可你是怎么知道的呢？」
+
+「我不知道，」迪基慌里慌张地说，「可你就是*像*她。」
+
+「你准是见过她的画像。国家肖像馆（National Portrait Gallery）里就挂着一幅。她娘家姓德拉梅尔（Delamere），我出嫁前也姓德拉梅尔。你瞧，亲爱的，她跟我原是一族的。」
 
 ===Original===
-“There’s a dirty mug you’ve got on you,” said the Man Next Door, leaning over to give Dickie’s face a rub with a handkerchief hardly cleaner. “Now I’ll come over and make a start.” He threw his leg over the fence. “You just peg about an’ be busy pickin’ up all them fancy articles, and nex’ time your aunt goes to Buckingham Palace for the day we’ll have a bonfire.”
+Dickie put his arms round her waist as she sat beside him, and laid his head on her shoulder.
 
-“Fifth o’ November?” said Dickie, sitting down and beginning to draw to himself the rubbish that covered the ground.
+“I wish you’d really been my mother,” he said, and his thoughts were back in the other days with the mother who wore a ruff and hoop. Lady Talbot hugged him tenderly.
 
-“Fifth of anything you like, so long as *she* ain’t about,” said he, driving in the spade. “ ’Ard as any old doorstep it is. Never mind, we’ll turn it over, and we’ll get some little seedses and some little plantses and we shan’t know ourselves.”
+“My dear little Dickie,” she said, “you don’t wish it as much as I do.”
 
-“I got a ’apenny,” said Dickie.
+“There are all sorts of things a chap can’t be sure of—things you mustn’t tell anyone. Secrets, you know—honorable secrets. But if it was your own mother it would be different. But if you haven’t got a mother you have to decide everything for yourself.”
 
-“Well, I’ll put one to it, and you leg ’long and buy seedses. That’s wot you do.”
+“Won’t you let me help you?” she asked.
 
 ===Chinese===
-「瞧你那脏脸，活像个小泥碗，」隔壁的男人说着探过身来，拿一块手帕——那手帕也不见得干净多少——给迪基抹了把脸。「这就过来，先开个头。」他一抬腿跨过栅栏。「你就在这儿转悠，忙着把那些好宝贝拾掇到一块儿；下回你婶婶上白金汉宫玩一天去，咱们就生一堆大火。」
+迪基伸出两条胳膊，搂住坐在身旁的她，把头靠上她的肩。
 
-「十一月五号？」迪基说着坐下来，开始把满地的破烂往自己跟前扒拉。
+「我真希望你原本就是我妈妈，」他说；他的心思已经回到了往日的那些时光，回到那位戴皱领、撑裙环的母亲身边。塔尔博特夫人温柔地搂紧了他。
 
-「随便几号都行，只要*她*不在跟前，」那人说着一锹下去。「硬得跟哪家旧门口的石阶一样。不要紧，咱们把它翻个身，弄点儿小种子、小秧苗来种上，咱们就认不出这地方了。」
+「我亲爱的小迪基，」她说，「你盼得还没有我厉害呢。」
 
-「我有一个半便士，」迪基说。
+「有些事情，人是没法子拿准的——那种事你谁也不能告诉。秘密，你懂的——体面的秘密。可要是换了自己的亲妈，那就两样了。可要是一个人没有妈，他就什么都得自己拿主意。」
 
-「好，我再添一个，你撒腿去买种子去。就这么办。」
+「你不肯让我帮你一把吗？」她问。
 
 ===Original===
-Dickie went. He went slowly, because he was lame. And he was lame because his “aunt” had dropped him when he was a baby. She was not a nice woman, and I am glad to say that she goes out of this story almost at once. But she did keep Dickie when his father died, and she might have sent him to the workhouse. For she was not really his aunt, but just the woman of the house where his father had lodged. It was good of her to keep Dickie, even if she wasn’t very kind to him. And as that is all the good I can find to say about her, I will say no more. With his little crutch, made out of a worn-out broom cut down to his little height, he could manage quite well in spite of his lameness.
+Dickie, his head on her shoulder, was for one wild moment tempted to tell her everything—the whole story, from beginning to end. But he knew that she could not understand it—or even believe it. No grown-up person could. A chap’s own mother might have, perhaps—but perhaps not, too.
 
-He found the corn-chandler’s﻿—a really charming shop that smelled like stables and had deep dusty bins where he would have liked to play. Above the bins were delightful little square-fronted drawers, labelled Rape, Hemp, Canary, Millet, Mustard, and so on; and above the drawers pictures of the kind of animals that were fed on the kind of things that the shop sold. Fat, oblong cows that had eaten Burley’s Cattle Food, stout pillows of wool that Ovis’s Sheep Spice had fed, and, brightest and best of all, an incredibly smooth-plumaged parrot, rainbow-colored, cocking a black eye bright with the intoxicating qualities of Perrokett’s Artistic Bird Seed.
+“I can’t tell you,” he said at last, “only I don’t think I want to be Lord Arden. At least, I do, frightfully. It’s so splendid, all the things the Ardens did—in history, you know. But I don’t want to turn people out—and you know Edred came and saved me from those people. It feels hateful when I think perhaps they’ll have to turn out just because I happened to turn up. Sometimes I feel as if I simply couldn’t bear it.”
 
-“Gimme,” said Dickie, leaning against the counter and pointing a grimy thumb at the wonder﻿—“gimme a penn’orth o’ that there!”
-
-“Got the penny?” the shopman asked carefully.
-
-Dickie displayed it, parted with it, and came home nursing a paper bag full of rustling promises.
+“You dear child!” she said; “of course you feel that. But don’t let your mind dwell on it. Don’t think about it. You’re only a little boy. Be happy and jolly, and don’t worry about grown-up things. Leave grown-up things to the grownups.”
 
 ===Chinese===
-迪基去了。他走得慢，因为他瘸。他之所以瘸，是因为他还是个婴儿的时候，「婶婶」把他摔了。她不是个好人；我很高兴地说，她差不多马上就要从这个故事里退场了。可是迪基的爸爸死后，到底是她收留了迪基，要不然她本可以把他送进济贫院。因为她其实并不是他的婶婶，不过是他爸爸寄住那所房子里的女人。她肯收留迪基，这是她的好处，哪怕她待他并不怎么好。既然我能替她找出好处来的就只有这一条，我就再多说的没有了。拄着他那根小拐杖——一根磨秃了的旧笤帚柄，锯短到跟他小小的个头一般高——他虽然瘸，倒也对付得相当利索。
+迪基头靠着她的肩，有那么狂野的一瞬间，险些把一切都对她和盘托出——从头到尾的整个故事。可他知道，她不会懂，甚至不会信。哪个大人都不会信。自家亲妈兴许能信——可兴许也不能。
 
-他找到了那家谷物饲料铺——真是家招人喜欢的铺子，一股马厩味儿，深深的木柜子里积着灰，他真想钻进去玩耍。柜子上头是一排惹人喜爱的小抽屉，方方的脸儿，标着：油菜籽、大麻籽、金丝雀草籽、黍子、芥子，等等；抽屉再上头，画着些牲口，正是吃这铺子里所卖的东西长大的那种牲口：肥墩墩、长条条的牛，那是吃了「伯利牌牛饲料」的；一团团厚墩墩、枕头似的羊毛，那是「奥维斯牌绵羊香料」喂出来的；而最鲜亮、最好的一张，是一只羽毛光滑得叫人不肯相信的鹦鹉，虹彩流溢，歪着一只亮闪闪的黑眼睛——那眼神的得意劲儿，分明是叫「佩罗凯特牌艺术鸟食」（Perrokett’s Artistic Bird Seed）的美妙功效灌醉的。
+「我不能说给你听，」他末了说，「只是我想，我不想当阿登勋爵。至少，怕是又想得不得了。那多光彩呀，阿登家干下的那些大事——史书上都有，你是知道的。可我不愿意把人家赶出去——你知道，是埃德雷德跑来，把我从那些人手里救出来的。一想到兴许就因为我撞上门来，他们反倒得搬走，我心里就堵得慌。有时候我觉得，这我实在受不了。」
 
-「给我来，」迪基倚着柜台，一只脏拇指直直指向那宝贝——「给我来一便士的那个！」
-
-「带着一便士呢？」店伙计小心地问。
-
-迪基把便士亮出来，交出去，回到家时怀里搂着一个纸袋，满袋窸窸窣窣的指望。
+「你真是好孩子！」她说；「你自然会有这种感觉。可别让心思老拴在这上头。别去想它。你不过是个小孩子。快快活活的，别为大人的事操心。大人的事留给大人去操心吧。」
 
 ===Original===
-“Why,” said the Man Next Door, “that ain’t seeds. It’s parrot food, that is.”
+“You see,” Dickie told her, “somehow I’ve always had to worry about grown-up things. What with Beale, and one thing and another.”
 
-“It said the Ar-something Bird Seed,” said Dickie, downcast; “I thought it ’ud come into flowers like birds-same colors as wot the poll parrot was, dontcherknow?”
+“That was the man you ran away from me to go to?”
 
-“And so it will like as not,” said the Man Next Door comfortably. “I’ll set it along this end soon’s I’ve got it turned over. I lay it’ll come up something pretty.”
+“Yes,” said Dickie gravely; “you see, I was responsible for Beale.”
 
-So the seed was sown. And the Man Next Door promised two more pennies later for *real* seed. Also he transplanted two of the primroses whose faces wanted washing.
+“And now? Don’t you feel responsible any more?”
 
-It was a grand day for Dickie. He told the whole story of it that night when he went to bed to his only confidant, from whom he hid nothing. The confidant made no reply, but Dickie was sure this was not because the confidant didn’t care about the story. The confidant was a blackened stick about five inches long, with little blackened bells to it like the bells on dogs’ collars. Also a rather crooked bit of something whitish and very hard, good to suck, or to stroke with your fingers, or to dig holes in the soap with. Dickie had no idea what it was. His father had given it to him in the hospital where Dickie was taken to say goodbye to him. Goodbye had to be said because of father having fallen off the scaffolding where he was at work and not getting better. “You stick to that,” father had said, looking dreadfully clean in the strange bed among all those other clean beds; “it’s yourn, your very own. My dad give it to me, and it belonged to his dad. Don’t you let anyone take it away. Some old lady told the old man it ’ud bring us luck. So long, old chap.”
+“No,” said Dickie, in businesslike tones; “you see, I’ve settled Beale in life. You can’t be responsible for married people. They’re responsible for each other. So now I’ve got only my own affairs to think of. And the Ardens. I don’t know what to do.”
 
 ===Chinese===
-「咦，」隔壁的男人说，「这可不是种子。这是鹦鹉食，这是。」
+「你瞧，」迪基对她说，「不知怎么，我总不得不为大人的事操心。一会儿是比尔，一会儿又这样那样。」
 
-「上头写的是『阿——什么——鸟食』来着，」迪基耷拉着脑袋说；「我当它开起花来，准跟鸟儿似的——跟那只大鹦鹉一个颜色，您知道不？」
+「就是那个你从我身边逃出去投奔的人？」
 
-「八成还真是这样，」隔壁的男人舒舒服服地说。「等我把这头翻好了，我马上把它种在这头儿。我保它长出个好看的东西来。」
+「是，」迪基郑重地说；「你瞧，我得对比尔负责任。」
 
-种子就这样下了地。隔壁的男人还许下，往后买*正经*种子，再添两个便士。他还移栽了两棵报春花——那两张小脸，正该洗一洗了。
+「那么现在呢？你就不再负这个责任了？」
 
-对迪基来说，这是了不起的一天。当天夜里上床，他把这一整天的故事，从头到尾讲给他唯一的知己听，什么事也不瞒着这位知己。知己没有答话，可迪基深信，这并不是因为知己不爱听这故事。这位知己是一根熏黑的小棍儿，约莫五英寸长，上头拴着些熏黑的小铃铛，跟狗项圈上的铃铛一个样。另外还有一段弯弯扭扭的白东西，又白又硬，可以含在嘴里吮，可以用手指头摩挲，还可以拿它在肥皂上钻窟窿。迪基全然不知道它是什么。那是他爸爸给他的，在迪基被带去同爸爸告别的那家医院里。告别是非说不可的了，因为爸爸从干活的脚手架上摔下来，再也不见好。「你把它攥住喽，」爸爸说，躺在那张陌生的床上，周围是别的那些干净的床，他显得干净得吓人；「它是你的，实实在在是你自个儿的。我爸爸给我，又是他爸爸传给他的。谁也别想从你手里拿走。有位老太太跟老头子说过，它能给咱们带来好运。再会吧，老伙计。」
-
-===Original===
-Dickie remembered every word of that speech, and he kept the treasure. There had been another thing with it, tied on with string. But Aunt Maud had found that, and taken it away “to take care of,” and he had never seen it again. It was brassy, with a white stone and some sort of pattern on it. He had the treasure, and he had not the least idea what it was, with its bells that jangled such pretty music, and its white spike so hard and smooth. He did not know﻿—but I know. It was a rattle-a baby’s old-fashioned rattle﻿—or, if you would rather call it that, a “coral and bells.”
-
-“And we shall ’ave the fairest flowers of hill and dale,” said Dickie, whispering comfortably in his dirty sheets, “and greensward. Oh! Tinkler dear, ’twill indeed be a fair scene. The gayest colors of the rainbow amid the Ague Able green of fresh leaves. I do love the Man Next Door. He has indeed a ’art of gold.”
-
-That was how Dickie talked to his friend Tinkler. You know how he talked to his aunt and the Man Next Door. I wonder whether you know that most children can speak at least two languages, even if they have never had a foreign nurse or been to foreign climes﻿—or whether you think that you are the only child who can do this.
-
-Believe me, you are not. Parents and guardians would be surprised to learn that dear little Charlie has a language quite different from the one he uses to them﻿—a language in which he talks to the cook and the housemaid. And yet another language﻿—spoken with the real accent too﻿—in which he converses with the boot-boy and the grooms.
-
-Dickie, however, had learned his second language from books. The teacher at his school had given him six﻿—*Children of the New Forest*, *Quentin Durward*, *Hereward the Wake*, and three others﻿—all paper-backed. They made a new world for Dickie. And since the people in books talked in this nice, if odd, way, he saw no reason why he should not﻿—to a friend whom he could trust.
-
-===Chinese===
-那段话，迪基一个字一个字全记得，宝贝他也一直留着。原本还有一样东西，用细绳跟它拴在一起。可莫德婶婶发现了，拿走「替他保管」去了，从此再没见过。那东西是黄铜色的，镶一块白石头，上头有些花纹。他留着这件宝贝，却压根儿不知道它是什么，只知道它的小铃铛摇起来是那样好听的音乐，那根白色的小尖锥又硬又滑。他不知道——可我知道。那是一只摇铃（rattle）——旧式的婴儿摇铃——或者说，你爱怎么叫就怎么叫，一副「珊瑚铃铛」。
-
-「咱们还要有山间谷地顶美的花儿呢，」迪基躺在脏床单里，舒舒服服地悄声说，「还有绿茵茵的草地。哦！亲爱的叮铃（Tinkler），那真要成一片美景了。彩虹顶鲜亮的颜色，开在嫩叶那种『阿格留布尔』——也就是宜人——的绿色里。我真喜欢隔壁的男人。他真真有一颗金子心。」
-
-迪基就是这样跟他的朋友叮铃说话的。他对婶婶和隔壁的男人怎么说话，你是知道的。可是大多数孩子至少会讲两种语言——哪怕他们从来没请过外国保姆，也没出过洋远门——这一点，你不知道吧？还是说，你以为天底下只有你一个孩子会这个？
-
-相信我，你不是。要是爸爸妈妈们、监护人老爷们知道，他们亲爱的小查理还另有一套语言，跟对他们讲的那套大不相同——那是用来对厨娘和女佣说话的——准会大吃一惊。可他还有第三套语言，也是一口地道腔调，专门用来跟擦靴子的小厮和马夫们交谈。
-
-不过，迪基的第二种语言是从书上学来的。学校里的老师送过他六本——*《新森林的孩子们》*、*《昆丁·达沃德》*、*《觉醒者赫里沃德》*，还有三本——全是纸皮封面的。它们给迪基开辟了一个新世界。既然书里的人物都这么说话——好听得紧，虽然怪里怪气——他觉得，他对一位信得过的朋友，也不妨这么说话。
+「不管了，」迪基办事人的口气说；「你瞧，比尔的生活我已安顿好了。结了婚的人，你是负不了责任的。他们彼此负责。所以如今我剩下的，只有自己的事要想了。还有阿登家的事。我不知道该怎么办。」
 
 ===Original===
-I hope you’re not getting bored with all this.
+“Do? why, there’s nothing *to* do except to enjoy yourself and learn your lessons and be happy,” she told him. “Don’t worry your little head. Just enjoy yourself, and forget that you ever had any responsibilities.”
 
-You see, I must tell you a little about the kind of boy Dickie was and the kind of way he lived, or you won’t understand his adventures. And he had adventures﻿—no end of adventures﻿—as you will see presently.
-
-Dickie woke, gay as the spring sun that was trying to look in at him through his grimy windows.
-
-“Perhaps he’ll do some more to the garden today!” he said, and got up very quickly.
-
-He got up in the dirty, comfortless room and dressed himself. But in the evening he was undressed by kind, clean hands, and washed in a big bath half-full of hot, silvery water, with soap that smelled like the timber-yard at the end of the street. Because, going along to school, with his silly little head full of Artistic Bird Seeds and flowers rainbow-colored, he had let his crutch slip on a banana-skin and had tumbled down, and a butcher’s cart had gone over his poor lame foot. So they took the hurt foot to the hospital, and of course he had to go with it, and the hospital was much more like the heaven he read of in his books than anything he had ever come across before.
-
-===Chinese===
-我希望你们没让这些絮叨讲烦了。
-
-要知道，我必须先讲一讲迪基是个什么样的孩子、过的是什么样的日子，不然你们就不明白他后来那些奇遇。而奇遇他是有的——数也数不清的奇遇——你们马上就会看到。
-
-迪基醒来，快活得像春天的太阳——那太阳正努力从他的脏窗户里朝里张望呢。
-
-「说不定他今天还要弄园子呢！」他说着，一骨碌起了床。
-
-他是在那间又脏又不舒服的屋子里起床、自己穿的衣服。可是到晚上，替他脱衣服的是一双和和气气、干干净净的手，把他放进半桶热腾腾、亮银银的水里洗澡，用的肥皂有街尾木材场的那种气味。因为那天早晨上学去，他那颗傻乎乎的小脑袋里装满了艺术鸟食和虹彩的花朵，拐杖在一块香蕉皮上一滑，摔了个跟头，一辆肉铺的马车，正好从他那只可怜的瘸脚上碾了过去。于是人们把那只伤脚送进医院——他自然得跟着去——而那家医院，比他从前见过的任何东西，都更像他书里读到的那种天堂。
-
-===Original===
-He noticed that the nurses and the doctors spoke in the kind of words that he had found in his books, and in a voice that he had not found anywhere; so when on the second day a round-faced, smiling lady in a white cap said, “Well, Tommy, and how are we today?” he replied﻿—
-
-“My name is far from being Tommy, and I am in Lux Ury and Af Fluence, I thank you, gracious lady.”
-
-At which the lady laughed and pinched his cheek.
-
-When she grew to know him better, and found out where he had learned to talk like that, she produced more books. And from them he learned more new words. They were very nice to him at the hospital, but when they sent him home they put his lame foot into a thick boot with a horrid, clumpy sole and iron things that went up his leg.
-
-===Chinese===
-他留意到，护士们和医生们说话用的字眼儿，正是他在书里找到的那一种，而且用的是一种他从来没在别处听过的嗓音。所以到第二天，一位戴白帽子的圆脸太太笑眯眯地问：「喂，汤米，今天咱们怎么样啊？」他回答说——
-
-「我的名字远非汤米。我此刻正身在『奢·华』与『富·足』之中，谢谢您，尊贵的夫人。」
-
-太太听了哈哈大笑，拧了拧他的脸蛋。
-
-后来她跟他熟了，探明了他是打哪儿学来这样说话的，就又拿出更多的书来。他从这些书里又学到许多新字眼。在医院里，人人待他都极好；可是出院的时候，他们给他那只瘸脚套上了一只厚靴子，底子又笨又沉，还带着铁条，一直箍到腿上。
-
-===Original===
-His aunt and her friends said, “How kind!” but Dickie hated it. The boys at school made game of it﻿—they had got used to the crutch﻿—and that was worse than being called “Old Dot-and-go-one,” which was what Dickie had got used to﻿—so used that it seemed almost like a pet name.
-
-And on that first night of his return he found that he had been robbed. They had taken his Tinkler from the safe corner in his bed where the ticking was broken, and there was a soft flock nest for a boy’s best friend.
-
-He knew better than to ask what had become of it. Instead he searched and searched the house in all its five rooms. But he never found Tinkler.
-
-===Chinese===
-婶婶和她的朋友们都说：「多好的东西！」可迪基恨透了它。学校的男孩子们拿它取笑——拐杖他们原是习惯了——这比叫他「一颠一颠老头儿」还要难受；那绰号迪基本已听惯，惯得几乎像个爱称。
-
-而回家后的头一夜，他就发现自己遭了贼。他们从床铺里那个安全的角落——褥子破了个口子、絮窝软乎乎的地方，一个男孩子搁他顶好的朋友的地方——把他的叮铃偷走了。
-
-他懂得不该去问它落到哪儿了。他把全屋五间房搜了一遍又一遍。可是叮铃再没找回来。
-
-===Original===
-Instead he found next day, when his aunt had gone out shopping, a little square of cardboard at the back of the dresser drawer, among the dirty dusters and clothes pegs and string and corks and novelettes.
-
-It was a pawn-ticket﻿—“Rattle. One shilling.”
-
-Dickie knew all about pawn-tickets. You, of course, don’t. Well, ask some grown-up person to explain; I haven’t time. I want to get on with the story.
-
-Until he had found that ticket he had not been able to think of anything else. He had not even cared to think about his garden and wonder whether the Artistic Bird Seeds had come up parrot-colored. He had been a very long time in the hospital, and it was August now. And the nurses had assured him that the seeds must be up long ago﻿—he would find everything flowering, you see if he didn’t.
-
-===Chinese===
-倒是第二天，趁婶婶出门买东西，他在碗柜抽屉后头，脏掸子、衣夹、绳头、软木塞和小言情小说中间，找到一小方纸板。
-
-那是一张当票——「摇铃。一先令。」
-
-当票是怎么一回事，迪基全懂。你呢，当然不懂。那么，请哪位大人解释给你听吧；我没工夫，故事还得往下讲呢。
-
-在找到那张票以前，他什么心思都没有，别的什么都想不进去。他连自己的园子都顾不上想，顾不上琢磨艺术鸟食开没开出鹦鹉颜色的花来。他在医院里住了很久很久，如今已是八月。护士们早向他担保过：种子老早该出土了——回去一看，保管满园都在开花，不信你就瞧着。
-
-===Original===
-And now he went out to look. There was a tangle of green growth at the end of the garden, and the next garden was full of weeds. For the Man Next Door had gone off to look for work down Ashford way, where the hop-gardens are, and the house was to let.
-
-A few poor little pink and yellow flowers showed stunted among the green where he had sowed the Artistic Bird Seed. And, towering high above everything else-oh, three times as high as Dickie himself﻿—there was a flower﻿—a great flower like a sunflower, only white.
-
-“Why,” said Dickie, “it’s as big as a dinner-plate.”
-
-It was.
-
-===Chinese===
-如今他出去看了。园子头上乱蓬蓬长了一片绿；隔壁的园子已长满野草。因为隔壁的男人上阿什福德（Ashford）那边找活儿去了——那地方长啤酒花——房子也招了租。
-
-在他下种的地方，绿丛中间，可怜巴巴地探出几株又矮又蔫的粉红黄花。而在所有东西上头高高地耸着——哦，足有迪基本人三个高——有一朵花——一朵大花，像向日葵，只是白的。
-
-「咦，」迪基说，「跟一只菜盘子一样大。」
-
-的确是。
-
-===Original===
-It stood up, beautiful and stately, and turned its cream-white face towards the sun.
-
-“The stalk’s like a little tree,” said Dickie; and so it was.
-
-It had great drooping leaves, and a dozen smaller white flowers stood out below it on long stalks, thinner than that needed to support the moonflower itself.
-
-“It *is* a moonflower, of course,” he said, “if the other kind’s sunflowers. I love it! I love it! I love it!”
-
-===Chinese===
-它亭亭地立着，又美又庄严，把乳白的脸盘转向太阳。
-
-「这梗子活像一棵小树，」迪基说；果然像。
-
-它垂着大大的叶子，底下沿着长梗又挺出十几朵小白花，那梗比擎着月光花（moonflower）本朵的那根还要细。
-
-「它*就是*一朵月光花，准没错，」他说，「既然向日葵那一类叫葵。我爱它！我爱它！我爱它！」
-
-===Original===
-He did not allow himself much time for loving it, however; for he had business in hand. He had, somehow or other, to get a shilling. Because without a shilling he could not exchange that square of cardboard with “Rattle” on it for his one friend, Tinkler. And with the shilling he could. (This is part of the dismal magic of pawn-tickets which some grownup will kindly explain to you.)
-
-“I can’t get money by the sweat of my brow,” said Dickie to himself; “nobody would let me run their errands when they could get a boy with both legs to do them. Not likely. I wish I’d got something I could sell.”
-
-He looked round the yard﻿—dirtier and nastier than ever now in the parts that the Man Next Door had not had time to dig. There was certainly nothing there that anyone would want to buy, especially now the rabbit-hutch was gone. Except﻿… why, of course﻿—the moonflowers!
-
-He got the old worn-down knife out of the bowl on the back kitchen sink, where it nestled among potato peelings like a flower among foliage, and carefully cut half a dozen of the smaller flowers. Then he limped up to New Cross Station, and stood outside, leaning on his crutch, and holding out the flowers to the people who came crowding out of the station after the arrival of each train-thick, black crowds of tired people, in too great a hurry to get home to their teas to care much about him or his flowers. Everybody glanced at them, for they were wonderful flowers, as white as water-lilies, only flat﻿—the real sunflower shape﻿—and their centres were of the purest yellow gold color.
-
-===Chinese===
-可是他没舍得在「爱它」上头多花工夫；因为他手头有正事。他总得想办法弄到一先令。因为不有一先令，他就不能拿那方写着「摇铃」二字的纸板，换回他唯一的朋友叮铃；有了先令，就能换回来。（这便是当票那套愁人的魔法的一部分，回头哪位大人自会好心讲给你听。）
-
-「靠汗珠子挣饭吃，我是挣不来的，」迪基自言自语；「人家雇得着两条腿囫囵的男孩跑腿，就决不肯叫我。没门儿。我巴不得有样什么能卖的东西。」
-
-他环顾院子——隔壁的男人来不及挖的那些地方，如今比先前更脏更糟。那儿确实没有一样人肯买的东西，尤其如今兔笼也没了。除非——咦，对呀——月光花！
-
-他从后厨房水槽的盆里——那把刀窝在土豆皮中间，像一朵花窝在叶子里——摸出那把磨秃了的旧刀，小心地剪下五六朵小的。然后他一瘸一拐走到纽克罗斯车站，拄着拐杖站在外头，把花举给每趟车到站后从站里涌出来的人看——一群群又稠又黑的疲惫的人，急着赶回家吃茶点，顾不上多看他，也顾不上多看他的花。人人都要瞟一眼，因为那实在是奇花，白得像睡莲，只是平的——正经的向日葵形状——花心是最纯的金黄色。
-
-===Original===
-“Pretty, ain’t they?” one black-coated person would say to another. And the other would reply﻿—
-
-“No. Yes. I dunno! Hurry up, can’t you?”
-
-It was no good. Dickie was tired, and the flowers were beginning to droop. He turned to go home, when a sudden thought brought the blood to his face. He turned again quickly and went straight to the pawnbroker’s. You may be quite sure he had learned the address on the card by heart.
-
-He went boldly into the shop, which had three handsome gold balls hanging out above its door, and in its window all sorts of pretty things-rings, and chains, and brooches, and watches, and china, and silk handkerchiefs, and concertinas.
-
-===Chinese===
-「真俊，是不是？」一个黑衣人常对另一个这样说。另一个就回答——
-
-「不。是。我说不上！你就不能快着点儿？」
-
-没有用。迪基累了，花也开始蔫了。他转身要回家，忽然一个念头，叫他血一下子涌上脸。他霍地又转回身，直奔当铺而去。你可以十拿九稳，那张卡片上的地址，他早背得滚瓜烂熟。
-
-他大着胆子走进铺子。铺子门楣上头挑着三颗体面的金球，橱窗里摆着各式各样的漂亮东西——戒指、链子、胸针、表、瓷器、绸手帕，还有六角手风琴。
-
-===Original===
-“Well, young man,” said the stout gentleman behind the counter, “what can we do for you?”
-
-“I want to pawn my moonflowers,” said Dickie.
-
-The stout gentleman roared with laughter, and slapped a stout leg with a stout hand.
-
-“Well, that’s a good ’un!” he said, “as good a one as ever I heard. Why, you little duffer, they’d be dead long before you came back to redeem them, that’s certain.”
-
-===Chinese===
-「喂，小伙子，」柜台后头一位胖先生说，「我们能为你效点什么劳？」
-
-「我要当了这些月光花，」迪基说。
-
-胖先生放声大笑，一只有力的手直拍一条粗腿。
-
-「哈哈，这才叫妙事！」他说，「我活这么大听过的头一份儿妙事。嘿，你这个小傻瓜，等你回来赎它们，它们早死透啦，这是准的。」
-
-===Original===
-“You’d have them while they were alive, you know,” said Dickie gently.
-
-“What are they? Don’t seem up to much. Though I don’t know that I ever saw a flower just like them, come to think of it,” said the pawnbroker, who lived in a neat villa at Brockley and went in for gardening in a gentlemanly, you-needn’t-suppose-I-can’t-afford-a-real-gardener-if-I-like sort of way.
-
-“They’re moonflowers,” said Dickie, “and I want to pawn them and then get something else out with the money.”
-
-“Got the ticket?” said the gentleman, cleverly seeing that he meant “get out of pawn.”
-
-===Chinese===
-「可它们活着的时候，是归您的呀，您知道，」迪基轻轻地说。
-
-「这是什么花？瞧着不怎么样。不过说真的，细想起来，这样的花我还真没见过，」当铺老板说。他住在布罗克利（Brockley）一幢齐整的小洋房里，弄弄园艺，是那种绅士派头的弄法——你可别以为他要有兴致，还请不起一个正经园丁。
-
-「这是月光花，」迪基说，「我要把它们当了，再拿钱赎点别的出来。」
-
-「带着票呢？」先生说，他机灵，听懂了「赎出来」的意思。
-
-===Original===
-“Yes,” said Dickie; “and it’s my own Tinkler that my daddy gave me before he died, and my aunt Missa propagated it when I was in hospital.”
-
-The man looked carefully at the card.
-
-“All right,” he said at last; “hand over the flowers. They are not so bad,” he added, more willing to prize them now that they were his (things do look different when they are your own, don’t they?). “Here, Humphreys, put these in a jug of water till I go home. And get this out.”
-
-A pale young man in spectacles appeared from a sort of dark cave at the back of the shop, took flowers and ticket, and was swallowed up again in the darkness of the cave.
-
-===Chinese===
-「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶米莎给『侵吞』了。」
-
-那人把卡片仔细看了看。
-
-「行，」他终于说；「把花给我吧。还不赖，」他添了一句——如今花归了他，他倒乐意抬举它们了（东西一成了自己的，看着就两样，是不是？）。「喂，汉弗莱斯（Humphreys），把这些花插在一罐水里，搁到我回家。把这个赎出来。」
-
-一个戴眼镜的苍白年轻伙计，从铺子后头一个黑洞洞的窖窟里应声出来，接过花和当票，又一头没进那窖窟的黑暗里。
-
-===Original===
-“Oh, thank you!” said Dickie fervently. “I shall live but to repay your bounteous gen’rosity.”
-
-“None of your cheek,” said the pawnbroker, reddening, and there was an awkward pause.
-
-“It’s not cheek; I meant it,” said Dickie at last, speaking very earnestly. “You’ll see, some of these days. I read an interesting Nar Rataive about a Lion the King of Beasts and a Mouse, that small and Ty Morous animal, which if you have not heard it I will now Pur seed to relite.”
-
-“You’re a rum little kid, I don’t think,” said the man. “Where do you learn such talk?”
-
-===Chinese===
-「哦，谢谢您！」迪基满心热诚地说。「我这条命，往后就用来报答您的慷慨大恩。」
-
-「少跟我耍贫嘴，」当铺老板说，脸红了；跟着是一阵尴尬的冷场。
-
-「这不是耍贫嘴；我是真心话，」迪基终于说，说得极其恳切。「往后您就瞧着吧。我读过一篇有趣的『叙·述』，讲一头狮子——百兽之王——和一只耗子，那只小小的、『怯·懦』的动物；您要是还没听过，我这就『进·行』把它讲述一番。」
-
-「你这个小家伙可真够怪的，我看是不假。」那人说。「这种话你打哪儿学来的？」
-
-===Original===
-“It’s the wye they talk in books,” said Dickie, suddenly returning to the language of his aunt. “You bein’ a toff I thought you’d unnerstand. My mistike. No ’fense.”
-
-“Mean to say you can talk like a book when you like, and cut it off short like that?”
-
-“I can Con-vers like Lords and Lydies,” said Dickie, in the accents of the gutter, “and your noble benefacteriness made me seek to express my feelinks with the best words at me Command.”
-
-“Fond of books?”
-
-“I believe you,” said Dickie, and there were no more awkward pauses.
-
-===Chinese===
-「书里的人就这么说话呗，」迪基说，忽然又换回了跟他婶婶说话的那种腔调。「您是位上等人，我当您听得懂。我认错人了。没恶意。」
-
-「照你喜欢就能说书腔，说变又能一下掐断，是这意思吧？」
-
-「我能跟老爷太太们一个模样地『会·谈』，」迪基拖着贫民窟的腔调说，「您高贵的恩情，叫我恨不得拿我手头顶好的字眼儿，来表一表我的心意。」
-
-「爱读书？」
-
-「那还用说，」迪基说。从此再没有尴尬的冷场了。
-
-===Original===
-When the pale young man came back with something wrapped in a bit of clean rag, he said a whispered word or two to the pawnbroker, who unrolled the rag and looked closely at the rattle.
-
-“So it is,” he said, “and it’s a beauty too, let alone anything else.”
-
-“Isn’t he?” said Dickie, touched by this praise of his treasured Tinkler.
-
-“I’ve got something else here that’s got the same crest as your rattle.”
-
-===Chinese===
-苍白年轻伙计捧着一件用干净布片包着的东西回来了，凑着当铺老板的耳朵低低说了句什么，老板便把布解开，凑近细看那只摇铃。
-
-「没错，」他说，「还是件好东西，别的且不说。」
-
-「可不是嘛！」迪基说，他那宝贝叮铃得到这样一句夸奖，心里热乎乎的。
-
-「我这几儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
-
-===Original===
-“Crest?” said Dickie; “isn’t that what you wear on your helmet in the heat and press of the Tower Nament?”
-
-The pawnbroker explained that crests no longer live exclusively on helmets, but on all sorts of odd things. And the queer little animal, drawn in fine scratches on the side of the rattle, was, it seemed, a crest.
-
-“Here, Humphreys,” he added, “give it a rub up and bring that seal here.”
-
-The pale young man did something to Tinkler with some pinky powder and a brush and a wash-leather, while his master fitted together the two halves of a broken white cornelian.
-
-===Chinese===
-「纹章？」迪基说；「那不就是您在『图尔纳门特』——马上比武大会——的酷热酣战之中，戴在头盔顶上的那种东西吗？」
-
-当铺老板解释说，纹章如今早已不单住在头盔上，各样稀奇古怪的东西上头都住。摇铃侧面上用细细的刻痕画着的那只奇怪小兽，看来，就是个纹章。
-
-「喂，汉弗莱斯，」他又说，「给它擦一擦，把那枚印章拿来。」
-
-苍白年轻伙计拿一种粉红的粉子、一把刷子和一块麂皮，替叮铃做了些什么；他主人则把半枚碎成两半的白光玉髓拼到了一起。
-
-===Original===
-“It came out of a seal,” he said, “and I don’t mind making you a present of it.”
-
-“Oh!” said Dickie, “you are a real rightern.” And he rested his crutch against the counter expressly to clasp his hands in ecstasy as boys in books did.
-
-“My young man shall stick it together with cement,” the pawnbroker went on, “and put it in a little box. Don’t you take it out till tomorrow and it’ll be stuck fast. Only don’t go trying to seal with it, or the sealing-wax will melt the cement. It’ll bring you luck, I shouldn’t wonder.”
-
-(It did; and such luck as the kind pawnbroker never dreamed of. But that comes further on in the story.)
-
-===Chinese===
-「这是从一枚印章上取下来的，」他说，「白送给你，我不心疼。」
-
-「哦！」迪基说，「您真是个地地道道的大好人！」他把拐杖往柜台上一靠，像书里的男孩那样，特意双手一握，喜得出了神。
-
-「叫我的伙计用胶把它粘好，」当铺老板接着说，「搁进一个小匣子。明天以前别去动它，一宿就粘得牢牢的。只是千万别拿它去封火漆，火漆一热，胶就化了。我说不定，它还能给你带来好运呢。」
-
-（它果然带来了；而且是那位好心的当铺老板做梦也想不到的好运。可那是故事后头的事了。）
-
-===Original===
-Dickie left the shop without his moonflowers, indeed, but with his Tinkler now whitely shining, and declared to be “real silver, and mind you take care of it, my lad,” his white cornelian seal carefully packed in a strong little cardboard box with metal corners. Also a broken-backed copy of *Ingoldsby Legends* and one of “Mrs. Markham’s *English History*,” which had no back at all. “You must go on trying to improve your mind,” said the pawnbroker fussily. He was very pleased with himself for having been so kind. “And come back and see me﻿—say next month.”
-
-“I will,” said Dickie. “A thousand blessings from a grateful heart. I will come back. I say, you are good! Thank you, thank you﻿—I will come back next month, and tell you everything I have learned from the Perru Sal of your books.”
-
-“Perusal,” said the pawnbroker﻿—“that’s the way to pernounce it. Goodbye, my man, and next month.”
-
-But next month found Dickie in a very different place from the pawnbroker’s shop, and with a very different person from the pawnbroker who in his rural retirement at Brockley gardened in such a gentlemanly way.
-
-===Chinese===
-迪基离开铺子的时候，月光花固然没带上，叮铃却回来了，白亮白亮地闪着光，老板还郑重声明过：「是正经白银，你给我好好爱惜，我的孩子」；那枚白光玉髓印章（white seal），也仔细装进一个包着金属包角的小硬纸盒。此外还有一本散了脊的*《英戈兹比传说》*，和一本干脆没有脊的「马卡姆夫人的*《英国史》*」。「你可得接着修身进学呀，」当铺老板忙忙叨叨地说。他为自己这样仁义，心里十分受用。「过些日子再来看我——就说下个月吧。」
-
-「我一定来，」迪基说。「一颗感恩的心，献上千千万万的祝福。我一定来。我说，您太好啦！谢谢您，谢谢您——下个月我一定来，把我从『细·读』您这些书里学来的一切，全都讲给您听。」
-
-「是『细读』，」当铺老板说——「得这么念。再会吧，我的孩子，下个月见。」
-
-可是到了下个月，迪基已在一个同当铺老板的铺子大不相同的地方，同一个也大不相同的人在一起了——那位老板这时正在布罗克利的乡居里，那样绅士派头地弄着他的园艺呢。
-
-===Original===
-Dickie went home-his aunt was still out. His books told him that treasure is best hidden under loose boards, unless of course your house has a secret panel, which his had not. There was a loose board in his room, where the man “saw to” the gas. He got it up, and pushed his treasures as far in as he could-along the rough, crumbly surface of the lath and plaster.
-
-Not a moment too soon. For before the board was coaxed quite back into its place the voice of the aunt screamed up.
-
-“Come along down, can’t you? I can hear you pounding about up there. Come along down and fetch me a ha’porth o’ wood﻿—I can’t get the kettle to boil without a fire, can I?”
-
-When Dickie came down his aunt slightly slapped him, and he took the halfpenny and limped off obediently.
-
-===Chinese===
-迪基回了家——婶婶还没回来。他的书告诉过他，财宝顶好藏在活动地板底下，当然，除非你家有一块暗板，他家没有。他屋里就有一块活动的地板，在管煤气的人「照料」煤气表的地方。他把地板撬起来，把宝贝尽可能往里推——推过板条和灰泥那粗糙酥松的表面。
-
-一刻也不算早。因为那块地板还没哄回原处，婶婶的嗓门就在楼下尖叫上来了。
-
-「还不快下来？我听见你在楼上咚咚咚地砸呢。下来，给我捎半便士的柴火来——不生火，壶水能开吗？」
-
-迪基下来，婶婶轻轻给了他一个耳光，他接过那半便士，乖乖地一瘸一拐去了。
-
-===Original===
-It was a very long time indeed before he came back. Because before he got to the shop with no window to it, but only shutters that were put up at night, where the wood and coal were sold, he saw a Punch and Judy show. He had never seen one before, and it interested him extremely. He longed to see it unpack itself and display its wonders, and he followed it through more streets than he knew; and when he found that it was not going to unpack at all, but was just going home to its bed in an old coach-house, he remembered the firewood; and the halfpenny clutched tight and close in his hand seemed to reproach him warmly.
-
-He looked about him, and knew that he did not at all know where he was. There was a tall, thin, ragged man lounging against a stable door in the yard where the Punch and Judy show lived. He took his clay pipe out of his mouth to say﻿—
-
-“What’s up, matey? Lost your way?”
-
-Dickie explained.
-
-===Chinese===
-他实在去了好半天好半天。因为还没走到那家没有橱窗、只在夜里上窗板的柴炭铺，他先看见一场潘趣和朱迪木偶戏（Punch and Judy show）。他从没见过木偶戏，一下子给迷住了。他盼着看它拆开包袱、变出万般奇景，就跟着它走，走过了多少条他自己也数不清的街；后来他看出，它压根儿不打算拆包，只是要回老马车房里它的铺上去睡觉，他才想起柴火来；那半便士在他手心里攥得紧紧的，倒好像热辣辣地埋怨起他来。
-
-他四下张望，明白自己全然不知到了什么地方。在木偶戏安身的那座院子里，一个又高又瘦、衣衫褴褛的汉子，正懒洋洋地靠在一扇马厩门上。他从嘴里拿下陶土烟斗，说——
-
-「怎么啦，伙计？迷路啦？」
-
-迪基原原本本说了。
-
-===Original===
-“It’s Lavender Terrace where I live,” he ended﻿—“Lavender Terrace, Rosemary Street, Deptford.”
-
-“I’m going that way myself,” said the man, getting away from the wall. “We’ll go back by the boat if you like. Ever been on the boat?”
-
-“No,” said Dickie.
-
-“Like to?”
-
-“Don’t mind if I do,” said Dickie.
-
-===Chinese===
-「我家住在薰衣草台街，」他末了说——「德普特福德，薰衣草台街（Lavender Terrace），迷迭香街。」
-
-「我也正往那边去，」那人说，从墙边直起身来。「你要乐意，咱们坐船回去。坐过船没有？」
-
-「没有，」迪基说。
-
-「想坐不？」
-
-「坐坐也不碍事，」迪基说。
-
-===Original===
-It was very pleasant with the steamboat going along in such a hurry, pushing the water out of the way, and puffing and blowing, and something beating inside it like a giant’s heart. The wind blew freshly, and the ragged man found a sheltered corner behind the funnel. It was so sheltered, and the wind had been so strong that Dickie felt sleepy. When he said, “ ’Ave I bin asleep?” the steamer was stopping at a pier at a strange place with trees.
-
-“Here we are!” said the man. “ ’Ave you been asleep? Not ’alf! Stir yourself, my man; we get off here.”
-
-“Is this Deptford?” Dickie asked. And the people shoving and crushing to get off the steamer laughed when he said it.
-
-“Not exackly,” said the man, “but it’s all right. This ’ere’s where we get off. You ain’t had yer tea yet, my boy.”
-
-===Chinese===
-那真是舒服极了：汽船急急忙忙往前赶，把水推开，呼哧呼哧地喘，船身里头有什么东西咚咚地擂着，像一颗巨人的心。风迎面吹得爽利，褴褛汉子在烟囱后头寻了个避风的角落。那儿遮得严实，风又刮得猛，迪基竟瞌睡起来。等他说出「我睡着了吗？」，汽船已经靠上一处陌生地方的码头，四下里长着树。
-
-「到啦！」那人说。「你睡着啦？睡得死死的！打起精神来，我的好人；咱们在这儿下船。」
-
-「这儿是德普特福德吗？」迪基问。挤着搡着下船的人听了都笑了。
-
-「不全是，」那人说，「不过不要紧。咱们就在这儿下。你的茶点还没吃呢，我的孩子。」
-
-===Original===
-It was the most glorious tea Dickie had ever imagined. Fried eggs and bacon﻿—he had one egg and the man had three-bread and butter﻿—and if the bread was thick, so was the butter﻿—and as many cups of tea as you liked to say thank you for. When it was over the man asked Dickie if he could walk a little way, and when Dickie said he could they set out in the most friendly way side by side.
-
-“I like it very much, and thank you kindly,” said Dickie presently. “And the tea and all. An’ the egg. And this is the prettiest place ever I see. But I ought to be getting ’ome. I shall catch it a fair treat as it is. She was waitin’ for the wood to boil the kettle when I come out.”
-
-“Mother?”
-
-“Aunt. Not me real aunt. Only I calls her that.”
-
-===Chinese===
-那是迪基想都想不出的最阔气的一顿茶点。煎蛋和咸肉——他一个蛋，那人三个——面包抹黄油——面包厚，黄油也不含糊——还有茶，只要你肯道一声谢，就随你添。吃完了，那人问迪基还能不能走一小段路；迪基说能，两人便亲亲热热、肩并肩地上了路。
-
-「我打心眼儿里喜欢，多谢您的好意，」迪基走了不大一会儿说。「茶点也好，什么都好。还有那个蛋。这地方，是我见过的顶好看的地方。可我该回家了。如今这样回去，也少不了一顿好受的。我出来的时候，她正等柴火烧水呢。」
-
-「妈妈？」
-
-「婶婶。不是亲婶婶。我就是这么叫她。」
-
-===Original===
-“She any good?”
-
-“Ain’t bad when she’s in a good temper.”
-
-“That ain’t what she’ll be in when you gets back. Seems to me you’ve gone and done it, mate. Why, it’s hours and hours since you and me got acquainted. Look! the sun’s just going.”
-
-It was, over trees more beautiful than anything Dickie had ever seen, for they were now in a country road, with green hedges and green grass growing beside it, in which little round-faced flowers grew﻿—daisies they were﻿—even Dickie knew that.
-
-===Chinese===
-「她待人好吗？」
-
-「脾气好的时候不坏。」
-
-「等你回去，她那个脾气可好不了。依我看，伙计，你这一下可是把自己撂进去了。嗐，咱们认识，都有了好几个钟头啦。瞧！太阳正落呢。」
-
-正是落着呢，落在一片树梢后头——那树，是迪基生平见过的最美的东西，因为他们这会儿已走在一条乡间路上，路旁长着青青的树篱和青青的草地，草里开着些小小的圆脸蛋儿的花——是雏菊——连迪基都认得。
-
-===Original===
-“I got to stick it,” said Dickie sadly. “I’d best be getting home.”
-
-“I wouldn’t go ’ome, not if I was you,” said the man. “I’d go out and see the world a bit, I would.”
-
-“What﻿—me?” said Dickie.
-
-“Why not? Come, I’ll make you a fair offer. Ye come alonger me an’ see life! I’m a-goin’ to tramp as far as Brighton and back, all alongside the sea. Ever seed the sea?”
-
-“No,” said Dickie. “Oh, no﻿—no, I never.”
-
-===Chinese===
-「这一顿我挨定了，」迪基愁苦地说。「我顶好还是回家去。」
-
-「我要是你，就不回那个家，」那人说。「我就出去见见世面，我就会这么干。」
-
-「什么——叫我？」迪基说。
-
-「怎么不？来，我跟你公平交易。你跟我走，见见世面去！我打算一路徒步，走到布赖顿（Brighton）再走回来，全程贴着海边。见过海没有？」
-
-「没有，」迪基说。「哦，没有——没有，从来没有。」
-
-===Original===
-“Well, you come alonger me. I ain’t ’it yer, have I, like what yer aunt do? I give yer a ride in a pleasure boat, only you went to sleep, and I give you a tea fit for a hemperor. Ain’t I?”
-
-“You ’ave that,” said Dickie.
-
-“Well, that’ll show you the sort of man I am. So now I make you a fair offer. You come longer me, and be my little ’un, and I’ll be your daddy, and a better dad, I lay, nor if I’d been born so. What do you say, matey?”
-
-The man’s manner was so kind and hearty, the whole adventure was so wonderful and new﻿…
-
-===Chinese===
-「那好，你跟我走。我打过你没有？你婶婶可打过。我请你坐了游船，虽然你睡着了；我还请你吃了一顿皇帝吃了也够格的茶点。是不是？」
-
-「是这样，」迪基说。
-
-「这就叫你看看我是个什么人。所以现在我跟你公平交易。你跟我走，做我的小家伙，我给你当爸爸，我保准比亲生的还当得好。你说怎么样，伙计？」
-
-那人的态度那样和气、那样热心，这整个儿冒险又是那样奇妙、那样新鲜……
-
-===Original===
-“Is it country where you going?” said Dickie, looking at the green hedge.
-
-“All the way, pretty near,” said the man. “We’ll tramp it, taking it easy, all round the coast, where gents go for their outings. They’ve always got a bit to spare then. I lay you’ll get some color in them cheeks o’ yours. They’re like putty now. Come, now. What you say? Is it a bargain?”
-
-“It’s very kind of you,” said Dickie, “but what call you got to do it? It’ll cost a lot﻿—my victuals, I mean. What call you got to do it?”
-
-The man scratched his head and hesitated. Then he looked up at the sky and then down at the road﻿—they were resting on a heap of stones.
-
-===Chinese===
-「你要去的是乡下吗？」迪基望着青青的树篱说。
-
-「差不多一路都是，」那人说。「咱们不慌不忙地走，沿海绕一大圈，正是老爷们出门游玩的那条道。那时候他们手头总有富余。我保准叫你那张小脸吃上点血色。如今白得跟腻子似的。来吧。你说怎么样？就这么讲定了？」
-
-「您心眼儿真好，」迪基说，「可您图什么呀？得花好些钱呢——我是说我的饭食。您图什么呀？」
-
-那人挠了挠头皮，迟疑了。他抬头望了望天，又低头望了望路——他们正在一堆石头上歇脚。
-
-===Original===
-At last he said, “You’re a sharp lad, you are﻿—bloomin’ sharp. Well, I won’t deceive you, matey. I want company. Tramping alone ain’t no beano to me. An’ as I gets my living by the sweat of charitable ladies an’ gents it don’t do no harm to ’ave a little nipper alongside. They comes down ’andsomer if there’s a nipper. An’ I like nippers. Some blokes don’t, but I do.”
-
-Dickie felt that this was true. But﻿—“We’ll be beggars, you mean?” he said doubtfully.
-
-“Oh, don’t call names,” said the man; “we’ll take the road, and if kind people gives us a helping hand, well, so much the better for all parties, if wot they learned me at Sunday-school’s any good. Well, there it is. Take it or leave it.”
-
-The sun shot long golden beams through the gaps in the hedge. A bird paused in its flight on a branch quite close and clung there swaying. A real live bird. Dickie thought of the kitchen at home, the lamp that smoked, the dirty table, the fender full of ashes and dirty paper, the dry bread that tasted of mice, and the water out of the broken earthenware cup. That would be his breakfast, when he had gone to bed crying after his aunt had slapped him.
-
-===Chinese===
-末了他说：「你是个机灵孩子，你——机灵得冒尖儿。好吧，我不哄你，伙计。我要个伴儿。一个人徒步走，对我不是什么乐子。再说我这份生计，是靠行善的太太先生们出的汗珠子挣的，身边带个小家伙，只有好处没有坏处。有个小家伙，人家掏钱就痛快些。我又喜欢小家伙。有的家伙不喜欢，我可是喜欢。」
-
-迪基觉得这是实话。可是——「你是说，咱们要当叫花子？」他迟疑地说。
-
-「嗐，可别把话说得那么难听，」那人说；「咱们是赶路的，好心人肯搭把手，呢，只要主日学校教给我的那点道理还算数，那就各方都更好。好了，就是这样。干不干随你。」
-
-长长的金色光柱，从树篱的豁口里斜射进来。一只鸟儿飞着飞着，停在不远处一根枝条上，攀在那里摇摇晃晃。一只活生生的真鸟。迪基想起家里的厨房：冒烟的油灯，脏桌子，炉栏里满满一层炉灰和脏纸，带老鼠味儿的干面包，还有豁了口的瓦杯里的水。等他挨了婶婶的耳光、哭着上过床之后，明天早晨的早饭，就是这一份了。
-
-===Original===
-“I’ll come,” said he, “and thank you kindly.”
-
-“Mind you,” said the man carefully, “this ain’t no kidnapping. I ain’t ’ticed you away. You come on your own free wish, eh?”
-
-“Oh, yes.”
-
-“Can you write?”
-
-“Yes,” said Dickie, “if I got a pen.”
-
-===Chinese===
-「我跟您走，」他说，「多谢您的好心。」
-
-「你记着，」那人小心地说，「这可不是拐带。我没哄你走。你是自个儿情愿的，是不是？」
-
-「哦，是。」
-
-「会写字吗？」
-
-「会，」迪基说，「只要有笔。」
-
-===Original===
-“I got a pencil﻿—hold on a bit.” He took out of his pocket a new envelope, a new sheet of paper, and a new pencil ready sharpened by machinery. It almost looked, Dickie thought, as though he had brought them out for some special purpose. Perhaps he had.
-
-“Now,” said the man, “you take an’ write﻿—make it flat agin the sole of me boot.” He lay face downward on the road and turned up his boot, as though boots were the most natural writing-desks in the world.
-
-“Now write what I say: ‘Mr. Beale. Dear Sir. Will you please take me on tramp with you? I ’ave no father nor yet mother to be uneasy’ (Can you spell ‘uneasy’? That’s right﻿—you *are* a scholar!), ‘an’ I asks you let me come alonger you.’ (Got that? All right, I’ll stop a bit till you catch up. Then you say) ‘If you take me along I promise to give you all what I earns or gets anyhow, and be a good boy, and do what you say. And I shall be very glad if you will. Your obedient servant﻿—’ What’s your name, eh?”
-
-“Dickie Harding.”
-
-“Get it wrote down, then. Done? I’m glad I wasn’t born a table to be wrote on. Don’t it make yer legs stiff, neither!”
-
-===Chinese===
-「我有铅笔——你等一等。」他从衣袋里掏出一只新信封、一张新纸、一支机器削好的新铅笔。迪基心想，这简直像是特意为办某件大事置办的。兴许真是。
-
-「来，」那人说，「你写——拿我鞋底垫着写。」他脸朝下趴在路当中，把鞋底翻上来，仿佛天下的写字台原就该是靴子。
-
-「照我说的写：『比尔先生敬启。亲爱的先生。请您带我一齐赶路可好？我没有爸爸，也没有妈妈替我操心』（『操心』两个字你会写不会？这就对了——你*真*是个念过书的！），『我求您带我一块儿走。』」（记下了？好，我停一停，等你跟上。然后你写）『您若带我同行，我挣的讨的无论什么，全数归您，我做好孩子，您说什么我听什么。您若肯收留我，我高兴极了。您的恭顺的仆人——』你叫什么来着？」
-
-「迪基·哈丁（Dickie Harding）。」
-
-「那就写上。写完了？幸亏我没投生成一张桌子，叫人往上写字。这可真叫人腿麻，是不是！」
-
-===Original===
-He rolled over, took the paper and read it slowly and with difficulty. Then he folded it and put it in his pocket.
-
-“Now we’re square,” he said. “That’ll stand true and legal in any police-court in England, that will. And don’t you forget it.”
-
-To the people who live in Rosemary Terrace the words “police-court” are very alarming indeed. Dickie turned a little paler and said, “Why police? I ain’t done nothing wrong writin’ what you telled me?”
-
-“No, my boy,” said the man, “you ain’t done no wrong; you done right. But there’s bad people in the world﻿—police and such﻿—as might lay it up to me as I took you away against your will. They could put a man away for less than that.”
-
-“But it ain’t agin my will,” said Dickie; “I want to!”
-
-===Chinese===
-他一骨碌翻过身，接过纸，慢腾腾地、费劲地读了一遍。然后折起来，放进衣袋。
-
-「这下两清了，」他说。「不管英格兰哪座警察法庭，这张纸都真真作数、合法作数。你可别忘了。」
-
-对住在迷迭香台街的人们来说，「警察法庭」这几个字，实在吓人。迪基脸色白了一白，说：「怎么牵上警察了？我照您教的话写，没写错什么呀？」
-
-「没有，我的孩子，」那人说，「你没做错，你做得对。可是世上有坏人——警察那一流——会记我一笔账，一口咬定我硬把你带走的。比这再轻的事由，也够把一个人关起来。」
-
-「可这不是硬带我走的呀，」迪基说；「我是愿意的！」
-
-===Original===
-“That’s what *I* say,” said the man cheerfully. “So now we’re agreed upon it, if you’ll step it we’ll see about a doss for tonight; and tomorrow we’ll sleep in the bed with the green curtains.”
-
-“I see that there in a book,” said Dickie, charmed. “He Reward the Wake, the last of the English, and I wunnered what it stood for.”
-
-“It stands for laying out,” said the man (and so it does, though that’s not at all what the author of *Hereward* meant it to mean)﻿—“laying out under a ’edge or a ’aystack or such and lookin’ up at the stars till you goes bye-bye. An’ jolly good business, too, fine weather. An’ then you ’oofs it a bit and resties a bit, and someone gives you something to ’elp you along the road, and in the evening you ’as a glass of ale at the Publy Kows, and finds another set o’ green bed curtains. An’ on Saturday you gets in a extra lot of prog, and a Sunday you stays where you be and washes of your shirt.”
-
-“Do you have adventures?” asked Dick, recognizing in this description a rough sketch of the life of a modern knight-errant.
-
-===Chinese===
-「我*说*的正是这个，」那人欢天喜地地说。「好，这下说定了。你加紧点儿腿，咱们先去张罗今晚的铺位；明儿晚上，咱们就睡那张挂绿帐子的床。」
-
-「这话我在一本书里见过，」迪基说，心都醉了。「就在《赫里·沃德》里——觉醒者赫里·沃德，最后一名英格兰人——我老纳闷那话是什么意思。」
-
-「意思就是睡野地，」那人说（正是这个意思，虽然同那本《赫里沃德》的作者的本意全不相干）——「就是睡在树篱底下、干草堆底下之类的地方，仰脸看着星星，一直看着你睡着。好天气里，真是顶好的营生。然后你走一程，歇一程，总有谁搭把手，帮你赶路；到了晚上，到酒馆去喝上一杯麦酒，再寻一副新的绿床帐。到了礼拜六，多置办一份吃食；到了礼拜天，就在原地待着，把衬衫洗一洗。」
-
-「您有奇遇吗？」迪基问，从这番描绘里，认出了一幅当代游侠骑士生活的粗略草图。
-
-===Original===
-“ ’Ventures? I believe you!” said the man. “Why, only last month a brute of a dog bit me in the leg, at a back door Sutton way. An’ once I see a elephant.”
-
-“Wild?” asked Dickie, thrilling.
-
-“Not azackly wild﻿—with a circus ’e was. But big! Wild ones ain’t ’alf the size, I lay! And you meets soldiers, and parties in red coats ridin’ on horses, with spotted dawgs, and motors as run you down and take your ’ead off afore you know you’re dead if you don’t look alive. Adventures? I should think so!”
-
-“Ah!” said Dickie, and a full silence fell between them.
-
-===Chinese===
-「奇遇？那还用说！」那人说。「嗐，就上个月，萨顿（Sutton）那边一家的后门口，一条恶狗咬了我的腿。还有一回，我见过一头大象。」
-
-「野的？」迪基问，浑身都起了劲儿。
-
-「不算真野——是马戏团的。可大！野的保准没有一半大！你还会碰上大兵，碰上穿红号衣、骑着马、带着花斑狗的老爷们，还有汽车，你要是不打起精神，它就把你撞翻，脑袋都给你撞掉，你还不知道自己已经死了呢。奇遇？那还用说！」
-
-「啊！」迪基说。两人之间，落下来一片饱满的沉默。
-
-===Original===
-“Tired?” asked Mr. Beale presently.
-
-“Just a tiddy bit, p’raps,” said Dickie bravely, “but I can stick it.”
-
-“We’ll get summat with wheels for you tomorrow,” said the man, “if it’s only a sugar-box; an’ I can tie that leg of yours up to make it look like as if it was cut off.”
-
-“It’s this ’ere nasty boot as makes me tired,” said Dickie.
-
-“Hoff with it,” said the man obligingly; “down you sets on them stones and hoff with it! T’other too if you like. You can keep to the grass.”
-
-===Chinese===
-「累了？」比尔先生（Mr. Beale）过了一会儿问。
-
-「兴许有一丁点儿，」迪基硬撑着说，「不过我顶得住。」
-
-「明天给你弄个带轱辘的，」那人说，「哪怕是个糖箱也行；我还能把你那条腿绑起来，弄得看着就像锯掉了似的。」
-
-「就是这个要命的靴子，累得我慌，」迪基说。
-
-「脱了它，」那人痛快地说；「你就坐那些石头上，脱了它！另一只也脱了，随你。你可以拣着草走。」
-
-===Original===
-The dewy grass felt pleasantly cool and clean to Dickie’s tired little foot, and when they crossed the road where a water-cart had dripped it was delicious to feel the cool mud squeeze up between your toes. That was charming; but it was pleasant, too, to wash the mud off on the wet grass. Dickie always remembered that moment. It was the first time in his life that he really enjoyed being clean. In the hospital you were almost too clean; and you didn’t do it yourself. That made all the difference. Yet it was the memory of the hospital that made him say, “I wish I could ’ave a bath.”
-
-“So you shall,” said Mr. Beale; “a reg’ler wash all over﻿—this very night. I always like a wash meself. Some blokes think it pays to be dirty. But it don’t. If you’re clean they say ‘Honest Poverty,’ an’ if you’re dirty they say ‘Serve you right.’ We’ll get a pail or something this very night.”
-
-“You *are* good,” said Dickie. “I do like you.”
-
-Mr. Beale looked at him through the deepening twilight﻿—rather queerly, Dickie thought. Also he sighed heavily.
-
-===Chinese===
-带着露水的草地，贴着迪基那只疲惫的小脚，又凉快，又干净，舒服极了；走到洒水车淋过的那段路上，凉泥从脚趾缝里咕叽咕叽地挤上来，那才叫美。这已经够迷人的了；可在湿草上把泥洗净，也一样叫人痛快。迪基一辈子记得那一刻。这是他有生以来头一回真正喜欢「干净」这回事。在医院里，人几乎干净得过了分；而且不是你自己弄干净的。这一层，就全然两样了。可也正是医院的记忆，叫他开了口：「我要是能洗个澡就好了。」
-
-「你这就洗得上，」比尔先生说；「正经八百、从头到脚洗一个——就在今晚。我自己就爱洗。有的家伙以为脏着合算。其实不合算。你干净，人家说『穷得清白』；你邋遢，人家说『活该如此』。今晚就去弄一只木桶来，或是别的什么。」
-
-「您*真*好，」迪基说。「我真喜欢您。」
-
-比尔先生隔着渐渐浓下来的暮色望着他——迪基觉得，望得有点儿怪。而且他还重重地叹了一口气。
-
-===Original===
-“Oh, well﻿—all’s well as has no turning; and things don’t always﻿—What I mean to say, you be a good boy and I’ll do the right thing by you.”
-
-“I know you will,” said Dickie, with enthusiasm. “*I* know ’ow good you are!”
-
-“Bless me!” said Mr. Beale uncomfortably. “Well, there. Step out, sonny, or we’ll never get there this side Christmas.”
+“I’ll try,” he told her, and then the others came back with their peaches, and there was nothing more to be said but “Thank you very much” and goodbye.
 
 ---
 
-Now you see that Mr. Beale may be a cruel, wicked man who only wanted to get hold of Dickie so as to make money out of him; and he may be going to be very unkind indeed to Dickie when once he gets him away into the country, and is all alone with him﻿—and his having that paper and envelope and pencil all ready looks odd, doesn’t it? Or he may be a really benevolent person. Well, you’ll know all about it presently.
+Exploring the old smugglers’ caves was exciting and delightful, as exploring caves always is. It turned out that more than one old man in the village had heard from his father about the caves and the smuggling that had gone on in those parts in old ancient days. But they had not thought it their place to talk about such things, and I suspect that in their hearts they did not more than half believe them. Old Beale said—
+
+“Why didn’t you ask me? I could a-told you where they was. Only I shouldn’t a done fear you’d break your precious necks.”
 
 ===Chinese===
-「唉——没有波折，就样样太平；可事情也不总是——我是说，你做好孩子，我绝不亏待你。」
+「怎么办？嗨，没什么可*办*的呀，只消你玩得开心、功课上进、日子快活，」她对他说。「别叫你那个小脑袋瓜操心。你只管快活去，忘掉你从前担过的那些担子吧。」
 
-「我知道您不会，」迪基热热乎乎地说。「我*知道*您多好！」
-
-「老天！」比尔先生不自在地说。「好了，好了。加紧走吧，乖儿子，不然到圣诞节也到不了。」
+「我试试看吧，」他应承她；随后那两个捧着桃子的回来了，剩下的也就只有「多谢多谢」和道别了。
 
 ---
 
-如今你瞧明白了：比尔先生也许是个狠心肠的恶人，一心只想抓住迪基，好从他身上赚钱；也许，等他真把迪基带到乡下、两人单独在一起的时候，他要待迪基坏得很很——他把那纸、信封和铅笔预备得那么现成，看着就蹊跷，是不是？要么，他也可能真是一位大善人。这个，你不久就会统统知道。
+探访那些老私贩子的洞窟，本就像探访一切洞窟一样，又刺激又快活。原来村里不止一位老爷爷，曾听自己的父亲讲起过这些洞窟，讲起老早老早的年代里那一带干过的私贩营生。只是他们觉得，这种事不该由自己张口去讲；我还疑心，他们心底里对那些话本来就半信半疑。老比尔说——
+
+「你们怎么不问我？我早就能告诉你们洞在哪儿。只因怕你们摔断宝贝脖子，才一直没说。」
+
+===Original===
+Of course the children were desperately anxious to open up the brickwork and let the stream come out into the light of day; only their father thought it would be too expensive. But Edred and Elfrida worried and bothered in a perfectly gentle and polite way till at last a very jolly gentleman in spectacles, who came down to spend a couple of days, took their part. From the moment he owned himself an engineer Edred and Elfrida gave him no peace, and he seemed quite pleased to be taken to see the caves. He pointed out that the removal of the simple dam would send the water back into the old channel. It would be perfectly simple to have the brickwork knocked out, and to let the stream find its way back, if it could, to its old channel, and thence down the arched way which Edred and Elfrida told him they were certain was under a mound below the Castle.
+
+“You know a lot about it, don’t you?” he said good-humoredly.
+
+“Yes,” said Edred simply.
+
+Then they all went down to the mound, and the engineer then poked and prodded it and said he should not wonder if they were not so far out. And then Beale and another man came with spades, and presently there was the arch, as good as ever, and they exclaimed and admired and went back to the caves.
+
+===Chinese===
+孩子们自然急得不得了，一心要拆开砖砌的障壁，放溪水重见天日；只是他们的父亲嫌花费太大。埃德雷德和埃尔弗里达便温温和和、客客气气地缠磨不休，到头来，一位下来小住两天的、戴眼镜的快活绅士站到了他们一边。打从他自认是工程师的那一刻起，埃德雷德和埃尔弗里达就没让他安生过；而他被领去看洞窟，似乎也颇为乐意。他指出，只要拆掉那道简陋的坝，水就会流回故道。把砖砌部分敲开是再简单不过的事，让溪水自己寻路回去——倘若回得成——回到故道，再顺着那条拱洞往下流；据埃德雷德和埃尔弗里达告诉他的，那拱洞准是在城堡下面一座土丘底下。
+
+「你们对它知道得可不少，是不是？」他和颜悦色地说。
+
+「是，」埃德雷德老老实实地说。
+
+随后大家一齐下到土丘跟前，工程师这里戳戳、那里探探，说他们要真是弄错了，那倒叫人奇怪。接着比尔和另一个人扛着铁锹来了，不多时，那道拱券便现了形，完好如初；他们惊叹一番、赞叹一番，又回到洞窟去。
+
+===Original===
+It was a grand moment when the bricks had been taken out and daylight poured into the cave, and nothing remained but to break down the dam and let the water run out of the darkness into the sunshine. You can imagine with what mixed feelings the children wondered whether they would rather stay in the cave and see the dam demolished, or stay outside and see the stream rush out. In the end the boys stayed within, and it was only Elfrida and her father who saw the stream emerge. They sat on a hillock among the thin harebells and wild thyme and sweet lavender-colored gipsy roses, with their eyes fixed on the opening in the hillside, and waited and waited and waited for a very long time.
+
+“Won’t you mind frightfully, daddy,” Elfrida asked during this long waiting, “if it turns out that you’re not Lord Arden?”
+
+He paused a moment before he decided to answer her without reserve.
+
+“Yes,” he said, “I shall mind, frightfully. And that’s just why we must do everything we possibly can to prove that Dickie is the rightful heir, so that whether he has the title or I have it you and I may never have to reproach ourselves for having left a single stone unturned to give him his rights—whatever they are.”
+
+“And you, yours, daddy.”
+
+“And me, mine. Anyhow, if he is Lord Arden I shall probably be appointed his guardian, and we shall all live together here just the same. Only I shall go back to being plain Arden.”
+
+===Chinese===
+砖头拆出来，日光灌进洞里，剩下的只是砸掉坝，放水走出黑暗、奔进阳光——那是个了不起的时刻。你可以想象，孩子们怀着怎样五味杂陈的心情：是宁可留在洞里看坝被拆毁呢，还是留在洞外看溪水冲出来？到头来两个男孩留在了洞里，亲眼见溪水出山的只有埃尔弗里达和她的父亲。父女俩坐在一座小丘上，四下里开着稀疏的圆叶风铃草、野百里香和甜甜的淡紫色野雏菊，眼睛一眨不眨地盯着山坡上的那个豁口，等呀，等呀，等了老长一段时间。
+
+「爸爸，要是到头来你不是阿登勋爵，」在这漫长的等待里，埃尔弗里达问道，「你会非常非常难过吧？」
+
+他顿了一顿，才决定毫不掩饰地回答她。
+
+「是的，」他说，「我会难过，非常难过。可正因为这样，我们才必须竭尽一切可能去证明迪基是名正言顺的继承人。这样，无论名号归他还是归我，你我都可以不必责备自己——为着把他的权利还给他，我们不曾漏掉翻动一块石头——无论那权利是什么。」
+
+「还有你，你的权利，爸爸。」
+
+「还有我，我的。反正，他若是阿登勋爵，多半会指派我做他的监护人，我们仍旧一起住在这儿。只是我得退回去做一名无衔无位的阿登就是了。」
+
+===Original===
+“I believe Dickie *is* Lord Arden,” Elfrida began, and I am not at all sure that she would not have gone on to give her reasons, including the whole story which the Mouldiestwarp had told to Dickie; but at that moment there was a roaring, rushing sound from inside the cave, and a flash of shiny silver gleamed across that dark gap in the hillside. There was a burst of imprisoned splendor. The stream leaped out and flowed right and left over the dry grass, till it lapped in tiny waves against their hillock—“like sand castles,” as Elfrida observed. It spread out in a lake, wider and wider; but presently gathered itself together and began to creep down the hill, winding in and out among the hillocks in an ever-deepening stream.
+
+“Come on, childie, let’s make for the moat. We shall get there first, if we run our hardest,” Elfrida’s father said. And he ran, with his little daughter’s hand in his.
+
+They got there first. The stream, knowing its own mind better and better as it recognized its old road, reached the Castle, and by dinnertime all the grass round the Castle was under water. By teatime the water in the moat was a foot or more deep, and when they got up next morning the Castle was surrounded by a splendid moat fifty feet wide, and a stream ran from it, in a zigzag way it is true, but still it ran, to the lower arch under the mound, and disappeared there, to run underground into the sea. They enjoyed the moat for one whole day, and then the stream was dammed again and condemned to run underground till next spring, by which time the walls of the Castle would have been examined and concrete laid to their base, lest the water should creep through and sap the foundations.
+
+===Chinese===
+「我相信迪基*就是*阿登勋爵，」埃尔弗里达开了头；她究竟还会不会接着讲出理由——连莫迪耶斯特瓦普（Mouldiestwarp）讲给迪基听的那整个故事都算上——我说不准；可就在那一刻，洞里响起一阵轰隆奔涌的吼声，一道亮银的闪光掠过山坡上那黑黢黢的豁口。囚禁了许久的光华迸发了出来。溪水一跃而出，漫过干草，左一股右一股，直到细小的波浪拍上他们脚下的小丘——「像沙堆城堡似的」，埃尔弗里达说。水摊开成一面湖，越摊越宽；可是不多时便又聚拢起来，开始往山下爬，在小丘间曲一曲、绕一绕，越流越深。
+
+「来，心肝儿，咱们往护城河那儿跑。拼足了劲儿跑，咱们准头一个到，」埃尔弗里达的父亲说。他牵着小女儿的手跑了起来。
+
+果真是他们头一个到。溪水认出了自己的故道，越来越有主见，一路奔到城堡；到吃正饭的时候，城堡四周的草场全都漫在水里了。到喝茶的时候，护城河里的水深了一英尺还多；第二天早晨起身，一座五十英尺宽的堂皇护城河已经把城堡团团围住，还有一道溪水从河里流出去，弯弯曲曲是真的，可到底是在流——流到土丘下那一道较低的拱洞口，消失在那里，往地底下奔海去了。他们痛痛快快玩了护城河一整天；随后溪水又被拦住，判了下去年春天以前都在地底流刑；到那时候，城堡的墙身都将查验过，墙基要铺上混凝土，免得水渗过去，掏空了根基。
+
+===Original===
+“It’s going to be a very costly business, it seems,” Elfrida heard her father say to the engineer, “and I don’t know that I ought to do it. But I can’t resist the temptation. I shall have to economize in other directions, that’s all.”
+
+When Elfrida had heard this she went to Dickie and Edred, who were fishing in the cave, and told them what she had heard.
+
+“And we *must* have another try for the treasure,” she said. “Whoever has the Castle will want to restore it; they’ve got those pictures of it as it used to be. And then there are all the cottages to rebuild. Dear Dickie, you’re so clever, do think of some way to find the treasure.”
+
+So Dickie thought.
+
+And presently he said—
+
+“You once saw the treasure being carried to the secret room—in a picture, didn’t you?”
+
+They told him yes.
+
+“Then why didn’t you go back to that time and see it really?”
+
+“We hadn’t the clothes. Everything in our magic depended on clothes.”
+
+“Mine doesn’t. Shall we go?”
+
+===Chinese===
+「瞧这样子，这可是件费大钱的工程，」埃尔弗里达听见父亲对工程师说，「我都不知道该不该办。可这个诱惑我抵挡不住。只好在别的方面省一省，就是这么回事。」
+
+埃尔弗里达听见了这话，便去找正在洞里钓鱼的迪基和埃德雷德，把听见的话讲给他们。
+
+「咱们*务必*再试一回找宝藏，」她说。「不管城堡归了谁，人家都要把它修复起来；他们手里有从前模样的那些图样呢。再说还有满村的村舍要重建。亲爱的迪基，你最聪明，替我们想个法子找着宝藏吧。」
+
+于是迪基想。
+
+不一会儿他说——
+
+「你们从前见过宝藏运进密室——在一幅画里见过的，对不对？」
+
+他们说是。
+
+「那你们为什么不回到那个时代去，亲眼见一见呢？」
+
+「我们没有那时的衣裳。我们的魔法，样样都指着衣裳。」
+
+「我的魔法不指衣裳。咱们去不去？」
+===Original===
+“There were lots of soldiers in the picture,” said Edred, “and fighting.”
+
+“I’m not afraid of soldiers,” said Elfrida very quickly, “and you’re not afraid of *anything*, Edred—you know you aren’t.”
+
+“You can’t be or you couldn’t have come after me right into the cave in the middle of the night. Come on. Stand close together and I’ll spread out the moonseeds.”
+
+So Dickie said, and they stood, and he spread the moonseeds out, and he wished to be with the party of men who were hiding the treasure. But before he spread out the seeds he took certain other things in his left hand and held them closely. And instantly they were.
+
+They were standing very close together, all three of them, in a niche in a narrow, dark passage, and men went by them carrying heavy chests, and great sacks of leather, and bundles tied up in straw and in handkerchiefs. The men had long hair and the kind of clothes you know were worn when Charles the First was King. And the children wore the dresses of that time and the boys had little swords at their sides. When the last bundle had been carried, the last chest set down with a dump on the stone floor of some room beyond, the children heard a door shut and a key turned, and then the men came back all together along the passage, and the children followed them. Presently torchlight gave way to daylight as they came out into the open air. But they had to come on hands and knees, for the path sloped steeply up and the opening was very low. The chests must have been pushed or pulled through. They could never have been carried.
+
+The children turned and looked at the opening. It was in the courtyard wall, the courtyard that was now a smooth grass lawn and not the rough, daisied grass plot dotted with heaps of broken stone and masonry that they were used to see. And as they looked two men picked up a great stone and staggered forward with it and laid it on the stone floor of the secret passage just where it ended at the edge of the grass. Then another stone and another. The stones fitted into their places like bits of a Chinese puzzle. There was mortar or cement at their edges, and when the last stone was replaced no one could tell those stones from the other stones that formed the wall. Only the grass in front of them was trampled and broken.
+
+“Fetch food and break it about,” said the man who seemed to be in command, “that it may look as though the men had eaten here. And trample the grass at other places. I give the Roundhead dogs another hour to break down our last defense. Children, go to your mother. This is no place for you.”
+
+They knew the way. They had seen it in the picture. Edred and Elfrida turned to go. But Dickie whispered, “Don’t wait for me. I’ve something yet to do.”
+
+===Chinese===
+「画里头有许多兵，」埃德雷德说，「还在打呢。」
+
+「我不怕兵，」埃尔弗里达抢着说，「你可是什么都不怕的，埃德雷德——你自己知道你不怕。」
+
+「你不能怕，你不然怎么会在半夜里一路追我追进洞里来。来吧。站紧挨些，我来把月籽摊开。」
+
+迪基这么说；他们就站好了，他把月籽摊开，心里许愿要同那些藏匿宝藏的人待在一处。可在摊开月籽之前，他左手先拿了另一样东西，紧紧攥着。刹那间，他们果真到了。
+
+三个人紧紧挨着，立在一道又窄又暗的走廊的一个壁龛里；汉子们从他们身边经过，扛着沉重的木箱，扛着大皮的口袋，还有用稻草和手帕裹扎起来的包袱。那些汉子留着长发，穿的是查理一世在位时你熟知的那种衣裳。孩子们穿的也是那个时代的衣裳，两个男孩腰间还挂着小小的剑。末一只包袱扛过去了，末一只箱子咚的一声搁进里屋的石板地了，孩子们听见一扇门关上，一把钥匙拧过，随后那些汉子一齐顺着走廊折回来，孩子们跟在后面走。不多时，火把的光让给了天光，他们钻出洞口，到了露天。只是他们不得不手脚并用爬出来，因为小径陡陡地向上斜，洞口又矮。那些箱子想必当初是推着拽着弄进来的，扛是万万扛不进的。
+
+孩子们回身打量那洞口。洞口开在庭院墙里——那庭院如今是一方平平整整的草坪，再不是他们看惯的那一片粗陋的、点着雏菊、东一堆西一堆碎砖残石蒿草般的空地了。他们正看着，两个汉子抬起一块大石头，摇摇晃晃抬上前，搁在密道石板的地上，正搁在密道尽头、草地边缘的地方。接着又是一块，再一块。石头嵌进各自的位置，像中国拼图的一块块碎板。石头边缘抹了灰浆或水泥；末一块石头归了位，谁也认不出这些石头同砌墙的别的石头有什么两样。只是他们面前的草地叫人践踏得乱七八糟。
+
+「取些吃食来，掰碎了撒在这儿，」那个像是在发号施令的汉子说，「好叫人看着像士兵们在这儿吃过饭。再把别处的草地也踩踏一遍。我给圆颅党（Roundhead）的狗们再一个钟头工夫，去攻破我们这最后一道防线。孩子们，找你们母亲去。这儿不是你们待的地方。」
+
+他们认得路。他们在画里见过。埃德雷德和埃尔弗里达转身要走。可迪基悄声说：「别等我。我还有一件事要办。」
+
+===Original===
+And when the soldiers had gone to get food and strew it about, as they had been told to do, Dickie crept up to the stones that had been removed, from which he had never taken his eyes, knelt down and scratched on one of the stones with one of the big nails he had brought in his hand. It blunted over and he took another, hiding in the chapel doorway when the men came back with the food.
+
+“Every man to his post and God save us all!” cried the captain when the food was spread. They clattered off—they were in their armor now—and Dickie knelt down again and went on scratching with the nail.
+
+The air was full of shouting, and the sound of guns, and the clash of armor, and a shattering sound like a giant mallet striking a giant drum—a sound that came and came again at five-minute intervals—and the shrieks of wounded men. Dickie pressed up the grass to cover the marks he had made on the stone, so low as to be almost underground and quite hidden by the grass roots.
+
+Then he brushed the stone dust from his hands and stood up.
+
+The treasure was found and its hiding-place marked. Now he would find Edred and Elfrida, and they would go back. Whether he was Lord of Arden or no, it was he and no other who had restored the fallen fortunes of that noble house.
+
+===Chinese===
+士兵们奉命去取吃食、四下撒布的时候，迪基便爬到那几块挪开过的石头跟前——他的眼睛始终没离开过那里——双膝跪下，用他带来握在手里的粗铁钉，在其中一块石头上刻画起来。钉尖磨秃了，他就换一根；汉子们捧着吃食回来时，他躲进小礼拜堂的门洞里。
+
+吃食一摊开，队长便高喊：「人人各守岗位，愿上帝保佑我们大家！」他们哐哐啷啷地跑去了——这会儿都披挂了甲胄——迪基重新跪下，接着用铁钉刻画。
+
+空气里满是呐喊，是枪炮声，是甲叶的铿锵，还有一种震天裂地的声响，像巨人抡着大槌擂一面巨鼓——那声音每隔五分钟就回来一遍——还有伤兵的惨叫。迪基把草往石头上按了又按，盖住他在石上刻下的痕记；那道痕低得几乎贴着地皮，让草根掩得严严实实。
+
+然后他掸净手上的石粉，站起身来。
+
+宝藏寻着了，藏处也标下了。如今他要去寻埃德雷德和埃尔弗里达，一同回去。他是不是阿登勋爵且不论，叫那户贵族人家中兴复业、家道重振的，是他，不是别人。
+
+===Original===
+He turned to go the way his cousins had gone. He could see the men-at-arms crowding in the archway of the great gate tower. From a window to his right a lady leaned, pale with terror, and with her were Edred and Elfrida—he could just see their white faces. He made for the door below that window. But it was too late. That dull, thudding sound came again, and this time it was followed by a great crash and a great shouting. The blue sky showed through the archway where the tall gates had been and under the arch was a mass of men shouting, screaming, struggling, and the gleam of steel and the scarlet of brave blood.
+
+Dickie forgot all about the door below the window, forgot all about his cousins, forgot that he had found the treasure and that it was now his business to get himself and the others safely back to their own times. He only saw the house he loved broken into by men he hated; he saw the men he loved spending their blood like water to defend that house.
+
+He drew the little sword that hung at his side and shouting “An Arden! an Arden!” he rushed towards the swaying, staggering melee. He reached it just as the leader of the attacking party had hewn his way through the Arden men and taken his first step on the flagged path of the courtyard. The first step was his last. He stopped, a big, burly fellow in a leathern coat and steel round cap, and looked, bewildered, at the little figure coming at him with all the fire and courage of the Ardens burning in his blue eyes. The big man laughed, and as he laughed Dickie lunged with his sword—the way his tutor had taught him—and the little sword—no tailor’s ornament to a Court dress, but a piece of true steel—went straight and true up into the heart of that big rebel. The man fell, wrenching the blade from Dickie’s hand.
+
+A shout of fury went up from the enemy. A shout of pride and triumph from the Arden men. Men struggled and fought all about him. Next moment Dickie’s hands were tied with a handkerchief, and he stood there breathless and trembling with pride.
+
+“I have killed a man,” he said; “I have killed a man for the King and for Arden.”
+
+===Chinese===
+他转身要走堂兄妹们走过的那条路。他望得见大队甲士正涌进大门楼那道拱洞。右边一扇窗里倚着一位夫人，吓得脸色煞白；跟她在一起的还有埃德雷德和埃尔弗里达——他刚好能望见那两张白脸。他朝那扇窗底下的门奔去。可是迟了。那沉闷的、砰砰的撞城声又响起来，这一回，接着而来的是一声巨响的崩裂和一阵鼎沸的呐喊。高大的城门原本所在的那道拱洞里透出了蓝天；拱洞底下挤满了人，喊的，叫的，扭打的，还有钢铁的寒光和壮士热血的猩红。
+
+窗下的门、堂兄妹，迪基统统忘在了脑后；寻着宝藏、如今该把自己和同伴们平安送回自己的时代——这一层，他也忘了。他只看见他心爱的宅子叫他恨的人破门而入；只看见他爱的人正在像泼水一样抛洒热血，保卫那座宅子。
+
+他拔出挂在腰间的小剑，喊着「阿登在此！阿登在此！」朝那摇摇晃晃、跌跌撞撞的混战冲了过去。他冲到跟前时，恰是攻城的头目一路砍杀、穿过阿登家的甲士，在庭院的石板路上迈出第一步的当口。这第一步，也是他的最后一步。他站住了——一条穿皮外衣、戴钢圆盔的大汉，怔怔地望着朝自己扑来的那个小小身影，那双蓝眼睛里燃着阿登家满腔的火与胆气。大汉笑了；就在他笑的时候，迪基挺剑刺出——用的是导师教的架势——那柄小剑，可不是裁缝钉在朝服上做样子的饰物，而是一段真正的精钢，又直又准，扎进了那个大个子叛党的心窝。那汉子倒下了，把剑身从迪基手里拧了去。
+
+敌阵里腾起一声怒吼。阿登家的兵勇里腾起一声自豪与得胜的欢呼。四面八方的人扭作一团，厮杀不休。转瞬间，迪基的两手给一方手帕捆住了，他站在那里，屏着气，激动得直打颤。
+
+「我杀了一个人，」他说；「为了国王，为了阿登，我杀了一个人。」
+
+===Original===
+They shut him up in the fuel shed and locked the door. Pride and anger filled him. He could think of nothing but that one good thrust for the good cause. But presently he remembered.
+
+He had brought his cousins here—he must get them back safely. But how? On a quiet evening on the road Beale had taught him how to untie hands tied behind the back. He remembered the lesson now and set to work—but it was slow work. And all the time he was thinking, thinking. How could he get out? He knew the fuel shed well enough. The door was strong, there was a beech bar outside. But it was not roofed with tile or lead, as the rest of the Castle was. And Dickie knew something about thatch. Not for nothing had he watched the men thatching the oast-house by the Medway. When his hands were free he stood up and felt for the pins that fasten the thatch.
+
+Suddenly his hands fell by his side. Even if he got out, how could he find his cousins? He would only be found by the rebels and be locked away more securely. He lay down on the floor, lay quite still there. It was despair. This was the end of all his cleverness. He had brought Edred and Elfrida into danger, and he could not get them back again. His anger had led him to defy the Roundheads, and to gratify his hate of them he had sacrificed those two who trusted him. He lay there a long time, and if he cried a little it was very dark in the fuel house, and there was no one to see him.
+
+He was not crying, however, but thinking, thinking, thinking, and trying to find some way out, when he heard a little scratch, scratching on the corner of the shed. He sat up and listened. The scratching went on. He held his breath. Could it be that someone was trying to get in to help him? Nonsense, of course it was only a rat. Next moment a voice spoke so close to him that he started and all but cried out.
+
+===Chinese===
+他们把他关进柴棚，锁上了门。他心里满是骄傲，也满是愤怒。他满脑子只剩那一剑——为正义的缘由刺出的好剑。可不多时他想起来了。
+
+是他把堂兄妹带到这儿来的——他必须把他们平安带回去。可是怎么带呢？路上一个清静的晚上，比尔教过他怎么解开反绑在背后的手。这会儿他记起了那一课，便动手解起来——只是解得很慢。他一边解，一边想呀想呀。他怎么出去呢？柴棚他是再熟不过的。门很结实，外头上着一根山毛榉的门闩。可这柴棚的顶子，不像城堡其他屋顶那样盖着瓦，也不包着铅，而是苫的草。苫草顶的门道，迪基是懂的。他在梅德韦河（the Medway）边看人给烘花屋（oast-house）苫顶，那不是白看的。两手一得空，他站起来，摸索着去寻那些钉草用的木钉。
+
+忽然他的两手垂落下来。就算出去了，他又上哪儿去找堂兄妹呢？他只会叫叛党发现，关得更严实。他躺倒在地板上，一动不动地躺着。这是绝望。他一身机灵，到此统统算数。他把埃德雷德和埃尔弗里达带进了险境，却再也没法子把他们带回去。是他的怒气引着他去顶撞圆颅党人；为着痛快一时、泄一泄对他们的恨，他把信任他的那两个孩子搭了进去。他在那儿躺了很久很久；就算他掉了几滴泪也不要紧，柴棚里黑得很，谁也看不见他。
+
+其实他并没有哭，他是在想，想，想，想找出一条活路，这时候，他听见棚子角落里响起窸窸窣窣轻轻的搔刮。他坐起来听。搔刮声继续着。他屏住了呼吸。会不会有人正设法进来救他？胡说，当然不过是一只耗子。可就在下一刻，一个声音贴着他响起来，惊得他浑身一哆嗦，险些叫出声来。
+
+===Original===
+“Bide where you be, lad, bide still; ’tis only me—old Mouldiwarp of Arden. You be a bold lad, by my faith, so you be. Never an Arden better. Never an Arden of them all.”
+
+“Oh, Mouldiwarp, dear Mouldiwarp, do help me! I led them into this—help me to get them back safe. Do, do, do!”
+
+“So I will, den—dere ain’t no reason in getting all of a fluster. It ain’t fitten for a lad as ’as faced death same’s what you ’ave,” said the voice. “I’ve made a liddle tunnel for ’e—so I ’ave—’ere in dis ’ere corner—you come caten wise crose the floor and you’ll feel it. You crawl down it, and outside you be sure enough.”
+
+Dickie went towards the voice, and sure enough, as the voice said, there was a hole in the ground, just big enough, it seemed, for him to crawl down on hands and knees.
+
+“I’ll go afore,” said the Mouldiwarp, “you come arter. Dere’s naught to be afeared on, Lord Arden.”
+
+“Am I really Lord Arden?” said Dickie, pausing.
+
+“Sure’s I’m alive you be,” the mole answered; “yer uncle’ll tell it you with all de lawyer’s reasons tomorrow morning as sure’s sure. Come along, den. Dere ain’t no time to lose.”
+
+So Dickie went down on his hands and knees, and crept down the mole tunnel of soft, sweet-smelling earth, and then along, and then up—and there they were in the courtyard. There, too, were Edred and Elfrida.
+
+The three children hugged each other, and then turned to the Mouldiwarp.
+
+“How can we get home?”
+
+“The old way,” he said; and from the sky above a swan carriage suddenly swooped. “In with you,” said the Mouldiwarp; “swan carriages can take you from one time to another just as well as one place to another. But we don’t often use ’em—’cause why? swans is dat contrary dey won’t go invisible not for no magic, dey won’t. So everybody can see ’em. Still we can’t pick nor choose when it’s danger like dis ’ere. In with you. Be off with you. This is the last you’ll see o’ me. Be off afore the soldiers sees you.”
+
+===Chinese===
+「待在原地，孩子，待着别动；是我呢——阿登家的老莫迪瓦普（Mouldiwarp）。你是个有胆气的好小子，我对天说，你就是。阿登家数你顶好。一家人里数一数二。」
+
+「哦，莫迪瓦普，亲爱的莫迪瓦普，快救救我！是我领他们闯进来的——帮我把他们平平安安带回去吧。求你，求你，求你！」
+
+「我会的，那还用说——急得乱了方寸可没个道理。像你这样直面过死神的愣小子，犯不上失体统，」那声音说。「我给你掘了一条小地道——掘好了的——就在这个角落里——你猫着腰、贴着地皮摸过来，就能摸着它。你顺着它爬出去，外头保管太平无事。」
+
+迪基朝着声音摸过去；果然，一如那声音说的，地上有一个洞，大小恰够他手脚并用地钻下去。
+
+「我在前头走，」莫迪瓦普说，「你跟着来。没什么可害怕的，阿登勋爵。」
+
+「我果真是阿登勋爵吗？」迪基停住问。
+
+「千真万确，我活着一天就作一天保，」那只鼹鼠答道；「明天一大早，你叔父自会把律师们的那些道理讲给你听，板钉钉一样确凿。走吧，那还用说。耽搁不得了。」
+
+于是迪基手脚并用，钻进那甜软芳香的泥土里鼹鼠掘出的地道，先往下爬，再往前走，然后往上爬——转眼他们已在庭院里了。埃德雷德和埃尔弗里达也在那儿。
+
+三个孩子抱作一团，随后一齐转向莫迪瓦普。
+
+「我们怎么回家呢？」
+
+「老法子，」他说；话音未落，天上忽然俯冲下一辆天鹅车。「进去吧，」莫迪瓦普说；「天鹅车送你们从一个时代到另一个时代，同从一个地方到另一个地方一样便当。只是我们不大常用它——为什么？天鹅性子忒别扭，任凭你什么魔法，它也不肯隐形，就是不肯。于是谁都能看得见它们。可是像这样的险境，由不得我们挑拣。进去吧。快去吧。这是我最后一回见你们了。趁士兵们还没瞧见，快走。」
+
+===Original===
+They squeezed into the swan carriage, all three. The white wings spread and the whole equipage rose into the air unseen by anyone but a Roundhead sentinel, who with great presence of mind gave the alarm, and was kicked for his pains, because when the guard turned out there was nothing to be seen.
+
+The swans flew far too fast for the children to see where they were going, and when the swans began to flap more slowly so that the children could have seen if there had been anything to see, there was nothing to be seen, because it was quite dark. And the air was very cold. But presently a light showed ahead, and next moment there they were in the cave, and stepped out of the carriage on the exact spot where Dickie had set out the moonseeds and Tinkler and the white seal.
+
+The swan carriage went back up the cave with a swish and rustle of wings, and the children went down the hill as quickly as they could—which was not very quickly because of Dickie’s poor lame foot. The boy who had killed a Cromwell’s man with his little sword had not been lame.
+
+Arrived in the courtyard, Dickie proudly led the way and stooped to examine the stones near the ruined arch that had been the chapel door. Alas! there was not a sign of the inscription which Dickie had scratched on the stone when the Roundheads were battering at the gates of Arden Castle.
+
+Then Edred said, “Aha!” in a tone of triumph.
+
+“*I* took notice, too,” he explained. “It’s the fifth stone from the chapel door under the little window with the Arden arms carved over it. There’s no other window with that over it. I’ll get the cold chisel.”
+
+He got it, and when he came back Dickie was on his knees by the wall, and he had dug with his hands and uncovered the stone where he had scratched with the nails. And there was the mark—19. R.D. 08. Only the nail had slipped once or twice while he was doing the 9, so that it looked much more like a five—15. R.D. 08.
+
+“There,” he said, “that’s what I scratched!”
+
+===Chinese===
+三个人都挤进了天鹅车。白翼一张，整个车驾腾空而起，谁也没有瞧见——只除了一个圆颅党哨兵。那哨兵机灵得很，当即发出警报，却为此白吃了一脚：卫队闻声赶到，天上什么也没有。
+
+天鹅飞得太快，孩子们根本看不见正飞向哪里；后来天鹅扑翅慢了下来，孩子们本该看得见了，却又什么也看不见，因为天已黑透。空气又冷得厉害。可是不多时，前方现出一点光，转眼间他们已在洞里，下了车，落脚的地方不多不少，正是迪基摊开月籽、叮铃（Tinkler）和白图章的那一小块地。
+
+天鹅车扇着翅膀，飒飒作响，回身往洞穴深处去了；孩子们尽快往山下走——其实快不了，因为迪基那条可怜的瘸腿。方才用小剑杀了一个克伦威尔部下的那个男孩，是不瘸的。
+
+回到庭院，迪基神气十足地领着头，弯下腰去查看小礼拜堂门那道残拱附近的石头。哎呀！圆颅党攻打阿登城堡大门的时候，他刻在石头上的那行字，连一点痕迹也没有了。
+
+这时埃德雷德得意洋洋地「啊哈！」了一声。
+
+「*我*也留了心，」他解释道。「在小礼拜堂门旁、刻着阿登家纹章的小窗底下，从门数过去第五块石头。别处再没有第二个窗，顶上刻着这个。我去取錾子。」
+
+錾子取来了；他回来的时候，迪基正跪在墙边，用手刨开土，把当年他用铁钉刻画的那块石头露了出来。痕记果然在那里——19. R.D. 08。只可惜刻那个「9」的时候，铁钉滑了一两回，看上去倒更像一个「五」——15. R.D. 08。
+
+「喏，」他说，「这就是我刻的！」
+
+===Original===
+“That?” said Edred. “Why, that’s always been there. We found that when we were digging about, trying to find the treasure. Quite at the beginning, didn’t we, Elf?”
+
+And Elfrida agreed that this was so.
+
+“Well, I scratched it, anyway,” said Dickie. “Now, then, let me go ahead with the chisel.”
+
+Edred let him: he knew how clever Dickie was with his hands, for had he not made a work-box for Elfrida and a tool-chest for Edred, both with lids that fitted?
+
+Dickie got the point of the chisel between the stones and pried and pressed—here and there, and at the other end—till the stone moved forward a little at a time, and they were able to get hold of it, and drag it out. Behind was darkness, a hollow—Dickie plunged his arm in.
+
+“I can feel the door,” he said; “it’s all right.”
+
+“Let’s fetch father,” suggested Elfrida; “he *will* enjoy it so.”
+
+So he was fetched. Elfrida burst into the library where her father was busy with many lawyers’ letters and papers, and also with the lawyer himself, a stout, jolly-looking gentleman in a tweed suit, not a bit like the long, lean, disagreeable, black-coated lawyers you read about in books.
+
+“Please, daddy,” she cried, “we’ve found the treasure. Come and look.”
+
+“What treasure? and how often have I told you not to interrupt me when I am busy?”
+
+“Oh, well,” said Elfrida, “I only thought it would amuse you, daddy. We’ve found a bricked-up place, and there’s a door behind, and I’m almost sure it’s where they hid the treasure when Cromwell’s wicked men took the Castle.”
+
+===Chinese===
+「那个？」埃德雷德说。「嘿，那早就有了。我们当初四处乱刨、寻宝藏的时候，就发现了它。开头头一天就发现了，是不是，艾尔夫（Elf）？」
+
+埃尔弗里达说正是这样。
+
+「反正是我刻的，横竖是了，」迪基说。「好，这回让我拿錾子来干。」
+
+埃德雷德依了他：他知道迪基的手有多巧，不然，他给埃尔弗里达做的那只针线盒、给埃德雷德做的那口工具箱，盖子怎会都严丝合缝？
+
+迪基把錾尖插进两块石头中间，又撬又压——这边，那边，再到另一头——石头一点一点地朝前挪，末了他们能抓住它，把它拖了出来。后头是黑黢黢的一个洞——迪基把胳膊探了进去。
+
+「我摸着门了，」他说；「没问题。」
+
+「去请爸爸来吧，」埃尔弗里达提议；「他*一定*乐坏了。」
+
+于是把父亲请了来。埃尔弗里达一头闯进书房——她父亲正在那里忙着一大堆律师的信件文件，还有律师本人：一个胖墩墩、一团和气的先生，穿一身花呢套装，同你在书上读到的那种又高又瘦、叫人厌烦的黑袍律师全然两样。
+
+「求求你，爸爸，」她喊道，「我们找着宝藏啦。快来瞧瞧。」
+
+「什么宝藏？我同你说过多少回，我忙着的时候不许打岔？」
+
+「哦，好啦，」埃尔弗里达说，「我只想着这能给你解闷儿嘛，爸爸。我们找着一处用砖封死的地方，后头有一扇门，我差不多敢肯定，就是克伦威尔的坏家伙们夺了城堡的时候，他们藏宝藏的地方。」
+
+===Original===
+“There is a legend to that effect,” said Elfrida’s father to the lawyer, who was looking interested. “You must forgive us if our family enthusiasms obliterate our manners. You have not said good morning to Mr. Roscoe, Elfrida.”
+
+“Good morning, Mr. Roscoe,” said Elfrida cheerfully. “I thought it was the engineer’s day and not the lawyer’s. I beg your pardon, you wouldn’t mind me bursting in if you knew how very important the treasure is to the fortunes of our house.”
+
+The lawyer laughed. “I am deeply interested in buried treasure. It would be a great treat to me if Lord Arden would allow me to assist in the search for it.”
+
+“There’s no search *now*,” said Elfrida, “because it’s found. We’ve been searching for ages. Oh, daddy, do come—you’ll be sorry afterwards if you don’t.”
+
+“If Mr. Roscoe doesn’t mind, then,” said her father indulgently. And the two followed Elfrida, believing that they were just going to be kind and to take part in some childish game of make-believe. Their feelings were very different when they peeped through the hole, where Dickie and Edred had removed two more stones, and saw the dusty gray of the wooden door beyond. Very soon all the stones were out, and the door was disclosed.
+
+The lock plate bore the arms of Arden, and the door was not to be shaken.
+
+“We must get a locksmith,” said Lord Arden.
+
+“The big key with the arms on it!” cried Elfrida; “one of those in the iron box. Mightn’t that—?” One flew to fetch it.
+
+A good deal of oil and more patience were needed before the key consented to turn in the lock, but it did turn—and the low passage was disclosed. It hardly seemed a passage at all, so thick and low hung the curtain of dusty cobwebs. But with brooms and lanterns and much sneezing and choking, the whole party got through to the door of the treasure room. And the other key unlocked that. And there in real fact was the treasure just as the children had seen it—the chests and the boxes and the leathern sacks and the bundles done up in straw and in handkerchiefs.
+
+===Chinese===
+「民间确实有这么一类的传说，」埃尔弗里达的父亲对那位律师说——律师正听得兴致勃勃。「我们要是家兴一起、礼数全忘了，还请你包涵。埃尔弗里达，你还没向罗斯科先生（Mr. Roscoe）道早安呢。」
+
+「罗斯科先生，早安，」埃尔弗里达欢欢喜喜地说。「我还当今天是工程师的日子，不是律师的日子呢。对不住；您要是知道这笔宝藏对我们全家的家运有多要紧，我这样闯进来，您绝不会见怪的。」
+
+律师笑了。「埋藏的宝藏，我是深感兴趣的。阿登勋爵若是肯让我帮着寻访，那对我真是天大的乐事。」
+
+「如今*不用*寻访了，」埃尔弗里达说，「因为已经寻着了。我们寻了多少年月了。哦，爸爸，快去吧——您要不走，回头要后悔的。」
+
+「只要罗斯科先生不介意，」她父亲溺爱地说。于是两人跟着埃尔弗里达去了，满心以为不过是发发善心，陪孩子们做一场小孩子装模作样的游戏。等他们凑近那个洞口往里一瞧——迪基和埃德雷德又挪开了两块石头——望见里头木质门那蒙尘的灰暗，两人的心情可就大不一样了。很快，石头全部搬空，那扇门露了形。
+
+锁牌上铸着阿登家的纹章，那门是摇撼不动的。
+
+「得请个锁匠来，」阿登勋爵说。
+
+「有家徽的那把大钥匙！」埃尔弗里达喊道；「铁盒里收着的那几把当中的一把。岂不正好——？」有人飞奔去取了。
+
+上了好些油，又添了加倍多的耐心，那钥匙才肯在锁里转动；到底转动了——一条低矮的夹道显现出来。说是夹道，简直不像夹道，蒙尘的蛛网结成一道又厚又低的帘幕。可是一行人拿了笤帚、提了灯笼，喷嚏连连、呛咳不止，总算穿过夹道，到了藏宝室门前。另一把钥匙又开了它。果不其然，宝藏就在那里，同孩子们见过的分毫不差——木箱、匣子、皮口袋，还有用稻草和手帕裹扎的包袱。
+
+===Original===
+The lawyer, who had come on a bicycle, went off on it, at racing speed, to tell the Bank at Cliffville to come and fetch the treasure, and to bring police to watch over it till it should be safe in the Bank vaults.
+
+“And I’m child enough,” he said before he went, “as well as cautious enough, to beg you not to bring any of it out till I come back, and not to leave guarding the entrance till the police are here.”
+
+So when the treasure at last saw the light of day it saw it under the eyes of policemen and Bank managers and all the servants and all the family and the Beales and True, and half the village beside, who had got wind of the strange happenings at the Castle and had crowded in through the now undefended gate.
+
+It was a glorious treasure—gold and silver plate, jewels and beautiful armor, along with a pile of old parchments which Mr. Roscoe said were worth more than all the rest put together, for they were the title-deeds of great estates.
+
+“And now,” cried Beale, “let’s ’ave a cheer for Lord Arden. Long may ’e enjoy ’is find, says I! ’Ip, ’ip, ’ooray!”
+
+The cheers went up, given with a good heart.
+
+“I thank you all,” said the father of Edred and Elfrida. “I thank you all from my heart. And you may be sure that you shall share in this good fortune. The old lands are in the market. They will be bought back. And every house on Arden land shall be made sound and weather-tight and comfortable. The Castle will be restored—almost certainly. And the fortunes of Arden’s tenantry will be the fortunes of Arden Castle.”
+
+===Chinese===
+那位律师是骑脚踏车来的，这会儿蹬上车，赛跑似的飞驰而去，去叫克利夫维尔（Cliffville）的银行来把宝藏运走，并带上警察来看守，直到宝藏安然进了银行的地下金库。
+
+「我这个人呢，」他临走前说，「胆子比孩子大，心思倒也够缜密，我要求你们：我回来之前，一件也别往外搬；警察没到，谁也别离开进口去守着。」
+
+于是，宝藏重见天日的那一刻，围着看的，有警察，有银行的经理们，有全体仆人，有全家上下，有比尔一家（the Beales）和特鲁（True），还有半个村子的人——他们听说城堡里出了稀奇事，早已从那扇如今无人把守的大门蜂拥而入。
+
+好一笔堂皇的宝藏——金银器皿，珠宝，精美的甲胄，还有一大摞旧羊皮文书；据罗斯科先生说，那些文书比其余的一切加起来还值钱，因为它们是大片田产的地契。
+
+「如今，」比尔喊道，「咱们给阿登勋爵喝一声彩吧。我说的：愿他享用他寻着的宝贝，长长久久！希普，希普，乌拉！」
+
+欢呼声腾起，出自真心实意。
+
+「我谢谢诸位，」埃德雷德和埃尔弗里达的父亲说。「我打心底里谢谢诸位。你们只管放心，这份好运自有你们一份。祖上的田产正在市面上出卖。我们要一一买回来。阿登地界上的每一所房子，都要修得结实、御得住风雨、住得舒坦。城堡要修复——差不多是肯定的了。阿登佃户们的家运，就是阿登城堡的家运。」
+===Original===
+Another cheer went up. But the speaker raised his hand, and silence waited his next words.
+
+“I have something else to tell you,” he said, “and as well now as later. This gentleman, Mr. Roscoe, my solicitor, has this morning brought me news that I am not Lord Arden!”
+
+Loud murmurs of dissatisfaction from the crowd.
+
+“I have no claim to the title,” he went on grimly; “my father was a younger son—the real heir was kidnapped, and supposed to be dead, so I inherited. It is the grandson of that kidnapped heir who is Lord Arden. I know his whole history. I know what he has done, to do honor to himself and to help others.” (“Hear, hear” from Beale.) “I know all his life, and I am proud that he is the head of our house. He will do for you, when he is of age, all that I would have done. And in the meantime I am his guardian. This is Lord Arden,” he said, throwing his arm round the shoulders of Dickie, little lame Dickie, who stood there leaning on his crutch, pale as death. “This is Lord Arden, come to his own. Cheer for him, men, as you never cheered before. Three cheers for Richard Lord Arden!”
+
+===Chinese===
+又一阵欢呼腾起。可是演讲的人举起了手，一屋子人静下来，等他接下去的话。
+
+「我还有一件事要告诉你们，」他说，「现在说，同往后说是一样。这位先生——罗斯科先生，我的事务律师——今天早晨给我带来了消息：我不是阿登勋爵！」
+
+人群里响起一片不平的嘟哝。
+
+「我无权承袭这个名号，」他板着脸接下去；「我的父亲是个幼子——真正的继承人当年叫人拐走，都以为死了，家业便传到了我手里。如今真正的阿登勋爵，是那位被拐走的继承人的孙子。他的整个身世我都知道。他做了些什么——为他自己增光，也扶助旁人——我都知道。」「说得对，说得对。」比尔应声。「他这一辈子的事我全知道，他做了我们这一家门的首领，我引以为荣。等他成年，我原本要为你们做的每一件事，他都会替你们做到。而在那之前，我是他的监护人。这一位，就是阿登勋爵，」他说着，一胳膊搂住迪基的肩——小小的、瘸腿的迪基，拄着拐杖站在那儿，脸白得像死人。「这一位，就是阿登勋爵，如今归返本家。乡亲们，给他喝彩吧，像从来没有喝过彩那样喝彩。为理查德·阿登勋爵，三呼万岁！」
+
+## XII The End / 第十二章 终局
+
+===Original===
+What a triumph for little lame Dickie of Deptford!
+---
+You think, perhaps, that he was happy as well as proud, for proud he certainly was, with those words and those cheers ringing in his ears. He had just done the best he could, and tried to help Beale and the dogs, and the man who had thought himself to be Lord Arden had said, “I am proud that he should be the head of our house,” and all the Arden folk had cheered. It was worth having lived for.
+The unselfish kindness and affection of the man he had displaced, the love of his little cousins, the devotion of Beale, the fact that he was Lord of Arden, and would soon be lord of all the old acres﻿—the knowledge that now he would learn all he chose to learn and hold in his hand some day the destinies of these village folk, all loyal to the name of Arden, the thought of all that he could be and do﻿—all these things, you think, should have made him happy.
+
+===Chinese===
+德普特福德（Deptford）的瘸腿小迪基（Dickie），这是何等的荣耀啊！
+---
+你也许会想，他不但骄傲，而且快活；骄傲是千真万确的——那些话、那些欢呼还在他耳边回响。他刚刚竭尽所能，去帮比尔（Beale）和那群狗，而那位原本自以为是阿登勋爵（Lord Arden）的先生说了：「由他来做我们家族的当家人，我骄傲。」于是全体阿登的人都为他欢呼。一生为了这个而活，也就值了。
+他挤掉了的那个人待他无私而恩厚；他的小堂弟堂妹们疼他；比尔对他忠心耿耿；他身为阿登勋爵，不久便要成为全部古老田产的主人；他知道，从此自己想学什么就能学什么，有朝一日还能把这些村人的命运握在自己手里，而他们都忠心于阿登这个名号；再加上对自己将来能成为什么、能成就什么的全部憧憬——你想，这一切本该让他快活的。
+
+===Original===
+They would have made him happy, but for one thing. All this was won at the expense of those whom he loved best﻿—the children who were his dear cousins and playfellows, the man, their father, who had moved heaven and earth to establish Dickie’s claim to the title, and had been content quietly to stand aside and give up title, castle, lands, and treasure to the little cripple from Deptford.
+Dickie thought of that, and almost only of that, in the days that followed.
+The life he had led in that dreamworld, when James the First was King, seemed to him now a very little thing compared with the present glory, of being the head of the house of Arden, of being the Providence, the loving overlord of all these good peasant folk, who loved his name.
+Yet the thought of those days when he was plain Richard Arden, son of Sir Richard Arden, living in the beautiful house at Deptford, fretted at all his joy in his present state. That, and the thought of all he owed to him who had been Lord of Arden until he came, with his lame foot and his heirship, fretted his soul as rust frets steel. These people had received him, loved him, been kind to him when he was only a tramp boy. And he was repaying them by taking away from them priceless possessions. For so he esteemed the lordship of Arden and the old lands and the old Castle.
+
+===Chinese===
+这一切本该让他快活的，只是有一样东西从中作梗。这一切，全是以他最爱的人为代价换来的——那几个孩子，是他亲爱的堂弟堂妹，也是他的玩伴；还有那个人，他们的父亲——为了证实迪基对这爵位的权利，他曾经上天入地，随后又心甘情愿地悄悄退到一旁，把爵位、城堡、田产和宝藏，统统让给了德普特福德来的小瘸子。
+在此后的日子里，迪基想着这件事，而且几乎满心只想着这件事。
+如今，比起眼前的荣光——做阿登家族的当家人，做这些善良乡民爱戴的守护天意、满怀仁爱的庇主——他当年在那个梦境之国里、詹姆斯一世在位时过的生活，就显得微末极了。
+可是一想到往昔——想到自己那时只是一个平平常常的理查德·阿登（Richard Arden），是理查德·阿登爵士的儿子，住在德普特福德那座美丽的宅子里——他眼下境况中的全部欢乐便被搅得不安。这心事，加上一想到自己欠下那个人的一切——在他拖着瘸腿、带着继承权到来之前，那人是阿登的领主——他的灵魂便受着侵蚀，像钢让锈蚀了。当年他不过是个流浪儿，这些人接待了他，疼爱他，待他好。而他的报答，却是把无价的家当从他们手里拿走。因为在他看来，阿登的领主权位、古老的田地、古老的城堡，正是这样的无价之宝。
+
+===Original===
+Suppose he gave them up﻿—the priceless possessions? Suppose he went away to that sure retreat that was still left him﻿—the past? It was a sacrifice. To give up the here and now, for the far off, the almost forgotten. All that happy other life, that had once held all for which he cared, seemed thin and dreamlike beside the vivid glories of the life here, now. Yet he remembered how once that life, in King James’s time, had seemed the best thing in the world, and how he had chosen to come back from it, to help a helpless middle-aged ne’er-do-weel of a tramp﻿—Beale. Well, he had helped Beale. He had done what he set out to do. For Beale’s sake he had given up the beautiful life for the sordid life. And Beale was a new man, a man that Dickie had made. Surely now he could give up one beautiful life for another﻿—for the sake of these, his flesh and blood, who had so readily, so kindly, so generously set him in the place that had been theirs?
+More and more it came home to Dickie that this was what he had to do. To go back to the times when James the First was King, and never to return to these times at all. It would be very bitter﻿—it would be like leaving home never to return. It was exile. Well, was Richard Lord Arden to be afraid of exile﻿—or of anything else? He must not just disappear either, or they would search and search for him, and never know that he was gone forever. He must slip away, and let the father of Edred and Elfrida be, as he had been, Lord Arden. He must make it appear that he, Richard Lord Arden, was dead. He thought over this very carefully. But if he seemed to be dead, Edred and Elfrida would be very unhappy. Well, they should not be unhappy. He would tell them. And then they would know that he had behaved well, and as an Arden should. Don’t be hard on him for longing for just this “little human praise.” There are very few of us who can do without it; who can bear not to let someone, very near and dear, know that we have behaved rather decently on those occasions when that is what we have done.
+It took Dickie a long time to think out all this, clearly, and with no mistakes. But at last his mind was made up.
+
+===Chinese===
+假如他把这些无价的家当放弃了，会怎样？假如他逃回到那处依然留给他的安稳退身之地——过去——去，又会怎样？那是一种牺牲。舍下此时此地的一切，去换那遥远的、几乎已被忘却的一切。那一段快乐的另一种生活，曾经盛着他所珍视的一切，如今在这边、在眼下这鲜明灿烂的生活映照之下，却显得单薄缥缈，像一场梦。可他记得，当年那段詹姆斯国王时代的生活，曾像是天底下最好的东西，而他是为了帮一个孤苦无依、人到中年还一事无成的流浪汉——比尔——才甘愿从那样的生活里回来的。好了，他帮了比尔。他要做的事做成了。为了比尔，他把美好的生活换成了污浊困顿的生活。而比尔如今是个新人，是迪基造就的人。那么如今，为了这些亲骨肉——他们那么爽快、那么和善、那么慷慨地把原本属于自己的位置让给了他——他自然也可以舍下一种美好生活，去换另一种美好生活，不是吗？
+迪基越来越真切地明白到，这就是他非做不可的事。回到詹姆斯一世在位的年代去，从此再也不回到这个年代来。那会十分苦楚——就像离家而去，永不回来。那是流放。可是，理查德·阿登勋爵难道会怕流放——会怕任何别的什么吗？他也不能只是凭空消失，否则他们会找呀找呀，永远不知道他已一去不返。他必须悄悄走开，让埃德雷德（Edred）和埃尔弗里达（Elfrida）的父亲像从前那样做阿登勋爵。他必须造成一种假象，让人以为他理查德·阿登勋爵已经死了。这件事他想了又想，极其仔细。可是，他若是显得死了，埃德雷德和埃尔弗里达会非常难过。那么，就不该让他们难过。他要告诉他们。这样他们就会知道，他行事端正，不愧是阿登家的人。不要因为他渴求这一点点「小小的人间褒奖」就苛责他。我们当中很少有人离了它还能活；很少有人能忍受不让某个至亲至爱的人知道：在那些我们确实做得体面的场合，我们做得体面。
+迪基花了很长时间，才把这一切想得清清楚楚、不出差错。但他终于拿定了主意。
+
+===Original===
+And then he asked Edred and Elfrida to come up to the cave with him, because he had something to tell them. When they were all there, sitting on the smooth sand by the underground stream, Dickie said﻿—
+“Look here. I’m not going on being Lord Arden.”
+“You can’t help it,” said Edred.
+
+===Chinese===
+于是他请埃德雷德和埃尔弗里达陪他一起到洞穴里去，说他有话要告诉他们。等大家都到了，坐在地下暗河旁平滑的沙地上，迪基说道——
+「听我说。我不打算继续做阿登勋爵了。」
+「这可由不得你，」埃德雷德说。
+
+===Original===
+“Yes, I can. You know how I went and lived in King James’s time. Well, I’m going there again﻿—for good.”
+“You shan’t,” said Elfrida. “I’ll tell father.”
+“I’ve thought of all that,” Dickie said, “and I’m going to ask the Mouldiwarps to make it so that you *can’t* tell. I can’t stay here and feel that I’m turning you and your father out. And think what Edred did for me, in this very cave. No, my mind’s made up.”
+
+===Chinese===
+「我由得了自己。你知道我是怎么到詹姆斯国王的时代去住过一段的。好，我要再去那边——永远住下去。」
+「不许你去，」埃尔弗里达说。「我要告诉爸爸。」
+「这些我都想过了，」迪基说，「我要去求诸位莫德瓦普（Mouldiwarps），把事情安排成你们*没法*告诉任何人。我不能留在这儿，心里总掂着是我把你们和你爸爸往外赶。再想想埃德雷德为我做过的事，就在这个洞穴里。不行，我的主意打定了。」
+
+===Original===
+It was, and they could not shake it.
+“But we shan’t ever see you again.”
+Dickie admitted that this was so.
+“And oh, Dickie,” said Elfrida, with deep concern, “you won’t ever see us again either. Think of that. Whatever will you do without us?”
+
+===Chinese===
+主意是打定了，他们怎么也动摇不了。
+「可我们再也见不着你了。」
+迪基承认确实如此。
+「还有啊，迪基，」埃尔弗里达深深担忧地说，「你也再见不着我们了呀。想想这个。没有我们，你到底怎么办呢？」
+
+===Original===
+“That,” said Dickie, “won’t be so bad as you think. The Elfrida and Edred who live in those times are as like you as two pins. No, they aren’t really! Oh, don’t make it any harder. I’ve got to do it.”
+There was that in his voice which silenced and convinced them. They felt that he had, indeed, to do it.
+“I could never be happy here﻿—never,” he went on; “but I shall be happy there. And you’ll never forget me, though there are one or two things I want you to forget. And I’m going now.”
+
+===Chinese===
+「那个嘛，」迪基说，「不像你想的那么糟。住在那个时代的埃尔弗里达和埃德雷德，跟你们俩像得就像两枚一模一样的别针。不，其实并不真是！哦，别把这件事弄得更难了。我非做不可。」
+他话音里有一种东西，叫他们没了言语，也叫他们信了。他们感觉到，他的确非做不可。
+「在这儿我永远不会快活——永远不会，」他接着说；「可在那边我会快活。你们永远不会忘了我，虽然有一两件事，我要你们忘掉。我现在就走了。」
+
+===Original===
+“Oh, not now; wait and think,” Elfrida implored.
+“I’ve thought of nothing else for a month,” said Dickie, and began to lay out the moonseeds on the smooth sand.
+“Now,” he said, when the pattern was complete, “I shall hold Tinkler and the white seal in my hand and take them with me. When I’ve gone, you can put the moonseeds in your pocket and go home. When they ask you where I am, say I am in the cave. They will come and find my clothes, and they’ll think I was bathing and got drowned.”
+
+===Chinese===
+「哦，别是现在；等一等，再想一想，」埃尔弗里达哀求道。
+「这一个月我想的没有别的，」迪基说着，开始在平滑的沙面上摆开月籽（moonseeds）。
+「好了，」图案摆齐的时候，他说，「我要把叮铃（Tinkler）和白印章（white seal）握在手心里，带着它们一起走。我走了之后，你们把月籽装进口袋，回家去。他们要是问起我在哪儿，就说我在洞穴里。他们会来找，找到我的衣裳，就会当我是下河洗澡淹死了。」
+
+===Original===
+“I can’t bear it,” said Elfrida, bursting into sobs. “I can’t, and I won’t.”
+“I shan’t be really dead, silly,” Richard told her. “We’re bound to meet again some day. People who love each other can’t help meeting again. Old nurse told me so, and she knows everything. Goodbye, Elfrida.” He kissed her. “Goodbye, Edred, old chap. I’d like to kiss you too, if you don’t mind. I know boys don’t, but in the times I’m going to men kiss each other. Raleigh and Drake did, you know.”
+The boys kissed shyly and awkwardly.
+
+===Chinese===
+「我受不了，」埃尔弗里达说，呜咽一下子涌了上来。「我受不了，我也不依。」
+「我又不是真死了，傻瓜，」理查德对她说。「我们总有一天一定要重逢的。彼此相爱的人，想不重逢都不成。老保姆就是这么跟我说的，她什么都知道。再见了，埃尔弗里达。」他吻了她。「再见，埃德雷德，老伙计。你若不介意，我也想亲亲你。我知道男孩儿们不兴这样，可在我要去的那种年代，男人跟男人是亲吻的。雷利和德雷克（Raleigh and Drake）就亲过，你知道的。」
+两个男孩儿又羞又怯、笨手笨脚地吻了他。
+
+===Original===
+“And now, goodbye,” said Richard, and stepped inside the crossed triangles of moonseeds.
+“I wish,” he said slowly, “oh, dear Mouldiwarps of Arden, grant me these last wishes. I wish Edred and Elfrida may never be able to tell what I have done. And I wish that in a year they may forget what I have done, and let them not be unhappy about me, because I shall be very happy. I know I shall,” he added doubtfully, and paused.
+“Oh, Dickie, *don’t*,” the other children cried out together. He went on﻿—
+
+===Chinese===
+「那么，再见了，」理查德说，一脚踏进了交叠的月籽三角当中。
+「我愿望，」他缓缓地说，「哦，阿登的亲爱的诸位莫德瓦普，准许我这些最后的愿望吧。我愿望埃德雷德和埃尔弗里达永远说不出我做过的事。我愿望一年之后他们忘掉我做过的事，也别为我难过，因为我会很快乐的。我知道我会的，」他有些迟疑地补上一句，顿住了。
+「哦，迪基，*别许了*，」另外两个孩子一齐喊出声来。他接着往下说——
+
+===Original===
+“I wish my uncle may restore the Castle, and take care of the poor people so that there *aren’t* any poor people, and everyone’s comfortable, just as I meant to do.”
+He took off his cap and coat and flung them outside the circle, his boots too.
+“I wish I may go back to James the First’s time, and live out my life there, and do honor in my life and death to the house of Arden.”
+
+===Chinese===
+「我愿望我的叔叔修复城堡，照拂穷人，好叫穷人*再*没有了，人人都过得舒舒坦坦，就像我本打算做的那样。」
+他摘下帽子，脱下外衣，抛到圈子外面，靴子也一并抛了出去。
+「我愿望我回到詹姆斯一世的年代去，在那里度过我的一生，生前死后，都为阿登家族增光。」
+
+===Original===
+The children blinked. Dickie and Tinkler and the white seal were gone, and only the empty ring of moonseeds lay on the sand.
+---
+“Shocking bathing fatality,” the newspapers said. “Lord Arden drowned. The body not yet recovered.”
+It never was recovered, of course. Elfrida and Edred said nothing. No wonder, their elders said. The shock was too great and too sudden.
+
+===Chinese===
+两个孩子眨了眨眼。迪基、叮铃和白印章都不见了，沙地上只剩一圈空空的月籽。
+---
+「一桩骇人的游泳惨案，」报纸上这样说。「阿登勋爵溺毙。尸体尚未寻获。」
+尸体当然永远没有寻获。埃尔弗里达和埃德雷德一声不响。这不奇怪，大人们说。打击太大，又来得太突然。
+
+===Original===
+The father of Edred and Elfrida is Lord Arden now. He has done all that Dickie would have done. He has made Arden the happiest and most prosperous village in England, and the stream beside which Dickie bade farewell to his cousins flows, a broad moat round the waters of the Castle, restored now to all its own splendor.
+There is a tablet in the church which tells of the death by drowning of Richard, Sixteenth Lord Arden. The children read it every Sunday for a year, and knew that it did not tell the truth. But by the time the moonseeds had grown and flowered and shed their seeds in the Castle garden they ceased to know this, and talked often, sadly and fondly, of dear cousin Dickie who was drowned. And at the same time they ceased to remember that they had ever been out of their own time into the past, so that if they were to read this book they would think it all nonsense and makeup, and not in the least recognize the story as their own.
+But whatever else is forgotten, Dickie is remembered. And he who gave up his life here for the sake of those he loved will live as long as life shall beat in the hearts of those who loved him.
+
+===Chinese===
+如今，埃德雷德和埃尔弗里达的父亲做了阿登勋爵。迪基本来会做的，他都做了。他把阿登治理成了英格兰最快乐、最兴旺的村庄；那条迪基曾与堂弟堂妹们在水边道别的溪流，如今流成了一道宽阔的护城河，环绕着城堡的水面；城堡已恢复了自己全部的昔日光彩。
+教堂里有一块石牌，记载着理查德——第十六代阿登勋爵——溺水身故的始末。整整一年，孩子们每个礼拜天都去读它，心里明白它说的不是实话。可是等月籽在城堡园子里长起来、开了花、又落了籽，他们就不再明白这一点了，时常忧伤而眷恋地谈起那位亲爱的、淹死了的堂哥迪基。同时他们也记不起自己曾经离开自己的年代去过往昔，因此哪怕他们哪天读到这本书，也只会觉得满纸无稽，全是胡编乱造，丝毫认不出那故事写的就是他们自己。
+可是无论别的什么会被忘掉，迪基总有人记得。这个为了所爱的人舍下此地生命的人，将活下去，活到爱他的人们心中还有生命在搏动的每一个日子。
 
 ===Original===
 ---
-
-“And-here we are,” said Mr. Beale, stopping in a side-street at an open door from which yellow light streamed welcomingly. “Now mind you don’t contradict anything wot I say to people. And don’t you forget you’re my nipper, and you got to call me daddy.”
-
-“I’ll call you farver,” said Dickie. “I got a daddy of my own, you know.”
-
-“Why,” said Mr. Beale, stopping suddenly, “you said he was dead.”
-
-“So he is,” said Dickie; “but ’e’s my daddy all the same.”
-
-“Oh, come on,” said Mr. Beale impatiently. And they went in.
+And Dickie himself. I see him in his ruff and cloak, with his little sword by his side, living out the life he has chosen in the old England when James the First was King. I see him growing in grace and favor, versed in book learning, expert in all noble sports and exercises. For Dickie is not lame now.
+I see the roots of his being taking fast hold of his chosen life, and the life that he renounced receding, receding till he can hardly see it any more.
+I see him, a tall youth, straight and strong, lending the old nurse his arm to walk in the trim, beautiful garden at Deptford. And I hear him say﻿—
 
 ===Chinese===
 ---
+至于迪基本人。我看见他戴着轮状皱领，披着斗篷，胁下佩着一柄小小的剑，在詹姆斯一世为王的老英格兰，把他选定的那种生活一直过下去。我看见他在恩宠与眷顾中日渐长成，通晓书卷学问，一切高贵的技艺和运动无不精熟。因为迪基如今已经不瘸了。
+我看见他生命的根须在他选定的生活里牢牢扎住，而他舍弃的那一种生活却步步退去，步步退去，直到他几乎再也望不见它。
+我看见他，一个挺拔健壮的高个子青年，把胳膊伸给老保姆搀着，陪她在德普特福德那座整洁美丽的园子里散步。我听见他说——
 
-「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爸爸。」
-
-「我管您叫爸爸，」迪基说。「您知道，我自己有个爸爸。」
-
-「咦，」比尔先生猛地站住说，「你不是说他死了吗？」
-
-「是死了，」迪基说；「可他照样是我的爸爸。」
-
-「哦，走吧，」比尔先生不耐烦地说。他们走了进去。
-
-## V “To Get Your Own Living” / 第五章 自食其力
-
-===Original===
-“No,” said Mr. Beale, “we ain’t a-goin’ to crack no more cribs. It’s low﻿—that’s what it is. I quite grant you it’s low. So I s’pose we’ll ’ave to take the road again.”
-
-Dickie and he were sitting in the sunshine on a sloping field. They had been sitting there all the morning, and Dickie had told Mr. Beale all his earthly adventures from the moment the redheaded man had lifted him up to the window of Talbot Court to the time when he had come in by the open door of the common lodging-house.
-
-“What a nipper it is, though!” said Mr. Beale regretfully. “For the burgling, I mean﻿—sharp﻿—clever﻿—no one to touch him. But I don’t cotton to it myself,” he added quickly, “not the burgling, I don’t. You’re always liable to get yourself into trouble over it, one way or the other﻿—that’s the worst of it. I don’t know how it is,” he ended pensively, “but somehow it *always* leads to trouble.”
-
-===Chinese===
-「不行，」比尔先生（Mr. Beale）说，「咱们再也不去撬人家门户了。那营生下作——下作，这我认。所以依我看，咱们只得又去跑路了。」
-
-迪基（Dickie）和他并肩坐在一片斜坡地里的阳光中。他们已经在那儿坐了一个上午；迪基把自己在人世间的种种奇遇，原原本本讲给了比尔先生听——从红头发男人（the redheaded man）把他举上塔尔博特府（Talbot Court）的窗子那一刻起，一直讲到他从一家公共寄宿所敞开的大门里走进去的时候为止。
-
-「可这小家伙真是个宝！」比尔先生不胜惋惜地说。「我是说入室行窃那一行——机灵——聪明——没人比得上他。不过我自己可不中意，」他赶紧补上一句，「入室行窃，我不中意。干这个，早晚要把自己搅进麻烦里去，不是这样就是那样——最糟的就是这个。我也说不清是怎么回事，」他闷闷地收了尾，「可它*总归*要通到麻烦上去，不知怎么就是。」
-
-===Original===
-Dickie picked up seven straws from among the stubble and idly plaited them together; the nurse had taught him this in the dream when he was still weak from the fever.
-
-“That’s very flash, that what you’re doing,” said Beale; “who learned you that?”
-
-“I learned it in a dream,” said Dickie slowly. “I dreamed I ’ad a fever﻿—and﻿—I’ll tell you if you like: it’s a good yarn﻿—good as Here Ward, very near.”
-
-Beale lay back on the dry stubble, his pipe between his teeth.
-
-“Fire away,” he said, and Dickie fired away.
-
-===Chinese===
-迪基从麦茬地里拾起七根麦秆，信手把它们编在一处；这是那位保姆在梦里教的，那时他大病初愈，身子还虚。
-
-「你这手活儿可真够花哨的，」比尔说；「谁教你的？」
-
-「我在梦里学的，」迪基慢慢地说。「我梦见自己害了一场热病——还有——你要听，我就讲给你：是个好故事——差不多跟『赫里·沃德』（Here Ward）一样好。」
-
-比尔往干麦茬上一躺，烟斗叼在牙缝里。
-
-「放胆讲吧，」他说，迪基就放胆讲了起来。
-
-===Original===
-When the long tale ended, the sun was beginning to go down towards its bed in the west. There was a pause.
-
-“You’d make a tidy bit on the ’alls,” said Beale, quite awestruck. “The things you think of! When did you make all that up?”
-
-“I dreamed it, I tell you,” said Dickie.
-
-“You always could stick it on,” said Mr. Beale admiringly.
-
-“I ain’t goin’ to stick it on never no more,” said Dickie. “They called it lying and cheating, where I was﻿—in my dream, I mean.”
-
-===Chinese===
-长故事讲完时，太阳已经开始往西边它睡觉的铺上落去了。静了片刻。
-
-「你上杂耍场准能挣大钱，」比尔说，佩服得五体投地。「你脑子里那些东西！这一套你都是什么时候编出来的？」
-
-「我跟你说了，是梦见的，」迪基说。
-
-「你这添油加醋的本事，从来就有，」比尔先生赞不绝口。
-
-「我再也不要添油加醋了，永远不添了，」迪基说。「在我那地方——我是说，在我梦里——人家管这个叫撒谎，叫骗人。」
-
-===Original===
-“Once let a nipper out of yer sight,” said Mr. Beale sadly, “and see what comes of it! ‘No. 2’ a-goin’ to stick it on no more! Then how’s us to get a honest living? Answer me that, young chap.”
-
-“I don’t know,” said Dickie, “but we got to do it som’ow.”
-
-“It ain’t to be done﻿—not with all the unemployed there is about,” said Mr. Beale. “Besides, you’ve got a regular gift for sticking it on﻿—a talent I call it. And now you want to throw it away. But you can’t. We *got* to live.”
-
-“In the dream,” said Dickie, “there didn’t seem to be no unemployed. Everyone was ’prenticed to a trade. I wish it was like that here.”
-
-“Well, it ain’t,” said Mr. Beale shortly. “I wasn’t never ’prenticed to no trade, no more’n what you’ll be.”
-
-===Chinese===
-「小家伙一离开你的眼皮底下，」比尔先生愁苦地说，「瞧瞧出了什么事！『二号』再也不要添油加醋啦！那咱们正派的生计打哪儿来？你回答回答我，小家伙。」
-
-「我不知道，」迪基说，「可咱们总得想法子办到。」
-
-「办不到——外头失业的人满街都是，轮不上咱们，」比尔先生说。「再说，你这添油加醋的本事是地道的天赋——我看就该叫天才。如今你倒要把它扔了。可扔不得。咱们*总得*活下去。」
-
-「在梦里，」迪基说，「好像就没有失业的人。人人都拜师学一门手艺。真希望这儿也是那样。」
-
-「哼，这儿偏不是，」比尔先生没好气地说。「我就没拜过师学过手艺，你也一样，谁也别想。」
-
-===Original===
-“Worse luck,” said Dickie. “But I started learning a lot of things﻿—games mostly, in the dream, I did﻿—and I started making a boat﻿—a galleon they called it. All the names is different there. And I carved a little box﻿—a fair treat it was﻿—with my father’s arms on it.”
-
-“Yer father’s *what*?”
-
-“Coat of arms. Gentlemen there all has different things﻿—patterns like; they calls ’em coats of arms, and they put it on their silver and on their carriages and their furniture.”
-
-“Put *what*?” Beale asked again.
-
-“The blazon. All gentlepeople have it.”
-
-===Chinese===
-「真倒霉，」迪基说。「可我已经学着做了好多东西——多半是游戏的玩意儿，在梦里学的——我还动手造一条船——人家管它叫『加利恩大帆船』（galleon）。那边的名字全都两样。我还雕了一只小盒子——地道的好东西——上头雕着我父亲的纹章。」
-
-「你父亲的*什么*？」
-
-「纹章。那边的绅士人人都有各不相同的东西——就是些花样图样；他们管它叫纹章，把它刻在银器上，画在马车上，烙在家具上。」
-
-「画*什么*？」比尔又问。
-
-「就是那纹章徽记。有身份的人个个都有。」
-
-===Original===
-“Don’t you come the blazing toff over me,” said Beale with sudden fierceness, “ ’cause I won’t ’ave it. See? It’s them bloomin’ Talbots put all this rot into your head.”
-
-“The Talbots?” said Dickie. “Oh! the Talbots ain’t been gentry more than a couple of hundred years. Our family’s as old as King Alfred.”
-
-“Stow it, I say!” said Beale, more fiercely still. “I see what you’re after; you want us to part company, that’s what you want. Well, go. Go back to yer old Talbots and be the nice lady’s little boy with velvet kicksies and a clean anky once a week. That’s what you do.”
-
-===Chinese===
-「不许拿你那摆谱的阔少爷架子来压我，」比尔忽然发起凶来，「我不吃这一套。听见没有？全是那帮该死的塔尔博特家（the Talbots）的人，把这套鬼话塞进你脑袋的。」
-
-「塔尔博特家？」迪基说。「哦！塔尔博特家顶多也才两百来年的绅士门户。我们家跟阿尔弗雷德大王（King Alfred）一样古老。」
-
-「住口，我叫你住口！」比尔愈发凶了。「我看透你打的什么算盘；你是要咱们散伙，你就是这个意思。那好，走哇。回你那些老塔尔博特家去，去做那位好太太的小少爷，穿天鹅绒裤子，一个礼拜换一块干净手绢。你就这么干去吧。」
-
-===Original===
-Dickie looked forlornly out over the river.
-
-“I can’t ’elp what I dreams, can I?” he said. “In the dream I’d got lots of things. Uncles and aunts an’ a little brother. I never seen him though. An’ a farver and muvver an’ all. It’s different ’ere. I ain’t got nobody but you ’ere﻿—farver.”
-
-“Well, then,” said Beale more gently, “what do you go settin’ of yourself up agin me for?”
-
-“I ain’t,” said Dickie. “I thought you liked me to tell you everythink.”
-
-===Chinese===
-迪基愁眉苦脸地朝河那边望去。
-
-「我梦见什么，我又管不住，是不是？」他说。「在梦里我样样都有。有舅舅，有姨妈，还有个小弟弟。不过我从没见过他。还有爸爸，妈妈，样样都有。这儿可不一样。在这儿，除了你我什么人也没有——爸爸。」
-
-「那么，」比尔的口气软了下来，「你干什么拿自己跟我对着比呢？」
-
-「我没有，」迪基说。「我还当你就爱听我什么都讲给你呢。」
-
-===Original===
-Silence. Dickie could not help noticing the dirty shirt, the dirty face, the three days’ beard, the filthy clothes of his friend, and he thought of his other friend, Sebastian of the Docks. He saw the pale blue reproachful eyes of Beale looking out of that dirty face, and he spoke aloud, quite without meaning to.
-
-“All that don’t make no difference,” he said.
-
-“Eh?” said Beale with miserable, angry eyes.
-
-“Look ’ere,” said Dickie desperately. “I’m a-goin’ to show you. This ’ere’s my Tinkler, what I told you about, what pawns for a bob. I wouldn’t show it to no one but you, swelp me, I wouldn’t.”
-
-He held the rattle out.
-
-Beale took it. “It’s a fancy bit, I will say,” he owned.
-
-===Chinese===
-沉默。迪基不由得注意到朋友那件脏衬衫、那张脏脸、三天没刮的胡子、那一身污秽的衣裳；他想起了另一位朋友——码头上的塞巴斯蒂安（Sebastian）。他看见比尔那双淡蓝的、含着委屈的眼睛从那张脏脸里望出来，就出了声，全然不是有意的。
-
-「那些都不打紧，」他说。
-
-「嗯？」比尔说，眼睛里又委屈又气恼。
-
-「你听着，」迪基豁出去似的说。「我拿给你看。这就是我的叮铃（Tinkler），我跟你讲过的那个，当了也只值一先令。除了你，谁的面我都不给看，老天爷作证，不给看。」
-
-他把摇铃递了过去。
-
-比尔接过去。「好一件精巧玩意儿，这话我认，」他承认道。
-
-===Original===
-“Look ’ere,” said Dickie, “what I mean to say﻿—”
-
-He stopped. What was the use of telling Beale that he had come back out of the dream just for *his* sake? Beale who did not believe in the dream﻿—did not understand it﻿—hated it?
-
-“Don’t you go turning agin me,” he said; “whether I dream or not, you and me’ll stand together. I’m not goin’ to do things wot’s wrong﻿—low, dirty tricks﻿—so I ain’t. But I knows we can get on without that. What would you *like* to do for your living if you could choose?”
-
-===Chinese===
-「你听着，」迪基说，「我想说的是——」
-
-他收住了。告诉比尔，他是为了*他*才从梦里回来的，这有什么用呢？比尔不信那场梦——不懂它——还恨它。
-
-「你可不许从此跟我离心，」他说；「管我做梦不做梦，你跟我总是一条心。错事我不干——下作、腌臜的勾当——我就是不干。可我知道，不靠那个咱们照样能过活。要是随你挑，谋生这碗饭，你*愿意*怎么吃？」
-
-===Original===
-“I warn’t never put to no trade,” said Beale, “ ’cept being ’andy with a ’orse. I was a wagoner’s mate when I was a boy. I likes a ’orse. Or a dawg,” he added. “I ain’t no good wiv me ’ands﻿—not at working, you know﻿—not to say working.”
-
-Dickie suppressed a wild notion he had had of getting into that dream again, learning some useful trade there, waking up and teaching it to Mr. Beale.
-
-“Ain’t there *nothing* else you’d like to do?” he asked.
-
-“I don’t know as there is,” said Mr. Beale drearily; “without it was pigeons.”
-
-===Chinese===
-「我打小就没拜过师，」比尔说，「就会摆弄马。小时候我给赶大车的当过伙计。我喜欢马。要么，狗也行，」他找补了一句。「我这双手不中用——不是干活的料，你明白——正经八百的活儿干不来。」
-
-迪基心里冒出过一个荒唐念头：再回到那个梦里去，在那边学一门顶用的手艺，醒来再教给比尔先生。他把这个念头压了下去。
-
-「就没有*别的*你乐意干的活儿？」他问。
-
-「我想不出有什么，」比尔先生没精打采地说；「除非说鸽子。」
-
-===Original===
-Then Dickie wondered whether things that you learned in dreams would “*stay* learned.” Things you learned to do with your hands. The Greek and the Latin “stayed learned” right enough and sang in his brain encouragingly.
-
-“Don’t you get shirty if I talks about that dream,” he said. “You dunno what a dream it was. I wasn’t kidding you. I did dream it, honor bright. I dreamed I could carve wood﻿—make boxes and things. I wish I ’ad a bit of fine-grained wood. I’d like to try. I’ve got the knife they give me to cut the string of the basket in the train. It’s jolly sharp.”
-
-“What sort o’ wood?” Beale asked.
-
-“It was mahogany I dreamed I made my box with,” said Dickie. “I would like to try.”
-
-“Off ’is poor chump,” Beale murmured with bitter self-reproach; “my doin’ too﻿—puttin’ ’im on to a job like Talbot Court, the nipper is.”
-
-===Chinese===
-于是迪基捉摸起来：梦里学会的东西，会不会也「学住了」不丢？用一双手学会的那些本事。希腊文和拉丁文倒是确确实实「学住了」，在他脑子里叮叮咚咚地唱着，给他打气。
-
-「我一提起那场梦，你可别上火，」他说。「你不知道那是场什么样的梦。我不是诓你。我真做了那个梦，我发誓。我梦见我会雕木头——做盒子什么的。要是有块纹理细的木料就好了。我想试一试。火车上人家给我割篮子绳的那把刀还在我身上。快着呢。」
-
-「什么木料？」比尔问。
-
-「我梦见做盒子用的是桃花心木，」迪基说。「我想试试。」
-
-「可怜的小脑瓜想魔怔了，」比尔喃喃地说，狠狠自责着；「这也怪我——是我把他领去干的塔尔博特府那桩活儿，这小家伙。」
-
-===Original===
-He stretched himself and got up.
-
-“I’ll get yer a bit of mahogany from somewheres,” he said very gently. “I didn’t mean nothing, old chap. You keep all on about yer dreams. I don’t mind. I likes it. Let’s get a brace o’ kippers and make a night of it.”
-
-So they went back to the Gravesend lodging-house.
-
-Next day Mr. Beale produced the lonely leg of a sofa﻿—mahogany, a fat round turned leg, old and seasoned.
-
-===Chinese===
-他伸了个懒腰，站起身来。
-
-「我去哪儿给你弄块桃花心木来，」他说得非常温柔。「我方才什么意思也没有，老伙计。你只管讲你的梦，讲个没完。我不嫌。我爱听。咱们买两条腌熏鲱鱼，今晚好好乐一乐。」
-
-于是他们回到格雷夫森德（Gravesend）的寄宿所去。
-
-第二天，比尔先生拿出一根无依无靠的沙发腿——桃花心木的，车成的一根胖墩墩的圆腿，又旧又干透。
-
-===Original===
-“This what you want?” he asked.
-
-Dickie took it eagerly. “I do wonder if I can,” he said. “I feel just exactly like as if I could. I say, farver, let’s get out in the woods somewheres quiet and take our grub along. Somewheres where nobody can’t say, ‘What you up to?’ and make a mock of me.”
-
-They found a place such as Dickie desired, a warm, sunny nest in the heart of a green wood, and all through the long, warm hours of the autumn day Mr. Beale lay lazy in the sunshine while Dickie, very pale and determined, sliced, chipped, and picked at the sofa leg with the knife the gardener had given him.
-
-It was hard to make him lay the work down even for dinner, which was of a delicious and extravagant kind﻿—new bread, German sausage, and beer in a flat bottle. For from the moment when the knife touched the wood Dickie knew that he had not forgotten, and that what he had done in the Deptford dockyard under the eyes of Sebastian, the shipwright who had helped to sink the Armada, he could do now alone in the woods beyond Gravesend.
-
-===Chinese===
-「你要的是这个？」他问。
-
-迪基急切地接过来。「我倒真想试试自己行不行，」他说。「我觉得自己简直是一准儿能行。我说，爸爸，咱们出去吧，找个清静的树林子，带上吃食。找个没人能说『你鼓捣什么呢？』、没人会笑话我的地方。」
-
-他们找到了一处正合迪基心意的地方：一座绿林深处暖融融、晒得着太阳的小窝。秋日暖洋洋的长长时光里，比尔先生懒洋洋地躺在阳光里；迪基呢，脸色苍白，心意已定，拿园丁送他的那把刀，在沙发腿上又削又凿又抠。
-
-就是为了吃饭，想叫他撂下活儿也难——那顿饭着实丰盛得近乎阔气：新出炉的面包、德国香肠，还有装在扁瓶里的啤酒。因为刀尖一碰上木头，迪基就知道自己没有忘；当年他在德普特福德（Deptford）船坞里、在塞巴斯蒂安——那个帮着击沉过无敌舰队的造船匠——眼皮底下学会的活计，如今在格雷夫森德城外的树林里，独自一人也做得出来。
-
-===Original===
-It was after dinner that Mr. Beale began to be interested.
-
-“Swelp me!” he said; “but you’ve got the hang of it somehow. A box, ain’t it?”
-
-“A box,” said Dickie, smoothing a rough corner; “a box with a lid that fits. And I’ll carve our arms on the top﻿—see, I’ve left that bit stickin’ up a purpose.”
-
-It was the hardest day’s work Dickie had ever done. He stuck to it and stuck to it and stuck to it till there was hardly light left to see it by. But before the light was wholly gone the box had wholly come﻿—with the carved coat of arms and the lid that fitted.
-
-===Chinese===
-直到饭后，比尔先生才来了兴致。
-
-「老天爷！」他说；「你还真摸着门道了。是只盒子，对吧？」
-
-「一只盒子，」迪基说着，磨平一个粗毛的棱角；「一只盒盖严丝合缝的盒子。顶上我要雕咱们的纹章——瞧见没有，那一块我是特意留着没削的。」
-
-这是迪基生平干得最苦的一天活。他钉着干，钉着干，钉着干，一直干到天光几乎照不见活儿了。可是趁着天光还没全黑，盒子完完全全成了——带着雕好的纹章，带着严丝合缝的盖。
-
-===Original===
-“Well,” said Mr. Beale, striking a match to look at it; “if that ain’t a fair treat! There’s many a swell bloke ’ud give ’arf a dollar for that to put ’is baccy in. You’ve got a trade, my son, that’s sure. Why didn’t you let on before as you could? Blow the beastly match! It’s burned me finger.”
-
-The match went out and Beale and Dickie went back to supper in the crowded, gas-lit room. When supper was over﻿—it was tripe and onions and fried potatoes, very luxurious﻿—Beale got up and stood before the fire.
-
-“I’m a-goin’ to ’ave a hauction, I am,” he said to the company at large. “Here’s a thing and a very pretty thing, a baccy-box, or a snuffbox, or a box to shut yer gold money in, or yer diamonds. What offers?”
-
-===Chinese===
-「好家伙，」比尔先生划着一根火柴照它说；「这可真是件地道的好东西！多少阔气的爷们儿肯出半个克朗买它装烟丝。你有一门手艺了，我的儿，这错不了。早先你怎么不说你会这个？该死的火柴！烫了我的手指头。」
-
-火柴灭了，比尔和迪基回到那间点着煤气灯、挤挤挨挨的屋子里去吃晚饭。晚饭吃罢——是牛肚煮洋葱、油炸土豆，阔气得很——比尔站起来，走到炉火跟前。
-
-「我要办一场拍卖，我这就要办了，」他冲满屋子的人说。「这儿有件东西，一件顶漂亮的东西：烟丝盒，鼻烟盒，要不就是装金币的盒子，装钻石的盒子。有人出价没有？」
-
-===Original===
-“ ’And it round,” said a black-browed woman, with a basket covered in American cloth no blacker than her eyes.
-
-“That I will,” said Beale readily. “I’ll ’and it round *in* me ’and. And I’ll do the ’andin’ meself.”
-
-He took it round from one to another, showed the neat corners, the neat carving, the neat fit of the square lid.
-
-===Chinese===
-「传着看吧，」一个黑眉毛的女人说，挎着一只罩美国漆布的篮子，那漆布黑得跟她的眼睛不相上下。
-
-「一定传，」比尔爽快地说。「我拿在*手里*传。传的事，我自己来。」
-
-他把盒子从这个人手里传到那个人手里，给人看那齐整的棱角、齐整的雕工、方盖子严丝合缝的密合。
-
-===Original===
-“Where’d yer nick that?” asked a man with a red handkerchief.
-
-“The nipper made it.”
-
-“Pinched it more likely,” someone said.
-
-“I see ’im make it,” said Beale, frowning a little.
-
-===Chinese===
-「你打哪儿顺来的？」一个系红手巾的汉子问。
-
-「小家伙做的。」
-
-「多半是偷来的吧，」有人说。
-
-「我亲眼见他做的，」比尔说，眉头微微一皱。
-
-===Original===
-“Let me ’ave a squint,” said a dingy gray old man sitting apart. For some reason of his own Beale let the old man take the box into his hand. But he kept very close to him and he kept his eyes on the box.
-
-“All outer one piece,” said the old man. “I dunno oo made it an’ I don’t care, but that was made by a workman as know’d his trade. I was a cabinetmaker once, though you wouldn’t think it to look at me. There ain’t nobody here to pay what that little hobjec’s worth. Hoil it up with a drop of cold linseed and leave it all night, and then in the morning you rub it on yer trouser leg to shine it, and then rub it in the mud to dirty it, and then hoil it again and dirty it again, and you’ll get ’arf a thick ’un for it as a genuwine hold antique. That’s wot you do.”
-
-“Thankee, daddy,” said Beale, “an’ so I will.”
-
-===Chinese===
-「让我瞅一眼，」一个黯淡花白的老人说，他坐在一边。出于自己的某种缘故，比尔让老人把盒子拿到了手里。可他紧挨着老人，眼睛不离那盒子。
-
-「整块料子做的，」老人说。「我不知道是谁做的，也不在乎；可这是出自一个懂行的工匠之手。我从前当过细木匠，虽然瞧着我这模样你不会信。这儿没有谁出得起这个小物件该值的价钱。拿一滴冷亚麻籽油给它上上光，搁一整夜；第二天早上，你在裤腿上把它蹭亮，再拿到泥里蹭脏，然后再上油，再蹭脏，就能当一件真真的老古董，卖它半个金镑。就这么个办法。」
-
-「多谢了，老爹爹，」比尔说；「我就照办。」
-
-===Original===
-He slipped the box in his pocket. When Dickie next saw the box it looked as old as any box need look.
-
-“Now we’ll look out for a shop where they sells these ’ere hold antics,” said Beale. They were on the road and their faces were set towards London. Dickie’s face looked pinched and white. Beale noticed it.
-
-“You don’t look up to much,” he said; “warn’t your bed to your liking?”
-
-“The bed was all right,” said Dickie, thinking of the bed in the dream. “I diden sleep much, though.”
-
-===Chinese===
-他把盒子揣进了衣袋。迪基再见到那盒子时，它已经旧得一只盒子所能旧到的地步了。
-
-「如今咱们就留神找一家卖这种老古董的铺子，」比尔说。他们又上了路，脸朝着伦敦的方向。迪基的脸看上去又瘦又白。比尔瞧出来了。
-
-「你气色不大好哇，」他说；「床不合意吗？」
-
-「床好得很，」迪基说，心里想着梦中那张床。「不过我没怎么睡着。」
-
-===Original===
-“Any more dreams?” Beale asked kindly enough.
-
-“No,” said Dickie. “I think p’raps it was me wanting so to dream it again kep’ me awake.”
-
-“I dessey,” said Beale, picking up a straw to chew.
-
-===Chinese===
-「还做梦吗？」比尔问，口气倒还算和善。
-
-「没有，」迪基说。「我想，兴许是我太想把那场梦再做一遍，反倒睡不着了。」
-
-「兴许是吧，」比尔说着，拾起一根草秆嚼了起来。
-
-===Original===
-Dickie limped along in the dust, the world seemed very big and hard. It was a long way to London and he had not been able to dream that dream again. Perhaps he would never be able to dream it. He stumbled on a big stone and would have fallen but that Beale caught him by the arm, and as he swung round by that arm Beale saw that the boy’s eyes were thick with tears.
-
-“Ain’t ’urt yerself, ’ave yer?” he said﻿—for in all their wanderings these were the first tears Dickie had shed.
-
-“No,” said Dickie, and hid his face against Beale’s coat sleeve. “It’s only﻿—”
-
-“What is it, then?” said Beale, in the accents of long-disused tenderness; “tell your old farver, then﻿—”
-
-“It’s silly,” sobbed Dickie.
-
-“Never you mind whether it’s silly or not,” said Beale. “You out with it.”
-
-===Chinese===
-迪基一瘸一拐地走在尘土里，世界显得又大又硬。到伦敦的路还长，而那场梦他没能再做一回。也许他永远做不成了。他在一块大石头上绊了一下，眼看要摔倒，比尔一把攥住了他的胳膊；他顺着那条胳膊打了个旋儿转过身来，比尔看见孩子的眼睛里蒙满了泪水。
-
-「没摔着自己吧，啊？」他说——因为他们一路漂泊，这还是迪基头一回掉眼泪。
-
-「没有，」迪基说着，把脸埋在比尔的衣袖上。「只是——」
-
-「那么是什么呢？」比尔说，用着一种久已生疏了的温柔的腔调；「那就讲给你老爸爸听——」
-
-「说出来傻气，」迪基抽噎着说。
-
-「傻气不傻气，你不用管，」比尔说。「你只管说出来。」
-
-===Original===
-“In that dream,” said Dickie, “I wasn’t lame.”
-
-“Think of that now,” said Beale admiringly. “You best dream that every night. Then you won’t mind so much of a daytime.”
-
-“But I mind more,” said Dickie, sniffing hard; “much, much more.”
-
-Beale, without more words, made room for him in the crowded perambulator, and they went on. Dickie’s sniffs subsided. Silence. Presently﻿—
-
-“I say, farver, I’m sorry I acted so silly. You never see me blub afore and you won’t again,” he said; and Beale said awkwardly, “That’s all right, mate.”
-
-===Chinese===
-「在那场梦里，」迪基说，「我不瘸。」
-
-「瞧瞧这个梦做的，」比尔赞叹道。「那你顶好夜夜都做这个梦。白天就不那么在乎了。」
-
-「可我更在乎了，」迪基使劲抽着鼻子说；「多得多，多得多的多。」
-
-比尔二话没说，在那挤挤挨挨的婴儿车里给他腾出地方，他们接着走。迪基的抽泣平息了。沉默。过了一会儿——
-
-「我说，爸爸，方才我闹得傻里傻气，对不住。你从前没见我哭过鼻子，往后也不会再见了，」他说；比尔笨嘴拙舌地答道：「这没什么，伙计。」
-
-===Original===
-“You pretty flush?” the boy asked later on.
-
-“Not so dusty,” said the man.
-
-“ ’Cause I wanter give that there little box to a chap I know wot lent me the money for the train to come to you at Gravesend.”
-
-“Pay ’im some other day when we’re flusher.”
-
-“I’d rather pay ’im now,” said Dickie. “I could make another box. There’s a bit of the sofer leg left, ain’t there?”
-
-===Chinese===
-「你手头活泛吗？」后来那孩子问。
-
-「还过得去，」那汉子说。
-
-「因为我想把那只好盒子送给一个我认得的人，他借给我上格雷夫森德来找你的火车钱。」
-
-「等咱们手头更宽绰些，改日再还他。」
-
-「我情愿现在就还他，」迪基说。「我可以再做一只盒子。沙发腿还剩下一段呢，是不是？」
-
-===Original===
-There was, and Dickie worked away at it in the odd moments that cluster round meal times, the half-hours before bed and before the morning start. Mr. Beale begged of all likely foot-passengers, but he noted that the “nipper” no longer “stuck it on.” For the most part he was quite silent. Only when Beale appealed to him he would say, “Farver’s very good to me. I don’t know what I should do without farver.”
-
-And so at last they came to New Cross again, and Mr. Beale stepped in for half a pint at the Railway Hotel, while Dickie went clickety-clack along the pavement to his friend the pawnbroker.
-
-“Here we are again,” said that tradesman; “come to pawn the rattle?”
-
-===Chinese===
-是剩下了一段，迪基就抽空在它上面用功——吃饭点前后、睡前和清晨动身前的那半个钟头半个钟头的零碎时光。比尔先生向一切像样的过路人伸手讨钱，可他留意到，「小家伙」不再「添油加醋」了。他多半一声不响。只有比尔央他搭一句腔时，他才说：「爸爸待我很好。没了爸爸，我不知道可怎么办。」
-
-这样，他们终于又回到了纽克罗斯（New Cross），比尔先生走进「铁路酒店」（Railway Hotel）喝了半品脱酒，迪基则在人行道上咯噔咯噔地走向他的朋友——那个当铺老板。
-
-「咱们又见面啦，」那位老板说；「来当摇铃的？」
-
-===Original===
-Dickie laughed. Pawning the rattle seemed suddenly to have become a very old and good joke between them.
-
-“Look ’ere, mister,” he said; “that chink wot you lent me to get to Gravesend with.” He paused, and added in his other voice, “It was very good of you, sir.”
-
-“I’m not going to lend you any more, if that’s what you’re after,” said the Jew, who had already reproached himself for his confiding generosity.
-
-===Chinese===
-迪基笑了。当当摇铃，忽然之间成了他们俩之间一个又老又好的笑话。
-
-「你听我说，先生，」他说；「你借给我、好让我到格雷夫森德去的那笔钱。」他顿了顿，又用他另一种嗓音添上一句：「您那真是大善心，先生。」
-
-「要是你打的是这个主意，我可不会再借钱给你了，」那位犹太人说；他已经为着自己那回轻信的慷慨数落过自己了。
-
-===Original===
-“It’s not that I’m after,” said Dickie, with dignity. “I wish to repay you.”
-
-“Got the money?” said the Jew, laughing not unkindly.
-
-“No,” said Dickie; “but I’ve got this.” He handed the little box across the counter.
-
-“Where’d you get it?”
-
-“I made it.”
-
-===Chinese===
-「我打的不是那个主意，」迪基说，气度俨然。「我是来还您的。」
-
-「钱带来了？」那位犹太人说，笑着，倒并不刻薄。
-
-「没有，」迪基说；「可我带来了这个。」他把小盒子从柜台上递了过去。
-
-「你打哪儿弄来的？」
-
-「我自己做的。」
-
-===Original===
-The pawnbroker laughed again. “Well, well, I’ll ask no questions and you’ll tell me no lies, eh?”
-
-“I shall certainly tell you no lies,” said Dickie, with the dignity of the dream boy who was not a cripple and was heir to a great and gentle name; “will you take it instead of the money?”
-
-The pawnbroker turned the box over in his hands, while kindness and honesty struggled fiercely within him against the habits of a business life. Dickie eyed the china vases and concertinas and teaspoons tied together in fan shape, and waited silently.
-
-===Chinese===
-当铺老板又笑了。「好啦，好啦，我不问什么，你也不撒谎，是不是？」
-
-「我自然一句谎话也不对您说，」迪基说，带着梦里那个男孩的气派——那孩子不瘸，是一个伟大而高贵的姓氏的继承人；「您肯收下它，抵我的钱吗？」
-
-当铺老板把盒子在手里翻来覆去，心里的善良和诚实，正跟做买卖积下的老习惯激烈地搏斗。迪基望着那些扎成扇形的瓷瓶、六角手风琴和茶匙，一声不响地等着。
-
-===Original===
-“It’s worth more than what I lent you,” the man said at last with an effort; “and it isn’t everyone who would own that, mind you.”
-
-“I know it isn’t,” said Dickie; “will you please take it to pay my debt to you, and if it is worth more, accept it as a grateful gift from one who is still gratefully your debtor.”
-
-“You’d make your fortune on the halls,” said the man, as Beale had said; “the way you talk beats everything. All serene. I’ll take the box in full discharge of your debt. But you might as well tell me where you got it.”
-
-===Chinese===
-「它比借给你的钱还值钱，」那人好容易才说出口；「这一点可不是人人都肯认账的，记着。」
-
-「我知道不是人人都肯认，」迪基说；「请您收下它，抵我的债；要是它更值钱些，就请您把它当作一份感激的礼物收下——送礼的人至今感念您的恩情，还做着您的债户。」
-
-「你上杂耍场准能发财，」那人说，跟比尔说的一样；「你这副谈吐，天下无双。一言为定。我收下盒子，你的债一笔勾销。可你不妨告诉我，盒子是打哪儿来的。」
-
-===Original===
-“I made it,” said Dickie, and put his lips together very tightly.
-
-“You did﻿—did you? Then I’ll tell you what. I’ll give you four bob for every one of them you make and bring to me. You might do different coats of arms﻿—see?”
-
-“I was only taught to do one,” said Dickie.
-
-===Chinese===
-「我做的，」迪基说着，把嘴唇抿得紧紧的。
-
-「你做的——是吗？那我告诉你个主意。往后你做一只，送来一只，我每只给你四先令。你还可以雕些不一样的纹章——懂吗？」
-
-「人家只教过我一种，」迪基说。
-
-===Original===
-Just then a customer came in﻿—a woman with her Sunday dress and a pair of sheets to pawn because her man was out of work and the children were hungry.
-
-“Run along, now,” said the Jew, “I’ve nothing more for you today.” Dickie flushed and went.
-
-Three days later the crutch clattered in at the pawnbroker’s door, and Dickie laid two more little boxes on the counter.
-
-“Here you are,” he said. The pawnbroker looked and exclaimed and questioned and wondered, and Dickie went away with eight silver shillings in his pocket, the first coins he had ever carried in his life. They seemed to have been coined in some fairy mint; they were so different from any other money he had ever handled.
-
-===Chinese===
-恰在这时进来一位顾客——一个女人，拿她的礼拜天衣裳和一副床单来当，因为她的男人没了活儿，孩子们饿着肚子。
-
-「这会儿走吧，」犹太人说，「今天我没什么再给你了。」迪基红了脸，走了。
-
-三天以后，拐杖哒哒地敲着当铺的门进来了，迪基在柜台上又摆了两只小盒子。
-
-「给您送来了，」他说。当铺老板看了，又是惊叹，又是盘问，又是称奇；迪基口袋里揣着八枚银先令走了——那是他有生以来头一回身上带着钱币。这些钱币像是哪座仙家造币厂铸出来的；跟他从前经手的任何钱都那么两样。
-
-===Original===
-Mr. Beale, waiting for him by New Cross Station, put his empty pipe in his pocket and strolled down to meet him. Dickie drew him down a side street and held out the silver. “Two days’ work,” he said. “We ain’t no call to take the road ’cept for a pleasure trip. I got a trade, I ’ave. ’Ow much a week’s four bob a day? Twenty-four bob I make it.”
-
-“Lor!” said Mr. Beale, with his mouth open.
-
-“Now I tell you what, you get ’old of some more old sofy legs and a stone and a strap to sharpen my knife with. And there we are. Twenty-four shillings a week for a chap an’ ’is nipper ain’t so dusty, farver, is it? I’ve thought it all up and settled it all out. So long as the weather holds we’ll sleep in the bed with the green curtains, and I’ll ’ave a green wood for my workshop, and when the nights get cold we’ll rent a room of our very own and live like toffs, won’t us?”
-
-===Chinese===
-比尔先生在纽克罗斯车站旁等他，把空烟斗揣进衣袋，悠悠地下来迎他。迪基把他引到一条僻静的小街，把银子摊了出来。「两天的活儿，」他说。「往后除非是出去逛着玩，咱们犯不上再上路了。我有手艺了，我有了。一天四先令，一礼拜合多少？我算出来是二十四先令。」
-
-「老天爷！」比尔先生说，嘴张得老大。
-
-「现在我告诉你怎么办：你再去弄几条旧沙发腿来，再弄一块磨刀石、一条皮带，好磨我的刀。这就齐了。爷儿俩一礼拜二十四先令，不算寒碜吧，爸爸？这一切我都盘算好了，都定当了。只要天气好，咱们就睡那张挂绿帐子的床，我拿一片绿树林子当我的作坊；等夜里冷了，咱们就租一间完全归自己的屋子，像阔佬一样过活，好不好？」
-
-===Original===
-The child’s eyes were shining with excitement.
-
-“ ’Pon my sam, I believe you *like* work,” said Mr. Beale in tones of intense astonishment.
-
-“I like it better’n cadgin’,” said Dickie.
-
-They did as Dickie had said, and for two days Mr. Beale was content to eat and doze and wake and watch Dickie’s busy fingers and eat and doze again. But on the third day he announced that he was getting the fidgets in his legs.
-
-===Chinese===
-孩子的眼睛亮晶晶的，满是兴奋。
-
-「凭老天爷起誓，我看你*喜欢*干活，」比尔先生说，诧异得不得了。
-
-「比讨饭我喜欢，」迪基说。
-
-他们就照迪基说的做了；两天里，比尔先生甘心吃了睡，睡了醒，醒着看迪基那双忙碌的手，再吃，再睡。可到第三天，他宣称自己两条腿坐不住了。
-
-===Original===
-“I must do a prowl,” he said; “I’ll be back afore sundown. Don’t you forget to eat your dinner when the sun comes level the top of that high tree. So long, matey.”
-
-Mr. Beale slouched off in the sunshine in his filthy old clothes, and Dickie was left to work alone in the green and golden wood. It was very still. Dickie hardly moved at all, and the chips that fell from his work fell more softly than the twigs and acorns that dropped now and then from some high bough. A goldfinch swung on a swaying hazel branch and looked at him with bright eyes, unafraid; a grass snake slid swiftly by﻿—it was out on particular business of its own, so it was not afraid of Dickie nor he of it. A wood-pigeon swept rustling wings across the glade where he sat, and once a squirrel ran right along a bough to look down at him and chatter, thickening its tail as a cat does hers when she is angry.
-
-It was a long and very beautiful day, the first that Dickie had ever spent alone. He worked harder than ever, and when by the lessening light it was impossible to work any longer, he lay back against a tree root to rest his tired back and to gloat over the thought that he had made two boxes in one day﻿—eight shillings﻿—in one single day, eight splendid shillings.
-
-===Chinese===
-「我得出去转一圈，」他说；「日头落山前回来。太阳跟那棵大树顶平齐的时候，别忘了吃饭。再会，伙计。」
-
-比尔先生穿着他那一身又脏又旧的衣裳，在太阳底下拖拖沓沓地去了；树林里剩下迪基独自干活，一片绿中闪金的树林。静极了。迪基几乎一动也不动，活儿上掉下来的木屑，落得比高枝间时时坠下的细枝和橡子还要轻。一只金翅雀在摇曳的榛枝上打着秋千，用亮亮的眼睛望着他，一点儿也不怕；一条水游蛇飞快地溜了过去——它自有要紧的私事在身，所以不怕迪基，迪基也不怕它。一只林鸽扑扇着簌簌作响的翅膀，掠过他坐着的那片林中空地；还有一回，一只松鼠顺着树枝一路跑到他跟前，低头望着他吱吱地叫，尾巴蓬了起来，像母猫发怒时把尾巴蓬起那样。
-
-这是漫长而非常美好的一天，是迪基有生以来头一天独自度过的一天。他干得比什么时候都起劲；等天光淡下去，再干不动了，他就背靠一条树根躺下来，让累酸的脊背歇一歇，美滋滋地回味着一个念头：一天做了两只盒子——八先令——短短一天，八枚神气的先令。
-
-===Original===
-The sun was quite down before Mr. Beale returned. He looked unnaturally fat, and as he sat down on the moss something inside the front of his jacket moved and whined.
-
-“Oh! what is it?” Dickie asked, sitting up, alert in a moment; “not a dawg? Oh! farver, you don’t know how I’ve always wanted a dawg.”
-
-“Well, you’ve a-got yer want now, three times over, you ’ave,” said Beale, and, unbuttoning his jacket, took out a double handful of soft, fluffy sprawling arms and legs and heads and tails﻿—three little fat, white puppies.
-
-“Oh, the jolly little beasts!” said Dickie; “ain’t they fine? Where did you get them?”
-
-===Chinese===
-比尔先生回来时，太阳已经落尽了。他看上去胖得出格；他在青苔上坐下时，外套前襟里有个什么东西动了一动，呜呜地哼哼起来。
-
-「哦！是什么呀？」迪基问，一骨碌坐起来，霎时竖起了耳朵；「不会是狗吧？哦！爸爸，你不知道我打小就想要一只狗。」
-
-「得，你这心愿如今可了啦，还一了三桩，」比尔说着，解开外套，掏出满满两捧软乎乎、毛茸茸、四脚乱蹬的胳膊腿、脑袋和尾巴——三只肥嘟嘟的白毛小奶狗。
-
-「哦，这些欢蹦乱跳的小家伙！」迪基说；「多好啊，是不是？你打哪儿弄来的？」
-
-===Original===
-“They was give me,” said Mr. Beale, re-knotting his handkerchief, “by a lady in the country.”
-
-He fixed his eyes on the soft blue of the darkening sky.
-
-“Try another,” said Dickie calmly.
-
-“Ah! it ain’t no use trying to deceive the nipper﻿—that sharp he is,” said Beale, with a mixture of pride and confusion. “Well, then, not to deceive you, mate, I bought ’em.”
-
-===Chinese===
-「是乡下一位太太送给我的，」比尔先生说，重新系好他的手帕。
-
-他直勾勾地盯着暮色渐浓的天空那片柔和的青色。
-
-「再编一个，」迪基不慌不忙地说。
-
-「嗐！想糊弄这小家伙是白搭——他眼睛毒着呢，」比尔说，又是得意又是发窘。「那么好吧，伙计，不哄你，是我买的。」
-
-===Original===
-“What with?” said Dickie, lightning quick.
-
-“With﻿—with money, mate﻿—with money, of course.”
-
-“How’d you get it?”
-
-No answer.
-
-“You didn’t pinch it?”
-
-“No﻿—on my sacred sam, I didn’t,” said Beale eagerly; “pinching leads to trouble. I’ve ’ad my lesson.”
-
-===Chinese===
-「拿什么买的？」迪基闪电般快。
-
-「拿——拿钱买的，伙计——当然是拿钱。」
-
-「钱打哪儿来的？」
-
-没有回答。
-
-「不是偷的吧？」
-
-「不是——凭我神圣的老天爷起誓，不是，」比尔急忙说；「偷盗要招祸的。我受过教训了。」
-
-===Original===
-“You cadged it, then?” said Dickie.
-
-“Well,” said Beale sheepishly, “what if I did?”
-
-“You’ve spoiled everything,” said Dickie, furious, and he flung the two newly finished boxes violently to the ground, and sat frowning with eyes downcast.
-
-Beale, on all fours, retrieved the boxes.
-
-“Two,” he said, in awestruck tones; “there never was such a nipper!”
-
-“It doesn’t matter,” said Dickie in a heartbroken voice, “you’ve spoiled everything, and you lie to me, too. It’s all spoiled. I wish I’d never come back outer the dream, so I do.”
-
-===Chinese===
-「那就是讨来的？」迪基说。
-
-「呃，」比尔讪讪地说，「就算是讨来的，又怎么样？」
-
-「你把什么都毁了，」迪基怒不可遏。他把两只刚做好的盒子狠狠摔在地上，蹙着眉坐在那儿，眼睛望着地下。
-
-比尔手脚并用，把盒子捡了回来。
-
-「两只，」他说，声气里满是敬畏；「天底下就没见过这样的小家伙！」
-
-「不要紧的，」迪基说，声音里透着心碎；「你把什么都毁了，你还骗我。全毁了。我真恨不得从没从梦里回来，真的恨不得。」
-
-===Original===
-“Now lookee here,” said Beale sternly, “don’t you come this over us, ’cause I won’t stand it, d’y ’ear? Am I the master or is it you? D’ye think I’m going to put up with being bullied and druv by a little nipper like as I could lay out with one ’and as easy as what I could one of them pups?” He moved his foot among the soft, strong little things that were uttering baby-growls and biting at his broken boot with their little white teeth.
-
-“Do,” said Dickie bitterly, “lay me out if you want to. I don’t care.”
-
-“Now, now, matey”﻿—Beale’s tone changed suddenly to affectionate remonstrance﻿—“I was only kiddin’. Don’t take it like that. You know I wouldn’t ’urt a ’air of yer ’ed, so I wouldn’t.”
-
-“I wanted us to live honest by our work﻿—we was doing it. And you’ve lowered us to the cadgin’ again. That’s what I can’t stick,” said Dickie.
-
-===Chinese===
-「喂，你听好了，」比尔厉声说，「不许你这样摆布咱们，我不受这个，听见没有？到底当家的是我，还是你？你以为我受得了一个小家伙对我指手画脚、欺负作践吗？要知道我一只手就能把你撂倒，跟撂倒那几只狗崽一样容易。」他的脚在那几只软绵绵、力气挺足的小东西中间挪了挪，它们正奶声奶气地咆哮，用雪白的小牙咬他那破靴子。
-
-「撂吧，」迪基狠狠地说；「你乐意，就把我撂倒好了。我不在乎。」
-
-「好啦，好啦，老伙计」——比尔的声气忽然一转，变成亲亲热热的劝哄——「我不过逗你玩儿呢。别当真嘛。你晓得我连你一根头发也不肯伤的，真的。」
-
-「我要咱们凭手艺正正经经地过活——咱们本来正干着呢。可你又把咱们拖回讨饭的老路上去了。这个我受不住，」迪基说。
-
-===Original===
-“It wasn’t. I didn’t have to do a single bit of patter for it anyhow. It was a wedding, and I stopped to ’ave a squint, and there’d been a water-cart as ’ad stopped to ’ave a squint too, and made a puddle as big as a tea-tray, and all the path wet. An’ the lady in her white, she looks at the path and the gent ’e looks at ’er white boots﻿—an’ I off’s with me coat like that there Rally gent you yarned me about, and flops it down in the middle of the puddle, right in front of the gal. And she tips me a smile like a hangel and ’olds out ’er hand﻿—in ’er white glove and all﻿—and yer know what my ’ands is like, matey.”
-
-“Yes,” said Dickie, “go on.”
-
-“And she just touched me ’and and walks across me coat. And the people laughed and clapped﻿—silly apes! And the gent ’e tipped me a thick ’un, and I spotted the pups a month ago, and I knew I could have ’em for five bob, so I got ’em. And I’ll sell em for thribble the money, you see if I don’t. An’ I thought you’d be as pleased as pleased﻿—me actin’ so silly, like as if I was one of them yarns o’ yourn an’ all. And then first minute I gets ’ere, you sets on to me. But that’s always the way.”
-
-===Chinese===
-「不是讨来的。这回我一句花言巧语也没使。是个办喜事的，我站住看了一眼，一辆洒水车也停住看了一眼，留下一汪茶盘那么大的水，整条小路都湿了。那位穿白裙子的太太看看小路，那位先生就看着她的白靴子——我就像你给我讲过的那位雷利绅士（Rally）似的，唰地脱下外套，啪地铺在那汪水当中，正铺在那位小姐脚前。她冲我一笑，笑得跟天使似的，伸出手来——还戴着白手套呢——你知道我这双手是什么模样，伙计。」
-
-「知道，」迪基说，「往下讲。」
-
-「她只用指尖碰了碰我的手，就从我的外套上走了过去。人们又笑又拍手——一群傻猿猴！那位先生赏了我一镑。还有那几只狗崽，一个月前我就相中了，知道五先令就能弄到手，就买了下来。我还要照三倍的价卖出去，你不信瞧着。我原想着你会高兴得不得了——瞧我演得那么傻里傻气，倒像你讲的那些故事里的一个人物似的。可我刚一到这儿，头一件事，你就数落起我来。可事情向来就是这个样。」
-
-===Original===
-“Please, please forgive me, father,” said Dickie, very much ashamed of himself; “I am so sorry. And it *was* nice of you and I am pleased﻿—and I do love the pups﻿—and we won’t sell all three, will us? I would so like to have one. I’d call it ‘True.’ One of the dogs in my dream was called that. You do forgive me, don’t you, father?”
-
-“Oh! that’s all right,” said Beale.
-
-Next day again a little boy worked alone in a wood, and yet not alone, for a small pup sprawled and yapped and scrapped and grunted round him as he worked. No squirrels or birds came that day to lighten Dickie’s solitude, but True was more to him than many birds or squirrels. A woman they had overtaken on the road had given him a bit of blue ribbon for the puppy’s neck, in return for the lift which Mr. Beale had given her basket on the perambulator. She was selling ribbons and cottons and needles from door to door, and made a poor thing of it, she told them. “An’ my grandfather ’e farmed ’is own land in Sussex,” she told them, looking with bleared eyes across the fields.
-
-===Chinese===
-「求您了，求您原谅我，爸爸，」迪基说，羞愧极了；「我太对不起了。您那*确实*是顶好的一番美意，我也高兴——我也真心疼这几只狗崽——咱们不把三只全卖了，好不好？我顶顶想留一只。我要给它起名叫『特鲁』。我梦里有一条狗就叫这个名字。您肯原谅我的，对吧，爸爸？」
-
-「哦！这没什么，」比尔说。
-
-第二天，又是一个小男孩独自在树林里干活——却又不全然独自，因为一只小狗崽在他干活时四脚朝天躺在旁边，汪汪地叫，扑扑腾腾，哼哼唧唧。那天没有松鼠，也没有鸟儿来给迪基排遣孤单；可有特鲁在，比多少鸟雀、多少松鼠都强。路上他们赶上来的一个女人，送了他一截蓝缎带拴小狗的脖子，作为比尔先生用婴儿车替她捎篮子的谢礼。她挨家挨户卖缎带、棉线和缝针，据她自己说，这营生做得够惨的。「俺爷爷当年在萨塞克斯（Sussex）自己有地种，」她对他们说，一双昏花的眼睛望着田野那边。
-
-===Original===
-Dickie only made a box and a part of a box that day. And while he sat making it, far away in London a respectable-looking man was walking up and down Regent Street among the shoppers and the motors and carriages, with a fluffy little white dog under each arm. And he sold both the dogs.
-
-“One was a lady in a carriage,” he told Dickie later on. “Arst ’er two thick ’uns, I did. Never turned a hair, no more I didn’t. She didn’t care what its price was, bless you. Said it was a dinky darling and she wanted it. Gent said he’d get her plenty better. No﻿—she wanted that. An’ she got it too. A fool and his money’s soon parted’s what I say. And t’other one I let ’im go cheap, for fourteen bob, to a black clergyman﻿—black as your hat he was, from foreign parts. So now we’re bloomin’ toffs, an’ I’ll get a pair of reach-me-downs this very bloomin’ night. And what price that there room you was talkin’ about?”
-
-It was the beginning of a new life. Dickie wrote out their accounts on a large flagstone near the horse trough by the “Chequers,” with a bit of billiard chalk that a man gave him.
-
-===Chinese===
-那天迪基只做成了一只盒子，还有半只。他坐着做盒子的时候，远在伦敦，一位模样体面的先生正两条胳膊各夹着一只毛茸茸的小白狗，在摄政街（Regent Street）上，在买东西的人、汽车和马车中间，来回踱步。他把两条狗都卖掉了。
-
-「一条卖给了一位坐马车的太太。我要了她两个金镑，面不改色，真真的。价钱她压根儿不在乎，老天保佑。说它是个顶可爱的小乖乖，她就要它。那位先生说，好的他还能给她弄到。不——她就要这一条。她还真把它买走了。我说呀，傻瓜跟他的钱，转眼就分家。另一条我贱卖了，十四先令，卖给一个黑人牧师——黑得跟你的帽子似的，是外国来的。这么着，咱们如今成了呱呱叫的阔佬，就在今儿这个呱呱叫的夜里，我就能置上一身现成衣裳。还有你先前说的那间屋子，如今要多少钱？」
-
-新的生活开始了。迪基拿了人家送的一小截擦球杆的粉，在『棋盘』（the "Chequers"）酒馆旁饮马槽边的一块大石板上，把他们的账目写了出来。
-
-===Original===
-It was like this:﻿—
-
-Got:
-
-Box
-
-4
-
-Box
-
-4
-
-Box
-
-4
-
-Box
-
-4
-
-Dog
-
-40
-
-Dog
-
-14
-
-70
-
-Spent:
-
-Dogs
-
-4
-
-Grub
-
-19
-
-Tram
-
-4
-
-Leg
-
-2
-
-29
-
-===Chinese===
-账是这样的：——
-
-收入：
-
-盒子
-
-4
-
-盒子
-
-4
-
-盒子
-
-4
-
-盒子
-
-4
-
-狗
-
-40
-
-狗
-
-14
-
-70
-
-支出：
-
-狗
-
-4
-
-吃食
-
-19
-
-电车
-
-4
-
-沙发腿
-
-2
-
-29
-
-===Original===
-and he made out before he rubbed the chalk off the stone that the difference between twenty-nine shillings and seventy was about two pounds﻿—and that was more than Dickie had ever had, or Beale either, for many a long year.
-
-Then Beale came, wiping his mouth, and they walked idly up the road. Lodgings. Or rather *a* lodging. A room. But when you have had what is called the key of the street for years enough, you hardly know where to look for the key of a room.
-
-“Where’d you like to be?” Beale asked anxiously. “You like country best, don’t yer?”
-
-===Chinese===
-趁还没拿袖子把石板上的粉笔字擦掉，他把账算明白了：二十九先令和七十先令之间，差着大约两镑——这比迪基有生以来手里任何一回的钱都多，也比比尔先生许多年来的哪一回都多。
-
-后来比尔回来了，抹着嘴；两人信步在大路上走着。住处。不如说是*一处*住处。一间屋子。可要是把那把人称「大街的钥匙」——也就是满街露宿——的东西在你手里拿够了年头，你简直不知道该上哪儿去找一间屋子的钥匙。
-
-「你想住哪儿？」比尔殷切地问。「你顶喜欢乡下，是不是？」
-
-===Original===
-“Yes,” said Dickie.
-
-“But in the wintertime?” Beale urged.
-
-“Well, town then,” said Dickie, who was trying to invent a box of a new and different shape to be carved next day.
-
-“I could keep a lookout for likely pups,” said Beale; “there’s a plenty here and there all about﻿—and you with your boxes. We might go to three bob a week for the room.”
-
-“I’d like a ’ouse with a garden,” said Dickie.
-
-===Chinese===
-「是，」迪基说。
-
-「可到了冬天呢？」比尔催问。
-
-「那——就住城里吧，」迪基说。他一心想设计一只新式的、样式不同的盒子，明天好雕。
-
-「我可以留神物色中用的狗崽，」比尔说；「这一带零零星星到处都有——你呢，配上你的盒子。咱们那间屋子，一礼拜三先令也租得起。」
-
-「我想要一座带园子的房子，」迪基说。
-
-===Original===
-“Go back to yer Talbots,” said Beale.
-
-“No﻿—but look ’ere,” said Dickie, “if we was to take a ’ouse﻿—just a little ’ouse, and let half of it.”
-
-“We ain’t got no sticks to put in it.”
-
-“Ain’t there some way you get furniture without payin’ for it?”
-
-“ ’Ire systim. But that’s for toffs on three quid a week, reg’lar wages. They wouldn’t look at us.”
-
-===Chinese===
-「回你那塔尔博特家去，」比尔说。
-
-「不——可是你听我说，」迪基说，「要是咱们租一座房子——就一座小房子，再把一半分租出去呢？」
-
-「咱们可没有家什往里搁。」
-
-「就没有什么法子，家具不用花钱就能得着？」
-
-「租借制呗。可那是给阔佬预备的——周薪三镑、拿正经工钱的主儿。他们连看也不看咱们一眼。」
-
-===Original===
-“We’ll get three quid right enough afore we done,” said Dickie firmly; “and if you want London, I’d like our old house because of the seeds I sowed in the garden; I lay they’ll keep on a-coming up, forever and ever. That’s what annuals means. The chap next door told me. It means flowers as comes up fresh every year. Let’s tramp up, and I’ll show it to you﻿—where we used to live.”
-
-And when they had tramped up and Dickie had shown Mr. Beale the sad-faced little house, Mr. Beale owned that it would do ’em a fair treat.
-
-“But we must ’ave some bits of sticks or else nobody won’t let us have no ’ouses.”
-
-===Chinese===
-「咱们还没干到头儿，三镑准就有了，」迪基说得斩钉截铁；「你要是想在伦敦，我倒愿意住咱们那座老房子，因为我在园子里撒过花籽；我敢说它们会一直往上冒，冒一辈子，冒到地老天荒。一年生的花就是这个意思。隔壁那个小伙子告诉我的。意思就是年年都冒出新鲜花来的花。咱们走着上去，我指给你看——咱们从前住的地方。」
-
-等他们一路走着到了，迪基把那座愁眉苦脸的小房子指给比尔先生看，比尔先生也承认，这房子对他们来说真是再合适不过。
-
-「可咱们总得有几样家什，不然谁也不肯把房子租给咱们。」
-
-===Original===
-They flattened their noses against the front window. The newspapers and dirty sackings still lay scattered on the floor as they had fallen from Dickie when he had got up in the morning after the night when he had had The Dream.
-
-The sight pulled at Dickie’s heartstrings. He felt as a man might feel who beheld once more the seaport from which in old and beautiful days he had set sail for the shores of romance, the golden splendor of The Fortunate Islands.
-
-“I could doss ’ere again,” he said wistfully; “it ’ud save fourpence. Both ’ouses both sides is empty. Nobody wouldn’t know.”
-
-===Chinese===
-他们把鼻子贴在前窗玻璃上往里瞧。报纸和脏麻袋片还满地摊着，还是那天早晨——做了那场梦的那一夜之后的早晨——迪基起床时蹬落下来的原样。
-
-这景象拽得迪基的心弦发疼。他就像一个人重又望见了当年的海港——往昔那些美好的日子里，他就是从那里扬帆起航，驶向传奇的彼岸，驶向幸福群岛（the Fortunate Islands）的金色光辉。
-
-「咱们可以再在这儿睡一夜，能省下四便士。两边邻屋全空着。谁也不会知道。」
-
-===Original===
-“We don’t need to look to our fourpences so sharp’s all that,” said Beale.
-
-“I’d like to.”
-
-“Wonder you ain’t afeared.”
-
-“I’m used to it,” said Dickie; “it was our own ’ouse, you see.”
-
-“You come along to yer supper,” said Beale; “don’t be so flash with yer own ’ouses.”
-
-===Chinese===
-「咱们如今用不着把四便士抠得那么紧了，」比尔说。
-
-「我愿意省。」
-
-「倒奇怪你竟不怕。」
-
-「我习惯了，」迪基说；「要知道，那到底是咱们自己的房子。」
-
-「你跟我吃晚饭去吧，」比尔说；「别拿你的房子显摆了。」
-
-===Original===
-They had supper at a coffee-shop in the Broadway.
-
-“Two mugs, four billiard balls, and ’arf a dozen doorsteps,” was Mr. Beale’s order. You or I, more polite if less picturesque, would perhaps have said, “Two cups of tea, four eggs, and some thick bread and butter.” It was a pleasant meal. Only just at the end it turned into something quite different. The shop was one of those old-fashioned ones, divided by partitions like the stalls in a stable, and over the top of this partition there suddenly appeared a head.
-
-Dickie’s mug paused in air halfway to his mouth, which remained open.
-
-===Chinese===
-他们在布罗德韦（the Broadway）的一家咖啡小吃店里吃了晚饭。
-
-「两杯茶，四个台球，再来半打门台阶儿」，这是比尔先生的点法。换上你或我，说得会更客气些，只是没那么有声有色：「来两杯茶，四个鸡蛋，再来点儿厚厚的黄油面包。」这顿饭吃得挺痛快。只是到了末尾，事情忽然全变了样。那店是老式的，用隔板隔成一格一格，跟马厩里的格子间一样；就在隔板上头，忽然探出一个脑袋来。
-
-迪基的杯子停在半空，离嘴还有一半的路，嘴张着合不拢。
-
-===Original===
-“What’s up?” Beale asked, trying to turn on the narrow seat and look up, which he couldn’t do.
-
-“It’s ’im,” whispered Dickie, setting down the mug. “That red’eaded chap wot I never see.”
-
-And then the redheaded man came round the partition and sat down beside Beale and talked to him, and Dickie wished he wouldn’t. He heard little of the conversation; only “better luck next time” from the redheaded man, and “I don’t know as I’m taking any” from Beale, and at the parting the redheaded man saying, “I’ll doss same shop as wot you do,” and Beale giving the name of the lodging-house where, on the way to the coffee-shop, Beale had left the perambulator and engaged their beds.
-
-“Tell you all about it in the morning” were the last words of the redheaded one as he slouched out, and Dickie and Beale were left to finish the doorsteps and drink the cold tea that had slopped into their saucers.
-
-===Chinese===
-「怎么啦？」比尔问，想在那条窄凳上转过身抬头看，可他转不过去。
-
-「是他，」迪基说着，放下杯子。「就是那个我从来没见过的红头发家伙。」
-
-随后那个红头发男人绕过隔板，在比尔身边坐下，跟他攀谈起来；迪基真巴不得他不这样。谈话的内容他没听进去多少：只听见红头发男人说了句「下回手气好点儿」，比尔回了句「我可没说我要沾手」；道别的时候，红头发男人说「我跟你在同一家客栈睡」，比尔就报出了那家寄宿所的名字——上小吃店来的路上，比尔已经把婴儿车寄在那儿，订下了两张床。
-
-「明儿一早细细讲给你听」——这是红头发家伙拖拖沓沓出了门留下的最后一句话；迪基和比尔只好把剩下的门台阶儿吃完，把淌到碟子里的凉茶喝掉。
-
-===Original===
-When they went out Dickie said﻿—
-
-“What did he want, farver﻿—that redheaded chap?”
-
-Beale did not at once answer.
-
-===Chinese===
-出门的时候，迪基说——
-
-「他要干什么，爸爸——那个红头发家伙？」
-
-比尔没有马上回答。
-
-===Original===
-“I wouldn’t if I was you,” said Dickie, looking straight in front of him as they walked.
-
-“Wouldn’t what?”
-
-“Whatever he wants to.”
-
-“Why, I ain’t told you yet what he *does* want.”
-
-===Chinese===
-「我要是你，就不干，」迪基说，眼睛直直地望着前头，两人一路走着。
-
-「不干什么？」
-
-「不管他要什么，都不干。」
-
-「咦，他*究竟*要干什么，我还没告诉你呢。」
-
-===Original===
-“ ’E ain’t up to no good﻿—I know that.”
-
-“ ’E’s full of notions, that’s wot ’e is,” said Beale. “If some of ’is notions come out right ’e’ll be a-ridin’ in ’is own cart and ’orse afore we know where we are﻿—and us a-tramping in ’is dust.”
-
-“Ridin’ in Black Maria, more like,” said Dickie.
-
-“Well, I ain’t askin’ *you* to do anything, am I?” said Beale.
-
-“No!﻿—you ain’t. But whatever you’re in, I’m a-goin’ to be in, that’s all.”
-
-===Chinese===
-「他没安好心——这个我知道。」
-
-「他一肚子鬼主意，就是这点毛病。他那主意里但凡有一条成了，不知不觉他就会坐上自己的马车，套上自己的马——咱们倒跟在他后头吃土。」
-
-「坐『黑玛丽』（Black Maria）囚车还差不多，」迪基说。
-
-「再说，我又没求*你*干什么，是不是？」比尔说。
-
-「对！——你没求我。可不管你搅进什么事里，我都跟你一道搅进去，就这样。」
-
-===Original===
-“Don’t you take on,” said Beale comfortably; “I ain’t said I’ll be in anything yet, ’ave I? Let’s ’ear what ’e says in the morning. If ’is lay ain’t a safe lay old Beale won’t be in it﻿—you may lay to that.”
-
-“Don’t let’s,” said Dickie earnestly. “Look ’ere, father, let us go, both two of us, and sleep in that there old ’ouse of ours. I don’t want that red’eaded chap. He’ll spoil everything﻿—I know ’e will, just as we’re a-gettin’ along so straight and gay. Don’t let’s go to that there doss; let’s lay in the old ’ouse.”
-
-“Ain’t I never to ’ave never a word with nobody without it’s you?” said Beale, but not angrily.
-
-“Not with ’im; ’e ain’t no class,” said Dickie firmly; “and oh! farver, I do so wanter sleep in that ’ouse, that was where I ’ad The Dream, you know.”
-
-===Chinese===
-「你别犯愁，」比尔宽心地说；「我还没答应搅和什么，对不对？先听听他明儿早上怎么说。他那路子要是不稳妥，老比尔就不掺和——这你可以放心。」
-
-「咱们别去，」迪基恳切地说。「你听我说，爸爸，咱们俩自己去，睡在咱们那座老房子里。我不要那个红头发家伙。他会把一切都搅坏的——我知道他会的，眼看咱们正过得又正派又快活。别上那个客栈了；咱们睡老房子去。」
-
-「难道我跟谁说句话，都非得经过你不可？」比尔说，但并不恼。
-
-「跟那号人不行；他不配，」迪基说得斩钉截铁；「哦！爸爸，我是那么想在那座房子里睡，你不知道，我就是在那儿做了那场梦的。」
-
-===Original===
-“Oh, well﻿—come on, then,” said Beale; “lucky we’ve got our thick coats on.”
-
-It was quite easy for Dickie to get into the house, just as he had done before, and to go along the passage and open the front door for Mr. Beale, who walked in as bold as brass. They made themselves comfortable with the sacking and old papers﻿—but one at least of the two missed the luxury of clean air and soft moss and a bed canopy strewn with stars. Mr. Beale was soon asleep and Dickie lay still, his heart beating to the tune of the hope that now at last, in this place where it had once come, his dream would come again. But it did not come﻿—even sleep, plain, restful, dreamless sleep, would not come to him. At last he could lie still no longer. He slipped from under the paper, whose rustling did not disturb Mr. Beale’s slumbers, and moved into the square of light thrown through the window by the street lamp. He felt in his pockets, pulled out Tinkler and the white seal, set them on the floor, and, moved by memories of the great night when his dream had come to him, arranged the moonseeds round them in the same pattern that they had lain in on that night of nights. And the moment that he had lain the last seed, completing the crossed triangles, the magic began again. All was as it had been before. The tired eyes that must close, the feeling that through his closed eyelids he could yet see something moving in the centre of the star that the two triangles made.
-
-===Chinese===
-「哦，好吧——那就走，」比尔说；「还好咱们身上穿着厚外衣。」
-
-迪基进那座房子易如反掌，跟先前那次一样；他顺着走廊走过去，替比尔先生打开前门，比尔先生大模大样地走了进去。他们拿麻袋片和旧报纸把自己安顿舒服——可这爷儿俩至少有一个，觉得少了那分清新的空气、柔软的青苔、缀满星星的床帐顶子的阔气。比尔先生很快就睡着了；迪基直挺挺地躺着，心跳打着这么一个希望的拍子：如今总算到了，就在这它曾经来过的地方，他的梦就要再来。可它没有来——连睡眠，那平平常常、安安稳稳、无梦的睡眠，也不肯到他跟前来。末了他再也躺不住了。他从报纸底下悄悄溜出来——报纸的窸窣并没有搅扰比尔先生的酣睡——挪到街灯从窗口投下来的那方光亮里。他在衣袋里摸索，掏出叮铃和白印章（the white seal），摆在地上；他想起那个了不起的夜晚——他的梦就是那晚来到他身上的——心潮一动，便照着那个至高之夜的原样，把月籽（the moonseeds）在他们四周摆开，摆成那一夜一模一样的图样。最后一粒月籽摆定，交叠的三角形拼合完整，魔法又开始了。一切同从前一样：那双倦得非闭上不可的眼睛，那种隔着合拢的眼皮仍能看见什么在两三角相叠的星形中心移动的感觉。
-
-===Original===
-“Where do you want to go to?” said the same soft small voice that had spoken before. But this time Dickie did not reply that he was “not particular.” Instead, he said, “Oh, *there*! I want to go there!” feeling quite sure that whoever owned that voice would know as well as he, or even better, where “there” was, and how to get to it.
-
-And as on that other night everything grew very quiet, and sleep wrapped Dickie round like a soft garment. When he awoke he lay in the big four-post bed with the green and white curtains; about him were the tapestry walls and the heavy furniture of The Dream.
-
-“Oh!” he cried aloud, “I’ve found it again!﻿—I’ve found it!﻿—I’ve found it!”
-
-===Chinese===
-「你要到哪儿去？」还是那个柔柔的、小小的声音说，先前开口的就是它。可这一回，迪基没有照先前那样回答说自己「随便哪儿都行」。他说：「哦，*那儿*！我要去那儿！」他满心笃定：那嗓音的主人一定跟他一样清楚，甚至更清楚，「那儿」在哪儿，怎么走得到。
-
-跟那一夜一样，四下里渐渐静透了，睡眠像一件柔软的袍子把迪基裹住。醒来时，他躺在那张挂着绿白帐子的高大四柱床上；身边是那场梦里的织锦墙帷和厚重家具。
-
-「哦！」他放声喊道，「我又找着它了！——找着了！——找着了！」
-
-===Original===
-And then the old nurse with the hooped petticoats and the queer cap and the white ruff was bending over him; her wrinkled face was alight with love and tenderness.
-
-“So thou’rt awake at last,” she said. “Did’st thou find thy friend in thy dreams?”
-
-Dickie hugged her.
-
-===Chinese===
-随后，那位穿圈环撑裙、戴怪帽子、围白色轮状皱领的老保姆俯下身来；她满脸皱纹的脸，被爱与温柔照亮了。
-
-「你这才醒过来，」她说。「你可在梦里找见了你的朋友？」
-
-迪基搂住了她。
-
-===Original===
-“I’ve found the way back,” he said; “I don’t know which is the dream and which is real﻿—but *you* know.”
-
-“Yes,” said the old nurse, “I know. The one is as real as the other.”
-
-He sprang out of bed and went leaping round the room, jumping on to chairs and off them, running and dancing.
-
-===Chinese===
-「我找着回去的路了，」他说；「我不知道哪一边是梦，哪一边是真——可*你*知道。」
-
-「是的，」老保姆说，「我知道。这一边跟那一边一样真。」
-
-他从床上跳下来，绕着屋子蹦来蹦去，跳上椅子又跳下来，又跑又跳。
-
-===Original===
-“What ails the child?” the nurse grumbled; “get thy hose on, for shame, taking a chill as like as not. What ails thee to act so?”
-
-“It’s the not being lame,” Dickie explained, coming to a standstill by the window that looked out on the good green garden. “You don’t know how wonderful it seems, just at first, you know, *not* to be lame.”
-
-===Chinese===
-「这孩子闹什么呀？」保姆咕哝着；「把长袜穿上，羞不羞，仔细着了凉。你这是闹的哪一出？」
-
-「是因为我不再瘸了，」迪基解释道，在窗前站定了，窗外是那座青翠宜人的园子。「你不知道，就在刚刚开头的时候，*不再瘸了*这件事，看起来有多奇妙。」
-
-## IV Which Was the Dream? / 第四章 哪一个才是梦？
-
-===Original===
-The two crossed triangles of white seeds, in the midst Tinkler and the white seal, lay on the floor of the little empty house, grew dim and faint before Dickie's eyes, and his eyes suddenly smarted and felt tired so that he was very glad to shut them. He had an absurd fancy that he could see, through his closed eyelids, something moving in the middle of the star that the two triangles made. But he knew that this must be nonsense, because, of course, you cannot see through your eyelids. His eyelids felt so heavy that he could not take the trouble to lift them even when a voice spoke quite near him. He had no doubt but that it was the policeman come to "take him up" for being in a house that was not his.
-
-"Let him," said Dickie to himself. He was too sleepy to be afraid.
-
-But for a policeman, who is usually of quite a large pattern, the voice was unusually soft and small. It said briskly—
-
-"Now, then, where do you want to go to?"
-
-"I ain't particular," said Dickie, who supposed himself to be listening to an offer of a choice of police-stations.
-
-===Chinese===
-两串白籽摆成的两只三角交叉叠在一处，正中间是叮铃（Tinkler）和白印章，躺在那座空空的小屋的地板上，在迪基（Dickie）眼前渐渐暗淡、模糊下去；他的眼睛忽然刺痛起来，又酸又乏，他巴不得赶紧闭上。他有个荒唐的幻想，觉得自己能隔着阖上的眼皮，看见两三角拼成的那颗星的中央有什么东西在动。可他知道这准是胡思乱想，因为隔着眼皮当然是看不见的。眼皮沉极了，他连费点力气抬一抬都懒得，就在一个声音在他近旁说话的时候也懒得抬。他毫不怀疑，那是警察来「抓他走」了——谁叫他在一栋不属于他的房子里待着。
-
-「随他去吧，」迪基自言自语。他困得连怕都怕不动了。
-
-只是警察向来是顶大一号的身量，这嗓音却出奇地又轻又细。它脆生生地说——
-
-「喏，说吧，你想上哪儿去？」
-
-「我无所谓，」迪基说，他只当人家是请他挑一家警察局。
-
-===Original===
-There were whispers—two small and soft voices. They made a sleepy music.
-
-"He's more yours than mine," said one.
-
-"You're more his than I am," said the other.
-
-"You're older than I am," said the first.
-
-"You're stronger than I am," said the second.
-
-"Let's spin for it," said the first voice, and there was a humming sound ending in a little tinkling fall.
-
-===Chinese===
-接着是悄悄话——两个又细又软的声音。它们合成一支催人入睡的音乐。
-
-「他属你的份儿多，属我的少，」一个说。
-
-「你属他的份儿多，属我的少，」另一个说。
-
-「你比我年长，」头一个说。
-
-「你比我有力气，」第二个说。
-
-「咱们转一下，凭运气定吧，」头一个声音说；跟着响起一阵嗡嗡声，末了「叮」的一声，轻轻落定。
-
-===Original===
-"That settles it," said the second voice—"here?"
-
-"And when?"
-
-"Three's a good number."
-
-Then everything was very quiet, and sleep wrapped Dickie like a soft cloak. When he awoke his eyelids no longer felt heavy, so he opened them. "That was a rum dream," he told himself, as he blinked in broad daylight.
-
-===Chinese===
-「就这么定了，」第二个声音说——「就在这儿？」
-
-「在什么时候？」
-
-「三是个好数目。」
-
-随后一切都静悄悄的，睡眠像一件柔软的斗篷，把迪基裹了起来。他醒来时眼皮不再发沉，便睁开了眼睛。「好一个怪梦，」他在大白天里眨着眼睛，对自己说。
-
-===Original===
-He lay in bed—a big, strange bed—in a room that he had never seen before. The windows were low and long, with small panes, and the light was broken by upright stone divisions. The floor was of dark wood, strewn strangely with flowers and green herbs, and the bed was a four-post bed like the one he had slept in at Talbot House; and in the green curtains was woven a white pattern, very like the thing that was engraved on Tinkler and on the white seal. On the coverlet lavender and other herbs were laid. And the wall was hung with pictures done in needlework—tapestry, in fact, though Dickie did not know that this was its name. All the furniture was heavily built of wood heavily carved. An enormous dark cupboard or wardrobe loomed against one wall. High-backed chairs with tapestry seats were ranged in a row against another. The third wall was almost all window, and in the fourth wall the fireplace was set with a high-hooded chimney and wide, open hearth.
-
-Near the bed stood a stool, or table, with cups and bottles on it, and on the necks of the bottles parchment labels were tied that stuck out stiffly. A stout woman in very full skirts sat in a large armchair at the foot of the bed. She wore a queer white cap, the like of which Dickie had never seen, and round her neck was a ruff which reminded him of the cut-paper frills in the ham and beef shops in the New Cross Road.
-
-"What a curious dream!" said Dickie.
-
-The woman looked at him.
-
-===Chinese===
-他躺在床上——一张又大又陌生的床——在一间他从来没有见过的屋子里。窗户又低又长，镶着小格玻璃，窗光被直立的石窗芯分割成一绺一绺。地板是深色的木头，奇怪地撒满了鲜花和青草；床是一张四柱大床，同他在塔尔博特府（Talbot House）睡过的那张一样；绿帐子上织着白色的花纹，同刻在叮铃上、刻在白印章上的那个图案非常相像。床罩上铺着薰衣草和别的香草。墙上挂着针线绣出来的画——其实那叫挂毯，只是迪基不知道它叫这个名字。所有的家具都是厚实的木头打成的，雕着繁重的花饰。一堵墙边阴沉沉地立着一个巨大的黑橱柜——或者叫衣橱。另一堵墙边摆着一列高背椅，椅面上绷着织锦。第三堵墙几乎全是窗户，第四堵墙里砌着壁炉，烟囱罩高高拱起，炉膛又宽又敞。
-
-床边立着一张小凳，或者说是小桌，上头放着杯子和瓶子；瓶颈上系着羊皮纸的标签，硬挺挺地戳出来。一个身材敦实的妇人坐在床脚的大扶手椅里，裙子鼓得非常饱满。她戴着一顶古怪的白帽子，迪基从没见过那样的帽子；脖子上围着一圈轮状皱领（ruff），让他想起纽克罗斯路（New Cross Road）上火腿牛肉铺里那种纸剪的荷叶边。
-
-「好古怪的梦！」迪基说。
-
-那妇人瞧着他。
-
-===Original===
-"So thou'st found thy tongue," she said; "folk must look to have curious dreams who fall sick of the fever. But thou'st found thy tongue at last—thine own tongue, not the wandering tongue that has wagged so fast these last days."
-
-"But I thought I was in the front room at—" Dickie began.
-
-"Thou'rt here," said she; "the other is the dream. Forget it. And do not talk of it. To talk of such dreams brings misfortune. And 'tis time for thy posset."
-
-She took a pipkin from the hearth, where a small fire burned, though it was summer weather, as Dickie could see by the green treetops that swayed and moved outside in the sun, poured some gruel out of it into a silver basin. It had wrought roses on it and "Drink me and drink again" in queer letters round the rim; but this Dickie only noticed later. She poured white wine into the gruel, and, having stirred it with a silver spoon, fed Dickie as one feeds a baby, blowing on each spoonful to cool it. The gruel was very sweet and pleasant. Dickie stretched in the downy bed, felt extremely comfortable, and fell asleep again.
-
-===Chinese===
-「你这会儿寻回自己的舌头了，」她说；「害热病的人，原就该当心做些古怪的梦。可你到底把舌头找回来了——找的是你自己的舌头，不是前几日那张嘀嘀咕咕、快得不得了的游荡舌头。」
-
-「可我记得我是在——的前屋里……」迪基刚开口。
-
-「你在这儿，」她说；「另一样才是梦。忘了它，也别去提它。提这样的梦要招灾的。你的甜奶糊（posset）也该喝了。」
-
-她从炉边取过一只小陶罐——炉膛里生着一小簇火，虽说时令正是夏天，这一点迪基从窗外阳光下摇曳摆动的绿树梢上看得出来——舀了几勺麦糊，倒进一只银盆。盆上錾着玫瑰花纹，盆沿一圈古怪的字：「喝我一口，再喝一口」；不过这是迪基后来才留心到的。她往麦糊里掺了白葡萄酒，拿银匙搅匀，然后像喂婴儿那样喂迪基，每一勺都先吹一吹，把它吹凉。麦糊又甜又可口。迪基在鸭绒床里伸了个懒腰，觉得舒服极了，随后又睡着了。
-
-===Original===
-Next time he awoke it was with many questions. "How'd I come 'ere? 'Ave I bin run over agen? Is it a hospital? Who are you?"
-
-"Now don't you begin to wander again," said the woman in the cap. "You're here at home in the best bed in your father's house at Deptford. And you've had the plague-fever. And you're better. Or ought to be. But if you don't know your own old nurse—"
-
-"I never 'ad no nurse," said Dickie, "old nor new. So there. You're a-takin' me for some other chap, that's what it is. Where did you get hold of me? I never bin here before."
-
-"Don't wander, I tell you," repeated the nurse briskly. "You lie still and think, and you'll see you'll remember me very well. Forget your old nurse—why, you will tell me next that you've forgotten your own name."
-
-===Chinese===
-下一回他醒来，带着一肚子的问题。「我怎么到这儿来的？我又让车轧了吗？这儿是医院吗？你是谁？」
-
-「喏，你可别又说胡话了，」戴帽子的妇人说。「你是在家里，睡在你爸爸德普特福德家里最好的那张床上。你害的是瘟热病。你好些了。或者说，该好些了。可你连自己的老奶妈都不认得——」
-
-「我从来就没有过奶妈，」迪基说，「老奶妈新奶妈都没有。就是这样。你是把我当成别的什么人了，就是这么回事。你打哪儿把我弄来的？我以前从来没来过这儿。」
-
-「叫你别胡说，」奶妈又干干脆脆地说了一遍。「你安安静静躺着想一想，就会明白你把奶妈记得清清楚楚。老奶妈都忘了——嘿，下一句你怕要跟我说，连自己的名字也忘了。」
-
-===Original===
-"No, I haven't," said Dickie.
-
-"What is it, then?" the nurse asked, laughing a fat, comfortable laugh.
-
-Dickie's reply was naturally "Dickie Harding."
-
-"Why," said the nurse, opening wide eyes at him under gray brows, "you *have* forgotten it. They do say that the fever hurts the memory, but this beats all. Dost mean to tell me the fever has mazed thy poor brains till thou don't know that thy name's Richard ————?" And Dickie heard her name a name that did not sound to him at all like Harding.
-
-===Chinese===
-「没有，名字我可没忘，」迪基说。
-
-「那你说是什么？」奶妈问，笑得又丰满又舒坦。
-
-迪基的回答自然是「迪基·哈丁（Dickie Harding）」。
-
-「哎呀，」奶妈说，灰眉毛底下睁圆了眼睛看他，「你*真的*把它忘了。人家都说热病伤记性，可你这伤得也太离谱了。你是要说，热病把你那可怜的脑子搅糊涂了，糊涂到连你叫理查德·——都不知道了？」迪基听见她说出一个名字，那名字在他听来，一点也不像「哈丁」。
-
-===Original===
-"Is that my name?" he asked.
-
-"It is indeed," she answered.
-
-Dickie felt an odd sensation of fixedness. He had expected when he went to sleep that the dream would, in sleep, end, and that he would wake to find himself alone in the empty house at New Cross. But he had wakened to the same dream once more, and now he began to wonder whether he really belonged here, and whether this were the real life, and the other—the old, sordid, dirty New Cross life—merely a horrid dream, the consequence of his fever. He lay and thought, and looked at the rich, pleasant room, the kind, clear face of the nurse, the green, green branches of the trees, the tapestry and the rushes. At last he spoke.
-
-===Chinese===
-「那是我的名字吗？」他问。
-
-「一点不错，」她答道。
-
-迪基心里起了一种奇怪的感觉，仿佛什么东西定了根。他本来以为，睡着以后，梦就会在睡眠里结束，醒来会发现自己独自待在纽克罗斯（New Cross）那座空房子里。可他一睁眼，又落进了同一个梦；于是他开始纳闷：自己是不是真的属于这里，是不是这才是真实的生活，而另一样——那又寒酸又肮脏的旧纽克罗斯生活——只是一场可怕的梦，是他害热害出来的结果。他躺着，一面想，一面看这间富丽宜人的屋子，看奶妈那张和善清朗的脸，看树上绿了又绿的枝叶，看挂毯和铺在地上的灯芯草。末了他开口了。
-
-===Original===
-"Nurse," said he.
-
-"Ah! I thought you'd come to yourself," she said. "What is it, my dearie?"
-
-"If I am really the name you said, I've forgotten it. Tell me all about myself, will you, Nurse?"
-
-"I thought as much," she muttered, and then began to tell him wonderful things.
-
-She told him how his father was Sir Richard—the King had made him a knight only last year—and how this place where they now were was his father's country house. "It lies," said the nurse, "among the pleasant fields and orchards of Deptford." And how he, Dickie, had been very sick of the pestilential fever, but was now, thanks to the blessing and to the ministrations of good Dr. Carey, on the high road to health.
-
-===Chinese===
-「奶妈，」他说。
-
-「啊！我就说你要醒过神儿来了，」她说。「什么事，我的心肝儿？」
-
-「要是我真是你说的那个名字，那我把它忘了。把我自己的事从头讲给我听，好不好，奶妈？」
-
-「我就知道是这样，」她咕哝道，跟着便讲起一桩桩奇事来。
-
-她告诉他，他的爸爸是理查德爵士——那是国王去年才刚封的——如今他们待的这地方，是他爸爸的乡间宅邸。「它坐落，」奶妈说，「在德普特福德可爱的田野和果园当中。」还告诉他，他迪基害的那场瘟热病原本凶险得很，如今托上天的福，又蒙好心的凯里医生（Dr. Carey）精心调理，已经一天好似一天，眼看就要大好了。
-
-===Original===
-"And when you are strong enough," said she, "and the house purged of the contagion, your cousins from Sussex shall come and stay a while here with you, and afterwards you shall go with them to their town house, and see the sights of London. And now," she added, looking out of the window, "I spy the good doctor a-coming. Make the best of thyself, dear heart, lest he bleed thee and drench thee yet again, which I know in my heart thou'rt too weak for it. But what do these doctors know of babes? Their medicines are for strong men."
-
-The idea of bleeding was not pleasant to Dickie, though he did not at all know what it meant. He sat up in bed, and was surprised to find that he was not nearly so tired as he thought. The excitement of all these happenings had brought a pink flush to his face, and when the doctor, in a full black robe and black stockings and a pointed hat, stood by his bedside and felt his pulse, the doctor had to own that Dickie was almost well.
-
-"We have wrought a cure, Goody," he said; "thou and I, we have wrought a cure. Now kitchen physic it is that he needs—good broth and gruel and panada, and wine, the Rhenish and the French, and the juice of the orange and the lemon, or, failing those, fresh apple-juice squeezed from the fruit when you shall have brayed it in a mortar. Ha, my cure pleases thee? Well, smell to it, then. 'Tis many a day since thou hadst the heart to."
-
-He reached the gold knob of his cane to Dickie's nose, and Dickie was surprised to find that it smelled sweet and strong, something like grocers' shops and something like a chemist's. There were little holes in the gold knob, such as you see in the tops of pepper castors, and the scent seemed to come through them.
-
-===Chinese===
-「等你身子骨壮实了，」她说，「等宅子里的病气除干净了，你在萨塞克斯（Sussex）的表亲们就要来，跟你在这儿住上一阵子；往后你再跟他们回他们城里的宅子去，见识见识伦敦。瞧，」她朝窗外一望，又添了一句，「好医生来了。宝贝儿，把精神头儿抖擞起来，省得他又给你放血、又给你灌药——我心里明白，你那点力气受不了。可这些医生哪里懂得小孩子？他们的药是给壮汉配的。」
-
-放血这话叫迪基听着不痛快，虽然他压根儿不知道那是什么意思。他在床上坐起身来，吃惊地发现自己远不像原先想的那么乏。这一连串新鲜事让他脸上泛起了粉红的光；等到那位穿一身黑袍、黑袜、戴一顶尖帽子的医生站到床边替他号脉，医生也不得不承认，迪基差不多好了。
-
-「大娘，咱们把病治好了，」他说；「你和我，咱们把病治好了。眼下他要的是家常的补养——好肉汤、好麦糊、好面糊，还有酒，莱茵的酒、法兰西的酒，还有橙子汁、柠檬汁；要是没有这些，就把鲜苹果搁在臼里捣烂，现挤出苹果汁来。哈，我这手治法你可中意？那好，就闻闻这个吧。你有多少日子没这份兴致了。」
-
-他把手杖顶上的金球凑到迪基鼻子跟前，迪基奇怪地闻到一股又甜又冲的香气，有点像杂货铺子，又有点像药剂铺。金球上钻着一些小孔，就跟胡椒瓶盖上那种一样，香气仿佛就是打那些小孔里透出来的。
-
-===Original===
-"What is it?" Dickie asked.
-
-"He has forgotten everything," said the nurse quickly; "'tis the good doctor's pomander, with spices and perfumes in it to avert contagion."
-
-"As it warms in the hand the perfumes give forth," said the doctor. "Now the fever is past there must be a fumigatory. Make a good brew, Goody, make a good brew—amber and nitre and wormwood—vinegar and quinces and myrrh—with wormwood, camphor, and the fresh flowers of the camomile. And musk—forget not musk—a strong thing against contagion. Let the vapor of it pass to and fro through the chamber, burn the herbs from the floor and all sweepings on this hearth; strew fresh herbs and flowers, and set all clean and in order, and give thanks that you are not setting all in order for a burying."
-
-With which agreeable words the black-gowned doctor nodded and smiled at the little patient, and went out.
-
-===Chinese===
-「这是什么？」迪基问。
-
-「他什么都忘光了，」奶妈赶紧说；「这是好医生的金香丸（pomander），里头装着香料和香草，专避病气。」
-
-「金丸在手里一暖，香气就透出来了，」医生说。「热病既然退了，屋里还得上一样熏烟剂（fumigatory）。好好配一味，大娘，好好配——琥珀、硝石、苦艾——醋、榅桲、没药——再加上苦艾、樟脑和新鲜的洋甘菊花。还有麝香——麝香可别忘了——那是对付病气最厉害的东西。让它的热气在屋子里来来回回地走一遍；把地上的香草和一切扫拢来的碎屑，都在这炉膛里烧了；再铺上新鲜的香草和鲜花，把一切收拾得干干净净、齐齐整整，还得谢谢上苍——你们收拾这一切，不是为了出殡。」
-
-黑袍医生说完这些悦耳的话，朝小病人点点头，笑了笑，就出去了。
-
-===Original===
-And now Dickie literally did not know where he was. It was all so difficult. Was he Dickie Harding who had lived at New Cross, and sown the Artistic Parrot Seed, and taken the open road with Mr. Beale? Or was he that boy with the other name whose father was a knight, and who lived in a house in Deptford with green trees outside the windows? He could not remember any house in Deptford that had green trees in its garden. And the nurse had said something about the pleasant fields and orchards. Those, at any rate, were not in the Deptford he knew. Perhaps there were two Deptfords. He knew there were two Bromptons and two Richmonds (one in Yorkshire). There was something about the way things happened at this place that reminded him of that nice Lady Talbot who had wanted him to stay and be her little boy. Perhaps this new boy whose place he seemed to have taken had a real mother of his own, as nice as that nice lady.
-
-The nurse had dropped all sorts of things into an iron pot with three legs, and had set it to boil in the hot ashes. Now it had boiled, and two maids were carrying it to and fro in the room, as the doctor had said. Puffs of sweet, strong, spicy steam rose out of it as they jerked it this way and that.
-
-"Nurse," Dickie called; and she came quickly. "Nurse, have I got a mother?"
-
-===Chinese===
-到了这会儿，迪基是真的不知道自己在哪儿了。这一切太叫人为难。他是那个住在纽克罗斯、种下「艺术鹦鹉」花籽（Artistic Parrot Seed）、跟比尔先生（Mr. Beale）上大路的迪基·哈丁吗？还是那个另有个名字的男孩——爸爸是位爵士，住在德普特福德一栋窗子外头绿树掩映的宅子里？德普特福德哪座宅子的园子里长着绿树，他一个也记不起来。奶妈还说起过可爱的田野和果园。那些至少不在他认识的那个德普特福德。也许世上有两个德普特福德。他知道有两个布朗普顿、两个里士满（有一个在约克郡）。这地方事事发生的那股派头，总叫他想起那位好心的塔尔博特夫人（Lady Talbot）——她曾经要他留下来，做她的小男孩。也许这个他好像顶了位置的男孩，真有一位自己的妈妈，跟那位好心的太太一样和气。
-
-奶妈往一只三条腿的铁锅里投了各式各样的东西，埋在滚烫的灰里煮。这会儿煮开了，两个女仆照医生嘱咐的，抬着它在屋里来来回回地走。她们一颠一晃，锅里就腾起一股股又甜又冲、带着辛香的蒸汽。
-
-「奶妈，」迪基喊；她赶紧过来了。「奶妈，我有妈妈吗？」
-
-===Original===
-She hugged him. "Indeed thou hast," she said, "but she lies sick at your father's other house. And you have a baby brother, Richard."
-
-"Then," said Dickie, "I think I will stay here, and try to remember who I am—I mean who you say I am—and not try to dream any more about New Cross and Mr. Beale. If this is a dream, it's a better dream than the other. I want to stay here, Nurse. Let me stay here and see my mother and my little brother."
-
-"And shalt, my lamb—and shalt," the nurse said.
-
-===Chinese===
-她搂住他。「你自然有，」她说，「不过她害着病，躺在你爸爸另一处宅子里。你还有个小弟弟呢，理查德。」
-
-「那么，」迪基说，「我想我就留在这儿，好好想一想我是谁——我是说，照你说的我是谁——不再去梦见纽克罗斯和比尔先生了。要是这也是一场梦，那它可比另一样好。我要留在这儿，奶妈。让我留在这儿，见见我的妈妈和小弟弟。」
-
-「会的，我的小羊羔——会的，」奶妈说。
-===Original===
-And after that there was more food, and more sleep, and nights, and days, and talks, and silences, and very gradually, yet very quickly, Dickie learned about this new boy who was, and wasn't, himself. He told the nurse quite plainly that he remembered nothing about himself, and after he had told her she would sit by his side by the hour and tell him of things that had happened in the short life of the boy whose place he filled, the boy whose name was *not* Dickie Harding. And as soon as she had told him a thing he found he remembered it—not as one remembers a tale that is told, but as one remembers a real thing that has happened.
-
-And days went on, and he became surer and surer that he was really this other Richard, and that he had only dreamed all that old life in New Cross with his aunt and in the pleasant country roads with Mr. Beale. And he wondered how he could ever have dreamed such things.
-
-Quite soon came the day when the nurse dressed him in clothes strange, but strangely comfortable and fine, and carried him to the window, from which, as he sat in a big oak chair, he could see the green fields that sloped down to the river, and the rigging and the masts of the ships that went up and down. The rigging looked familiar, but the shape of the ships was quite different. They were shorter and broader than the ships that Dickie Harding had been used to see, and they, most of them, rose up much higher out of the water.
-
-===Chinese===
-打那以后，又是更多的吃食，更多的睡眠，一夜连一夜，一天接一天，有说话的时候，也有静默的时候；迪基就这样一点一点地、却又快得很地，弄清了这个新的男孩的事——那既是、又不是他自己的男孩。他老老实实告诉奶妈，他自己的事什么都不记得；说定之后，她就能一连几个钟头坐在他身旁，给他讲那个他顶了位置的男孩短短一生里的事——那个名字*不*叫迪基·哈丁的男孩。她讲过一件事，迪基立刻就发现自己记起来了——不是像记住一个听来的故事那样，而是像记住一桩实实在在发生过的事那样。
-
-日子接着过，他越来越笃定：他真的就是这个理查德，先前那一切——跟姨妈在纽克罗斯过的旧日子，跟比尔先生在可爱的乡间大道上过的日子——不过是他做过的梦。他只是奇怪，自己怎么会梦见那些东西。
-
-没过多久就到了那一天：奶妈给他换上一身陌生的衣裳，穿在身上却出奇地舒坦、出奇地体面，然后抱他到窗前。他坐在一把大橡木椅上，从窗口望出去，看见碧绿的田野一路斜到河边，看得见上上下下的船只的索具和桅杆。索具瞧着眼熟，船的样子却全然不同。它们比迪基·哈丁看惯的那些船又短又宽，而且大多数从水里拔出来高得多。
-
-===Original===
-"I should like to go and look at them closer," he told the nurse.
-
-"Once thou'rt healed," she said, "thou'lt be forever running down to the dockyard. Thy old way—I know thee, hearing the master mariners' tales, and setting thy purpose for a galleon of thine own and the golden South Americas."
-
-"What's a galleon?" said Dickie. And was told. The nurse was very patient with his forgettings.
-
-===Chinese===
-「我想走近了去看看它们，」他对奶妈说。
-
-「等你养好了，」她说，「你就要成天价往船厂跑了。你的老脾气——我知道你：听老船长们讲航海的故事，立下志向要有一条自己的大帆船（galleon），奔那黄金的南美洲去。」
-
-「大帆船是什么？」迪基问。于是有人讲给他听。奶妈对他这些健忘，一向极有耐心。
-
-===Original===
-He was very happy. There seemed somehow to be more room in this new life than in the old one, and more time. No one was in a hurry, and there was not another house within a quarter of a mile. All green fields. Also he was a person of consequence. The servants called him "Master Richard," and he felt, as he heard them, that being called Master Richard meant not only that the servants respected him as their master's son, but that he was somebody from whom great things were expected. That he had duties of kindness and protection to the servants; that he was expected to grow up brave and noble and generous and unselfish, to care for those who called him master. He felt now very fully, what he had felt vaguely and dimly at Talbot Court, that he was not the sort of person who ought to do anything mean and dishonorable, such as being a burglar, and climbing in at pantry windows; that when he grew up he would be expected to look after his servants and laborers, and all the men and women whom he would have under him—that their happiness and well-being would be his charge. And the thought swelled his heart, and it seemed that he was born to a great destiny. He—little lame Dickie Harding of Deptford—he would hold these people's lives in his hand. Well, he knew what poor people wanted; he had been poor—or he had dreamed that he was poor—it was all the same. Dreams and real life were so very much alike.
-
-So Dickie changed, every hour of every day and every moment of every hour, from the little boy who lived at New Cross among the yellow houses and the ugliness, who tramped the white roads, and slept at the Inn of the Silver Moon, to Richard of the other name who lived well and slept softly, and knew himself called to a destiny of power and helpful kindness. For his nurse had told him that his father was a rich man; and that father's riches would be his one day, to deal with for the good of the men under him, for their happiness and the glory of God. It was a great and beautiful thought, and Dickie loved it.
-
-He loved, indeed, everything in this new life—the shapes and colors of furniture and hangings, the kind old nurse, the friendly, laughing maids, the old doctor with his long speeches and short smiles, his bed, his room, the ships, the river, the trees, the gardens—the very sky seemed cleaner and brighter than the sky that had been over the Deptford that Dickie Harding had known.
-
-===Chinese===
-他快活极了。这新的生活不知怎么竟比旧的那一种宽敞些，时间也多些。没有谁急急忙忙，四分之一英里之内再没有第二户人家。放眼全是绿野。而且他成了个有身份的人。仆人们叫他「理查德少爷」，他听着听着便觉得，被叫作理查德少爷，不单是仆人们把他当主人的儿子敬着，还意味着他是个被人指望成大事的人：他对仆人们怀着仁爱与庇护的责任；人们指望他长大以后勇敢、高贵、慷慨、无私，去照应那些喊他主人的人。他在塔尔博特府（Talbot Court）里模模糊糊、隐隐约约有过的那种感觉，这会儿变得十分真切：他不是那种人，不该去做什么卑下可耻的事，比如当贼，从餐具室的窗户往里爬；人们指望他长大以后照管他的仆人和雇工，照管所有归他统辖的男男女女——他们的安乐康泰，都要交在他手上。这念头叫他心口涨得满满的，他仿佛生来就担着一番大的命数。他——德普特福德瘸腿的小迪基·哈丁——他要把这些人的性命握在自己手里。好啊，穷人缺什么他懂；他穷过——或者说他梦见自己穷过——反正是一回事。梦和实在的生活，原来这样相像。
-
-迪基就这样变化着，每一天的每一个时辰、每一个时辰的每一刻，从那个在纽克罗斯的黄房子和丑陋中间过活、走白土路、睡「银月客栈」的小男孩，变成另一个名字的理查德——住得体面，睡得安稳，知道自己蒙召去担当一种既有权势、又能济人急难的命数。因为奶妈告诉过他，他爸爸是个有钱人；那份家业早晚要归他，好用来造福他手底下的人，为大家的安乐，也为荣耀上帝。这是一个又大又美的念头，迪基爱它。
-
-他当真爱这新生活里的一切——家具和帷幔的样式与颜色，慈祥的老奶妈，亲热爱笑的女仆，那位话讲得长、笑容给得短的老医生，他的床，他的屋子，船，河，树，园子——连天也仿佛比迪基·哈丁认识的那个德普特福德头顶上的天，更干净、更明亮。
-
-===Original===
-And then came the day when the nurse, having dressed him, bade him walk to the window, instead of being carried, as, so far, he had been.
-
-"Where…" he asked, hesitatingly, "where's my…? Where have you put the crutch?"
-
-Then the old nurse laughed.
-
-"Crutch?" she said. "Come out of thy dreams. Thou silly boy! Thou wants no crutch with two fine, straight, strong legs like thou's got. Come, use them and walk."
-
-===Chinese===
-后来有一天，奶妈给他穿好衣裳，叫他不用人抱——像往常那样——自己走到窗前去。
-
-「哪儿……」他迟疑着问，「我的……呢？你把拐杖搁哪儿了？」
-
-老奶妈笑了起来。
-
-「拐杖？」她说，「快从梦里出来吧。傻孩子！你长着这么两条好腿，又直又有劲，要什么拐杖。来，使唤它们，走走看。」
-
-===Original===
-Dickie looked down at his feet. In the old New Cross days he had not liked to look at his feet. He had not looked at them in these new days. Now he looked. Hesitated.
-
-"Come," said the nurse encouragingly.
-
-He slid from the high bed. One might as well try. Nurse seemed to think… He touched the ground with both feet, felt the floor firm and even under them—as firm and even under the one foot as under the other. He stood up straight, moved the foot that he had been used to move—then the other, the one that he had never moved. He took two steps, three, four—and then he turned suddenly and flung himself against the side of the bed and hid his face in his arms.
-
-===Chinese===
-迪基低头看自己的脚。在旧日的纽克罗斯，他不爱看自己的脚。这些新日子里，他也没看过。这一刻他看了。迟疑着。
-
-「来，」奶妈给他鼓劲。
-
-他从高高的床上溜下来。试一试总使得。奶妈好像觉得……他两只脚都落在地上，觉得脚底下的地板又稳又平——一只脚底下跟另一只脚底下一样稳、一样平。他直直地站起身，先动了那只他一直会动的脚——再动另一只，那只他从来没动过的。他走了两步，三步，四步——随后突然转过身，扑在床边上，把脸埋进胳膊里。
-
-===Original===
-"What, weeping, my lamb?" the nurse said, and came to him.
-
-"Oh, Nurse," he cried, clinging to her with all his might. "I dreamed that I was lame! And I thought it was true. And it isn't!—it isn't!—it isn't!"
-
-===Chinese===
-「怎么，哭了吗，我的小羊羔？」奶妈说着走到他跟前。
-
-「哦，奶妈，」他喊道，使出全身力气搂着她。「我梦见自己是瘸腿！我还当它是真的。可它不是！——不是！——不是！」
-
-===Original===
----
-
-Quite soon Dickie was able to walk downstairs and out into the garden along the grassy walks and long alleys where fruit trees trained over trellises made such pleasant green shade, and even to try to learn to play at bowls on the long bowling-green behind the house. The house was by far the finest house Dickie had ever been in, and the garden was more beautiful even than the garden at Talbot Court. But it was not only the beauty of the house and garden that made Dickie's life a new and full delight. To limp along the leafy ways, to crawl up and down the carved staircase would have been a pleasure greater than any Dickie had ever known; but he could leap up and down the stairs three at a time, he could run in the arched alleys—run and jump as he had seen other children do, and as he had never thought to do himself. Imagine what you would feel if you had lived wingless all your life among people who could fly. That is how lame people feel among us who can walk and run. And now Dickie was lame no more.
-
-His feet seemed not only to be strong and active, but clever on their own account. They carried him quite without mistake to the blacksmith's at the village on the hill—to the centre of the maze of clipped hedges that was the centre of the garden, and best of all they carried him to the dockyard.
-
-Girls like dolls and tea-parties and picture-books, but boys like to see things made and done; else how is it that any boy worth his salt will leave the newest and brightest toys to follow a carpenter or a plumber round the house, fiddle with his tools, ask him a thousand questions, and watch him ply his trade? Dickie at New Cross had spent many an hour watching those interesting men who open square trapdoors in the pavement and drag out from them yards and yards of wire. I do not know why the men do this, but every London boy who reads this will know.
-
-===Chinese===
----
-
-没过多久，迪基就能自己走下楼，走进园子，沿着草径和一条条长长的绿廊散步了——果树攀着棚架，搭出多凉快的绿荫；他甚至试着学在后院那块长条的滚木球场上玩滚木球。这座宅子是迪基进过的宅子里顶好的一座，园子比塔尔博特府的还要美。可是叫迪基的日子焕然一新、处处欢喜的，还不单是宅子和园子的美。在浓荫夹道里慢慢走，在雕花楼梯上一步一级地爬上爬下，本已是迪基从没尝过的最大的乐子；可如今他能一步三级地蹦上蹦下，能在拱形的绿廊里奔跑——跑啊跳啊，就像他从前看别人家孩子那样，他自己从不敢想也能这样。你想想看：假如你一辈子没有翅膀，却活在会飞的人中间，你是什么滋味。瘸腿的人活在能走能跑的我们中间，就是那个滋味。而如今，迪基不再瘸了。
-
-他那两只脚，不但结实、灵便，仿佛自己就长了心眼儿。它们分毫不差地把他带到山冈上村子的铁匠铺——带到那座修剪绿篱拼成的迷宫的中心，那正是全园的心脏；而顶好的是，它们把他带去了船厂。
-
-女孩子喜欢洋娃娃、茶会和图画书，男孩子却喜欢看人造东西、看人做事情；不然的话，随便哪个像样的男孩，怎么会撇下最新最亮的玩具，跟着一个木匠或水管匠满宅子转，摆弄他的家伙什儿，问他一千个问题，看他做他的手艺？纽克罗斯的迪基从前就花了数不清的钟点，看那些有意思的人——他们在人行道上掀开方方的活板门，从里头拽出一码又一码的线缆。我不懂那些人为什么要干这个，可凡读到这里的小伦敦男孩都知道。
-
-===Original===
-And when he got to the dockyard his obliging feet carried him to a man in a great leather apron, busy with great beams of wood and tools that Dickie had never seen. And the man greeted him as an old friend, kissed him on both cheeks—which he didn't expect, and felt much too old for—and spread a sack for him that he might sit in the sun on a big baulk of timber.
-
-"Thou'rt a sight for sore eyes, Master Richard," he said; "it's many a long day since thou was here to pester me with thy questions. And all's strong again—no bones broken? And now I'll teach thee to make a galleon, like as I promised."
-
-"Will you, indeed?" said Dickie, trembling with joy and pride.
-
-"That will I," said the man, and threw up his pointed beard in a jolly laugh. "And see what I've made thee while thou'st been lazying in bed—a real English ship of war."
-
-===Chinese===
-他一进船厂，那双殷勤的脚就把他带到一条大皮围裙跟前：那人正忙着对付大木梁，手里的家伙什儿迪基一件也没见过。那人像老朋友似的招呼他，在他两边脸颊上各亲了一口——这叫他没提防，又觉得自己这么大的人了，受不起——随后给他铺开一条麻袋，好让他坐在太阳底下的一根大方木上。
-
-「理查德少爷，你一来真叫我眼睛发亮，」他说；「多少好日子没见你来缠着我问东问西了。这一回浑身又结实了——没伤着骨头吧？现在我就教你造一条大帆船，我说过的。」
-
-「当真肯教？」迪基说，欢喜和骄傲叫他直发颤。
-
-「自然肯教，」那人说，快活地大笑一声，尖尖的山羊胡直翘起来。「还有呢，你赖在床上的这些日子，瞧我给你做了什么——一条地地道道的大英国战船。」
-
-===Original===
-He laid down the auger he held and went into a low, rough shed, and next moment came out with a little ship in his hand—a perfect model of the strange high-built ships Dickie could see on the river.
-
-"'Tis the picture," said he, proudly, "of my old ship, *The Golden Venture*, that I sailed in with Master Raleigh, and help to sink the accursed Armada, and clip the King of Spain his wings, and singe his beard."
-
-"The Armada!" said Dickie, with a new and quite strange feeling, rather like going down unexpectedly in a lift. "The *Spanish* Armada?"
-
-"What other?" asked the shipbuilder. "Thou'st heard the story a thousand times."
-
-===Chinese===
-他放下手里的木钻，走进一间又矮又糙的棚屋，转眼就捧着一只小船出来——河上那些船楼高耸的怪船，造得一模一样的模型。
-
-「这是我那条老船，」他得意地说，「*金运号*（The Golden Venture）的模样儿。当年我跟罗利先生（Master Raleigh）同船，帮着打沉那该死的无敌舰队，剪了西班牙国王的翅膀，烧了烧他的胡子。」
-
-「无敌舰队！」迪基说，心头升起一种新的、说不出的奇异感觉，有点像突然坐上电梯往下坠。「*西班牙*无敌舰队？」
-
-「还能有哪个？」造船匠说。「这故事你听过一千遍了。」
-
-===Original===
-"I want to hear it again," Dickie said. And heard the story of England's great danger and her great escapes. It was just the same story as the one you read in your history book—and yet how different, when it was told by a man who had been there, who had felt the danger, known the escape. Dickie held his breath.
-
-"And so," the story ended, "the breath of the Lord went forth and the storm blew, and fell on the fleet of Spain, and scattered them; and they went down in our very waters, they and their arms and their treasure, their guns and their gunners, their mariners and their men-of-war. And the remnant was scattered and driven northward, and some were wrecked on the rocks, and some our ships met and dealt with, and some poor few made shift to get back across the sea, trailing home like wounded mallards, to tell the King their master what the Lord had done for England."
-
-"How long ago was it, all this?" Dickie asked. If his memory served it was hundreds of years ago—three, five—he could not remember how many, but hundreds. Could this man, whose hair was only just touched with gray, be hundreds of years old?
-
-"How long?—a matter of twenty years or thereabouts," said the shipbuilder. "See, the pretty little ship; and thy very own, for I made it for thee."
-
-===Chinese===
-「我要再听一遍，」迪基说。于是又听了英格兰那场大难和她那几番大脱险的故事。跟你在历史书上读到的那一个一模一样——可又多么不同啊，这是从一位亲历者嘴里说出来的：他尝过那份危险，也亲历了那场脱险。迪基屏住了呼吸。
-
-「就这样，」故事收了尾，「主的气息一吹，风暴大作，压到西班牙的舰队上，把它们吹散了；它们就沉在咱们家门口的这片水里——它们，连同它们的兵器和财宝，它们的大炮和炮手，它们的水手和战船，一并沉了。残部被吹得七零八落，逼着往北去；有的在礁石上撞得粉碎，有的叫我方的船追上，好生收拾了一顿；还有可怜的一小股，千方百计渡海逃回去，像一群带伤的野鸭，拖着身子挨到家门，好向它们的主子国王回禀：主为英格兰成全了什么。」
-
-「这些事，离现在有多久了？」迪基问。他记得的话，那该是几百年前——三百年，五百年——多少他记不清，反正是几百年。这位头发才刚刚见白的汉子，会有几百岁吗？
-
-「多久？——二十来年的事，」造船匠说。「瞧这漂亮的小船；还是你独一份儿的，因为是我给你造的。」
-
-===Original===
-It was indeed a pretty little ship, being a perfect model of an Elizabethan ship, built up high at bow and stern, "for," as Sebastian explained, "majesty and terror of the enemy," and with deck and orlop, waist and poop, hold and masts—all complete with forecastle and cabin, masts and spars, portholes and guns, sails, anchor, and carved figurehead. The woodwork was painted in white and green and red, and at bow and stern was richly carved and gilded.
-
-"For me," Dickie said—"really for me? And you made it yourself!"
-
-"Truth to tell, I began it long since in the long winter evenings," said his friend, "and now 'tis done and 'tis thine. See, I shall put an apron on thee and thou shalt be my 'prentice and learn to build another quaint ship like her—to be her consort; and we will sail them together in the pond in thy father's garden."
-
-Dickie, still devouring the little *Golden Venture* with his eyes, submitted to the leather apron, and felt in his hand the smooth handle of the tool Sebastian put there.
-
-===Chinese===
-这真是一只顶漂亮的小船：一艘伊丽莎白时代战船的完美模型，船头船尾都高高耸起——用塞巴斯蒂安（Sebastian）的话说，「为的是气派，也叫敌人害怕」——甲板和下甲板、船腰和船尾楼、货舱和桅杆，样样齐全：艏楼和舱房、桅杆和帆桁、炮眼和火炮、船帆、铁锚，还有雕花的船首像，一样不缺。木壳漆成白的、绿的、红的，船头船尾雕饰华美，还贴了金。
-
-「给我的，」迪基说——「真是给我的？还是你亲手做的！」
-
-「跟你说实话吧，早先漫长的冬夜里我就动了手，」他的朋友说，「如今做成了，就是你的了。瞧，我给你系上围裙，你就做我的学徒，学着再造一只像她这样的别致小船——给她做伴船；咱们就在你爸爸园子里的池塘里，叫她们俩一块儿下水。」
-
-迪基的眼睛还馋馋地黏在那只小小的*金运号*上，顺从地系上那条皮围裙，手里握住了塞巴斯蒂安塞过来的工具，握柄光溜溜的。
-===Original===
-"But," he said, "I don't understand. You remember the Armada—twenty years ago. I thought it was hundreds and hundreds."
-
-"Twenty years ago—or nearer eighteen," said Sebastian; "thou'lt have to learn to reckon better than that if thou'st to be my 'prentice. 'Twas in the year of grace 1588, and we are now in the year 1606. This makes it eighteen years, to my reckoning."
-
-"It was 1906 in my dream," said Dickie—"I mean in my fever."
-
-"In fever," Sebastian said, "folk travel far. Now, hold the wood so, and the knife thus."
-
-===Chinese===
-「可是，」他说，「我不明白。无敌舰队的事你还记得——才二十年前。我一直当它是好几百年、好几百年前呢。」
-
-「二十年——其实将近十八年，」塞巴斯蒂安说；「要做我的学徒，这样的账可不能算错。那是主历 1588 年，如今是 1606 年。照我的算法，这中间是一十八年。」
-
-「我那个梦里是 1906 年，」迪基说——「我是说，我发烧的时候。」
-
-「人发起热来，」塞巴斯蒂安说，「走得可远啦。来，木头这样扶着，刀这么使。」
-
-===Original===
-Then every day Dickie went down to the dockyard when lessons were done. For there were lessons now, with a sour-faced tutor in a black gown, whom Dickie disliked extremely. The tutor did not seem to like Dickie either. "The child hath forgot in his fever all that ever he learned of me," he complained to the old nurse, who nodded wisely and said he would soon learn all afresh. And he did, very quickly, learn a great deal, and always it was more like remembering than learning. And a second tutor, very smart in red velvet and gold, with breeches like balloons and a short cloak and a ruff, who was an extremely jolly fellow, came in the mornings to teach him to fence, to dance, and to run and to leap and to play bowls, and promised in due time to teach him wrestling, catching, archery, pall-mall, rackets, riding, tennis, and all sports and games proper for a youth of gentle blood.
-
-And weeks went by, and still his father and mother had not come, and he had learned a little Greek and more Latin, could carve a box with the arms of his house on the lid, and make that lid fit; could bow like a courtier and speak like a gentleman, and play a simple air on the viol that hung in the parlor for guests to amuse themselves with while they waited to see the master or mistress.
-
-And then came the day when old nurse dressed him in his best—a suit of cut velvet, purple slashed with gold-color, and a belt with a little sword to it, and a flat cap—and Master Henry, the games-master, took him in a little boat to a gilded galley full of gentlemen and ladies all finely dressed, who kissed him and made much of him and said how he was grown since the fever. And one gentleman, very fine indeed, appeared to be his uncle, and a most charming lady in blue and silver seemed to be his aunt, and a very jolly little boy and girl who sat by him and talked merrily all the while were his little cousins. Cups of wine and silver dishes of fruit and cakes were handed round: the galley was decked with fresh flowers, and from another boat quite near came the sound of music. The sun shone overhead and the clear river sparkled and more and more boats, all gilded and flower-wreathed, appeared on the water. Then there was a sound of shouting, the river suddenly grew alive with the glitter of drawn swords, the butterfly glitter of ladies waved scarves and handkerchiefs, and a great gilded barge came slowly downstream, followed by a procession of smaller craft. Everyone in the galley stood up: the gentlemen saluted with their drawn swords, the ladies fluttered their scarves.
-
-===Chinese===
-从此每天功课一完，迪基就下船厂去。因为他如今有功课了：一位穿黑袍、绷着脸的教师教他，迪基讨厌他讨厌到了极点。那位教师似乎也不喜欢迪基。「这孩子一场热病，把我从前教他的全忘光了，」他向老奶妈诉苦；老奶妈聪慧地点点头，说他很快就会从头学起来。他也果然很快学了许多，而且每一回都更像是在「想起来」，不像是在「学」。还有第二位教师，一身红丝绒滚金的衣裳，精神极了，马裤鼓得像两只气球，外罩短披风，脖子上围轮状皱领，是个顶快活的人，每天早晨来教他击剑、跳舞、跑步、跳跃、玩滚木球，还答应到时候再教他摔跤、抓人、射箭、帕尔马球戏（pall-mall）、拍球戏（rackets）、骑马、网球，以及世家子弟应当会的一切运动和游戏。
-
-一个星期又一个星期过去，爸爸妈妈还是没有来；他已会一点希腊文，拉丁文学得更多了；会雕一只小匣，匣盖上刻着他家的纹章，盖子还能严丝合缝地合上；会像朝臣那样行礼，像绅士那样说话；会弹客厅里挂着的那张维奥尔琴（viol），弹一支简单的小曲，给等候拜见主人或主母的客人解闷。
-
-后来有一天，老奶妈给他穿上最好的行头——一套镂花天鹅绒，紫底子镶金线开缝，配一条腰带，腰带上挂一柄小剑，头上戴一顶扁帽——那位教他游戏武艺的师傅亨利先生（Master Henry）便带他乘一只小船，登上一条鎏金画舫，满船都是衣冠楚楚的绅士淑女；他们亲他、疼他，说他害过热病之后长了这么高。有一位顶体面的先生，看来是他叔父；一位蓝银衣裳、妩媚极了的大人，看来是他姑妈；还有一男孩一女孩，快快活活地偎在他身边，一路叽叽喳喳，是他的小表弟表妹。斟满酒的杯子、盛着水果点心的银盘传了一圈：画舫缀满了鲜花，紧挨着的另一条船上传来乐声。太阳在头顶照着，清亮的河面闪闪烁烁，一条又一条鎏金的、簪花的船在水上出现了。忽然一阵吆喝，河面骤然被出鞘长剑的寒光点活了，太太们蝴蝶翅膀似的光影纷纷挥舞纱巾手帕，一条鎏金大御舟缓缓驶下河来，后头跟着一长列较小的船。画舫上人人起立：先生们举着出鞘的剑致敬，太太们摇曳着纱巾。
-
-===Original===
-"His Majesty and the Queen," the little cousins whispered as the State Barge went by.
-
-Then all the galleys fell into place behind the King's barge, and the long, beautiful procession went slowly on down the river.
-
-Dickie was very happy. The little cousins were so friendly and jolly, the grown-up people so kind—everything so beautiful and so clean. It was a perfect day.
-
-The river was very beautiful; it ran between banks of willows and alders where loosestrife and meadowsweet and willow-herb and yarrow grew tall and thick. There were water-lilies in shady backwaters, and beautiful gardens sloping down to the water.
-
-===Chinese===
-「国王陛下和王后陛下，」小表弟表妹们悄声说，御舟（State Barge）正从旁边驶过。
-
-于是所有的画舫依次排进御舟后头，那一长列美丽的船队顺着河，慢慢地往下游去了。
-
-迪基快活极了。小表弟表妹那么亲热、那么逗人，大人们那么和善——一切那么美，那么洁净。这是个十全十美的日子。
-
-这条河美极了：两岸是柳树和桤木，岸边千屈菜、绣线菊、柳兰和蓍草长得又高又密。荫凉的河汊里浮着睡莲，一座座美丽的园子斜斜地铺到水边。
-
-===Original===
-At last the boats came to a pretty little town among trees.
-
-"This is where we disembark," said the little girl cousin. "The King lies here tonight at Sir Thomas Bradbury's. And we lie at our grandfather's house. And tomorrow it is the Masque in Sir Thomas's Park. And we are to see it. I am glad thou'st well of thy fever, Richard. I shouldn't have liked it half so well if thou hadn't been here," she said, smiling. And of course that was a very nice thing to have said to one.
-
-"And then we go home to Deptford with thee," said the boy cousin. "We are to stay a month. And we'll see thy galleon, and get old Sebastian to make me one too.…"
-
-"Yes," said Dickie, as the boat came against the quay. "What *is* this place?"
-
-===Chinese===
-终于，船到了一座藏在树丛里的秀丽小镇。
-
-「我们就在这儿下船，」小姑娘表妹说。「国王今晚歇在这儿，歇在托马斯·布拉德伯里爵士（Sir Thomas Bradbury）府上。我们歇在爷爷家里。明天在托马斯爵士的园子里演假面剧（Masque），我们都要去看。我真高兴你热病好了，理查德。要是没有你，我能喜欢的那一半都没有，」她笑着说。当然，这种话说给人听，自然是最熨帖不过的。
-
-「然后我们跟你一道回德普特福德去，」小表弟说。「我们要住一个月。我们要看你那条大帆船，还要请老塞巴斯蒂安也给我造一条……」
-
-「好呀，」迪基说，小船正靠上码头。「这究竟是个什么地方？」
-
-===Original===
-"Gravesend, thou knowest that," said the little cousins, "or hadst thou forgotten that, too, in thy fever?"
-
-"Gravesend?" Dickie repeated, in quite a changed voice.
-
-"Come, children," said the aunt—oh, what a different aunt to the one who had slapped Dickie in Deptford, sold the rabbit-hutch, and shot the moon!—"you boys remember how I showed you to carry my train. And my girl will not forget how to fling the flowers from the gilt basket as the King and Queen come down the steps."
-
-===Chinese===
-「格雷夫森德（Gravesend），这你总知道吧，」小表弟表妹们说，「还是说你害了热病，连这个也忘了？」
-
-「格雷夫森德？」迪基跟着念了一遍，声音全变了。
-
-「来吧，孩子们，」姑妈说——哦，这是多不一样的一位姑妈呀，不是那个在德普特福德掴迪基耳光、卖掉兔笼、赖掉房租半夜溜走的姨妈！——「男孩子们记得我教过你们怎么替我提裙裾。我的小姑娘也忘不了，国王和王后走下台阶的时候，怎么从镀金的花篮里撒花。」
-
-===Original===
-The grandfather's house and garden—the stately, white-haired grandfather, whom they called My Lord, and who was, it seemed, the aunt's father—the banquet, the picture-gallery, the gardens lit up by little colored oil lamps hung in festoons from tree to tree, the blazing torches, the music, the Masque—a sort of play without words in which everyone wore the most wonderful and beautiful dresses, and the Queen herself took a part dressed all in gauze and jewels and white swan's feathers—all these things were like a dream to Dickie, and through it all the words kept on saying themselves to him very gently, very quietly, and quite without stopping—
-
-"Gravesend. That's where the lodging-house is where Beale is waiting for you—the man you called father. You promised to go there as soon as you could. Why haven't you gone? Gravesend. That's where the lodging-house is where Beale—" And so on, over and over again.
-
-And how can anyone enjoy anything when this sort of thing keeps on saying itself under and over and through and between everything he sees and hears and feels and thinks? And the worst of it was that now, for the first time since he had found that he was not lame, he felt—more than felt, he knew—that the old New Cross life had not been a fever dream, and that Beale, who had been kind to him and taken him through the pleasant country and slept with him in the bed with the green curtains, was really waiting for him at Gravesend.
-
-===Chinese===
-爷爷的宅子和园子——那位雍容威严、白发苍苍的爷爷，大家都称他「大人」（My Lord），看来就是姑妈的父亲——盛大的筵席，画廊，园子里从这棵树到那棵树挂着一串串彩色的小油灯，把夜照得通明；熊熊的火把，乐声，假面剧——那是一种不出声的戏，人人穿着最奇美绝伦的衣裳，连王后自己也扮了一个角色，一身薄纱、珠宝和白天鹅的羽毛——这一切对迪基都像一场梦；而在这一切中间，那些话始终在他耳边轻轻地、静静地说着，从不停歇——
-
-「格雷夫森德。那家寄宿所就在那儿，比尔在那儿等你——就是你喊过爸爸的那个人。你答应过，一有可能就上那儿去。你怎么还不去？格雷夫森德。那家寄宿所就在那儿，比尔在——」如此这般，一遍又一遍。
-
-这样的声音，在他看见的、听见的、感觉到的、想到的一切底下、顶上、当中、夹缝里，不停地自己说着自己，一个人还能从什么事情里得到快乐呢？最糟的是，此刻——自打发现自己不再瘸腿以来的头一回——他感觉到，不只是感觉到，他是*知道*了：旧的纽克罗斯生活并不是热病里的一场梦；比尔，那个待他好、带他走过可爱的乡野、跟他在那张挂着绿帐子的床上一起睡过觉的比尔，真的正在格雷夫森德等他。
-
-===Original===
-"And this is all a dream," said Dickie, "and I *must* wake up."
-
-But he couldn't wake up.
-
-And the trees and grass and lights and beautiful things, the kindly great people with their splendid dresses, the King and Queen, the aunts and uncles and the little cousins—all these things refused to fade away and jumble themselves up as things do in dreams. They remained solid and real. He knew that this must be a dream, and that Beale and Gravesend and New Cross and the old lame life were the real thing, and yet he could not wake up. All the same the light had gone out of everything, and it is small wonder that when he got home at last, very tired indeed, to his father's house at Deptford he burst into tears as nurse was undressing him.
-
-===Chinese===
-「这全是一场梦，」迪基说，「而我*必须*醒过来。」
-
-可他醒不过来。
-
-还有那些树和草和灯火和种种美丽的东西，那些和善的大人们和他们华美的衣裳，国王和王后，姑妈叔父和小表弟表妹们——这一切都不肯像梦里的事物那样淡去、揉碎、搅成一团。它们结结实实、真真切切地待在原处。他知道这准是一场梦，比尔和格雷夫森德和纽克罗斯和旧日瘸腿的生活才是真的，可他就是醒不过来。然而一切的光彩到底都熄了；所以等他终于回到家，累得不行，回到德普特福德爸爸的宅子里，奶妈给他脱衣裳的时候，他放声哭了出来，也就一点儿不奇怪了。
-
-===Original===
-"What ails my lamb?" she asked.
-
-"I can't explain; you wouldn't understand," said Dickie.
-
-"Try," said she, very earnestly.
-
-He looked round the room at the tapestries and the heavy furniture.
-
-"I can't," he said.
-
-"Try," she said again.
-
-===Chinese===
-「我的小羊羔怎么了？」她问。
-
-「我讲不清；你也不会懂的，」迪基说。
-
-「讲讲看，」她说，说得十分恳切。
-
-他环顾屋里的挂毯和厚重的家具。
-
-「讲不了，」他说。
-
-「讲讲看，」她又说。
-
-===Original===
-"It's… don't laugh, Nurse. There's a dream that feels real—about a dreadful place—oh, so different from this. But there's a man waiting there for me that was good to me when I was—when I wasn't… that was good to me; he's waiting in the dream and I want to get back to him. And I can't."
-
-"Thou'rt better here than in that dreadful place," said the nurse, stroking his hair.
-
-"Yes—but Beale. I know he's waiting there. I wish I could bring him here."
-
-"Not yet," said the nurse surprisingly; "'tis not easy to bring those we love from one dream to another."
-
-"One dream to another?"
-
-"Didst never hear that all life is a dream?" she asked him. "But thou shalt go. Heaven forbid that one of thy race should fail a friend. Look! there are fresh sheets on thy bed. Lie still and think of him that was good to thee."
-
-===Chinese===
-「是这么回事……别笑话我，奶妈。有一个梦，感觉跟真的似的——是一个可怕的地方——哦，跟这儿多不一样。可梦里有个男人在等我，他待我好，那时候我是——那时候我不是……总之他待我好；他在梦里等着我，我想回到他身边去。可我回不去。」
-
-「你在这儿，总比在那个可怕的地方好，」奶妈说着，抚他的头发。
-
-「是——可是比尔。我知道他在那儿等着。真恨不得能把他带到这儿来。」
-
-「还带不来呢，」奶妈出人意料地说；「把所爱的人从一个梦带到另一个梦里去，可不是容易的事。」
-
-「从一个梦到另一个梦？」
-
-「你从没听说过，人生在世原是一场梦么？」她问他。「可是你放心去。上天不容你这一族的人失信于朋友。瞧！你床上换了新被单。安安静静躺着，心里想着那个待你好的人。」
-
-===Original===
-He lay there, very still. He had decided to wake up—to wake up to the old, hard, cruel life—to poverty, dullness, lameness. There was no other thing to be done. He *must* wake up and keep his promise to Beale. But it was hard—hard—hard. The beautiful house, the beautiful garden, the games, the boat-building, the soft clothes, the kind people, the uplifting sense that he was Somebody… yet he must go. Yes, if he could he would.
-
-The nurse had taken burning wood from the hearth and set it on a silver plate. Now she strewed something on the glowing embers.
-
-"Lie straight and still," she said, "and wish thyself where thou wast when thou leftest that dream."
-
-He did so. A thick, sweet smoke rose from the little fire in the silver plate, and the nurse was chanting something in a very low voice.
-
-===Chinese===
-他躺在那儿，一动不动。他已经打定主意要醒——醒到旧日那种又硬又狠的生活里去——醒到贫穷、乏味、瘸腿里去。没有别的路可走。他*必须*醒过来，守他对比尔的诺言。可这太难了——太难——太难。美丽的宅子，美丽的园子，游戏，造船，柔软的衣裳，和善的人们，还有那种「我是个人物」的飘飘然的感觉……可他必须走。是的，只要他能，他就走。
-
-奶妈从炉膛里夹了烧着的木柴，搁在一只银盘上。这会儿她往那些发亮的余烬上撒了些东西。
-
-「身子放直，不要动，」她说，「心里想着：但愿自己回到离开那场梦的时候，你待的地方。」
-
-他照办了。银盘里那一小簇火升起一股又浓又甜的烟，奶妈用很低很低的声音吟诵起什么来。
-
-===Original===
-> “Men die,
-> Man dies not.
-> Times fly,
-> Time flies not.”
-
-That was all he heard, though he heard confusedly that there was more.
-
-===Chinese===
-> "世人会死，
-> 人类不死。
-> 时日会飞，
-> 时间不飞。"
-
-他听到的就这几句；不过他恍恍惚惚地听得出，后头还有。
-
-===Original===
-He seemed to sink deep into a soft sea of sleep, to be rocked on its tide, and then to be flung by its waves, roughly, suddenly, on some hard shore of awakening. He opened his eyes. He was in the little bare front room in New Cross. Tinkler and the white seal lay on the floor among white moonflower seeds confusedly scattered, and the gas lamp from the street shone through the dirty panes on the newspapers and sacking.
-
-"What a dream!" said Dickie, shivering, and very sleepy. "Oh, what a dream!" He put Tinkler and the seal in one pocket, gathered up the moonseeds and put them in the other, drew the old newspapers over him and went to sleep.
-
-===Chinese===
-他仿佛沉进了一片柔软的睡眠之海的深处，随着潮水轻轻摇晃，随后又被浪头猛地、重重地抛上某一块坚硬的醒来的岸。他睁开眼睛。他是在纽克罗斯那间四壁空空的前屋里。叮铃和白印章躺在地板上，四下里乱纷纷撒着一地白色的月光花籽；街上的煤气灯透过脏玻璃，照在报纸和麻布袋上。
-
-「好一个梦！」迪基说，浑身发抖，又困得要命。「哦，好一个梦！」他把叮铃和白印章装进一个口袋，把月籽（moonseeds）拢起来装进另一个口袋，把旧报纸拉过来盖在身上，睡着了。
-===Original===
----
-
-The morning sun woke him.
-
-"How odd," said he, "to dream all that—weeks and weeks, in just a little bit of one little night! If it had only been true!"
-
-He jumped up, eager to start for Gravesend. Since he had wakened out of that wonderful dream on purpose to go to Gravesend, he might as well start at once. But his jump ended in a sickening sideways fall, and his head knocked against the wainscot.
-
-"I had forgotten," he said slowly. "I shouldn't have thought any dream could have made me forget about my foot."
-
-===Chinese===
----
-
-早晨的太阳把他照醒了。
-
-「真怪，」他说，「那么些日子——几个星期、几个星期的事，只装进小小一夜里的一小截！要是那是真的，该多好！」
-
-他一蹦而起，急着要动身去格雷夫森德。既然他是为了上格雷夫森德去，才特意从那场好梦里醒过来的，那就索性立刻动身。可这一蹦落下来，竟是一个叫人恶心的歪摔，脑袋磕在护壁板上。
-
-「我把它忘了，」他慢慢地说。「我原想不到，一场梦竟能叫我忘了自己那只脚。」
-
-===Original===
-For he had indeed forgotten it, had leaped up, eagerly, confidently, as a sound child leaps, and the lame foot had betrayed him, thrown him down.
-
-He crawled across to where the crutch lay—the old broom, cut down, that Lady Talbot had covered with black velvet for him.
-
-"And now," he said, "I must get to Gravesend." He looked out of the window at the dismal, sordid street. "I wonder," he said, "if Deptford was ever really like it was in my dream—the gardens and the clean river and the fields?"
-
-He got out of the house when no one was looking, and went off down the street.
-
-===Chinese===
-因为他真的把它忘了：方才那一蹦，急切切的、笃笃定定的，跟健全的孩子蹦起来一个样，那只瘸脚却出卖了他，把他撂倒在地。
-
-他爬过去，爬到拐杖躺着的地方——那把截短了的旧扫帚，是塔尔博特夫人替他裹上黑丝绒的。
-
-「那么，」他说，「我得赶到格雷夫森德去。」他望望窗外那条阴惨惨、脏兮兮的街。「不知道，」他说，「德普特福德从前会不会真有我梦里那个样子——那些园子，那条干净的河，那些田野？」
-
-他趁没有人瞧见，溜出了屋子，顺着街走下去。
-
-===Original===
-"Clickety-clack" went the crutch on the dusty pavement.
-
-His back ached; his lame foot hurt; his "good" leg was tired and stiff, and his heart, too, was very tired. About this time, in the dream he had chosen to awaken from, for the sake of Beale, a bowl of porridge would be smoking at the end of a long oak table, and a great carved chair be set for a little boy who was not there.
-
-Dickie strode on manfully, but the pain in his back made him feel sick.
-
-"I don't know as I can do it," he said.
-
-===Chinese===
-「咔嗒咔嗒」，拐杖在积灰的人行道上响。
-
-背疼；瘸脚疼；那条「好」腿又酸又僵；他的心，也很累。就在这个时候，在他特意为了比尔而醒出来的那场梦里，一根长橡木桌的尽头，一碗麦粥正冒着热气，一把雕工精美的椅子端端正正摆着，空等一个不在场的小男孩。
-
-迪基男子汉似的迈开大步，可背上的疼叫他直发恶心。
-
-「我不知道自己撑不撑得到，」他说。
-
-===Original===
-Then he saw the three gold balls above the door of the friendly pawnbroker.
-
-He looked, hesitated, shrugged his shoulders, and went in.
-
-"Hullo!" said the pawnbroker, "here we are again. Want to pawn the rattle, eh?"
-
-"No," said Dickie, "but what'll you give me on the seal you gave me?"
-
-===Chinese===
-这时他望见了那位好说话的当铺老板门楣上的三只金球。
-
-他看了看，迟疑了一下，一耸肩，走了进去。
-
-「哟！」当铺老板说，「咱们又照面了。要当那把摇铃，是不是？」
-
-「不是，」迪基说，「可你送我的那枚印章，你能出多少钱？」
-
-===Original===
-The pawnbroker stared, frowned, and burst out laughing.
-
-"If you don't beat all!" he said. "I give you a present, and you come to pledge it with me! You should have been one of our people! So you want to pledge the seal. Well, well!"
-
-"I'd much rather not," said Dickie seriously, "because I love it very much. But I must have my fare to Gravesend. My father's there, waiting for me. And I don't want to leave Tinkler behind."
-
-He showed the rattle.
-
-===Chinese===
-当铺老板直瞪着他，皱起眉头，忽然放声大笑。
-
-「你真是天下独一份儿！」他说。「我送你一件礼，你倒拿来跟我押钱！你早该是咱们这一行的！这么说，你是要当那个印章。好，好！」
-
-「我实在不愿意，」迪基一本正经地说，「因为我非常爱它。可我必须有去格雷夫森德的车钱。我爸爸在那儿，等着我。我也舍不得把叮铃留下。」
-
-他亮出摇铃。
-
-===Original===
-"What's the fare to Gravesend?"
-
-"Don't know. I thought you'd know. Will you give me the fare for the seal?"
-
-The pawnbroker hesitated and looked hard at him. "No," he said, "no. The seal's not worth it. Not but what it's a very good seal," he added, "very good indeed."
-
-"See here," said Dickie suddenly, "I know what honor is now, and the word of a gentleman. You will not let me pledge the seal with you. Then let me pledge my word—my word of honor. Lend me the money to take me to Gravesend, and by the honor of a gentleman I will repay you within a month."
-
-===Chinese===
-「去格雷夫森德的车钱是多少？」
-
-「不知道。我还当你知道呢。肯拿印章换给我这笔车钱吗？」
-
-当铺老板迟疑着，紧盯着他看。「不行，」他说，「不行。那印章不值这个价。虽说它是个顶好的印章，」他又添了一句，「实在顶好。」
-
-「你听着，」迪基忽然说，「如今我知道什么叫荣誉了，也知道绅士的一句话是什么分量。你不肯收我押印章。那就让我押上我的话——我的荣誉之言。借钱给我，让我到格雷夫森德去；以绅士的荣誉起誓，不出一个月，我一定还你。」
-
-===Original===
-The voice was firm; the accent, though strange, was not the accent of Deptford street boys. It was the accent of the boy who had had two tutors and a big garden, a place in the King's water-party, and a knowledge of what it means to belong to a noble house.
-
-The pawnbroker looked at him. With the unerring instinct of his race, he knew that this was not playacting, that there was something behind it—something real. The sense of romance, of great things all about them transcending the ordinary things of life—this in the Jews has survived centuries of torment, shame, cruelty, and oppression. This inherited sense of romance in the pawnbroker now leaped to answer Dickie's appeal. (And I do hope I am not confusing you; stick to it; read it again if you don't understand. What I mean is that the Jews always see the big beautiful things; they don't just see that gray is made of black and white; they see how incredibly black black can be, and that there may be a whiteness transcending all the whitest dreams in the world.)
-
-"You're a rum little chap," was what the pawnbroker said, "but I like your pluck. Every man's got to make a fool of himself one time or the other," he added, apologizing to the spirit of business.
-
-===Chinese===
-那嗓音很坚定；那口音虽然奇怪，却不是德普特福德街头孩子的腔调。那是有过两位教师、一座大园子、在国王的水上游船队里占有一席、懂得生在高门大户意味着什么的孩子的口音。
-
-当铺老板看着他。凭他那一族从不出错的本能，他知道这不是做戏，这后头有点东西——有点真的东西。那种浪漫的气质，那种觉得日常生活四周处处有大事的感觉——这种气质，在犹太人身上熬过了几百年的苦难、屈辱、残暴和压迫，依然存活着。当铺老板身上这份继承来的浪漫气质，此刻一跃而起，回应了迪基的恳求。（但愿我没有把你们绕糊涂；咬住它别放，看不明白就再读一遍。我的意思是：犹太人总看得见那些又大又美的东西；他们并不只看见灰色是黑掺白调成的；他们看见黑可以黑到何等不可思议的地步，也看见世上或许有一种白，高过世界上一切最白的梦。）
-
-「你这小家伙真是个怪人，」当铺老板说的是这样的话，「可我喜欢你这股子胆气。人这一辈子，总有一回要犯傻，」他补了一句，像是给生意人的本分赔了个不是。
-
-===Original===
-"You mean you will?" said Dickie eagerly.
-
-"More fool me," said the Jew, feeling in his pocket.
-
-"You won't be sorry; not in the end you won't," said Dickie, as the pawnbroker laid certain monies before him on the mahogany counter. "You'll lend me this? You'll trust me?"
-
-"Looks like it," said the Jew.
-
-===Chinese===
-「你是说你肯了？」迪基急切地问。
-
-「那我就更傻啦，」那个犹太人说，一面在口袋里摸。
-
-「你不会后悔的；到底你不会后悔的，」迪基说，当铺老板把几笔钱摆在他面前的桃花心木柜台上。「你肯借给我？你肯信我？」
-
-「像是肯的，」犹太人说。
-
-===Original===
-"Then some day I shall do something for you. I don't know what, but something. We never forget, we—" He stopped. He remembered that he was poor little lame Dickie Harding, with no right to that other name which had been his in the dream.
-
-He picked up the coins, put them in his pocket—felt the moonseeds.
-
-"I cannot repay your kindness," he said, "though some day I will repay your silver. But these seeds—the moonseeds," he pulled out a handful. "You liked the flowers?" He handed a generous score across the red-brown polished wood.
-
-"Thank you, my lad," said the pawnbroker. "I'll raise them in gentle heat."
-
-"I think they grow best by moonlight," said Dickie.
-
-===Chinese===
-「那么有一天，我要为你做一件事。不知道是什么事，反正是件事。我们是不忘记的，我们——」他收住了。他记起自己不过是穷苦的小瘸子迪基·哈丁，没有名分用那另一个名字——梦里曾是他名字的那一个。
-
-他拾起钱币，放进衣袋——摸到了月籽。
-
-「您这份情，我报答不了，」他说，「不过您的钱，有一天我会还上。可这些籽儿——月籽，」他掏出一把来。「您喜欢那些花，是不是？」他从磨得红亮的木柜面上，宽宽厚厚地递过去二十来颗。
-
-「多谢你，孩子，」当铺老板说。「我会搁在温和的暖处，把它们催出来。」
-
-「我想它们在月光底下长得最好，」迪基说。
-
-===Original===
----
-
-So he came to Gravesend and the common lodging-house, and a weary, sad, and very anxious man rose up from his place by the fire when the clickety-clack of the crutch sounded on the threshold.
-
-"It's the nipper!" he said; and came very quickly to the door and got his arm round Dickie's shoulders. "The little nipper, so it ain't! I thought you'd got pinched. No, I didn't, I knew your clever ways—I knew you was bound to turn up."
-
-"Yes," said Dickie, looking round the tramps' kitchen, and remembering the long, clean tapestry-hung dining-hall of his dream. "Yes, I was bound to turn up. You wanted me to, didn't you?" he added.
-
-===Chinese===
----
-
-他就这样到了格雷夫森德，到了那家公共寄宿所；拐杖的咔嗒声一响在门槛上，一个又疲惫、又伤心、又焦急万分的男人，就从炉火边他坐的地方站了起来。
-
-「是小家伙！」他说；他快步迎到门口，一条胳膊搂住迪基的肩膀。「小家伙，可不是嘛！我还当你叫人逮住了。不，我没当，我知道你那机灵劲儿——我知道你准会露面。」
-
-「是，」迪基说，一面环顾这间流浪者的厨房，想起他梦里那间又长又洁净、挂满织锦的大饭厅。「是，我准会露面。你要我来的，对不对？」他又加了一句。
-
 ===Original===
-"Wanted you to?" Beale answered, holding him close, and looking at him as men look at some rare treasure gained with much cost and after long seeking. "Wanted you? Not 'arf! I *don't* think," and drew him in and shut the door.
+“When I was a little boy, nurse, I had mighty strange dreams﻿—of another life than this.”
+“Forget them,” she says; “dreams go to the making of all proper men. But now thou art a man; forget the dreams of thy childhood, and play the man to the glory of God and of the house of Arden. And let thy dreams be of the life to come, compared to which all lives on earth are only dreams. And in that life all those who have loved shall meet and be together forevermore, in that life when all the dear and noble dreams of the earthly life shall at last and forever be something more than dreams.”
 
-"Then I'm glad I came," said Dickie. But in his heart he was not glad. In his heart he longed for that pleasant house where he was the young master, and was not lame any more. But in his soul he was glad, because the soul is greater than the heart, and knows greater things. And now Dickie loved Beale more than ever, because for him he had sacrificed his dream. So he had gained something. Because loving people is the best thing in the world—better even than being loved. Just think this out, will you, and see if I am not right.
-
 ===Chinese===
-「要我你来着？」比尔应道，把他搂得紧紧的，眼睛看着他，那样子就像人看着什么千金难买、寻了许久才寻到的宝物。「要我？那还用问！我*怎么会*不要呢，」说着把他拉进门，关上了门。
+「保姆，我还是个小男孩的时候，做过古怪透顶的梦——梦见的是另一种生活，不是这样的。」
+「把它们忘了吧，」她说；「梦，能造就一切堂堂正正的男子汉。可如今你已是男子汉了；把童年的梦忘掉，拿出男子汉的样子来，归荣耀于上帝，归荣耀于阿登家族。让你的梦属于来生——比起那来生，尘世上的一切生命都只是梦。在那来生里，凡是相爱过的人都要重逢，永远相聚；在那来生里，尘世生活中一切亲爱而高贵的梦，到头来、到永远，都不再只是梦了。」
 
-「那我很高兴我来了，」迪基说。可在他心里，他并不高兴。他心里恋着那座可爱的宅子，那儿他是小主人，腿也不再瘸了。可在他的灵魂里，他是高兴的，因为灵魂比心大，懂得更大的事。如今迪基爱比尔，比从前更甚，因为他为比尔牺牲了自己的梦。这样，他也就得到了一点什么。因为爱人，是天底下最好的事——甚至比被爱还好。请你好好想一想这句话，看我说的对不对。
+## List of Illustrations / 插图清单
 
 ===Original===
-There were herrings for tea. And in the hard bed, with his clothes and his boots under the pillows, Dickie slept soundly.
-
-But he did not dream.
-
-Yet when he woke in the morning, remembering many things, he said to himself—
-
-"Is this the dream? Or was the other the dream?"
+1. A six-pointed star pattern made up of two overlapping triangles.
 
-And it seemed a foolish question—with the feel of the coarse sheets and the smell of the close room, and Mr. Beale's voice saying, "Rouse up, nipper, there's sossingers for breakfast."
-
 ===Chinese===
-茶点是鲱鱼。在硬板床上，衣裳和靴子都压在枕头底下，迪基睡得很沉。
-
-可他没有做梦。
-
-可是早晨醒来，记起了许许多多的事，他对自己说——
-
-「这是梦吗？还是那一样才是梦？」
-
-这似乎是个傻问题——粗糙的被单贴身的感觉还在，闷人的屋子有股味儿，比尔先生的声音还在说：「起来吧，小家伙，早饭有香肠。」
+1. 由两个相互交叠的三角形构成的六芒星图案。

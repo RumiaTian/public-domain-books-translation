@@ -11,16 +11,6 @@
 
 ## I The Two Girls /
 
-## I The Two Girls /
-
-## I The Two Girls /
-
-## I The Two Girls /
-
-## I The Two Girls /
-
-## I The Two Girls /
-
 ## I The Two Girls / 
 ===Original===
 
@@ -155,14 +145,6 @@ Greenmantle, standing up with his back to the fireplace, and looking as though h
 「你不该有这样的念头。」格林曼托先生那副神气，仿佛说出了一句一锤定音的话。「你不该有这样的念头。去吧，埃米莉，把我这话在心里翻来覆去想一想。」
 
 ## II “Down I Shall Go” / 二 「我就要下来」
-
-## II “Down I Shall Go” /
-
-## II “Down I Shall Go” /
-
-## II “Down I Shall Go” /
-
-## II “Down I Shall Go” /
 
 ## II “Down I Shall Go” /
 
@@ -321,12 +303,6 @@ Any marriage, made now or later, without her father’s leave, seemed to her out
 
 ## III Mr. Greenmantle Is Much Perplexed /
 
-## III Mr. Greenmantle Is Much Perplexed /
-
-## III Mr. Greenmantle Is Much Perplexed /
-
-## III Mr. Greenmantle Is Much Perplexed /
-
 ## III Mr. Greenmantle Is Much Perplexed / 
 ===Original===
 
@@ -467,12 +443,6 @@ I am fully engaged at present and cannot spare time for a longer interview.” T
 我眼下事务繁忙，不能多陪。」说着他从椅子里起身，双手撑在桌上，以此示意他该独处了。佩珀科恩先生顿了一顿，还想寻个机会再插一句，末了终于被格林曼托先生那副僵直挺立压倒，退了出去。
 
 ## IV Jack Hollycombe / 四 杰克·霍利库姆
-
-## IV Jack Hollycombe /
-
-## IV Jack Hollycombe /
-
-## IV Jack Hollycombe /
 
 ## IV Jack Hollycombe /
 
@@ -678,10 +648,6 @@ As he drove back to Barchester he made up his mind that Polly Peppercorn would b
 赶车回巴彻斯特的路上，他拿定主意：波莉·佩珀科恩值得等。唇上还留着那个吻的滋味，伴着它的那番狠话并不曾减它的甜。话确实狠；可那吻里有一番用意、一个目的，把狠话全数赎了回来。「她是千里挑一的，千真万确。至于等她——我等得起，等得像死神一样狠；只盼用不着等那么久！」他赶车进巴彻斯特塔楼下面的镇子时，这样议论着他的意中人。
 
 ## V Dr. Freeborn and Philip Hughes / 五 弗里伯恩医生与菲利普·休斯
-
-## V Dr. Freeborn and Philip Hughes /
-
-## V Dr. Freeborn and Philip Hughes /
 
 ## V Dr. Freeborn and Philip Hughes /
 
@@ -928,8 +894,6 @@ Then Mr. Greenmantle paused, and had apparently brought the meeting to an end. 
 「你可以退下了，休斯先生。」银行家说。「会见完了。」于是菲利普·休斯退了出去；只是出去时，把门带上带得极有把握。
 
 ## VI The Young Ladies Are to Be Taken Abroad / 六 两位小姐将被带出国
-
-## VI The Young Ladies Are to Be Taken Abroad /
 
 ## VI The Young Ladies Are to Be Taken Abroad /
 

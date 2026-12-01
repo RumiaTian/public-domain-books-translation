@@ -1,3 +1,37 @@
+## Dedication / 献词
+
+===Original===
+**To my master
+
+				the philosopher of the unconscious
+
+				Eduard von Hartmann
+
+				this attempt in ornamental disenchantment
+
+				is dutifully inscribed**
+
+New York, 15th February, 1888
+===Chinese===
+**献给我的导师
+
+				「无意识」的哲学家
+
+				爱德华·冯·哈特曼（Eduard von Hartmann）
+
+				这部饰以文采的幻灭试笔
+
+				恭谨题献于他的名下**
+
+纽约，1888 年 2 月 15 日
+
+## Epigraph / 题词
+
+===Original===
+“Truth is not always in white satin like a girl on her wedding-day. And when it is of mud and of blood, when it offends the nostrils, so much the worse; I, for one, will not sprinkle it with ottar of rose. Besides, I am not here to tell fairy tales and pastorals.”
+===Chinese===
+「真理并不总像婚礼上的姑娘那样穿一身白缎子。当它一身泥、一身血，当它冲撞人的鼻孔时，那就更糟；至于我，我不肯往它上面洒玫瑰香油。再说，我到这儿来，也不是为了讲童话和牧歌的。」
+
 ## I / 一
 
 ===Original===
@@ -2549,37 +2583,3 @@ Such is the truth about Tristrem Varick. In metropolitan drawing rooms it was no
 「我会来的，」姑娘终于回答，「我来，看他受判。」
 
 关于特里斯特雷姆·瓦里克，真相便是如此。在都市的客厅里，人们注意到，拉里坦小姐自欧洲归来后，嗓音的质地不如从前了。曼哈顿太太（Mrs. Manhattan）说，就她而论，她可不赞成什么法国方法。
-
-## Dedication / 献词
-
-===Original===
-**To my master
-
-				the philosopher of the unconscious
-
-				Eduard von Hartmann
-
-				this attempt in ornamental disenchantment
-
-				is dutifully inscribed**
-
-New York, 15th February, 1888
-===Chinese===
-**献给我的导师
-
-				「无意识」的哲学家
-
-				爱德华·冯·哈特曼（Eduard von Hartmann）
-
-				这部饰以文采的幻灭试笔
-
-				恭谨题献于他的名下**
-
-纽约，1888 年 2 月 15 日
-
-## Epigraph / 题词
-
-===Original===
-“Truth is not always in white satin like a girl on her wedding-day. And when it is of mud and of blood, when it offends the nostrils, so much the worse; I, for one, will not sprinkle it with ottar of rose. Besides, I am not here to tell fairy tales and pastorals.”
-===Chinese===
-「真理并不总像婚礼上的姑娘那样穿一身白缎子。当它一身泥、一身血，当它冲撞人的鼻孔时，那就更糟；至于我，我不肯往它上面洒玫瑰香油。再说，我到这儿来，也不是为了讲童话和牧歌的。」

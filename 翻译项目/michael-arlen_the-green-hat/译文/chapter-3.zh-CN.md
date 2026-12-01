@@ -11,8 +11,6 @@ For Purity!
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 

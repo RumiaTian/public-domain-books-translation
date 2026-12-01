@@ -1,3 +1,2178 @@
+===Original===
+> The Southern Hills and the South Sea
+
+ They blow such gladness into me,
+
+ That when I get to Burton Sands
+
+ And smell the smell of Home Lands,
+
+ My heart is all renewed and fills
+
+ With the Southern Sea and the South Hills.
+
+===Chinese===
+> 南方的丘陵与南方的海
+
+它们把这样的欢畅吹进我胸中，
+
+以致当我来到伯顿沙滩（Burton Sands），
+
+闻见家乡土地的气息，
+
+我的心便整个焕然一新、涨满
+
+南方的海与南方的丘陵。
+
+===Original===
+To
+
+ Mrs. Wright-Biddulph
+
+ of burton in the county of sussex, under
+
+ whose roof so much of this
+
+ book was written
+
+===Chinese===
+献给
+
+赖特-比杜尔夫夫人（Mrs. Wright-Biddulph）
+
+她居于萨塞克斯郡的伯顿，在
+
+她的屋檐下，本书的
+
+许多篇章得以写成
+
+## Preface / 序
+
+===Original===
+My County, it has been proved in the life of every man that though his loves are human, and therefore changeable, yet in proportion as he attaches them to things unchangeable, so they mature and broaden.
+
+On this account, Dear Sussex, are those women chiefly dear to men who, as the seasons pass, do but continue to be more and more themselves, attain balance, and abandon or forget vicissitude. And on this account, Sussex, does a man love an old house, which was his father’s, and on this account does a man come to love with all his heart, that part of earth which nourished his boyhood. For it does not change, or if it changes, it changes very little, and he finds in it the character of enduring things.
+
+===Chinese===
+我的郡啊，人的一生已经证明了这个道理：他的爱虽是凡人之爱，因而难免流变，但只要他把这爱系于不变的事物，爱便随之日臻成熟、日趋深广。
+
+正因如此，亲爱的萨塞克斯，那些女子才格外为男子所珍爱——她们随着季候流转，只是愈发成为她们自己，渐臻沉稳，把无常翻覆抛却或淡忘。也正因如此，萨塞克斯，一个人才会爱一座父亲住过的老屋；也正因如此，一个人才会一心一意去爱滋养了他少年时代的那一角土地。因为它并不改变，或者纵有改变，也改变得极微，他在其中见到了恒久之物的品格。
+
+===Original===
+In this love he remains content until, perhaps, some sort of warning reaches him, that even his own County is approaching its doom. Then, believe me, Sussex, he is anxious in a very different way; he would, if he could, preserve his land in the flesh, and keep it there as it is, forever. But since he knows he cannot do that, “at least,” he says, “I will keep her image, and that shall remain.” And as a man will paint with a peculiar passion a face which he is only permitted to see for a little time, so will one passionately set down one’s own horizon and one’s fields before they are forgotten and have become a different thing. Therefore it is that I have put down in writing what happened to me now so many years ago, when I met first one man and then another, and we four bound ourselves together and walked through all your land, Sussex, from end to end. For many years I have meant to write it down and have not; nor would I write it down now, or issue this book at all, Sussex, did I not know that you, who must like all created things decay, might with the rest of us be very near your ending. For I know very well in my mind that a day will come when the holy place shall perish and all the people of it and never more be what they were. But before that day comes, Sussex, may your earth cover me, and may some loud-voiced priest from Arundel, or Grinstead, or Crawley, or Storrington, but best of all from home, have sung Do Mi Fa Sol above my bones.
+
+===Chinese===
+他在这样的爱里安享餍足，直到某一天，或许，某种警讯传来：连他自己的郡，也正在走向它的劫数。到那时，相信我，萨塞克斯，他便以另一种迥然不同的方式焦灼起来；他恨不得能将他的土地连同血肉一并封存，让它就这样原样长存，直到永远。但他知道自己做不到，于是他说：「至少，我要留住她的影像，这总是留得住的。」正如一个人只获准短短片刻瞻望一面容颜，会怀着一种异样的激情把它描画下来，一个人也会满怀激情地把自己的地平线、把自己的田野一一写下，赶在它们被人遗忘、变成另一种东西之前。因此，我才把这么多年以前发生在我身上的事诉诸笔墨——那时我先是遇见一个人，接着又遇见另一个，我们四人结成一体，走遍了你的全部土地，萨塞克斯，从这一头走到那一头。多年来我一直有意把它写下来，却始终没有动笔；而倘若我不知道你——你既是受造之物，便必像万物一样衰朽，也许同我们其余的人一样，距你的终局已经不远——那么如今我也不会写它，更根本不会把这本书刊行于世，萨塞克斯。因为我心里十分明白，终有一日，那圣地连同它的全体人民都将湮灭，永不能复旧观。但在那一天到来之前，萨塞克斯，愿你的泥土覆盖我；愿某位嗓音洪亮的司铎——从阿伦德尔来，或从格林斯特德（Grinstead）、克劳利（Crawley）、斯托灵顿（Storrington）来，但最好是家乡来的——已经在我骸骨的上方，唱过了那「哆咪发嗦」（Do Mi Fa Sol）。
+
+## The Twenty-Ninth of October 1902 / 一九〇二年十月二十九日
+
+===Original===
+Nine years ago, as I was sitting in the “George” at Robertsbridge, drinking that port of theirs and staring at the fire, there arose in me a multitude of thoughts through which at last came floating a vision of the woods of home and of another place﻿—the lake where the Arun rises.
+
+And I said to myself, inside my own mind:
+
+“What are you doing? You are upon some business that takes you far, not even for ambition or for adventure, but only to earn. And you will cross the sea and earn your money, and you will come back and spend more than you have earned. But all the while your life runs past you like a river, and the things that are of moment to men you do not heed at all.”
+
+===Chinese===
+九年前，我坐在罗伯茨桥（Robertsbridge）的「乔治」酒馆里，喝着他们那儿的那款波特酒，凝望着炉火，心中泛起万千思绪，其间终于飘浮出一幅幻象：故乡的树林，还有另一处地方——阿伦河发源的那个湖。
+
+我在心底对自己说道：
+
+「你在做什么？你正为一桩买卖远走他乡，甚至不是为了雄心，也不是为了冒险，只为挣钱。你将渡海而去，挣得你的钱，再回到此处，花掉的却比挣来的还多。而你的生命始终像一条河从你身边流走，那些于人至关紧要的东西，你却全然不曾留意。」
+
+===Original===
+As I thought this kind of thing and still drank up that port, the woods that overhang the reaches of my river came back to me so clearly that for the sake of them, and to enjoy their beauty, I put my hand in front of my eyes, and I saw with every delicate appeal that one's own woods can offer, the steep bank over Stoke, the valley, the high ridge which hides a man from Arundel, and Arun turning and hurrying below. I smelt the tide.
+
+Not ever, in a better time, when I had seen it of reality and before my own eyes living, had that good picture stood so plain: and even the colours of it were more vivid than they commonly are in our English air; but because it was a vision there was no sound, nor could I even hear the rustling of the leaves, though I saw the breeze gusty on the water meadow banks, and ruffling up a force against the stream.
+
+Then I said to myself again:
+
+===Chinese===
+我一边这般想着，一边继续喝着那波特酒，悬垂在我那条河各段水域上的树林，如此清晰地回到我心头，以至于为了它们，为了细细领略它们的美，我把手挡在眼前，于是在自家的树林所能献出的每一种精微的诱惑里，看见了斯托克（Stoke）上方陡峭的河岸、那道山谷、把人遮得望不见阿伦德尔的那道高高的山脊，还有阿伦河在下方转折奔流。我闻到了潮水的气息。
+
+即便在往日更好的时光里，当我亲眼见它真切地活在眼前时，这幅美景也从未显得如此分明：甚至连它的色彩都比在我们英国的空气里惯常所见的更为鲜明；只因这是一幅幻象，便没有声音，我连树叶的沙沙声也听不见，虽然我看得见风一阵阵掠过水草滩的岸坡，逆着水流掀起一阵劲头。
+
+于是我又对自己说道：
+
+===Original===
+“What you are doing is not worth while, and nothing is worth while on this unhappy earth except the fulfilment of a man's desire. Consider how many years it is since you saw your home, and for how short a time, perhaps, its perfection will remain. Get up and go back to your own place if only for one day; for you have this great chance that you are already upon the soil of your own county, and that Kent is a mile or two behind.”
+
+As I said these things to myself I felt as that man felt of whom everybody has read in Homer with an answering heart: that “he longed as he journeyed to see once more the smoke going up from his own land, and after that to die.”
+
+Then I hit the table there with my hand, and as though there were no duty nor no engagements in the world, and I spoke out loud (for I thought myself alone). I said:
+
+===Chinese===
+「你正在做的事不值得，在这不幸的人世间，除了满足一个人的心愿，没有什么事值得。想想吧，你已有多少年不曾见到故乡，而它的圆满又能存留多久，也许只在一瞬之间。起身回去吧，回到你自己的地方去，哪怕只待一天；因为你有这样一个绝好的机会：你已经站在自己家乡郡的土地上，而肯特已在一两英里之外，落在你身后。」
+
+我这样对自己说着，心中所感，正如荷马笔下那人——凡读过的人无不心有共鸣——所感：「他在旅途中渴望再见故乡升起炊烟，然后死去。」
+
+接着我一掌拍在桌上，仿佛世上不存在什么职责、什么约定，大声说了出来（因为我以为只有自己一人）。我说：
+
+===Original===
+“I will go from this place to my home.”
+
+When I had said this the deeper voice of an older man answered:
+
+“And since I am going to that same place, let us journey there together.”
+
+===Chinese===
+「我要离开此地，回我的家去。」
+
+话音刚落，一个上了年纪的人用更沉稳的嗓音答道：
+
+「既然我也要去同一个地方，我们就结伴同行吧。」
+
+===Original===
+I turned round, and I was angry, for there had been no one with me when I had entered upon this reverie, and I had thought myself alone.
+
+I saw then, sitting beyond the table, a tall man and spare, well on in years, vigorous; his eyes were deep set in his head; they were full of travel and of sadness; his hair was of the colour of steel; it was curled and plentiful, and on his chin was a strong, full beard, as grey and stiff as the hair of his head.
+
+“I did not know that you were here,” I said, “nor do I know how you came in, nor who you are; but if you wish to know what it was made me speak aloud although I thought myself alone, it was the memory of this county, on the edge of which I happen now to be by accident for one short hour, till a train shall take me out of it.”
+
+===Chinese===
+我转过身去，心头有气，因为在我陷入这番遐想时身边分明空无一人，我本以为只有自己独坐。
+
+这时我才看见，桌子那头坐着一个人，清瘦高挑，年纪已然不轻，却精神矍铄；他的眼睛深深陷入头颅，盛满了旅途风霜与忧伤；他的头发是钢铁的颜色，卷曲而浓密，下巴上一部浓密的须髯，同头顶的头发一样灰白、一样硬挺。
+
+「我不知道你在这儿，」我说，「也不知道你是怎么进来的，更不知道你是谁；不过你若想知道，我明明以为独坐一人却出了声，是为了什么——那是因为怀念这个郡。此刻我碰巧偶然来到它的边上，只停留短短一个钟头，等一班火车便要把我载走。」
+
+===Original===
+Then he answered, in the same grave way that he had spoken before:
+
+“For the matter of that it is my county also﻿—and I heard you say more than that.”
+
+“Yes, I said more than that, and since you heard me you know what I said. I said that all the world could be thrown over but that I would see my own land again, and tread my own county from here and from now, and since you have asked me what part especially, I will tell you. My part of Sussex is all that part from the valley of Arun, and up the Western Rother too, and so over the steep of the Downs to the Norewood, and the lonely place called No Man’s Land.”
+
+===Chinese===
+随后他答话了，语气同先前一样凝重：
+
+「说到这个，它也是我的郡——何况我听见你说的不止这些。」
+
+「不错，我说的不止这些，你既听见了，便知道我说了什么。我说的是：哪怕抛下整个世界，我也要再见我自己的土地，从此时此地起，用双脚丈量我自己的郡；你既然问我特别惦记哪一片，我就告诉你。我在萨塞克斯的那一片，是从阿伦河谷起的那一整片地方，还包括西罗瑟河（Western Rother）上游，再翻过唐斯丘陵的陡坡，直到诺尔伍德（Norewood），和那处名叫「无人之地」（No Man's Land）的荒僻去处。」
+
+===Original===
+He said to me, nodding slowly:
+
+“I know these also,” and then he went on. “A man is more himself if he is one of a number; so let us take that road together, and, as we go, gather what company we can find.”
+
+I was willing enough, for all companionship is good, but chance companionship is the best of all; but I said to him, first:
+
+“If we are to be together for three days or four (since it will take us that at least to measure the whole length of Sussex), tell me your name, and I will tell you mine.”
+
+===Chinese===
+他缓缓点头，对我说：
+
+「这些地方我也知道。」接着他又说下去，「人有了同伴，才更像他自己；那就让我们同走这条路吧，一路走，一路把能寻到的同伴都聚拢来。」
+
+我十分情愿，因为凡结伴同行都是好事，而不期而遇的同伴更是好中之好；但我先对他说：
+
+「我们若要同行三天四天（因为要量遍萨塞克斯全境，至少也须这些时日），请告诉我你的名字，我也把我的告诉你。」
+
+===Original===
+He put on the little smile which is worn by men who have talked to very many different kinds of their fellows, and he said:
+
+“My name is of a sort that tells very little, and if I told it it would not be worth telling. What is your name?”
+
+“My name,” I said to him, “is of importance only to those who need to know it; it might be of importance to my masters had I such, but I have none. It is not of importance to my equals. And since you will not tell me yours, and we must call each other something, I shall call you Grizzlebeard, which fixes you very well in my mind.”
+
+===Chinese===
+他脸上浮起一丝浅笑，那是同形形色色的同类交谈过的人惯有的笑，然后说道：
+
+「我的名字属于那种说明不了什么的一类，就算说了也不值得一说。你叫什么名字？」
+
+「我的名字，」我对他说，「只对那些有必要知道它的人要紧；倘若我有主人，它或许对我的主人要紧，可我并没有主人。对我的同辈，它并不要紧。既然你不肯把你的名字告诉我，而我们彼此总得有个称呼，我就叫你灰胡子（Grizzlebeard）吧，这名字把你在我心里的模样固定得恰到好处。」
+
+===Original===
+“And what shall I call you,” he said, “during so short a journey?”
+
+“You may call me Myself,” I answered, “for that is the name I shall give to my own person and my own soul, as you will find when I first begin speaking of them as occasion serves.”
+
+It was agreed thus between us that we should walk through the whole county to the place we knew, and recover, while yet they could be recovered, the principal joys of the soul, and gather, if we could gather it, some further company; and it was agreed that, as our friendship was chance, so chance it should remain, and that these foolish titles should be enough for us to know each other by.
+
+===Chinese===
+「那么在这般短促的旅途中，」他说，「我该怎样称呼你呢？」
+
+「你可以叫我『我』（Myself），」我答道，「因为这是我要给我的这副身躯、这个灵魂起的名字，往后一有机会我谈起它们时，你自会明白。」
+
+于是我们之间讲定了：要走遍全郡，走到我们熟悉的地方；要趁灵魂的种种主要欢愉尚可寻回之际将它们一一寻回；还要在路上，倘若寻得到的话，再收拢几名同伴。我们还讲定：既然我们的交情始于偶然，便让它始终归于偶然；这些傻气的名号，已尽够我们彼此相认。
+
+===Original===
+When, therefore, we had made a kind of pact (but not before) I poured out a great deal of my port for him into a silver mug which he habitually kept in his pocket, and drinking the rest from my own glass, agreed with him that we would start the next day at dawn, with our faces westward along the Brightling road﻿—that is, up into the woods and to the high sandy land from which first, a long way off, one sees the Downs.
+
+All this was on the evening of the 29th October in the year 1902; the air was sharp, but not frosty, and, outside, drove the last clouds of what had been for three days a great gale.
+
+Next morning, having slept profoundly, without giving a warning to anyone who had engaged us or whom we had engaged, but cutting ourselves quite apart from care and from the world, we set out with our faces westward, to reach at last the valley of the Arun and the things we knew.
+
+===Chinese===
+于是，等我们订立了这么一纸盟约（而非在此之前），我把我的波特酒给他斟了满满一银杯——那银杯是他惯常揣在口袋里的——又把剩下的就着自己的杯子喝干，同他约定次日拂晓动身，取道布莱特林（Brightling）一路向西——也就是说，一路走进树林，登上那片高高的沙地，从那里远远地，人第一次望见唐斯丘陵。
+
+这一切都发生在 1902 年 10 月 29 日的傍晚；空气凛冽，却不结霜，门外正驱卷着一场刮了三天的大风留下的最后几片云。
+
+次日清晨，我们沉沉睡了一觉之后，没有知会任何雇了我们的人、也没知会任何我们雇的人，径自把烦忧与世界一刀两断，面朝西边出发了，要终于走到阿伦河谷，走到那些我们熟悉的事物中去。
+
+## The Thirtieth of October 1902 / 一九〇二年十月三十日
+
+===Original===
+There was still wind in the sky, and clouds shaped to it, and driving before it in the cold morning as we went up the lane by Scalands Gate and between the leafless woods; and still the road rose until we came to Brightling village, and there we thought that we would step into the inn and breakfast, for we had walked four miles, and all that way up hill we had hardly said a word one to the other.
+
+But when we were come into the inn we found there a very jovial fellow with a sort of ready smile behind his face, and eyes that were direct and keen. But these eyes of his were veiled with the salt of the sea, and paler than the eyes of a landsman would have been; for by the swing of his body as he sat there, and the ease of his limbs, he was a sailor. So much was very clear. Moreover, he had a sailor’s cap on with a shiny peak, and his clothes were of the sailor’s cut, and his boots were not laced but were pulled on, and showed no divisions anywhere.
+
+As we came in we greeted this man and he us. He asked us whence we had come; we said from Robertsbridge; he told us that for his part he had slept that night in the inn, and when he had had breakfast he was setting out again, and he asked us whither we were going. Then I said to him:
+
+“This older man and I have inclined ourselves to walk westward with no plan, until we come to the better parts of the county, that is, to Arun and to the land I know.”
+
+===Chinese===
+天上仍有风，云也随着风成了形，在清冷的早晨被风驱赶着；我们沿着斯卡兰兹门（Scalands Gate）旁的小径上行，穿行在落尽了叶子的树林之间；路一路攀升，直到我们来到布莱特林村。我们想，就在这儿进酒馆吃顿早餐吧——我们已经走了四英里，而这一路全是上坡，彼此几乎连一句话都没说过。
+
+可一进酒馆，我们就发现里面坐着个十分快活的人，脸上仿佛随时备着一副现成的笑意，眼睛直率而锐利。只是那双眼睛蒙着海盐的颜色，比陆地人的眼睛要淡些；再看他坐在那里的身姿摇摆、四肢的松弛自若，分明是个水手。这一点非常清楚。何况他头戴一顶帽檐发亮的水手帽，衣着是水手的式样，靴子不是系带的，而是套上去的，浑然不见一道接缝。
+
+我们进来时同这人打了招呼，他也招呼了我们。他问我们从哪里来；我们说从罗伯茨桥来；他告诉我们，他自己昨夜就宿在这酒馆里，吃过早餐便要重新上路，又问我们要往哪里去。我便对他说：
+
+「这位年长些的先生和我，打算信步往西走，不定什么计划，直到走进本郡更好的地段——也就是说，走到阿伦河，走到我熟悉的土地上去。」
+
+===Original===
+*The Sailor*. “Why, that will suit me very well.”
+
+*Grizzlebeard*. “How do you mean that will suit you very well?”
+
+*The Sailor*. “Why, I mean that it is my intention also to walk westward, for I have money in my pocket, and I think it will last a few days.”
+
+*Myself*. “Doubtless you have a ship in Portsmouth or in Southampton, which, if you come with us, you will join?”
+
+*The Sailor*. “No, nor in Bosham either, of which the song says, ‘Bosham that is by Selsea.’ There is no little ship waiting for me in Bosham harbour, but I shall fall upon my feet. So have I lived since I began this sort of life, and so I mean to end it.”
+
+*Grizzlebeard*. “It will not end as you choose.”
+
+===Chinese===
+*水手*：「嗬，那可正合我意。」
+
+*灰胡子*：「你说『正合我意』，是怎么个意思？」
+
+*水手*：「嗬，我是说，我也正打算往西走。我口袋里有钱，我寻思着还够花几天。」
+
+*我*：「想必你在朴次茅斯（Portsmouth）或南安普顿（Southampton）有条船？跟我们同行的话，你还要回船上报到？」
+
+*水手*：「没有。博沙姆（Bosham）也没有——歌里唱的那个『博沙姆，它挨着塞尔西（Selsea）』的博沙姆。博沙姆港里没有一条小船在等我，可我总能稳稳站住脚跟。自从过上这种日子，我就这么活着，也打算这么活到底。」
+
+*灰胡子*：「这事可不会照你挑的那样收场。」
+
+===Original===
+When I had asked for breakfast for us two as well as for him, I said to the Sailor, “If you are to walk with us, by what name shall we call you?”
+
+“Why that,” said the Sailor, “will depend upon what name you bear yourselves.”
+
+“Why,” said I, “this older man here is called Grizzlebeard. It is not his family’s name, but his own, and as for myself, my name is Myself, and a good name too﻿—the dearest sounding name in all the world.”
+
+“Very well,” said the Sailor, pulling his chair up to the table and pouring himself out a huge great bowl of tea, “then you may call me Sailor, which is the best name in the world, and suits me well enough I think, for I believe myself to be the master sailor of all sailors, and I have sailed upon all the seas of the world.”
+
+*Grizzlebeard*. “I see that you will make a good companion.”
+
+*The Sailor*. “Yes, for as long as I choose; but you must not be surprised if I go off by this road or by that at any hour, without your leave or any other man’s; for so long as I have money in my pocket I am determined to see the world.”
+
+===Chinese===
+我给我们两人也照他那样点了早餐，然后对水手说：「你若要同我们一起走，我们该拿什么名字称呼你？」
+
+「嗬，那个嘛，」水手说，「得看你们自己顶的是什么名字。」
+
+「是这样，」我说，「这位年长的先生叫灰胡子。这不是他的家姓，是他自己的名字；至于我，我的名字叫『我』（Myself），也是个好名字——全世界听上去最亲的名字。」
+
+「那好，」水手说着，把椅子拉到桌前，给自己斟了满满一大碗茶，「那你们就叫我水手（Sailor）吧，这是全世界最好的名字，我想同我也般配得很，因为我认为自己是水手中的水手头一名，天下的海我全都航行过。」
+
+*灰胡子*：「我看你会是个好同伴。」
+
+*水手*：「是啊，只要我愿意，多久都行；可无论哪个时辰，我若打这条道或那条道溜了——不必经你们准、也不必经任何人准——你们可别惊讶；只要口袋里还有钱，我就拿定了主意要看遍这个世界。」
+
+===Original===
+*Myself*. “We are well met, Sailor, you and Grizzlebeard and I in this parish of Brightling, which, though it lies so far from the most and the best of our county, is in a way a shrine of it.”
+
+*Grizzlebeard*. “This I never heard of Brightling, but of Hurstmonceaux.”
+
+*Myself*. “There may be shrines and shrines on any land, and sanctities of many kinds. For you will notice, Grizzlebeard, or rather you should have noticed already, having lived so long, that good things do not jostle.”
+
+*The Sailor*. “But why do you say this of Brightling? Is it perhaps because of these great folds of woods which are now open to the autumn and make a harp to catch the wind? Certainly if I’d woken here from illness or long sleep I should know by the air and by the trees in what land I was.”
+
+*Grizzlebeard*. “No, he was thinking of the obelisk which draws eyes to itself from Sussex all around.”
+
+*Myself*. “I was thinking of something far more worthy, and of the soul of a man. For do you not note the sign of this inn by which it is known?”
+
+===Chinese===
+*我*：「水手，我们相逢得正好——你、灰胡子和我，在布莱特林这个教区。这地方虽然离我们郡里最精华的地段那么远，在某种意义上却是郡里的一处圣地。」
+
+*灰胡子*：「布莱特林是圣地，这话我从没听说过；听说过的倒是赫斯特蒙索（Hurstmonceaux）。」
+
+*我*：「任何土地上都可能有各色各样的圣地，各色各样的神圣。灰胡子，你会留意到——或者说，活了这么久，你早该留意到了——好东西是互不推挤的。」
+
+*水手*：「可你凭什么这么说布莱特林？莫不是因为这些大褶皱般的树林，如今向秋天敞开，成了一架迎风的竖琴？不用说，我若在这儿大病初醒或长眠方起，光凭这空气、这树，就知道自己身在何方了。」
+
+*灰胡子*：「不是，他想的是那座方尖碑——萨塞克斯四面的眼睛都被它引了过去。」
+
+*我*：「我想的是一件远更值得的事，想的是一个人的灵魂。你们没注意这家酒馆赖以成名的招牌么？」
+
+===Original===
+*The Sailor*. “Why, it is called ‘The Fuller’s Arms’; there being so many sheep I take it, and therefore so much wool and therefore fulling.”
+
+*Myself*. “No, it is not called so for such a reason, but after the arms or the name of one Fuller, a squire of these parts, who had in him the Sussex heart and blood, as had Earl Godwin and others famous in history. And indeed this man Fuller deserves to be famous and to be called, so to speak, the very demigod of my county, for he spent all his money in a roaring way, and lived in his time like an immortal being conscious of what was worth man’s while during his little passage through the daylight. I have heard it said that Fuller of Brightling, being made a Knight of the Shire for the County of Sussex in the time when King George the Third was upon the throne, had himself drawn to Westminster in a noble great coach, with six huge, hefty, and determined horses to draw it, but these were not of the Sussex breed, for there is none. And he﻿—”
+
+===Chinese===
+*水手*：「嗬，它叫『富勒纹章』（The Fuller's Arms）呀；我猜是因为此地羊多，羊毛便多，漂洗呢布的行当便多。」
+
+*我*：「不是，它得这个名，不是为这样的缘故，而是随了一位富勒（Fuller）的纹章或姓氏——此人是本地的一位乡绅，身上流着萨塞克斯的心与血，一如历史上的戈德温伯爵（Earl Godwin）及其他名人。说真的，这位富勒先生理应名垂后世，堪称——不妨这么说——我们郡的半神：他花钱花得轰轰烈烈，活得像一位不朽者，深知人在白日之下短短一程中什么才值得。我听说，布莱特林的富勒在乔治三世在位的年代当选为萨塞克斯郡的郡选议员，坐上一驾堂皇的大马车，由六匹高大、壮实、意志坚定的马拉着，让人一路拉去威斯敏斯特——只是那几匹马并非萨塞克斯品种，因为萨塞克斯根本没有本地的马种。而他——」
+
+===Original===
+*Grizzlebeard*. “You say right that they were not ‘Sussex horses,’ for there are only two things in Sussex which Sussex deigns to give its name to, and the first is the spaniel, and the second is the sheep. Note you, many kingdoms and counties and lands are prodigal of their names, because their names are of little account and in no way sacred, so that one will give its name to a cheese and another to a horse, and another to some kind of ironwork or other, and another to clotted cream or to butter, and another to something ridiculous, as to a cat with no tail. But it is not so with Sussex, for our name is not a name to be used like a label and tied on to common things, seeing that we were the first place to be created when the world was made, and we shall certainly be the last to remain, regal and at ease when all the rest is very miserably perishing on the Day of Judgment by a horrible great rain of fire from Heaven. Which will fall, if I am not mistaken, upon the whole earth, and strike all round the edges of the county, consuming Tonbridge, and Appledore (but not Rye), and Horley, and Ockley, and Hazelmere, and very certainly Petersfield and Havant, and there shall be an especial woe for Hayling Island; but not one hair of the head of Sussex shall be singed, it has been so ordained from the beginning, and that in spite of Burwash and those who dwell therein.”
+
+===Chinese===
+*灰胡子*：「你说对了，它们不是『萨塞克斯马』，因为萨塞克斯只肯把自己的名字赐给两样东西：头一样是西班牙猎犬，第二样是羊。你们注意，多少王国、多少郡县、多少土地，都大手大脚地挥霍自己的名字，因为它们的名字本就无足轻重，全无神圣可言：这个把名字给了一种奶酪，那个给了一种马，又一个给了某种铁器，还有一个给了凝脂奶油或黄油，再一个给了什么可笑的东西，比如一种没有尾巴的猫。萨塞克斯却不然：我们的名字不是当标签用的，不能随手拴在寻常物件上——须知创世之时，我们是最先受造的地方；万物终结之日，我们也必是最后留存的地方，当其余的一切都在审判之日被天上下起的可怕大火雨烧得凄惨无比时，我们仍将王气安然。那场火雨，倘若我没有弄错，将落在整个大地上，绕着本郡四缘烧一圈，烧掉汤布里奇（Tonbridge）、阿普尔多尔（Appledore，但烧不到拉伊〔Rye〕）、霍利（Horley）、奥克利（Ockley）、黑泽尔米尔（Hazelmere），还必定烧掉彼得斯菲尔德（Petersfield）和哈文特（Havant）；海灵岛（Hayling Island）还要特受一场灾殃；但萨塞克斯头上一根头发也烤不焦——开天辟地以来就这样定下了，哪怕伯沃什（Burwash）和住在伯沃什里的人，也奈何不得。」
+
+===Original===
+*Myself*. “Now you have stopped me in the midst of what I was saying about Fuller, that noble great man sprung from this noble great land.”
+
+*The Sailor*. “You left him going up to Westminster in a coach with six great horses, to sit in Parliament and be a Knight of the Shire.”
+
+*Myself*. “That is so, and, God willing, as he went he sang the song ‘Golier! Golier!’ and I make little doubt that until he came to the Marches of the county, and entered the barbarous places outside, great crowds gathered at his passage and cheered him as such a man should be cheered, for he was a most noble man, and very free with all good things. Nor did he know what lay before him, having knowledge of nothing so evil as Westminster, nor of anything so stuffy or so vile as her most detestable Commons House, where men sit palsied and glower, hating each other and themselves: but he knew nothing yet except broad Sussex.”
+
+===Chinese===
+*我*：「得，你把我正讲着的富勒拦腰打断了——那位从这片高贵大地上长出来的高贵大人物。」
+
+*水手*：「你讲到他坐着六匹大马拉的马车上威斯敏斯特去，进议会当郡选议员。」
+
+*我*：「正是如此。而且，托上帝的福，他一路走着，一路唱着那支『戈利耶！戈利耶！』的歌。我毫不怀疑，直到他抵达本郡的边陲、进入外面那些蛮荒之地以前，大队的人群都聚在他经过的路旁，照着这样一个人应得的规格为他欢呼，因为他是个顶顶高贵的人，出手散尽一切好东西。他也不知道前面等着他的是什么，因为他从来不识比威斯敏斯特更坏的东西，更不识比那座最可憎的下议院更憋闷、更下流的地方——在那里面，人们瘫坐着怒目相视，彼此相恨，也恨自己：他那时还什么都不懂，只懂得开阔的萨塞克斯。」
+
+===Original===
+“Well then, when he had come to Westminster, very soon there was a day in which the Bigwigs would have a debate, all empty and worthless, upon Hot Air, or the value of nothingness; and the man who took most money there out of the taxes, and his first cousin who sat opposite and to whom he had promised the next wad of public wealth, and his brother-in-law and his parasite and all the rest of the thieves had begun their pompous folly, when great Fuller arose in his place, full of the South, and said that he had not come to the Commons House to talk any such balderdash, or to hear it, but contrariwise proposed, then and there, to give them an Eulogy upon the County of Sussex, from which he had come and which was the captain ground and head county of the whole world.”
+
+“This Eulogy he very promptly and powerfully began, using his voice as a healthy man should, who will drown all opposition and who can call a dog to heel from half a mile away. And indeed though a storm rose round him from all those lesser men, who had come to Westminster, not for the praise or honour of their land, but to fill their pockets, he very manfully shouted and was heard above it all, so that the Sergeant-at-Arms grew sick with fear, and the Clerk at the Table wished he had never been born. But the Speaker, whose business it is to keep the place inane (I do not remember his name, for such men are not famous after death), stood up in his gown and called to Fuller that he was out of order. And since Fuller would not yield, every man in the House called out ‘Order!’ eight or nine hundred times. But when they were exhausted, the great Fuller, Fuller of Brightling, cried out over them all:”
+
+===Chinese===
+「于是，等他到了威斯敏斯特，很快便碰上一个日子：大人物们要开一场辩论，题目是『热空气』，或者说『虚无的价值』，空空如也、一文不值；那个从税款里捞钱捞得最多的人、他对面坐着的那位堂兄弟（下一口公家的肥水已许给了他）、他的连襟、他的清客，连同其余的窃贼们，正开始他们煞有介事的蠢行——这时，伟大的富勒从座位上站起身来，满腔的南方气概，说他到下议院来，不是来讲这种屁话的，也不是来听这种屁话的；恰恰相反，他当场提议，要向诸位献上一篇《萨塞克斯郡颂》——他正是从那个郡来的，而那个郡是全世界的首领之地、头等大郡。」
+
+这篇颂歌他立刻气势磅礴地开了头，用嗓子用得像健康人该用的那样——足以淹没一切反对之声，隔着半英里就能唤狗回脚边。果然，虽然四周那些小人掀起了一场风暴——他们来威斯敏斯特，原不为颂扬故土，只为往腰包里塞钱——他仍然豪迈地大声宣讲，压过了全场，喊得那警卫官恐惧得直犯恶心，议事桌旁的书记官恨不得自己没生到这世上。可那位议长——他的职分就是让这地方保持空洞（我记不得他的名字，这种人死后是不出名的）——穿着长袍站起来，对富勒喝道他违反了议事规则。富勒既不肯让步，全院的人便齐声高喊「秩序！」喊了八九百遍。等他们喊累了，伟大的富勒，布莱特林的富勒，朝他们全体大喝一声：
+
+===Original===
+“ ‘Do you think I care for you, you insignificant little man in the wig? Take that!’ And with these words he snapped his fingers in the face of the bunch of them, and walked out of the Commons House, and got into his great coach with its six powerful horses, and ordering their heads to be set southwards he at last regained his own land, where he was received as such a man should be, with bells ringing and guns firing, little boys cheering, and all ducks, hens, and pigs flying from before his approach to the left and to the right of the road. Ever since that day it has been held a singular honour and one surpassing all others to be a squire of Brightling, but no honour whatsoever to be a member of the Commons House. He spent all his great fortune upon the poor of Sussex and of his own parish, bidding them drink deep and eat hearty as being habits the best preservative of life, until at last he also died. There is the story of Fuller of Brightling, and may we all deserve as well as he.”
+
+*The Sailor*. “The great length of your story, Myself, has enabled me to make a very excellent breakfast, for which I shall pay, bidding you and Grizzlebeard pay each for your own, as is the custom of the parish where I was born, and one I hope you will admire while I still have cash, but forget when I have spent it. And if in talking so much you have eaten little, I cannot help it, but I must take the road.”
+
+===Chinese===
+「『你们以为我稀罕你们么，你这个戴假发的小不点儿？接招！』说罢，他对着他们那一伙人劈面打了个响指，扬长走出下议院，登上他那驾六匹壮马的大车，吩咐马头朝南，终于回到了他自己的土地。在那里，人们照着这样一个人应得的规格迎接他：钟声齐鸣，枪炮齐响，孩童欢呼，鸭子、母鸡和猪纷纷在大路左右躲开他的来路。自那日起，做布莱特林的乡绅被尊为独一无二的殊荣、压倒一切的荣耀，而做下议院的议员则一文钱体面也没有。他把万贯家财尽数散给了萨塞克斯和他自己教区的穷人，嘱咐他们开怀畅饮、大口吃饭，说这样的习惯最是保命养身，直到他自己也溘然长逝。这就是布莱特林的富勒的故事，愿我们人人都能有他那样的福分。」
+
+*水手*：「『我』，你这故事讲得够长，正好容我美美地吃了一顿早餐。这顿我来会账，请你和灰胡子各付各的——这是我出生的那个教区的规矩。趁我还有现钱，望你们赏识这条规矩；等我花光了，就请把它忘掉。至于你们光顾说话、吃得少，那可怪不得我，我可要上路了。」
+
+===Original===
+So saying the Sailor rose up and wiped his lips very carefully with his napkin, and put down a sum of money upon which he had agreed with the landlord, and we also paid for ourselves, and then we all three set out under the high morning for Heathfield, and were ready to talk of Jack Cade (who very nearly did for the rich, but who most unfortunately came by a knock on the head in these parts), when we perceived upon the road before us a lanky fellow, moving along in a manner quite particular to men of one sort throughout the world, men whose thoughts are always woolgathering, and who seem to have no purpose, and yet in some way are by the charity of their fellows kept fed and clothed.
+
+“Mark you that man,” said Grizzlebeard, “for I think we can make him of our company, and if I am not mistaken he shall add to it what you (speaking to the Sailor) and Myself there, and I also lack. For this morning has proved us all three to be cautious folk, men of close speech and affectation, knaves knowing well our way about the world, and careful not to give away so much as our own names: skinflints paying each his own shot, and in many other ways fellows devoted to the Devil. But this man before us, if I mistake not, is of a kind much nearer God.”
+
+===Chinese===
+水手说着便站起身，仔仔细细用餐巾抹了嘴唇，往桌上放下一笔同店主讲定了的钱，我们也各自付了账。随后我们三人就在高旷的晨空下出发，往希思菲尔德（Heathfield）去，正要聊起杰克·凯德（Jack Cade）——那人差一点就把富人们料理干净了，可惜最不幸的是，就在这一带吃了脑袋上一记闷棍——这时我们瞥见前面路上有个瘦长条的家伙，走路的做派普天下只有一种人如此：那种人心思永远在云里雾里放羊，仿佛毫无目的，却又不知怎么的，靠同类的慈悲周济，总有得吃、有得穿。
+
+「你们留意那个人，」灰胡子说，「我想我们能把他收进我们一伙。要是我没看错，他会给我们添上一样东西——一样你（这是对水手说）、那边的『我』，还有我本人都欠缺的东西。因为今天上午已经证明了，我们三个全是精明谨慎的角色：说话滴水不漏、装腔作势，是深谙世道的老滑头，连自己的名字都不肯白送人；是各付各账的抠门儿；还在许多别的方面，是甘心侍奉魔鬼的家伙。但我们前面这个人，要是我没看错，倒是跟上帝亲近得多的一类。」
+
+===Original===
+As Grizzlebeard said this, we watched the man before us more closely, and we saw that as he walked his long limbs seemed to have loose joints, his arms dangled rather than swang, he steered no very straight course along the road, and under his felt hat with its narrow brim there hung tawny hair much too long, and in no way vigorous. His shirt was soft, grey and dirty, and of wool, and his collar made one with it, the roll of which just peeped above his throat, and his coat was of velveteen, like a keeper’s, but he was not like a keeper in any other way, and no one would have trusted him with a gun.
+
+“Who knows but this thing may be an artist?” said the Sailor to me in an awed voice, as we came nearer.
+
+*Myself*. “I do not think so. An artist would not be so nonchalant. Even in youth their debts oppress them, and they make certain fixed and firm gestures, for they are men that work with their hands. But this thing is loose hung, and though I will make certain he has debts, I will be certain also that he cares nothing for them, and could not tell you their amount to within half of the true total.”
+
+By this time, since we walked steadily, and he shambling, as I have said, we had nearly come up with him, and we heard him crooning to himself in a way that might have irritated any weary listener, for the notes of his humming were not distinct at all, and he seemed to care little where the tune began or ended. Then we saw him stop suddenly, pull a pencil out of some pocket or other, and feel about in several more for paper as we supposed.
+
+“I am right,” said Grizzlebeard in triumph. “He is a Poet!”
+
+Hearing our voices for the first time the youth turned slowly round, and when we saw his eyes we knew indeed that Grizzlebeard was right. His eyes were arched and large as though in a perpetual surprise, and they were of a warm grey colour. They did not seem to see the things before them, but other things beyond; and while the rest of his expression changed a little to greet us, his eyes did not change. Moreover they seemed continually sad.
+
+===Chinese===
+灰胡子说着，我们便把前面那人打量得更仔细了：只见他走路时长手长脚仿佛关节松脱，双臂是悬荡而不是摆动，沿路走得歪歪扭扭；窄檐毡帽底下垂着黄褐色的头发，长得过了头，毫无生气。他的衬衫软塌塌、灰扑扑、脏兮兮，是羊毛的，领子与衫身连成一片，领卷刚刚露出喉头一线；外衣是棉绒的，像守林人的款式，可其他方面没有一处像守林人，谁也不敢把枪交到他手里。
+
+「谁知道呢，这玩意儿莫不是个艺术家？」走近时，水手压着嗓子敬畏地对我说。
+
+*我*：「我看不是。艺术家不会这么心不在焉。他们哪怕年轻轻的，债务也压在心头，手势也固定而果断，因为他们是靠双手吃饭的人。可这玩意儿浑身松弛；虽然我可以断定他有债，我同样可以断定他对债毫不上心——你问欠了多少，他说出的数目连真数的一半都够不上。」
+
+这时，我们走得稳，他走得趔趄——如我方才所说——我们几乎要追上他了，听见他在哼哼唧唧地自吟自唱，那腔调足以把任何疲惫的听者惹恼：哼出的调子全然不清不楚，他也不大理会曲子从何处起、在何处收。接着我们看见他猛地站住，从某个口袋里摸出一支铅笔，又在另外几个口袋里摸索，我们猜是找纸。
+
+「我说对了吧，」灰胡子得意地说，「他是个诗人！」
+
+那青年第一次听见我们的声音，缓缓转过身来；一看到他的眼睛，我们就知道灰胡子果然说对了。他的眼睛拱起而大，仿佛永远惊诧着，是暖灰色的。那双眼似乎看不见眼前的东西，只看见更远处的另一些东西；他脸上其余的部分为招呼我们略略变了变，眼睛却纹丝不变。而且那双眼似乎永远含着悲伤。
+
+===Original===
+Before any of us could address this young man, he asked suddenly for a knife.
+
+“Do you think it safe to let him have one?” said the Sailor to me.
+
+“It is to sharpen this pencil with,” said the stranger, putting forth a stub of an HB much shorter than his thumb. He held it forward rather pitifully and uncertainly, with its blunt, broken point upwards.
+
+“You had better take this,” said Grizzlebeard, handing him a pencil in better condition. “Have you no knife of your own?”
+
+“I have lost it,” said the other sadly. His voice was mournful as he said it, so I suppose it had been his friend.
+
+*Grizzlebeard*. “Well, take mine and write down quickly what you had to write, for such things I know by my own experience to be fugitive.”
+
+===Chinese===
+我们谁还没来得及同这青年搭话，他倒突然开口借刀子。
+
+「你看借给他一把，安全么？」水手对我说。
+
+「是削这支铅笔用的。」那陌生人说着，伸出比他拇指还短得多的一截 HB 铅笔头。他把铅笔递向前来，姿态颇为可怜、颇没把握，钝而断的笔尖朝上。
+
+「你还是拿这支吧，」灰胡子递给他一支囫囵些的铅笔，「你自己没有刀吗？」
+
+「我丢了。」对方悲哀地说。他说这话时嗓音凄惶，所以我猜那把刀本是他的朋友。
+
+*灰胡子*：「那么拿我的去，快把你要写的写下来——这种东西最是容易飞走，我自己是有切身体会的。」
+
+===Original===
+The stranger looked at him a moment and then said:
+
+“I have forgotten what I was going to say﻿ ﻿… I mean, to write.”
+
+*The Sailor* (*with a groan*). “He has forgotten his own name!” (*Then more loudly*),
+
+“Poet! Let us call you Poet, and come your way with us. We will look after you, and in return you shall write us verse: bad verse, oughly verse into which a man may get his teeth. Not sloppy verse, not wasty, pappy verse; not verse blanchified, but strong, heavy, brown, bad verse; made up and knotty; twisted verse of the fools. Such verse as versifiers write when they are moved to versifying by the deeper passions of other men, having themselves no facilities with the Muse.”
+
+*The Poet*. “I do not understand you.”
+
+But Grizzlebeard took his arm affectionately, as though he were his father, and said, “Come, these men are good-natured enough, but they have just had breakfast, and it is not yet noon, so they are in a hunting mood, and for lack of quarry hunt you. But you shall not reply to them. Only come westward with us and be our companion until we get to the place where the sun goes down, and discover what makes it so glorious.”
+
+===Chinese===
+陌生人望了他片刻，说道：
+
+「我忘了我要说什么了……我是说，要写什么了。」
+
+*水手*（哼了一声）：「他连自己的名字都忘了！」（随即嗓门放大）
+
+「诗人！我们就叫你诗人，跟我们一道走你的路吧。我们照应你，作为报答，你给我们写诗：坏诗，丑硬得能让人咬出牙印来的诗。不要软塌塌的诗，不要稀汤烂糊的诗；不要漂白过的诗，要强劲、厚重、棕褐色的坏诗；编得紧、疙瘩多的；蠢人们的歪扭诗。就是那种打油匠自己跟缪斯女神打不来交道、却被旁人更深的激情撩拨得诗兴大发时写出来的诗。」
+
+*诗人*：「我不明白你的意思。」
+
+灰胡子却慈爱地挽住他的胳膊，仿佛当了他的父亲，说道：「来吧，这两位心地不坏，只是刚吃过早饭，天又还没到晌午，正犯着打猎的兴头，没有猎物，便拿你围猎。可你别理他们的茬。只管跟我们往西走，做我们的同伴，一直走到太阳落山的地方，去看看是什么把那儿照得那样壮丽。」
+
+===Original===
+On hearing this the Poet was very pleased. He had long desired to find that place, and said that he had been walking towards it all his life. But he confessed to us a little shamefacedly that he had no money, except three shillings and a French penny, which last someone had given him out of charity, taking him for a beggar a little way out of Brightling that very day.
+
+“If, however,” he said, “you are prepared to pay for me in all things no matter what I eat or drink or read or in any other way disport myself, why, I shall be very glad to drive that bargain with you.”
+
+*Myself*. “Poet! That shall be understood between us! And you shall order what you will. You shall not feel constrained. It is in the essence of good fellowship that the poor man should call for the wine, and the rich man should pay for it.”
+
+“I am not a poor man,” said the Poet in answer to me gently, “only I have forgotten where I left my money. I know I had three pounds yesterday, but I think I paid a sovereign for a shilling beyond Brede, and, in Battle (it must have been) I forgot to pick up my change. As for the third pound it may turn up, but I have looked for it several times this morning, and I am beginning to fear that it is gone.﻿ ﻿… Now I remember it!”
+
+*The Sailor*. “What? More luck? Be certain of this much! We will not turn backwards for your one pound or for five of them.”
+
+*The Poet*. “No, not that. When I said ‘I remember,’ I meant something else. I meant the line I had in my head as you came along and changed my thoughts.”
+
+===Chinese===
+诗人听了这话非常高兴。他早就渴望找到那个地方，说他一辈子都在朝那儿走。可他有点不好意思地向我们坦白：他身无分文，只有三先令和一枚法国小铜板——那枚铜板是别人行善给的，就在当天，在出布莱特林不远的地方，人家把他当成了叫花子。
+
+「不过，」他说，「倘若你们打算替我付一切账——不论我吃喝什么、读什么、用什么法子消遣——嗬，那我可太乐意同你们做这笔交易了。」
+
+*我*：「诗人！这一点咱们就说定了！你爱点什么只管点，不必拘束。穷朋友点酒、富朋友付账，这才是好交情的精髓。」
+
+「我可不是穷人，」诗人温温和和地答我，「我只是忘了把钱搁哪儿了。我记得昨天还有三英镑，可我想在过了布雷德（Brede）的地方，我用一枚一镑金币付了一先令的账；在贝特尔（Battle，想必是那儿），我又忘了拿找头。至于第三镑，它兴许会冒出来，可今天早晨我找了好几回了，我开始担心它是没了。……哦，我想起来了！」
+
+*水手*：「什么？又发财了？这话可说死了！为你那一英镑，就是五英镑，我们也不往回走。」
+
+*诗人*：「不，不是那个。我说『想起来了』，是想起了别的。是你们走过来、打乱我念头之前，我脑子里装着的那行诗。」
+
+===Original===
+*The Sailor*. “I do not want to hear it.”
+
+*The Poet*. “It was,
+
+> ‘I wonder if these little pointed hills’﻿ ﻿…”
+
+*Grizzlebeard*. “Yes, and what afterwards?”
+
+*The Poet* (*a little pained*). “Nothing, I am afraid.” He waved his hands limply towards the north. “But you will perceive that the little hills are pointed hereabouts.”
+
+*The Sailor*. “I never yet thanked my parents for anything in my life, but now I thank them for that which hitherto has most distressed me, that they set me to the hard calling of the sea. For if I had not been apprenticed, Bristol fashion, when I was a child to a surly beast from Holderness, I might have been a Poet, by the wrath of God.”
+
+===Chinese===
+*水手*：「我不想听。」
+
+*诗人*：「那句子是，
+
+> 『不知这些尖尖的小山丘』……」
+
+*灰胡子*：「好，往下呢？」
+
+*诗人*（有点难过）：「恐怕没有了。」他把手无力地朝北边挥了挥。「不过诸位看得出来，这一带的小山，倒真是尖的。」
+
+*水手*：「我这辈子还从没谢过我爹娘什么，如今倒要谢谢他们给我的那件至今最叫我苦不堪言的事——把我送上吃海上饭这行苦营生。因为倘若小时候没有规规矩矩地被送去给一个霍德内斯（Holderness）来的凶汉子当学徒，托上帝的怒，我说不定就成了个诗人。」
+
+===Original===
+*Grizzlebeard*. “Do not listen to him, Poet, but see! We have come into Heathfield. I think it is time either to eat or drink or do both, and to consider our companionship joined, and the first stage of our journey toward the West accomplished.”
+
+Now in those days Heathfield was a good place for men, and will be again, for this land of Sussex orders all things towards itself, and will never long permit any degradation.
+
+So we sat down outside the village at the edge of a little copse, which was part of a rich man’s park, and we looked northward to the hill of Mayfield, where St. Dunstan pulled the Devil by the nose; and they keep the tongs wherewith he did it in Mayfield to this day.
+
+Now as the story of the way St. Dunstan pulled the Devil by the nose has, in the long process of a thousand years, grown corrupt, distorted, and very unworthily changed from its true original, and as it is a matter which every child should know and every grown man remember for the glory of religion and to the honour of this ancient land, I will set it down here before I forget it, and you shall read it or no, precisely as you choose.
+
+===Chinese===
+*灰胡子*：「别听他的，诗人。看，我们进希思菲尔德了。我看时候到了：该吃点什么，或者喝点什么，或者又吃又喝，好宣告我们结伴已成，西行第一程也已功德圆满。」
+
+要知道，那时候的希思菲尔德是个适合人生存的好地方，日后还会再好起来，因为萨塞克斯这片土地自会调度万物归于它自己，绝不容许任何堕落长久。
+
+于是我们在村外一座小杂树林边上坐下——树林原是某位阔人的园产——朝北望着梅菲尔德（Mayfield）的山丘，圣邓斯坦（St. Dunstan）就是在那儿揪了魔鬼的鼻子；他干这事用的那把火钳，至今还保存在梅菲尔德。
+
+要知道，圣邓斯坦如何揪魔鬼鼻子的故事，在千年的流转里已经变得讹误、歪曲，背离真本，改得极不相称；而这故事，为了宗教的荣耀、为了这片古老土地的光荣，每个孩子都该知道，每个成人都该铭记。所以趁我还没忘，就在这儿把它记下来；读或不读，全随你的便。
+
+===Original===
+St. Dunstan, then, who was a Sussex man (for he was born a little this side of Ardingly, whatever false chroniclers may say against it, and was the son of Mr. Dunstan of the Leas, a very honest man), St. Dunstan, I say, having taken orders, which was his own look out, and no business of ours, very rapidly rose from subdeacon to deacon, and from deacon to priest, and from priest to bishop, and would very certainly have risen to be pope in due time, had he not wisely preferred to live in this dear county of his instead of wasting himself on foreigners.
+
+Of the many things he did I have no space to tell you (and as it is, my story is getting longer than I like﻿—but no matter), but one chief thing he did, memorable beyond all others. Yes, more memorable even than the miracle whereby he caused a number of laymen to fall, to his vast amusement but to their discomfiture, through the rotten flooring of a barn. And this memorable thing was his pulling of the Devil by the nose.
+
+For you must know that the Devil, desiring to do some hurt to the people of Sussex, went about asking first one man, then another, who had the right of choice in it, and every one told him St. Dunstan. For he was their protector, as they knew, and that was why they sent the Devil to him, knowing very well that he would get the better of the Fiend, whom the men of Sussex properly defy and harass from that day to this, as you shall often find in the pages of this book.
+
+===Chinese===
+那么，圣邓斯坦本是萨塞克斯人（因为不管那些编瞎话的编年史家怎么说三道四，他生在离阿丁利（Ardingly）不远、偏向这一侧的地方，是利亚斯（the Leas）的邓斯坦先生的儿子——那是位非常诚实的人）——我说，圣邓斯坦受了圣职（这是他自己的主意，与我们无关），从副助祭升到助祭，从助祭升到司铎，从司铎升到主教，若不是他明智，宁可住在他亲爱的家乡郡，也不肯把自己浪费在外国人身上，到时候他必定一路升做教皇。
+
+他做过的事多得很，我没有工夫一一讲给你们听（而且我这故事已经讲得比我预想的长了——不过不要紧），但他做过一件头等大事，比其余一切都要难忘。是的，甚至比那桩神迹还难忘——那桩神迹是：他让一群平信徒穿过谷仓的烂地板，齐齐跌落下去，逗得他自己乐不可支，跌得他们狼狈不堪。这件难忘的大事，就是他揪魔鬼的鼻子。
+
+因为你们得知道：魔鬼存心要伤害萨塞克斯的百姓，便四处打听，先问这个人、再问那个人：这件事该由谁说了算。人人都告诉他：圣邓斯坦。因为他们知道他是他们的保护人；正因如此，他们才把魔鬼打发到他那儿去——他们心里有数，他准能制服那恶棍。萨塞克斯人对这恶棍的公然挑衅与纠缠，从那天一直延续到今天，这本书里你们还会常常读到。
+
+===Original===
+So the Devil went up into the Weald of a May morning when everything was pleasant to the eye and to the ear, and he found St. Dunstan sitting in Cuckfield at a table in the open air, and writing verse in Latin, which he very well knew how to do. Then said the Devil to St. Dunstan: “I have come to give you your choice how Sussex shall be destroyed, for you must know that I have the power and the patent to do this thing, and there is no gainsaying me, only it is granted to your people to know the way by which they should perish.”
+
+And indeed this is the Devil’s way, always to pretend that he is the master, though he very well knows in his black heart that he is nothing of the kind.
+
+Now St. Dunstan was not the fool he looked, in spite of his round face, and round tonsure, and round eyes, and he would have his sport with the Devil before he had done with him, so he answered civilly enough:﻿
+
+“Why, Devil, I think if we must all pass, it would be pleasanter to die by way of seawater than any other, for out of the sea came our land, and so into the sea should it go again. Only I doubt your power to do it, for we are defended against the sea by these great hills called The Downs, which will take a woundy lot of cutting through.”
+
+“Pooh! bah!” said the Devil, rudely, in answer. “You do not know your man! I will cut through those little things in a night and not feel it, seeing I am the father of contractors and the original master of overseers and undertakers of great works: it is child’s-play to me. It is a flea-bite, a summer night’s business between sunset and dawn.”
+
+“Why, then,” said St. Dunstan, “here is the sun nearly set over Black Down, westward of us, so go to your work; but if you have not done it by the time the cock crows over the Weald, you shall depart in God’s name.”
+
+===Chinese===
+于是，在五月的某个早晨，万物看着悦目、听着悦耳的时候，魔鬼上了威尔德，看见圣邓斯坦正坐在卡克菲尔德（Cuckfield）的一张露天桌子旁，用拉丁文写诗——这他极其拿手。魔鬼便对圣邓斯坦说：「我来让你选一选，萨塞克斯该怎样被毁灭。因为你得知道，干这件事，我既有权柄，又有特许，谁也驳回不了我；只许可贵郡的百姓知道，他们该走哪条路去灭亡。」
+
+说真的，这正是魔鬼的路数：永远装出一副主子的架势，尽管他那颗黑心肚里雪亮，自己根本不是那么回事。
+
+不过圣邓斯坦可不是他外表看上去的那号傻瓜，尽管他长着圆脸、圆剃度、圆眼睛；在打发掉魔鬼之前，他还要拿魔鬼开开心，于是他客客气气地答道：
+
+「嗬，魔鬼啊，我想倘若我们真的大限已到，死在海水里总比死在别的什么里舒坦些——我们的土地既然从海里来，就该回海里去。只是我怀疑你有没有本事办到：挡着海的是那叫作唐斯丘陵的大山，要凿穿它们，可不是一星半点的工夫。」
+
+「呸！嘿！」魔鬼粗鲁地回敬，「你小看你对面这位爷了！我一夜之间就能凿穿那些小玩意儿，还不觉得怎么样——要知道，我可是承包商之父、大工程监工与承办人的祖师爷：这对我不过是儿戏。蚊蚋之伤而已，夏夜里从日落到天亮的一桩活计。」
+
+「那么，」圣邓斯坦说，「我们西边布莱克唐（Black Down）上的太阳快落了，去干你的活吧；只是等威尔德上空鸡叫的时候你还没干完，就请奉上帝的名上路。」
+
+===Original===
+Then the Devil, full of joy at having cheated St. Dunstan, as he thought, and at being thus able to ruin our land, which, if ever he could accomplish it, would involve the total destruction and effacement of the whole world, flew off through the air southwards, flapping his great wings. So that all the people of the Weald thought it was an aeroplane, of which instrument they are delighted observers; and many came out to watch him as he flew, and some were ready to tell others what kind of aeroplane he was, and suchlike falsehoods.
+
+But no sooner was it dark than the Devil, getting a great spade sent him from his farm, set to work very manfully and strongly, digging up the Downs from the seaward side. And the sods flew and the great lumps of chalk he shovelled out left and right, so that it was a sight to see; and these falling all over the place, from the strong throwing of his spade, tumbled some of them upon Mount Caburn, and some of them upon Rackham Hill, and some here and some there, but most of them upon Cissbury, and that is how those great mounds grew up, of which the learned talk so glibly, although they know nothing of the matter whatsoever. The Devil dug and the Devil heaved until it struck midnight in Shoreham Church, and one o’clock and two o’clock and three o’clock again. And as he dug his great dyke drove deeper and deeper into the Downs, so that it was very near coming out on the Wealden side, and there were not more than two dozen spits to dig before the sea would come through and drown us all.
+
+But St. Dunstan (who knew all this), offering up the prayer, *Populus Tuus Domine* (which is the prayer of Nov. 8, Pp. alba 42, Double or quits), by the power of this prayer caused at that instant all the cocks that are in the Weald between the Western and the Eastern Rother, and from Ashdown right away to Harting Hill, and from Bodiam to Shillinglee, to wake up suddenly in defence of the good Christian people, and to haul those silly red-topped heads of theirs from under their left wings, and very broadly to crow altogether in chorus, so that such a noise was never heard before, nor will be heard thence afterwards forever; and you would have thought it was a Christmas night instead of the turn of a May morning.
+
+===Chinese===
+于是魔鬼满心欢喜——他自以为骗过了圣邓斯坦，自以为这下能毁掉我们的土地了（这件事他若真办成，势必把整个世界牵连进去，毁个精光、抹个干净）——拍着大翅膀腾空向南飞去。结果威尔德的百姓全当那是一架飞行器——这种玩意儿，他们向来是喜闻乐见的看客；许多人跑出来看他飞，还有些人已经张口要告诉旁人那是哪一种型号的飞行器，以及诸如此类的谎话。
+
+可天一擦黑，魔鬼便叫人从他农庄里送来一把大铁锹，雄赳赳气昂昂、虎虎有生力地大干起来，从临海一侧开挖唐斯丘陵。草皮纷飞，大块大块的白垩被他左右开弓地铲出来，好一番壮观景象；那些土块随着铁锹的猛甩四处崩落：有的滚上了卡伯恩山（Mount Caburn），有的滚上了拉克姆山（Rackham Hill），东一块西一块，最多的落在了西斯伯里（Cissbury）——那些大学者们讲得头头是道的土丘，就是这么长出来的，虽然他们对这内情一无所知。魔鬼挖了又挖，铲了又铲，肖勒姆（Shoreham）教堂敲了午夜，又敲了一点、两点、接着三点。他挖的那条大沟越探越深地楔进唐斯丘陵，眼看就要从威尔德那一侧透出来了，再挖二十几锹，海水就要破山而入，把我们全都淹了。
+
+可圣邓斯坦（这一切他全知道）献上了那篇祷文《Populus Tuus Domine》（即 11 月 8 日的祷文，见 Pp. alba 第 42 页，「双倍或清零」），凭着这篇祷文的神力，他让那一瞬间威尔德全地的公鸡——在西罗瑟河与东罗瑟河（Eastern Rother）之间、从阿什当（Ashdown）直到哈廷山（Harting Hill）、从博迪亚姆（Bodiam）到希灵利（Shillinglee）——为保卫善良的基督徒百姓骤然惊醒，把那一个个傻乎乎的红冠脑袋从左翅膀底下拽出来，齐刷刷地放声合唱起来。那样的声势，前无古人，后无来者；你会当那是圣诞夜，而不是五月的夜转晨明。
+
+===Original===
+The Devil, then, hearing this terrible great challenge of crowing from some million throats for seventy miles one way and twenty miles the other, stopped his digging in bewilderment, and striking his spade into the ground he hopped up on to the crest of the hill and looked in wonderment up the sky and down the sky over all the stars, wondering how it could be so near day. But in this foolish action he lost the time he needed. For even as he discovered what a cheat had been played upon him, over away beyond Hawkhurst Ridge day dawned﻿—and with a great howl the Devil was aware that his wager was lost.
+
+But he was firm on his right (for he loves strict dealing in oppression) and he flew away over the air this way and that, to find St. Dunstan, whom he came upon at last, not in Cuckfield but in Mayfield. Though how the Holy Man got there in so short a time I cannot tell. It is a mystery worthy of a great saint.
+
+Anyhow, when the Devil got to Mayfield he asked where St. Dunstan was, and they told him he was saying Mass. So the Devil had to wait, pawing and chawing and whisking his tail, until St. Dunstan would come out, which he did very leisurely and smiling, and asked the Devil how the devil he did, and why it was he had not finished that task of his. But the Devil, cutting him short, said:
+
+“I will have no monkishness, but my due!”
+
+“Why, how is that?” said St. Dunstan in a pleased surprise.
+
+Then the Devil told him how the cocks had all begun crowing half-an-hour before the right time, and had unjustly deprived him of his reward. For the dyke (he said) was all but finished, and now stood there nearly through the Downs. And how it was a burning shame that such a trick should have been played, and how he verily believed there had been sharp practice in the matter, but how, notwithstanding, he would have his rights, for the law was on his side.
+
+===Chinese===
+魔鬼听见了这可怕的大挑战：百万只喉咙，一边绵延七十英里、另一边二十英里的雄鸡大合唱。他懵了，停下挖掘，把铁锹往地上一杵，蹦上山脊，把满天的星星从上到下、从下到上惊奇地打量了一遍，纳闷天怎么这么快就要亮了。可就在这犯蠢的当口，他把他最需要的光阴丢了。因为就在他识破这场骗局的同时，远处霍克赫斯特山脊（Hawkhurst Ridge）外天已破晓——魔鬼一声长嚎，知道自己的赌注输定了。
+
+但他咬定自己的权利寸步不让（干欺压的营生时，他最爱讲严格按章办事），于是在空中飞来飞去找圣邓斯坦，终于给他找到了——不在卡克菲尔德，倒是在梅菲尔德。只是那位圣者怎么在这么短的工夫里赶过去的，我无可奉告。这是件配得上大圣人的奥迹。
+
+且说魔鬼到了梅菲尔德，就问圣邓斯坦在哪儿；人家告诉他，正做弥撒呢。魔鬼只好等，又是刨蹄子，又是磨牙，又是甩尾巴，直等到圣邓斯坦出来。圣者慢悠悠、笑吟吟地出来了，问魔鬼这一向见鬼的可好，为什么没把自己的活计干完。魔鬼却打断他，说道：
+
+「我不要修士那一套虚礼，我要我应得的东西！」
+
+「嗬，此话怎讲？」圣邓斯坦又惊又喜地说。
+
+于是魔鬼告诉他：那些公鸡如何全在时辰未到之前半个钟头就开了嗓，如何不公正地剥夺了他的酬报。因为那条沟（他说）眼看就要完工，如今已差不多贯通了唐斯丘陵。还说，使这么一招坑人，实在是奇耻大辱；他坚信这里面必有奸诈手腕；可是尽管如此，他还是要讨回他的权利，因为法律站在他一边。
+
+===Original===
+Then St. Dunstan, scratching his chin with the forefinger of his left hand (which he was the better able to do, because he had not shaved that morning), said to the Devil in answer:
+
+“I perceive that there is here matter for argument. But do not let us debate it here. Come rather into my little workshop in the palace yonder, where I keep all my arguments, and there I will listen to you as your case deserves.”
+
+So they went together towards the little workshop, St. Dunstan blithely as befits a holy man, but the Devil very grumpily and sourly. And there St. Dunstan gave the Devil a chair, and bade him talk away and present his case, while he himself would pass the time away at little tricks of smithying and ornamentry, which were his delight. And so saying, St. Dunstan blew the bellows and heated the fire of his forge, and put his enamelling tongs therein, and listened while the Devil put before him his case, with arguments so cogent, precedents so numerous, statutes so clear, and order so lucid, as never yet were heard in any court, and would have made a lawyer dance for joy. And all the while St. Dunstan kept nodding gravely and saying:
+
+“Yes! Yes! Proceed!﻿ ﻿… But I have an argument against all of this!” Until at last the Devil, stung by so simple a reply repeated, said:
+
+“Why, then, let us see your argument! For there is no argument or plea known or possible which can defeat my claim, or make me abandon it or compromise it in ever so little.”
+
+===Chinese===
+于是圣邓斯坦用左手食指挠着下巴（多亏那天早晨没刮脸，挠起来格外有质感），答魔鬼道：
+
+「我看这里头确有可争辩之处。只是别在这儿辩。不如到那边宫殿里我的小工坊来，我全部的论据都存放在那儿；到了那儿，你这案子该得的听审，我一定给你。」
+
+于是两人一同往小工坊去：圣邓斯坦轻快雀跃，一副圣者风范；魔鬼则老大不情愿，酸着一张脸。到了那儿，圣邓斯坦给魔鬼让了座，请他尽管说、尽管陈述案情；他自己呢，则要摆弄摆弄打铁和镶嵌的小手艺消磨辰光——那是他的心头好。说着，圣邓斯坦便拉起风箱，把炉火烧旺，把他的珐琅钳子搁进火里，一面听魔鬼陈述案情。魔鬼摆出的论据那样凿凿，先例那样繁多，条文那样明晰，条理那样透彻，任何法庭都不曾听过，足以叫律师喜得跳起舞来。圣邓斯坦自始至终只是庄严地点着头，说：
+
+「是！是！请讲！……不过对这一切，我自有一驳！」到最后，魔鬼被这句翻来覆去的空话刺得冒了火，说：
+
+「好啊，那就把你的论据拿出来看看！普天之下，知道的、可能的论据或抗辩，没有一条驳得倒我的权利主张，没有一条能叫我放弃它，或哪怕退让一星半点。」
+
+===Original===
+But just as he said this St. Dunstan, pulling his tongs all hot from the forge fire, cried very suddenly and loudly:
+
+“Here is my argument!” And with that he clapped the pincers sharply upon the Devil’s nose, so that he danced and howled and began to curse in a very abominable fashion.
+
+“Come, now!” said St. Dunstan. “Come! This yowling is no pleading, but blank ribaldry! Will you not admit this argument of mine, and so withdraw from this Court non-suited?”
+
+And as he said this he pulled the Devil briskly round and round the room, making him hop over tables and leap over chairs like a mountebank, and cursing the while with no set order of *demurrer*, *replevin*, *quo warranto*, *nisi prius*, *habeas corpus*, and the rest, but in good round German, which is his native speech, and all the while St. Dunstan said:
+
+“Argue, brother! Argue, learned counsel! Plead! All this is not to the issue before the Court! Let it be yes or no! We must have particulars!” And as he thus harangued the Devil in legal fashion, he still pulled him merrily round and round the room, taking full sport of him, until, at last, the Devil could stand no more, and so, when St. Dunstan unclappered his clippers, flew instantly away.
+
+===Chinese===
+可就在这话音里，圣邓斯坦把烧得通红的钳子从炉火里抽出来，突然而响亮地大喝一声：
+
+「这就是我的论据！」说着，他把钳子狠狠夹上魔鬼的鼻子，疼得魔鬼又蹦又嚎，开口骂出极其难听的话来。
+
+「来嘛，」圣邓斯坦说，「来嘛！这号哀嚎可不算抗辩，纯属撒泼耍赖！你还认不认我这条论据？认了就从本法庭撤诉去吧！」
+
+他一面这样说，一面拽着魔鬼绕屋子飞快地转圈，逼得他像江湖耍把戏的一样跳桌子、翻椅子，嘴里骂骂咧咧——也不按*demurrer*、*replevin*、*quo warranto*、*nisi prius*、*habeas corpus*等名目的规矩次序，全用地道洪亮的德语——那是他的母语。圣邓斯坦则一路数落：
+
+「辩啊，老兄！辩啊，博学的状师！抗辩啊！这些都文不对题，与本庭争点无关！要就是，要就不是！本院必须查明细节！」他就这样拿法律辞令对魔鬼滔滔训诫，一面快快活活拽着他满屋子打转，尽情消遣，直到魔鬼再也受不住了——等圣邓斯坦一松开钳子，他即刻飞逃而去。
+
+===Original===
+And that is why the Devil does to this day feel so extraordinarily tender upon the subject of his nose; and in proof of the whole story (if proof were needed of a matter which is in the Bollandists, and amply admitted of the Curia, the Propaganda, and whatever else you will), in proof of the whole story I say you have:﻿—*Imprimis*, the Dyke itself, which is still called the Devil’s Dyke, and which still stands there very neatly dug, almost to the crossing of the hills. *Secundo, et valde fortior*, in Mayfield, for anyone to handle and to see, the very tongs wherewith the thing was done.
+
+And if you find the story long be certain that the Devil found it longer, for there is no tale in the world that can bore a man as fiercely as can hot iron. So back to Heathfield.
+
+---
+
+Well, as we sat there in Heathfield, we debated between ourselves by which way we should go westward, for all this part of The County is a Jumbled Land.
+
+First, as in duty bound, we asked the Poet, because he was the last comer; and we found that he could not make up his mind, and when we pressed him we found further that he did not know at all by what way a man might go west from these woods. But when he heard that if anyone should go through Burgess Hill and Hayward’s Heath he would be going through towns of the London sort, the Poet said that rather than do that he would leave our company. For he said that in such towns the more one worked the less one had, and that yet, if one did not work at all, one died. So all he had to say upon the matter was that whether we avoided such places by the north or by the south, it was all one to him; but avoid them one way or another we must if we wished him to keep along with us.
+
+When the Poet had thus given his opinion, Grizzlebeard and I next put the question to the Sailor, who frowned and looked very wise for a little time, and then, taking out his pencil, asked the Poet to say again exactly what his objection was; which, as the Poet gave it him, he carefully wrote down on a piece of paper. And when he had done that, he very thoughtfully filled his pipe with tobacco, rolled the paper into a spill, set fire to it, and with it lit his pipe. When he had done all these things, he said he did not care how we went, so only that we got through the bad part quickly.
+
+===Chinese===
+所以直到今天，魔鬼一提起自己的鼻子，还会觉得格外娇嫩敏感；而整桩故事的凭证（倘若这样一桩事还需要凭证的话——它载于波兰德会圣徒传（Bollandists），教廷、传信部以及随你什么机构都已充分认可）——我说，整桩故事的凭证，诸位有：第一，那道沟本身，它至今还叫魔鬼沟（Devil's Dyke），还端端正正地立在那里，几乎凿穿到山梁的垭口；第二，也是更有力的凭证，在梅菲尔德，那把干成此事的火钳，人人可以上手、可以亲见。
+
+你若嫌这故事长，请放心，魔鬼觉得它更长——普天之下，没有哪个故事能像烧红的铁那样，把人熬得那么狠。那么，回到希思菲尔德。
+
+---
+
+且说我们坐在希思菲尔德，彼此商量往西该走哪条路，因为郡的这一带全是一团乱麻地。
+
+我们先照礼数问了诗人，因为他是最新入伙的；结果发现他拿不定主意；再逼问一句，又发现他压根不知道从这些树林往西可以走哪条路。可等他听说，人若取道伯吉斯山（Burgess Hill）和海沃兹希思（Hayward's Heath），就要穿过伦敦式样的镇子，诗人便说，与其如此，他宁可退出我们一伙。因为他说，在那样的镇子里，人干得越多，到手越少；可若索性什么都不干，又会死掉。所以对这件事他只有一句话：这类地方，无论从北边绕还是从南边绕，于他都一样；但绕总归是要绕的，若我们想让他同行，就必须绕开它们。
+
+诗人发完这番宏论，灰胡子和我便把问题摆给水手。水手皱起眉头，煞有介事地想了一小会儿，然后掏出铅笔，请诗人把他的反对意见原原本本再说一遍；诗人说什么，他就仔仔细细记在一张纸上。记完之后，他又不慌不忙往烟斗里装烟丝，把那张纸卷成纸捻儿，点着，就着火苗点燃了烟斗。这一套做完，他说我们怎么走他都不在乎，只要赶紧穿过那段糟心的地界就行。
+
+===Original===
+He thought we might do it in the darkness. But I told him that the places would be full of policemen, who were paid to throw poor and wandering men into prison, especially by night. So he gave up the whole business.
+
+Then Grizzlebeard and I discussed how the thing should be done, and we decided that there was nothing for it but to go by the little lanes to Irkfield, particularly remembering “The Black Boy” where these little lanes began, and then, not sleeping at Irkfield, to go on through the darkness to Fletching, and so by more little lanes to Ardingly. In this way we who knew the county could be rid of the invaders, and creep round them to the north until we found ourselves in the forest.
+
+Having thus decided, we set out along that road in silence, but first we bought cold meat and bread to eat upon our way, and when we came to Irkfield it was evening.
+
+The wind had fallen. We had gone many miles that day. We were fatigued; and nothing but the fear of what lay before us prevented our sleeping in the place. For we feared that if we slept there we should next day shirk the length of the detour, and see those horrible places after all. But the Sailor asked suddenly what money there was between us. He himself, he said, had more than one pound, and he put down on the table of the inn we halted in a sovereign and some shillings. I said that I had more than five, which was true, but I would not show it. Grizzlebeard said that what money he had was the business of no one but himself. The Poet felt in many pockets, and made up very much less than half-a-crown.
+
+===Chinese===
+他原想着我们可以趁黑穿过去。可我告诉他，那种地方满街都是警察，那帮人拿了钱，专管把穷汉和浪游人扔进牢里，夜里尤其起劲。于是他把整盘计划全放弃了。
+
+接着灰胡子和我商量这事怎么办。我们认定，别无他法，只能走小径去伊克菲尔德（Irkfield）——尤其惦记着小径起点的「黑孩儿」酒馆（The Black Boy）——到了伊克菲尔德不歇夜，摸黑赶到弗莱钦（Fletching），再顺着一条条小径去阿丁利。这样，我们这些识得本郡门道的人，就能甩开那些入侵者，从北面绕过他们，直到一头扎进森林里。
+
+就这样定了。我们沿那条路默然出发，行前先买了冷肉和面包，好在路上吃。到伊克菲尔德时，天已傍晚。
+
+风停了。那天我们走了很多英里。人都乏了；若不是害怕前面那段路，我们早就在这镇上睡下了。我们怕的是：一旦睡在这儿，第二天就会嫌绕路太远，缩了头，到头来还得穿过那些可怕的地方。这时水手突然问，我们几个身上一共有多少钱。他说自己有一英镑还多，说着往我们歇脚的那家酒馆桌上放下一枚沙弗林金币和几枚先令。我说我有五英镑还多——这是实话，但我不肯露财。灰胡子说，他有多少钱是他自己的事，与旁人无干。诗人在好些口袋里摸索了半天，凑出来的还远远不到半克朗。
+
+===Original===
+Not until all this had been done did the Sailor tell us that he had hired in that same house a little two-wheeled cart, with a strong horse and a driver, and that, for a very large sum, we might be driven all those miles through the night to Ardingly, and to the edge of the high woods, and that for his part we might come with him or not, but he would certainly drive fast through the darkness, and not sleep until he was on the forest ridge, and out of all this detestable part of the county, which was not made for men, but rather for tourists or foreigners, or London people that had lost their way.
+
+So we climbed into his cart, and we were driven through the night by cross roads, passing no village except Fletching, until, quite at midnight, we were on the edge of the high woods, and there the driver was paid so much that he could put up and pass the night, but for our part we went on into the trees, led by the Sailor, who said he knew more of these woods than any other man.
+
+===Chinese===
+等这一切都办完，水手才告诉我们：他已在那家店里雇好了一辆两轮小马车，配一匹壮马和一个车夫；只要肯出一大笔钱，我们就能让人连夜载着跑完那许多英里，直抵阿丁利、抵到高林的边上。至于我们跟不跟他走，随我们的便；但他自己是一定要摸着黑赶路的，不等上到森林的山脊、逃出郡里这段可憎的地界，决不睡觉——那地界本不是造给人住的，是造给游客、外国人，或者迷了路的伦敦人的。
+
+于是我们爬上他的马车，连夜抄小路赶路，除弗莱钦外没再穿过任何村庄；到夜半时分，我们已到了高林的边上。车夫领了一大笔钱，够他找地方宿一夜；我们自己则继续往树林里走，由水手领路——他说这一带树林，他比谁都熟。
+
+===Original===
+Therefore we followed him patiently, though how he should know these woods or when he had first come upon them he would not tell.
+
+We went through the dark trees by a long green ride, climbing the gate that a rich man had put up and locked, and passing deeper and deeper into the wild, and in the little that we said to each other, Grizzlebeard, the Sailor and I, we hoped for rest very soon; but the Sailor went on before, knowing his way like a hound, and turning down this path and that until we came suddenly to a blot in the darkness, and a square of black stretching across the trees from side to side. It was a little hut.
+
+The Sailor first tried the door, then, finding it locked, he pulled a key from his pocket and entered, and when he had got inside out of the breeze, he struck a match and lit a candle that was there, standing on a copper stick, and we all came in and looked around.
+
+It was one room, and a small one, of weather boarding on all the four sides. There were two small windows, which were black in the candle light, and on the side to the right of the door a great fireplace of brick, with ashes in it and small wood and logs laid, and near this fireplace was a benched inglenook, and there were two rugs there. But for these things there was nothing in the hut whatsoever, no book or furniture at all, except the candlestick, and the floor was of beaten earth.
+
+“Sailor,” said I, “how did you come to have the key of this place?”
+
+It was wonderful enough that he should have known his way to it. But the Sailor said:
+
+===Chinese===
+于是我们耐着性子跟他走，尽管他怎么认得这些树林、又是什么时候头一回来的，他死活不肯说。
+
+我们沿着一条长长的林间草道穿行在黑黢黢的树木间，翻过一道阔人竖起并上了锁的栅门，越走越深入荒野。灰胡子、水手和我，在彼此少得可怜的交谈里，都盼着快点歇脚；水手却走在前头，认路认得像猎犬一样，这条岔道拐拐、那条岔道拐拐，直到我们猛然撞见黑暗里的一团墨影——一方横贯林木之间的黑块。那是座小屋。
+
+水手先推了推门，见锁着，便从口袋里掏出一把钥匙，进去了；一进屋躲开夜风，他就划了根火柴，点起立在铜烛台上的一支蜡烛。我们全都进屋，四下打量。
+
+屋子只有一间，还很小，四面都是木板墙。有两扇小窗，在烛光里一片漆黑；门右侧是一座砖砌的大壁炉，炉膛里有灰，细柴和木柴都已架好；壁炉旁是一个带长凳的炉边凹座，那里铺着两块毯子。除这些之外，屋里空无一物，连一本书、一件家具也没有，只有那个烛台；地面是夯实的泥土。
+
+「水手，」我说，「你怎么会有这地方的钥匙？」
+
+他竟能一路认到这儿，已经够神奇了。可水手只说：
+
+===Original===
+“Why not?” and after that would tell us no more. Only he said before we slept, late as it was, we would do well to light the fire, and put upon it two or three more of the great logs that stood by, since, in the autumn cold, we none of us should sleep however much we wrapped our cloaks about our feet, unless we had our feet to a blaze. And in this he was quite right, for no matter what the weather, and even out in the open, men can always sleep if they have a fire. So we made an agreement between us that Grizzlebeard, being an old man, was to have the bench and the rugs, but that we three were to stretch ourselves before the fire, when it should be lit; and, talking so and still wideawake, we struck matches and tried to coax the flame.
+
+But at first, on account of the wind without, it lit badly, and the small wood was damp and smoked, and the smoke blew into our faces and into the room; and the Sailor, shielding it with his coat and trying to get a draught in that great chimney-place, said that a smoking chimney was a cursed thing.
+
+“It is the worst thing in the world,” said the Poet peevishly; to which the Sailor answered:
+
+“Nonsense! Death is the worst thing in the world.”
+
+But Grizzlebeard, from where he lay on the broad bench with rugs about him, and his head resting on his hand, denied this too, speaking in a deep voice with wisdom. “You are neither of you right,” he said. “The worst thing in the world is the passing of human affection. No man who has lost a friend need fear death,” he said.
+
+===Chinese===
+「有什么不能的？」此后便再不肯多说一句。他只说，天是晚了，可睡觉之前，我们最好把火生起来，把旁边立着的大木柴再添上两三根，因为秋夜寒重，任凭把斗篷往脚上裹多严，脚边不守着一团旺火，谁也睡不成。这一点他说得千真万确：无论什么天气，哪怕露宿荒野，只要守着火，人就总能睡着。于是我们讲定了：灰胡子上了年纪，睡长凳，盖那两块毯子；我们三个等火生起来，就摊开手脚睡在火前。就这样说着话，全无睡意，我们划火柴，好言好语哄那一簇火苗。
+
+起初，因为外面有风，火点不着；细柴受了潮，直冒烟，烟扑在我们脸上、灌进屋里。水手一面用外衣挡风，一面想法子给那大壁炉吊起穿堂风，嘴里骂道，倒烟的烟囱是天底下最遭诅咒的东西。
+
+「那是世上最坏的东西。」诗人焦躁地说。水手回他：
+
+「胡说！死才是世上最坏的东西。」
+
+灰胡子却躺在宽凳上，裹着毯子，头枕着手，把这话也一并否了，用深沉的嗓音、带着智者的口吻说：「你们俩说得都不对。世上最坏的东西，是人间的情爱的消逝。失过朋友的人，不必怕死。」他说。
+
+===Original===
+*The Sailor*. “All that is Greek to me. If any man has made friends and lost them, it is I. I lost a friend in Lima once, but he turned up again at Valparaiso, and I can assure you that the time in between was no tragedy.”
+
+*Grizzlebeard* (*solemnly*). “You talk lightly as though you were a younger man than you are. The thing of which I am speaking is the gradual weakening, and at last the severance, of human bonds. It has been said that no man can see God and live. Here is another saying for you, very near the same: No man can be alone and live. None, not even in old age.”
+
+He stopped and looked for some little time into the rising fire. Outside the wind went round the house, and one could hear the boughs in the darkness.
+
+Then Grizzlebeard went on:
+
+“When friendship disappears then there is a space left open to that awful loneliness of the outside which is like the cold of space between the planets. It is an air in which men perish utterly. Absolute dereliction is the death of the soul; and the end of living is a great love abandoned.”
+
+===Chinese===
+*水手*：「这一套对我来说无异于天书。交过朋友又丢了朋友的，天底下数我交得多。有一回我在利马（Lima）丢了个朋友，可他后来又在瓦尔帕莱索（Valparaiso）冒了出来。我向你担保，中间那段时间算不得什么悲剧。」
+
+*灰胡子*（郑重其事）：「你说得太轻飘了，倒好像你比自己的岁数年轻似的。我说的是人与人之间的纽带渐渐松弱，最终断绝。古人说，无人能见上帝而存活。我再送你一句话，和那句几乎一样：无人能孤独而存活。谁也不行，哪怕到了暮年也不行。」
+
+他停住，望着渐渐旺起来的火，望了有一小会儿。屋外，风绕着屋子打转，听得见黑暗里枝桠的声响。
+
+随后灰胡子接着说：
+
+「友谊一旦消失，那块空出来的地方，便向外面那可怕的孤独敞开了——那种孤独，就像行星与行星之间太空的严寒。那是一种人会在其中彻底死灭的空气。绝对的弃绝是灵魂的死亡；而活着的尽头，是一场被弃置的大爱。」
+
+===Original===
+*Myself*. “But the place heals, Grizzlebeard.”
+
+*Grizzlebeard* (*still more solemnly*). “All wounds heal in those who are condemned to live, but in the very process of healing they harden and forbid renewal. The thing is over and done.”
+
+He went on monotonous and grave. He said that “everything else that there is in the action of the mind save loving is of its nature a growth: it goes through its phases of seed, of miraculous sprouting, of maturity, of somnolescence, and of decline. But with loving it is not so; for the comprehension by one soul of another is something borrowed from whatever lies outside time: it is not under the conditions of time. Then if it passes, it is past﻿—it never grows again; and we lose it as men lose a diamond, or as men lose their honour.”
+
+*Myself*. “Since you talk of honour, Grizzlebeard, I should have thought that the loss of honour was worse than the loss of friends.”
+
+*Grizzlebeard*. “Oh, no. For the one is a positive loss, the other imaginary. Moreover, men that lose their honour have their way out by any one of the avenues of death. Not so men who lose the affection of a creature’s eyes. Therein for them, I mean in death, is no solution: to escape from life is no escape from that loss. Nor of the many who have sought in death relief from their affairs is there one (at least of those I can remember) who sought that relief on account of the loss of a human heart.”
+
+===Chinese===
+*我*：「可伤口总会愈合的，灰胡子。」
+
+*灰胡子*（愈发郑重）：「在那些注定要活下去的人身上，一切伤口都会愈合；可恰恰在愈合的过程里，伤口变硬了，再也容不得新生。事情完了，就是完了。」
+
+他语调平板而凝重地讲下去。他说：「心灵的一切活动，除了爱，本质上都是一种生长：都要经历种子、奇迹般的萌发、成熟、昏沉与衰朽诸阶段。唯独爱不是这样；因为一个灵魂对另一个灵魂的领悟，是从时间之外借来的东西：它不受时间条件的管辖。所以它一旦过去，便是永远过去了——再也不会重新长出来；我们失去它，就像人失去一颗钻石，或者失去自己的名誉。」
+
+*我*：「既然说到名誉，灰胡子，我原以为失去名誉比失去朋友更惨。」
+
+*灰胡子*：「哦，不。因为前者是实实在在的损失，后者是想出来的。况且，失去名誉的人，随便从哪一条死亡的途径都能脱身。失去一双生灵的眼睛的爱恋的人，却没有这条出路。对他们来说，死亡——我是说死——解决不了问题：逃离生命，逃不开那损失。多少人到死里去寻求解脱，可他们当中（至少在我记得起来的当中），没有一个是由于失去了一颗人心才去寻求那种解脱的。」
+
+===Original===
+*The Poet*. “When I said ‘it’ was the worst thing in the world just now so angrily, I was foolish. I should have remembered the toothache.”
+
+*The Sailor* (*eagerly and contemptuously*). “Then there you are utterly wrong, for the earache is much worse.”
+
+*The Poet*. “I never had the earache.”
+
+*The Sailor* (*still contemptuously*). “I thought not! If you had you would write better verse. It is your innocence of the great emotions that makes your verse so dreadful﻿—in the minor sense of that word.”
+
+*Grizzlebeard*. “You are both of you talking like children. The passing of human affection is the worst thing in the world. When our friends die they go from us, but it is not of their own will; or if it is of their own will, it is not of their own will in any contradiction to ours; or even if it be of their own will in contradiction to ours and the end of a quarrel, yet it is a violent thing and still savours of affection. But that decay of what is living in the heart, and that numbness supervening, and that last indifference﻿—oh! these are not to be compared for unhappiness with any other ill on this unhappy earth. And all day long and in every place, if you could survey the world from a height and look down into the hearts of men, you would see that frost stealing on.”
+
+===Chinese===
+*诗人*：「我方才气冲冲地说『它』是世上最坏的东西，实在愚蠢。我本该想起牙疼。」
+
+*水手*（急切而不屑）：「那你可全错了，耳疼比它糟得多。」
+
+*诗人*：「我从没耳疼过。」
+
+*水手*（依旧不屑）：「我就知道没有！你要是疼过，写出的诗会好些。正因为你对伟大的情感一无所知，你的诗才那么可怕——可怕一词取其轻微的义项。」
+
+*灰胡子*：「你们俩说话都像孩子。人间的情爱的消逝，才是世上最坏的东西。朋友死去，是离我们而去，但那不是出于他们自己的意愿；即便出于他们自己的意愿，也不是违背我们意愿的一厢；即便当真是违背我们意愿、一场争吵的收场，那也仍是激烈之事，仍带着情爱的余味。可心里活生生的东西那样朽坏，那份随之而来的麻木，那最后的漠然——哦！在这不幸的人世上，论不幸，没有什么别的灾祸比得上它们。而且，长日之内、处处之地，你若能从高处俯瞰这世界、看进人的心里，你会看见那场霜，正悄悄地漫上来。」
+
+===Original===
+*Myself*. “Is this a thing that happens, Grizzlebeard, more notably to the old?”
+
+*Grizzlebeard*. “No. The old are used to it. They know it, but it is not notable to them. It is notable on the approach of middle age. When the enthusiasms of youth have grown either stale or divergent, and when, in the infinite opportunities which time affords, there has been opportunity for difference between friend and friend, then does the evil appear. The early years of a man’s life do not commonly breed this accident. So convinced are we then, and of such energy in the pursuit of our goal, that if we must separate we part briskly, each certain that the other is guilty of a great wrong. The one man will have it that some criminal is innocent, the other that an innocent man was falsely called a criminal. The one man loves a war, the other thinks it unjust and hates it (for all save the money-dealers think of war in terms of justice). Or the one man hits the other in the face. These are violent things. But it is when youth has ripened, and when the slow processes of life begin that the danger or the certitude of this dreadful thing appears: I mean of the passing of affection. For the mind has settled as the waters of a lake settle in the hills; it is full of its own convictions, it is secure in its philosophy; it will not mould or adapt itself to the changes of another. And, therefore, unless communion be closely maintained, affection decays. Now when it has decayed, and when at last it has altogether passed, then comes that awful vision of which I have spoken, which is the worst thing in the world.”
+
+===Chinese===
+*我*：「灰胡子，这种事是更明显地降临在老人身上么？」
+
+*灰胡子*：「不。老人习惯了。他们认得它，但对他们来说它已不再触目。它触目的，是在人临近中年的时候。当青春的热忱或已陈旧、或已分道扬镳，当时间敞开它无穷的机会，让朋友与朋友之间有了生出嫌隙的机会，这桩恶事便现身了。人的早年通常养不出这桩变故。那时我们信心那样满，追起目标来那样有力气，倘若非分手不可，也是说散就散，各自笃定错全在对方。这一个咬定某罪犯无辜，那一个咬定无辜者被枉指为罪人；这一个热爱某场战争，那一个认定它不义而恨它（因为除了玩钱的人，人人拿正义掂量战争）；再不然，这一个一拳打在那一个脸上。这些都是激烈之事。可等到青春熟透、生命的慢工序启动，这桩可怕之事的危险或必然才现身：我说的是情爱的消逝。因为那时心灵已像山中的湖水那样沉淀定了；它盛满了自己的定见，在自己的哲学里安如磐石；它再不肯捏扁搓圆，去迁就另一个人的变迁。于是，除非同心之谊被小心维系，情爱便会朽坏。而当它朽坏了，当它终于整个过去了，我方才说起的那幅可怖景象便来了——那就是世上最坏的东西。」
+
+===Original===
+*The Poet*. “The great poets, Grizzlebeard, never would admit this thing. They have never sung or deplored the passage of human affection; they have sung of love turned to hatred, and of passion and of rage, and of the calm that succeeds passion, and of the doubt of the soul and of doom, and continually they have sung of death, but never of the evil of which you speak.”
+
+*The Sailor*. “That was because the evil was too dull; as I confess I find it! Anything duller than the loss of a friend! Why, it is like writing a poem on boredom or like singing a song about Welbeck Street, to try and poetise such things! Turn rather to this fire, which is beginning to blaze, thank God! turn to it, and expect the morning.”
+
+*Myself*. “You Poet and you Sailor, you are both of you wrong there. The thing has been touched upon, though very charily, for it is not matter for art. It just skims the surface of the return of Odysseus, and the poet Shakespeare has a song about it which you have doubtless heard. It is sung by gentlemen painted with grease paint and dressed in green cloth, one of whom is a Duke, and therefore wears a feather in his cap. They sit under canvas trees, also painted, and drink out of cardboard goblets, quite empty of all wine; these goblets are evidently empty, for they hold them anyhow; if there were real wine in them it would drop out. And thus accoutred and under circumstances so ridiculous, they sing a song called ‘Blow, blow, thou winter wind.’ Moreover, a poet has written of the evil thing in this very County of Sussex, in these two lines:
+
+===Chinese===
+*诗人*：「灰胡子，伟大的诗人们从不肯承认这件事。他们从不歌咏或悲叹人间情爱的消逝；他们歌咏爱转成恨，歌咏激情与暴怒，歌咏激情之后的平静，歌咏灵魂的疑惑与劫数，他们一直在歌咏死亡，却从不歌咏你说的这桩恶。」
+
+*水手*：「那是因为这桩恶太无趣了；我自己也这么觉得！还有比失去朋友更无趣的事么！给这种事做诗，就好比给无聊做一首诗，好比给韦尔贝克街（Welbeck Street）唱一支歌！还是转过来看这堆火吧——它烧起来了，谢天谢地！看着它，等天亮。」
+
+*我*：「诗人啊，水手啊，这回你们俩都错了。这件事其实有人写到过，虽然着笔极省——因为它当不得艺术的题材。奥德修斯归家那一节，刚刚擦着它的边；诗人莎士比亚也有一支歌咏它的歌，你们想必都听过。唱那歌的是几位涂着油彩、穿绿呢衣裳的先生，其中一位是公爵，所以帽子上插了根羽毛。他们坐在画出来的布景树底下，举着硬纸板的高脚杯喝酒——杯里一滴酒也没有；那杯子分明是空的，因为他们端得歪歪斜斜；若真有酒，早洒了。就是这样一身行头、这样可笑的场面里，他们唱一支歌，叫《吹吧，吹吧，你这冬日的风》。再者，还有一位诗人在萨塞克斯本地写过这桩恶事，就在这两行里：
+
+===Original===
+> ‘The things I loved have all grown wearisome,
+
+ The things that loved me are estranged or dead.’﻿”
+
+*Grizzlebeard*. “﻿‘Estranged’ is the word: I was looking for that word. Estrangement is the saddest thing in the world.”
+
+*The Sailor*. “I cannot make head or tail of all this!”
+
+*The Poet*. “Have you never lost a friend?”
+
+*The Sailor*. “Dozens﻿—as I’ve already told you. And the one I most regret was a doctor man whom the owners shipped with us for a run to the Plate and back again. But I have never let it weigh upon my mind.”
+
+*Grizzlebeard*. “The reason that the great poets have touched so little upon this thing is precisely because it is the worst thing in the world. It is a spur to no good deed, nor to any strong thinking, nor does it in any way emend the mind. Now the true poets, whether they will or no, are bound to emend the mind; they are constrained to concern themselves with noble things. But in this there is nothing noble. It has not even horror nor doom to enhance it; it is an end, and it is an end without fruition. It is an end which leaves no questions and no quest. It is an end without adventure, an end complete, a nothingness; and there is no matter for art in the mortal hunger of the soul.”
+
+===Chinese===
+> 『我所爱的一切，都已叫人生倦，
+
+ 爱我的一切，已疏远，或已死。』」
+
+*灰胡子*：「『疏远』——就是这个词：我一直在找的就是它。疏远是天底下最悲哀的事。」
+
+*水手*：「这一套我是一点头绪也摸不着！」
+
+*诗人*：「你就从来没丢过朋友？」
+
+*水手*：「几十个——早说过了。我最惋惜的那一个，是船东押在我们船上的一位大夫，跟船跑了一趟拉普拉塔河（the Plate）再回来。可我从不让这事压在心上。」
+
+*灰胡子*：「伟大的诗人们之所以极少碰这件事，恰恰因为它正是世上最坏的东西。它刺不出任何善行，也刺不出任何有力的思想，更丝毫不能砥砺心智。真正的诗人，愿意也罢不愿意也罢，都担着砥砺心智的义务；他们不得不与高贵之事打交道。可这件事里毫无高贵可言。它连恐怖和劫数都没有，无从增色；它是一个终结，一个不结果的终结；一个不留疑问、不留追寻的终结；一个没有历险的终结，一个圆满完成的终结，一场虚无。灵魂那致命的饥饿里，没有艺术的位置。」
+
+===Original===
+And after this sad speech of his we were again silent, lying now at length before the fire, and the Sailor having lit a pipe and smoking it.
+
+Then I remembered a thing I had read once, and I said:
+
+*Myself*. “I read once in a book of a man who was crossing a heath in a wild country not far from the noise of the sea. The wind and the rain beat upon him, and it was very cold, so he was glad to see a light upon the heath a long way off. He made towards it and, coming into that place, found it to be a chapel where some twenty or thirty were singing, and there was a priest at the altar saying Mass at midnight, and there was a monk serving his Mass. Now this traveller noticed how warm and brilliant was the place; the windows shone with their colours, and all the stone was carved; the altar was all alight, and the place was full of singing, for the twenty or thirty still sang, and he sang with them.﻿ ﻿… But their faces he could not see, for the priest who said the Mass and the man who served the Mass both had their faces from him, and all in that congregation were hooded, and their faces were turned away from him also, but their singing was loud, and he joined in it. He thought he was in fairyland. And so he was. For as that Mass ended he fell asleep, suffused with warmth, and his ears still full of music; but when he woke he found that the place was a ruin, the windows empty, and the wind roaring through; no glass, or rather a few broken panes, and these quite plain and colourless; dead leaves of trees blown in upon the altar steps, and over the whole of it the thin and miserable light of a winter dawn.
+
+“This story which I read went on to say that the man went on his journey under that new and unhappy light of a stormy winter dawn, on over the heath in the wild country. But though he had made just such a journey the day before, yet his mind was changed. In the interlude he had lost something great; therefore the world was worth much less to him than it had been the day before, though if he had heard no singing in between, nor had seen no lights at evening, the journey would have seemed the same. This advantage first, and then that loss succeeding, had utterly impoverished him, and his journey meant nothing to him any more. This is the story which I read, and I take it you mean something of the kind.”
+
+===Chinese===
+他这篇沉痛的话说完，我们又都没了声息，这会儿都已舒展开躺倒在火前；水手点起烟斗，一袋一袋地抽着。
+
+接着我想起从前读到过的一件事，便说：
+
+*我*：「我从前在一本书里读到过一个人，他正穿行一片荒野，那是片荒僻地界，离海的喧响不远。风和雨抽打在他身上，天冷得很，所以远远望见荒野上一点灯火，他心里欢喜。他朝那点亮走去，到了地方，发现是一座小堂：二三十个人在里面唱着经，祭台前有位司铎在午夜做弥撒，还有一位修士在辅祭。这位旅人注意到，这地方何等温暖、何等明亮：窗子透着斑斓的彩色，满堂石头都雕着花；祭台一片烛光，满堂都是歌声，因为那二三十人还在唱，他也跟着唱。……可那些人的脸他一张也看不见：做弥撒的司铎和辅祭的修士都背朝着他，会众个个蒙着头兜，脸也一律背着他；只有歌声响亮，他也混在歌声里。他以为自己到了仙境。他确实到了。因为弥撒结束的时候，他浑身暖透，耳朵里还灌满音乐，就睡着了；待他醒来，发现这地方是一片废墟：窗洞空空，风在里面咆哮；玻璃一块不剩——或者说剩了几块碎的，也全然素白无色；枯叶吹进来，堆在祭台的台阶上；整个地方，罩着一层冬晨稀薄而凄惶的光。
+
+「我读的那本书接着说：那人就在风暴冬晨这层新鲜而不幸的光里，继续赶路，继续穿过那片荒野。头一天他也走过一模一样的一段路，可他的心已经变了。在那段插曲里，他失去了某样重大的东西；于是这世界在他眼里，比前一天贱了许多——虽然若不是中间听过那场歌唱、傍晚见过那些灯火，这段路本会觉得与前一天无异。先得着那点好处，随后又遭那场损失，把他剥夺得干干净净，这段路对他再没有任何意义了。这就是我读到的那件事，我猜你指的，就是诸如此类的东西。」
+
+===Original===
+“Yes, I meant something of the kind,” said Grizzlebeard in answer, sighing. “I was thinking of the light that shines through the horn, and how when the light is extinguished the horn thickens cold and dull. I was thinking of irrevocable things.”
+
+At this the Poet, whom we had thought dozing, started to his feet.
+
+===Chinese===
+「是的，我指的就是诸如此类的东西。」灰胡子叹了口气，答道。「我想的是透进角质灯片里的那点亮光——灯一灭，角质片便冷冷地变得浑浊晦暗。我想的是那些覆水难收的事。」
+
+这话音刚落，那位我们以为已经打盹的诗人，一骨碌跳了起来。
+
+===Original===
+“Oh, let us leave so disheartening a matter,” said he, “and consider rather what is the best thing in the world than what is the worst. For in the midst of this wood, where everything is happy except man, and where the night should teach us quiet, we ought to learn or discover what is the best thing in the world.”
+
+“I know of no way of doing that,” said the Sailor, “but by watching the actions of men and seeing to what it is they will chiefly attach themselves. For man knows his own nature, and that which he pursues must surely be his satisfaction? Judging by which measure I determine that the best thing in the world is flying at full speed from pursuit, and keeping up hammer and thud and gasp and bleeding till the knees fail and the head grows dizzy, and at last we all fall down and that thing (whatever it is) which pursues us catches us up and eats our carcases. This way of managing our lives, I think, must be the best thing in the world﻿—for nearly all men choose to live thus.”
+
+*Myself*. “What you say there, Sailor, seems sound enough, but I am a little puzzled in this point: why, if most men follow their satisfaction, most men come to so wretched an end?”
+
+*The Sailor*. “Why that I cannot tell. That is their business. But certainly as I have watched men it seems to me that they regard being hunted as the best thing in the world. For one man having as much as would enable him (if he were so inclined) to see the world of God, and to eat all kinds of fruit and flesh, and to drink the best of beer, will none the less start a race with a Money-Devil: a fleet, strong Money-Devil with a goad. And when this Money-Devil has given him some five years start, say until he is nearly thirty years of age, then will that man start racing and careering and bounding and flying with the Money-Devil after him, over hill and valley, field and fen, and wood and waste, and the high heaths and the wolds, until at last (somewhere about sixty as a rule or a little later) he gives a great cry and throws up his hands and falls down. Then does the Money-Devil come and eat him up. Many millions love such a course.
+
+===Chinese===
+「哦，咱们把这个丧气的话题撂下吧，」他说，「与其琢磨世上最坏的东西，不如琢磨世上最好的东西。因为在这片树林中央——这里万物都快活，唯独人不快活；这里的夜本该教会我们安静——我们理应领教领教、或者发现发现，世上最好的东西是什么。」
+
+「依我看，要弄清这个，只有一个法子，」水手说，「就是盯着人的行止，看他们主要把心思拴在什么上头。人认得自己的天性，那他拼命追的东西，总归就是他的快活所在吧？照这把尺子量下来，我断定世上最好的东西是：全速逃离追捕，心跳如锤、脚步如雷、气喘如牛、血珠子直冒，直到膝盖瘫软、头晕眼花，最后我们全都扑倒在地，那追我们的东西（管它是什么）赶上来，把我们的尸首吃掉。这样一种打点今生的法子，我想，必是世上最好的东西——因为几乎所有的人都拣了这样活。」
+
+*我*：「水手，你这话听上去挺在理，只是有一点我有点糊涂：既然大多数人都在追他们的快活，为什么大多数人落的下场那样惨？」
+
+*水手*：「那个，我说不上来。那是他们自己的事。可就我冷眼瞧人的经验，他们分明把被追捕当作世上最好的东西。你想，一个人手里已有的钱，本够他（只要他乐意）去看上帝的世界，吃遍各色果子和肉，喝最好的啤酒，他却偏要去同一头金钱魔鬼赛跑：一头腿快力壮、手执刺棒的金钱魔鬼。这头金钱魔鬼先让他几年——比方说，让他到差不多三十岁；过了这村，那人便撒腿跑将起来，又是狂奔，又是腾跃，又是飞逃，金钱魔鬼在后头紧追，翻山越谷，穿田过泽，越过树林和荒原，越过高原石楠地和丘野，直到最后（一般总在六十上下，或再晚一点）他大叫一声，双手一扬，扑倒在地。于是金钱魔鬼赶上来，把他吃掉。千千万万的人爱极了这一路数。
+
+===Original===
+“And there is also that other sort of hunt, in which some appetite or lust sets out a-chasing the jolly human, and puts him at fence and hedge, and gate and dyke, and round the spinney and over the stubble and racing over the bridge, and then double again through copse and close, and thicket and thorn, until he has spent his breath upon the high Downs, and then, after a little respite, a second clear run all the way to the grave. Which, when the hunted human sees it very near at hand, he commonly stops of set purpose, and this thing that has chased him catches him up and eats him, even as did the other. Millions are seen to pursue this lust-hunted course, and some even try to combine it with that other sort of money-devil-huntedness. But the advice is given to all in youth that they must make up their minds which of the two sorts of exercises they would choose, and the first is commonly praised and thought worthy; the second blamed. Why, I do not know. Our elders say to us, ‘Boy, choose the Money-Devil, give that Lord his run.’ Both kinds of sport have seemed to me most miserable, but then I speak only for myself, and I am eccentric in the holidays I choose and the felicity I discover for myself in the conduct of my years.
+
+“For, so far as I am concerned, my pleasure is found rather in having a game with that Great Three-toed Sloth, which is the most amiable of hell’s emissaries, and all my life have I played the jolly game of tickling him forward and lolloping in front of him, now lying down until he has caught me up, and then slouching off until he came near again, and even at times making a spurt that I might have the longer sleep at the end, and give honest Sloth a good long waddle for his money.
+
+“Yet after all, my method is the same as everyone else’s, and will have the same end.
+
+“For when I see the grave a long way off, then do I mean to put on slippers and to mix myself a great bowl of mulled wine with nutmegs, and to fill a pipe, and to sit me down in a great armchair before a fire of oak or beech, burning in a great hearth, within sound of the Southern Sea.
+
+“And as I sit there, drinking my hot wine and smoking my long pipe, and watching the fire, and remembering old storms and landfalls far away, I shall hear the plodding and the paddling and the shuffling and the muffling of that great Sloth, my life’s pursuer, and he will butt at my door with his snout, but I shall have been too lazy to lock it, and so shall he come in. Then the Great Three-toed Sloth will eat me up, and thus shall *I* find the end of my being and have reached the best thing in the world.”
+
+===Chinese===
+「另外还有一路追猎：某种口腹之欲或情欲撵着那快活的人跑，逼他跳栅栏、窜树篱、越院门、蹚沟渠，绕过小树林，越过收割后的茬地，飞奔过桥，再折回来，穿过矮林和围场、荆丛和棘丛，直到他在高高的唐斯丘陵上耗尽了气；稍歇一口气，再一程畅跑，直跑到坟前。被撵的人眼见那坟近在眼前，通常便索性站住不跑了，于是追他的那东西赶上来把他吃掉，同前一路一样。眼见得千百万人在走这条欲魔追赶的路，有些人甚至还试着把它同金钱魔鬼追赶的那一路合起来走。可人人在年轻时节得到的忠告，都是要打定主意，在这两种运动里挑一种：头一种通常受褒扬、被视为体面；第二种挨骂。为什么，我不知道。长辈们对我们说：『孩子，挑金钱魔鬼吧，让那位主子跑个痛快。』这两路玩法在我看来都惨透了——不过我只为我自己说话，在挑什么假期、在怎么打点自己的年岁上给自己寻什么乐子这方面，我是个怪人。
+
+「因为就我而言，我的乐趣毋宁是同那位大三趾树懒（Great Three-toed Sloth）做游戏——它是地狱使者中心肠最好的一个。我这一辈子，玩的就是这场快活的游戏：在前头逗弄它、催它向前，自己在它前面摇摇摆摆地晃；时而躺下，等它慢吞吞赶上来；再懒洋洋溜开，等它又挨近了；有时还猛冲刺一段，好叫结局时那一觉睡得更长，也叫老实的树懒那几个钱花得值、多走一大段慢悠悠的冤枉路。
+
+「可到头来，我的法子同旁人的并无二致，结局也是同一个。
+
+「因为等我望见那坟还在老远的地方，我就打算穿上拖鞋，给自己调一大钵加了肉豆蔻的热香料酒，装满一斗烟，在一把大扶手椅里坐下，面对一炉在大壁炉里烧着的橡木或山毛榉的旺火——坐的地方，听得见南方的海。
+
+「等我坐在那儿，喝着热酒，抽着长烟斗，望着火，回想着远方旧日的风暴和一次次靠岸，我将听见我这位终身追捕者、那大树懒一路的拖沓声、趿拉声、蹭地声、闷响声；它会用鼻子拱我的门，而我懒得上锁，它便进得屋来。于是大三趾树懒把我吃掉，而我——就这样找到了我存在的终点，抵达了世上最好的东西。」
+
+===Original===
+*Myself*. “While you were speaking, Sailor, it seemed to me you had forgotten one great felicity, manly purpose, and final completion of the immortal spirit, which is surely the digging of holes and the filling of them up again?”
+
+*The Sailor*. “You are right! I had forgotten that! It is indeed an admirable pastime, and for some, perhaps for many, it is the best thing in the world!”
+
+*Myself*. “Yes, indeed, for consider how we drink to thirst again, and eat to hunger again, and love for disappointment, and journey in order to return. And consider with what elaborate care we cut, clip, shave, remove and prune our hair and beard, which none the less will steadfastly regrow, and how we earn money to spend it, and black boots before walking in the mire, and do penance before sinning, and sleep to wake, and wake to sleep; and very elaborately do pin, button, tie, hook, hang, lace, draw, pull up, be-tighten, and in diverse ways fasten about ourselves our very complicated clothes of a morning, only to unbutton, unpin, untie, unhook, let down, be-loosen, and in a thousand operations put them off again when midnight comes. Then there is the soiling of things for their cleansing, and the building of houses to pull them down again, and the making of wars for defeat or for barren victories, and the painting of pictures for the rich blind, and the singing of songs for the wealthy deaf, and the living of all life to the profit of others, and the begetting of children who may perpetuate all that same round. The more I think of it the more I see that the digging of holes and the filling of them up again is the true end of man and his felicity.”
+
+*The Poet*. “I think you must be wrong.”
+
+*Myself*. “Well then, since you know, what is the best thing in the world?”
+
+*The Poet*. “It is a mixture wherein should be compounded and intimately mixed great wads of unexpected money, new landscapes, and the return of old loves.”
+
+===Chinese===
+*我*：「水手，你讲话的当口，我倒觉得你忘了一桩大福气、一种男子汉的大志、一件不朽灵魂的最后功德——那自然就是：挖坑，再把坑填上。」
+
+*水手*：「你说得对！我把这个给忘了！这确实是件绝妙的消遣，对有些人——也许对许多人——它就是世上最好的东西！」
+
+*我*：「正是，正是。你想啊：我们喝酒，是为了再渴；吃饭，是为了再饿；恋爱，是为了失望；远行，是为了回来。再想啊：我们何等精心地剪、修、剃、拔、梳理我们的头发和胡须——它们却照样固执地长回来；我们怎样挣钱去把它花掉；怎样先把靴子擦得乌黑，再踩进泥里；怎样先做补赎，再去犯罪；睡了是为了醒，醒了是为了睡；每天早晨，又是别针、又是扣子、又是系带、又是挂钩、又是悬挂、又是穿绳、又是抽紧、又是上提、又是勒牢，用尽百样手段，把自己那身繁复的衣裳捆上身——只等午夜一到，再解扣、拔针、解带、摘钩、放下、松开，以千百道工序把它们一件件脱下来。还有：把东西弄脏，是为了把它们洗净；盖起房子，是为了再把它们拆掉；发动战争，是为了吃败仗，或打一场颗粒无收的胜仗；为瞎眼的富人作画；为耳聋的阔人唱歌；把一生过成全为旁人捞好处；再生下一批儿女，好把这一整圈轮回传下去。我越想越明白：挖坑，再把坑填上，才是人真正的归宿和福气。」
+
+*诗人*：「我看你们一定错了。」
+
+*我*：「那么，既然你懂，世上最好的东西是什么？」
+
+*诗人*：「是一副合剂：里面要调配、要水乳交融地搀和进——成沓想不到的横财，崭新的风景，还有旧爱的回眸。」
+
+===Original===
+*The Sailor*. “Oh, hear him with his return of old loves! All coming in procession, two by two, like the old maids of Midhurst trooping out of church of a Sunday morning! One would think he had slain a hundred with his eye!”
+
+*Grizzlebeard*. “All you young men talk folly. The best thing in the world is sleep.”
+
+And having said so much, Grizzlebeard stretched himself upon the bench along one side of the fire, and, pulling his blanket over his head, he would talk to us no more. And we also after a little while, lying huddled in our coats before the blaze, slept hard. And so we passed the hours till morning; now waking in the cold to start a log, then sleeping again. And all night long the wind sounded in the trees.
+
+===Chinese===
+*水手*：「哦，听听他的旧爱回眸论！全都排着队来了，两个一对、两个一对，活像米德赫斯特（Midhurst）的老小姐们星期天早晨从教堂里鱼贯而出！人家还以为他一眼瞟死过一百个呢！」
+
+*灰胡子*：「你们这些年轻人净说傻话。世上最好的东西，是睡觉。」
+
+灰胡子说完这一句，就在火旁一侧的长凳上伸展开来，把毯子往头上一拉，再不肯同我们说话了。过了一小会儿，我们几个裹着外衣、挤在火前，也都沉沉睡去。就这样，我们把一个个钟头挨到了天亮：时而冷醒过来，添上一根柴；时而又睡过去。整整一夜，风在树林里呜呜地响。
+
+## The Thirty-First of October 1902 / 一九〇二年十月三十一日
+
+===Original===
+I woke next morning to the noise, the pleasant noise, of water boiling in a kettle. May God bless that noise and grant it to be the most sacred noise in the world. For it is the noise that babes hear at birth and that old men hear as they die in their beds, and it is the noise of our households all our long lives long; and throughout the world, wherever men have hearths, that purring and that singing, and that humming and that talking to itself of warm companionable water to our great ally, the fire, is home.
+
+So thought I, half awake, and half asleep upon the hard dry earth of that floor. Yet, as I woke, my mind, not yet in Sussex, thought I was sleeping in an open field, and that there were round me comrades of the regiment, and that the embers that warmed my feet were a bivouac fire. Then I sat up, broad awake, and stiff after such a lodging, to find the Sailor crouching over the renewed flames of two stout logs on which he had established a kettle and water from a spring. He had also with him a packet of tea and some sugar, a loaf, and a little milk.
+
+Grizzlebeard, stiff and stark upon his back along the bench, his head fallen flat, unsupported, his mouth open, breathing but slightly, seemed like a man dead. As for the Poet, he lay bunched up as would a man who had got the last bit of warmth he could; and he was still in a dead sleep, right up against the further corner of the fire.
+
+I shook my coat from me and stood up.
+
+===Chinese===
+次日清晨，我是被水壶里水沸的声音唤醒的，那悦耳的声音。愿上帝赐福这声音，许它是世上最神圣的声音。因为它是婴儿降生时听见的声音，是老人在床榻上咽气时听见的声音，是我们漫长一生中家宅里长伴的声音；普天之下，凡有炉灶的地方，那温暖而亲昵的水对我们伟大的盟友火，咕嘟着、歌唱着、嗡鸣着、自言自语着——那便是家。
+
+我半睡半醒地躺在那夯土地面的干硬泥土上，这样想着。可醒来那一刻，我的心还不在萨塞克斯，只当自己睡在露天野地里，四周是团里的弟兄，暖着脚的余烬是一堆野营的篝火。随后我坐起身，完全醒透了，一夜这样投宿，浑身僵直，只见水手正蹲在两截粗柴重新燃起的火苗前，柴上架着一壶泉水。他手边还有一包茶叶、一些糖、一条面包，还有一点牛奶。
+
+灰胡子直挺挺仰躺在长凳上，头平平地垂着，无依无靠，嘴巴张开，呼吸轻微，看着像个死人。至于诗人，他蜷作一团，像是个把最后一点暖意也搂到了身上的人；他还沉在酣睡里，紧贴着离火最远的那一角。
+
+我一抖脱身上的外衣，站了起来。
+
+===Original===
+“Sailor,” I said, “how long have you been awake?”
+
+To which the Sailor answered:
+
+“Ever since I was born: worse luck! I never sleep.”
+
+“Where did you get those things,” said I, “that tea, that milk, that sugar, and that loaf?”
+
+===Chinese===
+「水手，」我说，「你醒了多久了？」
+
+水手答道：
+
+「打娘胎里生下来就一直醒着：倒霉就倒霉在这儿！我从不睡觉。」
+
+「那些东西你哪儿弄来的，」我问，「那茶叶、那牛奶、那糖，还有那条面包？」
+
+===Original===
+I yawned as I said it, and then I stretched my hands, which sleep had numbed, towards the rising life of the fire. The Sailor was still crouching at the kettle as he answered me slowly and with care:
+
+“Why, you must know that near this house there lives a Troll, who many many years ago when he was young was ensnared by the love of a Fairy, upon that heath called Over-the-world. And he brought her home to be his bride, and lives close by here in a hut that is not of this world. He is my landlord, as it were, and he it was that gave me this tea, this milk, this sugar, and this loaf, but it is no good your asking where, for no one can find that warlock house of theirs but me.”
+
+“That was a long lie to tell,” said I, “for I certainly should not have bothered myself to find out where the things came from, so only that I can get them free.”
+
+“You are right,” said the Sailor, “and I also got them free.”
+
+And having said that he upset the packet of tea, and the sugar, and the milk, right into the kettle, so that I cried out to him in alarm:
+
+===Chinese===
+我一边说一边打着哈欠，然后把睡麻了的双手，伸向火堆渐渐升腾的生机。水手仍蹲在水壶旁，慢条斯理、字斟句酌地答我：
+
+「嗬，你可得知道，这屋子附近住着一个巨魔（Troll）。许多许多年前，他年轻的时候，在一片叫作『尘世之外』（Over-the-world）的荒原上，被一位仙女（Fairy）的爱情迷住了。他把她带回家做新娘，就在这附近一座不属于这个世界的棚屋里住着。他算是我的房东。这茶叶、这牛奶、这糖、这条面包，就是他给的。不过你问在哪儿也是白问，因为他们那座魔屋，除了我，谁也找不着。」
+
+「这谎撒得可够长的，」我说，「反正只要东西是白来的，我是绝不会费那个闲心去打听它们打哪儿来的。」
+
+「你说得对，」水手说，「我拿的也确实是白来的。」
+
+话音刚落，他就把那包茶叶、糖和牛奶一股脑儿倒进了水壶，吓得我失声叫道：
+
+===Original===
+“What are you at?”
+
+But he told me, as he took the kettle off:
+
+“That is the way the Troll-tea was brewed by the Master-maid upon the heath called Over-the-world. I have been there, so I know.”
+
+And with that he gave a great kick at the Poet, who sat up suddenly from his lump of clothes, looked wild for a moment, then knew where he was, and said “Oh!”
+
+===Chinese===
+「你这是干什么？」
+
+可他一面把壶从火上端下来，一面对我说：
+
+「在『尘世之外』那片荒原上，巧姑娘（Master-maid）熬巨魔茶，就是这么个熬法。我去过那儿，所以我懂。」
+
+说着，他对诗人狠狠踹了一脚，诗人从他那堆衣裳里猛地坐起来，一时神情茫然，随即认出了身在何处，说了声「哦」。
+
+===Original===
+“It doesn’t rhyme,” said the Sailor, “but you shall have some tea.”
+
+He poured out from the kettle, into the common mug we carried, a measure of the tea, and with his jackknife he cut off a slice of bread.
+
+Our talk had awakened Grizzlebeard. That older man rose painfully from sleep, as though to see the day again were not to one of his years any very pleasing thing. He sat upon the bench, and for him, as to the one of honour, the tea was next poured out into that silver mug of his, and then was handed to him the next slice of bread. Then I drank and ate, and then the Sailor, and when all this was done we made things orderly in the hut, the Sailor and I. We folded the blankets and stood up the unburnt logs. We poured the kettle out and drank the milk, and stood the loaf upon the inglenook, and bidding farewell to that unknown place we left it, to converse with it no more. But the reason we had to put all things in order so, was (the Sailor told me) that if we angered the Troll he might never let us sleep there again.
+
+===Chinese===
+「不押韵，」水手说，「不过茶还是有你一份。」
+
+他从壶里往我们随身带的那只公用大杯中倒出一注茶，又用折叠刀切下一片面包。
+
+我们的谈话吵醒了灰胡子。这位年长者艰难地从睡眠里爬起来，仿佛对他这把年纪的人来说，再见天日并不是什么太愉快的事。他在长凳上坐定；出于对长者的敬意，下一杯茶便给他斟进了他那只银杯，接着递给他的还有下一片面包。然后我吃喝，然后是水手。这一切做完，我和水手把屋里收拾得井井有条：叠好毯子，把没烧的柴立起来，把壶里的水倒掉，把牛奶喝了，把面包立在炉边凹座上，向这不知名的地方道了别，就离开了它，再不打它的交道。至于我们为什么非得把一切收拾得这样妥帖——水手告诉我——是因为一旦惹恼了巨魔，他兴许再也不让我们在那儿过夜。
+
+===Original===
+“You are wonderful company, Sailor!” said I.
+
+“For others, perhaps,” said he, as he locked the door and put the key in his pocket, “but not for myself; and yet that is the only thing that matters!”
+
+By this time we were all upon the forest path again, turning this way and that as the Sailor might lead us. Sometimes we crossed a great ride without turning down it, and once the broad high road. But we went straight across that, and we passed many signs where it said that any common man found in these woods would be imprisoned, and some where it said that anyone not rich and yet wandering here might find themselves killed by engines. But the Sailor dodged his way nimbly about, making westward through it all, but so cunningly that even I, who know my County well, grew puzzled. I could not guess in what part of the wood we were until we came to a bottom through which a stream ran, and then I knew that this stream was the rising of the Mole, and that we were in Tilgate. Then I said to my companions: “Now the woods smell of home!”
+
+===Chinese===
+「你可真是个妙人，水手！」我说。
+
+「对旁人来说或许是，」他一面锁门、把钥匙揣回口袋，一面说，「对我自己可不是——可偏偏只有这件事顶要紧！」
+
+这时我们已重新走上林间小径，随着水手的引领东拐西绕。有时我们横穿过一条大草道而不拐进去，还有一次穿过了宽阔的大马路——我们径直走了过去。沿途经过许多牌子，上面写着：凡在林中被拿获的平民，一律监禁；还有几块写着：不富之人胆敢在此游荡，可能被机车撞死。可水手闪转腾挪，穿行其间一路向西，绕得那样刁钻，连我这个熟悉本郡的人也给绕糊涂了。我一直猜不出我们在林中哪一隅，直到来到一条穿谷而过的小溪边，我才认出这条溪是莫尔河（Mole）的源头，我们是在蒂尔盖特（Tilgate）。我便对同伴们说：「这下林子闻得出家的味道了！」
+
+===Original===
+But Grizzlebeard said that, considering what the world was like outside the County, all the County was home. And the Poet said that here were homing bits in the forest, and there were homing bits, and others that were stranger to him, and had not the spirit of our land.
+
+But the Sailor said nothing, only leading us forward by clever paths so that the servants of the rich could not do us any hurt, and then he got us into an open glade, and there we sat and rested for a moment, with our breath drawing in the morning.
+
+For the morning was not as the night had been, full of wind and hurrying clouds, but it was the morning after a gale, in which, on these high hills and among these lifting trees, the air was ambassadorial, bringing a message of life from the sea. But it was a halted air. It no longer followed in the procession of the gale, but was steady and arrived. So that the sky above us was not clouded, and had in it no sign of movement, but was pale with a wintry blue. And there was a frost and a bite all about, although it was so early in the year and winter hardly come. But the leaves had fallen early that year, and the forest was already desolate.
+
+===Chinese===
+灰胡子却说，想想郡外面的世界是什么模样，整个郡便处处是家。诗人则说，森林里这一处、那一处，有些透着乡音，有些于他陌生，缺少我们这片土地的魂。
+
+水手却一言不发，只管领我们沿机灵的小路往前走，免得阔人们的仆役伤着我们；随后他把我们带进一片开阔的林间空地，我们在那儿坐下歇了片刻，呼吸着早晨的空气。
+
+因为这清晨已不像昨夜那样风急云骤，而是大风过后的清晨：在这些高丘上、在这些挺拔的树木间，空气带着使节的气象，从海上捎来生命的讯息。但这是一股停驻了的空气。它不再跟随大风的车驾行进，而是安稳、笃定、已然抵达。于是我们头顶的天空没有云，也没有一丝动势，只泛着冬日般的淡蓝。四野有霜，有凛冽的咬啮，虽然时节尚早、冬天还几乎未到。可那年的叶子落得早，森林已经一片萧索。
+
+===Original===
+When we had rested ourselves a moment in this glade we followed the Sailor again by a path which presently he left, conducting us with care through untouched underwood, until we came to a hedge, and there across the hedge was the great main road and Pease Pottage close at hand.
+
+“I have led you through this wood,” the Sailor said, “and now you may take what road you will.”
+
+*Myself*. “Now, indeed, I know every yard of the way; and I will take you down towards our own country. But I will take you in my own fashion, for I know the better places, and the quiet lands, and a roof under which we shall be free to sleep at evening. You shall follow me.”
+
+===Chinese===
+我们在空地里歇了一小会儿，又跟着水手走上一条小径；不多时他离开小径，小心地引我们穿过未有人迹的灌木丛，来到一道树篱前；篱笆那头就是大干道，皮斯波塔奇（Pease Pottage）近在眼前。
+
+「我领你们穿过了这片林子，」水手说，「现在随你们拣哪条路走。」
+
+*我*：「这下我可是步步都认得路了；我来带你们往我们的老家去。不过我要照我自己的走法带你们，因为我认得更好的地方、更清静的地界，还有一处晚上尽可安睡的屋顶。你们跟着我就是。」
+
+===Original===
+“You know all this?” said Grizzlebeard to me curiously, “then can you tell me why all these woods are called St. Leonard’s Forest?”
+
+*Myself*. “Why, certainly; they are called St. Leonard’s Forest after St. Leonard.”
+
+*The Poet*. “Are you so sure?”
+
+*Myself*. “Without a doubt! For it is certain that St. Leonard lived here, and had a little hermitage in the days when poor men might go where they willed. And this hermitage was in that place to which I shall presently take you, from which it is possible to worship at once both our County, and God who made it.”
+
+===Chinese===
+「这些你都知道？」灰胡子好奇地问我，「那你能不能告诉我，这些林子为什么统统叫圣伦纳德森林（St. Leonard's Forest）？」
+
+*我*：「嗬，这还用说；圣伦纳德森林得名于圣伦纳德（St. Leonard）。」
+
+*诗人*：「你这么有把握？」
+
+*我*：「毫无疑义！因为圣伦纳德确凿无疑在此住过，在穷人还可以随心所往的年代，他有一座小小的隐修庐。这隐修庐就在我马上要带你们去的那个地方——在那儿，人可以同时礼拜我们的郡，和创造了这郡的上帝。」
+
+===Original===
+Saying which I took them along the side road which starts from Pease Pottage (and in those days the old inn was there), but before doing so I asked them severally whether they had any curse on them which forbade them to drink ale of a morning.
+
+This all three of them denied, so we went into the Swan (which in those days I say again was the old inn), and we drank ale, as St. Leonard himself was used to do, round about nine or ten o’clock of an autumn morning. For he was born in these parts, and never went out of the County except once to Germany, when he would convert the heathen there; of whom, returning, he said that if it should please God he would rather be off to hell to convert devils, but that anyhow he was tired of wandering, and thereupon set up his hermitage in the place to which I was now leading my companions.
+
+===Chinese===
+说着，我便领他们走上从皮斯波塔奇岔出的那条旁路（那年月，老客栈还立在路口），只是行前我先一一问了他们：身上可曾带过什么咒，禁着他们早晨喝麦酒。
+
+三人齐声否认，于是我们进了「天鹅」（Swan）——我再说一遍，那年月它就是那家老客栈——照圣伦纳德本人的老习惯，在秋日早晨九、十点钟光景喝了麦酒。因为他就是这一带生人，一生只出过一次郡，去了趟德意志，想教化那儿的异教徒；回来后说起他们，他说若蒙上帝恩准，他倒情愿下地狱去教化魔鬼；不过反正他是游荡够了，于是在那个地方——也就是我此刻领着同伴们去的地方——搭起了他的隐修庐。
+
+===Original===
+For when we had gone about a mile by the road I knew, we came to that place where the wood upon the left ends sharply upon that height and suddenly beneath one’s feet the whole County lies revealed.
+
+There, a day’s march away to the south, stood the rank of the Downs.
+
+No exiles who have seen them thus, coming back after many years, and following the road from London to the sea, hungry for home, were struck more suddenly or more suddenly uplifted by that vision of their hills than we four men so coming upon it that morning, and I was for the moment their leader; for this was a place I had cherished ever since I was a boy.
+
+===Chinese===
+我们沿我认得的那条路走了约莫一英里，就到了那个地方：左侧的森林在高地上戛然而止，整座郡陡然在脚底下一览无余。
+
+那边，南面一日行程之外，矗立着唐斯丘陵的阵列。
+
+多少浪迹多年的游子，沿着从伦敦到海边的路还乡，怀着一腔对家的饥渴，骤然望见他们的山丘而心头猛地一震——他们所受的震动，也不比我们四个人那天早晨撞见这景象时更突然、更陡然昂扬；那一刻，我做了他们的领路人：因为这地方，我从少年时代起就一直珍藏在心里。
+
+===Original===
+“Look,” said I to Grizzlebeard, “how true it is that in this very spot a man might set his seat whence-from to worship all that he saw, and God that must have made it.”
+
+“You are right,” said Grizzlebeard; “I see before me the Weald in a tumbled garden, Wolstonbury above New Timber and Highden and Rackham beyond” (for these are the names of the high hills), “and far away westward I see under Duncton the Garden of Eden, I think, to which we are bound. And sitting crowned in the middle place I see Chanctonbury, which, I think, a dying man remembers so fixed against the south, if he is a man from Ashurst, or from Thakeham, or from the pinewoods by the rock, whenever by some evil-fortune a Sussex man dies far away from home.”
+
+“Tell me,” said the Sailor, “can you fix for us here the place where St. Leonard built his hermitage?”
+
+“Certainly,” said I, and they gathered round.
+
+===Chinese===
+「你看，」我对灰胡子说，「这话多么在理：恰恰在这一个点上，人可以安下他的座位，从那里礼拜他眼见的万有，和必然造出这万有的上帝。」
+
+「你说得对，」灰胡子说，「我看见面前的威尔德像一座花木纷披的园子，沃尔斯顿伯里（Wolstonbury）在新廷伯（New Timber）之上，再往外是海登（Highden）和拉克姆（Rackham）」（这些都是高丘的名字）「；远远向西，我看见邓克顿（Duncton）山脚下的伊甸园，我想，那正是我们要去的地方。而端坐在正中、加着王冠的，是钱克顿伯里（Chanctonbury）——我想，一个垂死的萨塞克斯人，不管他是阿舍斯特（Ashurst）人、塞克姆（Thakeham）人，还是岩边松林里的人，每逢命途不济、客死他乡之时，记挂得最牢的，就是它这样定定地朝南立着。」
+
+「告诉我，」水手说，「你能不能在这儿给我们定一定，圣伦纳德把隐修庐建在了哪儿？」
+
+「当然能。」我说。他们围拢过来。
+
+===Original===
+“Here,” said I, “was the *cella*” (drawing a circle with my stick upon the ground), “and here” (moving off a yard or two) “was his *narthex* or *carfax*, as some call it, and here to the right” (and here I moved backwards and drew my stick across some sand) “was the *bibulatium*; but all the ruins of this monument have disappeared through quarrying and the effects of time, saving always such traces as can be distinguished by experts, and I am one.”
+
+Then, wishing to leave them no time for wrangling, I took them down away through Shelley Plain, and when I had gone a mile or so I said:
+
+“Is not the river to which we are bound the river of Arun?”
+
+===Chinese===
+「这儿，」我说，用杖在地上画了个圈，「是*cella*（内室）」；「这儿」（挪开一两码）「是他的*narthex*（前廊），也有人叫它*carfax*；右首这儿」——说到这里我向后退，用杖在沙上划了一道——「是*bibulatium*（饮所）；只是这处古迹的残垣，都因采石与岁月的剥蚀湮灭了，只有行家辨认得出的痕迹永远除外——我就是一个行家。」
+
+随后，为了不给他们留下抬杠的工夫，我领他们下坡穿过雪莱平原（Shelley Plain），走了一英里上下，我说：
+
+「我们要去的那条河，不是阿伦河么？」
+
+===Original===
+*The Poet*. “Why, yes. If it were not so I would never have joined you.”
+
+*The Sailor*. “Certainly we are bound for Arun, which, when a man bathes in it, makes him forget everything that has come upon him since his eighteenth year﻿—or possibly his twenty-seventh.”
+
+“Yes,” said Grizzlebeard, more gravely, “we are bound for the river of Arun, which is as old as it is young, and therein we hope to find our youth, and to discover once again the things we knew.”
+
+“Why, then,” said I, “let me mock you and cover you with disillusion, and profane your shrines, and disappoint your pilgrimage! For that trickle of water below you to the left in the dale, and that long lake you see with a lonely wood about either shore is the place where Arun rises.”
+
+===Chinese===
+*诗人*：「嗬，正是。若不是这样，我当初才不会入伙呢。」
+
+*水手*：「我们去的确实是阿伦河。人往这河里一洗，十八岁以后落到身上的一切，都忘了个干净——兴许是二十七岁以后。」
+
+「是啊，」灰胡子说得郑重了些，「我们去的是阿伦河，它老得像少，少得像老。我们指望在它里面找回我们的青春，再一度寻见那些我们熟识的东西。」
+
+「那么，」我说，「就容我来嘲弄你们，把幻灭浇你们一头一身，亵渎你们的圣地，辜负你们的朝圣吧！你们左脚下山谷里那一绺细流，你们望见的那片两岸围着寂寂树林的长湖，就是阿伦河发源的地方。」
+
+===Original===
+*Grizzlebeard*. “That is nothing to me as we go along our way. It is not little baby Arun that I come to see, but Arun in his majesty, married to salt water, and a king.”
+
+*The Sailor*. “For my part I am glad to have assisted at the nativity of Arun. Prosper, beloved river! It is your business (not mine) if you choose to go through so many doubtful miles of youth, and to grope uncertainly towards fruition and the sea.”
+
+*The Poet*. “There is always some holiness in the rising of rivers, and a great attachment to their springs.”
+
+===Chinese===
+*灰胡子*：「赶路的人不看这个。我来看的不是襁褓里的小阿伦，而是他王仪凛然的样子——娶了咸水为后，一河之王。」
+
+*水手*：「我这一面嘛，能亲逢阿伦的降生，很是欢喜。昌盛吧，可爱的河！你若偏要走过那么多可疑的青春里程，要一路摸索着奔向圆成与海，那是你的事，不是我的。」
+
+*诗人*：「河流的发端总有几分神圣，人对河源总有深深的依恋。」
+
+===Original===
+By this time we had come to the lake foot, where a barrier holds in the water, and the road crosses upon a great dam. And we watched as we passed it the plunge of the cascade; and then passing over that young river we went up over the waste land to the height called Lower Beeding, which means the lower place of prayer, and is set upon the very summit of a hill. Just as Upper Beeding is at the very lowest point in the whole County of Sussex, right down, down, down upon the distant marshes of Adur, flush, as you may say, with the sea.
+
+For when Adam set out (with the help of Eve) to name all the places of the earth (and that is why he had to live so long), he desired to distinguish Sussex, late his happy seat, by some special mark which should pick it out from all the other places of the earth, its inferiors and vassals. So that when Paradise might be regained and the hopeless generation of men permitted to pass the Flaming Sword at Shiremark Mill, and to see once more the four rivers, Arun and Adur, and Cuckmere and Ouse, they might know their native place again and mark it for Paradise. And the best manner (thought Adam) so to establish by names this good peculiar place, this Eden which is Sussex still, was to make her names of a sort that should give fools to think. So he laid it down that whatever was high in Sussex should be called low, and whatever was low should be called high, and that a hill should be called a plain, and a bank should be called a ditch, and the North wood should be south of the Downs, and the Nore Hill south of the wood, and Southwater north of them all, and that no one in the County should pronounce *th*, *ph*, or *sh*, but always *h* separately, under pain of damnation. And that names should have their last letters weighed upon, contrariwise to the custom of all England.
+
+===Chinese===
+这时我们已走到湖尾，一道堰坝拦着湖水，大路就从高高的坝上越过。经过时我们看了看瀑布的跌落；随后跨过那条幼年的河，登上荒地，攀上那处叫下比丁（Lower Beeding）的高地——意思是「较低的祈祷之地」——恰恰坐落在一座山的顶上。正如上比丁（Upper Beeding）恰恰坐落在全萨塞克斯郡最低的点上，一路向下、向下、再向下，直落到阿杜尔河（Adur）远处的沼泽里，可以说，与海齐平。
+
+想当初亚当（在夏娃的帮助下）着手给天下万地命名（所以他才不得不活得那么长），他有心给萨塞克斯——他晚近的幸福居所——留一个特别的记号，好把它从大地上一切别的地界里认出来——那些地界，不过是它的属下与附庸。如此，将来乐园重得、无望的人类获准通过夏尔马克磨坊（Shiremark Mill）的火焰之剑，再见那四条河——阿伦河与阿杜尔河、卡克米尔河（Cuckmere）与乌斯河（Ouse）——时，他们便能重新认出故土，认出它就是乐园。而用名字坐实这独有的善地、这至今仍是伊甸的萨塞克斯，最好的法子（亚当想）就是让它的名字成为一种叫蠢人动脑子的名字。于是他规定：萨塞克斯凡高的都叫低，凡低的都叫高；山要叫平原，堤要叫沟渠；北林（North wood）要在唐斯丘陵之南，诺尔山（Nore Hill）要在北林之南，南水（Southwater）要在它们全体的北面；郡中任何人不得把 *th*、*ph*、*sh* 连读，必须把 *h* 单独吐出，违者罚下地狱。还有，地名的尾字母必须重读，与全英格兰的惯例相反。
+
+===Original===
+So much for our names, which any man may prove for himself by considering Bos‑ham, and Felp‑ham, and Hors‑ham, and Arding‑ly, and the square place called “Roundabout.” Or the Broadbridge, which is so narrow that two carts cannot pass on it. God knows we are a single land!
+
+We had passed then, we four (and hungry, and stepping strongly, for it was downhill), we had passed under the cold pure air of that good day from Lower Beeding down the hill past Leonard’s Lee, and I was telling my companions how we might hope to eat and drink at the Crabtree or at Little Cowfold, when the Sailor suddenly began to sing in a manner so loud and joyful that in some more progressive place than the County he would most certainly have been thrown into prison. But the occasion of his song was a good one, for debouching through the wooded part of the road we had just come upon that opening whence once more, though from a lower height, the open Weald and the magnificence of the Downs is spread out to glorify men’s eyes. He sang that song, which is still native to this land, through all the length of it, and we who had heard it each in our own place first helped him with the chorus, and then swelled it altogether in diverse tones. He beginning:﻿
+
+===Chinese===
+我们的名字就是这副模样，谁都可以亲自验证：想想博沙姆（Bos-ham）、费尔帕姆（Felp-ham）、霍舍姆（Hors-ham）、阿丁利（Arding-ly），还有那处四四方方却叫「转盘」（Roundabout）的地方；再不然想想宽桥（Broadbridge）——窄得两辆马车都错不开。上帝知道，我们是一块独一份的土地！
+
+我们四个人——饿着肚子，脚步铿锵，因为一路下坡——就这样在下比丁那冷冽纯净的空气里下了山，过了伦纳德李（Leonard's Lee）；我正对同伴们讲，我们有望在「螃蟹树」（Crabtree）或小考福德（Little Cowfold）吃上喝上，水手突然放声唱了起来，那唱法之响亮欢畅，若是在比本郡更「进步」些的地方，他笃定要被抓进牢里。但他这歌起的正是时候：我们刚从大路两旁的林段里穿出来，正撞上那道豁口——从这里，虽然地势低了些，开阔的威尔德与唐斯丘陵的壮丽再一次铺展开来，荣耀人的眼睛。他把那支至今仍长在这片土地上的歌，从头到尾唱了一遍；我们几个各自在故乡都听过它，先是帮他搭腔唱和，随后各按各的调门齐声唱涨起来。他起的头：
+
+===Original===
+When we had all done singing and were near the Crabtree, the Sailor said:
+
+“Now, was not that a good song?”
+
+“Yes,” said I, “and well suited to this morning and to this air, and to that broad sight of the lower land which now spreads out before us.”
+
+For even as I spoke we had come to that little shelf on which the Crabtree stands, and from which one may see the Downs all stretched before one, and Bramber Gap, and in the notch of it the high roof of Lancing; and then onwards, much further away, Arundel Gap and the hills and woods of home. It was certainly in the land beneath us, and along the Weald, which we overlooked, that once, many years ago, a young man must have written this song.
+
+===Chinese===
+等大家唱罢，人也将近「螃蟹树」了，水手说：
+
+「怎么样，这歌不好么？」
+
+「好，」我说，「而且正配得上这个早晨、这口空气，配得上此刻铺展在我们面前的那一大片低地的开阔景象。」
+
+就在我说话的当口，我们已到了「螃蟹树」所在的那道小台地；从那里望出去，唐斯丘陵尽展眼前，还有布拉姆伯山口，山口的凹处是兰辛（Lancing）的高屋顶；再往前，更远处，是阿伦德尔山口和家乡的丘林。多年前，必是有个年轻人，就在我们脚下这片土地、我们俯瞰着的威尔德沿上，写下了这支歌。
+
+===Original===
+*Grizzlebeard*. “In what places, Myself, do you find that you can sing?”
+
+*Myself*. “In any place whatsoever.”
+
+*The Sailor*. “As, for instance, at the table of some rich money-lending man who has a few men friends to dinner that night, with whom he would discuss Affairs of State, and who has only asked you because you were once a hanger-on of his great-nephew’s. This would seem to me an excellent occasion on which to sing ‘Golier!’﻿”
+
+*The Poet*. “Yes, or again, when you are coming (yourself small and unknown) to the reception of some wealthy hostess from whom you expect advancement. It was in such a place and at such a time that Charlie Ribston, now in jail, did first so richly produce his song, ‘The Wowly Wows,’ which has that jolly chorus to it.”
+
+===Chinese===
+*灰胡子*：「『我』，你觉得在哪些地方唱得了歌？」
+
+*我*：「任何地方都唱得。」
+
+*水手*：「比如说，某位放贷的阔人当晚宴请几位男友，要同他们商议国家大事，请你只因你当年给他侄孙当过跟班——依我看，这就是唱上一曲《戈利耶！》的天赐良机。」
+
+*诗人*：「不错，再比如，你自己人微名轻，却去赴某位阔太太的招待会，指望从她那里谋个升进。正是在那样一个场合、那样一个时刻，如今蹲在牢里的查理·里布斯顿（Charlie Ribston）头一回那样酣畅地拿出了他那支《呜哩呜哩》（The Wowly Wows），就是带那段快活副歌的。」
+
+===Original===
+*Grizzlebeard*. “The reason I asked you where you could sing was, that I thought it now impossible in any place, I mean in this realm, and in our dreadful time. For is there not a law, and is it not in force, whereby any man singing in the open, if he be overheard by the police, shall be certified by two doctors, imprisoned, branded, his thumb marks taken, his hair shaved off, one of his eyes put out, all his money matters carefully gone into backwards and forwards, and, in proportion to the logarithm of his income a large tax laid on? And after all this the duty laid upon him under heavy pains of reporting himself every month to a local committee, with the parson’s wife up top, and to a politician’s jobber, and to all such other authorities as may see fit, pursuant to the majesty of our Lord the King, his crown and dignity? I seem to have heard something of the kind.”
+
+“Yes, you are right enough,” said I; “but when a man comes to lonely places, which are like islands and separate from this sea of tyranny, as, for instance, this road by Leonard’s Lee, why a man can still sing.”
+
+*The Sailor*. “Yes, and in an inn.”
+
+“In a few inns,” said I, “under some conditions and at certain times.”
+
+*Grizzlebeard*. “Very well, we will choose upon this march of ours such inns and such times. And is this one?” he added, pointing to the Crabtree.
+
+“Not outside,” I answered cautiously, “nor at this hour.”
+
+===Chinese===
+*灰胡子*：「我方才问你们哪里唱得了歌，是因为依我看，如今哪里也唱不得了——我是说在这个国度，在这个可怕的时代。难道没有那样一条法律么？难道它没有生效么？凡在露天唱歌、又被警察听了去的人，一律由两名医生出具证明，投入监狱，烙上烙印，取下拇指印，剃光头发，挖掉一只眼睛，把他全部的钱财往来从头到尾细细查一遍，再按他收入的对数比例，课一笔重税？这一切之后，还要责成他每月向一个地方委员会报到——委员会顶上坐着牧师太太，还有政客的门客，以及一切自认为合适的权威——以彰显我王陛下、他的王冠与尊威？我仿佛听说过这一类的事情。」
+
+「是，你说得没错，」我说，「可人走到荒僻的地方——它们像一座座岛，从这片暴政的海里分离出来，比如伦纳德李旁边的这条路——人还是唱得的。」
+
+*水手*：「是，还有酒馆里也唱得。」
+
+「少数几家酒馆，」我说，「在某种条件下、某些时辰里。」
+
+*灰胡子*：「很好，那我们这一路就专拣那样的酒馆、那样的时辰。这一家算不算？」他指着「螃蟹树」补了一句。
+
+「外头不行，」我谨慎地答，「这个时辰也不行。」
+
+===Original===
+“However,” said the Poet, “we will eat.”
+
+So we sat outside there upon the benches of the Crabtree Inn, eating bread and cheese.
+
+Now when we had eaten our bread and cheese in that cold, still air, and overlooking so great a scene below us, and when we had drunk yet more of the ale, and also of a port called Jubilee (for the year of Jubilee was, at the time this walk was taken, not more than five years past), the Sailor said in a sort of challenging tone:
+
+“You were saying, I think, that a man could only sing today in certain lonely places, such as all down that trim hedgerow, which is the roadside of Leonard’s Lee, and when Grizzlebeard here asked whether a man might sing outside the Crabtree, you said no. But I will make the experiment; and by way of compromise, so that no one may be shocked, my song shall be of a religious sort, dealing with the great truths. And perhaps that will soften the heart of the torturers, if indeed they have orders, as you say, to persecute men for so simple a thing as a song.”
+
+*Grizzlebeard*. “If your song is one upon the divinities, it will not go with ale and with wine, nor with the character of an inn.”
+
+*The Sailor*. “Do not be so sure. Wait until you have heard it. For this song that I am proposing to sing is of a good loud roaring sort, but none the less it deals with the ultimate things, and you must know that it is far more than one thousand years old. Now it cannot be properly sung unless the semi-chorus (which I will indicate by raising my hands) is sung loudly by all of you together, nor unless the chorus is bellowed by the lot of you for dear life’s sake, until the windows rattle and the populace rise. Such is the nature of the song.”
+
+Having said so much then, the Sailor, leaning back, began in a very full and decisive manner to sing this
+
+===Chinese===
+「不管怎样，」诗人说，「我们要吃饭。」
+
+于是我们在「螃蟹树」客栈外面的长凳上坐下，吃着面包和奶酪。
+
+我们就在那清冷而静谧的空气里，俯瞰着脚底下如此壮阔的景象，吃完了面包和奶酪，又多喝了几杯麦酒，还有一款叫「禧年」（Jubilee）的波特酒（这次漫游的时候，禧年过去还不到五年）。这时水手用一种叫阵的口气说：
+
+「你方才好像说，如今人只在某些荒僻地方才唱得歌，比如沿伦纳德李路边那道齐整的树篱一路；灰胡子问在『螃蟹树』外头唱不唱得，你说不。可我要做个实验；作为折中，免得吓着谁，我这支歌将是宗教一类，讲的是伟大的真理。兴许这样还能软化那班刑吏的心肠——倘若他们真像你说的那样，得了命令要为唱歌这样一桩简单的事迫害人。」
+
+*灰胡子*：「你那歌若是唱神明的，就同麦酒和葡萄酒不搭，也同酒馆的品格不搭。」
+
+*水手*：「先别把话说死。等听完了再说。我要唱的这支歌，嗓门洪亮、气势汹汹，却又句句关乎终极的事，而且你须知道，它的岁数远远不止一千岁。这歌要唱得地道，除非半合唱（我抬手为号）由你们全体齐声高唱，副歌由你们一齐豁出命去吼，吼得窗棂乱颤、众民起身，否则就不成体统。这支歌，天性便是如此。」
+
+话说到这儿，水手往椅背上一仰，用十足饱满、斩钉截铁的腔调，开始唱起这支
+
+===Original===
+> “Pelagius lived in Kardanoel,
+
+ And taught a doctrine there,
+
+ How whether you went to Heaven or Hell,
+
+ It was your own affair.
+
+> “How, whether you found eternal joy
+
+ Or sank forever to burn,
+
+ It had nothing to do with the Church, my boy,
+
+ But was your own concern.”
+
+*Grizzlebeard*. “This song is blasphemous.”
+
+*The Sailor*. “Not at all﻿—the exact contrary, it is orthodox. But now I beg of you do not interrupt, for this is the semi-chorus.”
+
+===Chinese===
+> 『佩拉纠住在卡达诺尔（Kardanoel），
+
+ 在那里传他的一条道理：
+
+ 无论你升天堂，还是下地狱，
+
+ 那全是你自己的事。
+
+> 『至于你是享到永恒的喜乐，
+
+ 还是沉沦永火里烧，
+
+ 这同教会毫不相干，我的孩子，
+
+ 全看你自己的操劳。』
+
+*灰胡子*：「这支歌是渎神的。」
+
+*水手*：「绝非如此——恰恰相反，它是正统的。只是现在我求诸位别打岔，因为下面是半合唱。」
+
+===Original===
+> [*Semi-chorus*.]
+
+In this semi-chorus we all joined, catching it up as he went along, and then the Sailor, begging us to put all our manhood into it, launched upon the chorus itself, which was both strong and simple.
+
+> [*Chorus*.]
+
+When we had got as far as this, which was the end of the first verse, and defines the matter in hand, the very extravagant noise of it all brought out from their dens not a few of the neighbourhood, who listened and waited to see what would come. But the Sailor, not at all abashed, continued, approaching the second verse.
+
+===Chinese===
+> [半合唱（Semi-chorus）。]
+
+这半合唱我们人人加入，跟着他的调门一句句接了上去；随后水手请我们把全部的男子气灌进去，一头扎进了副歌——那副歌又刚劲又简单。
+
+> [副歌（Chorus）。]
+
+唱到这儿——这是第一节词的末尾，也把正题定了调——那阵惊天动地的喧响，把左邻右舍不少人都从窝里引了出来；他们听着，等着看下文。水手却毫不窘迫，继续向第二节词进发。
+
+===Original===
+> [*Semi-chorus*.]
+> [*Chorus*.]
+
+At the end of this second verse the crowd had grown greater, and not a few of them had dropped their lower jaws and stood with their mouths wide open, never having heard a song of this kind before. But the Sailor, looking kindly upon them, and nodding at them, as much as to say, “You will understand it all in a minute,” took on the third verse, with still greater gusto, and sang:﻿
+
+> [*Semi-chorus*.]
+> [*Chorus*.]
+
+===Chinese===
+> [半合唱（Semi-chorus）。]
+> [副歌（Chorus）。]
+
+第二节词唱完，人围得更多了，不少人下巴都耷拉下来，张着嘴呆立当场——这样的歌，他们有生以来头一回听。水手却和颜悦色地看着他们，朝他们点头，仿佛是说「一会儿你们就全懂了」，随即以更足的兴头接起第三节词，唱道：
+
+> [半合唱（Semi-chorus）。]
+> [副歌（Chorus）。]
+
+===Original===
+When we had finished this last chorus in a louder mode than all the rest, you may say that half the inhabitants of that hill were standing round. But the Sailor, rising smartly and putting money down upon the table to pay for our fare and somewhat over, bade us all rise with him, which we did, and then he spoke thus to the assembly:﻿
+
+“Good people! I trust you clearly heard every word of what we have just delivered to you, for it is Government business, and we were sent to give it to you just as we had ourselves received it of the Cabinet, whose envoys we are. And let me add for your comfort that this same Government of our Lord the King (his crown and dignity), ever solicitous for the welfare of poorer folk, has given us monies wherewith to refresh all the people of Sussex all our way along. On which account I have left here upon the table, in the name of the aforesaid Right Honourables, a sum of five shillings, against which you may order ale to the breaking point, and so good day to you. But you are strictly charged that you do not follow us or molest us in any fashion, to the offence of those good Ministers who lie awake at night, considering the good of the people, and the service of our Lord the King (his crown and dignity). Oyez! Le Roi le veult!”
+
+And having said this he beckoned us to follow him, and as we strode down the road we heard them all cheering loudly, for they thought that time had come which is spoken of by the Prophet Habakkuk, “When the poor shall be filled and the rich shall be merry.” A thing that never yet was since the beginning of the world.
+
+===Chinese===
+最后一遍副歌，我们唱得比先前哪一遍都响；唱罢，可以说，半座山的人都被吸引到四周站定了。水手利落地站起身，往桌上放下饭钱——还多放了些——招呼我们随他起身，我们照办了；随后他对围观众人这样说道：
+
+「善良的人们！我相信，我们方才传达给你们的每一个字，你们都听得清清楚楚，因为这是政府公事；我们受内阁差遣——我们便是内阁的使节——把它原样传达给你们，如同我们自己原样领受的一样。再容我为诸位的安心添一句：我王陛下政府（他的王冠与尊威）素来关怀贫苦百姓的福祉，已发下款项，供我们一路犒赏全萨塞克斯的人民。为此，我已以诸位可敬的大人先生之名，在桌上留下五先令，凭它尽管叫麦酒，叫到撑破为止，就此告辞，日安。但严令你们不得以任何方式尾随或纠缠我们，以免开罪那几位贤良的部长大人——他们夜夜躺着不睡，为人民谋福祉，为我王陛下（他的王冠与尊威）效劳。肃静！王意如此！（Oyez! Le Roi le veult!）」
+
+说完他招手让我们跟上；我们大步下路而行时，听见他们全体在高声欢呼，因为他们以为先知哈巴谷（Habakkuk）预言的那个时辰到了——「穷人得饱足，富人得欢乐」。开天辟地以来，这等事还从来没发生过。
+
+---
+
+===Original===
+As we swung down the road which leads at last to Little Cowfold, Grizzlebeard, thinking about that song, said:
+
+“I cannot believe, Sailor, that your song is either old or true; for there is no such place as Kardanoel, and Pelagius never lived there, and his doctrine was very different from what you say, and the blessed Germanus would not have hurt a fly. As witness that battle of his somewhere in Flint, where he discomforted the Scotch, of all people, by talking Hebrew too loud, although he only knew one word of the tongue. Then, also, what you say of ale is not ecclesiastical, nor is it right doctrine to thank the Lord for heresy.”
+
+*The Sailor*. “Anything you will! But every church must have its customs within reason, and this song, or rather hymn, is of Breviary, and very properly used in the diocese of Theleme upon certain feast days. Yes, notably that of Saints Comus and Hilarius, who, having nothing else to do, would have been cruelly martyred for the faith had they not contrariwise, as befits Christian men, be-martyred and banged to death their very persecutors in turn. It is a prose of the church militant, and is ascribed to Dun-Scotus, but is more probably of traditional origin. Compare the ‘Hymn to the Ass,’ which all good Christian men should know.”
+
+*Grizzlebeard*. “Nevertheless I doubt if it be for the strengthening of souls, but rather a bit of ribaldry, more worthy of the Martyrs’ Mount which you may know, than of holy Sussex.”
+
+===Chinese===
+我们迈开大步，顺那条最终通到小考福德的路走去；灰胡子琢磨着那支歌，说：
+
+「水手，我没法相信你那支歌又古老又真实；因为根本没有什么卡达诺尔，佩拉纠（Pelagius）也从没在那儿住过，他的学说同你唱的根本是两回事，还有那位有福的格尔马努斯（Germanus），连只苍蝇都不肯伤害。他在弗林特（Flint）哪一处打的那场仗就是明证——他单凭把希伯来语讲得太响，就挫败了苏格兰人，偏偏挫败的是苏格兰人——虽然那话他统共只会一个词。再者，你唱的麦酒那部分不成体统，为异端感谢主，也不是正当的教义。」
+
+*水手*：「随你怎么说！但凡教会，总得在情理之内有自己的习俗；这支歌——不如说这首圣咏——出自《日课经》，在忒勒美（Theleme）教区的某些瞻礼日上使用，甚为得体。是啊，尤其是圣科穆斯（Comus）与圣希拉里乌斯（Hilarius）的瞻礼——那两位圣者闲来无事，本要为信仰惨遭殉道，幸而他们反其道而行之，像基督徒该做的那样，把迫害他们的人反过来殉了一道、撞了个死。这是一首战斗教会的散文颂歌，托名邓-司各脱（Dun-Scotus），但多半源出传统。可比照那首《驴子颂》（Hymn to the Ass），一切善良的基督徒都该知道它。」
+
+*灰胡子*：「话虽如此，我还是怀疑它能不能坚固灵魂；依我看它更近于一截浪荡小调，配得上你也许知道的那座殉道者山（Martyrs' Mount），配不上神圣的萨塞克斯。」
+
+===Original===
+When we had come to Little Cowfold, which we did very shortly, it was already past three in the afternoon, and therefore in such early weather (more wintry than autumn) the air had a touch of evening, and looking at the church there and admiring it, we debated whether we should stop in that place a little while and pick a quarrel with anyone, or lacking that, sing another song, or lacking that, drink silently. For Virgil says, “*Propria quae Cowfold Carmen Cervisia Ludus.*”
+
+But as it was so late we thought we would not do any of these things, but take the way along to Henfield and get us near to the Downs, though how far we should go that night we none of us could tell. Only we were settled on this, that by the next day, which would be All-Hallows, we must come upon the river Arun and the western part of the County, and all the things we knew.
+
+So we went on southward towards Henfield, and as we went, Grizzlebeard, who was striding strongly, reminded us that it was All-Halloween. On this night of all nights in the year there is most stir and business among the things that are not seen by men, and there is a rumour in all the woods; and very late, when men are sleeping, all those who may not come to earth at any other time, come and hold their revels. The Little People who are good for the most part, dance this night in the meadows and undergrowth, and move in and out of the reeds along the river bank, and twine round and round in rings holding hands upon the flat pastures, the water meadows, and the heaths that are nearer the sea. It is this dancing of theirs that leaves upon the grass its track in a brighter green, and marks the fields with those wheels and circles which convince unbelieving men.
+
+===Chinese===
+不多时我们就到了小考福德，那时已过下午三点；这样的早寒天气（与其说秋，不如说冬），空气里已带了一丝暮意。我们望着那里的教堂，赞叹了一番，然后商量：要不要在这地方稍停一停，寻个人吵一架；不行的话，再唱一支歌；再不行，就闷头喝酒。因为维吉尔说过：「*Propria quae Cowfold Carmen Cervisia Ludus*」（考福德自具其歌、其酒、其戏）。
+
+只是天色太晚，这些事我们一样也不想做了，便取道往亨菲尔德（Henfield）去，好靠近唐斯丘陵；那一夜要走多远，谁也说不上。只有一件事我们拿定了：到第二天，也就是诸圣节（All-Hallows），我们必须抵达阿伦河、抵达郡的西部、抵达那些我们熟识的东西。
+
+于是我们向南往亨菲尔德去。走着走着，大步流星的灰胡子提醒我们：今晚是万圣节前夜（All-Halloween）。一年三百六十五夜，数这一夜，那些人眼看不见的东西最忙碌、最多营生；所有的林子里都有一片窃窃私语。夜深人静、人都睡熟之后，凡平日不得现身尘世的一切，都来到地上，大开他们的欢宴。小精灵们（Little People）——他们多半善良——今夜在草场和灌木丛中舞蹈，在河岸的芦苇间穿进穿出，手拉着手，在平坦的牧草地、水草滩和靠近海边的石楠荒原上，一圈一圈盘旋。正是他们的舞步，在草上留下颜色更青的痕迹，在田野里印下一个个轮盘和圆圈，叫不信的人也不能不信。
+
+===Original===
+The Poet said that he had seen the Little People, but we knew that what he said was false.
+
+Grizzlebeard said that though he had not seen them he believed, in reward for which the Little People had blest him all his life. And that was why (he told us) he was so rich, for though his father had left him plenty, the Little People had increased it, because he had neither doubted them nor ever wished them ill.
+
+*The Sailor*. “Then you were lucky! For it is well known that those who come upon the Little People dancing round and round are caught by them in the middle of the ring. And the Little People laugh at them with a noise like very small silver bells. And then, as though to make amends for their laughter, they lead the mortal away to a place where one can go underground. And when they get there, in a fine hall where the Queen sits with Oberon, it is ordered that the man shall be given gold. They bring him a sack, and he stuffs it full of the gold pieces, full to the neck, and he shoulders it and makes to thank them, when, quite suddenly, he finds he is no longer in that hall, but on the open heath at early morning with no one about, and in an air quite miserably cold. Then that man, shivering and wondering whether ever he saw the Little People or no, says to himself, ‘At least I have my gold.’ But when he goes to take the sack up again he finds it very light, and pouring out from it upon the ground he gets, instead of the gold they gave him, nothing but dead leaves; the round dead leaves and brown of the beech, and of the hornbeam, for it is of this sort that they mint the fairy gold. They say that as he leaves it there, disappointed and angry at his adventure, he seems to hear again, though it is daylight, far down beneath the ground, the slight tinkle of many tiny silver bells, and knows that it is the Little People laughing.”
+
+===Chinese===
+诗人说他见过小精灵，可我们知道他说的是假话。
+
+灰胡子说，他虽没见过他们，却相信他们；作为报答，小精灵们祝福了他一生。他告诉我们，他之所以这么有钱，缘故正在于此：他父亲虽然给他留下不少家产，小精灵们又替他添了又添，因为他从不怀疑他们，也从没起过坏心。
+
+*水手*：「那你可走运了！因为谁都知道，撞见小精灵们团团起舞的人，会被他们捉进圈子的正当中。小精灵们笑他，笑声像极小的银铃。随后，仿佛是补偿那阵笑，他们把这凡人领到一处可以入地的地方。到了那儿，在一座女王与奥伯龙（Oberon）同坐的华美殿堂里，他们吩咐给他金子。他们给他搬来一条口袋，他把金币一枚枚塞满，塞到袋口，扛上肩，正要道谢，突然发现自己已不在那座殿堂里，而是在清晨空无一人的荒原上，四下的空气冷得凄凄惶惶。那人打着哆嗦，心里嘀咕自己到底见没见过小精灵，暗想：『至少金子还在。』可等他再去扛那条口袋，却觉得它轻飘飘的；往地上一倒，他们给他的金子不见了，倒出来的全是枯叶——圆圆的、褐色的山毛榉和鹅耳枥的枯叶，因为精灵金子就是拿这种叶子铸的。据说，他失望而愠怒地把叶子撂在那儿走开时，虽是大白天，还仿佛听见地底下深深的地方，传来许多小小银铃的细碎叮当，便知道那是小精灵们在笑。」
+
+===Original===
+*Grizzlebeard*. “So it may be for those who have the great misfortune to see the Little People, but, as I told you, I have never seen them, and with me it has been the other way about. Year after year have I picked up the dead leaves, until all the leaves of my life were dead, and year after year have I found between my hands gold and more gold.”
+
+*The Poet*. “I tell you again I have seen them, and when I was a younger man I saw them often, and I would be with them for hours in that good place of theirs where nothing matters very much and no one goes away.”
+
+*The Sailor*. “And what did they give you beyond that loon look which is the mark of all your tribe?”
+
+*The Poet*. “Why, they gave me the power to conceive good verse, and this I still retain.”
+
+===Chinese===
+*灰胡子*：「遭了大不幸、亲眼看见小精灵的人，兴许是这样；可我说过，我从没见过他们，我的路数恰恰相反。年复一年，我拾起枯叶，直到我一生的叶子全部枯死；年复一年，我在自己两手之间，发现的却是金子，越来越多的金子。」
+
+*诗人*：「我再说一遍，我见过他们；我年轻时常见，一待就是几个钟头，待在他们那个好地方——那地方没什么事顶要紧，也没有人离开。」
+
+*水手*：「那除了你这一脸呆相——你们那一族全有这印记——他们还给了你什么？」
+
+*诗人*：「嗬，他们给了我构思好诗的才能，这才能我至今还留着。」
+
+===Original===
+*The Sailor*. “Now indeed, Poet, I believe, which I did not at first, that you have seen the Little People. For what you have just said proves it to me. You also have handled fairy gold﻿—and there are many like you. For the Little People gave you verse that seemed well minted, sterling and sound, and you put it into your sack and you bore it away. But when you came out into man’s-world and tasted the upper air, then, as all your hearers and your readers know, this verse turned out to be the light and worthless matter of dead leaves. Oh, do not shake your head! We know that verse of youth which the fairies give us in mockery; only we, when we grow up, are too wise to cherish the bag-full. We leave it for the wind to scatter, for it is all dead leaves. Only you poets hang on to your bag and clutch it and carry it with you, making fools of yourselves all your lives long, while we sturdy fellows in a manly fashion turn to the proper things of men in man’s-world, and take to lawyering and building, and the lending of money and horse-doping, and every other work that befits a man.”
+
+*Grizzlebeard*. “And you, Myself, have you ever seen the Fairies?”
+
+*Myself*. “I do not think so. I do not think I have ever seen them: alas for me! But I think I have heard them once or twice, murmuring and chattering, and pattering and clattering, and flattering and mocking at me, and alluring me onwards towards the perilous edges and the water-ledges where the torrent tumbles and cascades in the high hills.”
+
+*The Sailor*. “What did they say to you?”
+
+*Myself*. “They told me I should never get home, and I never have.”
+
+===Chinese===
+*水手*：「这回我信了，诗人——起先我可不信——你真见过小精灵。因为你方才那句话就证明了这一点。你也摸过精灵金子——你这样的人还多着呢。小精灵们给你的诗，看着铸工精良、成色十足、响当当的，你把它装进袋子，扛了就走。可等你走进人的世界、呼吸了上界的空气，那诗——你的听者和读者全都知道——就现了原形，成了枯叶那种又轻又不值钱的货色。哦，别摇头！青春年少精灵们嘲弄着赠我们的那种诗，我们都知道；只是我们长大以后，学乖了，不肯把那一袋当宝贝。我们由风把它吹散，因为它全是枯叶。唯独你们这些诗人，死攥着你们的袋子不撒手，扛着它走一辈子，一辈子出丑；我们这些壮实的汉子呢，则以男人的做派，转向男人世界里男人的正业——当律师，盖房子，放贷，给马下药，以及其他一切配得上男人的营生。」
+
+*灰胡子*：「那么你呢，『我』，你见过精灵么？」
+
+*我*：「我想没有。我想我从没见过他们：真是不幸！可我想，我有一两回听见过他们：低语着、饶舌着，噼啪着、脆响着，奉承着我、又嘲弄着我，一路诱我向前，走向那些危崖的边沿、走向高山上急流翻滚飞泻的水畔岩台。」
+
+*水手*：「他们对你说了什么？」
+
+*我*：「他们告诉我，我永远到不了家。我确实从来没到过。」
+
+===Original===
+As we so talked the darkness began to gather, for we had waited once or twice by the way, and especially at that little lift in the road where one passes through a glen of oaks and sees before one great flat water meadows, and beyond them the high Downs quite near.
+
+The sky was already of an apple green to the westward, and in the eastern blue there were stars. There also shone what had not yet appeared upon that windless day, a few small wintry clouds, neat and defined in heaven. Above them the moon, past her first quarter but not yet full, was no longer pale, but began to make a cold glory; and all that valley of Adur was a great and solemn sight to see as we went forward upon our adventure that led nowhere and away. To us four men, no one of whom could know the other, and who had met by I could not tell what chance, and would part very soon forever, these things were given. All four of us together received the sacrament of that wide and silent beauty, and we ourselves went in silence to receive it.
+
+===Chinese===
+我们这样谈着，夜色开始聚拢——因为一路上我们已停了一两回，尤其是在路面上那道小小的隆起处：人在那里穿过一段橡树的山谷，眼前豁然是大片平坦的水草滩，滩后高高的唐斯丘陵近在咫尺。
+
+西边的天已是一色苹果绿，东边的深蓝里有了星。那里还亮着几朵小小的冬云——无风的那一整天里，它们还没有露过面——在天上干净利落、轮廓分明。云的上方，那过了上弦而未及望的月亮，已不再苍白，开始酿出一团冷冷的清辉；我们朝着那场不通往任何去处、只通向远方的奇遇走去，整条阿杜尔河谷，是一片庄严壮伟的景象。我们四个人，彼此谁也说不上认识谁，因缘际会不知怎么凑到了一处，转瞬就要永远分手——这些景象，却是给了我们。我们四个一同领受了那辽阔而静默之美的圣事，而我们也正是默然前行，去领受它的。
+
+---
+
+===Original===
+And so when it was full dark we came to Henfield, and determined that it was time for bread, and for bacon, and for ale﻿—a night meal inspired by the road and by the tang of the cold. For you must know that once again, though it was yet so early in the year, a very slight frost had nipped the ground.
+
+We made therefore for an inn in that place, and asked the mistress of it to fry us bacon, and with it to give us bread and as much ale as four men could drink by her judgment and our own; and while we sat there, waiting for this meal, the Sailor said to me:
+
+“Come now, Myself, since you say that you know the County so well, can you tell us how Hog is made so suitable to Man?”
+
+*Grizzlebeard*. “Why, no man can tell that, for we only know that these things are so. But some men say that in the beginning the horse was made for man to ride, and the cow for man to milk, and the hog for man to eat; with wheat also, which was given him to sow in a field, just as those stars and that waxing moon were given him to lift his eyes towards heaven, and the sun to give him light and warmth by day. But others say that all things are a jumble, and that the stars care nothing for us, and that the moon, if only the truth were known, is a very long way off, and a useless beast (God forgive me! It is not I that speak thus, but they!), and that we just happened upon horses (which I can well believe when I see some men ride), and that even that most-perfectly-fitting creature and manifestly-adapted-to-man, that hale four-footed one, the Hog, was but an accident, and is not an end in himself for us, but may, in the change of human affairs, be replaced by some other more suitable thing. All things are made for an end, but who shall say what end?”
+
+===Chinese===
+等到天黑透，我们到了亨菲尔德，认定是时候吃面包、吃熏肉、喝麦酒了——一顿由道路和寒气激励出来的夜餐。要知道，虽然时节还这么早，一层薄薄的霜，又把地面咬了一口。
+
+于是我们寻到那地方的一家酒馆，请老板娘给我们煎熏肉，配上面包，还有麦酒——多少算够四个人喝，由她掂量，也由我们自己掂量。我们坐在那儿等饭的工夫，水手对我说：
+
+「喂，『我』，既然你说你对本郡这么熟，那你能不能告诉我们，猪（Hog）是怎么造得这样合乎人（Man）之用的？」
+
+*灰胡子*：「嗬，这个谁也说不上来，我们只知道事情就是这样。不过有人说，起初，马造出来是给人骑的，牛造出来是给人挤奶的，猪造出来是给人吃的；还有小麦，给他撒种在田里；正如那些星和那轮渐盈的月亮，造出来是给他举目望天的；太阳，是白天给他光和暖的。可也有人说，万物全是一团乱麻，说星星根本不把我们放在心上，说月亮——但愿真相大白——离得远得很，是头没用的畜生（上帝饶恕我！这么说话的不是我，是他们！），说我们不过是碰巧遇上了马（看某些人骑马的做派，我倒很愿意相信），还说甚至连那件最合身、显然是专配人的造物，那健壮的四足货——猪——也不过是个偶然，本身并不是为我们而设的目的，而随着人事变迁，说不定还会被别的更合适的什么顶替。万物皆为目的而造，可谁能说得清是什么目的？」
+
+===Original===
+*Myself*. “Those who talk thus, Grizzlebeard, have not carefully considered the works of man, nor his curious ways, which betray in him the reflection of his Creator, and mark him for an artist. The curing of Hog Flesh till it become bacon is a sure evidence of the creed. There are those, I know, who still pretend that the pin and the needle, the hammer and the saw, and even the violin, grew up and were fashioned bit by bit, man stumbling towards them from experiment to experiment. At these atheists I howl, believing verily and without doubt that in the beginning, when grandfather and grandmother were turned out of Eden, and were compelled by some Order in Council or other to leave this County (but we are now returned), they were very kindly presented by the authorities with the following:﻿
+
+“These last also were saved in the Ark, as witness Holy Writ, and one of them later accompanied St. Anthony, and is his ritual beast on every monument.”
+
+“But all this,” said the Sailor, as he began eating his bacon, “tells us nothing of the curing of pigs, which art, you say, is a proof of man’s original instruction, and of the intentions of Providence.”
+
+===Chinese===
+*我*：「灰胡子，说这种话的人，不曾细想过人的作品，也不曾细想过人那些古怪的做派——那做派泄露了他身上造物主的映像，标记他是位艺术家。把猪肉腌成熏肉，就是这条信条的明证。我知道，还有人硬要说：别针和缝衣针、锤子和锯子、乃至小提琴，都是一点一点长起来、一步步成形的，人从一次实验跌撞到下一次实验，才撞见了它们。对这班无神论者，我要嚎叫一声；我真心实意、毫不怀疑地相信：起初，当我们的祖父和祖母被逐出伊甸园、又被某道枢密院法令之类逼着离开本郡时（好在我们如今回来了），当局好心地赠给了他们如下的东西：
+
+「这些家伙方舟里也救过，圣经可以为证；其中一位后来随行了圣安东尼，在每一座纪念碑上都是他的仪轨圣兽。」
+
+「可这半天，」水手一面动手吃他的熏肉，一面说，「没一个字讲到腌猪；这门手艺，照你说，是人最初蒙受教诲的证据，是天意所在的明证。」
+
+===Original===
+*Myself*. “And I said it very truly, for how of himself could man have discovered such a thing? There is revelation about it, and the seeming contradiction which inhabits all mysterious gifts.”
+
+*Grizzlebeard*. “You mean that there is no curing a pig until the pig is dead? For though that is the very moment when our materialists would say that he was past all healing, yet (oh, marvel!) that is the very time most suitable for curing him.”
+
+*The Poet*. “Well, but beyond the theology of the matter, will you not tell us how a pig is cured, for I long to learn one useful thing in my life.”
+
+*Myself*. “You will not learn it in the mere telling; for what says the Philosopher? ‘If you would be a Carpenter you must do Carpenter’s work.’ However, for the enduring affection I bear you, and also for my delight in the art, I will expound this thing.
+
+===Chinese===
+*我*：「我说的是千真万真的实话，因为凭他自己，人哪能发现这样的东西？这里面有启示，还有那栖息在一切神秘恩赐里的、似是而非的矛盾。」
+
+*灰胡子*：「你是说，猪不死，就没得腌？因为虽然那正是我们的唯物论者要说它百药罔效的时刻，可是（哦，奇妙啊！）那偏偏是腌它最合适的时机。」
+
+*诗人*：「可是，撇开这件事的神学不谈，你能不能告诉我们猪到底是怎么腌的？我这一辈子，巴不得学一样有用的东西。」
+
+*我*：「光听人讲是学不会的；哲学家怎么说的？『要做木匠，就得干木匠的活。』不过，念在我对你恒久的情分，也念在我自己对这门艺术的爱好，我来给你讲解讲解。
+
+===Original===
+“First, then, you cut your pig in two, and lay each half evenly and fairly upon a smooth well-washed board of deal, oak, ash, elm, walnut, teak, mahogany, ebony, rosewood, or any other kind of wood; and then, taking one such half you put by on one side a heap of saltpetre, and gathering a handful of this saltpetre you very diligently rub it into the flesh, and, rubbing, have a care to rub it rubbedly, as rub should, and show yourself a master rubber at rubbing. And all this you must do on the inside and not on the out, for that is all covered over with hair.
+
+“When, therefore, you have so rubbed in a rubbard manner until your rubment is aglow with the rubbing, why then desist; hang up your half pig on a hook from a beam, and wash your hands and have done for that day.
+
+“But next day you must begin again in the same manner (having first consecrated your work by a prayer), and so on for thirty days; but each day a little less than the last, until, before the curing is ended, you are taking but a tithe of the saltpetre you took at the beginning.
+
+“When all this is over your half pig is as stiff as a prude, and as salt as sorrow, and as incorruptible as a lawyer, and as tough as Tacitus. Then may you lift it up all of one piece, like a log, and put it to smoke over a wood fire, as the giants did in old time, or you may pack it between clean layers of straw, as the Germans do to this day, or you may do whatever you will, and be damned to it; for no matter what you do, you will still have a pig of pigs, and a pork perfect, that has achieved its destiny and found the fruit of its birth: a scandal to Mahound, and food for Christian men.”
+
+*The Sailor*. “All that you say is true enough, but what of the bristles of the pig? What of his hair? Are not bristles better in brushes than in bacon?”
+
+===Chinese===
+「那么，第一步，你把猪剖成两半，把每一半端端正正、平平整整地放上一块洗得干干净净的光木板——冷杉、橡木、白蜡木、榆木、胡桃木、柚木、红木、乌木、花梨木，随便哪种木头都行；然后，取过这样半扇，在旁边放上一堆硝盐，抓起一把硝盐，勤勤恳恳往肉里揉；揉的时候，务要揉得像揉的样，揉出一手揉的功夫，亮出你身为揉搓大师的本事。这一切都必须揉在内里，不可揉在外皮，因为外皮通体盖着毛。
+
+「这样，等你以揉搓之道揉到那半扇猪被揉得通体发热、红光焕发了，好，就住手；把你的半扇猪挂上梁下的钩子，洗了手，这一天的活计就算完了。
+
+「可第二天还得照原样从头再来（先以一祷祝圣你的活计），如此满三十天；只是每天比前一天少用一点，到腌功圆满之前，你用的硝盐只剩起头那阵的十分之一了。
+
+「等这一切完结，你的半扇猪僵得像个假正经，咸得像忧愁，不朽得像律师，韧得像塔西陀。那时你就可以把它整扇拎起来，像拎一根圆木，架到柴火上熏——像古时的巨人那样；或者把它码进干净的稻草层里——德国人到今天还这么干；或者你爱怎么着就怎么着，见鬼去也随你；因为随你怎么折腾，到头来你得到的都是猪中之猪、完美之肉，它成就了自己的天命，找到了它降生的果实：叫穆罕默德（Mahound）气结，给基督徒当粮。」
+
+*水手*：「你说的全都对，可猪鬃怎么办？它那身毛怎么办？鬃毛长在板刷里，不比长在熏肉里强么？」
+
+===Original===
+*Myself*. “You speak truth soundly, though perhaps a little sharply, when you ask, ‘How about hair?’ For the pig, like all brutes, differs from man in this, that his hide is covered with hair. On which theme also the poet Wordsworth, or some such fellow, composed a poem which, as you have not previously heard it, let me now tell you (in the fashion of Burnand) I shall at once proceed to relate; and I shall sing it in that sort of voice called by Italians ‘The Tenore Stridente,’ but by us a Hearty Stave.”
+
+> “The dog is a faithful, intelligent friend,
+
+ But his hide is covered with hair;
+
+ The cat will inhabit the house to the end,
+
+ But *her* hide is covered with hair.
+
+> “The hide of the mammoth was covered with wool,
+
+ The hide of the porpoise is sleek and cool,
+
+ But you’ll find, if you look at that gambolling fool,
+
+ That his hide is covered with hair.
+
+> “*Oh, I thank my God for this at the least,*
+
+ *I was born in the West and not in the East,*
+
+ *And He made me a human instead of a beast,*
+
+ *Whose hide is covered with hair!*”
+
+===Chinese===
+*我*：「你问『毛怎么办』，问得在理，虽则口气冲了点。猪同一切畜生一样，与人的分别就在这里：它的皮上盖着毛。关于这个题目，诗人华兹华斯（Wordsworth）——或者是那一路的什么人——也作过一首诗；诸位既然先前不曾听过，那么容我禀告（照伯南〔Burnand〕的款式），我马上就来朗诵；我还要用一种意大利人称作『Tenore Stridente』（尖利男高音）、我们称作『豪迈一嗓子』的嗓门来唱。
+
+> 『狗是忠实又伶俐的朋友，
+
+ 可它的皮上盖满了毛；
+
+ 猫会在家里住到末了，
+
+ 可*她*的皮上盖满了毛。
+
+> 『猛犸的皮裹着绒毛，
+
+ 鼠海豚的皮又光又凉，
+
+ 可你瞧瞧那撒欢的傻货，
+
+ 它的皮上照样盖满了毛。
+
+> 『*哦，至少为这一点我感谢我主：*
+*我生在西方，不是东方，*
+*他造我做人，没有做畜生——*
+*畜生的皮上盖满了毛！*』
+
+===Original===
+*Grizzlebeard* (*with interest*). “This song is new to me, although I know most songs. Is it your own?”
+
+*Myself*. “Why, no, it’s a translation, but a free one I admit, from Anacreon or Theocritus, I forget which.﻿ ﻿… What am I saying? Is it not Wordsworth’s, as we said just now? There is so much of his that is but little known! Would you have further verses? There are many﻿ ﻿…”
+
+*The Sailor*. “No.”
+
+*Myself*. “Why, then, I will immediately continue.
+
+===Chinese===
+*灰胡子*（大感兴趣）：「这支歌我倒没听过，虽然大多数歌我都懂。是你自己作的？」
+
+*我*：「嗬，不是，是译作——不过我得承认，译得很自由——译自阿那克里翁（Anacreon）或者忒奥克里托斯（Theocritus），忘了是哪位。……我在说什么呢？这不是华兹华斯的么，我们方才不是说了？他有那么多东西，知道的人那么少！还要不要往下听？多得很哪……」
+
+*水手*：「不要。」
+
+*我*：「那么，我立刻继续。
+
+===Original===
+> “The cow in the pasture that chews the cud,
+
+ Her hide is covered with hair.
+
+*The Sailor*. “Halt!”
+
+> “And even a horse of the Barbary blood,
+
+ *His* hide is covered with hair!
+
+> “The camel excels in a number of ways,
+
+ And travellers give him unlimited praise﻿
+
+ He can go without drinking for several days﻿
+
+ But his hide is covered with hair.”
+
+*Grizzlebeard*. “How many verses are there of this?”
+
+===Chinese===
+> 『草场上倒嚼的母牛，
+
+ 她的皮上盖满了毛。
+
+*水手*：「停！」
+
+> 『就连巴巴里血统的骏马，
+
+ *它*的皮上也盖满了毛！
+
+> 『骆驼有一样样的长处，
+
+ 旅人把它夸个不完——
+
+ 它能一连多日滴水不进——
+
+ 可它的皮上盖满了毛。』
+
+*灰胡子*：「这歌一共有多少节？」
+
+===Original===
+*Myself*. “There are a great number. For all the beasts of the field, and creeping things, and furred creatures of the sea come into this song, and towards the end of it the Hairy Ainu himself. There are hundreds upon hundreds of verses.
+
+> “The bear of the forest that lives in a pit,
+
+ His hide is covered with hair;
+
+ The laughing hyena in spite of his wit,
+
+ *His* hide is covered with hair!
+
+> “The Barbary ape and the chimpanzee,
+
+ And the lion of Africa, verily he,
+
+ With his head like a wig, and the tuft on his knee,
+
+ His hide﻿ ﻿…”
+
+===Chinese===
+*我*：「多得不得了。田野的百兽、爬行的生物、海里的带毛家伙，统统要进这支歌，到末尾还有那位多毛的阿伊努人（Hairy Ainu）本人。成百上千节。
+
+> 『林中的熊住在坑里，
+
+ 它的皮上盖满了毛；
+
+ 鬣狗会笑，任凭它机灵，
+
+ *它*的皮上盖满了毛！
+
+> 『巴巴里的猿，黑猩猩，
+
+ 还有非洲的狮子，千真万确，
+
+ 它的脑袋像假发，膝上一撮毛，
+
+ 它的皮……』
+
+===Original===
+*Grizzlebeard* (*rising*). “Enough! Enough! These songs, which rival the sea-serpent in length, are no part of the true poetic spirit, and I cannot believe that the conscientious Wordsworth, surnamed *ἱπποκέφαλος*, or Horse Face, wrote this, nor even that it is any true translation of Anacreon or the shining Theocritus. There is some error! This manner of imagining a theme, to which innumerable chapters may be added in a similar vein, is no part of poetry! It is rather a camp-habit, worthy only of a rude soldiery, to help them along the road and under the heavy pack. For I can understand that in long marches men should have to chant such endless things with a pad and a beat of the foot to them, but not we. I say enough, and enough!”
+
+I answered him, getting up also as he had, and making ready for the road. “Why, Grizzlebeard, this is not very kind of you, for though you had allowed me but fifteen verses more I could have got through the Greater Carnivorae, and perhaps, before the closure, we could have brought in the Wart Hog, who loves not war, but is a Pacifist.”
+
+*The Poet* (*rising also*). “It may be so, good Myself, but remember that you bear them all in store. Nothing is really lost. You will rediscover these verses in eternity, and no doubt your time in hell will be long enough to exhaust, in series, all the animals that ever were.”
+
+*The Sailor* (*rising last*). “Grizzlebeard has saved us all!”
+
+===Chinese===
+*灰胡子*（起身）：「够了！够了！这类在长度上堪与大海蛇一较短长的歌，同真正的诗精神毫无干系。我不能相信那位一丝不苟、绰号*ἱπποκέφαλος*（马脸）的华兹华斯写过这玩意儿，甚至不能相信它是阿那克里翁或光彩照人的忒奥克里托斯的忠实译本。这里头一定有错！这种设想题目的路数——沿着它，可以无穷无尽地再添上无数章节——根本不是诗！它倒是一种行军的积习，只配粗野的士兵拥有，好让他们在路上、在沉重的行囊底下撑住劲。长途行军里人不得不哼这种没完没了的东西、踏着拍子垫着音节，这个我懂；可我们不是他们。我说够了，就是够了！」
+
+我也学着他的样子站起来，准备上路，答他道：「嗬，灰胡子，你这可不大厚道；只要你再容我十五节，我就能把大型食肉目唱完；说不定赶在散场之前，还能把疣猪（Wart Hog）也请进来——它不爱战争，是位和平主义者。」
+
+*诗人*（也站起身）：「也许是这样，好『我』，可要记住，这些你全都存着呢。真丢了的东西是没有的。到了永恒里，你自会重新发现这些诗节；而且毫无疑问，你在地狱里的时光，足够你按次序把古往今来的动物一个不落地唱完。」
+
+*水手*（最后一个起身）：「灰胡子救了我们大家！」
+
+===Original===
+With this condemnation of a noble song they moved out of doors on to the road, a little aimlessly, gazing out towards the high Downs, under the now bright-burnished moon, and doubtful whither they should proceed. Grizzlebeard proposed in a gentle fashion that we should go on to an inn at Bramber and sleep there, but the Sailor suddenly said, “No!”
+
+He said it with such violence and determination that we were all surprised, and looked at him with fear. Then he went on:
+
+“No, we will not go to the inn at Bramber, nor breathe upon embers which are now so nearly extinguished; we will not go and walk in the woods whence all the laurels have been cut away, nor will we return to emotions which in their day were perhaps but vaguely divine, but which the lapse of time has rendered sacred. It is the most perilous of human endeavours, is this attempt to return to the past; should it fail, it breeds the most woeful of human woes. I know as well as you the gardens of Bramber, and I, too, have sat there eating and drinking upon summer evenings between the last light and the dark. I, too, have watched a large star that began to show above Buttolph Combe; and I, also, have seen the flitter-mice darting above me in an air like bronze. Believe me, I have heard the nightingale in Bramber, but I will not return.”
+
+===Chinese===
+就这样把一支高贵的歌定了罪，他们走到屋外路上，有点漫无目的，望着高高的唐斯丘陵——此刻的月亮已磨得锃亮——一时拿不定往哪儿走。灰胡子温和地提议，我们去布拉姆伯的一家客栈过夜；水手却突然说了声：「不去！」
+
+他说得那样决绝、那样斩钉截铁，我们全都愣了，心怀惊惧地望着他。他接着说：
+
+「不去，我们不去布拉姆伯的那家客栈，不去向眼看就要熄灭的余烬吹气；我们不去那片月桂已斫伐一空的林中散步，也不回到那些情感里去——它们当年兴许只是隐隐约约的神圣，而时间的流逝已把它们供成了圣物。重回过去——这是人间最凶险的一桩营生；它一旦落空，就生出人间最惨痛的惨痛。布拉姆伯的那些园子，我同你们一样熟悉；我也曾在夏日的黄昏，在最后一线天光与夜色之间，坐在那里吃喝。我也曾守过一颗大星，看它在巴托夫谷（Buttolph Combe）上方亮起来；我也曾见过蝙蝠在我头顶穿飞，穿过青铜色的空气。相信我，我在布拉姆伯听过夜莺，可我不回去了。」
+
+===Original===
+*The Poet*. “But﻿—!”
+
+*The Sailor*. “Be silent!﻿ ﻿… I will not return.﻿ ﻿… It was the best of inns!﻿ ﻿… You talk of the inn at Saint Girons, where the wine was good in the days of Arthur Young, and is still good today﻿—not the same wine, but the grandson of the same wine﻿—and you speak favourably of that inn under the pass coming in from Val Carlos. You talk justly of the famous inn at Urgel, known as the Universal Inn, from which a man can watch under a full moon the vast height of the Sierra del Cadí; and you perpetually repeat the praises of the inn at the Sign of the Chain of Gold, under a large ruined castle, by a broad and very peaceful river in Normandy. You do well to praise them, but all these inns together could not even stand at the knees of what was once the inn at Bramber.”
+
+*Myself*. “I have never mentioned one of these inns!”
+
+*The Sailor*. “There is not upon earth so good a thing as an inn; but even among good things there must be hierarchy. The angels, they say, go by steps, and I am very ready to believe it. It is true also of inns. It is not for a wandering man to put them in their order; but in my youth the best inn of the inns of the world was an inn forgotten in the trees of Bramber. It is on this account that I will not return. The famous Tuscan inns have tempted many men to praise them, some (as I think) extravagantly. And of the lesser inns of seaports sailors (though they never praise in prose or verse) know and speak of the Star of Yarmouth﻿—I mean of Great Yarmouth﻿—and the County Inn of the other Yarmouth﻿—I mean of Little Yarmouth﻿—and especially in loud voices do they commend the Dolphin at Southampton, which is a very noble inn with bow windows, and second to no house in the world for the opportunity of composing admirable verse and fluent prose. Then also, lying inland one day’s march from the sea, how many inns have not sailors known! Is there not the Bridge Inn of Amberley and the White Hart of Storrington, the Spread Eagle of Midhurst, that oldest and most revered of all the prime inns of this world, and the White Hart of Steyning and the White Horse of Storrington and the Swan of Petworth, all of which it may be our business to see? They were mortal inns, human inns, full of a common and a reasonable good; but round the inn at Bramber, my companions, there hangs a very different air. Memory bathes it and the drift of time, and the perpetual obsession of youth. So let us leave it there. I will put up the picture of an early love; I will hear with mixed sorrow and delight the songs that filled my childhood; but I will not deliberately view that which by a process of sanctification through time has come to be hardly of this world. I will not go sleep in the inn at Bramber﻿—the gods forbid me.
+
+===Chinese===
+*诗人*：「可是——！」
+
+*水手*：「住口！……我不回去了。……那是最好的客栈！……你们说什么圣吉龙（Saint Girons）的客栈，说阿瑟·扬（Arthur Young）的年代那里的酒好，到今天还好——不是同一种酒了，是同一种酒的孙子；你们又中意瓦尔卡洛斯（Val Carlos）进来时山口底下那家客栈；你们公道地称道乌赫尔（Urgel）的名店，号称「环球客栈」的那家——人在满月下从那里可以望见卡迪山脉（Sierra del Cadí）的巍巍高处；你们还翻来覆去地夸那家挂金链招牌的客栈，在诺曼底一座倾颓的大城堡下、一条宽阔而极其安详的河边。你们夸它们夸得对；可这些客栈统统加在一起，也够不着当年布拉姆伯那家客栈的膝盖。」
+
+*我*：「这些客栈，我一家也没提过！」
+
+*水手*：「世上再没有比客栈更好的东西了；可即便在好东西里，也得分个品级。天使们，据说，是一级一级走的，这话我十分乐意相信。客栈也是如此。排定它们的座次，本不该由一个浪游的人来做；可在我年轻的时候，天下客栈中最好的那一家，是被布拉姆伯的树木藏忘了的一家。正因如此，我不回去。托斯卡纳的名店诱惑过许多人去赞美，有些人（我看）夸过了头。至于海港的小客栈，水手们——虽然他们从不用散文或诗来夸——心里都有、嘴上也提：雅茅斯的「星」——我是说大雅茅斯（Great Yarmouth）的；另一座雅茅斯——我是说小雅茅斯（Little Yarmouth）——的「郡客栈」；还有南安普顿的「海豚」，他们夸起来嗓门尤其响——那是一家非常气派的客栈，带凸窗，论给人写出好诗与流利文章的机会，天下没有一家店比得上。再说离海一日行程的内陆，水手们又认得多少客栈！安伯利（Amberley）的「桥畔」，斯托灵顿的「白鹿」，米德赫斯特的「展翅鹰」——这尘寰一切元老客栈中最古老、最受敬重的一家——还有斯泰宁（Steyning）的「白鹿」、斯托灵顿的「白马」、佩特沃思（Petworth）的「天鹅」，这些说不定都是我们此行该去看看的。它们是有死的客栈、人的客栈，盛着一种寻常而合乎情理的好；可布拉姆伯那家客栈周围，我的同伴们，笼着的是另一种迥然不同的空气。记忆浸润着它，还有时间的漂流、青春执拗的萦绕。那么，就让它留在那儿吧。早年恋人的画像，我可以挂起来；灌满我童年的歌，我可以怀着悲喜交集的心情去听；可那件经时间圣化、已经几乎不属尘世的东西，我不肯故意去重看。我不去布拉姆伯的客栈睡觉——诸神不容。
+
+===Original===
+“Nay, apart from all of this which you three perhaps (and especially the Poet) are not of a stuff to comprehend, apart from these rare and mysterious considerations, I say, there is an evident and an easy reason for not stirring the leaves of memory. Who knows that we should find it the same? Who knows that the same voices would be heard in that garden, or that the green paint on the tables would still be dusty, blistered, and old? That the chairs would still be rickety, and that cucumber would still be the principal ornament of the feast? Have you not learnt in your lives, you two that are one young, one middle-aged, and you, the third, who are quite old, have you not learnt how everything is a function of motion; how all things only exist because they change? And what purpose would it serve to shock once more that craving of the soul for certitude and for repose? With what poignant and terrible grief should we not wrestle if the contrast of that which was once the inn at Bramber should rise a terrible ghost and challenge that which is the inn at Bramber now! Of what it was and what it has become might there not rise a dual picture before our minds﻿—a picture that should torture us with the doom of time? I will not play with passions that are too strong for men; I will not go sleep tonight at the inn of Bramber.
+
+===Chinese===
+「不，撇开这一切——这些你们三位（尤其是诗人）也许不是那块料、领会不了的东西，撇开这些珍稀而玄妙的思虑，我说，还有一个明摆着、浅显易懂的理由，叫我们不去搅动记忆的落叶。谁知道我们见到的还是不是原样？谁知道那园子里还是不是那些声音，桌上的绿漆还是不是那样积尘、起泡、陈旧？椅子还是不是摇摇晃晃，黄瓜还是不是席面上主要的装点？你们俩，一个年轻、一个中年，还有你，第三位，已经很老了——你们一辈子还没学会吗：一切都随运动而变，万物只因变化才存在？再去惊扰灵魂对确定与安歇的渴求，又有什么好处？倘若当年布拉姆伯客栈的景象，化作一个可怖的鬼魂站起来，同今日的布拉姆伯客栈对质，那对比之下的痛切与可怕，我们如何招架！它曾经的模样与它如今的模样，会不会在我们心头升起一幅双重的画——一幅拿时间的劫数来拷问我们的画？我不玩火，不玩这种人力难支的激情；我今晚不去布拉姆伯的客栈睡觉。
+
+===Original===
+“Is not the world full of other inns wherein a man can sleep deeply and wake as it were in a new world? Has not heaven set for us, like stars in the sky, these points of isolation and repose all up and down the fields of Christendom? Is there not an inn at the Land’s End where you can lie awake in a rest that is better than slumber, listening to the noise of the sea upon the Longships and to the Atlantic wind? And is there not another inn at John o’ Groats to which you may bicycle if you choose (but so shall not I)? Is there not the nameless inn famous for its burgundy in Llanidloes? Is there no Unicorn in Machynlleth? Are there not in Dolgelly forty thousand curious inns and strong? And what of the Feathers at Ludlow, where men drink so often and so deeply after the extinguishing of fires, and of its sister inn at Ledbury? And what of the New Inn at Gloucester, which is older than the New College at Oxford or the New Bridge at Paris? And by the way, if Oxford itself have no true inns, are there not inns hanging like planets in a circle round the town? The inns of Eynsham, of Shillingford, of Dorchester, of Abingdon, the remarkable inn at Nuneham, and the detestable inn at Wheatley which fell from grace some sixty years ago, and now clearly stands for a mark of reprobation to show what inns may become, when, though possessed of free will and destined to eternal joy, they fail to fulfil their hostelarian destiny.﻿ ﻿… Yes, indeed, there are inns enough in the world among which to choose without being forced by evil fate or still more evil curiosity to pull out in the organ of the soul the deep but﻿—oh! the fast and inviolable﻿—the forbidden stops of resurrection and of accomplished loving. For no man may relive his youth, nor is love fruitful altogether to man.”
+
+*Grizzlebeard* (*musing*). “If it were not so far I should proceed this very night to the Station Hotel at York, which of all the houses I know is the largest and the most secure.”
+
+*The Poet*. “And I to the Fish, Dog, and Duck where the Ouse comes in to the Cam, or to the Grapes on the hills above Corbridge before you venture upon the loneliness of Northumberland; both excellent inns.”
+
+*Myself*. “But I, to the sign of the Lion, up on Arun, which no man knows but me. There should I approach once more the ancient riddle, and hear, perhaps, at last, the voices of the dead, and know the dooms of the soul.”
+
+===Chinese===
+「这世界不是到处还有别的客栈么？人可以在里面酣睡，醒来恍如新生。天堂不是替我们，像在天上缀星一样，在基督教世界的四野，缀满这一处处离群与安歇之点么？地角（Land's End）不是有一家客栈，你可以醒着躺在那里，享受一种比睡眠更妙的安息，听海浪拍打长船礁（Longships）、听大西洋的风么？约翰奥格罗茨（John o' Groats）不是也有一家，你高兴可以骑车去（我是不去的）？兰尼德洛斯（Llanidloes）那家无名客栈，不是以它的勃艮第酒出了名么？马汉莱思（Machynlleth）难道没有「独角兽」？多尔盖利（Dolgelly）难道没有四万家古怪而雄壮的客栈？还有勒德洛（Ludlow）的「羽毛」——熄灯号吹过之后，人们在那里喝得又勤又深——还有莱德伯里（Ledbury）它的姊妹店呢？还有格洛斯特（Gloucester）的「新客栈」呢——它比牛津的新学院、巴黎的新桥还要老！顺带一说，牛津城里既没有真客栈，城周四野不是缀满了像行星一样的客栈么？伊恩舍姆（Eynsham）的、希灵福德（Shillingford）的、多切斯特（Dorchester）的、阿宾登（Abingdon）的客栈，纳尼厄姆（Nuneham）那家非同寻常的客栈，还有惠特利（Wheatley）那家可憎的客栈——大约六十年前它失了恩典，如今分明立在那里充当堕落的标记，昭示客栈虽有自由意志、虽注定永福，一旦不履行为客之道的本分，会落得什么下场。……是了，当真，世上的客栈尽够挑的，犯不着被歹毒的命运、或者更歹毒的好奇心逼着，去灵魂的管风琴上，拉出那些深沉然而——哦！——那些牢固而不可侵犯的、被禁的音栓：复活的音栓，圆满之爱的音栓。因为没有人能重活他的青春，爱之于人，也从来结不出十全的果。」
+
+*灰胡子*（若有所思）：「若不是路太远，我今夜就要动身去约克（York）的车站旅馆——我认得的所有宅邸里，数它最大、最牢靠。」
+
+*诗人*：「我就去乌斯河汇入剑河处的『鱼狗鸭』，或者趁你还没冒险闯进诺森伯兰（Northumberland）的荒凉地界，先去科布里奇（Corbridge）山上的『葡萄』——两家都是顶好的客栈。」
+
+*我*：「我嘛，去阿伦河上游那挂着狮子招牌的地方，除了我没人知道。在那儿，我可以再一度走近那道古老的谜，或许还能终于听见死者的声音，知晓灵魂的劫数。」
+
+===Original===
+*The Sailor*. “You would all three do well. For inns are as men and women are, with character and fate infinitely diversified, and to one an old man goes for silence and repose, to another a younger man for adventure or for isolation, to a third a poet for no reason save to lay up a further store of peevish impotence, which is the food upon which these half-men commonly feed. So also there are inns coquettish, inns brutal, inns obvious, inns kindly, and inns strong﻿—each is for a mood. But as in every life there is one emotion which may not be touched and to which the common day is not sufficient, so with inns. For me one is thus sacred, which is that inn at Bramber. Thither therefore, as I think I have said before, I will not go.”
+
+*Myself*. “Now that all the affectation of your talk is spent, I may tell you that you might have saved your breath, for close at hand I know of a little house, empty but well furnished and full of stores for winter. Sailor﻿—I say this to you﻿—the Trolls are not my friends. Yet of such little houses all up and down the County I alone possess the keys. We will go, then, to this little house of mine, for it is not a mile across the water meadows.”
+
+This we did, and as we passed the wooden bridge we saw below us my little river, the river Adur, slipping at low tide towards the sea.
+
+===Chinese===
+*水手*：「你们三位去哪家都好。因为客栈同人一样，性情与命数千差万别：这一家，老人去图清静安歇；那一家，年轻人去寻奇遇或离群；第三家，诗人去——不为别的，只为再囤一点暴躁的无能，那是这班半吊子日常的口粮。客栈也还有卖弄风情的、粗野的、一眼见底的、和善的、雄强的——各家配各家的脾气。而正如每个人一生里都有一段碰不得的情感，寻常的白昼盛不下它，客栈也是如此。对我来说，就有一家这样的圣地，那就是布拉姆伯的那家客栈。所以那地方——我想我先前已经说过——我不去。」
+
+*我*：「如今你这番话的矫情也抖搂干净了，我不妨告诉你：你本可以省下这口气的。近在咫尺，我就认得一座小屋，空着，却陈设齐备，满囤着过冬的存粮。水手——这话是冲你说的——巨魔们可不是我的朋友。然而全郡上上下下这一座座小屋，钥匙唯独归我。那么，我们就去我这座小屋，穿过水草滩，用不了一英里。」
+
+我们照办了。过那座木桥时，我们望见脚下我的小河——阿杜尔河，正趁着落潮，悄悄滑向大海。
+
+---
+
+===Original===
+So we went on over the water meadows. It was very cold, and the moon rode over Chanctonbury in a clear heaven. We did not speak. We plodded on all four, in single file, myself leading, along the narrow path by the bare hedge-side. The frost had touched the grass, and the twigs of quickset were sharp in the moonlight like things engraved upon metal. We came out upon the Ashurst road. The mill was all sound in those days, and the arms of it stood against the sky. We walked abreast, but still in silence: the Poet slouched and Grizzlebeard let his stick trail along the ground, and even the Sailor had a melancholy air, though his strong legs carried him well. As for me I still pressed onwards a little ahead of the line, for I knew my goal near at hand, while for my three companions it was but an aimless trudge through the darkness after a long day’s journey. So did we near that little house which God knows I love as well as any six or seven little houses in the world.
+
+We came to the foot of a short hill: tall elms stood out against the sky a short way back from the road and beyond a little green. Beneath them shone the thatch of a vast barn, and next it a sight which I knew very well﻿ ﻿… the roof and chimney. I turned from the road to cross the green, and I took from my pocket a great key, and when my companions saw this their merriment returned to them, for they knew that I had found the shelter.
+
+Grizzlebeard said: “Look how all doors in the County open to you!”
+
+“Not all,” I answered, “but certainly four or five.”
+
+===Chinese===
+我们就这样走过水草滩。天很冷，月亮在一碧如洗的天上行过钱克顿伯里的头顶。我们谁也不说话。四个人排成一列纵队，我领头，沿光秃秃的树篱旁那条窄径跋涉。霜咬过草，绿篱的枝条在月光下锐利如镌刻在金属上的纹样。我们走上阿舍斯特的大路。那年月磨坊还完好无损，风车的翼板映着天。我们并肩走，却仍无言：诗人拖着步子，灰胡子任手杖曳在地上，连水手也带了几分郁郁，虽然他那双壮腿依旧走得带劲。至于我，仍旧走在队伍前面一点，因为我知道目标近在眼前；而我那三位同伴呢，这不过是长长一天路程之后、黑地里一段无谓的跋涉。就这样，我们临近了那座小屋——老天知道，我爱它，不下于世上随便哪六七座小屋。
+
+我们走到一座小山脚下：离大路不远、隔着一小片绿草地，高高的榆树衬着天。树底下闪着一座大谷仓的茅顶，谷仓旁边，是一样我再熟悉不过的东西……屋顶和烟囱。我离开大路去穿那片草地，从口袋里掏出一把大钥匙；同伴们一见这个，欢快劲儿又回来了，因为他们知道，宿处有了。
+
+灰胡子说：「瞧啊，全郡的门都朝你开！」
+
+「不是所有的，」我答，「不过四五扇总是有的。」
+
+===Original===
+I turned the key in the lock, and there, within, when I had struck a match, appeared the familiar room. The beam of the ceiling was a friend to me and the great down-fireplace inhabited the room. There, in that recess, lay on the dogs and the good pile of ashes, a faggot and four or five huge logs of cord wood, of oak from the clay of the Weald: I lit beneath all these a sheaf of verse I had carried about for months, but which had disappointed me, and the flames leapt up, in shape like leaves of holly. It was a good sight to see.
+
+With the fire humanity returned; we talked, we spread our hands; one pulled the curtains over the long low window of the room, another brought the benches near the blaze, benches with high backs and dark with age; another put the boards on the trestles before it; another lit two candles and stood them in their own grease upon the boards. We were in a new mood, being come out of the night and seeing the merriment of the fire.
+
+Next we would send to the Fountain for drink. For the inn of Ashurst is called the Fountain Inn. It is not the Fountain called the “Fount of Gold” of which it is written﻿
+
+===Chinese===
+我把钥匙转进锁孔，划亮一根火柴，里面那间熟识的屋子便显现出来。天花板的梁是我的老友，那座大敞口壁炉住满了整间屋子。那边凹室里，柴架和厚厚一堆灰烬上，躺着一捆柴和四五段大段木——威尔德黏土里长的橡木：我在这一切底下，点燃了一束我揣了几个月、却叫我失望了的诗稿，火苗腾起来，形状像冬青的叶子。那景象真好看。
+
+火一生，人情味也回来了；我们说话，摊开手掌烘烤；这个给屋子那扇低低的长窗拉上窗帘，那个把长凳搬近火边——高背的、年深日久颜色发黑的凳子；又一个在火前的条凳架上摆好桌板；再一个点起两支蜡烛，让它们立在自身淌下的烛油里，立在桌板上。我们从黑夜里走进来，看着火堆的欢腾，人人都换了一副心肠。
+
+接下来我们要打发人去「泉」打酒了。阿舍斯特的客栈就叫「泉客栈」。它可不是那口号称「黄金泉」的泉——关于那泉，书上写着
+
+===Original===
+> “This is that water from the Fount of Gold﻿—
+
+ Water of youth and washer out of cares.”
+
+The Fountain of Ashurst runs, by God’s grace, with better stuff than water.
+
+Nor is it that other Fountain which is called
+
+> “Fountain of years and water of things done.”
+
+For though there are honourable years round the Fountain of Ashurst, yet most certainly there are no regrets. It is not done for yet. Binge! Fountain, binge!
+
+===Chinese===
+> 『这就是那黄金泉里的水——
+
+ 青春之水，涤忧之露。』
+
+托上帝的恩，阿舍斯特这口泉里淌的，是比水更好的东西。
+
+它也不是另外那口唤作
+
+> 『岁月之泉，往事之水』
+
+的泉。因为阿舍斯特这泉四周虽绕着可敬的岁月，却绝对没有悔恨。它的营业还远没有到头。开闸！泉啊，开闸！
+
+===Original===
+Nor is it the Fountain of Vaucluse, nor that of Moulton Parva or Thames-head, which ran dry when George III died and has never run since: nor the Bandusian Spring. No, nor Helicon, which has been tapped so often that it gave out about thirty-five years ago, and has been muddy ever since.
+
+Nor is it of those twin fountains, of hot water the one and of cold the other, where the women of Troy were wont to wash their linen in the old days of peace ere ever Greek came to the land.
+
+No, it was none of these but the plain Fountain of Ashurst, and thither did we plan to send for bread and cheese and for ale with which this fountain flows.
+
+As for whom we should send, it was a selection. Not Grizzlebeard, out of the respect for age, but one of the other three. Not I, because I alone knew the house, and was busy arranging all, but one of the other two. Not the Poet, because, all suddenly, the Muse had him by the gullet and was tearing him. Already he was writing hard, and had verse almost ready for us, and said that this sort of cooking should not be disturbed.
+
+===Chinese===
+它也不是沃克吕斯（Vaucluse）的那口泉，不是小莫尔顿（Moulton Parva）或泰晤士河源（Thames-head）的那口——那口在乔治三世驾崩时干涸了，从此再没淌过；也不是班杜西亚泉（Bandusian Spring）。不，也不是赫利孔山（Helicon）——它被人凿了太多次，大约三十五年前就断流了，从此一直是浑的。
+
+它也不是那对孪生泉——一眼热水、一眼冷水——在希腊人还没来到那片土地、太平岁月的往昔，特洛伊的妇女们惯在那里浣洗她们的亚麻衣。
+
+不，这些都不是；它就是平平常常的阿舍斯特之泉。我们便打算打发人去那儿买面包、奶酪，还有这泉里淌的麦酒。
+
+至于打发谁去，那是要甄别的。不派灰胡子，出于敬老，那就在其余三位里挑。不派我，因为唯有我认得这屋子，正忙着张罗一切，那就在其余两位里挑。不派诗人，因为缪斯女神突然掐住了他的喉咙，正在撕扯他。他已经在奋笔疾书，诗差不多要给我们备好了，还说这种烹调文思是打搅不得的。
+
+===Original===
+Therefore it was the Sailor who was sent, though he hated the thought of the cold.
+
+He rose up and said: “When in any company one man is found more courageous and more merry, more manly, more just, and more considerate, stronger, wiser, and much more holy than his peers, very generous also, yet firm and fixed in purpose, of good counsel, kind, and with a wide, wide heart, then if (to mention smaller things) he is also of the most acute intelligence and the most powerful in body of them all, it is he that is made the drudge and the butt of the others.”
+
+With that he left us, carrying a great two gallon can, and soon returned with it full of Steyning ale, and as he put it down he said: “The Fountain runs, but not with common water. It shall become famous among Fountains, for I shall speak of it in rhyme.” Then he struck the Poet a hearty blow, and asked after the health of his poem.
+
+*The Poet*. “It is not quite completed.”
+
+*The Sailor* (*sitting down near the fire and pouring out the ale*). “It is better so! Let us have no filling up of gaps. Beware of perfection. It is a will-o’-the-wisp. It has been the ruin of many.”
+
+*Grizzlebeard*. “Is there a tune?”
+
+*The Poet*. “There is a sort of dirge.”
+
+*Myself*. “Begin to sing.”
+
+*The Poet*﻿
+
+===Chinese===
+于是派去的就是水手，虽然他一想到那寒气就深恶痛绝。
+
+他站起来说：「在任何一个团体里，倘若发现有这么一个人：比同侪更勇敢、更快活，更有男子气、更公正、更体贴，更强壮、更睿智，而且圣洁得多，还极慷慨，却又坚定不移、目标如一，善于谋划，心地仁厚，胸襟宽而又宽；那么（再提几件小节）倘若他还兼有全伙最敏锐的头脑和最强壮的体魄，那么，被大家抓来当苦力、当笑柄的，必定就是他。」
+
+说罢他提着一只两加仑的大壶走了，很快就拎着满满一壶斯泰宁麦酒回来；放下壶，他说：「这泉流淌着，淌的可不是寻常的水。它必将在诸泉之间成名，因为我要用韵文传扬它。」然后他朝诗人亲亲热热擂了一拳，问他那首诗贵恙。
+
+*诗人*：「还没有完全写完。」
+
+*水手*（在火边坐下，倒着麦酒）：「这样更好！咱们不求补全所有的窟窿。当心完美。那是个鬼火，毁掉的人可多了。」
+
+*灰胡子*：「有调子么？」
+
+*诗人*：「算是有一支挽歌。」
+
+*我*：「开唱吧。」
+
+*诗人*——
+
+===Original===
+> “Attend, my gentle brethren of the Weald,
+
+ Whom now the frozen field
+
+ Does with his caking shell your labour spurn,
+
+ And turn your shares and turn
+
+ Your cattle homeward to their lazy byres;”
+
+*The Sailor*. “Oh! Lord! It is a dirge! The man chaunts like old Despair on a fast day! Come let us﻿—”
+
+*Myself*. “No, the Poet must end; let him continue.”
+
+The Poet, when he had looked reproachfully at the Sailor, filled his lungs a little fuller than before, and went on:
+
+===Chinese===
+> 『听吧，威尔德温柔的弟兄们，
+
+ 如今冻硬的田垄
+
+ 结成硬壳，把你们的劳作撇下，
+
+ 且把犁铧转回，
+
+ 把牛群赶回它们慵懒的牛栏；』
+
+*水手*：「哦！主啊！真是挽歌！这人唱得像大斋日里的老『绝望』！来，咱们——」
+
+*我*：「不，诗人必须唱完；让他继续。」
+
+诗人怨怪地瞪了水手一眼，把肺叶灌得比先前更满些，接着唱：
+
+===Original===
+> “Your cattle homeward to their lazy byres;
+
+ Oh! gather round our fires
+
+ And point a stave or scald a cleanly churn
+
+ The while
+
+ With ritual strict and nice observance near,
+
+ We weave in decent rhyme
+
+ A Threnody for the Departing Year.”
+
+*The Sailor*. “‘Decent’ is bad; and you cannot have a threnody for something that is not dead.”
+
+*The Poet* (*continuing*)﻿
+
+===Chinese===
+> 『把牛群赶回它们慵懒的牛栏；
+
+ 哦！围拢到我们的火边，
+
+ 烤一支歌，或烫净一只奶桶，
+
+ 一面，
+
+ 以严格的仪轨和近旁的细谨，
+
+ 用端正的韵律，
+
+ 织一首岁暮挽歌，送别流年。』
+
+*水手*：「『端正』用得糟；再说，给还没死的东西唱挽歌，成什么话。」
+
+*诗人*（继续唱）——
+
+===Original===
+> “And you that since the weary world began,
+
+ Subject and dear to man,
+
+ Have made a living noise about our homes,
+
+ You cows and geese and pigs and sheep and all the crew
+
+ Of mice and coneys too
+
+ And hares and all that ever lurks and roams
+
+ From Harting all the way to Bodiam bend,
+
+ Attend!
+
+ It is a solemn time,
+
+ And we assembled here
+
+ Advance in honourable rhyme
+
+ With ritual strict and nice observance near
+
+ Our Threnody for the Departing Year.
+
+ The year shall pass, and yet again the year
+
+ Shall on our reeds return
+
+ The tufted reeds to hurrying Arun dear.﻿ ﻿…””
+
+Here the Poet stopped and looked at the fire.
+
+“Have you made an end?” said the Sailor with a vast affectation of solicitude.
+
+“I have stopped,” said the Poet, “but I have not finished.”
+
+“Why, then,” said the Sailor, “let me help you on,” and he at once began impromptu:
+
+===Chinese===
+> 『还有你们——自这劳苦的创世以来，
+
+ 于人亲近又可爱，
+
+ 在我们家宅四围弄出生动的声响：
+
+ 你们牛、鹅、猪、羊，还有那一整帮
+
+ 老鼠和穴兔，
+
+ 野兔，和一切潜行游荡的生灵，
+
+ 从哈廷直到博迪亚姆河湾，
+
+ 听真！
+
+ 这是庄重的时辰，
+
+ 我们聚在此间，
+
+ 以可敬的诗行向前，
+
+ 以严格的仪轨和近旁的细谨，
+
+ 唱我们的岁暮挽歌，送别流年。
+
+ 这一年将过去，而年复一年，
+
+ 还要回到我们的芦笛上——
+
+ 那丛丛芦苇，奔流的阿伦河所亲爱。……』」
+
+唱到这里，诗人停下，望着炉火。
+
+「你唱完了么？」水手装出老大一副关切的口气问。
+
+「我停下了，」诗人说，「可我还没唱完。」
+
+「那么，」水手说，「让我来帮你续上，」说着当场即兴唱了起来：
+
+===Original===
+> “As I was passing up your landing towns
+
+ I heard how in the South a goddess lay.”
+
+Then he added: “I can’t go on.”
+
+*The Poet*﻿
+
+> “She ends our little cycle with a pall.”
+
+*Grizzlebeard*. “Who does?”
+
+*The Poet*. “Why, that goddess of his; I shall put her in and make her wind it up. The Sailor is not the only man here who can compose offhand. I promise you﻿ ﻿…
+
+===Chinese===
+> 『当我行经你们一座座登岸的城镇，
+
+ 我听见南方躺着一位女神。』
+
+接着他补了一句：「我唱不下去了。」
+
+*诗人*——
+
+> 『她以一袭尸衣，终了我们小小的轮回。』
+
+*灰胡子*：「谁了结？」
+
+*诗人*：「嗬，他那位女神呗；我要把她添进去，让她来收梢。这里会即兴作诗的，可不是只有水手一个人。我告诉你……
+
+===Original===
+> “She ends our little cycle with a pall:
+
+ The winter snow﻿—the winter snow shall reverently fall
+
+ On our beloved lands,
+
+ As on Marana dead a winding sheet
+
+ Was laid to hide the smallness of her hands,
+
+ And her lips virginal:
+
+ Her virginal white feet.”
+
+When that dirge had sunk and they, as they sat or lay before the fire, had nodded one by one, sleep came upon them all three, weary with the long day’s going and the keenness of the air. They had in their minds, that All-Halloween as sleep took them, the Forest of the highland and the great Weald all spread below and the road downward into it, and our arrival beneath the nightly majesty of the Downs. They took their rest before the fire.
+
+But I was still wakeful, all alone, remembering All-Hallows and what dancing there was in the woods that night, though no man living might hear the music, or see the dancers go. I thought the fire-lit darkness was alive. So I slipped to the door very quietly, covering the latch with my fingers to dumb its noise, and I went out and watched the world.
+
+The moon stood over Chanctonbury, so removed and cold in her silver that you might almost have thought her careless of the follies of men; little clouds, her attendants, shone beneath her worshipping, and they presided together over a general silence. Her light caught the edges of the Downs. There was no mist. She was still frosty-clear when I saw her set behind those hills. The stars were more brilliant after her setting, and deep quiet held the valley of Adur, my little river, slipping at low tide towards the sea.
+
+---
+
+When I had seen all this I went back within doors, as noiselessly as I had come out, and I picked through the sleepers to my own place, and I wrapped myself in my cloak before the fire. Sleep came at last to me also; but that night dead friends visited me in dreams.
+
+===Chinese===
+> 『她以一袭尸衣，终了我们小小的轮回：
+
+ 冬雪——冬雪将虔敬地
+
+ 落在我们所爱的土地上，
+
+ 如同马拉纳（Marana）死后，一袭殓布
+
+ 遮住她小小的手，
+
+ 和她处女的唇：
+
+ 她处女般洁白的双足。』
+
+挽歌沉下去之后，他们或坐或躺在火前，一个个点起头来；长日的奔波和空气的凛冽使他们困乏，睡意落到了他们三人头上。在那个万圣节前夜，睡神收走他们时，他们心里装着的，是高地上的森林、铺展在脚下的大威尔德、下到林中去的路，和我们抵达唐斯丘陵夜幕下的威仪之前的这一程。他们在火前安歇了。
+
+可我还醒着，独自一人，想着诸圣节，想着那一夜林中正有着怎样的舞蹈——虽然活人听不见那音乐，也看不见舞者的行踪。我觉得火光照亮的黑暗是活的。于是我悄悄溜到门边，手指扣住门闩免得它出声，走出去，观望这个世界。
+
+月亮停在钱克顿伯里上方，银辉里那样超然、那样清冷，你几乎要以为她对人间的荒唐毫不在意；几朵小云——她的侍从——在她下方仰着她发亮；他们一同主持着一场普遍的寂静。她的光勾出唐斯丘陵的棱线。没有雾。我看着她落到那些山后时，依然是霜一般澄澈。她落下去之后，星星更亮了，深深的静谧笼罩着阿杜尔河谷——我的小河，正趁着落潮，悄悄滑向大海。
+
+---
+
+看罢这一切，我回到屋里，脚步轻得同出去时一样；我从睡着的人中间择路走回自己的位置，在火前裹上斗篷。睡意终于也落到了我头上；只是那一夜，死去的朋友们到我的梦里来看我。
+
 ## The First of November 1902 / 一九〇二年十一月一日
 
 ===Original===
@@ -3093,2163 +5268,6 @@ Full of these thoughts and greatly relieved by their metrical expression, I went
 
 > **Finis（全书终）**
 
-## The Thirtieth of October 1902 / 一九〇二年十月三十日
-
-===Original===
-There was still wind in the sky, and clouds shaped to it, and driving before it in the cold morning as we went up the lane by Scalands Gate and between the leafless woods; and still the road rose until we came to Brightling village, and there we thought that we would step into the inn and breakfast, for we had walked four miles, and all that way up hill we had hardly said a word one to the other.
-
-But when we were come into the inn we found there a very jovial fellow with a sort of ready smile behind his face, and eyes that were direct and keen. But these eyes of his were veiled with the salt of the sea, and paler than the eyes of a landsman would have been; for by the swing of his body as he sat there, and the ease of his limbs, he was a sailor. So much was very clear. Moreover, he had a sailor’s cap on with a shiny peak, and his clothes were of the sailor’s cut, and his boots were not laced but were pulled on, and showed no divisions anywhere.
-
-As we came in we greeted this man and he us. He asked us whence we had come; we said from Robertsbridge; he told us that for his part he had slept that night in the inn, and when he had had breakfast he was setting out again, and he asked us whither we were going. Then I said to him:
-
-“This older man and I have inclined ourselves to walk westward with no plan, until we come to the better parts of the county, that is, to Arun and to the land I know.”
-
-===Chinese===
-天上仍有风，云也随着风成了形，在清冷的早晨被风驱赶着；我们沿着斯卡兰兹门（Scalands Gate）旁的小径上行，穿行在落尽了叶子的树林之间；路一路攀升，直到我们来到布莱特林村。我们想，就在这儿进酒馆吃顿早餐吧——我们已经走了四英里，而这一路全是上坡，彼此几乎连一句话都没说过。
-
-可一进酒馆，我们就发现里面坐着个十分快活的人，脸上仿佛随时备着一副现成的笑意，眼睛直率而锐利。只是那双眼睛蒙着海盐的颜色，比陆地人的眼睛要淡些；再看他坐在那里的身姿摇摆、四肢的松弛自若，分明是个水手。这一点非常清楚。何况他头戴一顶帽檐发亮的水手帽，衣着是水手的式样，靴子不是系带的，而是套上去的，浑然不见一道接缝。
-
-我们进来时同这人打了招呼，他也招呼了我们。他问我们从哪里来；我们说从罗伯茨桥来；他告诉我们，他自己昨夜就宿在这酒馆里，吃过早餐便要重新上路，又问我们要往哪里去。我便对他说：
-
-「这位年长些的先生和我，打算信步往西走，不定什么计划，直到走进本郡更好的地段——也就是说，走到阿伦河，走到我熟悉的土地上去。」
-
-===Original===
-*The Sailor*. “Why, that will suit me very well.”
-
-*Grizzlebeard*. “How do you mean that will suit you very well?”
-
-*The Sailor*. “Why, I mean that it is my intention also to walk westward, for I have money in my pocket, and I think it will last a few days.”
-
-*Myself*. “Doubtless you have a ship in Portsmouth or in Southampton, which, if you come with us, you will join?”
-
-*The Sailor*. “No, nor in Bosham either, of which the song says, ‘Bosham that is by Selsea.’ There is no little ship waiting for me in Bosham harbour, but I shall fall upon my feet. So have I lived since I began this sort of life, and so I mean to end it.”
-
-*Grizzlebeard*. “It will not end as you choose.”
-
-===Chinese===
-*水手*：「嗬，那可正合我意。」
-
-*灰胡子*：「你说『正合我意』，是怎么个意思？」
-
-*水手*：「嗬，我是说，我也正打算往西走。我口袋里有钱，我寻思着还够花几天。」
-
-*我*：「想必你在朴次茅斯（Portsmouth）或南安普顿（Southampton）有条船？跟我们同行的话，你还要回船上报到？」
-
-*水手*：「没有。博沙姆（Bosham）也没有——歌里唱的那个『博沙姆，它挨着塞尔西（Selsea）』的博沙姆。博沙姆港里没有一条小船在等我，可我总能稳稳站住脚跟。自从过上这种日子，我就这么活着，也打算这么活到底。」
-
-*灰胡子*：「这事可不会照你挑的那样收场。」
-
-===Original===
-When I had asked for breakfast for us two as well as for him, I said to the Sailor, “If you are to walk with us, by what name shall we call you?”
-
-“Why that,” said the Sailor, “will depend upon what name you bear yourselves.”
-
-“Why,” said I, “this older man here is called Grizzlebeard. It is not his family’s name, but his own, and as for myself, my name is Myself, and a good name too﻿—the dearest sounding name in all the world.”
-
-“Very well,” said the Sailor, pulling his chair up to the table and pouring himself out a huge great bowl of tea, “then you may call me Sailor, which is the best name in the world, and suits me well enough I think, for I believe myself to be the master sailor of all sailors, and I have sailed upon all the seas of the world.”
-
-*Grizzlebeard*. “I see that you will make a good companion.”
-
-*The Sailor*. “Yes, for as long as I choose; but you must not be surprised if I go off by this road or by that at any hour, without your leave or any other man’s; for so long as I have money in my pocket I am determined to see the world.”
-
-===Chinese===
-我给我们两人也照他那样点了早餐，然后对水手说：「你若要同我们一起走，我们该拿什么名字称呼你？」
-
-「嗬，那个嘛，」水手说，「得看你们自己顶的是什么名字。」
-
-「是这样，」我说，「这位年长的先生叫灰胡子。这不是他的家姓，是他自己的名字；至于我，我的名字叫『我』（Myself），也是个好名字——全世界听上去最亲的名字。」
-
-「那好，」水手说着，把椅子拉到桌前，给自己斟了满满一大碗茶，「那你们就叫我水手（Sailor）吧，这是全世界最好的名字，我想同我也般配得很，因为我认为自己是水手中的水手头一名，天下的海我全都航行过。」
-
-*灰胡子*：「我看你会是个好同伴。」
-
-*水手*：「是啊，只要我愿意，多久都行；可无论哪个时辰，我若打这条道或那条道溜了——不必经你们准、也不必经任何人准——你们可别惊讶；只要口袋里还有钱，我就拿定了主意要看遍这个世界。」
-
-===Original===
-*Myself*. “We are well met, Sailor, you and Grizzlebeard and I in this parish of Brightling, which, though it lies so far from the most and the best of our county, is in a way a shrine of it.”
-
-*Grizzlebeard*. “This I never heard of Brightling, but of Hurstmonceaux.”
-
-*Myself*. “There may be shrines and shrines on any land, and sanctities of many kinds. For you will notice, Grizzlebeard, or rather you should have noticed already, having lived so long, that good things do not jostle.”
-
-*The Sailor*. “But why do you say this of Brightling? Is it perhaps because of these great folds of woods which are now open to the autumn and make a harp to catch the wind? Certainly if I’d woken here from illness or long sleep I should know by the air and by the trees in what land I was.”
-
-*Grizzlebeard*. “No, he was thinking of the obelisk which draws eyes to itself from Sussex all around.”
-
-*Myself*. “I was thinking of something far more worthy, and of the soul of a man. For do you not note the sign of this inn by which it is known?”
-
-===Chinese===
-*我*：「水手，我们相逢得正好——你、灰胡子和我，在布莱特林这个教区。这地方虽然离我们郡里最精华的地段那么远，在某种意义上却是郡里的一处圣地。」
-
-*灰胡子*：「布莱特林是圣地，这话我从没听说过；听说过的倒是赫斯特蒙索（Hurstmonceaux）。」
-
-*我*：「任何土地上都可能有各色各样的圣地，各色各样的神圣。灰胡子，你会留意到——或者说，活了这么久，你早该留意到了——好东西是互不推挤的。」
-
-*水手*：「可你凭什么这么说布莱特林？莫不是因为这些大褶皱般的树林，如今向秋天敞开，成了一架迎风的竖琴？不用说，我若在这儿大病初醒或长眠方起，光凭这空气、这树，就知道自己身在何方了。」
-
-*灰胡子*：「不是，他想的是那座方尖碑——萨塞克斯四面的眼睛都被它引了过去。」
-
-*我*：「我想的是一件远更值得的事，想的是一个人的灵魂。你们没注意这家酒馆赖以成名的招牌么？」
-
-===Original===
-*The Sailor*. “Why, it is called ‘The Fuller’s Arms’; there being so many sheep I take it, and therefore so much wool and therefore fulling.”
-
-*Myself*. “No, it is not called so for such a reason, but after the arms or the name of one Fuller, a squire of these parts, who had in him the Sussex heart and blood, as had Earl Godwin and others famous in history. And indeed this man Fuller deserves to be famous and to be called, so to speak, the very demigod of my county, for he spent all his money in a roaring way, and lived in his time like an immortal being conscious of what was worth man’s while during his little passage through the daylight. I have heard it said that Fuller of Brightling, being made a Knight of the Shire for the County of Sussex in the time when King George the Third was upon the throne, had himself drawn to Westminster in a noble great coach, with six huge, hefty, and determined horses to draw it, but these were not of the Sussex breed, for there is none. And he﻿—”
-
-===Chinese===
-*水手*：「嗬，它叫『富勒纹章』（The Fuller's Arms）呀；我猜是因为此地羊多，羊毛便多，漂洗呢布的行当便多。」
-
-*我*：「不是，它得这个名，不是为这样的缘故，而是随了一位富勒（Fuller）的纹章或姓氏——此人是本地的一位乡绅，身上流着萨塞克斯的心与血，一如历史上的戈德温伯爵（Earl Godwin）及其他名人。说真的，这位富勒先生理应名垂后世，堪称——不妨这么说——我们郡的半神：他花钱花得轰轰烈烈，活得像一位不朽者，深知人在白日之下短短一程中什么才值得。我听说，布莱特林的富勒在乔治三世在位的年代当选为萨塞克斯郡的郡选议员，坐上一驾堂皇的大马车，由六匹高大、壮实、意志坚定的马拉着，让人一路拉去威斯敏斯特——只是那几匹马并非萨塞克斯品种，因为萨塞克斯根本没有本地的马种。而他——」
-
-===Original===
-*Grizzlebeard*. “You say right that they were not ‘Sussex horses,’ for there are only two things in Sussex which Sussex deigns to give its name to, and the first is the spaniel, and the second is the sheep. Note you, many kingdoms and counties and lands are prodigal of their names, because their names are of little account and in no way sacred, so that one will give its name to a cheese and another to a horse, and another to some kind of ironwork or other, and another to clotted cream or to butter, and another to something ridiculous, as to a cat with no tail. But it is not so with Sussex, for our name is not a name to be used like a label and tied on to common things, seeing that we were the first place to be created when the world was made, and we shall certainly be the last to remain, regal and at ease when all the rest is very miserably perishing on the Day of Judgment by a horrible great rain of fire from Heaven. Which will fall, if I am not mistaken, upon the whole earth, and strike all round the edges of the county, consuming Tonbridge, and Appledore (but not Rye), and Horley, and Ockley, and Hazelmere, and very certainly Petersfield and Havant, and there shall be an especial woe for Hayling Island; but not one hair of the head of Sussex shall be singed, it has been so ordained from the beginning, and that in spite of Burwash and those who dwell therein.”
-
-===Chinese===
-*灰胡子*：「你说对了，它们不是『萨塞克斯马』，因为萨塞克斯只肯把自己的名字赐给两样东西：头一样是西班牙猎犬，第二样是羊。你们注意，多少王国、多少郡县、多少土地，都大手大脚地挥霍自己的名字，因为它们的名字本就无足轻重，全无神圣可言：这个把名字给了一种奶酪，那个给了一种马，又一个给了某种铁器，还有一个给了凝脂奶油或黄油，再一个给了什么可笑的东西，比如一种没有尾巴的猫。萨塞克斯却不然：我们的名字不是当标签用的，不能随手拴在寻常物件上——须知创世之时，我们是最先受造的地方；万物终结之日，我们也必是最后留存的地方，当其余的一切都在审判之日被天上下起的可怕大火雨烧得凄惨无比时，我们仍将王气安然。那场火雨，倘若我没有弄错，将落在整个大地上，绕着本郡四缘烧一圈，烧掉汤布里奇（Tonbridge）、阿普尔多尔（Appledore，但烧不到拉伊〔Rye〕）、霍利（Horley）、奥克利（Ockley）、黑泽尔米尔（Hazelmere），还必定烧掉彼得斯菲尔德（Petersfield）和哈文特（Havant）；海灵岛（Hayling Island）还要特受一场灾殃；但萨塞克斯头上一根头发也烤不焦——开天辟地以来就这样定下了，哪怕伯沃什（Burwash）和住在伯沃什里的人，也奈何不得。」
-
-===Original===
-*Myself*. “Now you have stopped me in the midst of what I was saying about Fuller, that noble great man sprung from this noble great land.”
-
-*The Sailor*. “You left him going up to Westminster in a coach with six great horses, to sit in Parliament and be a Knight of the Shire.”
-
-*Myself*. “That is so, and, God willing, as he went he sang the song ‘Golier! Golier!’ and I make little doubt that until he came to the Marches of the county, and entered the barbarous places outside, great crowds gathered at his passage and cheered him as such a man should be cheered, for he was a most noble man, and very free with all good things. Nor did he know what lay before him, having knowledge of nothing so evil as Westminster, nor of anything so stuffy or so vile as her most detestable Commons House, where men sit palsied and glower, hating each other and themselves: but he knew nothing yet except broad Sussex.”
-
-===Chinese===
-*我*：「得，你把我正讲着的富勒拦腰打断了——那位从这片高贵大地上长出来的高贵大人物。」
-
-*水手*：「你讲到他坐着六匹大马拉的马车上威斯敏斯特去，进议会当郡选议员。」
-
-*我*：「正是如此。而且，托上帝的福，他一路走着，一路唱着那支『戈利耶！戈利耶！』的歌。我毫不怀疑，直到他抵达本郡的边陲、进入外面那些蛮荒之地以前，大队的人群都聚在他经过的路旁，照着这样一个人应得的规格为他欢呼，因为他是个顶顶高贵的人，出手散尽一切好东西。他也不知道前面等着他的是什么，因为他从来不识比威斯敏斯特更坏的东西，更不识比那座最可憎的下议院更憋闷、更下流的地方——在那里面，人们瘫坐着怒目相视，彼此相恨，也恨自己：他那时还什么都不懂，只懂得开阔的萨塞克斯。」
-
-===Original===
-“Well then, when he had come to Westminster, very soon there was a day in which the Bigwigs would have a debate, all empty and worthless, upon Hot Air, or the value of nothingness; and the man who took most money there out of the taxes, and his first cousin who sat opposite and to whom he had promised the next wad of public wealth, and his brother-in-law and his parasite and all the rest of the thieves had begun their pompous folly, when great Fuller arose in his place, full of the South, and said that he had not come to the Commons House to talk any such balderdash, or to hear it, but contrariwise proposed, then and there, to give them an Eulogy upon the County of Sussex, from which he had come and which was the captain ground and head county of the whole world.”
-
-“This Eulogy he very promptly and powerfully began, using his voice as a healthy man should, who will drown all opposition and who can call a dog to heel from half a mile away. And indeed though a storm rose round him from all those lesser men, who had come to Westminster, not for the praise or honour of their land, but to fill their pockets, he very manfully shouted and was heard above it all, so that the Sergeant-at-Arms grew sick with fear, and the Clerk at the Table wished he had never been born. But the Speaker, whose business it is to keep the place inane (I do not remember his name, for such men are not famous after death), stood up in his gown and called to Fuller that he was out of order. And since Fuller would not yield, every man in the House called out ‘Order!’ eight or nine hundred times. But when they were exhausted, the great Fuller, Fuller of Brightling, cried out over them all:”
-
-===Chinese===
-「于是，等他到了威斯敏斯特，很快便碰上一个日子：大人物们要开一场辩论，题目是『热空气』，或者说『虚无的价值』，空空如也、一文不值；那个从税款里捞钱捞得最多的人、他对面坐着的那位堂兄弟（下一口公家的肥水已许给了他）、他的连襟、他的清客，连同其余的窃贼们，正开始他们煞有介事的蠢行——这时，伟大的富勒从座位上站起身来，满腔的南方气概，说他到下议院来，不是来讲这种屁话的，也不是来听这种屁话的；恰恰相反，他当场提议，要向诸位献上一篇《萨塞克斯郡颂》——他正是从那个郡来的，而那个郡是全世界的首领之地、头等大郡。」
-
-这篇颂歌他立刻气势磅礴地开了头，用嗓子用得像健康人该用的那样——足以淹没一切反对之声，隔着半英里就能唤狗回脚边。果然，虽然四周那些小人掀起了一场风暴——他们来威斯敏斯特，原不为颂扬故土，只为往腰包里塞钱——他仍然豪迈地大声宣讲，压过了全场，喊得那警卫官恐惧得直犯恶心，议事桌旁的书记官恨不得自己没生到这世上。可那位议长——他的职分就是让这地方保持空洞（我记不得他的名字，这种人死后是不出名的）——穿着长袍站起来，对富勒喝道他违反了议事规则。富勒既不肯让步，全院的人便齐声高喊「秩序！」喊了八九百遍。等他们喊累了，伟大的富勒，布莱特林的富勒，朝他们全体大喝一声：
-
-===Original===
-“ ‘Do you think I care for you, you insignificant little man in the wig? Take that!’ And with these words he snapped his fingers in the face of the bunch of them, and walked out of the Commons House, and got into his great coach with its six powerful horses, and ordering their heads to be set southwards he at last regained his own land, where he was received as such a man should be, with bells ringing and guns firing, little boys cheering, and all ducks, hens, and pigs flying from before his approach to the left and to the right of the road. Ever since that day it has been held a singular honour and one surpassing all others to be a squire of Brightling, but no honour whatsoever to be a member of the Commons House. He spent all his great fortune upon the poor of Sussex and of his own parish, bidding them drink deep and eat hearty as being habits the best preservative of life, until at last he also died. There is the story of Fuller of Brightling, and may we all deserve as well as he.”
-
-*The Sailor*. “The great length of your story, Myself, has enabled me to make a very excellent breakfast, for which I shall pay, bidding you and Grizzlebeard pay each for your own, as is the custom of the parish where I was born, and one I hope you will admire while I still have cash, but forget when I have spent it. And if in talking so much you have eaten little, I cannot help it, but I must take the road.”
-
-===Chinese===
-「『你们以为我稀罕你们么，你这个戴假发的小不点儿？接招！』说罢，他对着他们那一伙人劈面打了个响指，扬长走出下议院，登上他那驾六匹壮马的大车，吩咐马头朝南，终于回到了他自己的土地。在那里，人们照着这样一个人应得的规格迎接他：钟声齐鸣，枪炮齐响，孩童欢呼，鸭子、母鸡和猪纷纷在大路左右躲开他的来路。自那日起，做布莱特林的乡绅被尊为独一无二的殊荣、压倒一切的荣耀，而做下议院的议员则一文钱体面也没有。他把万贯家财尽数散给了萨塞克斯和他自己教区的穷人，嘱咐他们开怀畅饮、大口吃饭，说这样的习惯最是保命养身，直到他自己也溘然长逝。这就是布莱特林的富勒的故事，愿我们人人都能有他那样的福分。」
-
-*水手*：「『我』，你这故事讲得够长，正好容我美美地吃了一顿早餐。这顿我来会账，请你和灰胡子各付各的——这是我出生的那个教区的规矩。趁我还有现钱，望你们赏识这条规矩；等我花光了，就请把它忘掉。至于你们光顾说话、吃得少，那可怪不得我，我可要上路了。」
-
-===Original===
-So saying the Sailor rose up and wiped his lips very carefully with his napkin, and put down a sum of money upon which he had agreed with the landlord, and we also paid for ourselves, and then we all three set out under the high morning for Heathfield, and were ready to talk of Jack Cade (who very nearly did for the rich, but who most unfortunately came by a knock on the head in these parts), when we perceived upon the road before us a lanky fellow, moving along in a manner quite particular to men of one sort throughout the world, men whose thoughts are always woolgathering, and who seem to have no purpose, and yet in some way are by the charity of their fellows kept fed and clothed.
-
-“Mark you that man,” said Grizzlebeard, “for I think we can make him of our company, and if I am not mistaken he shall add to it what you (speaking to the Sailor) and Myself there, and I also lack. For this morning has proved us all three to be cautious folk, men of close speech and affectation, knaves knowing well our way about the world, and careful not to give away so much as our own names: skinflints paying each his own shot, and in many other ways fellows devoted to the Devil. But this man before us, if I mistake not, is of a kind much nearer God.”
-
-===Chinese===
-水手说着便站起身，仔仔细细用餐巾抹了嘴唇，往桌上放下一笔同店主讲定了的钱，我们也各自付了账。随后我们三人就在高旷的晨空下出发，往希思菲尔德（Heathfield）去，正要聊起杰克·凯德（Jack Cade）——那人差一点就把富人们料理干净了，可惜最不幸的是，就在这一带吃了脑袋上一记闷棍——这时我们瞥见前面路上有个瘦长条的家伙，走路的做派普天下只有一种人如此：那种人心思永远在云里雾里放羊，仿佛毫无目的，却又不知怎么的，靠同类的慈悲周济，总有得吃、有得穿。
-
-「你们留意那个人，」灰胡子说，「我想我们能把他收进我们一伙。要是我没看错，他会给我们添上一样东西——一样你（这是对水手说）、那边的『我』，还有我本人都欠缺的东西。因为今天上午已经证明了，我们三个全是精明谨慎的角色：说话滴水不漏、装腔作势，是深谙世道的老滑头，连自己的名字都不肯白送人；是各付各账的抠门儿；还在许多别的方面，是甘心侍奉魔鬼的家伙。但我们前面这个人，要是我没看错，倒是跟上帝亲近得多的一类。」
-
-===Original===
-As Grizzlebeard said this, we watched the man before us more closely, and we saw that as he walked his long limbs seemed to have loose joints, his arms dangled rather than swang, he steered no very straight course along the road, and under his felt hat with its narrow brim there hung tawny hair much too long, and in no way vigorous. His shirt was soft, grey and dirty, and of wool, and his collar made one with it, the roll of which just peeped above his throat, and his coat was of velveteen, like a keeper’s, but he was not like a keeper in any other way, and no one would have trusted him with a gun.
-
-“Who knows but this thing may be an artist?” said the Sailor to me in an awed voice, as we came nearer.
-
-*Myself*. “I do not think so. An artist would not be so nonchalant. Even in youth their debts oppress them, and they make certain fixed and firm gestures, for they are men that work with their hands. But this thing is loose hung, and though I will make certain he has debts, I will be certain also that he cares nothing for them, and could not tell you their amount to within half of the true total.”
-
-By this time, since we walked steadily, and he shambling, as I have said, we had nearly come up with him, and we heard him crooning to himself in a way that might have irritated any weary listener, for the notes of his humming were not distinct at all, and he seemed to care little where the tune began or ended. Then we saw him stop suddenly, pull a pencil out of some pocket or other, and feel about in several more for paper as we supposed.
-
-“I am right,” said Grizzlebeard in triumph. “He is a Poet!”
-
-Hearing our voices for the first time the youth turned slowly round, and when we saw his eyes we knew indeed that Grizzlebeard was right. His eyes were arched and large as though in a perpetual surprise, and they were of a warm grey colour. They did not seem to see the things before them, but other things beyond; and while the rest of his expression changed a little to greet us, his eyes did not change. Moreover they seemed continually sad.
-
-===Chinese===
-灰胡子说着，我们便把前面那人打量得更仔细了：只见他走路时长手长脚仿佛关节松脱，双臂是悬荡而不是摆动，沿路走得歪歪扭扭；窄檐毡帽底下垂着黄褐色的头发，长得过了头，毫无生气。他的衬衫软塌塌、灰扑扑、脏兮兮，是羊毛的，领子与衫身连成一片，领卷刚刚露出喉头一线；外衣是棉绒的，像守林人的款式，可其他方面没有一处像守林人，谁也不敢把枪交到他手里。
-
-「谁知道呢，这玩意儿莫不是个艺术家？」走近时，水手压着嗓子敬畏地对我说。
-
-*我*：「我看不是。艺术家不会这么心不在焉。他们哪怕年轻轻的，债务也压在心头，手势也固定而果断，因为他们是靠双手吃饭的人。可这玩意儿浑身松弛；虽然我可以断定他有债，我同样可以断定他对债毫不上心——你问欠了多少，他说出的数目连真数的一半都够不上。」
-
-这时，我们走得稳，他走得趔趄——如我方才所说——我们几乎要追上他了，听见他在哼哼唧唧地自吟自唱，那腔调足以把任何疲惫的听者惹恼：哼出的调子全然不清不楚，他也不大理会曲子从何处起、在何处收。接着我们看见他猛地站住，从某个口袋里摸出一支铅笔，又在另外几个口袋里摸索，我们猜是找纸。
-
-「我说对了吧，」灰胡子得意地说，「他是个诗人！」
-
-那青年第一次听见我们的声音，缓缓转过身来；一看到他的眼睛，我们就知道灰胡子果然说对了。他的眼睛拱起而大，仿佛永远惊诧着，是暖灰色的。那双眼似乎看不见眼前的东西，只看见更远处的另一些东西；他脸上其余的部分为招呼我们略略变了变，眼睛却纹丝不变。而且那双眼似乎永远含着悲伤。
-
-===Original===
-Before any of us could address this young man, he asked suddenly for a knife.
-
-“Do you think it safe to let him have one?” said the Sailor to me.
-
-“It is to sharpen this pencil with,” said the stranger, putting forth a stub of an HB much shorter than his thumb. He held it forward rather pitifully and uncertainly, with its blunt, broken point upwards.
-
-“You had better take this,” said Grizzlebeard, handing him a pencil in better condition. “Have you no knife of your own?”
-
-“I have lost it,” said the other sadly. His voice was mournful as he said it, so I suppose it had been his friend.
-
-*Grizzlebeard*. “Well, take mine and write down quickly what you had to write, for such things I know by my own experience to be fugitive.”
-
-===Chinese===
-我们谁还没来得及同这青年搭话，他倒突然开口借刀子。
-
-「你看借给他一把，安全么？」水手对我说。
-
-「是削这支铅笔用的。」那陌生人说着，伸出比他拇指还短得多的一截 HB 铅笔头。他把铅笔递向前来，姿态颇为可怜、颇没把握，钝而断的笔尖朝上。
-
-「你还是拿这支吧，」灰胡子递给他一支囫囵些的铅笔，「你自己没有刀吗？」
-
-「我丢了。」对方悲哀地说。他说这话时嗓音凄惶，所以我猜那把刀本是他的朋友。
-
-*灰胡子*：「那么拿我的去，快把你要写的写下来——这种东西最是容易飞走，我自己是有切身体会的。」
-
-===Original===
-The stranger looked at him a moment and then said:
-
-“I have forgotten what I was going to say﻿ ﻿… I mean, to write.”
-
-*The Sailor* (*with a groan*). “He has forgotten his own name!” (*Then more loudly*),
-
-“Poet! Let us call you Poet, and come your way with us. We will look after you, and in return you shall write us verse: bad verse, oughly verse into which a man may get his teeth. Not sloppy verse, not wasty, pappy verse; not verse blanchified, but strong, heavy, brown, bad verse; made up and knotty; twisted verse of the fools. Such verse as versifiers write when they are moved to versifying by the deeper passions of other men, having themselves no facilities with the Muse.”
-
-*The Poet*. “I do not understand you.”
-
-But Grizzlebeard took his arm affectionately, as though he were his father, and said, “Come, these men are good-natured enough, but they have just had breakfast, and it is not yet noon, so they are in a hunting mood, and for lack of quarry hunt you. But you shall not reply to them. Only come westward with us and be our companion until we get to the place where the sun goes down, and discover what makes it so glorious.”
-
-===Chinese===
-陌生人望了他片刻，说道：
-
-「我忘了我要说什么了……我是说，要写什么了。」
-
-*水手*（哼了一声）：「他连自己的名字都忘了！」（随即嗓门放大）
-
-「诗人！我们就叫你诗人，跟我们一道走你的路吧。我们照应你，作为报答，你给我们写诗：坏诗，丑硬得能让人咬出牙印来的诗。不要软塌塌的诗，不要稀汤烂糊的诗；不要漂白过的诗，要强劲、厚重、棕褐色的坏诗；编得紧、疙瘩多的；蠢人们的歪扭诗。就是那种打油匠自己跟缪斯女神打不来交道、却被旁人更深的激情撩拨得诗兴大发时写出来的诗。」
-
-*诗人*：「我不明白你的意思。」
-
-灰胡子却慈爱地挽住他的胳膊，仿佛当了他的父亲，说道：「来吧，这两位心地不坏，只是刚吃过早饭，天又还没到晌午，正犯着打猎的兴头，没有猎物，便拿你围猎。可你别理他们的茬。只管跟我们往西走，做我们的同伴，一直走到太阳落山的地方，去看看是什么把那儿照得那样壮丽。」
-
-===Original===
-On hearing this the Poet was very pleased. He had long desired to find that place, and said that he had been walking towards it all his life. But he confessed to us a little shamefacedly that he had no money, except three shillings and a French penny, which last someone had given him out of charity, taking him for a beggar a little way out of Brightling that very day.
-
-“If, however,” he said, “you are prepared to pay for me in all things no matter what I eat or drink or read or in any other way disport myself, why, I shall be very glad to drive that bargain with you.”
-
-*Myself*. “Poet! That shall be understood between us! And you shall order what you will. You shall not feel constrained. It is in the essence of good fellowship that the poor man should call for the wine, and the rich man should pay for it.”
-
-“I am not a poor man,” said the Poet in answer to me gently, “only I have forgotten where I left my money. I know I had three pounds yesterday, but I think I paid a sovereign for a shilling beyond Brede, and, in Battle (it must have been) I forgot to pick up my change. As for the third pound it may turn up, but I have looked for it several times this morning, and I am beginning to fear that it is gone.﻿ ﻿… Now I remember it!”
-
-*The Sailor*. “What? More luck? Be certain of this much! We will not turn backwards for your one pound or for five of them.”
-
-*The Poet*. “No, not that. When I said ‘I remember,’ I meant something else. I meant the line I had in my head as you came along and changed my thoughts.”
-
-===Chinese===
-诗人听了这话非常高兴。他早就渴望找到那个地方，说他一辈子都在朝那儿走。可他有点不好意思地向我们坦白：他身无分文，只有三先令和一枚法国小铜板——那枚铜板是别人行善给的，就在当天，在出布莱特林不远的地方，人家把他当成了叫花子。
-
-「不过，」他说，「倘若你们打算替我付一切账——不论我吃喝什么、读什么、用什么法子消遣——嗬，那我可太乐意同你们做这笔交易了。」
-
-*我*：「诗人！这一点咱们就说定了！你爱点什么只管点，不必拘束。穷朋友点酒、富朋友付账，这才是好交情的精髓。」
-
-「我可不是穷人，」诗人温温和和地答我，「我只是忘了把钱搁哪儿了。我记得昨天还有三英镑，可我想在过了布雷德（Brede）的地方，我用一枚一镑金币付了一先令的账；在贝特尔（Battle，想必是那儿），我又忘了拿找头。至于第三镑，它兴许会冒出来，可今天早晨我找了好几回了，我开始担心它是没了。……哦，我想起来了！」
-
-*水手*：「什么？又发财了？这话可说死了！为你那一英镑，就是五英镑，我们也不往回走。」
-
-*诗人*：「不，不是那个。我说『想起来了』，是想起了别的。是你们走过来、打乱我念头之前，我脑子里装着的那行诗。」
-
-===Original===
-*The Sailor*. “I do not want to hear it.”
-
-*The Poet*. “It was,
-
-> ‘I wonder if these little pointed hills’﻿ ﻿…”
-
-*Grizzlebeard*. “Yes, and what afterwards?”
-
-*The Poet* (*a little pained*). “Nothing, I am afraid.” He waved his hands limply towards the north. “But you will perceive that the little hills are pointed hereabouts.”
-
-*The Sailor*. “I never yet thanked my parents for anything in my life, but now I thank them for that which hitherto has most distressed me, that they set me to the hard calling of the sea. For if I had not been apprenticed, Bristol fashion, when I was a child to a surly beast from Holderness, I might have been a Poet, by the wrath of God.”
-
-===Chinese===
-*水手*：「我不想听。」
-
-*诗人*：「那句子是，
-
-> 『不知这些尖尖的小山丘』……」
-
-*灰胡子*：「好，往下呢？」
-
-*诗人*（有点难过）：「恐怕没有了。」他把手无力地朝北边挥了挥。「不过诸位看得出来，这一带的小山，倒真是尖的。」
-
-*水手*：「我这辈子还从没谢过我爹娘什么，如今倒要谢谢他们给我的那件至今最叫我苦不堪言的事——把我送上吃海上饭这行苦营生。因为倘若小时候没有规规矩矩地被送去给一个霍德内斯（Holderness）来的凶汉子当学徒，托上帝的怒，我说不定就成了个诗人。」
-
-===Original===
-*Grizzlebeard*. “Do not listen to him, Poet, but see! We have come into Heathfield. I think it is time either to eat or drink or do both, and to consider our companionship joined, and the first stage of our journey toward the West accomplished.”
-
-Now in those days Heathfield was a good place for men, and will be again, for this land of Sussex orders all things towards itself, and will never long permit any degradation.
-
-So we sat down outside the village at the edge of a little copse, which was part of a rich man’s park, and we looked northward to the hill of Mayfield, where St. Dunstan pulled the Devil by the nose; and they keep the tongs wherewith he did it in Mayfield to this day.
-
-Now as the story of the way St. Dunstan pulled the Devil by the nose has, in the long process of a thousand years, grown corrupt, distorted, and very unworthily changed from its true original, and as it is a matter which every child should know and every grown man remember for the glory of religion and to the honour of this ancient land, I will set it down here before I forget it, and you shall read it or no, precisely as you choose.
-
-===Chinese===
-*灰胡子*：「别听他的，诗人。看，我们进希思菲尔德了。我看时候到了：该吃点什么，或者喝点什么，或者又吃又喝，好宣告我们结伴已成，西行第一程也已功德圆满。」
-
-要知道，那时候的希思菲尔德是个适合人生存的好地方，日后还会再好起来，因为萨塞克斯这片土地自会调度万物归于它自己，绝不容许任何堕落长久。
-
-于是我们在村外一座小杂树林边上坐下——树林原是某位阔人的园产——朝北望着梅菲尔德（Mayfield）的山丘，圣邓斯坦（St. Dunstan）就是在那儿揪了魔鬼的鼻子；他干这事用的那把火钳，至今还保存在梅菲尔德。
-
-要知道，圣邓斯坦如何揪魔鬼鼻子的故事，在千年的流转里已经变得讹误、歪曲，背离真本，改得极不相称；而这故事，为了宗教的荣耀、为了这片古老土地的光荣，每个孩子都该知道，每个成人都该铭记。所以趁我还没忘，就在这儿把它记下来；读或不读，全随你的便。
-
-===Original===
-St. Dunstan, then, who was a Sussex man (for he was born a little this side of Ardingly, whatever false chroniclers may say against it, and was the son of Mr. Dunstan of the Leas, a very honest man), St. Dunstan, I say, having taken orders, which was his own look out, and no business of ours, very rapidly rose from subdeacon to deacon, and from deacon to priest, and from priest to bishop, and would very certainly have risen to be pope in due time, had he not wisely preferred to live in this dear county of his instead of wasting himself on foreigners.
-
-Of the many things he did I have no space to tell you (and as it is, my story is getting longer than I like﻿—but no matter), but one chief thing he did, memorable beyond all others. Yes, more memorable even than the miracle whereby he caused a number of laymen to fall, to his vast amusement but to their discomfiture, through the rotten flooring of a barn. And this memorable thing was his pulling of the Devil by the nose.
-
-For you must know that the Devil, desiring to do some hurt to the people of Sussex, went about asking first one man, then another, who had the right of choice in it, and every one told him St. Dunstan. For he was their protector, as they knew, and that was why they sent the Devil to him, knowing very well that he would get the better of the Fiend, whom the men of Sussex properly defy and harass from that day to this, as you shall often find in the pages of this book.
-
-===Chinese===
-那么，圣邓斯坦本是萨塞克斯人（因为不管那些编瞎话的编年史家怎么说三道四，他生在离阿丁利（Ardingly）不远、偏向这一侧的地方，是利亚斯（the Leas）的邓斯坦先生的儿子——那是位非常诚实的人）——我说，圣邓斯坦受了圣职（这是他自己的主意，与我们无关），从副助祭升到助祭，从助祭升到司铎，从司铎升到主教，若不是他明智，宁可住在他亲爱的家乡郡，也不肯把自己浪费在外国人身上，到时候他必定一路升做教皇。
-
-他做过的事多得很，我没有工夫一一讲给你们听（而且我这故事已经讲得比我预想的长了——不过不要紧），但他做过一件头等大事，比其余一切都要难忘。是的，甚至比那桩神迹还难忘——那桩神迹是：他让一群平信徒穿过谷仓的烂地板，齐齐跌落下去，逗得他自己乐不可支，跌得他们狼狈不堪。这件难忘的大事，就是他揪魔鬼的鼻子。
-
-因为你们得知道：魔鬼存心要伤害萨塞克斯的百姓，便四处打听，先问这个人、再问那个人：这件事该由谁说了算。人人都告诉他：圣邓斯坦。因为他们知道他是他们的保护人；正因如此，他们才把魔鬼打发到他那儿去——他们心里有数，他准能制服那恶棍。萨塞克斯人对这恶棍的公然挑衅与纠缠，从那天一直延续到今天，这本书里你们还会常常读到。
-
-===Original===
-So the Devil went up into the Weald of a May morning when everything was pleasant to the eye and to the ear, and he found St. Dunstan sitting in Cuckfield at a table in the open air, and writing verse in Latin, which he very well knew how to do. Then said the Devil to St. Dunstan: “I have come to give you your choice how Sussex shall be destroyed, for you must know that I have the power and the patent to do this thing, and there is no gainsaying me, only it is granted to your people to know the way by which they should perish.”
-
-And indeed this is the Devil’s way, always to pretend that he is the master, though he very well knows in his black heart that he is nothing of the kind.
-
-Now St. Dunstan was not the fool he looked, in spite of his round face, and round tonsure, and round eyes, and he would have his sport with the Devil before he had done with him, so he answered civilly enough:﻿
-
-“Why, Devil, I think if we must all pass, it would be pleasanter to die by way of seawater than any other, for out of the sea came our land, and so into the sea should it go again. Only I doubt your power to do it, for we are defended against the sea by these great hills called The Downs, which will take a woundy lot of cutting through.”
-
-“Pooh! bah!” said the Devil, rudely, in answer. “You do not know your man! I will cut through those little things in a night and not feel it, seeing I am the father of contractors and the original master of overseers and undertakers of great works: it is child’s-play to me. It is a flea-bite, a summer night’s business between sunset and dawn.”
-
-“Why, then,” said St. Dunstan, “here is the sun nearly set over Black Down, westward of us, so go to your work; but if you have not done it by the time the cock crows over the Weald, you shall depart in God’s name.”
-
-===Chinese===
-于是，在五月的某个早晨，万物看着悦目、听着悦耳的时候，魔鬼上了威尔德，看见圣邓斯坦正坐在卡克菲尔德（Cuckfield）的一张露天桌子旁，用拉丁文写诗——这他极其拿手。魔鬼便对圣邓斯坦说：「我来让你选一选，萨塞克斯该怎样被毁灭。因为你得知道，干这件事，我既有权柄，又有特许，谁也驳回不了我；只许可贵郡的百姓知道，他们该走哪条路去灭亡。」
-
-说真的，这正是魔鬼的路数：永远装出一副主子的架势，尽管他那颗黑心肚里雪亮，自己根本不是那么回事。
-
-不过圣邓斯坦可不是他外表看上去的那号傻瓜，尽管他长着圆脸、圆剃度、圆眼睛；在打发掉魔鬼之前，他还要拿魔鬼开开心，于是他客客气气地答道：
-
-「嗬，魔鬼啊，我想倘若我们真的大限已到，死在海水里总比死在别的什么里舒坦些——我们的土地既然从海里来，就该回海里去。只是我怀疑你有没有本事办到：挡着海的是那叫作唐斯丘陵的大山，要凿穿它们，可不是一星半点的工夫。」
-
-「呸！嘿！」魔鬼粗鲁地回敬，「你小看你对面这位爷了！我一夜之间就能凿穿那些小玩意儿，还不觉得怎么样——要知道，我可是承包商之父、大工程监工与承办人的祖师爷：这对我不过是儿戏。蚊蚋之伤而已，夏夜里从日落到天亮的一桩活计。」
-
-「那么，」圣邓斯坦说，「我们西边布莱克唐（Black Down）上的太阳快落了，去干你的活吧；只是等威尔德上空鸡叫的时候你还没干完，就请奉上帝的名上路。」
-
-===Original===
-Then the Devil, full of joy at having cheated St. Dunstan, as he thought, and at being thus able to ruin our land, which, if ever he could accomplish it, would involve the total destruction and effacement of the whole world, flew off through the air southwards, flapping his great wings. So that all the people of the Weald thought it was an aeroplane, of which instrument they are delighted observers; and many came out to watch him as he flew, and some were ready to tell others what kind of aeroplane he was, and suchlike falsehoods.
-
-But no sooner was it dark than the Devil, getting a great spade sent him from his farm, set to work very manfully and strongly, digging up the Downs from the seaward side. And the sods flew and the great lumps of chalk he shovelled out left and right, so that it was a sight to see; and these falling all over the place, from the strong throwing of his spade, tumbled some of them upon Mount Caburn, and some of them upon Rackham Hill, and some here and some there, but most of them upon Cissbury, and that is how those great mounds grew up, of which the learned talk so glibly, although they know nothing of the matter whatsoever. The Devil dug and the Devil heaved until it struck midnight in Shoreham Church, and one o’clock and two o’clock and three o’clock again. And as he dug his great dyke drove deeper and deeper into the Downs, so that it was very near coming out on the Wealden side, and there were not more than two dozen spits to dig before the sea would come through and drown us all.
-
-But St. Dunstan (who knew all this), offering up the prayer, *Populus Tuus Domine* (which is the prayer of Nov. 8, Pp. alba 42, Double or quits), by the power of this prayer caused at that instant all the cocks that are in the Weald between the Western and the Eastern Rother, and from Ashdown right away to Harting Hill, and from Bodiam to Shillinglee, to wake up suddenly in defence of the good Christian people, and to haul those silly red-topped heads of theirs from under their left wings, and very broadly to crow altogether in chorus, so that such a noise was never heard before, nor will be heard thence afterwards forever; and you would have thought it was a Christmas night instead of the turn of a May morning.
-
-===Chinese===
-于是魔鬼满心欢喜——他自以为骗过了圣邓斯坦，自以为这下能毁掉我们的土地了（这件事他若真办成，势必把整个世界牵连进去，毁个精光、抹个干净）——拍着大翅膀腾空向南飞去。结果威尔德的百姓全当那是一架飞行器——这种玩意儿，他们向来是喜闻乐见的看客；许多人跑出来看他飞，还有些人已经张口要告诉旁人那是哪一种型号的飞行器，以及诸如此类的谎话。
-
-可天一擦黑，魔鬼便叫人从他农庄里送来一把大铁锹，雄赳赳气昂昂、虎虎有生力地大干起来，从临海一侧开挖唐斯丘陵。草皮纷飞，大块大块的白垩被他左右开弓地铲出来，好一番壮观景象；那些土块随着铁锹的猛甩四处崩落：有的滚上了卡伯恩山（Mount Caburn），有的滚上了拉克姆山（Rackham Hill），东一块西一块，最多的落在了西斯伯里（Cissbury）——那些大学者们讲得头头是道的土丘，就是这么长出来的，虽然他们对这内情一无所知。魔鬼挖了又挖，铲了又铲，肖勒姆（Shoreham）教堂敲了午夜，又敲了一点、两点、接着三点。他挖的那条大沟越探越深地楔进唐斯丘陵，眼看就要从威尔德那一侧透出来了，再挖二十几锹，海水就要破山而入，把我们全都淹了。
-
-可圣邓斯坦（这一切他全知道）献上了那篇祷文《Populus Tuus Domine》（即 11 月 8 日的祷文，见 Pp. alba 第 42 页，「双倍或清零」），凭着这篇祷文的神力，他让那一瞬间威尔德全地的公鸡——在西罗瑟河与东罗瑟河（Eastern Rother）之间、从阿什当（Ashdown）直到哈廷山（Harting Hill）、从博迪亚姆（Bodiam）到希灵利（Shillinglee）——为保卫善良的基督徒百姓骤然惊醒，把那一个个傻乎乎的红冠脑袋从左翅膀底下拽出来，齐刷刷地放声合唱起来。那样的声势，前无古人，后无来者；你会当那是圣诞夜，而不是五月的夜转晨明。
-
-===Original===
-The Devil, then, hearing this terrible great challenge of crowing from some million throats for seventy miles one way and twenty miles the other, stopped his digging in bewilderment, and striking his spade into the ground he hopped up on to the crest of the hill and looked in wonderment up the sky and down the sky over all the stars, wondering how it could be so near day. But in this foolish action he lost the time he needed. For even as he discovered what a cheat had been played upon him, over away beyond Hawkhurst Ridge day dawned﻿—and with a great howl the Devil was aware that his wager was lost.
-
-But he was firm on his right (for he loves strict dealing in oppression) and he flew away over the air this way and that, to find St. Dunstan, whom he came upon at last, not in Cuckfield but in Mayfield. Though how the Holy Man got there in so short a time I cannot tell. It is a mystery worthy of a great saint.
-
-Anyhow, when the Devil got to Mayfield he asked where St. Dunstan was, and they told him he was saying Mass. So the Devil had to wait, pawing and chawing and whisking his tail, until St. Dunstan would come out, which he did very leisurely and smiling, and asked the Devil how the devil he did, and why it was he had not finished that task of his. But the Devil, cutting him short, said:
-
-“I will have no monkishness, but my due!”
-
-“Why, how is that?” said St. Dunstan in a pleased surprise.
-
-Then the Devil told him how the cocks had all begun crowing half-an-hour before the right time, and had unjustly deprived him of his reward. For the dyke (he said) was all but finished, and now stood there nearly through the Downs. And how it was a burning shame that such a trick should have been played, and how he verily believed there had been sharp practice in the matter, but how, notwithstanding, he would have his rights, for the law was on his side.
-
-===Chinese===
-魔鬼听见了这可怕的大挑战：百万只喉咙，一边绵延七十英里、另一边二十英里的雄鸡大合唱。他懵了，停下挖掘，把铁锹往地上一杵，蹦上山脊，把满天的星星从上到下、从下到上惊奇地打量了一遍，纳闷天怎么这么快就要亮了。可就在这犯蠢的当口，他把他最需要的光阴丢了。因为就在他识破这场骗局的同时，远处霍克赫斯特山脊（Hawkhurst Ridge）外天已破晓——魔鬼一声长嚎，知道自己的赌注输定了。
-
-但他咬定自己的权利寸步不让（干欺压的营生时，他最爱讲严格按章办事），于是在空中飞来飞去找圣邓斯坦，终于给他找到了——不在卡克菲尔德，倒是在梅菲尔德。只是那位圣者怎么在这么短的工夫里赶过去的，我无可奉告。这是件配得上大圣人的奥迹。
-
-且说魔鬼到了梅菲尔德，就问圣邓斯坦在哪儿；人家告诉他，正做弥撒呢。魔鬼只好等，又是刨蹄子，又是磨牙，又是甩尾巴，直等到圣邓斯坦出来。圣者慢悠悠、笑吟吟地出来了，问魔鬼这一向见鬼的可好，为什么没把自己的活计干完。魔鬼却打断他，说道：
-
-「我不要修士那一套虚礼，我要我应得的东西！」
-
-「嗬，此话怎讲？」圣邓斯坦又惊又喜地说。
-
-于是魔鬼告诉他：那些公鸡如何全在时辰未到之前半个钟头就开了嗓，如何不公正地剥夺了他的酬报。因为那条沟（他说）眼看就要完工，如今已差不多贯通了唐斯丘陵。还说，使这么一招坑人，实在是奇耻大辱；他坚信这里面必有奸诈手腕；可是尽管如此，他还是要讨回他的权利，因为法律站在他一边。
-
-===Original===
-Then St. Dunstan, scratching his chin with the forefinger of his left hand (which he was the better able to do, because he had not shaved that morning), said to the Devil in answer:
-
-“I perceive that there is here matter for argument. But do not let us debate it here. Come rather into my little workshop in the palace yonder, where I keep all my arguments, and there I will listen to you as your case deserves.”
-
-So they went together towards the little workshop, St. Dunstan blithely as befits a holy man, but the Devil very grumpily and sourly. And there St. Dunstan gave the Devil a chair, and bade him talk away and present his case, while he himself would pass the time away at little tricks of smithying and ornamentry, which were his delight. And so saying, St. Dunstan blew the bellows and heated the fire of his forge, and put his enamelling tongs therein, and listened while the Devil put before him his case, with arguments so cogent, precedents so numerous, statutes so clear, and order so lucid, as never yet were heard in any court, and would have made a lawyer dance for joy. And all the while St. Dunstan kept nodding gravely and saying:
-
-“Yes! Yes! Proceed!﻿ ﻿… But I have an argument against all of this!” Until at last the Devil, stung by so simple a reply repeated, said:
-
-“Why, then, let us see your argument! For there is no argument or plea known or possible which can defeat my claim, or make me abandon it or compromise it in ever so little.”
-
-===Chinese===
-于是圣邓斯坦用左手食指挠着下巴（多亏那天早晨没刮脸，挠起来格外有质感），答魔鬼道：
-
-「我看这里头确有可争辩之处。只是别在这儿辩。不如到那边宫殿里我的小工坊来，我全部的论据都存放在那儿；到了那儿，你这案子该得的听审，我一定给你。」
-
-于是两人一同往小工坊去：圣邓斯坦轻快雀跃，一副圣者风范；魔鬼则老大不情愿，酸着一张脸。到了那儿，圣邓斯坦给魔鬼让了座，请他尽管说、尽管陈述案情；他自己呢，则要摆弄摆弄打铁和镶嵌的小手艺消磨辰光——那是他的心头好。说着，圣邓斯坦便拉起风箱，把炉火烧旺，把他的珐琅钳子搁进火里，一面听魔鬼陈述案情。魔鬼摆出的论据那样凿凿，先例那样繁多，条文那样明晰，条理那样透彻，任何法庭都不曾听过，足以叫律师喜得跳起舞来。圣邓斯坦自始至终只是庄严地点着头，说：
-
-「是！是！请讲！……不过对这一切，我自有一驳！」到最后，魔鬼被这句翻来覆去的空话刺得冒了火，说：
-
-「好啊，那就把你的论据拿出来看看！普天之下，知道的、可能的论据或抗辩，没有一条驳得倒我的权利主张，没有一条能叫我放弃它，或哪怕退让一星半点。」
-
-===Original===
-But just as he said this St. Dunstan, pulling his tongs all hot from the forge fire, cried very suddenly and loudly:
-
-“Here is my argument!” And with that he clapped the pincers sharply upon the Devil’s nose, so that he danced and howled and began to curse in a very abominable fashion.
-
-“Come, now!” said St. Dunstan. “Come! This yowling is no pleading, but blank ribaldry! Will you not admit this argument of mine, and so withdraw from this Court non-suited?”
-
-And as he said this he pulled the Devil briskly round and round the room, making him hop over tables and leap over chairs like a mountebank, and cursing the while with no set order of *demurrer*, *replevin*, *quo warranto*, *nisi prius*, *habeas corpus*, and the rest, but in good round German, which is his native speech, and all the while St. Dunstan said:
-
-“Argue, brother! Argue, learned counsel! Plead! All this is not to the issue before the Court! Let it be yes or no! We must have particulars!” And as he thus harangued the Devil in legal fashion, he still pulled him merrily round and round the room, taking full sport of him, until, at last, the Devil could stand no more, and so, when St. Dunstan unclappered his clippers, flew instantly away.
-
-===Chinese===
-可就在这话音里，圣邓斯坦把烧得通红的钳子从炉火里抽出来，突然而响亮地大喝一声：
-
-「这就是我的论据！」说着，他把钳子狠狠夹上魔鬼的鼻子，疼得魔鬼又蹦又嚎，开口骂出极其难听的话来。
-
-「来嘛，」圣邓斯坦说，「来嘛！这号哀嚎可不算抗辩，纯属撒泼耍赖！你还认不认我这条论据？认了就从本法庭撤诉去吧！」
-
-他一面这样说，一面拽着魔鬼绕屋子飞快地转圈，逼得他像江湖耍把戏的一样跳桌子、翻椅子，嘴里骂骂咧咧——也不按*demurrer*、*replevin*、*quo warranto*、*nisi prius*、*habeas corpus*等名目的规矩次序，全用地道洪亮的德语——那是他的母语。圣邓斯坦则一路数落：
-
-「辩啊，老兄！辩啊，博学的状师！抗辩啊！这些都文不对题，与本庭争点无关！要就是，要就不是！本院必须查明细节！」他就这样拿法律辞令对魔鬼滔滔训诫，一面快快活活拽着他满屋子打转，尽情消遣，直到魔鬼再也受不住了——等圣邓斯坦一松开钳子，他即刻飞逃而去。
-
-===Original===
-And that is why the Devil does to this day feel so extraordinarily tender upon the subject of his nose; and in proof of the whole story (if proof were needed of a matter which is in the Bollandists, and amply admitted of the Curia, the Propaganda, and whatever else you will), in proof of the whole story I say you have:﻿—*Imprimis*, the Dyke itself, which is still called the Devil’s Dyke, and which still stands there very neatly dug, almost to the crossing of the hills. *Secundo, et valde fortior*, in Mayfield, for anyone to handle and to see, the very tongs wherewith the thing was done.
-
-And if you find the story long be certain that the Devil found it longer, for there is no tale in the world that can bore a man as fiercely as can hot iron. So back to Heathfield.
-
----
-
-Well, as we sat there in Heathfield, we debated between ourselves by which way we should go westward, for all this part of The County is a Jumbled Land.
-
-First, as in duty bound, we asked the Poet, because he was the last comer; and we found that he could not make up his mind, and when we pressed him we found further that he did not know at all by what way a man might go west from these woods. But when he heard that if anyone should go through Burgess Hill and Hayward’s Heath he would be going through towns of the London sort, the Poet said that rather than do that he would leave our company. For he said that in such towns the more one worked the less one had, and that yet, if one did not work at all, one died. So all he had to say upon the matter was that whether we avoided such places by the north or by the south, it was all one to him; but avoid them one way or another we must if we wished him to keep along with us.
-
-When the Poet had thus given his opinion, Grizzlebeard and I next put the question to the Sailor, who frowned and looked very wise for a little time, and then, taking out his pencil, asked the Poet to say again exactly what his objection was; which, as the Poet gave it him, he carefully wrote down on a piece of paper. And when he had done that, he very thoughtfully filled his pipe with tobacco, rolled the paper into a spill, set fire to it, and with it lit his pipe. When he had done all these things, he said he did not care how we went, so only that we got through the bad part quickly.
-
-===Chinese===
-所以直到今天，魔鬼一提起自己的鼻子，还会觉得格外娇嫩敏感；而整桩故事的凭证（倘若这样一桩事还需要凭证的话——它载于波兰德会圣徒传（Bollandists），教廷、传信部以及随你什么机构都已充分认可）——我说，整桩故事的凭证，诸位有：第一，那道沟本身，它至今还叫魔鬼沟（Devil's Dyke），还端端正正地立在那里，几乎凿穿到山梁的垭口；第二，也是更有力的凭证，在梅菲尔德，那把干成此事的火钳，人人可以上手、可以亲见。
-
-你若嫌这故事长，请放心，魔鬼觉得它更长——普天之下，没有哪个故事能像烧红的铁那样，把人熬得那么狠。那么，回到希思菲尔德。
-
----
-
-且说我们坐在希思菲尔德，彼此商量往西该走哪条路，因为郡的这一带全是一团乱麻地。
-
-我们先照礼数问了诗人，因为他是最新入伙的；结果发现他拿不定主意；再逼问一句，又发现他压根不知道从这些树林往西可以走哪条路。可等他听说，人若取道伯吉斯山（Burgess Hill）和海沃兹希思（Hayward's Heath），就要穿过伦敦式样的镇子，诗人便说，与其如此，他宁可退出我们一伙。因为他说，在那样的镇子里，人干得越多，到手越少；可若索性什么都不干，又会死掉。所以对这件事他只有一句话：这类地方，无论从北边绕还是从南边绕，于他都一样；但绕总归是要绕的，若我们想让他同行，就必须绕开它们。
-
-诗人发完这番宏论，灰胡子和我便把问题摆给水手。水手皱起眉头，煞有介事地想了一小会儿，然后掏出铅笔，请诗人把他的反对意见原原本本再说一遍；诗人说什么，他就仔仔细细记在一张纸上。记完之后，他又不慌不忙往烟斗里装烟丝，把那张纸卷成纸捻儿，点着，就着火苗点燃了烟斗。这一套做完，他说我们怎么走他都不在乎，只要赶紧穿过那段糟心的地界就行。
-
-===Original===
-He thought we might do it in the darkness. But I told him that the places would be full of policemen, who were paid to throw poor and wandering men into prison, especially by night. So he gave up the whole business.
-
-Then Grizzlebeard and I discussed how the thing should be done, and we decided that there was nothing for it but to go by the little lanes to Irkfield, particularly remembering “The Black Boy” where these little lanes began, and then, not sleeping at Irkfield, to go on through the darkness to Fletching, and so by more little lanes to Ardingly. In this way we who knew the county could be rid of the invaders, and creep round them to the north until we found ourselves in the forest.
-
-Having thus decided, we set out along that road in silence, but first we bought cold meat and bread to eat upon our way, and when we came to Irkfield it was evening.
-
-The wind had fallen. We had gone many miles that day. We were fatigued; and nothing but the fear of what lay before us prevented our sleeping in the place. For we feared that if we slept there we should next day shirk the length of the detour, and see those horrible places after all. But the Sailor asked suddenly what money there was between us. He himself, he said, had more than one pound, and he put down on the table of the inn we halted in a sovereign and some shillings. I said that I had more than five, which was true, but I would not show it. Grizzlebeard said that what money he had was the business of no one but himself. The Poet felt in many pockets, and made up very much less than half-a-crown.
-
-===Chinese===
-他原想着我们可以趁黑穿过去。可我告诉他，那种地方满街都是警察，那帮人拿了钱，专管把穷汉和浪游人扔进牢里，夜里尤其起劲。于是他把整盘计划全放弃了。
-
-接着灰胡子和我商量这事怎么办。我们认定，别无他法，只能走小径去伊克菲尔德（Irkfield）——尤其惦记着小径起点的「黑孩儿」酒馆（The Black Boy）——到了伊克菲尔德不歇夜，摸黑赶到弗莱钦（Fletching），再顺着一条条小径去阿丁利。这样，我们这些识得本郡门道的人，就能甩开那些入侵者，从北面绕过他们，直到一头扎进森林里。
-
-就这样定了。我们沿那条路默然出发，行前先买了冷肉和面包，好在路上吃。到伊克菲尔德时，天已傍晚。
-
-风停了。那天我们走了很多英里。人都乏了；若不是害怕前面那段路，我们早就在这镇上睡下了。我们怕的是：一旦睡在这儿，第二天就会嫌绕路太远，缩了头，到头来还得穿过那些可怕的地方。这时水手突然问，我们几个身上一共有多少钱。他说自己有一英镑还多，说着往我们歇脚的那家酒馆桌上放下一枚沙弗林金币和几枚先令。我说我有五英镑还多——这是实话，但我不肯露财。灰胡子说，他有多少钱是他自己的事，与旁人无干。诗人在好些口袋里摸索了半天，凑出来的还远远不到半克朗。
-
-===Original===
-Not until all this had been done did the Sailor tell us that he had hired in that same house a little two-wheeled cart, with a strong horse and a driver, and that, for a very large sum, we might be driven all those miles through the night to Ardingly, and to the edge of the high woods, and that for his part we might come with him or not, but he would certainly drive fast through the darkness, and not sleep until he was on the forest ridge, and out of all this detestable part of the county, which was not made for men, but rather for tourists or foreigners, or London people that had lost their way.
-
-So we climbed into his cart, and we were driven through the night by cross roads, passing no village except Fletching, until, quite at midnight, we were on the edge of the high woods, and there the driver was paid so much that he could put up and pass the night, but for our part we went on into the trees, led by the Sailor, who said he knew more of these woods than any other man.
-
-===Chinese===
-等这一切都办完，水手才告诉我们：他已在那家店里雇好了一辆两轮小马车，配一匹壮马和一个车夫；只要肯出一大笔钱，我们就能让人连夜载着跑完那许多英里，直抵阿丁利、抵到高林的边上。至于我们跟不跟他走，随我们的便；但他自己是一定要摸着黑赶路的，不等上到森林的山脊、逃出郡里这段可憎的地界，决不睡觉——那地界本不是造给人住的，是造给游客、外国人，或者迷了路的伦敦人的。
-
-于是我们爬上他的马车，连夜抄小路赶路，除弗莱钦外没再穿过任何村庄；到夜半时分，我们已到了高林的边上。车夫领了一大笔钱，够他找地方宿一夜；我们自己则继续往树林里走，由水手领路——他说这一带树林，他比谁都熟。
-
-===Original===
-Therefore we followed him patiently, though how he should know these woods or when he had first come upon them he would not tell.
-
-We went through the dark trees by a long green ride, climbing the gate that a rich man had put up and locked, and passing deeper and deeper into the wild, and in the little that we said to each other, Grizzlebeard, the Sailor and I, we hoped for rest very soon; but the Sailor went on before, knowing his way like a hound, and turning down this path and that until we came suddenly to a blot in the darkness, and a square of black stretching across the trees from side to side. It was a little hut.
-
-The Sailor first tried the door, then, finding it locked, he pulled a key from his pocket and entered, and when he had got inside out of the breeze, he struck a match and lit a candle that was there, standing on a copper stick, and we all came in and looked around.
-
-It was one room, and a small one, of weather boarding on all the four sides. There were two small windows, which were black in the candle light, and on the side to the right of the door a great fireplace of brick, with ashes in it and small wood and logs laid, and near this fireplace was a benched inglenook, and there were two rugs there. But for these things there was nothing in the hut whatsoever, no book or furniture at all, except the candlestick, and the floor was of beaten earth.
-
-“Sailor,” said I, “how did you come to have the key of this place?”
-
-It was wonderful enough that he should have known his way to it. But the Sailor said:
-
-===Chinese===
-于是我们耐着性子跟他走，尽管他怎么认得这些树林、又是什么时候头一回来的，他死活不肯说。
-
-我们沿着一条长长的林间草道穿行在黑黢黢的树木间，翻过一道阔人竖起并上了锁的栅门，越走越深入荒野。灰胡子、水手和我，在彼此少得可怜的交谈里，都盼着快点歇脚；水手却走在前头，认路认得像猎犬一样，这条岔道拐拐、那条岔道拐拐，直到我们猛然撞见黑暗里的一团墨影——一方横贯林木之间的黑块。那是座小屋。
-
-水手先推了推门，见锁着，便从口袋里掏出一把钥匙，进去了；一进屋躲开夜风，他就划了根火柴，点起立在铜烛台上的一支蜡烛。我们全都进屋，四下打量。
-
-屋子只有一间，还很小，四面都是木板墙。有两扇小窗，在烛光里一片漆黑；门右侧是一座砖砌的大壁炉，炉膛里有灰，细柴和木柴都已架好；壁炉旁是一个带长凳的炉边凹座，那里铺着两块毯子。除这些之外，屋里空无一物，连一本书、一件家具也没有，只有那个烛台；地面是夯实的泥土。
-
-「水手，」我说，「你怎么会有这地方的钥匙？」
-
-他竟能一路认到这儿，已经够神奇了。可水手只说：
-
-===Original===
-“Why not?” and after that would tell us no more. Only he said before we slept, late as it was, we would do well to light the fire, and put upon it two or three more of the great logs that stood by, since, in the autumn cold, we none of us should sleep however much we wrapped our cloaks about our feet, unless we had our feet to a blaze. And in this he was quite right, for no matter what the weather, and even out in the open, men can always sleep if they have a fire. So we made an agreement between us that Grizzlebeard, being an old man, was to have the bench and the rugs, but that we three were to stretch ourselves before the fire, when it should be lit; and, talking so and still wideawake, we struck matches and tried to coax the flame.
-
-But at first, on account of the wind without, it lit badly, and the small wood was damp and smoked, and the smoke blew into our faces and into the room; and the Sailor, shielding it with his coat and trying to get a draught in that great chimney-place, said that a smoking chimney was a cursed thing.
-
-“It is the worst thing in the world,” said the Poet peevishly; to which the Sailor answered:
-
-“Nonsense! Death is the worst thing in the world.”
-
-But Grizzlebeard, from where he lay on the broad bench with rugs about him, and his head resting on his hand, denied this too, speaking in a deep voice with wisdom. “You are neither of you right,” he said. “The worst thing in the world is the passing of human affection. No man who has lost a friend need fear death,” he said.
-
-===Chinese===
-「有什么不能的？」此后便再不肯多说一句。他只说，天是晚了，可睡觉之前，我们最好把火生起来，把旁边立着的大木柴再添上两三根，因为秋夜寒重，任凭把斗篷往脚上裹多严，脚边不守着一团旺火，谁也睡不成。这一点他说得千真万确：无论什么天气，哪怕露宿荒野，只要守着火，人就总能睡着。于是我们讲定了：灰胡子上了年纪，睡长凳，盖那两块毯子；我们三个等火生起来，就摊开手脚睡在火前。就这样说着话，全无睡意，我们划火柴，好言好语哄那一簇火苗。
-
-起初，因为外面有风，火点不着；细柴受了潮，直冒烟，烟扑在我们脸上、灌进屋里。水手一面用外衣挡风，一面想法子给那大壁炉吊起穿堂风，嘴里骂道，倒烟的烟囱是天底下最遭诅咒的东西。
-
-「那是世上最坏的东西。」诗人焦躁地说。水手回他：
-
-「胡说！死才是世上最坏的东西。」
-
-灰胡子却躺在宽凳上，裹着毯子，头枕着手，把这话也一并否了，用深沉的嗓音、带着智者的口吻说：「你们俩说得都不对。世上最坏的东西，是人间的情爱的消逝。失过朋友的人，不必怕死。」他说。
-
-===Original===
-*The Sailor*. “All that is Greek to me. If any man has made friends and lost them, it is I. I lost a friend in Lima once, but he turned up again at Valparaiso, and I can assure you that the time in between was no tragedy.”
-
-*Grizzlebeard* (*solemnly*). “You talk lightly as though you were a younger man than you are. The thing of which I am speaking is the gradual weakening, and at last the severance, of human bonds. It has been said that no man can see God and live. Here is another saying for you, very near the same: No man can be alone and live. None, not even in old age.”
-
-He stopped and looked for some little time into the rising fire. Outside the wind went round the house, and one could hear the boughs in the darkness.
-
-Then Grizzlebeard went on:
-
-“When friendship disappears then there is a space left open to that awful loneliness of the outside which is like the cold of space between the planets. It is an air in which men perish utterly. Absolute dereliction is the death of the soul; and the end of living is a great love abandoned.”
-
-===Chinese===
-*水手*：「这一套对我来说无异于天书。交过朋友又丢了朋友的，天底下数我交得多。有一回我在利马（Lima）丢了个朋友，可他后来又在瓦尔帕莱索（Valparaiso）冒了出来。我向你担保，中间那段时间算不得什么悲剧。」
-
-*灰胡子*（郑重其事）：「你说得太轻飘了，倒好像你比自己的岁数年轻似的。我说的是人与人之间的纽带渐渐松弱，最终断绝。古人说，无人能见上帝而存活。我再送你一句话，和那句几乎一样：无人能孤独而存活。谁也不行，哪怕到了暮年也不行。」
-
-他停住，望着渐渐旺起来的火，望了有一小会儿。屋外，风绕着屋子打转，听得见黑暗里枝桠的声响。
-
-随后灰胡子接着说：
-
-「友谊一旦消失，那块空出来的地方，便向外面那可怕的孤独敞开了——那种孤独，就像行星与行星之间太空的严寒。那是一种人会在其中彻底死灭的空气。绝对的弃绝是灵魂的死亡；而活着的尽头，是一场被弃置的大爱。」
-
-===Original===
-*Myself*. “But the place heals, Grizzlebeard.”
-
-*Grizzlebeard* (*still more solemnly*). “All wounds heal in those who are condemned to live, but in the very process of healing they harden and forbid renewal. The thing is over and done.”
-
-He went on monotonous and grave. He said that “everything else that there is in the action of the mind save loving is of its nature a growth: it goes through its phases of seed, of miraculous sprouting, of maturity, of somnolescence, and of decline. But with loving it is not so; for the comprehension by one soul of another is something borrowed from whatever lies outside time: it is not under the conditions of time. Then if it passes, it is past﻿—it never grows again; and we lose it as men lose a diamond, or as men lose their honour.”
-
-*Myself*. “Since you talk of honour, Grizzlebeard, I should have thought that the loss of honour was worse than the loss of friends.”
-
-*Grizzlebeard*. “Oh, no. For the one is a positive loss, the other imaginary. Moreover, men that lose their honour have their way out by any one of the avenues of death. Not so men who lose the affection of a creature’s eyes. Therein for them, I mean in death, is no solution: to escape from life is no escape from that loss. Nor of the many who have sought in death relief from their affairs is there one (at least of those I can remember) who sought that relief on account of the loss of a human heart.”
-
-===Chinese===
-*我*：「可伤口总会愈合的，灰胡子。」
-
-*灰胡子*（愈发郑重）：「在那些注定要活下去的人身上，一切伤口都会愈合；可恰恰在愈合的过程里，伤口变硬了，再也容不得新生。事情完了，就是完了。」
-
-他语调平板而凝重地讲下去。他说：「心灵的一切活动，除了爱，本质上都是一种生长：都要经历种子、奇迹般的萌发、成熟、昏沉与衰朽诸阶段。唯独爱不是这样；因为一个灵魂对另一个灵魂的领悟，是从时间之外借来的东西：它不受时间条件的管辖。所以它一旦过去，便是永远过去了——再也不会重新长出来；我们失去它，就像人失去一颗钻石，或者失去自己的名誉。」
-
-*我*：「既然说到名誉，灰胡子，我原以为失去名誉比失去朋友更惨。」
-
-*灰胡子*：「哦，不。因为前者是实实在在的损失，后者是想出来的。况且，失去名誉的人，随便从哪一条死亡的途径都能脱身。失去一双生灵的眼睛的爱恋的人，却没有这条出路。对他们来说，死亡——我是说死——解决不了问题：逃离生命，逃不开那损失。多少人到死里去寻求解脱，可他们当中（至少在我记得起来的当中），没有一个是由于失去了一颗人心才去寻求那种解脱的。」
-
-===Original===
-*The Poet*. “When I said ‘it’ was the worst thing in the world just now so angrily, I was foolish. I should have remembered the toothache.”
-
-*The Sailor* (*eagerly and contemptuously*). “Then there you are utterly wrong, for the earache is much worse.”
-
-*The Poet*. “I never had the earache.”
-
-*The Sailor* (*still contemptuously*). “I thought not! If you had you would write better verse. It is your innocence of the great emotions that makes your verse so dreadful﻿—in the minor sense of that word.”
-
-*Grizzlebeard*. “You are both of you talking like children. The passing of human affection is the worst thing in the world. When our friends die they go from us, but it is not of their own will; or if it is of their own will, it is not of their own will in any contradiction to ours; or even if it be of their own will in contradiction to ours and the end of a quarrel, yet it is a violent thing and still savours of affection. But that decay of what is living in the heart, and that numbness supervening, and that last indifference﻿—oh! these are not to be compared for unhappiness with any other ill on this unhappy earth. And all day long and in every place, if you could survey the world from a height and look down into the hearts of men, you would see that frost stealing on.”
-
-===Chinese===
-*诗人*：「我方才气冲冲地说『它』是世上最坏的东西，实在愚蠢。我本该想起牙疼。」
-
-*水手*（急切而不屑）：「那你可全错了，耳疼比它糟得多。」
-
-*诗人*：「我从没耳疼过。」
-
-*水手*（依旧不屑）：「我就知道没有！你要是疼过，写出的诗会好些。正因为你对伟大的情感一无所知，你的诗才那么可怕——可怕一词取其轻微的义项。」
-
-*灰胡子*：「你们俩说话都像孩子。人间的情爱的消逝，才是世上最坏的东西。朋友死去，是离我们而去，但那不是出于他们自己的意愿；即便出于他们自己的意愿，也不是违背我们意愿的一厢；即便当真是违背我们意愿、一场争吵的收场，那也仍是激烈之事，仍带着情爱的余味。可心里活生生的东西那样朽坏，那份随之而来的麻木，那最后的漠然——哦！在这不幸的人世上，论不幸，没有什么别的灾祸比得上它们。而且，长日之内、处处之地，你若能从高处俯瞰这世界、看进人的心里，你会看见那场霜，正悄悄地漫上来。」
-
-===Original===
-*Myself*. “Is this a thing that happens, Grizzlebeard, more notably to the old?”
-
-*Grizzlebeard*. “No. The old are used to it. They know it, but it is not notable to them. It is notable on the approach of middle age. When the enthusiasms of youth have grown either stale or divergent, and when, in the infinite opportunities which time affords, there has been opportunity for difference between friend and friend, then does the evil appear. The early years of a man’s life do not commonly breed this accident. So convinced are we then, and of such energy in the pursuit of our goal, that if we must separate we part briskly, each certain that the other is guilty of a great wrong. The one man will have it that some criminal is innocent, the other that an innocent man was falsely called a criminal. The one man loves a war, the other thinks it unjust and hates it (for all save the money-dealers think of war in terms of justice). Or the one man hits the other in the face. These are violent things. But it is when youth has ripened, and when the slow processes of life begin that the danger or the certitude of this dreadful thing appears: I mean of the passing of affection. For the mind has settled as the waters of a lake settle in the hills; it is full of its own convictions, it is secure in its philosophy; it will not mould or adapt itself to the changes of another. And, therefore, unless communion be closely maintained, affection decays. Now when it has decayed, and when at last it has altogether passed, then comes that awful vision of which I have spoken, which is the worst thing in the world.”
-
-===Chinese===
-*我*：「灰胡子，这种事是更明显地降临在老人身上么？」
-
-*灰胡子*：「不。老人习惯了。他们认得它，但对他们来说它已不再触目。它触目的，是在人临近中年的时候。当青春的热忱或已陈旧、或已分道扬镳，当时间敞开它无穷的机会，让朋友与朋友之间有了生出嫌隙的机会，这桩恶事便现身了。人的早年通常养不出这桩变故。那时我们信心那样满，追起目标来那样有力气，倘若非分手不可，也是说散就散，各自笃定错全在对方。这一个咬定某罪犯无辜，那一个咬定无辜者被枉指为罪人；这一个热爱某场战争，那一个认定它不义而恨它（因为除了玩钱的人，人人拿正义掂量战争）；再不然，这一个一拳打在那一个脸上。这些都是激烈之事。可等到青春熟透、生命的慢工序启动，这桩可怕之事的危险或必然才现身：我说的是情爱的消逝。因为那时心灵已像山中的湖水那样沉淀定了；它盛满了自己的定见，在自己的哲学里安如磐石；它再不肯捏扁搓圆，去迁就另一个人的变迁。于是，除非同心之谊被小心维系，情爱便会朽坏。而当它朽坏了，当它终于整个过去了，我方才说起的那幅可怖景象便来了——那就是世上最坏的东西。」
-
-===Original===
-*The Poet*. “The great poets, Grizzlebeard, never would admit this thing. They have never sung or deplored the passage of human affection; they have sung of love turned to hatred, and of passion and of rage, and of the calm that succeeds passion, and of the doubt of the soul and of doom, and continually they have sung of death, but never of the evil of which you speak.”
-
-*The Sailor*. “That was because the evil was too dull; as I confess I find it! Anything duller than the loss of a friend! Why, it is like writing a poem on boredom or like singing a song about Welbeck Street, to try and poetise such things! Turn rather to this fire, which is beginning to blaze, thank God! turn to it, and expect the morning.”
-
-*Myself*. “You Poet and you Sailor, you are both of you wrong there. The thing has been touched upon, though very charily, for it is not matter for art. It just skims the surface of the return of Odysseus, and the poet Shakespeare has a song about it which you have doubtless heard. It is sung by gentlemen painted with grease paint and dressed in green cloth, one of whom is a Duke, and therefore wears a feather in his cap. They sit under canvas trees, also painted, and drink out of cardboard goblets, quite empty of all wine; these goblets are evidently empty, for they hold them anyhow; if there were real wine in them it would drop out. And thus accoutred and under circumstances so ridiculous, they sing a song called ‘Blow, blow, thou winter wind.’ Moreover, a poet has written of the evil thing in this very County of Sussex, in these two lines:
-
-===Chinese===
-*诗人*：「灰胡子，伟大的诗人们从不肯承认这件事。他们从不歌咏或悲叹人间情爱的消逝；他们歌咏爱转成恨，歌咏激情与暴怒，歌咏激情之后的平静，歌咏灵魂的疑惑与劫数，他们一直在歌咏死亡，却从不歌咏你说的这桩恶。」
-
-*水手*：「那是因为这桩恶太无趣了；我自己也这么觉得！还有比失去朋友更无趣的事么！给这种事做诗，就好比给无聊做一首诗，好比给韦尔贝克街（Welbeck Street）唱一支歌！还是转过来看这堆火吧——它烧起来了，谢天谢地！看着它，等天亮。」
-
-*我*：「诗人啊，水手啊，这回你们俩都错了。这件事其实有人写到过，虽然着笔极省——因为它当不得艺术的题材。奥德修斯归家那一节，刚刚擦着它的边；诗人莎士比亚也有一支歌咏它的歌，你们想必都听过。唱那歌的是几位涂着油彩、穿绿呢衣裳的先生，其中一位是公爵，所以帽子上插了根羽毛。他们坐在画出来的布景树底下，举着硬纸板的高脚杯喝酒——杯里一滴酒也没有；那杯子分明是空的，因为他们端得歪歪斜斜；若真有酒，早洒了。就是这样一身行头、这样可笑的场面里，他们唱一支歌，叫《吹吧，吹吧，你这冬日的风》。再者，还有一位诗人在萨塞克斯本地写过这桩恶事，就在这两行里：
-
-===Original===
-> ‘The things I loved have all grown wearisome,
-
- The things that loved me are estranged or dead.’﻿”
-
-*Grizzlebeard*. “﻿‘Estranged’ is the word: I was looking for that word. Estrangement is the saddest thing in the world.”
-
-*The Sailor*. “I cannot make head or tail of all this!”
-
-*The Poet*. “Have you never lost a friend?”
-
-*The Sailor*. “Dozens﻿—as I’ve already told you. And the one I most regret was a doctor man whom the owners shipped with us for a run to the Plate and back again. But I have never let it weigh upon my mind.”
-
-*Grizzlebeard*. “The reason that the great poets have touched so little upon this thing is precisely because it is the worst thing in the world. It is a spur to no good deed, nor to any strong thinking, nor does it in any way emend the mind. Now the true poets, whether they will or no, are bound to emend the mind; they are constrained to concern themselves with noble things. But in this there is nothing noble. It has not even horror nor doom to enhance it; it is an end, and it is an end without fruition. It is an end which leaves no questions and no quest. It is an end without adventure, an end complete, a nothingness; and there is no matter for art in the mortal hunger of the soul.”
-
-===Chinese===
-> 『我所爱的一切，都已叫人生倦，
-
- 爱我的一切，已疏远，或已死。』」
-
-*灰胡子*：「『疏远』——就是这个词：我一直在找的就是它。疏远是天底下最悲哀的事。」
-
-*水手*：「这一套我是一点头绪也摸不着！」
-
-*诗人*：「你就从来没丢过朋友？」
-
-*水手*：「几十个——早说过了。我最惋惜的那一个，是船东押在我们船上的一位大夫，跟船跑了一趟拉普拉塔河（the Plate）再回来。可我从不让这事压在心上。」
-
-*灰胡子*：「伟大的诗人们之所以极少碰这件事，恰恰因为它正是世上最坏的东西。它刺不出任何善行，也刺不出任何有力的思想，更丝毫不能砥砺心智。真正的诗人，愿意也罢不愿意也罢，都担着砥砺心智的义务；他们不得不与高贵之事打交道。可这件事里毫无高贵可言。它连恐怖和劫数都没有，无从增色；它是一个终结，一个不结果的终结；一个不留疑问、不留追寻的终结；一个没有历险的终结，一个圆满完成的终结，一场虚无。灵魂那致命的饥饿里，没有艺术的位置。」
-
-===Original===
-And after this sad speech of his we were again silent, lying now at length before the fire, and the Sailor having lit a pipe and smoking it.
-
-Then I remembered a thing I had read once, and I said:
-
-*Myself*. “I read once in a book of a man who was crossing a heath in a wild country not far from the noise of the sea. The wind and the rain beat upon him, and it was very cold, so he was glad to see a light upon the heath a long way off. He made towards it and, coming into that place, found it to be a chapel where some twenty or thirty were singing, and there was a priest at the altar saying Mass at midnight, and there was a monk serving his Mass. Now this traveller noticed how warm and brilliant was the place; the windows shone with their colours, and all the stone was carved; the altar was all alight, and the place was full of singing, for the twenty or thirty still sang, and he sang with them.﻿ ﻿… But their faces he could not see, for the priest who said the Mass and the man who served the Mass both had their faces from him, and all in that congregation were hooded, and their faces were turned away from him also, but their singing was loud, and he joined in it. He thought he was in fairyland. And so he was. For as that Mass ended he fell asleep, suffused with warmth, and his ears still full of music; but when he woke he found that the place was a ruin, the windows empty, and the wind roaring through; no glass, or rather a few broken panes, and these quite plain and colourless; dead leaves of trees blown in upon the altar steps, and over the whole of it the thin and miserable light of a winter dawn.
-
-“This story which I read went on to say that the man went on his journey under that new and unhappy light of a stormy winter dawn, on over the heath in the wild country. But though he had made just such a journey the day before, yet his mind was changed. In the interlude he had lost something great; therefore the world was worth much less to him than it had been the day before, though if he had heard no singing in between, nor had seen no lights at evening, the journey would have seemed the same. This advantage first, and then that loss succeeding, had utterly impoverished him, and his journey meant nothing to him any more. This is the story which I read, and I take it you mean something of the kind.”
-
-===Chinese===
-他这篇沉痛的话说完，我们又都没了声息，这会儿都已舒展开躺倒在火前；水手点起烟斗，一袋一袋地抽着。
-
-接着我想起从前读到过的一件事，便说：
-
-*我*：「我从前在一本书里读到过一个人，他正穿行一片荒野，那是片荒僻地界，离海的喧响不远。风和雨抽打在他身上，天冷得很，所以远远望见荒野上一点灯火，他心里欢喜。他朝那点亮走去，到了地方，发现是一座小堂：二三十个人在里面唱着经，祭台前有位司铎在午夜做弥撒，还有一位修士在辅祭。这位旅人注意到，这地方何等温暖、何等明亮：窗子透着斑斓的彩色，满堂石头都雕着花；祭台一片烛光，满堂都是歌声，因为那二三十人还在唱，他也跟着唱。……可那些人的脸他一张也看不见：做弥撒的司铎和辅祭的修士都背朝着他，会众个个蒙着头兜，脸也一律背着他；只有歌声响亮，他也混在歌声里。他以为自己到了仙境。他确实到了。因为弥撒结束的时候，他浑身暖透，耳朵里还灌满音乐，就睡着了；待他醒来，发现这地方是一片废墟：窗洞空空，风在里面咆哮；玻璃一块不剩——或者说剩了几块碎的，也全然素白无色；枯叶吹进来，堆在祭台的台阶上；整个地方，罩着一层冬晨稀薄而凄惶的光。
-
-「我读的那本书接着说：那人就在风暴冬晨这层新鲜而不幸的光里，继续赶路，继续穿过那片荒野。头一天他也走过一模一样的一段路，可他的心已经变了。在那段插曲里，他失去了某样重大的东西；于是这世界在他眼里，比前一天贱了许多——虽然若不是中间听过那场歌唱、傍晚见过那些灯火，这段路本会觉得与前一天无异。先得着那点好处，随后又遭那场损失，把他剥夺得干干净净，这段路对他再没有任何意义了。这就是我读到的那件事，我猜你指的，就是诸如此类的东西。」
-
-===Original===
-“Yes, I meant something of the kind,” said Grizzlebeard in answer, sighing. “I was thinking of the light that shines through the horn, and how when the light is extinguished the horn thickens cold and dull. I was thinking of irrevocable things.”
-
-At this the Poet, whom we had thought dozing, started to his feet.
-
-===Chinese===
-「是的，我指的就是诸如此类的东西。」灰胡子叹了口气，答道。「我想的是透进角质灯片里的那点亮光——灯一灭，角质片便冷冷地变得浑浊晦暗。我想的是那些覆水难收的事。」
-
-这话音刚落，那位我们以为已经打盹的诗人，一骨碌跳了起来。
-
-===Original===
-“Oh, let us leave so disheartening a matter,” said he, “and consider rather what is the best thing in the world than what is the worst. For in the midst of this wood, where everything is happy except man, and where the night should teach us quiet, we ought to learn or discover what is the best thing in the world.”
-
-“I know of no way of doing that,” said the Sailor, “but by watching the actions of men and seeing to what it is they will chiefly attach themselves. For man knows his own nature, and that which he pursues must surely be his satisfaction? Judging by which measure I determine that the best thing in the world is flying at full speed from pursuit, and keeping up hammer and thud and gasp and bleeding till the knees fail and the head grows dizzy, and at last we all fall down and that thing (whatever it is) which pursues us catches us up and eats our carcases. This way of managing our lives, I think, must be the best thing in the world﻿—for nearly all men choose to live thus.”
-
-*Myself*. “What you say there, Sailor, seems sound enough, but I am a little puzzled in this point: why, if most men follow their satisfaction, most men come to so wretched an end?”
-
-*The Sailor*. “Why that I cannot tell. That is their business. But certainly as I have watched men it seems to me that they regard being hunted as the best thing in the world. For one man having as much as would enable him (if he were so inclined) to see the world of God, and to eat all kinds of fruit and flesh, and to drink the best of beer, will none the less start a race with a Money-Devil: a fleet, strong Money-Devil with a goad. And when this Money-Devil has given him some five years start, say until he is nearly thirty years of age, then will that man start racing and careering and bounding and flying with the Money-Devil after him, over hill and valley, field and fen, and wood and waste, and the high heaths and the wolds, until at last (somewhere about sixty as a rule or a little later) he gives a great cry and throws up his hands and falls down. Then does the Money-Devil come and eat him up. Many millions love such a course.
-
-===Chinese===
-「哦，咱们把这个丧气的话题撂下吧，」他说，「与其琢磨世上最坏的东西，不如琢磨世上最好的东西。因为在这片树林中央——这里万物都快活，唯独人不快活；这里的夜本该教会我们安静——我们理应领教领教、或者发现发现，世上最好的东西是什么。」
-
-「依我看，要弄清这个，只有一个法子，」水手说，「就是盯着人的行止，看他们主要把心思拴在什么上头。人认得自己的天性，那他拼命追的东西，总归就是他的快活所在吧？照这把尺子量下来，我断定世上最好的东西是：全速逃离追捕，心跳如锤、脚步如雷、气喘如牛、血珠子直冒，直到膝盖瘫软、头晕眼花，最后我们全都扑倒在地，那追我们的东西（管它是什么）赶上来，把我们的尸首吃掉。这样一种打点今生的法子，我想，必是世上最好的东西——因为几乎所有的人都拣了这样活。」
-
-*我*：「水手，你这话听上去挺在理，只是有一点我有点糊涂：既然大多数人都在追他们的快活，为什么大多数人落的下场那样惨？」
-
-*水手*：「那个，我说不上来。那是他们自己的事。可就我冷眼瞧人的经验，他们分明把被追捕当作世上最好的东西。你想，一个人手里已有的钱，本够他（只要他乐意）去看上帝的世界，吃遍各色果子和肉，喝最好的啤酒，他却偏要去同一头金钱魔鬼赛跑：一头腿快力壮、手执刺棒的金钱魔鬼。这头金钱魔鬼先让他几年——比方说，让他到差不多三十岁；过了这村，那人便撒腿跑将起来，又是狂奔，又是腾跃，又是飞逃，金钱魔鬼在后头紧追，翻山越谷，穿田过泽，越过树林和荒原，越过高原石楠地和丘野，直到最后（一般总在六十上下，或再晚一点）他大叫一声，双手一扬，扑倒在地。于是金钱魔鬼赶上来，把他吃掉。千千万万的人爱极了这一路数。
-
-===Original===
-“And there is also that other sort of hunt, in which some appetite or lust sets out a-chasing the jolly human, and puts him at fence and hedge, and gate and dyke, and round the spinney and over the stubble and racing over the bridge, and then double again through copse and close, and thicket and thorn, until he has spent his breath upon the high Downs, and then, after a little respite, a second clear run all the way to the grave. Which, when the hunted human sees it very near at hand, he commonly stops of set purpose, and this thing that has chased him catches him up and eats him, even as did the other. Millions are seen to pursue this lust-hunted course, and some even try to combine it with that other sort of money-devil-huntedness. But the advice is given to all in youth that they must make up their minds which of the two sorts of exercises they would choose, and the first is commonly praised and thought worthy; the second blamed. Why, I do not know. Our elders say to us, ‘Boy, choose the Money-Devil, give that Lord his run.’ Both kinds of sport have seemed to me most miserable, but then I speak only for myself, and I am eccentric in the holidays I choose and the felicity I discover for myself in the conduct of my years.
-
-“For, so far as I am concerned, my pleasure is found rather in having a game with that Great Three-toed Sloth, which is the most amiable of hell’s emissaries, and all my life have I played the jolly game of tickling him forward and lolloping in front of him, now lying down until he has caught me up, and then slouching off until he came near again, and even at times making a spurt that I might have the longer sleep at the end, and give honest Sloth a good long waddle for his money.
-
-“Yet after all, my method is the same as everyone else’s, and will have the same end.
-
-“For when I see the grave a long way off, then do I mean to put on slippers and to mix myself a great bowl of mulled wine with nutmegs, and to fill a pipe, and to sit me down in a great armchair before a fire of oak or beech, burning in a great hearth, within sound of the Southern Sea.
-
-“And as I sit there, drinking my hot wine and smoking my long pipe, and watching the fire, and remembering old storms and landfalls far away, I shall hear the plodding and the paddling and the shuffling and the muffling of that great Sloth, my life’s pursuer, and he will butt at my door with his snout, but I shall have been too lazy to lock it, and so shall he come in. Then the Great Three-toed Sloth will eat me up, and thus shall *I* find the end of my being and have reached the best thing in the world.”
-
-===Chinese===
-「另外还有一路追猎：某种口腹之欲或情欲撵着那快活的人跑，逼他跳栅栏、窜树篱、越院门、蹚沟渠，绕过小树林，越过收割后的茬地，飞奔过桥，再折回来，穿过矮林和围场、荆丛和棘丛，直到他在高高的唐斯丘陵上耗尽了气；稍歇一口气，再一程畅跑，直跑到坟前。被撵的人眼见那坟近在眼前，通常便索性站住不跑了，于是追他的那东西赶上来把他吃掉，同前一路一样。眼见得千百万人在走这条欲魔追赶的路，有些人甚至还试着把它同金钱魔鬼追赶的那一路合起来走。可人人在年轻时节得到的忠告，都是要打定主意，在这两种运动里挑一种：头一种通常受褒扬、被视为体面；第二种挨骂。为什么，我不知道。长辈们对我们说：『孩子，挑金钱魔鬼吧，让那位主子跑个痛快。』这两路玩法在我看来都惨透了——不过我只为我自己说话，在挑什么假期、在怎么打点自己的年岁上给自己寻什么乐子这方面，我是个怪人。
-
-「因为就我而言，我的乐趣毋宁是同那位大三趾树懒（Great Three-toed Sloth）做游戏——它是地狱使者中心肠最好的一个。我这一辈子，玩的就是这场快活的游戏：在前头逗弄它、催它向前，自己在它前面摇摇摆摆地晃；时而躺下，等它慢吞吞赶上来；再懒洋洋溜开，等它又挨近了；有时还猛冲刺一段，好叫结局时那一觉睡得更长，也叫老实的树懒那几个钱花得值、多走一大段慢悠悠的冤枉路。
-
-「可到头来，我的法子同旁人的并无二致，结局也是同一个。
-
-「因为等我望见那坟还在老远的地方，我就打算穿上拖鞋，给自己调一大钵加了肉豆蔻的热香料酒，装满一斗烟，在一把大扶手椅里坐下，面对一炉在大壁炉里烧着的橡木或山毛榉的旺火——坐的地方，听得见南方的海。
-
-「等我坐在那儿，喝着热酒，抽着长烟斗，望着火，回想着远方旧日的风暴和一次次靠岸，我将听见我这位终身追捕者、那大树懒一路的拖沓声、趿拉声、蹭地声、闷响声；它会用鼻子拱我的门，而我懒得上锁，它便进得屋来。于是大三趾树懒把我吃掉，而我——就这样找到了我存在的终点，抵达了世上最好的东西。」
-
-===Original===
-*Myself*. “While you were speaking, Sailor, it seemed to me you had forgotten one great felicity, manly purpose, and final completion of the immortal spirit, which is surely the digging of holes and the filling of them up again?”
-
-*The Sailor*. “You are right! I had forgotten that! It is indeed an admirable pastime, and for some, perhaps for many, it is the best thing in the world!”
-
-*Myself*. “Yes, indeed, for consider how we drink to thirst again, and eat to hunger again, and love for disappointment, and journey in order to return. And consider with what elaborate care we cut, clip, shave, remove and prune our hair and beard, which none the less will steadfastly regrow, and how we earn money to spend it, and black boots before walking in the mire, and do penance before sinning, and sleep to wake, and wake to sleep; and very elaborately do pin, button, tie, hook, hang, lace, draw, pull up, be-tighten, and in diverse ways fasten about ourselves our very complicated clothes of a morning, only to unbutton, unpin, untie, unhook, let down, be-loosen, and in a thousand operations put them off again when midnight comes. Then there is the soiling of things for their cleansing, and the building of houses to pull them down again, and the making of wars for defeat or for barren victories, and the painting of pictures for the rich blind, and the singing of songs for the wealthy deaf, and the living of all life to the profit of others, and the begetting of children who may perpetuate all that same round. The more I think of it the more I see that the digging of holes and the filling of them up again is the true end of man and his felicity.”
-
-*The Poet*. “I think you must be wrong.”
-
-*Myself*. “Well then, since you know, what is the best thing in the world?”
-
-*The Poet*. “It is a mixture wherein should be compounded and intimately mixed great wads of unexpected money, new landscapes, and the return of old loves.”
-
-===Chinese===
-*我*：「水手，你讲话的当口，我倒觉得你忘了一桩大福气、一种男子汉的大志、一件不朽灵魂的最后功德——那自然就是：挖坑，再把坑填上。」
-
-*水手*：「你说得对！我把这个给忘了！这确实是件绝妙的消遣，对有些人——也许对许多人——它就是世上最好的东西！」
-
-*我*：「正是，正是。你想啊：我们喝酒，是为了再渴；吃饭，是为了再饿；恋爱，是为了失望；远行，是为了回来。再想啊：我们何等精心地剪、修、剃、拔、梳理我们的头发和胡须——它们却照样固执地长回来；我们怎样挣钱去把它花掉；怎样先把靴子擦得乌黑，再踩进泥里；怎样先做补赎，再去犯罪；睡了是为了醒，醒了是为了睡；每天早晨，又是别针、又是扣子、又是系带、又是挂钩、又是悬挂、又是穿绳、又是抽紧、又是上提、又是勒牢，用尽百样手段，把自己那身繁复的衣裳捆上身——只等午夜一到，再解扣、拔针、解带、摘钩、放下、松开，以千百道工序把它们一件件脱下来。还有：把东西弄脏，是为了把它们洗净；盖起房子，是为了再把它们拆掉；发动战争，是为了吃败仗，或打一场颗粒无收的胜仗；为瞎眼的富人作画；为耳聋的阔人唱歌；把一生过成全为旁人捞好处；再生下一批儿女，好把这一整圈轮回传下去。我越想越明白：挖坑，再把坑填上，才是人真正的归宿和福气。」
-
-*诗人*：「我看你们一定错了。」
-
-*我*：「那么，既然你懂，世上最好的东西是什么？」
-
-*诗人*：「是一副合剂：里面要调配、要水乳交融地搀和进——成沓想不到的横财，崭新的风景，还有旧爱的回眸。」
-
-===Original===
-*The Sailor*. “Oh, hear him with his return of old loves! All coming in procession, two by two, like the old maids of Midhurst trooping out of church of a Sunday morning! One would think he had slain a hundred with his eye!”
-
-*Grizzlebeard*. “All you young men talk folly. The best thing in the world is sleep.”
-
-And having said so much, Grizzlebeard stretched himself upon the bench along one side of the fire, and, pulling his blanket over his head, he would talk to us no more. And we also after a little while, lying huddled in our coats before the blaze, slept hard. And so we passed the hours till morning; now waking in the cold to start a log, then sleeping again. And all night long the wind sounded in the trees.
-
-===Chinese===
-*水手*：「哦，听听他的旧爱回眸论！全都排着队来了，两个一对、两个一对，活像米德赫斯特（Midhurst）的老小姐们星期天早晨从教堂里鱼贯而出！人家还以为他一眼瞟死过一百个呢！」
-
-*灰胡子*：「你们这些年轻人净说傻话。世上最好的东西，是睡觉。」
-
-灰胡子说完这一句，就在火旁一侧的长凳上伸展开来，把毯子往头上一拉，再不肯同我们说话了。过了一小会儿，我们几个裹着外衣、挤在火前，也都沉沉睡去。就这样，我们把一个个钟头挨到了天亮：时而冷醒过来，添上一根柴；时而又睡过去。整整一夜，风在树林里呜呜地响。
-
-## The Thirty-First of October 1902 / 一九〇二年十月三十一日
-
-===Original===
-I woke next morning to the noise, the pleasant noise, of water boiling in a kettle. May God bless that noise and grant it to be the most sacred noise in the world. For it is the noise that babes hear at birth and that old men hear as they die in their beds, and it is the noise of our households all our long lives long; and throughout the world, wherever men have hearths, that purring and that singing, and that humming and that talking to itself of warm companionable water to our great ally, the fire, is home.
-
-So thought I, half awake, and half asleep upon the hard dry earth of that floor. Yet, as I woke, my mind, not yet in Sussex, thought I was sleeping in an open field, and that there were round me comrades of the regiment, and that the embers that warmed my feet were a bivouac fire. Then I sat up, broad awake, and stiff after such a lodging, to find the Sailor crouching over the renewed flames of two stout logs on which he had established a kettle and water from a spring. He had also with him a packet of tea and some sugar, a loaf, and a little milk.
-
-Grizzlebeard, stiff and stark upon his back along the bench, his head fallen flat, unsupported, his mouth open, breathing but slightly, seemed like a man dead. As for the Poet, he lay bunched up as would a man who had got the last bit of warmth he could; and he was still in a dead sleep, right up against the further corner of the fire.
-
-I shook my coat from me and stood up.
-
-===Chinese===
-次日清晨，我是被水壶里水沸的声音唤醒的，那悦耳的声音。愿上帝赐福这声音，许它是世上最神圣的声音。因为它是婴儿降生时听见的声音，是老人在床榻上咽气时听见的声音，是我们漫长一生中家宅里长伴的声音；普天之下，凡有炉灶的地方，那温暖而亲昵的水对我们伟大的盟友火，咕嘟着、歌唱着、嗡鸣着、自言自语着——那便是家。
-
-我半睡半醒地躺在那夯土地面的干硬泥土上，这样想着。可醒来那一刻，我的心还不在萨塞克斯，只当自己睡在露天野地里，四周是团里的弟兄，暖着脚的余烬是一堆野营的篝火。随后我坐起身，完全醒透了，一夜这样投宿，浑身僵直，只见水手正蹲在两截粗柴重新燃起的火苗前，柴上架着一壶泉水。他手边还有一包茶叶、一些糖、一条面包，还有一点牛奶。
-
-灰胡子直挺挺仰躺在长凳上，头平平地垂着，无依无靠，嘴巴张开，呼吸轻微，看着像个死人。至于诗人，他蜷作一团，像是个把最后一点暖意也搂到了身上的人；他还沉在酣睡里，紧贴着离火最远的那一角。
-
-我一抖脱身上的外衣，站了起来。
-
-===Original===
-“Sailor,” I said, “how long have you been awake?”
-
-To which the Sailor answered:
-
-“Ever since I was born: worse luck! I never sleep.”
-
-“Where did you get those things,” said I, “that tea, that milk, that sugar, and that loaf?”
-
-===Chinese===
-「水手，」我说，「你醒了多久了？」
-
-水手答道：
-
-「打娘胎里生下来就一直醒着：倒霉就倒霉在这儿！我从不睡觉。」
-
-「那些东西你哪儿弄来的，」我问，「那茶叶、那牛奶、那糖，还有那条面包？」
-
-===Original===
-I yawned as I said it, and then I stretched my hands, which sleep had numbed, towards the rising life of the fire. The Sailor was still crouching at the kettle as he answered me slowly and with care:
-
-“Why, you must know that near this house there lives a Troll, who many many years ago when he was young was ensnared by the love of a Fairy, upon that heath called Over-the-world. And he brought her home to be his bride, and lives close by here in a hut that is not of this world. He is my landlord, as it were, and he it was that gave me this tea, this milk, this sugar, and this loaf, but it is no good your asking where, for no one can find that warlock house of theirs but me.”
-
-“That was a long lie to tell,” said I, “for I certainly should not have bothered myself to find out where the things came from, so only that I can get them free.”
-
-“You are right,” said the Sailor, “and I also got them free.”
-
-And having said that he upset the packet of tea, and the sugar, and the milk, right into the kettle, so that I cried out to him in alarm:
-
-===Chinese===
-我一边说一边打着哈欠，然后把睡麻了的双手，伸向火堆渐渐升腾的生机。水手仍蹲在水壶旁，慢条斯理、字斟句酌地答我：
-
-「嗬，你可得知道，这屋子附近住着一个巨魔（Troll）。许多许多年前，他年轻的时候，在一片叫作『尘世之外』（Over-the-world）的荒原上，被一位仙女（Fairy）的爱情迷住了。他把她带回家做新娘，就在这附近一座不属于这个世界的棚屋里住着。他算是我的房东。这茶叶、这牛奶、这糖、这条面包，就是他给的。不过你问在哪儿也是白问，因为他们那座魔屋，除了我，谁也找不着。」
-
-「这谎撒得可够长的，」我说，「反正只要东西是白来的，我是绝不会费那个闲心去打听它们打哪儿来的。」
-
-「你说得对，」水手说，「我拿的也确实是白来的。」
-
-话音刚落，他就把那包茶叶、糖和牛奶一股脑儿倒进了水壶，吓得我失声叫道：
-
-===Original===
-“What are you at?”
-
-But he told me, as he took the kettle off:
-
-“That is the way the Troll-tea was brewed by the Master-maid upon the heath called Over-the-world. I have been there, so I know.”
-
-And with that he gave a great kick at the Poet, who sat up suddenly from his lump of clothes, looked wild for a moment, then knew where he was, and said “Oh!”
-
-===Chinese===
-「你这是干什么？」
-
-可他一面把壶从火上端下来，一面对我说：
-
-「在『尘世之外』那片荒原上，巧姑娘（Master-maid）熬巨魔茶，就是这么个熬法。我去过那儿，所以我懂。」
-
-说着，他对诗人狠狠踹了一脚，诗人从他那堆衣裳里猛地坐起来，一时神情茫然，随即认出了身在何处，说了声「哦」。
-
-===Original===
-“It doesn’t rhyme,” said the Sailor, “but you shall have some tea.”
-
-He poured out from the kettle, into the common mug we carried, a measure of the tea, and with his jackknife he cut off a slice of bread.
-
-Our talk had awakened Grizzlebeard. That older man rose painfully from sleep, as though to see the day again were not to one of his years any very pleasing thing. He sat upon the bench, and for him, as to the one of honour, the tea was next poured out into that silver mug of his, and then was handed to him the next slice of bread. Then I drank and ate, and then the Sailor, and when all this was done we made things orderly in the hut, the Sailor and I. We folded the blankets and stood up the unburnt logs. We poured the kettle out and drank the milk, and stood the loaf upon the inglenook, and bidding farewell to that unknown place we left it, to converse with it no more. But the reason we had to put all things in order so, was (the Sailor told me) that if we angered the Troll he might never let us sleep there again.
-
-===Chinese===
-「不押韵，」水手说，「不过茶还是有你一份。」
-
-他从壶里往我们随身带的那只公用大杯中倒出一注茶，又用折叠刀切下一片面包。
-
-我们的谈话吵醒了灰胡子。这位年长者艰难地从睡眠里爬起来，仿佛对他这把年纪的人来说，再见天日并不是什么太愉快的事。他在长凳上坐定；出于对长者的敬意，下一杯茶便给他斟进了他那只银杯，接着递给他的还有下一片面包。然后我吃喝，然后是水手。这一切做完，我和水手把屋里收拾得井井有条：叠好毯子，把没烧的柴立起来，把壶里的水倒掉，把牛奶喝了，把面包立在炉边凹座上，向这不知名的地方道了别，就离开了它，再不打它的交道。至于我们为什么非得把一切收拾得这样妥帖——水手告诉我——是因为一旦惹恼了巨魔，他兴许再也不让我们在那儿过夜。
-
-===Original===
-“You are wonderful company, Sailor!” said I.
-
-“For others, perhaps,” said he, as he locked the door and put the key in his pocket, “but not for myself; and yet that is the only thing that matters!”
-
-By this time we were all upon the forest path again, turning this way and that as the Sailor might lead us. Sometimes we crossed a great ride without turning down it, and once the broad high road. But we went straight across that, and we passed many signs where it said that any common man found in these woods would be imprisoned, and some where it said that anyone not rich and yet wandering here might find themselves killed by engines. But the Sailor dodged his way nimbly about, making westward through it all, but so cunningly that even I, who know my County well, grew puzzled. I could not guess in what part of the wood we were until we came to a bottom through which a stream ran, and then I knew that this stream was the rising of the Mole, and that we were in Tilgate. Then I said to my companions: “Now the woods smell of home!”
-
-===Chinese===
-「你可真是个妙人，水手！」我说。
-
-「对旁人来说或许是，」他一面锁门、把钥匙揣回口袋，一面说，「对我自己可不是——可偏偏只有这件事顶要紧！」
-
-这时我们已重新走上林间小径，随着水手的引领东拐西绕。有时我们横穿过一条大草道而不拐进去，还有一次穿过了宽阔的大马路——我们径直走了过去。沿途经过许多牌子，上面写着：凡在林中被拿获的平民，一律监禁；还有几块写着：不富之人胆敢在此游荡，可能被机车撞死。可水手闪转腾挪，穿行其间一路向西，绕得那样刁钻，连我这个熟悉本郡的人也给绕糊涂了。我一直猜不出我们在林中哪一隅，直到来到一条穿谷而过的小溪边，我才认出这条溪是莫尔河（Mole）的源头，我们是在蒂尔盖特（Tilgate）。我便对同伴们说：「这下林子闻得出家的味道了！」
-
-===Original===
-But Grizzlebeard said that, considering what the world was like outside the County, all the County was home. And the Poet said that here were homing bits in the forest, and there were homing bits, and others that were stranger to him, and had not the spirit of our land.
-
-But the Sailor said nothing, only leading us forward by clever paths so that the servants of the rich could not do us any hurt, and then he got us into an open glade, and there we sat and rested for a moment, with our breath drawing in the morning.
-
-For the morning was not as the night had been, full of wind and hurrying clouds, but it was the morning after a gale, in which, on these high hills and among these lifting trees, the air was ambassadorial, bringing a message of life from the sea. But it was a halted air. It no longer followed in the procession of the gale, but was steady and arrived. So that the sky above us was not clouded, and had in it no sign of movement, but was pale with a wintry blue. And there was a frost and a bite all about, although it was so early in the year and winter hardly come. But the leaves had fallen early that year, and the forest was already desolate.
-
-===Chinese===
-灰胡子却说，想想郡外面的世界是什么模样，整个郡便处处是家。诗人则说，森林里这一处、那一处，有些透着乡音，有些于他陌生，缺少我们这片土地的魂。
-
-水手却一言不发，只管领我们沿机灵的小路往前走，免得阔人们的仆役伤着我们；随后他把我们带进一片开阔的林间空地，我们在那儿坐下歇了片刻，呼吸着早晨的空气。
-
-因为这清晨已不像昨夜那样风急云骤，而是大风过后的清晨：在这些高丘上、在这些挺拔的树木间，空气带着使节的气象，从海上捎来生命的讯息。但这是一股停驻了的空气。它不再跟随大风的车驾行进，而是安稳、笃定、已然抵达。于是我们头顶的天空没有云，也没有一丝动势，只泛着冬日般的淡蓝。四野有霜，有凛冽的咬啮，虽然时节尚早、冬天还几乎未到。可那年的叶子落得早，森林已经一片萧索。
-
-===Original===
-When we had rested ourselves a moment in this glade we followed the Sailor again by a path which presently he left, conducting us with care through untouched underwood, until we came to a hedge, and there across the hedge was the great main road and Pease Pottage close at hand.
-
-“I have led you through this wood,” the Sailor said, “and now you may take what road you will.”
-
-*Myself*. “Now, indeed, I know every yard of the way; and I will take you down towards our own country. But I will take you in my own fashion, for I know the better places, and the quiet lands, and a roof under which we shall be free to sleep at evening. You shall follow me.”
-
-===Chinese===
-我们在空地里歇了一小会儿，又跟着水手走上一条小径；不多时他离开小径，小心地引我们穿过未有人迹的灌木丛，来到一道树篱前；篱笆那头就是大干道，皮斯波塔奇（Pease Pottage）近在眼前。
-
-「我领你们穿过了这片林子，」水手说，「现在随你们拣哪条路走。」
-
-*我*：「这下我可是步步都认得路了；我来带你们往我们的老家去。不过我要照我自己的走法带你们，因为我认得更好的地方、更清静的地界，还有一处晚上尽可安睡的屋顶。你们跟着我就是。」
-
-===Original===
-“You know all this?” said Grizzlebeard to me curiously, “then can you tell me why all these woods are called St. Leonard’s Forest?”
-
-*Myself*. “Why, certainly; they are called St. Leonard’s Forest after St. Leonard.”
-
-*The Poet*. “Are you so sure?”
-
-*Myself*. “Without a doubt! For it is certain that St. Leonard lived here, and had a little hermitage in the days when poor men might go where they willed. And this hermitage was in that place to which I shall presently take you, from which it is possible to worship at once both our County, and God who made it.”
-
-===Chinese===
-「这些你都知道？」灰胡子好奇地问我，「那你能不能告诉我，这些林子为什么统统叫圣伦纳德森林（St. Leonard's Forest）？」
-
-*我*：「嗬，这还用说；圣伦纳德森林得名于圣伦纳德（St. Leonard）。」
-
-*诗人*：「你这么有把握？」
-
-*我*：「毫无疑义！因为圣伦纳德确凿无疑在此住过，在穷人还可以随心所往的年代，他有一座小小的隐修庐。这隐修庐就在我马上要带你们去的那个地方——在那儿，人可以同时礼拜我们的郡，和创造了这郡的上帝。」
-
-===Original===
-Saying which I took them along the side road which starts from Pease Pottage (and in those days the old inn was there), but before doing so I asked them severally whether they had any curse on them which forbade them to drink ale of a morning.
-
-This all three of them denied, so we went into the Swan (which in those days I say again was the old inn), and we drank ale, as St. Leonard himself was used to do, round about nine or ten o’clock of an autumn morning. For he was born in these parts, and never went out of the County except once to Germany, when he would convert the heathen there; of whom, returning, he said that if it should please God he would rather be off to hell to convert devils, but that anyhow he was tired of wandering, and thereupon set up his hermitage in the place to which I was now leading my companions.
-
-===Chinese===
-说着，我便领他们走上从皮斯波塔奇岔出的那条旁路（那年月，老客栈还立在路口），只是行前我先一一问了他们：身上可曾带过什么咒，禁着他们早晨喝麦酒。
-
-三人齐声否认，于是我们进了「天鹅」（Swan）——我再说一遍，那年月它就是那家老客栈——照圣伦纳德本人的老习惯，在秋日早晨九、十点钟光景喝了麦酒。因为他就是这一带生人，一生只出过一次郡，去了趟德意志，想教化那儿的异教徒；回来后说起他们，他说若蒙上帝恩准，他倒情愿下地狱去教化魔鬼；不过反正他是游荡够了，于是在那个地方——也就是我此刻领着同伴们去的地方——搭起了他的隐修庐。
-
-===Original===
-For when we had gone about a mile by the road I knew, we came to that place where the wood upon the left ends sharply upon that height and suddenly beneath one’s feet the whole County lies revealed.
-
-There, a day’s march away to the south, stood the rank of the Downs.
-
-No exiles who have seen them thus, coming back after many years, and following the road from London to the sea, hungry for home, were struck more suddenly or more suddenly uplifted by that vision of their hills than we four men so coming upon it that morning, and I was for the moment their leader; for this was a place I had cherished ever since I was a boy.
-
-===Chinese===
-我们沿我认得的那条路走了约莫一英里，就到了那个地方：左侧的森林在高地上戛然而止，整座郡陡然在脚底下一览无余。
-
-那边，南面一日行程之外，矗立着唐斯丘陵的阵列。
-
-多少浪迹多年的游子，沿着从伦敦到海边的路还乡，怀着一腔对家的饥渴，骤然望见他们的山丘而心头猛地一震——他们所受的震动，也不比我们四个人那天早晨撞见这景象时更突然、更陡然昂扬；那一刻，我做了他们的领路人：因为这地方，我从少年时代起就一直珍藏在心里。
-
-===Original===
-“Look,” said I to Grizzlebeard, “how true it is that in this very spot a man might set his seat whence-from to worship all that he saw, and God that must have made it.”
-
-“You are right,” said Grizzlebeard; “I see before me the Weald in a tumbled garden, Wolstonbury above New Timber and Highden and Rackham beyond” (for these are the names of the high hills), “and far away westward I see under Duncton the Garden of Eden, I think, to which we are bound. And sitting crowned in the middle place I see Chanctonbury, which, I think, a dying man remembers so fixed against the south, if he is a man from Ashurst, or from Thakeham, or from the pinewoods by the rock, whenever by some evil-fortune a Sussex man dies far away from home.”
-
-“Tell me,” said the Sailor, “can you fix for us here the place where St. Leonard built his hermitage?”
-
-“Certainly,” said I, and they gathered round.
-
-===Chinese===
-「你看，」我对灰胡子说，「这话多么在理：恰恰在这一个点上，人可以安下他的座位，从那里礼拜他眼见的万有，和必然造出这万有的上帝。」
-
-「你说得对，」灰胡子说，「我看见面前的威尔德像一座花木纷披的园子，沃尔斯顿伯里（Wolstonbury）在新廷伯（New Timber）之上，再往外是海登（Highden）和拉克姆（Rackham）」（这些都是高丘的名字）「；远远向西，我看见邓克顿（Duncton）山脚下的伊甸园，我想，那正是我们要去的地方。而端坐在正中、加着王冠的，是钱克顿伯里（Chanctonbury）——我想，一个垂死的萨塞克斯人，不管他是阿舍斯特（Ashurst）人、塞克姆（Thakeham）人，还是岩边松林里的人，每逢命途不济、客死他乡之时，记挂得最牢的，就是它这样定定地朝南立着。」
-
-「告诉我，」水手说，「你能不能在这儿给我们定一定，圣伦纳德把隐修庐建在了哪儿？」
-
-「当然能。」我说。他们围拢过来。
-
-===Original===
-“Here,” said I, “was the *cella*” (drawing a circle with my stick upon the ground), “and here” (moving off a yard or two) “was his *narthex* or *carfax*, as some call it, and here to the right” (and here I moved backwards and drew my stick across some sand) “was the *bibulatium*; but all the ruins of this monument have disappeared through quarrying and the effects of time, saving always such traces as can be distinguished by experts, and I am one.”
-
-Then, wishing to leave them no time for wrangling, I took them down away through Shelley Plain, and when I had gone a mile or so I said:
-
-“Is not the river to which we are bound the river of Arun?”
-
-===Chinese===
-「这儿，」我说，用杖在地上画了个圈，「是*cella*（内室）」；「这儿」（挪开一两码）「是他的*narthex*（前廊），也有人叫它*carfax*；右首这儿」——说到这里我向后退，用杖在沙上划了一道——「是*bibulatium*（饮所）；只是这处古迹的残垣，都因采石与岁月的剥蚀湮灭了，只有行家辨认得出的痕迹永远除外——我就是一个行家。」
-
-随后，为了不给他们留下抬杠的工夫，我领他们下坡穿过雪莱平原（Shelley Plain），走了一英里上下，我说：
-
-「我们要去的那条河，不是阿伦河么？」
-
-===Original===
-*The Poet*. “Why, yes. If it were not so I would never have joined you.”
-
-*The Sailor*. “Certainly we are bound for Arun, which, when a man bathes in it, makes him forget everything that has come upon him since his eighteenth year﻿—or possibly his twenty-seventh.”
-
-“Yes,” said Grizzlebeard, more gravely, “we are bound for the river of Arun, which is as old as it is young, and therein we hope to find our youth, and to discover once again the things we knew.”
-
-“Why, then,” said I, “let me mock you and cover you with disillusion, and profane your shrines, and disappoint your pilgrimage! For that trickle of water below you to the left in the dale, and that long lake you see with a lonely wood about either shore is the place where Arun rises.”
-
-===Chinese===
-*诗人*：「嗬，正是。若不是这样，我当初才不会入伙呢。」
-
-*水手*：「我们去的确实是阿伦河。人往这河里一洗，十八岁以后落到身上的一切，都忘了个干净——兴许是二十七岁以后。」
-
-「是啊，」灰胡子说得郑重了些，「我们去的是阿伦河，它老得像少，少得像老。我们指望在它里面找回我们的青春，再一度寻见那些我们熟识的东西。」
-
-「那么，」我说，「就容我来嘲弄你们，把幻灭浇你们一头一身，亵渎你们的圣地，辜负你们的朝圣吧！你们左脚下山谷里那一绺细流，你们望见的那片两岸围着寂寂树林的长湖，就是阿伦河发源的地方。」
-
-===Original===
-*Grizzlebeard*. “That is nothing to me as we go along our way. It is not little baby Arun that I come to see, but Arun in his majesty, married to salt water, and a king.”
-
-*The Sailor*. “For my part I am glad to have assisted at the nativity of Arun. Prosper, beloved river! It is your business (not mine) if you choose to go through so many doubtful miles of youth, and to grope uncertainly towards fruition and the sea.”
-
-*The Poet*. “There is always some holiness in the rising of rivers, and a great attachment to their springs.”
-
-===Chinese===
-*灰胡子*：「赶路的人不看这个。我来看的不是襁褓里的小阿伦，而是他王仪凛然的样子——娶了咸水为后，一河之王。」
-
-*水手*：「我这一面嘛，能亲逢阿伦的降生，很是欢喜。昌盛吧，可爱的河！你若偏要走过那么多可疑的青春里程，要一路摸索着奔向圆成与海，那是你的事，不是我的。」
-
-*诗人*：「河流的发端总有几分神圣，人对河源总有深深的依恋。」
-
-===Original===
-By this time we had come to the lake foot, where a barrier holds in the water, and the road crosses upon a great dam. And we watched as we passed it the plunge of the cascade; and then passing over that young river we went up over the waste land to the height called Lower Beeding, which means the lower place of prayer, and is set upon the very summit of a hill. Just as Upper Beeding is at the very lowest point in the whole County of Sussex, right down, down, down upon the distant marshes of Adur, flush, as you may say, with the sea.
-
-For when Adam set out (with the help of Eve) to name all the places of the earth (and that is why he had to live so long), he desired to distinguish Sussex, late his happy seat, by some special mark which should pick it out from all the other places of the earth, its inferiors and vassals. So that when Paradise might be regained and the hopeless generation of men permitted to pass the Flaming Sword at Shiremark Mill, and to see once more the four rivers, Arun and Adur, and Cuckmere and Ouse, they might know their native place again and mark it for Paradise. And the best manner (thought Adam) so to establish by names this good peculiar place, this Eden which is Sussex still, was to make her names of a sort that should give fools to think. So he laid it down that whatever was high in Sussex should be called low, and whatever was low should be called high, and that a hill should be called a plain, and a bank should be called a ditch, and the North wood should be south of the Downs, and the Nore Hill south of the wood, and Southwater north of them all, and that no one in the County should pronounce *th*, *ph*, or *sh*, but always *h* separately, under pain of damnation. And that names should have their last letters weighed upon, contrariwise to the custom of all England.
-
-===Chinese===
-这时我们已走到湖尾，一道堰坝拦着湖水，大路就从高高的坝上越过。经过时我们看了看瀑布的跌落；随后跨过那条幼年的河，登上荒地，攀上那处叫下比丁（Lower Beeding）的高地——意思是「较低的祈祷之地」——恰恰坐落在一座山的顶上。正如上比丁（Upper Beeding）恰恰坐落在全萨塞克斯郡最低的点上，一路向下、向下、再向下，直落到阿杜尔河（Adur）远处的沼泽里，可以说，与海齐平。
-
-想当初亚当（在夏娃的帮助下）着手给天下万地命名（所以他才不得不活得那么长），他有心给萨塞克斯——他晚近的幸福居所——留一个特别的记号，好把它从大地上一切别的地界里认出来——那些地界，不过是它的属下与附庸。如此，将来乐园重得、无望的人类获准通过夏尔马克磨坊（Shiremark Mill）的火焰之剑，再见那四条河——阿伦河与阿杜尔河、卡克米尔河（Cuckmere）与乌斯河（Ouse）——时，他们便能重新认出故土，认出它就是乐园。而用名字坐实这独有的善地、这至今仍是伊甸的萨塞克斯，最好的法子（亚当想）就是让它的名字成为一种叫蠢人动脑子的名字。于是他规定：萨塞克斯凡高的都叫低，凡低的都叫高；山要叫平原，堤要叫沟渠；北林（North wood）要在唐斯丘陵之南，诺尔山（Nore Hill）要在北林之南，南水（Southwater）要在它们全体的北面；郡中任何人不得把 *th*、*ph*、*sh* 连读，必须把 *h* 单独吐出，违者罚下地狱。还有，地名的尾字母必须重读，与全英格兰的惯例相反。
-
-===Original===
-So much for our names, which any man may prove for himself by considering Bos‑ham, and Felp‑ham, and Hors‑ham, and Arding‑ly, and the square place called “Roundabout.” Or the Broadbridge, which is so narrow that two carts cannot pass on it. God knows we are a single land!
-
-We had passed then, we four (and hungry, and stepping strongly, for it was downhill), we had passed under the cold pure air of that good day from Lower Beeding down the hill past Leonard’s Lee, and I was telling my companions how we might hope to eat and drink at the Crabtree or at Little Cowfold, when the Sailor suddenly began to sing in a manner so loud and joyful that in some more progressive place than the County he would most certainly have been thrown into prison. But the occasion of his song was a good one, for debouching through the wooded part of the road we had just come upon that opening whence once more, though from a lower height, the open Weald and the magnificence of the Downs is spread out to glorify men’s eyes. He sang that song, which is still native to this land, through all the length of it, and we who had heard it each in our own place first helped him with the chorus, and then swelled it altogether in diverse tones. He beginning:﻿
-
-===Chinese===
-我们的名字就是这副模样，谁都可以亲自验证：想想博沙姆（Bos-ham）、费尔帕姆（Felp-ham）、霍舍姆（Hors-ham）、阿丁利（Arding-ly），还有那处四四方方却叫「转盘」（Roundabout）的地方；再不然想想宽桥（Broadbridge）——窄得两辆马车都错不开。上帝知道，我们是一块独一份的土地！
-
-我们四个人——饿着肚子，脚步铿锵，因为一路下坡——就这样在下比丁那冷冽纯净的空气里下了山，过了伦纳德李（Leonard's Lee）；我正对同伴们讲，我们有望在「螃蟹树」（Crabtree）或小考福德（Little Cowfold）吃上喝上，水手突然放声唱了起来，那唱法之响亮欢畅，若是在比本郡更「进步」些的地方，他笃定要被抓进牢里。但他这歌起的正是时候：我们刚从大路两旁的林段里穿出来，正撞上那道豁口——从这里，虽然地势低了些，开阔的威尔德与唐斯丘陵的壮丽再一次铺展开来，荣耀人的眼睛。他把那支至今仍长在这片土地上的歌，从头到尾唱了一遍；我们几个各自在故乡都听过它，先是帮他搭腔唱和，随后各按各的调门齐声唱涨起来。他起的头：
-
-===Original===
-When we had all done singing and were near the Crabtree, the Sailor said:
-
-“Now, was not that a good song?”
-
-“Yes,” said I, “and well suited to this morning and to this air, and to that broad sight of the lower land which now spreads out before us.”
-
-For even as I spoke we had come to that little shelf on which the Crabtree stands, and from which one may see the Downs all stretched before one, and Bramber Gap, and in the notch of it the high roof of Lancing; and then onwards, much further away, Arundel Gap and the hills and woods of home. It was certainly in the land beneath us, and along the Weald, which we overlooked, that once, many years ago, a young man must have written this song.
-
-===Chinese===
-等大家唱罢，人也将近「螃蟹树」了，水手说：
-
-「怎么样，这歌不好么？」
-
-「好，」我说，「而且正配得上这个早晨、这口空气，配得上此刻铺展在我们面前的那一大片低地的开阔景象。」
-
-就在我说话的当口，我们已到了「螃蟹树」所在的那道小台地；从那里望出去，唐斯丘陵尽展眼前，还有布拉姆伯山口，山口的凹处是兰辛（Lancing）的高屋顶；再往前，更远处，是阿伦德尔山口和家乡的丘林。多年前，必是有个年轻人，就在我们脚下这片土地、我们俯瞰着的威尔德沿上，写下了这支歌。
-
-===Original===
-*Grizzlebeard*. “In what places, Myself, do you find that you can sing?”
-
-*Myself*. “In any place whatsoever.”
-
-*The Sailor*. “As, for instance, at the table of some rich money-lending man who has a few men friends to dinner that night, with whom he would discuss Affairs of State, and who has only asked you because you were once a hanger-on of his great-nephew’s. This would seem to me an excellent occasion on which to sing ‘Golier!’﻿”
-
-*The Poet*. “Yes, or again, when you are coming (yourself small and unknown) to the reception of some wealthy hostess from whom you expect advancement. It was in such a place and at such a time that Charlie Ribston, now in jail, did first so richly produce his song, ‘The Wowly Wows,’ which has that jolly chorus to it.”
-
-===Chinese===
-*灰胡子*：「『我』，你觉得在哪些地方唱得了歌？」
-
-*我*：「任何地方都唱得。」
-
-*水手*：「比如说，某位放贷的阔人当晚宴请几位男友，要同他们商议国家大事，请你只因你当年给他侄孙当过跟班——依我看，这就是唱上一曲《戈利耶！》的天赐良机。」
-
-*诗人*：「不错，再比如，你自己人微名轻，却去赴某位阔太太的招待会，指望从她那里谋个升进。正是在那样一个场合、那样一个时刻，如今蹲在牢里的查理·里布斯顿（Charlie Ribston）头一回那样酣畅地拿出了他那支《呜哩呜哩》（The Wowly Wows），就是带那段快活副歌的。」
-
-===Original===
-*Grizzlebeard*. “The reason I asked you where you could sing was, that I thought it now impossible in any place, I mean in this realm, and in our dreadful time. For is there not a law, and is it not in force, whereby any man singing in the open, if he be overheard by the police, shall be certified by two doctors, imprisoned, branded, his thumb marks taken, his hair shaved off, one of his eyes put out, all his money matters carefully gone into backwards and forwards, and, in proportion to the logarithm of his income a large tax laid on? And after all this the duty laid upon him under heavy pains of reporting himself every month to a local committee, with the parson’s wife up top, and to a politician’s jobber, and to all such other authorities as may see fit, pursuant to the majesty of our Lord the King, his crown and dignity? I seem to have heard something of the kind.”
-
-“Yes, you are right enough,” said I; “but when a man comes to lonely places, which are like islands and separate from this sea of tyranny, as, for instance, this road by Leonard’s Lee, why a man can still sing.”
-
-*The Sailor*. “Yes, and in an inn.”
-
-“In a few inns,” said I, “under some conditions and at certain times.”
-
-*Grizzlebeard*. “Very well, we will choose upon this march of ours such inns and such times. And is this one?” he added, pointing to the Crabtree.
-
-“Not outside,” I answered cautiously, “nor at this hour.”
-
-===Chinese===
-*灰胡子*：「我方才问你们哪里唱得了歌，是因为依我看，如今哪里也唱不得了——我是说在这个国度，在这个可怕的时代。难道没有那样一条法律么？难道它没有生效么？凡在露天唱歌、又被警察听了去的人，一律由两名医生出具证明，投入监狱，烙上烙印，取下拇指印，剃光头发，挖掉一只眼睛，把他全部的钱财往来从头到尾细细查一遍，再按他收入的对数比例，课一笔重税？这一切之后，还要责成他每月向一个地方委员会报到——委员会顶上坐着牧师太太，还有政客的门客，以及一切自认为合适的权威——以彰显我王陛下、他的王冠与尊威？我仿佛听说过这一类的事情。」
-
-「是，你说得没错，」我说，「可人走到荒僻的地方——它们像一座座岛，从这片暴政的海里分离出来，比如伦纳德李旁边的这条路——人还是唱得的。」
-
-*水手*：「是，还有酒馆里也唱得。」
-
-「少数几家酒馆，」我说，「在某种条件下、某些时辰里。」
-
-*灰胡子*：「很好，那我们这一路就专拣那样的酒馆、那样的时辰。这一家算不算？」他指着「螃蟹树」补了一句。
-
-「外头不行，」我谨慎地答，「这个时辰也不行。」
-
-===Original===
-“However,” said the Poet, “we will eat.”
-
-So we sat outside there upon the benches of the Crabtree Inn, eating bread and cheese.
-
-Now when we had eaten our bread and cheese in that cold, still air, and overlooking so great a scene below us, and when we had drunk yet more of the ale, and also of a port called Jubilee (for the year of Jubilee was, at the time this walk was taken, not more than five years past), the Sailor said in a sort of challenging tone:
-
-“You were saying, I think, that a man could only sing today in certain lonely places, such as all down that trim hedgerow, which is the roadside of Leonard’s Lee, and when Grizzlebeard here asked whether a man might sing outside the Crabtree, you said no. But I will make the experiment; and by way of compromise, so that no one may be shocked, my song shall be of a religious sort, dealing with the great truths. And perhaps that will soften the heart of the torturers, if indeed they have orders, as you say, to persecute men for so simple a thing as a song.”
-
-*Grizzlebeard*. “If your song is one upon the divinities, it will not go with ale and with wine, nor with the character of an inn.”
-
-*The Sailor*. “Do not be so sure. Wait until you have heard it. For this song that I am proposing to sing is of a good loud roaring sort, but none the less it deals with the ultimate things, and you must know that it is far more than one thousand years old. Now it cannot be properly sung unless the semi-chorus (which I will indicate by raising my hands) is sung loudly by all of you together, nor unless the chorus is bellowed by the lot of you for dear life’s sake, until the windows rattle and the populace rise. Such is the nature of the song.”
-
-Having said so much then, the Sailor, leaning back, began in a very full and decisive manner to sing this
-
-===Chinese===
-「不管怎样，」诗人说，「我们要吃饭。」
-
-于是我们在「螃蟹树」客栈外面的长凳上坐下，吃着面包和奶酪。
-
-我们就在那清冷而静谧的空气里，俯瞰着脚底下如此壮阔的景象，吃完了面包和奶酪，又多喝了几杯麦酒，还有一款叫「禧年」（Jubilee）的波特酒（这次漫游的时候，禧年过去还不到五年）。这时水手用一种叫阵的口气说：
-
-「你方才好像说，如今人只在某些荒僻地方才唱得歌，比如沿伦纳德李路边那道齐整的树篱一路；灰胡子问在『螃蟹树』外头唱不唱得，你说不。可我要做个实验；作为折中，免得吓着谁，我这支歌将是宗教一类，讲的是伟大的真理。兴许这样还能软化那班刑吏的心肠——倘若他们真像你说的那样，得了命令要为唱歌这样一桩简单的事迫害人。」
-
-*灰胡子*：「你那歌若是唱神明的，就同麦酒和葡萄酒不搭，也同酒馆的品格不搭。」
-
-*水手*：「先别把话说死。等听完了再说。我要唱的这支歌，嗓门洪亮、气势汹汹，却又句句关乎终极的事，而且你须知道，它的岁数远远不止一千岁。这歌要唱得地道，除非半合唱（我抬手为号）由你们全体齐声高唱，副歌由你们一齐豁出命去吼，吼得窗棂乱颤、众民起身，否则就不成体统。这支歌，天性便是如此。」
-
-话说到这儿，水手往椅背上一仰，用十足饱满、斩钉截铁的腔调，开始唱起这支
-
-===Original===
-> “Pelagius lived in Kardanoel,
-
- And taught a doctrine there,
-
- How whether you went to Heaven or Hell,
-
- It was your own affair.
-
-> “How, whether you found eternal joy
-
- Or sank forever to burn,
-
- It had nothing to do with the Church, my boy,
-
- But was your own concern.”
-
-*Grizzlebeard*. “This song is blasphemous.”
-
-*The Sailor*. “Not at all﻿—the exact contrary, it is orthodox. But now I beg of you do not interrupt, for this is the semi-chorus.”
-
-===Chinese===
-> 『佩拉纠住在卡达诺尔（Kardanoel），
-
- 在那里传他的一条道理：
-
- 无论你升天堂，还是下地狱，
-
- 那全是你自己的事。
-
-> 『至于你是享到永恒的喜乐，
-
- 还是沉沦永火里烧，
-
- 这同教会毫不相干，我的孩子，
-
- 全看你自己的操劳。』
-
-*灰胡子*：「这支歌是渎神的。」
-
-*水手*：「绝非如此——恰恰相反，它是正统的。只是现在我求诸位别打岔，因为下面是半合唱。」
-
-===Original===
-> [*Semi-chorus*.]
-
-In this semi-chorus we all joined, catching it up as he went along, and then the Sailor, begging us to put all our manhood into it, launched upon the chorus itself, which was both strong and simple.
-
-> [*Chorus*.]
-
-When we had got as far as this, which was the end of the first verse, and defines the matter in hand, the very extravagant noise of it all brought out from their dens not a few of the neighbourhood, who listened and waited to see what would come. But the Sailor, not at all abashed, continued, approaching the second verse.
-
-===Chinese===
-> [半合唱（Semi-chorus）。]
-
-这半合唱我们人人加入，跟着他的调门一句句接了上去；随后水手请我们把全部的男子气灌进去，一头扎进了副歌——那副歌又刚劲又简单。
-
-> [副歌（Chorus）。]
-
-唱到这儿——这是第一节词的末尾，也把正题定了调——那阵惊天动地的喧响，把左邻右舍不少人都从窝里引了出来；他们听着，等着看下文。水手却毫不窘迫，继续向第二节词进发。
-
-===Original===
-> [*Semi-chorus*.]
-> [*Chorus*.]
-
-At the end of this second verse the crowd had grown greater, and not a few of them had dropped their lower jaws and stood with their mouths wide open, never having heard a song of this kind before. But the Sailor, looking kindly upon them, and nodding at them, as much as to say, “You will understand it all in a minute,” took on the third verse, with still greater gusto, and sang:﻿
-
-> [*Semi-chorus*.]
-> [*Chorus*.]
-
-===Chinese===
-> [半合唱（Semi-chorus）。]
-> [副歌（Chorus）。]
-
-第二节词唱完，人围得更多了，不少人下巴都耷拉下来，张着嘴呆立当场——这样的歌，他们有生以来头一回听。水手却和颜悦色地看着他们，朝他们点头，仿佛是说「一会儿你们就全懂了」，随即以更足的兴头接起第三节词，唱道：
-
-> [半合唱（Semi-chorus）。]
-> [副歌（Chorus）。]
-
-===Original===
-When we had finished this last chorus in a louder mode than all the rest, you may say that half the inhabitants of that hill were standing round. But the Sailor, rising smartly and putting money down upon the table to pay for our fare and somewhat over, bade us all rise with him, which we did, and then he spoke thus to the assembly:﻿
-
-“Good people! I trust you clearly heard every word of what we have just delivered to you, for it is Government business, and we were sent to give it to you just as we had ourselves received it of the Cabinet, whose envoys we are. And let me add for your comfort that this same Government of our Lord the King (his crown and dignity), ever solicitous for the welfare of poorer folk, has given us monies wherewith to refresh all the people of Sussex all our way along. On which account I have left here upon the table, in the name of the aforesaid Right Honourables, a sum of five shillings, against which you may order ale to the breaking point, and so good day to you. But you are strictly charged that you do not follow us or molest us in any fashion, to the offence of those good Ministers who lie awake at night, considering the good of the people, and the service of our Lord the King (his crown and dignity). Oyez! Le Roi le veult!”
-
-And having said this he beckoned us to follow him, and as we strode down the road we heard them all cheering loudly, for they thought that time had come which is spoken of by the Prophet Habakkuk, “When the poor shall be filled and the rich shall be merry.” A thing that never yet was since the beginning of the world.
-
-===Chinese===
-最后一遍副歌，我们唱得比先前哪一遍都响；唱罢，可以说，半座山的人都被吸引到四周站定了。水手利落地站起身，往桌上放下饭钱——还多放了些——招呼我们随他起身，我们照办了；随后他对围观众人这样说道：
-
-「善良的人们！我相信，我们方才传达给你们的每一个字，你们都听得清清楚楚，因为这是政府公事；我们受内阁差遣——我们便是内阁的使节——把它原样传达给你们，如同我们自己原样领受的一样。再容我为诸位的安心添一句：我王陛下政府（他的王冠与尊威）素来关怀贫苦百姓的福祉，已发下款项，供我们一路犒赏全萨塞克斯的人民。为此，我已以诸位可敬的大人先生之名，在桌上留下五先令，凭它尽管叫麦酒，叫到撑破为止，就此告辞，日安。但严令你们不得以任何方式尾随或纠缠我们，以免开罪那几位贤良的部长大人——他们夜夜躺着不睡，为人民谋福祉，为我王陛下（他的王冠与尊威）效劳。肃静！王意如此！（Oyez! Le Roi le veult!）」
-
-说完他招手让我们跟上；我们大步下路而行时，听见他们全体在高声欢呼，因为他们以为先知哈巴谷（Habakkuk）预言的那个时辰到了——「穷人得饱足，富人得欢乐」。开天辟地以来，这等事还从来没发生过。
-
----
-
-===Original===
-As we swung down the road which leads at last to Little Cowfold, Grizzlebeard, thinking about that song, said:
-
-“I cannot believe, Sailor, that your song is either old or true; for there is no such place as Kardanoel, and Pelagius never lived there, and his doctrine was very different from what you say, and the blessed Germanus would not have hurt a fly. As witness that battle of his somewhere in Flint, where he discomforted the Scotch, of all people, by talking Hebrew too loud, although he only knew one word of the tongue. Then, also, what you say of ale is not ecclesiastical, nor is it right doctrine to thank the Lord for heresy.”
-
-*The Sailor*. “Anything you will! But every church must have its customs within reason, and this song, or rather hymn, is of Breviary, and very properly used in the diocese of Theleme upon certain feast days. Yes, notably that of Saints Comus and Hilarius, who, having nothing else to do, would have been cruelly martyred for the faith had they not contrariwise, as befits Christian men, be-martyred and banged to death their very persecutors in turn. It is a prose of the church militant, and is ascribed to Dun-Scotus, but is more probably of traditional origin. Compare the ‘Hymn to the Ass,’ which all good Christian men should know.”
-
-*Grizzlebeard*. “Nevertheless I doubt if it be for the strengthening of souls, but rather a bit of ribaldry, more worthy of the Martyrs’ Mount which you may know, than of holy Sussex.”
-
-===Chinese===
-我们迈开大步，顺那条最终通到小考福德的路走去；灰胡子琢磨着那支歌，说：
-
-「水手，我没法相信你那支歌又古老又真实；因为根本没有什么卡达诺尔，佩拉纠（Pelagius）也从没在那儿住过，他的学说同你唱的根本是两回事，还有那位有福的格尔马努斯（Germanus），连只苍蝇都不肯伤害。他在弗林特（Flint）哪一处打的那场仗就是明证——他单凭把希伯来语讲得太响，就挫败了苏格兰人，偏偏挫败的是苏格兰人——虽然那话他统共只会一个词。再者，你唱的麦酒那部分不成体统，为异端感谢主，也不是正当的教义。」
-
-*水手*：「随你怎么说！但凡教会，总得在情理之内有自己的习俗；这支歌——不如说这首圣咏——出自《日课经》，在忒勒美（Theleme）教区的某些瞻礼日上使用，甚为得体。是啊，尤其是圣科穆斯（Comus）与圣希拉里乌斯（Hilarius）的瞻礼——那两位圣者闲来无事，本要为信仰惨遭殉道，幸而他们反其道而行之，像基督徒该做的那样，把迫害他们的人反过来殉了一道、撞了个死。这是一首战斗教会的散文颂歌，托名邓-司各脱（Dun-Scotus），但多半源出传统。可比照那首《驴子颂》（Hymn to the Ass），一切善良的基督徒都该知道它。」
-
-*灰胡子*：「话虽如此，我还是怀疑它能不能坚固灵魂；依我看它更近于一截浪荡小调，配得上你也许知道的那座殉道者山（Martyrs' Mount），配不上神圣的萨塞克斯。」
-
-===Original===
-When we had come to Little Cowfold, which we did very shortly, it was already past three in the afternoon, and therefore in such early weather (more wintry than autumn) the air had a touch of evening, and looking at the church there and admiring it, we debated whether we should stop in that place a little while and pick a quarrel with anyone, or lacking that, sing another song, or lacking that, drink silently. For Virgil says, “*Propria quae Cowfold Carmen Cervisia Ludus.*”
-
-But as it was so late we thought we would not do any of these things, but take the way along to Henfield and get us near to the Downs, though how far we should go that night we none of us could tell. Only we were settled on this, that by the next day, which would be All-Hallows, we must come upon the river Arun and the western part of the County, and all the things we knew.
-
-So we went on southward towards Henfield, and as we went, Grizzlebeard, who was striding strongly, reminded us that it was All-Halloween. On this night of all nights in the year there is most stir and business among the things that are not seen by men, and there is a rumour in all the woods; and very late, when men are sleeping, all those who may not come to earth at any other time, come and hold their revels. The Little People who are good for the most part, dance this night in the meadows and undergrowth, and move in and out of the reeds along the river bank, and twine round and round in rings holding hands upon the flat pastures, the water meadows, and the heaths that are nearer the sea. It is this dancing of theirs that leaves upon the grass its track in a brighter green, and marks the fields with those wheels and circles which convince unbelieving men.
-
-===Chinese===
-不多时我们就到了小考福德，那时已过下午三点；这样的早寒天气（与其说秋，不如说冬），空气里已带了一丝暮意。我们望着那里的教堂，赞叹了一番，然后商量：要不要在这地方稍停一停，寻个人吵一架；不行的话，再唱一支歌；再不行，就闷头喝酒。因为维吉尔说过：「*Propria quae Cowfold Carmen Cervisia Ludus*」（考福德自具其歌、其酒、其戏）。
-
-只是天色太晚，这些事我们一样也不想做了，便取道往亨菲尔德（Henfield）去，好靠近唐斯丘陵；那一夜要走多远，谁也说不上。只有一件事我们拿定了：到第二天，也就是诸圣节（All-Hallows），我们必须抵达阿伦河、抵达郡的西部、抵达那些我们熟识的东西。
-
-于是我们向南往亨菲尔德去。走着走着，大步流星的灰胡子提醒我们：今晚是万圣节前夜（All-Halloween）。一年三百六十五夜，数这一夜，那些人眼看不见的东西最忙碌、最多营生；所有的林子里都有一片窃窃私语。夜深人静、人都睡熟之后，凡平日不得现身尘世的一切，都来到地上，大开他们的欢宴。小精灵们（Little People）——他们多半善良——今夜在草场和灌木丛中舞蹈，在河岸的芦苇间穿进穿出，手拉着手，在平坦的牧草地、水草滩和靠近海边的石楠荒原上，一圈一圈盘旋。正是他们的舞步，在草上留下颜色更青的痕迹，在田野里印下一个个轮盘和圆圈，叫不信的人也不能不信。
-
-===Original===
-The Poet said that he had seen the Little People, but we knew that what he said was false.
-
-Grizzlebeard said that though he had not seen them he believed, in reward for which the Little People had blest him all his life. And that was why (he told us) he was so rich, for though his father had left him plenty, the Little People had increased it, because he had neither doubted them nor ever wished them ill.
-
-*The Sailor*. “Then you were lucky! For it is well known that those who come upon the Little People dancing round and round are caught by them in the middle of the ring. And the Little People laugh at them with a noise like very small silver bells. And then, as though to make amends for their laughter, they lead the mortal away to a place where one can go underground. And when they get there, in a fine hall where the Queen sits with Oberon, it is ordered that the man shall be given gold. They bring him a sack, and he stuffs it full of the gold pieces, full to the neck, and he shoulders it and makes to thank them, when, quite suddenly, he finds he is no longer in that hall, but on the open heath at early morning with no one about, and in an air quite miserably cold. Then that man, shivering and wondering whether ever he saw the Little People or no, says to himself, ‘At least I have my gold.’ But when he goes to take the sack up again he finds it very light, and pouring out from it upon the ground he gets, instead of the gold they gave him, nothing but dead leaves; the round dead leaves and brown of the beech, and of the hornbeam, for it is of this sort that they mint the fairy gold. They say that as he leaves it there, disappointed and angry at his adventure, he seems to hear again, though it is daylight, far down beneath the ground, the slight tinkle of many tiny silver bells, and knows that it is the Little People laughing.”
-
-===Chinese===
-诗人说他见过小精灵，可我们知道他说的是假话。
-
-灰胡子说，他虽没见过他们，却相信他们；作为报答，小精灵们祝福了他一生。他告诉我们，他之所以这么有钱，缘故正在于此：他父亲虽然给他留下不少家产，小精灵们又替他添了又添，因为他从不怀疑他们，也从没起过坏心。
-
-*水手*：「那你可走运了！因为谁都知道，撞见小精灵们团团起舞的人，会被他们捉进圈子的正当中。小精灵们笑他，笑声像极小的银铃。随后，仿佛是补偿那阵笑，他们把这凡人领到一处可以入地的地方。到了那儿，在一座女王与奥伯龙（Oberon）同坐的华美殿堂里，他们吩咐给他金子。他们给他搬来一条口袋，他把金币一枚枚塞满，塞到袋口，扛上肩，正要道谢，突然发现自己已不在那座殿堂里，而是在清晨空无一人的荒原上，四下的空气冷得凄凄惶惶。那人打着哆嗦，心里嘀咕自己到底见没见过小精灵，暗想：『至少金子还在。』可等他再去扛那条口袋，却觉得它轻飘飘的；往地上一倒，他们给他的金子不见了，倒出来的全是枯叶——圆圆的、褐色的山毛榉和鹅耳枥的枯叶，因为精灵金子就是拿这种叶子铸的。据说，他失望而愠怒地把叶子撂在那儿走开时，虽是大白天，还仿佛听见地底下深深的地方，传来许多小小银铃的细碎叮当，便知道那是小精灵们在笑。」
-
-===Original===
-*Grizzlebeard*. “So it may be for those who have the great misfortune to see the Little People, but, as I told you, I have never seen them, and with me it has been the other way about. Year after year have I picked up the dead leaves, until all the leaves of my life were dead, and year after year have I found between my hands gold and more gold.”
-
-*The Poet*. “I tell you again I have seen them, and when I was a younger man I saw them often, and I would be with them for hours in that good place of theirs where nothing matters very much and no one goes away.”
-
-*The Sailor*. “And what did they give you beyond that loon look which is the mark of all your tribe?”
-
-*The Poet*. “Why, they gave me the power to conceive good verse, and this I still retain.”
-
-===Chinese===
-*灰胡子*：「遭了大不幸、亲眼看见小精灵的人，兴许是这样；可我说过，我从没见过他们，我的路数恰恰相反。年复一年，我拾起枯叶，直到我一生的叶子全部枯死；年复一年，我在自己两手之间，发现的却是金子，越来越多的金子。」
-
-*诗人*：「我再说一遍，我见过他们；我年轻时常见，一待就是几个钟头，待在他们那个好地方——那地方没什么事顶要紧，也没有人离开。」
-
-*水手*：「那除了你这一脸呆相——你们那一族全有这印记——他们还给了你什么？」
-
-*诗人*：「嗬，他们给了我构思好诗的才能，这才能我至今还留着。」
-
-===Original===
-*The Sailor*. “Now indeed, Poet, I believe, which I did not at first, that you have seen the Little People. For what you have just said proves it to me. You also have handled fairy gold﻿—and there are many like you. For the Little People gave you verse that seemed well minted, sterling and sound, and you put it into your sack and you bore it away. But when you came out into man’s-world and tasted the upper air, then, as all your hearers and your readers know, this verse turned out to be the light and worthless matter of dead leaves. Oh, do not shake your head! We know that verse of youth which the fairies give us in mockery; only we, when we grow up, are too wise to cherish the bag-full. We leave it for the wind to scatter, for it is all dead leaves. Only you poets hang on to your bag and clutch it and carry it with you, making fools of yourselves all your lives long, while we sturdy fellows in a manly fashion turn to the proper things of men in man’s-world, and take to lawyering and building, and the lending of money and horse-doping, and every other work that befits a man.”
-
-*Grizzlebeard*. “And you, Myself, have you ever seen the Fairies?”
-
-*Myself*. “I do not think so. I do not think I have ever seen them: alas for me! But I think I have heard them once or twice, murmuring and chattering, and pattering and clattering, and flattering and mocking at me, and alluring me onwards towards the perilous edges and the water-ledges where the torrent tumbles and cascades in the high hills.”
-
-*The Sailor*. “What did they say to you?”
-
-*Myself*. “They told me I should never get home, and I never have.”
-
-===Chinese===
-*水手*：「这回我信了，诗人——起先我可不信——你真见过小精灵。因为你方才那句话就证明了这一点。你也摸过精灵金子——你这样的人还多着呢。小精灵们给你的诗，看着铸工精良、成色十足、响当当的，你把它装进袋子，扛了就走。可等你走进人的世界、呼吸了上界的空气，那诗——你的听者和读者全都知道——就现了原形，成了枯叶那种又轻又不值钱的货色。哦，别摇头！青春年少精灵们嘲弄着赠我们的那种诗，我们都知道；只是我们长大以后，学乖了，不肯把那一袋当宝贝。我们由风把它吹散，因为它全是枯叶。唯独你们这些诗人，死攥着你们的袋子不撒手，扛着它走一辈子，一辈子出丑；我们这些壮实的汉子呢，则以男人的做派，转向男人世界里男人的正业——当律师，盖房子，放贷，给马下药，以及其他一切配得上男人的营生。」
-
-*灰胡子*：「那么你呢，『我』，你见过精灵么？」
-
-*我*：「我想没有。我想我从没见过他们：真是不幸！可我想，我有一两回听见过他们：低语着、饶舌着，噼啪着、脆响着，奉承着我、又嘲弄着我，一路诱我向前，走向那些危崖的边沿、走向高山上急流翻滚飞泻的水畔岩台。」
-
-*水手*：「他们对你说了什么？」
-
-*我*：「他们告诉我，我永远到不了家。我确实从来没到过。」
-
-===Original===
-As we so talked the darkness began to gather, for we had waited once or twice by the way, and especially at that little lift in the road where one passes through a glen of oaks and sees before one great flat water meadows, and beyond them the high Downs quite near.
-
-The sky was already of an apple green to the westward, and in the eastern blue there were stars. There also shone what had not yet appeared upon that windless day, a few small wintry clouds, neat and defined in heaven. Above them the moon, past her first quarter but not yet full, was no longer pale, but began to make a cold glory; and all that valley of Adur was a great and solemn sight to see as we went forward upon our adventure that led nowhere and away. To us four men, no one of whom could know the other, and who had met by I could not tell what chance, and would part very soon forever, these things were given. All four of us together received the sacrament of that wide and silent beauty, and we ourselves went in silence to receive it.
-
-===Chinese===
-我们这样谈着，夜色开始聚拢——因为一路上我们已停了一两回，尤其是在路面上那道小小的隆起处：人在那里穿过一段橡树的山谷，眼前豁然是大片平坦的水草滩，滩后高高的唐斯丘陵近在咫尺。
-
-西边的天已是一色苹果绿，东边的深蓝里有了星。那里还亮着几朵小小的冬云——无风的那一整天里，它们还没有露过面——在天上干净利落、轮廓分明。云的上方，那过了上弦而未及望的月亮，已不再苍白，开始酿出一团冷冷的清辉；我们朝着那场不通往任何去处、只通向远方的奇遇走去，整条阿杜尔河谷，是一片庄严壮伟的景象。我们四个人，彼此谁也说不上认识谁，因缘际会不知怎么凑到了一处，转瞬就要永远分手——这些景象，却是给了我们。我们四个一同领受了那辽阔而静默之美的圣事，而我们也正是默然前行，去领受它的。
-
----
-
-===Original===
-And so when it was full dark we came to Henfield, and determined that it was time for bread, and for bacon, and for ale﻿—a night meal inspired by the road and by the tang of the cold. For you must know that once again, though it was yet so early in the year, a very slight frost had nipped the ground.
-
-We made therefore for an inn in that place, and asked the mistress of it to fry us bacon, and with it to give us bread and as much ale as four men could drink by her judgment and our own; and while we sat there, waiting for this meal, the Sailor said to me:
-
-“Come now, Myself, since you say that you know the County so well, can you tell us how Hog is made so suitable to Man?”
-
-*Grizzlebeard*. “Why, no man can tell that, for we only know that these things are so. But some men say that in the beginning the horse was made for man to ride, and the cow for man to milk, and the hog for man to eat; with wheat also, which was given him to sow in a field, just as those stars and that waxing moon were given him to lift his eyes towards heaven, and the sun to give him light and warmth by day. But others say that all things are a jumble, and that the stars care nothing for us, and that the moon, if only the truth were known, is a very long way off, and a useless beast (God forgive me! It is not I that speak thus, but they!), and that we just happened upon horses (which I can well believe when I see some men ride), and that even that most-perfectly-fitting creature and manifestly-adapted-to-man, that hale four-footed one, the Hog, was but an accident, and is not an end in himself for us, but may, in the change of human affairs, be replaced by some other more suitable thing. All things are made for an end, but who shall say what end?”
-
-===Chinese===
-等到天黑透，我们到了亨菲尔德，认定是时候吃面包、吃熏肉、喝麦酒了——一顿由道路和寒气激励出来的夜餐。要知道，虽然时节还这么早，一层薄薄的霜，又把地面咬了一口。
-
-于是我们寻到那地方的一家酒馆，请老板娘给我们煎熏肉，配上面包，还有麦酒——多少算够四个人喝，由她掂量，也由我们自己掂量。我们坐在那儿等饭的工夫，水手对我说：
-
-「喂，『我』，既然你说你对本郡这么熟，那你能不能告诉我们，猪（Hog）是怎么造得这样合乎人（Man）之用的？」
-
-*灰胡子*：「嗬，这个谁也说不上来，我们只知道事情就是这样。不过有人说，起初，马造出来是给人骑的，牛造出来是给人挤奶的，猪造出来是给人吃的；还有小麦，给他撒种在田里；正如那些星和那轮渐盈的月亮，造出来是给他举目望天的；太阳，是白天给他光和暖的。可也有人说，万物全是一团乱麻，说星星根本不把我们放在心上，说月亮——但愿真相大白——离得远得很，是头没用的畜生（上帝饶恕我！这么说话的不是我，是他们！），说我们不过是碰巧遇上了马（看某些人骑马的做派，我倒很愿意相信），还说甚至连那件最合身、显然是专配人的造物，那健壮的四足货——猪——也不过是个偶然，本身并不是为我们而设的目的，而随着人事变迁，说不定还会被别的更合适的什么顶替。万物皆为目的而造，可谁能说得清是什么目的？」
-
-===Original===
-*Myself*. “Those who talk thus, Grizzlebeard, have not carefully considered the works of man, nor his curious ways, which betray in him the reflection of his Creator, and mark him for an artist. The curing of Hog Flesh till it become bacon is a sure evidence of the creed. There are those, I know, who still pretend that the pin and the needle, the hammer and the saw, and even the violin, grew up and were fashioned bit by bit, man stumbling towards them from experiment to experiment. At these atheists I howl, believing verily and without doubt that in the beginning, when grandfather and grandmother were turned out of Eden, and were compelled by some Order in Council or other to leave this County (but we are now returned), they were very kindly presented by the authorities with the following:﻿
-
-“These last also were saved in the Ark, as witness Holy Writ, and one of them later accompanied St. Anthony, and is his ritual beast on every monument.”
-
-“But all this,” said the Sailor, as he began eating his bacon, “tells us nothing of the curing of pigs, which art, you say, is a proof of man’s original instruction, and of the intentions of Providence.”
-
-===Chinese===
-*我*：「灰胡子，说这种话的人，不曾细想过人的作品，也不曾细想过人那些古怪的做派——那做派泄露了他身上造物主的映像，标记他是位艺术家。把猪肉腌成熏肉，就是这条信条的明证。我知道，还有人硬要说：别针和缝衣针、锤子和锯子、乃至小提琴，都是一点一点长起来、一步步成形的，人从一次实验跌撞到下一次实验，才撞见了它们。对这班无神论者，我要嚎叫一声；我真心实意、毫不怀疑地相信：起初，当我们的祖父和祖母被逐出伊甸园、又被某道枢密院法令之类逼着离开本郡时（好在我们如今回来了），当局好心地赠给了他们如下的东西：
-
-「这些家伙方舟里也救过，圣经可以为证；其中一位后来随行了圣安东尼，在每一座纪念碑上都是他的仪轨圣兽。」
-
-「可这半天，」水手一面动手吃他的熏肉，一面说，「没一个字讲到腌猪；这门手艺，照你说，是人最初蒙受教诲的证据，是天意所在的明证。」
-
-===Original===
-*Myself*. “And I said it very truly, for how of himself could man have discovered such a thing? There is revelation about it, and the seeming contradiction which inhabits all mysterious gifts.”
-
-*Grizzlebeard*. “You mean that there is no curing a pig until the pig is dead? For though that is the very moment when our materialists would say that he was past all healing, yet (oh, marvel!) that is the very time most suitable for curing him.”
-
-*The Poet*. “Well, but beyond the theology of the matter, will you not tell us how a pig is cured, for I long to learn one useful thing in my life.”
-
-*Myself*. “You will not learn it in the mere telling; for what says the Philosopher? ‘If you would be a Carpenter you must do Carpenter’s work.’ However, for the enduring affection I bear you, and also for my delight in the art, I will expound this thing.
-
-===Chinese===
-*我*：「我说的是千真万真的实话，因为凭他自己，人哪能发现这样的东西？这里面有启示，还有那栖息在一切神秘恩赐里的、似是而非的矛盾。」
-
-*灰胡子*：「你是说，猪不死，就没得腌？因为虽然那正是我们的唯物论者要说它百药罔效的时刻，可是（哦，奇妙啊！）那偏偏是腌它最合适的时机。」
-
-*诗人*：「可是，撇开这件事的神学不谈，你能不能告诉我们猪到底是怎么腌的？我这一辈子，巴不得学一样有用的东西。」
-
-*我*：「光听人讲是学不会的；哲学家怎么说的？『要做木匠，就得干木匠的活。』不过，念在我对你恒久的情分，也念在我自己对这门艺术的爱好，我来给你讲解讲解。
-
-===Original===
-“First, then, you cut your pig in two, and lay each half evenly and fairly upon a smooth well-washed board of deal, oak, ash, elm, walnut, teak, mahogany, ebony, rosewood, or any other kind of wood; and then, taking one such half you put by on one side a heap of saltpetre, and gathering a handful of this saltpetre you very diligently rub it into the flesh, and, rubbing, have a care to rub it rubbedly, as rub should, and show yourself a master rubber at rubbing. And all this you must do on the inside and not on the out, for that is all covered over with hair.
-
-“When, therefore, you have so rubbed in a rubbard manner until your rubment is aglow with the rubbing, why then desist; hang up your half pig on a hook from a beam, and wash your hands and have done for that day.
-
-“But next day you must begin again in the same manner (having first consecrated your work by a prayer), and so on for thirty days; but each day a little less than the last, until, before the curing is ended, you are taking but a tithe of the saltpetre you took at the beginning.
-
-“When all this is over your half pig is as stiff as a prude, and as salt as sorrow, and as incorruptible as a lawyer, and as tough as Tacitus. Then may you lift it up all of one piece, like a log, and put it to smoke over a wood fire, as the giants did in old time, or you may pack it between clean layers of straw, as the Germans do to this day, or you may do whatever you will, and be damned to it; for no matter what you do, you will still have a pig of pigs, and a pork perfect, that has achieved its destiny and found the fruit of its birth: a scandal to Mahound, and food for Christian men.”
-
-*The Sailor*. “All that you say is true enough, but what of the bristles of the pig? What of his hair? Are not bristles better in brushes than in bacon?”
-
-===Chinese===
-「那么，第一步，你把猪剖成两半，把每一半端端正正、平平整整地放上一块洗得干干净净的光木板——冷杉、橡木、白蜡木、榆木、胡桃木、柚木、红木、乌木、花梨木，随便哪种木头都行；然后，取过这样半扇，在旁边放上一堆硝盐，抓起一把硝盐，勤勤恳恳往肉里揉；揉的时候，务要揉得像揉的样，揉出一手揉的功夫，亮出你身为揉搓大师的本事。这一切都必须揉在内里，不可揉在外皮，因为外皮通体盖着毛。
-
-「这样，等你以揉搓之道揉到那半扇猪被揉得通体发热、红光焕发了，好，就住手；把你的半扇猪挂上梁下的钩子，洗了手，这一天的活计就算完了。
-
-「可第二天还得照原样从头再来（先以一祷祝圣你的活计），如此满三十天；只是每天比前一天少用一点，到腌功圆满之前，你用的硝盐只剩起头那阵的十分之一了。
-
-「等这一切完结，你的半扇猪僵得像个假正经，咸得像忧愁，不朽得像律师，韧得像塔西陀。那时你就可以把它整扇拎起来，像拎一根圆木，架到柴火上熏——像古时的巨人那样；或者把它码进干净的稻草层里——德国人到今天还这么干；或者你爱怎么着就怎么着，见鬼去也随你；因为随你怎么折腾，到头来你得到的都是猪中之猪、完美之肉，它成就了自己的天命，找到了它降生的果实：叫穆罕默德（Mahound）气结，给基督徒当粮。」
-
-*水手*：「你说的全都对，可猪鬃怎么办？它那身毛怎么办？鬃毛长在板刷里，不比长在熏肉里强么？」
-
-===Original===
-*Myself*. “You speak truth soundly, though perhaps a little sharply, when you ask, ‘How about hair?’ For the pig, like all brutes, differs from man in this, that his hide is covered with hair. On which theme also the poet Wordsworth, or some such fellow, composed a poem which, as you have not previously heard it, let me now tell you (in the fashion of Burnand) I shall at once proceed to relate; and I shall sing it in that sort of voice called by Italians ‘The Tenore Stridente,’ but by us a Hearty Stave.”
-
-> “The dog is a faithful, intelligent friend,
-
- But his hide is covered with hair;
-
- The cat will inhabit the house to the end,
-
- But *her* hide is covered with hair.
-
-> “The hide of the mammoth was covered with wool,
-
- The hide of the porpoise is sleek and cool,
-
- But you’ll find, if you look at that gambolling fool,
-
- That his hide is covered with hair.
-
-> “*Oh, I thank my God for this at the least,*
-
- *I was born in the West and not in the East,*
-
- *And He made me a human instead of a beast,*
-
- *Whose hide is covered with hair!*”
-
-===Chinese===
-*我*：「你问『毛怎么办』，问得在理，虽则口气冲了点。猪同一切畜生一样，与人的分别就在这里：它的皮上盖着毛。关于这个题目，诗人华兹华斯（Wordsworth）——或者是那一路的什么人——也作过一首诗；诸位既然先前不曾听过，那么容我禀告（照伯南〔Burnand〕的款式），我马上就来朗诵；我还要用一种意大利人称作『Tenore Stridente』（尖利男高音）、我们称作『豪迈一嗓子』的嗓门来唱。
-
-> 『狗是忠实又伶俐的朋友，
-
- 可它的皮上盖满了毛；
-
- 猫会在家里住到末了，
-
- 可*她*的皮上盖满了毛。
-
-> 『猛犸的皮裹着绒毛，
-
- 鼠海豚的皮又光又凉，
-
- 可你瞧瞧那撒欢的傻货，
-
- 它的皮上照样盖满了毛。
-
-> 『*哦，至少为这一点我感谢我主：*
-*我生在西方，不是东方，*
-*他造我做人，没有做畜生——*
-*畜生的皮上盖满了毛！*』
-
-===Original===
-*Grizzlebeard* (*with interest*). “This song is new to me, although I know most songs. Is it your own?”
-
-*Myself*. “Why, no, it’s a translation, but a free one I admit, from Anacreon or Theocritus, I forget which.﻿ ﻿… What am I saying? Is it not Wordsworth’s, as we said just now? There is so much of his that is but little known! Would you have further verses? There are many﻿ ﻿…”
-
-*The Sailor*. “No.”
-
-*Myself*. “Why, then, I will immediately continue.
-
-===Chinese===
-*灰胡子*（大感兴趣）：「这支歌我倒没听过，虽然大多数歌我都懂。是你自己作的？」
-
-*我*：「嗬，不是，是译作——不过我得承认，译得很自由——译自阿那克里翁（Anacreon）或者忒奥克里托斯（Theocritus），忘了是哪位。……我在说什么呢？这不是华兹华斯的么，我们方才不是说了？他有那么多东西，知道的人那么少！还要不要往下听？多得很哪……」
-
-*水手*：「不要。」
-
-*我*：「那么，我立刻继续。
-
-===Original===
-> “The cow in the pasture that chews the cud,
-
- Her hide is covered with hair.
-
-*The Sailor*. “Halt!”
-
-> “And even a horse of the Barbary blood,
-
- *His* hide is covered with hair!
-
-> “The camel excels in a number of ways,
-
- And travellers give him unlimited praise﻿
-
- He can go without drinking for several days﻿
-
- But his hide is covered with hair.”
-
-*Grizzlebeard*. “How many verses are there of this?”
-
-===Chinese===
-> 『草场上倒嚼的母牛，
-
- 她的皮上盖满了毛。
-
-*水手*：「停！」
-
-> 『就连巴巴里血统的骏马，
-
- *它*的皮上也盖满了毛！
-
-> 『骆驼有一样样的长处，
-
- 旅人把它夸个不完——
-
- 它能一连多日滴水不进——
-
- 可它的皮上盖满了毛。』
-
-*灰胡子*：「这歌一共有多少节？」
-
-===Original===
-*Myself*. “There are a great number. For all the beasts of the field, and creeping things, and furred creatures of the sea come into this song, and towards the end of it the Hairy Ainu himself. There are hundreds upon hundreds of verses.
-
-> “The bear of the forest that lives in a pit,
-
- His hide is covered with hair;
-
- The laughing hyena in spite of his wit,
-
- *His* hide is covered with hair!
-
-> “The Barbary ape and the chimpanzee,
-
- And the lion of Africa, verily he,
-
- With his head like a wig, and the tuft on his knee,
-
- His hide﻿ ﻿…”
-
-===Chinese===
-*我*：「多得不得了。田野的百兽、爬行的生物、海里的带毛家伙，统统要进这支歌，到末尾还有那位多毛的阿伊努人（Hairy Ainu）本人。成百上千节。
-
-> 『林中的熊住在坑里，
-
- 它的皮上盖满了毛；
-
- 鬣狗会笑，任凭它机灵，
-
- *它*的皮上盖满了毛！
-
-> 『巴巴里的猿，黑猩猩，
-
- 还有非洲的狮子，千真万确，
-
- 它的脑袋像假发，膝上一撮毛，
-
- 它的皮……』
-
-===Original===
-*Grizzlebeard* (*rising*). “Enough! Enough! These songs, which rival the sea-serpent in length, are no part of the true poetic spirit, and I cannot believe that the conscientious Wordsworth, surnamed *ἱπποκέφαλος*, or Horse Face, wrote this, nor even that it is any true translation of Anacreon or the shining Theocritus. There is some error! This manner of imagining a theme, to which innumerable chapters may be added in a similar vein, is no part of poetry! It is rather a camp-habit, worthy only of a rude soldiery, to help them along the road and under the heavy pack. For I can understand that in long marches men should have to chant such endless things with a pad and a beat of the foot to them, but not we. I say enough, and enough!”
-
-I answered him, getting up also as he had, and making ready for the road. “Why, Grizzlebeard, this is not very kind of you, for though you had allowed me but fifteen verses more I could have got through the Greater Carnivorae, and perhaps, before the closure, we could have brought in the Wart Hog, who loves not war, but is a Pacifist.”
-
-*The Poet* (*rising also*). “It may be so, good Myself, but remember that you bear them all in store. Nothing is really lost. You will rediscover these verses in eternity, and no doubt your time in hell will be long enough to exhaust, in series, all the animals that ever were.”
-
-*The Sailor* (*rising last*). “Grizzlebeard has saved us all!”
-
-===Chinese===
-*灰胡子*（起身）：「够了！够了！这类在长度上堪与大海蛇一较短长的歌，同真正的诗精神毫无干系。我不能相信那位一丝不苟、绰号*ἱπποκέφαλος*（马脸）的华兹华斯写过这玩意儿，甚至不能相信它是阿那克里翁或光彩照人的忒奥克里托斯的忠实译本。这里头一定有错！这种设想题目的路数——沿着它，可以无穷无尽地再添上无数章节——根本不是诗！它倒是一种行军的积习，只配粗野的士兵拥有，好让他们在路上、在沉重的行囊底下撑住劲。长途行军里人不得不哼这种没完没了的东西、踏着拍子垫着音节，这个我懂；可我们不是他们。我说够了，就是够了！」
-
-我也学着他的样子站起来，准备上路，答他道：「嗬，灰胡子，你这可不大厚道；只要你再容我十五节，我就能把大型食肉目唱完；说不定赶在散场之前，还能把疣猪（Wart Hog）也请进来——它不爱战争，是位和平主义者。」
-
-*诗人*（也站起身）：「也许是这样，好『我』，可要记住，这些你全都存着呢。真丢了的东西是没有的。到了永恒里，你自会重新发现这些诗节；而且毫无疑问，你在地狱里的时光，足够你按次序把古往今来的动物一个不落地唱完。」
-
-*水手*（最后一个起身）：「灰胡子救了我们大家！」
-
-===Original===
-With this condemnation of a noble song they moved out of doors on to the road, a little aimlessly, gazing out towards the high Downs, under the now bright-burnished moon, and doubtful whither they should proceed. Grizzlebeard proposed in a gentle fashion that we should go on to an inn at Bramber and sleep there, but the Sailor suddenly said, “No!”
-
-He said it with such violence and determination that we were all surprised, and looked at him with fear. Then he went on:
-
-“No, we will not go to the inn at Bramber, nor breathe upon embers which are now so nearly extinguished; we will not go and walk in the woods whence all the laurels have been cut away, nor will we return to emotions which in their day were perhaps but vaguely divine, but which the lapse of time has rendered sacred. It is the most perilous of human endeavours, is this attempt to return to the past; should it fail, it breeds the most woeful of human woes. I know as well as you the gardens of Bramber, and I, too, have sat there eating and drinking upon summer evenings between the last light and the dark. I, too, have watched a large star that began to show above Buttolph Combe; and I, also, have seen the flitter-mice darting above me in an air like bronze. Believe me, I have heard the nightingale in Bramber, but I will not return.”
-
-===Chinese===
-就这样把一支高贵的歌定了罪，他们走到屋外路上，有点漫无目的，望着高高的唐斯丘陵——此刻的月亮已磨得锃亮——一时拿不定往哪儿走。灰胡子温和地提议，我们去布拉姆伯的一家客栈过夜；水手却突然说了声：「不去！」
-
-他说得那样决绝、那样斩钉截铁，我们全都愣了，心怀惊惧地望着他。他接着说：
-
-「不去，我们不去布拉姆伯的那家客栈，不去向眼看就要熄灭的余烬吹气；我们不去那片月桂已斫伐一空的林中散步，也不回到那些情感里去——它们当年兴许只是隐隐约约的神圣，而时间的流逝已把它们供成了圣物。重回过去——这是人间最凶险的一桩营生；它一旦落空，就生出人间最惨痛的惨痛。布拉姆伯的那些园子，我同你们一样熟悉；我也曾在夏日的黄昏，在最后一线天光与夜色之间，坐在那里吃喝。我也曾守过一颗大星，看它在巴托夫谷（Buttolph Combe）上方亮起来；我也曾见过蝙蝠在我头顶穿飞，穿过青铜色的空气。相信我，我在布拉姆伯听过夜莺，可我不回去了。」
-
-===Original===
-*The Poet*. “But﻿—!”
-
-*The Sailor*. “Be silent!﻿ ﻿… I will not return.﻿ ﻿… It was the best of inns!﻿ ﻿… You talk of the inn at Saint Girons, where the wine was good in the days of Arthur Young, and is still good today﻿—not the same wine, but the grandson of the same wine﻿—and you speak favourably of that inn under the pass coming in from Val Carlos. You talk justly of the famous inn at Urgel, known as the Universal Inn, from which a man can watch under a full moon the vast height of the Sierra del Cadí; and you perpetually repeat the praises of the inn at the Sign of the Chain of Gold, under a large ruined castle, by a broad and very peaceful river in Normandy. You do well to praise them, but all these inns together could not even stand at the knees of what was once the inn at Bramber.”
-
-*Myself*. “I have never mentioned one of these inns!”
-
-*The Sailor*. “There is not upon earth so good a thing as an inn; but even among good things there must be hierarchy. The angels, they say, go by steps, and I am very ready to believe it. It is true also of inns. It is not for a wandering man to put them in their order; but in my youth the best inn of the inns of the world was an inn forgotten in the trees of Bramber. It is on this account that I will not return. The famous Tuscan inns have tempted many men to praise them, some (as I think) extravagantly. And of the lesser inns of seaports sailors (though they never praise in prose or verse) know and speak of the Star of Yarmouth﻿—I mean of Great Yarmouth﻿—and the County Inn of the other Yarmouth﻿—I mean of Little Yarmouth﻿—and especially in loud voices do they commend the Dolphin at Southampton, which is a very noble inn with bow windows, and second to no house in the world for the opportunity of composing admirable verse and fluent prose. Then also, lying inland one day’s march from the sea, how many inns have not sailors known! Is there not the Bridge Inn of Amberley and the White Hart of Storrington, the Spread Eagle of Midhurst, that oldest and most revered of all the prime inns of this world, and the White Hart of Steyning and the White Horse of Storrington and the Swan of Petworth, all of which it may be our business to see? They were mortal inns, human inns, full of a common and a reasonable good; but round the inn at Bramber, my companions, there hangs a very different air. Memory bathes it and the drift of time, and the perpetual obsession of youth. So let us leave it there. I will put up the picture of an early love; I will hear with mixed sorrow and delight the songs that filled my childhood; but I will not deliberately view that which by a process of sanctification through time has come to be hardly of this world. I will not go sleep in the inn at Bramber﻿—the gods forbid me.
-
-===Chinese===
-*诗人*：「可是——！」
-
-*水手*：「住口！……我不回去了。……那是最好的客栈！……你们说什么圣吉龙（Saint Girons）的客栈，说阿瑟·扬（Arthur Young）的年代那里的酒好，到今天还好——不是同一种酒了，是同一种酒的孙子；你们又中意瓦尔卡洛斯（Val Carlos）进来时山口底下那家客栈；你们公道地称道乌赫尔（Urgel）的名店，号称「环球客栈」的那家——人在满月下从那里可以望见卡迪山脉（Sierra del Cadí）的巍巍高处；你们还翻来覆去地夸那家挂金链招牌的客栈，在诺曼底一座倾颓的大城堡下、一条宽阔而极其安详的河边。你们夸它们夸得对；可这些客栈统统加在一起，也够不着当年布拉姆伯那家客栈的膝盖。」
-
-*我*：「这些客栈，我一家也没提过！」
-
-*水手*：「世上再没有比客栈更好的东西了；可即便在好东西里，也得分个品级。天使们，据说，是一级一级走的，这话我十分乐意相信。客栈也是如此。排定它们的座次，本不该由一个浪游的人来做；可在我年轻的时候，天下客栈中最好的那一家，是被布拉姆伯的树木藏忘了的一家。正因如此，我不回去。托斯卡纳的名店诱惑过许多人去赞美，有些人（我看）夸过了头。至于海港的小客栈，水手们——虽然他们从不用散文或诗来夸——心里都有、嘴上也提：雅茅斯的「星」——我是说大雅茅斯（Great Yarmouth）的；另一座雅茅斯——我是说小雅茅斯（Little Yarmouth）——的「郡客栈」；还有南安普顿的「海豚」，他们夸起来嗓门尤其响——那是一家非常气派的客栈，带凸窗，论给人写出好诗与流利文章的机会，天下没有一家店比得上。再说离海一日行程的内陆，水手们又认得多少客栈！安伯利（Amberley）的「桥畔」，斯托灵顿的「白鹿」，米德赫斯特的「展翅鹰」——这尘寰一切元老客栈中最古老、最受敬重的一家——还有斯泰宁（Steyning）的「白鹿」、斯托灵顿的「白马」、佩特沃思（Petworth）的「天鹅」，这些说不定都是我们此行该去看看的。它们是有死的客栈、人的客栈，盛着一种寻常而合乎情理的好；可布拉姆伯那家客栈周围，我的同伴们，笼着的是另一种迥然不同的空气。记忆浸润着它，还有时间的漂流、青春执拗的萦绕。那么，就让它留在那儿吧。早年恋人的画像，我可以挂起来；灌满我童年的歌，我可以怀着悲喜交集的心情去听；可那件经时间圣化、已经几乎不属尘世的东西，我不肯故意去重看。我不去布拉姆伯的客栈睡觉——诸神不容。
-
-===Original===
-“Nay, apart from all of this which you three perhaps (and especially the Poet) are not of a stuff to comprehend, apart from these rare and mysterious considerations, I say, there is an evident and an easy reason for not stirring the leaves of memory. Who knows that we should find it the same? Who knows that the same voices would be heard in that garden, or that the green paint on the tables would still be dusty, blistered, and old? That the chairs would still be rickety, and that cucumber would still be the principal ornament of the feast? Have you not learnt in your lives, you two that are one young, one middle-aged, and you, the third, who are quite old, have you not learnt how everything is a function of motion; how all things only exist because they change? And what purpose would it serve to shock once more that craving of the soul for certitude and for repose? With what poignant and terrible grief should we not wrestle if the contrast of that which was once the inn at Bramber should rise a terrible ghost and challenge that which is the inn at Bramber now! Of what it was and what it has become might there not rise a dual picture before our minds﻿—a picture that should torture us with the doom of time? I will not play with passions that are too strong for men; I will not go sleep tonight at the inn of Bramber.
-
-===Chinese===
-「不，撇开这一切——这些你们三位（尤其是诗人）也许不是那块料、领会不了的东西，撇开这些珍稀而玄妙的思虑，我说，还有一个明摆着、浅显易懂的理由，叫我们不去搅动记忆的落叶。谁知道我们见到的还是不是原样？谁知道那园子里还是不是那些声音，桌上的绿漆还是不是那样积尘、起泡、陈旧？椅子还是不是摇摇晃晃，黄瓜还是不是席面上主要的装点？你们俩，一个年轻、一个中年，还有你，第三位，已经很老了——你们一辈子还没学会吗：一切都随运动而变，万物只因变化才存在？再去惊扰灵魂对确定与安歇的渴求，又有什么好处？倘若当年布拉姆伯客栈的景象，化作一个可怖的鬼魂站起来，同今日的布拉姆伯客栈对质，那对比之下的痛切与可怕，我们如何招架！它曾经的模样与它如今的模样，会不会在我们心头升起一幅双重的画——一幅拿时间的劫数来拷问我们的画？我不玩火，不玩这种人力难支的激情；我今晚不去布拉姆伯的客栈睡觉。
-
-===Original===
-“Is not the world full of other inns wherein a man can sleep deeply and wake as it were in a new world? Has not heaven set for us, like stars in the sky, these points of isolation and repose all up and down the fields of Christendom? Is there not an inn at the Land’s End where you can lie awake in a rest that is better than slumber, listening to the noise of the sea upon the Longships and to the Atlantic wind? And is there not another inn at John o’ Groats to which you may bicycle if you choose (but so shall not I)? Is there not the nameless inn famous for its burgundy in Llanidloes? Is there no Unicorn in Machynlleth? Are there not in Dolgelly forty thousand curious inns and strong? And what of the Feathers at Ludlow, where men drink so often and so deeply after the extinguishing of fires, and of its sister inn at Ledbury? And what of the New Inn at Gloucester, which is older than the New College at Oxford or the New Bridge at Paris? And by the way, if Oxford itself have no true inns, are there not inns hanging like planets in a circle round the town? The inns of Eynsham, of Shillingford, of Dorchester, of Abingdon, the remarkable inn at Nuneham, and the detestable inn at Wheatley which fell from grace some sixty years ago, and now clearly stands for a mark of reprobation to show what inns may become, when, though possessed of free will and destined to eternal joy, they fail to fulfil their hostelarian destiny.﻿ ﻿… Yes, indeed, there are inns enough in the world among which to choose without being forced by evil fate or still more evil curiosity to pull out in the organ of the soul the deep but﻿—oh! the fast and inviolable﻿—the forbidden stops of resurrection and of accomplished loving. For no man may relive his youth, nor is love fruitful altogether to man.”
-
-*Grizzlebeard* (*musing*). “If it were not so far I should proceed this very night to the Station Hotel at York, which of all the houses I know is the largest and the most secure.”
-
-*The Poet*. “And I to the Fish, Dog, and Duck where the Ouse comes in to the Cam, or to the Grapes on the hills above Corbridge before you venture upon the loneliness of Northumberland; both excellent inns.”
-
-*Myself*. “But I, to the sign of the Lion, up on Arun, which no man knows but me. There should I approach once more the ancient riddle, and hear, perhaps, at last, the voices of the dead, and know the dooms of the soul.”
-
-===Chinese===
-「这世界不是到处还有别的客栈么？人可以在里面酣睡，醒来恍如新生。天堂不是替我们，像在天上缀星一样，在基督教世界的四野，缀满这一处处离群与安歇之点么？地角（Land's End）不是有一家客栈，你可以醒着躺在那里，享受一种比睡眠更妙的安息，听海浪拍打长船礁（Longships）、听大西洋的风么？约翰奥格罗茨（John o' Groats）不是也有一家，你高兴可以骑车去（我是不去的）？兰尼德洛斯（Llanidloes）那家无名客栈，不是以它的勃艮第酒出了名么？马汉莱思（Machynlleth）难道没有「独角兽」？多尔盖利（Dolgelly）难道没有四万家古怪而雄壮的客栈？还有勒德洛（Ludlow）的「羽毛」——熄灯号吹过之后，人们在那里喝得又勤又深——还有莱德伯里（Ledbury）它的姊妹店呢？还有格洛斯特（Gloucester）的「新客栈」呢——它比牛津的新学院、巴黎的新桥还要老！顺带一说，牛津城里既没有真客栈，城周四野不是缀满了像行星一样的客栈么？伊恩舍姆（Eynsham）的、希灵福德（Shillingford）的、多切斯特（Dorchester）的、阿宾登（Abingdon）的客栈，纳尼厄姆（Nuneham）那家非同寻常的客栈，还有惠特利（Wheatley）那家可憎的客栈——大约六十年前它失了恩典，如今分明立在那里充当堕落的标记，昭示客栈虽有自由意志、虽注定永福，一旦不履行为客之道的本分，会落得什么下场。……是了，当真，世上的客栈尽够挑的，犯不着被歹毒的命运、或者更歹毒的好奇心逼着，去灵魂的管风琴上，拉出那些深沉然而——哦！——那些牢固而不可侵犯的、被禁的音栓：复活的音栓，圆满之爱的音栓。因为没有人能重活他的青春，爱之于人，也从来结不出十全的果。」
-
-*灰胡子*（若有所思）：「若不是路太远，我今夜就要动身去约克（York）的车站旅馆——我认得的所有宅邸里，数它最大、最牢靠。」
-
-*诗人*：「我就去乌斯河汇入剑河处的『鱼狗鸭』，或者趁你还没冒险闯进诺森伯兰（Northumberland）的荒凉地界，先去科布里奇（Corbridge）山上的『葡萄』——两家都是顶好的客栈。」
-
-*我*：「我嘛，去阿伦河上游那挂着狮子招牌的地方，除了我没人知道。在那儿，我可以再一度走近那道古老的谜，或许还能终于听见死者的声音，知晓灵魂的劫数。」
-
-===Original===
-*The Sailor*. “You would all three do well. For inns are as men and women are, with character and fate infinitely diversified, and to one an old man goes for silence and repose, to another a younger man for adventure or for isolation, to a third a poet for no reason save to lay up a further store of peevish impotence, which is the food upon which these half-men commonly feed. So also there are inns coquettish, inns brutal, inns obvious, inns kindly, and inns strong﻿—each is for a mood. But as in every life there is one emotion which may not be touched and to which the common day is not sufficient, so with inns. For me one is thus sacred, which is that inn at Bramber. Thither therefore, as I think I have said before, I will not go.”
-
-*Myself*. “Now that all the affectation of your talk is spent, I may tell you that you might have saved your breath, for close at hand I know of a little house, empty but well furnished and full of stores for winter. Sailor﻿—I say this to you﻿—the Trolls are not my friends. Yet of such little houses all up and down the County I alone possess the keys. We will go, then, to this little house of mine, for it is not a mile across the water meadows.”
-
-This we did, and as we passed the wooden bridge we saw below us my little river, the river Adur, slipping at low tide towards the sea.
-
-===Chinese===
-*水手*：「你们三位去哪家都好。因为客栈同人一样，性情与命数千差万别：这一家，老人去图清静安歇；那一家，年轻人去寻奇遇或离群；第三家，诗人去——不为别的，只为再囤一点暴躁的无能，那是这班半吊子日常的口粮。客栈也还有卖弄风情的、粗野的、一眼见底的、和善的、雄强的——各家配各家的脾气。而正如每个人一生里都有一段碰不得的情感，寻常的白昼盛不下它，客栈也是如此。对我来说，就有一家这样的圣地，那就是布拉姆伯的那家客栈。所以那地方——我想我先前已经说过——我不去。」
-
-*我*：「如今你这番话的矫情也抖搂干净了，我不妨告诉你：你本可以省下这口气的。近在咫尺，我就认得一座小屋，空着，却陈设齐备，满囤着过冬的存粮。水手——这话是冲你说的——巨魔们可不是我的朋友。然而全郡上上下下这一座座小屋，钥匙唯独归我。那么，我们就去我这座小屋，穿过水草滩，用不了一英里。」
-
-我们照办了。过那座木桥时，我们望见脚下我的小河——阿杜尔河，正趁着落潮，悄悄滑向大海。
-
----
-
-===Original===
-So we went on over the water meadows. It was very cold, and the moon rode over Chanctonbury in a clear heaven. We did not speak. We plodded on all four, in single file, myself leading, along the narrow path by the bare hedge-side. The frost had touched the grass, and the twigs of quickset were sharp in the moonlight like things engraved upon metal. We came out upon the Ashurst road. The mill was all sound in those days, and the arms of it stood against the sky. We walked abreast, but still in silence: the Poet slouched and Grizzlebeard let his stick trail along the ground, and even the Sailor had a melancholy air, though his strong legs carried him well. As for me I still pressed onwards a little ahead of the line, for I knew my goal near at hand, while for my three companions it was but an aimless trudge through the darkness after a long day’s journey. So did we near that little house which God knows I love as well as any six or seven little houses in the world.
-
-We came to the foot of a short hill: tall elms stood out against the sky a short way back from the road and beyond a little green. Beneath them shone the thatch of a vast barn, and next it a sight which I knew very well﻿ ﻿… the roof and chimney. I turned from the road to cross the green, and I took from my pocket a great key, and when my companions saw this their merriment returned to them, for they knew that I had found the shelter.
-
-Grizzlebeard said: “Look how all doors in the County open to you!”
-
-“Not all,” I answered, “but certainly four or five.”
-
-===Chinese===
-我们就这样走过水草滩。天很冷，月亮在一碧如洗的天上行过钱克顿伯里的头顶。我们谁也不说话。四个人排成一列纵队，我领头，沿光秃秃的树篱旁那条窄径跋涉。霜咬过草，绿篱的枝条在月光下锐利如镌刻在金属上的纹样。我们走上阿舍斯特的大路。那年月磨坊还完好无损，风车的翼板映着天。我们并肩走，却仍无言：诗人拖着步子，灰胡子任手杖曳在地上，连水手也带了几分郁郁，虽然他那双壮腿依旧走得带劲。至于我，仍旧走在队伍前面一点，因为我知道目标近在眼前；而我那三位同伴呢，这不过是长长一天路程之后、黑地里一段无谓的跋涉。就这样，我们临近了那座小屋——老天知道，我爱它，不下于世上随便哪六七座小屋。
-
-我们走到一座小山脚下：离大路不远、隔着一小片绿草地，高高的榆树衬着天。树底下闪着一座大谷仓的茅顶，谷仓旁边，是一样我再熟悉不过的东西……屋顶和烟囱。我离开大路去穿那片草地，从口袋里掏出一把大钥匙；同伴们一见这个，欢快劲儿又回来了，因为他们知道，宿处有了。
-
-灰胡子说：「瞧啊，全郡的门都朝你开！」
-
-「不是所有的，」我答，「不过四五扇总是有的。」
-
-===Original===
-I turned the key in the lock, and there, within, when I had struck a match, appeared the familiar room. The beam of the ceiling was a friend to me and the great down-fireplace inhabited the room. There, in that recess, lay on the dogs and the good pile of ashes, a faggot and four or five huge logs of cord wood, of oak from the clay of the Weald: I lit beneath all these a sheaf of verse I had carried about for months, but which had disappointed me, and the flames leapt up, in shape like leaves of holly. It was a good sight to see.
-
-With the fire humanity returned; we talked, we spread our hands; one pulled the curtains over the long low window of the room, another brought the benches near the blaze, benches with high backs and dark with age; another put the boards on the trestles before it; another lit two candles and stood them in their own grease upon the boards. We were in a new mood, being come out of the night and seeing the merriment of the fire.
-
-Next we would send to the Fountain for drink. For the inn of Ashurst is called the Fountain Inn. It is not the Fountain called the “Fount of Gold” of which it is written﻿
-
-===Chinese===
-我把钥匙转进锁孔，划亮一根火柴，里面那间熟识的屋子便显现出来。天花板的梁是我的老友，那座大敞口壁炉住满了整间屋子。那边凹室里，柴架和厚厚一堆灰烬上，躺着一捆柴和四五段大段木——威尔德黏土里长的橡木：我在这一切底下，点燃了一束我揣了几个月、却叫我失望了的诗稿，火苗腾起来，形状像冬青的叶子。那景象真好看。
-
-火一生，人情味也回来了；我们说话，摊开手掌烘烤；这个给屋子那扇低低的长窗拉上窗帘，那个把长凳搬近火边——高背的、年深日久颜色发黑的凳子；又一个在火前的条凳架上摆好桌板；再一个点起两支蜡烛，让它们立在自身淌下的烛油里，立在桌板上。我们从黑夜里走进来，看着火堆的欢腾，人人都换了一副心肠。
-
-接下来我们要打发人去「泉」打酒了。阿舍斯特的客栈就叫「泉客栈」。它可不是那口号称「黄金泉」的泉——关于那泉，书上写着
-
-===Original===
-> “This is that water from the Fount of Gold﻿—
-
- Water of youth and washer out of cares.”
-
-The Fountain of Ashurst runs, by God’s grace, with better stuff than water.
-
-Nor is it that other Fountain which is called
-
-> “Fountain of years and water of things done.”
-
-For though there are honourable years round the Fountain of Ashurst, yet most certainly there are no regrets. It is not done for yet. Binge! Fountain, binge!
-
-===Chinese===
-> 『这就是那黄金泉里的水——
-
- 青春之水，涤忧之露。』
-
-托上帝的恩，阿舍斯特这口泉里淌的，是比水更好的东西。
-
-它也不是另外那口唤作
-
-> 『岁月之泉，往事之水』
-
-的泉。因为阿舍斯特这泉四周虽绕着可敬的岁月，却绝对没有悔恨。它的营业还远没有到头。开闸！泉啊，开闸！
-
-===Original===
-Nor is it the Fountain of Vaucluse, nor that of Moulton Parva or Thames-head, which ran dry when George III died and has never run since: nor the Bandusian Spring. No, nor Helicon, which has been tapped so often that it gave out about thirty-five years ago, and has been muddy ever since.
-
-Nor is it of those twin fountains, of hot water the one and of cold the other, where the women of Troy were wont to wash their linen in the old days of peace ere ever Greek came to the land.
-
-No, it was none of these but the plain Fountain of Ashurst, and thither did we plan to send for bread and cheese and for ale with which this fountain flows.
-
-As for whom we should send, it was a selection. Not Grizzlebeard, out of the respect for age, but one of the other three. Not I, because I alone knew the house, and was busy arranging all, but one of the other two. Not the Poet, because, all suddenly, the Muse had him by the gullet and was tearing him. Already he was writing hard, and had verse almost ready for us, and said that this sort of cooking should not be disturbed.
-
-===Chinese===
-它也不是沃克吕斯（Vaucluse）的那口泉，不是小莫尔顿（Moulton Parva）或泰晤士河源（Thames-head）的那口——那口在乔治三世驾崩时干涸了，从此再没淌过；也不是班杜西亚泉（Bandusian Spring）。不，也不是赫利孔山（Helicon）——它被人凿了太多次，大约三十五年前就断流了，从此一直是浑的。
-
-它也不是那对孪生泉——一眼热水、一眼冷水——在希腊人还没来到那片土地、太平岁月的往昔，特洛伊的妇女们惯在那里浣洗她们的亚麻衣。
-
-不，这些都不是；它就是平平常常的阿舍斯特之泉。我们便打算打发人去那儿买面包、奶酪，还有这泉里淌的麦酒。
-
-至于打发谁去，那是要甄别的。不派灰胡子，出于敬老，那就在其余三位里挑。不派我，因为唯有我认得这屋子，正忙着张罗一切，那就在其余两位里挑。不派诗人，因为缪斯女神突然掐住了他的喉咙，正在撕扯他。他已经在奋笔疾书，诗差不多要给我们备好了，还说这种烹调文思是打搅不得的。
-
-===Original===
-Therefore it was the Sailor who was sent, though he hated the thought of the cold.
-
-He rose up and said: “When in any company one man is found more courageous and more merry, more manly, more just, and more considerate, stronger, wiser, and much more holy than his peers, very generous also, yet firm and fixed in purpose, of good counsel, kind, and with a wide, wide heart, then if (to mention smaller things) he is also of the most acute intelligence and the most powerful in body of them all, it is he that is made the drudge and the butt of the others.”
-
-With that he left us, carrying a great two gallon can, and soon returned with it full of Steyning ale, and as he put it down he said: “The Fountain runs, but not with common water. It shall become famous among Fountains, for I shall speak of it in rhyme.” Then he struck the Poet a hearty blow, and asked after the health of his poem.
-
-*The Poet*. “It is not quite completed.”
-
-*The Sailor* (*sitting down near the fire and pouring out the ale*). “It is better so! Let us have no filling up of gaps. Beware of perfection. It is a will-o’-the-wisp. It has been the ruin of many.”
-
-*Grizzlebeard*. “Is there a tune?”
-
-*The Poet*. “There is a sort of dirge.”
-
-*Myself*. “Begin to sing.”
-
-*The Poet*﻿
-
-===Chinese===
-于是派去的就是水手，虽然他一想到那寒气就深恶痛绝。
-
-他站起来说：「在任何一个团体里，倘若发现有这么一个人：比同侪更勇敢、更快活，更有男子气、更公正、更体贴，更强壮、更睿智，而且圣洁得多，还极慷慨，却又坚定不移、目标如一，善于谋划，心地仁厚，胸襟宽而又宽；那么（再提几件小节）倘若他还兼有全伙最敏锐的头脑和最强壮的体魄，那么，被大家抓来当苦力、当笑柄的，必定就是他。」
-
-说罢他提着一只两加仑的大壶走了，很快就拎着满满一壶斯泰宁麦酒回来；放下壶，他说：「这泉流淌着，淌的可不是寻常的水。它必将在诸泉之间成名，因为我要用韵文传扬它。」然后他朝诗人亲亲热热擂了一拳，问他那首诗贵恙。
-
-*诗人*：「还没有完全写完。」
-
-*水手*（在火边坐下，倒着麦酒）：「这样更好！咱们不求补全所有的窟窿。当心完美。那是个鬼火，毁掉的人可多了。」
-
-*灰胡子*：「有调子么？」
-
-*诗人*：「算是有一支挽歌。」
-
-*我*：「开唱吧。」
-
-*诗人*——
-
-===Original===
-> “Attend, my gentle brethren of the Weald,
-
- Whom now the frozen field
-
- Does with his caking shell your labour spurn,
-
- And turn your shares and turn
-
- Your cattle homeward to their lazy byres;”
-
-*The Sailor*. “Oh! Lord! It is a dirge! The man chaunts like old Despair on a fast day! Come let us﻿—”
-
-*Myself*. “No, the Poet must end; let him continue.”
-
-The Poet, when he had looked reproachfully at the Sailor, filled his lungs a little fuller than before, and went on:
-
-===Chinese===
-> 『听吧，威尔德温柔的弟兄们，
-
- 如今冻硬的田垄
-
- 结成硬壳，把你们的劳作撇下，
-
- 且把犁铧转回，
-
- 把牛群赶回它们慵懒的牛栏；』
-
-*水手*：「哦！主啊！真是挽歌！这人唱得像大斋日里的老『绝望』！来，咱们——」
-
-*我*：「不，诗人必须唱完；让他继续。」
-
-诗人怨怪地瞪了水手一眼，把肺叶灌得比先前更满些，接着唱：
-
-===Original===
-> “Your cattle homeward to their lazy byres;
-
- Oh! gather round our fires
-
- And point a stave or scald a cleanly churn
-
- The while
-
- With ritual strict and nice observance near,
-
- We weave in decent rhyme
-
- A Threnody for the Departing Year.”
-
-*The Sailor*. “‘Decent’ is bad; and you cannot have a threnody for something that is not dead.”
-
-*The Poet* (*continuing*)﻿
-
-===Chinese===
-> 『把牛群赶回它们慵懒的牛栏；
-
- 哦！围拢到我们的火边，
-
- 烤一支歌，或烫净一只奶桶，
-
- 一面，
-
- 以严格的仪轨和近旁的细谨，
-
- 用端正的韵律，
-
- 织一首岁暮挽歌，送别流年。』
-
-*水手*：「『端正』用得糟；再说，给还没死的东西唱挽歌，成什么话。」
-
-*诗人*（继续唱）——
-
-===Original===
-> “And you that since the weary world began,
-
- Subject and dear to man,
-
- Have made a living noise about our homes,
-
- You cows and geese and pigs and sheep and all the crew
-
- Of mice and coneys too
-
- And hares and all that ever lurks and roams
-
- From Harting all the way to Bodiam bend,
-
- Attend!
-
- It is a solemn time,
-
- And we assembled here
-
- Advance in honourable rhyme
-
- With ritual strict and nice observance near
-
- Our Threnody for the Departing Year.
-
- The year shall pass, and yet again the year
-
- Shall on our reeds return
-
- The tufted reeds to hurrying Arun dear.﻿ ﻿…””
-
-Here the Poet stopped and looked at the fire.
-
-“Have you made an end?” said the Sailor with a vast affectation of solicitude.
-
-“I have stopped,” said the Poet, “but I have not finished.”
-
-“Why, then,” said the Sailor, “let me help you on,” and he at once began impromptu:
-
-===Chinese===
-> 『还有你们——自这劳苦的创世以来，
-
- 于人亲近又可爱，
-
- 在我们家宅四围弄出生动的声响：
-
- 你们牛、鹅、猪、羊，还有那一整帮
-
- 老鼠和穴兔，
-
- 野兔，和一切潜行游荡的生灵，
-
- 从哈廷直到博迪亚姆河湾，
-
- 听真！
-
- 这是庄重的时辰，
-
- 我们聚在此间，
-
- 以可敬的诗行向前，
-
- 以严格的仪轨和近旁的细谨，
-
- 唱我们的岁暮挽歌，送别流年。
-
- 这一年将过去，而年复一年，
-
- 还要回到我们的芦笛上——
-
- 那丛丛芦苇，奔流的阿伦河所亲爱。……』」
-
-唱到这里，诗人停下，望着炉火。
-
-「你唱完了么？」水手装出老大一副关切的口气问。
-
-「我停下了，」诗人说，「可我还没唱完。」
-
-「那么，」水手说，「让我来帮你续上，」说着当场即兴唱了起来：
-
-===Original===
-> “As I was passing up your landing towns
-
- I heard how in the South a goddess lay.”
-
-Then he added: “I can’t go on.”
-
-*The Poet*﻿
-
-> “She ends our little cycle with a pall.”
-
-*Grizzlebeard*. “Who does?”
-
-*The Poet*. “Why, that goddess of his; I shall put her in and make her wind it up. The Sailor is not the only man here who can compose offhand. I promise you﻿ ﻿…
-
-===Chinese===
-> 『当我行经你们一座座登岸的城镇，
-
- 我听见南方躺着一位女神。』
-
-接着他补了一句：「我唱不下去了。」
-
-*诗人*——
-
-> 『她以一袭尸衣，终了我们小小的轮回。』
-
-*灰胡子*：「谁了结？」
-
-*诗人*：「嗬，他那位女神呗；我要把她添进去，让她来收梢。这里会即兴作诗的，可不是只有水手一个人。我告诉你……
-
-===Original===
-> “She ends our little cycle with a pall:
-
- The winter snow﻿—the winter snow shall reverently fall
-
- On our beloved lands,
-
- As on Marana dead a winding sheet
-
- Was laid to hide the smallness of her hands,
-
- And her lips virginal:
-
- Her virginal white feet.”
-
-When that dirge had sunk and they, as they sat or lay before the fire, had nodded one by one, sleep came upon them all three, weary with the long day’s going and the keenness of the air. They had in their minds, that All-Halloween as sleep took them, the Forest of the highland and the great Weald all spread below and the road downward into it, and our arrival beneath the nightly majesty of the Downs. They took their rest before the fire.
-
-But I was still wakeful, all alone, remembering All-Hallows and what dancing there was in the woods that night, though no man living might hear the music, or see the dancers go. I thought the fire-lit darkness was alive. So I slipped to the door very quietly, covering the latch with my fingers to dumb its noise, and I went out and watched the world.
-
-The moon stood over Chanctonbury, so removed and cold in her silver that you might almost have thought her careless of the follies of men; little clouds, her attendants, shone beneath her worshipping, and they presided together over a general silence. Her light caught the edges of the Downs. There was no mist. She was still frosty-clear when I saw her set behind those hills. The stars were more brilliant after her setting, and deep quiet held the valley of Adur, my little river, slipping at low tide towards the sea.
-
----
-
-When I had seen all this I went back within doors, as noiselessly as I had come out, and I picked through the sleepers to my own place, and I wrapped myself in my cloak before the fire. Sleep came at last to me also; but that night dead friends visited me in dreams.
-
-===Chinese===
-> 『她以一袭尸衣，终了我们小小的轮回：
-
- 冬雪——冬雪将虔敬地
-
- 落在我们所爱的土地上，
-
- 如同马拉纳（Marana）死后，一袭殓布
-
- 遮住她小小的手，
-
- 和她处女的唇：
-
- 她处女般洁白的双足。』
-
-挽歌沉下去之后，他们或坐或躺在火前，一个个点起头来；长日的奔波和空气的凛冽使他们困乏，睡意落到了他们三人头上。在那个万圣节前夜，睡神收走他们时，他们心里装着的，是高地上的森林、铺展在脚下的大威尔德、下到林中去的路，和我们抵达唐斯丘陵夜幕下的威仪之前的这一程。他们在火前安歇了。
-
-可我还醒着，独自一人，想着诸圣节，想着那一夜林中正有着怎样的舞蹈——虽然活人听不见那音乐，也看不见舞者的行踪。我觉得火光照亮的黑暗是活的。于是我悄悄溜到门边，手指扣住门闩免得它出声，走出去，观望这个世界。
-
-月亮停在钱克顿伯里上方，银辉里那样超然、那样清冷，你几乎要以为她对人间的荒唐毫不在意；几朵小云——她的侍从——在她下方仰着她发亮；他们一同主持着一场普遍的寂静。她的光勾出唐斯丘陵的棱线。没有雾。我看着她落到那些山后时，依然是霜一般澄澈。她落下去之后，星星更亮了，深深的静谧笼罩着阿杜尔河谷——我的小河，正趁着落潮，悄悄滑向大海。
-
----
-
-看罢这一切，我回到屋里，脚步轻得同出去时一样；我从睡着的人中间择路走回自己的位置，在火前裹上斗篷。睡意终于也落到了我头上；只是那一夜，死去的朋友们到我的梦里来看我。
-
-## The Twenty-Ninth of October 1902 / 一九〇二年十月二十九日
-
-===Original===
-Nine years ago, as I was sitting in the “George” at Robertsbridge, drinking that port of theirs and staring at the fire, there arose in me a multitude of thoughts through which at last came floating a vision of the woods of home and of another place﻿—the lake where the Arun rises.
-
-And I said to myself, inside my own mind:
-
-“What are you doing? You are upon some business that takes you far, not even for ambition or for adventure, but only to earn. And you will cross the sea and earn your money, and you will come back and spend more than you have earned. But all the while your life runs past you like a river, and the things that are of moment to men you do not heed at all.”
-
-===Chinese===
-九年前，我坐在罗伯茨桥（Robertsbridge）的「乔治」酒馆里，喝着他们那儿的那款波特酒，凝望着炉火，心中泛起万千思绪，其间终于飘浮出一幅幻象：故乡的树林，还有另一处地方——阿伦河发源的那个湖。
-
-我在心底对自己说道：
-
-「你在做什么？你正为一桩买卖远走他乡，甚至不是为了雄心，也不是为了冒险，只为挣钱。你将渡海而去，挣得你的钱，再回到此处，花掉的却比挣来的还多。而你的生命始终像一条河从你身边流走，那些于人至关紧要的东西，你却全然不曾留意。」
-
-===Original===
-As I thought this kind of thing and still drank up that port, the woods that overhang the reaches of my river came back to me so clearly that for the sake of them, and to enjoy their beauty, I put my hand in front of my eyes, and I saw with every delicate appeal that one's own woods can offer, the steep bank over Stoke, the valley, the high ridge which hides a man from Arundel, and Arun turning and hurrying below. I smelt the tide.
-
-Not ever, in a better time, when I had seen it of reality and before my own eyes living, had that good picture stood so plain: and even the colours of it were more vivid than they commonly are in our English air; but because it was a vision there was no sound, nor could I even hear the rustling of the leaves, though I saw the breeze gusty on the water meadow banks, and ruffling up a force against the stream.
-
-Then I said to myself again:
-
-===Chinese===
-我一边这般想着，一边继续喝着那波特酒，悬垂在我那条河各段水域上的树林，如此清晰地回到我心头，以至于为了它们，为了细细领略它们的美，我把手挡在眼前，于是在自家的树林所能献出的每一种精微的诱惑里，看见了斯托克（Stoke）上方陡峭的河岸、那道山谷、把人遮得望不见阿伦德尔的那道高高的山脊，还有阿伦河在下方转折奔流。我闻到了潮水的气息。
-
-即便在往日更好的时光里，当我亲眼见它真切地活在眼前时，这幅美景也从未显得如此分明：甚至连它的色彩都比在我们英国的空气里惯常所见的更为鲜明；只因这是一幅幻象，便没有声音，我连树叶的沙沙声也听不见，虽然我看得见风一阵阵掠过水草滩的岸坡，逆着水流掀起一阵劲头。
-
-于是我又对自己说道：
-
-===Original===
-“What you are doing is not worth while, and nothing is worth while on this unhappy earth except the fulfilment of a man's desire. Consider how many years it is since you saw your home, and for how short a time, perhaps, its perfection will remain. Get up and go back to your own place if only for one day; for you have this great chance that you are already upon the soil of your own county, and that Kent is a mile or two behind.”
-
-As I said these things to myself I felt as that man felt of whom everybody has read in Homer with an answering heart: that “he longed as he journeyed to see once more the smoke going up from his own land, and after that to die.”
-
-Then I hit the table there with my hand, and as though there were no duty nor no engagements in the world, and I spoke out loud (for I thought myself alone). I said:
-
-===Chinese===
-「你正在做的事不值得，在这不幸的人世间，除了满足一个人的心愿，没有什么事值得。想想吧，你已有多少年不曾见到故乡，而它的圆满又能存留多久，也许只在一瞬之间。起身回去吧，回到你自己的地方去，哪怕只待一天；因为你有这样一个绝好的机会：你已经站在自己家乡郡的土地上，而肯特已在一两英里之外，落在你身后。」
-
-我这样对自己说着，心中所感，正如荷马笔下那人——凡读过的人无不心有共鸣——所感：「他在旅途中渴望再见故乡升起炊烟，然后死去。」
-
-接着我一掌拍在桌上，仿佛世上不存在什么职责、什么约定，大声说了出来（因为我以为只有自己一人）。我说：
-
-===Original===
-“I will go from this place to my home.”
-
-When I had said this the deeper voice of an older man answered:
-
-“And since I am going to that same place, let us journey there together.”
-
-===Chinese===
-「我要离开此地，回我的家去。」
-
-话音刚落，一个上了年纪的人用更沉稳的嗓音答道：
-
-「既然我也要去同一个地方，我们就结伴同行吧。」
-
-===Original===
-I turned round, and I was angry, for there had been no one with me when I had entered upon this reverie, and I had thought myself alone.
-
-I saw then, sitting beyond the table, a tall man and spare, well on in years, vigorous; his eyes were deep set in his head; they were full of travel and of sadness; his hair was of the colour of steel; it was curled and plentiful, and on his chin was a strong, full beard, as grey and stiff as the hair of his head.
-
-“I did not know that you were here,” I said, “nor do I know how you came in, nor who you are; but if you wish to know what it was made me speak aloud although I thought myself alone, it was the memory of this county, on the edge of which I happen now to be by accident for one short hour, till a train shall take me out of it.”
-
-===Chinese===
-我转过身去，心头有气，因为在我陷入这番遐想时身边分明空无一人，我本以为只有自己独坐。
-
-这时我才看见，桌子那头坐着一个人，清瘦高挑，年纪已然不轻，却精神矍铄；他的眼睛深深陷入头颅，盛满了旅途风霜与忧伤；他的头发是钢铁的颜色，卷曲而浓密，下巴上一部浓密的须髯，同头顶的头发一样灰白、一样硬挺。
-
-「我不知道你在这儿，」我说，「也不知道你是怎么进来的，更不知道你是谁；不过你若想知道，我明明以为独坐一人却出了声，是为了什么——那是因为怀念这个郡。此刻我碰巧偶然来到它的边上，只停留短短一个钟头，等一班火车便要把我载走。」
-
-===Original===
-Then he answered, in the same grave way that he had spoken before:
-
-“For the matter of that it is my county also﻿—and I heard you say more than that.”
-
-“Yes, I said more than that, and since you heard me you know what I said. I said that all the world could be thrown over but that I would see my own land again, and tread my own county from here and from now, and since you have asked me what part especially, I will tell you. My part of Sussex is all that part from the valley of Arun, and up the Western Rother too, and so over the steep of the Downs to the Norewood, and the lonely place called No Man’s Land.”
-
-===Chinese===
-随后他答话了，语气同先前一样凝重：
-
-「说到这个，它也是我的郡——何况我听见你说的不止这些。」
-
-「不错，我说的不止这些，你既听见了，便知道我说了什么。我说的是：哪怕抛下整个世界，我也要再见我自己的土地，从此时此地起，用双脚丈量我自己的郡；你既然问我特别惦记哪一片，我就告诉你。我在萨塞克斯的那一片，是从阿伦河谷起的那一整片地方，还包括西罗瑟河（Western Rother）上游，再翻过唐斯丘陵的陡坡，直到诺尔伍德（Norewood），和那处名叫「无人之地」（No Man's Land）的荒僻去处。」
-
-===Original===
-He said to me, nodding slowly:
-
-“I know these also,” and then he went on. “A man is more himself if he is one of a number; so let us take that road together, and, as we go, gather what company we can find.”
-
-I was willing enough, for all companionship is good, but chance companionship is the best of all; but I said to him, first:
-
-“If we are to be together for three days or four (since it will take us that at least to measure the whole length of Sussex), tell me your name, and I will tell you mine.”
-
-===Chinese===
-他缓缓点头，对我说：
-
-「这些地方我也知道。」接着他又说下去，「人有了同伴，才更像他自己；那就让我们同走这条路吧，一路走，一路把能寻到的同伴都聚拢来。」
-
-我十分情愿，因为凡结伴同行都是好事，而不期而遇的同伴更是好中之好；但我先对他说：
-
-「我们若要同行三天四天（因为要量遍萨塞克斯全境，至少也须这些时日），请告诉我你的名字，我也把我的告诉你。」
-
-===Original===
-He put on the little smile which is worn by men who have talked to very many different kinds of their fellows, and he said:
-
-“My name is of a sort that tells very little, and if I told it it would not be worth telling. What is your name?”
-
-“My name,” I said to him, “is of importance only to those who need to know it; it might be of importance to my masters had I such, but I have none. It is not of importance to my equals. And since you will not tell me yours, and we must call each other something, I shall call you Grizzlebeard, which fixes you very well in my mind.”
-
-===Chinese===
-他脸上浮起一丝浅笑，那是同形形色色的同类交谈过的人惯有的笑，然后说道：
-
-「我的名字属于那种说明不了什么的一类，就算说了也不值得一说。你叫什么名字？」
-
-「我的名字，」我对他说，「只对那些有必要知道它的人要紧；倘若我有主人，它或许对我的主人要紧，可我并没有主人。对我的同辈，它并不要紧。既然你不肯把你的名字告诉我，而我们彼此总得有个称呼，我就叫你灰胡子（Grizzlebeard）吧，这名字把你在我心里的模样固定得恰到好处。」
-
-===Original===
-“And what shall I call you,” he said, “during so short a journey?”
-
-“You may call me Myself,” I answered, “for that is the name I shall give to my own person and my own soul, as you will find when I first begin speaking of them as occasion serves.”
-
-It was agreed thus between us that we should walk through the whole county to the place we knew, and recover, while yet they could be recovered, the principal joys of the soul, and gather, if we could gather it, some further company; and it was agreed that, as our friendship was chance, so chance it should remain, and that these foolish titles should be enough for us to know each other by.
-
-===Chinese===
-「那么在这般短促的旅途中，」他说，「我该怎样称呼你呢？」
-
-「你可以叫我『我』（Myself），」我答道，「因为这是我要给我的这副身躯、这个灵魂起的名字，往后一有机会我谈起它们时，你自会明白。」
-
-于是我们之间讲定了：要走遍全郡，走到我们熟悉的地方；要趁灵魂的种种主要欢愉尚可寻回之际将它们一一寻回；还要在路上，倘若寻得到的话，再收拢几名同伴。我们还讲定：既然我们的交情始于偶然，便让它始终归于偶然；这些傻气的名号，已尽够我们彼此相认。
-
-===Original===
-When, therefore, we had made a kind of pact (but not before) I poured out a great deal of my port for him into a silver mug which he habitually kept in his pocket, and drinking the rest from my own glass, agreed with him that we would start the next day at dawn, with our faces westward along the Brightling road﻿—that is, up into the woods and to the high sandy land from which first, a long way off, one sees the Downs.
-
-All this was on the evening of the 29th October in the year 1902; the air was sharp, but not frosty, and, outside, drove the last clouds of what had been for three days a great gale.
-
-Next morning, having slept profoundly, without giving a warning to anyone who had engaged us or whom we had engaged, but cutting ourselves quite apart from care and from the world, we set out with our faces westward, to reach at last the valley of the Arun and the things we knew.
-
-===Chinese===
-于是，等我们订立了这么一纸盟约（而非在此之前），我把我的波特酒给他斟了满满一银杯——那银杯是他惯常揣在口袋里的——又把剩下的就着自己的杯子喝干，同他约定次日拂晓动身，取道布莱特林（Brightling）一路向西——也就是说，一路走进树林，登上那片高高的沙地，从那里远远地，人第一次望见唐斯丘陵。
-
-这一切都发生在 1902 年 10 月 29 日的傍晚；空气凛冽，却不结霜，门外正驱卷着一场刮了三天的大风留下的最后几片云。
-
-次日清晨，我们沉沉睡了一觉之后，没有知会任何雇了我们的人、也没知会任何我们雇的人，径自把烦忧与世界一刀两断，面朝西边出发了，要终于走到阿伦河谷，走到那些我们熟悉的事物中去。
-
-===Original===
-To
-
- Mrs. Wright-Biddulph
-
- of burton in the county of sussex, under
-
- whose roof so much of this
-
- book was written
-
-===Chinese===
-献给
-
-赖特-比杜尔夫夫人（Mrs. Wright-Biddulph）
-
-她居于萨塞克斯郡的伯顿，在
-
-她的屋檐下，本书的
-
-许多篇章得以写成
-
-===Original===
-> The Southern Hills and the South Sea
-
- They blow such gladness into me,
-
- That when I get to Burton Sands
-
- And smell the smell of Home Lands,
-
- My heart is all renewed and fills
-
- With the Southern Sea and the South Hills.
-
-===Chinese===
-> 南方的丘陵与南方的海
-
-它们把这样的欢畅吹进我胸中，
-
-以致当我来到伯顿沙滩（Burton Sands），
-
-闻见家乡土地的气息，
-
-我的心便整个焕然一新、涨满
-
-南方的海与南方的丘陵。
-
 ## List of Illustrations / 插图目录
 
 ===Original===
@@ -5333,21 +5351,3 @@ To
 29. 素描：山丘上长满常绿树木的林景，天上多云。前景左侧一株极高的常绿树，耸出于所有较矮的树木之上。
 30. 素描：一方小池塘或小河，对岸沿岸生着灌木与树木，远处有一座山丘。
 31. 素描：一座围有院墙的花园，左侧有一株小树。右边坐落着一栋两层的陡顶房屋。墙外远处的山丘上空有三朵蓬松的云。图画四周以小号大写字母环写着「Time grows young in a garden」（光阴在花园里返老还童），素描与文字均框在装饰性的边框内。
-
-## Preface / 序
-
-===Original===
-My County, it has been proved in the life of every man that though his loves are human, and therefore changeable, yet in proportion as he attaches them to things unchangeable, so they mature and broaden.
-
-On this account, Dear Sussex, are those women chiefly dear to men who, as the seasons pass, do but continue to be more and more themselves, attain balance, and abandon or forget vicissitude. And on this account, Sussex, does a man love an old house, which was his father’s, and on this account does a man come to love with all his heart, that part of earth which nourished his boyhood. For it does not change, or if it changes, it changes very little, and he finds in it the character of enduring things.
-
-===Chinese===
-我的郡啊，人的一生已经证明了这个道理：他的爱虽是凡人之爱，因而难免流变，但只要他把这爱系于不变的事物，爱便随之日臻成熟、日趋深广。
-
-正因如此，亲爱的萨塞克斯，那些女子才格外为男子所珍爱——她们随着季候流转，只是愈发成为她们自己，渐臻沉稳，把无常翻覆抛却或淡忘。也正因如此，萨塞克斯，一个人才会爱一座父亲住过的老屋；也正因如此，一个人才会一心一意去爱滋养了他少年时代的那一角土地。因为它并不改变，或者纵有改变，也改变得极微，他在其中见到了恒久之物的品格。
-
-===Original===
-In this love he remains content until, perhaps, some sort of warning reaches him, that even his own County is approaching its doom. Then, believe me, Sussex, he is anxious in a very different way; he would, if he could, preserve his land in the flesh, and keep it there as it is, forever. But since he knows he cannot do that, “at least,” he says, “I will keep her image, and that shall remain.” And as a man will paint with a peculiar passion a face which he is only permitted to see for a little time, so will one passionately set down one’s own horizon and one’s fields before they are forgotten and have become a different thing. Therefore it is that I have put down in writing what happened to me now so many years ago, when I met first one man and then another, and we four bound ourselves together and walked through all your land, Sussex, from end to end. For many years I have meant to write it down and have not; nor would I write it down now, or issue this book at all, Sussex, did I not know that you, who must like all created things decay, might with the rest of us be very near your ending. For I know very well in my mind that a day will come when the holy place shall perish and all the people of it and never more be what they were. But before that day comes, Sussex, may your earth cover me, and may some loud-voiced priest from Arundel, or Grinstead, or Crawley, or Storrington, but best of all from home, have sung Do Mi Fa Sol above my bones.
-
-===Chinese===
-他在这样的爱里安享餍足，直到某一天，或许，某种警讯传来：连他自己的郡，也正在走向它的劫数。到那时，相信我，萨塞克斯，他便以另一种迥然不同的方式焦灼起来；他恨不得能将他的土地连同血肉一并封存，让它就这样原样长存，直到永远。但他知道自己做不到，于是他说：「至少，我要留住她的影像，这总是留得住的。」正如一个人只获准短短片刻瞻望一面容颜，会怀着一种异样的激情把它描画下来，一个人也会满怀激情地把自己的地平线、把自己的田野一一写下，赶在它们被人遗忘、变成另一种东西之前。因此，我才把这么多年以前发生在我身上的事诉诸笔墨——那时我先是遇见一个人，接着又遇见另一个，我们四人结成一体，走遍了你的全部土地，萨塞克斯，从这一头走到那一头。多年来我一直有意把它写下来，却始终没有动笔；而倘若我不知道你——你既是受造之物，便必像万物一样衰朽，也许同我们其余的人一样，距你的终局已经不远——那么如今我也不会写它，更根本不会把这本书刊行于世，萨塞克斯。因为我心里十分明白，终有一日，那圣地连同它的全体人民都将湮灭，永不能复旧观。但在那一天到来之前，萨塞克斯，愿你的泥土覆盖我；愿某位嗓音洪亮的司铎——从阿伦德尔来，或从格林斯特德（Grinstead）、克劳利（Crawley）、斯托灵顿（Storrington）来，但最好是家乡来的——已经在我骸骨的上方，唱过了那「哆咪发嗦」（Do Mi Fa Sol）。

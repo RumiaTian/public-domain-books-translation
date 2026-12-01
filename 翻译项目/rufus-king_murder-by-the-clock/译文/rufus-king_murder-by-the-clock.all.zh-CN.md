@@ -1,3 +1,3914 @@
+## I 8:37 p.m.—Spring 3100 / 一 晚八时三十七分——3100号分机
+
+===Original===
+Mrs. Endicott thought for a moment of simply dialling the operator and saying, “I want a policeman.”
+
+It was what the printed notices in the telephone directory urged one to do in case of an emergency. But it wasn’t an emergency exactly, nor—still exactly—was it a policeman she wanted. She wanted a detective, or an inspector, or something; a man to whom she could explain her worry about Herbert, and who could do something about it if he agreed with her that Herbert was in danger.
+
+Mrs. Endicott had never had any personal contact with the police. Whenever she thought about it at all she thought of the force as an efficient piece of machinery, the active parts of which one observed daily from one’s motor as healthy and generally good-looking young men who controlled traffic. She knew that there was a patrolman whose beat carried him past their door. Upon thinking suddenly about it she realized that she had only seen this man twice or three times at most during the past year. She knew that Herbert always left a ten-dollar gold piece to be given him by one of the maids at Christmas, and a check for twenty dollars as a subscription to some enterprise vaguely designated as the “fund.”
+
+===Chinese===
+恩迪科特夫人（Mrs. Endicott）有那么一刻想干脆拨给接线员，说一句：“我要找警察。”
+
+电话簿上的告示明明白白地写着，遇到紧急情况就该这么做。可这事说到底算不得紧急情况；而她想找的，也——确切地说——并不只是一个警察。她想要的是一名侦探，或是一位探长，或是诸如此类的什么人；一个能让她把对赫伯特（Herbert）的担忧说给他听的人，一个倘若也认同赫伯特身陷险境、便能想办法替她处置的人。
+
+恩迪科特夫人此前与警察从未有过任何私人往来。每逢她想起这回事，总把整支警力看作一具运转高效的机器，那些看得见的活动部件，便是她每日坐在汽车里瞧见的、那些身体结实、多半也生得英俊、指挥交通的年轻人。她知道有一名巡警，巡逻路线会经过她家门口。可猛然一琢磨，她才意识到过去这一整年里，自己至多也只见过这人两三回。她知道赫伯特总要在圣诞节留下一枚十元金币，差一个女佣转交给他，另外再开一张二十元的支票，充作某项名目含糊、只笼统叫做“基金”的事业的捐款。
+
+===Original===
+She wondered momentarily whether the police characters she had seen in various plays, while at the theatre with Herbert, were true to life. Most of the characters had been brutal, in spite of a pleasant tenderheartedness reluctantly betrayed toward the final curtain, and just at present she wanted quiet, competent understanding—not brutality.
+
+It occurred to her that a private investigator might be better, but she was uncertain as to the extent of their official powers. She decided to rely on the police, because the police could do something if they agreed with her that something ought to be done.
+
+Mrs. Endicott looked up the telephone number of police headquarters and dialled Spring 3100. She grew nervous while waiting.
+
+===Chinese===
+她一时也纳闷，自己同赫伯特一道看戏时，在舞台上见过的那些警察角色，到底合不合实情。那些角色多半粗蛮暴戾，纵然到了终幕之前，也总会不大情愿地流露出几分讨人喜欢的柔肠。可眼下她要的，是沉稳而胜任的理解——而不是粗蛮。
+
+她也曾想过，说不定请一位私家侦探更合适，但她拿不准这些人究竟有多大的官方职权。她还是决定倚仗警察，因为只要警察也认同该有所举措，他们便能当真有所举措。
+
+恩迪科特夫人查到了警察总部的电话号码，拨了春局（Spring）3100号分机。等待接通的当儿，她紧张起来。
+
+===Original===
+“This is Mrs. Herbert Endicott speaking,” she said, when an undeniably masculine voice answered. It was an impersonal, efficient voice with no overtones about it. “Will you please connect me with your detective department? … I beg your pardon? Oh.” She gave the number of her house on East Sixty-third Street between Fifth and Madison avenues.
+
+“This is Mrs. Herbert Endicott speaking,” she began again, upon a second voice’s saying, “Hello,” “and I am worried about Mr. Endicott. I wonder whether you could send someone up to talk it over with me. … No, he hasn’t disappeared. I know exactly where he has gone, but I have reason to believe that something might happen to him. … Yes, it’s the Mr. Endicott who has been in the papers recently in connection with Wall Street. … Around in a few minutes? But I thought police headquarters were down on Centre Street. … They transferred the call to the precinct station? Really. … Oh, thank you.”
+
+Mrs. Endicott replaced the receiver on its hook. She felt distinctly impressed at the efficiency with which her request had been so instantly transferred to the place where it could be handled competently and with dispatch.
+
+===Chinese===
+“我是赫伯特·恩迪科特夫人，”待一个无可争辩的男声应答时，她开口道。那声音不带任何情绪色彩，干练利落，没有一丝弦外之音。“麻烦您替我接到你们的侦探部门好吗？……您说什么？哦。”她报出了自家房子的所在：东六十三街，第五大道与麦迪逊大道之间。
+
+“我是赫伯特·恩迪科特夫人，”等到另一个声音说了声“喂”，她又重新开腔，“我很为恩迪科特先生担心。不知您能不能派个人过来，跟我谈一谈。……不，他并没有失踪。我清楚地知道他去了哪里，但我有理由相信，他可能会出什么事。……是的，就是近来因华尔街的事上了报的那位恩迪科特先生。……几分钟之内就到？可我以为警察总部在下城中央街呢。……他们把电话转到了辖区分局？原来如此。……哦，多谢。”
+
+恩迪科特夫人把听筒搁回挂钩上。她的请求竟能如此迅捷地被转到那个能胜任而利落地处置它的地方，这等效率令她印象格外鲜明。
+
+===Original===
+The living room where she had been telephoning was on the second floor of the house. She left it and went to her dressing room, which was toward the rear of a corridor on the same floor. She gave her appearance a preoccupied inspection before a pier glass. The soft and uneven lines of the jade chiffon of her dress would offer a satisfactory mask, she felt, for the nervous tenseness of her body. She renewed the red on her upper lip where she had been biting it. She returned to the living room, lighted a cigarette, and picked up a novel which she did not read.
+
+She smoked three cigarettes.
+
+Her sense of aloneness became stifling. The conceit grew upon her nervous condition that she had changed places with the furniture. She had become inanimate and the furniture endowed with attributes of life, as if her being were under the influence of some dispassionate regard by something that had no eyes with which to see. It was nonsense—nonsense. She never should have listened—at least not attentively—to that wretched old woman. She could very well just have given the appearance … one had to be polite …
+
+===Chinese===
+她方才打电话的起居室在房子的二楼。她离开那里，走向自己的梳妆室，那间屋子在同一层一条走廊靠后的位置。她在穿衣镜前心不在焉地打量了一下自己的仪容。她那条翠绿色雪纺裙柔和而不规整的褶纹，她觉得，足以为她身体里那股紧绷的神经质提供一个令人满意的伪装。她重新补了上唇被她咬过处的那点胭脂。她回到起居室，点起一支烟，又拿起一本小说，却并没有看进去。
+
+她一连抽了三支烟。
+
+那种孑然一身的孤寂感压得她透不过气来。在她那焦灼的神经状态下，一种异想渐渐攫住了她：觉得自己与家具互换了位置。她自己变成了没有生气的东西，而家具反倒被赋予了生命的属性，仿佛她的整个存在，正被一种全无情绪的目光审视着，而那审视之物甚至没有眼睛可以视物。这是胡思乱想——胡思乱想。她当初就不该听信——至少不该那么当真地听信——那个可恶老太婆的话。她本可以只做做样子……人总得讲点礼数……
+
+===Original===
+Mrs. Endicott moved restlessly to one of the draped windows and stared down on the silent street. About her stretched the city of New York, and yet her environment could not have been quieter in some cabin in the woods. Not as quiet. Her memory swerved to that hellish week with Herbert in the forests outside of Copenhagen … what on earth *was* the name of that little watering place … Trollhättan? … No, that was in Sweden. Names never mattered. She looked up for a while at a slender slice of night sky horizoned by cornices across the street. It was heavy with stars that held her as if they were so many magic mediums arranged in heaven for the express purpose of granting her earthbound wishes. Wishes? She shrugged. She released the drapes, and they settled into place.
+
+A maid opened the living-room door and came in.
+
+“A lieutenant from the precinct station, madam.”
+
+“All right, Jane. Ask him to come up here. Did he give his name?”
+
+“Lieutenant Valcour, madam, I think he said.”
+
+“Try and be more careful in the future about getting names.”
+
+“Yes, madam.”
+
+===Chinese===
+恩迪科特夫人焦躁地踱到一扇垂着帷幔的窗前，俯瞰那条静悄悄的街道。她身周铺展着整个纽约城，可她所处的环境，竟比林中某座小木屋还要安静。不，没有那么安静。她的思绪猛地一转，回到了同赫伯特在哥本哈根城外森林里度过的那个炼狱般的星期……那个小小温泉镇到底叫什么名字来着……特罗尔海坦（Trollhättan）？……不对，那是在瑞典。地名从来都无关紧要。她抬眼望了一会儿那一线夜空，它被街对面楼宇的飞檐框成了窄窄一道。天幕上缀满繁星，把她攫住不放，仿佛那些星星全是在天上特意布下的灵媒，专为她这困于尘世的凡人遂其所愿。所愿？她耸了耸肩。她松开帷幔，帷幔垂落归位。
+
+一名女佣推开起居室的门，走了进来。
+
+“辖区分局来了一位中尉，夫人。”
+
+“好的，简（Jane）。请他上楼来吧。他报名字了吗？”
+
+“瓦尔考中尉（Lieutenant Valcour），夫人，我想他是这么说的。”
+
+“往后打听人名，多留点神。”
+
+“是，夫人。”
+
+===Original===
+Mrs. Endicott lighted another cigarette. Her sense of having done the proper thing began to desert her in a rush. The police had a habit of finding things out—unexpected things, irrelevant to any matter on hand. She was sure of it, and wondered on what she based the knowledge: books, hearsay. She would have to be careful, but after all, a person with intelligence—He was standing in the doorway.
+
+“My maid,” she said, “wasn’t sure of your name. Is it Valcour?” She noticed with a sense of relief that he was not in uniform and that he had left his hat and overcoat downstairs. Mrs. Endicott had an aversion to discussing things which fringed on possible intimacies with people who were hatted and coated. He was a mild elderly man with features that were homely but not undistinguished, well dressed in tweed, and not smoking a cigar. He affected her with a quieting sense of reassurance.
+
+===Chinese===
+恩迪科特夫人又点燃了一支烟。她那股“自己做得对”的笃定，一下子离她而去。警察总有本事把事情查出来——查出些意想不到的事、与手头这桩案子毫不相干的事。对此她深信不疑，却又纳闷自己这份认知究竟从何而来：书本，还是道听途说。她得当心些，可话说回来，一个有头脑的人……他就站在门口。
+
+“我家的女佣，”她说，“没听清您的名字。是瓦尔考吗？”她略感宽慰地注意到，他并未穿制服，帽子和大衣也已留在了楼下。恩迪科特夫人向来反感与那些衣帽齐整的人谈论任何多少触及私隐的话题。他是个温和的长者，五官谈不上英俊却并非全无气度，一身花呢装束颇为考究，嘴里也没有叼着雪茄。他给她带来一种令人安定的踏实感。
+
+===Original===
+“Valcour is correct, Mrs. Endicott. I happened to be leaving for home when your call was put in, so I stopped in personally instead of sending a detective as you suggested.”
+
+The faint trace of cultured precision in his speech made her suspect foreign origin. She was sensitive to voices, and while not exactly collecting them, they almost amounted with her to a hobby. They were an essential part in the attraction she felt toward certain people, and it would have been within the bounds of possibility for her to have fallen in love with a voice.
+
+“You are of French origin, Lieutenant?”
+
+“French-Canadian, Mrs. Endicott. I became naturalized twenty years ago.”
+
+She offered her hand. They sat down. Now that he was here she felt that the necessity for hurry had vanished; his air of official protection had erased it. She wondered how it would be best to begin: just where to plunge into the foggy mass that composed her worry.
+
+===Chinese===
+“瓦尔考没错，恩迪科特夫人。您这通电话打进来的时候，我正巧要动身回家，所以便亲自顺道过来一趟，而没有照您说的另派一名侦探。”
+
+他谈吐之间那一丝若有若无的、教养良好的精确，让她疑心他原是外邦人。她对嗓音格外敏感，虽说算不上专门搜罗，可各种声音于她近乎一种癖好。声音乃是她之所以为某些人所吸引的要件之一，要说她会单单爱上一个声音，也并非全无可能。
+
+“您是法国血统吗，中尉？”
+
+“法裔加拿大人，恩迪科特夫人。二十年前我已经入籍了。”
+
+她伸出手去。两人落座。既然他已经在此，她反倒觉得那种急迫之感荡然无存；他那副公务在身、护佑来人的气度，把那股急切抹去了。她暗自琢磨该怎样开篇才妥当：究竟从哪里下手，才能扎进那团盘成一气的、迷雾般的忧虑之中。
+
+===Original===
+Lieutenant Valcour accepted a cigarette and lighted it. He was agreeably impressed with Mrs. Endicott and with the room. Both were unusual, and the competent foundation in culture he had acquired at McGill University in his youth enabled him to place them at a proper evaluation. The furniture was low set in design and severely simple, the general effect one of spaciousness and repose oddly marred by a muted undernote of harshness. It was not bizarre. He suspected it, correctly, of being modernistic. Mrs. Endicott herself had the startlingly clear perfection of features one occasionally finds in blondes. He decided that her age centred on twenty-five. Beneath her authentic beauty—her face seemed planed in pale tones of pink ice—there would be a definite substrata of metal. He noted that the six cigarette butts crushed in the vermilion lacquered tray on a small table beside her chair had not been smoked beyond a few puffs each. A clock standing on the broad-shelved mantel of the fireplace struck nine.
+
+“My husband,” Mrs. Endicott said abruptly, “has been gone now exactly two hours.”
+
+Lieutenant Valcour smiled amiably and settled himself a little less formally in his chair. His manner presented itself to her as a freshly sponged slate upon which she could trace any markings that she might choose.
+
+===Chinese===
+瓦尔考中尉接过一支烟，点上。他对恩迪科特夫人和这间屋子都颇有好感。两者都非同寻常，而年轻时在麦吉尔大学（McGill University）打下的那点扎实的文化功底，使他能够恰如其分地估量它们的分量。家具造型低矮、线条极简，整体效果是一种疏朗恬静之感，却又古怪地被一丝压低了声调的生硬所损伤。这并不算怪诞。他疑心——而且猜得不错——这是现代派的路数。恩迪科特夫人本人，则有着那种金发女郎身上偶尔可见的、惊人地澄澈完美的五官。他判定她的年纪当在二十五岁上下。在她那份真实的美貌之下——她的脸仿佛是用粉色冰块那般淡雅的色调刨削出来的——必有一层确凿的金属质地。他留意到，她座椅旁小几上那只朱漆烟碟里摁灭的六个烟头，每一个都不过只抽了几口。壁炉那宽阔炉台上摆着的一座钟敲响了九点。
+
+“我丈夫，”恩迪科特夫人蓦地开口，“到现在已经离开整整两个小时了。”
+
+瓦尔考中尉和蔼地笑了笑，在椅子里略略放松了些坐姿，不再那么端着。他的神态在她看来，好似一块刚刚擦拭干净的黑板，她可以在上面随意描下自己中意的任何字迹。
+
+===Original===
+“He left here at seven o’clock this evening,” Mrs. Endicott said, “to go to the apartment of a woman with whom he thinks he is in love. Her name is Marge Myles, and her apartment is on the Drive.”
+
+Lieutenant Valcour’s smile seemed to offer both consolation and an apology.
+
+“I’m afraid there isn’t very much we can do for you,” he said. “It’s always private inquiry agents who handle work of that—well, of that rather delicate character.”
+
+“No—I haven’t made myself plain.” Mrs. Endicott’s indeterminate thoughts began to crystallize. “I’m not looking for evidence to secure a divorce. This woman is nothing of any permanence, but I’m afraid of her—of what she might do to Herbert.” Then she added, as if the simple statement in itself would insure his comprehension, “You see, I’ve seen her.”
+
+===Chinese===
+“他今晚七点钟离开这里，”恩迪科特夫人说，“去了一个他自以为爱上的女人的寓所。她叫玛吉·迈尔斯（Marge Myles），寓所就在滨河大道（the Drive）上。”
+
+瓦尔考中尉的笑容，似乎既含着宽慰，又带着几分歉意。
+
+“恐怕这类事我们帮不上您太多忙，”他说，“干这种——嗯，这种颇为微妙的活计的，向来都是私家调查员。”
+
+“不——是我没说清楚。”恩迪科特夫人原本游移不定的思绪，开始渐渐凝结成形。“我不是在找什么可以据此离婚的证据。这女人并非什么长久之人，但我怕她——怕她会对赫伯特下什么手。”接着她又补了一句，仿佛单凭这句话本身就能担保他听懂似的，“要知道，我见过她。”
+
+===Original===
+“With him?”
+
+“Yes. They were lunching at the St. Regis. Herbert always was a fool about those things. She’s foreign-looking—the Latin type.” Mrs. Endicott felt the need for being meticulously explicit. “Her eyes are like the black holes you see in portraits of Spanish women. They’re the entire face; everything else blurs into a nonessential whiteness. This woman’s eyes are like that—like weapons. I know she’s the sort who would kill if she got stirred up over something—got jealous or something. People do get jealous enough to kill,” she ended.
+
+“Frequently.” Lieutenant Valcour stored away in his memory the broken nail on the little finger of Mrs. Endicott’s left hand. The uniform perfection of detail in the rest of her appearance made it stand out jarringly. “This is all most unfortunate,” he said sympathetically, “but I still doubt whether there is anything we could do. If there were only something definite—say a threat, for example—we’d be very glad to investigate it and to offer Mr. Endicott suitable protection.”
+
+===Chinese===
+“和他一起？”
+
+“是的。他们在瑞吉酒店（St. Regis）吃午餐。赫伯特在这种事上一向是个傻瓜。她一副异国模样——拉丁那一型的。”恩迪科特夫人觉得有把这话说得一清二楚的必要。“她的眼睛，就像你在西班牙女人画像上看到的那些黑洞洞。那双眼睛便是整张脸的全部；其余的一切都模糊成一团无关紧要的苍白。这女人的眼睛就是那样——像武器。我知道她是那种一旦为某件事动了肝火——比如起了醋意什么的——就会杀人的角色。人确实会嫉妒到杀人的地步。”她末了说。
+
+“屡见不鲜。”瓦尔考中尉把恩迪科特夫人左手小指上那片断裂的指甲记进了脑中。她浑身上下其余每一处细节都精致如一，倒衬得那一点格外扎眼。“这事着实太不幸了，”他同情地说，“可我还是怀疑我们能否帮得上什么忙。哪怕有一桩实在的东西——比方说一句威胁——我们也乐意着手调查，并给恩迪科特先生提供相应的保护。”
+
+===Original===
+Mrs. Endicott stood up. The abruptness of the movement spread the folds of chiffon that streamed from a bow on her left shoulder, and Lieutenant Valcour’s deceptively indifferent eyes lingered on bruise marks that showed blue smears upon white skin before the chiffon fell back into place.
+
+“Would you come with me to my husband’s room?” Mrs. Endicott said.
+
+“Certainly.”
+
+“There’s something there I’d like to show you—to ask you what you think about it.”
+
+===Chinese===
+恩迪科特夫人站起身来。这动作来得猛，从她左肩一个蝴蝶结上披垂下来的雪纺褶子随之扬开，瓦尔考中尉那双看似漫不经心的眼睛，在雪纺重新落回原位之前，停在了白皙皮肤上那几处泛着青蓝的淤痕上。
+
+“您能随我到我丈夫房里去一趟吗？”恩迪科特夫人说。
+
+“当然。”
+
+“那里有样东西我想让您看一看——想问问您作何想法。”
+
+===Original===
+Lieutenant Valcour followed Mrs. Endicott along the corridor that led past her dressing room. A door beyond this opened into her bedroom, and directly across the corridor from it was the door to Endicott’s room. The blank end of the corridor served as a wall for the bathroom, which connected the two bedrooms and turned them into a suite which ran the width of the rear of the house.
+
+Lieutenant Valcour sensed a difference in the furnishings of Endicott’s bedroom that set it at sharp variance with the other parts of the house that he had seen. It was done in heavy mahoganies that were antiquated rather than antique, and methodically centred in each panel of its gray-toned walls was a print of some painting by Maxfield Parrish. After a comprehensive glance around he felt as if he had already met Endicott. He had at least evolved a fairly accurate portrait of the man’s sensibilities, if not of his physique. He thought that Endicott would be difficult: a clearly divided neighbouring of the physical and the ideal, assuredly conscious of the fitness of things—which would be responsible for his acquiescence in the tone of the rest of the house—but dominated by an inner stubbornness which faced ridicule in the maintaining of his private room at the level he had accepted as a standard years before.
+
+===Chinese===
+瓦尔考中尉跟着恩迪科特夫人沿着走廊走去，经过她的梳妆室。梳妆室再往里的一扇门通向她的卧室，而走廊正对面那扇门，便是通往恩迪科特房间的入口。走廊那头一堵无门的端墙，恰好充作了浴室的一面墙，这浴室把两间卧室连通起来，合成一整组套间，横贯整幢房子的后半部。
+
+瓦尔考中尉察觉到，恩迪科特卧室的陈设与他所见过的这房子其他地方迥然有别。房间里用的是厚重的红木家具，与其说是古董，不如说是老旧，而在灰色调墙壁的每一块嵌板正中，都中规中矩地挂着一幅马克斯菲尔德·帕里什（Maxfield Parrish）画作的印刷品。他把四下打量了个周全之后，竟觉得自己已经同恩迪科特打过照面了。纵然描不出对方的体貌，他至少已颇为准确地勾勒出了这人审美趣味的轮廓。他想，恩迪科特会是个难缠的人：肉体与理想在此泾渭分明地比邻而居，他对何谓得体之事了然于胸——正因如此，他才肯迁就这房子其余部分的格调——可同时又受制于一种内心的执拗，宁可顶着旁人的讪笑，也要把自己这间私室维持在他多年前便已认作标准的那个水平上。
+
+===Original===
+“That is his desk.”
+
+Mrs. Endicott indicated a flat-topped desk which was placed before one of the rear windows. A lemon-jacketed book with crumpled pages was lying on it as if it had been slammed there. Near the book was a scrap of paper. Lieutenant Valcour leaned down and stared at the paper without picking it up. On it was printed in pencil:
+
+He looked at Mrs. Endicott. She was evidently waiting for him to speak.
+
+“Today is Thursday,” he said. “Might it not be simply a memorandum?”
+
+“My husband doesn’t print his memorandums, nor is it likely he would use a piece of paper torn from a paper bag.” She added, to clinch her belief, “I can’t imagine Herbert ever having a paper bag.”
+
+“Perhaps he bought something at some haberdasher’s.”
+
+“The paper is too cheap. It’s more like the sort they use at grocers’ or small stationers’.”
+
+“So it is.”
+
+===Chinese===
+“那是他的书桌。”
+
+恩迪科特夫人指了指一张摆在后面一扇窗前的平顶书桌。桌面上摊着一本柠檬黄封皮的书，书页皱巴巴的，像是被人重重地摔在那上面。书旁边是一小片纸。瓦尔考中尉俯下身，盯着那片纸看，却没有拿起来。纸上用铅笔印着一行字：
+
+他抬眼看恩迪科特夫人。她显然正等着他开口。
+
+“今天是星期四，”他说，“这会不会只是一张备忘的字条？”
+
+“我丈夫写备忘从不用印刷体的大写字母，他也不大可能用一片从纸袋上撕下来的纸。”她又补上一句，好把自己的判断钉死，“我根本想象不出赫伯特会碰什么纸袋。”
+
+“也许他在哪间男装店买了点东西。”
+
+“这纸太蹩脚了。倒更像是杂货铺或者小文具铺里用的那种。”
+
+“确实如此。”
+
+===Original===
+“And there’s a crudeness about the printing. It’s almost an intentional crudeness.” Mrs. Endicott stared fixedly at Lieutenant Valcour. “It’s the sort of printing you’d expect to find in a threat,” she said.
+
+“I have learned to find almost any sort of writing or material used for purposes of conveying a threat,” Lieutenant Valcour said. “People who threaten are invariably unbalanced emotionally, if not actually mentally, and there is never any telling just what they will do. There was a case that recently came to my attention where a woman received a threat which had been engraved on excellent paper and enclosed in the conventional inner envelope one uses for formal announcements or invitations.”
+
+“Really.”
+
+“I’m not, by that, questioning your judgment in the matter of this note, Mrs. Endicott. It might quite well be a threat, as you think.”
+
+“There is nothing else apparent that it could be.”
+
+“When did you find it, Mrs. Endicott?”
+
+“After my husband had left.”
+
+“Lying just about where it is now?”
+
+“Exactly where it is now.”
+
+“I see. You didn’t touch it then—just read it. I wonder why your husband left it there.”
+
+===Chinese===
+“而且这印刷体透着一股粗劣。几乎是有意为之的粗劣。”恩迪科特夫人直勾勾地盯着瓦尔考中尉。“这种字迹，正是你会在一封恐吓信里料见到的那种。”她说。
+
+“我已经见惯了人们用来传递恐吓的几乎每一种字迹或材料，”瓦尔考中尉说，“发出恐吓的人，纵然不是当真精神失常，也无一例外地在情绪上失去了平衡，谁也说不准他们到底会干出什么来。前不久就有一桩案子引起过我的注意：有位女士收到一份恐吓，竟是用上好的纸张雕版印制，还套在那种正式宣告或请柬常用的内层信封里。”
+
+“原来如此。”
+
+“我这么说，并不是在质疑您对这张字条的判断，恩迪科特夫人。它确实有可能如您所言，是一封恐吓。”
+
+“显而易见，它不可能是别的什么了。”
+
+“您是什么时候发现它的，恩迪科特夫人？”
+
+“在我丈夫离开之后。”
+
+“就放在现在这个位置上？”
+
+“就在现在这个位置上。”
+
+“我明白了。这么说您当时没有碰它——只是读了一遍。我纳闷您丈夫为什么会把它留在这儿。”
+
+===Original===
+She looked at him almost impatiently. “I don’t imagine he did leave it there—that is, purposely. It probably fell out from between the leaves when he slammed the book down.”
+
+“Has it occurred to you that we might call up this Marge Myles—but that’s foolish. Of course you’d have thought of that.”
+
+He observed her obliquely as she answered.
+
+“He’d never forgive me.” Her gesture was faintly expressive of helplessness. “I’m not supposed to know anything about it.”
+
+“Of course. This menace, Mrs. Endicott, this danger that you are fearing, where do you think it lies?”
+
+She became consciously vague. “The streets—indoors—out—”
+
+“And you’re basing it entirely upon this note?”
+
+“Primarily. It’s something concrete, at any rate. I think that he ought to have protection, and yet, if I did do anything about it, he’d put it down as spying.”
+
+===Chinese===
+她几乎是带着不耐烦地看着他。“我并不觉得他是把它留在这儿的——也就是说，并非有意留下。多半是他把书摔到桌上时，这纸片从书页之间滑了出来。”
+
+“您有没有想过，我们可以给这位玛吉·迈尔斯去个电话——可这话未免蠢了。您当然早就想到过这一点。”
+
+她回答时，他从旁侧悄悄打量着她。
+
+“他绝不会饶了我。”她的手势微微透出几分无可奈何。“按说我本不该对这事知道半点风声的。”
+
+“那是自然。恩迪科特夫人，这种威胁——您所惧怕的那种危险——您觉得它潜伏在哪里？”
+
+她有意含糊起来。“街头上——屋里头——外头——”
+
+“而您完全是凭这张字条下的判断？”
+
+“主要是。无论如何，这是件摸得着的东西。我觉得他该有人保护，可我要是真为此做了什么，他又会当成我在盯他的梢。”
+
+===Original===
+“Well, if this note is a threat there is rarely only one, you know. I wonder whether we might find any others. I haven’t the remotest justification for looking, but I’m willing to do so if you wish me to.”
+
+Mrs. Endicott grew curiously detached. “His papers are in the upper right-hand drawer,” she said.
+
+Lieutenant Valcour opened the drawer. Its contents were in a state of considerable confusion. It was not the sort of confusion which is the result of a cumulative addition of separate notes, letters, and sheets of paper, but a kind that exists when a normally orderly collection of papers has been milled around in suddenly.
+
+“There’s quite a mass of stuff here,” he said. “It might be simpler to eliminate other possible places before tackling it. I must repeat again that I’ll be exceeding any legal rights by doing so, but if you earnestly believe your husband is in danger I’d like to go through the pockets of his clothing.”
+
+“Pockets?”
+
+“It’s a much more usual place to find important things than you would imagine.”
+
+“His clothes are in that cupboard.”
+
+===Chinese===
+“那么，倘若这张字条确系恐吓，您要知道，恐吓很少只有一封的。不知我们能不能再找出几封来。我这样做没有任何一点说得过去的理由，可只要您愿意，我也乐意找一找。”
+
+恩迪科特夫人反倒透出一种古怪的疏淡。“他的文件都在右上方的抽屉里。”她说。
+
+瓦尔考中尉拉开抽屉。里面的东西凌乱不堪。这种凌乱，并非一张张便条、信件和散纸日积月累、不断增添所致，而是当一沓原本井然有序的文件被人骤然搅动过一番之后才会出现的那种样子。
+
+“这儿东西可真不少，”他说，“在翻它之前，先把别处可能的地方排除掉，也许更省事。我必须再强调一遍，这样做我已逾越了任何法律所赋予的权限，但倘若您真心相信您丈夫身陷险境，我还想搜一搜他衣物的口袋。”
+
+“口袋？”
+
+“比起您想象的，那可是个寻常得多的、能翻出要紧物件的去处。”
+
+“他的衣服在那个衣橱里。”
+
+===Original===
+Mrs. Endicott indicated a door. Lieutenant Valcour went over and opened it. An electric light was automatically turned on in the ceiling. The large hulk of a man crumpled into one corner of the cupboard gave him a severe shock. The man was dead. He closed the door and faced Mrs. Endicott. He nodded toward the desk, on which a telephone was standing.
+
+“I’m going to use that telephone for a few minutes,” he said. “There’s a message I want to put through. Also, please ring for your maid.”
+
+Mrs. Endicott’s eyes widened a little. “There’s something in the cupboard,” she said.
+
+“Ring for your maid, please.”
+
+She went past him and toward the cupboard door. He shrugged. The value of her reaction would offset the brutality of not stopping her. She opened the door and looked in. Her grip tightened on the knob.
+
+“Then he didn’t go out at seven,” she said.
+
+“No, Mrs. Endicott. He didn’t go out at all.”
+
+===Chinese===
+恩迪科特夫人朝一扇门示意了一下。瓦尔考中尉走过去把它拉开。天花板上的一盏电灯随即自动亮了起来。一团庞大的身躯蜷缩在衣橱的一角，给了他重重一惊。那人已经死了。他关上门，转过身来面对恩迪科特夫人。他朝书桌上放着的一部电话点了点头。
+
+“我要用那部电话用上几分钟，”他说，“有一通口信我得发出去。还有，劳驾您按铃叫您的女佣。”
+
+恩迪科特夫人的眼睛微微睁大了些。“衣橱里有点东西。”她说。
+
+“劳驾您按铃叫女佣。”
+
+她从他身边走过去，朝衣橱那扇门走去。他耸了耸肩。她反应的价值，足以抵偿不拦着她的那份残忍。她拉开门，朝里望去。她握着门把的手攥紧了。
+
+“这么说，他七点钟并没有出门。”她说。
+
+“是的，恩迪科特夫人。他压根儿就没有出过门。”
+
+## II 9:24 p.m.—Hallmarks of Murder / 二 晚九时二十四分——谋杀的印记
+
+===Original===
+Lieutenant Valcour felt that the utter stillness of the room would overwhelm him. He—Mrs. Endicott—everything seemed to be taking its cue from death. He reached past Mrs. Endicott and touched the body’s cheek. It was quite cold.
+
+“Where is your room, Mrs. Endicott?”
+
+He carefully pried her fingers from the knob of the cupboard door and then closed it.
+
+“But you can’t leave him in that cupboard.”
+
+Her voice held the toneless qualities of arrested emotion, as if the functioning of her nerve centres had stopped.
+
+===Chinese===
+瓦尔考中尉觉得，这间屋子里那种彻头彻尾的寂静，几乎要将他压垮。他——恩迪科特夫人——一切仿佛都在以死亡为号令，循着它的节拍行事。他越过恩迪科特夫人，伸手触了触那具尸体的面颊。冰冷彻骨。
+
+“您的房间在哪里，恩迪科特夫人？”
+
+他小心翼翼地把她扣在衣橱门把手上的手指一根根掰开，随即将橱门合拢。
+
+“可您总不能把他留在那衣橱里呀。”
+
+她嗓音里带着一种平板无调的质地，像极了骤然中止的情绪，仿佛她那些神经中枢的运转已经停摆。
+
+===Original===
+“We must leave him in there, Mrs. Endicott, until someone from the medical examiner’s office has seen him. If you’ll tell me the name of your family physician before you lie down—”
+
+“Lie down—I? Lie down?”
+
+“Yes, and rest. I’ll call the doctor up on the possible chance that we’re mistaken, only I’m quite certain, Mrs. Endicott, that we aren’t.”
+
+She stumbled verbally in her rush. “Worth—Dr. Sanford Worth—Calumet 876—it’s 876 something—I know it perfectly well. I—it’s in my book—come with me.”
+
+She seemed mechanically vitalized, and her movements were those of a nervous, jerky toy. She flung open a door adjacent to the cupboard. It led into a bathroom, the fittings of which were of coral-coloured porcelain. A door in the opposite wall led into her bedroom. She went immediately to a leather reference book beside a telephone near her bed.
+
+“It’s Calumet 8769,” she said.
+
+Her finger slipped in the dialling. Lieutenant Valcour gently took the instrument from her hands and put through the call.
+
+===Chinese===
+“我们必须把他留在里头，恩迪科特夫人，要等法医办公室派人来验看过。等您躺下之前，若是能告诉我您家家庭医师的姓名——”
+
+“躺下——我？躺下？”
+
+“是的，歇一歇。我会打电话给那位医生，虽说也存在我们弄错了的一线可能——只是恩迪科特夫人，我相当肯定，我们并没有弄错。”
+
+她仓促间说话都打起结来。“沃思——桑福德·沃思医生（Dr. Sanford Worth）——卡卢梅特（Calumet）876——是876什么来着——这号码我明明清楚得很。我——它记在我的本子上——随我来。”
+
+她像是被某种机械的力量驱动着活转过来，一举一动都如同一只神经质的、一抽一抽的玩具。她一把推开紧挨着衣橱的一扇门。门通向一间浴室，里头的卫浴配件都是珊瑚色的瓷器。对面墙上一扇门通向她的卧室。她径直走向床边电话旁一本皮面的通讯录。
+
+“是卡卢梅特8769。”她说。
+
+她的手指在拨号盘上滑了一下。瓦尔考中尉轻轻地把话机从她手里接过来，替她接通了这通电话。
+
+===Original===
+“The office of Dr. Worth?” he said, when a woman’s voice answered him. “This is the home of Mr. Herbert Endicott. I am Lieutenant Valcour of the police department. Mr. Endicott is dead. I would appreciate it if Dr. Worth would come here at once and consult with the medical examiner, and also attend to Mrs. Endicott. Thank you.” He replaced the receiver.
+
+“I haven’t the slightest intention of collapsing, Lieutenant.”
+
+“We will need Dr. Worth anyway, Mrs. Endicott.”
+
+Lieutenant Valcour dialled the Central Office and, in a suddenly most efficient voice, gave the requisite information. He then called his own precinct station and told the sergeant at the desk to send over a detail of five men in uniform.
+
+“The chief of the Homicide Bureau, the medical examiner, and some of my own men will be here presently,” he said to Mrs. Endicott.
+
+“And my husband has to stay in that cupboard until they come?”
+
+“Unless Dr. Worth arrives first and disagrees with me that Mr. Endicott is dead.”
+
+“It’s inhuman.”
+
+“Very, but there’s a set routine for these cases that we have to observe. Is this the button you ring for your maid?”
+
+He pressed a push button set in the wall at the head of the bed.
+
+===Chinese===
+“是沃思医生的诊所吗？”待一个女声应答，他开口道。“这里是赫伯特·恩迪科特先生府上。我是警察局的瓦尔考中尉。恩迪科特先生已经去世了。若蒙沃思医生即刻赶来，与法医一同会商，并顺便照看一下恩迪科特夫人，我将不胜感激。多谢。”他把听筒搁回。
+
+“我丝毫没有要晕倒的意思，中尉。”
+
+“不管怎样，我们也用得着沃思医生，恩迪科特夫人。”
+
+瓦尔考中尉拨通总局，用一种骤然变得极为干练利落的声调，把该交代的事项一一交代清楚。接着他又拨往自己所在的辖区分局，吩咐值 desk 的警佐派一队五名制服警员过来。
+
+“凶杀科的科长、法医，还有我手下的几个人，马上就到。”他对恩迪科特夫人说。
+
+“那么我丈夫就得在那衣橱里一直待到他们来？”
+
+“除非沃思医生先一步赶到，并且不认同我说恩迪科特先生已经死亡的判断。”
+
+“这未免太不近人情了。”
+
+“确属不近人情，可这类案子有一套既定的程序，我们不得不遵行。您叫女佣按的是墙上这个铃吗？”
+
+他揿了一下嵌在床头墙壁上的一个按钮。
+
+===Original===
+“Yes, but I don’t want her.”
+
+“You may, and there’s no harm in her being with you. I’m going to leave you in here for a little while, until the people we’ve telephoned for come.”
+
+“You insist on my staying in this room?”
+
+“Heavens, no. Do anything you like, Mrs. Endicott, or that you feel will help you. As long,” he added gently, “as you don’t leave the house.”
+
+“Oh.”
+
+“You see we’ll have to talk such a lot of things over, just as soon as the usual formalities are finished.”
+
+“It’s rather terrible, isn’t it?”
+
+“Pretty terrible, Mrs. Endicott.”
+
+“So”—she mentally groped for a satisfactory word—“so conclusive.”
+
+===Chinese===
+“是的，可我并不需要她。”
+
+“也许会需要的，有她陪着您也没什么坏处。我得把您留在这儿一小会儿，等我们打电话叫的人到了再说。”
+
+“您一定要我待在这间房里？”
+
+“天哪，并非如此。您想做什么都成，恩迪科特夫人，只要您觉得对您有帮助。只消——”他温和地补了一句，“您别离开这宅子。”
+
+“哦。”
+
+“您也看见了，等那些例行的公事一了，我们还有许许多多事情要谈呢。”
+
+“这真是太可怕了，是不是？”
+
+“相当可怕，恩迪科特夫人。”
+
+“就这样”——她在心里摸索着一个称心的字眼——“就这样了结了。”
+
+===Original===
+It seemed a peculiar choice. Lieutenant Valcour sensed that it wasn’t just Endicott’s life alone which was concluded by death, but something else as well—such as an argument, perhaps, or a secret and bitter struggle. The precise significance was elusive, and he gave it up, or rather checked it within his memory in that compartment which already contained six barely smoked cigarette butts, a broken finger nail, bruise marks, and a note which, in view of the body, might safely be presumed to have been a threat.
+
+A maid knocked on the door and came in. She stared speculatively for a curious second at Lieutenant Valcour.
+
+“Madam rang?”
+
+“No, Roberts. Lieutenant Valcour rang. Lieutenant Valcour is of the police.”
+
+Any sudden announcing of the police is always shocking. It is a prelude to so many unpleasant possibilities even in the lives of the most blameless. They are in a class with telegrams. Lieutenant Valcour noted that Roberts accepted his identity with nothing further than an almost imperceptible catching of breath. Mrs. Endicott’s attitude puzzled him. It wasn’t resentment, certainly, or any stretching at rudeness; such emotions seemed so utterly inconsequential at this moment when she must have been wrenched by a very severe shock. It reminded him of the aimless play of lightning clowning before the purposeful fury of a storm.
+
+“Mrs. Endicott will explain things to you,” he said. “Stay with her, please.”
+
+===Chinese===
+这个选词显得古怪。瓦尔考中尉隐隐感到，被死亡了结的并不只是恩迪科特这一条性命，另外还有些什么——也许是一场争执，又也许是一场隐秘而惨烈的角力。确切的意味一时捉摸不透，他便不再深究，或者更准确地说，把它收进脑中那个专设的格子里——那格子里已经装着六个没怎么抽过的烟头、一片断裂的指甲、几处淤痕，还有一张字条；既然有了这具尸体，那张字条尽可断定是一封恐吓了。
+
+一名女佣敲敲门，走了进来。她朝瓦尔考中尉打量了古怪的一秒钟，眼神里透着揣度。
+
+“是夫人按的铃？”
+
+“不是我，罗伯茨（Roberts）。是瓦尔考中尉按的铃。瓦尔考中尉是警察局的人。”
+
+任何一句突如其来的警察身份的通报，总会令人心头一震。即便在最清白无瑕的人的一生里，它也是许许多多令人不快的可能性的前奏曲。它这一类东西，跟电报同属一等。瓦尔考中尉留意到，罗伯茨在接纳他这身份时，只不过几乎察觉不到地倒吸了一口气，再无别的反应。恩迪科特夫人的态度却叫他纳闷。那当然不是怨恨，也算不上有任何刻意发作的无礼；在她想必已被一桩极重的惊变狠狠绞缠的此刻，这类情绪似乎显得全然无关紧要。那倒叫人联想起，在一场蓄势而来、暴烈凶猛的风暴之前，那漫无目的、嬉戏作态的闪电。
+
+“恩迪科特夫人会把事情的原委讲给您听。”他说，“请您陪着她。”
+
+===Original===
+There lingered, as he went into the bathroom, a picture of the two women, separated by the distance of the room, standing quite still and staring at each other: Mrs. Endicott, young, exquisitely lovely looking—the other, older, quite implacable. The connection was absurd, but the effect remained of two antagonists in a strange encounter who are standing in their separate corners of a ring. He closed the bathroom door and slipped the catch. He turned on all the lights.
+
+There was a single window. He parted muslin curtains and looked at a glazed lemon-coloured shade, especially along its hemmed bottom. There were some smudges at its centre that interested him. He believed that they had been made by a dirty thumb. He raised the shade and the lower sash of the window.
+
+The night was clear and cold and windless. A shallow stone balcony ran the width of the rear of the house. It was for ornamentation rather than use, as to get onto it one had to straddle the window sill. Lieutenant Valcour did so, and stood looking down upon the dimly defined outlines of what, in spring, would bloom into a formal garden. He satisfied himself that there seemed no access to the balcony from the ground unless one used a ladder or were endowed with those special and fortunately rare qualities which transform an otherwise normal person into a human fly.
+
+===Chinese===
+他走进浴室时，脑中久久留着这样一幅画面：两个女人隔着整间屋子的距离，一动不动地站着，彼此对视——恩迪科特夫人，年轻，生得精致入骨的美——另一个，年长些，神情全然不为所动。这联想未免荒唐，可那种效果却挥之不去：仿佛两个对手在一场古怪的邂逅里，各自站在擂台一角对峙。他合上浴室的门，把门闩悄悄扣上。他把所有的灯统统打开。
+
+这里只有一扇窗。他拨开薄纱窗帘，端详起一面上了蜡的柠檬色遮光帘，尤其细看了它那缝过边的下摆。帘子正中有几处污痕，引起了他的兴趣。他相信，那是一只脏兮兮的拇指留下的。他把帘子卷起，又推开了窗户的下扇。
+
+夜色清朗、寒冷、无风。一道浅浅的石砌阳台沿着房子后部的整面宽度延伸出去。它与其说是供人使用的，不如说是作装饰之用，因为要踏上它，非得跨坐到窗台上才行。瓦尔考中尉就如此这般跨了出去，站在那儿俯瞰底下那片轮廓依稀可辨的地方——待到春日，那里便会绽放成一座规整的花园。他确认了一番，从地面似乎并无通向阳台的去路，除非谁用了梯子，又或者天生具备那种特殊的、万幸十分罕见的本事，能把一个原本正常的人变成一只人蝇。
+
+===Original===
+The house was five windows wide; the two on the right of the bathroom belonged to Mrs. Endicott’s room, and the two on its left to her husband’s. He flashed on his electric torch and examined all five sills. None showed a trace of recent passage, and there was no very good reason, he realized, why any of them should. They were clean, windswept, and smooth.
+
+How pleasant it would be, he reflected, to come across the perfect imprint of a shoe, or a rubber, or—what was it that was so popular at the moment?—of course: the footprint of a gorilla. The case would then be what was technically known as an open-and-shut one. He’d simply take the train for California and arrest Lon Chaney, and—But enough.
+
+And the floor itself on the balcony was smugly lacking in clues. He relinquished the keen sharp air, the star-heavy night, and returned to the bathroom by way of its window, which he closed, and again drew down its lemon-coloured shade.
+
+===Chinese===
+这幢房子有五扇窗那么宽；浴室右边那两扇属于恩迪科特夫人的房间，左边那两扇则属于她丈夫的房间。他摁亮手电筒，把五个窗台逐一察看了一遍。没有一处显露近来有人经过的痕迹，而他也明白，本也没有什么过硬的理由指望它们显出什么来。窗台干干净净，被风吹得溜光，平平整整。
+
+要是能撞见一只鞋、一只胶鞋的完美印痕，或者——眼下正时兴的是什么来着？——对了：一只大猩猩的脚印，那该有多省事。那样一来，这桩案子便可归入行话里所谓一开门就关了案的那一类。他大可乘火车直奔加州去把朗·钱尼（Lon Chaney）逮捕归案，然后——好了，适可而止吧。
+
+至于阳台的地面本身，则自满似的不见半点线索。他恋恋不舍地告别那凌厉清冽的空气、那缀满繁星的夜空，从窗口折回浴室，关上窗，又把那只柠檬色遮光帘重新拉了下来。
+
+===Original===
+A cake of soap in a container set in the wall above a basin attracted his attention. It was so incredibly dirty. Someone with exceptionally dirty hands had used it and either hadn’t bothered to rinse it off or else hadn’t had the time to. The dirt had dried on it.
+
+He couldn’t vision such a condition of uncleanliness in connection with the hands of either Mr. or Mrs. Endicott, unless there had been some obscure reason. He preferred to think for the moment that the hands had belonged, and presumably still did, to the murderer. That, of course, eliminated the gorilla. What a pity it was, he reflected, that he was so constantly obsessed with infernal absurdities. Even though he tried to keep them under triple lock and key when working with his associates on the force, they had a distressing habit at times of cropping out into the open where they could be seen. Nor were they of a humour especially in vogue among his contemporaries; there rarely was an and-the-drummer-said-to-Mabel or an-Irishman-and-a-Jew among them. Rarely? He shuddered. Never. As a result there were occasions when he rested under the cloud of being considered mildly lunatic. It was bad business. He had told himself so firmly again and again. Success and humour formed bedfellows as agreeable as an absentminded dog would be *en négligé* in the boudoir of a surprised cat.
+
+===Chinese===
+洗手台上方嵌在墙里的皂盒中那块肥皂，引起了他的注意。它脏得简直令人难以置信。有一双格外脏的手用过它，而那人要么懒得把它冲净，要么根本来不及冲。污迹已经在上面干结了。
+
+无论恩迪科特先生还是夫人的手，他都无从想象会脏成这样，除非其中有什么说不清的缘由。他暂时倒宁可设想，那双手原是属于凶手的，而且十之八九仍属于凶手。这样一来，大猩猩自然也就出局了。多可惜啊，他暗想，自己竟如此没完没了地被这些该死的荒唐念头缠住不放。纵然他在与同僚共事时，恨不得把这些念头上了三重锁牢牢锁起，可它们偏偏有个恼人的脾气，时不时地要冒到光天化日之下，叫人瞧个分明。再说，他这些念头也绝非同行间最时兴的那路幽默；其中难得有一则“推销员对梅贝尔说”或者“一个爱尔兰人和一个犹太人”之类的笑话。难得？他打了个寒噤。是从不。正因如此，他时不时便要顶着一顶被视作多少有些神经兮兮的帽子。这可大大不妙。这一点，他已经一次又一次郑重地告诫过自己。功成名就与幽默感凑成的一对同床人，其融洽程度，大抵与一只心不在焉的狗身着便服闯进一只受惊的猫的闺房相差无几。
+
+===Original===
+With a beautiful access of gravity he lifted the lid of an enamelled wicker hamper and peered in at the soiled linen it contained. There were many towels. Towels were, he reflected, one of the few genuine hallmarks of the rich. The Endicotts, hence, must be very, very rich, as it was obvious that they shed—or was it shedded?—towels as profusely as the petals fall from a white flowering tree.
+
+There was a badly soiled and crumpled towel on the very top of the pile. He picked it up and looked at it. It was very dirty and still faintly damp. He folded it, set it on the floor beneath the basin, and placed the cake of soap upon it. They were, he smiled faintly, Exhibits B and C. The distinction of being classified as Exhibit A was already reserved by the threatening note on the desk. As for the smudges on the lemon-coloured shade, they would have to be definitely determined as finger prints before they could have their niche in the alphabet. The prosecuting attorney would be pleased. He was a man whose flair for alphabeted exhibits amounted to a passion. Lieutenant Valcour hoped that he could find a crushed rose. The prosecuting attorney was at his best with crushed roses. For example, take that knifing case in the Ghetto. Three petals were all the prosecuting attorney had had there, but they had bloomed, via the jury, into tears. Into tears, Lieutenant Valcour amended, and tripe.
+
+===Chinese===
+他煞有介事、一本正经地掀起一只上了搪瓷的柳条篓的盖子，朝里面装的脏衣物窥视了一番。里头有许多毛巾。毛巾，他暗想，乃是有钱人少有的几样真正印记之一。可见恩迪科特夫妇必定是极其极其有钱的了，因为他们显然甩出——甩毛巾这词该怎么说来着，shed还是shedded？——毛巾之多，不下于白花满树时纷纷坠落的花瓣。
+
+毛巾堆最上头，有一条脏得不成样子、皱成一团的毛巾。他把它拿起来端详。它脏得很，还微微带着潮气。他把它折好，搁在洗手台下面的地上，又把那块肥皂置于其上。这两样，他浅浅地笑了笑，便是乙号证物和丙号证物（Exhibits B and C）了。至于甲号证物（Exhibit A）的殊荣，早已被书桌上那张恐吓条独占去了。至于柠檬色遮光帘上的那几处污痕，则非得先确凿地认定为指纹之后，才能在字母表里谋得自己的一席之地。检察官大人必定会高兴的。那是个对字母编号证物近乎痴狂、把它当成毕生嗜好的人。瓦尔考中尉巴不得自己能再寻到一朵被揉碎的玫瑰。检察官大人拿手的就是处理揉碎的玫瑰。就拿贫民区那桩捅刀子的案子来说吧。当时检察官手头所有的，不过是三片花瓣而已，可那三片花瓣，经由陪审团这一程，竟绽放成了滚滚热泪。热泪，瓦尔考中尉在心里订正道，外加一派胡言。
+
+===Original===
+A pair of silver-backed brushes showed no finger marks upon their shining surfaces, nor were there any on the silver rim that backed a comb. One could infer, Lieutenant Valcour decided, and did, that someone later than Mr. Endicott had used them, as Mr. Endicott would never have wiped them off to remove his prints, and had he not done so there certainly would have been some signs of usage. What a careful murderer it was, he thought, to polish the evidence so very clean. And what a grip the subject of finger prints maintained upon the criminal mind, and upon the lay mind as well. It seemed to embrace their Alpha and Omega in the scientific detection of crime. Lieutenant Valcour offered to bet himself his last nickel that the murderer had overlooked entirely the possibility of what might be found left within the bristles of the brushes and between the teeth of the comb. He took a clean hand towel from the rack and wrapped the brushes and the comb up in it. He set the bundle on the floor beside the cake of soap and the dirty towel. The alphabet, he reflected, had now been depleted down to F.
+
+The bathroom could tell him nothing more. He reconstructed its segment of the drama before leaving it: the murderer had entered, gone at once to the window and pulled down its shade. There had been a washing of hands and a brushing and combing of hair. The murderer had wiped the silver clear of finger prints and had left. The whys and wherefors must come later. The shell would remain unchanged until the moment came to pour it full of motive and give it reason and life.
+
+===Chinese===
+一对银背发刷，光亮的表面不见半点指痕，一把梳子背面的银质镶边上也同样干净。由此可以推断——瓦尔考中尉也确实这么推断了——在恩迪科特先生之后，另有人用过它们，因为恩迪科特先生绝不会动手去擦掉自己的指纹，而倘若他没有擦过，上面理应留有些许使用过的痕迹。这是何等细心的凶手啊，他想，竟把证据擦拭得如此一尘不染。而指纹这一桩学问，又何等牢固地攫住罪犯的心智，也同样攫住了外行人的心智。在科学侦破犯罪这件事上，它似乎涵盖了他们的始与终、他们的全部。瓦尔考中尉愿意跟自己打赌，赌上自己最后一枚五分镍币：那凶手压根儿就忽略了，发刷的刷毛之间、梳子的梳齿之间，可能还留着些什么。他从架子上取下一条干净的手巾，把发刷和梳子一并裹了起来。他把这包东西放在地上，挨着那块肥皂和那条脏毛巾。字母表，他暗想，如今已然耗到了F。
+
+浴室再也告诉他不了什么了。临出去前，他在脑中把这场戏的浴室这一幕重新搬演了一遍：凶手进来后，径直走到窗前，拉下了遮光帘。洗过手，又刷过梳过头发。凶手把银器上的指纹擦得干干净净，然后离去。其间的缘由与所以然，只能留待日后。这只空壳将原封不动地摆在那儿，直到时机来临，把动机一气灌满其中，赋予它缘由与生命。
+
+===Original===
+He went into Endicott’s room and opened the cupboard door. The beam from his electric torch, added to the ceiling light, brought out sharply the waxy pallor of the face’s skin. Its good-looking, homely ruggedness was marred by a slight cast of petulance, as inappropriate as a pink bow on a lion. Cruelty showed, too, a little—and something inscrutable that baffled analysis. Endicott weighed, Lieutenant Valcour decided, close upon two hundred pounds and no fat, either; a strong, powerfully muscled man, and about thirty-five years old. He played the light upon Endicott’s right hand and exposed the wrist a little by drawing up the sleeve. The wrist and hand were normally clean, as he had expected.
+
+He gently inserted his fingers into such of Endicott’s pockets as he could reach without disturbing the body. From the rumpled state of their linings and their complete emptiness it was apparent that they had been hastily turned inside out and replaced.
+
+===Chinese===
+他走进恩迪科特的房间，拉开衣橱的门。手电筒的光柱，再配上头顶那盏灯，把那张脸上蜡一般的苍白衬得分外鲜明。那是一张算得上英俊、带着质朴粗犷的脸，此刻却被一抹微微的愠色所损，仿佛给一头狮子缀上一只粉色蝴蝶结般格格不入。脸上还透出些许残酷——还有一种叫人琢磨不透、无从剖析的什么。恩迪科特的体重，瓦尔考中尉判定，将近两百磅，而且一点肥肉都没有；是个筋骨强健、肌肉发达的壮汉，年纪在三十五岁上下。他把电筒的光打到恩迪科特的右手上，又把袖口稍稍捋起，露出一段手腕。手腕和手一如他所料，是寻常的干净。
+
+他尽可能不去惊动尸体，把手指轻轻地探进够得着的几只恩迪科特的口袋里。从那些口袋布里子皱皱巴巴、又空空如也的样子看，它们分明是被人匆匆忙忙地翻过个儿、又塞了回去。
+
+===Original===
+Lieutenant Valcour began to sniff at a motive. Not robbery, exactly, in the ordinary sense, as an expensive platinum wrist watch and a set of black pearl shirt studs were untouched, but robbery in the extraordinary sense—one that had been indulged in for a certain definite purpose. He strongly began to suspect that there would be the ubiquitous “fatal papers.” It might also develop that Endicott was the secretive owner of some fabulous jewel of a sort usually referred to as a Heart of Buddha, or perhaps some important slice of the Russian crown jewels—the number of which now almost equalled, he reflected, the thousands upon thousands of ancestors who came over to our shores on the *Mayflower*.
+
+The top button was missing from Endicott’s overcoat. It would have been torn away when the murderer had lifted his victim from the floor in order to drag him into the cupboard. Otherwise there wasn’t anything that hinted at a struggle. There wasn’t any blood, or any wound, or sign of contusion visible on the head, and no trace of blood around such parts of the cupboard that Lieutenant Valcour could see.
+
+He suddenly wondered where Endicott’s hat was. It wasn’t on Endicott’s head, nor in the cupboard, nor in the bedroom, which struck him as strange. He was a strong believer in the paraphrase that where the coat is, there the hat lies, too. One could look for it more carefully later. Just at present, of greater importance was Exhibit A.
+
+===Chinese===
+瓦尔考中尉开始嗅探起动机来。严格说来，并非寻常意义上的劫财，因为一块昂贵的白金腕表和一整副黑珍珠衬衫钉扣都原封未动，而是非同寻常意义上的劫掠——一种为着某个明确目的而行的劫掠。他开始强烈地怀疑，此事必将牵扯出那无所不在的“致命文件”。说不定还会牵出，恩迪科特暗地里竟是某件传奇珠宝的藏主——那种通常被称作“佛心（Heart of Buddha）”的宝物，又或者是俄国皇室珠宝（Russian crown jewels）里的某件重要碎片——这类碎片如今的数目，他暗想，几乎已可与当年乘“五月花号”（*Mayflower*）渡海而来、成千上万的先辈们相提并论了。
+
+恩迪科特的大衣上少了一颗最上面的扣子。那想必是凶手把猎物从地上提起、拖进衣橱时扯掉的。除此之外，再没有什么暗示曾有过搏斗的痕迹。头上看不到半点血迹，没有伤口，也没有淤伤的迹象，在瓦尔考中尉所能看见的衣橱各处，也寻不到一丝血痕。
+
+他忽然纳闷起恩迪科特的帽子到哪里去了。帽子既不在恩迪科特头上，也不在衣橱里，更不在卧室中，这叫他颇觉古怪。他一向笃信那句改写过的俗话：大衣在哪儿，帽子也就在哪儿。这事大可留待日后更仔细地去找。眼下更要紧的，是那件甲号证物。
+
+===Original===
+Lieutenant Valcour went to the desk, picked up the note and studied it. The pencil used had been a thick leaded one, almost a crayon. And there, right before his nose in a shallow tray that held an assortment of office things, was a pencil with a very thick lead that was almost a crayon. He copied the note with it on the back of an envelope he took from his pocket. He compared the result with the printing on the note. They were alike.
+
+One begins, he informed himself gently, to wonder.
+
+===Chinese===
+瓦尔考中尉走到书桌前，拿起那张字条细加研看。写字用的那支铅笔芯很粗，几乎算得上是一支蜡笔。而就在他鼻子底下，一只盛着各色办公零碎的浅盘里，正躺着一支芯很粗、几乎算得上蜡笔的铅笔。他从口袋里摸出一只信封，用那支笔在信封背面照着字条临摹了一遍。他把这结果与字条上的印刷体两相对照。两者如出一辙。
+
+人啊，他轻声地自语，不由得开始要起疑了。
+
+## III 9:45 p.m.—Guards Are Stationed at the Doors / 三 晚九时四十五分——守卫分立各门
+
+===Original===
+There are knocks, Lieutenant Valcour believed, and knocks. He ranged them from gentle careless rappings, through sly sinister taps, to imperative demands and, finally, thumps. He classified the ones at the moment being bestowed upon the hall door as official whacks. He was right. He put the scrap of paper and the crayon pencil in his pocket and turned to greet five men from the station house who flooded into the room on the heels of his “Come in.”
+
+They were intelligent-looking young men, well built, alert, and their uniforms were immaculate—five competent blue jays outlined sharply against gray walls. Lieutenant Valcour knew each one of them both by reputation and by name.
+
+He nodded to the starchiest and youngest looking of them. “Cassidy,” he said, “stay in here. O’Brian, stay by the front door, and keep Hansen with you to carry messages. There’s a servants’ entrance at the front, McGinnis. It’s yours. And you, Stump, watch the door from the back of the house into the garden. If anyone wants to leave the house send him to me first. You can let anyone in, with the exception of reporters, and find out their business. Now in regard to the reporters just be your natural genial selves and say that apart from the plain statement that Mr. Herbert Endicott, the owner of this house, is dead and that—” Lieutenant Valcour choked slightly—“foul play is suspected, you can tell them nothing. The police, as usual, are actively on the job, have the case well in hand, and there is every reason to believe that in view of our customary efficiency the guilty parties will soon be brilliantly apprehended etcetera and so forth Amen. Excuse-it-please.”
+
+===Chinese===
+敲门声这东西，在瓦尔考中尉看来，是分许多种的。他把它们从轻描淡写的随意叩击，排到鬼祟阴险的笃笃声，再到不由分说的强求，直至末了的砰砰擂门。此刻正落在大厅房门上的那阵，他归类为公事公办的拍击。他没判断错。他把那片碎纸和那支蜡笔铅笔揣进口袋，转过身来迎见分局来的五个人——他一声“进来”，话音未落，他们便涌进了房间。
+
+他们都是些看着精明强干的年轻人，体格健壮、神色机警，制服一尘不染——五只利落的蓝松鸦，鲜明地衬在灰墙之前。瓦尔考中尉对他们每一个人，无论声名还是姓名，都了如指掌。
+
+他朝其中最衣冠楚楚、看上去也最年轻的那位点了点头。“卡西迪（Cassidy），”他说，“你留在这屋里。奥布赖恩（O’Brian），守在前门那边，把汉森（Hansen）留在你身边跑腿传话。前面有个佣人进出的门，麦金尼斯（McGinnis），归你看守。还有你，斯坦普（Stump），守住从房子后部通往花园的那扇门。要是有谁想离开这房子，先让他来见我。要进来的人，除了记者，你们都可以放行，但要问清楚他们的来意。至于那些记者嘛，你们只管拿出你们天生和蔼可亲的样子，告诉他们：除了这房子的主人赫伯特·恩迪科特先生已经身亡、而且——”瓦尔考中尉微微噎了一下——“死因可疑这一明明白白的说法之外，其余无可奉告。警方一如既往地正在积极履职，对本案已牢牢掌握，完全有理由相信，凭我们一贯的高效，罪魁祸首很快就会被漂亮地捉拿归案，云云，阿门。失陪了。”
+
+===Original===
+“Cuckoo,” confided O’Brian to Hansen as, with Stump and McGinnis, they filed out.
+
+“Cuckoo as a fox,” agreed Hansen, who had worked under Lieutenant Valcour on a case before.
+
+“Yeh?”
+
+“Yeah.”
+
+Lieutenant Valcour and young Cassidy were alone.
+
+“Tell me, Cassidy, how are the servants taking all this, if you bumped into any of them?”
+
+“Sure, I only saw the girl at the front door, Lieutenant. She’s a sorry piece, and was shivering worse than one of them new and indecent dances.”
+
+“Did she say anything?”
+
+“She did not, beyond telling us to follow her upstairs. She took us to that door across the hallway first, and some lady said you was in here.”
+
+“How did that lady’s voice sound to you, Cassidy?”
+
+“Smooth, sir.”
+
+“Not nervous?”
+
+“Devil a bit.”
+
+“What are you looking for, Cassidy?”
+
+“The corpse, sir.”
+
+“It’s in that cupboard.”
+
+“Is it now?” said Cassidy, casually removing himself as far from the cupboard door as he could. “It ain’t one of them Western hammer murders, is it?”
+
+“I don’t know what kind of a homicide it is, Cassidy. There are no marks on him that I can see.”
+
+“Will it be poison, then?”
+
+“Maybe.”
+
+“Well, let’s hope it’s one or the other. I hate them mystery cases where the deceased got his go-by from a Chinese blow gun, or some imported snake from Timbuktu, or parts adjacent.”
+
+===Chinese===
+“神经病。”奥布赖恩一边随着斯坦普和麦金尼斯鱼贯而出，一边对汉森悄悄说道。
+
+“狡猾得像狐狸一样的神经病。”汉森附和道，他此前曾在某桩案子里在瓦尔考中尉手下办过事。
+
+“是吗？”
+
+“是。”
+
+瓦尔考中尉和年轻的卡西迪单独留了下来。
+
+“跟我说说，卡西迪，那些佣人对这一切反应如何，你要是撞见他们中哪个的话？”
+
+“报告长官，我只在前门见到了那个姑娘，中尉。她一脸惨相，抖得比那些新派又不正经的舞还要厉害。”
+
+“她有没有说什么？”
+
+“她没说什么，只让我们跟她上楼来。她先把我们领到走廊对面那扇门前，后来一位女士说您在这儿。”
+
+“那位女士的嗓音在你听来如何，卡西迪？”
+
+“挺从容的，长官。”
+
+“不紧张？”
+
+“一点也不。”
+
+“你在找什么，卡西迪？”
+
+“那具尸体，长官。”
+
+“在那个衣橱里。”
+
+“是吗？”卡西迪说着，不动声色地把身子挪到离衣橱门尽可能远的地方。“这总不会是那种西部锤子杀人案吧？”
+
+“我还说不准这是哪一种凶杀，卡西迪。他身上我能看到的，没有任何伤痕。”
+
+“那莫非是毒杀？”
+
+“也许。”
+
+“那就好，但愿是这两者之一。我最烦那种神秘兮兮的案子——死者要么是被中国吹管射死的，要么是被从廷巴克图或附近一带进口的什么蛇弄死的。”
+
+===Original===
+“When did you ever work on such a case, Cassidy?”
+
+“Sure, Lieutenant, you can read about them every week in the magazines. There’s one that’s in its fourth part now where some louse of foreign extraction kills a dumb cluck of a Wall Street magnet with a package of paper matches, the tips of which was so fixed that they exploded when struck, instead of acting decent like, and shot dabs of poison into the skin of his fingers. Can you imagine it? Just say the word and I’ll bring it around to the station house and you can read it for yourself.”
+
+“Thanks, Cassidy.”
+
+“It’ll be no trouble at all, Lieutenant.”
+
+An important knock on the door disclosed a stranger. Lieutenant Valcour addressed him, correctly, as Dr. Worth.
+
+Dr. Sanforth Worth did not merely imagine that he cut a distinguished figure; he was sure of it. A certain grayness clung impressively about the temples of an intellectual brow, and he was probably one of the few physicians left in New York who had both the audacity and ability to wear a Vandyke. He was dressed in evening clothes and had not bothered to remove his overcoat or to give up his hat.
+
+“Dr. Worth? I am Lieutenant Valcour, of the police. Mr. Endicott is in here.”
+
+Dr. Worth bowed gravely, and with a sparklingly manicured hand stroked his Vandyke once. “I have been afraid of something like this for quite a while, Lieutenant,” he said. His voice, in company with everything else about him, sounded expensive.
+
+===Chinese===
+“你什么时候办过这样的案子，卡西迪？”
+
+“哎，中尉，这种案子您每星期都能在杂志上读到。眼下就有一部正连载到第四期，讲一个外籍的无赖，用一包纸火柴杀了一个华尔街大亨那样的蠢货，那火柴头被做了手脚，划着的时候不会规规矩矩地点火，反倒会炸开，把一丁点一丁点的毒射进他手指的皮肉里。您能想象吗？您只消一句话，我就把它带到分局去，您自个儿看。”
+
+“多谢了，卡西迪。”
+
+“一点也不麻烦，中尉。”
+
+一阵分量颇重的敲门声，送进来一个陌生人。瓦尔考中尉一口就准确无误地唤出了他：沃思医生。
+
+桑福德·沃思医生并不仅仅是自以为仪表出众；他是确信无疑。两鬓那种颇具分量的灰白，醒目地贴在一副饱学的额头之上，而在整个纽约，仍既有胆量又有本事蓄一茬范戴克胡的医生，怕是所剩无几，他大约便是其中之一。他身着晚礼服，却嫌麻烦，没有脱掉大衣，也没摘下帽子。
+
+“沃思医生？我是警方的瓦尔考中尉。恩迪科特先生就在这里面。”
+
+沃思医生庄重地一躬身，用一只修剪得闪闪发亮的手捋了一把他的范戴克胡。“这一类事，我已经担心好些时候了，中尉。”他说。他的嗓音，连同他浑身上下其余的一切，听上去都很昂贵。
+
+===Original===
+Lieutenant Valcour raised his eyebrows. “It begins to seem, Doctor, as if everybody except Mr. Endicott himself anticipated his murder.”
+
+“Murder?”
+
+It was Dr. Worth’s eyebrows’ turn. They raised. They fell. They became, in conjunction with pursed lips, judicious. He removed his overcoat and placed it, with his hat, upon a chair.
+
+“I believe you will find, Lieutenant, that it is just his heart. His—Dear God in heaven, man, what have you left him slumped down like this for?”
+
+“You mustn’t touch him, Doctor, unless you think he isn’t dead.”
+
+Dr. Worth stiffened perceptibly. “Fancy that,” he said. “Well, one would infer that he is dead, all right. Just the same, Lieutenant, is there any legal objection to opening his coat and shirt bosom? I dare say I could slit them, if you preferred. You see, it might be advisable to test for any trace of heart action with the stethoscope.”
+
+“I had no intention of offending you, Doctor. Go right ahead and do anything you think is absolutely essential to establish life or death.”
+
+===Chinese===
+瓦尔考中尉扬了扬眉。“事情开始显得，医生，仿佛除了恩迪科特先生本人之外，人人都在等着他被谋杀。”
+
+“谋杀？”
+
+这一回轮到沃思医生的两道眉毛了。它们扬起。又落下。继而与抿紧的双唇一道，变得审慎起来。他脱下大衣，连同帽子一起搁在一张椅子上。
+
+“我想您会发现，中尉，不过是他的心脏罢了。他——老天爷在上，伙计，您怎么把他这样瘫着丢在这儿？”
+
+“您不该碰他，医生，除非您觉得他还没死。”
+
+沃思医生明显地一僵。“真没想到。”他说。“好吧，人总会推断他已经死了，这没问题。不过中尉，解开他的外衣和衬衫前襟，在法律上有什么妨碍吗？要是您愿意，我大可以把它们割开。您瞧，用听诊器测一测还有没有丝毫心脏搏动，也许还是得当的。”
+
+“我并无冒犯之意，医生。您只管放手去做您觉得为判定生死所绝对必要的任何事情。”
+
+===Original===
+Dr. Worth melted conservatively. “You see, sir, I know his heart. He had a nervous breakdown two years ago which left its action impaired.” He loosened Endicott’s overcoat and the black pearl studs set in a semisoft shirt bosom. He listened for a moment, and then removed the stethoscope. “No trace,” he said. “He’s dead. Shall I button up the shirt front and the coat again?”
+
+“It isn’t necessary, Doctor.”
+
+The hall door opened abruptly. The homicide chief and the medical examiner came in, followed by a squad of detectives. Lieutenant Valcour was well acquainted with both officials. He introduced them to Dr. Worth and placed at their disposal such information as he had gained while waiting for them to arrive.
+
+The department’s experts automatically began to function at once. A photographer was already arranging his apparatus to make pictures of the body from as many angles as its position in the cupboard would permit. A fingerprint man went about his duties along the lines laid down by established routine. The medical examiner and Dr. Worth gravitated naturally together and plunged into a discussion of Endicott’s medical history.
+
+===Chinese===
+沃思医生有节制地缓和下来。“您要明白，先生，我对他的心脏了如指掌。两年前他得过一次神经衰弱，把心脏的功能拖垮了。”他解开恩迪科特的大衣，以及那件半软前襟衬衫上一颗颗黑珍珠衬衫扣。他听了一会儿，随即取下听诊器。“没有丝毫迹象。”他说。“他已经死了。要我把衬衫前襟和外衣重新扣上吗？”
+
+“不必了，医生。”
+
+大厅那扇门猛地打开。凶杀科主管和法医走了进来，身后跟着一队侦探。瓦尔考中尉与这两位官员都相熟。他把他们介绍给沃思医生，并把自己在等候他们到来期间所获得的那些情况，悉数提供给他们参考。
+
+局里的各路专家立刻像上了发条似地各司其职。一名摄影人员已经在架设器材，准备就尸体在衣橱中所处的位置尽可能从多个角度拍摄。一名指纹人员循着既定规程的条条框框着手履行自己的职责。法医和沃思医生自然而然地凑到一处，深入探讨起恩迪科特的病史来。
+
+===Original===
+The homicide chief, a well-built, alert-looking man of fifty, by the name of Andrews, drew Lieutenant Valcour a little to one side.
+
+“What do you really make of it, Valcour?” he said.
+
+“Oh, it’s undoubtedly murder, Chief, but I doubt whether there’ll even be an indictment unless we get a lucky break, establish a definite motive, and get a confession.”
+
+“I feel that way about it, too. Any signs of an entry having been forced?”
+
+“I haven’t looked. I’ve been in here all the time, and my men just came.”
+
+“Well, Stevens and Larraby are making the rounds now. They’ll let us know. If the autopsy doesn’t show poison or some wound it’ll be a nuisance. If it’s a straight heart attack, as Dr. Worth claims, we might just as well drop it. Can you imagine getting up before a jury that’s been shown a picture by the defense of a big husky like Endicott and saying, ‘This man was scared to his death?’ Suppose a woman was the defendant. They’d laugh the case out of court.”
+
+“Maybe it won’t be as bad as all that, Chief. While you’re busy in here I’ll wander around and try to scare up something. Would you mind sending for me when the medical examiner reaches some decision as to the manner of death?”
+
+“Sure thing, Valcour. I’ll see to it, too, that those brushes and comb are looked into.”
+
+“I’ll probably be in Mrs. Endicott’s room. That’s the door just across the corridor.”
+
+Andrews was aware of Lieutenant Valcour’s reputation in the department for the painless extraction of useful information from people. “Go to it,” he said. “And squeeze every drop that you can.”
+
+===Chinese===
+凶杀科主管是个五十岁、体格结实、神色机警的人，名叫安德鲁斯（Andrews），他把瓦尔考中尉拉到稍偏的一旁。
+
+“你究竟怎么看，瓦尔考？”他说。
+
+“哦，毫无疑问是谋杀，长官，可我怀疑，除非我们撞上好运、坐实一个确凿的动机、再拿到一份口供，否则怕是连起诉都立不起来。”
+
+“我也是这么想的。有强行闯入的迹象吗？”
+
+“我还没查。我一直待在这儿，我手下的人也才到。”
+
+“好吧，史蒂文斯和拉拉比正在各处巡查。他们会通知我们的。要是尸检既验不出毒、也找不到什么伤口，那可就麻烦了。倘若真如沃思医生所言，是一次单纯的心脏病发作，那我们倒不如干脆撒手。你能想象自己站到陪审团面前——辩方已经把恩迪科特那样一条大汉的照片给他们看过——然后说：‘这人是被活活吓死的’吗？要是被告还是个女人。他们会把这案子当成笑话，笑出法庭去的。”
+
+“也许不至于那么糟，长官。您在这儿忙的时候，我就四处转转，看能不能搜出点什么。等法医对死因的判定有了结论，麻烦您派人叫我一声？”
+
+“没问题，瓦尔考。那些刷子和梳子，我也会让人去查一查。”
+
+“我大概会在恩迪科特夫人房里。就是走廊正对面那扇门。”
+
+安德鲁斯清楚瓦尔考中尉在局里素有口碑，擅从人嘴里无痛地套出有用的情报。“去吧，”他说，“能榨多少，就榨多少出来。”
+
+## IV 10:02 p.m.—Pale Flares the Darkness / 四 晚十时零二分——幽光破暗
+
+===Original===
+Lieutenant Valcour wondered concerning Mrs. Endicott as he walked slowly across the corridor and knocked on the door of her room. A curious, curious woman, with youth and beauty that almost passed belief. He knew her instinctively as one of life’s misfits: complex to a note far beyond the common tune; essentially an individualist; essentially unhappy from an inevitable loneliness which is the lot of all who are banished within the narrow confines of their own complexity; a type he had seldom met, but of whose existence he was well aware.
+
+Roberts opened the door. The woman’s face was butchered and her eyes had the quality of glass.
+
+“Ask Mrs. Endicott, please, whether she feels strong enough to see me for a moment.”
+
+Mrs. Endicott’s voice was definitely metallic. As it reached him in the corridor, disembodied from any visual association with herself, it seemed to hold a muted echo of brass bells.
+
+“Certainly, come in. I wish, Lieutenant, you would give up the tiresome fiction that I am going to collapse. I’ll ring, Roberts, when I want you.”
+
+“Yes, madam.”
+
+===Chinese===
+瓦尔考中尉缓步穿过走廊，叩响恩迪科特夫人房门的时候，心里仍在揣度着她。一个古怪、古怪的女人，年轻与美貌近乎令人难以置信。他凭直觉便认出，她是生活中那种与周遭格格不入的人物：复杂到一个远远超出寻常曲调的音符；骨子里是个个人主义者；骨子里也不快乐，源于一种无可避免的孤独——这种孤独，是所有被放逐在自身那狭隘而错综的内心牢笼里之人共同的宿命；这是他鲜少遇见的一类人，可他深知世上有这样一种人存在。
+
+罗伯茨（Roberts）开了门。这女人的脸像是被屠宰过一般，眼睛则带着一种玻璃般的质地。
+
+“请问恩迪科特夫人，她可还有气力见我片刻吗？”
+
+恩迪科特夫人的声音透着一种确凿的金属感。当这声音传到站在走廊里的他耳中、与她的形貌脱离了任何视觉上的关联时，仿佛裹挟着一缕被压低了的铜铃声。
+
+“当然，请进。中尉，我但愿你能舍弃那套叫我快要垮掉的乏味假想。罗伯茨，需要你的时候我会按铃。”
+
+“是，夫人。”
+
+===Original===
+As Roberts passed him on her way to the door Lieutenant Valcour felt an imperative awareness of an attempt at revelations—an attempt to impart to him some special knowledge. Her eyes, as she glanced at him, lost their cobwebs and grew sharply informative. It was entirely an unconscious reaction on his part that forced from his lips the word “Later.” The cobwebs reappeared. She left the room.
+
+Lieutenant Valcour drew a chair close to the chaise longue upon which Mrs. Endicott was nervously lying. Flung across her knees was a robe of China silk, a black river bearing on its surface huge flowers done in silver and slashed at its fringes with the jade chiffon of her dress. He launched his campaign by first swinging, wordily, well wide of its ultimate objective. His tone, from a deliberate casual friendliness, was an anodyne to possible reservations, or fears.
+
+“It is the tragedy of a detective’s life,” he said pleasantly, “that the sudden slender contact he has with a case affords such a useless background for human behaviour. You can see what I mean, Mrs. Endicott. Were I you, or some intimate friend either of yourself or of your husband, I would already be in possession of the countless little threads that have woven the pattern of Mr. Endicott’s life for the past five or ten years. You’ll forgive me for outraging oratory? It’s a nasty habit I’ve contracted in later years whenever dealing with the abstract. I’m not making a speech, really. What I’m trying to express is that in that background, that pattern of Mr. Endicott’s life, one thread or series of interrelated threads would stand out pretty plainly as the reason why someone should wish to kill him.”
+
+===Chinese===
+罗伯茨从他身旁经过、向门口走去时，瓦尔考中尉强烈地觉察到，对方正竭力想要透露些什么——想要传达给他某种特别的知识。她瞥他一眼，眼中的蛛网般的迷蒙倏然褪去，变得锋利而意味深长。他几乎是出于全然无意识的反应，从唇间挤出了一个词：“回头。”蛛网重新结起。她退出了房间。
+
+瓦尔考中尉把椅子拉近恩迪科特夫人正紧张地躺卧着的那张睡榻。她膝上横搭着一件中国绸的晨袍，像一条黑色的河流，面上浮着硕大的银线绣花，流苏处则与她衣裙的翠绿雪纺交错相裁。他开启了这番试探——头一步便是滔滔不绝地、远远地绕开最终的目标打转。他那刻意为之的、随和友善的语调，是对她可能心存的一切戒备或恐惧的一剂安抚。
+
+“侦探一生的悲剧在于，”他愉悦地说，“他与一桩案件之间那点突兀而单薄的接触，对于解读人的行为而言，所提供的背景实在太过无用。您明白我的意思，恩迪科特夫人。倘若我是您，或者是您或您丈夫的某位密友，那我早就已经掌握那无数细小的丝线——正是它们，在过去的五年或十年间，织就了恩迪科特先生生活的图样。您会原谅我这番冒犯了演说辞的话吧？这是近年来我沾染上的一个坏毛病，每逢处理抽象之事便要发作。我并不是当真在发表演说。我想表达的不过是：在那段背景——也就是恩迪科特先生生活的那幅图样里——总会有某一条丝线，或一连串相互交织的丝线，会相当显眼地凸显出来，成为某人想要取他性命的缘由。”
+
+===Original===
+“I,” said Mrs. Endicott, “have several times wished to kill him.”
+
+Lieutenant Valcour nodded. “There is nothing left for me but the trite things to say about marriage. And trite things, after all, are the true things, don’t you think?”
+
+“If they’re just discovered. I mean by that, that to the person just discovering their deadly aptness they’re true. Rather terribly so sometimes.”
+
+“But the aptness wears off with usage?”
+
+Mrs. Endicott’s slender hand and arm were models of quietness in motion as she reached for a cigarette. “Everything wears off with usage,” she said. “Love quicker than anything else.”
+
+“But it doesn’t wear off completely, love doesn’t, ever.”
+
+Mrs. Endicott looked at him sharply. “Why are you a detective?” she said.
+
+===Chinese===
+“我，”恩迪科特夫人说，“就有好几次恨不得杀了他。”
+
+瓦尔考中尉点了点头。“剩下的，我也只能说说关于婚姻的那些老生常谈了。而老生常谈，归根结底，也就是真话，您说是不是？”
+
+“若是刚刚才发现的话。我的意思是，对那个刚刚才发觉它们那种致命的贴切的人来说，它们才算是真。有时甚至真得相当骇人。”
+
+“可这种贴切会随着反复使用而磨钝的吧？”
+
+恩迪科特夫人探身去取一支烟，她那纤细的手与臂是动静间克制的典范。“任何东西都会随着反复使用而磨钝，”她说，“爱情磨钝得比任何东西都更快。”
+
+“可它并不会被磨得荡然无存，爱情不会，永远不会。”
+
+恩迪科特夫人锐利地看他一眼。“你为什么要当侦探？”她说。
+
+===Original===
+“The accident of birth—of environment. Only geniuses, you know, ever quite escape those two fatalities. My parents emigrated from France to Canada, where my father held a certain reputation in my present profession. My parents died. There was enough money to secure an education at McGill—one had contacts here in the States…” Lieutenant Valcour smiled infectiously. “I reversed Caesar in that I came, was seen, was conquered.”
+
+Mrs. Endicott was amused. “How utterly conceited.”
+
+“Isn’t it?”
+
+The smile vanished from her face with the peculiar suddenness of some conjuring trick. She veered abruptly. “What are they doing in my husband’s room now?” she said.
+
+“Dr. Worth and the medical examiner are determining the cause of death.” Lieutenant Valcour transferred his attention to a Sargent watercolour above the mantel. “Dr. Worth has already expressed the opinion that it was heart failure,” he said.
+
+Mrs. Endicott offered no immediate comment. She withdrew, for a moment, into some private chamber, and her voice was rather expressionless when she spoke. “But that isn’t murder.”
+
+“It could be—if the disease itself were used as a weapon.”
+
+“I don’t believe that I understand.”
+
+“Why, if some person who knew that Mr. Endicott was subject to heart attacks were deliberately to shock or scare him suddenly, or even give him a not especially forceful blow over the heart, and he were to die as a result of any one of those things, that would be murder. It would have to be proved pretty conclusively, of course, that it had been done deliberately.”
+
+===Chinese===
+“身世使然——环境使然。你也知道，唯有天才，才能完全逃得过这两桩宿命。我的父母从法国移居加拿大，在那里，我父亲在我如今这门行当里颇有几分名气。后来父母相继过世。留下的钱足以供我到麦吉尔大学（McGill）求学——在美国这边又有些人脉……”瓦尔考中尉一笑，那笑意颇能动人。“我倒过来重演了凯撒那一套：我来，我被看见，我被征服。”
+
+恩迪科特夫人被逗乐了。“何其自负。”
+
+“不是吗？”
+
+笑容从她脸上消失，那种特有的猝然，像极了某一种戏法。她话锋陡然一转。“他们这会儿在我丈夫房里做什么？”她说。
+
+“沃思医生和法医正在确定死因。”瓦尔考中尉把注意力转到壁炉上方一幅萨金特（Sargent）水彩画上。“沃思医生已经表示过，那是心力衰竭。”他说。
+
+恩迪科特夫人并未立即作答。她退入了一处私密的内室片刻，待她再开口时，声音相当平淡。“可那不是谋杀。”
+
+“也有可能是——如果那病症本身被人当作武器来用的话。”
+
+“我想我并未听明白。”
+
+“这样想，倘若有个清楚恩迪科特先生易发心疾的人，蓄意地骤然惊吓他、恐吓他，甚至并不怎么用力地在他心脏处击上一记，而他因此便一命呜呼，那便是谋杀。当然，必须相当确凿地证明，这一切是蓄意为之。”
+
+===Original===
+Mrs. Endicott joined him in his continued inspection of the Sargent. “It would indicate a rather circumscribed field for suspects, too, don’t you think?”
+
+“Yes. One would confine one’s suspicions to those who were intimate enough with him to know of his physical condition. But apart from all that phase, there are those things we technically speak of as ‘attendant circumstances.’ They point to murder.”
+
+Their glances brushed for a second in passing and then parted.
+
+“Such as?”
+
+Lieutenant Valcour explained, with certain reservations. “The note you showed me—the position of Mr. Endicott in the cupboard—the fact that he is completely dressed for out of doors, but there is no trace of his hat—oh, several little things that speak quite plainly.” He focused her directly. “Where did Mr. Endicott usually keep his hats?”
+
+“I’ve never noticed particularly. There’s a cupboard downstairs in the entrance hall, and of course the one—”
+
+“Yes, I’ve looked for it up here. I wonder whether you’d care to tell me what happened—what you did, I mean, and what you remember of Mr. Endicott’s movements from the time, say, of his reaching home this afternoon.”
+
+Mrs. Endicott’s face sought refuge in the very pith of candour. “Why, nothing much—nothing unusual.”
+
+===Chinese===
+恩迪科特夫人也加入他，继续端详那幅萨金特。“这同样意味着嫌疑人的范围相当有限，你不觉得吗？”
+
+“是的。人们会把怀疑收拢到那些与他亲密到知晓他身体状况的人身上。可除了这一层之外，还有一些我们技术上称之为‘伴随情形’的东西。它们指向的是谋杀。”
+
+两人的目光交错擦过一瞬，旋即各自移开。
+
+“比方说？”
+
+瓦尔考中尉有所保留地解释道。“你给我看的那张字条——恩迪科特先生在衣橱里的位置——他整套出门的装束齐备，却独独不见他的帽子——哦，好些细小之处都说得相当明白。”他直视着她。“恩迪科特先生平日把帽子搁在哪里？”
+
+“我没怎么留意过。楼下门厅里有个衣橱，当然还有那一个——”
+
+“是，我在楼上这一带找过了。不知你是否愿意把经过告诉我——我的意思是，你做了些什么，还有，就你记忆所及，从恩迪科特先生今天下午到家那时起，他都有过哪些举动。”
+
+恩迪科特夫人的脸躲进了坦荡二字的最深处寻求庇护。“怎么，没什么大不了的——没什么不寻常的。”
+
+===Original===
+Lieutenant Valcour laughed pleasantly. “That is where I fail in my background,” he said. “The things done were usual to both of you and therefore of no importance. To me, however, they would prove interesting because of their unfamiliarity. Did you talk at all?”
+
+“Elaborately.”
+
+“I beg your pardon?”
+
+“I said elaborately. Herbert makes a point of talking elaborately whenever he’s lying.”
+
+“I see—he was lying, then, about Marge Myles.”
+
+“And unoriginally. But Herbert never was original, much, in his emotions. He told me he was going to an impromptu reunion of some men in his class at the Yale Club. These reunions have occurred with astonishing regularity once a week for the past month, in spite of their impromptu character. I detest having my intelligence insulted,” she ended, not unfiercely, “more than anything else in the world.”
+
+“You will forgive me for becoming personal, but I doubt whether Mr. Endicott understood you very well.”
+
+“He didn’t understand me at all.”
+
+“And you, him?”
+
+Mrs. Endicott momentarily disarranged the perfect arch of her eyebrows. “I could see through him perfectly,” she said. “A child could see through him. But understand him? I don’t think anyone could understand Herbert. He made a fetish of reticence. He was,” she concluded, “half animal.”
+
+“And the other half rather cloudily complex?”
+
+“A fog.”
+
+===Chinese===
+瓦尔考中尉愉快地笑了起来。“这正是我背景不足之处，”他说，“你们俩习以为常的举动，于彼此而言自然无关紧要。可对我而言，正因为陌生，反倒会显得颇有意思。你们之间交谈了吗？”
+
+“煞有介事地交谈了。”
+
+“你说什么？”
+
+“我说煞有介事地交谈了。赫伯特每逢撒谎，必是煞有介事。”
+
+“我明白了——那么，关于玛吉·迈尔斯的事，他是在撒谎。”
+
+“而且撒得毫无新意。可赫伯特在情感上向来也没什么新意可言。他告诉我，他要去耶鲁俱乐部参加他那个年级几位同窗的一场临时聚会。过去一个月里，这类聚会以惊人的规律一周一次地举行着，尽管它们号称临时。我最恨的，”她末了说，语气并不算不凌厉，“莫过于让人侮辱我的智力，这甚于世上任何一件事。”
+
+“你肯原谅我触及私事才好，可我怀疑恩迪科特先生是否很了解你。”
+
+“他压根儿就不了解我。”
+
+“那你呢，了解他吗？”
+
+恩迪科特夫人一时打乱了她那两道完美拱形的眉。“我能把他看个透，”她说，“一个孩子都能看透他。可了解他？我想没有人能了解赫伯特。他把缄默奉为神明。他呀，”她下了结论，“一半是禽兽。”
+
+“另一半则相当混沌复杂？”
+
+“一团迷雾。”
+
+===Original===
+“And when he came home this afternoon at five?”
+
+“Five-thirty—nearer six, even.”
+
+“Toward six, he joined you in the living room and gave you the weekly excuse.”
+
+“I didn’t say the living room. It was the top floor—you may have noticed that this house has a peaked roof—in what would correspond in the country to an attic—” She stopped sharply, and her defensive veneer cracked for an instant, long enough to show that she was definitely startled. “I—”
+
+“You feel that you shouldn’t have told me that. Perhaps you shouldn’t. If the fact of your having met Mr. Endicott in the attic has nothing to do with the case at all, it will cause us to snoop around among your personal affairs unnecessarily.”
+
+“He didn’t ‘meet’ me there, as you say. He—I don’t know why he came up there. I never will know why.”
+
+“You didn’t ask him?”
+
+Mrs. Endicott forced Lieutenant Valcour’s full attention by the almost startling intentness of her eyes. “There has never been a direct question put or answered between Herbert and me during the whole period of our married or unmarried life,” she said. “My hold on him was the static perfection of my features and a running, superficial smartness in attitude and mind that passed for intellect. His hold on me was that I loved him.”
+
+“Even when you wished to kill him?”
+
+“I suppose even then. Mind you, I never wished him dead—there’s a difference.”
+
+===Chinese===
+“那么他今天下午五点钟回到家时呢？”
+
+“五点半——甚至快六点了。”
+
+“将近六点时，他到起居室与你会合，给了你那每周一次的托词。”
+
+“我并没有说是起居室。是在顶层——你或许留意到了，这幢房子有一个尖顶屋顶——在那个乡间相当于阁楼的地方——”她陡然止住，那层防备的外壳裂开了一瞬，足以让人看出她确凿无疑地吃了一惊。“我——”
+
+“你觉得这话本不该告诉我。或许确实不该。倘若你在阁楼上与恩迪科特先生相遇这件事与本案毫无瓜葛，它只会引得我们不必多事地在你那些私事里头打探。”
+
+“他并不是如你所说到那里与我‘会合’的。他——我不知道他为什么上那里去。我也永远不会知道为什么。”
+
+“你没有问过他？”
+
+恩迪科特夫人以一种近乎惊人的专注盯住他，逼得他不得不全神贯注。“在赫伯特与我之间，无论婚前的整个日子还是婚后的整个日子，从来没有过一句直截了当的提问，也没有过一句直截了当的回答，”她说，“我攥住他的，是我五官那种静止般的完美，是举手投足与心智之间一路流淌的、浮于表面的那份机灵——它被人当作了才智。他攥住我的，则是我爱他。”
+
+“即便在你恨不得杀他的时候？”
+
+“我想即便那时候也是。告诉你，我从来没有盼着他死——这其间的分别，你是懂的。”
+
+===Original===
+“Oh, quite.” Lieutenant Valcour smiled engagingly. “You often felt like killing him, but you wanted it to stop right there.”
+
+“You know, I wish you’d come to tea sometime—” Mrs. Endicott’s eyes contracted sharply. Her voice became a definite apology, not to Lieutenant Valcour, but as though its message were being sent along obscure and private channels to some port where it would find her husband. “There are moments,” she said, “when you make me forget.”
+
+“Forgetting isn’t a sin. That’s natural. It’s not loving—being mentally hurtful—that’s a sin. There isn’t any word exactly for what I mean. Did you both stay in the attic and go through the trunk together, or whatever it was you were going through?”
+
+Mrs. Endicott smiled as if at some secret knowledge. “I wasn’t going through a trunk,” she said.
+
+“No? I just mentioned it, as nine times out of ten that’s what people do in attics.”
+
+“And the tenth customary thing,” said Mrs. Endicott, reaching for a cigarette, “is suicide.”
+
+===Chinese===
+“哦，那是。”瓦尔考中尉讨喜地一笑。“你时常有杀他的冲动，可你想要的不过是适可而止。”
+
+“你知道，我真盼着你哪天能来喝下午茶——”恩迪科特夫人的眼睛猛地一缩。她的声音化作了一句确凿的致歉——那致歉并非向着瓦尔考中尉，倒仿佛这番话是沿着某条幽暗而私密的通道，送往某个港口，而她的丈夫将会在那里收到它。“有些时刻，”她说，“你让我忘了一切。”
+
+“忘并不是罪过。那是人之常情。不爱——在心思上伤害对方——那才是罪过。我要说的那种意思，世上还没有一个贴切的词。你们俩都留在阁楼里，一道翻看了那只箱子，或者无论你们当时在翻什么吗？”
+
+恩迪科特夫人笑了，仿佛怀揣着某种隐秘的知晓。“我没有在翻什么箱子。”她说。
+
+“没有吗？我不过随口一提，因为十之八九，人们在阁楼里干的就是这个。”
+
+“而那第十件寻常事，”恩迪科特夫人伸手去取一支烟，说道，“是自杀。”
+
+## V 10:17 p.m.—Living or Dead? / 五 晚十时十七分——是死是活？
+
+===Original===
+Lieutenant Valcour’s eyes narrowed slightly. He had a habit of dividing suicides into two classes—those who talked about killing themselves, and those who did so. He knew that the two rarely overlapped. He felt a shocking conviction that in Mrs. Endicott’s case she might well have been the exception which proved the rule. “I suppose an attic is the conventional place for suicide,” he said. “Or at least to think about it.”
+
+Mrs. Endicott’s laugh was without humour. “One doesn’t need an attic in order to think about it.”
+
+“That’s true. And so you went downstairs with him, then?”
+
+“He followed me in here. That is,” she corrected herself with noticeable carelessness, “we went into the living room and he wondered, while he kissed me, whether I’d mind very much being alone for dinner. I doubt whether you’ve ever experienced, Lieutenant, the rather perfect torture of a, well, an abstract kiss. Men don’t.”
+
+===Chinese===
+瓦尔考中尉的眼睛微微眯了起来。他有个习惯，把自杀者分成两类——一类是把自杀挂在嘴上的人，一类是当真动手的人。他知道这两类人鲜有重叠。他却生出一种令人心惊的笃信：恩迪科特夫人这一案，她极有可能正是那证明规则的例外。“我想，阁楼是自杀的寻常去处吧，”他说，“至少也是动这种念头的寻常去处。”
+
+恩迪科特夫人的笑全无笑意。“要动这种念头，倒未必非得有个阁楼。”
+
+“这话不假。那么，您是和他一起下楼的？”
+
+“他随我进了这里。也就是说，”她以一种分明的漫不经心更正道，“我们进了起居室，他一边吻我，一边问我介不介意一个人独自用晚餐。中尉，我怀疑您是否曾领教过那般堪称完美的酷刑——嗯，一个抽象的吻。男人们没有。”
+
+===Original===
+“We’re too self-centred, I’m afraid, or conceited or something, or else our sensibilities aren’t refined enough to be hurt by it.”
+
+“But you could understand—if you could vision the background?”
+
+“Everybody knows what love is, Mrs. Endicott.”
+
+“That’s just it—it’s the comparison of what is with what has been. It’s an indescribably vulgar subject—kissing—but it’s either very wonderful or very painful. People who claim it can be a combination talk nonsense. We can eliminate, of course—”
+
+“Of course—‘petting’ they call it, or did. You never know from one minute to the next just what a thing is being called. And then he went to his room to dress?”
+
+===Chinese===
+“恐怕是我们太自我中心了，要么就是太自负什么的，再不然，就是我们的敏感还不够细腻，不至于为此受伤。”
+
+“可你能够体谅的——倘若你能想见那番底细？”
+
+“谁都知道爱情是什么，恩迪科特夫人。”
+
+“问题恰恰在这儿——那是现状与往昔的较量。接吻这题目，俗不可耐得难以形容，可它要么美妙无比，要么痛苦万分。那些声称二者可以兼而有之人，尽在胡说八道。我们当然可以把那一种排除——”
+
+“当然——“调情”他们这么叫，至少从前这么叫。你永远也说不准一个东西下一刻又被叫成什么。随后他就回自己房里更衣去了？”
+
+===Original===
+“Yes.”
+
+“Alone?”
+
+“Certainly.”
+
+“Has he a valet?”
+
+“Herbert? Heavens, no.”
+
+“And you dressed?”
+
+“Yes.”
+
+“Roberts helped you?”
+
+“Of course.”
+
+“Then when Mr. Endicott said goodbye?”
+
+“He called it through the closed door.”
+
+===Chinese===
+“是的。”
+
+“独自一人？”
+
+“当然。”
+
+“他有贴身男仆吗？”
+
+“赫伯特？天哪，没有。”
+
+“那您更衣呢？”
+
+“是的。”
+
+“罗伯茨伺候您？”
+
+“当然。”
+
+“那么恩迪科特先生道别的时候呢？”
+
+“他是隔着关着的门喊的。”
+
+===Original===
+Lieutenant Valcour almost visibly showed his surprise. “He did say goodbye?”
+
+“Herbert insists upon saying goodbye. He rapped on the door and called in. If it would interest you to know his exact words,” she said bitterly, “they were in the falsetto voice he uses when he thinks he’s being especially funny and were, ‘Don’t be angry with Herbie-werbie, sweetheart. Goodie-byskie.’”
+
+“They’re almost a motive in themselves,” said Lieutenant Valcour, smiling. “Which door did he rap on, Mrs. Endicott?”
+
+“The hall door.”
+
+“I see. And you heard him going down the stairs?”
+
+“One can’t hear footsteps with the door closed.”
+
+“And that was at—?”
+
+“The clock over there on my mantel was striking seven.”
+
+===Chinese===
+瓦尔考中尉几乎是肉眼可见地露出了惊讶。“他当真道了别？”
+
+“赫伯特执意要道别。他叩了叩门，朝里喊了一声。您若有兴趣知道他的原话，”她苦涩地说，“那是用一种假嗓喊出来的——每当他自以为格外风趣时便会用那假嗓——喊的是：‘别生小赫赫的气呀，心肝儿。拜拜斯基。’”
+
+“这话本身几乎就可算作一个杀人动机了。”瓦尔考中尉微笑着说。“他叩的是哪一扇门，恩迪科特夫人？”
+
+“门厅那扇门。”
+
+“我明白了。那您听见他下楼去了？”
+
+“门关着，是听不见脚步声的。”
+
+“那是在——？”
+
+“我那边壁炉台上的钟正敲着七点。”
+
+===Original===
+“And after that there is nothing further you can tell me about Mr. Endicott?”
+
+“Nothing.”
+
+“You dined. You went to his room. You found the note. You began to worry, and then you called us up.”
+
+“That is it.”
+
+“Was it in this room here or up in the attic, Mrs. Endicott, that you told him you were going to kill him?”
+
+“Here, after he—That wasn’t exactly fair, was’t it?”
+
+“Heavens no, but awfully smart.” Lieutenant Valcour’s smile was the essence of pleasantness. “I do wish you’d continue with the ‘after he.’ After he did what? Or was it something he said?”
+
+===Chinese===
+“那之后，关于恩迪科特先生您就没有别的能告诉我的了？”
+
+“没有了。”
+
+“您用了晚餐。您去了他的房间。您发现了那张字条。您开始担忧，于是您给我们打了电话。”
+
+“就是这样。”
+
+“您告诉他您要杀他，是在这间房里，还是在楼上的阁楼里，恩迪科特夫人？”
+
+“在这里，在他之后——这话可不怎么公道，是吧？”
+
+“天哪，是不公道，却精明得很。”瓦尔考中尉的笑容，是和悦二字的化身。“我真心希望您把那句“在他之后”说下去。在他做什么之后？还是他说了什么？”
+
+===Original===
+“Did.”
+
+“Yes?”
+
+“I told you,” she blazed, “that he was half animal. You can hardly expect me to become more explicit.”
+
+Lieutenant Valcour was genuinely upset. “I do beg your pardon, Mrs. Endicott,” he said. “About this afternoon, were you in the house?”
+
+“Partly. I had tea at the Ritz, early, about four-thirty—with,” she added defiantly, “a man.”
+
+“Ah.”
+
+“Exactly so. That will permit you to reverse another tradition and go *cherchez l’homme*.”
+
+Lieutenant Valcour found instant good humour. “So you decided to fight fire with fire,” he said.
+
+“If you care to call it that.”
+
+===Chinese===
+“做了什么。”
+
+“是吗？”
+
+“我跟你说过了，”她勃然道，“他一半是禽兽。你总不能指望我说得更露骨。”
+
+瓦尔考中尉是当真过意不去。“我恳请您原谅，恩迪科特夫人，”他说，“今天下午这一段时间，您在宅子里吗？”
+
+“有一阵子在。我早早地在里兹用了下午茶，大约四点半——和，”她挑衅似地补充道，“一个男人。”
+
+“啊。”
+
+“正是如此。这下您可以颠倒另一条老例，去“找那个男人”了。”
+
+瓦尔考中尉登时来了兴致。“原来是您决定以火攻火。”他说。
+
+“您乐意这么叫，也未尝不可。”
+
+===Original===
+“Just who is Marge Myles, and what?” Lieutenant Valcour said suddenly.
+
+“There are several terms one might apply to her. They all mean the same thing. I believe that recently, however,” Mrs. Endicott said very distinctly, “she has lost her amateur standing.”
+
+“Recently?”
+
+“The past year or so.”
+
+“Mr. Endicott had known her as long as that?”
+
+“Until the past month or two my husband had not known her at all. He’d heard of her, of course, and so had I.”
+
+“Then she is a woman who once had position?”
+
+“She was the wife of one of Herbert’s friends, a man who died two years ago and left her penniless. They say, incidentally, that she killed him.”
+
+===Chinese===
+“玛吉·迈尔斯究竟是何许人，干什么的？”瓦尔考中尉蓦地问。
+
+“可以安在她头上的称呼有好几个。它们的意思都一样。不过我相信，近来，”恩迪科特夫人字斟句酌地说，“她已经失了业余的身份。”
+
+“近来？”
+
+“过去一年左右。”
+
+“恩迪科特先生认识她有那么久了？”
+
+“直到一两个月前，我丈夫根本就不认识她。当然，他听说过她，我也听说过。”
+
+“那么，她曾是个有身份的女人？”
+
+“她是赫伯特一个朋友的妻子，那人两年前死了，一文不名地把她撇下。顺便说一句，人家都说，是她害死了他。”
+
+===Original===
+“Killed him?”
+
+“It was just gossip, of course. They had a camp near some obscure lake up in Maine. The canoe they were in one evening upset. Harry Myles couldn’t swim.”
+
+“And Marge Myles?”
+
+“Marge Myles was famous for her swimming.”
+
+“Then the inference is that she, well, neglected to save her husband?”
+
+“That—and that she deliberately upset the canoe. I repeat it’s all gossip. People dropped him, you see, after he married her. That’s a commentary for you.”
+
+“You mean they still accepted him while he was—that is, before the ceremony.”
+
+===Chinese===
+“害死了他？”
+
+“当然，那不过是流言。他们在缅因那边一个无名小湖附近有个营地。一天傍晚，他们乘的独木舟翻了。哈里·迈尔斯不会游泳。”
+
+“那玛吉·迈尔斯呢？”
+
+“玛吉·迈尔斯却以善游著称。”
+
+“那么言外之意就是，她，嗯，见死不救，没有去救自己的丈夫？”
+
+“那是——而且她还是故意把独木舟弄翻的。我再说一遍，这全是流言。您瞧，他娶了她之后，人家便不再与他来往。这本身就可作一个注脚。”
+
+“您的意思是，在他还——也就是说，在那场仪式之前，人家仍然接纳他。”
+
+===Original===
+“Yes, while he was living with her. It’s thoroughly natural, of course. People didn’t have to recognize her then; they could ignore her. But you can’t ignore a man’s wife; you either have to recognize her or not. The nots had it. If she had been a genuinely nice person, or an amusing one, I doubt whether the fact of their having lived together really would have mattered. But she wasn’t.”
+
+“What was she before her marriage?”
+
+“A member of that much-maligned group known as the chorus.”
+
+“And recently she had got in touch with your husband?”
+
+“She looked up all of Harry’s old friends. Don’t you see? As a widow she again had a standing—a shade higher, but similar to the one she held before Harry married her. I don’t know how many others she landed, but she certainly landed Herbert.”
+
+===Chinese===
+“是的，在他与她同居的时候。这自然是天经地义的事。那时候人家不必承认她；尽可以当她不存在。可你不能无视一个男人的妻子；你要么承认她，要么不承认。结果是不承认的那一派占了上风。倘若她是个真正讨人喜欢的人，或者是个有趣的人，我倒怀疑他们同居过这件事是否真的会有什么要紧。可她偏偏不是。”
+
+“她婚前是干什么的？”
+
+“属于那个饱受诟病的群体——歌舞团女郎。”
+
+“那么近来她和您丈夫搭上了？”
+
+“她把哈里所有的旧友都找了出来。您还不明白？做了寡妇之后，她又有了身份——比从前略高那么一点，却与哈里娶她之前她所有的身份相仿。我不知道她还勾搭上了别的多少人，但赫伯特她是着实勾搭上了。”
+
+===Original===
+“And you were afraid she would do something to him?”
+
+“Well, she killed Harry.”
+
+“Then you personally believe the gossip?”
+
+Mrs. Endicott did not bother to give a direct reply. She shrugged, and twisted a little on the chaise longue.
+
+“And do you associate her in any way, Mrs. Endicott, with what has happened here tonight?”
+
+She continued to evade further direct responsibility for an opinion. “Who else?” she said.
+
+“But the actual mechanics of it, Mrs. Endicott—how could she have got into the house?”
+
+“It could be done. Herbert himself might have let her in.”
+
+“That’s going a little far, isn’t it?”
+
+“Yes. It was rotten of me to suggest it. I never really thought it, Lieutenant. I just said it.”
+
+===Chinese===
+“而您怕她会对他下手？”
+
+“毕竟，她杀了哈里。”
+
+“那么您个人是信了那些流言？”
+
+恩迪科特夫人懒得直接作答。她耸了耸肩，在睡榻上微微扭动了一下。
+
+“那您是否把她和今夜这儿发生的事，以任何方式联系在一起，恩迪科特夫人？”
+
+她继续躲闪着不肯为一种看法承担直接的责。“除了她还能是谁？”她说。
+
+“可这事实际的门道，恩迪科特夫人——她怎么可能进得了这宅子？”
+
+“这是办得到的。赫伯特本人可能就放她进来过。”
+
+“这话未免过了一点，是不是？”
+
+“是的。我提这个，未免太下作了。我从没有当真这么想过，中尉。我不过是随口一说。”
+
+===Original===
+“And after all, Mrs. Endicott, why should she want to kill your husband? You weren’t trying to keep him from her.”
+
+“He might have been trying to keep himself from her.”
+
+“He might. It’s stretching it a little, though, to think she’d deliberately kill him for that.”
+
+“She wouldn’t do it deliberately.”
+
+“I don’t know. When a woman starts out to kill she invariably chooses some weapon, or a poison. Every case has proved it again and again. But we’re only speculating, aren’t we? Who was it who took you to tea?”
+
+“I haven’t any intention of telling you.”
+
+“Because it might involve him?”
+
+“He couldn’t possibly be involved. If I thought he were I’d tell you in a minute.”
+
+Someone knocked on the door.
+
+===Chinese===
+“再者，恩迪科特夫人，她到底为何要杀您丈夫？您并不曾试图把他从她身边夺走。”
+
+“可能倒是他自己想把自己从她身边拉开。”
+
+“也许吧。不过，要是想她竟会为此蓄意杀他，未免就扯得远了些。”
+
+“她不会是蓄意的。”
+
+“那可说不准。一个女人一旦起了杀心，总会挑选某件凶器，或者某种毒药。每一桩案子都一而再、再而三地印证了这一点。可我们不过是在臆测，不是吗？带您去用下午茶的那位是谁？”
+
+“我不打算告诉您。”
+
+“因为那会牵连到他？”
+
+“他绝无可能被牵连进来。倘若我认为有可能，我立刻就会告诉您。”
+
+有人敲了敲门。
+
+===Original===
+“Just the same, Mrs. Endicott, I wish you would tell me who he was.”
+
+“No.”
+
+Lieutenant Valcour was able not only to recognize finality, he could accept it. He considered Mrs. Endicott’s very definite refusal to answer his question as of small consequence; there were so many more ways than one for frying an eel. He stood up and crossed to the door. He opened it and stepped into the corridor, closing the door behind him. Even in the dimmish light young Cassidy’s normally ruddy face was the colour of chalk.
+
+“What’s happened, Cassidy?”
+
+“Honest to God, Lieutenant, I’m scared stiff. They’re getting things ready in there to bring that corpse back to life.”
+
+===Chinese===
+“纵然如此，恩迪科特夫人，我还是希望您肯告诉我他是谁。”
+
+“不。”
+
+瓦尔考中尉不仅能辨认出一句话的无可挽回，他还能承受得住。他把恩迪科特夫人如此断然的拒答看作无足轻重；煎鳗鱼的法子，可远不止一种。他站起身，走到门前。他拉开门，跨进走廊，随手把门带上。即便是在那昏沉沉的光线里，年轻的卡西迪那张平日红润的脸，也白得像粉笔。
+
+“出了什么事，卡西迪（Cassidy）？”
+
+“老天在上，中尉，我吓坏了。他们正在里头张罗着，要把那具尸首救活过来呢。”
+
+## VI 10:32 p.m.﻿—Pictures in Dust / 六 晚十时三十二分——尘埃里的图画
+
+===Original===
+Lieutenant Valcour stared for a puzzled instant at the white face.
+
+“What do you mean, Cassidy?” he said.
+
+“Honest to God, Lieutenant, I mean just what I say.”
+
+“But that’s impossible.”
+
+Cassidy went even further. “It’s sacrilege,” he said.
+
+“Nonsense,” Lieutenant Valcour said sharply. “You have simply misunderstood Dr. Worth. It is possible that Mr. Endicott was not dead at all but in some state of catalepsy. No one, Cassidy, can bring back the dead.”
+
+===Chinese===
+瓦尔考中尉困惑地盯着那张苍白的脸看了一瞬。
+
+“你什么意思，卡西迪（Cassidy）？”他说。
+
+“对天发誓，中尉，我说的就是字面上的意思。”
+
+“可这不可能。”
+
+卡西迪还更进一步。“这是亵渎。”他说。
+
+“胡说，”瓦尔考中尉厉声道，“你纯粹是误解了沃思医生（Dr. Worth）。恩迪科特先生也许根本就没死，只是处于某种强直性昏厥的状态。卡西迪，没有人能把死者唤回人间。”
+
+===Original===
+“I’m glad to hear you say so, sir.”
+
+“Then let us go in.”
+
+“Must I go back in there, too?”
+
+“You must. Forget the fact that you’re a superstitious Irishman, Cassidy, and remember that you’re a cop. Cops, as you’ve been told more times than one, should be noble, firm, and perpetually cool, calm, and collected.”
+
+“Sure now, you’re kidding.”
+
+“Tut, tut.”
+
+“Well, and I’ll try, Lieutenant﻿—but cripes!”
+
+“But nothing,” advised Lieutenant Valcour as he opened the door to Endicott’s room.
+
+===Chinese===
+“您能这么说，我太高兴了，长官。”
+
+“那我们进去吧。”
+
+“我也非得再回到那里面去不可吗？”
+
+“你必须。忘了你自己是个迷信的爱尔兰人这回事，卡西迪，记住你是个警察。警察，别人对你说的不止一回了，应当高尚、坚定，永远冷静、镇定、从容不迫。”
+
+“得了吧，您在开我的玩笑。”
+
+“啧啧。”
+
+“好吧，我会尽量的，中尉——可是我的老天！”
+
+“没什么可是的，”瓦尔考中尉一边说着，一边推开通往恩迪科特房间的门。
+
+===Original===
+The effect was shockingly garish. All shades had been removed from their lamps, and the various details of the furnishing stood out in the painful white light brightly clear.
+
+Andrews was alone. He stood near the bed upon which Endicott had been placed, looking in rather shocked bewilderment at the body. Lieutenant Valcour joined him. A blanket had been drawn up to Endicott’s chin, and the face which remained exposed looked very waxlike﻿—very still﻿—very much like a dead man’s indeed.
+
+===Chinese===
+屋内的景象刺眼得惊人。所有灯上的灯罩都已被摘了下来，家具陈设的每一处细节，都在那惨白的灯光下格外分明地凸显出来。
+
+安德鲁斯（Andrews）独自一人。他站在那张安放着恩迪科特的床边，一脸颇受震动的茫然，望着那具躯体。瓦尔考中尉走到他身旁。一条毛毯一直拉到恩迪科特的下颌，露在外面的那张脸看上去很有些像蜡做的——纹丝不动——的的确确像是个死人的脸。
+
+===Original===
+“This is the damnedest thing, Valcour.”
+
+“What is, Chief?”
+
+“They say there’s a chance that this man isn’t dead. Worth is going to operate.”
+
+“Operate? But Dr. Worth himself admitted that the heart had stopped beating after testing with a stethoscope. What sort of an operation?”
+
+“Worth’s going to inject adrenaline into the cardiac muscles.”
+
+“I wonder just how much value there is in that stuff.”
+
+“Well, unless Endicott’s been poisoned, the medical examiner and Worth both seem to think there’s a chance. They feel there’s no harm in trying, anyway. It sounds silly to me, but they reminded me of that recent case in Queens﻿—you probably read about it﻿—where a man had been pronounced dead for six hours and was revived. Of course, they said he wasn’t really dead, just as they now think that Endicott may not be really dead. No one can bring back the dead.”
+
+===Chinese===
+“这事真是蹊跷透顶，瓦尔考。”
+
+“什么蹊跷，长官？”
+
+“他们说这人有还没死的可能。沃思打算动手术。”
+
+“动手术？可沃思医生本人用听诊器测过之后，都承认心脏已经停止跳动了。什么样的手术？”
+
+“沃思打算往心肌里注射肾上腺素。”
+
+“我倒想知道那玩意儿究竟有多大用处。”
+
+“呃，除非恩迪科特是中了毒，法医和沃思似乎都觉得有这个机会。他们觉得试一试总归没坏处。我听着像无稽之谈，可他们提醒我前阵子皇后区（Queens）的那桩案子——你多半在报上读到过——一个人被宣告死亡六个小时之后又给救活了。当然了，他们说他其实并没真死，正如他们现在认为恩迪科特也许并没有真死。没有人能把死者唤回人间。”
+
+===Original===
+Lieutenant Valcour threw a bland look to Cassidy, who was standing in as convenient a position to the hall door as he could possibly get.
+
+“They say,” Andrews went on, “that adrenaline’s been used off and on for years. Worth says they try it quite often when a baby is born ‘dead.’ Sometimes it starts the heart pumping and the baby lives.”
+
+Lieutenant Valcour shrugged. “It will make things pretty simple for us if it works with Endicott,” he said. “He can make a statement and prefer charges himself. Where is everybody?”
+
+“The medical examiner and Worth are downstairs telephoning and making arrangements for the operation. My men have finished and have gone back to headquarters. There wasn’t any sign of forcing an entry, so it looks like an inside job, if there was any job. I tell you, Valcour, if it wasn’t for your suggestion that robbery was a motive, or for that note that might have been a threat, I’d drop the whole thing. It’s a different matter if the adrenaline doesn’t work and an autopsy proves poison or something. Find out much from Mrs. Endicott?”
+
+===Chinese===
+瓦尔考中尉朝卡西迪投去一个不动声色的眼神，后者正尽可能贴近通往走廊的那扇门站着。
+
+“他们说，”安德鲁斯接着道，“肾上腺素断断续续已经用好些年了。沃思说，婴儿‘死产’的时候他们常常试这一招。有时候它能让心脏重新搏动，婴儿就活下来了。”
+
+瓦尔考中尉耸了耸肩。“要是这对恩迪科特管用，那事情对我们来说就简单多了，”他说，“他自己就能作证，亲自提出控告。人都到哪儿去了？”
+
+“法医和沃思在楼下打电话，为手术做安排。我的人手已经干完活，回总部去了。没有任何强行入内的迹象，所以如果真有什么‘案子’的话，看上去是内部人干的。我跟你说，瓦尔考，要不是你提出抢劫可能是动机，再加上那张也许算是恐吓的字条，我整个就撒手不管了。如果肾上腺素不起作用、解剖证明是中毒什么的，那又另当别论。你从恩迪科特夫人那儿问出多少东西？”
+
+===Original===
+“Enough to be interested in learning more. Want the details?”
+
+“Later, if I have to get to work on the case. You want to keep on handling it?”
+
+“Yes.”
+
+“Go ahead. Call for any outside stuff you want us to check up on for you. I’ll send you a report on the brushes and comb as soon as they finish with them downtown.”
+
+“You going, Chief?”
+
+“No use in my sticking around, Valcour. We haven’t a case yet, really, that calls for any Central Office work. Hell, according to those two six-syllable specialists downstairs, we haven’t even got a corpse. Robbery there may have been, and it’s your precinct﻿—so go to it. I’ll find out from the medical examiner when he gets back how the operation turned out, and if there’s going to be an autopsy. If poisoning is proved and you haven’t pinned it on anyone by then, I’ll get on the job again. I suppose you’ll see that the people in the house are given the once-over?”
+
+“Certainly, Chief.”
+
+“I’ll run along then. Good luck, Valcour.”
+
+“Thank you, Chief.”
+
+Andrews left the room and closed the door.
+
+===Chinese===
+“够让我有兴致进一步查下去了。要听细节吗？”
+
+“回头再说，如果我得接手办这案子的话。你想接着管这事？”
+
+“是的。”
+
+“放手去办吧。你要我们替你核实什么外围的材料，尽管开口。那些刷子和梳子，等总局的人检验完，我马上把报告给你送来。”
+
+“您要走吗，长官？”
+
+“我在这儿耗着也没用，瓦尔考。说真的，眼下的案子还没到需要总局出手的程度。见鬼，照楼下那两位满口六音节术语的专家的说法，我们连一具尸体都还算不上有。抢劫说不定是有的，而这是你的辖区——放手干吧。等法医回来，我去问问他手术的结果如何，要不要验尸。如果证实是中毒，而你到那时还没把这案子钉到什么人头上，我就重新接手。我想，屋里这些人你会让人统统盘查一遍吧？”
+
+“当然，长官。”
+
+“那我走了。祝你好运，瓦尔考。”
+
+“多谢，长官。”
+
+安德鲁斯离开了房间，带上了门。
+
+===Original===
+“I bet he’s got a date,” said Cassidy.
+
+“He’d stay here if he had twenty dates, if he thought it was necessary,” said Lieutenant Valcour.
+
+“Well, I wish I had a date.”
+
+“You’ll have a whole vacation if you don’t brace up. I’m going to take a look in that cupboard, now that Endicott’s no longer in it.”
+
+Even a cupboard seemed preferable to Cassidy to being in the room. “Can’t I help you, sir?” he said with almost fervent politeness.
+
+“No, Cassidy, you can’t. You can stay just where you are.”
+
+“Oh, very well, sir.”
+
+===Chinese===
+“我打赌他有约会去了。”卡西迪说。
+
+“他要觉得有必要，就是有二十个约会也会留在这儿。”瓦尔考中尉说。
+
+“唉，我倒希望我有个约会。”
+
+“你要是不打起精神来，等待你的就是整整一个长假了。我要去那衣橱里瞧瞧，既然恩迪科特已经不在里面了。”
+
+对卡西迪来说，哪怕是衣橱也比待在这间屋里强。“我就不能帮帮您吗，长官？”他近乎热切地、谦恭地说。
+
+“不行，卡西迪，你帮不上。你就待在原地。”
+
+“哦，那好吧，长官。”
+
+===Original===
+Lieutenant Valcour picked up a straight-backed chair and took it into the cupboard with him. He held a sincere respect for the Central Office men, but at the same time felt that their work was too methodically routine to permit their darting along interesting tangents or wasting their time in strolls along bypaths that might lead to fertile fields. There was no criticism in his mind at all. He admired the system that had been established, and the expert functioning of its units and departments. He knew very well that its average of successes was greater than its average of failures. But it was deficient in that elusive, time-taking, and sometimes expensive thing known as the “personal equation.” It remained, at its best, a machine.
+
+A certain amount of carelessness, too, ran in the general plan. In many cases some things were slurred over, some missed entirely. This again was not surprising when one considered that the personnel was recruited largely from the more intelligent men in the ranks. Intelligent, yes, but hardly specialists, nor could one in all fairness expect them to be.
+
+When working on a case they functioned along two distinctly separate but parallel lines. One department of specialists handled the technical and chemical investigation of material things and clues found on the scene of the crime﻿—just as the brushes and comb were shortly to be examined by the proper men down at Central Office. A second department dealt with the human aspect﻿—examining witnesses, looking up all friends or connections of the victim; a large, competent organization that would stretch feelers, no matter how many were necessary, to every contact point of the victim’s life within the city, and from whose findings some possible motive could be established and some possible suspect or group of suspects be evolved.
+
+The two branches would then compare notes, and if a satisfactory amount of evidence had been obtained by the technical department to establish a case against one or several of the suspects, arrests would be made or the suspects brought in for questioning. According to the temperament and station of the suspects, one of the various forms that go to make up the properly dreaded third degree would be employed and a confession obtained. The work of the Central Office would then be finished, and the case up to the prosecutor.
+
+===Chinese===
+瓦尔考中尉端起一把直背椅，把它带进了衣橱里。他对总局的人怀有真诚的敬意，可同时又觉得，他们的工作太过按部就班，容不下他们顺着有趣的旁枝急转直下，也容不下他们把时间浪费在那些也许会通向沃野的幽径上信步闲逛。他心里全无批评之意。他钦佩这套业已建立的体系，钦佩它各个单位与部门那专家般的运转。他深知，它成功的平均比例大于失败的平均比例。但在那种被称为“个人方程”的、难以捉摸、耗费时日、有时还所费不赀的东西上，它是有所欠缺的。它再怎么好，也终究是一台机器。
+
+整套总体方案里，也夹杂着一定程度的马虎。许多案子里，有些东西被一带而过，有些则被整个儿漏掉。考虑到这些人员大多是从基层那些较聪明的警员里选拔上来的，这倒也并不出人意料。聪明是聪明，但算不上专家，公平而论，也不能指望他们个个都是专家。
+
+办案的时候，他们沿着两条截然分离却又并行的路子运转。一个专家部门负责对犯罪现场发现的实物与线索进行技术与化学上的检验——正如那些刷子和梳子一会儿就要由总局里对口的行家加以检验那样。第二个部门则处理人事这一面——盘问证人，查阅被害人所有的朋友或关系；这是一个庞大而胜任的组织，无论需要多少触角，都会伸到被害人在本城生活圈里的每一个接触点上，而从他们查到的结果里，可以确立某种可能的动机，进而推演出某个或某群可能的嫌疑对象。
+
+随后两个分支会互通情况，如果技术部门已经取得了足够分量的证据，足以对其中一个或几个嫌疑人立案，便会实施逮捕，或者把嫌疑人传来问话。视嫌疑人的性情与身份地位而定，他们会动用构成那套理应令人闻风丧胆的“第三级”审讯的种种手段之一，逼出一份口供。总局的工作到此便告完成，案子移交检察官。
+
+===Original===
+Lieutenant Valcour was glad that in the present instance the homicide chief had felt it useless to set in motion the machinery of the second branch until more definite developments should occur. The case interested him. Mrs. Endicott interested him﻿—her astonishing beauty, her mind, her contradictions﻿—Roberts﻿—Marge Myles﻿—three women who offered an assurance of satisfying an almost blatant curiosity he possessed for discovering the source springs of human behaviour. This talk about reviving Endicott and Endicott himself making a statement﻿—well, perhaps. But until it was accomplished he preferred to think of Endicott as a corpse, the case a definite homicide, and of possible suspects right in the house.
+
+===Chinese===
+瓦尔考中尉很高兴，在眼下这桩案子里，凶杀科科长觉得在更确切的事态出现之前，启动第二个分支的那台机器纯属徒劳。这案子引起了他的兴趣。恩迪科特夫人引起了他的兴趣——她那惊人的美貌、她的头脑、她的自相矛盾——罗伯茨（Roberts）——玛吉·迈尔斯——三个女人，这三个人担保能让他满足，能满足他那几乎算得上直白外露的好奇心，去探究人类行为背后那眼源之泉。这番让恩迪科特起死回生、由恩迪科特本人亲口作证的议论——好吧，也许成。但在它成为事实之前，他宁可暂且把恩迪科特当作一具尸体，把这案子当作一桩确凿的凶杀，把可能的嫌疑人就放在这幢房子里去想。
+
+===Original===
+Lieutenant Valcour concentrated his attention upon the cupboard. There were shelves along the back of it, the lowest one being at the height of a man’s head. Numerous suits of clothes were hanging from beneath this lowest shelf. He stood on the chair and played his flashlight along the top of it. There was nothing there but an accumulation of dust. He felt a distinct and highly satisfactory thrill when he noted that streaks showed where the dust had very recently been rubbed away, as if somebody had deliberately wiped both his hands in it. It linked with the dirty cake of soap. Andrews had said nothing about the streaks. It was pretty obvious that the Central Office men had overlooked them﻿—had casually observed that the shelves were empty and had let the matter go at that.
+
+Lieutenant Valcour began to feel quite pleasant and informed himself gravely that a deduction was in order. For a happy moment he considered the possibility of that curious and sinister Oriental influence that crops up so perennially in the very finest of murder cases﻿—of Cassidy’s murder cases: that elusive figure swathed in gray, whitely turbanned above coffee-coloured skin, who has a penchant toward religious fanaticism the esoteric rites of which involve dust. This breath-shocking villain would ultimately be trapped by the bright detective through the wretch’s occult passion for this dust. Had one, Lieutenant Valcour wanted to know, such an enigma to deal with here? No, he informed himself sternly, one knew damned well one had not. But in the place of such a handy and beautiful deduction﻿—what?
+
+He stared at the dust and began to see pictures in it: a crouching person tormented by hate or fear, or both, who knows that Endicott is going to open the cupboard door. What, in the name of the lighter humorists, to do? The person dreads recognition. Is there no disguise? No, curse it﻿—but yes﻿—the dust! The person’s hands are smeared, and by means of the hands, the face…
+
+===Chinese===
+瓦尔考中尉把注意力集中到那口衣橱上。橱里靠墙一面排着几层搁板，最低一层恰在一个成年男子头顶的高度。许多套衣裳挂在最低一层搁板的下方。他站到椅子上，用手电筒沿着搁板顶面照过去。那上面什么也没有，只有一层积灰。他注意到，灰里有几道蹭痕，那处的灰是不久前才被抹掉的，仿佛有人故意把两只手在里面擦拭过——这时他感到一阵分明而极令人满足的战栗。这与那块脏肥皂联系了起来。安德鲁斯对那些蹭痕只字未提。显然是总局的人忽略了它们——漫不经心地扫一眼，看见搁板是空的，便就此罢手了。
+
+瓦尔考中尉开始觉得相当愉快，郑重其事地告诉自己：该来一番推演了。有那么一会儿他愉快地设想了一下，是不是碰上了那种古怪而阴森的东方影响——这种影响在最上乘的凶杀案里总是那样经久不衰地冒头——在卡西迪那些凶杀案里：那个飘忽的身影，裹着灰袍，咖啡色的皮肤上顶着白色的头巾，倾向于某种宗教狂热，其秘传的仪式与尘土有关。这个令人倒吸凉气的恶棍，最终会因他对这尘土的玄秘癖好，被那位聪明的侦探逮住。瓦尔考中尉想要知道，自己眼下要对付的，可是这样一个谜一样的角色？不，他严厉地告诫自己，自己心里明镜似的，压根儿就不是。可是在这么一个现成又漂亮的推演的位置上——取而代之的是什么？
+
+他盯着尘土，开始看见里面浮现出一幅幅图画：一个蹲伏着的人，被仇恨或恐惧、或二者兼有所折磨，知道恩迪科特马上就要拉开衣橱的门。凭那些轻松派幽默作家的名义起誓，该当如何？此人怕被认出来。难道就没有什么伪装吗？没有，该死——可是有的——尘土！这人的双手抹上了灰，再借由这双手，把脸……
+
+===Original===
+“Ain’t there nothing I can do for you, Lieutenant?”
+
+Lieutenant Valcour sighed and got down from the chair.
+
+“Yes, Cassidy,” he said. “You can take this chair and put it over by the hall door. Then you can sit down.”
+
+“Very well, Lieutenant,” said Cassidy bitterly. “But when you’re in that cupboard there ain’t nobody in the room with me but that live corpse.”
+
+“Then sit where you can’t see it.”
+
+“Cripes, Lieutenant, I don’t have to see it. I get the chills just thinking about it.”
+
+“You’ll get the gate, Cassidy, if you don’t snap out of it.”
+
+“All right, sir, but if you come out and find me keeled over, don’t blame me.”
+
+“I wouldn’t dream of it, Cassidy.”
+
+===Chinese===
+“难道就真没一点我能替您做的事吗，中尉？”
+
+瓦尔考中尉叹了口气，从椅子上下来。
+
+“有的，卡西迪，”他说，“你可以把这张椅子搬过去，搁在通往走廊的那扇门旁边。然后你就可以坐下了。”
+
+“很好，中尉，”卡西迪苦着脸说，“可等您进了那衣橱，这屋里除了我，就只剩那具活尸了。”
+
+“那就坐在看不见它的地方。”
+
+“我的老天，中尉，我压根儿不用看见它。我光想想就浑身发冷。”
+
+“你要是不从这股劲儿里挣出来，卡西迪，你就等着被扫地出门吧。”
+
+“知道了，长官，可要是您出来发现我直挺挺地晕倒在地，别怪我。”
+
+“我做梦都不会怪你，卡西迪。”
+
+===Original===
+Lieutenant Valcour reentered the cupboard. He examined the corner in which Endicott had been slumped. The suits on the hangers had fallen back a little into shape. He carefully went through their various pockets. They were empty, and from the rumpled condition of their linings he knew that they had been hastily gone through before. Perhaps the Central Office men had done so, but he doubted it. They would concern themselves pretty exclusively with the effects taken from the clothes Endicott had been wearing at the time of the attack.
+
+It interested him to note that the suits against which Endicott’s body had been slumped showed evidence of having been searched with the rest. It confirmed his theory that that was what the attacker had been doing when caught in the cupboard by Endicott’s sudden appearance in the bedroom, and it also strengthened his theory of the ingenious use of dust from the shelf top as a disguise.
+
+Shoes lined a low shelf along the bottom of one side, and hat boxes occupied a corresponding shelf on the other. Lieutenant Valcour dismissed the possibility that the particular hat he was searching for﻿—the one that Endicott was wearing or intended to get at the moment of the attack﻿—would be in a box. Perhaps it was in the cupboard Mrs. Endicott spoke about downstairs in the entrance hall. The point kept nagging at him irritatingly, and he considered it important enough to go down and find out.
+
+===Chinese===
+瓦尔考中尉重新走进衣橱。他检查了恩迪科特先前瘫靠的那个角落。衣架上的那几套西装稍稍恢复了原来的形状。他仔细地翻遍了它们各个口袋。口袋都是空的，从内衬皱巴巴的样子看，他知道这些口袋此前已经被人匆忙翻过一遍。也许是总局的人翻的，但他不大相信。总局的人会相当专心地只去关心恩迪科特遇袭时所穿衣物里取出的那些物件。
+
+他饶有兴味地注意到，恩迪科特尸身所靠着的那几套西装，也有与其余几套一并被搜过的迹象。这印证了他的推断：袭击者被恩迪科特骤然出现在卧室里、堵在衣橱之中时，正在干的正是这件事；这也加强了他另一个推断——把搁板顶上的积灰巧妙地当作伪装。
+
+鞋子一字排开，占满了一侧靠下的一层低搁板，另一侧对应的那层搁板上则放着帽盒。瓦尔考中尉排除了这样一种可能：他要找的那顶特定的帽子——就是恩迪科特遇袭时所戴的，或是当时正打算去拿的那顶——会装在盒子里。它也许就在恩迪科特夫人在楼下门厅里提到过的那个衣橱里。这一点一直恼人地纠缠着他，他觉得它要紧得很，值得下楼去问个明白。
+
+===Original===
+Cassidy barely restrained himself from clutching Lieutenant Valcour’s arm by the hall door.
+
+“Honest to God, you ain’t going to leave me in here alone, Lieutenant?”
+
+“Honest to God, Cassidy, I am.”
+
+Lieutenant Valcour went out. Cassidy took one bleak look at his charge, the living corpse, carefully crossed the fingers of both his hands, and sat down.
+
+“I just knew,” he muttered truculently, “that this case was going to be one of them printed damn things.”
+
+===Chinese===
+到了通往走廊的那扇门边，卡西迪差点没忍住去抓瓦尔考中尉的胳膊。
+
+“对天发誓，您不是真要把我一个人撂在这屋里吧，中尉？”
+
+“对天发誓，卡西迪，我就是。”
+
+瓦尔考中尉走了出去。卡西迪阴郁地望了一眼他看守的对象——那具活尸——小心翼翼地把两只手的十指都交叉了起来，坐下了。
+
+“我就知道，”他气哼哼地嘟囔着，“这案子准会是那种印在纸上、见鬼的玩意儿。”
+
+## VII 11:01 p.m.—Banked Fires / 七 晚十一时零一分——封炉余烬
+
+===Original===
+The corridor was deserted.
+
+Lieutenant Valcour walked along it to the top of the stair well and looked down into the entrance hall. He could see the broad athletic back of Officer O’Brian on guard at the door. O’Brian’s snub nose was pressed against the plate glass, and his eyes, one presumed, were staring out through the door’s bronze grille upon the street.
+
+As Lieutenant Valcour went down he wondered at the complete stillness of the house. There was no sound of any nature at all. There was a waiting quality about the stillness: a definite waiting for something that would shatter the hush into bedlam.
+
+===Chinese===
+走廊里空无一人。
+
+瓦尔考中尉沿着它走到楼梯井顶端，朝下望进门厅。他能看见奥布赖恩（O’Brian）警官宽阔结实的背影，那人正在门口站岗。奥布赖恩那只短翘的鼻子贴在平板玻璃上，想来他的两眼正透过门上那青铜栅栏，凝望着外头的街道。
+
+瓦尔考中尉一边下楼，一边诧异于这房子里那种彻底的死寂。没有任何一种声响，什么都没有。这寂静里有一种等待的意味：分明是在等着某种东西——某种会把这片静默劈成一片混乱喧嚣的东西。
+
+===Original===
+“What are you pressing your nose against the glass for, O’Brian?” he said.
+
+The young policeman turned and grinned at him broadly.
+
+“Sure, it’s them boys from the papers, sir,” he said. “They’re all stirred up over what the medical examiner has just told them.”
+
+Lieutenant Valcour groaned faintly. “When was this, O’Brian?”
+
+“Not two whisks of a lamb’s tail ago, sir—out there in the vestibule.”
+
+“Did the medical examiner go out into the vestibule?”
+
+“He did that, Lieutenant, and the last mother’s son of them has just beaten it off down the street like a jumping jack rabbit. They were crazy after photographs, but he drew the line at that now.”
+
+===Chinese===
+“你把鼻子贴在玻璃上做什么，奥布赖恩？”他说。
+
+那年轻警察转过身来，冲他咧嘴一笑。
+
+“可不是嘛，是报社那帮小子，先生，”他说，“法医刚对他们说了几句，他们就全炸开了锅。”
+
+瓦尔考中尉轻轻呻吟了一声。“什么时候的事，奥布赖恩？”
+
+“也就一眨眼的工夫，先生——就在外头那前厅里。”
+
+“法医到前厅里去了？”
+
+“可不，中尉，他去啦。这帮家伙一个个撒腿就顺着街溜了，跟受惊的兔子似的。他们疯了一样想拍照，可法医这一回在那上头划了道杠，不依了。”
+
+===Original===
+“Really?” Lieutenant Valcour was politely astounded.
+
+“Sure and he did—with the exception of a flash or two he let them take of himself.”
+
+“And were you the little birdie, O’Brian?”
+
+“Was I the which, Lieutenant?”
+
+“Did you say ‘peet-tweet’ over his left shoulder as the flashlights went off?”
+
+“Ah, sure now, sir, and I did have the door open a wee bit. I was just explaining to the boys that they couldn’t come in without your permission nohow, and it was then that the medical examiner came along and, hearing the talking, went outside to pacify them.”
+
+“A modern martyr throwing himself to the lions. Except for the tea party, O’Brian, has anything happened down here?”
+
+“Not a thing, sir.”
+
+“Any of the servants been drifting around?”
+
+“Only one old dame in black, and seven foot tall if she’s one inch. She came halfway down the stairs, took one dirty look at me, and then stalked back up as stiff as a poker. Her bonnet was on her head.”
+
+“You don’t know who she was, I suppose?”
+
+“That and I don’t, sir. She looked like she might be a housekeeper.”
+
+“She probably was. By the way, O’Brian, just what was it the medical examiner told the boys?”
+
+===Chinese===
+“当真？”瓦尔考中尉彬彬有礼地作出一副惊愕之态。
+
+“千真万确，中尉——他只让他们给自己拍了一两张闪光灯照片，除此之外一概免谈。”
+
+“那你就是那只多嘴的小鸟儿了，奥布赖恩？”
+
+“我是哪只什么，中尉？”
+
+“闪光灯一闪的时候，你是不是在他左肩头那边‘啾啾’叫了两声？”
+
+“噢，先生，瞧您说的，我确实把门开了那么一小道缝儿。我正跟那帮小子解释呢，说没您发话他们无论如何也进不来，就在那会儿法医走了过来，听见说话声，便到外头去安抚他们了。”
+
+“一位舍身喂狮子的现代殉道者。除了这场茶话会之外，奥布赖恩，底下还出过什么事没有？”
+
+“一桩也没有，先生。”
+
+“有仆人在附近晃悠过吗？”
+
+“只有一个穿黑衣的老太婆，七尺高，少一寸都不止。她下楼梯下到一半，恶狠狠地瞪了我一眼，就僵直得跟拨火棍似的，转身又上了楼。她头上戴着一顶软帽。”
+
+“我猜你不知道她是谁？”
+
+“正是不知道，先生。瞧那模样，倒像是这家的管家。”
+
+“多半就是。顺便问一句，奥布赖恩，法医到底跟那帮小子说了什么？”
+
+===Original===
+“Lieutenant, I could make neither the head nor the tail out of it. I’d been telling them myself that the boss upstairs was dead and that foul play was suspected, and they were hot after the medical examiner for a further word, and I’m damned if he didn’t give it to them.”
+
+“What was the word, O’Brian?”
+
+“Indeed and it sounded like crinoline, sir—the stuff the missus do be talking about in old dresses.”
+
+“Was that all he said?”
+
+“It was enough, sir. ‘Crinoline,’ said he, and looked very wise at that. Then he added, ‘For the present, boys, no more,’ and off they scampered like the devil in person was after them.”
+
+“All right, O’Brian. Just stick where you are.”
+
+===Chinese===
+“中尉，我听得丈二和尚摸不着头脑。我刚自个儿跟他们说过，楼上那位东家已经死了，疑为谋财害命，他们还死缠着法医，非要再讨一句话不可，妈的，他还真就给了他们一句。”
+
+“是哪一句，奥布赖恩？”
+
+“听着像是‘克里诺林’，先生——就是太太们谈老式衣裳时常说的那种料子。”
+
+“他就说了这一句？”
+
+“这一句就够了，先生。‘克里诺林，’他说，那神气煞有介事、深不可测。接着他又添了一句：‘眼下就这些，小伙子们。’于是他们撒腿就跑，活像魔鬼亲自在屁股后头撵着似的。”
+
+“行了，奥布赖恩。你就在原地守着。”
+
+===Original===
+Lieutenant Valcour wandered around the entrance hall but encountered, beyond his own and the medical examiner’s, no hat. He knew that Dr. Worth’s was still upstairs where the doctor had left it in Endicott’s bedroom. He found the cupboard Mrs. Endicott had referred to. There was no hat. The subject was becoming a fixed idea. It was growing increasingly believable that the attacker had taken the hat and worn it out of the house. But why should the attacker leave the house? And what was the matter with the attacker’s own hat? Time, if not Endicott himself, would have to tell.
+
+From a reception room opening off the entrance hall he caught the murmur of Dr. Worth’s and the medical examiner’s voices in consultation. He passed the door indifferently and went upstairs.
+
+===Chinese===
+瓦尔考中尉在门厅里踱了一圈，可除了他自己和法医的帽子之外，再没撞见第三顶。他知道沃思医生那顶还在楼上——医生把它留在了恩迪科特的卧室里。他找到了恩迪科特夫人提到过的那个衣橱。里面没有帽子。这件事渐渐成了盘踞心头的执念。他越发愿意相信：是凶手拿走了那顶帽子，戴着它走出了这幢房子。可凶手为什么要离开房子？凶手自己的那顶帽子又出了什么问题？这个问题，倘若不是恩迪科特本人，就只能让时间来作答了。
+
+从门厅一侧开门进去的接待室里，他听见沃思医生与法医正低声商议的咕哝。他从那扇门前漠然走过，上楼去了。
+
+===Original===
+… an old dame in black, seven foot tall if she was an inch. Her bonnet was on her head.
+
+… and her bonnet, Lieutenant Valcour repeated softly to himself, was on her head.
+
+He continued on up a second flight of stairs to the third floor. A door toward the end of the hall was open, and light flooded out through the doorway. He walked to it and looked in.
+
+A tall, thin woman sat on a chair before a grate in which some coals burned bleakly. She was unbelievably gaunt—her silhouette a pencil, rigidly supporting an austere face beneath a smooth inverted cup of steel gray hair. Black taffeta sheathed her, tightly pressing against flat narrow planes, and smoothly surfacing two pipelike arms that ended in the tapering, sensitive hands of an emotional ascetic.
+
+===Chinese===
+……一个穿黑衣的老太婆，七尺高，少一寸都不止。她头上戴着一顶软帽。
+
+……她头上，瓦尔考中尉暗自轻轻重复了一遍，戴着一顶软帽。
+
+他继续登上第二段楼梯，上了三楼。走廊尽头附近一扇门敞着，灯光从门里倾泻而出。他走到门口朝里望去。
+
+一个高高瘦削的女人坐在椅上，面前的炉栅里，几块煤正惨淡地燃着。她瘦得令人难以置信——剪影像一根铅笔，笔挺地撑起一张严峻的脸，脸上一顶钢灰色头发倒扣如光滑的圆杯。黑色塔夫绸紧裹着她，把她那些扁平狭窄的棱角紧紧包住，又平平地覆出两条管子似的手臂，末端是那一双渐细而敏感的手——一个感情丰富的苦行僧才有的那种手。
+
+===Original===
+Lieutenant Valcour rapped on the door jamb.
+
+The woman did not start. Her head alone turned and faced him, and her eyes were a contradiction of nature—black planets glowing coldly in a sky of white.
+
+“Pardon me, I am Lieutenant Valcour of the police. Are you, by any chance, the housekeeper?”
+
+Her voice was of New England—low almost to huskiness, a trifle harsh, and completely stripped of all nuances.
+
+“Yes, Lieutenant. I am Mrs. Siddons.”
+
+“May I come in? Thank you—please don’t get up. I’ll only stay a minute or two, if you don’t mind.”
+
+He took a chair and placed it before the fireplace beside her own. He sat down and did nothing beyond observing obliquely for a moment the curiously artificial placidity of Mrs. Siddons’s clasped hands.
+
+===Chinese===
+瓦尔考中尉叩了叩门框。
+
+那女人并未受惊。只有头转过来，正对着他，她的双眼简直是大自然的一个悖论——漆黑的行星，在一片白色的天穹里冷冷发光。
+
+“打扰了，我是警察局的瓦尔考中尉。您莫非就是这家的管家？”
+
+她的口音是新英格兰那片的——低得近乎沙哑，略带几分粗粝，所有细微的抑扬都被剥得干干净净。
+
+“是的，中尉。我是西登斯太太（Mrs. Siddons）。”
+
+“我可以进来吗？谢谢——请别起身。您要是不介意，我只待一两分钟。”
+
+他搬过一把椅子，放在壁炉前、她自己那把椅子旁边。他坐下，除此之外什么也没做，只是斜着眼端详了片刻，端详西登斯太太那双交握的手上一种古怪而刻意的平静。
+
+===Original===
+“There is no use in questioning me, Lieutenant, because I have nothing to say.”
+
+Her tone was the chill clear winds that sweep the rigorous mountains of Vermont.
+
+Lieutenant Valcour warmed his hands before the lazy coals and smiled amiably. “And I,” he said, “have absolutely nothing to ask.”
+
+“That is a lie.”
+
+There was nothing abusive in the remark. It was simply a statement of fact, coldly, dispassionately pronounced by the remarkable pencil dressed in black who spired beside him. Lieutenant Valcour was shocked into a nervous laugh. He discarded his mask of indifference and stared at Mrs. Siddons openly and with complete interest. Not planets, her eyes—rather were they banked fires beneath whose ash hot coals smouldered deeply.
+
+===Chinese===
+“盘问我没有用的，中尉，因为我无话可说。”
+
+她的语调，是佛蒙特那严酷群山间席卷而过的清冽寒风。
+
+瓦尔考中尉在那几块慵懒的煤前烤了烤手，和蔼地笑了笑。“而我呢，”他说，“根本没什么要问的。”
+
+“这是谎言。”
+
+这话里没有任何辱骂的意味。它不过是一句事实的陈述，由他身边那位一袭黑衣、笔直如笋的非凡人物冷冷地、不动声色地说了出来。瓦尔考中尉被震得神经质地笑了一声。他索性褪下那副淡漠的面具，公然且兴致勃勃地凝视起西登斯太太来。她的眼睛不是什么行星——倒更像是封了炉的余火，灰烬之下，灼热的煤块正深深入眠。
+
+===Original===
+“I shouldn’t wonder,” he said, “but that your forbears came from Salem.”
+
+A look of interest stirred sleepily in the coals.
+
+“Why so, sir?”
+
+“Because there’s a look of witch-burning in your eyes.”
+
+Mrs. Siddons gestured a slow negation.
+
+“I would never abrogate the rights of God.”
+
+“But you would approve, Mrs. Siddons.”
+
+“I would *rejoice*, sir, in the crushing out of any evil or”—her tone became implacably stern—“of any evil thing.”
+
+“Or even of a human being?”
+
+Her look did not waver.
+
+“Yes, Lieutenant—or even of a human being.” She went on steadily and unemotionally. Her words were fragments of stone chipped from some elemental quarry of granitelike conviction and harsh purpose. “That is why you find me dry-eyed, sir, in spite of the tragedy which has been visited upon this house.”
+
+===Chinese===
+“我倒也不奇怪，”他说，“您的先辈没准儿是从塞勒姆来的。”
+
+煤火里有一种兴味，慵懒地翻动了一下。
+
+“这话怎么说，先生？”
+
+“因为您眼里有一种烧女巫的神情。”
+
+西登斯太太缓缓做了一个否定的手势。
+
+“我绝不会僭越上帝的权柄。”
+
+“可您会赞同，西登斯太太。”
+
+“我会*欢欣*，先生，为任何邪恶被碾碎”——她的语调变得不容分说的冷峻——“或任何邪物被碾碎。”
+
+“乃至是一个人？”
+
+她的目光纹丝不动。
+
+“是的，中尉——乃至是一个人。”她平静而不动声色地继续说下去。她吐出的字句，是从某种花岗岩般的信念与峻厉意志所构成的原始采石场上，一下下凿下来的碎石片。“正因如此，先生，您才见我眼眶干涸——纵然这宅子里已经降临了一场惨祸。”
+
+===Original===
+Lieutenant Valcour felt that there was a catch in it somewhere. If she held Endicott’s condition in the light of a tragedy then she scarcely regarded his death as an act of vengeance on the part of her unquestionably inflexible god.
+
+“Tragedy?” he repeated softly.
+
+“A tragedy, sir, for blinded eyes.”
+
+He hoped that she wasn’t going to be allegorical. He endeavoured to interpret. “It is hard on Mrs. Endicott,” he said.
+
+For a moment he thought she was going to melt. “That poor young thing,” she said, and her voice fringed on unaccustomed softnesses. “That sweet young child of beauty—what a bitter ending for the journey of her tormented heart.”
+
+He stepped delicately out upon the fragile ice. “But she’s really better off, don’t you think?”
+
+“She will never know to the full the fortune of her release.” Mrs. Siddons’s incredibly thin body was suddenly shaken with passion as she added, “From that hateful—that filthy beast.”
+
+===Chinese===
+瓦尔考中尉觉得这话里某处藏着一个扣儿。倘若她把恩迪科特的处境视为一桩惨祸，那她就不大会把他的死，看作她那位无可争辩地冷峻无情的上帝所施的报应。
+
+“惨祸？”他轻声重复。
+
+“对蒙蔽的眼睛而言，是一桩惨祸，先生。”
+
+他暗自盼着她别往寓言那条路上走。他竭力去解读这话。“这桩事对恩迪科特夫人是够受的。”他说。
+
+有那么一瞬间，他以为她要软下来了。“那可怜的年轻人，”她说，嗓音触到了几缕她素所没有的柔软。“那美貌的、可爱的年轻孩子——她那颗备受折磨的心所走的那趟旅程，竟是这样一个苦涩的结局。”
+
+他小心翼翼地踏上了那层薄冰。“可她其实倒好了些，不是吗？”
+
+“她永远不会充分知道自己这一遭解脱是多大的福分。”西登斯太太那瘦得难以置信的身躯，忽然被一阵激愤撼动，她紧接着说：“从那个可恨的——那个肮脏的畜生手里解脱出来。”
+
+===Original===
+“Oh, come, Mrs. Siddons—no man is quite as bad as all that.”
+
+Her eyes blazed with the heat of a strange malevolence. “You didn’t know him, Lieutenant, as we did.”
+
+“‘We,’ Mrs. Siddons?”
+
+“Myself, sir, and the servants under my charge.”
+
+“You found him disagreeable—overbearing?”
+
+Mrs. Siddons stared fixedly at the coals, as if finding in their vibrant reds some adequate illustration of her angered thoughts. “I found him such a man, Lieutenant, that I am glad to know that he is dead.”
+
+“But you see, Mrs. Siddons, he isn’t dead.”
+
+He thought for a minute that she was going to faint and instinctively leaned forward to support her. She stood up unsteadily but refused the offer of his hands.
+
+“If you will pardon me, sir, I believe I will lie down. There has naturally been a certain strain—a—”
+
+She bowed and found her way to a door that led into an inner room. Lieutenant Valcour listened for a moment at its panels after she had closed it.
+
+He could not determine whether the muffled sound he heard was of peculiar laughter or a sob.
+
+===Chinese===
+“哎，得了吧，西登斯太太——再坏的人也不至于坏到那步田地。”
+
+她的眼里燃起一种古怪恶意的炽热。“您是不曾了解他的，中尉，不像我们这样了解他。”
+
+“‘我们’，西登斯太太？”
+
+“我本人，先生，还有我手下管着的那些仆人。”
+
+“您是觉得他惹人厌——专横跋扈？”
+
+西登斯太太直勾勾地盯着那几块煤，仿佛要从它们那跳动的红光里，为自己的愠怒寻到某种恰如其分的写照。“我看他就是这样一个人，中尉，所以我一得知他已死了，便觉欣慰。”
+
+“可您瞧，西登斯太太，他并没有死。”
+
+有一刻，他以为她要晕过去，本能地俯身去扶。她摇摇晃晃地站起来，却推开了他伸过来的手。
+
+“请您见谅，先生，我想躺一躺。自然难免有几分紧张——一种——”
+
+她躬了躬身，摸索到一扇通往内室的门，走了进去。她把门关上之后，瓦尔考中尉在门板外驻足倾听了片刻。
+
+他分辨不出自己听见的那声闷响，究竟是一阵古怪的笑，还是一声啜泣。
+
+## VIII 11:28 p.m.—Mrs. Endicott Screams / 八 晚十一时二十八分——恩迪科特夫人尖叫
+
+===Original===
+The tangents and the bypaths were beginning to increase. Lieutenant Valcour tabulated them as he went thoughtfully down the stairs and along the corridor toward Endicott’s room: Mrs. Endicott herself, and the Spartan Mrs. Siddons—both had been partially explored; Roberts, with her astonishing glance that had hinted so definitely at revelations. Then what of Marge Myles? And what of the unknown man with whom Mrs. Endicott, that afternoon, had taken tea? He opened the door to Endicott’s room and went in.
+
+Preparations for the operation were practically complete. Dr. Worth and the medical examiner were beside the bed, and hovering near them were two trained nurses in uniform—middle-aged, competent women, starched and abstract looking, moving a bit aloofly in their private world which was so concisely separated from the sphere of laymen.
+
+Cassidy, who seemed bleaker than ever, still stiffly occupied the chair near the doorway. He continued to inspect with an almost feverish interest an unsullied expanse of white ceiling above his head.
+
+===Chinese===
+那些横生的枝节与岔路，正变得越来越多。瓦尔考中尉一边若有所思地下楼、沿着走廊走向恩迪科特的房间，一边在心里逐一列出清单：恩迪科特夫人其人，还有那位斯巴达式的西登斯太太——这两个他都只摸到了一点边；罗伯茨，她那惊人的一瞥，分明暗示着某种将要吐露的隐情。那么玛吉·迈尔斯呢？还有那天下午与恩迪科特夫人一同喝茶的那个陌生男人，他又算怎么回事？他推开恩迪科特房间的门，走了进去。
+
+手术的准备工作已基本就绪。沃思医生和法医守在床边，在他们身侧忙前忙后的，是两名身穿制服的训练有素的护士——两个中年、能干的女人，浆洗得挺括，神情抽象疏淡，带着几分超然地走动在她们那个与外行人泾渭分明的小天地里。
+
+卡西迪（Cassidy）神情似乎比先前愈发冷峻，仍僵直地占着门口附近那把椅子。他继续以近乎狂热的兴致，审视着头顶上方那片纤尘不染的白色天花板。
+
+===Original===
+Lieutenant Valcour seated himself on the corner of a long mahogany chest that was placed before the window farthest from the bed and gravely watched Dr. Worth. He began to feel a little sickish and hoped that he wasn’t going to make an ass of himself and faint. He had witnessed any number of accidents and stabbings, but had never been present at an operation, and it worked on his nerves. Even if Endicott weren’t dead, he certainly looked it. Suspended animation and catalepsy were all right as figures of speech, but the human illustration was rather ghastly. Lieutenant Valcour felt justified in believing that he knew his corpses. He wondered why Dr. Worth was delaying—hesitating—no, bending over now, and in his hand, ready to give the injection of adrenaline into the cardiac muscles, was …
+
+The response was immediate.
+
+With the aid of the stethoscope Dr. Worth heard Endicott’s heart throbbing again, growing steadily stronger. Quite noticeably beneath the bright white lights a faint flush started to run through Endicott’s skin. Lieutenant Valcour saw it, and he moistened with his tongue the dry pressed surface of his lips.
+
+===Chinese===
+瓦尔考中尉在一个长条红木箱子的角上坐下——那箱子摆在离床最远的那扇窗前——他神情凝重地注视着沃思医生。他开始觉得有点犯恶心，只盼自己别出洋相昏过去。形形色色的车祸、刺伤他见过无数，却从未在旁目睹过一场手术，这叫他神经一直受着煎熬。纵然恩迪科特没死，他看上去也确确实实是一副死相。“假死”和“僵直性昏厥”当作修辞来说固然无碍，可落到活人身上作演示，未免有些触目惊心。瓦尔考中尉自忖有充分的理由相信自己还是识得尸体的。他纳闷沃思医生为何拖延——犹豫——不，此刻已经俯下身去了，而在他手中，正准备把肾上腺素注入心肌的，是……
+
+反应立竿见影。
+
+借助于听诊器，沃思医生听见恩迪科特的心脏重新搏动起来，并且一下比一下有力。在那片亮白的灯光下，一缕淡淡的红润开始流过恩迪科特的皮肤，清晰可辨。瓦尔考中尉看在眼里，伸出舌头，润了润自己那干涸紧绷的嘴唇。
+
+===Original===
+Dr. Worth straightened up and handed the stethoscope to the medical examiner. “Endicott lives,” he said.
+
+No one had noticed Mrs. Endicott standing in the doorway. No one had even noticed that the door was open. It was her terrific scream, her dropping to the floor, that shocked everyone into instant awareness of her presence. Dr. Worth nodded to one of the nurses. With her aid he lifted Mrs. Endicott and carried her from the room. Everyone else remained quite literally spellbound, still chained within the influence of that extraordinary scream. It didn’t seem more than a second or two before Dr. Worth returned. He went directly to Lieutenant Valcour.
+
+“I have given Mrs. Endicott a narcotic that will keep her quiet for the night,” he said. “It was outrageous—her being here. That guard at the door should have seen to it that it was kept closed.”
+
+===Chinese===
+沃思医生直起身，把听诊器递给法医。“恩迪科特活过来了。”他说。
+
+谁也没有发觉恩迪科特夫人就站在门口。甚至谁也没有发觉那扇门是开着的。是她那声骇人的尖叫，是她瘫倒在地，才把在场所有人猛然震醒，意识到她就在那里。沃思医生朝其中一名护士点了点头。在那名护士的协助下，他把恩迪科特夫人抱起，将她抱出了房间。余下众人当真如中了定身法一般，仍被那声非同寻常的尖叫所钳制，动弹不得。仿佛也只过了一两秒钟，沃思医生便回来了。他径直走向瓦尔考中尉。
+
+“我给恩迪科特夫人打了一针镇静剂，能让她这一夜安生。”他说，“她出现在这里——简直岂有此理。门口那个守卫本该盯紧，让这扇门一直关着才是。”
+
+===Original===
+“Most outrageous, Dr. Worth. I believe all of us were hypnotized by watching you.”
+
+“And I don’t care what the law is, she can’t be questioned or disturbed in any way at all until I say so.”
+
+“But that *is* the law, Doctor. You are quite within your rights to dictate concerning your patient.”
+
+“I don’t want to dictate. I’m just as willing as anybody to have the criminal side of this mess cleared up, if there is a criminal side.”
+
+“Endicott would hardly have crawled into a cupboard to have a stroke, would he, Doctor?”
+
+“No.” Dr. Worth’s intelligent eyes stared speculatively at Lieutenant Valcour for a minute. “Not unless he’d hidden in there to overhear something, and did overhear something that gave him a stroke,” he said.
+
+===Chinese===
+“确实岂有此理，沃思医生。我想我们大伙儿都给您那一手给看入迷了。”
+
+“我不管法律是怎么规定的，只要我还没发话，她就既不能被盘问，也不能以任何方式被打扰。”
+
+“可这恰恰*就是*法律呀，医生。关于您的病人，您完全有权发号施令。”
+
+“我并不想发号施令。这桩烂摊子倘若当真有刑事犯罪的成分，我也和任何人一样巴不得它水落石出。”
+
+“恩迪科特总不致于自己爬进衣橱里去中风吧，您说是吗，医生？”
+
+“不至于。”沃思医生那双聪敏的眼睛，揣度地盯着瓦尔考中尉看了一瞬。“除非他本是藏进去偷听什么，结果真偷听到了什么，才中风的。”他说。
+
+===Original===
+The cesspool, Lieutenant Valcour decided, was beginning to show strange depths within its depth. The medical examiner came over and joined them. He complimented Dr. Worth briefly on the success of his operation, assured Lieutenant Valcour that the homicide chief would be given a full report of Endicott’s recovery, and presumed that from now on the case would be left in Lieutenant Valcour’s hands. Lieutenant Valcour would deal with whatever charges of robbery or assault might develop from it. He said goodbye and left the room, with the fullest intention of going right straight home to bed; and so he promptly did, as soon as he had made the promised report to Andrews.
+
+Dr. Worth pointedly raised his eyebrows. “Then there will be charges, Lieutenant?”
+
+“That will depend largely upon Endicott, Doctor. As he is now revived he will tell us himself who attacked him, or the nature of the circumstance that gave him the shock.”
+
+“I trust so.”
+
+“There isn’t any doubt, is there?”
+
+===Chinese===
+这潭污水，瓦尔考中尉断定，正在它那深不见底之中，露出几重古怪的层次来。法医走过来，加入了他们。他简短地向沃思医生致意，称道他手术成功，又向瓦尔考中尉保证，凶杀科科长将收到一份关于恩迪科特复苏的完整报告，并设想从今往后这桩案子便交由瓦尔考中尉全权处理。日后若由此生出什么抢劫或人身侵害的指控，概由瓦尔考中尉处置。他说了声告辞便离开了房间，满心打算径直回家睡觉；他也确实这么做了——一俟向安德鲁斯（Andrews）作了所承诺的报告，便立马照办。
+
+沃思医生意味深长地扬了扬眉。“那么说，是要立案起诉了，中尉？”
+
+“这在很大程度上取决于恩迪科特本人，医生。他既已苏醒，自会亲口告诉我们，是谁袭击了他，又或者，是何种性质的变故给了他这一惊。”
+
+“但愿如此。”
+
+“这还有什么可怀疑的吗？”
+
+===Original===
+Dr. Worth grew expansive. “Certainly there is a doubt,” he said. “While it is true that Endicott has been revived, it is impossible to state definitely that he will recover consciousness. And even granting that he should recover consciousness, there is also a chance that he might prefer not to make any statement at all. What would you do then, Lieutenant?”
+
+“Fold my tents, Doctor, and fade away.”
+
+Dr. Worth looked down a long straight nose for a minute at tips of low patent-leather shoes. “And if Endicott does not recover consciousness,” he said softly, “what will you do then?”
+
+“You’ll be surprised at the number of things I will do then.”
+
+Dr. Worth’s eyes, surfeited with patent leather, snapped up sharply. “I must impress on you that Mrs. Endicott is not to be disturbed,” he said.
+
+“She won’t be, Doctor.”
+
+===Chinese===
+沃思医生来了谈兴。“怀疑自然是有的，”他说，“恩迪科特固然已被救醒，却没法断言他一定能恢复意识。退一步说，就算他恢复了意识，也还有这样的可能——他宁肯不作任何陈述。到那时您又当如何，中尉？”
+
+“那我就卷起帐篷，医生，悄然退场。”
+
+沃思医生顺着一只又长又直的鼻梁，垂眼盯了一会儿自己那双低帮漆皮鞋的鞋尖。“倘若恩迪科特始终未能恢复意识，”他轻声说，“您那时又当如何？”
+
+“到那时我要做的事之多，准叫您大吃一惊。”
+
+沃思医生那双看饱了漆皮的眼睛，倏地锐利地一抬。“我必须向您强调，恩迪科特夫人不得受到任何打扰。”他说。
+
+“她不会被打扰的，医生。”
+
+===Original===
+“Nurse Vickers, who helped me into her room with her, is going to stay with Mrs. Endicott all night. Two day nurses will come in the morning: one for her, if necessary, and surely one for Endicott. I need scarcely impress upon you the seriousness of *his* condition.” Dr. Worth made a gesture of irritated bewilderment. “I wish I knew him more intimately—who his friends are, I mean.”
+
+“He never talked with you about them?”
+
+“Never. He seems an unusually reticent man, with an almost abnormally developed feeling for privacy concerning his intimate affairs.” Dr. Worth’s manner grew definitely severe. Mentally, he wagged a finger under Lieutenant Valcour’s nose. “He mustn’t have any further shock. There must be nothing, absolutely nothing that will shock him when, and if, he regains consciousness.” He directed his attention momentarily to the nurse. “Get those shades back on the lamps, please, Miss Murrow, and turn out the ceiling lights. And now, Lieutenant, to continue about Endicott. As she is under the influence of the narcotic I gave her, it is out of the question that his wife be here. I wish she could be. I want the first person he sees to be someone he knows—loves. His mind, you see, will pick up functioning at the precise second where it left off—at least, such is my conclusion.”
+
+“And that was one of shock.”
+
+“Yes, Lieutenant, evidently one of shock or of great fear. We cannot overestimate the importance of getting him past it safely. Personally, I shall sleep here in the house tonight, and Nurse Murrow will call me if Endicott shows any signs of coming to. That may not be before morning. I hope so, in a way, as the effect of the narcotic will have worn off by then, and Mrs. Endicott can be in here with him.”
+
+===Chinese===
+“扶我送她回房间的维克斯小姐，今夜会整宿守着恩迪科特夫人。明早会来两名日班护士：一名照看她——如有必要——另一名必定是照看恩迪科特的。*他*病情之严峻，我无须再向您多加强调。”沃思医生做了一个又恼又惑的手势。“我真希望对他能更知根知底些——我是说，他都有哪些朋友。”
+
+“他从未与您谈起过吗？”
+
+“从未。他这人似乎格外寡言，对涉及自己私事的那份隐私感，几乎到了一种近乎反常的发达地步。”沃思医生的语气明显严厉起来。在心里，他朝着瓦尔考中尉的鼻子竖起了警告的手指。“他绝不能再受任何刺激。在他恢复意识的那一刻——倘若他能恢复的话——绝不能有任何事、任何事都绝不能惊动他。”他一时把注意力转向护士。“默罗护士，请把那几盏灯的灯罩重新罩上，把天花板的灯关掉。那么，中尉，我们接着说恩迪科特的事。她既已受我所打镇静剂的影响，他的妻子便不可能守在这里。我倒巴不得她能。我希望他睁眼所见的第一个人，是他认识的——他所爱的。您要知道，他的意识会从他中断的那一秒精确地继续运转——至少，我是这样推断的。”
+
+“而那一秒，正是受了惊吓的一秒。”
+
+“是的，中尉，显然是惊吓，又或者是巨大的恐惧。能否助他平安越过这一关，其重要性怎么估计都不为过。就我个人而言，今夜我会睡在这宅子里，若恩迪科特有任何苏醒的迹象，默罗护士会叫我。那也许要等到早晨了。从某种角度说，我倒希望如此，因为届时镇静剂的药效已经过去，恩迪科特夫人便可进来陪在他身边。”
+
+===Original===
+“One of the servants might know of some friend,” Lieutenant Valcour suggested. “I take it you would like a friend to sit here with him during the night?”
+
+Dr. Worth was emphatic. “It is almost a necessity that there should be. The mental and nervous viewpoints, you see, predominate in the case.”
+
+“There is just one thing that I would like to arrange, too, Doctor.”
+
+“Yes?”
+
+“I want to keep a couple of men posted all night in the bathroom. They can sit on chairs just inside the doorway there, where they can watch the bed, but where Endicott can’t see them. He need never know they are there.”
+
+“What on earth would be the need for that?”
+
+===Chinese===
+“仆人里也许有人知道他哪位朋友，”瓦尔考中尉提议道，“我想，您是希望夜里能有位朋友在此陪他坐着吧？”
+
+沃思医生语气坚定。“这几乎是必不可少的。您瞧，这一案里，心理与神经的层面才是主导。”
+
+“我也正有一件事想安排一下，医生。”
+
+“什么事？”
+
+“我想在浴室里彻夜派两个人守着。他们可以坐在门里侧的椅子上，从那儿能盯着这张床，可恩迪科特却瞧不见他们。他根本不必知道他们在那里。”
+
+“这究竟所为何需？”
+
+===Original===
+“Why, it’s quite simple, Doctor. When Endicott comes to he will be in a position to tell us who gave him the shock—a shock sufficient almost to kill him—one which would have killed him if we hadn’t found him tonight—and if,” he added thoughtfully, “Mrs. Endicott hadn’t had her suspicions.”
+
+“But why the men in the bathroom?”
+
+“Because I don’t want to take any chances of there being a repetition before Endicott makes his statement.”
+
+Dr. Worth pursed his lips and looked very wise indeed. “I see,” he said. “I see. You are afraid that the same person might get at him again and, well, silence him before he could talk.”
+
+“Something like that, Doctor.” Lieutenant Valcour became courteously formal. “As the physician in charge of this case, sir, have you any objection to my stationing the two men in the bathroom?”
+
+“Providing Endicott isn’t able to see them and won’t be disturbed by them in any way at all.”
+
+“Then that’s settled. You’ll have a nurse in here all the time, I suppose?”
+
+“Naturally.”
+
+“Then I’m going to ask her to keep this hall door locked on the inside. She can open it if anyone knocks, and my men will keep their eyes on whoever comes in.”
+
+“The precautions seem extraordinary, Lieutenant.”
+
+“And so does the case. I’ll go downstairs now and try to find out something from the servants about his friends. I’ll tell them, if you like, about your staying here, in case there is anything that has to be got ready.”
+
+“Thank you, Lieutenant.”
+
+“Not at all, Doctor.”
+
+===Chinese===
+“怎么，这事再简单不过了，医生。等恩迪科特醒过来，他便能够告诉我们是谁给了他这一惊——一惊之重，几乎要了他的命——若不是今夜我们及时找到他，这一惊便真要了他的命——还有，倘若，”他若有所思地添了一句，“恩迪科特夫人没有起疑的话。”
+
+“可在浴室里派人，又是为何？”
+
+“因为我不想冒任何风险——在恩迪科特作出陈述之前，再发生一次同样的事。”
+
+沃思医生抿了抿嘴，一副煞有介事、深谋远虑的神情。“我明白了，”他说，“我明白了。您是担心，那个人有可能再度接近他，嗯，在他开口之前就让他永远噤了声。”
+
+“差不多就是这个意思，医生。”瓦尔考中尉变得彬彬有礼而公事公办起来。“作为本案的主治医师，先生，您可反对我把这两个人安在浴室里？”
+
+“只要恩迪科特瞧不见他们，也绝不会被他们以任何方式打扰，我便无异议。”
+
+“那就这么定了。您这里会一直有护士守着，我估摸着？”
+
+“那自然。”
+
+“那么我就去请她把这扇通走廊的门从里头锁上。有人敲门她可以开，而我的人则会盯紧每一个进来的人。”
+
+“这些防范未免太过周章了，中尉。”
+
+“这桩案子也未免太过蹊跷了。我这就下楼，设法从仆人那里打听些他朋友的事。您要是愿意，我便顺道把您要留宿的事告诉他们，免得到时候有什么要预备的。”
+
+“有劳您了，中尉。”
+
+“不必客气，医生。”
+
+===Original===
+Lieutenant Valcour went outside. He found the maid Jane in the hallway, seated on a chair near the stairs, trembling. A tray with an empty glass was on the floor beside her. She saw him, picked up the tray, and stood up.
+
+“I’m that upset, sir,” she said, “*that* upset.”
+
+“Something has startled you?”
+
+“Startled! Glory be, sir—what with this bringing back of the dead and the missus gone into a coma—if it wasn’t for them three cops at the downstairs doors I’d be out of this house this minute, and so would the rest of us, too.”
+
+“How many of the ‘rest of you’ are there?”
+
+“Sure and including the housekeeper there’s eight of us, sir.”
+
+The Endicotts, Lieutenant Valcour was now quite certain, must be multimillionaires.
+
+“All women?”
+
+“Except for the houseman and chauffeur.”
+
+“And do they sleep in the house?”
+
+“The chauffeur does not, sir. He has an apartment for himself and his wife and his three-year-old child, named Katie, over the garage in East Sixty-sixth Street, sir.”
+
+===Chinese===
+瓦尔考中尉走了出去。他在走廊里看见女佣简，正坐在楼梯附近的一把椅子上，浑身发抖。她身旁的地上放着一只托盘，上面是一只空玻璃杯。她看见他，端起托盘，站起身来。
+
+“我都吓坏了，先生，”她说，“*吓*坏了。”
+
+“有什么事惊着您了？”
+
+“惊着了！老天爷呀，先生——又是这把死人往活里救，又是太太昏死过去——要不是楼下三道门都有警察守着，我这一刻早就从这宅子里跑出去了，我们一干人也都跑光了。”
+
+“你们这‘一干人’有多少？”
+
+“可不是嘛，连管家算在内，我们一共八个人，先生。”
+
+恩迪科特夫妇，瓦尔考中尉此刻十分笃定，必是家资巨万的大富翁。
+
+“都是女佣？”
+
+“除开男仆和司机，都是。”
+
+“他们都睡在这宅子里吗？”
+
+“司机不住这儿，先生。他和他的太太，还有他三岁的孩子凯蒂（Katie），在东六十六街车库楼上有一套自家的公寓，先生。”
+
+===Original===
+“Have all of you been in service here a long time?”
+
+“Indeed and we haven’t, sir—except for Roberts and the housekeeper. I’ve been here a month myself, and the rest of us not more than two or three.”
+
+“And Roberts has been Mrs. Endicott’s maid for the past several years, say?”
+
+“And sure and ever since she landed here from England, sir.”
+
+“Roberts is an Englishwoman?”
+
+“Hold your whisht, sir, and I’ll tell you that she’s of the aristocracy, no less.”
+
+Lieutenant Valcour considered this gravely. It was not improbable. Many English families were utterly wrecked financially by the war, and the children had scattered whither they could, like sparrows, in search of bread. “You’re sure of this?” he said.
+
+“And indeed it is common knowledge, sir. The housekeeper herself, it was, who told me.”
+
+===Chinese===
+“你们大家都在这儿做事很久了吗？”
+
+“哪里哪里，先生——除了罗伯茨和管家。我自个儿才来了一个月，其余的人也至多两三个月。”
+
+“那么罗伯茨是恩迪科特夫人的贴身女佣，已有好些年了吧？”
+
+“可不是嘛，自打她从英国来到这儿起，就跟着夫人了，先生。”
+
+“罗伯茨是英国人？”
+
+“您且别声张，先生，我跟您说，她还是贵族出身呢，货真价实。”
+
+瓦尔考中尉郑重地思忖着这话。这倒也并非不可能。战事使许多英国家庭在经济上彻底倾覆，家中的儿女便如麻雀一般，四散到各处去谋一口饭吃。“这话当真？”他说。
+
+“千真万确，先生，这是尽人皆知的事。就是管家她老人家亲口告诉我的。”
+
+===Original===
+Lieutenant Valcour switched suddenly. “I wonder whether you could tell me who Mr. Endicott’s intimate friends were,” he said.
+
+“Well, sir, there’s quite a few people have called on the madam off and on, and a few on Mr. Endicott, too. I couldn’t say, though, as to just how intimate.”
+
+“But didn’t he ever discuss his friends?”
+
+“Not before me, sir. I’m one of the downstairs girls. Perhaps Roberts would know. She’s often in the room with the madam and Mr. Endicott even when the pair of them is quarrelling that hard that—Glory be to—”
+
+“Tut, tut,” said Lieutenant Valcour gently. “Married couples are always quarrelling together. There’s nothing unusual in that.”
+
+“Indeed and there ain’t.”
+
+“I wonder whether you’d ask Roberts to come out here and see me.”
+
+“I will, sir.”
+
+“Oh—and will you also tell whoever has to know about it that Dr. Worth plans to stay here all night? And then let him know, please, where he is to sleep.”
+
+“Yes, sir.”
+
+===Chinese===
+瓦尔考中尉陡然一转话头。“不知您能否告诉我，恩迪科特先生都有哪些至交好友？”他说。
+
+“这个嘛，先生，时不时来登门拜访太太的人倒着实不少，来拜访先生的也有几位。不过要说有多亲近，我可就说不上来了。”
+
+“可他难道从不谈起自己的朋友？”
+
+“当着我的面可没有，先生。我是楼下做事的女佣。也许罗伯茨会晓得。她时常在太太和先生所在的房里伺候，哪怕这两口子吵得再凶再——老天爷——”
+
+“得啦，得啦，”瓦尔考中尉温和地说，“做夫妻的，哪有不拌嘴的。这算不得什么稀奇。”
+
+“可不是，先生，算不得稀奇。”
+
+“麻烦您去请罗伯茨出来一趟，见一见我，可好？”
+
+“好的，先生。”
+
+“噢——还有，麻烦您也告诉一声该知道的人，沃思医生打算在此留宿一整夜？然后再告诉他，他夜里睡在哪里。”
+
+“是，先生。”
+
+===Original===
+Jane went to the door of Mrs. Endicott’s room and knocked. Nurse Vickers opened it and stepped halfway out, blocking the entrance. Their voices were too low for Lieutenant Valcour to hear, but he saw the nurse retreat into the room, caught an affirmative nod from Jane, and presently Roberts came out and toward him.
+
+“You wished to see me, Lieutenant?”
+
+There was still that curious shielding in her eyes—a hinting at definite information kept closely guarded behind twin gates.
+
+“I want you to tell me,” he said quietly, “why you compelled me a while ago in Mrs. Endicott’s room to say ‘Later.’”
+
+“I don’t believe I quite understand.”
+
+“And I believe that you do.”
+
+Roberts became coolly detached. “One is justified in having one’s beliefs.”
+
+“Just why do you hate Mrs. Endicott so?”
+
+She flinched as if he had struck her physically.
+
+“Is that why you sent for me?” she said.
+
+Lieutenant Valcour himself indulged in a veiling of eyes. “I wish,” he said, “that you would sit down.”
+
+===Chinese===
+简走到恩迪科特夫人房门前，敲了敲门。维克斯小姐把门拉开，侧身出来半步，挡住了入口。她们说话的声音压得太低，瓦尔考中尉听不见，但他看见那护士退回房中，又瞥见简点头应了一声，不一会儿，罗伯茨便走了出来，朝他走来。
+
+“您要见我，中尉？”
+
+她眼中仍带着那种古怪的戒备——分明在暗示，确凿的消息被紧紧护在两扇门后。
+
+“我要您告诉我，”他平静地说，“方才在恩迪科特夫人房里，您为什么迫着我答了一句‘回头再说’。”
+
+“我怕是没太听懂您的意思。”
+
+“而我却相信，您是听得懂的。”
+
+罗伯茨变得冷淡而疏离起来。“人总归有权利存着自己的揣测。”
+
+“您究竟为何这般恨恩迪科特夫人？”
+
+她瑟缩了一下，仿佛挨了他实实在在一记耳光。
+
+“您就是为了这个才叫我来？”她说。
+
+瓦尔考中尉自己也索性把目光遮了起来。“我希望，”他说，“您能坐下。”
+
+## IX 11:55 p.m.—Queer Deeps / 九 晚十一时五十五分——诡谲深渊
+
+===Original===
+Roberts went indifferently to the chair that Jane had been using and sat down. Lieutenant Valcour drew another up beside her. He began with the usual distant skirmishing before launching the main body of his attack.
+
+“I will explain why I wanted to see you,” he said. “It’s concerning Mr. Endicott—concerning his condition.” He noted the sudden reflex from tension on the part of her hands as he summed up concisely the statement made to him by Dr. Worth. “I understand,” he concluded, “that Mrs. Endicott is under the influence of a narcotic and will not be available before tomorrow morning at the earliest. Dr. Worth naturally wants to prevent all risk, and so we’ve turned to you.”
+
+He felt her staring through him, as if by some fourth-dimensional process his being had been erased from her vision.
+
+“Mr. Endicott has very few friends,” she said.
+
+===Chinese===
+罗伯茨（Roberts）走到简方才坐过的那把椅子前，神色淡漠地坐了下来。瓦尔考中尉在她身旁另拽过一把椅子坐下。他先照例从远处的试探开始周旋，然后才会发起正面的攻势。
+
+“我来解释一下为什么要见您，”他说，“是关于恩迪科特先生的事——关于他的状况。”他把沃思医生（Dr. Worth）对他陈述的那番话扼要复述了一遍，留意到她的双手蓦地一松，那是一种由紧张而起的下意识反应。“我听说，”他收尾道，“恩迪科特夫人正受药物镇静作用的影响，最早也要到明天早上才能答话。沃思医生自然不愿冒任何风险，所以我们就转而来找您了。”
+
+他感到她的目光径直穿透了他，仿佛凭借某种第四维度的法术，他这个人的存在已从她的视野里被抹去了。
+
+“恩迪科特先生的朋友很少。”她说。
+
+===Original===
+“You are taking the word at its literal meaning.”
+
+“Oh, quite. His acquaintances are numerous and transient.” She focused him into an entity again. “They are mostly women. I don’t suppose one of them would do?”
+
+Lieutenant Valcour smiled slightly. “Not if their status is so uncertain—their emotional status, I mean.”
+
+“Exactly.” The masked effect of her attitude remained unchanged as she asked with almost perfunctory detachment, “Would a man do?”
+
+“Why not?”
+
+“Because there is one man of whom Mr. Endicott speaks quite frequently as being his ‘best’ friend.”
+
+===Chinese===
+“您是把这个词照字面意思来理解的。”
+
+“哦，一点不错。他相识的人多如过江之鲫，却又都是萍水之交。”她重新把他焦距成一个实体。“他们大多是女人。我想其中哪一位怕是不成吧？”
+
+瓦尔考中尉微微一笑。“倘若她们的身份这般含糊——我是说，她们在感情上的身份——那是不成的。”
+
+“正是如此。”她那副戴着面具般的态度丝毫未变，近乎敷衍地淡然问了一句：“换成一个男人成吗？”
+
+“有何不可？”
+
+“因为确有这么一个男人，恩迪科特先生常常提起，称他是自己‘最要好的’朋友。”
+
+===Original===
+“Here in town?”
+
+“In a bachelor apartment on East Fifty-second Street.”
+
+“You have his exact address?”
+
+“It is in the memorandum book beside the telephone in Mrs. Endicott’s room.”
+
+Lieutenant Valcour grew markedly casual. “A mutual friend, then?”
+
+“One couldn’t say.”
+
+“He is your only suggestion?”
+
+“He is the only man to whom I have heard Mr. Endicott refer in terms of friendship and of intimacy.”
+
+===Chinese===
+“就在本城？”
+
+“在东五十二街的一处单身公寓里。”
+
+“您有他的确切地址吗？”
+
+“在恩迪科特夫人房里电话机旁的那本备忘录上。”
+
+瓦尔考中尉的神态变得分外松弛起来。“那么，是位共同的朋友咯？”
+
+“这可说不好。”
+
+“他是您所能想到的惟一人选？”
+
+“他是我所听闻恩迪科特先生惟一以友情和亲密口吻提及过的男子。”
+
+===Original===
+“Then there really isn’t any choice.”
+
+Roberts’ smile signified nothing. “No choice.”
+
+“Have you ever seen this man?”
+
+“His name is Mr. Thomas Hollander. I have never seen him.”
+
+“Has anyone in the household ever seen him, to your knowledge?”
+
+“I dare say. I don’t know. One could inquire.”
+
+Lieutenant Valcour recognized the rising inflection at each period mark, a habit so much in vogue among certain types of English people when they wish to be mildly disagreeable. He felt a Gallic insistence to retaliate even at the expense of chivalry. At the worst, he thought, he would only be living up to the popular conception of the men in his profession. And there *was* some link of peculiar intimacy between this woman and Endicott. …
+
+===Chinese===
+“那就实在是别无选择了。”
+
+罗伯茨那一笑，意味不着边际。“别无选择。”
+
+“您可见过此人？”
+
+“他名叫托马斯·霍兰德（Thomas Hollander）先生。我从未见过他。”
+
+“据您所知，这宅子里有谁见过他吗？”
+
+“我猜有吧。我说不准。倒是可以打听打听。”
+
+瓦尔考中尉辨认出她每一句话末尾那个上扬的语调——这是某类英国人想要摆出几分不痛不快的别扭姿态时颇为时兴的做派。他感到一种高卢式的冲动在催促他还以颜色，哪怕有失风度也在所不惜。他想，往最坏处说，他这也不过是恰合世人对他这一行当里男人的成见罢了。况且，这个女人和恩迪科特之间，确乎有某种特殊亲密的牵连。……
+
+===Original===
+“If we cannot get hold of Mr. Hollander,” he said, “would you consider it advisable for the post to be taken by yourself?”
+
+He repented instantly at the sight of her deadly whiteness. It seemed impossible that blood could drain so swiftly from the skin. His own face blazed like fire from the slap of her hand across his cheek. He noticed, as he sat very still, the strange terror that hid beneath her bitter, staring eyes: it wasn’t any terror of the law, the cheek of which she had symbolically in his person just so vigorously slapped; it wasn’t any terror of what he or the machine he represented could do to her—what anyone or anything could do to her. … It was baffling; baffling as the undiscoverable source of any intense emotional reaction is baffling—something that drew its sustenance from roots imbedded not in the immediate present but in the past. …
+
+===Chinese===
+“倘若我们寻不着霍兰德先生，”他说，“您可会觉得，由您自己来坐这个位子是妥当之举？”
+
+一见到她那死人般的惨白，他立时便懊悔了。血色竟能如此迅疾地从皮肤底下褪尽，仿佛全无可能。他自己的一张脸却被她那一巴掌掴得如火灼烧。他端坐不动，留意到她那双苦涩而直瞪瞪的眼睛底下，藏着一股古怪的恐惧：那不是对律法的恐惧——这一点方才已由她借他这个人作象征、如此用力地掴在了脸颊上；也不是对他、或他所代表的那部机器能把她怎样的恐惧——不是对任何一个人、任何一桩事能把她怎样的恐惧。……它叫人摸不着头脑；就像任何一种无从追根的情绪反应的源头那样叫人摸不着头脑——那是一种养分，而它的根并不扎在眼下的此刻，而是扎在过去。……
+
+===Original===
+“You will permit me to offer my apologies?” he said.
+
+She returned vividly to the moment, and her colour swept back in a succession of bright waves.
+
+“I am not usually so unmannerly,” she said.
+
+“Nor usually subjected to insult. The fault was mine.”
+
+Her laugh was quite harsh. “On the contrary, Lieutenant, I am accustomed to insult.”
+
+“Then why do you stay with Mrs. Endicott?” he said softly.
+
+“Because there are some people, Lieutenant, who can only find their happiness in hell.”
+
+===Chinese===
+“可否容我向您致歉？”他说。
+
+她一下子鲜活地回到了此刻，脸上血色如一波接一波明亮的潮水般涌了回来。
+
+“我平日里并不这般失礼。”她说。
+
+“您平日里也不至于受人这般侮辱。过错在我。”
+
+她那一笑相当冷厉。“恰恰相反，中尉，受辱于我是常事。”
+
+“那您为何还要留在恩迪科特夫人身边？”他轻声说。
+
+“因为有一种人，中尉，他们只能在炼狱里寻得自己的幸福。”
+
+===Original===
+“Martyrs.”
+
+“Not martyrs, precisely.”
+
+“Just what, then, precisely?”
+
+“It’s a sharing, if you wish—sort of a sharing of torture.”
+
+Vague—vague. Lieutenant Valcour felt quite convinced that he would shortly begin to gibber, if the mysteries of hearts, of minds that he had dipped into during the past few hours, did not soon coalesce within the mould of reason. He began to envy his sterner compatriots on the force who confined their processes to the comfortable fields of hard, cold facts—the “did you at five-forty-five this afternoon place the silver teaspoon on the pantry shelf, or did you not?” sort of facts. He conceded that their wholesome, plein-air tactics were quite right, and that his own, in spite of their usually successful results, were hopelessly wrong. They at least were never called liars, or slapped in the face, or found themselves helplessly swirling in a sea of metaphysics with a splendid chance of being thoroughly drowned. He forced himself to concentrate. What was it that slash of pale lips had been saying? A sharing of something … Of course, of torture.
+
+===Chinese===
+“殉道者。”
+
+“准确地说，算不得殉道者。”
+
+“那究竟是什么，准确地说？”
+
+“是一种分担，假如您愿意这么说的话——某种对折磨的分担。”
+
+含糊——含糊。瓦尔考中尉深信不疑：倘若这几个钟头里他所窥探到的那些心、那些脑中的谜团，还不赶紧在理性的模子里凝结成形的话，他眼见着就要开始胡言乱语了。他开始羡慕警队里那些更硬派的同胞，他们把自己的办案手段局限在冷硬事实那片舒坦的田野里——“今天下午五点四十五分，究竟是不是你把那只银茶匙搁到了餐具室的搁板上？”那一类的事实。他承认，他们那套有益身心、风清气爽的户外法子才是对的，而他自己的法子，纵然常常奏效，却是无可救药地错了。他们至少不会被人骂作骗子，不会挨耳光，也不至于无助地在一汪玄学的汪洋里打着旋儿，眼看着要被彻底淹没。他强自收摄心神。那两片苍白的嘴唇方才在说什么来着？是对某种东西的分担……对了，是对折磨的分担。
+
+===Original===
+“You mean,” he said, “a sharing that is now going on?”
+
+“Perhaps—but especially in the past. Do you believe, Lieutenant, that the dead remain in emotional touch with the living?”
+
+“And that, my poor fish,” he told himself severely, “is what your interminable probing into people’s souls has got you into.”
+
+“I have never thought about it. But I should like to believe that it is true. I should like to believe in anything that offers corroborative proof of immortality.”
+
+“You are convinced of the finality of death?”
+
+“It is a dread, not a conviction.”
+
+===Chinese===
+“您的意思是，”他说，“一种当下仍在进行着的分担？”
+
+“也许是吧——但尤其是在过去。中尉，您可相信，死去的人与活着的人在情感上仍彼此相通？”
+
+“瞧瞧，”他严厉地暗自斥责自己，“你这没完没了地朝人灵魂深处探头探脑的下场，可不就是这样。”
+
+“我从未想过这事。可我倒愿意相信这是真的。我倒愿意相信任何能印证灵魂不死的旁证。”
+
+“您确信死亡便是终局吗？”
+
+“那是恐惧，不是确信。”
+
+===Original===
+Roberts nodded her head swiftly. “And with me—with me—if I could only *know*.”
+
+“So that you would be quite certain that your sacrifice is not being made in vain.” Lieutenant Valcour spoke very softly. He was approaching, he felt, no matter how grandiloquently, that goal toward which he had been aiming: the answer to the amazing look she had given him in Mrs. Endicott’s room.
+
+The mood broke. She stood up abruptly.
+
+“You wished that address book?” she said.
+
+It was of no great matter. Moods, at least, did not die. They were always there—somewhere—waiting to be recaptured.
+
+“If you will be so kind,” he said.
+
+===Chinese===
+罗伯茨飞快地点了点头。“而于我——于我——只要能*知道*就好了。”
+
+“好让您确信，您这份牺牲不至白费。”瓦尔考中尉说得极轻。他觉得自己正在逼近——无论措辞多么夸诞——他一直瞄准的那个目标：她在恩迪科特夫人房间里投给他的那一眼，那个令人费解的眼神背后的答案。
+
+那点情绪倏然中断。她蓦地站了起来。
+
+“您不是要那本地址簿吗？”她说。
+
+这倒不打紧。至少，情绪是不会消亡的。它们总在那里——在某处——等着被重新拾起。
+
+“有劳了。”他说。
+
+===Original===
+She went to the door of Mrs. Endicott’s room, opened it, was swallowed up. Lieutenant Valcour waited outside. The case was becoming mired in evasions. That was the trouble with cases whose milieu rose beyond a certain social and mental level. They invariably grew kaleidoscopic with overtones. Crime in the lower strata was noteworthy for its crudenesses rather than its subtleties: an intrigue among animals, with the general patentness of some jackal filching its prey. But breeding and intellect generally presupposed masks: the inbred defensiveness of manner and social combativeness with the world which offered barriers most difficult to pierce. Roberts opened the door and handed him the small leather reference book Mrs. Endicott had used when verifying the telephone number of Dr. Worth.
+
+“Thomas Hollander,” she said. “The names are listed alphabetically.”
+
+The door closed even in that short second which preceded his thanks. It was a gesture of retreat from hinted intimacies. It wasn’t so much the door of the room she had closed as it was the door guarding her secrets. He felt that she wanted to show him she had already repented of having gone so far—not that she *had* gone any distance, really, but there were beacons, faint pin points of light toward which he would chart a course over the surface of her troubled seas.
+
+===Chinese===
+她走到恩迪科特夫人房门前，推开门，整个人被吞了进去。瓦尔考中尉在外面候着。这桩案子正陷进躲闪迂回的泥沼里。但凡案子所涉的圈子在社会地位和心智上越过了某一层，麻烦就在这里。它们总会染上万花筒般的弦外之音。下层社会的罪案，惹人注目的是其粗陋而非其精巧：一场禽兽之间的勾当，透着那种豺狗窃取猎物时一览无余的直白。可教养与智识，大体上便预设了面具：那与生俱来的举止上的戒备、以及与这世界周旋时的社交上的好斗，筑成了最难刺穿的壁垒。罗伯茨打开门，把恩迪科特夫人先前核实沃思医生电话号码时所翻过的那本小皮面备查簿递给了他。
+
+“托马斯·霍兰德，”她说，“人名是按字母顺序排列的。”
+
+门关上了，就在他道谢之前那短短一瞬。这是一个从被暗示的亲密里退守的姿态。她关上的，与其说是那间房的门，毋宁说是守着她秘密的门。他觉得她是想让他看见：她已然后悔自己走得这样远了——其实她并未真走出多远，但总有几盏信标，几点针尖般微弱的光，他可以循之在她那动荡海面上标出一条航路来。
+
+===Original===
+He took the reference book and sat down. He began with *A* and started to go systematically through it. At *H* he fixed in his memory the street and telephone number of Hollander’s house. He continued without interest to turn the pages.
+
+At the end of the *M*’s he came, to his marked bewilderment, upon the address and telephone number of Marge Myles.
+
+===Chinese===
+他接过那本备查簿，坐了下来。他从 *A* 起，开始有条不紊地翻检。翻到 *H* 时，他把霍兰德住所的街址和电话号码记进了脑中。他兴味索然地继续往下翻。
+
+翻到 *M* 字头末尾，他竟——且是大为错愕地——撞见了玛吉·迈尔斯（Marge Myles）的地址和电话号码。
+
+## X 12:06 a.m.—The Stillness of a Grave / 十 凌晨十二时零六分——坟墓般的寂静
+
+===Original===
+Lieutenant Valcour went to the head of the stairs.
+
+“O’Brian!” he called down.
+
+O’Brian looked up at him from below.
+
+“Yes, Lieutenant?”
+
+“Send Hansen up here, please.”
+
+“Yes, sir.”
+
+A painting on the wall held Lieutenant Valcour’s attention while he waited. A Gauguin, he thought, and, going closer, confirmed it. His eye drifted over the entire corridor. Everywhere were the details of great wealth, and the young owner of it all not a happy child of kind fortune, but a detested, a passionately hated, and a passionately loved man. There flashed again before him in brief review Mrs. Endicott, a storehouse of mountain storms in summer; Mrs. Siddons, spiritual ash; Roberts, the shortest step this side of some fervour bred in the swamps of lunacy; Hollander—Marge Myles—who knew? And would one ever know? Suppose, as Dr. Worth had more than hinted, Endicott should refuse to speak—if that strange reticence harped upon so insistently both by his wife and his physician should resist…
+
+===Chinese===
+瓦尔考中尉走到楼梯口。
+
+“奥布赖恩（O’Brian）！”他朝楼下喊道。
+
+奥布赖恩从楼下仰起头看他。
+
+“什么事，中尉？”
+
+“请派汉森（Hansen）上来。”
+
+“是，先生。”
+
+等待的当儿，墙上的一幅画吸住了瓦尔考中尉的目光。他以为是高更（Gauguin）的手笔，走近一验看，果然不错。他的目光飘过整条走廊。触目皆是巨额财富的细节，而这一切的年轻主人，却并非命运垂青的幸福之子，而是一个为人深恶痛绝、又为人狂热痴爱的人物。他眼前再度一幕幕闪过那几张脸——恩迪科特夫人，夏日山中风暴的聚藏所；西登斯太太（Mrs. Siddons），灵性的灰烬；罗伯茨（Roberts），距那在疯狂沼泽里滋生出的某种狂热，仅一步之遥；霍兰德（Hollander）——玛吉·迈尔斯（Marge Myles）——谁知道呢？而人究竟会不会知道呢？倘若正如沃思医生（Dr. Worth）不止一次暗示过的那样，恩迪科特竟不肯开口——倘若他那妻子和医生都如此执拗地反复提及的那种古怪缄默，竟会顽抗到底……
+
+===Original===
+“Lieutenant, sir, Officer Hansen reporting.”
+
+Lieutenant Valcour dragged his eyes from the Gauguin unwillingly.
+
+“All right, Hansen,” he said. “Come with me.”
+
+They went down the corridor and stopped before the door to Endicott’s room.
+
+“Do you know what’s gone on here tonight, Hansen?”
+
+“From what I’ve heard, sir, the man who was thought dead is now alive.”
+
+“That is correct.”
+
+Lieutenant Valcour opened the door and beckoned to Cassidy. Cassidy came out and joined them.
+
+===Chinese===
+“中尉先生，警员汉森前来报到。”
+
+瓦尔考中尉恋恋不舍地把目光从那幅高更上移开。
+
+“好，汉森，”他说，“跟我来。”
+
+两人沿走廊走去，在恩迪科特房间门前停下。
+
+“你知道今夜这儿出了什么事吗，汉森？”
+
+“据我所闻，先生，那个原以为已经死了的人，眼下还活着。”
+
+“不错。”
+
+瓦尔考中尉拉开门，朝卡西迪（Cassidy）招了招手。卡西迪从房里出来，与他们会合。
+
+===Original===
+“When you two men go back into that room,” Lieutenant Valcour said, “I want you to get a couple of chairs and sit down just inside the bathroom doorway. Put the chairs where you can watch the bed and this hall door. If you talk, use a low voice that won’t disturb either the patient or the nurse, and from the moment when she indicates that he’s returning to consciousness, say nothing at all and sit still. The shock of knowing that you were there might disturb his heart again. Is that clear?”
+
+They assured him, in unison, that it was.
+
+“This hall door,” Lieutenant Valcour went on, “is going to be kept locked on the inside by the nurse. Every time she opens it, watch carefully. Keep your eye on anyone who comes into the room, especially if they offer some excuse for wanting to be there—and when I say ‘anyone,’ I mean just that. For instance: the nurse might want some coffee and ring for a servant. Watch that servant every second, until she goes and the door is locked again. While on the subject of coffee, you will drink none that may be offered you while you’re on watch.”
+
+“I never drink coffee, Lieutenant,” said Cassidy. “Now if it was a cup of tea—”
+
+“If you get thirsty,” said Lieutenant Valcour severely, “take some water from the tap. And eat nothing at all. I don’t want to have to come back here and find you both groggy with knockout drops and with heaven-knows-what happened to Endicott. Mind you, I’m not suggesting that anything like this will happen—but it might. Clear?”
+
+Again, in unison, they assured him it was all most clear.
+
+===Chinese===
+“你们两个回到房里去以后，”瓦尔考中尉说，“去搬两把椅子来，在浴室门口里侧坐下。椅子要摆在能同时盯着床和这扇朝走廊门的位置。若要说话，压低嗓门，别惊扰了病人，也别惊扰了护士；从她示意他正要恢复知觉那一刻起，你们就再别吭一声，老老实实坐着不动。他若猛地察觉你们在场，那惊吓兴许又要扰了他的心脏。听清楚了吗？”
+
+两人异口同声地向他保证：听清楚了。
+
+“这扇朝走廊的门，”瓦尔考中尉接着说，“将由护士从里头反锁。她每开一次门，你们都要留神细看。盯紧每一个走进房里的人，尤其要是有人找借口想待在里头——我说的‘每一个人’，就是字面那个意思。比方说：护士也许想喝点咖啡，按铃唤一个仆人。在那仆人离开、房门重又锁上之前，每一秒都要盯住她。既然说到咖啡——你们值守期间，无论谁递给你们的咖啡，一口都不许喝。”
+
+“我向来不喝咖啡的，中尉，”卡西迪说，“可若换作一杯茶嘛——”
+
+“你们要是渴了，”瓦尔考中尉严厉地说，“就拧开水龙头喝点水。什么东西都别进口。我可不想回头再赶到这里，发现你俩被蒙汗药放倒了，而恩迪科特又出了天晓得的岔子。说一句，我可不是说这种事当真会发生——但它有可能发生。清楚了吗？”
+
+两人又异口同声地保证，全都清清楚楚。
+
+===Original===
+“Keep in mind,” Lieutenant Valcour went on, “that primarily you are in a sickroom over which Dr. Worth has absolute charge. You are not to interfere with anything he may do, or with any arrangements he may make during the night. You are only to step in if you see that Endicott’s life is threatened through the action of some person who may approach him. Try to prevent this by physically overpowering the attacker if you can, but if there is no time for that do not hesitate to shoot.”
+
+“Even if it’s a woman, Lieutenant?” said Hansen quietly.
+
+Lieutenant Valcour shrugged. “There are no such things,” he said evenly, “as sex or chivalry in murder.”
+
+“Yes, sir.”
+
+===Chinese===
+“还要记住，”瓦尔考中尉继续道，“首先，你们置身的这间是病房，沃思医生是这里绝对的主事之人。他无论做什么、夜间无论做怎样的安排，你们都不得干预。你们只在一件事上插手：一旦你们察觉，有某人逼近恩迪科特、欲以行动危及他的性命。能凭气力制服袭击者便尽量制服；但若来不及，便不要犹豫——开枪。”
+
+“哪怕是个女人，中尉？”汉森低声道。
+
+瓦尔考中尉耸了耸肩。“在谋杀这桩事上，”他平静地说，“既无所谓性别，也谈不上什么骑士风度。”
+
+“是，先生。”
+
+===Original===
+“I am painting, incidentally, the darkest prospect of the picture. In all probability nothing will happen at all. You’ll spend a sleepless and tiresome night, get cricks in your necks, and damn the day you ever joined the force. Now, then, there is one thing more, and that concerns a man by the name of Thomas Hollander. Dr. Worth believes it advisable that an intimate friend of Endicott be near him and be the first person whom Endicott sees when he recovers consciousness. Mr. Hollander is that friend. I am going to try to get in touch with him shortly, explain matters to him, and get him to come up here. Mr. Hollander is naturally the exception to my previous instructions. Let him alone. Don’t interfere with him, but—” Lieutenant Valcour’s pause was significantly impressive “—watch him. Watch him, my good young men, as two harmonious cats might watch a promenading and nearsighted mouse. Shall I repeat?”
+
+“I get you, Lieutenant,” said Cassidy. And Hansen, he was assured, had “got” him, too.
+
+“Then we will go in, and you will establish yourselves for the night at once.”
+
+===Chinese===
+“我这儿，顺带说一句，是把情形往最坏处描。多半什么事都不会有。你们只会熬一个无眠的、乏味的通宵，脖颈落枕，嘴里咒骂当初自己哪根筋搭错、偏要来当警察。那么，还有一桩事，涉及一位托马斯·霍兰德先生（Mr. Thomas Hollander）。沃思医生认为，恩迪科特身边最好有一位至交在场，并成为他恢复知觉时睁眼所见的第一个人。霍兰德先生便是这位朋友。我打算这就设法联系上他，向他说明原委，请他过来一趟。对于我刚才那番吩咐，霍兰德先生自然是例外。别去招惹他，不要干预他，可是——”瓦尔考中尉这一停顿意味深长，“——盯着他。盯着他，我这两位好小伙子，就像两只相安无事的猫，盯着一只出来散步又近视得厉害的老鼠。要我再重复一遍吗？”
+
+“我懂您的意思了，中尉。”卡西迪说。至于汉森，他大可放心，也同样“懂”了。
+
+“那我们就进去，你们就此各就各位，守上一夜。”
+
+===Original===
+He opened the door, and they went inside. Dr. Worth’s arrangements were complete, and he was ready to turn in. Nurse Murrow had received her instructions and was to call Dr. Worth should Endicott show any symptoms of returning consciousness.
+
+Dr. Worth joined Lieutenant Valcour at the door.
+
+“There is nothing further we can do for the present, Lieutenant, except wait,” he said.
+
+“All right, Doctor. I’ve told my men how things stand.” He nodded toward Cassidy and Hansen, who, on tiptoe, were vanishing into the bathroom with two chairs. “I’ve told them you’re in charge here, and that there’s not to be an unnecessary sound or move out of them.”
+
+===Chinese===
+他推开门，几人走了进去。沃思医生的安排已一切就绪，他自己也准备歇下了。默罗护士（Nurse Murrow）已领过吩咐，一旦恩迪科特有任何恢复知觉的征兆，便去叫沃思医生。
+
+沃思医生走到门口，与瓦尔考中尉会合。
+
+“眼下我们所能做的，中尉，除了等候，再没有别的了。”他说。
+
+“好的，大夫。我已经把手下人交代清楚了。”他朝卡西迪和汉森点了点头——两人正踮着脚，搬着两把椅子消失在浴室里。“我已告诉他们，这里由您主事，他们不得发出一丝多余的声响，也不得有一丝多余的动作。”
+
+===Original===
+Dr. Worth continued to remain politely incredulous. “Well, I dare say you know what you are doing, but it still seems an extraordinary precaution to me.”
+
+“And it probably is. I spoke to one of the maids about your staying here, Doctor.”
+
+“Yes—thank you. They’ve told me where my room is. It’s the one directly above this one.”
+
+“I’ve also lined up one of Endicott’s friends. I’m getting in touch with him directly, and when he comes I’ll have him sent up to you. You can tell him just what you want him to do, and then see that he gets in here all right, if you will, please.”
+
+“By all means. Who is he, Lieutenant?”
+
+“A Mr. Thomas Hollander—lives on East Fifty-second Street.”
+
+“Never heard of him; but there’s no reason why I should have.” He sped a parting look toward Endicott, faintly breathing on the bed. “The most reticent man, Lieutenant, whom I have ever met.”
+
+===Chinese===
+沃思医生仍是一副礼貌地将信将疑的神气。“好吧，我敢说您自有分寸，可这番布置在我看来，仍属非同寻常。”
+
+“多半如此。关于您今夜留宿这儿的事，大夫，我已吩咐过一名女佣了。”
+
+“是——多谢。她们已告诉我我的房间在哪里。就在这间房的正上方。”
+
+“我还约好了恩迪科特的一位朋友。我这就去联系他，待他到了，我会让人领他上去见您。您尽可把他该做的事交代给他，然后劳驾看着他顺顺当当进这间房，可好？”
+
+“义不容辞。他是谁，中尉？”
+
+“一位托马斯·霍兰德先生——住在东五十二街（East Fifty-second Street）。”
+
+“从未听说过；不过也没有什么道理我就该认识他。”他朝床上气息微弱的恩迪科特投去临别的一眼。“中尉，他是我平生所见最沉默寡言的人。”
+
+===Original===
+They went outside and closed the door.
+
+Nurse Murrow went over and locked it. She felt, to put it mildly, not a little atwitter. Her life had not conformed to the popular version of a trained nurse’s. There had been no romantic patients in it whose pallid, interesting brows she had smoothly divorced from fever by a gentle pass or two with magnetic fingers. No grateful millionaire had offered her his heart and name; nor had any motherly eyed old dowager died and willed her a fortune. No. There had been, on the other hand, a good many years of sloppy, disillusioning, grilling work, long hours spent in pampering peevish patients, patients who were ugly with that special ugliness which is inherent in the sick, snappish doctors, and a perfect desert of romance.
+
+The present case loomed as a heaven-sent oasis. Who knew what might not develop out of it? It awakened all the atrophied hunger of her starved sentimentalism. And even if nothing *did* result from it—nothing practical, like marriage, or a good bonus—it would at least leave her something to think about during those endless, tiresome, tiring hours of the future.…
+
+===Chinese===
+他们走到外面，关上了门。
+
+默罗护士走过去，把它锁上。说轻一点，她心里颇有些忐忑不安。她这一生，并不符合世人心目中训练有素的护士那一套版本。她不曾邂逅过什么风流多情的病人，能用她那带着磁性的纤指轻轻一两抚，便把那苍白而有趣的前额从高烧中顺顺当当分离出来。没有哪位感恩戴德的百万富翁向她献上过真心与姓氏；也没有哪位目光慈祥的老太夫人临终把一笔财产遗赠给她。都没有。反之，她度过了漫长的岁月，尽是些拖沓、令人幻灭、煎熬难捱的活计，漫长时间都花在伺候性情乖戾的病人身上——那些病人带着病人与生俱来的那种特有的丑陋——还有动辄发火的医生，以及一片堪称浪漫的荒漠。
+
+眼下的这桩案子，俨然是上天赐下的一片绿洲。谁说得上它能演变出什么名堂来？它唤醒了她那饥渴已久的感伤情怀中所有萎缩了的食欲。退一步说，就算它当真毫无结果——没有什么实在的结果，譬如婚姻，或一笔可观的奖金——至少也能给她留下点念想，供她在往后那些无尽、乏味、令人疲倦的时辰里咀嚼。……
+
+===Original===
+She crossed to the bed and looked down at Endicott. She felt his pulse and made a notation on her night chart. She lingered near the bathroom doorway.
+
+“The strangest case,” she whispered, “that I’ve ever been on.”
+
+Cassidy looked up at her bleakly.
+
+Hansen said, “Yes, ma’am.”
+
+“I dare say,” she whispered on, “that it’s quite in the ordinary run of things for you gentlemen.”
+
+“Yes, ma’am.”
+
+“There’s an atmosphere—a something sinister—”
+
+“Yes, ma’am.”
+
+Nurse Murrow’s broad shoulders jerked impatiently. There was a talk-chilling quality in being so determinedly ma’am’d. She gave it up, and settled herself starchly in an armchair. She adjusted a lamp so that it shaded more efficiently her eyes.
+
+===Chinese===
+她走到床边，俯身看着恩迪科特。她试了试他的脉搏，在夜间记录单上记下一笔。她在浴室门口附近流连不去。
+
+“我护理过的病人里，”她悄声道，“这可算最离奇的一桩了。”
+
+卡西迪神色淡然地抬头看了她一眼。
+
+汉森说：“是，夫人。”
+
+“我敢说，”她接着低语，“对你们两位先生而言，这不过是稀松平常的事。”
+
+“是，夫人。”
+
+“这儿有一种气氛——一股阴森之气——”
+
+“是，夫人。”
+
+默罗护士宽阔的肩膀不耐烦地耸动了一下。被人这般斩钉截铁地一声声“夫人”着，颇有一种叫人噤若寒蝉的意味。她死了这条心，浆洗得笔挺地在一张扶手椅里坐定。她调了调台灯，好让灯罩更有效地遮住她的眼睛。
+
+===Original===
+A floor board creaked upstairs—once.
+
+That would be Dr. Worth, she decided, going to bed. What a man! What a shining light in his profession! A little bigoted, perhaps, in some things, but so distinguished—admirable—a bachelor, too—But what nonsense!
+
+A complete stillness settled gently on the house. The stillness of a grave.
+
+Yes, she thought, just exactly that—the stillness of a grave.…
+
+## XI 12:15 a.m.—To Watch by Night / 十一 凌晨十二时十五分——守夜
+
+===Original===
+Lieutenant Valcour refreshed his memory from the leather reference book and then dialled the number.
+
+“Mr. Thomas Hollander?” he said, when a man’s voice answered him. It was a smooth, soft voice, and he suspected that further words beyond the initial “hello” would reveal a Southern accent.
+
+“Who is calling, please?” went on the voice, making the expected latitudinal revelation.
+
+===Chinese===
+瓦尔考中尉从那本皮面备查簿里重温了一下记忆，然后拨通了号码。
+
+“是托马斯·霍兰德先生吗？”待一个男人的声音应答时，他开口道。那嗓音圆润柔和，他疑心在最初那声“喂”之后再多说几句，便会露出南方口音来。
+
+“请问是哪位打来的？”那声音接着说道，果然不出所料地暴露了纬度上的来历。
+
+===Original===
+“I have a message from the home of Mr. Herbert Endicott for Mr. Thomas Hollander. Will you ask him to come to the phone, please?”
+
+“One moment.”
+
+“Certainly.”
+
+Lieutenant Valcour drew stars on a scratch pad while he waited. He wondered idly what secret powers or hidden vices they would disclose if examined by a trained graphologist. He made quite a good star and drew exciting rays out from its points. That would undoubtedly show, he told himself, that he was a nosey, mean-spirited, and cold-hearted sleuth hound. What an infernal time it took to get Hollander to the telephone! Had the line gone dead? Ah …
+
+===Chinese===
+“我有一通来自赫伯特·恩迪科特先生府上的口信，要转达托马斯·霍兰德先生。劳驾请他来接电话好吗？”
+
+“稍等。”
+
+“好的。”
+
+瓦尔考中尉一边等候，一边在拍纸簿上画着星形。他漫不经心地想着，倘若让一位训练有素的笔相学家来鉴定，这些图形会暴露出他怎样的隐秘才能或潜藏劣迹。他画出了一颗相当不赖的星星，又从星角上拉出几道妙趣横生的光芒。这无疑会显示出——他暗自道——他是个爱管闲事、心胸狭隘、冷酷无情的猎犬型侦探。让霍兰德来接电话竟要费这半天劲！是不是电话断了？啊……
+
+===Original===
+“Yes?” It was a deeper voice, this time, and held no promise, or threat, of Southern softnesses.
+
+“Mr. Thomas Hollander?”
+
+“Yes.”
+
+“This is the home of Mr. Herbert Endicott, Mr. Hollander.”
+
+“Yes?”
+
+“And I am Lieutenant Valcour talking—of the police.”
+
+The deadness of the wire became a pause of the first magnitude. Then:
+
+“Well, Lieutenant, what’s it all about?”
+
+===Chinese===
+“哪位？”这回换了一个更低沉的嗓音，全无半点南方腔调那种绵软的迹象，无论许诺还是威胁皆无。
+
+“是托马斯·霍兰德先生吗？”
+
+“是我。”
+
+“这里是赫伯特·恩迪科特先生的府上，霍兰德先生。”
+
+“什么事？”
+
+“我是瓦尔考中尉在说话——警察方面的。”
+
+电话线那一头死寂般的沉默，变成了一阵头等量级的停顿。然后：
+
+“那么，中尉，究竟什么事？”
+
+===Original===
+“It is about Mr. Endicott, Mr. Hollander.”
+
+“Yes?”
+
+“Yes.”
+
+Another pause.
+
+“He’s dead?”
+
+“Dead? Why no, Hollander. Were you expecting him to be?”
+
+“What do you mean by ‘expecting him to be’? Certainly I wasn’t. Please come down to facts, Lieutenant.”
+
+===Chinese===
+“是为恩迪科特先生的事，霍兰德先生。”
+
+“嗯？”
+
+“是的。”
+
+又一阵停顿。
+
+“他死了？”
+
+“死了？怎么会的，霍兰德。难道您料到他会死吗？”
+
+“您说‘料到他会死’是什么意思？我当然没有。请直说事实吧，中尉。”
+
+===Original===
+“I was about to. Mr. Endicott has suffered a heart attack brought on by some sudden shock. His condition is serious, and Dr. Worth, who is attending him, insists that some friend be at hand when Mr. Endicott recovers consciousness.”
+
+“You mean”—the voice was speaking very carefully now—“in addition to Mrs. Endicott?”
+
+“No, unfortunately Mrs. Endicott cannot be present.”
+
+===Chinese===
+“我正要说。恩迪科特先生因突受某种惊吓，心脏病发作了。他病情严重，负责诊治的沃思医生坚持，恩迪科特先生恢复意识时，身边须得有一位朋友在场。”
+
+“您是说”——那嗓音此刻说得极为审慎——“除恩迪科特夫人之外？”
+
+“不，遗憾的是，恩迪科特夫人无法在场。”
+
+===Original===
+Again a pause, and then:
+
+“Why not, Lieutenant? She isn’t—that is—”
+
+“I beg your pardon, Mr. Hollander?”
+
+“Damn it, is she arrested?”
+
+“Certainly not. What for?”
+
+“Well, what in hell are you cops in the house for if”—the voice ended less belligerently—“there hasn’t been some crime?”
+
+Lieutenant Valcour remained splendidly detached.
+
+===Chinese===
+又一阵停顿，然后：
+
+“为什么不能，中尉？她该不会——也就是说——”
+
+“您说什么，霍兰德先生？”
+
+“见鬼，她被捕了吗？”
+
+“当然没有。凭什么？”
+
+“那么，要是”——那嗓音缓和了些，没那么剑拔弩张了——“要是没什么罪案，你们这些警察赖在宅子里到底为的什么？”
+
+瓦尔考中尉依旧一副超然得体的姿态。
+
+===Original===
+“We shan’t be certain that there either has or hasn’t been a crime, as you infer, until Mr. Endicott recovers consciousness and lets us know.”
+
+“He’s unconscious?”
+
+“Yes.”
+
+“Is his condition serious, Lieutenant?”
+
+“Most serious, Mr. Hollander.”
+
+“And Mrs. Endicott—why is it she can’t be with Herb?”
+
+“Dr. Worth has given her a narcotic. She’s sleeping. Her nerves are unstrung.”
+
+===Chinese===
+“究竟是如你所推断的那样，有没有发生过罪案，在恩迪科特先生恢复意识、把情形告诉我们之前，我们也还拿不准。”
+
+“他失去了意识？”
+
+“是的。”
+
+“他病情严重吗，中尉？”
+
+“极其严重，霍兰德先生。”
+
+“那恩迪科特夫人——她为什么不能守在赫布身边？”
+
+“沃思医生给她服了一剂安眠药。她睡着了。她的神经已濒临崩溃。”
+
+===Original===
+This evidently took a minute to digest.
+
+“From what, Lieutenant?”
+
+“From her husband’s condition.”
+
+“Did Mrs. Endicott suggest that you call me up, Lieutenant?”
+
+“No. Roberts, her maid, said you were a friend—a mutual friend. Roberts tells me that your name is the only one she has ever heard spoken by Mr. Endicott in terms that would imply intimacy.”
+
+“That’s right.”
+
+===Chinese===
+这话显然花了他片刻工夫才消化下去。
+
+“因为什么，中尉？”
+
+“因为她丈夫的病情。”
+
+“是恩迪科特夫人建议您给我打电话的吗，中尉？”
+
+“不是。是她家的女佣罗伯茨（Roberts）说，您是位朋友——一位共同的朋友。罗伯茨告诉我，您的名字是她唯一曾从恩迪科特先生口中听到的、用那种足以暗示亲密的口吻提及的名字。”
+
+“不错。”
+
+===Original===
+“You and Mr. Endicott are intimate friends, are you not?”
+
+“Pretty thick, Lieutenant. What is it you want me to do?”
+
+“To sit with Mr. Endicott until he recovers consciousness. Dr. Worth is afraid that his heart will go back on him again if there isn’t someone he knows with him when he comes to. If you’ll be kind enough to come up, Dr. Worth will explain the whole peculiar affair to you much better than I can.”
+
+“Why, of course. Yes. When?”
+
+“As soon as convenient.”
+
+“In about an hour? There are some things—”
+
+“That will do perfectly. Thank you very much, Mr. Hollander. Goodbye.”
+
+“Goodbye.”
+
+===Chinese===
+“您和恩迪科特先生是密友吧？”
+
+“交情不浅呢，中尉。您要我做的是什么？”
+
+“在恩迪科特先生身旁守着，直到他恢复意识。沃思医生担心，要是他醒过来时身边没有相熟之人，他的心脏会再度出岔子。您若肯劳驾过来，沃思医生会把我这桩说不清道不明的怪事向您交代得远胜于我。”
+
+“怎么，那当然。好。什么时候？”
+
+“越方便越早越好。”
+
+“大约一小时后行吗？有些事情要——”
+
+“那再好不过。多谢您了，霍兰德先生。再见。”
+
+“再见。”
+
+===Original===
+Lieutenant Valcour hung up the receiver of the hall telephone he was using and walked to where he had left his coat and hat. He put them on and buttonholed O’Brian by the front door.
+
+“O’Brian,” he said, “there’s a man coming here shortly by the name of Thomas Hollander. Have him identify himself by a visiting card, or a letter, or his driver’s licence, or initials on something or other. Give him a pat, too, in passing to make certain that he hasn’t got a gun. If it offends him, say that it is just a matter of routine. As a matter of fact, in his case, it probably is. Then show him up to the room that Dr. Worth is occupying for the night.”
+
+“Yes, sir.”
+
+“From Dr. Worth’s room he will be taken down to Mr. Endicott’s room and will stay there until morning.”
+
+“Yes, sir.”
+
+===Chinese===
+瓦尔考中尉挂上他正使用着的那部门厅电话的听筒，走到他先前搁置外套和帽子的地方。他穿戴停当，在前门口把奥布赖恩（O’Brian）拉到一旁。
+
+“奥布赖恩，”他说，“马上会有一个叫托马斯·霍兰德的人到这里来。让他用名片、信件、驾驶证，或是某样物件上的姓名缩写来证明身份。顺带也拍打他一下，弄清楚他身上没藏枪。要是惹他不快，就说这只是例行公事。事实上，对他这种人而言，也确乎多半是例行公事。然后把他领到沃思医生今夜下榻的那个房间去。”
+
+“是，长官。”
+
+“从沃思医生的房间，会有人带他下去到恩迪科特先生的房间，他要在那儿一直守到天明。”
+
+“是，长官。”
+
+===Original===
+“I want you to tip the men off on guard down here that I want it known I am going home until tomorrow. Tell Mr. Hollander that if he asks to see me. I am leaving the house now and may be gone for a couple of hours, more or less. Then I’m coming back. I’ll rap on this door here, and you let me in.”
+
+“Yes, sir.”
+
+“There’s probably a lounge or something in that room there just off this hall. I’ll spend the night on it.”
+
+“Yes, sir.”
+
+“What is the name of the gentleman who is coming?”
+
+“Thomas Hollander, Lieutenant.”
+
+“Good.”
+
+===Chinese===
+“我要你知会楼下守卫的弟兄们，让人知道我已经回家、要等到明日才回来。要是霍兰德先生要见我，就这么告诉他。我现在就离开这宅子，大概会走开个把钟头上下。然后我会回来。我会敲这扇门，你给我开门。”
+
+“是，长官。”
+
+“那边那间紧挨着门厅的屋子里，多半有张长椅之类的物件。我今夜就凑合在那上面过夜。”
+
+“是，长官。”
+
+“要来的那位先生叫什么名字？”
+
+“托马斯·霍兰德，中尉。”
+
+“很好。”
+
+===Original===
+Lieutenant Valcour went outside. The normal orderliness of life returned comfortingly with the first deep breaths of cold night air. He walked the short half block to Fifth Avenue and hailed a taxi. He got in. He gave the driver, through the half-opened window in front, the Riverside Drive address of Marge Myles.
+
+===Chinese===
+瓦尔考中尉走到屋外。头几口深夜清冷的空气一吸进来，生活那惯常的秩序便令人宽慰地回到了身上。他走了短短半个街区到第五大道，拦下一辆出租车。他钻进车里，透过前面半开的车窗，把玛吉·迈尔斯在滨河大道上的住址报给了司机。
+
+## XII 12:30 a.m.—Madame Velasquez Stirs Up Muck / 十二 凌晨十二时三十分——委拉斯开兹夫人搅起一滩浑水
+
+===Original===
+The taxi ran north along Fifth Avenue for a few blocks and then bore left into the leafless, frosty stretches of Central Park. It was deserted of pedestrians. Occasional yellow lights showed the vacant surface of benches and empty walks.
+
+The average worthlessness of any person’s reactions when suddenly confronted by the police, Lieutenant Valcour reflected, was a curious phenomenon. It was his belief that only rarely were such reactions the result of the moment at hand. They were instead a subconscious scurrying backward to some earlier time when something had been done by that person, or known by that person, which might then have brought him into the grip of the law. No one—he included himself in the arraignment—led a blameless life. No, not even the saints, for they had their periods of expiation, which in themselves presupposed blemishes that required the act of expiation for their erasure. And so it was with people when, even in the role of the most innocent of bystanders, they were confronted by the police. Inevitably there lurked a certain fear, an instinctive thrusting out of defenses as a guard against the chance discovery of that early blemish.…
+
+===Chinese===
+出租车沿着第五大道（Fifth Avenue）朝北驶过几个街区，随即左转，驶入中央公园那片枝桠尽秃、寒霜满地的一望里去。园中行人绝迹。偶尔几盏昏黄的灯光，照出长椅空荡荡的台面和阒无人迹的小径。
+
+瓦尔考中尉暗自思忖：人在猝不及防地撞上警察时，其反应之普遍地于事无补，实是一种古怪的现象。他一向认为，这些反应极少源自眼下这一刻。它们更多地是一种下意识地向后倒退——退回到此人从前曾做过某事、或知晓某事的某个时刻，而那桩事，在当时本可能将他送进法网。没有人——他把自己也一并算进了这道指控里——能过清白无瑕的一生。不，纵然圣徒也不能，因为他们也有其赎罪的时日，而赎罪这一行为本身，便已预设了需要借赎罪来抹去的那些污点。普通人亦是如此，即便充当的是最最无辜的旁观者，一旦撞上警察，也总会暗藏几分恐惧，本能地支起一层层的防备，好挡住那旧日污点被偶然翻出来的风险。……
+
+===Original===
+Take Hollander, for instance. Every word of his telephone conversation had been a negative defense, and yet one could not link it necessarily with the attack on Endicott. No, not necessarily. It was perfectly obvious that Hollander had *expected* something to happen to Endicott, and equally obvious that he was worried about the fact that Mrs. Endicott might be involved in it, but one couldn’t say that he had been involved in it himself.…
+
+The taxi stopped. Lieutenant Valcour got out, paid the driver, and dismissed him.
+
+Riverside Drive seemed about ten degrees colder than the midtown section of the city had been. Or was it fifteen or twenty degrees? A northerly wind blew iced blasts from the Hudson River and at him across the treetops of the terraced park. Marge Myles, Lieutenant Valcour decided as he took in the façade of the building that housed her apartment, did herself rather well.
+
+===Chinese===
+就拿霍兰德（Hollander）来说吧。他在电话里说的每一个字，都是一种消极的防御，可你也不能就因此把它同袭击恩迪科特那事硬扯在一起。不，未必。明摆着的是，霍兰德*料到*恩迪科特会出事；同样明摆着的是，他正为恩迪科特夫人可能牵涉其中而忧心忡忡。可你不能说，他自己便插了手。……
+
+出租车停了下来。瓦尔考中尉下车，付了车钱，把车打发走了。
+
+滨河大道（Riverside Drive）似乎比城中腹地要冷上十度左右。也或许是十五度、二十度？一股北风从哈德逊河上刮过来，越过低矮公园那一层层树梢，把冰也似的寒气朝他直扑过来。瓦尔考中尉打量着玛吉·迈尔斯（Marge Myles）所住公寓那幢楼的门面，断定她日子过得颇为阔气。
+
+===Original===
+A sleepy and irritable Negro casually asked him “Wha’ floor—’n’ who, suh?” as he entered the overheated lobby. The boy was smartly snapped into full consciousness by the view offered him of Lieutenant Valcour’s gold badge.
+
+The proper floor proved to be the fourteenth.
+
+As the hour was hovering about one in the morning, Lieutenant Valcour was considerably surprised at the promptness with which the door swung open in response to his ring, and considerably more surprised by the querulous voice that emerged from beneath a wig, dimly seen in the poor light of a foyer, and said, “Well, I must say you took your own time in coming. Put your coat and hat on that table there, and then come into the parlour.”
+
+===Chinese===
+他一走进那暖气过旺的门厅，一个睡眼惺忪、满脸烦躁的黑人便懒洋洋地问他：“几楼——找谁，先生？”这小伙计瞧见瓦尔考中尉那枚金徽章，登时一个激灵，彻底清醒过来。
+
+要找的那一层，原来是十四楼。
+
+时辰已在凌晨一点左右徘徊，瓦尔考中尉按过铃，那扇门竟应声立时敞开，这已让他颇为惊讶；而更令他惊讶的，是从一顶假发底下钻出来的那道带着怨气的声音——在门厅那点昏沉的光线里，那顶假发只依稀可见——“哎，我得说，你可真是磨蹭够了才来。把你的大衣帽子搁在那张桌上，然后进客厅来吧。”
+
+===Original===
+Lieutenant Valcour complied. He followed a dimmish mass of jet bugles into the more accurate light of a room heavily cluttered with gold-leafed furniture and brocades.
+
+“I’m Madame Velasquez—Marge’s ma. I ain’t Spanish myself, but if there ever was a Spaniard, my late husband Alvarez was.”
+
+The wig on Madame Velasquez’s head offered no anachronism to the bugles of her low-cut dress. Its reddish russet strands were pompadoured and puffed and showed at unexpected places little sprays of determined curls. The face beneath it bore an odd resemblance to an enamelled nut to which nature, in a moment of freakish humour, had added features.
+
+===Chinese===
+瓦尔考中尉照办了。他跟着一团影影绰绰的黑色玻璃珠串，走进光线较为分明的里间，屋里塞满了鎏金家具和锦缎，满满当当。
+
+“我是委拉斯开兹夫人（Madame Velasquez）——玛吉的妈。我自己不是西班牙人，可要是这世上真有过一个西班牙人，那我过世的丈夫阿尔瓦雷斯（Alvarez）就是。”
+
+委拉斯开兹夫人头上那顶假发，与她低胸长裙上的玻璃珠串倒并不显得什么年代错位。那赤褐色的发绺高高地堆蓬起来，一处一处鼓着，又在些出人意表的地方冒出一小撮一小撮倔强的卷儿。假发底下那张脸，奇异地像一颗上了珐琅釉的坚果——造化在某个恶作剧般的时刻，又给它添上了五官。
+
+===Original===
+“Now I want you to tell me at once, Mr. Endicott, what you have done with my little Marge.”
+
+Lieutenant Valcour with curious eyes tried to probe a closed door at the other end of the room.
+
+“I expected to find her here, Madame Velasquez,” he said quietly. “Isn’t she?”
+
+“She ain’t. And what is furthermore, Mr. Herbert Endicott, you know she ain’t.” Her voice had grown shrill, but without much volume. It was rather the ineffective piping of some winded bird.
+
+“What makes you say that, Madame Velasquez?”
+
+The bunched strands of artificial jewellery that were recklessly clasped about Madame Velasquez’s thin neck quivered defiantly.
+
+===Chinese===
+“这会儿我要你立马告诉我，恩迪科特先生，你把我家小玛吉弄到哪儿去了。”
+
+瓦尔考中尉用探询的目光，试着去探究房间另一头那扇紧闭的门。
+
+“我原以为能在这儿找到她呢，委拉斯开兹夫人，”他平静地说，“她不在吗？”
+
+“她不在。而且我还要说一句，赫伯特·恩迪科特先生，你心里明白她不在。”她的嗓音变得尖利起来，却没多大音量，倒更像一只喘不上气的鸟儿发出的、有气无力的啾鸣。
+
+“您凭什么这么说呢，委拉斯开兹夫人？”
+
+委拉斯开兹夫人那干瘦的脖子上胡乱缠着一串串人造首饰，那堆东西挑衅似地颤动了一下。
+
+===Original===
+“And you never met her here at seven,” she said. “I suppose you’ll say you *wasn’t* to meet her here at seven. Well, I got this note to prove it. There, now.”
+
+She handed Lieutenant Valcour a sheet of notepaper that reeked of some high-powered scent.
+
+> Make yourself at home, Ma [read the note]. Herb Endicott was to meet me here at seven. He didn’t come although he was to take me to the Colonial for dinner. I am going to the Colonial now and see if he is there. Maybe I did not understand him right, Ma. I will be home soon anyways.
+> Marge
+
+“And it is now,” said Madame Velasquez, “after 1 a.m.”
+
+===Chinese===
+“而且你压根儿没在七点钟在这儿见着她，”她说，“我猜你接下来准要说你*没有*约好七点钟在这儿见她。好嘛，我可有这张字条作证。你瞧。”
+
+她递给瓦尔考中尉一张信纸，纸上刺鼻地散发着一股浓烈的香水味。
+
+> 妈，你自个儿随便吧〔字条上写着〕。赫伯·恩迪科特约好七点在这儿见我。他没来，虽说本是他要带我去殖民饭店吃晚饭的。我现在就去殖民饭店瞧瞧他在不在那儿。妈，说不定是我把他那话听岔了。不管怎样，我一会儿就回家。
+> 玛吉
+
+“而这会儿，”委拉斯开兹夫人说，“已经过了凌晨一点了。”
+
+===Original===
+“She knew you were going to pay her this visit, Madame Velasquez?”
+
+“I telegraphed her this afternoon. I’m here for a week. Where is she?”
+
+“I don’t know where she is, Madame Velasquez.”
+
+“Mr. Endicott, one more lie like that and I’ll call the police.”
+
+“That’s all right, Madame Velasquez. You see, I am the police.”
+
+The bugles, the jewels, the curls became still with shocking abruptness, as a brake that without warning binds tightly.
+
+“You belong to the police?”
+
+“Yes, Madame Velasquez—Lieutenant Valcour.”
+
+He showed his badge.
+
+“Then you ain’t Mr. Endicott?”
+
+“No, Madame Velasquez.”
+
+===Chinese===
+“她事先知道您要来这一趟吗，委拉斯开兹夫人？”
+
+“今儿下午我给她拍的电报。我这次来住一个礼拜。她在哪儿？”
+
+“我不知道她在哪儿，委拉斯开兹夫人。”
+
+“恩迪科特先生，再敢这么撒一句谎，我可就要叫警察了。”
+
+“没关系的，委拉斯开兹夫人。您瞧，我就是警察。”
+
+那些玻璃珠、首饰、卷儿，以一种惊人的突兀一下子定住了，好似一副毫无征兆便骤然咬紧的刹车。
+
+“你是警察的人？”
+
+“是的，委拉斯开兹夫人——瓦尔考中尉。”
+
+他亮出了徽章。
+
+“那你就不是恩迪科特先生了？”
+
+“不是，委拉斯开兹夫人。”
+
+===Original===
+“Then he—she—they’ve gone and done it, Lieutenant—they have run away.” Madame Velasquez began to simper.
+
+“I’m sorry, Madame Velasquez, but they haven’t run away. Mr. Endicott, you see, was attacked this evening. If he doesn’t live, whoever did it will be charged with murder.”
+
+There was a complete absence of expression in Madame Velasquez’s tone. “And you think Marge done it,” she said.
+
+“Not necessarily so at all. Your daughter may very well have met somebody else at the Colonial—some other party of friends—and have joined it when Mr. Endicott failed to show up. The Colonial is closed by now, but perhaps she went on to some night club. I shouldn’t worry.”
+
+===Chinese===
+“那他就是——她就是——他们两个到底还是干出来了，中尉——他们私奔啦。”委拉斯开兹夫人嗤嗤地假笑起来。
+
+“很抱歉，委拉斯开兹夫人，可他们并没有私奔。您要知道，恩迪科特先生今晚遇袭了。如果他救不活，下手的人就要被指控谋杀。”
+
+委拉斯开兹夫人的语气里全无半点表情。“那你觉得是玛吉干的。”她说。
+
+“完全未必。令爱很可能在殖民饭店遇见了别的人——另一拨朋友——恩迪科特先生没露面，她便入了那一拨。殖民饭店这会儿早打烊了，可没准她又接着去了哪家夜总会。我看您不必担心。”
+
+===Original===
+“Why should she go on to some night club when she knew her ma was waiting for her here?”
+
+Madame Velasquez’s thin hands, the fingers of which were loaded with cheap rings, played nervously with any substance they chanced to touch.
+
+“Something’s happened to her, Lieutenant,” she went on. “I always told her as how it would. Marge—I told her a hundred times if I ever told her once—there’s a limit to the number of suckers you can play at one and the same time.”
+
+“You think that some man who was jealous perhaps attacked Endicott first and then got after her?”
+
+“Man? Men, Lieutenant, men. That brat kept the opposite of a harem, if you know what I mean.”
+
+===Chinese===
+“她明知道她妈在这儿等着她，还犯得着接着去什么夜总会吗？”
+
+委拉斯开兹夫人那双干瘦的手——指头上戴满了廉价的戒指——紧张地摆弄着它们偶然碰到的任何东西。
+
+“她出事了，中尉，”她接着说，“我早就跟她说过会出事的。玛吉——我跟她说过不下百遍，只要我说过一遍的话——同时候能让你耍的冤大头，数目可是有个限度的。”
+
+“您是觉得，有个吃醋的男人，先袭了恩迪科特，又转过头去对付她？”
+
+“男人？男人们，中尉，是男人们。那丫头养着一个跟后宫正好反过来的事情，你要听得懂我的意思。”
+
+===Original===
+“She isn’t your daughter, really, is she, Madame Velasquez?”
+
+“She was Alvarez’s only child by his first wife—some Spanish female hussy from Seville. What made you guess?”
+
+“The way you talked about her. But do keep right on, Madame Velasquez. What a remarkable pendant—it’s a rarity to see so perfect a ruby—may I?”
+
+Madame Velasquez simpered audibly while Lieutenant Valcour leaned forward and stared earnestly at the bit of paste.
+
+“My late husband, Lieutenant, used to say that nothing was too good for pretty Miramar. That’s my name, Lieutenant—Miramar.”
+
+“Few people are so happily named, Madame Velasquez. Tell me—let me rely upon your woman’s intuition—just what did Marge expect from Endicott?”
+
+Madame Velasquez leaned forward confidentially. An atmosphere as of frenzied heliotropes clung thickly about her.
+
+“Every last damn nickel she could get,” she said.
+
+===Chinese===
+“她其实不是您的亲生女儿，对吗，委拉斯开兹夫人？”
+
+“她是阿尔瓦雷斯跟他头一个妻子唯一的孩子——塞维利亚来的一个西班牙骚货。你怎么看出来的？”
+
+“听您说起她的口气呗。不过您只管往下说，委拉斯开兹夫人。好俊的一枚坠子——这么完美的一颗红宝石可真稀见——我能瞧瞧吗？”
+
+委拉斯开兹夫人嗤地笑出了声，瓦尔考中尉则探过身去，一本正经地端详起那一小块假宝石来。
+
+“我过世的丈夫常说，中尉，再好的东西配漂亮的米拉玛（Miramar）都不为过。这就是我的名字，中尉——米拉玛。”
+
+“名字起得这般讨喜的人可不多，委拉斯开兹夫人。跟我说说——让我倚仗一下您做女人的直觉——玛吉究竟想从恩迪科特那里得到什么？”
+
+委拉斯开兹夫人凑近身来，一副推心置腹的模样。一股仿佛发狂的天芥菜花香浓重地粘在她周身。
+
+“能从他身上榨到的最后一个子儿。”她说。
+
+===Original===
+Lieutenant Valcour assumed his most winning smile. “Scarcely an *affaire du cœur*, Madame Velasquez.” If he had had a moustache, he would have twirled it. “I suppose her early marriage embittered her, rather hardened her against men?”
+
+“Well, if it did I ain’t noticed it none.”
+
+“Perhaps Endicott came under the heading of business rather than pleasure?”
+
+“Well, yes, and then no.”
+
+“A happy combination?”
+
+“Just a combination. Not so damn happy.”
+
+“A little bickering now and then?”
+
+“A lot.”
+
+“Indeed? Marge was on the stage, wasn’t she?”
+
+“If you can call it the stage nowadays, Lieutenant.”
+
+“In the chorus, wasn’t she?”
+
+“Yes.”
+
+“And Harry Myles saw her and carried her off.”
+
+Madame Velasquez’s laugh was an art; unfortunately not a lost one. “The millionaire marriage,” she gasped. “My dear”—her hand found a resting place on one of Lieutenant Valcour’s knees—“he didn’t have a cent.”
+
+===Chinese===
+瓦尔考中尉堆起他最动人的一副笑脸。“这么说，算不得是什么*爱情的纠葛*（affaire du cœur）喽，委拉斯开兹夫人。”他要是有两撇髭，准会去捻上一捻。“我想，她那段早年的婚姻让她寒了心，倒叫她对男人多了几分狠劲？”
+
+“这个嘛，真要有那么回事，我可一点没瞧出来。”
+
+“或许恩迪科特之于她，归在生意一类，而不在情爱一类？”
+
+“嗯，是，可又不全是。”
+
+“一桩两全其美的结合？”
+
+“一桩结合罢了。狗屁的两全其美。”
+
+“时不时拌两句嘴？”
+
+“经常。”
+
+“是吗？玛吉从前是登台演出的，是吧？”
+
+“如今那些玩意儿也能叫登台的话，中尉。”
+
+“在歌舞队里，对吧？”
+
+“对。”
+
+“哈里·迈尔斯（Harry Myles）看上了她，就把她带走了。”
+
+委拉斯开兹夫人的笑是一门艺术；可惜并非一门失传的艺术。“嫁个大富翁嘞。”她倒抽一口气似地说。“亲爱的”——她那只手在瓦尔考中尉的一侧膝盖上找到了个安歇处——“他一个子儿都没有。”
+
+===Original===
+“She felt disappointed, I suppose?”
+
+“Disappointed!” Madame Velasquez fairly screamed the word at him, like an angry parrot. Her manner changed and became darkly mysterious. “I know my little know,” she said. “You can believe me, Lieutenant, little Miramar’s not the boob some parties I could mention, but won’t, think she is.” Her voice grew harsh with the gritty quality of a file. “I’ll learn her to leave me in the ditch like this.”
+
+“Then you think Marge purposely isn’t here to greet you?”
+
+It was a sweet little bunch of filth, taken all in all, thought Lieutenant Valcour. It was perfectly plain: Madame Velasquez either held definite knowledge that Marge had killed Harry Myles, or else had convinced Marge that she knew. And then Madame Velasquez had simply bled Marge of all the money she could get.
+
+===Chinese===
+“我看她挺失望吧？”
+
+“失望！”委拉斯开兹夫人简直是冲他尖叫出这个词的，像一只发怒的鹦鹉。她的神色一变，转为阴沉沉的诡秘。“我心里那点小九九，我心里有数。”她说，“中尉，你信我好了，小米拉玛可不是某些人——我不点名，他们也自知——所以为的那个傻瓜蛋。”她的嗓音变得粗厉起来，带着一股锉刀般砂碜的质感。“我得好好教教她，竟敢这么把我撂在沟里。”
+
+“那您是觉得，玛吉是故意不在这儿迎您了？”
+
+这一小团肮脏倒也自有其讨喜之处，通盘看来，瓦尔考中尉心想。一切都明摆着：委拉斯开兹夫人要么当真握着玛吉杀了哈里·迈尔斯的实据，要么便是叫玛吉相信了她握着这实据。其后，委拉斯开兹夫人便干脆利落地从玛吉身上榨干了她能榨到的每一分钱。
+
+===Original===
+“Is Marge frightened easily, Madame Velasquez?”
+
+“About some things.”
+
+The reddish, dusty-looking curls nodded vigorously. Lieutenant Valcour looked at his watch. It was one-thirty. He stood up.
+
+“Thank you for receiving me, Madame Velasquez. If I leave you a telephone number would you care to call me up when Marge comes in? Or will you be in bed?”
+
+“Leave your number, Lieutenant.” The seamy enamelled face became more nutlike than ever. “I got a thing or two to talk over with that female Brigham Young.” She raised a beringed hand and held it unescapably close to Lieutenant Valcour’s lips.
+
+He brushed them gently against a hardened coat of whiting, smiled his pleasantest, and left, assisted doorward by what might at one time have been called a sigh.
+
+===Chinese===
+“玛吉容易受惊吗，委拉斯开兹夫人？”
+
+“要看是什么事。”
+
+那赤红色、蒙着尘似的卷儿有力地点了点。瓦尔考中尉看了看表。一点半。他站起身来。
+
+“多谢您接待我，委拉斯开兹夫人。要是我给您留个电话号码，玛吉回来的时候，您肯不肯打个电话通知我？或者您这会儿就要歇下了？”
+
+“留下号码吧，中尉。”那张满是裂纹的珐琅脸越发像一颗坚果了。“我正有一两件事要找那个女杨百翰好好说道说道。”她举起一只戴满戒指的手，不容分说地凑到瓦尔考中尉唇边。
+
+他轻轻地在那层硬邦邦的白粉壳上碰了碰唇，绽出他最和悦的一笑，随即告辞；一种往日里或许能被称作叹息的气息，把他一路送到了门口。
+
+===Original===
+He paused for a moment in the small foyer, after putting on his hat and coat, and pencilled the Endicotts’ telephone number on one of his cards. He started back to give it to Madame Velasquez.
+
+She wasn’t in the room where he had left her, and the room’s other door stood ajar. He crossed to it softly and looked in. Madame Velasquez—yes, he convinced himself, it *was* Madame Velasquez—was sitting before a dresser. Her wig was off, and her heavily enamelled face peered into a mirror beneath thin knots of corn-gray hair. As the lonely, weak old voice rose and fell, Lieutenant Valcour caught a word or two of what Madame Velasquez was saying:
+
+“He didn’t know—if I went and told her once, I told her a thousand times—he didn’t *know*.” There followed a short, dreadful noise that passed as laughter. “But *I* know—Miramar knows, darling—you little lousy…”
+
+Lieutenant Valcour retreated softly. He left the card lying on a table. He went outside and closed the door. He rang for the elevator and shut his eyes while waiting for it to come up. There were times when they grew a little weary from looking too intimately upon life.
+
+Down in the lobby he used the house telephone and called up the Endicotts’.
+
+“Lieutenant Valcour talking,” he said.
+
+“O’Brian, sir.”
+
+“Everything quiet?”
+
+“Indeed and it is, sir.”
+
+===Chinese===
+他在小门厅里停了片刻，戴好帽子、穿好大衣之后，用铅笔在一张自己的名片上写下恩迪科特家的电话号码。他转身回去，想把它交给委拉斯开兹夫人。
+
+她已不在他刚才离开她时的那间屋里，而那间屋子的另一扇门正半掩着。他悄悄走过去，朝里张望。委拉斯开兹夫人——没错，他让自己确信，那*确是*委拉斯开兹夫人——正坐在梳妆台前。她的假发已经摘了下来，那张涂得厚厚珐琅的脸，从一绺绺稀疏的玉米灰头发底下，朝着镜子端详。那孤独而虚弱的老嗓音起起落落，瓦尔考中尉断断续续地听清了委拉斯开兹夫人说的几个字：
+
+“他不知道——我要是去跟她说过一遍，那我就跟她说过一千遍——他不*知道*。”接下来是一阵短促而可怕的声响，姑且算是笑声。“可*我*知道——米拉玛知道，亲爱的——你这下流的小……”
+
+瓦尔考中尉悄悄退了回来。他把名片留在一张桌上，走出门外，带上了门。他按铃叫电梯，等它升上来的时候，闭上了眼睛。有时候，看生活看得太深太切，眼睛也会生出几分倦意。
+
+到了楼下门厅，他用楼内的内线电话打到恩迪科特家。
+
+“我是瓦尔考中尉。”他说。
+
+“奥布赖恩（O’Brian），长官。”
+
+“一切无事？”
+
+“千真万确，无事，长官。”
+
+===Original===
+“Mr. Hollander get there yet?”
+
+“He’s just this minute after arriving, sir. He’s upstairs with Dr. Worth now.”
+
+“Did he identify himself all right?”
+
+“He did that, Lieutenant, with cards and a driver’s licence.”
+
+“Good. I’ll be along in about an hour now. Goodbye.”
+
+He was helped by the bitter wind as he walked east to Broadway. He found a taxi and gave the driver Hollander’s address on East Fifty-second Street. He settled back and closed his eyes. He went to sleep.
+
+===Chinese===
+“霍兰德先生到了吗？”
+
+“这工夫刚到，长官。这会儿正跟沃思医生（Dr. Worth）在楼上呢。”
+
+“他的身份核对清楚了吗？”
+
+“核对清楚了，中尉，有名片，还有驾驶执照。”
+
+“好。我大概过一个钟头就回去。再见。”
+
+他朝东朝百老汇（Broadway）走去，那股刺骨的寒风倒像是在搀着他走。他寻到一辆出租车，把霍兰德在东五十二街（East Fifty-second Street）的住址报给了司机。他往后一靠，合上眼，睡了过去。
+
+## XIII 2:01 a.m.—Glittering Eyes / 十三 凌晨二时零一分——闪闪发光的眼睛
+
+===Original===
+Nurse Murrow didn’t slumber, exactly; it was much too slender a lapse from consciousness for that. But it was not until the second gentle rapping that she stood up.
+
+Someone was rapping on the hall door.
+
+She glanced at her wrist watch as she crossed the room, and was glad to note that it was just after two o’clock. Three or four hours, now, and it would be dawn. She’d get some coffee, then, and her work for the night would be almost over.
+
+As she turned the key in the lock she noticed with a sharp thrill of interest that the two policemen, very quiet, very alert, but still sitting on their chairs in the bathroom doorway, had each drawn a gun from its holster and was holding it by his side. She opened the door.
+
+Dr. Worth, his dignity considerably muffled in camel’s hair, stood in the corridor with a stranger.
+
+“Miss Murrow,” he said, “this is Mr. Thomas Hollander, the friend who is going to sit up with Mr. Endicott. He understands everything about the situation, and I have advised him just what to do.”
+
+“Yes, Doctor.”
+
+Dr. Worth failed futilely in suppressing a yawn. “Are there any reports?”
+
+“No, Doctor.”
+
+“Then I’ll return to my room. Call me at the slightest indication.”
+
+“Yes, Doctor.”
+
+===Chinese===
+默罗护士（Nurse Murrow）算不上睡着；那不过是从清醒之中极其轻微的一丝走神罢了。可直到第二下轻轻的叩门声响起，她才站起身来。
+
+有人在叩走廊那扇门。
+
+她一边穿过房间，一边瞟了一眼腕上的手表，暗暗高兴地注意到刚过两点钟。再有三四个钟头，天就该亮了。到时候她去弄点咖啡喝，这一夜的活计也就差不多收尾了。
+
+她转动锁孔里的钥匙时，敏锐而兴致勃勃地注意到，那两个警察——悄无声息、警觉非常，却仍坐在浴室门口的椅子上——已各自从枪套里拔出了枪，垂在手边。她打开了门。
+
+沃思医生（Dr. Worth），他那一身气派被驼毛大衣裹得严严实实，正和一个陌生人一同站在走廊里。
+
+“默罗小姐，”他说，“这位是托马斯·霍兰德先生（Mr. Thomas Hollander），就是来陪恩迪科特先生（Mr. Endicott）熬夜的那位朋友。情况他都了然于胸，该怎么做我也已向他交代分明。”
+
+“好的，医生。”
+
+沃思医生徒劳地想压下一个哈欠，却没压住。“有什么动静要汇报吗？”
+
+“没有，医生。”
+
+“那我就回自己房间去了。一有风吹草动就叫我。”
+
+“好的，医生。”
+
+===Original===
+Hollander came inside. Miss Murrow closed the door and locked it again. She stood watching Hollander as he went an uncertain step or two toward the bed, with that natural hesitation with which one approaches the very ill. He was a personable young man in his thirties. He was more than personable, she decided. Not handsome, exactly—heavens, no—she corrected herself rapidly. The features weren’t moulded in the tiresome regularity of handsomeness. Engaging? Perhaps. A body perfectly proportioned, with the broad shoulders and slim hips of a fighter—of, yes, a prize fighter—an amateur sportsman.
+
+Hollander had finished with staring down at Endicott. His walk, as he came over to where she was standing, caused Miss Murrow to change her opinion as to his vocation. She put him down as a sailor, a yachtsman. There was a buoyancy, a certain fluidity, in his movements, as if his feet were accustomed to maintaining him with poise across the surfaces of moving things. His eyes, except for one flashing glance, did not meet her own directly.
+
+“Is it all right to smoke?” he said.
+
+Miss Murrow smiled apologetically. “I’m afraid not, Mr. Hollander. Mr. Endicott’s lungs require as clear air as possible. I’ve even opened that window a little to keep the atmosphere in the room quite fresh.” She nodded toward the window above the large mahogany chest. The sash was up about six or seven inches from the bottom.
+
+“Oh.” Hollander continued to stand before her, giving her still that peculiar effect of movement. There was nothing perceptible about it. His body was like a stolid field, motionless, beneath drifting shadows of the clouds. “Will Dr. Worth be here when Herb comes to?”
+
+Nurse Murrow felt a professional stiffening. “I will inform Dr. Worth at the first sign of returning consciousness.”
+
+“How?”
+
+“I beg your pardon?”
+
+“How’ll you inform him?”
+
+“By going up to his room, of course.”
+
+“Oh.” Hollander’s gaze wavered about at the line of her chin. “Then I’ll just baby Herb along until you get back down here with the doctor.”
+
+“The doctor and I will undoubtedly be back before Mr. Endicott actually does come to.”
+
+“Uh-huh. Good kid, Herb.”
+
+===Chinese===
+霍兰德走了进来。默罗小姐关上门，重新落了锁。她站着看霍兰德朝床边迈了一两步犹疑的步子，带着人走近重病之人时那种天然的迟疑。他是个三十来岁、风度翩翩的年轻人。他岂止是风度翩翩——她暗自断定。说英俊嘛，倒也并不确切——老天，哪儿谈得上——她赶紧自我更正。五官并不是按照那种令人乏味的英俊模子刻出来的。讨人喜欢？或许吧。身材比例完美，有着一副宽肩窄胯——像是个拳手——对了，是职业拳手——一名业余运动员的体格。
+
+霍兰德俯视完恩迪科特，已直起身来。他朝她站立处走过来时那走路的姿态，让默罗小姐改了对他职业的判断。她断定他是个水手，个中游艇玩家。他的动作里有一种轻快的弹力，一种流畅，仿佛他的双脚早已习惯在运动着的表面之上保持他的身姿平衡。他的眼睛——除了一道一闪而过的目光外——并不与她的眼睛正面对视。
+
+“可以抽烟吗？”他说。
+
+默罗小姐歉然一笑。“恐怕不行，霍兰德先生。恩迪科特先生的肺需要尽可能清新的空气。我甚至把那扇窗子也稍微推开了一些，好让这屋里的空气保持十足的新鲜。”她朝那只大红木柜上方的窗子点了点头。窗扇从底下抬起约莫六七英寸。
+
+“哦。”霍兰德仍站在她面前，仍给她那种奇异的、仿佛在动的错觉。其中又说不清究竟。他的身体好比一片沉稳的原野，纹丝不动，任凭云影从上空飘过。“赫布醒过来的时候，沃思医生会在场吗？”
+
+默罗护士感到一种职业性的凛然。“一有恢复意识的迹象，我便会通知沃思医生。”
+
+“怎么通知？”
+
+“您说什么？”
+
+“您怎么通知他？”
+
+“当然是上他房间去呀。”
+
+“哦。”霍兰德的目光在她下巴一线游移不定。“那我就先把赫布将就哄着，等你和医生下回来这儿。”
+
+“在恩迪科特先生当真醒过来之前，医生和我必定已经回来了。”
+
+“嗯。赫布这小子不错。”
+
+===Original===
+She threw out a tentative feeler.
+
+“You and he are great friends, Mr. Hollander?”
+
+“Buddies. War buddies.”
+
+Miss Murrow’s thoughts fled back along old trails. “How splendid! So few war friendships have really lasted, Mr. Hollander. I know it’s been so in my case, and with so many, many others.” A faint flush crept over her palish cheeks and made her look rather young again. “There was a girl with me in hospital at Chaumont, and we just knew we were going to be friends for life, but she lives out in Akron, Ohio.”
+
+“Uh-huh.”
+
+“We wrote quite regularly for a while after we got back from France—we both sailed from Brest on the Amerika—but then it sort of dwindled. Postal cards—picture postal cards at Christmas. Last year we didn’t even send any. I wonder what she’d be like if I saw her again. Have you ever wondered about people whom you’ve once been very fond of, that way—about whether they change in time, I mean?”
+
+“Everything changes.”
+
+“Doesn’t it, though? Just like the seasons. Oh, I do think you can draw so many happy comparisons between life and nature. They’re interlinked, if you get what I mean. That’s why the weather is so affecting. I just can’t help feeling gloomy on a gloomy day, and when it’s bright and cheerful and all sunshiny outside, why then I’m that way, too.”
+
+“Cripes!” muttered Hollander softly.
+
+“What did you say, Mr. Hollander?”
+
+“I said that was nice.”
+
+“Now I suppose with you and Mr. Endicott you see each other quite regularly.”
+
+“Now and then.”
+
+“I suppose whenever your business permits?”
+
+His look flicked her like a whip.
+
+“Where’ll I sit?” he said.
+
+===Chinese===
+她抛出一句试探的话头。
+
+“您和他交情很深吧，霍兰德先生？”
+
+“老伙计。战场上的老伙计。”
+
+默罗小姐的思绪顺着旧日的径路飞了回去。“多好啊！战争里结下的友谊，能真正维系下来的实在不多，霍兰德先生。我知道我自己便是如此，还有许许多多别的人也是。”一缕淡淡的红晕爬上她那略显苍白的脸颊，使她看上去又颇为年轻了。“当年在肖蒙（Chaumont）的医院里，有个姑娘和我在一起，我们当时就认定了要一辈子做朋友，可她如今住在俄亥俄州的阿克伦（Akron, Ohio）。”
+
+“嗯。”
+
+“我们从法国回来以后，有阵子还颇为规律地通信——我俩都是从布雷斯特（Brest）乘‘美洲号’（Amerika）回国的——可后来便慢慢淡了下去。明信片——圣诞节寄寄图画明信片。到了去年，我们连明信片也不寄了。不知道若是我再见到她，她会变成什么模样。您可曾这样揣想过那些您一度十分喜爱的人——我是说，揣想他们会不会随着时间而改变？”
+
+“一切都会变。”
+
+“可不是吗？就像四季更替一样。哦，我当真觉得，在人生与自然之间能找出许许多多令人欣喜的类比。两者是彼此相连的，不知您明不明白我的意思。正因如此，天气才会这般牵动人心。阴沉的日子里我就是忍不住跟着心情阴郁，而外头明亮欢畅、一片阳光普照的时候，那我也就跟着那个样子了。”
+
+“我的天！”霍兰德低声嘟囔了一句。
+
+“您说什么，霍兰德先生？”
+
+“我说，这话挺不错的。”
+
+“这会儿我想，您和恩迪科特先生该是相当常见面的吧？”
+
+“偶尔见见。”
+
+“想必是您生意上得空的时候吧？”
+
+他的目光像鞭子一样朝她一抽。
+
+“我坐哪儿？”他说。
+
+===Original===
+Nurse Murrow vanished within her professional sphere.
+
+“Near the patient, please.”
+
+She wondered whether he had meant to snub her. It wasn’t a snub exactly. Yes, it was, too. Well, what of it? He was attractive enough to get away with it, and it probably was nothing but brusqueness, after all. Many strong men were brusque—purposely so to hide a tender interior. There was a man, and a millionaire at that… Hollander was back again beside her. She wondered whether it was so—whether people who didn’t look into your eyes were people whom it was unsafe to trust.
+
+“Just what do you know about all this?” he said softly.
+
+“About all what, Mr. Hollander?”
+
+“About the police being in the house.”
+
+“Isn’t it just too thrilling?”
+
+“Uh-huh. Whom do they suspect?”
+
+Miss Murrow began to feel friendly again. He was so good-looking. She wished she had a whole lot of exciting and important information to give him that would keep him standing there listening, so that she could just stare at him and try to put her finger on the source of that amazing effect of fluidity.
+
+“They haven’t said whom they suspect, really.” She lowered her voice to an appropriate pitch. “But I know they think it’s somebody who is in the house.”
+
+Hollander’s voice was a whisper. “You wouldn’t say it was Mrs. Endicott whom they suspect, would you?”
+
+Miss Murrow appeared a trifle shocked. “Oh, it would be too dreadful to think a wife would harm a husband. But it does happen.” Her mind tabulated the news offered daily by the papers. “Why, it happens almost every day. Oh, you don’t think—”
+
+“Certainly I don’t think she did it,” Hollander said fiercely. “It’s what the police think that I’m trying to get at. What makes you so sure they’re going to hang it onto somebody who’s in the house?”
+
+Miss Murrow nodded toward the bathroom door. “From the way they’re guarding Mr. Endicott from being attacked again. From being attacked,” she added, “before he can make a statement.”
+
+“Then they’re still just guessing?”
+
+“Just guessing.”
+
+It seemed to satisfy Hollander, and he managed to convey the impression that the conversation, so far as he was concerned, had come to an end. Miss Murrow went over to her chair in a corner of the room and sat down. He was deep, she decided. Yes, a deep creature, with deep impulses.…
+
+===Chinese===
+默罗护士遁入了她那职业的疆界之内。
+
+“请坐在病人近旁。”
+
+她暗自琢磨他是不是有意给她个钉子碰。倒也算不上钉子。不，也算得上。嗯，那又如何？他这人够迷人的，就算这么干也吃不了亏，况且那说不定不过是直率罢了。许多强壮的男人都直率——是有意为之，好藏住一颗柔软的心。从前有这么个人，而且还是个百万富翁……霍兰德又回到了她身旁。她不禁怀疑事情是不是当真如此——那些不直视你眼睛的人，是不是些信不过的人。
+
+“这事您究竟知道多少？”他轻声说。
+
+“知道什么呀，霍兰德先生？”
+
+“知道这宅子里有警察这事。”
+
+“这岂不是太刺激了吗？”
+
+“嗯。他们怀疑谁？”
+
+默罗小姐又重新对他生出好感来。他长得真够好看的。她真希望自己手里有一大堆刺激而紧要的情报好告诉他，好让他一直站在那里听着，她便可以只管凝视他、设法找出那种惊人的流畅感的源头究竟何在。
+
+“他们并没有说出怀疑的是谁，真的。”她把嗓音压到恰到好处的低度。“可我知道，他们认为这是这宅子里的什么人干的。”
+
+霍兰德的声音低成了耳语。“您该不是说他们怀疑的是恩迪科特夫人（Mrs. Endicott）吧？”
+
+默罗小姐的神情显出几分骇然。“哦，想想妻子会加害丈夫，那也太可怕了。可这种事确是有的。”她脑中开列出报纸每天奉上的那些新闻。“哎呀，这种事几乎天天都有。哦，您该不是觉得——”
+
+“我当然不认为是她干的，”霍兰德激烈地说，“我想探明的，是警察怎么想。您凭什么这么肯定他们要把这案子栽到宅子里的人头上？”
+
+默罗小姐朝浴室那扇门点了点头。“从他们防范恩迪科特先生再遭袭击的样子上看得出来。防范他遭袭击，”她补了一句，“趁他还没能作出陈述之前。”
+
+“那他们终究还只是在瞎猜？”
+
+“只是在瞎猜。”
+
+这似乎让霍兰德心满意足了，他设法传递出一种印象：就他而言，这场谈话已经到此为止。默罗小姐走到房间角落里自己的椅子前坐下。他城府很深，她断定。是的，一个深沉的家伙，怀着深沉的冲动。……
+
+===Original===
+Cassidy and Hansen tilted back their chairs a bit and, with loosened collars, settled for the last tiring watches of the night. They had nodded briefly to Hollander, and he had nodded just as briefly in return. He looked to them like a good scout. Like one of the boys. Regular. Cassidy tried to remember what that last line of hooey was that the lieutenant had shot at them about Hollander. Something about cats. About two cats, that was it, watching a promenading and nearsighted mouse. Nuts.
+
+Hollander took an armchair and pushed it close to the head of the bed. It was an upholstered armchair, heavy, and with a tall solid back. He placed it so that its back was to the bathroom door. The back also obliquely obscured him from a full view on the part of Nurse Murrow. He vanished into its overstuffed depths and settled down. His eyes travelled slowly along the spread until they came to rest with a curious fixity on the smooth, masklike face of his friend Endicott.
+
+Then the pupils of Hollander’s eyes contracted until they glittered like the heads of two bright pins.
+
+===Chinese===
+卡西迪（Cassidy）和汉森（Hansen）把椅子往后一翘，松开衣领，准备熬过这一夜最后那几班令人困乏的值守。他们朝霍兰德略一点头，他也一样简短地点头作答。在他们看来，他像个够意思的好伙计。像大伙儿里头的一员。正派。卡西迪努力回想中尉刚才就霍兰德向他们撂下的最后那句废话是什么来着。什么关于猫的。是说两只猫，没错，盯着一只踱来踱去的、近视的老鼠。扯淡。
+
+霍兰德拖过一张扶手椅，把它推到床头边。那是一张蒙了软垫的扶手椅，分量沉重，靠背又高又实。他把椅子摆成椅背正对着浴室门的位置。这椅背也斜斜地遮住了他自己，让默罗护士没法把他整个儿看个齐全。他没入了那软垫塞得鼓鼓囊囊的深处，安顿下来。他的目光顺着床罩缓缓游移，最终以一种古怪的专注，落定在他朋友恩迪科特那张光滑的、面具般的脸上。
+
+紧接着，霍兰德的瞳孔骤然收缩，直到像两枚亮闪闪的针头一般熠熠发亮。
+
 ## XIV 2:01 a.m.—An Empty Sheath / 十四 凌晨二时零一分——空鞘
 
 ===Original===
@@ -387,258 +4298,6 @@ Lieutenant Valcour did not get the connection, because Mr. Smith drew a pliable 
 嘴上虽说答应了，史密斯先生却跟着瓦尔考中尉穿过这公寓里的另外两间屋子，身上那股寻衅的意味越来越浓。搜查一无所获之后，瓦尔考中尉走到一部电话机前，拨了恩迪科特家的号码——这当儿，史密斯先生便站在他近旁，稍稍偏后。
 
 瓦尔考中尉没能接通电话，因为史密斯先生从口袋里掏出一根外包皮革、柔软易弯的铅头短棍，照着瓦尔考中尉的脑袋，一下抡了上去。
-
-## XIII 2:01 a.m.—Glittering Eyes / 十三 凌晨二时零一分——闪闪发光的眼睛
-
-===Original===
-Nurse Murrow didn’t slumber, exactly; it was much too slender a lapse from consciousness for that. But it was not until the second gentle rapping that she stood up.
-
-Someone was rapping on the hall door.
-
-She glanced at her wrist watch as she crossed the room, and was glad to note that it was just after two o’clock. Three or four hours, now, and it would be dawn. She’d get some coffee, then, and her work for the night would be almost over.
-
-As she turned the key in the lock she noticed with a sharp thrill of interest that the two policemen, very quiet, very alert, but still sitting on their chairs in the bathroom doorway, had each drawn a gun from its holster and was holding it by his side. She opened the door.
-
-Dr. Worth, his dignity considerably muffled in camel’s hair, stood in the corridor with a stranger.
-
-“Miss Murrow,” he said, “this is Mr. Thomas Hollander, the friend who is going to sit up with Mr. Endicott. He understands everything about the situation, and I have advised him just what to do.”
-
-“Yes, Doctor.”
-
-Dr. Worth failed futilely in suppressing a yawn. “Are there any reports?”
-
-“No, Doctor.”
-
-“Then I’ll return to my room. Call me at the slightest indication.”
-
-“Yes, Doctor.”
-
-===Chinese===
-默罗护士（Nurse Murrow）算不上睡着；那不过是从清醒之中极其轻微的一丝走神罢了。可直到第二下轻轻的叩门声响起，她才站起身来。
-
-有人在叩走廊那扇门。
-
-她一边穿过房间，一边瞟了一眼腕上的手表，暗暗高兴地注意到刚过两点钟。再有三四个钟头，天就该亮了。到时候她去弄点咖啡喝，这一夜的活计也就差不多收尾了。
-
-她转动锁孔里的钥匙时，敏锐而兴致勃勃地注意到，那两个警察——悄无声息、警觉非常，却仍坐在浴室门口的椅子上——已各自从枪套里拔出了枪，垂在手边。她打开了门。
-
-沃思医生（Dr. Worth），他那一身气派被驼毛大衣裹得严严实实，正和一个陌生人一同站在走廊里。
-
-“默罗小姐，”他说，“这位是托马斯·霍兰德先生（Mr. Thomas Hollander），就是来陪恩迪科特先生（Mr. Endicott）熬夜的那位朋友。情况他都了然于胸，该怎么做我也已向他交代分明。”
-
-“好的，医生。”
-
-沃思医生徒劳地想压下一个哈欠，却没压住。“有什么动静要汇报吗？”
-
-“没有，医生。”
-
-“那我就回自己房间去了。一有风吹草动就叫我。”
-
-“好的，医生。”
-
-===Original===
-Hollander came inside. Miss Murrow closed the door and locked it again. She stood watching Hollander as he went an uncertain step or two toward the bed, with that natural hesitation with which one approaches the very ill. He was a personable young man in his thirties. He was more than personable, she decided. Not handsome, exactly—heavens, no—she corrected herself rapidly. The features weren’t moulded in the tiresome regularity of handsomeness. Engaging? Perhaps. A body perfectly proportioned, with the broad shoulders and slim hips of a fighter—of, yes, a prize fighter—an amateur sportsman.
-
-Hollander had finished with staring down at Endicott. His walk, as he came over to where she was standing, caused Miss Murrow to change her opinion as to his vocation. She put him down as a sailor, a yachtsman. There was a buoyancy, a certain fluidity, in his movements, as if his feet were accustomed to maintaining him with poise across the surfaces of moving things. His eyes, except for one flashing glance, did not meet her own directly.
-
-“Is it all right to smoke?” he said.
-
-Miss Murrow smiled apologetically. “I’m afraid not, Mr. Hollander. Mr. Endicott’s lungs require as clear air as possible. I’ve even opened that window a little to keep the atmosphere in the room quite fresh.” She nodded toward the window above the large mahogany chest. The sash was up about six or seven inches from the bottom.
-
-“Oh.” Hollander continued to stand before her, giving her still that peculiar effect of movement. There was nothing perceptible about it. His body was like a stolid field, motionless, beneath drifting shadows of the clouds. “Will Dr. Worth be here when Herb comes to?”
-
-Nurse Murrow felt a professional stiffening. “I will inform Dr. Worth at the first sign of returning consciousness.”
-
-“How?”
-
-“I beg your pardon?”
-
-“How’ll you inform him?”
-
-“By going up to his room, of course.”
-
-“Oh.” Hollander’s gaze wavered about at the line of her chin. “Then I’ll just baby Herb along until you get back down here with the doctor.”
-
-“The doctor and I will undoubtedly be back before Mr. Endicott actually does come to.”
-
-“Uh-huh. Good kid, Herb.”
-
-===Chinese===
-霍兰德走了进来。默罗小姐关上门，重新落了锁。她站着看霍兰德朝床边迈了一两步犹疑的步子，带着人走近重病之人时那种天然的迟疑。他是个三十来岁、风度翩翩的年轻人。他岂止是风度翩翩——她暗自断定。说英俊嘛，倒也并不确切——老天，哪儿谈得上——她赶紧自我更正。五官并不是按照那种令人乏味的英俊模子刻出来的。讨人喜欢？或许吧。身材比例完美，有着一副宽肩窄胯——像是个拳手——对了，是职业拳手——一名业余运动员的体格。
-
-霍兰德俯视完恩迪科特，已直起身来。他朝她站立处走过来时那走路的姿态，让默罗小姐改了对他职业的判断。她断定他是个水手，个中游艇玩家。他的动作里有一种轻快的弹力，一种流畅，仿佛他的双脚早已习惯在运动着的表面之上保持他的身姿平衡。他的眼睛——除了一道一闪而过的目光外——并不与她的眼睛正面对视。
-
-“可以抽烟吗？”他说。
-
-默罗小姐歉然一笑。“恐怕不行，霍兰德先生。恩迪科特先生的肺需要尽可能清新的空气。我甚至把那扇窗子也稍微推开了一些，好让这屋里的空气保持十足的新鲜。”她朝那只大红木柜上方的窗子点了点头。窗扇从底下抬起约莫六七英寸。
-
-“哦。”霍兰德仍站在她面前，仍给她那种奇异的、仿佛在动的错觉。其中又说不清究竟。他的身体好比一片沉稳的原野，纹丝不动，任凭云影从上空飘过。“赫布醒过来的时候，沃思医生会在场吗？”
-
-默罗护士感到一种职业性的凛然。“一有恢复意识的迹象，我便会通知沃思医生。”
-
-“怎么通知？”
-
-“您说什么？”
-
-“您怎么通知他？”
-
-“当然是上他房间去呀。”
-
-“哦。”霍兰德的目光在她下巴一线游移不定。“那我就先把赫布将就哄着，等你和医生下回来这儿。”
-
-“在恩迪科特先生当真醒过来之前，医生和我必定已经回来了。”
-
-“嗯。赫布这小子不错。”
-
-===Original===
-She threw out a tentative feeler.
-
-“You and he are great friends, Mr. Hollander?”
-
-“Buddies. War buddies.”
-
-Miss Murrow’s thoughts fled back along old trails. “How splendid! So few war friendships have really lasted, Mr. Hollander. I know it’s been so in my case, and with so many, many others.” A faint flush crept over her palish cheeks and made her look rather young again. “There was a girl with me in hospital at Chaumont, and we just knew we were going to be friends for life, but she lives out in Akron, Ohio.”
-
-“Uh-huh.”
-
-“We wrote quite regularly for a while after we got back from France—we both sailed from Brest on the Amerika—but then it sort of dwindled. Postal cards—picture postal cards at Christmas. Last year we didn’t even send any. I wonder what she’d be like if I saw her again. Have you ever wondered about people whom you’ve once been very fond of, that way—about whether they change in time, I mean?”
-
-“Everything changes.”
-
-“Doesn’t it, though? Just like the seasons. Oh, I do think you can draw so many happy comparisons between life and nature. They’re interlinked, if you get what I mean. That’s why the weather is so affecting. I just can’t help feeling gloomy on a gloomy day, and when it’s bright and cheerful and all sunshiny outside, why then I’m that way, too.”
-
-“Cripes!” muttered Hollander softly.
-
-“What did you say, Mr. Hollander?”
-
-“I said that was nice.”
-
-“Now I suppose with you and Mr. Endicott you see each other quite regularly.”
-
-“Now and then.”
-
-“I suppose whenever your business permits?”
-
-His look flicked her like a whip.
-
-“Where’ll I sit?” he said.
-
-===Chinese===
-她抛出一句试探的话头。
-
-“您和他交情很深吧，霍兰德先生？”
-
-“老伙计。战场上的老伙计。”
-
-默罗小姐的思绪顺着旧日的径路飞了回去。“多好啊！战争里结下的友谊，能真正维系下来的实在不多，霍兰德先生。我知道我自己便是如此，还有许许多多别的人也是。”一缕淡淡的红晕爬上她那略显苍白的脸颊，使她看上去又颇为年轻了。“当年在肖蒙（Chaumont）的医院里，有个姑娘和我在一起，我们当时就认定了要一辈子做朋友，可她如今住在俄亥俄州的阿克伦（Akron, Ohio）。”
-
-“嗯。”
-
-“我们从法国回来以后，有阵子还颇为规律地通信——我俩都是从布雷斯特（Brest）乘‘美洲号’（Amerika）回国的——可后来便慢慢淡了下去。明信片——圣诞节寄寄图画明信片。到了去年，我们连明信片也不寄了。不知道若是我再见到她，她会变成什么模样。您可曾这样揣想过那些您一度十分喜爱的人——我是说，揣想他们会不会随着时间而改变？”
-
-“一切都会变。”
-
-“可不是吗？就像四季更替一样。哦，我当真觉得，在人生与自然之间能找出许许多多令人欣喜的类比。两者是彼此相连的，不知您明不明白我的意思。正因如此，天气才会这般牵动人心。阴沉的日子里我就是忍不住跟着心情阴郁，而外头明亮欢畅、一片阳光普照的时候，那我也就跟着那个样子了。”
-
-“我的天！”霍兰德低声嘟囔了一句。
-
-“您说什么，霍兰德先生？”
-
-“我说，这话挺不错的。”
-
-“这会儿我想，您和恩迪科特先生该是相当常见面的吧？”
-
-“偶尔见见。”
-
-“想必是您生意上得空的时候吧？”
-
-他的目光像鞭子一样朝她一抽。
-
-“我坐哪儿？”他说。
-
-===Original===
-Nurse Murrow vanished within her professional sphere.
-
-“Near the patient, please.”
-
-She wondered whether he had meant to snub her. It wasn’t a snub exactly. Yes, it was, too. Well, what of it? He was attractive enough to get away with it, and it probably was nothing but brusqueness, after all. Many strong men were brusque—purposely so to hide a tender interior. There was a man, and a millionaire at that… Hollander was back again beside her. She wondered whether it was so—whether people who didn’t look into your eyes were people whom it was unsafe to trust.
-
-“Just what do you know about all this?” he said softly.
-
-“About all what, Mr. Hollander?”
-
-“About the police being in the house.”
-
-“Isn’t it just too thrilling?”
-
-“Uh-huh. Whom do they suspect?”
-
-Miss Murrow began to feel friendly again. He was so good-looking. She wished she had a whole lot of exciting and important information to give him that would keep him standing there listening, so that she could just stare at him and try to put her finger on the source of that amazing effect of fluidity.
-
-“They haven’t said whom they suspect, really.” She lowered her voice to an appropriate pitch. “But I know they think it’s somebody who is in the house.”
-
-Hollander’s voice was a whisper. “You wouldn’t say it was Mrs. Endicott whom they suspect, would you?”
-
-Miss Murrow appeared a trifle shocked. “Oh, it would be too dreadful to think a wife would harm a husband. But it does happen.” Her mind tabulated the news offered daily by the papers. “Why, it happens almost every day. Oh, you don’t think—”
-
-“Certainly I don’t think she did it,” Hollander said fiercely. “It’s what the police think that I’m trying to get at. What makes you so sure they’re going to hang it onto somebody who’s in the house?”
-
-Miss Murrow nodded toward the bathroom door. “From the way they’re guarding Mr. Endicott from being attacked again. From being attacked,” she added, “before he can make a statement.”
-
-“Then they’re still just guessing?”
-
-“Just guessing.”
-
-It seemed to satisfy Hollander, and he managed to convey the impression that the conversation, so far as he was concerned, had come to an end. Miss Murrow went over to her chair in a corner of the room and sat down. He was deep, she decided. Yes, a deep creature, with deep impulses.…
-
-===Chinese===
-默罗护士遁入了她那职业的疆界之内。
-
-“请坐在病人近旁。”
-
-她暗自琢磨他是不是有意给她个钉子碰。倒也算不上钉子。不，也算得上。嗯，那又如何？他这人够迷人的，就算这么干也吃不了亏，况且那说不定不过是直率罢了。许多强壮的男人都直率——是有意为之，好藏住一颗柔软的心。从前有这么个人，而且还是个百万富翁……霍兰德又回到了她身旁。她不禁怀疑事情是不是当真如此——那些不直视你眼睛的人，是不是些信不过的人。
-
-“这事您究竟知道多少？”他轻声说。
-
-“知道什么呀，霍兰德先生？”
-
-“知道这宅子里有警察这事。”
-
-“这岂不是太刺激了吗？”
-
-“嗯。他们怀疑谁？”
-
-默罗小姐又重新对他生出好感来。他长得真够好看的。她真希望自己手里有一大堆刺激而紧要的情报好告诉他，好让他一直站在那里听着，她便可以只管凝视他、设法找出那种惊人的流畅感的源头究竟何在。
-
-“他们并没有说出怀疑的是谁，真的。”她把嗓音压到恰到好处的低度。“可我知道，他们认为这是这宅子里的什么人干的。”
-
-霍兰德的声音低成了耳语。“您该不是说他们怀疑的是恩迪科特夫人（Mrs. Endicott）吧？”
-
-默罗小姐的神情显出几分骇然。“哦，想想妻子会加害丈夫，那也太可怕了。可这种事确是有的。”她脑中开列出报纸每天奉上的那些新闻。“哎呀，这种事几乎天天都有。哦，您该不是觉得——”
-
-“我当然不认为是她干的，”霍兰德激烈地说，“我想探明的，是警察怎么想。您凭什么这么肯定他们要把这案子栽到宅子里的人头上？”
-
-默罗小姐朝浴室那扇门点了点头。“从他们防范恩迪科特先生再遭袭击的样子上看得出来。防范他遭袭击，”她补了一句，“趁他还没能作出陈述之前。”
-
-“那他们终究还只是在瞎猜？”
-
-“只是在瞎猜。”
-
-这似乎让霍兰德心满意足了，他设法传递出一种印象：就他而言，这场谈话已经到此为止。默罗小姐走到房间角落里自己的椅子前坐下。他城府很深，她断定。是的，一个深沉的家伙，怀着深沉的冲动。……
-
-===Original===
-Cassidy and Hansen tilted back their chairs a bit and, with loosened collars, settled for the last tiring watches of the night. They had nodded briefly to Hollander, and he had nodded just as briefly in return. He looked to them like a good scout. Like one of the boys. Regular. Cassidy tried to remember what that last line of hooey was that the lieutenant had shot at them about Hollander. Something about cats. About two cats, that was it, watching a promenading and nearsighted mouse. Nuts.
-
-Hollander took an armchair and pushed it close to the head of the bed. It was an upholstered armchair, heavy, and with a tall solid back. He placed it so that its back was to the bathroom door. The back also obliquely obscured him from a full view on the part of Nurse Murrow. He vanished into its overstuffed depths and settled down. His eyes travelled slowly along the spread until they came to rest with a curious fixity on the smooth, masklike face of his friend Endicott.
-
-Then the pupils of Hollander’s eyes contracted until they glittered like the heads of two bright pins.
-
-===Chinese===
-卡西迪（Cassidy）和汉森（Hansen）把椅子往后一翘，松开衣领，准备熬过这一夜最后那几班令人困乏的值守。他们朝霍兰德略一点头，他也一样简短地点头作答。在他们看来，他像个够意思的好伙计。像大伙儿里头的一员。正派。卡西迪努力回想中尉刚才就霍兰德向他们撂下的最后那句废话是什么来着。什么关于猫的。是说两只猫，没错，盯着一只踱来踱去的、近视的老鼠。扯淡。
-
-霍兰德拖过一张扶手椅，把它推到床头边。那是一张蒙了软垫的扶手椅，分量沉重，靠背又高又实。他把椅子摆成椅背正对着浴室门的位置。这椅背也斜斜地遮住了他自己，让默罗护士没法把他整个儿看个齐全。他没入了那软垫塞得鼓鼓囊囊的深处，安顿下来。他的目光顺着床罩缓缓游移，最终以一种古怪的专注，落定在他朋友恩迪科特那张光滑的、面具般的脸上。
-
-紧接着，霍兰德的瞳孔骤然收缩，直到像两枚亮闪闪的针头一般熠熠发亮。
 
 ## XV 2:13 a.m.—The Thin Steel Blade / 十五 凌晨二时十三分——薄薄的钢刃
 
@@ -5352,3662 +9011,3 @@ Inspector Valcour wondered, as he descended to the curb and prepared to enter th
 她才是她丈夫真正的凶手，而不是玛吉·迈尔斯。她不过是把一根引火线铺到了一份足以致命的炸药旁，然后划着了那根火柴。其余众人的一举一动，不过是些被人牵线的木偶在那里打转。而那些线，就握在她手里。她那些木偶，有的死了，有的自杀了，有的被人所杀。这都丝毫不打紧。这世界万古常新，她自己也万古常新，而每年春天，总会有的是新的木偶一茬茬冒出来。
 
 瓦尔考探长下车走到路边，准备乘电梯上她的寓所，他心里琢磨着：托马斯，是不是也成了一个木偶。
-
-## I 8:37 p.m.—Spring 3100 / 一 晚八时三十七分——3100号分机
-
-===Original===
-Mrs. Endicott thought for a moment of simply dialling the operator and saying, “I want a policeman.”
-
-It was what the printed notices in the telephone directory urged one to do in case of an emergency. But it wasn’t an emergency exactly, nor—still exactly—was it a policeman she wanted. She wanted a detective, or an inspector, or something; a man to whom she could explain her worry about Herbert, and who could do something about it if he agreed with her that Herbert was in danger.
-
-Mrs. Endicott had never had any personal contact with the police. Whenever she thought about it at all she thought of the force as an efficient piece of machinery, the active parts of which one observed daily from one’s motor as healthy and generally good-looking young men who controlled traffic. She knew that there was a patrolman whose beat carried him past their door. Upon thinking suddenly about it she realized that she had only seen this man twice or three times at most during the past year. She knew that Herbert always left a ten-dollar gold piece to be given him by one of the maids at Christmas, and a check for twenty dollars as a subscription to some enterprise vaguely designated as the “fund.”
-
-===Chinese===
-恩迪科特夫人（Mrs. Endicott）有那么一刻想干脆拨给接线员，说一句：“我要找警察。”
-
-电话簿上的告示明明白白地写着，遇到紧急情况就该这么做。可这事说到底算不得紧急情况；而她想找的，也——确切地说——并不只是一个警察。她想要的是一名侦探，或是一位探长，或是诸如此类的什么人；一个能让她把对赫伯特（Herbert）的担忧说给他听的人，一个倘若也认同赫伯特身陷险境、便能想办法替她处置的人。
-
-恩迪科特夫人此前与警察从未有过任何私人往来。每逢她想起这回事，总把整支警力看作一具运转高效的机器，那些看得见的活动部件，便是她每日坐在汽车里瞧见的、那些身体结实、多半也生得英俊、指挥交通的年轻人。她知道有一名巡警，巡逻路线会经过她家门口。可猛然一琢磨，她才意识到过去这一整年里，自己至多也只见过这人两三回。她知道赫伯特总要在圣诞节留下一枚十元金币，差一个女佣转交给他，另外再开一张二十元的支票，充作某项名目含糊、只笼统叫做“基金”的事业的捐款。
-
-===Original===
-She wondered momentarily whether the police characters she had seen in various plays, while at the theatre with Herbert, were true to life. Most of the characters had been brutal, in spite of a pleasant tenderheartedness reluctantly betrayed toward the final curtain, and just at present she wanted quiet, competent understanding—not brutality.
-
-It occurred to her that a private investigator might be better, but she was uncertain as to the extent of their official powers. She decided to rely on the police, because the police could do something if they agreed with her that something ought to be done.
-
-Mrs. Endicott looked up the telephone number of police headquarters and dialled Spring 3100. She grew nervous while waiting.
-
-===Chinese===
-她一时也纳闷，自己同赫伯特一道看戏时，在舞台上见过的那些警察角色，到底合不合实情。那些角色多半粗蛮暴戾，纵然到了终幕之前，也总会不大情愿地流露出几分讨人喜欢的柔肠。可眼下她要的，是沉稳而胜任的理解——而不是粗蛮。
-
-她也曾想过，说不定请一位私家侦探更合适，但她拿不准这些人究竟有多大的官方职权。她还是决定倚仗警察，因为只要警察也认同该有所举措，他们便能当真有所举措。
-
-恩迪科特夫人查到了警察总部的电话号码，拨了春局（Spring）3100号分机。等待接通的当儿，她紧张起来。
-
-===Original===
-“This is Mrs. Herbert Endicott speaking,” she said, when an undeniably masculine voice answered. It was an impersonal, efficient voice with no overtones about it. “Will you please connect me with your detective department? … I beg your pardon? Oh.” She gave the number of her house on East Sixty-third Street between Fifth and Madison avenues.
-
-“This is Mrs. Herbert Endicott speaking,” she began again, upon a second voice’s saying, “Hello,” “and I am worried about Mr. Endicott. I wonder whether you could send someone up to talk it over with me. … No, he hasn’t disappeared. I know exactly where he has gone, but I have reason to believe that something might happen to him. … Yes, it’s the Mr. Endicott who has been in the papers recently in connection with Wall Street. … Around in a few minutes? But I thought police headquarters were down on Centre Street. … They transferred the call to the precinct station? Really. … Oh, thank you.”
-
-Mrs. Endicott replaced the receiver on its hook. She felt distinctly impressed at the efficiency with which her request had been so instantly transferred to the place where it could be handled competently and with dispatch.
-
-===Chinese===
-“我是赫伯特·恩迪科特夫人，”待一个无可争辩的男声应答时，她开口道。那声音不带任何情绪色彩，干练利落，没有一丝弦外之音。“麻烦您替我接到你们的侦探部门好吗？……您说什么？哦。”她报出了自家房子的所在：东六十三街，第五大道与麦迪逊大道之间。
-
-“我是赫伯特·恩迪科特夫人，”等到另一个声音说了声“喂”，她又重新开腔，“我很为恩迪科特先生担心。不知您能不能派个人过来，跟我谈一谈。……不，他并没有失踪。我清楚地知道他去了哪里，但我有理由相信，他可能会出什么事。……是的，就是近来因华尔街的事上了报的那位恩迪科特先生。……几分钟之内就到？可我以为警察总部在下城中央街呢。……他们把电话转到了辖区分局？原来如此。……哦，多谢。”
-
-恩迪科特夫人把听筒搁回挂钩上。她的请求竟能如此迅捷地被转到那个能胜任而利落地处置它的地方，这等效率令她印象格外鲜明。
-
-===Original===
-The living room where she had been telephoning was on the second floor of the house. She left it and went to her dressing room, which was toward the rear of a corridor on the same floor. She gave her appearance a preoccupied inspection before a pier glass. The soft and uneven lines of the jade chiffon of her dress would offer a satisfactory mask, she felt, for the nervous tenseness of her body. She renewed the red on her upper lip where she had been biting it. She returned to the living room, lighted a cigarette, and picked up a novel which she did not read.
-
-She smoked three cigarettes.
-
-Her sense of aloneness became stifling. The conceit grew upon her nervous condition that she had changed places with the furniture. She had become inanimate and the furniture endowed with attributes of life, as if her being were under the influence of some dispassionate regard by something that had no eyes with which to see. It was nonsense—nonsense. She never should have listened—at least not attentively—to that wretched old woman. She could very well just have given the appearance … one had to be polite …
-
-===Chinese===
-她方才打电话的起居室在房子的二楼。她离开那里，走向自己的梳妆室，那间屋子在同一层一条走廊靠后的位置。她在穿衣镜前心不在焉地打量了一下自己的仪容。她那条翠绿色雪纺裙柔和而不规整的褶纹，她觉得，足以为她身体里那股紧绷的神经质提供一个令人满意的伪装。她重新补了上唇被她咬过处的那点胭脂。她回到起居室，点起一支烟，又拿起一本小说，却并没有看进去。
-
-她一连抽了三支烟。
-
-那种孑然一身的孤寂感压得她透不过气来。在她那焦灼的神经状态下，一种异想渐渐攫住了她：觉得自己与家具互换了位置。她自己变成了没有生气的东西，而家具反倒被赋予了生命的属性，仿佛她的整个存在，正被一种全无情绪的目光审视着，而那审视之物甚至没有眼睛可以视物。这是胡思乱想——胡思乱想。她当初就不该听信——至少不该那么当真地听信——那个可恶老太婆的话。她本可以只做做样子……人总得讲点礼数……
-
-===Original===
-Mrs. Endicott moved restlessly to one of the draped windows and stared down on the silent street. About her stretched the city of New York, and yet her environment could not have been quieter in some cabin in the woods. Not as quiet. Her memory swerved to that hellish week with Herbert in the forests outside of Copenhagen … what on earth *was* the name of that little watering place … Trollhättan? … No, that was in Sweden. Names never mattered. She looked up for a while at a slender slice of night sky horizoned by cornices across the street. It was heavy with stars that held her as if they were so many magic mediums arranged in heaven for the express purpose of granting her earthbound wishes. Wishes? She shrugged. She released the drapes, and they settled into place.
-
-A maid opened the living-room door and came in.
-
-“A lieutenant from the precinct station, madam.”
-
-“All right, Jane. Ask him to come up here. Did he give his name?”
-
-“Lieutenant Valcour, madam, I think he said.”
-
-“Try and be more careful in the future about getting names.”
-
-“Yes, madam.”
-
-===Chinese===
-恩迪科特夫人焦躁地踱到一扇垂着帷幔的窗前，俯瞰那条静悄悄的街道。她身周铺展着整个纽约城，可她所处的环境，竟比林中某座小木屋还要安静。不，没有那么安静。她的思绪猛地一转，回到了同赫伯特在哥本哈根城外森林里度过的那个炼狱般的星期……那个小小温泉镇到底叫什么名字来着……特罗尔海坦（Trollhättan）？……不对，那是在瑞典。地名从来都无关紧要。她抬眼望了一会儿那一线夜空，它被街对面楼宇的飞檐框成了窄窄一道。天幕上缀满繁星，把她攫住不放，仿佛那些星星全是在天上特意布下的灵媒，专为她这困于尘世的凡人遂其所愿。所愿？她耸了耸肩。她松开帷幔，帷幔垂落归位。
-
-一名女佣推开起居室的门，走了进来。
-
-“辖区分局来了一位中尉，夫人。”
-
-“好的，简（Jane）。请他上楼来吧。他报名字了吗？”
-
-“瓦尔考中尉（Lieutenant Valcour），夫人，我想他是这么说的。”
-
-“往后打听人名，多留点神。”
-
-“是，夫人。”
-
-===Original===
-Mrs. Endicott lighted another cigarette. Her sense of having done the proper thing began to desert her in a rush. The police had a habit of finding things out—unexpected things, irrelevant to any matter on hand. She was sure of it, and wondered on what she based the knowledge: books, hearsay. She would have to be careful, but after all, a person with intelligence—He was standing in the doorway.
-
-“My maid,” she said, “wasn’t sure of your name. Is it Valcour?” She noticed with a sense of relief that he was not in uniform and that he had left his hat and overcoat downstairs. Mrs. Endicott had an aversion to discussing things which fringed on possible intimacies with people who were hatted and coated. He was a mild elderly man with features that were homely but not undistinguished, well dressed in tweed, and not smoking a cigar. He affected her with a quieting sense of reassurance.
-
-===Chinese===
-恩迪科特夫人又点燃了一支烟。她那股“自己做得对”的笃定，一下子离她而去。警察总有本事把事情查出来——查出些意想不到的事、与手头这桩案子毫不相干的事。对此她深信不疑，却又纳闷自己这份认知究竟从何而来：书本，还是道听途说。她得当心些，可话说回来，一个有头脑的人……他就站在门口。
-
-“我家的女佣，”她说，“没听清您的名字。是瓦尔考吗？”她略感宽慰地注意到，他并未穿制服，帽子和大衣也已留在了楼下。恩迪科特夫人向来反感与那些衣帽齐整的人谈论任何多少触及私隐的话题。他是个温和的长者，五官谈不上英俊却并非全无气度，一身花呢装束颇为考究，嘴里也没有叼着雪茄。他给她带来一种令人安定的踏实感。
-
-===Original===
-“Valcour is correct, Mrs. Endicott. I happened to be leaving for home when your call was put in, so I stopped in personally instead of sending a detective as you suggested.”
-
-The faint trace of cultured precision in his speech made her suspect foreign origin. She was sensitive to voices, and while not exactly collecting them, they almost amounted with her to a hobby. They were an essential part in the attraction she felt toward certain people, and it would have been within the bounds of possibility for her to have fallen in love with a voice.
-
-“You are of French origin, Lieutenant?”
-
-“French-Canadian, Mrs. Endicott. I became naturalized twenty years ago.”
-
-She offered her hand. They sat down. Now that he was here she felt that the necessity for hurry had vanished; his air of official protection had erased it. She wondered how it would be best to begin: just where to plunge into the foggy mass that composed her worry.
-
-===Chinese===
-“瓦尔考没错，恩迪科特夫人。您这通电话打进来的时候，我正巧要动身回家，所以便亲自顺道过来一趟，而没有照您说的另派一名侦探。”
-
-他谈吐之间那一丝若有若无的、教养良好的精确，让她疑心他原是外邦人。她对嗓音格外敏感，虽说算不上专门搜罗，可各种声音于她近乎一种癖好。声音乃是她之所以为某些人所吸引的要件之一，要说她会单单爱上一个声音，也并非全无可能。
-
-“您是法国血统吗，中尉？”
-
-“法裔加拿大人，恩迪科特夫人。二十年前我已经入籍了。”
-
-她伸出手去。两人落座。既然他已经在此，她反倒觉得那种急迫之感荡然无存；他那副公务在身、护佑来人的气度，把那股急切抹去了。她暗自琢磨该怎样开篇才妥当：究竟从哪里下手，才能扎进那团盘成一气的、迷雾般的忧虑之中。
-
-===Original===
-Lieutenant Valcour accepted a cigarette and lighted it. He was agreeably impressed with Mrs. Endicott and with the room. Both were unusual, and the competent foundation in culture he had acquired at McGill University in his youth enabled him to place them at a proper evaluation. The furniture was low set in design and severely simple, the general effect one of spaciousness and repose oddly marred by a muted undernote of harshness. It was not bizarre. He suspected it, correctly, of being modernistic. Mrs. Endicott herself had the startlingly clear perfection of features one occasionally finds in blondes. He decided that her age centred on twenty-five. Beneath her authentic beauty—her face seemed planed in pale tones of pink ice—there would be a definite substrata of metal. He noted that the six cigarette butts crushed in the vermilion lacquered tray on a small table beside her chair had not been smoked beyond a few puffs each. A clock standing on the broad-shelved mantel of the fireplace struck nine.
-
-“My husband,” Mrs. Endicott said abruptly, “has been gone now exactly two hours.”
-
-Lieutenant Valcour smiled amiably and settled himself a little less formally in his chair. His manner presented itself to her as a freshly sponged slate upon which she could trace any markings that she might choose.
-
-===Chinese===
-瓦尔考中尉接过一支烟，点上。他对恩迪科特夫人和这间屋子都颇有好感。两者都非同寻常，而年轻时在麦吉尔大学（McGill University）打下的那点扎实的文化功底，使他能够恰如其分地估量它们的分量。家具造型低矮、线条极简，整体效果是一种疏朗恬静之感，却又古怪地被一丝压低了声调的生硬所损伤。这并不算怪诞。他疑心——而且猜得不错——这是现代派的路数。恩迪科特夫人本人，则有着那种金发女郎身上偶尔可见的、惊人地澄澈完美的五官。他判定她的年纪当在二十五岁上下。在她那份真实的美貌之下——她的脸仿佛是用粉色冰块那般淡雅的色调刨削出来的——必有一层确凿的金属质地。他留意到，她座椅旁小几上那只朱漆烟碟里摁灭的六个烟头，每一个都不过只抽了几口。壁炉那宽阔炉台上摆着的一座钟敲响了九点。
-
-“我丈夫，”恩迪科特夫人蓦地开口，“到现在已经离开整整两个小时了。”
-
-瓦尔考中尉和蔼地笑了笑，在椅子里略略放松了些坐姿，不再那么端着。他的神态在她看来，好似一块刚刚擦拭干净的黑板，她可以在上面随意描下自己中意的任何字迹。
-
-===Original===
-“He left here at seven o’clock this evening,” Mrs. Endicott said, “to go to the apartment of a woman with whom he thinks he is in love. Her name is Marge Myles, and her apartment is on the Drive.”
-
-Lieutenant Valcour’s smile seemed to offer both consolation and an apology.
-
-“I’m afraid there isn’t very much we can do for you,” he said. “It’s always private inquiry agents who handle work of that—well, of that rather delicate character.”
-
-“No—I haven’t made myself plain.” Mrs. Endicott’s indeterminate thoughts began to crystallize. “I’m not looking for evidence to secure a divorce. This woman is nothing of any permanence, but I’m afraid of her—of what she might do to Herbert.” Then she added, as if the simple statement in itself would insure his comprehension, “You see, I’ve seen her.”
-
-===Chinese===
-“他今晚七点钟离开这里，”恩迪科特夫人说，“去了一个他自以为爱上的女人的寓所。她叫玛吉·迈尔斯（Marge Myles），寓所就在滨河大道（the Drive）上。”
-
-瓦尔考中尉的笑容，似乎既含着宽慰，又带着几分歉意。
-
-“恐怕这类事我们帮不上您太多忙，”他说，“干这种——嗯，这种颇为微妙的活计的，向来都是私家调查员。”
-
-“不——是我没说清楚。”恩迪科特夫人原本游移不定的思绪，开始渐渐凝结成形。“我不是在找什么可以据此离婚的证据。这女人并非什么长久之人，但我怕她——怕她会对赫伯特下什么手。”接着她又补了一句，仿佛单凭这句话本身就能担保他听懂似的，“要知道，我见过她。”
-
-===Original===
-“With him?”
-
-“Yes. They were lunching at the St. Regis. Herbert always was a fool about those things. She’s foreign-looking—the Latin type.” Mrs. Endicott felt the need for being meticulously explicit. “Her eyes are like the black holes you see in portraits of Spanish women. They’re the entire face; everything else blurs into a nonessential whiteness. This woman’s eyes are like that—like weapons. I know she’s the sort who would kill if she got stirred up over something—got jealous or something. People do get jealous enough to kill,” she ended.
-
-“Frequently.” Lieutenant Valcour stored away in his memory the broken nail on the little finger of Mrs. Endicott’s left hand. The uniform perfection of detail in the rest of her appearance made it stand out jarringly. “This is all most unfortunate,” he said sympathetically, “but I still doubt whether there is anything we could do. If there were only something definite—say a threat, for example—we’d be very glad to investigate it and to offer Mr. Endicott suitable protection.”
-
-===Chinese===
-“和他一起？”
-
-“是的。他们在瑞吉酒店（St. Regis）吃午餐。赫伯特在这种事上一向是个傻瓜。她一副异国模样——拉丁那一型的。”恩迪科特夫人觉得有把这话说得一清二楚的必要。“她的眼睛，就像你在西班牙女人画像上看到的那些黑洞洞。那双眼睛便是整张脸的全部；其余的一切都模糊成一团无关紧要的苍白。这女人的眼睛就是那样——像武器。我知道她是那种一旦为某件事动了肝火——比如起了醋意什么的——就会杀人的角色。人确实会嫉妒到杀人的地步。”她末了说。
-
-“屡见不鲜。”瓦尔考中尉把恩迪科特夫人左手小指上那片断裂的指甲记进了脑中。她浑身上下其余每一处细节都精致如一，倒衬得那一点格外扎眼。“这事着实太不幸了，”他同情地说，“可我还是怀疑我们能否帮得上什么忙。哪怕有一桩实在的东西——比方说一句威胁——我们也乐意着手调查，并给恩迪科特先生提供相应的保护。”
-
-===Original===
-Mrs. Endicott stood up. The abruptness of the movement spread the folds of chiffon that streamed from a bow on her left shoulder, and Lieutenant Valcour’s deceptively indifferent eyes lingered on bruise marks that showed blue smears upon white skin before the chiffon fell back into place.
-
-“Would you come with me to my husband’s room?” Mrs. Endicott said.
-
-“Certainly.”
-
-“There’s something there I’d like to show you—to ask you what you think about it.”
-
-===Chinese===
-恩迪科特夫人站起身来。这动作来得猛，从她左肩一个蝴蝶结上披垂下来的雪纺褶子随之扬开，瓦尔考中尉那双看似漫不经心的眼睛，在雪纺重新落回原位之前，停在了白皙皮肤上那几处泛着青蓝的淤痕上。
-
-“您能随我到我丈夫房里去一趟吗？”恩迪科特夫人说。
-
-“当然。”
-
-“那里有样东西我想让您看一看——想问问您作何想法。”
-
-===Original===
-Lieutenant Valcour followed Mrs. Endicott along the corridor that led past her dressing room. A door beyond this opened into her bedroom, and directly across the corridor from it was the door to Endicott’s room. The blank end of the corridor served as a wall for the bathroom, which connected the two bedrooms and turned them into a suite which ran the width of the rear of the house.
-
-Lieutenant Valcour sensed a difference in the furnishings of Endicott’s bedroom that set it at sharp variance with the other parts of the house that he had seen. It was done in heavy mahoganies that were antiquated rather than antique, and methodically centred in each panel of its gray-toned walls was a print of some painting by Maxfield Parrish. After a comprehensive glance around he felt as if he had already met Endicott. He had at least evolved a fairly accurate portrait of the man’s sensibilities, if not of his physique. He thought that Endicott would be difficult: a clearly divided neighbouring of the physical and the ideal, assuredly conscious of the fitness of things—which would be responsible for his acquiescence in the tone of the rest of the house—but dominated by an inner stubbornness which faced ridicule in the maintaining of his private room at the level he had accepted as a standard years before.
-
-===Chinese===
-瓦尔考中尉跟着恩迪科特夫人沿着走廊走去，经过她的梳妆室。梳妆室再往里的一扇门通向她的卧室，而走廊正对面那扇门，便是通往恩迪科特房间的入口。走廊那头一堵无门的端墙，恰好充作了浴室的一面墙，这浴室把两间卧室连通起来，合成一整组套间，横贯整幢房子的后半部。
-
-瓦尔考中尉察觉到，恩迪科特卧室的陈设与他所见过的这房子其他地方迥然有别。房间里用的是厚重的红木家具，与其说是古董，不如说是老旧，而在灰色调墙壁的每一块嵌板正中，都中规中矩地挂着一幅马克斯菲尔德·帕里什（Maxfield Parrish）画作的印刷品。他把四下打量了个周全之后，竟觉得自己已经同恩迪科特打过照面了。纵然描不出对方的体貌，他至少已颇为准确地勾勒出了这人审美趣味的轮廓。他想，恩迪科特会是个难缠的人：肉体与理想在此泾渭分明地比邻而居，他对何谓得体之事了然于胸——正因如此，他才肯迁就这房子其余部分的格调——可同时又受制于一种内心的执拗，宁可顶着旁人的讪笑，也要把自己这间私室维持在他多年前便已认作标准的那个水平上。
-
-===Original===
-“That is his desk.”
-
-Mrs. Endicott indicated a flat-topped desk which was placed before one of the rear windows. A lemon-jacketed book with crumpled pages was lying on it as if it had been slammed there. Near the book was a scrap of paper. Lieutenant Valcour leaned down and stared at the paper without picking it up. On it was printed in pencil:
-
-He looked at Mrs. Endicott. She was evidently waiting for him to speak.
-
-“Today is Thursday,” he said. “Might it not be simply a memorandum?”
-
-“My husband doesn’t print his memorandums, nor is it likely he would use a piece of paper torn from a paper bag.” She added, to clinch her belief, “I can’t imagine Herbert ever having a paper bag.”
-
-“Perhaps he bought something at some haberdasher’s.”
-
-“The paper is too cheap. It’s more like the sort they use at grocers’ or small stationers’.”
-
-“So it is.”
-
-===Chinese===
-“那是他的书桌。”
-
-恩迪科特夫人指了指一张摆在后面一扇窗前的平顶书桌。桌面上摊着一本柠檬黄封皮的书，书页皱巴巴的，像是被人重重地摔在那上面。书旁边是一小片纸。瓦尔考中尉俯下身，盯着那片纸看，却没有拿起来。纸上用铅笔印着一行字：
-
-他抬眼看恩迪科特夫人。她显然正等着他开口。
-
-“今天是星期四，”他说，“这会不会只是一张备忘的字条？”
-
-“我丈夫写备忘从不用印刷体的大写字母，他也不大可能用一片从纸袋上撕下来的纸。”她又补上一句，好把自己的判断钉死，“我根本想象不出赫伯特会碰什么纸袋。”
-
-“也许他在哪间男装店买了点东西。”
-
-“这纸太蹩脚了。倒更像是杂货铺或者小文具铺里用的那种。”
-
-“确实如此。”
-
-===Original===
-“And there’s a crudeness about the printing. It’s almost an intentional crudeness.” Mrs. Endicott stared fixedly at Lieutenant Valcour. “It’s the sort of printing you’d expect to find in a threat,” she said.
-
-“I have learned to find almost any sort of writing or material used for purposes of conveying a threat,” Lieutenant Valcour said. “People who threaten are invariably unbalanced emotionally, if not actually mentally, and there is never any telling just what they will do. There was a case that recently came to my attention where a woman received a threat which had been engraved on excellent paper and enclosed in the conventional inner envelope one uses for formal announcements or invitations.”
-
-“Really.”
-
-“I’m not, by that, questioning your judgment in the matter of this note, Mrs. Endicott. It might quite well be a threat, as you think.”
-
-“There is nothing else apparent that it could be.”
-
-“When did you find it, Mrs. Endicott?”
-
-“After my husband had left.”
-
-“Lying just about where it is now?”
-
-“Exactly where it is now.”
-
-“I see. You didn’t touch it then—just read it. I wonder why your husband left it there.”
-
-===Chinese===
-“而且这印刷体透着一股粗劣。几乎是有意为之的粗劣。”恩迪科特夫人直勾勾地盯着瓦尔考中尉。“这种字迹，正是你会在一封恐吓信里料见到的那种。”她说。
-
-“我已经见惯了人们用来传递恐吓的几乎每一种字迹或材料，”瓦尔考中尉说，“发出恐吓的人，纵然不是当真精神失常，也无一例外地在情绪上失去了平衡，谁也说不准他们到底会干出什么来。前不久就有一桩案子引起过我的注意：有位女士收到一份恐吓，竟是用上好的纸张雕版印制，还套在那种正式宣告或请柬常用的内层信封里。”
-
-“原来如此。”
-
-“我这么说，并不是在质疑您对这张字条的判断，恩迪科特夫人。它确实有可能如您所言，是一封恐吓。”
-
-“显而易见，它不可能是别的什么了。”
-
-“您是什么时候发现它的，恩迪科特夫人？”
-
-“在我丈夫离开之后。”
-
-“就放在现在这个位置上？”
-
-“就在现在这个位置上。”
-
-“我明白了。这么说您当时没有碰它——只是读了一遍。我纳闷您丈夫为什么会把它留在这儿。”
-
-===Original===
-She looked at him almost impatiently. “I don’t imagine he did leave it there—that is, purposely. It probably fell out from between the leaves when he slammed the book down.”
-
-“Has it occurred to you that we might call up this Marge Myles—but that’s foolish. Of course you’d have thought of that.”
-
-He observed her obliquely as she answered.
-
-“He’d never forgive me.” Her gesture was faintly expressive of helplessness. “I’m not supposed to know anything about it.”
-
-“Of course. This menace, Mrs. Endicott, this danger that you are fearing, where do you think it lies?”
-
-She became consciously vague. “The streets—indoors—out—”
-
-“And you’re basing it entirely upon this note?”
-
-“Primarily. It’s something concrete, at any rate. I think that he ought to have protection, and yet, if I did do anything about it, he’d put it down as spying.”
-
-===Chinese===
-她几乎是带着不耐烦地看着他。“我并不觉得他是把它留在这儿的——也就是说，并非有意留下。多半是他把书摔到桌上时，这纸片从书页之间滑了出来。”
-
-“您有没有想过，我们可以给这位玛吉·迈尔斯去个电话——可这话未免蠢了。您当然早就想到过这一点。”
-
-她回答时，他从旁侧悄悄打量着她。
-
-“他绝不会饶了我。”她的手势微微透出几分无可奈何。“按说我本不该对这事知道半点风声的。”
-
-“那是自然。恩迪科特夫人，这种威胁——您所惧怕的那种危险——您觉得它潜伏在哪里？”
-
-她有意含糊起来。“街头上——屋里头——外头——”
-
-“而您完全是凭这张字条下的判断？”
-
-“主要是。无论如何，这是件摸得着的东西。我觉得他该有人保护，可我要是真为此做了什么，他又会当成我在盯他的梢。”
-
-===Original===
-“Well, if this note is a threat there is rarely only one, you know. I wonder whether we might find any others. I haven’t the remotest justification for looking, but I’m willing to do so if you wish me to.”
-
-Mrs. Endicott grew curiously detached. “His papers are in the upper right-hand drawer,” she said.
-
-Lieutenant Valcour opened the drawer. Its contents were in a state of considerable confusion. It was not the sort of confusion which is the result of a cumulative addition of separate notes, letters, and sheets of paper, but a kind that exists when a normally orderly collection of papers has been milled around in suddenly.
-
-“There’s quite a mass of stuff here,” he said. “It might be simpler to eliminate other possible places before tackling it. I must repeat again that I’ll be exceeding any legal rights by doing so, but if you earnestly believe your husband is in danger I’d like to go through the pockets of his clothing.”
-
-“Pockets?”
-
-“It’s a much more usual place to find important things than you would imagine.”
-
-“His clothes are in that cupboard.”
-
-===Chinese===
-“那么，倘若这张字条确系恐吓，您要知道，恐吓很少只有一封的。不知我们能不能再找出几封来。我这样做没有任何一点说得过去的理由，可只要您愿意，我也乐意找一找。”
-
-恩迪科特夫人反倒透出一种古怪的疏淡。“他的文件都在右上方的抽屉里。”她说。
-
-瓦尔考中尉拉开抽屉。里面的东西凌乱不堪。这种凌乱，并非一张张便条、信件和散纸日积月累、不断增添所致，而是当一沓原本井然有序的文件被人骤然搅动过一番之后才会出现的那种样子。
-
-“这儿东西可真不少，”他说，“在翻它之前，先把别处可能的地方排除掉，也许更省事。我必须再强调一遍，这样做我已逾越了任何法律所赋予的权限，但倘若您真心相信您丈夫身陷险境，我还想搜一搜他衣物的口袋。”
-
-“口袋？”
-
-“比起您想象的，那可是个寻常得多的、能翻出要紧物件的去处。”
-
-“他的衣服在那个衣橱里。”
-
-===Original===
-Mrs. Endicott indicated a door. Lieutenant Valcour went over and opened it. An electric light was automatically turned on in the ceiling. The large hulk of a man crumpled into one corner of the cupboard gave him a severe shock. The man was dead. He closed the door and faced Mrs. Endicott. He nodded toward the desk, on which a telephone was standing.
-
-“I’m going to use that telephone for a few minutes,” he said. “There’s a message I want to put through. Also, please ring for your maid.”
-
-Mrs. Endicott’s eyes widened a little. “There’s something in the cupboard,” she said.
-
-“Ring for your maid, please.”
-
-She went past him and toward the cupboard door. He shrugged. The value of her reaction would offset the brutality of not stopping her. She opened the door and looked in. Her grip tightened on the knob.
-
-“Then he didn’t go out at seven,” she said.
-
-“No, Mrs. Endicott. He didn’t go out at all.”
-
-===Chinese===
-恩迪科特夫人朝一扇门示意了一下。瓦尔考中尉走过去把它拉开。天花板上的一盏电灯随即自动亮了起来。一团庞大的身躯蜷缩在衣橱的一角，给了他重重一惊。那人已经死了。他关上门，转过身来面对恩迪科特夫人。他朝书桌上放着的一部电话点了点头。
-
-“我要用那部电话用上几分钟，”他说，“有一通口信我得发出去。还有，劳驾您按铃叫您的女佣。”
-
-恩迪科特夫人的眼睛微微睁大了些。“衣橱里有点东西。”她说。
-
-“劳驾您按铃叫女佣。”
-
-她从他身边走过去，朝衣橱那扇门走去。他耸了耸肩。她反应的价值，足以抵偿不拦着她的那份残忍。她拉开门，朝里望去。她握着门把的手攥紧了。
-
-“这么说，他七点钟并没有出门。”她说。
-
-“是的，恩迪科特夫人。他压根儿就没有出过门。”
-
-## II 9:24 p.m.—Hallmarks of Murder / 二 晚九时二十四分——谋杀的印记
-
-===Original===
-Lieutenant Valcour felt that the utter stillness of the room would overwhelm him. He—Mrs. Endicott—everything seemed to be taking its cue from death. He reached past Mrs. Endicott and touched the body’s cheek. It was quite cold.
-
-“Where is your room, Mrs. Endicott?”
-
-He carefully pried her fingers from the knob of the cupboard door and then closed it.
-
-“But you can’t leave him in that cupboard.”
-
-Her voice held the toneless qualities of arrested emotion, as if the functioning of her nerve centres had stopped.
-
-===Chinese===
-瓦尔考中尉觉得，这间屋子里那种彻头彻尾的寂静，几乎要将他压垮。他——恩迪科特夫人——一切仿佛都在以死亡为号令，循着它的节拍行事。他越过恩迪科特夫人，伸手触了触那具尸体的面颊。冰冷彻骨。
-
-“您的房间在哪里，恩迪科特夫人？”
-
-他小心翼翼地把她扣在衣橱门把手上的手指一根根掰开，随即将橱门合拢。
-
-“可您总不能把他留在那衣橱里呀。”
-
-她嗓音里带着一种平板无调的质地，像极了骤然中止的情绪，仿佛她那些神经中枢的运转已经停摆。
-
-===Original===
-“We must leave him in there, Mrs. Endicott, until someone from the medical examiner’s office has seen him. If you’ll tell me the name of your family physician before you lie down—”
-
-“Lie down—I? Lie down?”
-
-“Yes, and rest. I’ll call the doctor up on the possible chance that we’re mistaken, only I’m quite certain, Mrs. Endicott, that we aren’t.”
-
-She stumbled verbally in her rush. “Worth—Dr. Sanford Worth—Calumet 876—it’s 876 something—I know it perfectly well. I—it’s in my book—come with me.”
-
-She seemed mechanically vitalized, and her movements were those of a nervous, jerky toy. She flung open a door adjacent to the cupboard. It led into a bathroom, the fittings of which were of coral-coloured porcelain. A door in the opposite wall led into her bedroom. She went immediately to a leather reference book beside a telephone near her bed.
-
-“It’s Calumet 8769,” she said.
-
-Her finger slipped in the dialling. Lieutenant Valcour gently took the instrument from her hands and put through the call.
-
-===Chinese===
-“我们必须把他留在里头，恩迪科特夫人，要等法医办公室派人来验看过。等您躺下之前，若是能告诉我您家家庭医师的姓名——”
-
-“躺下——我？躺下？”
-
-“是的，歇一歇。我会打电话给那位医生，虽说也存在我们弄错了的一线可能——只是恩迪科特夫人，我相当肯定，我们并没有弄错。”
-
-她仓促间说话都打起结来。“沃思——桑福德·沃思医生（Dr. Sanford Worth）——卡卢梅特（Calumet）876——是876什么来着——这号码我明明清楚得很。我——它记在我的本子上——随我来。”
-
-她像是被某种机械的力量驱动着活转过来，一举一动都如同一只神经质的、一抽一抽的玩具。她一把推开紧挨着衣橱的一扇门。门通向一间浴室，里头的卫浴配件都是珊瑚色的瓷器。对面墙上一扇门通向她的卧室。她径直走向床边电话旁一本皮面的通讯录。
-
-“是卡卢梅特8769。”她说。
-
-她的手指在拨号盘上滑了一下。瓦尔考中尉轻轻地把话机从她手里接过来，替她接通了这通电话。
-
-===Original===
-“The office of Dr. Worth?” he said, when a woman’s voice answered him. “This is the home of Mr. Herbert Endicott. I am Lieutenant Valcour of the police department. Mr. Endicott is dead. I would appreciate it if Dr. Worth would come here at once and consult with the medical examiner, and also attend to Mrs. Endicott. Thank you.” He replaced the receiver.
-
-“I haven’t the slightest intention of collapsing, Lieutenant.”
-
-“We will need Dr. Worth anyway, Mrs. Endicott.”
-
-Lieutenant Valcour dialled the Central Office and, in a suddenly most efficient voice, gave the requisite information. He then called his own precinct station and told the sergeant at the desk to send over a detail of five men in uniform.
-
-“The chief of the Homicide Bureau, the medical examiner, and some of my own men will be here presently,” he said to Mrs. Endicott.
-
-“And my husband has to stay in that cupboard until they come?”
-
-“Unless Dr. Worth arrives first and disagrees with me that Mr. Endicott is dead.”
-
-“It’s inhuman.”
-
-“Very, but there’s a set routine for these cases that we have to observe. Is this the button you ring for your maid?”
-
-He pressed a push button set in the wall at the head of the bed.
-
-===Chinese===
-“是沃思医生的诊所吗？”待一个女声应答，他开口道。“这里是赫伯特·恩迪科特先生府上。我是警察局的瓦尔考中尉。恩迪科特先生已经去世了。若蒙沃思医生即刻赶来，与法医一同会商，并顺便照看一下恩迪科特夫人，我将不胜感激。多谢。”他把听筒搁回。
-
-“我丝毫没有要晕倒的意思，中尉。”
-
-“不管怎样，我们也用得着沃思医生，恩迪科特夫人。”
-
-瓦尔考中尉拨通总局，用一种骤然变得极为干练利落的声调，把该交代的事项一一交代清楚。接着他又拨往自己所在的辖区分局，吩咐值 desk 的警佐派一队五名制服警员过来。
-
-“凶杀科的科长、法医，还有我手下的几个人，马上就到。”他对恩迪科特夫人说。
-
-“那么我丈夫就得在那衣橱里一直待到他们来？”
-
-“除非沃思医生先一步赶到，并且不认同我说恩迪科特先生已经死亡的判断。”
-
-“这未免太不近人情了。”
-
-“确属不近人情，可这类案子有一套既定的程序，我们不得不遵行。您叫女佣按的是墙上这个铃吗？”
-
-他揿了一下嵌在床头墙壁上的一个按钮。
-
-===Original===
-“Yes, but I don’t want her.”
-
-“You may, and there’s no harm in her being with you. I’m going to leave you in here for a little while, until the people we’ve telephoned for come.”
-
-“You insist on my staying in this room?”
-
-“Heavens, no. Do anything you like, Mrs. Endicott, or that you feel will help you. As long,” he added gently, “as you don’t leave the house.”
-
-“Oh.”
-
-“You see we’ll have to talk such a lot of things over, just as soon as the usual formalities are finished.”
-
-“It’s rather terrible, isn’t it?”
-
-“Pretty terrible, Mrs. Endicott.”
-
-“So”—she mentally groped for a satisfactory word—“so conclusive.”
-
-===Chinese===
-“是的，可我并不需要她。”
-
-“也许会需要的，有她陪着您也没什么坏处。我得把您留在这儿一小会儿，等我们打电话叫的人到了再说。”
-
-“您一定要我待在这间房里？”
-
-“天哪，并非如此。您想做什么都成，恩迪科特夫人，只要您觉得对您有帮助。只消——”他温和地补了一句，“您别离开这宅子。”
-
-“哦。”
-
-“您也看见了，等那些例行的公事一了，我们还有许许多多事情要谈呢。”
-
-“这真是太可怕了，是不是？”
-
-“相当可怕，恩迪科特夫人。”
-
-“就这样”——她在心里摸索着一个称心的字眼——“就这样了结了。”
-
-===Original===
-It seemed a peculiar choice. Lieutenant Valcour sensed that it wasn’t just Endicott’s life alone which was concluded by death, but something else as well—such as an argument, perhaps, or a secret and bitter struggle. The precise significance was elusive, and he gave it up, or rather checked it within his memory in that compartment which already contained six barely smoked cigarette butts, a broken finger nail, bruise marks, and a note which, in view of the body, might safely be presumed to have been a threat.
-
-A maid knocked on the door and came in. She stared speculatively for a curious second at Lieutenant Valcour.
-
-“Madam rang?”
-
-“No, Roberts. Lieutenant Valcour rang. Lieutenant Valcour is of the police.”
-
-Any sudden announcing of the police is always shocking. It is a prelude to so many unpleasant possibilities even in the lives of the most blameless. They are in a class with telegrams. Lieutenant Valcour noted that Roberts accepted his identity with nothing further than an almost imperceptible catching of breath. Mrs. Endicott’s attitude puzzled him. It wasn’t resentment, certainly, or any stretching at rudeness; such emotions seemed so utterly inconsequential at this moment when she must have been wrenched by a very severe shock. It reminded him of the aimless play of lightning clowning before the purposeful fury of a storm.
-
-“Mrs. Endicott will explain things to you,” he said. “Stay with her, please.”
-
-===Chinese===
-这个选词显得古怪。瓦尔考中尉隐隐感到，被死亡了结的并不只是恩迪科特这一条性命，另外还有些什么——也许是一场争执，又也许是一场隐秘而惨烈的角力。确切的意味一时捉摸不透，他便不再深究，或者更准确地说，把它收进脑中那个专设的格子里——那格子里已经装着六个没怎么抽过的烟头、一片断裂的指甲、几处淤痕，还有一张字条；既然有了这具尸体，那张字条尽可断定是一封恐吓了。
-
-一名女佣敲敲门，走了进来。她朝瓦尔考中尉打量了古怪的一秒钟，眼神里透着揣度。
-
-“是夫人按的铃？”
-
-“不是我，罗伯茨（Roberts）。是瓦尔考中尉按的铃。瓦尔考中尉是警察局的人。”
-
-任何一句突如其来的警察身份的通报，总会令人心头一震。即便在最清白无瑕的人的一生里，它也是许许多多令人不快的可能性的前奏曲。它这一类东西，跟电报同属一等。瓦尔考中尉留意到，罗伯茨在接纳他这身份时，只不过几乎察觉不到地倒吸了一口气，再无别的反应。恩迪科特夫人的态度却叫他纳闷。那当然不是怨恨，也算不上有任何刻意发作的无礼；在她想必已被一桩极重的惊变狠狠绞缠的此刻，这类情绪似乎显得全然无关紧要。那倒叫人联想起，在一场蓄势而来、暴烈凶猛的风暴之前，那漫无目的、嬉戏作态的闪电。
-
-“恩迪科特夫人会把事情的原委讲给您听。”他说，“请您陪着她。”
-
-===Original===
-There lingered, as he went into the bathroom, a picture of the two women, separated by the distance of the room, standing quite still and staring at each other: Mrs. Endicott, young, exquisitely lovely looking—the other, older, quite implacable. The connection was absurd, but the effect remained of two antagonists in a strange encounter who are standing in their separate corners of a ring. He closed the bathroom door and slipped the catch. He turned on all the lights.
-
-There was a single window. He parted muslin curtains and looked at a glazed lemon-coloured shade, especially along its hemmed bottom. There were some smudges at its centre that interested him. He believed that they had been made by a dirty thumb. He raised the shade and the lower sash of the window.
-
-The night was clear and cold and windless. A shallow stone balcony ran the width of the rear of the house. It was for ornamentation rather than use, as to get onto it one had to straddle the window sill. Lieutenant Valcour did so, and stood looking down upon the dimly defined outlines of what, in spring, would bloom into a formal garden. He satisfied himself that there seemed no access to the balcony from the ground unless one used a ladder or were endowed with those special and fortunately rare qualities which transform an otherwise normal person into a human fly.
-
-===Chinese===
-他走进浴室时，脑中久久留着这样一幅画面：两个女人隔着整间屋子的距离，一动不动地站着，彼此对视——恩迪科特夫人，年轻，生得精致入骨的美——另一个，年长些，神情全然不为所动。这联想未免荒唐，可那种效果却挥之不去：仿佛两个对手在一场古怪的邂逅里，各自站在擂台一角对峙。他合上浴室的门，把门闩悄悄扣上。他把所有的灯统统打开。
-
-这里只有一扇窗。他拨开薄纱窗帘，端详起一面上了蜡的柠檬色遮光帘，尤其细看了它那缝过边的下摆。帘子正中有几处污痕，引起了他的兴趣。他相信，那是一只脏兮兮的拇指留下的。他把帘子卷起，又推开了窗户的下扇。
-
-夜色清朗、寒冷、无风。一道浅浅的石砌阳台沿着房子后部的整面宽度延伸出去。它与其说是供人使用的，不如说是作装饰之用，因为要踏上它，非得跨坐到窗台上才行。瓦尔考中尉就如此这般跨了出去，站在那儿俯瞰底下那片轮廓依稀可辨的地方——待到春日，那里便会绽放成一座规整的花园。他确认了一番，从地面似乎并无通向阳台的去路，除非谁用了梯子，又或者天生具备那种特殊的、万幸十分罕见的本事，能把一个原本正常的人变成一只人蝇。
-
-===Original===
-The house was five windows wide; the two on the right of the bathroom belonged to Mrs. Endicott’s room, and the two on its left to her husband’s. He flashed on his electric torch and examined all five sills. None showed a trace of recent passage, and there was no very good reason, he realized, why any of them should. They were clean, windswept, and smooth.
-
-How pleasant it would be, he reflected, to come across the perfect imprint of a shoe, or a rubber, or—what was it that was so popular at the moment?—of course: the footprint of a gorilla. The case would then be what was technically known as an open-and-shut one. He’d simply take the train for California and arrest Lon Chaney, and—But enough.
-
-And the floor itself on the balcony was smugly lacking in clues. He relinquished the keen sharp air, the star-heavy night, and returned to the bathroom by way of its window, which he closed, and again drew down its lemon-coloured shade.
-
-===Chinese===
-这幢房子有五扇窗那么宽；浴室右边那两扇属于恩迪科特夫人的房间，左边那两扇则属于她丈夫的房间。他摁亮手电筒，把五个窗台逐一察看了一遍。没有一处显露近来有人经过的痕迹，而他也明白，本也没有什么过硬的理由指望它们显出什么来。窗台干干净净，被风吹得溜光，平平整整。
-
-要是能撞见一只鞋、一只胶鞋的完美印痕，或者——眼下正时兴的是什么来着？——对了：一只大猩猩的脚印，那该有多省事。那样一来，这桩案子便可归入行话里所谓一开门就关了案的那一类。他大可乘火车直奔加州去把朗·钱尼（Lon Chaney）逮捕归案，然后——好了，适可而止吧。
-
-至于阳台的地面本身，则自满似的不见半点线索。他恋恋不舍地告别那凌厉清冽的空气、那缀满繁星的夜空，从窗口折回浴室，关上窗，又把那只柠檬色遮光帘重新拉了下来。
-
-===Original===
-A cake of soap in a container set in the wall above a basin attracted his attention. It was so incredibly dirty. Someone with exceptionally dirty hands had used it and either hadn’t bothered to rinse it off or else hadn’t had the time to. The dirt had dried on it.
-
-He couldn’t vision such a condition of uncleanliness in connection with the hands of either Mr. or Mrs. Endicott, unless there had been some obscure reason. He preferred to think for the moment that the hands had belonged, and presumably still did, to the murderer. That, of course, eliminated the gorilla. What a pity it was, he reflected, that he was so constantly obsessed with infernal absurdities. Even though he tried to keep them under triple lock and key when working with his associates on the force, they had a distressing habit at times of cropping out into the open where they could be seen. Nor were they of a humour especially in vogue among his contemporaries; there rarely was an and-the-drummer-said-to-Mabel or an-Irishman-and-a-Jew among them. Rarely? He shuddered. Never. As a result there were occasions when he rested under the cloud of being considered mildly lunatic. It was bad business. He had told himself so firmly again and again. Success and humour formed bedfellows as agreeable as an absentminded dog would be *en négligé* in the boudoir of a surprised cat.
-
-===Chinese===
-洗手台上方嵌在墙里的皂盒中那块肥皂，引起了他的注意。它脏得简直令人难以置信。有一双格外脏的手用过它，而那人要么懒得把它冲净，要么根本来不及冲。污迹已经在上面干结了。
-
-无论恩迪科特先生还是夫人的手，他都无从想象会脏成这样，除非其中有什么说不清的缘由。他暂时倒宁可设想，那双手原是属于凶手的，而且十之八九仍属于凶手。这样一来，大猩猩自然也就出局了。多可惜啊，他暗想，自己竟如此没完没了地被这些该死的荒唐念头缠住不放。纵然他在与同僚共事时，恨不得把这些念头上了三重锁牢牢锁起，可它们偏偏有个恼人的脾气，时不时地要冒到光天化日之下，叫人瞧个分明。再说，他这些念头也绝非同行间最时兴的那路幽默；其中难得有一则“推销员对梅贝尔说”或者“一个爱尔兰人和一个犹太人”之类的笑话。难得？他打了个寒噤。是从不。正因如此，他时不时便要顶着一顶被视作多少有些神经兮兮的帽子。这可大大不妙。这一点，他已经一次又一次郑重地告诫过自己。功成名就与幽默感凑成的一对同床人，其融洽程度，大抵与一只心不在焉的狗身着便服闯进一只受惊的猫的闺房相差无几。
-
-===Original===
-With a beautiful access of gravity he lifted the lid of an enamelled wicker hamper and peered in at the soiled linen it contained. There were many towels. Towels were, he reflected, one of the few genuine hallmarks of the rich. The Endicotts, hence, must be very, very rich, as it was obvious that they shed—or was it shedded?—towels as profusely as the petals fall from a white flowering tree.
-
-There was a badly soiled and crumpled towel on the very top of the pile. He picked it up and looked at it. It was very dirty and still faintly damp. He folded it, set it on the floor beneath the basin, and placed the cake of soap upon it. They were, he smiled faintly, Exhibits B and C. The distinction of being classified as Exhibit A was already reserved by the threatening note on the desk. As for the smudges on the lemon-coloured shade, they would have to be definitely determined as finger prints before they could have their niche in the alphabet. The prosecuting attorney would be pleased. He was a man whose flair for alphabeted exhibits amounted to a passion. Lieutenant Valcour hoped that he could find a crushed rose. The prosecuting attorney was at his best with crushed roses. For example, take that knifing case in the Ghetto. Three petals were all the prosecuting attorney had had there, but they had bloomed, via the jury, into tears. Into tears, Lieutenant Valcour amended, and tripe.
-
-===Chinese===
-他煞有介事、一本正经地掀起一只上了搪瓷的柳条篓的盖子，朝里面装的脏衣物窥视了一番。里头有许多毛巾。毛巾，他暗想，乃是有钱人少有的几样真正印记之一。可见恩迪科特夫妇必定是极其极其有钱的了，因为他们显然甩出——甩毛巾这词该怎么说来着，shed还是shedded？——毛巾之多，不下于白花满树时纷纷坠落的花瓣。
-
-毛巾堆最上头，有一条脏得不成样子、皱成一团的毛巾。他把它拿起来端详。它脏得很，还微微带着潮气。他把它折好，搁在洗手台下面的地上，又把那块肥皂置于其上。这两样，他浅浅地笑了笑，便是乙号证物和丙号证物（Exhibits B and C）了。至于甲号证物（Exhibit A）的殊荣，早已被书桌上那张恐吓条独占去了。至于柠檬色遮光帘上的那几处污痕，则非得先确凿地认定为指纹之后，才能在字母表里谋得自己的一席之地。检察官大人必定会高兴的。那是个对字母编号证物近乎痴狂、把它当成毕生嗜好的人。瓦尔考中尉巴不得自己能再寻到一朵被揉碎的玫瑰。检察官大人拿手的就是处理揉碎的玫瑰。就拿贫民区那桩捅刀子的案子来说吧。当时检察官手头所有的，不过是三片花瓣而已，可那三片花瓣，经由陪审团这一程，竟绽放成了滚滚热泪。热泪，瓦尔考中尉在心里订正道，外加一派胡言。
-
-===Original===
-A pair of silver-backed brushes showed no finger marks upon their shining surfaces, nor were there any on the silver rim that backed a comb. One could infer, Lieutenant Valcour decided, and did, that someone later than Mr. Endicott had used them, as Mr. Endicott would never have wiped them off to remove his prints, and had he not done so there certainly would have been some signs of usage. What a careful murderer it was, he thought, to polish the evidence so very clean. And what a grip the subject of finger prints maintained upon the criminal mind, and upon the lay mind as well. It seemed to embrace their Alpha and Omega in the scientific detection of crime. Lieutenant Valcour offered to bet himself his last nickel that the murderer had overlooked entirely the possibility of what might be found left within the bristles of the brushes and between the teeth of the comb. He took a clean hand towel from the rack and wrapped the brushes and the comb up in it. He set the bundle on the floor beside the cake of soap and the dirty towel. The alphabet, he reflected, had now been depleted down to F.
-
-The bathroom could tell him nothing more. He reconstructed its segment of the drama before leaving it: the murderer had entered, gone at once to the window and pulled down its shade. There had been a washing of hands and a brushing and combing of hair. The murderer had wiped the silver clear of finger prints and had left. The whys and wherefors must come later. The shell would remain unchanged until the moment came to pour it full of motive and give it reason and life.
-
-===Chinese===
-一对银背发刷，光亮的表面不见半点指痕，一把梳子背面的银质镶边上也同样干净。由此可以推断——瓦尔考中尉也确实这么推断了——在恩迪科特先生之后，另有人用过它们，因为恩迪科特先生绝不会动手去擦掉自己的指纹，而倘若他没有擦过，上面理应留有些许使用过的痕迹。这是何等细心的凶手啊，他想，竟把证据擦拭得如此一尘不染。而指纹这一桩学问，又何等牢固地攫住罪犯的心智，也同样攫住了外行人的心智。在科学侦破犯罪这件事上，它似乎涵盖了他们的始与终、他们的全部。瓦尔考中尉愿意跟自己打赌，赌上自己最后一枚五分镍币：那凶手压根儿就忽略了，发刷的刷毛之间、梳子的梳齿之间，可能还留着些什么。他从架子上取下一条干净的手巾，把发刷和梳子一并裹了起来。他把这包东西放在地上，挨着那块肥皂和那条脏毛巾。字母表，他暗想，如今已然耗到了F。
-
-浴室再也告诉他不了什么了。临出去前，他在脑中把这场戏的浴室这一幕重新搬演了一遍：凶手进来后，径直走到窗前，拉下了遮光帘。洗过手，又刷过梳过头发。凶手把银器上的指纹擦得干干净净，然后离去。其间的缘由与所以然，只能留待日后。这只空壳将原封不动地摆在那儿，直到时机来临，把动机一气灌满其中，赋予它缘由与生命。
-
-===Original===
-He went into Endicott’s room and opened the cupboard door. The beam from his electric torch, added to the ceiling light, brought out sharply the waxy pallor of the face’s skin. Its good-looking, homely ruggedness was marred by a slight cast of petulance, as inappropriate as a pink bow on a lion. Cruelty showed, too, a little—and something inscrutable that baffled analysis. Endicott weighed, Lieutenant Valcour decided, close upon two hundred pounds and no fat, either; a strong, powerfully muscled man, and about thirty-five years old. He played the light upon Endicott’s right hand and exposed the wrist a little by drawing up the sleeve. The wrist and hand were normally clean, as he had expected.
-
-He gently inserted his fingers into such of Endicott’s pockets as he could reach without disturbing the body. From the rumpled state of their linings and their complete emptiness it was apparent that they had been hastily turned inside out and replaced.
-
-===Chinese===
-他走进恩迪科特的房间，拉开衣橱的门。手电筒的光柱，再配上头顶那盏灯，把那张脸上蜡一般的苍白衬得分外鲜明。那是一张算得上英俊、带着质朴粗犷的脸，此刻却被一抹微微的愠色所损，仿佛给一头狮子缀上一只粉色蝴蝶结般格格不入。脸上还透出些许残酷——还有一种叫人琢磨不透、无从剖析的什么。恩迪科特的体重，瓦尔考中尉判定，将近两百磅，而且一点肥肉都没有；是个筋骨强健、肌肉发达的壮汉，年纪在三十五岁上下。他把电筒的光打到恩迪科特的右手上，又把袖口稍稍捋起，露出一段手腕。手腕和手一如他所料，是寻常的干净。
-
-他尽可能不去惊动尸体，把手指轻轻地探进够得着的几只恩迪科特的口袋里。从那些口袋布里子皱皱巴巴、又空空如也的样子看，它们分明是被人匆匆忙忙地翻过个儿、又塞了回去。
-
-===Original===
-Lieutenant Valcour began to sniff at a motive. Not robbery, exactly, in the ordinary sense, as an expensive platinum wrist watch and a set of black pearl shirt studs were untouched, but robbery in the extraordinary sense—one that had been indulged in for a certain definite purpose. He strongly began to suspect that there would be the ubiquitous “fatal papers.” It might also develop that Endicott was the secretive owner of some fabulous jewel of a sort usually referred to as a Heart of Buddha, or perhaps some important slice of the Russian crown jewels—the number of which now almost equalled, he reflected, the thousands upon thousands of ancestors who came over to our shores on the *Mayflower*.
-
-The top button was missing from Endicott’s overcoat. It would have been torn away when the murderer had lifted his victim from the floor in order to drag him into the cupboard. Otherwise there wasn’t anything that hinted at a struggle. There wasn’t any blood, or any wound, or sign of contusion visible on the head, and no trace of blood around such parts of the cupboard that Lieutenant Valcour could see.
-
-He suddenly wondered where Endicott’s hat was. It wasn’t on Endicott’s head, nor in the cupboard, nor in the bedroom, which struck him as strange. He was a strong believer in the paraphrase that where the coat is, there the hat lies, too. One could look for it more carefully later. Just at present, of greater importance was Exhibit A.
-
-===Chinese===
-瓦尔考中尉开始嗅探起动机来。严格说来，并非寻常意义上的劫财，因为一块昂贵的白金腕表和一整副黑珍珠衬衫钉扣都原封未动，而是非同寻常意义上的劫掠——一种为着某个明确目的而行的劫掠。他开始强烈地怀疑，此事必将牵扯出那无所不在的“致命文件”。说不定还会牵出，恩迪科特暗地里竟是某件传奇珠宝的藏主——那种通常被称作“佛心（Heart of Buddha）”的宝物，又或者是俄国皇室珠宝（Russian crown jewels）里的某件重要碎片——这类碎片如今的数目，他暗想，几乎已可与当年乘“五月花号”（*Mayflower*）渡海而来、成千上万的先辈们相提并论了。
-
-恩迪科特的大衣上少了一颗最上面的扣子。那想必是凶手把猎物从地上提起、拖进衣橱时扯掉的。除此之外，再没有什么暗示曾有过搏斗的痕迹。头上看不到半点血迹，没有伤口，也没有淤伤的迹象，在瓦尔考中尉所能看见的衣橱各处，也寻不到一丝血痕。
-
-他忽然纳闷起恩迪科特的帽子到哪里去了。帽子既不在恩迪科特头上，也不在衣橱里，更不在卧室中，这叫他颇觉古怪。他一向笃信那句改写过的俗话：大衣在哪儿，帽子也就在哪儿。这事大可留待日后更仔细地去找。眼下更要紧的，是那件甲号证物。
-
-===Original===
-Lieutenant Valcour went to the desk, picked up the note and studied it. The pencil used had been a thick leaded one, almost a crayon. And there, right before his nose in a shallow tray that held an assortment of office things, was a pencil with a very thick lead that was almost a crayon. He copied the note with it on the back of an envelope he took from his pocket. He compared the result with the printing on the note. They were alike.
-
-One begins, he informed himself gently, to wonder.
-
-===Chinese===
-瓦尔考中尉走到书桌前，拿起那张字条细加研看。写字用的那支铅笔芯很粗，几乎算得上是一支蜡笔。而就在他鼻子底下，一只盛着各色办公零碎的浅盘里，正躺着一支芯很粗、几乎算得上蜡笔的铅笔。他从口袋里摸出一只信封，用那支笔在信封背面照着字条临摹了一遍。他把这结果与字条上的印刷体两相对照。两者如出一辙。
-
-人啊，他轻声地自语，不由得开始要起疑了。
-
-## III 9:45 p.m.—Guards Are Stationed at the Doors / 三 晚九时四十五分——守卫分立各门
-
-===Original===
-There are knocks, Lieutenant Valcour believed, and knocks. He ranged them from gentle careless rappings, through sly sinister taps, to imperative demands and, finally, thumps. He classified the ones at the moment being bestowed upon the hall door as official whacks. He was right. He put the scrap of paper and the crayon pencil in his pocket and turned to greet five men from the station house who flooded into the room on the heels of his “Come in.”
-
-They were intelligent-looking young men, well built, alert, and their uniforms were immaculate—five competent blue jays outlined sharply against gray walls. Lieutenant Valcour knew each one of them both by reputation and by name.
-
-He nodded to the starchiest and youngest looking of them. “Cassidy,” he said, “stay in here. O’Brian, stay by the front door, and keep Hansen with you to carry messages. There’s a servants’ entrance at the front, McGinnis. It’s yours. And you, Stump, watch the door from the back of the house into the garden. If anyone wants to leave the house send him to me first. You can let anyone in, with the exception of reporters, and find out their business. Now in regard to the reporters just be your natural genial selves and say that apart from the plain statement that Mr. Herbert Endicott, the owner of this house, is dead and that—” Lieutenant Valcour choked slightly—“foul play is suspected, you can tell them nothing. The police, as usual, are actively on the job, have the case well in hand, and there is every reason to believe that in view of our customary efficiency the guilty parties will soon be brilliantly apprehended etcetera and so forth Amen. Excuse-it-please.”
-
-===Chinese===
-敲门声这东西，在瓦尔考中尉看来，是分许多种的。他把它们从轻描淡写的随意叩击，排到鬼祟阴险的笃笃声，再到不由分说的强求，直至末了的砰砰擂门。此刻正落在大厅房门上的那阵，他归类为公事公办的拍击。他没判断错。他把那片碎纸和那支蜡笔铅笔揣进口袋，转过身来迎见分局来的五个人——他一声“进来”，话音未落，他们便涌进了房间。
-
-他们都是些看着精明强干的年轻人，体格健壮、神色机警，制服一尘不染——五只利落的蓝松鸦，鲜明地衬在灰墙之前。瓦尔考中尉对他们每一个人，无论声名还是姓名，都了如指掌。
-
-他朝其中最衣冠楚楚、看上去也最年轻的那位点了点头。“卡西迪（Cassidy），”他说，“你留在这屋里。奥布赖恩（O’Brian），守在前门那边，把汉森（Hansen）留在你身边跑腿传话。前面有个佣人进出的门，麦金尼斯（McGinnis），归你看守。还有你，斯坦普（Stump），守住从房子后部通往花园的那扇门。要是有谁想离开这房子，先让他来见我。要进来的人，除了记者，你们都可以放行，但要问清楚他们的来意。至于那些记者嘛，你们只管拿出你们天生和蔼可亲的样子，告诉他们：除了这房子的主人赫伯特·恩迪科特先生已经身亡、而且——”瓦尔考中尉微微噎了一下——“死因可疑这一明明白白的说法之外，其余无可奉告。警方一如既往地正在积极履职，对本案已牢牢掌握，完全有理由相信，凭我们一贯的高效，罪魁祸首很快就会被漂亮地捉拿归案，云云，阿门。失陪了。”
-
-===Original===
-“Cuckoo,” confided O’Brian to Hansen as, with Stump and McGinnis, they filed out.
-
-“Cuckoo as a fox,” agreed Hansen, who had worked under Lieutenant Valcour on a case before.
-
-“Yeh?”
-
-“Yeah.”
-
-Lieutenant Valcour and young Cassidy were alone.
-
-“Tell me, Cassidy, how are the servants taking all this, if you bumped into any of them?”
-
-“Sure, I only saw the girl at the front door, Lieutenant. She’s a sorry piece, and was shivering worse than one of them new and indecent dances.”
-
-“Did she say anything?”
-
-“She did not, beyond telling us to follow her upstairs. She took us to that door across the hallway first, and some lady said you was in here.”
-
-“How did that lady’s voice sound to you, Cassidy?”
-
-“Smooth, sir.”
-
-“Not nervous?”
-
-“Devil a bit.”
-
-“What are you looking for, Cassidy?”
-
-“The corpse, sir.”
-
-“It’s in that cupboard.”
-
-“Is it now?” said Cassidy, casually removing himself as far from the cupboard door as he could. “It ain’t one of them Western hammer murders, is it?”
-
-“I don’t know what kind of a homicide it is, Cassidy. There are no marks on him that I can see.”
-
-“Will it be poison, then?”
-
-“Maybe.”
-
-“Well, let’s hope it’s one or the other. I hate them mystery cases where the deceased got his go-by from a Chinese blow gun, or some imported snake from Timbuktu, or parts adjacent.”
-
-===Chinese===
-“神经病。”奥布赖恩一边随着斯坦普和麦金尼斯鱼贯而出，一边对汉森悄悄说道。
-
-“狡猾得像狐狸一样的神经病。”汉森附和道，他此前曾在某桩案子里在瓦尔考中尉手下办过事。
-
-“是吗？”
-
-“是。”
-
-瓦尔考中尉和年轻的卡西迪单独留了下来。
-
-“跟我说说，卡西迪，那些佣人对这一切反应如何，你要是撞见他们中哪个的话？”
-
-“报告长官，我只在前门见到了那个姑娘，中尉。她一脸惨相，抖得比那些新派又不正经的舞还要厉害。”
-
-“她有没有说什么？”
-
-“她没说什么，只让我们跟她上楼来。她先把我们领到走廊对面那扇门前，后来一位女士说您在这儿。”
-
-“那位女士的嗓音在你听来如何，卡西迪？”
-
-“挺从容的，长官。”
-
-“不紧张？”
-
-“一点也不。”
-
-“你在找什么，卡西迪？”
-
-“那具尸体，长官。”
-
-“在那个衣橱里。”
-
-“是吗？”卡西迪说着，不动声色地把身子挪到离衣橱门尽可能远的地方。“这总不会是那种西部锤子杀人案吧？”
-
-“我还说不准这是哪一种凶杀，卡西迪。他身上我能看到的，没有任何伤痕。”
-
-“那莫非是毒杀？”
-
-“也许。”
-
-“那就好，但愿是这两者之一。我最烦那种神秘兮兮的案子——死者要么是被中国吹管射死的，要么是被从廷巴克图或附近一带进口的什么蛇弄死的。”
-
-===Original===
-“When did you ever work on such a case, Cassidy?”
-
-“Sure, Lieutenant, you can read about them every week in the magazines. There’s one that’s in its fourth part now where some louse of foreign extraction kills a dumb cluck of a Wall Street magnet with a package of paper matches, the tips of which was so fixed that they exploded when struck, instead of acting decent like, and shot dabs of poison into the skin of his fingers. Can you imagine it? Just say the word and I’ll bring it around to the station house and you can read it for yourself.”
-
-“Thanks, Cassidy.”
-
-“It’ll be no trouble at all, Lieutenant.”
-
-An important knock on the door disclosed a stranger. Lieutenant Valcour addressed him, correctly, as Dr. Worth.
-
-Dr. Sanforth Worth did not merely imagine that he cut a distinguished figure; he was sure of it. A certain grayness clung impressively about the temples of an intellectual brow, and he was probably one of the few physicians left in New York who had both the audacity and ability to wear a Vandyke. He was dressed in evening clothes and had not bothered to remove his overcoat or to give up his hat.
-
-“Dr. Worth? I am Lieutenant Valcour, of the police. Mr. Endicott is in here.”
-
-Dr. Worth bowed gravely, and with a sparklingly manicured hand stroked his Vandyke once. “I have been afraid of something like this for quite a while, Lieutenant,” he said. His voice, in company with everything else about him, sounded expensive.
-
-===Chinese===
-“你什么时候办过这样的案子，卡西迪？”
-
-“哎，中尉，这种案子您每星期都能在杂志上读到。眼下就有一部正连载到第四期，讲一个外籍的无赖，用一包纸火柴杀了一个华尔街大亨那样的蠢货，那火柴头被做了手脚，划着的时候不会规规矩矩地点火，反倒会炸开，把一丁点一丁点的毒射进他手指的皮肉里。您能想象吗？您只消一句话，我就把它带到分局去，您自个儿看。”
-
-“多谢了，卡西迪。”
-
-“一点也不麻烦，中尉。”
-
-一阵分量颇重的敲门声，送进来一个陌生人。瓦尔考中尉一口就准确无误地唤出了他：沃思医生。
-
-桑福德·沃思医生并不仅仅是自以为仪表出众；他是确信无疑。两鬓那种颇具分量的灰白，醒目地贴在一副饱学的额头之上，而在整个纽约，仍既有胆量又有本事蓄一茬范戴克胡的医生，怕是所剩无几，他大约便是其中之一。他身着晚礼服，却嫌麻烦，没有脱掉大衣，也没摘下帽子。
-
-“沃思医生？我是警方的瓦尔考中尉。恩迪科特先生就在这里面。”
-
-沃思医生庄重地一躬身，用一只修剪得闪闪发亮的手捋了一把他的范戴克胡。“这一类事，我已经担心好些时候了，中尉。”他说。他的嗓音，连同他浑身上下其余的一切，听上去都很昂贵。
-
-===Original===
-Lieutenant Valcour raised his eyebrows. “It begins to seem, Doctor, as if everybody except Mr. Endicott himself anticipated his murder.”
-
-“Murder?”
-
-It was Dr. Worth’s eyebrows’ turn. They raised. They fell. They became, in conjunction with pursed lips, judicious. He removed his overcoat and placed it, with his hat, upon a chair.
-
-“I believe you will find, Lieutenant, that it is just his heart. His—Dear God in heaven, man, what have you left him slumped down like this for?”
-
-“You mustn’t touch him, Doctor, unless you think he isn’t dead.”
-
-Dr. Worth stiffened perceptibly. “Fancy that,” he said. “Well, one would infer that he is dead, all right. Just the same, Lieutenant, is there any legal objection to opening his coat and shirt bosom? I dare say I could slit them, if you preferred. You see, it might be advisable to test for any trace of heart action with the stethoscope.”
-
-“I had no intention of offending you, Doctor. Go right ahead and do anything you think is absolutely essential to establish life or death.”
-
-===Chinese===
-瓦尔考中尉扬了扬眉。“事情开始显得，医生，仿佛除了恩迪科特先生本人之外，人人都在等着他被谋杀。”
-
-“谋杀？”
-
-这一回轮到沃思医生的两道眉毛了。它们扬起。又落下。继而与抿紧的双唇一道，变得审慎起来。他脱下大衣，连同帽子一起搁在一张椅子上。
-
-“我想您会发现，中尉，不过是他的心脏罢了。他——老天爷在上，伙计，您怎么把他这样瘫着丢在这儿？”
-
-“您不该碰他，医生，除非您觉得他还没死。”
-
-沃思医生明显地一僵。“真没想到。”他说。“好吧，人总会推断他已经死了，这没问题。不过中尉，解开他的外衣和衬衫前襟，在法律上有什么妨碍吗？要是您愿意，我大可以把它们割开。您瞧，用听诊器测一测还有没有丝毫心脏搏动，也许还是得当的。”
-
-“我并无冒犯之意，医生。您只管放手去做您觉得为判定生死所绝对必要的任何事情。”
-
-===Original===
-Dr. Worth melted conservatively. “You see, sir, I know his heart. He had a nervous breakdown two years ago which left its action impaired.” He loosened Endicott’s overcoat and the black pearl studs set in a semisoft shirt bosom. He listened for a moment, and then removed the stethoscope. “No trace,” he said. “He’s dead. Shall I button up the shirt front and the coat again?”
-
-“It isn’t necessary, Doctor.”
-
-The hall door opened abruptly. The homicide chief and the medical examiner came in, followed by a squad of detectives. Lieutenant Valcour was well acquainted with both officials. He introduced them to Dr. Worth and placed at their disposal such information as he had gained while waiting for them to arrive.
-
-The department’s experts automatically began to function at once. A photographer was already arranging his apparatus to make pictures of the body from as many angles as its position in the cupboard would permit. A fingerprint man went about his duties along the lines laid down by established routine. The medical examiner and Dr. Worth gravitated naturally together and plunged into a discussion of Endicott’s medical history.
-
-===Chinese===
-沃思医生有节制地缓和下来。“您要明白，先生，我对他的心脏了如指掌。两年前他得过一次神经衰弱，把心脏的功能拖垮了。”他解开恩迪科特的大衣，以及那件半软前襟衬衫上一颗颗黑珍珠衬衫扣。他听了一会儿，随即取下听诊器。“没有丝毫迹象。”他说。“他已经死了。要我把衬衫前襟和外衣重新扣上吗？”
-
-“不必了，医生。”
-
-大厅那扇门猛地打开。凶杀科主管和法医走了进来，身后跟着一队侦探。瓦尔考中尉与这两位官员都相熟。他把他们介绍给沃思医生，并把自己在等候他们到来期间所获得的那些情况，悉数提供给他们参考。
-
-局里的各路专家立刻像上了发条似地各司其职。一名摄影人员已经在架设器材，准备就尸体在衣橱中所处的位置尽可能从多个角度拍摄。一名指纹人员循着既定规程的条条框框着手履行自己的职责。法医和沃思医生自然而然地凑到一处，深入探讨起恩迪科特的病史来。
-
-===Original===
-The homicide chief, a well-built, alert-looking man of fifty, by the name of Andrews, drew Lieutenant Valcour a little to one side.
-
-“What do you really make of it, Valcour?” he said.
-
-“Oh, it’s undoubtedly murder, Chief, but I doubt whether there’ll even be an indictment unless we get a lucky break, establish a definite motive, and get a confession.”
-
-“I feel that way about it, too. Any signs of an entry having been forced?”
-
-“I haven’t looked. I’ve been in here all the time, and my men just came.”
-
-“Well, Stevens and Larraby are making the rounds now. They’ll let us know. If the autopsy doesn’t show poison or some wound it’ll be a nuisance. If it’s a straight heart attack, as Dr. Worth claims, we might just as well drop it. Can you imagine getting up before a jury that’s been shown a picture by the defense of a big husky like Endicott and saying, ‘This man was scared to his death?’ Suppose a woman was the defendant. They’d laugh the case out of court.”
-
-“Maybe it won’t be as bad as all that, Chief. While you’re busy in here I’ll wander around and try to scare up something. Would you mind sending for me when the medical examiner reaches some decision as to the manner of death?”
-
-“Sure thing, Valcour. I’ll see to it, too, that those brushes and comb are looked into.”
-
-“I’ll probably be in Mrs. Endicott’s room. That’s the door just across the corridor.”
-
-Andrews was aware of Lieutenant Valcour’s reputation in the department for the painless extraction of useful information from people. “Go to it,” he said. “And squeeze every drop that you can.”
-
-===Chinese===
-凶杀科主管是个五十岁、体格结实、神色机警的人，名叫安德鲁斯（Andrews），他把瓦尔考中尉拉到稍偏的一旁。
-
-“你究竟怎么看，瓦尔考？”他说。
-
-“哦，毫无疑问是谋杀，长官，可我怀疑，除非我们撞上好运、坐实一个确凿的动机、再拿到一份口供，否则怕是连起诉都立不起来。”
-
-“我也是这么想的。有强行闯入的迹象吗？”
-
-“我还没查。我一直待在这儿，我手下的人也才到。”
-
-“好吧，史蒂文斯和拉拉比正在各处巡查。他们会通知我们的。要是尸检既验不出毒、也找不到什么伤口，那可就麻烦了。倘若真如沃思医生所言，是一次单纯的心脏病发作，那我们倒不如干脆撒手。你能想象自己站到陪审团面前——辩方已经把恩迪科特那样一条大汉的照片给他们看过——然后说：‘这人是被活活吓死的’吗？要是被告还是个女人。他们会把这案子当成笑话，笑出法庭去的。”
-
-“也许不至于那么糟，长官。您在这儿忙的时候，我就四处转转，看能不能搜出点什么。等法医对死因的判定有了结论，麻烦您派人叫我一声？”
-
-“没问题，瓦尔考。那些刷子和梳子，我也会让人去查一查。”
-
-“我大概会在恩迪科特夫人房里。就是走廊正对面那扇门。”
-
-安德鲁斯清楚瓦尔考中尉在局里素有口碑，擅从人嘴里无痛地套出有用的情报。“去吧，”他说，“能榨多少，就榨多少出来。”
-
-## IV 10:02 p.m.—Pale Flares the Darkness / 四 晚十时零二分——幽光破暗
-
-===Original===
-Lieutenant Valcour wondered concerning Mrs. Endicott as he walked slowly across the corridor and knocked on the door of her room. A curious, curious woman, with youth and beauty that almost passed belief. He knew her instinctively as one of life’s misfits: complex to a note far beyond the common tune; essentially an individualist; essentially unhappy from an inevitable loneliness which is the lot of all who are banished within the narrow confines of their own complexity; a type he had seldom met, but of whose existence he was well aware.
-
-Roberts opened the door. The woman’s face was butchered and her eyes had the quality of glass.
-
-“Ask Mrs. Endicott, please, whether she feels strong enough to see me for a moment.”
-
-Mrs. Endicott’s voice was definitely metallic. As it reached him in the corridor, disembodied from any visual association with herself, it seemed to hold a muted echo of brass bells.
-
-“Certainly, come in. I wish, Lieutenant, you would give up the tiresome fiction that I am going to collapse. I’ll ring, Roberts, when I want you.”
-
-“Yes, madam.”
-
-===Chinese===
-瓦尔考中尉缓步穿过走廊，叩响恩迪科特夫人房门的时候，心里仍在揣度着她。一个古怪、古怪的女人，年轻与美貌近乎令人难以置信。他凭直觉便认出，她是生活中那种与周遭格格不入的人物：复杂到一个远远超出寻常曲调的音符；骨子里是个个人主义者；骨子里也不快乐，源于一种无可避免的孤独——这种孤独，是所有被放逐在自身那狭隘而错综的内心牢笼里之人共同的宿命；这是他鲜少遇见的一类人，可他深知世上有这样一种人存在。
-
-罗伯茨（Roberts）开了门。这女人的脸像是被屠宰过一般，眼睛则带着一种玻璃般的质地。
-
-“请问恩迪科特夫人，她可还有气力见我片刻吗？”
-
-恩迪科特夫人的声音透着一种确凿的金属感。当这声音传到站在走廊里的他耳中、与她的形貌脱离了任何视觉上的关联时，仿佛裹挟着一缕被压低了的铜铃声。
-
-“当然，请进。中尉，我但愿你能舍弃那套叫我快要垮掉的乏味假想。罗伯茨，需要你的时候我会按铃。”
-
-“是，夫人。”
-
-===Original===
-As Roberts passed him on her way to the door Lieutenant Valcour felt an imperative awareness of an attempt at revelations—an attempt to impart to him some special knowledge. Her eyes, as she glanced at him, lost their cobwebs and grew sharply informative. It was entirely an unconscious reaction on his part that forced from his lips the word “Later.” The cobwebs reappeared. She left the room.
-
-Lieutenant Valcour drew a chair close to the chaise longue upon which Mrs. Endicott was nervously lying. Flung across her knees was a robe of China silk, a black river bearing on its surface huge flowers done in silver and slashed at its fringes with the jade chiffon of her dress. He launched his campaign by first swinging, wordily, well wide of its ultimate objective. His tone, from a deliberate casual friendliness, was an anodyne to possible reservations, or fears.
-
-“It is the tragedy of a detective’s life,” he said pleasantly, “that the sudden slender contact he has with a case affords such a useless background for human behaviour. You can see what I mean, Mrs. Endicott. Were I you, or some intimate friend either of yourself or of your husband, I would already be in possession of the countless little threads that have woven the pattern of Mr. Endicott’s life for the past five or ten years. You’ll forgive me for outraging oratory? It’s a nasty habit I’ve contracted in later years whenever dealing with the abstract. I’m not making a speech, really. What I’m trying to express is that in that background, that pattern of Mr. Endicott’s life, one thread or series of interrelated threads would stand out pretty plainly as the reason why someone should wish to kill him.”
-
-===Chinese===
-罗伯茨从他身旁经过、向门口走去时，瓦尔考中尉强烈地觉察到，对方正竭力想要透露些什么——想要传达给他某种特别的知识。她瞥他一眼，眼中的蛛网般的迷蒙倏然褪去，变得锋利而意味深长。他几乎是出于全然无意识的反应，从唇间挤出了一个词：“回头。”蛛网重新结起。她退出了房间。
-
-瓦尔考中尉把椅子拉近恩迪科特夫人正紧张地躺卧着的那张睡榻。她膝上横搭着一件中国绸的晨袍，像一条黑色的河流，面上浮着硕大的银线绣花，流苏处则与她衣裙的翠绿雪纺交错相裁。他开启了这番试探——头一步便是滔滔不绝地、远远地绕开最终的目标打转。他那刻意为之的、随和友善的语调，是对她可能心存的一切戒备或恐惧的一剂安抚。
-
-“侦探一生的悲剧在于，”他愉悦地说，“他与一桩案件之间那点突兀而单薄的接触，对于解读人的行为而言，所提供的背景实在太过无用。您明白我的意思，恩迪科特夫人。倘若我是您，或者是您或您丈夫的某位密友，那我早就已经掌握那无数细小的丝线——正是它们，在过去的五年或十年间，织就了恩迪科特先生生活的图样。您会原谅我这番冒犯了演说辞的话吧？这是近年来我沾染上的一个坏毛病，每逢处理抽象之事便要发作。我并不是当真在发表演说。我想表达的不过是：在那段背景——也就是恩迪科特先生生活的那幅图样里——总会有某一条丝线，或一连串相互交织的丝线，会相当显眼地凸显出来，成为某人想要取他性命的缘由。”
-
-===Original===
-“I,” said Mrs. Endicott, “have several times wished to kill him.”
-
-Lieutenant Valcour nodded. “There is nothing left for me but the trite things to say about marriage. And trite things, after all, are the true things, don’t you think?”
-
-“If they’re just discovered. I mean by that, that to the person just discovering their deadly aptness they’re true. Rather terribly so sometimes.”
-
-“But the aptness wears off with usage?”
-
-Mrs. Endicott’s slender hand and arm were models of quietness in motion as she reached for a cigarette. “Everything wears off with usage,” she said. “Love quicker than anything else.”
-
-“But it doesn’t wear off completely, love doesn’t, ever.”
-
-Mrs. Endicott looked at him sharply. “Why are you a detective?” she said.
-
-===Chinese===
-“我，”恩迪科特夫人说，“就有好几次恨不得杀了他。”
-
-瓦尔考中尉点了点头。“剩下的，我也只能说说关于婚姻的那些老生常谈了。而老生常谈，归根结底，也就是真话，您说是不是？”
-
-“若是刚刚才发现的话。我的意思是，对那个刚刚才发觉它们那种致命的贴切的人来说，它们才算是真。有时甚至真得相当骇人。”
-
-“可这种贴切会随着反复使用而磨钝的吧？”
-
-恩迪科特夫人探身去取一支烟，她那纤细的手与臂是动静间克制的典范。“任何东西都会随着反复使用而磨钝，”她说，“爱情磨钝得比任何东西都更快。”
-
-“可它并不会被磨得荡然无存，爱情不会，永远不会。”
-
-恩迪科特夫人锐利地看他一眼。“你为什么要当侦探？”她说。
-
-===Original===
-“The accident of birth—of environment. Only geniuses, you know, ever quite escape those two fatalities. My parents emigrated from France to Canada, where my father held a certain reputation in my present profession. My parents died. There was enough money to secure an education at McGill—one had contacts here in the States…” Lieutenant Valcour smiled infectiously. “I reversed Caesar in that I came, was seen, was conquered.”
-
-Mrs. Endicott was amused. “How utterly conceited.”
-
-“Isn’t it?”
-
-The smile vanished from her face with the peculiar suddenness of some conjuring trick. She veered abruptly. “What are they doing in my husband’s room now?” she said.
-
-“Dr. Worth and the medical examiner are determining the cause of death.” Lieutenant Valcour transferred his attention to a Sargent watercolour above the mantel. “Dr. Worth has already expressed the opinion that it was heart failure,” he said.
-
-Mrs. Endicott offered no immediate comment. She withdrew, for a moment, into some private chamber, and her voice was rather expressionless when she spoke. “But that isn’t murder.”
-
-“It could be—if the disease itself were used as a weapon.”
-
-“I don’t believe that I understand.”
-
-“Why, if some person who knew that Mr. Endicott was subject to heart attacks were deliberately to shock or scare him suddenly, or even give him a not especially forceful blow over the heart, and he were to die as a result of any one of those things, that would be murder. It would have to be proved pretty conclusively, of course, that it had been done deliberately.”
-
-===Chinese===
-“身世使然——环境使然。你也知道，唯有天才，才能完全逃得过这两桩宿命。我的父母从法国移居加拿大，在那里，我父亲在我如今这门行当里颇有几分名气。后来父母相继过世。留下的钱足以供我到麦吉尔大学（McGill）求学——在美国这边又有些人脉……”瓦尔考中尉一笑，那笑意颇能动人。“我倒过来重演了凯撒那一套：我来，我被看见，我被征服。”
-
-恩迪科特夫人被逗乐了。“何其自负。”
-
-“不是吗？”
-
-笑容从她脸上消失，那种特有的猝然，像极了某一种戏法。她话锋陡然一转。“他们这会儿在我丈夫房里做什么？”她说。
-
-“沃思医生和法医正在确定死因。”瓦尔考中尉把注意力转到壁炉上方一幅萨金特（Sargent）水彩画上。“沃思医生已经表示过，那是心力衰竭。”他说。
-
-恩迪科特夫人并未立即作答。她退入了一处私密的内室片刻，待她再开口时，声音相当平淡。“可那不是谋杀。”
-
-“也有可能是——如果那病症本身被人当作武器来用的话。”
-
-“我想我并未听明白。”
-
-“这样想，倘若有个清楚恩迪科特先生易发心疾的人，蓄意地骤然惊吓他、恐吓他，甚至并不怎么用力地在他心脏处击上一记，而他因此便一命呜呼，那便是谋杀。当然，必须相当确凿地证明，这一切是蓄意为之。”
-
-===Original===
-Mrs. Endicott joined him in his continued inspection of the Sargent. “It would indicate a rather circumscribed field for suspects, too, don’t you think?”
-
-“Yes. One would confine one’s suspicions to those who were intimate enough with him to know of his physical condition. But apart from all that phase, there are those things we technically speak of as ‘attendant circumstances.’ They point to murder.”
-
-Their glances brushed for a second in passing and then parted.
-
-“Such as?”
-
-Lieutenant Valcour explained, with certain reservations. “The note you showed me—the position of Mr. Endicott in the cupboard—the fact that he is completely dressed for out of doors, but there is no trace of his hat—oh, several little things that speak quite plainly.” He focused her directly. “Where did Mr. Endicott usually keep his hats?”
-
-“I’ve never noticed particularly. There’s a cupboard downstairs in the entrance hall, and of course the one—”
-
-“Yes, I’ve looked for it up here. I wonder whether you’d care to tell me what happened—what you did, I mean, and what you remember of Mr. Endicott’s movements from the time, say, of his reaching home this afternoon.”
-
-Mrs. Endicott’s face sought refuge in the very pith of candour. “Why, nothing much—nothing unusual.”
-
-===Chinese===
-恩迪科特夫人也加入他，继续端详那幅萨金特。“这同样意味着嫌疑人的范围相当有限，你不觉得吗？”
-
-“是的。人们会把怀疑收拢到那些与他亲密到知晓他身体状况的人身上。可除了这一层之外，还有一些我们技术上称之为‘伴随情形’的东西。它们指向的是谋杀。”
-
-两人的目光交错擦过一瞬，旋即各自移开。
-
-“比方说？”
-
-瓦尔考中尉有所保留地解释道。“你给我看的那张字条——恩迪科特先生在衣橱里的位置——他整套出门的装束齐备，却独独不见他的帽子——哦，好些细小之处都说得相当明白。”他直视着她。“恩迪科特先生平日把帽子搁在哪里？”
-
-“我没怎么留意过。楼下门厅里有个衣橱，当然还有那一个——”
-
-“是，我在楼上这一带找过了。不知你是否愿意把经过告诉我——我的意思是，你做了些什么，还有，就你记忆所及，从恩迪科特先生今天下午到家那时起，他都有过哪些举动。”
-
-恩迪科特夫人的脸躲进了坦荡二字的最深处寻求庇护。“怎么，没什么大不了的——没什么不寻常的。”
-
-===Original===
-Lieutenant Valcour laughed pleasantly. “That is where I fail in my background,” he said. “The things done were usual to both of you and therefore of no importance. To me, however, they would prove interesting because of their unfamiliarity. Did you talk at all?”
-
-“Elaborately.”
-
-“I beg your pardon?”
-
-“I said elaborately. Herbert makes a point of talking elaborately whenever he’s lying.”
-
-“I see—he was lying, then, about Marge Myles.”
-
-“And unoriginally. But Herbert never was original, much, in his emotions. He told me he was going to an impromptu reunion of some men in his class at the Yale Club. These reunions have occurred with astonishing regularity once a week for the past month, in spite of their impromptu character. I detest having my intelligence insulted,” she ended, not unfiercely, “more than anything else in the world.”
-
-“You will forgive me for becoming personal, but I doubt whether Mr. Endicott understood you very well.”
-
-“He didn’t understand me at all.”
-
-“And you, him?”
-
-Mrs. Endicott momentarily disarranged the perfect arch of her eyebrows. “I could see through him perfectly,” she said. “A child could see through him. But understand him? I don’t think anyone could understand Herbert. He made a fetish of reticence. He was,” she concluded, “half animal.”
-
-“And the other half rather cloudily complex?”
-
-“A fog.”
-
-===Chinese===
-瓦尔考中尉愉快地笑了起来。“这正是我背景不足之处，”他说，“你们俩习以为常的举动，于彼此而言自然无关紧要。可对我而言，正因为陌生，反倒会显得颇有意思。你们之间交谈了吗？”
-
-“煞有介事地交谈了。”
-
-“你说什么？”
-
-“我说煞有介事地交谈了。赫伯特每逢撒谎，必是煞有介事。”
-
-“我明白了——那么，关于玛吉·迈尔斯的事，他是在撒谎。”
-
-“而且撒得毫无新意。可赫伯特在情感上向来也没什么新意可言。他告诉我，他要去耶鲁俱乐部参加他那个年级几位同窗的一场临时聚会。过去一个月里，这类聚会以惊人的规律一周一次地举行着，尽管它们号称临时。我最恨的，”她末了说，语气并不算不凌厉，“莫过于让人侮辱我的智力，这甚于世上任何一件事。”
-
-“你肯原谅我触及私事才好，可我怀疑恩迪科特先生是否很了解你。”
-
-“他压根儿就不了解我。”
-
-“那你呢，了解他吗？”
-
-恩迪科特夫人一时打乱了她那两道完美拱形的眉。“我能把他看个透，”她说，“一个孩子都能看透他。可了解他？我想没有人能了解赫伯特。他把缄默奉为神明。他呀，”她下了结论，“一半是禽兽。”
-
-“另一半则相当混沌复杂？”
-
-“一团迷雾。”
-
-===Original===
-“And when he came home this afternoon at five?”
-
-“Five-thirty—nearer six, even.”
-
-“Toward six, he joined you in the living room and gave you the weekly excuse.”
-
-“I didn’t say the living room. It was the top floor—you may have noticed that this house has a peaked roof—in what would correspond in the country to an attic—” She stopped sharply, and her defensive veneer cracked for an instant, long enough to show that she was definitely startled. “I—”
-
-“You feel that you shouldn’t have told me that. Perhaps you shouldn’t. If the fact of your having met Mr. Endicott in the attic has nothing to do with the case at all, it will cause us to snoop around among your personal affairs unnecessarily.”
-
-“He didn’t ‘meet’ me there, as you say. He—I don’t know why he came up there. I never will know why.”
-
-“You didn’t ask him?”
-
-Mrs. Endicott forced Lieutenant Valcour’s full attention by the almost startling intentness of her eyes. “There has never been a direct question put or answered between Herbert and me during the whole period of our married or unmarried life,” she said. “My hold on him was the static perfection of my features and a running, superficial smartness in attitude and mind that passed for intellect. His hold on me was that I loved him.”
-
-“Even when you wished to kill him?”
-
-“I suppose even then. Mind you, I never wished him dead—there’s a difference.”
-
-===Chinese===
-“那么他今天下午五点钟回到家时呢？”
-
-“五点半——甚至快六点了。”
-
-“将近六点时，他到起居室与你会合，给了你那每周一次的托词。”
-
-“我并没有说是起居室。是在顶层——你或许留意到了，这幢房子有一个尖顶屋顶——在那个乡间相当于阁楼的地方——”她陡然止住，那层防备的外壳裂开了一瞬，足以让人看出她确凿无疑地吃了一惊。“我——”
-
-“你觉得这话本不该告诉我。或许确实不该。倘若你在阁楼上与恩迪科特先生相遇这件事与本案毫无瓜葛，它只会引得我们不必多事地在你那些私事里头打探。”
-
-“他并不是如你所说到那里与我‘会合’的。他——我不知道他为什么上那里去。我也永远不会知道为什么。”
-
-“你没有问过他？”
-
-恩迪科特夫人以一种近乎惊人的专注盯住他，逼得他不得不全神贯注。“在赫伯特与我之间，无论婚前的整个日子还是婚后的整个日子，从来没有过一句直截了当的提问，也没有过一句直截了当的回答，”她说，“我攥住他的，是我五官那种静止般的完美，是举手投足与心智之间一路流淌的、浮于表面的那份机灵——它被人当作了才智。他攥住我的，则是我爱他。”
-
-“即便在你恨不得杀他的时候？”
-
-“我想即便那时候也是。告诉你，我从来没有盼着他死——这其间的分别，你是懂的。”
-
-===Original===
-“Oh, quite.” Lieutenant Valcour smiled engagingly. “You often felt like killing him, but you wanted it to stop right there.”
-
-“You know, I wish you’d come to tea sometime—” Mrs. Endicott’s eyes contracted sharply. Her voice became a definite apology, not to Lieutenant Valcour, but as though its message were being sent along obscure and private channels to some port where it would find her husband. “There are moments,” she said, “when you make me forget.”
-
-“Forgetting isn’t a sin. That’s natural. It’s not loving—being mentally hurtful—that’s a sin. There isn’t any word exactly for what I mean. Did you both stay in the attic and go through the trunk together, or whatever it was you were going through?”
-
-Mrs. Endicott smiled as if at some secret knowledge. “I wasn’t going through a trunk,” she said.
-
-“No? I just mentioned it, as nine times out of ten that’s what people do in attics.”
-
-“And the tenth customary thing,” said Mrs. Endicott, reaching for a cigarette, “is suicide.”
-
-===Chinese===
-“哦，那是。”瓦尔考中尉讨喜地一笑。“你时常有杀他的冲动，可你想要的不过是适可而止。”
-
-“你知道，我真盼着你哪天能来喝下午茶——”恩迪科特夫人的眼睛猛地一缩。她的声音化作了一句确凿的致歉——那致歉并非向着瓦尔考中尉，倒仿佛这番话是沿着某条幽暗而私密的通道，送往某个港口，而她的丈夫将会在那里收到它。“有些时刻，”她说，“你让我忘了一切。”
-
-“忘并不是罪过。那是人之常情。不爱——在心思上伤害对方——那才是罪过。我要说的那种意思，世上还没有一个贴切的词。你们俩都留在阁楼里，一道翻看了那只箱子，或者无论你们当时在翻什么吗？”
-
-恩迪科特夫人笑了，仿佛怀揣着某种隐秘的知晓。“我没有在翻什么箱子。”她说。
-
-“没有吗？我不过随口一提，因为十之八九，人们在阁楼里干的就是这个。”
-
-“而那第十件寻常事，”恩迪科特夫人伸手去取一支烟，说道，“是自杀。”
-
-## V 10:17 p.m.—Living or Dead? / 五 晚十时十七分——是死是活？
-
-===Original===
-Lieutenant Valcour’s eyes narrowed slightly. He had a habit of dividing suicides into two classes—those who talked about killing themselves, and those who did so. He knew that the two rarely overlapped. He felt a shocking conviction that in Mrs. Endicott’s case she might well have been the exception which proved the rule. “I suppose an attic is the conventional place for suicide,” he said. “Or at least to think about it.”
-
-Mrs. Endicott’s laugh was without humour. “One doesn’t need an attic in order to think about it.”
-
-“That’s true. And so you went downstairs with him, then?”
-
-“He followed me in here. That is,” she corrected herself with noticeable carelessness, “we went into the living room and he wondered, while he kissed me, whether I’d mind very much being alone for dinner. I doubt whether you’ve ever experienced, Lieutenant, the rather perfect torture of a, well, an abstract kiss. Men don’t.”
-
-===Chinese===
-瓦尔考中尉的眼睛微微眯了起来。他有个习惯，把自杀者分成两类——一类是把自杀挂在嘴上的人，一类是当真动手的人。他知道这两类人鲜有重叠。他却生出一种令人心惊的笃信：恩迪科特夫人这一案，她极有可能正是那证明规则的例外。“我想，阁楼是自杀的寻常去处吧，”他说，“至少也是动这种念头的寻常去处。”
-
-恩迪科特夫人的笑全无笑意。“要动这种念头，倒未必非得有个阁楼。”
-
-“这话不假。那么，您是和他一起下楼的？”
-
-“他随我进了这里。也就是说，”她以一种分明的漫不经心更正道，“我们进了起居室，他一边吻我，一边问我介不介意一个人独自用晚餐。中尉，我怀疑您是否曾领教过那般堪称完美的酷刑——嗯，一个抽象的吻。男人们没有。”
-
-===Original===
-“We’re too self-centred, I’m afraid, or conceited or something, or else our sensibilities aren’t refined enough to be hurt by it.”
-
-“But you could understand—if you could vision the background?”
-
-“Everybody knows what love is, Mrs. Endicott.”
-
-“That’s just it—it’s the comparison of what is with what has been. It’s an indescribably vulgar subject—kissing—but it’s either very wonderful or very painful. People who claim it can be a combination talk nonsense. We can eliminate, of course—”
-
-“Of course—‘petting’ they call it, or did. You never know from one minute to the next just what a thing is being called. And then he went to his room to dress?”
-
-===Chinese===
-“恐怕是我们太自我中心了，要么就是太自负什么的，再不然，就是我们的敏感还不够细腻，不至于为此受伤。”
-
-“可你能够体谅的——倘若你能想见那番底细？”
-
-“谁都知道爱情是什么，恩迪科特夫人。”
-
-“问题恰恰在这儿——那是现状与往昔的较量。接吻这题目，俗不可耐得难以形容，可它要么美妙无比，要么痛苦万分。那些声称二者可以兼而有之人，尽在胡说八道。我们当然可以把那一种排除——”
-
-“当然——“调情”他们这么叫，至少从前这么叫。你永远也说不准一个东西下一刻又被叫成什么。随后他就回自己房里更衣去了？”
-
-===Original===
-“Yes.”
-
-“Alone?”
-
-“Certainly.”
-
-“Has he a valet?”
-
-“Herbert? Heavens, no.”
-
-“And you dressed?”
-
-“Yes.”
-
-“Roberts helped you?”
-
-“Of course.”
-
-“Then when Mr. Endicott said goodbye?”
-
-“He called it through the closed door.”
-
-===Chinese===
-“是的。”
-
-“独自一人？”
-
-“当然。”
-
-“他有贴身男仆吗？”
-
-“赫伯特？天哪，没有。”
-
-“那您更衣呢？”
-
-“是的。”
-
-“罗伯茨伺候您？”
-
-“当然。”
-
-“那么恩迪科特先生道别的时候呢？”
-
-“他是隔着关着的门喊的。”
-
-===Original===
-Lieutenant Valcour almost visibly showed his surprise. “He did say goodbye?”
-
-“Herbert insists upon saying goodbye. He rapped on the door and called in. If it would interest you to know his exact words,” she said bitterly, “they were in the falsetto voice he uses when he thinks he’s being especially funny and were, ‘Don’t be angry with Herbie-werbie, sweetheart. Goodie-byskie.’”
-
-“They’re almost a motive in themselves,” said Lieutenant Valcour, smiling. “Which door did he rap on, Mrs. Endicott?”
-
-“The hall door.”
-
-“I see. And you heard him going down the stairs?”
-
-“One can’t hear footsteps with the door closed.”
-
-“And that was at—?”
-
-“The clock over there on my mantel was striking seven.”
-
-===Chinese===
-瓦尔考中尉几乎是肉眼可见地露出了惊讶。“他当真道了别？”
-
-“赫伯特执意要道别。他叩了叩门，朝里喊了一声。您若有兴趣知道他的原话，”她苦涩地说，“那是用一种假嗓喊出来的——每当他自以为格外风趣时便会用那假嗓——喊的是：‘别生小赫赫的气呀，心肝儿。拜拜斯基。’”
-
-“这话本身几乎就可算作一个杀人动机了。”瓦尔考中尉微笑着说。“他叩的是哪一扇门，恩迪科特夫人？”
-
-“门厅那扇门。”
-
-“我明白了。那您听见他下楼去了？”
-
-“门关着，是听不见脚步声的。”
-
-“那是在——？”
-
-“我那边壁炉台上的钟正敲着七点。”
-
-===Original===
-“And after that there is nothing further you can tell me about Mr. Endicott?”
-
-“Nothing.”
-
-“You dined. You went to his room. You found the note. You began to worry, and then you called us up.”
-
-“That is it.”
-
-“Was it in this room here or up in the attic, Mrs. Endicott, that you told him you were going to kill him?”
-
-“Here, after he—That wasn’t exactly fair, was’t it?”
-
-“Heavens no, but awfully smart.” Lieutenant Valcour’s smile was the essence of pleasantness. “I do wish you’d continue with the ‘after he.’ After he did what? Or was it something he said?”
-
-===Chinese===
-“那之后，关于恩迪科特先生您就没有别的能告诉我的了？”
-
-“没有了。”
-
-“您用了晚餐。您去了他的房间。您发现了那张字条。您开始担忧，于是您给我们打了电话。”
-
-“就是这样。”
-
-“您告诉他您要杀他，是在这间房里，还是在楼上的阁楼里，恩迪科特夫人？”
-
-“在这里，在他之后——这话可不怎么公道，是吧？”
-
-“天哪，是不公道，却精明得很。”瓦尔考中尉的笑容，是和悦二字的化身。“我真心希望您把那句“在他之后”说下去。在他做什么之后？还是他说了什么？”
-
-===Original===
-“Did.”
-
-“Yes?”
-
-“I told you,” she blazed, “that he was half animal. You can hardly expect me to become more explicit.”
-
-Lieutenant Valcour was genuinely upset. “I do beg your pardon, Mrs. Endicott,” he said. “About this afternoon, were you in the house?”
-
-“Partly. I had tea at the Ritz, early, about four-thirty—with,” she added defiantly, “a man.”
-
-“Ah.”
-
-“Exactly so. That will permit you to reverse another tradition and go *cherchez l’homme*.”
-
-Lieutenant Valcour found instant good humour. “So you decided to fight fire with fire,” he said.
-
-“If you care to call it that.”
-
-===Chinese===
-“做了什么。”
-
-“是吗？”
-
-“我跟你说过了，”她勃然道，“他一半是禽兽。你总不能指望我说得更露骨。”
-
-瓦尔考中尉是当真过意不去。“我恳请您原谅，恩迪科特夫人，”他说，“今天下午这一段时间，您在宅子里吗？”
-
-“有一阵子在。我早早地在里兹用了下午茶，大约四点半——和，”她挑衅似地补充道，“一个男人。”
-
-“啊。”
-
-“正是如此。这下您可以颠倒另一条老例，去“找那个男人”了。”
-
-瓦尔考中尉登时来了兴致。“原来是您决定以火攻火。”他说。
-
-“您乐意这么叫，也未尝不可。”
-
-===Original===
-“Just who is Marge Myles, and what?” Lieutenant Valcour said suddenly.
-
-“There are several terms one might apply to her. They all mean the same thing. I believe that recently, however,” Mrs. Endicott said very distinctly, “she has lost her amateur standing.”
-
-“Recently?”
-
-“The past year or so.”
-
-“Mr. Endicott had known her as long as that?”
-
-“Until the past month or two my husband had not known her at all. He’d heard of her, of course, and so had I.”
-
-“Then she is a woman who once had position?”
-
-“She was the wife of one of Herbert’s friends, a man who died two years ago and left her penniless. They say, incidentally, that she killed him.”
-
-===Chinese===
-“玛吉·迈尔斯究竟是何许人，干什么的？”瓦尔考中尉蓦地问。
-
-“可以安在她头上的称呼有好几个。它们的意思都一样。不过我相信，近来，”恩迪科特夫人字斟句酌地说，“她已经失了业余的身份。”
-
-“近来？”
-
-“过去一年左右。”
-
-“恩迪科特先生认识她有那么久了？”
-
-“直到一两个月前，我丈夫根本就不认识她。当然，他听说过她，我也听说过。”
-
-“那么，她曾是个有身份的女人？”
-
-“她是赫伯特一个朋友的妻子，那人两年前死了，一文不名地把她撇下。顺便说一句，人家都说，是她害死了他。”
-
-===Original===
-“Killed him?”
-
-“It was just gossip, of course. They had a camp near some obscure lake up in Maine. The canoe they were in one evening upset. Harry Myles couldn’t swim.”
-
-“And Marge Myles?”
-
-“Marge Myles was famous for her swimming.”
-
-“Then the inference is that she, well, neglected to save her husband?”
-
-“That—and that she deliberately upset the canoe. I repeat it’s all gossip. People dropped him, you see, after he married her. That’s a commentary for you.”
-
-“You mean they still accepted him while he was—that is, before the ceremony.”
-
-===Chinese===
-“害死了他？”
-
-“当然，那不过是流言。他们在缅因那边一个无名小湖附近有个营地。一天傍晚，他们乘的独木舟翻了。哈里·迈尔斯不会游泳。”
-
-“那玛吉·迈尔斯呢？”
-
-“玛吉·迈尔斯却以善游著称。”
-
-“那么言外之意就是，她，嗯，见死不救，没有去救自己的丈夫？”
-
-“那是——而且她还是故意把独木舟弄翻的。我再说一遍，这全是流言。您瞧，他娶了她之后，人家便不再与他来往。这本身就可作一个注脚。”
-
-“您的意思是，在他还——也就是说，在那场仪式之前，人家仍然接纳他。”
-
-===Original===
-“Yes, while he was living with her. It’s thoroughly natural, of course. People didn’t have to recognize her then; they could ignore her. But you can’t ignore a man’s wife; you either have to recognize her or not. The nots had it. If she had been a genuinely nice person, or an amusing one, I doubt whether the fact of their having lived together really would have mattered. But she wasn’t.”
-
-“What was she before her marriage?”
-
-“A member of that much-maligned group known as the chorus.”
-
-“And recently she had got in touch with your husband?”
-
-“She looked up all of Harry’s old friends. Don’t you see? As a widow she again had a standing—a shade higher, but similar to the one she held before Harry married her. I don’t know how many others she landed, but she certainly landed Herbert.”
-
-===Chinese===
-“是的，在他与她同居的时候。这自然是天经地义的事。那时候人家不必承认她；尽可以当她不存在。可你不能无视一个男人的妻子；你要么承认她，要么不承认。结果是不承认的那一派占了上风。倘若她是个真正讨人喜欢的人，或者是个有趣的人，我倒怀疑他们同居过这件事是否真的会有什么要紧。可她偏偏不是。”
-
-“她婚前是干什么的？”
-
-“属于那个饱受诟病的群体——歌舞团女郎。”
-
-“那么近来她和您丈夫搭上了？”
-
-“她把哈里所有的旧友都找了出来。您还不明白？做了寡妇之后，她又有了身份——比从前略高那么一点，却与哈里娶她之前她所有的身份相仿。我不知道她还勾搭上了别的多少人，但赫伯特她是着实勾搭上了。”
-
-===Original===
-“And you were afraid she would do something to him?”
-
-“Well, she killed Harry.”
-
-“Then you personally believe the gossip?”
-
-Mrs. Endicott did not bother to give a direct reply. She shrugged, and twisted a little on the chaise longue.
-
-“And do you associate her in any way, Mrs. Endicott, with what has happened here tonight?”
-
-She continued to evade further direct responsibility for an opinion. “Who else?” she said.
-
-“But the actual mechanics of it, Mrs. Endicott—how could she have got into the house?”
-
-“It could be done. Herbert himself might have let her in.”
-
-“That’s going a little far, isn’t it?”
-
-“Yes. It was rotten of me to suggest it. I never really thought it, Lieutenant. I just said it.”
-
-===Chinese===
-“而您怕她会对他下手？”
-
-“毕竟，她杀了哈里。”
-
-“那么您个人是信了那些流言？”
-
-恩迪科特夫人懒得直接作答。她耸了耸肩，在睡榻上微微扭动了一下。
-
-“那您是否把她和今夜这儿发生的事，以任何方式联系在一起，恩迪科特夫人？”
-
-她继续躲闪着不肯为一种看法承担直接的责。“除了她还能是谁？”她说。
-
-“可这事实际的门道，恩迪科特夫人——她怎么可能进得了这宅子？”
-
-“这是办得到的。赫伯特本人可能就放她进来过。”
-
-“这话未免过了一点，是不是？”
-
-“是的。我提这个，未免太下作了。我从没有当真这么想过，中尉。我不过是随口一说。”
-
-===Original===
-“And after all, Mrs. Endicott, why should she want to kill your husband? You weren’t trying to keep him from her.”
-
-“He might have been trying to keep himself from her.”
-
-“He might. It’s stretching it a little, though, to think she’d deliberately kill him for that.”
-
-“She wouldn’t do it deliberately.”
-
-“I don’t know. When a woman starts out to kill she invariably chooses some weapon, or a poison. Every case has proved it again and again. But we’re only speculating, aren’t we? Who was it who took you to tea?”
-
-“I haven’t any intention of telling you.”
-
-“Because it might involve him?”
-
-“He couldn’t possibly be involved. If I thought he were I’d tell you in a minute.”
-
-Someone knocked on the door.
-
-===Chinese===
-“再者，恩迪科特夫人，她到底为何要杀您丈夫？您并不曾试图把他从她身边夺走。”
-
-“可能倒是他自己想把自己从她身边拉开。”
-
-“也许吧。不过，要是想她竟会为此蓄意杀他，未免就扯得远了些。”
-
-“她不会是蓄意的。”
-
-“那可说不准。一个女人一旦起了杀心，总会挑选某件凶器，或者某种毒药。每一桩案子都一而再、再而三地印证了这一点。可我们不过是在臆测，不是吗？带您去用下午茶的那位是谁？”
-
-“我不打算告诉您。”
-
-“因为那会牵连到他？”
-
-“他绝无可能被牵连进来。倘若我认为有可能，我立刻就会告诉您。”
-
-有人敲了敲门。
-
-===Original===
-“Just the same, Mrs. Endicott, I wish you would tell me who he was.”
-
-“No.”
-
-Lieutenant Valcour was able not only to recognize finality, he could accept it. He considered Mrs. Endicott’s very definite refusal to answer his question as of small consequence; there were so many more ways than one for frying an eel. He stood up and crossed to the door. He opened it and stepped into the corridor, closing the door behind him. Even in the dimmish light young Cassidy’s normally ruddy face was the colour of chalk.
-
-“What’s happened, Cassidy?”
-
-“Honest to God, Lieutenant, I’m scared stiff. They’re getting things ready in there to bring that corpse back to life.”
-
-===Chinese===
-“纵然如此，恩迪科特夫人，我还是希望您肯告诉我他是谁。”
-
-“不。”
-
-瓦尔考中尉不仅能辨认出一句话的无可挽回，他还能承受得住。他把恩迪科特夫人如此断然的拒答看作无足轻重；煎鳗鱼的法子，可远不止一种。他站起身，走到门前。他拉开门，跨进走廊，随手把门带上。即便是在那昏沉沉的光线里，年轻的卡西迪那张平日红润的脸，也白得像粉笔。
-
-“出了什么事，卡西迪（Cassidy）？”
-
-“老天在上，中尉，我吓坏了。他们正在里头张罗着，要把那具尸首救活过来呢。”
-
-## VI 10:32 p.m.﻿—Pictures in Dust / 六 晚十时三十二分——尘埃里的图画
-
-===Original===
-Lieutenant Valcour stared for a puzzled instant at the white face.
-
-“What do you mean, Cassidy?” he said.
-
-“Honest to God, Lieutenant, I mean just what I say.”
-
-“But that’s impossible.”
-
-Cassidy went even further. “It’s sacrilege,” he said.
-
-“Nonsense,” Lieutenant Valcour said sharply. “You have simply misunderstood Dr. Worth. It is possible that Mr. Endicott was not dead at all but in some state of catalepsy. No one, Cassidy, can bring back the dead.”
-
-===Chinese===
-瓦尔考中尉困惑地盯着那张苍白的脸看了一瞬。
-
-“你什么意思，卡西迪（Cassidy）？”他说。
-
-“对天发誓，中尉，我说的就是字面上的意思。”
-
-“可这不可能。”
-
-卡西迪还更进一步。“这是亵渎。”他说。
-
-“胡说，”瓦尔考中尉厉声道，“你纯粹是误解了沃思医生（Dr. Worth）。恩迪科特先生也许根本就没死，只是处于某种强直性昏厥的状态。卡西迪，没有人能把死者唤回人间。”
-
-===Original===
-“I’m glad to hear you say so, sir.”
-
-“Then let us go in.”
-
-“Must I go back in there, too?”
-
-“You must. Forget the fact that you’re a superstitious Irishman, Cassidy, and remember that you’re a cop. Cops, as you’ve been told more times than one, should be noble, firm, and perpetually cool, calm, and collected.”
-
-“Sure now, you’re kidding.”
-
-“Tut, tut.”
-
-“Well, and I’ll try, Lieutenant﻿—but cripes!”
-
-“But nothing,” advised Lieutenant Valcour as he opened the door to Endicott’s room.
-
-===Chinese===
-“您能这么说，我太高兴了，长官。”
-
-“那我们进去吧。”
-
-“我也非得再回到那里面去不可吗？”
-
-“你必须。忘了你自己是个迷信的爱尔兰人这回事，卡西迪，记住你是个警察。警察，别人对你说的不止一回了，应当高尚、坚定，永远冷静、镇定、从容不迫。”
-
-“得了吧，您在开我的玩笑。”
-
-“啧啧。”
-
-“好吧，我会尽量的，中尉——可是我的老天！”
-
-“没什么可是的，”瓦尔考中尉一边说着，一边推开通往恩迪科特房间的门。
-
-===Original===
-The effect was shockingly garish. All shades had been removed from their lamps, and the various details of the furnishing stood out in the painful white light brightly clear.
-
-Andrews was alone. He stood near the bed upon which Endicott had been placed, looking in rather shocked bewilderment at the body. Lieutenant Valcour joined him. A blanket had been drawn up to Endicott’s chin, and the face which remained exposed looked very waxlike﻿—very still﻿—very much like a dead man’s indeed.
-
-===Chinese===
-屋内的景象刺眼得惊人。所有灯上的灯罩都已被摘了下来，家具陈设的每一处细节，都在那惨白的灯光下格外分明地凸显出来。
-
-安德鲁斯（Andrews）独自一人。他站在那张安放着恩迪科特的床边，一脸颇受震动的茫然，望着那具躯体。瓦尔考中尉走到他身旁。一条毛毯一直拉到恩迪科特的下颌，露在外面的那张脸看上去很有些像蜡做的——纹丝不动——的的确确像是个死人的脸。
-
-===Original===
-“This is the damnedest thing, Valcour.”
-
-“What is, Chief?”
-
-“They say there’s a chance that this man isn’t dead. Worth is going to operate.”
-
-“Operate? But Dr. Worth himself admitted that the heart had stopped beating after testing with a stethoscope. What sort of an operation?”
-
-“Worth’s going to inject adrenaline into the cardiac muscles.”
-
-“I wonder just how much value there is in that stuff.”
-
-“Well, unless Endicott’s been poisoned, the medical examiner and Worth both seem to think there’s a chance. They feel there’s no harm in trying, anyway. It sounds silly to me, but they reminded me of that recent case in Queens﻿—you probably read about it﻿—where a man had been pronounced dead for six hours and was revived. Of course, they said he wasn’t really dead, just as they now think that Endicott may not be really dead. No one can bring back the dead.”
-
-===Chinese===
-“这事真是蹊跷透顶，瓦尔考。”
-
-“什么蹊跷，长官？”
-
-“他们说这人有还没死的可能。沃思打算动手术。”
-
-“动手术？可沃思医生本人用听诊器测过之后，都承认心脏已经停止跳动了。什么样的手术？”
-
-“沃思打算往心肌里注射肾上腺素。”
-
-“我倒想知道那玩意儿究竟有多大用处。”
-
-“呃，除非恩迪科特是中了毒，法医和沃思似乎都觉得有这个机会。他们觉得试一试总归没坏处。我听着像无稽之谈，可他们提醒我前阵子皇后区（Queens）的那桩案子——你多半在报上读到过——一个人被宣告死亡六个小时之后又给救活了。当然了，他们说他其实并没真死，正如他们现在认为恩迪科特也许并没有真死。没有人能把死者唤回人间。”
-
-===Original===
-Lieutenant Valcour threw a bland look to Cassidy, who was standing in as convenient a position to the hall door as he could possibly get.
-
-“They say,” Andrews went on, “that adrenaline’s been used off and on for years. Worth says they try it quite often when a baby is born ‘dead.’ Sometimes it starts the heart pumping and the baby lives.”
-
-Lieutenant Valcour shrugged. “It will make things pretty simple for us if it works with Endicott,” he said. “He can make a statement and prefer charges himself. Where is everybody?”
-
-“The medical examiner and Worth are downstairs telephoning and making arrangements for the operation. My men have finished and have gone back to headquarters. There wasn’t any sign of forcing an entry, so it looks like an inside job, if there was any job. I tell you, Valcour, if it wasn’t for your suggestion that robbery was a motive, or for that note that might have been a threat, I’d drop the whole thing. It’s a different matter if the adrenaline doesn’t work and an autopsy proves poison or something. Find out much from Mrs. Endicott?”
-
-===Chinese===
-瓦尔考中尉朝卡西迪投去一个不动声色的眼神，后者正尽可能贴近通往走廊的那扇门站着。
-
-“他们说，”安德鲁斯接着道，“肾上腺素断断续续已经用好些年了。沃思说，婴儿‘死产’的时候他们常常试这一招。有时候它能让心脏重新搏动，婴儿就活下来了。”
-
-瓦尔考中尉耸了耸肩。“要是这对恩迪科特管用，那事情对我们来说就简单多了，”他说，“他自己就能作证，亲自提出控告。人都到哪儿去了？”
-
-“法医和沃思在楼下打电话，为手术做安排。我的人手已经干完活，回总部去了。没有任何强行入内的迹象，所以如果真有什么‘案子’的话，看上去是内部人干的。我跟你说，瓦尔考，要不是你提出抢劫可能是动机，再加上那张也许算是恐吓的字条，我整个就撒手不管了。如果肾上腺素不起作用、解剖证明是中毒什么的，那又另当别论。你从恩迪科特夫人那儿问出多少东西？”
-
-===Original===
-“Enough to be interested in learning more. Want the details?”
-
-“Later, if I have to get to work on the case. You want to keep on handling it?”
-
-“Yes.”
-
-“Go ahead. Call for any outside stuff you want us to check up on for you. I’ll send you a report on the brushes and comb as soon as they finish with them downtown.”
-
-“You going, Chief?”
-
-“No use in my sticking around, Valcour. We haven’t a case yet, really, that calls for any Central Office work. Hell, according to those two six-syllable specialists downstairs, we haven’t even got a corpse. Robbery there may have been, and it’s your precinct﻿—so go to it. I’ll find out from the medical examiner when he gets back how the operation turned out, and if there’s going to be an autopsy. If poisoning is proved and you haven’t pinned it on anyone by then, I’ll get on the job again. I suppose you’ll see that the people in the house are given the once-over?”
-
-“Certainly, Chief.”
-
-“I’ll run along then. Good luck, Valcour.”
-
-“Thank you, Chief.”
-
-Andrews left the room and closed the door.
-
-===Chinese===
-“够让我有兴致进一步查下去了。要听细节吗？”
-
-“回头再说，如果我得接手办这案子的话。你想接着管这事？”
-
-“是的。”
-
-“放手去办吧。你要我们替你核实什么外围的材料，尽管开口。那些刷子和梳子，等总局的人检验完，我马上把报告给你送来。”
-
-“您要走吗，长官？”
-
-“我在这儿耗着也没用，瓦尔考。说真的，眼下的案子还没到需要总局出手的程度。见鬼，照楼下那两位满口六音节术语的专家的说法，我们连一具尸体都还算不上有。抢劫说不定是有的，而这是你的辖区——放手干吧。等法医回来，我去问问他手术的结果如何，要不要验尸。如果证实是中毒，而你到那时还没把这案子钉到什么人头上，我就重新接手。我想，屋里这些人你会让人统统盘查一遍吧？”
-
-“当然，长官。”
-
-“那我走了。祝你好运，瓦尔考。”
-
-“多谢，长官。”
-
-安德鲁斯离开了房间，带上了门。
-
-===Original===
-“I bet he’s got a date,” said Cassidy.
-
-“He’d stay here if he had twenty dates, if he thought it was necessary,” said Lieutenant Valcour.
-
-“Well, I wish I had a date.”
-
-“You’ll have a whole vacation if you don’t brace up. I’m going to take a look in that cupboard, now that Endicott’s no longer in it.”
-
-Even a cupboard seemed preferable to Cassidy to being in the room. “Can’t I help you, sir?” he said with almost fervent politeness.
-
-“No, Cassidy, you can’t. You can stay just where you are.”
-
-“Oh, very well, sir.”
-
-===Chinese===
-“我打赌他有约会去了。”卡西迪说。
-
-“他要觉得有必要，就是有二十个约会也会留在这儿。”瓦尔考中尉说。
-
-“唉，我倒希望我有个约会。”
-
-“你要是不打起精神来，等待你的就是整整一个长假了。我要去那衣橱里瞧瞧，既然恩迪科特已经不在里面了。”
-
-对卡西迪来说，哪怕是衣橱也比待在这间屋里强。“我就不能帮帮您吗，长官？”他近乎热切地、谦恭地说。
-
-“不行，卡西迪，你帮不上。你就待在原地。”
-
-“哦，那好吧，长官。”
-
-===Original===
-Lieutenant Valcour picked up a straight-backed chair and took it into the cupboard with him. He held a sincere respect for the Central Office men, but at the same time felt that their work was too methodically routine to permit their darting along interesting tangents or wasting their time in strolls along bypaths that might lead to fertile fields. There was no criticism in his mind at all. He admired the system that had been established, and the expert functioning of its units and departments. He knew very well that its average of successes was greater than its average of failures. But it was deficient in that elusive, time-taking, and sometimes expensive thing known as the “personal equation.” It remained, at its best, a machine.
-
-A certain amount of carelessness, too, ran in the general plan. In many cases some things were slurred over, some missed entirely. This again was not surprising when one considered that the personnel was recruited largely from the more intelligent men in the ranks. Intelligent, yes, but hardly specialists, nor could one in all fairness expect them to be.
-
-When working on a case they functioned along two distinctly separate but parallel lines. One department of specialists handled the technical and chemical investigation of material things and clues found on the scene of the crime﻿—just as the brushes and comb were shortly to be examined by the proper men down at Central Office. A second department dealt with the human aspect﻿—examining witnesses, looking up all friends or connections of the victim; a large, competent organization that would stretch feelers, no matter how many were necessary, to every contact point of the victim’s life within the city, and from whose findings some possible motive could be established and some possible suspect or group of suspects be evolved.
-
-The two branches would then compare notes, and if a satisfactory amount of evidence had been obtained by the technical department to establish a case against one or several of the suspects, arrests would be made or the suspects brought in for questioning. According to the temperament and station of the suspects, one of the various forms that go to make up the properly dreaded third degree would be employed and a confession obtained. The work of the Central Office would then be finished, and the case up to the prosecutor.
-
-===Chinese===
-瓦尔考中尉端起一把直背椅，把它带进了衣橱里。他对总局的人怀有真诚的敬意，可同时又觉得，他们的工作太过按部就班，容不下他们顺着有趣的旁枝急转直下，也容不下他们把时间浪费在那些也许会通向沃野的幽径上信步闲逛。他心里全无批评之意。他钦佩这套业已建立的体系，钦佩它各个单位与部门那专家般的运转。他深知，它成功的平均比例大于失败的平均比例。但在那种被称为“个人方程”的、难以捉摸、耗费时日、有时还所费不赀的东西上，它是有所欠缺的。它再怎么好，也终究是一台机器。
-
-整套总体方案里，也夹杂着一定程度的马虎。许多案子里，有些东西被一带而过，有些则被整个儿漏掉。考虑到这些人员大多是从基层那些较聪明的警员里选拔上来的，这倒也并不出人意料。聪明是聪明，但算不上专家，公平而论，也不能指望他们个个都是专家。
-
-办案的时候，他们沿着两条截然分离却又并行的路子运转。一个专家部门负责对犯罪现场发现的实物与线索进行技术与化学上的检验——正如那些刷子和梳子一会儿就要由总局里对口的行家加以检验那样。第二个部门则处理人事这一面——盘问证人，查阅被害人所有的朋友或关系；这是一个庞大而胜任的组织，无论需要多少触角，都会伸到被害人在本城生活圈里的每一个接触点上，而从他们查到的结果里，可以确立某种可能的动机，进而推演出某个或某群可能的嫌疑对象。
-
-随后两个分支会互通情况，如果技术部门已经取得了足够分量的证据，足以对其中一个或几个嫌疑人立案，便会实施逮捕，或者把嫌疑人传来问话。视嫌疑人的性情与身份地位而定，他们会动用构成那套理应令人闻风丧胆的“第三级”审讯的种种手段之一，逼出一份口供。总局的工作到此便告完成，案子移交检察官。
-
-===Original===
-Lieutenant Valcour was glad that in the present instance the homicide chief had felt it useless to set in motion the machinery of the second branch until more definite developments should occur. The case interested him. Mrs. Endicott interested him﻿—her astonishing beauty, her mind, her contradictions﻿—Roberts﻿—Marge Myles﻿—three women who offered an assurance of satisfying an almost blatant curiosity he possessed for discovering the source springs of human behaviour. This talk about reviving Endicott and Endicott himself making a statement﻿—well, perhaps. But until it was accomplished he preferred to think of Endicott as a corpse, the case a definite homicide, and of possible suspects right in the house.
-
-===Chinese===
-瓦尔考中尉很高兴，在眼下这桩案子里，凶杀科科长觉得在更确切的事态出现之前，启动第二个分支的那台机器纯属徒劳。这案子引起了他的兴趣。恩迪科特夫人引起了他的兴趣——她那惊人的美貌、她的头脑、她的自相矛盾——罗伯茨（Roberts）——玛吉·迈尔斯——三个女人，这三个人担保能让他满足，能满足他那几乎算得上直白外露的好奇心，去探究人类行为背后那眼源之泉。这番让恩迪科特起死回生、由恩迪科特本人亲口作证的议论——好吧，也许成。但在它成为事实之前，他宁可暂且把恩迪科特当作一具尸体，把这案子当作一桩确凿的凶杀，把可能的嫌疑人就放在这幢房子里去想。
-
-===Original===
-Lieutenant Valcour concentrated his attention upon the cupboard. There were shelves along the back of it, the lowest one being at the height of a man’s head. Numerous suits of clothes were hanging from beneath this lowest shelf. He stood on the chair and played his flashlight along the top of it. There was nothing there but an accumulation of dust. He felt a distinct and highly satisfactory thrill when he noted that streaks showed where the dust had very recently been rubbed away, as if somebody had deliberately wiped both his hands in it. It linked with the dirty cake of soap. Andrews had said nothing about the streaks. It was pretty obvious that the Central Office men had overlooked them﻿—had casually observed that the shelves were empty and had let the matter go at that.
-
-Lieutenant Valcour began to feel quite pleasant and informed himself gravely that a deduction was in order. For a happy moment he considered the possibility of that curious and sinister Oriental influence that crops up so perennially in the very finest of murder cases﻿—of Cassidy’s murder cases: that elusive figure swathed in gray, whitely turbanned above coffee-coloured skin, who has a penchant toward religious fanaticism the esoteric rites of which involve dust. This breath-shocking villain would ultimately be trapped by the bright detective through the wretch’s occult passion for this dust. Had one, Lieutenant Valcour wanted to know, such an enigma to deal with here? No, he informed himself sternly, one knew damned well one had not. But in the place of such a handy and beautiful deduction﻿—what?
-
-He stared at the dust and began to see pictures in it: a crouching person tormented by hate or fear, or both, who knows that Endicott is going to open the cupboard door. What, in the name of the lighter humorists, to do? The person dreads recognition. Is there no disguise? No, curse it﻿—but yes﻿—the dust! The person’s hands are smeared, and by means of the hands, the face…
-
-===Chinese===
-瓦尔考中尉把注意力集中到那口衣橱上。橱里靠墙一面排着几层搁板，最低一层恰在一个成年男子头顶的高度。许多套衣裳挂在最低一层搁板的下方。他站到椅子上，用手电筒沿着搁板顶面照过去。那上面什么也没有，只有一层积灰。他注意到，灰里有几道蹭痕，那处的灰是不久前才被抹掉的，仿佛有人故意把两只手在里面擦拭过——这时他感到一阵分明而极令人满足的战栗。这与那块脏肥皂联系了起来。安德鲁斯对那些蹭痕只字未提。显然是总局的人忽略了它们——漫不经心地扫一眼，看见搁板是空的，便就此罢手了。
-
-瓦尔考中尉开始觉得相当愉快，郑重其事地告诉自己：该来一番推演了。有那么一会儿他愉快地设想了一下，是不是碰上了那种古怪而阴森的东方影响——这种影响在最上乘的凶杀案里总是那样经久不衰地冒头——在卡西迪那些凶杀案里：那个飘忽的身影，裹着灰袍，咖啡色的皮肤上顶着白色的头巾，倾向于某种宗教狂热，其秘传的仪式与尘土有关。这个令人倒吸凉气的恶棍，最终会因他对这尘土的玄秘癖好，被那位聪明的侦探逮住。瓦尔考中尉想要知道，自己眼下要对付的，可是这样一个谜一样的角色？不，他严厉地告诫自己，自己心里明镜似的，压根儿就不是。可是在这么一个现成又漂亮的推演的位置上——取而代之的是什么？
-
-他盯着尘土，开始看见里面浮现出一幅幅图画：一个蹲伏着的人，被仇恨或恐惧、或二者兼有所折磨，知道恩迪科特马上就要拉开衣橱的门。凭那些轻松派幽默作家的名义起誓，该当如何？此人怕被认出来。难道就没有什么伪装吗？没有，该死——可是有的——尘土！这人的双手抹上了灰，再借由这双手，把脸……
-
-===Original===
-“Ain’t there nothing I can do for you, Lieutenant?”
-
-Lieutenant Valcour sighed and got down from the chair.
-
-“Yes, Cassidy,” he said. “You can take this chair and put it over by the hall door. Then you can sit down.”
-
-“Very well, Lieutenant,” said Cassidy bitterly. “But when you’re in that cupboard there ain’t nobody in the room with me but that live corpse.”
-
-“Then sit where you can’t see it.”
-
-“Cripes, Lieutenant, I don’t have to see it. I get the chills just thinking about it.”
-
-“You’ll get the gate, Cassidy, if you don’t snap out of it.”
-
-“All right, sir, but if you come out and find me keeled over, don’t blame me.”
-
-“I wouldn’t dream of it, Cassidy.”
-
-===Chinese===
-“难道就真没一点我能替您做的事吗，中尉？”
-
-瓦尔考中尉叹了口气，从椅子上下来。
-
-“有的，卡西迪，”他说，“你可以把这张椅子搬过去，搁在通往走廊的那扇门旁边。然后你就可以坐下了。”
-
-“很好，中尉，”卡西迪苦着脸说，“可等您进了那衣橱，这屋里除了我，就只剩那具活尸了。”
-
-“那就坐在看不见它的地方。”
-
-“我的老天，中尉，我压根儿不用看见它。我光想想就浑身发冷。”
-
-“你要是不从这股劲儿里挣出来，卡西迪，你就等着被扫地出门吧。”
-
-“知道了，长官，可要是您出来发现我直挺挺地晕倒在地，别怪我。”
-
-“我做梦都不会怪你，卡西迪。”
-
-===Original===
-Lieutenant Valcour reentered the cupboard. He examined the corner in which Endicott had been slumped. The suits on the hangers had fallen back a little into shape. He carefully went through their various pockets. They were empty, and from the rumpled condition of their linings he knew that they had been hastily gone through before. Perhaps the Central Office men had done so, but he doubted it. They would concern themselves pretty exclusively with the effects taken from the clothes Endicott had been wearing at the time of the attack.
-
-It interested him to note that the suits against which Endicott’s body had been slumped showed evidence of having been searched with the rest. It confirmed his theory that that was what the attacker had been doing when caught in the cupboard by Endicott’s sudden appearance in the bedroom, and it also strengthened his theory of the ingenious use of dust from the shelf top as a disguise.
-
-Shoes lined a low shelf along the bottom of one side, and hat boxes occupied a corresponding shelf on the other. Lieutenant Valcour dismissed the possibility that the particular hat he was searching for﻿—the one that Endicott was wearing or intended to get at the moment of the attack﻿—would be in a box. Perhaps it was in the cupboard Mrs. Endicott spoke about downstairs in the entrance hall. The point kept nagging at him irritatingly, and he considered it important enough to go down and find out.
-
-===Chinese===
-瓦尔考中尉重新走进衣橱。他检查了恩迪科特先前瘫靠的那个角落。衣架上的那几套西装稍稍恢复了原来的形状。他仔细地翻遍了它们各个口袋。口袋都是空的，从内衬皱巴巴的样子看，他知道这些口袋此前已经被人匆忙翻过一遍。也许是总局的人翻的，但他不大相信。总局的人会相当专心地只去关心恩迪科特遇袭时所穿衣物里取出的那些物件。
-
-他饶有兴味地注意到，恩迪科特尸身所靠着的那几套西装，也有与其余几套一并被搜过的迹象。这印证了他的推断：袭击者被恩迪科特骤然出现在卧室里、堵在衣橱之中时，正在干的正是这件事；这也加强了他另一个推断——把搁板顶上的积灰巧妙地当作伪装。
-
-鞋子一字排开，占满了一侧靠下的一层低搁板，另一侧对应的那层搁板上则放着帽盒。瓦尔考中尉排除了这样一种可能：他要找的那顶特定的帽子——就是恩迪科特遇袭时所戴的，或是当时正打算去拿的那顶——会装在盒子里。它也许就在恩迪科特夫人在楼下门厅里提到过的那个衣橱里。这一点一直恼人地纠缠着他，他觉得它要紧得很，值得下楼去问个明白。
-
-===Original===
-Cassidy barely restrained himself from clutching Lieutenant Valcour’s arm by the hall door.
-
-“Honest to God, you ain’t going to leave me in here alone, Lieutenant?”
-
-“Honest to God, Cassidy, I am.”
-
-Lieutenant Valcour went out. Cassidy took one bleak look at his charge, the living corpse, carefully crossed the fingers of both his hands, and sat down.
-
-“I just knew,” he muttered truculently, “that this case was going to be one of them printed damn things.”
-
-===Chinese===
-到了通往走廊的那扇门边，卡西迪差点没忍住去抓瓦尔考中尉的胳膊。
-
-“对天发誓，您不是真要把我一个人撂在这屋里吧，中尉？”
-
-“对天发誓，卡西迪，我就是。”
-
-瓦尔考中尉走了出去。卡西迪阴郁地望了一眼他看守的对象——那具活尸——小心翼翼地把两只手的十指都交叉了起来，坐下了。
-
-“我就知道，”他气哼哼地嘟囔着，“这案子准会是那种印在纸上、见鬼的玩意儿。”
-
-## VII 11:01 p.m.—Banked Fires / 七 晚十一时零一分——封炉余烬
-
-===Original===
-The corridor was deserted.
-
-Lieutenant Valcour walked along it to the top of the stair well and looked down into the entrance hall. He could see the broad athletic back of Officer O’Brian on guard at the door. O’Brian’s snub nose was pressed against the plate glass, and his eyes, one presumed, were staring out through the door’s bronze grille upon the street.
-
-As Lieutenant Valcour went down he wondered at the complete stillness of the house. There was no sound of any nature at all. There was a waiting quality about the stillness: a definite waiting for something that would shatter the hush into bedlam.
-
-===Chinese===
-走廊里空无一人。
-
-瓦尔考中尉沿着它走到楼梯井顶端，朝下望进门厅。他能看见奥布赖恩（O’Brian）警官宽阔结实的背影，那人正在门口站岗。奥布赖恩那只短翘的鼻子贴在平板玻璃上，想来他的两眼正透过门上那青铜栅栏，凝望着外头的街道。
-
-瓦尔考中尉一边下楼，一边诧异于这房子里那种彻底的死寂。没有任何一种声响，什么都没有。这寂静里有一种等待的意味：分明是在等着某种东西——某种会把这片静默劈成一片混乱喧嚣的东西。
-
-===Original===
-“What are you pressing your nose against the glass for, O’Brian?” he said.
-
-The young policeman turned and grinned at him broadly.
-
-“Sure, it’s them boys from the papers, sir,” he said. “They’re all stirred up over what the medical examiner has just told them.”
-
-Lieutenant Valcour groaned faintly. “When was this, O’Brian?”
-
-“Not two whisks of a lamb’s tail ago, sir—out there in the vestibule.”
-
-“Did the medical examiner go out into the vestibule?”
-
-“He did that, Lieutenant, and the last mother’s son of them has just beaten it off down the street like a jumping jack rabbit. They were crazy after photographs, but he drew the line at that now.”
-
-===Chinese===
-“你把鼻子贴在玻璃上做什么，奥布赖恩？”他说。
-
-那年轻警察转过身来，冲他咧嘴一笑。
-
-“可不是嘛，是报社那帮小子，先生，”他说，“法医刚对他们说了几句，他们就全炸开了锅。”
-
-瓦尔考中尉轻轻呻吟了一声。“什么时候的事，奥布赖恩？”
-
-“也就一眨眼的工夫，先生——就在外头那前厅里。”
-
-“法医到前厅里去了？”
-
-“可不，中尉，他去啦。这帮家伙一个个撒腿就顺着街溜了，跟受惊的兔子似的。他们疯了一样想拍照，可法医这一回在那上头划了道杠，不依了。”
-
-===Original===
-“Really?” Lieutenant Valcour was politely astounded.
-
-“Sure and he did—with the exception of a flash or two he let them take of himself.”
-
-“And were you the little birdie, O’Brian?”
-
-“Was I the which, Lieutenant?”
-
-“Did you say ‘peet-tweet’ over his left shoulder as the flashlights went off?”
-
-“Ah, sure now, sir, and I did have the door open a wee bit. I was just explaining to the boys that they couldn’t come in without your permission nohow, and it was then that the medical examiner came along and, hearing the talking, went outside to pacify them.”
-
-“A modern martyr throwing himself to the lions. Except for the tea party, O’Brian, has anything happened down here?”
-
-“Not a thing, sir.”
-
-“Any of the servants been drifting around?”
-
-“Only one old dame in black, and seven foot tall if she’s one inch. She came halfway down the stairs, took one dirty look at me, and then stalked back up as stiff as a poker. Her bonnet was on her head.”
-
-“You don’t know who she was, I suppose?”
-
-“That and I don’t, sir. She looked like she might be a housekeeper.”
-
-“She probably was. By the way, O’Brian, just what was it the medical examiner told the boys?”
-
-===Chinese===
-“当真？”瓦尔考中尉彬彬有礼地作出一副惊愕之态。
-
-“千真万确，中尉——他只让他们给自己拍了一两张闪光灯照片，除此之外一概免谈。”
-
-“那你就是那只多嘴的小鸟儿了，奥布赖恩？”
-
-“我是哪只什么，中尉？”
-
-“闪光灯一闪的时候，你是不是在他左肩头那边‘啾啾’叫了两声？”
-
-“噢，先生，瞧您说的，我确实把门开了那么一小道缝儿。我正跟那帮小子解释呢，说没您发话他们无论如何也进不来，就在那会儿法医走了过来，听见说话声，便到外头去安抚他们了。”
-
-“一位舍身喂狮子的现代殉道者。除了这场茶话会之外，奥布赖恩，底下还出过什么事没有？”
-
-“一桩也没有，先生。”
-
-“有仆人在附近晃悠过吗？”
-
-“只有一个穿黑衣的老太婆，七尺高，少一寸都不止。她下楼梯下到一半，恶狠狠地瞪了我一眼，就僵直得跟拨火棍似的，转身又上了楼。她头上戴着一顶软帽。”
-
-“我猜你不知道她是谁？”
-
-“正是不知道，先生。瞧那模样，倒像是这家的管家。”
-
-“多半就是。顺便问一句，奥布赖恩，法医到底跟那帮小子说了什么？”
-
-===Original===
-“Lieutenant, I could make neither the head nor the tail out of it. I’d been telling them myself that the boss upstairs was dead and that foul play was suspected, and they were hot after the medical examiner for a further word, and I’m damned if he didn’t give it to them.”
-
-“What was the word, O’Brian?”
-
-“Indeed and it sounded like crinoline, sir—the stuff the missus do be talking about in old dresses.”
-
-“Was that all he said?”
-
-“It was enough, sir. ‘Crinoline,’ said he, and looked very wise at that. Then he added, ‘For the present, boys, no more,’ and off they scampered like the devil in person was after them.”
-
-“All right, O’Brian. Just stick where you are.”
-
-===Chinese===
-“中尉，我听得丈二和尚摸不着头脑。我刚自个儿跟他们说过，楼上那位东家已经死了，疑为谋财害命，他们还死缠着法医，非要再讨一句话不可，妈的，他还真就给了他们一句。”
-
-“是哪一句，奥布赖恩？”
-
-“听着像是‘克里诺林’，先生——就是太太们谈老式衣裳时常说的那种料子。”
-
-“他就说了这一句？”
-
-“这一句就够了，先生。‘克里诺林，’他说，那神气煞有介事、深不可测。接着他又添了一句：‘眼下就这些，小伙子们。’于是他们撒腿就跑，活像魔鬼亲自在屁股后头撵着似的。”
-
-“行了，奥布赖恩。你就在原地守着。”
-
-===Original===
-Lieutenant Valcour wandered around the entrance hall but encountered, beyond his own and the medical examiner’s, no hat. He knew that Dr. Worth’s was still upstairs where the doctor had left it in Endicott’s bedroom. He found the cupboard Mrs. Endicott had referred to. There was no hat. The subject was becoming a fixed idea. It was growing increasingly believable that the attacker had taken the hat and worn it out of the house. But why should the attacker leave the house? And what was the matter with the attacker’s own hat? Time, if not Endicott himself, would have to tell.
-
-From a reception room opening off the entrance hall he caught the murmur of Dr. Worth’s and the medical examiner’s voices in consultation. He passed the door indifferently and went upstairs.
-
-===Chinese===
-瓦尔考中尉在门厅里踱了一圈，可除了他自己和法医的帽子之外，再没撞见第三顶。他知道沃思医生那顶还在楼上——医生把它留在了恩迪科特的卧室里。他找到了恩迪科特夫人提到过的那个衣橱。里面没有帽子。这件事渐渐成了盘踞心头的执念。他越发愿意相信：是凶手拿走了那顶帽子，戴着它走出了这幢房子。可凶手为什么要离开房子？凶手自己的那顶帽子又出了什么问题？这个问题，倘若不是恩迪科特本人，就只能让时间来作答了。
-
-从门厅一侧开门进去的接待室里，他听见沃思医生与法医正低声商议的咕哝。他从那扇门前漠然走过，上楼去了。
-
-===Original===
-… an old dame in black, seven foot tall if she was an inch. Her bonnet was on her head.
-
-… and her bonnet, Lieutenant Valcour repeated softly to himself, was on her head.
-
-He continued on up a second flight of stairs to the third floor. A door toward the end of the hall was open, and light flooded out through the doorway. He walked to it and looked in.
-
-A tall, thin woman sat on a chair before a grate in which some coals burned bleakly. She was unbelievably gaunt—her silhouette a pencil, rigidly supporting an austere face beneath a smooth inverted cup of steel gray hair. Black taffeta sheathed her, tightly pressing against flat narrow planes, and smoothly surfacing two pipelike arms that ended in the tapering, sensitive hands of an emotional ascetic.
-
-===Chinese===
-……一个穿黑衣的老太婆，七尺高，少一寸都不止。她头上戴着一顶软帽。
-
-……她头上，瓦尔考中尉暗自轻轻重复了一遍，戴着一顶软帽。
-
-他继续登上第二段楼梯，上了三楼。走廊尽头附近一扇门敞着，灯光从门里倾泻而出。他走到门口朝里望去。
-
-一个高高瘦削的女人坐在椅上，面前的炉栅里，几块煤正惨淡地燃着。她瘦得令人难以置信——剪影像一根铅笔，笔挺地撑起一张严峻的脸，脸上一顶钢灰色头发倒扣如光滑的圆杯。黑色塔夫绸紧裹着她，把她那些扁平狭窄的棱角紧紧包住，又平平地覆出两条管子似的手臂，末端是那一双渐细而敏感的手——一个感情丰富的苦行僧才有的那种手。
-
-===Original===
-Lieutenant Valcour rapped on the door jamb.
-
-The woman did not start. Her head alone turned and faced him, and her eyes were a contradiction of nature—black planets glowing coldly in a sky of white.
-
-“Pardon me, I am Lieutenant Valcour of the police. Are you, by any chance, the housekeeper?”
-
-Her voice was of New England—low almost to huskiness, a trifle harsh, and completely stripped of all nuances.
-
-“Yes, Lieutenant. I am Mrs. Siddons.”
-
-“May I come in? Thank you—please don’t get up. I’ll only stay a minute or two, if you don’t mind.”
-
-He took a chair and placed it before the fireplace beside her own. He sat down and did nothing beyond observing obliquely for a moment the curiously artificial placidity of Mrs. Siddons’s clasped hands.
-
-===Chinese===
-瓦尔考中尉叩了叩门框。
-
-那女人并未受惊。只有头转过来，正对着他，她的双眼简直是大自然的一个悖论——漆黑的行星，在一片白色的天穹里冷冷发光。
-
-“打扰了，我是警察局的瓦尔考中尉。您莫非就是这家的管家？”
-
-她的口音是新英格兰那片的——低得近乎沙哑，略带几分粗粝，所有细微的抑扬都被剥得干干净净。
-
-“是的，中尉。我是西登斯太太（Mrs. Siddons）。”
-
-“我可以进来吗？谢谢——请别起身。您要是不介意，我只待一两分钟。”
-
-他搬过一把椅子，放在壁炉前、她自己那把椅子旁边。他坐下，除此之外什么也没做，只是斜着眼端详了片刻，端详西登斯太太那双交握的手上一种古怪而刻意的平静。
-
-===Original===
-“There is no use in questioning me, Lieutenant, because I have nothing to say.”
-
-Her tone was the chill clear winds that sweep the rigorous mountains of Vermont.
-
-Lieutenant Valcour warmed his hands before the lazy coals and smiled amiably. “And I,” he said, “have absolutely nothing to ask.”
-
-“That is a lie.”
-
-There was nothing abusive in the remark. It was simply a statement of fact, coldly, dispassionately pronounced by the remarkable pencil dressed in black who spired beside him. Lieutenant Valcour was shocked into a nervous laugh. He discarded his mask of indifference and stared at Mrs. Siddons openly and with complete interest. Not planets, her eyes—rather were they banked fires beneath whose ash hot coals smouldered deeply.
-
-===Chinese===
-“盘问我没有用的，中尉，因为我无话可说。”
-
-她的语调，是佛蒙特那严酷群山间席卷而过的清冽寒风。
-
-瓦尔考中尉在那几块慵懒的煤前烤了烤手，和蔼地笑了笑。“而我呢，”他说，“根本没什么要问的。”
-
-“这是谎言。”
-
-这话里没有任何辱骂的意味。它不过是一句事实的陈述，由他身边那位一袭黑衣、笔直如笋的非凡人物冷冷地、不动声色地说了出来。瓦尔考中尉被震得神经质地笑了一声。他索性褪下那副淡漠的面具，公然且兴致勃勃地凝视起西登斯太太来。她的眼睛不是什么行星——倒更像是封了炉的余火，灰烬之下，灼热的煤块正深深入眠。
-
-===Original===
-“I shouldn’t wonder,” he said, “but that your forbears came from Salem.”
-
-A look of interest stirred sleepily in the coals.
-
-“Why so, sir?”
-
-“Because there’s a look of witch-burning in your eyes.”
-
-Mrs. Siddons gestured a slow negation.
-
-“I would never abrogate the rights of God.”
-
-“But you would approve, Mrs. Siddons.”
-
-“I would *rejoice*, sir, in the crushing out of any evil or”—her tone became implacably stern—“of any evil thing.”
-
-“Or even of a human being?”
-
-Her look did not waver.
-
-“Yes, Lieutenant—or even of a human being.” She went on steadily and unemotionally. Her words were fragments of stone chipped from some elemental quarry of granitelike conviction and harsh purpose. “That is why you find me dry-eyed, sir, in spite of the tragedy which has been visited upon this house.”
-
-===Chinese===
-“我倒也不奇怪，”他说，“您的先辈没准儿是从塞勒姆来的。”
-
-煤火里有一种兴味，慵懒地翻动了一下。
-
-“这话怎么说，先生？”
-
-“因为您眼里有一种烧女巫的神情。”
-
-西登斯太太缓缓做了一个否定的手势。
-
-“我绝不会僭越上帝的权柄。”
-
-“可您会赞同，西登斯太太。”
-
-“我会*欢欣*，先生，为任何邪恶被碾碎”——她的语调变得不容分说的冷峻——“或任何邪物被碾碎。”
-
-“乃至是一个人？”
-
-她的目光纹丝不动。
-
-“是的，中尉——乃至是一个人。”她平静而不动声色地继续说下去。她吐出的字句，是从某种花岗岩般的信念与峻厉意志所构成的原始采石场上，一下下凿下来的碎石片。“正因如此，先生，您才见我眼眶干涸——纵然这宅子里已经降临了一场惨祸。”
-
-===Original===
-Lieutenant Valcour felt that there was a catch in it somewhere. If she held Endicott’s condition in the light of a tragedy then she scarcely regarded his death as an act of vengeance on the part of her unquestionably inflexible god.
-
-“Tragedy?” he repeated softly.
-
-“A tragedy, sir, for blinded eyes.”
-
-He hoped that she wasn’t going to be allegorical. He endeavoured to interpret. “It is hard on Mrs. Endicott,” he said.
-
-For a moment he thought she was going to melt. “That poor young thing,” she said, and her voice fringed on unaccustomed softnesses. “That sweet young child of beauty—what a bitter ending for the journey of her tormented heart.”
-
-He stepped delicately out upon the fragile ice. “But she’s really better off, don’t you think?”
-
-“She will never know to the full the fortune of her release.” Mrs. Siddons’s incredibly thin body was suddenly shaken with passion as she added, “From that hateful—that filthy beast.”
-
-===Chinese===
-瓦尔考中尉觉得这话里某处藏着一个扣儿。倘若她把恩迪科特的处境视为一桩惨祸，那她就不大会把他的死，看作她那位无可争辩地冷峻无情的上帝所施的报应。
-
-“惨祸？”他轻声重复。
-
-“对蒙蔽的眼睛而言，是一桩惨祸，先生。”
-
-他暗自盼着她别往寓言那条路上走。他竭力去解读这话。“这桩事对恩迪科特夫人是够受的。”他说。
-
-有那么一瞬间，他以为她要软下来了。“那可怜的年轻人，”她说，嗓音触到了几缕她素所没有的柔软。“那美貌的、可爱的年轻孩子——她那颗备受折磨的心所走的那趟旅程，竟是这样一个苦涩的结局。”
-
-他小心翼翼地踏上了那层薄冰。“可她其实倒好了些，不是吗？”
-
-“她永远不会充分知道自己这一遭解脱是多大的福分。”西登斯太太那瘦得难以置信的身躯，忽然被一阵激愤撼动，她紧接着说：“从那个可恨的——那个肮脏的畜生手里解脱出来。”
-
-===Original===
-“Oh, come, Mrs. Siddons—no man is quite as bad as all that.”
-
-Her eyes blazed with the heat of a strange malevolence. “You didn’t know him, Lieutenant, as we did.”
-
-“‘We,’ Mrs. Siddons?”
-
-“Myself, sir, and the servants under my charge.”
-
-“You found him disagreeable—overbearing?”
-
-Mrs. Siddons stared fixedly at the coals, as if finding in their vibrant reds some adequate illustration of her angered thoughts. “I found him such a man, Lieutenant, that I am glad to know that he is dead.”
-
-“But you see, Mrs. Siddons, he isn’t dead.”
-
-He thought for a minute that she was going to faint and instinctively leaned forward to support her. She stood up unsteadily but refused the offer of his hands.
-
-“If you will pardon me, sir, I believe I will lie down. There has naturally been a certain strain—a—”
-
-She bowed and found her way to a door that led into an inner room. Lieutenant Valcour listened for a moment at its panels after she had closed it.
-
-He could not determine whether the muffled sound he heard was of peculiar laughter or a sob.
-
-===Chinese===
-“哎，得了吧，西登斯太太——再坏的人也不至于坏到那步田地。”
-
-她的眼里燃起一种古怪恶意的炽热。“您是不曾了解他的，中尉，不像我们这样了解他。”
-
-“‘我们’，西登斯太太？”
-
-“我本人，先生，还有我手下管着的那些仆人。”
-
-“您是觉得他惹人厌——专横跋扈？”
-
-西登斯太太直勾勾地盯着那几块煤，仿佛要从它们那跳动的红光里，为自己的愠怒寻到某种恰如其分的写照。“我看他就是这样一个人，中尉，所以我一得知他已死了，便觉欣慰。”
-
-“可您瞧，西登斯太太，他并没有死。”
-
-有一刻，他以为她要晕过去，本能地俯身去扶。她摇摇晃晃地站起来，却推开了他伸过来的手。
-
-“请您见谅，先生，我想躺一躺。自然难免有几分紧张——一种——”
-
-她躬了躬身，摸索到一扇通往内室的门，走了进去。她把门关上之后，瓦尔考中尉在门板外驻足倾听了片刻。
-
-他分辨不出自己听见的那声闷响，究竟是一阵古怪的笑，还是一声啜泣。
-
-## VIII 11:28 p.m.—Mrs. Endicott Screams / 八 晚十一时二十八分——恩迪科特夫人尖叫
-
-===Original===
-The tangents and the bypaths were beginning to increase. Lieutenant Valcour tabulated them as he went thoughtfully down the stairs and along the corridor toward Endicott’s room: Mrs. Endicott herself, and the Spartan Mrs. Siddons—both had been partially explored; Roberts, with her astonishing glance that had hinted so definitely at revelations. Then what of Marge Myles? And what of the unknown man with whom Mrs. Endicott, that afternoon, had taken tea? He opened the door to Endicott’s room and went in.
-
-Preparations for the operation were practically complete. Dr. Worth and the medical examiner were beside the bed, and hovering near them were two trained nurses in uniform—middle-aged, competent women, starched and abstract looking, moving a bit aloofly in their private world which was so concisely separated from the sphere of laymen.
-
-Cassidy, who seemed bleaker than ever, still stiffly occupied the chair near the doorway. He continued to inspect with an almost feverish interest an unsullied expanse of white ceiling above his head.
-
-===Chinese===
-那些横生的枝节与岔路，正变得越来越多。瓦尔考中尉一边若有所思地下楼、沿着走廊走向恩迪科特的房间，一边在心里逐一列出清单：恩迪科特夫人其人，还有那位斯巴达式的西登斯太太——这两个他都只摸到了一点边；罗伯茨，她那惊人的一瞥，分明暗示着某种将要吐露的隐情。那么玛吉·迈尔斯呢？还有那天下午与恩迪科特夫人一同喝茶的那个陌生男人，他又算怎么回事？他推开恩迪科特房间的门，走了进去。
-
-手术的准备工作已基本就绪。沃思医生和法医守在床边，在他们身侧忙前忙后的，是两名身穿制服的训练有素的护士——两个中年、能干的女人，浆洗得挺括，神情抽象疏淡，带着几分超然地走动在她们那个与外行人泾渭分明的小天地里。
-
-卡西迪（Cassidy）神情似乎比先前愈发冷峻，仍僵直地占着门口附近那把椅子。他继续以近乎狂热的兴致，审视着头顶上方那片纤尘不染的白色天花板。
-
-===Original===
-Lieutenant Valcour seated himself on the corner of a long mahogany chest that was placed before the window farthest from the bed and gravely watched Dr. Worth. He began to feel a little sickish and hoped that he wasn’t going to make an ass of himself and faint. He had witnessed any number of accidents and stabbings, but had never been present at an operation, and it worked on his nerves. Even if Endicott weren’t dead, he certainly looked it. Suspended animation and catalepsy were all right as figures of speech, but the human illustration was rather ghastly. Lieutenant Valcour felt justified in believing that he knew his corpses. He wondered why Dr. Worth was delaying—hesitating—no, bending over now, and in his hand, ready to give the injection of adrenaline into the cardiac muscles, was …
-
-The response was immediate.
-
-With the aid of the stethoscope Dr. Worth heard Endicott’s heart throbbing again, growing steadily stronger. Quite noticeably beneath the bright white lights a faint flush started to run through Endicott’s skin. Lieutenant Valcour saw it, and he moistened with his tongue the dry pressed surface of his lips.
-
-===Chinese===
-瓦尔考中尉在一个长条红木箱子的角上坐下——那箱子摆在离床最远的那扇窗前——他神情凝重地注视着沃思医生。他开始觉得有点犯恶心，只盼自己别出洋相昏过去。形形色色的车祸、刺伤他见过无数，却从未在旁目睹过一场手术，这叫他神经一直受着煎熬。纵然恩迪科特没死，他看上去也确确实实是一副死相。“假死”和“僵直性昏厥”当作修辞来说固然无碍，可落到活人身上作演示，未免有些触目惊心。瓦尔考中尉自忖有充分的理由相信自己还是识得尸体的。他纳闷沃思医生为何拖延——犹豫——不，此刻已经俯下身去了，而在他手中，正准备把肾上腺素注入心肌的，是……
-
-反应立竿见影。
-
-借助于听诊器，沃思医生听见恩迪科特的心脏重新搏动起来，并且一下比一下有力。在那片亮白的灯光下，一缕淡淡的红润开始流过恩迪科特的皮肤，清晰可辨。瓦尔考中尉看在眼里，伸出舌头，润了润自己那干涸紧绷的嘴唇。
-
-===Original===
-Dr. Worth straightened up and handed the stethoscope to the medical examiner. “Endicott lives,” he said.
-
-No one had noticed Mrs. Endicott standing in the doorway. No one had even noticed that the door was open. It was her terrific scream, her dropping to the floor, that shocked everyone into instant awareness of her presence. Dr. Worth nodded to one of the nurses. With her aid he lifted Mrs. Endicott and carried her from the room. Everyone else remained quite literally spellbound, still chained within the influence of that extraordinary scream. It didn’t seem more than a second or two before Dr. Worth returned. He went directly to Lieutenant Valcour.
-
-“I have given Mrs. Endicott a narcotic that will keep her quiet for the night,” he said. “It was outrageous—her being here. That guard at the door should have seen to it that it was kept closed.”
-
-===Chinese===
-沃思医生直起身，把听诊器递给法医。“恩迪科特活过来了。”他说。
-
-谁也没有发觉恩迪科特夫人就站在门口。甚至谁也没有发觉那扇门是开着的。是她那声骇人的尖叫，是她瘫倒在地，才把在场所有人猛然震醒，意识到她就在那里。沃思医生朝其中一名护士点了点头。在那名护士的协助下，他把恩迪科特夫人抱起，将她抱出了房间。余下众人当真如中了定身法一般，仍被那声非同寻常的尖叫所钳制，动弹不得。仿佛也只过了一两秒钟，沃思医生便回来了。他径直走向瓦尔考中尉。
-
-“我给恩迪科特夫人打了一针镇静剂，能让她这一夜安生。”他说，“她出现在这里——简直岂有此理。门口那个守卫本该盯紧，让这扇门一直关着才是。”
-
-===Original===
-“Most outrageous, Dr. Worth. I believe all of us were hypnotized by watching you.”
-
-“And I don’t care what the law is, she can’t be questioned or disturbed in any way at all until I say so.”
-
-“But that *is* the law, Doctor. You are quite within your rights to dictate concerning your patient.”
-
-“I don’t want to dictate. I’m just as willing as anybody to have the criminal side of this mess cleared up, if there is a criminal side.”
-
-“Endicott would hardly have crawled into a cupboard to have a stroke, would he, Doctor?”
-
-“No.” Dr. Worth’s intelligent eyes stared speculatively at Lieutenant Valcour for a minute. “Not unless he’d hidden in there to overhear something, and did overhear something that gave him a stroke,” he said.
-
-===Chinese===
-“确实岂有此理，沃思医生。我想我们大伙儿都给您那一手给看入迷了。”
-
-“我不管法律是怎么规定的，只要我还没发话，她就既不能被盘问，也不能以任何方式被打扰。”
-
-“可这恰恰*就是*法律呀，医生。关于您的病人，您完全有权发号施令。”
-
-“我并不想发号施令。这桩烂摊子倘若当真有刑事犯罪的成分，我也和任何人一样巴不得它水落石出。”
-
-“恩迪科特总不致于自己爬进衣橱里去中风吧，您说是吗，医生？”
-
-“不至于。”沃思医生那双聪敏的眼睛，揣度地盯着瓦尔考中尉看了一瞬。“除非他本是藏进去偷听什么，结果真偷听到了什么，才中风的。”他说。
-
-===Original===
-The cesspool, Lieutenant Valcour decided, was beginning to show strange depths within its depth. The medical examiner came over and joined them. He complimented Dr. Worth briefly on the success of his operation, assured Lieutenant Valcour that the homicide chief would be given a full report of Endicott’s recovery, and presumed that from now on the case would be left in Lieutenant Valcour’s hands. Lieutenant Valcour would deal with whatever charges of robbery or assault might develop from it. He said goodbye and left the room, with the fullest intention of going right straight home to bed; and so he promptly did, as soon as he had made the promised report to Andrews.
-
-Dr. Worth pointedly raised his eyebrows. “Then there will be charges, Lieutenant?”
-
-“That will depend largely upon Endicott, Doctor. As he is now revived he will tell us himself who attacked him, or the nature of the circumstance that gave him the shock.”
-
-“I trust so.”
-
-“There isn’t any doubt, is there?”
-
-===Chinese===
-这潭污水，瓦尔考中尉断定，正在它那深不见底之中，露出几重古怪的层次来。法医走过来，加入了他们。他简短地向沃思医生致意，称道他手术成功，又向瓦尔考中尉保证，凶杀科科长将收到一份关于恩迪科特复苏的完整报告，并设想从今往后这桩案子便交由瓦尔考中尉全权处理。日后若由此生出什么抢劫或人身侵害的指控，概由瓦尔考中尉处置。他说了声告辞便离开了房间，满心打算径直回家睡觉；他也确实这么做了——一俟向安德鲁斯（Andrews）作了所承诺的报告，便立马照办。
-
-沃思医生意味深长地扬了扬眉。“那么说，是要立案起诉了，中尉？”
-
-“这在很大程度上取决于恩迪科特本人，医生。他既已苏醒，自会亲口告诉我们，是谁袭击了他，又或者，是何种性质的变故给了他这一惊。”
-
-“但愿如此。”
-
-“这还有什么可怀疑的吗？”
-
-===Original===
-Dr. Worth grew expansive. “Certainly there is a doubt,” he said. “While it is true that Endicott has been revived, it is impossible to state definitely that he will recover consciousness. And even granting that he should recover consciousness, there is also a chance that he might prefer not to make any statement at all. What would you do then, Lieutenant?”
-
-“Fold my tents, Doctor, and fade away.”
-
-Dr. Worth looked down a long straight nose for a minute at tips of low patent-leather shoes. “And if Endicott does not recover consciousness,” he said softly, “what will you do then?”
-
-“You’ll be surprised at the number of things I will do then.”
-
-Dr. Worth’s eyes, surfeited with patent leather, snapped up sharply. “I must impress on you that Mrs. Endicott is not to be disturbed,” he said.
-
-“She won’t be, Doctor.”
-
-===Chinese===
-沃思医生来了谈兴。“怀疑自然是有的，”他说，“恩迪科特固然已被救醒，却没法断言他一定能恢复意识。退一步说，就算他恢复了意识，也还有这样的可能——他宁肯不作任何陈述。到那时您又当如何，中尉？”
-
-“那我就卷起帐篷，医生，悄然退场。”
-
-沃思医生顺着一只又长又直的鼻梁，垂眼盯了一会儿自己那双低帮漆皮鞋的鞋尖。“倘若恩迪科特始终未能恢复意识，”他轻声说，“您那时又当如何？”
-
-“到那时我要做的事之多，准叫您大吃一惊。”
-
-沃思医生那双看饱了漆皮的眼睛，倏地锐利地一抬。“我必须向您强调，恩迪科特夫人不得受到任何打扰。”他说。
-
-“她不会被打扰的，医生。”
-
-===Original===
-“Nurse Vickers, who helped me into her room with her, is going to stay with Mrs. Endicott all night. Two day nurses will come in the morning: one for her, if necessary, and surely one for Endicott. I need scarcely impress upon you the seriousness of *his* condition.” Dr. Worth made a gesture of irritated bewilderment. “I wish I knew him more intimately—who his friends are, I mean.”
-
-“He never talked with you about them?”
-
-“Never. He seems an unusually reticent man, with an almost abnormally developed feeling for privacy concerning his intimate affairs.” Dr. Worth’s manner grew definitely severe. Mentally, he wagged a finger under Lieutenant Valcour’s nose. “He mustn’t have any further shock. There must be nothing, absolutely nothing that will shock him when, and if, he regains consciousness.” He directed his attention momentarily to the nurse. “Get those shades back on the lamps, please, Miss Murrow, and turn out the ceiling lights. And now, Lieutenant, to continue about Endicott. As she is under the influence of the narcotic I gave her, it is out of the question that his wife be here. I wish she could be. I want the first person he sees to be someone he knows—loves. His mind, you see, will pick up functioning at the precise second where it left off—at least, such is my conclusion.”
-
-“And that was one of shock.”
-
-“Yes, Lieutenant, evidently one of shock or of great fear. We cannot overestimate the importance of getting him past it safely. Personally, I shall sleep here in the house tonight, and Nurse Murrow will call me if Endicott shows any signs of coming to. That may not be before morning. I hope so, in a way, as the effect of the narcotic will have worn off by then, and Mrs. Endicott can be in here with him.”
-
-===Chinese===
-“扶我送她回房间的维克斯小姐，今夜会整宿守着恩迪科特夫人。明早会来两名日班护士：一名照看她——如有必要——另一名必定是照看恩迪科特的。*他*病情之严峻，我无须再向您多加强调。”沃思医生做了一个又恼又惑的手势。“我真希望对他能更知根知底些——我是说，他都有哪些朋友。”
-
-“他从未与您谈起过吗？”
-
-“从未。他这人似乎格外寡言，对涉及自己私事的那份隐私感，几乎到了一种近乎反常的发达地步。”沃思医生的语气明显严厉起来。在心里，他朝着瓦尔考中尉的鼻子竖起了警告的手指。“他绝不能再受任何刺激。在他恢复意识的那一刻——倘若他能恢复的话——绝不能有任何事、任何事都绝不能惊动他。”他一时把注意力转向护士。“默罗护士，请把那几盏灯的灯罩重新罩上，把天花板的灯关掉。那么，中尉，我们接着说恩迪科特的事。她既已受我所打镇静剂的影响，他的妻子便不可能守在这里。我倒巴不得她能。我希望他睁眼所见的第一个人，是他认识的——他所爱的。您要知道，他的意识会从他中断的那一秒精确地继续运转——至少，我是这样推断的。”
-
-“而那一秒，正是受了惊吓的一秒。”
-
-“是的，中尉，显然是惊吓，又或者是巨大的恐惧。能否助他平安越过这一关，其重要性怎么估计都不为过。就我个人而言，今夜我会睡在这宅子里，若恩迪科特有任何苏醒的迹象，默罗护士会叫我。那也许要等到早晨了。从某种角度说，我倒希望如此，因为届时镇静剂的药效已经过去，恩迪科特夫人便可进来陪在他身边。”
-
-===Original===
-“One of the servants might know of some friend,” Lieutenant Valcour suggested. “I take it you would like a friend to sit here with him during the night?”
-
-Dr. Worth was emphatic. “It is almost a necessity that there should be. The mental and nervous viewpoints, you see, predominate in the case.”
-
-“There is just one thing that I would like to arrange, too, Doctor.”
-
-“Yes?”
-
-“I want to keep a couple of men posted all night in the bathroom. They can sit on chairs just inside the doorway there, where they can watch the bed, but where Endicott can’t see them. He need never know they are there.”
-
-“What on earth would be the need for that?”
-
-===Chinese===
-“仆人里也许有人知道他哪位朋友，”瓦尔考中尉提议道，“我想，您是希望夜里能有位朋友在此陪他坐着吧？”
-
-沃思医生语气坚定。“这几乎是必不可少的。您瞧，这一案里，心理与神经的层面才是主导。”
-
-“我也正有一件事想安排一下，医生。”
-
-“什么事？”
-
-“我想在浴室里彻夜派两个人守着。他们可以坐在门里侧的椅子上，从那儿能盯着这张床，可恩迪科特却瞧不见他们。他根本不必知道他们在那里。”
-
-“这究竟所为何需？”
-
-===Original===
-“Why, it’s quite simple, Doctor. When Endicott comes to he will be in a position to tell us who gave him the shock—a shock sufficient almost to kill him—one which would have killed him if we hadn’t found him tonight—and if,” he added thoughtfully, “Mrs. Endicott hadn’t had her suspicions.”
-
-“But why the men in the bathroom?”
-
-“Because I don’t want to take any chances of there being a repetition before Endicott makes his statement.”
-
-Dr. Worth pursed his lips and looked very wise indeed. “I see,” he said. “I see. You are afraid that the same person might get at him again and, well, silence him before he could talk.”
-
-“Something like that, Doctor.” Lieutenant Valcour became courteously formal. “As the physician in charge of this case, sir, have you any objection to my stationing the two men in the bathroom?”
-
-“Providing Endicott isn’t able to see them and won’t be disturbed by them in any way at all.”
-
-“Then that’s settled. You’ll have a nurse in here all the time, I suppose?”
-
-“Naturally.”
-
-“Then I’m going to ask her to keep this hall door locked on the inside. She can open it if anyone knocks, and my men will keep their eyes on whoever comes in.”
-
-“The precautions seem extraordinary, Lieutenant.”
-
-“And so does the case. I’ll go downstairs now and try to find out something from the servants about his friends. I’ll tell them, if you like, about your staying here, in case there is anything that has to be got ready.”
-
-“Thank you, Lieutenant.”
-
-“Not at all, Doctor.”
-
-===Chinese===
-“怎么，这事再简单不过了，医生。等恩迪科特醒过来，他便能够告诉我们是谁给了他这一惊——一惊之重，几乎要了他的命——若不是今夜我们及时找到他，这一惊便真要了他的命——还有，倘若，”他若有所思地添了一句，“恩迪科特夫人没有起疑的话。”
-
-“可在浴室里派人，又是为何？”
-
-“因为我不想冒任何风险——在恩迪科特作出陈述之前，再发生一次同样的事。”
-
-沃思医生抿了抿嘴，一副煞有介事、深谋远虑的神情。“我明白了，”他说，“我明白了。您是担心，那个人有可能再度接近他，嗯，在他开口之前就让他永远噤了声。”
-
-“差不多就是这个意思，医生。”瓦尔考中尉变得彬彬有礼而公事公办起来。“作为本案的主治医师，先生，您可反对我把这两个人安在浴室里？”
-
-“只要恩迪科特瞧不见他们，也绝不会被他们以任何方式打扰，我便无异议。”
-
-“那就这么定了。您这里会一直有护士守着，我估摸着？”
-
-“那自然。”
-
-“那么我就去请她把这扇通走廊的门从里头锁上。有人敲门她可以开，而我的人则会盯紧每一个进来的人。”
-
-“这些防范未免太过周章了，中尉。”
-
-“这桩案子也未免太过蹊跷了。我这就下楼，设法从仆人那里打听些他朋友的事。您要是愿意，我便顺道把您要留宿的事告诉他们，免得到时候有什么要预备的。”
-
-“有劳您了，中尉。”
-
-“不必客气，医生。”
-
-===Original===
-Lieutenant Valcour went outside. He found the maid Jane in the hallway, seated on a chair near the stairs, trembling. A tray with an empty glass was on the floor beside her. She saw him, picked up the tray, and stood up.
-
-“I’m that upset, sir,” she said, “*that* upset.”
-
-“Something has startled you?”
-
-“Startled! Glory be, sir—what with this bringing back of the dead and the missus gone into a coma—if it wasn’t for them three cops at the downstairs doors I’d be out of this house this minute, and so would the rest of us, too.”
-
-“How many of the ‘rest of you’ are there?”
-
-“Sure and including the housekeeper there’s eight of us, sir.”
-
-The Endicotts, Lieutenant Valcour was now quite certain, must be multimillionaires.
-
-“All women?”
-
-“Except for the houseman and chauffeur.”
-
-“And do they sleep in the house?”
-
-“The chauffeur does not, sir. He has an apartment for himself and his wife and his three-year-old child, named Katie, over the garage in East Sixty-sixth Street, sir.”
-
-===Chinese===
-瓦尔考中尉走了出去。他在走廊里看见女佣简，正坐在楼梯附近的一把椅子上，浑身发抖。她身旁的地上放着一只托盘，上面是一只空玻璃杯。她看见他，端起托盘，站起身来。
-
-“我都吓坏了，先生，”她说，“*吓*坏了。”
-
-“有什么事惊着您了？”
-
-“惊着了！老天爷呀，先生——又是这把死人往活里救，又是太太昏死过去——要不是楼下三道门都有警察守着，我这一刻早就从这宅子里跑出去了，我们一干人也都跑光了。”
-
-“你们这‘一干人’有多少？”
-
-“可不是嘛，连管家算在内，我们一共八个人，先生。”
-
-恩迪科特夫妇，瓦尔考中尉此刻十分笃定，必是家资巨万的大富翁。
-
-“都是女佣？”
-
-“除开男仆和司机，都是。”
-
-“他们都睡在这宅子里吗？”
-
-“司机不住这儿，先生。他和他的太太，还有他三岁的孩子凯蒂（Katie），在东六十六街车库楼上有一套自家的公寓，先生。”
-
-===Original===
-“Have all of you been in service here a long time?”
-
-“Indeed and we haven’t, sir—except for Roberts and the housekeeper. I’ve been here a month myself, and the rest of us not more than two or three.”
-
-“And Roberts has been Mrs. Endicott’s maid for the past several years, say?”
-
-“And sure and ever since she landed here from England, sir.”
-
-“Roberts is an Englishwoman?”
-
-“Hold your whisht, sir, and I’ll tell you that she’s of the aristocracy, no less.”
-
-Lieutenant Valcour considered this gravely. It was not improbable. Many English families were utterly wrecked financially by the war, and the children had scattered whither they could, like sparrows, in search of bread. “You’re sure of this?” he said.
-
-“And indeed it is common knowledge, sir. The housekeeper herself, it was, who told me.”
-
-===Chinese===
-“你们大家都在这儿做事很久了吗？”
-
-“哪里哪里，先生——除了罗伯茨和管家。我自个儿才来了一个月，其余的人也至多两三个月。”
-
-“那么罗伯茨是恩迪科特夫人的贴身女佣，已有好些年了吧？”
-
-“可不是嘛，自打她从英国来到这儿起，就跟着夫人了，先生。”
-
-“罗伯茨是英国人？”
-
-“您且别声张，先生，我跟您说，她还是贵族出身呢，货真价实。”
-
-瓦尔考中尉郑重地思忖着这话。这倒也并非不可能。战事使许多英国家庭在经济上彻底倾覆，家中的儿女便如麻雀一般，四散到各处去谋一口饭吃。“这话当真？”他说。
-
-“千真万确，先生，这是尽人皆知的事。就是管家她老人家亲口告诉我的。”
-
-===Original===
-Lieutenant Valcour switched suddenly. “I wonder whether you could tell me who Mr. Endicott’s intimate friends were,” he said.
-
-“Well, sir, there’s quite a few people have called on the madam off and on, and a few on Mr. Endicott, too. I couldn’t say, though, as to just how intimate.”
-
-“But didn’t he ever discuss his friends?”
-
-“Not before me, sir. I’m one of the downstairs girls. Perhaps Roberts would know. She’s often in the room with the madam and Mr. Endicott even when the pair of them is quarrelling that hard that—Glory be to—”
-
-“Tut, tut,” said Lieutenant Valcour gently. “Married couples are always quarrelling together. There’s nothing unusual in that.”
-
-“Indeed and there ain’t.”
-
-“I wonder whether you’d ask Roberts to come out here and see me.”
-
-“I will, sir.”
-
-“Oh—and will you also tell whoever has to know about it that Dr. Worth plans to stay here all night? And then let him know, please, where he is to sleep.”
-
-“Yes, sir.”
-
-===Chinese===
-瓦尔考中尉陡然一转话头。“不知您能否告诉我，恩迪科特先生都有哪些至交好友？”他说。
-
-“这个嘛，先生，时不时来登门拜访太太的人倒着实不少，来拜访先生的也有几位。不过要说有多亲近，我可就说不上来了。”
-
-“可他难道从不谈起自己的朋友？”
-
-“当着我的面可没有，先生。我是楼下做事的女佣。也许罗伯茨会晓得。她时常在太太和先生所在的房里伺候，哪怕这两口子吵得再凶再——老天爷——”
-
-“得啦，得啦，”瓦尔考中尉温和地说，“做夫妻的，哪有不拌嘴的。这算不得什么稀奇。”
-
-“可不是，先生，算不得稀奇。”
-
-“麻烦您去请罗伯茨出来一趟，见一见我，可好？”
-
-“好的，先生。”
-
-“噢——还有，麻烦您也告诉一声该知道的人，沃思医生打算在此留宿一整夜？然后再告诉他，他夜里睡在哪里。”
-
-“是，先生。”
-
-===Original===
-Jane went to the door of Mrs. Endicott’s room and knocked. Nurse Vickers opened it and stepped halfway out, blocking the entrance. Their voices were too low for Lieutenant Valcour to hear, but he saw the nurse retreat into the room, caught an affirmative nod from Jane, and presently Roberts came out and toward him.
-
-“You wished to see me, Lieutenant?”
-
-There was still that curious shielding in her eyes—a hinting at definite information kept closely guarded behind twin gates.
-
-“I want you to tell me,” he said quietly, “why you compelled me a while ago in Mrs. Endicott’s room to say ‘Later.’”
-
-“I don’t believe I quite understand.”
-
-“And I believe that you do.”
-
-Roberts became coolly detached. “One is justified in having one’s beliefs.”
-
-“Just why do you hate Mrs. Endicott so?”
-
-She flinched as if he had struck her physically.
-
-“Is that why you sent for me?” she said.
-
-Lieutenant Valcour himself indulged in a veiling of eyes. “I wish,” he said, “that you would sit down.”
-
-===Chinese===
-简走到恩迪科特夫人房门前，敲了敲门。维克斯小姐把门拉开，侧身出来半步，挡住了入口。她们说话的声音压得太低，瓦尔考中尉听不见，但他看见那护士退回房中，又瞥见简点头应了一声，不一会儿，罗伯茨便走了出来，朝他走来。
-
-“您要见我，中尉？”
-
-她眼中仍带着那种古怪的戒备——分明在暗示，确凿的消息被紧紧护在两扇门后。
-
-“我要您告诉我，”他平静地说，“方才在恩迪科特夫人房里，您为什么迫着我答了一句‘回头再说’。”
-
-“我怕是没太听懂您的意思。”
-
-“而我却相信，您是听得懂的。”
-
-罗伯茨变得冷淡而疏离起来。“人总归有权利存着自己的揣测。”
-
-“您究竟为何这般恨恩迪科特夫人？”
-
-她瑟缩了一下，仿佛挨了他实实在在一记耳光。
-
-“您就是为了这个才叫我来？”她说。
-
-瓦尔考中尉自己也索性把目光遮了起来。“我希望，”他说，“您能坐下。”
-
-## IX 11:55 p.m.—Queer Deeps / 九 晚十一时五十五分——诡谲深渊
-
-===Original===
-Roberts went indifferently to the chair that Jane had been using and sat down. Lieutenant Valcour drew another up beside her. He began with the usual distant skirmishing before launching the main body of his attack.
-
-“I will explain why I wanted to see you,” he said. “It’s concerning Mr. Endicott—concerning his condition.” He noted the sudden reflex from tension on the part of her hands as he summed up concisely the statement made to him by Dr. Worth. “I understand,” he concluded, “that Mrs. Endicott is under the influence of a narcotic and will not be available before tomorrow morning at the earliest. Dr. Worth naturally wants to prevent all risk, and so we’ve turned to you.”
-
-He felt her staring through him, as if by some fourth-dimensional process his being had been erased from her vision.
-
-“Mr. Endicott has very few friends,” she said.
-
-===Chinese===
-罗伯茨（Roberts）走到简方才坐过的那把椅子前，神色淡漠地坐了下来。瓦尔考中尉在她身旁另拽过一把椅子坐下。他先照例从远处的试探开始周旋，然后才会发起正面的攻势。
-
-“我来解释一下为什么要见您，”他说，“是关于恩迪科特先生的事——关于他的状况。”他把沃思医生（Dr. Worth）对他陈述的那番话扼要复述了一遍，留意到她的双手蓦地一松，那是一种由紧张而起的下意识反应。“我听说，”他收尾道，“恩迪科特夫人正受药物镇静作用的影响，最早也要到明天早上才能答话。沃思医生自然不愿冒任何风险，所以我们就转而来找您了。”
-
-他感到她的目光径直穿透了他，仿佛凭借某种第四维度的法术，他这个人的存在已从她的视野里被抹去了。
-
-“恩迪科特先生的朋友很少。”她说。
-
-===Original===
-“You are taking the word at its literal meaning.”
-
-“Oh, quite. His acquaintances are numerous and transient.” She focused him into an entity again. “They are mostly women. I don’t suppose one of them would do?”
-
-Lieutenant Valcour smiled slightly. “Not if their status is so uncertain—their emotional status, I mean.”
-
-“Exactly.” The masked effect of her attitude remained unchanged as she asked with almost perfunctory detachment, “Would a man do?”
-
-“Why not?”
-
-“Because there is one man of whom Mr. Endicott speaks quite frequently as being his ‘best’ friend.”
-
-===Chinese===
-“您是把这个词照字面意思来理解的。”
-
-“哦，一点不错。他相识的人多如过江之鲫，却又都是萍水之交。”她重新把他焦距成一个实体。“他们大多是女人。我想其中哪一位怕是不成吧？”
-
-瓦尔考中尉微微一笑。“倘若她们的身份这般含糊——我是说，她们在感情上的身份——那是不成的。”
-
-“正是如此。”她那副戴着面具般的态度丝毫未变，近乎敷衍地淡然问了一句：“换成一个男人成吗？”
-
-“有何不可？”
-
-“因为确有这么一个男人，恩迪科特先生常常提起，称他是自己‘最要好的’朋友。”
-
-===Original===
-“Here in town?”
-
-“In a bachelor apartment on East Fifty-second Street.”
-
-“You have his exact address?”
-
-“It is in the memorandum book beside the telephone in Mrs. Endicott’s room.”
-
-Lieutenant Valcour grew markedly casual. “A mutual friend, then?”
-
-“One couldn’t say.”
-
-“He is your only suggestion?”
-
-“He is the only man to whom I have heard Mr. Endicott refer in terms of friendship and of intimacy.”
-
-===Chinese===
-“就在本城？”
-
-“在东五十二街的一处单身公寓里。”
-
-“您有他的确切地址吗？”
-
-“在恩迪科特夫人房里电话机旁的那本备忘录上。”
-
-瓦尔考中尉的神态变得分外松弛起来。“那么，是位共同的朋友咯？”
-
-“这可说不好。”
-
-“他是您所能想到的惟一人选？”
-
-“他是我所听闻恩迪科特先生惟一以友情和亲密口吻提及过的男子。”
-
-===Original===
-“Then there really isn’t any choice.”
-
-Roberts’ smile signified nothing. “No choice.”
-
-“Have you ever seen this man?”
-
-“His name is Mr. Thomas Hollander. I have never seen him.”
-
-“Has anyone in the household ever seen him, to your knowledge?”
-
-“I dare say. I don’t know. One could inquire.”
-
-Lieutenant Valcour recognized the rising inflection at each period mark, a habit so much in vogue among certain types of English people when they wish to be mildly disagreeable. He felt a Gallic insistence to retaliate even at the expense of chivalry. At the worst, he thought, he would only be living up to the popular conception of the men in his profession. And there *was* some link of peculiar intimacy between this woman and Endicott. …
-
-===Chinese===
-“那就实在是别无选择了。”
-
-罗伯茨那一笑，意味不着边际。“别无选择。”
-
-“您可见过此人？”
-
-“他名叫托马斯·霍兰德（Thomas Hollander）先生。我从未见过他。”
-
-“据您所知，这宅子里有谁见过他吗？”
-
-“我猜有吧。我说不准。倒是可以打听打听。”
-
-瓦尔考中尉辨认出她每一句话末尾那个上扬的语调——这是某类英国人想要摆出几分不痛不快的别扭姿态时颇为时兴的做派。他感到一种高卢式的冲动在催促他还以颜色，哪怕有失风度也在所不惜。他想，往最坏处说，他这也不过是恰合世人对他这一行当里男人的成见罢了。况且，这个女人和恩迪科特之间，确乎有某种特殊亲密的牵连。……
-
-===Original===
-“If we cannot get hold of Mr. Hollander,” he said, “would you consider it advisable for the post to be taken by yourself?”
-
-He repented instantly at the sight of her deadly whiteness. It seemed impossible that blood could drain so swiftly from the skin. His own face blazed like fire from the slap of her hand across his cheek. He noticed, as he sat very still, the strange terror that hid beneath her bitter, staring eyes: it wasn’t any terror of the law, the cheek of which she had symbolically in his person just so vigorously slapped; it wasn’t any terror of what he or the machine he represented could do to her—what anyone or anything could do to her. … It was baffling; baffling as the undiscoverable source of any intense emotional reaction is baffling—something that drew its sustenance from roots imbedded not in the immediate present but in the past. …
-
-===Chinese===
-“倘若我们寻不着霍兰德先生，”他说，“您可会觉得，由您自己来坐这个位子是妥当之举？”
-
-一见到她那死人般的惨白，他立时便懊悔了。血色竟能如此迅疾地从皮肤底下褪尽，仿佛全无可能。他自己的一张脸却被她那一巴掌掴得如火灼烧。他端坐不动，留意到她那双苦涩而直瞪瞪的眼睛底下，藏着一股古怪的恐惧：那不是对律法的恐惧——这一点方才已由她借他这个人作象征、如此用力地掴在了脸颊上；也不是对他、或他所代表的那部机器能把她怎样的恐惧——不是对任何一个人、任何一桩事能把她怎样的恐惧。……它叫人摸不着头脑；就像任何一种无从追根的情绪反应的源头那样叫人摸不着头脑——那是一种养分，而它的根并不扎在眼下的此刻，而是扎在过去。……
-
-===Original===
-“You will permit me to offer my apologies?” he said.
-
-She returned vividly to the moment, and her colour swept back in a succession of bright waves.
-
-“I am not usually so unmannerly,” she said.
-
-“Nor usually subjected to insult. The fault was mine.”
-
-Her laugh was quite harsh. “On the contrary, Lieutenant, I am accustomed to insult.”
-
-“Then why do you stay with Mrs. Endicott?” he said softly.
-
-“Because there are some people, Lieutenant, who can only find their happiness in hell.”
-
-===Chinese===
-“可否容我向您致歉？”他说。
-
-她一下子鲜活地回到了此刻，脸上血色如一波接一波明亮的潮水般涌了回来。
-
-“我平日里并不这般失礼。”她说。
-
-“您平日里也不至于受人这般侮辱。过错在我。”
-
-她那一笑相当冷厉。“恰恰相反，中尉，受辱于我是常事。”
-
-“那您为何还要留在恩迪科特夫人身边？”他轻声说。
-
-“因为有一种人，中尉，他们只能在炼狱里寻得自己的幸福。”
-
-===Original===
-“Martyrs.”
-
-“Not martyrs, precisely.”
-
-“Just what, then, precisely?”
-
-“It’s a sharing, if you wish—sort of a sharing of torture.”
-
-Vague—vague. Lieutenant Valcour felt quite convinced that he would shortly begin to gibber, if the mysteries of hearts, of minds that he had dipped into during the past few hours, did not soon coalesce within the mould of reason. He began to envy his sterner compatriots on the force who confined their processes to the comfortable fields of hard, cold facts—the “did you at five-forty-five this afternoon place the silver teaspoon on the pantry shelf, or did you not?” sort of facts. He conceded that their wholesome, plein-air tactics were quite right, and that his own, in spite of their usually successful results, were hopelessly wrong. They at least were never called liars, or slapped in the face, or found themselves helplessly swirling in a sea of metaphysics with a splendid chance of being thoroughly drowned. He forced himself to concentrate. What was it that slash of pale lips had been saying? A sharing of something … Of course, of torture.
-
-===Chinese===
-“殉道者。”
-
-“准确地说，算不得殉道者。”
-
-“那究竟是什么，准确地说？”
-
-“是一种分担，假如您愿意这么说的话——某种对折磨的分担。”
-
-含糊——含糊。瓦尔考中尉深信不疑：倘若这几个钟头里他所窥探到的那些心、那些脑中的谜团，还不赶紧在理性的模子里凝结成形的话，他眼见着就要开始胡言乱语了。他开始羡慕警队里那些更硬派的同胞，他们把自己的办案手段局限在冷硬事实那片舒坦的田野里——“今天下午五点四十五分，究竟是不是你把那只银茶匙搁到了餐具室的搁板上？”那一类的事实。他承认，他们那套有益身心、风清气爽的户外法子才是对的，而他自己的法子，纵然常常奏效，却是无可救药地错了。他们至少不会被人骂作骗子，不会挨耳光，也不至于无助地在一汪玄学的汪洋里打着旋儿，眼看着要被彻底淹没。他强自收摄心神。那两片苍白的嘴唇方才在说什么来着？是对某种东西的分担……对了，是对折磨的分担。
-
-===Original===
-“You mean,” he said, “a sharing that is now going on?”
-
-“Perhaps—but especially in the past. Do you believe, Lieutenant, that the dead remain in emotional touch with the living?”
-
-“And that, my poor fish,” he told himself severely, “is what your interminable probing into people’s souls has got you into.”
-
-“I have never thought about it. But I should like to believe that it is true. I should like to believe in anything that offers corroborative proof of immortality.”
-
-“You are convinced of the finality of death?”
-
-“It is a dread, not a conviction.”
-
-===Chinese===
-“您的意思是，”他说，“一种当下仍在进行着的分担？”
-
-“也许是吧——但尤其是在过去。中尉，您可相信，死去的人与活着的人在情感上仍彼此相通？”
-
-“瞧瞧，”他严厉地暗自斥责自己，“你这没完没了地朝人灵魂深处探头探脑的下场，可不就是这样。”
-
-“我从未想过这事。可我倒愿意相信这是真的。我倒愿意相信任何能印证灵魂不死的旁证。”
-
-“您确信死亡便是终局吗？”
-
-“那是恐惧，不是确信。”
-
-===Original===
-Roberts nodded her head swiftly. “And with me—with me—if I could only *know*.”
-
-“So that you would be quite certain that your sacrifice is not being made in vain.” Lieutenant Valcour spoke very softly. He was approaching, he felt, no matter how grandiloquently, that goal toward which he had been aiming: the answer to the amazing look she had given him in Mrs. Endicott’s room.
-
-The mood broke. She stood up abruptly.
-
-“You wished that address book?” she said.
-
-It was of no great matter. Moods, at least, did not die. They were always there—somewhere—waiting to be recaptured.
-
-“If you will be so kind,” he said.
-
-===Chinese===
-罗伯茨飞快地点了点头。“而于我——于我——只要能*知道*就好了。”
-
-“好让您确信，您这份牺牲不至白费。”瓦尔考中尉说得极轻。他觉得自己正在逼近——无论措辞多么夸诞——他一直瞄准的那个目标：她在恩迪科特夫人房间里投给他的那一眼，那个令人费解的眼神背后的答案。
-
-那点情绪倏然中断。她蓦地站了起来。
-
-“您不是要那本地址簿吗？”她说。
-
-这倒不打紧。至少，情绪是不会消亡的。它们总在那里——在某处——等着被重新拾起。
-
-“有劳了。”他说。
-
-===Original===
-She went to the door of Mrs. Endicott’s room, opened it, was swallowed up. Lieutenant Valcour waited outside. The case was becoming mired in evasions. That was the trouble with cases whose milieu rose beyond a certain social and mental level. They invariably grew kaleidoscopic with overtones. Crime in the lower strata was noteworthy for its crudenesses rather than its subtleties: an intrigue among animals, with the general patentness of some jackal filching its prey. But breeding and intellect generally presupposed masks: the inbred defensiveness of manner and social combativeness with the world which offered barriers most difficult to pierce. Roberts opened the door and handed him the small leather reference book Mrs. Endicott had used when verifying the telephone number of Dr. Worth.
-
-“Thomas Hollander,” she said. “The names are listed alphabetically.”
-
-The door closed even in that short second which preceded his thanks. It was a gesture of retreat from hinted intimacies. It wasn’t so much the door of the room she had closed as it was the door guarding her secrets. He felt that she wanted to show him she had already repented of having gone so far—not that she *had* gone any distance, really, but there were beacons, faint pin points of light toward which he would chart a course over the surface of her troubled seas.
-
-===Chinese===
-她走到恩迪科特夫人房门前，推开门，整个人被吞了进去。瓦尔考中尉在外面候着。这桩案子正陷进躲闪迂回的泥沼里。但凡案子所涉的圈子在社会地位和心智上越过了某一层，麻烦就在这里。它们总会染上万花筒般的弦外之音。下层社会的罪案，惹人注目的是其粗陋而非其精巧：一场禽兽之间的勾当，透着那种豺狗窃取猎物时一览无余的直白。可教养与智识，大体上便预设了面具：那与生俱来的举止上的戒备、以及与这世界周旋时的社交上的好斗，筑成了最难刺穿的壁垒。罗伯茨打开门，把恩迪科特夫人先前核实沃思医生电话号码时所翻过的那本小皮面备查簿递给了他。
-
-“托马斯·霍兰德，”她说，“人名是按字母顺序排列的。”
-
-门关上了，就在他道谢之前那短短一瞬。这是一个从被暗示的亲密里退守的姿态。她关上的，与其说是那间房的门，毋宁说是守着她秘密的门。他觉得她是想让他看见：她已然后悔自己走得这样远了——其实她并未真走出多远，但总有几盏信标，几点针尖般微弱的光，他可以循之在她那动荡海面上标出一条航路来。
-
-===Original===
-He took the reference book and sat down. He began with *A* and started to go systematically through it. At *H* he fixed in his memory the street and telephone number of Hollander’s house. He continued without interest to turn the pages.
-
-At the end of the *M*’s he came, to his marked bewilderment, upon the address and telephone number of Marge Myles.
-
-===Chinese===
-他接过那本备查簿，坐了下来。他从 *A* 起，开始有条不紊地翻检。翻到 *H* 时，他把霍兰德住所的街址和电话号码记进了脑中。他兴味索然地继续往下翻。
-
-翻到 *M* 字头末尾，他竟——且是大为错愕地——撞见了玛吉·迈尔斯（Marge Myles）的地址和电话号码。
-
-## X 12:06 a.m.—The Stillness of a Grave / 十 凌晨十二时零六分——坟墓般的寂静
-
-===Original===
-Lieutenant Valcour went to the head of the stairs.
-
-“O’Brian!” he called down.
-
-O’Brian looked up at him from below.
-
-“Yes, Lieutenant?”
-
-“Send Hansen up here, please.”
-
-“Yes, sir.”
-
-A painting on the wall held Lieutenant Valcour’s attention while he waited. A Gauguin, he thought, and, going closer, confirmed it. His eye drifted over the entire corridor. Everywhere were the details of great wealth, and the young owner of it all not a happy child of kind fortune, but a detested, a passionately hated, and a passionately loved man. There flashed again before him in brief review Mrs. Endicott, a storehouse of mountain storms in summer; Mrs. Siddons, spiritual ash; Roberts, the shortest step this side of some fervour bred in the swamps of lunacy; Hollander—Marge Myles—who knew? And would one ever know? Suppose, as Dr. Worth had more than hinted, Endicott should refuse to speak—if that strange reticence harped upon so insistently both by his wife and his physician should resist…
-
-===Chinese===
-瓦尔考中尉走到楼梯口。
-
-“奥布赖恩（O’Brian）！”他朝楼下喊道。
-
-奥布赖恩从楼下仰起头看他。
-
-“什么事，中尉？”
-
-“请派汉森（Hansen）上来。”
-
-“是，先生。”
-
-等待的当儿，墙上的一幅画吸住了瓦尔考中尉的目光。他以为是高更（Gauguin）的手笔，走近一验看，果然不错。他的目光飘过整条走廊。触目皆是巨额财富的细节，而这一切的年轻主人，却并非命运垂青的幸福之子，而是一个为人深恶痛绝、又为人狂热痴爱的人物。他眼前再度一幕幕闪过那几张脸——恩迪科特夫人，夏日山中风暴的聚藏所；西登斯太太（Mrs. Siddons），灵性的灰烬；罗伯茨（Roberts），距那在疯狂沼泽里滋生出的某种狂热，仅一步之遥；霍兰德（Hollander）——玛吉·迈尔斯（Marge Myles）——谁知道呢？而人究竟会不会知道呢？倘若正如沃思医生（Dr. Worth）不止一次暗示过的那样，恩迪科特竟不肯开口——倘若他那妻子和医生都如此执拗地反复提及的那种古怪缄默，竟会顽抗到底……
-
-===Original===
-“Lieutenant, sir, Officer Hansen reporting.”
-
-Lieutenant Valcour dragged his eyes from the Gauguin unwillingly.
-
-“All right, Hansen,” he said. “Come with me.”
-
-They went down the corridor and stopped before the door to Endicott’s room.
-
-“Do you know what’s gone on here tonight, Hansen?”
-
-“From what I’ve heard, sir, the man who was thought dead is now alive.”
-
-“That is correct.”
-
-Lieutenant Valcour opened the door and beckoned to Cassidy. Cassidy came out and joined them.
-
-===Chinese===
-“中尉先生，警员汉森前来报到。”
-
-瓦尔考中尉恋恋不舍地把目光从那幅高更上移开。
-
-“好，汉森，”他说，“跟我来。”
-
-两人沿走廊走去，在恩迪科特房间门前停下。
-
-“你知道今夜这儿出了什么事吗，汉森？”
-
-“据我所闻，先生，那个原以为已经死了的人，眼下还活着。”
-
-“不错。”
-
-瓦尔考中尉拉开门，朝卡西迪（Cassidy）招了招手。卡西迪从房里出来，与他们会合。
-
-===Original===
-“When you two men go back into that room,” Lieutenant Valcour said, “I want you to get a couple of chairs and sit down just inside the bathroom doorway. Put the chairs where you can watch the bed and this hall door. If you talk, use a low voice that won’t disturb either the patient or the nurse, and from the moment when she indicates that he’s returning to consciousness, say nothing at all and sit still. The shock of knowing that you were there might disturb his heart again. Is that clear?”
-
-They assured him, in unison, that it was.
-
-“This hall door,” Lieutenant Valcour went on, “is going to be kept locked on the inside by the nurse. Every time she opens it, watch carefully. Keep your eye on anyone who comes into the room, especially if they offer some excuse for wanting to be there—and when I say ‘anyone,’ I mean just that. For instance: the nurse might want some coffee and ring for a servant. Watch that servant every second, until she goes and the door is locked again. While on the subject of coffee, you will drink none that may be offered you while you’re on watch.”
-
-“I never drink coffee, Lieutenant,” said Cassidy. “Now if it was a cup of tea—”
-
-“If you get thirsty,” said Lieutenant Valcour severely, “take some water from the tap. And eat nothing at all. I don’t want to have to come back here and find you both groggy with knockout drops and with heaven-knows-what happened to Endicott. Mind you, I’m not suggesting that anything like this will happen—but it might. Clear?”
-
-Again, in unison, they assured him it was all most clear.
-
-===Chinese===
-“你们两个回到房里去以后，”瓦尔考中尉说，“去搬两把椅子来，在浴室门口里侧坐下。椅子要摆在能同时盯着床和这扇朝走廊门的位置。若要说话，压低嗓门，别惊扰了病人，也别惊扰了护士；从她示意他正要恢复知觉那一刻起，你们就再别吭一声，老老实实坐着不动。他若猛地察觉你们在场，那惊吓兴许又要扰了他的心脏。听清楚了吗？”
-
-两人异口同声地向他保证：听清楚了。
-
-“这扇朝走廊的门，”瓦尔考中尉接着说，“将由护士从里头反锁。她每开一次门，你们都要留神细看。盯紧每一个走进房里的人，尤其要是有人找借口想待在里头——我说的‘每一个人’，就是字面那个意思。比方说：护士也许想喝点咖啡，按铃唤一个仆人。在那仆人离开、房门重又锁上之前，每一秒都要盯住她。既然说到咖啡——你们值守期间，无论谁递给你们的咖啡，一口都不许喝。”
-
-“我向来不喝咖啡的，中尉，”卡西迪说，“可若换作一杯茶嘛——”
-
-“你们要是渴了，”瓦尔考中尉严厉地说，“就拧开水龙头喝点水。什么东西都别进口。我可不想回头再赶到这里，发现你俩被蒙汗药放倒了，而恩迪科特又出了天晓得的岔子。说一句，我可不是说这种事当真会发生——但它有可能发生。清楚了吗？”
-
-两人又异口同声地保证，全都清清楚楚。
-
-===Original===
-“Keep in mind,” Lieutenant Valcour went on, “that primarily you are in a sickroom over which Dr. Worth has absolute charge. You are not to interfere with anything he may do, or with any arrangements he may make during the night. You are only to step in if you see that Endicott’s life is threatened through the action of some person who may approach him. Try to prevent this by physically overpowering the attacker if you can, but if there is no time for that do not hesitate to shoot.”
-
-“Even if it’s a woman, Lieutenant?” said Hansen quietly.
-
-Lieutenant Valcour shrugged. “There are no such things,” he said evenly, “as sex or chivalry in murder.”
-
-“Yes, sir.”
-
-===Chinese===
-“还要记住，”瓦尔考中尉继续道，“首先，你们置身的这间是病房，沃思医生是这里绝对的主事之人。他无论做什么、夜间无论做怎样的安排，你们都不得干预。你们只在一件事上插手：一旦你们察觉，有某人逼近恩迪科特、欲以行动危及他的性命。能凭气力制服袭击者便尽量制服；但若来不及，便不要犹豫——开枪。”
-
-“哪怕是个女人，中尉？”汉森低声道。
-
-瓦尔考中尉耸了耸肩。“在谋杀这桩事上，”他平静地说，“既无所谓性别，也谈不上什么骑士风度。”
-
-“是，先生。”
-
-===Original===
-“I am painting, incidentally, the darkest prospect of the picture. In all probability nothing will happen at all. You’ll spend a sleepless and tiresome night, get cricks in your necks, and damn the day you ever joined the force. Now, then, there is one thing more, and that concerns a man by the name of Thomas Hollander. Dr. Worth believes it advisable that an intimate friend of Endicott be near him and be the first person whom Endicott sees when he recovers consciousness. Mr. Hollander is that friend. I am going to try to get in touch with him shortly, explain matters to him, and get him to come up here. Mr. Hollander is naturally the exception to my previous instructions. Let him alone. Don’t interfere with him, but—” Lieutenant Valcour’s pause was significantly impressive “—watch him. Watch him, my good young men, as two harmonious cats might watch a promenading and nearsighted mouse. Shall I repeat?”
-
-“I get you, Lieutenant,” said Cassidy. And Hansen, he was assured, had “got” him, too.
-
-“Then we will go in, and you will establish yourselves for the night at once.”
-
-===Chinese===
-“我这儿，顺带说一句，是把情形往最坏处描。多半什么事都不会有。你们只会熬一个无眠的、乏味的通宵，脖颈落枕，嘴里咒骂当初自己哪根筋搭错、偏要来当警察。那么，还有一桩事，涉及一位托马斯·霍兰德先生（Mr. Thomas Hollander）。沃思医生认为，恩迪科特身边最好有一位至交在场，并成为他恢复知觉时睁眼所见的第一个人。霍兰德先生便是这位朋友。我打算这就设法联系上他，向他说明原委，请他过来一趟。对于我刚才那番吩咐，霍兰德先生自然是例外。别去招惹他，不要干预他，可是——”瓦尔考中尉这一停顿意味深长，“——盯着他。盯着他，我这两位好小伙子，就像两只相安无事的猫，盯着一只出来散步又近视得厉害的老鼠。要我再重复一遍吗？”
-
-“我懂您的意思了，中尉。”卡西迪说。至于汉森，他大可放心，也同样“懂”了。
-
-“那我们就进去，你们就此各就各位，守上一夜。”
-
-===Original===
-He opened the door, and they went inside. Dr. Worth’s arrangements were complete, and he was ready to turn in. Nurse Murrow had received her instructions and was to call Dr. Worth should Endicott show any symptoms of returning consciousness.
-
-Dr. Worth joined Lieutenant Valcour at the door.
-
-“There is nothing further we can do for the present, Lieutenant, except wait,” he said.
-
-“All right, Doctor. I’ve told my men how things stand.” He nodded toward Cassidy and Hansen, who, on tiptoe, were vanishing into the bathroom with two chairs. “I’ve told them you’re in charge here, and that there’s not to be an unnecessary sound or move out of them.”
-
-===Chinese===
-他推开门，几人走了进去。沃思医生的安排已一切就绪，他自己也准备歇下了。默罗护士（Nurse Murrow）已领过吩咐，一旦恩迪科特有任何恢复知觉的征兆，便去叫沃思医生。
-
-沃思医生走到门口，与瓦尔考中尉会合。
-
-“眼下我们所能做的，中尉，除了等候，再没有别的了。”他说。
-
-“好的，大夫。我已经把手下人交代清楚了。”他朝卡西迪和汉森点了点头——两人正踮着脚，搬着两把椅子消失在浴室里。“我已告诉他们，这里由您主事，他们不得发出一丝多余的声响，也不得有一丝多余的动作。”
-
-===Original===
-Dr. Worth continued to remain politely incredulous. “Well, I dare say you know what you are doing, but it still seems an extraordinary precaution to me.”
-
-“And it probably is. I spoke to one of the maids about your staying here, Doctor.”
-
-“Yes—thank you. They’ve told me where my room is. It’s the one directly above this one.”
-
-“I’ve also lined up one of Endicott’s friends. I’m getting in touch with him directly, and when he comes I’ll have him sent up to you. You can tell him just what you want him to do, and then see that he gets in here all right, if you will, please.”
-
-“By all means. Who is he, Lieutenant?”
-
-“A Mr. Thomas Hollander—lives on East Fifty-second Street.”
-
-“Never heard of him; but there’s no reason why I should have.” He sped a parting look toward Endicott, faintly breathing on the bed. “The most reticent man, Lieutenant, whom I have ever met.”
-
-===Chinese===
-沃思医生仍是一副礼貌地将信将疑的神气。“好吧，我敢说您自有分寸，可这番布置在我看来，仍属非同寻常。”
-
-“多半如此。关于您今夜留宿这儿的事，大夫，我已吩咐过一名女佣了。”
-
-“是——多谢。她们已告诉我我的房间在哪里。就在这间房的正上方。”
-
-“我还约好了恩迪科特的一位朋友。我这就去联系他，待他到了，我会让人领他上去见您。您尽可把他该做的事交代给他，然后劳驾看着他顺顺当当进这间房，可好？”
-
-“义不容辞。他是谁，中尉？”
-
-“一位托马斯·霍兰德先生——住在东五十二街（East Fifty-second Street）。”
-
-“从未听说过；不过也没有什么道理我就该认识他。”他朝床上气息微弱的恩迪科特投去临别的一眼。“中尉，他是我平生所见最沉默寡言的人。”
-
-===Original===
-They went outside and closed the door.
-
-Nurse Murrow went over and locked it. She felt, to put it mildly, not a little atwitter. Her life had not conformed to the popular version of a trained nurse’s. There had been no romantic patients in it whose pallid, interesting brows she had smoothly divorced from fever by a gentle pass or two with magnetic fingers. No grateful millionaire had offered her his heart and name; nor had any motherly eyed old dowager died and willed her a fortune. No. There had been, on the other hand, a good many years of sloppy, disillusioning, grilling work, long hours spent in pampering peevish patients, patients who were ugly with that special ugliness which is inherent in the sick, snappish doctors, and a perfect desert of romance.
-
-The present case loomed as a heaven-sent oasis. Who knew what might not develop out of it? It awakened all the atrophied hunger of her starved sentimentalism. And even if nothing *did* result from it—nothing practical, like marriage, or a good bonus—it would at least leave her something to think about during those endless, tiresome, tiring hours of the future.…
-
-===Chinese===
-他们走到外面，关上了门。
-
-默罗护士走过去，把它锁上。说轻一点，她心里颇有些忐忑不安。她这一生，并不符合世人心目中训练有素的护士那一套版本。她不曾邂逅过什么风流多情的病人，能用她那带着磁性的纤指轻轻一两抚，便把那苍白而有趣的前额从高烧中顺顺当当分离出来。没有哪位感恩戴德的百万富翁向她献上过真心与姓氏；也没有哪位目光慈祥的老太夫人临终把一笔财产遗赠给她。都没有。反之，她度过了漫长的岁月，尽是些拖沓、令人幻灭、煎熬难捱的活计，漫长时间都花在伺候性情乖戾的病人身上——那些病人带着病人与生俱来的那种特有的丑陋——还有动辄发火的医生，以及一片堪称浪漫的荒漠。
-
-眼下的这桩案子，俨然是上天赐下的一片绿洲。谁说得上它能演变出什么名堂来？它唤醒了她那饥渴已久的感伤情怀中所有萎缩了的食欲。退一步说，就算它当真毫无结果——没有什么实在的结果，譬如婚姻，或一笔可观的奖金——至少也能给她留下点念想，供她在往后那些无尽、乏味、令人疲倦的时辰里咀嚼。……
-
-===Original===
-She crossed to the bed and looked down at Endicott. She felt his pulse and made a notation on her night chart. She lingered near the bathroom doorway.
-
-“The strangest case,” she whispered, “that I’ve ever been on.”
-
-Cassidy looked up at her bleakly.
-
-Hansen said, “Yes, ma’am.”
-
-“I dare say,” she whispered on, “that it’s quite in the ordinary run of things for you gentlemen.”
-
-“Yes, ma’am.”
-
-“There’s an atmosphere—a something sinister—”
-
-“Yes, ma’am.”
-
-Nurse Murrow’s broad shoulders jerked impatiently. There was a talk-chilling quality in being so determinedly ma’am’d. She gave it up, and settled herself starchly in an armchair. She adjusted a lamp so that it shaded more efficiently her eyes.
-
-===Chinese===
-她走到床边，俯身看着恩迪科特。她试了试他的脉搏，在夜间记录单上记下一笔。她在浴室门口附近流连不去。
-
-“我护理过的病人里，”她悄声道，“这可算最离奇的一桩了。”
-
-卡西迪神色淡然地抬头看了她一眼。
-
-汉森说：“是，夫人。”
-
-“我敢说，”她接着低语，“对你们两位先生而言，这不过是稀松平常的事。”
-
-“是，夫人。”
-
-“这儿有一种气氛——一股阴森之气——”
-
-“是，夫人。”
-
-默罗护士宽阔的肩膀不耐烦地耸动了一下。被人这般斩钉截铁地一声声“夫人”着，颇有一种叫人噤若寒蝉的意味。她死了这条心，浆洗得笔挺地在一张扶手椅里坐定。她调了调台灯，好让灯罩更有效地遮住她的眼睛。
-
-===Original===
-A floor board creaked upstairs—once.
-
-That would be Dr. Worth, she decided, going to bed. What a man! What a shining light in his profession! A little bigoted, perhaps, in some things, but so distinguished—admirable—a bachelor, too—But what nonsense!
-
-A complete stillness settled gently on the house. The stillness of a grave.
-
-Yes, she thought, just exactly that—the stillness of a grave.…
-
-## XI 12:15 a.m.—To Watch by Night / 十一 凌晨十二时十五分——守夜
-
-===Original===
-Lieutenant Valcour refreshed his memory from the leather reference book and then dialled the number.
-
-“Mr. Thomas Hollander?” he said, when a man’s voice answered him. It was a smooth, soft voice, and he suspected that further words beyond the initial “hello” would reveal a Southern accent.
-
-“Who is calling, please?” went on the voice, making the expected latitudinal revelation.
-
-===Chinese===
-瓦尔考中尉从那本皮面备查簿里重温了一下记忆，然后拨通了号码。
-
-“是托马斯·霍兰德先生吗？”待一个男人的声音应答时，他开口道。那嗓音圆润柔和，他疑心在最初那声“喂”之后再多说几句，便会露出南方口音来。
-
-“请问是哪位打来的？”那声音接着说道，果然不出所料地暴露了纬度上的来历。
-
-===Original===
-“I have a message from the home of Mr. Herbert Endicott for Mr. Thomas Hollander. Will you ask him to come to the phone, please?”
-
-“One moment.”
-
-“Certainly.”
-
-Lieutenant Valcour drew stars on a scratch pad while he waited. He wondered idly what secret powers or hidden vices they would disclose if examined by a trained graphologist. He made quite a good star and drew exciting rays out from its points. That would undoubtedly show, he told himself, that he was a nosey, mean-spirited, and cold-hearted sleuth hound. What an infernal time it took to get Hollander to the telephone! Had the line gone dead? Ah …
-
-===Chinese===
-“我有一通来自赫伯特·恩迪科特先生府上的口信，要转达托马斯·霍兰德先生。劳驾请他来接电话好吗？”
-
-“稍等。”
-
-“好的。”
-
-瓦尔考中尉一边等候，一边在拍纸簿上画着星形。他漫不经心地想着，倘若让一位训练有素的笔相学家来鉴定，这些图形会暴露出他怎样的隐秘才能或潜藏劣迹。他画出了一颗相当不赖的星星，又从星角上拉出几道妙趣横生的光芒。这无疑会显示出——他暗自道——他是个爱管闲事、心胸狭隘、冷酷无情的猎犬型侦探。让霍兰德来接电话竟要费这半天劲！是不是电话断了？啊……
-
-===Original===
-“Yes?” It was a deeper voice, this time, and held no promise, or threat, of Southern softnesses.
-
-“Mr. Thomas Hollander?”
-
-“Yes.”
-
-“This is the home of Mr. Herbert Endicott, Mr. Hollander.”
-
-“Yes?”
-
-“And I am Lieutenant Valcour talking—of the police.”
-
-The deadness of the wire became a pause of the first magnitude. Then:
-
-“Well, Lieutenant, what’s it all about?”
-
-===Chinese===
-“哪位？”这回换了一个更低沉的嗓音，全无半点南方腔调那种绵软的迹象，无论许诺还是威胁皆无。
-
-“是托马斯·霍兰德先生吗？”
-
-“是我。”
-
-“这里是赫伯特·恩迪科特先生的府上，霍兰德先生。”
-
-“什么事？”
-
-“我是瓦尔考中尉在说话——警察方面的。”
-
-电话线那一头死寂般的沉默，变成了一阵头等量级的停顿。然后：
-
-“那么，中尉，究竟什么事？”
-
-===Original===
-“It is about Mr. Endicott, Mr. Hollander.”
-
-“Yes?”
-
-“Yes.”
-
-Another pause.
-
-“He’s dead?”
-
-“Dead? Why no, Hollander. Were you expecting him to be?”
-
-“What do you mean by ‘expecting him to be’? Certainly I wasn’t. Please come down to facts, Lieutenant.”
-
-===Chinese===
-“是为恩迪科特先生的事，霍兰德先生。”
-
-“嗯？”
-
-“是的。”
-
-又一阵停顿。
-
-“他死了？”
-
-“死了？怎么会的，霍兰德。难道您料到他会死吗？”
-
-“您说‘料到他会死’是什么意思？我当然没有。请直说事实吧，中尉。”
-
-===Original===
-“I was about to. Mr. Endicott has suffered a heart attack brought on by some sudden shock. His condition is serious, and Dr. Worth, who is attending him, insists that some friend be at hand when Mr. Endicott recovers consciousness.”
-
-“You mean”—the voice was speaking very carefully now—“in addition to Mrs. Endicott?”
-
-“No, unfortunately Mrs. Endicott cannot be present.”
-
-===Chinese===
-“我正要说。恩迪科特先生因突受某种惊吓，心脏病发作了。他病情严重，负责诊治的沃思医生坚持，恩迪科特先生恢复意识时，身边须得有一位朋友在场。”
-
-“您是说”——那嗓音此刻说得极为审慎——“除恩迪科特夫人之外？”
-
-“不，遗憾的是，恩迪科特夫人无法在场。”
-
-===Original===
-Again a pause, and then:
-
-“Why not, Lieutenant? She isn’t—that is—”
-
-“I beg your pardon, Mr. Hollander?”
-
-“Damn it, is she arrested?”
-
-“Certainly not. What for?”
-
-“Well, what in hell are you cops in the house for if”—the voice ended less belligerently—“there hasn’t been some crime?”
-
-Lieutenant Valcour remained splendidly detached.
-
-===Chinese===
-又一阵停顿，然后：
-
-“为什么不能，中尉？她该不会——也就是说——”
-
-“您说什么，霍兰德先生？”
-
-“见鬼，她被捕了吗？”
-
-“当然没有。凭什么？”
-
-“那么，要是”——那嗓音缓和了些，没那么剑拔弩张了——“要是没什么罪案，你们这些警察赖在宅子里到底为的什么？”
-
-瓦尔考中尉依旧一副超然得体的姿态。
-
-===Original===
-“We shan’t be certain that there either has or hasn’t been a crime, as you infer, until Mr. Endicott recovers consciousness and lets us know.”
-
-“He’s unconscious?”
-
-“Yes.”
-
-“Is his condition serious, Lieutenant?”
-
-“Most serious, Mr. Hollander.”
-
-“And Mrs. Endicott—why is it she can’t be with Herb?”
-
-“Dr. Worth has given her a narcotic. She’s sleeping. Her nerves are unstrung.”
-
-===Chinese===
-“究竟是如你所推断的那样，有没有发生过罪案，在恩迪科特先生恢复意识、把情形告诉我们之前，我们也还拿不准。”
-
-“他失去了意识？”
-
-“是的。”
-
-“他病情严重吗，中尉？”
-
-“极其严重，霍兰德先生。”
-
-“那恩迪科特夫人——她为什么不能守在赫布身边？”
-
-“沃思医生给她服了一剂安眠药。她睡着了。她的神经已濒临崩溃。”
-
-===Original===
-This evidently took a minute to digest.
-
-“From what, Lieutenant?”
-
-“From her husband’s condition.”
-
-“Did Mrs. Endicott suggest that you call me up, Lieutenant?”
-
-“No. Roberts, her maid, said you were a friend—a mutual friend. Roberts tells me that your name is the only one she has ever heard spoken by Mr. Endicott in terms that would imply intimacy.”
-
-“That’s right.”
-
-===Chinese===
-这话显然花了他片刻工夫才消化下去。
-
-“因为什么，中尉？”
-
-“因为她丈夫的病情。”
-
-“是恩迪科特夫人建议您给我打电话的吗，中尉？”
-
-“不是。是她家的女佣罗伯茨（Roberts）说，您是位朋友——一位共同的朋友。罗伯茨告诉我，您的名字是她唯一曾从恩迪科特先生口中听到的、用那种足以暗示亲密的口吻提及的名字。”
-
-“不错。”
-
-===Original===
-“You and Mr. Endicott are intimate friends, are you not?”
-
-“Pretty thick, Lieutenant. What is it you want me to do?”
-
-“To sit with Mr. Endicott until he recovers consciousness. Dr. Worth is afraid that his heart will go back on him again if there isn’t someone he knows with him when he comes to. If you’ll be kind enough to come up, Dr. Worth will explain the whole peculiar affair to you much better than I can.”
-
-“Why, of course. Yes. When?”
-
-“As soon as convenient.”
-
-“In about an hour? There are some things—”
-
-“That will do perfectly. Thank you very much, Mr. Hollander. Goodbye.”
-
-“Goodbye.”
-
-===Chinese===
-“您和恩迪科特先生是密友吧？”
-
-“交情不浅呢，中尉。您要我做的是什么？”
-
-“在恩迪科特先生身旁守着，直到他恢复意识。沃思医生担心，要是他醒过来时身边没有相熟之人，他的心脏会再度出岔子。您若肯劳驾过来，沃思医生会把我这桩说不清道不明的怪事向您交代得远胜于我。”
-
-“怎么，那当然。好。什么时候？”
-
-“越方便越早越好。”
-
-“大约一小时后行吗？有些事情要——”
-
-“那再好不过。多谢您了，霍兰德先生。再见。”
-
-“再见。”
-
-===Original===
-Lieutenant Valcour hung up the receiver of the hall telephone he was using and walked to where he had left his coat and hat. He put them on and buttonholed O’Brian by the front door.
-
-“O’Brian,” he said, “there’s a man coming here shortly by the name of Thomas Hollander. Have him identify himself by a visiting card, or a letter, or his driver’s licence, or initials on something or other. Give him a pat, too, in passing to make certain that he hasn’t got a gun. If it offends him, say that it is just a matter of routine. As a matter of fact, in his case, it probably is. Then show him up to the room that Dr. Worth is occupying for the night.”
-
-“Yes, sir.”
-
-“From Dr. Worth’s room he will be taken down to Mr. Endicott’s room and will stay there until morning.”
-
-“Yes, sir.”
-
-===Chinese===
-瓦尔考中尉挂上他正使用着的那部门厅电话的听筒，走到他先前搁置外套和帽子的地方。他穿戴停当，在前门口把奥布赖恩（O’Brian）拉到一旁。
-
-“奥布赖恩，”他说，“马上会有一个叫托马斯·霍兰德的人到这里来。让他用名片、信件、驾驶证，或是某样物件上的姓名缩写来证明身份。顺带也拍打他一下，弄清楚他身上没藏枪。要是惹他不快，就说这只是例行公事。事实上，对他这种人而言，也确乎多半是例行公事。然后把他领到沃思医生今夜下榻的那个房间去。”
-
-“是，长官。”
-
-“从沃思医生的房间，会有人带他下去到恩迪科特先生的房间，他要在那儿一直守到天明。”
-
-“是，长官。”
-
-===Original===
-“I want you to tip the men off on guard down here that I want it known I am going home until tomorrow. Tell Mr. Hollander that if he asks to see me. I am leaving the house now and may be gone for a couple of hours, more or less. Then I’m coming back. I’ll rap on this door here, and you let me in.”
-
-“Yes, sir.”
-
-“There’s probably a lounge or something in that room there just off this hall. I’ll spend the night on it.”
-
-“Yes, sir.”
-
-“What is the name of the gentleman who is coming?”
-
-“Thomas Hollander, Lieutenant.”
-
-“Good.”
-
-===Chinese===
-“我要你知会楼下守卫的弟兄们，让人知道我已经回家、要等到明日才回来。要是霍兰德先生要见我，就这么告诉他。我现在就离开这宅子，大概会走开个把钟头上下。然后我会回来。我会敲这扇门，你给我开门。”
-
-“是，长官。”
-
-“那边那间紧挨着门厅的屋子里，多半有张长椅之类的物件。我今夜就凑合在那上面过夜。”
-
-“是，长官。”
-
-“要来的那位先生叫什么名字？”
-
-“托马斯·霍兰德，中尉。”
-
-“很好。”
-
-===Original===
-Lieutenant Valcour went outside. The normal orderliness of life returned comfortingly with the first deep breaths of cold night air. He walked the short half block to Fifth Avenue and hailed a taxi. He got in. He gave the driver, through the half-opened window in front, the Riverside Drive address of Marge Myles.
-
-===Chinese===
-瓦尔考中尉走到屋外。头几口深夜清冷的空气一吸进来，生活那惯常的秩序便令人宽慰地回到了身上。他走了短短半个街区到第五大道，拦下一辆出租车。他钻进车里，透过前面半开的车窗，把玛吉·迈尔斯在滨河大道上的住址报给了司机。
-
-## XII 12:30 a.m.—Madame Velasquez Stirs Up Muck / 十二 凌晨十二时三十分——委拉斯开兹夫人搅起一滩浑水
-
-===Original===
-The taxi ran north along Fifth Avenue for a few blocks and then bore left into the leafless, frosty stretches of Central Park. It was deserted of pedestrians. Occasional yellow lights showed the vacant surface of benches and empty walks.
-
-The average worthlessness of any person’s reactions when suddenly confronted by the police, Lieutenant Valcour reflected, was a curious phenomenon. It was his belief that only rarely were such reactions the result of the moment at hand. They were instead a subconscious scurrying backward to some earlier time when something had been done by that person, or known by that person, which might then have brought him into the grip of the law. No one—he included himself in the arraignment—led a blameless life. No, not even the saints, for they had their periods of expiation, which in themselves presupposed blemishes that required the act of expiation for their erasure. And so it was with people when, even in the role of the most innocent of bystanders, they were confronted by the police. Inevitably there lurked a certain fear, an instinctive thrusting out of defenses as a guard against the chance discovery of that early blemish.…
-
-===Chinese===
-出租车沿着第五大道（Fifth Avenue）朝北驶过几个街区，随即左转，驶入中央公园那片枝桠尽秃、寒霜满地的一望里去。园中行人绝迹。偶尔几盏昏黄的灯光，照出长椅空荡荡的台面和阒无人迹的小径。
-
-瓦尔考中尉暗自思忖：人在猝不及防地撞上警察时，其反应之普遍地于事无补，实是一种古怪的现象。他一向认为，这些反应极少源自眼下这一刻。它们更多地是一种下意识地向后倒退——退回到此人从前曾做过某事、或知晓某事的某个时刻，而那桩事，在当时本可能将他送进法网。没有人——他把自己也一并算进了这道指控里——能过清白无瑕的一生。不，纵然圣徒也不能，因为他们也有其赎罪的时日，而赎罪这一行为本身，便已预设了需要借赎罪来抹去的那些污点。普通人亦是如此，即便充当的是最最无辜的旁观者，一旦撞上警察，也总会暗藏几分恐惧，本能地支起一层层的防备，好挡住那旧日污点被偶然翻出来的风险。……
-
-===Original===
-Take Hollander, for instance. Every word of his telephone conversation had been a negative defense, and yet one could not link it necessarily with the attack on Endicott. No, not necessarily. It was perfectly obvious that Hollander had *expected* something to happen to Endicott, and equally obvious that he was worried about the fact that Mrs. Endicott might be involved in it, but one couldn’t say that he had been involved in it himself.…
-
-The taxi stopped. Lieutenant Valcour got out, paid the driver, and dismissed him.
-
-Riverside Drive seemed about ten degrees colder than the midtown section of the city had been. Or was it fifteen or twenty degrees? A northerly wind blew iced blasts from the Hudson River and at him across the treetops of the terraced park. Marge Myles, Lieutenant Valcour decided as he took in the façade of the building that housed her apartment, did herself rather well.
-
-===Chinese===
-就拿霍兰德（Hollander）来说吧。他在电话里说的每一个字，都是一种消极的防御，可你也不能就因此把它同袭击恩迪科特那事硬扯在一起。不，未必。明摆着的是，霍兰德*料到*恩迪科特会出事；同样明摆着的是，他正为恩迪科特夫人可能牵涉其中而忧心忡忡。可你不能说，他自己便插了手。……
-
-出租车停了下来。瓦尔考中尉下车，付了车钱，把车打发走了。
-
-滨河大道（Riverside Drive）似乎比城中腹地要冷上十度左右。也或许是十五度、二十度？一股北风从哈德逊河上刮过来，越过低矮公园那一层层树梢，把冰也似的寒气朝他直扑过来。瓦尔考中尉打量着玛吉·迈尔斯（Marge Myles）所住公寓那幢楼的门面，断定她日子过得颇为阔气。
-
-===Original===
-A sleepy and irritable Negro casually asked him “Wha’ floor—’n’ who, suh?” as he entered the overheated lobby. The boy was smartly snapped into full consciousness by the view offered him of Lieutenant Valcour’s gold badge.
-
-The proper floor proved to be the fourteenth.
-
-As the hour was hovering about one in the morning, Lieutenant Valcour was considerably surprised at the promptness with which the door swung open in response to his ring, and considerably more surprised by the querulous voice that emerged from beneath a wig, dimly seen in the poor light of a foyer, and said, “Well, I must say you took your own time in coming. Put your coat and hat on that table there, and then come into the parlour.”
-
-===Chinese===
-他一走进那暖气过旺的门厅，一个睡眼惺忪、满脸烦躁的黑人便懒洋洋地问他：“几楼——找谁，先生？”这小伙计瞧见瓦尔考中尉那枚金徽章，登时一个激灵，彻底清醒过来。
-
-要找的那一层，原来是十四楼。
-
-时辰已在凌晨一点左右徘徊，瓦尔考中尉按过铃，那扇门竟应声立时敞开，这已让他颇为惊讶；而更令他惊讶的，是从一顶假发底下钻出来的那道带着怨气的声音——在门厅那点昏沉的光线里，那顶假发只依稀可见——“哎，我得说，你可真是磨蹭够了才来。把你的大衣帽子搁在那张桌上，然后进客厅来吧。”
-
-===Original===
-Lieutenant Valcour complied. He followed a dimmish mass of jet bugles into the more accurate light of a room heavily cluttered with gold-leafed furniture and brocades.
-
-“I’m Madame Velasquez—Marge’s ma. I ain’t Spanish myself, but if there ever was a Spaniard, my late husband Alvarez was.”
-
-The wig on Madame Velasquez’s head offered no anachronism to the bugles of her low-cut dress. Its reddish russet strands were pompadoured and puffed and showed at unexpected places little sprays of determined curls. The face beneath it bore an odd resemblance to an enamelled nut to which nature, in a moment of freakish humour, had added features.
-
-===Chinese===
-瓦尔考中尉照办了。他跟着一团影影绰绰的黑色玻璃珠串，走进光线较为分明的里间，屋里塞满了鎏金家具和锦缎，满满当当。
-
-“我是委拉斯开兹夫人（Madame Velasquez）——玛吉的妈。我自己不是西班牙人，可要是这世上真有过一个西班牙人，那我过世的丈夫阿尔瓦雷斯（Alvarez）就是。”
-
-委拉斯开兹夫人头上那顶假发，与她低胸长裙上的玻璃珠串倒并不显得什么年代错位。那赤褐色的发绺高高地堆蓬起来，一处一处鼓着，又在些出人意表的地方冒出一小撮一小撮倔强的卷儿。假发底下那张脸，奇异地像一颗上了珐琅釉的坚果——造化在某个恶作剧般的时刻，又给它添上了五官。
-
-===Original===
-“Now I want you to tell me at once, Mr. Endicott, what you have done with my little Marge.”
-
-Lieutenant Valcour with curious eyes tried to probe a closed door at the other end of the room.
-
-“I expected to find her here, Madame Velasquez,” he said quietly. “Isn’t she?”
-
-“She ain’t. And what is furthermore, Mr. Herbert Endicott, you know she ain’t.” Her voice had grown shrill, but without much volume. It was rather the ineffective piping of some winded bird.
-
-“What makes you say that, Madame Velasquez?”
-
-The bunched strands of artificial jewellery that were recklessly clasped about Madame Velasquez’s thin neck quivered defiantly.
-
-===Chinese===
-“这会儿我要你立马告诉我，恩迪科特先生，你把我家小玛吉弄到哪儿去了。”
-
-瓦尔考中尉用探询的目光，试着去探究房间另一头那扇紧闭的门。
-
-“我原以为能在这儿找到她呢，委拉斯开兹夫人，”他平静地说，“她不在吗？”
-
-“她不在。而且我还要说一句，赫伯特·恩迪科特先生，你心里明白她不在。”她的嗓音变得尖利起来，却没多大音量，倒更像一只喘不上气的鸟儿发出的、有气无力的啾鸣。
-
-“您凭什么这么说呢，委拉斯开兹夫人？”
-
-委拉斯开兹夫人那干瘦的脖子上胡乱缠着一串串人造首饰，那堆东西挑衅似地颤动了一下。
-
-===Original===
-“And you never met her here at seven,” she said. “I suppose you’ll say you *wasn’t* to meet her here at seven. Well, I got this note to prove it. There, now.”
-
-She handed Lieutenant Valcour a sheet of notepaper that reeked of some high-powered scent.
-
-> Make yourself at home, Ma [read the note]. Herb Endicott was to meet me here at seven. He didn’t come although he was to take me to the Colonial for dinner. I am going to the Colonial now and see if he is there. Maybe I did not understand him right, Ma. I will be home soon anyways.
-> Marge
-
-“And it is now,” said Madame Velasquez, “after 1 a.m.”
-
-===Chinese===
-“而且你压根儿没在七点钟在这儿见着她，”她说，“我猜你接下来准要说你*没有*约好七点钟在这儿见她。好嘛，我可有这张字条作证。你瞧。”
-
-她递给瓦尔考中尉一张信纸，纸上刺鼻地散发着一股浓烈的香水味。
-
-> 妈，你自个儿随便吧〔字条上写着〕。赫伯·恩迪科特约好七点在这儿见我。他没来，虽说本是他要带我去殖民饭店吃晚饭的。我现在就去殖民饭店瞧瞧他在不在那儿。妈，说不定是我把他那话听岔了。不管怎样，我一会儿就回家。
-> 玛吉
-
-“而这会儿，”委拉斯开兹夫人说，“已经过了凌晨一点了。”
-
-===Original===
-“She knew you were going to pay her this visit, Madame Velasquez?”
-
-“I telegraphed her this afternoon. I’m here for a week. Where is she?”
-
-“I don’t know where she is, Madame Velasquez.”
-
-“Mr. Endicott, one more lie like that and I’ll call the police.”
-
-“That’s all right, Madame Velasquez. You see, I am the police.”
-
-The bugles, the jewels, the curls became still with shocking abruptness, as a brake that without warning binds tightly.
-
-“You belong to the police?”
-
-“Yes, Madame Velasquez—Lieutenant Valcour.”
-
-He showed his badge.
-
-“Then you ain’t Mr. Endicott?”
-
-“No, Madame Velasquez.”
-
-===Chinese===
-“她事先知道您要来这一趟吗，委拉斯开兹夫人？”
-
-“今儿下午我给她拍的电报。我这次来住一个礼拜。她在哪儿？”
-
-“我不知道她在哪儿，委拉斯开兹夫人。”
-
-“恩迪科特先生，再敢这么撒一句谎，我可就要叫警察了。”
-
-“没关系的，委拉斯开兹夫人。您瞧，我就是警察。”
-
-那些玻璃珠、首饰、卷儿，以一种惊人的突兀一下子定住了，好似一副毫无征兆便骤然咬紧的刹车。
-
-“你是警察的人？”
-
-“是的，委拉斯开兹夫人——瓦尔考中尉。”
-
-他亮出了徽章。
-
-“那你就不是恩迪科特先生了？”
-
-“不是，委拉斯开兹夫人。”
-
-===Original===
-“Then he—she—they’ve gone and done it, Lieutenant—they have run away.” Madame Velasquez began to simper.
-
-“I’m sorry, Madame Velasquez, but they haven’t run away. Mr. Endicott, you see, was attacked this evening. If he doesn’t live, whoever did it will be charged with murder.”
-
-There was a complete absence of expression in Madame Velasquez’s tone. “And you think Marge done it,” she said.
-
-“Not necessarily so at all. Your daughter may very well have met somebody else at the Colonial—some other party of friends—and have joined it when Mr. Endicott failed to show up. The Colonial is closed by now, but perhaps she went on to some night club. I shouldn’t worry.”
-
-===Chinese===
-“那他就是——她就是——他们两个到底还是干出来了，中尉——他们私奔啦。”委拉斯开兹夫人嗤嗤地假笑起来。
-
-“很抱歉，委拉斯开兹夫人，可他们并没有私奔。您要知道，恩迪科特先生今晚遇袭了。如果他救不活，下手的人就要被指控谋杀。”
-
-委拉斯开兹夫人的语气里全无半点表情。“那你觉得是玛吉干的。”她说。
-
-“完全未必。令爱很可能在殖民饭店遇见了别的人——另一拨朋友——恩迪科特先生没露面，她便入了那一拨。殖民饭店这会儿早打烊了，可没准她又接着去了哪家夜总会。我看您不必担心。”
-
-===Original===
-“Why should she go on to some night club when she knew her ma was waiting for her here?”
-
-Madame Velasquez’s thin hands, the fingers of which were loaded with cheap rings, played nervously with any substance they chanced to touch.
-
-“Something’s happened to her, Lieutenant,” she went on. “I always told her as how it would. Marge—I told her a hundred times if I ever told her once—there’s a limit to the number of suckers you can play at one and the same time.”
-
-“You think that some man who was jealous perhaps attacked Endicott first and then got after her?”
-
-“Man? Men, Lieutenant, men. That brat kept the opposite of a harem, if you know what I mean.”
-
-===Chinese===
-“她明知道她妈在这儿等着她，还犯得着接着去什么夜总会吗？”
-
-委拉斯开兹夫人那双干瘦的手——指头上戴满了廉价的戒指——紧张地摆弄着它们偶然碰到的任何东西。
-
-“她出事了，中尉，”她接着说，“我早就跟她说过会出事的。玛吉——我跟她说过不下百遍，只要我说过一遍的话——同时候能让你耍的冤大头，数目可是有个限度的。”
-
-“您是觉得，有个吃醋的男人，先袭了恩迪科特，又转过头去对付她？”
-
-“男人？男人们，中尉，是男人们。那丫头养着一个跟后宫正好反过来的事情，你要听得懂我的意思。”
-
-===Original===
-“She isn’t your daughter, really, is she, Madame Velasquez?”
-
-“She was Alvarez’s only child by his first wife—some Spanish female hussy from Seville. What made you guess?”
-
-“The way you talked about her. But do keep right on, Madame Velasquez. What a remarkable pendant—it’s a rarity to see so perfect a ruby—may I?”
-
-Madame Velasquez simpered audibly while Lieutenant Valcour leaned forward and stared earnestly at the bit of paste.
-
-“My late husband, Lieutenant, used to say that nothing was too good for pretty Miramar. That’s my name, Lieutenant—Miramar.”
-
-“Few people are so happily named, Madame Velasquez. Tell me—let me rely upon your woman’s intuition—just what did Marge expect from Endicott?”
-
-Madame Velasquez leaned forward confidentially. An atmosphere as of frenzied heliotropes clung thickly about her.
-
-“Every last damn nickel she could get,” she said.
-
-===Chinese===
-“她其实不是您的亲生女儿，对吗，委拉斯开兹夫人？”
-
-“她是阿尔瓦雷斯跟他头一个妻子唯一的孩子——塞维利亚来的一个西班牙骚货。你怎么看出来的？”
-
-“听您说起她的口气呗。不过您只管往下说，委拉斯开兹夫人。好俊的一枚坠子——这么完美的一颗红宝石可真稀见——我能瞧瞧吗？”
-
-委拉斯开兹夫人嗤地笑出了声，瓦尔考中尉则探过身去，一本正经地端详起那一小块假宝石来。
-
-“我过世的丈夫常说，中尉，再好的东西配漂亮的米拉玛（Miramar）都不为过。这就是我的名字，中尉——米拉玛。”
-
-“名字起得这般讨喜的人可不多，委拉斯开兹夫人。跟我说说——让我倚仗一下您做女人的直觉——玛吉究竟想从恩迪科特那里得到什么？”
-
-委拉斯开兹夫人凑近身来，一副推心置腹的模样。一股仿佛发狂的天芥菜花香浓重地粘在她周身。
-
-“能从他身上榨到的最后一个子儿。”她说。
-
-===Original===
-Lieutenant Valcour assumed his most winning smile. “Scarcely an *affaire du cœur*, Madame Velasquez.” If he had had a moustache, he would have twirled it. “I suppose her early marriage embittered her, rather hardened her against men?”
-
-“Well, if it did I ain’t noticed it none.”
-
-“Perhaps Endicott came under the heading of business rather than pleasure?”
-
-“Well, yes, and then no.”
-
-“A happy combination?”
-
-“Just a combination. Not so damn happy.”
-
-“A little bickering now and then?”
-
-“A lot.”
-
-“Indeed? Marge was on the stage, wasn’t she?”
-
-“If you can call it the stage nowadays, Lieutenant.”
-
-“In the chorus, wasn’t she?”
-
-“Yes.”
-
-“And Harry Myles saw her and carried her off.”
-
-Madame Velasquez’s laugh was an art; unfortunately not a lost one. “The millionaire marriage,” she gasped. “My dear”—her hand found a resting place on one of Lieutenant Valcour’s knees—“he didn’t have a cent.”
-
-===Chinese===
-瓦尔考中尉堆起他最动人的一副笑脸。“这么说，算不得是什么*爱情的纠葛*（affaire du cœur）喽，委拉斯开兹夫人。”他要是有两撇髭，准会去捻上一捻。“我想，她那段早年的婚姻让她寒了心，倒叫她对男人多了几分狠劲？”
-
-“这个嘛，真要有那么回事，我可一点没瞧出来。”
-
-“或许恩迪科特之于她，归在生意一类，而不在情爱一类？”
-
-“嗯，是，可又不全是。”
-
-“一桩两全其美的结合？”
-
-“一桩结合罢了。狗屁的两全其美。”
-
-“时不时拌两句嘴？”
-
-“经常。”
-
-“是吗？玛吉从前是登台演出的，是吧？”
-
-“如今那些玩意儿也能叫登台的话，中尉。”
-
-“在歌舞队里，对吧？”
-
-“对。”
-
-“哈里·迈尔斯（Harry Myles）看上了她，就把她带走了。”
-
-委拉斯开兹夫人的笑是一门艺术；可惜并非一门失传的艺术。“嫁个大富翁嘞。”她倒抽一口气似地说。“亲爱的”——她那只手在瓦尔考中尉的一侧膝盖上找到了个安歇处——“他一个子儿都没有。”
-
-===Original===
-“She felt disappointed, I suppose?”
-
-“Disappointed!” Madame Velasquez fairly screamed the word at him, like an angry parrot. Her manner changed and became darkly mysterious. “I know my little know,” she said. “You can believe me, Lieutenant, little Miramar’s not the boob some parties I could mention, but won’t, think she is.” Her voice grew harsh with the gritty quality of a file. “I’ll learn her to leave me in the ditch like this.”
-
-“Then you think Marge purposely isn’t here to greet you?”
-
-It was a sweet little bunch of filth, taken all in all, thought Lieutenant Valcour. It was perfectly plain: Madame Velasquez either held definite knowledge that Marge had killed Harry Myles, or else had convinced Marge that she knew. And then Madame Velasquez had simply bled Marge of all the money she could get.
-
-===Chinese===
-“我看她挺失望吧？”
-
-“失望！”委拉斯开兹夫人简直是冲他尖叫出这个词的，像一只发怒的鹦鹉。她的神色一变，转为阴沉沉的诡秘。“我心里那点小九九，我心里有数。”她说，“中尉，你信我好了，小米拉玛可不是某些人——我不点名，他们也自知——所以为的那个傻瓜蛋。”她的嗓音变得粗厉起来，带着一股锉刀般砂碜的质感。“我得好好教教她，竟敢这么把我撂在沟里。”
-
-“那您是觉得，玛吉是故意不在这儿迎您了？”
-
-这一小团肮脏倒也自有其讨喜之处，通盘看来，瓦尔考中尉心想。一切都明摆着：委拉斯开兹夫人要么当真握着玛吉杀了哈里·迈尔斯的实据，要么便是叫玛吉相信了她握着这实据。其后，委拉斯开兹夫人便干脆利落地从玛吉身上榨干了她能榨到的每一分钱。
-
-===Original===
-“Is Marge frightened easily, Madame Velasquez?”
-
-“About some things.”
-
-The reddish, dusty-looking curls nodded vigorously. Lieutenant Valcour looked at his watch. It was one-thirty. He stood up.
-
-“Thank you for receiving me, Madame Velasquez. If I leave you a telephone number would you care to call me up when Marge comes in? Or will you be in bed?”
-
-“Leave your number, Lieutenant.” The seamy enamelled face became more nutlike than ever. “I got a thing or two to talk over with that female Brigham Young.” She raised a beringed hand and held it unescapably close to Lieutenant Valcour’s lips.
-
-He brushed them gently against a hardened coat of whiting, smiled his pleasantest, and left, assisted doorward by what might at one time have been called a sigh.
-
-===Chinese===
-“玛吉容易受惊吗，委拉斯开兹夫人？”
-
-“要看是什么事。”
-
-那赤红色、蒙着尘似的卷儿有力地点了点。瓦尔考中尉看了看表。一点半。他站起身来。
-
-“多谢您接待我，委拉斯开兹夫人。要是我给您留个电话号码，玛吉回来的时候，您肯不肯打个电话通知我？或者您这会儿就要歇下了？”
-
-“留下号码吧，中尉。”那张满是裂纹的珐琅脸越发像一颗坚果了。“我正有一两件事要找那个女杨百翰好好说道说道。”她举起一只戴满戒指的手，不容分说地凑到瓦尔考中尉唇边。
-
-他轻轻地在那层硬邦邦的白粉壳上碰了碰唇，绽出他最和悦的一笑，随即告辞；一种往日里或许能被称作叹息的气息，把他一路送到了门口。
-
-===Original===
-He paused for a moment in the small foyer, after putting on his hat and coat, and pencilled the Endicotts’ telephone number on one of his cards. He started back to give it to Madame Velasquez.
-
-She wasn’t in the room where he had left her, and the room’s other door stood ajar. He crossed to it softly and looked in. Madame Velasquez—yes, he convinced himself, it *was* Madame Velasquez—was sitting before a dresser. Her wig was off, and her heavily enamelled face peered into a mirror beneath thin knots of corn-gray hair. As the lonely, weak old voice rose and fell, Lieutenant Valcour caught a word or two of what Madame Velasquez was saying:
-
-“He didn’t know—if I went and told her once, I told her a thousand times—he didn’t *know*.” There followed a short, dreadful noise that passed as laughter. “But *I* know—Miramar knows, darling—you little lousy…”
-
-Lieutenant Valcour retreated softly. He left the card lying on a table. He went outside and closed the door. He rang for the elevator and shut his eyes while waiting for it to come up. There were times when they grew a little weary from looking too intimately upon life.
-
-Down in the lobby he used the house telephone and called up the Endicotts’.
-
-“Lieutenant Valcour talking,” he said.
-
-“O’Brian, sir.”
-
-“Everything quiet?”
-
-“Indeed and it is, sir.”
-
-===Chinese===
-他在小门厅里停了片刻，戴好帽子、穿好大衣之后，用铅笔在一张自己的名片上写下恩迪科特家的电话号码。他转身回去，想把它交给委拉斯开兹夫人。
-
-她已不在他刚才离开她时的那间屋里，而那间屋子的另一扇门正半掩着。他悄悄走过去，朝里张望。委拉斯开兹夫人——没错，他让自己确信，那*确是*委拉斯开兹夫人——正坐在梳妆台前。她的假发已经摘了下来，那张涂得厚厚珐琅的脸，从一绺绺稀疏的玉米灰头发底下，朝着镜子端详。那孤独而虚弱的老嗓音起起落落，瓦尔考中尉断断续续地听清了委拉斯开兹夫人说的几个字：
-
-“他不知道——我要是去跟她说过一遍，那我就跟她说过一千遍——他不*知道*。”接下来是一阵短促而可怕的声响，姑且算是笑声。“可*我*知道——米拉玛知道，亲爱的——你这下流的小……”
-
-瓦尔考中尉悄悄退了回来。他把名片留在一张桌上，走出门外，带上了门。他按铃叫电梯，等它升上来的时候，闭上了眼睛。有时候，看生活看得太深太切，眼睛也会生出几分倦意。
-
-到了楼下门厅，他用楼内的内线电话打到恩迪科特家。
-
-“我是瓦尔考中尉。”他说。
-
-“奥布赖恩（O’Brian），长官。”
-
-“一切无事？”
-
-“千真万确，无事，长官。”
-
-===Original===
-“Mr. Hollander get there yet?”
-
-“He’s just this minute after arriving, sir. He’s upstairs with Dr. Worth now.”
-
-“Did he identify himself all right?”
-
-“He did that, Lieutenant, with cards and a driver’s licence.”
-
-“Good. I’ll be along in about an hour now. Goodbye.”
-
-He was helped by the bitter wind as he walked east to Broadway. He found a taxi and gave the driver Hollander’s address on East Fifty-second Street. He settled back and closed his eyes. He went to sleep.
-
-===Chinese===
-“霍兰德先生到了吗？”
-
-“这工夫刚到，长官。这会儿正跟沃思医生（Dr. Worth）在楼上呢。”
-
-“他的身份核对清楚了吗？”
-
-“核对清楚了，中尉，有名片，还有驾驶执照。”
-
-“好。我大概过一个钟头就回去。再见。”
-
-他朝东朝百老汇（Broadway）走去，那股刺骨的寒风倒像是在搀着他走。他寻到一辆出租车，把霍兰德在东五十二街（East Fifty-second Street）的住址报给了司机。他往后一靠，合上眼，睡了过去。

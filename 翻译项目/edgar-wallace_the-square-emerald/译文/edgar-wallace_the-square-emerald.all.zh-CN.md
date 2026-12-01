@@ -1,13 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-1. "Nose"—i.e., police informer. ↩︎
-2. Nine months. ↩︎
-
-===Chinese===
-1. "Nose"——即警方线人。 ↩︎
-2. 九个月。 ↩︎
-
 ## I / 第一章
 
 ===Original===
@@ -1109,204 +1099,6 @@ And then the voices ceased, and Peter went back to bed. But it was not until the
 他听到英格尔索恩太太低吼的声音，好像被从睡梦中吵醒了。
 “闭嘴，该死的！要是我上来，就打断你的脖子！”
 然后声音消失了，彼得回到床上。但直到街上关门的声音告诉他早起的工人已经出门时，他才陷入不安的睡眠，梦中一直有一个孩子在哭喊：“我要爸爸！我要爸爸！”
-
-## IX / 第九章
-
-===Original===
-Druze﻿—a woman! It was incredible﻿—almost impossible! Yet that shrewd old man would not have jested with her. She dragged herself up the stairs, her limp body aching for rest, her mind very wide awake and alert.
-Druze a woman! She shook her head helplessly. And then she remembered Lady Raytham's hysterical laughter. "What was Druze to you?" Jane Raytham knew!
-Leslie was too sane, too big, to feel foolish. She stopped on the landing and, leaning heavily on the balustrade, she recalled the hairless face and figure of the portly butler. All her theories must go by the board. A scaffolding must be erected on a new foundation.
-She found Lucretia Brown huddled up in a chair before a dead fire fast asleep. Lucretia had never been trained out of her habit of "waiting up." It was her firm conviction that only this practice of hers saved her mistress from a terrible fate. She woke with a start and came reeling to her feet.
-"Oh, miss!" she gasped. "What time is it?"
-Leslie glanced at the mantelpiece.
-"Three o'clock," she said, "and a fine morning! Why aren't you in bed, you poor, knock-kneed girl?"
-"I'm not knock-kneed, and never was," protested Lucretia. "Three o'clock, miss? What a time!" She shivered. And then, morbidly curious: "Has anything been up, miss?"
-
-===Chinese===
-德鲁兹——是个女人！这太不可思议了——几乎不可能！但那个精明的老头儿不会跟她开玩笑。她拖着疲惫的身躯走上楼梯，酸痛的身体渴望着休息，头脑却格外清醒警觉。
-德鲁兹是个女人！她无奈地摇摇头。这时她想起了雷瑟姆夫人歇斯底里的笑声。"德鲁兹对你算什么？"简·雷瑟姆知道！
-莱斯利心智健全、气量宽宏，不会觉得自己犯蠢。她在楼梯平台上停下脚步，重重倚着栏杆，回忆起那个胖管家光滑无须的面庞和体态。她所有的理论都必须推倒重来。一切都要在新的地基上重建。
-她发现卢克丽霞·布朗（Lucretia Brown）蜷缩在一把椅子上，面前的炉火已灭，她睡得很沉。卢克丽霞从未被训练改掉"熬夜等候"的习惯。她坚信只有这个习惯才能将女主人从可怕的厄运中拯救出来。她猛然惊醒，摇摇晃晃地站起来。
-"哦，小姐！"她喘着粗气。"几点了？"
-莱斯利瞥了一眼壁炉架。
-"三点钟，"她说，"还是个大晴天！你怎么不上床睡觉，可怜的罗圈腿丫头？"
-"我没有罗圈腿，从来没有过，"卢克丽霞反驳道。"三点钟，小姐？好晚了！"她打了个寒颤。接着又病态地好奇起来："出什么事了吗，小姐？"
-
----
-
-===Original===
-"More things are 'up' than will ever come down, I think," replied Leslie, as she dropped into a chair. "There's been a murder."
-"Good Gawd!" said the shocked Lucretia. And then, with pardonable curiosity: "Who done it?"
-"If I knew 'who'd done it,' I'd be a very contented female."
-Leslie stifled a yawn.
-"Run the bath, Lucretia, make me some hot milk, and don't wake me till ten o'clock."
-"If I'm awake then," said Lucretia ominously. "I never see such a place as this. You turn night into day, as the Good Book says﻿—London's a modern Babbyling! Did he have his throat cut?" She returned to the tragedy.
-"No, I'm sorry to disappoint you; but it was quite ghastly enough."
-She dragged herself to her feet and went to her desk, turning over the letters that had arrived by the night mail. There was one which looked promising. She tore off the end of the envelope, read its contents, and locked the document away in a drawer. Ten minutes later, before Lucretia had run the water from the bath, Leslie Maughan, snug between sheets, was sleeping dreamlessly.
-
-===Chinese===
-"我觉得'出事'的东西太多了，多到收拾不完，"莱斯利说着跌进椅子。"出了命案。"
-"天哪！"卢克丽霞惊呼。接着又带着情有可原的好奇心问："谁干的？"
-"我要是知道'谁干的'，我就是个心满意足的女人了。"
-莱斯利忍住一个哈欠。
-"去放洗澡水，卢克丽霞，给我热杯牛奶，十点之前别叫我。"
-"到时候我能不能醒还不一定呢，"卢克丽霞不祥地预言。"我从没见过这种地方。就像《圣经》说的，你把黑夜变成了白昼——伦敦就是现代的巴比伦（Babylon）！他是被割喉的吗？"她又回到了悲剧上。
-"不是，我很抱歉让你失望了；不过已经够惨的了。"
-她拖着身子站起来走到书桌前，翻看夜间送达的信件。有一封看起来有戏。她撕开信封的一角，读完内容，把文件锁进抽屉。十分钟后，卢克丽霞还没放好洗澡水，莱斯利·莫恩已经舒舒服服钻进被窝，沉沉地睡着了。
-
----
-
-===Original===
-She woke with a dim remembrance of the rattle of teacups and of Lucretia's calling her. Half opening her eyes, she saw the cup by her bedside. She was horribly tired; bed was a warm and luxurious place. She must have dozed, for the sound of voices wakened her.
-Her bedroom led from her sitting-room, and the door was half-open. Two people were speaking﻿—Lucretia and somebody else whose voice was familiar.
-"I will wait. Please don't wake Miss Maughan specially for me."
-Leslie sat up in bed. Through the closing door which the maid was jealously guarding, she saw the big, straight figure of a woman. Lady Raytham! In an instant she was out of bed, thrust her feet into slippers, and pulled her dressing-gown about her. She stopped only at the mirror to brush back her hair.
-
-===Chinese===
-她醒来时隐约记得茶杯碰撞的声响和卢克丽霞的呼唤。半睁开眼睛，她看见床头柜上放着茶杯。她累极了；床铺温暖而舒适。她一定是打了个盹，因为说话声把她吵醒了。
-她的卧室与起居室相连，房门半开着。两个人在说话——卢克丽霞和另一个声音很熟悉的人。
-"我等着就好。请不要特意叫醒莫恩小姐。"
-莱斯利在床上坐起身。透过被女仆小心守护着正在关上的门缝，她看到一个高大挺拔的女人身影。雷瑟姆夫人！她瞬间翻身下床，把脚塞进拖鞋，披上晨袍。只在镜子前停下脚步梳了梳头发。
-
----
-
-===Original===
-Lady Raytham was standing in the middle of the study, a bright coal fire was burning, and the room, at that early hour of the morning, had a special attraction for its young owner. But Jane Raytham's presence seemed, for some unaccountable reason, to lend it a new distinction, as a great bunch of Easter lilies or a bowl of narcissus might have done.
-"Good morning. I'm sorry to be so early. I hope I did not disturb you."
-She was polite, almost frigidly so, and Leslie could only look at her in wonder. All the evidence of distress and terror that had marked her face on the night before had vanished﻿—all except that dark tint under the eyes.
-"Won't you sit down? Have you had breakfast?" asked Leslie practically.
-Lady Raytham shook her head.
-"Please don't bother about me; I have plenty of time and can wait," she said.
-There was a certain resentful admiration in her gaze; she was thinking how few women of her acquaintance were presentable at such an hour and in such circumstances. She had never seen Leslie Maughan in the daytime before, and not only did she stand the test of the cruel morning light, but she looked even prettier. She liked the poise of the girl and the readiness with which she accepted this sensible suggestion and disappeared into the bathroom, the gawky maid, her arms laden with garments, following. By the time she came out, Lucretia Brown had laid a little table; huge blue coffee cups and china racks bristling with crisp brown toast.
-"No, I couldn't eat, thank you." Lady Raytham shook her head. "I will have some coffee."
-Leslie looked significantly at the door and Lucretia regretfully disappeared.
-
-===Chinese===
-雷瑟姆夫人站在书房中央，炉火明亮，这个清晨时分的房间对年轻的女主人有着特殊的吸引力。但简·雷瑟姆的出现不知为何为房间增添了一种新的格调，就像一大束复活节百合或一盆水仙花可能带来的效果。
-"早上好。抱歉来得这么早。希望没有打扰到您。"
-她彬彬有礼，几乎到了冷淡的地步，莱斯利只能惊讶地看着她。前一晚写在她脸上的所有痛苦和恐惧的痕迹都消失了——只剩下眼底那一抹暗青色。
-"不坐坐吗？吃过早饭了吗？"莱斯利务实地问道。
-雷瑟姆夫人摇了摇头。
-"请不必为我费心；我有的是时间，可以等，"她说。
-她目光中带着某种不情愿的钦佩；她在想，她认识的女人里，有几个能在这种时辰、这种状态下还拿得出手。她以前从未在白天见过莱斯利·莫恩，而莱斯利不仅经受住了刺眼晨光的考验，甚至比晚上更漂亮。她欣赏这女孩的沉稳，也欣赏她爽快地接受这个合理建议，消失在浴室里，身后跟着那个笨手笨脚、怀里抱着一堆衣服的女仆。等莱斯利出来时，卢克丽霞·布朗已经摆好了一张小桌子；巨大的蓝色咖啡杯，瓷杯架上插满了酥脆的棕色烤面包片。
-"不了，我吃不下，谢谢。"雷瑟姆夫人摇摇头。"来杯咖啡就好。"
-莱斯利意味深长地看了一眼门口，卢克丽霞遗憾地退了出去。
-
----
-
-===Original===
-"Yes, I slept," said Jane Raytham listlessly. "I don't know how or why, but I did. I suppose I just couldn't sleep any more. There is nothing about the murder in the newspapers."
-Leslie made a mental calculation.
-"There wouldn't be; it will be in the evening press. I know all about Druze."
-"You know﻿—about her?" Jane Raytham looked at her steadily.
-"What was her name?" asked Leslie, but the other woman shook her head.
-"I don't know; she was always Druze to me."
-"Did your husband know﻿—"
-"That she was a woman?" She shook her head. "No. Poor Raytham! He'd have had a fit! But then, he never notices anything."
-
-===Chinese===
-"是的，我睡着了，"简·雷瑟姆无精打采地说。"我不知道怎么睡着的，也不知道为什么，但我确实睡着了。我大概是实在撑不住了。报纸上没有关于谋杀案的报道。"
-莱斯利在心里算了算。
-"不会有；晚报才会登。我全都知道了——关于德鲁兹。"
-"你知道——关于她？"简·雷瑟姆定定地看着她。
-"她叫什么名字？"莱斯利问，但对方摇了摇头。
-"我不知道；我一直叫她德鲁兹。"
-"你丈夫知道吗——"
-"她是个女人？"她摇摇头。"不知道。可怜的雷瑟姆！他要是知道了非得犯心脏病不可！不过话说回来，他什么都没注意到。"
-
----
-
-===Original===
-She had married the first Baron Raytham when he was a little over fifty, bachelor-minded, a man of set habits, who had found himself most unexpectedly a Benedict and was a little aghast at the discovery. For the greater part of a year he had striven to be the model husband, and had been something of a bore. The domestic habit was foreign to him. Society and all its dainty etceteras he loathed. Before the end of the first year of their married life, he had given up all attempt to interest himself in the new complexities which marriage had brought. Thereafter he devoted his energies and thoughts to his concession; his boards of directors, balance-sheets, and all the precious things which were life to him, and Jane Raytham was left very much to her own devices.
-"My husband is very seldom in London﻿—probably not two months a year. He has"﻿—she hesitated﻿—"other interests."
-Very wisely, Leslie did not pursue the subject. She, too, had heard that Lord Raytham had carried into married life a loose string or two that were substantially attached and which he was unwilling or unable to drop. Leslie was too versed in the ways of the world to be shocked at this; too sophisticated to be anything but mildly amused at the inefficiency of man, who finds it so easy to get rid of a wife and so difficult to discharge a mistress.
-
-===Chinese===
-她在第一位雷瑟姆男爵（Baron Raytham）五十出头时嫁给了他。他是个心思不定的单身汉，习惯固定的生活方式，却意外地发现自己竟然结了婚，对此有点惊惶。整整大半年，他努力做个模范丈夫，结果颇为令人厌烦。家庭生活对他来说是陌生的。社交场及所有精致的繁文缛节他都厌恶。结婚不到一年，他就放弃了对婚姻带来的一切新复杂事物的关注。此后他把精力和心思都投入到他的特许经营权上；他的董事会、资产负债表，以及所有对他而言就是生命的东西，简·雷瑟姆就这样被丢在一边，自生自灭。
-"我丈夫很少在伦敦——大概一年待不上两个月。他有"——她犹豫了一下——"别的兴趣。"
-莱斯利非常明智地没有追问。她也听说雷瑟姆勋爵带进婚姻的那几根松散的线实际上还牢牢系着，他既不愿也不能斩断。莱斯利深谙世故，对此不会大惊小怪；她太老练了，对男人这种无能只能淡淡一笑——他们发现甩掉妻子如此容易，遣散情妇却如此困难。
-
----
-
-===Original===
-"Your name is Leslie, isn't it?" And, when she nodded: "I wonder if you would mind my 'Leslie-ing' you? You're not so formidable as I thought. I﻿—I rather like you. My name is Jane﻿—if you ever feel friendly enough to 'Jane' me﻿—I've been abominably rude to you, but now I've come to ask you for favours."
-Leslie laughed.
-"I owe you an apology," she said and the other woman was quick to see her meaning.
-"About Druze? It would be a beastly idea, only﻿—women are such queer fools, aren't they? You can hardly pick up a Sunday newspaper that specializes in such matters without having proof of these strange﻿—mésalliances. No, I knew Druze was a woman; that made everything so hideous. It besmirched me, made me cringe when I thought of it﻿—I wonder if you will believe me when I say that that was almost my heaviest cross﻿—almost."
-"What was really the heaviest?" asked Leslie quietly.
-Lady Raytham fetched a long sigh and looked out of the window.
-"I don't know﻿—it is rather difficult to compare these things." And then, quickly: "Of course, I know now which is the heaviest, but that is so new and so crushing that I dare not let myself think about it. Something Druze said to me before she went out; something she told me that froze my blood." She closed her eyes and shuddered, but recovered instantly. "That is why I got my car and went in search of her. She told me a little but not everything, and I had to know! My first thought was﻿—you'll think I'm a hypocrite﻿—that Peter had killed her. If I thought at all! I don't think I cared. I had only one idea in my mind, to find something she had boasted about."
-"Not the necklace?"
-Jane Raytham smiled contemptuously.
-"The necklace! As if I cared for that. I'm making a clean breast of everything﻿—up to a point. The necklace you saw at the house last night﻿—"
-"Was a copy; I know that," said Leslie quietly. "An exact replica of the real emerald chain, and valueless! When you didn't bother to put it back in the safe, I guessed."
-
-===Chinese===
-"你的名字是莱斯利，对吗？"看到她点头，又说："你介意我直呼你莱斯利吗？你没有我想象的那么可怕。我——我还挺喜欢你的。我叫简——如果你觉得够亲近了，也可以叫我简——我之前对你非常失礼，但现在我是来求你帮忙的。"
-莱斯利笑了。
-"我欠你一个道歉，"她说。对方立刻明白了她的意思。
-"关于德鲁兹？那想法真是糟透了，不过——女人就是这么奇怪的傻瓜，不是吗？你随便拿起一份专登这类事情的周日报纸，都能看到这些奇怪的——门不当户不对的关系。不，我知道德鲁兹是个女人；这让一切变得如此丑恶。它玷污了我，一想到它我就浑身不自在——我不知道你信不信，但这几乎是我最沉重的包袱——几乎是。"
-"最沉重的包袱究竟是什么？"莱斯利平静地问。
-雷瑟姆夫人长长叹了口气，望向窗外。
-"我不知道——这些东西很难比较。"接着又很快说："当然，我现在知道哪件事最沉重了，但那太新、太沉重了，我不敢让自己去想。德鲁兹出门前跟我说了一些话；她告诉我的一件事让我血液都凝固了。"她闭上眼睛，打了个寒颤，但随即恢复过来。"所以我才开车出去找她。她告诉了我一点，但不是全部，而我必须知道！我第一个念头是——你会觉得我虚伪——是彼得杀了她。我到底有没有想清楚？我觉得我根本不在乎。我脑子里只有一个念头，就是找到她吹嘘过的那样东西。"
-"不是那条项链吧？"
-简·雷瑟姆轻蔑地笑了。
-"项链！好像我在乎似的。我把一切都坦白了——到目前为止。你昨晚在我家看到的那条项链——"
-"是复制品；我知道，"莱斯利平静地说。"是真正的绿宝石项链的完美仿品，一文不值！当你懒得把它放回保险柜时，我就猜到了。"
-
----
-
-===Original===
-Eye met eye, each striving to read the other's thoughts.
-"What else did you guess?" asked Jane Raytham, after a long silence, and then: "No, no, don't tell me. I want to feel that nobody knows that﻿—nobody! You will tell me that I am trying to create a fool's paradise myself, and I'm a moral coward﻿—I wonder if I am?" And then, obliquely: "Have you seen Peter?"
-"I saw him last night, yes. He knew nothing about the murder﻿—not so much as you," said Leslie.
-The woman ignored this challenge.
-"I wonder how much you do know, Leslie?"
-It was a strain to ask the question. Even as she had her reservations, so also had Leslie Maughan. The truth must come from Jane Raytham or not be truth at all.
-"I know you were being blackmailed; that the necklace you gave was part of the price; the twenty thousand pounds, which I imagine was all you could raise in cash, was the other part. I guess also that Druze was a blackmailer. Am I right?"
-Jane nodded; there was a perceptible brightening of her face as though, fearing to hear worse, she was experiencing relief at the limitation of the girl's knowledge.
-"How long have you been paying?"
-She did not answer, and Leslie repeated the question.
-"I don't know. Quite a long time."
-Another silence. The truth was not to come yet, then: only a measure of it.
-"Do you want to tell me any more?" she asked.
-Jane Raytham drooped her head. She wanted to tell﻿—just as much as this frank and friendly girl knew, hoping against hope that the more precious secret would remain with her, and yet almost praying that Leslie Maughan would suddenly drag forth the grisly skeleton and expose it to her eyes.
-"Yes﻿—I want to, terribly! But I shan't. I can't bring myself to put things into words. And I want your help﻿—how badly I need it! But, my dear, you're police, part of the machinery of Scotland Yard. I've told you too much already. I shall be living in a flutter of fear all day﻿—"
-"I'm Leslie Maughan in this flat," said Leslie, smiling. "Just a sort of little sister of the human race! But I'll warn you that I am determined, as far as I can, to find the murderer of that wretched woman. Short of that information you can tell me anything."
-Jane shook her head ruefully.
-"I don't know who killed Druze. I will not swear that, but I will tell you on my word I don't know; I do not even suspect. Anita wanted to know. I called on her this morning; she is like a woman distraught. I never knew she felt so deeply; the police have been there to inquire whether Druze called. I suppose you told them last night what I had told you. Poor Anita! She was terribly fond of Druze, who was once in her service. She always contended that he hadn't been and talked about him as though he were the merest stranger. But that, I think, was her pride﻿—she hated the thought that she had ever been so poverty-stricken that she was obliged to let him go﻿—her, I mean: the habit of years takes a lot of breaking. I have thought of Druze as a man and spoken of him as a man so long that it is difficult to get out of the trick."
-"One question I want to ask you, Lady﻿—Jane, I'd better call you. It will be almost as difficult a habit to get into. Did Druze forge Lord Everreed's name, as Peter Dawlish thinks he did?"
-Jane Raytham shook her head.
-"That is impossible," she said simply.
-"Why impossible?"
-The answer took Leslie Maughan's breath away.
-"Because she could not read or write!"
-
-===Chinese===
-四目相对，各自试图读取对方的心思。
-"你还猜到了什么？"简·雷瑟姆在漫长的沉默后问道，接着又说："不，不，别告诉我。我要觉得没有人知道那件事——没有人！你会说我在自欺欺人，我是个懦夫——我是吗？"然后又旁敲侧击地问："你见过彼得了吗？"
-"昨晚见了，他对此案一无所知——还不如你知道得多，"莱斯利说。
-这个女人没有理会这个试探。
-"莱斯利，我很好奇你到底知道多少？"
-这个问题让她很紧张。正如她自己有所保留一样，莱斯利·莫恩同样如此。真相必须由简·雷瑟姆亲口说出来，否则就不是真相。
-"我知道你被敲诈了；你交出的项链是代价的一部分；两万英镑——我猜是你能凑到的全部现金——是另一部分。我还猜德鲁兹是个敲诈者。对吗？"
-简点了点头；她的脸色明显亮了起来，仿佛害怕听到更糟的事情，却因对方知道的仅限于此而松了口气。
-"你付了多久？"
-她没有回答，莱斯利重复了一遍问题。
-"我不知道。很久了。"
-又是一阵沉默。看来真相还不会全盘托出，只能透露一部分。
-"你还想告诉我更多吗？"她问。
-简·雷瑟姆低下了头。她想说——和这个坦率友善的女孩知道的一样多，她抱着一线希望，盼着更珍贵的秘密能留在自己心中，但又几乎在祈祷莱斯利·莫恩能突然拽出那具可怕的骷髅，暴露在她眼前。
-"是的——我特别想！但我不能。我没法让自己把那些话说出来。而且我需要你的帮助——我多么需要啊！但是，亲爱的，你是警察，是苏格兰场机器的一部分。我已经告诉你太多了。我会一整天生活在恐惧的颤抖中——"
-"在这间公寓里，我是莱斯利·莫恩，"莱斯利微笑着说。"只是人世间的一个小妹妹！但我警告你，我决心尽我所能查出那个可怜女人的凶手。只要不是这件事，你什么都可以告诉我。"
-简遗憾地摇了摇头。
-"我不知道谁杀了德鲁兹。我不会发誓说不知道，但我可以向你保证我真的不知道；我甚至没有怀疑任何人。安妮塔想知道。我今早去看了她；她像个失魂落魄的女人。我从不知道她感情如此深；警察去过她那里询问德鲁兹是否造访过。我猜你昨晚把我说的告诉他们了。可怜的安妮塔！她非常喜爱德鲁兹，德鲁兹曾经是她的仆人。她总是矢口否认，谈论他时仿佛他是个完全的陌生人。但那我想是出于她的自尊——她恨自己曾经穷困潦倒到不得不放他走——我是说放走她自己：多年的习惯很难改掉。我把德鲁兹想成男人、叫他男人太久了，很难改掉这个习惯。"
-"我想问你一个问题，雷——简，我最好这样叫你。这也几乎是个难以养成的习惯。德鲁兹有没有伪造埃弗里德勋爵（Lord Everreed）的签名，像彼得·道利什（Peter Dawlish）认为的那样？"
-简·雷瑟姆摇了摇头。
-"那不可能，"她简单地说。
-"为什么不可能？"
-这个回答让莱斯利·莫恩倒吸一口凉气。
-"因为她根本不识字！"
 
 ## V / 第五章
 
@@ -2943,6 +2735,204 @@ The door slammed on her; before she recovered from her stupor she heard the ratt
 "那个叫亚瑟（Arthur）或安东尼（Anthony）的德鲁兹——反正他用过各种名字——是个女人！"
 
 门在她面前砰地关上；她还没从震惊中回过神来，就听到了出租车驶离时嘎嘎的声响。
+
+## IX / 第九章
+
+===Original===
+Druze﻿—a woman! It was incredible﻿—almost impossible! Yet that shrewd old man would not have jested with her. She dragged herself up the stairs, her limp body aching for rest, her mind very wide awake and alert.
+Druze a woman! She shook her head helplessly. And then she remembered Lady Raytham's hysterical laughter. "What was Druze to you?" Jane Raytham knew!
+Leslie was too sane, too big, to feel foolish. She stopped on the landing and, leaning heavily on the balustrade, she recalled the hairless face and figure of the portly butler. All her theories must go by the board. A scaffolding must be erected on a new foundation.
+She found Lucretia Brown huddled up in a chair before a dead fire fast asleep. Lucretia had never been trained out of her habit of "waiting up." It was her firm conviction that only this practice of hers saved her mistress from a terrible fate. She woke with a start and came reeling to her feet.
+"Oh, miss!" she gasped. "What time is it?"
+Leslie glanced at the mantelpiece.
+"Three o'clock," she said, "and a fine morning! Why aren't you in bed, you poor, knock-kneed girl?"
+"I'm not knock-kneed, and never was," protested Lucretia. "Three o'clock, miss? What a time!" She shivered. And then, morbidly curious: "Has anything been up, miss?"
+
+===Chinese===
+德鲁兹——是个女人！这太不可思议了——几乎不可能！但那个精明的老头儿不会跟她开玩笑。她拖着疲惫的身躯走上楼梯，酸痛的身体渴望着休息，头脑却格外清醒警觉。
+德鲁兹是个女人！她无奈地摇摇头。这时她想起了雷瑟姆夫人歇斯底里的笑声。"德鲁兹对你算什么？"简·雷瑟姆知道！
+莱斯利心智健全、气量宽宏，不会觉得自己犯蠢。她在楼梯平台上停下脚步，重重倚着栏杆，回忆起那个胖管家光滑无须的面庞和体态。她所有的理论都必须推倒重来。一切都要在新的地基上重建。
+她发现卢克丽霞·布朗（Lucretia Brown）蜷缩在一把椅子上，面前的炉火已灭，她睡得很沉。卢克丽霞从未被训练改掉"熬夜等候"的习惯。她坚信只有这个习惯才能将女主人从可怕的厄运中拯救出来。她猛然惊醒，摇摇晃晃地站起来。
+"哦，小姐！"她喘着粗气。"几点了？"
+莱斯利瞥了一眼壁炉架。
+"三点钟，"她说，"还是个大晴天！你怎么不上床睡觉，可怜的罗圈腿丫头？"
+"我没有罗圈腿，从来没有过，"卢克丽霞反驳道。"三点钟，小姐？好晚了！"她打了个寒颤。接着又病态地好奇起来："出什么事了吗，小姐？"
+
+---
+
+===Original===
+"More things are 'up' than will ever come down, I think," replied Leslie, as she dropped into a chair. "There's been a murder."
+"Good Gawd!" said the shocked Lucretia. And then, with pardonable curiosity: "Who done it?"
+"If I knew 'who'd done it,' I'd be a very contented female."
+Leslie stifled a yawn.
+"Run the bath, Lucretia, make me some hot milk, and don't wake me till ten o'clock."
+"If I'm awake then," said Lucretia ominously. "I never see such a place as this. You turn night into day, as the Good Book says﻿—London's a modern Babbyling! Did he have his throat cut?" She returned to the tragedy.
+"No, I'm sorry to disappoint you; but it was quite ghastly enough."
+She dragged herself to her feet and went to her desk, turning over the letters that had arrived by the night mail. There was one which looked promising. She tore off the end of the envelope, read its contents, and locked the document away in a drawer. Ten minutes later, before Lucretia had run the water from the bath, Leslie Maughan, snug between sheets, was sleeping dreamlessly.
+
+===Chinese===
+"我觉得'出事'的东西太多了，多到收拾不完，"莱斯利说着跌进椅子。"出了命案。"
+"天哪！"卢克丽霞惊呼。接着又带着情有可原的好奇心问："谁干的？"
+"我要是知道'谁干的'，我就是个心满意足的女人了。"
+莱斯利忍住一个哈欠。
+"去放洗澡水，卢克丽霞，给我热杯牛奶，十点之前别叫我。"
+"到时候我能不能醒还不一定呢，"卢克丽霞不祥地预言。"我从没见过这种地方。就像《圣经》说的，你把黑夜变成了白昼——伦敦就是现代的巴比伦（Babylon）！他是被割喉的吗？"她又回到了悲剧上。
+"不是，我很抱歉让你失望了；不过已经够惨的了。"
+她拖着身子站起来走到书桌前，翻看夜间送达的信件。有一封看起来有戏。她撕开信封的一角，读完内容，把文件锁进抽屉。十分钟后，卢克丽霞还没放好洗澡水，莱斯利·莫恩已经舒舒服服钻进被窝，沉沉地睡着了。
+
+---
+
+===Original===
+She woke with a dim remembrance of the rattle of teacups and of Lucretia's calling her. Half opening her eyes, she saw the cup by her bedside. She was horribly tired; bed was a warm and luxurious place. She must have dozed, for the sound of voices wakened her.
+Her bedroom led from her sitting-room, and the door was half-open. Two people were speaking﻿—Lucretia and somebody else whose voice was familiar.
+"I will wait. Please don't wake Miss Maughan specially for me."
+Leslie sat up in bed. Through the closing door which the maid was jealously guarding, she saw the big, straight figure of a woman. Lady Raytham! In an instant she was out of bed, thrust her feet into slippers, and pulled her dressing-gown about her. She stopped only at the mirror to brush back her hair.
+
+===Chinese===
+她醒来时隐约记得茶杯碰撞的声响和卢克丽霞的呼唤。半睁开眼睛，她看见床头柜上放着茶杯。她累极了；床铺温暖而舒适。她一定是打了个盹，因为说话声把她吵醒了。
+她的卧室与起居室相连，房门半开着。两个人在说话——卢克丽霞和另一个声音很熟悉的人。
+"我等着就好。请不要特意叫醒莫恩小姐。"
+莱斯利在床上坐起身。透过被女仆小心守护着正在关上的门缝，她看到一个高大挺拔的女人身影。雷瑟姆夫人！她瞬间翻身下床，把脚塞进拖鞋，披上晨袍。只在镜子前停下脚步梳了梳头发。
+
+---
+
+===Original===
+Lady Raytham was standing in the middle of the study, a bright coal fire was burning, and the room, at that early hour of the morning, had a special attraction for its young owner. But Jane Raytham's presence seemed, for some unaccountable reason, to lend it a new distinction, as a great bunch of Easter lilies or a bowl of narcissus might have done.
+"Good morning. I'm sorry to be so early. I hope I did not disturb you."
+She was polite, almost frigidly so, and Leslie could only look at her in wonder. All the evidence of distress and terror that had marked her face on the night before had vanished﻿—all except that dark tint under the eyes.
+"Won't you sit down? Have you had breakfast?" asked Leslie practically.
+Lady Raytham shook her head.
+"Please don't bother about me; I have plenty of time and can wait," she said.
+There was a certain resentful admiration in her gaze; she was thinking how few women of her acquaintance were presentable at such an hour and in such circumstances. She had never seen Leslie Maughan in the daytime before, and not only did she stand the test of the cruel morning light, but she looked even prettier. She liked the poise of the girl and the readiness with which she accepted this sensible suggestion and disappeared into the bathroom, the gawky maid, her arms laden with garments, following. By the time she came out, Lucretia Brown had laid a little table; huge blue coffee cups and china racks bristling with crisp brown toast.
+"No, I couldn't eat, thank you." Lady Raytham shook her head. "I will have some coffee."
+Leslie looked significantly at the door and Lucretia regretfully disappeared.
+
+===Chinese===
+雷瑟姆夫人站在书房中央，炉火明亮，这个清晨时分的房间对年轻的女主人有着特殊的吸引力。但简·雷瑟姆的出现不知为何为房间增添了一种新的格调，就像一大束复活节百合或一盆水仙花可能带来的效果。
+"早上好。抱歉来得这么早。希望没有打扰到您。"
+她彬彬有礼，几乎到了冷淡的地步，莱斯利只能惊讶地看着她。前一晚写在她脸上的所有痛苦和恐惧的痕迹都消失了——只剩下眼底那一抹暗青色。
+"不坐坐吗？吃过早饭了吗？"莱斯利务实地问道。
+雷瑟姆夫人摇了摇头。
+"请不必为我费心；我有的是时间，可以等，"她说。
+她目光中带着某种不情愿的钦佩；她在想，她认识的女人里，有几个能在这种时辰、这种状态下还拿得出手。她以前从未在白天见过莱斯利·莫恩，而莱斯利不仅经受住了刺眼晨光的考验，甚至比晚上更漂亮。她欣赏这女孩的沉稳，也欣赏她爽快地接受这个合理建议，消失在浴室里，身后跟着那个笨手笨脚、怀里抱着一堆衣服的女仆。等莱斯利出来时，卢克丽霞·布朗已经摆好了一张小桌子；巨大的蓝色咖啡杯，瓷杯架上插满了酥脆的棕色烤面包片。
+"不了，我吃不下，谢谢。"雷瑟姆夫人摇摇头。"来杯咖啡就好。"
+莱斯利意味深长地看了一眼门口，卢克丽霞遗憾地退了出去。
+
+---
+
+===Original===
+"Yes, I slept," said Jane Raytham listlessly. "I don't know how or why, but I did. I suppose I just couldn't sleep any more. There is nothing about the murder in the newspapers."
+Leslie made a mental calculation.
+"There wouldn't be; it will be in the evening press. I know all about Druze."
+"You know﻿—about her?" Jane Raytham looked at her steadily.
+"What was her name?" asked Leslie, but the other woman shook her head.
+"I don't know; she was always Druze to me."
+"Did your husband know﻿—"
+"That she was a woman?" She shook her head. "No. Poor Raytham! He'd have had a fit! But then, he never notices anything."
+
+===Chinese===
+"是的，我睡着了，"简·雷瑟姆无精打采地说。"我不知道怎么睡着的，也不知道为什么，但我确实睡着了。我大概是实在撑不住了。报纸上没有关于谋杀案的报道。"
+莱斯利在心里算了算。
+"不会有；晚报才会登。我全都知道了——关于德鲁兹。"
+"你知道——关于她？"简·雷瑟姆定定地看着她。
+"她叫什么名字？"莱斯利问，但对方摇了摇头。
+"我不知道；我一直叫她德鲁兹。"
+"你丈夫知道吗——"
+"她是个女人？"她摇摇头。"不知道。可怜的雷瑟姆！他要是知道了非得犯心脏病不可！不过话说回来，他什么都没注意到。"
+
+---
+
+===Original===
+She had married the first Baron Raytham when he was a little over fifty, bachelor-minded, a man of set habits, who had found himself most unexpectedly a Benedict and was a little aghast at the discovery. For the greater part of a year he had striven to be the model husband, and had been something of a bore. The domestic habit was foreign to him. Society and all its dainty etceteras he loathed. Before the end of the first year of their married life, he had given up all attempt to interest himself in the new complexities which marriage had brought. Thereafter he devoted his energies and thoughts to his concession; his boards of directors, balance-sheets, and all the precious things which were life to him, and Jane Raytham was left very much to her own devices.
+"My husband is very seldom in London﻿—probably not two months a year. He has"﻿—she hesitated﻿—"other interests."
+Very wisely, Leslie did not pursue the subject. She, too, had heard that Lord Raytham had carried into married life a loose string or two that were substantially attached and which he was unwilling or unable to drop. Leslie was too versed in the ways of the world to be shocked at this; too sophisticated to be anything but mildly amused at the inefficiency of man, who finds it so easy to get rid of a wife and so difficult to discharge a mistress.
+
+===Chinese===
+她在第一位雷瑟姆男爵（Baron Raytham）五十出头时嫁给了他。他是个心思不定的单身汉，习惯固定的生活方式，却意外地发现自己竟然结了婚，对此有点惊惶。整整大半年，他努力做个模范丈夫，结果颇为令人厌烦。家庭生活对他来说是陌生的。社交场及所有精致的繁文缛节他都厌恶。结婚不到一年，他就放弃了对婚姻带来的一切新复杂事物的关注。此后他把精力和心思都投入到他的特许经营权上；他的董事会、资产负债表，以及所有对他而言就是生命的东西，简·雷瑟姆就这样被丢在一边，自生自灭。
+"我丈夫很少在伦敦——大概一年待不上两个月。他有"——她犹豫了一下——"别的兴趣。"
+莱斯利非常明智地没有追问。她也听说雷瑟姆勋爵带进婚姻的那几根松散的线实际上还牢牢系着，他既不愿也不能斩断。莱斯利深谙世故，对此不会大惊小怪；她太老练了，对男人这种无能只能淡淡一笑——他们发现甩掉妻子如此容易，遣散情妇却如此困难。
+
+---
+
+===Original===
+"Your name is Leslie, isn't it?" And, when she nodded: "I wonder if you would mind my 'Leslie-ing' you? You're not so formidable as I thought. I﻿—I rather like you. My name is Jane﻿—if you ever feel friendly enough to 'Jane' me﻿—I've been abominably rude to you, but now I've come to ask you for favours."
+Leslie laughed.
+"I owe you an apology," she said and the other woman was quick to see her meaning.
+"About Druze? It would be a beastly idea, only﻿—women are such queer fools, aren't they? You can hardly pick up a Sunday newspaper that specializes in such matters without having proof of these strange﻿—mésalliances. No, I knew Druze was a woman; that made everything so hideous. It besmirched me, made me cringe when I thought of it﻿—I wonder if you will believe me when I say that that was almost my heaviest cross﻿—almost."
+"What was really the heaviest?" asked Leslie quietly.
+Lady Raytham fetched a long sigh and looked out of the window.
+"I don't know﻿—it is rather difficult to compare these things." And then, quickly: "Of course, I know now which is the heaviest, but that is so new and so crushing that I dare not let myself think about it. Something Druze said to me before she went out; something she told me that froze my blood." She closed her eyes and shuddered, but recovered instantly. "That is why I got my car and went in search of her. She told me a little but not everything, and I had to know! My first thought was﻿—you'll think I'm a hypocrite﻿—that Peter had killed her. If I thought at all! I don't think I cared. I had only one idea in my mind, to find something she had boasted about."
+"Not the necklace?"
+Jane Raytham smiled contemptuously.
+"The necklace! As if I cared for that. I'm making a clean breast of everything﻿—up to a point. The necklace you saw at the house last night﻿—"
+"Was a copy; I know that," said Leslie quietly. "An exact replica of the real emerald chain, and valueless! When you didn't bother to put it back in the safe, I guessed."
+
+===Chinese===
+"你的名字是莱斯利，对吗？"看到她点头，又说："你介意我直呼你莱斯利吗？你没有我想象的那么可怕。我——我还挺喜欢你的。我叫简——如果你觉得够亲近了，也可以叫我简——我之前对你非常失礼，但现在我是来求你帮忙的。"
+莱斯利笑了。
+"我欠你一个道歉，"她说。对方立刻明白了她的意思。
+"关于德鲁兹？那想法真是糟透了，不过——女人就是这么奇怪的傻瓜，不是吗？你随便拿起一份专登这类事情的周日报纸，都能看到这些奇怪的——门不当户不对的关系。不，我知道德鲁兹是个女人；这让一切变得如此丑恶。它玷污了我，一想到它我就浑身不自在——我不知道你信不信，但这几乎是我最沉重的包袱——几乎是。"
+"最沉重的包袱究竟是什么？"莱斯利平静地问。
+雷瑟姆夫人长长叹了口气，望向窗外。
+"我不知道——这些东西很难比较。"接着又很快说："当然，我现在知道哪件事最沉重了，但那太新、太沉重了，我不敢让自己去想。德鲁兹出门前跟我说了一些话；她告诉我的一件事让我血液都凝固了。"她闭上眼睛，打了个寒颤，但随即恢复过来。"所以我才开车出去找她。她告诉了我一点，但不是全部，而我必须知道！我第一个念头是——你会觉得我虚伪——是彼得杀了她。我到底有没有想清楚？我觉得我根本不在乎。我脑子里只有一个念头，就是找到她吹嘘过的那样东西。"
+"不是那条项链吧？"
+简·雷瑟姆轻蔑地笑了。
+"项链！好像我在乎似的。我把一切都坦白了——到目前为止。你昨晚在我家看到的那条项链——"
+"是复制品；我知道，"莱斯利平静地说。"是真正的绿宝石项链的完美仿品，一文不值！当你懒得把它放回保险柜时，我就猜到了。"
+
+---
+
+===Original===
+Eye met eye, each striving to read the other's thoughts.
+"What else did you guess?" asked Jane Raytham, after a long silence, and then: "No, no, don't tell me. I want to feel that nobody knows that﻿—nobody! You will tell me that I am trying to create a fool's paradise myself, and I'm a moral coward﻿—I wonder if I am?" And then, obliquely: "Have you seen Peter?"
+"I saw him last night, yes. He knew nothing about the murder﻿—not so much as you," said Leslie.
+The woman ignored this challenge.
+"I wonder how much you do know, Leslie?"
+It was a strain to ask the question. Even as she had her reservations, so also had Leslie Maughan. The truth must come from Jane Raytham or not be truth at all.
+"I know you were being blackmailed; that the necklace you gave was part of the price; the twenty thousand pounds, which I imagine was all you could raise in cash, was the other part. I guess also that Druze was a blackmailer. Am I right?"
+Jane nodded; there was a perceptible brightening of her face as though, fearing to hear worse, she was experiencing relief at the limitation of the girl's knowledge.
+"How long have you been paying?"
+She did not answer, and Leslie repeated the question.
+"I don't know. Quite a long time."
+Another silence. The truth was not to come yet, then: only a measure of it.
+"Do you want to tell me any more?" she asked.
+Jane Raytham drooped her head. She wanted to tell﻿—just as much as this frank and friendly girl knew, hoping against hope that the more precious secret would remain with her, and yet almost praying that Leslie Maughan would suddenly drag forth the grisly skeleton and expose it to her eyes.
+"Yes﻿—I want to, terribly! But I shan't. I can't bring myself to put things into words. And I want your help﻿—how badly I need it! But, my dear, you're police, part of the machinery of Scotland Yard. I've told you too much already. I shall be living in a flutter of fear all day﻿—"
+"I'm Leslie Maughan in this flat," said Leslie, smiling. "Just a sort of little sister of the human race! But I'll warn you that I am determined, as far as I can, to find the murderer of that wretched woman. Short of that information you can tell me anything."
+Jane shook her head ruefully.
+"I don't know who killed Druze. I will not swear that, but I will tell you on my word I don't know; I do not even suspect. Anita wanted to know. I called on her this morning; she is like a woman distraught. I never knew she felt so deeply; the police have been there to inquire whether Druze called. I suppose you told them last night what I had told you. Poor Anita! She was terribly fond of Druze, who was once in her service. She always contended that he hadn't been and talked about him as though he were the merest stranger. But that, I think, was her pride﻿—she hated the thought that she had ever been so poverty-stricken that she was obliged to let him go﻿—her, I mean: the habit of years takes a lot of breaking. I have thought of Druze as a man and spoken of him as a man so long that it is difficult to get out of the trick."
+"One question I want to ask you, Lady﻿—Jane, I'd better call you. It will be almost as difficult a habit to get into. Did Druze forge Lord Everreed's name, as Peter Dawlish thinks he did?"
+Jane Raytham shook her head.
+"That is impossible," she said simply.
+"Why impossible?"
+The answer took Leslie Maughan's breath away.
+"Because she could not read or write!"
+
+===Chinese===
+四目相对，各自试图读取对方的心思。
+"你还猜到了什么？"简·雷瑟姆在漫长的沉默后问道，接着又说："不，不，别告诉我。我要觉得没有人知道那件事——没有人！你会说我在自欺欺人，我是个懦夫——我是吗？"然后又旁敲侧击地问："你见过彼得了吗？"
+"昨晚见了，他对此案一无所知——还不如你知道得多，"莱斯利说。
+这个女人没有理会这个试探。
+"莱斯利，我很好奇你到底知道多少？"
+这个问题让她很紧张。正如她自己有所保留一样，莱斯利·莫恩同样如此。真相必须由简·雷瑟姆亲口说出来，否则就不是真相。
+"我知道你被敲诈了；你交出的项链是代价的一部分；两万英镑——我猜是你能凑到的全部现金——是另一部分。我还猜德鲁兹是个敲诈者。对吗？"
+简点了点头；她的脸色明显亮了起来，仿佛害怕听到更糟的事情，却因对方知道的仅限于此而松了口气。
+"你付了多久？"
+她没有回答，莱斯利重复了一遍问题。
+"我不知道。很久了。"
+又是一阵沉默。看来真相还不会全盘托出，只能透露一部分。
+"你还想告诉我更多吗？"她问。
+简·雷瑟姆低下了头。她想说——和这个坦率友善的女孩知道的一样多，她抱着一线希望，盼着更珍贵的秘密能留在自己心中，但又几乎在祈祷莱斯利·莫恩能突然拽出那具可怕的骷髅，暴露在她眼前。
+"是的——我特别想！但我不能。我没法让自己把那些话说出来。而且我需要你的帮助——我多么需要啊！但是，亲爱的，你是警察，是苏格兰场机器的一部分。我已经告诉你太多了。我会一整天生活在恐惧的颤抖中——"
+"在这间公寓里，我是莱斯利·莫恩，"莱斯利微笑着说。"只是人世间的一个小妹妹！但我警告你，我决心尽我所能查出那个可怜女人的凶手。只要不是这件事，你什么都可以告诉我。"
+简遗憾地摇了摇头。
+"我不知道谁杀了德鲁兹。我不会发誓说不知道，但我可以向你保证我真的不知道；我甚至没有怀疑任何人。安妮塔想知道。我今早去看了她；她像个失魂落魄的女人。我从不知道她感情如此深；警察去过她那里询问德鲁兹是否造访过。我猜你昨晚把我说的告诉他们了。可怜的安妮塔！她非常喜爱德鲁兹，德鲁兹曾经是她的仆人。她总是矢口否认，谈论他时仿佛他是个完全的陌生人。但那我想是出于她的自尊——她恨自己曾经穷困潦倒到不得不放他走——我是说放走她自己：多年的习惯很难改掉。我把德鲁兹想成男人、叫他男人太久了，很难改掉这个习惯。"
+"我想问你一个问题，雷——简，我最好这样叫你。这也几乎是个难以养成的习惯。德鲁兹有没有伪造埃弗里德勋爵（Lord Everreed）的签名，像彼得·道利什（Peter Dawlish）认为的那样？"
+简·雷瑟姆摇了摇头。
+"那不可能，"她简单地说。
+"为什么不可能？"
+这个回答让莱斯利·莫恩倒吸一口凉气。
+"因为她根本不识字！"
 
 ## X / 第十章
 
@@ -5635,216 +5625,6 @@ Leslie shook her head.
 
 "她不需要第二份了，"她说。
 
-## XIX / 第十九章
-
-===Original===
-As the car moved off, a man came running across the road, stepped lightly on to the footboard, and wriggled his way to a place beside the driver. The car was held up outside the Hippodrome, but only for a few seconds, and then, turning, it sped wheezily along Coventry Street. They had a good crossing of Piccadilly Circus, and a few seconds later they had struck the gloom of lower Piccadilly and had turned into Hyde Park.
-Leslie had a glimpse now of the faces of her captors; yellow, with that Oriental slant of the eye which is common to the Chinese and Japanese. Here the likeness ended; their faces lacked the intelligence of the people of the island kingdoms.
-Javanese, of course. How stupid she had been not to have realized that from the first! Anita Bellini had lived in Java for many years. And then she remembered Peter's words. She understood the chained door because of the attack that had been made on her flat. Anita's bodyguard had been engaged elsewhere; she had need of chains to protect her house in their absence.
-Who was Diga Nagara? It sounded familiar. It was one of those colourable figures in history that even the skimming student retains as a fluttering rag of memory. Some Javanese god, perhaps.
-"Who is Diga Nagara?" she asked suddenly.
-She heard the men draw in their breath as though they were shocked.
-"The Prince, the Great One," said the man on her left after a while. He spoke in a low, awestricken voice. "He who is not dead, though the Dutchmen think he is."
-
-===Chinese===
-车子刚开动，一个男人便横穿马路跑过来，轻巧地踏上脚踏板，扭身挤到司机旁边的座位上。车子在希波德罗姆（Hippodrome）外被拦了一下，但只耽搁了几秒钟，随后便拐弯驶上了考文垂街（Coventry Street），呼呼地疾驰而去。他们顺利通过了皮卡迪利广场（Piccadilly Circus），几秒钟后便陷入了下皮卡迪利的阴暗，拐进了海德公园（Hyde Park）。
-莱斯利这才有机会看清绑架者们的面孔；黄皮肤，眼睛带有东方人特有的斜度，这在中国人和日本人身上很常见。相似之处仅此而已；他们脸上缺少岛国人民的精明气质。
-当然是爪哇人。她多蠢啊，居然一开始没想到！安妮塔·贝里尼在爪哇住了很多年。接着她想起了彼得的话。她明白了门上铁链的原因——有人袭击过她的公寓。安妮塔的保镖当时都在别处；她需要铁链来在保镖不在时保护自己的房子。
-迪加·纳加拉（Diga Nagara）是谁？听起来很耳熟。那是历史中某个模模糊糊的人物，即使浮光掠影的学生也会在记忆中留下一片飘动的碎片。也许是个爪哇神灵。
-"迪加·纳加拉是谁？"她突然问道。
-她听到那些人倒吸一口气，仿佛受到了震动。
-"王子，伟大的人物，"过了一会儿，左边的男人开口了。他压低声音，语气敬畏。"他没有死，尽管荷兰人以为他死了。"
-
----
-
-===Original===
-"Dutchmen?" Of course, Java was a Dutch possession. She wished now she had made a study of the Malaysian States, and knew just what was entailed by an inclusion in the harem of this prince who was dead and yet not dead.
-The car slipped across Hammersmith Bridge, and, after a few minutes, she could identify the spot where the body of Druze had been found. They were going to Wimbledon, then﻿—to Anita's grisly house.
-The machine came to a stop before the door of May Towers, and she hurried up the steps. She had not reached the top before the door was opened. No light showed in the hall, and she heard the door clang behind her and a chain rattle as it was fastened, and her courage almost deserted her. Somebody flashed the light of a hand-lamp; she saw the wide, heavily carpeted stairs.
-"Go up," said her conductor, his hand still on her arm, and she obeyed.
-The stairs turned and they reached a wide landing. Somebody knocked at a door, and a voice which she recognized as Anita's said:
-"Come in."
-The man who had knocked pushed the door open wide. She had a glimpse of a lofty wall, hidden by a black curtain, which was covered with curious designs in gold threadwork. The room was filled with an unearthly greenish light; the hand of the gaoler fell from her arm; she walked into the room alone, and the door closed behind her.
-
-===Chinese===
-"荷兰人？"当然，爪哇是荷兰的属地。她真希望自己曾研究过马来诸邦，清楚地知道被纳入这个死而未死的王子的后宫意味着什么。
-车子驶过哈默史密斯桥（Hammersmith Bridge），几分钟后，她辨认出了发现德鲁兹尸体的地点。他们是要去温布尔登（Wimbledon）——去安妮塔那座阴森的房子。
-车子在五月塔（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
-"上去，"押送她的男人说，手仍然抓着她的胳膊，她照办了。
-楼梯拐了个弯，他们来到一个宽敞的平台。有人敲了敲门，一个声音——她听出是安妮塔——说：
-"进来。"
-敲门的男人把门推开。她瞥见一堵高墙，被一幅黑帘遮着，帘子上绣着奇特的金线图案。房间里弥漫着诡异的绿色光线；看守的手从她胳膊上松开；她独自走进房间，门在身后关上了。
-
----
-
-===Original===
-It was a long and ill-proportioned salon. With the exception of a divan at the far end and a low table near by, it was bare of furniture. The carpet underfoot was either purple or black; in the queer light of two green lamps that burnt on either side of the settee, it was impossible to distinguish its colour.
-Anita Bellini sat cross-legged on the divan, horribly suggestive of some repellent and grotesque idol, in her golden frock. Her massive arms were smothered from wrist to elbow with glittering bracelets. Three ropes of pearls hung about her strong neck, and every time her hands moved they sparkled and scintillated brilliantly. A long ebony cigarette-holder was between her lips; that immovable monocle of hers gleamed greenly.
-"Come along, Maughan; sit here." She pointed to the floor, and, black against black, invisible from where she had paused when she had enter the room, Leslie saw a heap of cushions.
-She sat obediently, looking up into the coarse face. So they sat surveying one another for a space, and then, flicking the ash from her cigarette, Anita Bellini spoke.
-"You have brains, I suppose?"
-"I suppose so," said Leslie coolly.
-"Sufficient brains to know that I wouldn't take the risk of bringing you here﻿—abducting is the word, I think﻿—unless my position were rather desperate. I'd have killed you last night, but that would have been a fatal mistake. You are much more useful to me alive."
-Leslie smiled faintly.
-"Which sounds like a line from a melodrama," she said.
-To this Anita made no reply.
-
-===Chinese===
-这是一间狭长的、比例失调的大厅。除了尽头的一张长沙发和旁边一张矮桌，房间里没有别的家具。脚下的地毯不是紫色就是黑色；在长沙发两侧两盏绿灯的怪异光线下，根本分辨不出颜色。
-安妮塔·贝里尼盘腿坐在长沙发上，穿着金色的长裙，像一尊令人反感的怪诞偶像，模样骇人。粗壮的手臂从手腕到肘部戴满了闪闪发光的手镯。三串珍珠项链挂在她粗壮的脖子上，每次她一动手，珍珠便璀璨夺目地闪烁。一根长长的乌木烟嘴夹在嘴唇间；她那副纹丝不动的单片眼镜泛着绿光。
-"过来，莫恩；坐这儿。"她指着地板。在莱斯利停步的位置看去，黑上加黑，根本看不见，但那里有一堆靠垫。
-她顺从地坐下，抬头望着那张粗鄙的脸。两人就这样互相打量了一会儿，然后安妮塔·贝里尼弹了弹烟灰，开口了。
-"你有脑子，我猜？"
-"大概是吧，"莱斯利冷冷地说。
-"足够聪明的话就应该知道，我不会冒险把你带到这里——绑架，我想是这个词——除非我的处境确实非常危急。昨晚我就该杀了你，但那会是个致命的错误。你活着对我更有用。"
-莱斯利淡淡一笑。
-"听起来像是情节剧里的一句台词，"她说。
-安妮塔没有回答。
-
----
-
-===Original===
-"Have you heard of Diga Nagara?" she asked. "I see you have. He was a great prince of Java, who died seventy years ago. He has become a legendary figure, and the natives believe he is immortal, that he enjoys, through his subjects, all the creature comforts of a living man. In his name they will go to any extreme."
-She stopped, took out her monocle with a characteristic gesture, polished it mechanically on the knee of her dress, and put it back.
-"You were to have been killed last night because Diga Nagara designed your death. If I gave you to be the wife of one of these men, you would be Diga Nagara's bride, whoever held your hand. Do you appreciate that?"
-Leslie nodded. Her eyes did not leave the woman's face.
-"The Javanese are a gentle, kindly people," Anita continued slowly; "but in some ways﻿—they are not nice."
-"I understand all this is a threat as to what will happen to me if I do not do something you wish."
-"You're a sensible girl," said Anita Bellini, and leaned forward, her elbows on her knees. She was very much like a fishwife in that attitude; there was something inexpressibly common about her, in spite of her monocle and her Parisian gown, and the luxury of her surroundings. "This afternoon"﻿—she was still speaking very slowly and distinctly﻿—"Coldwell applied to the Bow Street magistrate for a warrant﻿—a warrant for my arrest and a search of this house. Did you know that?"
-Leslie was genuinely astonished and shook her head.
-"I had no idea, and I can't think that what you say is true," she said. "Mr. Coldwell made no mention of any such arrest; in fact, I was spending the night at his house, and I know he had arranged﻿—"
-
-===Chinese===
-"你听说过迪加·纳加拉吗？"她问道。"我看你听说过。他是爪哇的一位伟大王子，七十年前去世了。他已经成了一个传奇人物，当地人相信他长生不老，通过他的臣民享受着活人的一切物质舒适。以他的名义，他们会走极端。"
-她停下来，用特有的姿态取出单片眼镜，在裙子膝盖上机械地擦了擦，又放回去。
-"昨晚你本来应该被杀的，因为迪加·纳加拉设计了你的死亡。如果我把你交给这些男人中的一个做妻子，你就是迪加·纳加拉的新娘，无论牵你手的是谁。你明白吗？"
-莱斯利点点头。她的目光没有离开那个女人的脸。
-"爪哇人是温和善良的民族，"安妮塔缓缓继续说道；"但在某些方面——他们不太友善。"
-"我明白这一切都是威胁，告诉我如果我不照你希望的去做，会发生什么事。"
-"你是个聪明的姑娘，"安妮塔·贝里尼说着，身体前倾，手肘支在膝盖上。那个姿势非常像一个鱼市泼妇；尽管她戴着单片眼镜、穿着巴黎礼服、周围尽是奢华之物，她身上还是有某种难以言喻的粗俗。"今天下午"——她仍然说得很慢、很清晰——"科尔德威尔向弓街（Bow Street）法官申请了逮捕令——逮捕令和搜查这栋房子的令状。你知道吗？"
-莱斯利真的吃了一惊，摇了摇头。
-"我完全不知道，而且我觉得你说的不是真的，"她说。"科尔德威尔先生没有提过任何逮捕的事；事实上，我昨晚就住在他的房子里，我知道他已经安排了——"
-
----
-
-===Original===
-Anita broke into her explanation.
-"He applied. Whether the warrant was granted or not, I do not know. That is one point. Another is this: you visited Greta Gurden tonight, and she told you the one thing in the world I wished that she should not tell. I know, because I saw you go in and come out of her flat, and I have seen Greta since," she added grimly. "It isn't necessary for me to tell you the vital information you discovered."
-"It isn't," said Leslie. "But I might have found that out, anyway. In fact, I should, if I'd had the sense to go straight to Dr. Wesley and ask him how long before Donald Dawlish's death he was unconscious. I've always suspected that the alteration of that will was a forgery. I saw a copy of it, and I have compared it with the signature of Donald Dawlish. It would not have been very difficult to prove that the new will, which gave Mrs. Dawlish the whole of her husband's fortune and which disinherited Peter, was a forgery from beginning to end. The doctor will, of course, prove that beyond any question. On the day he was supposed to have made the new will, Mr. Dawlish did not recover consciousness. Surely, Princess, you don't imagine that you will get away with that! Mr. Dawlish's lawyers have always been dissatisfied with the will that was made without consultation, and which was only proved because they could not induce Peter Dawlish to contest its validity."
-Anita Bellini made no answer to this.
-"I'm chiefly concerned with myself and my own safety," she said at last. "You've got to help me, and Martha must look after herself. You've got to help clear me. I'm going to make you a very good offer﻿—a hundred thousand pounds."
-Leslie shook her head.
-"Not all the money in the world will influence me, Princess," she said. "How could I clear you? You talk as though I were the chief of the detective bureau and had authority to divert the processes of the law. The person you must see is Lady Raytham, whom you have blackmailed for years, and even if she were agreeable, the law requires that you shall explain the death of Annie Druze."
-"It was an accident."
-Leslie nodded.
-"I know﻿—or, rather, I guessed. But that has got to come into the light, and it cannot come into the light unless the story of the blackmail is revealed. I am willing to do this: let me walk out of your door unharmed, and the little adventure of tonight will be forgotten. I will forget your smelly Javanese; I will forget what happened last night. Tell me where I can find"﻿—she paused﻿—"Elizabeth Dawlish."
-"There is no such person," said Anita harshly.
-"Elizabeth Dawlish," repeated Leslie, "Peter's daughter."
-Princess Anita Bellini was not smoking now. She had the holder in her hand, turning it over and over and examining it critically as though she were looking for some defect.
-"You've got to get me out of this mess, Leslie Maughan."
-Leslie rose to her feet.
-"I thought you were clever," she said, with a note of contempt in her voice. "Nothing can get you out﻿—nothing!"
-"Is that so?" Anita's voice was soft and silky. "Do you realize, my good woman, that if I can't get out, who has put me in﻿—you! You've been prying into the history of the Druzes, have you? Ah ha!" She laughed harshly. "I know a great deal more than you imagine. And you've been putting the little pieces together to trap Anita﻿—poor old Anita, eh?" She showed her big white teeth in a mirthless smile, and suddenly slipped from the divan and drew near to the girl. "Let us have a marriage feast," she said, and clapped her hands twice.
-The room was seemingly empty; yet at that signal half a dozen little men, naked to the waist, appeared as if by magic from behind the long curtains. Anita, her face swollen with rage, spluttered something in the Javanese tongue, and the squat shapes came shuffling towards her.
-Leslie did not move; she stood erect, her hands by her sides, her pale face turned to the woman. Even when they seized her, she did not resist, but allowed herself to be hurried behind the fold of a curtain and through a door into a stuffy little room into which she was thrust. The door was closed on her, a lock snapped; from the other side of the door a mocking voice called her.
-"Hail to the bride!"
-Then a few words in the strange tongue of Java, and, answering these, the chatter of the little men's laughter.
-Leslie stooped, pulled up her skirt, and unstrapped an appendage from a garter. It was a small calibre Browning. She slipped back the jacket, forced in a cartridge and brought the catch to safety. Then she began to explore.
-
-===Chinese===
-安妮塔打断了她的解释。
-"他申请了。令状批没批，我不知道。这是一件事。另一件是：你今晚去见了格蕾塔·格登（Greta Gurden），她告诉了你我最不希望她透露的那件事。我知道，因为我看到你进出她的公寓，而且我之后也见到了格蕾塔，"她冷冷地补充道。"不需要我告诉你你发现了什么重要信息。"
-"确实不需要，"莱斯利说。"但我本来也可能查出来。事实上，只要我直接去找韦斯利（Wesley）医生，问他唐纳德·道利什（Donald Dawlish）死前昏迷了多久，我就该查出来了。我一直怀疑那份遗嘱的修改是伪造的。我看到了副本，并且与唐纳德·道利什的签名做了对比。要证明那份新遗嘱——把道利什太太丈夫的全部财产给了她、剥夺了彼得继承权的新遗嘱——从头到尾都是伪造的，并非难事。医生当然能无可置疑地证明这一点。在据称他立新遗嘱的那天，道利什先生根本没有恢复意识。公主，你不会以为你能蒙混过关吧！道利什先生的律师一直对那份未经协商就立下的遗嘱不满，之所以没能推翻它，只是因为他们无法说服彼得·道利什对其效力提出质疑。"
-安妮塔·贝里尼没有回答。
-"我主要关心的是我自己和我自身的安全，"她终于说道。"你必须帮我，玛莎（Martha）的事她自己看着办。你必须帮我洗脱。我给你开个好价钱——十万英镑。"
-莱斯利摇了摇头。
-"全世界所有的钱都影响不了我，公主，"她说。"我怎么帮你洗脱？你说得好像我是侦探局长，有权左右法律程序似的。你必须去找的是雷瑟姆夫人，你敲诈了她多年，就算她同意，法律也要求你解释安妮·德鲁兹（Annie Druze）的死。"
-"那是个意外。"
-莱斯利点点头。
-"我知道——或者说我猜到了。但那件事必须公之于众，而除非敲诈的故事被揭露，它就无法见光。我愿意这样做：让我毫发无损地走出你的门，今晚这点小冒险就一笔勾销。我会忘记你那些臭烘烘的爪哇人；我会忘记昨晚发生的事。告诉我"——她顿了顿——"伊丽莎白·道利什（Elizabeth Dawlish）在哪里。"
-"没有这个人，"安妮塔厉声说。
-"伊丽莎白·道利什，"莱斯利重复道，"彼得的女儿。"
-安妮塔·贝里尼公主现在没有在抽烟。她把烟嘴拿在手里，翻来覆去地端详着，仿佛在寻找什么瑕疵。
-"你必须帮我脱身，莱斯利·莫恩。"
-莱斯利站了起来。
-"我还以为你很聪明呢，"她声音里带着轻蔑。"没有什么能帮你脱身——什么也不能！"
-"是吗？"安妮塔的声音变得柔和而丝滑。"你知道吗，我的好人，如果我脱不了身，谁把我送进去的——是你！你一直在打探德鲁兹一家的底细，是不是？哈！"她粗声大笑。"我知道的比你想象的多得多。你一直在拼凑碎片来陷害安妮塔——可怜的老安妮塔，对吧？"她露出一口大白牙，毫无笑意地笑了，然后突然从长沙发上滑下来，凑近那个女孩。"让我们办个婚礼盛宴吧，"她说着，拍了两下手。
-房间里看似空无一人；然而信号一出，五六个光着上身的小个子男人像变魔术一样从长帘子后面冒了出来。安妮塔面涨得通红，怒气冲冲，用爪哇语叽叽咕咕说了些什么，那些矮壮的身影便拖着脚步向她走来。
-莱斯利没有动；她笔直地站着，双手垂在身侧，苍白的脸转向那个女人。即使他们抓住她时，她也没有反抗，任由自己被拖到帘子后面，穿过一扇门，推进一间闷热的小房间。门在她身后关上了，锁咔嗒一声；门外传来嘲弄的喊声。
-"新娘万岁！"
-接着是几句爪哇语，作为回应，那些小个子男人发出咯咯的笑声。
-莱斯利弯下腰，提起裙子，从吊袜带上解下一个附属物。那是一把小口径勃朗宁手枪。她向后拉动枪机，装入一颗子弹，将保险推回安全位置。然后她开始探索这个房间。
-
----
-
-===Original===
-The appointments of the room were a little tawdry. The divan, which seemed an indispensable adjunct to every room, was old and worn; a shaded light hung from the ceiling; there were two brass dishes attached to the wall. It appeared to be the apartment of a highly favoured upper servant, and this she confirmed when she turned over the coverings of the divan and saw what was apparently a suit of native clothing.
-There was a second door to the room and this she tried. Then, to her surprise and delight, she saw that there was a key on the outside. She turned this, and to her relief it opened, and she found herself in a very conventional bedroom, the type of apartment she would have expected to discover in any of the houses on Wimbledon Common. No lights were burning and it was inadvisable to switch them on. Softly she closed the door of the room she had left, and, tiptoeing across the floor, felt her way to the bedroom door. She turned the handle softly and looked out.
-Happily, the two men who stood on the landing had their backs turned to her. She closed the door again, in an agony of fear lest she should make a sound. Running quickly across the bedroom, she tried the windows. They were not only fastened and barred, but, as a further barrier to egress, the bars were covered with a stout wire screen. Perhaps there was a bathroom, she thought, and groped along the wall. After a while she felt the handle of a door and opened it gingerly. She must risk putting on the light for a second, and this she did.
-It was evidently used as a dressing-room, and there was another door which, she guessed, led to a second bedroom. She turned out the lights; the door was locked, and again the key was on the outside. For a moment she suspected a trap and hesitated, but after a moment turned the key and entered the room, only to draw back instantly. Somebody was there; she heard the sound of breathing, and a tiny creak as though a body was turning in bed. And then:
-"Who is it, please?" asked a voice, and Leslie nearly dropped.
-
-===Chinese===
-房间的陈设有些俗气。长沙发——似乎是每个房间必不可少的标配——又旧又破；一盏带灯罩的灯从天花板上垂下来；墙上固定着两个铜盘。这似乎是一个备受宠信的高级仆人的房间，当她翻开长沙发上的覆盖物，看到一套显然是本地服装时，便确认了这一点。
-房间里还有第二扇门，她试着拧了一下。令她又惊又喜的是，她发现钥匙就插在门外。她转动钥匙，门开了，她松了一口气。她发现自己置身于一间非常普通的卧室，就像在温布尔登公地任何一栋房子里都可能看到的那种。没有开灯，开灯也不明智。她轻轻关上身后的门，踮着脚走过地板，摸索着走到卧室门前。她轻轻转动把手向外看。
-万幸，平台上站着的两个男人背对着她。她再次关上门，恐惧得要命，生怕弄出声响。她飞快地跑过卧室，试着推窗户。窗户不仅关着、插着插销，而且为了防止逃跑，插销外面还罩着一层结实的铁丝网。也许有间浴室，她想，便沿着墙壁摸索。过了一会儿，她摸到一个门把手，小心翼翼地打开了。她必须冒险开一秒钟灯，她照做了。
-这显然是一间更衣室，还有另一扇门，她猜通向第二间卧室。她关掉灯；门锁着，钥匙又在门外。她一度怀疑有陷阱，犹豫了一下，但还是转动钥匙进了房间，却立刻退了回来。有人在那儿；她听到了呼吸声，还有一声轻微的嘎吱响，像是有人在床上翻身。接着：
-"请问是谁？"一个声音问道，莱斯利差点没瘫倒。
-
----
-
-===Original===
-For the child who spoke from the darkness was Elizabeth!
-"Don't make a sound," she whispered, and, taking out the key, closed the door and locked it on the inside.
-Only then did she feel for the light switch. The room was a small one, and apparently there was no other way out than that by which she had come. The small window was barred and wired; the window itself was of opaque glass. She looked round at Elizabeth; she was sitting up in a small bed, looking with astonishment at this unexpected vision. Then suddenly she leapt out of bed and came running towards the girl, and Leslie caught her in her arms.
-"Are you going to take me away? I'm so frightened﻿—these little men frighten me. I told you about them. One came and left the pistol with mother. Oh, take me away, please, please!"
-Leslie gathered the frail form in her arms and kissed her.
-"There's nothing to be afraid of," she said, but without any great conviction. "Tell me quickly, Elizabeth; is there another way out of this room?"
-To her surprise, the child pointed to a plain bureau which stood against the wall.
-"She comes through there sometimes," she whispered. "A terrible woman﻿—with an eyeglass. She told me that if I made any trouble one of the black men would kill me." The child shuddered.
-Putting her gently away, Leslie went to the bureau and pulled open the door. The wardrobe was empty and reached from the floor to the height of her head. The back was undoubtedly a door; there was no disguise about it. There was neither keyhole nor handle. Using all her strength, she pushed, and the door swung open﻿—it had been fastened by a very simple spring catch.
-She returned to Elizabeth and wrapped a bedspread round her thin shoulders.
-"You're to be very brave and very quiet," she whispered. "Come with me."
-The child hesitated.
-"She told me I must never go through there," she began, but Leslie reassured her, and they passed through into an apartment which was also a bedroom, though apparently out of use. The bed was not made, and some of the furniture was shrouded in holland covers.
-Again Leslie opened the main door, this time to find herself on another landing. There was nobody in sight. Down below, at the foot of a narrow flight of stairs, a light burnt dimly.
-"You've got a pistol too," whispered the child in wonder, and Leslie smiled.
-"Don't talk," she breathed into Elizabeth's ear, and led the way down the stairs.
-They terminated in a small passage, paved with tiles. As she reached the foot of the stairs she heard the sound of voices, and, looking round cautiously, she saw that under the stairs was a door, and it was open. At the far end of the passage was another, and this obviously led to the outside of the house, for it was chained and bolted.
-As she stood, debating what she should do, the voices grew fainter, and the patch of light on the wall which marked the open door disappeared. It was her chance. Grasping the child by the arm, she slipped off her shoes and hurried noiselessly along the passage in her stockinged feet.
-She had reached the door, and with fingers which, in spite of her will, trembled, moved first one chain and then another. The top and bottom bolts were drawn; her hand was on the key, when from somewhere above came an outcry. A bell rang, a door under the stairs was flung open and three men ran out. The first two did not see her, but made for the stairs. The third caught sight of her over his shoulder and yelled a warning. In an instant the three men were flying towards her. Twice the little pistol banged, and one man slid to the ground with a yell, grasping his knee. And then they were on her and she was fighting desperately for life.
-She heard the scream of the child and called out to her to open the door and escape. But Elizabeth was too petrified with terror to make any movement.
-They carried Leslie Maughan, trussed and bound, into the purple saloon and laid her at Anita's feet. And then the man who spoke English lifted his hand.
-"Lady," he said, "here is the woman. What shall be done?"
-Anita pointed to him with her thick jewelled finger.
-"This night you shall have the soul and body of Diga Nagara," she said in her grating voice. "Diga Nagara﻿—this is your bride!"
-
-===Chinese===
-因为在黑暗中说话的孩子是伊丽莎白！
-"别出声，"她低声说，抽出钥匙，关上门，从里面锁上。
-然后她才摸索电灯开关。房间很小，显然除了她进来的那个出口外没有别的路。小窗户装着铁栏和铁丝网；窗户本身是磨砂玻璃的。她环顾四周看伊丽莎白；小女孩正坐在一张小床上，惊讶地看着这个意想不到的不速之客。突然她跳下床跑向莱斯利，莱斯利一把将她搂进怀里。
-"你要带我走吗？我好害怕——那些小个子男人吓死我了。我跟你说过他们的事。其中一个来过，把枪留在妈妈那儿。哦，带我走吧，求求你了！"
-莱斯利把瘦弱的身躯搂在怀里，吻了吻她。
-"没什么好怕的，"她说，但语气并不十分肯定。"快告诉我，伊丽莎白；这个房间还有别的出口吗？"
-令她惊讶的是，孩子指着靠墙放的一个朴素的柜子。
-"她有时候从那里过来，"她小声说。"一个可怕的女人——戴单片眼镜的。她告诉我如果我闹事，那些黑人就会杀了我。"孩子打了个寒颤。
-莱斯利轻轻放开她，走到柜子前拉开门。衣柜是空的，从地板到她头顶那么高。后面无疑是一扇门；毫无伪装。既没有锁孔也没有把手。她使出全身力气一推，门开了——固定它的只是一个很简单的弹簧锁。
-她回到伊丽莎白身边，用一条床单裹住她瘦弱的肩膀。
-"你要非常勇敢、非常安静，"她低声说。"跟我来。"
-孩子犹豫了。
-"她告诉过我绝对不能从那里过去，"她开始说道，但莱斯利安抚了她，两人穿过门进入另一个房间，也是卧室，但显然已经不用了。床没有铺，一些家具上罩着麻布罩。
-莱斯利再次打开正门，这次发现自己在另一个平台上。没有人。下方，一段狭窄楼梯的尽头，一盏灯昏暗地亮着。
-"你也有手枪，"孩子惊讶地低声说，莱斯利笑了。
-"别说话，"她在伊丽莎白耳边轻声说，然后带头走下楼梯。
-楼梯通向一条铺着瓷砖的小通道。她走到楼梯底部时听到了说话声，小心翼翼地环顾四周，看到楼梯下面有一扇门，门开着。通道尽头还有另一扇门，这扇门显然通向屋外，因为它被铁链和门闩锁着。
-她站在那里思考该怎么办，说话声越来越小，墙上标记着那扇开着的门的光斑消失了。机会来了。她抓住孩子的胳膊，脱掉鞋子，穿着袜子沿着通道悄无声息地快步走去。
-她已经走到门前，手指不听使唤地颤抖着，先拨开一根铁链，又拨开另一根。上下门闩都已拉开；她的手刚放在钥匙上，楼上突然传来一声叫喊。铃声响了，楼梯下的一扇门猛然被推开，三个男人跑了出来。前两个没看见她，径直奔向楼梯。第三个回头看到了她，大喊一声发出警告。转眼间三个男人朝她冲了过来。小手枪砰砰响了两声，一个男人惨叫着滑倒在地，抱住膝盖。接着他们扑到她身上，她拼命挣扎求生。
-她听到孩子的尖叫，大喊让她打开门逃走。但伊丽莎白吓呆了，一动也不能动。
-他们把莱斯利·莫恩五花大绑，押进紫色客厅，扔在安妮塔脚边。接着那个会说英语的男人举起手。
-"夫人，"他说，"人带来了。怎么处置？"
-安妮塔用戴着珠宝的粗手指着他。
-"今夜，迪加·纳加拉将得到你的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"
-
 ## XV / 第十五章
 
 ===Original===
@@ -6799,6 +6579,216 @@ There were no loiterers in Charing Cross Road that bitter night, when a chill no
 一个柔软而沉重的东西砰地一声砸在他头上，像纸一样压扁了他那顶软帽。他踉跄着跪倒在地，第二击将他打倒在地，鲜血顺着他的脸流下，染红了那曾包裹过他孩子的柔软丝绸。
 那个寒冷的夜晚，查令十字路上没有闲逛的人，一股凛冽的东北风催促着人们匆匆赶回家躲避。没有闲人告诉侦探，就在彼得推开大门的那一刻，有三个人匆忙穿过人行道，钻进了一辆正停靠在路边的汽车。
 
+## XIX / 第十九章
+
+===Original===
+As the car moved off, a man came running across the road, stepped lightly on to the footboard, and wriggled his way to a place beside the driver. The car was held up outside the Hippodrome, but only for a few seconds, and then, turning, it sped wheezily along Coventry Street. They had a good crossing of Piccadilly Circus, and a few seconds later they had struck the gloom of lower Piccadilly and had turned into Hyde Park.
+Leslie had a glimpse now of the faces of her captors; yellow, with that Oriental slant of the eye which is common to the Chinese and Japanese. Here the likeness ended; their faces lacked the intelligence of the people of the island kingdoms.
+Javanese, of course. How stupid she had been not to have realized that from the first! Anita Bellini had lived in Java for many years. And then she remembered Peter's words. She understood the chained door because of the attack that had been made on her flat. Anita's bodyguard had been engaged elsewhere; she had need of chains to protect her house in their absence.
+Who was Diga Nagara? It sounded familiar. It was one of those colourable figures in history that even the skimming student retains as a fluttering rag of memory. Some Javanese god, perhaps.
+"Who is Diga Nagara?" she asked suddenly.
+She heard the men draw in their breath as though they were shocked.
+"The Prince, the Great One," said the man on her left after a while. He spoke in a low, awestricken voice. "He who is not dead, though the Dutchmen think he is."
+
+===Chinese===
+车子刚开动，一个男人便横穿马路跑过来，轻巧地踏上脚踏板，扭身挤到司机旁边的座位上。车子在希波德罗姆（Hippodrome）外被拦了一下，但只耽搁了几秒钟，随后便拐弯驶上了考文垂街（Coventry Street），呼呼地疾驰而去。他们顺利通过了皮卡迪利广场（Piccadilly Circus），几秒钟后便陷入了下皮卡迪利的阴暗，拐进了海德公园（Hyde Park）。
+莱斯利这才有机会看清绑架者们的面孔；黄皮肤，眼睛带有东方人特有的斜度，这在中国人和日本人身上很常见。相似之处仅此而已；他们脸上缺少岛国人民的精明气质。
+当然是爪哇人。她多蠢啊，居然一开始没想到！安妮塔·贝里尼在爪哇住了很多年。接着她想起了彼得的话。她明白了门上铁链的原因——有人袭击过她的公寓。安妮塔的保镖当时都在别处；她需要铁链来在保镖不在时保护自己的房子。
+迪加·纳加拉（Diga Nagara）是谁？听起来很耳熟。那是历史中某个模模糊糊的人物，即使浮光掠影的学生也会在记忆中留下一片飘动的碎片。也许是个爪哇神灵。
+"迪加·纳加拉是谁？"她突然问道。
+她听到那些人倒吸一口气，仿佛受到了震动。
+"王子，伟大的人物，"过了一会儿，左边的男人开口了。他压低声音，语气敬畏。"他没有死，尽管荷兰人以为他死了。"
+
+---
+
+===Original===
+"Dutchmen?" Of course, Java was a Dutch possession. She wished now she had made a study of the Malaysian States, and knew just what was entailed by an inclusion in the harem of this prince who was dead and yet not dead.
+The car slipped across Hammersmith Bridge, and, after a few minutes, she could identify the spot where the body of Druze had been found. They were going to Wimbledon, then﻿—to Anita's grisly house.
+The machine came to a stop before the door of May Towers, and she hurried up the steps. She had not reached the top before the door was opened. No light showed in the hall, and she heard the door clang behind her and a chain rattle as it was fastened, and her courage almost deserted her. Somebody flashed the light of a hand-lamp; she saw the wide, heavily carpeted stairs.
+"Go up," said her conductor, his hand still on her arm, and she obeyed.
+The stairs turned and they reached a wide landing. Somebody knocked at a door, and a voice which she recognized as Anita's said:
+"Come in."
+The man who had knocked pushed the door open wide. She had a glimpse of a lofty wall, hidden by a black curtain, which was covered with curious designs in gold threadwork. The room was filled with an unearthly greenish light; the hand of the gaoler fell from her arm; she walked into the room alone, and the door closed behind her.
+
+===Chinese===
+"荷兰人？"当然，爪哇是荷兰的属地。她真希望自己曾研究过马来诸邦，清楚地知道被纳入这个死而未死的王子的后宫意味着什么。
+车子驶过哈默史密斯桥（Hammersmith Bridge），几分钟后，她辨认出了发现德鲁兹尸体的地点。他们是要去温布尔登（Wimbledon）——去安妮塔那座阴森的房子。
+车子在五月塔（May Towers）门前停下，她急忙走上台阶。还没走到顶，门就开了。门厅里没有灯光，她听到身后门栓咔嗒落锁、铁链哗啦拉上的声音，她的勇气几乎消散了。有人用手电筒照了一下；她看见铺着厚重地毯的宽阔楼梯。
+"上去，"押送她的男人说，手仍然抓着她的胳膊，她照办了。
+楼梯拐了个弯，他们来到一个宽敞的平台。有人敲了敲门，一个声音——她听出是安妮塔——说：
+"进来。"
+敲门的男人把门推开。她瞥见一堵高墙，被一幅黑帘遮着，帘子上绣着奇特的金线图案。房间里弥漫着诡异的绿色光线；看守的手从她胳膊上松开；她独自走进房间，门在身后关上了。
+
+---
+
+===Original===
+It was a long and ill-proportioned salon. With the exception of a divan at the far end and a low table near by, it was bare of furniture. The carpet underfoot was either purple or black; in the queer light of two green lamps that burnt on either side of the settee, it was impossible to distinguish its colour.
+Anita Bellini sat cross-legged on the divan, horribly suggestive of some repellent and grotesque idol, in her golden frock. Her massive arms were smothered from wrist to elbow with glittering bracelets. Three ropes of pearls hung about her strong neck, and every time her hands moved they sparkled and scintillated brilliantly. A long ebony cigarette-holder was between her lips; that immovable monocle of hers gleamed greenly.
+"Come along, Maughan; sit here." She pointed to the floor, and, black against black, invisible from where she had paused when she had enter the room, Leslie saw a heap of cushions.
+She sat obediently, looking up into the coarse face. So they sat surveying one another for a space, and then, flicking the ash from her cigarette, Anita Bellini spoke.
+"You have brains, I suppose?"
+"I suppose so," said Leslie coolly.
+"Sufficient brains to know that I wouldn't take the risk of bringing you here﻿—abducting is the word, I think﻿—unless my position were rather desperate. I'd have killed you last night, but that would have been a fatal mistake. You are much more useful to me alive."
+Leslie smiled faintly.
+"Which sounds like a line from a melodrama," she said.
+To this Anita made no reply.
+
+===Chinese===
+这是一间狭长的、比例失调的大厅。除了尽头的一张长沙发和旁边一张矮桌，房间里没有别的家具。脚下的地毯不是紫色就是黑色；在长沙发两侧两盏绿灯的怪异光线下，根本分辨不出颜色。
+安妮塔·贝里尼盘腿坐在长沙发上，穿着金色的长裙，像一尊令人反感的怪诞偶像，模样骇人。粗壮的手臂从手腕到肘部戴满了闪闪发光的手镯。三串珍珠项链挂在她粗壮的脖子上，每次她一动手，珍珠便璀璨夺目地闪烁。一根长长的乌木烟嘴夹在嘴唇间；她那副纹丝不动的单片眼镜泛着绿光。
+"过来，莫恩；坐这儿。"她指着地板。在莱斯利停步的位置看去，黑上加黑，根本看不见，但那里有一堆靠垫。
+她顺从地坐下，抬头望着那张粗鄙的脸。两人就这样互相打量了一会儿，然后安妮塔·贝里尼弹了弹烟灰，开口了。
+"你有脑子，我猜？"
+"大概是吧，"莱斯利冷冷地说。
+"足够聪明的话就应该知道，我不会冒险把你带到这里——绑架，我想是这个词——除非我的处境确实非常危急。昨晚我就该杀了你，但那会是个致命的错误。你活着对我更有用。"
+莱斯利淡淡一笑。
+"听起来像是情节剧里的一句台词，"她说。
+安妮塔没有回答。
+
+---
+
+===Original===
+"Have you heard of Diga Nagara?" she asked. "I see you have. He was a great prince of Java, who died seventy years ago. He has become a legendary figure, and the natives believe he is immortal, that he enjoys, through his subjects, all the creature comforts of a living man. In his name they will go to any extreme."
+She stopped, took out her monocle with a characteristic gesture, polished it mechanically on the knee of her dress, and put it back.
+"You were to have been killed last night because Diga Nagara designed your death. If I gave you to be the wife of one of these men, you would be Diga Nagara's bride, whoever held your hand. Do you appreciate that?"
+Leslie nodded. Her eyes did not leave the woman's face.
+"The Javanese are a gentle, kindly people," Anita continued slowly; "but in some ways﻿—they are not nice."
+"I understand all this is a threat as to what will happen to me if I do not do something you wish."
+"You're a sensible girl," said Anita Bellini, and leaned forward, her elbows on her knees. She was very much like a fishwife in that attitude; there was something inexpressibly common about her, in spite of her monocle and her Parisian gown, and the luxury of her surroundings. "This afternoon"﻿—she was still speaking very slowly and distinctly﻿—"Coldwell applied to the Bow Street magistrate for a warrant﻿—a warrant for my arrest and a search of this house. Did you know that?"
+Leslie was genuinely astonished and shook her head.
+"I had no idea, and I can't think that what you say is true," she said. "Mr. Coldwell made no mention of any such arrest; in fact, I was spending the night at his house, and I know he had arranged﻿—"
+
+===Chinese===
+"你听说过迪加·纳加拉吗？"她问道。"我看你听说过。他是爪哇的一位伟大王子，七十年前去世了。他已经成了一个传奇人物，当地人相信他长生不老，通过他的臣民享受着活人的一切物质舒适。以他的名义，他们会走极端。"
+她停下来，用特有的姿态取出单片眼镜，在裙子膝盖上机械地擦了擦，又放回去。
+"昨晚你本来应该被杀的，因为迪加·纳加拉设计了你的死亡。如果我把你交给这些男人中的一个做妻子，你就是迪加·纳加拉的新娘，无论牵你手的是谁。你明白吗？"
+莱斯利点点头。她的目光没有离开那个女人的脸。
+"爪哇人是温和善良的民族，"安妮塔缓缓继续说道；"但在某些方面——他们不太友善。"
+"我明白这一切都是威胁，告诉我如果我不照你希望的去做，会发生什么事。"
+"你是个聪明的姑娘，"安妮塔·贝里尼说着，身体前倾，手肘支在膝盖上。那个姿势非常像一个鱼市泼妇；尽管她戴着单片眼镜、穿着巴黎礼服、周围尽是奢华之物，她身上还是有某种难以言喻的粗俗。"今天下午"——她仍然说得很慢、很清晰——"科尔德威尔向弓街（Bow Street）法官申请了逮捕令——逮捕令和搜查这栋房子的令状。你知道吗？"
+莱斯利真的吃了一惊，摇了摇头。
+"我完全不知道，而且我觉得你说的不是真的，"她说。"科尔德威尔先生没有提过任何逮捕的事；事实上，我昨晚就住在他的房子里，我知道他已经安排了——"
+
+---
+
+===Original===
+Anita broke into her explanation.
+"He applied. Whether the warrant was granted or not, I do not know. That is one point. Another is this: you visited Greta Gurden tonight, and she told you the one thing in the world I wished that she should not tell. I know, because I saw you go in and come out of her flat, and I have seen Greta since," she added grimly. "It isn't necessary for me to tell you the vital information you discovered."
+"It isn't," said Leslie. "But I might have found that out, anyway. In fact, I should, if I'd had the sense to go straight to Dr. Wesley and ask him how long before Donald Dawlish's death he was unconscious. I've always suspected that the alteration of that will was a forgery. I saw a copy of it, and I have compared it with the signature of Donald Dawlish. It would not have been very difficult to prove that the new will, which gave Mrs. Dawlish the whole of her husband's fortune and which disinherited Peter, was a forgery from beginning to end. The doctor will, of course, prove that beyond any question. On the day he was supposed to have made the new will, Mr. Dawlish did not recover consciousness. Surely, Princess, you don't imagine that you will get away with that! Mr. Dawlish's lawyers have always been dissatisfied with the will that was made without consultation, and which was only proved because they could not induce Peter Dawlish to contest its validity."
+Anita Bellini made no answer to this.
+"I'm chiefly concerned with myself and my own safety," she said at last. "You've got to help me, and Martha must look after herself. You've got to help clear me. I'm going to make you a very good offer﻿—a hundred thousand pounds."
+Leslie shook her head.
+"Not all the money in the world will influence me, Princess," she said. "How could I clear you? You talk as though I were the chief of the detective bureau and had authority to divert the processes of the law. The person you must see is Lady Raytham, whom you have blackmailed for years, and even if she were agreeable, the law requires that you shall explain the death of Annie Druze."
+"It was an accident."
+Leslie nodded.
+"I know﻿—or, rather, I guessed. But that has got to come into the light, and it cannot come into the light unless the story of the blackmail is revealed. I am willing to do this: let me walk out of your door unharmed, and the little adventure of tonight will be forgotten. I will forget your smelly Javanese; I will forget what happened last night. Tell me where I can find"﻿—she paused﻿—"Elizabeth Dawlish."
+"There is no such person," said Anita harshly.
+"Elizabeth Dawlish," repeated Leslie, "Peter's daughter."
+Princess Anita Bellini was not smoking now. She had the holder in her hand, turning it over and over and examining it critically as though she were looking for some defect.
+"You've got to get me out of this mess, Leslie Maughan."
+Leslie rose to her feet.
+"I thought you were clever," she said, with a note of contempt in her voice. "Nothing can get you out﻿—nothing!"
+"Is that so?" Anita's voice was soft and silky. "Do you realize, my good woman, that if I can't get out, who has put me in﻿—you! You've been prying into the history of the Druzes, have you? Ah ha!" She laughed harshly. "I know a great deal more than you imagine. And you've been putting the little pieces together to trap Anita﻿—poor old Anita, eh?" She showed her big white teeth in a mirthless smile, and suddenly slipped from the divan and drew near to the girl. "Let us have a marriage feast," she said, and clapped her hands twice.
+The room was seemingly empty; yet at that signal half a dozen little men, naked to the waist, appeared as if by magic from behind the long curtains. Anita, her face swollen with rage, spluttered something in the Javanese tongue, and the squat shapes came shuffling towards her.
+Leslie did not move; she stood erect, her hands by her sides, her pale face turned to the woman. Even when they seized her, she did not resist, but allowed herself to be hurried behind the fold of a curtain and through a door into a stuffy little room into which she was thrust. The door was closed on her, a lock snapped; from the other side of the door a mocking voice called her.
+"Hail to the bride!"
+Then a few words in the strange tongue of Java, and, answering these, the chatter of the little men's laughter.
+Leslie stooped, pulled up her skirt, and unstrapped an appendage from a garter. It was a small calibre Browning. She slipped back the jacket, forced in a cartridge and brought the catch to safety. Then she began to explore.
+
+===Chinese===
+安妮塔打断了她的解释。
+"他申请了。令状批没批，我不知道。这是一件事。另一件是：你今晚去见了格蕾塔·格登（Greta Gurden），她告诉了你我最不希望她透露的那件事。我知道，因为我看到你进出她的公寓，而且我之后也见到了格蕾塔，"她冷冷地补充道。"不需要我告诉你你发现了什么重要信息。"
+"确实不需要，"莱斯利说。"但我本来也可能查出来。事实上，只要我直接去找韦斯利（Wesley）医生，问他唐纳德·道利什（Donald Dawlish）死前昏迷了多久，我就该查出来了。我一直怀疑那份遗嘱的修改是伪造的。我看到了副本，并且与唐纳德·道利什的签名做了对比。要证明那份新遗嘱——把道利什太太丈夫的全部财产给了她、剥夺了彼得继承权的新遗嘱——从头到尾都是伪造的，并非难事。医生当然能无可置疑地证明这一点。在据称他立新遗嘱的那天，道利什先生根本没有恢复意识。公主，你不会以为你能蒙混过关吧！道利什先生的律师一直对那份未经协商就立下的遗嘱不满，之所以没能推翻它，只是因为他们无法说服彼得·道利什对其效力提出质疑。"
+安妮塔·贝里尼没有回答。
+"我主要关心的是我自己和我自身的安全，"她终于说道。"你必须帮我，玛莎（Martha）的事她自己看着办。你必须帮我洗脱。我给你开个好价钱——十万英镑。"
+莱斯利摇了摇头。
+"全世界所有的钱都影响不了我，公主，"她说。"我怎么帮你洗脱？你说得好像我是侦探局长，有权左右法律程序似的。你必须去找的是雷瑟姆夫人，你敲诈了她多年，就算她同意，法律也要求你解释安妮·德鲁兹（Annie Druze）的死。"
+"那是个意外。"
+莱斯利点点头。
+"我知道——或者说我猜到了。但那件事必须公之于众，而除非敲诈的故事被揭露，它就无法见光。我愿意这样做：让我毫发无损地走出你的门，今晚这点小冒险就一笔勾销。我会忘记你那些臭烘烘的爪哇人；我会忘记昨晚发生的事。告诉我"——她顿了顿——"伊丽莎白·道利什（Elizabeth Dawlish）在哪里。"
+"没有这个人，"安妮塔厉声说。
+"伊丽莎白·道利什，"莱斯利重复道，"彼得的女儿。"
+安妮塔·贝里尼公主现在没有在抽烟。她把烟嘴拿在手里，翻来覆去地端详着，仿佛在寻找什么瑕疵。
+"你必须帮我脱身，莱斯利·莫恩。"
+莱斯利站了起来。
+"我还以为你很聪明呢，"她声音里带着轻蔑。"没有什么能帮你脱身——什么也不能！"
+"是吗？"安妮塔的声音变得柔和而丝滑。"你知道吗，我的好人，如果我脱不了身，谁把我送进去的——是你！你一直在打探德鲁兹一家的底细，是不是？哈！"她粗声大笑。"我知道的比你想象的多得多。你一直在拼凑碎片来陷害安妮塔——可怜的老安妮塔，对吧？"她露出一口大白牙，毫无笑意地笑了，然后突然从长沙发上滑下来，凑近那个女孩。"让我们办个婚礼盛宴吧，"她说着，拍了两下手。
+房间里看似空无一人；然而信号一出，五六个光着上身的小个子男人像变魔术一样从长帘子后面冒了出来。安妮塔面涨得通红，怒气冲冲，用爪哇语叽叽咕咕说了些什么，那些矮壮的身影便拖着脚步向她走来。
+莱斯利没有动；她笔直地站着，双手垂在身侧，苍白的脸转向那个女人。即使他们抓住她时，她也没有反抗，任由自己被拖到帘子后面，穿过一扇门，推进一间闷热的小房间。门在她身后关上了，锁咔嗒一声；门外传来嘲弄的喊声。
+"新娘万岁！"
+接着是几句爪哇语，作为回应，那些小个子男人发出咯咯的笑声。
+莱斯利弯下腰，提起裙子，从吊袜带上解下一个附属物。那是一把小口径勃朗宁手枪。她向后拉动枪机，装入一颗子弹，将保险推回安全位置。然后她开始探索这个房间。
+
+---
+
+===Original===
+The appointments of the room were a little tawdry. The divan, which seemed an indispensable adjunct to every room, was old and worn; a shaded light hung from the ceiling; there were two brass dishes attached to the wall. It appeared to be the apartment of a highly favoured upper servant, and this she confirmed when she turned over the coverings of the divan and saw what was apparently a suit of native clothing.
+There was a second door to the room and this she tried. Then, to her surprise and delight, she saw that there was a key on the outside. She turned this, and to her relief it opened, and she found herself in a very conventional bedroom, the type of apartment she would have expected to discover in any of the houses on Wimbledon Common. No lights were burning and it was inadvisable to switch them on. Softly she closed the door of the room she had left, and, tiptoeing across the floor, felt her way to the bedroom door. She turned the handle softly and looked out.
+Happily, the two men who stood on the landing had their backs turned to her. She closed the door again, in an agony of fear lest she should make a sound. Running quickly across the bedroom, she tried the windows. They were not only fastened and barred, but, as a further barrier to egress, the bars were covered with a stout wire screen. Perhaps there was a bathroom, she thought, and groped along the wall. After a while she felt the handle of a door and opened it gingerly. She must risk putting on the light for a second, and this she did.
+It was evidently used as a dressing-room, and there was another door which, she guessed, led to a second bedroom. She turned out the lights; the door was locked, and again the key was on the outside. For a moment she suspected a trap and hesitated, but after a moment turned the key and entered the room, only to draw back instantly. Somebody was there; she heard the sound of breathing, and a tiny creak as though a body was turning in bed. And then:
+"Who is it, please?" asked a voice, and Leslie nearly dropped.
+
+===Chinese===
+房间的陈设有些俗气。长沙发——似乎是每个房间必不可少的标配——又旧又破；一盏带灯罩的灯从天花板上垂下来；墙上固定着两个铜盘。这似乎是一个备受宠信的高级仆人的房间，当她翻开长沙发上的覆盖物，看到一套显然是本地服装时，便确认了这一点。
+房间里还有第二扇门，她试着拧了一下。令她又惊又喜的是，她发现钥匙就插在门外。她转动钥匙，门开了，她松了一口气。她发现自己置身于一间非常普通的卧室，就像在温布尔登公地任何一栋房子里都可能看到的那种。没有开灯，开灯也不明智。她轻轻关上身后的门，踮着脚走过地板，摸索着走到卧室门前。她轻轻转动把手向外看。
+万幸，平台上站着的两个男人背对着她。她再次关上门，恐惧得要命，生怕弄出声响。她飞快地跑过卧室，试着推窗户。窗户不仅关着、插着插销，而且为了防止逃跑，插销外面还罩着一层结实的铁丝网。也许有间浴室，她想，便沿着墙壁摸索。过了一会儿，她摸到一个门把手，小心翼翼地打开了。她必须冒险开一秒钟灯，她照做了。
+这显然是一间更衣室，还有另一扇门，她猜通向第二间卧室。她关掉灯；门锁着，钥匙又在门外。她一度怀疑有陷阱，犹豫了一下，但还是转动钥匙进了房间，却立刻退了回来。有人在那儿；她听到了呼吸声，还有一声轻微的嘎吱响，像是有人在床上翻身。接着：
+"请问是谁？"一个声音问道，莱斯利差点没瘫倒。
+
+---
+
+===Original===
+For the child who spoke from the darkness was Elizabeth!
+"Don't make a sound," she whispered, and, taking out the key, closed the door and locked it on the inside.
+Only then did she feel for the light switch. The room was a small one, and apparently there was no other way out than that by which she had come. The small window was barred and wired; the window itself was of opaque glass. She looked round at Elizabeth; she was sitting up in a small bed, looking with astonishment at this unexpected vision. Then suddenly she leapt out of bed and came running towards the girl, and Leslie caught her in her arms.
+"Are you going to take me away? I'm so frightened﻿—these little men frighten me. I told you about them. One came and left the pistol with mother. Oh, take me away, please, please!"
+Leslie gathered the frail form in her arms and kissed her.
+"There's nothing to be afraid of," she said, but without any great conviction. "Tell me quickly, Elizabeth; is there another way out of this room?"
+To her surprise, the child pointed to a plain bureau which stood against the wall.
+"She comes through there sometimes," she whispered. "A terrible woman﻿—with an eyeglass. She told me that if I made any trouble one of the black men would kill me." The child shuddered.
+Putting her gently away, Leslie went to the bureau and pulled open the door. The wardrobe was empty and reached from the floor to the height of her head. The back was undoubtedly a door; there was no disguise about it. There was neither keyhole nor handle. Using all her strength, she pushed, and the door swung open﻿—it had been fastened by a very simple spring catch.
+She returned to Elizabeth and wrapped a bedspread round her thin shoulders.
+"You're to be very brave and very quiet," she whispered. "Come with me."
+The child hesitated.
+"She told me I must never go through there," she began, but Leslie reassured her, and they passed through into an apartment which was also a bedroom, though apparently out of use. The bed was not made, and some of the furniture was shrouded in holland covers.
+Again Leslie opened the main door, this time to find herself on another landing. There was nobody in sight. Down below, at the foot of a narrow flight of stairs, a light burnt dimly.
+"You've got a pistol too," whispered the child in wonder, and Leslie smiled.
+"Don't talk," she breathed into Elizabeth's ear, and led the way down the stairs.
+They terminated in a small passage, paved with tiles. As she reached the foot of the stairs she heard the sound of voices, and, looking round cautiously, she saw that under the stairs was a door, and it was open. At the far end of the passage was another, and this obviously led to the outside of the house, for it was chained and bolted.
+As she stood, debating what she should do, the voices grew fainter, and the patch of light on the wall which marked the open door disappeared. It was her chance. Grasping the child by the arm, she slipped off her shoes and hurried noiselessly along the passage in her stockinged feet.
+She had reached the door, and with fingers which, in spite of her will, trembled, moved first one chain and then another. The top and bottom bolts were drawn; her hand was on the key, when from somewhere above came an outcry. A bell rang, a door under the stairs was flung open and three men ran out. The first two did not see her, but made for the stairs. The third caught sight of her over his shoulder and yelled a warning. In an instant the three men were flying towards her. Twice the little pistol banged, and one man slid to the ground with a yell, grasping his knee. And then they were on her and she was fighting desperately for life.
+She heard the scream of the child and called out to her to open the door and escape. But Elizabeth was too petrified with terror to make any movement.
+They carried Leslie Maughan, trussed and bound, into the purple saloon and laid her at Anita's feet. And then the man who spoke English lifted his hand.
+"Lady," he said, "here is the woman. What shall be done?"
+Anita pointed to him with her thick jewelled finger.
+"This night you shall have the soul and body of Diga Nagara," she said in her grating voice. "Diga Nagara﻿—this is your bride!"
+
+===Chinese===
+因为在黑暗中说话的孩子是伊丽莎白！
+"别出声，"她低声说，抽出钥匙，关上门，从里面锁上。
+然后她才摸索电灯开关。房间很小，显然除了她进来的那个出口外没有别的路。小窗户装着铁栏和铁丝网；窗户本身是磨砂玻璃的。她环顾四周看伊丽莎白；小女孩正坐在一张小床上，惊讶地看着这个意想不到的不速之客。突然她跳下床跑向莱斯利，莱斯利一把将她搂进怀里。
+"你要带我走吗？我好害怕——那些小个子男人吓死我了。我跟你说过他们的事。其中一个来过，把枪留在妈妈那儿。哦，带我走吧，求求你了！"
+莱斯利把瘦弱的身躯搂在怀里，吻了吻她。
+"没什么好怕的，"她说，但语气并不十分肯定。"快告诉我，伊丽莎白；这个房间还有别的出口吗？"
+令她惊讶的是，孩子指着靠墙放的一个朴素的柜子。
+"她有时候从那里过来，"她小声说。"一个可怕的女人——戴单片眼镜的。她告诉我如果我闹事，那些黑人就会杀了我。"孩子打了个寒颤。
+莱斯利轻轻放开她，走到柜子前拉开门。衣柜是空的，从地板到她头顶那么高。后面无疑是一扇门；毫无伪装。既没有锁孔也没有把手。她使出全身力气一推，门开了——固定它的只是一个很简单的弹簧锁。
+她回到伊丽莎白身边，用一条床单裹住她瘦弱的肩膀。
+"你要非常勇敢、非常安静，"她低声说。"跟我来。"
+孩子犹豫了。
+"她告诉过我绝对不能从那里过去，"她开始说道，但莱斯利安抚了她，两人穿过门进入另一个房间，也是卧室，但显然已经不用了。床没有铺，一些家具上罩着麻布罩。
+莱斯利再次打开正门，这次发现自己在另一个平台上。没有人。下方，一段狭窄楼梯的尽头，一盏灯昏暗地亮着。
+"你也有手枪，"孩子惊讶地低声说，莱斯利笑了。
+"别说话，"她在伊丽莎白耳边轻声说，然后带头走下楼梯。
+楼梯通向一条铺着瓷砖的小通道。她走到楼梯底部时听到了说话声，小心翼翼地环顾四周，看到楼梯下面有一扇门，门开着。通道尽头还有另一扇门，这扇门显然通向屋外，因为它被铁链和门闩锁着。
+她站在那里思考该怎么办，说话声越来越小，墙上标记着那扇开着的门的光斑消失了。机会来了。她抓住孩子的胳膊，脱掉鞋子，穿着袜子沿着通道悄无声息地快步走去。
+她已经走到门前，手指不听使唤地颤抖着，先拨开一根铁链，又拨开另一根。上下门闩都已拉开；她的手刚放在钥匙上，楼上突然传来一声叫喊。铃声响了，楼梯下的一扇门猛然被推开，三个男人跑了出来。前两个没看见她，径直奔向楼梯。第三个回头看到了她，大喊一声发出警告。转眼间三个男人朝她冲了过来。小手枪砰砰响了两声，一个男人惨叫着滑倒在地，抱住膝盖。接着他们扑到她身上，她拼命挣扎求生。
+她听到孩子的尖叫，大喊让她打开门逃走。但伊丽莎白吓呆了，一动也不能动。
+他们把莱斯利·莫恩五花大绑，押进紫色客厅，扔在安妮塔脚边。接着那个会说英语的男人举起手。
+"夫人，"他说，"人带来了。怎么处置？"
+安妮塔用戴着珠宝的粗手指着他。
+"今夜，迪加·纳加拉将得到你的灵魂和肉体，"她刺耳地说。"迪加·纳加拉——这就是你的新娘！"
+
 ## XX / 第二十章
 
 ===Original===
@@ -7506,3 +7496,13 @@ Lucretia sneered.
 卢克丽霞嗤之以鼻。
 
 "我的老天！"她自言自语道，"这些女人哪！"
+
+## Endnotes / 尾注
+
+===Original===
+1. "Nose"—i.e., police informer. ↩︎
+2. Nine months. ↩︎
+
+===Chinese===
+1. "Nose"——即警方线人。 ↩︎
+2. 九个月。 ↩︎

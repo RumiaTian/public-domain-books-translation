@@ -483,6 +483,510 @@ He held an imaginary book in one hand and waved an eloquent gesture. “So too s
 
 「这老伙计醉了——真醉了，」波利说。「我可从没这么醉过。比他上回迷上拉布卢斯那阵还凶。」
 
+## II The Dismissal of Parsons / 二、帕森斯被辞退
+
+### I / 一
+
+===Original===
+
+Suddenly Parsons got himself dismissed.
+
+He got himself dismissed under circumstances of peculiar violence, that left a deep impression on Mr. Polly’s mind. He wondered about it for years afterwards, trying to get the rights of the case.
+
+Parsons’ apprenticeship was over; he had reached the status of an Improver, and he dressed the window of the Manchester department. By all the standards available he dressed it very well. By his own standards he dressed it wonderfully. “Well, O’ Man,” he used to say, “there’s one thing about my position here—I *can* dress a window.”
+
+And when trouble was under discussion he would hold that “little Fluffums”—which was the apprentices’ name for Mr. Garvace, the senior partner and managing director of the Bazaar—would think twice before he got rid of the only man in the place who could make a windowful of Manchester goods *tell*.
+
+===Chinese===
+
+突然间，帕森斯把自己的饭碗弄丢了。
+
+他丢饭碗的情形格外激烈，在波利先生心里留下了深刻的印象。此后多年，他一直为这事纳闷，总想把其中的是非曲直弄个水落石出。
+
+帕森斯的学徒期已满；他已升到「提升工」（Improver）的地位，负责陈列曼彻斯特部的橱窗。以一切现成的标准衡量，他摆得很好。以他自己的标准衡量，他摆得妙极了。「嗐，老伙计，」他惯常说，「我在这位置上有一样好处——我*就是会*摆橱窗。」
+
+每逢店里风声鹤唳、议论起裁人，他总爱放言：「小绒毛」——这是学徒们给商场大股东兼总经理加维斯（Garvace）先生起的诨名——要撵走全店唯一能让满满一橱窗曼彻斯特货色*见功效*的人，之前总得掂量掂量。
+
+===Original===
+
+Then like many a fellow artist he fell a prey to theories.
+
+“The art of window dressing is in its infancy, O’ Man—in its blooming infancy. All balance and stiffness like a blessed Egyptian picture. No joy in it, no blooming Joy! Conventional. A shop window ought to get hold of people, *grip* ’em as they go along. It stands to reason. Grip!”
+
+His voice would sink to a kind of quiet bellow. “*Do* they grip?”
+
+Then after a pause, a savage roar; “*Naw!*”
+
+===Chinese===
+
+后来，像许多艺术家同行一样，他沦为了理论的猎物。
+
+「橱窗陈列这门艺术还在襁褓期呢，老伙计——正处在盛开的襁褓期。全是平衡、全是僵直，活脱一幅该死的埃及画。里头没有欢乐，没有一丝盛开的欢乐！陈陈相因。铺子的橱窗就该抓住人，人家打跟前走过就得*攥*住人家。明摆着的道理。攥住！」
+
+他的嗓音会沉成一种安静的吼。「它们*到底*攥人不攥？」
+
+然后停顿一下，一声狂吼：「*不攥！*」
+
+===Original===
+
+“He’s got a heavy on,” said Mr. Polly. “Go it, O’ Man; let’s have some more of it.”
+
+“Look at old Morrison’s dress-stuff windows! Tidy, tasteful, correct, I grant you, but bleak!” He let out the word reinforced to a shout; “Bleak!”
+
+“Bleak!” echoed Mr. Polly.
+
+“Just pieces of stuff in rows, rows of tidy little puffs, perhaps one bit just unrolled, quiet tickets.”
+
+“Might as well be in church, O’ Man,” said Mr. Polly.
+
+===Chinese===
+
+「他心里压着块大石头呢。」波利先生说。「接着来，老伙计；多来点儿。」
+
+「瞧瞧老莫里森摆的那些衣料橱窗！齐整、雅致、规矩，我认账，可是冷冰冰！」他把这个词加了力，喊了出来：「冷冰冰！」
+
+「冷冰冰！」波利先生跟着喊。
+
+「净是一匹匹料子排成行，一行行齐齐整整的小布卷，兴许有一幅才展开半截，价签安安静静。」
+
+「干脆上教堂坐着得了，老伙计。」波利先生说。
+
+===Original===
+
+“A window ought to be exciting,” said Parsons; “it ought to make you say: El-*lo*! when you see it.”
+
+He paused, and Platt watched him over a snorting pipe.
+
+“Rockcockyo,” said Mr. Polly.
+
+“We want a new school of window dressing,” said Parsons, regardless of the comment. “A New School! The Port Burdock school. Day after tomorrow I change the Fitzallan Street stuff. This time, it’s going to be a change. I mean to have a crowd or bust!”
+
+===Chinese===
+
+「橱窗就该叫人兴奋，」帕森斯说；「该叫人一看见就喊出一声：哎——*呀*！」
+
+他顿住了，普拉特衔着一只嗤嗤作响的烟斗望着他。
+
+「罗克科克哟」（Rockcockyo，即「洛可可」），波利先生说。
+
+「咱们要一门橱窗陈列的新学派，」帕森斯说，全不理会这句插话。「新学派！波特伯达克学派。后天我就换掉菲茨艾伦街（Fitzallan Street）那批货。这一回，可要真换个样子了。我豁出去了——不招来一大群人围观，誓不罢休！」
+
+===Original===
+
+And as a matter of fact he did both.
+
+His voice dropped to a note of self-reproach. “I’ve been timid, O’ Man. I’ve been holding myself in. I haven’t done myself Justice. I’ve kept down the simmering, seething, teeming ideas. … All that’s over now.”
+
+“Over,” gulped Polly.
+
+“Over for good and all, O’ Man.”
+
+===Chinese===
+
+而事实是，这两样他都做到了。
+
+他的声音落下去，带上了自责的调子。「我一直胆小，老伙计。我一直拘着自己。我没把自己的本事施展出来。我把那些咕嘟着、翻滚着、拥挤着的念头全摁住了。……如今全完了。」
+
+「完了。」波利咽了口唾沫说。
+
+「一了百了，老伙计。」
+
+### II / 二
+
+===Original===
+
+Platt came to Polly, who was sorting up collar boxes. “O’ Man’s doing his Blooming Window.”
+
+“What window?”
+
+“What he said.”
+
+Polly remembered.
+
+===Chinese===
+
+普拉特来找波利，波利正在整理领子盒。「老伙计在弄他那扇『盛开橱窗』呢。」
+
+「哪个橱窗？」
+
+「他说的那个。」
+
+波利想起来了。
+
+===Original===
+
+He went on with his collar boxes with his eye on his senior, Mansfield. Mansfield was presently called away to the counting house, and instantly Polly shot out by the street door, and made a rapid transit along the street front past the Manchester window, and so into the silkroom door. He could not linger long, but he gathered joy, a swift and fearful joy, from his brief inspection of Parsons’ unconscious back. Parsons had his tail coat off and was working with vigour; his habit of pulling his waistcoat straps to the utmost brought out all the agreeable promise of corpulence in his youthful frame. He was blowing excitedly and running his fingers through his hair, and then moving with all the swift eagerness of a man inspired. All about his feet and knees were scarlet blankets, not folded, not formally unfolded, but—the only phrase is—shied about. And a great bar sinister of roller towelling stretched across the front of the window on which was a ticket, and the ticket said in bold black letters: **look!**
+
+So soon as Mr. Polly got into the silk department and met Platt he knew he had not lingered nearly long enough outside. “Did you see the boards at the back?” said Platt.
+
+He hadn’t. “The High Egrugious is fairly On,” he said, and dived down to return by devious subterranean routes to the outfitting department.
+
+Presently the street door opened and Platt, with an air of intense devotion to business assumed to cover his adoption of that unusual route, came in and made for the staircase down to the warehouse. He rolled up his eyes at Polly. “Oh *Lor*!” he said and vanished.
+
+===Chinese===
+
+他接着整理领子盒，眼睛却瞟着他的上司曼斯菲尔德（Mansfield）。不一会儿曼斯菲尔德被叫去了账房，波利立刻从临街大门蹿出去，沿着街面疾走，掠过曼彻斯特部的橱窗，一头进了绸缎间的门。他不能久留，可就从匆匆一瞥帕森斯那毫无察觉的背影里，他掬起了一捧快乐，一捧迅疾而令人心悸的快乐。帕森斯脱了燕尾服，正干得虎虎生风；他惯于把马甲背带抻到极限，把那副年轻身架里发福的美好前景全勾勒了出来。他激动地喷着鼻息，手指抓拢头发，随即又带着灵感到身之人特有的急切轻快四处忙活。他脚边膝边四下都是猩红的毯子，没叠着，也没规规矩矩地展开，而是——只能这么说——被甩得四下都是。橱窗正面还斜贯着一大道卷筒毛巾布，好比纹章上的私生斜带，上头钉着一张招贴，招贴用粗黑的字写着：**瞧！**
+
+波利先生一进绸缎部碰上普拉特，就知道自己方才在外头实在待得太少。「后头那几块板子你看见没有？」普拉特说。
+
+他没看见。「那位至高卓绝公可是真上劲了。」他说，随即一个猛子扎下去，取道曲折的地下路线，兜回服装部去。
+
+不多时，临街的门开了，普拉特走了进来，摆出一副一心为公的办公神气，以遮掩自己走这条反常路线的行径，径直奔向通往货栈的楼梯。他朝波利翻起眼睛。「噢，*老天*！」他说完便没了影。
+
+===Original===
+
+Irresistible curiosity seized Polly. Should he go through the shop to the Manchester department, or risk a second transit outside?
+
+He was impelled to make a dive at the street door.
+
+“Where are you going?” asked Mansfield.
+
+“Lill Dog,” said Polly with an air of lucid explanation, and left him to get any meaning he could from it.
+
+Parsons was worth the subsequent trouble. Parsons really was extremely rich. This time Polly stopped to take it in.
+
+===Chinese===
+
+一股不可抗拒的好奇攫住了波利。是从店里穿过去到曼彻斯特部呢，还是豁出去再从外面走一趟？
+
+他身不由己，一头朝临街大门扎了过去。
+
+「你去哪儿？」曼斯菲尔德问。
+
+「小狗儿。」波利说，一副解释得再透彻不过的神气，随他爱从中琢磨出什么意思来。
+
+这趟麻烦惹得值——帕森斯实在是丰盛极了。这一回，波利驻足细看。
+
+===Original===
+
+Parsons had made a huge symmetrical pile of thick white and red blankets twisted and rolled to accentuate their woolly richness, heaped up in a warm disorder, with large window tickets inscribed in blazing red letters: “Cosy Comfort at Cut Prices,” and “Curl up and Cuddle below Cost.” Regardless of the daylight he had turned up the electric light on that side of the window to reflect a warm glow upon the heap, and behind, in pursuit of contrasted bleakness, he was now hanging long strips of grey silesia and chilly coloured linen dusterings.
+
+It was wonderful, but—
+
+Mr. Polly decided that it was time he went in. He found Platt in the silk department, apparently on the verge of another plunge into the exterior world. “Cosy Comfort at Cut Prices,” said Polly. “Allittritions Artful Aid.”
+
+He did not dare go into the street for the third time, and he was hovering feverishly near the window when he saw the governor, Mr. Garvace, that is to say, the managing director of the Bazaar, walking along the pavement after his manner to assure himself all was well with the establishment he guided.
+
+===Chinese===
+
+帕森斯用红白两色的厚毯子堆起一大座对称的山，毯子拧着卷着，好凸显那份毛茸茸的丰足，堆得一片暖融融的凌乱，配上大张的橱窗招贴，燃烧般的红字写着：「割价出售的暖暖适意」，「赔本奉送的蜷蜷偎偎」。他不顾天色正亮，把橱窗那一面的电灯全数拧亮，让一团暖光映在毯子山上；而在后头，为追求对照的冷清，他正往高处挂一长条一长条灰色的西里西亚细斜纹布，和颜色冷凛凛的亚麻防尘衣料。
+
+妙是妙极了，可是——
+
+波利先生断定，是自己进去的时候了。他在绸缎部找到普拉特，看那架势，又要向外部世界发起一回冲刺。「割价出售的暖暖适意。」波利说。「头韵相帮，妙笔生光。」
+
+他不敢第三次上街，正发着烧似的在橱窗近旁打转，忽见老板——加维斯先生，也就是说，商场的总经理——正按他的老习惯沿人行道巡视，要确信他统领的这份家业事事安妥。
+
+===Original===
+
+Mr. Garvace was a short stout man, with that air of modest pride that so often goes with corpulence, choleric and decisive in manner, and with hands that looked like bunches of fingers. He was red-haired and ruddy, and after the custom of such complexions, hairs sprang from the tip of his nose. When he wished to bring the power of the human eye to bear upon an assistant, he projected his chest, knitted one brow and partially closed the left eyelid.
+
+An expression of speculative wonder overspread the countenance of Mr. Polly. He felt he must *see*. Yes, whatever happened he must *see*.
+
+“Want to speak to Parsons, Sir,” he said to Mr. Mansfield, and deserted his post hastily, dashed through the intervening departments and was in position behind a pile of Bolton sheeting as the governor came in out of the street.
+
+“What on Earth do you think you are doing with that window, Parsons?” began Mr. Garvace.
+
+===Chinese===
+
+加维斯先生是个矮胖的男人，带着发福之人常有的那种谦逊的骄傲，举止急躁果决，一双手看着像一束一束的手指。他红发红脸，按这类肤色的惯例，鼻尖上蹿出几根毛来。每当他要把人眼的威力加诸某位店员，他便挺起胸膛，锁紧一道眉毛，半阖起左边眼皮。
+
+一种掂量着的惊奇漫上了波利先生的脸。他觉得他必须*看*。是的，无论出什么事，他都必须*看*。
+
+「有事找帕森斯，先生。」他对曼斯菲尔德先生说完，急急弃了岗位，飞身穿过隔在当中的几个部门，待老板从街上进来时，人已在博尔顿（Bolton）床单布一堆货后各就各位。
+
+「你究竟自以为在拿那扇橱窗干什么，帕森斯？」加维斯先生开口道。
+
+===Original===
+
+Only the legs of Parsons and the lower part of his waistcoat and an intervening inch of shirt were visible. He was standing inside the window on the steps, hanging up the last strip of his background from the brass rail along the ceiling. Within, the Manchester shop window was cut off by a partition rather like the partition of an old-fashioned church pew from the general space of the shop. There was a panelled barrier, that is to say, with a little door like a pew door in it. Parsons’ face appeared, staring with round eyes at his employer.
+
+Mr. Garvace had to repeat his question.
+
+“Dressing it, Sir—on new lines.”
+
+“Come out of it,” said Mr. Garvace.
+
+Parsons stared, and Mr. Garvace had to repeat his command.
+
+Parsons, with a dazed expression, began to descend the steps slowly.
+
+===Chinese===
+
+只看得见帕森斯的两条腿、马甲的下半截，还有当中隔着的一英寸衬衫。他正站在橱窗里面的梯凳上，把背景的最后一幅布条挂上沿天花板架的黄铜横杆。在里面，曼彻斯特部的橱窗同店铺的大空间之间，隔着一道隔障，颇像老式教堂座席的那道围板。也就是说，有一面镶板的围障，上头开着一扇小门，活像座席的门。帕森斯的脸探出来，圆睁双眼瞪着他的东家。
+
+加维斯先生只好把问题再问一遍。
+
+「正在陈列它呀，先生——照新路子陈列。」
+
+「从里头出来。」加维斯先生说。
+
+帕森斯瞪着眼，加维斯先生只好把命令再下一遍。
+
+帕森斯一脸茫然，慢慢开始往梯凳下挪。
+
+===Original===
+
+Mr. Garvace turned about. “Where’s Morrison? Morrison!”
+
+Morrison appeared.
+
+“Take this window over,” said Mr. Garvace pointing his bunch of fingers at Parsons. “Take all this muddle out and dress it properly.”
+
+Morrison advanced and hesitated.
+
+“I beg your pardon, Sir,” said Parsons with an immense politeness, “but this is *my* window.”
+
+“Take it all out,” said Mr. Garvace, turning away.
+
+===Chinese===
+
+加维斯先生转过身。「莫里森呢？莫里森！」
+
+莫里森出现了。
+
+「把这扇橱窗接过去，」加维斯先生说话间，把那束手指指向帕森斯，「把这些乱七八糟统统搬出去，像样地摆一摆。」
+
+莫里森上前，又迟疑。
+
+「请您原谅，先生，」帕森斯以十二分的客气说，「可这是*我的*橱窗。」
+
+「统统搬出去。」加维斯先生说，转身要走。
+
+===Original===
+
+Morrison advanced. Parsons shut the door with a click that arrested Mr. Garvace.
+
+“Come out of that window,” he said. “You can’t dress it. If you want to play the fool with a window—”
+
+“This window’s All Right,” said the genius in window dressing, and there was a little pause.
+
+“Open the door and go right in,” said Mr. Garvace to Morrison.
+
+“You leave that door alone, Morrison,” said Parsons.
+
+===Chinese===
+
+莫里森上前。帕森斯咔哒一声关上门，这一声把加维斯先生钉在了原地。
+
+「从那扇橱窗里出来。」他说。「你不会摆。你要是想拿橱窗耍宝——」
+
+「这扇橱窗好端端的。」这位橱窗陈列界的天才说。接着是一小阵静默。
+
+「把门打开，径直进去。」加维斯先生对莫里森说。
+
+「你别碰那扇门，莫里森。」帕森斯说。
+
+===Original===
+
+Polly was no longer even trying to hide behind the stack of Bolton sheetings. He realised he was in the presence of forces too stupendous to heed him.
+
+“Get him out,” said Mr. Garvace.
+
+Morrison seemed to be thinking out the ethics of his position. The idea of loyalty to his employer prevailed with him. He laid his hand on the door to open it; Parsons tried to disengage his hand. Mr. Garvace joined his effort to Morrison’s. Then the heart of Polly leapt and the world blazed up to wonder and splendour. Parsons disappeared behind the partition for a moment and reappeared instantly, gripping a thin cylinder of rolled huckaback. With this he smote at Morrison’s head. Morrison’s head ducked under the resounding impact, but he clung on and so did Mr. Garvace. The door came open, and then Mr. Garvace was staggering back, hand to head; his autocratic, his sacred baldness, smitten. Parsons was beyond all control—a strangeness, a marvel. Heaven knows how the artistic struggle had strained that richly endowed temperament. “Say I can’t dress a window, you thundering old Humbug,” he said, and hurled the huckaback at his master. He followed this up by hurling first a blanket, then an armful of silesia, then a window support out of the window into the shop. It leapt into Polly’s mind that Parsons hated his own effort and was glad to demolish it. For a crowded second Polly’s mind was concentrated upon Parsons, infuriated, active, like a figure of earthquake with its coat off, shying things headlong.
+
+===Chinese===
+
+波利这会儿连往博尔顿床单布货堆后头藏都懒得装了。他意识到，眼前这些力量太过巨大，根本无暇理会他这号人。
+
+「把他弄出来。」加维斯先生说。
+
+莫里森像是在推敲自己处境的伦理。忠于东家的念头在他心里占了上风。他伸手搭上门要去开；帕森斯去掰他的手。加维斯先生也把自己的手劲加到了莫里森那边。这时波利的心一跳，整个世界轰然烧成了奇观与壮丽。帕森斯在隔板后一闪而没，随即立刻又出现，攥着一筒卷得细细的粗麻巾。他抡起它，照着莫里森的脑袋就是一家伙。莫里森的脑袋在响亮的一击底下一矮，可他仍死抓住不放，加维斯先生也照样抓住不放。门开了，接着加维斯先生便踉跄着往后退，一手捂头；他那专制的、神圣的秃顶，挨了敲。帕森斯已然全然失控——一桩奇景，一个奇迹。天知道这场艺术的搏斗把那副天资丰厚的性情绷到了什么田地。「说我不会摆橱窗，你这打雷的老骗子。」他说着，把那筒粗麻巾朝他的东家掷去。紧接着他又乘胜追击，先掷出一床毯子，再掷出一抱细斜纹布，又把一块橱窗托板从橱窗扔进了店堂。这念头在波利心里电光般一闪：帕森斯恨透了自己的这番心血，正巴不得亲手毁掉它。有一秒钟里印象挤挤挨挨，波利的心思全凝在帕森斯身上——他怒气冲天、身手飞快，像一尊脱了上衣的地震之神，把东西劈头盖脸地一路乱甩。
+
+===Original===
+
+Then he perceived the back of Mr. Garvace and heard his gubernatorial voice crying to no one in particular and everybody in general: “Get him out of the window. He’s mad. He’s dangerous. Get him out of the window.”
+
+Then a crimson blanket was for a moment over the head of Mr. Garvace, and his voice, muffled for an instant, broke out into unwonted expletive.
+
+Then people had arrived from all parts of the Bazaar. Luck, the ledger clerk, blundered against Polly and said, “Help him!” Somerville from the silks vaulted the counter, and seized a chair by the back. Polly lost his head. He clawed at the Bolton sheeting before him, and if he could have detached a piece he would certainly have hit somebody with it. As it was he simply upset the pile. It fell away from Polly, and he had an impression of somebody squeaking as it went down. It was the sort of impression one disregards. The collapse of the pile of goods just sufficed to end his subconscious efforts to get something to hit somebody with, and his whole attention focussed itself upon the struggle in the window. For a splendid instant Parsons towered up over the active backs that clustered about the shop window door, an active whirl of gesture, tearing things down and throwing them, and then he went under. There was an instant’s furious struggle, a crash, a second crash and the crack of broken plate glass. Then a stillness and heavy breathing.
+
+Parsons was overpowered.…
+
+===Chinese===
+
+随后他看见加维斯先生的背影，听见他那总督般的嗓音冲着不是任何一个人、又是一切的人喊：「把他从橱窗里弄出来。他疯了。他危险。把他从橱窗里弄出来。」
+
+接着，一条猩红的毯子有一瞬间罩住了加维斯先生的头，他的声音闷了一瞬，随即迸出一串难得一闻的咒骂。
+
+这时商场四面八方的人都赶到了。账簿员卢克（Luck）跌跌撞撞撞上波利，喊了声：「搭把手！」绸缎部的萨默维尔（Somerville）翻身跃过柜台，一把抓住一把椅子的椅背。波利慌了神。他朝面前的博尔顿床单布乱抓一气，若真能扯下一块来，他准会拿它砸人。结果他不过把整堆布扑倒了。布堆朝背离波利的方向倒下去，他有个印象：倒下去的当儿，有谁尖叫了一声。这种印象，人是只当没有的。货堆一塌，恰好终结了他潜意识里要找样东西砸什么人的努力，他的全部注意力便聚焦到橱窗里的搏斗上。有一瞬的辉煌：帕森斯在那群拥在橱窗小门前的活跃脊背上方高高耸起，一团飞旋的手势，扯下东西又扔出去，随后他就被压了下去。一瞬狂怒的挣扎，哗啦一声巨响，又一声巨响，还有厚玻璃板碎裂的脆响。然后是一片死寂和粗重的喘息。
+
+帕森斯被制住了。……
+
+===Original===
+
+Polly, stepping over scattered pieces of Bolton sheeting, saw his transfigured friend with a dark cut, that was not at present bleeding, on the forehead, one arm held by Somerville and the other by Morrison.
+
+“You—you—you—you annoyed me,” said Parsons, sobbing for breath.
+
+===Chinese===
+
+波利跨过散落一地的博尔顿床单布，看见他那容光焕发的朋友，额头上有一道此刻尚未流血的乌黑口子，一条胳膊被萨默维尔攥着，另一条被莫里森攥着。
+
+「你——你——你——你惹恼我了。」帕森斯说，喘得直抽气。
+
+### III / 三
+
+===Original===
+
+There are events that detach themselves from the general stream of occurrences and seem to partake of the nature of revelations. Such was this Parsons affair. It began by seeming grotesque; it ended disconcertingly. The fabric of Mr. Polly’s daily life was torn, and beneath it he discovered depths and terrors.
+
+Life was not altogether a lark.
+
+The calling in of a policeman seemed at the moment a pantomime touch. But when it became manifest that Mr. Garvace was in a fury of vindictiveness, the affair took on a different complexion. The way in which the policeman made a note of everything and aspirated nothing impressed the sensitive mind of Polly profoundly. Polly presently found himself straightening up ties to the refrain of: “’E then ’it you on the ’ed and—”
+
+In the dormitory that night Parsons had become heroic. He sat on the edge of the bed with his head bandaged, packing very slowly and insisting over and again: “He ought to have left my window alone, O’ Man. He didn’t ought to have touched my window.”
+
+===Chinese===
+
+有些事件会从万事的总流里分离出来，仿佛带上几分天启的性质。这桩帕森斯事件便是一例。它开场时显得荒诞，收场时却叫人心神不宁。波利先生日常生活的织物被撕开了，在底下，他发现了深渊和恐怖。
+
+生活并不全是一场嬉闹。
+
+当时把警察叫来，看着像哑剧里添的一笔。可等看清加维斯先生正处在复仇的狂怒之中，这事便换上了一副颜色。那警察事事笔记、却一个送气音也不发的做派，在波利敏感的心灵上印得极深。不多时，波利发觉自己正一支一支地理着领带，脑子里回环往复地响着那句叠句：「他接着就在你脑袋上敲了一记，接着——」
+
+当晚在宿舍里，帕森斯成了英雄。他头上缠着绷带坐在床沿，慢慢腾腾地收拾行李，一遍又一遍地坚持：「他本不该动我的橱窗，老伙计。他就压根儿不该碰我的橱窗。」
+
+===Original===
+
+Polly was to go to the police court in the morning as a witness. The terror of that ordeal almost overshadowed the tragic fact that Parsons was not only summoned for assault, but “swapped,” and packing his box. Polly knew himself well enough to know he would make a bad witness. He felt sure of one fact only, namely, that “’E then ’it ’im on the ’ed and—” All the rest danced about in his mind now, and how it would dance about on the morrow Heaven only knew. Would there be a cross-examination? Is it perjoocery to make a slip? People did sometimes perjuice themselves. Serious offence.
+
+Platt was doing his best to help Parsons, and inciting public opinion against Morrison. But Parsons would not hear of anything against Morrison. “He was all right, O’ Man—according to his lights,” said Parsons. “It isn’t him I complain of.”
+
+He speculated on the morrow. “I shall *’ave* to pay a fine,” he said. “No good trying to get out of it. It’s true I hit him. I hit him”—he paused and seemed to be seeking an exquisite accuracy. His voice sank to a confidential note;—“On the head—about here.”
+
+He answered the suggestion of a bright junior apprentice in a corner of the dormitory. “What’s the good of a cross summons?” he replied; “with old Corks, the chemist, and Mottishead, the house agent, and all that lot on the Bench? Humble Pie, that’s my meal tomorrow, O’ Man. Humble Pie.”
+
+===Chinese===
+
+第二天早晨，波利要以证人身份上治安法庭。这一场的恐怖，几乎盖过了那件惨痛的事实：帕森斯不但因殴打罪被传唤，还被「卷了铺盖」，正在收拾箱子。波利对自知之明还是有的，深知自己会当个蹩脚证人。他只对一件事实有把握，即：「他接着就在他脑袋上敲了一记，接着——」其余一切此刻都在他脑子里团团打转，到了明天会转成什么光景，只有天知道。会不会有盘问？说走一嘴算不算「伪证罪」？（他把这个词念成了「危证罪」。）人有时候确实会「危证」了自己。罪过不轻。
+
+普拉特正尽力帮衬帕森斯，同时煽动舆论声讨莫里森。可帕森斯听不得半句对莫里森不利的话。「他没毛病，老伙计——各照各的良心行事罢了。」帕森斯说。「我抱怨的不是他。」
+
+他盘算着明天。「我*少不得*要交一笔罚金。」他说。「想赖也赖不掉。我确实打了他。我打了他」——他顿了顿，像是在寻找一种精确入微的措辞。他的声音沉成咬耳朵的调子；——「打在头上——大概在这儿。」
+
+他这是在回答宿舍角落里一个机灵鬼小学徒出的主意。「反递一张传票有什么用处？」他答道；「想想坐在审判席上的是谁——老科克斯（Corks）药剂师、房产经纪人莫蒂斯黑德（Mottishead），还有那一号人物的全体？赔罪馅饼，那才是我明天的饭食，老伙计。赔罪馅饼。」
+
+===Original===
+
+Packing went on for a time.
+
+“But Lord! what a life it is!” said Parsons, giving his deep notes scope. “Ten-thirty-five a man trying to do his duty, mistaken perhaps, but trying his best; ten-forty—Ruined! Ruined!” He lifted his voice to a shout. “Ruined!” and dropped it to “Like an earthquake.”
+
+“Heated altaclation,” said Polly.
+
+“Like a blooming earthquake!” said Parsons, with the notes of a rising wind.
+
+He meditated gloomily upon his future and a colder chill invaded Polly’s mind. “Likely to get another crib, ain’t I—with assaulted the guvnor on my reference. I suppose, though, he won’t give me refs. Hard enough to get a crib at the best of times,” said Parsons.
+
+===Chinese===
+
+收拾行李又进行了一阵。
+
+「可是天哪！这过的是什么日子！」帕森斯说，放他那副低音出去撒欢。「十点三十五分，一个人还在恪尽职守，兴许有差错，可尽了全力；十点四十分——毁了！毁了！」他放声高喊。「毁了！」又把嗓音落下去：「像一场地震。」
+
+「火热的『争震』。」波利说。（altaclation——他把「口角」altercation 一词念歪了。）
+
+「像一场盛开的大地震！」帕森斯说，嗓音里卷着渐起的风声。
+
+他阴沉沉地思虑起自己的前程，一阵更冷的寒意侵入了波利的心。「我这下家还好找吗，嗯？——荐书上写着『殴打过东家』。不过我料想，他多半压根儿不肯给我写荐书。年景顶好的时候，找口饭碗都够费劲的。」帕森斯说。
+
+===Original===
+
+“You ought to go round with a show, O’ Man,” said Mr. Polly.
+
+Things were not so dreadful in the police court as Mr. Polly had expected. He was given a seat with other witnesses against the wall of the court, and after an interesting larceny case Parsons appeared and stood, not in the dock, but at the table.
+
+By that time Mr. Polly’s legs, which had been tucked up at first under his chair out of respect to the court, were extended straight before him and his hands in his trouser pockets.
+
+He was inventing names for the four magistrates on the bench, and had got to “the Grave and Reverend Signor with the palatial Boko,” when his thoughts were recalled to gravity by the sound of his name.
+
+He rose with alacrity and was fielded by an expert policeman from a brisk attempt to get into the vacant dock.
+
+===Chinese===
+
+「你该随个戏班跑码头去，老伙计。」波利先生说。
+
+治安法庭里的光景，并不像波利先生预料的那样可怕。他同其他证人一起，被安置在法庭墙边的座位上；听完一桩引人入胜的盗窃案，帕森斯出庭了，站的不是被告席，而是那张案桌。
+
+到这时候，波利先生那两条起初出于对法庭的敬意缩在椅子底下的腿，早已笔直伸在了身前，两只手也插进了裤袋。
+
+他正给审判席上的四位治安推事起名字，已经起到了「庄重可敬、鼻若宫阙的老爷」，忽然听到自己的名字，思绪才被召回庄严里来。
+
+他一跃而起，劲头十足地就要钻进空着的被告席，被一名老练的警察像截球似的半路截了下来。
+
+===Original===
+
+The clerk to the Justices repeated the oath with incredible rapidity.
+
+“Right O,” said Mr. Polly, but quite respectfully, and kissed the book.
+
+His evidence was simple and quite audible after one warning from the superintendent of police to “speak up.” He tried to put in a good word for Parsons by saying he was “naturally of a choleraic disposition,” but the start and the slow grin of enjoyment upon the face of the grave and Reverend Signor with the palatial Boko suggested that the word was not so good as he had thought it. The rest of the bench was frankly puzzled and there were hasty consultations.
+
+“You mean ’e ’as a ’ot temper,” said the presiding magistrate.
+
+“I mean ’e ’as a ’ot temper,” replied Polly, magically incapable of aspirates for the moment.
+
+===Chinese===
+
+治安官书记员以不可思议的飞快，把誓词念了一遍。
+
+「好嘞。」波利先生说，语气却相当地恭敬，吻了《圣经》。
+
+他的证词很简单，经警长一句「说大声点」的提醒之后，也听得十分清楚。他想替帕森斯美言几句，便说帕森斯「天生一副霍乱性的脾气」，可是那位庄重可敬、鼻若宫阙的老爷先是吓了一跳，随即脸上慢慢绽开一朵心领神会的笑，这表明，这个词不如他原先想的那么妥帖。审判席上其余几位索性满脸困惑，赶忙凑头商议。
+
+「你是说，他脾气火爆。」审判长说。
+
+「我是说，他脾气火爆。」波利答道，这一刻变戏法似的一个送气音也发不出来了。
+
+===Original===
+
+“You don’t mean ’e ketches cholera.”
+
+“I mean—he’s easily put out.”
+
+“Then why can’t you say so?” said the presiding magistrate.
+
+Parsons was bound over.
+
+===Chinese===
+
+「你总不是说他招上了霍乱。」
+
+「我是说——他容易上火。」
+
+「那你方才为什么不这么直说？」审判长说。
+
+帕森斯被谕令具结了事。
+
+===Original===
+
+He came for his luggage while everyone was in the shop, and Garvace would not let him invade the business to say goodbye. When Mr. Polly went upstairs for margarine and bread and tea, he slipped on into the dormitory at once to see what was happening further in the Parsons case. But Parsons had vanished. There was no Parsons, no trace of Parsons. His cubicle was swept and garnished. For the first time in his life Polly had a sense of irreparable loss.
+
+A minute or so after Platt dashed in.
+
+“Ugh!” he said, and then discovered Polly. Polly was leaning out of the window and did not look around. Platt went up to him.
+
+“He’s gone already,” said Platt. “Might have stopped to say goodbye to a chap.”
+
+There was a little pause before Polly replied. He thrust his finger into his mouth and gulped.
+
+“Bit on that beastly tooth of mine,” he said, still not looking at Platt. “It’s made my eyes water, something chronic. Anyone might think I’d been piping my eye, by the look of me.”
+
+===Chinese===
+
+趁大家都在店堂里，他回来取走了行李，加维斯不许他踏进店务重地道别。波利先生上楼去取人造黄油、面包和茶叶时，顺势接着溜进宿舍，要看看帕森斯案还有什么下文。可帕森斯已经无影无踪。没有帕森斯，没有帕森斯的一丝痕迹。他的小隔间已打扫干净、修饰停当。生平头一回，波利有了一种无可弥补的失落。
+
+一分钟刚过，普拉特冲了进来。
+
+「呃！」他说，随即发现了波利。波利正探身窗外，没有回头。普拉特走到他跟前。
+
+「他已经走啦。」普拉特说。「也不停下跟哥们儿道个别。」
+
+隔了一小会儿，波利才答话。他把手指塞进嘴里，咽了口唾沫。
+
+「我那颗该死的牙又闹上了。」他说，仍旧不看普拉特。「疼得我眼泪直流，那股厉害劲儿没法提。瞧我这副模样，人家还当我在哭鼻子呢。」
+
 ## III Cribs / 三、饭碗
 
 ### I / 一
@@ -798,3054 +1302,6 @@ But phrases of that sort had no appeal for Mr. Polly.
 事实上，他全部烦恼的种种要素，早已被某位额头高耸、戴眼镜的先生妥帖诊断过了。此公住在海伯里（Highbury），戴一副金质*夹鼻眼镜*（*pince-nez*），大部分时间在改革俱乐部（Reform Club）那座美丽的图书室里写作。这位先生并不认识波利先生其人，却笼统地论到过他，称他为「那些失调的单元之一——在一个未能发展出与其复杂性相称的集体智识与集体秩序意志的社会里，这类单元比比皆是」。
 
 可那一类的词句，对波利先生毫无吸引力。
-
-## VIII Making an End to Things / 八、了断一切
-
-### I / 一
-
-===Original===
-
-Mr. Polly designed his suicide with considerable care, and a quite remarkable altruism. His passionate hatred for Miriam vanished directly the idea of getting away from her forever became clear in his mind. He found himself full of solicitude then for her welfare. He did not want to buy his release at her expense. He had not the remotest intention of leaving her unprotected with a painfully dead husband and a bankrupt shop on her hands. It seemed to him that he could contrive to secure for her the full benefit of both his life insurance and his fire insurance if he managed things in a tactful manner. He felt happier than he had done for years scheming out this undertaking, albeit it was perhaps a larger and somberer kind of happiness than had fallen to his lot before. It amazed him to think he had endured his monotony of misery and failure for so long.
-
-But there were some queer doubts and questions in the dim, half-lit background of his mind that he had very resolutely to ignore. “Sick of it,” he had to repeat to himself aloud, to keep his determination clear and firm. His life was a failure, there was nothing more to hope for but unhappiness. Why shouldn’t he?
-
-His project was to begin the fire with the stairs that led from the ground floor to the underground kitchen and scullery. This he would soak with paraffin, and assist with firewood and paper, and a brisk fire in the coal cellar underneath. He would smash a hole or so in the stairs to ventilate the blaze, and have a good pile of boxes and paper, and a convenient chair or so in the shop above. He would have the paraffin can upset and the shop lamp, as if awaiting refilling, at a convenient distance in the scullery ready to catch. Then he would smash the house lamp on the staircase, a fall with that in his hand was to be the ostensible cause of the blaze, and then he would cut his throat at the top of the kitchen stairs, which would then become his funeral pyre. He would do all this on Sunday evening while Miriam was at church, and it would appear that he had fallen downstairs with the lamp, and been burnt to death. There was really no flaw whatever that he could see in the scheme. He was quite sure he knew how to cut his throat, deep at the side and not to saw at the windpipe, and he was reasonably sure it wouldn’t hurt him very much. And then everything would be at an end.
-
-===Chinese===
-
-波利先生盘算他的自杀，盘算得相当周密，还带着一种相当了不起的利他精神。一旦永远摆脱米丽亚姆的念头在他脑子里清晰起来，他对她那一腔炽烈的憎恨顿时烟消云散。他发现自己转而满心牵挂起她的境况来。他不愿意自己的解脱以她破财为代价。他丝毫没有意思把她撇在无依无靠的境地，手里攥着一个死得苦不堪言的丈夫和一爿破了产的铺子。他觉得，只要手段周全得法，他满可以设法让她把他的人寿保险和火灾保险两笔赔款都十足拿到手。他为这项工程的筹谋感到快活，多年来不曾这样快活过了——尽管这份快活，兴许比他一向命里分得的那些更宏大，也更阴沉。想到自己竟忍了那么久那千篇一律的悲惨与失败，他自己都觉得惊奇。
-
-可是在他心灵昏暗、半明半暗的后景里，还蛰伏着一些古怪的疑虑和诘问，他只好狠下心来不予理会。「受够了，」他不得不对自己出声念叨，好叫决心保持清亮坚定。他这一生是败了，除了不幸福，再没什么可指望的。那他为什么就不该呢？
-
-他的计划，是让火从那道由底层通往地下厨房和洗涤间的楼梯烧起。他要用石蜡油把楼梯浸透，拿柴火和纸张助阵，再在底下的煤窖里生起一炉旺火。他要在楼梯上砸出几个窟窿给火通风，在楼上铺子里堆起一大堆盒子和纸，再安置一两把方便就手的椅子。他要让石蜡油罐翻倒在地，铺子的那盏油灯——仿佛正候着添油似的——摆在洗涤间里距离合宜的地方，好接火。然后他把楼梯上那盏家用油灯砸碎：手里拿着灯摔一跤，便是这场大火的表面起因；随后他就在厨房楼梯顶上割喉，那道楼梯届时便成了他的火葬柴堆。这一切都定在礼拜天傍晚米丽亚姆上教堂的时候；事后看来，便是他拿着灯摔下了楼梯，活活烧死。在他眼里，这计划简直天衣无缝。他很有把握自己懂得怎样割喉——要从侧面深深割进去，别去锯气管——而且他满可以肯定，那不会太疼。然后，一切便都到了头。
-
-===Original===
-
-There was no particular hurry to get the thing done, of course, and meanwhile he occupied his mind with possible variations of the scheme.﻿ ﻿…
-
-It needed a particularly dry and dusty east wind, a Sunday dinner of exceptional virulence, a conclusive letter from Konk, Maybrick, Ghool and Gabbitas, his principal and most urgent creditors, and a conversation with Miriam arising out of arrears of rent and leading on to mutual character sketching, before Mr. Polly could be brought to the necessary pitch of despair to carry out his plans. He went for an embittering walk, and came back to find Miriam in a bad temper over the tea things, with the brewings of three-quarters of an hour in the pot, and hot buttered muffin gone leathery. He sat eating in silence with his resolution made.
-
-===Chinese===
-
-当然，这事也犯不着急着办；这段时间里，他便拿这项计划的种种可能变体来占据心思。……
-
-这得凑齐好几样条件：一场格外干燥多尘的东风；一顿毒性特别猛烈的礼拜天正餐；一封来自孔克、梅布里克、古尔与加比特斯（Konk, Maybrick, Ghool and Gabbitas）——他那些最主要的、催得最凶的债主——的判决式来信；再加上一场由拖欠房租而起、一路演变成互相描画对方品行的与米丽亚姆的谈话——如此这般，才能把波利先生逼到实施计划所必需的那一档绝望上。他出门散了个窝火的步，回来只见米丽亚姆正对着茶具发脾气：壶里闷了三刻钟的茶，抹了黄油的烤玛芬也闷成了皮子。他一言不发地坐下吃饭，主意已定。
-
-===Original===
-
-“Coming to church?” said Miriam after she had cleared away.
-
-“Rather. I got a lot to be grateful for,” said Mr. Polly.
-
-“You got what you deserve,” said Miriam.
-
-“Suppose I have,” said Mr. Polly, and went and stared out of the back window at a despondent horse in the hotel yard.
-
-===Chinese===
-
-「去教堂吗？」收拾完碗盏，米丽亚姆问。
-
-「当然。我有的是该感恩的事。」波利先生说。
-
-「你落到今天，是应得的。」米丽亚姆说。
-
-「就算是应得的吧。」波利先生说，说罢走到后窗前，望着旅馆院子里一匹垂头丧气的马出神。
-
-===Original===
-
-He was still standing there when Miriam came downstairs dressed for church. Something in his immobility struck home to her. “You’d better come to church than mope,” she said.
-
-“I shan’t mope,” he answered.
-
-She remained still for a moment. Her presence irritated him. He felt that in another moment he should say something absurd to her, make some last appeal for that understanding she had never been able to give. “Oh! *go* to church!” he said.
-
-In another moment the outer door slammed upon her. “Good riddance!” said Mr. Polly.
-
-===Chinese===
-
-他还站在那儿，米丽亚姆已经穿戴整齐下了楼，预备上教堂。他那纹丝不动的样子里有点什么，直触到她心里。「与其在这儿闷着，你还不如上教堂去。」她说。
-
-「我不会闷。」他答道。
-
-她静立了片刻。她人在跟前就叫他烦躁。他觉得再过一刻，自己就要对她说出什么荒唐话来，要作最后一次恳求，恳求那份她从来给不了的理解。「噢！*上你的*教堂去吧！」他说。
-
-再一刻，大门在她身后砰地关上。「走了干净！」波利先生说。
-
-===Original===
-
-He turned about. “I’ve had my whack,” he said.
-
-He reflected. “I don’t see she’ll have any cause to holler,” he said. “Beastly Home! Beastly Life!”
-
-For a space he remained thoughtful. “Here goes!” he said at last.
-
-===Chinese===
-
-他转过身来。「我那份罪受够了。」他说。
-
-他寻思了一下。「我看她也没什么好嚎的。」他说。「可恶的家！可恶的人生！」
-
-他出了一会儿神。「就这么干了！」他终于说。
-
-### II / 二
-
-===Original===
-
-For twenty minutes Mr. Polly busied himself about the house, making his preparations very neatly and methodically.
-
-He opened the attic windows in order to make sure of a good draught through the house, and drew down the blinds at the back and shut the kitchen door to conceal his arrangements from casual observation. At the end he would open the door on the yard and so make a clean clear draught right through the house. He hacked at, and wedged off, the tread of a stair. He cleared out the coals from under the staircase, and built a neat fire of firewood and paper there, he splashed about paraffin and arranged the lamps and can even as he had designed, and made a fine inflammable pile of things in the little parlour behind the shop. “Looks pretty arsonical,” he said as he surveyed it all. “Wouldn’t do to have a caller now. Now for the stairs!”
-
-===Chinese===
-
-足足二十分钟，波利先生在屋子里忙进忙出，各项准备做得干净利落、井井有条。
-
-他打开顶楼的窗子，确保屋里有股好穿堂风；又放下后面的百叶窗，关上厨房门，免得他的布置被偶尔一瞥瞧了去。到最后他再敞开朝院子的门，好教一股干干净净的穿堂风直贯全屋。他又砍又撬，弄掉了一级楼梯的踏板。他清出楼梯底下的存煤，用柴火和纸在那儿架起一炉齐整的火；他把石蜡油泼洒开来，把油灯和油罐照原设计摆布停当，又在铺子后头的小客厅里堆起一座漂亮的易燃物山。他把这一切检阅了一遍。「瞧着还挺有纵火气的。」他说。「这会儿可来不得客人。现在，上楼梯！」
-
-===Original===
-
-“Plenty of time,” he assured himself, and took the lamp which was to explain the whole affair, and went to the head of the staircase between the scullery and the parlour. He sat down in the twilight with the unlit lamp beside him and surveyed things. He must light the fire in the coal cellar under the stairs, open the back door, then come up them very quickly and light the paraffin puddles on each step, then sit down here again and cut his throat.
-
-He drew his razor from his pocket and felt the edge. It wouldn’t hurt much, and in ten minutes he would be indistinguishable ashes in the blaze.
-
-And this was the end of life for him!
-
-The end! And it seemed to him now that life had never begun for him, never! It was as if his soul had been cramped and his eyes bandaged from the hour of his birth. Why had he lived such a life? Why had he submitted to things, blundered into things? Why had he never insisted on the things he thought beautiful and the things he desired, never sought them, fought for them, taken any risk for them, died rather than abandon them? They were the things that mattered. Safety did not matter. A living did not matter unless there were things to live for.﻿ ﻿…
-
-He had been a fool, a coward and a fool, he had been fooled too, for no one had ever warned him to take a firm hold upon life, no one had ever told him of the littleness of fear, or pain, or death; but what was the good of going through it now again? It was over and done with.
-
-The clock in the back parlour pinged the half hour.
-
-===Chinese===
-
-「时间富余得很。」他给自己吃定心丸，拿起那盏将要解释整个事件的油灯，走到洗涤间与客厅之间的楼梯顶头。他在暮色里坐下，未点的油灯搁在手边，把全局打量了一番。他得先点着楼梯底下煤窖里的火，打开后门，再飞快跑上来，点着每级台阶上的石蜡油洼，然后回到这儿坐下，割喉。
-
-他从口袋里掏出剃刀，试了试锋口。不会太疼的，十分钟以后，他就是烈焰里一堆无从分辨的灰烬了。
-
-这就是他一生的尽头了！
-
-尽头！而他此刻才恍然，人生于他从来不曾开始过，从来不曾！仿佛从落地的时辰起，他的灵魂就受着拘束，眼睛就蒙着布。他为什么过了这样的一生？为什么事事屈从、处处误撞？为什么他从不坚持他觉得美的东西、他渴望的东西，从不追寻它们、为它们奋斗、为它们冒一点险、宁死也不肯舍弃？要紧的是那些东西。安稳不要紧。生计也不要紧——除非有值得为之活着的东西。……
-
-他一直是个傻子，一个懦夫兼傻子；他也一直受人愚弄，因为从没有人警告过他要牢牢抓住人生，从没有人对他讲过恐惧、疼痛与死亡的渺小；可现在再把这些从头想一遍，又有什么用处？一切都完了结了。
-
-后客厅的钟叮地敲了半点。
-
-===Original===
-
-“Time!” said Mr. Polly, and stood up.
-
-For an instant he battled with an impulse to put it all back, hastily, guiltily, and abandon this desperate plan of suicide forever.
-
-But Miriam would smell the paraffin!
-
-“No way out this time, O’ Man,” said Mr. Polly; and he went slowly downstairs, matchbox in hand.
-
-===Chinese===
-
-「到时候了！」波利先生说，站起身来。
-
-有那么一瞬，他同一股冲动搏斗了一场：慌慌张张、负疚深重地把一切归还原位，永远放弃这个孤注一掷的自杀计划。
-
-可米丽亚姆会闻出石蜡油味儿来！
-
-「这回可没退路了，老伙计。」波利先生说；他手握火柴盒，慢慢走下楼去。
-
-===Original===
-
-He paused for five seconds, perhaps, to listen to noises in the yard of the Royal Fishbourne Hotel before he struck his match. It trembled a little in his hand. The paper blackened, and an edge of blue flame ran outward and spread. The fire burnt up readily, and in an instant the wood was crackling cheerfully.
-
-Someone might hear. He must hurry.
-
-He lit a pool of paraffin on the scullery floor, and instantly a nest of snaky, wavering blue flame became agog for prey. He went up the stairs three steps at a time with one eager blue flicker in pursuit of him. He seized the lamp at the top. “Now!” he said and flung it smashing. The chimney broke, but the glass receiver stood the shock and rolled to the bottom, a potential bomb. Old Rumbold would hear that and wonder what it was!﻿ ﻿… He’d know soon enough!
-
-===Chinese===
-
-他停了大概五秒钟，听听皇家菲什伯恩（Fishbourne）酒店院子里的动静，然后才划着火柴。火柴在他手里微微发抖。纸黑了，一线蓝火苗向外蹿开、漫开。火很顺当地烧了起来，转眼间柴火已经噼啪作响、一片欢腾。
-
-说不定有人会听见。他得赶紧。
-
-他点着洗涤间地面上的一洼石蜡油，霎时间，一窝蛇一般摇曳的蓝火苗便张望起猎物来。他一步三级蹿上楼梯，一道急切的蓝色火光在身后紧追。他在楼梯顶上抓起油灯。「就是现在！」他说着，狠狠把它掼了下去。灯罩碎了，可玻璃油罐经受住了这一撞，一路滚到楼梯底下，成了一枚待炸的炸弹。老伦博尔德（Rumbold）会听见的，还会纳闷那是什么！……他很快就知道！
-
-===Original===
-
-Then Mr. Polly stood hesitating, razor in hand, and then sat down. He was trembling violently, but quite unafraid.
-
-He drew the blade lightly under one ear. “Lord!” but it stung like a nettle!
-
-Then he perceived a little blue thread of flame running up his leg. It arrested his attention, and for a moment he sat, razor in hand, staring at it. It must be paraffin on his trousers that had caught fire on the stairs. Of course his legs were wet with paraffin! He smacked the flicker with his hand to put it out, and felt his leg burn as he did so. But his trousers still charred and glowed. It seemed to him necessary that he must put this out before he cut his throat. He put down the razor beside him to smack with both hands very eagerly. And as he did so a thin tall red flame came up through the hole in the stairs he had made and stood still, quite still as it seemed, and looked at him. It was a strange-looking flame, a flattish salmon colour, redly streaked. It was so queer and quiet mannered that the sight of it held Mr. Polly agape.
-
-“Whuff!” went the can of paraffin below, and boiled over with stinking white fire. At the outbreak the salmon-coloured flames shivered and ducked and then doubled and vanished, and instantly all the staircase was noisily ablaze.
-
-===Chinese===
-
-接着，波利先生手握剃刀站住，踌躇片刻，又坐了下来。他抖得厉害，却全无惧意。
-
-他让刀刃在一只耳朵底下轻轻拉过。「天哪！」竟像荨麻蜇的一样刺痛！
-
-随后他看见一缕细细的蓝色火苗正顺着他的腿往上蹿。它攫住了他的注意，有一瞬间，他手握剃刀坐在那里，直勾勾盯着它。准是溅上裤子的石蜡油在楼梯上着起来了。他两条腿当然浸透了石蜡油！他用手去拍那点闪动的火苗，想拍灭它，拍的时候只觉得腿上火辣辣地烧。可裤子还在焦糊发亮。他觉得非先把这个弄灭不可，然后才能割喉。他把剃刀搁在手边，急赤白脸地伸出双手去拍。就在这时，一道细高细高的红火苗，从他凿开的楼梯窟窿里钻了上来，站定不动——瞧着是纹丝不动——望着他。那火苗模样古怪，一副扁扁的鲑鱼肉色，带着一道道红纹。它那副又怪又斯文的做派，看得波利先生目瞪口呆。
-
-「呼！」底下那罐石蜡油响了，翻涌出一股恶臭的白火。这一炸，鲑鱼肉色的火苗们哆嗦了一下、一矮身，随即一折，不见了，转眼间整道楼梯已经轰轰烈烈烧成一片。
-
-===Original===
-
-Mr. Polly sprang up and backwards, as though the uprushing tongues of fire were a pack of eager wolves.
-
-“Good Lord!” he cried like a man who wakes up from a dream.
-
-He swore sharply and slapped again at a recrudescent flame upon his leg.
-
-“What the Deuce shall I do? I’m soaked with the confounded stuff!”
-
-He had nerved himself for throat-cutting, but this was fire!
-
-He wanted to delay things, to put them out for a moment while he did his business. The idea of arresting all this hurry with water occurred to him.
-
-===Chinese===
-
-波利先生猛地向后弹起，仿佛那向上奔涌的火舌是一群急不可耐的饿狼。
-
-「老天爷！」他大叫，像个从梦里惊醒过来的人。
-
-他狠狠咒骂一声，又去拍腿上复燃的火。
-
-「这可叫我怎么办？我浑身上下浸透了这该死的玩意儿！」
-
-他咬牙横下心来准备的是割喉，可这是火！
-
-他想让事情缓一缓，先歇火片刻，等他办完自己的事。用水把这一片急茬压下去的念头，在他脑子里冒了出来。
-
-===Original===
-
-There was no water in the little parlour and none in the shop. He hesitated for a moment whether he should not run upstairs to the bedrooms and get a ewer of water to throw on the flames. At this rate Rumbold’s would be ablaze in five minutes! Things were going all too fast for Mr. Polly. He ran towards the staircase door, and its hot breath pulled him up sharply. Then he dashed out through his shop. The catch of the front door was sometimes obstinate; it was now, and instantly he became frantic. He rattled and stormed and felt the parlour already ablaze behind him. In another moment he was in the High Street with the door wide open.
-
-The staircase behind him was crackling now like horsewhips and pistol shots.
-
-He had a vague sense that he wasn’t doing as he had proposed, but the chief thing was his sense of that uncontrolled fire within. What was he going to do? There was the fire brigade station next door but one.
-
-The Fishbourne High Street had never seemed so empty.
-
-===Chinese===
-
-小客厅里没有水，铺子里也没有。他迟疑了一下，要不要跑上楼到卧室里取一罐水来浇火。照这个势头，伦博尔德家五分钟后就要烧起来！事情对波利先生来说进展得太快了。他朝楼梯间的门冲去，一股灼热的气息猛地把他逼了回来。他随即穿过铺子直冲出去。前门的门闩有时候闹别扭，这会儿正闹着，他顿时慌了神。他连拉带砸、暴跳如雷，只觉得背后的客厅已经烧成一片。转眼间他已置身大街，店门大敞四开。
-
-身后的楼梯此刻噼啪炸响，像马鞭抽打、手枪开火。
-
-他隐隐觉得自己的所作所为不合原计划，可要紧的是他心里那股失控大火的感觉。他打算怎么办？隔一个门面就是消防队站。
-
-菲什伯恩的大街，从没显得这样空过。
-
-===Original===
-
-Far off at the corner by the God’s Providence Inn a group of three stiff hobbledehoys in their black, best clothes, conversed intermittently with Taplow, the policeman.
-
-“Hi!” bawled Mr. Polly to them. “Fire! Fire!” and struck by a horrible thought, the thought of Rumbold’s deaf mother-in-law upstairs, began to bang and kick and rattle with the utmost fury at Rumbold’s shop door.
-
-“Hi!” he repeated, “*Fire!*”
-
-===Chinese===
-
-远处，天佑客栈（God’s Providence Inn）所在的拐角上，三个穿着黑色盛装、浑身僵硬的半大小子，正有一搭没一搭地跟警察塔普洛（Taplow）闲谈。
-
-「喂！」波利先生朝他们大喊。「着火了！着火了！」这时一个可怕的念头击中了他——伦博尔德家楼上那位聋老太太——他开始十成十地狂怒起来，对着伦博尔德的店门连砸带踢连擂。
-
-「喂！」他又喊，「*着火了！*」
-
-### III / 三
-
-===Original===
-
-That was the beginning of the great Fishbourne fire, which burnt its way sideways into Mr. Rusper’s piles of crates and straw, and backwards to the petrol and stabling of the Royal Fishbourne Hotel, and spread from that basis until it seemed half Fishbourne would be ablaze. The east wind, which had been gathering in strength all that day, fanned the flame; everything was dry and ready, and the little shed beyond Rumbold’s in which the local Fire Brigade kept its manual, was alight before the Fishbourne fire hose could be saved from disaster. In marvellously little time a great column of black smoke, shot with red streamers, rose out of the middle of the High Street, and all Fishbourne was alive with excitement.
-
-Much of the more respectable elements of Fishbourne society was in church or chapel; many, however, had been tempted by the blue sky and the hard freshness of spring to take walks inland, and there had been the usual disappearance of loungers and conversationalists from the beach and the back streets when at the hour of six the shooting of bolts and the turning of keys had ended the British Ramadan, that weekly interlude of drought our law imposes. The youth of the place were scattered on the beach or playing in back yards, under threat if their clothes were dirtied, and the adolescent were disposed in pairs among the more secluded corners to be found upon the outskirts of the place. Several godless youths, seasick but fishing steadily, were tossing upon the sea in old Tarbold’s, the infidel’s, boat, and the Clamps were entertaining cousins from Port Burdock. Such few visitors as Fishbourne could boast in the spring were at church or on the beach. To all these that column of smoke did in a manner address itself. “Look here!” it said, “this, within limits, is your affair; what are you going to do?”
-
-===Chinese===
-
-这就是菲什伯恩大火的开端。大火向侧面烧进了拉斯珀（Rusper）先生成堆的板条箱和稻草，向后烧到了皇家菲什伯恩酒店的汽油和马厩，又以那里为根基四处蔓延，直到半个菲什伯恩眼看都要烧起来。那股一整天越聚越猛的东风扇着火势；样样东西又干又现成；伦博尔德家后头那座本地消防队存放手动水泵的小棚子，没等菲什伯恩的水龙带从劫难里抢救出来，自己先着了。顷刻之间，一根裹着红绸带的大黑烟柱从大街当心升起，整个菲什伯恩都沸腾了。
-
-菲什伯恩社会上较为体面的成分，大半在教堂或礼拜堂里；不过也有许多人，受不住蓝天和春日那凛冽的清新的诱惑，到内陆散步去了；而到了六点钟，门闩一响、钥匙一转，英国式斋月——我国法律强加的每周禁酒间歇——一结束，海滩和后街上的闲人闲谈客照例一齐消失。这地方的少年们散在海滩上，或在后院里玩耍——衣服弄脏了便有挨罚之虞；青春期的则成双作对，分布在镇郊找得到的比较僻静的角落里。几个不信神的年轻人，晕着船却稳稳地钓着鱼，在老塔博尔德——那个异教徒——的船上随浪颠簸；克拉普（Clamp）一家正招待波特伯达克来的表亲。菲什伯恩在春天足以夸口的那寥寥几位游客，不是在教堂就是在海滩。那根烟柱多少算是冲着所有这些人说的。「瞧啊！」它说，「这事，不过分地说，是你们的事；你们打算怎么办？」
-
-===Original===
-
-The three hobbledehoys, had it been a weekday and they in working clothes, might have felt free to act, but the stiffness of black was upon them and they simply moved to the corner by Rusper’s to take a better view of Mr. Polly beating at the door. The policeman was a young, inexpert constable with far too lively a sense of the public house. He put his head inside the Private Bar to the horror of everyone there. But there was no breach of the law, thank Heaven! “Polly’s and Rumbold’s on fire!” he said, and vanished again. A window in the top story over Boomer’s shop opened, and Boomer, captain of the Fire Brigade, appeared, staring out with a blank expression. Still staring, he began to fumble with his collar and tie; manifestly he had to put on his uniform. Hinks’ dog, which had been lying on the pavement outside Wintershed’s, woke up, and having regarded Mr. Polly suspiciously for some time, growled nervously and went round the corner into Granville Alley. Mr. Polly continued to beat and kick at Rumbold’s door.
-
-Then the public houses began to vomit forth the less desirable elements of Fishbourne society, boys and men were moved to run and shout, and more windows went up as the stir increased. Tashingford, the chemist, appeared at his door, in shirt sleeves and an apron, with his photographic plate holders in his hand. And then like a vision of purpose came Mr. Gambell, the greengrocer, running out of Clayford’s Alley and buttoning on his jacket as he ran. His great brass fireman’s helmet was on his head, hiding it all but the sharp nose, the firm mouth, the intrepid chin. He ran straight to the fire station and tried the door, and turned about and met the eye of Boomer still at his upper window. “The key!” cried Mr. Gambell, “the key!”
-
-===Chinese===
-
-那三个半大小子，若是平常日子、穿着干活衣裳，兴许就放胆行动了；可这会儿一身黑衣硬邦邦箍在身上，他们只是挪到拉斯珀铺子那边的拐角上，好把波利先生砸门的场面看得更真切些。那警察是个年轻没历练的巡警，对酒馆的心思未免过分活跃。他把脑袋探进雅座酒吧，把里面诸位都吓了一跳。好在并无违法情事，谢天谢地！「波利家和伦博尔德家着火了！」他说罢又不见了。布默（Boomer）铺子顶楼的一扇窗推开了，消防队队长布默探出头来，一脸茫然地朝外张望。他一面张望，一面开始摸索衣领和领带；明摆着他得去穿制服。欣克斯（Hinks）家的狗——方才一直趴在温特谢德（Wintershed）家门外人行道上——醒了，满腹狐疑地端详了波利先生好一阵，神经质地低吼一声，绕过拐角进了格兰维尔巷（Granville Alley）。波利先生继续连砸带踢伦博尔德家的门。
-
-接着，各家酒馆开始把菲什伯恩社会上不怎么体面的成分呕吐出来；男孩和男人们撒腿奔跑、放声喊叫；骚动一剧增，又有更多窗子推了上去。药剂师塔欣福德（Tashingford）出现在自家门口，衬衫袖子外罩着围裙，手里还攥着他那些照相底片匣。跟着，像一道目标明确的幻影，菜贩甘贝尔（Gambell）先生从克莱福德巷（Clayford’s Alley）里奔出来，一边跑一边往上衣上扣扣子。他那顶大铜消防头盔扣在头上，把脑袋罩了个严实，只露出尖鼻子、坚毅的嘴和无畏的下巴。他直奔消防站推门，推不开，转过身来，正遇上还在顶楼窗口的布默的目光。「钥匙！」甘贝尔先生喊道，「钥匙！」
-
-===Original===
-
-Mr. Boomer made some inaudible explanation about his trousers and half a minute.
-
-“Seen old Rumbold?” cried Mr. Polly, approaching Mr. Gambell.
-
-“Gone over Downford for a walk,” said Mr. Gambell. “He told me! But look ’ere! We ’aven’t got the key!”
-
-===Chinese===
-
-布默先生就他的裤子和半分钟，作了一番无声的解释。
-
-「见着老伦博尔德了吗？」波利先生喊着，凑近甘贝尔先生。
-
-「去唐福德（Downford）那边散步了。」甘贝尔先生说。「他跟我说的！可你瞧！钥匙咱们拿不着！」
-
-===Original===
-
-“Lord!” said Mr. Polly, and regarded the china shop with open eyes. He *knew* the old woman must be there alone. He went back to the shop front and stood surveying it in infinite perplexity. The other activities in the street did not interest him. A deaf old lady somewhere upstairs there! Precious moments passing! Suddenly he was struck by an idea and vanished from public vision into the open door of the Royal Fishbourne Tap.
-
-And now the street was getting crowded and people were laying their hands to this and that.
-
-===Chinese===
-
-「天哪！」波利先生说，睁大眼睛望着那家瓷器铺。他*知道*，那老太太准是一个人在楼上。他走回铺面前，站在那儿打量着它，困惑得没有边际。街上别的种种活动，他一概没有兴味。一位聋老太太就在那上头的什么地方！宝贵的分分秒秒正在流逝！忽然他被一个主意击中，从公众的视野里一闪，进了皇家菲什伯恩酒店酒吧间敞开的门。
-
-这时街上渐渐挤满了人，人人都上手干这干那。
-
-===Original===
-
-Mr. Rusper had been at home reading a number of tracts upon Tariff Reform, during the quiet of his wife’s absence in church, and trying to work out the application of the whole question to ironmongery. He heard a clattering in the street and for a time disregarded it, until a cry of “Fire!” drew him to the window. He pencilled-marked the tract of Chiozza Money’s that he was reading side by side with one by Mr. Holt Schooling, made a hasty note “Bal. of Trade say 12,000,000” and went to look out. Instantly he opened the window and ceased to believe the Fiscal Question the most urgent of human affairs.
-
-“Good (kik) Gud!” said Mr. Rusper.
-
-===Chinese===
-
-拉斯珀先生趁太太上教堂、家里清静，正在家读一叠论关税改革的传单，想推敲出这整个问题之于五金杂货业的应用。他听见街上乱响，有一阵子没理会，直到一声「着火了！」把他引到窗前。他用铅笔在他正读的那份奇奥扎·莫尼（Chiozza Money）的传单上——旁边并排放着霍尔特·斯库林（Holt Schooling）先生的一份——做了记号，匆忙写下一句「贸易差额约 12,000,000」，然后出去张望。他立时推开了窗，从此不再相信财政问题是人间最紧急的事务。
-
-「好（嗝）老天！」拉斯珀先生说。
-
-===Original===
-
-For now the rapidly spreading blaze had forced the partition into Mr. Rumbold’s premises, swept across his cellar, clambered his garden wall by means of his well-tarred mushroom shed, and assailed the engine house. It stayed not to consume, but ran as a thing that seeks a quarry. Polly’s shop and upper parts were already a furnace, and black smoke was coming out of Rumbold’s cellar gratings. The fire in the engine house showed only as a sudden rush of smoke from the back, like something suddenly blown up. The fire brigade, still much under strength, were now hard at work in the front of the latter building; they had got the door open all too late, they had rescued the fire escape and some buckets, and were now lugging out their manual, with the hose already a dripping mass of molten, flaring, stinking rubber. Boomer was dancing about and swearing and shouting; this direct attack upon his apparatus outraged his sense of chivalry. The rest of the brigade hovered in a disheartened state about the rescued fire escape, and tried to piece Boomer’s comments into some tangible instructions.
-
-“Hi!” said Rusper from the window. “Kik! What’s up?”
-
-Gambell answered him out of his helmet. “Hose!” he cried. “Hose gone!”
-
-“I (kik) got hose!” cried Rusper.
-
-He had. He had a stock of several thousand feet of garden hose, of various qualities and calibres, and now he felt was the time to use it. In another moment his shop door was open and he was hurling pails, garden syringes, and rolls of garden hose out upon the pavement. “(Kik),” he cried, “undo it!” to the gathering crowd in the roadway.
-
-They did. Presently a hundred ready hands were unrolling and spreading and tangling up and twisting and hopelessly involving Mr. Rusper’s stock of hose, sustained by an unquenchable assurance that presently it would in some manner contain and convey water, and Mr. Rusper, on his knees, (kiking) violently, became incredibly busy with wire and brass junctions and all sorts of mysteries.
-
-===Chinese===
-
-此刻，迅速蔓延的大火已经攻破隔墙攻入伦博尔德先生的地界，扫过他的地窖，借着他那座沥青抹得厚厚的蘑菇棚攀上他的花园墙，直扑机房。它不作停留吞噬，倒像一件寻着了猎物的东西，一路奔去。波利的铺子和楼上几层已经成了一座熔炉，黑烟正从伦博尔德家的地窖铁栅里冒出来。机房里的火只显作后头猛冲出的一股烟，像什么东西忽然炸掉了。消防队人手仍嫌严重不足，这时正在机房前头拼命；门开得太迟，他们抢出了云梯和几只水桶，正往外拖那架手动水泵——水龙带已经成了一摊滴答的、熔化的、烧着的、发臭的橡胶。布默跳着脚咒骂呐喊；对他器械的这番正面攻击，冒犯了他的骑士气概。队里其余的人垂头丧气地围在抢救出来的云梯四周打转，尽力把布默的评点拼凑成几条摸得着的指令。
-
-「喂！」拉斯珀在窗口喊。「嗝！怎么回事？」
-
-甘贝尔从头盔里回答他。「水龙带！」他喊。「水龙带完了！」
-
-「我（嗝）有水龙带！」拉斯珀喊道。
-
-他确实有。他存着好几千英尺花园浇水管，各种成色、各种粗细都有，此刻他觉出派用场的时候到了。转眼间他的铺门大开，水桶、花园喷壶和一卷卷浇水管，被他连摔带抛地扔上人行道。「（嗝），」他朝马路里聚拢的人群喊，「解开！」
-
-他们解了。不多时，一百只现成的手开始摊开、铺展、缠绞、拧盘，把拉斯珀先生的浇水管存货搅成没有指望的一团乱麻，心里却揣着一股浇不灭的信念：这些东西马上就能以某种方式盛水、送水。拉斯珀先生跪在地上，猛烈地打着嗝，摆弄起铁丝、黄铜接头和种种神秘的物件，忙得叫人难以置信。
-
-===Original===
-
-“Fix it to the (kik) bathroom tap!” said Mr. Rusper.
-
-Next door to the fire station was Mantell and Throbson’s, the little Fishbourne branch of that celebrated firm, and Mr. Boomer, seeking in a teeming mind for a plan of action, had determined to save this building. “Someone telephone to the Port Burdock and Hampstead-on-Sea fire brigades,” he cried to the crowd and then to his fellows: “Cut away the woodwork of the fire station!” and so led the way into the blaze with a whirling hatchet that effected wonders in no time in ventilation.
-
-===Chinese===
-
-「把它接到（嗝）浴室龙头上！」拉斯珀先生说。
-
-消防站隔壁是曼特尔与思罗布森（Mantell and Throbson）公司——那家鼎鼎大名的商号设在菲什伯恩的小小分店——布默先生在他那颗沸沸扬扬的脑袋里搜索行动方案，已打定主意要保住这栋房子。「谁去给波特伯达克和海滨汉普斯特德（Hampstead-on-Sea）的消防队挂电话！」他朝人群喊，接着又朝他的队员喊：「把消防站的木构件砍掉！」说罢带头抡起一把呼呼生风的斧子冲进火里，转眼间便在通风一途上建立了奇功。
-
-===Original===
-
-But it was not, after all, such a bad idea of his. Mantell and Throbsons was separated from the fire station in front by a covered glass passage, and at the back the roof of a big outhouse sloped down to the fire station leads. The sturdy ’longshoremen, who made up the bulk of the fire brigade, assailed the glass roof of the passage with extraordinary gusto, and made a smashing of glass that drowned for a time the rising uproar of the flames.
-
-A number of willing volunteers started off to the new telephone office in obedience to Mr. Boomer’s request, only to be told with cold official politeness by the young lady at the exchange that all that had been done on her own initiative ten minutes ago. She parleyed with these heated enthusiasts for a space, and then returned to the window.
-
-===Chinese===
-
-不过他这主意，终归不算坏。曼特尔与思罗布森分店与消防站之间，前头隔着一道带玻璃顶棚的廊子，后头有一座大外屋的屋顶，斜接着消防站的铅皮房檐。那些组成消防队主体的壮实滩工，以非凡的兴头向廊子的玻璃顶发起猛攻，砸出一片玻璃碎裂之声，一时竟把烈焰步步高涨的喧嚣压了下去。
-
-一批热心的志愿者遵照布默先生的请求，向新开的电话局奔去，结果只落得接线台上那位年轻小姐以冷冰冰的官式礼貌相告：那一切，她十分钟前已经自作主张办妥了。她跟这些头脑发热的热心人交涉了一阵，然后回到窗前。
-
-===Original===
-
-And indeed the spectacle was well worth looking at. The dusk was falling, and the flames were showing brilliantly at half a dozen points. The Royal Fishbourne Hotel Tap, which adjoined Mr. Polly to the west, was being kept wet by the enthusiastic efforts of a string of volunteers with buckets of water, and above at a bathroom window the little German waiter was busy with the garden hose. But Mr. Polly’s establishment looked more like a house afire than most houses on fire contrive to look from start to finish. Every window showed eager flickering flames, and flames like serpents’ tongues were licking out of three large holes in the roof, which was already beginning to fall in. Behind, larger and abundantly spark-shot gusts of fire rose from the fodder that was now getting alight in the Royal Fishbourne Hotel stables. Next door to Mr. Polly, Mr. Rumbold’s house was disgorging black smoke from the gratings that protected its underground windows, and smoke and occasional shivers of flame were also coming out of its first-floor windows. The fire station was better alight at the back than in front, and its woodwork burnt pretty briskly with peculiar greenish flickerings, and a pungent flavour. In the street an inaggressively disorderly crowd clambered over the rescued fire escape and resisted the attempts of the three local constables to get it away from the danger of Mr. Polly’s tottering façade, a cluster of busy forms danced and shouted and advised on the noisy and smashing attempt to cut off Mantell and Throbson’s from the fire station that was still in ineffectual progress. Further a number of people appeared to be destroying interminable red and grey snakes under the heated direction of Mr. Rusper; it was as if the High Street had a plague of worms, and beyond again the more timid and less active crowded in front of an accumulation of arrested traffic. Most of the men were in Sabbatical black, and this and the white and starched quality of the women and children in their best clothes gave a note of ceremony to the whole affair.
-
-===Chinese===
-
-这景象确实大值一看。暮色四合，火光已在五六个点上灿然亮起。与波利先生家西面毗邻的皇家菲什伯恩酒店酒吧间，正被一长串拎水桶的志愿者卖力泼水护住，楼上浴室窗口，那个小个子德国侍者正忙着应付花园浇水管。可波利先生的产业，比绝大多数着火的房子从头到尾所能装点的模样，更像一栋着火的房子。每扇窗子里都是急切跳动的火苗，蛇信子似的火舌正舔出屋顶的三个大窟窿——屋顶已开始坍陷。再往后，皇家菲什伯恩酒店马厩里正着起来的草料，蹿起一股股更大、火星四溅的火风。波利先生隔壁，伦博尔德先生的房子正从护卫地下窗户的铁栅里喷吐黑烟，二楼窗里也不时有烟冒出、间或一阵火苗的悸动。消防站后面比前头烧得更旺，木构件噼啪作响地烧着，带着一种特别的绿莹莹的闪烁和一股刺鼻的气味。街上，一群不具攻击性却乱作一团的人爬上抢救出来的云梯，抗拒着三名本地巡警把云梯挪离波利先生那面摇摇欲坠门脸的努力；一簇忙碌的身影，围着那桩仍在徒劳推进的、要把曼特尔与思罗布森分店同消防站砍断开来的喧闹砸击工程，又跳又喊又出主意。再过去，好些人看样子正在拉斯珀先生火急火燎的指挥下消灭那没完没了的红灰二色长蛇，仿佛这条大街闹起了蠕虫瘟疫；再往外，胆子更小、手脚更少的人，挤在一长列被截停的车辆前头。男人们多半一身安息日黑衣，加上妇女儿童浆挺雪白的盛装，给整个事件添上了一笔典礼的调子。
-
-===Original===
-
-For a moment the attention of the telephone clerk was held by the activities of Mr. Tashingford, the chemist, who, regardless of everyone else, was rushing across the road hurling fire grenades into the fire station and running back for more, and then her eyes lifted to the slanting outhouse roof that went up to a ridge behind the parapet of Mantell and Throbson’s. An expression of incredulity came into the telephone operator’s eyes and gave place to hard activity. She flung up the window and screamed out: “Two people on the roof up there! Two people on the roof!”
-
-===Chinese===
-
-有一阵子，接线小姐的注意力叫药剂师塔欣福德先生的行动勾住了——他全然不顾旁人，正冲过马路，把灭火弹一颗颗掷进消防站，又跑回去再拿；随后她抬起眼，望见那面斜斜的外屋屋顶——它一路向上，通到曼特尔与思罗布森分店女儿墙后头的一道屋脊。难以置信的神色浮上接线员的眼睛，随即化作果断的行动。她猛地推开窗，尖声叫喊：「上头屋顶有两个人！屋顶上有两个人！」
-
-### IV / 四
-
-===Original===
-
-Her eyes had not deceived her. Two figures which had emerged from the upper staircase window of Mr. Rumbold’s and had got after a perilous paddle in his cistern, on to the fire station, were now slowly but resolutely clambering up the outhouse roof towards the back of the main premises of Messrs. Mantell and Throbson’s. They clambered slowly and one urged and helped the other, slipping and pausing ever and again, amidst a constant trickle of fragments of broken tile.
-
-One was Mr. Polly, with his hair wildly disordered, his face covered with black smudges and streaked with perspiration, and his trouser legs scorched and blackened; the other was an elderly lady, quietly but becomingly dressed in black, with small white frills at her neck and wrists and a Sunday cap of ecru lace enlivened with a black velvet bow. Her hair was brushed back from her wrinkled brow and plastered down tightly, meeting in a small knob behind; her wrinkled mouth bore that expression of supreme resolution common with the toothless aged. She was shaky, not with fear, but with the vibrations natural to her years, and she spoke with the slow quavering firmness of the very aged.
-
-===Chinese===
-
-她的眼睛没有看错。两个人影——他们从伦博尔德先生家楼梯高层的窗口钻出来，在他家水槽里冒着险趟了几步，上了消防站的房顶——此刻正缓慢而坚决地往那外屋屋顶上爬，朝曼特尔与思罗布森公司正屋的后身去。他们爬得慢，一个催着、帮着另一个，不时打滑、停顿，身边碎瓦片一刻不停地簌簌往下滑。
-
-一个是波利先生，头发乱得没了样，脸上一块块黑灰、一道道汗渍，裤腿烧得焦黑；另一位是位上了年纪的太太，一身黑衣素净而得体，领口和手腕镶着小小的白褶边，礼拜天戴的米色蕾丝软帽上缀一个黑丝绒蝴蝶结，添了几分生气。她的头发从起皱的额前往后梳，抿得紧紧的，在脑后收成一个小髻；她那张起皱的嘴上，带着无牙高龄者共有的一种至高的决绝。她哆哆嗦嗦，不是因为怕，而是她这把年纪天然的震颤；她说话，带着极高龄的人那种缓慢、发颤、却又坚定不移的调子。
-
-===Original===
-
-“I don’t mind scrambling,” she said with piping inflexibility, “but I can’t jump and I *wunt* jump.”
-
-“Scramble, old lady, then﻿—scramble!” said Mr. Polly, pulling her arm. “It’s one up and two down on these blessed tiles.”
-
-“It’s not what I’m used to,” she said.
-
-“Stick to it!” said Mr. Polly, “live and learn,” and got to the ridge and grasped at her arm to pull her after him.
-
-“I can’t jump, mind ye,” she repeated, pressing her lips together. “And old ladies like me mustn’t be hurried.”
-
-===Chinese===
-
-「爬我不嫌，」她用尖细而不容更改的声气说，「可我不能跳，也*不*跳。」
-
-「那就爬吧，老太太，爬！」波利先生拽着她的胳膊说。「这倒霉瓦片，进一步要退两步。」
-
-「这不合我的习惯。」她说。
-
-「撑住！」波利先生说，「活到老，学到老。」他攀上屋脊，抓住她的胳膊，把她拉上来跟在自己身后。
-
-「我不能跳，你记着，」她又说一遍，抿紧了嘴唇。「像我这样的老太太，急不得。」
-
-===Original===
-
-“Well, let’s get as high as possible anyhow!” said Mr. Polly, urging her gently upward. “Shinning up a waterspout in your line? Near as you’ll get to Heaven.”
-
-“I *can’t* jump,” she said. “I can do anything but jump.”
-
-“Hold on!” said Mr. Polly, “while I give you a boost. That’s﻿—wonderful.”
-
-“So long as it isn’t jumping.﻿ ﻿…”
-
-===Chinese===
-
-「好吧，反正能爬多高是多高！」波利先生说，轻轻往上撺掇她。「顺着一根水落管往上蹿，算你们那一行的本事吧？这可是你离天堂最近的一回了。」
-
-「我*不能*跳，」她说。「除了跳，我什么都干得了。」
-
-「抓稳！」波利先生说，「我托你一把。这就——太好啦。」
-
-「只要不是跳就行。……」
-
-===Original===
-
-The old lady grasped the parapet above, and there was a moment of intense struggle.
-
-“Urup!” said Mr. Polly. “Hold on! Gollys! where’s she gone to?﻿ ﻿…”
-
-Then an ill-mended, wavering, yet very reassuring spring side boot appeared for an instant.
-
-“Thought perhaps there wasn’t any roof there!” he explained, scrambling up over the parapet beside her.
-
-===Chinese===
-
-老太太抓住头顶的女儿墙，有一瞬间是一场激烈的搏斗。
-
-「上来！」波利先生说。「抓稳！老天！她人呢？……」
-
-随后，一只补得潦草、歪歪斜斜、却极叫人放心的松紧边半筒靴，闪现了一下。
-
-「我还当那边没有屋顶呢！」他一边翻过女儿墙爬到她身旁，一边解释。
-
-===Original===
-
-“I’ve never been out on a roof before,” said the old lady. “I’m all disconnected. It’s very bumpy. Especially that last bit. Can’t we sit here for a bit and rest? I’m not the girl I use to be.”
-
-“You sit here ten minutes,” shouted Mr. Polly, “and you’ll pop like a roast chestnut. Don’t understand me? *Roast chestnut!* **Roast chestnut**! **Pop**! There ought to be a limit to deafness. Come on round to the front and see if we can find an attic window. Look at this smoke!”
-
-“Nasty!” said the old lady, her eyes following his gesture, puckering her face into an expression of great distaste.
-
-===Chinese===
-
-「我这辈子头一回上房顶，」老太太说。「我浑身都散了架了。这上头坑坑洼洼的。尤其最后那一段。咱们能不能在这儿坐一会儿歇歇？我可不是从前那个丫头了。」
-
-「你在这儿坐上十分钟，」波利先生喊道，「就会像烤栗子一样噼啪炸开。听不懂我的话？*烤栗子！***烤栗子**！**炸**！聋也该有个限度。来，绕到前头去，看咱们能不能找着一扇阁楼窗。瞧瞧这烟！」
-
-「呛人！」老太太说，眼睛随着他的手势望去，脸皱成一副深恶痛绝的表情。
-
-===Original===
-
-“Come on!”
-
-“Can’t hear a word you say.”
-
-He pulled her arm. “Come on!”
-
-She paused for a moment to relieve herself of a series of entirely unexpected chuckles. “*Sich* goings on!” she said, “I never did! Where’s he going now?” and came along behind the parapet to the front of the drapery establishment.
-
-===Chinese===
-
-「来！」
-
-「你说什么，我一个字也听不见。」
-
-他拽她的胳膊。「来！」
-
-她停了片刻，卸下一串全然出乎意料的咯咯轻笑。「*这样*的折腾！」她说，「我活到这岁数没经过！这会儿他又要上哪儿去？」说罢沿着女儿墙里侧，跟到了那家绸布庄的正面。
-
-===Original===
-
-Below, the street was now fully alive to their presence, and encouraged the appearance of their heads by shouts and cheers. A sort of free fight was going on round the fire escape, order represented by Mr. Boomer and the very young policeman, and disorder by some partially intoxicated volunteers with views of their own about the manipulation of the apparatus. Two or three lengths of Mr. Rusper’s garden hose appeared to have twined themselves round the ladder. Mr. Polly watched the struggle with a certain impatience, and glanced ever and again over his shoulder at the increasing volume of smoke and steam that was pouring up from the burning fire station. He decided to break an attic window and get in, and so try and get down through the shop. He found himself in a little bedroom, and returned to fetch his charge. For some time he could not make her understand his purpose.
-
-“Got to come at once!” he shouted.
-
-“I hain’t *’ad* *sich* a time for years!” said the old lady.
-
-“We’ll have to get down through the house!”
-
-“Can’t do no jumpin’,” said the old lady. “No!”
-
-===Chinese===
-
-底下，街上的人已经完全察觉了他们的存在，用呐喊和欢呼给他们探出的脑袋打气。云梯四周正进行着一场准混战：秩序一方由布默先生和那个非常年轻的警察代表，混乱一方由几个半醉的志愿者代表——他们对如何摆弄这器械自有主张。拉斯珀先生的花园浇水管，有两三截看样子已经自行缠上了梯子。波利先生带着几分不耐烦观望着这场争斗，又不时回头，瞥一眼正从燃烧的消防站里滚滚涌出的越来越浓的烟和蒸汽。他决定砸开一扇阁楼窗钻进去，试试从铺子里下楼。他落进一间小卧室，又折回去接他照管的人。有好一阵子，他没法让她明白他的意图。
-
-「必须马上过来！」他喊。
-
-「我好多年没*过过*这么*一番*光景了！」老太太说。
-
-「咱们得从房子里下去！」
-
-「可不能跳，」老太太说。「不跳！」
-
-===Original===
-
-She yielded reluctantly to his grasp.
-
-She stared over the parapet. “Runnin’ and scurrying about like black beetles in a kitchin,” she said.
-
-“We’ve got to hurry.”
-
-“Mr. Rumbold ’e’s a very quiet man. ’E likes everything quiet. He’ll be surprised to see me ’ere! Why!﻿—there ’e is!” She fumbled in her garments mysteriously and at last produced a wrinkled pocket handkerchief and began to wave it.
-
-“Oh, come **on**!” cried Mr. Polly, and seized her.
-
-===Chinese===
-
-她老大不情愿地任他抓住了。
-
-她扒着女儿墙往外看。「跑来窜去，跟厨房里的黑甲虫一个样。」她说。
-
-「咱们得抓紧。」
-
-「伦博尔德先生是个顶安静的人。他就喜欢样样都安安静静。他瞧见我在这儿，准得吃一惊！哎呀！——他在那儿呢！」她在衣裳里神神秘秘地摸索，终于掏出一块皱巴巴的随身手绢，开始挥舞。
-
-「噢，快**走**吧！」波利先生喊道，一把抓住她。
-
-===Original===
-
-He got her into the attic, but the staircase, he found, was full of suffocating smoke, and he dared not venture below the next floor. He took her into a long dormitory, shut the door on those pungent and pervasive fumes, and opened the window to discover the fire escape was now against the house, and all Fishbourne boiling with excitement as an immensely helmeted and active and resolute little figure ascended. In another moment the rescuer stared over the windowsill, heroic, but just a trifle self-conscious and grotesque.
-
-“Lawks a mussy!” said the old lady. “Wonders and Wonders! Why! it’s Mr. Gambell! ’Iding ’is ’ed in that thing! I *never* did!”
-
-“Can we get her out?” said Mr. Gambell. “There’s not much time.”
-
-“He might git stuck in it.”
-
-“*You’ll* get stuck in it,” said Mr. Polly, “come along!”
-
-===Chinese===
-
-他把她弄进了阁楼，却发现楼梯间满是呛人的浓烟，他不敢冒险下到再底下一层。他把她带进一间长长的宿舍，把那股刺鼻钻脑的烟气关在门外，推开窗，发现云梯已经靠上了房子，整个菲什伯恩沸反盈天，只见一个顶着巨大头盔、活跃而坚决的小小身影正往上攀。转眼间，那位救援者从窗台上探出头来，英武，只是稍稍带了点自我意识的痕迹，显得怪模怪样。
-
-「我的老天爷！」老太太说。「奇了又奇！哎呀！是甘贝尔先生！把脑袋藏在那玩意儿里！我可真是没见过！」
-
-「能把她弄出去吗？」甘贝尔先生说。「时间不多了。」
-
-「他没准儿会卡在里头。」
-
-「*你*才要卡在里头呢，」波利先生说，「跟我来！」
-
-===Original===
-
-“Not for jumpin’ I don’t,” said the old lady, understanding his gestures rather than his words. “Not a bit of it. I bain’t no good at jumping and I *wunt*.”
-
-They urged her gently but firmly towards the window.
-
-“You lemme do it my own way,” said the old lady at the sill.﻿ ﻿…
-
-“I could do it better if e’d take it off.”
-
-“Oh! *carm* on!”
-
-“It’s wuss than Carter’s stile,” she said, “before they mended it. With a cow a-looking at you.”
-
-===Chinese===
-
-「要跳我可不跳，」老太太说，她听懂的是他的手势，不是他的话。「一点儿也不跳。我跳不来，也*不*跳。」
-
-他们轻轻却坚决地把她往窗口劝。
-
-「你们让我按自己的法子来。」老太太在窗台上说。……
-
-「他要是肯把那玩意儿摘了，我还能利索些。」
-
-「噢！*别磨蹭*了！」
-
-「这比卡特家那道栅栏梯还难，」她说，「没修那阵子。还搁着一头母牛盯你瞧。」
-
-===Original===
-
-Mr. Gambell hovered protectingly below. Mr. Polly steered her aged limbs from above. An anxious crowd below babbled advice and did its best to upset the fire escape. Within, streamers of black smoke were pouring up through the cracks in the floor. For some seconds the world waited while the old lady gave herself up to reckless mirth again. “*Sich* times!” she said, and “*Poor* Rumbold!”
-
-Slowly they descended, and Mr. Polly remained at the post of danger steadying the long ladder until the old lady was in safety below and sheltered by Mr. Rumbold (who was in tears) and the young policeman from the urgent congratulations of the crowd. The crowd was full of an impotent passion to participate. Those nearest wanted to shake her hand, those remoter cheered.
-
-“The fust fire I was ever in and likely to be my last. It’s a scurryin’, ’urryin’ business, but I’m real glad I haven’t missed it,” said the old lady as she was borne rather than led towards the refuge of the Temperance Hotel.
-
-Also she was heard to remark: “ ’E was saying something about ’ot chestnuts. *I* ’aven’t ’ad no ’ot chestnuts.”
-
-Then the crowd became aware of Mr. Polly awkwardly negotiating the top rungs of the fire escape. “ ’Ere ’e comes!” cried a voice, and Mr. Polly descended into the world again out of the conflagration he had lit to be his funeral pyre, moist, excited, and tremendously alive, amidst a tempest of applause. As he got lower and lower the crowd howled like a pack of dogs at him. Impatient men unable to wait for him seized and shook his descending boots, and so brought him to earth with a run. He was rescued with difficulty from an enthusiast who wished to slake at his own expense and to his own accompaniment a thirst altogether heroic. He was hauled into the Temperance Hotel and flung like a sack, breathless and helpless, into the tear-wet embrace of Miriam.
-
-===Chinese===
-
-甘贝尔先生在下面护着。波利先生在上头掌着她那副老骨头老腿的舵。底下焦灼的人群叽叽喳喳出主意，同时使出浑身解数要掀翻云梯。屋里，一条条黑烟正从地板缝里往上灌。有那么几秒钟，全世界都在等待，而老太太又一次沉浸在忘乎所以的欢乐里。「*这样*的光景！」她说，还有「*可怜的*伦博尔德！」
-
-他们缓缓地下了云梯，波利先生一直守在危险岗位上扶稳那架长梯，直到老太太在下面安然落地，由伦博尔德先生（他眼泪汪汪）和那年轻警察护住，挡开人群热切的道贺。人群满怀一股无从插手的干着急。近处的想跟她握手，远些的就欢呼。
-
-「这是我这辈子头一场火，多半也是最后一场。又是奔又是赶的营生，可我没错过它，真叫高兴。」老太太被众人半抬半领着，送往禁酒旅馆避难时说。
-
-后来还听得她议论：「他方才念叨什么热栗子来着。*我*可是一颗热栗子也没吃着。」
-
-接着，人群看见波利先生正笨手笨脚地挪过云梯顶上的横档。「他下来啦！」一个声音喊道。波利先生从那场他亲手点燃、原要作自己火葬柴堆的大火里，重新降回人间——浑身水湿、激动不已、生气勃勃——置身于暴风雨般的喝彩声中。他越降越低，人群冲他像一群狗似的狂吠。等不及的男人们一把攥住他下行的靴子摇了又摇，害得他一路小跑着落了地。有个热心人非要自掏腰包、亲自作陪，替他浇一浇那十足英雄气概的干渴，好不容易才把他从这个热心人手里解救出来。他被拖进禁酒旅馆，像一口麻袋似的，上气不接下气、全无办法地，被掼进米丽亚姆泪水湿透的怀抱。
-
-### V / 五
-
-===Original===
-
-With the dusk and the arrival of some county constabulary, and first one and presently two other fire engines from Port Burdock and Hampstead-on-Sea, the local talent of Fishbourne found itself forced back into a secondary, less responsible and more observant role. I will not pursue the story of the fire to its ashes, nor will I do more than glance at the unfortunate Mr. Rusper, a modern Laocoön, vainly trying to retrieve his scattered hose amidst the tramplings and rushings of the Port Burdock experts.
-
-In a small sitting-room of the Fishbourne Temperance Hotel a little group of Fishbourne tradesmen sat and conversed in fragments and anon went to the window and looked out upon the smoking desolation of their homes across the way, and anon sat down again. They and their families were the guests of old Lady Bargrave, who had displayed the utmost sympathy and interest in their misfortunes. She had taken several people into her own house at Everdean, had engaged the Temperance Hotel as a temporary refuge, and personally superintended the housing of Mantell and Throbson’s homeless assistants. The Temperance Hotel became and remained extremely noisy and congested, with people sitting about anywhere, conversing in fragments and totally unable to get themselves to bed. The manager was an old soldier, and following the best traditions of the service saw that everyone had hot cocoa. Hot cocoa seemed to be about everywhere, and it was no doubt very heartening and sustaining to everyone. When the manager detected anyone disposed to be drooping or pensive he exhorted that person at once to drink further hot cocoa and maintain a stout heart.
-
-===Chinese===
-
-随着暮色降临、郡警察队开到，加上先一辆、随即又两辆从波特伯达克和海滨汉普斯特德开来的消防车，菲什伯恩的本地方才发觉，自己被挤回到次要的、责任较轻而旁观较重的位置上去了。我不打算把这场火的故事一路追到灰烬，也不打算对那位不幸的拉斯珀先生——一位现代的拉奥孔（Laocoön）——多作停留：他正徒劳地想在波特伯达克行家们的踩踏奔忙之间，捡回他散了场的水龙带。
-
-在菲什伯恩禁酒旅馆的一间小起居室里，一小群菲什伯恩店主坐着，断断续续地交谈，不时走到窗前，望望马路对面他们那些还在冒烟的、成了废墟的家业，然后又坐下。他们和他们的家眷是巴格雷夫老夫人（Lady Bargrave）的客人——她对他们的不幸表现出了最大的同情和关切。她把好几个人接到自己在埃弗迪恩（Everdean）的宅子里，包下禁酒旅馆作临时避难所，还亲自督导安置曼特尔与思罗布森家无家可归的店员。禁酒旅馆从此变得、并且一直保持极度嘈杂拥挤，人们随处乱坐，谈话东一句西一句，完全没法让自己上床睡觉。经理是个老兵，遵循军队的最佳传统，务必让人人都喝上热可可。热可可仿佛到处都是，对每个人无疑都很提神、很滋养。经理一旦发觉有谁显出委顿或沉思的样子，便立刻劝那个人再喝些热可可，保持一颗坚强的心。
-
-===Original===
-
-The hero of the occasion, the centre of interest, was Mr. Polly. For he had not only caused the fire by upsetting a lighted lamp, scorching his trousers and narrowly escaping death, as indeed he had now explained in detail about twenty times, but he had further thought at once of that amiable but helpless old lady next door, had shown the utmost decision in making his way to her over the yard wall of the Royal Fishbourne Hotel, and had rescued her with persistence and vigour in spite of the levity natural to her years. Everyone thought well of him and was anxious to show it, more especially by shaking his hand painfully and repeatedly. Mr. Rumbold, breaking a silence of nearly fifteen years, thanked him profusely, said he had never understood him properly and declared he ought to have a medal. There seemed to be a widely diffused idea that Mr. Polly ought to have a medal. Hinks thought so. He declared, moreover, and with the utmost emphasis, that Mr. Polly had a crowded and richly decorated interior﻿—or words to that effect. There was something apologetic in this persistence; it was as if he regretted past intimations that Mr. Polly was internally defective and hollow. He also said that Mr. Polly was a “white man,” albeit, as he developed it, with a liver of the deepest chromatic satisfactions.
-
-Mr. Polly wandered centrally through it all, with his face washed and his hair carefully brushed and parted, looking modest and more than a little absentminded, and wearing a pair of black dress trousers belonging to the manager of the Temperance Hotel﻿—a larger man than himself in every way.
-
-He drifted upstairs to his fellow-tradesmen, and stood for a time staring into the littered street, with its pools of water and extinguished gas lamps. His companions in misfortune resumed a fragmentary disconnected conversation. They touched now on one aspect of the disaster and now on another, and there were intervals of silence. More or less empty cocoa cups were distributed over the table, mantelshelf and piano, and in the middle of the table was a tin of biscuits, into which Mr. Rumbold, sitting round-shoulderedly, dipped ever and again in an absentminded way, and munched like a distant shooting of coals. It added to the solemnity of the affair that nearly all of them were in their black Sunday clothes; little Clamp was particularly impressive and dignified in a wide open frock coat, a Gladstone-shaped paper collar, and a large white and blue tie. They felt that they were in the presence of a great disaster, the sort of disaster that gets into the papers, and is even illustrated by blurred photographs of the crumbling ruins. In the presence of that sort of disaster all honourable men are lugubrious and sententious.
-
-===Chinese===
-
-这一场合的英雄、众人瞩目的中心，是波利先生。因为他不但打翻一盏点着的油灯引起火灾、烧焦了裤子、险些丧命——这些他如今已经详详细细解释了大约二十遍——而且他随即就想到了隔壁那位和蔼而无依无靠的老太太，以极大的果断翻过皇家菲什伯恩酒店的院墙寻到她，不顾她这年纪天然的轻快，以坚韧和干劲把她救了出来。人人都对他心存好感，并且急于表露，尤其是把他的手握得生疼、握了一遍又一遍。伦博尔德先生打破了近十五年的沉默，对他千恩万谢，说自己从来没有真正了解过他，还宣称他该得一枚奖章。似乎有一种广为流传的想法，认为波利先生该得一枚奖章。欣克斯就这么想。他还进而以最重的语气宣称，波利先生有一副拥挤而装潢考究的内里——或者诸如此类的话。这份执着里带着几分赔情；仿佛他是在为过去那些暗示——暗示波利先生内里有缺陷、是空心的——表示歉意。他还说波利先生是个「白人」（意谓好汉），只是照他的发挥，此人长着一部颜色深得最称心如意的肝脏。
-
-波利先生在这一切的中心游游荡荡，脸洗干净了，头发仔细梳过、分了头路，看上去谦逊，又不止一点点心不在焉，下身穿着一条属于禁酒旅馆经理的黑色礼服裤——那位可是个处处比他大一圈的人。
-
-他飘上楼，来到他那伙同业中间，站着望了一会儿那条狼藉的大街——一洼洼水，熄了的煤气灯。他的患难同伴们继续着断断续续、接不上茬的谈话。他们时而谈到灾难的这个侧面，时而谈到那个侧面，中间夹着一阵阵沉默。半空不空的可可杯，散布在桌子上、壁炉架上和钢琴上，桌子当心是一听饼干，伦博尔德先生弓着背坐在那里，心不在焉地时不时伸手拈一块，嚼起来像远处煤块的爆响。这场合的庄严，还因为几乎人人都穿着黑色礼拜天衣服而加重了几分；小克拉普尤其威风、尤其庄重——一件敞得大开的长礼服，一个格莱斯顿式的纸领子，一条蓝白大领结。他们觉得自己正身处一场大灾难之中——那种能上报纸的灾难，甚至配得上崩塌废墟的模糊照片。身处那样的灾难，所有体面人都一脸悲怆、满口格言。
-
-===Original===
-
-And yet it is impossible to deny a certain element of elation. Not one of those excellent men but was already realising that a great door had opened, as it were, in the opaque fabric of destiny, that they were to get their money again that had seemed sunken forever beyond any hope in the deeps of retail trade. Life was already in their imagination rising like a Phoenix from the flames.
-
-“I suppose there’ll be a public subscription,” said Mr. Clamp.
-
-“Not for those who’re insured,” said Mr. Wintershed.
-
-“I was thinking of them assistants from Mantell and Throbson’s. They must have lost nearly everything.”
-
-“They’ll be looked after all right,” said Mr. Rumbold. “Never fear.”
-
-Pause.
-
-===Chinese===
-
-然而，也否认不了其中那一股昂扬。这伙好人里，没有一个不已经意识到：命运那匹不透明的织物上，仿佛豁然敞开了一扇大门，他们那笔在零售业深渊里看似永远沉没、再无指望的钱，就要回到他们手里了。在他们的想象里，生活已经像凤凰一般，从烈焰中冉冉升起。
-
-「我想会有一场公众募捐吧。」克拉普先生说。
-
-「上了保险的就没有。」温特谢德先生说。
-
-「我想的是曼特尔与思罗布森家的那些店员。他们怕是几乎什么都丢了。」
-
-「他们自会有人照应，错不了。」伦博尔德先生说。「别担心。」
-
-一阵静默。
-
-===Original===
-
-“*I’m* insured,” said Mr. Clamp, with unconcealed satisfaction. “Royal Salamander.”
-
-“Same here,” said Mr. Wintershed.
-
-“Mine’s the Glasgow Sun,” Mr. Hinks remarked. “Very good company.”
-
-“You insured, Mr. Polly?”
-
-“He deserves to be,” said Rumbold.
-
-===Chinese===
-
-「*我*可是上了保险的。」克拉普先生说，毫不掩饰得意。「皇家火蜥蜴。」
-
-「我也一样。」温特谢德先生说。
-
-「我保的是格拉斯哥太阳。」欣克斯先生说。「顶好的公司。」
-
-「你上了保险吗，波利先生？」
-
-「他是该上一份的。」伦博尔德说。
-
-===Original===
-
-“Rather,” said Hinks. “Blowed if he don’t. Hard lines it *would* be﻿—if there wasn’t something for him.”
-
-“Commercial and General,” answered Mr. Polly over his shoulder, still staring out of the window. “Oh! I’m all right.”
-
-The topic dropped for a time, though manifestly it continued to exercise their minds.
-
-===Chinese===
-
-「可不是嘛。」欣克斯说。「他要没保才怪呢。那才叫*惨*呢——要是竟没有他一份的话。」
-
-「商业通用。」波利先生隔着肩膀答话，眼睛仍望着窗外。「噢！我错不了。」
-
-话题搁下了一阵子，不过明摆着，它还在他们脑子里运转。
-
-===Original===
-
-“It’s cleared me out of a lot of old stock,” said Mr. Wintershed; “that’s one good thing.”
-
-The remark was felt to be in rather questionable taste, and still more so was his next comment.
-
-“Rusper’s a bit sick it didn’t reach *’im*.”
-
-Everyone looked uncomfortable, and no one was willing to point the reason why Rusper should be a bit sick.
-
-“Rusper’s been playing a game of his own,” said Hinks. “Wonder what he thought he was up to! Sittin’ in the middle of the road with a pair of tweezers he was, and about a yard of wire﻿—mending somethin’. Wonder he warn’t run over by the Port Burdock engine.”
-
-===Chinese===
-
-「这场火替我清掉了一大堆陈年旧货，」温特谢德先生说；「这算是一桩好处。」
-
-大家都觉得这话有点不太得体，而他的下一句评点，就更加不得体了。
-
-「拉斯珀有点窝火，火没烧到*他*家。」
-
-人人都显得不自在，谁也不肯点明，拉斯珀为什么该有点窝火。
-
-「拉斯珀一直在玩他自己的把戏。」欣克斯说。「真不知道他打的什么谱！他坐在马路当间儿，拿着一把镊子，还有一码来长的铁丝——修着什么东西。没让波特伯达克的消防车碾着，真是奇了。」
-
-===Original===
-
-Presently a little chat sprang up upon the causes of fires, and Mr. Polly was moved to tell how it had happened for the one and twentieth time. His story had now become as circumstantial and exact as the evidence of a police witness. “Upset the lamp,” he said. “I’d just lighted it, I was going upstairs, and my foot slipped against where one of the treads was a bit rotten, and down I went. Thing was aflare in a moment!﻿ ﻿…”
-
-He yawned at the end of the discussion, and moved doorward.
-
-“So long,” said Mr. Polly.
-
-“Good night,” said Mr. Rumbold. “You played a brave man’s part! If you don’t get a medal﻿—”
-
-===Chinese===
-
-不多时，一场关于火灾起因的小小闲谈开了头，波利先生不由得第二十一次讲起事情的经过。他的故事如今已经讲得像警方案情证词一样详确。「打翻了油灯，」他说。「我刚点上它，正要上楼，脚在一级有点朽烂的踏板上打了个滑，就摔下去了。那玩意儿一眨眼就着了！……」
-
-讨论到末了，他打了个哈欠，朝门口挪去。
-
-「回见。」波利先生说。
-
-「晚安。」伦博尔德先生说。「你今天干的是勇者的活儿！要是你竟得不到一枚奖章——」
-
-===Original===
-
-He left an eloquent pause.
-
-“ ’Ear, ’ear!” said Mr. Wintershed and Mr. Clamp. “Goo’night, O’ Man,” said Mr. Hinks.
-
-“Goo’night All,” said Mr. Polly.﻿ ﻿…
-
-===Chinese===
-
-他留下了一个意味深长的停顿。
-
-「说得好！说得好！」温特谢德先生和克拉普先生说。「晚安，老伙计。」欣克斯先生说。
-
-「大伙儿统统晚安。」波利先生说。……
-
-===Original===
-
-He went slowly upstairs. The vague perplexity common to popular heroes pervaded his mind. He entered the bedroom and turned up the electric light. It was quite a pleasant room, one of the best in the Temperance Hotel, with a nice clean flowered wallpaper, and a very large looking-glass. Miriam appeared to be asleep, and her shoulders were humped up under the clothes in a shapeless, forbidding lump that Mr. Polly had found utterly loathsome for fifteen years. He went softly over to the dressing-table and surveyed himself thoughtfully. Presently he hitched up the trousers. “Miles too big for me,” he remarked. “Funny not to have a pair of breeches of one’s own.﻿ ﻿… Like being born again. Naked came I into the world.﻿ ﻿…”
-
-Miriam stirred and rolled over, and stared at him.
-
-“Hello!” she said.
-
-===Chinese===
-
-他慢慢地上了楼。民众英雄惯有的那种茫然困惑，弥漫在他心头。他走进卧室，拧亮电灯。这是间相当舒服的房间，禁酒旅馆里数一数二的，糊着漂亮干净的花壁纸，还有一面很大的穿衣镜。米丽亚姆像是睡着了，她的肩膀在被子底下拱成一团不成形状、拒人千里的疙瘩——十五年来，波利先生对这团疙瘩厌恶透了。他轻手轻脚走到梳妆台前，若有所思地端详自己。过了一会儿，他往上提了提裤子。「大了不知多少，」他评论道。「身上没有一条自己的裤子，真新鲜。……像是重新生了一回。我赤身出于母胎。……」
-
-米丽亚姆动了动，翻过身来，盯着他。
-
-「喂！」她说。
-
-===Original===
-
-“Hello.”
-
-“Come to bed?”
-
-“It’s three.”
-
-Pause, while Mr. Polly disrobed slowly.
-
-===Chinese===
-
-「喂。」
-
-「上床吗？」
-
-「都三点了。」
-
-一阵静默，波利先生慢慢脱着衣裳。
-
-===Original===
-
-“I been thinking,” said Miriam. “It isn’t going to be so bad after all. We shall get your insurance. We can easy begin all over again.”
-
-“H’m,” said Mr. Polly.
-
-She turned her face away from him and reflected.
-
-“Get a better house,” said Miriam, regarding the wallpaper pattern. “I’ve always ’ated them stairs.”
-
-===Chinese===
-
-「我一直在琢磨，」米丽亚姆说。「事情到底也没那么糟。咱们能拿到你的保险金。咱们轻轻松松就能从头再来。」
-
-「唔。」波利先生说。
-
-她把脸扭开，不再看他，自顾思量。
-
-「换所好点的房子。」米丽亚姆说，眼睛瞧着壁纸的花样。「那道楼梯我从来就恨。」
-
-===Original===
-
-Mr. Polly removed a boot.
-
-“Choose a better position where there’s more doing,” murmured Miriam.﻿ ﻿…
-
-“Not half so bad,” she whispered.﻿ ﻿…
-
-“You *wanted* stirring up,” she said, half asleep.﻿ ﻿…
-
-===Chinese===
-
-波利先生脱下一只靴子。
-
-「挑个地段好些、市面热闹些的位置。」米丽亚姆喃喃道。……
-
-「一点也不糟。」她低声说。……
-
-「你*就是*欠这么一回折腾。」她说，半睡半醒。……
-
-===Original===
-
-It dawned upon Mr. Polly for the first time that he had forgotten something.
-
-He ought to have cut his throat!
-
-The fact struck him as remarkable, but as now no longer of any particular urgency. It seemed a thing far off in the past, and he wondered why he had not thought of it before. Odd thing life is! If he had done it he would never have seen this clean and agreeable apartment with the electric light.﻿ ﻿… His thoughts wandered into a question of detail. Where could he have put the razor down? Somewhere in the little room behind the shop, he supposed, but he could not think where more precisely. Anyhow it didn’t matter now.
-
-He undressed himself calmly, got into bed, and fell asleep almost immediately.
-
-===Chinese===
-
-波利先生头一回恍然想起，他忘了一件事。
-
-他本该割了喉咙的！
-
-这事实让他觉得离奇，不过如今已不再有任何特别的紧迫。它像是久远往事里的一件东西了，他纳闷自己先前怎么竟没想到。人生就是这么个怪东西！他要是真做了，就永远见不着这间带电灯的干净惬意的屋子了。……他的思绪游进了一个细节问题：他可能把剃刀放在哪儿了？约莫是铺子后头那间小屋里的什么地方吧，可他想不出更确切的所在。反正现在都无所谓了。
-
-他平静地脱了衣裳，上了床，几乎立刻就睡着了。
-
-## X Miriam Revisited / 十、重访米丽亚姆
-
-### I / 一
-
-===Original===
-One summer afternoon about five years after his first coming to the Potwell Inn Mr. Polly found himself sitting under the pollard willow fishing for dace. It was a plumper, browner and healthier Mr. Polly altogether than the miserable bankrupt with whose dyspeptic portrait our novel opened. He was fat, but with a fatness more generally diffused, and the lower part of his face was touched to gravity by a small square beard. Also he was balder.
-
-It was the first time he had found leisure to fish, though from the very outset of his Potwell career he had promised himself abundant indulgence in the pleasures of fishing. Fishing, as the golden page of English literature testifies, is a meditative and retrospective pursuit, and the varied page of memory, disregarded so long for sake of the teeming duties I have already enumerated, began to unfold itself to Mr. Polly’s consideration. A speculation about Uncle Jim died for want of material, and gave place to a reckoning of the years and months that had passed since his coming to Potwell, and that to a philosophical review of his life. He began to think about Miriam, remotely and impersonally. He remembered many things that had been neglected by his conscience during the busier times, as, for example, that he had committed arson and deserted a wife. For the first time he looked these long neglected facts in the face.
-
-===Chinese===
-初到波特韦尔客栈（the Potwell Inn）五年后的一个夏日午后，波利先生发现自己正坐在那棵截头柳下钓鲦鱼。比起我们这部小说开篇时那幅消化不良画像上的可怜破产人，眼前的波利先生整个儿更丰润、更黝黑、也更康健。他胖，但那胖匀开来了些，一部方方正正的小胡子给他脸的下半部添了几分庄重。还有，头也更秃了。
-
-这是他头一回得了闲来垂钓，虽说打波特韦尔生涯一开局，他就答应过自己，要在垂钓的乐趣里大大纵情一番。垂钓，正如英国文学的金页所见证，是一桩沉思与回望的营生；记忆那五花八门的册页——久已为了我已逐一列举过的那些繁杂事务而遭搁置——开始在波利先生的思虑跟前自行翻开。一段关于吉姆舅舅（Uncle Jim）的悬想因材料匮乏而作罢，让位给一番清点，清点他来波特韦尔以后流走的年月；那又让位给一场对他此生的哲学总检讨。他开始想起米丽亚姆来，远远地想，不带私情地想。他记起了许多在忙碌岁月里被良心怠慢了的事，比如：他纵过火，抛过妻。头一回，他正视了这些久遭怠慢的事实。
-
-===Original===
-It is disagreeable to think one has committed arson, because it is an action that leads to jail. Otherwise I do not think there was a grain of regret for that in Mr. Polly’s composition. But deserting Miriam was in a different category. Deserting Miriam was mean.
-
-This is a history and not a glorification of Mr. Polly, and I tell of things as they were with him. Apart from the disagreeable twinge arising from the thought of what might happen if he was found out, he had not the slightest remorse about that fire. Arson, after all, is an artificial crime. Some crimes are crimes in themselves, would be crimes without any law, the cruelties, mockery, the breaches of faith that astonish and wound, but the burning of things is in itself neither good nor bad. A large number of houses deserve to be burnt, most modern furniture, an overwhelming majority of pictures and books—one might go on for some time with the list. If our community was collectively anything more than a feeble idiot, it would burn most of London and Chicago, for example, and build sane and beautiful cities in the place of these pestilential heaps of rotten private property. I have failed in presenting Mr. Polly altogether if I have not made you see that he was in many respects an artless child of Nature, far more untrained, undisciplined and spontaneous than an ordinary savage. And he was really glad, for all that little drawback of fear, that he had the courage to set fire to his house and fly and come to the Potwell Inn.
-
-===Chinese===
-想到自己纵过火，心里会不痛快，因为那是桩通向牢门的行径。除此之外，我想波利先生的成分里，对那件事没有一星半点的悔恨。可是抛弃米丽亚姆另当别论。抛弃米丽亚姆是卑鄙的。
-
-这是一部史传，不是给波利先生涂金，我照实写他的事。除了想到万一被查出来会怎样时那一阵不痛快的抽缩，他对那场火没有丝毫悔意。纵火，说到底，是桩人为的罪。有些罪行本身就是罪，没有法律也照样是罪——那些叫人愕然、叫人受伤的残酷、嘲弄与背信弃义；而烧东西这件事，本身无所谓好坏。许许多多的房子就活该烧掉，还有大部分的现代家具、压倒性多数的图画与书籍——这份单子还能往下开好一阵。倘若我们的社会合起来不止是个虚弱的白痴，它就该把大半个伦敦和芝加哥烧掉，比方说，再在这些瘟疫般朽烂的私有财产大山包上，建起神志清明、美丽像样的城市。倘若我没有让你们看出来，波利先生在许多方面是个全无心机的大自然之子，比寻常的野蛮人更未经调教、更不受拘管、更随心任性，那么我呈现波利先生这件事就算全盘失败了。而他也真心高兴——尽管有害怕这一点小小的掣肘——自己当年竟有胆量放火烧屋、远走高飞、投奔波特韦尔客栈。
-
-===Original===
-But he was not glad he had left Miriam. He had seen Miriam cry once or twice in his life, and it had always reduced him to abject commiseration. He now imagined her crying. He perceived in a perplexed way that he had made himself responsible for her life. He forgot how she had spoilt his own. He had hitherto rested in the faith that she had over a hundred pounds of insurance money, but now, with his eye meditatively upon his float, he realised a hundred pounds does not last forever. His conviction of her incompetence was unflinching; she was bound to have fooled it away somehow by this time. And then!
-
-He saw her humping her shoulders and sniffing in a manner he had always regarded as detestable at close quarters, but which now became harrowingly pitiful.
-
-===Chinese===
-可是他并不为抛下米丽亚姆而高兴。他这辈子见过米丽亚姆哭一两回，每回都叫他沦为一副卑贱的怜悯相。这会儿他想象起她哭的样子。他懵懵懂懂地察觉，自己已对她的一生担起了干系。他倒忘了她自己是怎么作践他这一生的。他一向安歇在一个信念里：她手里有一百多镑保险金。可现在，眼睛冥想似的盯着浮子，他明白了一百镑撑不到永远。他对她那份无能的判词毫不动摇：事到如今，这笔钱准保已经叫她变着法儿糟蹋光了。到那时呢！
-
-他看见她耸着肩膀、一抽一抽鼻子的样子——从前凑近了看，他一向嫌那副样子可恶至极，如今却变得凄惨得叫人心揪。
-
-===Original===
-“Damn!” said Mr. Polly, and down went his float and he flicked up a victim to destruction and took it off the hook.
-
-He compared his own comfort and health with Miriam’s imagined distress.
-
-“Ought to have done something for herself,” said Mr. Polly, rebaiting his hook. “She was always talking of doing things. Why couldn’t she?”
-
-He watched the float oscillating gently towards quiescence.
-
-“Silly to begin thinking about her,” he said. “Damn silly!”
-
-But once he had begun thinking about her he had to go on.
-
-“Oh blow!” cried Mr. Polly presently, and pulled up his hook to find another fish had just snatched at it in the last instant. His handling must have made the poor thing feel itself unwelcome.
-
-===Chinese===
-「该死！」波利先生说。浮子往下一沉，他手腕一挑，钓起一条送死的小生灵，把它从钩上摘了下来。
-
-他把自己这份安逸康健，同米丽亚姆想象中的愁苦比了比。
-
-「她原该自己想个法子做点什么，」波利先生一边重新上饵一边说。「她成天把做事挂在嘴上。她怎么就不能呢？」
-
-他望着浮子轻轻摇荡着，一点点归于平静。
-
-「想起她来，就是犯傻，」他说。「傻透了！」
-
-可是一旦开了头想她，他就不得不想下去。
-
-「噢，见鬼！」过了一会儿波利先生喊道，扯起钓钩，发现又一条鱼偏在最后一瞬扑了上来。想必是他摘鱼的那套手法，叫那可怜东西觉出了自己不受欢迎。
-
-===Original===
-He gathered his things together and turned towards the house.
-
-All the Potwell Inn betrayed his influence now, for here indeed he had found his place in the world. It looked brighter, so bright indeed as to be almost skittish, with the white and green paint he had lavished upon it. Even the garden palings were striped white and green, and so were the boats, for Mr. Polly was one of those who find a positive sensuous pleasure in the laying on of paint. Left and right were two large boards which had done much to enhance the inn’s popularity with the lighter-minded variety of pleasure-seekers. Both marked innovations. One bore in large letters the single word “Museum,” the other was as plain and laconic with “Omlets!” The spelling of the latter word was Mr. Polly’s own, but when he had seen a whole boatload of men, intent on Lammam for lunch, stop open-mouthed, and stare and grin and come in and ask in a marked sarcastic manner for “omlets,” he perceived that his inaccuracy had done more for the place than his utmost cunning could have contrived. In a year or so the inn was known both up and down the river by its new name of “Omlets,” and Mr. Polly, after some secret irritation, smiled and was content. And the fat woman’s *omelettes* were things to remember.
-
-===Chinese===
-他收拾起钓具，转身朝屋子走去。
-
-如今整座波特韦尔客栈处处露着他的手笔，因为他确实在这里找到了自己在世上的位置。它看上去鲜亮多了，鲜亮得简直近乎轻佻，全拜他毫不吝惜刷上去的白漆绿漆所赐。连花园的木栅都漆成了白绿条纹，船也是，因为波利先生是那号人：在漆刷的涂抹里寻得实实在在的感官之乐。左右各立着一块大招牌，为客栈在心思轻快的那类寻乐客中间大大地添了声名。两块都标着新花样。一块用大字写着独一个词：「博物馆」；另一块也同样又直白又简约：「煎蛋卷！（Omlets!）」后一个词的拼法出自波利先生自己的手笔；可是等他亲眼看见满满一船一心赶去拉马姆（Lammam）吃午饭的汉子为它张着嘴停了船，又盯又咧嘴，走进店里拿明显的讥诮腔调点「煎蛋卷」，他便明白了：他这一处笔下之失给这地方带来的好处，比他绞尽脑汁所能经营的还要多。一年上下，这家客栈便以「煎蛋卷」这个新名号叫河的上上下下都知道了，波利先生暗暗着恼了一阵之后，也便含笑释然。而胖女人做的煎蛋卷（*omelettes*），是叫人吃过忘不了的东西。
-
-===Original===
-(You will note I have changed her epithet. Time works upon us all.)
-
-She stood upon the steps as he came towards the house, and smiled at him richly.
-
-“Caught many?” she asked.
-
-“Got an idea,” said Mr. Polly. “Would it put you out very much if I went off for a day or two for a bit of a holiday? There won’t be much doing now until Thursday.”
-
-===Chinese===
-（你们会注意到，我换了称呼她的字眼。岁月对我们人人都不闲着。）
-
-他朝屋子走来时，她正站在台阶上，冲他丰丰满满地笑着。
-
-「钓着几条？」她问。
-
-「钓着个主意，」波利先生说。「要是我走开一两天，度个小小的假，会不会太给你添乱？眼下到礼拜四，反正不会有什么营生。」
-
-### II / 二
-
-===Original===
-Feeling recklessly secure behind his beard Mr. Polly surveyed the Fishbourne High Street once again. The north side was much as he had known it except that Rusper had vanished. A row of new shops replaced the destruction of the great fire. Mantell and Throbson’s had risen again upon a more flamboyant pattern, and the new fire station was in the Swiss-Teutonic style and with much red paint. Next door in the place of Rumbold’s was a branch of the Colonial Tea Company, and then a Salmon and Gluckstein Tobacco Shop, and then a little shop that displayed sweets and professed a “Tea Room Upstairs.” He considered this as a possible place in which to prosecute enquiries about his lost wife, wavering a little between it and the God’s Providence Inn down the street. Then his eye caught a name over the window, “Polly,” he read, “& Larkins! Well, I’m—astonished!”
-
-A momentary faintness came upon him. He walked past and down the street, returned and surveyed the shop again.
-
-He saw a middle-aged, rather untidy woman standing behind the counter, who for an instant he thought might be Miriam terribly changed, and then recognised as his sister-in-law Annie, filled out and no longer hilarious. She stared at him without a sign of recognition as he entered the shop.
-
-===Chinese===
-有胡子作掩护，波利先生胆大得没了边，又一次把菲什伯恩的大街打量了一遍。北边跟他记忆中的模样大体不差，只是拉斯珀没了。一排新铺子取代了大火焚毁的废墟。曼特尔与思罗布森公司以一种更花哨的图样重新立起，新消防站是瑞士—条顿风格，红漆用得很阔。从前伦博尔德家的位置换成了殖民茶叶公司（Colonial Tea Company）的一家分号，再过去是萨蒙与格卢克斯坦（Salmon and Gluckstein）烟草铺，再过去是一家小铺子，陈列着糖果，自称「楼上有茶室」。他把这地方掂量成一个可以着手打探失踪妻子的去处，心里在它和街那头的天佑客栈之间摇摆了一小阵。随后他的眼睛捉住了橱窗上方的一个名字。「波利，」他念出声来，「和拉金斯（Larkins）！哎呀，我——吃惊不小！」
-
-一阵短暂的虚弱向他袭来。他走过去，顺着街走了一截，又折回来，把那铺子再打量了一遍。
-
-他看见柜台后站着一个中年、颇不利索的女人，有一瞬间他以为那可能是变得厉害过了头的米丽亚姆，随即认出是他那位妻妹安妮（Annie）——发福了，也不再有当年那股疯闹劲儿。他走进铺子时，她直勾勾地盯着他，脸上没有一丝认出来的迹象。
-
-===Original===
-“Can I have tea?” said Mr. Polly.
-
-“Well,” said Annie, “you *can*. But our Tea Room’s upstairs.﻿… My sister’s been cleaning it out—and it’s a bit upset.”
-
-“It *would* be,” said Mr. Polly softly.
-
-“I beg your pardon?” said Annie.
-
-“I said *I* didn’t mind. Up here?”
-
-===Chinese===
-「能在这儿用茶吗？」波利先生说。
-
-「嗯，」安妮说，「*能*是能。可我们的茶室在楼上。……我姐姐刚把它翻出来大扫除——这会儿有点乱。」
-
-「那*可不*。」波利先生轻声说。
-
-「你说什么？」安妮说。
-
-「我说*我*不嫌乱。就在这上头？」
-
-===Original===
-“I daresay there’ll be a table,” said Annie, and followed him up to a room whose conscientious disorder was intensely reminiscent of Miriam.
-
-“Nothing like turning everything upside down when you’re cleaning,” said Mr. Polly cheerfully.
-
-“It’s my sister’s way,” said Annie impartially. “She’s gone out for a bit of air, but I daresay she’ll be back soon to finish. It’s a nice light room when it’s tidy. Can I put you a table over there?”
-
-“Let *me*,” said Mr. Polly, and assisted. He sat down by the open window and drummed on the table and meditated on his next step while Annie vanished to get his tea. After all, things didn’t seem so bad with Miriam. He tried over several gambits in imagination.
-
-===Chinese===
-「上去兴许有张桌子。」安妮说，跟着他上楼，进了一间屋子——那屋里一丝不苟的凌乱，活脱脱叫人想起米丽亚姆。
-
-「大扫除嘛，就讲究个把样样东西翻个底朝天。」波利先生乐呵呵地说。
-
-「我姐姐就这路数，」安妮不偏不倚地说。「她出去透口气儿了，不过我料她很快回来接着干。这屋子收拾利落了，是间明亮的好屋子。我给你在那边支张桌子好不好？」
-
-「*我*来。」波利先生说，动手帮着搬。他在敞开的窗边坐下，手指敲着桌面，盘算下一步，这时安妮下去给他备茶了。事到如今，米丽亚姆的日子看上去不算坏。他在想象里预演了好几着开场。
-
-===Original===
-“Unusual name,” he said as Annie laid a cloth before him. Annie looked interrogation.
-
-“Polly. Polly & Larkins. Real, I suppose?”
-
-“Polly’s my sister’s name. She married a Mr. Polly.”
-
-“Widow I presume?” said Mr. Polly.
-
-“Yes. This five years—come October.”
-
-“Lord!” said Mr. Polly in unfeigned surprise.
-
-===Chinese===
-「这名字少见。」安妮在他面前铺开桌布时，他说。安妮一脸探问。
-
-「波利。波利与拉金斯。是真有其人吧，我猜？」
-
-「波利是我姐姐的姓。她嫁了一位波利先生。」
-
-「寡居了，我料想？」波利先生说。
-
-「是的。到十月就满五年。」
-
-「天哪！」波利先生说，惊讶得没有半点掺假。
-
-===Original===
-“Found drowned he was. There was a lot of talk in the place.”
-
-“Never heard of it,” said Mr. Polly. “I’m a stranger—rather.”
-
-“In the Medway near Maidstone. He must have been in the water for days. Wouldn’t have known him, my sister wouldn’t, if it hadn’t been for the name sewn in his clothes. All whitey and eat away he was.”
-
-“Bless my heart! Must have been rather a shock for her!”
-
-“It *was* a shock,” said Annie, and added darkly: “But sometimes a shock’s better than a long agony.”
-
-“No doubt,” said Mr. Polly.
-
-===Chinese===
-「他是溺死被发现的。这地方当年议论了好一阵。」
-
-「从没听说过，」波利先生说。「我是个外乡人——多少算是。」
-
-「在梅德斯通（Maidstone）附近的梅德韦河（Medway）里。他准是在水里泡了好些天。要不是衣裳里缝着名字，我姐姐准认不出他来。人都泡得发白，叫水啃坏了。」
-
-「我的老天！对她来说，准是一大打击吧！」
-
-「*是*一大打击，」安妮说，又阴沉沉地补了一句：「可有时候，一记惊吓强过一场慢煎熬。」
-
-「无疑是的。」波利先生说。
-
-===Original===
-He gazed with a rapt expression at the preparations before him. “So I’m drowned,” something was saying inside him. “Life insured?” he asked.
-
-“We started the tea rooms with it,” said Annie.
-
-Why, if things were like this, had remorse and anxiety for Miriam been implanted in his soul? No shadow of an answer appeared.
-
-“Marriage is a lottery,” said Mr. Polly.
-
-“*She* found it so,” said Annie. “Would you like some jam?”
-
-===Chinese===
-他一脸出神，盯着面前铺陈开来的茶点。「这么说，我是淹死了，」他心里有什么东西在这样说。「他保过人寿险吗？」他问。
-
-「这间茶室就是拿那笔钱开的。」安妮说。
-
-咦，事情既然已是这般光景，当初那份对米丽亚姆的悔恨与忧念，又是怎么栽进他灵魂里去的呢？没有一丝答案的影子浮现。
-
-「婚姻是场彩票。」波利先生说。
-
-「*她*就是这么领教的。」安妮说。「要不要来点果酱？」
-
-===Original===
-“I’d like an egg,” said Mr. Polly. “I’ll have two. I’ve got a sort of feeling—. As though I wanted keeping up.﻿… Wasn’t particularly good sort, this Mr. Polly?”
-
-“He was a *wearing* husband,” said Annie. “I’ve often pitied my sister. He was one of that sort—”
-
-“Dissolute?” suggested Mr. Polly faintly.
-
-“No,” said Annie judiciously; “not exactly dissolute. Feeble’s more the word. Weak, ’E was. Weak as water. ’Ow long do you like your eggs boiled?”
-
-“Four minutes exactly,” said Mr. Polly.
-
-“One gets talking,” said Annie.
-
-“One does,” said Mr.-Polly, and she left him to his thoughts.
-
-===Chinese===
-「我想来一只鸡蛋，」波利先生说。「我来两只吧。我有种说不出的感觉——像是需要人扶一把、提提气似的。……这位波利先生，不是个特别好的种吧？」
-
-「他是个*磨人*的丈夫，」安妮说。「我常可怜我姐姐。他就是那一号的——」
-
-「放荡？」波利先生轻声提词。
-
-「不，」安妮字斟句酌地说；「算不得放荡。软弱二字更贴切。弱，他弱。弱得像水。你的鸡蛋要煮多久？」
-
-「不多不少四分钟。」波利先生说。
-
-「说着说着就说开了。」安妮说。
-
-「人都是这样。」波利先生说；她便撂下他，由他自去想心事。
-
-===Original===
-What perplexed him was his recent remorse and tenderness for Miriam. Now he was back in her atmosphere all that had vanished, and the old feeling of helpless antagonism returned. He surveyed the piled furniture, the economically managed carpet, the unpleasing pictures on the wall. Why had he felt remorse? Why had he entertained this illusion of a helpless woman crying aloud in the pitiless darkness for him? He peered into the unfathomable mysteries of the heart, and ducked back to a smaller issue. *Was* he feeble?
-
-The eggs came up. Nothing in Annie’s manner invited a resumption of the discussion.
-
-“Business brisk?” he ventured to ask.
-
-Annie reflected. “It is,” she said, “and it isn’t. It’s like that.”
-
-“Ah!” said Mr. Polly, and squared himself to his egg. “Was there an inquest on that chap?”
-
-===Chinese===
-叫他犯糊涂的，是他近来的悔恨和对米丽亚姆的柔情。如今他一回到她的氛围里，那一切便烟消云散，那股束手无策的对抗感又回来了。他打量着堆叠的家具、精打细算用着的地毯、墙上不入眼的画。他当初哪来的悔恨？他当初怎么会抱上那么一个幻象——一个孤立无援的女人，在无情的黑暗里声声喊他？他朝心灵那不可测度的奥秘里张了一眼，赶紧缩回来，落到一个小一点的问题上。他，*果真*软弱吗？
-
-鸡蛋端上来了。安妮的神情里，没有任何邀请人续谈前话的意思。
-
-「生意红火吗？」他试探着问。
-
-安妮想了想。「红火，」她说，「也不红火。就是这么回事。」
-
-「啊！」波利先生说，端端正正坐直了对付他的鸡蛋。「那个人后来验尸了吗？」
-
-===Original===
-“What chap?”
-
-“What was his name?—Polly!”
-
-“Of course.”
-
-“You’re sure it was him?”
-
-“What you mean?”
-
-Annie looked at him hard, and suddenly his soul was black with terror.
-
-“Who else could it have been—in the very cloes ’e wore?”
-
-===Chinese===
-「哪个人？」
-
-「那个叫什么来着？——波利！」
-
-「当然验了。」
-
-「你们肯定那是他？」
-
-「你什么意思？」
-
-安妮狠狠地盯着他，霎时间他的灵魂黑成了一片恐惧。
-
-「还能是谁呢——身上穿的正是他那身衣裳？」
-
-===Original===
-“Of course,” said Mr. Polly, and began his egg. He was so agitated that he only realised its condition when he was halfway through it and Annie safely downstairs.
-
-“Lord!” he said, reaching out hastily for the pepper. “One of Miriam’s! Management! I haven’t tasted such an egg for five years.﻿… Wonder where she gets them! Picks them out, I suppose!”
-
-He abandoned it for its fellow.
-
-===Chinese===
-「当然。」波利先生说，动手吃蛋。他激动得厉害，直到吃了一半、安妮安然下了楼，才醒悟这蛋的成色。
-
-「天哪！」他说，慌忙伸手去够胡椒。「地道米丽亚姆家的出品！这份管家本事！这样的鸡蛋，我五年没尝过了。……真纳闷她从哪儿弄来的！多半是专门挑出来的吧！」
-
-他撇下它，去对付它的同伴。
-
-===Original===
-Except for a slight mustiness the second egg was very palatable indeed. He was getting on to the bottom of it as Miriam came in. He looked up. “Nice afternoon,” he said at her stare, and perceived she knew him at once by the gesture and the voice. She went white and shut the door behind her. She looked as though she was going to faint. Mr. Polly sprang up quickly and handed her a chair. “My God!” she whispered, and crumpled up rather than sat down.
-
-“It’s *you*” she said.
-
-“No,” said Mr. Polly very earnestly. “It isn’t. It just looks like me. That’s all.”
-
-“I *knew* that man wasn’t you—all along. I tried to think it was. I tried to think perhaps the water had altered your wrists and feet and the colour of your hair.”
-
-“Ah!”
-
-“I’d always feared you’d come back.”
-
-===Chinese===
-第二只鸡蛋除了微微一点陈仓气，实在非常可口。他快吃到见底时，米丽亚姆走了进来。他抬起头。「今儿下午天气真好，」他冲她直瞪瞪的目光说，随即察觉，凭这个动作、这副嗓音，她当场认出了他。她脸色刷白，随手把身后的门关上。她看上去就要晕倒。波利先生霍地起身，给她端过一把椅子。「我的老天哪！」她低声一呼，与其说是坐了下去，不如说是瘫作了一团。
-
-「是*你*。」她说。
-
-「不，」波利先生说，恳切极了。「不是我。只不过是长得像我。就这么回事。」
-
-「我*就知道*那个男人不是你——从头到尾都知道。我逼着自己当他是你。我逼着自己想，兴许是河水改变了你的手腕和脚，改变了你头发的颜色。」
-
-「啊！」
-
-「我一直怕的就是你回来。」
-
-===Original===
-Mr. Polly sat down by his egg. “I haven’t come back,” he said very earnestly. “Don’t you think it.”
-
-“’Ow we’ll pay back the insurance now I *don’t* know.” She was weeping. She produced a handkerchief and covered her face.
-
-“Look here, Miriam,” said Mr. Polly. “I haven’t come back and I’m not coming back. I’m—I’m a Visitant from Another World. You shut up about me and I’ll shut up about myself. I came back because I thought you might be hard up or in trouble or some silly thing like that. Now I see you again—I’m satisfied. I’m satisfied completely. See? I’m going to absquatulate, see? Hey Presto right away.”
-
-He turned to his tea for a moment, finished his cup noisily, stood up.
-
-“Don’t you think you’re going to see me again,” he said, “for you ain’t.”
-
-He moved to the door.
-
-“That *was* a tasty egg,” he said, hovered for a second and vanished.
-
-===Chinese===
-波利先生在鸡蛋旁坐下。「我没有回来，」他说，恳切之至。「你可千万别这么想。」
-
-「保险金如今*可怎么*还回去，我不知道。」她哭着。她掏出一块手绢，捂住了脸。
-
-「你听着，米丽亚姆，」波利先生说。「我没有回来，也不打算回来。我是——我是从另一个世界来访的幽魂。你只字不提我，我也只字不提我自己。我这趟转回来，是想着你也许手头窘迫，也许遇了难，或者诸如此类的傻事。如今我再见着你——我放心了。彻底放心了。明白吗？我这就开溜（absquatulate），明白吗？嘿，变！立刻就走。」
-
-他朝自己的茶转过身去，片刻之间咕咚作响地喝干了那一杯，站起身来。
-
-「你别以为你还见得着我，」他说，「因为你见不着。」
-
-他朝门口移动。
-
-「那只鸡蛋*真是*可口。」他说，悬停了一秒，便无影无踪了。
-
-===Original===
-Annie was in the shop.
-
-“The missus has had a bit of a shock,” he remarked. “Got some sort of fancy about a ghost. Can’t make it out quite. So long!”
-
-And he had gone.
-
-===Chinese===
-安妮在铺子里。
-
-「你们家老板娘受了一点惊，」他说。「起了点撞见鬼的疑想。我也说不真切。回见！」
-
-说完他已经去了。
-
-### III / 三
-
-===Original===
-Mr. Polly sat beside the fat woman at one of the little green tables at the back of the Potwell Inn, and struggled with the mystery of life. It was one of those evenings, serenely luminous, amply and atmospherically still, when the river bend was at its best. A swan floated against the dark green masses of the further bank, the stream flowed broad and shining to its destiny, with scarce a ripple—except where the reeds came out from the headland—the three poplars rose clear and harmonious against a sky of green and yellow. And it was as if it was all securely within a great warm friendly globe of crystal sky. It was as safe and enclosed and fearless as a child that has still to be born. It was an evening full of the quality of tranquil, unqualified assurance. Mr. Polly’s mind was filled with the persuasion that indeed all things whatsoever must needs be satisfying and complete. It was incredible that life has ever done more than seemed to jar, that there could be any shadow in life save such velvet softnesses as made the setting for that silent swan, or any murmur but the ripple of the water as it swirled round the chained and gently swaying punt. And the mind of Mr. Polly, exalted and made tender by this atmosphere, sought gently, but sought, to draw together the varied memories that came drifting, half submerged, across the circle of his mind.
-
-He spoke in words that seemed like a bent and broken stick thrust suddenly into water, destroying the mirror of the shapes they sought. “Jim’s not coming back again ever,” he said. “He got drowned five years ago.”
-
-===Chinese===
-波利先生在波特韦尔客栈后头一张绿色小桌旁，挨着胖女人坐下，跟人生之谜较着劲。这是那样的一个傍晚——安详地发亮，饱满地、满天地静着——河湾正当它最好的时辰。一只天鹅浮在对岸暗绿色的团团树影前，河面宽阔闪亮地流向它的归宿，几乎不起一丝涟漪——只有芦苇从岬角探出的地方才有些微动静——三棵白杨清清爽爽、安安谐谐地立着，衬在黄绿色的天上。而这一切，仿佛都稳稳当当收在一个温暖友好的水晶天穹的大圆球里。它像一颗尚待出世的胎儿那样安全、封闭、无所畏惧。这是个饱含着宁静的、无条件的笃定之质的傍晚。波利先生的心里盛满了一个信念：天地间万事万物，必定桩桩都圆满俱足。人生竟曾有过比磕碰更多的作为，生命里竟会有什么阴影——除了那衬着无声天鹅的丝绒般的柔暗——竟会有什么低语——除了流水绕着拴住的、轻轻摇曳的平底篙船打旋时的涟漪——这些都叫人难以置信。而波利先生的心，被这种气氛抬举着、泡软了，轻轻地——却坚持地——想把那些半沉半浮、漂过他心境之环的各种记忆拢到一处。
-
-他开口了，那些话像一根拗弯折断的棍子猛地插进水里，搅碎了它们本想打捞的那些倒影。「吉姆舅舅再也不会回来了，」他说。「他五年前淹死了。」
-
-===Original===
-“Where?” asked the fat woman, surprised.
-
-“Miles from here. In the Medway. Away in Kent.”
-
-“Lor!” said the fat woman.
-
-“It’s right enough,” said Mr. Polly.
-
-“How d’you know?”
-
-“I went to my home.”
-
-===Chinese===
-「在哪儿？」胖女人问，吃了一惊。
-
-「离这儿好几里地。在梅德韦河里。远在肯特郡那头。」
-
-「哎呀！」胖女人说。
-
-「千真万确。」波利先生说。
-
-「你怎么知道的？」
-
-「我回了一趟老家。」
-
-===Original===
-“Where?”
-
-“Don’t matter. I went and found out. He’d been in the water some days. He’d got my clothes and they’d said it was me.”
-
-“*They?*”
-
-“It don’t matter. I’m not going back to them.”
-
-The fat woman regarded him silently for some time. Her expression of scrutiny gave way to a quiet satisfaction. Then her brown eyes went to the river.
-
-===Chinese===
-「哪儿？」
-
-「不关紧要。我去打听了。他在水里泡了好几天。他身上穿着我的衣裳，他们就说那是我。」
-
-「*他们？*」
-
-「不关紧要。我不打算回到他们那儿去了。」
-
-胖女人默默地打量了他好一会儿。她脸上那种审视的神情，让位给一种静静的满足。随后她那双棕色的眼睛，转向了河。
-
-===Original===
-“Poor Jim,” she said. “’E ’adn’t much tact—ever.”
-
-She added mildly: “I can’t ’ardly say I’m sorry.”
-
-“Nor me,” said Mr. Polly, and got a step nearer the thought in him. “But it don’t seem much good his having been alive, does it?”
-
-“’E wasn’t much good,” the fat woman admitted. “Ever.”
-
-“I suppose there were things that were good to him,” Mr. Polly speculated. “They weren’t *our* things.”
-
-His hold slipped again. “I often wonder about life,” he said weakly.
-
-===Chinese===
-「可怜的吉姆，」她说。「他向来——不怎么懂得看眼色。」
-
-她又温和地补了一句：「要说难过，我实在说不上难过。」
-
-「我也是。」波利先生说，朝他心里那个念头又凑近了一步。「可他活着好像也没什么大用，是不是？」
-
-「他是没什么大用。」胖女人承认。「从来也没有。」
-
-「我想总有些东西，在他眼里是好的，」波利先生揣度道。「反正不是*咱们的*那几样。」
-
-他的把握又滑脱了。「我常常纳闷人生这回事，」他软弱地说。
-
-===Original===
-He tried again. “One seems to start in life,” he said, “expecting something. And it doesn’t happen. And it doesn’t matter. One starts with ideas that things are good and things are bad—and it hasn’t much relation to what *is* good and what is bad. I’ve always been the skeptaceous sort, and it’s always seemed rot to me to pretend we know good from evil. It’s just what I’ve *never* done. No Adam’s apple stuck in *my* throat, ma’am. I don’t own to it.”
-
-He reflected.
-
-“I set fire to a house—once.”
-
-The fat woman started.
-
-“I don’t feel sorry for it. I don’t believe it was a bad thing to do—any more than burning a toy like I did once when I was a baby. I nearly killed myself with a razor. Who hasn’t?—anyhow gone as far as thinking of it? Most of my time I’ve been half dreaming. I married like a dream almost. I’ve never really planned my life or set out to live. I happened; things happened to me. It’s so with everyone. Jim couldn’t help himself. I shot at him and tried to kill him. I dropped the gun and he got it. He very nearly had me. I wasn’t a second too soon—ducking.﻿… Awkward—that night was.﻿… M’mm.﻿… But I don’t blame him—come to that. Only I don’t see what it’s all up to.﻿…”
-
-===Chinese===
-他又试了一回。「人起头活在世上，」他说，「总盼着点什么。可它没有来。来了也不要紧。人起头带着一套观念，说什么这是好的、那是坏的——可那跟什么*真正*是好、什么是坏，没多大干系。我天生就是多疑的那一种，装出我们分得清善恶的样子，在我一向是胡扯。这正是我*从来*没干过的事。我的喉咙里可没卡着亚当的苹果，太太。这一条我不认账。」
-
-他寻思了一会儿。
-
-「我烧过一栋房子——就一回。」
-
-胖女人吓了一跳。
-
-「我不觉得抱歉。我不信那是件坏事——不比我还是小娃娃时烧掉一个玩具更坏。我拿剃刀差一点要了自己的命。这种事谁没有过？——至少也走到想过那一步吧？我这辈子大半时间都是半梦半醒。我结的那场婚，差不多就是一场梦。我从没真正打算过自己的人生，也没正经起念要活一场。我是稀里糊涂活成了这样；事情也稀里糊涂落到了我头上。人人都是这样。吉姆由不得自己。我朝他开过枪，想打死他。我一失手枪掉了他捡了去。他差一点儿就要了我。我躲那一下，一秒都没有富余。……狼狈——那天夜里真狼狈。……唔。……不过话说回来，我倒不怪他。只是我不明白，这一切到底图个什么。……」
-
-===Original===
-“Like children playing about in a nursery. Hurt themselves at times.﻿…”
-
-“There’s something that doesn’t mind us,” he resumed presently. “It isn’t what we try to get that we get, it isn’t the good we think we do is good. What makes us happy isn’t our trying, what makes others happy isn’t our trying. There’s a sort of character people like and stand up for and a sort they won’t. You got to work it out and take the consequences.﻿… Miriam was always trying.”
-
-“Who was Miriam?” asked the fat woman.
-
-“No one you know. But she used to go about with her brows knit trying not to do whatever she wanted to do—if ever she did want to do anything—”
-
-He lost himself.
-
-===Chinese===
-「像一群孩子在育儿室里瞎玩。时不时也磕着碰着自己。……」
-
-「有一个什么东西，是不把我们放在心上的，」过了一会儿他又接着说。「我们到手的东西，不是我们拼命想弄到手的；我们自以为做下的好事，也未必是好。叫我们快活的，不是我们的营营役役；叫别人快活的，也不是。人有一种性子，大家喜欢、肯替他撑腰；有一种就不肯。你只好自己个儿琢磨，自己个儿担后果。……米丽亚姆就总在营营役役。」
-
-「米丽亚姆是谁？」胖女人问。
-
-「不是你认识的人。可她从前总拧着眉头走东走西，憋着不去做她想做的一切——如果她当真想过做什么的话——」
-
-他没了下文。
-
-===Original===
-“You can’t help being fat,” said the fat woman after a pause, trying to get up to his thoughts.
-
-“*You* can’t,” said Mr. Polly.
-
-“It helps and it hinders.”
-
-“Like my upside down way of talking.”
-
-“The magistrates wouldn’t *’ave* kept on the license to me if I ’adn’t been fat.﻿…”
-
-“Then what have we done,” said Mr. Polly, “to get an evening like this? Lord! look at it!” He sent his arm round the great curve of the sky.
-
-===Chinese===
-「人胖，是没法子的事。」停了片刻，胖女人说，想追上他的思路。
-
-「*你*是没法子。」波利先生说。
-
-「它帮衬人，也拖累人。」
-
-「就像我这倒着说话的毛病。」
-
-「要不是我长得富态，治安官们*才*不肯把执照留给我呢。……」
-
-「那咱们究竟做了什么，」波利先生说，「才修来这样一个傍晚？老天！你瞧！」他把手臂朝天空的大弧线挥了一圈。
-
-===Original===
-“If I was a nigger or an Italian I should come out here and sing. I whistle sometimes, but bless you, it’s singing I’ve got in my mind. Sometimes I think I live for sunsets.”
-
-“I don’t see that it does you any good always looking at sunsets like you do,” said the fat woman.
-
-“Nor me. But I do. Sunsets and things I was made to like.”
-
-“They don’t ’elp you,” said the fat woman thoughtfully.
-
-“Who cares?” said Mr. Polly.
-
-===Chinese===
-「我要是个黑鬼，或者是个意大利人，我就会到这儿来唱歌。我有时候吹吹口哨，可老天保佑，我心里存着的是唱歌。有时候我想，我就是为这些日落活着的。」
-
-「我就看不出，老像你这样看日落，对你有什么好处。」胖女人说。
-
-「我也看不出。可我就是爱看。日落，还有那些天生教我喜欢的玩意儿。」
-
-「它们帮不上你。」胖女人若有所思地说。
-
-「谁在乎呢？」波利先生说。
-
-===Original===
-A deeper strain had come to the fat woman. “You got to die some day,” she said.
-
-“Some things I can’t believe,” said Mr. Polly suddenly, “and one is your being a skeleton.﻿…” He pointed his hand towards the neighbour’s hedge. “Look at ’em—against the yellow—and they’re just stingin’ nettles. Nasty weeds—if you count things by their uses. And no help in the life hereafter. But just look at the look of them!”
-
-“It isn’t only looks,” said the fat woman.
-
-“Whenever there’s signs of a good sunset and I’m not too busy,” said Mr. Polly, “I’ll come and sit out here.”
-
-The fat woman looked at him with eyes in which contentment struggled with some obscure reluctant protest, and at last turned them slowly to the black nettle pagodas against the golden sky.
-
-===Chinese===
-一种更深沉的忧思落到了胖女人身上。「人有朝一日总得死。」她说。
-
-「有些事我没法相信，」波利先生突然说，「你变成一副骷髅就是其中一件。……」他抬手指向邻家的树篱。「你瞧它们——衬在那片金黄上——它们不过是刺人的荨麻。讨厌的杂草——要是按用处论东西的话。对来世也没有半点帮助。可你单单瞧瞧它们那副模样！」
-
-「可不单是模样的事。」胖女人说。
-
-「往后只要有好日落的兆头，我又不太忙，」波利先生说，「我就出来坐坐。」
-
-胖女人望着他，眼里知足和某种说不清的、勉强的异议挣扎着；末了，她慢慢把眼睛转向金黄天空前那些黑黢黢的荨麻宝塔。
-
-===Original===
-“I wish we could,” she said.
-
-“I will.”
-
-The fat woman’s voice sank nearly to the inaudible.
-
-“Not always,” she said.
-
-Mr. Polly was some time before he replied. “Come here always when I’m a ghost,” he replied.
-
-“Spoil the place for others,” said the fat woman, abandoning her moral solicitudes for a more congenial point of view.
-
-“Not my sort of ghost wouldn’t,” said Mr. Polly, emerging from another long pause. “I’d be a sort of diaphalous feeling—just mellowish and warmish like.﻿…”
-
-They said no more, but sat on in the warm twilight until at last they could scarcely distinguish each other’s faces. They were not so much thinking as lost in a smooth, still quiet of the mind. A bat flitted by.
-
-“Time we was going in, O’ Party,” said Mr. Polly, standing up. “Supper to get. It’s as you say, we can’t sit here forever.”
-
-===Chinese===
-「但愿咱们能。」她说。
-
-「我能。」
-
-胖女人的声音低得几乎听不见。
-
-「不会一直都能。」她说。
-
-波利先生隔了好一会儿才答话。「等我成了鬼，我就时时来这里。」他答道。
-
-「那可要坏了别处人的兴致。」胖女人说着，撇下她的道德操心，换了个更投缘的角度。
-
-「我那种鬼，坏不了。」波利先生从又一阵长沉默里冒出来说。「我会是一种半透亮的感觉——就是温温软软、暖暖和和的那样。……」
-
-他们再没说话，只在温暖的暮色里坐下去，直到后来彼此的脸都快分辨不清了。与其说他们在想什么，不如说是沉进了一片平滑安静的心之止水。一只蝙蝠掠过。
-
-「咱们该进屋了，老伙计。」波利先生站起身说。「晚饭还没做呢。正像你说的，咱们总不能在这儿坐到地老天荒。」
-
-## VI Miriam / 六、米丽亚姆
-
-### I / 一
-
-===Original===
-It is an illogical consequence of one human being’s ill-treatment that we should fly immediately to another, but that is the way with us. It seemed to Mr. Polly that only a human touch could assuage the smart of his humiliation. Moreover it had for some undefined reason to be a feminine touch, and the number of women in his world was limited.
-
-He thought of the Larkins family﻿—the Larkins whom he had not been near now for ten long days. Healing people they seemed to him now﻿—healing, simple people. They had good hearts, and he had neglected them for a mirage. If he rode over to them he would be able to talk nonsense and laugh and forget the whirl of memories and thoughts that was spinning round and round so unendurably in his brain.
-
-===Chinese===
-一个人受了亏待，我们便立刻飞奔去投靠另一个人，这在逻辑上说不通，可我们就是这路性情。在波利先生看来，唯有的一点人间温情，才能敷住他那份受辱的灼痛。而且不知出于什么说不清道不明的缘故，这点温情还非得出自女人不可，而他那个世界里，女人为数有限。
-
-他想起了拉金斯一家（Larkins）——这家人，他已经有整整十天没登门了。此刻在他眼里，他们是些有疗效的人——能疗人的、质朴的人。他们心肠好，他却为了一个海市蜃楼把他们怠慢了。要是他骑车过去，就能说说傻话、放声笑笑，把那团在他脑子里团团打转、转得叫人无法忍受的记忆和念头忘个干净。
-
-===Original===
-“Law!” said Mrs. Larkins, “come in! You’re quite a stranger, Elfrid!”
-
-“Been seeing to business,” said the unveracious Polly.
-
-“None of ’em ain’t at ’ome, but Miriam’s just out to do a bit of shopping. Won’t let me shop, she won’t, because I’m so keerless. She’s a wonderful manager, that girl. Minnie’s got some work at the carpet place. ’Ope it won’t make ’er ill again. She’s a loving deliket sort, is Minnie.﻿ ﻿… Come into the front parlour. It’s a bit untidy, but you got to take us as you find us. Wot you been doing to your face?”
-
-===Chinese===
-「哎呀！」拉金斯太太说，「快进来！你可真成了稀客啦，埃尔弗里德（Elfrid）！」
-
-「料理正经事来着，」说话不实的波利说。
-
-「他们一个也不在家，就米丽亚姆刚出门买点东西去了。她不让我去买，就是不让我去，说我毛手毛脚。那姑娘管起家来是把顶好的手。米妮（Minnie）在地毯厂寻了点活计。盼着别再把她熬出病来。米妮就是个多情又娇气的孩子。……进前厅坐吧。屋子是有点乱，可我们这人家，你得见着什么样就什么样。你那张脸是怎么弄的？」
-
-===Original===
-“Bit of a scraze with the bicycle,” said Mr. Polly.
-
-“ ’Ow?”
-
-“Trying to pass a carriage on the on side, and he drew up and ran me against a wall.”
-
-Mrs. Larkins scrutinised it. “You ought to *’ave* someone look after your scrazes,” she said. “That’s all red and rough. It ought to be cold-creamed. Bring your bicycle into the passage and come in.”
-
-She “straightened up a bit,” that is to say she increased the dislocation of a number of scattered articles, put a workbasket on the top of several books, swept two or three dogs’-eared numbers of the *Lady’s Own Novelist* from the table into the broken armchair, and proceeded to sketch together the tea-things with various such interpolations as: “Law, if I ain’t forgot the butter!” All the while she talked of Annie’s good spirits and cleverness with her millinery, and of Minnie’s affection and Miriam’s relative love of order and management. Mr. Polly stood by the window uneasily and thought how good and sincere was the Larkins tone. It was well to be back again.
-
-===Chinese===
-「骑车蹭的，破了点皮，」波利先生说。
-
-「怎么蹭的？」
-
-「想打错边儿超一辆马车，赶车的一收缰，就把我挤到墙上去了。」
-
-拉金斯太太凑近端详了一阵。「你这破皮红肿的，*该*有个人照管着，」她说。「瞧，又红又毛糙。该抹点冷霜才行。把自行车推进过道，进来吧。」
-
-她把屋子「稍微归置了一下」——这话的意思是说，她把若干散置物件的错位又加重了一层：把针线筐摞上几本书，把两三册卷了角的《女士专属小说家》（*Lady's Own Novelist*）从桌上扫进那把破扶手椅，然后着手把茶具草草拼拢到一处，其间穿插着诸如此类的插话：「哎呀，黄油这不是忘了吗！」这半天里，她一直讲着安妮（Annie）如何兴头好、做女帽的手艺如何巧，讲米妮如何多情，讲米丽亚姆如何相对地爱整洁、会当家。波利先生局促地立在窗边，心想拉金斯家这份口吻多么良善、多么实诚。回来了，真好。
-
-===Original===
-“You’re a long time finding that shop of yours,” said Mrs. Larkins.
-
-“Don’t do to be precipitous,” said Mr. Polly.
-
-“No,” said Mrs. Larkins, “once you got it you got it. Like choosing a ’usband. You better see you got it good. I kept Larkins ’esitating two years I did, until I felt sure of him. A ’ansom man ’e was as you can see by the looks of the girls, but ’ansom is as ’ansom does. You’d like a bit of jam to your tea, I expect? I ’ope they’ll keep *their* men waiting when the time comes. I tell them if they think of marrying it only shows they don’t know when they’re well off. Here’s Miriam!”
-
-===Chinese===
-「你那爿铺子，找了这么半天还没个影儿呢。」拉金斯太太说。
-
-「凡事急不得，」波利先生说。
-
-「可不，」拉金斯太太说，「一到手就是一到手了。跟挑丈夫一个理。你顶好瞧准了，挑个好的。当年我吊着拉金斯足足吊了两年，真吊的，直吊到我拿稳了他才算数。他那时候是个俊俏人，你瞧姑娘们的长相就知道了；可俊不俊，得看行事作数。你这会儿想要点果酱就茶吧？我倒盼着她们到了日子，也叫*她们的*男人等上一等。我跟她们说，谁要动了嫁人的念头，恰恰说明她不知道眼下的日子有多好。米丽亚姆回来啦！」
-
-===Original===
-Miriam entered with several parcels in a net, and a peevish expression. “Mother,” she said, “you might *’ave* prevented my going out with the net with the broken handle. I’ve been cutting my fingers with the string all the way ’ome.” Then she discovered Mr. Polly and her face brightened.
-
-“Ello, Elfrid!” she said. “Where you been all this time?”
-
-“Looking round,” said Mr. Polly.
-
-“Found a shop?”
-
-“One or two likely ones. But it takes time.”
-
-===Chinese===
-米丽亚姆提着个网兜走进来，里面装着几包东西，一脸的愠色。「妈，」她说，「您本来*可以*拦着我，别叫我拎这个断了把手的网兜出门。一路到家，绳子把我的手指头都勒破了。」随后她发现了波利先生，脸色顿时一亮。
-
-「哟，埃尔弗里德！」她说。「这老半天你上哪儿去了？」
-
-「四处转转，」波利先生说。
-
-「找着铺子了？」
-
-「有一两家像样的。可这事费工夫。」
-
-===Original===
-“You’ve got the wrong cups, Mother.”
-
-She went into the kitchen, disposed of her purchases, and returned with the right cups. “What you done to your face, Elfrid?” she asked, and came and scrutinised his scratches. “All rough it is.”
-
-He repeated his story of the accident, and she was sympathetic in a pleasant homely way.
-
-“You are quiet today,” she said as they sat down to tea.
-
-===Chinese===
-「您拿错茶杯了，妈。」
-
-她进了厨房，安置好买回的东西，端着拿对了的茶杯回来。「你脸上怎么啦，埃尔弗里德？」她问，走过来细察他的划痕。「都蹭得毛糙了。」
-
-他把出事的经过又讲了一遍，她以一种亲切家常的方式表示了同情。
-
-「你今天安静得很哪，」落座喝茶时她说。
-
-===Original===
-“Meditatious,” said Mr. Polly.
-
-Quite by accident he touched her hand on the table, and she answered his touch.
-
-“Why not?” thought Mr. Polly, and looking up, caught Mrs. Larkins’ eye and flushed guiltily. But Mrs. Larkins, with unusual restraint, said nothing. She merely made a grimace, enigmatical, but in its essence friendly.
-
-===Chinese===
-「正沉思冥想呢，」波利先生说。
-
-无意间，他的手在桌上碰到了她的手，她回应了他的触碰。
-
-「有何不可？」波利先生心想；一抬眼，正撞上拉金斯太太的目光，心虚地涨红了脸。可拉金斯太太一反常态地忍住了，什么也没说，只做了个鬼脸——高深莫测，骨子里却是好意的。
-
-===Original===
-Presently Minnie came in with some vague grievance against the manager of the carpet-making place about his method of estimating piece work. Her account was redundant, defective and highly technical, but redeemed by a certain earnestness. “I’m never within sixpence of what I reckon to be,” she said. “It’s a bit too ’ot.” Then Mr. Polly, feeling that he was being conspicuously dull, launched into a description of the shop he was looking for and the shops he had seen. His mind warmed up as he talked.
-
-“Found your tongue again,” said Mrs. Larkins. He had. He began to embroider the subject and work upon it. For the first time it assumed picturesque and desirable qualities in his mind. It stimulated him to see how readily and willingly they accepted his sketches. Bright ideas appeared in his mind from nowhere. He was suddenly enthusiastic.
-
-===Chinese===
-不多时，米妮进来了，带着一桩针对地毯厂经理计件估工方法的模糊冤情。她那段申诉冗赘、缺漏、满纸行话，却因一股子认真劲儿得了救赎。「我自个儿核算的数，跟该得的从来差着不止六便士，」她说。「那儿是有点太热。」随后，波利先生觉得自己蔫得未免扎眼，便大讲起他在寻摸的那类铺子和他看过的那些铺子。越讲，他的脑筋越热。
-
-「你这舌头可又找着啦。」拉金斯太太说。他确实找着了。他开始给这个题目描花绣朵、翻来覆去地做文章。头一回，这件事在他心里显出了一种又入画又可心的品性。眼看他们那么爽快、那么情愿地笑纳他信手画下的草图，他大受鼓舞。妙主意不知打哪儿，一个个在他脑子里冒了出来。他忽然热情高涨。
-
-===Original===
-“When I get this shop of mine I shall have a cat. Must make a home for a cat, you know.”
-
-“What, to catch the mice?” said Mrs. Larkins.
-
-“No﻿—sleep in the window. A venerable *signor* of a cat. Tabby. Cat’s no good if it isn’t tabby. Cat I’m going to have, and a canary! Didn’t think of that before, but a cat and a canary seem to go, you know. Summer weather I shall sit at breakfast in the little room behind the shop, sun streaming in the window to rights, cat on a chair, canary singing and﻿—Mrs. Polly.﻿ ﻿…”
-
-“Ello!” said Mrs. Larkins.
-
-“Mrs. Polly frying an extra bit of bacon. Bacon singing, cat singing, canary singing. Kettle singing. Mrs. Polly﻿—”
-
-===Chinese===
-「等我盘下我这爿铺子，我就要养一只猫。总得给猫安个家，你们说是不是。」
-
-「怎么，抓老鼠使？」拉金斯太太说。
-
-「不——在窗台上睡觉。一位庄严老成的*老先生*（*signor*）派头的猫。虎斑猫。不是虎斑的猫就不成体统。猫我是养定了，还要加一只金丝雀！先前倒没想到这一层，可猫跟金丝雀，好像天生就该凑成一对儿，你们说是不是。到了夏天，我就坐在铺子后身那间小屋里吃早饭，太阳痛痛快快泼进窗子，猫在椅子上，金丝雀唱着，还有——波利太太。……」
-
-「哟！」拉金斯太太说。
-
-「波利太太在多煎一小条培根。培根滋滋唱，猫咕噜唱，金丝雀啾啾唱。水壶呜呜唱。波利太太——」
-
-===Original===
-“But who’s Mrs. Polly going to be?” said Mrs. Larkins.
-
-“Figment of the imagination, ma’am,” said Mr. Polly. “Put in to fill up picture. No face to figure as yet. Still, that’s how it will be, I can assure you. I think I must have a bit of garden. Johnson’s the man for a garden of course,” he said, going off at a tangent, “but I don’t mean a fierce sort of garden. Earnest industry. Anxious moments. Fervous digging. Shan’t go in for that sort of garden, ma’am. No! Too much backache for me. My garden will be just a patch of ’sturtiums and sweet pea. Red brick yard, clothes’ line. Trellis put up in odd time. Humorous wind vane. Creeper up the back of the house.”
-
-“Virginia creeper?” asked Miriam.
-
-“Canary creeper,” said Mr. Polly.
-
-“You *will* *’ave* it nice,” said Miriam, desirously.
-
-===Chinese===
-「可这位波利太太是谁呀？」拉金斯太太说。
-
-「凭空虚构出来的人物，太太，」波利先生说。「填画面用的。眼下还没有面孔可安上去。不过，事情准会是那个样子，我担保。我想我还少不了要一小块园子。约翰逊（Johnson）当然是侍弄园子的行家，」他说着就岔了题，「可我要的不是那种凶巴巴的园子。勤勤恳恳，提心吊胆，热火朝天地刨。那种园子我不打算沾，太太。不！我的腰吃不消。我的园子，就一小畦旱金莲，加几株香豌豆。红砖院子，一根晾衣绳。闲工夫里搭起格子棚。一个逗趣的风向标。爬山虎爬满屋子后墙。」
-
-「弗吉尼亚爬山虎？」米丽亚姆问。
-
-「金丝雀爬藤，」波利先生说。
-
-「你*准*会把它拾掇得漂漂亮亮的，」米丽亚姆满眼向往地说。
-
-===Original===
-“Rather,” said Mr. Polly. “Ting-a-ling-a-ling. *Shop!*”
-
-He straightened himself up and then they all laughed.
-
-“Smart little shop,” he said. “Counter. Desk. All complete. Umbrella stand. Carpet on the floor. Cat asleep on the counter. Ties and hose on a rail over the counter. All right.”
-
-“I wonder you don’t set about it right off,” said Miriam.
-
-“Mean to get it exactly right, m’am,” said Mr. Polly.
-
-“Have to have a tomcat,” said Mr. Polly, and paused for an expectant moment. “Wouldn’t do to open shop one morning, you know, and find the window full of kittens. Can’t sell kittens.﻿ ﻿…”
-
-===Chinese===
-「那还用说，」波利先生说。「叮—铃—铃—铃。*开店！*」
-
-他挺直了身子，于是大家都笑了。
-
-「精精神神的小铺子，」他说。「柜台。写字台。一应俱全。伞架。地上铺地毯。猫在柜台上打盹。领带和袜子挂在柜台上头的横杆上。齐了。」
-
-「我就纳闷，你怎么不立时动手，」米丽亚姆说。
-
-「打算要办就办得丝毫不差呢，太太，」波利先生说。
-
-「那就得养只公猫，」波利先生说，顿了顿，卖了个关子。「你知道，总不能哪天早上开了店门，一瞧橱窗里满满全是猫崽子。猫崽子卖不出去。……」
-
-===Original===
-When tea was over he was left alone with Minnie for a few minutes, and an odd intimation of an incident occurred that left Mr. Polly rather scared and shaken. A silence fell between them﻿—an uneasy silence. He sat with his elbows on the table looking at her. All the way from Easewood to Stamton his erratic imagination had been running upon neat ways of proposing marriage. I don’t know why it should have done, but it had. It was a kind of secret exercise that had not had any definite aim at the time, but which now recurred to him with extraordinary force. He couldn’t think of anything in the world that wasn’t the gambit to a proposal. It was almost irresistibly fascinating to think how immensely a few words from him would excite and revolutionise Minnie. She was sitting at the table with a workbasket among the tea things, mending a glove in order to avoid her share of clearing away.
-
-===Chinese===
-茶点用过，他被单独同米妮留在了一起，有那么几分钟；其间影影绰绰出了一桩小插曲的先兆，弄得波利先生又惊又怕。两人之间落下一阵沉默——一阵不自在的沉默。他支着双肘坐在桌边望着她。从伊斯伍德（Easewood）到斯坦姆顿（Stamton）的一路上，他那信马由缰的想象力一直在演练种种求婚的巧着。我不知道它为什么非这样不可，它偏偏就这样的。那原是一种当时并无明确目标的秘密操练，此刻却挟着非凡的力道卷土重来。这世上他已经想不出什么东西，不是通向求婚的开场白了。一想到只消他寥寥数语，便能把米丽亚姆——便能把米妮激动到何等地步、把她的天地翻转到何等地步，这念头几乎带着不可抗拒的魔力。她正坐在桌边，针线筐混在茶具中间补一只手套，为的是躲开她该摊的那份收拾活计。
-
-===Original===
-“I like cats,” said Minnie after a thoughtful pause. “I’m always saying to mother, ‘I wish we ’ad a cat.’ But we couldn’t *’ave* a cat ’ere﻿—not with no yard.”
-
-“Never had a cat myself,” said Mr. Polly. “No!”
-
-“I’m fond of them,” said Minnie.
-
-“I like the look of them,” said Mr. Polly. “Can’t exactly call myself fond.”
-
-===Chinese===
-「我喜欢猫，」米妮寻思了一阵之后说。「我老跟妈说：『咱们要是能有只猫多好。』可这地方养*不*了猫——连个院子都没有。」
-
-「我自己从来没养过猫，」波利先生说。「没有！」
-
-「我顶喜欢它们，」米妮说。
-
-「我看它们顺眼，」波利先生说。「喜欢不喜欢，倒还说不上。」
-
-===Original===
-“I expect I shall get one some day. When about you get your shop.”
-
-“I shall have my shop all right before long,” said Mr. Polly. “Trust me. Canary bird and all.”
-
-She shook her head. “I shall get a cat first,” she said. “You never mean anything you say.”
-
-===Chinese===
-「我料着早晚总会有那么一天的。大约等你差不多盘下铺子那阵子吧。」
-
-「我的铺子不多久准办起来，」波利先生说。「信我。金丝雀什么的，一概齐全。」
-
-她摇了摇头。「猫我会先到手的，」她说。「你说的话，从来就没一句作数。」
-
-===Original===
-“Might get ’em together,” said Mr. Polly, with his sense of a neat thing outrunning his discretion.
-
-“Why! ’ow d’you mean?” said Minnie, suddenly alert.
-
-“Shop and cat thrown in,” said Mr. Polly in spite of himself, and his head swam and he broke out into a cold sweat as he said it.
-
-He found her eyes fixed on him with an eager expression. “Mean to say﻿—” she began as if for verification. He sprang to his feet, and turned to the window. “Little dog!” he said, and moved doorward hastily. “Eating my bicycle tire, I believe,” he explained. And so escaped.
-
-===Chinese===
-「没准儿一块儿到手呢，」波利先生说——他那份对俏皮话的嗜好，又一次跑到了谨慎前头。
-
-「呀！这话怎么讲？」米妮说，陡然警觉起来。
-
-「铺子搭着猫，买一送一，」波利先生不由自主地说出了口；说的时候他头晕目眩，出了一身冷汗。
-
-他发现她两眼热切地钉在他脸上。「你是说——」她开了口，像是讨个实底。他一跃而起，转身朝向窗口。「小狗！」他说了一声，急急往门口挪。「正啃我自行车的胎呢，大概，」他解释道。就这么脱了身。
-
-===Original===
-He saw his bicycle in the hall and cut it dead.
-
-He heard Mrs. Larkins in the passage behind him as he opened the front door.
-
-He turned to her. “Thought my bicycle was on fire,” he said. “Outside. Funny fancy! All right, reely. Little dog outside.﻿ ﻿… Miriam ready?”
-
-“What for?”
-
-“To go and meet Annie.”
-
-===Chinese===
-他看见自己的自行车停在门厅里，对它来了个全然不理。
-
-他开前门的时候，听见拉金斯太太在身后过道里。
-
-他转向她。「我还当我的自行车着了呢，」他说。「在外头。怪念头！没事了，真没事了。外头有只小狗。……米丽亚姆好了没有？」
-
-「做什么去？」
-
-「去接安妮呀。」
-
-===Original===
-Mrs. Larkins stared at him. “You’re stopping for a bit of supper?”
-
-“If I may,” said Mr. Polly.
-
-“You’re a rum ’un,” said Mrs. Larkins, and called: “Miriam!”
-
-===Chinese===
-拉金斯太太直愣愣地看他。「你不是留下吃点晚饭？」
-
-「要是方便，」波利先生说。
-
-「你这人可真是个怪家伙，」拉金斯太太说着，扬声唤道：「米丽亚姆！」
-
-===Original===
-Minnie appeared at the door of the room looking infinitely perplexed. “There ain’t a little dog anywhere, Elfrid,” she said.
-
-Mr. Polly passed his hand over his brow. “I had a most curious sensation. Felt exactly as though something was up somewhere. That’s why I said Little Dog. All right now.”
-
-He bent down and pinched his bicycle tire.
-
-“You was saying something about a cat, Elfrid,” said Minnie.
-
-“Give you one,” he answered without looking up. “The very day my shop is opened.”
-
-He straightened himself up and smiled reassuringly. “Trust me,” he said.
-
-===Chinese===
-米妮出现在房门口，一脸大惑不解。「哪儿也没有什么小狗呀，埃尔弗里德，」她说。
-
-波利先生抬手抹了抹额头。「我方才有种顶顶古怪的感觉。就觉着好像哪儿出了点什么事儿。所以我才说了声小狗。现在没事了。」
-
-他弯下腰，捏了捏自行车轮胎。
-
-「你刚才说到猫来着，埃尔弗里德，」米妮说。
-
-「送你一只，」他头也不抬地答道。「就在我铺子开张那一天。」
-
-他直起身来，宽慰地一笑。「信我，」他说。
-
-### II / 二
-
-===Original===
-When, after imperceptible manoeuvres by Mrs. Larkins, he found himself starting circuitously through the inevitable recreation ground with Miriam to meet Annie, he found himself quite unable to avoid the topic of the shop that had now taken such a grip upon him. A sense of danger only increased the attraction. Minnie’s persistent disposition to accompany them had been crushed by a novel and violent and urgently expressed desire on the part of Mrs. Larkins to see her do something in the house sometimes.﻿ ﻿…
-
-===Chinese===
-经拉金斯太太一番不动声色的调度，他发现自己已同米丽亚姆一道，绕着那片绕不开的游乐场（Recreation Ground），迂回动身去接安妮；这时他发现自己全然避不开那个话题了——铺子，它如今已把他攥得这么紧。危险感反倒给这吸引力添了柴。米妮原本一门心思要跟了去，叫拉金斯太太一通新鲜、火爆、十万火急的发作压了下去——太太忽然迫切巴望，要见识见识她有时候也在这幢房子里干点活。……
-
-===Original===
-“You really think you’ll open a shop?” asked Miriam.
-
-“I hate cribs,” said Mr. Polly, adopting a moderate tone. “In a shop there’s this drawback and that, but one is one’s own master.”
-
-“That wasn’t all talk?”
-
-“Not a bit of it.”
-
-“After all,” he went on, “a little shop needn’t be so bad.”
-
-===Chinese===
-「你当真想着要开铺子？」米丽亚姆问。
-
-「我恨透了饭碗差事，」波利先生说，拿出一副平和的口吻。「开铺子有这层难处那层难处，可人是自己的主人。」
-
-「先前那些话，不是白说说吧？」
-
-「一星半点都不是。」
-
-「说到底，」他接着说，「一爿小铺子未必就那么糟。」
-
-===Original===
-“It’s a ’ome,” said Miriam.
-
-“It’s a home.”
-
-Pause.
-
-“There’s no need to keep accounts and that sort of thing if there’s no assistant. I daresay I could run a shop all right if I wasn’t interfered with.”
-
-“I should like to see you in your shop,” said Miriam. “I expect you’d keep everything tremendously neat.”
-
-The conversation flagged.
-
-“Let’s sit down on one of those seats over there,” said Miriam. “Where we can see those blue flowers.”
-
-===Chinese===
-「那是个家，」米丽亚姆说。
-
-「是个家。」
-
-停顿。
-
-「要是没有伙计，就用不着记账，也用不着那一套。我想只要没人搅和我，一爿铺子我照样对付得下来。」
-
-「我倒想看看你在你铺子里的样子，」米丽亚姆说。「我料想你准会把样样东西拾掇得齐齐整整。」
-
-谈话蔫了下去。
-
-「咱们坐那边哪条凳子上去吧，」米丽亚姆说。「能望见那些蓝花的地方。」
-
-===Original===
-They did as she suggested, and sat down in a corner where a triangular bed of stock and delphinium brightened the asphalted traceries of the Recreation Ground.
-
-“I wonder what they call those flowers,” she said. “I always like them. They’re handsome.”
-
-===Chinese===
-他们依言坐下，坐在一个角落里，那里一方三角形的紫罗兰与飞燕草花坛，给游乐场沥青小径的纵横纹样添了亮色。
-
-「不知道这些花叫个什么名儿，」她说。「我一向喜欢它们。长得体面。」
-
-===Original===
-“Delphicums and larkspurs,” said Mr. Polly. “They used to be in the park at Port Burdock.”
-
-“Floriferous corner,” he added approvingly.
-
-He put an arm over the back of the seat, and assumed a more comfortable attitude. He glanced at Miriam, who was sitting in a lax, thoughtful pose with her eyes on the flowers. She was wearing her old dress, she had not had time to change, and the blue tones of her old dress brought out a certain warmth in her skin, and her pose exaggerated whatever was feminine in her rather lean and insufficient body, and rounded her flat chest delusively. A little line of light lay along her profile. The afternoon was full of transfiguring sunshine, children were playing noisily in the adjacent sandpit, some Judas trees were brightly abloom in the villa gardens that bordered the Recreation Ground, and all the place was bright with touches of young summer colour. It all merged with the effect of Miriam in Mr. Polly’s mind.
-
-===Chinese===
-「翠雀儿，还有飞燕草，」波利先生说。波特伯达克（Port Burdock）的园子里从前就有。
-
-「繁花似锦的一隅，」他赞许地补了一句。
-
-他把一条胳膊搭上椅背，摆出个更舒服的姿势。他瞟了米丽亚姆一眼，她正懒懒地坐着出神，眼睛望着那些花。她身上还是那件旧衣裙，没来得及换；旧衣裙的蓝色调衬出了她皮肤里某种暖意；她的姿势把她那副偏瘦单薄的身子里但凡有的女人味都夸张了出来，又把她的扁平胸脯虚幻地衬圆了。一线细细的光落在她的侧脸上。午后满是要把人改头换面的阳光，孩子们在旁边的沙坑里吵吵嚷嚷地玩，游乐场边上别墅花园里几棵南欧紫荆开得正亮，整个地方处处点染着初夏的颜色。这一切都在波利先生心里，同米丽亚姆的身影融成了一片。
-
-===Original===
-Her thoughts found speech. “One did ought to be happy in a shop,” she said with a note of unusual softness in her voice.
-
-It seemed to him that she was right. One did ought to be happy in a shop. Folly not to banish dreams that made one ache of townless woods and bracken tangles and red-haired linen-clad figures sitting in dappled sunshine upon grey and crumbling walls and looking queenly down on one with clear blue eyes. Cruel and foolish dreams they were, that ended in one’s being laughed at and made a mock of. There was no mockery here.
-
-===Chinese===
-她的心思开了口。「人在铺子里，本该是快活的，」她说，嗓音里带了一丝少有的温柔。
-
-在他看来，她说得对。人在铺子里本该是快活的。不该再做那些叫人心口发酸的梦——梦见没有城镇的树林子、纠缠不清的蕨草、一个红头发穿亚麻衣裙的身影，坐在斑驳日光下灰色的残墙上，用清亮的蓝眼睛女王似的俯视着自己——把这样的梦赶走才是正理。那都是又残忍又愚蠢的梦，到头来落得叫人取笑、叫人作弄。这里可没有取笑。
-
-===Original===
-“A shop’s such a respectable thing to be,” said Miriam thoughtfully.
-
-“*I* could be happy in a shop,” he said.
-
-His sense of effect made him pause.
-
-“If I had the right company,” he added.
-
-She became very still.
-
-===Chinese===
-「开铺子，是多体面的一桩身份啊，」米丽亚姆若有所思地说。
-
-「*我*在铺子里就能快活，」他说。
-
-他的效果感叫他顿了一顿。
-
-「要是有个合式的伴儿，」他补上一句。
-
-她变得纹丝不动。
-
-===Original===
-Mr. Polly swerved a little from the conversational ice-run upon which he had embarked.
-
-“I’m not such a blooming Geezer,” he said, “as not to be able to sell goods a bit. One has to be nosy over one’s buying of course. But I shall do all right.”
-
-He stopped, and felt falling, falling through the aching silence that followed.
-
-“If you get the right company,” said Miriam.
-
-“I shall get that all right.”
-
-===Chinese===
-波利先生从他已经滑上去的那道交谈的冰道上，微微偏了偏方向。
-
-「我还不是那么个该死的老古板，」他说，「连几件货都吆喝不出去。进货的时候当然得鼻子灵点儿。可我准保出不了岔子。」
-
-他停住了，感到自己在随之而来的、隐隐作痛的沉默里往下坠、往下坠。
-
-「你要是找着合式的伴儿，」米丽亚姆说。
-
-「那个我准找得着。」
-
-===Original===
-“You don’t mean you’ve got someone﻿—”
-
-He found himself plunging.
-
-“I’ve got someone in my eye, this minute,” he said.
-
-“Elfrid!” she said, turning on him. “You don’t mean﻿—”
-
-Well, *did* he mean? “I do!” he said.
-
-“Not reely!” She clenched her hands to keep still.
-
-===Chinese===
-「你该不是说，你已经有了人——」
-
-他发现自己正一头往下扎。
-
-「这会儿，我眼里正有着一个人呢，」他说。
-
-「埃尔弗里德！」她霍地转向他。「你该不是说——」
-
-那么，他*究竟*是不是当真？「我愿意！」他说。
-
-「不是真的吧！」她攥紧双手，才没有动。
-
-===Original===
-He took the conclusive step.
-
-“Well, you and me, Miriam, in a little shop﻿—with a cat and a canary﻿—” He tried too late to get back to a hypothetical note. “Just suppose it!”
-
-“You mean,” said Miriam, “you’re in love with me, Elfrid?”
-
-What possible answer can a man give to such a question but “Yes!”
-
-Regardless of the public park, the children in the sandpit and everyone, she bent forward and seized his shoulder and kissed him on the lips. Something lit up in Mr. Polly at the touch. He put an arm about her and kissed her back, and felt an irrevocable act was sealed. He had a curious feeling that it would be very satisfying to marry and have a wife﻿—only somehow he wished it wasn’t Miriam. Her lips were very pleasant to him, and the feel of her in his arm.
-
-They recoiled a little from each other and sat for a moment, flushed and awkwardly silent. His mind was altogether incapable of controlling its confusion.
-
-===Chinese===
-他迈出了定局的一步。
-
-「那什么，你跟我，米丽亚姆，守着一爿小铺子——养一只猫一只金丝雀——」他想收回话头，改回假设的口吻，可惜迟了。「光是这么设想设想！」
-
-「你的意思是，」米丽亚姆说，「你爱上我了，埃尔弗里德？」
-
-这样的一个问题，一个男人除了答一声「是！」，还能有什么别的答法？
-
-她全不顾这是公共园地，不顾沙坑里的孩子们和所有的人，探身向前，一把抓住他的肩膀，吻在他的唇上。那触碰在波利先生身上点亮了什么。他伸出一条胳膊揽住她，回吻了她，感到一桩无可挽回的事就此封了印。他有一种奇怪的感觉：结了婚、有位太太，会是件十分称心的事——只是不知怎么，他但愿那不是米丽亚姆。她的唇让他觉得很愉快，她在他臂弯里的感觉也是。
-
-两人各自缩了缩，坐了片刻，红着脸，尴尬地无言。他的头脑全然驾驭不了自己那一团乱麻。
-
-===Original===
-“I didn’t dream,” said Miriam, “you cared﻿—. Sometimes I thought it was Annie, sometimes Minnie﻿—”
-
-“Always liked you better than them,” said Mr. Polly.
-
-“I loved you, Elfrid,” said Miriam, “since ever we met at your poor father’s funeral. Leastways I *would* have done, if I had thought. You didn’t seem to mean anything you said.
-
-“I *can’t* believe it!” she added.
-
-“Nor I,” said Mr. Polly.
-
-===Chinese===
-「我做梦也没想到，」米丽亚姆说，「你把我放在心上——。有时候我以为是安妮，有时候又当是米妮——」
-
-「比起她们来，一向更喜欢你，」波利先生说。
-
-「我爱你，埃尔弗里德，」米丽亚姆说，「打我们在你可怜爸爸的葬礼上头一回见面起。至少，我只要往这上头想一想，*本来*早就会爱的。只是你说的话，好像句句都不作数。
-
-「我*简直*不敢信！」她又说。
-
-「我也不敢，」波利先生说。
-
-===Original===
-“You mean to marry me and start that little shop﻿—”
-
-“Soon as ever I find it,” said Mr. Polly.
-
-“I had no more idea when I came out with you﻿—”
-
-“Nor me!”
-
-“It’s like a dream.”
-
-They said no more for a little while.
-
-“I got to pinch myself to think it’s real,” said Miriam. “What they’ll do without me at ’ome I can’t imagine. When I tell them﻿—”
-
-===Chinese===
-「你是说，你要娶我，开那爿小铺子——」
-
-「一找着就开，」波利先生说。
-
-「跟你出来的时候，我心里还一点谱都没有——」
-
-「我也没有！」
-
-「跟做梦一样。」
-
-有一小会儿，两人都没再说话。
-
-「我得掐掐自己，才敢信这是真的，」米丽亚姆说。「家里没了我会成什么样，我想不出来。等我跟他们说的时候——」
-
-===Original===
-For the life of him Mr. Polly could not tell whether he was fullest of tender anticipations or regretful panic.
-
-“Mother’s no good at managing﻿—not a bit. Annie don’t care for ’ouse work and Minnie’s got no ’ed for it. What they’ll do without me I can’t imagine.”
-
-“They’ll have to do without you,” said Mr. Polly, sticking to his guns.
-
-A clock in the town began striking.
-
-“Lor’!” said Miriam, “we shall miss Annie﻿—sitting ’ere and lovemaking!”
-
-===Chinese===
-波利先生怎么也说不清，自己心里满溢的究竟是温柔的憧憬，还是悔恨的惊惶。
-
-「妈不会当家——一点也不会。安妮不爱理家务，米妮又没那个头脑。家里没了我会成什么样，我想不出来。」
-
-「没了你，她们也只有照样过，」波利先生说，咬定青山不放松。
-
-镇上一座钟敲响了。
-
-「哎呀！」米丽亚姆说，「咱们要误了接安妮了——坐在这儿谈情说爱！」
-
-===Original===
-She rose and made as if to take Mr. Polly’s arm. But Mr. Polly felt that their condition must be nakedly exposed to the ridicule of the world by such a linking, and evaded her movement.
-
-Annie was already in sight before a flood of hesitation and terrors assailed Mr. Polly.
-
-“Don’t tell anyone yet a bit,” he said.
-
-“Only mother,” said Miriam firmly.
-
-===Chinese===
-她站起来，做出要挽波利先生胳膊的样子。可波利先生觉得，这么一挽，他们这副情形就等于赤条条摊给世人取笑了，便闪开了她的动作。
-
-安妮已经望得见了，这时一阵迟疑与恐惧的洪流才向波利先生袭来。
-
-「先谁也别告诉，缓一缓，」他说。
-
-「只告诉妈，」米丽亚姆斩钉截铁。
-
-### III / 三
-
-===Original===
-Figures are the most shocking things in the world. The prettiest little squiggles of black﻿—looked at in the right light, and yet consider the blow they can give you upon the heart. You return from a little careless holiday abroad, and turn over the page of a newspaper, and against the name of that distant, vague-conceived railway in mortgages upon which you have embarked the bulk of your capital, you see instead of the familiar, persistent 95﻿–﻿6 (varying at most to 93 *ex. div.*) this slightly richer arrangement of marks: 76½﻿—78½.
-
-===Chinese===
-数字是世上最骇人的东西。那么些顶秀气的小墨道道——换个妥当的光线看过去罢了，可是想想它们能照着你心口抡下的那一记。你从国外一场漫不经心的小假期回来，翻开报纸一页，在你那宗投了大半本钱去吃抵押债息的铁路名下——那条铁路远在天边、概念模糊——你没看见熟稔的、坚挺不破的 95–6（充其量除息（*ex. div.*）时落到 93），看见的是这么一套略微更丰润的记号：76½—78½。
-
-===Original===
-It is like the opening of a pit just under your feet!
-
-===Chinese===
-这就像你脚底下正正裂开了一口深坑！
-
-===Original===
-So, too, Mr. Polly’s happy sense of limitless resources was obliterated suddenly by a vision of this tracery:
-
-> “298”
-
-instead of the
-
-> “350”
-
-he had come to regard as the fixed symbol of his affluence.
-
-===Chinese===
-同样地，波利先生那份财源无算的快乐感，也被下面这行字迹当头抹掉了：
-
-> "298"
-
-取代了那个
-
-> "350"
-
-——他早已把 350 当作自己富足的固定象征。
-
-===Original===
-It gave him a disagreeable feeling about the diaphragm, akin in a remote degree to the sensation he had when the perfidy of the red-haired schoolgirl became plain to him. It made his brow moist.
-
-“Going down a vortex!” he whispered.
-
-===Chinese===
-这在他横膈膜一带激起一阵不痛快，隐隐约约近似于当年那个红头发女学生的背信在他面前水落石出时，他体验过的那阵感觉。它叫他额头洇出了汗。
-
-「往漩涡底下沉哪！」他低声说。
-
-===Original===
-By a characteristic feat of subtraction he decided that he must have spent sixty-two pounds.
-
-“Funererial baked meats,” he said, recalling possible items.
-
-The happy dream in which he had been living of long warm days, of open roads, of limitless unchecked hours, of infinite time to look about him, vanished like a thing enchanted. He was suddenly back in the hard old economic world, that exacts work, that limits range, that discourages phrasing and dispels laughter. He saw Wood Street and its fearful suspenses yawning beneath his feet.
-
-And also he had promised to marry Miriam, and on the whole rather wanted to.
-
-===Chinese===
-凭一场颇具个人风格的减法伟业，他断定自己准是花掉了六十二镑。
-
-「葬…礼上…的烤肉冷碟，」他念叨着，回想那些可能的名目。
-
-他一直活着的那场好梦——长长的暖日、敞开的路、不受查点的小时辰、无限的时间供他四处张望——像中了魔法似的消散了。他猛然回到那个硬邦邦的老经济世界里：那世界逼索劳作、限定行程、劝阻文采、驱散欢笑。他看见伍德街和它那可怕的悬念，正在他脚下张开大口。
-
-况且他已经答应了娶米丽亚姆，而且总的说来，也相当愿意娶。
-
-===Original===
-He was distraught at supper. Afterwards, when Mrs. Johnson had gone to bed with a slight headache, he opened a conversation with Johnson.
-
-“It’s about time, O’ Man, I saw about doing something,” he said. “Riding about and looking at shops, all very debonnairious, O’ Man, but it’s time I took one for keeps.”
-
-“What did I tell you?” said Johnson.
-
-“How do you think that corner shop of yours will figure out?” Mr. Polly asked.
-
-===Chinese===
-晚饭桌上他神思恍惚。饭后，约翰逊太太带着轻微的头疼睡下了，他跟约翰逊挑起了话头。
-
-「老伙计，也差不多到时候，我该张罗点正事了，」他说。「骑着车四处看铺子，是够潇洒自在的（debonnairious），老伙计，可我该定下一家，留着不撒手了。」
-
-「我早怎么跟你说的？」约翰逊说。
-
-「你说的那个拐角铺子，盘算下来能是个什么数？」波利先生问。
-
-===Original===
-“You’re really meaning it?”
-
-“If it’s a practable proposition, O’ Man. Assuming it’s practable. What’s your idea of the figures?”
-
-Johnson went to the chiffonier, got out a letter and tore off the back sheet. “Let’s figure it out,” he said with solemn satisfaction. “Let’s see the lowest you could do it on.”
-
-He squared himself to the task, and Mr. Polly sat beside him like a pupil, watching the evolution of the grey, distasteful figures that were to dispose of his little hoard.
-
-“What running expenses have we got to provide for?” said Johnson, wetting his pencil. “Let’s have them first. Rent?﻿ ﻿…”
-
-===Chinese===
-「你当真动了心？」
-
-「要是这买卖行…行得通，老伙计。姑且算它行得通。数目上你是怎么个算法？」
-
-约翰逊走到碗柜跟前，取出一封信，撕下背面一页。「咱们来把它算出来，」他说，带着庄重的满足。「看看你最低能在什么数上办成。」
-
-他摆开架势投入这项工程，波利先生像个小学生似的坐在旁边，看着那一列灰色、败人胃口的数字一步步成形——正是它们，将处分掉他那小小的积蓄。
-
-「咱们得预备下哪些日常开销？」约翰逊说，舔湿了铅笔。「先算这个。房租？……」
-
-===Original===
-At the end of an hour of hideous speculations, Johnson decided: “It’s close. But you’ll have a chance.”
-
-“M’m,” said Mr. Polly. “What more does a brave man want?”
-
-“One thing you can do quite easily. I’ve asked about it.”
-
-“What’s that, O’ Man?” said Mr. Polly.
-
-“Take the shop without the house above it.”
-
-“I suppose I might put my head in to mind it,” said Mr. Polly, “and get a job with my body.”
-
-===Chinese===
-一个钟头惨不忍睹的推算到了头，约翰逊拍板：「很紧。可你有机会。」
-
-「唔，」波利先生说。「一个勇敢的人还要什么呢？」
-
-「有一件事你轻而易举就能办到。我打听过了。」
-
-「什么事，老伙计？」波利先生说。
-
-「只盘铺面，不要顶上那套住屋。」
-
-「那我大概可以把脑袋搁进去看店，」波利先生说，「身子另找个差事挣钱。」
-
-===Original===
-“Not exactly that. But I thought you’d save a lot if you stayed on here﻿—being all alone as you are.”
-
-“Never thought of that, O’ Man,” said Mr. Polly, and reflected silently upon the needlessness of Miriam.
-
-“We were talking of eighty pounds for stock,” said Johnson. “Of course seventy-five is five pounds less, isn’t it? Not much else we can cut.”
-
-“No,” said Mr. Polly.
-
-===Chinese===
-「倒也不至于那样。不过我想，你要是照旧住在这儿——反正你孤身一个——能省下一大笔。」
-
-「这我倒没想到，老伙计，」波利先生说，随即默默思忖起来：米丽亚姆原属不必。
-
-「咱们先前说的是八十镑进货，」约翰逊说。「改成七十五，自然就省下五镑，是不是？再没什么别的可削了。」
-
-「没了，」波利先生说。
-
-===Original===
-“It’s very interesting, all this,” said Johnson, folding up the half sheet of paper and unfolding it. “I wish sometimes I had a business of my own instead of a fixed salary. You’ll have to keep books of course.”
-
-“One wants to know where one is.”
-
-“I should do it all by double entry,” said Johnson. “A little troublesome at first, but far the best in the end.”
-
-“Lemme see that paper,” said Mr. Polly, and took it with the feeling of a man who takes a nauseating medicine, and scrutinised his cousin’s neat figures with listless eyes.
-
-===Chinese===
-「这一套，真有意思，」约翰逊说着，把那半页纸折起来，又展开。「我有时也想，自己要有一份生意，而不是死薪水，该多好。你当然还得记账。」
-
-「人总得知道自己站在哪儿。」
-
-「我会一律用复式记账，」约翰逊说。「起头麻烦一点，到底还是这个最稳妥。」
-
-「让我瞧瞧那张纸，」波利先生说，接过来，带着一个服苦药的人的心情，用恹恹的眼睛细看他表兄那笔清清爽爽的数字。
-
-===Original===
-“Well,” said Johnson, rising and stretching. “Bed! Better sleep on it, O’ Man.”
-
-“Right O,” said Mr. Polly without moving, but indeed he could as well have slept upon a bed of thorns.
-
-He had a dreadful night. It was like the end of the annual holiday, only infinitely worse. It was like a newly arrived prisoner’s backward glance at the trees and heather through the prison gates. He had to go back to harness, and he was as fitted to go in harness as the ordinary domestic cat. All night, Fate, with the quiet complacency, and indeed at times the very face and gestures of Johnson, guided him towards that undesired establishment at the corner near the station. “Oh Lord!” he cried, “I’d rather go back to cribs. I *should* keep my money anyhow.” Fate never winced.
-
-===Chinese===
-「好了，」约翰逊起身伸了个懒腰。「睡吧！这件事搁一夜再定，老伙计。」
-
-「好嘞，」波利先生说，身子没动，可说实话，叫他睡荆棘床也不过如此了。
-
-他过了一夜糟糕透顶的夜。像一年一度的假期到了头，只是难上百倍。像新进监狱的犯人隔着狱门回望树木和石楠丛。他得回去套笼头了，而他天生配不上套笼头，就跟寻常的家猫配不上一样。一整夜，命运摆着一副安详自得的神气——有时干脆就是约翰逊的脸和手势——把他往车站附近那个拐角上的、他不想要的那份产业一步步引。「主啊！」他喊道，「我宁可回去端饭碗。钱*好歹*还能留在自己手里。」命运连眼皮也不眨一下。
-
-===Original===
-“Run away to sea,” whispered Mr. Polly, but he knew he wasn’t man enough.
-
-“Cut my blooming throat.”
-
-Some braver strain urged him to think of Miriam, and for a little while he lay still.﻿ ﻿…
-
-“Well, O’ Man?” said Johnson, when Mr. Polly came down to breakfast, and Mrs. Johnson looked up brightly. Mr. Polly had never felt breakfast so unattractive before.
-
-“Just a day or so more, O’ Man﻿—to turn it over in my mind,” he said.
-
-“You’ll get the place snapped up,” said Johnson.
-
-===Chinese===
-「逃到海上去，」波利先生悄声说，可他知道自己的胆量不够格。
-
-「割了我这条该死的喉咙倒干净。」
-
-某种更见胆气的心绪敦促他去想米丽亚姆，于是有一小会儿，他静静地躺着。……
-
-「怎么样，老伙计？」波利先生下楼来吃早饭时，约翰逊说；约翰逊太太满面春风地抬眼看来。波利先生从未觉得早饭如此倒过胃口。
-
-「再缓那么一天两天，老伙计——容我在心里翻个面，」他说。
-
-「那铺面要叫人捷足先登了，」约翰逊说。
-
-===Original===
-There were times in those last few days of coyness with his destiny when his engagement seemed the most negligible of circumstances, and times﻿—and these happened for the most part at nights after Mrs. Johnson had indulged everybody in a Welsh rarebit﻿—when it assumed so sinister and portentous an appearance as to make him think of suicide. And there were times too when he very distinctly desired to be married, now that the idea had got into his head, at any cost. Also he tried to recall all the circumstances of his proposal, time after time, and never quite succeeded in recalling what had brought the thing off. He went over to Stamton with a becoming frequency, and kissed all his cousins, and Miriam especially, a great deal, and found it very stirring and refreshing. They all appeared to know; and Minnie was tearful, but resigned. Mrs. Larkins met him, and indeed enveloped him, with unwonted warmth, and there was a big pot of household jam for tea. And he could not make up his mind to sign his name to anything about the shop, though it crawled nearer and nearer to him, though the project had materialised now to the extent of a draft agreement with the place for his signature indicated in pencil.
-
-===Chinese===
-在跟命运害的最后那几天羞里，有些时候，他的订婚像是诸事中最不足道的一桩；也有些时候——多半是在约翰逊太太请大家吃过威尔士干酪吐司之后夜里——它那副面目又凶险不祥到叫他想到自杀。也有些时候，既然这念头已经进了脑子，他又极其分明地想要成婚，不惜任何代价。他还一遍又一遍试图追忆求婚当时的全部情形，却始终没能完全回想起来，那件事究竟是怎么弄成的。他隔三差五往斯坦姆顿跑，跑得体面勤勉，把几位表妹挨个吻了个够，米丽亚姆尤其吻得多，觉得这事叫人心里激荡，又提神。她们看样子全知道了；米妮眼圈红红的，可是认了命。拉金斯太太迎住他——简直是把他整个裹住——带着难得的热乎劲儿，茶桌上还摆了一大罐家常果酱。至于铺子，他却怎么也下不了决心，在任何文书上签下自己的名字，虽说它一步一步朝他爬近，虽说这盘算如今已经落到了白纸黑字的地步：一份草拟的契约摆在那儿，铅笔标出了要他签名的地方。
-
-===Original===
-One morning, just after Mr. Johnson had gone to the station, Mr. Polly wheeled his bicycle out into the road, went up to his bedroom, packed his long white nightdress, a comb, and a toothbrush in a manner that was as offhand as he could make it, informed Mrs. Johnson, who was manifestly curious, that he was “off for a day or two to clear his head,” and fled forthright into the road, and mounting turned his wheel towards the tropics and the equator and the south coast of England, and indeed more particularly to where the little village of Fishbourne slumbers and sleeps.
-
-When he returned four days later, he astonished Johnson beyond measure by remarking so soon as the shop project was reopened:
-
-“I’ve took a little contraption at Fishbourne, O’ Man, that I fancy suits me better.”
-
-He paused, and then added in a manner, if possible, even more offhand:
-
-“Oh! and I’m going to have a bit of a nuptial over at Stamton with one of the Larkins cousins.”
-
-===Chinese===
-一天早晨，约翰逊先生刚出门去车站，波利先生就把自行车推到路上，回身上楼进卧室，收拾起他那件白色长睡衣、一把梳子、一把牙刷，收拾得要多漫不经心有多漫不经心，然后告诉那位明摆着一肚子好奇的约翰逊太太，说他「要出去一两天，清一清脑子」，便一头逃到路上，跨上车，把车头朝向热带、赤道和英格兰南岸——说得更准些，朝向菲什伯恩（Fishbourne）那座打着盹酣睡的小村子。
-
-四天后他回来了，铺子的话头刚一重新提起，他一句话就把约翰逊惊得非同小可：
-
-「我在菲什伯恩盘下了个小门脸儿，老伙计，我瞧着它更合我的式。」
-
-他顿了顿，又补了一句，那口吻若是可能，比刚才更漫不经心：
-
-「哦！对了，我还要在斯坦姆顿办桩小小的婚事，娶一位拉金斯家的表妹。」
-
-===Original===
-“Nuptial!” said Johnson.
-
-“Wedding bells, O’ Man. Benedictine collapse.”
-
-On the whole Johnson showed great self-control. “It’s your own affair, O’ Man,” he said, when things had been more clearly explained, “and I hope you won’t feel sorry when it’s too late.”
-
-But Mrs. Johnson was first of all angrily silent, and then reproachful. “I don’t see what we’ve done to be made fools of like this,” she said. “After all the trouble we’ve ’ad to make you comfortable and see after you. Out late and sitting up and everything. And then you go off as sly as sly without a word, and get a shop behind our backs as though you thought we meant to steal your money. I ’aven’t patience with such deceitfulness, and I didn’t think it of you, Elfrid. And now the letting season’s ’arf gone by, and what I shall do with that room of yours I’ve no idea. Frank is frank, and fair play fair play; so *I* was told any’ow when I was a girl. Just as long as it suits you to stay ’ere you stay ’ere, and then it’s off and no thank you whether we like it or not. Johnson’s too easy with you. ’E sits there and doesn’t say a word, and night after night ’e’s been addin’ and thinkin’ for you, instead of seeing to his own affairs﻿—”
-
-She paused for breath.
-
-“Unfortunate amoor,” said Mr. Polly, apologetically and indistinctly. “Didn’t expect it myself.”
-
-===Chinese===
-「婚事！」约翰逊说。
-
-「婚礼钟声敲，老伙计。光棍生涯全盘崩塌。」
-
-总的说来，约翰逊表现出了极大的自制。「这是你自己的事，老伙计，」等事情解释得比较清楚了，他说，「但愿你到时候别后悔，悔之晚矣。」
-
-可约翰逊太太先是气得一言不发，接着便数落开了。「我不明白我们做了什么，要这样被当猴耍，」她说。「我们费了多大的事，把你伺候舒坦，处处照应你。熬更守夜，什么没操心过。结果你倒好，鬼鬼祟祟一个字不留，说走就走，背着我们把铺子盘了，好像当我们是要偷你的钱似的。这种鬼鬼祟祟我可爱不了，埃尔弗里德，我真没想到你会来这一套。如今出租的旺季都过去一半了，你那间屋子叫我拿它怎么办，我一点主意没有。坦白就是坦白，公道就是公道；我当姑娘的时候，人家横竖就是这么教我的。这儿住得称你的意，你就一直住着；哪天不称意了，抬腿就走，谢也不道一声，随我们乐意不乐意。约翰逊就是太由着你了。他往那儿一坐，一言不发，一夜一夜地替你加呀算呀琢磨呀，自己的正经营生反倒丢在脑后——」
-
-她停下来换气。
-
-「不幸的恋…恋爱事件，」波利先生抱歉地、含含糊糊地说。「我自己也没料到。」
-
-### IV / 四
-
-===Original===
-Mr. Polly’s marriage followed with a certain inevitableness.
-
-He tried to assure himself that he was acting upon his own forceful initiative, but at the back of his mind was the completest realisation of his powerlessness to resist the gigantic social forces he had set in motion. He had got to marry under the will of society, even as in times past it has been appointed for other sunny souls under the will of society that they should be led out by serious and unavoidable fellow-creatures and ceremoniously drowned or burnt or hung. He would have preferred infinitely a more observant and less conspicuous role, but the choice was no longer open to him. He did his best to play his part, and he procured some particularly neat check trousers to do it in. The rest of his costume, except for some bright yellow gloves, a grey and blue mixture tie, and that the broad crape hatband was changed for a livelier piece of silk, were the things he had worn at the funeral of his father. So nearly akin are human joy and sorrow.
-
-===Chinese===
-波利先生的婚事，以一种注定的必然随之而来。
-
-他努力让自己相信，他是凭着自家的魄力与主动在行事；可在他心底，对另一件事却看得再透彻不过：他已无力抵御自己发动起来的那股庞大的社会势力。他必须依着社会的意志成婚，正如古往今来，另一些阳光灿烂的灵魂也曾依着社会的意志，被一脸严肃、不容分说的同类领出去，隆而重之地淹死、烧死或绞死。他本来千肯万肯，要挑一个不那么惹眼、多几分眼观六路的角色，可这选择早已不对他开放了。他尽了力扮演自己的角色，还特地置办了一条格外体面的格子裤来扮。行头里的其余部分——除去一双鲜黄的手套、一条灰蓝混色的领带，以及黑纱帽箍换成了一条鲜亮些的丝带——都是他在父亲葬礼上穿戴过的那些。人间的欢乐与哀伤，血缘就是这样的近。
-
-===Original===
-The Larkins sisters had done wonders with grey sateen. The idea of orange blossom and white veils had been abandoned reluctantly on account of the expense of cabs. A novelette in which the heroine had stood at the altar in “a modest going-away dress” had materially assisted this decision. Miriam was frankly tearful, and so indeed was Annie, but with laughter as well to carry it off. Mr. Polly heard Annie say something vague about never getting a chance because of Miriam always sticking about at home like a cat at a mouse-hole, that became, as people say, food for thought. Mrs. Larkins was from the first flushed, garrulous, and wet and smeared by copious weeping; an incredibly soaked and crumpled and used-up pocket handkerchief never left the clutch of her plump red hand. “Goo’ girls, all of them,” she kept on saying in a tremulous voice; “such-goo-goo-goo-girls!” She wetted Mr. Polly dreadfully when she kissed him. Her emotion affected the buttons down the back of her bodice, and almost the last filial duty Miriam did before entering on her new life was to close that gaping orifice for the eleventh time. Her bonnet was small and ill-balanced, black adorned with red roses, and first it got over her right eye until Annie told her of it, and then she pushed it over her left eye and looked ferocious for a space, and after that baptismal kissing of Mr. Polly the delicate millinery took fright and climbed right up to the back part of her head and hung on there by a pin, and flapped piteously at all the larger waves of emotion that filled the gathering. Mr. Polly became more and more aware of that bonnet as time went on, until he felt for it like a thing alive. Towards the end it had yawning fits.
-
-The company did not include Mrs. Johnson, but Johnson came with a manifest surreptitiousness and backed against walls and watched Mr. Polly with doubt and speculation in his large grey eyes and whistled noiselessly and doubtful on the edge of things. He was, so to speak, to be best man, *sotto voce*. A sprinkling of girls in gay hats from Miriam’s place of business appeared in church, great nudgers all of them, but only two came on afterwards to the house. Mrs. Punt brought her son with his ever-widening mind, it was his first wedding, and a Larkins uncle, a Mr. Voules, a licenced victualler, very kindly drove over in a gig from Sommershill with a plump, well-dressed wife to give the bride away. One or two total strangers drifted into the church and sat down observantly far away.
-
-===Chinese===
-拉金斯家的姐妹俩用灰棉缎创造了奇迹。橙花配白头纱的主意忍痛打消了，为的是马车的开销。一本女主角「穿一身朴素的离家装（going-away dress）」立在圣坛前的廉价小说，对这一决断起了实质性的推动。米丽亚姆毫不掩饰地泪汪汪，安妮其实也是，只是拿笑声把眼泪架了过去。波利先生听见安妮含含糊糊说了些什么，怨自己从来捞不着机会，都怪米丽亚姆总像守着鼠洞的猫似的缩在家里——这话后来成了人们所谓的精神食粮。拉金斯太太从头到尾红光满面、絮絮叨叨，叫滔滔泪水浸得湿漉漉、糊塌塌；一块湿得叫人难以置信、皱得不成模样、用到头的手绢，从没离开过她那只红胖手的紧攥。「好闺女，个个都是，」她翻来覆去用发颤的声音说；「多—好—好—好的闺女哪！」她吻波利先生的时候，把他弄得湿淋淋不堪。她的激动波及了胸衣后背的一排扣子，米丽亚姆步入新生活之前尽的最后一份孝道，差不多就是把那道张开的口子第十一次合拢。她的软帽小而失衡，黑色缀红玫瑰；起先歪到右眼上，直到安妮提醒了她，随后又让她推到了左眼上，横眉立目了一阵；而在那次给波利先生的洗礼式的亲吻之后，那顶娇弱的帽子受了惊，径直爬上她的后脑勺，靠一根别针挂在那里，在满场一阵大过一阵的感情波澜里可怜巴巴地扑扇。波利先生对那顶帽子的意识越来越重，到后来，他对它的感觉就像对一件活物。临了，它一阵一阵打起了哈欠。
-
-宾客中没有约翰逊太太，可约翰逊来了，带着一股遮掩不住的鬼祟，贴着墙根，一双灰色大眼睛含着疑虑和揣度望着波利先生，在人群边上无声而迟疑地吹着口哨。可以这么说，他是伴郎，*压着嗓门*的伴郎（*sotto voce*）。米丽亚姆做工那家铺子撒了一把戴花帽的姑娘进教堂来，个个都是捅人的好手，不过随后跟进家门的只有两位。庞特太太（Mrs. Punt）带着她那位心胸不断开阔的儿子来了，这是他头一回参加婚礼；还有一位拉金斯家的舅舅，沃尔斯先生（Mr. Voules），持照酒馆老板，极和善地从萨默希尔（Sommershill）赶着双轮轻马车过来，带着一位衣着讲究的胖太太，代新娘的父亲把她交出去。一两个全然的生人漂进教堂，在老远的地方观礼似的坐下。
-
-===Original===
-This sprinkling of people seemed only to enhance the cool brown emptiness of the church, the rows and rows of empty pews, disengaged prayerbooks and abandoned hassocks. It had the effect of a preposterous misfit. Johnson consulted with a thin-legged, short-skirted verger about the disposition of the party. The officiating clergy appeared distantly in the doorway of the vestry, putting on his surplice, and relapsed into a contemplative cheek-scratching that was manifestly habitual. Before the bride arrived Mr. Polly’s sense of the church found an outlet in whispered criticisms of ecclesiastical architecture with Johnson. “Early Norman arches, eh?” he said, “or Perpendicular.”
-
-“Can’t say,” said Johnson.
-
-“Telessated pavements, all right.”
-
-“It’s well laid anyhow.”
-
-“Can’t say I admire the altar. Scrappy rather with those flowers.”
-
-He coughed behind his hand and cleared his throat. At the back of his mind he was speculating whether flight at this eleventh hour would be criminal or merely reprehensible bad taste. A murmur from the nudgers announced the arrival of the bridal party.
-
-===Chinese===
-这一小撮人，似乎反倒把教堂那阴凉的棕色空虚衬托得更满——一排排空荡荡的长椅，闲置的祈祷书和遭弃的跪垫。整个儿是一幅荒唐的不合身。约翰逊同一位细腿短裙的教堂司事商量宾主的座次布局。主礼的教区牧师远远出现在法衣室门口，正往身上套白色法衣，随后陷入一种显然已成习惯的沉思式的挠腮。新娘到来之前，波利先生对教堂的感受，在跟约翰逊咬耳朵品评教会建筑上找到了出口。「早期诺曼式的拱，呃？」他说，「还是垂直式的。」
-
-「说不好，」约翰逊说。
-
-「嵌…嵌花地砖，没得说。」
-
-「反正铺得平整。」
-
-「祭坛我欣赏不来。配那些花，显得零零碎碎。」
-
-他用手背咳了一声，清了清嗓子。在他心底，他正盘算：这最后关头逃跑，算刑事犯罪呢，还是仅仅算招人谴责的坏品位。捅人族的一阵嘁嘁喳喳，宣告了新娘一行的到来。
-
-===Original===
-The little procession from a remote door became one of the enduring memories of Mr. Polly’s life. The little verger had bustled to meet it, and arrange it according to tradition and morality. In spite of Mrs. Larkins’ “Don’t take her from me yet!” he made Miriam go first with Mr. Voules, the bridesmaids followed and then himself hopelessly unable to disentangle himself from the whispering maternal anguish of Mrs. Larkins. Mrs. Voules, a compact, rounded woman with a square, expressionless face, imperturbable dignity, and a dress of considerable fashion, completed the procession.
-
-Mr. Polly’s eye fell first upon the bride; the sight of her filled him with a curious stir of emotion. Alarm, desire, affection, respect﻿—and a queer element of reluctant dislike all played their part in that complex eddy. The grey dress made her a stranger to him, made her stiff and commonplace, she was not even the rather drooping form that had caught his facile sense of beauty when he had proposed to her in the Recreation Ground. There was something too that did not please him in the angle of her hat, it was indeed an ill-conceived hat with large aimless rosettes of pink and grey. Then his mind passed to Mrs. Larkins and the bonnet that was to gain such a hold upon him; it seemed to be flag-signalling as she advanced, and to the two eager, unrefined sisters he was acquiring.
-
-===Chinese===
-从远处那扇门里出来的这支小小行列，成了波利先生毕生难忘的记忆之一。小个子司事一路小跑迎上去，按传统与道德把它编排就绪。尽管拉金斯太太喊着「先别把她从我身边抢走！」，他还是让米丽亚姆同沃尔斯先生走在头里，女傧相们跟上，再后头是他自己——怎么也解不开拉金斯太太那母亲式的切切低语的缠缚。沃尔斯太太压阵；她是个敦实滚圆的女人，一张方面孔毫无表情，气度宠辱不惊，一身衣裳颇有派头。
-
-波利先生的目光先落在新娘身上；那景象叫他心里涌起一阵说不清的激荡。惊惶、欲望、怜爱、敬意——还有一丝不情愿的嫌恶，都在那团涡流里各就各位。那身灰裙子把她变成了个陌生人，叫她僵硬、平庸；就连在游乐场上吸引过他那双轻信的审美眼的那个多少垂着头的影儿，也不是眼前这一个。她帽子的角度也有他不乐意的地方；那实在是一顶构想失当的帽子，缀着几团漫无目的的粉灰玫瑰结。随后他的心思转到拉金斯太太和那顶即将攫住他的软帽上；它随着她行进，简直像在打旗语；又转到他正在娶进门的那两个急切、粗糙的妹妹身上。
-
-===Original===
-A freak of fancy set him wondering where and when in the future a beautiful girl with red hair might march along some splendid aisle. Never mind! He became aware of Mr. Voules.
-
-He became aware of Mr. Voules as a watchful, blue eye of intense forcefulness. It was the eye of a man who has got hold of a situation. He was a fat, short, red-faced man clad in a tight-fitting tail coat of black and white check with a coquettish bow tie under the lowest of a number of crisp little red chins. He held the bride under his arm with an air of invincible championship, and his free arm flourished a grey top hat of an equestrian type. Mr. Polly instantly learnt from the eye that Mr. Voules knew all about his longing for flight. Its azure pupil glowed with disciplined resolution. It said: “I’ve come to give this girl away, and give her away I will. I’m here now and things have to go on all right. So don’t think of it any more”﻿—and Mr. Polly didn’t. A faint phantom of a certain “lill’ dog” that had hovered just beneath the threshold of consciousness vanished into black impossibility. Until the conclusive moment of the service was attained the eye of Mr. Voules watched Mr. Polly relentlessly, and then instantly he relieved guard, and blew his nose into a voluminous and richly patterned handkerchief, and sighed and looked round for the approval and sympathy of Mrs. Voules, and nodded to her brightly like one who has always foretold a successful issue to things. Mr. Polly felt then like a marionette that has just dropped off its wire. But it was long before that release arrived.
-
-===Chinese===
-一阵想象的顽念叫他忽然好奇：将来会在何处、何年，有一位红头发的美丽姑娘，款款走过某条辉煌的教堂侧廊。管它呢！他意识到了沃尔斯先生。
-
-他意识到沃尔斯先生，是意识到一只警觉的、蓝得势不可当的眼睛。那是一个已经掌控住了局面的人的眼睛。他是个矮胖的红脸汉子，裹在一件黑白格子的紧身燕尾服里，层层叠叠好几圈酥脆的小红下巴底下，打着个卖弄风情的蝴蝶结。他把新娘夹在腋下，一副无敌主盟者的气派，那条闲着的手臂挥着一项骑师式的灰色大礼帽。波利先生当场从那只眼睛里读懂了：他一心想跑的念头，沃尔斯先生全知道。它湛蓝的瞳孔里燃着训练有素的决心。它说：「我是来把这姑娘嫁出去的，嫁我就一定嫁到底。如今有我在场，事情就得顺顺当当。所以休再想了」——于是波利先生不想了。某一头「小—狗」的淡淡幽灵，原本盘踞在他意识门槛下面，此刻消散进了漆黑的不可能里。直到婚礼仪式大功告成的时刻到来之前，沃尔斯先生的眼睛毫不容情地盯住波利先生；一到时刻，他立即换岗下哨，往一方花纹繁富的大手帕里擤了鼻子，叹口气，环顾四周寻求沃尔斯太太的赞许与共鸣，还朝她精神抖擞地点头，像一位从来就把事事都预言成真的人。那一刻的波利先生，觉得自己像一只刚从提线上掉下来的提线木偶。可那解脱，还早着呢才等得到。
-
-===Original===
-He became aware of Miriam breathing close to him.
-
-“Hullo!” he said, and feeling that was clumsy and would meet the eye’s disapproval: “Grey dress﻿—suits you no end.”
-
-Miriam’s eyes shone under her hat-brim.
-
-“Not reely!” she whispered.
-
-“You’re all right,” he said with the feeling of observation and criticism stiffening his lips. He cleared his throat.
-
-The verger’s hand pushed at him from behind. Someone was driving Miriam towards the altar rail and the clergyman. “We’re in for it,” said Mr. Polly to her sympathetically. “Where? Here? Right O.” He was interested for a moment or so in something indescribably habitual in the clergyman’s pose. What a lot of weddings he must have seen! Sick he must be of them!
-
-===Chinese===
-他察觉米丽亚姆正贴着他呼吸。
-
-「喂！」他说，随即觉得这一声笨拙，怕那只眼睛不答应，便又道：「灰裙子——再合你不过了。」
-
-米丽亚姆的眼睛在帽檐下亮着。
-
-「不是真的吧！」她悄声说。
-
-「你很好，」他说，一种被人打量、被人挑剔的感觉僵住了他的嘴唇。他清了清嗓子。
-
-司事的手从背后推他。有什么力量正把米丽亚姆往祭坛栏杆和牧师跟前送。「咱们这就豁出去啦，」波利先生体己地对她说。「哪儿？这儿？好嘞。」牧师那副姿势里某种说不出的职业习惯，叫他又感兴趣了一小会儿。他这辈子该见过多少场婚礼啊！准是腻透了！
-
-===Original===
-“Don’t let your attention wander,” said the eye.
-
-“Got the ring?” whispered Johnson.
-
-“Pawned it yesterday,” answered Mr. Polly and then had a dreadful moment under that pitiless scrutiny while he felt in the wrong waistcoat pocket.﻿ ﻿…
-
-The officiating clergy sighed deeply, began, and married them wearily and without any hitch.
-
-“*D’b’loved, we gath’d ’gether sight o’ Gard ’n face this con’gation join ’gather Man, Worn’ Holy Mat’my which is on’bl state stooted by Gard in times man’s innocency.﻿ ﻿…*”
-
-===Chinese===
-「不许走神，」那只眼睛说。
-
-「戒指带着呢？」约翰逊咬耳朵。
-
-「昨天当掉了，」波利先生答道，随即在那道毫不留情的逼视下过了一阵可怕的时光，一只手在摸错了的背心口袋里掏。……
-
-主礼牧师深深叹了口气，开了腔，倦倦地把他们嫁娶完毕，无一磕绊。
-
-「*亲…爱的，咱们…聚…齐…上…帝…跟前、当着…会众…面，把…这男人、这女…人…结…合于圣…婚…姻；这婚…姻是体…面的…制度，是上…帝在…人…还…清白…的年月…里设…立的。……*」
-
-===Original===
-Mr. Polly’s thoughts wandered wide and far, and once again something like a cold hand touched his heart, and he saw a sweet face in sunshine under the shadow of trees.
-
-Someone was nudging him. It was Johnson’s finger diverted his eyes to the crucial place in the prayerbook to which they had come.
-
-“Wiltou lover, cumfer, oner, keeper sickness and health.﻿ ﻿…”
-
-“Say ‘I will.’ ”
-
-Mr. Polly moistened his lips. “I will,” he said hoarsely.
-
-Miriam, nearly inaudible, answered some similar demand.
-
-===Chinese===
-波利先生的思绪飘得很远很广；又有什么像一只冰冷的手似的碰了碰他的心，他看见树影底下一张沐着阳光的甜脸。
-
-有人在捅他。是约翰逊的一根手指，把他的眼睛拨到祈祷书里他们已然行到的那处要害上。
-
-「*你…愿…爱…她、安…慰…她、尊…敬…她、守…护…她，病…里健…康…里。……*」
-
-「说『我愿意』。」
-
-波利先生润了润嘴唇。「我愿意，」他声音沙哑地说。
-
-米丽亚姆几不可闻地应了一声差不多的问话。
-
-===Original===
-Then the clergyman said: “Who gifs Worn married to this man?”
-
-“Well, *I’m* doing that,” said Mr. Voules in a refreshingly full voice and looking round the church. “You see, me and Martha Larkins being cousins﻿—”
-
-He was silenced by the clergyman’s rapid grip directing the exchange of hands.
-
-“Pete arf me,” said the clergyman to Mr. Polly. “Take thee Mirum wed wife﻿—”
-
-“Take thee Mirum wed’ wife,” said Mr. Polly.
-
-===Chinese===
-随后牧师说：「谁…把…这女…人…嫁…给…这男…人？」
-
-「这个嘛，*我*正干着呢，」沃尔斯先生说，嗓音饱满得叫人一振，一面环顾教堂。「你们瞧，我玛莎·拉金斯是嫡亲表——」
-
-牧师手疾眼快一把引导两只手交换，把他这话掐掉了。
-
-「跟…我念，」牧师对波利先生说。「我…娶…你米丽…亚姆…做…婚…妻——」
-
-「我…娶你米丽…亚姆…做…婚…妻，」波利先生说。
-
-===Original===
-“Have hold this day ford.”
-
-“Have hold this day ford.”
-
-“Betworse, richpoo’﻿—”
-
-“Bet worsh, richpoo’.﻿ ﻿…”
-
-Then came Miriam’s turn.
-
-===Chinese===
-「从…今…往…后，持…有…相…守。」
-
-「从…今…往…后，持…有…相…守。」
-
-「好…里坏…里，富…里穷…里——」
-
-「好…里坏…里，穷…里富…里。……」
-
-然后轮到米丽亚姆。
-
-===Original===
-“Lego hands,” said the clergyman; “got the ring? No! On the book. So! Here! Pete arf me, ‘withis ring Ivy wed.’ ”
-
-“Withis ring Ivy wed﻿—”
-
-So it went on, blurred and hurried, like the momentary vision of an utterly beautiful thing seen through the smoke of a passing train.﻿ ﻿…
-
-===Chinese===
-「松…手，」牧师说；「戒…指呢？没…有！放…书上。对！这儿！跟…我念：『用…这…戒…指，我…娶…你。』」
-
-「用…这…戒…指，我…娶…你——」
-
-就这么进行下去，模糊而仓促，像一列驶过的火车的烟气里，一件绝美之物转瞬即逝的一瞥。……
-
-===Original===
-“Now, my boy,” said Mr. Voules at last, gripping Mr. Polly’s elbow tightly, “you’ve got to sign the registry, and there you are! Done!”
-
-Before him stood Miriam, a little stiffly, the hat with a slight rake across her forehead, and a kind of questioning hesitation in her face. Mr. Voules urged him past her.
-
-It was astounding. She was his wife!
-
-And for some reason Miriam and Mrs. Larkins were sobbing, and Annie was looking grave. Hadn’t they after all wanted him to marry her? Because if that was the case﻿—!
-
-He became aware for the first time of the presence of Uncle Pentstemon in the background, but approaching, wearing a tie of a light mineral blue colour, and grinning and sucking enigmatically and judiciously round his principal tooth.
-
-===Chinese===
-「好了，小伙子，」沃尔斯先生终于开口，紧紧攥住波利先生的胳膊肘，「你还得在登记簿上签个字，然后——齐了！办成了！」
-
-米丽亚姆站在他跟前，身子微微发僵，帽子斜斜压过额头一点，脸上带着一种探询的迟疑。沃尔斯先生催他从她身边挤过去。
-
-真叫人惊异。她是他太太了！
-
-也不知怎么，米丽亚姆和拉金斯太太都在抽泣，安妮一脸正色。说到底，她们原先不正是想要他娶她吗？因为要是那样的话——！
-
-他头一回察觉到背景里彭斯特蒙舅舅（Uncle Pentstemon）的存在——正在走近来，脖子上系着一条浅矿物蓝的领带，咧着嘴，围着他那颗主牙，玄奥而审慎地嘬着。
-
-### V / 五
-
-===Original===
-It was in the vestry that the force of Mr. Voules’ personality began to show at its true value. He seemed to open out and spread over things directly the restraints of the ceremony were at an end.
-
-“Everything,” he said to the clergyman, “excellent.” He also shook hands with Mrs. Larkins, who clung to him for a space, and kissed Miriam on the cheek. “First kiss for me,” he said, “anyhow.”
-
-He led Mr. Polly to the register by the arm, and then got chairs for Mrs. Larkins and his wife. He then turned on Miriam. “Now, young people,” he said. “One! or *I* shall again.”
-
-===Chinese===
-是在法衣室里，沃尔斯先生人格的威力才开始显出它真正的成色。仪式的拘束一解除，他仿佛就舒张开来，漫过了万事万物。
-
-「样样，」他对牧师说，「都好极了。」他又同拉金斯太太握了手——太太攀着他缠了好一阵——又吻了米丽亚姆的脸颊。「头一个吻归我，」他说，「怎么都得归我。」
-
-他挽着胳膊把波利先生领到登记簿前，又给拉金斯太太和自己太太搬了椅子。随后他朝米丽亚姆转过身来。「来吧，年轻人，」他说。「亲一个！不然*我*可要再亲了。」
-
-===Original===
-“That’s right!” said Mr. Voules. “Same again, Miss.”
-
-Mr. Polly was overcome with modest confusion, and turning, found a refuge from this publicity in the arms of Mrs. Larkins. Then in a state of profuse moisture he was assaulted and kissed by Annie and Minnie, who were immediately kissed upon some indistinctly stated grounds by Mr. Voules, who then kissed the entirely impassive Mrs. Voules and smacked his lips and remarked: “Home again safe and sound!” Then with a strange harrowing cry Mrs. Larkins seized upon and bedewed Miriam with kisses, Annie and Minnie kissed each other, and Johnson went abruptly to the door of the vestry and stared into the church﻿—no doubt with ideas of sanctuary in his mind. “Like a bit of a kiss round sometimes,” said Mr. Voules, and made a kind of hissing noise with his teeth, and suddenly smacked his hands together with great éclat several times. Meanwhile the clergyman scratched his cheek with one hand and fiddled the pen with the other and the verger coughed protestingly.
-
-“The dog cart’s just outside,” said Mr. Voules. “No walking home today for the bride, Mam.”
-
-===Chinese===
-「这就对了！」沃尔斯先生说。「照方抓药，再来一个，小姐。」
-
-波利先生叫这份腼腆的慌乱压倒了，一转身，逃进拉金斯太太的怀抱里避这场公众围观。随后他顶着一身湿，又挨了安妮和米妮的一顿搂亲；这两位紧接着又被沃尔斯先生以某种语焉不详的理由亲吻了一通；沃尔斯先生接着又吻了全然不动声色的沃尔斯太太，咂咂嘴，宣布：「平安抵家，毫发无伤！」随后拉金斯太太发出一声撕心裂肺的怪叫，扑住米丽亚姆，一阵亲吻把她浇了个透；安妮和米妮互相亲了亲；约翰逊猛地走到法衣室门口，直盯盯望着教堂里面——心里八成转着「圣所避难」的念头。「有时候就爱来这么一轮亲亲，」沃尔斯先生说，牙缝里嘶出一声响，又突然双掌齐鸣，风光响亮地啪啪啪拍了好几下。与此同时，牧师一只手挠腮，另一只手拨弄笔杆，司事咳出一声抗议。
-
-「双轮狗车（dog cart）就在外头，」沃尔斯先生说。「今儿个新娘可不用走着回家了，太太。」
-
-===Original===
-“Not going to drive us?” cried Annie.
-
-“The happy pair, Miss. *Your* turn soon.”
-
-“Get out!” said Annie. “I shan’t marry﻿—ever.”
-
-“You won’t be able to help it. You’ll have to do it﻿—just to disperse the crowd.” Mr. Voules laid his hand on Mr. Polly’s shoulder. “The bridegroom gives his arm to the bride. Hands across and down the middle. Prump. Prump, Perump-pump-pump-pump.”
-
-Mr. Polly found himself and the bride leading the way towards the western door.
-
-===Chinese===
-「不送送我们？」安妮嚷道。
-
-「车归这对儿新人，小姐。*你的*好日子也不远了。」
-
-「去你的！」安妮说。「我才不嫁人——这辈子都不。」
-
-「由不得你。到时候你非嫁不可——就为把围观的人散了。」沃尔斯先生把手搭上波利先生的肩。「新郎把胳膊递给新娘。手拉手，穿场而下。嘭。嘭，嘭—嘭嘭—嘭嘭嘭。」
-
-波利先生发现自己同新娘打着头，朝西门走去。
-
-===Original===
-Mrs. Larkins passed close to Uncle Pentstemon, sobbing too earnestly to be aware of him. “Such a goo-goo-goo-girl!” she sobbed.
-
-“Didn’t think *I’d* come, did you?” said Uncle Pentstemon, but she swept past him, too busy with the expression of her feelings to observe him.
-
-“She didn’t think I’d come, I lay,” said Uncle Pentstemon, a little foiled, but effecting an auditory lodgment upon Johnson.
-
-“I don’t know,” said Johnson uncomfortably.
-
-“I suppose you were asked. How are you getting on?”
-
-“I was *arst*,” said Uncle Pentstemon, and brooded for a moment.
-
-===Chinese===
-拉金斯太太紧挨着彭斯特蒙舅舅走过，哭得太极投入，没觉出他在跟前。「多—好—好—好的闺女啊！」她抽噎着。
-
-「没想到*我*会来吧？」彭斯特蒙舅舅说，可她人已经扫了过去，忙着抒发感情，顾不上看见他。
-
-「她八成没想着我会来，我敢说，」彭斯特蒙舅舅说，多少有点败兴，但在约翰逊的耳朵里落了个户口。
-
-「说不好，」约翰逊不自在地说。
-
-「想必你是受了邀请的。近来可好？」
-
-「我是*受…请*了的，」彭斯特蒙舅舅说，出神了一会儿。
-
-===Original===
-“I goes about seeing wonders,” he added, and then in a sort of enhanced undertone: “One of ’er girls gettin’ married. That’s what I mean by wonders. Lord’s goodness! Wow!”
-
-“Nothing the matter?” asked Johnson.
-
-“Got it in the back for a moment. Going to be a change of weather I suppose,” said Uncle Pentstemon. “I brought ’er a nice present, too, what I got in this passel. Vallyble old tea caddy that uset’ be my mother’s. What I kep’ my baccy in for years and years﻿—till the hinge at the back got broke. It ain’t been no use to me particular since, so thinks I, drat it! I may as well give it ’er as not.﻿ ﻿…”
-
-Mr. Polly found himself emerging from the western door.
-
-===Chinese===
-「我四处走动，见识奇事，」他补了一句，接着换上一种加重了的低音：「她家的闺女有一个要出嫁了。我说的奇事，就是这个。主的恩典！嚯！」
-
-「哪儿不舒服吗？」约翰逊问。
-
-「后背拧了一下，就那么一下。我算计着是要变天了，」彭斯特蒙舅舅说。「我还给她带了件好礼物呢，就搁在这个包里。一只值钱的老茶叶罐，从前是我娘的。我拿它装烟丝装了好些年头——直到后头的合页坏了。打那以后我也没大用得着它，我就寻思，见它的鬼！送她不送她，横竖一样。给她就是。……」
-
-波利先生发现自己正走出西门。
-
-===Original===
-Outside, a crowd of half-a-dozen adults and about fifty children had collected, and hailed the approach of the newly wedded couple with a faint, indeterminate cheer. All the children were holding something in little bags, and his attention was caught by the expression of vindictive concentration upon the face of a small big-eared boy in the foreground. He didn’t for the moment realise what these things might import. Then he received a stinging handful of rice in the ear, and a great light shone.
-
-“Not yet, you young fool!” he heard Mr. Voules saying behind him, and then a second handful spoke against his hat.
-
-===Chinese===
-外头聚了一小群人，六七个大人，五十来个孩子，对着走近的新婚夫妇发出一阵淡淡的、含混的欢呼。孩子们个个手里拎着小纸袋，前排一个大耳朵小男孩脸上那副蓄仇待报的专注神情，引起了他的注意。他一时没想起这些东西意味着什么。随后一把米粒结结实实甩在他耳朵上，他眼前顿时大放光明。
-
-「还不到时候呢，小蠢货！」他听见沃尔斯先生在背后说，跟着第二把米粒对着他的帽子讲起话来。
-
-===Original===
-“Not yet,” said Mr. Voules with increasing emphasis, and Mr. Polly became aware that he and Miriam were the focus of two crescents of small boys, each with the light of massacre in his eyes and a grubby fist clutching into a paper bag for rice; and that Mr. Voules was warding off probable discharges with a large red hand.
-
-The dog cart was in charge of a loafer, and the horse and the whip were adorned with white favours, and the back seat was confused but not untenable with hampers. “Up we go,” said Mr. Voules, “old birds in front and young ones behind.” An ominous group of ill-restrained rice-throwers followed them up as they mounted.
-
-===Chinese===
-「还不到时候，」沃尔斯先生加重了语气又说了一遍；波利先生这才发觉，他和米丽亚姆是两道新月形小队伍的圆心，每个男孩子眼里都燃着屠杀的光，一只脏兮兮的拳头正往纸袋里抠米粒；而沃尔斯先生正挥着一只大红手，挡开那些大概要来的齐射。
-
-双轮狗车交给一个闲汉看管，马和马鞭都缀了白飘带，后座叫几只提篮挤得乱糟糟，但并非坐不得。「上吧，」沃尔斯先生说，「老家伙坐前头，年轻的坐后头。」一伙压制不住的掷米手结成的阴森队伍，随着他们登车步步进逼。
-
-===Original===
-“Get your handkerchief for your face,” said Mr. Polly to his bride, and took the place next the pavement with considerable heroism, held on, gripped his hat, shut his eyes and prepared for the worst. “Off!” said Mr. Voules, and a concentrated fire came stinging Mr. Polly’s face.
-
-The horse shied, and when the bridegroom could look at the world again it was manifest the dog cart had just missed an electric tram by a hairsbreadth, and far away outside the church railings the verger and Johnson were battling with an active crowd of small boys for the life of the rest of the Larkins family. Mrs. Punt and her son had escaped across the road, the son trailing and stumbling at the end of a remorseless arm, but Uncle Pentstemon, encumbered by the tea-caddy, was the centre of a little circle of his own, and appeared to be dratting them all very heartily. Remoter, a policeman approached with an air of tranquil unconsciousness.
-
-“Steady, you idiot. Steady!” cried Mr. Voules, and then over his shoulder: “I brought that rice! I like old customs! Whoa! Steady.”
-
-The dog cart swerved violently, and then, evoking a shout of groundless alarm from a cyclist, took a corner, and the rest of the wedding party was hidden from Mr. Polly’s eyes.
-
-===Chinese===
-「掏手绢护住脸，」波利先生对新娘说，自己颇为英勇地占了临人行道那一侧，抓稳，攥紧帽子，闭眼听凭最坏的发生。「出发！」沃尔斯先生说，一阵集火便叮叮当当蜇上了波利先生的脸。
-
-马打了个惊。等新郎重新能看世界时，事情已经明摆着：双轮狗车刚同一辆电车以毫发之差擦过；远处教堂栏杆外头，司事和约翰逊正为一家人余口的性命，同一大群生龙活虎的小男孩鏖战。庞特太太和她儿子已经逃过了马路，儿子拖在一条毫不留情的手臂末梢，磕磕绊绊；彭斯特蒙舅舅则叫那只茶叶罐绊住了，自成一圈小战场的中心，看上去正骂得十分起劲。更远处，一名警察带着安详的无知无觉走近前来。
-
-「稳住，你这蠢货。稳住！」沃尔斯先生喊道，又回头补了一句：「这米是我带的！我兴老规矩！吁！稳住。」
-
-双轮狗车猛地一拐，惊得一个骑车人无缘无故喊了一声，随后转过街角，婚礼队伍的其余人等，就从波利先生眼里消失了。
-
-### VI / 六
-
-===Original===
-“We’ll get the stuff into the house before the old gal comes along,” said Mr. Voules, “if you’ll hold the hoss.”
-
-“How about the key?” asked Mr. Polly.
-
-“I got the key, coming.”
-
-And while Mr. Polly held the sweating horse and dodged the foam that dripped from its bit, the house absorbed Miriam and Mr. Voules altogether. Mr. Voules carried in the various hampers he had brought with him, and finally closed the door behind him.
-
-===Chinese===
-「咱们赶在老太太过来之前，把东西都搬进屋，」沃尔斯先生说，「劳驾你牵牵马。」
-
-「钥匙呢？」波利先生问。
-
-「钥匙在我这儿，这就来。」
-
-于是，在波利先生牵着那匹汗涔涔的马、躲着马嚼子上滴下来的泡沫的当儿，那幢房子把米丽亚姆和沃尔斯先生整个吞了进去。沃尔斯先生把随身带来的大小提篮一一搬进门去，末了随手把门关上。
-
-===Original===
-For some time Mr. Polly remained alone with his charge in the little blind alley outside the Larkins’ house, while the neighbours scrutinised him from behind their blinds. He reflected that he was a married man, that he must look very like a fool, that the head of a horse is a silly shape and its eye a bulger; he wondered what the horse thought of him, and whether it really liked being held and patted on the neck or whether it only submitted out of contempt. Did it know he was married? Then he wondered if the clergyman had thought him much of an ass, and then whether the individual lurking behind the lace curtains of the front room next door was a man or a woman. A door opened over the way, and an elderly gentleman in a kind of embroidered fez appeared smoking a pipe with a quiet satisfied expression. He regarded Mr. Polly for some time with mild but sustained curiosity. Finally he called: “Hi!”
-
-“Hullo!” said Mr. Polly.
-
-“You needn’t ’old that *’orse*,” said the old gentleman.
-
-“Spirited beast,” said Mr. Polly. “And,”﻿—with some faint analogy to ginger beer in his mind﻿—“he’s up today.”
-
-“ ’E won’t turn ’isself round,” said the old gentleman, “anyow. And there ain’t no way through for ’im to go.”
-
-“*Verbum sap*,” said Mr. Polly, and abandoned the horse and turned, to the door. It opened to him just as Mrs. Larkins on the arm of Johnson, followed by Annie, Minnie, two friends, Mrs. Punt and her son and at a slight distance Uncle Pentstemon, appeared round the corner.
-
-===Chinese===
-有好一阵子，波利先生独自带着他看管的牲口，留在拉金斯家门外那条小小的死胡同里，街坊们则从窗帘后头打量他。他寻思着自己是个成了婚的人了，寻思着自己这会儿瞧上去多半傻得很，寻思着马脑袋是副傻模样、马眼睛是颗暴突球；他纳闷这马怎么看他，纳闷它究竟乐意被人牵着、被拍着脖子呢，还是纯粹出于鄙夷才姑且忍受。它知道他结婚了吗？跟着他又纳闷，牧师有没有觉得他蠢得可观；再纳闷，隔壁前窗蕾丝纱帘后头潜伏的那一位，是男是女。对过一扇门开了，一位上了年纪的绅士现身，头上扣着个类似绣花土耳其毡帽的东西，叼着烟斗，一脸安详惬意。他以温和而经久的好奇打量了波利先生好一阵，末了喊了一声：「喂！」
-
-「你好！」波利先生说。
-
-「你用不着牵那匹*马*，」老绅士说。
-
-「烈性子的牲口，」波利先生说。「再说，」——他脑子里隐约浮着姜汁啤酒冒泡的比方——「它今天正上着气儿呢。」
-
-「横竖它自个儿掉不过身来，」老绅士说。「再说它也没道儿可穿出去。」
-
-「*一句话点醒明白人*（Verbum sap），」波利先生说，撇下那匹马，转身朝门口去。门应手而开，恰在此时，拉金斯太太挽着约翰逊的手臂，后头跟着安妮、米妮、两位女友、庞特太太和她儿子，再隔开一小截是彭斯特蒙舅舅——正从拐角转出来。
-
-===Original===
-“They’re coming,” he said to Miriam, and put an arm about her and gave her a kiss.
-
-She was kissing him back when they were startled violently by the shying of two empty hampers into the passage. Then Mr. Voules appeared holding a third.
-
-“Here! you’ll *’ave* plenty of time for that presently,” he said, “get these hampers away before the old girl comes. I got a cold collation here to make her sit up. My eye!”
-
-Miriam took the hampers, and Mr. Polly under compulsion from Mr. Voules went into the little front room. A profuse pie and a large ham had been added to the modest provision of Mrs. Larkins, and a number of select-looking bottles shouldered the bottle of sherry and the bottle of port she had got to grace the feast. They certainly went better with the iced wedding cake in the middle. Mrs. Voules, still impassive, stood by the window regarding these things with a faint approval.
-
-===Chinese===
-「他们来了，」他对米丽亚姆说，伸手揽住她，吻了她一下。
-
-她正回吻他，两只空提篮猛地蹿进过道，把两人骇了一大跳。跟着沃尔斯先生抱着第三只出现了。
-
-「嗳！那事儿待会儿*有*的是工夫，」他说，「趁老太太没来，先把这些篮子挪开。我这儿备了份冷餐，管叫她惊得坐直。我的天！」
-
-米丽亚姆接过提篮，波利先生则在沃尔斯先生的裹挟下进了那间小前厅。一份铺张的大馅饼和一只大火腿，给拉金斯太太那份朴素的备置添了彩；一批卖相精选的酒瓶，同她为增光席面而置办的那瓶雪利酒和那瓶波特酒肩挨肩挤在一处。它们同正中央那座冰镇结婚蛋糕搁在一起，确实更相得益彰。沃尔斯太太仍旧不动声色，站在窗边，以淡淡的首肯注视着这一切。
-
-===Original===
-“Makes it look a bit thicker, eh?” said Mr. Voules, and blew out both his cheeks and smacked his hands together violently several times. “Surprise the old girl no end.”
-
-He stood back and smiled and bowed with arms extended as the others came clustering at the door.
-
-“Why, *Uncle* Voules!” cried Annie, with a rising note.
-
-It was his reward.
-
-And then came a great wedging and squeezing and crowding into the little room. Nearly everyone was hungry, and eyes brightened at the sight of the pie and the ham and the convivial array of bottles. “Sit down everyone,” cried Mr. Voules, “leaning against anything counts as sitting, and makes it easier to shake down the grub!”
-
-===Chinese===
-「显得像样多了一截吧，呃？」沃尔斯先生说，鼓起两腮，双掌狠狠连拍了好几下。「管保叫老太太惊个十足。」
-
-他退后一步，双臂张开，含笑鞠躬，众人则在门口簇拢过来。
-
-「哎呀，*沃尔斯*舅舅！」安妮扬着声儿喊道。
-
-这就是给他的报偿。
-
-接着便是一场浩大的挤、塞、拥，全涌进那间小屋。差不多人人都饿了，一看见馅饼、火腿和那欢宴的一列酒瓶，眼睛都亮了。「各位坐，各位坐，」沃尔斯先生嚷道，「靠着什么都算坐，抓吃食也顺手！」
-
-===Original===
-The two friends from Miriam’s place of business came into the room among the first, and then wedged themselves so hopelessly against Johnson in an attempt to get out again and take off their things upstairs that they abandoned the attempt. Amid the struggle Mr. Polly saw Uncle Pentstemon relieve himself of his parcel by giving it to the bride. “Here!” he said and handed it to her. “Weddin’ present,” he explained, and added with a confidential chuckle, “*I* never thought I’d *’ave* to give you one﻿—ever.”
-
-“Who says steak and kidney pie?” bawled Mr. Voules. “Who says steak and kidney pie? You *’ave* a drop of old Tommy, Martha. That’s what you want to steady you.﻿ ﻿… Sit down everyone and don’t all speak at once. Who says steak and kidney pie?﻿ ﻿…”
-
-===Chinese===
-米丽亚姆做工铺子的那两位女友属于头一批进屋的，随后又想在人堆里挤出去、上楼摘帽脱衣，结果叫她们绝望地卡在约翰逊身边，只好作罢。乱哄哄中，波利先生看见彭斯特蒙舅舅卸下了他的包裹，交到新娘手里。「给！」他把东西递过去。「结婚礼物，」他解释道，又带着知根知底的一声窃笑补了一句：「*我*可从没想过*还得*送你这么一件——一辈子都没想过。」
-
-「谁要牛排腰子派？」沃尔斯先生高声吆喝。「谁要牛排腰子派？玛莎，你*喝*一口老汤姆（old Tommy）。你正需要这个稳一稳神。……各位坐，各位坐，别一齐开口。谁要牛排腰子派？……」
-
-===Original===
-“Vocificeratious,” whispered Mr. Polly. “Convivial vocificerations.”
-
-“Bit of ’am with it,” shouted Mr. Voules, poising a slice of ham on his knife. “Anyone *’ave* a bit of ’am with it? Won’t that little man of yours, Mrs. Punt﻿—won’t ’e *’ave* a bit of ’am?﻿ ﻿…”
-
-“And now ladies and gentlemen,” said Mr. Voules, still standing and dominating the crammed roomful, “now you got your plates filled and something I can warrant you good in your glasses, wot about drinking the ’ealth of the bride?”
-
-“Eat a bit fust,” said Uncle Pentstemon, speaking with his mouth full, amidst murmurs of applause. “Eat a bit fust.”
-
-===Chinese===
-「喧嚷腾腾的，」波利先生悄声说。「欢宴式的喧嚷腾腾。」
-
-「配一片火腿，」沃尔斯先生喊道，刀尖上稳着一片火腿。「谁*要*配片火腿？庞特太太，你家那位小爷们儿——他*要不要*配片火腿？……」
-
-「那么，女士们先生们，」沃尔斯先生仍然站着，威临着满屋子挤挤挨挨的人，「如今各位盘子里装满了，杯子里也上了我保准错不了的好东西，咱们是不是该为新娘的健康干一杯？」
-
-「先吃一口，」彭斯特蒙舅舅嘴里塞得满满的，在一片赞许的低语中说。「先吃一口。」
-
-===Original===
-So they did, and the plates clattered and the glasses chinked.
-
-Mr. Polly stood shoulder to shoulder with Johnson for a moment.
-
-“In for it,” said Mr. Polly cheeringly. “Cheer up, O’ Man, and peck a bit. No reason why *you* shouldn’t eat, you know.”
-
-The Punt boy stood on Mr. Polly’s boots for a minute, struggling violently against the compunction of Mrs. Punt’s grip.
-
-“Pie,” said the Punt boy, “Pie!”
-
-===Chinese===
-于是众人吃了，盘子叮当，杯子脆响。
-
-波利先生同约翰逊并肩站了一会儿。
-
-「豁出去了，」波利先生鼓劲说。「振作点，老伙计，吃点儿。*你*又没有吃不得的道理，你知道。」
-
-庞特家的小子在波利先生的靴子上站了一分钟，奋力挣扎，反抗着庞特太太那只紧攥的手的约束。
-
-「派，」庞特家的说，「派！」
-
-===Original===
-“You sit ’ere and *’ave* ’am, my lord!” said Mrs. Punt, prevailing. “Pie you can’t *’ave* and you won’t.”
-
-“Lor bless my heart, Mrs. Punt!” protested Mr. Voules, “let the boy *’ave* a bit if he wants it﻿—wedding and all!”
-
-“You ’aven’t ’ad ’im sick on your ’ands, Uncle Voules,” said Mrs. Punt. “Else you wouldn’t want to humour his fancies as you do.﻿ ﻿…”
-
-“I can’t help feeling it’s a mistake, O’ Man,” said Johnson, in a confidential undertone. “I can’t help feeling you’ve been rash. Let’s hope for the best.”
-
-“Always glad of good wishes, O’ Man,” said Mr. Polly. “You’d better have a drink of something. Anyhow, sit down to it.”
-
-===Chinese===
-「你给我坐这儿*吃*火腿，小祖宗！」庞特太太说，占了上风。「派你*不许*吃，也吃不着。」
-
-「老天爷可怜见，庞特太太！」沃尔斯先生抗议道，「孩子想吃就让他*吃*一口嘛——大喜的日子！」
-
-「你可是没领教过他吐在你*手上*的样子，沃尔斯舅舅，」庞特太太说。「不然你才不会这么惯着他的想吃想喝呢。……」
-
-「我总觉得这是个错，老伙计，」约翰逊咬着耳朵推心置腹地说。「我总觉得你太莽撞了。往好里盼吧。」
-
-「好话永远欢迎，老伙计，」波利先生说。「你最好也喝点什么。再不济，坐下来喝。」
-
-===Original===
-Johnson subsided gloomily, and Mr. Polly secured some ham and carried it off and sat himself down on the sewing machine on the floor in the corner to devour it. He was hungry, and a little cut off from the rest of the company by Mrs. Voules’ hat and back, and he occupied himself for a time with ham and his own thoughts. He became aware of a series of jangling concussions on the table. He craned his neck and discovered that Mr. Voules was standing up and leaning forward over the table in the manner distinctive of after-dinner speeches, tapping upon the table with a black bottle. “Ladies and gentlemen,” said Mr. Voules, raising his glass solemnly in the empty desert of sound he had made, and paused for a second or so. “Ladies and gentlemen﻿—The Bride.” He searched his mind for some suitable wreath of speech, and brightened at last with discovery. “Here’s luck to her!” he said at last.
-
-“Here’s luck!” said Johnson hopelessly but resolutely, and raised his glass. Everybody murmured: “Here’s luck.”
-
-“Luck!” said Mr. Polly, unseen in his corner, lifting a forkful of ham.
-
-“That’s all right,” said Mr. Voules with a sigh of relief at having brought off a difficult operation. “And now, who’s for a bit more pie?”
-
-===Chinese===
-约翰逊蔫蔫地坐了下去；波利先生弄到一些火腿，端到屋角，在那台缝纫机上坐下开吃。他饿了，又叫沃尔斯太太的帽子和脊背把同桌众人隔开了一截，便就着火腿和自己的心事消遣了一阵。他察觉桌面上响起一阵锉磨般的连击。他伸长脖子，发现沃尔斯先生站了起来，上身前倾压着桌子，一派餐后演说家的标志性姿势，正用一只黑瓶子敲桌子。「女士们先生们，」沃尔斯先生说，在自己敲出来的那片空旷的声漠里庄严举杯，顿了一两秒。「女士们先生们——新娘。」他在脑子里搜罗一句合适的套话，末了灵光一现，喜上眉梢。「祝她走运！」他终于说。
-
-「祝走运！」约翰逊万念俱灰而又斩钉截铁地说，举起了杯。众人低声附和：「祝走运。」
-
-「走运！」波利先生说，在他那不为人见的角落里举起一叉子火腿。
-
-「这就对了，」沃尔斯先生说，为完成了一桩高难度动作而松了口气。「那么现在，谁再来点派？」
-
-===Original===
-For a time conversation was fragmentary again. But presently Mr. Voules rose from his chair again; he had subsided with a contented smile after his first oratorical effort, and produced a silence by renewed hammering. “Ladies and gents,” he said, “fill up for the second toast:﻿—the happy Bridegroom!” He stood for half a minute searching his mind for the apt phrase that came at last in a rush. “Here’s (hic) luck to *him*,” said Mr. Voules.
-
-“Luck to him!” said everyone, and Mr. Polly, standing up behind Mrs. Voules, bowed amiably, amidst enthusiasm.
-
-“He may say what he likes,” said Mrs. Larkins, “he’s *got* luck. That girl’s a treasure of treasures, and always has been ever since she tried to nurse her own little sister, being but three at the time, and fell the full flight of stairs from top to bottom, no hurt that any outward eye ’as even seen, but always ready and helpful, always tidying and busy. A treasure, I must say, and a treasure I will say, giving no more than her due.﻿ ﻿…”
-
-===Chinese===
-有一阵子，谈话又成了碎片。可不多时沃尔斯先生又从椅子上起立；头一回演讲之后他本已带着心满意足的微笑坐下了，这会儿重新敲桌，敲出一片肃静。「女士们先生们，」他说，「斟满，为第二道祝酒：——幸福的新郎！」他站了半分钟搜肠刮肚，那句妙语终于一泻而出。「祝*他*（嗝）走运，」沃尔斯先生说。
-
-「祝他走运！」众人说；波利先生从沃尔斯太太身后站起身，在一片热烈里和蔼地鞠了一躬。
-
-「随他怎么说吧，」拉金斯太太说，「他*就是*有福气。那姑娘是宝贝里的宝贝，一直是宝贝，打她才三岁、试着照看自己亲妹妹、从楼梯顶上一路摔到底那会儿起——摔得连外人肉眼都瞧不出一丝伤——可从那以后就总是随叫随到、总是搭手帮忙，总是收拾拾掇个不停。是件宝贝，我非说不可，是件宝贝我就要说，一点没有多给她。……
-
-===Original===
-She was silenced altogether by a rapping sound that would not be denied. Mr. Voules had been struck by a fresh idea and was standing up and hammering with the bottle again.
-
-“The third Toast, ladies and gentlemen,” he said; “fill up, please. The Mother of the bride. I﻿—er.﻿ ﻿… Uoo.﻿ ﻿… Ere!﻿ ﻿… Ladies and gem, ’Ere’s Luck to ’er!﻿ ﻿…”
-
-===Chinese===
-一阵不容分说的敲击声彻底封了她的口。沃尔斯先生又叫一个新主意击中了，正起立重新抡起瓶子敲。
-
-「第三道祝酒，女士们先生们，」他说；「请斟满。新娘的母亲。我——呃。……呃啊。……来！……女士们、先…生们，祝*她*走运！……」
-
-### VII / 七
-
-===Original===
-The dingy little room was stuffy and crowded to its utmost limit, and Mr. Polly’s skies were dark with the sense of irreparable acts. Everybody seemed noisy and greedy and doing foolish things. Miriam, still in that unbecoming hat﻿—for presently they had to start off to the station together﻿—sat just beyond Mrs. Punt and her son, doing her share in the hospitalities, and ever and again glancing at him with a deliberately encouraging smile. Once she leant over the back of the chair to him and whispered cheeringly: “Soon be together now.” Next to her sat Johnson, profoundly silent, and then Annie, talking vigorously to a friend. Uncle Pentstemon was eating voraciously opposite, but with a kindling eye for Annie. Mrs. Larkins sat next to Mr. Voules. She was unable to eat a mouthful, she declared, it would choke her, but ever and again Mr. Voules wooed her to swallow a little drop of liquid refreshment.
-
-There seemed a lot of rice upon everybody, in their hats and hair and the folds of their garments.
-
-Presently Mr. Voules was hammering the table for the fourth time in the interests of the Best Man.﻿ ﻿…
-
-===Chinese===
-那间灰扑扑的小屋闷热，拥挤到了极限，波利先生心头的天色，也因那份无可挽回之感而阴沉下来。人人都显得又吵又贪，都在干蠢事。米丽亚姆还戴着那顶不衬她的帽子——因为过一会儿他们就得一道动身去火车站——坐在庞特太太母子再过去一点的地方，尽着她那份待客的本分，时不时朝他投来刻意鼓劲的一笑。有一回她从椅背那边探身过来，给他打气道：「很快就只剩咱俩啦。」她旁边坐着约翰逊，深陷沉默；再过去是安妮，正跟一位女友聊得起劲。对面彭斯特蒙舅舅在大吃特吃，但给安妮留着一双渐烧渐亮的眼睛。拉金斯太太挨着沃尔斯先生坐。她一口也吃不下，她声明，吃了要噎住的；可沃尔斯先生时不时殷勤相劝，请她咽下一小口液体提神之物。
-
-人人身上似乎都落了不少米：帽子上，头发里，衣褶间。
-
-不多时，为了伴郎的利益，沃尔斯先生第四次抡起瓶子敲起了桌子。……
-
-===Original===
-All feasts come to an end at last, and the breakup of things was precipitated by alarming symptoms on the part of Master Punt. He was taken out hastily after a whispered consultation, and since he had got into the corner between the fireplace and the cupboard, that meant everyone moving to make way for him. Johnson took the opportunity to say, “Well﻿—so long,” to anyone who might be listening, and disappear. Mr. Polly found himself smoking a cigarette and walking up and down outside in the company of Uncle Pentstemon, while Mr. Voules replaced bottles in hampers and prepared for departure, and the womenkind of the party crowded upstairs with the bride. Mr. Polly felt taciturn, but the events of the day had stirred the mind of Uncle Pentstemon to speech. And so he spoke, discursively and disconnectedly, a little heedless of his listener as wise old men will.
-
-“They do say,” said Uncle Pentstemon, “one funeral makes many. This time it’s a wedding. But it’s all very much of a muchness,” said Uncle Pentstemon.﻿ ﻿…
-
-“ ’Am *do* get in my teeth nowadays,” said Uncle Pentstemon, “I can’t understand it. ’Tisn’t like there was nubbicks or strings or such in ’am. It’s a plain food.
-
-“That’s better,” he said at last.
-
-===Chinese===
-一切宴席终究有散的时候，而这场席面的散伙，是叫庞特小少爷身上吓人的征兆催成的。经一阵咬耳朵的会诊，他被人火速抱了出去；既然他卡在了壁炉和碗柜之间的角落里，这一抱就等于全员起立让道。约翰逊抓住机会，对一切可能竖着耳朵的人说了句「那么——回见」，就此消失。波利先生发现自己叼着一支烟，正同彭斯特蒙舅舅一道在屋外走来走去；沃尔斯先生一面把瓶子归回提篮、做出发准备，一面由全队女眷簇拥着新娘涌上楼去。波利先生懒得言语，可这一天的种种，把彭斯特蒙舅舅的心思搅得开了口。于是他开了口，东一榔头西一棒槌，不大把听话的人放在心上——老到的聪明人大抵如此。
-
-「人家都说，」彭斯特蒙舅舅说，「一场葬礼能引出许多场来。这回是场婚礼。可横竖都是半斤八两，」彭斯特蒙舅舅说。……
-
-「如今火腿*老*是塞我牙缝，」彭斯特蒙舅舅说，「我想不通。又不像是火腿里有什么渣渣筋筋的。它是样素净吃食。
-
-「这就畅快了，」他末了说。
-
-===Original===
-“You *got* to get married,” said Uncle Pentstemon. “Some has. Some hain’t. I done it long before I was your age. It hain’t for me to blame you. You can’t ’elp being the marrying sort any more than me. It’s nat’ral-like poaching or drinking or wind on the stummik. You can’t ’elp it and there you are! As for the good of it, there ain’t no particular good in it as I can see. It’s a toss up. The hotter come, the sooner cold, but they all gets tired of it sooner or later.﻿ ﻿… I hain’t no grounds to complain. Two I’ve ’ad and berried, and might *’ave* *’ad* a third, and never no worrit with kids﻿—never.﻿ ﻿…
-
-===Chinese===
-「人*就是*得结婚，」彭斯特蒙舅舅说。「有人结了。有人没结。我在你这个岁数前头老早就结了。轮不着我来怪你。你天生是结婚的坯子，跟我一样，没辙。这跟偷猎呀、贪杯呀、肚子里存气呀一样，是天生的。由不得你，事情就这么定了！要说它有什么好，我瞧不出它有什么特别的好。就是掷个硬币。来得越热的，凉得越快，可他们早晚个个都会腻。……我没什么可抱怨的。我娶过两个，也埋了两个，本来*还*能*有*第三个，孩子呢，从来一个也没操过心——从来没有。……
-
-===Original===
-“You done well not to *’ave* the big gal. I will say that for ye. She’s a gadabout grinny, she is, if ever was. A gadabout grinny. Mucked up my mushroom bed to rights, she did, and I ’aven’t forgot it. Got the feet of a centipede, she ’as﻿—ll over everything and neither with your leave nor by your leave. Like a stray ’en in a pea patch. Cluck! cluck! Trying to laugh it off. *I* laughed ’er off, I did. Dratted lumpin baggage!﻿ ﻿…”
-
-For a while he mused malevolently upon Annie, and routed out a reluctant crumb from some coy sitting-out place in his tooth.
-
-“Wimmin’s a toss up,” said Uncle Pentstemon. “Prize packets they are, and you can’t tell what’s in ’em till you took ’em ’ome and undone ’em. Never was a bachelor married yet that didn’t buy a pig in a poke. Never. Marriage seems to change the very natures in ’em through and through. You can’t tell what they won’t turn into﻿—nohow.
-
-===Chinese===
-「你没要那个大丫头，是要得的。这话我给你记上。她是个野蹄子傻笑婆，天底下头一号。野蹄子傻笑婆。把我那蘑菇床糟践了个底朝天，她干的，我可没忘。长了蜈蚣的脚，她长了——爬得满哪儿都是，也不问你肯不肯、许不许。跟豌豆地里一只野母鸡一个样。咯咯！咯咯！还想拿嘻嘻哈哈混过去。*我*把她嘻嘻哈哈轰出去了，我真干的。挨刀的累赘大包袱！……」
-
-有一阵子，他恶狠狠地回味着安妮，又从牙缝里某处扭捏深居的角落，挖出一粒不情愿的碎屑。
-
-「女人哪，就是掷硬币，」彭斯特蒙舅舅说。「是摸彩袋，不提到家拆开，你不知道里头装着什么。天底下还没有哪个光棍娶亲，不是买了隔着口袋的猪。从来没有。结了婚，她们那点性子好像就里里外外翻了个个儿。她们会变成个什么，你横竖说不好——怎么也说不好。
-
-===Original===
-“I seen the nicest girls go wrong,” said Uncle Pentstemon, and added with unusual thoughtfulness, “Not that I mean *you* got one of that sort.”
-
-He sent another crumb on to its long home with a sucking, encouraging noise.
-
-“The *wust* sort’s the grizzler,” Uncle Pentstemon resumed. “If ever I’d ’ad a grizzler I’d up and ’it ’er on the ’ed with sumpthin’ pretty quick. I don’t think I could abide a grizzler,” said Uncle Pentstemon. “I’d liefer *’ave* a lump-about like that other gal. I would indeed. I lay I’d make ’er stop laughing after a bit for all ’er airs. And mind where her clumsy great feet went.﻿ ﻿…
-
-“A man’s got to tackle ’em, whatever they be,” said Uncle Pentstemon, summing up the shrewd observation of an old-world life time. “Good or bad,” said Uncle Pentstemon raising his voice fearlessly, “a man’s got to tackle ’em.”
-
-===Chinese===
-「我眼见过顶好的姑娘走岔了道，」彭斯特蒙舅舅说，又带着少见的周到补了一句，「倒不是说，我的意思是你*捞*着了那一路的。」
-
-他嘬出一声劝勉似的响，送又一粒碎屑上了它的长眠之乡。
-
-「*顶*坏的一种是哭丧婆，」彭斯特蒙舅舅接着说。「我当年要真娶了个哭丧婆，我早就抄起个什么，照她脑门请她一家伙了。我看我容不下哭丧婆，」彭斯特蒙舅舅说。「我倒宁*要*那个毛手毛脚的傻丫头。真的，我宁可。我敢说，凭她多大谱儿，过不了一阵我准叫她笑不出来。还有那双又笨又大的脚往哪儿搁，也得给我当心着。……
-
-「是哪路货，男人都得对付着办，」彭斯特蒙舅舅说，就此总结了一辈子旧世界的精明见识。「好也罢，坏也罢，」彭斯特蒙舅舅毫无惧色地扬起嗓门，「男人都得对付着办。」
-
-### VIII / 八
-
-===Original===
-At last it was time for the two young people to catch the train for Waterloo *en route* for Fishbourne. They had to hurry, and as a concluding glory of matrimony they travelled second-class, and were seen off by all the rest of the party except the Punts, Master Punt being now beyond any question unwell.
-
-“Off!” The train moved out of the station.
-
-Mr. Polly remained waving his hat and Mrs. Polly her handkerchief until they were hidden under the bridge. The dominating figure to the last was Mr. Voules. He had followed them along the platform waving the equestrian grey hat and kissing his hand to the bride.
-
-===Chinese===
-末了，到了两个年轻人该赶开往滑铁卢（Waterloo）、取道去菲什伯恩的火车的时辰了。他们得赶紧，而作为婚姻的压轴荣耀，他们坐的是二等车厢；除庞特一家之外，全队人马都来送了行——庞特小少爷此刻已经不容置疑地不妙了。
-
-「开车喽！」火车驶出了车站。
-
-波利先生一直挥着他的帽子，波利太太挥着她的手绢，直到叫桥影遮住。到最后一刻，主宰一切的身影仍是沃尔斯先生。他一路跟着他们沿月台走，挥着那顶骑师式灰礼帽，朝新娘飞吻。
-
-===Original===
-They subsided into their seats.
-
-“Got a compartment to ourselves anyhow,” said Mrs. Polly after a pause.
-
-Silence for a moment.
-
-“The rice ’e must *’ave* bought. Pounds and pounds!”
-
-Mr. Polly felt round his collar at the thought.
-
-“Ain’t you going to kiss me, Elfrid, now we’re alone together?”
-
-===Chinese===
-两人颓然落进座位。
-
-「好歹这一隔间就咱们自己，」波利太太顿了顿说。
-
-沉默了一会儿。
-
-「那些米，准是他*花钱买*的。一磅又一磅，好几磅！」
-
-想到这儿，波利先生伸指往自己领口四下摸了一遭。
-
-「这会儿就咱们俩了，你不打算亲亲我吗，埃尔弗里德？」
-
-===Original===
-He roused himself to sit forward hands on knees, cocked his hat over one eye, and assumed an expression of avidity becoming to the occasion.
-
-“Never!” he said. “Ever!” and feigned to be selecting a place to kiss with great discrimination.
-
-“Come here,” he said, and drew her to him.
-
-“Be careful of my ’at,” said Mrs. Polly, yielding awkwardly.
-
-===Chinese===
-他打起精神，坐直了前身，两手扣膝，把帽子歪扣在一只眼上，摆出一副应景的、急不可耐的表情。
-
-「决不！」他说。「是永远！」又装模作样，煞有介事地物色下嘴的地方。
-
-「过来，」他说，把她拉到跟前。
-
-「当心我的帽子，」波利太太说着，别别扭扭地顺从了。
 
 ## IV Mr. Polly an Orphan / 四、波利先生成了孤儿
 
@@ -5945,509 +3401,1551 @@ Afterwards he found his face was wet with blood—which was none the less red st
 
 后来他发现，自己的脸湿漉漉沾着血——那血纵然只从几道轻浅的擦伤里渗出来，也照样是从心口泵出的红东西。
 
-## II The Dismissal of Parsons / 二、帕森斯被辞退
+## VI Miriam / 六、米丽亚姆
 
 ### I / 一
 
 ===Original===
+It is an illogical consequence of one human being’s ill-treatment that we should fly immediately to another, but that is the way with us. It seemed to Mr. Polly that only a human touch could assuage the smart of his humiliation. Moreover it had for some undefined reason to be a feminine touch, and the number of women in his world was limited.
 
-Suddenly Parsons got himself dismissed.
-
-He got himself dismissed under circumstances of peculiar violence, that left a deep impression on Mr. Polly’s mind. He wondered about it for years afterwards, trying to get the rights of the case.
-
-Parsons’ apprenticeship was over; he had reached the status of an Improver, and he dressed the window of the Manchester department. By all the standards available he dressed it very well. By his own standards he dressed it wonderfully. “Well, O’ Man,” he used to say, “there’s one thing about my position here—I *can* dress a window.”
-
-And when trouble was under discussion he would hold that “little Fluffums”—which was the apprentices’ name for Mr. Garvace, the senior partner and managing director of the Bazaar—would think twice before he got rid of the only man in the place who could make a windowful of Manchester goods *tell*.
+He thought of the Larkins family﻿—the Larkins whom he had not been near now for ten long days. Healing people they seemed to him now﻿—healing, simple people. They had good hearts, and he had neglected them for a mirage. If he rode over to them he would be able to talk nonsense and laugh and forget the whirl of memories and thoughts that was spinning round and round so unendurably in his brain.
 
 ===Chinese===
+一个人受了亏待，我们便立刻飞奔去投靠另一个人，这在逻辑上说不通，可我们就是这路性情。在波利先生看来，唯有的一点人间温情，才能敷住他那份受辱的灼痛。而且不知出于什么说不清道不明的缘故，这点温情还非得出自女人不可，而他那个世界里，女人为数有限。
 
-突然间，帕森斯把自己的饭碗弄丢了。
-
-他丢饭碗的情形格外激烈，在波利先生心里留下了深刻的印象。此后多年，他一直为这事纳闷，总想把其中的是非曲直弄个水落石出。
-
-帕森斯的学徒期已满；他已升到「提升工」（Improver）的地位，负责陈列曼彻斯特部的橱窗。以一切现成的标准衡量，他摆得很好。以他自己的标准衡量，他摆得妙极了。「嗐，老伙计，」他惯常说，「我在这位置上有一样好处——我*就是会*摆橱窗。」
-
-每逢店里风声鹤唳、议论起裁人，他总爱放言：「小绒毛」——这是学徒们给商场大股东兼总经理加维斯（Garvace）先生起的诨名——要撵走全店唯一能让满满一橱窗曼彻斯特货色*见功效*的人，之前总得掂量掂量。
+他想起了拉金斯一家（Larkins）——这家人，他已经有整整十天没登门了。此刻在他眼里，他们是些有疗效的人——能疗人的、质朴的人。他们心肠好，他却为了一个海市蜃楼把他们怠慢了。要是他骑车过去，就能说说傻话、放声笑笑，把那团在他脑子里团团打转、转得叫人无法忍受的记忆和念头忘个干净。
 
 ===Original===
+“Law!” said Mrs. Larkins, “come in! You’re quite a stranger, Elfrid!”
 
-Then like many a fellow artist he fell a prey to theories.
+“Been seeing to business,” said the unveracious Polly.
 
-“The art of window dressing is in its infancy, O’ Man—in its blooming infancy. All balance and stiffness like a blessed Egyptian picture. No joy in it, no blooming Joy! Conventional. A shop window ought to get hold of people, *grip* ’em as they go along. It stands to reason. Grip!”
-
-His voice would sink to a kind of quiet bellow. “*Do* they grip?”
-
-Then after a pause, a savage roar; “*Naw!*”
+“None of ’em ain’t at ’ome, but Miriam’s just out to do a bit of shopping. Won’t let me shop, she won’t, because I’m so keerless. She’s a wonderful manager, that girl. Minnie’s got some work at the carpet place. ’Ope it won’t make ’er ill again. She’s a loving deliket sort, is Minnie.﻿ ﻿… Come into the front parlour. It’s a bit untidy, but you got to take us as you find us. Wot you been doing to your face?”
 
 ===Chinese===
+「哎呀！」拉金斯太太说，「快进来！你可真成了稀客啦，埃尔弗里德（Elfrid）！」
 
-后来，像许多艺术家同行一样，他沦为了理论的猎物。
+「料理正经事来着，」说话不实的波利说。
 
-「橱窗陈列这门艺术还在襁褓期呢，老伙计——正处在盛开的襁褓期。全是平衡、全是僵直，活脱一幅该死的埃及画。里头没有欢乐，没有一丝盛开的欢乐！陈陈相因。铺子的橱窗就该抓住人，人家打跟前走过就得*攥*住人家。明摆着的道理。攥住！」
-
-他的嗓音会沉成一种安静的吼。「它们*到底*攥人不攥？」
-
-然后停顿一下，一声狂吼：「*不攥！*」
+「他们一个也不在家，就米丽亚姆刚出门买点东西去了。她不让我去买，就是不让我去，说我毛手毛脚。那姑娘管起家来是把顶好的手。米妮（Minnie）在地毯厂寻了点活计。盼着别再把她熬出病来。米妮就是个多情又娇气的孩子。……进前厅坐吧。屋子是有点乱，可我们这人家，你得见着什么样就什么样。你那张脸是怎么弄的？」
 
 ===Original===
+“Bit of a scraze with the bicycle,” said Mr. Polly.
 
-“He’s got a heavy on,” said Mr. Polly. “Go it, O’ Man; let’s have some more of it.”
+“ ’Ow?”
 
-“Look at old Morrison’s dress-stuff windows! Tidy, tasteful, correct, I grant you, but bleak!” He let out the word reinforced to a shout; “Bleak!”
+“Trying to pass a carriage on the on side, and he drew up and ran me against a wall.”
 
-“Bleak!” echoed Mr. Polly.
+Mrs. Larkins scrutinised it. “You ought to *’ave* someone look after your scrazes,” she said. “That’s all red and rough. It ought to be cold-creamed. Bring your bicycle into the passage and come in.”
 
-“Just pieces of stuff in rows, rows of tidy little puffs, perhaps one bit just unrolled, quiet tickets.”
-
-“Might as well be in church, O’ Man,” said Mr. Polly.
+She “straightened up a bit,” that is to say she increased the dislocation of a number of scattered articles, put a workbasket on the top of several books, swept two or three dogs’-eared numbers of the *Lady’s Own Novelist* from the table into the broken armchair, and proceeded to sketch together the tea-things with various such interpolations as: “Law, if I ain’t forgot the butter!” All the while she talked of Annie’s good spirits and cleverness with her millinery, and of Minnie’s affection and Miriam’s relative love of order and management. Mr. Polly stood by the window uneasily and thought how good and sincere was the Larkins tone. It was well to be back again.
 
 ===Chinese===
+「骑车蹭的，破了点皮，」波利先生说。
 
-「他心里压着块大石头呢。」波利先生说。「接着来，老伙计；多来点儿。」
+「怎么蹭的？」
 
-「瞧瞧老莫里森摆的那些衣料橱窗！齐整、雅致、规矩，我认账，可是冷冰冰！」他把这个词加了力，喊了出来：「冷冰冰！」
+「想打错边儿超一辆马车，赶车的一收缰，就把我挤到墙上去了。」
 
-「冷冰冰！」波利先生跟着喊。
+拉金斯太太凑近端详了一阵。「你这破皮红肿的，*该*有个人照管着，」她说。「瞧，又红又毛糙。该抹点冷霜才行。把自行车推进过道，进来吧。」
 
-「净是一匹匹料子排成行，一行行齐齐整整的小布卷，兴许有一幅才展开半截，价签安安静静。」
-
-「干脆上教堂坐着得了，老伙计。」波利先生说。
+她把屋子「稍微归置了一下」——这话的意思是说，她把若干散置物件的错位又加重了一层：把针线筐摞上几本书，把两三册卷了角的《女士专属小说家》（*Lady's Own Novelist*）从桌上扫进那把破扶手椅，然后着手把茶具草草拼拢到一处，其间穿插着诸如此类的插话：「哎呀，黄油这不是忘了吗！」这半天里，她一直讲着安妮（Annie）如何兴头好、做女帽的手艺如何巧，讲米妮如何多情，讲米丽亚姆如何相对地爱整洁、会当家。波利先生局促地立在窗边，心想拉金斯家这份口吻多么良善、多么实诚。回来了，真好。
 
 ===Original===
+“You’re a long time finding that shop of yours,” said Mrs. Larkins.
 
-“A window ought to be exciting,” said Parsons; “it ought to make you say: El-*lo*! when you see it.”
+“Don’t do to be precipitous,” said Mr. Polly.
 
-He paused, and Platt watched him over a snorting pipe.
-
-“Rockcockyo,” said Mr. Polly.
-
-“We want a new school of window dressing,” said Parsons, regardless of the comment. “A New School! The Port Burdock school. Day after tomorrow I change the Fitzallan Street stuff. This time, it’s going to be a change. I mean to have a crowd or bust!”
+“No,” said Mrs. Larkins, “once you got it you got it. Like choosing a ’usband. You better see you got it good. I kept Larkins ’esitating two years I did, until I felt sure of him. A ’ansom man ’e was as you can see by the looks of the girls, but ’ansom is as ’ansom does. You’d like a bit of jam to your tea, I expect? I ’ope they’ll keep *their* men waiting when the time comes. I tell them if they think of marrying it only shows they don’t know when they’re well off. Here’s Miriam!”
 
 ===Chinese===
+「你那爿铺子，找了这么半天还没个影儿呢。」拉金斯太太说。
 
-「橱窗就该叫人兴奋，」帕森斯说；「该叫人一看见就喊出一声：哎——*呀*！」
+「凡事急不得，」波利先生说。
 
-他顿住了，普拉特衔着一只嗤嗤作响的烟斗望着他。
-
-「罗克科克哟」（Rockcockyo，即「洛可可」），波利先生说。
-
-「咱们要一门橱窗陈列的新学派，」帕森斯说，全不理会这句插话。「新学派！波特伯达克学派。后天我就换掉菲茨艾伦街（Fitzallan Street）那批货。这一回，可要真换个样子了。我豁出去了——不招来一大群人围观，誓不罢休！」
+「可不，」拉金斯太太说，「一到手就是一到手了。跟挑丈夫一个理。你顶好瞧准了，挑个好的。当年我吊着拉金斯足足吊了两年，真吊的，直吊到我拿稳了他才算数。他那时候是个俊俏人，你瞧姑娘们的长相就知道了；可俊不俊，得看行事作数。你这会儿想要点果酱就茶吧？我倒盼着她们到了日子，也叫*她们的*男人等上一等。我跟她们说，谁要动了嫁人的念头，恰恰说明她不知道眼下的日子有多好。米丽亚姆回来啦！」
 
 ===Original===
+Miriam entered with several parcels in a net, and a peevish expression. “Mother,” she said, “you might *’ave* prevented my going out with the net with the broken handle. I’ve been cutting my fingers with the string all the way ’ome.” Then she discovered Mr. Polly and her face brightened.
 
-And as a matter of fact he did both.
+“Ello, Elfrid!” she said. “Where you been all this time?”
 
-His voice dropped to a note of self-reproach. “I’ve been timid, O’ Man. I’ve been holding myself in. I haven’t done myself Justice. I’ve kept down the simmering, seething, teeming ideas. … All that’s over now.”
+“Looking round,” said Mr. Polly.
 
-“Over,” gulped Polly.
+“Found a shop?”
 
-“Over for good and all, O’ Man.”
+“One or two likely ones. But it takes time.”
 
 ===Chinese===
+米丽亚姆提着个网兜走进来，里面装着几包东西，一脸的愠色。「妈，」她说，「您本来*可以*拦着我，别叫我拎这个断了把手的网兜出门。一路到家，绳子把我的手指头都勒破了。」随后她发现了波利先生，脸色顿时一亮。
 
-而事实是，这两样他都做到了。
+「哟，埃尔弗里德！」她说。「这老半天你上哪儿去了？」
 
-他的声音落下去，带上了自责的调子。「我一直胆小，老伙计。我一直拘着自己。我没把自己的本事施展出来。我把那些咕嘟着、翻滚着、拥挤着的念头全摁住了。……如今全完了。」
+「四处转转，」波利先生说。
 
-「完了。」波利咽了口唾沫说。
+「找着铺子了？」
 
-「一了百了，老伙计。」
+「有一两家像样的。可这事费工夫。」
+
+===Original===
+“You’ve got the wrong cups, Mother.”
+
+She went into the kitchen, disposed of her purchases, and returned with the right cups. “What you done to your face, Elfrid?” she asked, and came and scrutinised his scratches. “All rough it is.”
+
+He repeated his story of the accident, and she was sympathetic in a pleasant homely way.
+
+“You are quiet today,” she said as they sat down to tea.
+
+===Chinese===
+「您拿错茶杯了，妈。」
+
+她进了厨房，安置好买回的东西，端着拿对了的茶杯回来。「你脸上怎么啦，埃尔弗里德？」她问，走过来细察他的划痕。「都蹭得毛糙了。」
+
+他把出事的经过又讲了一遍，她以一种亲切家常的方式表示了同情。
+
+「你今天安静得很哪，」落座喝茶时她说。
+
+===Original===
+“Meditatious,” said Mr. Polly.
+
+Quite by accident he touched her hand on the table, and she answered his touch.
+
+“Why not?” thought Mr. Polly, and looking up, caught Mrs. Larkins’ eye and flushed guiltily. But Mrs. Larkins, with unusual restraint, said nothing. She merely made a grimace, enigmatical, but in its essence friendly.
+
+===Chinese===
+「正沉思冥想呢，」波利先生说。
+
+无意间，他的手在桌上碰到了她的手，她回应了他的触碰。
+
+「有何不可？」波利先生心想；一抬眼，正撞上拉金斯太太的目光，心虚地涨红了脸。可拉金斯太太一反常态地忍住了，什么也没说，只做了个鬼脸——高深莫测，骨子里却是好意的。
+
+===Original===
+Presently Minnie came in with some vague grievance against the manager of the carpet-making place about his method of estimating piece work. Her account was redundant, defective and highly technical, but redeemed by a certain earnestness. “I’m never within sixpence of what I reckon to be,” she said. “It’s a bit too ’ot.” Then Mr. Polly, feeling that he was being conspicuously dull, launched into a description of the shop he was looking for and the shops he had seen. His mind warmed up as he talked.
+
+“Found your tongue again,” said Mrs. Larkins. He had. He began to embroider the subject and work upon it. For the first time it assumed picturesque and desirable qualities in his mind. It stimulated him to see how readily and willingly they accepted his sketches. Bright ideas appeared in his mind from nowhere. He was suddenly enthusiastic.
+
+===Chinese===
+不多时，米妮进来了，带着一桩针对地毯厂经理计件估工方法的模糊冤情。她那段申诉冗赘、缺漏、满纸行话，却因一股子认真劲儿得了救赎。「我自个儿核算的数，跟该得的从来差着不止六便士，」她说。「那儿是有点太热。」随后，波利先生觉得自己蔫得未免扎眼，便大讲起他在寻摸的那类铺子和他看过的那些铺子。越讲，他的脑筋越热。
+
+「你这舌头可又找着啦。」拉金斯太太说。他确实找着了。他开始给这个题目描花绣朵、翻来覆去地做文章。头一回，这件事在他心里显出了一种又入画又可心的品性。眼看他们那么爽快、那么情愿地笑纳他信手画下的草图，他大受鼓舞。妙主意不知打哪儿，一个个在他脑子里冒了出来。他忽然热情高涨。
+
+===Original===
+“When I get this shop of mine I shall have a cat. Must make a home for a cat, you know.”
+
+“What, to catch the mice?” said Mrs. Larkins.
+
+“No﻿—sleep in the window. A venerable *signor* of a cat. Tabby. Cat’s no good if it isn’t tabby. Cat I’m going to have, and a canary! Didn’t think of that before, but a cat and a canary seem to go, you know. Summer weather I shall sit at breakfast in the little room behind the shop, sun streaming in the window to rights, cat on a chair, canary singing and﻿—Mrs. Polly.﻿ ﻿…”
+
+“Ello!” said Mrs. Larkins.
+
+“Mrs. Polly frying an extra bit of bacon. Bacon singing, cat singing, canary singing. Kettle singing. Mrs. Polly﻿—”
+
+===Chinese===
+「等我盘下我这爿铺子，我就要养一只猫。总得给猫安个家，你们说是不是。」
+
+「怎么，抓老鼠使？」拉金斯太太说。
+
+「不——在窗台上睡觉。一位庄严老成的*老先生*（*signor*）派头的猫。虎斑猫。不是虎斑的猫就不成体统。猫我是养定了，还要加一只金丝雀！先前倒没想到这一层，可猫跟金丝雀，好像天生就该凑成一对儿，你们说是不是。到了夏天，我就坐在铺子后身那间小屋里吃早饭，太阳痛痛快快泼进窗子，猫在椅子上，金丝雀唱着，还有——波利太太。……」
+
+「哟！」拉金斯太太说。
+
+「波利太太在多煎一小条培根。培根滋滋唱，猫咕噜唱，金丝雀啾啾唱。水壶呜呜唱。波利太太——」
+
+===Original===
+“But who’s Mrs. Polly going to be?” said Mrs. Larkins.
+
+“Figment of the imagination, ma’am,” said Mr. Polly. “Put in to fill up picture. No face to figure as yet. Still, that’s how it will be, I can assure you. I think I must have a bit of garden. Johnson’s the man for a garden of course,” he said, going off at a tangent, “but I don’t mean a fierce sort of garden. Earnest industry. Anxious moments. Fervous digging. Shan’t go in for that sort of garden, ma’am. No! Too much backache for me. My garden will be just a patch of ’sturtiums and sweet pea. Red brick yard, clothes’ line. Trellis put up in odd time. Humorous wind vane. Creeper up the back of the house.”
+
+“Virginia creeper?” asked Miriam.
+
+“Canary creeper,” said Mr. Polly.
+
+“You *will* *’ave* it nice,” said Miriam, desirously.
+
+===Chinese===
+「可这位波利太太是谁呀？」拉金斯太太说。
+
+「凭空虚构出来的人物，太太，」波利先生说。「填画面用的。眼下还没有面孔可安上去。不过，事情准会是那个样子，我担保。我想我还少不了要一小块园子。约翰逊（Johnson）当然是侍弄园子的行家，」他说着就岔了题，「可我要的不是那种凶巴巴的园子。勤勤恳恳，提心吊胆，热火朝天地刨。那种园子我不打算沾，太太。不！我的腰吃不消。我的园子，就一小畦旱金莲，加几株香豌豆。红砖院子，一根晾衣绳。闲工夫里搭起格子棚。一个逗趣的风向标。爬山虎爬满屋子后墙。」
+
+「弗吉尼亚爬山虎？」米丽亚姆问。
+
+「金丝雀爬藤，」波利先生说。
+
+「你*准*会把它拾掇得漂漂亮亮的，」米丽亚姆满眼向往地说。
+
+===Original===
+“Rather,” said Mr. Polly. “Ting-a-ling-a-ling. *Shop!*”
+
+He straightened himself up and then they all laughed.
+
+“Smart little shop,” he said. “Counter. Desk. All complete. Umbrella stand. Carpet on the floor. Cat asleep on the counter. Ties and hose on a rail over the counter. All right.”
+
+“I wonder you don’t set about it right off,” said Miriam.
+
+“Mean to get it exactly right, m’am,” said Mr. Polly.
+
+“Have to have a tomcat,” said Mr. Polly, and paused for an expectant moment. “Wouldn’t do to open shop one morning, you know, and find the window full of kittens. Can’t sell kittens.﻿ ﻿…”
+
+===Chinese===
+「那还用说，」波利先生说。「叮—铃—铃—铃。*开店！*」
+
+他挺直了身子，于是大家都笑了。
+
+「精精神神的小铺子，」他说。「柜台。写字台。一应俱全。伞架。地上铺地毯。猫在柜台上打盹。领带和袜子挂在柜台上头的横杆上。齐了。」
+
+「我就纳闷，你怎么不立时动手，」米丽亚姆说。
+
+「打算要办就办得丝毫不差呢，太太，」波利先生说。
+
+「那就得养只公猫，」波利先生说，顿了顿，卖了个关子。「你知道，总不能哪天早上开了店门，一瞧橱窗里满满全是猫崽子。猫崽子卖不出去。……」
+
+===Original===
+When tea was over he was left alone with Minnie for a few minutes, and an odd intimation of an incident occurred that left Mr. Polly rather scared and shaken. A silence fell between them﻿—an uneasy silence. He sat with his elbows on the table looking at her. All the way from Easewood to Stamton his erratic imagination had been running upon neat ways of proposing marriage. I don’t know why it should have done, but it had. It was a kind of secret exercise that had not had any definite aim at the time, but which now recurred to him with extraordinary force. He couldn’t think of anything in the world that wasn’t the gambit to a proposal. It was almost irresistibly fascinating to think how immensely a few words from him would excite and revolutionise Minnie. She was sitting at the table with a workbasket among the tea things, mending a glove in order to avoid her share of clearing away.
+
+===Chinese===
+茶点用过，他被单独同米妮留在了一起，有那么几分钟；其间影影绰绰出了一桩小插曲的先兆，弄得波利先生又惊又怕。两人之间落下一阵沉默——一阵不自在的沉默。他支着双肘坐在桌边望着她。从伊斯伍德（Easewood）到斯坦姆顿（Stamton）的一路上，他那信马由缰的想象力一直在演练种种求婚的巧着。我不知道它为什么非这样不可，它偏偏就这样的。那原是一种当时并无明确目标的秘密操练，此刻却挟着非凡的力道卷土重来。这世上他已经想不出什么东西，不是通向求婚的开场白了。一想到只消他寥寥数语，便能把米丽亚姆——便能把米妮激动到何等地步、把她的天地翻转到何等地步，这念头几乎带着不可抗拒的魔力。她正坐在桌边，针线筐混在茶具中间补一只手套，为的是躲开她该摊的那份收拾活计。
+
+===Original===
+“I like cats,” said Minnie after a thoughtful pause. “I’m always saying to mother, ‘I wish we ’ad a cat.’ But we couldn’t *’ave* a cat ’ere﻿—not with no yard.”
+
+“Never had a cat myself,” said Mr. Polly. “No!”
+
+“I’m fond of them,” said Minnie.
+
+“I like the look of them,” said Mr. Polly. “Can’t exactly call myself fond.”
+
+===Chinese===
+「我喜欢猫，」米妮寻思了一阵之后说。「我老跟妈说：『咱们要是能有只猫多好。』可这地方养*不*了猫——连个院子都没有。」
+
+「我自己从来没养过猫，」波利先生说。「没有！」
+
+「我顶喜欢它们，」米妮说。
+
+「我看它们顺眼，」波利先生说。「喜欢不喜欢，倒还说不上。」
+
+===Original===
+“I expect I shall get one some day. When about you get your shop.”
+
+“I shall have my shop all right before long,” said Mr. Polly. “Trust me. Canary bird and all.”
+
+She shook her head. “I shall get a cat first,” she said. “You never mean anything you say.”
+
+===Chinese===
+「我料着早晚总会有那么一天的。大约等你差不多盘下铺子那阵子吧。」
+
+「我的铺子不多久准办起来，」波利先生说。「信我。金丝雀什么的，一概齐全。」
+
+她摇了摇头。「猫我会先到手的，」她说。「你说的话，从来就没一句作数。」
+
+===Original===
+“Might get ’em together,” said Mr. Polly, with his sense of a neat thing outrunning his discretion.
+
+“Why! ’ow d’you mean?” said Minnie, suddenly alert.
+
+“Shop and cat thrown in,” said Mr. Polly in spite of himself, and his head swam and he broke out into a cold sweat as he said it.
+
+He found her eyes fixed on him with an eager expression. “Mean to say﻿—” she began as if for verification. He sprang to his feet, and turned to the window. “Little dog!” he said, and moved doorward hastily. “Eating my bicycle tire, I believe,” he explained. And so escaped.
+
+===Chinese===
+「没准儿一块儿到手呢，」波利先生说——他那份对俏皮话的嗜好，又一次跑到了谨慎前头。
+
+「呀！这话怎么讲？」米妮说，陡然警觉起来。
+
+「铺子搭着猫，买一送一，」波利先生不由自主地说出了口；说的时候他头晕目眩，出了一身冷汗。
+
+他发现她两眼热切地钉在他脸上。「你是说——」她开了口，像是讨个实底。他一跃而起，转身朝向窗口。「小狗！」他说了一声，急急往门口挪。「正啃我自行车的胎呢，大概，」他解释道。就这么脱了身。
+
+===Original===
+He saw his bicycle in the hall and cut it dead.
+
+He heard Mrs. Larkins in the passage behind him as he opened the front door.
+
+He turned to her. “Thought my bicycle was on fire,” he said. “Outside. Funny fancy! All right, reely. Little dog outside.﻿ ﻿… Miriam ready?”
+
+“What for?”
+
+“To go and meet Annie.”
+
+===Chinese===
+他看见自己的自行车停在门厅里，对它来了个全然不理。
+
+他开前门的时候，听见拉金斯太太在身后过道里。
+
+他转向她。「我还当我的自行车着了呢，」他说。「在外头。怪念头！没事了，真没事了。外头有只小狗。……米丽亚姆好了没有？」
+
+「做什么去？」
+
+「去接安妮呀。」
+
+===Original===
+Mrs. Larkins stared at him. “You’re stopping for a bit of supper?”
+
+“If I may,” said Mr. Polly.
+
+“You’re a rum ’un,” said Mrs. Larkins, and called: “Miriam!”
+
+===Chinese===
+拉金斯太太直愣愣地看他。「你不是留下吃点晚饭？」
+
+「要是方便，」波利先生说。
+
+「你这人可真是个怪家伙，」拉金斯太太说着，扬声唤道：「米丽亚姆！」
+
+===Original===
+Minnie appeared at the door of the room looking infinitely perplexed. “There ain’t a little dog anywhere, Elfrid,” she said.
+
+Mr. Polly passed his hand over his brow. “I had a most curious sensation. Felt exactly as though something was up somewhere. That’s why I said Little Dog. All right now.”
+
+He bent down and pinched his bicycle tire.
+
+“You was saying something about a cat, Elfrid,” said Minnie.
+
+“Give you one,” he answered without looking up. “The very day my shop is opened.”
+
+He straightened himself up and smiled reassuringly. “Trust me,” he said.
+
+===Chinese===
+米妮出现在房门口，一脸大惑不解。「哪儿也没有什么小狗呀，埃尔弗里德，」她说。
+
+波利先生抬手抹了抹额头。「我方才有种顶顶古怪的感觉。就觉着好像哪儿出了点什么事儿。所以我才说了声小狗。现在没事了。」
+
+他弯下腰，捏了捏自行车轮胎。
+
+「你刚才说到猫来着，埃尔弗里德，」米妮说。
+
+「送你一只，」他头也不抬地答道。「就在我铺子开张那一天。」
+
+他直起身来，宽慰地一笑。「信我，」他说。
 
 ### II / 二
 
 ===Original===
-
-Platt came to Polly, who was sorting up collar boxes. “O’ Man’s doing his Blooming Window.”
-
-“What window?”
-
-“What he said.”
-
-Polly remembered.
+When, after imperceptible manoeuvres by Mrs. Larkins, he found himself starting circuitously through the inevitable recreation ground with Miriam to meet Annie, he found himself quite unable to avoid the topic of the shop that had now taken such a grip upon him. A sense of danger only increased the attraction. Minnie’s persistent disposition to accompany them had been crushed by a novel and violent and urgently expressed desire on the part of Mrs. Larkins to see her do something in the house sometimes.﻿ ﻿…
 
 ===Chinese===
-
-普拉特来找波利，波利正在整理领子盒。「老伙计在弄他那扇『盛开橱窗』呢。」
-
-「哪个橱窗？」
-
-「他说的那个。」
-
-波利想起来了。
+经拉金斯太太一番不动声色的调度，他发现自己已同米丽亚姆一道，绕着那片绕不开的游乐场（Recreation Ground），迂回动身去接安妮；这时他发现自己全然避不开那个话题了——铺子，它如今已把他攥得这么紧。危险感反倒给这吸引力添了柴。米妮原本一门心思要跟了去，叫拉金斯太太一通新鲜、火爆、十万火急的发作压了下去——太太忽然迫切巴望，要见识见识她有时候也在这幢房子里干点活。……
 
 ===Original===
+“You really think you’ll open a shop?” asked Miriam.
 
-He went on with his collar boxes with his eye on his senior, Mansfield. Mansfield was presently called away to the counting house, and instantly Polly shot out by the street door, and made a rapid transit along the street front past the Manchester window, and so into the silkroom door. He could not linger long, but he gathered joy, a swift and fearful joy, from his brief inspection of Parsons’ unconscious back. Parsons had his tail coat off and was working with vigour; his habit of pulling his waistcoat straps to the utmost brought out all the agreeable promise of corpulence in his youthful frame. He was blowing excitedly and running his fingers through his hair, and then moving with all the swift eagerness of a man inspired. All about his feet and knees were scarlet blankets, not folded, not formally unfolded, but—the only phrase is—shied about. And a great bar sinister of roller towelling stretched across the front of the window on which was a ticket, and the ticket said in bold black letters: **look!**
+“I hate cribs,” said Mr. Polly, adopting a moderate tone. “In a shop there’s this drawback and that, but one is one’s own master.”
 
-So soon as Mr. Polly got into the silk department and met Platt he knew he had not lingered nearly long enough outside. “Did you see the boards at the back?” said Platt.
+“That wasn’t all talk?”
 
-He hadn’t. “The High Egrugious is fairly On,” he said, and dived down to return by devious subterranean routes to the outfitting department.
+“Not a bit of it.”
 
-Presently the street door opened and Platt, with an air of intense devotion to business assumed to cover his adoption of that unusual route, came in and made for the staircase down to the warehouse. He rolled up his eyes at Polly. “Oh *Lor*!” he said and vanished.
+“After all,” he went on, “a little shop needn’t be so bad.”
 
 ===Chinese===
+「你当真想着要开铺子？」米丽亚姆问。
 
-他接着整理领子盒，眼睛却瞟着他的上司曼斯菲尔德（Mansfield）。不一会儿曼斯菲尔德被叫去了账房，波利立刻从临街大门蹿出去，沿着街面疾走，掠过曼彻斯特部的橱窗，一头进了绸缎间的门。他不能久留，可就从匆匆一瞥帕森斯那毫无察觉的背影里，他掬起了一捧快乐，一捧迅疾而令人心悸的快乐。帕森斯脱了燕尾服，正干得虎虎生风；他惯于把马甲背带抻到极限，把那副年轻身架里发福的美好前景全勾勒了出来。他激动地喷着鼻息，手指抓拢头发，随即又带着灵感到身之人特有的急切轻快四处忙活。他脚边膝边四下都是猩红的毯子，没叠着，也没规规矩矩地展开，而是——只能这么说——被甩得四下都是。橱窗正面还斜贯着一大道卷筒毛巾布，好比纹章上的私生斜带，上头钉着一张招贴，招贴用粗黑的字写着：**瞧！**
+「我恨透了饭碗差事，」波利先生说，拿出一副平和的口吻。「开铺子有这层难处那层难处，可人是自己的主人。」
 
-波利先生一进绸缎部碰上普拉特，就知道自己方才在外头实在待得太少。「后头那几块板子你看见没有？」普拉特说。
+「先前那些话，不是白说说吧？」
 
-他没看见。「那位至高卓绝公可是真上劲了。」他说，随即一个猛子扎下去，取道曲折的地下路线，兜回服装部去。
+「一星半点都不是。」
 
-不多时，临街的门开了，普拉特走了进来，摆出一副一心为公的办公神气，以遮掩自己走这条反常路线的行径，径直奔向通往货栈的楼梯。他朝波利翻起眼睛。「噢，*老天*！」他说完便没了影。
+「说到底，」他接着说，「一爿小铺子未必就那么糟。」
 
 ===Original===
+“It’s a ’ome,” said Miriam.
 
-Irresistible curiosity seized Polly. Should he go through the shop to the Manchester department, or risk a second transit outside?
+“It’s a home.”
 
-He was impelled to make a dive at the street door.
+Pause.
 
-“Where are you going?” asked Mansfield.
+“There’s no need to keep accounts and that sort of thing if there’s no assistant. I daresay I could run a shop all right if I wasn’t interfered with.”
 
-“Lill Dog,” said Polly with an air of lucid explanation, and left him to get any meaning he could from it.
+“I should like to see you in your shop,” said Miriam. “I expect you’d keep everything tremendously neat.”
 
-Parsons was worth the subsequent trouble. Parsons really was extremely rich. This time Polly stopped to take it in.
+The conversation flagged.
+
+“Let’s sit down on one of those seats over there,” said Miriam. “Where we can see those blue flowers.”
 
 ===Chinese===
+「那是个家，」米丽亚姆说。
 
-一股不可抗拒的好奇攫住了波利。是从店里穿过去到曼彻斯特部呢，还是豁出去再从外面走一趟？
+「是个家。」
 
-他身不由己，一头朝临街大门扎了过去。
+停顿。
 
-「你去哪儿？」曼斯菲尔德问。
+「要是没有伙计，就用不着记账，也用不着那一套。我想只要没人搅和我，一爿铺子我照样对付得下来。」
 
-「小狗儿。」波利说，一副解释得再透彻不过的神气，随他爱从中琢磨出什么意思来。
+「我倒想看看你在你铺子里的样子，」米丽亚姆说。「我料想你准会把样样东西拾掇得齐齐整整。」
 
-这趟麻烦惹得值——帕森斯实在是丰盛极了。这一回，波利驻足细看。
+谈话蔫了下去。
+
+「咱们坐那边哪条凳子上去吧，」米丽亚姆说。「能望见那些蓝花的地方。」
 
 ===Original===
+They did as she suggested, and sat down in a corner where a triangular bed of stock and delphinium brightened the asphalted traceries of the Recreation Ground.
 
-Parsons had made a huge symmetrical pile of thick white and red blankets twisted and rolled to accentuate their woolly richness, heaped up in a warm disorder, with large window tickets inscribed in blazing red letters: “Cosy Comfort at Cut Prices,” and “Curl up and Cuddle below Cost.” Regardless of the daylight he had turned up the electric light on that side of the window to reflect a warm glow upon the heap, and behind, in pursuit of contrasted bleakness, he was now hanging long strips of grey silesia and chilly coloured linen dusterings.
-
-It was wonderful, but—
-
-Mr. Polly decided that it was time he went in. He found Platt in the silk department, apparently on the verge of another plunge into the exterior world. “Cosy Comfort at Cut Prices,” said Polly. “Allittritions Artful Aid.”
-
-He did not dare go into the street for the third time, and he was hovering feverishly near the window when he saw the governor, Mr. Garvace, that is to say, the managing director of the Bazaar, walking along the pavement after his manner to assure himself all was well with the establishment he guided.
+“I wonder what they call those flowers,” she said. “I always like them. They’re handsome.”
 
 ===Chinese===
+他们依言坐下，坐在一个角落里，那里一方三角形的紫罗兰与飞燕草花坛，给游乐场沥青小径的纵横纹样添了亮色。
 
-帕森斯用红白两色的厚毯子堆起一大座对称的山，毯子拧着卷着，好凸显那份毛茸茸的丰足，堆得一片暖融融的凌乱，配上大张的橱窗招贴，燃烧般的红字写着：「割价出售的暖暖适意」，「赔本奉送的蜷蜷偎偎」。他不顾天色正亮，把橱窗那一面的电灯全数拧亮，让一团暖光映在毯子山上；而在后头，为追求对照的冷清，他正往高处挂一长条一长条灰色的西里西亚细斜纹布，和颜色冷凛凛的亚麻防尘衣料。
-
-妙是妙极了，可是——
-
-波利先生断定，是自己进去的时候了。他在绸缎部找到普拉特，看那架势，又要向外部世界发起一回冲刺。「割价出售的暖暖适意。」波利说。「头韵相帮，妙笔生光。」
-
-他不敢第三次上街，正发着烧似的在橱窗近旁打转，忽见老板——加维斯先生，也就是说，商场的总经理——正按他的老习惯沿人行道巡视，要确信他统领的这份家业事事安妥。
+「不知道这些花叫个什么名儿，」她说。「我一向喜欢它们。长得体面。」
 
 ===Original===
+“Delphicums and larkspurs,” said Mr. Polly. “They used to be in the park at Port Burdock.”
 
-Mr. Garvace was a short stout man, with that air of modest pride that so often goes with corpulence, choleric and decisive in manner, and with hands that looked like bunches of fingers. He was red-haired and ruddy, and after the custom of such complexions, hairs sprang from the tip of his nose. When he wished to bring the power of the human eye to bear upon an assistant, he projected his chest, knitted one brow and partially closed the left eyelid.
+“Floriferous corner,” he added approvingly.
 
-An expression of speculative wonder overspread the countenance of Mr. Polly. He felt he must *see*. Yes, whatever happened he must *see*.
-
-“Want to speak to Parsons, Sir,” he said to Mr. Mansfield, and deserted his post hastily, dashed through the intervening departments and was in position behind a pile of Bolton sheeting as the governor came in out of the street.
-
-“What on Earth do you think you are doing with that window, Parsons?” began Mr. Garvace.
+He put an arm over the back of the seat, and assumed a more comfortable attitude. He glanced at Miriam, who was sitting in a lax, thoughtful pose with her eyes on the flowers. She was wearing her old dress, she had not had time to change, and the blue tones of her old dress brought out a certain warmth in her skin, and her pose exaggerated whatever was feminine in her rather lean and insufficient body, and rounded her flat chest delusively. A little line of light lay along her profile. The afternoon was full of transfiguring sunshine, children were playing noisily in the adjacent sandpit, some Judas trees were brightly abloom in the villa gardens that bordered the Recreation Ground, and all the place was bright with touches of young summer colour. It all merged with the effect of Miriam in Mr. Polly’s mind.
 
 ===Chinese===
+「翠雀儿，还有飞燕草，」波利先生说。波特伯达克（Port Burdock）的园子里从前就有。
 
-加维斯先生是个矮胖的男人，带着发福之人常有的那种谦逊的骄傲，举止急躁果决，一双手看着像一束一束的手指。他红发红脸，按这类肤色的惯例，鼻尖上蹿出几根毛来。每当他要把人眼的威力加诸某位店员，他便挺起胸膛，锁紧一道眉毛，半阖起左边眼皮。
+「繁花似锦的一隅，」他赞许地补了一句。
 
-一种掂量着的惊奇漫上了波利先生的脸。他觉得他必须*看*。是的，无论出什么事，他都必须*看*。
-
-「有事找帕森斯，先生。」他对曼斯菲尔德先生说完，急急弃了岗位，飞身穿过隔在当中的几个部门，待老板从街上进来时，人已在博尔顿（Bolton）床单布一堆货后各就各位。
-
-「你究竟自以为在拿那扇橱窗干什么，帕森斯？」加维斯先生开口道。
+他把一条胳膊搭上椅背，摆出个更舒服的姿势。他瞟了米丽亚姆一眼，她正懒懒地坐着出神，眼睛望着那些花。她身上还是那件旧衣裙，没来得及换；旧衣裙的蓝色调衬出了她皮肤里某种暖意；她的姿势把她那副偏瘦单薄的身子里但凡有的女人味都夸张了出来，又把她的扁平胸脯虚幻地衬圆了。一线细细的光落在她的侧脸上。午后满是要把人改头换面的阳光，孩子们在旁边的沙坑里吵吵嚷嚷地玩，游乐场边上别墅花园里几棵南欧紫荆开得正亮，整个地方处处点染着初夏的颜色。这一切都在波利先生心里，同米丽亚姆的身影融成了一片。
 
 ===Original===
+Her thoughts found speech. “One did ought to be happy in a shop,” she said with a note of unusual softness in her voice.
 
-Only the legs of Parsons and the lower part of his waistcoat and an intervening inch of shirt were visible. He was standing inside the window on the steps, hanging up the last strip of his background from the brass rail along the ceiling. Within, the Manchester shop window was cut off by a partition rather like the partition of an old-fashioned church pew from the general space of the shop. There was a panelled barrier, that is to say, with a little door like a pew door in it. Parsons’ face appeared, staring with round eyes at his employer.
-
-Mr. Garvace had to repeat his question.
-
-“Dressing it, Sir—on new lines.”
-
-“Come out of it,” said Mr. Garvace.
-
-Parsons stared, and Mr. Garvace had to repeat his command.
-
-Parsons, with a dazed expression, began to descend the steps slowly.
+It seemed to him that she was right. One did ought to be happy in a shop. Folly not to banish dreams that made one ache of townless woods and bracken tangles and red-haired linen-clad figures sitting in dappled sunshine upon grey and crumbling walls and looking queenly down on one with clear blue eyes. Cruel and foolish dreams they were, that ended in one’s being laughed at and made a mock of. There was no mockery here.
 
 ===Chinese===
+她的心思开了口。「人在铺子里，本该是快活的，」她说，嗓音里带了一丝少有的温柔。
 
-只看得见帕森斯的两条腿、马甲的下半截，还有当中隔着的一英寸衬衫。他正站在橱窗里面的梯凳上，把背景的最后一幅布条挂上沿天花板架的黄铜横杆。在里面，曼彻斯特部的橱窗同店铺的大空间之间，隔着一道隔障，颇像老式教堂座席的那道围板。也就是说，有一面镶板的围障，上头开着一扇小门，活像座席的门。帕森斯的脸探出来，圆睁双眼瞪着他的东家。
-
-加维斯先生只好把问题再问一遍。
-
-「正在陈列它呀，先生——照新路子陈列。」
-
-「从里头出来。」加维斯先生说。
-
-帕森斯瞪着眼，加维斯先生只好把命令再下一遍。
-
-帕森斯一脸茫然，慢慢开始往梯凳下挪。
+在他看来，她说得对。人在铺子里本该是快活的。不该再做那些叫人心口发酸的梦——梦见没有城镇的树林子、纠缠不清的蕨草、一个红头发穿亚麻衣裙的身影，坐在斑驳日光下灰色的残墙上，用清亮的蓝眼睛女王似的俯视着自己——把这样的梦赶走才是正理。那都是又残忍又愚蠢的梦，到头来落得叫人取笑、叫人作弄。这里可没有取笑。
 
 ===Original===
+“A shop’s such a respectable thing to be,” said Miriam thoughtfully.
 
-Mr. Garvace turned about. “Where’s Morrison? Morrison!”
+“*I* could be happy in a shop,” he said.
 
-Morrison appeared.
+His sense of effect made him pause.
 
-“Take this window over,” said Mr. Garvace pointing his bunch of fingers at Parsons. “Take all this muddle out and dress it properly.”
+“If I had the right company,” he added.
 
-Morrison advanced and hesitated.
-
-“I beg your pardon, Sir,” said Parsons with an immense politeness, “but this is *my* window.”
-
-“Take it all out,” said Mr. Garvace, turning away.
+She became very still.
 
 ===Chinese===
+「开铺子，是多体面的一桩身份啊，」米丽亚姆若有所思地说。
 
-加维斯先生转过身。「莫里森呢？莫里森！」
+「*我*在铺子里就能快活，」他说。
 
-莫里森出现了。
+他的效果感叫他顿了一顿。
 
-「把这扇橱窗接过去，」加维斯先生说话间，把那束手指指向帕森斯，「把这些乱七八糟统统搬出去，像样地摆一摆。」
+「要是有个合式的伴儿，」他补上一句。
 
-莫里森上前，又迟疑。
-
-「请您原谅，先生，」帕森斯以十二分的客气说，「可这是*我的*橱窗。」
-
-「统统搬出去。」加维斯先生说，转身要走。
+她变得纹丝不动。
 
 ===Original===
+Mr. Polly swerved a little from the conversational ice-run upon which he had embarked.
 
-Morrison advanced. Parsons shut the door with a click that arrested Mr. Garvace.
+“I’m not such a blooming Geezer,” he said, “as not to be able to sell goods a bit. One has to be nosy over one’s buying of course. But I shall do all right.”
 
-“Come out of that window,” he said. “You can’t dress it. If you want to play the fool with a window—”
+He stopped, and felt falling, falling through the aching silence that followed.
 
-“This window’s All Right,” said the genius in window dressing, and there was a little pause.
+“If you get the right company,” said Miriam.
 
-“Open the door and go right in,” said Mr. Garvace to Morrison.
-
-“You leave that door alone, Morrison,” said Parsons.
+“I shall get that all right.”
 
 ===Chinese===
+波利先生从他已经滑上去的那道交谈的冰道上，微微偏了偏方向。
 
-莫里森上前。帕森斯咔哒一声关上门，这一声把加维斯先生钉在了原地。
+「我还不是那么个该死的老古板，」他说，「连几件货都吆喝不出去。进货的时候当然得鼻子灵点儿。可我准保出不了岔子。」
 
-「从那扇橱窗里出来。」他说。「你不会摆。你要是想拿橱窗耍宝——」
+他停住了，感到自己在随之而来的、隐隐作痛的沉默里往下坠、往下坠。
 
-「这扇橱窗好端端的。」这位橱窗陈列界的天才说。接着是一小阵静默。
+「你要是找着合式的伴儿，」米丽亚姆说。
 
-「把门打开，径直进去。」加维斯先生对莫里森说。
-
-「你别碰那扇门，莫里森。」帕森斯说。
+「那个我准找得着。」
 
 ===Original===
+“You don’t mean you’ve got someone﻿—”
 
-Polly was no longer even trying to hide behind the stack of Bolton sheetings. He realised he was in the presence of forces too stupendous to heed him.
+He found himself plunging.
 
-“Get him out,” said Mr. Garvace.
+“I’ve got someone in my eye, this minute,” he said.
 
-Morrison seemed to be thinking out the ethics of his position. The idea of loyalty to his employer prevailed with him. He laid his hand on the door to open it; Parsons tried to disengage his hand. Mr. Garvace joined his effort to Morrison’s. Then the heart of Polly leapt and the world blazed up to wonder and splendour. Parsons disappeared behind the partition for a moment and reappeared instantly, gripping a thin cylinder of rolled huckaback. With this he smote at Morrison’s head. Morrison’s head ducked under the resounding impact, but he clung on and so did Mr. Garvace. The door came open, and then Mr. Garvace was staggering back, hand to head; his autocratic, his sacred baldness, smitten. Parsons was beyond all control—a strangeness, a marvel. Heaven knows how the artistic struggle had strained that richly endowed temperament. “Say I can’t dress a window, you thundering old Humbug,” he said, and hurled the huckaback at his master. He followed this up by hurling first a blanket, then an armful of silesia, then a window support out of the window into the shop. It leapt into Polly’s mind that Parsons hated his own effort and was glad to demolish it. For a crowded second Polly’s mind was concentrated upon Parsons, infuriated, active, like a figure of earthquake with its coat off, shying things headlong.
+“Elfrid!” she said, turning on him. “You don’t mean﻿—”
+
+Well, *did* he mean? “I do!” he said.
+
+“Not reely!” She clenched her hands to keep still.
 
 ===Chinese===
+「你该不是说，你已经有了人——」
 
-波利这会儿连往博尔顿床单布货堆后头藏都懒得装了。他意识到，眼前这些力量太过巨大，根本无暇理会他这号人。
+他发现自己正一头往下扎。
 
-「把他弄出来。」加维斯先生说。
+「这会儿，我眼里正有着一个人呢，」他说。
 
-莫里森像是在推敲自己处境的伦理。忠于东家的念头在他心里占了上风。他伸手搭上门要去开；帕森斯去掰他的手。加维斯先生也把自己的手劲加到了莫里森那边。这时波利的心一跳，整个世界轰然烧成了奇观与壮丽。帕森斯在隔板后一闪而没，随即立刻又出现，攥着一筒卷得细细的粗麻巾。他抡起它，照着莫里森的脑袋就是一家伙。莫里森的脑袋在响亮的一击底下一矮，可他仍死抓住不放，加维斯先生也照样抓住不放。门开了，接着加维斯先生便踉跄着往后退，一手捂头；他那专制的、神圣的秃顶，挨了敲。帕森斯已然全然失控——一桩奇景，一个奇迹。天知道这场艺术的搏斗把那副天资丰厚的性情绷到了什么田地。「说我不会摆橱窗，你这打雷的老骗子。」他说着，把那筒粗麻巾朝他的东家掷去。紧接着他又乘胜追击，先掷出一床毯子，再掷出一抱细斜纹布，又把一块橱窗托板从橱窗扔进了店堂。这念头在波利心里电光般一闪：帕森斯恨透了自己的这番心血，正巴不得亲手毁掉它。有一秒钟里印象挤挤挨挨，波利的心思全凝在帕森斯身上——他怒气冲天、身手飞快，像一尊脱了上衣的地震之神，把东西劈头盖脸地一路乱甩。
+「埃尔弗里德！」她霍地转向他。「你该不是说——」
+
+那么，他*究竟*是不是当真？「我愿意！」他说。
+
+「不是真的吧！」她攥紧双手，才没有动。
 
 ===Original===
+He took the conclusive step.
 
-Then he perceived the back of Mr. Garvace and heard his gubernatorial voice crying to no one in particular and everybody in general: “Get him out of the window. He’s mad. He’s dangerous. Get him out of the window.”
+“Well, you and me, Miriam, in a little shop﻿—with a cat and a canary﻿—” He tried too late to get back to a hypothetical note. “Just suppose it!”
 
-Then a crimson blanket was for a moment over the head of Mr. Garvace, and his voice, muffled for an instant, broke out into unwonted expletive.
+“You mean,” said Miriam, “you’re in love with me, Elfrid?”
 
-Then people had arrived from all parts of the Bazaar. Luck, the ledger clerk, blundered against Polly and said, “Help him!” Somerville from the silks vaulted the counter, and seized a chair by the back. Polly lost his head. He clawed at the Bolton sheeting before him, and if he could have detached a piece he would certainly have hit somebody with it. As it was he simply upset the pile. It fell away from Polly, and he had an impression of somebody squeaking as it went down. It was the sort of impression one disregards. The collapse of the pile of goods just sufficed to end his subconscious efforts to get something to hit somebody with, and his whole attention focussed itself upon the struggle in the window. For a splendid instant Parsons towered up over the active backs that clustered about the shop window door, an active whirl of gesture, tearing things down and throwing them, and then he went under. There was an instant’s furious struggle, a crash, a second crash and the crack of broken plate glass. Then a stillness and heavy breathing.
+What possible answer can a man give to such a question but “Yes!”
 
-Parsons was overpowered.…
+Regardless of the public park, the children in the sandpit and everyone, she bent forward and seized his shoulder and kissed him on the lips. Something lit up in Mr. Polly at the touch. He put an arm about her and kissed her back, and felt an irrevocable act was sealed. He had a curious feeling that it would be very satisfying to marry and have a wife﻿—only somehow he wished it wasn’t Miriam. Her lips were very pleasant to him, and the feel of her in his arm.
+
+They recoiled a little from each other and sat for a moment, flushed and awkwardly silent. His mind was altogether incapable of controlling its confusion.
 
 ===Chinese===
+他迈出了定局的一步。
 
-随后他看见加维斯先生的背影，听见他那总督般的嗓音冲着不是任何一个人、又是一切的人喊：「把他从橱窗里弄出来。他疯了。他危险。把他从橱窗里弄出来。」
+「那什么，你跟我，米丽亚姆，守着一爿小铺子——养一只猫一只金丝雀——」他想收回话头，改回假设的口吻，可惜迟了。「光是这么设想设想！」
 
-接着，一条猩红的毯子有一瞬间罩住了加维斯先生的头，他的声音闷了一瞬，随即迸出一串难得一闻的咒骂。
+「你的意思是，」米丽亚姆说，「你爱上我了，埃尔弗里德？」
 
-这时商场四面八方的人都赶到了。账簿员卢克（Luck）跌跌撞撞撞上波利，喊了声：「搭把手！」绸缎部的萨默维尔（Somerville）翻身跃过柜台，一把抓住一把椅子的椅背。波利慌了神。他朝面前的博尔顿床单布乱抓一气，若真能扯下一块来，他准会拿它砸人。结果他不过把整堆布扑倒了。布堆朝背离波利的方向倒下去，他有个印象：倒下去的当儿，有谁尖叫了一声。这种印象，人是只当没有的。货堆一塌，恰好终结了他潜意识里要找样东西砸什么人的努力，他的全部注意力便聚焦到橱窗里的搏斗上。有一瞬的辉煌：帕森斯在那群拥在橱窗小门前的活跃脊背上方高高耸起，一团飞旋的手势，扯下东西又扔出去，随后他就被压了下去。一瞬狂怒的挣扎，哗啦一声巨响，又一声巨响，还有厚玻璃板碎裂的脆响。然后是一片死寂和粗重的喘息。
+这样的一个问题，一个男人除了答一声「是！」，还能有什么别的答法？
 
-帕森斯被制住了。……
+她全不顾这是公共园地，不顾沙坑里的孩子们和所有的人，探身向前，一把抓住他的肩膀，吻在他的唇上。那触碰在波利先生身上点亮了什么。他伸出一条胳膊揽住她，回吻了她，感到一桩无可挽回的事就此封了印。他有一种奇怪的感觉：结了婚、有位太太，会是件十分称心的事——只是不知怎么，他但愿那不是米丽亚姆。她的唇让他觉得很愉快，她在他臂弯里的感觉也是。
+
+两人各自缩了缩，坐了片刻，红着脸，尴尬地无言。他的头脑全然驾驭不了自己那一团乱麻。
 
 ===Original===
+“I didn’t dream,” said Miriam, “you cared﻿—. Sometimes I thought it was Annie, sometimes Minnie﻿—”
 
-Polly, stepping over scattered pieces of Bolton sheeting, saw his transfigured friend with a dark cut, that was not at present bleeding, on the forehead, one arm held by Somerville and the other by Morrison.
+“Always liked you better than them,” said Mr. Polly.
 
-“You—you—you—you annoyed me,” said Parsons, sobbing for breath.
+“I loved you, Elfrid,” said Miriam, “since ever we met at your poor father’s funeral. Leastways I *would* have done, if I had thought. You didn’t seem to mean anything you said.
+
+“I *can’t* believe it!” she added.
+
+“Nor I,” said Mr. Polly.
 
 ===Chinese===
+「我做梦也没想到，」米丽亚姆说，「你把我放在心上——。有时候我以为是安妮，有时候又当是米妮——」
 
-波利跨过散落一地的博尔顿床单布，看见他那容光焕发的朋友，额头上有一道此刻尚未流血的乌黑口子，一条胳膊被萨默维尔攥着，另一条被莫里森攥着。
+「比起她们来，一向更喜欢你，」波利先生说。
 
-「你——你——你——你惹恼我了。」帕森斯说，喘得直抽气。
+「我爱你，埃尔弗里德，」米丽亚姆说，「打我们在你可怜爸爸的葬礼上头一回见面起。至少，我只要往这上头想一想，*本来*早就会爱的。只是你说的话，好像句句都不作数。
+
+「我*简直*不敢信！」她又说。
+
+「我也不敢，」波利先生说。
+
+===Original===
+“You mean to marry me and start that little shop﻿—”
+
+“Soon as ever I find it,” said Mr. Polly.
+
+“I had no more idea when I came out with you﻿—”
+
+“Nor me!”
+
+“It’s like a dream.”
+
+They said no more for a little while.
+
+“I got to pinch myself to think it’s real,” said Miriam. “What they’ll do without me at ’ome I can’t imagine. When I tell them﻿—”
+
+===Chinese===
+「你是说，你要娶我，开那爿小铺子——」
+
+「一找着就开，」波利先生说。
+
+「跟你出来的时候，我心里还一点谱都没有——」
+
+「我也没有！」
+
+「跟做梦一样。」
+
+有一小会儿，两人都没再说话。
+
+「我得掐掐自己，才敢信这是真的，」米丽亚姆说。「家里没了我会成什么样，我想不出来。等我跟他们说的时候——」
+
+===Original===
+For the life of him Mr. Polly could not tell whether he was fullest of tender anticipations or regretful panic.
+
+“Mother’s no good at managing﻿—not a bit. Annie don’t care for ’ouse work and Minnie’s got no ’ed for it. What they’ll do without me I can’t imagine.”
+
+“They’ll have to do without you,” said Mr. Polly, sticking to his guns.
+
+A clock in the town began striking.
+
+“Lor’!” said Miriam, “we shall miss Annie﻿—sitting ’ere and lovemaking!”
+
+===Chinese===
+波利先生怎么也说不清，自己心里满溢的究竟是温柔的憧憬，还是悔恨的惊惶。
+
+「妈不会当家——一点也不会。安妮不爱理家务，米妮又没那个头脑。家里没了我会成什么样，我想不出来。」
+
+「没了你，她们也只有照样过，」波利先生说，咬定青山不放松。
+
+镇上一座钟敲响了。
+
+「哎呀！」米丽亚姆说，「咱们要误了接安妮了——坐在这儿谈情说爱！」
+
+===Original===
+She rose and made as if to take Mr. Polly’s arm. But Mr. Polly felt that their condition must be nakedly exposed to the ridicule of the world by such a linking, and evaded her movement.
+
+Annie was already in sight before a flood of hesitation and terrors assailed Mr. Polly.
+
+“Don’t tell anyone yet a bit,” he said.
+
+“Only mother,” said Miriam firmly.
+
+===Chinese===
+她站起来，做出要挽波利先生胳膊的样子。可波利先生觉得，这么一挽，他们这副情形就等于赤条条摊给世人取笑了，便闪开了她的动作。
+
+安妮已经望得见了，这时一阵迟疑与恐惧的洪流才向波利先生袭来。
+
+「先谁也别告诉，缓一缓，」他说。
+
+「只告诉妈，」米丽亚姆斩钉截铁。
 
 ### III / 三
 
 ===Original===
-
-There are events that detach themselves from the general stream of occurrences and seem to partake of the nature of revelations. Such was this Parsons affair. It began by seeming grotesque; it ended disconcertingly. The fabric of Mr. Polly’s daily life was torn, and beneath it he discovered depths and terrors.
-
-Life was not altogether a lark.
-
-The calling in of a policeman seemed at the moment a pantomime touch. But when it became manifest that Mr. Garvace was in a fury of vindictiveness, the affair took on a different complexion. The way in which the policeman made a note of everything and aspirated nothing impressed the sensitive mind of Polly profoundly. Polly presently found himself straightening up ties to the refrain of: “’E then ’it you on the ’ed and—”
-
-In the dormitory that night Parsons had become heroic. He sat on the edge of the bed with his head bandaged, packing very slowly and insisting over and again: “He ought to have left my window alone, O’ Man. He didn’t ought to have touched my window.”
+Figures are the most shocking things in the world. The prettiest little squiggles of black﻿—looked at in the right light, and yet consider the blow they can give you upon the heart. You return from a little careless holiday abroad, and turn over the page of a newspaper, and against the name of that distant, vague-conceived railway in mortgages upon which you have embarked the bulk of your capital, you see instead of the familiar, persistent 95﻿–﻿6 (varying at most to 93 *ex. div.*) this slightly richer arrangement of marks: 76½﻿—78½.
 
 ===Chinese===
-
-有些事件会从万事的总流里分离出来，仿佛带上几分天启的性质。这桩帕森斯事件便是一例。它开场时显得荒诞，收场时却叫人心神不宁。波利先生日常生活的织物被撕开了，在底下，他发现了深渊和恐怖。
-
-生活并不全是一场嬉闹。
-
-当时把警察叫来，看着像哑剧里添的一笔。可等看清加维斯先生正处在复仇的狂怒之中，这事便换上了一副颜色。那警察事事笔记、却一个送气音也不发的做派，在波利敏感的心灵上印得极深。不多时，波利发觉自己正一支一支地理着领带，脑子里回环往复地响着那句叠句：「他接着就在你脑袋上敲了一记，接着——」
-
-当晚在宿舍里，帕森斯成了英雄。他头上缠着绷带坐在床沿，慢慢腾腾地收拾行李，一遍又一遍地坚持：「他本不该动我的橱窗，老伙计。他就压根儿不该碰我的橱窗。」
+数字是世上最骇人的东西。那么些顶秀气的小墨道道——换个妥当的光线看过去罢了，可是想想它们能照着你心口抡下的那一记。你从国外一场漫不经心的小假期回来，翻开报纸一页，在你那宗投了大半本钱去吃抵押债息的铁路名下——那条铁路远在天边、概念模糊——你没看见熟稔的、坚挺不破的 95–6（充其量除息（*ex. div.*）时落到 93），看见的是这么一套略微更丰润的记号：76½—78½。
 
 ===Original===
-
-Polly was to go to the police court in the morning as a witness. The terror of that ordeal almost overshadowed the tragic fact that Parsons was not only summoned for assault, but “swapped,” and packing his box. Polly knew himself well enough to know he would make a bad witness. He felt sure of one fact only, namely, that “’E then ’it ’im on the ’ed and—” All the rest danced about in his mind now, and how it would dance about on the morrow Heaven only knew. Would there be a cross-examination? Is it perjoocery to make a slip? People did sometimes perjuice themselves. Serious offence.
-
-Platt was doing his best to help Parsons, and inciting public opinion against Morrison. But Parsons would not hear of anything against Morrison. “He was all right, O’ Man—according to his lights,” said Parsons. “It isn’t him I complain of.”
-
-He speculated on the morrow. “I shall *’ave* to pay a fine,” he said. “No good trying to get out of it. It’s true I hit him. I hit him”—he paused and seemed to be seeking an exquisite accuracy. His voice sank to a confidential note;—“On the head—about here.”
-
-He answered the suggestion of a bright junior apprentice in a corner of the dormitory. “What’s the good of a cross summons?” he replied; “with old Corks, the chemist, and Mottishead, the house agent, and all that lot on the Bench? Humble Pie, that’s my meal tomorrow, O’ Man. Humble Pie.”
+It is like the opening of a pit just under your feet!
 
 ===Chinese===
-
-第二天早晨，波利要以证人身份上治安法庭。这一场的恐怖，几乎盖过了那件惨痛的事实：帕森斯不但因殴打罪被传唤，还被「卷了铺盖」，正在收拾箱子。波利对自知之明还是有的，深知自己会当个蹩脚证人。他只对一件事实有把握，即：「他接着就在他脑袋上敲了一记，接着——」其余一切此刻都在他脑子里团团打转，到了明天会转成什么光景，只有天知道。会不会有盘问？说走一嘴算不算「伪证罪」？（他把这个词念成了「危证罪」。）人有时候确实会「危证」了自己。罪过不轻。
-
-普拉特正尽力帮衬帕森斯，同时煽动舆论声讨莫里森。可帕森斯听不得半句对莫里森不利的话。「他没毛病，老伙计——各照各的良心行事罢了。」帕森斯说。「我抱怨的不是他。」
-
-他盘算着明天。「我*少不得*要交一笔罚金。」他说。「想赖也赖不掉。我确实打了他。我打了他」——他顿了顿，像是在寻找一种精确入微的措辞。他的声音沉成咬耳朵的调子；——「打在头上——大概在这儿。」
-
-他这是在回答宿舍角落里一个机灵鬼小学徒出的主意。「反递一张传票有什么用处？」他答道；「想想坐在审判席上的是谁——老科克斯（Corks）药剂师、房产经纪人莫蒂斯黑德（Mottishead），还有那一号人物的全体？赔罪馅饼，那才是我明天的饭食，老伙计。赔罪馅饼。」
+这就像你脚底下正正裂开了一口深坑！
 
 ===Original===
+So, too, Mr. Polly’s happy sense of limitless resources was obliterated suddenly by a vision of this tracery:
 
-Packing went on for a time.
+> “298”
 
-“But Lord! what a life it is!” said Parsons, giving his deep notes scope. “Ten-thirty-five a man trying to do his duty, mistaken perhaps, but trying his best; ten-forty—Ruined! Ruined!” He lifted his voice to a shout. “Ruined!” and dropped it to “Like an earthquake.”
+instead of the
 
-“Heated altaclation,” said Polly.
+> “350”
 
-“Like a blooming earthquake!” said Parsons, with the notes of a rising wind.
-
-He meditated gloomily upon his future and a colder chill invaded Polly’s mind. “Likely to get another crib, ain’t I—with assaulted the guvnor on my reference. I suppose, though, he won’t give me refs. Hard enough to get a crib at the best of times,” said Parsons.
+he had come to regard as the fixed symbol of his affluence.
 
 ===Chinese===
+同样地，波利先生那份财源无算的快乐感，也被下面这行字迹当头抹掉了：
 
-收拾行李又进行了一阵。
+> "298"
 
-「可是天哪！这过的是什么日子！」帕森斯说，放他那副低音出去撒欢。「十点三十五分，一个人还在恪尽职守，兴许有差错，可尽了全力；十点四十分——毁了！毁了！」他放声高喊。「毁了！」又把嗓音落下去：「像一场地震。」
+取代了那个
 
-「火热的『争震』。」波利说。（altaclation——他把「口角」altercation 一词念歪了。）
+> "350"
 
-「像一场盛开的大地震！」帕森斯说，嗓音里卷着渐起的风声。
-
-他阴沉沉地思虑起自己的前程，一阵更冷的寒意侵入了波利的心。「我这下家还好找吗，嗯？——荐书上写着『殴打过东家』。不过我料想，他多半压根儿不肯给我写荐书。年景顶好的时候，找口饭碗都够费劲的。」帕森斯说。
+——他早已把 350 当作自己富足的固定象征。
 
 ===Original===
+It gave him a disagreeable feeling about the diaphragm, akin in a remote degree to the sensation he had when the perfidy of the red-haired schoolgirl became plain to him. It made his brow moist.
 
-“You ought to go round with a show, O’ Man,” said Mr. Polly.
-
-Things were not so dreadful in the police court as Mr. Polly had expected. He was given a seat with other witnesses against the wall of the court, and after an interesting larceny case Parsons appeared and stood, not in the dock, but at the table.
-
-By that time Mr. Polly’s legs, which had been tucked up at first under his chair out of respect to the court, were extended straight before him and his hands in his trouser pockets.
-
-He was inventing names for the four magistrates on the bench, and had got to “the Grave and Reverend Signor with the palatial Boko,” when his thoughts were recalled to gravity by the sound of his name.
-
-He rose with alacrity and was fielded by an expert policeman from a brisk attempt to get into the vacant dock.
+“Going down a vortex!” he whispered.
 
 ===Chinese===
+这在他横膈膜一带激起一阵不痛快，隐隐约约近似于当年那个红头发女学生的背信在他面前水落石出时，他体验过的那阵感觉。它叫他额头洇出了汗。
 
-「你该随个戏班跑码头去，老伙计。」波利先生说。
-
-治安法庭里的光景，并不像波利先生预料的那样可怕。他同其他证人一起，被安置在法庭墙边的座位上；听完一桩引人入胜的盗窃案，帕森斯出庭了，站的不是被告席，而是那张案桌。
-
-到这时候，波利先生那两条起初出于对法庭的敬意缩在椅子底下的腿，早已笔直伸在了身前，两只手也插进了裤袋。
-
-他正给审判席上的四位治安推事起名字，已经起到了「庄重可敬、鼻若宫阙的老爷」，忽然听到自己的名字，思绪才被召回庄严里来。
-
-他一跃而起，劲头十足地就要钻进空着的被告席，被一名老练的警察像截球似的半路截了下来。
+「往漩涡底下沉哪！」他低声说。
 
 ===Original===
+By a characteristic feat of subtraction he decided that he must have spent sixty-two pounds.
 
-The clerk to the Justices repeated the oath with incredible rapidity.
+“Funererial baked meats,” he said, recalling possible items.
 
-“Right O,” said Mr. Polly, but quite respectfully, and kissed the book.
+The happy dream in which he had been living of long warm days, of open roads, of limitless unchecked hours, of infinite time to look about him, vanished like a thing enchanted. He was suddenly back in the hard old economic world, that exacts work, that limits range, that discourages phrasing and dispels laughter. He saw Wood Street and its fearful suspenses yawning beneath his feet.
 
-His evidence was simple and quite audible after one warning from the superintendent of police to “speak up.” He tried to put in a good word for Parsons by saying he was “naturally of a choleraic disposition,” but the start and the slow grin of enjoyment upon the face of the grave and Reverend Signor with the palatial Boko suggested that the word was not so good as he had thought it. The rest of the bench was frankly puzzled and there were hasty consultations.
-
-“You mean ’e ’as a ’ot temper,” said the presiding magistrate.
-
-“I mean ’e ’as a ’ot temper,” replied Polly, magically incapable of aspirates for the moment.
+And also he had promised to marry Miriam, and on the whole rather wanted to.
 
 ===Chinese===
+凭一场颇具个人风格的减法伟业，他断定自己准是花掉了六十二镑。
 
-治安官书记员以不可思议的飞快，把誓词念了一遍。
+「葬…礼上…的烤肉冷碟，」他念叨着，回想那些可能的名目。
 
-「好嘞。」波利先生说，语气却相当地恭敬，吻了《圣经》。
+他一直活着的那场好梦——长长的暖日、敞开的路、不受查点的小时辰、无限的时间供他四处张望——像中了魔法似的消散了。他猛然回到那个硬邦邦的老经济世界里：那世界逼索劳作、限定行程、劝阻文采、驱散欢笑。他看见伍德街和它那可怕的悬念，正在他脚下张开大口。
 
-他的证词很简单，经警长一句「说大声点」的提醒之后，也听得十分清楚。他想替帕森斯美言几句，便说帕森斯「天生一副霍乱性的脾气」，可是那位庄重可敬、鼻若宫阙的老爷先是吓了一跳，随即脸上慢慢绽开一朵心领神会的笑，这表明，这个词不如他原先想的那么妥帖。审判席上其余几位索性满脸困惑，赶忙凑头商议。
-
-「你是说，他脾气火爆。」审判长说。
-
-「我是说，他脾气火爆。」波利答道，这一刻变戏法似的一个送气音也发不出来了。
+况且他已经答应了娶米丽亚姆，而且总的说来，也相当愿意娶。
 
 ===Original===
+He was distraught at supper. Afterwards, when Mrs. Johnson had gone to bed with a slight headache, he opened a conversation with Johnson.
 
-“You don’t mean ’e ketches cholera.”
+“It’s about time, O’ Man, I saw about doing something,” he said. “Riding about and looking at shops, all very debonnairious, O’ Man, but it’s time I took one for keeps.”
 
-“I mean—he’s easily put out.”
+“What did I tell you?” said Johnson.
 
-“Then why can’t you say so?” said the presiding magistrate.
-
-Parsons was bound over.
+“How do you think that corner shop of yours will figure out?” Mr. Polly asked.
 
 ===Chinese===
+晚饭桌上他神思恍惚。饭后，约翰逊太太带着轻微的头疼睡下了，他跟约翰逊挑起了话头。
 
-「你总不是说他招上了霍乱。」
+「老伙计，也差不多到时候，我该张罗点正事了，」他说。「骑着车四处看铺子，是够潇洒自在的（debonnairious），老伙计，可我该定下一家，留着不撒手了。」
 
-「我是说——他容易上火。」
+「我早怎么跟你说的？」约翰逊说。
 
-「那你方才为什么不这么直说？」审判长说。
-
-帕森斯被谕令具结了事。
+「你说的那个拐角铺子，盘算下来能是个什么数？」波利先生问。
 
 ===Original===
+“You’re really meaning it?”
 
-He came for his luggage while everyone was in the shop, and Garvace would not let him invade the business to say goodbye. When Mr. Polly went upstairs for margarine and bread and tea, he slipped on into the dormitory at once to see what was happening further in the Parsons case. But Parsons had vanished. There was no Parsons, no trace of Parsons. His cubicle was swept and garnished. For the first time in his life Polly had a sense of irreparable loss.
+“If it’s a practable proposition, O’ Man. Assuming it’s practable. What’s your idea of the figures?”
 
-A minute or so after Platt dashed in.
+Johnson went to the chiffonier, got out a letter and tore off the back sheet. “Let’s figure it out,” he said with solemn satisfaction. “Let’s see the lowest you could do it on.”
 
-“Ugh!” he said, and then discovered Polly. Polly was leaning out of the window and did not look around. Platt went up to him.
+He squared himself to the task, and Mr. Polly sat beside him like a pupil, watching the evolution of the grey, distasteful figures that were to dispose of his little hoard.
 
-“He’s gone already,” said Platt. “Might have stopped to say goodbye to a chap.”
-
-There was a little pause before Polly replied. He thrust his finger into his mouth and gulped.
-
-“Bit on that beastly tooth of mine,” he said, still not looking at Platt. “It’s made my eyes water, something chronic. Anyone might think I’d been piping my eye, by the look of me.”
+“What running expenses have we got to provide for?” said Johnson, wetting his pencil. “Let’s have them first. Rent?﻿ ﻿…”
 
 ===Chinese===
+「你当真动了心？」
 
-趁大家都在店堂里，他回来取走了行李，加维斯不许他踏进店务重地道别。波利先生上楼去取人造黄油、面包和茶叶时，顺势接着溜进宿舍，要看看帕森斯案还有什么下文。可帕森斯已经无影无踪。没有帕森斯，没有帕森斯的一丝痕迹。他的小隔间已打扫干净、修饰停当。生平头一回，波利有了一种无可弥补的失落。
+「要是这买卖行…行得通，老伙计。姑且算它行得通。数目上你是怎么个算法？」
 
-一分钟刚过，普拉特冲了进来。
+约翰逊走到碗柜跟前，取出一封信，撕下背面一页。「咱们来把它算出来，」他说，带着庄重的满足。「看看你最低能在什么数上办成。」
 
-「呃！」他说，随即发现了波利。波利正探身窗外，没有回头。普拉特走到他跟前。
+他摆开架势投入这项工程，波利先生像个小学生似的坐在旁边，看着那一列灰色、败人胃口的数字一步步成形——正是它们，将处分掉他那小小的积蓄。
 
-「他已经走啦。」普拉特说。「也不停下跟哥们儿道个别。」
+「咱们得预备下哪些日常开销？」约翰逊说，舔湿了铅笔。「先算这个。房租？……」
 
-隔了一小会儿，波利才答话。他把手指塞进嘴里，咽了口唾沫。
+===Original===
+At the end of an hour of hideous speculations, Johnson decided: “It’s close. But you’ll have a chance.”
 
-「我那颗该死的牙又闹上了。」他说，仍旧不看普拉特。「疼得我眼泪直流，那股厉害劲儿没法提。瞧我这副模样，人家还当我在哭鼻子呢。」
+“M’m,” said Mr. Polly. “What more does a brave man want?”
+
+“One thing you can do quite easily. I’ve asked about it.”
+
+“What’s that, O’ Man?” said Mr. Polly.
+
+“Take the shop without the house above it.”
+
+“I suppose I might put my head in to mind it,” said Mr. Polly, “and get a job with my body.”
+
+===Chinese===
+一个钟头惨不忍睹的推算到了头，约翰逊拍板：「很紧。可你有机会。」
+
+「唔，」波利先生说。「一个勇敢的人还要什么呢？」
+
+「有一件事你轻而易举就能办到。我打听过了。」
+
+「什么事，老伙计？」波利先生说。
+
+「只盘铺面，不要顶上那套住屋。」
+
+「那我大概可以把脑袋搁进去看店，」波利先生说，「身子另找个差事挣钱。」
+
+===Original===
+“Not exactly that. But I thought you’d save a lot if you stayed on here﻿—being all alone as you are.”
+
+“Never thought of that, O’ Man,” said Mr. Polly, and reflected silently upon the needlessness of Miriam.
+
+“We were talking of eighty pounds for stock,” said Johnson. “Of course seventy-five is five pounds less, isn’t it? Not much else we can cut.”
+
+“No,” said Mr. Polly.
+
+===Chinese===
+「倒也不至于那样。不过我想，你要是照旧住在这儿——反正你孤身一个——能省下一大笔。」
+
+「这我倒没想到，老伙计，」波利先生说，随即默默思忖起来：米丽亚姆原属不必。
+
+「咱们先前说的是八十镑进货，」约翰逊说。「改成七十五，自然就省下五镑，是不是？再没什么别的可削了。」
+
+「没了，」波利先生说。
+
+===Original===
+“It’s very interesting, all this,” said Johnson, folding up the half sheet of paper and unfolding it. “I wish sometimes I had a business of my own instead of a fixed salary. You’ll have to keep books of course.”
+
+“One wants to know where one is.”
+
+“I should do it all by double entry,” said Johnson. “A little troublesome at first, but far the best in the end.”
+
+“Lemme see that paper,” said Mr. Polly, and took it with the feeling of a man who takes a nauseating medicine, and scrutinised his cousin’s neat figures with listless eyes.
+
+===Chinese===
+「这一套，真有意思，」约翰逊说着，把那半页纸折起来，又展开。「我有时也想，自己要有一份生意，而不是死薪水，该多好。你当然还得记账。」
+
+「人总得知道自己站在哪儿。」
+
+「我会一律用复式记账，」约翰逊说。「起头麻烦一点，到底还是这个最稳妥。」
+
+「让我瞧瞧那张纸，」波利先生说，接过来，带着一个服苦药的人的心情，用恹恹的眼睛细看他表兄那笔清清爽爽的数字。
+
+===Original===
+“Well,” said Johnson, rising and stretching. “Bed! Better sleep on it, O’ Man.”
+
+“Right O,” said Mr. Polly without moving, but indeed he could as well have slept upon a bed of thorns.
+
+He had a dreadful night. It was like the end of the annual holiday, only infinitely worse. It was like a newly arrived prisoner’s backward glance at the trees and heather through the prison gates. He had to go back to harness, and he was as fitted to go in harness as the ordinary domestic cat. All night, Fate, with the quiet complacency, and indeed at times the very face and gestures of Johnson, guided him towards that undesired establishment at the corner near the station. “Oh Lord!” he cried, “I’d rather go back to cribs. I *should* keep my money anyhow.” Fate never winced.
+
+===Chinese===
+「好了，」约翰逊起身伸了个懒腰。「睡吧！这件事搁一夜再定，老伙计。」
+
+「好嘞，」波利先生说，身子没动，可说实话，叫他睡荆棘床也不过如此了。
+
+他过了一夜糟糕透顶的夜。像一年一度的假期到了头，只是难上百倍。像新进监狱的犯人隔着狱门回望树木和石楠丛。他得回去套笼头了，而他天生配不上套笼头，就跟寻常的家猫配不上一样。一整夜，命运摆着一副安详自得的神气——有时干脆就是约翰逊的脸和手势——把他往车站附近那个拐角上的、他不想要的那份产业一步步引。「主啊！」他喊道，「我宁可回去端饭碗。钱*好歹*还能留在自己手里。」命运连眼皮也不眨一下。
+
+===Original===
+“Run away to sea,” whispered Mr. Polly, but he knew he wasn’t man enough.
+
+“Cut my blooming throat.”
+
+Some braver strain urged him to think of Miriam, and for a little while he lay still.﻿ ﻿…
+
+“Well, O’ Man?” said Johnson, when Mr. Polly came down to breakfast, and Mrs. Johnson looked up brightly. Mr. Polly had never felt breakfast so unattractive before.
+
+“Just a day or so more, O’ Man﻿—to turn it over in my mind,” he said.
+
+“You’ll get the place snapped up,” said Johnson.
+
+===Chinese===
+「逃到海上去，」波利先生悄声说，可他知道自己的胆量不够格。
+
+「割了我这条该死的喉咙倒干净。」
+
+某种更见胆气的心绪敦促他去想米丽亚姆，于是有一小会儿，他静静地躺着。……
+
+「怎么样，老伙计？」波利先生下楼来吃早饭时，约翰逊说；约翰逊太太满面春风地抬眼看来。波利先生从未觉得早饭如此倒过胃口。
+
+「再缓那么一天两天，老伙计——容我在心里翻个面，」他说。
+
+「那铺面要叫人捷足先登了，」约翰逊说。
+
+===Original===
+There were times in those last few days of coyness with his destiny when his engagement seemed the most negligible of circumstances, and times﻿—and these happened for the most part at nights after Mrs. Johnson had indulged everybody in a Welsh rarebit﻿—when it assumed so sinister and portentous an appearance as to make him think of suicide. And there were times too when he very distinctly desired to be married, now that the idea had got into his head, at any cost. Also he tried to recall all the circumstances of his proposal, time after time, and never quite succeeded in recalling what had brought the thing off. He went over to Stamton with a becoming frequency, and kissed all his cousins, and Miriam especially, a great deal, and found it very stirring and refreshing. They all appeared to know; and Minnie was tearful, but resigned. Mrs. Larkins met him, and indeed enveloped him, with unwonted warmth, and there was a big pot of household jam for tea. And he could not make up his mind to sign his name to anything about the shop, though it crawled nearer and nearer to him, though the project had materialised now to the extent of a draft agreement with the place for his signature indicated in pencil.
+
+===Chinese===
+在跟命运害的最后那几天羞里，有些时候，他的订婚像是诸事中最不足道的一桩；也有些时候——多半是在约翰逊太太请大家吃过威尔士干酪吐司之后夜里——它那副面目又凶险不祥到叫他想到自杀。也有些时候，既然这念头已经进了脑子，他又极其分明地想要成婚，不惜任何代价。他还一遍又一遍试图追忆求婚当时的全部情形，却始终没能完全回想起来，那件事究竟是怎么弄成的。他隔三差五往斯坦姆顿跑，跑得体面勤勉，把几位表妹挨个吻了个够，米丽亚姆尤其吻得多，觉得这事叫人心里激荡，又提神。她们看样子全知道了；米妮眼圈红红的，可是认了命。拉金斯太太迎住他——简直是把他整个裹住——带着难得的热乎劲儿，茶桌上还摆了一大罐家常果酱。至于铺子，他却怎么也下不了决心，在任何文书上签下自己的名字，虽说它一步一步朝他爬近，虽说这盘算如今已经落到了白纸黑字的地步：一份草拟的契约摆在那儿，铅笔标出了要他签名的地方。
+
+===Original===
+One morning, just after Mr. Johnson had gone to the station, Mr. Polly wheeled his bicycle out into the road, went up to his bedroom, packed his long white nightdress, a comb, and a toothbrush in a manner that was as offhand as he could make it, informed Mrs. Johnson, who was manifestly curious, that he was “off for a day or two to clear his head,” and fled forthright into the road, and mounting turned his wheel towards the tropics and the equator and the south coast of England, and indeed more particularly to where the little village of Fishbourne slumbers and sleeps.
+
+When he returned four days later, he astonished Johnson beyond measure by remarking so soon as the shop project was reopened:
+
+“I’ve took a little contraption at Fishbourne, O’ Man, that I fancy suits me better.”
+
+He paused, and then added in a manner, if possible, even more offhand:
+
+“Oh! and I’m going to have a bit of a nuptial over at Stamton with one of the Larkins cousins.”
+
+===Chinese===
+一天早晨，约翰逊先生刚出门去车站，波利先生就把自行车推到路上，回身上楼进卧室，收拾起他那件白色长睡衣、一把梳子、一把牙刷，收拾得要多漫不经心有多漫不经心，然后告诉那位明摆着一肚子好奇的约翰逊太太，说他「要出去一两天，清一清脑子」，便一头逃到路上，跨上车，把车头朝向热带、赤道和英格兰南岸——说得更准些，朝向菲什伯恩（Fishbourne）那座打着盹酣睡的小村子。
+
+四天后他回来了，铺子的话头刚一重新提起，他一句话就把约翰逊惊得非同小可：
+
+「我在菲什伯恩盘下了个小门脸儿，老伙计，我瞧着它更合我的式。」
+
+他顿了顿，又补了一句，那口吻若是可能，比刚才更漫不经心：
+
+「哦！对了，我还要在斯坦姆顿办桩小小的婚事，娶一位拉金斯家的表妹。」
+
+===Original===
+“Nuptial!” said Johnson.
+
+“Wedding bells, O’ Man. Benedictine collapse.”
+
+On the whole Johnson showed great self-control. “It’s your own affair, O’ Man,” he said, when things had been more clearly explained, “and I hope you won’t feel sorry when it’s too late.”
+
+But Mrs. Johnson was first of all angrily silent, and then reproachful. “I don’t see what we’ve done to be made fools of like this,” she said. “After all the trouble we’ve ’ad to make you comfortable and see after you. Out late and sitting up and everything. And then you go off as sly as sly without a word, and get a shop behind our backs as though you thought we meant to steal your money. I ’aven’t patience with such deceitfulness, and I didn’t think it of you, Elfrid. And now the letting season’s ’arf gone by, and what I shall do with that room of yours I’ve no idea. Frank is frank, and fair play fair play; so *I* was told any’ow when I was a girl. Just as long as it suits you to stay ’ere you stay ’ere, and then it’s off and no thank you whether we like it or not. Johnson’s too easy with you. ’E sits there and doesn’t say a word, and night after night ’e’s been addin’ and thinkin’ for you, instead of seeing to his own affairs﻿—”
+
+She paused for breath.
+
+“Unfortunate amoor,” said Mr. Polly, apologetically and indistinctly. “Didn’t expect it myself.”
+
+===Chinese===
+「婚事！」约翰逊说。
+
+「婚礼钟声敲，老伙计。光棍生涯全盘崩塌。」
+
+总的说来，约翰逊表现出了极大的自制。「这是你自己的事，老伙计，」等事情解释得比较清楚了，他说，「但愿你到时候别后悔，悔之晚矣。」
+
+可约翰逊太太先是气得一言不发，接着便数落开了。「我不明白我们做了什么，要这样被当猴耍，」她说。「我们费了多大的事，把你伺候舒坦，处处照应你。熬更守夜，什么没操心过。结果你倒好，鬼鬼祟祟一个字不留，说走就走，背着我们把铺子盘了，好像当我们是要偷你的钱似的。这种鬼鬼祟祟我可爱不了，埃尔弗里德，我真没想到你会来这一套。如今出租的旺季都过去一半了，你那间屋子叫我拿它怎么办，我一点主意没有。坦白就是坦白，公道就是公道；我当姑娘的时候，人家横竖就是这么教我的。这儿住得称你的意，你就一直住着；哪天不称意了，抬腿就走，谢也不道一声，随我们乐意不乐意。约翰逊就是太由着你了。他往那儿一坐，一言不发，一夜一夜地替你加呀算呀琢磨呀，自己的正经营生反倒丢在脑后——」
+
+她停下来换气。
+
+「不幸的恋…恋爱事件，」波利先生抱歉地、含含糊糊地说。「我自己也没料到。」
+
+### IV / 四
+
+===Original===
+Mr. Polly’s marriage followed with a certain inevitableness.
+
+He tried to assure himself that he was acting upon his own forceful initiative, but at the back of his mind was the completest realisation of his powerlessness to resist the gigantic social forces he had set in motion. He had got to marry under the will of society, even as in times past it has been appointed for other sunny souls under the will of society that they should be led out by serious and unavoidable fellow-creatures and ceremoniously drowned or burnt or hung. He would have preferred infinitely a more observant and less conspicuous role, but the choice was no longer open to him. He did his best to play his part, and he procured some particularly neat check trousers to do it in. The rest of his costume, except for some bright yellow gloves, a grey and blue mixture tie, and that the broad crape hatband was changed for a livelier piece of silk, were the things he had worn at the funeral of his father. So nearly akin are human joy and sorrow.
+
+===Chinese===
+波利先生的婚事，以一种注定的必然随之而来。
+
+他努力让自己相信，他是凭着自家的魄力与主动在行事；可在他心底，对另一件事却看得再透彻不过：他已无力抵御自己发动起来的那股庞大的社会势力。他必须依着社会的意志成婚，正如古往今来，另一些阳光灿烂的灵魂也曾依着社会的意志，被一脸严肃、不容分说的同类领出去，隆而重之地淹死、烧死或绞死。他本来千肯万肯，要挑一个不那么惹眼、多几分眼观六路的角色，可这选择早已不对他开放了。他尽了力扮演自己的角色，还特地置办了一条格外体面的格子裤来扮。行头里的其余部分——除去一双鲜黄的手套、一条灰蓝混色的领带，以及黑纱帽箍换成了一条鲜亮些的丝带——都是他在父亲葬礼上穿戴过的那些。人间的欢乐与哀伤，血缘就是这样的近。
+
+===Original===
+The Larkins sisters had done wonders with grey sateen. The idea of orange blossom and white veils had been abandoned reluctantly on account of the expense of cabs. A novelette in which the heroine had stood at the altar in “a modest going-away dress” had materially assisted this decision. Miriam was frankly tearful, and so indeed was Annie, but with laughter as well to carry it off. Mr. Polly heard Annie say something vague about never getting a chance because of Miriam always sticking about at home like a cat at a mouse-hole, that became, as people say, food for thought. Mrs. Larkins was from the first flushed, garrulous, and wet and smeared by copious weeping; an incredibly soaked and crumpled and used-up pocket handkerchief never left the clutch of her plump red hand. “Goo’ girls, all of them,” she kept on saying in a tremulous voice; “such-goo-goo-goo-girls!” She wetted Mr. Polly dreadfully when she kissed him. Her emotion affected the buttons down the back of her bodice, and almost the last filial duty Miriam did before entering on her new life was to close that gaping orifice for the eleventh time. Her bonnet was small and ill-balanced, black adorned with red roses, and first it got over her right eye until Annie told her of it, and then she pushed it over her left eye and looked ferocious for a space, and after that baptismal kissing of Mr. Polly the delicate millinery took fright and climbed right up to the back part of her head and hung on there by a pin, and flapped piteously at all the larger waves of emotion that filled the gathering. Mr. Polly became more and more aware of that bonnet as time went on, until he felt for it like a thing alive. Towards the end it had yawning fits.
+
+The company did not include Mrs. Johnson, but Johnson came with a manifest surreptitiousness and backed against walls and watched Mr. Polly with doubt and speculation in his large grey eyes and whistled noiselessly and doubtful on the edge of things. He was, so to speak, to be best man, *sotto voce*. A sprinkling of girls in gay hats from Miriam’s place of business appeared in church, great nudgers all of them, but only two came on afterwards to the house. Mrs. Punt brought her son with his ever-widening mind, it was his first wedding, and a Larkins uncle, a Mr. Voules, a licenced victualler, very kindly drove over in a gig from Sommershill with a plump, well-dressed wife to give the bride away. One or two total strangers drifted into the church and sat down observantly far away.
+
+===Chinese===
+拉金斯家的姐妹俩用灰棉缎创造了奇迹。橙花配白头纱的主意忍痛打消了，为的是马车的开销。一本女主角「穿一身朴素的离家装（going-away dress）」立在圣坛前的廉价小说，对这一决断起了实质性的推动。米丽亚姆毫不掩饰地泪汪汪，安妮其实也是，只是拿笑声把眼泪架了过去。波利先生听见安妮含含糊糊说了些什么，怨自己从来捞不着机会，都怪米丽亚姆总像守着鼠洞的猫似的缩在家里——这话后来成了人们所谓的精神食粮。拉金斯太太从头到尾红光满面、絮絮叨叨，叫滔滔泪水浸得湿漉漉、糊塌塌；一块湿得叫人难以置信、皱得不成模样、用到头的手绢，从没离开过她那只红胖手的紧攥。「好闺女，个个都是，」她翻来覆去用发颤的声音说；「多—好—好—好的闺女哪！」她吻波利先生的时候，把他弄得湿淋淋不堪。她的激动波及了胸衣后背的一排扣子，米丽亚姆步入新生活之前尽的最后一份孝道，差不多就是把那道张开的口子第十一次合拢。她的软帽小而失衡，黑色缀红玫瑰；起先歪到右眼上，直到安妮提醒了她，随后又让她推到了左眼上，横眉立目了一阵；而在那次给波利先生的洗礼式的亲吻之后，那顶娇弱的帽子受了惊，径直爬上她的后脑勺，靠一根别针挂在那里，在满场一阵大过一阵的感情波澜里可怜巴巴地扑扇。波利先生对那顶帽子的意识越来越重，到后来，他对它的感觉就像对一件活物。临了，它一阵一阵打起了哈欠。
+
+宾客中没有约翰逊太太，可约翰逊来了，带着一股遮掩不住的鬼祟，贴着墙根，一双灰色大眼睛含着疑虑和揣度望着波利先生，在人群边上无声而迟疑地吹着口哨。可以这么说，他是伴郎，*压着嗓门*的伴郎（*sotto voce*）。米丽亚姆做工那家铺子撒了一把戴花帽的姑娘进教堂来，个个都是捅人的好手，不过随后跟进家门的只有两位。庞特太太（Mrs. Punt）带着她那位心胸不断开阔的儿子来了，这是他头一回参加婚礼；还有一位拉金斯家的舅舅，沃尔斯先生（Mr. Voules），持照酒馆老板，极和善地从萨默希尔（Sommershill）赶着双轮轻马车过来，带着一位衣着讲究的胖太太，代新娘的父亲把她交出去。一两个全然的生人漂进教堂，在老远的地方观礼似的坐下。
+
+===Original===
+This sprinkling of people seemed only to enhance the cool brown emptiness of the church, the rows and rows of empty pews, disengaged prayerbooks and abandoned hassocks. It had the effect of a preposterous misfit. Johnson consulted with a thin-legged, short-skirted verger about the disposition of the party. The officiating clergy appeared distantly in the doorway of the vestry, putting on his surplice, and relapsed into a contemplative cheek-scratching that was manifestly habitual. Before the bride arrived Mr. Polly’s sense of the church found an outlet in whispered criticisms of ecclesiastical architecture with Johnson. “Early Norman arches, eh?” he said, “or Perpendicular.”
+
+“Can’t say,” said Johnson.
+
+“Telessated pavements, all right.”
+
+“It’s well laid anyhow.”
+
+“Can’t say I admire the altar. Scrappy rather with those flowers.”
+
+He coughed behind his hand and cleared his throat. At the back of his mind he was speculating whether flight at this eleventh hour would be criminal or merely reprehensible bad taste. A murmur from the nudgers announced the arrival of the bridal party.
+
+===Chinese===
+这一小撮人，似乎反倒把教堂那阴凉的棕色空虚衬托得更满——一排排空荡荡的长椅，闲置的祈祷书和遭弃的跪垫。整个儿是一幅荒唐的不合身。约翰逊同一位细腿短裙的教堂司事商量宾主的座次布局。主礼的教区牧师远远出现在法衣室门口，正往身上套白色法衣，随后陷入一种显然已成习惯的沉思式的挠腮。新娘到来之前，波利先生对教堂的感受，在跟约翰逊咬耳朵品评教会建筑上找到了出口。「早期诺曼式的拱，呃？」他说，「还是垂直式的。」
+
+「说不好，」约翰逊说。
+
+「嵌…嵌花地砖，没得说。」
+
+「反正铺得平整。」
+
+「祭坛我欣赏不来。配那些花，显得零零碎碎。」
+
+他用手背咳了一声，清了清嗓子。在他心底，他正盘算：这最后关头逃跑，算刑事犯罪呢，还是仅仅算招人谴责的坏品位。捅人族的一阵嘁嘁喳喳，宣告了新娘一行的到来。
+
+===Original===
+The little procession from a remote door became one of the enduring memories of Mr. Polly’s life. The little verger had bustled to meet it, and arrange it according to tradition and morality. In spite of Mrs. Larkins’ “Don’t take her from me yet!” he made Miriam go first with Mr. Voules, the bridesmaids followed and then himself hopelessly unable to disentangle himself from the whispering maternal anguish of Mrs. Larkins. Mrs. Voules, a compact, rounded woman with a square, expressionless face, imperturbable dignity, and a dress of considerable fashion, completed the procession.
+
+Mr. Polly’s eye fell first upon the bride; the sight of her filled him with a curious stir of emotion. Alarm, desire, affection, respect﻿—and a queer element of reluctant dislike all played their part in that complex eddy. The grey dress made her a stranger to him, made her stiff and commonplace, she was not even the rather drooping form that had caught his facile sense of beauty when he had proposed to her in the Recreation Ground. There was something too that did not please him in the angle of her hat, it was indeed an ill-conceived hat with large aimless rosettes of pink and grey. Then his mind passed to Mrs. Larkins and the bonnet that was to gain such a hold upon him; it seemed to be flag-signalling as she advanced, and to the two eager, unrefined sisters he was acquiring.
+
+===Chinese===
+从远处那扇门里出来的这支小小行列，成了波利先生毕生难忘的记忆之一。小个子司事一路小跑迎上去，按传统与道德把它编排就绪。尽管拉金斯太太喊着「先别把她从我身边抢走！」，他还是让米丽亚姆同沃尔斯先生走在头里，女傧相们跟上，再后头是他自己——怎么也解不开拉金斯太太那母亲式的切切低语的缠缚。沃尔斯太太压阵；她是个敦实滚圆的女人，一张方面孔毫无表情，气度宠辱不惊，一身衣裳颇有派头。
+
+波利先生的目光先落在新娘身上；那景象叫他心里涌起一阵说不清的激荡。惊惶、欲望、怜爱、敬意——还有一丝不情愿的嫌恶，都在那团涡流里各就各位。那身灰裙子把她变成了个陌生人，叫她僵硬、平庸；就连在游乐场上吸引过他那双轻信的审美眼的那个多少垂着头的影儿，也不是眼前这一个。她帽子的角度也有他不乐意的地方；那实在是一顶构想失当的帽子，缀着几团漫无目的的粉灰玫瑰结。随后他的心思转到拉金斯太太和那顶即将攫住他的软帽上；它随着她行进，简直像在打旗语；又转到他正在娶进门的那两个急切、粗糙的妹妹身上。
+
+===Original===
+A freak of fancy set him wondering where and when in the future a beautiful girl with red hair might march along some splendid aisle. Never mind! He became aware of Mr. Voules.
+
+He became aware of Mr. Voules as a watchful, blue eye of intense forcefulness. It was the eye of a man who has got hold of a situation. He was a fat, short, red-faced man clad in a tight-fitting tail coat of black and white check with a coquettish bow tie under the lowest of a number of crisp little red chins. He held the bride under his arm with an air of invincible championship, and his free arm flourished a grey top hat of an equestrian type. Mr. Polly instantly learnt from the eye that Mr. Voules knew all about his longing for flight. Its azure pupil glowed with disciplined resolution. It said: “I’ve come to give this girl away, and give her away I will. I’m here now and things have to go on all right. So don’t think of it any more”﻿—and Mr. Polly didn’t. A faint phantom of a certain “lill’ dog” that had hovered just beneath the threshold of consciousness vanished into black impossibility. Until the conclusive moment of the service was attained the eye of Mr. Voules watched Mr. Polly relentlessly, and then instantly he relieved guard, and blew his nose into a voluminous and richly patterned handkerchief, and sighed and looked round for the approval and sympathy of Mrs. Voules, and nodded to her brightly like one who has always foretold a successful issue to things. Mr. Polly felt then like a marionette that has just dropped off its wire. But it was long before that release arrived.
+
+===Chinese===
+一阵想象的顽念叫他忽然好奇：将来会在何处、何年，有一位红头发的美丽姑娘，款款走过某条辉煌的教堂侧廊。管它呢！他意识到了沃尔斯先生。
+
+他意识到沃尔斯先生，是意识到一只警觉的、蓝得势不可当的眼睛。那是一个已经掌控住了局面的人的眼睛。他是个矮胖的红脸汉子，裹在一件黑白格子的紧身燕尾服里，层层叠叠好几圈酥脆的小红下巴底下，打着个卖弄风情的蝴蝶结。他把新娘夹在腋下，一副无敌主盟者的气派，那条闲着的手臂挥着一项骑师式的灰色大礼帽。波利先生当场从那只眼睛里读懂了：他一心想跑的念头，沃尔斯先生全知道。它湛蓝的瞳孔里燃着训练有素的决心。它说：「我是来把这姑娘嫁出去的，嫁我就一定嫁到底。如今有我在场，事情就得顺顺当当。所以休再想了」——于是波利先生不想了。某一头「小—狗」的淡淡幽灵，原本盘踞在他意识门槛下面，此刻消散进了漆黑的不可能里。直到婚礼仪式大功告成的时刻到来之前，沃尔斯先生的眼睛毫不容情地盯住波利先生；一到时刻，他立即换岗下哨，往一方花纹繁富的大手帕里擤了鼻子，叹口气，环顾四周寻求沃尔斯太太的赞许与共鸣，还朝她精神抖擞地点头，像一位从来就把事事都预言成真的人。那一刻的波利先生，觉得自己像一只刚从提线上掉下来的提线木偶。可那解脱，还早着呢才等得到。
+
+===Original===
+He became aware of Miriam breathing close to him.
+
+“Hullo!” he said, and feeling that was clumsy and would meet the eye’s disapproval: “Grey dress﻿—suits you no end.”
+
+Miriam’s eyes shone under her hat-brim.
+
+“Not reely!” she whispered.
+
+“You’re all right,” he said with the feeling of observation and criticism stiffening his lips. He cleared his throat.
+
+The verger’s hand pushed at him from behind. Someone was driving Miriam towards the altar rail and the clergyman. “We’re in for it,” said Mr. Polly to her sympathetically. “Where? Here? Right O.” He was interested for a moment or so in something indescribably habitual in the clergyman’s pose. What a lot of weddings he must have seen! Sick he must be of them!
+
+===Chinese===
+他察觉米丽亚姆正贴着他呼吸。
+
+「喂！」他说，随即觉得这一声笨拙，怕那只眼睛不答应，便又道：「灰裙子——再合你不过了。」
+
+米丽亚姆的眼睛在帽檐下亮着。
+
+「不是真的吧！」她悄声说。
+
+「你很好，」他说，一种被人打量、被人挑剔的感觉僵住了他的嘴唇。他清了清嗓子。
+
+司事的手从背后推他。有什么力量正把米丽亚姆往祭坛栏杆和牧师跟前送。「咱们这就豁出去啦，」波利先生体己地对她说。「哪儿？这儿？好嘞。」牧师那副姿势里某种说不出的职业习惯，叫他又感兴趣了一小会儿。他这辈子该见过多少场婚礼啊！准是腻透了！
+
+===Original===
+“Don’t let your attention wander,” said the eye.
+
+“Got the ring?” whispered Johnson.
+
+“Pawned it yesterday,” answered Mr. Polly and then had a dreadful moment under that pitiless scrutiny while he felt in the wrong waistcoat pocket.﻿ ﻿…
+
+The officiating clergy sighed deeply, began, and married them wearily and without any hitch.
+
+“*D’b’loved, we gath’d ’gether sight o’ Gard ’n face this con’gation join ’gather Man, Worn’ Holy Mat’my which is on’bl state stooted by Gard in times man’s innocency.﻿ ﻿…*”
+
+===Chinese===
+「不许走神，」那只眼睛说。
+
+「戒指带着呢？」约翰逊咬耳朵。
+
+「昨天当掉了，」波利先生答道，随即在那道毫不留情的逼视下过了一阵可怕的时光，一只手在摸错了的背心口袋里掏。……
+
+主礼牧师深深叹了口气，开了腔，倦倦地把他们嫁娶完毕，无一磕绊。
+
+「*亲…爱的，咱们…聚…齐…上…帝…跟前、当着…会众…面，把…这男人、这女…人…结…合于圣…婚…姻；这婚…姻是体…面的…制度，是上…帝在…人…还…清白…的年月…里设…立的。……*」
+
+===Original===
+Mr. Polly’s thoughts wandered wide and far, and once again something like a cold hand touched his heart, and he saw a sweet face in sunshine under the shadow of trees.
+
+Someone was nudging him. It was Johnson’s finger diverted his eyes to the crucial place in the prayerbook to which they had come.
+
+“Wiltou lover, cumfer, oner, keeper sickness and health.﻿ ﻿…”
+
+“Say ‘I will.’ ”
+
+Mr. Polly moistened his lips. “I will,” he said hoarsely.
+
+Miriam, nearly inaudible, answered some similar demand.
+
+===Chinese===
+波利先生的思绪飘得很远很广；又有什么像一只冰冷的手似的碰了碰他的心，他看见树影底下一张沐着阳光的甜脸。
+
+有人在捅他。是约翰逊的一根手指，把他的眼睛拨到祈祷书里他们已然行到的那处要害上。
+
+「*你…愿…爱…她、安…慰…她、尊…敬…她、守…护…她，病…里健…康…里。……*」
+
+「说『我愿意』。」
+
+波利先生润了润嘴唇。「我愿意，」他声音沙哑地说。
+
+米丽亚姆几不可闻地应了一声差不多的问话。
+
+===Original===
+Then the clergyman said: “Who gifs Worn married to this man?”
+
+“Well, *I’m* doing that,” said Mr. Voules in a refreshingly full voice and looking round the church. “You see, me and Martha Larkins being cousins﻿—”
+
+He was silenced by the clergyman’s rapid grip directing the exchange of hands.
+
+“Pete arf me,” said the clergyman to Mr. Polly. “Take thee Mirum wed wife﻿—”
+
+“Take thee Mirum wed’ wife,” said Mr. Polly.
+
+===Chinese===
+随后牧师说：「谁…把…这女…人…嫁…给…这男…人？」
+
+「这个嘛，*我*正干着呢，」沃尔斯先生说，嗓音饱满得叫人一振，一面环顾教堂。「你们瞧，我玛莎·拉金斯是嫡亲表——」
+
+牧师手疾眼快一把引导两只手交换，把他这话掐掉了。
+
+「跟…我念，」牧师对波利先生说。「我…娶…你米丽…亚姆…做…婚…妻——」
+
+「我…娶你米丽…亚姆…做…婚…妻，」波利先生说。
+
+===Original===
+“Have hold this day ford.”
+
+“Have hold this day ford.”
+
+“Betworse, richpoo’﻿—”
+
+“Bet worsh, richpoo’.﻿ ﻿…”
+
+Then came Miriam’s turn.
+
+===Chinese===
+「从…今…往…后，持…有…相…守。」
+
+「从…今…往…后，持…有…相…守。」
+
+「好…里坏…里，富…里穷…里——」
+
+「好…里坏…里，穷…里富…里。……」
+
+然后轮到米丽亚姆。
+
+===Original===
+“Lego hands,” said the clergyman; “got the ring? No! On the book. So! Here! Pete arf me, ‘withis ring Ivy wed.’ ”
+
+“Withis ring Ivy wed﻿—”
+
+So it went on, blurred and hurried, like the momentary vision of an utterly beautiful thing seen through the smoke of a passing train.﻿ ﻿…
+
+===Chinese===
+「松…手，」牧师说；「戒…指呢？没…有！放…书上。对！这儿！跟…我念：『用…这…戒…指，我…娶…你。』」
+
+「用…这…戒…指，我…娶…你——」
+
+就这么进行下去，模糊而仓促，像一列驶过的火车的烟气里，一件绝美之物转瞬即逝的一瞥。……
+
+===Original===
+“Now, my boy,” said Mr. Voules at last, gripping Mr. Polly’s elbow tightly, “you’ve got to sign the registry, and there you are! Done!”
+
+Before him stood Miriam, a little stiffly, the hat with a slight rake across her forehead, and a kind of questioning hesitation in her face. Mr. Voules urged him past her.
+
+It was astounding. She was his wife!
+
+And for some reason Miriam and Mrs. Larkins were sobbing, and Annie was looking grave. Hadn’t they after all wanted him to marry her? Because if that was the case﻿—!
+
+He became aware for the first time of the presence of Uncle Pentstemon in the background, but approaching, wearing a tie of a light mineral blue colour, and grinning and sucking enigmatically and judiciously round his principal tooth.
+
+===Chinese===
+「好了，小伙子，」沃尔斯先生终于开口，紧紧攥住波利先生的胳膊肘，「你还得在登记簿上签个字，然后——齐了！办成了！」
+
+米丽亚姆站在他跟前，身子微微发僵，帽子斜斜压过额头一点，脸上带着一种探询的迟疑。沃尔斯先生催他从她身边挤过去。
+
+真叫人惊异。她是他太太了！
+
+也不知怎么，米丽亚姆和拉金斯太太都在抽泣，安妮一脸正色。说到底，她们原先不正是想要他娶她吗？因为要是那样的话——！
+
+他头一回察觉到背景里彭斯特蒙舅舅（Uncle Pentstemon）的存在——正在走近来，脖子上系着一条浅矿物蓝的领带，咧着嘴，围着他那颗主牙，玄奥而审慎地嘬着。
+
+### V / 五
+
+===Original===
+It was in the vestry that the force of Mr. Voules’ personality began to show at its true value. He seemed to open out and spread over things directly the restraints of the ceremony were at an end.
+
+“Everything,” he said to the clergyman, “excellent.” He also shook hands with Mrs. Larkins, who clung to him for a space, and kissed Miriam on the cheek. “First kiss for me,” he said, “anyhow.”
+
+He led Mr. Polly to the register by the arm, and then got chairs for Mrs. Larkins and his wife. He then turned on Miriam. “Now, young people,” he said. “One! or *I* shall again.”
+
+===Chinese===
+是在法衣室里，沃尔斯先生人格的威力才开始显出它真正的成色。仪式的拘束一解除，他仿佛就舒张开来，漫过了万事万物。
+
+「样样，」他对牧师说，「都好极了。」他又同拉金斯太太握了手——太太攀着他缠了好一阵——又吻了米丽亚姆的脸颊。「头一个吻归我，」他说，「怎么都得归我。」
+
+他挽着胳膊把波利先生领到登记簿前，又给拉金斯太太和自己太太搬了椅子。随后他朝米丽亚姆转过身来。「来吧，年轻人，」他说。「亲一个！不然*我*可要再亲了。」
+
+===Original===
+“That’s right!” said Mr. Voules. “Same again, Miss.”
+
+Mr. Polly was overcome with modest confusion, and turning, found a refuge from this publicity in the arms of Mrs. Larkins. Then in a state of profuse moisture he was assaulted and kissed by Annie and Minnie, who were immediately kissed upon some indistinctly stated grounds by Mr. Voules, who then kissed the entirely impassive Mrs. Voules and smacked his lips and remarked: “Home again safe and sound!” Then with a strange harrowing cry Mrs. Larkins seized upon and bedewed Miriam with kisses, Annie and Minnie kissed each other, and Johnson went abruptly to the door of the vestry and stared into the church﻿—no doubt with ideas of sanctuary in his mind. “Like a bit of a kiss round sometimes,” said Mr. Voules, and made a kind of hissing noise with his teeth, and suddenly smacked his hands together with great éclat several times. Meanwhile the clergyman scratched his cheek with one hand and fiddled the pen with the other and the verger coughed protestingly.
+
+“The dog cart’s just outside,” said Mr. Voules. “No walking home today for the bride, Mam.”
+
+===Chinese===
+「这就对了！」沃尔斯先生说。「照方抓药，再来一个，小姐。」
+
+波利先生叫这份腼腆的慌乱压倒了，一转身，逃进拉金斯太太的怀抱里避这场公众围观。随后他顶着一身湿，又挨了安妮和米妮的一顿搂亲；这两位紧接着又被沃尔斯先生以某种语焉不详的理由亲吻了一通；沃尔斯先生接着又吻了全然不动声色的沃尔斯太太，咂咂嘴，宣布：「平安抵家，毫发无伤！」随后拉金斯太太发出一声撕心裂肺的怪叫，扑住米丽亚姆，一阵亲吻把她浇了个透；安妮和米妮互相亲了亲；约翰逊猛地走到法衣室门口，直盯盯望着教堂里面——心里八成转着「圣所避难」的念头。「有时候就爱来这么一轮亲亲，」沃尔斯先生说，牙缝里嘶出一声响，又突然双掌齐鸣，风光响亮地啪啪啪拍了好几下。与此同时，牧师一只手挠腮，另一只手拨弄笔杆，司事咳出一声抗议。
+
+「双轮狗车（dog cart）就在外头，」沃尔斯先生说。「今儿个新娘可不用走着回家了，太太。」
+
+===Original===
+“Not going to drive us?” cried Annie.
+
+“The happy pair, Miss. *Your* turn soon.”
+
+“Get out!” said Annie. “I shan’t marry﻿—ever.”
+
+“You won’t be able to help it. You’ll have to do it﻿—just to disperse the crowd.” Mr. Voules laid his hand on Mr. Polly’s shoulder. “The bridegroom gives his arm to the bride. Hands across and down the middle. Prump. Prump, Perump-pump-pump-pump.”
+
+Mr. Polly found himself and the bride leading the way towards the western door.
+
+===Chinese===
+「不送送我们？」安妮嚷道。
+
+「车归这对儿新人，小姐。*你的*好日子也不远了。」
+
+「去你的！」安妮说。「我才不嫁人——这辈子都不。」
+
+「由不得你。到时候你非嫁不可——就为把围观的人散了。」沃尔斯先生把手搭上波利先生的肩。「新郎把胳膊递给新娘。手拉手，穿场而下。嘭。嘭，嘭—嘭嘭—嘭嘭嘭。」
+
+波利先生发现自己同新娘打着头，朝西门走去。
+
+===Original===
+Mrs. Larkins passed close to Uncle Pentstemon, sobbing too earnestly to be aware of him. “Such a goo-goo-goo-girl!” she sobbed.
+
+“Didn’t think *I’d* come, did you?” said Uncle Pentstemon, but she swept past him, too busy with the expression of her feelings to observe him.
+
+“She didn’t think I’d come, I lay,” said Uncle Pentstemon, a little foiled, but effecting an auditory lodgment upon Johnson.
+
+“I don’t know,” said Johnson uncomfortably.
+
+“I suppose you were asked. How are you getting on?”
+
+“I was *arst*,” said Uncle Pentstemon, and brooded for a moment.
+
+===Chinese===
+拉金斯太太紧挨着彭斯特蒙舅舅走过，哭得太极投入，没觉出他在跟前。「多—好—好—好的闺女啊！」她抽噎着。
+
+「没想到*我*会来吧？」彭斯特蒙舅舅说，可她人已经扫了过去，忙着抒发感情，顾不上看见他。
+
+「她八成没想着我会来，我敢说，」彭斯特蒙舅舅说，多少有点败兴，但在约翰逊的耳朵里落了个户口。
+
+「说不好，」约翰逊不自在地说。
+
+「想必你是受了邀请的。近来可好？」
+
+「我是*受…请*了的，」彭斯特蒙舅舅说，出神了一会儿。
+
+===Original===
+“I goes about seeing wonders,” he added, and then in a sort of enhanced undertone: “One of ’er girls gettin’ married. That’s what I mean by wonders. Lord’s goodness! Wow!”
+
+“Nothing the matter?” asked Johnson.
+
+“Got it in the back for a moment. Going to be a change of weather I suppose,” said Uncle Pentstemon. “I brought ’er a nice present, too, what I got in this passel. Vallyble old tea caddy that uset’ be my mother’s. What I kep’ my baccy in for years and years﻿—till the hinge at the back got broke. It ain’t been no use to me particular since, so thinks I, drat it! I may as well give it ’er as not.﻿ ﻿…”
+
+Mr. Polly found himself emerging from the western door.
+
+===Chinese===
+「我四处走动，见识奇事，」他补了一句，接着换上一种加重了的低音：「她家的闺女有一个要出嫁了。我说的奇事，就是这个。主的恩典！嚯！」
+
+「哪儿不舒服吗？」约翰逊问。
+
+「后背拧了一下，就那么一下。我算计着是要变天了，」彭斯特蒙舅舅说。「我还给她带了件好礼物呢，就搁在这个包里。一只值钱的老茶叶罐，从前是我娘的。我拿它装烟丝装了好些年头——直到后头的合页坏了。打那以后我也没大用得着它，我就寻思，见它的鬼！送她不送她，横竖一样。给她就是。……」
+
+波利先生发现自己正走出西门。
+
+===Original===
+Outside, a crowd of half-a-dozen adults and about fifty children had collected, and hailed the approach of the newly wedded couple with a faint, indeterminate cheer. All the children were holding something in little bags, and his attention was caught by the expression of vindictive concentration upon the face of a small big-eared boy in the foreground. He didn’t for the moment realise what these things might import. Then he received a stinging handful of rice in the ear, and a great light shone.
+
+“Not yet, you young fool!” he heard Mr. Voules saying behind him, and then a second handful spoke against his hat.
+
+===Chinese===
+外头聚了一小群人，六七个大人，五十来个孩子，对着走近的新婚夫妇发出一阵淡淡的、含混的欢呼。孩子们个个手里拎着小纸袋，前排一个大耳朵小男孩脸上那副蓄仇待报的专注神情，引起了他的注意。他一时没想起这些东西意味着什么。随后一把米粒结结实实甩在他耳朵上，他眼前顿时大放光明。
+
+「还不到时候呢，小蠢货！」他听见沃尔斯先生在背后说，跟着第二把米粒对着他的帽子讲起话来。
+
+===Original===
+“Not yet,” said Mr. Voules with increasing emphasis, and Mr. Polly became aware that he and Miriam were the focus of two crescents of small boys, each with the light of massacre in his eyes and a grubby fist clutching into a paper bag for rice; and that Mr. Voules was warding off probable discharges with a large red hand.
+
+The dog cart was in charge of a loafer, and the horse and the whip were adorned with white favours, and the back seat was confused but not untenable with hampers. “Up we go,” said Mr. Voules, “old birds in front and young ones behind.” An ominous group of ill-restrained rice-throwers followed them up as they mounted.
+
+===Chinese===
+「还不到时候，」沃尔斯先生加重了语气又说了一遍；波利先生这才发觉，他和米丽亚姆是两道新月形小队伍的圆心，每个男孩子眼里都燃着屠杀的光，一只脏兮兮的拳头正往纸袋里抠米粒；而沃尔斯先生正挥着一只大红手，挡开那些大概要来的齐射。
+
+双轮狗车交给一个闲汉看管，马和马鞭都缀了白飘带，后座叫几只提篮挤得乱糟糟，但并非坐不得。「上吧，」沃尔斯先生说，「老家伙坐前头，年轻的坐后头。」一伙压制不住的掷米手结成的阴森队伍，随着他们登车步步进逼。
+
+===Original===
+“Get your handkerchief for your face,” said Mr. Polly to his bride, and took the place next the pavement with considerable heroism, held on, gripped his hat, shut his eyes and prepared for the worst. “Off!” said Mr. Voules, and a concentrated fire came stinging Mr. Polly’s face.
+
+The horse shied, and when the bridegroom could look at the world again it was manifest the dog cart had just missed an electric tram by a hairsbreadth, and far away outside the church railings the verger and Johnson were battling with an active crowd of small boys for the life of the rest of the Larkins family. Mrs. Punt and her son had escaped across the road, the son trailing and stumbling at the end of a remorseless arm, but Uncle Pentstemon, encumbered by the tea-caddy, was the centre of a little circle of his own, and appeared to be dratting them all very heartily. Remoter, a policeman approached with an air of tranquil unconsciousness.
+
+“Steady, you idiot. Steady!” cried Mr. Voules, and then over his shoulder: “I brought that rice! I like old customs! Whoa! Steady.”
+
+The dog cart swerved violently, and then, evoking a shout of groundless alarm from a cyclist, took a corner, and the rest of the wedding party was hidden from Mr. Polly’s eyes.
+
+===Chinese===
+「掏手绢护住脸，」波利先生对新娘说，自己颇为英勇地占了临人行道那一侧，抓稳，攥紧帽子，闭眼听凭最坏的发生。「出发！」沃尔斯先生说，一阵集火便叮叮当当蜇上了波利先生的脸。
+
+马打了个惊。等新郎重新能看世界时，事情已经明摆着：双轮狗车刚同一辆电车以毫发之差擦过；远处教堂栏杆外头，司事和约翰逊正为一家人余口的性命，同一大群生龙活虎的小男孩鏖战。庞特太太和她儿子已经逃过了马路，儿子拖在一条毫不留情的手臂末梢，磕磕绊绊；彭斯特蒙舅舅则叫那只茶叶罐绊住了，自成一圈小战场的中心，看上去正骂得十分起劲。更远处，一名警察带着安详的无知无觉走近前来。
+
+「稳住，你这蠢货。稳住！」沃尔斯先生喊道，又回头补了一句：「这米是我带的！我兴老规矩！吁！稳住。」
+
+双轮狗车猛地一拐，惊得一个骑车人无缘无故喊了一声，随后转过街角，婚礼队伍的其余人等，就从波利先生眼里消失了。
+
+### VI / 六
+
+===Original===
+“We’ll get the stuff into the house before the old gal comes along,” said Mr. Voules, “if you’ll hold the hoss.”
+
+“How about the key?” asked Mr. Polly.
+
+“I got the key, coming.”
+
+And while Mr. Polly held the sweating horse and dodged the foam that dripped from its bit, the house absorbed Miriam and Mr. Voules altogether. Mr. Voules carried in the various hampers he had brought with him, and finally closed the door behind him.
+
+===Chinese===
+「咱们赶在老太太过来之前，把东西都搬进屋，」沃尔斯先生说，「劳驾你牵牵马。」
+
+「钥匙呢？」波利先生问。
+
+「钥匙在我这儿，这就来。」
+
+于是，在波利先生牵着那匹汗涔涔的马、躲着马嚼子上滴下来的泡沫的当儿，那幢房子把米丽亚姆和沃尔斯先生整个吞了进去。沃尔斯先生把随身带来的大小提篮一一搬进门去，末了随手把门关上。
+
+===Original===
+For some time Mr. Polly remained alone with his charge in the little blind alley outside the Larkins’ house, while the neighbours scrutinised him from behind their blinds. He reflected that he was a married man, that he must look very like a fool, that the head of a horse is a silly shape and its eye a bulger; he wondered what the horse thought of him, and whether it really liked being held and patted on the neck or whether it only submitted out of contempt. Did it know he was married? Then he wondered if the clergyman had thought him much of an ass, and then whether the individual lurking behind the lace curtains of the front room next door was a man or a woman. A door opened over the way, and an elderly gentleman in a kind of embroidered fez appeared smoking a pipe with a quiet satisfied expression. He regarded Mr. Polly for some time with mild but sustained curiosity. Finally he called: “Hi!”
+
+“Hullo!” said Mr. Polly.
+
+“You needn’t ’old that *’orse*,” said the old gentleman.
+
+“Spirited beast,” said Mr. Polly. “And,”﻿—with some faint analogy to ginger beer in his mind﻿—“he’s up today.”
+
+“ ’E won’t turn ’isself round,” said the old gentleman, “anyow. And there ain’t no way through for ’im to go.”
+
+“*Verbum sap*,” said Mr. Polly, and abandoned the horse and turned, to the door. It opened to him just as Mrs. Larkins on the arm of Johnson, followed by Annie, Minnie, two friends, Mrs. Punt and her son and at a slight distance Uncle Pentstemon, appeared round the corner.
+
+===Chinese===
+有好一阵子，波利先生独自带着他看管的牲口，留在拉金斯家门外那条小小的死胡同里，街坊们则从窗帘后头打量他。他寻思着自己是个成了婚的人了，寻思着自己这会儿瞧上去多半傻得很，寻思着马脑袋是副傻模样、马眼睛是颗暴突球；他纳闷这马怎么看他，纳闷它究竟乐意被人牵着、被拍着脖子呢，还是纯粹出于鄙夷才姑且忍受。它知道他结婚了吗？跟着他又纳闷，牧师有没有觉得他蠢得可观；再纳闷，隔壁前窗蕾丝纱帘后头潜伏的那一位，是男是女。对过一扇门开了，一位上了年纪的绅士现身，头上扣着个类似绣花土耳其毡帽的东西，叼着烟斗，一脸安详惬意。他以温和而经久的好奇打量了波利先生好一阵，末了喊了一声：「喂！」
+
+「你好！」波利先生说。
+
+「你用不着牵那匹*马*，」老绅士说。
+
+「烈性子的牲口，」波利先生说。「再说，」——他脑子里隐约浮着姜汁啤酒冒泡的比方——「它今天正上着气儿呢。」
+
+「横竖它自个儿掉不过身来，」老绅士说。「再说它也没道儿可穿出去。」
+
+「*一句话点醒明白人*（Verbum sap），」波利先生说，撇下那匹马，转身朝门口去。门应手而开，恰在此时，拉金斯太太挽着约翰逊的手臂，后头跟着安妮、米妮、两位女友、庞特太太和她儿子，再隔开一小截是彭斯特蒙舅舅——正从拐角转出来。
+
+===Original===
+“They’re coming,” he said to Miriam, and put an arm about her and gave her a kiss.
+
+She was kissing him back when they were startled violently by the shying of two empty hampers into the passage. Then Mr. Voules appeared holding a third.
+
+“Here! you’ll *’ave* plenty of time for that presently,” he said, “get these hampers away before the old girl comes. I got a cold collation here to make her sit up. My eye!”
+
+Miriam took the hampers, and Mr. Polly under compulsion from Mr. Voules went into the little front room. A profuse pie and a large ham had been added to the modest provision of Mrs. Larkins, and a number of select-looking bottles shouldered the bottle of sherry and the bottle of port she had got to grace the feast. They certainly went better with the iced wedding cake in the middle. Mrs. Voules, still impassive, stood by the window regarding these things with a faint approval.
+
+===Chinese===
+「他们来了，」他对米丽亚姆说，伸手揽住她，吻了她一下。
+
+她正回吻他，两只空提篮猛地蹿进过道，把两人骇了一大跳。跟着沃尔斯先生抱着第三只出现了。
+
+「嗳！那事儿待会儿*有*的是工夫，」他说，「趁老太太没来，先把这些篮子挪开。我这儿备了份冷餐，管叫她惊得坐直。我的天！」
+
+米丽亚姆接过提篮，波利先生则在沃尔斯先生的裹挟下进了那间小前厅。一份铺张的大馅饼和一只大火腿，给拉金斯太太那份朴素的备置添了彩；一批卖相精选的酒瓶，同她为增光席面而置办的那瓶雪利酒和那瓶波特酒肩挨肩挤在一处。它们同正中央那座冰镇结婚蛋糕搁在一起，确实更相得益彰。沃尔斯太太仍旧不动声色，站在窗边，以淡淡的首肯注视着这一切。
+
+===Original===
+“Makes it look a bit thicker, eh?” said Mr. Voules, and blew out both his cheeks and smacked his hands together violently several times. “Surprise the old girl no end.”
+
+He stood back and smiled and bowed with arms extended as the others came clustering at the door.
+
+“Why, *Uncle* Voules!” cried Annie, with a rising note.
+
+It was his reward.
+
+And then came a great wedging and squeezing and crowding into the little room. Nearly everyone was hungry, and eyes brightened at the sight of the pie and the ham and the convivial array of bottles. “Sit down everyone,” cried Mr. Voules, “leaning against anything counts as sitting, and makes it easier to shake down the grub!”
+
+===Chinese===
+「显得像样多了一截吧，呃？」沃尔斯先生说，鼓起两腮，双掌狠狠连拍了好几下。「管保叫老太太惊个十足。」
+
+他退后一步，双臂张开，含笑鞠躬，众人则在门口簇拢过来。
+
+「哎呀，*沃尔斯*舅舅！」安妮扬着声儿喊道。
+
+这就是给他的报偿。
+
+接着便是一场浩大的挤、塞、拥，全涌进那间小屋。差不多人人都饿了，一看见馅饼、火腿和那欢宴的一列酒瓶，眼睛都亮了。「各位坐，各位坐，」沃尔斯先生嚷道，「靠着什么都算坐，抓吃食也顺手！」
+
+===Original===
+The two friends from Miriam’s place of business came into the room among the first, and then wedged themselves so hopelessly against Johnson in an attempt to get out again and take off their things upstairs that they abandoned the attempt. Amid the struggle Mr. Polly saw Uncle Pentstemon relieve himself of his parcel by giving it to the bride. “Here!” he said and handed it to her. “Weddin’ present,” he explained, and added with a confidential chuckle, “*I* never thought I’d *’ave* to give you one﻿—ever.”
+
+“Who says steak and kidney pie?” bawled Mr. Voules. “Who says steak and kidney pie? You *’ave* a drop of old Tommy, Martha. That’s what you want to steady you.﻿ ﻿… Sit down everyone and don’t all speak at once. Who says steak and kidney pie?﻿ ﻿…”
+
+===Chinese===
+米丽亚姆做工铺子的那两位女友属于头一批进屋的，随后又想在人堆里挤出去、上楼摘帽脱衣，结果叫她们绝望地卡在约翰逊身边，只好作罢。乱哄哄中，波利先生看见彭斯特蒙舅舅卸下了他的包裹，交到新娘手里。「给！」他把东西递过去。「结婚礼物，」他解释道，又带着知根知底的一声窃笑补了一句：「*我*可从没想过*还得*送你这么一件——一辈子都没想过。」
+
+「谁要牛排腰子派？」沃尔斯先生高声吆喝。「谁要牛排腰子派？玛莎，你*喝*一口老汤姆（old Tommy）。你正需要这个稳一稳神。……各位坐，各位坐，别一齐开口。谁要牛排腰子派？……」
+
+===Original===
+“Vocificeratious,” whispered Mr. Polly. “Convivial vocificerations.”
+
+“Bit of ’am with it,” shouted Mr. Voules, poising a slice of ham on his knife. “Anyone *’ave* a bit of ’am with it? Won’t that little man of yours, Mrs. Punt﻿—won’t ’e *’ave* a bit of ’am?﻿ ﻿…”
+
+“And now ladies and gentlemen,” said Mr. Voules, still standing and dominating the crammed roomful, “now you got your plates filled and something I can warrant you good in your glasses, wot about drinking the ’ealth of the bride?”
+
+“Eat a bit fust,” said Uncle Pentstemon, speaking with his mouth full, amidst murmurs of applause. “Eat a bit fust.”
+
+===Chinese===
+「喧嚷腾腾的，」波利先生悄声说。「欢宴式的喧嚷腾腾。」
+
+「配一片火腿，」沃尔斯先生喊道，刀尖上稳着一片火腿。「谁*要*配片火腿？庞特太太，你家那位小爷们儿——他*要不要*配片火腿？……」
+
+「那么，女士们先生们，」沃尔斯先生仍然站着，威临着满屋子挤挤挨挨的人，「如今各位盘子里装满了，杯子里也上了我保准错不了的好东西，咱们是不是该为新娘的健康干一杯？」
+
+「先吃一口，」彭斯特蒙舅舅嘴里塞得满满的，在一片赞许的低语中说。「先吃一口。」
+
+===Original===
+So they did, and the plates clattered and the glasses chinked.
+
+Mr. Polly stood shoulder to shoulder with Johnson for a moment.
+
+“In for it,” said Mr. Polly cheeringly. “Cheer up, O’ Man, and peck a bit. No reason why *you* shouldn’t eat, you know.”
+
+The Punt boy stood on Mr. Polly’s boots for a minute, struggling violently against the compunction of Mrs. Punt’s grip.
+
+“Pie,” said the Punt boy, “Pie!”
+
+===Chinese===
+于是众人吃了，盘子叮当，杯子脆响。
+
+波利先生同约翰逊并肩站了一会儿。
+
+「豁出去了，」波利先生鼓劲说。「振作点，老伙计，吃点儿。*你*又没有吃不得的道理，你知道。」
+
+庞特家的小子在波利先生的靴子上站了一分钟，奋力挣扎，反抗着庞特太太那只紧攥的手的约束。
+
+「派，」庞特家的说，「派！」
+
+===Original===
+“You sit ’ere and *’ave* ’am, my lord!” said Mrs. Punt, prevailing. “Pie you can’t *’ave* and you won’t.”
+
+“Lor bless my heart, Mrs. Punt!” protested Mr. Voules, “let the boy *’ave* a bit if he wants it﻿—wedding and all!”
+
+“You ’aven’t ’ad ’im sick on your ’ands, Uncle Voules,” said Mrs. Punt. “Else you wouldn’t want to humour his fancies as you do.﻿ ﻿…”
+
+“I can’t help feeling it’s a mistake, O’ Man,” said Johnson, in a confidential undertone. “I can’t help feeling you’ve been rash. Let’s hope for the best.”
+
+“Always glad of good wishes, O’ Man,” said Mr. Polly. “You’d better have a drink of something. Anyhow, sit down to it.”
+
+===Chinese===
+「你给我坐这儿*吃*火腿，小祖宗！」庞特太太说，占了上风。「派你*不许*吃，也吃不着。」
+
+「老天爷可怜见，庞特太太！」沃尔斯先生抗议道，「孩子想吃就让他*吃*一口嘛——大喜的日子！」
+
+「你可是没领教过他吐在你*手上*的样子，沃尔斯舅舅，」庞特太太说。「不然你才不会这么惯着他的想吃想喝呢。……」
+
+「我总觉得这是个错，老伙计，」约翰逊咬着耳朵推心置腹地说。「我总觉得你太莽撞了。往好里盼吧。」
+
+「好话永远欢迎，老伙计，」波利先生说。「你最好也喝点什么。再不济，坐下来喝。」
+
+===Original===
+Johnson subsided gloomily, and Mr. Polly secured some ham and carried it off and sat himself down on the sewing machine on the floor in the corner to devour it. He was hungry, and a little cut off from the rest of the company by Mrs. Voules’ hat and back, and he occupied himself for a time with ham and his own thoughts. He became aware of a series of jangling concussions on the table. He craned his neck and discovered that Mr. Voules was standing up and leaning forward over the table in the manner distinctive of after-dinner speeches, tapping upon the table with a black bottle. “Ladies and gentlemen,” said Mr. Voules, raising his glass solemnly in the empty desert of sound he had made, and paused for a second or so. “Ladies and gentlemen﻿—The Bride.” He searched his mind for some suitable wreath of speech, and brightened at last with discovery. “Here’s luck to her!” he said at last.
+
+“Here’s luck!” said Johnson hopelessly but resolutely, and raised his glass. Everybody murmured: “Here’s luck.”
+
+“Luck!” said Mr. Polly, unseen in his corner, lifting a forkful of ham.
+
+“That’s all right,” said Mr. Voules with a sigh of relief at having brought off a difficult operation. “And now, who’s for a bit more pie?”
+
+===Chinese===
+约翰逊蔫蔫地坐了下去；波利先生弄到一些火腿，端到屋角，在那台缝纫机上坐下开吃。他饿了，又叫沃尔斯太太的帽子和脊背把同桌众人隔开了一截，便就着火腿和自己的心事消遣了一阵。他察觉桌面上响起一阵锉磨般的连击。他伸长脖子，发现沃尔斯先生站了起来，上身前倾压着桌子，一派餐后演说家的标志性姿势，正用一只黑瓶子敲桌子。「女士们先生们，」沃尔斯先生说，在自己敲出来的那片空旷的声漠里庄严举杯，顿了一两秒。「女士们先生们——新娘。」他在脑子里搜罗一句合适的套话，末了灵光一现，喜上眉梢。「祝她走运！」他终于说。
+
+「祝走运！」约翰逊万念俱灰而又斩钉截铁地说，举起了杯。众人低声附和：「祝走运。」
+
+「走运！」波利先生说，在他那不为人见的角落里举起一叉子火腿。
+
+「这就对了，」沃尔斯先生说，为完成了一桩高难度动作而松了口气。「那么现在，谁再来点派？」
+
+===Original===
+For a time conversation was fragmentary again. But presently Mr. Voules rose from his chair again; he had subsided with a contented smile after his first oratorical effort, and produced a silence by renewed hammering. “Ladies and gents,” he said, “fill up for the second toast:﻿—the happy Bridegroom!” He stood for half a minute searching his mind for the apt phrase that came at last in a rush. “Here’s (hic) luck to *him*,” said Mr. Voules.
+
+“Luck to him!” said everyone, and Mr. Polly, standing up behind Mrs. Voules, bowed amiably, amidst enthusiasm.
+
+“He may say what he likes,” said Mrs. Larkins, “he’s *got* luck. That girl’s a treasure of treasures, and always has been ever since she tried to nurse her own little sister, being but three at the time, and fell the full flight of stairs from top to bottom, no hurt that any outward eye ’as even seen, but always ready and helpful, always tidying and busy. A treasure, I must say, and a treasure I will say, giving no more than her due.﻿ ﻿…”
+
+===Chinese===
+有一阵子，谈话又成了碎片。可不多时沃尔斯先生又从椅子上起立；头一回演讲之后他本已带着心满意足的微笑坐下了，这会儿重新敲桌，敲出一片肃静。「女士们先生们，」他说，「斟满，为第二道祝酒：——幸福的新郎！」他站了半分钟搜肠刮肚，那句妙语终于一泻而出。「祝*他*（嗝）走运，」沃尔斯先生说。
+
+「祝他走运！」众人说；波利先生从沃尔斯太太身后站起身，在一片热烈里和蔼地鞠了一躬。
+
+「随他怎么说吧，」拉金斯太太说，「他*就是*有福气。那姑娘是宝贝里的宝贝，一直是宝贝，打她才三岁、试着照看自己亲妹妹、从楼梯顶上一路摔到底那会儿起——摔得连外人肉眼都瞧不出一丝伤——可从那以后就总是随叫随到、总是搭手帮忙，总是收拾拾掇个不停。是件宝贝，我非说不可，是件宝贝我就要说，一点没有多给她。……
+
+===Original===
+She was silenced altogether by a rapping sound that would not be denied. Mr. Voules had been struck by a fresh idea and was standing up and hammering with the bottle again.
+
+“The third Toast, ladies and gentlemen,” he said; “fill up, please. The Mother of the bride. I﻿—er.﻿ ﻿… Uoo.﻿ ﻿… Ere!﻿ ﻿… Ladies and gem, ’Ere’s Luck to ’er!﻿ ﻿…”
+
+===Chinese===
+一阵不容分说的敲击声彻底封了她的口。沃尔斯先生又叫一个新主意击中了，正起立重新抡起瓶子敲。
+
+「第三道祝酒，女士们先生们，」他说；「请斟满。新娘的母亲。我——呃。……呃啊。……来！……女士们、先…生们，祝*她*走运！……」
+
+### VII / 七
+
+===Original===
+The dingy little room was stuffy and crowded to its utmost limit, and Mr. Polly’s skies were dark with the sense of irreparable acts. Everybody seemed noisy and greedy and doing foolish things. Miriam, still in that unbecoming hat﻿—for presently they had to start off to the station together﻿—sat just beyond Mrs. Punt and her son, doing her share in the hospitalities, and ever and again glancing at him with a deliberately encouraging smile. Once she leant over the back of the chair to him and whispered cheeringly: “Soon be together now.” Next to her sat Johnson, profoundly silent, and then Annie, talking vigorously to a friend. Uncle Pentstemon was eating voraciously opposite, but with a kindling eye for Annie. Mrs. Larkins sat next to Mr. Voules. She was unable to eat a mouthful, she declared, it would choke her, but ever and again Mr. Voules wooed her to swallow a little drop of liquid refreshment.
+
+There seemed a lot of rice upon everybody, in their hats and hair and the folds of their garments.
+
+Presently Mr. Voules was hammering the table for the fourth time in the interests of the Best Man.﻿ ﻿…
+
+===Chinese===
+那间灰扑扑的小屋闷热，拥挤到了极限，波利先生心头的天色，也因那份无可挽回之感而阴沉下来。人人都显得又吵又贪，都在干蠢事。米丽亚姆还戴着那顶不衬她的帽子——因为过一会儿他们就得一道动身去火车站——坐在庞特太太母子再过去一点的地方，尽着她那份待客的本分，时不时朝他投来刻意鼓劲的一笑。有一回她从椅背那边探身过来，给他打气道：「很快就只剩咱俩啦。」她旁边坐着约翰逊，深陷沉默；再过去是安妮，正跟一位女友聊得起劲。对面彭斯特蒙舅舅在大吃特吃，但给安妮留着一双渐烧渐亮的眼睛。拉金斯太太挨着沃尔斯先生坐。她一口也吃不下，她声明，吃了要噎住的；可沃尔斯先生时不时殷勤相劝，请她咽下一小口液体提神之物。
+
+人人身上似乎都落了不少米：帽子上，头发里，衣褶间。
+
+不多时，为了伴郎的利益，沃尔斯先生第四次抡起瓶子敲起了桌子。……
+
+===Original===
+All feasts come to an end at last, and the breakup of things was precipitated by alarming symptoms on the part of Master Punt. He was taken out hastily after a whispered consultation, and since he had got into the corner between the fireplace and the cupboard, that meant everyone moving to make way for him. Johnson took the opportunity to say, “Well﻿—so long,” to anyone who might be listening, and disappear. Mr. Polly found himself smoking a cigarette and walking up and down outside in the company of Uncle Pentstemon, while Mr. Voules replaced bottles in hampers and prepared for departure, and the womenkind of the party crowded upstairs with the bride. Mr. Polly felt taciturn, but the events of the day had stirred the mind of Uncle Pentstemon to speech. And so he spoke, discursively and disconnectedly, a little heedless of his listener as wise old men will.
+
+“They do say,” said Uncle Pentstemon, “one funeral makes many. This time it’s a wedding. But it’s all very much of a muchness,” said Uncle Pentstemon.﻿ ﻿…
+
+“ ’Am *do* get in my teeth nowadays,” said Uncle Pentstemon, “I can’t understand it. ’Tisn’t like there was nubbicks or strings or such in ’am. It’s a plain food.
+
+“That’s better,” he said at last.
+
+===Chinese===
+一切宴席终究有散的时候，而这场席面的散伙，是叫庞特小少爷身上吓人的征兆催成的。经一阵咬耳朵的会诊，他被人火速抱了出去；既然他卡在了壁炉和碗柜之间的角落里，这一抱就等于全员起立让道。约翰逊抓住机会，对一切可能竖着耳朵的人说了句「那么——回见」，就此消失。波利先生发现自己叼着一支烟，正同彭斯特蒙舅舅一道在屋外走来走去；沃尔斯先生一面把瓶子归回提篮、做出发准备，一面由全队女眷簇拥着新娘涌上楼去。波利先生懒得言语，可这一天的种种，把彭斯特蒙舅舅的心思搅得开了口。于是他开了口，东一榔头西一棒槌，不大把听话的人放在心上——老到的聪明人大抵如此。
+
+「人家都说，」彭斯特蒙舅舅说，「一场葬礼能引出许多场来。这回是场婚礼。可横竖都是半斤八两，」彭斯特蒙舅舅说。……
+
+「如今火腿*老*是塞我牙缝，」彭斯特蒙舅舅说，「我想不通。又不像是火腿里有什么渣渣筋筋的。它是样素净吃食。
+
+「这就畅快了，」他末了说。
+
+===Original===
+“You *got* to get married,” said Uncle Pentstemon. “Some has. Some hain’t. I done it long before I was your age. It hain’t for me to blame you. You can’t ’elp being the marrying sort any more than me. It’s nat’ral-like poaching or drinking or wind on the stummik. You can’t ’elp it and there you are! As for the good of it, there ain’t no particular good in it as I can see. It’s a toss up. The hotter come, the sooner cold, but they all gets tired of it sooner or later.﻿ ﻿… I hain’t no grounds to complain. Two I’ve ’ad and berried, and might *’ave* *’ad* a third, and never no worrit with kids﻿—never.﻿ ﻿…
+
+===Chinese===
+「人*就是*得结婚，」彭斯特蒙舅舅说。「有人结了。有人没结。我在你这个岁数前头老早就结了。轮不着我来怪你。你天生是结婚的坯子，跟我一样，没辙。这跟偷猎呀、贪杯呀、肚子里存气呀一样，是天生的。由不得你，事情就这么定了！要说它有什么好，我瞧不出它有什么特别的好。就是掷个硬币。来得越热的，凉得越快，可他们早晚个个都会腻。……我没什么可抱怨的。我娶过两个，也埋了两个，本来*还*能*有*第三个，孩子呢，从来一个也没操过心——从来没有。……
+
+===Original===
+“You done well not to *’ave* the big gal. I will say that for ye. She’s a gadabout grinny, she is, if ever was. A gadabout grinny. Mucked up my mushroom bed to rights, she did, and I ’aven’t forgot it. Got the feet of a centipede, she ’as﻿—ll over everything and neither with your leave nor by your leave. Like a stray ’en in a pea patch. Cluck! cluck! Trying to laugh it off. *I* laughed ’er off, I did. Dratted lumpin baggage!﻿ ﻿…”
+
+For a while he mused malevolently upon Annie, and routed out a reluctant crumb from some coy sitting-out place in his tooth.
+
+“Wimmin’s a toss up,” said Uncle Pentstemon. “Prize packets they are, and you can’t tell what’s in ’em till you took ’em ’ome and undone ’em. Never was a bachelor married yet that didn’t buy a pig in a poke. Never. Marriage seems to change the very natures in ’em through and through. You can’t tell what they won’t turn into﻿—nohow.
+
+===Chinese===
+「你没要那个大丫头，是要得的。这话我给你记上。她是个野蹄子傻笑婆，天底下头一号。野蹄子傻笑婆。把我那蘑菇床糟践了个底朝天，她干的，我可没忘。长了蜈蚣的脚，她长了——爬得满哪儿都是，也不问你肯不肯、许不许。跟豌豆地里一只野母鸡一个样。咯咯！咯咯！还想拿嘻嘻哈哈混过去。*我*把她嘻嘻哈哈轰出去了，我真干的。挨刀的累赘大包袱！……」
+
+有一阵子，他恶狠狠地回味着安妮，又从牙缝里某处扭捏深居的角落，挖出一粒不情愿的碎屑。
+
+「女人哪，就是掷硬币，」彭斯特蒙舅舅说。「是摸彩袋，不提到家拆开，你不知道里头装着什么。天底下还没有哪个光棍娶亲，不是买了隔着口袋的猪。从来没有。结了婚，她们那点性子好像就里里外外翻了个个儿。她们会变成个什么，你横竖说不好——怎么也说不好。
+
+===Original===
+“I seen the nicest girls go wrong,” said Uncle Pentstemon, and added with unusual thoughtfulness, “Not that I mean *you* got one of that sort.”
+
+He sent another crumb on to its long home with a sucking, encouraging noise.
+
+“The *wust* sort’s the grizzler,” Uncle Pentstemon resumed. “If ever I’d ’ad a grizzler I’d up and ’it ’er on the ’ed with sumpthin’ pretty quick. I don’t think I could abide a grizzler,” said Uncle Pentstemon. “I’d liefer *’ave* a lump-about like that other gal. I would indeed. I lay I’d make ’er stop laughing after a bit for all ’er airs. And mind where her clumsy great feet went.﻿ ﻿…
+
+“A man’s got to tackle ’em, whatever they be,” said Uncle Pentstemon, summing up the shrewd observation of an old-world life time. “Good or bad,” said Uncle Pentstemon raising his voice fearlessly, “a man’s got to tackle ’em.”
+
+===Chinese===
+「我眼见过顶好的姑娘走岔了道，」彭斯特蒙舅舅说，又带着少见的周到补了一句，「倒不是说，我的意思是你*捞*着了那一路的。」
+
+他嘬出一声劝勉似的响，送又一粒碎屑上了它的长眠之乡。
+
+「*顶*坏的一种是哭丧婆，」彭斯特蒙舅舅接着说。「我当年要真娶了个哭丧婆，我早就抄起个什么，照她脑门请她一家伙了。我看我容不下哭丧婆，」彭斯特蒙舅舅说。「我倒宁*要*那个毛手毛脚的傻丫头。真的，我宁可。我敢说，凭她多大谱儿，过不了一阵我准叫她笑不出来。还有那双又笨又大的脚往哪儿搁，也得给我当心着。……
+
+「是哪路货，男人都得对付着办，」彭斯特蒙舅舅说，就此总结了一辈子旧世界的精明见识。「好也罢，坏也罢，」彭斯特蒙舅舅毫无惧色地扬起嗓门，「男人都得对付着办。」
+
+### VIII / 八
+
+===Original===
+At last it was time for the two young people to catch the train for Waterloo *en route* for Fishbourne. They had to hurry, and as a concluding glory of matrimony they travelled second-class, and were seen off by all the rest of the party except the Punts, Master Punt being now beyond any question unwell.
+
+“Off!” The train moved out of the station.
+
+Mr. Polly remained waving his hat and Mrs. Polly her handkerchief until they were hidden under the bridge. The dominating figure to the last was Mr. Voules. He had followed them along the platform waving the equestrian grey hat and kissing his hand to the bride.
+
+===Chinese===
+末了，到了两个年轻人该赶开往滑铁卢（Waterloo）、取道去菲什伯恩的火车的时辰了。他们得赶紧，而作为婚姻的压轴荣耀，他们坐的是二等车厢；除庞特一家之外，全队人马都来送了行——庞特小少爷此刻已经不容置疑地不妙了。
+
+「开车喽！」火车驶出了车站。
+
+波利先生一直挥着他的帽子，波利太太挥着她的手绢，直到叫桥影遮住。到最后一刻，主宰一切的身影仍是沃尔斯先生。他一路跟着他们沿月台走，挥着那顶骑师式灰礼帽，朝新娘飞吻。
+
+===Original===
+They subsided into their seats.
+
+“Got a compartment to ourselves anyhow,” said Mrs. Polly after a pause.
+
+Silence for a moment.
+
+“The rice ’e must *’ave* bought. Pounds and pounds!”
+
+Mr. Polly felt round his collar at the thought.
+
+“Ain’t you going to kiss me, Elfrid, now we’re alone together?”
+
+===Chinese===
+两人颓然落进座位。
+
+「好歹这一隔间就咱们自己，」波利太太顿了顿说。
+
+沉默了一会儿。
+
+「那些米，准是他*花钱买*的。一磅又一磅，好几磅！」
+
+想到这儿，波利先生伸指往自己领口四下摸了一遭。
+
+「这会儿就咱们俩了，你不打算亲亲我吗，埃尔弗里德？」
+
+===Original===
+He roused himself to sit forward hands on knees, cocked his hat over one eye, and assumed an expression of avidity becoming to the occasion.
+
+“Never!” he said. “Ever!” and feigned to be selecting a place to kiss with great discrimination.
+
+“Come here,” he said, and drew her to him.
+
+“Be careful of my ’at,” said Mrs. Polly, yielding awkwardly.
+
+===Chinese===
+他打起精神，坐直了前身，两手扣膝，把帽子歪扣在一只眼上，摆出一副应景的、急不可耐的表情。
+
+「决不！」他说。「是永远！」又装模作样，煞有介事地物色下嘴的地方。
+
+「过来，」他说，把她拉到跟前。
+
+「当心我的帽子，」波利太太说着，别别扭扭地顺从了。
 
 ## VII The Little Shop at Fishbourne / 七、菲什伯恩的小铺子
 
@@ -7222,6 +5720,882 @@ He slept for an hour or so and then woke up to the contemplation of Miriam’s h
 他真享用了；既然两口子难得说话，而米丽亚姆又认为，体面和他新近的行径都要求摆出敌意的沉默，他便吃得飞快，吃得海量，不久又吃得郁郁。他独自吃的，因为她不肯上桌，以表明她对他挥霍的定夺。随后他蹓到大街上转了一阵，觉得那地方可恨之极；装上烟斗尝了尝，又馊又苦；疲惫不堪地上床去了。
 
 他睡了个把钟头就醒了，对着米丽亚姆拱起的脊背和人生的哑谜出神，对着这个明亮动人的主意出神——把那些把他锁住的一切，永远永远、永远地做个了断；这明亮的主意，像一颗凶星，在他苦难的全部秽雾与黑暗上空闪耀。……
+
+## VIII Making an End to Things / 八、了断一切
+
+### I / 一
+
+===Original===
+
+Mr. Polly designed his suicide with considerable care, and a quite remarkable altruism. His passionate hatred for Miriam vanished directly the idea of getting away from her forever became clear in his mind. He found himself full of solicitude then for her welfare. He did not want to buy his release at her expense. He had not the remotest intention of leaving her unprotected with a painfully dead husband and a bankrupt shop on her hands. It seemed to him that he could contrive to secure for her the full benefit of both his life insurance and his fire insurance if he managed things in a tactful manner. He felt happier than he had done for years scheming out this undertaking, albeit it was perhaps a larger and somberer kind of happiness than had fallen to his lot before. It amazed him to think he had endured his monotony of misery and failure for so long.
+
+But there were some queer doubts and questions in the dim, half-lit background of his mind that he had very resolutely to ignore. “Sick of it,” he had to repeat to himself aloud, to keep his determination clear and firm. His life was a failure, there was nothing more to hope for but unhappiness. Why shouldn’t he?
+
+His project was to begin the fire with the stairs that led from the ground floor to the underground kitchen and scullery. This he would soak with paraffin, and assist with firewood and paper, and a brisk fire in the coal cellar underneath. He would smash a hole or so in the stairs to ventilate the blaze, and have a good pile of boxes and paper, and a convenient chair or so in the shop above. He would have the paraffin can upset and the shop lamp, as if awaiting refilling, at a convenient distance in the scullery ready to catch. Then he would smash the house lamp on the staircase, a fall with that in his hand was to be the ostensible cause of the blaze, and then he would cut his throat at the top of the kitchen stairs, which would then become his funeral pyre. He would do all this on Sunday evening while Miriam was at church, and it would appear that he had fallen downstairs with the lamp, and been burnt to death. There was really no flaw whatever that he could see in the scheme. He was quite sure he knew how to cut his throat, deep at the side and not to saw at the windpipe, and he was reasonably sure it wouldn’t hurt him very much. And then everything would be at an end.
+
+===Chinese===
+
+波利先生盘算他的自杀，盘算得相当周密，还带着一种相当了不起的利他精神。一旦永远摆脱米丽亚姆的念头在他脑子里清晰起来，他对她那一腔炽烈的憎恨顿时烟消云散。他发现自己转而满心牵挂起她的境况来。他不愿意自己的解脱以她破财为代价。他丝毫没有意思把她撇在无依无靠的境地，手里攥着一个死得苦不堪言的丈夫和一爿破了产的铺子。他觉得，只要手段周全得法，他满可以设法让她把他的人寿保险和火灾保险两笔赔款都十足拿到手。他为这项工程的筹谋感到快活，多年来不曾这样快活过了——尽管这份快活，兴许比他一向命里分得的那些更宏大，也更阴沉。想到自己竟忍了那么久那千篇一律的悲惨与失败，他自己都觉得惊奇。
+
+可是在他心灵昏暗、半明半暗的后景里，还蛰伏着一些古怪的疑虑和诘问，他只好狠下心来不予理会。「受够了，」他不得不对自己出声念叨，好叫决心保持清亮坚定。他这一生是败了，除了不幸福，再没什么可指望的。那他为什么就不该呢？
+
+他的计划，是让火从那道由底层通往地下厨房和洗涤间的楼梯烧起。他要用石蜡油把楼梯浸透，拿柴火和纸张助阵，再在底下的煤窖里生起一炉旺火。他要在楼梯上砸出几个窟窿给火通风，在楼上铺子里堆起一大堆盒子和纸，再安置一两把方便就手的椅子。他要让石蜡油罐翻倒在地，铺子的那盏油灯——仿佛正候着添油似的——摆在洗涤间里距离合宜的地方，好接火。然后他把楼梯上那盏家用油灯砸碎：手里拿着灯摔一跤，便是这场大火的表面起因；随后他就在厨房楼梯顶上割喉，那道楼梯届时便成了他的火葬柴堆。这一切都定在礼拜天傍晚米丽亚姆上教堂的时候；事后看来，便是他拿着灯摔下了楼梯，活活烧死。在他眼里，这计划简直天衣无缝。他很有把握自己懂得怎样割喉——要从侧面深深割进去，别去锯气管——而且他满可以肯定，那不会太疼。然后，一切便都到了头。
+
+===Original===
+
+There was no particular hurry to get the thing done, of course, and meanwhile he occupied his mind with possible variations of the scheme.﻿ ﻿…
+
+It needed a particularly dry and dusty east wind, a Sunday dinner of exceptional virulence, a conclusive letter from Konk, Maybrick, Ghool and Gabbitas, his principal and most urgent creditors, and a conversation with Miriam arising out of arrears of rent and leading on to mutual character sketching, before Mr. Polly could be brought to the necessary pitch of despair to carry out his plans. He went for an embittering walk, and came back to find Miriam in a bad temper over the tea things, with the brewings of three-quarters of an hour in the pot, and hot buttered muffin gone leathery. He sat eating in silence with his resolution made.
+
+===Chinese===
+
+当然，这事也犯不着急着办；这段时间里，他便拿这项计划的种种可能变体来占据心思。……
+
+这得凑齐好几样条件：一场格外干燥多尘的东风；一顿毒性特别猛烈的礼拜天正餐；一封来自孔克、梅布里克、古尔与加比特斯（Konk, Maybrick, Ghool and Gabbitas）——他那些最主要的、催得最凶的债主——的判决式来信；再加上一场由拖欠房租而起、一路演变成互相描画对方品行的与米丽亚姆的谈话——如此这般，才能把波利先生逼到实施计划所必需的那一档绝望上。他出门散了个窝火的步，回来只见米丽亚姆正对着茶具发脾气：壶里闷了三刻钟的茶，抹了黄油的烤玛芬也闷成了皮子。他一言不发地坐下吃饭，主意已定。
+
+===Original===
+
+“Coming to church?” said Miriam after she had cleared away.
+
+“Rather. I got a lot to be grateful for,” said Mr. Polly.
+
+“You got what you deserve,” said Miriam.
+
+“Suppose I have,” said Mr. Polly, and went and stared out of the back window at a despondent horse in the hotel yard.
+
+===Chinese===
+
+「去教堂吗？」收拾完碗盏，米丽亚姆问。
+
+「当然。我有的是该感恩的事。」波利先生说。
+
+「你落到今天，是应得的。」米丽亚姆说。
+
+「就算是应得的吧。」波利先生说，说罢走到后窗前，望着旅馆院子里一匹垂头丧气的马出神。
+
+===Original===
+
+He was still standing there when Miriam came downstairs dressed for church. Something in his immobility struck home to her. “You’d better come to church than mope,” she said.
+
+“I shan’t mope,” he answered.
+
+She remained still for a moment. Her presence irritated him. He felt that in another moment he should say something absurd to her, make some last appeal for that understanding she had never been able to give. “Oh! *go* to church!” he said.
+
+In another moment the outer door slammed upon her. “Good riddance!” said Mr. Polly.
+
+===Chinese===
+
+他还站在那儿，米丽亚姆已经穿戴整齐下了楼，预备上教堂。他那纹丝不动的样子里有点什么，直触到她心里。「与其在这儿闷着，你还不如上教堂去。」她说。
+
+「我不会闷。」他答道。
+
+她静立了片刻。她人在跟前就叫他烦躁。他觉得再过一刻，自己就要对她说出什么荒唐话来，要作最后一次恳求，恳求那份她从来给不了的理解。「噢！*上你的*教堂去吧！」他说。
+
+再一刻，大门在她身后砰地关上。「走了干净！」波利先生说。
+
+===Original===
+
+He turned about. “I’ve had my whack,” he said.
+
+He reflected. “I don’t see she’ll have any cause to holler,” he said. “Beastly Home! Beastly Life!”
+
+For a space he remained thoughtful. “Here goes!” he said at last.
+
+===Chinese===
+
+他转过身来。「我那份罪受够了。」他说。
+
+他寻思了一下。「我看她也没什么好嚎的。」他说。「可恶的家！可恶的人生！」
+
+他出了一会儿神。「就这么干了！」他终于说。
+
+### II / 二
+
+===Original===
+
+For twenty minutes Mr. Polly busied himself about the house, making his preparations very neatly and methodically.
+
+He opened the attic windows in order to make sure of a good draught through the house, and drew down the blinds at the back and shut the kitchen door to conceal his arrangements from casual observation. At the end he would open the door on the yard and so make a clean clear draught right through the house. He hacked at, and wedged off, the tread of a stair. He cleared out the coals from under the staircase, and built a neat fire of firewood and paper there, he splashed about paraffin and arranged the lamps and can even as he had designed, and made a fine inflammable pile of things in the little parlour behind the shop. “Looks pretty arsonical,” he said as he surveyed it all. “Wouldn’t do to have a caller now. Now for the stairs!”
+
+===Chinese===
+
+足足二十分钟，波利先生在屋子里忙进忙出，各项准备做得干净利落、井井有条。
+
+他打开顶楼的窗子，确保屋里有股好穿堂风；又放下后面的百叶窗，关上厨房门，免得他的布置被偶尔一瞥瞧了去。到最后他再敞开朝院子的门，好教一股干干净净的穿堂风直贯全屋。他又砍又撬，弄掉了一级楼梯的踏板。他清出楼梯底下的存煤，用柴火和纸在那儿架起一炉齐整的火；他把石蜡油泼洒开来，把油灯和油罐照原设计摆布停当，又在铺子后头的小客厅里堆起一座漂亮的易燃物山。他把这一切检阅了一遍。「瞧着还挺有纵火气的。」他说。「这会儿可来不得客人。现在，上楼梯！」
+
+===Original===
+
+“Plenty of time,” he assured himself, and took the lamp which was to explain the whole affair, and went to the head of the staircase between the scullery and the parlour. He sat down in the twilight with the unlit lamp beside him and surveyed things. He must light the fire in the coal cellar under the stairs, open the back door, then come up them very quickly and light the paraffin puddles on each step, then sit down here again and cut his throat.
+
+He drew his razor from his pocket and felt the edge. It wouldn’t hurt much, and in ten minutes he would be indistinguishable ashes in the blaze.
+
+And this was the end of life for him!
+
+The end! And it seemed to him now that life had never begun for him, never! It was as if his soul had been cramped and his eyes bandaged from the hour of his birth. Why had he lived such a life? Why had he submitted to things, blundered into things? Why had he never insisted on the things he thought beautiful and the things he desired, never sought them, fought for them, taken any risk for them, died rather than abandon them? They were the things that mattered. Safety did not matter. A living did not matter unless there were things to live for.﻿ ﻿…
+
+He had been a fool, a coward and a fool, he had been fooled too, for no one had ever warned him to take a firm hold upon life, no one had ever told him of the littleness of fear, or pain, or death; but what was the good of going through it now again? It was over and done with.
+
+The clock in the back parlour pinged the half hour.
+
+===Chinese===
+
+「时间富余得很。」他给自己吃定心丸，拿起那盏将要解释整个事件的油灯，走到洗涤间与客厅之间的楼梯顶头。他在暮色里坐下，未点的油灯搁在手边，把全局打量了一番。他得先点着楼梯底下煤窖里的火，打开后门，再飞快跑上来，点着每级台阶上的石蜡油洼，然后回到这儿坐下，割喉。
+
+他从口袋里掏出剃刀，试了试锋口。不会太疼的，十分钟以后，他就是烈焰里一堆无从分辨的灰烬了。
+
+这就是他一生的尽头了！
+
+尽头！而他此刻才恍然，人生于他从来不曾开始过，从来不曾！仿佛从落地的时辰起，他的灵魂就受着拘束，眼睛就蒙着布。他为什么过了这样的一生？为什么事事屈从、处处误撞？为什么他从不坚持他觉得美的东西、他渴望的东西，从不追寻它们、为它们奋斗、为它们冒一点险、宁死也不肯舍弃？要紧的是那些东西。安稳不要紧。生计也不要紧——除非有值得为之活着的东西。……
+
+他一直是个傻子，一个懦夫兼傻子；他也一直受人愚弄，因为从没有人警告过他要牢牢抓住人生，从没有人对他讲过恐惧、疼痛与死亡的渺小；可现在再把这些从头想一遍，又有什么用处？一切都完了结了。
+
+后客厅的钟叮地敲了半点。
+
+===Original===
+
+“Time!” said Mr. Polly, and stood up.
+
+For an instant he battled with an impulse to put it all back, hastily, guiltily, and abandon this desperate plan of suicide forever.
+
+But Miriam would smell the paraffin!
+
+“No way out this time, O’ Man,” said Mr. Polly; and he went slowly downstairs, matchbox in hand.
+
+===Chinese===
+
+「到时候了！」波利先生说，站起身来。
+
+有那么一瞬，他同一股冲动搏斗了一场：慌慌张张、负疚深重地把一切归还原位，永远放弃这个孤注一掷的自杀计划。
+
+可米丽亚姆会闻出石蜡油味儿来！
+
+「这回可没退路了，老伙计。」波利先生说；他手握火柴盒，慢慢走下楼去。
+
+===Original===
+
+He paused for five seconds, perhaps, to listen to noises in the yard of the Royal Fishbourne Hotel before he struck his match. It trembled a little in his hand. The paper blackened, and an edge of blue flame ran outward and spread. The fire burnt up readily, and in an instant the wood was crackling cheerfully.
+
+Someone might hear. He must hurry.
+
+He lit a pool of paraffin on the scullery floor, and instantly a nest of snaky, wavering blue flame became agog for prey. He went up the stairs three steps at a time with one eager blue flicker in pursuit of him. He seized the lamp at the top. “Now!” he said and flung it smashing. The chimney broke, but the glass receiver stood the shock and rolled to the bottom, a potential bomb. Old Rumbold would hear that and wonder what it was!﻿ ﻿… He’d know soon enough!
+
+===Chinese===
+
+他停了大概五秒钟，听听皇家菲什伯恩（Fishbourne）酒店院子里的动静，然后才划着火柴。火柴在他手里微微发抖。纸黑了，一线蓝火苗向外蹿开、漫开。火很顺当地烧了起来，转眼间柴火已经噼啪作响、一片欢腾。
+
+说不定有人会听见。他得赶紧。
+
+他点着洗涤间地面上的一洼石蜡油，霎时间，一窝蛇一般摇曳的蓝火苗便张望起猎物来。他一步三级蹿上楼梯，一道急切的蓝色火光在身后紧追。他在楼梯顶上抓起油灯。「就是现在！」他说着，狠狠把它掼了下去。灯罩碎了，可玻璃油罐经受住了这一撞，一路滚到楼梯底下，成了一枚待炸的炸弹。老伦博尔德（Rumbold）会听见的，还会纳闷那是什么！……他很快就知道！
+
+===Original===
+
+Then Mr. Polly stood hesitating, razor in hand, and then sat down. He was trembling violently, but quite unafraid.
+
+He drew the blade lightly under one ear. “Lord!” but it stung like a nettle!
+
+Then he perceived a little blue thread of flame running up his leg. It arrested his attention, and for a moment he sat, razor in hand, staring at it. It must be paraffin on his trousers that had caught fire on the stairs. Of course his legs were wet with paraffin! He smacked the flicker with his hand to put it out, and felt his leg burn as he did so. But his trousers still charred and glowed. It seemed to him necessary that he must put this out before he cut his throat. He put down the razor beside him to smack with both hands very eagerly. And as he did so a thin tall red flame came up through the hole in the stairs he had made and stood still, quite still as it seemed, and looked at him. It was a strange-looking flame, a flattish salmon colour, redly streaked. It was so queer and quiet mannered that the sight of it held Mr. Polly agape.
+
+“Whuff!” went the can of paraffin below, and boiled over with stinking white fire. At the outbreak the salmon-coloured flames shivered and ducked and then doubled and vanished, and instantly all the staircase was noisily ablaze.
+
+===Chinese===
+
+接着，波利先生手握剃刀站住，踌躇片刻，又坐了下来。他抖得厉害，却全无惧意。
+
+他让刀刃在一只耳朵底下轻轻拉过。「天哪！」竟像荨麻蜇的一样刺痛！
+
+随后他看见一缕细细的蓝色火苗正顺着他的腿往上蹿。它攫住了他的注意，有一瞬间，他手握剃刀坐在那里，直勾勾盯着它。准是溅上裤子的石蜡油在楼梯上着起来了。他两条腿当然浸透了石蜡油！他用手去拍那点闪动的火苗，想拍灭它，拍的时候只觉得腿上火辣辣地烧。可裤子还在焦糊发亮。他觉得非先把这个弄灭不可，然后才能割喉。他把剃刀搁在手边，急赤白脸地伸出双手去拍。就在这时，一道细高细高的红火苗，从他凿开的楼梯窟窿里钻了上来，站定不动——瞧着是纹丝不动——望着他。那火苗模样古怪，一副扁扁的鲑鱼肉色，带着一道道红纹。它那副又怪又斯文的做派，看得波利先生目瞪口呆。
+
+「呼！」底下那罐石蜡油响了，翻涌出一股恶臭的白火。这一炸，鲑鱼肉色的火苗们哆嗦了一下、一矮身，随即一折，不见了，转眼间整道楼梯已经轰轰烈烈烧成一片。
+
+===Original===
+
+Mr. Polly sprang up and backwards, as though the uprushing tongues of fire were a pack of eager wolves.
+
+“Good Lord!” he cried like a man who wakes up from a dream.
+
+He swore sharply and slapped again at a recrudescent flame upon his leg.
+
+“What the Deuce shall I do? I’m soaked with the confounded stuff!”
+
+He had nerved himself for throat-cutting, but this was fire!
+
+He wanted to delay things, to put them out for a moment while he did his business. The idea of arresting all this hurry with water occurred to him.
+
+===Chinese===
+
+波利先生猛地向后弹起，仿佛那向上奔涌的火舌是一群急不可耐的饿狼。
+
+「老天爷！」他大叫，像个从梦里惊醒过来的人。
+
+他狠狠咒骂一声，又去拍腿上复燃的火。
+
+「这可叫我怎么办？我浑身上下浸透了这该死的玩意儿！」
+
+他咬牙横下心来准备的是割喉，可这是火！
+
+他想让事情缓一缓，先歇火片刻，等他办完自己的事。用水把这一片急茬压下去的念头，在他脑子里冒了出来。
+
+===Original===
+
+There was no water in the little parlour and none in the shop. He hesitated for a moment whether he should not run upstairs to the bedrooms and get a ewer of water to throw on the flames. At this rate Rumbold’s would be ablaze in five minutes! Things were going all too fast for Mr. Polly. He ran towards the staircase door, and its hot breath pulled him up sharply. Then he dashed out through his shop. The catch of the front door was sometimes obstinate; it was now, and instantly he became frantic. He rattled and stormed and felt the parlour already ablaze behind him. In another moment he was in the High Street with the door wide open.
+
+The staircase behind him was crackling now like horsewhips and pistol shots.
+
+He had a vague sense that he wasn’t doing as he had proposed, but the chief thing was his sense of that uncontrolled fire within. What was he going to do? There was the fire brigade station next door but one.
+
+The Fishbourne High Street had never seemed so empty.
+
+===Chinese===
+
+小客厅里没有水，铺子里也没有。他迟疑了一下，要不要跑上楼到卧室里取一罐水来浇火。照这个势头，伦博尔德家五分钟后就要烧起来！事情对波利先生来说进展得太快了。他朝楼梯间的门冲去，一股灼热的气息猛地把他逼了回来。他随即穿过铺子直冲出去。前门的门闩有时候闹别扭，这会儿正闹着，他顿时慌了神。他连拉带砸、暴跳如雷，只觉得背后的客厅已经烧成一片。转眼间他已置身大街，店门大敞四开。
+
+身后的楼梯此刻噼啪炸响，像马鞭抽打、手枪开火。
+
+他隐隐觉得自己的所作所为不合原计划，可要紧的是他心里那股失控大火的感觉。他打算怎么办？隔一个门面就是消防队站。
+
+菲什伯恩的大街，从没显得这样空过。
+
+===Original===
+
+Far off at the corner by the God’s Providence Inn a group of three stiff hobbledehoys in their black, best clothes, conversed intermittently with Taplow, the policeman.
+
+“Hi!” bawled Mr. Polly to them. “Fire! Fire!” and struck by a horrible thought, the thought of Rumbold’s deaf mother-in-law upstairs, began to bang and kick and rattle with the utmost fury at Rumbold’s shop door.
+
+“Hi!” he repeated, “*Fire!*”
+
+===Chinese===
+
+远处，天佑客栈（God’s Providence Inn）所在的拐角上，三个穿着黑色盛装、浑身僵硬的半大小子，正有一搭没一搭地跟警察塔普洛（Taplow）闲谈。
+
+「喂！」波利先生朝他们大喊。「着火了！着火了！」这时一个可怕的念头击中了他——伦博尔德家楼上那位聋老太太——他开始十成十地狂怒起来，对着伦博尔德的店门连砸带踢连擂。
+
+「喂！」他又喊，「*着火了！*」
+
+### III / 三
+
+===Original===
+
+That was the beginning of the great Fishbourne fire, which burnt its way sideways into Mr. Rusper’s piles of crates and straw, and backwards to the petrol and stabling of the Royal Fishbourne Hotel, and spread from that basis until it seemed half Fishbourne would be ablaze. The east wind, which had been gathering in strength all that day, fanned the flame; everything was dry and ready, and the little shed beyond Rumbold’s in which the local Fire Brigade kept its manual, was alight before the Fishbourne fire hose could be saved from disaster. In marvellously little time a great column of black smoke, shot with red streamers, rose out of the middle of the High Street, and all Fishbourne was alive with excitement.
+
+Much of the more respectable elements of Fishbourne society was in church or chapel; many, however, had been tempted by the blue sky and the hard freshness of spring to take walks inland, and there had been the usual disappearance of loungers and conversationalists from the beach and the back streets when at the hour of six the shooting of bolts and the turning of keys had ended the British Ramadan, that weekly interlude of drought our law imposes. The youth of the place were scattered on the beach or playing in back yards, under threat if their clothes were dirtied, and the adolescent were disposed in pairs among the more secluded corners to be found upon the outskirts of the place. Several godless youths, seasick but fishing steadily, were tossing upon the sea in old Tarbold’s, the infidel’s, boat, and the Clamps were entertaining cousins from Port Burdock. Such few visitors as Fishbourne could boast in the spring were at church or on the beach. To all these that column of smoke did in a manner address itself. “Look here!” it said, “this, within limits, is your affair; what are you going to do?”
+
+===Chinese===
+
+这就是菲什伯恩大火的开端。大火向侧面烧进了拉斯珀（Rusper）先生成堆的板条箱和稻草，向后烧到了皇家菲什伯恩酒店的汽油和马厩，又以那里为根基四处蔓延，直到半个菲什伯恩眼看都要烧起来。那股一整天越聚越猛的东风扇着火势；样样东西又干又现成；伦博尔德家后头那座本地消防队存放手动水泵的小棚子，没等菲什伯恩的水龙带从劫难里抢救出来，自己先着了。顷刻之间，一根裹着红绸带的大黑烟柱从大街当心升起，整个菲什伯恩都沸腾了。
+
+菲什伯恩社会上较为体面的成分，大半在教堂或礼拜堂里；不过也有许多人，受不住蓝天和春日那凛冽的清新的诱惑，到内陆散步去了；而到了六点钟，门闩一响、钥匙一转，英国式斋月——我国法律强加的每周禁酒间歇——一结束，海滩和后街上的闲人闲谈客照例一齐消失。这地方的少年们散在海滩上，或在后院里玩耍——衣服弄脏了便有挨罚之虞；青春期的则成双作对，分布在镇郊找得到的比较僻静的角落里。几个不信神的年轻人，晕着船却稳稳地钓着鱼，在老塔博尔德——那个异教徒——的船上随浪颠簸；克拉普（Clamp）一家正招待波特伯达克来的表亲。菲什伯恩在春天足以夸口的那寥寥几位游客，不是在教堂就是在海滩。那根烟柱多少算是冲着所有这些人说的。「瞧啊！」它说，「这事，不过分地说，是你们的事；你们打算怎么办？」
+
+===Original===
+
+The three hobbledehoys, had it been a weekday and they in working clothes, might have felt free to act, but the stiffness of black was upon them and they simply moved to the corner by Rusper’s to take a better view of Mr. Polly beating at the door. The policeman was a young, inexpert constable with far too lively a sense of the public house. He put his head inside the Private Bar to the horror of everyone there. But there was no breach of the law, thank Heaven! “Polly’s and Rumbold’s on fire!” he said, and vanished again. A window in the top story over Boomer’s shop opened, and Boomer, captain of the Fire Brigade, appeared, staring out with a blank expression. Still staring, he began to fumble with his collar and tie; manifestly he had to put on his uniform. Hinks’ dog, which had been lying on the pavement outside Wintershed’s, woke up, and having regarded Mr. Polly suspiciously for some time, growled nervously and went round the corner into Granville Alley. Mr. Polly continued to beat and kick at Rumbold’s door.
+
+Then the public houses began to vomit forth the less desirable elements of Fishbourne society, boys and men were moved to run and shout, and more windows went up as the stir increased. Tashingford, the chemist, appeared at his door, in shirt sleeves and an apron, with his photographic plate holders in his hand. And then like a vision of purpose came Mr. Gambell, the greengrocer, running out of Clayford’s Alley and buttoning on his jacket as he ran. His great brass fireman’s helmet was on his head, hiding it all but the sharp nose, the firm mouth, the intrepid chin. He ran straight to the fire station and tried the door, and turned about and met the eye of Boomer still at his upper window. “The key!” cried Mr. Gambell, “the key!”
+
+===Chinese===
+
+那三个半大小子，若是平常日子、穿着干活衣裳，兴许就放胆行动了；可这会儿一身黑衣硬邦邦箍在身上，他们只是挪到拉斯珀铺子那边的拐角上，好把波利先生砸门的场面看得更真切些。那警察是个年轻没历练的巡警，对酒馆的心思未免过分活跃。他把脑袋探进雅座酒吧，把里面诸位都吓了一跳。好在并无违法情事，谢天谢地！「波利家和伦博尔德家着火了！」他说罢又不见了。布默（Boomer）铺子顶楼的一扇窗推开了，消防队队长布默探出头来，一脸茫然地朝外张望。他一面张望，一面开始摸索衣领和领带；明摆着他得去穿制服。欣克斯（Hinks）家的狗——方才一直趴在温特谢德（Wintershed）家门外人行道上——醒了，满腹狐疑地端详了波利先生好一阵，神经质地低吼一声，绕过拐角进了格兰维尔巷（Granville Alley）。波利先生继续连砸带踢伦博尔德家的门。
+
+接着，各家酒馆开始把菲什伯恩社会上不怎么体面的成分呕吐出来；男孩和男人们撒腿奔跑、放声喊叫；骚动一剧增，又有更多窗子推了上去。药剂师塔欣福德（Tashingford）出现在自家门口，衬衫袖子外罩着围裙，手里还攥着他那些照相底片匣。跟着，像一道目标明确的幻影，菜贩甘贝尔（Gambell）先生从克莱福德巷（Clayford’s Alley）里奔出来，一边跑一边往上衣上扣扣子。他那顶大铜消防头盔扣在头上，把脑袋罩了个严实，只露出尖鼻子、坚毅的嘴和无畏的下巴。他直奔消防站推门，推不开，转过身来，正遇上还在顶楼窗口的布默的目光。「钥匙！」甘贝尔先生喊道，「钥匙！」
+
+===Original===
+
+Mr. Boomer made some inaudible explanation about his trousers and half a minute.
+
+“Seen old Rumbold?” cried Mr. Polly, approaching Mr. Gambell.
+
+“Gone over Downford for a walk,” said Mr. Gambell. “He told me! But look ’ere! We ’aven’t got the key!”
+
+===Chinese===
+
+布默先生就他的裤子和半分钟，作了一番无声的解释。
+
+「见着老伦博尔德了吗？」波利先生喊着，凑近甘贝尔先生。
+
+「去唐福德（Downford）那边散步了。」甘贝尔先生说。「他跟我说的！可你瞧！钥匙咱们拿不着！」
+
+===Original===
+
+“Lord!” said Mr. Polly, and regarded the china shop with open eyes. He *knew* the old woman must be there alone. He went back to the shop front and stood surveying it in infinite perplexity. The other activities in the street did not interest him. A deaf old lady somewhere upstairs there! Precious moments passing! Suddenly he was struck by an idea and vanished from public vision into the open door of the Royal Fishbourne Tap.
+
+And now the street was getting crowded and people were laying their hands to this and that.
+
+===Chinese===
+
+「天哪！」波利先生说，睁大眼睛望着那家瓷器铺。他*知道*，那老太太准是一个人在楼上。他走回铺面前，站在那儿打量着它，困惑得没有边际。街上别的种种活动，他一概没有兴味。一位聋老太太就在那上头的什么地方！宝贵的分分秒秒正在流逝！忽然他被一个主意击中，从公众的视野里一闪，进了皇家菲什伯恩酒店酒吧间敞开的门。
+
+这时街上渐渐挤满了人，人人都上手干这干那。
+
+===Original===
+
+Mr. Rusper had been at home reading a number of tracts upon Tariff Reform, during the quiet of his wife’s absence in church, and trying to work out the application of the whole question to ironmongery. He heard a clattering in the street and for a time disregarded it, until a cry of “Fire!” drew him to the window. He pencilled-marked the tract of Chiozza Money’s that he was reading side by side with one by Mr. Holt Schooling, made a hasty note “Bal. of Trade say 12,000,000” and went to look out. Instantly he opened the window and ceased to believe the Fiscal Question the most urgent of human affairs.
+
+“Good (kik) Gud!” said Mr. Rusper.
+
+===Chinese===
+
+拉斯珀先生趁太太上教堂、家里清静，正在家读一叠论关税改革的传单，想推敲出这整个问题之于五金杂货业的应用。他听见街上乱响，有一阵子没理会，直到一声「着火了！」把他引到窗前。他用铅笔在他正读的那份奇奥扎·莫尼（Chiozza Money）的传单上——旁边并排放着霍尔特·斯库林（Holt Schooling）先生的一份——做了记号，匆忙写下一句「贸易差额约 12,000,000」，然后出去张望。他立时推开了窗，从此不再相信财政问题是人间最紧急的事务。
+
+「好（嗝）老天！」拉斯珀先生说。
+
+===Original===
+
+For now the rapidly spreading blaze had forced the partition into Mr. Rumbold’s premises, swept across his cellar, clambered his garden wall by means of his well-tarred mushroom shed, and assailed the engine house. It stayed not to consume, but ran as a thing that seeks a quarry. Polly’s shop and upper parts were already a furnace, and black smoke was coming out of Rumbold’s cellar gratings. The fire in the engine house showed only as a sudden rush of smoke from the back, like something suddenly blown up. The fire brigade, still much under strength, were now hard at work in the front of the latter building; they had got the door open all too late, they had rescued the fire escape and some buckets, and were now lugging out their manual, with the hose already a dripping mass of molten, flaring, stinking rubber. Boomer was dancing about and swearing and shouting; this direct attack upon his apparatus outraged his sense of chivalry. The rest of the brigade hovered in a disheartened state about the rescued fire escape, and tried to piece Boomer’s comments into some tangible instructions.
+
+“Hi!” said Rusper from the window. “Kik! What’s up?”
+
+Gambell answered him out of his helmet. “Hose!” he cried. “Hose gone!”
+
+“I (kik) got hose!” cried Rusper.
+
+He had. He had a stock of several thousand feet of garden hose, of various qualities and calibres, and now he felt was the time to use it. In another moment his shop door was open and he was hurling pails, garden syringes, and rolls of garden hose out upon the pavement. “(Kik),” he cried, “undo it!” to the gathering crowd in the roadway.
+
+They did. Presently a hundred ready hands were unrolling and spreading and tangling up and twisting and hopelessly involving Mr. Rusper’s stock of hose, sustained by an unquenchable assurance that presently it would in some manner contain and convey water, and Mr. Rusper, on his knees, (kiking) violently, became incredibly busy with wire and brass junctions and all sorts of mysteries.
+
+===Chinese===
+
+此刻，迅速蔓延的大火已经攻破隔墙攻入伦博尔德先生的地界，扫过他的地窖，借着他那座沥青抹得厚厚的蘑菇棚攀上他的花园墙，直扑机房。它不作停留吞噬，倒像一件寻着了猎物的东西，一路奔去。波利的铺子和楼上几层已经成了一座熔炉，黑烟正从伦博尔德家的地窖铁栅里冒出来。机房里的火只显作后头猛冲出的一股烟，像什么东西忽然炸掉了。消防队人手仍嫌严重不足，这时正在机房前头拼命；门开得太迟，他们抢出了云梯和几只水桶，正往外拖那架手动水泵——水龙带已经成了一摊滴答的、熔化的、烧着的、发臭的橡胶。布默跳着脚咒骂呐喊；对他器械的这番正面攻击，冒犯了他的骑士气概。队里其余的人垂头丧气地围在抢救出来的云梯四周打转，尽力把布默的评点拼凑成几条摸得着的指令。
+
+「喂！」拉斯珀在窗口喊。「嗝！怎么回事？」
+
+甘贝尔从头盔里回答他。「水龙带！」他喊。「水龙带完了！」
+
+「我（嗝）有水龙带！」拉斯珀喊道。
+
+他确实有。他存着好几千英尺花园浇水管，各种成色、各种粗细都有，此刻他觉出派用场的时候到了。转眼间他的铺门大开，水桶、花园喷壶和一卷卷浇水管，被他连摔带抛地扔上人行道。「（嗝），」他朝马路里聚拢的人群喊，「解开！」
+
+他们解了。不多时，一百只现成的手开始摊开、铺展、缠绞、拧盘，把拉斯珀先生的浇水管存货搅成没有指望的一团乱麻，心里却揣着一股浇不灭的信念：这些东西马上就能以某种方式盛水、送水。拉斯珀先生跪在地上，猛烈地打着嗝，摆弄起铁丝、黄铜接头和种种神秘的物件，忙得叫人难以置信。
+
+===Original===
+
+“Fix it to the (kik) bathroom tap!” said Mr. Rusper.
+
+Next door to the fire station was Mantell and Throbson’s, the little Fishbourne branch of that celebrated firm, and Mr. Boomer, seeking in a teeming mind for a plan of action, had determined to save this building. “Someone telephone to the Port Burdock and Hampstead-on-Sea fire brigades,” he cried to the crowd and then to his fellows: “Cut away the woodwork of the fire station!” and so led the way into the blaze with a whirling hatchet that effected wonders in no time in ventilation.
+
+===Chinese===
+
+「把它接到（嗝）浴室龙头上！」拉斯珀先生说。
+
+消防站隔壁是曼特尔与思罗布森（Mantell and Throbson）公司——那家鼎鼎大名的商号设在菲什伯恩的小小分店——布默先生在他那颗沸沸扬扬的脑袋里搜索行动方案，已打定主意要保住这栋房子。「谁去给波特伯达克和海滨汉普斯特德（Hampstead-on-Sea）的消防队挂电话！」他朝人群喊，接着又朝他的队员喊：「把消防站的木构件砍掉！」说罢带头抡起一把呼呼生风的斧子冲进火里，转眼间便在通风一途上建立了奇功。
+
+===Original===
+
+But it was not, after all, such a bad idea of his. Mantell and Throbsons was separated from the fire station in front by a covered glass passage, and at the back the roof of a big outhouse sloped down to the fire station leads. The sturdy ’longshoremen, who made up the bulk of the fire brigade, assailed the glass roof of the passage with extraordinary gusto, and made a smashing of glass that drowned for a time the rising uproar of the flames.
+
+A number of willing volunteers started off to the new telephone office in obedience to Mr. Boomer’s request, only to be told with cold official politeness by the young lady at the exchange that all that had been done on her own initiative ten minutes ago. She parleyed with these heated enthusiasts for a space, and then returned to the window.
+
+===Chinese===
+
+不过他这主意，终归不算坏。曼特尔与思罗布森分店与消防站之间，前头隔着一道带玻璃顶棚的廊子，后头有一座大外屋的屋顶，斜接着消防站的铅皮房檐。那些组成消防队主体的壮实滩工，以非凡的兴头向廊子的玻璃顶发起猛攻，砸出一片玻璃碎裂之声，一时竟把烈焰步步高涨的喧嚣压了下去。
+
+一批热心的志愿者遵照布默先生的请求，向新开的电话局奔去，结果只落得接线台上那位年轻小姐以冷冰冰的官式礼貌相告：那一切，她十分钟前已经自作主张办妥了。她跟这些头脑发热的热心人交涉了一阵，然后回到窗前。
+
+===Original===
+
+And indeed the spectacle was well worth looking at. The dusk was falling, and the flames were showing brilliantly at half a dozen points. The Royal Fishbourne Hotel Tap, which adjoined Mr. Polly to the west, was being kept wet by the enthusiastic efforts of a string of volunteers with buckets of water, and above at a bathroom window the little German waiter was busy with the garden hose. But Mr. Polly’s establishment looked more like a house afire than most houses on fire contrive to look from start to finish. Every window showed eager flickering flames, and flames like serpents’ tongues were licking out of three large holes in the roof, which was already beginning to fall in. Behind, larger and abundantly spark-shot gusts of fire rose from the fodder that was now getting alight in the Royal Fishbourne Hotel stables. Next door to Mr. Polly, Mr. Rumbold’s house was disgorging black smoke from the gratings that protected its underground windows, and smoke and occasional shivers of flame were also coming out of its first-floor windows. The fire station was better alight at the back than in front, and its woodwork burnt pretty briskly with peculiar greenish flickerings, and a pungent flavour. In the street an inaggressively disorderly crowd clambered over the rescued fire escape and resisted the attempts of the three local constables to get it away from the danger of Mr. Polly’s tottering façade, a cluster of busy forms danced and shouted and advised on the noisy and smashing attempt to cut off Mantell and Throbson’s from the fire station that was still in ineffectual progress. Further a number of people appeared to be destroying interminable red and grey snakes under the heated direction of Mr. Rusper; it was as if the High Street had a plague of worms, and beyond again the more timid and less active crowded in front of an accumulation of arrested traffic. Most of the men were in Sabbatical black, and this and the white and starched quality of the women and children in their best clothes gave a note of ceremony to the whole affair.
+
+===Chinese===
+
+这景象确实大值一看。暮色四合，火光已在五六个点上灿然亮起。与波利先生家西面毗邻的皇家菲什伯恩酒店酒吧间，正被一长串拎水桶的志愿者卖力泼水护住，楼上浴室窗口，那个小个子德国侍者正忙着应付花园浇水管。可波利先生的产业，比绝大多数着火的房子从头到尾所能装点的模样，更像一栋着火的房子。每扇窗子里都是急切跳动的火苗，蛇信子似的火舌正舔出屋顶的三个大窟窿——屋顶已开始坍陷。再往后，皇家菲什伯恩酒店马厩里正着起来的草料，蹿起一股股更大、火星四溅的火风。波利先生隔壁，伦博尔德先生的房子正从护卫地下窗户的铁栅里喷吐黑烟，二楼窗里也不时有烟冒出、间或一阵火苗的悸动。消防站后面比前头烧得更旺，木构件噼啪作响地烧着，带着一种特别的绿莹莹的闪烁和一股刺鼻的气味。街上，一群不具攻击性却乱作一团的人爬上抢救出来的云梯，抗拒着三名本地巡警把云梯挪离波利先生那面摇摇欲坠门脸的努力；一簇忙碌的身影，围着那桩仍在徒劳推进的、要把曼特尔与思罗布森分店同消防站砍断开来的喧闹砸击工程，又跳又喊又出主意。再过去，好些人看样子正在拉斯珀先生火急火燎的指挥下消灭那没完没了的红灰二色长蛇，仿佛这条大街闹起了蠕虫瘟疫；再往外，胆子更小、手脚更少的人，挤在一长列被截停的车辆前头。男人们多半一身安息日黑衣，加上妇女儿童浆挺雪白的盛装，给整个事件添上了一笔典礼的调子。
+
+===Original===
+
+For a moment the attention of the telephone clerk was held by the activities of Mr. Tashingford, the chemist, who, regardless of everyone else, was rushing across the road hurling fire grenades into the fire station and running back for more, and then her eyes lifted to the slanting outhouse roof that went up to a ridge behind the parapet of Mantell and Throbson’s. An expression of incredulity came into the telephone operator’s eyes and gave place to hard activity. She flung up the window and screamed out: “Two people on the roof up there! Two people on the roof!”
+
+===Chinese===
+
+有一阵子，接线小姐的注意力叫药剂师塔欣福德先生的行动勾住了——他全然不顾旁人，正冲过马路，把灭火弹一颗颗掷进消防站，又跑回去再拿；随后她抬起眼，望见那面斜斜的外屋屋顶——它一路向上，通到曼特尔与思罗布森分店女儿墙后头的一道屋脊。难以置信的神色浮上接线员的眼睛，随即化作果断的行动。她猛地推开窗，尖声叫喊：「上头屋顶有两个人！屋顶上有两个人！」
+
+### IV / 四
+
+===Original===
+
+Her eyes had not deceived her. Two figures which had emerged from the upper staircase window of Mr. Rumbold’s and had got after a perilous paddle in his cistern, on to the fire station, were now slowly but resolutely clambering up the outhouse roof towards the back of the main premises of Messrs. Mantell and Throbson’s. They clambered slowly and one urged and helped the other, slipping and pausing ever and again, amidst a constant trickle of fragments of broken tile.
+
+One was Mr. Polly, with his hair wildly disordered, his face covered with black smudges and streaked with perspiration, and his trouser legs scorched and blackened; the other was an elderly lady, quietly but becomingly dressed in black, with small white frills at her neck and wrists and a Sunday cap of ecru lace enlivened with a black velvet bow. Her hair was brushed back from her wrinkled brow and plastered down tightly, meeting in a small knob behind; her wrinkled mouth bore that expression of supreme resolution common with the toothless aged. She was shaky, not with fear, but with the vibrations natural to her years, and she spoke with the slow quavering firmness of the very aged.
+
+===Chinese===
+
+她的眼睛没有看错。两个人影——他们从伦博尔德先生家楼梯高层的窗口钻出来，在他家水槽里冒着险趟了几步，上了消防站的房顶——此刻正缓慢而坚决地往那外屋屋顶上爬，朝曼特尔与思罗布森公司正屋的后身去。他们爬得慢，一个催着、帮着另一个，不时打滑、停顿，身边碎瓦片一刻不停地簌簌往下滑。
+
+一个是波利先生，头发乱得没了样，脸上一块块黑灰、一道道汗渍，裤腿烧得焦黑；另一位是位上了年纪的太太，一身黑衣素净而得体，领口和手腕镶着小小的白褶边，礼拜天戴的米色蕾丝软帽上缀一个黑丝绒蝴蝶结，添了几分生气。她的头发从起皱的额前往后梳，抿得紧紧的，在脑后收成一个小髻；她那张起皱的嘴上，带着无牙高龄者共有的一种至高的决绝。她哆哆嗦嗦，不是因为怕，而是她这把年纪天然的震颤；她说话，带着极高龄的人那种缓慢、发颤、却又坚定不移的调子。
+
+===Original===
+
+“I don’t mind scrambling,” she said with piping inflexibility, “but I can’t jump and I *wunt* jump.”
+
+“Scramble, old lady, then﻿—scramble!” said Mr. Polly, pulling her arm. “It’s one up and two down on these blessed tiles.”
+
+“It’s not what I’m used to,” she said.
+
+“Stick to it!” said Mr. Polly, “live and learn,” and got to the ridge and grasped at her arm to pull her after him.
+
+“I can’t jump, mind ye,” she repeated, pressing her lips together. “And old ladies like me mustn’t be hurried.”
+
+===Chinese===
+
+「爬我不嫌，」她用尖细而不容更改的声气说，「可我不能跳，也*不*跳。」
+
+「那就爬吧，老太太，爬！」波利先生拽着她的胳膊说。「这倒霉瓦片，进一步要退两步。」
+
+「这不合我的习惯。」她说。
+
+「撑住！」波利先生说，「活到老，学到老。」他攀上屋脊，抓住她的胳膊，把她拉上来跟在自己身后。
+
+「我不能跳，你记着，」她又说一遍，抿紧了嘴唇。「像我这样的老太太，急不得。」
+
+===Original===
+
+“Well, let’s get as high as possible anyhow!” said Mr. Polly, urging her gently upward. “Shinning up a waterspout in your line? Near as you’ll get to Heaven.”
+
+“I *can’t* jump,” she said. “I can do anything but jump.”
+
+“Hold on!” said Mr. Polly, “while I give you a boost. That’s﻿—wonderful.”
+
+“So long as it isn’t jumping.﻿ ﻿…”
+
+===Chinese===
+
+「好吧，反正能爬多高是多高！」波利先生说，轻轻往上撺掇她。「顺着一根水落管往上蹿，算你们那一行的本事吧？这可是你离天堂最近的一回了。」
+
+「我*不能*跳，」她说。「除了跳，我什么都干得了。」
+
+「抓稳！」波利先生说，「我托你一把。这就——太好啦。」
+
+「只要不是跳就行。……」
+
+===Original===
+
+The old lady grasped the parapet above, and there was a moment of intense struggle.
+
+“Urup!” said Mr. Polly. “Hold on! Gollys! where’s she gone to?﻿ ﻿…”
+
+Then an ill-mended, wavering, yet very reassuring spring side boot appeared for an instant.
+
+“Thought perhaps there wasn’t any roof there!” he explained, scrambling up over the parapet beside her.
+
+===Chinese===
+
+老太太抓住头顶的女儿墙，有一瞬间是一场激烈的搏斗。
+
+「上来！」波利先生说。「抓稳！老天！她人呢？……」
+
+随后，一只补得潦草、歪歪斜斜、却极叫人放心的松紧边半筒靴，闪现了一下。
+
+「我还当那边没有屋顶呢！」他一边翻过女儿墙爬到她身旁，一边解释。
+
+===Original===
+
+“I’ve never been out on a roof before,” said the old lady. “I’m all disconnected. It’s very bumpy. Especially that last bit. Can’t we sit here for a bit and rest? I’m not the girl I use to be.”
+
+“You sit here ten minutes,” shouted Mr. Polly, “and you’ll pop like a roast chestnut. Don’t understand me? *Roast chestnut!* **Roast chestnut**! **Pop**! There ought to be a limit to deafness. Come on round to the front and see if we can find an attic window. Look at this smoke!”
+
+“Nasty!” said the old lady, her eyes following his gesture, puckering her face into an expression of great distaste.
+
+===Chinese===
+
+「我这辈子头一回上房顶，」老太太说。「我浑身都散了架了。这上头坑坑洼洼的。尤其最后那一段。咱们能不能在这儿坐一会儿歇歇？我可不是从前那个丫头了。」
+
+「你在这儿坐上十分钟，」波利先生喊道，「就会像烤栗子一样噼啪炸开。听不懂我的话？*烤栗子！***烤栗子**！**炸**！聋也该有个限度。来，绕到前头去，看咱们能不能找着一扇阁楼窗。瞧瞧这烟！」
+
+「呛人！」老太太说，眼睛随着他的手势望去，脸皱成一副深恶痛绝的表情。
+
+===Original===
+
+“Come on!”
+
+“Can’t hear a word you say.”
+
+He pulled her arm. “Come on!”
+
+She paused for a moment to relieve herself of a series of entirely unexpected chuckles. “*Sich* goings on!” she said, “I never did! Where’s he going now?” and came along behind the parapet to the front of the drapery establishment.
+
+===Chinese===
+
+「来！」
+
+「你说什么，我一个字也听不见。」
+
+他拽她的胳膊。「来！」
+
+她停了片刻，卸下一串全然出乎意料的咯咯轻笑。「*这样*的折腾！」她说，「我活到这岁数没经过！这会儿他又要上哪儿去？」说罢沿着女儿墙里侧，跟到了那家绸布庄的正面。
+
+===Original===
+
+Below, the street was now fully alive to their presence, and encouraged the appearance of their heads by shouts and cheers. A sort of free fight was going on round the fire escape, order represented by Mr. Boomer and the very young policeman, and disorder by some partially intoxicated volunteers with views of their own about the manipulation of the apparatus. Two or three lengths of Mr. Rusper’s garden hose appeared to have twined themselves round the ladder. Mr. Polly watched the struggle with a certain impatience, and glanced ever and again over his shoulder at the increasing volume of smoke and steam that was pouring up from the burning fire station. He decided to break an attic window and get in, and so try and get down through the shop. He found himself in a little bedroom, and returned to fetch his charge. For some time he could not make her understand his purpose.
+
+“Got to come at once!” he shouted.
+
+“I hain’t *’ad* *sich* a time for years!” said the old lady.
+
+“We’ll have to get down through the house!”
+
+“Can’t do no jumpin’,” said the old lady. “No!”
+
+===Chinese===
+
+底下，街上的人已经完全察觉了他们的存在，用呐喊和欢呼给他们探出的脑袋打气。云梯四周正进行着一场准混战：秩序一方由布默先生和那个非常年轻的警察代表，混乱一方由几个半醉的志愿者代表——他们对如何摆弄这器械自有主张。拉斯珀先生的花园浇水管，有两三截看样子已经自行缠上了梯子。波利先生带着几分不耐烦观望着这场争斗，又不时回头，瞥一眼正从燃烧的消防站里滚滚涌出的越来越浓的烟和蒸汽。他决定砸开一扇阁楼窗钻进去，试试从铺子里下楼。他落进一间小卧室，又折回去接他照管的人。有好一阵子，他没法让她明白他的意图。
+
+「必须马上过来！」他喊。
+
+「我好多年没*过过*这么*一番*光景了！」老太太说。
+
+「咱们得从房子里下去！」
+
+「可不能跳，」老太太说。「不跳！」
+
+===Original===
+
+She yielded reluctantly to his grasp.
+
+She stared over the parapet. “Runnin’ and scurrying about like black beetles in a kitchin,” she said.
+
+“We’ve got to hurry.”
+
+“Mr. Rumbold ’e’s a very quiet man. ’E likes everything quiet. He’ll be surprised to see me ’ere! Why!﻿—there ’e is!” She fumbled in her garments mysteriously and at last produced a wrinkled pocket handkerchief and began to wave it.
+
+“Oh, come **on**!” cried Mr. Polly, and seized her.
+
+===Chinese===
+
+她老大不情愿地任他抓住了。
+
+她扒着女儿墙往外看。「跑来窜去，跟厨房里的黑甲虫一个样。」她说。
+
+「咱们得抓紧。」
+
+「伦博尔德先生是个顶安静的人。他就喜欢样样都安安静静。他瞧见我在这儿，准得吃一惊！哎呀！——他在那儿呢！」她在衣裳里神神秘秘地摸索，终于掏出一块皱巴巴的随身手绢，开始挥舞。
+
+「噢，快**走**吧！」波利先生喊道，一把抓住她。
+
+===Original===
+
+He got her into the attic, but the staircase, he found, was full of suffocating smoke, and he dared not venture below the next floor. He took her into a long dormitory, shut the door on those pungent and pervasive fumes, and opened the window to discover the fire escape was now against the house, and all Fishbourne boiling with excitement as an immensely helmeted and active and resolute little figure ascended. In another moment the rescuer stared over the windowsill, heroic, but just a trifle self-conscious and grotesque.
+
+“Lawks a mussy!” said the old lady. “Wonders and Wonders! Why! it’s Mr. Gambell! ’Iding ’is ’ed in that thing! I *never* did!”
+
+“Can we get her out?” said Mr. Gambell. “There’s not much time.”
+
+“He might git stuck in it.”
+
+“*You’ll* get stuck in it,” said Mr. Polly, “come along!”
+
+===Chinese===
+
+他把她弄进了阁楼，却发现楼梯间满是呛人的浓烟，他不敢冒险下到再底下一层。他把她带进一间长长的宿舍，把那股刺鼻钻脑的烟气关在门外，推开窗，发现云梯已经靠上了房子，整个菲什伯恩沸反盈天，只见一个顶着巨大头盔、活跃而坚决的小小身影正往上攀。转眼间，那位救援者从窗台上探出头来，英武，只是稍稍带了点自我意识的痕迹，显得怪模怪样。
+
+「我的老天爷！」老太太说。「奇了又奇！哎呀！是甘贝尔先生！把脑袋藏在那玩意儿里！我可真是没见过！」
+
+「能把她弄出去吗？」甘贝尔先生说。「时间不多了。」
+
+「他没准儿会卡在里头。」
+
+「*你*才要卡在里头呢，」波利先生说，「跟我来！」
+
+===Original===
+
+“Not for jumpin’ I don’t,” said the old lady, understanding his gestures rather than his words. “Not a bit of it. I bain’t no good at jumping and I *wunt*.”
+
+They urged her gently but firmly towards the window.
+
+“You lemme do it my own way,” said the old lady at the sill.﻿ ﻿…
+
+“I could do it better if e’d take it off.”
+
+“Oh! *carm* on!”
+
+“It’s wuss than Carter’s stile,” she said, “before they mended it. With a cow a-looking at you.”
+
+===Chinese===
+
+「要跳我可不跳，」老太太说，她听懂的是他的手势，不是他的话。「一点儿也不跳。我跳不来，也*不*跳。」
+
+他们轻轻却坚决地把她往窗口劝。
+
+「你们让我按自己的法子来。」老太太在窗台上说。……
+
+「他要是肯把那玩意儿摘了，我还能利索些。」
+
+「噢！*别磨蹭*了！」
+
+「这比卡特家那道栅栏梯还难，」她说，「没修那阵子。还搁着一头母牛盯你瞧。」
+
+===Original===
+
+Mr. Gambell hovered protectingly below. Mr. Polly steered her aged limbs from above. An anxious crowd below babbled advice and did its best to upset the fire escape. Within, streamers of black smoke were pouring up through the cracks in the floor. For some seconds the world waited while the old lady gave herself up to reckless mirth again. “*Sich* times!” she said, and “*Poor* Rumbold!”
+
+Slowly they descended, and Mr. Polly remained at the post of danger steadying the long ladder until the old lady was in safety below and sheltered by Mr. Rumbold (who was in tears) and the young policeman from the urgent congratulations of the crowd. The crowd was full of an impotent passion to participate. Those nearest wanted to shake her hand, those remoter cheered.
+
+“The fust fire I was ever in and likely to be my last. It’s a scurryin’, ’urryin’ business, but I’m real glad I haven’t missed it,” said the old lady as she was borne rather than led towards the refuge of the Temperance Hotel.
+
+Also she was heard to remark: “ ’E was saying something about ’ot chestnuts. *I* ’aven’t ’ad no ’ot chestnuts.”
+
+Then the crowd became aware of Mr. Polly awkwardly negotiating the top rungs of the fire escape. “ ’Ere ’e comes!” cried a voice, and Mr. Polly descended into the world again out of the conflagration he had lit to be his funeral pyre, moist, excited, and tremendously alive, amidst a tempest of applause. As he got lower and lower the crowd howled like a pack of dogs at him. Impatient men unable to wait for him seized and shook his descending boots, and so brought him to earth with a run. He was rescued with difficulty from an enthusiast who wished to slake at his own expense and to his own accompaniment a thirst altogether heroic. He was hauled into the Temperance Hotel and flung like a sack, breathless and helpless, into the tear-wet embrace of Miriam.
+
+===Chinese===
+
+甘贝尔先生在下面护着。波利先生在上头掌着她那副老骨头老腿的舵。底下焦灼的人群叽叽喳喳出主意，同时使出浑身解数要掀翻云梯。屋里，一条条黑烟正从地板缝里往上灌。有那么几秒钟，全世界都在等待，而老太太又一次沉浸在忘乎所以的欢乐里。「*这样*的光景！」她说，还有「*可怜的*伦博尔德！」
+
+他们缓缓地下了云梯，波利先生一直守在危险岗位上扶稳那架长梯，直到老太太在下面安然落地，由伦博尔德先生（他眼泪汪汪）和那年轻警察护住，挡开人群热切的道贺。人群满怀一股无从插手的干着急。近处的想跟她握手，远些的就欢呼。
+
+「这是我这辈子头一场火，多半也是最后一场。又是奔又是赶的营生，可我没错过它，真叫高兴。」老太太被众人半抬半领着，送往禁酒旅馆避难时说。
+
+后来还听得她议论：「他方才念叨什么热栗子来着。*我*可是一颗热栗子也没吃着。」
+
+接着，人群看见波利先生正笨手笨脚地挪过云梯顶上的横档。「他下来啦！」一个声音喊道。波利先生从那场他亲手点燃、原要作自己火葬柴堆的大火里，重新降回人间——浑身水湿、激动不已、生气勃勃——置身于暴风雨般的喝彩声中。他越降越低，人群冲他像一群狗似的狂吠。等不及的男人们一把攥住他下行的靴子摇了又摇，害得他一路小跑着落了地。有个热心人非要自掏腰包、亲自作陪，替他浇一浇那十足英雄气概的干渴，好不容易才把他从这个热心人手里解救出来。他被拖进禁酒旅馆，像一口麻袋似的，上气不接下气、全无办法地，被掼进米丽亚姆泪水湿透的怀抱。
+
+### V / 五
+
+===Original===
+
+With the dusk and the arrival of some county constabulary, and first one and presently two other fire engines from Port Burdock and Hampstead-on-Sea, the local talent of Fishbourne found itself forced back into a secondary, less responsible and more observant role. I will not pursue the story of the fire to its ashes, nor will I do more than glance at the unfortunate Mr. Rusper, a modern Laocoön, vainly trying to retrieve his scattered hose amidst the tramplings and rushings of the Port Burdock experts.
+
+In a small sitting-room of the Fishbourne Temperance Hotel a little group of Fishbourne tradesmen sat and conversed in fragments and anon went to the window and looked out upon the smoking desolation of their homes across the way, and anon sat down again. They and their families were the guests of old Lady Bargrave, who had displayed the utmost sympathy and interest in their misfortunes. She had taken several people into her own house at Everdean, had engaged the Temperance Hotel as a temporary refuge, and personally superintended the housing of Mantell and Throbson’s homeless assistants. The Temperance Hotel became and remained extremely noisy and congested, with people sitting about anywhere, conversing in fragments and totally unable to get themselves to bed. The manager was an old soldier, and following the best traditions of the service saw that everyone had hot cocoa. Hot cocoa seemed to be about everywhere, and it was no doubt very heartening and sustaining to everyone. When the manager detected anyone disposed to be drooping or pensive he exhorted that person at once to drink further hot cocoa and maintain a stout heart.
+
+===Chinese===
+
+随着暮色降临、郡警察队开到，加上先一辆、随即又两辆从波特伯达克和海滨汉普斯特德开来的消防车，菲什伯恩的本地方才发觉，自己被挤回到次要的、责任较轻而旁观较重的位置上去了。我不打算把这场火的故事一路追到灰烬，也不打算对那位不幸的拉斯珀先生——一位现代的拉奥孔（Laocoön）——多作停留：他正徒劳地想在波特伯达克行家们的踩踏奔忙之间，捡回他散了场的水龙带。
+
+在菲什伯恩禁酒旅馆的一间小起居室里，一小群菲什伯恩店主坐着，断断续续地交谈，不时走到窗前，望望马路对面他们那些还在冒烟的、成了废墟的家业，然后又坐下。他们和他们的家眷是巴格雷夫老夫人（Lady Bargrave）的客人——她对他们的不幸表现出了最大的同情和关切。她把好几个人接到自己在埃弗迪恩（Everdean）的宅子里，包下禁酒旅馆作临时避难所，还亲自督导安置曼特尔与思罗布森家无家可归的店员。禁酒旅馆从此变得、并且一直保持极度嘈杂拥挤，人们随处乱坐，谈话东一句西一句，完全没法让自己上床睡觉。经理是个老兵，遵循军队的最佳传统，务必让人人都喝上热可可。热可可仿佛到处都是，对每个人无疑都很提神、很滋养。经理一旦发觉有谁显出委顿或沉思的样子，便立刻劝那个人再喝些热可可，保持一颗坚强的心。
+
+===Original===
+
+The hero of the occasion, the centre of interest, was Mr. Polly. For he had not only caused the fire by upsetting a lighted lamp, scorching his trousers and narrowly escaping death, as indeed he had now explained in detail about twenty times, but he had further thought at once of that amiable but helpless old lady next door, had shown the utmost decision in making his way to her over the yard wall of the Royal Fishbourne Hotel, and had rescued her with persistence and vigour in spite of the levity natural to her years. Everyone thought well of him and was anxious to show it, more especially by shaking his hand painfully and repeatedly. Mr. Rumbold, breaking a silence of nearly fifteen years, thanked him profusely, said he had never understood him properly and declared he ought to have a medal. There seemed to be a widely diffused idea that Mr. Polly ought to have a medal. Hinks thought so. He declared, moreover, and with the utmost emphasis, that Mr. Polly had a crowded and richly decorated interior﻿—or words to that effect. There was something apologetic in this persistence; it was as if he regretted past intimations that Mr. Polly was internally defective and hollow. He also said that Mr. Polly was a “white man,” albeit, as he developed it, with a liver of the deepest chromatic satisfactions.
+
+Mr. Polly wandered centrally through it all, with his face washed and his hair carefully brushed and parted, looking modest and more than a little absentminded, and wearing a pair of black dress trousers belonging to the manager of the Temperance Hotel﻿—a larger man than himself in every way.
+
+He drifted upstairs to his fellow-tradesmen, and stood for a time staring into the littered street, with its pools of water and extinguished gas lamps. His companions in misfortune resumed a fragmentary disconnected conversation. They touched now on one aspect of the disaster and now on another, and there were intervals of silence. More or less empty cocoa cups were distributed over the table, mantelshelf and piano, and in the middle of the table was a tin of biscuits, into which Mr. Rumbold, sitting round-shoulderedly, dipped ever and again in an absentminded way, and munched like a distant shooting of coals. It added to the solemnity of the affair that nearly all of them were in their black Sunday clothes; little Clamp was particularly impressive and dignified in a wide open frock coat, a Gladstone-shaped paper collar, and a large white and blue tie. They felt that they were in the presence of a great disaster, the sort of disaster that gets into the papers, and is even illustrated by blurred photographs of the crumbling ruins. In the presence of that sort of disaster all honourable men are lugubrious and sententious.
+
+===Chinese===
+
+这一场合的英雄、众人瞩目的中心，是波利先生。因为他不但打翻一盏点着的油灯引起火灾、烧焦了裤子、险些丧命——这些他如今已经详详细细解释了大约二十遍——而且他随即就想到了隔壁那位和蔼而无依无靠的老太太，以极大的果断翻过皇家菲什伯恩酒店的院墙寻到她，不顾她这年纪天然的轻快，以坚韧和干劲把她救了出来。人人都对他心存好感，并且急于表露，尤其是把他的手握得生疼、握了一遍又一遍。伦博尔德先生打破了近十五年的沉默，对他千恩万谢，说自己从来没有真正了解过他，还宣称他该得一枚奖章。似乎有一种广为流传的想法，认为波利先生该得一枚奖章。欣克斯就这么想。他还进而以最重的语气宣称，波利先生有一副拥挤而装潢考究的内里——或者诸如此类的话。这份执着里带着几分赔情；仿佛他是在为过去那些暗示——暗示波利先生内里有缺陷、是空心的——表示歉意。他还说波利先生是个「白人」（意谓好汉），只是照他的发挥，此人长着一部颜色深得最称心如意的肝脏。
+
+波利先生在这一切的中心游游荡荡，脸洗干净了，头发仔细梳过、分了头路，看上去谦逊，又不止一点点心不在焉，下身穿着一条属于禁酒旅馆经理的黑色礼服裤——那位可是个处处比他大一圈的人。
+
+他飘上楼，来到他那伙同业中间，站着望了一会儿那条狼藉的大街——一洼洼水，熄了的煤气灯。他的患难同伴们继续着断断续续、接不上茬的谈话。他们时而谈到灾难的这个侧面，时而谈到那个侧面，中间夹着一阵阵沉默。半空不空的可可杯，散布在桌子上、壁炉架上和钢琴上，桌子当心是一听饼干，伦博尔德先生弓着背坐在那里，心不在焉地时不时伸手拈一块，嚼起来像远处煤块的爆响。这场合的庄严，还因为几乎人人都穿着黑色礼拜天衣服而加重了几分；小克拉普尤其威风、尤其庄重——一件敞得大开的长礼服，一个格莱斯顿式的纸领子，一条蓝白大领结。他们觉得自己正身处一场大灾难之中——那种能上报纸的灾难，甚至配得上崩塌废墟的模糊照片。身处那样的灾难，所有体面人都一脸悲怆、满口格言。
+
+===Original===
+
+And yet it is impossible to deny a certain element of elation. Not one of those excellent men but was already realising that a great door had opened, as it were, in the opaque fabric of destiny, that they were to get their money again that had seemed sunken forever beyond any hope in the deeps of retail trade. Life was already in their imagination rising like a Phoenix from the flames.
+
+“I suppose there’ll be a public subscription,” said Mr. Clamp.
+
+“Not for those who’re insured,” said Mr. Wintershed.
+
+“I was thinking of them assistants from Mantell and Throbson’s. They must have lost nearly everything.”
+
+“They’ll be looked after all right,” said Mr. Rumbold. “Never fear.”
+
+Pause.
+
+===Chinese===
+
+然而，也否认不了其中那一股昂扬。这伙好人里，没有一个不已经意识到：命运那匹不透明的织物上，仿佛豁然敞开了一扇大门，他们那笔在零售业深渊里看似永远沉没、再无指望的钱，就要回到他们手里了。在他们的想象里，生活已经像凤凰一般，从烈焰中冉冉升起。
+
+「我想会有一场公众募捐吧。」克拉普先生说。
+
+「上了保险的就没有。」温特谢德先生说。
+
+「我想的是曼特尔与思罗布森家的那些店员。他们怕是几乎什么都丢了。」
+
+「他们自会有人照应，错不了。」伦博尔德先生说。「别担心。」
+
+一阵静默。
+
+===Original===
+
+“*I’m* insured,” said Mr. Clamp, with unconcealed satisfaction. “Royal Salamander.”
+
+“Same here,” said Mr. Wintershed.
+
+“Mine’s the Glasgow Sun,” Mr. Hinks remarked. “Very good company.”
+
+“You insured, Mr. Polly?”
+
+“He deserves to be,” said Rumbold.
+
+===Chinese===
+
+「*我*可是上了保险的。」克拉普先生说，毫不掩饰得意。「皇家火蜥蜴。」
+
+「我也一样。」温特谢德先生说。
+
+「我保的是格拉斯哥太阳。」欣克斯先生说。「顶好的公司。」
+
+「你上了保险吗，波利先生？」
+
+「他是该上一份的。」伦博尔德说。
+
+===Original===
+
+“Rather,” said Hinks. “Blowed if he don’t. Hard lines it *would* be﻿—if there wasn’t something for him.”
+
+“Commercial and General,” answered Mr. Polly over his shoulder, still staring out of the window. “Oh! I’m all right.”
+
+The topic dropped for a time, though manifestly it continued to exercise their minds.
+
+===Chinese===
+
+「可不是嘛。」欣克斯说。「他要没保才怪呢。那才叫*惨*呢——要是竟没有他一份的话。」
+
+「商业通用。」波利先生隔着肩膀答话，眼睛仍望着窗外。「噢！我错不了。」
+
+话题搁下了一阵子，不过明摆着，它还在他们脑子里运转。
+
+===Original===
+
+“It’s cleared me out of a lot of old stock,” said Mr. Wintershed; “that’s one good thing.”
+
+The remark was felt to be in rather questionable taste, and still more so was his next comment.
+
+“Rusper’s a bit sick it didn’t reach *’im*.”
+
+Everyone looked uncomfortable, and no one was willing to point the reason why Rusper should be a bit sick.
+
+“Rusper’s been playing a game of his own,” said Hinks. “Wonder what he thought he was up to! Sittin’ in the middle of the road with a pair of tweezers he was, and about a yard of wire﻿—mending somethin’. Wonder he warn’t run over by the Port Burdock engine.”
+
+===Chinese===
+
+「这场火替我清掉了一大堆陈年旧货，」温特谢德先生说；「这算是一桩好处。」
+
+大家都觉得这话有点不太得体，而他的下一句评点，就更加不得体了。
+
+「拉斯珀有点窝火，火没烧到*他*家。」
+
+人人都显得不自在，谁也不肯点明，拉斯珀为什么该有点窝火。
+
+「拉斯珀一直在玩他自己的把戏。」欣克斯说。「真不知道他打的什么谱！他坐在马路当间儿，拿着一把镊子，还有一码来长的铁丝——修着什么东西。没让波特伯达克的消防车碾着，真是奇了。」
+
+===Original===
+
+Presently a little chat sprang up upon the causes of fires, and Mr. Polly was moved to tell how it had happened for the one and twentieth time. His story had now become as circumstantial and exact as the evidence of a police witness. “Upset the lamp,” he said. “I’d just lighted it, I was going upstairs, and my foot slipped against where one of the treads was a bit rotten, and down I went. Thing was aflare in a moment!﻿ ﻿…”
+
+He yawned at the end of the discussion, and moved doorward.
+
+“So long,” said Mr. Polly.
+
+“Good night,” said Mr. Rumbold. “You played a brave man’s part! If you don’t get a medal﻿—”
+
+===Chinese===
+
+不多时，一场关于火灾起因的小小闲谈开了头，波利先生不由得第二十一次讲起事情的经过。他的故事如今已经讲得像警方案情证词一样详确。「打翻了油灯，」他说。「我刚点上它，正要上楼，脚在一级有点朽烂的踏板上打了个滑，就摔下去了。那玩意儿一眨眼就着了！……」
+
+讨论到末了，他打了个哈欠，朝门口挪去。
+
+「回见。」波利先生说。
+
+「晚安。」伦博尔德先生说。「你今天干的是勇者的活儿！要是你竟得不到一枚奖章——」
+
+===Original===
+
+He left an eloquent pause.
+
+“ ’Ear, ’ear!” said Mr. Wintershed and Mr. Clamp. “Goo’night, O’ Man,” said Mr. Hinks.
+
+“Goo’night All,” said Mr. Polly.﻿ ﻿…
+
+===Chinese===
+
+他留下了一个意味深长的停顿。
+
+「说得好！说得好！」温特谢德先生和克拉普先生说。「晚安，老伙计。」欣克斯先生说。
+
+「大伙儿统统晚安。」波利先生说。……
+
+===Original===
+
+He went slowly upstairs. The vague perplexity common to popular heroes pervaded his mind. He entered the bedroom and turned up the electric light. It was quite a pleasant room, one of the best in the Temperance Hotel, with a nice clean flowered wallpaper, and a very large looking-glass. Miriam appeared to be asleep, and her shoulders were humped up under the clothes in a shapeless, forbidding lump that Mr. Polly had found utterly loathsome for fifteen years. He went softly over to the dressing-table and surveyed himself thoughtfully. Presently he hitched up the trousers. “Miles too big for me,” he remarked. “Funny not to have a pair of breeches of one’s own.﻿ ﻿… Like being born again. Naked came I into the world.﻿ ﻿…”
+
+Miriam stirred and rolled over, and stared at him.
+
+“Hello!” she said.
+
+===Chinese===
+
+他慢慢地上了楼。民众英雄惯有的那种茫然困惑，弥漫在他心头。他走进卧室，拧亮电灯。这是间相当舒服的房间，禁酒旅馆里数一数二的，糊着漂亮干净的花壁纸，还有一面很大的穿衣镜。米丽亚姆像是睡着了，她的肩膀在被子底下拱成一团不成形状、拒人千里的疙瘩——十五年来，波利先生对这团疙瘩厌恶透了。他轻手轻脚走到梳妆台前，若有所思地端详自己。过了一会儿，他往上提了提裤子。「大了不知多少，」他评论道。「身上没有一条自己的裤子，真新鲜。……像是重新生了一回。我赤身出于母胎。……」
+
+米丽亚姆动了动，翻过身来，盯着他。
+
+「喂！」她说。
+
+===Original===
+
+“Hello.”
+
+“Come to bed?”
+
+“It’s three.”
+
+Pause, while Mr. Polly disrobed slowly.
+
+===Chinese===
+
+「喂。」
+
+「上床吗？」
+
+「都三点了。」
+
+一阵静默，波利先生慢慢脱着衣裳。
+
+===Original===
+
+“I been thinking,” said Miriam. “It isn’t going to be so bad after all. We shall get your insurance. We can easy begin all over again.”
+
+“H’m,” said Mr. Polly.
+
+She turned her face away from him and reflected.
+
+“Get a better house,” said Miriam, regarding the wallpaper pattern. “I’ve always ’ated them stairs.”
+
+===Chinese===
+
+「我一直在琢磨，」米丽亚姆说。「事情到底也没那么糟。咱们能拿到你的保险金。咱们轻轻松松就能从头再来。」
+
+「唔。」波利先生说。
+
+她把脸扭开，不再看他，自顾思量。
+
+「换所好点的房子。」米丽亚姆说，眼睛瞧着壁纸的花样。「那道楼梯我从来就恨。」
+
+===Original===
+
+Mr. Polly removed a boot.
+
+“Choose a better position where there’s more doing,” murmured Miriam.﻿ ﻿…
+
+“Not half so bad,” she whispered.﻿ ﻿…
+
+“You *wanted* stirring up,” she said, half asleep.﻿ ﻿…
+
+===Chinese===
+
+波利先生脱下一只靴子。
+
+「挑个地段好些、市面热闹些的位置。」米丽亚姆喃喃道。……
+
+「一点也不糟。」她低声说。……
+
+「你*就是*欠这么一回折腾。」她说，半睡半醒。……
+
+===Original===
+
+It dawned upon Mr. Polly for the first time that he had forgotten something.
+
+He ought to have cut his throat!
+
+The fact struck him as remarkable, but as now no longer of any particular urgency. It seemed a thing far off in the past, and he wondered why he had not thought of it before. Odd thing life is! If he had done it he would never have seen this clean and agreeable apartment with the electric light.﻿ ﻿… His thoughts wandered into a question of detail. Where could he have put the razor down? Somewhere in the little room behind the shop, he supposed, but he could not think where more precisely. Anyhow it didn’t matter now.
+
+He undressed himself calmly, got into bed, and fell asleep almost immediately.
+
+===Chinese===
+
+波利先生头一回恍然想起，他忘了一件事。
+
+他本该割了喉咙的！
+
+这事实让他觉得离奇，不过如今已不再有任何特别的紧迫。它像是久远往事里的一件东西了，他纳闷自己先前怎么竟没想到。人生就是这么个怪东西！他要是真做了，就永远见不着这间带电灯的干净惬意的屋子了。……他的思绪游进了一个细节问题：他可能把剃刀放在哪儿了？约莫是铺子后头那间小屋里的什么地方吧，可他想不出更确切的所在。反正现在都无所谓了。
+
+他平静地脱了衣裳，上了床，几乎立刻就睡着了。
 
 ## IX The Potwell Inn / 九、波特韦尔客栈
 
@@ -9056,3 +8430,629 @@ He did not return for some days. That perhaps was not very wonderful. But the da
 「也不知吉姆怎么样了，」她说。
 
 「*我*有时也犯嘀咕，」波利先生说。
+
+## X Miriam Revisited / 十、重访米丽亚姆
+
+### I / 一
+
+===Original===
+One summer afternoon about five years after his first coming to the Potwell Inn Mr. Polly found himself sitting under the pollard willow fishing for dace. It was a plumper, browner and healthier Mr. Polly altogether than the miserable bankrupt with whose dyspeptic portrait our novel opened. He was fat, but with a fatness more generally diffused, and the lower part of his face was touched to gravity by a small square beard. Also he was balder.
+
+It was the first time he had found leisure to fish, though from the very outset of his Potwell career he had promised himself abundant indulgence in the pleasures of fishing. Fishing, as the golden page of English literature testifies, is a meditative and retrospective pursuit, and the varied page of memory, disregarded so long for sake of the teeming duties I have already enumerated, began to unfold itself to Mr. Polly’s consideration. A speculation about Uncle Jim died for want of material, and gave place to a reckoning of the years and months that had passed since his coming to Potwell, and that to a philosophical review of his life. He began to think about Miriam, remotely and impersonally. He remembered many things that had been neglected by his conscience during the busier times, as, for example, that he had committed arson and deserted a wife. For the first time he looked these long neglected facts in the face.
+
+===Chinese===
+初到波特韦尔客栈（the Potwell Inn）五年后的一个夏日午后，波利先生发现自己正坐在那棵截头柳下钓鲦鱼。比起我们这部小说开篇时那幅消化不良画像上的可怜破产人，眼前的波利先生整个儿更丰润、更黝黑、也更康健。他胖，但那胖匀开来了些，一部方方正正的小胡子给他脸的下半部添了几分庄重。还有，头也更秃了。
+
+这是他头一回得了闲来垂钓，虽说打波特韦尔生涯一开局，他就答应过自己，要在垂钓的乐趣里大大纵情一番。垂钓，正如英国文学的金页所见证，是一桩沉思与回望的营生；记忆那五花八门的册页——久已为了我已逐一列举过的那些繁杂事务而遭搁置——开始在波利先生的思虑跟前自行翻开。一段关于吉姆舅舅（Uncle Jim）的悬想因材料匮乏而作罢，让位给一番清点，清点他来波特韦尔以后流走的年月；那又让位给一场对他此生的哲学总检讨。他开始想起米丽亚姆来，远远地想，不带私情地想。他记起了许多在忙碌岁月里被良心怠慢了的事，比如：他纵过火，抛过妻。头一回，他正视了这些久遭怠慢的事实。
+
+===Original===
+It is disagreeable to think one has committed arson, because it is an action that leads to jail. Otherwise I do not think there was a grain of regret for that in Mr. Polly’s composition. But deserting Miriam was in a different category. Deserting Miriam was mean.
+
+This is a history and not a glorification of Mr. Polly, and I tell of things as they were with him. Apart from the disagreeable twinge arising from the thought of what might happen if he was found out, he had not the slightest remorse about that fire. Arson, after all, is an artificial crime. Some crimes are crimes in themselves, would be crimes without any law, the cruelties, mockery, the breaches of faith that astonish and wound, but the burning of things is in itself neither good nor bad. A large number of houses deserve to be burnt, most modern furniture, an overwhelming majority of pictures and books—one might go on for some time with the list. If our community was collectively anything more than a feeble idiot, it would burn most of London and Chicago, for example, and build sane and beautiful cities in the place of these pestilential heaps of rotten private property. I have failed in presenting Mr. Polly altogether if I have not made you see that he was in many respects an artless child of Nature, far more untrained, undisciplined and spontaneous than an ordinary savage. And he was really glad, for all that little drawback of fear, that he had the courage to set fire to his house and fly and come to the Potwell Inn.
+
+===Chinese===
+想到自己纵过火，心里会不痛快，因为那是桩通向牢门的行径。除此之外，我想波利先生的成分里，对那件事没有一星半点的悔恨。可是抛弃米丽亚姆另当别论。抛弃米丽亚姆是卑鄙的。
+
+这是一部史传，不是给波利先生涂金，我照实写他的事。除了想到万一被查出来会怎样时那一阵不痛快的抽缩，他对那场火没有丝毫悔意。纵火，说到底，是桩人为的罪。有些罪行本身就是罪，没有法律也照样是罪——那些叫人愕然、叫人受伤的残酷、嘲弄与背信弃义；而烧东西这件事，本身无所谓好坏。许许多多的房子就活该烧掉，还有大部分的现代家具、压倒性多数的图画与书籍——这份单子还能往下开好一阵。倘若我们的社会合起来不止是个虚弱的白痴，它就该把大半个伦敦和芝加哥烧掉，比方说，再在这些瘟疫般朽烂的私有财产大山包上，建起神志清明、美丽像样的城市。倘若我没有让你们看出来，波利先生在许多方面是个全无心机的大自然之子，比寻常的野蛮人更未经调教、更不受拘管、更随心任性，那么我呈现波利先生这件事就算全盘失败了。而他也真心高兴——尽管有害怕这一点小小的掣肘——自己当年竟有胆量放火烧屋、远走高飞、投奔波特韦尔客栈。
+
+===Original===
+But he was not glad he had left Miriam. He had seen Miriam cry once or twice in his life, and it had always reduced him to abject commiseration. He now imagined her crying. He perceived in a perplexed way that he had made himself responsible for her life. He forgot how she had spoilt his own. He had hitherto rested in the faith that she had over a hundred pounds of insurance money, but now, with his eye meditatively upon his float, he realised a hundred pounds does not last forever. His conviction of her incompetence was unflinching; she was bound to have fooled it away somehow by this time. And then!
+
+He saw her humping her shoulders and sniffing in a manner he had always regarded as detestable at close quarters, but which now became harrowingly pitiful.
+
+===Chinese===
+可是他并不为抛下米丽亚姆而高兴。他这辈子见过米丽亚姆哭一两回，每回都叫他沦为一副卑贱的怜悯相。这会儿他想象起她哭的样子。他懵懵懂懂地察觉，自己已对她的一生担起了干系。他倒忘了她自己是怎么作践他这一生的。他一向安歇在一个信念里：她手里有一百多镑保险金。可现在，眼睛冥想似的盯着浮子，他明白了一百镑撑不到永远。他对她那份无能的判词毫不动摇：事到如今，这笔钱准保已经叫她变着法儿糟蹋光了。到那时呢！
+
+他看见她耸着肩膀、一抽一抽鼻子的样子——从前凑近了看，他一向嫌那副样子可恶至极，如今却变得凄惨得叫人心揪。
+
+===Original===
+“Damn!” said Mr. Polly, and down went his float and he flicked up a victim to destruction and took it off the hook.
+
+He compared his own comfort and health with Miriam’s imagined distress.
+
+“Ought to have done something for herself,” said Mr. Polly, rebaiting his hook. “She was always talking of doing things. Why couldn’t she?”
+
+He watched the float oscillating gently towards quiescence.
+
+“Silly to begin thinking about her,” he said. “Damn silly!”
+
+But once he had begun thinking about her he had to go on.
+
+“Oh blow!” cried Mr. Polly presently, and pulled up his hook to find another fish had just snatched at it in the last instant. His handling must have made the poor thing feel itself unwelcome.
+
+===Chinese===
+「该死！」波利先生说。浮子往下一沉，他手腕一挑，钓起一条送死的小生灵，把它从钩上摘了下来。
+
+他把自己这份安逸康健，同米丽亚姆想象中的愁苦比了比。
+
+「她原该自己想个法子做点什么，」波利先生一边重新上饵一边说。「她成天把做事挂在嘴上。她怎么就不能呢？」
+
+他望着浮子轻轻摇荡着，一点点归于平静。
+
+「想起她来，就是犯傻，」他说。「傻透了！」
+
+可是一旦开了头想她，他就不得不想下去。
+
+「噢，见鬼！」过了一会儿波利先生喊道，扯起钓钩，发现又一条鱼偏在最后一瞬扑了上来。想必是他摘鱼的那套手法，叫那可怜东西觉出了自己不受欢迎。
+
+===Original===
+He gathered his things together and turned towards the house.
+
+All the Potwell Inn betrayed his influence now, for here indeed he had found his place in the world. It looked brighter, so bright indeed as to be almost skittish, with the white and green paint he had lavished upon it. Even the garden palings were striped white and green, and so were the boats, for Mr. Polly was one of those who find a positive sensuous pleasure in the laying on of paint. Left and right were two large boards which had done much to enhance the inn’s popularity with the lighter-minded variety of pleasure-seekers. Both marked innovations. One bore in large letters the single word “Museum,” the other was as plain and laconic with “Omlets!” The spelling of the latter word was Mr. Polly’s own, but when he had seen a whole boatload of men, intent on Lammam for lunch, stop open-mouthed, and stare and grin and come in and ask in a marked sarcastic manner for “omlets,” he perceived that his inaccuracy had done more for the place than his utmost cunning could have contrived. In a year or so the inn was known both up and down the river by its new name of “Omlets,” and Mr. Polly, after some secret irritation, smiled and was content. And the fat woman’s *omelettes* were things to remember.
+
+===Chinese===
+他收拾起钓具，转身朝屋子走去。
+
+如今整座波特韦尔客栈处处露着他的手笔，因为他确实在这里找到了自己在世上的位置。它看上去鲜亮多了，鲜亮得简直近乎轻佻，全拜他毫不吝惜刷上去的白漆绿漆所赐。连花园的木栅都漆成了白绿条纹，船也是，因为波利先生是那号人：在漆刷的涂抹里寻得实实在在的感官之乐。左右各立着一块大招牌，为客栈在心思轻快的那类寻乐客中间大大地添了声名。两块都标着新花样。一块用大字写着独一个词：「博物馆」；另一块也同样又直白又简约：「煎蛋卷！（Omlets!）」后一个词的拼法出自波利先生自己的手笔；可是等他亲眼看见满满一船一心赶去拉马姆（Lammam）吃午饭的汉子为它张着嘴停了船，又盯又咧嘴，走进店里拿明显的讥诮腔调点「煎蛋卷」，他便明白了：他这一处笔下之失给这地方带来的好处，比他绞尽脑汁所能经营的还要多。一年上下，这家客栈便以「煎蛋卷」这个新名号叫河的上上下下都知道了，波利先生暗暗着恼了一阵之后，也便含笑释然。而胖女人做的煎蛋卷（*omelettes*），是叫人吃过忘不了的东西。
+
+===Original===
+(You will note I have changed her epithet. Time works upon us all.)
+
+She stood upon the steps as he came towards the house, and smiled at him richly.
+
+“Caught many?” she asked.
+
+“Got an idea,” said Mr. Polly. “Would it put you out very much if I went off for a day or two for a bit of a holiday? There won’t be much doing now until Thursday.”
+
+===Chinese===
+（你们会注意到，我换了称呼她的字眼。岁月对我们人人都不闲着。）
+
+他朝屋子走来时，她正站在台阶上，冲他丰丰满满地笑着。
+
+「钓着几条？」她问。
+
+「钓着个主意，」波利先生说。「要是我走开一两天，度个小小的假，会不会太给你添乱？眼下到礼拜四，反正不会有什么营生。」
+
+### II / 二
+
+===Original===
+Feeling recklessly secure behind his beard Mr. Polly surveyed the Fishbourne High Street once again. The north side was much as he had known it except that Rusper had vanished. A row of new shops replaced the destruction of the great fire. Mantell and Throbson’s had risen again upon a more flamboyant pattern, and the new fire station was in the Swiss-Teutonic style and with much red paint. Next door in the place of Rumbold’s was a branch of the Colonial Tea Company, and then a Salmon and Gluckstein Tobacco Shop, and then a little shop that displayed sweets and professed a “Tea Room Upstairs.” He considered this as a possible place in which to prosecute enquiries about his lost wife, wavering a little between it and the God’s Providence Inn down the street. Then his eye caught a name over the window, “Polly,” he read, “& Larkins! Well, I’m—astonished!”
+
+A momentary faintness came upon him. He walked past and down the street, returned and surveyed the shop again.
+
+He saw a middle-aged, rather untidy woman standing behind the counter, who for an instant he thought might be Miriam terribly changed, and then recognised as his sister-in-law Annie, filled out and no longer hilarious. She stared at him without a sign of recognition as he entered the shop.
+
+===Chinese===
+有胡子作掩护，波利先生胆大得没了边，又一次把菲什伯恩的大街打量了一遍。北边跟他记忆中的模样大体不差，只是拉斯珀没了。一排新铺子取代了大火焚毁的废墟。曼特尔与思罗布森公司以一种更花哨的图样重新立起，新消防站是瑞士—条顿风格，红漆用得很阔。从前伦博尔德家的位置换成了殖民茶叶公司（Colonial Tea Company）的一家分号，再过去是萨蒙与格卢克斯坦（Salmon and Gluckstein）烟草铺，再过去是一家小铺子，陈列着糖果，自称「楼上有茶室」。他把这地方掂量成一个可以着手打探失踪妻子的去处，心里在它和街那头的天佑客栈之间摇摆了一小阵。随后他的眼睛捉住了橱窗上方的一个名字。「波利，」他念出声来，「和拉金斯（Larkins）！哎呀，我——吃惊不小！」
+
+一阵短暂的虚弱向他袭来。他走过去，顺着街走了一截，又折回来，把那铺子再打量了一遍。
+
+他看见柜台后站着一个中年、颇不利索的女人，有一瞬间他以为那可能是变得厉害过了头的米丽亚姆，随即认出是他那位妻妹安妮（Annie）——发福了，也不再有当年那股疯闹劲儿。他走进铺子时，她直勾勾地盯着他，脸上没有一丝认出来的迹象。
+
+===Original===
+“Can I have tea?” said Mr. Polly.
+
+“Well,” said Annie, “you *can*. But our Tea Room’s upstairs.﻿… My sister’s been cleaning it out—and it’s a bit upset.”
+
+“It *would* be,” said Mr. Polly softly.
+
+“I beg your pardon?” said Annie.
+
+“I said *I* didn’t mind. Up here?”
+
+===Chinese===
+「能在这儿用茶吗？」波利先生说。
+
+「嗯，」安妮说，「*能*是能。可我们的茶室在楼上。……我姐姐刚把它翻出来大扫除——这会儿有点乱。」
+
+「那*可不*。」波利先生轻声说。
+
+「你说什么？」安妮说。
+
+「我说*我*不嫌乱。就在这上头？」
+
+===Original===
+“I daresay there’ll be a table,” said Annie, and followed him up to a room whose conscientious disorder was intensely reminiscent of Miriam.
+
+“Nothing like turning everything upside down when you’re cleaning,” said Mr. Polly cheerfully.
+
+“It’s my sister’s way,” said Annie impartially. “She’s gone out for a bit of air, but I daresay she’ll be back soon to finish. It’s a nice light room when it’s tidy. Can I put you a table over there?”
+
+“Let *me*,” said Mr. Polly, and assisted. He sat down by the open window and drummed on the table and meditated on his next step while Annie vanished to get his tea. After all, things didn’t seem so bad with Miriam. He tried over several gambits in imagination.
+
+===Chinese===
+「上去兴许有张桌子。」安妮说，跟着他上楼，进了一间屋子——那屋里一丝不苟的凌乱，活脱脱叫人想起米丽亚姆。
+
+「大扫除嘛，就讲究个把样样东西翻个底朝天。」波利先生乐呵呵地说。
+
+「我姐姐就这路数，」安妮不偏不倚地说。「她出去透口气儿了，不过我料她很快回来接着干。这屋子收拾利落了，是间明亮的好屋子。我给你在那边支张桌子好不好？」
+
+「*我*来。」波利先生说，动手帮着搬。他在敞开的窗边坐下，手指敲着桌面，盘算下一步，这时安妮下去给他备茶了。事到如今，米丽亚姆的日子看上去不算坏。他在想象里预演了好几着开场。
+
+===Original===
+“Unusual name,” he said as Annie laid a cloth before him. Annie looked interrogation.
+
+“Polly. Polly & Larkins. Real, I suppose?”
+
+“Polly’s my sister’s name. She married a Mr. Polly.”
+
+“Widow I presume?” said Mr. Polly.
+
+“Yes. This five years—come October.”
+
+“Lord!” said Mr. Polly in unfeigned surprise.
+
+===Chinese===
+「这名字少见。」安妮在他面前铺开桌布时，他说。安妮一脸探问。
+
+「波利。波利与拉金斯。是真有其人吧，我猜？」
+
+「波利是我姐姐的姓。她嫁了一位波利先生。」
+
+「寡居了，我料想？」波利先生说。
+
+「是的。到十月就满五年。」
+
+「天哪！」波利先生说，惊讶得没有半点掺假。
+
+===Original===
+“Found drowned he was. There was a lot of talk in the place.”
+
+“Never heard of it,” said Mr. Polly. “I’m a stranger—rather.”
+
+“In the Medway near Maidstone. He must have been in the water for days. Wouldn’t have known him, my sister wouldn’t, if it hadn’t been for the name sewn in his clothes. All whitey and eat away he was.”
+
+“Bless my heart! Must have been rather a shock for her!”
+
+“It *was* a shock,” said Annie, and added darkly: “But sometimes a shock’s better than a long agony.”
+
+“No doubt,” said Mr. Polly.
+
+===Chinese===
+「他是溺死被发现的。这地方当年议论了好一阵。」
+
+「从没听说过，」波利先生说。「我是个外乡人——多少算是。」
+
+「在梅德斯通（Maidstone）附近的梅德韦河（Medway）里。他准是在水里泡了好些天。要不是衣裳里缝着名字，我姐姐准认不出他来。人都泡得发白，叫水啃坏了。」
+
+「我的老天！对她来说，准是一大打击吧！」
+
+「*是*一大打击，」安妮说，又阴沉沉地补了一句：「可有时候，一记惊吓强过一场慢煎熬。」
+
+「无疑是的。」波利先生说。
+
+===Original===
+He gazed with a rapt expression at the preparations before him. “So I’m drowned,” something was saying inside him. “Life insured?” he asked.
+
+“We started the tea rooms with it,” said Annie.
+
+Why, if things were like this, had remorse and anxiety for Miriam been implanted in his soul? No shadow of an answer appeared.
+
+“Marriage is a lottery,” said Mr. Polly.
+
+“*She* found it so,” said Annie. “Would you like some jam?”
+
+===Chinese===
+他一脸出神，盯着面前铺陈开来的茶点。「这么说，我是淹死了，」他心里有什么东西在这样说。「他保过人寿险吗？」他问。
+
+「这间茶室就是拿那笔钱开的。」安妮说。
+
+咦，事情既然已是这般光景，当初那份对米丽亚姆的悔恨与忧念，又是怎么栽进他灵魂里去的呢？没有一丝答案的影子浮现。
+
+「婚姻是场彩票。」波利先生说。
+
+「*她*就是这么领教的。」安妮说。「要不要来点果酱？」
+
+===Original===
+“I’d like an egg,” said Mr. Polly. “I’ll have two. I’ve got a sort of feeling—. As though I wanted keeping up.﻿… Wasn’t particularly good sort, this Mr. Polly?”
+
+“He was a *wearing* husband,” said Annie. “I’ve often pitied my sister. He was one of that sort—”
+
+“Dissolute?” suggested Mr. Polly faintly.
+
+“No,” said Annie judiciously; “not exactly dissolute. Feeble’s more the word. Weak, ’E was. Weak as water. ’Ow long do you like your eggs boiled?”
+
+“Four minutes exactly,” said Mr. Polly.
+
+“One gets talking,” said Annie.
+
+“One does,” said Mr.-Polly, and she left him to his thoughts.
+
+===Chinese===
+「我想来一只鸡蛋，」波利先生说。「我来两只吧。我有种说不出的感觉——像是需要人扶一把、提提气似的。……这位波利先生，不是个特别好的种吧？」
+
+「他是个*磨人*的丈夫，」安妮说。「我常可怜我姐姐。他就是那一号的——」
+
+「放荡？」波利先生轻声提词。
+
+「不，」安妮字斟句酌地说；「算不得放荡。软弱二字更贴切。弱，他弱。弱得像水。你的鸡蛋要煮多久？」
+
+「不多不少四分钟。」波利先生说。
+
+「说着说着就说开了。」安妮说。
+
+「人都是这样。」波利先生说；她便撂下他，由他自去想心事。
+
+===Original===
+What perplexed him was his recent remorse and tenderness for Miriam. Now he was back in her atmosphere all that had vanished, and the old feeling of helpless antagonism returned. He surveyed the piled furniture, the economically managed carpet, the unpleasing pictures on the wall. Why had he felt remorse? Why had he entertained this illusion of a helpless woman crying aloud in the pitiless darkness for him? He peered into the unfathomable mysteries of the heart, and ducked back to a smaller issue. *Was* he feeble?
+
+The eggs came up. Nothing in Annie’s manner invited a resumption of the discussion.
+
+“Business brisk?” he ventured to ask.
+
+Annie reflected. “It is,” she said, “and it isn’t. It’s like that.”
+
+“Ah!” said Mr. Polly, and squared himself to his egg. “Was there an inquest on that chap?”
+
+===Chinese===
+叫他犯糊涂的，是他近来的悔恨和对米丽亚姆的柔情。如今他一回到她的氛围里，那一切便烟消云散，那股束手无策的对抗感又回来了。他打量着堆叠的家具、精打细算用着的地毯、墙上不入眼的画。他当初哪来的悔恨？他当初怎么会抱上那么一个幻象——一个孤立无援的女人，在无情的黑暗里声声喊他？他朝心灵那不可测度的奥秘里张了一眼，赶紧缩回来，落到一个小一点的问题上。他，*果真*软弱吗？
+
+鸡蛋端上来了。安妮的神情里，没有任何邀请人续谈前话的意思。
+
+「生意红火吗？」他试探着问。
+
+安妮想了想。「红火，」她说，「也不红火。就是这么回事。」
+
+「啊！」波利先生说，端端正正坐直了对付他的鸡蛋。「那个人后来验尸了吗？」
+
+===Original===
+“What chap?”
+
+“What was his name?—Polly!”
+
+“Of course.”
+
+“You’re sure it was him?”
+
+“What you mean?”
+
+Annie looked at him hard, and suddenly his soul was black with terror.
+
+“Who else could it have been—in the very cloes ’e wore?”
+
+===Chinese===
+「哪个人？」
+
+「那个叫什么来着？——波利！」
+
+「当然验了。」
+
+「你们肯定那是他？」
+
+「你什么意思？」
+
+安妮狠狠地盯着他，霎时间他的灵魂黑成了一片恐惧。
+
+「还能是谁呢——身上穿的正是他那身衣裳？」
+
+===Original===
+“Of course,” said Mr. Polly, and began his egg. He was so agitated that he only realised its condition when he was halfway through it and Annie safely downstairs.
+
+“Lord!” he said, reaching out hastily for the pepper. “One of Miriam’s! Management! I haven’t tasted such an egg for five years.﻿… Wonder where she gets them! Picks them out, I suppose!”
+
+He abandoned it for its fellow.
+
+===Chinese===
+「当然。」波利先生说，动手吃蛋。他激动得厉害，直到吃了一半、安妮安然下了楼，才醒悟这蛋的成色。
+
+「天哪！」他说，慌忙伸手去够胡椒。「地道米丽亚姆家的出品！这份管家本事！这样的鸡蛋，我五年没尝过了。……真纳闷她从哪儿弄来的！多半是专门挑出来的吧！」
+
+他撇下它，去对付它的同伴。
+
+===Original===
+Except for a slight mustiness the second egg was very palatable indeed. He was getting on to the bottom of it as Miriam came in. He looked up. “Nice afternoon,” he said at her stare, and perceived she knew him at once by the gesture and the voice. She went white and shut the door behind her. She looked as though she was going to faint. Mr. Polly sprang up quickly and handed her a chair. “My God!” she whispered, and crumpled up rather than sat down.
+
+“It’s *you*” she said.
+
+“No,” said Mr. Polly very earnestly. “It isn’t. It just looks like me. That’s all.”
+
+“I *knew* that man wasn’t you—all along. I tried to think it was. I tried to think perhaps the water had altered your wrists and feet and the colour of your hair.”
+
+“Ah!”
+
+“I’d always feared you’d come back.”
+
+===Chinese===
+第二只鸡蛋除了微微一点陈仓气，实在非常可口。他快吃到见底时，米丽亚姆走了进来。他抬起头。「今儿下午天气真好，」他冲她直瞪瞪的目光说，随即察觉，凭这个动作、这副嗓音，她当场认出了他。她脸色刷白，随手把身后的门关上。她看上去就要晕倒。波利先生霍地起身，给她端过一把椅子。「我的老天哪！」她低声一呼，与其说是坐了下去，不如说是瘫作了一团。
+
+「是*你*。」她说。
+
+「不，」波利先生说，恳切极了。「不是我。只不过是长得像我。就这么回事。」
+
+「我*就知道*那个男人不是你——从头到尾都知道。我逼着自己当他是你。我逼着自己想，兴许是河水改变了你的手腕和脚，改变了你头发的颜色。」
+
+「啊！」
+
+「我一直怕的就是你回来。」
+
+===Original===
+Mr. Polly sat down by his egg. “I haven’t come back,” he said very earnestly. “Don’t you think it.”
+
+“’Ow we’ll pay back the insurance now I *don’t* know.” She was weeping. She produced a handkerchief and covered her face.
+
+“Look here, Miriam,” said Mr. Polly. “I haven’t come back and I’m not coming back. I’m—I’m a Visitant from Another World. You shut up about me and I’ll shut up about myself. I came back because I thought you might be hard up or in trouble or some silly thing like that. Now I see you again—I’m satisfied. I’m satisfied completely. See? I’m going to absquatulate, see? Hey Presto right away.”
+
+He turned to his tea for a moment, finished his cup noisily, stood up.
+
+“Don’t you think you’re going to see me again,” he said, “for you ain’t.”
+
+He moved to the door.
+
+“That *was* a tasty egg,” he said, hovered for a second and vanished.
+
+===Chinese===
+波利先生在鸡蛋旁坐下。「我没有回来，」他说，恳切之至。「你可千万别这么想。」
+
+「保险金如今*可怎么*还回去，我不知道。」她哭着。她掏出一块手绢，捂住了脸。
+
+「你听着，米丽亚姆，」波利先生说。「我没有回来，也不打算回来。我是——我是从另一个世界来访的幽魂。你只字不提我，我也只字不提我自己。我这趟转回来，是想着你也许手头窘迫，也许遇了难，或者诸如此类的傻事。如今我再见着你——我放心了。彻底放心了。明白吗？我这就开溜（absquatulate），明白吗？嘿，变！立刻就走。」
+
+他朝自己的茶转过身去，片刻之间咕咚作响地喝干了那一杯，站起身来。
+
+「你别以为你还见得着我，」他说，「因为你见不着。」
+
+他朝门口移动。
+
+「那只鸡蛋*真是*可口。」他说，悬停了一秒，便无影无踪了。
+
+===Original===
+Annie was in the shop.
+
+“The missus has had a bit of a shock,” he remarked. “Got some sort of fancy about a ghost. Can’t make it out quite. So long!”
+
+And he had gone.
+
+===Chinese===
+安妮在铺子里。
+
+「你们家老板娘受了一点惊，」他说。「起了点撞见鬼的疑想。我也说不真切。回见！」
+
+说完他已经去了。
+
+### III / 三
+
+===Original===
+Mr. Polly sat beside the fat woman at one of the little green tables at the back of the Potwell Inn, and struggled with the mystery of life. It was one of those evenings, serenely luminous, amply and atmospherically still, when the river bend was at its best. A swan floated against the dark green masses of the further bank, the stream flowed broad and shining to its destiny, with scarce a ripple—except where the reeds came out from the headland—the three poplars rose clear and harmonious against a sky of green and yellow. And it was as if it was all securely within a great warm friendly globe of crystal sky. It was as safe and enclosed and fearless as a child that has still to be born. It was an evening full of the quality of tranquil, unqualified assurance. Mr. Polly’s mind was filled with the persuasion that indeed all things whatsoever must needs be satisfying and complete. It was incredible that life has ever done more than seemed to jar, that there could be any shadow in life save such velvet softnesses as made the setting for that silent swan, or any murmur but the ripple of the water as it swirled round the chained and gently swaying punt. And the mind of Mr. Polly, exalted and made tender by this atmosphere, sought gently, but sought, to draw together the varied memories that came drifting, half submerged, across the circle of his mind.
+
+He spoke in words that seemed like a bent and broken stick thrust suddenly into water, destroying the mirror of the shapes they sought. “Jim’s not coming back again ever,” he said. “He got drowned five years ago.”
+
+===Chinese===
+波利先生在波特韦尔客栈后头一张绿色小桌旁，挨着胖女人坐下，跟人生之谜较着劲。这是那样的一个傍晚——安详地发亮，饱满地、满天地静着——河湾正当它最好的时辰。一只天鹅浮在对岸暗绿色的团团树影前，河面宽阔闪亮地流向它的归宿，几乎不起一丝涟漪——只有芦苇从岬角探出的地方才有些微动静——三棵白杨清清爽爽、安安谐谐地立着，衬在黄绿色的天上。而这一切，仿佛都稳稳当当收在一个温暖友好的水晶天穹的大圆球里。它像一颗尚待出世的胎儿那样安全、封闭、无所畏惧。这是个饱含着宁静的、无条件的笃定之质的傍晚。波利先生的心里盛满了一个信念：天地间万事万物，必定桩桩都圆满俱足。人生竟曾有过比磕碰更多的作为，生命里竟会有什么阴影——除了那衬着无声天鹅的丝绒般的柔暗——竟会有什么低语——除了流水绕着拴住的、轻轻摇曳的平底篙船打旋时的涟漪——这些都叫人难以置信。而波利先生的心，被这种气氛抬举着、泡软了，轻轻地——却坚持地——想把那些半沉半浮、漂过他心境之环的各种记忆拢到一处。
+
+他开口了，那些话像一根拗弯折断的棍子猛地插进水里，搅碎了它们本想打捞的那些倒影。「吉姆舅舅再也不会回来了，」他说。「他五年前淹死了。」
+
+===Original===
+“Where?” asked the fat woman, surprised.
+
+“Miles from here. In the Medway. Away in Kent.”
+
+“Lor!” said the fat woman.
+
+“It’s right enough,” said Mr. Polly.
+
+“How d’you know?”
+
+“I went to my home.”
+
+===Chinese===
+「在哪儿？」胖女人问，吃了一惊。
+
+「离这儿好几里地。在梅德韦河里。远在肯特郡那头。」
+
+「哎呀！」胖女人说。
+
+「千真万确。」波利先生说。
+
+「你怎么知道的？」
+
+「我回了一趟老家。」
+
+===Original===
+“Where?”
+
+“Don’t matter. I went and found out. He’d been in the water some days. He’d got my clothes and they’d said it was me.”
+
+“*They?*”
+
+“It don’t matter. I’m not going back to them.”
+
+The fat woman regarded him silently for some time. Her expression of scrutiny gave way to a quiet satisfaction. Then her brown eyes went to the river.
+
+===Chinese===
+「哪儿？」
+
+「不关紧要。我去打听了。他在水里泡了好几天。他身上穿着我的衣裳，他们就说那是我。」
+
+「*他们？*」
+
+「不关紧要。我不打算回到他们那儿去了。」
+
+胖女人默默地打量了他好一会儿。她脸上那种审视的神情，让位给一种静静的满足。随后她那双棕色的眼睛，转向了河。
+
+===Original===
+“Poor Jim,” she said. “’E ’adn’t much tact—ever.”
+
+She added mildly: “I can’t ’ardly say I’m sorry.”
+
+“Nor me,” said Mr. Polly, and got a step nearer the thought in him. “But it don’t seem much good his having been alive, does it?”
+
+“’E wasn’t much good,” the fat woman admitted. “Ever.”
+
+“I suppose there were things that were good to him,” Mr. Polly speculated. “They weren’t *our* things.”
+
+His hold slipped again. “I often wonder about life,” he said weakly.
+
+===Chinese===
+「可怜的吉姆，」她说。「他向来——不怎么懂得看眼色。」
+
+她又温和地补了一句：「要说难过，我实在说不上难过。」
+
+「我也是。」波利先生说，朝他心里那个念头又凑近了一步。「可他活着好像也没什么大用，是不是？」
+
+「他是没什么大用。」胖女人承认。「从来也没有。」
+
+「我想总有些东西，在他眼里是好的，」波利先生揣度道。「反正不是*咱们的*那几样。」
+
+他的把握又滑脱了。「我常常纳闷人生这回事，」他软弱地说。
+
+===Original===
+He tried again. “One seems to start in life,” he said, “expecting something. And it doesn’t happen. And it doesn’t matter. One starts with ideas that things are good and things are bad—and it hasn’t much relation to what *is* good and what is bad. I’ve always been the skeptaceous sort, and it’s always seemed rot to me to pretend we know good from evil. It’s just what I’ve *never* done. No Adam’s apple stuck in *my* throat, ma’am. I don’t own to it.”
+
+He reflected.
+
+“I set fire to a house—once.”
+
+The fat woman started.
+
+“I don’t feel sorry for it. I don’t believe it was a bad thing to do—any more than burning a toy like I did once when I was a baby. I nearly killed myself with a razor. Who hasn’t?—anyhow gone as far as thinking of it? Most of my time I’ve been half dreaming. I married like a dream almost. I’ve never really planned my life or set out to live. I happened; things happened to me. It’s so with everyone. Jim couldn’t help himself. I shot at him and tried to kill him. I dropped the gun and he got it. He very nearly had me. I wasn’t a second too soon—ducking.﻿… Awkward—that night was.﻿… M’mm.﻿… But I don’t blame him—come to that. Only I don’t see what it’s all up to.﻿…”
+
+===Chinese===
+他又试了一回。「人起头活在世上，」他说，「总盼着点什么。可它没有来。来了也不要紧。人起头带着一套观念，说什么这是好的、那是坏的——可那跟什么*真正*是好、什么是坏，没多大干系。我天生就是多疑的那一种，装出我们分得清善恶的样子，在我一向是胡扯。这正是我*从来*没干过的事。我的喉咙里可没卡着亚当的苹果，太太。这一条我不认账。」
+
+他寻思了一会儿。
+
+「我烧过一栋房子——就一回。」
+
+胖女人吓了一跳。
+
+「我不觉得抱歉。我不信那是件坏事——不比我还是小娃娃时烧掉一个玩具更坏。我拿剃刀差一点要了自己的命。这种事谁没有过？——至少也走到想过那一步吧？我这辈子大半时间都是半梦半醒。我结的那场婚，差不多就是一场梦。我从没真正打算过自己的人生，也没正经起念要活一场。我是稀里糊涂活成了这样；事情也稀里糊涂落到了我头上。人人都是这样。吉姆由不得自己。我朝他开过枪，想打死他。我一失手枪掉了他捡了去。他差一点儿就要了我。我躲那一下，一秒都没有富余。……狼狈——那天夜里真狼狈。……唔。……不过话说回来，我倒不怪他。只是我不明白，这一切到底图个什么。……」
+
+===Original===
+“Like children playing about in a nursery. Hurt themselves at times.﻿…”
+
+“There’s something that doesn’t mind us,” he resumed presently. “It isn’t what we try to get that we get, it isn’t the good we think we do is good. What makes us happy isn’t our trying, what makes others happy isn’t our trying. There’s a sort of character people like and stand up for and a sort they won’t. You got to work it out and take the consequences.﻿… Miriam was always trying.”
+
+“Who was Miriam?” asked the fat woman.
+
+“No one you know. But she used to go about with her brows knit trying not to do whatever she wanted to do—if ever she did want to do anything—”
+
+He lost himself.
+
+===Chinese===
+「像一群孩子在育儿室里瞎玩。时不时也磕着碰着自己。……」
+
+「有一个什么东西，是不把我们放在心上的，」过了一会儿他又接着说。「我们到手的东西，不是我们拼命想弄到手的；我们自以为做下的好事，也未必是好。叫我们快活的，不是我们的营营役役；叫别人快活的，也不是。人有一种性子，大家喜欢、肯替他撑腰；有一种就不肯。你只好自己个儿琢磨，自己个儿担后果。……米丽亚姆就总在营营役役。」
+
+「米丽亚姆是谁？」胖女人问。
+
+「不是你认识的人。可她从前总拧着眉头走东走西，憋着不去做她想做的一切——如果她当真想过做什么的话——」
+
+他没了下文。
+
+===Original===
+“You can’t help being fat,” said the fat woman after a pause, trying to get up to his thoughts.
+
+“*You* can’t,” said Mr. Polly.
+
+“It helps and it hinders.”
+
+“Like my upside down way of talking.”
+
+“The magistrates wouldn’t *’ave* kept on the license to me if I ’adn’t been fat.﻿…”
+
+“Then what have we done,” said Mr. Polly, “to get an evening like this? Lord! look at it!” He sent his arm round the great curve of the sky.
+
+===Chinese===
+「人胖，是没法子的事。」停了片刻，胖女人说，想追上他的思路。
+
+「*你*是没法子。」波利先生说。
+
+「它帮衬人，也拖累人。」
+
+「就像我这倒着说话的毛病。」
+
+「要不是我长得富态，治安官们*才*不肯把执照留给我呢。……」
+
+「那咱们究竟做了什么，」波利先生说，「才修来这样一个傍晚？老天！你瞧！」他把手臂朝天空的大弧线挥了一圈。
+
+===Original===
+“If I was a nigger or an Italian I should come out here and sing. I whistle sometimes, but bless you, it’s singing I’ve got in my mind. Sometimes I think I live for sunsets.”
+
+“I don’t see that it does you any good always looking at sunsets like you do,” said the fat woman.
+
+“Nor me. But I do. Sunsets and things I was made to like.”
+
+“They don’t ’elp you,” said the fat woman thoughtfully.
+
+“Who cares?” said Mr. Polly.
+
+===Chinese===
+「我要是个黑鬼，或者是个意大利人，我就会到这儿来唱歌。我有时候吹吹口哨，可老天保佑，我心里存着的是唱歌。有时候我想，我就是为这些日落活着的。」
+
+「我就看不出，老像你这样看日落，对你有什么好处。」胖女人说。
+
+「我也看不出。可我就是爱看。日落，还有那些天生教我喜欢的玩意儿。」
+
+「它们帮不上你。」胖女人若有所思地说。
+
+「谁在乎呢？」波利先生说。
+
+===Original===
+A deeper strain had come to the fat woman. “You got to die some day,” she said.
+
+“Some things I can’t believe,” said Mr. Polly suddenly, “and one is your being a skeleton.﻿…” He pointed his hand towards the neighbour’s hedge. “Look at ’em—against the yellow—and they’re just stingin’ nettles. Nasty weeds—if you count things by their uses. And no help in the life hereafter. But just look at the look of them!”
+
+“It isn’t only looks,” said the fat woman.
+
+“Whenever there’s signs of a good sunset and I’m not too busy,” said Mr. Polly, “I’ll come and sit out here.”
+
+The fat woman looked at him with eyes in which contentment struggled with some obscure reluctant protest, and at last turned them slowly to the black nettle pagodas against the golden sky.
+
+===Chinese===
+一种更深沉的忧思落到了胖女人身上。「人有朝一日总得死。」她说。
+
+「有些事我没法相信，」波利先生突然说，「你变成一副骷髅就是其中一件。……」他抬手指向邻家的树篱。「你瞧它们——衬在那片金黄上——它们不过是刺人的荨麻。讨厌的杂草——要是按用处论东西的话。对来世也没有半点帮助。可你单单瞧瞧它们那副模样！」
+
+「可不单是模样的事。」胖女人说。
+
+「往后只要有好日落的兆头，我又不太忙，」波利先生说，「我就出来坐坐。」
+
+胖女人望着他，眼里知足和某种说不清的、勉强的异议挣扎着；末了，她慢慢把眼睛转向金黄天空前那些黑黢黢的荨麻宝塔。
+
+===Original===
+“I wish we could,” she said.
+
+“I will.”
+
+The fat woman’s voice sank nearly to the inaudible.
+
+“Not always,” she said.
+
+Mr. Polly was some time before he replied. “Come here always when I’m a ghost,” he replied.
+
+“Spoil the place for others,” said the fat woman, abandoning her moral solicitudes for a more congenial point of view.
+
+“Not my sort of ghost wouldn’t,” said Mr. Polly, emerging from another long pause. “I’d be a sort of diaphalous feeling—just mellowish and warmish like.﻿…”
+
+They said no more, but sat on in the warm twilight until at last they could scarcely distinguish each other’s faces. They were not so much thinking as lost in a smooth, still quiet of the mind. A bat flitted by.
+
+“Time we was going in, O’ Party,” said Mr. Polly, standing up. “Supper to get. It’s as you say, we can’t sit here forever.”
+
+===Chinese===
+「但愿咱们能。」她说。
+
+「我能。」
+
+胖女人的声音低得几乎听不见。
+
+「不会一直都能。」她说。
+
+波利先生隔了好一会儿才答话。「等我成了鬼，我就时时来这里。」他答道。
+
+「那可要坏了别处人的兴致。」胖女人说着，撇下她的道德操心，换了个更投缘的角度。
+
+「我那种鬼，坏不了。」波利先生从又一阵长沉默里冒出来说。「我会是一种半透亮的感觉——就是温温软软、暖暖和和的那样。……」
+
+他们再没说话，只在温暖的暮色里坐下去，直到后来彼此的脸都快分辨不清了。与其说他们在想什么，不如说是沉进了一片平滑安静的心之止水。一只蝙蝠掠过。
+
+「咱们该进屋了，老伙计。」波利先生站起身说。「晚饭还没做呢。正像你说的，咱们总不能在这儿坐到地老天荒。」

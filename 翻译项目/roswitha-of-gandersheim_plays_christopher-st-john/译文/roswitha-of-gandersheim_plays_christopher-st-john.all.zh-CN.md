@@ -1,3 +1,79 @@
+## Dedication / 献词
+
+===Original===
+To Gerberg
+
+Illustrious Abbess, venerated no less for uprightness and honesty than for the high distinction of a royal and noble race, Roswitha of Gandersheim, the last of the least of those fighting under your ladyship’s rule, desires to give you all that a servant owes her mistress.
+
+O my Lady, bright with the varied jewels of spiritual wisdom, your maternal kindness will not let you hesitate to read what, as you know, was written at your command! It was you who gave me the task of chronicling in verse the deeds of the Emperor, and you know that it was impossible to collect them together from hearsay. You can imagine the difficulties which my ignorance put in my way while I was toiling over this work. There were things of which I could not find any written record, nor could I elicit information by word of mouth which seemed sufficiently reliable. I was like a person in a strange land wandering without a guide through a forest where the path is concealed by dense snow. In vain he tries to follow the directions of those who have shown the way. He wanders from the path, now by chance strikes it again, until at last, penetrating the thickness of the wood, he reaches a place where he may take a long-desired rest, and sitting down there, does not proceed further until someone overtakes him, or he discovers the footprints of one who has gone before. Even so have I, obeying the command to undertake a complete chronicle of great deeds, gone on my way, trembling, hesitating, and vacillating, so great was the difficulty of finding a path in the forest of these royal achievements.
+
+And now, worn out by the journey, I am holding my peace and resting in a suitable place. I do not propose to go further without better guidance. If I could be inspired by the eloquent words of learned folk (either already set down or to be set down in the future) I might perhaps find a means of glozing my uncouth workmanship. At present I am defenceless at every point, because I am not supported by any authority. I also fear I shall be accused of temerity in presuming to describe in my humble uncultured way matters which ought to be set forth with all the ceremony of great learning. Yet if my work is examined by those who know how to weigh things fairly, I shall be more easily pardoned on account of my sex and my inferior knowledge, especially as I did not undertake it of my own will but at your command. Why should I fear the judgment of others, since if there are mistakes I should fall only under your censure, and why should I not escape reproof seeing that I was anxious to keep silence? I should deserve blame if I sought to withhold my work. In any case I leave the decision to you and your friend, Archbishop William, to whom you have thought fit to show these unpolished lines.
+
+===Chinese===
+致格贝格
+
+尊贵的院长修女：您之受人尊崇，既因王室贵胄之显赫门第，亦不稍减于正直与诚笃之德。甘德斯海姆的罗斯维塔——在您治下效命的众人中最微末者中的最末一人——愿将仆役对女主君所应尽的一切，悉数奉献于您。
+
+哦，我的女主人，您焕发着灵性智慧的多彩珠光；您慈母般的仁厚，必不会使您踌躇于展读这些您明知是奉您之命而写下的文字！正是您将编写皇帝功业纪事诗的任务交付于我，而您也知道，仅凭道听途说，根本无从将其搜罗齐全。您可以想见，我在这件工作上艰难跋涉时，自身的愚陋给我设置了多少障碍。有些事，我找不到任何文字记载；有些事，我虽能从口头探问，却得不到足够可靠的讯息。我就像一个身在异乡的旅人，没有向导，在积雪掩埋路径的森林中彷徨。他循着先行者指引的方向前行，却是徒劳；他偏离了路径，又偶然重新踏上，直到最后穿过密林深处，抵达一处可以安享久盼之憩息的地方，坐下歇息，不再前行，直到有人赶上他，或他发现了先行者的足迹。我奉命撰写一部完备的丰功伟绩编年史，也正是这样一路走来——战栗着、踌躇着、摇摆着，因为在这片帝王功业的森林里寻路，实在难乎其难。
+
+如今，旅程已使我疲惫不堪，我便住口不言，在一处相宜的地方歇息。没有更好的指引，我不打算再往前走。倘若博学之士的锦言妙句（无论已经写下，还是日后将要写下的）能够给我以启迪，我或许还能找到一点办法，为我粗陋的笔工稍加文饰。眼下我处处无以自辩，因为没有任何权威足以倚仗。我还担心会被人指斥胆大妄为：竟敢以如此卑陋无文的方式，去描叙本应以渊博学问的全部隆仪来铺陈的事体。然而，倘若我的作品得到公允持衡之士的审阅，那么念及我的女性身份与浅薄的学识，尤其是念及我并非出于自愿、而是奉您之命才承担此事，我当更容易获得宽宥。我又何必畏惧他人的评判呢？倘若真有差误，我理应只受您一人的裁断；而我既然一心只想保持缄默，又怎会逃不过责备呢？倘若我试图将作品秘不示人，那才真正当受咎责。无论如何，我把裁夺之权交托于您和您的友人威廉大主教——您认为宜于将这些未经润色的诗行出示于他。
+
+## Introduction / 导言
+
+===Original===
+By His Eminence Cardinal Gasquet
+
+===Chinese===
+加斯奎特枢机主教（His Eminence Cardinal Gasquet）撰
+
+===Original===
+Whatever may be thought of the precise merits of these six short dramas, now translated into English for the first time,1 it will be conceded that a collection of plays bearing the date of the 10th century, authenticated as the work of a woman, and a nun, is a remarkable phenomenon, interesting to students of monasticism and of the drama alike.
+
+At one time, it is interesting to note, it was suggested that the author of these dramas was an Englishwoman. In fact, the English scholar, Laurence Humfrey, who first introduced them to notice in this country, endeavoured to prove that Roswitha was no other than St. Hilda of Northumbria. His theory cannot, of course, be maintained; but the very anxiety shown to identify this talented poetess and dramatist as a native of this country is evidence of the high estimation in which her compositions were held in the 16th century, the time when Laurence Humfrey, an exile from England for his religion, learnt to know them in Germany. It is now an established fact that the plays are the work of a Benedictine nun of Gandersheim, in Saxony, and their merits certainly justify her biographer’s exclamation: “Rara avis in Saxonia visa est.”
+
+It used to be assumed that between the 6th and the 12th century all dramatic representations ceased, but each of these centuries when patiently searched has yielded some dramatic texts. The feudal period, reckoned the most barbarous, and Germania, set down then, as later in history, as the least civilized of countries, have produced the most considerable and least imperfect of these texts in the plays of Hrotsuitha, or Roswitha, a nun of the Order of St. Benedict, who spent her religious life in the Convent of Gandersheim.
+
+===Chinese===
+无论人们对这六部短剧的确切价值作何评判——它们此刻是首次被译成英文1——有一点当为世人所公认：一批署着 10 世纪年月的剧作，经确证出自一位女性、而且是一位修女之手，实乃一种非凡的现象，无论研究隐修制度的研究者还是研究戏剧的研究者，都会对之深感兴趣。
+
+说来有趣，曾有一度，有人提出这些剧作的作者是一位英国女子。事实上，最早使它们在英国受到注意的英国学者劳伦斯·汉弗莱，就曾力图证明罗斯维塔不是别人，正是诺森布里亚的圣希尔达。他的说法当然站不住脚；然而，人们如此急切地想把这位才华横溢的女诗人、女剧作家认作本国之人，这件事本身就证明：在 16 世纪，她的作品备受推崇——正是在那个世纪，劳伦斯·汉弗莱因宗教信仰流亡异国，在德意志得识这些作品。如今已是确定无疑的事实：这些剧本出自萨克森甘德斯海姆的一位本笃会修女之手，而它们的优点也确实当得起她的传记作者那声赞叹：「Rara avis in Saxonia visa est」（萨克森大地上惊现一只珍禽）。
+
+人们过去一向认定，从 6 世纪到 12 世纪，一切戏剧演出俱已断绝；然而只要耐心搜求，这些世纪中的每一个都交出过若干戏剧文本。封建时代被目为最野蛮的时代，日耳曼尼亚在当时——一如后世史册所载——被贬为最不开化的国度；然而恰恰是它们，产出了这批文本中最可观、最少残缺的作品，即罗斯维塔（Hrotsuitha，或作 Roswitha）的剧作——她是圣本笃会的一位修女，在甘德斯海姆修女院度过了她的修道生涯。
+
+===Original===
+There is a marked difference between her plays and such dramas as *The Mystery of the Wise and Foolish Virgins*, which is little more than an amplification of the sequence of the liturgy. We find here an author familiar not only with the Scriptures, the works of the Fathers of the Church, of the hagiographers, and of the Christian philosophers, but with Plautus, Terence, Horace, Virgil, and Ovid﻿—an author who, on her own confession, took the theatre of Terence as her model.
+
+The Abbey of Gandersheim, where these plays were written, was founded about the year 850 by Ludolph, Duke of Saxony, at the request of his wife Oda, a Frankish princess. Although these were what men call “the dark ages,” the darkness was comparative. The Saxon court at this time was enlightened, and the Abbeys of Saxony, notably that of Corbei, were centres of learning and civilization. Gandersheim was one of the “free abbeys,” that is to say its Abbess held it direct from the King. Her rights of overlordship extended for many miles; she had her own law courts, and sent her men-at-arms into the field. In fact, she enjoyed the usual privileges and undertook the usual responsibilities of a feudal baron, and as such had the right to a seat in the Imperial Diet. Coins are extant, struck by the Abbesses of Gandersheim, whose portraits they bear.
+
+During the 10th and 11th centuries these Abbesses were drawn chiefly from the royal house of Saxony, which had been raised to the dignity of the Imperial throne of Germania. Leuckfeld, in his voluminous history of Gandersheim, quotes a contemporary chronicler who praises the royal nuns for keeping all luxury and state out of the life of the community, and for observing the Rule of St. Benedict strictly. “They were forbidden,” says the chronicler, “to eat away from the common table at the appointed times, except in case of sickness. They slept together, and came together to celebrate the canonical hours. And they set to work together whenever work had to be done.” The Abbess who ruled the community in Roswitha’s time was Gerberg, or Gerberga, a niece of the Emperor Otho I. Gerberg was a good classical scholar, and Roswitha tells us, in one of the introductory prefaces with which, fortunately for posterity, her works are freely sprinkled, how much she owed to the tuition of this Abbess, “younger in years than I, but far older in learning.”
+
+===Chinese===
+她的剧本与《聪明童女与愚拙童女神秘剧》（The Mystery of the Wise and Foolish Virgins）一类戏剧判然有别——后者不过是礼拜仪式序列的铺陈扩充罢了。我们在她这里看到的是这样一位作者：不仅谙熟圣经、教父著作、圣徒传记作家与基督教哲学家们的作品，而且熟稔普劳图斯、泰伦提乌斯、贺拉斯、维吉尔与奥维德——而且，照她自己的招认，她正是以泰伦提乌斯的戏剧为自己的范本。
+
+这些剧本的诞生地甘德斯海姆修道院，约于 850 年由萨克森公爵卢道夫应其妻、法兰克公主奥达之请而创建。虽然那时正值世人所谓的「黑暗时代」，但这黑暗只是相对而言。当时的萨克森宫廷开明有识，萨克森诸修道院——尤其是科尔维修道院——皆是学问与文明的中心。甘德斯海姆是「自由修道院」之一，也就是说，其院长修女直辖于国王。她的领主权力延绵数里；她有自己的法庭，也遣自己的武装扈从上阵。事实上，她享有封建男爵惯常享有的种种特权，也承担封建男爵惯常承担的种种义务，并且凭此身份享有帝国议会的席位。甘德斯海姆历代院长修女打铸的钱币至今犹存，币上还带着她们的肖像。
+
+在 10 与 11 世纪，这些院长修女主要出自萨克森王族——彼时这一王族已登上日耳曼尼亚帝位的尊荣。洛伊克费尔德在其卷帙浩繁的甘德斯海姆史中，引述了一位同时代编年史家的话，赞扬这些王室修女将一切奢华与排场摈于修会生活之外，并严格遵守圣本笃会规。编年史家写道：「除患病外，她们不得在规定时刻离开公共餐桌另行进食。她们同寝共息，同聚诵念时辰日课；凡有工役，便一同劳作。」罗斯维塔时代治理这座修女院的院长，是格贝格，或作格贝加（Gerberga），皇帝奥托一世之侄女。格贝格是一位造诣颇深的古典学者。罗斯维塔的作品里点缀着大量序引文字——这是后世之大幸——她在其中一篇里告诉我们，她从这位院长的教诲中受益何其之多：她「年纪比我轻，学问却远比我长」。
+
+===Original===
+It is from such sentences as this that we are able to gain a little information about Roswitha’s life. Her mention of certain historical events and personages proves that she was born after the year 912 and before the year 940 (the known date of Gerberg’s birth). She seems to have entered the religious life at Gandersheim when she was about twenty-three years old. She tells us nothing about her antecedents, but as Gandersheim was an exclusive house we may assume that she was of gentle birth. What education or experience of the world she had had before she became a nun is a matter of guesswork.
+
+Roswitha wrote in Latin, the only language used in the 10th century in the West for literary composition. Conrad Celtes, the well-known humanist, discovered the manuscript, the writing of which cannot be earlier than the 9th, or later than the 10th century, in the library of the Benedictine monastery of St. Emmeran, Ratisbon, in the last days of the 15th century. In the year 1501 it was printed. This first edition has an interesting frontispiece representing the nun poet and dramatist presenting her works to the Emperor Otho II, in the presence of her Abbess Gerberg, who wears the crown of a “Fürstabtin.” This and the other plates illustrating incidents in the plays have been attributed to both Dürer and Cranach, but they are not signed. Another edition, that of Schurzfleisch, in nearly all respects a reprint of the first, was issued in 1707, augmented with biographical and philological notes. The text given in the Latin Patrology (Migne, Tomus 137) is taken from the Schurzfleisch edition. More valuable to the student is Magnin’s edition. The French commentator collated the Celtes and Schurzfleisch texts with the original manuscript, which in 1803 had been moved from St. Emmeran to the Munich library, and found one or two readings preferable to those of Celtes. Magnin also restored some stage directions omitted by Celtes, one of which, in the eighth scene of *Callimachus*, affords, as the English translator notes, valuable evidence that the play was acted, or at least intended for representation.
+
+The original manuscript is divided into three parts. The first contains eight poems or metrical legends of the Saints in which reliable authorities are carefully followed, much skill being shown, however, in the arrangement of the material and in the handling of the “leonine hexameter.” The second part consists of the six plays here given in English; the third, of a long unfinished poem called “Panegyric of the Othos.” Celtes changed the order, which is to be regretted, as it is obviously chronological. Roswitha’s preface to Part III shows more confidence than the preface to the plays, and very much more than the diffident preface to the poems. One of these poems, “Passio Sancti Pelagii,” once enjoyed a very high reputation, and is often quoted by Spanish and Portuguese hagiographers. The Bollandists print it entire in the *Acta Sanctorum*. It has another interest in that Roswitha tells us that she obtained her facts from a witness of the saint’s martyrdom.
+
+===Chinese===
+正是从这样的语句里，我们才得以获知一点关于罗斯维塔生平的讯息。她提及的某些史事与人物证明，她生于 912 年之后、940 年（格贝格已知的生年）之前。她似乎是在二十三岁上下进入甘德斯海姆开始修道生活的。对于自己的家世，她只字未提；不过，既然甘德斯海姆是一所门第森严的修女院，我们不妨推断她出身于高贵门第。至于她在成为修女之前受过什么教育、有过怎样的阅历，那就只能凭人猜度了。
+
+罗斯维塔以拉丁文写作——在 10 世纪的西方，这是文学创作所用的唯一语言。15 世纪末，知名人文主义者康拉德·策尔蒂斯在雷根斯堡圣埃默兰本笃会修道院的藏书室里发现了这部手稿；其抄写年代不会早于 9 世纪，也不会晚于 10 世纪。1501 年，它付梓刊行。这第一版有一帧饶有趣味的卷首插画，画中这位修女诗人兼剧作家正将作品呈献给皇帝奥托二世，她的院长格贝格侍立一旁，头戴「帝国女院长」（Fürstabtin）之冠。这一幅以及描绘剧中情事的其余诸图，曾被归于丢勒与克拉纳赫两人名下，但均无签名。另一种版本，即舒尔茨弗莱施版，于 1707 年问世，几乎在所有方面都是第一版的重印，只是增补了传记与语文学的注释。《拉丁教父文集》（米涅，第 137 卷）所载文本即取自舒尔茨弗莱施版。对研究者更有价值的是马尼南的版本。这位法国评注家将策尔蒂斯本与舒尔茨弗莱施本同原始手稿进行了校勘——那部手稿已于 1803 年从圣埃默兰移藏慕尼黑图书馆——并发现一两处读法优于策尔蒂斯本。马尼南还恢复了若干被策尔蒂斯略去的舞台提示，其中《卡利马科斯》第八场的一条，恰如英译者所指出的，提供了宝贵的证据，证明该剧曾上演过，或至少是打算演出的。
+
+原始手稿分为三个部分。第一部分收诗八首，即圣徒的韵体传奇，其中小心翼翼地依循可靠的权威史料，但在材料的布局与「列奥尼体六音步」（leonine hexameter）的驾驭上，颇见功力。第二部分即此处译为英文的六部剧作；第三部分是一首未完成的长诗，题为《奥托诸帝颂》（Panegyric of the Othos）。策尔蒂斯变更了原有的顺序，这是很可惋惜的，因为那顺序显然是按年代先后编排的。罗斯维塔为第三部分所写的序言，比剧作的序言显出更多的自信，更远远胜过那篇怯生生的小诗序言。这些诗中有一首《圣佩拉吉乌斯受难记》（Passio Sancti Pelagii），一度享有极高的声誉，西班牙与葡萄牙的圣徒传记作家常加征引。博兰德学会将全文收入《圣徒行传》（Acta Sanctorum）刊行。它还有另一重意味：罗斯维塔告诉我们，她的事实材料得自这位圣徒殉道的目击者。
+
+===Original===
+Although Roswitha claims Terence as her master in the art of playwriting, it cannot be said that she imitates him closely. When *Paphnutius* was acted in London in 1914 the dramatic critic of *The Times* was justified from one point of view in asserting that Roswitha’s style is “not in the least Terentian.” For one thing she is quite indifferent to the “unities,” and transports us from place to place with bewildering abruptness. Her relation to Terence, as she herself insists, is one of moral contrasts rather than of literary parallels. The “situation” in Terence’s comedies almost invariably turns on the frailty of women; in Roswitha’s plays as invariably on their heroic adherence to chastity. Although considerable variety is shown in the treatment of each story, the motive is always the same﻿—to glorify uncompromising fidelity to the vow of virginity. This nun dramatist deals courageously, but, it must be added, delicately, when it is remembered that she lived in an age when even the best educated were neither fastidious nor restrained in manners or conversation, with the temptations which her characters overcome. The preface to her plays shows that it was not without some qualms of conscience that she wrote of things “which should not even be named among us.” But the purity of her intentions, which was obviously recognized by her religious superiors, should induce the most prudish reader to refrain from charges of impropriety. With all their shortcomings, Roswitha’s works have a claim to an eminent place in medieval literature, and do honour to her sex, to the age in which she lived, and to the vocation which she followed.
+
+===Chinese===
+罗斯维塔虽奉泰伦提乌斯为编剧艺术之师，却不能说她亦步亦趋地模仿他。1914 年《帕夫努提乌斯》在伦敦上演时，《泰晤士报》的戏剧评论家断言罗斯维塔的风格「丝毫没有泰伦提乌斯的气息」，从一个角度看，这话并非无据。其一，她对「三一律」全然无所顾惜，带我们辗转于一个个地点之间，其仓促突兀令人目眩。她与泰伦提乌斯的关系，正如她自己坚称的，是道德上的对照，而非文学上的因袭。泰伦提乌斯喜剧中的「关目」几乎无一不以女子的脆弱为枢轴；罗斯维塔剧中的关目则无一不以女子对贞洁的英勇坚守为枢轴。各剧的情节处理虽变化多端，动机却始终如一——颂扬对守贞誓言毫不妥协的忠诚。这位修女剧作家勇敢地处理她的角色所战胜的种种诱惑，但必须补充一句：她处理得极有分寸——要记得，她生活的那个时代，连教养最好的人士在举止谈吐上也谈不上讲究与克制。她的剧作序言表明，她提笔写那些「在我们中间连提都不该提」的事情时，并非全无良知的忐忑。然而她动机的纯洁——这一点显然得到了她修道长上的认可——当能令最为拘谨的读者也不再指其失当。纵有种种缺憾，罗斯维塔的作品在中世纪文学中理应占有一个显赫的位置，并为她的性别、为她所处的时代、为她所奉的圣召增光。
+
 ## The Plays of Roswitha2 / 罗斯维塔戏剧集
 
 ===Original===
@@ -70,4045 +146,47 @@ I hope that the publication of these plays in the English language will confirm 
 ===Chinese===
 我期望这些剧作以英语问世，将确认罗斯维塔在中世纪文学中据有高位之权，也确认她跻身于那寥寥数位剧作家之列——他们的剧作，其意义不止于一时。或许，须先对中世纪艺术有一定偏爱，方能全心全意地爱她。我不指望那些在契马布埃（Cimabue）、乔托（Giotto）、萨纳·迪·彼得罗（Sana di Pietro）或洛伦泽蒂（Lorenzetti）的原始艺术中见不出美的人，会激赏一位原始派戏剧家的作品。但另一些人，觉得真诚的质朴（有别于矫作的质朴）本身即是一种魅力，他们将把罗斯维塔揽入心怀，也将毫无困难地认识她的长处。除这六部剧外，我还翻译了罗斯维塔全集所刊的五篇序言，希望“甘德斯海姆的强音”直接向读者说话，能为这些剧作赢得一番新的关注，并让人对执笔写出它们的那位杰出女性的品格与造诣，得一概观。
 
-## A Note on the Acting of the Plays / 关于剧本演出的一点说明
+## Prefaces of Roswitha / 罗斯维塔的序言
 
-===Original===
-The evidence that Roswitha’s plays were intended for representation has already been discussed. If they were ever acted in her own time at Gandersheim by members of the community, we need not assume that the performances were ludicrously artless. We have only to read contemporary descriptions of the celebrations of great feasts in monasteries in the so-called “dark ages,” or to observe how strong is the element of significant and controlled “action” in the ceremonial of the Catholic Church as it exists today, to imagine that people accustomed to take part in these dramatic services would have little difficulty in giving an impressive performance of a religious play. Even if we discard the theory that such performances took place, an imaginative conception of what they might have been like will save us, if we desire to act these plays now, from adopting an exaggeratedly primitive method. It is our duty to do our best for them, neglecting no means of emphasizing their dramatic strength and helping their dramatic weakness. As we have no authority in a known “convention” to guide us, the least we can do is to refrain from inventing a comically crude one based on an arrogant condescension to past ignorance of what in any century is dramatically effective.
-
-When *Callimachus* was brought on to the modern stage a misleading impression of Roswitha’s ability as a dramatist was created by a calculated childishness in the interpretation. All the characters were kept in view of the audience whether they were concerned in a scene or not, and the end of each scene was marked, as the end of an over is marked in cricket, by a general change in positions. Roswitha’s piety was held up to ridicule, and her glorification of chastity burlesqued to the satisfaction of those to whom jokes at the expense of old-fashioned virtues never fail to appeal. Drusiana’s prayer that she might die rather than yield to Callimachus was greeted with shouts of laughter. And it was said that the mirth was natural and inevitable because Roswitha’s manner is so naive! Yet if she is treated on her merits, not as an archaic freak, she can be impressive enough on the stage as Edith Craig’s production of *Paphnutius* proved. In this production the abrupt transition from scene to scene was bridged by the singing of plainsong melodies, derived from MSS. of the ninth century. The suggestions for action in the lines were examined with sympathetic insight, and developed with imagination. The actors and actresses took their task seriously and used all their skill in making the characters live. The old story of the conversion of Thais became new, and although many found Roswitha’s treatment of it unpalatable, none found it ludicrous. A comparison of the divergent impressions made by the Roswitha of *Callimachus* and the Roswitha of *Paphnutius* is a lesson in the difficulty of sifting what the dramatist has done from what the interpreter has done, a difficulty all the greater when the text of a play is not available. Now that *Callimachus* can be read it will be easier for those who saw its solitary performance to recognize that it was travestied on the stage.
-
-Imagination, sympathy with Roswitha’s uncompromising religious faith, a few sets of curtains, or an interchangeable scene, actors capable either by nature or training of extracting a pound of effect out of an ounce of dialogue, are the foundations on which performances of these plays can be built. *Paphnutius*, *Abraham*, and *Callimachus* are obviously more actable than the others, but I feel that a great deal might be done with *Sapientia*. Perhaps one day it will be possible to arrange a Roswitha “cycle” for the edification of a few enthusiasts. Meanwhile those who share my belief that plays are not plays until they are acted, can amuse themselves by thinking over different methods of representation.
-
-===Chinese===
-罗斯维塔的剧本本为演出而作，相关证据前文已经讨论过。倘若这些剧本在她那个时代确曾在甘德斯海姆由修会成员搬演过，我们也不必假定那些演出拙劣得可笑。我们只需读一读所谓「黑暗时代」修道院盛大节庆的同代记述，或者看一看时至今日天主教会礼仪中那种意味深长而又收放有度的「动作」成分是何等浓厚，便可想见：惯于参与这类富含戏剧性的礼仪的人们，要把一出宗教剧演得动人心魄，并无多大困难。即便我们摈弃这种演出确曾发生过的假说，只要我们今日还想搬演这些剧本，对当年演出可能是什么样子抱一份富于想象的构想，也能使我们免于采用一种夸张到原始程度的手法。为这些剧本尽我们所能，是我们的本分：凡能彰显其戏剧之长、扶助其戏剧之短的手段，皆不可忽略。既然没有一种公认的「程式」可作我们的权威指引，那么我们至少可以做到：不要出于对前人不识戏剧效力之常理的傲慢俯就，去发明一套滑稽粗陋的新程式。
-
-当《卡利马科斯》被搬上现代舞台时，诠释中一种刻意为之的幼稚化，给罗斯维塔作为剧作家的才能造成了错误的印象。所有角色无论是否参与某一场戏，都被一直留在观众眼前；每一场的结束，都以全体演员变换位置的队形来标示，就像板球赛中一轮投球的结束那样。罗斯维塔的虔敬被拿来取笑，她对贞洁的颂扬被滑稽戏仿，以满足那些人——拿老式美德开玩笑的噱头，对他们是永不失灵的妙品。德鲁西娅娜宁死不肯屈从卡利马科斯的祷词，竟迎来哄堂大笑。还有人辩解说，这阵阵笑闹是自然而不可避免的，因为罗斯维塔的笔法如此天真！然而，只要按其实际价值来对待她，而不是把她当成一件古怪的出土旧物，她在舞台上完全可能动人心魄——伊迪丝·克雷格执导的《帕夫努提乌斯》便是明证。在那次演出中，场次之间的突兀转换，用素歌旋律的吟唱来弥缝过渡，那些曲调采自 9 世纪的手抄本。台词中蕴含的动作提示，得到富有同情心的洞察审视，并以想象力加以发挥。男女演员都郑重对待自己的任务，使出全部本领让角色活起来。泰绮丝皈依的古老故事焕然一新；尽管许多人觉得罗斯维塔的处理难以下咽，却没有人觉得它可笑。把《卡利马科斯的罗斯维塔》与《帕夫努提乌斯的罗斯维塔》留下的两种截然相反的印象加以对照，便是一课生动的教训：要从诠释者之所为中筛出剧作家之所为，何其之难；当剧本文本无从得见时，这难处更倍增。如今《卡利马科斯》已经可以读到，当年看过它那唯一一场演出的人，将更容易认清：它在舞台上是被糟蹋了。
-
-想象力，对罗斯维塔那种绝无妥协的宗教信仰的同情体认，几组幕布或一套可换置的景片，再加上一批凭天性或训练便能从一盎司对白中榨出一磅效果的演员——这些便是搬演这些剧本可以倚为根基的东西。《帕夫努提乌斯》、《亚伯拉罕》与《卡利马科斯》显然比其余几部更宜于演出，但我觉得，《萨皮恩提亚》也大有可为。或许有朝一日，能够为少数热心之士编排一套罗斯维塔「连本剧」，使之从中获得教益。与此同时，凡与我同信「剧本不经搬演便不成其为剧本」的人，尽可以在心里细细琢磨各种不同的演出方法，以自娱其间。
-
-## Abraham / 亚伯拉罕
-
-### Argument / 剧情
-
-===Original===
-The fall and repentance of Mary, the niece of the hermit Abraham, who, after she has spent twenty years in the religious life as a solitary, abandons it in despair, and, returning to the world, does not shrink from becoming a harlot. But two years later Abraham, in the disguise of a lover, seeks her out and reclaims her. For twenty years she does penance for her sins with many tears, fastings, vigils, and prayers.
-
-===Chinese===
-隐修士亚伯拉罕（Abraham）的侄女玛利亚（Mary）的堕落与悔改：她在独修的修道生活中度过二十年后，因绝望而弃之不顾，重返尘世，不惜沦为娼妓。但两年之后，亚伯拉罕乔装成寻欢客寻访到她，将她挽回。此后二十年，她以无数眼泪、斋戒、守夜与祈祷，为自己的罪做补赎。
-
-### Characters / 人物
-
-===Original===
-- Abraham
-- Ephrem
-- Mary
-- A friend to Abraham
-- An Innkeeper
-
-===Chinese===
-- 亚伯拉罕
-- 厄弗冷
-- 玛利亚
-- 亚伯拉罕的一位友人
-- 一位客店主人
-
-### Abraham / 亚伯拉罕
-
-#### Scene I / 第一场
-
-===Original===
-Abraham
-Brother Ephrem, my dear comrade in the hermit life, may I speak to you now, or shall I wait until you have finished your divine praises?
-
-Ephrem
-And what can you have to say to me which is not praise of Him Who said: “Where two or three are gathered together in My Name, I am with them”?
-
-Abraham
-I have not come to speak of anything which He would not like to hear.
-
-Ephrem
-I am sure of it. So speak at once.
-
-Abraham
-It concerns a decision I have to make. I long for your approval.
-
-Ephrem
-We have one heart and one soul. We ought to agree.
-
-===Chinese===
-亚伯拉罕（Abraham）
-厄弗冷（Ephrem）弟兄，我隐修生活中的亲爱同伴，我现在可以同你说话吗，还是该等你颂完神圣的赞歌？
-
-厄弗冷
-你所能对我说的，除了赞美那位曾言「哪里有两三个人奉我的名聚集，我就在他们中间」的主之外，还能是什么呢？
-
-亚伯拉罕
-我此来要说的话，绝无一句是祂不愿听的。
-
-厄弗冷
-我确信如此。那就请即刻说吧。
-
-亚伯拉罕
-事关我须作的一个决定。我渴望得到你的赞同。
-
-厄弗冷
-我们同心同魂，本该彼此相合。
-
-===Original===
-Abraham
-I have a little niece of tender years. She has lost both her parents, and my affection for her has been deepened by compassion for her lonely state. I am in constant anxiety on her account.
-
-Ephrem
-Ought you who have triumphed over the world to be vexed by its cares!
-
-Abraham
-My only care is her radiant beauty! What if it should one day be dimmed by sin.
-
-Ephrem
-No one can blame you for being anxious.
-
-Abraham
-I hope not.
-
-===Chinese===
-亚伯拉罕
-我有一个年幼的小侄女。她双亲俱亡，我对她的怜惜之情，又因她孤苦无依而愈发深笃。我为她日夜悬心。
-
-厄弗冷
-你既已战胜了世界，岂该再被世界的牵挂所烦扰！
-
-亚伯拉罕
-我唯一的牵挂便是她那焕发的美貌！倘有一日它被罪玷污而失色，那可如何是好。
-
-厄弗冷
-你为此忧心，无人能责怪你。
-
-亚伯拉罕
-但愿如此。
-
-===Original===
-Ephrem
-How old is she?
-
-Abraham
-At the end of this year she will be eight.
-
-Ephrem
-She is very young.
-
-Abraham
-That does not lessen my anxiety.
-
-Ephrem
-Where does she live?
-
-===Chinese===
-厄弗冷
-她多大了？
-
-亚伯拉罕
-到今年年底她就八岁了。
-
-厄弗冷
-她还很小。
-
-亚伯拉罕
-这并不能减轻我的忧虑。
-
-厄弗冷
-她住在哪里？
-
-===Original===
-Abraham
-At my hermitage now; for at the request of her other kinsfolk I have undertaken to bring her up. The fortune left her ought, I think, to be given to the poor.
-
-Ephrem
-A mind taught so early to despise temporal things should be fixed on heaven.
-
-Abraham
-I desire with all my heart to see her the spouse of Christ and devoted entirely to His service.
-
-Ephrem
-A praiseworthy wish.
-
-Abraham
-I was inspired by her name.
-
-===Chinese===
-亚伯拉罕
-如今住在我的隐修庐；因她其他亲眷之请，我承担了抚养她之责。我想，她名下遗留的财产应当分给穷人。
-
-厄弗冷
-一颗这么早便学会轻看尘世之物的心，理当系于上天。
-
-亚伯拉罕
-我全心渴望见她成为基督的净配，全然献身于事奉祂。
-
-厄弗冷
-可嘉的心愿。
-
-亚伯拉罕
-我是受了她的名字的启发。
-
-===Original===
-Ephrem
-What is she called?
-
-Abraham
-Mary.
-
-Ephrem
-Mary! Such a name ought to be adorned with the crown of virginity.
-
-Abraham
-I have no fear that she will be unwilling, but we must be gentle.
-
-Ephrem
-Come, let us go, and impress on her that no life is so sweet and secure as the religious one.
-
-===Chinese===
-厄弗冷
-她叫什么名字？
-
-亚伯拉罕
-玛利亚。
-
-厄弗冷
-玛利亚！这样的名字理当戴上童贞的冠冕。
-
-亚伯拉罕
-我不怕她不愿意，只是我们须以温柔相待。
-
-厄弗冷
-来，我们同去，让她谨记：没有任何生活比修道生活更甘美、更安稳。
-
-#### Scene II / 第二场
-
-===Original===
-Abraham
-Mary, my child by adoption, whom I love as my own soul! Listen to my advice as to a father’s, and to Brother Ephrem’s as that of a very wise man. Strive to imitate the chastity of the holy Virgin whose name you bear.
-
-Ephrem
-Child, would it not be a shame if you, who through the mystery of your name are called to mount to the stars where Mary the mother of God reigns, chose instead the low pleasures of the earth?
-
-Mary
-I know nothing about the mystery of my name, so how can I tell what you mean?
-
-Ephrem
-Mary, my child, means “star of the sea”—that star which rules the world and all the peoples in the world.
-
-Mary
-Why is it called the star of the sea?
-
-===Chinese===
-亚伯拉罕
-玛利亚（Mary），我收养的孩子，我爱你就如爱自己的灵魂！请听我的劝告，如同听父亲的；也请听厄弗冷弟兄的劝告，如同听一位极有智慧之人的。要努力效法你所承其名的神圣童贞女的纯洁。
-
-厄弗冷
-孩子，你既借你名字的奥秘蒙召，升往群星——上帝之母玛利亚在那里为王——你若转而拣选尘世低贱的逸乐，岂不是奇耻大辱？
-
-玛利亚
-我对我名字的奥秘一无所知，又怎能明白您的意思呢？
-
-厄弗冷
-玛利亚，我的孩子，意即“海上之星”——那是统辖世界与天下万民的一颗星。
-
-玛利亚
-为什么称它为海上之星？
-
-===Original===
-Ephrem
-Because it never sets, but shines always in the heavens to show mariners their right course.
-
-Mary
-And how can such a poor thing as I am—made out of slime, as my uncle says—shine like my name?
-
-Ephrem
-By keeping your body unspotted, and your mind pure and holy.
-
-Mary
-It would be too great an honour for any human being to become like the stars.
-
-===Chinese===
-厄弗冷
-因为它永不落下，常在天上照耀，为水手指明正路。
-
-玛利亚
-可像我这样卑贱之物——如我叔父所说，是泥污里造出来的——怎能像我名字那样发光呢？
-
-厄弗冷
-只要保持你身体无瑕，你心思纯洁神圣。
-
-玛利亚
-对任何人来说，变得像星辰一样，都是太大的尊荣。
-
-===Original===
-Ephrem
-If you choose you can be as the angels of God, and when at last you cast off the burden of this mortal body they will be near you. With them you will pass through the air, and walk on the sky. With them you will sweep round the zodiac, and never slacken your steps until the Virgin’s Son takes you in His arms in His mother’s dazzling bridal room!
-
-Mary
-Who but an ass would think little of such happiness! So I choose to despise the things of earth, and deny myself now that I may enjoy it!
-
-Ephrem
-Out of the mouths of babes and sucklings! A childish heart, but a mature mind!
-
-===Chinese===
-厄弗冷
-只要你愿意，你可以像上帝的天使一样；待你最终卸下这必死身体的重担时，他们必在你身旁。你将与他们一同穿越空气，行走于天空；与他们一同环游黄道诸宫，脚步不停，直到童贞女之子在祂母亲那光华夺目的洞房里，将你拥入怀中！
-
-玛利亚
-除了蠢驴，谁会小看这样的福分！所以我选择轻看世上之物，现在就克制自己，好叫我得享那福分！
-
-厄弗冷
-真是“从婴孩和吃奶的口中”发出了赞美！一颗孩童的心，却有一个成熟的心智！
-
-===Original===
-Abraham
-God be thanked for it!
-
-Ephrem
-Amen to that.
-
-Abraham
-But though by God’s grace she has been given the light, at her tender age she must be taught how to use it.
-
-Ephrem
-You are right.
-
-Abraham
-I will build her a little cell with a narrow entrance near my hermitage. I can visit her there often, and through the window instruct her in the psalter and other pages of the divine law.
-
-Ephrem
-That is a good plan.
-
-Mary
-I put myself under your direction, Father Ephrem.
-
-Ephrem
-My daughter! May the Heavenly Bridegroom to Whom you have given yourself in the tender bud of your youth shield you from the wiles of the devil!
-
-===Chinese===
-亚伯拉罕
-为此感谢上帝！
-
-厄弗冷
-诚心所愿。
-
-亚伯拉罕
-然而她虽蒙上帝恩典得了光照，在这稚龄，还须教她如何运用。
-
-厄弗冷
-你说得对。
-
-亚伯拉罕
-我要在我的隐修庐旁，为她造一间入口窄小的小室。我可以常去探望她，隔着窗子教她诵读圣咏集（psalter）与神圣律法的其他篇章。
-
-厄弗冷
-这是个好主意。
-
-玛利亚
-厄弗冷神父，我把自己置于您的指导之下。
-
-厄弗冷
-我的女儿！你在青春的嫩芽之际将自己献给的天上新郎，愿祂保守你免遭魔鬼的诡计！
-
-#### Scene III / 第三场
-
-===Original===
-Abraham
-Brother Ephrem, Brother Ephrem! When anything happens, good or bad, it is to you I turn. It is your counsel I seek. Do not turn your face away, brother—do not be impatient, but help me.
-
-Ephrem
-Abraham, Abraham, what has come to you? What is the cause of this immoderate grief? Ought a hermit to weep and groan after the manner of the world?
-
-Abraham
-Was any hermit ever so stricken? I cannot bear my sorrow.
-
-Ephrem
-Brother, no more of this. To the point; what has happened?
-
-Abraham
-Mary! Mary! my adopted child! Mary, whom I cared for so lovingly and taught with all my skill for ten years! Mary—
-
-Ephrem
-Well, what is it?
-
-===Chinese===
-亚伯拉罕
-厄弗冷弟兄，厄弗冷弟兄！无论何事，或福或祸，我总转向你。我所求的正是你的忠告。弟兄，不要转脸不顾我——不要不耐烦，请帮帮我。
-
-厄弗冷
-亚伯拉罕，亚伯拉罕，你怎么了？这般无节制的哀恸，缘何而起？隐修士岂可效法世人的样式哭泣哀号？
-
-亚伯拉罕
-何曾有隐修士遭此大难？我的忧伤承当不起。
-
-厄弗冷
-弟兄，不要再这样了。说正题；出了什么事？
-
-亚伯拉罕
-玛利亚！玛利亚！我收养的孩子！十年来我如此疼爱她、倾尽所能教导她的玛利亚！玛利亚——
-
-厄弗冷
-到底怎么了？
-
-===Original===
-Abraham
-Oh God! She is lost!
-
-Ephrem
-Lost? What do you mean?
-
-Abraham
-Most miserably. Afterwards she ran away.
-
-Ephrem
-But by what wiles did the ancient enemy bring about her undoing?
-
-Abraham
-By the wiles of false love. Dressed in a monk’s habit, the hypocrite went to see her often. He succeeded in making the poor ignorant child love him. She leapt from the window of her cell for an evil deed.
-
-===Chinese===
-亚伯拉罕
-哦上帝！她完了！
-
-厄弗冷
-完了？你是什么意思？
-
-亚伯拉罕
-惨极了。后来她逃走了。
-
-厄弗冷
-可那亘古的仇敌是用什么诡计害她堕落的？
-
-亚伯拉罕
-用假爱情的诡计。那伪君子身披修士会衣，频频前去见她。他终于使那可怜无知的孩子爱上了他。她为着一桩罪恶的勾当，从小室的窗口跳了出去。
-
-===Original===
-Ephrem
-I shudder as I listen to you.
-
-Abraham
-When the unhappy girl knew that she was ruined, she beat her breast and dug her nails into her face. She tore her garments, pulled out her hair. Her despairing cries were terrible to hear.
-
-Ephrem
-I am not surprised. For such a fall a whole fountain of tears should rise.
-
-Abraham
-She moaned out that she could never be the same—
-
-Ephrem
-Poor, miserable girl!
-
-===Chinese===
-厄弗冷
-我听着便不寒而栗。
-
-亚伯拉罕
-那不幸的姑娘知道自己毁了之后，捶打胸膛，指甲抠进脸庞。她撕裂衣裳，扯下头发。她绝望的哀号惨不忍闻。
-
-厄弗冷
-我不意外。遭此堕落，当涌出一整泉眼泪。
-
-亚伯拉罕
-她呻吟着说，她再也不能像从前一样了——
-
-厄弗冷
-可怜、悲惨的姑娘！
-
-===Original===
-Abraham
-And reproached herself for having forgotten our warning.
-
-Ephrem
-She might well do so.
-
-Abraham
-She cried that all her vigils, prayers, and fasts had been thrown away.
-
-Ephrem
-If she perseveres in this penitence she will be saved.
-
-Abraham
-She has not persevered. She has added worse to her evil deed.
-
-Ephrem
-Oh, this moves me to the depths of my heart!
-
-===Chinese===
-亚伯拉罕
-又责备自己忘了我们的训诫。
-
-厄弗冷
-她理当如此。
-
-亚伯拉罕
-她哭喊说，她一切的守夜、祈祷与斋戒都付诸东流了。
-
-厄弗冷
-她若持守这份悔改，必能得救。
-
-亚伯拉罕
-她没有持守。她在恶行之上又添了更糟的。
-
-厄弗冷
-哦，这叫我心深深震动！
-
-===Original===
-Abraham
-After all these tears and lamentations she was overcome by remorse, and fell headlong into the abyss of despair.
-
-Ephrem
-A bitter business!
-
-Abraham
-She despaired of being able to win pardon, and resolved to go back to the world and its vanities.
-
-Ephrem
-I cannot remember when the devil could boast of such a triumph over the hermits.
-
-Abraham
-Now we are at the mercy of the demons.
-
-Ephrem
-I marvel that she could have escaped without your knowledge.
-
-===Chinese===
-亚伯拉罕
-在这一切眼泪与哀叹之后，她被懊悔压倒，一头栽进了绝望的深渊。
-
-厄弗冷
-苦事啊！
-
-亚伯拉罕
-她绝望于能得到宽赦，便决意回到世界和它的虚浮中去。
-
-厄弗冷
-我不记得魔鬼何曾能在隐修士身上夸耀这样的胜利。
-
-亚伯拉罕
-如今我们任凭魔鬼摆布了。
-
-厄弗冷
-她竟能在你毫不知情中逃走，令我称奇。
-
-===Original===
-Abraham
-If I had not been so blind! I ought to have paid more heed to that terrible vision. Yes, I see now that it was sent to warn me.
-
-Ephrem
-What vision?
-
-Abraham
-I dreamed I was standing at the door of my cell, and that a huge dragon with a loathsome stench rushed violently towards me. I saw that the creature was attracted by a little white dove at my side. It pounced on the dove, devoured it, and vanished.
-
-Ephrem
-There is no doubt what this vision meant.
-
-Abraham
-When I woke I turned over in my mind what I had seen, and took it as a sign of some persecution threatening the Church, through which many of the faithful would be drawn into error. I prostrated myself in prayer, and implored Him Who knows the future to enlighten me.
-
-Ephrem
-You did right.
-
-===Chinese===
-亚伯拉罕
-我若不是那样瞎眼就好了！我本该更留心那可怕的异象。是的，我如今明白，那是派来警诫我的。
-
-厄弗冷
-什么异象？
-
-亚伯拉罕
-我梦见自己站在小室门口，一条巨龙带着令人作呕的恶臭向我猛扑过来。我看见那怪兽是被我身旁一只小白鸽引来的。它扑向鸽子，将它吞吃，随即消失。
-
-厄弗冷
-这异象的含义毋庸置疑。
-
-亚伯拉罕
-醒来后我反复思量所见之景，把它当作某种迫害将临教会的征兆，许多信众将由此被引入歧途。我俯伏祈祷，恳求那知道未来的主光照我。
-
-厄弗冷
-你做得对。
-
-===Original===
-Abraham
-On the third night after the vision, when for weariness I had fallen asleep, I saw the beast again, but now it was lying dead at my feet, and the dove was flying heavenwards safe and unhurt.
-
-Ephrem
-I am rejoiced to hear this, for to my thinking it means that some day Mary will return to you.
-
-Abraham
-I was trying to get rid of the uneasiness with which the first vision had filled me by thinking of the second, when my little pupil in her cell came to my mind. I remembered, although at the time I was not alarmed, that for two days I had not heard her chanting the divine praises.
-
-Ephrem
-You were too tardy in noticing this.
-
-===Chinese===
-亚伯拉罕
-异象之后的第三个夜晚，我因疲惫沉睡过去，又见了那兽，只是这一次它已横死在我脚前，那鸽子正向天上飞去，安然无伤。
-
-厄弗冷
-听闻此讯我甚欣慰，因为依我之见，这意味着玛利亚终有一日会回到你身边。
-
-亚伯拉罕
-我正想借思想第二个异象，排遣第一个异象带给我的不安，忽然想起小室里我那小小的学生。我记起——虽然当时并未惊觉——我已有两天没听见她诵唱神圣的赞歌了。
-
-厄弗冷
-你察觉得太迟了。
-
-===Original===
-Abraham
-I admit it. I went at once to her cell, and, knocking at the window, I called her again and again, “Mary! My child! Mary!”
-
-Ephrem
-You called in vain?
-
-Abraham
-“Mary,” I said. “Mary, my child, what is wrong? Why are you not saying your office?” It was only when I did not hear the faintest sound that I suspected.
-
-Ephrem
-What did you do then?
-
-===Chinese===
-亚伯拉罕
-我承认。我立刻去到她的小室，敲着窗，一遍又一遍地唤她：“玛利亚！我的孩子！玛利亚！”
-
-厄弗冷
-你唤了也是徒然？
-
-亚伯拉罕
-“玛利亚，”我说，“玛利亚，我的孩子，怎么了？你为何不诵你的日课？”直到连最微弱的声息也听不见，我才起了疑心。
-
-厄弗冷
-那你怎么办？
-
-===Original===
-Abraham
-When I could no longer doubt that she had gone, I was struck with fear to my very bowels. I trembled in every limb.
-
-Ephrem
-I do not wonder, since I, hearing of it, find myself trembling all over.
-
-Abraham
-Then I wept and cried out to the empty air, “What wolf has seized my lamb? What thief has stolen my little daughter?”
-
-Ephrem
-You had good cause to weep! To lose her whom you had cherished so tenderly!
-
-===Chinese===
-亚伯拉罕
-当我再不能怀疑她已经离去时，恐惧直透我的脏腑。我四肢战栗。
-
-厄弗冷
-这我并不奇怪，因为我仅是听你说起，便已浑身发抖。
-
-亚伯拉罕
-于是我哭泣，向着空茫呼喊：“是什么豺狼叼走了我的羔羊？是什么盗贼偷走了我的小女儿？”
-
-厄弗冷
-你大有理由哭泣！失去你如此温柔珍爱的她！
-
-===Original===
-Abraham
-At last some people came up who knew what had happened. From them I learned that she had gone back to the world.
-
-Ephrem
-Where is she now?
-
-Abraham
-No one knows.
-
-Ephrem
-What is to be done?
-
-Abraham
-I have a faithful friend, who is searching all the cities and towns in the country. He says he will never give up until he finds her.
-
-Ephrem
-And if he finds her—what then?
-
-Abraham
-Then I shall change these clothes, and in the guise of a worldling seek her out. It may be that she will heed what I say, and even after this shipwreck turn again to the harbour of her innocence and peace.
-
-Ephrem
-And suppose that in the world they offer you flesh meat and wine?
-
-Abraham
-If they do, I shall not refuse; otherwise I might be recognized.
-
-Ephrem
-No one will blame you, brother. It will be but praiseworthy discretion on your part to loosen the bridle of strict observance for the sake of bringing back a soul.
-
-Abraham
-I am the more eager to try now I know you approve.
-
-Ephrem
-He Who knows the secret places of the heart can tell with what motive every action is done. That scrupulous and fair Judge will not condemn a man for relaxing our strict rule for a time and descending to the level of weaker mortals if by so doing he can make more sure of rescuing an errant soul.
-
-Abraham
-Help me with your prayers. Pray that I may not be caught in the snares of the devil.
-
-Ephrem
-May He Who is supreme good itself, without Whom no good thing can be done, bless your enterprise and bring it to a happy end!
-
-===Chinese===
-亚伯拉罕
-终于有些人走上前来，知道发生了何事。我才从他们口中得知，她已回到世上去了。
-
-厄弗冷
-她如今在哪里？
-
-亚伯拉罕
-无人知晓。
-
-厄弗冷
-如今该怎么办？
-
-亚伯拉罕
-我有一位忠实的友人，正寻遍全国的城镇。他说找不到她决不罢休。
-
-厄弗冷
-若他找到了她——然后呢？
-
-亚伯拉罕
-那时我便换下这身衣裳，以俗人的装束去寻访她。或许她会听我的话，纵然遭此船难，仍能回转到她清白与安宁的港湾。
-
-厄弗冷
-倘若在世上，人家以肉食和酒款待你呢？
-
-亚伯拉罕
-若真如此，我也不推辞；否则我怕被人认出来。
-
-厄弗冷
-弟兄，无人会责怪你。为挽回一个灵魂而稍松严规的缰绳，在你反而是可嘉的审慎。
-
-亚伯拉罕
-既知你赞同，我愈发急欲一试。
-
-厄弗冷
-那洞悉心灵隐密处的主，知晓每个行为背后的动机。那位明察而公义的审判者，必不定罪一个为更稳妥地抢救迷途灵魂，而暂时放宽我们严规、屈就软弱凡人之地步的人。
-
-亚伯拉罕
-请以祈祷助我。求你祈祷，愿我不致落入魔鬼的网罗。
-
-厄弗冷
-愿那自身即是至善、离了祂便无善可行的主，祝福你的事业，赐它圆满结局！
-
-#### Scene IV / 第四场
-
-===Original===
-Abraham
-Can that be my friend who two years ago went to search for Mary? Yes, it is he!
-
-Friend
-Good day, venerable father.
-
-Abraham
-Good day, dear friend. I have waited so long for you. Of late I had begun to despair.
-
-Friend
-Forgive me, father. I delayed my return because I did not wish to mock you with doubtful and unreliable news. As soon as I had discovered the truth I lost no time.
-
-Abraham
-You have seen Mary?
-
-Friend
-I have seen her.
-
-===Chinese===
-亚伯拉罕
-那会是我那位两年前去寻找玛利亚的友人吗？正是他！
-
-友人（Friend）
-日安，可敬的神父。
-
-亚伯拉罕
-日安，亲爱的朋友。我等你等了这么久。近来我已开始绝望了。
-
-友人
-神父，请宽恕我。我迟迟未归，是因为不愿拿可疑而不可靠的消息戏弄您。一查明真相，我便一刻不误地赶回来了。
-
-亚伯拉罕
-你见到玛利亚了？
-
-友人
-见到了。
-
-===Original===
-Abraham
-Where is she? Come, sir, speak! Tell me where.
-
-Friend
-It goes to my heart to tell you.
-
-Abraham
-Speak—I implore you.
-
-Friend
-She lives in the house of a man who trades in the love of young girls like her. A profitable business, for every day he makes a large sum of money out of her lovers.
-
-Abraham
-Her lovers? Mary’s lovers?
-
-Friend
-Yes.
-
-===Chinese===
-亚伯拉罕
-她在哪里？说吧，先生，快说！告诉我她在哪里。
-
-友人
-说出来实在令我心痛。
-
-亚伯拉罕
-说吧——我求你。
-
-友人
-她住在一个靠做年轻姑娘爱情买卖营利的男人家里。这可是桩好生意，他每天从她的恩客身上赚得一大笔钱。
-
-亚伯拉罕
-她的恩客？玛利亚的恩客？
-
-友人
-是的。
-
-===Original===
-Abraham
-Who are they?
-
-Friend
-There are plenty of them.
-
-Abraham
-Good Jesu, what is this monstrous thing I hear? Do they say that she, whom I brought up to be Thy bride, gives herself to strange lovers?
-
-Friend
-It comes naturally to harlots.
-
-Abraham
-If you are my friend, get me a saddle-horse somewhere and a soldier’s dress. I am going to get into that place as a lover.
-
-Friend
-Father, mine are at your service.
-
-Abraham
-And I must borrow a felt hat to cover my tonsure.
-
-Friend
-That is most necessary, if you do not want to be recognized.
-
-Abraham
-I have one gold piece. Should I take it to give this man?
-
-Friend
-You should, for otherwise he will never let you see Mary.
-
-===Chinese===
-亚伯拉罕
-都是些什么人？
-
-友人
-多得是。
-
-亚伯拉罕
-仁善的耶稣啊，我听闻的是何等骇人之事？人们说，这个我养育为祢净配的女子，竟把自己交给陌生的恩客？
-
-友人
-娼妓本性如此。
-
-亚伯拉罕
-你若真是我的朋友，就替我设法弄一匹鞍马和一身士兵衣裳。我要装作一个寻欢客混进那地方。
-
-友人
-神父，我的马和衣裳任凭您用。
-
-亚伯拉罕
-我还须借一顶毡帽，遮住我剃度的头顶。
-
-友人
-那确是万不可少，倘若您不想被人认出。
-
-亚伯拉罕
-我有一枚金币。要不要带上，送给那男人？
-
-友人
-要带上，否则他绝不让您见玛利亚。
-
-#### Scene V / 第五场
-
-===Original===
-Abraham
-Good day, friend.
-
-Innkeeper
-Who’s there? Good day, Sir. Come in!
-
-Abraham
-Have you a bed for a traveller who wants to spend a night here?
-
-Innkeeper
-Why certainly! I never turn anyone away.
-
-Abraham
-I am glad of it.
-
-===Chinese===
-亚伯拉罕
-日安，朋友。
-
-客店主人（Innkeeper）
-是哪位？日安，先生。请进！
-
-亚伯拉罕
-可有床位，给一位想在此过夜的旅客？
-
-客店主人
-那自然有！我从不拒客。
-
-亚伯拉罕
-那就好。
-
-===Original===
-Innkeeper
-Come in then, and I will order supper for you.
-
-Abraham
-I owe you thanks for this kind welcome, but I have a greater favour to ask.
-
-Innkeeper
-Ask what you like. I will do my best for you.
-
-Abraham
-Accept this small present. May the beautiful girl who, I am told, lives here, have supper with me?
-
-Innkeeper
-Why should you wish to see her?
-
-===Chinese===
-客店主人
-那就请进，我这就吩咐给您备晚膳。
-
-亚伯拉罕
-多谢你这般殷勤接待，只是我还有一件更大的事相求。
-
-客店主人
-但求无妨。我必尽力为您办到。
-
-亚伯拉罕
-请收下这点小礼。听闻住在这里的那位美丽姑娘，可否陪我共进晚膳？
-
-客店主人
-您为何想见她？
-
-===Original===
-Abraham
-It would give me much pleasure. I have heard so much talk of her beauty.
-
-Innkeeper
-Whoever has spoken to you of her has told only the truth. It would be hard to find a finer wench.
-
-Abraham
-I am in love with her already.
-
-Innkeeper
-It’s queer that an old man like you should dangle after a young girl.
-
-Abraham
-I swear I came here on purpose to feast my eyes on her.
-
-===Chinese===
-亚伯拉罕
-那会令我大为欢悦。她的美貌，我已听得太多了。
-
-客店主人
-向您说起她的人，说的句句是实话。要找比她更标致的妞儿，可难了。
-
-亚伯拉罕
-我已经恋上她了。
-
-客店主人
-真稀奇，您这把年纪的老先生，竟追逐起年轻姑娘来了。
-
-亚伯拉罕
-我发誓，我此来专为饱一饱眼福。
-
-#### Scene VI / 第六场
-
-===Original===
-Innkeeper
-Mary, come here! Come along now and show off your charms to this young innocent!
-
-Mary
-I am coming.
-
-Abraham
-Oh, mind, be constant! Tears, do not fall! Must I look on her whom I brought up in the desert, decked out with a harlot’s face? Yes, I must hide what is in my heart. I must strive not to weep, and smile though my heart is breaking.
-
-Innkeeper
-Luck comes your way, Mary! Not only do young gallants of your own age flock to your arms, but even the wise and venerable!
-
-Mary
-It is all one to me. It is my business to love those who love me.
-
-===Chinese===
-客店主人
-玛利亚，过来！来，在这位天真的年轻客人面前显显你的风情！
-
-玛利亚
-这就来。
-
-亚伯拉罕
-哦，心啊，要撑住！眼泪，切莫落下！我竟要眼看着我在旷野中养大的她，敷着一张娼妓的面容？是的，我必须藏起心中所藏。我必须强忍不哭，纵然心碎，也要面带笑容。
-
-客店主人
-玛利亚，好运临头啦！投怀送抱的不仅有你同龄的年轻风流客，连睿智可敬的老先生也来了！
-
-玛利亚
-对我来说全都一样。爱那些爱我的人，便是我的营生。
-
-===Original===
-Abraham
-Come nearer, Mary, and give me a kiss.
-
-Mary
-I will give you more than a kiss. I will take your head in my arms and stroke your neck.
-
-Abraham
-Yes, like that!
-
-Mary
-What does this mean? What is this lovely fragrance. So clean, so sweet. It reminds me of the time when I was good.
-
-===Chinese===
-亚伯拉罕
-再靠近些，玛利亚，给我一个吻。
-
-玛利亚
-我给你的不止一个吻。我要把您的头搂在怀里，抚弄您的脖颈。
-
-亚伯拉罕
-对，就是这样！
-
-玛利亚
-这是怎么回事？这可爱的芬芳是什么？如此洁净，如此甘美。它让我想起我还是好人的时光。
-
-===Original===
-Abraham
-On with the mask! Chatter, make lewd jests like an idle boy! She must not recognize me, or for very shame she may fly from me.
-
-Mary
-Wretch that I am! To what have I fallen! In what pit am I sunk!
-
-Abraham
-You forget where you are! Do men come here to see you cry!
-
-Innkeeper
-What’s the matter, Lady Mary? Why are you in the dumps? You have lived here two years, and never before have I seen a tear, never heard a sigh or a word of complaint.
-
-Mary
-Oh, that I had died three years ago before I came to this!
-
-===Chinese===
-亚伯拉罕
-快戴上面具！闲扯吧，像个浪荡子一样说些狎昵的笑话！千万不能让她认出我，否则她羞愧之下可能会从我面前逃走。
-
-玛利亚
-我这可怜虫！我堕落到何等地步！我陷在怎样的泥坑里！
-
-亚伯拉罕
-你忘了这是什么地方！男人来这里难道是看你哭的！
-
-客店主人
-怎么了，玛利亚姑娘？为何闷闷不乐？你在这里住了两年，我从未见过你一滴泪，从未听过你一声叹息或半句怨言。
-
-玛利亚
-唉，我三年前就死了多好，何至于落到这步田地！
-
-===Original===
-Abraham
-I came here to make love to you, not to weep with you over your sins.
-
-Mary
-A little thing moved me, and I spoke foolishly. It is nothing. Come, let us eat and drink and be merry, for, as you say, this is not the place to think of one’s sins.
-
-Abraham
-I have eaten and drunk enough, thanks to your good table, Sir. Now by your leave I will go to bed. My tired limbs need a rest.
-
-Innkeeper
-As you please.
-
-Mary
-Get up my lord. I will take you to bed.
-
-Abraham
-I hope so. I would not go at all unless you came with me.
-
-===Chinese===
-亚伯拉罕
-我来此是为向你求欢，不是为陪你哭诉你的罪。
-
-玛利亚
-一点小事触动了我，才说了蠢话。没什么。来，我们吃喝快乐吧，正如您所说，这里不是想念罪过的地方。
-
-亚伯拉罕
-承蒙贵店盛馔，先生，我已酒足饭饱。现在请恕我告退就寝。我疲乏的四肢需要歇息了。
-
-客店主人
-请便。
-
-玛利亚
-起来吧，大人。我陪您上床。
-
-亚伯拉罕
-正合我意。你若不陪我去，我根本就不去了。
-
-#### Scene VII / 第七场
-
-===Original===
-Mary
-Look! How do you like this room? A handsome bed, isn’t it? Those trappings cost a lot of money. Sit down and I will take off your shoes. You seem tired.
-
-Abraham
-First bolt the door. Someone may come in.
-
-Mary
-Have no fear. I have seen to that.
-
-Abraham
-The time has come for me to show my shaven head, and make myself known! Oh, my daughter! Oh, Mary, you who are part of my soul! Look at me. Do you not know me? Do you not know the old man who cherished you with a father’s love, and wedded you to the Son of the King of Heaven?
-
-Mary
-God, what shall I do! It is my father and master Abraham!
-
-Abraham
-What has come to you, daughter?
-
-===Chinese===
-玛利亚
-看！这房间您中意吗？一张漂亮的床，不是吗？那些帷帐花了不少钱呢。请坐，我来替您脱鞋。您看来累了。
-
-亚伯拉罕
-先闩上门。说不定有人进来。
-
-玛利亚
-别怕。我已照管好了。
-
-亚伯拉罕
-到了我露出剃发头顶、表明身份的时候了！啊，我的女儿！啊，玛利亚，你是我灵魂的一部分！看着我。你不认得我了吗？你不认得这位以父亲之爱珍爱你、将你许配给天上君王之子的老人了吗？
-
-玛利亚
-上帝啊，我该怎么办！是我的父亲、我的师尊亚伯拉罕！
-
-亚伯拉罕
-你怎么了，女儿？
-
-===Original===
-Mary
-Oh, misery!
-
-Abraham
-Who deceived you? Who led you astray?
-
-Mary
-Who deceived our first parents?
-
-Abraham
-Have you forgotten that once you lived like an angel on earth!
-
-Mary
-All that is over.
-
-Abraham
-What has become of your virginal modesty? Your beautiful purity?
-
-Mary
-Lost. Gone!
-
-===Chinese===
-玛利亚
-哦，苦啊！
-
-亚伯拉罕
-谁欺哄了你？谁引你入了歧途？
-
-玛利亚
-谁欺哄了我们的始祖呢？
-
-亚伯拉罕
-你忘了你曾像世上的天使一样生活吗！
-
-玛利亚
-一切都过去了。
-
-亚伯拉罕
-你童贞的羞怯到哪里去了？你美好的纯洁呢？
-
-玛利亚
-丢了。没了！
-
-===Original===
-Abraham
-Oh, Mary, think what you have thrown away! Think what a reward you had earned by your fasting, and prayers, and vigils. What can they avail you now! You have hurled yourself from heavenly heights into the depths of hell!
-
-Mary
-Oh God, I know it!
-
-Abraham
-Could you not trust me? Why did you desert me? Why did you not tell me of your fall? Then dear brother Ephrem and I could have done a worthy penance.
-
-Mary
-Once I had committed that sin, and was defiled, how could I dare come near you who are so holy?
-
-Abraham
-Oh, Mary, has anyone ever lived on earth without sin except the Virgin’s Son?
-
-Mary
-No one, I know.
-
-===Chinese===
-亚伯拉罕
-啊，玛利亚，想想你抛弃了什么！想想你以斋戒、祈祷与守夜赚得了怎样的赏报。它们如今于你还有何用！你已把自己从天庭之巅掷进了地狱的深渊！
-
-玛利亚
-哦上帝，我知道！
-
-亚伯拉罕
-你竟不能信靠我吗？你为何离弃我？你为何不把你的堕落告诉我？那样，亲爱的厄弗冷弟兄与我便能做一场相称的补赎。
-
-玛利亚
-我既犯了那罪、已被玷污，又怎敢亲近您这样圣洁的人？
-
-亚伯拉罕
-啊，玛利亚，除了童贞女之子，世上可有人活着不犯罪？
-
-玛利亚
-据我所知，没有。
-
-===Original===
-Abraham
-It is human to sin, but it is devilish to remain in sin. Who can be justly condemned? Not those who fall suddenly, but those who refuse to rise quickly.
-
-Mary
-Wretched, miserable creature that I am!
-
-Abraham
-Why have you thrown yourself down there? Why do you lie on the ground without moving or speaking? Get up, Mary! Get up, my child, and listen to me!
-
-Mary
-No! no! I am afraid. I cannot bear your reproaches.
-
-Abraham
-Remember how I love you, and you will not be afraid.
-
-Mary
-It is useless. I cannot.
-
-===Chinese===
-亚伯拉罕
-犯罪是人，滞留罪中却是魔。谁当受公义的定罪？不是那些骤然跌倒的，而是那些拒不起身的。
-
-玛利亚
-我这可悲、可怜的受造之物！
-
-亚伯拉罕
-你为何扑倒在那里？为何一动不动、一言不发地伏在地上？起来，玛利亚！起来，我的孩子，听我说！
-
-玛利亚
-不！不！我怕。我受不住您的责备。
-
-亚伯拉罕
-想想我是何等爱你，你就不会害怕了。
-
-玛利亚
-没有用的。我不能。
-
-===Original===
-Abraham
-What but love for you could have made me leave the desert and relax the strict observance of our rule? What but love could have made me, a true hermit, come into the city and mix with the lascivious crowd? It is for your sake that these lips have learned to utter light, foolish words, so that I might not be known! Oh, Mary, why do you turn away your face from me and gaze upon the ground? Why do you scorn to answer and tell me what is in your mind.
-
-Mary
-It is the thought of my sins which crushes me. I dare not look at you; I am not fit to speak to you.
-
-Abraham
-My little one, have no fear. Oh, do not despair! Rise from this abyss of desperation and grapple God to your soul!
-
-Mary
-No, no! My sins are too great. They weigh me down.
-
-===Chinese===
-亚伯拉罕
-若不是对你的爱，还有什么能使我离开旷野、放宽我们严规的持守？若不是爱，还有什么能使我这真正的隐修士进城混迹于淫荡的人群？为了你，这双嘴唇才学会了说轻佻蠢笨的话，好叫人不认出我！啊，玛利亚，你为何把脸从我面前转开，双眼只盯着地面？你为何不屑回答，把心里的话告诉我？
-
-玛利亚
-是对我罪孽的思念压垮了我。我不敢看您；我不配同您说话。
-
-亚伯拉罕
-我的小人儿，不要害怕。啊，不要绝望！从这绝望的深渊里站起来，把上帝紧紧抱在你的灵魂上！
-
-玛利亚
-不，不！我的罪太重了。它们压得我沉下去。
-
-===Original===
-Abraham
-The mercy of heaven is greater than you or your sins. Let your sadness be dispersed by its glorious beams. Oh, Mary, do not let apathy prevent your seizing the moment for repentance. It matters not how wickedness has flourished. Divine grace can flourish still more abundantly!
-
-Mary
-If there were the smallest hope of forgiveness, surely I should not shrink from doing penance.
-
-Abraham
-Have you no pity for me? I have sought you out with so much pain and weariness! Oh shake off this despair which we are taught is the most terrible of all sins. Despair of God’s mercy—for that alone there is no forgiveness. Sin can no more embitter His sweet mercy than a spark from a flint can set the ocean on fire.
-
-Mary
-I know that God’s mercy is great, but when I think how greatly I have sinned, I cannot believe any penance can make amends.
-
-===Chinese===
-亚伯拉罕
-上天的仁慈大过你，也大过你的罪。让你的悲伤被它荣耀的光芒驱散吧。啊，玛利亚，莫让麻木拦阻你抓住悔改的时机。恶行如何猖獗都不要紧。神圣的恩宠能更加丰盛地茂长！
-
-玛利亚
-哪怕有一丝宽赦的希望，我也必不逃避补赎。
-
-亚伯拉罕
-你就不怜恤我吗？我寻你寻得何等辛劳疲惫！啊，甩掉这绝望吧——我们受教得知，它是一切罪中最可怕的。绝望于上帝的仁慈——唯独这一样不得宽赦。罪不能使祂甘甜的仁慈变苦，正如燧石上迸出的火星点不燃大海。
-
-玛利亚
-我知道上帝的仁慈浩大，可我一想到自己罪孽何等深重，便不能相信任何补赎能够弥补。
-
-===Original===
-Abraham
-I will take your sins on me. Only come back and take up your life again as if you had never left it.
-
-Mary
-I do not want to oppose you. What you tell me to do I will do with all my heart.
-
-Abraham
-My daughter lives again! I have found my lost lamb and she is dearer to me than ever.
-
-Mary
-I have a few possessions here—a little gold and some clothes. What ought I to do with them?
-
-Abraham
-What came to you through sin, with sin must be left behind.
-
-Mary
-Could it not be given to the poor, or sold for an offering at the holy altar?
-
-Abraham
-The price of sin is not an acceptable offering to God.
-
-===Chinese===
-亚伯拉罕
-我愿担当你的罪。你只管回来，重拾你的生活，仿佛从未离开过一样。
-
-玛利亚
-我不愿违背您。您吩咐我做什么，我都全心去做。
-
-亚伯拉罕
-我的女儿又活了！我寻回了迷失的羔羊，她比从前更亲了。
-
-玛利亚
-我在这里还有些财物——一点金子和几件衣裳。该怎么处置它们？
-
-亚伯拉罕
-从罪而来的，须随罪一同撇下。
-
-玛利亚
-不能分给穷人，或变卖了在神圣的祭坛前献作供品吗？
-
-亚伯拉罕
-罪的代价，不是上帝悦纳的祭品。
-
-===Original===
-Mary
-Then I will not trouble any more about my possessions.
-
-Abraham
-Look! The dawn! It is growing light. Let us go.
-
-Mary
-You go first, dearest father, like the good shepherd leading the lost lamb that has been found. The lamb will follow in your steps.
-
-Abraham
-Not so! I am going on foot, but you—you shall have a horse so that the stony road shall not hurt your delicate feet.
-
-Mary
-Oh, let me never forget this tenderness! Let me try all my life to thank you! I was not worth pity, yet you have shown me no harshness; you have led me to repent not by threats but by gentleness and love.
-
-===Chinese===
-玛利亚
-那我再也不为这些财物挂心了。
-
-亚伯拉罕
-看！天亮了！晨光渐明。我们走吧。
-
-玛利亚
-您先行，最亲爱的父亲，如好牧人引领寻回的迷途羔羊。羔羊必跟着您的脚步行走。
-
-亚伯拉罕
-不可这样！我步行便是，你——你要骑马，免得碎石硌伤你娇嫩的双足。
-
-玛利亚
-啊，愿我永不忘记这份慈柔！愿我毕生竭力报答您！我本不值得怜恤，您却不曾对我疾言厉色；您引导我悔改，不是靠威吓，而是靠温柔与爱。
-
-===Original===
-Abraham
-I ask only one thing, Mary. Be faithful to God for the rest of your life.
-
-Mary
-With all my strength I will persevere, and though my flesh may fail, my spirit never will.
-
-Abraham
-You must serve God with as much energy as you have served the world.
-
-Mary
-If His will is made perfect in me it will be because of your merits.
-
-Abraham
-Come, let us hasten on our way.
-
-Mary
-Yes, let us set out at once. I would not stay here another moment.
-
-===Chinese===
-亚伯拉罕
-我只求一件事，玛利亚。此生余下的岁月，对上帝忠贞不渝。
-
-玛利亚
-我必倾尽全力坚持到底，纵然肉体衰败，我的灵决不退缩。
-
-亚伯拉罕
-你事奉上帝，须拿出你事奉世界时的那股劲来。
-
-玛利亚
-祂的旨意若在我身上成全，那是靠您的功行。
-
-亚伯拉罕
-来，我们快上路吧。
-
-玛利亚
-好，我们即刻启程。这地方我一刻也不想多留。
-
-#### Scene VIII / 第八场
-
-===Original===
-Abraham
-Courage, Mary! You see how swiftly we have made the difficult and toilsome journey.
-
-Mary
-Everything is easy when we put our hearts into it.
-
-Abraham
-There is your deserted little cell.
-
-Mary
-God help me! It was the witness of my sin. I dare not go there.
-
-Abraham
-It is natural you should dread the place where the enemy triumphed.
-
-===Chinese===
-亚伯拉罕
-鼓起勇气，玛利亚！你看，这段艰辛劳苦的路，我们走得多快。
-
-玛利亚
-只要全心去做，什么事都容易。
-
-亚伯拉罕
-那就是你荒废的小室。
-
-玛利亚
-上帝助我！它是我的罪的见证。我不敢进去。
-
-亚伯拉罕
-你惧怕仇敌得胜之地，这是人之常情。
-
-===Original===
-Mary
-Where, then, am I to do penance?
-
-Abraham
-Go into the inner cell. There you will be safe from the wiles of the serpent.
-
-Mary
-Most gladly as it is your wish.
-
-Abraham
-Now I must go to my good friend Ephrem. He alone mourned with me when you were lost, and he must rejoice with me now that you have been found.
-
-Mary
-Of course.
-
-===Chinese===
-玛利亚
-那我该在哪里做补赎呢？
-
-亚伯拉罕
-进里面的小室去。在那里你可免受古蛇的诡计。
-
-玛利亚
-既是您的意愿，我甘愿之至。
-
-亚伯拉罕
-如今我须去见我的好友厄弗冷。你迷失时，唯他与我同哀；你寻回了，他也必与我同乐。
-
-玛利亚
-那是自然。
-
-#### Scene IX / 第九场
-
-===Original===
-Ephrem
-Well, brother! If I am not mistaken, you bring good news.
-
-Abraham
-The best in the world.
-
-Ephrem
-You have found your lost lamb?
-
-Abraham
-I have, and, rejoicing, have brought her back to the fold.
-
-Ephrem
-Truly this is the work of divine grace.
-
-Abraham
-That is certain.
-
-Ephrem
-How is she spending her days? I should like to know how you have ordered her life. What does she do?
-
-===Chinese===
-厄弗冷
-哎呀，弟兄！若我没有看错，你带来了好消息。
-
-亚伯拉罕
-天下最好的消息。
-
-厄弗冷
-你寻回迷失的羔羊了？
-
-亚伯拉罕
-寻回了，并且欢欢喜喜把她带回了羊栈。
-
-厄弗冷
-这实在是神圣恩宠的作为。
-
-亚伯拉罕
-确然无疑。
-
-厄弗冷
-她这些日子怎么过？我想知道你如何安排她的生活。她做些什么？
-
-===Original===
-Abraham
-All that I tell her.
-
-Ephrem
-That is well.
-
-Abraham
-Nothing is too difficult for her—nothing too hard. She is ready to endure anything.
-
-Ephrem
-That is better.
-
-Abraham
-She wears a hair shirt, and subdues her flesh with continual vigils and fasts. She is making the poor frail body obey the spirit by the most rigorous discipline.
-
-Ephrem
-Only through such a severe penance can the stains left by the pleasures of the flesh be washed away.
-
-===Chinese===
-亚伯拉罕
-凡我吩咐的，她都照行。
-
-厄弗冷
-这就好了。
-
-亚伯拉罕
-没有什么对她太难——没有什么太苦。任何事她都甘愿承受。
-
-厄弗冷
-那就更好了。
-
-亚伯拉罕
-她身穿苦衣，以不断的守夜和斋戒克制肉体。她以最严苛的苦修，使这可怜脆弱的身体顺服于灵魂。
-
-厄弗冷
-唯有借着这般严厉的补赎，肉身逸乐留下的污痕才能洗净。
-
-===Original===
-Abraham
-Those who hear her sobs are cut to the heart, and the tale of her repentance has turned many from their sins.
-
-Ephrem
-It is often so.
-
-Abraham
-She prays continually for the men who through her were tempted to sin, and begs that she who was their ruin may be their salvation.
-
-Ephrem
-It is right that she should do this.
-
-Abraham
-She strives to make her life as beautiful as for a time it was hideous.
-
-Ephrem
-I rejoice at what you tell me. To the depths of my heart.
-
-===Chinese===
-亚伯拉罕
-听见她呜咽的人无不痛彻心肺，她悔改的传闻已使许多人转离罪恶。
-
-厄弗冷
-事情往往如此。
-
-亚伯拉罕
-她不断为那些因她而受诱犯罪的人祈祷，恳求那曾毁灭他们的她，能成为他们的救恩。
-
-厄弗冷
-她这样做是理所应当的。
-
-亚伯拉罕
-她正竭力使自己的生活，变得如它一度那般丑陋一样美丽。
-
-厄弗冷
-你所讲的使我欢喜。欢喜到心底。
-
-===Original===
-Abraham
-And with us rejoice phalanxes of angels, praising the Lord for the conversion of a sinner.
-
-Ephrem
-Over whom, we are told, there is more joy in heaven than over the just man who needs no penance.
-
-Abraham
-The more glory to Him, because there seemed no hope on earth that she could be saved.
-
-Ephrem
-Let us sing a song of thanksgiving—let us glorify the only begotten Son of God, Who of His love and mercy will not let them perish whom He redeemed with His holy blood.
-
-Abraham
-To Him be honour, glory, and praise through infinite ages. Amen.
-
-===Chinese===
-亚伯拉罕
-与我们同乐的，还有列队的天使，他们为一个罪人的归正赞美主。
-
-厄弗冷
-我们受教得知，天上为一个罪人欢喜，比为那无需补赎的义人欢喜更大。
-
-亚伯拉罕
-愿祂更得荣耀，因为地上本已无她可得救的指望。
-
-厄弗冷
-让我们同唱感恩之歌——让我们荣耀上帝的独生子，祂以祂的仁爱与慈悲，绝不容祂用圣血所救赎的人灭亡。
-
-亚伯拉罕
-愿尊贵、荣耀与赞颂都归与祂，直到无穷无尽的时代。阿们。
-
-## Callimachus / 卡利马科斯
-
-### Argument / 剧情梗概
-
-===Original===
-The resurrection of Drusiana and Callimachus.
-Callimachus cherishes a guilty passion for Drusiana, not only while she is alive but after she has died in the Lord. He dies from the bite of a serpent, but, thanks to the prayers of Saint John the Apostle, he is restored to life, together with Drusiana, and is born again in Christ.
-
-===Chinese===
-德鲁西娅娜（Drusiana）与卡利马科斯（Callimachus）的复活。
-卡利马科斯对德鲁西娅娜怀着有罪的情欲，不仅在她生前，甚至在她安逝于主之后。他死于毒蛇之咬，但多亏使徒圣约翰的祈祷，他与德鲁西娅娜一同复生，在基督里重获新生。
-
-### Characters / 人物
-
-===Original===
-- Callimachus
-- Friends to Callimachus
-- Drusiana
-- Andronicus
-- Fortunatus
-- The Apostole John
-
-===Chinese===
-- 卡利马科斯
-- 卡利马科斯的朋友们
-- 德鲁西娅娜
-- 安德罗尼库斯（Andronicus）
-- 福尔图纳图斯（Fortunatus）
-- 使徒约翰（John）
-
-### Callimachus / 卡利马科斯
-
-#### Scene I / 第一场
-
-===Original===
-Callimachus
-My friends, a word with you.
-
-Friends
-We are at your service as long as you please.
-
-Callimachus
-I should prefer to speak with you apart from the crowd.
-
-Friends
-What pleases you, pleases us.
-
-Callimachus
-Then we will go to some quieter place where no one will interrupt us.
-
-Friends
-Just as you like.
-
-===Chinese===
-卡利马科斯
-朋友们，跟你们说句话。
-
-朋友们
-但凭吩咐，我们随时候命。
-
-卡利马科斯
-我想避开人群，同你们单独谈。
-
-朋友们
-你乐意的，我们也乐意。
-
-卡利马科斯
-那我们去个清静些的地方，没人打扰。
-
-朋友们
-悉听尊便。
-
-#### Scene II / 第二场
-
-===Original===
-Callimachus
-For a long time now I have been in great trouble. I hope that by confiding in you I shall find relief.
-
-Friends
-When a man tells his friends of his sufferings it is only fair that they should try to share them.
-
-Callimachus
-I would to heaven that you could lighten this load upon my heart!
-
-Friends
-Well, tell us precisely what is wrong. We will grieve with you, if we must. If not, we can do our best to distract your mind.
-
-Callimachus
-I love—
-
-Friends
-What do you love?
-
-Callimachus
-A thing of beauty, a thing of grace!
-
-===Chinese===
-卡利马科斯
-许久以来，我深陷苦恼。希望向你们倾吐之后，我能得到解脱。
-
-朋友们
-一个人向朋友诉说苦楚，朋友理当设法分担。
-
-卡利马科斯
-但愿你们真能卸下我心头的重负！
-
-朋友们
-那就把实情原原本本告诉我们。若是难免，我们与你同悲；若还来得及，我们尽力为你解忧。
-
-卡利马科斯
-我爱——
-
-朋友们
-你爱什么？
-
-卡利马科斯
-一件美的东西，一件优雅的东西！
-
-===Original===
-Friends
-That is too vague! How can we tell from this what is the object of your love?
-
-Callimachus
-Woman.
-
-Friends
-Ah, now you say “woman” we all understand!
-
-Callimachus
-By woman, I mean a woman.
-
-Friends
-Clearer still! But it is impossible to give an opinion on a subject until the subject is defined. So name the woman.
-
-Callimachus
-Drusiana.
-
-===Chinese===
-朋友们
-这太含糊了！这样我们怎么知道你爱的对象是什么？
-
-卡利马科斯
-女人。
-
-朋友们
-啊，你一说“女人”，我们全明白了！
-
-卡利马科斯
-我说女人，意思是某个女人。
-
-朋友们
-更清楚了！可事情不点明，就没法发表意见。说出她的名字吧。
-
-卡利马科斯
-德鲁西娅娜。
-
-===Original===
-Friends
-What? The wife of Prince Andronicus?
-
-Callimachus
-Yes.
-
-Friends
-Nothing can come of that. She has been baptized.
-
-Callimachus
-What do I care, if I can win her love?
-
-Friends
-You cannot.
-
-Callimachus
-What makes you say so?
-
-Friends
-You are crying for the moon.
-
-===Chinese===
-朋友们
-什么？亲王安德罗尼库斯的妻子？
-
-卡利马科斯
-是。
-
-朋友们
-那不会有结果的。她已受洗。
-
-卡利马科斯
-只要能赢得她的爱，我管那些做什么？
-
-朋友们
-你赢不了。
-
-卡利马科斯
-何出此言？
-
-朋友们
-你是在痴人说梦。
-
-===Original===
-Callimachus
-Am I the first to do so? Have I not the example of many others to encourage me?
-
-Friends
-Now listen. This woman you sigh for is a follower of the holy Apostle John, and has devoted herself entirely to God. They say she will not even go to the bed of Andronicus although he is a devout Christian. Is it likely that she will listen to you?
-
-Callimachus
-I came to you for consolation, and instead you drive me to despair!
-
-Friends
-We should be poor friends if we consoled and flattered you at the expense of the truth.
-
-===Chinese===
-卡利马科斯
-难道我是头一个？不是有许多先例给我打气吗？
-
-朋友们
-听着。你为之叹息的这个女人，是圣使徒约翰的追随者，已把自己全然献给上帝。据说连安德罗尼库斯的床她都不肯上，尽管他是虔诚的基督徒。她可能听你的吗？
-
-卡利马科斯
-我来求安慰，你们却把我往绝望里逼！
-
-朋友们
-若为了安慰奉承你而牺牲真相，那我们就不配为友了。
-
-===Original===
-Callimachus
-Since you refuse to advise me, I will go to her and pour out my soul in words that would melt a heart of stone!
-
-Friends
-Fool! It is hopeless!
-
-Callimachus
-I defy the stars!
-
-Friends
-We shall see.
-
-===Chinese===
-卡利马科斯
-既然你们不肯为我出主意，我就去找她，用能熔化顽石的话语倾吐我的灵魂！
-
-朋友们
-蠢货！没指望的！
-
-卡利马科斯
-我偏要逆着星命干！
-
-朋友们
-走着瞧。
-
-#### Scene III / 第三场
-
-===Original===
-Callimachus
-Drusiana, listen to me! Drusiana, my deepest heart’s love!
-
-Drusiana
-Your words amaze me, Callimachus. What can you want of me?
-
-Callimachus
-You are amazed?
-
-Drusiana
-I am astounded.
-
-Callimachus
-First I want to speak of love!
-
-Drusiana
-Love! What love?
-
-===Chinese===
-卡利马科斯
-德鲁西娅娜，听我说！德鲁西娅娜，我心底最深的爱！
-
-德鲁西娅娜
-你的话让我惊愕，卡利马科斯。你能要我什么呢？
-
-卡利马科斯
-你惊愕？
-
-德鲁西娅娜
-我骇然。
-
-卡利马科斯
-我要先谈谈爱！
-
-德鲁西娅娜
-爱！什么爱？
-
-===Original===
-Callimachus
-That love with which I love you above all created things.
-
-Drusiana
-Why should you love me? You are not of my kin. There is no legal bond between us.
-
-Callimachus
-It is your beauty.
-
-Drusiana
-My beauty?
-
-Callimachus
-Yes.
-
-Drusiana
-What is my beauty to you?
-
-===Chinese===
-卡利马科斯
-我以此爱爱你，胜过爱一切受造之物。
-
-德鲁西娅娜
-你为什么爱我？你非我亲族，我们之间没有法定姻缘。
-
-卡利马科斯
-是你的美貌。
-
-德鲁西娅娜
-我的美貌？
-
-卡利马科斯
-是。
-
-德鲁西娅娜
-我的美貌与你何干？
-
-===Original===
-Callimachus
-But little now—it is that which tortures me—but I hope that it may be much before long.
-
-Drusiana
-Not a word more. Leave me at once, for it is a sin to listen to you now that I understand your devilish meaning.
-
-Callimachus
-My Drusiana, do not kill me with your looks. Do not drive away one who worships you, but give back love for love.
-
-Drusiana
-Wicked, insidious words! They fall on deaf ears. Your love disgusts me. Understand I despise you!
-
-Callimachus
-You cannot make me angry, because I know that you would own my passion moves you if you were not ashamed.
-
-===Chinese===
-卡利马科斯
-眼下还只是些许——正是它折磨着我——但我希望不久它便会增多。
-
-德鲁西娅娜
-不许再说一个字。立刻离开我，如今我明白了你魔鬼般的用意，再听下去便是罪。
-
-卡利马科斯
-我的德鲁西娅娜，别用你的眼色杀了我。别赶走一个崇拜你的人，请以爱还爱。
-
-德鲁西娅娜
-邪恶、阴险的话！它们落进聋子的耳朵。你的爱令我憎恶。明白告诉你，我鄙夷你！
-
-卡利马科斯
-你激不起我的怒气，因为我知道，若不是羞怯作祟，你会承认我的激情打动了你。
-
-===Original===
-Drusiana
-It moves me to indignation, nothing else.
-
-Callimachus
-That feeling will not last.
-
-Drusiana
-I shall not change, be sure of that.
-
-Callimachus
-I would not be too sure.
-
-Drusiana
-You frantic, foolish man! Do not deceive yourself! Why delude yourself with vain hopes? What madness leads you to think that I shall yield? I have renounced even what is lawful—my husband’s bed!
-
-Callimachus
-I call heaven and earth to witness that if you do not yield I will never rest from the fight for you. I will be as cunning as the serpent. I will use all my skill and strength to trap you.
-
-===Chinese===
-德鲁西娅娜
-它打动我的是义愤，仅此而已。
-
-卡利马科斯
-那种感觉长不了。
-
-德鲁西娅娜
-我不会变，你放明白些。
-
-卡利马科斯
-我看未必。
-
-德鲁西娅娜
-你这狂乱愚蠢的人！别自欺了！何必用虚妄的希望迷惑自己？什么疯狂让你以为我会屈服？连合法的东西——我丈夫的床——我都弃绝了！
-
-卡利马科斯
-我请天地作证：你若不屈服，我为你而战绝不停歇。我要像蛇一样狡猾，用尽全部技巧与力量来诱捕你。
-
-#### Scene IV / 第四场
-
-===Original===
-Drusiana
-O Lord Jesus, what use is my vow of chastity? My beauty has all the same made this man love me. Pity my fears, O Lord. Pity the grief which has seized me. I know not what to do. If I tell anyone what has happened, there will be disorder in the city on my account; if I keep silence, only Thy grace can protect me from falling into the net spread for me. O Christ, take me to Thyself. Let me die swiftly. Save me from being the ruin of a soul!
-
-Andronicus
-Drusiana, Drusiana! Christ, what blow has fallen on me! Drusiana is dead. Run one of you and fetch the holy man John.
-
-===Chinese===
-德鲁西娅娜
-主耶稣啊，我的守贞之誓有什么用？我的美貌终究还是让这个男人爱上了我。主啊，怜悯我的恐惧，怜悯攫住我的忧苦。我不知所措。若把我遇到的事告诉旁人，城里将因我而起骚乱；若我保持沉默，唯有你的恩典能护佑我不落入为我张开的网。基督啊，接我到你那里去吧。让我速死。救我免于毁灭一个灵魂！
-
-安德罗尼库斯
-德鲁西娅娜，德鲁西娅娜！基督啊，何等打击落在我身上！德鲁西娅娜死了。你们谁快跑去把圣者约翰请来。
-
-#### Scene V / 第五场
-
-===Original===
-John
-Why do you weep, my son?
-
-Andronicus
-Oh, horrible! O Lord, that life should suddenly become so hateful!
-
-John
-What troubles you?
-
-Andronicus
-Drusiana, your disciple, Drusiana—
-
-John
-She has passed from the sight of men?
-
-Andronicus
-Yes. And I am desolate.
-
-John
-It is not right to mourn so bitterly for those whose souls we know rejoice in peace.
-
-===Chinese===
-约翰
-我儿，你为何哭泣？
-
-安德罗尼库斯
-啊，可怕！主啊，生命竟突然变得如此可憎！
-
-约翰
-什么事困扰你？
-
-安德罗尼库斯
-德鲁西娅娜，你的门徒，德鲁西娅娜——
-
-约翰
-她已从人眼前逝去了？
-
-安德罗尼库斯
-是。我孤苦无依了。
-
-约翰
-明知逝者的灵魂正安享平安，如此恸哭是不应当的。
-
-===Original===
-Andronicus
-God knows I do not doubt that her soul is in eternal joy, and that her incorrupt body will rise again. What grieves me so sorely is that in my presence just now she prayed for death. She begged she might die.
-
-John
-You know her reason?
-
-Andronicus
-I know it, and will tell you when I am less sick with grief.
-
-John
-Come. We must celebrate the funeral rites with proper ceremony.
-
-Andronicus
-There is a marble tomb near here in which the body shall be laid, and our steward Fortunatus shall guard her grave.
-
-John
-It is right that she should be interred with honour. God rest her soul in peace.
-
-===Chinese===
-安德罗尼库斯
-上帝明鉴，我不怀疑她的灵魂在永恒喜乐之中，她那不朽的身体必将复活。令我如此锥心的，是方才她当着我的面祈求死亡。她恳求让她死去。
-
-约翰
-你知道缘故吗？
-
-安德罗尼库斯
-我知道，等我悲痛稍缓再告诉你。
-
-约翰
-来吧。我们须以应有的仪轨举行葬礼。
-
-安德罗尼库斯
-附近有一座大理石墓，可将遗体安放其中，我们的管家福尔图纳图斯会看守她的坟墓。
-
-约翰
-她理应体面下葬。愿上帝使她的灵魂安息。
-
-#### Scene VI / 第六场
-
-===Original===
-Callimachus
-Fortunatus, Fortunatus, what is to become of me? Death itself cannot quench my love for Drusiana!
-
-Fortunatus
-Poor wretch!
-
-Callimachus
-I shall die if you do not help me.
-
-Fortunatus
-How can I help you?
-
-===Chinese===
-卡利马科斯
-福尔图纳图斯，福尔图纳图斯，我会落得什么下场？连死亡也无法熄灭我对德鲁西娅娜的爱！
-
-福尔图纳图斯
-可怜虫！
-
-卡利马科斯
-你不帮我，我就活不成了。
-
-福尔图纳图斯
-我怎么帮你？
-
-===Original===
-Callimachus
-In this. You can let me look on her, dead.
-
-Fortunatus
-Up to now the body is sound and whole, I reckon because it was not wasted with disease. As you know she was taken in a moment by a fever.
-
-Callimachus
-Oh, how happy I should be if I might see for myself.
-
-Fortunatus
-If you are willing to pay me well, you can do what you like.
-
-===Chinese===
-卡利马科斯
-就这样：你让我看她一眼，死了的她。
-
-福尔图纳图斯
-到现在遗体还完好无损，我想是因为没有疾病的损耗。你知道，她是一场热病瞬间夺去的。
-
-卡利马科斯
-啊，若能亲眼见到，我该多么幸福。
-
-福尔图纳图斯
-只要你肯出大价钱，想干什么都行。
-
-===Original===
-Callimachus
-Here, take all I have with me, and be sure that I will give you more, much more, later.
-
-Fortunatus
-Quick, then! We’ll go to the tomb.
-
-Callimachus
-You cannot go quickly enough for me.
-
-===Chinese===
-卡利马科斯
-拿着，我身上带的都给你，放心，日后我还会给你更多，多得多。
-
-福尔图纳图斯
-那就快点！我们去墓室。
-
-卡利马科斯
-再快也不嫌快。
-
-#### Scene VII / 第七场
-
-===Original===
-Fortunatus
-There lies the body. The face is not like the face of a corpse. The limbs show no sign of decay. You can take her to your heart.
-
-Callimachus
-O Drusiana, Drusiana, I worshipped you with my whole soul! I yearned from my very bowels to embrace you! And you repulsed me, and thwarted my desire. Now you are in my power, now I can wound you with my kisses, and pour out my love on you.
-
-Fortunatus
-Take care! A monstrous serpent! It is coming towards us!
-
-Callimachus
-A curse on me! And on you, Fortunatus, who led me on and urged me to this infamy. Wretch, may you die from the serpent’s bite! Terror and remorse are killing me.
-
-===Chinese===
-福尔图纳图斯
-遗体在那儿躺着。那脸不像死人的脸，四肢没有腐烂的迹象。你可以把她搂进怀里。
-
-卡利马科斯
-啊，德鲁西娅娜，德鲁西娅娜，我以整个灵魂崇拜你！我五内如焚地渴望拥抱你！你却拒绝我，挫败我的欲望。如今你在我掌中，如今我可以用亲吻刺伤你，把我的爱倾倒在你身上。
-
-福尔图纳图斯
-小心！一条巨蛇！它朝我们来了！
-
-卡利马科斯
-我遭了天谴！也咒你，福尔图纳图斯，是你引诱我、怂恿我干这桩丑事。恶棍，愿你死于蛇咬！恐惧和悔恨正在杀死我。
-
-#### Scene VIII / 第八场
-
-===Original===
-John
-Come, Andronicus, let us go to Drusiana’s tomb, and commend her soul to Christ in prayer.
-
-Andronicus
-It is like your holiness not to forget one who trusted in you.
-
-John
-Behold! The invisible God appears to us, made visible in the form of a beautiful youth.
-
-Andronicus
-*To the Spectators.* Tremble.8
-
-===Chinese===
-约翰
-来，安德罗尼库斯，我们去德鲁西娅娜的墓，以祈祷把她的灵魂托付给基督。
-
-安德罗尼库斯
-不忘怀信赖您的人，正见您的圣德。
-
-约翰
-看哪！那不可见的上帝向我们显现，取了一位俊美青年的可见形貌。
-
-安德罗尼库斯
-（对观众）战栗吧。8
-
-===Original===
-John
-Lord Jesus, why hast Thou deigned to manifest Thyself to Thy servants in this place?
-
-God
-To raise Drusiana from the dead, and with her him who lies outside her tomb, have I come, that in them My Name may be glorified.
-
-Andronicus
-How swiftly He was caught up again into heaven!
-
-John
-I cannot altogether understand what this means.
-
-Andronicus
-Let us go on to the tomb. It may be that there what is now obscure will become clear.
-
-===Chinese===
-约翰
-主耶稣，你为何屈尊在此地向你的仆人显现？
-
-上帝
-我来，是要使德鲁西娅娜从死里复活，并使躺在她墓外的那人一同复活，好让我的名在他们身上得荣耀。
-
-安德罗尼库斯
-他何等迅捷地又被接回天上！
-
-约翰
-我不能全然明白这是什么意思。
-
-安德罗尼库斯
-我们去墓那边吧。也许在那里，如今隐晦的事会变明朗。
-
-#### Scene IX / 第九场
-
-===Original===
-John
-In Christ’s name, what miracle is this? The sepulchre is open, and Drusiana’s body has been cast forth. And near it lie two other corpses enlaced in a serpent’s coils.
-
-Andronicus
-I begin to understand. This is Callimachus, who while he lived was consumed with an unholy passion for Drusiana. It troubled her greatly and her distress brought on a fever. She prayed that she might die.
-
-John
-Such was her love of chastity.
-
-Andronicus
-After her death the wretched man, crazed with love, and stung by the defeat of his wicked plan, was still more inflamed by desire.
-
-John
-Pitiable creature!
-
-Andronicus
-I have no doubt that he bribed this unworthy servant to give him the opportunity for committing a detestable crime.
-
-===Chinese===
-约翰
-凭基督之名，这是何等奇迹？墓穴敞开着，德鲁西娅娜的遗体被抛在外头。近旁还躺着两具尸体，缠在蛇的盘绕之中。
-
-安德罗尼库斯
-我开始明白了。这是卡利马科斯，生前对德鲁西娅娜怀着不圣洁的情欲，备受煎熬。这令她极为不安，忧苦引发了热病，她才祈求一死。
-
-约翰
-她对贞洁的爱竟至于此。
-
-安德罗尼库斯
-她死后，这可怜人爱得发狂，又因邪恶计划受挫而心痛如刺，欲火反而烧得更旺。
-
-约翰
-可悲的人！
-
-安德罗尼库斯
-我毫不怀疑，他买通了这不配称仆人的仆人，为他制造机会去犯那可憎的罪行。
-
-===Original===
-John
-It is not to be believed!
-
-Andronicus
-But death struck both of them down before the deed was accomplished.
-
-John
-They met their deserts.
-
-Andronicus
-What astonishes me most is that the Divine Voice should have promised the resurrection of him who planned the crime, and not of him who was only an accomplice. Maybe it is because the one, blinded by the passion of the flesh, knew not what he did, while the other sinned of deliberate malice.
-
-John
-With what wonderful exactness the Supreme Judge examines the deeds of men! How even the scales in which He weighs the merits of each individual man! None can understand, none explain. Human wisdom cannot grasp the subtlety of the divine judgment.
-
-Andronicus
-So we should be content to marvel at it, as it is not in our power to attain a precise knowledge of the causes of things.
-
-===Chinese===
-约翰
-令人难以置信！
-
-安德罗尼库斯
-但死亡在罪行得逞之前，就把两人双双击倒了。
-
-约翰
-他们罪有应得。
-
-安德罗尼库斯
-最让我惊异的是，那神圣之声应许复活的是主谋，而非仅是协从。也许是因为前者被肉欲蒙蔽，不知自己所为；后者却出于蓄意的恶意而犯罪。
-
-约翰
-至高的审判者查究人的行为，何等精审！他称量各人功过的天平，何等公平！无人能懂，无人能解。人的智慧测不透神圣审判的精微。
-
-安德罗尼库斯
-所以我们只应惊叹而已，因为究明事物的缘由，非我们力所能及。
-
-===Original===
-John
-Often the sequel teaches us to understand better.
-
-Andronicus
-Then, blessed John, do now what you were told to do. Raise Callimachus to life, and the knot of our perplexity may be untied.
-
-John
-First I must invoke the name of Christ to drive away the serpent. Then Callimachus shall be raised.
-
-Andronicus
-You are right; else the venom of the creature might do him fresh injury.
-
-John
-Hence, savage monster! Away from this man, for now he is to serve Christ.
-
-Andronicus
-Although the beast has no reason, it heeds your command.
-
-===Chinese===
-约翰
-后文常会教我们看得更明白。
-
-安德罗尼库斯
-那么，蒙福的约翰，请行那吩咐你行的事吧。叫卡利马科斯复活，我们困惑的死结或许就解开了。
-
-约翰
-我先须祈求基督之名驱走那蛇，然后卡利马科斯才能复活。
-
-安德罗尼库斯
-您说得对；否则那毒虫的毒液可能再伤着他。
-
-约翰
-去吧，凶残的怪物！离开这人，因为他如今要事奉基督了。
-
-安德罗尼库斯
-那野兽虽无理性，却听从了你的命令。
-
-===Original===
-John
-Not through my power, but through Christ’s, it obeys me.
-
-Andronicus
-Look! As swift as thought it has vanished!
-
-John
-O God, the world cannot contain nor the mind of man comprehend the wonders of Thy incalculable unity, Thou Who alone art what Thou art! O Thou Who by mingling different elements canst create man, and by separating those elements again canst dissolve him, grant that the spirit and the body of this Callimachus may be joined once more, and that he may rise again wholly as he was, so that all looking on him may praise Thee, Who alone canst work miracles!
-
-Andronicus
-Look! The breath of life stirs in him again, but he does not move.
-
-John
-Calhmachus! In the name of Christ, arise, and confess your sin! Do not keep back the smallest grain of the truth.
-
-===Chinese===
-约翰
-它服从我，不是凭我的能力，而是凭基督的。
-
-安德罗尼库斯
-看！它快如意念般消失了！
-
-约翰
-上帝啊，你那不可测度的独一体，其奇妙世界不能容纳，人心不能领悟，唯你是你所是！你混合诸元素而能造人，再分开诸元素而能消解人；求你使这卡利马科斯的灵魂与身体重新结合，使他完好如初地复活，叫一切看见他的人都赞美你，因唯你能行奇迹！
-
-安德罗尼库斯
-看！生命的气息又在他体内涌动，只是他还不动。
-
-约翰
-卡利马科斯！奉基督之名，起来，认你的罪！真理之事，一丝一毫也不许隐瞒。
-
-===Original===
-Callimachus
-I cannot deny that I came here for an evil purpose, but the pangs of love consumed me. I was beside myself.
-
-John
-What mad folly possessed you? That you should dare think of such a shameful outrage to the chaste dead!
-
-Callimachus
-Yes, I was mad; but this knave Fortunatus led me on.
-
-John
-And now, most miserable man, confess! Were you so vile as to do what you desired?
-
-Callimachus
-No! I could think of it, but I could not do it.
-
-John
-What prevented you?
-
-Callimachus
-I had hardly touched the lifeless body—I had hardly drawn aside the shroud, when that fellow there, who has been the spark to my fire, died from the serpent’s poison.
-
-Andronicus
-A good riddance!
-
-===Chinese===
-卡利马科斯
-我不能否认，我来此是为邪恶的目的，但爱的苦痛煎熬着我。我方寸大乱。
-
-约翰
-什么疯狂的愚妄迷住了你？你竟敢对贞洁的死者起这样可耻的恶念！
-
-卡利马科斯
-是，我是疯了；是这个恶棍福尔图纳图斯引诱的我。
-
-约翰
-如今，最不幸的人，招认吧！你竟卑劣到做出你想做的事了吗？
-
-卡利马科斯
-没有！我能想到，却做不出来。
-
-约翰
-是什么拦住了你？
-
-卡利马科斯
-我还没碰着那无生气的身体——还没掀开尸衣，那边那个家伙，我这场火的火星，就死于蛇毒了。
-
-安德罗尼库斯
-死得好！
-
-===Original===
-Callimachus
-At the same moment there appeared to me a young man, beautiful yet terrible, who reverently covered the corpse again. From his flaming face and breast burning coals flew out, and one of them, falling on me, touched my face. I heard a voice say, “Callimachus, die to live!” It was then I breathed my last.
-
-John
-Oh, heavenly grace! God delights not in the damnation of the wicked.
-
-Callimachus
-You have heard the dreadful tale of my temptation. I beg you not to delay the merciful remedy.
-
-John
-I will not delay it.
-
-Callimachus
-I am overwhelmed by the thought of my abominable crime. I repent with my whole heart, and bewail my sin.
-
-John
-That is but right, for a great fault must be atoned for by a great repentance.
-
-===Chinese===
-卡利马科斯
-同一瞬间，一个青年向我显现，俊美却可畏，他恭谨地重新遮盖了遗体。燃烧的炭火从他炽烈的脸和胸膛飞出，一块落在我身上，碰到我的脸。我听见有声音说：“卡利马科斯，死而后生！”我就在那时断了气。
-
-约翰
-啊，天恩浩荡！上帝不愿恶人灭亡。
-
-卡利马科斯
-您已听见我受试探的可怕经过。求您不要迟延那仁慈的救药。
-
-约翰
-我不迟延。
-
-卡利马科斯
-一想到我可憎的罪，我就无地自容。我全心悔改，哀恸我的罪。
-
-约翰
-这是应当的，因为大过须以大悔来补赎。
-
-===Original===
-Callimachus
-Oh, if I could lay bare my heart and show you the bitter anguish I suffer, you would pity me!
-
-John
-Not so. Rather does your suffering fill me with joy, for I know that it will be your salvation.
-
-Callimachus
-I loathe the delights of the flesh, and all the sins of my past life.
-
-John
-That is well.
-
-Callimachus
-I truly repent my foul deed.
-
-John
-Again that is well.
-
-Callimachus
-I am filled with such remorse that I have no desire to live unless I can be born again in Christ and changed.
-
-===Chinese===
-卡利马科斯
-啊，若能剖开我的心，让您看看我受的苦痛，您会怜悯我的！
-
-约翰
-不然。你的受苦反倒使我充满喜乐，因为我知道它将成就你的救恩。
-
-卡利马科斯
-我憎恶肉体的欢愉，憎恶我过往一生的所有罪。
-
-约翰
-这就好。
-
-卡利马科斯
-我真心悔悟我的污行。
-
-约翰
-这也很好。
-
-卡利马科斯
-我悔恨交加，除非在基督里重生、脱胎换骨，我已无意苟活。
-
-===Original===
-John
-I do not doubt that heavenly grace is at work in you.
-
-Callimachus
-Oh, hasten then to help a man in dire need! Give me some comfort! Help me to throw off the grief which crushes me! Show me how a Pagan may change into a Christian, a fornicator into a chaste man! Oh, set my feet on the way of truth! Teach me to live mindful of the divine promises!
-
-John
-Now blessed be the only Son of God, Who made Himself partaker of our frailty, and showed you mercy, my son Callimachus, by striking you down with the death which has brought you to the true life. So has He saved the creature He made in His own image from the death of the soul.
-
-Andronicus
-Most strange, most wonderful miracle!
-
-===Chinese===
-约翰
-我不怀疑，天上的恩典正在你心里动工。
-
-卡利马科斯
-啊，那就快救助这危困中的人吧！给我些安慰！帮我卸下压碎我的忧伤！指教我，一个异教徒如何变为基督徒，一个淫荡之人如何变为贞洁之人！啊，把我的脚引上真理之路！教我怀着对神圣应许的记念而活！
-
-约翰
-愿上帝的独生子受赞美，他自甘分担我们的软弱，并以那引你进入真生命的死亡击倒你，向你施了怜悯，我儿卡利马科斯。他就这样救了他按自己形象所造的造物，免于灵魂之死。
-
-安德罗尼库斯
-何等奇异、何等奇妙的奇迹！
-
-===Original===
-John
-O Christ, redemption of the world, and sinners’ atonement, I have no words to praise Thee! The sweetness of Thy compassion amazes me. Now Thou dost win the sinner with gentleness, now Thou dost chastise him with just severity, and callest on him to do penance.
-
-Andronicus
-Glory to His divine goodness!
-
-John
-Who would have presumed to hope that a man like this, intent on a wicked deed when death overtook him, would be raised to life again, and given the chance of making reparation! Blessed be Thy name forever and ever, O Thou Who alone canst do these wondrous things!
-
-Andronicus
-Holy John, give me some comfort too. The love I bear my dead wife will not let me rest until I have seen her also called back from the dead.
-
-===Chinese===
-约翰
-基督啊，世界的救赎，罪人的挽回祭，我没有言语足以赞美你！你怜悯的甘甜令我惊叹。你时而以温柔赢获罪人，时而以公义的严厉惩戒他，召他行补赎。
-
-安德罗尼库斯
-愿荣耀归于他的神圣美善！
-
-约翰
-谁敢奢望这样的人——死亡追上他时，他正一心作恶——竟能复活，还能得到补过的机会！愿你尊名受颂赞，世世无穷，唯独你能行这等奇事！
-
-安德罗尼库斯
-圣约翰，也给我些安慰吧。对我亡妻的爱让我不得安息，除非我也看见她从死里被唤回。
-
-===Original===
-John
-Drusiana, our Lord Jesus Christ calls you back to life!
-
-Drusiana
-Glory and praise to Thee, O Lord, Who hast made me live again!
-
-Callimachus
-Thanks be to that merciful power, my Drusiana, through which you, who left this life in such sorrow, rise again in joy!
-
-Drusiana
-Venerable father John, you have restored to life Callimachus, who loved me sinfully. Should you not also raise from the dead the man who betrayed my buried body?
-
-Callimachus
-Apostle of Christ, do not believe it! Will you release from the fetters of death this evil creature, this traitor, who led me away and persuaded me to venture on that horrible deed?
-
-===Chinese===
-约翰
-德鲁西娅娜，我们的主耶稣基督唤你回生！
-
-德鲁西娅娜
-荣耀颂赞归于你，主啊，你使我重获生命！
-
-卡利马科斯
-感谢那仁慈的大能，我的德鲁西娅娜，你含着那样的愁苦离开此世，如今又在喜乐中复生！
-
-德鲁西娅娜
-可敬的约翰神父，您使罪爱我的卡利马科斯复生了。您不也该把那出卖我埋葬遗体的人从死里救起吗？
-
-卡利马科斯
-基督的使徒，不要信她！您要把这邪恶的东西、这叛徒从死亡的锁链里放出来吗？是他引开我，劝我去做那桩可怕的事！
-
-===Original===
-John
-You should not wish to deprive him of divine mercy, my son.
-
-Callimachus
-He tried to ruin me! He is not worthy of resurrection!
-
-John
-We are taught by our faith that man must forgive his fellow-man if he would be forgiven by God.
-
-Andronicus
-That is true.
-
-John
-Remember that when the only Son of God, the Virgin’s firstborn, the one man born without a stain, came into this world, He found us all bowed under the heavy weight of sin.
-
-Andronicus
-True again.
-
-===Chinese===
-约翰
-我儿，你不该想剥夺他领受神圣怜悯的机会。
-
-卡利马科斯
-他要毁掉我！他不配复活！
-
-约翰
-我们的信仰教导我们：人若要上帝赦免自己，必须赦免自己的同伴。
-
-安德罗尼库斯
-这是真的。
-
-约翰
-要记得，上帝的独生子、童贞女的首生子、唯一无瑕而生的人来到这世界时，发现我们全都伏在罪的重担之下。
-
-安德罗尼库斯
-的确。
-
-===Original===
-John
-And though not one of us was guiltless, He deprived no one of His mercy, but offered Himself for all, and for all laid down His life in love.
-
-Andronicus
-Had the Innocent One not been slain, none of us would have been saved.
-
-John
-He cannot rejoice in the damnation of those whom He bought with His blood.
-
-Andronicus
-To Him be praise!
-
-John
-This is why we must not grudge the grace of God to anyone. It is no merit of ours if it abounds in ourselves.
-
-Callimachus
-Your rebuke makes me ashamed.
-
-===Chinese===
-约翰
-我们中间虽无一人无罪，他却不曾把怜悯从任何人身上夺去，而是为众人献上自己，为众人在爱中舍命。
-
-安德罗尼库斯
-若非那无辜者被杀，我们无一能得救。
-
-约翰
-他不能因他用血买来之人灭亡而喜乐。
-
-安德罗尼库斯
-愿颂赞归于他！
-
-约翰
-所以我们不可把上帝的恩典吝于给任何人。恩典若丰丰盛盛住在我们身上，也非我们的功德。
-
-卡利马科斯
-您的责备使我羞愧。
-
-===Original===
-John
-Yet it is not for me to oppose you. Drusiana, inspired by God Himself shall raise this man.
-
-Drusiana
-Divine Essence without material form, Who hast made man in Thine own image and breathed into this clay the spirit of life, bring back the vital heat to the body of Fortunatus, that our triple resurrection may glorify the adorable Trinity.
-
-John
-Amen.
-
-Drusiana
-Fortunatus, awake, and in the name of Christ burst the bonds of death.
-
-===Chinese===
-约翰
-然而我也不便违逆你。德鲁西娅娜，你将受上帝亲自感动，使这人复活。
-
-德鲁西娅娜
-无形无质的神圣本体，你按自己的形象造人，将生命之气吹入这泥土，求你使福尔图纳图斯的身体重获生命的热力，好让我们三人的复活荣耀那可钦崇的三位一体。
-
-约翰
-阿们。
-
-德鲁西娅娜
-福尔图纳图斯，醒来，奉基督之名挣断死亡的锁链。
-
-===Original===
-Fortunatus
-Who wakes me? Who takes my hand? Who calls me back to life?
-
-John
-Drusiana.
-
-Fortunatus
-How can that be? Only a few days since she died.
-
-John
-Yes, but now, through the power of Christ, she lives again.
-
-Fortunatus
-And is that Callimachus who stands there? By his sober and pious look one would think he is no longer dying of love for his Drusiana!
-
-John
-All that is changed. Now he loves and serves Christ.
-
-===Chinese===
-福尔图纳图斯
-谁唤醒了我？谁拉着我的手？谁唤我回生？
-
-约翰
-德鲁西娅娜。
-
-福尔图纳图斯
-那怎么可能？她死了才几天。
-
-约翰
-是，可如今，凭着基督的大能，她又活了。
-
-福尔图纳图斯
-站在那儿的是卡利马科斯吗？瞧他清醒虔敬的神色，谁能想到他不久前还在为他的德鲁西娅娜害相思害得要死！
-
-约翰
-一切都变了。如今他爱慕基督、事奉基督。
-
-===Original===
-Fortunatus
-No!
-
-John
-It is true.
-
-Fortunatus
-If it is as you say, if Drusiana has restored me to life and Callimachus believes in Christ, I reject life and choose death. I would rather not exist than see them swelling with grace and virtue!
-
-John
-Oh, incredible envy of the devil! Oh, malice of the old serpent, who since he made our first parents taste death has never ceased to writhe at the glory of the righteous! Oh, Fortunatus, brimful of Satan’s bitter gall, how much do you resemble the rotten tree that, bearing only bad fruit, must be cut down and cast into the fire! To the fire you must go, where, deprived of the society of those who fear God, you will be tormented without respite forever.
-
-Andronicus
-Look! Oh, look! His wounds have opened again. He has been taken at his word. He is dying.
-
-===Chinese===
-福尔图纳图斯
-不会吧！
-
-约翰
-是真的。
-
-福尔图纳图斯
-若真如你所说，若德鲁西娅娜使我复生、卡利马科斯信了基督，那我拒绝生命，选择死亡。我宁可不存在，也不愿看他们恩典美德充盈的样子！
-
-约翰
-啊，魔鬼那难以置信的嫉妒！啊，古蛇的恶意，自从它使我们始祖尝到死味，它见到义人的荣耀便从未停止翻搅！啊，满盛撒但苦胆的福尔图纳图斯，你多么像那棵只结坏果子的朽树，必被砍倒扔进火里！你必归入那火，在那里，与一切敬畏上帝之人隔绝，受无尽的煎熬，永无休止。
-
-安德罗尼库斯
-看！啊，快看！他的伤口又裂开了。他求仁得仁。他要死了。
-
-===Original===
-John
-Let him die and go down to hell, who through envious spite rejected the gift of life.
-
-Andronicus
-A terrible fate.
-
-John
-Nothing is more terrible than envy, nothing more evil than pride.
-
-Andronicus
-Both are vile.
-
-John
-The man who is the victim of one is the victim of the other, for they have no separate existence.
-
-Andronicus
-Please explain.
-
-===Chinese===
-约翰
-让他死去，堕入地狱吧，他因嫉妒怨恨而拒绝了生命的恩赐。
-
-安德罗尼库斯
-可怕的命运。
-
-约翰
-无物比嫉妒更可怕，无物比骄傲更邪恶。
-
-安德罗尼库斯
-两者皆卑劣。
-
-约翰
-为其一所害的人，必为另一所害，因为它们本不可分。
-
-安德罗尼库斯
-请解释。
-
-===Original===
-John
-The proud are envious, and the envious are proud. A jealous man cannot endure to hear others praised, and seeks to belittle those who are more perfect. He disdains to take a lower place, and arrogantly seeks to be put above his equals.
-
-Andronicus
-That is clear.
-
-John
-This wretched man’s pride was wounded. He could not endure the humiliation of recognizing his inferiority to these two in whom he could not deny God had made more grace to shine.
-
-Andronicus
-I understand now why his resurrection was not spoken of. It was known he would die again.
-
-John
-He deserved to die twice, for to his crime of profaning the sacred grave entrusted to him, he added hatred and envy of those who had been restored to life.
-
-Andronicus
-The wretched creature is dead now.
-
-===Chinese===
-约翰
-骄傲者嫉妒，嫉妒者骄傲。善妒的人听不得别人受称赞，便设法贬低更完全的人。他不甘居人下，傲慢地谋求凌驾同侪。
-
-安德罗尼库斯
-这就清楚了。
-
-约翰
-这可怜人的骄傲受了伤。他不能否认上帝使这两人身上闪耀更多恩典，因此，承认自己不如他们的那份屈辱，他忍受不了。
-
-安德罗尼库斯
-我如今明白，为何无人提起他的复活。原来早知道他还会再死。
-
-约翰
-他配死两次，因为在他亵渎所托墓穴的罪上，又添上了对复生之人的仇恨与嫉妒。
-
-安德罗尼库斯
-这可怜的东西现在是死了。
-
-===Original===
-John
-Come, let us go—Satan must have his own. This day shall be kept as a festival in thanksgiving for the wonderful conversion of Callimachus. Men shall long speak of it, and of his resurrection from the dead, and of Drusiana, on whom his love brought misery. Let us give thanks to God, that just and penetrating Judge Who alone can search the heart and reins and reward or punish fairly. To Him alone be honour, strength, glory, praise, and blessing, world without end. Amen.
-
-===Chinese===
-约翰
-来，我们走吧——撒但必得他自己的份。今日当守为节日，以感谢卡利马科斯奇妙的归正。人们将久久传讲这事，传讲他从死里复活，传讲德鲁西娅娜——他的爱给她带来了苦难。让我们感谢上帝，那公义而明察的审判者，唯独他能洞察人的心肠肺腑，公平地赏罚。唯愿尊贵、权能、荣耀、颂赞、祝福都归于他，世世无穷。阿们。
-
-## Dedication / 献词
-
-===Original===
-To Gerberg
-
-Illustrious Abbess, venerated no less for uprightness and honesty than for the high distinction of a royal and noble race, Roswitha of Gandersheim, the last of the least of those fighting under your ladyship’s rule, desires to give you all that a servant owes her mistress.
-
-O my Lady, bright with the varied jewels of spiritual wisdom, your maternal kindness will not let you hesitate to read what, as you know, was written at your command! It was you who gave me the task of chronicling in verse the deeds of the Emperor, and you know that it was impossible to collect them together from hearsay. You can imagine the difficulties which my ignorance put in my way while I was toiling over this work. There were things of which I could not find any written record, nor could I elicit information by word of mouth which seemed sufficiently reliable. I was like a person in a strange land wandering without a guide through a forest where the path is concealed by dense snow. In vain he tries to follow the directions of those who have shown the way. He wanders from the path, now by chance strikes it again, until at last, penetrating the thickness of the wood, he reaches a place where he may take a long-desired rest, and sitting down there, does not proceed further until someone overtakes him, or he discovers the footprints of one who has gone before. Even so have I, obeying the command to undertake a complete chronicle of great deeds, gone on my way, trembling, hesitating, and vacillating, so great was the difficulty of finding a path in the forest of these royal achievements.
-
-And now, worn out by the journey, I am holding my peace and resting in a suitable place. I do not propose to go further without better guidance. If I could be inspired by the eloquent words of learned folk (either already set down or to be set down in the future) I might perhaps find a means of glozing my uncouth workmanship. At present I am defenceless at every point, because I am not supported by any authority. I also fear I shall be accused of temerity in presuming to describe in my humble uncultured way matters which ought to be set forth with all the ceremony of great learning. Yet if my work is examined by those who know how to weigh things fairly, I shall be more easily pardoned on account of my sex and my inferior knowledge, especially as I did not undertake it of my own will but at your command. Why should I fear the judgment of others, since if there are mistakes I should fall only under your censure, and why should I not escape reproof seeing that I was anxious to keep silence? I should deserve blame if I sought to withhold my work. In any case I leave the decision to you and your friend, Archbishop William, to whom you have thought fit to show these unpolished lines.
-
-===Chinese===
-致格贝格
-
-尊贵的院长修女：您之受人尊崇，既因王室贵胄之显赫门第，亦不稍减于正直与诚笃之德。甘德斯海姆的罗斯维塔——在您治下效命的众人中最微末者中的最末一人——愿将仆役对女主君所应尽的一切，悉数奉献于您。
-
-哦，我的女主人，您焕发着灵性智慧的多彩珠光；您慈母般的仁厚，必不会使您踌躇于展读这些您明知是奉您之命而写下的文字！正是您将编写皇帝功业纪事诗的任务交付于我，而您也知道，仅凭道听途说，根本无从将其搜罗齐全。您可以想见，我在这件工作上艰难跋涉时，自身的愚陋给我设置了多少障碍。有些事，我找不到任何文字记载；有些事，我虽能从口头探问，却得不到足够可靠的讯息。我就像一个身在异乡的旅人，没有向导，在积雪掩埋路径的森林中彷徨。他循着先行者指引的方向前行，却是徒劳；他偏离了路径，又偶然重新踏上，直到最后穿过密林深处，抵达一处可以安享久盼之憩息的地方，坐下歇息，不再前行，直到有人赶上他，或他发现了先行者的足迹。我奉命撰写一部完备的丰功伟绩编年史，也正是这样一路走来——战栗着、踌躇着、摇摆着，因为在这片帝王功业的森林里寻路，实在难乎其难。
-
-如今，旅程已使我疲惫不堪，我便住口不言，在一处相宜的地方歇息。没有更好的指引，我不打算再往前走。倘若博学之士的锦言妙句（无论已经写下，还是日后将要写下的）能够给我以启迪，我或许还能找到一点办法，为我粗陋的笔工稍加文饰。眼下我处处无以自辩，因为没有任何权威足以倚仗。我还担心会被人指斥胆大妄为：竟敢以如此卑陋无文的方式，去描叙本应以渊博学问的全部隆仪来铺陈的事体。然而，倘若我的作品得到公允持衡之士的审阅，那么念及我的女性身份与浅薄的学识，尤其是念及我并非出于自愿、而是奉您之命才承担此事，我当更容易获得宽宥。我又何必畏惧他人的评判呢？倘若真有差误，我理应只受您一人的裁断；而我既然一心只想保持缄默，又怎会逃不过责备呢？倘若我试图将作品秘不示人，那才真正当受咎责。无论如何，我把裁夺之权交托于您和您的友人威廉大主教——您认为宜于将这些未经润色的诗行出示于他。
-
-## Dulcitius / 杜尔基提乌斯
-
-### Argument / 剧情梗概
-
-===Original===
-The martyrdom of the holy virgins Agape, Chionia, and Irena. The Governor Dulcitius seeks them out in the silence of the night with criminal intent, but hardly has he entered their dwelling than he becomes the victim of a delusion, under which he mistakes for the objects of his passion the saucepans and frying-pans in the kitchen. These he embraces and covers with kisses until his face and clothes are black with soot and dirt. Later, by order of Diocletian, he hands the maidens over to the care of Sisinnius, who is charged with their punishment. Sisinnius in his turn is made the sport of the most strange delusions, but at length succeeds in getting Agape and Chionia burnt, and Irena shot to death with arrows.
-
-===Chinese===
-圣洁童女阿加佩（Agape）、希奥尼娅（Chionia）与伊雷娜（Irena）的殉道。总督杜尔基提乌斯（Dulcitius）趁夜深人静、心怀邪念前来寻访她们，不料刚一踏进她们的居所，便成了错觉的牺牲品——在错觉之中，他把厨房里的炖锅与平底锅当成了泄欲的对象。他对它们又搂又亲，直到脸和衣服全被煤烟污垢染黑。其后，他奉戴克里先（Diocletian）之命，把少女们移交给受命惩处她们的西西尼乌斯（Sisinnius）。西西尼乌斯又轮到自己被种种怪异的错觉所戏弄，但终究还是把阿加佩与希奥尼娅烧死，把伊雷娜乱箭射杀。
-
-### Characters / 人物
-
-===Original===
-- The Emperor Diocletian
-- Agape
-- Chionia
-- Irena
-- Dulcitius, governor of Thessalonica.
-- Soldiers
-- Sisinnius
-- Wife to Dulcitius
-- Ushers of the Imperial Palace
-- Ladies-in-Waiting on the Wife of Dulcitius
-
-===Chinese===
-- 皇帝戴克里先
-- 阿加佩
-- 希奥尼娅
-- 伊雷娜
-- 杜尔基提乌斯，塞萨洛尼基（Thessalonica）总督
-- 士兵们
-- 西西尼乌斯
-- 杜尔基提乌斯之妻
-- 皇宫司阍
-- 杜尔基提乌斯夫人的宫廷女侍
-
-### Dulcitius / 杜尔基提乌斯
-
-#### Scene I / 第一场
-
-===Original===
-Diocletian
-The pure and famous race to which you belong and your own rare beauty make it fitting that you should be wedded to the highest in our court. Thus we decree, making the condition that you first promise to deny your Christ and sacrifice to the gods.
-
-Agape
-We beg you not to concern yourself about us, and it is useless to make preparations for our marriage. Nothing can make us deny that Name which all should confess, or let our purity be stained.
-
-Diocletian
-What does this madness mean?
-
-Agape
-What sign of madness do you see in us?
-
-Diocletian
-It is clear enough.
-
-Agape
-In what way are we mad?
-
-===Chinese===
-戴克里先
-你们出身高贵显赫的门第，加上自身罕见的姿容，理应婚配我朝中最尊贵之人。朕如此裁断，但有一个条件：你们须先允诺背弃你们的基督，向诸神献祭。
-
-阿加佩
-恳请陛下不必为我们费心，为我们的婚事做准备也是徒劳。没有什么能叫我们否认那万人皆当承认的圣名，也没有什么能容我们的贞洁蒙受玷污。
-
-戴克里先
-这疯狂是何意思？
-
-阿加佩
-陛下在我们身上看出什么疯狂的迹象？
-
-戴克里先
-再清楚不过。
-
-阿加佩
-我们如何疯狂了？
-
-===Original===
-Diocletian
-Is it not madness to give up practising an ancient religion and run after this silly new Christian superstition?
-
-Agape
-You are bold to slander the majesty of Almighty God. It is dangerous.
-
-Diocletian
-Dangerous? To whom?
-
-Agape
-To you, and to the state you rule.
-
-Diocletian
-The girl raves. Take her away.
-
-Chionia
-My sister does not rave. She is right.
-
-===Chinese===
-戴克里先
-抛弃世代奉行的古老宗教，去追逐这愚妄的新兴基督徒迷信，难道不是疯狂吗？
-
-阿加佩
-你胆敢诽谤全能上帝的威严，这是危险的。
-
-戴克里先
-危险？对谁？
-
-阿加佩
-对你，对你统治的国家。
-
-戴克里先
-这女子在说呓语。把她带下去。
-
-希奥尼娅
-我姐姐没有说呓语。她说得对。
-
-===Original===
-Diocletian
-This maenad seems even more violent than the other! Remove her also from our presence, and we will question the third.
-
-Irena
-You will find her as rebellious and as determined to resist.
-
-Diocletian
-Irena, you are the youngest in years. Show yourself the oldest in dignity.
-
-Irena
-Pray tell me how.
-
-Diocletian
-Bow your head to the gods, and set an example to your sisters. It may rebuke and save them.
-
-Irena
-Let those who wish to provoke the wrath of the Most High prostrate themselves before idols! I will not dishonour this head which has been anointed with heavenly oil by abasing it at the feet of images.
-
-===Chinese===
-戴克里先
-这个酒神狂女似乎比刚才那个还要凶悍！把她也带下去，朕来盘问第三个。
-
-伊雷娜
-你们会发现她同样桀骜，同样决意抗拒。
-
-戴克里先
-伊雷娜，你年纪最幼，却要在尊严上显出最长。
-
-伊雷娜
-请教如何显法。
-
-戴克里先
-向诸神低头，为你的姐姐们做个榜样，或可惩戒她们，拯救她们。
-
-伊雷娜
-谁愿触怒至高者，谁就去向偶像俯伏！这头已蒙天上的膏油涂沐，我绝不容它在雕像脚下受辱。
-
-===Original===
-Diocletian
-The worship of the gods does not bring dishonour to those who practise it, but, on the contrary, the greatest honour.
-
-Irena
-What could be more shameful baseness, what baser shame, than to venerate slaves as if they were lords?
-
-Diocletian
-I do not ask you to worship slaves, but the gods of princes and the rulers of the earth.
-
-Irena
-A god who can be bought cheap in the marketplace, what is he but a slave?
-
-Diocletian
-Enough of this presumptuous chatter. The rack shall put an end to it!
-
-Irena
-That is what we desire. We ask nothing better than to suffer the most cruel tortures for the love of Christ.
-
-Diocletian
-Let these obstinate women who dare to defy our authority be laden with chains and thrown into a dungeon. Let them be examined by Governor Dulcitius.
-
-===Chinese===
-戴克里先
-敬拜诸神不会使敬拜者蒙羞，恰恰相反，会带来至高的荣耀。
-
-伊雷娜
-还有比把奴隶当作主子来敬奉更可耻的下贱、更下贱的可耻吗？
-
-戴克里先
-朕并非要你敬拜奴隶，而是要你敬拜君王之神、大地统治者之神。
-
-伊雷娜
-一个在市场上花贱价便能买到的神，不是奴隶又是什么？
-
-戴克里先
-住口，休得放肆饶舌。让拉肢刑架来终结这一切！
-
-伊雷娜
-那正是我们所愿。为了对基督的爱，纵受最残酷的酷刑，我们也别无所求。
-
-戴克里先
-将这些胆敢抗拒朕之威权的顽固女子戴上镣铐，投入地牢，交由总督杜尔基提乌斯审问。
-
-#### Scene II / 第二场
-
-===Original===
-Dulcitius
-Soldiers, produce your prisoners.
-
-Soldiers
-The ones you wanted to see are in there.
-
-Dulcitius
-Ye Gods, but these girls are beautiful! What grace, what charm!
-
-Soldiers
-Perfect!
-
-Dulcitius
-I am enraptured!
-
-Soldiers
-No wonder!
-
-===Chinese===
-杜尔基提乌斯
-士兵们，把囚犯带上来。
-
-士兵们
-您要见的人就在里面。
-
-杜尔基提乌斯
-诸位神明，这些姑娘真美啊！何等的风姿，何等的妩媚！
-
-士兵们
-美极了！
-
-杜尔基提乌斯
-我心醉神迷了！
-
-士兵们
-难怪！
-
-===Original===
-Dulcitius
-I’m in love! Do you think they will fall in love with me?
-
-Soldiers
-From what we know, you will have little success.
-
-Dulcitius
-Why?
-
-Soldiers
-Their faith is too strong.
-
-Dulcitius
-A few sweet words will work wonders!
-
-Soldiers
-They despise flattery.
-
-===Chinese===
-杜尔基提乌斯
-我恋爱了！你们说，她们会不会也爱上我？
-
-士兵们
-照我们所知，您难有胜算。
-
-杜尔基提乌斯
-为什么？
-
-士兵们
-她们的信仰太坚定了。
-
-杜尔基提乌斯
-几句甜言蜜语就会创造奇迹！
-
-士兵们
-她们瞧不上奉承。
-
-===Original===
-Dulcitius
-Then I shall woo in another fashion—with torture!
-
-Soldiers
-They would not care.
-
-Dulcitius
-What’s to be done, then?
-
-Soldiers
-That is for you to find out.
-
-Dulcitius
-Lock them in the inner room—the one leading out of the passage where the pots and pans are kept.
-
-Soldiers
-Why there?
-
-===Chinese===
-杜尔基提乌斯
-那我就换个方式求爱——用刑！
-
-士兵们
-她们不会在乎的。
-
-杜尔基提乌斯
-那可怎么办？
-
-士兵们
-那就得您自己去想法子了。
-
-杜尔基提乌斯
-把她们锁进里面的房间——就是那间由存放锅罐的过道进去的屋子。
-
-士兵们
-为什么锁那儿？
-
-===Original===
-Dulcitius
-I can visit them oftener.
-
-Soldiers
-It shall be done.
-
-===Chinese===
-杜尔基提乌斯
-我可以更常去探望她们。
-
-士兵们
-遵命。
-
-#### Scene III / 第三场
-
-===Original===
-Dulcitius
-What can the prisoners be doing at this hour of night?
-
-Soldiers
-They pass the time singing hymns.
-
-Dulcitius
-Let us approach.
-
-Soldiers
-Now you can hear their silver-sweet voices in the distance.
-
-Dulcitius
-Take your torches, and guard the doors. I will go in and enjoy myself in those lovely arms!
-
-Soldiers
-Enter. We will wait for you here.
-
-===Chinese===
-杜尔基提乌斯
-深夜此时，囚犯们在做什么呢？
-
-士兵们
-她们唱圣歌打发时光。
-
-杜尔基提乌斯
-我们走近些。
-
-士兵们
-现在您能听见她们银铃般的歌声从远处传来了。
-
-杜尔基提乌斯
-拿好火把，守住门。我要进去，在那可爱的臂弯里痛快一番！
-
-士兵们
-请进。我们在这里等您。
-
-#### Scene IV / 第四场
-
-===Original===
-Agape
-What noise is that outside the door?
-
-Irena
-It is that wretch Dulcitius.
-
-Chionia
-Now may God protect us!
-
-Agape
-Amen.
-
-Chionia
-There is more noise! It sounds like the clashing of pots and pans and fire-irons.
-
-===Chinese===
-阿加佩
-门外是什么声音？
-
-伊雷娜
-是那个恶棍杜尔基提乌斯。
-
-希奥尼娅
-愿上帝此刻保护我们！
-
-阿加佩
-阿们。
-
-希奥尼娅
-又有响动了！听着像是锅盆和火钳火棍相撞的声音。
-
-===Original===
-Irena
-I will go and look. Come quick and peep through the crack of the door!
-
-Agape
-What is it?
+### Preface to the Plays of Hrotswitha, German Religious and Virgin of the Saxon Race / 德意志修女、萨克森族贞女罗斯维塔剧作序
 
-Irena
-Oh, look! He must be out of his senses! I believe he thinks that he is kissing us.
-
-Agape
-What is he doing?
-
-Irena
-Now he presses the saucepans tenderly to his breast, now the kettles and frying-pans! He is kissing them hard!
-
-===Chinese===
-伊雷娜
-我去看看。快来，从门缝里偷看！
-
-阿加佩
-怎么回事？
-
-伊雷娜
-啊，快看！他准是失心疯了！我看他以为自己在亲吻我们呢。
-
-阿加佩
-他在做什么？
-
-伊雷娜
-这会儿他把炖锅温柔地搂在怀里，一会儿又是水壶和平底锅！他亲得可起劲了！
-
-===Original===
-Chionia
-How absurd!
-
-Irena
-His face, his hands, his clothes! They are all as black as soot. He looks like an Ethiope.
-
-Agape
-I am glad. His body should turn black—to match his soul, which is possessed of a devil.
-
-Irena
-Look! He is going now. Let us watch the soldiers and see what they do when he goes out.
-
-===Chinese===
-希奥尼娅
-太荒唐了！
-
-伊雷娜
-他的脸、他的手、他的衣裳！全都黑得像烟灰。他看上去活像个埃塞俄比亚人。
-
-阿加佩
-我很高兴。他的身体就该变黑——正配他那被魔鬼盘踞的灵魂。
-
-伊雷娜
-看！他要走了。咱们瞧瞧士兵们见他出来会怎样。
-
-#### Scene V / 第五场
-
-===Original===
-Soldiers
-What’s this? Either one possessed by the devil, or the devil himself. Let’s be off!
-
-Dulcitius
-Soldiers, soldiers! Why do you hurry away? Stay, wait! Light me to my house with your torches.
-
-Soldiers
-The voice is our master’s voice, but the face is a devil’s. Come, let’s take to our heels! This devil means us no good.
-
-Dulcitius
-I will hasten to the palace. I will tell the whole court how I have been insulted.
-
-===Chinese===
-士兵们
-这是什么？不是着魔的人，就是魔鬼本人。快跑吧！
-
-杜尔基提乌斯
-士兵们，士兵们！你们跑什么？站住，等等！替我打着火把，照我回家。
-
-士兵们
-声音是我们大人的声音，脸却是魔鬼的脸。快，咱们逃命吧！这魔鬼对我们不怀好意。
-
-杜尔基提乌斯
-我要赶紧到宫里去，向满朝上下诉说我是怎样受辱的。
-
-#### Scene VI / 第六场
-
-===Original===
-Dulcitius
-Ushers, admit me at once. I have important business with the Emperor.
-
-Ushers
-Who is this fearsome, horrid monster? Coming here in these filthy rags! Come, let us beat him and throw him down the steps. Stop him from coming further.
-
-Dulcitius
-Ye gods, what has happened to me? Am I not dressed in my best? Am I not clean and fine in my person? And yet everyone who meets me expresses disgust at the sight of me and treats me as if I were some foul monster! I will go to my wife. She will tell me the truth. But here she comes. Her looks are wild, her hair unbound, and all her household follow her weeping.
-
-===Chinese===
-杜尔基提乌斯
-司阍们，立刻放我进去。我有要事面奏皇帝。
-
-司阍们
-这骇人的怪物是谁？穿着这身破烂肮脏衣服就来了！来，咱们揍他一顿，把他扔下台阶，别让他再往前走。
-
-杜尔基提乌斯
-诸位神明啊，我这是怎么了？我难道不是盛装打扮？我难道不是仪表整洁光鲜？可每个遇见我的人都一脸厌恶，把我当成什么污秽的怪物！我去找我的妻子，她会告诉我真相。可她来了——她神色狂乱，头发散乱，全家人跟在她身后哭泣。
-
-#### Scene VII / 第七场
-
-===Original===
-Wife of Dulcitius
-My lord, my lord, what evil has come on you? Have you lost your reason, Dulcitius? Have the Christ-worshippers put a spell on you?
-
-Dulcitius
-Now at last I know! Those artful women have made an ass of me!
-
-Wife of Dulcitius
-What troubled me most, and made my heart ache, was that you should not know there was anything amiss with you.
-
-Dulcitius
-Those impudent wenches shall be stripped and exposed naked in public. They shall have a taste of the outrage to which I have been subjected!
-
-===Chinese===
-杜尔基提乌斯之妻
-老爷，老爷，您遭了什么邪了？您失了心智吗，杜尔基提乌斯？是那些拜基督的人对您施了咒吗？
-
-杜尔基提乌斯
-我总算明白了！那些刁滑的女人把我耍成了蠢驴！
-
-杜尔基提乌斯之妻
-最让我揪心、最让我心痛的，是你竟然不知道自己出了什么岔子。
-
-杜尔基提乌斯
-那些无耻的丫头要被剥光衣服，当众示众。让她们也尝尝我所受的这场羞辱！
-
-#### Scene VIII / 第八场
-
-===Original===
-Soldiers
-Here we are sweating like pigs and what’s the use? Their clothes cling to their bodies like their own skin. What’s more, our chief, who ordered us to strip them, sits there snoring, and there’s no way of waking him. We will go to the Emperor and tell him all that has passed.
-
-===Chinese===
-士兵们
-咱们累得像猪一样汗如雨下，可有什么用？她们的衣服紧贴在身上，就像她们自己的皮肤。再说，命令我们剥她们衣服的头儿，却坐在那儿打鼾，怎么也叫不醒。咱们去见皇帝，把经过的一切都禀告他。
-
-#### Scene IX / 第九场
-
-===Original===
-Diocletian
-I grieve to hear of the outrageous way in which the Governor Dulcitius has been insulted and hoaxed! But these girls shall not boast of having blasphemed our gods with impunity, or of having made a mock of those who worship them. I will entrust the execution of my vengeance to Count Sisinnius.
-
-===Chinese===
-戴克里先
-听闻总督杜尔基提乌斯遭受如此骇人的羞辱与戏弄，朕深感痛心！但这些女子亵渎我们的神明而妄图逍遥，又嘲弄敬拜诸神之人，绝不容她们夸口。朕将把复仇之事交由西西尼乌斯伯爵执行。
-
-#### Scene X / 第十场
-
-===Original===
-Sisinnius
-Soldiers, where are these impudent hussies who are to be put to the torture?
-
-Soldiers
-In there.
-
-Sisinnius
-Keep Irena back, and bring the others here.
-
-Soldiers
-Why is one to be treated differently?
-
-Sisinnius
-She is young, and besides she may be more easily influenced when not intimidated by her sisters.
-
-Soldiers
-That may be so.
-
-===Chinese===
-西西尼乌斯
-士兵们，那些要受刑的无耻丫头在哪儿？
-
-士兵们
-在里面。
-
-西西尼乌斯
-把伊雷娜留下，把另外两个带来。
-
-士兵们
-为什么一个要区别对待？
-
-西西尼乌斯
-她年纪小，再说，没有姐姐们给她撑胆，她更容易被说动。
-
-士兵们
-或许是吧。
-
-#### Scene XI / 第十一场
-
-===Original===
-Soldiers
-We have brought the girls you asked for.
-
-Sisinnius
-Agape, and you, Chionia, take my advice.
-
-Agape
-And if we do, what then?
-
-Sisinnius
-You will sacrifice to the gods.
-
-Agape
-We offer a perpetual sacrifice of praise to the true God, the eternal Father, to His Son, co-eternal, and to the Holy Ghost.
-
-===Chinese===
-士兵们
-您要的姑娘们带来了。
-
-西西尼乌斯
-阿加佩，还有你，希奥尼娅，听我一句劝。
-
-阿加佩
-听了又怎样？
-
-西西尼乌斯
-你们就向诸神献祭。
-
-阿加佩
-我们向真神、永恒的圣父、与他同恒的圣子、并圣灵，献上永不止息的赞美之祭。
-
-===Original===
-Sisinnius
-I do not speak of that sacrifice. That is prohibited on pain of the most severe penalties.
-
-Agape
-You have no power over us, and can never compel us to sacrifice to demons.
-
-Sisinnius
-Do not be obstinate. Sacrifice to the gods, or by order of the Emperor Diocletian I must put you to death.
-
-Chionia
-Your Emperor has ordered you to put us to death, and you must obey, as we scorn his decree. If you were to spare us out of pity, you also would die.
-
-===Chinese===
-西西尼乌斯
-我说的不是那种祭。那种祭已被严禁，违者严惩不贷。
-
-阿加佩
-你们辖制不了我们，永远不能强迫我们向魔鬼献祭。
-
-西西尼乌斯
-别顽固不化。向诸神献祭，否则我奉戴克里先皇帝之命，必须处死你们。
-
-希奥尼娅
-你的皇帝命你处死我们，你只得服从，正如我们蔑视他的敕令。你若因怜悯饶了我们，你自己也得死。
-
-===Original===
-Sisinnius
-Come, soldiers! Seize these blasphemers and fling them alive into the flames.
-
-Soldiers
-We will build a pyre at once. The fierceness of the fire will soon put an end to their insolence.
-
-Agape
-O Lord, we know Thy power! It would not be anything strange or new if the fire forgot its nature and obeyed Thee. But we are weary of this world, and we implore Thee to break the bonds that chain our souls, and to let our bodies be consumed that we may rejoice with Thee in heaven.
-
-Soldiers
-O wonderful, most wonderful! Their spirits have left their bodies, but there is no sign of any hurt. Neither their hair, nor their garments, much less their bodies, have been touched by the flames!
-
-Sisinnius
-Bring Irena here.
-
-Soldiers
-There she is.
-
-===Chinese===
-西西尼乌斯
-来人，士兵们！抓住这些亵渎者，把她们活生生扔进火里。
-
-士兵们
-我们马上架起柴堆。烈火很快就会终结她们的狂妄。
-
-阿加佩
-主啊，我们深知你的大能！火焰若忘记自己的本性而服从你，那并非什么奇事或新事。但我们已厌倦这尘世，恳求你斩断锁住我们灵魂的枷锁，让我们的身体被烧尽，使我们得以在天上与你同乐。
-
-士兵们
-啊，奇妙，太奇妙了！她们的灵魂已离开身体，却看不出丝毫损伤。她们的头发、衣裳无一被火焰所伤，更不必说身体了！
-
-西西尼乌斯
-把伊雷娜带来。
-
-士兵们
-她来了。
-
-#### Scene XII / 第十二场
-
-===Original===
-Sisinnius
-Irena, take warning from the fate of your sisters, and tremble, for if you follow their example you will perish.
-
-Irena
-I long to follow their example, and to die, that I may share their eternal joy.
-
-Sisinnius
-Yield, yield!
-
-Irena
-I will yield to no man who persuades me to sin.
-
-Sisinnius
-If you persist in your refusal, I shall not grant you a swift death. I shall eke it out and every day I shall increase and renew your torments.
-
-Irena
-The greater my pain, the greater my glory!
-
-===Chinese===
-西西尼乌斯
-伊雷娜，以你姐姐们的下场为戒，发抖吧，你若步她们的后尘，必将灭亡。
-
-伊雷娜
-我渴望步她们的后尘，渴望死去，好分享她们永恒的喜乐。
-
-西西尼乌斯
-屈服吧，屈服吧！
-
-伊雷娜
-谁劝我犯罪，我绝不向谁屈服。
-
-西西尼乌斯
-你若执意拒绝，我就不赐你速死。我要把死拉长，天天加重、翻新你的痛苦。
-
-伊雷娜
-我的痛苦越大，我的荣耀越大！
-
-===Original===
-Sisinnius
-You are not afraid of being tortured, I know, but I can use another means that will be abhorrent to you.
-
-Irena
-By Christ’s help I shall escape from all you can devise against me.
-
-Sisinnius
-I can send you to a house of ill-fame, where your body will be abominably defiled.
-
-Irena
-Better far that my body should suffer outrage than my soul.
-
-Sisinnius
-When you are dishonoured and forced to live among harlots, you can no longer be numbered among the virgins.
-
-Irena
-The wage of sin is death; the wage of suffering a crown. If the soul does not consent, there is not guilt.
-
-===Chinese===
-西西尼乌斯
-我知道你不怕受刑，但我还有别的手段，那是你所憎恶的。
-
-伊雷娜
-靠基督的帮助，你所能谋算的一切都害不了我。
-
-西西尼乌斯
-我可以把你送进妓院，让你的身体蒙受可憎的玷污。
-
-伊雷娜
-我的身体受辱，远胜于我的灵魂受辱。
-
-西西尼乌斯
-你一旦受了玷污，被迫生活在娼妓中间，就再不能算在童贞女之列了。
-
-伊雷娜
-罪的工价乃是死，受苦的工价乃是冠冕。灵魂若不同意，便没有罪过。
-
-===Original===
-Sisinnius
-In vain I try to spare her, and show pity to her youth!
-
-Soldiers
-We could have told you as much. She is not to be frightened, and nothing can make her worship the gods.
-
-Sisinnius
-I will show her no more mercy.
-
-Soldiers
-That is the only way to deal with her.
-
-Sisinnius
-Have no pity. Be rough with her, and drag her to the lowest brothel you can find.
-
-Irena
-They will never take me there.
-
-===Chinese===
-西西尼乌斯
-我想饶过她、怜惜她的青春，全是白费！
-
-士兵们
-这话我们本可早就告诉您。吓不倒她，也没有什么能让她敬拜诸神。
-
-西西尼乌斯
-我再不对她留情。
-
-士兵们
-对付她就该这样。
-
-西西尼乌斯
-不必留情。对她下手狠些，把她拖到你们能找到的最下等妓院去。
-
-伊雷娜
-他们永远别想把我带到那里。
-
-===Original===
-Sisinnius
-Indeed! What can prevent them?
-
-Irena
-The power that rules the world.
-
-Sisinnius
-We shall see.
-
-Irena
-Yes! Sooner than you will like!
-
-Sisinnius
-Soldiers, do not let the absurd prophecies of this woman interfere with your duty.
-
-Soldiers
-We are not likely to be frightened by a slip of a girl! We will carry out your orders at once.
-
-===Chinese===
-西西尼乌斯
-是吗！什么能拦住他们？
-
-伊雷娜
-那统管万有的权能。
-
-西西尼乌斯
-走着瞧。
-
-伊雷娜
-好！比你乐意的要快！
-
-西西尼乌斯
-士兵们，别让这女子的荒唐预言妨碍了你们的差事。
-
-士兵们
-咱们可不会被一个黄毛丫头吓住！我们立刻执行您的命令。
-
-#### Scene XIII / 第十三场
-
-===Original===
-Sisinnius
-Who are these men hurrying towards us? They cannot be the soldiers who took away Irena. Yet they resemble them. Yes, these are the men! Why have you returned so suddenly? Why are you panting for breath?
-
-Soldiers
-We ran back to find you.
-
-Sisinnius
-Where is the girl?
-
-Soldiers
-On the crest of the mountain.
-
-Sisinnius
-What mountain?
-
-Soldiers
-The mountain yonder, nearest this place.
-
-Sisinnius
-O fools, madmen! Have you lost your senses?
-
-Soldiers
-What’s the matter? Why do you look at us so threateningly, and speak with such anger?
-
-===Chinese===
-西西尼乌斯
-朝咱们跑来的这些人是谁？总不会是带走伊雷娜的那些士兵吧。可他们又很像。没错，正是他们！你们为什么突然回来了？为什么气喘吁吁？
-
-士兵们
-我们是跑回来找您的。
-
-西西尼乌斯
-那姑娘在哪儿？
-
-士兵们
-在山顶上。
-
-西西尼乌斯
-哪座山？
-
-士兵们
-就是那边那座，离这儿最近的山。
-
-西西尼乌斯
-啊，蠢货，疯子！你们失了魂吗？
-
-士兵们
-怎么了？您为什么这样凶地瞪着我们，这样怒气冲冲地说话？
-
-===Original===
-Sisinnius
-May the gods crush you with their thunder!
-
-Soldiers
-What have we done? How have we offended? We have only obeyed your orders.
-
-Sisinnius
-Fools! Did I not tell you to take this rebellious girl to a brothel?
-
-Soldiers
-That is so, but while we were on the way up came two young strangers and told us you had sent them to take Irena to the summit of the mountain.
-
-Sisinnius
-I learn this for the first time from you.
-
-Soldiers
-So we see.
-
-Sisinnius
-What were these strangers like?
-
-Soldiers
-They were gorgeously dressed and looked like people of rank.
-
-===Chinese===
-西西尼乌斯
-愿诸神用雷霆砸死你们！
-
-士兵们
-我们做错了什么？怎么冒犯了？我们不过是奉您的命令行事。
-
-西西尼乌斯
-蠢货！我不是吩咐你们把这忤逆的丫头送进妓院吗？
-
-士兵们
-是这样，可我们正走在路上，来了两个陌生的年轻人，说您派他们把伊雷娜带上山顶去。
-
-西西尼乌斯
-这事我还是头一回从你们嘴里听说。
-
-士兵们
-这我们看出来了。
-
-西西尼乌斯
-那两个生人什么样？
-
-士兵们
-他们衣着华贵，看着像有身份的人。
-
-===Original===
-Sisinnius
-Did you not follow them?
-
-Soldiers
-Yes, we followed them.
-
-Sisinnius
-What did they do?
-
-Soldiers
-They placed themselves one on each side of Irena, and told us to hasten and tell you what we had seen.
-
-Sisinnius
-Then there is nothing to do but for me to mount my horse and ride to the mountain to discover who has dared to play us this trick.
-
-Soldiers
-We will come too.
-
-===Chinese===
-西西尼乌斯
-你们没跟上他们？
-
-士兵们
-跟了，我们跟着他们。
-
-西西尼乌斯
-他们做了什么？
-
-士兵们
-他们一左一右站在伊雷娜身旁，叫我们赶紧回来把所见的一切告诉您。
-
-西西尼乌斯
-那我别无他法，只好上马赶往山去，看看到底是谁胆敢这样耍我们。
-
-士兵们
-我们也去。
-
-#### Scene XIV / 第十四场
-
-===Original===
-Sisinnius
-What has happened to me? These Christians have bewitched me. I wander blindly round this hill, and when I stumble on a path I can neither follow it nor return upon my steps.
-
-Soldiers
-We are all the sport of some strange enchantment. We are exhausted. If you let this madwoman live an hour longer it will be the death of us all.
-
-Sisinnius
-Take a bow one of you, bend it as far as you can, and loose a shaft that shall pierce this devilish witch.
-
-Soldiers
-That’s the way!
-
-===Chinese===
-西西尼乌斯
-我这是怎么了？这些基督徒对我施了魔法。我围着这山丘盲目打转，偶然撞上一条小径，却既走不下去，也退不回来。
-
-士兵们
-咱们全都被某种怪异的魔法捉弄着。咱们都累垮了。您若让这疯女人再多活一个时辰，咱们全都没命了。
-
-西西尼乌斯
-你们谁取一张弓来，尽力拉满，放一箭射穿这魔鬼般的巫女。
-
-士兵们
-这才对！
-
-===Original===
-Irena
-You wretched Sisinnius! Do you not blush for your shameful defeat? Are you not ashamed that you could not overcome the resolution of a little child without resorting to force of arms?
-
-Sisinnius
-I accept the shame gladly, since now I am sure of your death.
-
-Irena
-To me my death means joy, but to you calamity. For your cruelty you will be damned in Tartarus. But I shall receive the martyr’s palm, and, adorned with the crown of virginity, I shall enter the azure palace of the Eternal King, to Whom be glory and honour forever and ever!
-
-===Chinese===
-伊雷娜
-你这可悲的西西尼乌斯！你那可耻的败绩不叫你脸红吗？你竟无法制服一个小孩子的决心，非得诉诸兵刃，不觉得羞愧吗？
-
-西西尼乌斯
-这羞辱我乐于领受，因为如今你的死是确凿的了。
-
-伊雷娜
-我的死对我意味着喜乐，对你却是灾殃。你将因你的残忍被打入塔耳塔洛斯（Tartarus）受罚。而我将领受殉道者的棕榈枝，戴着童贞的冠冕，进入永恒之王的碧霄宫殿。愿荣耀与尊贵归于他，世世无穷！
-
-## Endnotes / 尾注
-
 ===Original===
-1. Since this was written, an English translation of one of the plays, *Abraham*, has been issued by a private press. ↩︎
+There are many Catholics, and we cannot entirely acquit ourselves of the charge, who, attracted by the polished elegance of the style of pagan writers, prefer their works to the holy scriptures. There are others who, although they are deeply attached to the sacred writings and have no liking for most pagan productions, make an exception in favour of the works of Terence, and, fascinated by the charm of the manner, risk being corrupted by the wickedness of the matter. Wherefore I, the strong voice of Gandersheim, have not hesitated to imitate in my writings a poet whose works are so widely read, my object being to glorify, within the limits of my poor talent, the laudable chastity of Christian virgins in that selfsame form of composition which has been used to describe the shameless acts of licentious women. One thing has all the same embarrassed me and often brought a blush to my cheek. It is that I have been compelled through the nature of this work to apply my mind and my pen to depicting the dreadful frenzy of those possessed by unlawful love, and the insidious sweetness of passion﻿—things which should not even be named among us. Yet if from modesty I had refrained from treating these subjects I should not have been able to attain my object﻿—to glorify the innocent to the best of my ability. For the more seductive the blandishments of lovers the more wonderful the divine succour and the greater the merit of those who resist, especially when it is fragile woman who is victorious and strong man who is routed with confusion.
 
-===Chinese===
-1. 自本文写成以来，其中一部剧作《亚伯拉罕》（*Abraham*）的英译本已由一家私人出版社印行。 ↩︎
-
-===Original===
-2. I have adopted this form of the name in preference to “Hrotsuitha,” “Hrotswitha,” or “Hrosvitha,” as being more easily pronounced and more pleasant to the eye. The name is said to be derived from the old Saxon word “Hrodsuind” (strong voice), a derivation accepted by Roswitha herself in her preface to her plays, when she writes “*ego, clamor validus Gandeishermensis*,” and approved by Grimm. ↩︎
+I have no doubt that many will say that my poor work is much inferior to that of the author whom I have taken as my model, that it is on a much humbler scale, and indeed altogether different.
 
 ===Chinese===
-2. 我采用这个名字的此种拼法，而舍弃「Hrotsuitha」「Hrotswitha」或「Hrosvitha」，因其更易上口、更悦目。据说此名源自古萨克森语词「Hrodsuind」（强音）；罗斯维塔本人在其剧作序言中写下「*ego, clamor validus Gandeishermensis*」（我，甘德斯海姆的强音）时，便已认可这一词源，格林对此亦表赞同。 ↩︎
-
-===Original===
-3. Believing that the representation of the plays is possible, even desirable, I have also aimed at making the dialogue *speakable*. ↩︎
+天主教徒中有许多人，为异教作家笔下典雅工丽的文风所吸引，宁取其作品而舍圣经——对此指摘，我们自己也难辞其咎。另有一些人，虽深爱圣典，对大多数异教著述并无好感，却对泰伦提乌斯的作品网开一面；他们为其笔致之妩媚所迷，便有被题材之邪恶所腐蚀的危险。因此之故，我，甘德斯海姆的强音，才毫不犹豫地在写作中模仿一位作品流传如此之广的诗人；我的目标是：在我菲薄才力所及的范围内，用那曾用来描写淫荡女子无耻行径的同一种文体，来颂扬基督徒贞女们值得赞美的贞洁。尽管如此，有一件事始终令我窘迫，常使我双颊绯红。那就是：受这部作品性质所迫，我不得不运思动笔，去描绘那些被非法爱欲所附身者的可怖癫狂，以及情欲的阴柔甘甜——这些事在我们中间连提都不该提。然而，倘若我出于羞怯而回避这些题材，我便无法达成我的目标——竭尽所能地颂扬无辜者。因为求爱者的蛊惑越是诱人，天主的援救便越是奇妙，抗拒者的功德便越是伟大——尤其当得胜者是柔弱的女子、溃逃者是刚强的男子之时。
 
-===Chinese===
-3. 我相信这些剧本可以搬演，甚至值得搬演，因此我还力求使对白便于上口（*speakable*）。 ↩︎
+我毫不怀疑，许多人会说，我这部拙作远逊于我所奉为楷模的那位作家，其格局卑微得多，实则全然是另一回事。
 
 ===Original===
-4. The manuscript is now in the Munich City Library. Recently another manuscript, containing four of the six dramas, is reported to have been discovered among the state archives of Cologne. (*Times* Berlin Correspondent, May 9, 1922.) ↩︎
-
-===Chinese===
-4. 该手稿今存慕尼黑市立图书馆。据报，最近在科隆的国家档案中又发现了一部手稿，载有六部剧作中的四部。（《泰晤士报》柏林通讯记者，1922 年 5 月 9 日。） ↩︎
+Well, I do not deny this. None can justly accuse me of wishing to place myself on a level with those who by the sublimity of their genius have so far outstripped me. No, I am not so arrogant as to compare myself even with the least among the scholars of the ancient world. I strive only, although my power is not equal to my desire, to use what talent I have for the glory of Him Who gave it me. Nor is my self-love so great that I would, to avoid criticism, abstain from proclaiming wherever possible the virtue of Christ working in His saints. If this pious devotion gives satisfaction I shall rejoice; if it does not, either on account of my own worthlessness or of the faults of my unpolished style, I shall still be glad that I made the effort.
 
-===Original===
-5. Since this was written *Callimachus* (translation by Arthur Waley) has been produced by the Art Theatre. *Paphnutius*, in my translation, was produced by Miss Edith Craig for the Pioneer Players at the Savoy Theatre on June 4, 1914, Miss Ellen Terry appearing in the part of the Abbess. ↩︎
+In the humbler works of my salad days I gathered up my poor researches in heroic strophes, but here I have sifted them into a series of dramatic scenes and avoided through omission the pernicious voluptuousness of pagan writers.
 
 ===Chinese===
-5. 自本文写成以来，《卡利马科斯》（*Callimachus*，亚瑟·韦利译本）已由艺术剧院搬演。拙译《帕夫努提乌斯》（*Paphnutius*）则于 1914 年 6 月 4 日由伊迪丝·克雷格小姐为先驱剧社（Pioneer Players）搬上萨伏伊剧院，埃伦·特里小姐饰演院长修女一角。 ↩︎
+好吧，对此我并不否认。谁也不能公允地指斥我，说我想将自己与那些凭天才之崇高而远远超越我的人相提并论。不，我还不至于傲慢到将自己与古代学者中最微末者相比。我只是勉力而为——尽管心力不逮夙愿——将仅有的才赋用于荣耀那赐我才赋的主。我的自爱也没有大到那种地步：为了免遭非议，便不去处处传扬基督在其圣徒身上运行的德能。倘若这份虔诚的奉献能令人满意，我自当欢喜；倘若不能——无论是因为我自身的无价值，还是因为我未加润饰的文风的缺陷——我仍将为自己做过这份努力而欣然。
 
-===Original===
-6. Celtes prints this as part of the text; Magnin as a direction, on the ground that it is *introducuntur*, not *introducautur* in the MS. ↩︎
+在青涩年华那些较为卑微的作品里，我曾以史诗诗节收辑我可怜的研习所得；而在此处，我将它们筛入一连串戏剧场面之中，并借助省略，避开了异教作家那有害的淫艳之笔。
 
-===Chinese===
-6. 策尔蒂斯将此语排作正文的一部分；马尼南则排作舞台提示，理由是手稿中作 *introducuntur*（他们被引上场），而非 *introducautur*。 ↩︎
+### Epistle of the Same to the Learned Patrons of This Book / 同一作者致本书博学恩主的书信
 
 ===Original===
-7. Another “stage direction” omitted by Celtes. ↩︎
+To you, learned and virtuous men, who do not envy the success of others, but on the contrary rejoice in it as becomes the truly great, Hrotswitha, poor humble sinner, sends wishes for your health in this life and your joy in eternity.
 
 ===Chinese===
-7. 另一条被策尔蒂斯略去的「舞台提示」。 ↩︎
+致你们这些博学而高尚的人——你们不妒忌他人的成功，反而如同真正伟大者所当为的那样为之欢喜——罗斯维塔，这贫穷卑微的罪人，谨祝诸君今生安康，并于永恒中得享喜乐。
 
 ===Original===
-8. This admonition to “spectators” is in the MS. and seems inexplicable if Roswitha wrote her plays to be read, not performed. ↩︎
-
-===Chinese===
-8. 这则对「观众」的训示见于手稿；倘若罗斯维塔写剧只为供人阅读而非演出，此语便似乎无从解释。 ↩︎
+I cannot praise you enough for your humility, or pay an adequate tribute to your kindness and affection. To think that you, who have been nurtured in the most profound philosophical studies and have attained knowledge in perfection, should have deigned to approve the humble work of an obscure woman! You have, however, not praised me but the Giver of the grace which works in me, by sending me your paternal congratulations and admitting that I possess some little knowledge of those arts the subtleties of which exceed the grasp of my woman’s mind. Until I showed my work to you I had not dared to let anyone see it except my intimate companions. I came near abandoning this form of writing altogether, for if there were few to whom I could submit my compositions at all there were fewer still who could point out what needed correction and encourage me to go on. But now, reassured by your verdict (is it not said that the testimony of three witnesses is “equivalent to the truth”?), I feel that I have enough confidence to apply myself to writing, if God grants me the power, and that I need not fear the criticism of the learned whoever they may be. Still, I am torn by conflicting feelings. I rejoice from the depths of my soul that the God through Whose grace alone I am what I am should be praised in me, but I am afraid of being thought greater than I am. I know that it is as wrong to deny a divine gift as to pretend falsely that we have received it. So I will not deny that through the grace of the Creator I have acquired some knowledge of the arts. He has given me the ability to learn﻿—I am a teachable creature﻿—yet of myself I should know nothing. He has given me a perspicacious mind, but one that lies fallow and idle when it is not cultivated. That my natural gifts might not be made void by negligence I have been at pains, whenever I have been able to pick up some threads and scraps torn from the old mantle of philosophy, to weave them into the stuff of my own book, in the hope that my lowly ignorant effort may gain more acceptance through the introduction of something of a nobler strain, and that the Creator of genius may be the more honoured since it is generally believed that a woman’s intelligence is slower. Such has been my motive in writing, the sole reason for the sweat and fatigue which my labours have cost me. At least I do not pretend to have knowledge where I am ignorant. On the contrary, my best claim to indulgence is that I know how much I do not know.
 
-===Original===
-9. When *Paphnutius* was acted, the dialogue of the “disciples” was allotted to several different actors, with the interesting result that some definite characters emerged. ↩︎
+Impelled by your kindly interest and your express wish I come, bowing low like a reed, to submit this little work to your judgment. I wrote it indeed with that idea in my mind, although doubt as to its merits has made me withhold it until now. I hope you will revise it with the same careful attention that you would give to a work of your own, and that when you have succeeded in bringing it up to the proper standard you will return it to me, that I may learn what are its worst faults.
 
 ===Chinese===
-9. 《帕夫努提乌斯》上演时，「众门徒」的对白分派给了数位不同的演员，结果颇有意味：几个轮廓分明的人物竟由此浮现出来。 ↩︎
+诸君的谦抑，我赞誉不尽；诸君的仁厚与慈爱，我更无以为报。你们自最精深的哲学研究中受教养，学识臻于至境，竟肯垂青一个无名女子的卑微之作，思之何胜感荷！然而，诸君所称赞的并非我，而是那在我身上运行之恩宠的赐予者：你们赐我慈父般的嘉勉，承认我对那些技艺略有所知——尽管其精微之处本非我这女子的心智所能尽窥。在将作品呈送诸君之前，除几位亲密的同伴外，我不敢让任何人过目。我一度几乎要彻底放弃这种写作；因为肯于接纳我文稿的人本已寥寥，能指出何处须加订正、并勉励我继续写下去的人，更是少之又少。而如今，得了诸君的裁断（岂不闻三人之见证即「等同于真实」么？），我便安心了：倘若天主赐我力量，我自信可以专志写作，且无论博学者为谁人，都不必畏惧他们的批评。然而，我心中仍被相互冲突的情感撕扯着。我自灵魂深处欢喜，因为那唯凭其恩宠我才得成为我的天主，在我身上受了颂赞；可我又惧怕被人估量得高于我的实际。我知道，妄称已受天赐与谎称未受天赐，其罪相当——否认一项神性恩赐之错，正如谎称自己已领受此项恩赐之错。所以我不否认：托造物主之恩，我确曾习得一些技艺知识。祂赐我可教之性——我本是可教的受造物——但凭我自己，本一无所知。祂赐我敏锐的心智，但这心智不经耕耘，便只能休耕闲置。为了不让疏懒废掉我的天资，我一有机会拾得几缕从哲学古袍上撕下的线头与碎布，便不辞辛苦地将它们织入我自己这本书的质料之中；我盼着我这卑微无知的努力，或因掺入几分更高贵的质素而多得几分接纳；也盼着天才的造物主因之更受尊荣——既然世人普遍认为，女子的智力较为迟缓。这便是我写作的动机，也是我的劳作使我流汗受累的唯一缘由。至少，在我不通之处，我不假装通晓。恰恰相反，我请求宽宥的最有力理由，正是我知道自己何其无知。
 
-===Original===
-10. It has been my duty to preserve this rather tiresome numerical discourse, which no doubt Roswitha introduced to impress the “learned men” to whom she submitted her work, because it throws an interesting light on the studies pursued in such a monastery as Gandersheim in the 10th century. Equivalent modern English terms have been employed where the original, by change of usage, has become misleading. For example, “divisor” and “quotient” have been substituted for “denomination” and “quantity.” ↩︎
-
-===Chinese===
-10. 保留这段相当累赘的数理议论，是我的职责所在；罗斯维塔写入它，无疑是为了折服她呈送作品的那些「博学之士」，而这段文字恰好生动地映照出 10 世纪甘德斯海姆这类修道院中所研习的学问。凡因用法变迁而已致误解的原始用语，均已改用意义相当的现代英语术语；例如以「divisor」（除数）与「quotient」（商）替换了「denomination」与「quantity」。 ↩︎
+为诸君的仁厚关切与明言愿望所促，我如芦苇般深深俯首，将这小小的作品呈交诸君裁夺。我写作时心中确实怀着此念，只是对其价值的疑虑，使我一直扣留至今。我冀望诸君以对待自己著作的那份细心来审订它；待诸君将它修润到应有的水准之后，再将它归还于我，好让我得知它最严重的缺陷何在。
 
 ## Gallicanus / 加利卡努斯
 
@@ -6400,61 +2478,3947 @@ Praise to the Eternal King Who covers His servants with such glory! Not only do 
 泰伦提亚努斯
 赞美那以如此荣耀覆盖祂仆人的永恒之王！不仅他们的灵魂在天上欢喜，就在坟墓深处，他们无生命的骸骨也行出惊人的奇迹，见证他们的圣洁，并见证我们那活着掌权的主耶稣基督的恩典！
 
-## Introduction / 导言
+## Dulcitius / 杜尔基提乌斯
+
+### Argument / 剧情梗概
 
 ===Original===
-By His Eminence Cardinal Gasquet
+The martyrdom of the holy virgins Agape, Chionia, and Irena. The Governor Dulcitius seeks them out in the silence of the night with criminal intent, but hardly has he entered their dwelling than he becomes the victim of a delusion, under which he mistakes for the objects of his passion the saucepans and frying-pans in the kitchen. These he embraces and covers with kisses until his face and clothes are black with soot and dirt. Later, by order of Diocletian, he hands the maidens over to the care of Sisinnius, who is charged with their punishment. Sisinnius in his turn is made the sport of the most strange delusions, but at length succeeds in getting Agape and Chionia burnt, and Irena shot to death with arrows.
 
 ===Chinese===
-加斯奎特枢机主教（His Eminence Cardinal Gasquet）撰
+圣洁童女阿加佩（Agape）、希奥尼娅（Chionia）与伊雷娜（Irena）的殉道。总督杜尔基提乌斯（Dulcitius）趁夜深人静、心怀邪念前来寻访她们，不料刚一踏进她们的居所，便成了错觉的牺牲品——在错觉之中，他把厨房里的炖锅与平底锅当成了泄欲的对象。他对它们又搂又亲，直到脸和衣服全被煤烟污垢染黑。其后，他奉戴克里先（Diocletian）之命，把少女们移交给受命惩处她们的西西尼乌斯（Sisinnius）。西西尼乌斯又轮到自己被种种怪异的错觉所戏弄，但终究还是把阿加佩与希奥尼娅烧死，把伊雷娜乱箭射杀。
+
+### Characters / 人物
 
 ===Original===
-Whatever may be thought of the precise merits of these six short dramas, now translated into English for the first time,1 it will be conceded that a collection of plays bearing the date of the 10th century, authenticated as the work of a woman, and a nun, is a remarkable phenomenon, interesting to students of monasticism and of the drama alike.
-
-At one time, it is interesting to note, it was suggested that the author of these dramas was an Englishwoman. In fact, the English scholar, Laurence Humfrey, who first introduced them to notice in this country, endeavoured to prove that Roswitha was no other than St. Hilda of Northumbria. His theory cannot, of course, be maintained; but the very anxiety shown to identify this talented poetess and dramatist as a native of this country is evidence of the high estimation in which her compositions were held in the 16th century, the time when Laurence Humfrey, an exile from England for his religion, learnt to know them in Germany. It is now an established fact that the plays are the work of a Benedictine nun of Gandersheim, in Saxony, and their merits certainly justify her biographer’s exclamation: “Rara avis in Saxonia visa est.”
-
-It used to be assumed that between the 6th and the 12th century all dramatic representations ceased, but each of these centuries when patiently searched has yielded some dramatic texts. The feudal period, reckoned the most barbarous, and Germania, set down then, as later in history, as the least civilized of countries, have produced the most considerable and least imperfect of these texts in the plays of Hrotsuitha, or Roswitha, a nun of the Order of St. Benedict, who spent her religious life in the Convent of Gandersheim.
+- The Emperor Diocletian
+- Agape
+- Chionia
+- Irena
+- Dulcitius, governor of Thessalonica.
+- Soldiers
+- Sisinnius
+- Wife to Dulcitius
+- Ushers of the Imperial Palace
+- Ladies-in-Waiting on the Wife of Dulcitius
 
 ===Chinese===
-无论人们对这六部短剧的确切价值作何评判——它们此刻是首次被译成英文1——有一点当为世人所公认：一批署着 10 世纪年月的剧作，经确证出自一位女性、而且是一位修女之手，实乃一种非凡的现象，无论研究隐修制度的研究者还是研究戏剧的研究者，都会对之深感兴趣。
+- 皇帝戴克里先
+- 阿加佩
+- 希奥尼娅
+- 伊雷娜
+- 杜尔基提乌斯，塞萨洛尼基（Thessalonica）总督
+- 士兵们
+- 西西尼乌斯
+- 杜尔基提乌斯之妻
+- 皇宫司阍
+- 杜尔基提乌斯夫人的宫廷女侍
 
-说来有趣，曾有一度，有人提出这些剧作的作者是一位英国女子。事实上，最早使它们在英国受到注意的英国学者劳伦斯·汉弗莱，就曾力图证明罗斯维塔不是别人，正是诺森布里亚的圣希尔达。他的说法当然站不住脚；然而，人们如此急切地想把这位才华横溢的女诗人、女剧作家认作本国之人，这件事本身就证明：在 16 世纪，她的作品备受推崇——正是在那个世纪，劳伦斯·汉弗莱因宗教信仰流亡异国，在德意志得识这些作品。如今已是确定无疑的事实：这些剧本出自萨克森甘德斯海姆的一位本笃会修女之手，而它们的优点也确实当得起她的传记作者那声赞叹：「Rara avis in Saxonia visa est」（萨克森大地上惊现一只珍禽）。
+### Dulcitius / 杜尔基提乌斯
 
-人们过去一向认定，从 6 世纪到 12 世纪，一切戏剧演出俱已断绝；然而只要耐心搜求，这些世纪中的每一个都交出过若干戏剧文本。封建时代被目为最野蛮的时代，日耳曼尼亚在当时——一如后世史册所载——被贬为最不开化的国度；然而恰恰是它们，产出了这批文本中最可观、最少残缺的作品，即罗斯维塔（Hrotsuitha，或作 Roswitha）的剧作——她是圣本笃会的一位修女，在甘德斯海姆修女院度过了她的修道生涯。
+#### Scene I / 第一场
 
 ===Original===
-There is a marked difference between her plays and such dramas as *The Mystery of the Wise and Foolish Virgins*, which is little more than an amplification of the sequence of the liturgy. We find here an author familiar not only with the Scriptures, the works of the Fathers of the Church, of the hagiographers, and of the Christian philosophers, but with Plautus, Terence, Horace, Virgil, and Ovid﻿—an author who, on her own confession, took the theatre of Terence as her model.
+Diocletian
+The pure and famous race to which you belong and your own rare beauty make it fitting that you should be wedded to the highest in our court. Thus we decree, making the condition that you first promise to deny your Christ and sacrifice to the gods.
 
-The Abbey of Gandersheim, where these plays were written, was founded about the year 850 by Ludolph, Duke of Saxony, at the request of his wife Oda, a Frankish princess. Although these were what men call “the dark ages,” the darkness was comparative. The Saxon court at this time was enlightened, and the Abbeys of Saxony, notably that of Corbei, were centres of learning and civilization. Gandersheim was one of the “free abbeys,” that is to say its Abbess held it direct from the King. Her rights of overlordship extended for many miles; she had her own law courts, and sent her men-at-arms into the field. In fact, she enjoyed the usual privileges and undertook the usual responsibilities of a feudal baron, and as such had the right to a seat in the Imperial Diet. Coins are extant, struck by the Abbesses of Gandersheim, whose portraits they bear.
+Agape
+We beg you not to concern yourself about us, and it is useless to make preparations for our marriage. Nothing can make us deny that Name which all should confess, or let our purity be stained.
 
-During the 10th and 11th centuries these Abbesses were drawn chiefly from the royal house of Saxony, which had been raised to the dignity of the Imperial throne of Germania. Leuckfeld, in his voluminous history of Gandersheim, quotes a contemporary chronicler who praises the royal nuns for keeping all luxury and state out of the life of the community, and for observing the Rule of St. Benedict strictly. “They were forbidden,” says the chronicler, “to eat away from the common table at the appointed times, except in case of sickness. They slept together, and came together to celebrate the canonical hours. And they set to work together whenever work had to be done.” The Abbess who ruled the community in Roswitha’s time was Gerberg, or Gerberga, a niece of the Emperor Otho I. Gerberg was a good classical scholar, and Roswitha tells us, in one of the introductory prefaces with which, fortunately for posterity, her works are freely sprinkled, how much she owed to the tuition of this Abbess, “younger in years than I, but far older in learning.”
+Diocletian
+What does this madness mean?
+
+Agape
+What sign of madness do you see in us?
+
+Diocletian
+It is clear enough.
+
+Agape
+In what way are we mad?
 
 ===Chinese===
-她的剧本与《聪明童女与愚拙童女神秘剧》（The Mystery of the Wise and Foolish Virgins）一类戏剧判然有别——后者不过是礼拜仪式序列的铺陈扩充罢了。我们在她这里看到的是这样一位作者：不仅谙熟圣经、教父著作、圣徒传记作家与基督教哲学家们的作品，而且熟稔普劳图斯、泰伦提乌斯、贺拉斯、维吉尔与奥维德——而且，照她自己的招认，她正是以泰伦提乌斯的戏剧为自己的范本。
+戴克里先
+你们出身高贵显赫的门第，加上自身罕见的姿容，理应婚配我朝中最尊贵之人。朕如此裁断，但有一个条件：你们须先允诺背弃你们的基督，向诸神献祭。
 
-这些剧本的诞生地甘德斯海姆修道院，约于 850 年由萨克森公爵卢道夫应其妻、法兰克公主奥达之请而创建。虽然那时正值世人所谓的「黑暗时代」，但这黑暗只是相对而言。当时的萨克森宫廷开明有识，萨克森诸修道院——尤其是科尔维修道院——皆是学问与文明的中心。甘德斯海姆是「自由修道院」之一，也就是说，其院长修女直辖于国王。她的领主权力延绵数里；她有自己的法庭，也遣自己的武装扈从上阵。事实上，她享有封建男爵惯常享有的种种特权，也承担封建男爵惯常承担的种种义务，并且凭此身份享有帝国议会的席位。甘德斯海姆历代院长修女打铸的钱币至今犹存，币上还带着她们的肖像。
+阿加佩
+恳请陛下不必为我们费心，为我们的婚事做准备也是徒劳。没有什么能叫我们否认那万人皆当承认的圣名，也没有什么能容我们的贞洁蒙受玷污。
 
-在 10 与 11 世纪，这些院长修女主要出自萨克森王族——彼时这一王族已登上日耳曼尼亚帝位的尊荣。洛伊克费尔德在其卷帙浩繁的甘德斯海姆史中，引述了一位同时代编年史家的话，赞扬这些王室修女将一切奢华与排场摈于修会生活之外，并严格遵守圣本笃会规。编年史家写道：「除患病外，她们不得在规定时刻离开公共餐桌另行进食。她们同寝共息，同聚诵念时辰日课；凡有工役，便一同劳作。」罗斯维塔时代治理这座修女院的院长，是格贝格，或作格贝加（Gerberga），皇帝奥托一世之侄女。格贝格是一位造诣颇深的古典学者。罗斯维塔的作品里点缀着大量序引文字——这是后世之大幸——她在其中一篇里告诉我们，她从这位院长的教诲中受益何其之多：她「年纪比我轻，学问却远比我长」。
+戴克里先
+这疯狂是何意思？
+
+阿加佩
+陛下在我们身上看出什么疯狂的迹象？
+
+戴克里先
+再清楚不过。
+
+阿加佩
+我们如何疯狂了？
 
 ===Original===
-It is from such sentences as this that we are able to gain a little information about Roswitha’s life. Her mention of certain historical events and personages proves that she was born after the year 912 and before the year 940 (the known date of Gerberg’s birth). She seems to have entered the religious life at Gandersheim when she was about twenty-three years old. She tells us nothing about her antecedents, but as Gandersheim was an exclusive house we may assume that she was of gentle birth. What education or experience of the world she had had before she became a nun is a matter of guesswork.
+Diocletian
+Is it not madness to give up practising an ancient religion and run after this silly new Christian superstition?
 
-Roswitha wrote in Latin, the only language used in the 10th century in the West for literary composition. Conrad Celtes, the well-known humanist, discovered the manuscript, the writing of which cannot be earlier than the 9th, or later than the 10th century, in the library of the Benedictine monastery of St. Emmeran, Ratisbon, in the last days of the 15th century. In the year 1501 it was printed. This first edition has an interesting frontispiece representing the nun poet and dramatist presenting her works to the Emperor Otho II, in the presence of her Abbess Gerberg, who wears the crown of a “Fürstabtin.” This and the other plates illustrating incidents in the plays have been attributed to both Dürer and Cranach, but they are not signed. Another edition, that of Schurzfleisch, in nearly all respects a reprint of the first, was issued in 1707, augmented with biographical and philological notes. The text given in the Latin Patrology (Migne, Tomus 137) is taken from the Schurzfleisch edition. More valuable to the student is Magnin’s edition. The French commentator collated the Celtes and Schurzfleisch texts with the original manuscript, which in 1803 had been moved from St. Emmeran to the Munich library, and found one or two readings preferable to those of Celtes. Magnin also restored some stage directions omitted by Celtes, one of which, in the eighth scene of *Callimachus*, affords, as the English translator notes, valuable evidence that the play was acted, or at least intended for representation.
+Agape
+You are bold to slander the majesty of Almighty God. It is dangerous.
 
-The original manuscript is divided into three parts. The first contains eight poems or metrical legends of the Saints in which reliable authorities are carefully followed, much skill being shown, however, in the arrangement of the material and in the handling of the “leonine hexameter.” The second part consists of the six plays here given in English; the third, of a long unfinished poem called “Panegyric of the Othos.” Celtes changed the order, which is to be regretted, as it is obviously chronological. Roswitha’s preface to Part III shows more confidence than the preface to the plays, and very much more than the diffident preface to the poems. One of these poems, “Passio Sancti Pelagii,” once enjoyed a very high reputation, and is often quoted by Spanish and Portuguese hagiographers. The Bollandists print it entire in the *Acta Sanctorum*. It has another interest in that Roswitha tells us that she obtained her facts from a witness of the saint’s martyrdom.
+Diocletian
+Dangerous? To whom?
+
+Agape
+To you, and to the state you rule.
+
+Diocletian
+The girl raves. Take her away.
+
+Chionia
+My sister does not rave. She is right.
 
 ===Chinese===
-正是从这样的语句里，我们才得以获知一点关于罗斯维塔生平的讯息。她提及的某些史事与人物证明，她生于 912 年之后、940 年（格贝格已知的生年）之前。她似乎是在二十三岁上下进入甘德斯海姆开始修道生活的。对于自己的家世，她只字未提；不过，既然甘德斯海姆是一所门第森严的修女院，我们不妨推断她出身于高贵门第。至于她在成为修女之前受过什么教育、有过怎样的阅历，那就只能凭人猜度了。
+戴克里先
+抛弃世代奉行的古老宗教，去追逐这愚妄的新兴基督徒迷信，难道不是疯狂吗？
 
-罗斯维塔以拉丁文写作——在 10 世纪的西方，这是文学创作所用的唯一语言。15 世纪末，知名人文主义者康拉德·策尔蒂斯在雷根斯堡圣埃默兰本笃会修道院的藏书室里发现了这部手稿；其抄写年代不会早于 9 世纪，也不会晚于 10 世纪。1501 年，它付梓刊行。这第一版有一帧饶有趣味的卷首插画，画中这位修女诗人兼剧作家正将作品呈献给皇帝奥托二世，她的院长格贝格侍立一旁，头戴「帝国女院长」（Fürstabtin）之冠。这一幅以及描绘剧中情事的其余诸图，曾被归于丢勒与克拉纳赫两人名下，但均无签名。另一种版本，即舒尔茨弗莱施版，于 1707 年问世，几乎在所有方面都是第一版的重印，只是增补了传记与语文学的注释。《拉丁教父文集》（米涅，第 137 卷）所载文本即取自舒尔茨弗莱施版。对研究者更有价值的是马尼南的版本。这位法国评注家将策尔蒂斯本与舒尔茨弗莱施本同原始手稿进行了校勘——那部手稿已于 1803 年从圣埃默兰移藏慕尼黑图书馆——并发现一两处读法优于策尔蒂斯本。马尼南还恢复了若干被策尔蒂斯略去的舞台提示，其中《卡利马科斯》第八场的一条，恰如英译者所指出的，提供了宝贵的证据，证明该剧曾上演过，或至少是打算演出的。
+阿加佩
+你胆敢诽谤全能上帝的威严，这是危险的。
 
-原始手稿分为三个部分。第一部分收诗八首，即圣徒的韵体传奇，其中小心翼翼地依循可靠的权威史料，但在材料的布局与「列奥尼体六音步」（leonine hexameter）的驾驭上，颇见功力。第二部分即此处译为英文的六部剧作；第三部分是一首未完成的长诗，题为《奥托诸帝颂》（Panegyric of the Othos）。策尔蒂斯变更了原有的顺序，这是很可惋惜的，因为那顺序显然是按年代先后编排的。罗斯维塔为第三部分所写的序言，比剧作的序言显出更多的自信，更远远胜过那篇怯生生的小诗序言。这些诗中有一首《圣佩拉吉乌斯受难记》（Passio Sancti Pelagii），一度享有极高的声誉，西班牙与葡萄牙的圣徒传记作家常加征引。博兰德学会将全文收入《圣徒行传》（Acta Sanctorum）刊行。它还有另一重意味：罗斯维塔告诉我们，她的事实材料得自这位圣徒殉道的目击者。
+戴克里先
+危险？对谁？
+
+阿加佩
+对你，对你统治的国家。
+
+戴克里先
+这女子在说呓语。把她带下去。
+
+希奥尼娅
+我姐姐没有说呓语。她说得对。
 
 ===Original===
-Although Roswitha claims Terence as her master in the art of playwriting, it cannot be said that she imitates him closely. When *Paphnutius* was acted in London in 1914 the dramatic critic of *The Times* was justified from one point of view in asserting that Roswitha’s style is “not in the least Terentian.” For one thing she is quite indifferent to the “unities,” and transports us from place to place with bewildering abruptness. Her relation to Terence, as she herself insists, is one of moral contrasts rather than of literary parallels. The “situation” in Terence’s comedies almost invariably turns on the frailty of women; in Roswitha’s plays as invariably on their heroic adherence to chastity. Although considerable variety is shown in the treatment of each story, the motive is always the same﻿—to glorify uncompromising fidelity to the vow of virginity. This nun dramatist deals courageously, but, it must be added, delicately, when it is remembered that she lived in an age when even the best educated were neither fastidious nor restrained in manners or conversation, with the temptations which her characters overcome. The preface to her plays shows that it was not without some qualms of conscience that she wrote of things “which should not even be named among us.” But the purity of her intentions, which was obviously recognized by her religious superiors, should induce the most prudish reader to refrain from charges of impropriety. With all their shortcomings, Roswitha’s works have a claim to an eminent place in medieval literature, and do honour to her sex, to the age in which she lived, and to the vocation which she followed.
+Diocletian
+This maenad seems even more violent than the other! Remove her also from our presence, and we will question the third.
+
+Irena
+You will find her as rebellious and as determined to resist.
+
+Diocletian
+Irena, you are the youngest in years. Show yourself the oldest in dignity.
+
+Irena
+Pray tell me how.
+
+Diocletian
+Bow your head to the gods, and set an example to your sisters. It may rebuke and save them.
+
+Irena
+Let those who wish to provoke the wrath of the Most High prostrate themselves before idols! I will not dishonour this head which has been anointed with heavenly oil by abasing it at the feet of images.
 
 ===Chinese===
-罗斯维塔虽奉泰伦提乌斯为编剧艺术之师，却不能说她亦步亦趋地模仿他。1914 年《帕夫努提乌斯》在伦敦上演时，《泰晤士报》的戏剧评论家断言罗斯维塔的风格「丝毫没有泰伦提乌斯的气息」，从一个角度看，这话并非无据。其一，她对「三一律」全然无所顾惜，带我们辗转于一个个地点之间，其仓促突兀令人目眩。她与泰伦提乌斯的关系，正如她自己坚称的，是道德上的对照，而非文学上的因袭。泰伦提乌斯喜剧中的「关目」几乎无一不以女子的脆弱为枢轴；罗斯维塔剧中的关目则无一不以女子对贞洁的英勇坚守为枢轴。各剧的情节处理虽变化多端，动机却始终如一——颂扬对守贞誓言毫不妥协的忠诚。这位修女剧作家勇敢地处理她的角色所战胜的种种诱惑，但必须补充一句：她处理得极有分寸——要记得，她生活的那个时代，连教养最好的人士在举止谈吐上也谈不上讲究与克制。她的剧作序言表明，她提笔写那些「在我们中间连提都不该提」的事情时，并非全无良知的忐忑。然而她动机的纯洁——这一点显然得到了她修道长上的认可——当能令最为拘谨的读者也不再指其失当。纵有种种缺憾，罗斯维塔的作品在中世纪文学中理应占有一个显赫的位置，并为她的性别、为她所处的时代、为她所奉的圣召增光。
+戴克里先
+这个酒神狂女似乎比刚才那个还要凶悍！把她也带下去，朕来盘问第三个。
+
+伊雷娜
+你们会发现她同样桀骜，同样决意抗拒。
+
+戴克里先
+伊雷娜，你年纪最幼，却要在尊严上显出最长。
+
+伊雷娜
+请教如何显法。
+
+戴克里先
+向诸神低头，为你的姐姐们做个榜样，或可惩戒她们，拯救她们。
+
+伊雷娜
+谁愿触怒至高者，谁就去向偶像俯伏！这头已蒙天上的膏油涂沐，我绝不容它在雕像脚下受辱。
+
+===Original===
+Diocletian
+The worship of the gods does not bring dishonour to those who practise it, but, on the contrary, the greatest honour.
+
+Irena
+What could be more shameful baseness, what baser shame, than to venerate slaves as if they were lords?
+
+Diocletian
+I do not ask you to worship slaves, but the gods of princes and the rulers of the earth.
+
+Irena
+A god who can be bought cheap in the marketplace, what is he but a slave?
+
+Diocletian
+Enough of this presumptuous chatter. The rack shall put an end to it!
+
+Irena
+That is what we desire. We ask nothing better than to suffer the most cruel tortures for the love of Christ.
+
+Diocletian
+Let these obstinate women who dare to defy our authority be laden with chains and thrown into a dungeon. Let them be examined by Governor Dulcitius.
+
+===Chinese===
+戴克里先
+敬拜诸神不会使敬拜者蒙羞，恰恰相反，会带来至高的荣耀。
+
+伊雷娜
+还有比把奴隶当作主子来敬奉更可耻的下贱、更下贱的可耻吗？
+
+戴克里先
+朕并非要你敬拜奴隶，而是要你敬拜君王之神、大地统治者之神。
+
+伊雷娜
+一个在市场上花贱价便能买到的神，不是奴隶又是什么？
+
+戴克里先
+住口，休得放肆饶舌。让拉肢刑架来终结这一切！
+
+伊雷娜
+那正是我们所愿。为了对基督的爱，纵受最残酷的酷刑，我们也别无所求。
+
+戴克里先
+将这些胆敢抗拒朕之威权的顽固女子戴上镣铐，投入地牢，交由总督杜尔基提乌斯审问。
+
+#### Scene II / 第二场
+
+===Original===
+Dulcitius
+Soldiers, produce your prisoners.
+
+Soldiers
+The ones you wanted to see are in there.
+
+Dulcitius
+Ye Gods, but these girls are beautiful! What grace, what charm!
+
+Soldiers
+Perfect!
+
+Dulcitius
+I am enraptured!
+
+Soldiers
+No wonder!
+
+===Chinese===
+杜尔基提乌斯
+士兵们，把囚犯带上来。
+
+士兵们
+您要见的人就在里面。
+
+杜尔基提乌斯
+诸位神明，这些姑娘真美啊！何等的风姿，何等的妩媚！
+
+士兵们
+美极了！
+
+杜尔基提乌斯
+我心醉神迷了！
+
+士兵们
+难怪！
+
+===Original===
+Dulcitius
+I’m in love! Do you think they will fall in love with me?
+
+Soldiers
+From what we know, you will have little success.
+
+Dulcitius
+Why?
+
+Soldiers
+Their faith is too strong.
+
+Dulcitius
+A few sweet words will work wonders!
+
+Soldiers
+They despise flattery.
+
+===Chinese===
+杜尔基提乌斯
+我恋爱了！你们说，她们会不会也爱上我？
+
+士兵们
+照我们所知，您难有胜算。
+
+杜尔基提乌斯
+为什么？
+
+士兵们
+她们的信仰太坚定了。
+
+杜尔基提乌斯
+几句甜言蜜语就会创造奇迹！
+
+士兵们
+她们瞧不上奉承。
+
+===Original===
+Dulcitius
+Then I shall woo in another fashion—with torture!
+
+Soldiers
+They would not care.
+
+Dulcitius
+What’s to be done, then?
+
+Soldiers
+That is for you to find out.
+
+Dulcitius
+Lock them in the inner room—the one leading out of the passage where the pots and pans are kept.
+
+Soldiers
+Why there?
+
+===Chinese===
+杜尔基提乌斯
+那我就换个方式求爱——用刑！
+
+士兵们
+她们不会在乎的。
+
+杜尔基提乌斯
+那可怎么办？
+
+士兵们
+那就得您自己去想法子了。
+
+杜尔基提乌斯
+把她们锁进里面的房间——就是那间由存放锅罐的过道进去的屋子。
+
+士兵们
+为什么锁那儿？
+
+===Original===
+Dulcitius
+I can visit them oftener.
+
+Soldiers
+It shall be done.
+
+===Chinese===
+杜尔基提乌斯
+我可以更常去探望她们。
+
+士兵们
+遵命。
+
+#### Scene III / 第三场
+
+===Original===
+Dulcitius
+What can the prisoners be doing at this hour of night?
+
+Soldiers
+They pass the time singing hymns.
+
+Dulcitius
+Let us approach.
+
+Soldiers
+Now you can hear their silver-sweet voices in the distance.
+
+Dulcitius
+Take your torches, and guard the doors. I will go in and enjoy myself in those lovely arms!
+
+Soldiers
+Enter. We will wait for you here.
+
+===Chinese===
+杜尔基提乌斯
+深夜此时，囚犯们在做什么呢？
+
+士兵们
+她们唱圣歌打发时光。
+
+杜尔基提乌斯
+我们走近些。
+
+士兵们
+现在您能听见她们银铃般的歌声从远处传来了。
+
+杜尔基提乌斯
+拿好火把，守住门。我要进去，在那可爱的臂弯里痛快一番！
+
+士兵们
+请进。我们在这里等您。
+
+#### Scene IV / 第四场
+
+===Original===
+Agape
+What noise is that outside the door?
+
+Irena
+It is that wretch Dulcitius.
+
+Chionia
+Now may God protect us!
+
+Agape
+Amen.
+
+Chionia
+There is more noise! It sounds like the clashing of pots and pans and fire-irons.
+
+===Chinese===
+阿加佩
+门外是什么声音？
+
+伊雷娜
+是那个恶棍杜尔基提乌斯。
+
+希奥尼娅
+愿上帝此刻保护我们！
+
+阿加佩
+阿们。
+
+希奥尼娅
+又有响动了！听着像是锅盆和火钳火棍相撞的声音。
+
+===Original===
+Irena
+I will go and look. Come quick and peep through the crack of the door!
+
+Agape
+What is it?
+
+Irena
+Oh, look! He must be out of his senses! I believe he thinks that he is kissing us.
+
+Agape
+What is he doing?
+
+Irena
+Now he presses the saucepans tenderly to his breast, now the kettles and frying-pans! He is kissing them hard!
+
+===Chinese===
+伊雷娜
+我去看看。快来，从门缝里偷看！
+
+阿加佩
+怎么回事？
+
+伊雷娜
+啊，快看！他准是失心疯了！我看他以为自己在亲吻我们呢。
+
+阿加佩
+他在做什么？
+
+伊雷娜
+这会儿他把炖锅温柔地搂在怀里，一会儿又是水壶和平底锅！他亲得可起劲了！
+
+===Original===
+Chionia
+How absurd!
+
+Irena
+His face, his hands, his clothes! They are all as black as soot. He looks like an Ethiope.
+
+Agape
+I am glad. His body should turn black—to match his soul, which is possessed of a devil.
+
+Irena
+Look! He is going now. Let us watch the soldiers and see what they do when he goes out.
+
+===Chinese===
+希奥尼娅
+太荒唐了！
+
+伊雷娜
+他的脸、他的手、他的衣裳！全都黑得像烟灰。他看上去活像个埃塞俄比亚人。
+
+阿加佩
+我很高兴。他的身体就该变黑——正配他那被魔鬼盘踞的灵魂。
+
+伊雷娜
+看！他要走了。咱们瞧瞧士兵们见他出来会怎样。
+
+#### Scene V / 第五场
+
+===Original===
+Soldiers
+What’s this? Either one possessed by the devil, or the devil himself. Let’s be off!
+
+Dulcitius
+Soldiers, soldiers! Why do you hurry away? Stay, wait! Light me to my house with your torches.
+
+Soldiers
+The voice is our master’s voice, but the face is a devil’s. Come, let’s take to our heels! This devil means us no good.
+
+Dulcitius
+I will hasten to the palace. I will tell the whole court how I have been insulted.
+
+===Chinese===
+士兵们
+这是什么？不是着魔的人，就是魔鬼本人。快跑吧！
+
+杜尔基提乌斯
+士兵们，士兵们！你们跑什么？站住，等等！替我打着火把，照我回家。
+
+士兵们
+声音是我们大人的声音，脸却是魔鬼的脸。快，咱们逃命吧！这魔鬼对我们不怀好意。
+
+杜尔基提乌斯
+我要赶紧到宫里去，向满朝上下诉说我是怎样受辱的。
+
+#### Scene VI / 第六场
+
+===Original===
+Dulcitius
+Ushers, admit me at once. I have important business with the Emperor.
+
+Ushers
+Who is this fearsome, horrid monster? Coming here in these filthy rags! Come, let us beat him and throw him down the steps. Stop him from coming further.
+
+Dulcitius
+Ye gods, what has happened to me? Am I not dressed in my best? Am I not clean and fine in my person? And yet everyone who meets me expresses disgust at the sight of me and treats me as if I were some foul monster! I will go to my wife. She will tell me the truth. But here she comes. Her looks are wild, her hair unbound, and all her household follow her weeping.
+
+===Chinese===
+杜尔基提乌斯
+司阍们，立刻放我进去。我有要事面奏皇帝。
+
+司阍们
+这骇人的怪物是谁？穿着这身破烂肮脏衣服就来了！来，咱们揍他一顿，把他扔下台阶，别让他再往前走。
+
+杜尔基提乌斯
+诸位神明啊，我这是怎么了？我难道不是盛装打扮？我难道不是仪表整洁光鲜？可每个遇见我的人都一脸厌恶，把我当成什么污秽的怪物！我去找我的妻子，她会告诉我真相。可她来了——她神色狂乱，头发散乱，全家人跟在她身后哭泣。
+
+#### Scene VII / 第七场
+
+===Original===
+Wife of Dulcitius
+My lord, my lord, what evil has come on you? Have you lost your reason, Dulcitius? Have the Christ-worshippers put a spell on you?
+
+Dulcitius
+Now at last I know! Those artful women have made an ass of me!
+
+Wife of Dulcitius
+What troubled me most, and made my heart ache, was that you should not know there was anything amiss with you.
+
+Dulcitius
+Those impudent wenches shall be stripped and exposed naked in public. They shall have a taste of the outrage to which I have been subjected!
+
+===Chinese===
+杜尔基提乌斯之妻
+老爷，老爷，您遭了什么邪了？您失了心智吗，杜尔基提乌斯？是那些拜基督的人对您施了咒吗？
+
+杜尔基提乌斯
+我总算明白了！那些刁滑的女人把我耍成了蠢驴！
+
+杜尔基提乌斯之妻
+最让我揪心、最让我心痛的，是你竟然不知道自己出了什么岔子。
+
+杜尔基提乌斯
+那些无耻的丫头要被剥光衣服，当众示众。让她们也尝尝我所受的这场羞辱！
+
+#### Scene VIII / 第八场
+
+===Original===
+Soldiers
+Here we are sweating like pigs and what’s the use? Their clothes cling to their bodies like their own skin. What’s more, our chief, who ordered us to strip them, sits there snoring, and there’s no way of waking him. We will go to the Emperor and tell him all that has passed.
+
+===Chinese===
+士兵们
+咱们累得像猪一样汗如雨下，可有什么用？她们的衣服紧贴在身上，就像她们自己的皮肤。再说，命令我们剥她们衣服的头儿，却坐在那儿打鼾，怎么也叫不醒。咱们去见皇帝，把经过的一切都禀告他。
+
+#### Scene IX / 第九场
+
+===Original===
+Diocletian
+I grieve to hear of the outrageous way in which the Governor Dulcitius has been insulted and hoaxed! But these girls shall not boast of having blasphemed our gods with impunity, or of having made a mock of those who worship them. I will entrust the execution of my vengeance to Count Sisinnius.
+
+===Chinese===
+戴克里先
+听闻总督杜尔基提乌斯遭受如此骇人的羞辱与戏弄，朕深感痛心！但这些女子亵渎我们的神明而妄图逍遥，又嘲弄敬拜诸神之人，绝不容她们夸口。朕将把复仇之事交由西西尼乌斯伯爵执行。
+
+#### Scene X / 第十场
+
+===Original===
+Sisinnius
+Soldiers, where are these impudent hussies who are to be put to the torture?
+
+Soldiers
+In there.
+
+Sisinnius
+Keep Irena back, and bring the others here.
+
+Soldiers
+Why is one to be treated differently?
+
+Sisinnius
+She is young, and besides she may be more easily influenced when not intimidated by her sisters.
+
+Soldiers
+That may be so.
+
+===Chinese===
+西西尼乌斯
+士兵们，那些要受刑的无耻丫头在哪儿？
+
+士兵们
+在里面。
+
+西西尼乌斯
+把伊雷娜留下，把另外两个带来。
+
+士兵们
+为什么一个要区别对待？
+
+西西尼乌斯
+她年纪小，再说，没有姐姐们给她撑胆，她更容易被说动。
+
+士兵们
+或许是吧。
+
+#### Scene XI / 第十一场
+
+===Original===
+Soldiers
+We have brought the girls you asked for.
+
+Sisinnius
+Agape, and you, Chionia, take my advice.
+
+Agape
+And if we do, what then?
+
+Sisinnius
+You will sacrifice to the gods.
+
+Agape
+We offer a perpetual sacrifice of praise to the true God, the eternal Father, to His Son, co-eternal, and to the Holy Ghost.
+
+===Chinese===
+士兵们
+您要的姑娘们带来了。
+
+西西尼乌斯
+阿加佩，还有你，希奥尼娅，听我一句劝。
+
+阿加佩
+听了又怎样？
+
+西西尼乌斯
+你们就向诸神献祭。
+
+阿加佩
+我们向真神、永恒的圣父、与他同恒的圣子、并圣灵，献上永不止息的赞美之祭。
+
+===Original===
+Sisinnius
+I do not speak of that sacrifice. That is prohibited on pain of the most severe penalties.
+
+Agape
+You have no power over us, and can never compel us to sacrifice to demons.
+
+Sisinnius
+Do not be obstinate. Sacrifice to the gods, or by order of the Emperor Diocletian I must put you to death.
+
+Chionia
+Your Emperor has ordered you to put us to death, and you must obey, as we scorn his decree. If you were to spare us out of pity, you also would die.
+
+===Chinese===
+西西尼乌斯
+我说的不是那种祭。那种祭已被严禁，违者严惩不贷。
+
+阿加佩
+你们辖制不了我们，永远不能强迫我们向魔鬼献祭。
+
+西西尼乌斯
+别顽固不化。向诸神献祭，否则我奉戴克里先皇帝之命，必须处死你们。
+
+希奥尼娅
+你的皇帝命你处死我们，你只得服从，正如我们蔑视他的敕令。你若因怜悯饶了我们，你自己也得死。
+
+===Original===
+Sisinnius
+Come, soldiers! Seize these blasphemers and fling them alive into the flames.
+
+Soldiers
+We will build a pyre at once. The fierceness of the fire will soon put an end to their insolence.
+
+Agape
+O Lord, we know Thy power! It would not be anything strange or new if the fire forgot its nature and obeyed Thee. But we are weary of this world, and we implore Thee to break the bonds that chain our souls, and to let our bodies be consumed that we may rejoice with Thee in heaven.
+
+Soldiers
+O wonderful, most wonderful! Their spirits have left their bodies, but there is no sign of any hurt. Neither their hair, nor their garments, much less their bodies, have been touched by the flames!
+
+Sisinnius
+Bring Irena here.
+
+Soldiers
+There she is.
+
+===Chinese===
+西西尼乌斯
+来人，士兵们！抓住这些亵渎者，把她们活生生扔进火里。
+
+士兵们
+我们马上架起柴堆。烈火很快就会终结她们的狂妄。
+
+阿加佩
+主啊，我们深知你的大能！火焰若忘记自己的本性而服从你，那并非什么奇事或新事。但我们已厌倦这尘世，恳求你斩断锁住我们灵魂的枷锁，让我们的身体被烧尽，使我们得以在天上与你同乐。
+
+士兵们
+啊，奇妙，太奇妙了！她们的灵魂已离开身体，却看不出丝毫损伤。她们的头发、衣裳无一被火焰所伤，更不必说身体了！
+
+西西尼乌斯
+把伊雷娜带来。
+
+士兵们
+她来了。
+
+#### Scene XII / 第十二场
+
+===Original===
+Sisinnius
+Irena, take warning from the fate of your sisters, and tremble, for if you follow their example you will perish.
+
+Irena
+I long to follow their example, and to die, that I may share their eternal joy.
+
+Sisinnius
+Yield, yield!
+
+Irena
+I will yield to no man who persuades me to sin.
+
+Sisinnius
+If you persist in your refusal, I shall not grant you a swift death. I shall eke it out and every day I shall increase and renew your torments.
+
+Irena
+The greater my pain, the greater my glory!
+
+===Chinese===
+西西尼乌斯
+伊雷娜，以你姐姐们的下场为戒，发抖吧，你若步她们的后尘，必将灭亡。
+
+伊雷娜
+我渴望步她们的后尘，渴望死去，好分享她们永恒的喜乐。
+
+西西尼乌斯
+屈服吧，屈服吧！
+
+伊雷娜
+谁劝我犯罪，我绝不向谁屈服。
+
+西西尼乌斯
+你若执意拒绝，我就不赐你速死。我要把死拉长，天天加重、翻新你的痛苦。
+
+伊雷娜
+我的痛苦越大，我的荣耀越大！
+
+===Original===
+Sisinnius
+You are not afraid of being tortured, I know, but I can use another means that will be abhorrent to you.
+
+Irena
+By Christ’s help I shall escape from all you can devise against me.
+
+Sisinnius
+I can send you to a house of ill-fame, where your body will be abominably defiled.
+
+Irena
+Better far that my body should suffer outrage than my soul.
+
+Sisinnius
+When you are dishonoured and forced to live among harlots, you can no longer be numbered among the virgins.
+
+Irena
+The wage of sin is death; the wage of suffering a crown. If the soul does not consent, there is not guilt.
+
+===Chinese===
+西西尼乌斯
+我知道你不怕受刑，但我还有别的手段，那是你所憎恶的。
+
+伊雷娜
+靠基督的帮助，你所能谋算的一切都害不了我。
+
+西西尼乌斯
+我可以把你送进妓院，让你的身体蒙受可憎的玷污。
+
+伊雷娜
+我的身体受辱，远胜于我的灵魂受辱。
+
+西西尼乌斯
+你一旦受了玷污，被迫生活在娼妓中间，就再不能算在童贞女之列了。
+
+伊雷娜
+罪的工价乃是死，受苦的工价乃是冠冕。灵魂若不同意，便没有罪过。
+
+===Original===
+Sisinnius
+In vain I try to spare her, and show pity to her youth!
+
+Soldiers
+We could have told you as much. She is not to be frightened, and nothing can make her worship the gods.
+
+Sisinnius
+I will show her no more mercy.
+
+Soldiers
+That is the only way to deal with her.
+
+Sisinnius
+Have no pity. Be rough with her, and drag her to the lowest brothel you can find.
+
+Irena
+They will never take me there.
+
+===Chinese===
+西西尼乌斯
+我想饶过她、怜惜她的青春，全是白费！
+
+士兵们
+这话我们本可早就告诉您。吓不倒她，也没有什么能让她敬拜诸神。
+
+西西尼乌斯
+我再不对她留情。
+
+士兵们
+对付她就该这样。
+
+西西尼乌斯
+不必留情。对她下手狠些，把她拖到你们能找到的最下等妓院去。
+
+伊雷娜
+他们永远别想把我带到那里。
+
+===Original===
+Sisinnius
+Indeed! What can prevent them?
+
+Irena
+The power that rules the world.
+
+Sisinnius
+We shall see.
+
+Irena
+Yes! Sooner than you will like!
+
+Sisinnius
+Soldiers, do not let the absurd prophecies of this woman interfere with your duty.
+
+Soldiers
+We are not likely to be frightened by a slip of a girl! We will carry out your orders at once.
+
+===Chinese===
+西西尼乌斯
+是吗！什么能拦住他们？
+
+伊雷娜
+那统管万有的权能。
+
+西西尼乌斯
+走着瞧。
+
+伊雷娜
+好！比你乐意的要快！
+
+西西尼乌斯
+士兵们，别让这女子的荒唐预言妨碍了你们的差事。
+
+士兵们
+咱们可不会被一个黄毛丫头吓住！我们立刻执行您的命令。
+
+#### Scene XIII / 第十三场
+
+===Original===
+Sisinnius
+Who are these men hurrying towards us? They cannot be the soldiers who took away Irena. Yet they resemble them. Yes, these are the men! Why have you returned so suddenly? Why are you panting for breath?
+
+Soldiers
+We ran back to find you.
+
+Sisinnius
+Where is the girl?
+
+Soldiers
+On the crest of the mountain.
+
+Sisinnius
+What mountain?
+
+Soldiers
+The mountain yonder, nearest this place.
+
+Sisinnius
+O fools, madmen! Have you lost your senses?
+
+Soldiers
+What’s the matter? Why do you look at us so threateningly, and speak with such anger?
+
+===Chinese===
+西西尼乌斯
+朝咱们跑来的这些人是谁？总不会是带走伊雷娜的那些士兵吧。可他们又很像。没错，正是他们！你们为什么突然回来了？为什么气喘吁吁？
+
+士兵们
+我们是跑回来找您的。
+
+西西尼乌斯
+那姑娘在哪儿？
+
+士兵们
+在山顶上。
+
+西西尼乌斯
+哪座山？
+
+士兵们
+就是那边那座，离这儿最近的山。
+
+西西尼乌斯
+啊，蠢货，疯子！你们失了魂吗？
+
+士兵们
+怎么了？您为什么这样凶地瞪着我们，这样怒气冲冲地说话？
+
+===Original===
+Sisinnius
+May the gods crush you with their thunder!
+
+Soldiers
+What have we done? How have we offended? We have only obeyed your orders.
+
+Sisinnius
+Fools! Did I not tell you to take this rebellious girl to a brothel?
+
+Soldiers
+That is so, but while we were on the way up came two young strangers and told us you had sent them to take Irena to the summit of the mountain.
+
+Sisinnius
+I learn this for the first time from you.
+
+Soldiers
+So we see.
+
+Sisinnius
+What were these strangers like?
+
+Soldiers
+They were gorgeously dressed and looked like people of rank.
+
+===Chinese===
+西西尼乌斯
+愿诸神用雷霆砸死你们！
+
+士兵们
+我们做错了什么？怎么冒犯了？我们不过是奉您的命令行事。
+
+西西尼乌斯
+蠢货！我不是吩咐你们把这忤逆的丫头送进妓院吗？
+
+士兵们
+是这样，可我们正走在路上，来了两个陌生的年轻人，说您派他们把伊雷娜带上山顶去。
+
+西西尼乌斯
+这事我还是头一回从你们嘴里听说。
+
+士兵们
+这我们看出来了。
+
+西西尼乌斯
+那两个生人什么样？
+
+士兵们
+他们衣着华贵，看着像有身份的人。
+
+===Original===
+Sisinnius
+Did you not follow them?
+
+Soldiers
+Yes, we followed them.
+
+Sisinnius
+What did they do?
+
+Soldiers
+They placed themselves one on each side of Irena, and told us to hasten and tell you what we had seen.
+
+Sisinnius
+Then there is nothing to do but for me to mount my horse and ride to the mountain to discover who has dared to play us this trick.
+
+Soldiers
+We will come too.
+
+===Chinese===
+西西尼乌斯
+你们没跟上他们？
+
+士兵们
+跟了，我们跟着他们。
+
+西西尼乌斯
+他们做了什么？
+
+士兵们
+他们一左一右站在伊雷娜身旁，叫我们赶紧回来把所见的一切告诉您。
+
+西西尼乌斯
+那我别无他法，只好上马赶往山去，看看到底是谁胆敢这样耍我们。
+
+士兵们
+我们也去。
+
+#### Scene XIV / 第十四场
+
+===Original===
+Sisinnius
+What has happened to me? These Christians have bewitched me. I wander blindly round this hill, and when I stumble on a path I can neither follow it nor return upon my steps.
+
+Soldiers
+We are all the sport of some strange enchantment. We are exhausted. If you let this madwoman live an hour longer it will be the death of us all.
+
+Sisinnius
+Take a bow one of you, bend it as far as you can, and loose a shaft that shall pierce this devilish witch.
+
+Soldiers
+That’s the way!
+
+===Chinese===
+西西尼乌斯
+我这是怎么了？这些基督徒对我施了魔法。我围着这山丘盲目打转，偶然撞上一条小径，却既走不下去，也退不回来。
+
+士兵们
+咱们全都被某种怪异的魔法捉弄着。咱们都累垮了。您若让这疯女人再多活一个时辰，咱们全都没命了。
+
+西西尼乌斯
+你们谁取一张弓来，尽力拉满，放一箭射穿这魔鬼般的巫女。
+
+士兵们
+这才对！
+
+===Original===
+Irena
+You wretched Sisinnius! Do you not blush for your shameful defeat? Are you not ashamed that you could not overcome the resolution of a little child without resorting to force of arms?
+
+Sisinnius
+I accept the shame gladly, since now I am sure of your death.
+
+Irena
+To me my death means joy, but to you calamity. For your cruelty you will be damned in Tartarus. But I shall receive the martyr’s palm, and, adorned with the crown of virginity, I shall enter the azure palace of the Eternal King, to Whom be glory and honour forever and ever!
+
+===Chinese===
+伊雷娜
+你这可悲的西西尼乌斯！你那可耻的败绩不叫你脸红吗？你竟无法制服一个小孩子的决心，非得诉诸兵刃，不觉得羞愧吗？
+
+西西尼乌斯
+这羞辱我乐于领受，因为如今你的死是确凿的了。
+
+伊雷娜
+我的死对我意味着喜乐，对你却是灾殃。你将因你的残忍被打入塔耳塔洛斯（Tartarus）受罚。而我将领受殉道者的棕榈枝，戴着童贞的冠冕，进入永恒之王的碧霄宫殿。愿荣耀与尊贵归于他，世世无穷！
+
+## Callimachus / 卡利马科斯
+
+### Argument / 剧情梗概
+
+===Original===
+The resurrection of Drusiana and Callimachus.
+Callimachus cherishes a guilty passion for Drusiana, not only while she is alive but after she has died in the Lord. He dies from the bite of a serpent, but, thanks to the prayers of Saint John the Apostle, he is restored to life, together with Drusiana, and is born again in Christ.
+
+===Chinese===
+德鲁西娅娜（Drusiana）与卡利马科斯（Callimachus）的复活。
+卡利马科斯对德鲁西娅娜怀着有罪的情欲，不仅在她生前，甚至在她安逝于主之后。他死于毒蛇之咬，但多亏使徒圣约翰的祈祷，他与德鲁西娅娜一同复生，在基督里重获新生。
+
+### Characters / 人物
+
+===Original===
+- Callimachus
+- Friends to Callimachus
+- Drusiana
+- Andronicus
+- Fortunatus
+- The Apostole John
+
+===Chinese===
+- 卡利马科斯
+- 卡利马科斯的朋友们
+- 德鲁西娅娜
+- 安德罗尼库斯（Andronicus）
+- 福尔图纳图斯（Fortunatus）
+- 使徒约翰（John）
+
+### Callimachus / 卡利马科斯
+
+#### Scene I / 第一场
+
+===Original===
+Callimachus
+My friends, a word with you.
+
+Friends
+We are at your service as long as you please.
+
+Callimachus
+I should prefer to speak with you apart from the crowd.
+
+Friends
+What pleases you, pleases us.
+
+Callimachus
+Then we will go to some quieter place where no one will interrupt us.
+
+Friends
+Just as you like.
+
+===Chinese===
+卡利马科斯
+朋友们，跟你们说句话。
+
+朋友们
+但凭吩咐，我们随时候命。
+
+卡利马科斯
+我想避开人群，同你们单独谈。
+
+朋友们
+你乐意的，我们也乐意。
+
+卡利马科斯
+那我们去个清静些的地方，没人打扰。
+
+朋友们
+悉听尊便。
+
+#### Scene II / 第二场
+
+===Original===
+Callimachus
+For a long time now I have been in great trouble. I hope that by confiding in you I shall find relief.
+
+Friends
+When a man tells his friends of his sufferings it is only fair that they should try to share them.
+
+Callimachus
+I would to heaven that you could lighten this load upon my heart!
+
+Friends
+Well, tell us precisely what is wrong. We will grieve with you, if we must. If not, we can do our best to distract your mind.
+
+Callimachus
+I love—
+
+Friends
+What do you love?
+
+Callimachus
+A thing of beauty, a thing of grace!
+
+===Chinese===
+卡利马科斯
+许久以来，我深陷苦恼。希望向你们倾吐之后，我能得到解脱。
+
+朋友们
+一个人向朋友诉说苦楚，朋友理当设法分担。
+
+卡利马科斯
+但愿你们真能卸下我心头的重负！
+
+朋友们
+那就把实情原原本本告诉我们。若是难免，我们与你同悲；若还来得及，我们尽力为你解忧。
+
+卡利马科斯
+我爱——
+
+朋友们
+你爱什么？
+
+卡利马科斯
+一件美的东西，一件优雅的东西！
+
+===Original===
+Friends
+That is too vague! How can we tell from this what is the object of your love?
+
+Callimachus
+Woman.
+
+Friends
+Ah, now you say “woman” we all understand!
+
+Callimachus
+By woman, I mean a woman.
+
+Friends
+Clearer still! But it is impossible to give an opinion on a subject until the subject is defined. So name the woman.
+
+Callimachus
+Drusiana.
+
+===Chinese===
+朋友们
+这太含糊了！这样我们怎么知道你爱的对象是什么？
+
+卡利马科斯
+女人。
+
+朋友们
+啊，你一说“女人”，我们全明白了！
+
+卡利马科斯
+我说女人，意思是某个女人。
+
+朋友们
+更清楚了！可事情不点明，就没法发表意见。说出她的名字吧。
+
+卡利马科斯
+德鲁西娅娜。
+
+===Original===
+Friends
+What? The wife of Prince Andronicus?
+
+Callimachus
+Yes.
+
+Friends
+Nothing can come of that. She has been baptized.
+
+Callimachus
+What do I care, if I can win her love?
+
+Friends
+You cannot.
+
+Callimachus
+What makes you say so?
+
+Friends
+You are crying for the moon.
+
+===Chinese===
+朋友们
+什么？亲王安德罗尼库斯的妻子？
+
+卡利马科斯
+是。
+
+朋友们
+那不会有结果的。她已受洗。
+
+卡利马科斯
+只要能赢得她的爱，我管那些做什么？
+
+朋友们
+你赢不了。
+
+卡利马科斯
+何出此言？
+
+朋友们
+你是在痴人说梦。
+
+===Original===
+Callimachus
+Am I the first to do so? Have I not the example of many others to encourage me?
+
+Friends
+Now listen. This woman you sigh for is a follower of the holy Apostle John, and has devoted herself entirely to God. They say she will not even go to the bed of Andronicus although he is a devout Christian. Is it likely that she will listen to you?
+
+Callimachus
+I came to you for consolation, and instead you drive me to despair!
+
+Friends
+We should be poor friends if we consoled and flattered you at the expense of the truth.
+
+===Chinese===
+卡利马科斯
+难道我是头一个？不是有许多先例给我打气吗？
+
+朋友们
+听着。你为之叹息的这个女人，是圣使徒约翰的追随者，已把自己全然献给上帝。据说连安德罗尼库斯的床她都不肯上，尽管他是虔诚的基督徒。她可能听你的吗？
+
+卡利马科斯
+我来求安慰，你们却把我往绝望里逼！
+
+朋友们
+若为了安慰奉承你而牺牲真相，那我们就不配为友了。
+
+===Original===
+Callimachus
+Since you refuse to advise me, I will go to her and pour out my soul in words that would melt a heart of stone!
+
+Friends
+Fool! It is hopeless!
+
+Callimachus
+I defy the stars!
+
+Friends
+We shall see.
+
+===Chinese===
+卡利马科斯
+既然你们不肯为我出主意，我就去找她，用能熔化顽石的话语倾吐我的灵魂！
+
+朋友们
+蠢货！没指望的！
+
+卡利马科斯
+我偏要逆着星命干！
+
+朋友们
+走着瞧。
+
+#### Scene III / 第三场
+
+===Original===
+Callimachus
+Drusiana, listen to me! Drusiana, my deepest heart’s love!
+
+Drusiana
+Your words amaze me, Callimachus. What can you want of me?
+
+Callimachus
+You are amazed?
+
+Drusiana
+I am astounded.
+
+Callimachus
+First I want to speak of love!
+
+Drusiana
+Love! What love?
+
+===Chinese===
+卡利马科斯
+德鲁西娅娜，听我说！德鲁西娅娜，我心底最深的爱！
+
+德鲁西娅娜
+你的话让我惊愕，卡利马科斯。你能要我什么呢？
+
+卡利马科斯
+你惊愕？
+
+德鲁西娅娜
+我骇然。
+
+卡利马科斯
+我要先谈谈爱！
+
+德鲁西娅娜
+爱！什么爱？
+
+===Original===
+Callimachus
+That love with which I love you above all created things.
+
+Drusiana
+Why should you love me? You are not of my kin. There is no legal bond between us.
+
+Callimachus
+It is your beauty.
+
+Drusiana
+My beauty?
+
+Callimachus
+Yes.
+
+Drusiana
+What is my beauty to you?
+
+===Chinese===
+卡利马科斯
+我以此爱爱你，胜过爱一切受造之物。
+
+德鲁西娅娜
+你为什么爱我？你非我亲族，我们之间没有法定姻缘。
+
+卡利马科斯
+是你的美貌。
+
+德鲁西娅娜
+我的美貌？
+
+卡利马科斯
+是。
+
+德鲁西娅娜
+我的美貌与你何干？
+
+===Original===
+Callimachus
+But little now—it is that which tortures me—but I hope that it may be much before long.
+
+Drusiana
+Not a word more. Leave me at once, for it is a sin to listen to you now that I understand your devilish meaning.
+
+Callimachus
+My Drusiana, do not kill me with your looks. Do not drive away one who worships you, but give back love for love.
+
+Drusiana
+Wicked, insidious words! They fall on deaf ears. Your love disgusts me. Understand I despise you!
+
+Callimachus
+You cannot make me angry, because I know that you would own my passion moves you if you were not ashamed.
+
+===Chinese===
+卡利马科斯
+眼下还只是些许——正是它折磨着我——但我希望不久它便会增多。
+
+德鲁西娅娜
+不许再说一个字。立刻离开我，如今我明白了你魔鬼般的用意，再听下去便是罪。
+
+卡利马科斯
+我的德鲁西娅娜，别用你的眼色杀了我。别赶走一个崇拜你的人，请以爱还爱。
+
+德鲁西娅娜
+邪恶、阴险的话！它们落进聋子的耳朵。你的爱令我憎恶。明白告诉你，我鄙夷你！
+
+卡利马科斯
+你激不起我的怒气，因为我知道，若不是羞怯作祟，你会承认我的激情打动了你。
+
+===Original===
+Drusiana
+It moves me to indignation, nothing else.
+
+Callimachus
+That feeling will not last.
+
+Drusiana
+I shall not change, be sure of that.
+
+Callimachus
+I would not be too sure.
+
+Drusiana
+You frantic, foolish man! Do not deceive yourself! Why delude yourself with vain hopes? What madness leads you to think that I shall yield? I have renounced even what is lawful—my husband’s bed!
+
+Callimachus
+I call heaven and earth to witness that if you do not yield I will never rest from the fight for you. I will be as cunning as the serpent. I will use all my skill and strength to trap you.
+
+===Chinese===
+德鲁西娅娜
+它打动我的是义愤，仅此而已。
+
+卡利马科斯
+那种感觉长不了。
+
+德鲁西娅娜
+我不会变，你放明白些。
+
+卡利马科斯
+我看未必。
+
+德鲁西娅娜
+你这狂乱愚蠢的人！别自欺了！何必用虚妄的希望迷惑自己？什么疯狂让你以为我会屈服？连合法的东西——我丈夫的床——我都弃绝了！
+
+卡利马科斯
+我请天地作证：你若不屈服，我为你而战绝不停歇。我要像蛇一样狡猾，用尽全部技巧与力量来诱捕你。
+
+#### Scene IV / 第四场
+
+===Original===
+Drusiana
+O Lord Jesus, what use is my vow of chastity? My beauty has all the same made this man love me. Pity my fears, O Lord. Pity the grief which has seized me. I know not what to do. If I tell anyone what has happened, there will be disorder in the city on my account; if I keep silence, only Thy grace can protect me from falling into the net spread for me. O Christ, take me to Thyself. Let me die swiftly. Save me from being the ruin of a soul!
+
+Andronicus
+Drusiana, Drusiana! Christ, what blow has fallen on me! Drusiana is dead. Run one of you and fetch the holy man John.
+
+===Chinese===
+德鲁西娅娜
+主耶稣啊，我的守贞之誓有什么用？我的美貌终究还是让这个男人爱上了我。主啊，怜悯我的恐惧，怜悯攫住我的忧苦。我不知所措。若把我遇到的事告诉旁人，城里将因我而起骚乱；若我保持沉默，唯有你的恩典能护佑我不落入为我张开的网。基督啊，接我到你那里去吧。让我速死。救我免于毁灭一个灵魂！
+
+安德罗尼库斯
+德鲁西娅娜，德鲁西娅娜！基督啊，何等打击落在我身上！德鲁西娅娜死了。你们谁快跑去把圣者约翰请来。
+
+#### Scene V / 第五场
+
+===Original===
+John
+Why do you weep, my son?
+
+Andronicus
+Oh, horrible! O Lord, that life should suddenly become so hateful!
+
+John
+What troubles you?
+
+Andronicus
+Drusiana, your disciple, Drusiana—
+
+John
+She has passed from the sight of men?
+
+Andronicus
+Yes. And I am desolate.
+
+John
+It is not right to mourn so bitterly for those whose souls we know rejoice in peace.
+
+===Chinese===
+约翰
+我儿，你为何哭泣？
+
+安德罗尼库斯
+啊，可怕！主啊，生命竟突然变得如此可憎！
+
+约翰
+什么事困扰你？
+
+安德罗尼库斯
+德鲁西娅娜，你的门徒，德鲁西娅娜——
+
+约翰
+她已从人眼前逝去了？
+
+安德罗尼库斯
+是。我孤苦无依了。
+
+约翰
+明知逝者的灵魂正安享平安，如此恸哭是不应当的。
+
+===Original===
+Andronicus
+God knows I do not doubt that her soul is in eternal joy, and that her incorrupt body will rise again. What grieves me so sorely is that in my presence just now she prayed for death. She begged she might die.
+
+John
+You know her reason?
+
+Andronicus
+I know it, and will tell you when I am less sick with grief.
+
+John
+Come. We must celebrate the funeral rites with proper ceremony.
+
+Andronicus
+There is a marble tomb near here in which the body shall be laid, and our steward Fortunatus shall guard her grave.
+
+John
+It is right that she should be interred with honour. God rest her soul in peace.
+
+===Chinese===
+安德罗尼库斯
+上帝明鉴，我不怀疑她的灵魂在永恒喜乐之中，她那不朽的身体必将复活。令我如此锥心的，是方才她当着我的面祈求死亡。她恳求让她死去。
+
+约翰
+你知道缘故吗？
+
+安德罗尼库斯
+我知道，等我悲痛稍缓再告诉你。
+
+约翰
+来吧。我们须以应有的仪轨举行葬礼。
+
+安德罗尼库斯
+附近有一座大理石墓，可将遗体安放其中，我们的管家福尔图纳图斯会看守她的坟墓。
+
+约翰
+她理应体面下葬。愿上帝使她的灵魂安息。
+
+#### Scene VI / 第六场
+
+===Original===
+Callimachus
+Fortunatus, Fortunatus, what is to become of me? Death itself cannot quench my love for Drusiana!
+
+Fortunatus
+Poor wretch!
+
+Callimachus
+I shall die if you do not help me.
+
+Fortunatus
+How can I help you?
+
+===Chinese===
+卡利马科斯
+福尔图纳图斯，福尔图纳图斯，我会落得什么下场？连死亡也无法熄灭我对德鲁西娅娜的爱！
+
+福尔图纳图斯
+可怜虫！
+
+卡利马科斯
+你不帮我，我就活不成了。
+
+福尔图纳图斯
+我怎么帮你？
+
+===Original===
+Callimachus
+In this. You can let me look on her, dead.
+
+Fortunatus
+Up to now the body is sound and whole, I reckon because it was not wasted with disease. As you know she was taken in a moment by a fever.
+
+Callimachus
+Oh, how happy I should be if I might see for myself.
+
+Fortunatus
+If you are willing to pay me well, you can do what you like.
+
+===Chinese===
+卡利马科斯
+就这样：你让我看她一眼，死了的她。
+
+福尔图纳图斯
+到现在遗体还完好无损，我想是因为没有疾病的损耗。你知道，她是一场热病瞬间夺去的。
+
+卡利马科斯
+啊，若能亲眼见到，我该多么幸福。
+
+福尔图纳图斯
+只要你肯出大价钱，想干什么都行。
+
+===Original===
+Callimachus
+Here, take all I have with me, and be sure that I will give you more, much more, later.
+
+Fortunatus
+Quick, then! We’ll go to the tomb.
+
+Callimachus
+You cannot go quickly enough for me.
+
+===Chinese===
+卡利马科斯
+拿着，我身上带的都给你，放心，日后我还会给你更多，多得多。
+
+福尔图纳图斯
+那就快点！我们去墓室。
+
+卡利马科斯
+再快也不嫌快。
+
+#### Scene VII / 第七场
+
+===Original===
+Fortunatus
+There lies the body. The face is not like the face of a corpse. The limbs show no sign of decay. You can take her to your heart.
+
+Callimachus
+O Drusiana, Drusiana, I worshipped you with my whole soul! I yearned from my very bowels to embrace you! And you repulsed me, and thwarted my desire. Now you are in my power, now I can wound you with my kisses, and pour out my love on you.
+
+Fortunatus
+Take care! A monstrous serpent! It is coming towards us!
+
+Callimachus
+A curse on me! And on you, Fortunatus, who led me on and urged me to this infamy. Wretch, may you die from the serpent’s bite! Terror and remorse are killing me.
+
+===Chinese===
+福尔图纳图斯
+遗体在那儿躺着。那脸不像死人的脸，四肢没有腐烂的迹象。你可以把她搂进怀里。
+
+卡利马科斯
+啊，德鲁西娅娜，德鲁西娅娜，我以整个灵魂崇拜你！我五内如焚地渴望拥抱你！你却拒绝我，挫败我的欲望。如今你在我掌中，如今我可以用亲吻刺伤你，把我的爱倾倒在你身上。
+
+福尔图纳图斯
+小心！一条巨蛇！它朝我们来了！
+
+卡利马科斯
+我遭了天谴！也咒你，福尔图纳图斯，是你引诱我、怂恿我干这桩丑事。恶棍，愿你死于蛇咬！恐惧和悔恨正在杀死我。
+
+#### Scene VIII / 第八场
+
+===Original===
+John
+Come, Andronicus, let us go to Drusiana’s tomb, and commend her soul to Christ in prayer.
+
+Andronicus
+It is like your holiness not to forget one who trusted in you.
+
+John
+Behold! The invisible God appears to us, made visible in the form of a beautiful youth.
+
+Andronicus
+*To the Spectators.* Tremble.8
+
+===Chinese===
+约翰
+来，安德罗尼库斯，我们去德鲁西娅娜的墓，以祈祷把她的灵魂托付给基督。
+
+安德罗尼库斯
+不忘怀信赖您的人，正见您的圣德。
+
+约翰
+看哪！那不可见的上帝向我们显现，取了一位俊美青年的可见形貌。
+
+安德罗尼库斯
+（对观众）战栗吧。8
+
+===Original===
+John
+Lord Jesus, why hast Thou deigned to manifest Thyself to Thy servants in this place?
+
+God
+To raise Drusiana from the dead, and with her him who lies outside her tomb, have I come, that in them My Name may be glorified.
+
+Andronicus
+How swiftly He was caught up again into heaven!
+
+John
+I cannot altogether understand what this means.
+
+Andronicus
+Let us go on to the tomb. It may be that there what is now obscure will become clear.
+
+===Chinese===
+约翰
+主耶稣，你为何屈尊在此地向你的仆人显现？
+
+上帝
+我来，是要使德鲁西娅娜从死里复活，并使躺在她墓外的那人一同复活，好让我的名在他们身上得荣耀。
+
+安德罗尼库斯
+他何等迅捷地又被接回天上！
+
+约翰
+我不能全然明白这是什么意思。
+
+安德罗尼库斯
+我们去墓那边吧。也许在那里，如今隐晦的事会变明朗。
+
+#### Scene IX / 第九场
+
+===Original===
+John
+In Christ’s name, what miracle is this? The sepulchre is open, and Drusiana’s body has been cast forth. And near it lie two other corpses enlaced in a serpent’s coils.
+
+Andronicus
+I begin to understand. This is Callimachus, who while he lived was consumed with an unholy passion for Drusiana. It troubled her greatly and her distress brought on a fever. She prayed that she might die.
+
+John
+Such was her love of chastity.
+
+Andronicus
+After her death the wretched man, crazed with love, and stung by the defeat of his wicked plan, was still more inflamed by desire.
+
+John
+Pitiable creature!
+
+Andronicus
+I have no doubt that he bribed this unworthy servant to give him the opportunity for committing a detestable crime.
+
+===Chinese===
+约翰
+凭基督之名，这是何等奇迹？墓穴敞开着，德鲁西娅娜的遗体被抛在外头。近旁还躺着两具尸体，缠在蛇的盘绕之中。
+
+安德罗尼库斯
+我开始明白了。这是卡利马科斯，生前对德鲁西娅娜怀着不圣洁的情欲，备受煎熬。这令她极为不安，忧苦引发了热病，她才祈求一死。
+
+约翰
+她对贞洁的爱竟至于此。
+
+安德罗尼库斯
+她死后，这可怜人爱得发狂，又因邪恶计划受挫而心痛如刺，欲火反而烧得更旺。
+
+约翰
+可悲的人！
+
+安德罗尼库斯
+我毫不怀疑，他买通了这不配称仆人的仆人，为他制造机会去犯那可憎的罪行。
+
+===Original===
+John
+It is not to be believed!
+
+Andronicus
+But death struck both of them down before the deed was accomplished.
+
+John
+They met their deserts.
+
+Andronicus
+What astonishes me most is that the Divine Voice should have promised the resurrection of him who planned the crime, and not of him who was only an accomplice. Maybe it is because the one, blinded by the passion of the flesh, knew not what he did, while the other sinned of deliberate malice.
+
+John
+With what wonderful exactness the Supreme Judge examines the deeds of men! How even the scales in which He weighs the merits of each individual man! None can understand, none explain. Human wisdom cannot grasp the subtlety of the divine judgment.
+
+Andronicus
+So we should be content to marvel at it, as it is not in our power to attain a precise knowledge of the causes of things.
+
+===Chinese===
+约翰
+令人难以置信！
+
+安德罗尼库斯
+但死亡在罪行得逞之前，就把两人双双击倒了。
+
+约翰
+他们罪有应得。
+
+安德罗尼库斯
+最让我惊异的是，那神圣之声应许复活的是主谋，而非仅是协从。也许是因为前者被肉欲蒙蔽，不知自己所为；后者却出于蓄意的恶意而犯罪。
+
+约翰
+至高的审判者查究人的行为，何等精审！他称量各人功过的天平，何等公平！无人能懂，无人能解。人的智慧测不透神圣审判的精微。
+
+安德罗尼库斯
+所以我们只应惊叹而已，因为究明事物的缘由，非我们力所能及。
+
+===Original===
+John
+Often the sequel teaches us to understand better.
+
+Andronicus
+Then, blessed John, do now what you were told to do. Raise Callimachus to life, and the knot of our perplexity may be untied.
+
+John
+First I must invoke the name of Christ to drive away the serpent. Then Callimachus shall be raised.
+
+Andronicus
+You are right; else the venom of the creature might do him fresh injury.
+
+John
+Hence, savage monster! Away from this man, for now he is to serve Christ.
+
+Andronicus
+Although the beast has no reason, it heeds your command.
+
+===Chinese===
+约翰
+后文常会教我们看得更明白。
+
+安德罗尼库斯
+那么，蒙福的约翰，请行那吩咐你行的事吧。叫卡利马科斯复活，我们困惑的死结或许就解开了。
+
+约翰
+我先须祈求基督之名驱走那蛇，然后卡利马科斯才能复活。
+
+安德罗尼库斯
+您说得对；否则那毒虫的毒液可能再伤着他。
+
+约翰
+去吧，凶残的怪物！离开这人，因为他如今要事奉基督了。
+
+安德罗尼库斯
+那野兽虽无理性，却听从了你的命令。
+
+===Original===
+John
+Not through my power, but through Christ’s, it obeys me.
+
+Andronicus
+Look! As swift as thought it has vanished!
+
+John
+O God, the world cannot contain nor the mind of man comprehend the wonders of Thy incalculable unity, Thou Who alone art what Thou art! O Thou Who by mingling different elements canst create man, and by separating those elements again canst dissolve him, grant that the spirit and the body of this Callimachus may be joined once more, and that he may rise again wholly as he was, so that all looking on him may praise Thee, Who alone canst work miracles!
+
+Andronicus
+Look! The breath of life stirs in him again, but he does not move.
+
+John
+Calhmachus! In the name of Christ, arise, and confess your sin! Do not keep back the smallest grain of the truth.
+
+===Chinese===
+约翰
+它服从我，不是凭我的能力，而是凭基督的。
+
+安德罗尼库斯
+看！它快如意念般消失了！
+
+约翰
+上帝啊，你那不可测度的独一体，其奇妙世界不能容纳，人心不能领悟，唯你是你所是！你混合诸元素而能造人，再分开诸元素而能消解人；求你使这卡利马科斯的灵魂与身体重新结合，使他完好如初地复活，叫一切看见他的人都赞美你，因唯你能行奇迹！
+
+安德罗尼库斯
+看！生命的气息又在他体内涌动，只是他还不动。
+
+约翰
+卡利马科斯！奉基督之名，起来，认你的罪！真理之事，一丝一毫也不许隐瞒。
+
+===Original===
+Callimachus
+I cannot deny that I came here for an evil purpose, but the pangs of love consumed me. I was beside myself.
+
+John
+What mad folly possessed you? That you should dare think of such a shameful outrage to the chaste dead!
+
+Callimachus
+Yes, I was mad; but this knave Fortunatus led me on.
+
+John
+And now, most miserable man, confess! Were you so vile as to do what you desired?
+
+Callimachus
+No! I could think of it, but I could not do it.
+
+John
+What prevented you?
+
+Callimachus
+I had hardly touched the lifeless body—I had hardly drawn aside the shroud, when that fellow there, who has been the spark to my fire, died from the serpent’s poison.
+
+Andronicus
+A good riddance!
+
+===Chinese===
+卡利马科斯
+我不能否认，我来此是为邪恶的目的，但爱的苦痛煎熬着我。我方寸大乱。
+
+约翰
+什么疯狂的愚妄迷住了你？你竟敢对贞洁的死者起这样可耻的恶念！
+
+卡利马科斯
+是，我是疯了；是这个恶棍福尔图纳图斯引诱的我。
+
+约翰
+如今，最不幸的人，招认吧！你竟卑劣到做出你想做的事了吗？
+
+卡利马科斯
+没有！我能想到，却做不出来。
+
+约翰
+是什么拦住了你？
+
+卡利马科斯
+我还没碰着那无生气的身体——还没掀开尸衣，那边那个家伙，我这场火的火星，就死于蛇毒了。
+
+安德罗尼库斯
+死得好！
+
+===Original===
+Callimachus
+At the same moment there appeared to me a young man, beautiful yet terrible, who reverently covered the corpse again. From his flaming face and breast burning coals flew out, and one of them, falling on me, touched my face. I heard a voice say, “Callimachus, die to live!” It was then I breathed my last.
+
+John
+Oh, heavenly grace! God delights not in the damnation of the wicked.
+
+Callimachus
+You have heard the dreadful tale of my temptation. I beg you not to delay the merciful remedy.
+
+John
+I will not delay it.
+
+Callimachus
+I am overwhelmed by the thought of my abominable crime. I repent with my whole heart, and bewail my sin.
+
+John
+That is but right, for a great fault must be atoned for by a great repentance.
+
+===Chinese===
+卡利马科斯
+同一瞬间，一个青年向我显现，俊美却可畏，他恭谨地重新遮盖了遗体。燃烧的炭火从他炽烈的脸和胸膛飞出，一块落在我身上，碰到我的脸。我听见有声音说：“卡利马科斯，死而后生！”我就在那时断了气。
+
+约翰
+啊，天恩浩荡！上帝不愿恶人灭亡。
+
+卡利马科斯
+您已听见我受试探的可怕经过。求您不要迟延那仁慈的救药。
+
+约翰
+我不迟延。
+
+卡利马科斯
+一想到我可憎的罪，我就无地自容。我全心悔改，哀恸我的罪。
+
+约翰
+这是应当的，因为大过须以大悔来补赎。
+
+===Original===
+Callimachus
+Oh, if I could lay bare my heart and show you the bitter anguish I suffer, you would pity me!
+
+John
+Not so. Rather does your suffering fill me with joy, for I know that it will be your salvation.
+
+Callimachus
+I loathe the delights of the flesh, and all the sins of my past life.
+
+John
+That is well.
+
+Callimachus
+I truly repent my foul deed.
+
+John
+Again that is well.
+
+Callimachus
+I am filled with such remorse that I have no desire to live unless I can be born again in Christ and changed.
+
+===Chinese===
+卡利马科斯
+啊，若能剖开我的心，让您看看我受的苦痛，您会怜悯我的！
+
+约翰
+不然。你的受苦反倒使我充满喜乐，因为我知道它将成就你的救恩。
+
+卡利马科斯
+我憎恶肉体的欢愉，憎恶我过往一生的所有罪。
+
+约翰
+这就好。
+
+卡利马科斯
+我真心悔悟我的污行。
+
+约翰
+这也很好。
+
+卡利马科斯
+我悔恨交加，除非在基督里重生、脱胎换骨，我已无意苟活。
+
+===Original===
+John
+I do not doubt that heavenly grace is at work in you.
+
+Callimachus
+Oh, hasten then to help a man in dire need! Give me some comfort! Help me to throw off the grief which crushes me! Show me how a Pagan may change into a Christian, a fornicator into a chaste man! Oh, set my feet on the way of truth! Teach me to live mindful of the divine promises!
+
+John
+Now blessed be the only Son of God, Who made Himself partaker of our frailty, and showed you mercy, my son Callimachus, by striking you down with the death which has brought you to the true life. So has He saved the creature He made in His own image from the death of the soul.
+
+Andronicus
+Most strange, most wonderful miracle!
+
+===Chinese===
+约翰
+我不怀疑，天上的恩典正在你心里动工。
+
+卡利马科斯
+啊，那就快救助这危困中的人吧！给我些安慰！帮我卸下压碎我的忧伤！指教我，一个异教徒如何变为基督徒，一个淫荡之人如何变为贞洁之人！啊，把我的脚引上真理之路！教我怀着对神圣应许的记念而活！
+
+约翰
+愿上帝的独生子受赞美，他自甘分担我们的软弱，并以那引你进入真生命的死亡击倒你，向你施了怜悯，我儿卡利马科斯。他就这样救了他按自己形象所造的造物，免于灵魂之死。
+
+安德罗尼库斯
+何等奇异、何等奇妙的奇迹！
+
+===Original===
+John
+O Christ, redemption of the world, and sinners’ atonement, I have no words to praise Thee! The sweetness of Thy compassion amazes me. Now Thou dost win the sinner with gentleness, now Thou dost chastise him with just severity, and callest on him to do penance.
+
+Andronicus
+Glory to His divine goodness!
+
+John
+Who would have presumed to hope that a man like this, intent on a wicked deed when death overtook him, would be raised to life again, and given the chance of making reparation! Blessed be Thy name forever and ever, O Thou Who alone canst do these wondrous things!
+
+Andronicus
+Holy John, give me some comfort too. The love I bear my dead wife will not let me rest until I have seen her also called back from the dead.
+
+===Chinese===
+约翰
+基督啊，世界的救赎，罪人的挽回祭，我没有言语足以赞美你！你怜悯的甘甜令我惊叹。你时而以温柔赢获罪人，时而以公义的严厉惩戒他，召他行补赎。
+
+安德罗尼库斯
+愿荣耀归于他的神圣美善！
+
+约翰
+谁敢奢望这样的人——死亡追上他时，他正一心作恶——竟能复活，还能得到补过的机会！愿你尊名受颂赞，世世无穷，唯独你能行这等奇事！
+
+安德罗尼库斯
+圣约翰，也给我些安慰吧。对我亡妻的爱让我不得安息，除非我也看见她从死里被唤回。
+
+===Original===
+John
+Drusiana, our Lord Jesus Christ calls you back to life!
+
+Drusiana
+Glory and praise to Thee, O Lord, Who hast made me live again!
+
+Callimachus
+Thanks be to that merciful power, my Drusiana, through which you, who left this life in such sorrow, rise again in joy!
+
+Drusiana
+Venerable father John, you have restored to life Callimachus, who loved me sinfully. Should you not also raise from the dead the man who betrayed my buried body?
+
+Callimachus
+Apostle of Christ, do not believe it! Will you release from the fetters of death this evil creature, this traitor, who led me away and persuaded me to venture on that horrible deed?
+
+===Chinese===
+约翰
+德鲁西娅娜，我们的主耶稣基督唤你回生！
+
+德鲁西娅娜
+荣耀颂赞归于你，主啊，你使我重获生命！
+
+卡利马科斯
+感谢那仁慈的大能，我的德鲁西娅娜，你含着那样的愁苦离开此世，如今又在喜乐中复生！
+
+德鲁西娅娜
+可敬的约翰神父，您使罪爱我的卡利马科斯复生了。您不也该把那出卖我埋葬遗体的人从死里救起吗？
+
+卡利马科斯
+基督的使徒，不要信她！您要把这邪恶的东西、这叛徒从死亡的锁链里放出来吗？是他引开我，劝我去做那桩可怕的事！
+
+===Original===
+John
+You should not wish to deprive him of divine mercy, my son.
+
+Callimachus
+He tried to ruin me! He is not worthy of resurrection!
+
+John
+We are taught by our faith that man must forgive his fellow-man if he would be forgiven by God.
+
+Andronicus
+That is true.
+
+John
+Remember that when the only Son of God, the Virgin’s firstborn, the one man born without a stain, came into this world, He found us all bowed under the heavy weight of sin.
+
+Andronicus
+True again.
+
+===Chinese===
+约翰
+我儿，你不该想剥夺他领受神圣怜悯的机会。
+
+卡利马科斯
+他要毁掉我！他不配复活！
+
+约翰
+我们的信仰教导我们：人若要上帝赦免自己，必须赦免自己的同伴。
+
+安德罗尼库斯
+这是真的。
+
+约翰
+要记得，上帝的独生子、童贞女的首生子、唯一无瑕而生的人来到这世界时，发现我们全都伏在罪的重担之下。
+
+安德罗尼库斯
+的确。
+
+===Original===
+John
+And though not one of us was guiltless, He deprived no one of His mercy, but offered Himself for all, and for all laid down His life in love.
+
+Andronicus
+Had the Innocent One not been slain, none of us would have been saved.
+
+John
+He cannot rejoice in the damnation of those whom He bought with His blood.
+
+Andronicus
+To Him be praise!
+
+John
+This is why we must not grudge the grace of God to anyone. It is no merit of ours if it abounds in ourselves.
+
+Callimachus
+Your rebuke makes me ashamed.
+
+===Chinese===
+约翰
+我们中间虽无一人无罪，他却不曾把怜悯从任何人身上夺去，而是为众人献上自己，为众人在爱中舍命。
+
+安德罗尼库斯
+若非那无辜者被杀，我们无一能得救。
+
+约翰
+他不能因他用血买来之人灭亡而喜乐。
+
+安德罗尼库斯
+愿颂赞归于他！
+
+约翰
+所以我们不可把上帝的恩典吝于给任何人。恩典若丰丰盛盛住在我们身上，也非我们的功德。
+
+卡利马科斯
+您的责备使我羞愧。
+
+===Original===
+John
+Yet it is not for me to oppose you. Drusiana, inspired by God Himself shall raise this man.
+
+Drusiana
+Divine Essence without material form, Who hast made man in Thine own image and breathed into this clay the spirit of life, bring back the vital heat to the body of Fortunatus, that our triple resurrection may glorify the adorable Trinity.
+
+John
+Amen.
+
+Drusiana
+Fortunatus, awake, and in the name of Christ burst the bonds of death.
+
+===Chinese===
+约翰
+然而我也不便违逆你。德鲁西娅娜，你将受上帝亲自感动，使这人复活。
+
+德鲁西娅娜
+无形无质的神圣本体，你按自己的形象造人，将生命之气吹入这泥土，求你使福尔图纳图斯的身体重获生命的热力，好让我们三人的复活荣耀那可钦崇的三位一体。
+
+约翰
+阿们。
+
+德鲁西娅娜
+福尔图纳图斯，醒来，奉基督之名挣断死亡的锁链。
+
+===Original===
+Fortunatus
+Who wakes me? Who takes my hand? Who calls me back to life?
+
+John
+Drusiana.
+
+Fortunatus
+How can that be? Only a few days since she died.
+
+John
+Yes, but now, through the power of Christ, she lives again.
+
+Fortunatus
+And is that Callimachus who stands there? By his sober and pious look one would think he is no longer dying of love for his Drusiana!
+
+John
+All that is changed. Now he loves and serves Christ.
+
+===Chinese===
+福尔图纳图斯
+谁唤醒了我？谁拉着我的手？谁唤我回生？
+
+约翰
+德鲁西娅娜。
+
+福尔图纳图斯
+那怎么可能？她死了才几天。
+
+约翰
+是，可如今，凭着基督的大能，她又活了。
+
+福尔图纳图斯
+站在那儿的是卡利马科斯吗？瞧他清醒虔敬的神色，谁能想到他不久前还在为他的德鲁西娅娜害相思害得要死！
+
+约翰
+一切都变了。如今他爱慕基督、事奉基督。
+
+===Original===
+Fortunatus
+No!
+
+John
+It is true.
+
+Fortunatus
+If it is as you say, if Drusiana has restored me to life and Callimachus believes in Christ, I reject life and choose death. I would rather not exist than see them swelling with grace and virtue!
+
+John
+Oh, incredible envy of the devil! Oh, malice of the old serpent, who since he made our first parents taste death has never ceased to writhe at the glory of the righteous! Oh, Fortunatus, brimful of Satan’s bitter gall, how much do you resemble the rotten tree that, bearing only bad fruit, must be cut down and cast into the fire! To the fire you must go, where, deprived of the society of those who fear God, you will be tormented without respite forever.
+
+Andronicus
+Look! Oh, look! His wounds have opened again. He has been taken at his word. He is dying.
+
+===Chinese===
+福尔图纳图斯
+不会吧！
+
+约翰
+是真的。
+
+福尔图纳图斯
+若真如你所说，若德鲁西娅娜使我复生、卡利马科斯信了基督，那我拒绝生命，选择死亡。我宁可不存在，也不愿看他们恩典美德充盈的样子！
+
+约翰
+啊，魔鬼那难以置信的嫉妒！啊，古蛇的恶意，自从它使我们始祖尝到死味，它见到义人的荣耀便从未停止翻搅！啊，满盛撒但苦胆的福尔图纳图斯，你多么像那棵只结坏果子的朽树，必被砍倒扔进火里！你必归入那火，在那里，与一切敬畏上帝之人隔绝，受无尽的煎熬，永无休止。
+
+安德罗尼库斯
+看！啊，快看！他的伤口又裂开了。他求仁得仁。他要死了。
+
+===Original===
+John
+Let him die and go down to hell, who through envious spite rejected the gift of life.
+
+Andronicus
+A terrible fate.
+
+John
+Nothing is more terrible than envy, nothing more evil than pride.
+
+Andronicus
+Both are vile.
+
+John
+The man who is the victim of one is the victim of the other, for they have no separate existence.
+
+Andronicus
+Please explain.
+
+===Chinese===
+约翰
+让他死去，堕入地狱吧，他因嫉妒怨恨而拒绝了生命的恩赐。
+
+安德罗尼库斯
+可怕的命运。
+
+约翰
+无物比嫉妒更可怕，无物比骄傲更邪恶。
+
+安德罗尼库斯
+两者皆卑劣。
+
+约翰
+为其一所害的人，必为另一所害，因为它们本不可分。
+
+安德罗尼库斯
+请解释。
+
+===Original===
+John
+The proud are envious, and the envious are proud. A jealous man cannot endure to hear others praised, and seeks to belittle those who are more perfect. He disdains to take a lower place, and arrogantly seeks to be put above his equals.
+
+Andronicus
+That is clear.
+
+John
+This wretched man’s pride was wounded. He could not endure the humiliation of recognizing his inferiority to these two in whom he could not deny God had made more grace to shine.
+
+Andronicus
+I understand now why his resurrection was not spoken of. It was known he would die again.
+
+John
+He deserved to die twice, for to his crime of profaning the sacred grave entrusted to him, he added hatred and envy of those who had been restored to life.
+
+Andronicus
+The wretched creature is dead now.
+
+===Chinese===
+约翰
+骄傲者嫉妒，嫉妒者骄傲。善妒的人听不得别人受称赞，便设法贬低更完全的人。他不甘居人下，傲慢地谋求凌驾同侪。
+
+安德罗尼库斯
+这就清楚了。
+
+约翰
+这可怜人的骄傲受了伤。他不能否认上帝使这两人身上闪耀更多恩典，因此，承认自己不如他们的那份屈辱，他忍受不了。
+
+安德罗尼库斯
+我如今明白，为何无人提起他的复活。原来早知道他还会再死。
+
+约翰
+他配死两次，因为在他亵渎所托墓穴的罪上，又添上了对复生之人的仇恨与嫉妒。
+
+安德罗尼库斯
+这可怜的东西现在是死了。
+
+===Original===
+John
+Come, let us go—Satan must have his own. This day shall be kept as a festival in thanksgiving for the wonderful conversion of Callimachus. Men shall long speak of it, and of his resurrection from the dead, and of Drusiana, on whom his love brought misery. Let us give thanks to God, that just and penetrating Judge Who alone can search the heart and reins and reward or punish fairly. To Him alone be honour, strength, glory, praise, and blessing, world without end. Amen.
+
+===Chinese===
+约翰
+来，我们走吧——撒但必得他自己的份。今日当守为节日，以感谢卡利马科斯奇妙的归正。人们将久久传讲这事，传讲他从死里复活，传讲德鲁西娅娜——他的爱给她带来了苦难。让我们感谢上帝，那公义而明察的审判者，唯独他能洞察人的心肠肺腑，公平地赏罚。唯愿尊贵、权能、荣耀、颂赞、祝福都归于他，世世无穷。阿们。
+
+## Abraham / 亚伯拉罕
+
+### Argument / 剧情
+
+===Original===
+The fall and repentance of Mary, the niece of the hermit Abraham, who, after she has spent twenty years in the religious life as a solitary, abandons it in despair, and, returning to the world, does not shrink from becoming a harlot. But two years later Abraham, in the disguise of a lover, seeks her out and reclaims her. For twenty years she does penance for her sins with many tears, fastings, vigils, and prayers.
+
+===Chinese===
+隐修士亚伯拉罕（Abraham）的侄女玛利亚（Mary）的堕落与悔改：她在独修的修道生活中度过二十年后，因绝望而弃之不顾，重返尘世，不惜沦为娼妓。但两年之后，亚伯拉罕乔装成寻欢客寻访到她，将她挽回。此后二十年，她以无数眼泪、斋戒、守夜与祈祷，为自己的罪做补赎。
+
+### Characters / 人物
+
+===Original===
+- Abraham
+- Ephrem
+- Mary
+- A friend to Abraham
+- An Innkeeper
+
+===Chinese===
+- 亚伯拉罕
+- 厄弗冷
+- 玛利亚
+- 亚伯拉罕的一位友人
+- 一位客店主人
+
+### Abraham / 亚伯拉罕
+
+#### Scene I / 第一场
+
+===Original===
+Abraham
+Brother Ephrem, my dear comrade in the hermit life, may I speak to you now, or shall I wait until you have finished your divine praises?
+
+Ephrem
+And what can you have to say to me which is not praise of Him Who said: “Where two or three are gathered together in My Name, I am with them”?
+
+Abraham
+I have not come to speak of anything which He would not like to hear.
+
+Ephrem
+I am sure of it. So speak at once.
+
+Abraham
+It concerns a decision I have to make. I long for your approval.
+
+Ephrem
+We have one heart and one soul. We ought to agree.
+
+===Chinese===
+亚伯拉罕（Abraham）
+厄弗冷（Ephrem）弟兄，我隐修生活中的亲爱同伴，我现在可以同你说话吗，还是该等你颂完神圣的赞歌？
+
+厄弗冷
+你所能对我说的，除了赞美那位曾言「哪里有两三个人奉我的名聚集，我就在他们中间」的主之外，还能是什么呢？
+
+亚伯拉罕
+我此来要说的话，绝无一句是祂不愿听的。
+
+厄弗冷
+我确信如此。那就请即刻说吧。
+
+亚伯拉罕
+事关我须作的一个决定。我渴望得到你的赞同。
+
+厄弗冷
+我们同心同魂，本该彼此相合。
+
+===Original===
+Abraham
+I have a little niece of tender years. She has lost both her parents, and my affection for her has been deepened by compassion for her lonely state. I am in constant anxiety on her account.
+
+Ephrem
+Ought you who have triumphed over the world to be vexed by its cares!
+
+Abraham
+My only care is her radiant beauty! What if it should one day be dimmed by sin.
+
+Ephrem
+No one can blame you for being anxious.
+
+Abraham
+I hope not.
+
+===Chinese===
+亚伯拉罕
+我有一个年幼的小侄女。她双亲俱亡，我对她的怜惜之情，又因她孤苦无依而愈发深笃。我为她日夜悬心。
+
+厄弗冷
+你既已战胜了世界，岂该再被世界的牵挂所烦扰！
+
+亚伯拉罕
+我唯一的牵挂便是她那焕发的美貌！倘有一日它被罪玷污而失色，那可如何是好。
+
+厄弗冷
+你为此忧心，无人能责怪你。
+
+亚伯拉罕
+但愿如此。
+
+===Original===
+Ephrem
+How old is she?
+
+Abraham
+At the end of this year she will be eight.
+
+Ephrem
+She is very young.
+
+Abraham
+That does not lessen my anxiety.
+
+Ephrem
+Where does she live?
+
+===Chinese===
+厄弗冷
+她多大了？
+
+亚伯拉罕
+到今年年底她就八岁了。
+
+厄弗冷
+她还很小。
+
+亚伯拉罕
+这并不能减轻我的忧虑。
+
+厄弗冷
+她住在哪里？
+
+===Original===
+Abraham
+At my hermitage now; for at the request of her other kinsfolk I have undertaken to bring her up. The fortune left her ought, I think, to be given to the poor.
+
+Ephrem
+A mind taught so early to despise temporal things should be fixed on heaven.
+
+Abraham
+I desire with all my heart to see her the spouse of Christ and devoted entirely to His service.
+
+Ephrem
+A praiseworthy wish.
+
+Abraham
+I was inspired by her name.
+
+===Chinese===
+亚伯拉罕
+如今住在我的隐修庐；因她其他亲眷之请，我承担了抚养她之责。我想，她名下遗留的财产应当分给穷人。
+
+厄弗冷
+一颗这么早便学会轻看尘世之物的心，理当系于上天。
+
+亚伯拉罕
+我全心渴望见她成为基督的净配，全然献身于事奉祂。
+
+厄弗冷
+可嘉的心愿。
+
+亚伯拉罕
+我是受了她的名字的启发。
+
+===Original===
+Ephrem
+What is she called?
+
+Abraham
+Mary.
+
+Ephrem
+Mary! Such a name ought to be adorned with the crown of virginity.
+
+Abraham
+I have no fear that she will be unwilling, but we must be gentle.
+
+Ephrem
+Come, let us go, and impress on her that no life is so sweet and secure as the religious one.
+
+===Chinese===
+厄弗冷
+她叫什么名字？
+
+亚伯拉罕
+玛利亚。
+
+厄弗冷
+玛利亚！这样的名字理当戴上童贞的冠冕。
+
+亚伯拉罕
+我不怕她不愿意，只是我们须以温柔相待。
+
+厄弗冷
+来，我们同去，让她谨记：没有任何生活比修道生活更甘美、更安稳。
+
+#### Scene II / 第二场
+
+===Original===
+Abraham
+Mary, my child by adoption, whom I love as my own soul! Listen to my advice as to a father’s, and to Brother Ephrem’s as that of a very wise man. Strive to imitate the chastity of the holy Virgin whose name you bear.
+
+Ephrem
+Child, would it not be a shame if you, who through the mystery of your name are called to mount to the stars where Mary the mother of God reigns, chose instead the low pleasures of the earth?
+
+Mary
+I know nothing about the mystery of my name, so how can I tell what you mean?
+
+Ephrem
+Mary, my child, means “star of the sea”—that star which rules the world and all the peoples in the world.
+
+Mary
+Why is it called the star of the sea?
+
+===Chinese===
+亚伯拉罕
+玛利亚（Mary），我收养的孩子，我爱你就如爱自己的灵魂！请听我的劝告，如同听父亲的；也请听厄弗冷弟兄的劝告，如同听一位极有智慧之人的。要努力效法你所承其名的神圣童贞女的纯洁。
+
+厄弗冷
+孩子，你既借你名字的奥秘蒙召，升往群星——上帝之母玛利亚在那里为王——你若转而拣选尘世低贱的逸乐，岂不是奇耻大辱？
+
+玛利亚
+我对我名字的奥秘一无所知，又怎能明白您的意思呢？
+
+厄弗冷
+玛利亚，我的孩子，意即“海上之星”——那是统辖世界与天下万民的一颗星。
+
+玛利亚
+为什么称它为海上之星？
+
+===Original===
+Ephrem
+Because it never sets, but shines always in the heavens to show mariners their right course.
+
+Mary
+And how can such a poor thing as I am—made out of slime, as my uncle says—shine like my name?
+
+Ephrem
+By keeping your body unspotted, and your mind pure and holy.
+
+Mary
+It would be too great an honour for any human being to become like the stars.
+
+===Chinese===
+厄弗冷
+因为它永不落下，常在天上照耀，为水手指明正路。
+
+玛利亚
+可像我这样卑贱之物——如我叔父所说，是泥污里造出来的——怎能像我名字那样发光呢？
+
+厄弗冷
+只要保持你身体无瑕，你心思纯洁神圣。
+
+玛利亚
+对任何人来说，变得像星辰一样，都是太大的尊荣。
+
+===Original===
+Ephrem
+If you choose you can be as the angels of God, and when at last you cast off the burden of this mortal body they will be near you. With them you will pass through the air, and walk on the sky. With them you will sweep round the zodiac, and never slacken your steps until the Virgin’s Son takes you in His arms in His mother’s dazzling bridal room!
+
+Mary
+Who but an ass would think little of such happiness! So I choose to despise the things of earth, and deny myself now that I may enjoy it!
+
+Ephrem
+Out of the mouths of babes and sucklings! A childish heart, but a mature mind!
+
+===Chinese===
+厄弗冷
+只要你愿意，你可以像上帝的天使一样；待你最终卸下这必死身体的重担时，他们必在你身旁。你将与他们一同穿越空气，行走于天空；与他们一同环游黄道诸宫，脚步不停，直到童贞女之子在祂母亲那光华夺目的洞房里，将你拥入怀中！
+
+玛利亚
+除了蠢驴，谁会小看这样的福分！所以我选择轻看世上之物，现在就克制自己，好叫我得享那福分！
+
+厄弗冷
+真是“从婴孩和吃奶的口中”发出了赞美！一颗孩童的心，却有一个成熟的心智！
+
+===Original===
+Abraham
+God be thanked for it!
+
+Ephrem
+Amen to that.
+
+Abraham
+But though by God’s grace she has been given the light, at her tender age she must be taught how to use it.
+
+Ephrem
+You are right.
+
+Abraham
+I will build her a little cell with a narrow entrance near my hermitage. I can visit her there often, and through the window instruct her in the psalter and other pages of the divine law.
+
+Ephrem
+That is a good plan.
+
+Mary
+I put myself under your direction, Father Ephrem.
+
+Ephrem
+My daughter! May the Heavenly Bridegroom to Whom you have given yourself in the tender bud of your youth shield you from the wiles of the devil!
+
+===Chinese===
+亚伯拉罕
+为此感谢上帝！
+
+厄弗冷
+诚心所愿。
+
+亚伯拉罕
+然而她虽蒙上帝恩典得了光照，在这稚龄，还须教她如何运用。
+
+厄弗冷
+你说得对。
+
+亚伯拉罕
+我要在我的隐修庐旁，为她造一间入口窄小的小室。我可以常去探望她，隔着窗子教她诵读圣咏集（psalter）与神圣律法的其他篇章。
+
+厄弗冷
+这是个好主意。
+
+玛利亚
+厄弗冷神父，我把自己置于您的指导之下。
+
+厄弗冷
+我的女儿！你在青春的嫩芽之际将自己献给的天上新郎，愿祂保守你免遭魔鬼的诡计！
+
+#### Scene III / 第三场
+
+===Original===
+Abraham
+Brother Ephrem, Brother Ephrem! When anything happens, good or bad, it is to you I turn. It is your counsel I seek. Do not turn your face away, brother—do not be impatient, but help me.
+
+Ephrem
+Abraham, Abraham, what has come to you? What is the cause of this immoderate grief? Ought a hermit to weep and groan after the manner of the world?
+
+Abraham
+Was any hermit ever so stricken? I cannot bear my sorrow.
+
+Ephrem
+Brother, no more of this. To the point; what has happened?
+
+Abraham
+Mary! Mary! my adopted child! Mary, whom I cared for so lovingly and taught with all my skill for ten years! Mary—
+
+Ephrem
+Well, what is it?
+
+===Chinese===
+亚伯拉罕
+厄弗冷弟兄，厄弗冷弟兄！无论何事，或福或祸，我总转向你。我所求的正是你的忠告。弟兄，不要转脸不顾我——不要不耐烦，请帮帮我。
+
+厄弗冷
+亚伯拉罕，亚伯拉罕，你怎么了？这般无节制的哀恸，缘何而起？隐修士岂可效法世人的样式哭泣哀号？
+
+亚伯拉罕
+何曾有隐修士遭此大难？我的忧伤承当不起。
+
+厄弗冷
+弟兄，不要再这样了。说正题；出了什么事？
+
+亚伯拉罕
+玛利亚！玛利亚！我收养的孩子！十年来我如此疼爱她、倾尽所能教导她的玛利亚！玛利亚——
+
+厄弗冷
+到底怎么了？
+
+===Original===
+Abraham
+Oh God! She is lost!
+
+Ephrem
+Lost? What do you mean?
+
+Abraham
+Most miserably. Afterwards she ran away.
+
+Ephrem
+But by what wiles did the ancient enemy bring about her undoing?
+
+Abraham
+By the wiles of false love. Dressed in a monk’s habit, the hypocrite went to see her often. He succeeded in making the poor ignorant child love him. She leapt from the window of her cell for an evil deed.
+
+===Chinese===
+亚伯拉罕
+哦上帝！她完了！
+
+厄弗冷
+完了？你是什么意思？
+
+亚伯拉罕
+惨极了。后来她逃走了。
+
+厄弗冷
+可那亘古的仇敌是用什么诡计害她堕落的？
+
+亚伯拉罕
+用假爱情的诡计。那伪君子身披修士会衣，频频前去见她。他终于使那可怜无知的孩子爱上了他。她为着一桩罪恶的勾当，从小室的窗口跳了出去。
+
+===Original===
+Ephrem
+I shudder as I listen to you.
+
+Abraham
+When the unhappy girl knew that she was ruined, she beat her breast and dug her nails into her face. She tore her garments, pulled out her hair. Her despairing cries were terrible to hear.
+
+Ephrem
+I am not surprised. For such a fall a whole fountain of tears should rise.
+
+Abraham
+She moaned out that she could never be the same—
+
+Ephrem
+Poor, miserable girl!
+
+===Chinese===
+厄弗冷
+我听着便不寒而栗。
+
+亚伯拉罕
+那不幸的姑娘知道自己毁了之后，捶打胸膛，指甲抠进脸庞。她撕裂衣裳，扯下头发。她绝望的哀号惨不忍闻。
+
+厄弗冷
+我不意外。遭此堕落，当涌出一整泉眼泪。
+
+亚伯拉罕
+她呻吟着说，她再也不能像从前一样了——
+
+厄弗冷
+可怜、悲惨的姑娘！
+
+===Original===
+Abraham
+And reproached herself for having forgotten our warning.
+
+Ephrem
+She might well do so.
+
+Abraham
+She cried that all her vigils, prayers, and fasts had been thrown away.
+
+Ephrem
+If she perseveres in this penitence she will be saved.
+
+Abraham
+She has not persevered. She has added worse to her evil deed.
+
+Ephrem
+Oh, this moves me to the depths of my heart!
+
+===Chinese===
+亚伯拉罕
+又责备自己忘了我们的训诫。
+
+厄弗冷
+她理当如此。
+
+亚伯拉罕
+她哭喊说，她一切的守夜、祈祷与斋戒都付诸东流了。
+
+厄弗冷
+她若持守这份悔改，必能得救。
+
+亚伯拉罕
+她没有持守。她在恶行之上又添了更糟的。
+
+厄弗冷
+哦，这叫我心深深震动！
+
+===Original===
+Abraham
+After all these tears and lamentations she was overcome by remorse, and fell headlong into the abyss of despair.
+
+Ephrem
+A bitter business!
+
+Abraham
+She despaired of being able to win pardon, and resolved to go back to the world and its vanities.
+
+Ephrem
+I cannot remember when the devil could boast of such a triumph over the hermits.
+
+Abraham
+Now we are at the mercy of the demons.
+
+Ephrem
+I marvel that she could have escaped without your knowledge.
+
+===Chinese===
+亚伯拉罕
+在这一切眼泪与哀叹之后，她被懊悔压倒，一头栽进了绝望的深渊。
+
+厄弗冷
+苦事啊！
+
+亚伯拉罕
+她绝望于能得到宽赦，便决意回到世界和它的虚浮中去。
+
+厄弗冷
+我不记得魔鬼何曾能在隐修士身上夸耀这样的胜利。
+
+亚伯拉罕
+如今我们任凭魔鬼摆布了。
+
+厄弗冷
+她竟能在你毫不知情中逃走，令我称奇。
+
+===Original===
+Abraham
+If I had not been so blind! I ought to have paid more heed to that terrible vision. Yes, I see now that it was sent to warn me.
+
+Ephrem
+What vision?
+
+Abraham
+I dreamed I was standing at the door of my cell, and that a huge dragon with a loathsome stench rushed violently towards me. I saw that the creature was attracted by a little white dove at my side. It pounced on the dove, devoured it, and vanished.
+
+Ephrem
+There is no doubt what this vision meant.
+
+Abraham
+When I woke I turned over in my mind what I had seen, and took it as a sign of some persecution threatening the Church, through which many of the faithful would be drawn into error. I prostrated myself in prayer, and implored Him Who knows the future to enlighten me.
+
+Ephrem
+You did right.
+
+===Chinese===
+亚伯拉罕
+我若不是那样瞎眼就好了！我本该更留心那可怕的异象。是的，我如今明白，那是派来警诫我的。
+
+厄弗冷
+什么异象？
+
+亚伯拉罕
+我梦见自己站在小室门口，一条巨龙带着令人作呕的恶臭向我猛扑过来。我看见那怪兽是被我身旁一只小白鸽引来的。它扑向鸽子，将它吞吃，随即消失。
+
+厄弗冷
+这异象的含义毋庸置疑。
+
+亚伯拉罕
+醒来后我反复思量所见之景，把它当作某种迫害将临教会的征兆，许多信众将由此被引入歧途。我俯伏祈祷，恳求那知道未来的主光照我。
+
+厄弗冷
+你做得对。
+
+===Original===
+Abraham
+On the third night after the vision, when for weariness I had fallen asleep, I saw the beast again, but now it was lying dead at my feet, and the dove was flying heavenwards safe and unhurt.
+
+Ephrem
+I am rejoiced to hear this, for to my thinking it means that some day Mary will return to you.
+
+Abraham
+I was trying to get rid of the uneasiness with which the first vision had filled me by thinking of the second, when my little pupil in her cell came to my mind. I remembered, although at the time I was not alarmed, that for two days I had not heard her chanting the divine praises.
+
+Ephrem
+You were too tardy in noticing this.
+
+===Chinese===
+亚伯拉罕
+异象之后的第三个夜晚，我因疲惫沉睡过去，又见了那兽，只是这一次它已横死在我脚前，那鸽子正向天上飞去，安然无伤。
+
+厄弗冷
+听闻此讯我甚欣慰，因为依我之见，这意味着玛利亚终有一日会回到你身边。
+
+亚伯拉罕
+我正想借思想第二个异象，排遣第一个异象带给我的不安，忽然想起小室里我那小小的学生。我记起——虽然当时并未惊觉——我已有两天没听见她诵唱神圣的赞歌了。
+
+厄弗冷
+你察觉得太迟了。
+
+===Original===
+Abraham
+I admit it. I went at once to her cell, and, knocking at the window, I called her again and again, “Mary! My child! Mary!”
+
+Ephrem
+You called in vain?
+
+Abraham
+“Mary,” I said. “Mary, my child, what is wrong? Why are you not saying your office?” It was only when I did not hear the faintest sound that I suspected.
+
+Ephrem
+What did you do then?
+
+===Chinese===
+亚伯拉罕
+我承认。我立刻去到她的小室，敲着窗，一遍又一遍地唤她：“玛利亚！我的孩子！玛利亚！”
+
+厄弗冷
+你唤了也是徒然？
+
+亚伯拉罕
+“玛利亚，”我说，“玛利亚，我的孩子，怎么了？你为何不诵你的日课？”直到连最微弱的声息也听不见，我才起了疑心。
+
+厄弗冷
+那你怎么办？
+
+===Original===
+Abraham
+When I could no longer doubt that she had gone, I was struck with fear to my very bowels. I trembled in every limb.
+
+Ephrem
+I do not wonder, since I, hearing of it, find myself trembling all over.
+
+Abraham
+Then I wept and cried out to the empty air, “What wolf has seized my lamb? What thief has stolen my little daughter?”
+
+Ephrem
+You had good cause to weep! To lose her whom you had cherished so tenderly!
+
+===Chinese===
+亚伯拉罕
+当我再不能怀疑她已经离去时，恐惧直透我的脏腑。我四肢战栗。
+
+厄弗冷
+这我并不奇怪，因为我仅是听你说起，便已浑身发抖。
+
+亚伯拉罕
+于是我哭泣，向着空茫呼喊：“是什么豺狼叼走了我的羔羊？是什么盗贼偷走了我的小女儿？”
+
+厄弗冷
+你大有理由哭泣！失去你如此温柔珍爱的她！
+
+===Original===
+Abraham
+At last some people came up who knew what had happened. From them I learned that she had gone back to the world.
+
+Ephrem
+Where is she now?
+
+Abraham
+No one knows.
+
+Ephrem
+What is to be done?
+
+Abraham
+I have a faithful friend, who is searching all the cities and towns in the country. He says he will never give up until he finds her.
+
+Ephrem
+And if he finds her—what then?
+
+Abraham
+Then I shall change these clothes, and in the guise of a worldling seek her out. It may be that she will heed what I say, and even after this shipwreck turn again to the harbour of her innocence and peace.
+
+Ephrem
+And suppose that in the world they offer you flesh meat and wine?
+
+Abraham
+If they do, I shall not refuse; otherwise I might be recognized.
+
+Ephrem
+No one will blame you, brother. It will be but praiseworthy discretion on your part to loosen the bridle of strict observance for the sake of bringing back a soul.
+
+Abraham
+I am the more eager to try now I know you approve.
+
+Ephrem
+He Who knows the secret places of the heart can tell with what motive every action is done. That scrupulous and fair Judge will not condemn a man for relaxing our strict rule for a time and descending to the level of weaker mortals if by so doing he can make more sure of rescuing an errant soul.
+
+Abraham
+Help me with your prayers. Pray that I may not be caught in the snares of the devil.
+
+Ephrem
+May He Who is supreme good itself, without Whom no good thing can be done, bless your enterprise and bring it to a happy end!
+
+===Chinese===
+亚伯拉罕
+终于有些人走上前来，知道发生了何事。我才从他们口中得知，她已回到世上去了。
+
+厄弗冷
+她如今在哪里？
+
+亚伯拉罕
+无人知晓。
+
+厄弗冷
+如今该怎么办？
+
+亚伯拉罕
+我有一位忠实的友人，正寻遍全国的城镇。他说找不到她决不罢休。
+
+厄弗冷
+若他找到了她——然后呢？
+
+亚伯拉罕
+那时我便换下这身衣裳，以俗人的装束去寻访她。或许她会听我的话，纵然遭此船难，仍能回转到她清白与安宁的港湾。
+
+厄弗冷
+倘若在世上，人家以肉食和酒款待你呢？
+
+亚伯拉罕
+若真如此，我也不推辞；否则我怕被人认出来。
+
+厄弗冷
+弟兄，无人会责怪你。为挽回一个灵魂而稍松严规的缰绳，在你反而是可嘉的审慎。
+
+亚伯拉罕
+既知你赞同，我愈发急欲一试。
+
+厄弗冷
+那洞悉心灵隐密处的主，知晓每个行为背后的动机。那位明察而公义的审判者，必不定罪一个为更稳妥地抢救迷途灵魂，而暂时放宽我们严规、屈就软弱凡人之地步的人。
+
+亚伯拉罕
+请以祈祷助我。求你祈祷，愿我不致落入魔鬼的网罗。
+
+厄弗冷
+愿那自身即是至善、离了祂便无善可行的主，祝福你的事业，赐它圆满结局！
+
+#### Scene IV / 第四场
+
+===Original===
+Abraham
+Can that be my friend who two years ago went to search for Mary? Yes, it is he!
+
+Friend
+Good day, venerable father.
+
+Abraham
+Good day, dear friend. I have waited so long for you. Of late I had begun to despair.
+
+Friend
+Forgive me, father. I delayed my return because I did not wish to mock you with doubtful and unreliable news. As soon as I had discovered the truth I lost no time.
+
+Abraham
+You have seen Mary?
+
+Friend
+I have seen her.
+
+===Chinese===
+亚伯拉罕
+那会是我那位两年前去寻找玛利亚的友人吗？正是他！
+
+友人（Friend）
+日安，可敬的神父。
+
+亚伯拉罕
+日安，亲爱的朋友。我等你等了这么久。近来我已开始绝望了。
+
+友人
+神父，请宽恕我。我迟迟未归，是因为不愿拿可疑而不可靠的消息戏弄您。一查明真相，我便一刻不误地赶回来了。
+
+亚伯拉罕
+你见到玛利亚了？
+
+友人
+见到了。
+
+===Original===
+Abraham
+Where is she? Come, sir, speak! Tell me where.
+
+Friend
+It goes to my heart to tell you.
+
+Abraham
+Speak—I implore you.
+
+Friend
+She lives in the house of a man who trades in the love of young girls like her. A profitable business, for every day he makes a large sum of money out of her lovers.
+
+Abraham
+Her lovers? Mary’s lovers?
+
+Friend
+Yes.
+
+===Chinese===
+亚伯拉罕
+她在哪里？说吧，先生，快说！告诉我她在哪里。
+
+友人
+说出来实在令我心痛。
+
+亚伯拉罕
+说吧——我求你。
+
+友人
+她住在一个靠做年轻姑娘爱情买卖营利的男人家里。这可是桩好生意，他每天从她的恩客身上赚得一大笔钱。
+
+亚伯拉罕
+她的恩客？玛利亚的恩客？
+
+友人
+是的。
+
+===Original===
+Abraham
+Who are they?
+
+Friend
+There are plenty of them.
+
+Abraham
+Good Jesu, what is this monstrous thing I hear? Do they say that she, whom I brought up to be Thy bride, gives herself to strange lovers?
+
+Friend
+It comes naturally to harlots.
+
+Abraham
+If you are my friend, get me a saddle-horse somewhere and a soldier’s dress. I am going to get into that place as a lover.
+
+Friend
+Father, mine are at your service.
+
+Abraham
+And I must borrow a felt hat to cover my tonsure.
+
+Friend
+That is most necessary, if you do not want to be recognized.
+
+Abraham
+I have one gold piece. Should I take it to give this man?
+
+Friend
+You should, for otherwise he will never let you see Mary.
+
+===Chinese===
+亚伯拉罕
+都是些什么人？
+
+友人
+多得是。
+
+亚伯拉罕
+仁善的耶稣啊，我听闻的是何等骇人之事？人们说，这个我养育为祢净配的女子，竟把自己交给陌生的恩客？
+
+友人
+娼妓本性如此。
+
+亚伯拉罕
+你若真是我的朋友，就替我设法弄一匹鞍马和一身士兵衣裳。我要装作一个寻欢客混进那地方。
+
+友人
+神父，我的马和衣裳任凭您用。
+
+亚伯拉罕
+我还须借一顶毡帽，遮住我剃度的头顶。
+
+友人
+那确是万不可少，倘若您不想被人认出。
+
+亚伯拉罕
+我有一枚金币。要不要带上，送给那男人？
+
+友人
+要带上，否则他绝不让您见玛利亚。
+
+#### Scene V / 第五场
+
+===Original===
+Abraham
+Good day, friend.
+
+Innkeeper
+Who’s there? Good day, Sir. Come in!
+
+Abraham
+Have you a bed for a traveller who wants to spend a night here?
+
+Innkeeper
+Why certainly! I never turn anyone away.
+
+Abraham
+I am glad of it.
+
+===Chinese===
+亚伯拉罕
+日安，朋友。
+
+客店主人（Innkeeper）
+是哪位？日安，先生。请进！
+
+亚伯拉罕
+可有床位，给一位想在此过夜的旅客？
+
+客店主人
+那自然有！我从不拒客。
+
+亚伯拉罕
+那就好。
+
+===Original===
+Innkeeper
+Come in then, and I will order supper for you.
+
+Abraham
+I owe you thanks for this kind welcome, but I have a greater favour to ask.
+
+Innkeeper
+Ask what you like. I will do my best for you.
+
+Abraham
+Accept this small present. May the beautiful girl who, I am told, lives here, have supper with me?
+
+Innkeeper
+Why should you wish to see her?
+
+===Chinese===
+客店主人
+那就请进，我这就吩咐给您备晚膳。
+
+亚伯拉罕
+多谢你这般殷勤接待，只是我还有一件更大的事相求。
+
+客店主人
+但求无妨。我必尽力为您办到。
+
+亚伯拉罕
+请收下这点小礼。听闻住在这里的那位美丽姑娘，可否陪我共进晚膳？
+
+客店主人
+您为何想见她？
+
+===Original===
+Abraham
+It would give me much pleasure. I have heard so much talk of her beauty.
+
+Innkeeper
+Whoever has spoken to you of her has told only the truth. It would be hard to find a finer wench.
+
+Abraham
+I am in love with her already.
+
+Innkeeper
+It’s queer that an old man like you should dangle after a young girl.
+
+Abraham
+I swear I came here on purpose to feast my eyes on her.
+
+===Chinese===
+亚伯拉罕
+那会令我大为欢悦。她的美貌，我已听得太多了。
+
+客店主人
+向您说起她的人，说的句句是实话。要找比她更标致的妞儿，可难了。
+
+亚伯拉罕
+我已经恋上她了。
+
+客店主人
+真稀奇，您这把年纪的老先生，竟追逐起年轻姑娘来了。
+
+亚伯拉罕
+我发誓，我此来专为饱一饱眼福。
+
+#### Scene VI / 第六场
+
+===Original===
+Innkeeper
+Mary, come here! Come along now and show off your charms to this young innocent!
+
+Mary
+I am coming.
+
+Abraham
+Oh, mind, be constant! Tears, do not fall! Must I look on her whom I brought up in the desert, decked out with a harlot’s face? Yes, I must hide what is in my heart. I must strive not to weep, and smile though my heart is breaking.
+
+Innkeeper
+Luck comes your way, Mary! Not only do young gallants of your own age flock to your arms, but even the wise and venerable!
+
+Mary
+It is all one to me. It is my business to love those who love me.
+
+===Chinese===
+客店主人
+玛利亚，过来！来，在这位天真的年轻客人面前显显你的风情！
+
+玛利亚
+这就来。
+
+亚伯拉罕
+哦，心啊，要撑住！眼泪，切莫落下！我竟要眼看着我在旷野中养大的她，敷着一张娼妓的面容？是的，我必须藏起心中所藏。我必须强忍不哭，纵然心碎，也要面带笑容。
+
+客店主人
+玛利亚，好运临头啦！投怀送抱的不仅有你同龄的年轻风流客，连睿智可敬的老先生也来了！
+
+玛利亚
+对我来说全都一样。爱那些爱我的人，便是我的营生。
+
+===Original===
+Abraham
+Come nearer, Mary, and give me a kiss.
+
+Mary
+I will give you more than a kiss. I will take your head in my arms and stroke your neck.
+
+Abraham
+Yes, like that!
+
+Mary
+What does this mean? What is this lovely fragrance. So clean, so sweet. It reminds me of the time when I was good.
+
+===Chinese===
+亚伯拉罕
+再靠近些，玛利亚，给我一个吻。
+
+玛利亚
+我给你的不止一个吻。我要把您的头搂在怀里，抚弄您的脖颈。
+
+亚伯拉罕
+对，就是这样！
+
+玛利亚
+这是怎么回事？这可爱的芬芳是什么？如此洁净，如此甘美。它让我想起我还是好人的时光。
+
+===Original===
+Abraham
+On with the mask! Chatter, make lewd jests like an idle boy! She must not recognize me, or for very shame she may fly from me.
+
+Mary
+Wretch that I am! To what have I fallen! In what pit am I sunk!
+
+Abraham
+You forget where you are! Do men come here to see you cry!
+
+Innkeeper
+What’s the matter, Lady Mary? Why are you in the dumps? You have lived here two years, and never before have I seen a tear, never heard a sigh or a word of complaint.
+
+Mary
+Oh, that I had died three years ago before I came to this!
+
+===Chinese===
+亚伯拉罕
+快戴上面具！闲扯吧，像个浪荡子一样说些狎昵的笑话！千万不能让她认出我，否则她羞愧之下可能会从我面前逃走。
+
+玛利亚
+我这可怜虫！我堕落到何等地步！我陷在怎样的泥坑里！
+
+亚伯拉罕
+你忘了这是什么地方！男人来这里难道是看你哭的！
+
+客店主人
+怎么了，玛利亚姑娘？为何闷闷不乐？你在这里住了两年，我从未见过你一滴泪，从未听过你一声叹息或半句怨言。
+
+玛利亚
+唉，我三年前就死了多好，何至于落到这步田地！
+
+===Original===
+Abraham
+I came here to make love to you, not to weep with you over your sins.
+
+Mary
+A little thing moved me, and I spoke foolishly. It is nothing. Come, let us eat and drink and be merry, for, as you say, this is not the place to think of one’s sins.
+
+Abraham
+I have eaten and drunk enough, thanks to your good table, Sir. Now by your leave I will go to bed. My tired limbs need a rest.
+
+Innkeeper
+As you please.
+
+Mary
+Get up my lord. I will take you to bed.
+
+Abraham
+I hope so. I would not go at all unless you came with me.
+
+===Chinese===
+亚伯拉罕
+我来此是为向你求欢，不是为陪你哭诉你的罪。
+
+玛利亚
+一点小事触动了我，才说了蠢话。没什么。来，我们吃喝快乐吧，正如您所说，这里不是想念罪过的地方。
+
+亚伯拉罕
+承蒙贵店盛馔，先生，我已酒足饭饱。现在请恕我告退就寝。我疲乏的四肢需要歇息了。
+
+客店主人
+请便。
+
+玛利亚
+起来吧，大人。我陪您上床。
+
+亚伯拉罕
+正合我意。你若不陪我去，我根本就不去了。
+
+#### Scene VII / 第七场
+
+===Original===
+Mary
+Look! How do you like this room? A handsome bed, isn’t it? Those trappings cost a lot of money. Sit down and I will take off your shoes. You seem tired.
+
+Abraham
+First bolt the door. Someone may come in.
+
+Mary
+Have no fear. I have seen to that.
+
+Abraham
+The time has come for me to show my shaven head, and make myself known! Oh, my daughter! Oh, Mary, you who are part of my soul! Look at me. Do you not know me? Do you not know the old man who cherished you with a father’s love, and wedded you to the Son of the King of Heaven?
+
+Mary
+God, what shall I do! It is my father and master Abraham!
+
+Abraham
+What has come to you, daughter?
+
+===Chinese===
+玛利亚
+看！这房间您中意吗？一张漂亮的床，不是吗？那些帷帐花了不少钱呢。请坐，我来替您脱鞋。您看来累了。
+
+亚伯拉罕
+先闩上门。说不定有人进来。
+
+玛利亚
+别怕。我已照管好了。
+
+亚伯拉罕
+到了我露出剃发头顶、表明身份的时候了！啊，我的女儿！啊，玛利亚，你是我灵魂的一部分！看着我。你不认得我了吗？你不认得这位以父亲之爱珍爱你、将你许配给天上君王之子的老人了吗？
+
+玛利亚
+上帝啊，我该怎么办！是我的父亲、我的师尊亚伯拉罕！
+
+亚伯拉罕
+你怎么了，女儿？
+
+===Original===
+Mary
+Oh, misery!
+
+Abraham
+Who deceived you? Who led you astray?
+
+Mary
+Who deceived our first parents?
+
+Abraham
+Have you forgotten that once you lived like an angel on earth!
+
+Mary
+All that is over.
+
+Abraham
+What has become of your virginal modesty? Your beautiful purity?
+
+Mary
+Lost. Gone!
+
+===Chinese===
+玛利亚
+哦，苦啊！
+
+亚伯拉罕
+谁欺哄了你？谁引你入了歧途？
+
+玛利亚
+谁欺哄了我们的始祖呢？
+
+亚伯拉罕
+你忘了你曾像世上的天使一样生活吗！
+
+玛利亚
+一切都过去了。
+
+亚伯拉罕
+你童贞的羞怯到哪里去了？你美好的纯洁呢？
+
+玛利亚
+丢了。没了！
+
+===Original===
+Abraham
+Oh, Mary, think what you have thrown away! Think what a reward you had earned by your fasting, and prayers, and vigils. What can they avail you now! You have hurled yourself from heavenly heights into the depths of hell!
+
+Mary
+Oh God, I know it!
+
+Abraham
+Could you not trust me? Why did you desert me? Why did you not tell me of your fall? Then dear brother Ephrem and I could have done a worthy penance.
+
+Mary
+Once I had committed that sin, and was defiled, how could I dare come near you who are so holy?
+
+Abraham
+Oh, Mary, has anyone ever lived on earth without sin except the Virgin’s Son?
+
+Mary
+No one, I know.
+
+===Chinese===
+亚伯拉罕
+啊，玛利亚，想想你抛弃了什么！想想你以斋戒、祈祷与守夜赚得了怎样的赏报。它们如今于你还有何用！你已把自己从天庭之巅掷进了地狱的深渊！
+
+玛利亚
+哦上帝，我知道！
+
+亚伯拉罕
+你竟不能信靠我吗？你为何离弃我？你为何不把你的堕落告诉我？那样，亲爱的厄弗冷弟兄与我便能做一场相称的补赎。
+
+玛利亚
+我既犯了那罪、已被玷污，又怎敢亲近您这样圣洁的人？
+
+亚伯拉罕
+啊，玛利亚，除了童贞女之子，世上可有人活着不犯罪？
+
+玛利亚
+据我所知，没有。
+
+===Original===
+Abraham
+It is human to sin, but it is devilish to remain in sin. Who can be justly condemned? Not those who fall suddenly, but those who refuse to rise quickly.
+
+Mary
+Wretched, miserable creature that I am!
+
+Abraham
+Why have you thrown yourself down there? Why do you lie on the ground without moving or speaking? Get up, Mary! Get up, my child, and listen to me!
+
+Mary
+No! no! I am afraid. I cannot bear your reproaches.
+
+Abraham
+Remember how I love you, and you will not be afraid.
+
+Mary
+It is useless. I cannot.
+
+===Chinese===
+亚伯拉罕
+犯罪是人，滞留罪中却是魔。谁当受公义的定罪？不是那些骤然跌倒的，而是那些拒不起身的。
+
+玛利亚
+我这可悲、可怜的受造之物！
+
+亚伯拉罕
+你为何扑倒在那里？为何一动不动、一言不发地伏在地上？起来，玛利亚！起来，我的孩子，听我说！
+
+玛利亚
+不！不！我怕。我受不住您的责备。
+
+亚伯拉罕
+想想我是何等爱你，你就不会害怕了。
+
+玛利亚
+没有用的。我不能。
+
+===Original===
+Abraham
+What but love for you could have made me leave the desert and relax the strict observance of our rule? What but love could have made me, a true hermit, come into the city and mix with the lascivious crowd? It is for your sake that these lips have learned to utter light, foolish words, so that I might not be known! Oh, Mary, why do you turn away your face from me and gaze upon the ground? Why do you scorn to answer and tell me what is in your mind.
+
+Mary
+It is the thought of my sins which crushes me. I dare not look at you; I am not fit to speak to you.
+
+Abraham
+My little one, have no fear. Oh, do not despair! Rise from this abyss of desperation and grapple God to your soul!
+
+Mary
+No, no! My sins are too great. They weigh me down.
+
+===Chinese===
+亚伯拉罕
+若不是对你的爱，还有什么能使我离开旷野、放宽我们严规的持守？若不是爱，还有什么能使我这真正的隐修士进城混迹于淫荡的人群？为了你，这双嘴唇才学会了说轻佻蠢笨的话，好叫人不认出我！啊，玛利亚，你为何把脸从我面前转开，双眼只盯着地面？你为何不屑回答，把心里的话告诉我？
+
+玛利亚
+是对我罪孽的思念压垮了我。我不敢看您；我不配同您说话。
+
+亚伯拉罕
+我的小人儿，不要害怕。啊，不要绝望！从这绝望的深渊里站起来，把上帝紧紧抱在你的灵魂上！
+
+玛利亚
+不，不！我的罪太重了。它们压得我沉下去。
+
+===Original===
+Abraham
+The mercy of heaven is greater than you or your sins. Let your sadness be dispersed by its glorious beams. Oh, Mary, do not let apathy prevent your seizing the moment for repentance. It matters not how wickedness has flourished. Divine grace can flourish still more abundantly!
+
+Mary
+If there were the smallest hope of forgiveness, surely I should not shrink from doing penance.
+
+Abraham
+Have you no pity for me? I have sought you out with so much pain and weariness! Oh shake off this despair which we are taught is the most terrible of all sins. Despair of God’s mercy—for that alone there is no forgiveness. Sin can no more embitter His sweet mercy than a spark from a flint can set the ocean on fire.
+
+Mary
+I know that God’s mercy is great, but when I think how greatly I have sinned, I cannot believe any penance can make amends.
+
+===Chinese===
+亚伯拉罕
+上天的仁慈大过你，也大过你的罪。让你的悲伤被它荣耀的光芒驱散吧。啊，玛利亚，莫让麻木拦阻你抓住悔改的时机。恶行如何猖獗都不要紧。神圣的恩宠能更加丰盛地茂长！
+
+玛利亚
+哪怕有一丝宽赦的希望，我也必不逃避补赎。
+
+亚伯拉罕
+你就不怜恤我吗？我寻你寻得何等辛劳疲惫！啊，甩掉这绝望吧——我们受教得知，它是一切罪中最可怕的。绝望于上帝的仁慈——唯独这一样不得宽赦。罪不能使祂甘甜的仁慈变苦，正如燧石上迸出的火星点不燃大海。
+
+玛利亚
+我知道上帝的仁慈浩大，可我一想到自己罪孽何等深重，便不能相信任何补赎能够弥补。
+
+===Original===
+Abraham
+I will take your sins on me. Only come back and take up your life again as if you had never left it.
+
+Mary
+I do not want to oppose you. What you tell me to do I will do with all my heart.
+
+Abraham
+My daughter lives again! I have found my lost lamb and she is dearer to me than ever.
+
+Mary
+I have a few possessions here—a little gold and some clothes. What ought I to do with them?
+
+Abraham
+What came to you through sin, with sin must be left behind.
+
+Mary
+Could it not be given to the poor, or sold for an offering at the holy altar?
+
+Abraham
+The price of sin is not an acceptable offering to God.
+
+===Chinese===
+亚伯拉罕
+我愿担当你的罪。你只管回来，重拾你的生活，仿佛从未离开过一样。
+
+玛利亚
+我不愿违背您。您吩咐我做什么，我都全心去做。
+
+亚伯拉罕
+我的女儿又活了！我寻回了迷失的羔羊，她比从前更亲了。
+
+玛利亚
+我在这里还有些财物——一点金子和几件衣裳。该怎么处置它们？
+
+亚伯拉罕
+从罪而来的，须随罪一同撇下。
+
+玛利亚
+不能分给穷人，或变卖了在神圣的祭坛前献作供品吗？
+
+亚伯拉罕
+罪的代价，不是上帝悦纳的祭品。
+
+===Original===
+Mary
+Then I will not trouble any more about my possessions.
+
+Abraham
+Look! The dawn! It is growing light. Let us go.
+
+Mary
+You go first, dearest father, like the good shepherd leading the lost lamb that has been found. The lamb will follow in your steps.
+
+Abraham
+Not so! I am going on foot, but you—you shall have a horse so that the stony road shall not hurt your delicate feet.
+
+Mary
+Oh, let me never forget this tenderness! Let me try all my life to thank you! I was not worth pity, yet you have shown me no harshness; you have led me to repent not by threats but by gentleness and love.
+
+===Chinese===
+玛利亚
+那我再也不为这些财物挂心了。
+
+亚伯拉罕
+看！天亮了！晨光渐明。我们走吧。
+
+玛利亚
+您先行，最亲爱的父亲，如好牧人引领寻回的迷途羔羊。羔羊必跟着您的脚步行走。
+
+亚伯拉罕
+不可这样！我步行便是，你——你要骑马，免得碎石硌伤你娇嫩的双足。
+
+玛利亚
+啊，愿我永不忘记这份慈柔！愿我毕生竭力报答您！我本不值得怜恤，您却不曾对我疾言厉色；您引导我悔改，不是靠威吓，而是靠温柔与爱。
+
+===Original===
+Abraham
+I ask only one thing, Mary. Be faithful to God for the rest of your life.
+
+Mary
+With all my strength I will persevere, and though my flesh may fail, my spirit never will.
+
+Abraham
+You must serve God with as much energy as you have served the world.
+
+Mary
+If His will is made perfect in me it will be because of your merits.
+
+Abraham
+Come, let us hasten on our way.
+
+Mary
+Yes, let us set out at once. I would not stay here another moment.
+
+===Chinese===
+亚伯拉罕
+我只求一件事，玛利亚。此生余下的岁月，对上帝忠贞不渝。
+
+玛利亚
+我必倾尽全力坚持到底，纵然肉体衰败，我的灵决不退缩。
+
+亚伯拉罕
+你事奉上帝，须拿出你事奉世界时的那股劲来。
+
+玛利亚
+祂的旨意若在我身上成全，那是靠您的功行。
+
+亚伯拉罕
+来，我们快上路吧。
+
+玛利亚
+好，我们即刻启程。这地方我一刻也不想多留。
+
+#### Scene VIII / 第八场
+
+===Original===
+Abraham
+Courage, Mary! You see how swiftly we have made the difficult and toilsome journey.
+
+Mary
+Everything is easy when we put our hearts into it.
+
+Abraham
+There is your deserted little cell.
+
+Mary
+God help me! It was the witness of my sin. I dare not go there.
+
+Abraham
+It is natural you should dread the place where the enemy triumphed.
+
+===Chinese===
+亚伯拉罕
+鼓起勇气，玛利亚！你看，这段艰辛劳苦的路，我们走得多快。
+
+玛利亚
+只要全心去做，什么事都容易。
+
+亚伯拉罕
+那就是你荒废的小室。
+
+玛利亚
+上帝助我！它是我的罪的见证。我不敢进去。
+
+亚伯拉罕
+你惧怕仇敌得胜之地，这是人之常情。
+
+===Original===
+Mary
+Where, then, am I to do penance?
+
+Abraham
+Go into the inner cell. There you will be safe from the wiles of the serpent.
+
+Mary
+Most gladly as it is your wish.
+
+Abraham
+Now I must go to my good friend Ephrem. He alone mourned with me when you were lost, and he must rejoice with me now that you have been found.
+
+Mary
+Of course.
+
+===Chinese===
+玛利亚
+那我该在哪里做补赎呢？
+
+亚伯拉罕
+进里面的小室去。在那里你可免受古蛇的诡计。
+
+玛利亚
+既是您的意愿，我甘愿之至。
+
+亚伯拉罕
+如今我须去见我的好友厄弗冷。你迷失时，唯他与我同哀；你寻回了，他也必与我同乐。
+
+玛利亚
+那是自然。
+
+#### Scene IX / 第九场
+
+===Original===
+Ephrem
+Well, brother! If I am not mistaken, you bring good news.
+
+Abraham
+The best in the world.
+
+Ephrem
+You have found your lost lamb?
+
+Abraham
+I have, and, rejoicing, have brought her back to the fold.
+
+Ephrem
+Truly this is the work of divine grace.
+
+Abraham
+That is certain.
+
+Ephrem
+How is she spending her days? I should like to know how you have ordered her life. What does she do?
+
+===Chinese===
+厄弗冷
+哎呀，弟兄！若我没有看错，你带来了好消息。
+
+亚伯拉罕
+天下最好的消息。
+
+厄弗冷
+你寻回迷失的羔羊了？
+
+亚伯拉罕
+寻回了，并且欢欢喜喜把她带回了羊栈。
+
+厄弗冷
+这实在是神圣恩宠的作为。
+
+亚伯拉罕
+确然无疑。
+
+厄弗冷
+她这些日子怎么过？我想知道你如何安排她的生活。她做些什么？
+
+===Original===
+Abraham
+All that I tell her.
+
+Ephrem
+That is well.
+
+Abraham
+Nothing is too difficult for her—nothing too hard. She is ready to endure anything.
+
+Ephrem
+That is better.
+
+Abraham
+She wears a hair shirt, and subdues her flesh with continual vigils and fasts. She is making the poor frail body obey the spirit by the most rigorous discipline.
+
+Ephrem
+Only through such a severe penance can the stains left by the pleasures of the flesh be washed away.
+
+===Chinese===
+亚伯拉罕
+凡我吩咐的，她都照行。
+
+厄弗冷
+这就好了。
+
+亚伯拉罕
+没有什么对她太难——没有什么太苦。任何事她都甘愿承受。
+
+厄弗冷
+那就更好了。
+
+亚伯拉罕
+她身穿苦衣，以不断的守夜和斋戒克制肉体。她以最严苛的苦修，使这可怜脆弱的身体顺服于灵魂。
+
+厄弗冷
+唯有借着这般严厉的补赎，肉身逸乐留下的污痕才能洗净。
+
+===Original===
+Abraham
+Those who hear her sobs are cut to the heart, and the tale of her repentance has turned many from their sins.
+
+Ephrem
+It is often so.
+
+Abraham
+She prays continually for the men who through her were tempted to sin, and begs that she who was their ruin may be their salvation.
+
+Ephrem
+It is right that she should do this.
+
+Abraham
+She strives to make her life as beautiful as for a time it was hideous.
+
+Ephrem
+I rejoice at what you tell me. To the depths of my heart.
+
+===Chinese===
+亚伯拉罕
+听见她呜咽的人无不痛彻心肺，她悔改的传闻已使许多人转离罪恶。
+
+厄弗冷
+事情往往如此。
+
+亚伯拉罕
+她不断为那些因她而受诱犯罪的人祈祷，恳求那曾毁灭他们的她，能成为他们的救恩。
+
+厄弗冷
+她这样做是理所应当的。
+
+亚伯拉罕
+她正竭力使自己的生活，变得如它一度那般丑陋一样美丽。
+
+厄弗冷
+你所讲的使我欢喜。欢喜到心底。
+
+===Original===
+Abraham
+And with us rejoice phalanxes of angels, praising the Lord for the conversion of a sinner.
+
+Ephrem
+Over whom, we are told, there is more joy in heaven than over the just man who needs no penance.
+
+Abraham
+The more glory to Him, because there seemed no hope on earth that she could be saved.
+
+Ephrem
+Let us sing a song of thanksgiving—let us glorify the only begotten Son of God, Who of His love and mercy will not let them perish whom He redeemed with His holy blood.
+
+Abraham
+To Him be honour, glory, and praise through infinite ages. Amen.
+
+===Chinese===
+亚伯拉罕
+与我们同乐的，还有列队的天使，他们为一个罪人的归正赞美主。
+
+厄弗冷
+我们受教得知，天上为一个罪人欢喜，比为那无需补赎的义人欢喜更大。
+
+亚伯拉罕
+愿祂更得荣耀，因为地上本已无她可得救的指望。
+
+厄弗冷
+让我们同唱感恩之歌——让我们荣耀上帝的独生子，祂以祂的仁爱与慈悲，绝不容祂用圣血所救赎的人灭亡。
+
+亚伯拉罕
+愿尊贵、荣耀与赞颂都归与祂，直到无穷无尽的时代。阿们。
 
 ## Paphnutius / 帕夫努提乌斯
 
@@ -9018,48 +8982,6 @@ Thais! Thais! Oh, loving humble spirit, pass to thy glory!  … Angels lead her 
 帕夫努提乌斯
 泰绮丝！泰绮丝！啊，充满爱与谦卑的灵魂，去承受你的荣耀吧！……众天使引领她进入乐园！……啊，不受造之美，无形无相而存在于真理之中，求您允准这即将消解的人身各部归于它们原初的元素！求您允准那自上赐下的灵魂翱翔于光明与喜乐，允准这身体在大地柔软的怀中得享安息，直到那一日——灰烬重聚，生气的汁液重回血脉——这同一个泰绮丝复活过来，仍如从前一样成为完全的人，站在那光荣的白色羊群之中，被引入永恒的喜乐！求您应允，啊，您这惟一是您所是的那一位——您活着、掌权，在三一完美的合一中得享荣耀，直到无穷无尽的时代！
 
-## Prefaces of Roswitha / 罗斯维塔的序言
-
-### Preface to the Plays of Hrotswitha, German Religious and Virgin of the Saxon Race / 德意志修女、萨克森族贞女罗斯维塔剧作序
-
-===Original===
-There are many Catholics, and we cannot entirely acquit ourselves of the charge, who, attracted by the polished elegance of the style of pagan writers, prefer their works to the holy scriptures. There are others who, although they are deeply attached to the sacred writings and have no liking for most pagan productions, make an exception in favour of the works of Terence, and, fascinated by the charm of the manner, risk being corrupted by the wickedness of the matter. Wherefore I, the strong voice of Gandersheim, have not hesitated to imitate in my writings a poet whose works are so widely read, my object being to glorify, within the limits of my poor talent, the laudable chastity of Christian virgins in that selfsame form of composition which has been used to describe the shameless acts of licentious women. One thing has all the same embarrassed me and often brought a blush to my cheek. It is that I have been compelled through the nature of this work to apply my mind and my pen to depicting the dreadful frenzy of those possessed by unlawful love, and the insidious sweetness of passion﻿—things which should not even be named among us. Yet if from modesty I had refrained from treating these subjects I should not have been able to attain my object﻿—to glorify the innocent to the best of my ability. For the more seductive the blandishments of lovers the more wonderful the divine succour and the greater the merit of those who resist, especially when it is fragile woman who is victorious and strong man who is routed with confusion.
-
-I have no doubt that many will say that my poor work is much inferior to that of the author whom I have taken as my model, that it is on a much humbler scale, and indeed altogether different.
-
-===Chinese===
-天主教徒中有许多人，为异教作家笔下典雅工丽的文风所吸引，宁取其作品而舍圣经——对此指摘，我们自己也难辞其咎。另有一些人，虽深爱圣典，对大多数异教著述并无好感，却对泰伦提乌斯的作品网开一面；他们为其笔致之妩媚所迷，便有被题材之邪恶所腐蚀的危险。因此之故，我，甘德斯海姆的强音，才毫不犹豫地在写作中模仿一位作品流传如此之广的诗人；我的目标是：在我菲薄才力所及的范围内，用那曾用来描写淫荡女子无耻行径的同一种文体，来颂扬基督徒贞女们值得赞美的贞洁。尽管如此，有一件事始终令我窘迫，常使我双颊绯红。那就是：受这部作品性质所迫，我不得不运思动笔，去描绘那些被非法爱欲所附身者的可怖癫狂，以及情欲的阴柔甘甜——这些事在我们中间连提都不该提。然而，倘若我出于羞怯而回避这些题材，我便无法达成我的目标——竭尽所能地颂扬无辜者。因为求爱者的蛊惑越是诱人，天主的援救便越是奇妙，抗拒者的功德便越是伟大——尤其当得胜者是柔弱的女子、溃逃者是刚强的男子之时。
-
-我毫不怀疑，许多人会说，我这部拙作远逊于我所奉为楷模的那位作家，其格局卑微得多，实则全然是另一回事。
-
-===Original===
-Well, I do not deny this. None can justly accuse me of wishing to place myself on a level with those who by the sublimity of their genius have so far outstripped me. No, I am not so arrogant as to compare myself even with the least among the scholars of the ancient world. I strive only, although my power is not equal to my desire, to use what talent I have for the glory of Him Who gave it me. Nor is my self-love so great that I would, to avoid criticism, abstain from proclaiming wherever possible the virtue of Christ working in His saints. If this pious devotion gives satisfaction I shall rejoice; if it does not, either on account of my own worthlessness or of the faults of my unpolished style, I shall still be glad that I made the effort.
-
-In the humbler works of my salad days I gathered up my poor researches in heroic strophes, but here I have sifted them into a series of dramatic scenes and avoided through omission the pernicious voluptuousness of pagan writers.
-
-===Chinese===
-好吧，对此我并不否认。谁也不能公允地指斥我，说我想将自己与那些凭天才之崇高而远远超越我的人相提并论。不，我还不至于傲慢到将自己与古代学者中最微末者相比。我只是勉力而为——尽管心力不逮夙愿——将仅有的才赋用于荣耀那赐我才赋的主。我的自爱也没有大到那种地步：为了免遭非议，便不去处处传扬基督在其圣徒身上运行的德能。倘若这份虔诚的奉献能令人满意，我自当欢喜；倘若不能——无论是因为我自身的无价值，还是因为我未加润饰的文风的缺陷——我仍将为自己做过这份努力而欣然。
-
-在青涩年华那些较为卑微的作品里，我曾以史诗诗节收辑我可怜的研习所得；而在此处，我将它们筛入一连串戏剧场面之中，并借助省略，避开了异教作家那有害的淫艳之笔。
-
-### Epistle of the Same to the Learned Patrons of This Book / 同一作者致本书博学恩主的书信
-
-===Original===
-To you, learned and virtuous men, who do not envy the success of others, but on the contrary rejoice in it as becomes the truly great, Hrotswitha, poor humble sinner, sends wishes for your health in this life and your joy in eternity.
-
-===Chinese===
-致你们这些博学而高尚的人——你们不妒忌他人的成功，反而如同真正伟大者所当为的那样为之欢喜——罗斯维塔，这贫穷卑微的罪人，谨祝诸君今生安康，并于永恒中得享喜乐。
-
-===Original===
-I cannot praise you enough for your humility, or pay an adequate tribute to your kindness and affection. To think that you, who have been nurtured in the most profound philosophical studies and have attained knowledge in perfection, should have deigned to approve the humble work of an obscure woman! You have, however, not praised me but the Giver of the grace which works in me, by sending me your paternal congratulations and admitting that I possess some little knowledge of those arts the subtleties of which exceed the grasp of my woman’s mind. Until I showed my work to you I had not dared to let anyone see it except my intimate companions. I came near abandoning this form of writing altogether, for if there were few to whom I could submit my compositions at all there were fewer still who could point out what needed correction and encourage me to go on. But now, reassured by your verdict (is it not said that the testimony of three witnesses is “equivalent to the truth”?), I feel that I have enough confidence to apply myself to writing, if God grants me the power, and that I need not fear the criticism of the learned whoever they may be. Still, I am torn by conflicting feelings. I rejoice from the depths of my soul that the God through Whose grace alone I am what I am should be praised in me, but I am afraid of being thought greater than I am. I know that it is as wrong to deny a divine gift as to pretend falsely that we have received it. So I will not deny that through the grace of the Creator I have acquired some knowledge of the arts. He has given me the ability to learn﻿—I am a teachable creature﻿—yet of myself I should know nothing. He has given me a perspicacious mind, but one that lies fallow and idle when it is not cultivated. That my natural gifts might not be made void by negligence I have been at pains, whenever I have been able to pick up some threads and scraps torn from the old mantle of philosophy, to weave them into the stuff of my own book, in the hope that my lowly ignorant effort may gain more acceptance through the introduction of something of a nobler strain, and that the Creator of genius may be the more honoured since it is generally believed that a woman’s intelligence is slower. Such has been my motive in writing, the sole reason for the sweat and fatigue which my labours have cost me. At least I do not pretend to have knowledge where I am ignorant. On the contrary, my best claim to indulgence is that I know how much I do not know.
-
-Impelled by your kindly interest and your express wish I come, bowing low like a reed, to submit this little work to your judgment. I wrote it indeed with that idea in my mind, although doubt as to its merits has made me withhold it until now. I hope you will revise it with the same careful attention that you would give to a work of your own, and that when you have succeeded in bringing it up to the proper standard you will return it to me, that I may learn what are its worst faults.
-
-===Chinese===
-诸君的谦抑，我赞誉不尽；诸君的仁厚与慈爱，我更无以为报。你们自最精深的哲学研究中受教养，学识臻于至境，竟肯垂青一个无名女子的卑微之作，思之何胜感荷！然而，诸君所称赞的并非我，而是那在我身上运行之恩宠的赐予者：你们赐我慈父般的嘉勉，承认我对那些技艺略有所知——尽管其精微之处本非我这女子的心智所能尽窥。在将作品呈送诸君之前，除几位亲密的同伴外，我不敢让任何人过目。我一度几乎要彻底放弃这种写作；因为肯于接纳我文稿的人本已寥寥，能指出何处须加订正、并勉励我继续写下去的人，更是少之又少。而如今，得了诸君的裁断（岂不闻三人之见证即「等同于真实」么？），我便安心了：倘若天主赐我力量，我自信可以专志写作，且无论博学者为谁人，都不必畏惧他们的批评。然而，我心中仍被相互冲突的情感撕扯着。我自灵魂深处欢喜，因为那唯凭其恩宠我才得成为我的天主，在我身上受了颂赞；可我又惧怕被人估量得高于我的实际。我知道，妄称已受天赐与谎称未受天赐，其罪相当——否认一项神性恩赐之错，正如谎称自己已领受此项恩赐之错。所以我不否认：托造物主之恩，我确曾习得一些技艺知识。祂赐我可教之性——我本是可教的受造物——但凭我自己，本一无所知。祂赐我敏锐的心智，但这心智不经耕耘，便只能休耕闲置。为了不让疏懒废掉我的天资，我一有机会拾得几缕从哲学古袍上撕下的线头与碎布，便不辞辛苦地将它们织入我自己这本书的质料之中；我盼着我这卑微无知的努力，或因掺入几分更高贵的质素而多得几分接纳；也盼着天才的造物主因之更受尊荣——既然世人普遍认为，女子的智力较为迟缓。这便是我写作的动机，也是我的劳作使我流汗受累的唯一缘由。至少，在我不通之处，我不假装通晓。恰恰相反，我请求宽宥的最有力理由，正是我知道自己何其无知。
-
-为诸君的仁厚关切与明言愿望所促，我如芦苇般深深俯首，将这小小的作品呈交诸君裁夺。我写作时心中确实怀着此念，只是对其价值的疑虑，使我一直扣留至今。我冀望诸君以对待自己著作的那份细心来审订它；待诸君将它修润到应有的水准之后，再将它归还于我，好让我得知它最严重的缺陷何在。
-
 ## Sapientia / 萨皮恩提亚
 
 ### Argument / 剧情
@@ -10903,3 +10825,81 @@ O Lord, receive her soul! Amen.
 
 贵妇们
 哦主啊，求你接收她的灵魂！阿们。
+
+## A Note on the Acting of the Plays / 关于剧本演出的一点说明
+
+===Original===
+The evidence that Roswitha’s plays were intended for representation has already been discussed. If they were ever acted in her own time at Gandersheim by members of the community, we need not assume that the performances were ludicrously artless. We have only to read contemporary descriptions of the celebrations of great feasts in monasteries in the so-called “dark ages,” or to observe how strong is the element of significant and controlled “action” in the ceremonial of the Catholic Church as it exists today, to imagine that people accustomed to take part in these dramatic services would have little difficulty in giving an impressive performance of a religious play. Even if we discard the theory that such performances took place, an imaginative conception of what they might have been like will save us, if we desire to act these plays now, from adopting an exaggeratedly primitive method. It is our duty to do our best for them, neglecting no means of emphasizing their dramatic strength and helping their dramatic weakness. As we have no authority in a known “convention” to guide us, the least we can do is to refrain from inventing a comically crude one based on an arrogant condescension to past ignorance of what in any century is dramatically effective.
+
+When *Callimachus* was brought on to the modern stage a misleading impression of Roswitha’s ability as a dramatist was created by a calculated childishness in the interpretation. All the characters were kept in view of the audience whether they were concerned in a scene or not, and the end of each scene was marked, as the end of an over is marked in cricket, by a general change in positions. Roswitha’s piety was held up to ridicule, and her glorification of chastity burlesqued to the satisfaction of those to whom jokes at the expense of old-fashioned virtues never fail to appeal. Drusiana’s prayer that she might die rather than yield to Callimachus was greeted with shouts of laughter. And it was said that the mirth was natural and inevitable because Roswitha’s manner is so naive! Yet if she is treated on her merits, not as an archaic freak, she can be impressive enough on the stage as Edith Craig’s production of *Paphnutius* proved. In this production the abrupt transition from scene to scene was bridged by the singing of plainsong melodies, derived from MSS. of the ninth century. The suggestions for action in the lines were examined with sympathetic insight, and developed with imagination. The actors and actresses took their task seriously and used all their skill in making the characters live. The old story of the conversion of Thais became new, and although many found Roswitha’s treatment of it unpalatable, none found it ludicrous. A comparison of the divergent impressions made by the Roswitha of *Callimachus* and the Roswitha of *Paphnutius* is a lesson in the difficulty of sifting what the dramatist has done from what the interpreter has done, a difficulty all the greater when the text of a play is not available. Now that *Callimachus* can be read it will be easier for those who saw its solitary performance to recognize that it was travestied on the stage.
+
+Imagination, sympathy with Roswitha’s uncompromising religious faith, a few sets of curtains, or an interchangeable scene, actors capable either by nature or training of extracting a pound of effect out of an ounce of dialogue, are the foundations on which performances of these plays can be built. *Paphnutius*, *Abraham*, and *Callimachus* are obviously more actable than the others, but I feel that a great deal might be done with *Sapientia*. Perhaps one day it will be possible to arrange a Roswitha “cycle” for the edification of a few enthusiasts. Meanwhile those who share my belief that plays are not plays until they are acted, can amuse themselves by thinking over different methods of representation.
+
+===Chinese===
+罗斯维塔的剧本本为演出而作，相关证据前文已经讨论过。倘若这些剧本在她那个时代确曾在甘德斯海姆由修会成员搬演过，我们也不必假定那些演出拙劣得可笑。我们只需读一读所谓「黑暗时代」修道院盛大节庆的同代记述，或者看一看时至今日天主教会礼仪中那种意味深长而又收放有度的「动作」成分是何等浓厚，便可想见：惯于参与这类富含戏剧性的礼仪的人们，要把一出宗教剧演得动人心魄，并无多大困难。即便我们摈弃这种演出确曾发生过的假说，只要我们今日还想搬演这些剧本，对当年演出可能是什么样子抱一份富于想象的构想，也能使我们免于采用一种夸张到原始程度的手法。为这些剧本尽我们所能，是我们的本分：凡能彰显其戏剧之长、扶助其戏剧之短的手段，皆不可忽略。既然没有一种公认的「程式」可作我们的权威指引，那么我们至少可以做到：不要出于对前人不识戏剧效力之常理的傲慢俯就，去发明一套滑稽粗陋的新程式。
+
+当《卡利马科斯》被搬上现代舞台时，诠释中一种刻意为之的幼稚化，给罗斯维塔作为剧作家的才能造成了错误的印象。所有角色无论是否参与某一场戏，都被一直留在观众眼前；每一场的结束，都以全体演员变换位置的队形来标示，就像板球赛中一轮投球的结束那样。罗斯维塔的虔敬被拿来取笑，她对贞洁的颂扬被滑稽戏仿，以满足那些人——拿老式美德开玩笑的噱头，对他们是永不失灵的妙品。德鲁西娅娜宁死不肯屈从卡利马科斯的祷词，竟迎来哄堂大笑。还有人辩解说，这阵阵笑闹是自然而不可避免的，因为罗斯维塔的笔法如此天真！然而，只要按其实际价值来对待她，而不是把她当成一件古怪的出土旧物，她在舞台上完全可能动人心魄——伊迪丝·克雷格执导的《帕夫努提乌斯》便是明证。在那次演出中，场次之间的突兀转换，用素歌旋律的吟唱来弥缝过渡，那些曲调采自 9 世纪的手抄本。台词中蕴含的动作提示，得到富有同情心的洞察审视，并以想象力加以发挥。男女演员都郑重对待自己的任务，使出全部本领让角色活起来。泰绮丝皈依的古老故事焕然一新；尽管许多人觉得罗斯维塔的处理难以下咽，却没有人觉得它可笑。把《卡利马科斯的罗斯维塔》与《帕夫努提乌斯的罗斯维塔》留下的两种截然相反的印象加以对照，便是一课生动的教训：要从诠释者之所为中筛出剧作家之所为，何其之难；当剧本文本无从得见时，这难处更倍增。如今《卡利马科斯》已经可以读到，当年看过它那唯一一场演出的人，将更容易认清：它在舞台上是被糟蹋了。
+
+想象力，对罗斯维塔那种绝无妥协的宗教信仰的同情体认，几组幕布或一套可换置的景片，再加上一批凭天性或训练便能从一盎司对白中榨出一磅效果的演员——这些便是搬演这些剧本可以倚为根基的东西。《帕夫努提乌斯》、《亚伯拉罕》与《卡利马科斯》显然比其余几部更宜于演出，但我觉得，《萨皮恩提亚》也大有可为。或许有朝一日，能够为少数热心之士编排一套罗斯维塔「连本剧」，使之从中获得教益。与此同时，凡与我同信「剧本不经搬演便不成其为剧本」的人，尽可以在心里细细琢磨各种不同的演出方法，以自娱其间。
+
+## Endnotes / 尾注
+
+===Original===
+1. Since this was written, an English translation of one of the plays, *Abraham*, has been issued by a private press. ↩︎
+
+===Chinese===
+1. 自本文写成以来，其中一部剧作《亚伯拉罕》（*Abraham*）的英译本已由一家私人出版社印行。 ↩︎
+
+===Original===
+2. I have adopted this form of the name in preference to “Hrotsuitha,” “Hrotswitha,” or “Hrosvitha,” as being more easily pronounced and more pleasant to the eye. The name is said to be derived from the old Saxon word “Hrodsuind” (strong voice), a derivation accepted by Roswitha herself in her preface to her plays, when she writes “*ego, clamor validus Gandeishermensis*,” and approved by Grimm. ↩︎
+
+===Chinese===
+2. 我采用这个名字的此种拼法，而舍弃「Hrotsuitha」「Hrotswitha」或「Hrosvitha」，因其更易上口、更悦目。据说此名源自古萨克森语词「Hrodsuind」（强音）；罗斯维塔本人在其剧作序言中写下「*ego, clamor validus Gandeishermensis*」（我，甘德斯海姆的强音）时，便已认可这一词源，格林对此亦表赞同。 ↩︎
+
+===Original===
+3. Believing that the representation of the plays is possible, even desirable, I have also aimed at making the dialogue *speakable*. ↩︎
+
+===Chinese===
+3. 我相信这些剧本可以搬演，甚至值得搬演，因此我还力求使对白便于上口（*speakable*）。 ↩︎
+
+===Original===
+4. The manuscript is now in the Munich City Library. Recently another manuscript, containing four of the six dramas, is reported to have been discovered among the state archives of Cologne. (*Times* Berlin Correspondent, May 9, 1922.) ↩︎
+
+===Chinese===
+4. 该手稿今存慕尼黑市立图书馆。据报，最近在科隆的国家档案中又发现了一部手稿，载有六部剧作中的四部。（《泰晤士报》柏林通讯记者，1922 年 5 月 9 日。） ↩︎
+
+===Original===
+5. Since this was written *Callimachus* (translation by Arthur Waley) has been produced by the Art Theatre. *Paphnutius*, in my translation, was produced by Miss Edith Craig for the Pioneer Players at the Savoy Theatre on June 4, 1914, Miss Ellen Terry appearing in the part of the Abbess. ↩︎
+
+===Chinese===
+5. 自本文写成以来，《卡利马科斯》（*Callimachus*，亚瑟·韦利译本）已由艺术剧院搬演。拙译《帕夫努提乌斯》（*Paphnutius*）则于 1914 年 6 月 4 日由伊迪丝·克雷格小姐为先驱剧社（Pioneer Players）搬上萨伏伊剧院，埃伦·特里小姐饰演院长修女一角。 ↩︎
+
+===Original===
+6. Celtes prints this as part of the text; Magnin as a direction, on the ground that it is *introducuntur*, not *introducautur* in the MS. ↩︎
+
+===Chinese===
+6. 策尔蒂斯将此语排作正文的一部分；马尼南则排作舞台提示，理由是手稿中作 *introducuntur*（他们被引上场），而非 *introducautur*。 ↩︎
+
+===Original===
+7. Another “stage direction” omitted by Celtes. ↩︎
+
+===Chinese===
+7. 另一条被策尔蒂斯略去的「舞台提示」。 ↩︎
+
+===Original===
+8. This admonition to “spectators” is in the MS. and seems inexplicable if Roswitha wrote her plays to be read, not performed. ↩︎
+
+===Chinese===
+8. 这则对「观众」的训示见于手稿；倘若罗斯维塔写剧只为供人阅读而非演出，此语便似乎无从解释。 ↩︎
+
+===Original===
+9. When *Paphnutius* was acted, the dialogue of the “disciples” was allotted to several different actors, with the interesting result that some definite characters emerged. ↩︎
+
+===Chinese===
+9. 《帕夫努提乌斯》上演时，「众门徒」的对白分派给了数位不同的演员，结果颇有意味：几个轮廓分明的人物竟由此浮现出来。 ↩︎
+
+===Original===
+10. It has been my duty to preserve this rather tiresome numerical discourse, which no doubt Roswitha introduced to impress the “learned men” to whom she submitted her work, because it throws an interesting light on the studies pursued in such a monastery as Gandersheim in the 10th century. Equivalent modern English terms have been employed where the original, by change of usage, has become misleading. For example, “divisor” and “quotient” have been substituted for “denomination” and “quantity.” ↩︎
+
+===Chinese===
+10. 保留这段相当累赘的数理议论，是我的职责所在；罗斯维塔写入它，无疑是为了折服她呈送作品的那些「博学之士」，而这段文字恰好生动地映照出 10 世纪甘德斯海姆这类修道院中所研习的学问。凡因用法变迁而已致误解的原始用语，均已改用意义相当的现代英语术语；例如以「divisor」（除数）与「quotient」（商）替换了「denomination」与「quantity」。 ↩︎

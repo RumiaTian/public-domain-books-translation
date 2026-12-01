@@ -11,10 +11,6 @@ The Green Hat
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -81,8 +77,6 @@ Downwards to my door I looked, and there was a green hat before my door. The lig
 我俯瞰向自家的门前，只见门前正伫立着一顶绿礼帽。绵羊街那盏独灯的光晕恰好洒落在它四周，正因如此我才看清了那是一顶绿礼帽，质地似是某种软呢，戴得英姿飒爽：毫无疑问，正是那些坐拥凡百帽饰的女子专为运动闲趣而特意佩戴的样式。
 
 ### II / 第二节
-
-### II /
 
 ### II /
 

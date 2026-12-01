@@ -1,25 +1,3 @@
-## Endnotes / 译注
-
-===Original===
-1. These cyamos-leaves were actually used for kitchen-utensils by the people of Alexandria; and their sale provided a regular livelihood. ↩︎
-2. Stone wells on the banks of the Nile, in which the water rose and fell as in the river itself; marked columns indicated the maximum, minimum and middle gauge. Inspectors informed the people beforehand how high the Nile would rise and when the stream would be likely to overflow its banks. ↩︎
-3. Caleb’s description of Saba owes very little to the author’s invention. Nearly all these details upon Arabia Felix will be found set forth in Strabo’s Geography. ↩︎
-
-===Chinese===
-1. 亚历山大里亚的居民确实用这种基阿莫斯树叶（cyamos-leaves）制作厨房用具；贩卖它们足以维持一份稳定的生计。 ↩︎
-2. 尼罗河岸上的石井，井中之水如河水本身一样涨落；柱上标有刻度，指示最高、最低与中间水位。监察人员会预先告知民众尼罗河将涨到多高、河水何时可能漫过堤岸。 ↩︎
-3. 卡莱布对萨巴的描述几乎全无作者的虚构。关于幸福阿拉伯（Arabia Felix）的这些细节，几乎都可详见斯特拉波（Strabo）的《地理学》。 ↩︎
-
-===Original===
-4. The Red Sea. ↩︎
-5. The old canal through the Isthmus of Suez. ↩︎
-6. Here follow the hour, day and month. ↩︎
-
-===Chinese===
-4. 即红海。 ↩︎
-5. 即穿过苏伊士地峡的古运河。 ↩︎
-6. 此处原文接下去是时、日、月。 ↩︎
-
 ## I / 一
 
 ===Original===
@@ -944,160 +922,6 @@ Meanwhile Caleb had had the cups of sherbet handed round. Uncle Catullus thought
 
 这其间卡莱布已让人把一杯杯果子露端了上来。卡图卢斯叔父觉得味道特别好，认为卢基乌斯的厨子真该把这个埃及方子记下来；卢基乌斯却把自己那杯给了塔拉尔，小家伙用黑手指贪婪地舀着吃。
 
-## IX / 九
-
-===Original===
-In the strange bright summer night of light, lit by the sheen of the stars and the glow of the lamps, Canopus rose amid its slender obelisks and its spreading palm-trees. The barges lay moored to the long quay, one beside the other. One solemn train of pilgrims after another flowed down the street to the temple of Serapis. The town was alive with the whisper of music and aglow with illumination.
-
-It was midnight. From the temple of Serapis heavy gong-strokes sounded, like a divine, golden thunder rolling at regular intervals under the stars. The singing processions, bathed in torchlight, streamed towards the temple.
-
-There was a wide avenue paved with large, square stones. This avenue, or dromos, led to the sanctuary, the temenos, along a double row of immense basalt sphinxes, half woman, half lioness; half man, half bull. They were drawn up like superhuman sentinels that had turned to stone; and their great human faces stared raptly into the night. In between the sphinxes, the coloured lamps and lanterns blossomed like lotus-flowers, glowing blue, red and yellow.
-
-===Chinese===
-在这个奇异的、明亮的夏日光之夜——星光与灯光交相辉映的夜里，卡诺珀斯在纤细的方尖碑与舒展的棕榈树之间耸立着。游船一艘挨着一艘，泊在长长的码头边。一队又一队庄重的朝圣行列，沿着街道涌向萨拉皮斯神庙。全城活跃着音乐的低语，辉映着灯火。
-
-正是午夜。萨拉皮斯神庙里响起沉重的锣声，像神圣的、金色的雷鸣，在星辰之下按着节律滚动。唱着颂歌的行列沐在火把光里，涌向神庙。
-
-有一条宽阔的大道，铺着大块的方石。这条大道，即圣道（dromos），沿着两排巨大的玄武岩斯芬克斯（sphinx），通向圣所、圣域（temenos）：那些斯芬克斯半是女人、半是母狮；半是男人、半是公牛。它们列队而立，宛如化为石头的超人卫兵；巨大的人面出神地凝视着夜色。斯芬克斯之间，彩灯与灯笼如莲花朵朵绽放，闪着蓝、红、黄的光。
-
-===Original===
-The processions streamed into the dromos at pilgrims’ pace. Through the dromos they reached the first propylaeum, then the second, the third, the fourth. These consisted of a gigantic series of heavy pylons, painted with hieroglyphics: a veritable forest of pylon-trunks rising in serried ranks of frowning columns and crowned with heavy architraves which seemed to support the starry realm of the summer night itself. Through these endless rows of pillars the dense multitude of pilgrims in search of their dreams marched to the music of hymns. It marched with its steady, slow, regular, religious tread. And monotonous as the rhythm of its march was the melody of its hymn, borne upon ever the same harp-chords.
-
-Lucius’ procession marched with the others. He walked gravely, with Catullus by his side; Thrasyllus followed; the slaves, male and female, followed. In front of him strode his musicians, singers and dancers. And Cora’s voice rose only a little higher in the ever-repeated hymn to the god Serapis.
-
-The temple itself produced a sense of infinity. An immense forecourt, or pronaos, soared on high with its pillars, a forest of pylons crowned by the roof, with its painted hieroglyphics. The pronaos gave admittance to the sanctuary, the holy of holies, an immeasurable empty space, without image, without altar, without anything. Nevertheless as it were a mysterious sanctity descended here, because of the height, the impressive, colossal dimensions. The “wings,” or pteres, the two sidewalls, sculptured with symbolic bas-reliefs, painted gold, azure and scarlet, approached each other with slanting lines in a mystic perspective, where a cloud of fragrance hovered like a conflagration. Behind this the holy of holies lost itself, the abode of the god, of Serapis; invisible the statue. A swarm of acolytes, zacori and neocori, were officiating on ascending stairs, in worship before close-drawn hyacinth curtains.
-
-===Chinese===
-朝圣的行列以朝圣者的步伐涌进圣道。穿过圣道，他们到达第一道塔门（propylaeum），然后是第二道、第三道、第四道。那是一系列巨大而沉重的塔门（pylon），绘着象形文字：真可谓一片塔门的森林，森然成列的塔身巍然耸起，顶着沉重的大梁，仿佛支撑着夏夜的星空本身。穿过这些无穷无尽的柱列，密集的寻梦朝圣者在颂歌的乐声中行进。他们迈着沉稳、缓慢、规整而虔诚的步子。行进的节奏如何单调，颂歌的旋律也同样单调，永远乘在同样的竖琴和弦上。
-
-卢基乌斯的行列随众人一同行进。他庄重地走着，卡图卢斯叔父在旁；特拉叙卢斯跟着；男女奴隶们跟着。他前面走着他的乐师、歌者与舞者。在那反复吟唱的萨拉皮斯颂歌中，科拉的嗓音只是略高出些许。
-
-神庙本身给人一种无穷无尽之感。巨大的前庭，即前殿（pronaos），带着它的柱列高耸而上，一片塔门的森林，冠以殿顶，绘满象形文字。前殿再往里便是圣所，至圣之所——一片不可度量的空阔，没有神像，没有祭坛，没有任何东西。然而一种神秘的圣洁仿佛降临于此，因为它的高度，因为它那慑人的、巨大的尺度。「两翼」，即侧墙（pteres），雕着象征性的浮雕，漆成金色、青色与绯红，以斜线在神秘的透视中彼此逼近，那里一团香雾如火燎般缭绕不散。在这后面，至圣之所渐渐隐没，那是神、萨拉皮斯的居所；神像无形可见。一大群侍祭——扎科里（zacori）与尼奥科里（neocori）——在逐级升起的阶梯上执事，在拉拢的风信子色帘幕前礼拜。
-
-===Original===
-The processions divided themselves along the wings, the sidewalls, as directed by the temple-keepers’ wands. It was as though a broad stream were dividing into two rivers. At the end of the wings, behind the holy of holies, flights of stairs widened in the open night, leading to terraces, the one ever higher than the other, so that they could not be overlooked. The golden gong-strokes solemnly rolled and thundered, echoing heavily and loudly.
-
-Over the terraces, in a constant round, up and down, marched the chief priests, the hieropsalts, the hieroscopes, the hierogrammats, the pastophors, the sphagists and the stolists. The hieropsalts sang the hymns to the sacred harps; the hieroscopes prophesied from the entrails of victims; the hierogrammats guarded the secrets of the Hermetic wisdom; the pastophors carried the images of Anubis, with the dog’s head, in silver boats; the sphagists were the sacrificial priests; the stolists served the sacred images, adorned them, tended them with ever clean and perfumed hands. But among the hierogrammats strode the prophets. They had beheld the godhead face to face; they knew the past and the future, they knew the meaning of the sacred dreams. They were very holy; and the oldest of them were most holy. Whenever they approached, the people sank to the ground and kissed the pavement, with hands uplifted.
-
-The sacred hour approached, the hour when Serapis would send the sacred dreams from heaven, out of the sun itself, when all the procession would have streamed in, when the gates of the dromos would have slammed with their ponderous monolithic doors, when the last gong-stroke would clatter away in the sacred night.
-
-From the terraces the town, the canal, and the lake lay visible as in one golden shimmer of lights. But on the terraces themselves suddenly an incredible stillness reigned. Not a voice, not a rustle sounded from out of that multitude of thousands. And on the granite pavement the pilgrims were stretched one beside the other.
-
-===Chinese===
-行列顺着神庙执事的手杖指引，沿着两翼侧墙分开，仿佛一道宽阔的水流分作两条河。在两翼尽头、至圣之所的后面，一段段阶梯在露天的夜色里拓展开来，通向层层平台，一层比一层高，不容一眼看尽。金色的锣声庄严地滚动、轰鸣，回声沉重而响亮。
-
-平台上，祭司长们循环不息地上下巡行：圣咏祭司（hieropsalt）、占卜祭司（hieroscope）、圣书祭司（hierogrammat）、抬像祭司（pastophor）、宰牲祭司（sphagist）与圣衣祭司（stolist）。圣咏祭司们和着神圣的竖琴唱颂歌；占卜祭司们凭祭牲的内脏预言；圣书祭司们守护赫尔墨斯智慧（Hermetic wisdom）的秘密；抬像祭司们抬着银船里狗首的阿努比斯（Anubis）神像；宰牲祭司们是司掌献祭的祭司；圣衣祭司们侍奉圣像，为它们妆饰，用永远洁净而芳香的手照料它们。而在圣书祭司中间，昂首走着先知们。他们曾面对面得见神；他们知晓过去与未来，知晓圣梦的含义。他们极为圣洁；其中最年长者最为圣洁。他们所到之处，民众便伏倒在地，高举双手，亲吻铺地的石板。
-
-神圣的时刻临近了——那时萨拉皮斯将从天上、从太阳本身把圣梦降下；那时所有的行列都已涌入；那时圣道的大门将带着沉重的整块石门轰然关上；那时最后一声锣响将在神圣的夜里消散而去。
-
-从平台上望下去，城、运河与湖尽收眼底，恍若笼在同一片金色的光晕里。而平台本身，忽然笼罩了一种难以置信的寂静。成千上万的人群之中，没有一点人声，没有一丝窸窣。花岗岩的石面上，朝圣者们一个挨着一个地躺卧下去。
-
-===Original===
-In between the rows the temple-keepers moved, the neocori. And they bent incessantly over the pilgrims and covered them with the dreaming-nets and -veils, while zacori slung the censers. A heavy, intoxicating perfume of almost stifling aromatic vapour was wafted through the air.
-
-Suddenly, through the silence, the harps of the hieropsalts struck the sacred chord.
-
-There was a short hymn, one single phrase, which melted away.
-
-On the vast terraces the multitude of the thousands of pilgrims lay motionless under nets and veils, their eyes closed. Not a sound came from the illuminated city. The sacred silence reigned wide and mystic, fraught with terror, over the sea, along the starry sky, over the city and the temple. For Serapis, invisible, was rising from the underworld, to bring the dreams.
-
-===Chinese===
-行列之间，神庙执事们——尼奥科里——来回走动。他们不停地俯身在朝圣者身上，给他们罩上做梦的网与面纱，扎科里们则摇着香炉。一股浓重的、令人迷醉的香气，那几乎令人窒息的芳馨蒸汽，在空气中荡漾开来。
-
-忽然，寂静之中，圣咏祭司的竖琴拨出了神圣的和弦。
-
-一段短促的颂歌，仅只一句，便消融而去。
-
-在辽阔的平台上，成千上万的朝圣者躺在网与面纱下面，一动不动，闭着眼睛。灯火通明的城没有一点声息。神圣的寂静广阔而神秘、带着慑人的恐怖，笼罩着大海，沿着星空，笼罩着城与神庙。因为萨拉皮斯，无形的萨拉皮斯，正从冥界升起，带来梦。
-
-===Original===
-He rose in a cloud of dreams, out of the sacred, subterranean Hell, where he reigns even as Osiris reigns in high Heaven. He is Osiris himself; between him and Osiris there is no difference. He is two. While Osiris is the benevolent Almighty above, he is the benevolent Almighty below. He opposes Typhon, even as Osiris combated Typhon. Victory falls to him in the end, even as it did to Osiris.
-
-Now he rises, in the cloud of dreams. For it is his feast, the feast of his kindly waters, which he pours in summer rains from the sacred vessels wherewith the dog’s-head of Anubis, his watchman, servant and comrade, is crowned, the waters which he pours into the sacred stream, so that it may flood sacred Egypt. Now he rises in the cloud of dreams.
-
-The earth splits and Serapis rises from the subterranean Hell. He is everything, even as Osiris is. He is feminine, Neith, the beginning, and masculine, Ammon, eternity. He is what the last will be. And he cannot be other than the benefactor. He makes the dreams hover like butterflies around the foreheads of those who believe in him. His healing power makes whole the sick. He pours the secret of that healing into the minds of the servants of sufferers who shall dream in their masters’ stead. His dreams advise what must be done or left undone to achieve prosperity, fortune, consideration, happiness and love.
-
-And he will make Lusius dream where to find a beloved woman who has disappeared.﻿ ﻿…
-
-===Chinese===
-他升起在梦的云雾里，从神圣的地底冥府升起；在那下面他统治着，正如俄西里斯在高天之上统治。他就是俄西里斯本人；他与俄西里斯之间没有分别。他即是二者。俄西里斯是上面的仁慈全能者，他是下面的仁慈全能者。他对抗堤丰（Typhon），正如俄西里斯曾对抗堤丰。胜利终将归于他，正如当年归于俄西里斯。
-
-如今他升起来了，在梦的云雾里。因为这是他的节日，他仁慈之水的节日；他以夏日的雨水，从阿努比斯——他的守望者、仆役与同伴——狗首所冠戴的神圣器皿中，把水倾下；他把这水注入神圣的河流，让它漫淹神圣的埃及。如今他升起在梦的云雾里。
-
-大地裂开，萨拉皮斯从地底冥府升起。他是一切，正如俄西里斯是一切。他是女性的奈斯（Neith），太初；又是男性的阿蒙（Ammon），永恒。他是终末之所是。他不能不是那造福之人。他让梦如蝴蝶一般，盘旋在信他之人的额头周围。他的疗愈之力使病者得以痊愈。他把疗愈的秘密，倾注进病家仆从的心智，让他们代主人做梦。他的梦指点人们：要得兴旺、财富、声望、幸福与爱情，何事当为，何事当止。
-
-而他将让卢基乌斯（Lusius）梦见，到哪里去寻那位失踪的心爱女人。……
-
-===Original===
-In the silence the young Roman lies, covered with a gold network, like a precious mummy, straight out, his arms beside his body, his eyes shut. Near him lie all his followers.
-
-The cloud of the perfumes is wafted over their eyes reverently closed under the veils.
-
-The sacred silence continues, hour after hour, unbroken.﻿ ﻿…
-
-===Chinese===
-寂静中，年轻的罗马人躺着，罩着金色的网，像一具珍贵的木乃伊，直挺挺地，双臂贴着身侧，双眼阖着。他近旁躺着他的全部随从。
-
-香雾缭绕，拂过他们在面纱下虔敬闭合的双眼。
-
-神圣的寂静持续着，一个钟头又一个钟头，不曾间断。……
-
-## Postscript / 后记
-
-===Original===
-Caleb of Mariaba (Saba), joint proprietor of the Great Diversorium, the Hermes House, at Alexandria, near the Canopian Gate, to the ever noble Lord Publius Lucius Sabinus, sculptor, at Cos.
-
-“Written at Alexandria, at the second hour of the fourteenth day of the month of Pacothi, in the ninth year of the benevolent reign of our gracious Emperor Tiberius Augustus.
-
-My ever noble Lord, greeting!
-
-===Chinese===
-马里亚巴（萨巴）的卡莱布，亚历山大里亚卡诺皮斯门（Canopian Gate）附近大客栈「赫尔墨斯之家」的合伙人，致科斯的雕塑匠、永远尊贵的普布利乌斯·卢基乌斯·萨比努斯老爷。
-
-「书于亚历山大里亚，仁慈的提比略·奥古斯都陛下圣明御宇第九年，帕科提月（Pacothi）十四日第二个时辰。
-
-永远尊贵的老爷，敬颂台安！
-
-===Original===
-“It is a pleasure to me, Caleb of Mariaba, to inform you by this letter, entrusted to Alexandros of Alexandria, master of the merchant trireme *Berenice*, that by chance and great good fortune I have succeeded in disposing of the valuable quadrireme, the pleasure-ship *Aphrodite*, once your property, noble lord, and in the presence of witnesses, free men, transferred to me at Cape Dire, by the Pillars of Sesostris6﻿ ﻿… selling her at Arsinoe, previous to the passage through the Nechao Canal (which would probably have been liable to legal objections), at the very profitable price (as, considering all the circumstances, it appears to me, your most obedient, humble servant, friend, guide and companion in the chase) of (after deducting my commission and all my expenses) 900,000 (say, nine hundred thousand) sesterces, a sum reckoned according to the Roman value, item that noble quadrireme *Aphrodite* and three hundred rowers (slaves), item all the necessary and most complete equipment, item costly furniture, carpets, plate and treasures of art, which would probably have produced large sums had it been possible to sell them separately, without danger of seizure in the name of our gracious Emperor Tiberius Augustus, but the separate sale of which would, in the circumstances aforesaid, have entailed innumerable drawbacks;
-
-“Whereas I, Caleb of Mariaba, acting and appearing on my own behalf, as actual owner of the noble quadrireme *Aphrodite*, have been able to sell this magnificent pleasure-ship to the noble Lord Baabab, a Persian satrap, residing at Susa;
-
-===Chinese===
-「马里亚巴的卡莱布幸甚，谨借本函——托付予亚历山大里亚人亚历山德罗斯（Alexandros），商用三列桨船「贝雷尼基」号（Berenice）的船长——奉告老爷：我侥幸撞了大运，已将那艘珍贵的四列桨船、老爷旧日的产业——游乐船「阿佛洛狄忒」号（Aphrodite）——成功脱手；该船系在迪雷角、塞索斯特里斯石柱旁，当着见证人（自由民）的面转到我名下，6……今在阿尔西诺伊售出——在过尼科运河之前（过运河恐怕会招致法律上的异议），售价（依小人——您最恭顺卑微的仆人、朋友、向导与围猎伙伴——就各方面情形之见）极为有利，扣除我的佣金及各项花销之后，为 900,000（即九十万）塞斯特斯（sesterce），按罗马币值计；计开：尊贵的四列桨游船「阿佛洛狄忒」号连同三百名桨手（奴隶）；计开：一切必要而最完备的船具；计开：贵重的家具、地毯、银器和艺术珍藏——这些若能分开出售，本可卖得大钱，而不致有被以仁慈的提比略·奥古斯都陛下名义查抄之虞；但在前述情形下分开出售，势必滋生无数弊端；
-
-「而小人，马里亚巴的卡莱布，以尊贵四列桨游船「阿佛洛狄忒」号实际主人之身份，以本人名义行事出面，已将这艘壮丽的游乐船售与尊贵的巴阿巴布老爷——一位驻节苏萨（Susa）的波斯总督；
-
-===Original===
-“Wishing, my noble Lord Lucius, companion of the chase and friend, to act to your ever noble advantage, I propose, in order to reduce to a minimum all risks of shipwreck and piracy and other fatal accidents (such as a jealous fate keeps ever hanging over the heads of us poor mortals), to remit to you at frequent intervals, by the intermediary of a master of merchant-vessels, one trusted by all and personally known to myself and sailing to and fro between Alexandria and the Archipelago, a small sum in gold coin or bar, with account and settlement, so that you, my noble lord, may at the earliest moment possess your whole capital in your own hands.
-
-“And I also send you, in memory of your most beautiful ship, a few pieces of furniture and valuables (withheld and smuggled away), including two bronze bedsteads, a citron-wood table, a Babylonian carpet, some Ethiopian ostrich-feather coverings, the silver statue of Aphrodite, patroness of your ship, and a few minor trifles of taste and convenience.
-
-===Chinese===
-「区区愿为永远尊贵的卢基乌斯老爷、围猎的伙伴与朋友，谋永远的尊贵利益；为将沉船、海盗及其他致命横祸（妒忌的命运始终悬在我们可怜凡人头顶的那些祸事）的风险减至最小，我提议经由一位商船船长——众望所孚、与我素识、常年在亚历山大里亚与群岛海（Archipelago）之间往来——不时向您汇寄小额的金币或金条，随附账目与结单，以便老爷您尽早将全部本钱握在自己手中。
-
-「为纪念您那艘最美的船，我另奉上几件家具与珍物（私自留下、偷运出来的），计有：青铜床两张、香橼木桌一张、巴比伦地毯一条、埃塞俄比亚鸵毛被数床、贵船守护神阿佛洛狄忒的银像一尊，另有若干雅致实用的小玩意儿。
-
-===Original===
-“I take advantage of the opportunity, my noble lord, dear friend and stout companion of the chase, to tell you that at Mariaba, during a temporary stay in my beloved country, Sabaea, I bought myself a most beautiful slave, a Greek like Cora and excelling in many gifts, which slave, in order to bind her with greater certainty to my affection, I set free at Mariaba, leaving her, however, as my wife in my house in that city, where I hope one day, after achieving my fortune, to enjoy a life of bliss, fearing lest my brother Ghizla might allow his rights on her to prevail (according to the manners of our country) and hoping to visit her each time that my conduct of noble lords shall bring me to the pillars of Sesostris, from which my beloved country is easily reached.
-
-“Wishing you, my noble lord and friend and companion of the chase, the blessing of the gods upon your house, upon your new work and your household, upon your wife and your servants, the wise Thrasyllus and the faithful Tarrar, together with an always possible change of fortune, I bow low before you, in all humility and friendship, with one hand on my heart and one hand on my lips.
-
-“Your ever most obedient, humble servant and guide and friend and companion of the chase, 
-
-===Chinese===
-「趁此机会，我尊贵的老爷、亲爱的朋友与围猎的可靠伙伴，不妨奉告：在马里亚巴——在我亲爱的祖国萨巴小住期间——我为自己买下了一名极美的女奴，一个像科拉一样的希腊女子，多才多艺；为使她更牢地系于我的情爱，我已在马里巴给她自由，但仍留她作我妻室，住在我在那座城里的宅中；我指望有朝一日发了财，在那里享尽幸福；只怕我的兄弟吉兹拉会依我们国俗，主张他对她的权利；并指望每次率领贵主们到塞索斯特里斯石柱时——从那里去我亲爱的祖国甚是便易——都能去探望她。
-
-「祝愿我尊贵的老爷、朋友兼围猎伙伴：愿诸神降福于您的宅邸、您的新事业和您的家人、您的妻子和您的仆人们——贤明的特拉叙卢斯与忠实的塔拉尔——并愿您时来运转、否极泰来；小人谨以极度的谦卑与友谊，一手抚胸、一手抚唇，向老爷深深一躬。
-
-「您永远最恭顺、最卑微的仆人、向导、朋友兼围猎伙伴，
-
-===Original===
- “**Caleb of Mariaba (Saba)**, joint proprietor of the Great Diversorium, the Hermes House, at Alexandria, near the Canopian Gate.”
-
-===Chinese===
-「**马里亚巴（萨巴）的卡莱布**，亚历山大里亚卡诺皮斯门附近大客栈「赫尔墨斯之家」的合伙人。」
-
 ## V / 五
 
 ===Original===
@@ -1999,6 +1823,104 @@ But the barges glided on, towards Canopus. They were all going to the temple of 
 游船同其他船一起缓缓前行。各条船上轮番传来乐声。涨水的运河水面，像一面宽阔的金镜。岸上高高的芦苇秆之间，敞开的酒馆与妓院缀满花环拔地而起，宛如从一座魔湖中升起。里面的女人们挥着长长的莲茎，向人招呼致意。
 
 但游船继续向前，驶向卡诺珀斯。它们都是去萨拉皮斯神庙的。要到做完梦之后，才会去光顾那些妓院酒馆。狂欢纵欲，排在梦之后。
+
+## IX / 九
+
+===Original===
+In the strange bright summer night of light, lit by the sheen of the stars and the glow of the lamps, Canopus rose amid its slender obelisks and its spreading palm-trees. The barges lay moored to the long quay, one beside the other. One solemn train of pilgrims after another flowed down the street to the temple of Serapis. The town was alive with the whisper of music and aglow with illumination.
+
+It was midnight. From the temple of Serapis heavy gong-strokes sounded, like a divine, golden thunder rolling at regular intervals under the stars. The singing processions, bathed in torchlight, streamed towards the temple.
+
+There was a wide avenue paved with large, square stones. This avenue, or dromos, led to the sanctuary, the temenos, along a double row of immense basalt sphinxes, half woman, half lioness; half man, half bull. They were drawn up like superhuman sentinels that had turned to stone; and their great human faces stared raptly into the night. In between the sphinxes, the coloured lamps and lanterns blossomed like lotus-flowers, glowing blue, red and yellow.
+
+===Chinese===
+在这个奇异的、明亮的夏日光之夜——星光与灯光交相辉映的夜里，卡诺珀斯在纤细的方尖碑与舒展的棕榈树之间耸立着。游船一艘挨着一艘，泊在长长的码头边。一队又一队庄重的朝圣行列，沿着街道涌向萨拉皮斯神庙。全城活跃着音乐的低语，辉映着灯火。
+
+正是午夜。萨拉皮斯神庙里响起沉重的锣声，像神圣的、金色的雷鸣，在星辰之下按着节律滚动。唱着颂歌的行列沐在火把光里，涌向神庙。
+
+有一条宽阔的大道，铺着大块的方石。这条大道，即圣道（dromos），沿着两排巨大的玄武岩斯芬克斯（sphinx），通向圣所、圣域（temenos）：那些斯芬克斯半是女人、半是母狮；半是男人、半是公牛。它们列队而立，宛如化为石头的超人卫兵；巨大的人面出神地凝视着夜色。斯芬克斯之间，彩灯与灯笼如莲花朵朵绽放，闪着蓝、红、黄的光。
+
+===Original===
+The processions streamed into the dromos at pilgrims’ pace. Through the dromos they reached the first propylaeum, then the second, the third, the fourth. These consisted of a gigantic series of heavy pylons, painted with hieroglyphics: a veritable forest of pylon-trunks rising in serried ranks of frowning columns and crowned with heavy architraves which seemed to support the starry realm of the summer night itself. Through these endless rows of pillars the dense multitude of pilgrims in search of their dreams marched to the music of hymns. It marched with its steady, slow, regular, religious tread. And monotonous as the rhythm of its march was the melody of its hymn, borne upon ever the same harp-chords.
+
+Lucius’ procession marched with the others. He walked gravely, with Catullus by his side; Thrasyllus followed; the slaves, male and female, followed. In front of him strode his musicians, singers and dancers. And Cora’s voice rose only a little higher in the ever-repeated hymn to the god Serapis.
+
+The temple itself produced a sense of infinity. An immense forecourt, or pronaos, soared on high with its pillars, a forest of pylons crowned by the roof, with its painted hieroglyphics. The pronaos gave admittance to the sanctuary, the holy of holies, an immeasurable empty space, without image, without altar, without anything. Nevertheless as it were a mysterious sanctity descended here, because of the height, the impressive, colossal dimensions. The “wings,” or pteres, the two sidewalls, sculptured with symbolic bas-reliefs, painted gold, azure and scarlet, approached each other with slanting lines in a mystic perspective, where a cloud of fragrance hovered like a conflagration. Behind this the holy of holies lost itself, the abode of the god, of Serapis; invisible the statue. A swarm of acolytes, zacori and neocori, were officiating on ascending stairs, in worship before close-drawn hyacinth curtains.
+
+===Chinese===
+朝圣的行列以朝圣者的步伐涌进圣道。穿过圣道，他们到达第一道塔门（propylaeum），然后是第二道、第三道、第四道。那是一系列巨大而沉重的塔门（pylon），绘着象形文字：真可谓一片塔门的森林，森然成列的塔身巍然耸起，顶着沉重的大梁，仿佛支撑着夏夜的星空本身。穿过这些无穷无尽的柱列，密集的寻梦朝圣者在颂歌的乐声中行进。他们迈着沉稳、缓慢、规整而虔诚的步子。行进的节奏如何单调，颂歌的旋律也同样单调，永远乘在同样的竖琴和弦上。
+
+卢基乌斯的行列随众人一同行进。他庄重地走着，卡图卢斯叔父在旁；特拉叙卢斯跟着；男女奴隶们跟着。他前面走着他的乐师、歌者与舞者。在那反复吟唱的萨拉皮斯颂歌中，科拉的嗓音只是略高出些许。
+
+神庙本身给人一种无穷无尽之感。巨大的前庭，即前殿（pronaos），带着它的柱列高耸而上，一片塔门的森林，冠以殿顶，绘满象形文字。前殿再往里便是圣所，至圣之所——一片不可度量的空阔，没有神像，没有祭坛，没有任何东西。然而一种神秘的圣洁仿佛降临于此，因为它的高度，因为它那慑人的、巨大的尺度。「两翼」，即侧墙（pteres），雕着象征性的浮雕，漆成金色、青色与绯红，以斜线在神秘的透视中彼此逼近，那里一团香雾如火燎般缭绕不散。在这后面，至圣之所渐渐隐没，那是神、萨拉皮斯的居所；神像无形可见。一大群侍祭——扎科里（zacori）与尼奥科里（neocori）——在逐级升起的阶梯上执事，在拉拢的风信子色帘幕前礼拜。
+
+===Original===
+The processions divided themselves along the wings, the sidewalls, as directed by the temple-keepers’ wands. It was as though a broad stream were dividing into two rivers. At the end of the wings, behind the holy of holies, flights of stairs widened in the open night, leading to terraces, the one ever higher than the other, so that they could not be overlooked. The golden gong-strokes solemnly rolled and thundered, echoing heavily and loudly.
+
+Over the terraces, in a constant round, up and down, marched the chief priests, the hieropsalts, the hieroscopes, the hierogrammats, the pastophors, the sphagists and the stolists. The hieropsalts sang the hymns to the sacred harps; the hieroscopes prophesied from the entrails of victims; the hierogrammats guarded the secrets of the Hermetic wisdom; the pastophors carried the images of Anubis, with the dog’s head, in silver boats; the sphagists were the sacrificial priests; the stolists served the sacred images, adorned them, tended them with ever clean and perfumed hands. But among the hierogrammats strode the prophets. They had beheld the godhead face to face; they knew the past and the future, they knew the meaning of the sacred dreams. They were very holy; and the oldest of them were most holy. Whenever they approached, the people sank to the ground and kissed the pavement, with hands uplifted.
+
+The sacred hour approached, the hour when Serapis would send the sacred dreams from heaven, out of the sun itself, when all the procession would have streamed in, when the gates of the dromos would have slammed with their ponderous monolithic doors, when the last gong-stroke would clatter away in the sacred night.
+
+From the terraces the town, the canal, and the lake lay visible as in one golden shimmer of lights. But on the terraces themselves suddenly an incredible stillness reigned. Not a voice, not a rustle sounded from out of that multitude of thousands. And on the granite pavement the pilgrims were stretched one beside the other.
+
+===Chinese===
+行列顺着神庙执事的手杖指引，沿着两翼侧墙分开，仿佛一道宽阔的水流分作两条河。在两翼尽头、至圣之所的后面，一段段阶梯在露天的夜色里拓展开来，通向层层平台，一层比一层高，不容一眼看尽。金色的锣声庄严地滚动、轰鸣，回声沉重而响亮。
+
+平台上，祭司长们循环不息地上下巡行：圣咏祭司（hieropsalt）、占卜祭司（hieroscope）、圣书祭司（hierogrammat）、抬像祭司（pastophor）、宰牲祭司（sphagist）与圣衣祭司（stolist）。圣咏祭司们和着神圣的竖琴唱颂歌；占卜祭司们凭祭牲的内脏预言；圣书祭司们守护赫尔墨斯智慧（Hermetic wisdom）的秘密；抬像祭司们抬着银船里狗首的阿努比斯（Anubis）神像；宰牲祭司们是司掌献祭的祭司；圣衣祭司们侍奉圣像，为它们妆饰，用永远洁净而芳香的手照料它们。而在圣书祭司中间，昂首走着先知们。他们曾面对面得见神；他们知晓过去与未来，知晓圣梦的含义。他们极为圣洁；其中最年长者最为圣洁。他们所到之处，民众便伏倒在地，高举双手，亲吻铺地的石板。
+
+神圣的时刻临近了——那时萨拉皮斯将从天上、从太阳本身把圣梦降下；那时所有的行列都已涌入；那时圣道的大门将带着沉重的整块石门轰然关上；那时最后一声锣响将在神圣的夜里消散而去。
+
+从平台上望下去，城、运河与湖尽收眼底，恍若笼在同一片金色的光晕里。而平台本身，忽然笼罩了一种难以置信的寂静。成千上万的人群之中，没有一点人声，没有一丝窸窣。花岗岩的石面上，朝圣者们一个挨着一个地躺卧下去。
+
+===Original===
+In between the rows the temple-keepers moved, the neocori. And they bent incessantly over the pilgrims and covered them with the dreaming-nets and -veils, while zacori slung the censers. A heavy, intoxicating perfume of almost stifling aromatic vapour was wafted through the air.
+
+Suddenly, through the silence, the harps of the hieropsalts struck the sacred chord.
+
+There was a short hymn, one single phrase, which melted away.
+
+On the vast terraces the multitude of the thousands of pilgrims lay motionless under nets and veils, their eyes closed. Not a sound came from the illuminated city. The sacred silence reigned wide and mystic, fraught with terror, over the sea, along the starry sky, over the city and the temple. For Serapis, invisible, was rising from the underworld, to bring the dreams.
+
+===Chinese===
+行列之间，神庙执事们——尼奥科里——来回走动。他们不停地俯身在朝圣者身上，给他们罩上做梦的网与面纱，扎科里们则摇着香炉。一股浓重的、令人迷醉的香气，那几乎令人窒息的芳馨蒸汽，在空气中荡漾开来。
+
+忽然，寂静之中，圣咏祭司的竖琴拨出了神圣的和弦。
+
+一段短促的颂歌，仅只一句，便消融而去。
+
+在辽阔的平台上，成千上万的朝圣者躺在网与面纱下面，一动不动，闭着眼睛。灯火通明的城没有一点声息。神圣的寂静广阔而神秘、带着慑人的恐怖，笼罩着大海，沿着星空，笼罩着城与神庙。因为萨拉皮斯，无形的萨拉皮斯，正从冥界升起，带来梦。
+
+===Original===
+He rose in a cloud of dreams, out of the sacred, subterranean Hell, where he reigns even as Osiris reigns in high Heaven. He is Osiris himself; between him and Osiris there is no difference. He is two. While Osiris is the benevolent Almighty above, he is the benevolent Almighty below. He opposes Typhon, even as Osiris combated Typhon. Victory falls to him in the end, even as it did to Osiris.
+
+Now he rises, in the cloud of dreams. For it is his feast, the feast of his kindly waters, which he pours in summer rains from the sacred vessels wherewith the dog’s-head of Anubis, his watchman, servant and comrade, is crowned, the waters which he pours into the sacred stream, so that it may flood sacred Egypt. Now he rises in the cloud of dreams.
+
+The earth splits and Serapis rises from the subterranean Hell. He is everything, even as Osiris is. He is feminine, Neith, the beginning, and masculine, Ammon, eternity. He is what the last will be. And he cannot be other than the benefactor. He makes the dreams hover like butterflies around the foreheads of those who believe in him. His healing power makes whole the sick. He pours the secret of that healing into the minds of the servants of sufferers who shall dream in their masters’ stead. His dreams advise what must be done or left undone to achieve prosperity, fortune, consideration, happiness and love.
+
+And he will make Lusius dream where to find a beloved woman who has disappeared.﻿ ﻿…
+
+===Chinese===
+他升起在梦的云雾里，从神圣的地底冥府升起；在那下面他统治着，正如俄西里斯在高天之上统治。他就是俄西里斯本人；他与俄西里斯之间没有分别。他即是二者。俄西里斯是上面的仁慈全能者，他是下面的仁慈全能者。他对抗堤丰（Typhon），正如俄西里斯曾对抗堤丰。胜利终将归于他，正如当年归于俄西里斯。
+
+如今他升起来了，在梦的云雾里。因为这是他的节日，他仁慈之水的节日；他以夏日的雨水，从阿努比斯——他的守望者、仆役与同伴——狗首所冠戴的神圣器皿中，把水倾下；他把这水注入神圣的河流，让它漫淹神圣的埃及。如今他升起在梦的云雾里。
+
+大地裂开，萨拉皮斯从地底冥府升起。他是一切，正如俄西里斯是一切。他是女性的奈斯（Neith），太初；又是男性的阿蒙（Ammon），永恒。他是终末之所是。他不能不是那造福之人。他让梦如蝴蝶一般，盘旋在信他之人的额头周围。他的疗愈之力使病者得以痊愈。他把疗愈的秘密，倾注进病家仆从的心智，让他们代主人做梦。他的梦指点人们：要得兴旺、财富、声望、幸福与爱情，何事当为，何事当止。
+
+而他将让卢基乌斯（Lusius）梦见，到哪里去寻那位失踪的心爱女人。……
+
+===Original===
+In the silence the young Roman lies, covered with a gold network, like a precious mummy, straight out, his arms beside his body, his eyes shut. Near him lie all his followers.
+
+The cloud of the perfumes is wafted over their eyes reverently closed under the veils.
+
+The sacred silence continues, hour after hour, unbroken.﻿ ﻿…
+
+===Chinese===
+寂静中，年轻的罗马人躺着，罩着金色的网，像一具珍贵的木乃伊，直挺挺地，双臂贴着身侧，双眼阖着。他近旁躺着他的全部随从。
+
+香雾缭绕，拂过他们在面纱下虔敬闭合的双眼。
+
+神圣的寂静持续着，一个钟头又一个钟头，不曾间断。……
 
 ## X / 十
 
@@ -3186,154 +3108,6 @@ In the east, the light broke through, as through a bursting sluice. Long, rosy i
 
 东方，光冲破而出，像冲破决口的闸门。一道道长长的玫瑰色岛屿，仿佛漂流在熔金的大洋里。一长列仙鹤，衬着金色的天空成了黑色，掠下去迎接黎明。鸡鸣了；布托斯湖水面上，第一批莲花张开了白色的杯盏。恍如殷红在流淌、在停驻，这里那里，漫过运河静默的银色水痕，积成一汪汪紫红。
 
-## XIX / 十九
-
-===Original===
-It was very early one morning and Lucius was walking alone on the opposite bank of the river. In the tender dawn the vast grey lines of Memphis became visible in rose-red silhouette.
-
-Lucius was wandering alone. Solitude had become dear to him, like rest after a severe illness, especially because he doubted his cure. He doubted; he doubted the certainty.
-
-Did he know the truth? He was doubting now, after a sleepless night, and asking himself, did he know the truth? And, if he knew the truth, was he really cured, cured in his sick soul, cured of his suffering?
-
-He did not know; he no longer knew anything. He wandered beside the Nile, alone, without knowing, without knowing. A dullness filled his brain, like a mist. Life was awaking on the farms with cheerful rural activity. The grain burst under the millstones; and the women on their knees rubbed with powerful palms the dough which the men beside them had already kneaded with the vigorous dance of their feet. Lucius stopped to look on; and they laughed; and he laughed back. The men danced and the women rubbed; and they laughed and were happy. A jealousy of their happiness rose hotly in the young Roman.
-
-===Chinese===
-一天清晨，天色极早，卢基乌斯独自在河对岸散步。柔和的晨曦里，孟斐斯城灰蒙蒙的庞大轮廓渐渐显出玫瑰红的剪影。
-
-卢基乌斯独自徜徉。孤寂于他已变得亲切，如同大病之后的休养，尤其因为他怀疑自己是否痊愈。他怀疑；他怀疑这份笃定。
-
-他知道真相吗？彻夜无眠之后，他此刻正在怀疑，扪心自问：他知道真相吗？倘若知道了真相，他又真的痊愈了吗——他那害病的灵魂痊愈了吗，他从苦难中解脱了吗？
-
-他不知道；他什么都不知道了。他独自在尼罗河畔徜徉，一无所知，一无所知。一种混沌充塞着他的头脑，如同迷雾。田庄上的生活正随着欢快的农家劳作苏醒。谷粒在磨盘下迸裂；妇人们跪在地上，用有力的手掌揉搓着面团，身旁的男人们方才踏着欢腾的舞步将它们踩匀。卢基乌斯驻足观看；他们笑了；他也报以笑容。男人们踏着舞步，妇人们揉着面团；他们笑着，快活着。一股对这些人之快乐的妒意，在这个年轻的罗马人胸中灼灼升起。
-
-===Original===
-“Will you give me some milk?” he asked a girl who was milking a splendid, snow-white cow.
-
-The girl handed the stranger the milk in the hollow leaf of a cyamus-plant. Lucius did not know whether to give her any money. He drank and handed back the reed goblet:
-
-“Thank you,” he said; and she laughed and went on milking.
-
-He gave her no money and went on. How beautiful the world was and the morning! How rosy this first light over the silvering stream! How grey and colossal the past, yonder, of that dying, sinking city! How beautiful and impressive were every form and tint! How lovely was the world! Even the people down there, those labourers, those shepherdesses, those men and women baking, had a calm rustic, idyllic beauty in their simplicity and naturalness. How good the world was and how happy people could be, if the gods did not pour grief into their hearts!
-
-===Chinese===
-“能给我一点牛奶吗？”他问一个正给一头出色的雪白母牛挤奶的姑娘。
-
-姑娘用一片窝成盏形的睡莲叶，把牛奶递给这个外乡人。卢基乌斯不知道该不该给她钱。他喝完，把那芦苇杯似的莲盏递还给她：
-
-“谢谢你，”他说；她笑了，继续挤奶。
-
-他没有给她钱，继续前行。世界多美，这清晨多美！银光渐亮的河面上，这第一线晨曦多红润！那边那座正在死去、正在沉没的城池，它的往昔多灰暗、多庞大！一切形态、一切色泽都多美、多动人！世界多可爱！就连下方那些人——那些劳作者、那些牧羊女、那些烘烤食物的男女——也在质朴与自然之中透着一种恬静的田园之美、牧歌之美。世界多好，倘若诸神不把悲哀倾进人们心里，人们本可以多么幸福！
-
-===Original===
-Grief! Did he feel grief? Or had the mere thought that Ilia had proved unworthy of his great love already cured him of the disease that was grief? But was he cured and did he know?
-
-He was approaching the hamlet of Troia. And he remembered reading in Thrasyllus’ notes that Menelaus had come past here with his band of Trojan captives and generously permitted them to settle here. They had founded their colony. Behind Troia stood a rocky mountain-range; and behold, there was the ancient quarry from which, years ago, the blocks of stone were hewn to build the pyramids, block upon block, without cement! And Lucius’ feet rattled through the curious fossils which strewed the ground like pebbles with the shapes of long lentils and pea-pods and which were thought to be the petrified remnants of the meals served to the many thousand slaves who had worked at the pyramids.
-
-===Chinese===
-悲哀！他感到悲哀吗？还是说，仅仅一个念头——伊利娅已证明配不上他伟大的爱——就已经治好了他这名为悲哀的病？可他痊愈了吗？他知道吗？
-
-他走近特洛亚村。他记得在特拉叙卢斯的笔记里读到过，墨涅拉俄斯（Menelaus）曾带着一队特洛亚俘虏经过此地，并宽宏地允许他们在此定居。他们建立了自己的聚落。特洛亚村背后耸立着一道多石的山岭；看哪，那里便是古老的采石场，多年以前，建造金字塔的石块就是从那里凿出的，一块块垒起来，不用灰浆！卢基乌斯的脚踏得遍地奇异的化石咔啦作响，它们像鹅卵石一样散落一地，形似细长的扁豆和豌豆荚，人们说，那是当年服苦役的成千上万金字塔奴隶所食饭食的石化残渣。
-
-===Original===
-Suddenly he saw a woman. She was resting, sitting against the rocks and gazing at the rosy sky. He recognized his slave, the one with the beautiful voice, the singer, Cora.
-
-She started when she saw him and rose and bowed low, with outstretched hands:
-
-“Forgive me, my lord,” she stammered, “for straying so far from the barge.”
-
-He reassured her: he was a master who did not grudge his slaves a liberty. And he asked her, in a kind voice:
-
-“Why did you stray so far?”
-
-“I strayed without intending it, my lord. My thoughts carried me along!”
-
-===Chinese===
-忽然，他看见一个女人。她正在歇息，倚着岩石坐在那里，凝望玫瑰色的天空。他认出了自己的女奴——那个嗓音美妙的歌女，科拉。
-
-她见到他，吃了一惊，起身深深一躬，双手前伸：
-
-“恕罪，主人，”她讷讷地说，“我离船走得太远了。”
-
-他安抚她：他这个做主人的，并不吝惜给奴隶们一点自由。于是他和颜悦色地问她：
-
-“你怎么走得这么远？”
-
-“我不是有意走远的，主人。是我的思绪带着我走！”
-
-===Original===
-“What were you thinking of?”
-
-“I was thinking of Cos, my dear birthplace, and whether I should ever see it again.”
-
-“It is the birthplace of Apelles the painter and of Epicharmus the poet-philosopher and inventor of comedy. It is a place of beauty and art, is it not, Cora?”
-
-“It is like a most charming garden, my lord. It contains the temples of aesculapius and Aphrodite. I was born there in the slave-school. I had a delightful childhood. There was a big garden in which I used to play.﻿ ﻿… Forgive me, my lord.﻿ ﻿…”
-
-“Go on.”
-
-“I was trained there and tended. I was bathed and carefully anointed and rubbed. This was done by the negresses. I learned to dance when I was very young. That is why I am lithe, my lord; and I hope that I dance well. But I also loved music; I sang. We had masters, who taught us to sing and play the harp, and mistresses, who taught us to dance. Dryope, who was in charge of the slave-school, was stern, but she was not unkind. My parents also were her slaves. My father was a runner and my mother was a dancer too. There were wagers when my father ran in a race; and he but seldom failed to win the prize for our mistress. She would have him flogged when he did not win the prize, but not hard, for she did not want to injure his precious body. Dryope was a good mistress to us, for my mother stopped dancing after she had once sprained her foot and Dryope nevertheless remained kind and gentle to her slave. But, when I was able to sing and dance, my lord, Dryope sold me for a big sum to a slave-dealer who was going to Rome with a number of slaves, male and female. I embraced Dryope and my parents and went with the dealer. He also was not harsh to me, because I was a valuable slave, my lord; he was not harsh to his slaves; he was careful of them as of precious merchandise. Thrasyllus bought me for you, my lord, on the slave-market in Rome; and I was proud when he paid a big sum for me after hearing my trial song and seeing my trial dance. And now﻿ ﻿… now I am happy, my lord, to belong to a master like yourself. But still my thoughts often wander to Cos, to the slaves’ quarters, to my parents, to my fellow-slaves there and to Dryope. Forgive me, my lord.”
-
-===Chinese===
-“你在想什么？”
-
-“我在想科斯，我亲爱的出生地，想我是否还能再见它一面。”
-
-“那是画家阿佩莱斯（Apelles）的诞生地，也是诗人哲学家、喜剧创始者埃庇卡摩斯（Epicharmus）的诞生地。那是个美与艺术之地，不是吗，科拉？”
-
-“它就像一座最迷人的园子，主人。岛上有埃斯库拉庇乌斯（Aesculapius）和阿佛洛狄忒的神庙。我就出生在那里的奴隶学校。我有过一个快乐的童年。有一座大园子，我常在里面玩耍。……恕罪，主人。……”
-
-“说下去。”
-
-“我在那里受训，被人照料。有人为我沐浴，细心地为我涂膏、按摩。这些都是黑人女奴做的。我很小便学跳舞。所以我身段柔软，主人；我也希望自己跳得好。可我还爱音乐；我唱歌。我们有男师傅教我们唱歌、弹竖琴，有女师傅教我们跳舞。德律俄佩（Dryope）主管那所奴隶学校，她严厉，却不刻薄。我的父母也是她的奴隶。我父亲是个竞走的，我母亲也是个跳舞的。我父亲出赛时，人们纷纷下注；他很少不为我们的女主人赢得彩头。偶尔失手，她便叫人鞭打他，但打得不重，因为她不愿伤了他那宝贵的身体。德律俄佩待我们很好，因为我母亲有一次扭了脚，从此不再跳舞，德律俄佩却依旧待她的奴隶和气温柔。可是，等我能够唱歌跳舞了，主人，德律俄佩便把我卖了个大价钱，卖给一个正要带着一批男女奴隶去罗马的奴隶贩子。我拥抱了德律俄佩和我的父母，跟着贩子走了。他待我也不苛刻，因为我是值钱的奴隶，主人；他待自己的奴隶不苛刻；他小心看护他们，如同看护贵重的货物。特拉叙卢斯在罗马的奴隶市场上替您把我买下，主人；他听了我的试唱、看了我的试舞之后，为我付了一大笔钱，我很是自豪。如今……如今我很幸福，主人，能属于您这样一位主人。可我的心绪还是常常飘回科斯，飘回奴隶的住处，飘回我的父母、那里的同伴和德律俄佩身边。恕罪，主人。”
-
-===Original===
-“And would you like to go back to Cos, Cora?”
-
-“My lord, our native land remains dear to us. But I belong to you; and where you are there I will be.”
-
-“And shall you be happy there too, Cora, so far from Cos?”
-
-“I shall be happy where you are happy, my lord, and unhappy where you are unhappy.”
-
-===Chinese===
-“那么，你愿意回科斯去吗，科拉？”
-
-“主人，故土于我们总是亲切的。可我属于您；您在哪里，我就在哪里。”
-
-“在那里，离科斯这么远，你也会幸福吗，科拉？”
-
-“您幸福的地方我就幸福，主人；您不幸福的地方我就不幸福。”
-
-===Original===
-Lucius looked at her. He did not take her words to be more than the politeness of a courteous slave, who came from a famous slave-school and for whom he had paid a high price, because of her delicate beauty and her accomplishments. But still the sound of Cora’s voice was pleasant to his ear; and he said, graciously and with a gentle smile:
-
-“You know how to speak the word that sounds well, even as you sing true and play true.”
-
-She made no further answer and bowed her head, feeling that he did not count her words as more than a well-sounding speech:
-
-“Have I your permission, my lord, to go back to the barge?” she asked.
-
-“Yes,” he said, “go.”
-
-She made a gesture of graceful reverence and moved away. He followed her at a distance. She walked along by the tall reeds of the river. She was very pretty and dainty, like the soft-tinted statuettes that came from Tanagra. Her flowered muslin peplos hung limply pleated around her shapely body in a succession of thin folds, which blew open and shut. Her bare arms were very slender. Her blue-black hair was fine and caught golden gleams. Now, while she stopped to pluck a flowering reed, she stood among the stems like a nymph.
-
-And Lucius smiled because she was so very pretty, so tenderly winsome, because she sang and played the harp so very beautifully and because she said such civil words and had spoken so charmingly of her native island, Cos, where she was born in Dryope’s slave-school.
-
-===Chinese===
-卢基乌斯望着她。他只把这些话当作一个女奴的客气——她出身上好的奴隶学校，因姿容秀丽、才艺出众而被他出了高价。但科拉的声音听在他耳中依然悦耳；他雍容地、带着温柔的微笑说：
-
-“你懂得怎样说出悦耳的话，正如你唱得准、弹得准。”
-
-她没有再回答，垂下头去，明白他把她的话只当作了一番中听的言辞：
-
-“主人允许，我可以回船上去吗？”她问。
-
-“好，”他说，“去吧。”
-
-她优雅地打了个致敬的手势，转身走开。他远远地跟在后面。她沿着河边高高的芦苇走着。她秀丽而娇巧，宛如出自塔纳格拉的那些色泽柔美的小陶俑。她那件印花细麻纱的佩普罗斯（peplos）长裙，一圈圈细褶松松地垂裹着她窈窕的身体，随风开开合合。她赤裸的双臂十分纤细。她蓝黑的头发细柔，映着金色的微光。此刻她停下来摘一枝开花的芦苇，亭亭立于苇丛之间，恍若一位宁芙。
-
-卢基乌斯微笑了，因为她那么美丽，那么温婉动人；因为她唱歌、弹竖琴弹得那么美妙；因为她说话那么彬彬有礼，把她出生的故岛科斯——她在德律俄佩的奴隶学校里出生的地方——讲得那么动人。
-
 ## XV / 十五
 
 ===Original===
@@ -4196,6 +3970,154 @@ In the light of the stars that twinkled over the sea of sand the travellers rode
 
 在沙海之上闪烁的星光里，旅人们骑驼返回孟斐斯。
 
+## XIX / 十九
+
+===Original===
+It was very early one morning and Lucius was walking alone on the opposite bank of the river. In the tender dawn the vast grey lines of Memphis became visible in rose-red silhouette.
+
+Lucius was wandering alone. Solitude had become dear to him, like rest after a severe illness, especially because he doubted his cure. He doubted; he doubted the certainty.
+
+Did he know the truth? He was doubting now, after a sleepless night, and asking himself, did he know the truth? And, if he knew the truth, was he really cured, cured in his sick soul, cured of his suffering?
+
+He did not know; he no longer knew anything. He wandered beside the Nile, alone, without knowing, without knowing. A dullness filled his brain, like a mist. Life was awaking on the farms with cheerful rural activity. The grain burst under the millstones; and the women on their knees rubbed with powerful palms the dough which the men beside them had already kneaded with the vigorous dance of their feet. Lucius stopped to look on; and they laughed; and he laughed back. The men danced and the women rubbed; and they laughed and were happy. A jealousy of their happiness rose hotly in the young Roman.
+
+===Chinese===
+一天清晨，天色极早，卢基乌斯独自在河对岸散步。柔和的晨曦里，孟斐斯城灰蒙蒙的庞大轮廓渐渐显出玫瑰红的剪影。
+
+卢基乌斯独自徜徉。孤寂于他已变得亲切，如同大病之后的休养，尤其因为他怀疑自己是否痊愈。他怀疑；他怀疑这份笃定。
+
+他知道真相吗？彻夜无眠之后，他此刻正在怀疑，扪心自问：他知道真相吗？倘若知道了真相，他又真的痊愈了吗——他那害病的灵魂痊愈了吗，他从苦难中解脱了吗？
+
+他不知道；他什么都不知道了。他独自在尼罗河畔徜徉，一无所知，一无所知。一种混沌充塞着他的头脑，如同迷雾。田庄上的生活正随着欢快的农家劳作苏醒。谷粒在磨盘下迸裂；妇人们跪在地上，用有力的手掌揉搓着面团，身旁的男人们方才踏着欢腾的舞步将它们踩匀。卢基乌斯驻足观看；他们笑了；他也报以笑容。男人们踏着舞步，妇人们揉着面团；他们笑着，快活着。一股对这些人之快乐的妒意，在这个年轻的罗马人胸中灼灼升起。
+
+===Original===
+“Will you give me some milk?” he asked a girl who was milking a splendid, snow-white cow.
+
+The girl handed the stranger the milk in the hollow leaf of a cyamus-plant. Lucius did not know whether to give her any money. He drank and handed back the reed goblet:
+
+“Thank you,” he said; and she laughed and went on milking.
+
+He gave her no money and went on. How beautiful the world was and the morning! How rosy this first light over the silvering stream! How grey and colossal the past, yonder, of that dying, sinking city! How beautiful and impressive were every form and tint! How lovely was the world! Even the people down there, those labourers, those shepherdesses, those men and women baking, had a calm rustic, idyllic beauty in their simplicity and naturalness. How good the world was and how happy people could be, if the gods did not pour grief into their hearts!
+
+===Chinese===
+“能给我一点牛奶吗？”他问一个正给一头出色的雪白母牛挤奶的姑娘。
+
+姑娘用一片窝成盏形的睡莲叶，把牛奶递给这个外乡人。卢基乌斯不知道该不该给她钱。他喝完，把那芦苇杯似的莲盏递还给她：
+
+“谢谢你，”他说；她笑了，继续挤奶。
+
+他没有给她钱，继续前行。世界多美，这清晨多美！银光渐亮的河面上，这第一线晨曦多红润！那边那座正在死去、正在沉没的城池，它的往昔多灰暗、多庞大！一切形态、一切色泽都多美、多动人！世界多可爱！就连下方那些人——那些劳作者、那些牧羊女、那些烘烤食物的男女——也在质朴与自然之中透着一种恬静的田园之美、牧歌之美。世界多好，倘若诸神不把悲哀倾进人们心里，人们本可以多么幸福！
+
+===Original===
+Grief! Did he feel grief? Or had the mere thought that Ilia had proved unworthy of his great love already cured him of the disease that was grief? But was he cured and did he know?
+
+He was approaching the hamlet of Troia. And he remembered reading in Thrasyllus’ notes that Menelaus had come past here with his band of Trojan captives and generously permitted them to settle here. They had founded their colony. Behind Troia stood a rocky mountain-range; and behold, there was the ancient quarry from which, years ago, the blocks of stone were hewn to build the pyramids, block upon block, without cement! And Lucius’ feet rattled through the curious fossils which strewed the ground like pebbles with the shapes of long lentils and pea-pods and which were thought to be the petrified remnants of the meals served to the many thousand slaves who had worked at the pyramids.
+
+===Chinese===
+悲哀！他感到悲哀吗？还是说，仅仅一个念头——伊利娅已证明配不上他伟大的爱——就已经治好了他这名为悲哀的病？可他痊愈了吗？他知道吗？
+
+他走近特洛亚村。他记得在特拉叙卢斯的笔记里读到过，墨涅拉俄斯（Menelaus）曾带着一队特洛亚俘虏经过此地，并宽宏地允许他们在此定居。他们建立了自己的聚落。特洛亚村背后耸立着一道多石的山岭；看哪，那里便是古老的采石场，多年以前，建造金字塔的石块就是从那里凿出的，一块块垒起来，不用灰浆！卢基乌斯的脚踏得遍地奇异的化石咔啦作响，它们像鹅卵石一样散落一地，形似细长的扁豆和豌豆荚，人们说，那是当年服苦役的成千上万金字塔奴隶所食饭食的石化残渣。
+
+===Original===
+Suddenly he saw a woman. She was resting, sitting against the rocks and gazing at the rosy sky. He recognized his slave, the one with the beautiful voice, the singer, Cora.
+
+She started when she saw him and rose and bowed low, with outstretched hands:
+
+“Forgive me, my lord,” she stammered, “for straying so far from the barge.”
+
+He reassured her: he was a master who did not grudge his slaves a liberty. And he asked her, in a kind voice:
+
+“Why did you stray so far?”
+
+“I strayed without intending it, my lord. My thoughts carried me along!”
+
+===Chinese===
+忽然，他看见一个女人。她正在歇息，倚着岩石坐在那里，凝望玫瑰色的天空。他认出了自己的女奴——那个嗓音美妙的歌女，科拉。
+
+她见到他，吃了一惊，起身深深一躬，双手前伸：
+
+“恕罪，主人，”她讷讷地说，“我离船走得太远了。”
+
+他安抚她：他这个做主人的，并不吝惜给奴隶们一点自由。于是他和颜悦色地问她：
+
+“你怎么走得这么远？”
+
+“我不是有意走远的，主人。是我的思绪带着我走！”
+
+===Original===
+“What were you thinking of?”
+
+“I was thinking of Cos, my dear birthplace, and whether I should ever see it again.”
+
+“It is the birthplace of Apelles the painter and of Epicharmus the poet-philosopher and inventor of comedy. It is a place of beauty and art, is it not, Cora?”
+
+“It is like a most charming garden, my lord. It contains the temples of aesculapius and Aphrodite. I was born there in the slave-school. I had a delightful childhood. There was a big garden in which I used to play.﻿ ﻿… Forgive me, my lord.﻿ ﻿…”
+
+“Go on.”
+
+“I was trained there and tended. I was bathed and carefully anointed and rubbed. This was done by the negresses. I learned to dance when I was very young. That is why I am lithe, my lord; and I hope that I dance well. But I also loved music; I sang. We had masters, who taught us to sing and play the harp, and mistresses, who taught us to dance. Dryope, who was in charge of the slave-school, was stern, but she was not unkind. My parents also were her slaves. My father was a runner and my mother was a dancer too. There were wagers when my father ran in a race; and he but seldom failed to win the prize for our mistress. She would have him flogged when he did not win the prize, but not hard, for she did not want to injure his precious body. Dryope was a good mistress to us, for my mother stopped dancing after she had once sprained her foot and Dryope nevertheless remained kind and gentle to her slave. But, when I was able to sing and dance, my lord, Dryope sold me for a big sum to a slave-dealer who was going to Rome with a number of slaves, male and female. I embraced Dryope and my parents and went with the dealer. He also was not harsh to me, because I was a valuable slave, my lord; he was not harsh to his slaves; he was careful of them as of precious merchandise. Thrasyllus bought me for you, my lord, on the slave-market in Rome; and I was proud when he paid a big sum for me after hearing my trial song and seeing my trial dance. And now﻿ ﻿… now I am happy, my lord, to belong to a master like yourself. But still my thoughts often wander to Cos, to the slaves’ quarters, to my parents, to my fellow-slaves there and to Dryope. Forgive me, my lord.”
+
+===Chinese===
+“你在想什么？”
+
+“我在想科斯，我亲爱的出生地，想我是否还能再见它一面。”
+
+“那是画家阿佩莱斯（Apelles）的诞生地，也是诗人哲学家、喜剧创始者埃庇卡摩斯（Epicharmus）的诞生地。那是个美与艺术之地，不是吗，科拉？”
+
+“它就像一座最迷人的园子，主人。岛上有埃斯库拉庇乌斯（Aesculapius）和阿佛洛狄忒的神庙。我就出生在那里的奴隶学校。我有过一个快乐的童年。有一座大园子，我常在里面玩耍。……恕罪，主人。……”
+
+“说下去。”
+
+“我在那里受训，被人照料。有人为我沐浴，细心地为我涂膏、按摩。这些都是黑人女奴做的。我很小便学跳舞。所以我身段柔软，主人；我也希望自己跳得好。可我还爱音乐；我唱歌。我们有男师傅教我们唱歌、弹竖琴，有女师傅教我们跳舞。德律俄佩（Dryope）主管那所奴隶学校，她严厉，却不刻薄。我的父母也是她的奴隶。我父亲是个竞走的，我母亲也是个跳舞的。我父亲出赛时，人们纷纷下注；他很少不为我们的女主人赢得彩头。偶尔失手，她便叫人鞭打他，但打得不重，因为她不愿伤了他那宝贵的身体。德律俄佩待我们很好，因为我母亲有一次扭了脚，从此不再跳舞，德律俄佩却依旧待她的奴隶和气温柔。可是，等我能够唱歌跳舞了，主人，德律俄佩便把我卖了个大价钱，卖给一个正要带着一批男女奴隶去罗马的奴隶贩子。我拥抱了德律俄佩和我的父母，跟着贩子走了。他待我也不苛刻，因为我是值钱的奴隶，主人；他待自己的奴隶不苛刻；他小心看护他们，如同看护贵重的货物。特拉叙卢斯在罗马的奴隶市场上替您把我买下，主人；他听了我的试唱、看了我的试舞之后，为我付了一大笔钱，我很是自豪。如今……如今我很幸福，主人，能属于您这样一位主人。可我的心绪还是常常飘回科斯，飘回奴隶的住处，飘回我的父母、那里的同伴和德律俄佩身边。恕罪，主人。”
+
+===Original===
+“And would you like to go back to Cos, Cora?”
+
+“My lord, our native land remains dear to us. But I belong to you; and where you are there I will be.”
+
+“And shall you be happy there too, Cora, so far from Cos?”
+
+“I shall be happy where you are happy, my lord, and unhappy where you are unhappy.”
+
+===Chinese===
+“那么，你愿意回科斯去吗，科拉？”
+
+“主人，故土于我们总是亲切的。可我属于您；您在哪里，我就在哪里。”
+
+“在那里，离科斯这么远，你也会幸福吗，科拉？”
+
+“您幸福的地方我就幸福，主人；您不幸福的地方我就不幸福。”
+
+===Original===
+Lucius looked at her. He did not take her words to be more than the politeness of a courteous slave, who came from a famous slave-school and for whom he had paid a high price, because of her delicate beauty and her accomplishments. But still the sound of Cora’s voice was pleasant to his ear; and he said, graciously and with a gentle smile:
+
+“You know how to speak the word that sounds well, even as you sing true and play true.”
+
+She made no further answer and bowed her head, feeling that he did not count her words as more than a well-sounding speech:
+
+“Have I your permission, my lord, to go back to the barge?” she asked.
+
+“Yes,” he said, “go.”
+
+She made a gesture of graceful reverence and moved away. He followed her at a distance. She walked along by the tall reeds of the river. She was very pretty and dainty, like the soft-tinted statuettes that came from Tanagra. Her flowered muslin peplos hung limply pleated around her shapely body in a succession of thin folds, which blew open and shut. Her bare arms were very slender. Her blue-black hair was fine and caught golden gleams. Now, while she stopped to pluck a flowering reed, she stood among the stems like a nymph.
+
+And Lucius smiled because she was so very pretty, so tenderly winsome, because she sang and played the harp so very beautifully and because she said such civil words and had spoken so charmingly of her native island, Cos, where she was born in Dryope’s slave-school.
+
+===Chinese===
+卢基乌斯望着她。他只把这些话当作一个女奴的客气——她出身上好的奴隶学校，因姿容秀丽、才艺出众而被他出了高价。但科拉的声音听在他耳中依然悦耳；他雍容地、带着温柔的微笑说：
+
+“你懂得怎样说出悦耳的话，正如你唱得准、弹得准。”
+
+她没有再回答，垂下头去，明白他把她的话只当作了一番中听的言辞：
+
+“主人允许，我可以回船上去吗？”她问。
+
+“好，”他说，“去吧。”
+
+她优雅地打了个致敬的手势，转身走开。他远远地跟在后面。她沿着河边高高的芦苇走着。她秀丽而娇巧，宛如出自塔纳格拉的那些色泽柔美的小陶俑。她那件印花细麻纱的佩普罗斯（peplos）长裙，一圈圈细褶松松地垂裹着她窈窕的身体，随风开开合合。她赤裸的双臂十分纤细。她蓝黑的头发细柔，映着金色的微光。此刻她停下来摘一枝开花的芦苇，亭亭立于苇丛之间，恍若一位宁芙。
+
+卢基乌斯微笑了，因为她那么美丽，那么温婉动人；因为她唱歌、弹竖琴弹得那么美妙；因为她说话那么彬彬有礼，把她出生的故岛科斯——她在德律俄佩的奴隶学校里出生的地方——讲得那么动人。
+
 ## XX / 二十
 
 ===Original===
@@ -4757,74 +4679,6 @@ Thus did Caleb advise him, reflecting that, if Uncle Catullus adopted this progr
 “若是这样，尊贵的卡图卢斯大人，”他说，“我有一个好得多的主意。其实，小人您卑贱恭顺的仆人，深以为埃塞俄比亚之行对您来说恐怕太劳顿。所以我提议：让泰拉美戈斯游船从大阿波罗诺波利斯走运河，送您去阿拉伯湾阿卡坦图斯湾（Bay of Acathantus）畔的贝雷尼基（Berenice）。4在贝雷尼基，您会见到那艘四列桨船；它已经取道佩卢西乌姆（Pelusium）和尼科运河（Nechao Canal）5，正沿阿拉伯湾上溯，到塞索斯特里斯石柱接我们。这样您一路既不辛苦，又尽享游观之乐，因为贝雷尼基运河沿着斯马拉格迪斯山行进，那是一场梦啊，主上；主上，那是一场*梦*！……”
 
 卡莱布这样劝他，心里盘算的是：倘若卡图卢斯叔父采纳这个方案，不回亚历山大里亚去，赫尔墨斯之家的王公套间便空了出来，正好租给那些在莫伊利斯湖边喂过圣鳄苏赫的波斯贵人——他们恰与自家的贵主们反向而行。……
-
-## XXIX / 二十九
-
-===Original===
-Near the pillars of Sesostris, near the little diversorium, there lay moored, beside the quadrireme, a merchant trireme, which was sailing past Ophir to the Persian Gulf and which was to go up the Euphrates to Babylon. And Lucius asked to speak to the master and said:
-
-“Master, can I have room in your ship for myself, my father, my young wife and my little black slave? I am a sculptor; and I am on my way to Babylon.”
-
-And he pointed to Thrasyllus, Cora and Tarrar, who approached, each carrying a small bundle of luggage.
-
-“Certainly,” said the master. “My one cabin is still unoccupied. It is small and perhaps inconvenient; but people like you, who are sculptors, are not accustomed to luxury, I dare say, and will be prepared to make shift.”
-
-===Chinese===
-塞索斯特里斯石柱近旁，小客栈近旁，四列桨船旁边还泊着一艘商用三列桨船（trireme）；它要驶过俄斐，前往波斯湾（Persian Gulf），再溯幼发拉底河（Euphrates）而上，到巴比伦（Babylon）去。卢基乌斯求见船长，说：
-
-“船长，您船上能腾个地方，给我、我父亲、我年轻的妻子和我那个黑皮肤的小奴隶吗？我是个雕塑匠；我正要上巴比伦去。”
-
-他指了指特拉叙卢斯、科拉和塔拉尔；他们走上前来，各人提着一小卷行李。
-
-“当然可以，”船长说，“我船上唯一的客舱还空着。舱小，兴许也不方便；不过像您这样的雕塑匠，想必过不惯奢侈日子，将就一下也是情愿的吧。”
-
-===Original===
-Lucius answered that, if the cabin was suitable for his wife and his father, he and the little slave would do the best they could on the half-deck or in the hold; and he beckoned to his family to come on board and paid the passage-money.
-
-For Caleb had advanced him a goodly sum on the value of the quadrireme, for the immediate needs of the voyage; and Caleb himself had set out, with a great following, for his dear Saba, first because he wanted to forget his lovesickness in the pleasures of Arabia Felix and then to make a start by selling many of Lucius’ slaves and jewels, his ornaments and furniture at Mariaba, the capital, because it was safer to get this done as quickly as possible. The sale of the great ship herself would be difficult enough.
-
-Uncle Catullus remained on board of her. He did not wish to be a burden on his poor nephew Lucius; he had contrived to hoard a modest capital with one gold piece after another that had accidentally slipped through Lucius’ fingers; and he was to sail to Alexandria in the ship, after she had been sold, and there, in the city of the finest cooking, to spend his old age in a small apartment in the Hermes House. And so he had taken a tearful leave of Lucius, Thrasyllus and Cora and had said to her:
-
-“Dear Cora, just as you were going to call me uncle, we part and perhaps forever. Ah, Egypt is the death of me! Egypt will irrevocably be the death of me! For I can never go back to Rome, poor old exile that I am, because Tiberius﻿—may he die a thousand deaths!﻿—would rob me of my few pence even as he has robbed Lucius of his treasures.﻿ ﻿…”
-
-===Chinese===
-卢基乌斯回答，倘若那客舱合妻子和父亲用，他和小奴隶就在半甲板或货舱里凑合；他招手让家人上船，付了船钱。
-
-因为卡莱布已按四列桨船的身价预支给他一笔可观的钱，充作旅途的眼前之需；卡莱布自己也带着一大队随从，动身回他亲爱的萨巴去了——一来他要在幸福阿拉伯的享乐里忘掉他的相思病，二来要赶紧动手，在都城马里亚巴（Mariaba）把卢基乌斯的许多奴隶、珠宝、饰物和家具先卖掉一批，因为这事办得越快越稳妥。至于那艘大船本身，出手就够难的了。
-
-卡图卢斯叔父留在船上。他不愿拖累他可怜的侄儿卢基乌斯；他早有打算，卢基乌斯指缝间偶然漏下的一枚又一枚金币，替他攒下了一小笔本钱；等船卖掉之后，他就搭船去亚历山大里亚，在那座烹调第一的城市里，在赫尔墨斯之家的一间小套间里安度晚年。于是他含泪辞别了卢基乌斯、特拉叙卢斯和科拉，对她说道：
-
-“亲爱的科拉，你刚要叫我叔父，我们却要分别了，兴许是永别。啊，埃及要了我的命！埃及铁定要我的命！因为我这个可怜的老流亡者，是永远回不了罗马了；提比略——叫他死上一千回吧！——抢走了卢基乌斯的珍宝，连我这几个铜板也要抢的。……”
-
----
-
-===Original===
-The merchant trireme glided away over a smooth sea; and the travellers on the deck waved farewell to Uncle Catullus, who stood on the prow and waved back. It was a leave-taking for good. And the master asked, inquisitively:
-
-“Is that lord, who stands waving his hand to you, the owner of that splendid vessel?”
-
-“Yes, master,” Lucius lied, “and he’s my uncle. And one day I shall be his heir.”
-
-===Chinese===
-商用三列桨船在平滑的海面上滑行而去；甲板上的旅行者们向立在船首的卡图卢斯叔父挥手告别，他也挥手回礼。这是永诀。船长好奇地问：
-
-“朝你们挥手的那位老爷，是那艘华丽大船的主人吗？”
-
-“是的，船长，”卢基乌斯撒谎道，“他是我叔父。有朝一日我会是他的继承人。”
-
-===Original===
-“Then you will do well to hold him in honour, sir,” said the master, growing very respectful. “Whew! That’s a prospect not to be sneezed at! What a noble ship! What a magnificent quadrireme! But tell me, master,” he continued, more and more inquisitively, “in that case why don’t you *stay* with your uncle?”
-
-“Because it’s not a good thing, master, for poor relations to be always hanging round the rich. For then you only annoy them and they end by cutting you off with a shilling. And that is why, master,” said Lucius, pressing Cora, by his side, to him “after seeing and admiring Egypt at my rich uncle’s expense, I am now paying a visit to Babylon with my father, my wife and my little slave. From there we shall go through Assyria and Asia Minor to the island of Cos, where my wife was born and where I want to settle down as a sculptor.”
-
-The master thought this very natural; and, as the wind was now blowing a stiff breeze, with the first cold, autumnal gusts, Lucius, happy, gay and healthy, led Cora into her cabin, while Tarrar squatted outside, like a faithful, clever little monkey, and Thrasyllus, within, carefully rolled up the maps, books and itineraries which he had consulted during their tour.
-
-===Chinese===
-“那您可得好生敬着他，先生，”船长说，登时恭敬起来，“嚯！这前程可小看不得！多气派的船！多壮丽的四列桨船！不过请告诉我，先生，”他越发好奇地接着说，“既是如此，您为什么不*留在*您叔父身边呢？”
-
-“因为啊，船长，穷亲戚老是围着富人转，不是好事。那样只会惹他们厌烦，到头来一个先令就把您打发出遗嘱。所以呢，船长，”卢基乌斯说着，把身旁的科拉往怀里搂了搂，“我在阔叔父的破费之下见识、赞叹过埃及之后，如今带着父亲、妻子和小奴隶到巴比伦走走。从那里我们再穿过亚述（Assyria）和小亚细亚（Asia Minor），去科斯岛——我妻子出生的地方；我想在那儿当个雕塑匠，安顿下来。”
-
-船长觉得这一切再自然不过；这时风紧了起来，刮起初秋头几阵冷峭的疾风；卢基乌斯幸福、快活而健康，领着科拉进了她的客舱；塔拉尔像一只忠心聪明的小猴子蹲在外面；特拉叙卢斯则在舱里，细心地卷起他们巡回途中参阅过的地图、书籍和行程录。
 
 ## XXV / 二十五
 
@@ -5443,3 +5297,149 @@ And Caleb himself trembled at his terrific oath and then fell on his knees befor
 “我感谢您的信任，主上。它绝不会遭到辜负。倘若我不在您流亡的任何地方向您报上一笔公道的账，就教堤丰那可怕的颚——它的舌头是一条蛇，它的牙齿是灼灼的烈焰——把我吞掉、吃掉！”
 
 卡莱布自己也被这可怕的誓言吓得发抖，随即跪倒在卢基乌斯面前——这是他，一个自由的萨巴人，从未做过的事——亲吻了这位骤然破落的贵主的脚！
+
+## XXIX / 二十九
+
+===Original===
+Near the pillars of Sesostris, near the little diversorium, there lay moored, beside the quadrireme, a merchant trireme, which was sailing past Ophir to the Persian Gulf and which was to go up the Euphrates to Babylon. And Lucius asked to speak to the master and said:
+
+“Master, can I have room in your ship for myself, my father, my young wife and my little black slave? I am a sculptor; and I am on my way to Babylon.”
+
+And he pointed to Thrasyllus, Cora and Tarrar, who approached, each carrying a small bundle of luggage.
+
+“Certainly,” said the master. “My one cabin is still unoccupied. It is small and perhaps inconvenient; but people like you, who are sculptors, are not accustomed to luxury, I dare say, and will be prepared to make shift.”
+
+===Chinese===
+塞索斯特里斯石柱近旁，小客栈近旁，四列桨船旁边还泊着一艘商用三列桨船（trireme）；它要驶过俄斐，前往波斯湾（Persian Gulf），再溯幼发拉底河（Euphrates）而上，到巴比伦（Babylon）去。卢基乌斯求见船长，说：
+
+“船长，您船上能腾个地方，给我、我父亲、我年轻的妻子和我那个黑皮肤的小奴隶吗？我是个雕塑匠；我正要上巴比伦去。”
+
+他指了指特拉叙卢斯、科拉和塔拉尔；他们走上前来，各人提着一小卷行李。
+
+“当然可以，”船长说，“我船上唯一的客舱还空着。舱小，兴许也不方便；不过像您这样的雕塑匠，想必过不惯奢侈日子，将就一下也是情愿的吧。”
+
+===Original===
+Lucius answered that, if the cabin was suitable for his wife and his father, he and the little slave would do the best they could on the half-deck or in the hold; and he beckoned to his family to come on board and paid the passage-money.
+
+For Caleb had advanced him a goodly sum on the value of the quadrireme, for the immediate needs of the voyage; and Caleb himself had set out, with a great following, for his dear Saba, first because he wanted to forget his lovesickness in the pleasures of Arabia Felix and then to make a start by selling many of Lucius’ slaves and jewels, his ornaments and furniture at Mariaba, the capital, because it was safer to get this done as quickly as possible. The sale of the great ship herself would be difficult enough.
+
+Uncle Catullus remained on board of her. He did not wish to be a burden on his poor nephew Lucius; he had contrived to hoard a modest capital with one gold piece after another that had accidentally slipped through Lucius’ fingers; and he was to sail to Alexandria in the ship, after she had been sold, and there, in the city of the finest cooking, to spend his old age in a small apartment in the Hermes House. And so he had taken a tearful leave of Lucius, Thrasyllus and Cora and had said to her:
+
+“Dear Cora, just as you were going to call me uncle, we part and perhaps forever. Ah, Egypt is the death of me! Egypt will irrevocably be the death of me! For I can never go back to Rome, poor old exile that I am, because Tiberius﻿—may he die a thousand deaths!﻿—would rob me of my few pence even as he has robbed Lucius of his treasures.﻿ ﻿…”
+
+===Chinese===
+卢基乌斯回答，倘若那客舱合妻子和父亲用，他和小奴隶就在半甲板或货舱里凑合；他招手让家人上船，付了船钱。
+
+因为卡莱布已按四列桨船的身价预支给他一笔可观的钱，充作旅途的眼前之需；卡莱布自己也带着一大队随从，动身回他亲爱的萨巴去了——一来他要在幸福阿拉伯的享乐里忘掉他的相思病，二来要赶紧动手，在都城马里亚巴（Mariaba）把卢基乌斯的许多奴隶、珠宝、饰物和家具先卖掉一批，因为这事办得越快越稳妥。至于那艘大船本身，出手就够难的了。
+
+卡图卢斯叔父留在船上。他不愿拖累他可怜的侄儿卢基乌斯；他早有打算，卢基乌斯指缝间偶然漏下的一枚又一枚金币，替他攒下了一小笔本钱；等船卖掉之后，他就搭船去亚历山大里亚，在那座烹调第一的城市里，在赫尔墨斯之家的一间小套间里安度晚年。于是他含泪辞别了卢基乌斯、特拉叙卢斯和科拉，对她说道：
+
+“亲爱的科拉，你刚要叫我叔父，我们却要分别了，兴许是永别。啊，埃及要了我的命！埃及铁定要我的命！因为我这个可怜的老流亡者，是永远回不了罗马了；提比略——叫他死上一千回吧！——抢走了卢基乌斯的珍宝，连我这几个铜板也要抢的。……”
+
+---
+
+===Original===
+The merchant trireme glided away over a smooth sea; and the travellers on the deck waved farewell to Uncle Catullus, who stood on the prow and waved back. It was a leave-taking for good. And the master asked, inquisitively:
+
+“Is that lord, who stands waving his hand to you, the owner of that splendid vessel?”
+
+“Yes, master,” Lucius lied, “and he’s my uncle. And one day I shall be his heir.”
+
+===Chinese===
+商用三列桨船在平滑的海面上滑行而去；甲板上的旅行者们向立在船首的卡图卢斯叔父挥手告别，他也挥手回礼。这是永诀。船长好奇地问：
+
+“朝你们挥手的那位老爷，是那艘华丽大船的主人吗？”
+
+“是的，船长，”卢基乌斯撒谎道，“他是我叔父。有朝一日我会是他的继承人。”
+
+===Original===
+“Then you will do well to hold him in honour, sir,” said the master, growing very respectful. “Whew! That’s a prospect not to be sneezed at! What a noble ship! What a magnificent quadrireme! But tell me, master,” he continued, more and more inquisitively, “in that case why don’t you *stay* with your uncle?”
+
+“Because it’s not a good thing, master, for poor relations to be always hanging round the rich. For then you only annoy them and they end by cutting you off with a shilling. And that is why, master,” said Lucius, pressing Cora, by his side, to him “after seeing and admiring Egypt at my rich uncle’s expense, I am now paying a visit to Babylon with my father, my wife and my little slave. From there we shall go through Assyria and Asia Minor to the island of Cos, where my wife was born and where I want to settle down as a sculptor.”
+
+The master thought this very natural; and, as the wind was now blowing a stiff breeze, with the first cold, autumnal gusts, Lucius, happy, gay and healthy, led Cora into her cabin, while Tarrar squatted outside, like a faithful, clever little monkey, and Thrasyllus, within, carefully rolled up the maps, books and itineraries which he had consulted during their tour.
+
+===Chinese===
+“那您可得好生敬着他，先生，”船长说，登时恭敬起来，“嚯！这前程可小看不得！多气派的船！多壮丽的四列桨船！不过请告诉我，先生，”他越发好奇地接着说，“既是如此，您为什么不*留在*您叔父身边呢？”
+
+“因为啊，船长，穷亲戚老是围着富人转，不是好事。那样只会惹他们厌烦，到头来一个先令就把您打发出遗嘱。所以呢，船长，”卢基乌斯说着，把身旁的科拉往怀里搂了搂，“我在阔叔父的破费之下见识、赞叹过埃及之后，如今带着父亲、妻子和小奴隶到巴比伦走走。从那里我们再穿过亚述（Assyria）和小亚细亚（Asia Minor），去科斯岛——我妻子出生的地方；我想在那儿当个雕塑匠，安顿下来。”
+
+船长觉得这一切再自然不过；这时风紧了起来，刮起初秋头几阵冷峭的疾风；卢基乌斯幸福、快活而健康，领着科拉进了她的客舱；塔拉尔像一只忠心聪明的小猴子蹲在外面；特拉叙卢斯则在舱里，细心地卷起他们巡回途中参阅过的地图、书籍和行程录。
+
+## Postscript / 后记
+
+===Original===
+Caleb of Mariaba (Saba), joint proprietor of the Great Diversorium, the Hermes House, at Alexandria, near the Canopian Gate, to the ever noble Lord Publius Lucius Sabinus, sculptor, at Cos.
+
+“Written at Alexandria, at the second hour of the fourteenth day of the month of Pacothi, in the ninth year of the benevolent reign of our gracious Emperor Tiberius Augustus.
+
+My ever noble Lord, greeting!
+
+===Chinese===
+马里亚巴（萨巴）的卡莱布，亚历山大里亚卡诺皮斯门（Canopian Gate）附近大客栈「赫尔墨斯之家」的合伙人，致科斯的雕塑匠、永远尊贵的普布利乌斯·卢基乌斯·萨比努斯老爷。
+
+「书于亚历山大里亚，仁慈的提比略·奥古斯都陛下圣明御宇第九年，帕科提月（Pacothi）十四日第二个时辰。
+
+永远尊贵的老爷，敬颂台安！
+
+===Original===
+“It is a pleasure to me, Caleb of Mariaba, to inform you by this letter, entrusted to Alexandros of Alexandria, master of the merchant trireme *Berenice*, that by chance and great good fortune I have succeeded in disposing of the valuable quadrireme, the pleasure-ship *Aphrodite*, once your property, noble lord, and in the presence of witnesses, free men, transferred to me at Cape Dire, by the Pillars of Sesostris6﻿ ﻿… selling her at Arsinoe, previous to the passage through the Nechao Canal (which would probably have been liable to legal objections), at the very profitable price (as, considering all the circumstances, it appears to me, your most obedient, humble servant, friend, guide and companion in the chase) of (after deducting my commission and all my expenses) 900,000 (say, nine hundred thousand) sesterces, a sum reckoned according to the Roman value, item that noble quadrireme *Aphrodite* and three hundred rowers (slaves), item all the necessary and most complete equipment, item costly furniture, carpets, plate and treasures of art, which would probably have produced large sums had it been possible to sell them separately, without danger of seizure in the name of our gracious Emperor Tiberius Augustus, but the separate sale of which would, in the circumstances aforesaid, have entailed innumerable drawbacks;
+
+“Whereas I, Caleb of Mariaba, acting and appearing on my own behalf, as actual owner of the noble quadrireme *Aphrodite*, have been able to sell this magnificent pleasure-ship to the noble Lord Baabab, a Persian satrap, residing at Susa;
+
+===Chinese===
+「马里亚巴的卡莱布幸甚，谨借本函——托付予亚历山大里亚人亚历山德罗斯（Alexandros），商用三列桨船「贝雷尼基」号（Berenice）的船长——奉告老爷：我侥幸撞了大运，已将那艘珍贵的四列桨船、老爷旧日的产业——游乐船「阿佛洛狄忒」号（Aphrodite）——成功脱手；该船系在迪雷角、塞索斯特里斯石柱旁，当着见证人（自由民）的面转到我名下，6……今在阿尔西诺伊售出——在过尼科运河之前（过运河恐怕会招致法律上的异议），售价（依小人——您最恭顺卑微的仆人、朋友、向导与围猎伙伴——就各方面情形之见）极为有利，扣除我的佣金及各项花销之后，为 900,000（即九十万）塞斯特斯（sesterce），按罗马币值计；计开：尊贵的四列桨游船「阿佛洛狄忒」号连同三百名桨手（奴隶）；计开：一切必要而最完备的船具；计开：贵重的家具、地毯、银器和艺术珍藏——这些若能分开出售，本可卖得大钱，而不致有被以仁慈的提比略·奥古斯都陛下名义查抄之虞；但在前述情形下分开出售，势必滋生无数弊端；
+
+「而小人，马里亚巴的卡莱布，以尊贵四列桨游船「阿佛洛狄忒」号实际主人之身份，以本人名义行事出面，已将这艘壮丽的游乐船售与尊贵的巴阿巴布老爷——一位驻节苏萨（Susa）的波斯总督；
+
+===Original===
+“Wishing, my noble Lord Lucius, companion of the chase and friend, to act to your ever noble advantage, I propose, in order to reduce to a minimum all risks of shipwreck and piracy and other fatal accidents (such as a jealous fate keeps ever hanging over the heads of us poor mortals), to remit to you at frequent intervals, by the intermediary of a master of merchant-vessels, one trusted by all and personally known to myself and sailing to and fro between Alexandria and the Archipelago, a small sum in gold coin or bar, with account and settlement, so that you, my noble lord, may at the earliest moment possess your whole capital in your own hands.
+
+“And I also send you, in memory of your most beautiful ship, a few pieces of furniture and valuables (withheld and smuggled away), including two bronze bedsteads, a citron-wood table, a Babylonian carpet, some Ethiopian ostrich-feather coverings, the silver statue of Aphrodite, patroness of your ship, and a few minor trifles of taste and convenience.
+
+===Chinese===
+「区区愿为永远尊贵的卢基乌斯老爷、围猎的伙伴与朋友，谋永远的尊贵利益；为将沉船、海盗及其他致命横祸（妒忌的命运始终悬在我们可怜凡人头顶的那些祸事）的风险减至最小，我提议经由一位商船船长——众望所孚、与我素识、常年在亚历山大里亚与群岛海（Archipelago）之间往来——不时向您汇寄小额的金币或金条，随附账目与结单，以便老爷您尽早将全部本钱握在自己手中。
+
+「为纪念您那艘最美的船，我另奉上几件家具与珍物（私自留下、偷运出来的），计有：青铜床两张、香橼木桌一张、巴比伦地毯一条、埃塞俄比亚鸵毛被数床、贵船守护神阿佛洛狄忒的银像一尊，另有若干雅致实用的小玩意儿。
+
+===Original===
+“I take advantage of the opportunity, my noble lord, dear friend and stout companion of the chase, to tell you that at Mariaba, during a temporary stay in my beloved country, Sabaea, I bought myself a most beautiful slave, a Greek like Cora and excelling in many gifts, which slave, in order to bind her with greater certainty to my affection, I set free at Mariaba, leaving her, however, as my wife in my house in that city, where I hope one day, after achieving my fortune, to enjoy a life of bliss, fearing lest my brother Ghizla might allow his rights on her to prevail (according to the manners of our country) and hoping to visit her each time that my conduct of noble lords shall bring me to the pillars of Sesostris, from which my beloved country is easily reached.
+
+“Wishing you, my noble lord and friend and companion of the chase, the blessing of the gods upon your house, upon your new work and your household, upon your wife and your servants, the wise Thrasyllus and the faithful Tarrar, together with an always possible change of fortune, I bow low before you, in all humility and friendship, with one hand on my heart and one hand on my lips.
+
+“Your ever most obedient, humble servant and guide and friend and companion of the chase, 
+
+===Chinese===
+「趁此机会，我尊贵的老爷、亲爱的朋友与围猎的可靠伙伴，不妨奉告：在马里亚巴——在我亲爱的祖国萨巴小住期间——我为自己买下了一名极美的女奴，一个像科拉一样的希腊女子，多才多艺；为使她更牢地系于我的情爱，我已在马里巴给她自由，但仍留她作我妻室，住在我在那座城里的宅中；我指望有朝一日发了财，在那里享尽幸福；只怕我的兄弟吉兹拉会依我们国俗，主张他对她的权利；并指望每次率领贵主们到塞索斯特里斯石柱时——从那里去我亲爱的祖国甚是便易——都能去探望她。
+
+「祝愿我尊贵的老爷、朋友兼围猎伙伴：愿诸神降福于您的宅邸、您的新事业和您的家人、您的妻子和您的仆人们——贤明的特拉叙卢斯与忠实的塔拉尔——并愿您时来运转、否极泰来；小人谨以极度的谦卑与友谊，一手抚胸、一手抚唇，向老爷深深一躬。
+
+「您永远最恭顺、最卑微的仆人、向导、朋友兼围猎伙伴，
+
+===Original===
+ “**Caleb of Mariaba (Saba)**, joint proprietor of the Great Diversorium, the Hermes House, at Alexandria, near the Canopian Gate.”
+
+===Chinese===
+「**马里亚巴（萨巴）的卡莱布**，亚历山大里亚卡诺皮斯门附近大客栈「赫尔墨斯之家」的合伙人。」
+
+## Endnotes / 译注
+
+===Original===
+1. These cyamos-leaves were actually used for kitchen-utensils by the people of Alexandria; and their sale provided a regular livelihood. ↩︎
+2. Stone wells on the banks of the Nile, in which the water rose and fell as in the river itself; marked columns indicated the maximum, minimum and middle gauge. Inspectors informed the people beforehand how high the Nile would rise and when the stream would be likely to overflow its banks. ↩︎
+3. Caleb’s description of Saba owes very little to the author’s invention. Nearly all these details upon Arabia Felix will be found set forth in Strabo’s Geography. ↩︎
+
+===Chinese===
+1. 亚历山大里亚的居民确实用这种基阿莫斯树叶（cyamos-leaves）制作厨房用具；贩卖它们足以维持一份稳定的生计。 ↩︎
+2. 尼罗河岸上的石井，井中之水如河水本身一样涨落；柱上标有刻度，指示最高、最低与中间水位。监察人员会预先告知民众尼罗河将涨到多高、河水何时可能漫过堤岸。 ↩︎
+3. 卡莱布对萨巴的描述几乎全无作者的虚构。关于幸福阿拉伯（Arabia Felix）的这些细节，几乎都可详见斯特拉波（Strabo）的《地理学》。 ↩︎
+
+===Original===
+4. The Red Sea. ↩︎
+5. The old canal through the Isthmus of Suez. ↩︎
+6. Here follow the hour, day and month. ↩︎
+
+===Chinese===
+4. 即红海。 ↩︎
+5. 即穿过苏伊士地峡的古运河。 ↩︎
+6. 此处原文接下去是时、日、月。 ↩︎

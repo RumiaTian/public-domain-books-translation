@@ -11,8 +11,6 @@
 
 ### Prologue /
 
-### Prologue /
-
 ### Prologue / 
 ===Original===
 
@@ -287,8 +285,6 @@ There was a broad red band in the east as Cotgrave turned to go, and from the hi
 科特格雷夫转身要走时，东方横着一道宽阔的红光；从他站的高地上，他望见了伦敦——那如在梦中的骇人景象。
 
 ### The Green Book / 绿皮书
-
-### The Green Book /
 
 ### The Green Book /
 

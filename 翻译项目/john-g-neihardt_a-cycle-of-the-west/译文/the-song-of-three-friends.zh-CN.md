@@ -11,24 +11,6 @@
 
 ### To Hilda /
 
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
-### To Hilda /
-
 ### To Hilda / 
 ===Original===
 
@@ -39,24 +21,6 @@
 如同高枝顶上那枚渐红的甜苹果，红在最梢头；采摘的人把它忘了——不，不是忘了，而是够不着。
 
 ### Note / 说明
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
 
 ### Note /
 
@@ -125,24 +89,6 @@ Bancroft, Nebraska,
 
 ### The Song of Three Friends /
 
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
-### The Song of Three Friends /
-
 ### The Song of Three Friends / 
 ===Original===
 
@@ -153,24 +99,6 @@ Bancroft, Nebraska,
 三友之歌
 
 ## I Ashley’s Hundred / 一 阿什利百人队
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
-
-## I Ashley’s Hundred /
 
 ## I Ashley’s Hundred /
 
@@ -377,24 +305,6 @@ Here runs the tale.
 故事就在这里。
 
 ## II The Up-Stream Men / 二 溯流而上的人
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
-
-## II The Up-Stream Men /
 
 ## II The Up-Stream Men /
 
@@ -2154,20 +2064,6 @@ Of traders building by the mating floods.
 
 ## III To the Musselshell /
 
-## III To the Musselshell /
-
-## III To the Musselshell /
-
-## III To the Musselshell /
-
-## III To the Musselshell /
-
-## III To the Musselshell /
-
-## III To the Musselshell /
-
-## III To the Musselshell /
-
 ## III To the Musselshell / 
 ===Original===
 
@@ -2841,18 +2737,6 @@ A threefold doom that now the Song recalls.
 一支三重的劫数，如今被这支歌回想。
 
 ## IV The Net Is Cast / 四 网已撒下
-
-## IV The Net Is Cast /
-
-## IV The Net Is Cast /
-
-## IV The Net Is Cast /
-
-## IV The Net Is Cast /
-
-## IV The Net Is Cast /
-
-## IV The Net Is Cast /
 
 ## IV The Net Is Cast /
 
@@ -3628,16 +3512,6 @@ She sets the little pot of steaming meat﻿—
 是卡彭特！
 
 ## V The Quarrel / 五 反目
-
-## V The Quarrel /
-
-## V The Quarrel /
-
-## V The Quarrel /
-
-## V The Quarrel /
-
-## V The Quarrel /
 
 ## V The Quarrel /
 
@@ -5088,12 +4962,6 @@ The Long Knives were﻿—and hard to understand!
 
 ## VI The Shooting of the Cup /
 
-## VI The Shooting of the Cup /
-
-## VI The Shooting of the Cup /
-
-## VI The Shooting of the Cup /
-
 ## VI The Shooting of the Cup / 
 ===Original===
 
@@ -6430,10 +6298,6 @@ Of one who called and called upon his friend.
 呼唤着他的朋友。
 
 ## VII The Third Rider / 七 第三个骑手
-
-## VII The Third Rider /
-
-## VII The Third Rider /
 
 ## VII The Third Rider /
 

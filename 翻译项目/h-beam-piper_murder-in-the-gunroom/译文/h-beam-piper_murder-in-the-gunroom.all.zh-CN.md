@@ -1,3 +1,17 @@
+===Original===
+**To**
+
+			*Colonel Henry W. Shoemaker*
+
+			an old and valued friend, who was promised this dedication, with an entirely different novel in mind, twenty-two years ago.
+
+===Chinese===
+**献给**
+
+			*亨利·W·舒梅克上校（Colonel Henry W. Shoemaker）*
+
+			一位多年深交、深受敬重的朋友——这页献词早在二十二年前便已许诺于他，只是当时心中所想的，是一部截然不同的小说。
+
 ## I / 一
 
 ===Original===
@@ -8525,17 +8539,3 @@ Rand rose, and Gladys took his arm; together, they went into the dining-room.
 
 ===Chinese===
 兰德起身，格拉迪斯挽住他的手臂；两人一同走进饭厅。
-
-===Original===
-**To**
-
-			*Colonel Henry W. Shoemaker*
-
-			an old and valued friend, who was promised this dedication, with an entirely different novel in mind, twenty-two years ago.
-
-===Chinese===
-**献给**
-
-			*亨利·W·舒梅克上校（Colonel Henry W. Shoemaker）*
-
-			一位多年深交、深受敬重的朋友——这页献词早在二十二年前便已许诺于他，只是当时心中所想的，是一部截然不同的小说。

@@ -1,639 +1,1090 @@
-## Dumb Othmar / 失声的奥特玛
+## The Windfairies / 风仙子
 
 ===Original===
-Once upon a time there was a village on the top of a mountain, where during the winter months the villagers saw no one but each other, for the mountain was so steep and the path so narrow that, when it was blocked with ice, it was dangerous to ascend: so during the winter months the people lived by themselves, and cheered themselves as they might in the long dreary evenings, with games and dancing and singing and playing on pipes, for they were cheerful folk, joyous and lighthearted. The sweetest singer in the village was a lad named Othmar; his voice was as sweet as a nightingale’s before the dawn, and also he was the handsomest young fellow in all the country round. Strangers turned to look after him as he went by; he was tall and straight, and had curly brown hair, and big brown eyes, and lips that always smiled. He lived with his old mother, who was a widow, and he worked for them both in the fields and on the farms. When he was a boy he learned the notes of all the birds, and could imitate them so exactly that they would fly down to him and settle on his shoulders. When the farmers had sown their fields, and the birds would have come to pick up the grain, they sent for Othmar, and he sang and whistled till they all left the field and flew after him. So often he was called the bird-boy.
+There was once a windmill which stood on the downs by the sea, far from any town or village, and in which the miller lived alone with his little daughter. His wife had died when the little girl, whose name was Lucilla, was a baby, and so the miller lived by himself with his child, of whom he was very proud. As her father was busy with his work, and as little Lucilla had no other children to play with, she was alone nearly all day, and had to amuse herself as best she could, and one of her greatest pleasures was to sit and watch the great sails of the windmill figures like them, and they held each other by the hand, and were dancing and springing from the ground as lightly as if they had been made of feather-down.
 
 ===Chinese===
-从前，在一座高山顶上有个村子。每逢冬月，村民除了彼此，谁也见不着，因为山势陡峭，山路狭窄，一旦结冰封路，上山便有性命之虞。所以整整一个冬天，村里人都自个儿过活，在漫长而沉闷的夜晚里想法子取乐：做游戏、跳舞、唱歌、吹牧笛——因为他们都是快活人，无忧无虑，乐天知命。村里唱得最动听的，是个名叫奥特玛（Othmar）的小伙子；他的嗓音甜如黎明前的夜莺，他又是方圆一带最俊美的少年。陌生人走过他身旁，都要回头张望；他身量高挑挺拔，一头棕色鬈发，一双棕色大眼睛，唇边总挂着笑意。他同守寡的老母亲一起生活，为了母子二人的生计，在田里和农庄上做工。他还是个孩子的时候，就学会了各种鸟儿的鸣声，学得惟妙惟肖，鸟儿们会飞下来落在他的肩头。农夫们播完了种，鸟儿要来啄食谷粒时，便打发人去请奥特玛，他一唱一吹口哨，鸟儿便统统离开田地，跟着他飞走了。于是人们常叫他“鸟孩子”（bird-boy）。
+从前，海边丘原上有一座风车磨坊，四下远离城镇村落，磨坊主带着小女儿独自住在里面。妻子去世时，小女儿露西娅（Lucilla）还在襁褓之中，磨坊主便独自带着孩子过活，并把这个女儿当作心头的骄傲。父亲整日忙于活计，小露西娅又没有别的孩子一同玩耍，几乎终日独处，只得自己想方设法取乐。她最大的乐趣之一，便是坐在那里，望着风车巨大的翼板转啊转。一天夜里，她看见翼板旁出现了一群小小的灰色身影，同翼板一般颜色；它们手牵着手，从地面上又蹦又跳地腾起，轻盈得仿佛羽绒做成的一般。
 
 ===Original===
-One evening before the winter had set in, or the roads were blocked with ice, there came along the high road into the village, a dwarf in a yellow cap leading a donkey, on whose back were fastened numberless musical instruments. Fiddles of all sorts, and viols, horns, trumpets, and pipes, and a big drum, and a small one with triangles and cymbals. In the middle of the village the little man stopped and looked about him. “Who would like to hear my music?” he cried, and then as the villagers came crowding around him, he bade them all sit down while he unpacked his mule, but he forbade any of them to help him, or to touch one of the instruments. “For mine is no common music,” he quoth; “all these I have made myself, and in each is a machine which makes it go on playing by itself, if once I start it. See here!” and he took up a long pipe and began to blow, and there came forth the sweetest notes that had ever been heard from any pipe. The little man paused for a minute, with the pipe in his hand, and then laid it down on the ground, when, wonderful to relate, it went on playing of itself.
+“Come, sisters, come,” cried the one nearest Lucilla. “See, here is a little human child out here alone at twelve o’clock at night. Come and let us play with her.”
 
+“Who are you?” asked Lucilla; “my name is Lucilla, and I live in the mill with my father.”
+
+“We are windfairies,” said the first grey figure.
+
+“Windfairies!” said Lucilla, “what are they?”
+
+===Chinese===
+“来呀，姐妹们，来呀，”离露西娅最近的那一个喊道，“瞧，半夜十二点，这里有个小小的人类孩子独自待着。快来，咱们跟她玩儿吧。”
+
+“你们是谁呀？”露西娅问，“我叫露西娅，跟爸爸住在磨坊里。”
+
+“我们是风仙子（windfairies），”第一个灰色身影说。
+
+“风仙子！”露西娅说，“那是什么呀？”
+
+===Original===
+“We blow the winds and sweep the earth. When there are many of us together we make a great hurricane, and human beings are frightened. We it is who turn your mill wheel for you, and make all the little waves on the sea. See, if you will come with us we will take you for a ride on one of the sails of your mill. That is, if you will be brave, and not cry.”
+
+“I will not cry one bit,” said Lucilla, and she sprang up, and held out her arms.
+
+===Chinese===
+“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们磨车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
+
+“我一点儿也不哭，”露西娅说着一跃而起，张开了双臂。
+
+===Original===
+At once she was lifted up, and felt herself going higher and higher, till she rested on one of the great windmill sails, and, with the little grey elves beside her, was sweeping through the air, clinging to the sail.
+
+===Chinese===
+她立刻被托了起来，只觉得自己越升越高，最后稳稳落在风车巨大的一块翼板上；小小的灰精灵们陪在她身边，随着翼板一同扫过长空，她紧紧抓着翼板。
+
+===Original===
+“She is quite good,” whispered one, as she held Lucilla in her tiny white arms. “I really think we might teach her to dance, for she has not cried at all.”
+
+“No, she would surely tell someone if we did,” said another. “Little human child, would you like us to teach you how to dance as we dance?”
+
+“Yes, yes,” cried Lucilla; and now they were sweeping down near the ground, and the fairies slid off the sail with Lucilla in their arms, and let her slide gently to earth. “Teach me to dance, I beg. I will never tell anybody.”
+
+===Chinese===
+“她真乖，”一个精灵用细白的小胳膊搂着露西娅，悄声说，“我看咱们真可以教她跳舞，她压根儿没哭过一声。”
+
+“不行，真教了她，她准会说出去的，”另一个说，“小小的人类孩子，你愿意我们教你跳我们这样的舞吗？”
+
+“愿意，愿意！”露西娅喊道。这时翼板正扫下来，掠近地面，仙子们抱起露西娅滑下翼板，轻轻把她放到地上。“求求你们教我跳舞吧。我永远不会告诉任何人的。”
+
+===Original===
+“Ah, but that is what all mortals say,” whispered one who had not spoken yet, “no mortal can keep a secret. Never yet was one known who could be silent.”
+
+“Try me,” cried Lucilla again, “I will never tell. Indeed I will not,” and she looked entreatingly from one to another of the elves.
+
+“But if you did,” said they, “if you broke your promise to us when once you had made it, we should punish you severely.”
+
+“But I promise faithfully,” repeated Lucilla, “I will never tell anyone.”
+
+===Chinese===
+“唉，凡人个个都这么说，”一个还没开过口的精灵悄声道，“没有一个凡人守得住秘密。从来也没听说有谁能不吭声的。”
+
+“那就试试我吧，”露西娅又喊道，“我决不说出去，真的决不。”她一双眼睛哀求地从这个精灵望到那个精灵。
+
+“可你要是说了呢，”她们道，“你要是许下了诺言又背弃它，我们可要重重地罚你。”
+
+“可我是真心实意地起誓，”露西娅再三说，“我永远不会告诉任何人。”
+
+===Original===
+“Well then, you may try,” they said. “Only remember, if you break your word to us, and tell any mortal who it was that taught you how to dance, you will never dance again, for your feet will become heavy as lead, and not only that, but some great misfortune will overtake whatever you love best in this world. But if you keep faith with us, then the windfairies will never forget you, but will come to your help in your direst hour of need.”
+
+===Chinese===
+“那么好吧，就试试你，”她们说，“只是记住：你若对我们失信，把教你跳舞的告诉了任何凡人，你就再也跳不成舞了，因为你的双脚会变得铅一般沉重；不止如此，这世上你最珍爱的东西，还会大祸临头。可你若守信于我们，风仙子就永远不会忘记你，在你最危难的时辰，定会前来相助。”
+
+===Original===
+“Teach me, teach me,” cried Lucilla; “indeed I will never, never tell, and I long to dance as you do.”
+
+===Chinese===
+“教我吧，教我吧，”露西娅喊道，“我真的永远、永远不说，我多想跳得和你们一样啊。”
+
+===Original===
+“Come then,” they said, and some came behind her, and some went in front of her, and some took her arms and some her feet, and all at once Lucilla felt as if she were made of feather-down. She swayed up and down as lightly as they, and it seemed to her quite easy. Never had she been so happy, and she would gladly have danced for hours, but suddenly, just as the sun was beginning to show a red light in the sky, she heard her father’s horse galloping over the downs, and in an instant the windfairies had vanished.
+
+===Chinese===
+“那就来吧，”她们说。于是有的跟在她身后，有的走到她前面，有的扶着她的胳膊，有的托着她的双脚，露西娅顿时觉得自己像羽绒做的一样轻。她像仙子们一样轻盈地起伏回旋，只觉得易如反掌。她从没这样快活过，真想一连跳上几个钟头。可就在太阳刚开始在天空透出红光的时候，她忽然听见父亲的马蹄声掠过丘原，一眨眼，风仙子们全都不见了。
+
+===Original===
+When the miller came up to her, he was angry with her for being out on the grass instead of warm in bed, but Lucilla dared not tell him what had kept her, or say that she had been playing with windfairies.
+
+===Chinese===
+磨坊主走到她跟前，见她不在暖和的床上睡觉，却在外头草地上，不由得生气；可露西娅不敢说出是什么绊住了她，更不敢说自己一直在和风仙子玩耍。
+
+===Original===
+Years passed, and Lucilla never saw the windfairies again, though she watched for them every night. She grew up to be a beautiful young woman, and her father was very proud of her. She was as tall and as lithe as a willow wand, and when she ran or danced it seemed as if she were as light as a feather blown in the wind. There were few people to see her, or tell her she was beautiful, for save the fisher folk who lived in little cottages on the beach, scarce anybody came to the downs. But all who saw her admired her beauty, and most of all her wonderful dancing. Sometimes she would go out on the downs, and dance and run there by herself, and her father would look at her and say: “Heaven help the maid! I don’t know whom she has learned it from, but I have never seen a dancer who can come nigh her.” Then sometimes she would go down to the seashore, and this she loved to do best of all, and there she would dance with the waves, and move with them as they slid up to her feet and drew back, and to those who watched, it seemed as if she and they were one together.
+
+===Chinese===
+一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少妇，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
+
+===Original===
+The time came when her father wished her to be married, and among the young fishermen and the country folk who came to the mill from the farms across the country, she had suitors enough, but always she said when a young man came to woo her, “First let me see how you can dance, for as dancing is the thing I love best in the world, it would be a pity that I and my husband should not be able to dance together,” and as none of them could dance as she did, she sent them all away, saying she would wait for a husband till she could find a man who could dance to her liking.
+
+===Chinese===
+后来到了父亲盼她出嫁的年纪。年轻的渔夫们，还有从四乡农庄来磨坊的乡下人里，向她求婚的着实不少。可每当有小伙子来向她求爱，她总说：“先让我看看你舞跳得怎么样。跳舞是我在这个世界上最心爱的事，要是我和丈夫不能一同跳舞，那就太遗憾了。”他们谁也跳不过她，便都被她打发走了，说她要等一个舞跳得合她心意的丈夫。
+
+===Original===
+But one day there was a great storm, and a big ship was blown on to the shore close to the mill, and among the sailors was a young fellow with black curly hair and bright eyes and white teeth, and when he saw Lucilla, he said to himself, “I will wed that girl and take her home for my wife.” So one day as they sat on the downs together he begged her to marry him, and go back with him to his own land; he said he would give up going to sea, and would live with her in a little cottage and make their bread by fishing. Then Lucilla said, as she had said to all her other suitors, “First let me see how you can dance, for I will never marry any man who cannot dance with me.” The sailor swore he could dance as well as any man in the world, for all sailors can dance, he said, and they began to dance together on the downs. The sailor danced well and merrily, but Lucilla danced faster, and seemed as if she were made of feather-down; and then the sailor, seeing that his dancing was as nothing to hers, caught her by the waist, and held her still, crying, “My sweetheart, I cannot dance as you can, but my arms are strong enough to hold you still and keep you from dancing with any man but me.”
+
+===Chinese===
+可是有一天起了大风暴，一条大船被吹到岸上，就搁在磨坊近旁。水手中有个小伙子，一头黑色鬈发，眼睛明亮，牙齿雪白。他一见露西娅，便暗自想道：“我要娶这姑娘，带她回家做我的妻子。”于是一天，两人一同坐在丘原上时，他便求她嫁给他，随他回自己的家乡去；他说他愿从此不再出海，同她住在一座小屋里，靠打鱼挣饭吃。于是露西娅像回绝其他求婚者一样说道：“先让我看看你舞跳得如何，凡不能与我共舞的人，我决不嫁。”水手赌咒说，他跳舞不输世上任何汉子，还说凡是水手，个个都会跳舞。两人便在丘原上跳起舞来。水手跳得欢快尽兴，可露西娅跳得更轻快，简直像羽绒做的一般。水手见自己的舞在她面前算不得什么，便一把揽住她的腰，把她抱定，喊道：“我的心肝儿，我跳舞比不上你，可我这双胳膊结实得很，能把你牢牢抱住，叫你除了我，再也别想跟任何男人跳舞！”
+
+===Original===
+So Lucilla married the sailor, and went with him to live in his little cottage by the sea, many miles away from the mill, and as her father was growing old and no longer cared to work, he went with her too.
+
+===Chinese===
+于是露西娅嫁给了水手，随他住到海边的一座小屋里，离磨坊许多英里路远。父亲年事渐高，不想再操劳，也随他们一同去了。
+
+===Original===
+For some time the sailor and Lucilla lived together very happily, and they had two little children, and her husband fished and sold his fish, and often still, Lucilla would go down to the waves and dance with them as she had done in her old home. She tried to teach her little children to dance as she did, but they could not learn because the windfairies had never touched them. But one winter her husband’s boat was dashed to pieces, and the sea froze so that all the fish died, and they became so poor that they could barely get enough to eat. Then it chanced that a big ship came to the village where they lived, and the captain wanted men for a long journey, and her husband told Lucilla that he had best go with him, and then he would have enough money to buy another boat, and then next year they must hope for better luck. So Lucilla was left alone in the cottage with her father and her two little children, and she felt very lonely and sad without her husband, and often she thought of the mill and the windfairies, and when the wind blew, she would go down to the water’s edge and hold out her arms and pray them to take care of her husband’s ship, and bring it safe home again.
+
+===Chinese===
+有一段日子，水手和露西娅过得很快活，添了两个小孩子。丈夫打鱼卖鱼，露西娅还常常像在旧家时那样，下到浪花边与海浪共舞。她想教两个孩子跳她那样的舞，可孩子们学不会，因为风仙子从来没有碰过他们。可是有一年冬天，丈夫的船被撞得粉碎，海水封冻，鱼都死绝了，他们穷得几乎吃不饱肚子。恰在此时，一条大船来到他们住的村子，船长要招人跑一趟远航。丈夫对露西娅说，他最好随船去一趟，回来就有钱再买一条船，来年指望能交上好运。于是露西娅独自留在小屋里，守着父亲和两个年幼的孩子。没了丈夫，她又孤单又伤心，常常想起磨坊和风仙子来。每逢起风，她便走到水边，张开双臂，祈求风仙子保佑丈夫的船，平平安安把他送回家来。
+
+===Original===
+“Oh, kind windfairies,” she cried, “see, I have kept faith with you, so do you now keep faith with me, and do me no hurt.” And often she would dance by the edge of the waves, as she used to do in her old home, and think that the windfairies were dancing with her, and holding up her steps.
+
+===Chinese===
+“噢，善良的风仙子，”她喊道，“看哪，我守信于你们，如今也请你们守信于我，莫降祸于我。”她还常常像在旧家时那样，在浪花边上跳舞，心想风仙子正陪着她共舞，托着她轻盈的舞步。
+
+===Original===
+Now it chanced that one day, as Lucilla was dancing on the shore, there rode by two horsemen, and they stopped and watched her as she danced, with the waves coming close to her feet. Then they got down from their horses, and asked who she was, and where she had learned such dancing. She told them she was only the wife of a poor fisherman, but she had danced for long years, since she was a little child, when she had lived in a windmill, on the downs far away. They rode away, but next day they came again, and brought others with them, and begged Lucilla that she would go down to the water’s edge and dance with the waves as she had done yesterday. So she ran down the beach, and danced in time to the sea as it moved, and the strangers all applauded, and said to each other, “It is wonderful, it is marvellous.”
+
+===Chinese===
+且说有一天，露西娅正在岸上跳舞，恰巧有两个骑马人经过，便停下马，看她伴着涌到脚边的海浪起舞。随后两人下了马，问她是何人，这身舞艺是从哪里学来的。她答说，自己不过是个穷渔夫的妻子，可从小孩子时起就跳舞了，那时她住在远方丘原上的一座风车磨坊里。两人骑马走了，第二天却又来了，还带来了一群同伴，恳求露西娅再到水边去，像昨天那样与海浪共舞。于是她沿着海滩跑下去，随着海浪的起伏应节起舞，陌生人们个个喝彩，彼此叹道：“真是奇妙，真是不可思议。”
+
+===Original===
+They then told her that they came from a country where the King loved nothing so much as beautiful dancing, and that he would give great sums of money to anyone who danced well, and if she would go back with them to his court, and dance before the King, she should have a sack of gold to take home with her, and this would make her a rich woman, and her husband would never have need to work any more.
+
+===Chinese===
+随后他们告诉她，他们来自一个国度，那里的国王爱美妙的舞姿胜过世上一切，谁舞跳得好，他就肯出大把的钱财；只要她肯随他们回宫，在国王面前跳舞，就能得满满一袋金子带回家，从此成为富家妇人，丈夫再也不用劳苦了。
+
+===Original===
+At first she refused, and said her husband was away, and would not know where she was gone, and she did not like to leave her two little children; but still the courtiers persuaded her, and said it would not be for long, and her father persuaded her too, since he said it would make them all rich if she brought home a sack of gold. So at last Lucilla agreed that she would go back with them to the King’s court and dance there, but she made them promise that before the spring came they would send her back to her own little cottage. On hearing this, the strangers were much delighted, and bid Lucilla make ready to start at once, and that night she said goodbye to her little ones, and left them, to go with the travellers. Her eyes were red with crying at leaving her home, and before she started, she went out alone on to the cliffs, and stretched out her arms, and called to the windfairies to go with her and help her, for she feared what she was going to do, and she begged them to be true to her, as she had been true to them.
+
+===Chinese===
+起初她不肯，说丈夫在外，回来找不到她会不知去向；她又舍不得丢下两个小孩子。可廷臣们再三劝说，说去不了多久；父亲也劝她，说只要她带回一袋金子，全家就都富足了。露西娅终于答应随他们回王宫献舞，但要他们起誓：开春之前务必送她回自己的小屋。陌生人们听了大喜，叫露西娅即刻收拾动身。当夜她吻别了两个小孩子，随旅人们上路了。离别家门时，她的双眼哭得通红。动身之前，她独自走上悬崖，张开双臂，呼唤风仙子随她同去、助她一臂之力，因为她害怕此行凶吉难卜；她恳求风仙子们不负她，正如她从未负过她们。
+
+===Original===
+They sailed for many days, till at last they came to a country of which Lucilla had never even heard, and to a big town, which seemed to her as if it must hold all the people in the world, so crowded was it, and above the town on the hill, they pointed out to her a royal palace, and told her it was where the King dwelt, and there she would have to dance ere the week was out.
+
+===Chinese===
+他们航行了许多天，终于来到一个露西娅连听都不曾听说过的国度，来到一座大城。那城拥挤不堪，在她看来，仿佛天下的人全都装在里面了。在城上方的小山上，他们指给她看一座王宫，说国王就住在那里；不出这个星期，她就得在那里献舞了。
+
+===Original===
+“And it is most lucky we saw you just now,” said they, “for the King is just going to be married, and in a few days the Princess will arrive, and there will be festivities and rejoicing for days, and at some of these you will appear before their Majesties, and be sure you dance your very best.”
+
+===Chinese===
+“幸好我们眼下遇见了你，”他们说，“因为国王就要成婚了，过几天公主就要驾到，接连许多天都要饮宴庆贺；在几场庆典上，你就要在国王王后两位陛下跟前露面献舞，届时千万要拿出你最精妙的舞艺来。”
+
+===Original===
+Then Lucilla went with them into a great hall close to the palace, where musicians were playing on every kind of instrument, and here the courtiers bid her dance on a platform at one end of the hall, in time to the music; and when they had seen it, the musicians one and all lay down their instruments, and rose together, clapping and applauding, and all declared that it was the greatest of luck that the travellers had met with Lucilla, and that it would delight the King more than anything they had prepared for him.
+
+===Chinese===
+随后他们带她进了王宫旁的一座大厅，乐师们正奏着各式各样的乐器。廷臣们请她在大厅一端的一座高台上，应着乐声起舞。一曲舞罢，乐师们不约而同放下乐器，一齐起身鼓掌喝彩，个个都说，旅人们寻到露西娅真是天大的运气，她准能比他们预备下的一切更叫国王欢喜。
+
+===Original===
+By and by the Princess who was to marry the King arrived, and the wedding was celebrated with much magnificence, and after the wedding there was a feast, and in the evening there was to be singing and dancing, and all sorts of play for the royal couple and the court to see, and then Lucilla was to dance. The courtier who brought her wished her to be dressed in the most gorgeous dress, with gold and jewels, but she pleaded that she might wear a light grey gown like the windfairies, because she remembered how they looked when they danced on the downs.
+
+===Chinese===
+不久，将要嫁给国王的公主到了，婚礼办得极尽奢华。婚宴之后，晚间有歌有舞，还有各式各样的余兴，供王室和宫廷观赏，然后便轮到露西娅献舞了。领她来的那位廷臣要她穿最华丽的衣裙，缀金带宝，可她恳求让她穿一件风仙子那样的浅灰色长裙，因为她记得它们在丘原上起舞时的模样。
+
+===Original===
+When the evening came when she was to dance before the King, she threw wide her window and held out her arms, and cried out, “Now help me, dear windfairies, as you have done before; keep faith with me, as I have kept faith with you.” But in truth she could scarce keep from crying with thoughts of her husband at sea, and her little ones at the cottage at home.
+
+===Chinese===
+到了在国王面前献舞的那个傍晚，她推开窗子，张开双臂，高声喊道：“亲爱的风仙子，如今像往常一样帮帮我吧；请守信于我，一如我守信于你们。”其实，一想到丈夫漂在海上、小儿小女留在家里的小屋中，她几乎忍不住要落泪。
+
+===Original===
+The hall was brilliantly lighted, and in the middle on the throne sat the King and the young Queen. The musicians began to play, and then Lucilla stepped forth on the platform and began to dance. She felt as light as the sea foam, and when she swayed and curved to the sound of the music, it seemed to her as if she heard only the swish of the waves as they beat upon the shore, and the murmur of the wind as it played with the water, and she thought of her husband out at sea, with the wind blowing his ship along, and of her little babies living in the cottage on the beach.
+
+===Chinese===
+大厅里灯火通明，正中的王座上坐着国王和年轻的王后。乐声奏起，露西娅步上高台，翩然起舞。她觉得自己轻得像海上的浪花；当她应着乐声俯仰回旋时，耳中仿佛只听见浪涛拍岸的沙沙声，和风儿拂水时的低语。她想起远在海上的丈夫，风正吹送着他的船；想起住在海滩小屋里的两个孩子。
+
+===Original===
+When she stopped, there was such a noise of applauding and cheering in the hall, as had never been heard there before, and the King sent for her, and asked her where she came from, and who had taught her such wonderful steps, but she only answered that she was the daughter of a poor miller, who lived in a windmill, and she thought she must have learnt to dance from watching the windmill’s sails go round. Every night the King would have her dance again and again, as he never tired of watching her, and every night Lucilla said to herself, “Now another night is gone, and I am one day nearer to their taking me back to my own home and my children, with a bag of gold to give to my husband when he comes back from sea.”
+
+===Chinese===
+她一停舞，大厅里便响起前所未有的喝彩欢呼。国王召她上前，问她从哪里来，这样奇妙的舞步是谁教的。她只答说，自己是穷磨坊主的女儿，住在一座风车磨坊里，想来是看风车翼板转啊转，才学会了跳舞。国王夜夜都召她一再起舞，百看不厌；露西娅也夜夜在心里念叨：“又过去一夜了，他们送我回家、回到孩子们身边的日子又近了一天；等丈夫出海回来，我就能把一袋金子交到他手里。”
+
+===Original===
+The new Queen was a handsome woman, but she was very jealous, and it made her angry that the King should admire the new dancer’s dancing so much, and she thought she would like to be able to dance like her. So one evening when no one was watching her, she put on a big cloak that covered her all over, and asked her way to where the dancer lived. Lucilla sat alone in the little house that they had given her to live in, and the Queen came in behind her, and took off her cloak, and bade her be silent and not say her name, for fear someone should be listening and know that she was there.
+
+===Chinese===
+新王后生得标致，却善妒。国王如此赞赏新舞伶的舞艺，叫她心里冒火；她又很想自己也能跳得像她那样。于是一天晚上，趁没人留意，她披上一件连头带脚罩住的大斗篷，一路打听，寻到舞伶的住处。露西娅正独自坐在拨给她住的小屋里，王后悄悄走到她身后进了屋，解下斗篷，吩咐她不许作声、不许说出自己的名号，生怕有人偷听，走漏了她在此的风声。
+
+===Original===
+“Now,” she said, “I have come to you that you may tell me, though no one else knows it, who taught you to dance, that I may go and learn from them also to dance like you; for in the home that I come from, I was said to be the most graceful woman in the land and the best dancer, so that there is no dancing that I cannot learn.”
+
+===Chinese===
+“你听好，”她说，“我来找你，是要你告诉我——这事除了我再没人知道——教你跳舞的究竟是谁，我也好去寻那人学艺，跳得跟你一样。因为在我娘家，人人说我是全国最窈窕的女子、最出色的舞者，天下没有我学不会的舞。”
+
+===Original===
+Lucilla trembled, but she answered:
+
+“Your Majesty, I lived in a little windmill by the sea when I was a child, far from teachers or dancers, but I watched the windmill sails go round, morn, noon, and night; and perhaps it is that that taught me to dance as I do now. And if your Majesty wishes to learn to do what I do, I will gladly teach you all I know, and doubtless you will soon learn to dance far better than I.”
+
+===Chinese===
+露西娅浑身发颤，却答道：
+
+“陛下，我小时候住在一座海边的小风车磨坊里，远离名师舞师，只是从早到晚、日日夜夜望着风车的翼板转啊转；或许正是这个，教会了我如今这样的舞。陛下若想学我的舞，我甘愿倾囊相授，您一定很快就能跳得远胜过我。”
+
+===Original===
+Upon this the Queen was delighted, and flung aside her cloak, and stood opposite to Lucilla, and begged her to begin to teach her at once, that she might learn as soon as possible. All that evening they danced, but when the Queen thought she looked just as Lucilla did, she appeared to be quite awkward and heavy beside her, and was dancing just as other mortals might. When she went away she was very much pleased, and said that she would come twice more to learn from her, and then she was sure that she would be perfect. In her heart Lucilla was very much frightened, because she knew that the Queen did not dance as she did, and never could. However, the next night she came again, and the next again, and then there was to be a grand court ball; and at this the Queen thought she would first show her husband how she could dance. The King himself was fond of dancing, and danced well, although not half so well as Lucilla’s husband the sailor; and the Queen thought how delighted he would be when he saw what a graceful wife he had got. As the ball began, all the fine people were saying to each other, it really seemed silly to dance after they had seen the wonderful new dancer, but the Queen smiled and thought to herself, “Now they will see that I can do quite as well as she.” When her turn came she tripped lightly forward and danced as best she could, and thought it was just like Lucilla, and the courtiers said among each other, “Our new Queen dances well,” but no one thought of saying that it was like Lucilla’s dancing, and the King said nothing at all on the matter; therefore the Queen felt herself growing hot and angry, and she turned red and white by turns.
+
+===Chinese===
+王后听了满心欢喜，甩掉斗篷，站到露西娅对面，求她立刻开教，好早日学成。那一晚她们跳了个够，可王后自以为舞姿已同露西娅一般无二，站在她身旁却显得笨拙沉重，跳得同寻常凡人没有两样。临走时她心满意足，说还要再来学两回，那时她的舞就必定尽善尽美了。露西娅心里却怕得厉害，因为她知道，王后跳不成她那样的舞，永远也跳不成。然而第二天夜里王后又来了，第三天夜里又来。随后宫中要举行一场盛大的舞会，王后打算在舞会上先让国王瞧瞧自己的舞艺。国王本人也爱跳舞，且跳得不坏——只是还不及露西娅的丈夫、那个水手一半好。王后一心想着，国王见自己娶了这样一位身姿曼妙的王后，该多么欢喜。舞会开始时，满堂的贵人们彼此嘀咕：看过了那位奇妙的新舞伶，再看谁跳舞都显得可笑了。王后却面带微笑，暗自想道：“这回他们该瞧瞧，我跳得一点也不比她差。”轮到她时，她轻盈款步上前，竭尽所能地跳着，自以为同露西娅一模一样。廷臣们彼此称道：“咱们的新王后舞跳得真好。”可谁也没说这舞像露西娅的舞；国王对此更是只字不提。王后只觉得心头火起，一阵红一阵白。
+
+===Original===
+“That lying wench has been tricking me,” she said to herself, “and she has not taught me right at all; but I will punish her for her deception, and soon she shall know what it is to deceive a Queen.”
+
+===Chinese===
+“那个撒谎的贱人一直在耍弄我，”她自语道，“她压根儿没好好教我；我要治她的欺瞒之罪，很快她就会知道，欺骗王后是什么下场。”
+
+===Original===
+So the next day she went to her husband and said, “Husband, I have thought much of the new wonderful dancer whom we all admire so much, and truly I have never seen anyone on earth who could dance as she can; but now I think we should do well before she goes back to her own home to know who has taught her her marvellous art, so that we may have our court dancers taught, that they may be there to please us when she is gone, for really there is nothing on earth that cannot be learnt if it is taught in the right way.”
+
+===Chinese===
+第二天，她便去对丈夫说：“夫君，那位人人叹赏的奇妙舞伶，我想了许多。说真的，世上再没有第二个人跳得她那样好了。可我想，趁她回家之前，我们最好先问清楚，她这手惊人的绝艺究竟是谁教的，也好叫我们的宫廷舞师去学来，日后她走了，还有人给我们取乐；须知天下的事情，只要教得得法，没有学不会的。”
+
+===Original===
+The King agreed, and they sent for Lucilla, and the King asked her to tell him where she had learnt her dancing, that they might summon the same teachers to teach their court dancers. But Lucilla answered as before—she did not know—she thought she must have learnt dancing from watching the windmill sails going round. At this the King became angry, and said, “That is nonsense, no one could learn dancing from looking at windmill sails, neither was it possible that she, a poor miller’s daughter, could have learnt such dancing by nature;” then he threatened her, that if she would not tell him the truth he should be obliged to punish her, and he said she should have a day to think of it in, but at the end of the next day, he should expect her to tell him everything he wanted to know quite plainly.
+
+===Chinese===
+国王依允了，便召来露西娅，要她讲出在何处学的舞，好传召同一位师傅来教宫廷舞师。可露西娅仍像先前那样回答——她不知道——她想，多半是望着风车翼板转啊转才学会跳舞的。国王听了大怒，说：“胡说八道，看风车翼板哪能学会跳舞；一个穷磨坊主的女儿，天生也学不会这样的舞。”接着他又威吓她：若再不从实招来，他就要罚她了；他说给她一天工夫细细思量，到明天日暮，他可要她把想知道的事原原本本、一五一十地讲出来。
+
+===Original===
+When she was gone away the King said to the Queen, “Wife, if this dancer persists in her silence, and will not tell us how she has learnt, there is another thing which we must do. We must keep her here to dance for us as much as we choose, and not let her return at all to the home from which she came.”
+
+===Chinese===
+露西娅退下后，国王对王后说：“王后，这舞伶若死不改口，不肯说出师承，我们就只有另一条路：把她留在宫里，随我们高兴叫她跳多久就跳多久，再也不放她回老家去。”
+
+===Original===
+The Queen was silent for a little, but she felt very jealous at the thought of the dancer remaining at the court, so she nodded her head and said, “Yes, but I think she ought to tell us more about it; for myself, I begin to think that it is witchcraft, and perhaps she has been taught by the Evil One, and then we shouldn’t like her to remain here and dance to us however beautiful it be, for who knows what ill luck it might not bring upon us?” Upon this the King looked grave, and said he did not believe much in ill luck or good luck, but he should be loth to lose the dancer, so they had better settle to keep her if she declined to tell them how the other dancers were to be taught.
+
+===Chinese===
+王后沉默了片刻。一想到要把这舞伶留在宫里，她心里妒火直冒，便点头道：“好啊。只是我想，她总该对我们多招认一些；拿我来说，我越想越觉得这是巫术，说不定是恶魔教她的。若当真如此，她跳得再好看，我们也不愿她留在此地为我们献舞了——谁知道会不会给我们招来什么灾祸？”国王听了神色凝重，说他并不大信什么厄运好运，可实在舍不得这位舞伶，于是两人商定：她若不肯说出旁人该如何学舞，就把她留下。
+
+===Original===
+Meantime Lucilla went back to her little house, and wept bitterly. “Would that I had never left my babes and my home,” she cried, “for I cannot break my word to the windfairies, and if I did they might do some terrible harm to my little ones or to my husband at sea; yet if I refuse to tell them they will most likely put me into prison, and there I shall remain for my life, and my husband and children will never know what has become of me.” And she knelt down before the windows and lifted her arms and cried out, “Oh, dear windfairies, I have not broken faith with you, so don’t break faith with me, and come to my help and save me in my trouble.”
+
+===Chinese===
+露西娅回到小屋里，哭得伤心极了。“唉，我不该丢下我的孩子和我的家，”她哭道，“因为我不能背弃对风仙子许下的诺言；我若背弃了，她们说不定会降大祸给我的孩子，或给我海上的丈夫；可我若不肯说，他们多半要把我关进牢里，一辈子待在那儿，丈夫和孩子永远不知道我的下落。”她跪在窗前，举起双臂，高声喊道：“噢，亲爱的风仙子，我从未失信于你们，也求你们莫要失信于我，来救救我，救我出这场灾殃。”
+
+===Original===
+Next evening Lucilla went again before the King, and he said to her, “Well, now will you tell us what we asked you last night, so that we may send for your teachers, and have others taught to dance as you do?”
+
+===Chinese===
+第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好运你的师傅来，教旁人跳得同你一样。”
+
+===Original===
+“My gracious liege,” answered Lucilla, “I can tell you nothing that I have not told you before. Since I was a child I have danced as I dance now, and I watched the sails of my father’s windmill, and I danced in time to the waves, and perhaps that is what taught me to keep time and step so well. I was dancing by the seashore when the travellers who brought me here found me, and they promised me a bag of gold to take home to my husband if I would come and dance at your Majesty’s court; and now you have seen me dance, and I have done all I can do, so I entreat you to give me the bag of gold, and let me go home again.”
+
+===Chinese===
+“仁慈的君王陛下，”露西娅答道，“我说不出先前没说过的话来。我从小孩子时起，就一直跳如今这样的舞；我望着父亲风车的翼板，应着海浪的节拍跳舞，或许正是这个，教会了我这样好的步子与节拍。带我来的旅人们发现我时，我正在海边跳舞；他们许我一袋金子带回给丈夫，条件是我来陛下宫廷献舞。如今你们已看过我跳舞，我也尽了全力，所以我恳求陛下把金袋给我，放我回家去吧。”
+
+===Original===
+The King was silent, but the Queen was still more angry, and in her heart was determined that Lucilla should never return to her home until she had found out about her dancing. So when they were alone she said to her husband, “It is now quite clear, it is by witchcraft that this woman has learned, and we should do very wrong if we let her go till she has confessed all.” So again they sent for Lucilla and ordered her to confess, and again she wept and declared that she could tell no more. Then the King said, “Well, let us give the woman her bag of gold and let her go,” but the Queen stopped him, and said, “No indeed, let us first try shutting her up in prison for a bit, and see if that won’t open her lips.”
+
+===Chinese===
+国王默然，王后却越发恼怒，心里打定主意：不查清她舞艺的来历，绝不放她回家。待到只剩他们二人，她便对丈夫说：“如今一清二楚了，这女人是靠巫术学的舞。不逼她招认个明白就放她走，我们可就大错特错了。”于是他们又召来露西娅，逼她招供，她又哭着申明，实在无可再说了。国王说：“罢了，把金袋给她，放她走吧。”王后却拦住道：“万万不可，先把她关进牢里一阵子，看看能不能撬开她的嘴。”
+
+===Original===
+At first the King refused, for he said that Lucilla had done no wrong, but the Queen insisted that she was deceiving them, and that her dancing must be witchcraft, and at last the King began to listen to her. Also he was very angry with Lucilla for wanting to go home, and much disappointed to think he should see her dancing no more; so he consented, and said that either she must tell him how it was she came to be able to dance better than anybody else in this world, and who taught her, or else they should think her dancing witchcraft, and she must go to prison and wait her punishment.
+
+===Chinese===
+起初国王不肯，说露西娅并无过错。可王后咬定她欺瞒众人，咬定她的舞必是巫术，国王终于渐渐听信了她。加之露西娅一心想回家，国王恼她，又想到从此看不成她的舞，大失所望，便依允了，说：她要么讲出她怎会跳得比世上所有人都好、是谁教的，要么他们便认定她的舞是巫术，把她下狱候惩。
+
+===Original===
+Poor Lucilla wept most bitterly. “Alas!” cried she to herself, “woe is me, for I dare not break faith with the windfairies, and yet if I do not, I shall never see my husband or my babies again, for I fear lest they may put me to death here.”
+
+===Chinese===
+可怜的露西娅哭得肝肠寸断。“唉！”她自悲自叹，“我这苦命人！我不敢背弃对风仙子的信义；可若不背弃，只怕再也不能见到丈夫和我的小宝贝们了，他们说不定会把我处死在这里呢。”
+
+===Original===
+However, she continued to be silent, and the King ordered her to be put into prison until she should speak out and tell them the truth; and the guards came and led her away to prison, and locked her into a dark cell. It was dreary and cold, and the walls were so thick that she could not hear any of the noises from without, and there was only one little window, which was too high up for her to see through. Here she lay and lamented, and almost wished she could die at once, for she believed that they would burn her, or drown her, and bitterly did she grieve that she had left her home and her children.
+
+===Chinese===
+然而她依旧守口如瓶。国王便下令把她关进牢里，等她肯说出实话再放；狱卒们走来，把她押进牢中，锁进一间黑牢。牢里又冷又凄凉，墙厚得听不见外面一丝声响，只有一扇小窗，高得望不出去。她躺在那儿哀哀哭泣，几乎恨不得立刻死去，因为她认定他们要烧死她，或是淹死她；她悔不该离开家、离开孩子，悲恸欲绝。
+
+===Original===
+Every day the King sent down to ask if she had changed her mind, but every day she answered that she had nothing to say. One evening she sat in her dark cell alone, grieving as usual, when the prison door opened, and there entered a woman wrapped in a cloak and with her face hidden by a mask. When she took off the mask Lucilla saw it was the Queen, and she sprang up hoping that she had come to tell her that she was to be released, but the Queen said, “Now I have come to you alone that you may tell me the truth. Who taught you to dance, and where can I learn to do what you do? If you will tell me I will ask the King to forgive you, and you shall have your bag of gold, and go when you like.”
+
+===Chinese===
+国王天天差人来问，她可回心转意了；她天天答说，无可奉告。一天傍晚，她正独自坐在黑牢里照例伤心，牢门开了，进来一个女子，裹着斗篷，脸上罩着面具。那女子摘下面具，露西娅认出是王后，一跃而起，只当她来传旨释放。王后却说：“我这回独自来见你，是要你说实话。教你跳舞的是谁？我上哪儿能学你会的那些？你若说出来，我便求国王饶了你，把金袋给你，随你几时走。”
+
+===Original===
+Then poor Lucilla began to cry afresh, and said, “My gracious lady, I can tell you one thing that I have not yet told to anyone, that is, that I did learn my dancing, but who told me, or how it was, is a secret that I swore I would never tell to anyone. And now I implore your Royal Highness to let me go back to my fisherman husband, and my babies. Alack! alack! it was an evil hour for me when I left my home.”
+
+===Chinese===
+可怜的露西娅又哭了起来，说：“仁慈的娘娘，有一件事我还不曾对任何人讲过：我这舞确实是学来的；可谁教的、怎么学的，是我起过誓永不告诉任何人的秘密。如今我求殿下垂恩，放我回到我那渔夫丈夫和孩子们身边去吧。唉！唉！我离开家门的那一刻，真是个凶时辰啊。”
+
+===Original===
+Upon this the Queen became furious, but she hid her anger, and first she tried to coax Lucilla to confess all, then she threatened her with the King’s wrath, and then, as Lucilla still wept and said that she could not break her promise, she started up in a rage, and said, “Indeed, it is of little use, however much you love your husband and your children, for you will never see them again. The King has settled that you shall be killed this very week, so now you know what you have gained by your wicked obstinacy.”
+
+===Chinese===
+王后听了勃然大怒，却把怒气按住。她先是哄露西娅全盘招认，又拿国王的雷霆之怒威吓她；露西娅只是啼哭，说不能背弃自己的诺言。王后终于按捺不住，霍地跳起来，说：“老实告诉你，你再疼你的丈夫孩子也没用了，你休想再见他们了。国王已定下，就在这一礼拜内处死你。如今你可知道，你那顽固不化给你挣来了什么。”
+
+===Original===
+So the Queen returned to the King, and told him that the dancer had confessed that she had learned her dancing, but she would not say from whom, therefore it must be from the Evil One, and therefore there was nothing for it but that she should be killed. So they settled that first they would try to drown Lucilla, and if she were a witch she would not sink, and the King gave orders that she should be taken out to sea next day and thrown overboard, and also that she should have heavy weights tied to her feet, and her arms should be bound to her sides.
+
+===Chinese===
+王后回去见国王，说那舞伶已招认舞是学来的，却死不肯说跟谁学的；可见教她的必是恶魔，那就别无办法，只好处死她。于是他们商定，先试着淹死露西娅：她若是女巫，便沉不下去。国王下令，第二天把她押出海去扔下船，还要在她脚上缚上重物，把双臂绑在身侧。
+
+===Original===
+Next morning the guards fetched her, and they bound her arms to her sides, and tied heavy weights to her feet, and they took her down and placed her in a boat on the seashore, and they rowed her out to sea, and all along the beach stood crowds of people, shouting and jeering, and calling out, “She is a witch! she is a witch! the King has done well to have her killed.”
+
+===Chinese===
+第二天早晨，狱卒们来提她，把她的双臂绑在身侧，脚上缚了重物，押她下去，放进海滩边的一条小船，划出海去。海滩上沿路站满了人，又喊又笑地起哄，高叫着：“她是女巫！她是女巫！国王杀她杀得对！”
+
+===Original===
+“Alas! alas!” cried Lucilla, “what have I done to deserve this? surely I have done no wrong to be so cruelly treated. Dear windfairies, come to my help, for in truth now is the time of my direst need, and if you desert me I am lost; but I pray you keep faith with me, as I have kept faith with you.” Then, when they had rowed the boat out a little way, the guards seized her, and threw her into the water, and the salt waves splashed over her face and through her hair; but in spite of the heavy weights on her feet she never sank, but felt as light as when she danced with the waves on the seashore by her home, and she knew that the windfairies held her up; and the waves rocked her gently, and drew her in towards the land, and laid her on the sand, and all the crowd yelled with rage.
+
+===Chinese===
+“唉！唉！”露西娅喊道，“我做了什么孽，要受这样的罪？我实在没有作恶，却遭这般狠毒的对待。亲爱的风仙子，来救救我吧，如今真是我最危难的时辰了；你们若丢下我，我就完了。求你们守信于我，一如我守信于你们。”船划出不远，狱卒们便抓住她，把她抛进水里。咸涩的浪花溅上她的脸，灌进她的头发；可尽管脚上缚着重物，她却始终不沉，只觉得自己轻快得很，就像从前在家乡海边同浪花共舞时一样。她知道，是风仙子托住了她。浪涛轻轻摇着她，把她缓缓推向岸边，放在沙滩上。人群气得齐声狂吼。
+
+===Original===
+When they found that Lucilla could not be drowned both the King and Queen were very angry, and said that now it was quite clear that she was a witch, and that she must be burnt, so they must take her back to prison, and arrange for her to be burnt in the marketplace. So Lucilla was again taken back to her little dark cell, and she kneeled on the ground and looked up to the window, and murmured, “Thank you, dear windfairies, you have kept faith with me, as I have kept faith with you.”
+
+===Chinese===
+国王和王后见淹不死露西娅，恼恨万分，说这下更清楚了，她分明是个女巫，非烧死不可；得先押回牢里，安排在集市广场上把她烧死。露西娅又被押回那间小小的黑牢。她跪在地上，仰头望着小窗，喃喃说道：“谢谢你们，亲爱的风仙子，你们守信于我，一如我守信于你们。”
+
+===Original===
+Then again the guards came, and took her by the arms and led her to the marketplace, and here she saw a great pile of wood made, whereon she was to be laid, and already men were busy setting fire to it. But as Lucilla and the guards came to the spot, there arose a little breeze, and it blew on to the faces of the crowd who went to see her burnt. The men who were trying to light the pile of wood, said they could not make it catch for the wind; when at last it did catch fire, the flames would not rise in the air, but were blown along the ground. Still they brought Lucilla up to the pile, and placed her upon it, and then the flames divided on each side, and were blown away from her all round, so she sat in the midst quite unhurt.
+
+===Chinese===
+随后狱卒们又来了，架着她的胳膊，把她押到集市广场。那里已经架起一大堆柴，就要把她放上去，已经有人忙着点火了。可露西娅和狱卒们刚到跟前，忽地起了一阵小风，吹在来看烧人的人群脸上。点火的人说，风大，柴堆点不着；好不容易点着了，火苗又不往天上蹿，只贴着地面烧。他们仍把露西娅押上柴堆，放到上面；火苗随即向两边分开，在她四周四下里吹散，她端坐在柴堆中央，毫发无伤。
+
+===Original===
+At this the people all cried out, “Now we know that she really is a witch, since she will not drown and the fire will not burn her,” and they ran to tell the King and the Queen that the dancing woman did not mind the fire, but sat in the midst of it unhurt. On hearing this the King and Queen came down to the marketplace together, and saw Lucilla sitting on the pile of wood, and the flames blown away from her on all sides, and causing a great hubbub; so they told the guards to take her back to prison and keep her there, till they could arrange for her to be beheaded. And again Lucilla bent her head, and said, “Now I know, dear windfairies, that you will never desert me, and I have nothing to fear, for while I keep faith with you, you will keep faith with me.”
+
 ===Chinese===
-冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支长笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
+众人见了都叫嚷起来：“这下可知她真是个女巫了，淹不死，火烧不着！”他们跑去禀报国王和王后，说那舞女不怕火烧，坐在火当中安然无恙。国王和王后闻讯一齐来到集市广场，见露西娅坐在柴堆上，火焰朝四面八方吹散开去，顿时闹作一团；便吩咐狱卒把她押回牢里严加看管，等安排好将她斩首。露西娅又低下头，说：“如今我知道了，亲爱的风仙子，你们永远不会丢下我；我什么也不怕了，因为只要我守信于你们，你们便会守信于我。”
 
 ===Original===
-All the villagers stared with surprise, and some called out that it was magic, and crossed themselves, but the little man took up another pipe, and set that going too, and then the horns and the trumpets, and the drums and the cymbals, and then he took a fiddle and drew the bow across it, and how it played! It made the people weep and laugh. Othmar lay on the ground listening, and it seemed to him as if the sound were made of silver, and when the musician had started them, and all the other fiddles were playing together, he felt as if he should go mad for joy to hear anything so lovely.
+By now it was getting late in the day, and the King commanded that Lucilla should not be executed till next day, and that the scaffold should be erected in the marketplace, on which the block should be put, so that all the crowd might see, and both he and the Queen would be there. But in order to give her one last chance that everyone might see how fair they were, the King offered that if she would confess, even when she was upon the scaffold, who had taught her to dance, she should be allowed to return whence she came, and take her bag of gold with her, and therefore the bag of gold was placed on the scaffold so that all the people might see, and the bag was so large that Lucilla could scarcely lift it.
 
 ===Chinese===
-村民们个个看得目瞪口呆，有人喊这是妖法，忙在胸前画十字。可小个子又拿起一支牧笛，让那支也奏起来，接着是号角、小号、鼓和钹；然后他取过一把提琴，弓子一拉——你听它奏得多么好！它叫人们又哭又笑。奥特玛躺在地上听着，只觉得那声音仿佛是银子做的；等乐师（the musician）把所有乐器都开动起来、所有的提琴一齐奏响时，他听得心醉神迷，几乎要为这样美妙的声音欢喜得发狂。
+这时天色已晚。国王传旨，露西娅明日方可处决；刑台要搭在集市广场上，台上安放断头墩，好教众人看得清楚，他和王后也要亲临。不过，为了给她最后一个机会，也教众人看看他们何等公道，国王传话说：她纵然上了刑台，只要肯招出教她跳舞的是谁，便准她返回家乡，还可带走那袋金子。因此那袋金子就摆在刑台上，好教人人看见。那袋子实在大得很，露西娅几乎提都提不动。
 
 ===Original===
-Just behind where Othmar lay sat a young girl, named Hulda. She was an orphan, and dwelt alone with an old woman, who gave her food and lodging for sweeping out her room, and cleaning and cooking. Also Hulda made money for her by going out to work for the other women in the village. She was neither pretty nor clever, but she was a good girl, and if any of the villagers were ill or in trouble, it was for Hulda they would send at once, because they knew she would spare no pains to help them, and would think nothing too much trouble. She had played with Othmar ever since they were babies, and loved him dearly. She was the only one who listened to the music who did not think it beautiful. She shuddered as she heard it, and she sat and watched Othmar and saw that there were tears in his eyes, and she grieved that she did not love it as he did.
+That evening Lucilla felt no fear, and she would have slept calmly in her cell, but the wind was beginning to blow in all directions, and all round she heard it roaring, and the trees were bending and breaking in the gale. When the morning came, the King and Queen said to each other, “This is the morning when they should execute the dancer, but it will be hard to get her on to the scaffold with a gale like this blowing.” However, the guards came to Lucilla’s cell, and took her out as before, and led her towards the marketplace, though they had much ado to get along, for the wind blew so hard that they could scarce keep upright in it. All along the coast the little boats were being blown in to shore, and there were big ships, which had been driven in, to take refuge from the storm. But Lucilla felt no fear, only she looked up to the wind, and in her heart she said, “Now, dear windfairies, help me for the last time, and keep faith with me, as I have kept faith with you.”
 
 ===Chinese===
-奥特玛躺卧的地方后面，坐着一个少女，名叫胡尔达（Hulda）。她是个孤儿，独自借住在一个老太婆家里，替老太婆扫地、浆洗、做饭，换口饭吃、找个住处。此外胡尔达还出门替村里别的女人做工，挣钱糊口。她既不漂亮，也不聪明，却是个好心的姑娘；村里谁病了、谁遇了难，人们总立刻去请胡尔达，因为他们知道她定会不辞辛劳地帮忙，再麻烦也不嫌。她从襁褓时起就同奥特玛一起玩耍，深深地爱着他。听音乐的人里，唯独她一个不觉得那音乐美。她听着直打寒战，坐在那里望着奥特玛，看见他眼里含着泪，心里很难过，恨自己不能像他那样爱这音乐。
+那天晚上，露西娅心里毫不害怕，本可安安稳稳睡上一觉。可是风四面八方刮了起来，四下里到处是风的咆哮，树在狂风里弯折断裂。天亮时，国王和王后彼此说道：“今天该处决那舞女了，可刮这样的大风，要把她弄上刑台，怕是难上加难。”话虽如此，狱卒们还是来到牢房，照旧提出露西娅，押往集市广场，一路走得万分吃力，风刮得他们几乎立不住脚。沿海的小船都被风往岸上吹，还有躲风暴进港来的大船。可露西娅毫不畏惧，只仰头望着风，心里默念：“亲爱的风仙子，最后再帮帮我一次吧，请守信于我，一如我守信于你们。”
 
 ===Original===
-When at last the instruments stopped and the listeners began to feel for money for the musician, he laughed and said, “You need not give me money, for I am very rich, and don’t need it. In return for my playing, I only ask for one recompense. Let any of your young folks who sing, sing me a song, for I too love hearing music that is not my own.” On this the villagers began to look round for all who could sing, and they chose out some three or four, and begged them to sing their very best to the wonderful musician. Among them was Othmar, but they all bid him wait to the last, as his would be the best. Whilst the others were singing, the little man did not seem to heed them much, though they tried hard to sing well, and chose their prettiest songs, but their voices sounded very rough and poor after the playing.
+Near the shore came a big ship with shining white sails, riding over the crested waves, and although all the other boats seemed troubled by the wind, and some were dismasted and others were wrecked, this boat seemed no way hurt by it, and the people who saw it called out, “What a gallant ship it was, and how brave the captain must be, who knew so well how to manage wind and water.” But when they knew that the time had come for Lucilla to be beheaded, the people did not trouble further about the boats, and in spite of the gale they flocked to the marketplace, and crowded round the scaffold on which was the block.
 
 ===Chinese===
-乐器终于停下来，听众们开始摸钱给乐师，他却笑道：“不必给我钱，我很富，用不着。作为我演奏的回报，我只求一件酬谢：你们中间会唱歌的年轻人，随便哪一个，给我唱一支歌吧，我也爱听听不是我自己做的音乐。”村民们听了，便四下寻找会唱的人，挑出三四个来，求他们拿出最好本事，唱给这位神奇的乐师听。奥特玛也在其中，可大家都叫他留到最后唱，因为他的歌必定是最好的。旁人唱的时候，小个子似乎并不大留意，尽管他们卖力地唱，挑了最动听的歌，可听过那些乐器的演奏之后，他们的嗓音显得又粗涩又贫乏。
+近岸处驶来一条大船，张着雪亮的白帆，破浪而来。别的船都被风折腾得够呛，有的断了桅，有的撞得粉碎，唯独这条船丝毫不见损伤。望见的人都喊：“多神气的一条船！那船长真有胆识，竟这样通晓驾驭风浪的本事。”可后来人们知道露西娅就要被斩首了，便顾不得再操心船只，冒着大风涌向集市广场，围在安着断头墩的刑台四周。
 
 ===Original===
-But when Othmar began he stopped twanging the fiddle-strings and watched him. Othmar’s voice rang out clear and sweet, and all the village folk felt proud of his singing, even after hearing the wonderful instruments. When he ceased the little man rose, and said﻿—
+Then the guards and Lucilla mounted the scaffold, and Lucilla began to fear that at last the windfairies had forsaken her, and she wept and held out her arms, and cried out, “Oh, dear windfairies, indeed I have kept my faith with you, surely, surely you will keep yours with me.” In spite of the terrible gale, the King and the Queen came down to the marketplace, though they could scarce see or hear for the wind, though all the time the sun was shining and the sky was blue. Then the guards bid Lucilla kneel down and place her head upon the block, and the bag of gold was beside her, and they said, “This is your last chance, speak now and confess the truth to the King, and here is your gold, and you shall go.” And Lucilla answered as before, “I have spoken the truth, and there is no more that I can tell, since I have sworn never to say from whom I learnt my dancing.”
 
 ===Chinese===
-可奥特玛一开口，他便住了手，不再拨弄琴弦，望着他。奥特玛的歌声清亮甜美地响起来，全村人都为他的歌感到骄傲，哪怕是刚听过那些神奇的乐器。他唱完，小个子站起身来，说道——
+狱卒们押着露西娅登上刑台。露西娅开始害怕风仙子终究弃了她，流着泪张开双臂，高声喊道：“噢，亲爱的风仙子，我实在守信于你们了，你们千万、千万也要守信于我呀！”任凭风狂，国王和王后还是来到了集市广场，虽被风吹得几乎睁不开眼、听不见声；而天上的太阳一直朗照着，天空湛蓝。狱卒们叫露西娅跪下，把头搁上断头墩，那袋金子就放在她身旁。他们说：“这是你最后的机会了。说吧，向国王招出实话，这金子便是你的，即刻放你走。”露西娅仍像先前那样回答：“我说的都是实话，再无可奉告了，我起过誓，决不说出教我跳舞的是谁。”
 
 ===Original===
-“You have a sweet voice, my boy, be sure that you always use it well; and now I must be going my way, but as I am a stranger here, perhaps you would not mind setting me on my road, and showing me the best way over the hill.”
+Then the executioner lifted the axe in the air, but before it fell, there came a sudden roar of wind, and the axe was swept from his hand, and the houses in the marketplace tottered and fell, and high up on the hill the palace was a mass of ruins. Only Lucilla knelt upon the scaffold unhurt, for the King and the Queen and all the people were blown right and left, amidst the ruins of the houses, and no one thought of anything save how they could save themselves.
 
 ===Chinese===
-“你有一副好嗓子，孩子，务必永远好好用它。如今我该上路了，只是我在此地人生地疏，也许你不介意送我一程，给我指一条翻山最好的路吧。”
+刽子手把斧头高高抡起。可斧头还没落下，忽然刮起一阵狂风，斧头从他手里被卷走了；集市广场上的房屋摇摇晃晃，纷纷倒塌，山上的宫殿也塌成一片废墟。只有露西娅跪在刑台上安然无恙。国王、王后和众人都被吹得东倒西歪，跌在塌屋的瓦砾之间，谁都顾不上别的，只想着怎么逃命。
 
 ===Original===
-Othmar sprang up, delighted to go with him, but Hulda, who watched from behind, came up to him and whispered﻿—
+Then Lucilla lifted her head and looked out to sea, and saw the big ship coming in, and she heard the sailors cry, “Heyday, these poor folk are in a sad plight, we had better go and help them,” and they all trooped up into the marketplace, and the wind troubled them no more than it had troubled their ship. But when Lucilla looked at them, the first whom she saw was her husband, and she gave a great cry, and held out her arms, and called out, “Now, dear windfairies, do I indeed know that you have kept faith with me, and saved me in my direst hour of need.”
 
 ===Chinese===
-奥特玛一跃而起，欢欢喜喜愿与他同行；胡尔达在后面看着，走上前来，低声说——
+露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风搅扰他们，不比搅扰他们的船更多。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
 
 ===Original===
-“Oh, Othmar, don’t let him take you far﻿—come back soon.”
+Then she told her husband all that had happened, and showed him the bag of gold, and prayed him take her back to her little cottage and her babies by the sea; and she knew that it was the windfairies that had brought her husband to her, for he told her that whatever way they steered the ship it would only take one course, and the wind had blown it without their guidance straight to the town where she was to be killed.
 
 ===Chinese===
-“哦，奥特玛，别让他带你走远了——早些回来。”
+随后她把遭遇的一切都讲给丈夫听，把那袋金子指给他看，求他带她回海边的小屋、回到孩子们身边去。她心里明白，是风仙子把丈夫带到她面前的，因为丈夫告诉她，无论他们怎样转舵，船只认一条道；风不用他们掌舵指引，径直把船吹到了这座她将被处死的城。
 
 ===Original===
-“How silly you are, Hulda!” said Othmar, almost angrily. “Of course I shall come back, but I shall go with him as far as he wants, and then, perhaps, he will let me hear him play again.”
+So Lucilla and her husband took the bag of gold, and went back to the little cottage by the seashore, and her father and her babies, and the King and the Queen and all the rest of the people were left to build up their town as best they could, and Lucilla never saw nor heard of them any more, but lived happily with her husband for the rest of her life.
 
 ===Chinese===
-“你多傻呀，胡尔达！”奥特玛说，几乎有些恼了。“我当然会回来。他要我送多远我就送多远，说不定，他还会让我再听他演奏一回呢。”
+于是露西娅和丈夫带上那袋金子，回到海边的小屋，同父亲和孩子们团聚。国王、王后和其余的众人，只得自己尽力把城池重新建起来。露西娅从此再没见过他们，也没有再听到他们的音讯，同丈夫快快活活地过了一辈子。
+
+## Vain Kesta / 虚荣的凯斯塔
 
 ===Original===
-Othmar and the little dwarf started with the mule laden with instruments, and Othmar led the way down the best road. The dwarf did not speak at all, and so they went on in silence till they had got on to the top of a high hill where they could see the country all round for miles, and the moon was beginning to rise. Here the musician stopped his mule, and stood for a while looking all round. Then he turned, and said to Othmar﻿—“I know now where I am, and here will I stay for tonight, but first before you leave me, would you not like to hear my fiddles and horns again?”
+Once upon a time there lived a young girl called Kesta who was the dairymaid at a large farm. She milked the cows and made the cheese and butter, and sometimes took them into the town to sell for her master.
 
 ===Chinese===
-奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
+从前，有个少女名叫凯斯塔（Kesta），在一家大农庄当挤奶女工。她挤牛奶，做奶酪和黄油，有时还替主人把它们运进城去卖。
 
 ===Original===
-“That I would,” cried Othmar, and he sat himself down on the ground delighted, while the little man unloaded the mule.
+On the farm worked a man named Adam. He drove in the cows for Kesta to milk and watched her milking them. As she was a comely-looking girl and did her work well, he thought she would make him a good wife; so one day he said, “Kesta, how would you like to marry me? and then we can save our money and some day buy a farm for ourselves, and I should be a farmer and you should be the farmer’s wife, and have servants to wait on you.”
 
 ===Chinese===
-“那可太想了！”奥特玛喊道，欢喜地坐在地上，看小个子卸下骡子。
+农庄里有个帮工名叫亚当（Adam）。他把奶牛赶进来给凯斯塔挤奶，常常在一旁看她挤。见她模样俊俏，活计又干得好，他心想她准能做个好妻子；于是有一天他说：“凯斯塔，嫁给我好不好？这样咱们可以把钱攒起来，将来买一座自己的农庄，我当农夫，你当农夫的太太，还有仆人伺候你。”
 
 ===Original===
-“And now,” he said to Othmar with a twisted smile, “you shall hear them play as no one has ever heard them. Yes, and you shall see them too;” then he laid them in rows﻿—the fiddles first, and the viols, and then the horns and trumpets, and last the drums and cymbals and triangles, and clapped his hands, giving a long, shrill whistle. As he whistled, the instruments rose from the ground, and they began to swell, and their shapes to change till no longer did they look like musical instruments, but like human beings, only each had in a strange way kept the shape it had formerly. The flutes and pipes were tall and thin, and they and the violins had changed into beautiful girls with slender throats, and the trumpets were all men and boys of different sizes, but the drum was the strangest of all, for it was a fat man with very short legs. The moon had risen and Othmar could see them all quite clearly, and though he trembled with fear and his heart beat high, yet still he watched. They stood silent together for a space in a weird crowd, and then the dwarf waved his arms and called, “Ay! are you all there, my children?﻿—yes, one, two three four five, six seven eight, nine ten eleven twelve, thirteen﻿—that is right. Come practice, practice, practice, and then you shall have a game, and see who Othmar loves best, and who he will kiss first.”
+“That I should like very much,” said Kesta, “but I can’t say yes, at once. Tomorrow I am going to town with my cheeses, when I come back I will give you an answer.”
 
 ===Chinese===
-“现在，”他带着一丝扭曲的笑对奥特玛说，“我要让你听听谁也没听过的演奏。对，你还能亲眼见见它们。”他把乐器一行行摆开——先是提琴，再是维奥尔琴，然后是号角和小号，最后是鼓、钹和三角铁——随即拍起手来，打了一声悠长尖利的呼哨。呼哨声里，乐器纷纷离地而起，开始膨胀变形，直到不再是乐器的模样，而成了一个个的人，只是每一件都以一种奇怪的方式保留着原先的形状。笛子们又高又瘦，它们和小提琴一起变成了脖颈纤长的美丽少女；小号们成了高矮不一的男人和男孩；最古怪的要数那面鼓，它变成了一个腿极短的胖子。月亮已经升起，奥特玛把他们看得清清楚楚；他虽然怕得发抖，心怦怦直跳，眼睛却还是盯着看。他们一群怪人默默站了一会儿，矮人便挥起手臂喊道：“哎！都到齐了吗，我的孩子们？——好，一、二、三、四、五，六、七、八，九、十、十一、十二，十三——不错。来，练习，练习，练习，练完了让你们玩个游戏，看看奥特玛最爱谁，看他先亲谁。”
+“那我是很乐意的，”凯斯塔说，“可我不能马上就答应。明天我要带奶酪进城，回来就给你答复。”
 
 ===Original===
-Then they all began to sing together, but each voice was like the sound of its own instrument, only it said words through its tones, and in Othmar’s ears their music sounded as never music had sounded before. The voices of the violin girls were so sweet that he felt as if he must weep to hear them, while the sound of the pipes and trumpets filled him with longing to go into the world and fight and win battles. He sat on the ground and listened to them like one in a trance, and he felt as if he never wished to rise or go away again. The dwarf sat on a hillock near, and did not seem to heed them much. When Othmar took his eyes from the dancers for a minute, he found that the place was quite full of all the animals who are never seen by day, but who fly out by night. There were crowds of bats and owls, and odd moths, all poised in the air, and seeming to watch the musicians and listen to their singing. Then when he looked on the ground, he saw that strange wood-snakes and toads had come out boldly, and with their heads turned towards the dancers remained motionless and watched them, whilst near him green and brown lizards lay still as stone, with heads on one side, all staring through the dusky night at the singers. Othmar thought he only had watched them for a few minutes, when suddenly the dwarf cried out﻿—“The dawn, the dawn, my children; see, there is red in the sky. Come, be quick, see who will win Othmar’s gift before we go on our way.” When he was silent all the singing girls approached Othmar, but before the others came one who looked slighter and younger, and whose voice though as sweet was weaker.
+At night Kesta looked into her glass and said, “I wonder why Adam wishes to marry me? but as he does, most likely some better man would like to do so; it would be folly to marry him till I see if I can’t do better. I must look about me when I go to town tomorrow, and see who I can meet.”
 
 ===Chinese===
-于是他们齐声唱了起来，可每个嗓音都像它原本那件乐器的声音，只是那声音里吐出了字句；在奥特玛耳中，这音乐是世上从未有过的。小提琴少女们的声音那么甜，他听着几乎要落下泪来；牧笛和小号的声音又让他满心渴望，想投奔到世上去驰骋厮杀、赢得战役。他坐在地上听她们唱，像入了迷一样，觉得自己再也不想站起来、再也不想离开了。矮人坐在近旁的小土丘上，似乎并不大留意。奥特玛把目光从跳舞的人身上移开片刻，发现这地方已聚满了白日绝见不到、只在夜间飞出来的动物：成群的蝙蝠和猫头鹰，还有怪模怪样的飞蛾，全都悬在半空，仿佛在望着乐师们、听他们歌唱。再低头看地上，只见怪异的林蛇和蟾蜍也大着胆子出来了，头朝着跳舞的人们，一动不动地凝望；他身旁绿的和棕的蜥蜴静得像石头，个个歪着头，穿过昏暗的夜色盯着唱歌的人。奥特玛以为自己只看了几分钟，矮人忽然喊道——“天亮了，天亮了，孩子们；瞧，天上发红了。来，快些，趁我们上路之前，看看谁先赢得奥特玛的礼物。”他一住口，唱歌的少女们便都朝奥特玛走来，走在众人前头的是一个看上去更纤细、更年少的，她的嗓音虽同样甜美，却更单薄。
+夜里，凯斯塔照着镜子自语：“不知亚当为什么想娶我？既然他都想，多半还有比他更好的男人也愿意；不等看看能不能寻个更好的就嫁给他，那才叫傻呢。明天进城我得留心张望，瞧瞧能遇上些什么人。”
 
 ===Original===
-“See, Othmar,” she cried, “before we go on and leave you, let us try to sing one song together. Sing you as I do.” And Othmar sang with her as she sang, in a clear voice like a bird’s﻿—
+In the morning she dressed herself with great care in her best clothes, and set out for the town with the cheeses in a basket under her arm. When she had got a little way she passed a mill, and the miller all white with flour stood in the yard directing his men. He was an oldish man, and his wife was recently dead, and Kesta thought as she drew near, it would be a better thing to marry him than to marry poor Adam, so she said, “Good day, would you kindly let me rest a little?”
 
 ===Chinese===
-“瞧，奥特玛，”她喊道，“在我们继续赶路、离开你之前，让我们一起合着唱一支歌吧。你照着我唱。”于是奥特玛随她唱起来，用清亮的、鸟儿一般的嗓音唱道——
+早晨，她细细梳妆，换上最好的衣裳，胳臂上挎着一篮奶酪，动身进城。走出不多远，她经过一座磨坊，磨坊主（miller）满身面粉白，正站在院子里指挥伙计们干活。他上了点年纪，新近死了妻子。凯斯塔走近时心想，嫁给他可比嫁给穷亚当强，于是开口道：“日安，能容我歇一会儿吗？”
 
 ===Original===
-“Ere the sun shines in the sky,
+“Certainly, my girl,” said the miller, “you seem to be out of breath?”
 
-We will sing together, my love and I;
+===Chinese===
+“当然可以，姑娘，”磨坊主说，“你像是一路喘着气来的？”
+
+===Original===
+“And well I may be,” said Kesta, “such a run as I have had. I’ve come from the farm yonder, and it was as much as I could do to get away, for the farmer’s man was very angry because I would not marry him, and of course I am too good for him, a pretty girl like me.”
 
-But none shall hear him sing again,
+===Chinese===
+“能不喘吗，”凯斯塔说，“我一路跑了那么远。我是从那边农庄来的，好不容易才脱开身，因为农庄那个帮工见我不肯嫁给他，气得不得了。像我这么漂亮的姑娘，他自然是配不上的。”
 
-’Neath moon or sun, in shine or rain.”
+===Original===
+“Are you really a pretty girl?” said the miller; “let me see, perhaps you are. Well, if you are too good for the farmer’s man perhaps you would suit me. How would you like to marry me, and live in the millhouse yonder?”
 
 ===Chinese===
-“趁太阳还未照上天空，
+“你真是个漂亮姑娘？”磨坊主说，“让我瞧瞧——兴许真是。这么说，农庄帮工配不上你，兴许你倒配得上我。嫁给我，住到那边儿的磨坊宅子里，你愿意不愿意？”
+
+===Original===
+“I think I should like it well,” said Kesta, “but I have some business in the town, and must go there first, so I’ll stop here and tell you as I come back.” So she said goodbye, and went on her way feeling very merry.
 
-我与我的爱人要一同歌唱；
+===Chinese===
+“我想我是很愿意的，”凯斯塔说，“只是我在城里还有点事，得先去一趟，回来路过时再给你回话吧。”于是她道了别，一路欢欢喜喜地往前走。
 
-只是从此再无人能听他歌唱，
+===Original===
+“It would be much better to marry the miller than to marry Adam, but who knows if I may not do better than either, so I must not be in any hurry.” So she walked on, and near to the town she met a man on a white horse, and saw it was the bailiff of the great Duke at the Palace. “Who knows but that he may want a wife?” she said to herself, “I can but try.” So she sat down by the roadside and called out, “Ah me, what a thing it is to be a poor girl who has to run away from all the men she meets!”
 
-无论月下日下，晴天雨天。”
+===Chinese===
+“嫁给磨坊主自然比嫁给亚当强得多，可谁知道我会不会遇上比他们俩都好的呢，所以千万急不得。”她这样想着往前走，快到城边时，遇见一个骑白马的人，认出是宫殿（the Palace）里大公爵的管家（bailiff）。“谁知道他是不是正想娶房太太呢？”她自忖道，“试试总无妨。”于是她在路边坐下，扬声喊道：“唉，我这苦命的姑娘，碰上什么男人都得躲着跑，这是什么世道啊！”
 
 ===Original===
-And then ere the last notes had left Othmar’s mouth, she bent forward, and clasped him in her slender arms, and kissed him on the lips while still they were open to sing.
+“Why,” cried the bailiff, stopping his horse. “Why have you to run? who tries to hurt you?”
 
 ===Chinese===
-最后一个音还未离开奥特玛的唇，她便俯身向前，用纤细的手臂搂住他，趁他张着嘴歌唱时，在他的唇上亲了一吻。
+“咦，”管家勒住马喊道，“你干吗要跑？谁要伤害你？”
 
 ===Original===
-“Goodbye, Othmar,” cried she, “and that will be your last note for many a long year, for surely you will have no need to sing after I am gone,” and at that all the strange folk standing near gave a laugh that was more a chord of music than a laugh. And when her lips touched Othmar’s he quivered all over as a fiddle-string does when the bow is drawn across it; and he gave a cry which was like the sweet sound of a bell.
+“No one tries to hurt me,” said Kesta, “but I have to run from men who want to marry me, because I am so pretty. At first it was a man at our farm, and now it is the miller, who would not let me pass his door unless I promised to come back and marry him, but I am far too good for such as he.”
 
 ===Chinese===
-“再见了，奥特玛，”她喊道，“那便是你往后许多许多年的最后一个音了，因为我走了以后，你必定再也不用唱歌了。”她周围站着的怪人听了，齐声发出一阵大笑，那笑声不像笑，倒像一串和音。她的唇一触到奥特玛的唇，他便浑身一颤，像琴弓拉过时琴弦的颤动；他发出一声叫喊，那声音像钟声一般清甜。
+“倒没有人要伤害我，”凯斯塔说，“可那些想娶我的男人逼得我只好跑，谁叫我生得这么漂亮。起先是农庄里的一个帮工，如今又是那磨坊主，我不答应回来嫁给他，他就不许我走过他家门口。可他那样的人，实在远远配不上我。”
 
 ===Original===
-“Mine, mine!” cried the girl, as he fell back from her frightened. “Now my voice will be the sweetest and best of all, for I have got Othmar’s too. No one will hear Othmar now﻿—Othmar who sang like the birds. And never will he call the birds again, but I can sing as he sang, and all who hear me will think that Othmar sings too. Rejoice, my sisters, sing and rejoice,” but at that moment the dwarf started up crying out﻿—
+“Is this really so?” cried the bailiff, who hated the miller; “did the miller really want to marry you? If you’re too good to marry him, it may be you would suit me.”
 
 ===Chinese===
-“我的，我的！”少女喊道，奥特玛吓得直往后退。“如今我的嗓音是所有里面最甜美、最好的了，因为连奥特玛的我也拿到了。再没有人听得见奥特玛了——那个唱歌像鸟儿一样的奥特玛。他再也不能唤鸟儿来了，可我能照他那样唱，听见我唱的人都会以为奥特玛也在唱呢。欢喜吧，姐妹们，唱吧，欢喜吧。”可就在这时，矮人跳起来喊道——
+“当真如此？”管家喊道——他本就恨那磨坊主——“磨坊主真想娶你？既然嫁他委屈了你，兴许你倒合我的意。”
 
 ===Original===
-“The dawn, the dawn, my children; see, the sun, the sun; beware, beware its rays.” Then came a great burst of sound like a chord from all the music folk, followed by a flash of light like lightning, and when it had cleared away, the singing men and girls had gone, and in their places there lay upon the ground all the musical instruments﻿—fiddles, viols, pipes, horns, and cymbals. Othmar stood staring as if he had been turned to stone, and watched as if he were in a dream, while the little man quietly packed the instruments on to the mule, and went away leading it by the bridle as he had come.
+“Indeed,” said Kesta, “I think that might do well, for I should live in a nice house and have plenty of servants. But I have to go into the town on business, and you’re sure to be somewhere about here, and when I come back we will arrange it.” So she set off, leaving the bailiff chuckling at the thought of how angry the miller would be if he married Kesta.
 
 ===Chinese===
-“天亮了，天亮了，孩子们；瞧，太阳，太阳；当心，当心它的光线。”随即传来一阵轰然巨响，像所有乐人奏出的一记和音，接着闪电般一道亮光；亮光散去，唱歌的男人和少女们都不见了，原地的地上躺着一件件乐器——提琴、维奥尔琴、牧笛、号角和钹。奥特玛站在那里呆望着，像变成了石头，像在梦里一般，看着小个子不声不响把乐器捆回骡背上，像来时那样牵着笼头走了。
+“可不，”凯斯塔说，“我看这倒不错，我能住上好房子，还有的是仆人使唤。只是我还得进城办事，你横竖就在这一带，等我回来咱们再商量。”说罢她又上了路，留下管家独自得意——一想到娶了凯斯塔、磨坊主会气成什么样，他便暗暗直笑。
 
 ===Original===
-“Goodbye, Othmar,” he called back, “goodbye. When you hear my fiddles again, they will be sweeter than ever, for I have added your voice to them.” And he went on his way over the hillside and disappeared beyond the ridge. Othmar ran after him, but he stumbled and fell. He tried to call out, but no voice would come! Tears ran down his cheeks, and he sobbed bitterly, but no sound came with the sobs, and he knew that his voice had left him. The singing girl had stolen it, and he could never sing or cry out again!
+On went Kesta in high good-humour. “Now am I indeed doing well,” said she; “how clever I was not to marry Adam before I came to town.” Presently she reached the town, and in the high street she passed the bank, and the banker himself stood in the doorway. He was fat and ugly and old, but his hands were covered with rings, and Kesta knew his pockets were full of gold. Kesta said, “It would be a fine thing to marry him, and I could hold up my head with anyone. I think I’ll speak to him, as it would be folly to pass him without trying.” So she gave a loud sigh and said, “Alack a day, how hard is my lot!”
 
 ===Chinese===
-“再见了，奥特玛，”他回头喊道，“再见吧。等你再听见我的提琴，它们会比从前更甜美，因为我把你的嗓音添进去了。”他沿着山坡走自己的路，翻过山脊不见了。奥特玛拔腿追去，却绊倒在地。他想喊，却发不出一点声音！眼泪顺着脸颊淌下来，他呜呜地哭，哭声里却带不出一点声响，他明白：他的嗓音离开他了。是那唱歌的少女把它偷走了，他再也不能唱歌、不能再喊出声了！
+凯斯塔一路兴高采烈。“这下我真是干得漂亮，”她说，“幸亏进城之前没先嫁给亚当，我多聪明啊。”不多时她进了城，在大街上走过银行门口，银行家（banker）本人正站在门洞里。他又肥又丑又老，可双手戴满了戒指，凯斯塔知道他口袋里装满了金子。她想：“嫁给他才叫美事呢，往后我在谁面前都抬得起头。我看该跟他搭句话，白白走过不试一试，那才是傻呢。”于是她高声叹道：“唉唉，我的命好苦哇！”
 
 ===Original===
-The sun was rising high in the heavens. The green lizards, slowworms, frogs and beetles were still ranged around, and gazed at Othmar with their heads wonderingly on one side. The birds sang louder and louder, and their voices sounded sweet in the morning air. Othmar bent his head and wept because he knew that never could he call them to him again. Then from behind a bush there rose a big black raven, who cast a long shadow behind him which almost covered Othmar as he sat, and it gave a deep croak and then spoke quite clearly﻿—
+“Why, what is wrong, my pretty lass?” said the banker.
 
 ===Chinese===
-太阳高高地升上天去。绿的蜥蜴、蛇蜥、青蛙和甲虫仍旧环列四周，歪着头，诧异地望着奥特玛。鸟儿越唱越响，它们的嗓音在清晨的空气里听来那么甜美。奥特玛低下头哭了，因为他知道自己再也不能把它们唤到身边来了。这时，一丛灌木后面飞起一只大黑渡鸦（raven），它身后拖下一道长长的影子，几乎罩住了坐在那里的奥特玛。它低低地呱了一声，接着清清楚楚地说起话来——
+“哟，怎么啦，我漂亮的小妞？”银行家说。
 
 ===Original===
-“Poor Othmar!” it said, “she has stolen your voice!” and he hopped down. “You will never speak nor sing again. Poor Othmar!﻿—ah! they stole my voice too; once I could sing far better than the birds you hear now. That was thousands of years ago, but the dwarf came to my nest, and told me if I would go with him he would teach me how to whistle so that the worms should rise out of the ground and jump into my mouth when they heard me, and he called one of his trumpet-men to teach me﻿—one you saw dance﻿—and he bid me lay my beak below his lips while he sang; then he stole my voice, all but a croak, which he did not want because it was so harsh, but all your voice was sweet, therefore she has got it all﻿—poor Othmar, poor Othmar!”
+“Pretty you may well say,” answered Kesta. “Would I were not so, for thence come all my troubles.”
 
 ===Chinese===
-“可怜的奥特玛！”它说，“她把你的嗓音偷走了！”它跳了下来。“你再也说不了话、唱不了歌了。可怜的奥特玛！——唉，他们也偷过我的嗓音；从前我唱得比你现在听见的这些鸟儿好得多呢。那是几千年前的事了。矮人到我的巢里来，说只要我跟他走，他就教我吹口哨，吹得蚯蚓一听见就会从地里钻出来、蹦进我的嘴里；他叫来一个小号手教我——就是你看见跳舞的那些里的一个——他叫我趁他唱着的时候，把喙凑在他的唇下；然后他就偷走了我的嗓音，只给我留下一声呱叫，因为那声音太粗粝，他不要；可你的嗓音全是甜的，所以她把它整个儿拿去了——可怜的奥特玛，可怜的奥特玛！”
+“漂亮二字你说着了，”凯斯塔答道，“但愿我没这么漂亮才好，我的一切烦恼都打这儿来。”
 
 ===Original===
-Then Othmar raised himself, with the tears running from his eyes, and turned to find his way back to the village. It seemed a long distance, for he missed his path, and it was near nightfall before he saw the tops of the cottages and his own little home; but as he neared the village, he could see Hulda standing in the road, shading her eyes from the sun, and watching the way he came.
+“And what are they?” asked the banker.
 
 ===Chinese===
-于是奥特玛站起来，眼泪汪汪地转身找路回村。这条路显得很长很长，因为他走错了道，直到快天黑才望见村里的茅屋顶和自己小小的家。可就在他快到村子时，他看见胡尔达站在路上，手搭凉棚挡着太阳，朝他来的方向张望。
+“都是些什么烦恼？”银行家问。
 
 ===Original===
-“Othmar,” she cried when she saw him, “is it you? I have been to search for you far and near, and there are others now looking for you, for we were afraid lest you had fallen down some crevice, or slipped over the rocks.”
+“Only wherever I go, I have no peace, for all the men want to marry me. First it is the farmer, then the miller, and lastly the duke’s bailiff, who would scarcely let me pass on the road till I had promised him; and of course it is impossible, and I am much too pretty for any of them.”
 
 ===Chinese===
-“奥特玛，”她一见他便喊道，“真是你吗？我到处找你，远近都找遍了，如今还有别人在找，我们都怕你跌进了哪条石缝，或是滑下岩石摔了。”
+“还不是我走到哪儿都不得安生，男人们个个想娶我。先是农庄的帮工，接着是磨坊主，末了又是公爵的管家，我不答应了他，他几乎不肯放我上路。这自然都是办不到的事，我太漂亮了，他们哪一个都配不上。”
 
 ===Original===
-Othmar came up to her, and put out his hand, and she saw how pale he was, and that his eyes were full of tears, but he said nothing.
+“Is this really true?” cried the banker; “if so, there must be something very superior about you. Perhaps you would be good enough for me. How would you like to be my wife, and ride in a fine carriage, and wear silk gowns all day?”
 
 ===Chinese===
-奥特玛走到她跟前，伸出手来。她看见他脸色多么苍白，眼里满是泪水，可他一言不发。
+“这话当真？”银行家喊道，“若当真如此，你身上必有过人之处。兴许你倒配得上我。做我的太太怎么样？坐华丽的马车，成天穿着绸缎衣裳。”
 
 ===Original===
-“Othmar, tell me,” cried Hulda; “what has happened? why don’t you speak?” but still Othmar was silent. “Are you hurt, Othmar? Did the dwarf do you any harm?”
+“Nay, that would be much more fitting,” cried Kesta, “and from the first I thought you would be much more suitable to be my husband than any of the others I have met; but I must go down the town first, so I will come in here on my way back.” So she went on till she came to a great square in front of the barracks where the soldiers were drilling, with their helmets and swords glittering in the sun, and at their head rode the General of the army. His voice was hoarse with shouting at his men, and he swore dreadfully, but he was covered with gold, and looked very grand. “Now supposing he has no wife,” thought Kesta, “it would be a really fine thing to marry him: I can but try.” So she waited till the soldiers were marching into the barracks, and then, when he was riding away, she went so close under the horse’s feet that he shouted to her in case she should be run over. “Alas! what a life is mine,” she cried very loud that he might hear, “hunted here and there till I don’t know where I go!”
 
 ===Chinese===
-“奥特玛，告诉我，”胡尔达喊道，“出什么事了？你怎么不说话？”奥特玛仍旧不作声。“你受伤了吗，奥特玛？是不是那矮人害了你？”
+“哎呀，那才更般配呢，”凯斯塔喊道，“其实打一见面我就觉得，比我一路遇上的那些人都合适得多，你才最配做我的丈夫；只是我得先往城那头去一趟，回来时再进你这儿来。”于是她继续往前走，来到兵营（barracks）前的大广场。士兵们正在操练，头盔和刀剑在太阳底下闪闪发亮，队伍前头骑着的是统领军队的将军（General）。他冲着部下吆喝，嗓子都喊哑了，嘴里还骂骂咧咧难听得很，可他浑身金光闪闪，好不威风。“且慢，倘若他还没娶太太，”凯斯塔心想，“嫁给他才真是天大的美事：试试总无妨。”于是她等到士兵们列队开进兵营，趁将军骑马要走时，凑到马蹄底下那么近，吓得他冲她大吼，生怕她被踩着。“唉！我这过的什么日子哟，”她放开嗓门大喊，好让他听见，“被人东追西赶，赶得我连自己去哪儿都不知道了！”
 
 ===Original===
-Then Othmar flung himself on the ground, and began to sob, but his sobs gave no sound, though the ground was wet with his tears, and Hulda knew that Othmar was dumb.
+“Why, who hunts you?” cried the General angrily; “what nonsense you talk, my good girl.”
 
 ===Chinese===
-奥特玛扑倒在地上呜呜地哭，可他的哭喊发不出一点声音，虽然泪水把地面都打湿了。胡尔达明白了：奥特玛失声了。
+“胡说，谁追你了？”将军怒气冲冲地喊道，“你这话没道理，好姑娘。”
 
 ===Original===
-“Poor Othmar, poor Othmar!” croaked the raven who had kept close to Othmar, and flew overhead, but Hulda did not understand it, only she wept to see his grief.
+“How dare you say I talk nonsense,” cried Kesta, “when it is as much as I can do to get through your town for the men who want me to stop and marry them!”
 
 ===Chinese===
-“可怜的奥特玛，可怜的奥特玛！”那只一直紧随着奥特玛、在他头顶盘旋的渡鸦呱呱叫道。可胡尔达听不懂它的话，只是看见他这样悲伤，也跟着落泪。
+“你好大的胆子，竟说我没道理，”凯斯塔喊道，“男人们拦着我要娶我，我连你们这座城都好不容易才走得过来！”
 
 ===Original===
-“Never fear, Othmar,” she said tenderly, “your voice will soon come back; it was the long cold night, and the fear that has driven it away. Come home with me, and let me nurse you, and you shall soon be well.”
+“And why do they want you to marry them?” asked the General.
 
 ===Chinese===
-“别怕，奥特玛，”她柔声说，“你的嗓音很快会回来的；是那漫长寒冷的夜，是那惊吓把它吓跑了。跟我回家去，让我来照看你，你很快就会好起来的。”
+“那他们为什么都想娶你？”将军问。
 
 ===Original===
-Othmar shook his head, and the tears fell from his eyes, but he let her take his hand and lead him into the village where his old mother sat and waited for him; but still, although she sprang forward to greet him, and put her arms around his neck, he could not speak, and his deep sobs gave no sound. At first the villagers said he was ill, and soon he would be well again, but as the days passed and he never spoke, they knew that he was struck dumb. Some said it was the cold, and some that he had been frightened; only Hulda said to herself, “it was the wicked little man.”
+“Because I’m so pretty, of course,” said Kesta promptly, and she took off her hat and looked up at the General.
 
 ===Chinese===
-奥特玛摇了摇头，泪水从眼中落下，可他还是让她牵着手，领他进了村。他的老母亲正坐在家里等他；虽然她扑上前来迎接他，搂住他的脖子，他仍旧说不出话，他深重的呜咽发不出一点声音。起初村里人都说他病了，很快就会好；可日子一天天过去，他始终一言不发，他们才知道他是被夺去嗓音了。有人说是冻的，有人说是受了惊吓；只有胡尔达心里说：“是那个狠毒的小个子干的。”
+“还不是因为我太漂亮了，”凯斯塔应声答道，说着摘下帽子，仰起脸望着将军。
 
 ===Original===
-So the days passed, and Othmar remained silent and worked with the other young men of the village without speaking, and no longer could he sing or call the birds to him. Always he looked white and sad, but saddest of all when there was any village merrymaking, and the villagers sang and danced together. Then when he heard them he would put his fingers in his ears and hide his eyes so as not to see them and run afar off by himself; for the sound of any music was quite horrible to him after the singing of the travelling musicians. So a year passed, and Othmar never spoke, and instead of calling him the bird-boy, the village people called him “dumb Othmar.”
+“I don’t think you are so pretty,” he said.
 
 ===Chinese===
-日子就这样过去，奥特玛默默无言，同村里别的年轻人一起干活，却从不开口，再也不能唱歌，再也不能唤鸟儿来了。他总是面色苍白、神情悲伤，最悲伤的莫过于村里有欢庆、大家又唱又跳的时候。一听见歌声乐声，他便捂住耳朵、遮住眼睛，不愿看他们，独自跑到远远的地方去；因为听过那班流浪乐师的演奏之后，任何音乐的声音在他听来都可怕极了。就这样过了一年，奥特玛始终不说话，村里人不再叫他“鸟孩子”，改口叫他“失声的奥特玛”了。
+“我看你没多么漂亮。”他说。
 
 ===Original===
-It was midsummer-night, and the villagers had been having a merrymaking and dancing cheerily on the green in the village. Othmar was not with them; he had left the village and went and sat apart on the top of a rocky hill, from where afar the sea could be seen when the weather was clear. The moon was wonderfully bright, and the country was almost as light as by day. Othmar could hear the sound of their laughter, but he never laughed, and as he sat with his head bowed upon his knees he wept silently. So he remained alone till far into the night when all the singing and dancing was done, and the villagers had gone home, but just when the clocks struck twelve he saw Hulda, who came slowly to him, and he saw that she too was crying.
+“But I am,” cried Kesta angrily, “and it’s only stupid people who don’t see it. Go and ask the men in the town. First it was a man at the farm, then the miller, then the duke’s bailiff, then the banker﻿—they all wanted to marry me, and I am much too good for any of them!”
 
 ===Chinese===
-那是仲夏夜，村民们一直在村里的草地上欢庆、快活地跳舞。奥特玛没有同他们在一起；他离开村子，独自坐在一座岩石山顶上，天气晴朗的时候，从那里远远可以望见大海。月亮亮得出奇，四下里亮得几乎同白昼一样。奥特玛听得见他们的笑声，可他从不笑；他低头伏在膝上，默默地流泪。他就这样独自待到深夜，歌舞都散了，村民们都回家了；可正当钟敲十二下的时候，他看见胡尔达慢慢朝他走来，他看见她也在哭。
+“我偏就这么漂亮，”凯斯塔气呼呼地喊道，“只有蠢人才看不出来。不信去问问城里那些男人。先是农庄的帮工，再是磨坊主，再是公爵的管家，再是银行家——他们个个都想娶我，我太好了，他们哪一个都配不上！”
 
 ===Original===
-“Othmar,” she said, “I have thought and thought, and I know that the little man with the fiddles was a wicked fairy.” Othmar nodded. “So I am going into the big world to find him, for if he has done you this ill he will know how to cure you, and I have saved all my money for a year.”
+“If this is all true,” said the General, “of course you must be exceedingly pretty, and as you say you are much too good for them, perhaps you might suit me. How would you like that?”
 
 ===Chinese===
-“奥特玛，”她说，“我想了又想，我知道了：那个带提琴的小个子，是个狠毒的仙子。”奥特玛点了点头。“所以我要到广阔的世界上找他去。既然是他害你遭了这祸，他必定知道怎么解救你。这一年，我攒下了所有的钱。”
+“倘若这些全是真的，”将军说，“那你必定漂亮极了。既然你说他们都配不上你，兴许你倒合我的意。你觉得如何？”
 
 ===Original===
-Then Othmar took her hand, and kissed it, but still wept, as he shook his head and made signs to her that she must not go, as it would be all in vain. But Hulda did not heed him.
+“That might be better,” said Kesta, “and as you wish it very much I will agree, and I hope you will try to make me a good husband; but I am obliged to go a little further on important business, and I will meet you here on my way back,” and on she went laughing to herself. “Indeed I am fortunate,” thought she; “and as they all seem willing to marry me why should I not try higher, and see what the Duke himself would say? There is nothing like being practical, and it would be downright silly not to speak to the Duke now I am here.” By this time she had come to the Duke’s palace, so she stopped a servant who was coming out and asked if he were at home, for she said, “I have special business with him.” “He is sitting by the stream in the garden, where he sits fishing all day, and you can go and speak to him if you choose,” said the servant. So Kesta went through the courtyard into the garden, and straight on to where the Duke sat beside the stream with a long rod in his hand fishing. He was dressed all in green, and seemed to be half asleep, and Kesta came quite near him before he saw her. Then she said, “Ah, pity me, your Grace, and listen to my sad story.”
 
 ===Chinese===
-奥特玛握住她的手，吻了吻，可他仍旧流着泪，摇着头，做手势叫她别去，说去了也是白费。胡尔达却不理会。
+“那样兴许更好，”凯斯塔说，“既然你这么盼着，我就应下了，也希望你尽力做个好丈夫；只是我还得再往前去办件要紧事，回来路过时就在这儿见你。”说罢她继续往前走，一路独自笑着。“我可真是走运，”她想，“他们既然个个都肯娶我，我何不再往高处试试，看看公爵（Duke）本人怎么说？做事就得讲实际，人都到这儿了不同公爵搭句话，那才叫十足的傻呢。”这时她已来到公爵的宫殿，便拦住一个正往外走的仆人，问公爵在不在家，她说：“我有要紧事找他。”“他正坐在花园的小溪边，成天坐在那儿钓鱼，你愿意就自己去同他说吧。”仆人说。于是凯斯塔穿过庭院走进花园，径直走到公爵坐着钓鱼的地方，他手里握着一根长钓竿。他通身穿着绿衣裳，像是半睡半醒，凯斯塔走到离他很近了他才看见她。她便开口道：“唉，爵爷可怜可怜我，听我讲讲我的伤心事吧。”
 
 ===Original===
-“And now,” she said, “I am going, Othmar, and it may be long years before I return, so you must do three things. First, you must give me a long curl of your brown hair, that I may lay it next my heart and wear it day and night, not to forget you. Then you must kiss me on my lips to say goodbye; and then you must promise that my name shall be the first words your lips say when they again can speak.” Then Othmar took his knife and cut from his head the longest, brightest curl of his hair, and drew her to him and kissed her thrice upon the lips, and then he took her hand and with it wrote upon his lips her name, “Hulda,” as a promise that her name should be the first thing they said.
+“Good gracious! who are you?﻿—don’t you know I am the Duke?” said he.
 
 ===Chinese===
-“如今，”她说，“我要走了，奥特玛，也许要过许多许多年我才能回来，所以你要为我做三件事。第一，把你棕色鬈发里最长的一绺剪给我，让我贴着心口戴上，日夜不离，好不忘掉你。第二，你要亲亲我的嘴唇，作为道别。第三，你要答应我：等你的嘴再能说话时，最先说出的，便是我的名字。”于是奥特玛取过刀子，从头上剪下最长最亮的一绺头发，把她拉到跟前，在她唇上亲了三下，然后拉起她的手，用它在自己的唇上写下她的名字——“胡尔达”，以此许诺：他的嘴最先要说的，便是这个名字。
+“天哪！你是谁？——你不知道我是公爵吗？”他说。
 
 ===Original===
-“Goodbye, Othmar,” she said; “you will wait for me.” Then she turned away and started alone to go down the mountainside, and she looked back as she went and called back, “Goodbye, Othmar,” as long as he could see or hear her.
+“And that is why I have come to you to ask you to protect me from all the men who pursue me,” said Kesta.
 
 ===Chinese===
-“再见了，奥特玛，”她说，“你会等我的。”她转身独自下山去了，一路走一路回头，只要他还望得见、听得见，她便回头喊：“再见了，奥特玛。”
+“正因如此，我才来投奔您，求您护着我，别让那些追我的男人缠住我。”凯斯塔说。
 
 ===Original===
-She went straight down the hill and journeyed for a long way, till the dawn began to show red in the sky, and she lay under a tree and slept soundly till the sun had risen and woke her.
+“Why do they pursue you?” asked the Duke.
 
 ===Chinese===
-她径直下了山，走了很远很远，直到天边泛起红色曙光，才躺到一棵树下，沉沉睡去，一觉睡到太阳升起把她唤醒。
+“他们为什么追你？”公爵问。
 
 ===Original===
-She sat and thought which way she should go. “I must seek out some wise man who knows about fairies and wicked witches,” she said to herself, “and who will tell me where to search. And I will ask everyone I meet where the wisest person is to be found.” So she went on for many days till she came to a tiny village, outside which, in a field, she saw a shepherd minding sheep. Hulda stopped and asked if he could tell her where she could find a very wise man who could answer her question.
+“Because I am so pretty,” replied Kesta. “They all want to marry me: first the man at the farm, then the miller I met on the road, then your bailiff, then the banker, then the General of your army, and he would only let me go when I promised to go back to him.”
 
 ===Chinese===
-她坐下来想该往哪边走。“我得去寻一位通晓仙子和恶女巫的智者，”她自言自语道，“让他告诉我该往哪里找。我还要见人就问，哪里能找到最有智慧的人。”她这样走了许多天，来到一个小小的村子。村外一块地里，她看见一个牧人在放羊。胡尔达停下脚，问他能否告诉她，哪里能找到一位极有智慧、能解答她问题的人。
+“因为我太漂亮了，”凯斯塔答道，“他们个个都想娶我：先是农庄的帮工，接着是路上遇见的磨坊主，再是您的管家，再是银行家，再是您军队的将军，我答应回去找他，他才肯放我走。”
 
 ===Original===
-The shepherd thought a bit, and then he said, “The wisest man in these parts lives up in the little cottage on the other side of the village. He cured my sheep two years back when all the flock were sick and many died﻿—a little cottage with a red gate.” Hulda thanked the shepherd, and went on till she came to the little cottage with the red gate. When she had knocked at the door a tall man came out, and she asked him if ’twas he who had cured the shepherd’s sheep, and as he was so clever, if he would tell her what to do. She told him she wanted to find a dwarf who led a donkey covered with musical instruments, and whom she knew to be a wicked sorcerer, since he struck folk dumb.
+“The General!” said the Duke. “Is this true? does he really want to marry you?”
 
 ===Chinese===
-牧人想了一会儿，说：“这一带最有智慧的人，住在村子那边的小屋里。两年前我的羊群全病了、死了许多，是他把它们治好的——一座红门的小屋。”胡尔达谢过牧人，继续往前走，来到那座红门小屋前。她敲了门，一个高个子男人出来。她问他，是不是他治好了牧人的羊；既然他这样有本事，能不能告诉她该怎么办。她说她要找一个矮人，他牵着一头驮满乐器的驴，她认定他是个狠毒的妖术师，因为他叫人失声。
+“将军！”公爵说，“这是真的？他真想娶你？”
 
 ===Original===
-The tall man looked at her and said, “My business is to cure sheep, cows, and horses, and I know it right well; but I know nothing of dwarfs and witches, and how can I tell you which way he has gone, or anything about him?”
+“Of course he does,” said Kesta; “if you doubt what I say you had better send to the town and ask.”
 
 ===Chinese===
-高个子男人看着她说：“我的本事是医治羊、牛和马，这个我在行；矮人和女巫，我是一窍不通，我怎么告诉你他往哪儿去了，又怎么说他呢？”
+“当然是真心，”凯斯塔说，“您若不信我的话，大可差人进城去问问。”
 
 ===Original===
-“Then of whom had I best ask?” said Hulda. “Tell me who is the wisest and most learned man in these parts, and I will go to him.”
+“Indeed,” said the Duke, “I should not have thought you so very pretty, but if what you say is true you must be. I’m not sure if it would not suit me to marry you myself; but mind, I shall be exceedingly angry if I find you have not told me the truth, and they did not want to marry you. Of course you would be delighted to marry me and be the Duchess?”
 
 ===Chinese===
-“那我最好去问谁呢？”胡尔达说，“请告诉我这一带谁最聪明、最有学问，我就去找他。”
+“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没用真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
 
 ===Original===
-The tall man rubbed his head and considered. “I suppose,” quoth he, “that the old schoolmaster at the village school yonder would be said to be the most learned man hereabouts, for he teaches the children all sorts of things that they forget when they grow up. That is the schoolhouse on the hill.” So on went Hulda again to the school.
+“Aye, that I should,” cried Kesta, and she grinned with delight.
 
 ===Chinese===
-高个子男人挠着头想了想。“我看，”他说，“大家会说，那边村里学堂的老塾师要算这一带最有学问的人了，因为他教孩子们各种各样的学问，等他们长大了又全都忘光。山上的那座就是学堂。”于是胡尔达又往学堂去了。
+“那还用说，我自然愿意！”凯斯塔喊道，欢喜得咧着嘴直笑。
 
 ===Original===
-As she came near she could hear the children calling out their lessons, and their master, who was an old priest, teaching them. So she waited about till school hours were over, and the children had all come out, and then she timidly went in and curtseyed to the old schoolmaster, and told him her tale, and asked him, as he was so very learned, if he would advise her what to do; but instead of answering her the old man at first stared at her in bewilderment, and then he said, “I can teach you to read and write and many wonderful things, but of dwarfs who can steal a boy’s voice I know nothing. You would do best not to think more of it.”
+Then the Duke took from his side a horn and blew it loudly. There came from the palace four pages, dressed in blue and gold, who stood in a row to receive his orders. “See,” cried the Duke, “I am going to marry this lady, who everybody thinks is very beautiful, so see that you treat her with respect; and go to the palace and bid them to prepare a feast and fitting clothes for the bride, and tell the chaplain to be ready, for I mean to marry her at once.”
 
 ===Chinese===
-她走近时，听得见孩子们诵功课的声音，还有他们的老师——一位老神父——在教他们。她一直等到放学、孩子们都出来了，才怯生生地走进去，向老塾师行了个屈膝礼，把自己的遭遇讲给他听，请他既然这样有学问，就指点她该怎么办。可老头儿没有回答她，先是愣愣地盯着她看，然后说：“我能教你读书写字，教你许多奇妙的东西；可会偷人嗓音的矮人，我一无所知。你最好别再想这件事了。”
+于是公爵从腰间取下一支号角，大声吹响。宫殿里跑出四个侍童，穿一身蓝底金绣，排成一列听候吩咐。“都听着，”公爵喊道，“我要娶这位小姐了，人人都夸她美貌，你们须对她恭敬有礼；回宫去吩咐他们备下喜宴和配得上新娘的衣裳，再告诉随行牧师作好准备，我要立刻娶她。”
 
 ===Original===
-“But someone there must be,” cried Hulda, beginning to cry, “who can tell me what to do, and which way to go. For I am sure that the old man was a fairy, and if so, no living man can help Othmar, but only he who did the mischief can undo it.”
+“And now,” he said to Kesta, when all his pages had returned to the palace, “come and sit by me and watch me fish till all is ready.”
 
 ===Chinese===
-“可总该有一个人啊，”胡尔达喊道，哭了起来，“能告诉我该怎么办、该往哪儿走。因为我确信那老头儿是个仙子，既然如此，世上活人谁都救不了奥特玛，只有闯了这祸的人自己才能解开它。”
+“现在，”等侍童们都回宫去后，他对凯斯塔说，“过来坐在我身边，看我钓鱼，等一切备齐。”
 
 ===Original===
-The old priest looked at her sadly and shook his head. “My child,” he said, “this is a foolish talk about fairies and sorcerers, I know nothing of such things. It is only untaught folk and fools who give heed to such matters.”
+So Kesta sat by his side and watched him fishing with his long rod, but after a time she grew tired of being silent, and said, “What have you caught?”
 
 ===Chinese===
-老神父忧伤地看着她，摇了摇头。“孩子，”他说，“仙子呀妖术师呀，这些都是蠢话，这样的事我一概不知。只有没受过教化的愚人和傻瓜，才会把这种事放在心上。”
+凯斯塔便坐在他身边，看他握着长钓竿钓鱼。过了半晌，她闷得忍不住了，开口道：“您钓着什么了？”
 
 ===Original===
-“To untaught folk and fools then I must go, for surely they can help me more than the wise,” she cried. So she left the schoolhouse, and started again through the little village street. The first person she met was a baker going home after taking round his bread, and she stopped him and asked him who was the most ignorant and foolish person in those parts.
+“Nothing yet,” said the Duke.
 
 ===Chinese===
-“那我就去找没受过教化的愚人和傻瓜，”她喊道，“他们准能比智者帮我更多。”于是她离开学堂，又沿着小村街往前走。她遇见的第一个人是个面包师，送完了面包正要回家。她拦住他，问他这一带谁最无知、最傻。
+“还没有。”公爵说。
 
 ===Original===
-The baker stood and stared at her, and seemed to be half angry. At last he said, “I am sure I don’t know anything about fools. You had better go on to the cake-maker, who lives a mile up the hill. He is, to my mind, the biggest fool in these parts.” And tossing his basket about and seeming to be much offended, he went his way. Hulda went on for a mile up the hill, and there she found a little group of cottages, and in their midst was a shop with an open oven, and she could see its owner busy making cakes and sweets. Hulda went in and bought a cake, and as she sat and ate it, she asked the man timidly if he knew many of the people in that neighbourhood, and if any were very ignorant and foolish.
+“Then why do you go on?” asked she.
 
 ===Chinese===
-面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去约一公里半的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了约一公里半，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
+“那您为什么还钓？”她问。
 
 ===Original===
-“Indeed,” cried the man, “you may well ask that. Why, a more silly, ignorant set of folk I never knew, quite different from the people in my native town, but that is miles away.”
+“Because I’m sure to catch something soon, and it’s amusing. Wouldn’t you like to hold the rod a little?”
 
 ===Chinese===
-“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几里地呢。”
+“反正很快就该钓着了，再说这也好玩。你想不想来握一会儿钓竿？”
 
 ===Original===
-“And who do you think the silliest then?” asked Hulda.
+“Yes, very much,” answered Kesta, who was afraid of offending him. So she put out her hand to take the rod, and as she did so the basket fell from her arm and the cheeses rolled out.
 
 ===Chinese===
-“那么你觉得谁最傻呢？”胡尔达问。
+“想，很想。”凯斯塔答道，她生怕得罪了他。于是她伸手去接钓竿，一伸手，臂弯里的篮子掉了下来，奶酪骨碌碌滚了一地。
 
 ===Original===
-“Why, for sure ’tis hard to say,” said the man, scratching his head. “They’re such a poor silly lot, right away from the Mayor down to Tommy the fool.”
+“What are those round balls?” asked the Duke, “and what an odd smell they have.”
 
 ===Chinese===
-“嗐，这可难说，”那人挠着头说，“这帮人蠢得一个赛一个，从镇长（the Mayor）一路往下，直到傻瓜汤米（Tommy the fool）。”
+“这些圆滚滚的是什么？”公爵问，“味儿也怪得很。”
 
 ===Original===
-“And who is Tommy the fool?” asked Hulda eagerly.
+“They are my cheeses,” cried Kesta; “I made them yesterday, and was taking them to sell, when﻿—”
 
 ===Chinese===
-“傻瓜汤米是谁？”胡尔达急切地问。
+“是我的奶酪呀，”凯斯塔喊道，“我昨天做的，正要拿去卖，谁知——”
 
 ===Original===
-“ ’Tis a poor natural-born idiot who lives with his mother in the little cabin on the side of the common. He spends all his time trying to catch a bird, and he never has caught one, and never will.”
+“Good gracious, you made them!” cried the Duke with a scream. “Then you must be a common dairymaid, and your hands are quite rough. How terrible! And I was just going to marry you. How dare you think yourself good enough to marry me!” and he sprang to his feet in a towering passion, and seizing his horn blew it so loudly that the four pages ran up in great alarm. “Hunt her away,” cried the Duke, “she is an impostor﻿—a common farm wench and makes cheeses. She thought herself good enough to be the Duchess!”
 
 ===Chinese===
-“是个天生的可怜白痴，跟他娘住在荒地边上的一间小破屋里。他一天到晚就想逮住一只鸟，可从来一只也没逮着过，往后也逮不着。”
+“天哪，是你做的！”公爵尖叫起来，“那你一定是个下等挤奶女工，手上准是粗糙的。太可怕了！我刚才还差点娶你。你竟敢觉得自己配得上我！”他勃然大怒，一跃而起，抓起号角拼命吹得震天响，四个侍童慌慌张张跑了上来。“把她赶走，”公爵喊道，“她是个骗子——一个做奶酪的下等农庄丫头，还自以为配当公爵夫人！”
+
 ===Original===
-“Thank you for telling me about him,” said Hulda, rising to go away. “Maybe if he is really a fool he could answer my questions as they say,” and she went on again with a lighter heart. At last she came to the common on which the fool lived with his mother. When she approached the little cabin, she saw someone dancing about in front of an oak, dressed up with the feathers of birds and fowls, which looked as if they had been picked up from the ground. He was a young man of about eighteen, and he had a cheerful face, but anyone looking at him could see at once he was an idiot. He was dancing round the tree and pointing up to the birds, and calling them to come down to him. Hulda came up and stood quite close and watched him, as he ran round smiling and giggling. Then she said, “Please can you tell me where I shall find a little man, a dwarf who drives a donkey covered with pipes and fiddles?”
+Away flew Kesta, with the pages after her hooting and shouting, “Down with the impertinent hussy who wanted to marry the Duke, a common dairymaid who makes cheeses.”
 
 ===Chinese===
-“谢谢你告诉我他的事，”胡尔达说着起身要走，“要是他真是个傻瓜，说不定倒能像人们说的那样，解答我的问题呢。”她又往前走去，心里轻快了些。她终于来到那片荒地，傻瓜同他娘就住在那里。她走近小屋时，看见一个人在一棵橡树前手舞足蹈，浑身插着鸟羽鸡毛，那羽毛瞧着像是从地上捡来的。他是个十八岁上下的青年，一张快活脸，可谁一看便知是个白痴。他绕着树又蹦又跳，指着树上的鸟儿，唤它们下来。胡尔达走上前去，站在近旁看他咧着嘴、嘻嘻笑着团团转。然后她说：“请问，你能告诉我上哪儿能找到一个小个子、一个牵驴的矮人吗？那驴身上驮满了牧笛和提琴。”
+凯斯塔撒腿就逃，侍童们在后面起哄叫喊：“打倒这个想嫁公爵的厚脸皮贱蹄子，一个做奶酪的下等挤奶女工！”
 
 ===Original===
-The fool looked at her very gravely, but he said nothing; so then she went on to tell him how the little man had come to their village, and how he had stolen Othmar’s voice, and how she had come out to seek it. Just as she finished speaking, there rose from the ground a raven, and soared above their heads. When he saw it the fool pointed to it, and cried out, “The raven, the raven, follow the raven,” and as the raven flew, he ran after him with Hulda following in turn. They ran for a long way, the fool leaping and bounding, and pointing with his finger and crying, “The raven, the raven, do what the raven does.” Then suddenly he turned, giving a wild laugh, and began to run home again, but as he went he nodded and called to Hulda, “Follow the raven, follow it, do what the raven does.”
+On rushed Kesta till she came to the General’s house, and at his window he sat in his fine uniform. He sat waiting for her, but when he saw the pages behind her he called, “Hey-dey, what is all this fuss about?”
 
 ===Chinese===
-傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着他喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
+凯斯塔一路狂奔，跑到将军的府邸，他正穿着漂亮的军装坐在窗前。他坐在那儿等她回来，可一看见她身后的侍童，便喊道：“嗬，这是闹的哪一出？”
 
 ===Original===
-Hulda felt inclined to burst into tears with disappointment, but still she ran meekly after the bird, murmuring to herself, “He said follow the raven, but what good can that do me?” But when the fool had turned back, the raven slackened his pace, and cawed and lighted on a tree, and Hulda, panting for breath, sat down under it, and looked up at it.
+“It is nothing,” said Kesta. “See, I have come back to marry you as I promised.”
 
 ===Chinese===
-胡尔达失望得几乎放声大哭，可她还是乖乖地跟在那鸟后面跑，一路喃喃自语：“他说跟着渡鸦走，可那对我有什么用呢？”不过傻瓜一回头走，渡鸦便放慢了速度，呱呱叫着落在一棵树上。胡尔达跑得上气不接下气，在树下坐下来，抬头望着它。
+“没什么，”凯斯塔说，“瞧，我依约回来嫁你了。”
 
 ===Original===
-“Poor Hulda!” it croaked, but she couldn’t understand it; “poor Hulda, come with me, and I will show you where the dwarf is.” Then it began to fly slowly on again.
+But here the pages shouted, “Away with the impertinent dairymaid, who thought herself good enough to marry the Duke.”
 
 ===Chinese===
-“可怜的胡尔达！”它呱声说道，可她听不懂；“可怜的胡尔达，跟我来，我带你到矮人那里去。”说完它又慢慢往前飞了。
+可侍童们这时喊了起来：“撵走这个厚脸皮的挤奶女工，她竟自以为配嫁给公爵。”
 
 ===Original===
-“What shall I do?” sobbed Hulda. “He was only an idiot, he knew nothing; still he told me to follow the raven, and no one else has told me anything;” so on she went, and this time the raven flew quite slowly, so that Hulda kept up with it walking. On they travelled till evening was well advanced, into all sorts of places where Hulda had never been, and through many villages. Then it began to grow dark, and the moon came out, but still they travelled on. Hulda was footsore and weary, but she would not give up, and said to herself, “It was what the fool said, ‘Follow the raven, do what the raven does!’ ”
+“And wouldn’t the Duke marry her?” asked the General.
 
 ===Chinese===
-“我该怎么办呢？”胡尔达抽泣着说，“他不过是个白痴，什么都不懂；可他叫我跟着渡鸦走，别人又谁也没给过我一点主意。”于是她继续前行。这一回渡鸦飞得很慢，胡尔达走着便能跟上。他们一直走到暮色四合，走过胡尔达从未到过的各种地方，穿过许多村子。天黑了，月亮出来了，他们还在赶路。胡尔达脚底疼痛，浑身困乏，却不肯罢休，自言自语道：“傻瓜说的就是这句：‘跟着渡鸦，渡鸦做什么你就做什么！’”
+“公爵不肯娶她？”将军问。
 
 ===Original===
-Just before dawn, they came out on to a big plain, where there were neither houses nor trees, but in the far distance you could see a long line of mountains; a little further in the centre of the plain Hulda saw a little dark mass, and straight to this the raven flew, and as Hulda approached it, she saw that it was the little dwarf, lying asleep upon the ground beside his heap of musical instruments, with the mule grazing near. “Oh, good wise fool,” cried Hulda, “now indeed you have given me the best advice. Since the raven has led me to the wicked dwarf, now indeed will I do what the raven does, whatever it be.”
+“Of course not; she is nothing but a farm wench,” cried the pages, “and she is to be chased from the town for her impertinence.”
 
 ===Chinese===
-天快亮时，他们来到一片大平原上，那里既没有房屋也没有树木，只有极远处望得见一线山脉。平原中央稍往前一点，胡尔达看见一小团黑影，渡鸦径直朝那儿飞去。胡尔达走近一看，正是那小矮人，躺在地上熟睡，身旁堆着他的乐器，骡子在近处吃草。“哦，善良聪明的傻瓜！”胡尔达喊道，“如今你果真给了我最好的指点。渡鸦既然把我引到这狠毒的矮人跟前，如今我果真要渡鸦做什么就做什么，不管那是什么。”
+“当然不娶，她不过是个农庄丫头，”侍童们喊道，“她这般无礼，要把她撵出城去。”
 
 ===Original===
-The raven flew on, and lit upon a scrubby bush, a little way from the sleeping dwarf, and Hulda followed and crouched beside it, making no noise lest she should disturb the sleeper, and hiding behind the branches so that she could not be seen. Presently the little man rose from the ground, and called out, “Come, my children, practice, practice; the dawn is here, and the sun will rise, and then we must go upon our way.”
+“And so she shall,” cried the General; “she thought she was fit for me too﻿—it is disgraceful!” and he cried to some soldiers who stood by his door, “Here, my men, help to chase this good-for-nothing hussy out of the town.”
 
 ===Chinese===
-渡鸦往前飞去，落在离酣睡的矮人不远的一丛矮灌木上。胡尔达跟过去，蹲在树丛旁，不敢弄出一点声响，怕惊醒睡着的人，又躲到枝条后面，免得被人瞧见。不一会儿，小个子从地上起来，喊道：“来吧，孩子们，练习，练习；天亮了，太阳要出来了，到时我们该上路了。”
+“撵，一定得撵！”将军喊道，“她还自以为配得上我呢——简直丢人！”他冲门口站着的几个士兵大喊：“喂，弟兄们，帮着把这个没用的贱蹄子撵出城去！”
 
 ===Original===
-Then Hulda saw what Othmar had seen before. The pipes raised themselves from the ground, and untwisted, and became tall, lithe men; some gradually uncurled themselves, and put forth long arms and became beautiful girls, till each instrument had taken the likeness of a human being. Then they began to dance and to sing, and Hulda watched them as Othmar had watched them, and she too felt as if she had never seen and heard anything so beautiful in her life, and she longed to rush to them, but she heard the raven croak above her, and remembered the words of the fool, “The raven, the raven, do what the raven does.” Then she saw that the raven had hopped off the tree, and was standing upon the earth in front of her, and was beginning to dig in the earth with its long beak, as if it would find a worm. “The fool said, Do what the raven does, so must I dig too,” thought she, and she began to scoop the brown earth with her hand, till she had made a hole, watching the raven all the time.
+But before he had finished Kesta was running down the street with all her might to the banker’s. At last she came to the banker’s big square house standing beside the bank, and on the steps was the banker himself in his shiny black clothes with gold rings on his hands.
 
 ===Chinese===
-胡尔达于是看见了奥特玛先前看见的景象。牧笛们从地上立起，舒展开来，变成高大柔韧的男人；有一些慢慢舒卷开来，伸出长长的手臂，变成美丽的少女，直到每一件乐器都化成了人的模样。他们开始又跳又唱，胡尔达望着他们，正如奥特玛当初望着他们一样，她也觉得自己一生从未见过、听过这样美的景象，恨不得冲到他们中间去；可她听见渡鸦在头顶呱地一叫，想起了傻瓜的话：“渡鸦，渡鸦，渡鸦做什么你就做什么。”这时她看见渡鸦已跳下树来，立在她面前的地上，正用长喙刨土，像要找一条虫子。“傻瓜说，渡鸦做什么我就做什么，那我也得刨。”她想着，便用手一下一下掏那褐色的泥土，眼睛始终盯着渡鸦，直到挖出一个坑来。
+不等他喊完，凯斯塔已顺着大街没命地朝银行家那边跑去。她终于跑到银行旁边那座方方正正的银行家大宅，台阶上正站着银行家本人，穿一身油亮的黑衣裳，双手戴满金戒指。
 
 ===Original===
-Presently she saw that the raven had found a long worm, and held it by its throat in the air, but it did not swallow it. Hulda looked into her hole to see if there was a worm there also, and at the bottom she saw lying a long, lithe, green snake, twisted up and apparently torpid. “Surely,” thought Hulda, “if I do what the raven does, I shall take this out,” and she put her hand into the hole, and grasped the snake by its throat, though she was very much afraid of it, and then she crouched down behind the raven and the bush.
+“Here I am,” cried Kesta; “and let me in quickly, for I am out of breath with running.”
 
 ===Chinese===
-不多时，她看见渡鸦找到了一条长蚯蚓，叼着它的喉咙提在半空，却不吞下去。胡尔达往自己的坑里看，看那里是不是也有一条虫，只见坑底盘着一条细长碧绿的蛇，蜷作一团，像是僵睡未醒。“当然，”胡尔达想，“如果我照渡鸦做的做，我就该把它拿出来。”她把手伸进坑里，一把攥住蛇的喉咙，虽然心里怕极了，然后蹲到渡鸦和树丛后面。
+“我来了，”凯斯塔喊道，“快让我进去，我跑得都快喘不上气了。”
 
 ===Original===
-“Come,” cried the dwarf, when they had all sung together, “now let us hear the last new voice. Othmar’s voice was as sweet as silver. Now let me hear how my youngest daughter has treated it.” Then there came to the front the youngest and fairest of the girls, and began to sing, and when she heard it, Hulda could scarcely keep from screaming, for she recognized that the tones were Othmar’s; but just as the singing sounded the sweetest, the raven with a croak opened his mouth, and dropped the worm upon the ground, and Hulda let go her hold of the bright green snake, which darted through the short grass towards the dancers.
+“Why have you hurried so?” cried the banker, and as he spoke the pages and the soldiers came round the corner, “and what is all this shouting for?”
 
 ===Chinese===
-“来，”他们齐声唱罢，矮人喊道，“现在让我们听听最新的嗓子吧。奥特玛的嗓音甜得像银子。让我听听，我的小女儿把它调理得怎么样了。”于是那些少女中最年幼、最俊美的一个走到前面，唱了起来。胡尔达一听见，几乎忍不住要叫出声来，因为她听出那声调正是奥特玛的；可正当那歌唱到最甜美的时候，渡鸦呱的一声张开嘴，把蚯蚓丢在地上，胡尔达也松开了那条亮闪闪的绿蛇。蛇嗖地穿过短草，直朝跳舞的人们窜去。
+“你干吗跑成这样？”银行家喊道，话音未落，侍童和士兵们已拐过街角，“外头喊的又是什么？”
 
 ===Original===
-There arose from all sides the cry of “A snake, a snake!” and they seemed panic-stricken. The snake glided straight towards the singing girl, and deftly coiled itself round her ankles, while from the old man and all the others came a terrible uproar, but the snake from the girl’s ankles had slid up her body in bright green coils, and then twisted itself around her throat, and coiled tighter and tighter and tighter, till her head fell over on one side. Then Hulda heard a noise like the sighing of wind, but sweet and tender, while the dwarf and all the singers were in a hubbub and confusion.
+“Nay, how should I know?” cried Kesta, running into the house.
 
 ===Chinese===
-四面八方响起了喊声：“蛇，蛇！”他们似乎都吓慌了。那蛇径直滑向唱歌的少女，麻利地缠上她的脚踝；老头儿和其余所有人发出一阵可怕的喧哗。可蛇从少女脚踝往上，一圈圈亮绿的身子盘上她的身体，又缠住她的喉咙，越缠越紧、越缠越紧、越缠越紧，直到她的头歪向一边。这时胡尔达听见一阵像风叹息似的声音，却又甜又柔；矮人和所有唱歌的人都乱作一团。
+“嗨，我哪知道？”凯斯塔喊着，一头跑进屋里。
 
 ===Original===
-For a moment the old man stood motionless, then he rose and gave a terrible cry. Hulda trembled when she heard his voice, it sounded like nothing earthly, but ere he was silent there had risen from the ground and from the bushes near a number of little cloudy forms, black and thick, and twirling in all directions, and they twisted in and out among the singers; and as they twisted among them, they ceased to be men and women, but became musical instruments, as they had been before, all save the girl around whose neck the snake had wound, and who seemed to shrivel and shrivel in its coils till she was no more to be seen.
+But up came her pursuers, crying, “Away with her! down with her!”
 
 ===Chinese===
-老头儿木然站了片刻，随即站起来，发出一声可怕的喊叫。胡尔达听见他的声音直发抖，那声音不像尘世之物；可他话音未落，地上和近旁的灌木丛里已经升起一团团小小的云雾般的东西，又黑又浓，四处旋转，在唱歌的人们中间穿来穿去；它们一穿到他们中间，那些人就不再是男人和女人，而变回了原先的乐器——只有那被蛇缠住脖颈的少女例外，她在蛇的盘绕中越缩越小、越缩越小，直到再也看不见了。
+可追她的人们也赶到了，喊道：“撵走她！打倒她！”
 
 ===Original===
-In less than a minute they were all packed again upon the mule, and the little old man was leading it quietly away, as if nothing had happened. And upon the grass lay the glittering snake, though all trace of the girl around whose neck it had twisted had gone. Hulda ran to it, and then she almost cried, for she feared that after all the girl with Othmar’s voice had escaped her. But she remembered the words of Tommy the fool, “Do as the raven does; follow the raven,” and looking up she saw that the raven was fluttering above her, with the worm it had picked up from the ground in its mouth.
+“Who is it you are calling after?” asked the banker.
 
 ===Chinese===
-不到一分钟，他们又统统捆回了骡背上，小老头儿平平静静地牵着骡子走开，仿佛什么也没发生过。草地上躺着那条闪闪发光的蛇，被它缠过脖颈的少女却踪影全无了。胡尔达跑过去，险些哭出来，因为她怕到头来那个带着奥特玛嗓音的少女还是逃脱了。可她想起傻瓜汤米的话：“渡鸦做什么你就做什么；跟着渡鸦走。”抬头一看，渡鸦正在她头顶扑扇，嘴里衔着从地上拾起的那条蚯蚓。
+“你们叫嚷的是谁？”银行家问。
 
 ===Original===
-“Oh, dear raven,” cried Hulda, “you brought me to where the little man was, now lead me back and show me what to do next.” And mindful of the fool’s advice, she picked up the snake, and holding it firmly by the throat, turned to follow the raven, who flew ahead of her. Thus they journeyed back, over the same country through which Hulda had come before. All looked just the same, but Hulda was sorely tired, for she had now been walking many days, and she felt sad, for she did not know if after all she had gained anything, or whether she ought not to have followed the little old man, and though she had heard Othmar’s voice, she did not know how she was to get it back to him. “Never mind,” she said to herself, “the fool told me right so far, and evidently he knew all about it, so I had best keep to his advice.”
+“That wench in the yellow dress who has gone into your house.”
 
 ===Chinese===
-“哦，亲爱的渡鸦，”胡尔达喊道，“是你把我带到小个子那里，如今再领我回去，指给我下一步该怎么办吧。”她记着傻瓜的嘱咐，拾起那条蛇，牢牢攥住它的喉咙，转身跟着渡鸦走，渡鸦在她前面飞。就这样，他们沿着胡尔达来时的路往回走。一路景色如旧，可胡尔达疲惫不堪，她已经走了许多天了；她心里也难受，因为不知道自己到底有没有收获，也不知道当初是不是不该跟着那小老头儿走；况且纵然听见了奥特玛的嗓音，她也不知道怎样才能把它还给奥特玛。“不要紧，”她对自己说，“傻瓜到目前为止都说对了，他分明什么都知道，我还是照他的话做最好。”
+“那个穿黄衣裳、跑进你家的丫头。”
 
 ===Original===
-The sun rose high in the sky and the day was very hot, and poor Hulda longed to lie down under the trees and sleep; moreover the snake in her hand twisted and twisted, till she could scarce hold it. Sometimes she cried from very weariness, but still the raven flew in front of her. She had bought dry bread as she came along, and when the raven stopped and hopped upon the ground, she munched it to stave off her hunger, but directly the raven began to fly she followed it, and she never let the snake from her grasp. The sun had set, and dark was all over the land ere she came to the village where the fool lived, but no fool was there to be seen. Hulda sought everywhere, but she could not find him. Then she saw that the raven had stopped and settled on the roof of the cottage where the fool lived, and, standing on one leg, had gone to sleep with its head under its wing, so Hulda lay down by the side of the door, and laying her head on a stone rested too. But first she took off her girdle and tied it firmly round the snake’s throat, and then tied it round her waist again lest she should fall asleep and the snake glide away.
+“Why, what has she done?” he asked.
 
 ===Chinese===
-太阳升得老高，天气很热，可怜的胡尔达多想躺到树底下睡一觉；再说手里的蛇扭来扭去，扭得她几乎攥不住。有时她累得直哭，可渡鸦仍旧在她前面飞。来时她买了干面包，渡鸦停下来在地上跳的时候，她便啃几口面包充饥；渡鸦一飞，她立刻跟上，那只手始终没放过蛇。太阳落了，大地一片黑暗，她才走到傻瓜住的村子，却哪里也找不见傻瓜。胡尔达四处寻找，怎么也找不到。这时她看见渡鸦停下来，落在傻瓜住的小屋屋顶上，单腿立着，把头埋进翅膀里睡了。胡尔达便在门边躺下，头枕着一块石头，也歇息了。不过她先解下腰带，牢牢系在蛇的喉咙上，再把腰带重新系回自己腰间，生怕睡着了蛇滑走。
+“哟，她做了什么？”他问。
 
 ===Original===
-Just when the stars were beginning to look pale, and as there were signs of the dawn in the sky, the door of the cottage opened, and out there came the fool, dressed up as Hulda had seen him before, with feathers and weeds and bits of bright rag. Hulda started up, and he laughed when he saw her. “Look,” he said, “the sun is rising; I am come out to see it.”
+“Why, she thought herself good enough to marry the Duke and the General, and she is to be hooted out of the town for her impudence!”
 
 ===Chinese===
-恰在星星开始发白、天边露出黎明迹象的时候，小屋的门开了，傻瓜走了出来，还打扮得同胡尔达先前见的一样，插着羽毛、野草和几片亮布头。胡尔达一跃而起，他见了她就笑。“瞧，”他说，“太阳要出来了，我出来看它升起来。”
+“嘿，她自以为配嫁公爵和将军，她这样厚脸皮，要被轰出城去！”
 
 ===Original===
-“I have come back,” cried Hulda, “and I have seen them all﻿—the old man and the musician girls, and the one who stole Othmar’s voice will never use it again, for this snake has throttled her; but what am I to do now? How can I give him back his voice? What shall I do to make him speak?” And as she spoke she took the snake from her bosom and showed it to the fool. He looked at it very gravely as he always did when anything was shown to him, and looked very wise and nodded. “It is a snake,” he said; “perhaps Othmar will like the snake.”
+“But didn’t the General want to marry her?” asked the banker.
 
 ===Chinese===
-“我回来了，”胡尔达喊道，“我把他们全都见了——老头儿和那些乐师少女；偷奥特玛嗓音的那个再也不能用它了，这条蛇把她勒死了。可现在我该怎么办呢？我怎么把嗓音还给他呢？我要做什么才能让他开口说话呢？”她一面说，一面从怀里取出蛇给傻瓜看。傻瓜像别人拿东西给他看时一样，神情郑重地看着，显得很有学问，点了点头。“是条蛇，”他说，“说不定奥特玛会喜欢这条蛇。”
+“可将军不是想娶她吗？”银行家问。
 
 ===Original===
-Hulda begged him to tell her if he knew what she should do, but he would say no more, but began to dance and sing as she had seen him do before. Then at last Hulda burst out crying, “He is nothing but a poor idiot,” she said, “and I have been on a fool’s errand when I did as he told me, though I did see the wicked little man, and this snake did punish the singing girl, so I will take it back to Othmar that he may see I have tried. But now I believe he will be dumb forever.”
+“Our General!” cried the soldiers angrily; “why, she’s only a dairymaid, and not fit for him.”
 
 ===Chinese===
-胡尔达求他告诉她该怎么做，如果他知道的话；可他再不肯多说，只管像先前那样跳起舞、唱起来。胡尔达终于放声大哭。“他不过是个可怜的白痴，”她说，“我照他的话做，原是跑了一趟傻瓜的差事；不过我倒真见了那狠毒的小个子，这条蛇也果真惩治了那唱歌的少女。我要把它带回给奥特玛，好让他知道我尽力了。可如今我怕他要一辈子失声了。”
+“我们的将军！”士兵们气呼呼地喊道，“嘿，她不过是个挤奶女工，哪配得上他。”
 
 ===Original===
-And she took the snake and looked at it as she held it. It was very still, and seemed half torpid, though the weather was warm. She saw it was not a common snake, for it was bright brown, and green with odd markings, and it glittered oddly when the sun’s rays touched it.
+“Then I’m sure she can’t be good enough for me, for I’m quite as good as he,” said the banker, and he ran into the house in a great rage, crying, “Begone, you impertinent jade! how dare you think yourself good enough for me to marry!” It chanced at this moment that the clerks were coming out of the bank next door, and when he saw them he cried, “Here, my good fellows, help to chase this minx from the town; she wishes to be my wife, when she is nothing but a common dairymaid.” On this the clerks burst out laughing, and one and all ran after Kesta, who ran with all her might and main.
 
 ===Chinese===
-她捧起蛇，端详着手里的它。蛇很安静，虽然天气暖和，看上去却半睡半醒。她看出这不是一条寻常的蛇：它亮棕色中透着绿，带着奇异的花纹，阳光照到它身上时，它异样地闪闪发光。
+“那她也必定配不上我，我可不比他差。”银行家说，随即怒气冲冲地冲进屋去，大喊：“滚出去，你这厚脸皮的贱人！你竟敢觉得自己配让我娶！”恰在这时，隔壁银行的职员们正往外走，他一见便喊道：“喂，好伙计们，帮着把这个骚蹄子撵出城去；她想给我做太太，可她不过是个下等挤奶女工。”职员们听了哄然大笑，一个个都追着凯斯塔跑，凯斯塔则拼了命地飞奔。
 
 ===Original===
-“I will go back now,” said Hulda; “I will go back to Othmar, and tell him I have failed, and ask him to forgive my vanity in thinking I could help him. I will go back at once and tell him all.” And overhead the raven croaked and told her to go quickly, but she did not understand what he said.
+“It’s too hard,” sobbed she; “what have I done to be treated like this?” But run as fast as she might she could not reach the bailiff’s house before them, and the pages, soldiers, and clerks were all close to her, shouting and laughing.
 
 ===Chinese===
-“我这就回去，”胡尔达说，“我回奥特玛那儿去，告诉他我失败了，求他原谅我的自不量力，原谅我竟以为自己帮得了他。我马上回去，把一切都告诉他。”渡鸦在头顶呱呱地叫，催她快走，可她听不懂它说的话。
+“这也太狠了，”她抽泣道，“我到底做了什么，要受这样的对待？”可她跑得再快，也赶不到追兵前头进管家的家，侍童、士兵和职员们已紧紧逼到身后，又叫又笑。
 
 ===Original===
-So again she began to trudge on, holding the snake in her hands and toiling over fields and moors in the way that she knew led to her own little village, though by now her feet were so swollen and her legs so stiff that she almost cried for pain.
+“Why, what’s the matter?” cried the bailiff, “and why are you shouting at this poor maid?”
 
 ===Chinese===
-于是她又蹒跚上路，双手捧着蛇，跋涉过田野和荒原，沿着她认得的、通往自己小村的路走，虽然此时她的脚肿得厉害，腿也僵了，疼得她几乎要哭出来。
+“咦，这是怎么了？”管家喊道，“你们冲着这可怜的姑娘喊什么？”
 
 ===Original===
-Presently she came to the village where the cake-maker lived, and as she passed his shop, she saw that he stood at the door and nodded to her as he saw her coming.
+“Why,” said they, “she wanted to marry first the Duke, and the General, and the banker, and of course they would not have her, because she is only a common dairy wench.”
 
 ===Chinese===
-不久她来到做糕点的住的村子，经过那家铺子时，看见店主站在门口，望见她来便朝她点头。
+“嘿，”他们说，“她先后想嫁公爵、将军和银行家，人家当然不肯要她，因为她不过是个下等挤奶丫头。”
 
 ===Original===
-“Good day,” he cried; “you are the young wench I saw go past awhile back.”
+“What impertinence!” cried the bailiff; “and, now I come to think of it, she asked to marry me too; indeed she merits punishment for such behaviour,” and seeing some of his farm people close at hand, he bid them run after Kesta and drive her out of the town. But this time she had started first, and had got on to the mill before they could reach her, and she ran into the garden where the miller was. “Well, I’m glad to see you back,” said he, “but how hard you have run.”
 
 ===Chinese===
-“日安，”他喊道，“你就是前些日子打这儿走过的那个小姑娘吧。”
+“好大的胆子！”管家喊道，“这么说来，她连我也求过婚；这样的行径，实在该受罚。”他看见自己的几个庄稼汉就在近旁，便吩咐他们去追凯斯塔，把她赶出城去。可这一回她先动了身，没等他们追上就到了磨坊，一头跑进磨坊主所在的园子。“哟，真高兴见你回来，”磨坊主说，“可你怎么跑得这么急。”
 
 ===Original===
-“Yes, I am going home now,” said Hulda.
+“I was in such a hurry to get back. Now let’s go into the house,” she said.
 
 ===Chinese===
-“是，我这就要回家了。”胡尔达说。
+“我急着赶回来嘛。走，咱们进屋去。”她说。
 
 ===Original===
-“And have you found your fiddles and horns that turned to men and women?” he asked. “It was a fool’s errand, I fear, you were going on; and what have you got in your hand now?”
+“Come along,” said the miller; “but what are all those people shouting for?”
 
 ===Chinese===
-“你找到你那些变成男人女人的提琴和号角了吗？”他问，“我看你那趟本是傻瓜差事。你这手里又拿的什么呀？”
+“来吧，”磨坊主说，“只是外头那些人喊的是什么事？”
 
 ===Original===
-“It is a snake,” answered Hulda, “and﻿—”
+“ ’Tis only the farmers bringing home pigs from the market,” said Kesta, but she felt frightened, for she heard the people calling after her.
 
 ===Chinese===
-“是一条蛇，”胡尔达答道，“而且——”
+“不过是庄稼人从市场把猪牵回家罢了。”凯斯塔说，心里却怕得慌，因为她听见人群在后面冲她叫喊。
 
 ===Original===
-“A snake!” screamed the cake-maker. “Lord love the girl, is she mad to go wandering over the country carrying a snake with her? Why, it might kill you, wench! Drop it at once!”
+“Pigs don’t make a noise like that,” said the miller, “I will go and see what it is about.” And when he heard that they were all shouting at Kesta, he flew into a violent rage and cried, “If she wasn’t good enough for the bailiff I’m sure she’s not fit for me,” and he called to some of his men who were working at the mill, “See there, my men, do you see that girl? throw some flour at her, for she is an impudent hussy, and asked me to marry her.”
 
 ===Chinese===
-“一条蛇！”做糕点的尖叫起来。“老天爷疼疼这姑娘吧，她莫不是疯了，带着条蛇满乡乱走？嗐，它会咬死你的，丫头！快扔了它！”
+“猪可不会吵成那样，”磨坊主说，“我去瞧瞧是怎么回事。”待他听说众人叫骂的正是凯斯塔，登时勃然大怒，喊道：“管家都嫌配不上的，肯定也配不上我。”他叫来几个在磨坊干活的伙计：“瞧见没，弟兄们，瞧见那姑娘没有？朝她扔面粉，她是个厚脸皮的贱蹄子，还求过我娶她。”
 
 ===Original===
-“No, indeed, I will not drop it,” said Hulda, “for it seems to me that it is the only thing which may do Othmar good, for at any rate it has killed the girl who stole his voice, and﻿—”
+Away flew Kesta again, and after her came all the crowd in a long line. “How unfortunate I am,” she sobbed; “but anyhow I can go back to Adam; he’s sure to be glad to have me,” and on she sped, and at last she came to the farm and ran in, calling to Adam.
 
 ===Chinese===
-“不，我不扔，”胡尔达说，“因为依我看，唯有这东西也许对奥特玛有好处，毕竟它咬死了偷他嗓音的那个姑娘，而且——”
+凯斯塔又没命地逃，身后一大长串人紧追不舍。“我的命真苦啊，”她抽泣道，“不过不管怎样，我总还可以回去找亚当；他见了我一定高兴。”她拼命往前赶，终于回到农庄，跑进门去喊亚当。
 
 ===Original===
-At this the man started and called out, “Good Lord, she is clean off her head. Stolen Othmar’s voice! What can the wench mean? Why, girl, that snake might bite you, and you would be dead at once. Why on earth should you carry it because it has killed a girl?”
+“Is that you, Kesta?” cried Adam, coming to meet her, and kissing her. “I’m glad to see you, but why are you so hot?”
 
 ===Chinese===
-那人吓了一跳，叫道：“老天爷，她真是完全疯了。偷了奥特玛的嗓音！这丫头胡说什么呀？姑娘啊，那蛇会咬你，你立刻就没命。它咬死过一个姑娘，你就为这个带着它满地走？”
+“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么浑身这么烫？”
 
 ===Original===
-“I am carrying it because the fool told me to do what the raven does,” answered Hulda, “and he has still a worm in his mouth. Look.”
+“It is the sun, it was so strong,” said Kesta.
 
 ===Chinese===
-“我带着它，是因为傻瓜叫我渡鸦做什么就做什么，”胡尔达答道，“它嘴里到现在还衔着一条虫呢。你瞧。”
+“是太阳晒的，日头太毒了。”凯斯塔说。
 
 ===Original===
-At this the man burst out laughing. “Why, what has that to do with you?” he cried; “a raven will often carry a worm for a bit. Drop this snake at once, you silly lass, or, better still, hold it firm while I crush its head with my poker.” And he seized the poker to kill it with.
+“Then sit down and grow cool,” said Adam. “But I wonder what all that shouting outside can be?”
 
 ===Chinese===
-那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，叺一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
+“那就坐下凉快凉快，”亚当说，“只是外头那片叫喊声又是怎么回事？”
 
 ===Original===
-Then Hulda was frightened lest he might steal the snake from her, or kill it by force, and she ran on; but she ran in such haste that she stumbled against the baker who was just coming out from his shop with his basket of loaves on his arm.
+“It is only people making holiday,” cried Kesta. But for all she could say Adam went out to ask the people what they wanted at the farm?
 
 ===Chinese===
-胡尔达生怕他抢走蛇、或者硬把它弄死，拔腿就跑；可她跑得慌，一头撞在面包师身上——他正挎着一篮面包从铺子里出来。
+“不过是人们过节寻乐子罢了。”凯斯塔喊道。可任她怎么说，亚当还是出门去问那些人上农庄来做什么。
 
 ===Original===
-“Can’t you look where you are going?” he cried in anger, as he picked up the bread which had rolled into the road; and then, seeing it was Hulda, he said:﻿—“Why, who are you running away from, my girl? Are you on the lookout for more fools that you can’t see when an honest man comes along? And whatever have you got there?”
+“We want nothing at the farm,” they cried, “but we followed that impudent wench dressed in yellow.”
 
 ===Chinese===
-“你走路不长眼睛吗？”他气冲冲地喊，一面拾起滚到路上的面包；认出是胡尔达后，又说道：“嗐，我的姑娘，你这是从谁那儿逃啊？找傻瓜找上瘾了，老实人来了都看不见啦？你那手里拿的到底是什么？”
+“我们上农庄没事，”他们喊道，“我们只是跟着那个穿黄衣裳的厚脸皮丫头。”
 
 ===Original===
-“It is only a snake I have found,” said Hulda, when she had asked the man’s pardon, and she tried to hide the snake in her skirt, but the baker seized her arm and made her show it to him.
+“Why, what has she done?” asked Adam.
 
 ===Chinese===
-“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想方把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
+“哟，她做了什么？”亚当问。
 
 ===Original===
-“What on earth are you carrying a live snake with you for?” he asked. “Don’t you know they are venomous beasts, and the bite of one is certain death?” And, like the cake-maker, he tried to wrench the snake from her. At this Hulda was terribly frightened.
+“Done!” they cried. “Why, she came up to the town and asked to marry the miller, and the banker, and the bailiff, and the General, and even the Duke himself, so she deserves to be punished for her presumption.”
 
 ===Chinese===
-“你好端端的带着条活蛇干什么？”他问，“你不知道它们是毒虫吗？被咬一口就准死无疑？”他像做糕点的一样，也想把蛇从她手里夺走。胡尔达吓坏了。
+“做了什么！”他们喊道，“嘿，她进了城，先后求嫁磨坊主、银行家、管家、将军，连公爵本人都不放过，这般自不量力，就该受罚。”
 
 ===Original===
-“If they take the snake from me,” she thought, “then my last chance is gone,” and she tried to free herself from the baker, but he seized her by the skirt and held her fast, and shouted out to others to come and help him.
+Then Adam looked very grave, and went back to the farm and said, “Indeed, Kesta, I cannot marry you now, since you’ve been to the town and tried to get a finer husband than me,” and he went back to his work, and left Kesta sitting all alone; and there she sat and cried by herself, and did not get any husband after all, because she was so false and vain.
 
 ===Chinese===
-“要是他们把蛇夺走，”她想，“我最后的一点指望也就没了。”她想从面包师手里挣脱，他却揪住她的裙子死死不放，还大声喊人来帮忙。
+亚当听了神色凝重，回到农庄里说：“凯斯塔，你进了城，想寻个比我体面的丈夫，如今我可不能娶你了。”说罢他回去干活，撇下凯斯塔独自坐在那里；她就那么坐着，独自哭泣，到头来一个丈夫也没捞着，只因她这么虚伪又虚荣。
 
+## The Pool and the Tree / 池塘与树
+
 ===Original===
-“Help, help!” he cried. “Here is a poor mad girl, and she has got hold of a poisonous adder, and she will let it loose in the village and it will bite some of our children and kill them.” And when they heard his cry the villagers all came running out of their cottages.
+Once there was a tree standing in the middle of a vast wilderness, and beneath the shade of its branches was a little pool, over which they bent. The pool looked up at the tree and the tree looked down at the pool, and the two loved each other better than anything else on earth. And neither of them thought of anything else but each other, or cared who came and went in the world around them.
+
+“But for you and the shade you give me I should have been dried up by the sun long ago,” said the pool.
 
+“And if it were not for you and your shining face, I should never have seen myself, or have known what my boughs and blossoms were like,” answered the tree.
+
 ===Chinese===
-“来人哪，来人哪！”他喊道，“这儿有个可怜的疯姑娘，手里抓着条毒蛇，她会把它放出来在村里乱窜，咬死我们的孩子的。”听见他喊，村民们都从各自屋里跑了出来。
+从前，在一片广袤的荒野中央，立着一棵树，枝条的浓荫下覆着一泓小小的池塘，枝条向水面俯身弯垂。池塘仰望着树，树俯视着池塘，它们彼此相爱，胜过世上的一切。它们心里除了对方再无别念，也不去理会周遭的世界里谁来了、谁又走了。
+
+“若不是有你，有你给我遮荫，我早叫太阳晒干了。”池塘说。
 
+“若不是有你，有你这张莹亮的脸，我永远照不见自己的模样，也不会知道我的枝桠和花朵生得如何。”树回答道。
+
 ===Original===
-“Let me go, let me go,” shrieked Hulda, “it will do no harm. I will hold it tight, and I would not lose it for the wide world.”
+Every year when the leaves and flowers had died away from the branches of the tree, and the cold winter came, the little pool froze over and remained hard and silent till the spring; but directly the sun’s rays thawed it, it again sparkled and danced as the wind blew upon it, and it began to watch its beloved friend, to see the buds and leaves reappear, and together they counted the leaves and blossoms as they came forth.
+
+One day there rode over the moorland a couple of travellers in search of rare plants and flowers. At first they did not look at the tree, but as they were hot and tired they got off their horses, and sat under the shade of the boughs, and talked of what they had been doing. “We have not found much,” said one gloomily; “it seemed scarcely worth while to come so far for so little.”
+
+“One may hunt for many years before one finds anything very rare,” answered the elder traveller. “Well, we have not done, and who knows but what we may yet have some luck?” As he spoke he picked up one of the fallen leaves of the tree which lay beside him, and at once he sprang to his feet, and pulled down one of the branches to examine it. Then he called to his comrade to get up, and he also closely examined the leaves and blossoms, and they talked together eagerly, and at length declared that this was the best thing they had found in all their travels. But neither the pool nor the tree heeded them, for the pool lay looking lovingly up to the tree, and the tree gazed down at the clear water of the pool, and they wanted nothing more, and by and by the travellers mounted their horses and rode away.
 
 ===Chinese===
-“放我走，放我走，”胡尔达尖声喊道，“它不会害人的。我会攥得紧紧的，天底下什么我也舍不得换掉它。”
+每年，当树叶和花朵从枝头凋尽、寒冬来临时，小池塘便封冻起来，坚硬而缄默地挨到春天；可太阳的光线一将它消融，它便又波光潋滟、随风起舞，开始守望它亲爱的朋友，看芽苞和绿叶重新萌出，它们又一同数点着陆续绽开的叶子和花朵。
 
+一天，荒原上来了两个寻访奇花异草的旅人。起初他们并没有留意这棵树，但走得又热又累，便下了马，坐在枝条的荫凉里，说起各自的见闻。“我们没找到什么，”其中一个闷闷不乐地说，“跑这么远只得了这么点东西，似乎不值当。”
+
+“要寻到真正稀罕的东西，得先寻上许多年呢。”年长的旅人答道，“好了，我们还没有完，谁知道运气会不会就来了呢？”说话间，他随手拾起身旁一片树上落下的叶子，顿时一跃而起，拉低一根枝条细看。他又唤同伴起身，那人也细细察看了这些叶子和花朵，两人热切地议论了一番，最后宣称这是他们此行所觅得的最好的东西。可是池塘和树都没有理会他们——池塘正含情仰望着的，是树；树正凝眸俯视着的，是池塘清澈的水。它们再无所求，不多时，旅人们便上马离去。
+
 ===Original===
-“I tell you she is mad,” roared the baker, and the cake-maker came up and said the same thing. “She wandered by here some time back, and all she wanted to know was where she could find another as mad as herself, but she will have far to go before she meets one, I reckon. We must secure her and take the snake from her, but beware how you catch it, for fear it should bite.”
+The summer passed and the cold winds of autumn blew.
+
+“Soon your leaves will drop and you will fall asleep for the winter, and we must bid each other goodbye,” said the pool.
+
+“And you too when the frost comes will be numbed to ice,” answered the tree; “but never mind, the spring will follow, and the sun will wake us both.”
 
 ===Chinese===
-“我告诉你们，她疯了。”面包师吼道；做糕点的也凑上来这么说。“她前些时候在这儿打听过，一心只想再找一个跟她一样疯的；我看她要找啊，得走远着呢。咱们得把她捆住，把蛇夺下来；不过抓的时候当心，别叫它咬着。”
+夏天过去了，秋风带着寒意吹了起来。
 
+“不久你的叶子就要落尽，你就要睡去度过冬天，我们也该彼此道别了。”池塘说。
+
+“等到霜降下来，你也会冻僵成冰。”树答道，“不过别怕，春天随后就来，太阳会把我们俩一起唤醒。”
+
 ===Original===
-And the people all gathered round her and made a great hubbub, though they were afraid to touch the snake which Hulda still held firmly in her hand. And they made such a din that the old schoolmaster came out of the schoolhouse with his pupils after him.
+But long before the winter had set in, ere yet the last leaf had fallen, there came across the prairie a number of men riding on horses and mules, bringing with them a long wagon. They rode straight to the tree, and foremost among them were the two travellers who had been there before.
 
+“Why do they come? What do they want?” cried the pool uneasily; but the tree feared nothing. The men had spades and pickaxes, and began to dig a deep ditch all round the tree’s roots, and then they dug beneath them, and at last both the pool and the tree saw that they were going to dig it up.
+
+“What are you doing? Why are you trying to wrench up my roots and to move me?” cried the tree; “don’t you know that I shall die if you drag me from my pool which has fed and loved me all my life?” And the pool said, “Oh, what can they want? Why do they take you? The sun will come and dry me up without your shade, and I never, never shall see you again.” But the men heard nothing, and continued to dig at the root of the tree till they had loosened all the earth round it, and then they lifted it and wrapped big cloths round it and put it on their wagon and drove away with it.
+
 ===Chinese===
-人们把她团团围住，闹成一片，却不敢碰那条蛇——胡尔达仍紧紧攥在手里。他们闹出那么大的动静，把老塾师也从学堂里引了出来，学生们跟在后面。
+然而冬天还远未到来，最后一片叶子也尚未落尽，荒野上便驰来一群骑马骑骡的人，还带着一辆长长的马车。他们径直朝树而来，走在最前面的，正是先前到过的那两个旅人。
+
+“他们来做什么？他们想要什么？”池塘不安地喊道；树却什么都不怕。那些人带着铁锹和镐头，围着树根挖起一道深沟，继而又往底下掏去，到后来，池塘和树都明白过来：他们是要把它掘走。
 
+“你们在做什么？为什么要把我的根拔起、要把我搬走？”树喊道，“你们不知道吗？若是把我从池塘身边拖走——它滋养了我一生，也爱了我一生——我是会死的。”池塘则说：“唉，他们能想要什么呢？为什么要把你带走？没有你的荫凉，太阳一来就会把我晒干，我再也、再也见不到你了。”可是那些人什么也没听见，只顾在树根旁挖个不停，直到四周的泥土尽数松动，才把它抬起来，用大幅的布裹住，放上车运走了。
+
 ===Original===
-The people told him there was a poor mad girl who had got a snake, and would not let them take it from her, and he remembered Hulda as the others had done, and shook his head and said sadly, “I fear it is too true. The poor child is really mad, but we cannot wrench the snake from her lest it may turn and bite us. But it is certain that it would not be safe to let her go; so, as the children are all going home now, let us lock her into the schoolhouse here, till we can get something to kill the creature with, and then when the doctor comes, he can see if the poor girl is very bad, and what had better be done with her.”
+Then for the first time the pool looked straight up at the sky without seeing the delicate tracery made by the leaves and twigs against the blue, and it called out to all things near it: “My tree, my tree, where have they taken my tree? When the hot sun comes it will dry me up, if it shines down on me without the shade of my tree.” And so loudly it mourned and lamented that the birds flying past heard it, and at last a swallow paused on the wing, and hovering near its surface, asked why it grieved so bitterly. “They have taken my tree,” cried the pool, “and I don’t know where it is; I cannot move or look to right or left, so I shall never see it again.”
+
+“Ask the moon,” said the swallow. “The moon sees everywhere, and she will tell you. I am flying away to warmer countries, for the winter will soon be here. Goodbye, poor pool.”
 
+At night, when the moon rose, and the pool looked up and saw its beautiful white face, it remembered the swallow’s words, and called out to ask its aid.
+
 ===Chinese===
-人们告诉他，有个可怜的疯姑娘抓着一条蛇，不肯让他们夺走。他像旁人一样认出了胡尔达，摇摇头，难过地说：“只怕是真的。这可怜的孩子真是疯了。可咱们不能硬夺她手里的蛇，免得它回头咬咱们。不过放她走是万万不成的；眼下孩子们正要回家，就把她锁在这学堂里，等找着什么东西把这畜生打死再说。回头大夫来了，让他瞧瞧这可怜的姑娘病得重不重，该怎么发落她。”
+这时，池塘生平第一次直直地仰望天空，却再也看不见枝叶在蓝天上织出的玲珑图案；它向身边的一切呼喊：“我的树，我的树，他们把我的树带到哪里去了？等炎炎烈日来临，若无我的树遮荫，它会把我晒干的。”它哀哀恸哭，声气悲切，连飞过的鸟儿都听见了。终于有一只燕子敛翅停住，在水面上方盘旋，问它为何这样伤心。“他们把我的树带走了，”池塘喊道，“我不知道它在哪里；我不能动，也不能左顾右盼，所以我再也见不到它了。”
+
+“去问月亮吧，”燕子说，“月亮什么都看得见，她会告诉你的。我要飞往温暖的地方去了，冬天很快就要来了。再见吧，可怜的池塘。”
 
+夜里，月亮升起来，池塘仰头望见她那皎洁美丽的脸，想起了燕子的话，便开口求她相助。
+
 ===Original===
-Hulda turned quite white with fear, and cried out that she was not mad, and that the snake should harm no one, but they would not heed her, and pushed her into the schoolhouse, and bolted the doors on her, and there Hulda sat on the floor and cried as if her heart would break.
+“Find me my tree,” it prayed; “you shone through its branches and know it well, and you can see all over the world; look for my tree, and tell me where they have taken it. Perhaps they have torn it in pieces or burnt it up.”
+
+“Nay,” cried the moon, “they have done neither, for I saw it a few hours ago when I shone near it. They have taken it many miles away and it is planted in a big garden, but it has not taken root in the earth, and its foliage is fading. The men who took it prize it heartily, and strangers come from far and near to look at it, because they say it is so rare, and there are only one or two like it in the world.”
 
+On hearing this the pool felt itself swell with pride that the tree should be so much admired; but then it cried in anguish, “And I shall never see it again, for I can never move from here.”
+
 ===Chinese===
-胡尔达吓得面无人色，尖声喊着她没有疯，说那蛇不会伤害任何人；可谁也不听她的，把她推进学堂，闩上了门。胡尔达坐在地上，哭得心都要碎了。
+“替我找回我的树吧，”它祈求道，“你曾照彻它的枝桠，最熟识它；你能望遍整个世界。去找找我的树，告诉我他们把它带到哪里去了。也许他们已把它撕碎，或是烧掉了。”
+
+“不，”月亮喊道，“都没有。几个时辰前我还照在它近旁呢。他们把它带到好几英里之外，栽在一座大花园里，可它没有在泥土里生根，枝叶正日渐凋萎。带走它的人万分珍爱它，远近的陌生人纷纷赶来看它，因为它实在太稀罕，世上这样的树只有一两棵。”
 
+听了这话，池塘觉得自己因骄傲而涨满了——树竟这样受人赞赏；可随即它又痛苦地喊道：“可我再也见不到它了，我永远离不开这里。”
+
 ===Original===
-“Alas!” cried she, “now all hope is gone, and Othmar will be dumb forever. For what good have I carried this snake with me all this way, if now it is to be taken from me and killed?” and her tears fell on the viper as she looked at it in her hand. It was very bright green and yellow, and it kept wrinkling and twisting its skin as she grasped it, and making a loud hissing noise. As her tears were still falling she heard a croak over her head, and saw the raven perched on a window above her, and again her hopes revived.
+“That is nonsense,” cried a little cloud that was sailing near; “I was once in the earth like you. Tomorrow, if the sun shines brightly, he will draw you up into the sky, and you can sail along till you find your tree.”
+
+“Is that true?” cried the pool, and all that night it rested in peace waiting for the sun to rise. Next day there were no clouds, and when the pool saw the sun shining it cried, “Draw me up into the sky, dear Sun, that I may be a little cloud and sail all the world over, till I can find my beloved tree.”
 
 ===Chinese===
-“唉！”她哭道，“如今全完了，奥特玛要一辈子失声了。我把这条蛇带了这一路，若是如今要被人夺去打死，那我图的什么呢？”她望着手中的蛇，泪水滴落在那毒蛇身上。蛇是鲜艳的黄绿色，她攥着它，它一个劲儿地皱皮扭动，发出很响的嘶嘶声。她还在落泪，忽听头顶呱的一声，看见渡鸦栖在她上方的一扇窗上，她的希望又活了过来。
+“那是傻话，”一朵正在近旁飘行的小云朵喊道，“我从前也像你一样待在地上。明天，只要太阳明亮地照耀，他就会把你引上天去，你便可以一路飘游，直到找见你的树。”
 
+“这是真的吗？”池塘喊道。那一夜它安安稳稳地歇着，静候太阳升起。第二天万里无云，池塘见太阳照耀，便喊道：“把我引上天去吧，亲爱的太阳，让我化作一朵小云朵，飘遍整个世界，直到找见我亲爱的树。”
+
 ===Original===
-“Maybe he has come to help me,” she thought, “for I should never have found the little dwarf if it had not been for the raven.” Then as she looked up at the raven sitting in the window, she saw that it was pecking at a piece of rope that hung through the window, and Hulda thought﻿—“Surely if I could climb up to the window, I could scramble through it, and climb down the rope on to the ground. Only if they were to see me, they would catch me again, so I must wait till nightfall when there is no one there.”
+When the sun heard it, he threw down hundreds of tiny golden threads which dropped over the pool, and slowly and gradually it began to change and grow thinner and lighter, and to rise through the air, till at last it had quite left the earth, and where it had lain before, there was nothing but a dry hole, but the pool itself was transformed into a tiny cloud, and was sailing above in the blue sky in the sunshine. There were many other little clouds in the sky, but our little cloud kept apart from them all. It could see far and near over a great space of country, but nowhere could it espy the tree, and again it turned to the sun for help. “Can you see?” it cried. “You who see everywhere, where is my tree?”
+
+“You can’t see it yet,” answered the sun, “for it is away on the other side of the world, but presently the wind will begin to blow and it will blow you till you find it.”
 
 ===Chinese===
-“许是它来帮我的，”她想，“当初要不是这渡鸦，我根本找不到那小矮人。”她抬头望着窗上的渡鸦，看见它正啄着一根从窗口垂下来的绳子。胡尔达想：“要是能爬到那扇窗前，我就能翻出去，顺着绳子落到地上。只是叫他们看见了，会再抓住我的，所以得等到天黑、四下无人的时候。”
+太阳听见了，便抛下千百缕细小的金线，纷纷落在池塘身上。池塘缓缓地变了，越来越轻、越来越薄，袅袅升入空中，直到整个儿离开了地面。它原先躺着的地方，只剩一个干涸的坑洼；而池塘自己，已化作一朵小小的云，正在蓝天里沐着阳光徐徐飘行。天上还有许多别的小云朵，可我们这朵小云朵谁也不挨着。它居高望远，方圆百里的原野尽收眼底，却哪里也望不见那棵树，于是又向太阳求助。“你看得见吗？”它喊道，“你这无所不见的，我的树在哪里？”
 
+“你还看不见它，”太阳答道，“它在世界的另一头呢。不过一会儿风就要刮起来，会一路把你吹到找见它为止。”
+
 ===Original===
-So she sat down again and waited till the sun had set, and she trembled at every noise lest it might be someone coming to seek her, but they left her alone, and no one came. When it was quite dark, and all the village was quiet she went to the window, and tried to climb up to it, but she found that she could not manage to get up on to the windowsill while she held the snake in her hand. Then first she thought she would wind it around her waist, but she remembered how it had tightened around the singing girl and killed her, and for some time she could not think what to do with it. At last she twisted it into a knot, and placed it in her bosom, though she trembled lest it should bite her. And when she placed it in her bosom, she saw the curl of Othmar’s hair that lay there, and she took it and tied up the snake’s jaws with it so that it might not open its mouth. “For Othmar’s hair will not break or give way,” she said; “it is like his heart, it will be true and strong till the end.”
+Then the wind arose, and the cloud sailed along swiftly, looking everywhere as it went for the tree. It could have had a merry time if it had not longed so for its friend. Everywhere was the golden sunlight shining through the bright blue sky, and the other clouds tumbled and danced in the wind and laughed for joy.
+
+“Why do you not come and dance with us?” they cried; “why do you sail on so rapidly?”
 
+“I cannot stay, I am seeking a lost friend,” answered the cloud, and it scudded past them, leaving them to roll over and over, and tumble about, and change their shapes, and divide and separate, and play a thousand pranks.
+
 ===Chinese===
-于是她又坐下来，一直等到太阳落山。她一听见响动就发抖，生怕是来找她的人；可他们由她去了，谁也没来。天全黑了，村子静下来，她走到窗前，想爬上去，却发现手里攥着蛇，没法攀上窗台。她先想把蛇缠在腰上，可想起它怎样缠紧那唱歌的少女、把她勒死，好一阵子想不出怎么处置它。最后她把蛇打了个结，揣进怀里，虽然怕它咬，直打哆嗦。她把它放进怀里时，看见了放在那里的奥特玛那绺鬈发，便取出来捆住蛇的上下颚，叫它张不开嘴。“因为奥特玛的头发不会断、也不会松，”她说，“它就像他的心，到死都忠实、都坚定。”
+于是风起了，云朵疾疾飘行，一路四处寻找那棵树。若不是这样苦苦思念着朋友，它本可以过得快活惬意。处处是金色的阳光穿过明净的蓝天，别的云朵在风里翻滚、跳舞，笑得欢畅。
+
+“你为什么不来和我们一同跳舞？”它们喊道，“你为什么飘得这样急？”
+
+“我停不得，我在寻一位失散的朋友。”云朵答道，从它们身旁掠过，任凭它们翻来滚去、挤作一团，变换着身形，散了又聚，耍着千百样的把戏。
 
 ===Original===
-Then she climbed up on to the window-ledge, and scrambled through the window, and took the piece of rope and let herself down on to the ground outside. And when she lit upon the ground, she heard the raven croaking above her, and her heart leapt for joy, and she began to run as fast as she could to get away from the village lest they might catch her again.
+For many hundred miles the wind blew the little cloud, then it said, “Now I am tired and shall take you no further, but soon the west wind will come and it will take you on; goodbye.” And at once the wind stopped blowing and dropped to rest on the earth; and the cloud stood still in the sky and looked all around.
 
+“I shall never find it,” it sighed. “It will be dead before I come.”
+
+Presently the sun went down and the moon rose, then the west wind began to blow gently and moved the cloud slowly along.
+
 ===Chinese===
-随后她攀上窗沿，翻出窗外，抓着那截绳子溜到外面的地上。她一落地，便听见渡鸦在头顶呱呱地叫，心里欢喜得直跳，拔腿飞跑，尽快离村子远远的，生怕再被他们抓住。
+风把这朵小云朵吹了数百英里，然后说：“我累了，不能再送你了。不过西风就快来，他会接着送你。再会。”话音一落，风便停息，落到地上歇息去了；云朵停在半空，四下张望。
+
+“我再也找不到它了，”它叹道，“不等我到，它就要死了。”
+
+不多时，太阳落了，月亮升起来，随后西风轻轻地吹起，缓缓推着云朵前行。
 
 ===Original===
-When she came again into the open country, she looked for the raven, and saw that it was flying in front of her as before, towards the distant mountains where she knew lay her home. She toiled on, for many days, but by now the summer had nearly passed away, and when she got into the high mountain land, she found that the cold winter had given signs of coming, and the trees were beginning to be bare, and there was a light white frost on the ground. It was far into the night when she arrived in the village, and the villagers were all asleep and their cottages shut. Outside the cottage where Othmar lived grew a big old ivy tree, and on this the raven perched, and underneath it Hulda lay down to wait the dawn and Othmar’s waking. She lay quiet for a bit, but when she saw a faint glimmering of light where the sun was going to rise, she felt she could be still no longer, and she sprang up and called, “Othmar, come down, I am here,” for she dreaded having to tell him before the other villagers that she had failed.
+“Which way should I go, where is it?” entreated the cloud.
 
+“I know; I will take you straight to it,” said the west wind. “The north wind has told me. I blew by the tree today; it was drooping, but when I told it that you had risen to the sky and were seeking it, it revived and tried to lift its branches. They have planted it in a great garden, and there are railings round it and no one may touch it; and there is one gardener who has nothing to do but to attend to it, and people come from far and near to look at it because it is so rare, and they have only found one or two others like it, but it longs to be back in the desert, stooping over you and seeing its face in your water.”
+
 ===Chinese===
-她又来到旷野上，寻那渡鸦，见它照旧在她前面飞，朝着远方的群山——她知道她的家就在那山里。她一路跋涉了许多天；此时夏天已快过尽，走进高山地带时，她发现寒冷的冬天已有来的迹象：树木开始光秃，地面上结了薄薄一层白霜。她回到村里时已是深夜，村民们都睡了，家家门户紧闭。奥特玛住的小屋外长着一棵高大的老常春藤树，渡鸦便落在那上面；胡尔达在树下躺下，等天亮，等奥特玛醒来。她静静躺了一会儿，可一见太阳将要升起的地方泛起微微一线光，她便再也躺不住了，一跃而起，喊道：“奥特玛，下来吧，我在这儿。”因为她怕当着全村人的面告诉他，自己失败了。
+“我该往哪儿走？它在哪里？”云朵恳求道。
+
+“我知道，我带你径直到它那儿去。”西风说，“是北风告诉我的。今天我从树旁吹过，它正蔫蔫地垂着；可我一告诉它你已升上天空、正在寻它，它便振作起来，竭力抬起枝条。他们把它栽在一座大花园里，四周围着栏杆，谁也不许碰它；还有一位园丁，什么别的事都不做，专司照料它。人们从远近各地赶来看它，因为它太稀罕了，世上只又寻得出一两棵同类的树。可它一心只想回到荒野去，俯身向着你的怀抱，在你的水里照见自己的脸。”
 
 ===Original===
-In a few moments the door of the cottage opened and Othmar came out, and ran to greet her, but she kept afar.
+“Make haste, then,” cried the cloud, “lest before I reach it I fall to pieces with joy at the thought of seeing it.”
 
+“How foolish you are!” said the wind. “Why should you give yourself up for a tree? You might dance about in the sky for long yet, and then you might drop into the sea and mix with the waves and rise again with them to the sky, but if you fall about the tree you will go straight into the dark earth, and perhaps you will always remain there, for at the roots of the tree they have made a deep hole and the sun cannot draw you up through the earth under the branches.”
+
+“Then that will be what I long for,” cried the cloud. “For then I can lie in the dark where no one may see me, but I shall be close to my tree, and I can touch its roots and feed them, and when the raindrops fall from its branches they will run down to me and tell me how they look.”
+
 ===Chinese===
-不一刻，小屋的门开了，奥特玛跑出来迎接她，她却远远站住。
+“那就快些吧，”云朵喊道，“只怕还没到它跟前，我一想到就要见着它，欢喜得先碎掉了。”
+
+“你多傻呀！”风说，“何必为一棵树把自己整个儿舍掉呢？你尽可以在天上再舞上许久，然后落进大海，同波浪融为一体，再随它们升回天上。可你若在树旁落下来，就会径直沉进黑暗的泥土里，也许就永远留在那儿了——他们在树根四周挖了一个深洞，太阳没法穿透枝下的泥土再把你引上天去。”
 
+“那正是我所盼望的呀。”云朵喊道，“那样我就能躺在黑暗里，谁也看不见我，却紧贴着我亲爱的树；我能摸到它的根，滋养它们。等雨珠从它枝头落下，它们会顺着泥土流到我身边，告诉我它们看到了什么。”
+
 ===Original===
-“Othmar,” she cried, “I have done you no good, save that I have punished the wicked girl who took your voice. This snake killed her, so she will never sing as you did again. See.” And she held out the snake to him; it was curled round and still tied up with his hair, and as the sun began to shine it glittered brightly.
+“You are foolish,” said the wind again; “but you shall have what you want.”
+
+The wind blew the cloud low down near the earth till it found itself over a big garden, in which there were all sorts of trees and shrubs, and such soft green grass as the cloud had never seen before. And there in the middle of the grass, in a bed of earth to itself, with a railing round it so that no one could injure it, was the tree which the cloud had come so far to seek. Its leaves were falling off, its branches were drooping, and its buds dropped before they opened, and the poor tree looked as if it were dying.
 
+“There is my tree, my tree!” called the cloud. “Blow me down, dear wind, so that I may fall upon it.”
+
 ===Chinese===
-“奥特玛，”她喊道，“我没帮上你的忙，只除了一件事：我惩治了抢走你嗓音的狠毒姑娘。这条蛇把她咬死了，她再也不能像你那样唱了。瞧。”她把蛇递给他看；蛇蜷成一团，仍用他的头发捆着，太阳一开始照耀，它便亮亮地闪光。
+“你真傻。”风又说，“不过，你会如愿的。”
+
+风把云朵吹得低低的，贴近地面，直到它来到一座大花园的上空。园中栽着各式各样的树木灌丛，还有云朵从未见过的那样柔软青翠的草地。草地中央，有一方专属的土床，四周围着栏杆，谁也伤不着它——正是云朵远道而来寻觅的那棵树。它的叶子纷纷凋落，枝条低垂，芽苞未及绽开便掉下了，可怜的树看上去就像要死了。
 
+“我的树在那儿，我的树！”云朵唤道，“把我吹下去吧，亲爱的风，好让我落在它身上。”
+
 ===Original===
-“But I have done you no good, indeed rather harm,” Hulda went on, “for I have made you hope where there was no hope, and you have waited and expected that I should bring you back what you had lost, and I have not done it, and now I shall never hear you say my name ‘Hulda’ again,” and she wept so bitterly that the tears fell from her face, and dropped upon the snake which still she grasped. Othmar held out his hand, and tried to take her hand that he might kiss it, and as he did so, he touched the snake’s long tail, and it began to writhe and twist, and glisten more and more as the sun shone on it. And as he raised her hand to his mouth, Othmar tried to say her name “Hulda” with his poor dumb lips that could make no sound, and he breathed it on the snake, and it seemed as if the snake vibrated with the name, and suddenly it swelled and swelled, and shone still more brightly, and its mouth grew wide and burst Othmar’s hair which had bound it, and widened out till it was not a snake any more, but a curled golden trumpet, curled up as the snake had been, and like that which had been changed into the singing girl who stole Othmar’s voice. “Take it, Othmar, and blow,” cried Hulda, and he put it to his lips and cried “Hulda!” and Hulda heard her name echoing back in a burst of music from all around. At its sound the birds awoke in all the trees, and began their morning chorus, and the village folk ran to their windows to see what the trumpet’s peal had been, and saw Othmar standing with Hulda in his arms, and at their feet the bright trumpet which he had dropped. It lay on the ground, but as Othmar began to speak and to say, “Hulda, Hulda, you have brought it back, you have given me my voice again,” the trumpet broke into many pieces, and with every word crumbled, till there was nothing left but a little heap of shining golden sand, and from under it there glided out a dark green snake with yellow markings, and it slid away into the bushes and disappeared.
+The wind blew the cloud lower and lower, till it almost touched the top branches of the tree. Then it broke and fell in a shower, and crept down through the earth to its roots, and when it felt its drops the tree lifted up its leaves and rejoiced, for it knew that the pool it had loved so had followed it.
+
+“Have you come at last?” it cried. “Then we need never be parted again.”
 
 ===Chinese===
-“可我到底没帮上你的忙，说起来倒像害了你，”胡尔达接着说，“因为我叫你在没有希望的地方生了希望，你一直盼着、等着，等我把你失去的带回来，我却没有做到；如今我再也不会听见你说我的名字‘胡尔达’了。”她哭得那么伤心，泪水从脸上滚落，滴在她仍攥着的那条蛇身上。奥特玛伸出手，想拉过她的手来吻一吻；他这样做时，碰到了蛇的长尾巴，蛇便扭动、绞转起来，阳光照在上面，越闪越亮。他把她的手举到唇边，奥特玛用他那发不出声音的可怜的哑唇，竭力想说她的名字“胡尔达”，他把这名字呵在蛇身上；那蛇仿佛随着这名字颤动起来，忽然膨胀、膨胀，闪出更亮的光，嘴越张越大，绷断了捆着它的奥特玛的头发，越张越宽，直到不再是一条蛇，而是一支蜷曲的金号角，蜷成蛇原先盘着的模样，正像先前变成偷嗓少女的那一支。“拿起来，奥特玛，吹吧！”胡尔达喊道。他把它举到唇上，喊出一声“胡尔达！”胡尔达听见自己的名字化作一片乐音，从四面八方回响而来。这声音一响，四下树里的鸟儿都醒了，开始它们的晨曲；村民们奔到窗前，看那号角声是打哪里来的，只见奥特玛把胡尔达搂在怀里，脚边躺着他掉落的亮闪闪的号角。号角躺在地上；当奥特玛开口说起话来——“胡尔达，胡尔达，你把它带回来了，你把我的嗓音还给我了”——号角便碎成许多片，每说一个字便碎一层，直到什么都不剩，只留下一小堆闪亮的金沙；金沙底下滑出一条带黄斑的深绿蛇，钻进灌木丛，不见了。
+风把云朵越吹越低，低得几乎碰着树的顶枝。云朵终于碎裂，化作一阵骤雨落下，渗过泥土，淌到树根旁。树一觉出这些水滴，便扬起叶子，欣喜万分——它知道，它深爱着的池塘，一路追随它来了。
 
+“你终于来了？”它喊道，“那我们再也不必分离了。”
+
 ===Original===
-Then all the villagers rejoiced, and Hulda wept with happiness. And Othmar married Hulda, and his voice never left him again; but when long years after folk would tell him his voice was sweet and far more beautiful than the birds, he would say, “But it is not really my voice, it is my wife’s, Hulda’s, for I should have been dumb forever if she had not sought it and brought it back to me.”
+In the morning when the gardeners came they found the tree looking quite fresh and well, and its leaves quite green and crisp. “The cool wind last night revived it,” they said, “and it looks as if it had rained too in the night, for round here the earth is quite damp.” But they did not know that under the earth at the tree’s roots lay the pool, and that that was what had saved the tree.
 
+And there it lies to this day, hidden away in the darkness where no one can see it, but the tree feels it with its roots, and blooms in splendour, and people come from far and near to admire it.
+
 ===Chinese===
-于是全村人都欢喜起来，胡尔达喜极而泣。奥特玛娶了胡尔达，他的嗓音再没有离开过他；可许多年后，每当有人夸他嗓音甜美、远胜过鸟儿，他总说：“这其实不是我的嗓音，是我妻子的，是胡尔达的；若不是她去寻了来、带了回来，我本要一辈子失声的。”
+清晨，园丁们来了，见树容光焕发、精神抖擞，叶子青翠饱满。“昨夜凉风使它缓过来了，”他们说，“夜里像是还下过雨，这一带的泥土都挺湿润的。”可他们不知道，树的根下、泥土深处，躺着的是池塘——救了这棵树的，正是它。
+
+它至今仍躺在那里，藏在那无人得见的黑暗里；而树用根须感受着它，开得繁花似锦、光华璀璨，人们从远近各地赶来，赞叹不已。
 
 ## Nanina’s Sheep / 纳尼娜的羊
 
@@ -1686,6 +2137,1085 @@ Then the potter’s wife showed her husband the gipsy boy, and told him of her p
 ===Chinese===
 随后，陶工之妻把吉普赛少年指给丈夫看，讲了她对他母亲的许诺，讲了他为她做的一切，求丈夫答应让她把他留在身边。陶工答应了，还说等他长大成人，要把自己的一身手艺教给他，把他调教成一个和自己一样的陶工。于是他们全都快快活活地生活在一起。吉普赛少年学会了做杯做碗，做得十分灵巧；只是他做的杯杯碗碗，再也不带什么咒，谁喝了也不会受害了。
 
+## The Story of a Cat / 一只猫的故事
+
+===Original===
+Once there lived an old gentleman who was a very rich old gentleman, and able to buy nearly everything he wanted. He had earned all his wealth for himself by trading in a big city, and now he had grown so fond of money that he loved it better than anything else in the world, and thought of nothing except how he could save it up and make more. But he never seemed to have time to enjoy himself with all that he had earned, and he was very angry if he was asked to give money to others. He lived in a handsome house all alone, and he had a very good cook who cooked him a sumptuous dinner every day, but he rarely asked anyone to share it with him, though he loved eating and drinking, and always had the best of wine and food. His cook and his other servants knew that he was greedy and hard, and cared for nobody, and though they served him well because he paid them, they none of them loved him.
+
+===Chinese===
+从前有一位老绅士（old gentleman），是个非常有钱的老绅士，差不多想要什么就能买什么。他的全部家财都是自己在大城市里做买卖挣来的，如今他爱钱爱得入了迷，爱它胜过世上的一切，满脑子只想着怎么把钱攒起来、再多赚一些。可是他挣下这许多钱财，却仿佛从没有工夫享用；若有人求他施舍钱财，他便要发好大的脾气。他独自住在一所漂亮的宅子里，雇了一位手艺极好的厨娘，天天给他做丰盛的晚餐，却难得请谁来同他共享，尽管他贪吃贪喝，桌上永远是最好的酒菜。厨娘和别的仆人都知道他既贪婪又刻薄，心里没有别人；他们看在工钱的份上把他伺候得妥妥帖帖，却没有一个爱戴他。
+
+===Original===
+It was one Christmas, and the snow lay thick upon the ground, and the wind howled so fiercely that the old gentleman was very glad he was not obliged to go out into the street, but could sit in his comfortable armchair by the fire and keep warm.
+
+===Chinese===
+有一年圣诞节，地上的积雪厚厚的，风声呼啸得那么凄厉，老绅士暗自庆幸自己不必上街，可以坐在炉火边舒舒服服的扶手椅里取暖。
+
+===Original===
+“It really is terrible weather,” he said to himself, “terrible weather;” and he went to the window and looked out into the street, where all the pavements were inches deep in snow. “I am very glad that I need not go out at all, but can sit here and keep warm for today, that is the great thing, and I shall have some ado to keep out the cold even here with the fire.”
+
+===Chinese===
+“这天气真是可怕，”他自言自语道，“真是可怕。”他走到窗前，朝街上望去，人行道上的积雪已有好几寸厚。“我真高兴今天压根儿不用出门，可以坐在这儿暖暖和和的，这才是顶要紧的。就算守着炉火，待在这屋里也还得费些功夫才挡得住寒气呢。”
+
+===Original===
+He was leaving the window, when there came up in the street outside an old man, whose clothes hung in rags about him, and who looked half frozen. He was about the same age as the old gentleman inside the window, and the same height, and had grey, curly hair, like his, and if they had been dressed alike anyone would have taken them for two brothers.
+
+===Chinese===
+他正要离开窗口，街上走来一个老头儿，衣衫褴褛地挂在身上，看上去都快冻僵了。他的年纪同窗内的老绅士相仿，个头一般高，也同他一样长着灰色的鬈发；两人若是穿一样的衣裳，谁都会把他们当成一对兄弟。
+
+===Original===
+“Oh, really,” said the old gentleman irritably, “this is most annoying. The parish ought to take up these sort of people, and prevent their wandering about the streets and molesting honest folk,” for the poor old man had taken off his hat, and began to beg.
+
+===Chinese===
+“哎呀，真是的，”老绅士恼火地说，“讨厌透了。教区就该把这类人收容起来，别让他们在街上晃荡，搅扰正经人。”原来那可怜的老头儿已经摘下帽子，开始乞讨了。
+
+===Original===
+“It is Christmas Day,” he said, and though he did not speak very loud, the old gentleman could hear every word he said quite plainly through the window. “It is Christmas Day, and you will have your dinner here in your warm room. Of your charity give me a silver shilling that I may go into an eating-shop, and have a dinner too.”
+
+===Chinese===
+“今天是圣诞节，”他说。他的声音并不很响，可老绅士隔着窗子，把他的话字字听得清清楚楚。“今天是圣诞节，您将在暖暖和和的屋里用晚餐。发发善心，赏我一枚银先令（shilling）吧，好让我进一家小饭铺，也吃上一顿晚餐。”
+
+===Original===
+“A silver shilling!” cried the old gentleman, “I never heard of such a thing! Monstrous! Go away, I never give to beggars, and you must have done something very wicked to become so poor.”
+
+===Chinese===
+“一枚银先令！”老绅士嚷道，“我从没听说过这种事！岂有此理！走开，我从不施舍乞丐，你落到这般穷酸地步，必定是造了什么大孽。”
+
+===Original===
+But still the old man stood there, though the snow was falling on his shoulders, and on his bare head. “Then give me a copper,” he said; “just one penny, that today I may not starve.”
+
+===Chinese===
+可那老头儿仍旧站在那里，任雪花落在他肩头，落在他光着的头顶。“那就给我一枚铜子儿吧，”他说，“只要一便士（penny），叫我今天不至于挨饿。”
+
+===Original===
+“Certainly not,” cried the old gentleman; “I tell you I never give to beggars at all.” But the old man did not move.
+
+===Chinese===
+“断然不行，”老绅士喊道，“我跟你说过了，我从来不施舍乞丐。”可老头儿动也不动。
+
+===Original===
+“Then,” he said, “give me some of the broken victuals from your table, that I may creep into a doorway and eat a Christmas dinner there.”
+
+===Chinese===
+“那么，”他说，“就给我一点您桌上的残羹剩饭吧，我好躲进一处门洞，在那里也算吃上一顿圣诞晚餐。”
+
+===Original===
+“I will give you nothing,” cried the old gentleman, stamping his foot. “Go away. Go away at once, or I shall send for the policeman to take you away.”
+
+===Chinese===
+“我什么也不会给你，”老绅士跺着脚喊道，“走开！马上走开！不然我叫警察来把你抓走。”
+
+===Original===
+The old beggar-man put on his hat and turned quietly away, but what the old gentleman thought was very odd was, that instead of seeming distressed he was laughing merrily, and then he looked back at the window, and called out some words, but they were in a foreign tongue, and the old gentleman could not understand them. So he returned to his comfortable armchair by the fire, still murmuring angrily that beggars ought not to be allowed to be in the streets.
+
+===Chinese===
+老乞丐（beggar-man）戴上帽子，静静地转身走了。可有一件事老绅士觉得好生古怪：这老头儿非但没有愁苦之色，反而畅快地笑着，随后还回头望着窗子，大声喊了几句话——那是一种外国话，老绅士听不明白。于是他回到炉边舒适的扶手椅里，嘴里还气鼓鼓地咕哝着，说街上实在不该放任这些乞丐出没。
+
+===Original===
+Next morning the snow fell more thickly than ever, and the streets were almost impassable, but it did not trouble the old gentleman, for he knew he need not go out and get wet or cold. But in the morning when he came down to breakfast, to his great surprise there was a cat on the hearthrug in front of the fire, looking into it, and blinking lazily. Now the old gentleman had never had any animal in his house before, and he at once went to it and said “Shoo-shoo!” and tried to turn it out. But the cat did not move, and when the old gentleman looked at it nearer, he could not help admiring it very much. It was a very large cat, grey and black, and had extremely long soft hair, and a thick soft ruff round its neck. Moreover, it looked very well fed and cared for, and as if it had always lived in comfortable places. Somehow it seemed to the old gentleman to suit the room and the rug and the fire, and to make the whole place look more prosperous and cosy even than it had done before.
+
+===Chinese===
+第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
+
+===Original===
+“A fine creature! a very handsome cat!” he said to himself; “I should really think that a reward would be offered for such an animal, as it has evidently been well looked after and fed, so it would be a pity to turn it away in a hurry.”
+
+===Chinese===
+“好家伙！真是只漂亮的猫！”他自言自语道，“这么一只分明被人精心喂养照料的猫，想来总会有人悬赏寻它吧，急匆匆把它赶走可就可惜了。”
+
+===Original===
+One thing struck him as very funny about the cat, and that was that though the ground was deep in snow and slush outside, the cat was quite dry, and its fur looked as if it had just been combed and brushed. The old gentleman called to his cook and asked if she knew how the cat had come in, but she declared she had not seen it before, and said she believed it must have come down the chimney as all the doors and windows had been shut and bolted. However, there it was, and when his own breakfast was finished the old gentleman gave it a large saucer of milk, which it lapped up not greedily or in a hurry, but as if it were quite used to good food and had had plenty of it always.
+
+===Chinese===
+有一件事他觉得好生奇怪：外面满地是深深的积雪和泥雪水，这猫却浑身干干的，那身毛就像刚刚梳刷过一样。老绅士唤来厨娘，问她可知道这猫是怎么进来的，厨娘一口咬定从前没见过它，还说门窗全都关得严严实实、上了闩，她琢磨这猫准是从烟囱里下来的。可不管怎么说，猫就在这儿。老绅士自己用过早餐，便给它一大碟牛奶。它舔得不慌不忙，也不贪馋，仿佛向来吃惯了好的，从来不曾短缺过。
+
+===Original===
+“It really is a very handsome animal, and most uncommon,” said the old gentleman, “I shall keep it awhile and look out for the reward;” but though he looked at all the notices in the street and in the newspapers, the old gentleman could see no notice about a reward being offered for a grey and black cat, so it stayed on with him from day to day.
+
+===Chinese===
+“这真是个漂亮家伙，极其少见，”老绅士说，“我且把它留下些时日，留意着悬赏的告示。”可他把街上的告示和报纸都看遍了，也没见哪处悬赏寻找一只灰黑色的猫，于是这猫便一天一天在他家住了下来。
+
+===Original===
+Every day the cat seemed to his master to grow handsomer and handsomer. The old gentleman never loved anything but himself, but he began to take a sort of interest in the strange cat, and to wonder what sort it was﻿—if it was a Persian or a Siamese, or some curious new sort of which he had never heard. He liked the sound of its lazy contented purring after its food, which seemed to speak of nothing but comfort and affluence. So the cat remained on till nearly a year had passed away.
+
+===Chinese===
+在主人眼里，这猫一天比一天俊俏。老绅士平生除了自己谁也不爱，如今却对这只怪猫生出几分兴趣，琢磨它究竟是哪个品种——是波斯猫（Persian），还是暹罗猫（Siamese），或是他闻所未闻的什么新奇品种。他爱听它饭后那懒洋洋、心满意足的呼噜声，那声音仿佛句句说的都是安逸与富足。就这样，这猫一直住了下去，不知不觉将近一年过去了。
+
+===Original===
+It was not very long before Christmas that an acquaintance of the old gentleman’s came to his rooms on business. He knew a great deal about all sorts of animals and loved them for their own sakes, but of course he had never talked to the old gentleman about them, because he knew he did not love anything. But when he saw the grey cat, he said at once﻿—
+
+===Chinese===
+圣诞节前不久，老绅士的一位熟人因事登门。此人对各种动物都极有见识，真心喜爱它们本身，不过他从不与老绅士谈论动物，因为他知道老绅士什么都不爱。可他一见这只灰猫，立刻便说——
+
+===Original===
+“Do you know that this is a very valuable creature, and I should think would be worth a great deal?”
+
+===Chinese===
+“您可知道这是只极名贵的家伙？依我看，它能值一大笔钱呢。”
+
+===Original===
+At these words the old gentleman’s heart beat high. Here, he thought, would be a piece of great luck if a stray cat could make him richer than he was before.
+
+===Chinese===
+这话听得老绅士心怦怦直跳。他想，一只野猫若能叫他比先前更有钱，那可真是天大的好运。
+
+===Original===
+“Why, who would want to buy it?” he said. “I don’t know anybody who would be so foolish as to give any money for a cat which is of no use in life except to catch mice, when you can so easily get one for nothing.”
+
+===Chinese===
+“嗬，谁肯买它？”他说，“猫这种东西，除了捉老鼠别无用处，白捡也容易得很，我可不知道谁会傻到肯为它掏钱。”
+
+===Original===
+“Ah, but many people are very fond of cats, and would give much for rare sorts like this. If you want to sell it, the right thing would be to send it to the Cat Show, and there you would most likely take a prize for it, and then someone would be sure to buy it, and, it may be, would give a great deal. I don’t know what kind it is, or where it comes from, for I have never seen one the least like it, but for that reason it is very sure to be valuable.”
+
+===Chinese===
+“啊，可爱猫的人多着呢，遇上这样的稀罕品种，肯出大价钱的尽有。您若想卖它，正路子就是送它去猫展（Cat Show），十有八九能得个奖，然后保管有人来买，说不定还肯出好大一笔钱。我不晓得它是什么品种，从哪里来，因为我从没见过有哪只猫跟它有一丝相像——可正因为这样，它必定非常值钱。”
+
+===Original===
+Upon this the old gentleman almost laughed with joy.
+
+===Chinese===
+老绅士听了，欢喜得几乎笑出声来。
+
+===Original===
+“Where is the Cat Show?” he asked; “and when is it to be held?”
+
+===Chinese===
+“猫展在哪儿？”他问，“什么时候举办？”
+
+===Original===
+“There will be a Cat Show in this city quite soon,” said his acquaintance; “and it will be a particularly good one, for the new Princess is quite crazy about cats, and she is coming to it, and it is said that she doesn’t mind what she gives for a cat if she sees one she likes.”
+
+===Chinese===
+“本城很快就要办一场猫展，”熟人说，“而且场面会特别好，因为新来的公主爱猫爱得入迷，她要亲自来看呢。据说只要让她瞧上一只中意的猫，出多大价钱她都不在乎。”
+
+===Original===
+So then he told the old gentleman how he should send his name and the cat’s name to the people who managed the show, and where it was to be held, and went away, leaving the old gentleman well pleased, but to himself he laughed and said, “I don’t think that old man thinks of anything on earth but making money. How pleased he was at the idea of selling that beautiful cat if he could get something for it!”
+
+===Chinese===
+接着他告诉老绅士，该怎样把他的姓名和猫的名字报给主办猫展的人，又告诉了他举办的地点，然后便告辞了，留下老绅士满心欢喜。那位熟人独自暗笑道：“我看这老头儿除了赚钱，世上什么都不想。一听说能把那只漂亮猫卖个好价钱，瞧把他乐的！”
+
+===Original===
+When he had gone, the grey puss came and rubbed itself about his master’s legs, and looked up in his face as though it had understood the conversation, and did not like the idea of being sent to the show. But the old gentleman was delighted, and sat by the fire and mused on what he was likely to get for the cat, and wondered if it would not take a prize.
+
+===Chinese===
+熟人走后，灰猫儿便走过来，在主人的腿边蹭来蹭去，仰起脸望着他，仿佛方才的话它全听懂了，很不乐意被送去参加猫展。可老绅士正得意呢，坐在炉边盘算着这猫能给自己换回多少钱，寻思它说不定还能得个奖。
+
+===Original===
+“I shall be sorry to have to send it away,” he said; “still, if I could get a good round sum of money it would be a real sin not to take it, so you will have to go, puss; and it really was extraordinary good luck for me that you ever came here.”
+
+===Chinese===
+“把你送走，我还会舍不得呢，”他说，“不过，要是真能换来满满一大笔钱，不拿才是真正的罪过。所以你只好去一趟了，猫儿。你能上我这儿来，实在是我的天大运气。”
+
+===Original===
+The days passed, and Christmas Day came, and again the snow fell, and the ground was white. The wind whistled and blew, and on Christmas morning the old gentleman stood and looked out of the window at the falling snow and rain, and the grey cat stood beside him, and rubbed itself against his hand. He rather liked stroking it, it was so soft and comfortable, and when he touched the long hair he always thought of how much money he should get for it.
+
+===Chinese===
+日子一天天过去，圣诞节到了，又下起雪来，大地一片白。风呼呼地刮着。圣诞日早晨，老绅士站在窗前，望着外面纷落的雨雪，灰猫站在他身旁，在他手上蹭着。他颇喜欢抚弄它，那毛那么柔软熨帖；可每回手碰到那身长毛，他想起的总是它能给自己换多少钱。
+
+===Original===
+This morning he saw no old beggar-man outside the window, and he said to himself: “I really think they manage better with the beggars than they used to, and are clearing them from the town.”
+
+===Chinese===
+这天早晨，他没在窗外看见老乞丐，便自言自语道：“我看如今对乞丐的管束倒是比往年像样了，正把他们从城里清出去呢。”
+
+===Original===
+But just as he was leaving the window he heard something scratching outside, and there crawled on to the windowsill another cat. It was a very different creature to the grey cat on the rug. It was a poor, thin, wretched-looking animal, with ribs sticking through its fur, and it mewed in the most pathetic manner, and beat itself against the pane. When it saw it, the handsome grey puss was very much excited, and ran to and fro, and purred loudly.
+
+===Chinese===
+可他正要离开窗口，忽听得外面有什么东西在抓挠，只见另一只猫爬上了窗台。它同地毯上的灰猫儿全然是两路货色：一个可怜巴巴、瘦骨嶙峋、一脸苦相，肋骨根根凸出毛外，叫声凄惨已极，一下一下往窗玻璃上扑。那俊俏的灰猫儿一见它，登时激动起来，跑来跑去，呼噜呼噜叫得响亮。
+
+===Original===
+“Oh you disgraceful-looking beast!” said the old gentleman angrily; “go away, this is not the place for an animal like you. There is nothing here for stray cats. And you look as if you had not eaten anything for months. How different to my puss here!” and he tapped against the window to drive it away. But still it would not go, and the old gentleman felt very indignant, for the sound of its mewing was terrible. So he opened the window, and though he did not like to touch the miserable animal, he took it up and hurled it away into the snow, and it trotted away, and in the deep snow he could not see the way it went.
+
+===Chinese===
+“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有野猫的好处。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
+
+===Original===
+But that evening, after he had had his Christmas dinner, as he sat by the fire with the grey puss on the hearthrug beside him, he heard again the noise outside the window, and then he heard the stray cat crying and mewing to be let in, and again the grey and black cat became very much excited, and dashed about the room, and jumped at the window as if it wanted to open it.
+
+===Chinese===
+可那天晚上，他用过圣诞晚餐，坐在炉边，灰猫儿卧在身旁的炉前地毯上，忽又听得窗外响动，接着便听见那只野猫哭叫着、喵喵哀鸣着要进来。那灰黑色的猫儿又激动起来，满屋乱窜，朝窗户扑跳，仿佛想自己把窗子打开。
+
+===Original===
+“I shall really be quite glad when I have sold you at the Cat Show,” said the old gentleman, “if I am going to have all sorts of stray cats worrying here,” and for the second time he opened the window, and seized the trembling, half-starved creature, and this time he threw it with all his might as hard as he could throw. “And now there is an end of you, I hope,” he said as he heard it fall with a dull thud, and settled himself again in his armchair, and the grey puss returned to the hearthrug, but it did not purr or rub itself against its master.
+
+===Chinese===
+“早知道要有各色野猫上这儿来纠缠，等你一进猫展卖掉，我还真求之不得呢。”老绅士说着，第二次打开窗子，一把抓住那浑身发抖、饿得半死的畜生，这一回他用尽全身力气，掼得远远的。“这下你可完了，但愿如此。”他说。他听得那猫闷闷地一声跌落，便重新在扶手椅里坐定。灰猫儿回到炉前地毯上，却不呼噜了，也不再到主人身上来蹭。
+
+===Original===
+Next morning when he came down to breakfast, the old gentleman poured out a saucer of milk for his cat as usual. “You must be well fed if you are going to be shown at the show,” he said, “and I must not mind a little extra expense to make you look well. It will all be paid back, so this morning you shall have some fish as well as your milk.” Then he put the saucer of milk down by the cat, but it never touched it, but sat and looked at the fire with its tail curled round it.
+
+===Chinese===
+第二天早晨下楼用早餐时，老绅士照例给他的猫倒了一碟牛奶。“要去参展，就得喂得饱饱的，”他说，“为着把你打扮体面，多破费一点我也不能心疼。这些将来都会连本带利回来的，所以今早除了牛奶，再给你添点鱼。”他把牛奶碟放到猫跟前，可它碰也不碰，只是蹲坐着望炉火，尾巴拢拢地盘在身边。
+
+===Original===
+“Oh, well, if you have had so much already that you don’t want it, you can take it when you do,” so he went away to his work and left the saucer of milk by the fire. But when he came back in the evening there was the saucer of milk and the piece of fish, and the grey cat had not touched them. “This is rather odd,” said the old gentleman; “however, I suppose cook has been feeding you.”
+
+===Chinese===
+“哦，好吧，你要是先前吃得太多不想吃，想吃了再吃也不迟。”于是他自去忙他的营生，把那碟牛奶留在炉边。可傍晚回来，牛奶和鱼还原样摆着，灰猫一口也没动。“这就有点怪了，”老绅士说，“不过，我猜是厨娘私下喂过你了。”
+
+===Original===
+Next morning it was just the same. When he poured out the milk the cat wouldn’t lap it, but sat and looked at the fire. The old gentleman felt a little anxious, for he fancied that the animal’s fur did not look so bright as usual, and when in the evening and the next day and the next, it would not lap its milk, or even smell the nice pieces of fish he gave it, he was really uncomfortable. “The creature is getting ill,” he said, “and this is most provoking. What will be the use of my having kept it for a year, if now I cannot show it?” He scolded his cook for having given it unwholesome food, but the cook swore it had had nothing. Anyhow it was growing terribly thin, and all day long it sat in front of the fire with its tail hanging down, not curled up neatly round it, and its coat looked dull and began to come out in big tufts of hair.
+
+===Chinese===
+第二天早晨还是老样子。他倒上牛奶，猫不肯舔，只是蹲坐着望炉火。老绅士有点着慌了，他觉得这畜生的毛色瞧上去不及往日光亮。到了晚上、第二天、第三天，它还是不肯舔牛奶，连他给的好鱼闻也不闻，他心里当真不安起来。“这畜生病了，”他说，“真是气死人。我养了它整整一年，到头来若是不能参展，那不全白费了？”他骂厨娘准是给它吃了不干净的东西，厨娘赌咒发誓说它什么也没吃过。反正它是眼见着瘦下去，整日蹲在炉火前，尾巴耷拉着，不再整整齐齐盘在身边；一身毛暗淡无光，还开始一绺一绺大片脱落。
+
+===Original===
+“Now really I shall have to do something,” said the old gentleman, “it is enough to make anyone angry! No one would believe that this could be a prize cat. It looks almost as wretched as that stray beast that came to the window on Christmas Day.” So he went to a cat and dog doctor, who lived near, and asked him to come in and see a very beautiful cat which had nothing the matter with it, but which refused to eat its food. The cat’s doctor came and looked at the cat, and then looked very grave, and shook his head, and looked at it again.
+
+===Chinese===
+“这下子真得想个法子了，”老绅士说，“这叫谁能不冒火！谁还能相信这是只得奖的猫。它瞧上去简直同圣诞节那天爬上窗台的野东西一样可怜了。”于是他去请附近一位猫狗医生，求他进来看看一只非常漂亮的猫——什么毛病也没有，就是不肯吃东西。医生来了，看了看猫，脸色登时凝重起来，摇了摇头，又端详了一回。
+
+===Original===
+“I don’t know what sort of cat it is,” he said, “for I never saw any other like it, but it is a very handsome beast, and must be very valuable. Well, I will leave you some physic for it, and I hope you may be able to pull it round, but with these foreign cats you never know what ails them, and they are hard to cure.”
+
+===Chinese===
+“我不知道这是哪个品种的猫，”他说，“我从没见过第二只像它的。它是只漂亮畜生，必定十分名贵。好吧，我给它留下些药，但愿您能把它调理过来。只是这些外洋猫，您永远猜不透它们病在哪里，难治得很。”
+
+===Original===
+Now the day was close at hand when the cat should have been sent to the show, and the old gentleman was getting more and more uneasy, for the grey cat lay upon the rug all day and never moved, and its ribs could almost be seen through its side, so thin had it grown. And oddly enough the old gentleman, who had never cared for anyone or anything in his life except himself, began to feel very unhappy, not only because of not getting the money, but because he did not like to think of losing the cat itself. He sent for his friend who had first told him about the Cat Show, and asked his advice, but his friend could not tell him what to do with it.
+
+===Chinese===
+眼看送猫去参展的日子就要到了，老绅士越来越坐立不安：灰猫整日趴在地毯上不动弹，瘦得肋骨几乎要从身侧透出来。说来也怪，这位一辈子除了自己谁也不放在心上的老绅士，竟觉得十分愁闷——不光是因为到手的钱要飞了，还因为他一想到要失去这只猫本身，心里就难受。他派人请来最先告诉他猫展消息的那位朋友讨主意，可朋友也说不出该拿它怎么办。
+
+===Original===
+“Well, well,” he said, “this is a bad business, for I have told everyone that you are going to exhibit a most extraordinarily beautiful cat, and now this poor creature is really fit for nothing but the knacker’s yard. I think, maybe, some naturalist would give you a good price for its skin, as it is so very uncommon, and if I were you I should kill it at once, for if it dies a natural death its skin won’t be worth a brass farthing.” At these words the grey cat lifted its head, and looked straight into the old gentleman’s face, as if it could understand, and for the first time for many a long year, the old gentleman felt a feeling of pity in his heart, and was angry with his friend for his suggestion.
+
+===Chinese===
+“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只能美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
+
+===Original===
+“I won’t have it killed,” he cried; “why, I declare, though it does seem absurd, I have lived with this creature for a year, and I feel as if it were my friend, and if it would only get well and sit up on the hearthrug, I shouldn’t mind about the money one bit!”
+
+===Chinese===
+“我不许宰它，”他喊道，“说真的，虽然听着荒唐，这畜生同我作伴一年了，我觉得它就像我的朋友。只要它能好起来，重新蹲上炉前的地毯，那点钱我一点儿也不放在心上了！”
+
+===Original===
+At this his friend was greatly astonished, and went away wondering, while the old gentleman sat by the fire and watched the cat lying panting on the rug.
+
+===Chinese===
+朋友听了大为惊愕，纳闷地走了。老绅士坐在炉边，望着那猫喘息着躺在地毯上。
+
+===Original===
+“Poor pussy, poor old pussy!” he said, “it is a pity that you can’t speak and tell me what you want. I am sure I would give it to you.” Just as he spoke there came a noise outside, and he heard a mewing, and looking through the window he saw the same thin ugly brown cat that had come there last Christmas, and it looked as thin and wretched as ever. When she heard the sound the grey cat stood up on her tottering feet and tried to walk to the window. This time the old gentleman did not drive it away, but looked at it, and almost felt sorry for it; it looked almost as thin and ill as his own grey puss.
+
+===Chinese===
+“可怜的猫儿，可怜的老猫儿！”他说，“可惜你不会说话，不能告诉我你要什么。只要你说出来，我准会给你。”话音未落，外面传来响动，他听见一声喵叫，往窗外一望，看见的正是去年圣诞节来过的那只又瘦又丑的褐猫，还是那样瘦骨伶仃、一副苦相。灰猫一听这声音，颤巍巍地站起身，挣扎着要往窗前走。这一回老绅士没有赶它，只是望着它，心里几乎生出怜意——它瞧上去几乎同他自己的灰猫儿一样瘦弱病态。
+
+===Original===
+“You are an ugly brute,” he said, “and I don’t want you always hanging about; still, maybe you would be none the worse for a little milk now, and it might make you look better.” So he opened the window a little, and then he shut it and then he opened it again, and this time the brown cat crawled into the room, and went straight to the hearthrug to the grey puss. There was a big saucer of milk on the hearthrug, and the brown cat began to lap it at once, and the old gentleman never stopped it.
+
+===Chinese===
+“你是个丑东西，”他说，“我也不愿你老在这儿转悠；不过，这会儿喝点牛奶对你许有好处，兴许能让你体面些。”于是他先把窗子开了一条缝，又关上，再打开；这一回，褐猫爬进屋来，径直走向炉前地毯上的灰猫儿。地毯上摆着一大碟牛奶，褐猫立刻舔了起来，老绅士也没有拦它。
+
+===Original===
+He thought as he watched it, that it grew fatter under his eyes as it drank, and when the saucer was empty he took a jug and gave it some more. “I really am an old fool,” he said; “that is a whole pennorth of milk.” No sooner had he poured out the fresh milk than the grey cat raised itself, and sitting down by the saucer began to lap it as well, as if it were quite well. The old gentleman stared with surprise. “Well, this is the queerest thing,” he said. So he took some fish and gave it to the strange cat, and then, when he offered some to his own puss, it ate it as if there was nothing the matter. “This is most remarkable,” said the old gentleman; “perhaps it was the company of a creature of its own sort that my cat needed, after all.” And the grey cat purred and began to rub itself against his legs.
+
+===Chinese===
+他看着它喝，只觉得它在自己眼皮底下喝得渐渐丰润起来。碟子空了，他便拎起奶罐又给它添了些。“我真是个老糊涂，”他说，“这可是整整一便士的牛奶啊。”新奶刚一倒上，灰猫便撑起身子，挨着碟子坐下，也舔了起来，仿佛全然无恙。老绅士看得目瞪口呆。“嗬，这可真是天下奇事。”他说。于是他取了些鱼给那只怪猫，再把鱼递到自家猫儿面前时，它也吃了，吃得像没病没灾一样。“这真是不可思议，”老绅士说，“或许我这猫缺的，到底还是个同类的伴儿。”灰猫呼噜呼噜叫着，又在他的腿边蹭了起来。
+
+===Original===
+So for the next few days the two cats lay together on the hearthrug, and though it was too late to send the grey cat to the show, the old gentleman never thought about it, so pleased was he that it had got well again.
+
+===Chinese===
+此后几天，两只猫一同卧在炉前地毯上。虽说送灰猫去参展已经来不及了，老绅士却压根儿不再想这件事——它重新好了起来，他就欢喜成这样。
+
+===Original===
+But seven nights after the stray cat had come in from outside, as the old gentleman lay asleep in bed at night, he felt something rub itself against his face, and heard his cat purring softly, as though it wanted to say “goodbye.” “Be quiet, puss, and lie still till the morning,” he said. But when he came down to have his breakfast in the morning, there sat the brown tabby, looking fat and comfortable by the fire, but the grey cat was not there, and though they looked for it everywhere, no one could find it, though all the windows and doors had been shut, so they could not think how it could have got away. The old gentleman was very unhappy about it, but he looked at the strange cat on his hearth and said, “it would be unkind now to send this poor thing away, so it may as well stay here.”
+
+===Chinese===
+可就在那只野猫进屋后的第七个夜里，老绅士夜里睡得正沉，觉得有什么东西在脸上蹭了蹭，听见他的猫轻轻地呼噜着，仿佛想说一声“再见”。“安静些，猫儿，乖乖躺到天亮吧。”他说。可早晨下楼用早餐时，炉火边坐着的却是那只褐色虎斑猫，吃得胖胖的、舒舒服服，灰猫却不见了。他们四处寻找，谁也没找着；门窗全都关得严严实实，谁也想不出它是怎么走的。老绅士为此闷闷不乐，可他望着炉边那只怪猫，说道：“这会儿再把这可怜的东西赶走，就太狠心了，它不如就留下吧。”
+
+===Original===
+When she heard him speaking of its being unkind, his old cook burst out laughing. “Perhaps,” she said, “ ’twas a fairy cat, as it could get away through bolts and locks, and nothing but a fairy could have taught my master to think of a thing being unkind or not. I only hope that now he’ll think of someone in this world besides himself and his money.” And sure enough from that time the old gentleman began to forget about his money, and to care for the people about him, and it was all the doing of the strange cat who had come from no one knew where, and gone away to no one knew where.
+
+===Chinese===
+老厨娘听见主人竟说起什么狠心不狠心，不由得放声大笑。“说不定啊，”她说，“那是只仙猫呢，不然怎么能穿门越锁地走了？也唯有仙子，才能教会我家主人懂得一件事狠心不狠心。我只盼着，从今往后他心里能装着这世上的人，别光装着他自己和他的钱。”果不其然，从那时起，老绅士渐渐把钱财淡忘了，开始体贴起身边的人来。而这一切，都是那只怪猫的功劳——它来时无人知晓从何处来，去时也无人知晓往何处去。
+
+## Dumb Othmar / 失声的奥特玛
+
+===Original===
+Once upon a time there was a village on the top of a mountain, where during the winter months the villagers saw no one but each other, for the mountain was so steep and the path so narrow that, when it was blocked with ice, it was dangerous to ascend: so during the winter months the people lived by themselves, and cheered themselves as they might in the long dreary evenings, with games and dancing and singing and playing on pipes, for they were cheerful folk, joyous and lighthearted. The sweetest singer in the village was a lad named Othmar; his voice was as sweet as a nightingale’s before the dawn, and also he was the handsomest young fellow in all the country round. Strangers turned to look after him as he went by; he was tall and straight, and had curly brown hair, and big brown eyes, and lips that always smiled. He lived with his old mother, who was a widow, and he worked for them both in the fields and on the farms. When he was a boy he learned the notes of all the birds, and could imitate them so exactly that they would fly down to him and settle on his shoulders. When the farmers had sown their fields, and the birds would have come to pick up the grain, they sent for Othmar, and he sang and whistled till they all left the field and flew after him. So often he was called the bird-boy.
+
+===Chinese===
+从前，在一座高山顶上有个村子。每逢冬月，村民除了彼此，谁也见不着，因为山势陡峭，山路狭窄，一旦结冰封路，上山便有性命之虞。所以整整一个冬天，村里人都自个儿过活，在漫长而沉闷的夜晚里想法子取乐：做游戏、跳舞、唱歌、吹牧笛——因为他们都是快活人，无忧无虑，乐天知命。村里唱得最动听的，是个名叫奥特玛（Othmar）的小伙子；他的嗓音甜如黎明前的夜莺，他又是方圆一带最俊美的少年。陌生人走过他身旁，都要回头张望；他身量高挑挺拔，一头棕色鬈发，一双棕色大眼睛，唇边总挂着笑意。他同守寡的老母亲一起生活，为了母子二人的生计，在田里和农庄上做工。他还是个孩子的时候，就学会了各种鸟儿的鸣声，学得惟妙惟肖，鸟儿们会飞下来落在他的肩头。农夫们播完了种，鸟儿要来啄食谷粒时，便打发人去请奥特玛，他一唱一吹口哨，鸟儿便统统离开田地，跟着他飞走了。于是人们常叫他“鸟孩子”（bird-boy）。
+
+===Original===
+One evening before the winter had set in, or the roads were blocked with ice, there came along the high road into the village, a dwarf in a yellow cap leading a donkey, on whose back were fastened numberless musical instruments. Fiddles of all sorts, and viols, horns, trumpets, and pipes, and a big drum, and a small one with triangles and cymbals. In the middle of the village the little man stopped and looked about him. “Who would like to hear my music?” he cried, and then as the villagers came crowding around him, he bade them all sit down while he unpacked his mule, but he forbade any of them to help him, or to touch one of the instruments. “For mine is no common music,” he quoth; “all these I have made myself, and in each is a machine which makes it go on playing by itself, if once I start it. See here!” and he took up a long pipe and began to blow, and there came forth the sweetest notes that had ever been heard from any pipe. The little man paused for a minute, with the pipe in his hand, and then laid it down on the ground, when, wonderful to relate, it went on playing of itself.
+
+===Chinese===
+冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支长笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
+
+===Original===
+All the villagers stared with surprise, and some called out that it was magic, and crossed themselves, but the little man took up another pipe, and set that going too, and then the horns and the trumpets, and the drums and the cymbals, and then he took a fiddle and drew the bow across it, and how it played! It made the people weep and laugh. Othmar lay on the ground listening, and it seemed to him as if the sound were made of silver, and when the musician had started them, and all the other fiddles were playing together, he felt as if he should go mad for joy to hear anything so lovely.
+
+===Chinese===
+村民们个个看得目瞪口呆，有人喊这是妖法，忙在胸前画十字。可小个子又拿起一支牧笛，让那支也奏起来，接着是号角、小号、鼓和钹；然后他取过一把提琴，弓子一拉——你听它奏得多么好！它叫人们又哭又笑。奥特玛躺在地上听着，只觉得那声音仿佛是银子做的；等乐师（the musician）把所有乐器都开动起来、所有的提琴一齐奏响时，他听得心醉神迷，几乎要为这样美妙的声音欢喜得发狂。
+
+===Original===
+Just behind where Othmar lay sat a young girl, named Hulda. She was an orphan, and dwelt alone with an old woman, who gave her food and lodging for sweeping out her room, and cleaning and cooking. Also Hulda made money for her by going out to work for the other women in the village. She was neither pretty nor clever, but she was a good girl, and if any of the villagers were ill or in trouble, it was for Hulda they would send at once, because they knew she would spare no pains to help them, and would think nothing too much trouble. She had played with Othmar ever since they were babies, and loved him dearly. She was the only one who listened to the music who did not think it beautiful. She shuddered as she heard it, and she sat and watched Othmar and saw that there were tears in his eyes, and she grieved that she did not love it as he did.
+
+===Chinese===
+奥特玛躺卧的地方后面，坐着一个少女，名叫胡尔达（Hulda）。她是个孤儿，独自借住在一个老太婆家里，替老太婆扫地、浆洗、做饭，换口饭吃、找个住处。此外胡尔达还出门替村里别的女人做工，挣钱糊口。她既不漂亮，也不聪明，却是个好心的姑娘；村里谁病了、谁遇了难，人们总立刻去请胡尔达，因为他们知道她定会不辞辛劳地帮忙，再麻烦也不嫌。她从襁褓时起就同奥特玛一起玩耍，深深地爱着他。听音乐的人里，唯独她一个不觉得那音乐美。她听着直打寒战，坐在那里望着奥特玛，看见他眼里含着泪，心里很难过，恨自己不能像他那样爱这音乐。
+
+===Original===
+When at last the instruments stopped and the listeners began to feel for money for the musician, he laughed and said, “You need not give me money, for I am very rich, and don’t need it. In return for my playing, I only ask for one recompense. Let any of your young folks who sing, sing me a song, for I too love hearing music that is not my own.” On this the villagers began to look round for all who could sing, and they chose out some three or four, and begged them to sing their very best to the wonderful musician. Among them was Othmar, but they all bid him wait to the last, as his would be the best. Whilst the others were singing, the little man did not seem to heed them much, though they tried hard to sing well, and chose their prettiest songs, but their voices sounded very rough and poor after the playing.
+
+===Chinese===
+乐器终于停下来，听众们开始摸钱给乐师，他却笑道：“不必给我钱，我很富，用不着。作为我演奏的回报，我只求一件酬谢：你们中间会唱歌的年轻人，随便哪一个，给我唱一支歌吧，我也爱听听不是我自己做的音乐。”村民们听了，便四下寻找会唱的人，挑出三四个来，求他们拿出最好本事，唱给这位神奇的乐师听。奥特玛也在其中，可大家都叫他留到最后唱，因为他的歌必定是最好的。旁人唱的时候，小个子似乎并不大留意，尽管他们卖力地唱，挑了最动听的歌，可听过那些乐器的演奏之后，他们的嗓音显得又粗涩又贫乏。
+
+===Original===
+But when Othmar began he stopped twanging the fiddle-strings and watched him. Othmar’s voice rang out clear and sweet, and all the village folk felt proud of his singing, even after hearing the wonderful instruments. When he ceased the little man rose, and said﻿—
+
+===Chinese===
+可奥特玛一开口，他便住了手，不再拨弄琴弦，望着他。奥特玛的歌声清亮甜美地响起来，全村人都为他的歌感到骄傲，哪怕是刚听过那些神奇的乐器。他唱完，小个子站起身来，说道——
+
+===Original===
+“You have a sweet voice, my boy, be sure that you always use it well; and now I must be going my way, but as I am a stranger here, perhaps you would not mind setting me on my road, and showing me the best way over the hill.”
+
+===Chinese===
+“你有一副好嗓子，孩子，务必永远好好用它。如今我该上路了，只是我在此地人生地疏，也许你不介意送我一程，给我指一条翻山最好的路吧。”
+
+===Original===
+Othmar sprang up, delighted to go with him, but Hulda, who watched from behind, came up to him and whispered﻿—
+
+===Chinese===
+奥特玛一跃而起，欢欢喜喜愿与他同行；胡尔达在后面看着，走上前来，低声说——
+
+===Original===
+“Oh, Othmar, don’t let him take you far﻿—come back soon.”
+
+===Chinese===
+“哦，奥特玛，别让他带你走远了——早些回来。”
+
+===Original===
+“How silly you are, Hulda!” said Othmar, almost angrily. “Of course I shall come back, but I shall go with him as far as he wants, and then, perhaps, he will let me hear him play again.”
+
+===Chinese===
+“你多傻呀，胡尔达！”奥特玛说，几乎有些恼了。“我当然会回来。他要我送多远我就送多远，说不定，他还会让我再听他演奏一回呢。”
+
+===Original===
+Othmar and the little dwarf started with the mule laden with instruments, and Othmar led the way down the best road. The dwarf did not speak at all, and so they went on in silence till they had got on to the top of a high hill where they could see the country all round for miles, and the moon was beginning to rise. Here the musician stopped his mule, and stood for a while looking all round. Then he turned, and said to Othmar﻿—“I know now where I am, and here will I stay for tonight, but first before you leave me, would you not like to hear my fiddles and horns again?”
+
+===Chinese===
+奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
+
+===Original===
+“That I would,” cried Othmar, and he sat himself down on the ground delighted, while the little man unloaded the mule.
+
+===Chinese===
+“那可太想了！”奥特玛喊道，欢喜地坐在地上，看小个子卸下骡子。
+
+===Original===
+“And now,” he said to Othmar with a twisted smile, “you shall hear them play as no one has ever heard them. Yes, and you shall see them too;” then he laid them in rows﻿—the fiddles first, and the viols, and then the horns and trumpets, and last the drums and cymbals and triangles, and clapped his hands, giving a long, shrill whistle. As he whistled, the instruments rose from the ground, and they began to swell, and their shapes to change till no longer did they look like musical instruments, but like human beings, only each had in a strange way kept the shape it had formerly. The flutes and pipes were tall and thin, and they and the violins had changed into beautiful girls with slender throats, and the trumpets were all men and boys of different sizes, but the drum was the strangest of all, for it was a fat man with very short legs. The moon had risen and Othmar could see them all quite clearly, and though he trembled with fear and his heart beat high, yet still he watched. They stood silent together for a space in a weird crowd, and then the dwarf waved his arms and called, “Ay! are you all there, my children?﻿—yes, one, two three four five, six seven eight, nine ten eleven twelve, thirteen﻿—that is right. Come practice, practice, practice, and then you shall have a game, and see who Othmar loves best, and who he will kiss first.”
+
+===Chinese===
+“现在，”他带着一丝扭曲的笑对奥特玛说，“我要让你听听谁也没听过的演奏。对，你还能亲眼见见它们。”他把乐器一行行摆开——先是提琴，再是维奥尔琴，然后是号角和小号，最后是鼓、钹和三角铁——随即拍起手来，打了一声悠长尖利的呼哨。呼哨声里，乐器纷纷离地而起，开始膨胀变形，直到不再是乐器的模样，而成了一个个的人，只是每一件都以一种奇怪的方式保留着原先的形状。笛子们又高又瘦，它们和小提琴一起变成了脖颈纤长的美丽少女；小号们成了高矮不一的男人和男孩；最古怪的要数那面鼓，它变成了一个腿极短的胖子。月亮已经升起，奥特玛把他们看得清清楚楚；他虽然怕得发抖，心怦怦直跳，眼睛却还是盯着看。他们一群怪人默默站了一会儿，矮人便挥起手臂喊道：“哎！都到齐了吗，我的孩子们？——好，一、二、三、四、五，六、七、八，九、十、十一、十二，十三——不错。来，练习，练习，练习，练完了让你们玩个游戏，看看奥特玛最爱谁，看他先亲谁。”
+
+===Original===
+Then they all began to sing together, but each voice was like the sound of its own instrument, only it said words through its tones, and in Othmar’s ears their music sounded as never music had sounded before. The voices of the violin girls were so sweet that he felt as if he must weep to hear them, while the sound of the pipes and trumpets filled him with longing to go into the world and fight and win battles. He sat on the ground and listened to them like one in a trance, and he felt as if he never wished to rise or go away again. The dwarf sat on a hillock near, and did not seem to heed them much. When Othmar took his eyes from the dancers for a minute, he found that the place was quite full of all the animals who are never seen by day, but who fly out by night. There were crowds of bats and owls, and odd moths, all poised in the air, and seeming to watch the musicians and listen to their singing. Then when he looked on the ground, he saw that strange wood-snakes and toads had come out boldly, and with their heads turned towards the dancers remained motionless and watched them, whilst near him green and brown lizards lay still as stone, with heads on one side, all staring through the dusky night at the singers. Othmar thought he only had watched them for a few minutes, when suddenly the dwarf cried out﻿—“The dawn, the dawn, my children; see, there is red in the sky. Come, be quick, see who will win Othmar’s gift before we go on our way.” When he was silent all the singing girls approached Othmar, but before the others came one who looked slighter and younger, and whose voice though as sweet was weaker.
+
+===Chinese===
+于是他们齐声唱了起来，可每个嗓音都像它原本那件乐器的声音，只是那声音里吐出了字句；在奥特玛耳中，这音乐是世上从未有过的。小提琴少女们的声音那么甜，他听着几乎要落下泪来；牧笛和小号的声音又让他满心渴望，想投奔到世上去驰骋厮杀、赢得战役。他坐在地上听她们唱，像入了迷一样，觉得自己再也不想站起来、再也不想离开了。矮人坐在近旁的小土丘上，似乎并不大留意。奥特玛把目光从跳舞的人身上移开片刻，发现这地方已聚满了白日绝见不到、只在夜间飞出来的动物：成群的蝙蝠和猫头鹰，还有怪模怪样的飞蛾，全都悬在半空，仿佛在望着乐师们、听他们歌唱。再低头看地上，只见怪异的林蛇和蟾蜍也大着胆子出来了，头朝着跳舞的人们，一动不动地凝望；他身旁绿的和棕的蜥蜴静得像石头，个个歪着头，穿过昏暗的夜色盯着唱歌的人。奥特玛以为自己只看了几分钟，矮人忽然喊道——“天亮了，天亮了，孩子们；瞧，天上发红了。来，快些，趁我们上路之前，看看谁先赢得奥特玛的礼物。”他一住口，唱歌的少女们便都朝奥特玛走来，走在众人前头的是一个看上去更纤细、更年少的，她的嗓音虽同样甜美，却更单薄。
+
+===Original===
+“See, Othmar,” she cried, “before we go on and leave you, let us try to sing one song together. Sing you as I do.” And Othmar sang with her as she sang, in a clear voice like a bird’s﻿—
+
+===Chinese===
+“瞧，奥特玛，”她喊道，“在我们继续赶路、离开你之前，让我们一起合着唱一支歌吧。你照着我唱。”于是奥特玛随她唱起来，用清亮的、鸟儿一般的嗓音唱道——
+
+===Original===
+“Ere the sun shines in the sky,
+
+We will sing together, my love and I;
+
+But none shall hear him sing again,
+
+’Neath moon or sun, in shine or rain.”
+
+===Chinese===
+“趁太阳还未照上天空，
+
+我与我的爱人要一同歌唱；
+
+只是从此再无人能听他歌唱，
+
+无论月下日下，晴天雨天。”
+
+===Original===
+And then ere the last notes had left Othmar’s mouth, she bent forward, and clasped him in her slender arms, and kissed him on the lips while still they were open to sing.
+
+===Chinese===
+最后一个音还未离开奥特玛的唇，她便俯身向前，用纤细的手臂搂住他，趁他张着嘴歌唱时，在他的唇上亲了一吻。
+
+===Original===
+“Goodbye, Othmar,” cried she, “and that will be your last note for many a long year, for surely you will have no need to sing after I am gone,” and at that all the strange folk standing near gave a laugh that was more a chord of music than a laugh. And when her lips touched Othmar’s he quivered all over as a fiddle-string does when the bow is drawn across it; and he gave a cry which was like the sweet sound of a bell.
+
+===Chinese===
+“再见了，奥特玛，”她喊道，“那便是你往后许多许多年的最后一个音了，因为我走了以后，你必定再也不用唱歌了。”她周围站着的怪人听了，齐声发出一阵大笑，那笑声不像笑，倒像一串和音。她的唇一触到奥特玛的唇，他便浑身一颤，像琴弓拉过时琴弦的颤动；他发出一声叫喊，那声音像钟声一般清甜。
+
+===Original===
+“Mine, mine!” cried the girl, as he fell back from her frightened. “Now my voice will be the sweetest and best of all, for I have got Othmar’s too. No one will hear Othmar now﻿—Othmar who sang like the birds. And never will he call the birds again, but I can sing as he sang, and all who hear me will think that Othmar sings too. Rejoice, my sisters, sing and rejoice,” but at that moment the dwarf started up crying out﻿—
+
+===Chinese===
+“我的，我的！”少女喊道，奥特玛吓得直往后退。“如今我的嗓音是所有里面最甜美、最好的了，因为连奥特玛的我也拿到了。再没有人听得见奥特玛了——那个唱歌像鸟儿一样的奥特玛。他再也不能唤鸟儿来了，可我能照他那样唱，听见我唱的人都会以为奥特玛也在唱呢。欢喜吧，姐妹们，唱吧，欢喜吧。”可就在这时，矮人跳起来喊道——
+
+===Original===
+“The dawn, the dawn, my children; see, the sun, the sun; beware, beware its rays.” Then came a great burst of sound like a chord from all the music folk, followed by a flash of light like lightning, and when it had cleared away, the singing men and girls had gone, and in their places there lay upon the ground all the musical instruments﻿—fiddles, viols, pipes, horns, and cymbals. Othmar stood staring as if he had been turned to stone, and watched as if he were in a dream, while the little man quietly packed the instruments on to the mule, and went away leading it by the bridle as he had come.
+
+===Chinese===
+“天亮了，天亮了，孩子们；瞧，太阳，太阳；当心，当心它的光线。”随即传来一阵轰然巨响，像所有乐人奏出的一记和音，接着闪电般一道亮光；亮光散去，唱歌的男人和少女们都不见了，原地的地上躺着一件件乐器——提琴、维奥尔琴、牧笛、号角和钹。奥特玛站在那里呆望着，像变成了石头，像在梦里一般，看着小个子不声不响把乐器捆回骡背上，像来时那样牵着笼头走了。
+
+===Original===
+“Goodbye, Othmar,” he called back, “goodbye. When you hear my fiddles again, they will be sweeter than ever, for I have added your voice to them.” And he went on his way over the hillside and disappeared beyond the ridge. Othmar ran after him, but he stumbled and fell. He tried to call out, but no voice would come! Tears ran down his cheeks, and he sobbed bitterly, but no sound came with the sobs, and he knew that his voice had left him. The singing girl had stolen it, and he could never sing or cry out again!
+
+===Chinese===
+“再见了，奥特玛，”他回头喊道，“再见吧。等你再听见我的提琴，它们会比从前更甜美，因为我把你的嗓音添进去了。”他沿着山坡走自己的路，翻过山脊不见了。奥特玛拔腿追去，却绊倒在地。他想喊，却发不出一点声音！眼泪顺着脸颊淌下来，他呜呜地哭，哭声里却带不出一点声响，他明白：他的嗓音离开他了。是那唱歌的少女把它偷走了，他再也不能唱歌、不能再喊出声了！
+
+===Original===
+The sun was rising high in the heavens. The green lizards, slowworms, frogs and beetles were still ranged around, and gazed at Othmar with their heads wonderingly on one side. The birds sang louder and louder, and their voices sounded sweet in the morning air. Othmar bent his head and wept because he knew that never could he call them to him again. Then from behind a bush there rose a big black raven, who cast a long shadow behind him which almost covered Othmar as he sat, and it gave a deep croak and then spoke quite clearly﻿—
+
+===Chinese===
+太阳高高地升上天去。绿的蜥蜴、蛇蜥、青蛙和甲虫仍旧环列四周，歪着头，诧异地望着奥特玛。鸟儿越唱越响，它们的嗓音在清晨的空气里听来那么甜美。奥特玛低下头哭了，因为他知道自己再也不能把它们唤到身边来了。这时，一丛灌木后面飞起一只大黑渡鸦（raven），它身后拖下一道长长的影子，几乎罩住了坐在那里的奥特玛。它低低地呱了一声，接着清清楚楚地说起话来——
+
+===Original===
+“Poor Othmar!” it said, “she has stolen your voice!” and he hopped down. “You will never speak nor sing again. Poor Othmar!﻿—ah! they stole my voice too; once I could sing far better than the birds you hear now. That was thousands of years ago, but the dwarf came to my nest, and told me if I would go with him he would teach me how to whistle so that the worms should rise out of the ground and jump into my mouth when they heard me, and he called one of his trumpet-men to teach me﻿—one you saw dance﻿—and he bid me lay my beak below his lips while he sang; then he stole my voice, all but a croak, which he did not want because it was so harsh, but all your voice was sweet, therefore she has got it all﻿—poor Othmar, poor Othmar!”
+
+===Chinese===
+“可怜的奥特玛！”它说，“她把你的嗓音偷走了！”它跳了下来。“你再也说不了话、唱不了歌了。可怜的奥特玛！——唉，他们也偷过我的嗓音；从前我唱得比你现在听见的这些鸟儿好得多呢。那是几千年前的事了。矮人到我的巢里来，说只要我跟他走，他就教我吹口哨，吹得蚯蚓一听见就会从地里钻出来、蹦进我的嘴里；他叫来一个小号手教我——就是你看见跳舞的那些里的一个——他叫我趁他唱着的时候，把喙凑在他的唇下；然后他就偷走了我的嗓音，只给我留下一声呱叫，因为那声音太粗粝，他不要；可你的嗓音全是甜的，所以她把它整个儿拿去了——可怜的奥特玛，可怜的奥特玛！”
+
+===Original===
+Then Othmar raised himself, with the tears running from his eyes, and turned to find his way back to the village. It seemed a long distance, for he missed his path, and it was near nightfall before he saw the tops of the cottages and his own little home; but as he neared the village, he could see Hulda standing in the road, shading her eyes from the sun, and watching the way he came.
+
+===Chinese===
+于是奥特玛站起来，眼泪汪汪地转身找路回村。这条路显得很长很长，因为他走错了道，直到快天黑才望见村里的茅屋顶和自己小小的家。可就在他快到村子时，他看见胡尔达站在路上，手搭凉棚挡着太阳，朝他来的方向张望。
+
+===Original===
+“Othmar,” she cried when she saw him, “is it you? I have been to search for you far and near, and there are others now looking for you, for we were afraid lest you had fallen down some crevice, or slipped over the rocks.”
+
+===Chinese===
+“奥特玛，”她一见他便喊道，“真是你吗？我到处找你，远近都找遍了，如今还有别人在找，我们都怕你跌进了哪条石缝，或是滑下岩石摔了。”
+
+===Original===
+Othmar came up to her, and put out his hand, and she saw how pale he was, and that his eyes were full of tears, but he said nothing.
+
+===Chinese===
+奥特玛走到她跟前，伸出手来。她看见他脸色多么苍白，眼里满是泪水，可他一言不发。
+
+===Original===
+“Othmar, tell me,” cried Hulda; “what has happened? why don’t you speak?” but still Othmar was silent. “Are you hurt, Othmar? Did the dwarf do you any harm?”
+
+===Chinese===
+“奥特玛，告诉我，”胡尔达喊道，“出什么事了？你怎么不说话？”奥特玛仍旧不作声。“你受伤了吗，奥特玛？是不是那矮人害了你？”
+
+===Original===
+Then Othmar flung himself on the ground, and began to sob, but his sobs gave no sound, though the ground was wet with his tears, and Hulda knew that Othmar was dumb.
+
+===Chinese===
+奥特玛扑倒在地上呜呜地哭，可他的哭喊发不出一点声音，虽然泪水把地面都打湿了。胡尔达明白了：奥特玛失声了。
+
+===Original===
+“Poor Othmar, poor Othmar!” croaked the raven who had kept close to Othmar, and flew overhead, but Hulda did not understand it, only she wept to see his grief.
+
+===Chinese===
+“可怜的奥特玛，可怜的奥特玛！”那只一直紧随着奥特玛、在他头顶盘旋的渡鸦呱呱叫道。可胡尔达听不懂它的话，只是看见他这样悲伤，也跟着落泪。
+
+===Original===
+“Never fear, Othmar,” she said tenderly, “your voice will soon come back; it was the long cold night, and the fear that has driven it away. Come home with me, and let me nurse you, and you shall soon be well.”
+
+===Chinese===
+“别怕，奥特玛，”她柔声说，“你的嗓音很快会回来的；是那漫长寒冷的夜，是那惊吓把它吓跑了。跟我回家去，让我来照看你，你很快就会好起来的。”
+
+===Original===
+Othmar shook his head, and the tears fell from his eyes, but he let her take his hand and lead him into the village where his old mother sat and waited for him; but still, although she sprang forward to greet him, and put her arms around his neck, he could not speak, and his deep sobs gave no sound. At first the villagers said he was ill, and soon he would be well again, but as the days passed and he never spoke, they knew that he was struck dumb. Some said it was the cold, and some that he had been frightened; only Hulda said to herself, “it was the wicked little man.”
+
+===Chinese===
+奥特玛摇了摇头，泪水从眼中落下，可他还是让她牵着手，领他进了村。他的老母亲正坐在家里等他；虽然她扑上前来迎接他，搂住他的脖子，他仍旧说不出话，他深重的呜咽发不出一点声音。起初村里人都说他病了，很快就会好；可日子一天天过去，他始终一言不发，他们才知道他是被夺去嗓音了。有人说是冻的，有人说是受了惊吓；只有胡尔达心里说：“是那个狠毒的小个子干的。”
+
+===Original===
+So the days passed, and Othmar remained silent and worked with the other young men of the village without speaking, and no longer could he sing or call the birds to him. Always he looked white and sad, but saddest of all when there was any village merrymaking, and the villagers sang and danced together. Then when he heard them he would put his fingers in his ears and hide his eyes so as not to see them and run afar off by himself; for the sound of any music was quite horrible to him after the singing of the travelling musicians. So a year passed, and Othmar never spoke, and instead of calling him the bird-boy, the village people called him “dumb Othmar.”
+
+===Chinese===
+日子就这样过去，奥特玛默默无言，同村里别的年轻人一起干活，却从不开口，再也不能唱歌，再也不能唤鸟儿来了。他总是面色苍白、神情悲伤，最悲伤的莫过于村里有欢庆、大家又唱又跳的时候。一听见歌声乐声，他便捂住耳朵、遮住眼睛，不愿看他们，独自跑到远远的地方去；因为听过那班流浪乐师的演奏之后，任何音乐的声音在他听来都可怕极了。就这样过了一年，奥特玛始终不说话，村里人不再叫他“鸟孩子”，改口叫他“失声的奥特玛”了。
+
+===Original===
+It was midsummer-night, and the villagers had been having a merrymaking and dancing cheerily on the green in the village. Othmar was not with them; he had left the village and went and sat apart on the top of a rocky hill, from where afar the sea could be seen when the weather was clear. The moon was wonderfully bright, and the country was almost as light as by day. Othmar could hear the sound of their laughter, but he never laughed, and as he sat with his head bowed upon his knees he wept silently. So he remained alone till far into the night when all the singing and dancing was done, and the villagers had gone home, but just when the clocks struck twelve he saw Hulda, who came slowly to him, and he saw that she too was crying.
+
+===Chinese===
+那是仲夏夜，村民们一直在村里的草地上欢庆、快活地跳舞。奥特玛没有同他们在一起；他离开村子，独自坐在一座岩石山顶上，天气晴朗的时候，从那里远远可以望见大海。月亮亮得出奇，四下里亮得几乎同白昼一样。奥特玛听得见他们的笑声，可他从不笑；他低头伏在膝上，默默地流泪。他就这样独自待到深夜，歌舞都散了，村民们都回家了；可正当钟敲十二下的时候，他看见胡尔达慢慢朝他走来，他看见她也在哭。
+
+===Original===
+“Othmar,” she said, “I have thought and thought, and I know that the little man with the fiddles was a wicked fairy.” Othmar nodded. “So I am going into the big world to find him, for if he has done you this ill he will know how to cure you, and I have saved all my money for a year.”
+
+===Chinese===
+“奥特玛，”她说，“我想了又想，我知道了：那个带提琴的小个子，是个狠毒的仙子。”奥特玛点了点头。“所以我要到广阔的世界上找他去。既然是他害你遭了这祸，他必定知道怎么解救你。这一年，我攒下了所有的钱。”
+
+===Original===
+Then Othmar took her hand, and kissed it, but still wept, as he shook his head and made signs to her that she must not go, as it would be all in vain. But Hulda did not heed him.
+
+===Chinese===
+奥特玛握住她的手，吻了吻，可他仍旧流着泪，摇着头，做手势叫她别去，说去了也是白费。胡尔达却不理会。
+
+===Original===
+“And now,” she said, “I am going, Othmar, and it may be long years before I return, so you must do three things. First, you must give me a long curl of your brown hair, that I may lay it next my heart and wear it day and night, not to forget you. Then you must kiss me on my lips to say goodbye; and then you must promise that my name shall be the first words your lips say when they again can speak.” Then Othmar took his knife and cut from his head the longest, brightest curl of his hair, and drew her to him and kissed her thrice upon the lips, and then he took her hand and with it wrote upon his lips her name, “Hulda,” as a promise that her name should be the first thing they said.
+
+===Chinese===
+“如今，”她说，“我要走了，奥特玛，也许要过许多许多年我才能回来，所以你要为我做三件事。第一，把你棕色鬈发里最长的一绺剪给我，让我贴着心口戴上，日夜不离，好不忘掉你。第二，你要亲亲我的嘴唇，作为道别。第三，你要答应我：等你的嘴再能说话时，最先说出的，便是我的名字。”于是奥特玛取过刀子，从头上剪下最长最亮的一绺头发，把她拉到跟前，在她唇上亲了三下，然后拉起她的手，用它在自己的唇上写下她的名字——“胡尔达”，以此许诺：他的嘴最先要说的，便是这个名字。
+
+===Original===
+“Goodbye, Othmar,” she said; “you will wait for me.” Then she turned away and started alone to go down the mountainside, and she looked back as she went and called back, “Goodbye, Othmar,” as long as he could see or hear her.
+
+===Chinese===
+“再见了，奥特玛，”她说，“你会等我的。”她转身独自下山去了，一路走一路回头，只要他还望得见、听得见，她便回头喊：“再见了，奥特玛。”
+
+===Original===
+She went straight down the hill and journeyed for a long way, till the dawn began to show red in the sky, and she lay under a tree and slept soundly till the sun had risen and woke her.
+
+===Chinese===
+她径直下了山，走了很远很远，直到天边泛起红色曙光，才躺到一棵树下，沉沉睡去，一觉睡到太阳升起把她唤醒。
+
+===Original===
+She sat and thought which way she should go. “I must seek out some wise man who knows about fairies and wicked witches,” she said to herself, “and who will tell me where to search. And I will ask everyone I meet where the wisest person is to be found.” So she went on for many days till she came to a tiny village, outside which, in a field, she saw a shepherd minding sheep. Hulda stopped and asked if he could tell her where she could find a very wise man who could answer her question.
+
+===Chinese===
+她坐下来想该往哪边走。“我得去寻一位通晓仙子和恶女巫的智者，”她自言自语道，“让他告诉我该往哪里找。我还要见人就问，哪里能找到最有智慧的人。”她这样走了许多天，来到一个小小的村子。村外一块地里，她看见一个牧人在放羊。胡尔达停下脚，问他能否告诉她，哪里能找到一位极有智慧、能解答她问题的人。
+
+===Original===
+The shepherd thought a bit, and then he said, “The wisest man in these parts lives up in the little cottage on the other side of the village. He cured my sheep two years back when all the flock were sick and many died﻿—a little cottage with a red gate.” Hulda thanked the shepherd, and went on till she came to the little cottage with the red gate. When she had knocked at the door a tall man came out, and she asked him if ’twas he who had cured the shepherd’s sheep, and as he was so clever, if he would tell her what to do. She told him she wanted to find a dwarf who led a donkey covered with musical instruments, and whom she knew to be a wicked sorcerer, since he struck folk dumb.
+
+===Chinese===
+牧人想了一会儿，说：“这一带最有智慧的人，住在村子那边的小屋里。两年前我的羊群全病了、死了许多，是他把它们治好的——一座红门的小屋。”胡尔达谢过牧人，继续往前走，来到那座红门小屋前。她敲了门，一个高个子男人出来。她问他，是不是他治好了牧人的羊；既然他这样有本事，能不能告诉她该怎么办。她说她要找一个矮人，他牵着一头驮满乐器的驴，她认定他是个狠毒的妖术师，因为他叫人失声。
+
+===Original===
+The tall man looked at her and said, “My business is to cure sheep, cows, and horses, and I know it right well; but I know nothing of dwarfs and witches, and how can I tell you which way he has gone, or anything about him?”
+
+===Chinese===
+高个子男人看着她说：“我的本事是医治羊、牛和马，这个我在行；矮人和女巫，我是一窍不通，我怎么告诉你他往哪儿去了，又怎么说他呢？”
+
+===Original===
+“Then of whom had I best ask?” said Hulda. “Tell me who is the wisest and most learned man in these parts, and I will go to him.”
+
+===Chinese===
+“那我最好去问谁呢？”胡尔达说，“请告诉我这一带谁最聪明、最有学问，我就去找他。”
+
+===Original===
+The tall man rubbed his head and considered. “I suppose,” quoth he, “that the old schoolmaster at the village school yonder would be said to be the most learned man hereabouts, for he teaches the children all sorts of things that they forget when they grow up. That is the schoolhouse on the hill.” So on went Hulda again to the school.
+
+===Chinese===
+高个子男人挠着头想了想。“我看，”他说，“大家会说，那边村里学堂的老塾师要算这一带最有学问的人了，因为他教孩子们各种各样的学问，等他们长大了又全都忘光。山上的那座就是学堂。”于是胡尔达又往学堂去了。
+
+===Original===
+As she came near she could hear the children calling out their lessons, and their master, who was an old priest, teaching them. So she waited about till school hours were over, and the children had all come out, and then she timidly went in and curtseyed to the old schoolmaster, and told him her tale, and asked him, as he was so very learned, if he would advise her what to do; but instead of answering her the old man at first stared at her in bewilderment, and then he said, “I can teach you to read and write and many wonderful things, but of dwarfs who can steal a boy’s voice I know nothing. You would do best not to think more of it.”
+
+===Chinese===
+她走近时，听得见孩子们诵功课的声音，还有他们的老师——一位老神父——在教他们。她一直等到放学、孩子们都出来了，才怯生生地走进去，向老塾师行了个屈膝礼，把自己的遭遇讲给他听，请他既然这样有学问，就指点她该怎么办。可老头儿没有回答她，先是愣愣地盯着她看，然后说：“我能教你读书写字，教你许多奇妙的东西；可会偷人嗓音的矮人，我一无所知。你最好别再想这件事了。”
+
+===Original===
+“But someone there must be,” cried Hulda, beginning to cry, “who can tell me what to do, and which way to go. For I am sure that the old man was a fairy, and if so, no living man can help Othmar, but only he who did the mischief can undo it.”
+
+===Chinese===
+“可总该有一个人啊，”胡尔达喊道，哭了起来，“能告诉我该怎么办、该往哪儿走。因为我确信那老头儿是个仙子，既然如此，世上活人谁都救不了奥特玛，只有闯了这祸的人自己才能解开它。”
+
+===Original===
+The old priest looked at her sadly and shook his head. “My child,” he said, “this is a foolish talk about fairies and sorcerers, I know nothing of such things. It is only untaught folk and fools who give heed to such matters.”
+
+===Chinese===
+老神父忧伤地看着她，摇了摇头。“孩子，”他说，“仙子呀妖术师呀，这些都是蠢话，这样的事我一概不知。只有没受过教化的愚人和傻瓜，才会把这种事放在心上。”
+
+===Original===
+“To untaught folk and fools then I must go, for surely they can help me more than the wise,” she cried. So she left the schoolhouse, and started again through the little village street. The first person she met was a baker going home after taking round his bread, and she stopped him and asked him who was the most ignorant and foolish person in those parts.
+
+===Chinese===
+“那我就去找没受过教化的愚人和傻瓜，”她喊道，“他们准能比智者帮我更多。”于是她离开学堂，又沿着小村街往前走。她遇见的第一个人是个面包师，送完了面包正要回家。她拦住他，问他这一带谁最无知、最傻。
+
+===Original===
+The baker stood and stared at her, and seemed to be half angry. At last he said, “I am sure I don’t know anything about fools. You had better go on to the cake-maker, who lives a mile up the hill. He is, to my mind, the biggest fool in these parts.” And tossing his basket about and seeming to be much offended, he went his way. Hulda went on for a mile up the hill, and there she found a little group of cottages, and in their midst was a shop with an open oven, and she could see its owner busy making cakes and sweets. Hulda went in and bought a cake, and as she sat and ate it, she asked the man timidly if he knew many of the people in that neighbourhood, and if any were very ignorant and foolish.
+
+===Chinese===
+面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去约一公里半的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了约一公里半，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
+
+===Original===
+“Indeed,” cried the man, “you may well ask that. Why, a more silly, ignorant set of folk I never knew, quite different from the people in my native town, but that is miles away.”
+
+===Chinese===
+“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几里地呢。”
+
+===Original===
+“And who do you think the silliest then?” asked Hulda.
+
+===Chinese===
+“那么你觉得谁最傻呢？”胡尔达问。
+
+===Original===
+“Why, for sure ’tis hard to say,” said the man, scratching his head. “They’re such a poor silly lot, right away from the Mayor down to Tommy the fool.”
+
+===Chinese===
+“嗐，这可难说，”那人挠着头说，“这帮人蠢得一个赛一个，从镇长（the Mayor）一路往下，直到傻瓜汤米（Tommy the fool）。”
+
+===Original===
+“And who is Tommy the fool?” asked Hulda eagerly.
+
+===Chinese===
+“傻瓜汤米是谁？”胡尔达急切地问。
+
+===Original===
+“ ’Tis a poor natural-born idiot who lives with his mother in the little cabin on the side of the common. He spends all his time trying to catch a bird, and he never has caught one, and never will.”
+
+===Chinese===
+“是个天生的可怜白痴，跟他娘住在荒地边上的一间小破屋里。他一天到晚就想逮住一只鸟，可从来一只也没逮着过，往后也逮不着。”
+===Original===
+“Thank you for telling me about him,” said Hulda, rising to go away. “Maybe if he is really a fool he could answer my questions as they say,” and she went on again with a lighter heart. At last she came to the common on which the fool lived with his mother. When she approached the little cabin, she saw someone dancing about in front of an oak, dressed up with the feathers of birds and fowls, which looked as if they had been picked up from the ground. He was a young man of about eighteen, and he had a cheerful face, but anyone looking at him could see at once he was an idiot. He was dancing round the tree and pointing up to the birds, and calling them to come down to him. Hulda came up and stood quite close and watched him, as he ran round smiling and giggling. Then she said, “Please can you tell me where I shall find a little man, a dwarf who drives a donkey covered with pipes and fiddles?”
+
+===Chinese===
+“谢谢你告诉我他的事，”胡尔达说着起身要走，“要是他真是个傻瓜，说不定倒能像人们说的那样，解答我的问题呢。”她又往前走去，心里轻快了些。她终于来到那片荒地，傻瓜同他娘就住在那里。她走近小屋时，看见一个人在一棵橡树前手舞足蹈，浑身插着鸟羽鸡毛，那羽毛瞧着像是从地上捡来的。他是个十八岁上下的青年，一张快活脸，可谁一看便知是个白痴。他绕着树又蹦又跳，指着树上的鸟儿，唤它们下来。胡尔达走上前去，站在近旁看他咧着嘴、嘻嘻笑着团团转。然后她说：“请问，你能告诉我上哪儿能找到一个小个子、一个牵驴的矮人吗？那驴身上驮满了牧笛和提琴。”
+
+===Original===
+The fool looked at her very gravely, but he said nothing; so then she went on to tell him how the little man had come to their village, and how he had stolen Othmar’s voice, and how she had come out to seek it. Just as she finished speaking, there rose from the ground a raven, and soared above their heads. When he saw it the fool pointed to it, and cried out, “The raven, the raven, follow the raven,” and as the raven flew, he ran after him with Hulda following in turn. They ran for a long way, the fool leaping and bounding, and pointing with his finger and crying, “The raven, the raven, do what the raven does.” Then suddenly he turned, giving a wild laugh, and began to run home again, but as he went he nodded and called to Hulda, “Follow the raven, follow it, do what the raven does.”
+
+===Chinese===
+傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着他喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
+
+===Original===
+Hulda felt inclined to burst into tears with disappointment, but still she ran meekly after the bird, murmuring to herself, “He said follow the raven, but what good can that do me?” But when the fool had turned back, the raven slackened his pace, and cawed and lighted on a tree, and Hulda, panting for breath, sat down under it, and looked up at it.
+
+===Chinese===
+胡尔达失望得几乎放声大哭，可她还是乖乖地跟在那鸟后面跑，一路喃喃自语：“他说跟着渡鸦走，可那对我有什么用呢？”不过傻瓜一回头走，渡鸦便放慢了速度，呱呱叫着落在一棵树上。胡尔达跑得上气不接下气，在树下坐下来，抬头望着它。
+
+===Original===
+“Poor Hulda!” it croaked, but she couldn’t understand it; “poor Hulda, come with me, and I will show you where the dwarf is.” Then it began to fly slowly on again.
+
+===Chinese===
+“可怜的胡尔达！”它呱声说道，可她听不懂；“可怜的胡尔达，跟我来，我带你到矮人那里去。”说完它又慢慢往前飞了。
+
+===Original===
+“What shall I do?” sobbed Hulda. “He was only an idiot, he knew nothing; still he told me to follow the raven, and no one else has told me anything;” so on she went, and this time the raven flew quite slowly, so that Hulda kept up with it walking. On they travelled till evening was well advanced, into all sorts of places where Hulda had never been, and through many villages. Then it began to grow dark, and the moon came out, but still they travelled on. Hulda was footsore and weary, but she would not give up, and said to herself, “It was what the fool said, ‘Follow the raven, do what the raven does!’ ”
+
+===Chinese===
+“我该怎么办呢？”胡尔达抽泣着说，“他不过是个白痴，什么都不懂；可他叫我跟着渡鸦走，别人又谁也没给过我一点主意。”于是她继续前行。这一回渡鸦飞得很慢，胡尔达走着便能跟上。他们一直走到暮色四合，走过胡尔达从未到过的各种地方，穿过许多村子。天黑了，月亮出来了，他们还在赶路。胡尔达脚底疼痛，浑身困乏，却不肯罢休，自言自语道：“傻瓜说的就是这句：‘跟着渡鸦，渡鸦做什么你就做什么！’”
+
+===Original===
+Just before dawn, they came out on to a big plain, where there were neither houses nor trees, but in the far distance you could see a long line of mountains; a little further in the centre of the plain Hulda saw a little dark mass, and straight to this the raven flew, and as Hulda approached it, she saw that it was the little dwarf, lying asleep upon the ground beside his heap of musical instruments, with the mule grazing near. “Oh, good wise fool,” cried Hulda, “now indeed you have given me the best advice. Since the raven has led me to the wicked dwarf, now indeed will I do what the raven does, whatever it be.”
+
+===Chinese===
+天快亮时，他们来到一片大平原上，那里既没有房屋也没有树木，只有极远处望得见一线山脉。平原中央稍往前一点，胡尔达看见一小团黑影，渡鸦径直朝那儿飞去。胡尔达走近一看，正是那小矮人，躺在地上熟睡，身旁堆着他的乐器，骡子在近处吃草。“哦，善良聪明的傻瓜！”胡尔达喊道，“如今你果真给了我最好的指点。渡鸦既然把我引到这狠毒的矮人跟前，如今我果真要渡鸦做什么就做什么，不管那是什么。”
+
+===Original===
+The raven flew on, and lit upon a scrubby bush, a little way from the sleeping dwarf, and Hulda followed and crouched beside it, making no noise lest she should disturb the sleeper, and hiding behind the branches so that she could not be seen. Presently the little man rose from the ground, and called out, “Come, my children, practice, practice; the dawn is here, and the sun will rise, and then we must go upon our way.”
+
+===Chinese===
+渡鸦往前飞去，落在离酣睡的矮人不远的一丛矮灌木上。胡尔达跟过去，蹲在树丛旁，不敢弄出一点声响，怕惊醒睡着的人，又躲到枝条后面，免得被人瞧见。不一会儿，小个子从地上起来，喊道：“来吧，孩子们，练习，练习；天亮了，太阳要出来了，到时我们该上路了。”
+
+===Original===
+Then Hulda saw what Othmar had seen before. The pipes raised themselves from the ground, and untwisted, and became tall, lithe men; some gradually uncurled themselves, and put forth long arms and became beautiful girls, till each instrument had taken the likeness of a human being. Then they began to dance and to sing, and Hulda watched them as Othmar had watched them, and she too felt as if she had never seen and heard anything so beautiful in her life, and she longed to rush to them, but she heard the raven croak above her, and remembered the words of the fool, “The raven, the raven, do what the raven does.” Then she saw that the raven had hopped off the tree, and was standing upon the earth in front of her, and was beginning to dig in the earth with its long beak, as if it would find a worm. “The fool said, Do what the raven does, so must I dig too,” thought she, and she began to scoop the brown earth with her hand, till she had made a hole, watching the raven all the time.
+
+===Chinese===
+胡尔达于是看见了奥特玛先前看见的景象。牧笛们从地上立起，舒展开来，变成高大柔韧的男人；有一些慢慢舒卷开来，伸出长长的手臂，变成美丽的少女，直到每一件乐器都化成了人的模样。他们开始又跳又唱，胡尔达望着他们，正如奥特玛当初望着他们一样，她也觉得自己一生从未见过、听过这样美的景象，恨不得冲到他们中间去；可她听见渡鸦在头顶呱地一叫，想起了傻瓜的话：“渡鸦，渡鸦，渡鸦做什么你就做什么。”这时她看见渡鸦已跳下树来，立在她面前的地上，正用长喙刨土，像要找一条虫子。“傻瓜说，渡鸦做什么我就做什么，那我也得刨。”她想着，便用手一下一下掏那褐色的泥土，眼睛始终盯着渡鸦，直到挖出一个坑来。
+
+===Original===
+Presently she saw that the raven had found a long worm, and held it by its throat in the air, but it did not swallow it. Hulda looked into her hole to see if there was a worm there also, and at the bottom she saw lying a long, lithe, green snake, twisted up and apparently torpid. “Surely,” thought Hulda, “if I do what the raven does, I shall take this out,” and she put her hand into the hole, and grasped the snake by its throat, though she was very much afraid of it, and then she crouched down behind the raven and the bush.
+
+===Chinese===
+不多时，她看见渡鸦找到了一条长蚯蚓，叼着它的喉咙提在半空，却不吞下去。胡尔达往自己的坑里看，看那里是不是也有一条虫，只见坑底盘着一条细长碧绿的蛇，蜷作一团，像是僵睡未醒。“当然，”胡尔达想，“如果我照渡鸦做的做，我就该把它拿出来。”她把手伸进坑里，一把攥住蛇的喉咙，虽然心里怕极了，然后蹲到渡鸦和树丛后面。
+
+===Original===
+“Come,” cried the dwarf, when they had all sung together, “now let us hear the last new voice. Othmar’s voice was as sweet as silver. Now let me hear how my youngest daughter has treated it.” Then there came to the front the youngest and fairest of the girls, and began to sing, and when she heard it, Hulda could scarcely keep from screaming, for she recognized that the tones were Othmar’s; but just as the singing sounded the sweetest, the raven with a croak opened his mouth, and dropped the worm upon the ground, and Hulda let go her hold of the bright green snake, which darted through the short grass towards the dancers.
+
+===Chinese===
+“来，”他们齐声唱罢，矮人喊道，“现在让我们听听最新的嗓子吧。奥特玛的嗓音甜得像银子。让我听听，我的小女儿把它调理得怎么样了。”于是那些少女中最年幼、最俊美的一个走到前面，唱了起来。胡尔达一听见，几乎忍不住要叫出声来，因为她听出那声调正是奥特玛的；可正当那歌唱到最甜美的时候，渡鸦呱的一声张开嘴，把蚯蚓丢在地上，胡尔达也松开了那条亮闪闪的绿蛇。蛇嗖地穿过短草，直朝跳舞的人们窜去。
+
+===Original===
+There arose from all sides the cry of “A snake, a snake!” and they seemed panic-stricken. The snake glided straight towards the singing girl, and deftly coiled itself round her ankles, while from the old man and all the others came a terrible uproar, but the snake from the girl’s ankles had slid up her body in bright green coils, and then twisted itself around her throat, and coiled tighter and tighter and tighter, till her head fell over on one side. Then Hulda heard a noise like the sighing of wind, but sweet and tender, while the dwarf and all the singers were in a hubbub and confusion.
+
+===Chinese===
+四面八方响起了喊声：“蛇，蛇！”他们似乎都吓慌了。那蛇径直滑向唱歌的少女，麻利地缠上她的脚踝；老头儿和其余所有人发出一阵可怕的喧哗。可蛇从少女脚踝往上，一圈圈亮绿的身子盘上她的身体，又缠住她的喉咙，越缠越紧、越缠越紧、越缠越紧，直到她的头歪向一边。这时胡尔达听见一阵像风叹息似的声音，却又甜又柔；矮人和所有唱歌的人都乱作一团。
+
+===Original===
+For a moment the old man stood motionless, then he rose and gave a terrible cry. Hulda trembled when she heard his voice, it sounded like nothing earthly, but ere he was silent there had risen from the ground and from the bushes near a number of little cloudy forms, black and thick, and twirling in all directions, and they twisted in and out among the singers; and as they twisted among them, they ceased to be men and women, but became musical instruments, as they had been before, all save the girl around whose neck the snake had wound, and who seemed to shrivel and shrivel in its coils till she was no more to be seen.
+
+===Chinese===
+老头儿木然站了片刻，随即站起来，发出一声可怕的喊叫。胡尔达听见他的声音直发抖，那声音不像尘世之物；可他话音未落，地上和近旁的灌木丛里已经升起一团团小小的云雾般的东西，又黑又浓，四处旋转，在唱歌的人们中间穿来穿去；它们一穿到他们中间，那些人就不再是男人和女人，而变回了原先的乐器——只有那被蛇缠住脖颈的少女例外，她在蛇的盘绕中越缩越小、越缩越小，直到再也看不见了。
+
+===Original===
+In less than a minute they were all packed again upon the mule, and the little old man was leading it quietly away, as if nothing had happened. And upon the grass lay the glittering snake, though all trace of the girl around whose neck it had twisted had gone. Hulda ran to it, and then she almost cried, for she feared that after all the girl with Othmar’s voice had escaped her. But she remembered the words of Tommy the fool, “Do as the raven does; follow the raven,” and looking up she saw that the raven was fluttering above her, with the worm it had picked up from the ground in its mouth.
+
+===Chinese===
+不到一分钟，他们又统统捆回了骡背上，小老头儿平平静静地牵着骡子走开，仿佛什么也没发生过。草地上躺着那条闪闪发光的蛇，被它缠过脖颈的少女却踪影全无了。胡尔达跑过去，险些哭出来，因为她怕到头来那个带着奥特玛嗓音的少女还是逃脱了。可她想起傻瓜汤米的话：“渡鸦做什么你就做什么；跟着渡鸦走。”抬头一看，渡鸦正在她头顶扑扇，嘴里衔着从地上拾起的那条蚯蚓。
+
+===Original===
+“Oh, dear raven,” cried Hulda, “you brought me to where the little man was, now lead me back and show me what to do next.” And mindful of the fool’s advice, she picked up the snake, and holding it firmly by the throat, turned to follow the raven, who flew ahead of her. Thus they journeyed back, over the same country through which Hulda had come before. All looked just the same, but Hulda was sorely tired, for she had now been walking many days, and she felt sad, for she did not know if after all she had gained anything, or whether she ought not to have followed the little old man, and though she had heard Othmar’s voice, she did not know how she was to get it back to him. “Never mind,” she said to herself, “the fool told me right so far, and evidently he knew all about it, so I had best keep to his advice.”
+
+===Chinese===
+“哦，亲爱的渡鸦，”胡尔达喊道，“是你把我带到小个子那里，如今再领我回去，指给我下一步该怎么办吧。”她记着傻瓜的嘱咐，拾起那条蛇，牢牢攥住它的喉咙，转身跟着渡鸦走，渡鸦在她前面飞。就这样，他们沿着胡尔达来时的路往回走。一路景色如旧，可胡尔达疲惫不堪，她已经走了许多天了；她心里也难受，因为不知道自己到底有没有收获，也不知道当初是不是不该跟着那小老头儿走；况且纵然听见了奥特玛的嗓音，她也不知道怎样才能把它还给奥特玛。“不要紧，”她对自己说，“傻瓜到目前为止都说对了，他分明什么都知道，我还是照他的话做最好。”
+
+===Original===
+The sun rose high in the sky and the day was very hot, and poor Hulda longed to lie down under the trees and sleep; moreover the snake in her hand twisted and twisted, till she could scarce hold it. Sometimes she cried from very weariness, but still the raven flew in front of her. She had bought dry bread as she came along, and when the raven stopped and hopped upon the ground, she munched it to stave off her hunger, but directly the raven began to fly she followed it, and she never let the snake from her grasp. The sun had set, and dark was all over the land ere she came to the village where the fool lived, but no fool was there to be seen. Hulda sought everywhere, but she could not find him. Then she saw that the raven had stopped and settled on the roof of the cottage where the fool lived, and, standing on one leg, had gone to sleep with its head under its wing, so Hulda lay down by the side of the door, and laying her head on a stone rested too. But first she took off her girdle and tied it firmly round the snake’s throat, and then tied it round her waist again lest she should fall asleep and the snake glide away.
+
+===Chinese===
+太阳升得老高，天气很热，可怜的胡尔达多想躺到树底下睡一觉；再说手里的蛇扭来扭去，扭得她几乎攥不住。有时她累得直哭，可渡鸦仍旧在她前面飞。来时她买了干面包，渡鸦停下来在地上跳的时候，她便啃几口面包充饥；渡鸦一飞，她立刻跟上，那只手始终没放过蛇。太阳落了，大地一片黑暗，她才走到傻瓜住的村子，却哪里也找不见傻瓜。胡尔达四处寻找，怎么也找不到。这时她看见渡鸦停下来，落在傻瓜住的小屋屋顶上，单腿立着，把头埋进翅膀里睡了。胡尔达便在门边躺下，头枕着一块石头，也歇息了。不过她先解下腰带，牢牢系在蛇的喉咙上，再把腰带重新系回自己腰间，生怕睡着了蛇滑走。
+
+===Original===
+Just when the stars were beginning to look pale, and as there were signs of the dawn in the sky, the door of the cottage opened, and out there came the fool, dressed up as Hulda had seen him before, with feathers and weeds and bits of bright rag. Hulda started up, and he laughed when he saw her. “Look,” he said, “the sun is rising; I am come out to see it.”
+
+===Chinese===
+恰在星星开始发白、天边露出黎明迹象的时候，小屋的门开了，傻瓜走了出来，还打扮得同胡尔达先前见的一样，插着羽毛、野草和几片亮布头。胡尔达一跃而起，他见了她就笑。“瞧，”他说，“太阳要出来了，我出来看它升起来。”
+
+===Original===
+“I have come back,” cried Hulda, “and I have seen them all﻿—the old man and the musician girls, and the one who stole Othmar’s voice will never use it again, for this snake has throttled her; but what am I to do now? How can I give him back his voice? What shall I do to make him speak?” And as she spoke she took the snake from her bosom and showed it to the fool. He looked at it very gravely as he always did when anything was shown to him, and looked very wise and nodded. “It is a snake,” he said; “perhaps Othmar will like the snake.”
+
+===Chinese===
+“我回来了，”胡尔达喊道，“我把他们全都见了——老头儿和那些乐师少女；偷奥特玛嗓音的那个再也不能用它了，这条蛇把她勒死了。可现在我该怎么办呢？我怎么把嗓音还给他呢？我要做什么才能让他开口说话呢？”她一面说，一面从怀里取出蛇给傻瓜看。傻瓜像别人拿东西给他看时一样，神情郑重地看着，显得很有学问，点了点头。“是条蛇，”他说，“说不定奥特玛会喜欢这条蛇。”
+
+===Original===
+Hulda begged him to tell her if he knew what she should do, but he would say no more, but began to dance and sing as she had seen him do before. Then at last Hulda burst out crying, “He is nothing but a poor idiot,” she said, “and I have been on a fool’s errand when I did as he told me, though I did see the wicked little man, and this snake did punish the singing girl, so I will take it back to Othmar that he may see I have tried. But now I believe he will be dumb forever.”
+
+===Chinese===
+胡尔达求他告诉她该怎么做，如果他知道的话；可他再不肯多说，只管像先前那样跳起舞、唱起来。胡尔达终于放声大哭。“他不过是个可怜的白痴，”她说，“我照他的话做，原是跑了一趟傻瓜的差事；不过我倒真见了那狠毒的小个子，这条蛇也果真惩治了那唱歌的少女。我要把它带回给奥特玛，好让他知道我尽力了。可如今我怕他要一辈子失声了。”
+
+===Original===
+And she took the snake and looked at it as she held it. It was very still, and seemed half torpid, though the weather was warm. She saw it was not a common snake, for it was bright brown, and green with odd markings, and it glittered oddly when the sun’s rays touched it.
+
+===Chinese===
+她捧起蛇，端详着手里的它。蛇很安静，虽然天气暖和，看上去却半睡半醒。她看出这不是一条寻常的蛇：它亮棕色中透着绿，带着奇异的花纹，阳光照到它身上时，它异样地闪闪发光。
+
+===Original===
+“I will go back now,” said Hulda; “I will go back to Othmar, and tell him I have failed, and ask him to forgive my vanity in thinking I could help him. I will go back at once and tell him all.” And overhead the raven croaked and told her to go quickly, but she did not understand what he said.
+
+===Chinese===
+“我这就回去，”胡尔达说，“我回奥特玛那儿去，告诉他我失败了，求他原谅我的自不量力，原谅我竟以为自己帮得了他。我马上回去，把一切都告诉他。”渡鸦在头顶呱呱地叫，催她快走，可她听不懂它说的话。
+
+===Original===
+So again she began to trudge on, holding the snake in her hands and toiling over fields and moors in the way that she knew led to her own little village, though by now her feet were so swollen and her legs so stiff that she almost cried for pain.
+
+===Chinese===
+于是她又蹒跚上路，双手捧着蛇，跋涉过田野和荒原，沿着她认得的、通往自己小村的路走，虽然此时她的脚肿得厉害，腿也僵了，疼得她几乎要哭出来。
+
+===Original===
+Presently she came to the village where the cake-maker lived, and as she passed his shop, she saw that he stood at the door and nodded to her as he saw her coming.
+
+===Chinese===
+不久她来到做糕点的住的村子，经过那家铺子时，看见店主站在门口，望见她来便朝她点头。
+
+===Original===
+“Good day,” he cried; “you are the young wench I saw go past awhile back.”
+
+===Chinese===
+“日安，”他喊道，“你就是前些日子打这儿走过的那个小姑娘吧。”
+
+===Original===
+“Yes, I am going home now,” said Hulda.
+
+===Chinese===
+“是，我这就要回家了。”胡尔达说。
+
+===Original===
+“And have you found your fiddles and horns that turned to men and women?” he asked. “It was a fool’s errand, I fear, you were going on; and what have you got in your hand now?”
+
+===Chinese===
+“你找到你那些变成男人女人的提琴和号角了吗？”他问，“我看你那趟本是傻瓜差事。你这手里又拿的什么呀？”
+
+===Original===
+“It is a snake,” answered Hulda, “and﻿—”
+
+===Chinese===
+“是一条蛇，”胡尔达答道，“而且——”
+
+===Original===
+“A snake!” screamed the cake-maker. “Lord love the girl, is she mad to go wandering over the country carrying a snake with her? Why, it might kill you, wench! Drop it at once!”
+
+===Chinese===
+“一条蛇！”做糕点的尖叫起来。“老天爷疼疼这姑娘吧，她莫不是疯了，带着条蛇满乡乱走？嗐，它会咬死你的，丫头！快扔了它！”
+
+===Original===
+“No, indeed, I will not drop it,” said Hulda, “for it seems to me that it is the only thing which may do Othmar good, for at any rate it has killed the girl who stole his voice, and﻿—”
+
+===Chinese===
+“不，我不扔，”胡尔达说，“因为依我看，唯有这东西也许对奥特玛有好处，毕竟它咬死了偷他嗓音的那个姑娘，而且——”
+
+===Original===
+At this the man started and called out, “Good Lord, she is clean off her head. Stolen Othmar’s voice! What can the wench mean? Why, girl, that snake might bite you, and you would be dead at once. Why on earth should you carry it because it has killed a girl?”
+
+===Chinese===
+那人吓了一跳，叫道：“老天爷，她真是完全疯了。偷了奥特玛的嗓音！这丫头胡说什么呀？姑娘啊，那蛇会咬你，你立刻就没命。它咬死过一个姑娘，你就为这个带着它满地走？”
+
+===Original===
+“I am carrying it because the fool told me to do what the raven does,” answered Hulda, “and he has still a worm in his mouth. Look.”
+
+===Chinese===
+“我带着它，是因为傻瓜叫我渡鸦做什么就做什么，”胡尔达答道，“它嘴里到现在还衔着一条虫呢。你瞧。”
+
+===Original===
+At this the man burst out laughing. “Why, what has that to do with you?” he cried; “a raven will often carry a worm for a bit. Drop this snake at once, you silly lass, or, better still, hold it firm while I crush its head with my poker.” And he seized the poker to kill it with.
+
+===Chinese===
+那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，叺一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
+
+===Original===
+Then Hulda was frightened lest he might steal the snake from her, or kill it by force, and she ran on; but she ran in such haste that she stumbled against the baker who was just coming out from his shop with his basket of loaves on his arm.
+
+===Chinese===
+胡尔达生怕他抢走蛇、或者硬把它弄死，拔腿就跑；可她跑得慌，一头撞在面包师身上——他正挎着一篮面包从铺子里出来。
+
+===Original===
+“Can’t you look where you are going?” he cried in anger, as he picked up the bread which had rolled into the road; and then, seeing it was Hulda, he said:﻿—“Why, who are you running away from, my girl? Are you on the lookout for more fools that you can’t see when an honest man comes along? And whatever have you got there?”
+
+===Chinese===
+“你走路不长眼睛吗？”他气冲冲地喊，一面拾起滚到路上的面包；认出是胡尔达后，又说道：“嗐，我的姑娘，你这是从谁那儿逃啊？找傻瓜找上瘾了，老实人来了都看不见啦？你那手里拿的到底是什么？”
+
+===Original===
+“It is only a snake I have found,” said Hulda, when she had asked the man’s pardon, and she tried to hide the snake in her skirt, but the baker seized her arm and made her show it to him.
+
+===Chinese===
+“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想方把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
+
+===Original===
+“What on earth are you carrying a live snake with you for?” he asked. “Don’t you know they are venomous beasts, and the bite of one is certain death?” And, like the cake-maker, he tried to wrench the snake from her. At this Hulda was terribly frightened.
+
+===Chinese===
+“你好端端的带着条活蛇干什么？”他问，“你不知道它们是毒虫吗？被咬一口就准死无疑？”他像做糕点的一样，也想把蛇从她手里夺走。胡尔达吓坏了。
+
+===Original===
+“If they take the snake from me,” she thought, “then my last chance is gone,” and she tried to free herself from the baker, but he seized her by the skirt and held her fast, and shouted out to others to come and help him.
+
+===Chinese===
+“要是他们把蛇夺走，”她想，“我最后的一点指望也就没了。”她想从面包师手里挣脱，他却揪住她的裙子死死不放，还大声喊人来帮忙。
+
+===Original===
+“Help, help!” he cried. “Here is a poor mad girl, and she has got hold of a poisonous adder, and she will let it loose in the village and it will bite some of our children and kill them.” And when they heard his cry the villagers all came running out of their cottages.
+
+===Chinese===
+“来人哪，来人哪！”他喊道，“这儿有个可怜的疯姑娘，手里抓着条毒蛇，她会把它放出来在村里乱窜，咬死我们的孩子的。”听见他喊，村民们都从各自屋里跑了出来。
+
+===Original===
+“Let me go, let me go,” shrieked Hulda, “it will do no harm. I will hold it tight, and I would not lose it for the wide world.”
+
+===Chinese===
+“放我走，放我走，”胡尔达尖声喊道，“它不会害人的。我会攥得紧紧的，天底下什么我也舍不得换掉它。”
+
+===Original===
+“I tell you she is mad,” roared the baker, and the cake-maker came up and said the same thing. “She wandered by here some time back, and all she wanted to know was where she could find another as mad as herself, but she will have far to go before she meets one, I reckon. We must secure her and take the snake from her, but beware how you catch it, for fear it should bite.”
+
+===Chinese===
+“我告诉你们，她疯了。”面包师吼道；做糕点的也凑上来这么说。“她前些时候在这儿打听过，一心只想再找一个跟她一样疯的；我看她要找啊，得走远着呢。咱们得把她捆住，把蛇夺下来；不过抓的时候当心，别叫它咬着。”
+
+===Original===
+And the people all gathered round her and made a great hubbub, though they were afraid to touch the snake which Hulda still held firmly in her hand. And they made such a din that the old schoolmaster came out of the schoolhouse with his pupils after him.
+
+===Chinese===
+人们把她团团围住，闹成一片，却不敢碰那条蛇——胡尔达仍紧紧攥在手里。他们闹出那么大的动静，把老塾师也从学堂里引了出来，学生们跟在后面。
+
+===Original===
+The people told him there was a poor mad girl who had got a snake, and would not let them take it from her, and he remembered Hulda as the others had done, and shook his head and said sadly, “I fear it is too true. The poor child is really mad, but we cannot wrench the snake from her lest it may turn and bite us. But it is certain that it would not be safe to let her go; so, as the children are all going home now, let us lock her into the schoolhouse here, till we can get something to kill the creature with, and then when the doctor comes, he can see if the poor girl is very bad, and what had better be done with her.”
+
+===Chinese===
+人们告诉他，有个可怜的疯姑娘抓着一条蛇，不肯让他们夺走。他像旁人一样认出了胡尔达，摇摇头，难过地说：“只怕是真的。这可怜的孩子真是疯了。可咱们不能硬夺她手里的蛇，免得它回头咬咱们。不过放她走是万万不成的；眼下孩子们正要回家，就把她锁在这学堂里，等找着什么东西把这畜生打死再说。回头大夫来了，让他瞧瞧这可怜的姑娘病得重不重，该怎么发落她。”
+
+===Original===
+Hulda turned quite white with fear, and cried out that she was not mad, and that the snake should harm no one, but they would not heed her, and pushed her into the schoolhouse, and bolted the doors on her, and there Hulda sat on the floor and cried as if her heart would break.
+
+===Chinese===
+胡尔达吓得面无人色，尖声喊着她没有疯，说那蛇不会伤害任何人；可谁也不听她的，把她推进学堂，闩上了门。胡尔达坐在地上，哭得心都要碎了。
+
+===Original===
+“Alas!” cried she, “now all hope is gone, and Othmar will be dumb forever. For what good have I carried this snake with me all this way, if now it is to be taken from me and killed?” and her tears fell on the viper as she looked at it in her hand. It was very bright green and yellow, and it kept wrinkling and twisting its skin as she grasped it, and making a loud hissing noise. As her tears were still falling she heard a croak over her head, and saw the raven perched on a window above her, and again her hopes revived.
+
+===Chinese===
+“唉！”她哭道，“如今全完了，奥特玛要一辈子失声了。我把这条蛇带了这一路，若是如今要被人夺去打死，那我图的什么呢？”她望着手中的蛇，泪水滴落在那毒蛇身上。蛇是鲜艳的黄绿色，她攥着它，它一个劲儿地皱皮扭动，发出很响的嘶嘶声。她还在落泪，忽听头顶呱的一声，看见渡鸦栖在她上方的一扇窗上，她的希望又活了过来。
+
+===Original===
+“Maybe he has come to help me,” she thought, “for I should never have found the little dwarf if it had not been for the raven.” Then as she looked up at the raven sitting in the window, she saw that it was pecking at a piece of rope that hung through the window, and Hulda thought﻿—“Surely if I could climb up to the window, I could scramble through it, and climb down the rope on to the ground. Only if they were to see me, they would catch me again, so I must wait till nightfall when there is no one there.”
+
+===Chinese===
+“许是它来帮我的，”她想，“当初要不是这渡鸦，我根本找不到那小矮人。”她抬头望着窗上的渡鸦，看见它正啄着一根从窗口垂下来的绳子。胡尔达想：“要是能爬到那扇窗前，我就能翻出去，顺着绳子落到地上。只是叫他们看见了，会再抓住我的，所以得等到天黑、四下无人的时候。”
+
+===Original===
+So she sat down again and waited till the sun had set, and she trembled at every noise lest it might be someone coming to seek her, but they left her alone, and no one came. When it was quite dark, and all the village was quiet she went to the window, and tried to climb up to it, but she found that she could not manage to get up on to the windowsill while she held the snake in her hand. Then first she thought she would wind it around her waist, but she remembered how it had tightened around the singing girl and killed her, and for some time she could not think what to do with it. At last she twisted it into a knot, and placed it in her bosom, though she trembled lest it should bite her. And when she placed it in her bosom, she saw the curl of Othmar’s hair that lay there, and she took it and tied up the snake’s jaws with it so that it might not open its mouth. “For Othmar’s hair will not break or give way,” she said; “it is like his heart, it will be true and strong till the end.”
+
+===Chinese===
+于是她又坐下来，一直等到太阳落山。她一听见响动就发抖，生怕是来找她的人；可他们由她去了，谁也没来。天全黑了，村子静下来，她走到窗前，想爬上去，却发现手里攥着蛇，没法攀上窗台。她先想把蛇缠在腰上，可想起它怎样缠紧那唱歌的少女、把她勒死，好一阵子想不出怎么处置它。最后她把蛇打了个结，揣进怀里，虽然怕它咬，直打哆嗦。她把它放进怀里时，看见了放在那里的奥特玛那绺鬈发，便取出来捆住蛇的上下颚，叫它张不开嘴。“因为奥特玛的头发不会断、也不会松，”她说，“它就像他的心，到死都忠实、都坚定。”
+
+===Original===
+Then she climbed up on to the window-ledge, and scrambled through the window, and took the piece of rope and let herself down on to the ground outside. And when she lit upon the ground, she heard the raven croaking above her, and her heart leapt for joy, and she began to run as fast as she could to get away from the village lest they might catch her again.
+
+===Chinese===
+随后她攀上窗沿，翻出窗外，抓着那截绳子溜到外面的地上。她一落地，便听见渡鸦在头顶呱呱地叫，心里欢喜得直跳，拔腿飞跑，尽快离村子远远的，生怕再被他们抓住。
+
+===Original===
+When she came again into the open country, she looked for the raven, and saw that it was flying in front of her as before, towards the distant mountains where she knew lay her home. She toiled on, for many days, but by now the summer had nearly passed away, and when she got into the high mountain land, she found that the cold winter had given signs of coming, and the trees were beginning to be bare, and there was a light white frost on the ground. It was far into the night when she arrived in the village, and the villagers were all asleep and their cottages shut. Outside the cottage where Othmar lived grew a big old ivy tree, and on this the raven perched, and underneath it Hulda lay down to wait the dawn and Othmar’s waking. She lay quiet for a bit, but when she saw a faint glimmering of light where the sun was going to rise, she felt she could be still no longer, and she sprang up and called, “Othmar, come down, I am here,” for she dreaded having to tell him before the other villagers that she had failed.
+
+===Chinese===
+她又来到旷野上，寻那渡鸦，见它照旧在她前面飞，朝着远方的群山——她知道她的家就在那山里。她一路跋涉了许多天；此时夏天已快过尽，走进高山地带时，她发现寒冷的冬天已有来的迹象：树木开始光秃，地面上结了薄薄一层白霜。她回到村里时已是深夜，村民们都睡了，家家门户紧闭。奥特玛住的小屋外长着一棵高大的老常春藤树，渡鸦便落在那上面；胡尔达在树下躺下，等天亮，等奥特玛醒来。她静静躺了一会儿，可一见太阳将要升起的地方泛起微微一线光，她便再也躺不住了，一跃而起，喊道：“奥特玛，下来吧，我在这儿。”因为她怕当着全村人的面告诉他，自己失败了。
+
+===Original===
+In a few moments the door of the cottage opened and Othmar came out, and ran to greet her, but she kept afar.
+
+===Chinese===
+不一刻，小屋的门开了，奥特玛跑出来迎接她，她却远远站住。
+
+===Original===
+“Othmar,” she cried, “I have done you no good, save that I have punished the wicked girl who took your voice. This snake killed her, so she will never sing as you did again. See.” And she held out the snake to him; it was curled round and still tied up with his hair, and as the sun began to shine it glittered brightly.
+
+===Chinese===
+“奥特玛，”她喊道，“我没帮上你的忙，只除了一件事：我惩治了抢走你嗓音的狠毒姑娘。这条蛇把她咬死了，她再也不能像你那样唱了。瞧。”她把蛇递给他看；蛇蜷成一团，仍用他的头发捆着，太阳一开始照耀，它便亮亮地闪光。
+
+===Original===
+“But I have done you no good, indeed rather harm,” Hulda went on, “for I have made you hope where there was no hope, and you have waited and expected that I should bring you back what you had lost, and I have not done it, and now I shall never hear you say my name ‘Hulda’ again,” and she wept so bitterly that the tears fell from her face, and dropped upon the snake which still she grasped. Othmar held out his hand, and tried to take her hand that he might kiss it, and as he did so, he touched the snake’s long tail, and it began to writhe and twist, and glisten more and more as the sun shone on it. And as he raised her hand to his mouth, Othmar tried to say her name “Hulda” with his poor dumb lips that could make no sound, and he breathed it on the snake, and it seemed as if the snake vibrated with the name, and suddenly it swelled and swelled, and shone still more brightly, and its mouth grew wide and burst Othmar’s hair which had bound it, and widened out till it was not a snake any more, but a curled golden trumpet, curled up as the snake had been, and like that which had been changed into the singing girl who stole Othmar’s voice. “Take it, Othmar, and blow,” cried Hulda, and he put it to his lips and cried “Hulda!” and Hulda heard her name echoing back in a burst of music from all around. At its sound the birds awoke in all the trees, and began their morning chorus, and the village folk ran to their windows to see what the trumpet’s peal had been, and saw Othmar standing with Hulda in his arms, and at their feet the bright trumpet which he had dropped. It lay on the ground, but as Othmar began to speak and to say, “Hulda, Hulda, you have brought it back, you have given me my voice again,” the trumpet broke into many pieces, and with every word crumbled, till there was nothing left but a little heap of shining golden sand, and from under it there glided out a dark green snake with yellow markings, and it slid away into the bushes and disappeared.
+
+===Chinese===
+“可我到底没帮上你的忙，说起来倒像害了你，”胡尔达接着说，“因为我叫你在没有希望的地方生了希望，你一直盼着、等着，等我把你失去的带回来，我却没有做到；如今我再也不会听见你说我的名字‘胡尔达’了。”她哭得那么伤心，泪水从脸上滚落，滴在她仍攥着的那条蛇身上。奥特玛伸出手，想拉过她的手来吻一吻；他这样做时，碰到了蛇的长尾巴，蛇便扭动、绞转起来，阳光照在上面，越闪越亮。他把她的手举到唇边，奥特玛用他那发不出声音的可怜的哑唇，竭力想说她的名字“胡尔达”，他把这名字呵在蛇身上；那蛇仿佛随着这名字颤动起来，忽然膨胀、膨胀，闪出更亮的光，嘴越张越大，绷断了捆着它的奥特玛的头发，越张越宽，直到不再是一条蛇，而是一支蜷曲的金号角，蜷成蛇原先盘着的模样，正像先前变成偷嗓少女的那一支。“拿起来，奥特玛，吹吧！”胡尔达喊道。他把它举到唇上，喊出一声“胡尔达！”胡尔达听见自己的名字化作一片乐音，从四面八方回响而来。这声音一响，四下树里的鸟儿都醒了，开始它们的晨曲；村民们奔到窗前，看那号角声是打哪里来的，只见奥特玛把胡尔达搂在怀里，脚边躺着他掉落的亮闪闪的号角。号角躺在地上；当奥特玛开口说起话来——“胡尔达，胡尔达，你把它带回来了，你把我的嗓音还给我了”——号角便碎成许多片，每说一个字便碎一层，直到什么都不剩，只留下一小堆闪亮的金沙；金沙底下滑出一条带黄斑的深绿蛇，钻进灌木丛，不见了。
+
+===Original===
+Then all the villagers rejoiced, and Hulda wept with happiness. And Othmar married Hulda, and his voice never left him again; but when long years after folk would tell him his voice was sweet and far more beautiful than the birds, he would say, “But it is not really my voice, it is my wife’s, Hulda’s, for I should have been dumb forever if she had not sought it and brought it back to me.”
+
+===Chinese===
+于是全村人都欢喜起来，胡尔达喜极而泣。奥特玛娶了胡尔达，他的嗓音再没有离开过他；可许多年后，每当有人夸他嗓音甜美、远胜过鸟儿，他总说：“这其实不是我的嗓音，是我妻子的，是胡尔达的；若不是她去寻了来、带了回来，我本要一辈子失声的。”
+
+## The Rain Maiden / 雨中少女
+
+===Original===
+Once upon a time there lived a shepherd and his wife, who lived in a very lonely little cottage far from town or village, near some mountains. It was a wild neighbourhood, and the wind blew across the mountains fiercely, and the rain often fell so heavily that it seemed as if the cottage would be washed away. One evening when the shepherd was out, there came on a great storm of rain which beat against the doors and the windows violently. As the shepherd’s wife sat listening to it by the fire, it seemed to her as if it sounded louder than she had ever heard it before, and the raindrops sounded like the knock of a hand that was knocking to gain admittance. It went on for a little time, till the shepherd’s wife could bear to listen to it no longer, and she rose and went to the door to open it, though she knew that she would let the wind and rain into the room. As she opened the door a gust of rain was blown in her face, and then she saw that in the doorway stood a woman who had been knocking. She was a tall woman wrapped in a grey cloak with long hair falling down her back. “Thank you,” she said. And though her voice was very low, the shepherd’s wife could hear it plainly through all the storm. “Thank you for opening the door to me. Many would have let me stand outside. Now may I come into your cottage and rest?”
+
+===Chinese===
+从前，有一个牧羊人和他的妻子，住在远离城镇的一座孤零零的小茅屋里，屋旁不远处便是群山。那是一处荒僻的地方，风从山间猛烈地刮过，雨也常常下得那么急，仿佛要把小屋整个冲走似的。一天傍晚，牧羊人出门去了，忽然来了一场大暴雨，雨点狠狠地砸在门窗上。牧羊人之妻坐在火炉边听着，只觉得这雨声比她平生听过的任何时候都响，雨点敲打着，就像一只手在叩门，求人放它进去。这声音响了有一阵子，牧羊人之妻实在听不下去了，便起身去开门，虽然她知道一开门，风和雨都会灌进屋里来。门一开，一阵急雨扑在她脸上，随后她看见门口站着一个方才一直在叩门的女子。那是个高高的女子，裹着一件灰斗篷，长长的头发披在背上。“谢谢您，”她说。她的声音虽然极低，牧羊人之妻却穿过满耳的风雨听得清清楚楚。“谢谢您为我开门。多少人都会任我站在门外的。现在，我能进您的茅屋歇一歇吗？”
+
+===Original===
+“How wet you must be!” cried the shepherd’s wife; “come in and rest, and let me give you food. Have you come from far?”
+
+“No, I come from quite near,” said the woman, and she came into the cottage as she spoke, and sat down in a chair near the door. “And I want no food, only a glass of water. I must go on directly, but I have not far to go, and I shall be no wetter than I am now.”
+
+===Chinese===
+“您一定浑身都湿透了吧！”牧羊人之妻喊道，“快进来歇歇，让我给您拿点吃的。您是从很远的地方来的吗？”
+
+“不，我住得很近。”那女子说着，走进屋来，在门边一把椅子上坐下，“我什么也不要，只要一杯清水。我马上还得赶路，好在路不远，我也不会再比现在更湿了。”
+
+===Original===
+The shepherd’s wife stared in surprise, for she saw that apparently the woman’s clothes were not wet at all. And what was stranger still, though she had thought she was only clad in a dull grey cloak, now she saw that she was covered with jewellery﻿—clear stones, like diamonds with many flashing colours; and she also saw that all her clothes were of the finest. She gave her a glass of water, and begged that as well she might give her other food, but the woman shook her head, and said no, water was all she needed. When she had drunk the water she gave back the glass to the shepherd’s wife, and said, “And so this is your home. Have you all that you want in life? Are you happy?”
+
+===Chinese===
+牧羊人之妻惊讶地望着她，因为她看见那女子的衣裳分明一点儿也没湿。更奇怪的是，方才她只当女子裹着一件暗灰的斗篷，如今却看见她周身缀满了珠宝——一颗颗清水般的宝石，像钻石一样闪着七彩的光；她还看出女子的衣裳件件都是最上等的料子。她递给她一杯清水，又恳求再给她弄些吃的，可女子摇了摇头，说不用了，清水便是她所要的一切。她喝完水，把杯子还给牧羊人之妻，说道：“原来这就是您的家。您这一生要的都齐备了吗？您过得幸福吗？”
+
+===Original===
+“Ay, we are happy enough,” said the shepherd’s wife, “save indeed for one thing. Ten years ago my little baby girl died, and I have no other children. I long for one sorely, that I might take care of it and make it happy, while it is little, and then in turn, when I am old, it would love and care for me.”
+
+===Chinese===
+“唉，我们够幸福的了，”牧羊人之妻说，“只是有一桩心事。十年前，我的小女婴夭折了，我再没有别的孩子。我多想要一个啊，好在它还小的时候照看它，让它快活；等我老了，它也会反过来爱我、照看我。”
+
+===Original===
+“And if you had a little child,” said the woman, rising up and standing before the shepherd’s wife, “you think you would really love it better than anything in the world. Many women say that, but few do it. Before long a little child will be born to you, and as long as you love it better than anything in the world it will remain with you, but when you love anything else better than your little daughter and her happiness, it will go from you; so remember my words. Goodbye,” and the woman walked to the door and went quietly out into the rain, and the shepherd’s wife saw her disappearing, and the rain pelting around her, but her clothes were not blown about, neither did the rain seem to wet her.
+
+===Chinese===
+“倘若您真的有了个小孩子，”那女子说着站起身来，立在牧羊人之妻面前，“您以为您会爱它胜过世上的一切。许多女人都这么说，可做到的没有几个。不久，您就会生下一个小女儿；只要您爱她胜过世上的一切，她便会留在您身边；可当您爱别的什么胜过爱您的小女儿和她的幸福时，她就会离开您。记住我的话。再见了。”那女子走到门口，静静地走进雨里去了。牧羊人之妻望着她的身影远去，雨点在她四周噼噼啪啪地砸落，可她的衣裳既没有被风吹乱，雨水也仿佛湿不了她分毫。
+
+===Original===
+A year passed away, and the shepherd’s wife had a tiny daughter, a lovely little baby with the bluest eyes and the softest skin; the evening she was born the wind howled and the rain fell as fiercely as on the night when the grey woman had come into the shepherd’s cottage. The shepherd and his wife both loved their little daughter very dearly, as well they might, as no fairer child was ever seen. But as she grew older, some things about her frightened her mother, and she had some ways of which she could not cure her.
+
+===Chinese===
+一年过去了，牧羊人之妻生下一个小小的女儿，是个可爱的小娃娃，生着一双最蓝最蓝的眼睛，皮肤细嫩柔软。她出生的那个傍晚，风呼啸，雨倾盆，正像灰衣女子（grey woman）来到牧羊人茅屋的那一夜一样。牧羊人夫妇都极疼爱他们的小女儿，这也难怪，谁也没见过比她更美的孩子。可是随着她渐渐长大，她身上有些地方叫母亲害怕，有些习性她怎么也纠正不过来。
+
+===Original===
+She would never go near a fire, however cold she was, neither did she love the sunshine, but always ran from it and crept into the shade; but when she heard the rain pattering against the windowpanes she would cry, “Listen, mother, listen to my brothers and sisters dancing,” and then she would begin to dance too in the cottage, her little feet pattering upon the boards; or, if she possibly could, she would run out on to the moor and dance, with the rain falling upon her, and her mother had much ado to get her to come back into the cottage, yet she never seemed to get very wet, nor did she catch cold.
+
+===Chinese===
+无论多冷，她从不肯靠近火炉；她也不爱阳光，总是躲着日头，缩到荫凉里去；可一听见雨点敲打窗棂，她便喊起来：“听呀，妈妈，听我的兄弟姐妹们跳舞啦！”接着她也在屋里跳起舞来，小脚踏得地板嗒嗒作响；要不就一溜烟跑到荒原上去，让雨浇着，在雨里跳舞，母亲要费好大的劲才能把她拽回屋里来。可她好像从不会淋得多湿，也从不着凉。
+
+===Original===
+A river ran near the cottage, and by it she would go and sit for hours dabbling her feet in the water, and singing sweet little songs to herself.
+
+===Chinese===
+茅屋附近流着一条河，她常到河边去，一坐就是几个钟头，把脚浸在水里拍打嬉戏，独自唱着甜甜的小曲儿。
+
+===Original===
+Still, in all other ways she was a good, affectionate girl, and did all that her mother told her, and seemed to love both her parents tenderly, and the shepherd’s wife would say to herself, “My only trouble is that when she is grown up, she will want to marry, and leave me, and I shall have to do without her.” Time passed, and the old shepherd died, but his wife and daughter still lived on in the little cottage, and the daughter grew to be a most beautiful young maiden. Her eyes were clear light-blue, like the colour of the far-off sea, but it was difficult to say what was the colour of her hair, save that it was very light, and hung in heavy masses over her brow and shoulders. Once or twice her mother felt sorely frightened about her; it was when spring showers were falling, and the young girl had gone into the little garden in front of the cottage to let the rain fall upon her head and face, as she loved to do, in spite of all her mother could say. Then she began to dance, as she always did when the rain fell, and as she danced the sun came out while the rain was yet falling. Her mother watched her from the cottage-window, but while she watched her it seemed to her as if her daughter was covered with jewels of every colour, clear and bright; they hung around her in chains, and made her look more like a king’s daughter than a shepherd’s girl. “Come in, child, come in,” called the shepherd’s wife, and when the young girl came in the cottage all traces of the jewels had gone, and when her mother upbraided her for going out to dance in the rain, she only answered, “It hurts no one, my mother, and it pleases me, why should you stop me?”
+
+===Chinese===
+不过在其他各方面，她都是个善良、有情有义的姑娘，母亲吩咐什么她都照做，对双亲也显得十分温柔亲爱。牧羊人之妻常自言自语：“我唯一的心事是，等她长大了，总要嫁人，要离开我，我就得没有她过日子了。”光阴流逝，老牧羊人去世了，妻子和女儿仍住在那座小茅屋里，女儿出落成了一位顶顶美丽的少女。她的眼睛是清澈的浅蓝色，像遥远海面的颜色；她的头发很难说清是什么颜色，只知道颜色极淡，沉甸甸地披在额前和肩头。有一两回，母亲为她担惊受怕：那是春雨纷纷的时候，少女不顾母亲怎样劝阻，照旧跑到茅屋前的小花园里，让雨落在她的头上脸上——她最爱的就是这个。接着她便跳起舞来，每逢下雨她总要跳舞的；她跳着跳着，雨还没停，太阳却出来了。母亲从茅屋的窗口望着她，可望着望着，只觉得女儿浑身缀满了五颜六色的珠宝，晶莹闪亮；珠宝一串串地悬在她周身，使她看上去不像牧羊人的女儿，倒像一位国王的女儿了。“进来，孩子，快进来。”牧羊人之妻喊道。少女走进屋来，珠宝的影子消失得干干净净。母亲责备她不该跑出去淋雨跳舞，她只答道：“这又不碍着谁，我的妈妈，我还欢喜得很，您为什么要拦我呢？”
+
+===Original===
+A little way from the cottage on the mountainside stood an old castle, where formerly the Kings of the land used to come and stay, but which now had not been used for very many years. One day, however, the shepherd’s wife saw great preparations were being made to beautify and adorn it, and she knew that the King and his son were coming to stay there again. Soon after they had arrived, the shepherd’s daughter went down to the river, as was her wont, and sat on the bank, dipping her feet in the ripples. Presently there came up a boat, and it was a grand young man dressed all in velvet and gold who leaned over the side to fish.
+
+===Chinese===
+离茅屋不远、半山腰上立着一座旧城堡（old castle），从前这个国家的历代国王常来小住，只是已经许多年不曾用了。可是有一天，牧羊人之妻看见人们在大大地修葺装点城堡，便知道老国王和他的儿子又要来住了。他们到了不久，牧羊人之女照着习惯下到河边，坐在岸上，把脚浸在涟漪里。不一会儿，驶来一条船，船边倚着一个华贵的年轻人，一身天鹅绒镶金的装束，正俯身钓鱼。
+
+===Original===
+“Who are you, and what are you doing here?” cried the shepherd’s daughter, for she was afraid of no one.
+
+“I am the King’s son,” said he, “and I am coming here to fish. Who are you, and where do you come from, for I have never seen such a beautiful maiden in my life?” and he looked at her and could scarce speak, so beautiful did she seem to him.
+
+“It is cruel to take the fishes out of the water,” cried the shepherd’s daughter, “leave them alone, and come and dance on the bank with me,” and she went under the shade of a large tree, and began to dance, and the King’s son watched her, and again he thought so beautiful a maid there had never been.
+
+===Chinese===
+“你是谁？在这儿做什么？”牧羊人之女喊道，因为她谁也不怕。
+
+“我是国王的儿子，”他说，“我来这儿钓鱼。你是谁？从哪里来？我生平从没见过这样美的少女。”他望着她，几乎说不出话来，她在他的眼里实在太美了。
+
+“把鱼儿从水里钓走，太狠心了，”牧羊人之女喊道，“别钓了，上岸来跟我一块儿在岸边跳舞吧。”她走到一棵大树的荫凉下，跳起舞来。国王的儿子望着她，心想这样美的少女，古往今来再没有第二个。
+
+===Original===
+Day after day he came down to the river to fish, and day after day he left the line and tackle to sit and watch the shepherd’s daughter, and each time found her more enchanting. Once he tried to kiss her hand, but she sprang from him and left him sitting in his boat alone. At last a day came when the Prince said to his father, “My father, you want me to wed so that I may have an heir to the throne, but there is only one woman that can ever be my wife, and that is the daughter of the poor woman who lives in the little cottage out yonder.”
+
+===Chinese===
+他日复一日地到河边钓鱼，又日复一日地撂下钓竿钓具，坐着看那牧羊人之女，每看一回，便觉得她更迷人一分。有一回他想吻她的手，她却一跃躲开，丢下他一个人坐在船里。终于有一天，王子对他的父亲说：“父王，您要我成婚，好为王位留下继承人；可天下只有一个女子配做我的妻子，就是住在那边小茅屋里的穷苦女人的女儿。”
+
+===Original===
+At first the old King was very wroth, but he loved his son well, and knew that nothing would shake him from his word, so he told him that if he would bring home his bride, he too would rejoice and love her as his daughter even though she be a beggar-maid. Then the young Prince rode down to the cottage, and went in and told the shepherd’s wife how he had seen her daughter, and loved her and wished to make her his wife, so that she would be Queen of the country.
+
+===Chinese===
+起初老国王大为恼怒，但他深爱儿子，也知道什么都不能动摇他的决心，便对他说，只要他把新娘娶回家来，哪怕她是个乞丐姑娘，自己也一样欢欢喜喜地疼她，拿她当女儿看待。于是年轻的王子骑马来到茅屋，进去对牧羊人之妻说，他怎样见到了她的女儿，怎样爱上了她，想要娶她为妻，让她做这个国家的王后。
+
+===Original===
+The shepherd’s wife went nearly wild with joy. “To think that my daughter should be the Queen,” she said to herself, and when her daughter came into the cottage she did not know how to contain herself, but folded her in her arms and kissed her, crying and declaring that never was woman so blessed.
+
+“Why, what has happened, my mother? and what has pleased you so?” said her daughter, while still the shepherd’s wife rejoiced and wept for joy.
+
+“It is the King’s son, my girl, the King’s own son, and he has just been here, and he loves you because you are so beautiful, and he will marry you and make you Queen of all the land. Was there ever such luck for a poor woman?”
+
+===Chinese===
+牧羊人之妻欢喜得几乎发了狂。“想想看，我的女儿要做王后了！”她自言自语道。女儿一进屋，她不知怎样才好，一把将她搂进怀里亲吻，哭着说自己是有史以来最有福气的女人。
+
+“哎呀，出什么事了，我的妈妈？什么让您这么欢喜？”女儿问，牧羊人之妻还在那儿喜极而泣。
+
+“是国王的儿子，我的孩子，是国王的亲儿子！他方才到这儿来过，他爱你，因为你长得这样美，他要娶你，要让你做全国的王后。一个穷苦女人哪有过这样的福气？”
+
+===Original===
+But the daughter only said, “But I don’t want to marry the King’s son, mother, or anyone. I will never be the wife of any man; I will stay with you and nurse you when you are old and sick, for I can live in no house but this cottage, and have no friend but my mother.”
+
+===Chinese===
+可女儿只说：“妈妈，我不想嫁给国王的儿子，也不嫁给任何人。我永远不做任何男人的妻子；我要留在您身边，等您老了病了，好服侍您，因为我除了这座茅屋，哪里也住不惯；除了妈妈，我一个亲人也没有。”
+
+===Original===
+On hearing this the shepherd’s wife became very angry, and told her daughter that she must be mad, and that she must wait for a day or two, and she would be only too thankful for the love of the King’s son, and for the honour he was going to do her in making her his Queen. But still the daughter shook her head, and said quite quietly, “I will never be the wife of the King’s son.” The shepherd’s wife did not dare tell the King’s son what her daughter had said, but told him that he had better speak to her himself if he wished to make her his wife. Then when he was again sitting in the boat on the river, and the maiden on the bank, the King’s son told her how much he loved her, and that he would share with her all that he had in this world. But the shepherd’s daughter only shook her head and said, “I will never live at the palace, and I will never be a Queen.”
+
+===Chinese===
+牧羊人之妻听了这话非常生气，说女儿准是疯了，说等过上一两天，她就会感激国王的儿子的爱情，感激他要立她为王后的荣耀了。可女儿仍旧摇着头，安安静静地说：“我永远不做国王的儿子的妻子。”牧羊人之妻不敢把女儿的话告诉国王的儿子，只说他若想娶她，最好亲自对她讲。后来，当他又坐在河中的船上、少女坐在岸上时，国王的儿子对她说，他多么爱她，愿意把此生所有的一切都与她分享。可牧羊人之女只是摇头说：“我永远不住宫殿，我永远不做王后。”
+
+===Original===
+The old King had ordered great preparations to be made for the wedding, which was to take place immediately, and all sorts of fine clothes were ordered for the shepherd’s daughter, that she might appear properly as the wife of the Prince, but for the few days just before the wedding, the rain fell as it had never been known to have fallen; it beat through the roofs of the cottages, and the river swelled and overflowed its banks; everyone was frightened, save indeed the shepherd’s daughter, who went out into the wet and danced as was her wont, letting the torrents fall upon her head and shoulders.
+
+===Chinese===
+老国王已下令为婚礼大事操办，婚期就在眼前；又给牧羊人之女订做了各式各样华丽的衣裳，好让她体体面面地做王子的妻子。可就在婚礼前的几天里，下起了前所未见的倾盆大雨；雨水穿透了茅屋的屋顶，河水暴涨，漫过两岸；人人都吓坏了，唯独牧羊人之女例外，她照旧走到雨里跳起舞来，任由急雨浇在头上肩上。
+
+===Original===
+But the evening before the wedding-day she knelt beside her mother’s side. “Dear mother,” she said, “let me stop with you and nurse you when you are old. Do not send me away to the palace to live with the King’s son.”
+
+Then the mother was very angry, and told her daughter that she was very ungrateful, and she ought to be thankful that such luck had come in her way, and who was she, the daughter of a poor shepherd, that she should object to marrying the King’s son?
+
+===Chinese===
+婚礼前一天的晚上，她跪在母亲身旁。“亲爱的妈妈，”她说，“让我留在您身边，等您老了，好服侍您。别把我送到宫殿里去，跟国王的儿子一起生活。”
+
+母亲气极了，骂女儿不知好歹，说这样的福气落到她头上，她该感激才是；她一个穷牧羊人的女儿，有什么资格嫌弃国王的儿子的婚事？
+
+===Original===
+All night long the rain fell in torrents, and when next day the shepherd’s daughter was dressed in all her finery, it was through pools on the ground that she had to step into the grand carriage which the King had sent to fetch her, and while the marriage-service was being read, the priest’s voice could scarcely be heard for the pattering of the drops upon the roof, and when they went into the castle to the banquet, the water burst through the doors opened to receive them, so that the King and the wedding guests had hard ado to keep dry. It was a grand feast, and the King’s son sat at one end of the table, and his young wife was beside him dressed in white and gold. All the courtiers and all the fine guests declared that surely the world had never contained such a beautiful young woman as their future Queen. But just when the goblets were filled with wine, to drink to the health of the bride and bridegroom, there came a cry, “The floods! the floods!” and the servants ran into the hall, crying out that the waters were pouring in, and in one moment the rooms were filled with water, and no one thought of anything but to save themselves. When the hurricane had subsided, and the waters gone down, they looked around for the Prince’s wife, who was nowhere to be found. Everyone said that she had been swept away by the torrents, and that she had been drowned in all her youth and beauty; only the shepherd’s wife wept alone, and remembered the words of the woman who came to her on the night of the storm: “When you love aught on earth better than your daughter and her happiness, she will go from you.”
+
+===Chinese===
+大雨整整下了一夜。第二天，牧羊人之女穿戴着满身华丽的衣饰，一路蹚过地上的积水，才登上国王派来接她的华贵马车；行婚礼的时候，雨点噼噼啪啪地打在屋顶上，牧师的声音几乎听不见；等他们走进城堡赴宴，那为他们敞开的大门里竟涌进水来，国王和宾客们费了好大的劲才保住一身干爽。那是一场盛大的婚宴，国王的儿子坐在长桌一端，年轻的新娘穿着白底金花的衣裳坐在他身旁。满朝的侍臣和贵客都说，天底下从来没有过他们未来王后这样美的女子。可就在酒杯斟满、正要举杯祝新郎新娘康健的时候，忽然有人喊起来：“洪水！洪水！”仆人们奔进大厅，叫嚷着大水灌进来了；一转眼，各间屋子都漫满了水，人人只顾逃命。等暴风雨平息、大水退去，人们四处寻找王子的妻子，却哪里也找不到。人人都说她被激流卷走了，说她正当青春年少、花容月貌，就这样淹死了；只有牧羊人之妻独自垂泪，想起了那个暴风雨之夜来叩门的女子说的话：“当您爱世上别的什么胜过爱您的女儿和她的幸福时，她就会离开您。”
+
+===Original===
+The King’s son mourned his wife, and for long would not be comforted; but when many years had passed, he married a beautiful Princess, and with her lived very happily; only when the rain fell in torrents and beat against the windowpanes it would seem to him as if he heard the sound of dancing feet, and a voice that called out, “Come and dance with me, come and dance with me and my brothers and sisters, oh, King’s son, and feel our drops upon your face.”
+
+===Chinese===
+国王的儿子哀悼妻子，久久不能释怀；可是许多年过去后，他娶了一位美丽的公主，同她过得十分美满。只是每当大雨倾盆、敲打着窗棂的时候，他仿佛总会听见一阵跳舞的脚步声，还有一个声音在呼唤：“来同我跳舞吧，来同我和我的兄弟姐妹们跳舞吧，噢，国王的儿子，来感觉我们的雨点落在你脸上。”
+
 ## The Ploughman and the Gnome / 农夫与地精
 
 ===Original===
@@ -2227,1533 +3757,3 @@ But the gnome made no reply, but scuttled down through the hole as fast as it co
 
 ===Chinese===
 可地精不答话，只顾飞快地钻进洞里去了，农夫和妻子喜得放声大笑。那是他们最后一次见着她，她准是一去不回了；可他们知道她留下了几分好运气，因为两口子此后一辈子都过得快快活活。
-
-## The Pool and the Tree / 池塘与树
-
-===Original===
-Once there was a tree standing in the middle of a vast wilderness, and beneath the shade of its branches was a little pool, over which they bent. The pool looked up at the tree and the tree looked down at the pool, and the two loved each other better than anything else on earth. And neither of them thought of anything else but each other, or cared who came and went in the world around them.
-
-“But for you and the shade you give me I should have been dried up by the sun long ago,” said the pool.
-
-“And if it were not for you and your shining face, I should never have seen myself, or have known what my boughs and blossoms were like,” answered the tree.
-
-===Chinese===
-从前，在一片广袤的荒野中央，立着一棵树，枝条的浓荫下覆着一泓小小的池塘，枝条向水面俯身弯垂。池塘仰望着树，树俯视着池塘，它们彼此相爱，胜过世上的一切。它们心里除了对方再无别念，也不去理会周遭的世界里谁来了、谁又走了。
-
-“若不是有你，有你给我遮荫，我早叫太阳晒干了。”池塘说。
-
-“若不是有你，有你这张莹亮的脸，我永远照不见自己的模样，也不会知道我的枝桠和花朵生得如何。”树回答道。
-
-===Original===
-Every year when the leaves and flowers had died away from the branches of the tree, and the cold winter came, the little pool froze over and remained hard and silent till the spring; but directly the sun’s rays thawed it, it again sparkled and danced as the wind blew upon it, and it began to watch its beloved friend, to see the buds and leaves reappear, and together they counted the leaves and blossoms as they came forth.
-
-One day there rode over the moorland a couple of travellers in search of rare plants and flowers. At first they did not look at the tree, but as they were hot and tired they got off their horses, and sat under the shade of the boughs, and talked of what they had been doing. “We have not found much,” said one gloomily; “it seemed scarcely worth while to come so far for so little.”
-
-“One may hunt for many years before one finds anything very rare,” answered the elder traveller. “Well, we have not done, and who knows but what we may yet have some luck?” As he spoke he picked up one of the fallen leaves of the tree which lay beside him, and at once he sprang to his feet, and pulled down one of the branches to examine it. Then he called to his comrade to get up, and he also closely examined the leaves and blossoms, and they talked together eagerly, and at length declared that this was the best thing they had found in all their travels. But neither the pool nor the tree heeded them, for the pool lay looking lovingly up to the tree, and the tree gazed down at the clear water of the pool, and they wanted nothing more, and by and by the travellers mounted their horses and rode away.
-
-===Chinese===
-每年，当树叶和花朵从枝头凋尽、寒冬来临时，小池塘便封冻起来，坚硬而缄默地挨到春天；可太阳的光线一将它消融，它便又波光潋滟、随风起舞，开始守望它亲爱的朋友，看芽苞和绿叶重新萌出，它们又一同数点着陆续绽开的叶子和花朵。
-
-一天，荒原上来了两个寻访奇花异草的旅人。起初他们并没有留意这棵树，但走得又热又累，便下了马，坐在枝条的荫凉里，说起各自的见闻。“我们没找到什么，”其中一个闷闷不乐地说，“跑这么远只得了这么点东西，似乎不值当。”
-
-“要寻到真正稀罕的东西，得先寻上许多年呢。”年长的旅人答道，“好了，我们还没有完，谁知道运气会不会就来了呢？”说话间，他随手拾起身旁一片树上落下的叶子，顿时一跃而起，拉低一根枝条细看。他又唤同伴起身，那人也细细察看了这些叶子和花朵，两人热切地议论了一番，最后宣称这是他们此行所觅得的最好的东西。可是池塘和树都没有理会他们——池塘正含情仰望着的，是树；树正凝眸俯视着的，是池塘清澈的水。它们再无所求，不多时，旅人们便上马离去。
-
-===Original===
-The summer passed and the cold winds of autumn blew.
-
-“Soon your leaves will drop and you will fall asleep for the winter, and we must bid each other goodbye,” said the pool.
-
-“And you too when the frost comes will be numbed to ice,” answered the tree; “but never mind, the spring will follow, and the sun will wake us both.”
-
-===Chinese===
-夏天过去了，秋风带着寒意吹了起来。
-
-“不久你的叶子就要落尽，你就要睡去度过冬天，我们也该彼此道别了。”池塘说。
-
-“等到霜降下来，你也会冻僵成冰。”树答道，“不过别怕，春天随后就来，太阳会把我们俩一起唤醒。”
-
-===Original===
-But long before the winter had set in, ere yet the last leaf had fallen, there came across the prairie a number of men riding on horses and mules, bringing with them a long wagon. They rode straight to the tree, and foremost among them were the two travellers who had been there before.
-
-“Why do they come? What do they want?” cried the pool uneasily; but the tree feared nothing. The men had spades and pickaxes, and began to dig a deep ditch all round the tree’s roots, and then they dug beneath them, and at last both the pool and the tree saw that they were going to dig it up.
-
-“What are you doing? Why are you trying to wrench up my roots and to move me?” cried the tree; “don’t you know that I shall die if you drag me from my pool which has fed and loved me all my life?” And the pool said, “Oh, what can they want? Why do they take you? The sun will come and dry me up without your shade, and I never, never shall see you again.” But the men heard nothing, and continued to dig at the root of the tree till they had loosened all the earth round it, and then they lifted it and wrapped big cloths round it and put it on their wagon and drove away with it.
-
-===Chinese===
-然而冬天还远未到来，最后一片叶子也尚未落尽，荒野上便驰来一群骑马骑骡的人，还带着一辆长长的马车。他们径直朝树而来，走在最前面的，正是先前到过的那两个旅人。
-
-“他们来做什么？他们想要什么？”池塘不安地喊道；树却什么都不怕。那些人带着铁锹和镐头，围着树根挖起一道深沟，继而又往底下掏去，到后来，池塘和树都明白过来：他们是要把它掘走。
-
-“你们在做什么？为什么要把我的根拔起、要把我搬走？”树喊道，“你们不知道吗？若是把我从池塘身边拖走——它滋养了我一生，也爱了我一生——我是会死的。”池塘则说：“唉，他们能想要什么呢？为什么要把你带走？没有你的荫凉，太阳一来就会把我晒干，我再也、再也见不到你了。”可是那些人什么也没听见，只顾在树根旁挖个不停，直到四周的泥土尽数松动，才把它抬起来，用大幅的布裹住，放上车运走了。
-
-===Original===
-Then for the first time the pool looked straight up at the sky without seeing the delicate tracery made by the leaves and twigs against the blue, and it called out to all things near it: “My tree, my tree, where have they taken my tree? When the hot sun comes it will dry me up, if it shines down on me without the shade of my tree.” And so loudly it mourned and lamented that the birds flying past heard it, and at last a swallow paused on the wing, and hovering near its surface, asked why it grieved so bitterly. “They have taken my tree,” cried the pool, “and I don’t know where it is; I cannot move or look to right or left, so I shall never see it again.”
-
-“Ask the moon,” said the swallow. “The moon sees everywhere, and she will tell you. I am flying away to warmer countries, for the winter will soon be here. Goodbye, poor pool.”
-
-At night, when the moon rose, and the pool looked up and saw its beautiful white face, it remembered the swallow’s words, and called out to ask its aid.
-
-===Chinese===
-这时，池塘生平第一次直直地仰望天空，却再也看不见枝叶在蓝天上织出的玲珑图案；它向身边的一切呼喊：“我的树，我的树，他们把我的树带到哪里去了？等炎炎烈日来临，若无我的树遮荫，它会把我晒干的。”它哀哀恸哭，声气悲切，连飞过的鸟儿都听见了。终于有一只燕子敛翅停住，在水面上方盘旋，问它为何这样伤心。“他们把我的树带走了，”池塘喊道，“我不知道它在哪里；我不能动，也不能左顾右盼，所以我再也见不到它了。”
-
-“去问月亮吧，”燕子说，“月亮什么都看得见，她会告诉你的。我要飞往温暖的地方去了，冬天很快就要来了。再见吧，可怜的池塘。”
-
-夜里，月亮升起来，池塘仰头望见她那皎洁美丽的脸，想起了燕子的话，便开口求她相助。
-
-===Original===
-“Find me my tree,” it prayed; “you shone through its branches and know it well, and you can see all over the world; look for my tree, and tell me where they have taken it. Perhaps they have torn it in pieces or burnt it up.”
-
-“Nay,” cried the moon, “they have done neither, for I saw it a few hours ago when I shone near it. They have taken it many miles away and it is planted in a big garden, but it has not taken root in the earth, and its foliage is fading. The men who took it prize it heartily, and strangers come from far and near to look at it, because they say it is so rare, and there are only one or two like it in the world.”
-
-On hearing this the pool felt itself swell with pride that the tree should be so much admired; but then it cried in anguish, “And I shall never see it again, for I can never move from here.”
-
-===Chinese===
-“替我找回我的树吧，”它祈求道，“你曾照彻它的枝桠，最熟识它；你能望遍整个世界。去找找我的树，告诉我他们把它带到哪里去了。也许他们已把它撕碎，或是烧掉了。”
-
-“不，”月亮喊道，“都没有。几个时辰前我还照在它近旁呢。他们把它带到好几英里之外，栽在一座大花园里，可它没有在泥土里生根，枝叶正日渐凋萎。带走它的人万分珍爱它，远近的陌生人纷纷赶来看它，因为它实在太稀罕，世上这样的树只有一两棵。”
-
-听了这话，池塘觉得自己因骄傲而涨满了——树竟这样受人赞赏；可随即它又痛苦地喊道：“可我再也见不到它了，我永远离不开这里。”
-
-===Original===
-“That is nonsense,” cried a little cloud that was sailing near; “I was once in the earth like you. Tomorrow, if the sun shines brightly, he will draw you up into the sky, and you can sail along till you find your tree.”
-
-“Is that true?” cried the pool, and all that night it rested in peace waiting for the sun to rise. Next day there were no clouds, and when the pool saw the sun shining it cried, “Draw me up into the sky, dear Sun, that I may be a little cloud and sail all the world over, till I can find my beloved tree.”
-
-===Chinese===
-“那是傻话，”一朵正在近旁飘行的小云朵喊道，“我从前也像你一样待在地上。明天，只要太阳明亮地照耀，他就会把你引上天去，你便可以一路飘游，直到找见你的树。”
-
-“这是真的吗？”池塘喊道。那一夜它安安稳稳地歇着，静候太阳升起。第二天万里无云，池塘见太阳照耀，便喊道：“把我引上天去吧，亲爱的太阳，让我化作一朵小云朵，飘遍整个世界，直到找见我亲爱的树。”
-
-===Original===
-When the sun heard it, he threw down hundreds of tiny golden threads which dropped over the pool, and slowly and gradually it began to change and grow thinner and lighter, and to rise through the air, till at last it had quite left the earth, and where it had lain before, there was nothing but a dry hole, but the pool itself was transformed into a tiny cloud, and was sailing above in the blue sky in the sunshine. There were many other little clouds in the sky, but our little cloud kept apart from them all. It could see far and near over a great space of country, but nowhere could it espy the tree, and again it turned to the sun for help. “Can you see?” it cried. “You who see everywhere, where is my tree?”
-
-“You can’t see it yet,” answered the sun, “for it is away on the other side of the world, but presently the wind will begin to blow and it will blow you till you find it.”
-
-===Chinese===
-太阳听见了，便抛下千百缕细小的金线，纷纷落在池塘身上。池塘缓缓地变了，越来越轻、越来越薄，袅袅升入空中，直到整个儿离开了地面。它原先躺着的地方，只剩一个干涸的坑洼；而池塘自己，已化作一朵小小的云，正在蓝天里沐着阳光徐徐飘行。天上还有许多别的小云朵，可我们这朵小云朵谁也不挨着。它居高望远，方圆百里的原野尽收眼底，却哪里也望不见那棵树，于是又向太阳求助。“你看得见吗？”它喊道，“你这无所不见的，我的树在哪里？”
-
-“你还看不见它，”太阳答道，“它在世界的另一头呢。不过一会儿风就要刮起来，会一路把你吹到找见它为止。”
-
-===Original===
-Then the wind arose, and the cloud sailed along swiftly, looking everywhere as it went for the tree. It could have had a merry time if it had not longed so for its friend. Everywhere was the golden sunlight shining through the bright blue sky, and the other clouds tumbled and danced in the wind and laughed for joy.
-
-“Why do you not come and dance with us?” they cried; “why do you sail on so rapidly?”
-
-“I cannot stay, I am seeking a lost friend,” answered the cloud, and it scudded past them, leaving them to roll over and over, and tumble about, and change their shapes, and divide and separate, and play a thousand pranks.
-
-===Chinese===
-于是风起了，云朵疾疾飘行，一路四处寻找那棵树。若不是这样苦苦思念着朋友，它本可以过得快活惬意。处处是金色的阳光穿过明净的蓝天，别的云朵在风里翻滚、跳舞，笑得欢畅。
-
-“你为什么不来和我们一同跳舞？”它们喊道，“你为什么飘得这样急？”
-
-“我停不得，我在寻一位失散的朋友。”云朵答道，从它们身旁掠过，任凭它们翻来滚去、挤作一团，变换着身形，散了又聚，耍着千百样的把戏。
-
-===Original===
-For many hundred miles the wind blew the little cloud, then it said, “Now I am tired and shall take you no further, but soon the west wind will come and it will take you on; goodbye.” And at once the wind stopped blowing and dropped to rest on the earth; and the cloud stood still in the sky and looked all around.
-
-“I shall never find it,” it sighed. “It will be dead before I come.”
-
-Presently the sun went down and the moon rose, then the west wind began to blow gently and moved the cloud slowly along.
-
-===Chinese===
-风把这朵小云朵吹了数百英里，然后说：“我累了，不能再送你了。不过西风就快来，他会接着送你。再会。”话音一落，风便停息，落到地上歇息去了；云朵停在半空，四下张望。
-
-“我再也找不到它了，”它叹道，“不等我到，它就要死了。”
-
-不多时，太阳落了，月亮升起来，随后西风轻轻地吹起，缓缓推着云朵前行。
-
-===Original===
-“Which way should I go, where is it?” entreated the cloud.
-
-“I know; I will take you straight to it,” said the west wind. “The north wind has told me. I blew by the tree today; it was drooping, but when I told it that you had risen to the sky and were seeking it, it revived and tried to lift its branches. They have planted it in a great garden, and there are railings round it and no one may touch it; and there is one gardener who has nothing to do but to attend to it, and people come from far and near to look at it because it is so rare, and they have only found one or two others like it, but it longs to be back in the desert, stooping over you and seeing its face in your water.”
-
-===Chinese===
-“我该往哪儿走？它在哪里？”云朵恳求道。
-
-“我知道，我带你径直到它那儿去。”西风说，“是北风告诉我的。今天我从树旁吹过，它正蔫蔫地垂着；可我一告诉它你已升上天空、正在寻它，它便振作起来，竭力抬起枝条。他们把它栽在一座大花园里，四周围着栏杆，谁也不许碰它；还有一位园丁，什么别的事都不做，专司照料它。人们从远近各地赶来看它，因为它太稀罕了，世上只又寻得出一两棵同类的树。可它一心只想回到荒野去，俯身向着你的怀抱，在你的水里照见自己的脸。”
-
-===Original===
-“Make haste, then,” cried the cloud, “lest before I reach it I fall to pieces with joy at the thought of seeing it.”
-
-“How foolish you are!” said the wind. “Why should you give yourself up for a tree? You might dance about in the sky for long yet, and then you might drop into the sea and mix with the waves and rise again with them to the sky, but if you fall about the tree you will go straight into the dark earth, and perhaps you will always remain there, for at the roots of the tree they have made a deep hole and the sun cannot draw you up through the earth under the branches.”
-
-“Then that will be what I long for,” cried the cloud. “For then I can lie in the dark where no one may see me, but I shall be close to my tree, and I can touch its roots and feed them, and when the raindrops fall from its branches they will run down to me and tell me how they look.”
-
-===Chinese===
-“那就快些吧，”云朵喊道，“只怕还没到它跟前，我一想到就要见着它，欢喜得先碎掉了。”
-
-“你多傻呀！”风说，“何必为一棵树把自己整个儿舍掉呢？你尽可以在天上再舞上许久，然后落进大海，同波浪融为一体，再随它们升回天上。可你若在树旁落下来，就会径直沉进黑暗的泥土里，也许就永远留在那儿了——他们在树根四周挖了一个深洞，太阳没法穿透枝下的泥土再把你引上天去。”
-
-“那正是我所盼望的呀。”云朵喊道，“那样我就能躺在黑暗里，谁也看不见我，却紧贴着我亲爱的树；我能摸到它的根，滋养它们。等雨珠从它枝头落下，它们会顺着泥土流到我身边，告诉我它们看到了什么。”
-
-===Original===
-“You are foolish,” said the wind again; “but you shall have what you want.”
-
-The wind blew the cloud low down near the earth till it found itself over a big garden, in which there were all sorts of trees and shrubs, and such soft green grass as the cloud had never seen before. And there in the middle of the grass, in a bed of earth to itself, with a railing round it so that no one could injure it, was the tree which the cloud had come so far to seek. Its leaves were falling off, its branches were drooping, and its buds dropped before they opened, and the poor tree looked as if it were dying.
-
-“There is my tree, my tree!” called the cloud. “Blow me down, dear wind, so that I may fall upon it.”
-
-===Chinese===
-“你真傻。”风又说，“不过，你会如愿的。”
-
-风把云朵吹得低低的，贴近地面，直到它来到一座大花园的上空。园中栽着各式各样的树木灌丛，还有云朵从未见过的那样柔软青翠的草地。草地中央，有一方专属的土床，四周围着栏杆，谁也伤不着它——正是云朵远道而来寻觅的那棵树。它的叶子纷纷凋落，枝条低垂，芽苞未及绽开便掉下了，可怜的树看上去就像要死了。
-
-“我的树在那儿，我的树！”云朵唤道，“把我吹下去吧，亲爱的风，好让我落在它身上。”
-
-===Original===
-The wind blew the cloud lower and lower, till it almost touched the top branches of the tree. Then it broke and fell in a shower, and crept down through the earth to its roots, and when it felt its drops the tree lifted up its leaves and rejoiced, for it knew that the pool it had loved so had followed it.
-
-“Have you come at last?” it cried. “Then we need never be parted again.”
-
-===Chinese===
-风把云朵越吹越低，低得几乎碰着树的顶枝。云朵终于碎裂，化作一阵骤雨落下，渗过泥土，淌到树根旁。树一觉出这些水滴，便扬起叶子，欣喜万分——它知道，它深爱着的池塘，一路追随它来了。
-
-“你终于来了？”它喊道，“那我们再也不必分离了。”
-
-===Original===
-In the morning when the gardeners came they found the tree looking quite fresh and well, and its leaves quite green and crisp. “The cool wind last night revived it,” they said, “and it looks as if it had rained too in the night, for round here the earth is quite damp.” But they did not know that under the earth at the tree’s roots lay the pool, and that that was what had saved the tree.
-
-And there it lies to this day, hidden away in the darkness where no one can see it, but the tree feels it with its roots, and blooms in splendour, and people come from far and near to admire it.
-
-===Chinese===
-清晨，园丁们来了，见树容光焕发、精神抖擞，叶子青翠饱满。“昨夜凉风使它缓过来了，”他们说，“夜里像是还下过雨，这一带的泥土都挺湿润的。”可他们不知道，树的根下、泥土深处，躺着的是池塘——救了这棵树的，正是它。
-
-它至今仍躺在那里，藏在那无人得见的黑暗里；而树用根须感受着它，开得繁花似锦、光华璀璨，人们从远近各地赶来，赞叹不已。
-
-## The Rain Maiden / 雨中少女
-
-===Original===
-Once upon a time there lived a shepherd and his wife, who lived in a very lonely little cottage far from town or village, near some mountains. It was a wild neighbourhood, and the wind blew across the mountains fiercely, and the rain often fell so heavily that it seemed as if the cottage would be washed away. One evening when the shepherd was out, there came on a great storm of rain which beat against the doors and the windows violently. As the shepherd’s wife sat listening to it by the fire, it seemed to her as if it sounded louder than she had ever heard it before, and the raindrops sounded like the knock of a hand that was knocking to gain admittance. It went on for a little time, till the shepherd’s wife could bear to listen to it no longer, and she rose and went to the door to open it, though she knew that she would let the wind and rain into the room. As she opened the door a gust of rain was blown in her face, and then she saw that in the doorway stood a woman who had been knocking. She was a tall woman wrapped in a grey cloak with long hair falling down her back. “Thank you,” she said. And though her voice was very low, the shepherd’s wife could hear it plainly through all the storm. “Thank you for opening the door to me. Many would have let me stand outside. Now may I come into your cottage and rest?”
-
-===Chinese===
-从前，有一个牧羊人和他的妻子，住在远离城镇的一座孤零零的小茅屋里，屋旁不远处便是群山。那是一处荒僻的地方，风从山间猛烈地刮过，雨也常常下得那么急，仿佛要把小屋整个冲走似的。一天傍晚，牧羊人出门去了，忽然来了一场大暴雨，雨点狠狠地砸在门窗上。牧羊人之妻坐在火炉边听着，只觉得这雨声比她平生听过的任何时候都响，雨点敲打着，就像一只手在叩门，求人放它进去。这声音响了有一阵子，牧羊人之妻实在听不下去了，便起身去开门，虽然她知道一开门，风和雨都会灌进屋里来。门一开，一阵急雨扑在她脸上，随后她看见门口站着一个方才一直在叩门的女子。那是个高高的女子，裹着一件灰斗篷，长长的头发披在背上。“谢谢您，”她说。她的声音虽然极低，牧羊人之妻却穿过满耳的风雨听得清清楚楚。“谢谢您为我开门。多少人都会任我站在门外的。现在，我能进您的茅屋歇一歇吗？”
-
-===Original===
-“How wet you must be!” cried the shepherd’s wife; “come in and rest, and let me give you food. Have you come from far?”
-
-“No, I come from quite near,” said the woman, and she came into the cottage as she spoke, and sat down in a chair near the door. “And I want no food, only a glass of water. I must go on directly, but I have not far to go, and I shall be no wetter than I am now.”
-
-===Chinese===
-“您一定浑身都湿透了吧！”牧羊人之妻喊道，“快进来歇歇，让我给您拿点吃的。您是从很远的地方来的吗？”
-
-“不，我住得很近。”那女子说着，走进屋来，在门边一把椅子上坐下，“我什么也不要，只要一杯清水。我马上还得赶路，好在路不远，我也不会再比现在更湿了。”
-
-===Original===
-The shepherd’s wife stared in surprise, for she saw that apparently the woman’s clothes were not wet at all. And what was stranger still, though she had thought she was only clad in a dull grey cloak, now she saw that she was covered with jewellery﻿—clear stones, like diamonds with many flashing colours; and she also saw that all her clothes were of the finest. She gave her a glass of water, and begged that as well she might give her other food, but the woman shook her head, and said no, water was all she needed. When she had drunk the water she gave back the glass to the shepherd’s wife, and said, “And so this is your home. Have you all that you want in life? Are you happy?”
-
-===Chinese===
-牧羊人之妻惊讶地望着她，因为她看见那女子的衣裳分明一点儿也没湿。更奇怪的是，方才她只当女子裹着一件暗灰的斗篷，如今却看见她周身缀满了珠宝——一颗颗清水般的宝石，像钻石一样闪着七彩的光；她还看出女子的衣裳件件都是最上等的料子。她递给她一杯清水，又恳求再给她弄些吃的，可女子摇了摇头，说不用了，清水便是她所要的一切。她喝完水，把杯子还给牧羊人之妻，说道：“原来这就是您的家。您这一生要的都齐备了吗？您过得幸福吗？”
-
-===Original===
-“Ay, we are happy enough,” said the shepherd’s wife, “save indeed for one thing. Ten years ago my little baby girl died, and I have no other children. I long for one sorely, that I might take care of it and make it happy, while it is little, and then in turn, when I am old, it would love and care for me.”
-
-===Chinese===
-“唉，我们够幸福的了，”牧羊人之妻说，“只是有一桩心事。十年前，我的小女婴夭折了，我再没有别的孩子。我多想要一个啊，好在它还小的时候照看它，让它快活；等我老了，它也会反过来爱我、照看我。”
-
-===Original===
-“And if you had a little child,” said the woman, rising up and standing before the shepherd’s wife, “you think you would really love it better than anything in the world. Many women say that, but few do it. Before long a little child will be born to you, and as long as you love it better than anything in the world it will remain with you, but when you love anything else better than your little daughter and her happiness, it will go from you; so remember my words. Goodbye,” and the woman walked to the door and went quietly out into the rain, and the shepherd’s wife saw her disappearing, and the rain pelting around her, but her clothes were not blown about, neither did the rain seem to wet her.
-
-===Chinese===
-“倘若您真的有了个小孩子，”那女子说着站起身来，立在牧羊人之妻面前，“您以为您会爱它胜过世上的一切。许多女人都这么说，可做到的没有几个。不久，您就会生下一个小女儿；只要您爱她胜过世上的一切，她便会留在您身边；可当您爱别的什么胜过爱您的小女儿和她的幸福时，她就会离开您。记住我的话。再见了。”那女子走到门口，静静地走进雨里去了。牧羊人之妻望着她的身影远去，雨点在她四周噼噼啪啪地砸落，可她的衣裳既没有被风吹乱，雨水也仿佛湿不了她分毫。
-
-===Original===
-A year passed away, and the shepherd’s wife had a tiny daughter, a lovely little baby with the bluest eyes and the softest skin; the evening she was born the wind howled and the rain fell as fiercely as on the night when the grey woman had come into the shepherd’s cottage. The shepherd and his wife both loved their little daughter very dearly, as well they might, as no fairer child was ever seen. But as she grew older, some things about her frightened her mother, and she had some ways of which she could not cure her.
-
-===Chinese===
-一年过去了，牧羊人之妻生下一个小小的女儿，是个可爱的小娃娃，生着一双最蓝最蓝的眼睛，皮肤细嫩柔软。她出生的那个傍晚，风呼啸，雨倾盆，正像灰衣女子（grey woman）来到牧羊人茅屋的那一夜一样。牧羊人夫妇都极疼爱他们的小女儿，这也难怪，谁也没见过比她更美的孩子。可是随着她渐渐长大，她身上有些地方叫母亲害怕，有些习性她怎么也纠正不过来。
-
-===Original===
-She would never go near a fire, however cold she was, neither did she love the sunshine, but always ran from it and crept into the shade; but when she heard the rain pattering against the windowpanes she would cry, “Listen, mother, listen to my brothers and sisters dancing,” and then she would begin to dance too in the cottage, her little feet pattering upon the boards; or, if she possibly could, she would run out on to the moor and dance, with the rain falling upon her, and her mother had much ado to get her to come back into the cottage, yet she never seemed to get very wet, nor did she catch cold.
-
-===Chinese===
-无论多冷，她从不肯靠近火炉；她也不爱阳光，总是躲着日头，缩到荫凉里去；可一听见雨点敲打窗棂，她便喊起来：“听呀，妈妈，听我的兄弟姐妹们跳舞啦！”接着她也在屋里跳起舞来，小脚踏得地板嗒嗒作响；要不就一溜烟跑到荒原上去，让雨浇着，在雨里跳舞，母亲要费好大的劲才能把她拽回屋里来。可她好像从不会淋得多湿，也从不着凉。
-
-===Original===
-A river ran near the cottage, and by it she would go and sit for hours dabbling her feet in the water, and singing sweet little songs to herself.
-
-===Chinese===
-茅屋附近流着一条河，她常到河边去，一坐就是几个钟头，把脚浸在水里拍打嬉戏，独自唱着甜甜的小曲儿。
-
-===Original===
-Still, in all other ways she was a good, affectionate girl, and did all that her mother told her, and seemed to love both her parents tenderly, and the shepherd’s wife would say to herself, “My only trouble is that when she is grown up, she will want to marry, and leave me, and I shall have to do without her.” Time passed, and the old shepherd died, but his wife and daughter still lived on in the little cottage, and the daughter grew to be a most beautiful young maiden. Her eyes were clear light-blue, like the colour of the far-off sea, but it was difficult to say what was the colour of her hair, save that it was very light, and hung in heavy masses over her brow and shoulders. Once or twice her mother felt sorely frightened about her; it was when spring showers were falling, and the young girl had gone into the little garden in front of the cottage to let the rain fall upon her head and face, as she loved to do, in spite of all her mother could say. Then she began to dance, as she always did when the rain fell, and as she danced the sun came out while the rain was yet falling. Her mother watched her from the cottage-window, but while she watched her it seemed to her as if her daughter was covered with jewels of every colour, clear and bright; they hung around her in chains, and made her look more like a king’s daughter than a shepherd’s girl. “Come in, child, come in,” called the shepherd’s wife, and when the young girl came in the cottage all traces of the jewels had gone, and when her mother upbraided her for going out to dance in the rain, she only answered, “It hurts no one, my mother, and it pleases me, why should you stop me?”
-
-===Chinese===
-不过在其他各方面，她都是个善良、有情有义的姑娘，母亲吩咐什么她都照做，对双亲也显得十分温柔亲爱。牧羊人之妻常自言自语：“我唯一的心事是，等她长大了，总要嫁人，要离开我，我就得没有她过日子了。”光阴流逝，老牧羊人去世了，妻子和女儿仍住在那座小茅屋里，女儿出落成了一位顶顶美丽的少女。她的眼睛是清澈的浅蓝色，像遥远海面的颜色；她的头发很难说清是什么颜色，只知道颜色极淡，沉甸甸地披在额前和肩头。有一两回，母亲为她担惊受怕：那是春雨纷纷的时候，少女不顾母亲怎样劝阻，照旧跑到茅屋前的小花园里，让雨落在她的头上脸上——她最爱的就是这个。接着她便跳起舞来，每逢下雨她总要跳舞的；她跳着跳着，雨还没停，太阳却出来了。母亲从茅屋的窗口望着她，可望着望着，只觉得女儿浑身缀满了五颜六色的珠宝，晶莹闪亮；珠宝一串串地悬在她周身，使她看上去不像牧羊人的女儿，倒像一位国王的女儿了。“进来，孩子，快进来。”牧羊人之妻喊道。少女走进屋来，珠宝的影子消失得干干净净。母亲责备她不该跑出去淋雨跳舞，她只答道：“这又不碍着谁，我的妈妈，我还欢喜得很，您为什么要拦我呢？”
-
-===Original===
-A little way from the cottage on the mountainside stood an old castle, where formerly the Kings of the land used to come and stay, but which now had not been used for very many years. One day, however, the shepherd’s wife saw great preparations were being made to beautify and adorn it, and she knew that the King and his son were coming to stay there again. Soon after they had arrived, the shepherd’s daughter went down to the river, as was her wont, and sat on the bank, dipping her feet in the ripples. Presently there came up a boat, and it was a grand young man dressed all in velvet and gold who leaned over the side to fish.
-
-===Chinese===
-离茅屋不远、半山腰上立着一座旧城堡（old castle），从前这个国家的历代国王常来小住，只是已经许多年不曾用了。可是有一天，牧羊人之妻看见人们在大大地修葺装点城堡，便知道老国王和他的儿子又要来住了。他们到了不久，牧羊人之女照着习惯下到河边，坐在岸上，把脚浸在涟漪里。不一会儿，驶来一条船，船边倚着一个华贵的年轻人，一身天鹅绒镶金的装束，正俯身钓鱼。
-
-===Original===
-“Who are you, and what are you doing here?” cried the shepherd’s daughter, for she was afraid of no one.
-
-“I am the King’s son,” said he, “and I am coming here to fish. Who are you, and where do you come from, for I have never seen such a beautiful maiden in my life?” and he looked at her and could scarce speak, so beautiful did she seem to him.
-
-“It is cruel to take the fishes out of the water,” cried the shepherd’s daughter, “leave them alone, and come and dance on the bank with me,” and she went under the shade of a large tree, and began to dance, and the King’s son watched her, and again he thought so beautiful a maid there had never been.
-
-===Chinese===
-“你是谁？在这儿做什么？”牧羊人之女喊道，因为她谁也不怕。
-
-“我是国王的儿子，”他说，“我来这儿钓鱼。你是谁？从哪里来？我生平从没见过这样美的少女。”他望着她，几乎说不出话来，她在他的眼里实在太美了。
-
-“把鱼儿从水里钓走，太狠心了，”牧羊人之女喊道，“别钓了，上岸来跟我一块儿在岸边跳舞吧。”她走到一棵大树的荫凉下，跳起舞来。国王的儿子望着她，心想这样美的少女，古往今来再没有第二个。
-
-===Original===
-Day after day he came down to the river to fish, and day after day he left the line and tackle to sit and watch the shepherd’s daughter, and each time found her more enchanting. Once he tried to kiss her hand, but she sprang from him and left him sitting in his boat alone. At last a day came when the Prince said to his father, “My father, you want me to wed so that I may have an heir to the throne, but there is only one woman that can ever be my wife, and that is the daughter of the poor woman who lives in the little cottage out yonder.”
-
-===Chinese===
-他日复一日地到河边钓鱼，又日复一日地撂下钓竿钓具，坐着看那牧羊人之女，每看一回，便觉得她更迷人一分。有一回他想吻她的手，她却一跃躲开，丢下他一个人坐在船里。终于有一天，王子对他的父亲说：“父王，您要我成婚，好为王位留下继承人；可天下只有一个女子配做我的妻子，就是住在那边小茅屋里的穷苦女人的女儿。”
-
-===Original===
-At first the old King was very wroth, but he loved his son well, and knew that nothing would shake him from his word, so he told him that if he would bring home his bride, he too would rejoice and love her as his daughter even though she be a beggar-maid. Then the young Prince rode down to the cottage, and went in and told the shepherd’s wife how he had seen her daughter, and loved her and wished to make her his wife, so that she would be Queen of the country.
-
-===Chinese===
-起初老国王大为恼怒，但他深爱儿子，也知道什么都不能动摇他的决心，便对他说，只要他把新娘娶回家来，哪怕她是个乞丐姑娘，自己也一样欢欢喜喜地疼她，拿她当女儿看待。于是年轻的王子骑马来到茅屋，进去对牧羊人之妻说，他怎样见到了她的女儿，怎样爱上了她，想要娶她为妻，让她做这个国家的王后。
-
-===Original===
-The shepherd’s wife went nearly wild with joy. “To think that my daughter should be the Queen,” she said to herself, and when her daughter came into the cottage she did not know how to contain herself, but folded her in her arms and kissed her, crying and declaring that never was woman so blessed.
-
-“Why, what has happened, my mother? and what has pleased you so?” said her daughter, while still the shepherd’s wife rejoiced and wept for joy.
-
-“It is the King’s son, my girl, the King’s own son, and he has just been here, and he loves you because you are so beautiful, and he will marry you and make you Queen of all the land. Was there ever such luck for a poor woman?”
-
-===Chinese===
-牧羊人之妻欢喜得几乎发了狂。“想想看，我的女儿要做王后了！”她自言自语道。女儿一进屋，她不知怎样才好，一把将她搂进怀里亲吻，哭着说自己是有史以来最有福气的女人。
-
-“哎呀，出什么事了，我的妈妈？什么让您这么欢喜？”女儿问，牧羊人之妻还在那儿喜极而泣。
-
-“是国王的儿子，我的孩子，是国王的亲儿子！他方才到这儿来过，他爱你，因为你长得这样美，他要娶你，要让你做全国的王后。一个穷苦女人哪有过这样的福气？”
-
-===Original===
-But the daughter only said, “But I don’t want to marry the King’s son, mother, or anyone. I will never be the wife of any man; I will stay with you and nurse you when you are old and sick, for I can live in no house but this cottage, and have no friend but my mother.”
-
-===Chinese===
-可女儿只说：“妈妈，我不想嫁给国王的儿子，也不嫁给任何人。我永远不做任何男人的妻子；我要留在您身边，等您老了病了，好服侍您，因为我除了这座茅屋，哪里也住不惯；除了妈妈，我一个亲人也没有。”
-
-===Original===
-On hearing this the shepherd’s wife became very angry, and told her daughter that she must be mad, and that she must wait for a day or two, and she would be only too thankful for the love of the King’s son, and for the honour he was going to do her in making her his Queen. But still the daughter shook her head, and said quite quietly, “I will never be the wife of the King’s son.” The shepherd’s wife did not dare tell the King’s son what her daughter had said, but told him that he had better speak to her himself if he wished to make her his wife. Then when he was again sitting in the boat on the river, and the maiden on the bank, the King’s son told her how much he loved her, and that he would share with her all that he had in this world. But the shepherd’s daughter only shook her head and said, “I will never live at the palace, and I will never be a Queen.”
-
-===Chinese===
-牧羊人之妻听了这话非常生气，说女儿准是疯了，说等过上一两天，她就会感激国王的儿子的爱情，感激他要立她为王后的荣耀了。可女儿仍旧摇着头，安安静静地说：“我永远不做国王的儿子的妻子。”牧羊人之妻不敢把女儿的话告诉国王的儿子，只说他若想娶她，最好亲自对她讲。后来，当他又坐在河中的船上、少女坐在岸上时，国王的儿子对她说，他多么爱她，愿意把此生所有的一切都与她分享。可牧羊人之女只是摇头说：“我永远不住宫殿，我永远不做王后。”
-
-===Original===
-The old King had ordered great preparations to be made for the wedding, which was to take place immediately, and all sorts of fine clothes were ordered for the shepherd’s daughter, that she might appear properly as the wife of the Prince, but for the few days just before the wedding, the rain fell as it had never been known to have fallen; it beat through the roofs of the cottages, and the river swelled and overflowed its banks; everyone was frightened, save indeed the shepherd’s daughter, who went out into the wet and danced as was her wont, letting the torrents fall upon her head and shoulders.
-
-===Chinese===
-老国王已下令为婚礼大事操办，婚期就在眼前；又给牧羊人之女订做了各式各样华丽的衣裳，好让她体体面面地做王子的妻子。可就在婚礼前的几天里，下起了前所未见的倾盆大雨；雨水穿透了茅屋的屋顶，河水暴涨，漫过两岸；人人都吓坏了，唯独牧羊人之女例外，她照旧走到雨里跳起舞来，任由急雨浇在头上肩上。
-
-===Original===
-But the evening before the wedding-day she knelt beside her mother’s side. “Dear mother,” she said, “let me stop with you and nurse you when you are old. Do not send me away to the palace to live with the King’s son.”
-
-Then the mother was very angry, and told her daughter that she was very ungrateful, and she ought to be thankful that such luck had come in her way, and who was she, the daughter of a poor shepherd, that she should object to marrying the King’s son?
-
-===Chinese===
-婚礼前一天的晚上，她跪在母亲身旁。“亲爱的妈妈，”她说，“让我留在您身边，等您老了，好服侍您。别把我送到宫殿里去，跟国王的儿子一起生活。”
-
-母亲气极了，骂女儿不知好歹，说这样的福气落到她头上，她该感激才是；她一个穷牧羊人的女儿，有什么资格嫌弃国王的儿子的婚事？
-
-===Original===
-All night long the rain fell in torrents, and when next day the shepherd’s daughter was dressed in all her finery, it was through pools on the ground that she had to step into the grand carriage which the King had sent to fetch her, and while the marriage-service was being read, the priest’s voice could scarcely be heard for the pattering of the drops upon the roof, and when they went into the castle to the banquet, the water burst through the doors opened to receive them, so that the King and the wedding guests had hard ado to keep dry. It was a grand feast, and the King’s son sat at one end of the table, and his young wife was beside him dressed in white and gold. All the courtiers and all the fine guests declared that surely the world had never contained such a beautiful young woman as their future Queen. But just when the goblets were filled with wine, to drink to the health of the bride and bridegroom, there came a cry, “The floods! the floods!” and the servants ran into the hall, crying out that the waters were pouring in, and in one moment the rooms were filled with water, and no one thought of anything but to save themselves. When the hurricane had subsided, and the waters gone down, they looked around for the Prince’s wife, who was nowhere to be found. Everyone said that she had been swept away by the torrents, and that she had been drowned in all her youth and beauty; only the shepherd’s wife wept alone, and remembered the words of the woman who came to her on the night of the storm: “When you love aught on earth better than your daughter and her happiness, she will go from you.”
-
-===Chinese===
-大雨整整下了一夜。第二天，牧羊人之女穿戴着满身华丽的衣饰，一路蹚过地上的积水，才登上国王派来接她的华贵马车；行婚礼的时候，雨点噼噼啪啪地打在屋顶上，牧师的声音几乎听不见；等他们走进城堡赴宴，那为他们敞开的大门里竟涌进水来，国王和宾客们费了好大的劲才保住一身干爽。那是一场盛大的婚宴，国王的儿子坐在长桌一端，年轻的新娘穿着白底金花的衣裳坐在他身旁。满朝的侍臣和贵客都说，天底下从来没有过他们未来王后这样美的女子。可就在酒杯斟满、正要举杯祝新郎新娘康健的时候，忽然有人喊起来：“洪水！洪水！”仆人们奔进大厅，叫嚷着大水灌进来了；一转眼，各间屋子都漫满了水，人人只顾逃命。等暴风雨平息、大水退去，人们四处寻找王子的妻子，却哪里也找不到。人人都说她被激流卷走了，说她正当青春年少、花容月貌，就这样淹死了；只有牧羊人之妻独自垂泪，想起了那个暴风雨之夜来叩门的女子说的话：“当您爱世上别的什么胜过爱您的女儿和她的幸福时，她就会离开您。”
-
-===Original===
-The King’s son mourned his wife, and for long would not be comforted; but when many years had passed, he married a beautiful Princess, and with her lived very happily; only when the rain fell in torrents and beat against the windowpanes it would seem to him as if he heard the sound of dancing feet, and a voice that called out, “Come and dance with me, come and dance with me and my brothers and sisters, oh, King’s son, and feel our drops upon your face.”
-
-===Chinese===
-国王的儿子哀悼妻子，久久不能释怀；可是许多年过去后，他娶了一位美丽的公主，同她过得十分美满。只是每当大雨倾盆、敲打着窗棂的时候，他仿佛总会听见一阵跳舞的脚步声，还有一个声音在呼唤：“来同我跳舞吧，来同我和我的兄弟姐妹们跳舞吧，噢，国王的儿子，来感觉我们的雨点落在你脸上。”
-
-## The Story of a Cat / 一只猫的故事
-
-===Original===
-Once there lived an old gentleman who was a very rich old gentleman, and able to buy nearly everything he wanted. He had earned all his wealth for himself by trading in a big city, and now he had grown so fond of money that he loved it better than anything else in the world, and thought of nothing except how he could save it up and make more. But he never seemed to have time to enjoy himself with all that he had earned, and he was very angry if he was asked to give money to others. He lived in a handsome house all alone, and he had a very good cook who cooked him a sumptuous dinner every day, but he rarely asked anyone to share it with him, though he loved eating and drinking, and always had the best of wine and food. His cook and his other servants knew that he was greedy and hard, and cared for nobody, and though they served him well because he paid them, they none of them loved him.
-
-===Chinese===
-从前有一位老绅士（old gentleman），是个非常有钱的老绅士，差不多想要什么就能买什么。他的全部家财都是自己在大城市里做买卖挣来的，如今他爱钱爱得入了迷，爱它胜过世上的一切，满脑子只想着怎么把钱攒起来、再多赚一些。可是他挣下这许多钱财，却仿佛从没有工夫享用；若有人求他施舍钱财，他便要发好大的脾气。他独自住在一所漂亮的宅子里，雇了一位手艺极好的厨娘，天天给他做丰盛的晚餐，却难得请谁来同他共享，尽管他贪吃贪喝，桌上永远是最好的酒菜。厨娘和别的仆人都知道他既贪婪又刻薄，心里没有别人；他们看在工钱的份上把他伺候得妥妥帖帖，却没有一个爱戴他。
-
-===Original===
-It was one Christmas, and the snow lay thick upon the ground, and the wind howled so fiercely that the old gentleman was very glad he was not obliged to go out into the street, but could sit in his comfortable armchair by the fire and keep warm.
-
-===Chinese===
-有一年圣诞节，地上的积雪厚厚的，风声呼啸得那么凄厉，老绅士暗自庆幸自己不必上街，可以坐在炉火边舒舒服服的扶手椅里取暖。
-
-===Original===
-“It really is terrible weather,” he said to himself, “terrible weather;” and he went to the window and looked out into the street, where all the pavements were inches deep in snow. “I am very glad that I need not go out at all, but can sit here and keep warm for today, that is the great thing, and I shall have some ado to keep out the cold even here with the fire.”
-
-===Chinese===
-“这天气真是可怕，”他自言自语道，“真是可怕。”他走到窗前，朝街上望去，人行道上的积雪已有好几寸厚。“我真高兴今天压根儿不用出门，可以坐在这儿暖暖和和的，这才是顶要紧的。就算守着炉火，待在这屋里也还得费些功夫才挡得住寒气呢。”
-
-===Original===
-He was leaving the window, when there came up in the street outside an old man, whose clothes hung in rags about him, and who looked half frozen. He was about the same age as the old gentleman inside the window, and the same height, and had grey, curly hair, like his, and if they had been dressed alike anyone would have taken them for two brothers.
-
-===Chinese===
-他正要离开窗口，街上走来一个老头儿，衣衫褴褛地挂在身上，看上去都快冻僵了。他的年纪同窗内的老绅士相仿，个头一般高，也同他一样长着灰色的鬈发；两人若是穿一样的衣裳，谁都会把他们当成一对兄弟。
-
-===Original===
-“Oh, really,” said the old gentleman irritably, “this is most annoying. The parish ought to take up these sort of people, and prevent their wandering about the streets and molesting honest folk,” for the poor old man had taken off his hat, and began to beg.
-
-===Chinese===
-“哎呀，真是的，”老绅士恼火地说，“讨厌透了。教区就该把这类人收容起来，别让他们在街上晃荡，搅扰正经人。”原来那可怜的老头儿已经摘下帽子，开始乞讨了。
-
-===Original===
-“It is Christmas Day,” he said, and though he did not speak very loud, the old gentleman could hear every word he said quite plainly through the window. “It is Christmas Day, and you will have your dinner here in your warm room. Of your charity give me a silver shilling that I may go into an eating-shop, and have a dinner too.”
-
-===Chinese===
-“今天是圣诞节，”他说。他的声音并不很响，可老绅士隔着窗子，把他的话字字听得清清楚楚。“今天是圣诞节，您将在暖暖和和的屋里用晚餐。发发善心，赏我一枚银先令（shilling）吧，好让我进一家小饭铺，也吃上一顿晚餐。”
-
-===Original===
-“A silver shilling!” cried the old gentleman, “I never heard of such a thing! Monstrous! Go away, I never give to beggars, and you must have done something very wicked to become so poor.”
-
-===Chinese===
-“一枚银先令！”老绅士嚷道，“我从没听说过这种事！岂有此理！走开，我从不施舍乞丐，你落到这般穷酸地步，必定是造了什么大孽。”
-
-===Original===
-But still the old man stood there, though the snow was falling on his shoulders, and on his bare head. “Then give me a copper,” he said; “just one penny, that today I may not starve.”
-
-===Chinese===
-可那老头儿仍旧站在那里，任雪花落在他肩头，落在他光着的头顶。“那就给我一枚铜子儿吧，”他说，“只要一便士（penny），叫我今天不至于挨饿。”
-
-===Original===
-“Certainly not,” cried the old gentleman; “I tell you I never give to beggars at all.” But the old man did not move.
-
-===Chinese===
-“断然不行，”老绅士喊道，“我跟你说过了，我从来不施舍乞丐。”可老头儿动也不动。
-
-===Original===
-“Then,” he said, “give me some of the broken victuals from your table, that I may creep into a doorway and eat a Christmas dinner there.”
-
-===Chinese===
-“那么，”他说，“就给我一点您桌上的残羹剩饭吧，我好躲进一处门洞，在那里也算吃上一顿圣诞晚餐。”
-
-===Original===
-“I will give you nothing,” cried the old gentleman, stamping his foot. “Go away. Go away at once, or I shall send for the policeman to take you away.”
-
-===Chinese===
-“我什么也不会给你，”老绅士跺着脚喊道，“走开！马上走开！不然我叫警察来把你抓走。”
-
-===Original===
-The old beggar-man put on his hat and turned quietly away, but what the old gentleman thought was very odd was, that instead of seeming distressed he was laughing merrily, and then he looked back at the window, and called out some words, but they were in a foreign tongue, and the old gentleman could not understand them. So he returned to his comfortable armchair by the fire, still murmuring angrily that beggars ought not to be allowed to be in the streets.
-
-===Chinese===
-老乞丐（beggar-man）戴上帽子，静静地转身走了。可有一件事老绅士觉得好生古怪：这老头儿非但没有愁苦之色，反而畅快地笑着，随后还回头望着窗子，大声喊了几句话——那是一种外国话，老绅士听不明白。于是他回到炉边舒适的扶手椅里，嘴里还气鼓鼓地咕哝着，说街上实在不该放任这些乞丐出没。
-
-===Original===
-Next morning the snow fell more thickly than ever, and the streets were almost impassable, but it did not trouble the old gentleman, for he knew he need not go out and get wet or cold. But in the morning when he came down to breakfast, to his great surprise there was a cat on the hearthrug in front of the fire, looking into it, and blinking lazily. Now the old gentleman had never had any animal in his house before, and he at once went to it and said “Shoo-shoo!” and tried to turn it out. But the cat did not move, and when the old gentleman looked at it nearer, he could not help admiring it very much. It was a very large cat, grey and black, and had extremely long soft hair, and a thick soft ruff round its neck. Moreover, it looked very well fed and cared for, and as if it had always lived in comfortable places. Somehow it seemed to the old gentleman to suit the room and the rug and the fire, and to make the whole place look more prosperous and cosy even than it had done before.
-
-===Chinese===
-第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
-
-===Original===
-“A fine creature! a very handsome cat!” he said to himself; “I should really think that a reward would be offered for such an animal, as it has evidently been well looked after and fed, so it would be a pity to turn it away in a hurry.”
-
-===Chinese===
-“好家伙！真是只漂亮的猫！”他自言自语道，“这么一只分明被人精心喂养照料的猫，想来总会有人悬赏寻它吧，急匆匆把它赶走可就可惜了。”
-
-===Original===
-One thing struck him as very funny about the cat, and that was that though the ground was deep in snow and slush outside, the cat was quite dry, and its fur looked as if it had just been combed and brushed. The old gentleman called to his cook and asked if she knew how the cat had come in, but she declared she had not seen it before, and said she believed it must have come down the chimney as all the doors and windows had been shut and bolted. However, there it was, and when his own breakfast was finished the old gentleman gave it a large saucer of milk, which it lapped up not greedily or in a hurry, but as if it were quite used to good food and had had plenty of it always.
-
-===Chinese===
-有一件事他觉得好生奇怪：外面满地是深深的积雪和泥雪水，这猫却浑身干干的，那身毛就像刚刚梳刷过一样。老绅士唤来厨娘，问她可知道这猫是怎么进来的，厨娘一口咬定从前没见过它，还说门窗全都关得严严实实、上了闩，她琢磨这猫准是从烟囱里下来的。可不管怎么说，猫就在这儿。老绅士自己用过早餐，便给它一大碟牛奶。它舔得不慌不忙，也不贪馋，仿佛向来吃惯了好的，从来不曾短缺过。
-
-===Original===
-“It really is a very handsome animal, and most uncommon,” said the old gentleman, “I shall keep it awhile and look out for the reward;” but though he looked at all the notices in the street and in the newspapers, the old gentleman could see no notice about a reward being offered for a grey and black cat, so it stayed on with him from day to day.
-
-===Chinese===
-“这真是个漂亮家伙，极其少见，”老绅士说，“我且把它留下些时日，留意着悬赏的告示。”可他把街上的告示和报纸都看遍了，也没见哪处悬赏寻找一只灰黑色的猫，于是这猫便一天一天在他家住了下来。
-
-===Original===
-Every day the cat seemed to his master to grow handsomer and handsomer. The old gentleman never loved anything but himself, but he began to take a sort of interest in the strange cat, and to wonder what sort it was﻿—if it was a Persian or a Siamese, or some curious new sort of which he had never heard. He liked the sound of its lazy contented purring after its food, which seemed to speak of nothing but comfort and affluence. So the cat remained on till nearly a year had passed away.
-
-===Chinese===
-在主人眼里，这猫一天比一天俊俏。老绅士平生除了自己谁也不爱，如今却对这只怪猫生出几分兴趣，琢磨它究竟是哪个品种——是波斯猫（Persian），还是暹罗猫（Siamese），或是他闻所未闻的什么新奇品种。他爱听它饭后那懒洋洋、心满意足的呼噜声，那声音仿佛句句说的都是安逸与富足。就这样，这猫一直住了下去，不知不觉将近一年过去了。
-
-===Original===
-It was not very long before Christmas that an acquaintance of the old gentleman’s came to his rooms on business. He knew a great deal about all sorts of animals and loved them for their own sakes, but of course he had never talked to the old gentleman about them, because he knew he did not love anything. But when he saw the grey cat, he said at once﻿—
-
-===Chinese===
-圣诞节前不久，老绅士的一位熟人因事登门。此人对各种动物都极有见识，真心喜爱它们本身，不过他从不与老绅士谈论动物，因为他知道老绅士什么都不爱。可他一见这只灰猫，立刻便说——
-
-===Original===
-“Do you know that this is a very valuable creature, and I should think would be worth a great deal?”
-
-===Chinese===
-“您可知道这是只极名贵的家伙？依我看，它能值一大笔钱呢。”
-
-===Original===
-At these words the old gentleman’s heart beat high. Here, he thought, would be a piece of great luck if a stray cat could make him richer than he was before.
-
-===Chinese===
-这话听得老绅士心怦怦直跳。他想，一只野猫若能叫他比先前更有钱，那可真是天大的好运。
-
-===Original===
-“Why, who would want to buy it?” he said. “I don’t know anybody who would be so foolish as to give any money for a cat which is of no use in life except to catch mice, when you can so easily get one for nothing.”
-
-===Chinese===
-“嗬，谁肯买它？”他说，“猫这种东西，除了捉老鼠别无用处，白捡也容易得很，我可不知道谁会傻到肯为它掏钱。”
-
-===Original===
-“Ah, but many people are very fond of cats, and would give much for rare sorts like this. If you want to sell it, the right thing would be to send it to the Cat Show, and there you would most likely take a prize for it, and then someone would be sure to buy it, and, it may be, would give a great deal. I don’t know what kind it is, or where it comes from, for I have never seen one the least like it, but for that reason it is very sure to be valuable.”
-
-===Chinese===
-“啊，可爱猫的人多着呢，遇上这样的稀罕品种，肯出大价钱的尽有。您若想卖它，正路子就是送它去猫展（Cat Show），十有八九能得个奖，然后保管有人来买，说不定还肯出好大一笔钱。我不晓得它是什么品种，从哪里来，因为我从没见过有哪只猫跟它有一丝相像——可正因为这样，它必定非常值钱。”
-
-===Original===
-Upon this the old gentleman almost laughed with joy.
-
-===Chinese===
-老绅士听了，欢喜得几乎笑出声来。
-
-===Original===
-“Where is the Cat Show?” he asked; “and when is it to be held?”
-
-===Chinese===
-“猫展在哪儿？”他问，“什么时候举办？”
-
-===Original===
-“There will be a Cat Show in this city quite soon,” said his acquaintance; “and it will be a particularly good one, for the new Princess is quite crazy about cats, and she is coming to it, and it is said that she doesn’t mind what she gives for a cat if she sees one she likes.”
-
-===Chinese===
-“本城很快就要办一场猫展，”熟人说，“而且场面会特别好，因为新来的公主爱猫爱得入迷，她要亲自来看呢。据说只要让她瞧上一只中意的猫，出多大价钱她都不在乎。”
-
-===Original===
-So then he told the old gentleman how he should send his name and the cat’s name to the people who managed the show, and where it was to be held, and went away, leaving the old gentleman well pleased, but to himself he laughed and said, “I don’t think that old man thinks of anything on earth but making money. How pleased he was at the idea of selling that beautiful cat if he could get something for it!”
-
-===Chinese===
-接着他告诉老绅士，该怎样把他的姓名和猫的名字报给主办猫展的人，又告诉了他举办的地点，然后便告辞了，留下老绅士满心欢喜。那位熟人独自暗笑道：“我看这老头儿除了赚钱，世上什么都不想。一听说能把那只漂亮猫卖个好价钱，瞧把他乐的！”
-
-===Original===
-When he had gone, the grey puss came and rubbed itself about his master’s legs, and looked up in his face as though it had understood the conversation, and did not like the idea of being sent to the show. But the old gentleman was delighted, and sat by the fire and mused on what he was likely to get for the cat, and wondered if it would not take a prize.
-
-===Chinese===
-熟人走后，灰猫儿便走过来，在主人的腿边蹭来蹭去，仰起脸望着他，仿佛方才的话它全听懂了，很不乐意被送去参加猫展。可老绅士正得意呢，坐在炉边盘算着这猫能给自己换回多少钱，寻思它说不定还能得个奖。
-
-===Original===
-“I shall be sorry to have to send it away,” he said; “still, if I could get a good round sum of money it would be a real sin not to take it, so you will have to go, puss; and it really was extraordinary good luck for me that you ever came here.”
-
-===Chinese===
-“把你送走，我还会舍不得呢，”他说，“不过，要是真能换来满满一大笔钱，不拿才是真正的罪过。所以你只好去一趟了，猫儿。你能上我这儿来，实在是我的天大运气。”
-
-===Original===
-The days passed, and Christmas Day came, and again the snow fell, and the ground was white. The wind whistled and blew, and on Christmas morning the old gentleman stood and looked out of the window at the falling snow and rain, and the grey cat stood beside him, and rubbed itself against his hand. He rather liked stroking it, it was so soft and comfortable, and when he touched the long hair he always thought of how much money he should get for it.
-
-===Chinese===
-日子一天天过去，圣诞节到了，又下起雪来，大地一片白。风呼呼地刮着。圣诞日早晨，老绅士站在窗前，望着外面纷落的雨雪，灰猫站在他身旁，在他手上蹭着。他颇喜欢抚弄它，那毛那么柔软熨帖；可每回手碰到那身长毛，他想起的总是它能给自己换多少钱。
-
-===Original===
-This morning he saw no old beggar-man outside the window, and he said to himself: “I really think they manage better with the beggars than they used to, and are clearing them from the town.”
-
-===Chinese===
-这天早晨，他没在窗外看见老乞丐，便自言自语道：“我看如今对乞丐的管束倒是比往年像样了，正把他们从城里清出去呢。”
-
-===Original===
-But just as he was leaving the window he heard something scratching outside, and there crawled on to the windowsill another cat. It was a very different creature to the grey cat on the rug. It was a poor, thin, wretched-looking animal, with ribs sticking through its fur, and it mewed in the most pathetic manner, and beat itself against the pane. When it saw it, the handsome grey puss was very much excited, and ran to and fro, and purred loudly.
-
-===Chinese===
-可他正要离开窗口，忽听得外面有什么东西在抓挠，只见另一只猫爬上了窗台。它同地毯上的灰猫儿全然是两路货色：一个可怜巴巴、瘦骨嶙峋、一脸苦相，肋骨根根凸出毛外，叫声凄惨已极，一下一下往窗玻璃上扑。那俊俏的灰猫儿一见它，登时激动起来，跑来跑去，呼噜呼噜叫得响亮。
-
-===Original===
-“Oh you disgraceful-looking beast!” said the old gentleman angrily; “go away, this is not the place for an animal like you. There is nothing here for stray cats. And you look as if you had not eaten anything for months. How different to my puss here!” and he tapped against the window to drive it away. But still it would not go, and the old gentleman felt very indignant, for the sound of its mewing was terrible. So he opened the window, and though he did not like to touch the miserable animal, he took it up and hurled it away into the snow, and it trotted away, and in the deep snow he could not see the way it went.
-
-===Chinese===
-“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有野猫的好处。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
-
-===Original===
-But that evening, after he had had his Christmas dinner, as he sat by the fire with the grey puss on the hearthrug beside him, he heard again the noise outside the window, and then he heard the stray cat crying and mewing to be let in, and again the grey and black cat became very much excited, and dashed about the room, and jumped at the window as if it wanted to open it.
-
-===Chinese===
-可那天晚上，他用过圣诞晚餐，坐在炉边，灰猫儿卧在身旁的炉前地毯上，忽又听得窗外响动，接着便听见那只野猫哭叫着、喵喵哀鸣着要进来。那灰黑色的猫儿又激动起来，满屋乱窜，朝窗户扑跳，仿佛想自己把窗子打开。
-
-===Original===
-“I shall really be quite glad when I have sold you at the Cat Show,” said the old gentleman, “if I am going to have all sorts of stray cats worrying here,” and for the second time he opened the window, and seized the trembling, half-starved creature, and this time he threw it with all his might as hard as he could throw. “And now there is an end of you, I hope,” he said as he heard it fall with a dull thud, and settled himself again in his armchair, and the grey puss returned to the hearthrug, but it did not purr or rub itself against its master.
-
-===Chinese===
-“早知道要有各色野猫上这儿来纠缠，等你一进猫展卖掉，我还真求之不得呢。”老绅士说着，第二次打开窗子，一把抓住那浑身发抖、饿得半死的畜生，这一回他用尽全身力气，掼得远远的。“这下你可完了，但愿如此。”他说。他听得那猫闷闷地一声跌落，便重新在扶手椅里坐定。灰猫儿回到炉前地毯上，却不呼噜了，也不再到主人身上来蹭。
-
-===Original===
-Next morning when he came down to breakfast, the old gentleman poured out a saucer of milk for his cat as usual. “You must be well fed if you are going to be shown at the show,” he said, “and I must not mind a little extra expense to make you look well. It will all be paid back, so this morning you shall have some fish as well as your milk.” Then he put the saucer of milk down by the cat, but it never touched it, but sat and looked at the fire with its tail curled round it.
-
-===Chinese===
-第二天早晨下楼用早餐时，老绅士照例给他的猫倒了一碟牛奶。“要去参展，就得喂得饱饱的，”他说，“为着把你打扮体面，多破费一点我也不能心疼。这些将来都会连本带利回来的，所以今早除了牛奶，再给你添点鱼。”他把牛奶碟放到猫跟前，可它碰也不碰，只是蹲坐着望炉火，尾巴拢拢地盘在身边。
-
-===Original===
-“Oh, well, if you have had so much already that you don’t want it, you can take it when you do,” so he went away to his work and left the saucer of milk by the fire. But when he came back in the evening there was the saucer of milk and the piece of fish, and the grey cat had not touched them. “This is rather odd,” said the old gentleman; “however, I suppose cook has been feeding you.”
-
-===Chinese===
-“哦，好吧，你要是先前吃得太多不想吃，想吃了再吃也不迟。”于是他自去忙他的营生，把那碟牛奶留在炉边。可傍晚回来，牛奶和鱼还原样摆着，灰猫一口也没动。“这就有点怪了，”老绅士说，“不过，我猜是厨娘私下喂过你了。”
-
-===Original===
-Next morning it was just the same. When he poured out the milk the cat wouldn’t lap it, but sat and looked at the fire. The old gentleman felt a little anxious, for he fancied that the animal’s fur did not look so bright as usual, and when in the evening and the next day and the next, it would not lap its milk, or even smell the nice pieces of fish he gave it, he was really uncomfortable. “The creature is getting ill,” he said, “and this is most provoking. What will be the use of my having kept it for a year, if now I cannot show it?” He scolded his cook for having given it unwholesome food, but the cook swore it had had nothing. Anyhow it was growing terribly thin, and all day long it sat in front of the fire with its tail hanging down, not curled up neatly round it, and its coat looked dull and began to come out in big tufts of hair.
-
-===Chinese===
-第二天早晨还是老样子。他倒上牛奶，猫不肯舔，只是蹲坐着望炉火。老绅士有点着慌了，他觉得这畜生的毛色瞧上去不及往日光亮。到了晚上、第二天、第三天，它还是不肯舔牛奶，连他给的好鱼闻也不闻，他心里当真不安起来。“这畜生病了，”他说，“真是气死人。我养了它整整一年，到头来若是不能参展，那不全白费了？”他骂厨娘准是给它吃了不干净的东西，厨娘赌咒发誓说它什么也没吃过。反正它是眼见着瘦下去，整日蹲在炉火前，尾巴耷拉着，不再整整齐齐盘在身边；一身毛暗淡无光，还开始一绺一绺大片脱落。
-
-===Original===
-“Now really I shall have to do something,” said the old gentleman, “it is enough to make anyone angry! No one would believe that this could be a prize cat. It looks almost as wretched as that stray beast that came to the window on Christmas Day.” So he went to a cat and dog doctor, who lived near, and asked him to come in and see a very beautiful cat which had nothing the matter with it, but which refused to eat its food. The cat’s doctor came and looked at the cat, and then looked very grave, and shook his head, and looked at it again.
-
-===Chinese===
-“这下子真得想个法子了，”老绅士说，“这叫谁能不冒火！谁还能相信这是只得奖的猫。它瞧上去简直同圣诞节那天爬上窗台的野东西一样可怜了。”于是他去请附近一位猫狗医生，求他进来看看一只非常漂亮的猫——什么毛病也没有，就是不肯吃东西。医生来了，看了看猫，脸色登时凝重起来，摇了摇头，又端详了一回。
-
-===Original===
-“I don’t know what sort of cat it is,” he said, “for I never saw any other like it, but it is a very handsome beast, and must be very valuable. Well, I will leave you some physic for it, and I hope you may be able to pull it round, but with these foreign cats you never know what ails them, and they are hard to cure.”
-
-===Chinese===
-“我不知道这是哪个品种的猫，”他说，“我从没见过第二只像它的。它是只漂亮畜生，必定十分名贵。好吧，我给它留下些药，但愿您能把它调理过来。只是这些外洋猫，您永远猜不透它们病在哪里，难治得很。”
-
-===Original===
-Now the day was close at hand when the cat should have been sent to the show, and the old gentleman was getting more and more uneasy, for the grey cat lay upon the rug all day and never moved, and its ribs could almost be seen through its side, so thin had it grown. And oddly enough the old gentleman, who had never cared for anyone or anything in his life except himself, began to feel very unhappy, not only because of not getting the money, but because he did not like to think of losing the cat itself. He sent for his friend who had first told him about the Cat Show, and asked his advice, but his friend could not tell him what to do with it.
-
-===Chinese===
-眼看送猫去参展的日子就要到了，老绅士越来越坐立不安：灰猫整日趴在地毯上不动弹，瘦得肋骨几乎要从身侧透出来。说来也怪，这位一辈子除了自己谁也不放在心上的老绅士，竟觉得十分愁闷——不光是因为到手的钱要飞了，还因为他一想到要失去这只猫本身，心里就难受。他派人请来最先告诉他猫展消息的那位朋友讨主意，可朋友也说不出该拿它怎么办。
-
-===Original===
-“Well, well,” he said, “this is a bad business, for I have told everyone that you are going to exhibit a most extraordinarily beautiful cat, and now this poor creature is really fit for nothing but the knacker’s yard. I think, maybe, some naturalist would give you a good price for its skin, as it is so very uncommon, and if I were you I should kill it at once, for if it dies a natural death its skin won’t be worth a brass farthing.” At these words the grey cat lifted its head, and looked straight into the old gentleman’s face, as if it could understand, and for the first time for many a long year, the old gentleman felt a feeling of pity in his heart, and was angry with his friend for his suggestion.
-
-===Chinese===
-“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只能美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
-
-===Original===
-“I won’t have it killed,” he cried; “why, I declare, though it does seem absurd, I have lived with this creature for a year, and I feel as if it were my friend, and if it would only get well and sit up on the hearthrug, I shouldn’t mind about the money one bit!”
-
-===Chinese===
-“我不许宰它，”他喊道，“说真的，虽然听着荒唐，这畜生同我作伴一年了，我觉得它就像我的朋友。只要它能好起来，重新蹲上炉前的地毯，那点钱我一点儿也不放在心上了！”
-
-===Original===
-At this his friend was greatly astonished, and went away wondering, while the old gentleman sat by the fire and watched the cat lying panting on the rug.
-
-===Chinese===
-朋友听了大为惊愕，纳闷地走了。老绅士坐在炉边，望着那猫喘息着躺在地毯上。
-
-===Original===
-“Poor pussy, poor old pussy!” he said, “it is a pity that you can’t speak and tell me what you want. I am sure I would give it to you.” Just as he spoke there came a noise outside, and he heard a mewing, and looking through the window he saw the same thin ugly brown cat that had come there last Christmas, and it looked as thin and wretched as ever. When she heard the sound the grey cat stood up on her tottering feet and tried to walk to the window. This time the old gentleman did not drive it away, but looked at it, and almost felt sorry for it; it looked almost as thin and ill as his own grey puss.
-
-===Chinese===
-“可怜的猫儿，可怜的老猫儿！”他说，“可惜你不会说话，不能告诉我你要什么。只要你说出来，我准会给你。”话音未落，外面传来响动，他听见一声喵叫，往窗外一望，看见的正是去年圣诞节来过的那只又瘦又丑的褐猫，还是那样瘦骨伶仃、一副苦相。灰猫一听这声音，颤巍巍地站起身，挣扎着要往窗前走。这一回老绅士没有赶它，只是望着它，心里几乎生出怜意——它瞧上去几乎同他自己的灰猫儿一样瘦弱病态。
-
-===Original===
-“You are an ugly brute,” he said, “and I don’t want you always hanging about; still, maybe you would be none the worse for a little milk now, and it might make you look better.” So he opened the window a little, and then he shut it and then he opened it again, and this time the brown cat crawled into the room, and went straight to the hearthrug to the grey puss. There was a big saucer of milk on the hearthrug, and the brown cat began to lap it at once, and the old gentleman never stopped it.
-
-===Chinese===
-“你是个丑东西，”他说，“我也不愿你老在这儿转悠；不过，这会儿喝点牛奶对你许有好处，兴许能让你体面些。”于是他先把窗子开了一条缝，又关上，再打开；这一回，褐猫爬进屋来，径直走向炉前地毯上的灰猫儿。地毯上摆着一大碟牛奶，褐猫立刻舔了起来，老绅士也没有拦它。
-
-===Original===
-He thought as he watched it, that it grew fatter under his eyes as it drank, and when the saucer was empty he took a jug and gave it some more. “I really am an old fool,” he said; “that is a whole pennorth of milk.” No sooner had he poured out the fresh milk than the grey cat raised itself, and sitting down by the saucer began to lap it as well, as if it were quite well. The old gentleman stared with surprise. “Well, this is the queerest thing,” he said. So he took some fish and gave it to the strange cat, and then, when he offered some to his own puss, it ate it as if there was nothing the matter. “This is most remarkable,” said the old gentleman; “perhaps it was the company of a creature of its own sort that my cat needed, after all.” And the grey cat purred and began to rub itself against his legs.
-
-===Chinese===
-他看着它喝，只觉得它在自己眼皮底下喝得渐渐丰润起来。碟子空了，他便拎起奶罐又给它添了些。“我真是个老糊涂，”他说，“这可是整整一便士的牛奶啊。”新奶刚一倒上，灰猫便撑起身子，挨着碟子坐下，也舔了起来，仿佛全然无恙。老绅士看得目瞪口呆。“嗬，这可真是天下奇事。”他说。于是他取了些鱼给那只怪猫，再把鱼递到自家猫儿面前时，它也吃了，吃得像没病没灾一样。“这真是不可思议，”老绅士说，“或许我这猫缺的，到底还是个同类的伴儿。”灰猫呼噜呼噜叫着，又在他的腿边蹭了起来。
-
-===Original===
-So for the next few days the two cats lay together on the hearthrug, and though it was too late to send the grey cat to the show, the old gentleman never thought about it, so pleased was he that it had got well again.
-
-===Chinese===
-此后几天，两只猫一同卧在炉前地毯上。虽说送灰猫去参展已经来不及了，老绅士却压根儿不再想这件事——它重新好了起来，他就欢喜成这样。
-
-===Original===
-But seven nights after the stray cat had come in from outside, as the old gentleman lay asleep in bed at night, he felt something rub itself against his face, and heard his cat purring softly, as though it wanted to say “goodbye.” “Be quiet, puss, and lie still till the morning,” he said. But when he came down to have his breakfast in the morning, there sat the brown tabby, looking fat and comfortable by the fire, but the grey cat was not there, and though they looked for it everywhere, no one could find it, though all the windows and doors had been shut, so they could not think how it could have got away. The old gentleman was very unhappy about it, but he looked at the strange cat on his hearth and said, “it would be unkind now to send this poor thing away, so it may as well stay here.”
-
-===Chinese===
-可就在那只野猫进屋后的第七个夜里，老绅士夜里睡得正沉，觉得有什么东西在脸上蹭了蹭，听见他的猫轻轻地呼噜着，仿佛想说一声“再见”。“安静些，猫儿，乖乖躺到天亮吧。”他说。可早晨下楼用早餐时，炉火边坐着的却是那只褐色虎斑猫，吃得胖胖的、舒舒服服，灰猫却不见了。他们四处寻找，谁也没找着；门窗全都关得严严实实，谁也想不出它是怎么走的。老绅士为此闷闷不乐，可他望着炉边那只怪猫，说道：“这会儿再把这可怜的东西赶走，就太狠心了，它不如就留下吧。”
-
-===Original===
-When she heard him speaking of its being unkind, his old cook burst out laughing. “Perhaps,” she said, “ ’twas a fairy cat, as it could get away through bolts and locks, and nothing but a fairy could have taught my master to think of a thing being unkind or not. I only hope that now he’ll think of someone in this world besides himself and his money.” And sure enough from that time the old gentleman began to forget about his money, and to care for the people about him, and it was all the doing of the strange cat who had come from no one knew where, and gone away to no one knew where.
-
-===Chinese===
-老厨娘听见主人竟说起什么狠心不狠心，不由得放声大笑。“说不定啊，”她说，“那是只仙猫呢，不然怎么能穿门越锁地走了？也唯有仙子，才能教会我家主人懂得一件事狠心不狠心。我只盼着，从今往后他心里能装着这世上的人，别光装着他自己和他的钱。”果不其然，从那时起，老绅士渐渐把钱财淡忘了，开始体贴起身边的人来。而这一切，都是那只怪猫的功劳——它来时无人知晓从何处来，去时也无人知晓往何处去。
-
-## The Windfairies / 风仙子
-
-===Original===
-There was once a windmill which stood on the downs by the sea, far from any town or village, and in which the miller lived alone with his little daughter. His wife had died when the little girl, whose name was Lucilla, was a baby, and so the miller lived by himself with his child, of whom he was very proud. As her father was busy with his work, and as little Lucilla had no other children to play with, she was alone nearly all day, and had to amuse herself as best she could, and one of her greatest pleasures was to sit and watch the great sails of the windmill figures like them, and they held each other by the hand, and were dancing and springing from the ground as lightly as if they had been made of feather-down.
-
-===Chinese===
-从前，海边丘原上有一座风车磨坊，四下远离城镇村落，磨坊主带着小女儿独自住在里面。妻子去世时，小女儿露西娅（Lucilla）还在襁褓之中，磨坊主便独自带着孩子过活，并把这个女儿当作心头的骄傲。父亲整日忙于活计，小露西娅又没有别的孩子一同玩耍，几乎终日独处，只得自己想方设法取乐。她最大的乐趣之一，便是坐在那里，望着风车巨大的翼板转啊转。一天夜里，她看见翼板旁出现了一群小小的灰色身影，同翼板一般颜色；它们手牵着手，从地面上又蹦又跳地腾起，轻盈得仿佛羽绒做成的一般。
-
-===Original===
-“Come, sisters, come,” cried the one nearest Lucilla. “See, here is a little human child out here alone at twelve o’clock at night. Come and let us play with her.”
-
-“Who are you?” asked Lucilla; “my name is Lucilla, and I live in the mill with my father.”
-
-“We are windfairies,” said the first grey figure.
-
-“Windfairies!” said Lucilla, “what are they?”
-
-===Chinese===
-“来呀，姐妹们，来呀，”离露西娅最近的那一个喊道，“瞧，半夜十二点，这里有个小小的人类孩子独自待着。快来，咱们跟她玩儿吧。”
-
-“你们是谁呀？”露西娅问，“我叫露西娅，跟爸爸住在磨坊里。”
-
-“我们是风仙子（windfairies），”第一个灰色身影说。
-
-“风仙子！”露西娅说，“那是什么呀？”
-
-===Original===
-“We blow the winds and sweep the earth. When there are many of us together we make a great hurricane, and human beings are frightened. We it is who turn your mill wheel for you, and make all the little waves on the sea. See, if you will come with us we will take you for a ride on one of the sails of your mill. That is, if you will be brave, and not cry.”
-
-“I will not cry one bit,” said Lucilla, and she sprang up, and held out her arms.
-
-===Chinese===
-“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们磨车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
-
-“我一点儿也不哭，”露西娅说着一跃而起，张开了双臂。
-
-===Original===
-At once she was lifted up, and felt herself going higher and higher, till she rested on one of the great windmill sails, and, with the little grey elves beside her, was sweeping through the air, clinging to the sail.
-
-===Chinese===
-她立刻被托了起来，只觉得自己越升越高，最后稳稳落在风车巨大的一块翼板上；小小的灰精灵们陪在她身边，随着翼板一同扫过长空，她紧紧抓着翼板。
-
-===Original===
-“She is quite good,” whispered one, as she held Lucilla in her tiny white arms. “I really think we might teach her to dance, for she has not cried at all.”
-
-“No, she would surely tell someone if we did,” said another. “Little human child, would you like us to teach you how to dance as we dance?”
-
-“Yes, yes,” cried Lucilla; and now they were sweeping down near the ground, and the fairies slid off the sail with Lucilla in their arms, and let her slide gently to earth. “Teach me to dance, I beg. I will never tell anybody.”
-
-===Chinese===
-“她真乖，”一个精灵用细白的小胳膊搂着露西娅，悄声说，“我看咱们真可以教她跳舞，她压根儿没哭过一声。”
-
-“不行，真教了她，她准会说出去的，”另一个说，“小小的人类孩子，你愿意我们教你跳我们这样的舞吗？”
-
-“愿意，愿意！”露西娅喊道。这时翼板正扫下来，掠近地面，仙子们抱起露西娅滑下翼板，轻轻把她放到地上。“求求你们教我跳舞吧。我永远不会告诉任何人的。”
-
-===Original===
-“Ah, but that is what all mortals say,” whispered one who had not spoken yet, “no mortal can keep a secret. Never yet was one known who could be silent.”
-
-“Try me,” cried Lucilla again, “I will never tell. Indeed I will not,” and she looked entreatingly from one to another of the elves.
-
-“But if you did,” said they, “if you broke your promise to us when once you had made it, we should punish you severely.”
-
-“But I promise faithfully,” repeated Lucilla, “I will never tell anyone.”
-
-===Chinese===
-“唉，凡人个个都这么说，”一个还没开过口的精灵悄声道，“没有一个凡人守得住秘密。从来也没听说有谁能不吭声的。”
-
-“那就试试我吧，”露西娅又喊道，“我决不说出去，真的决不。”她一双眼睛哀求地从这个精灵望到那个精灵。
-
-“可你要是说了呢，”她们道，“你要是许下了诺言又背弃它，我们可要重重地罚你。”
-
-“可我是真心实意地起誓，”露西娅再三说，“我永远不会告诉任何人。”
-
-===Original===
-“Well then, you may try,” they said. “Only remember, if you break your word to us, and tell any mortal who it was that taught you how to dance, you will never dance again, for your feet will become heavy as lead, and not only that, but some great misfortune will overtake whatever you love best in this world. But if you keep faith with us, then the windfairies will never forget you, but will come to your help in your direst hour of need.”
-
-===Chinese===
-“那么好吧，就试试你，”她们说，“只是记住：你若对我们失信，把教你跳舞的告诉了任何凡人，你就再也跳不成舞了，因为你的双脚会变得铅一般沉重；不止如此，这世上你最珍爱的东西，还会大祸临头。可你若守信于我们，风仙子就永远不会忘记你，在你最危难的时辰，定会前来相助。”
-
-===Original===
-“Teach me, teach me,” cried Lucilla; “indeed I will never, never tell, and I long to dance as you do.”
-
-===Chinese===
-“教我吧，教我吧，”露西娅喊道，“我真的永远、永远不说，我多想跳得和你们一样啊。”
-
-===Original===
-“Come then,” they said, and some came behind her, and some went in front of her, and some took her arms and some her feet, and all at once Lucilla felt as if she were made of feather-down. She swayed up and down as lightly as they, and it seemed to her quite easy. Never had she been so happy, and she would gladly have danced for hours, but suddenly, just as the sun was beginning to show a red light in the sky, she heard her father’s horse galloping over the downs, and in an instant the windfairies had vanished.
-
-===Chinese===
-“那就来吧，”她们说。于是有的跟在她身后，有的走到她前面，有的扶着她的胳膊，有的托着她的双脚，露西娅顿时觉得自己像羽绒做的一样轻。她像仙子们一样轻盈地起伏回旋，只觉得易如反掌。她从没这样快活过，真想一连跳上几个钟头。可就在太阳刚开始在天空透出红光的时候，她忽然听见父亲的马蹄声掠过丘原，一眨眼，风仙子们全都不见了。
-
-===Original===
-When the miller came up to her, he was angry with her for being out on the grass instead of warm in bed, but Lucilla dared not tell him what had kept her, or say that she had been playing with windfairies.
-
-===Chinese===
-磨坊主走到她跟前，见她不在暖和的床上睡觉，却在外头草地上，不由得生气；可露西娅不敢说出是什么绊住了她，更不敢说自己一直在和风仙子玩耍。
-
-===Original===
-Years passed, and Lucilla never saw the windfairies again, though she watched for them every night. She grew up to be a beautiful young woman, and her father was very proud of her. She was as tall and as lithe as a willow wand, and when she ran or danced it seemed as if she were as light as a feather blown in the wind. There were few people to see her, or tell her she was beautiful, for save the fisher folk who lived in little cottages on the beach, scarce anybody came to the downs. But all who saw her admired her beauty, and most of all her wonderful dancing. Sometimes she would go out on the downs, and dance and run there by herself, and her father would look at her and say: “Heaven help the maid! I don’t know whom she has learned it from, but I have never seen a dancer who can come nigh her.” Then sometimes she would go down to the seashore, and this she loved to do best of all, and there she would dance with the waves, and move with them as they slid up to her feet and drew back, and to those who watched, it seemed as if she and they were one together.
-
-===Chinese===
-一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少妇，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
-
-===Original===
-The time came when her father wished her to be married, and among the young fishermen and the country folk who came to the mill from the farms across the country, she had suitors enough, but always she said when a young man came to woo her, “First let me see how you can dance, for as dancing is the thing I love best in the world, it would be a pity that I and my husband should not be able to dance together,” and as none of them could dance as she did, she sent them all away, saying she would wait for a husband till she could find a man who could dance to her liking.
-
-===Chinese===
-后来到了父亲盼她出嫁的年纪。年轻的渔夫们，还有从四乡农庄来磨坊的乡下人里，向她求婚的着实不少。可每当有小伙子来向她求爱，她总说：“先让我看看你舞跳得怎么样。跳舞是我在这个世界上最心爱的事，要是我和丈夫不能一同跳舞，那就太遗憾了。”他们谁也跳不过她，便都被她打发走了，说她要等一个舞跳得合她心意的丈夫。
-
-===Original===
-But one day there was a great storm, and a big ship was blown on to the shore close to the mill, and among the sailors was a young fellow with black curly hair and bright eyes and white teeth, and when he saw Lucilla, he said to himself, “I will wed that girl and take her home for my wife.” So one day as they sat on the downs together he begged her to marry him, and go back with him to his own land; he said he would give up going to sea, and would live with her in a little cottage and make their bread by fishing. Then Lucilla said, as she had said to all her other suitors, “First let me see how you can dance, for I will never marry any man who cannot dance with me.” The sailor swore he could dance as well as any man in the world, for all sailors can dance, he said, and they began to dance together on the downs. The sailor danced well and merrily, but Lucilla danced faster, and seemed as if she were made of feather-down; and then the sailor, seeing that his dancing was as nothing to hers, caught her by the waist, and held her still, crying, “My sweetheart, I cannot dance as you can, but my arms are strong enough to hold you still and keep you from dancing with any man but me.”
-
-===Chinese===
-可是有一天起了大风暴，一条大船被吹到岸上，就搁在磨坊近旁。水手中有个小伙子，一头黑色鬈发，眼睛明亮，牙齿雪白。他一见露西娅，便暗自想道：“我要娶这姑娘，带她回家做我的妻子。”于是一天，两人一同坐在丘原上时，他便求她嫁给他，随他回自己的家乡去；他说他愿从此不再出海，同她住在一座小屋里，靠打鱼挣饭吃。于是露西娅像回绝其他求婚者一样说道：“先让我看看你舞跳得如何，凡不能与我共舞的人，我决不嫁。”水手赌咒说，他跳舞不输世上任何汉子，还说凡是水手，个个都会跳舞。两人便在丘原上跳起舞来。水手跳得欢快尽兴，可露西娅跳得更轻快，简直像羽绒做的一般。水手见自己的舞在她面前算不得什么，便一把揽住她的腰，把她抱定，喊道：“我的心肝儿，我跳舞比不上你，可我这双胳膊结实得很，能把你牢牢抱住，叫你除了我，再也别想跟任何男人跳舞！”
-
-===Original===
-So Lucilla married the sailor, and went with him to live in his little cottage by the sea, many miles away from the mill, and as her father was growing old and no longer cared to work, he went with her too.
-
-===Chinese===
-于是露西娅嫁给了水手，随他住到海边的一座小屋里，离磨坊许多英里路远。父亲年事渐高，不想再操劳，也随他们一同去了。
-
-===Original===
-For some time the sailor and Lucilla lived together very happily, and they had two little children, and her husband fished and sold his fish, and often still, Lucilla would go down to the waves and dance with them as she had done in her old home. She tried to teach her little children to dance as she did, but they could not learn because the windfairies had never touched them. But one winter her husband’s boat was dashed to pieces, and the sea froze so that all the fish died, and they became so poor that they could barely get enough to eat. Then it chanced that a big ship came to the village where they lived, and the captain wanted men for a long journey, and her husband told Lucilla that he had best go with him, and then he would have enough money to buy another boat, and then next year they must hope for better luck. So Lucilla was left alone in the cottage with her father and her two little children, and she felt very lonely and sad without her husband, and often she thought of the mill and the windfairies, and when the wind blew, she would go down to the water’s edge and hold out her arms and pray them to take care of her husband’s ship, and bring it safe home again.
-
-===Chinese===
-有一段日子，水手和露西娅过得很快活，添了两个小孩子。丈夫打鱼卖鱼，露西娅还常常像在旧家时那样，下到浪花边与海浪共舞。她想教两个孩子跳她那样的舞，可孩子们学不会，因为风仙子从来没有碰过他们。可是有一年冬天，丈夫的船被撞得粉碎，海水封冻，鱼都死绝了，他们穷得几乎吃不饱肚子。恰在此时，一条大船来到他们住的村子，船长要招人跑一趟远航。丈夫对露西娅说，他最好随船去一趟，回来就有钱再买一条船，来年指望能交上好运。于是露西娅独自留在小屋里，守着父亲和两个年幼的孩子。没了丈夫，她又孤单又伤心，常常想起磨坊和风仙子来。每逢起风，她便走到水边，张开双臂，祈求风仙子保佑丈夫的船，平平安安把他送回家来。
-
-===Original===
-“Oh, kind windfairies,” she cried, “see, I have kept faith with you, so do you now keep faith with me, and do me no hurt.” And often she would dance by the edge of the waves, as she used to do in her old home, and think that the windfairies were dancing with her, and holding up her steps.
-
-===Chinese===
-“噢，善良的风仙子，”她喊道，“看哪，我守信于你们，如今也请你们守信于我，莫降祸于我。”她还常常像在旧家时那样，在浪花边上跳舞，心想风仙子正陪着她共舞，托着她轻盈的舞步。
-
-===Original===
-Now it chanced that one day, as Lucilla was dancing on the shore, there rode by two horsemen, and they stopped and watched her as she danced, with the waves coming close to her feet. Then they got down from their horses, and asked who she was, and where she had learned such dancing. She told them she was only the wife of a poor fisherman, but she had danced for long years, since she was a little child, when she had lived in a windmill, on the downs far away. They rode away, but next day they came again, and brought others with them, and begged Lucilla that she would go down to the water’s edge and dance with the waves as she had done yesterday. So she ran down the beach, and danced in time to the sea as it moved, and the strangers all applauded, and said to each other, “It is wonderful, it is marvellous.”
-
-===Chinese===
-且说有一天，露西娅正在岸上跳舞，恰巧有两个骑马人经过，便停下马，看她伴着涌到脚边的海浪起舞。随后两人下了马，问她是何人，这身舞艺是从哪里学来的。她答说，自己不过是个穷渔夫的妻子，可从小孩子时起就跳舞了，那时她住在远方丘原上的一座风车磨坊里。两人骑马走了，第二天却又来了，还带来了一群同伴，恳求露西娅再到水边去，像昨天那样与海浪共舞。于是她沿着海滩跑下去，随着海浪的起伏应节起舞，陌生人们个个喝彩，彼此叹道：“真是奇妙，真是不可思议。”
-
-===Original===
-They then told her that they came from a country where the King loved nothing so much as beautiful dancing, and that he would give great sums of money to anyone who danced well, and if she would go back with them to his court, and dance before the King, she should have a sack of gold to take home with her, and this would make her a rich woman, and her husband would never have need to work any more.
-
-===Chinese===
-随后他们告诉她，他们来自一个国度，那里的国王爱美妙的舞姿胜过世上一切，谁舞跳得好，他就肯出大把的钱财；只要她肯随他们回宫，在国王面前跳舞，就能得满满一袋金子带回家，从此成为富家妇人，丈夫再也不用劳苦了。
-
-===Original===
-At first she refused, and said her husband was away, and would not know where she was gone, and she did not like to leave her two little children; but still the courtiers persuaded her, and said it would not be for long, and her father persuaded her too, since he said it would make them all rich if she brought home a sack of gold. So at last Lucilla agreed that she would go back with them to the King’s court and dance there, but she made them promise that before the spring came they would send her back to her own little cottage. On hearing this, the strangers were much delighted, and bid Lucilla make ready to start at once, and that night she said goodbye to her little ones, and left them, to go with the travellers. Her eyes were red with crying at leaving her home, and before she started, she went out alone on to the cliffs, and stretched out her arms, and called to the windfairies to go with her and help her, for she feared what she was going to do, and she begged them to be true to her, as she had been true to them.
-
-===Chinese===
-起初她不肯，说丈夫在外，回来找不到她会不知去向；她又舍不得丢下两个小孩子。可廷臣们再三劝说，说去不了多久；父亲也劝她，说只要她带回一袋金子，全家就都富足了。露西娅终于答应随他们回王宫献舞，但要他们起誓：开春之前务必送她回自己的小屋。陌生人们听了大喜，叫露西娅即刻收拾动身。当夜她吻别了两个小孩子，随旅人们上路了。离别家门时，她的双眼哭得通红。动身之前，她独自走上悬崖，张开双臂，呼唤风仙子随她同去、助她一臂之力，因为她害怕此行凶吉难卜；她恳求风仙子们不负她，正如她从未负过她们。
-
-===Original===
-They sailed for many days, till at last they came to a country of which Lucilla had never even heard, and to a big town, which seemed to her as if it must hold all the people in the world, so crowded was it, and above the town on the hill, they pointed out to her a royal palace, and told her it was where the King dwelt, and there she would have to dance ere the week was out.
-
-===Chinese===
-他们航行了许多天，终于来到一个露西娅连听都不曾听说过的国度，来到一座大城。那城拥挤不堪，在她看来，仿佛天下的人全都装在里面了。在城上方的小山上，他们指给她看一座王宫，说国王就住在那里；不出这个星期，她就得在那里献舞了。
-
-===Original===
-“And it is most lucky we saw you just now,” said they, “for the King is just going to be married, and in a few days the Princess will arrive, and there will be festivities and rejoicing for days, and at some of these you will appear before their Majesties, and be sure you dance your very best.”
-
-===Chinese===
-“幸好我们眼下遇见了你，”他们说，“因为国王就要成婚了，过几天公主就要驾到，接连许多天都要饮宴庆贺；在几场庆典上，你就要在国王王后两位陛下跟前露面献舞，届时千万要拿出你最精妙的舞艺来。”
-
-===Original===
-Then Lucilla went with them into a great hall close to the palace, where musicians were playing on every kind of instrument, and here the courtiers bid her dance on a platform at one end of the hall, in time to the music; and when they had seen it, the musicians one and all lay down their instruments, and rose together, clapping and applauding, and all declared that it was the greatest of luck that the travellers had met with Lucilla, and that it would delight the King more than anything they had prepared for him.
-
-===Chinese===
-随后他们带她进了王宫旁的一座大厅，乐师们正奏着各式各样的乐器。廷臣们请她在大厅一端的一座高台上，应着乐声起舞。一曲舞罢，乐师们不约而同放下乐器，一齐起身鼓掌喝彩，个个都说，旅人们寻到露西娅真是天大的运气，她准能比他们预备下的一切更叫国王欢喜。
-
-===Original===
-By and by the Princess who was to marry the King arrived, and the wedding was celebrated with much magnificence, and after the wedding there was a feast, and in the evening there was to be singing and dancing, and all sorts of play for the royal couple and the court to see, and then Lucilla was to dance. The courtier who brought her wished her to be dressed in the most gorgeous dress, with gold and jewels, but she pleaded that she might wear a light grey gown like the windfairies, because she remembered how they looked when they danced on the downs.
-
-===Chinese===
-不久，将要嫁给国王的公主到了，婚礼办得极尽奢华。婚宴之后，晚间有歌有舞，还有各式各样的余兴，供王室和宫廷观赏，然后便轮到露西娅献舞了。领她来的那位廷臣要她穿最华丽的衣裙，缀金带宝，可她恳求让她穿一件风仙子那样的浅灰色长裙，因为她记得它们在丘原上起舞时的模样。
-
-===Original===
-When the evening came when she was to dance before the King, she threw wide her window and held out her arms, and cried out, “Now help me, dear windfairies, as you have done before; keep faith with me, as I have kept faith with you.” But in truth she could scarce keep from crying with thoughts of her husband at sea, and her little ones at the cottage at home.
-
-===Chinese===
-到了在国王面前献舞的那个傍晚，她推开窗子，张开双臂，高声喊道：“亲爱的风仙子，如今像往常一样帮帮我吧；请守信于我，一如我守信于你们。”其实，一想到丈夫漂在海上、小儿小女留在家里的小屋中，她几乎忍不住要落泪。
-
-===Original===
-The hall was brilliantly lighted, and in the middle on the throne sat the King and the young Queen. The musicians began to play, and then Lucilla stepped forth on the platform and began to dance. She felt as light as the sea foam, and when she swayed and curved to the sound of the music, it seemed to her as if she heard only the swish of the waves as they beat upon the shore, and the murmur of the wind as it played with the water, and she thought of her husband out at sea, with the wind blowing his ship along, and of her little babies living in the cottage on the beach.
-
-===Chinese===
-大厅里灯火通明，正中的王座上坐着国王和年轻的王后。乐声奏起，露西娅步上高台，翩然起舞。她觉得自己轻得像海上的浪花；当她应着乐声俯仰回旋时，耳中仿佛只听见浪涛拍岸的沙沙声，和风儿拂水时的低语。她想起远在海上的丈夫，风正吹送着他的船；想起住在海滩小屋里的两个孩子。
-
-===Original===
-When she stopped, there was such a noise of applauding and cheering in the hall, as had never been heard there before, and the King sent for her, and asked her where she came from, and who had taught her such wonderful steps, but she only answered that she was the daughter of a poor miller, who lived in a windmill, and she thought she must have learnt to dance from watching the windmill’s sails go round. Every night the King would have her dance again and again, as he never tired of watching her, and every night Lucilla said to herself, “Now another night is gone, and I am one day nearer to their taking me back to my own home and my children, with a bag of gold to give to my husband when he comes back from sea.”
-
-===Chinese===
-她一停舞，大厅里便响起前所未有的喝彩欢呼。国王召她上前，问她从哪里来，这样奇妙的舞步是谁教的。她只答说，自己是穷磨坊主的女儿，住在一座风车磨坊里，想来是看风车翼板转啊转，才学会了跳舞。国王夜夜都召她一再起舞，百看不厌；露西娅也夜夜在心里念叨：“又过去一夜了，他们送我回家、回到孩子们身边的日子又近了一天；等丈夫出海回来，我就能把一袋金子交到他手里。”
-
-===Original===
-The new Queen was a handsome woman, but she was very jealous, and it made her angry that the King should admire the new dancer’s dancing so much, and she thought she would like to be able to dance like her. So one evening when no one was watching her, she put on a big cloak that covered her all over, and asked her way to where the dancer lived. Lucilla sat alone in the little house that they had given her to live in, and the Queen came in behind her, and took off her cloak, and bade her be silent and not say her name, for fear someone should be listening and know that she was there.
-
-===Chinese===
-新王后生得标致，却善妒。国王如此赞赏新舞伶的舞艺，叫她心里冒火；她又很想自己也能跳得像她那样。于是一天晚上，趁没人留意，她披上一件连头带脚罩住的大斗篷，一路打听，寻到舞伶的住处。露西娅正独自坐在拨给她住的小屋里，王后悄悄走到她身后进了屋，解下斗篷，吩咐她不许作声、不许说出自己的名号，生怕有人偷听，走漏了她在此的风声。
-
-===Original===
-“Now,” she said, “I have come to you that you may tell me, though no one else knows it, who taught you to dance, that I may go and learn from them also to dance like you; for in the home that I come from, I was said to be the most graceful woman in the land and the best dancer, so that there is no dancing that I cannot learn.”
-
-===Chinese===
-“你听好，”她说，“我来找你，是要你告诉我——这事除了我再没人知道——教你跳舞的究竟是谁，我也好去寻那人学艺，跳得跟你一样。因为在我娘家，人人说我是全国最窈窕的女子、最出色的舞者，天下没有我学不会的舞。”
-
-===Original===
-Lucilla trembled, but she answered:
-
-“Your Majesty, I lived in a little windmill by the sea when I was a child, far from teachers or dancers, but I watched the windmill sails go round, morn, noon, and night; and perhaps it is that that taught me to dance as I do now. And if your Majesty wishes to learn to do what I do, I will gladly teach you all I know, and doubtless you will soon learn to dance far better than I.”
-
-===Chinese===
-露西娅浑身发颤，却答道：
-
-“陛下，我小时候住在一座海边的小风车磨坊里，远离名师舞师，只是从早到晚、日日夜夜望着风车的翼板转啊转；或许正是这个，教会了我如今这样的舞。陛下若想学我的舞，我甘愿倾囊相授，您一定很快就能跳得远胜过我。”
-
-===Original===
-Upon this the Queen was delighted, and flung aside her cloak, and stood opposite to Lucilla, and begged her to begin to teach her at once, that she might learn as soon as possible. All that evening they danced, but when the Queen thought she looked just as Lucilla did, she appeared to be quite awkward and heavy beside her, and was dancing just as other mortals might. When she went away she was very much pleased, and said that she would come twice more to learn from her, and then she was sure that she would be perfect. In her heart Lucilla was very much frightened, because she knew that the Queen did not dance as she did, and never could. However, the next night she came again, and the next again, and then there was to be a grand court ball; and at this the Queen thought she would first show her husband how she could dance. The King himself was fond of dancing, and danced well, although not half so well as Lucilla’s husband the sailor; and the Queen thought how delighted he would be when he saw what a graceful wife he had got. As the ball began, all the fine people were saying to each other, it really seemed silly to dance after they had seen the wonderful new dancer, but the Queen smiled and thought to herself, “Now they will see that I can do quite as well as she.” When her turn came she tripped lightly forward and danced as best she could, and thought it was just like Lucilla, and the courtiers said among each other, “Our new Queen dances well,” but no one thought of saying that it was like Lucilla’s dancing, and the King said nothing at all on the matter; therefore the Queen felt herself growing hot and angry, and she turned red and white by turns.
-
-===Chinese===
-王后听了满心欢喜，甩掉斗篷，站到露西娅对面，求她立刻开教，好早日学成。那一晚她们跳了个够，可王后自以为舞姿已同露西娅一般无二，站在她身旁却显得笨拙沉重，跳得同寻常凡人没有两样。临走时她心满意足，说还要再来学两回，那时她的舞就必定尽善尽美了。露西娅心里却怕得厉害，因为她知道，王后跳不成她那样的舞，永远也跳不成。然而第二天夜里王后又来了，第三天夜里又来。随后宫中要举行一场盛大的舞会，王后打算在舞会上先让国王瞧瞧自己的舞艺。国王本人也爱跳舞，且跳得不坏——只是还不及露西娅的丈夫、那个水手一半好。王后一心想着，国王见自己娶了这样一位身姿曼妙的王后，该多么欢喜。舞会开始时，满堂的贵人们彼此嘀咕：看过了那位奇妙的新舞伶，再看谁跳舞都显得可笑了。王后却面带微笑，暗自想道：“这回他们该瞧瞧，我跳得一点也不比她差。”轮到她时，她轻盈款步上前，竭尽所能地跳着，自以为同露西娅一模一样。廷臣们彼此称道：“咱们的新王后舞跳得真好。”可谁也没说这舞像露西娅的舞；国王对此更是只字不提。王后只觉得心头火起，一阵红一阵白。
-
-===Original===
-“That lying wench has been tricking me,” she said to herself, “and she has not taught me right at all; but I will punish her for her deception, and soon she shall know what it is to deceive a Queen.”
-
-===Chinese===
-“那个撒谎的贱人一直在耍弄我，”她自语道，“她压根儿没好好教我；我要治她的欺瞒之罪，很快她就会知道，欺骗王后是什么下场。”
-
-===Original===
-So the next day she went to her husband and said, “Husband, I have thought much of the new wonderful dancer whom we all admire so much, and truly I have never seen anyone on earth who could dance as she can; but now I think we should do well before she goes back to her own home to know who has taught her her marvellous art, so that we may have our court dancers taught, that they may be there to please us when she is gone, for really there is nothing on earth that cannot be learnt if it is taught in the right way.”
-
-===Chinese===
-第二天，她便去对丈夫说：“夫君，那位人人叹赏的奇妙舞伶，我想了许多。说真的，世上再没有第二个人跳得她那样好了。可我想，趁她回家之前，我们最好先问清楚，她这手惊人的绝艺究竟是谁教的，也好叫我们的宫廷舞师去学来，日后她走了，还有人给我们取乐；须知天下的事情，只要教得得法，没有学不会的。”
-
-===Original===
-The King agreed, and they sent for Lucilla, and the King asked her to tell him where she had learnt her dancing, that they might summon the same teachers to teach their court dancers. But Lucilla answered as before—she did not know—she thought she must have learnt dancing from watching the windmill sails going round. At this the King became angry, and said, “That is nonsense, no one could learn dancing from looking at windmill sails, neither was it possible that she, a poor miller’s daughter, could have learnt such dancing by nature;” then he threatened her, that if she would not tell him the truth he should be obliged to punish her, and he said she should have a day to think of it in, but at the end of the next day, he should expect her to tell him everything he wanted to know quite plainly.
-
-===Chinese===
-国王依允了，便召来露西娅，要她讲出在何处学的舞，好传召同一位师傅来教宫廷舞师。可露西娅仍像先前那样回答——她不知道——她想，多半是望着风车翼板转啊转才学会跳舞的。国王听了大怒，说：“胡说八道，看风车翼板哪能学会跳舞；一个穷磨坊主的女儿，天生也学不会这样的舞。”接着他又威吓她：若再不从实招来，他就要罚她了；他说给她一天工夫细细思量，到明天日暮，他可要她把想知道的事原原本本、一五一十地讲出来。
-
-===Original===
-When she was gone away the King said to the Queen, “Wife, if this dancer persists in her silence, and will not tell us how she has learnt, there is another thing which we must do. We must keep her here to dance for us as much as we choose, and not let her return at all to the home from which she came.”
-
-===Chinese===
-露西娅退下后，国王对王后说：“王后，这舞伶若死不改口，不肯说出师承，我们就只有另一条路：把她留在宫里，随我们高兴叫她跳多久就跳多久，再也不放她回老家去。”
-
-===Original===
-The Queen was silent for a little, but she felt very jealous at the thought of the dancer remaining at the court, so she nodded her head and said, “Yes, but I think she ought to tell us more about it; for myself, I begin to think that it is witchcraft, and perhaps she has been taught by the Evil One, and then we shouldn’t like her to remain here and dance to us however beautiful it be, for who knows what ill luck it might not bring upon us?” Upon this the King looked grave, and said he did not believe much in ill luck or good luck, but he should be loth to lose the dancer, so they had better settle to keep her if she declined to tell them how the other dancers were to be taught.
-
-===Chinese===
-王后沉默了片刻。一想到要把这舞伶留在宫里，她心里妒火直冒，便点头道：“好啊。只是我想，她总该对我们多招认一些；拿我来说，我越想越觉得这是巫术，说不定是恶魔教她的。若当真如此，她跳得再好看，我们也不愿她留在此地为我们献舞了——谁知道会不会给我们招来什么灾祸？”国王听了神色凝重，说他并不大信什么厄运好运，可实在舍不得这位舞伶，于是两人商定：她若不肯说出旁人该如何学舞，就把她留下。
-
-===Original===
-Meantime Lucilla went back to her little house, and wept bitterly. “Would that I had never left my babes and my home,” she cried, “for I cannot break my word to the windfairies, and if I did they might do some terrible harm to my little ones or to my husband at sea; yet if I refuse to tell them they will most likely put me into prison, and there I shall remain for my life, and my husband and children will never know what has become of me.” And she knelt down before the windows and lifted her arms and cried out, “Oh, dear windfairies, I have not broken faith with you, so don’t break faith with me, and come to my help and save me in my trouble.”
-
-===Chinese===
-露西娅回到小屋里，哭得伤心极了。“唉，我不该丢下我的孩子和我的家，”她哭道，“因为我不能背弃对风仙子许下的诺言；我若背弃了，她们说不定会降大祸给我的孩子，或给我海上的丈夫；可我若不肯说，他们多半要把我关进牢里，一辈子待在那儿，丈夫和孩子永远不知道我的下落。”她跪在窗前，举起双臂，高声喊道：“噢，亲爱的风仙子，我从未失信于你们，也求你们莫要失信于我，来救救我，救我出这场灾殃。”
-
-===Original===
-Next evening Lucilla went again before the King, and he said to her, “Well, now will you tell us what we asked you last night, so that we may send for your teachers, and have others taught to dance as you do?”
-
-===Chinese===
-第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好运你的师傅来，教旁人跳得同你一样。”
-
-===Original===
-“My gracious liege,” answered Lucilla, “I can tell you nothing that I have not told you before. Since I was a child I have danced as I dance now, and I watched the sails of my father’s windmill, and I danced in time to the waves, and perhaps that is what taught me to keep time and step so well. I was dancing by the seashore when the travellers who brought me here found me, and they promised me a bag of gold to take home to my husband if I would come and dance at your Majesty’s court; and now you have seen me dance, and I have done all I can do, so I entreat you to give me the bag of gold, and let me go home again.”
-
-===Chinese===
-“仁慈的君王陛下，”露西娅答道，“我说不出先前没说过的话来。我从小孩子时起，就一直跳如今这样的舞；我望着父亲风车的翼板，应着海浪的节拍跳舞，或许正是这个，教会了我这样好的步子与节拍。带我来的旅人们发现我时，我正在海边跳舞；他们许我一袋金子带回给丈夫，条件是我来陛下宫廷献舞。如今你们已看过我跳舞，我也尽了全力，所以我恳求陛下把金袋给我，放我回家去吧。”
-
-===Original===
-The King was silent, but the Queen was still more angry, and in her heart was determined that Lucilla should never return to her home until she had found out about her dancing. So when they were alone she said to her husband, “It is now quite clear, it is by witchcraft that this woman has learned, and we should do very wrong if we let her go till she has confessed all.” So again they sent for Lucilla and ordered her to confess, and again she wept and declared that she could tell no more. Then the King said, “Well, let us give the woman her bag of gold and let her go,” but the Queen stopped him, and said, “No indeed, let us first try shutting her up in prison for a bit, and see if that won’t open her lips.”
-
-===Chinese===
-国王默然，王后却越发恼怒，心里打定主意：不查清她舞艺的来历，绝不放她回家。待到只剩他们二人，她便对丈夫说：“如今一清二楚了，这女人是靠巫术学的舞。不逼她招认个明白就放她走，我们可就大错特错了。”于是他们又召来露西娅，逼她招供，她又哭着申明，实在无可再说了。国王说：“罢了，把金袋给她，放她走吧。”王后却拦住道：“万万不可，先把她关进牢里一阵子，看看能不能撬开她的嘴。”
-
-===Original===
-At first the King refused, for he said that Lucilla had done no wrong, but the Queen insisted that she was deceiving them, and that her dancing must be witchcraft, and at last the King began to listen to her. Also he was very angry with Lucilla for wanting to go home, and much disappointed to think he should see her dancing no more; so he consented, and said that either she must tell him how it was she came to be able to dance better than anybody else in this world, and who taught her, or else they should think her dancing witchcraft, and she must go to prison and wait her punishment.
-
-===Chinese===
-起初国王不肯，说露西娅并无过错。可王后咬定她欺瞒众人，咬定她的舞必是巫术，国王终于渐渐听信了她。加之露西娅一心想回家，国王恼她，又想到从此看不成她的舞，大失所望，便依允了，说：她要么讲出她怎会跳得比世上所有人都好、是谁教的，要么他们便认定她的舞是巫术，把她下狱候惩。
-
-===Original===
-Poor Lucilla wept most bitterly. “Alas!” cried she to herself, “woe is me, for I dare not break faith with the windfairies, and yet if I do not, I shall never see my husband or my babies again, for I fear lest they may put me to death here.”
-
-===Chinese===
-可怜的露西娅哭得肝肠寸断。“唉！”她自悲自叹，“我这苦命人！我不敢背弃对风仙子的信义；可若不背弃，只怕再也不能见到丈夫和我的小宝贝们了，他们说不定会把我处死在这里呢。”
-
-===Original===
-However, she continued to be silent, and the King ordered her to be put into prison until she should speak out and tell them the truth; and the guards came and led her away to prison, and locked her into a dark cell. It was dreary and cold, and the walls were so thick that she could not hear any of the noises from without, and there was only one little window, which was too high up for her to see through. Here she lay and lamented, and almost wished she could die at once, for she believed that they would burn her, or drown her, and bitterly did she grieve that she had left her home and her children.
-
-===Chinese===
-然而她依旧守口如瓶。国王便下令把她关进牢里，等她肯说出实话再放；狱卒们走来，把她押进牢中，锁进一间黑牢。牢里又冷又凄凉，墙厚得听不见外面一丝声响，只有一扇小窗，高得望不出去。她躺在那儿哀哀哭泣，几乎恨不得立刻死去，因为她认定他们要烧死她，或是淹死她；她悔不该离开家、离开孩子，悲恸欲绝。
-
-===Original===
-Every day the King sent down to ask if she had changed her mind, but every day she answered that she had nothing to say. One evening she sat in her dark cell alone, grieving as usual, when the prison door opened, and there entered a woman wrapped in a cloak and with her face hidden by a mask. When she took off the mask Lucilla saw it was the Queen, and she sprang up hoping that she had come to tell her that she was to be released, but the Queen said, “Now I have come to you alone that you may tell me the truth. Who taught you to dance, and where can I learn to do what you do? If you will tell me I will ask the King to forgive you, and you shall have your bag of gold, and go when you like.”
-
-===Chinese===
-国王天天差人来问，她可回心转意了；她天天答说，无可奉告。一天傍晚，她正独自坐在黑牢里照例伤心，牢门开了，进来一个女子，裹着斗篷，脸上罩着面具。那女子摘下面具，露西娅认出是王后，一跃而起，只当她来传旨释放。王后却说：“我这回独自来见你，是要你说实话。教你跳舞的是谁？我上哪儿能学你会的那些？你若说出来，我便求国王饶了你，把金袋给你，随你几时走。”
-
-===Original===
-Then poor Lucilla began to cry afresh, and said, “My gracious lady, I can tell you one thing that I have not yet told to anyone, that is, that I did learn my dancing, but who told me, or how it was, is a secret that I swore I would never tell to anyone. And now I implore your Royal Highness to let me go back to my fisherman husband, and my babies. Alack! alack! it was an evil hour for me when I left my home.”
-
-===Chinese===
-可怜的露西娅又哭了起来，说：“仁慈的娘娘，有一件事我还不曾对任何人讲过：我这舞确实是学来的；可谁教的、怎么学的，是我起过誓永不告诉任何人的秘密。如今我求殿下垂恩，放我回到我那渔夫丈夫和孩子们身边去吧。唉！唉！我离开家门的那一刻，真是个凶时辰啊。”
-
-===Original===
-Upon this the Queen became furious, but she hid her anger, and first she tried to coax Lucilla to confess all, then she threatened her with the King’s wrath, and then, as Lucilla still wept and said that she could not break her promise, she started up in a rage, and said, “Indeed, it is of little use, however much you love your husband and your children, for you will never see them again. The King has settled that you shall be killed this very week, so now you know what you have gained by your wicked obstinacy.”
-
-===Chinese===
-王后听了勃然大怒，却把怒气按住。她先是哄露西娅全盘招认，又拿国王的雷霆之怒威吓她；露西娅只是啼哭，说不能背弃自己的诺言。王后终于按捺不住，霍地跳起来，说：“老实告诉你，你再疼你的丈夫孩子也没用了，你休想再见他们了。国王已定下，就在这一礼拜内处死你。如今你可知道，你那顽固不化给你挣来了什么。”
-
-===Original===
-So the Queen returned to the King, and told him that the dancer had confessed that she had learned her dancing, but she would not say from whom, therefore it must be from the Evil One, and therefore there was nothing for it but that she should be killed. So they settled that first they would try to drown Lucilla, and if she were a witch she would not sink, and the King gave orders that she should be taken out to sea next day and thrown overboard, and also that she should have heavy weights tied to her feet, and her arms should be bound to her sides.
-
-===Chinese===
-王后回去见国王，说那舞伶已招认舞是学来的，却死不肯说跟谁学的；可见教她的必是恶魔，那就别无办法，只好处死她。于是他们商定，先试着淹死露西娅：她若是女巫，便沉不下去。国王下令，第二天把她押出海去扔下船，还要在她脚上缚上重物，把双臂绑在身侧。
-
-===Original===
-Next morning the guards fetched her, and they bound her arms to her sides, and tied heavy weights to her feet, and they took her down and placed her in a boat on the seashore, and they rowed her out to sea, and all along the beach stood crowds of people, shouting and jeering, and calling out, “She is a witch! she is a witch! the King has done well to have her killed.”
-
-===Chinese===
-第二天早晨，狱卒们来提她，把她的双臂绑在身侧，脚上缚了重物，押她下去，放进海滩边的一条小船，划出海去。海滩上沿路站满了人，又喊又笑地起哄，高叫着：“她是女巫！她是女巫！国王杀她杀得对！”
-
-===Original===
-“Alas! alas!” cried Lucilla, “what have I done to deserve this? surely I have done no wrong to be so cruelly treated. Dear windfairies, come to my help, for in truth now is the time of my direst need, and if you desert me I am lost; but I pray you keep faith with me, as I have kept faith with you.” Then, when they had rowed the boat out a little way, the guards seized her, and threw her into the water, and the salt waves splashed over her face and through her hair; but in spite of the heavy weights on her feet she never sank, but felt as light as when she danced with the waves on the seashore by her home, and she knew that the windfairies held her up; and the waves rocked her gently, and drew her in towards the land, and laid her on the sand, and all the crowd yelled with rage.
-
-===Chinese===
-“唉！唉！”露西娅喊道，“我做了什么孽，要受这样的罪？我实在没有作恶，却遭这般狠毒的对待。亲爱的风仙子，来救救我吧，如今真是我最危难的时辰了；你们若丢下我，我就完了。求你们守信于我，一如我守信于你们。”船划出不远，狱卒们便抓住她，把她抛进水里。咸涩的浪花溅上她的脸，灌进她的头发；可尽管脚上缚着重物，她却始终不沉，只觉得自己轻快得很，就像从前在家乡海边同浪花共舞时一样。她知道，是风仙子托住了她。浪涛轻轻摇着她，把她缓缓推向岸边，放在沙滩上。人群气得齐声狂吼。
-
-===Original===
-When they found that Lucilla could not be drowned both the King and Queen were very angry, and said that now it was quite clear that she was a witch, and that she must be burnt, so they must take her back to prison, and arrange for her to be burnt in the marketplace. So Lucilla was again taken back to her little dark cell, and she kneeled on the ground and looked up to the window, and murmured, “Thank you, dear windfairies, you have kept faith with me, as I have kept faith with you.”
-
-===Chinese===
-国王和王后见淹不死露西娅，恼恨万分，说这下更清楚了，她分明是个女巫，非烧死不可；得先押回牢里，安排在集市广场上把她烧死。露西娅又被押回那间小小的黑牢。她跪在地上，仰头望着小窗，喃喃说道：“谢谢你们，亲爱的风仙子，你们守信于我，一如我守信于你们。”
-
-===Original===
-Then again the guards came, and took her by the arms and led her to the marketplace, and here she saw a great pile of wood made, whereon she was to be laid, and already men were busy setting fire to it. But as Lucilla and the guards came to the spot, there arose a little breeze, and it blew on to the faces of the crowd who went to see her burnt. The men who were trying to light the pile of wood, said they could not make it catch for the wind; when at last it did catch fire, the flames would not rise in the air, but were blown along the ground. Still they brought Lucilla up to the pile, and placed her upon it, and then the flames divided on each side, and were blown away from her all round, so she sat in the midst quite unhurt.
-
-===Chinese===
-随后狱卒们又来了，架着她的胳膊，把她押到集市广场。那里已经架起一大堆柴，就要把她放上去，已经有人忙着点火了。可露西娅和狱卒们刚到跟前，忽地起了一阵小风，吹在来看烧人的人群脸上。点火的人说，风大，柴堆点不着；好不容易点着了，火苗又不往天上蹿，只贴着地面烧。他们仍把露西娅押上柴堆，放到上面；火苗随即向两边分开，在她四周四下里吹散，她端坐在柴堆中央，毫发无伤。
-
-===Original===
-At this the people all cried out, “Now we know that she really is a witch, since she will not drown and the fire will not burn her,” and they ran to tell the King and the Queen that the dancing woman did not mind the fire, but sat in the midst of it unhurt. On hearing this the King and Queen came down to the marketplace together, and saw Lucilla sitting on the pile of wood, and the flames blown away from her on all sides, and causing a great hubbub; so they told the guards to take her back to prison and keep her there, till they could arrange for her to be beheaded. And again Lucilla bent her head, and said, “Now I know, dear windfairies, that you will never desert me, and I have nothing to fear, for while I keep faith with you, you will keep faith with me.”
-
-===Chinese===
-众人见了都叫嚷起来：“这下可知她真是个女巫了，淹不死，火烧不着！”他们跑去禀报国王和王后，说那舞女不怕火烧，坐在火当中安然无恙。国王和王后闻讯一齐来到集市广场，见露西娅坐在柴堆上，火焰朝四面八方吹散开去，顿时闹作一团；便吩咐狱卒把她押回牢里严加看管，等安排好将她斩首。露西娅又低下头，说：“如今我知道了，亲爱的风仙子，你们永远不会丢下我；我什么也不怕了，因为只要我守信于你们，你们便会守信于我。”
-
-===Original===
-By now it was getting late in the day, and the King commanded that Lucilla should not be executed till next day, and that the scaffold should be erected in the marketplace, on which the block should be put, so that all the crowd might see, and both he and the Queen would be there. But in order to give her one last chance that everyone might see how fair they were, the King offered that if she would confess, even when she was upon the scaffold, who had taught her to dance, she should be allowed to return whence she came, and take her bag of gold with her, and therefore the bag of gold was placed on the scaffold so that all the people might see, and the bag was so large that Lucilla could scarcely lift it.
-
-===Chinese===
-这时天色已晚。国王传旨，露西娅明日方可处决；刑台要搭在集市广场上，台上安放断头墩，好教众人看得清楚，他和王后也要亲临。不过，为了给她最后一个机会，也教众人看看他们何等公道，国王传话说：她纵然上了刑台，只要肯招出教她跳舞的是谁，便准她返回家乡，还可带走那袋金子。因此那袋金子就摆在刑台上，好教人人看见。那袋子实在大得很，露西娅几乎提都提不动。
-
-===Original===
-That evening Lucilla felt no fear, and she would have slept calmly in her cell, but the wind was beginning to blow in all directions, and all round she heard it roaring, and the trees were bending and breaking in the gale. When the morning came, the King and Queen said to each other, “This is the morning when they should execute the dancer, but it will be hard to get her on to the scaffold with a gale like this blowing.” However, the guards came to Lucilla’s cell, and took her out as before, and led her towards the marketplace, though they had much ado to get along, for the wind blew so hard that they could scarce keep upright in it. All along the coast the little boats were being blown in to shore, and there were big ships, which had been driven in, to take refuge from the storm. But Lucilla felt no fear, only she looked up to the wind, and in her heart she said, “Now, dear windfairies, help me for the last time, and keep faith with me, as I have kept faith with you.”
-
-===Chinese===
-那天晚上，露西娅心里毫不害怕，本可安安稳稳睡上一觉。可是风四面八方刮了起来，四下里到处是风的咆哮，树在狂风里弯折断裂。天亮时，国王和王后彼此说道：“今天该处决那舞女了，可刮这样的大风，要把她弄上刑台，怕是难上加难。”话虽如此，狱卒们还是来到牢房，照旧提出露西娅，押往集市广场，一路走得万分吃力，风刮得他们几乎立不住脚。沿海的小船都被风往岸上吹，还有躲风暴进港来的大船。可露西娅毫不畏惧，只仰头望着风，心里默念：“亲爱的风仙子，最后再帮帮我一次吧，请守信于我，一如我守信于你们。”
-
-===Original===
-Near the shore came a big ship with shining white sails, riding over the crested waves, and although all the other boats seemed troubled by the wind, and some were dismasted and others were wrecked, this boat seemed no way hurt by it, and the people who saw it called out, “What a gallant ship it was, and how brave the captain must be, who knew so well how to manage wind and water.” But when they knew that the time had come for Lucilla to be beheaded, the people did not trouble further about the boats, and in spite of the gale they flocked to the marketplace, and crowded round the scaffold on which was the block.
-
-===Chinese===
-近岸处驶来一条大船，张着雪亮的白帆，破浪而来。别的船都被风折腾得够呛，有的断了桅，有的撞得粉碎，唯独这条船丝毫不见损伤。望见的人都喊：“多神气的一条船！那船长真有胆识，竟这样通晓驾驭风浪的本事。”可后来人们知道露西娅就要被斩首了，便顾不得再操心船只，冒着大风涌向集市广场，围在安着断头墩的刑台四周。
-
-===Original===
-Then the guards and Lucilla mounted the scaffold, and Lucilla began to fear that at last the windfairies had forsaken her, and she wept and held out her arms, and cried out, “Oh, dear windfairies, indeed I have kept my faith with you, surely, surely you will keep yours with me.” In spite of the terrible gale, the King and the Queen came down to the marketplace, though they could scarce see or hear for the wind, though all the time the sun was shining and the sky was blue. Then the guards bid Lucilla kneel down and place her head upon the block, and the bag of gold was beside her, and they said, “This is your last chance, speak now and confess the truth to the King, and here is your gold, and you shall go.” And Lucilla answered as before, “I have spoken the truth, and there is no more that I can tell, since I have sworn never to say from whom I learnt my dancing.”
-
-===Chinese===
-狱卒们押着露西娅登上刑台。露西娅开始害怕风仙子终究弃了她，流着泪张开双臂，高声喊道：“噢，亲爱的风仙子，我实在守信于你们了，你们千万、千万也要守信于我呀！”任凭风狂，国王和王后还是来到了集市广场，虽被风吹得几乎睁不开眼、听不见声；而天上的太阳一直朗照着，天空湛蓝。狱卒们叫露西娅跪下，把头搁上断头墩，那袋金子就放在她身旁。他们说：“这是你最后的机会了。说吧，向国王招出实话，这金子便是你的，即刻放你走。”露西娅仍像先前那样回答：“我说的都是实话，再无可奉告了，我起过誓，决不说出教我跳舞的是谁。”
-
-===Original===
-Then the executioner lifted the axe in the air, but before it fell, there came a sudden roar of wind, and the axe was swept from his hand, and the houses in the marketplace tottered and fell, and high up on the hill the palace was a mass of ruins. Only Lucilla knelt upon the scaffold unhurt, for the King and the Queen and all the people were blown right and left, amidst the ruins of the houses, and no one thought of anything save how they could save themselves.
-
-===Chinese===
-刽子手把斧头高高抡起。可斧头还没落下，忽然刮起一阵狂风，斧头从他手里被卷走了；集市广场上的房屋摇摇晃晃，纷纷倒塌，山上的宫殿也塌成一片废墟。只有露西娅跪在刑台上安然无恙。国王、王后和众人都被吹得东倒西歪，跌在塌屋的瓦砾之间，谁都顾不上别的，只想着怎么逃命。
-
-===Original===
-Then Lucilla lifted her head and looked out to sea, and saw the big ship coming in, and she heard the sailors cry, “Heyday, these poor folk are in a sad plight, we had better go and help them,” and they all trooped up into the marketplace, and the wind troubled them no more than it had troubled their ship. But when Lucilla looked at them, the first whom she saw was her husband, and she gave a great cry, and held out her arms, and called out, “Now, dear windfairies, do I indeed know that you have kept faith with me, and saved me in my direst hour of need.”
-
-===Chinese===
-露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风搅扰他们，不比搅扰他们的船更多。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
-
-===Original===
-Then she told her husband all that had happened, and showed him the bag of gold, and prayed him take her back to her little cottage and her babies by the sea; and she knew that it was the windfairies that had brought her husband to her, for he told her that whatever way they steered the ship it would only take one course, and the wind had blown it without their guidance straight to the town where she was to be killed.
-
-===Chinese===
-随后她把遭遇的一切都讲给丈夫听，把那袋金子指给他看，求他带她回海边的小屋、回到孩子们身边去。她心里明白，是风仙子把丈夫带到她面前的，因为丈夫告诉她，无论他们怎样转舵，船只认一条道；风不用他们掌舵指引，径直把船吹到了这座她将被处死的城。
-
-===Original===
-So Lucilla and her husband took the bag of gold, and went back to the little cottage by the seashore, and her father and her babies, and the King and the Queen and all the rest of the people were left to build up their town as best they could, and Lucilla never saw nor heard of them any more, but lived happily with her husband for the rest of her life.
-
-===Chinese===
-于是露西娅和丈夫带上那袋金子，回到海边的小屋，同父亲和孩子们团聚。国王、王后和其余的众人，只得自己尽力把城池重新建起来。露西娅从此再没见过他们，也没有再听到他们的音讯，同丈夫快快活活地过了一辈子。
-
-## Vain Kesta / 虚荣的凯斯塔
-
-===Original===
-Once upon a time there lived a young girl called Kesta who was the dairymaid at a large farm. She milked the cows and made the cheese and butter, and sometimes took them into the town to sell for her master.
-
-===Chinese===
-从前，有个少女名叫凯斯塔（Kesta），在一家大农庄当挤奶女工。她挤牛奶，做奶酪和黄油，有时还替主人把它们运进城去卖。
-
-===Original===
-On the farm worked a man named Adam. He drove in the cows for Kesta to milk and watched her milking them. As she was a comely-looking girl and did her work well, he thought she would make him a good wife; so one day he said, “Kesta, how would you like to marry me? and then we can save our money and some day buy a farm for ourselves, and I should be a farmer and you should be the farmer’s wife, and have servants to wait on you.”
-
-===Chinese===
-农庄里有个帮工名叫亚当（Adam）。他把奶牛赶进来给凯斯塔挤奶，常常在一旁看她挤。见她模样俊俏，活计又干得好，他心想她准能做个好妻子；于是有一天他说：“凯斯塔，嫁给我好不好？这样咱们可以把钱攒起来，将来买一座自己的农庄，我当农夫，你当农夫的太太，还有仆人伺候你。”
-
-===Original===
-“That I should like very much,” said Kesta, “but I can’t say yes, at once. Tomorrow I am going to town with my cheeses, when I come back I will give you an answer.”
-
-===Chinese===
-“那我是很乐意的，”凯斯塔说，“可我不能马上就答应。明天我要带奶酪进城，回来就给你答复。”
-
-===Original===
-At night Kesta looked into her glass and said, “I wonder why Adam wishes to marry me? but as he does, most likely some better man would like to do so; it would be folly to marry him till I see if I can’t do better. I must look about me when I go to town tomorrow, and see who I can meet.”
-
-===Chinese===
-夜里，凯斯塔照着镜子自语：“不知亚当为什么想娶我？既然他都想，多半还有比他更好的男人也愿意；不等看看能不能寻个更好的就嫁给他，那才叫傻呢。明天进城我得留心张望，瞧瞧能遇上些什么人。”
-
-===Original===
-In the morning she dressed herself with great care in her best clothes, and set out for the town with the cheeses in a basket under her arm. When she had got a little way she passed a mill, and the miller all white with flour stood in the yard directing his men. He was an oldish man, and his wife was recently dead, and Kesta thought as she drew near, it would be a better thing to marry him than to marry poor Adam, so she said, “Good day, would you kindly let me rest a little?”
-
-===Chinese===
-早晨，她细细梳妆，换上最好的衣裳，胳臂上挎着一篮奶酪，动身进城。走出不多远，她经过一座磨坊，磨坊主（miller）满身面粉白，正站在院子里指挥伙计们干活。他上了点年纪，新近死了妻子。凯斯塔走近时心想，嫁给他可比嫁给穷亚当强，于是开口道：“日安，能容我歇一会儿吗？”
-
-===Original===
-“Certainly, my girl,” said the miller, “you seem to be out of breath?”
-
-===Chinese===
-“当然可以，姑娘，”磨坊主说，“你像是一路喘着气来的？”
-
-===Original===
-“And well I may be,” said Kesta, “such a run as I have had. I’ve come from the farm yonder, and it was as much as I could do to get away, for the farmer’s man was very angry because I would not marry him, and of course I am too good for him, a pretty girl like me.”
-
-===Chinese===
-“能不喘吗，”凯斯塔说，“我一路跑了那么远。我是从那边农庄来的，好不容易才脱开身，因为农庄那个帮工见我不肯嫁给他，气得不得了。像我这么漂亮的姑娘，他自然是配不上的。”
-
-===Original===
-“Are you really a pretty girl?” said the miller; “let me see, perhaps you are. Well, if you are too good for the farmer’s man perhaps you would suit me. How would you like to marry me, and live in the millhouse yonder?”
-
-===Chinese===
-“你真是个漂亮姑娘？”磨坊主说，“让我瞧瞧——兴许真是。这么说，农庄帮工配不上你，兴许你倒配得上我。嫁给我，住到那边儿的磨坊宅子里，你愿意不愿意？”
-
-===Original===
-“I think I should like it well,” said Kesta, “but I have some business in the town, and must go there first, so I’ll stop here and tell you as I come back.” So she said goodbye, and went on her way feeling very merry.
-
-===Chinese===
-“我想我是很愿意的，”凯斯塔说，“只是我在城里还有点事，得先去一趟，回来路过时再给你回话吧。”于是她道了别，一路欢欢喜喜地往前走。
-
-===Original===
-“It would be much better to marry the miller than to marry Adam, but who knows if I may not do better than either, so I must not be in any hurry.” So she walked on, and near to the town she met a man on a white horse, and saw it was the bailiff of the great Duke at the Palace. “Who knows but that he may want a wife?” she said to herself, “I can but try.” So she sat down by the roadside and called out, “Ah me, what a thing it is to be a poor girl who has to run away from all the men she meets!”
-
-===Chinese===
-“嫁给磨坊主自然比嫁给亚当强得多，可谁知道我会不会遇上比他们俩都好的呢，所以千万急不得。”她这样想着往前走，快到城边时，遇见一个骑白马的人，认出是宫殿（the Palace）里大公爵的管家（bailiff）。“谁知道他是不是正想娶房太太呢？”她自忖道，“试试总无妨。”于是她在路边坐下，扬声喊道：“唉，我这苦命的姑娘，碰上什么男人都得躲着跑，这是什么世道啊！”
-
-===Original===
-“Why,” cried the bailiff, stopping his horse. “Why have you to run? who tries to hurt you?”
-
-===Chinese===
-“咦，”管家勒住马喊道，“你干吗要跑？谁要伤害你？”
-
-===Original===
-“No one tries to hurt me,” said Kesta, “but I have to run from men who want to marry me, because I am so pretty. At first it was a man at our farm, and now it is the miller, who would not let me pass his door unless I promised to come back and marry him, but I am far too good for such as he.”
-
-===Chinese===
-“倒没有人要伤害我，”凯斯塔说，“可那些想娶我的男人逼得我只好跑，谁叫我生得这么漂亮。起先是农庄里的一个帮工，如今又是那磨坊主，我不答应回来嫁给他，他就不许我走过他家门口。可他那样的人，实在远远配不上我。”
-
-===Original===
-“Is this really so?” cried the bailiff, who hated the miller; “did the miller really want to marry you? If you’re too good to marry him, it may be you would suit me.”
-
-===Chinese===
-“当真如此？”管家喊道——他本就恨那磨坊主——“磨坊主真想娶你？既然嫁他委屈了你，兴许你倒合我的意。”
-
-===Original===
-“Indeed,” said Kesta, “I think that might do well, for I should live in a nice house and have plenty of servants. But I have to go into the town on business, and you’re sure to be somewhere about here, and when I come back we will arrange it.” So she set off, leaving the bailiff chuckling at the thought of how angry the miller would be if he married Kesta.
-
-===Chinese===
-“可不，”凯斯塔说，“我看这倒不错，我能住上好房子，还有的是仆人使唤。只是我还得进城办事，你横竖就在这一带，等我回来咱们再商量。”说罢她又上了路，留下管家独自得意——一想到娶了凯斯塔、磨坊主会气成什么样，他便暗暗直笑。
-
-===Original===
-On went Kesta in high good-humour. “Now am I indeed doing well,” said she; “how clever I was not to marry Adam before I came to town.” Presently she reached the town, and in the high street she passed the bank, and the banker himself stood in the doorway. He was fat and ugly and old, but his hands were covered with rings, and Kesta knew his pockets were full of gold. Kesta said, “It would be a fine thing to marry him, and I could hold up my head with anyone. I think I’ll speak to him, as it would be folly to pass him without trying.” So she gave a loud sigh and said, “Alack a day, how hard is my lot!”
-
-===Chinese===
-凯斯塔一路兴高采烈。“这下我真是干得漂亮，”她说，“幸亏进城之前没先嫁给亚当，我多聪明啊。”不多时她进了城，在大街上走过银行门口，银行家（banker）本人正站在门洞里。他又肥又丑又老，可双手戴满了戒指，凯斯塔知道他口袋里装满了金子。她想：“嫁给他才叫美事呢，往后我在谁面前都抬得起头。我看该跟他搭句话，白白走过不试一试，那才是傻呢。”于是她高声叹道：“唉唉，我的命好苦哇！”
-
-===Original===
-“Why, what is wrong, my pretty lass?” said the banker.
-
-===Chinese===
-“哟，怎么啦，我漂亮的小妞？”银行家说。
-
-===Original===
-“Pretty you may well say,” answered Kesta. “Would I were not so, for thence come all my troubles.”
-
-===Chinese===
-“漂亮二字你说着了，”凯斯塔答道，“但愿我没这么漂亮才好，我的一切烦恼都打这儿来。”
-
-===Original===
-“And what are they?” asked the banker.
-
-===Chinese===
-“都是些什么烦恼？”银行家问。
-
-===Original===
-“Only wherever I go, I have no peace, for all the men want to marry me. First it is the farmer, then the miller, and lastly the duke’s bailiff, who would scarcely let me pass on the road till I had promised him; and of course it is impossible, and I am much too pretty for any of them.”
-
-===Chinese===
-“还不是我走到哪儿都不得安生，男人们个个想娶我。先是农庄的帮工，接着是磨坊主，末了又是公爵的管家，我不答应了他，他几乎不肯放我上路。这自然都是办不到的事，我太漂亮了，他们哪一个都配不上。”
-
-===Original===
-“Is this really true?” cried the banker; “if so, there must be something very superior about you. Perhaps you would be good enough for me. How would you like to be my wife, and ride in a fine carriage, and wear silk gowns all day?”
-
-===Chinese===
-“这话当真？”银行家喊道，“若当真如此，你身上必有过人之处。兴许你倒配得上我。做我的太太怎么样？坐华丽的马车，成天穿着绸缎衣裳。”
-
-===Original===
-“Nay, that would be much more fitting,” cried Kesta, “and from the first I thought you would be much more suitable to be my husband than any of the others I have met; but I must go down the town first, so I will come in here on my way back.” So she went on till she came to a great square in front of the barracks where the soldiers were drilling, with their helmets and swords glittering in the sun, and at their head rode the General of the army. His voice was hoarse with shouting at his men, and he swore dreadfully, but he was covered with gold, and looked very grand. “Now supposing he has no wife,” thought Kesta, “it would be a really fine thing to marry him: I can but try.” So she waited till the soldiers were marching into the barracks, and then, when he was riding away, she went so close under the horse’s feet that he shouted to her in case she should be run over. “Alas! what a life is mine,” she cried very loud that he might hear, “hunted here and there till I don’t know where I go!”
-
-===Chinese===
-“哎呀，那才更般配呢，”凯斯塔喊道，“其实打一见面我就觉得，比我一路遇上的那些人都合适得多，你才最配做我的丈夫；只是我得先往城那头去一趟，回来时再进你这儿来。”于是她继续往前走，来到兵营（barracks）前的大广场。士兵们正在操练，头盔和刀剑在太阳底下闪闪发亮，队伍前头骑着的是统领军队的将军（General）。他冲着部下吆喝，嗓子都喊哑了，嘴里还骂骂咧咧难听得很，可他浑身金光闪闪，好不威风。“且慢，倘若他还没娶太太，”凯斯塔心想，“嫁给他才真是天大的美事：试试总无妨。”于是她等到士兵们列队开进兵营，趁将军骑马要走时，凑到马蹄底下那么近，吓得他冲她大吼，生怕她被踩着。“唉！我这过的什么日子哟，”她放开嗓门大喊，好让他听见，“被人东追西赶，赶得我连自己去哪儿都不知道了！”
-
-===Original===
-“Why, who hunts you?” cried the General angrily; “what nonsense you talk, my good girl.”
-
-===Chinese===
-“胡说，谁追你了？”将军怒气冲冲地喊道，“你这话没道理，好姑娘。”
-
-===Original===
-“How dare you say I talk nonsense,” cried Kesta, “when it is as much as I can do to get through your town for the men who want me to stop and marry them!”
-
-===Chinese===
-“你好大的胆子，竟说我没道理，”凯斯塔喊道，“男人们拦着我要娶我，我连你们这座城都好不容易才走得过来！”
-
-===Original===
-“And why do they want you to marry them?” asked the General.
-
-===Chinese===
-“那他们为什么都想娶你？”将军问。
-
-===Original===
-“Because I’m so pretty, of course,” said Kesta promptly, and she took off her hat and looked up at the General.
-
-===Chinese===
-“还不是因为我太漂亮了，”凯斯塔应声答道，说着摘下帽子，仰起脸望着将军。
-
-===Original===
-“I don’t think you are so pretty,” he said.
-
-===Chinese===
-“我看你没多么漂亮。”他说。
-
-===Original===
-“But I am,” cried Kesta angrily, “and it’s only stupid people who don’t see it. Go and ask the men in the town. First it was a man at the farm, then the miller, then the duke’s bailiff, then the banker﻿—they all wanted to marry me, and I am much too good for any of them!”
-
-===Chinese===
-“我偏就这么漂亮，”凯斯塔气呼呼地喊道，“只有蠢人才看不出来。不信去问问城里那些男人。先是农庄的帮工，再是磨坊主，再是公爵的管家，再是银行家——他们个个都想娶我，我太好了，他们哪一个都配不上！”
-
-===Original===
-“If this is all true,” said the General, “of course you must be exceedingly pretty, and as you say you are much too good for them, perhaps you might suit me. How would you like that?”
-
-===Chinese===
-“倘若这些全是真的，”将军说，“那你必定漂亮极了。既然你说他们都配不上你，兴许你倒合我的意。你觉得如何？”
-
-===Original===
-“That might be better,” said Kesta, “and as you wish it very much I will agree, and I hope you will try to make me a good husband; but I am obliged to go a little further on important business, and I will meet you here on my way back,” and on she went laughing to herself. “Indeed I am fortunate,” thought she; “and as they all seem willing to marry me why should I not try higher, and see what the Duke himself would say? There is nothing like being practical, and it would be downright silly not to speak to the Duke now I am here.” By this time she had come to the Duke’s palace, so she stopped a servant who was coming out and asked if he were at home, for she said, “I have special business with him.” “He is sitting by the stream in the garden, where he sits fishing all day, and you can go and speak to him if you choose,” said the servant. So Kesta went through the courtyard into the garden, and straight on to where the Duke sat beside the stream with a long rod in his hand fishing. He was dressed all in green, and seemed to be half asleep, and Kesta came quite near him before he saw her. Then she said, “Ah, pity me, your Grace, and listen to my sad story.”
-
-===Chinese===
-“那样兴许更好，”凯斯塔说，“既然你这么盼着，我就应下了，也希望你尽力做个好丈夫；只是我还得再往前去办件要紧事，回来路过时就在这儿见你。”说罢她继续往前走，一路独自笑着。“我可真是走运，”她想，“他们既然个个都肯娶我，我何不再往高处试试，看看公爵（Duke）本人怎么说？做事就得讲实际，人都到这儿了不同公爵搭句话，那才叫十足的傻呢。”这时她已来到公爵的宫殿，便拦住一个正往外走的仆人，问公爵在不在家，她说：“我有要紧事找他。”“他正坐在花园的小溪边，成天坐在那儿钓鱼，你愿意就自己去同他说吧。”仆人说。于是凯斯塔穿过庭院走进花园，径直走到公爵坐着钓鱼的地方，他手里握着一根长钓竿。他通身穿着绿衣裳，像是半睡半醒，凯斯塔走到离他很近了他才看见她。她便开口道：“唉，爵爷可怜可怜我，听我讲讲我的伤心事吧。”
-
-===Original===
-“Good gracious! who are you?﻿—don’t you know I am the Duke?” said he.
-
-===Chinese===
-“天哪！你是谁？——你不知道我是公爵吗？”他说。
-
-===Original===
-“And that is why I have come to you to ask you to protect me from all the men who pursue me,” said Kesta.
-
-===Chinese===
-“正因如此，我才来投奔您，求您护着我，别让那些追我的男人缠住我。”凯斯塔说。
-
-===Original===
-“Why do they pursue you?” asked the Duke.
-
-===Chinese===
-“他们为什么追你？”公爵问。
-
-===Original===
-“Because I am so pretty,” replied Kesta. “They all want to marry me: first the man at the farm, then the miller I met on the road, then your bailiff, then the banker, then the General of your army, and he would only let me go when I promised to go back to him.”
-
-===Chinese===
-“因为我太漂亮了，”凯斯塔答道，“他们个个都想娶我：先是农庄的帮工，接着是路上遇见的磨坊主，再是您的管家，再是银行家，再是您军队的将军，我答应回去找他，他才肯放我走。”
-
-===Original===
-“The General!” said the Duke. “Is this true? does he really want to marry you?”
-
-===Chinese===
-“将军！”公爵说，“这是真的？他真想娶你？”
-
-===Original===
-“Of course he does,” said Kesta; “if you doubt what I say you had better send to the town and ask.”
-
-===Chinese===
-“当然是真心，”凯斯塔说，“您若不信我的话，大可差人进城去问问。”
-
-===Original===
-“Indeed,” said the Duke, “I should not have thought you so very pretty, but if what you say is true you must be. I’m not sure if it would not suit me to marry you myself; but mind, I shall be exceedingly angry if I find you have not told me the truth, and they did not want to marry you. Of course you would be delighted to marry me and be the Duchess?”
-
-===Chinese===
-“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没用真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
-
-===Original===
-“Aye, that I should,” cried Kesta, and she grinned with delight.
-
-===Chinese===
-“那还用说，我自然愿意！”凯斯塔喊道，欢喜得咧着嘴直笑。
-
-===Original===
-Then the Duke took from his side a horn and blew it loudly. There came from the palace four pages, dressed in blue and gold, who stood in a row to receive his orders. “See,” cried the Duke, “I am going to marry this lady, who everybody thinks is very beautiful, so see that you treat her with respect; and go to the palace and bid them to prepare a feast and fitting clothes for the bride, and tell the chaplain to be ready, for I mean to marry her at once.”
-
-===Chinese===
-于是公爵从腰间取下一支号角，大声吹响。宫殿里跑出四个侍童，穿一身蓝底金绣，排成一列听候吩咐。“都听着，”公爵喊道，“我要娶这位小姐了，人人都夸她美貌，你们须对她恭敬有礼；回宫去吩咐他们备下喜宴和配得上新娘的衣裳，再告诉随行牧师作好准备，我要立刻娶她。”
-
-===Original===
-“And now,” he said to Kesta, when all his pages had returned to the palace, “come and sit by me and watch me fish till all is ready.”
-
-===Chinese===
-“现在，”等侍童们都回宫去后，他对凯斯塔说，“过来坐在我身边，看我钓鱼，等一切备齐。”
-
-===Original===
-So Kesta sat by his side and watched him fishing with his long rod, but after a time she grew tired of being silent, and said, “What have you caught?”
-
-===Chinese===
-凯斯塔便坐在他身边，看他握着长钓竿钓鱼。过了半晌，她闷得忍不住了，开口道：“您钓着什么了？”
-
-===Original===
-“Nothing yet,” said the Duke.
-
-===Chinese===
-“还没有。”公爵说。
-
-===Original===
-“Then why do you go on?” asked she.
-
-===Chinese===
-“那您为什么还钓？”她问。
-
-===Original===
-“Because I’m sure to catch something soon, and it’s amusing. Wouldn’t you like to hold the rod a little?”
-
-===Chinese===
-“反正很快就该钓着了，再说这也好玩。你想不想来握一会儿钓竿？”
-
-===Original===
-“Yes, very much,” answered Kesta, who was afraid of offending him. So she put out her hand to take the rod, and as she did so the basket fell from her arm and the cheeses rolled out.
-
-===Chinese===
-“想，很想。”凯斯塔答道，她生怕得罪了他。于是她伸手去接钓竿，一伸手，臂弯里的篮子掉了下来，奶酪骨碌碌滚了一地。
-
-===Original===
-“What are those round balls?” asked the Duke, “and what an odd smell they have.”
-
-===Chinese===
-“这些圆滚滚的是什么？”公爵问，“味儿也怪得很。”
-
-===Original===
-“They are my cheeses,” cried Kesta; “I made them yesterday, and was taking them to sell, when﻿—”
-
-===Chinese===
-“是我的奶酪呀，”凯斯塔喊道，“我昨天做的，正要拿去卖，谁知——”
-
-===Original===
-“Good gracious, you made them!” cried the Duke with a scream. “Then you must be a common dairymaid, and your hands are quite rough. How terrible! And I was just going to marry you. How dare you think yourself good enough to marry me!” and he sprang to his feet in a towering passion, and seizing his horn blew it so loudly that the four pages ran up in great alarm. “Hunt her away,” cried the Duke, “she is an impostor﻿—a common farm wench and makes cheeses. She thought herself good enough to be the Duchess!”
-
-===Chinese===
-“天哪，是你做的！”公爵尖叫起来，“那你一定是个下等挤奶女工，手上准是粗糙的。太可怕了！我刚才还差点娶你。你竟敢觉得自己配得上我！”他勃然大怒，一跃而起，抓起号角拼命吹得震天响，四个侍童慌慌张张跑了上来。“把她赶走，”公爵喊道，“她是个骗子——一个做奶酪的下等农庄丫头，还自以为配当公爵夫人！”
-
-===Original===
-Away flew Kesta, with the pages after her hooting and shouting, “Down with the impertinent hussy who wanted to marry the Duke, a common dairymaid who makes cheeses.”
-
-===Chinese===
-凯斯塔撒腿就逃，侍童们在后面起哄叫喊：“打倒这个想嫁公爵的厚脸皮贱蹄子，一个做奶酪的下等挤奶女工！”
-
-===Original===
-On rushed Kesta till she came to the General’s house, and at his window he sat in his fine uniform. He sat waiting for her, but when he saw the pages behind her he called, “Hey-dey, what is all this fuss about?”
-
-===Chinese===
-凯斯塔一路狂奔，跑到将军的府邸，他正穿着漂亮的军装坐在窗前。他坐在那儿等她回来，可一看见她身后的侍童，便喊道：“嗬，这是闹的哪一出？”
-
-===Original===
-“It is nothing,” said Kesta. “See, I have come back to marry you as I promised.”
-
-===Chinese===
-“没什么，”凯斯塔说，“瞧，我依约回来嫁你了。”
-
-===Original===
-But here the pages shouted, “Away with the impertinent dairymaid, who thought herself good enough to marry the Duke.”
-
-===Chinese===
-可侍童们这时喊了起来：“撵走这个厚脸皮的挤奶女工，她竟自以为配嫁给公爵。”
-
-===Original===
-“And wouldn’t the Duke marry her?” asked the General.
-
-===Chinese===
-“公爵不肯娶她？”将军问。
-
-===Original===
-“Of course not; she is nothing but a farm wench,” cried the pages, “and she is to be chased from the town for her impertinence.”
-
-===Chinese===
-“当然不娶，她不过是个农庄丫头，”侍童们喊道，“她这般无礼，要把她撵出城去。”
-
-===Original===
-“And so she shall,” cried the General; “she thought she was fit for me too﻿—it is disgraceful!” and he cried to some soldiers who stood by his door, “Here, my men, help to chase this good-for-nothing hussy out of the town.”
-
-===Chinese===
-“撵，一定得撵！”将军喊道，“她还自以为配得上我呢——简直丢人！”他冲门口站着的几个士兵大喊：“喂，弟兄们，帮着把这个没用的贱蹄子撵出城去！”
-
-===Original===
-But before he had finished Kesta was running down the street with all her might to the banker’s. At last she came to the banker’s big square house standing beside the bank, and on the steps was the banker himself in his shiny black clothes with gold rings on his hands.
-
-===Chinese===
-不等他喊完，凯斯塔已顺着大街没命地朝银行家那边跑去。她终于跑到银行旁边那座方方正正的银行家大宅，台阶上正站着银行家本人，穿一身油亮的黑衣裳，双手戴满金戒指。
-
-===Original===
-“Here I am,” cried Kesta; “and let me in quickly, for I am out of breath with running.”
-
-===Chinese===
-“我来了，”凯斯塔喊道，“快让我进去，我跑得都快喘不上气了。”
-
-===Original===
-“Why have you hurried so?” cried the banker, and as he spoke the pages and the soldiers came round the corner, “and what is all this shouting for?”
-
-===Chinese===
-“你干吗跑成这样？”银行家喊道，话音未落，侍童和士兵们已拐过街角，“外头喊的又是什么？”
-
-===Original===
-“Nay, how should I know?” cried Kesta, running into the house.
-
-===Chinese===
-“嗨，我哪知道？”凯斯塔喊着，一头跑进屋里。
-
-===Original===
-But up came her pursuers, crying, “Away with her! down with her!”
-
-===Chinese===
-可追她的人们也赶到了，喊道：“撵走她！打倒她！”
-
-===Original===
-“Who is it you are calling after?” asked the banker.
-
-===Chinese===
-“你们叫嚷的是谁？”银行家问。
-
-===Original===
-“That wench in the yellow dress who has gone into your house.”
-
-===Chinese===
-“那个穿黄衣裳、跑进你家的丫头。”
-
-===Original===
-“Why, what has she done?” he asked.
-
-===Chinese===
-“哟，她做了什么？”他问。
-
-===Original===
-“Why, she thought herself good enough to marry the Duke and the General, and she is to be hooted out of the town for her impudence!”
-
-===Chinese===
-“嘿，她自以为配嫁公爵和将军，她这样厚脸皮，要被轰出城去！”
-
-===Original===
-“But didn’t the General want to marry her?” asked the banker.
-
-===Chinese===
-“可将军不是想娶她吗？”银行家问。
-
-===Original===
-“Our General!” cried the soldiers angrily; “why, she’s only a dairymaid, and not fit for him.”
-
-===Chinese===
-“我们的将军！”士兵们气呼呼地喊道，“嘿，她不过是个挤奶女工，哪配得上他。”
-
-===Original===
-“Then I’m sure she can’t be good enough for me, for I’m quite as good as he,” said the banker, and he ran into the house in a great rage, crying, “Begone, you impertinent jade! how dare you think yourself good enough for me to marry!” It chanced at this moment that the clerks were coming out of the bank next door, and when he saw them he cried, “Here, my good fellows, help to chase this minx from the town; she wishes to be my wife, when she is nothing but a common dairymaid.” On this the clerks burst out laughing, and one and all ran after Kesta, who ran with all her might and main.
-
-===Chinese===
-“那她也必定配不上我，我可不比他差。”银行家说，随即怒气冲冲地冲进屋去，大喊：“滚出去，你这厚脸皮的贱人！你竟敢觉得自己配让我娶！”恰在这时，隔壁银行的职员们正往外走，他一见便喊道：“喂，好伙计们，帮着把这个骚蹄子撵出城去；她想给我做太太，可她不过是个下等挤奶女工。”职员们听了哄然大笑，一个个都追着凯斯塔跑，凯斯塔则拼了命地飞奔。
-
-===Original===
-“It’s too hard,” sobbed she; “what have I done to be treated like this?” But run as fast as she might she could not reach the bailiff’s house before them, and the pages, soldiers, and clerks were all close to her, shouting and laughing.
-
-===Chinese===
-“这也太狠了，”她抽泣道，“我到底做了什么，要受这样的对待？”可她跑得再快，也赶不到追兵前头进管家的家，侍童、士兵和职员们已紧紧逼到身后，又叫又笑。
-
-===Original===
-“Why, what’s the matter?” cried the bailiff, “and why are you shouting at this poor maid?”
-
-===Chinese===
-“咦，这是怎么了？”管家喊道，“你们冲着这可怜的姑娘喊什么？”
-
-===Original===
-“Why,” said they, “she wanted to marry first the Duke, and the General, and the banker, and of course they would not have her, because she is only a common dairy wench.”
-
-===Chinese===
-“嘿，”他们说，“她先后想嫁公爵、将军和银行家，人家当然不肯要她，因为她不过是个下等挤奶丫头。”
-
-===Original===
-“What impertinence!” cried the bailiff; “and, now I come to think of it, she asked to marry me too; indeed she merits punishment for such behaviour,” and seeing some of his farm people close at hand, he bid them run after Kesta and drive her out of the town. But this time she had started first, and had got on to the mill before they could reach her, and she ran into the garden where the miller was. “Well, I’m glad to see you back,” said he, “but how hard you have run.”
-
-===Chinese===
-“好大的胆子！”管家喊道，“这么说来，她连我也求过婚；这样的行径，实在该受罚。”他看见自己的几个庄稼汉就在近旁，便吩咐他们去追凯斯塔，把她赶出城去。可这一回她先动了身，没等他们追上就到了磨坊，一头跑进磨坊主所在的园子。“哟，真高兴见你回来，”磨坊主说，“可你怎么跑得这么急。”
-
-===Original===
-“I was in such a hurry to get back. Now let’s go into the house,” she said.
-
-===Chinese===
-“我急着赶回来嘛。走，咱们进屋去。”她说。
-
-===Original===
-“Come along,” said the miller; “but what are all those people shouting for?”
-
-===Chinese===
-“来吧，”磨坊主说，“只是外头那些人喊的是什么事？”
-
-===Original===
-“ ’Tis only the farmers bringing home pigs from the market,” said Kesta, but she felt frightened, for she heard the people calling after her.
-
-===Chinese===
-“不过是庄稼人从市场把猪牵回家罢了。”凯斯塔说，心里却怕得慌，因为她听见人群在后面冲她叫喊。
-
-===Original===
-“Pigs don’t make a noise like that,” said the miller, “I will go and see what it is about.” And when he heard that they were all shouting at Kesta, he flew into a violent rage and cried, “If she wasn’t good enough for the bailiff I’m sure she’s not fit for me,” and he called to some of his men who were working at the mill, “See there, my men, do you see that girl? throw some flour at her, for she is an impudent hussy, and asked me to marry her.”
-
-===Chinese===
-“猪可不会吵成那样，”磨坊主说，“我去瞧瞧是怎么回事。”待他听说众人叫骂的正是凯斯塔，登时勃然大怒，喊道：“管家都嫌配不上的，肯定也配不上我。”他叫来几个在磨坊干活的伙计：“瞧见没，弟兄们，瞧见那姑娘没有？朝她扔面粉，她是个厚脸皮的贱蹄子，还求过我娶她。”
-
-===Original===
-Away flew Kesta again, and after her came all the crowd in a long line. “How unfortunate I am,” she sobbed; “but anyhow I can go back to Adam; he’s sure to be glad to have me,” and on she sped, and at last she came to the farm and ran in, calling to Adam.
-
-===Chinese===
-凯斯塔又没命地逃，身后一大长串人紧追不舍。“我的命真苦啊，”她抽泣道，“不过不管怎样，我总还可以回去找亚当；他见了我一定高兴。”她拼命往前赶，终于回到农庄，跑进门去喊亚当。
-
-===Original===
-“Is that you, Kesta?” cried Adam, coming to meet her, and kissing her. “I’m glad to see you, but why are you so hot?”
-
-===Chinese===
-“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么浑身这么烫？”
-
-===Original===
-“It is the sun, it was so strong,” said Kesta.
-
-===Chinese===
-“是太阳晒的，日头太毒了。”凯斯塔说。
-
-===Original===
-“Then sit down and grow cool,” said Adam. “But I wonder what all that shouting outside can be?”
-
-===Chinese===
-“那就坐下凉快凉快，”亚当说，“只是外头那片叫喊声又是怎么回事？”
-
-===Original===
-“It is only people making holiday,” cried Kesta. But for all she could say Adam went out to ask the people what they wanted at the farm?
-
-===Chinese===
-“不过是人们过节寻乐子罢了。”凯斯塔喊道。可任她怎么说，亚当还是出门去问那些人上农庄来做什么。
-
-===Original===
-“We want nothing at the farm,” they cried, “but we followed that impudent wench dressed in yellow.”
-
-===Chinese===
-“我们上农庄没事，”他们喊道，“我们只是跟着那个穿黄衣裳的厚脸皮丫头。”
-
-===Original===
-“Why, what has she done?” asked Adam.
-
-===Chinese===
-“哟，她做了什么？”亚当问。
-
-===Original===
-“Done!” they cried. “Why, she came up to the town and asked to marry the miller, and the banker, and the bailiff, and the General, and even the Duke himself, so she deserves to be punished for her presumption.”
-
-===Chinese===
-“做了什么！”他们喊道，“嘿，她进了城，先后求嫁磨坊主、银行家、管家、将军，连公爵本人都不放过，这般自不量力，就该受罚。”
-
-===Original===
-Then Adam looked very grave, and went back to the farm and said, “Indeed, Kesta, I cannot marry you now, since you’ve been to the town and tried to get a finer husband than me,” and he went back to his work, and left Kesta sitting all alone; and there she sat and cried by herself, and did not get any husband after all, because she was so false and vain.
-
-===Chinese===
-亚当听了神色凝重，回到农庄里说：“凯斯塔，你进了城，想寻个比我体面的丈夫，如今我可不能娶你了。”说罢他回去干活，撇下凯斯塔独自坐在那里；她就那么坐着，独自哭泣，到头来一个丈夫也没捞着，只因她这么虚伪又虚荣。

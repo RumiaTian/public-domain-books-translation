@@ -1,3 +1,17 @@
+## Foreword / 前言
+===Original===
+
+This edition of Fyodor Sologub’s *Short Fiction* was produced from various translations. “The Old House,” “The Uniter of Souls,” “The White Dog,” “Light and Shadows,” “The Glimmer of Hunger,” “Hide and Seek,” “The Smile,” “The Hoop,” “The Search” and “The White Mother” were translated by John Cournos and originally published in 1915. “Wings,” “The Sweet-Scented Name,” “Turandina,” “Lohengrin,” “Who Art Thou?,” “The Dress of the Lily and of the Cabbage,” “She Who Wore a Crown,” “The Delicate Child,” “The Bit of Candy,” “The Lump of Sugar,” “The Bull,” “The Golden Post,” “So Arose a Misunderstanding,” “Frogs,” “The Lady in Fetters,” “The Kiss of the Unborn,” “The Little Stick,” “Equality,” “Adventures of a Cobblestone,” “The Future,” “The Road and the Light,” “The Keys,” “The Independent Leaves,” “The Crimson Ribbon,” “Slayers of Innocent Babes,” “The Herald of the Beast,” “On the Other Side of the River Mairure,” and “The Candles” were translated by Stephen Graham and Rosa Savory Graham and also published in 1915. “He Became Better,” “Three Gobs of Spit,” “Fairy Tales in the Garden, and Fairy Tales at Court,” “Captive Death,” “A Marriage,” “The Man Who Became Smaller,” “Dotard and Dotardess” and “Little Songs” were translated by John Cournos and originally published in 1916. “The Little Ray in the Little Cell,” “The Affectionate Boy” and “They” were translated by John Cournos and originally published in 1917. “The Tiny Man” was translated by P. Selver and originally published in 1919.
+Robin Whittleton
+Malmö, Sweden, November 2019
+
+===Chinese===
+
+本版索洛古勃《短篇小说集》由多种译本汇编而成。《老屋》《结合灵魂的人》《白狗》《光与影》《饥饿的微光》《捉迷藏》《微笑》《铁环》《寻找》与《白色母亲》由约翰·考诺斯翻译，最初出版于一九一五年。《翅膀》《芳香的名字》《图兰狄娜》《洛恩格林》《你是谁？》《百合与白菜的衣裳》《戴冠的她》《娇弱的孩子》《一块糖》《一块方糖》《公牛》《金色邮筒》《于是一场误会》《青蛙》《戴镣铐的女士》《未生者之吻》《小木棍》《平等》《一块鹅卵石的奇遇》《未来》《道路与光》《钥匙》《自由的树叶》《绯红缎带》《屠杀婴儿者》《兽的先驱》《迈鲁雷河彼岸》与《蜡烛》由斯蒂芬·格雷厄姆与罗莎·萨沃里·格雷厄姆翻译，同样出版于一九一五年。《他变好了》《三口唾沫》《花园里的童话与宫里的童话》《被囚的死神》《一桩婚姻》《变小的人》《糊涂老头与糊涂老太婆》与《小歌谣》由约翰·考诺斯翻译，最初出版于一九一六年。《小囚室里的小光线》《深情的男孩》与《他们》由约翰·考诺斯翻译，最初出版于一九一七年。《小小人》由 P. 塞尔弗翻译，最初出版于一九一九年。
+
+罗宾·惠特尔顿
+瑞典马尔默，二〇一九年十一月
+
 ## The Old House1 / 老屋（一）
 ===Original===
 
@@ -2503,787 +2517,448 @@ People are asleep.
 
 人们睡着了。
 
-## A Marriage / 一桩婚姻
+## The Uniter of Souls / 结合魂灵者
 ===Original===
 
-A drop of rain fell through the air, a speck of dust lay on the ground.
-The drop wished to unite with a hard substance; it was tired of its free, active existence.
-It joined itself to the speck of dust﻿—and lay on the ground a blob of mud.
+Garmonov was extremely young, and had not yet learnt to time his visits; he usually came at the wrong hour and did not know when to leave. He realized at last that he was boring Sonpolyev almost to madness. It dawned upon him that he was taking Sonpolyev from his work. He recalled that Sonpolyev had borne himself with a constrained politeness toward him, and that at times a caustic phrase escaped his lips.
+Garmonov grew painfully red, a sudden flame spread itself under the smooth skin of his drawn cheeks. He rose irresolutely. Then he sat down again, for he saw that Sonpolyev was about to say something. Sonpolyev took up the thread of the conversation in a depressed voice:
+“So you’ve put a mask on! What do you want me to understand by that?”
+Garmonov muttered in a confused way:
+“It’s necessary to dissemble sometimes.”
+Sonpolyev would not listen further, but gave way to his irritation:
+“What do you understand about it? What do you know of masks? There is no mask without a responding soul. It is impossible to put on a mask without harmonizing your soul with its soul. Otherwise the mask is uncovered.”
+Sonpolyev grew silent, and looked miserably before him. He did not look at Garmonov. He felt again a strange, instinctive hate for him, such as he felt at their first meeting. He had always tried to hide this hate under a mask of great heartiness; he had urged Garmonov most earnestly to visit him, and praised Garmonov’s verses to everyone. But from time to time he spoke coarse, malicious words to the timid young man, who then flushed violently and shrank back within himself. Sonpolyev was quick to pity him, but soon again he detested his cautious, sluggish ways; he thought him secretive and cunning.
+Garmonov rose, said goodbye, and went out. Sonpolyev was left alone. He felt miserable because his work had been interrupted. He no longer felt in the same working mood. A secret malice tormented him. Why should this seemingly insignificant youth, Garmonov, evoke such bitterness in him? He had a large mouth, a long, very smooth face; his movements were slow, his voice had a drawl; there was something ambiguous about him, and enigmatical.
+Sonpolyev began sadly to pace the room. He stopped before the wall, and began to speak. There are many people nowadays who have long conversations with the wall﻿—the wall, indeed, makes an interested interlocutor, and a faithful one.
 
 ===Chinese===
 
-一滴雨从空中落下，一粒尘土躺在地上。
-
-雨滴渴望同一个坚实的形体结合；它过腻了自由而活跃的日子。
-
-它同那粒尘土合在了一处——于是躺在地上的，成了一滩泥。
-
-## Adventures of a Cobblestone / 一块鹅卵石的奇遇
-===Original===
-
-There was in the town a cobbled roadway. A wheel of a passing cart loosened one of the stones. The stone said to himself, “Why should I lie here close packed with others of my kind? I will live separately.”
-A boy came along and picked up the cobblestone.
-Thought the stone to himself: “I wanted to travel and I travel. I only had to wish sufficiently strongly.”
-The boy threw the stone at a house. Thought the stone: “I wish to fly and I fly. It’s quite simple﻿—I just willed it.”
-Bang went the stone against the window-glass. The glass broke and in doing so cried out:
-“Oh, you scoundrel! What are you doing?”
-But the stone replied:
-“You’d have done better to get out of the way. I don’t like people getting in my way. Everything arranged for my benefit﻿—that’s my motto.”
-The stone fell on a soft bed and thought: “I’ve flown a bit, and now I’ll lie down for a while and rest.”
-A servant came and took the stone off the bed and threw it out at the window again so that it fell back on the cobbled roadway.
-Then the stone cried out to his fellow-cobbles: “Brothers, good health, I’ve just been paying a call at one of the mansions, but I did not at all care for the aristocracy, my heart yearned for the common people, so I returned.”
-
-===Chinese===
-
-城里有一条鹅卵石铺的路。一辆过路大车的轮子震松了其中一块石头。石头自言自语：「我干吗同自家兄弟们挤在这儿？我要单独过日子。」
-
-一个男孩走过来，捡起了这块石头。
-
-石头心想：「我想旅行，就旅行上了。只消愿望够强烈就行。」
-
-男孩朝一座房子扔石头。石头想：「我想飞，就飞起来了。真简单——我一动念就成了。」
-
-砰的一声，石头砸在窗玻璃上。玻璃破了，破的时候喊起来：
-
-「哦，你这个恶棍！你干什么？」
-
-石头却答：
-
-「你早些让路就好了。我最不喜欢人挡我的道。一切都为我安排妥帖——这是我的座右铭。」
-
-石头落在一张软床上，心想：「飞了一阵了，这会儿我躺一躺，歇口气。」
-
-仆人进来，把石头从床上拿起来，又从窗户扔了出去，石头又落回了卵石路上。
-
-于是石头朝它的卵石兄弟们喊：「兄弟们，大家好啊！我刚去一座公馆里作了趟客，可那帮贵族我实在瞧不上，我这颗心啊，惦记的是老百姓，我就回来了。」
-
-## Captive Death / 被囚的死神
-===Original===
-
-A long time ago there lived a brave and invincible Knight.
-One day he happened to capture Death herself.
-He brought her to his strong castle, and put her in a cell.
-Death sat there﻿—and people ceased to die.
-The Knight was overjoyed, and thought:
-“Now it is well, but it is rather a worry to keep a watch on her. Perhaps it would be better to destroy her altogether.”
-But the Knight was a very just man﻿—he could not kill her without judgment.
-He went to the cell, and, pausing before the small window, he said:
-“Death, I want to cut your head off﻿—you’ve done a lot of harm upon the earth.”
-But Death was silent.
-The Knight continued:
-“I’ll give you a chance﻿—defend yourself if you can. What have you to say for yourself?”
-And Death answered:
-“I’ll say nothing just yet; let Life put in a word for me.”
-And the Knight suddenly saw Life standing beside him; she was a robust and red-checked but expressionless woman.
-And she began to say such brazen and ungodly things that the brave, invincible Knight trembled, and made haste to open the cell.
-Death went out﻿—and men began to die once more. The Knight himself died when his time came﻿—and he told no one upon the earth what that expressionless, brazen woman, Life, had said to him.
-
-===Chinese===
-
-很久以前，有一位勇敢无敌的骑士。
-
-有一天，他碰巧活捉了死神本尊。
-
-他把她带回自己坚固的城堡，关进了囚室。
-
-死神坐在里面——人们便不再死了。
-
-骑士大喜，想道：
-
-「如今好了，只是看守她颇为操心。不如索性把她除掉更好。」
-
-可骑士是个极公正的人——不经审判，他不能杀她。
-
-他走到囚室前，在那扇小窗前站住，说：
-
-「死神，我要砍你的头——你在世上作恶太多。」
-
-可死神不作声。
-
-骑士接着说：
-
-「我给你一个机会——能辩护你就辩护吧。你有什么可说的？」
-
-死神答：
-
-「我暂且什么也不说；叫生命替我说一句吧。」
-
-骑士猛然看见生命立在自己身旁；她是个结实健壮、两颊红润、却没有表情的女人。
-
-她说起话来，尽是那样厚颜、那样渎神的内容，勇敢无敌的骑士竟发起抖来，赶紧去开了囚室。
-
-死神走了出去——人们又开始死了。骑士自己，到大限来时也死了——而那个没有表情的、厚颜的女人，生命，到底对他说了些什么，他没有告诉世上任何人。
-
-## Dotard and Dotardess / 糊涂老头与糊涂老太婆
-===Original===
-
-There once lived an old dotard and old dotardess.
-The dotard had lived five hundred years, the dotardess four hundred.
-The dotard received a big pension, and gave it to the dotardess for expenses.
-The dotard wore an under-waistcoat close to his body, the dotardess used to dye her hair.
-The dotard took snuff, and went to take steam baths﻿—the dotardess ate sweets, and went to the Russian opera.
-Once the dotard went to the bath, steamed himself, steamed himself, and oversteamed himself, and died on the bench.
-The dotardess went to the opera, called encore to the singer, shouted and shouted, and overshouted herself, and died in the gallery.
-The old dotard and dotardess were buried.
-There is nothing to grieve about: there will always be dotards and dotardesses.
-
-===Chinese===
-
-从前有一个老糊涂和一个老糊涂婆。
-
-老糊涂活了五百岁，老糊涂婆活了四百岁。
-
-老糊涂领着一笔优厚的年金，都交给老糊涂婆当开销。
-
-老糊涂贴身穿一件小马甲，老糊涂婆惯于染头发。
-
-老糊涂吸鼻烟，去洗蒸汽浴——老糊涂婆吃甜食，去看俄国歌剧。
-
-一次老糊涂去澡堂，蒸啊蒸，蒸过了头，死在了澡凳上。
-
-老糊涂婆去看歌剧，朝歌手喊「再来一个」，喊啊喊，喊过了头，死在了顶层楼座里。
-
-老糊涂和老糊涂婆给埋了。
-
-没什么可悲伤的：糊涂老头和糊涂老太婆，永远都会有。
-
-## Endnotes / 译注
-===Original===
-
-1. In collaboration with Anastasya Chebotarevskaya. —﻿J. C. ↩︎
-2. Means “gentlewoman,” and is a common form of salutation from servant to mistress. —﻿J. C. ↩︎
-3. Literally: “Little mother﻿—gentlewoman.” —﻿J. C. ↩︎
-4. Little nurse. —﻿J. C. ↩︎
-5. Gentlewoman. —﻿J. C. ↩︎
-6. Grandmother. —﻿J. C. ↩︎
-7. Mother. —﻿J. C. ↩︎
-8. An abbot. —﻿J. C. ↩︎
-
-===Chinese===
-
-1. 与阿纳斯塔西娅·切博塔列夫斯卡娅合写。——J. C. ↩︎
-2. 意为「太太」，仆人对女主人常用的称呼。——J. C. ↩︎
-3. 直译为：「小妈妈——太太」。——J. C. ↩︎
-4. 小保姆。——J. C. ↩︎
-5. 太太。——J. C. ↩︎
-6. 外婆/祖母。——J. C. ↩︎
-7. 母亲。——J. C. ↩︎
-8. 修道院院长。——J. C. ↩︎
-
-## Equality / 平等
-===Original===
-
-A big fish overtook a little one and wanted to swallow him.
-The little fish squeaked out:
-“It is unjust. I also want to live. All fishes are equal before the law.”
-The big fish answered:
-“What’s the matter? I won’t discuss whether we are equal, but if you don’t want me to eat you, then do you please swallow me if you can﻿—swallow me, don’t be afraid, I shan’t set on you.”
-The little fish opened his mouth and poked about trying to get the big fish in, sighed at last and said:
-“You have it. Swallow me.”
-
-===Chinese===
-
-一条大鱼追上一条小鱼，想吞了它。
-
-小鱼尖叫：
-
-「这不公道。我也想活。一切鱼在法律面前一律平等。」
-
-大鱼答：
-
-「那又怎样？咱们平不平等，我不争论；可你若不愿我吃你，那就请你也来吞我——吞吧，别怕，我不会扑你。」
-
-小鱼张开嘴，比划了半天想把关鱼吞进去，末了叹口气说：
-
-「算你赢。吞了我吧。」
-
-## Fairy Tales in the Garden, and Fairy Tales at Court / 花园里的童话与宫里的童话
-===Original===
-
-There was a garden in which fairy tales grew in the beds along the paths.
-All sorts of fairy tales grew there﻿—white ones, red ones, blue ones, purple ones, and yellow ones. Some of the tales had an agreeable perfume, while others made up in beauty what they lacked in perfume.
-The gardener’s little son went every morning into the garden to delight in the fairy tales.
-He learnt them all, and often told them to his companions in the street; no common children were permitted into the garden, for it was the garden of a great queen.
-The children told about these fairy tales to their mammas and papas, and these told them to their acquaintances, until their fame spread far and wide. The queen also heard at last that fairy tales grew in her garden. She asked to see them.
-And so one early morning the gardener cut down many of the fairy tales, gathered them into a beautiful sumptuous bouquet, and sent them to Court.
-The gardener’s young son cried because they were cutting down the fairy tales, but no one would listen to him.
-As if there were not enough things that one might choose to cry about!
-The queen looked at the fairy tales, and asked in astonishment:
-“What’s interesting about them? Why do you call them fairy tales? They are the most common flowers.”
-They threw the poor fairy tales into the backyard, and gave the gardener’s little son a birching so that he should not speak such nonsense again.
-
-===Chinese===
-
-有一座花园，童话就长在小径两边的花畦里。
-
-那里长着各色的童话——白的、红的、蓝的、紫的，还有黄的。有的童话香气宜人，有的没有香气，便以颜色补足。
-
-园丁的小儿子每天早晨进园，看童话取乐。
-
-他把它们统统记熟了，常讲给街上的小伙伴听；寻常的孩子是不许进园的，因为那是位伟大女王的花园。
-
-孩子们把这些童话讲给爸爸妈妈听，爸爸妈妈又讲给熟人听，童话的名声便传得又远又广。女王末了也听说她的花园里长着童话。她要看。
-
-于是一天清早，园丁割下许多童话，扎成一束华美丰盛的花束，送进了宫。
-
-园丁的小儿子哭他们割童话，可谁也不听他的。
-
-好像世上能哭的事还不够多似的！
-
-女王看了看那些童话，诧异地问：
-
-「这有什么好玩的？你们怎么管它们叫童话？这是最平常的花嘛。」
-
-人们把可怜的童话扔进了后院，还把园丁的小儿子抽了一顿桦条，叫他往后不许再胡说。
-
-## Foreword / 前言
-===Original===
-
-This edition of Fyodor Sologub’s *Short Fiction* was produced from various translations. “The Old House,” “The Uniter of Souls,” “The White Dog,” “Light and Shadows,” “The Glimmer of Hunger,” “Hide and Seek,” “The Smile,” “The Hoop,” “The Search” and “The White Mother” were translated by John Cournos and originally published in 1915. “Wings,” “The Sweet-Scented Name,” “Turandina,” “Lohengrin,” “Who Art Thou?,” “The Dress of the Lily and of the Cabbage,” “She Who Wore a Crown,” “The Delicate Child,” “The Bit of Candy,” “The Lump of Sugar,” “The Bull,” “The Golden Post,” “So Arose a Misunderstanding,” “Frogs,” “The Lady in Fetters,” “The Kiss of the Unborn,” “The Little Stick,” “Equality,” “Adventures of a Cobblestone,” “The Future,” “The Road and the Light,” “The Keys,” “The Independent Leaves,” “The Crimson Ribbon,” “Slayers of Innocent Babes,” “The Herald of the Beast,” “On the Other Side of the River Mairure,” and “The Candles” were translated by Stephen Graham and Rosa Savory Graham and also published in 1915. “He Became Better,” “Three Gobs of Spit,” “Fairy Tales in the Garden, and Fairy Tales at Court,” “Captive Death,” “A Marriage,” “The Man Who Became Smaller,” “Dotard and Dotardess” and “Little Songs” were translated by John Cournos and originally published in 1916. “The Little Ray in the Little Cell,” “The Affectionate Boy” and “They” were translated by John Cournos and originally published in 1917. “The Tiny Man” was translated by P. Selver and originally published in 1919.
-Robin Whittleton
-Malmö, Sweden, November 2019
-
-===Chinese===
-
-本版索洛古勃《短篇小说集》由多种译本汇编而成。《老屋》《结合灵魂的人》《白狗》《光与影》《饥饿的微光》《捉迷藏》《微笑》《铁环》《寻找》与《白色母亲》由约翰·考诺斯翻译，最初出版于一九一五年。《翅膀》《芳香的名字》《图兰狄娜》《洛恩格林》《你是谁？》《百合与白菜的衣裳》《戴冠的她》《娇弱的孩子》《一块糖》《一块方糖》《公牛》《金色邮筒》《于是一场误会》《青蛙》《戴镣铐的女士》《未生者之吻》《小木棍》《平等》《一块鹅卵石的奇遇》《未来》《道路与光》《钥匙》《自由的树叶》《绯红缎带》《屠杀婴儿者》《兽的先驱》《迈鲁雷河彼岸》与《蜡烛》由斯蒂芬·格雷厄姆与罗莎·萨沃里·格雷厄姆翻译，同样出版于一九一五年。《他变好了》《三口唾沫》《花园里的童话与宫里的童话》《被囚的死神》《一桩婚姻》《变小的人》《糊涂老头与糊涂老太婆》与《小歌谣》由约翰·考诺斯翻译，最初出版于一九一六年。《小囚室里的小光线》《深情的男孩》与《他们》由约翰·考诺斯翻译，最初出版于一九一七年。《小小人》由 P. 塞尔弗翻译，最初出版于一九一九年。
-
-罗宾·惠特尔顿
-瑞典马尔默，二〇一九年十一月
-
-## Frogs / 青蛙
-===Original===
-
-Two frogs met, one a little older, the other a little younger. Said the older: “Can you croak in other ways?”
-“Rather,” said the younger, “I should think I could.”
-“Then go ahead,” said the elder.
-The younger frog then began to croak in this way:
-“*Kva*﻿ ﻿… *kva*-*kva*﻿ ﻿…” and tried various tones, but the elder cried out:
-“Oh, ho, you’re only croaking Russian just the same.”
-“How else should I croak?” asked the younger.
-“Well in French for instance,” replied the elder.
-“No one croaks in French,” said the younger.
-“Yes they do,” said the elder.
-“Then you do it,” said the younger.
-“*Kvew*, *kvew*, *kvew*,” said the elder.
-“I can do that,” said the younger.
-“Go ahead, then,” said the elder.
-“*Kvee*, *kvee*, *kvee*,” said the younger one, trying.
-But the elder one laughed and cried out: “That sounds more like German than French, you with your *kvee*.”
-The younger one tried hard but couldn’t make *kvew*. Cried a little and then said:
-“Russian frogs croak better than French ones﻿—more clearly.”
-
-===Chinese===
-
-两只青蛙相遇，一只稍老，一只稍少。老的说：「你会用别的法子叫吗？」
-
-「那还用说，」少的说，「我寻思我会。」
-
-「那你叫叫看。」老的说。
-
-小青蛙便这样叫起来：
-
-「*呱*……*呱呱*……」换了好几种调门，可老青蛙喊起来：
-
-「嗬，你叫来叫去还是俄国呱。」
-
-「不然怎么叫呢？」小的问。
-
-「比方说，用法国话叫。」老的答。
-
-「没人用法国话叫。」小的说。
-
-「有的。」老的说。
-
-「那你叫叫。」小的说。
-
-「*呱呜*，*呱呜*，*呱呜*。」老的说。
-
-「这个我也会。」小的说。
-
-「那就叫吧。」老的说。
-
-「*呱咿*，*呱咿*，*呱咿*。」小青蛙试着叫。
-
-可老青蛙笑道：「你这个*呱咿*，听着倒更像德国呱，不像法国呱。」
-
-小青蛙使足了劲，还是叫不出*呱呜*。哭了一小会儿，然后说：
-
-「俄国青蛙叫得比法国青蛙好——更清楚。」
-
-## He Became Better / 他变好了
-===Original===
-
-There are all sorts of boys in this world, good ones and bad ones.
-Once there were two boys, a good boy and a truant. A magician came to them﻿—it was Uncle Better.
-He asked them:
-“Would you like to be better?”
-“I’d like to be better, uncle dear,” replied the good boy. “A good man is well off everywhere.”
-“There’s no need for me to be better,” said the truant. “I am good enough as I am. Too much goodness might tear my mouth apart with yawning.”
-“Well, remain a truant,” Uncle Better said to him. “As for you, my good boy, you will become so sweet that everyone will marvel at you.”
-Then he went away.
-The good boy became so sweet that he began to ooze with treacle. Hardly anyone was glad to see him. Wherever he went he made the place sticky with treacle. His mother was angry with him.
-“On account of your sweetness,” she said, “it’s impossible to keep you supplied with clothes. I’d much rather see you a hooligan.”
-The good boy enjoyed gathering in the outpour of treacle. So he remained. He grew up, and gave pleasure to others: he rolled pound horns out of paper, and poured treacle into them, and gave them to the poor.
-
-===Chinese===
-
-世上的男孩形形色色，有好的，有坏的。
-
-从前有两个男孩，一个好孩子，一个逃学的。一位魔法师来找他们——是「变好叔叔」。
-
-他问他们：
-
-「你们愿意变得更好吗？」
-
-「我愿意变得更好，亲爱的叔叔，」好孩子答。「好人到处吃香。」
-
-「我用不着变好，」逃学的说。「我现在这样就够好的了。太好心了，怕要把我无聊得嘴都打哈欠扯裂。」
-
-「那你就继续逃学去吧。」变好叔叔对他说。「至于你，我的好孩子，你会变得甜甜的，甜得人人都要称奇。」
-
-说完他就走了。
-
-好孩子变得那样甜，浑身往外渗糖蜜。见了他高兴的人寥寥无几。他走到哪儿，就把哪儿粘得一塌糊涂。他的母亲恼了他。
-
-「就冲你这身甜，」她说，「给你置衣裳都置不起。我倒宁可看你做个小无赖。」
-
-好孩子喜欢把流出来的糖蜜收拢。他就那样长住了下去。他长大了，给别人送去快乐：他拿纸卷成一磅装的喇叭筒，把糖蜜倒进去，分给穷人。
-
-## Hide and Seek / 捉迷藏
-===Original===
-
-
-
-===Chinese===
-
-（捉迷藏）
-
-### I / 一
-===Original===
-
-Everything in Lelechka’s nursery was bright, pretty, and cheerful. Lelechka’s sweet voice charmed her mother. Lelechka was a delightful child. There was no other such child, there never had been, and there never would be. Lelechka’s mother, Serafima Alexandrovna, was sure of that. Lelechka’s eyes were dark and large, her cheeks were rosy, her lips were made for kisses and for laughter. But it was not these charms in Lelechka that gave her mother the keenest joy. Lelechka was her mother’s only child. That was why every movement of Lelechka’s bewitched her mother. It was great bliss to hold Lelechka on her knees and to fondle her; to feel the little girl in her arms﻿—a thing as lively and as bright as a little bird.
-To tell the truth, Serafima Alexandrovna felt happy only in the nursery. She felt cold with her husband.
-Perhaps it was because he himself loved the cold﻿—he loved to drink cold water, and to breathe cold air. He was always fresh and cool, with a frigid smile, and wherever he passed cold currents seemed to move in the air.
-The Nesletyevs, Sergei Modestovich and Serafima Alexandrovna, had married without love or calculation, because it was the accepted thing. He was a young man of thirty-five, she a young woman of twenty-five; both were of the same circle and well brought up; he was expected to take a wife, and the time had come for her to take a husband.
-It even seemed to Serafima Alexandrovna that she was in love with her future husband, and this made her happy. He looked handsome and well-bred; his intelligent grey eyes always preserved a dignified expression; and he fulfilled his obligations of a fiancé with irreproachable gentleness.
-The bride was also good-looking; she was a tall, dark-eyed, dark-haired girl, somewhat timid but very tactful. He was not after her dowry, though it pleased him to know that she had something. He had connections, and his wife came of good, influential people. This might, at the proper opportunity, prove useful. Always irreproachable and tactful, Nesletyev got on in his position not so fast that anyone should envy him, nor yet so slow that he should envy anyone else﻿—everything came in the proper measure and at the proper time.
-After their marriage there was nothing in the manner of Sergei Modestovich to suggest anything wrong to his wife.
-
-===Chinese===
-
-列列奇卡的育儿室里，样样都明亮、漂亮、快活。列列奇卡甜甜的嗓音迷住了她的母亲。列列奇卡是个可人的孩子。没有别的这样的孩子，从前没有，往后也不会有。列列奇卡的母亲谢拉菲玛·亚历山德罗夫娜对此笃信不疑。列列奇卡眼睛又黑又大，两颊粉红，那两片嘴唇生来就是给人亲、给人笑的。可给母亲最大欢喜的，还不是列列奇卡这些可人处。列列奇卡是母亲独一的孩子。所以列列奇卡的一举一动都使她母亲着迷。把列列奇卡抱在膝上抚弄，怀里偎着这个小姑娘——一件像小鸟一样活泼明亮的小东西——是无上的幸福。
-
-说真话，谢拉菲玛·亚历山德罗夫娜只在育儿室里才觉得幸福。同丈夫在一起她觉得冷。
-
-兴许因为他本人就爱冷——爱喝冷水，爱呼吸冷空气。他永远新鲜、凉爽，带着冷冰冰的微笑，他走到哪里，空气里仿佛就有寒流跟着动。
-
-涅斯列季耶夫夫妇，谢尔盖·莫德斯特ovich和谢拉菲玛·亚历山德罗夫娜，当初结婚既不为爱也不为算计，只因人人都这么办。他三十五岁，她二十五岁；两人同一个圈子，都受过良好教养；他到了该娶妻的年纪，她也到了该嫁人的时辰。
-
-谢拉菲玛·亚历山德罗夫娜甚至觉得自己爱着未来的丈夫，这使她幸福。他看着英俊而有教养；那双聪明的灰眼睛永远端着一副矜持的表情；他以无可挑剔的温存，履行未婚夫的种种义务。
-
-新娘也标致：高挑的个子，黑眼睛黑头发，略带怯意而很有分寸。他图的不是她的嫁妆，不过知道她有点家底也颇称意。他有门路，妻子又出自有势力的人家。这些到了合宜的机会，兴许都用得上。涅斯列季耶夫永远无可挑剔、八面玲珑，在任上爬得不快也不慢——快不至于招人妒，慢也不至于妒人——一切都来得恰如其分、恰逢其时。
-
-婚后，谢尔盖·莫德斯特维奇的行止没有任何叫妻子起疑的地方。
+加尔莫诺夫（Garmonov）年轻得很，还没学会掐着时辰拜访；他总是来在不该来的钟点，又不知道何时该走。他终于明白过来，他把松波利耶夫（Sonpolyev）烦得几乎要发疯。他醒悟到，他在耽误松波利耶夫的工作。他回想起，松波利耶夫待他一直是拘谨的客气，有时话里还溜出尖刻的一句。
+加尔莫诺夫痛苦地红了脸，一阵火辣辣的热，在他紧绷的双颊平滑的皮肤下漫开。他犹犹豫豫地站起来。随后又坐下了，因为他看见松波利耶夫要说话。松波利耶夫用低沉的嗓音接起话头：
+「这么说，你戴上了面具！你要我由此明白什么？」
+加尔莫诺夫慌乱地咕哝：
+「有时候不得不掩饰。」
+松波利耶夫不听下去，把火气放了出来：
+「你懂什么？面具你知道多少？没有相应的魂灵，就没有面具。不把你的魂灵同面具的魂灵调得和谐，就戴不上面具。不然，面具就要被识破。」
+松波利耶夫静下来，凄凄地望着前面。他不看加尔莫诺夫。他又觉出那股初见时就有的、本能的恨。他一直把这份恨藏在一副极其热络的假面底下；他一再恳切地劝加尔莫诺夫来做客，逢人就夸加尔莫诺夫的诗。可他时不时对这胆怯的年轻人说出粗鲁恶毒的话，年轻人便满脸通红，缩回自己壳里。松波利耶夫很快又可怜他，可不久又厌恶他那谨慎、迟缓的做派；觉得他又阴又滑。
+加尔莫诺夫站起来，道了别，出去了。松波利耶夫独自留下。他难受，因为工作叫人打断了。他再没有先前那股工作的兴致了。一股无名的恶毒磨折着他。为什么这个貌不惊人的年轻人加尔莫诺夫，能在他心里勾起这样的怨毒？他大嘴，一张长长的、很光洁的脸；动作慢，说话拖着腔；他身上有点含混的东西，叫人猜不透。
+松波利耶夫悲哀地在屋里踱步。他在墙前站住，开始说话。如今同墙长谈的人多得很——墙实在是一位肯上心的谈伴，又是一位忠实的。
 
 ===Original===
 
-Later, however, when his wife was about to have a child, Sergei Modestovich established connections elsewhere of a light and temporary nature. Serafima Alexandrovna found this out, and, to her own astonishment, was not particularly hurt; she awaited her infant with a restless anticipation that swallowed every other feeling.
-A little girl was born; Serafima Alexandrovna gave herself up to her. At the beginning she used to tell her husband, with rapture, of all the joyous details of Lelechka’s existence. But she soon found that he listened to her without the slightest interest, and only from the habit of politeness. Serafima Alexandrovna drifted farther and farther away from him. She loved her little girl with the ungratified passion that other women, deceived in their husbands, show their chance young lovers.
-“*Mamochka*, let’s play *priatki*,” (hide and seek), cried Lelechka, pronouncing the *r* like the *l*, so that the word sounded “pliatki.”
-This charming inability to speak always made Serafima Alexandrovna smile with tender rapture. Lelechka then ran away, stamping with her plump little legs over the carpets, and hid herself behind the curtains near her bed.
-“*Tiu-tiu*, *mamochka*!” she cried out in her sweet, laughing voice, as she looked out with a single roguish eye.
-“Where is my baby girl?” the mother asked, as she looked for Lelechka and made believe that she did not see her.
-And Lelechka poured out her rippling laughter in her hiding place. Then she came out a little farther, and her mother, as though she had only just caught sight of her, seized her by her little shoulders and exclaimed joyously: “Here she is, my Lelechka!”
-Lelechka laughed long and merrily, her head close to her mother’s knees, and all of her cuddled up between her mother’s white hands. Her mother’s eyes glowed with passionate emotion.
-“Now, *mamochka*, you hide,” said Lelechka, as she ceased laughing.
-Her mother went to hide. Lelechka turned away as though not to see, but watched her *mamochka* stealthily all the time. Mamma hid behind the cupboard, and exclaimed: “*Tiu-tiu*, baby girl!”
-Lelechka ran round the room and looked into all the corners, making believe, as her mother had done before, that she was seeking﻿—though she really knew all the time where her *mamochka* was standing.
-“Where’s my *mamochka*?” asked Lelechka.
+“It is possible,” he said, “to hate so strongly and so poignantly only that which is near to one. But in what does this devilish nearness consist? By what impure magic has some demon bound our souls together? Souls so unlike one another! Mine, that of a man of action with a bent for repose; and his, the soul of a large-mouthed fledgling, who is as cunning as a conspirator, and as cautious as a coward. And what is there in his character that conflicts so strangely with his appearance? Who has stolen the best and most needful part from this moly-coddle’s soul?”
+He spoke quietly, almost in a murmur. Then he exclaimed as though in a rage:
+“Who has done this? Man, or the enemy of man?”
+And he heard the strange answer:
+“I!”
+Someone spoke this word in a clear, shrill voice. It was like the sharp yet subdued ring of rusty steel. Sonpolyev trembled nervously. He looked round him. There was no one in the room.
+He sat down in the armchair and looked, scowling, on the table, buried under books and papers; and he waited. He awaited something. The waiting grew painful. He said loudly:
+“Well, why do you hide? You’ve begun to speak, you might as well appear. What do you wish to say? What is it?”
+He began to listen intently. His nerves were strained. It seemed as though the slightest noise would have sounded like an archangel’s trumpet.
+Then there was sudden laughter. It was sharp, and it was like the sound of rusty metal. The spring of some elaborate toy seemed to unwind itself, and trembled and tinkled in the subdued quiet of the evening. Sonpolyev put the palms of his hands over his temples, and rested upon his elbows. He listened intently. The laugh died away with mechanical evenness. It was evident that it came from somewhere quite near, perhaps from the table itself.
+Sonpolyev waited. He gazed with intent eyes at the bronze inkstand. He asked derisively: “Ink sprite, was it not you that laughed?”
+The sharp voice, quite unlike the muffled voice of phantoms, answered with the same derision: “No, you are mistaken; and you are not very brilliant. I am not an ink sprite. Don’t you know the rustling voices of ink sprites? You are a poor observer.”
+And again there was laughter, again the rusty spring tinkled as it unwound itself.
+Sonpolyev said: “I don’t know who you are﻿—and how should I know! I cannot see you.
 
 ===Chinese===
 
-可后来，妻子快生产时，谢尔盖·莫德斯特ovich在外面另结了一段轻省的露水缘。谢拉菲玛·亚历山德罗夫娜发现了，而叫她自己都吃惊的是，她并不怎样伤心；她怀着一种吞掉其余一切感觉的不安的期盼，等着婴儿。
-
-生了个小姑娘；谢拉菲玛·亚历山德罗夫娜整个扑在了她身上。起初她常欢天喜地地对丈夫讲列列奇卡种种可喜的琐事。可她很快发现，他听着毫无兴致，纯粹出于礼貌的习惯。谢拉菲玛·亚历山德罗夫娜离他越来越远。她爱这个小姑娘，用的是那种受丈夫欺骗的女人们投向偶遇的年轻情人的、不得餍足的痴情。
-
-「*妈妈*，咱们玩*普梁基*（捉迷藏）吧，」列列奇卡喊，把 r 说成 l，那词儿听着成了「普利亚基」。
-
-这可爱的口齿不清，每回都叫谢拉菲玛·亚历山德罗夫娜温柔痴迷地微笑。列列奇卡随即跑开，胖胖的小腿在毯子上噔噔地踩，藏到床边的帷幔后面。
-
-「*蒂乌-蒂乌*，*妈妈*！」她用甜甜的、含笑的嗓音喊，淘气地露出一只眼睛。
-
-「我的小宝贝在哪儿呀？」母亲问，一路找列列奇卡，装作没看见她。
-
-列列奇卡在藏身处滚出一串银铃似的笑。随后她多露出一点，母亲仿佛才刚发现她，一把抓住她的小肩膀，欢喜地嚷：「在这儿呢，我的列列奇卡！」
-
-列列奇卡久久地、快活地笑着，头贴着母亲的膝盖，整个人偎在母亲雪白的两手之间。母亲的眼睛燃着热烈的感情。
-
-「这回*妈妈*藏，」列列奇卡收住笑，说。
-
-母亲去藏。列列奇卡扭过身去装不看，却一直偷偷觑着*妈妈*。妈妈藏到柜子后面，喊：「*蒂乌-蒂乌*，小宝贝！」
-
-列列奇卡绕着屋子跑，一个个角落张望，同妈妈方才那样装作在找——其实她一直知道*妈妈*站在哪儿。
-
-「我的*妈妈*在哪儿呀？」列列奇卡问。
+「人，」他说，「能恨得这样强、这样痛的，只有贴着自己的东西。可这魔鬼般的贴近，又是什么？是哪一种不洁的妖法，叫什么恶魔把我们的魂灵拴在了一起？这样不相像的两个魂灵！我的，一个干实事、又向静的人的；他的，一个大嘴毛头小子的——滑得像阴谋家，怯得像懦夫。他性子里又是什么，同他这副相貌这样古怪地顶着？是谁，从这娘娘腔的魂灵里，偷走了最好、最要紧的那一半？」
+他说得轻，几乎是呢喃。随后他像发怒一样喊：
+「这是谁干的？是人，还是人的仇敌？」
+他听见古怪的答话：
+「我！」
+有人用清亮、尖利的声音说了这个字。像锈钢那又锐又闷的一响。松波利耶夫神经质地一颤。他四下张望。屋里没有人。
+他坐进扶手椅，皱着眉望着埋在书纸底下的桌子；他等着。他等着什么。等待变得难受了。他大声说：
+「怎么样，干吗藏着？话都开了头，索性现身吧。你要说什么？是什么？」
+他凝神听。他的神经绷紧了。仿佛极轻的一点声响，也会响得像总领天使的号角。
+随后忽然响起笑声。又尖，又像锈金属的声音。仿佛一件精巧玩具的发条松开了，在黄昏低沉的寂静里颤着、叮着。松波利耶夫把手掌摀在两太阳穴上，支着胳膊肘。他凝神听。那笑机械地、匀匀地消下去。听得出来，它来自极近的地方，也许就来自桌子本身。
+松波利耶夫等着。他目光灼灼地盯着那座青铜墨水台。他讥诮地问：「墨水精，方才笑的是你？」
+那尖利的嗓音——全不像幽灵的闷嗓——带着同样的讥诮答道：「不，你想岔了；你也不怎么高明。我不是墨水精。墨水精那种沙沙的嗓音，你不知道吗？你观察力太差。」
+又是一阵笑，又是那锈发条松开的叮当。
+松波利耶夫说：「我不知道你是谁——我又怎么知道！我见不着你。
 
 ===Original===
 
-“She’s not here, and she’s not here,” she kept on repeating, as she ran from corner to corner.
-Her mother stood, with suppressed breathing, her head pressed against the wall, her hair somewhat disarranged. A smile of absolute bliss played on her red lips.
-The nurse, Fedosya, a good-natured and fine-looking, if somewhat stupid woman, smiled as she looked at her mistress with her characteristic expression, which seemed to say that it was not for her to object to gentlewomen’s caprices. She thought to herself: “The mother is like a little child herself﻿—look how excited she is.”
-Lelechka was getting nearer her mother’s corner. Her mother was growing more absorbed every moment by her interest in the game; her heart beat with short quick strokes, and she pressed even closer to the wall, disarranging her hair still more. Lelechka suddenly glanced toward her mother’s corner and screamed with joy.
-“I’ve found ’oo,” she cried out loudly and joyously, mispronouncing her words in a way that again made her mother happy.
-She pulled her mother by her hands to the middle of the room, they were merry and they laughed; and Lelechka again hid her head against her mother’s knees, and went on lisping and lisping, without end, her sweet little words, so fascinating yet so awkward.
-Sergei Modestovich was coming at this moment toward the nursery. Through the half-closed doors he heard the laughter, the joyous outcries, the sound of romping. He entered the nursery, smiling his genial cold smile; he was irreproachably dressed, and he looked fresh and erect, and he spread round him an atmosphere of cleanliness, freshness and coldness. He entered in the midst of the lively game, and he confused them all by his radiant coldness. Even Fedosya felt abashed, now for her mistress, now for herself. Serafima Alexandrovna at once became calm and apparently cold﻿—and this mood communicated itself to the little girl, who ceased to laugh, but looked instead, silently and intently, at her father.
-Sergei Modestovich gave a swift glance round the room. He liked coming here, where everything was beautifully arranged; this was done by Serafima Alexandrovna, who wished to surround her little girl, from her very infancy, only with the loveliest things. Serafima Alexandrovna dressed herself tastefully; this, too, she did for Lelechka, with the same end in view.
+Only I think that you are like the rest of your fraternity: you are always near us, you poke your noses into everything, and you bring sadness and evil spells upon us; yet you dare not show yourselves before our eyes.”
+The metallic voice replied: “The fact is, I came to have a talk with you. I love to talk with such as yourself﻿—with half-folk.”
+The voice grew silent, and Sonpolyev waited for it to laugh. He thought: “He must punctuate his every phrase with that hideous laughter.”
+Indeed, he was not mistaken. The strange visitor really talked in this way: first he would speak a few words, then he would burst out into his sharp, rusty laughter. It seemed as though he used his words to wind up the spring, and that later the spring relaxed itself with his laughter.
+And while his laughter was still dying away with mechanical evenness the guest showed himself from behind the inkstand.
+He was small, and was no taller from head to foot than the fourth finger. He was grey-steel in colour. Owing to his small stature and to his rapid movements it was hard to tell whether the dim glow came from the body, or from a garment that stretched lightly over it. In any case it was something smooth, something expressly simple. The body seemed like a slender keg, broader at the belt, narrower at the shoulders and below. The arms and legs were of equal length and thickness, and of like nimbleness and flexibility; it seemed as though the arms were very long and thick, and the legs disproportionately short and thin. The neck was short. The face was hardy. The legs were widely astride. At the end of the back something was visible in the nature of a tail or a thick cone; like growths were upon the sides, under the elbows. The strange figure moved quickly, nimbly, and surely.
+The monster sat down on the bronze ridge of the inkstand, pushing aside the wooden pen-holder with his foot in order to be more comfortable. He grew quiet.
+Sonpolyev examined his face. It was lean, grey, and smooth. His eyes were small and glowed brightly. His mouth was large. His ears stuck out and were pointed at the top.
+He sat there, grasping the ridge with his hands, like a monkey. Sonpolyev asked: “Gracious guest, what do you want to say to me?”
 
 ===Chinese===
 
-「这儿没有，这儿也没有，」她一面满屋子角落里跑，一面翻来覆去地念叨。
-
-母亲屏着呼吸立着，头抵着墙，头发有些散了。红唇上浮着一层十足幸福的笑。
-
-保姆费多西娅——一个好心肠、模样周正、只是有点缺心眼的女人——微笑地看着女主人，脸上是她惯常的那副神情，仿佛在说：太太们的雅兴轮不到她来挑剔。她心里想：「这位妈妈自己倒像个孩子——瞧她多上劲儿。」
-
-列列奇卡离母亲的角落越来越近。母亲一分一分地更沉进游戏里；心短促地急跳，她把身子贴墙贴得更紧，头发也散得更厉害。列列奇卡忽然朝母亲的角落瞟了一眼，欢喜得尖叫。
-
-「我找到*你*啦，」她大声快活地喊，那咬字不清又乐坏了母亲。
-
-她拉着母亲的双手把她拽到屋当间，两人欢天喜地笑作一团；列列奇卡又把头埋进母亲的膝盖，咿咿呀呀说个没完，净是又迷人又笨拙的甜甜的小话。
-
-正在这时，谢尔盖·莫德斯特维奇朝育儿室走来。隔着半掩的门他听见笑声、欢叫、嬉闹声。他走进育儿室，挂着他和气的冷笑；他衣冠一丝不乱，看起来精神挺拔，把一派洁净、新鲜和寒气散在身周。他闯进这场热闹游戏的当口，他那光灿灿的冷淡把众人都僵住了。连费多西娅都局促起来，一时替女主人臊，一时替自己臊。谢拉菲玛·亚历山德罗夫娜立刻安静下来，表面上冷了下来——这心绪又传给了小姑娘，她不笑了，只默默而专注地望着父亲。
-
-谢尔盖·莫德斯特维奇把屋里飞快扫视一圈。他喜欢到这儿来，这里一切布置得美美的；这是谢拉菲玛·亚历山德罗夫娜的手笔，她要从摇篮里起，只叫最可爱的物事围着她的女儿。谢拉菲玛·亚历山德罗夫娜自己衣着也雅致；这也是为列列奇卡，为着同一个心思。
+只是我想，你同你那一伙都一样：总在我们近旁，事事伸鼻子，给我们带来愁苦和妖祟；却不敢现到我们眼前。」
+金属的嗓音答道：「实对你说，我是来找你谈谈的。我爱同你这样的人谈——半个人。」
+嗓音静了，松波利耶夫等着它笑。他想：「他准是每说一句，都要拿那可憎的笑打个句点。」
+果然他没有猜错。这位古怪的客人真是这样说话的：先说几个字，随后迸出他那尖利的、生锈的笑。仿佛他拿字句上发条，随后发条松开，就是他的笑。
+笑还没机械地、匀匀地消尽，客人已经从墨水台后头现了身。
+他小小的，从头到脚还没有无名指高。灰钢的颜色。因为他个子小、动作快，很难说清那朦胧的光是从身体上发出来的，还是从轻笼在身上的一件衣裳上发出来的。不管怎样，那是某种光滑的、特意求简的东西。身子像一只细长的桶，腰带处宽，肩上和底下窄。胳膊和腿一样长、一样粗，一样灵便柔韧；看着又像胳膊极长极粗，腿短细得不合比例。脖子短。脸皮放肆。两腿叉得很开。背梢上看得见一样东西，像尾巴，又像一个粗锥子；身侧肘下也有类似的赘瘤。这古怪的形体动得快，灵，稳。
+那怪物在墨水台的铜脊上坐下，一脚蹬开木头笔架，好坐得舒服些。他静下来了。
+松波利耶夫端详他的脸。瘦，灰，光洁。眼睛小小的，亮亮地放光。嘴大。耳朵支棱着，耳尖尖。他坐在那儿，两手扒着铜脊，像只猴子。松波利耶夫问：「尊贵的客人，你要对我说什么？」
 
 ===Original===
 
-One thing Sergei Modestovich had not become reconciled to, and this was his wife’s almost continuous presence in the nursery.
-“It’s just as I thought.﻿ ﻿… I knew that I’d find you here,” he said with a derisive and condescending smile.
-They left the nursery together. As he followed his wife through the door Sergei Modestovich said rather indifferently, in an incidental way, laying no stress on his words: “Don’t you think that it would be well for the little girl if she were sometimes without your company? Merely, you see, that the child should feel its own individuality,” he explained in answer to Serafima Alexandrovna’s puzzled glance.
-“She’s still so little,” said Serafima Alexandrovna.
-“In any case, this is but my humble opinion. I don’t insist. It’s your kingdom there.”
-“I’ll think it over,” his wife answered, smiling, as he did, coldly but genially.
-Then they began to talk of something else.
+And in answer a slight voice﻿—mechanically even, unpleasantly sharp and rather rusty in tone﻿—made itself heard: “Man with a single head and a single soul, recall your past, your primitive experience of those ancient days when you and he lived in the same body.”
+And again there was laughter, shrill and sharp, piercing the ear.
+While he was still laughing, the guest, with mechanical agility, turned a somersault; he stood on his hands, and Sonpolyev saw for the first time what he had taken for a tail was really a second head. This head did not differ in any way, as far as he could see, from the other head. Whether the heads were too small for him to observe, or whether the heads did not actually differ, it was quite certain that Sonpolyev did not see the slightest distinction between them. The arms reversed themselves as on hinges, and became quite like the legs; the first head, then losing its colour, hid itself between these arm-legs; while the former legs reversed themselves mechanically and became the arms.
+Sonpolyev looked at his strange guest with astonishment. The guest made wry faces and danced. And when at last he grew still and his laughter gradually died away, the second head began to speak: “How many souls have you, and how many consciousnesses? Can you tell me that? You pride yourself on the amazing differentiation of your organs, you have an idea that each member of your body fulfils its own well-defined functions. But tell me, stupid man, have you anything whereby to preserve the memory of your previous existences? The other head contains the rest of you, your early memories and your earlier experience. You argue subtly and craftily across the threshold of your pitiful consciousness, but your misfortune is that you have only one head.”
+The guest burst out again into rusty, metallic laughter, and he laughed this time rather long. He laughed and he danced at the same time. He turned somersaults, or he rested upon one arm and upon one leg, thereby causing one of his sides to turn upward﻿—until it was impossible to distinguish any of his four extremities. Afterwards his limbs again turned mechanically, and it became obvious that the growths on his sides were also heads. Each head spoke and laughed in its turn. Each head grimaced, mocked at him.
+Sonpolyev exclaimed in great fury: “Be silent!”
+The guest danced, shouted, and laughed.
 
 ===Chinese===
 
-只有一样，谢尔盖·莫德斯特维奇始终不能释怀，那就是妻子几乎不分昼夜地泡在育儿室里。
-
-「不出我所料。……我就知道在这儿能找着你。」他说，带着讥诮而居高临下的笑。
-
-他们一同出了育儿室。跟着妻子跨出门时，谢尔盖·莫德斯特维奇随口说，语气淡漠，不加重音：「你不觉得，有时候让小姑娘离开你，对她反倒好么？无非是——你明白——叫孩子感觉感觉她自己的独立性。」他见谢拉菲玛·亚历山德罗夫娜一脸困惑，这样解释道。
-
-「她还这么小。」谢拉菲玛·亚历山德罗夫娜说。
-
-「无论如何，这只是我的一点拙见。我不坚持。那儿是你的王国。」
-
-「我考虑考虑。」妻子答，也学他那样，冷淡而和气地微笑。
-
-随后他们谈起别的来。
-
-### II / 二
-===Original===
-
-Nurse Fedosya, sitting in the kitchen that evening, was telling the silent housemaid Darya and the talkative old cook Agathya about the young lady of the house, and how the child loved to play *priatki* with her mother﻿—“She hides her little face, and cries ‘*tiu-tiu*’!”
-“And the *barinya*5 herself is like a little one,” added Fedosya, smiling.
-Agathya listened and shook her head ominously; while her face became grave and reproachful.
-“That the *barinya* does it, well, that’s one thing; but that the young lady does it, that’s bad.”
-“Why?” asked Fedosya with curiosity.
-This expression of curiosity gave her face the look of a wooden, roughly-painted doll.
-“Yes, that’s bad,” repeated Agathya with conviction. “Terribly bad!”
-“Well?” said Fedosya, the ludicrous expression of curiosity on her face becoming more emphatic.
-“She’ll hide, and hide, and hide away,” said Agathya, in a mysterious whisper, as she looked cautiously toward the door.
-“What are you saying?” exclaimed Fedosya, frightened.
-“It’s the truth I’m saying, remember my words,” Agathya went on with the same assurance and secrecy. “It’s the surest sign.”
-The old woman had invented this sign, quite suddenly, herself; and she was evidently very proud of it.
-
-===Chinese===
-
-当晚，保姆费多西娅坐在厨房里，正对沉默的女仆达里娅和话多的老厨娘阿加菲娅讲少主母的事，讲孩子多爱同妈妈玩*普梁基*——「她把小脸一藏，就喊『*蒂乌-蒂乌*』！」
-
-「*太太*自己倒也像个孩子。」费多西娅笑着补了一句。
-
-阿加菲娅听着，不祥地摇头；脸沉下来，带着责备。
-
-「*太太*玩玩倒还罢了；小姐玩这个，可不妙。」
-
-「为什么？」费多西娅好奇地问。
-
-这一好奇，她的脸像一尊木头刻的、涂得粗糙的娃娃。
-
-「就是不妙，」阿加菲娅斩钉截铁地重复。「大大的不妙！」
-
-「怎么讲？」费多西娅说，脸上那副滑稽的好奇越发夸张。
-
-「她要藏啊，藏啊，藏没了。」阿加菲娅神秘地低语，小心地朝门口瞟。
-
-「你说什么呢！」费多西娅吓了一跳。
-
-「我说的实话，记住我的话，」阿加菲娅还是那样笃定而诡秘地说下去。「这是顶灵的兆头。」
-
-这兆头是老太婆自己忽发奇想编出来的；她显然得意得很。
-
-### III / 三
-===Original===
-
-Lelechka was asleep, and Serafima Alexandrovna was sitting in her own room, thinking with joy and tenderness of Lelechka. Lelechka was in her thoughts, first a sweet, tiny girl, then a sweet, big girl, then again a delightful little girl; and so until the end she remained mamma’s little Lelechka.
-Serafima Alexandrovna did not even notice that Fedosya came up to her and paused before her. Fedosya had a worried, frightened look.
-“*Barinya, barinya*” she said quietly, in a trembling voice.
-Serafima Alexandrovna gave a start. Fedosya’s face made her anxious.
-“What is it, Fedosya?” she asked with great concern. “Is there anything wrong with Lelechka?”
-“No, *barinya*,” said Fedosya, as she gesticulated with her hands to reassure her mistress and to make her sit down. “Lelechka is asleep, may God be with her! Only I’d like to say something﻿—you see﻿—Lelechka is always hiding herself﻿—that’s not good.”
-Fedosya looked at her mistress with fixed eyes, which had grown round from fright.
-“Why not good?” asked Serafima Alexandrovna, with vexation, succumbing involuntarily to vague fears.
-“I can’t tell you how bad it is,” said Fedosya, and her face expressed the most decided confidence.
-“Please speak in a sensible way,” observed Serafima Alexandrovna dryly. “I understand nothing of what you are saying.”
-“You see, *barinya*, it’s a kind of omen,” explained Fedosya abruptly, in a shamefaced way.
-“Nonsense!” said Serafima Alexandrovna.
-She did not wish to hear any further as to the sort of omen it was, and what it foreboded. But, somehow, a sense of fear and of sadness crept into her mood, and it was humiliating to feel that an absurd tale should disturb her beloved fancies, and should agitate her so deeply.
-“Of course I know that gentlefolk don’t believe in omens, but it’s a bad omen, *barinya*,” Fedosya went on in a doleful voice, “the young lady will hide, and hide.﻿ ﻿…”
-Suddenly she burst into tears, sobbing out loudly: “She’ll hide, and hide, and hide away, angelic little soul, in a damp grave,” she continued, as she wiped her tears with her apron and blew her nose.
-“Who told you all this?” asked Serafima Alexandrovna in an austere low voice.
-“Agathya says so, *barinya*,” answered Fedosya; “it’s she that knows.”
-“Knows!” exclaimed Serafima Alexandrovna in irritation, as though she wished to protect herself somehow from this sudden anxiety. “What nonsense!
-
-===Chinese===
-
-列列奇卡睡着了，谢拉菲玛·亚历山德罗夫娜坐在自己房里，怀着喜悦和温柔想列列奇卡。在她思绪里，列列奇卡一会儿是甜甜的小小姑娘，一会儿是甜甜的大姑娘，一会儿又是可人的小小姑娘；直到最后，她始终是妈妈的小列列奇卡。
-
-费多西娅走到跟前、立在她面前，她都没觉察。费多西娅一脸惶惶的惧色。
-
-「*太太*，*太太*」她轻轻地说，声音发抖。
-
-谢拉菲玛·亚历山德罗夫娜一惊。费多西娅的脸叫她不安。
-
-「怎么了，费多西娅？」她关切地问。「列列奇卡出事了？」
-
-「没事，*太太*，」费多西娅说着，连连摆手安抚女主人、请她坐下。「列列奇卡睡着了，上帝保佑她！只是有句话想对您说——您瞧——列列奇卡老爱藏起来——这可不好。」
-
-费多西娅直勾勾望着女主人，眼睛惊得圆了。
-
-「怎么不好？」谢拉菲玛·亚历山德罗夫娜问，带着愠意，不由自主也染上了那说不清的怕。
-
-「不好到什么地步，我说不上，」费多西娅说，脸上是一副笃定到底的神情。
-
-「请你说话讲点道理，」谢拉菲玛·亚历山德罗夫娜干巴巴地说。「你说的我一句也不懂。」
-
-「您瞧，*太太*，这是个兆头。」费多西娅突兀地解释，一脸的忸怩。
-
-「胡说！」谢拉菲玛·亚历山德罗夫娜说。
-
-她不愿再听那是什么兆头、主什么吉凶。可不知怎么，一种恐惧和哀愁爬进了她的心绪，而一句荒唐话竟搅扰了她心爱的遐想、把她激荡成这样，又叫她觉得屈辱。
-
-「我自然知道上流人不信兆头，可这是坏兆，*太太*，」费多西娅哀声说下去，「小姐要藏啊，藏啊。……」
-
-忽然她放声大哭，抽噎着：「她要藏啊，藏啊，藏没了，小天使，藏进湿冷的坟里。」她一面说，一面用围裙擦泪、擤鼻涕。
-
-「这些话谁教你的？」谢拉菲玛·亚历山德罗夫娜严厉地低声问。
-
-「阿加菲娅说的，*太太*，」费多西娅答；「她懂得。」
-
-「懂！」谢拉菲玛·亚历山德罗夫娜恼怒地喊，仿佛要护住自己，挡开这突然的焦灼。「什么胡话！
+回答他的是一个细小的嗓音——机械地平匀，尖得叫人不舒服，带着锈味：「一个头、一个魂的人，回想你的过去，回想那远古日子里的原始经历——那时，你同他住在同一个身体里。」
+又是一阵笑，尖利刺耳。
+他还在笑，客人已经机械地灵巧一个筋斗，倒立起来；松波利耶夫头一回看清，他当作尾巴的那个，原来是一颗第二的头。这颗头，就他看出的来说，同那颗毫无分别。也许头太小，观察不出；也许两颗头当真没有分别——总之松波利耶夫看不出它们之间一丝一毫的差别。胳膊像装了铰链似的翻过来，变得同腿一模一样；先前那颗头随即褪了色，藏进这臂腿之间；先前的腿也机械地翻过来，变成了胳膊。
+松波利耶夫惊异地望着他的怪客。客人做着鬼脸，跳着舞。末了他静下来、笑声渐渐消尽时，第二颗头开口了：「你有几个魂灵，几个意识？你能告诉我吗？你为你器官惊人的分工自负，你以为你身上每个肢体都各司其职。可是告诉我，蠢人，你有什么，能保住你前几世的记忆？那另一颗头里装着你的其余，你早年的记忆和你早先的经历。你在你那可怜的意识的门槛这边，精细地、狡猾地推理；你的不幸，在于你只有一个头。」
+客人又迸出锈金属的笑，这一回笑了好一阵。他一面笑一面舞。他翻筋斗，又单臂单腿地撑着，把一侧身子翻上来——直到他四条肢体再分不清哪条是哪条。随后他的肢体又机械地一转，看清了：他身侧的赘瘤原来也是头。每颗头轮流说话，轮流笑。每颗头做鬼脸，嘲弄他。
+松波利耶夫大怒，喊：「住口！」
+客人舞着，叫着，笑着。
 
 ===Original===
 
-Please don’t come to me with any such notions in the future. Now you may go.”
-Fedosya, dejected, her feelings hurt, left her mistress.
-“What nonsense! As though Lelechka could die!” thought Serafima Alexandrovna to herself, trying to conquer the feeling of coldness and fear which took possession of her at the thought of the possible death of Lelechka. Serafima Alexandrovna, upon reflection, attributed these women’s beliefs in omens to ignorance. She saw clearly that there could be no possible connection between a child’s quite ordinary diversion and the continuation of the child’s life. She made a special effort that evening to occupy her mind with other matters, but her thoughts returned involuntarily to the fact that Lelechka loved to hide herself.
-When Lelechka, was still quite small, and had learned to distinguish between her mother and her nurse, she sometimes, sitting in her nurse’s arms, made a sudden roguish grimace, and hid her laughing face in the nurse’s shoulder. Then she would look out with a sly glance.
-Of late, in those rare moments of the *barinya’s* absence from the nursery, Fedosya had again taught Lelechka to hide; and when Lelechka’s mother, on coming in, saw how lovely the child looked when she was hiding, she herself began to play hide and seek with her tiny daughter.
+Sonpolyev thought: “I must catch him and crush him. Or I must smash the monster with a blow of the heavy press.”
+But the guest continued to laugh and to make wry faces.
+“I dare not take him with my hands,” thought Sonpolyev. “He might burn or scorch me. A knife would be better.”
+He opened his penknife. Then he quickly directed its sharp point toward the middle of his guest’s body. The four-headed monster gathered himself into a ball, flapped his four paws, and burst into piercing laughter. Sonpolyev threw his knife on the table, and exclaimed: “Hateful monster! What do you want of me?”
+The guest jumped upon the sharply pointed lid of the inkstand, perched himself upon one foot, stretched his arms upward, and exclaimed in an ugly, shrill voice: “Man with one head, recall your remote past when you and he were in the same body. The time you shared together in a dangerous adventure. Recall the dance of that terrible hour.”
+Suddenly it grew dark. The laughter resounded, hoarse and hideous. The head was going round.﻿ ﻿…
+Light columns moved forward out of the darkness. The ceiling was low. The torches glowed dimly. The red tongues of flame wavered in the scented air. The flute poured out its notes. Handsome young limbs moved in measure to its music.
+And it seemed to Sonpolyev that he was young and powerful, and that he was dancing round a banqueting table. A shrivelled, insolent, drunken face was looking at him; the banqueter was laughing uproariously, he was happy, and the dance of the half-naked youths pleased him. Sonpolyev felt that a furious rage was strangling him, and was hindering him from carrying out his project. He danced past the carousing man and his hands trembled. A reddish mist of hate dimmed his sight.
+His second soul wakened at the same time; it was the cunning, the sidling, the feline soul. This time the youth smiled at the happy man; he floated gracefully past him, a sweet, gentle boy. The banqueter laughed loudly. The youth’s naked limbs and bared torso cheered the lord of the feast.
+And again there was hate, which dimmed his eyes with a red haze, and caused his hands to tremble with fury.
+Someone whispered angrily: “Are we going to twirl so long fruitlessly? It is time. It is time. Put an end to it!”
+The friendly spirits prevailed. The two souls flowed together. Hate and cunning became one.
 
 ===Chinese===
 
-往后再不许拿这套念头来见我。去吧。」
-
-费多西娅垂头丧气、一肚子委屈地走了。
-
-「胡说！列列奇卡怎么会死！」谢拉菲玛·亚历山德罗夫娜心里说，想压下那股一想到列列奇卡可能死便攫住她的冰冷和恐惧。细想之后，她把这些女人们的信兆归之于愚昧。她看得清楚：孩子一件顶寻常的消遣，同孩子生命的存续，不可能有半点牵连。那晚她特意叫心思去忙别的，可念头总是不由自主地绕回列列奇卡爱藏这件事上。
-
-列列奇卡还很小、刚学会分清妈妈和保姆的时候，有时坐在保姆怀里，忽然做个淘气的鬼脸，把笑成一朵的小脸埋进保姆的肩窝，随后又狡黠地觑出一只眼。
-
-近来，趁*太太*难得不在育儿室的空当，费多西娅又教会了列列奇卡藏猫猫；列列奇卡的母亲进来时，看见孩子藏起来时那副可爱模样，便也同小小女儿玩起了捉迷藏。
-
-### IV / 四
-===Original===
-
-The next day Serafima Alexandrovna, absorbed in her joyous cares for Lelechka, had forgotten Fedosya’s words of the day before.
-But when she returned to the nursery, after having ordered the dinner, and she heard Lelechka suddenly cry “*Tiu-tiu!*” from under the table, a feeling of fear suddenly took hold of her. Though she reproached herself at once for this unfounded, superstitious dread, nevertheless she could not enter wholeheartedly into the spirit of Lelechka’s favourite game, and she tried to divert Lelechka’s attention to something else.
-Lelechka was a lovely and obedient child. She eagerly complied with her mother’s new wishes. But as she had got into the habit of hiding from her mother in some corner, and of crying out “*Tiu-tiu!*” so even that day she returned more than once to the game.
-Serafima Alexandrovna tried desperately to amuse Lelechka. This was not so easy because restless, threatening thoughts obtruded themselves constantly.
-“Why does Lelechka keep on recalling the *tiu-tiu*? Why does she not get tired of the same thing﻿—of eternally closing her eyes, and of hiding her face? Perhaps,” thought Serafima Alexandrovna, “she is not as strongly drawn to the world as other children, who are attracted by many things. If this is so, is it not a sign of organic weakness? Is it not a germ of the unconscious non-desire to live?”
-Serafima Alexandrovna was tormented by presentiments. She felt ashamed of herself for ceasing to play hide and seek with Lelechka before Fedosya. But this game had become agonizing to her, all the more agonizing because she had a real desire to play it, and because something drew her very strongly to hide herself from Lelechka and to seek out the hiding child. Serafima Alexandrovna herself began the game once or twice, though she played it with a heavy heart. She suffered as though committing an evil deed with full consciousness.
-It was a sad day for Serafima Alexandrovna.
-
-===Chinese===
-
-第二天，谢拉菲玛·亚历山德罗夫娜一心沉浸在对列列奇卡的欢喜照料里，忘了费多西娅头天的话。
-
-可当她吩咐完晚饭回到育儿室，听见列列奇卡忽然在桌子底下喊「*蒂乌-蒂乌*！」时，一阵恐惧猛地攫住了她。虽然她当即责备自己这种毫无来由的迷信，可她再不能全身心投进列列奇卡心爱的游戏里去，她试着把列列奇卡的注意引向别的。
-
-列列奇卡是个可爱听话的孩子。她欢欢喜喜顺从了母亲的新主意。可她已养成了习惯，要找个角落从妈妈跟前藏起来，喊一声「*蒂乌-蒂乌*！」所以就在那一天，她也不止一次回到这游戏里。
-
-谢拉菲玛·亚历山德罗夫娜拼命逗列列奇卡开心。这并不容易，因为那些不安的、凶兆似的念头总来纠缠。
-
-「列列奇卡为什么老念着*蒂乌-蒂乌*？为什么老一样的事也不腻——没完没了地闭眼、藏脸？说不定，」谢拉菲玛·亚历山德罗夫娜想，「她不像别的孩子那样恋着这个世界，别的孩子被那么多东西勾着。若真这样，岂不是身体里虚弱的征兆？岂不是一种不自知的不想活的胚芽？」
-
-预感折磨着谢拉菲玛·亚历山德罗夫娜。她羞于自己在费多西娅面前不肯再同列列奇卡玩捉迷藏。可这游戏对她已成了苦刑，尤其苦在：她当真心想玩它，有股力量强烈地吸着她，想从列列奇卡跟前藏起来、去找那藏着的孩子。谢拉菲玛·亚历山德罗夫娜自己也开过一两回头，可玩得心情沉重。她像在明知故犯地做一件恶事。
-
-对谢拉菲玛·亚历山德罗夫娜，这是悲哀的一天。
-
-### V / 五
-===Original===
-
-Lelechka was about to fall asleep. No sooner had she climbed into her little bed, protected by a network on all sides, than her eyes began to close from fatigue. Her mother covered her with a blue blanket. Lelechka drew her sweet little hands from under the blanket and stretched them out to embrace her mother. Her mother bent down. Lelechka, with a tender expression on her sleepy face, kissed her mother and let her head fall on the pillow. As her hands hid themselves under the blanket Lelechka whispered: “The hands *tiu-tiu*!”
-The mother’s heart seemed to stop﻿—Lelechka lay there so small, so frail, so quiet. Lelechka smiled gently, closed her eyes and said quietly: “The eyes *tiu-tiu*!”
-Then even more quietly: “Lelechka *tiu-tiu!*”
-With these words she fell asleep, her face pressing the pillow. She seemed so small and so frail under the blanket that covered her. Her mother looked at her with sad eyes.
-Serafima Alexandrovna remained standing over Lelechka’s bed a long while, and she kept looking at Lelechka with tenderness and fear.
-“I’m a mother: is it possible that I shouldn’t be able to protect her?” she thought, as she imagined the various ills that might befall Lelechka.
-She prayed long that night, but the prayer did not relieve her sadness.
-
-===Chinese===
-
-列列奇卡快要睡着了。她一爬进四面围着网围的小床，倦意就合上了眼。母亲给她掖上蓝毯子。列列奇卡从毯子底下伸出甜甜的小手，张臂要抱妈妈。母亲俯下身。列列奇卡睡意惺忪的小脸上满是温柔，亲了亲妈妈，把头落回枕上。小手缩回毯子里时，列列奇卡悄悄说：「小手*蒂乌-蒂乌*！」
-
-母亲的心仿佛停了——列列奇卡躺在那儿，那么小，那么弱，那么静。列列奇卡轻轻微笑，阖上眼，轻轻说：「眼睛*蒂乌-蒂乌*！」
-
-更轻地：「列列奇卡*蒂乌-蒂乌*！」
-
-说着这话她睡着了，脸贴着枕头。盖着毯子的她显得那么小、那么弱。母亲用悲伤的眼睛望着她。
-
-谢拉菲玛·亚历山德罗夫娜在列列奇卡床边立了很久，一直怀着温柔和恐惧望着她。
-
-「我是母亲：难道我竟护不住她？」她想着，一面想象着列列奇卡可能遭到的种种灾祸。
-
-那一夜她祷了很久，可祷告没有卸去她的悲伤。
-
-### VI / 六
-===Original===
-
-Several days passed. Lelechka caught cold. The fever came upon her at night. When Serafima Alexandrovna, awakened by Fedosya, came to Lelechka and saw her looking so hot, so restless, and so tormented, she instantly recalled the evil omen, and a hopeless despair took possession of her from the first moments.
-A doctor was called, and everything was done that is usual on such occasions﻿—but the inevitable happened. Serafima Alexandrovna tried to console herself with the hope that Lelechka would get well, and would again laugh and play﻿—yet this seemed to her an unthinkable happiness! And Lelechka grew feebler from hour to hour.
-All simulated tranquillity, so as not to frighten Serafima Alexandrovna, but their masked faces only made her sad.
-Nothing made her so unhappy as the reiterations of Fedosya, uttered between sobs: “She hid herself and hid herself, our Lelechka!”
-But the thoughts of Serafima Alexandrovna were confused, and she could not quite grasp what was happening.
-Fever was consuming Lelechka, and there were times when she lost consciousness and spoke in delirium. But when she returned to herself she bore her pain and her fatigue with gentle good nature; she smiled feebly at her *mamochka*, so that her *mamochka* should not see how much she suffered. Three days passed, torturing like a nightmare. Lelechka grew quite feeble She did not know that she was dying.
-She glanced at her mother with her dimmed eyes, and lisped in a scarcely audible, hoarse voice: “*Tiu-tiu*, *mamochka*! Make *tiu-tiu*, *mamochka*!”
-Serafima Alexandrovna hid her face behind the curtains near Lelechka’s bed. How tragic!
-“*Mamochka!*” called Lelechka in an almost inaudible voice.
-Lelechka’s mother bent over her, and Lelechka, her vision grown still more dim, saw her mother’s pale, despairing face for the last time.
-“A white *mamochka*!” whispered Lelechka. *Mamochka’s* white face became blurred, and everything grew dark before Lelechka. She caught the edge of the bedcover feebly with her hands and whispered: “*Tiu-tiu!*”
-Something rattled in her throat; Lelechka opened and again closed her rapidly paling lips, and died.
-Serafima Alexandrovna was in dumb despair as she left Lelechka, and went out of the room. She met her husband.
-“Lelechka is dead,” she said in a quiet, dull voice.
-Sergei Modestovich looked anxiously at her pale face.
-
-===Chinese===
-
-过了几天。列列奇卡着了凉。夜里发起烧来。谢拉菲玛·亚历山德罗夫娜被费多西娅叫醒，来到列列奇卡床前，见她烧得那样烫、那样烦躁、那样受罪，立刻想起了那个凶兆，从最初一刻起便被一种无望的绝望攫住了。
-
-请了医生，照例能做的都做了——可该来的还是来了。谢拉菲玛·亚历山德罗夫娜试着拿希望安慰自己：列列奇卡会好起来，会重新又笑又玩——可这幸福在她看来已不可想象！而列列奇卡一个钟头比一个钟头更虚弱。
-
-人人强装平静，为的不吓着谢拉菲玛·亚历山德罗夫娜，可那些遮了面具的脸只叫她悲伤。
-
-最叫她受不住的，是费多西娅抽抽噎噎地反复念叨：「她藏啊藏啊，咱们的列列奇卡！」
-
-可谢拉菲玛·亚历山德罗夫娜的思路乱了，抓不住正在发生的事。
-
-高烧煎熬着列列奇卡，有几次她失了神，说着胡话。可一回到自己，她就带着温柔的好性子忍受疼痛和疲乏；她朝*妈妈*虚弱地笑笑，好叫*妈妈*看不出她多难受。三天过去了，像梦魇一样折磨人。列列奇卡已十分虚弱。她不知道自己要死了。
-
-她用黯淡的眼睛望望母亲，用几乎听不见的哑嗓子里咿着：「*蒂乌-蒂乌*，妈妈！藏*蒂乌-蒂乌*，妈妈！」
-
-谢拉菲玛·亚历山德罗夫娜把脸藏到列列奇卡床边的帷幔后面。多惨啊！
-
-「*妈妈*！」列列奇卡用几乎听不见的声音喊。
-
-列列奇卡的母亲俯向她，列列奇卡视力已更加昏暗，末一次看见母亲苍白而绝望的脸。
-
-「白色的*妈妈*！」列列奇卡低语。*妈妈*的白脸模糊了，列列奇卡眼前一切都黑了。她无力地抓住床罩的一角，低声说：「*蒂乌-蒂乌*！」
-
-她喉咙里咯的一响；列列奇卡张开又闭上迅速褪色的嘴唇，死了。
-
-谢拉菲玛·亚历山德罗夫娜离开列列奇卡，走出房间，默默绝望着。她迎面遇上丈夫。
-
-「列列奇卡死了。」她用又轻又钝的声音说。
-
-谢尔盖·莫德斯特维奇不安地看着她苍白的脸。
+松波利耶夫想：「得逮住他，捏死他。要不，拿沉重的镇纸一击，把这怪物砸烂。」
+可客人只管笑着，做着鬼脸。
+「我不敢用手拿他，」松波利耶夫想。「他兴许会烧我、燎我。用刀好些。」
+他打开铅笔刀，迅速把尖头对准客人的身子正中。四头怪物蜷成一团，扑腾着四只爪，迸出一阵刺耳的笑。松波利耶夫把刀扔在桌上，喊：「可恶的怪物！你到底要我怎样？」
+客人跳上墨水台尖尖的盖顶，单脚立着，双臂朝上伸直，用难听的尖嗓子喊道：「一个头的人，回想你遥远的过去，那时你同他同一个身体。回想你们同经一场凶险奇遇的时辰。回想那可怕时辰的舞蹈。」
+忽然黑了下来。笑声回荡，哑而狞。头在旋转。……
+光的柱子从黑暗里移出来。天花板低低的。火把幽幽地亮。红红的火舌在香气浮动的空气里摇。笛声流泻。俊美的年轻的肢体，合着乐声按拍而动。
+松波利耶夫觉得自己又年轻又有力，正绕着一张筵席的桌子跳舞。一张干瘪、狂傲、醉醺醺的脸望着他；那赴宴的人放声大笑，他快活，半裸的少年们的舞叫他欢喜。松波利耶夫觉得一股狂怒扼住他，碍着他下手。他舞过那纵饮的人身边，手直抖。一层淡红的恨的雾，蒙住他的眼。
+他的第二个魂灵同时醒了；那是狡猾的、侧身潜行的、猫一样的魂灵。这一回，少年朝那快活的人微笑；他姿态曼妙地飘过他身旁，一个甜甜的、温顺的男孩。赴宴的人大声笑。少年裸露的肢体和袒着的胸膛，叫这筵席的主人开心。
+恨又来了，红雾又蒙住他的眼，叫他双手气得发抖。
+有人恼怒地低语：「就这样白转下去吗？到时候了。到时候了。了结了吧！」
+两下的魂灵占了上风。两个魂灵合流。恨与狡诈，成了一体。
 
 ===Original===
 
-He was struck by the strange stupor in her formerly animated handsome features.
+There was a light, floating movement, then a powerful stroke; nimble feet swept the youth into the swift, beautiful dance. There was a hoarse outcry. Then an uproar. Everything became confused.﻿ ﻿…
+And again there was darkness.
+Sonpolyev awoke: the same small monster was dancing on the table, grimacing and laughing uproariously.
+Sonpolyev asked: “What’s the meaning of this?”
+His guest replied: “Two souls once dwelt in this youth, and one of them is now yours; it is a soul of exultant emotions and of passionate desires, it is an ever insatiable, trembling soul.”
+Then there was laughter, jarring on the ear. The monster danced on.
+Sonpolyev shouted: “Stop, you dance devil! It seems to me you wish to say that the second soul of this primitive youth lives in the feeble body of this despicable, smooth-faced youngster?”
+The guest stopped laughing and exclaimed:
+“Man, you have at last understood what I wished to tell you. Now perhaps you will guess who I am, and why I have come.”
+Sonpolyev waited until the trembling, shrill laughter ceased, and he answered his guest:
+“You are the uniter of souls. But why did you not join us at our birth?”
+The monster hissed, curled up, then stopped and threw upward one of his side heads and exclaimed:
+“We can repair this if you like. Do you wish it?”
+“I wish it,” Sonpolyev replied quickly.
+“Call him to you on New Year’s Eve, and call me. This hair will enable you to summon me.”
+The monster ran quickly to the lamp, and placing upon its stand a short, thin black hair continued speaking: “When you light it I’ll come. But you ought to know that neither you nor he will preserve afterward a separate existence. And the man who will depart from here shall contain both souls, but it will be neither you nor he.”
+Then he disappeared. His shrill, rusty laughter still resounded and tormented the ear, but Sonpolyev no longer saw anyone before him. Only a black hair on the flat stand of the lamp reminded him of his guest.
+Sonpolyev took the hair and put it into his purse.
+---
+The last day of the year was approaching midnight.
+Garmonov was sitting once more at Sonpolyev’s. They spoke quietly, in subdued voices. It was painful. Sonpolyev asked: “You do not regret coming to my lonely party?”
+The smooth-faced young man smiled, and this made his teeth seem very white.
 
 ===Chinese===
 
-她那张原先生动标致的脸上一片木然，叫他吃了一惊。
+一个轻飘飘的旋身，随后是狠狠一击；轻捷的双足把少年卷进那疾速美妙的舞。一声嘶哑的惨呼。随后大乱。一切都乱了。……
+又是黑暗。
+松波利耶夫醒过来：还是那个小怪物在桌上跳舞，做鬼脸，放声笑。
+松波利耶夫问：「这是什么意思？」
+客人答：「这少年身上曾住着两个魂灵，如今其中一个归了你；那是一个欢狂的情绪、炽烈的欲望的魂灵，一个永远贪饞、永远颤动的魂灵。」
+随后是笑声，刺耳。怪物接着舞。
+松波利耶夫喊：「站住，你这舞鬼！我看你想说，这原始少年的第二个魂灵，如今活在这个卑琐的、白净脸的小子这副软塌塌的身体里？」
+客人收了笑，喊道：
+「人，你总算懂了我要告诉你的。这会儿你兴许也猜到我是谁、为什么来了。」
+松波利耶夫等那颤动的尖笑停了，回答他的客人：
+「你是结合魂灵者。可你为什么不趁我们出生时把我们结合？」
+怪物嘶了一声，蜷起来，随后停住，甩上来他侧边的一颗头，喊道：
+「你愿意的话，还可以补救。你愿意吗？」
+「我愿意，」松波利耶夫很快地答。
+「除夕夜把他叫到你这儿来，也叫我。这根毛会把你召唤我的咒传给我。」
+怪物快步跑到灯前，把一根又短又细的黑毛搁在灯座上，接着说：「你一点着它，我就来。可你该知道：事成之后，你也好，他也好，都保不住各自的存在。从这儿走出去的那个人，将装着两个魂灵，可他既不是你，也不是他。」
+随后他不见了。那尖利的、生锈的笑声还在回荡，磨着人的耳朵；可松波利耶夫面前再看不见谁。只有灯座平板上的一根黑毛，叫他想起他的客人。
+松波利耶夫拾起那根毛，放进钱夹。
+---
+这一年的最后一天，将近午夜。
+加尔莫诺夫又坐在松波利耶夫家。两人轻轻地、压着嗓子说话。气氛痛苦。松波利耶夫问：「来陪我过这个冷清的守岁，不后悔吧？」
+白净脸的年轻人微微一笑，这一笑，他的牙齿显得很白。
 
-### VII / 七
 ===Original===
 
-Lelechka was dressed, placed in a little coffin, and carried into the parlour. Serafima Alexandrovna was standing by the coffin and looking dully at her dead child. Sergei Modestovich went to his wife and, consoling her with cold, empty words, tried to draw her away from the coffin. Serafima Alexandrovna smiled.
-“Go away,” she said quietly. “Lelechka is playing. She’ll be up in a minute.”
-“Sima, my dear, don’t agitate yourself,” said Sergei Modestovich in a whisper. “You must resign yourself to your fate.”
-“She’ll be up in a minute,” persisted Serafima Alexandrovna, her eyes fixed on the dead little girl.
-Sergei Modestovich looked round him cautiously: he was afraid of the unseemly and of the ridiculous.
-“Sima, don’t agitate yourself,” he repeated. “This would be a miracle, and miracles do not happen in the nineteenth century.”
-No sooner had he said these words than Sergei Modestovich felt their irrelevance to what had happened. He was confused and annoyed.
-He took his wife by the arm, and cautiously led her away from the coffin. She did not oppose him.
-Her face seemed tranquil and her eyes were dry. She went into the nursery and began to walk round the room, looking into those places where Lelechka used to hide herself. She walked all about the room, and bent now and then to look under the table or under the bed, and kept on repeating cheerfully: “Where is my little one? Where is my Lelechka?”
-After she had walked round the room once she began to make her quest anew. Fedosya, motionless, with dejected face, sat in a corner, and looked frightened at her mistress; then she suddenly burst out sobbing, and she wailed loudly:
-“She hid herself, and hid herself, our Lelechka, our angelic little soul!”
-Serafima Alexandrovna trembled, paused, cast a perplexed look at Fedosya, began to weep, and left the nursery quietly.
+He drawled out his words very slowly, and what he said was so tedious and so empty that Sonpolyev had no desire to listen to him. Sonpolyev, without continuing the conversation, asked quite bluntly: “You remember your earlier existence?”
+“Not very well,” answered Garmonov.
+It was clear that he did not understand the question, and that he thought Sonpolyev had asked him about his childhood.
+Sonpolyev frowned in his vexation. He began to explain what he wished to say. He felt that his speech was involved and long. And this vexed him still more.
+But Garmonov had understood. He grew cheerful. He flushed slightly. His words had a more animated sound than usual: “Yes, yes, I sometimes feel that I have lived before. It is such a strange feeling. It’s as though that life was fuller, bolder and freer; and that I dared to do things that I dare not do now.
+“And isn’t it true,” asked Sonpolyev in some agitation, “that you feel as though you had lost something, as though you now lack the most significant part of your being?”
+“Yes,” answered Garmonov with emphasis. “That’s precisely my feeling.”
+“Would you like to restore this missing part?” Sonpolyev continued to question. “To be once more as before, whole and bold; to contain in one body﻿—which shall feel itself light and young and free﻿—the fullness of life and the union of the antagonistic identities of our human breed. To be, indeed, more than whole; to feel as it were, in one’s breast, the beating of a doubled heart; to be this and that; to join two clashing souls within oneself, and to wrest the necessary manhood and hardihood for great deeds from the fiery struggle of intense contradictions.”
+“Yes, yes,” said Garmonov, “I, too, sometimes dream about this.”
+Sonpolyev was afraid to look at the irresolute, confused, smooth face of his young visitor. He vaguely feared that Garmonov’s face would disconcert him. He made haste.
+Besides, midnight was approaching. Sonpolyev said quietly: “I have the means in my hands to realize this dream. Do you wish to have it realized?”
+“I should like to,” said Garmonov irresolutely.
+Sonpolyev raised his eyes. He looked at Garmonov with firmness and decision, as though he demanded something urgent and indispensable from him.
 
 ===Chinese===
 
-列列奇卡穿好了衣裳，放进小棺材，抬进了客厅。谢拉菲玛·亚历山德罗夫娜立在棺旁，呆呆望着她死了的孩子。谢尔盖·莫德斯特维奇走到妻子身边，用冷而空的话安慰她，想把她从棺前引开。谢拉菲玛·亚历山德罗夫娜笑了。
+他把话拖得极慢，说的又那样乏味、那样空，松波利耶夫懒得听。他不再顺着话谈，直截了当地问：「你记得你前世的生存吗？」
+「记不太清，」加尔莫诺夫答。
+分明他没懂这问题，当松波利耶夫问的是他的童年。
+松波利耶夫懊恼地皱起眉。他开始解释他要说的。他觉得自己的话又绕又长。这更叫他恼。
+可加尔莫诺夫懂了。他精神起来，微微红了脸。他的话比平常有了活气：「是，是，我有时觉得我从前活过。那感觉真怪。仿佛那一辈子更充实、更大胆、更自由；仿佛那时我敢做如今不敢做的事。」
+「你是不是也觉得，」松波利耶夫有些激动地问，「仿佛失掉了什么，仿佛如今缺了你身上顶要紧的那一半？」
+「是，」加尔莫诺夫着重地答。「正是这样的感觉。」
+「愿不愿意把缺的补上？」松波利耶夫接着问。「重新像从前那样，完整而大胆；把生命的丰满、把人这个族类里相争各方的合一，装进一个身体——一个自觉轻快、年轻、自由的身体？做成的，岂止是完整；是在一个胸膛里，觉出两颗心的跳动；是这个又是那个；在自己身上把两个相冲的魂灵接合起来，从烈火般矛盾的激烈角斗里，夺出干大事所需的男子气和胆魄。」
+「是，是，」加尔莫诺夫说，「我有时也梦见这个。」
+松波利耶夫不敢看这位年轻客人那张犹豫的、惶惑的、白净的脸。他模糊地怕加尔莫诺夫的脸会搅乱他。他加紧了。
+再说，午夜近了。松波利耶夫轻声说：「把这梦变成真的法子，就在我手里。你愿意实现它吗？」
+「我愿意，」加尔莫诺夫犹犹豫豫地说。
+松波利耶夫抬起眼睛。他坚定决断地望着加尔莫诺夫，像向他索要一样紧迫的、必不可少的东西。
 
-「去吧，」她轻轻说。「列列奇卡在玩呢。她这就起来。」
-
-「西玛，亲爱的，别激动，」谢尔盖·莫德斯特维奇低声说。「你必须认命。」
-
-「她这就起来，」谢拉菲玛·亚历山德罗夫娜固执地说，眼睛钉着死去的小姑娘。
-
-谢尔盖·莫德斯特ovich谨慎地四下看看：他怕失体面，也怕可笑。
-
-「西玛，别激动，」他重复。「这得是奇迹，而十九世纪是没有奇迹的。」
-
-话一出口，谢尔盖·莫德斯特维奇便觉出这话同眼前的事全不相干。他又窘又恼。
-
-他挽住妻子的胳膊，小心地把她从棺前引开。她没有抗拒。
-
-她的脸看似平静，眼睛是干的。她走进育儿室，开始绕屋走，往列列奇卡从前藏身的那些地方看。她满屋走，不时弯腰看看桌子底下、床底下，一路快快活活地念叨：「我的小宝贝在哪儿？我的列列奇卡在哪儿？」
-
-绕完一圈，她又从头找起。费多西娅一动不动坐在角落里，一脸沮丧，惊惶地望着女主人；随后她忽然嚎啕大哭，大声哀号：
-
-「她藏啊藏啊，咱们的列列奇卡，咱们的小天使！」
-
-谢拉菲玛·亚历山德罗夫娜一颤，站住，困惑地看了费多西娅一眼，哭起来，悄悄离开了育儿室。
-
-### VIII / 八
 ===Original===
 
-Sergei Modestovich hurried the funeral. He saw that Serafima Alexandrovna was terribly shocked by her sudden misfortune, and as he feared for her reason he thought she would more readily be diverted and consoled when Lelechka was buried.
-Next morning Serafima Alexandrovna dressed with particular care﻿—for Lelechka. When she entered the parlour there were several people between her and Lelechka. The priest and deacon paced up and down the room; clouds of blue smoke drifted in the air, and there was a smell of incense. There was an oppressive feeling of heaviness in Serafima Alexandrovna’s head as she approached Lelechka. Lelechka lay there still and pale, and smiled pathetically. Serafima Alexandrovna laid her cheek upon the edge of Lelechka’s coffin, and whispered: “*Tiu-tiu*, little one!”
-The little one did not reply. Then there was some kind of stir and confusion around Serafima Alexandrovna; strange, unnecessary faces bent over her, someone held her﻿—and Lelechka was carried away somewhere.
-Serafima Alexandrovna stood up erect, sighed in a lost way, smiled, and called loudly: “Lelechka!”
-Lelechka was being carried out. The mother threw herself after the coffin with despairing sobs, but she was held back. She sprang behind the door, through which Lelechka had passed, sat down there on the floor, and as she looked through the crevice, she cried out: “Lelechka, *tiu-tiu*!”
-Then she put her head out from behind the door, and began to laugh.
-Lelechka was quickly carried away from her mother, and those who carried her seemed to run rather than to walk.
+He looked with a fixed intentness into the dark youthful eyes, which should have flamed fire, but instead they were the cold, crafty eyes of a little man with half a soul.
+But it seemed to Sonpolyev that under his fixed fiery gaze Garmonov’s eyes were becoming inflamed with enthusiasm and burning wrath. The young man’s smooth face had suddenly become significant and stern.
+“Do you wish it?” Sonpolyev asked him once more.
+Garmonov replied quickly, with decision:
+“I wish it.”
+And then a strange, sharp, shrill voice pronounced: “Oh, small and cunning man; you who once during your ancient existence did a deed of great hardihood﻿—that was when you joined your crafty soul to the flaming soul of an indignant man﻿—tell us in this great, rare hour, have you firmly decided to merge your soul with the other, the different soul?”
+And Garmonov answered even more quickly and more decisively: “I wish to!”
+Sonpolyev listened to the shrill voice of the questioner. He recognized him. He was not mistaken: the “I wish to!” of Garmonov had already lost itself in the rusty, metallic laughter of that extraordinary visitor.
+Sonpolyev waited until the laughter ceased; then he said: “But you should know that you will have to reject all dissembling. And all the joys of separate existence. Once I achieve my magic we shall both perish, and we shall set free our souls, or rather we shall fuse them together, and there shall be neither I nor you﻿—there will be one in our place, and he shall be fiery in his conception, and cold in his execution. Both of us will have to go, in order to give a place to him, in whom both of us will be united. My friend, have you resolved upon this terrible thing? It is a great and terrible thing.”
+Garmonov smiled a strange, faltering smile. But the fiery glance of Sonpolyev extinguished the smile; and the young man, as if submitting to some inevitable and fated command, pronounced in a dim, lifeless voice: “I have decided. I wish it. I am not afraid.”
+Sonpolyev took the hair out of his wallet with trembling fingers. He lit a candle. Behind it hid the four-headed visitor. His grey body seemed to quake; and it vacillated in the wavering flame that fondled in its flickering embraces the white body of the submissive candle.
+Garmonov opened his eyes wide, and they steadfastly followed Sonpolyev’s movements. Sonpolyev put one end of the hair to the flame.
 
 ===Chinese===
 
-谢尔盖·莫德斯特ovich催办了丧事。他看出谢拉菲玛·亚历山德罗夫娜叫这飞来的横祸震得不轻，担心她的理智，想列列奇卡下葬之后，她会更容易分心、更容易得安慰。
+他定定地望进那双年轻的黑眼睛——本该烧出火来的眼睛，却是一个只有半个魂灵的小人物那又冷又狡的眼睛。
+可松波利耶夫觉得，在他灼灼的逼视底下，加尔莫诺夫的眼睛燃起了热情和烈怒。年轻人那张白净的脸，忽然变得郑重而严厉。
+「你愿意？」松波利耶夫再问一遍。
+加尔莫诺夫答得又快又决断：
+「我愿意。」
+随后一个古怪的、尖利的嗓音说道：「哦，渺小而狡黠的人；你在远古的生存里，曾干过一件大胆绝伦的事——那就是你把你狡黠的魂灵，同一个义愤者的烈焰魂灵接在了一起——在这伟大而稀有的时辰，告诉我们：你拿定主意，要把你的魂灵同另一个、同那相异的魂灵融合了吗？」
+加尔莫诺夫答得更快更决断：「我愿意！」
+松波利耶夫听着提问者尖利的嗓音。他认出他了。他没有认错：加尔莫诺夫那一声「我愿意！」已经消进那位非凡来客锈金属的笑声里了。
+松波利耶夫等笑声停了，随后说：「可你该知道，你得抛掉一切掩饰，抛掉单独存在的一切快乐。我的法术一旦做成，我们两个都要死，我们要放我们的魂灵自由——不如说，把它们熔成一体——那时既没有我，也没有你——顶了我们的是一个人，他构思起来烈火一般，执行起来冷冰一般。我们俩都得让位，好给他腾出地方——我们两个，都要在他身上合一。我的朋友，这可怕的事，你拿定主意了？这可是伟大而可怕的事。」
+加尔莫诺夫笑了，一个古怪的、迟疑的笑。可松波利耶夫烈火般的目光把这笑压熄了；年轻人像顺从一个无可避免的天命，用一种黯淡的、没了生气的嗓音说：「我拿定了主意。我愿意。我不怕。」
+松波利耶夫用颤抖的手指从钱夹里取出那根毛。他点起一支蜡烛。四头的客人藏在蜡烛后面。他灰色的身子似乎在颤动；在摇曳的火苗里晃着——那火苗用闪烁的拥抱，爱抚着顺从的蜡烛的白身子。
+加尔莫诺夫睁大了眼睛，紧紧随着松波利耶夫的动作。松波利耶夫把毛的一头凑近火苗。
 
-第二天早晨，谢拉菲玛·亚历山德罗夫娜打扮得格外经心——为列列奇卡。她走进客厅时，她与列列奇卡之间隔着好几个人。司铎和辅祭在屋里踱来踱去；蓝烟一团团浮在空气里，有香炉的气味。走近列列奇卡时，谢拉菲玛·亚历山德罗夫娜的头里有一种沉重的压逼感。列列奇卡静静躺在那儿，脸色苍白，凄凄地微笑。谢拉菲玛·亚历山德罗夫娜把脸颊贴上棺沿，低语：「*蒂乌-蒂乌*，小宝贝！」
+===Original===
 
-小宝贝没有回答。随后谢拉菲玛·亚历山德罗夫娜身边起了一阵骚动和慌乱；陌生的、多余的脸朝她俯下来，有人扶着她——列列奇卡被抬到什么地方去了。
+The hair curled slightly, grew red, gave a flare. It burned very slowly, with a quiet rhythmic crackle, which resembled the laugh of the nocturnal guest.
+The words of the strange guest were simple but terrible. At first Sonpolyev was barely conscious of them; he was so agitated and so absorbed by the burning of the magic hair that he could see no connection with the simple, familiar words of the monster. Suddenly terror came upon him. He had understood. There was derision in those simple, terribly simple words.
+“Little soul, failing little soul, timid little soul.”
+Sonpolyev, frightened, looked at Garmonov. The smooth-faced young man sat there strangely shrunken. His face was pale. Beads of perspiration showed on his forehead. A pitiful, forced smile twisted his lips. When he saw that Sonpolyev was looking at him he shrank even more, and whispered in a broken, hollow voice, as though against his will: “It is terrible. It is painful. It is unnecessary.”
+Suddenly he hunched like a cat﻿—a cunning, timid, evil cat﻿—and sprang forward; thus deformed, he pushed out his over-red lips and blew upon the almost consumed hair. The flame flickered upward, trembled and died. A tiny cloud of blue smoke spread itself in the still air. The shrill laughter of the nocturnal guest pierced the ears.
+The hideous words resounded: “Miscarried! Miscarried!”
+Garmonov sat down. He smiled guiltily and cunningly. Sonpolyev looked at him with unseeing eyes.
+The clock began to strike in the next room. And to each stroke the uniter of souls responded with the hoarse outcry: “Miscarried!”
+And he laughed again his metallic laughter like a wound-up spring. He whirled round and grimaced; he seemed to lose himself in the lifeless yellow electric light.
+At the twelfth stroke, the last voice of the passing year, the hideous voice grew silent.
+“Miscarried!”
+And the horrible laughter of the vanishing monster died away. Garmonov, truly rejoicing over his deliverance from an unhappy fate, rose, and said: “A happy New Year!”
 
-谢拉菲玛·亚历山德罗夫娜直起身，茫然地叹口气，微笑着，大声喊：「列列奇卡！」
+===Chinese===
 
-列列奇卡正被抬出去。母亲扑向棺木，绝望地抽咽，可人们拉住了她。她窜到列列奇卡经过的那扇门后，坐在地上，顺着门缝望着，喊：「列列奇卡，*蒂乌-蒂乌*！」
+那根毛微微卷起，红了，爆出一朵火。它烧得极慢，发出安静的、有节奏的噼啪，像那夜客的笑。
+怪客的话简单，却可怕。起初松波利耶夫几乎没有听进去；他太激动了，全神在着那根魔毛的燃烧上，对怪物那简单熟惯的字句，连不起意思来。忽然一阵恐怖罩住他。他懂了。那简单的、简单得可怕的字句里，全是嘲弄：
+「小小的魂灵，残缺的小魂灵，胆怯的小魂灵。」
+松波利耶夫惊恐地看加尔莫诺夫。白净脸的年轻人坐在那里，古怪地缩成了一小团。他脸白，额上沁着汗珠，一个可怜的、强撑的笑扭着他的嘴唇。见松波利耶夫看他，他缩得更小了，用一种断续的、空洞的嗓音，像不由自主地，低声说：「可怕。痛。不必。」
+忽然他弓起身子，像一只猫——一只狡猾、怯懦、凶恶的猫——朝前一扑；就这样变了形，他努出发红的厚嘴唇，朝那根快烧尽的毛吹去。火苗向上窜了窜，颤了颤，灭了。一小缕青烟在凝滞的空气里散开。夜客尖利的笑声刺着人的耳朵。
+狞恶的字句响起来：「砸了！砸了！」
+加尔莫诺夫坐下，负疚而狡黠地笑着。松波利耶夫目光空空地看着他。
+隔壁屋里钟敲起来。每一响，那结合魂灵者都应一声嘶哑的喊：「砸了！」
+他又笑起他那上足发条似的金属的笑。他旋转着，做鬼脸；仿佛渐渐溶进那无生气的黄黄的灯光里。
+第十二响，那旧年最后的一声，狞恶的声音静了。
+「砸了！」
+那消散中的怪物可怕的笑声，沉了下去。加尔莫诺夫——真心为自己摆脱了不幸的命运而欢喜——站起来说：「新年好！」
 
-随后她从门后探出头，笑起来。
+## The White Dog / 白狗
+===Original===
 
-人们快步把列列奇卡从她母亲那里抬走，抬棺的人与其说在走，不如说在跑。
+Everything grew irksome for Alexandra Ivanovna in the workshop of this out-of-the-way town﻿—the patterns, the clatter of machines, the complaints of the customers; it was the shop in which she had served as apprentice and now for several years as cutter. Everything irritated Alexandra Ivanovna; she quarrelled with everyone and abused the innocent apprentices. Among others to suffer from her outbursts of temper was Tanechka, the youngest of the seamstresses, who only lately had been an apprentice. In the beginning Tanechka submitted to her abuse in silence. In the end she revolted, and, addressing herself to her assailant, said, quite calmly and affably, so that everyone laughed:
+“Alexandra Ivanovna, you are a downright dog!”
+Alexandra Ivanovna felt humiliated.
+“You are a dog yourself!” she exclaimed.
+Tanechka sat there sewing. She paused now and then from her work and said in a calm, deliberate manner:
+“You always whine.﻿ ﻿… Certainly, you are a dog.﻿ ﻿… You have a dog’s snout.﻿ ﻿… And a dog’s ears.﻿ ﻿… And a wagging tail.﻿ ﻿… The mistress will soon drive you out of doors, because you are the most detestable of dogs, a poodle.”
+Tanechka was a young, plump, rosy-cheeked girl with an innocent, good-natured face, which revealed, however, a trace of cunning. She sat there so demure, barefooted, still dressed in her apprentice clothes; her eyes were clear, and her brows were highly arched on her fine curved white forehead, framed by straight, dark chestnut hair, which in the distance looked black. Tanechka’s voice was clear, even, sweet, insinuating, and if one could have heard its sound only, and not given heed to the words, it would have given the impression that she was paying Alexandra Ivanovna compliments.
+The other seamstresses laughed, the apprentices chuckled, they covered their faces with their black aprons and cast side glances at Alexandra Ivanovna. As for Alexandra Ivanovna, she was livid with rage.
+“Wretch!” she exclaimed. “I will pull your ears for you! I won’t leave a hair on your head.”
+Tanechka replied in a gentle voice:
+“The paws are a trifle short.﻿ ﻿… The poodle bites as well as barks.﻿ ﻿… It may be necessary to buy a muzzle.”
+Alexandra Ivanovna made a movement toward Tanechka. But before Tanechka had time to lay aside her work and get up, the mistress of the establishment, a large, serious-looking woman, entered, rustling her dress.
+
+===Chinese===
+
+这座偏僻小城的裁缝铺里，样样都叫亚历山德拉·伊万诺夫娜（Alexandra Ivanovna）腻烦——图样，机器的哐当，顾客的挑剔；她就是在这铺子里当的学徒，如今当了几年裁剪。样样都惹恼她；她逢人就吵，骂那些无辜的学徒。受她脾气之害的有一个塔涅奇卡（Tanechka），女工里最小的一个，不久前才升上来。起初塔涅奇卡默默受她的骂。末了她反抗了，冲着骂她的人，说得又平静又和气，叫大家都笑了：
+「亚历山德拉·伊万诺夫娜，您真是条不折不扣的狗！」
+亚历山德拉·伊万诺夫娜觉得受了辱。
+「你才是狗！」她喊。
+塔涅奇卡坐着做针线，不时停下来，不慌不忙地说：
+「您老是哼哼。……可不，您是条狗。……您有一张狗嘴脸。……狗耳朵。……还有一条摇来摇去的尾巴。……老板娘快要把您轰出门了，因为您是狗里头顶讨人嫌的——一条卷毛狗。」
+塔涅奇卡是个年轻的、丰满的、红脸蛋的姑娘，一脸的憨厚，却透着一点狡黠。她端端正正坐着，光着一双脚，还穿着学徒的衣裳；眼睛清亮，好看的弓形白额头上，眉毛高高地弯着，一头深栗色的直发镶着脸，远处看着像黑的。塔涅奇卡的嗓音清亮、平匀、甜美、熨帖；要是只听声音不听字句，会当她是在恭维亚历山德拉·伊万诺夫娜呢。
+别的女工笑了，学徒们哧哧地笑，拿黑围裙摀着脸，斜眼瞟亚历山德拉·伊万诺夫娜。至于亚历山德拉·伊万诺夫娜，气得脸发青。
+「贱货！」她喊。「我扯掉你的耳朵！拔光你头上的毛！」
+塔涅奇卡温和地答：
+「爪子略短了点。……卷毛狗又会咬又会叫。……兴许得买个口套。」
+亚历山德拉·伊万诺夫娜朝塔涅奇卡一冲。还没等塔涅奇卡放下活计起身，老板娘——一个高大、板正的女人——窸窸窣窣地进来了。
+
+===Original===
+
+She said sternly: “Alexandra Ivanovna, what do you mean by making such a fuss?”
+Alexandra Ivanovna, much agitated, replied: “Irina Petrovna, I wish you would forbid her to call me a dog!”
+Tanechka in her turn complained: “She is always snarling at something or other. Always quibbling at the smallest trifles.”
+But the mistress looked at her sternly and said: “Tanechka, I can see through you. Are you sure you didn’t begin? You needn’t think that because you are a seamstress now you are an important person. If it weren’t for your mother’s sake﻿—”
+Tanechka grew red, but preserved her innocent and affable manner. She addressed her mistress in a subdued voice: “Forgive me, Irina Petrovna, I will not do it again. But it wasn’t altogether my fault.﻿ ﻿…”
+---
+Alexandra Ivanovna returned home almost ill with rage. Tanechka had guessed her weakness.
+“A dog! Well, then I am a dog,” thought Alexandra Ivanovna, “but it is none of her affair! Have I looked to see whether she is a serpent or a fox? It is easy to find one out, but why make a fuss about it? Is a dog worse than any other animal?”
+The clear summer night languished and sighed, a soft breeze from the adjacent fields occasionally blew down the peaceful streets. The moon rose clear and full, that very same moon which rose long ago at another place, over the broad desolate steppe, the home of the wild, of those who ran free, and whined in their ancient earthly travail. The very same, as then and in that region.
+And now, as then, glowed eyes sick with longing; and her heart, still wild, not forgetting in town the great spaciousness of the steppe, felt oppressed; her throat was troubled with a tormenting desire to howl like a wild thing.
+She was about to undress, but what was the use? She could not sleep, anyway.
+She went into the passage. The warm planks of the floor bent and creaked under her, and small shavings and sand which covered them tickled her feet not unpleasantly.
+She went out on the doorstep. There sat the babushka Stepanida, a black figure in her black shawl, gaunt and shrivelled. She sat with her head bent, and it seemed as though she were warming herself in the rays of the cold moon.
+Alexandra Ivanovna sat down beside her. She kept looking at the old woman sideways. The large curved nose of her companion seemed to her like the beak of an old bird.
+“A crow?” Alexandra Ivanovna asked herself.
+
+===Chinese===
+
+她严厉地说：「亚历山德拉·伊万诺夫娜，这样大吵大闹，是干什么？」
+亚历山德拉·伊万诺夫娜激动地答：「伊琳娜·彼得罗夫娜（Irina Petrovna），求您禁止她管我叫狗！」
+塔涅奇卡也告状：「她老是为点什么龇牙。鸡毛蒜皮的事也挑刺。」
+可老板娘严厉地看她，说：「塔涅奇卡，你当我看不透你。你敢保证不是你起的头？别以为当了女工就是人物了。要不是看你母亲的份上——」
+塔涅奇卡红了脸，却还保持着那副无辜和气。她低声对老板娘说：「原谅我，伊琳娜·彼得罗夫娜，我下次不了。可也不全怨我。……」
+---
+亚历山德拉·伊万诺夫娜回到家，几乎气出病来。塔涅奇卡猜中了她的软处。
+「狗！好啊，我就是狗，」亚历山德拉·伊万诺夫娜想，「可跟她什么相干！我看没看过她是蛇还是狐狸？看出来容易，可嚷嚷什么？狗比别的畜生坏吗？」
+晴朗的夏夜慵倦地叹息，邻近田野的软风一阵阵拂过静静的街。月亮升起来，又圆又亮——正是那同一轮月亮，很久以前在另一个地方升起的，在荒凉的大草原上空——那是野物的家，自由奔跑者的家，它们在亘古的大地阵痛里呜咽。同一轮，同那时、同那地一样。
+此刻也同那时一样，害着渴欲的眼睛发着光；她的心还是野的，在城里也没有忘记草原的辽阔，只觉得压抑；喉咙里搅着一阵难熬的欲，想像野物一样长噪。
+她正要脱衣裳——脱了又怎样？横竖睡不着。
+她走进过道。温暖的木板在她脚下弯着、响着，板上的刨花和沙土痒痒地蹭她的脚，并不难受。
+她走上门槛。门槛上坐着斯捷潘妮达奶奶（babushka Stepanida），黑头巾下一个黑色的身影，干瘦枯槁。她低着头坐着，像在冷月的射线里取暖。
+亚历山德拉·伊万诺夫娜挨她坐下，斜着眼不住打量老太太。同伴那只又大又弯的鼻子，在她眼里像一只老鸟的喙。
+「乌鸦？」亚历山德拉·伊万诺夫娜问自己。
+
+===Original===
+
+She smiled, forgetting for the moment her longing and her fears. Shrewd as the eyes of a dog her own lighted up with the joy of her discovery. In the pale green light of the moon the wrinkles of her faded face became altogether invisible, and she seemed once more young and merry and lighthearted, just as she was ten years ago, when the moon had not yet called upon her to bark and bay of nights before the windows of the dark bathhouse.
+She moved closer to the old woman, and said affably: “Babushka Stepanida, there is something I have been wanting to ask you.”
+The old woman turned to her, her dark face furrowed with wrinkles, and asked in a sharp, oldish voice that sounded like a caw:
+“Well, my dear? Go ahead and ask.”
+Alexandra Ivanovna gave a repressed laugh; her thin shoulders suddenly trembled from a chill that ran down her spine.
+She spoke very quietly: “Babushka Stepanida, it seems to me﻿—tell me is it true?﻿—I don’t know exactly how to put it﻿—but you, babushka, please don’t take offence﻿—it is not from malice that I﻿—”
+“Go on, my dear, never fear, say it,” said the old woman.
+She looked at Alexandra Ivanovna with glowing, penetrating eyes.
+“It seems to me, babushka﻿—please, now, don’t take offence﻿—as though you, babushka were a crow.”
+The old woman turned away. She was silent and merely nodded her head. She had the appearance of one who had recalled something. Her head, with its sharply outlined nose, bowed and nodded, and at last it seemed to Alexandra Ivanovna that the old woman was dozing. Dozing, and mumbling something under her nose. Nodding her head and mumbling some old forgotten words﻿—old magic words.
+An intense quiet reigned out of doors. It was neither light nor dark, and everything seemed bewitched with the inarticulate mumbling of old forgotten words. Everything languished and seemed lost in apathy. Again a longing oppressed her heart. And it was neither a dream nor an illusion. A thousand perfumes, imperceptible by day, became subtly distinguishable, and they recalled something ancient and primitive, something forgotten in the long ages.
+In a barely audible voice the old woman mumbled: “Yes, I am a crow. Only I have no wings. But there are times when I caw, and I caw, and tell of woe. And I am given to forebodings, my dear; each time I have one I simply must caw. People are not particularly anxious to hear me.
+
+===Chinese===
+
+她笑了，一时忘了渴欲和恐惧。她那双狗一样机警的眼睛，因这发现亮起欢喜。月亮淡绿的光里，她那张褪了色的脸上的皱纹全看不见了；她又显得年轻、快活、无忧无虑，正像十年前那样——那时月亮还没有叫她夜里去黑澡堂的窗前吠、噪。
+她凑近老太太，和气地说：「斯捷潘妮达奶奶，我有件事想问您。」
+老太太转过脸来，黑脸上沟壑纵横，用又尖又老的、像鸦叫的嗓音问：
+「什么事，亲爱的？问吧。」
+亚历山德拉·伊万诺夫娜压着嗓子笑了一声；瘦削的肩膀突然一阵哆嗦——一股凉顺着脊梁溜下去。
+她说得极轻：「斯捷潘妮达奶奶，我觉得——您说是不是真的？——我不知道怎么说才好——您呢，奶奶，可别见怪——我不是存心——」
+「说吧，亲爱的，别怕，说，」老太太说。
+她用灼灼的、看透人的眼睛望着亚历山德拉·伊万诺夫娜。
+「我觉得，奶奶——您千万别见怪——您，奶奶，是只乌鸦。」
+老太太扭过脸去。她静着，只点了点头。她那样子，像一个人想起了什么。她的头——轮廓尖削的鼻子——低下又点动，末了亚历山德拉·伊万诺夫娜只当老太太打起盹来了。打着盹，鼻子底下咕哝着什么。点着头，咕哝着一些古老的、忘掉的字句——古老的、有魔力的字句。
+门外一片深浓的静。不亮，也不黑，一切都像叫那听不清的、古老忘掉的字句的咕哝施了法。一切都慵倦着，像沉进了麻木。一阵渴欲又压上她的心。这不是梦，也不是幻。千百种白天闻不出的香气，此刻丝丝可辨，它们唤起一种古老的、原始的东西，一种在漫长世代里忘掉了的东西。
+老太太用几乎听不见的声音咕哝：「是，我是乌鸦。只是没有翅膀。可也有那样的时候，我哑哑地叫，叫了又叫，报着凶信。我还爱有预感，亲爱的；每回预感一来，我就非叫不可。人们不太爱听我。
+
+===Original===
+
+And when I see a doomed person I have such a strong desire to caw.”
+The old woman suddenly made a sweeping movement with her arms, and in a shrill voice cried out twice: “*Kar-r*, *Kar-r*!”
+Alexandra Ivanovna shuddered, and asked: “Babushka, at whom are you cawing?”
+The old woman answered: “At you, my dear﻿—at you.”
+It had become too painful to sit with the old woman any longer. Alexandra Ivanovna went to her own room. She sat down before the open window and listened to two voices at the gate.
+“It simply won’t stop whining!” said a low and harsh voice.
+“And uncle, did you see﻿—?” asked an agreeable young tenor.
+Alexandra Ivanovna recognized in this last the voice of the curly-headed, somewhat red, freckled-faced lad who lived in the same court.
+A brief and depressing silence followed. Then she heard a hoarse and harsh voice say suddenly: “Yes, I saw. It’s very large﻿—and white. Lies near the bathhouse, and bays at the moon.”
+The voice gave her an image of the man, of his shovel-shaped beard, his low, furrowed forehead, his small, piggish eyes, and his spread-out fat legs.
+“And why does it bay, uncle?” asked the agreeable voice.
+And again the hoarse voice did not reply at once.
+“Certainly to no good purpose﻿—and where it came from is more than I can say.”
+“Do you think, uncle, it may be a werewolf?” asked the agreeable voice.
+“I should not advise you to investigate,” replied the hoarse voice.
+She could not quite understand what these words implied, nor did she wish to think of them. She did not feel inclined to listen further. What was the sound and significance of human words to *her*?
+The moon looked straight into her face, and persistently called her and tormented her. Her heart was restless with a dark longing, and she could not sit still.
+Alexandra Ivanovna quickly undressed herself. Naked, all white, she silently stole through the passage; she then opened the outer door﻿—there was no one on the step or outside﻿—and ran quickly across the court and the vegetable garden, and reached the bathhouse. The sharp contact of her body with the cold air and her feet with the cold ground gave her pleasure. But soon her body was warm.
+She lay down in the grass, on her stomach. Then, raising herself on her elbows, she lifted her face toward the pale, brooding moon, and gave a long-drawn-out whine.
+
+===Chinese===
+
+看见命里注定的人，我就有一股强烈的、想叫的欲。」
+老太太忽然双臂一挥，用尖嗓子叫了两声：「哑——！哑——！」
+亚历山德拉·伊万诺夫娜一哆嗦，问：「奶奶，您朝谁叫？」
+老太太答：「朝你，亲爱的——朝你。」
+再同老太太坐下去，太难受了。亚历山德拉·伊万诺夫娜回自己屋里。她在敞开的窗前坐下，听大门口两个说话的声音。
+「它就是不肯停地哼！」一个低而哑的嗓音说。
+「叔叔，您看见了吗——？」一个挺好听的年轻男高音问。
+亚历山德拉·伊万诺夫娜听出，这是住在同一院里那个卷头发、微红脸、有雀斑的小子的嗓音。
+随后是一阵短促的、叫人发闷的沉默。忽然那哑嗓说：「看见了。很大——白的。躺在澡堂边上，冲着月亮噪。」
+那嗓音叫她想象出那个人来：铲子形的胡子，低低的、有皱纹的额头，小小的猪眼睛，叉开的肥腿。
+「它为什么噪，叔叔？」好听的嗓音问。
+哑嗓又没有立刻回答。
+「反正不为好事——哪来的，我说不上。」
+「叔叔，您看它兴许是妖狗？」好听的嗓音问。
+「我劝你别去探看，」哑嗓答。
+这些话里是什么意思，她不很懂，也不愿去想。她不想再听。人的话，对她——又有什么分量？
+月亮直直照着她的脸，执拗地唤她、磨她。她的心叫一股幽暗的渴欲搅得不安生，坐也坐不住。
+亚历山德拉·伊万诺夫娜飞快脱了衣裳。赤裸着，浑身雪白，她悄悄溜过过道；拉开外门——台阶上、外头一个人也没有——快步跑过院子、跑过菜园，到了澡堂。身子触着冷空气、脚底触着冷地，那尖锐的凉给她快意。不久身子就暖了。
+她伏在草里，肚皮贴地。随后撑起胳膊肘，把脸仰向那轮苍白、沉思的月亮，拖长声音呜咽起来。
+
+===Original===
+
+“Listen, uncle, it is whining,” said the curly-haired lad at the gate.
+The agreeable tenor voice trembled perceptibly.
+“Whining again, the accursed one,” said the hoarse, harsh voice slowly.
+They rose from the bench. The gate latch clicked.
+They went silently across the courtyard and the vegetable garden, the two of them. The older man, black-bearded and powerful, walked in front, a gun in his hand. The curly-headed lad followed tremblingly, and looked constantly behind.
+Near the bathhouse, in the grass, lay a huge white dog, whining piteously. Its head, black on the crown, was raised to the moon, which pursued its way in the cold sky; its hind legs were strangely thrown backward, while the front ones, firm and straight, pressed hard against the ground.
+In the pale green and unreal light of the moon it seemed enormous, so huge a dog was surely never seen on earth. It was thick and fat. The black spot, which began at the head and stretched in uneven strands down the entire spine, seemed like a woman’s loosened hair. No tail was visible, presumably it was turned under. The fur on the body was so short that in the distance the dog seemed wholly naked, and its hide shone dimly in the moonlight, so that altogether it resembled the body of a nude woman, who lay in the grass and bayed at the moon.
+The man with the black beard took aim. The curly-haired lad crossed himself and mumbled something.
+The discharge of a rifle sounded in the night air. The dog gave a groan, jumped up on its hind legs, became a naked woman, who, her body covered with blood, started to run, all the while groaning, weeping and raising cries of distress.
+The black-bearded one and the curly-haired one threw themselves in the grass, and began to moan in wild terror.
+
+===Chinese===
+
+「听，叔叔，它哼呢，」大门口卷发小子说。
+好听的高音明显地发颤。
+「又哼了，遭咒的，」哑嗓慢慢地说。
+两人从长凳上起来。门闩咔哒一响。
+两人默默地穿过院子和菜园。年长的那个黑胡子、大身量，走在前头，手里一杆枪。卷发小子哆哆嗦嗦跟在后头，不住回头。
+澡堂边，草里，卧着一条巨大的白狗，哀哀地呜咽。它的头——头顶是黑的——朝着月亮；月亮在寒冷的天上走它的路。它的后腿怪样地向后甩着，前腿却笔直坚牢，死死抵着地。
+月亮淡绿的、非人间的光里，它显得硕大无朋——地上从来没有见过这样大的狗。它粗壮，肥厚。那块从头起、顺着整条脊梁歪歪扭扭拖下去的黑斑，像女人披散的长发。看不见尾巴，多半压在身子底下。身上的毛那样短，远处看去这条狗竟像全身赤裸，皮在月光下幽幽地亮——整个看去，它就像一个赤裸的女人的身体，卧在草里，对着月亮长噪。
+黑胡子的人举枪瞄准。卷发小子画了个十字，嘴里念念叨叨。
+一声枪响划破夜空。那狗呻吟了一声，后腿一撑跳起来——变成了一个赤裸的女人，浑身是血，奔跑起来，一路呻吟、哭喊、哀号。
+黑胡子和卷发两个扑倒在草里，疯狂地恐惧地嚎起来。
 
 ## Light and Shadows / 光与影
 ===Original===
@@ -4416,26 +4091,2172 @@ The night was descending upon them.
 
 夜正在向他们降临。
 
-## Little Songs / 小歌
+## The Glimmer of Hunger / 饥饿的微光
 ===Original===
 
-He was quite a rake in appearance﻿—he loafed about in the streets and in the roads, sat for hours in the taverns and looked on at the jolly wenches; nothing was sacred to him, and because of that he received very little respect.
-Only sometimes he walked out to the crossroads, and began to sing; he knew such words that everything answered him at that moment﻿—the birds in the woods, and the wind in the fields, and the waves in the sea.
-The little dog, Sillybark, said:
-“It’s bad, bad! It’s all nonsense.”
-And the cunning fox said:
-“Bad, bad! He sings only earthly songs, he has forgotten God.”
-What did it matter? Everything living answered him: the birds of the woods, the waves of the sea, and the roving winds.
+Sergei Matveyevich Moshkin had dined very well that day﻿—that is comparatively well﻿—when you stop to consider that he was only a village schoolmaster who had lost his place, and had been knocking about already a year or so on strange stairways, in search of work. Nevertheless, the glimmer of hunger persisted in his dark, sad eyes, and it gave his lean, smooth face a kind of unlooked-for significance.
+Moshkin spent his last three-rouble note on this dinner, and now a few coppers jingled in his pocket, while his purse contained a smooth fifteen-copeck piece. He banqueted out of sheer joy. He knew quite well that it was stupid to rejoice prematurely and without sufficient cause. But he had been seeking work so long, and had been having such a time of it, that even the shadow of a hope gave him joy.
+Moshkin had put an advertisement in the *Novo Vremya*. He announced himself a pedagogue who had command of the pen; he based his claim on the fact that he corresponded for a provincial newspaper. This, indeed, was why he had lost his place; it was discovered that he had written articles reflecting unfavourably on the authorities; the chief official of the district called the attention of the inspector of public schools to this, and the inspector, of course, would not brook such doings by any of his staff.
+“We don’t want that kind,” the inspector said to him in a personal interview.
+Moshkin asked: “What kind do you want?”
+The inspector, without replying to this irrelevant question, remarked dryly: “Goodbye. I hope to meet you in the next world.”
+Moshkin stated further in his advertisement that he wished to be a secretary, a permanent collaborator on a newspaper, a private tutor; also that he was willing to accompany his employer to the Caucasus or the Crimea, and to make himself useful in the house, etc. He gave an assurance of his reasonableness, and that he had no objections to travelling.
+He waited. One postcard came. It inspired him with hope; he hardly knew why.
+It came in the morning while Moshkin was drinking his tea. The landlady brought it in herself. There was a glitter in her dark, snakelike eyes as she remarked tauntingly:
+“Here’s some correspondence for Mr. Sergei Matveyevich Moshkin.”
+And while he was reading she smoothed her black hair down her triangular yellow forehead, and hissed: “What’s the good of getting letters?
 
 ===Chinese===
 
-他模样活脱一个浪荡子——在街上湯，在大路上闲逛，在小酒馆里一坐就是几个钟头，眼睛盯着快活的大姑娘小媳妇瞧；什么神圣的东西在他眼里都不算数，因此他也落不到多少敬重。
-只是他有时会走到十字路口，唱起歌来；他懂得那样的词句，一开口，万物都应和他——林中的鸟，田野的风，海里的浪。
-小狗「傻吠」（Sillybark）说：
-「不好，不好！全是胡唱。」
-狡猾的狐狸说：
-「不好，不好！他唱的只是尘世的歌，他把上帝忘了。」
-那又有什么要紧？凡是活着的都在应和他：林中的鸟，海里的浪，还有四处游荡的风。
+谢尔盖·马特维耶维奇·莫什金（Sergei Matveyevich Moshkin）那天吃了一顿很饱的饭——是比较饱——想想他不过是个丢了位子的乡村教师，在陌生的楼梯间已经漂泊了一年上下，到处找事做。尽管这样，他那双忧郁的黑眼睛里，饥饿的微光还是不灭，给他那张瘦削光洁的脸添了一种意想不到的分量。
+这顿饭吃掉了莫什金最后一张三卢布钞票，如今口袋里只剩几个铜子儿叮当作响，钱包里躺着光溜溜的一枚十五戈比。他摆这顿筵席，纯粹是高兴。他很明白，提早高兴、没有足够的由头就高兴，是愚蠢的。可他找工作找了这么久，吃了这么些苦，连希望的影子也给他欢喜。
+莫什金在《新时代报》上登了一条启事。他自称是一名握得动笔的教育工作者；他的本钱，是给一家省报当过通信员。这也正是他丢位子的缘故：人家查出他写过文章非议当局；县里的长官把这事提请督学注意，督学自然容不得手下人干这种事。
+「我们不要那种人，」督学当面对他。
+莫什金问：「那你们要哪种人？」
+督学不理这离题的问题，干巴巴地说：「再见。愿我们来世再见。」
+莫什金在启事里还说，他愿意做秘书、做报馆的长期撰稿人、做家庭教师；也愿意随雇主去高加索或克里米亚，愿意在宅子里打杂，等等。他保证自己要价公道，并且不反对出差。
+他等着。来了一张明信片。它给了他指望；他自己也说不清为什么。
+早上，莫什金正喝茶，明信片来了。女房东亲自送进来的。她那双蛇一样的黑眼睛里闪着光，讥诮地说：
+「谢尔盖·马特维耶维奇·莫什金先生的信来了。」
+他读着，她一面把黑头发往那三角形的黄脑门上抿，一面嘶嘶地说：「来信有什么用？
+
+===Original===
+
+Much better if you paid for your board and lodging. A letter won’t feed your hunger; you ought to go among people, look for a job and not expect things to come to you.”
+He read:
+
+> “Be so good as to come in for a talk, between 6 and 7 in the evening, at Row 6, House 78, Apartment 57.”
+
+===Chinese===
+
+趸早把食宿钱付了，强得多。信填不饱肚子；你该到人堆里去，找活儿干，别指望东西自己上门。」
+他读的是：
+
+> 「请于晚六至七时移步一叙。六排78号，57寓。」
+
+===Original===
+
+There was no signature.
+Moshkin glanced angrily at his landlady. She was broad and erect, and as she stood there at the door quite calm, with lowered arms, she was like a doll; she seemed deliberately malicious, and she looked at him with her motionless, anger-provoking eyes.
+Moshkin exclaimed: “Basta!”
+He hit the table with his fist. Then he rose, and paced up and down the room. He kept on repeating: “Basta!”
+The landlady asked quietly and spitefully: “Are you going to pay or not, you Kazan and Astrakhan correspondent, you impudent face?”
+Moshkin stopped in front of her, put out his empty palm, and said: “That’s all I have.”
+He said nothing about his last three-rouble note. The landlady hissed: “I’m not hard on you, but I need money. Wood’s seven roubles a load now, how am I to pay it? You can’t live on nothing. Can’t you find someone to look after you? You’re a young man of ability, and you have quite a charming appearance. You can always get hold of some goose or other. But how am I to pay? Whichever way you turn you’ve got to put down money.”
+Moshkin replied: “Don’t worry, Praskovya Petrovna, I am getting a job tonight, and I’ll pay what I owe you.”
+He began to pace the room again, making a flapping noise with his slippers.
+The landlady paused at the door, and kept on with her grumbling. When she went at last, she cried out: “Another in my place would have shown you the door long ago.”
+For some time after she had left there still remained in his memory her strange, erect figure, with relaxed arms; her broad, yellow forehead, shaped like a triangle under her smoothly-oiled hair; her worn yellow dress, cut away like a narrow triangle, and her red, sniffling nose shaped like a small triangle. Three triangles in all.
+All day long Moshkin was hungry, cheerful, and indignant. He walked aimlessly in the streets. He looked at the girls, and they all seemed to him to be lovable, happy, and accessible﻿—to the rich. He stopped before the shop windows, where expensive goods were displayed. The glimmer of hunger in his eyes grew keener and keener.
+He bought a newspaper. He read as he sat on a form in the square, where the children laughed and ran, where the nurses tried to look fashionable, where there was a smell of dust and of consumptive trees﻿—and where the smells of the street and of the garden mingled unpleasantly, reminding him of the smell of gutta-percha.
+
+===Chinese===
+
+没有署名。
+莫什金恼恼地瞪了女房东一眼。她身宽体直，立在门口，垂着胳膊，安安静静，像个玩偶；她像是存心使坏，用那双一动不动、惹人冒火的眼睛望着他。
+莫什金喊：「够了！」
+他一拳捶在桌上。随后站起身，在屋里踱来踱去，不住地重复：「够了！」
+女房东又轻又毒地问：「你到底付不付钱，你这喀山阿斯特拉罕的通信员，你这厚脸皮？」
+莫什金在她面前站住，摊开空空的手心，说：「我全部家当在这儿。」
+最后那三卢布的事，他一个字没提。女房东嘶嘶地说：「我不是跟你过不去，可我要钱。如今一车柴七卢布，我怎么付？人不能喝西北风活着。你就不能找个人照看你？你是个有才的年轻人，模样也怪招人的。随便逮住哪只鹅都成。可我怎么付钱？转来转去，处处都得往外掏。」
+莫什金答：「别愁，普拉斯科维娅·彼得罗夫娜，我今晚上就有了差事，欠您的都还上。」
+他又在屋里踱起来，拖鞋趿拉趿拉地响。
+女房东在门口站住，还在咕哝。到末了她喊了一声：「换个别人，早把你攆出门了！」
+她走后好半天，他脑子里还留着她那奇怪的、笔直的身形，垂着的胳膊；那宽大的、三角形的黄脑门，罩在抹得油光的头发底下；那件穿旧的黄裙子，裁得又窄又尖；还有她那红红的、吸溜着鼻涕的鼻子，小小的三角形。一共三个三角形。
+一整天，莫什金又饿、又快活、又愤懑。他在街上漫无目的地走。他看姑娘们，个个都可爱、快活、亲近得着——亲近得着的，是有钱人。他在橱窗前站住，里面陈着昂贵的货。他眼里饥饿的微光，越来越尖。
+他买了一份报，坐在广场一条长凳上读。广场上孩子们笑着跑着，保姆们捐首弄姿，空气里一股尘土味和疹病树的味——街上的气味和园子里的气味难闻地混在一处，叫人想起古塔波胶的气味。
+
+===Original===
+
+Moshkin was very much struck by an account in the newspaper of a hungry fanatic who had slashed a picture by a celebrated artist in the museum.
+“Now that’s something I can understand!”
+Moshkin walked briskly along the path. He repeated: “Now that’s something I can understand!”
+And afterwards, as he walked in the streets and looked at the huge and stately houses, at the exposed wealth of the shops, at the elegant dress of the people of fashion, at the swiftly moving carriages, at all these beauties and comforts of life, accessible to all who have money, and inaccessible to him﻿—as he looked and observed and envied, he felt more and more keenly the mood of destructive rage.
+“Now that’s something I can understand!”
+He walked up to a stout and pompous house-porter, and shouted: “Now that’s something I can understand!”
+The porter looked at him with silent scorn. Moshkin laughed joyously, and said: “Clever chaps those anarchists!”
+“Be off with you!” exclaimed the porter angrily. “And see that you don’t overeat yourself.”
+Moshkin was about to leave him but stopped short in fright. There was a policeman quite near, and his white gloves stood out with startling sharpness. Moshkin thought in his sadness:
+“A bomb might come in handy here.”
+The porter spat angrily after him, and turned away.
+Moshkin walked on. At six o’clock he entered a restaurant of the middle rank. He chose a table by the window. He had some vodka, and followed it with anchovies. He ordered a seventy-five copeck dinner. He had a bottle of chablis on ice; after dinner a liqueur. He got slightly intoxicated. His head went round at the sound of music. He did not take his change. He left, reeling slightly, accompanied respectfully by a porter, into whose hand he stuck a twenty-copeck piece.
+He looked at his nickelled watch. It was just past seven. It was time to go. He had to make haste. They might hire another. He strode impetuously toward his destination.
+
+===Chinese===
+
+报上一条新闻叫莫什金大为震动：一个饥饿的狂徒，在博物馆里割破了一位名画家的一幅画。
+「这个，我懂！」
+莫什金顺着小径快步走，一路重复：「这个，我懂！」
+随后，他走在街上，望着高大堂皇的宅子，望着铺子里亮出来的财富，望着时髦人考究的衣着，望着疾驰的马车，望着这一切生活的华美和舒适——有钱人个个够得着，唯独他够不着——他望着，瞧着，妒着，那股毁灭的狂怒就越攥他攥得越紧。
+「这个，我懂！」
+他走到一个脑满肠肥、神气活现的看门人跟前，喊：「这个，我懂！」
+看门人默默地轻蔑看他。莫什金欢畅地笑，说：「无政府主义者都是聪明家伙！」
+「滚开！」看门人气冲冲地喊。「留神别撑着。」
+莫什金正要走，吓得猛地站住。近旁就站着一个警察，白手套扎眼得吓人。莫什金悲哀地想：
+「这儿要是有一颗炸弹就好了。」
+看门人朝他背后狠狠啐了一口，扭过脸去。
+莫什金接着走。六点钟，他进了一家中档馆子，挑了张靠窗的桌子。喝了伏特加，就着鏹鱼。点了一份七十五戈比的客饭。又要了一小瓶冰镇夏布利；饭后一杯利口酒。他微微醉了。音乐一响，脑袋直转。找的零钱也不要了。起身时脚下稍晃，由一个茶房恭恭敬敬送出来——他往人家手里塞了一枚二十戈比。
+他看看镀镍怀表。刚过七点。该走了。得赶紧。人家兴许另雇了人。他大步流星直奔目的地。
+
+===Original===
+
+He was hindered by: dug up pavements; superannuated, eternally somnolent cabbies, at street crossings; passersby, especially muzhiks and women; those who came toward him, without stepping aside at all, or who stepped aside more often to the left than to the right﻿—while those whom he had to overtake joggled along indifferently on the narrow way, and it was hard to tell at once on which side to pass them; beggars﻿—these clung to him; and the mechanical process of walking itself.
+How difficult to conquer space and time when one is in a hurry! Truly the earth drew him to itself and he purchased every step with violence and exhaustion. He felt pains in his legs. This increased his spite, and intensified the glimmer of hunger in his eyes.
+Moshkin thought:
+“I’d like to chuck it all to the devil! To all the devils!”
+At last he got there.
+Here was the Row, and here was House No. 78. It was a four-storey house, in a state of neglect; the two approaches had a gloomy look, the gates in the middle stood wide agape. He looked at the plates at the approaches; the first numbers were here, and there was no No. 57. No one was in sight. There was a white button at the gates; and on the brass plate, below, buried under dirt, was the word “porter.”
+He pressed the button and entered the gate to look for the directory of the tenants. Before he had got that far he was met by the porter, a man of insinuating appearance, with a black beard.
+“Where is apartment No. 57?”
+Moshkin asked the question in a careless manner, borrowed from the district official who had caused him to lose his place. He also knew from experience that one must address porters just like this, and not like that. Wandering in strange gates and on strange staircases gives one a certain polish.
+The porter asked somewhat suspiciously: “Who do you want?”
+Moshkin drawled out his words with artless carelessness: “I don’t exactly know. I’ve come in answer to an announcement. I’ve received a letter, but the name is not signed. Only the address is given. Who lives at No. 57?”
+“Madame Engelhardova,” said the porter.
+“Engelhardt?” asked Moshkin.
+The porter repeated: “Engelhardova.”
+Moshkin smiled. “And what’s her Russian name?”
+“Elena Petrovna,” the porter answered.
+“Is she a bad-tempered hag?” asked Moshkin for some reason or other.
+“No-o, she’s a young lady. Quite stylish. Turn to the right of the gate.”
+
+===Chinese===
+
+碍他事的：翻开的人行道；街口上那些老掉了牙、永远打盹的车夫；行人，尤其是乡下汉和女人们；迎面来的，一点不让路，或者多半朝左让而不是朝右——他要超过去的，又在窄道上木然摇晃，一时说不清该从哪边绕；乞丐——死缠着他；还有走路这套机械活儿本身。
+人一急，征服空间和时间有多难！真真地是大地拖着他，他每一步都是用暴力和衰竭买来的。他腿疼起来。这更添了他的怨毒，把他眼里饥饿的微光烧得更尖。
+莫什金想：
+「我真想把这一切统统扔给魔鬼！扔给所有的魔鬼！」
+他总算到了。
+这就是那一排，这就是78号。一座四层楼，年久失修；两边门洞阴沉沉的，中间的大门敞得老大。他看门洞里的名牌：这边是一号的门牌，没有57号。一个人影也没有。大门上有一个白色按钮；底下铜牌上的字埋在污垢里：「门房」。
+他按了铃，进大门找住户的名录。还没走到跟前，看门人迎上来，一脸谄笑的模样，黑胡子。
+「57寓在哪儿？」
+莫什金问得漫不经心——这做派是从害他丢位子的那位县官那儿借来的。他凭经验也知道，对看门人就得这样问，不能那样问。在陌生的大门和陌生的楼梯间里转悠，是能磨出一点派头的。
+看门人带点疑心：「您找谁？」
+莫什金拖着腔，装出没心没肺的懒散：「说不准。我是应启事来的。接到一封信，没署名，只有地址。57寓住的是谁？」
+「恩格尔哈多娃太太，」看门人说。
+「恩格尔哈特？」莫什金问。
+看门人重复：「恩格尔哈多娃。」
+莫什金一笑。「她俄文名叫什么？」
+「叶莲娜·彼得罗夫娜，」看门人答。
+「是个脾气坏的老妖婆？」莫什金不知怎么问了这么一句。
+「不——是位小姐。挺时髦。大门往右。」
+
+===Original===
+
+“Only the first numbers are given there,” said Moshkin.
+The porter said: “No, you’ll also find 57 there. At the very bottom.”
+Moshkin asked: “What does she do? Does she run a business of some sort? A school? Or a journal?”
+No. Madame Engelhardova had neither a school, nor a journal.
+“She lives on her capital,” explained the porter.
+Madame Engelhardova’s maid, who looked like a village girl, led him into the drawing-room, to the right of the dark anteroom, and asked him to wait.
+He waited. It was tedious and annoying. He began to examine the contents of the elaborately furnished room. There were armchairs, tables, stools, folding screens, fire-screens, bookshelves, and small columns upon which rested busts, lamps, and artistic gewgaws; there were mirrors, lithographs, and clocks on the walls; while the windows were decorated with hangings and flowers. All these made the room crowded, oppressive and dark. Moshkin paced through this depression over the rugs. He looked at the pictures and the statues with hate.
+“I’d like to chuck all this to the devil! To all the devils!”
+But when the mistress of the house walked in suddenly he lowered his eyes, and hid his glimmer of hunger.
+She was young, pink, and tall and quite good-looking. She walked quickly and with decision, like the mistress of a village house, and swung, not altogether gracefully, her strong, handsome white arms bared from above the elbows.
+She came to him and held out her hand, a little high﻿—to be pressed, or to be kissed, as he chose. He kissed it. There was spite in his kiss. He did it with a quick, resounding smack, and one of his teeth scratched her skin slightly, so that she winced. But she said nothing. She walked toward the divan, got behind the table and sat down. She showed him an armchair.
+When he had seated himself, she asked him: “Was that your announcement in yesterday’s paper?”
+He said: “Mine.”
+He reconsidered, and said more politely: “Yes, mine.”
+He felt vexed, and he thought to himself: “I’d like to send her to the devil!”
+She went on talking. She asked him what he could do, where he had studied, where he had worked. She approached the subject very cautiously, as though afraid to say too much before the proper time.
+He gathered that she wished to publish a journal﻿—she had not yet decided what sort. Some sort. A small one. She was negotiating for the purchase of a property.
+
+===Chinese===
+
+「那边只标着一号的门牌，」莫什金说。
+看门人说：「不，57也在那儿。在顶底下。」
+莫什金问：「她是干什么的？做什么买卖？办学堂？还是办杂志？」
+都不是。恩格尔哈多娃太太既不办学堂，也不办杂志。
+「她靠产业过活，」看门人解释。
+恩格尔哈多娃太太的女仆——模样像个村姑——把他领进客厅，在黑黢黢的前厅右边，请他稍候。
+他等着。又腻又烦。他开始打量这间布置得满满当当的屋子。扶手椅、桌子、凳子、折屏、火屏、书架，还有一根根小柱，柱上顶着胸像、灯和艺术小摆设；墙上有镜子、石印画和钟；窗上挂着帷幔、摆着花。这一切把屋子挤得又满、又闷、又暗。莫什金踏着地毯在这份压抑里踱步，又恨又气地看那些画和雕像。
+「我真想把这一切统统扔给魔鬼！扔给所有的魔鬼！」
+可女主人突然走进来时，他垂下了眼睛，藏起他饥饿的微光。
+她年轻、粉嫩、高挑，相当好看。走得又快又果断，像农庄的女主人，两条从肘上裸露出来的、结实好看的白胳膊摆动着，摆得不算怎样优雅。
+她走到他跟前，把手伸过来，伸得略高——随他握，还是随他吻。他吻了。吻里带着恨。他咂得又快又响，一颗牙齿轻轻刮着她的皮肤，刮得她一缩。可她什么也没说。她朝长榻走去，绕到桌子后面坐下，指给他一把扶手椅。
+他坐下了，她问：「昨天报上的启事，是您登的吗？」
+他说：「是我。」
+随即改口，客气一点：「是，是我登的。」
+他心里冒火，暗想：「我真想把她打发去见魔鬼！」
+她接着谈。问他能做什么，在哪儿念的书，在哪儿做过事。她把话题凑得极小心，像是怕时候不到就说漏了。
+他听明白了，她想办一份杂志——还没定什么样的一份。总之是一份。小小的一份。她正谈着买一宗产业。
+
+===Original===
+
+Of the nature of the journal she said nothing.
+She needed someone for the office. As he had said in his announcement that he was a pedagogue she thought that he had taught in one of the higher schools.
+In any case, she wanted someone to keep the books in the office, to receive subscriptions, to carry on the editorial and the office correspondence, to receive money by post, to put the journals in wrappers, to send them to the post, to read proofs, and something else﻿ ﻿… and still something else.﻿ ﻿…
+The young woman spoke for half an hour. She recounted the various duties in an unintelligent way.
+“You need several people for all these tasks,” said Moshkin sharply.
+The young woman grew red with vexation. She made a wry face as she remarked eagerly: “The journal will be a small one, of a special nature. If I hired several people for such a small undertaking they would have nothing to do.”
+He smiled, and observed: “Well, anyhow there’ll be no chance for boredom. How many hours a day will you want me to work?”
+“Well, let us say from nine in the morning until seven in the evening. Sometimes, when the work is in a hurry you might remain a little longer, or you might come in on a holiday﻿—I believe you are free?”
+“How much do you think of paying?”
+“Would eighteen roubles a month be enough for you?”
+He reflected a while, then he laughed.
+“Too little.”
+“I can’t afford more than twenty-two.”
+“Very well.”
+He rose suddenly in his rage, thrust his hand into his pocket, drew out the latchkey to his house, and said quietly but resolutely: “Hands up!”
+“Oh!” exclaimed the young woman, and she quickly raised her arms.
+She was sitting on the divan. She was pale and trembling.
+They formed a contrast﻿—she large and strong; and he small and meagre.
+The sleeves of her dress fell to her shoulders, and the two bare white arms, stretching upward, seemed like the plump legs of a woman acrobat practising at home. She was evidently strong enough to hold up her arms for a long time. But her frightened face betrayed the deep terror of her ordeal.
+Moshkin, enjoying her plight, uttered slowly and sternly: “Move, if you dare! Or give a single whisper!”
+He approached a picture.
+“How much does this cost?”
+“Two hundred and twenty, without the frame,” said the young woman in a trembling voice.
+He searched in his pocket and found a penknife.
+
+===Chinese===
+
+杂志的性质，她一字不提。
+她的办事房里要一个人。因为他启事里自称教育工作者，她当他是在高等学堂教过书的。
+不管怎样，她要的是一个人，在办事房记账、收订户、经办编辑部和办事房的通信、收取邮汇的款子、给杂志套封皮、寄邮、看校样，还有些别的……还有别的……
+年轻女人讲了半个钟头，把各样职守讲得毫无条理。
+「这些活儿得用好几个人，」莫什金尖利地说。
+年轻女人臊红了脸，做了个苦脸，急急地说：「杂志是小小的，性质特殊。这么小的一摊事雇好几个人，他们就没活干了。」
+他一笑，说：「嗯，反正闲是闲不着的。一天要我干几个钟头？」
+「嗯，就算早九点到晚七点吧。有时候活儿催得紧，就多留一会儿，或者节日里也来一趟——您节日有空吧？」
+「您打算出多少钱？」
+「十八卢布一个月，您看行吗？」
+他想了一阵，笑了。
+「太少。」
+「二十二，我出不起更多了。」
+「好吧。」
+他忽然带着一身怒气站起来，手伸进衣袋，掏出他家门上的钥匙，又轻又狠地说：「举起手来！」
+「啊！」年轻女人喊了一声，很快举起了双臂。
+她坐在长榻上，脸白了，抖着。
+两人成了个对照——她高大结实；他瘦小干瘪。
+她的衣袖褪到肩头，两条裸露的白胳膊朝上伸着，像杂技女演员在家练功的两条丰腴的腿。她分明有那力气，能把手臂举上很久。可那张吓坏了的脸，泄出了这场磨难的深深恐怖。
+莫什金欣赏着她的窘态，又慢又狠地说：「敢动一动！敢出一点声！」
+他走到一幅画跟前。
+「这值多少钱？」
+「连框二百二，」年轻女人声音发颤。
+他在衣袋里摸出一把铅笔刀。
+
+===Original===
+
+He cut the picture from top to bottom, and from right to left.
+“Oh!” the young woman cried out.
+He approached a small marble head.
+“What does this cost?”
+“Three hundred.”
+He used his latchkey, and struck off the ear and the nose, and he mutilated the cheeks. The young woman sighed quietly; and it was pleasant to hear her quiet sighing.
+He cut up a few more pictures, and the armchair coverings, and broke a few of the gewgaws.
+He then approached the young woman, and exclaimed: “Get under the divan!”
+She obeyed.
+“Lie there quietly, until someone comes. Or else I’ll throw a bomb.”
+He left. He met no one, either in the anteroom, or on the stairs.
+The same house-porter stood at the gates. Moshkin went up to him and said: “What a strange young lady you have in your house.”
+“Why?”
+“She doesn’t know how to behave. She loves a brawl. You had better go to her.”
+“No use my going as long as I’m not called.”
+“Just as you please.”
+He left. The glimmer of hunger grew fainter in his eyes.
+Moshkin continued to walk the streets. His mind realized in a slow, dull way the drawing-room scene, the mutilated pictures, and the young woman under the divan.
+The dull waters of the canal lured him. The receding light of the setting sun made their surface beautiful and sad, like the music of a mad composer. How rough the stone slabs were on the canal’s banks, and how dusty the stones of the pavements, and what stupid and dirty children ran to meet him! Everything seemed shut against him and everything seemed hostile to him.
+The green, golden waters of the canal lured him, and the glimmer of hunger in his eyes went out forever.
+What a noise the swift splash of water made, as, ring after ring, the dead black rings spread out and out, and cut the green golden waters of the canal.
+
+===Chinese===
+
+他把那幅画从上到下、从右到左割破了。
+「哦！」年轻女人叫出声。
+他走到一座大理石头像跟前。
+「这值多少？」
+「三百。」
+他抡起门钥匙，敲掉了耳朵和鼻子，又毁了双颊。年轻女人轻轻叹息；听她轻轻的叹息，是愉快的。
+他又割了几幅画，割了扶手椅的椅面，砸了几件小摆设。
+随后他走到年轻女人跟前，喊：「钻到长榻底下去！」
+她照办了。
+「趴着别动，等有人来。不然我扔炸弹。」
+他走了。前厅里、楼梯上，一个人也没碰见。
+大门边还是那个看门人。莫什金走上去说：「你们宅里这位小姐好生奇怪。」
+「怎么？」
+「她不懂规矩。爱撒泼。你最好去看看她。」
+「没人叫，我去干什么。」
+「随你的便。」
+他走了。他眼里饥饿的微光淡下去了。
+莫什金继续在街上走。他的头脑迟钝而麻木地回放着客厅里的一幕、割破的画、长榻底下的年轻女人。
+运河那暗沉沉的水引诱着他。落日退去的光把水面照得又美又愁，像一位疯作曲家的音乐。运河岸上的石板多硌脚，人行道的石头多积尘，迎面跑来的孩子多蠢多脏！样样都对他关着门，样样都同他作对。
+运河碧金色的水引诱着他，他眼里饥饿的微光，永远地熄了。
+水花溅起的声音多大——一圈套一圈，黑黑的死亡之环扩散开去、扩散开去，割开运河碧金色的水。
+
+## Hide and Seek / 捉迷藏
+===Original===
+
+
+
+===Chinese===
+
+（捉迷藏）
+
+### I / 一
+===Original===
+
+Everything in Lelechka’s nursery was bright, pretty, and cheerful. Lelechka’s sweet voice charmed her mother. Lelechka was a delightful child. There was no other such child, there never had been, and there never would be. Lelechka’s mother, Serafima Alexandrovna, was sure of that. Lelechka’s eyes were dark and large, her cheeks were rosy, her lips were made for kisses and for laughter. But it was not these charms in Lelechka that gave her mother the keenest joy. Lelechka was her mother’s only child. That was why every movement of Lelechka’s bewitched her mother. It was great bliss to hold Lelechka on her knees and to fondle her; to feel the little girl in her arms﻿—a thing as lively and as bright as a little bird.
+To tell the truth, Serafima Alexandrovna felt happy only in the nursery. She felt cold with her husband.
+Perhaps it was because he himself loved the cold﻿—he loved to drink cold water, and to breathe cold air. He was always fresh and cool, with a frigid smile, and wherever he passed cold currents seemed to move in the air.
+The Nesletyevs, Sergei Modestovich and Serafima Alexandrovna, had married without love or calculation, because it was the accepted thing. He was a young man of thirty-five, she a young woman of twenty-five; both were of the same circle and well brought up; he was expected to take a wife, and the time had come for her to take a husband.
+It even seemed to Serafima Alexandrovna that she was in love with her future husband, and this made her happy. He looked handsome and well-bred; his intelligent grey eyes always preserved a dignified expression; and he fulfilled his obligations of a fiancé with irreproachable gentleness.
+The bride was also good-looking; she was a tall, dark-eyed, dark-haired girl, somewhat timid but very tactful. He was not after her dowry, though it pleased him to know that she had something. He had connections, and his wife came of good, influential people. This might, at the proper opportunity, prove useful. Always irreproachable and tactful, Nesletyev got on in his position not so fast that anyone should envy him, nor yet so slow that he should envy anyone else﻿—everything came in the proper measure and at the proper time.
+After their marriage there was nothing in the manner of Sergei Modestovich to suggest anything wrong to his wife.
+
+===Chinese===
+
+列列奇卡的育儿室里，样样都明亮、漂亮、快活。列列奇卡甜甜的嗓音迷住了她的母亲。列列奇卡是个可人的孩子。没有别的这样的孩子，从前没有，往后也不会有。列列奇卡的母亲谢拉菲玛·亚历山德罗夫娜对此笃信不疑。列列奇卡眼睛又黑又大，两颊粉红，那两片嘴唇生来就是给人亲、给人笑的。可给母亲最大欢喜的，还不是列列奇卡这些可人处。列列奇卡是母亲独一的孩子。所以列列奇卡的一举一动都使她母亲着迷。把列列奇卡抱在膝上抚弄，怀里偎着这个小姑娘——一件像小鸟一样活泼明亮的小东西——是无上的幸福。
+
+说真话，谢拉菲玛·亚历山德罗夫娜只在育儿室里才觉得幸福。同丈夫在一起她觉得冷。
+
+兴许因为他本人就爱冷——爱喝冷水，爱呼吸冷空气。他永远新鲜、凉爽，带着冷冰冰的微笑，他走到哪里，空气里仿佛就有寒流跟着动。
+
+涅斯列季耶夫夫妇，谢尔盖·莫德斯特ovich和谢拉菲玛·亚历山德罗夫娜，当初结婚既不为爱也不为算计，只因人人都这么办。他三十五岁，她二十五岁；两人同一个圈子，都受过良好教养；他到了该娶妻的年纪，她也到了该嫁人的时辰。
+
+谢拉菲玛·亚历山德罗夫娜甚至觉得自己爱着未来的丈夫，这使她幸福。他看着英俊而有教养；那双聪明的灰眼睛永远端着一副矜持的表情；他以无可挑剔的温存，履行未婚夫的种种义务。
+
+新娘也标致：高挑的个子，黑眼睛黑头发，略带怯意而很有分寸。他图的不是她的嫁妆，不过知道她有点家底也颇称意。他有门路，妻子又出自有势力的人家。这些到了合宜的机会，兴许都用得上。涅斯列季耶夫永远无可挑剔、八面玲珑，在任上爬得不快也不慢——快不至于招人妒，慢也不至于妒人——一切都来得恰如其分、恰逢其时。
+
+婚后，谢尔盖·莫德斯特维奇的行止没有任何叫妻子起疑的地方。
+
+===Original===
+
+Later, however, when his wife was about to have a child, Sergei Modestovich established connections elsewhere of a light and temporary nature. Serafima Alexandrovna found this out, and, to her own astonishment, was not particularly hurt; she awaited her infant with a restless anticipation that swallowed every other feeling.
+A little girl was born; Serafima Alexandrovna gave herself up to her. At the beginning she used to tell her husband, with rapture, of all the joyous details of Lelechka’s existence. But she soon found that he listened to her without the slightest interest, and only from the habit of politeness. Serafima Alexandrovna drifted farther and farther away from him. She loved her little girl with the ungratified passion that other women, deceived in their husbands, show their chance young lovers.
+“*Mamochka*, let’s play *priatki*,” (hide and seek), cried Lelechka, pronouncing the *r* like the *l*, so that the word sounded “pliatki.”
+This charming inability to speak always made Serafima Alexandrovna smile with tender rapture. Lelechka then ran away, stamping with her plump little legs over the carpets, and hid herself behind the curtains near her bed.
+“*Tiu-tiu*, *mamochka*!” she cried out in her sweet, laughing voice, as she looked out with a single roguish eye.
+“Where is my baby girl?” the mother asked, as she looked for Lelechka and made believe that she did not see her.
+And Lelechka poured out her rippling laughter in her hiding place. Then she came out a little farther, and her mother, as though she had only just caught sight of her, seized her by her little shoulders and exclaimed joyously: “Here she is, my Lelechka!”
+Lelechka laughed long and merrily, her head close to her mother’s knees, and all of her cuddled up between her mother’s white hands. Her mother’s eyes glowed with passionate emotion.
+“Now, *mamochka*, you hide,” said Lelechka, as she ceased laughing.
+Her mother went to hide. Lelechka turned away as though not to see, but watched her *mamochka* stealthily all the time. Mamma hid behind the cupboard, and exclaimed: “*Tiu-tiu*, baby girl!”
+Lelechka ran round the room and looked into all the corners, making believe, as her mother had done before, that she was seeking﻿—though she really knew all the time where her *mamochka* was standing.
+“Where’s my *mamochka*?” asked Lelechka.
+
+===Chinese===
+
+可后来，妻子快生产时，谢尔盖·莫德斯特ovich在外面另结了一段轻省的露水缘。谢拉菲玛·亚历山德罗夫娜发现了，而叫她自己都吃惊的是，她并不怎样伤心；她怀着一种吞掉其余一切感觉的不安的期盼，等着婴儿。
+
+生了个小姑娘；谢拉菲玛·亚历山德罗夫娜整个扑在了她身上。起初她常欢天喜地地对丈夫讲列列奇卡种种可喜的琐事。可她很快发现，他听着毫无兴致，纯粹出于礼貌的习惯。谢拉菲玛·亚历山德罗夫娜离他越来越远。她爱这个小姑娘，用的是那种受丈夫欺骗的女人们投向偶遇的年轻情人的、不得餍足的痴情。
+
+「*妈妈*，咱们玩*普梁基*（捉迷藏）吧，」列列奇卡喊，把 r 说成 l，那词儿听着成了「普利亚基」。
+
+这可爱的口齿不清，每回都叫谢拉菲玛·亚历山德罗夫娜温柔痴迷地微笑。列列奇卡随即跑开，胖胖的小腿在毯子上噔噔地踩，藏到床边的帷幔后面。
+
+「*蒂乌-蒂乌*，*妈妈*！」她用甜甜的、含笑的嗓音喊，淘气地露出一只眼睛。
+
+「我的小宝贝在哪儿呀？」母亲问，一路找列列奇卡，装作没看见她。
+
+列列奇卡在藏身处滚出一串银铃似的笑。随后她多露出一点，母亲仿佛才刚发现她，一把抓住她的小肩膀，欢喜地嚷：「在这儿呢，我的列列奇卡！」
+
+列列奇卡久久地、快活地笑着，头贴着母亲的膝盖，整个人偎在母亲雪白的两手之间。母亲的眼睛燃着热烈的感情。
+
+「这回*妈妈*藏，」列列奇卡收住笑，说。
+
+母亲去藏。列列奇卡扭过身去装不看，却一直偷偷觑着*妈妈*。妈妈藏到柜子后面，喊：「*蒂乌-蒂乌*，小宝贝！」
+
+列列奇卡绕着屋子跑，一个个角落张望，同妈妈方才那样装作在找——其实她一直知道*妈妈*站在哪儿。
+
+「我的*妈妈*在哪儿呀？」列列奇卡问。
+
+===Original===
+
+“She’s not here, and she’s not here,” she kept on repeating, as she ran from corner to corner.
+Her mother stood, with suppressed breathing, her head pressed against the wall, her hair somewhat disarranged. A smile of absolute bliss played on her red lips.
+The nurse, Fedosya, a good-natured and fine-looking, if somewhat stupid woman, smiled as she looked at her mistress with her characteristic expression, which seemed to say that it was not for her to object to gentlewomen’s caprices. She thought to herself: “The mother is like a little child herself﻿—look how excited she is.”
+Lelechka was getting nearer her mother’s corner. Her mother was growing more absorbed every moment by her interest in the game; her heart beat with short quick strokes, and she pressed even closer to the wall, disarranging her hair still more. Lelechka suddenly glanced toward her mother’s corner and screamed with joy.
+“I’ve found ’oo,” she cried out loudly and joyously, mispronouncing her words in a way that again made her mother happy.
+She pulled her mother by her hands to the middle of the room, they were merry and they laughed; and Lelechka again hid her head against her mother’s knees, and went on lisping and lisping, without end, her sweet little words, so fascinating yet so awkward.
+Sergei Modestovich was coming at this moment toward the nursery. Through the half-closed doors he heard the laughter, the joyous outcries, the sound of romping. He entered the nursery, smiling his genial cold smile; he was irreproachably dressed, and he looked fresh and erect, and he spread round him an atmosphere of cleanliness, freshness and coldness. He entered in the midst of the lively game, and he confused them all by his radiant coldness. Even Fedosya felt abashed, now for her mistress, now for herself. Serafima Alexandrovna at once became calm and apparently cold﻿—and this mood communicated itself to the little girl, who ceased to laugh, but looked instead, silently and intently, at her father.
+Sergei Modestovich gave a swift glance round the room. He liked coming here, where everything was beautifully arranged; this was done by Serafima Alexandrovna, who wished to surround her little girl, from her very infancy, only with the loveliest things. Serafima Alexandrovna dressed herself tastefully; this, too, she did for Lelechka, with the same end in view.
+
+===Chinese===
+
+「这儿没有，这儿也没有，」她一面满屋子角落里跑，一面翻来覆去地念叨。
+
+母亲屏着呼吸立着，头抵着墙，头发有些散了。红唇上浮着一层十足幸福的笑。
+
+保姆费多西娅——一个好心肠、模样周正、只是有点缺心眼的女人——微笑地看着女主人，脸上是她惯常的那副神情，仿佛在说：太太们的雅兴轮不到她来挑剔。她心里想：「这位妈妈自己倒像个孩子——瞧她多上劲儿。」
+
+列列奇卡离母亲的角落越来越近。母亲一分一分地更沉进游戏里；心短促地急跳，她把身子贴墙贴得更紧，头发也散得更厉害。列列奇卡忽然朝母亲的角落瞟了一眼，欢喜得尖叫。
+
+「我找到*你*啦，」她大声快活地喊，那咬字不清又乐坏了母亲。
+
+她拉着母亲的双手把她拽到屋当间，两人欢天喜地笑作一团；列列奇卡又把头埋进母亲的膝盖，咿咿呀呀说个没完，净是又迷人又笨拙的甜甜的小话。
+
+正在这时，谢尔盖·莫德斯特维奇朝育儿室走来。隔着半掩的门他听见笑声、欢叫、嬉闹声。他走进育儿室，挂着他和气的冷笑；他衣冠一丝不乱，看起来精神挺拔，把一派洁净、新鲜和寒气散在身周。他闯进这场热闹游戏的当口，他那光灿灿的冷淡把众人都僵住了。连费多西娅都局促起来，一时替女主人臊，一时替自己臊。谢拉菲玛·亚历山德罗夫娜立刻安静下来，表面上冷了下来——这心绪又传给了小姑娘，她不笑了，只默默而专注地望着父亲。
+
+谢尔盖·莫德斯特维奇把屋里飞快扫视一圈。他喜欢到这儿来，这里一切布置得美美的；这是谢拉菲玛·亚历山德罗夫娜的手笔，她要从摇篮里起，只叫最可爱的物事围着她的女儿。谢拉菲玛·亚历山德罗夫娜自己衣着也雅致；这也是为列列奇卡，为着同一个心思。
+
+===Original===
+
+One thing Sergei Modestovich had not become reconciled to, and this was his wife’s almost continuous presence in the nursery.
+“It’s just as I thought.﻿ ﻿… I knew that I’d find you here,” he said with a derisive and condescending smile.
+They left the nursery together. As he followed his wife through the door Sergei Modestovich said rather indifferently, in an incidental way, laying no stress on his words: “Don’t you think that it would be well for the little girl if she were sometimes without your company? Merely, you see, that the child should feel its own individuality,” he explained in answer to Serafima Alexandrovna’s puzzled glance.
+“She’s still so little,” said Serafima Alexandrovna.
+“In any case, this is but my humble opinion. I don’t insist. It’s your kingdom there.”
+“I’ll think it over,” his wife answered, smiling, as he did, coldly but genially.
+Then they began to talk of something else.
+
+===Chinese===
+
+只有一样，谢尔盖·莫德斯特维奇始终不能释怀，那就是妻子几乎不分昼夜地泡在育儿室里。
+
+「不出我所料。……我就知道在这儿能找着你。」他说，带着讥诮而居高临下的笑。
+
+他们一同出了育儿室。跟着妻子跨出门时，谢尔盖·莫德斯特维奇随口说，语气淡漠，不加重音：「你不觉得，有时候让小姑娘离开你，对她反倒好么？无非是——你明白——叫孩子感觉感觉她自己的独立性。」他见谢拉菲玛·亚历山德罗夫娜一脸困惑，这样解释道。
+
+「她还这么小。」谢拉菲玛·亚历山德罗夫娜说。
+
+「无论如何，这只是我的一点拙见。我不坚持。那儿是你的王国。」
+
+「我考虑考虑。」妻子答，也学他那样，冷淡而和气地微笑。
+
+随后他们谈起别的来。
+
+### II / 二
+===Original===
+
+Nurse Fedosya, sitting in the kitchen that evening, was telling the silent housemaid Darya and the talkative old cook Agathya about the young lady of the house, and how the child loved to play *priatki* with her mother﻿—“She hides her little face, and cries ‘*tiu-tiu*’!”
+“And the *barinya*5 herself is like a little one,” added Fedosya, smiling.
+Agathya listened and shook her head ominously; while her face became grave and reproachful.
+“That the *barinya* does it, well, that’s one thing; but that the young lady does it, that’s bad.”
+“Why?” asked Fedosya with curiosity.
+This expression of curiosity gave her face the look of a wooden, roughly-painted doll.
+“Yes, that’s bad,” repeated Agathya with conviction. “Terribly bad!”
+“Well?” said Fedosya, the ludicrous expression of curiosity on her face becoming more emphatic.
+“She’ll hide, and hide, and hide away,” said Agathya, in a mysterious whisper, as she looked cautiously toward the door.
+“What are you saying?” exclaimed Fedosya, frightened.
+“It’s the truth I’m saying, remember my words,” Agathya went on with the same assurance and secrecy. “It’s the surest sign.”
+The old woman had invented this sign, quite suddenly, herself; and she was evidently very proud of it.
+
+===Chinese===
+
+当晚，保姆费多西娅坐在厨房里，正对沉默的女仆达里娅和话多的老厨娘阿加菲娅讲少主母的事，讲孩子多爱同妈妈玩*普梁基*——「她把小脸一藏，就喊『*蒂乌-蒂乌*』！」
+
+「*太太*自己倒也像个孩子。」费多西娅笑着补了一句。
+
+阿加菲娅听着，不祥地摇头；脸沉下来，带着责备。
+
+「*太太*玩玩倒还罢了；小姐玩这个，可不妙。」
+
+「为什么？」费多西娅好奇地问。
+
+这一好奇，她的脸像一尊木头刻的、涂得粗糙的娃娃。
+
+「就是不妙，」阿加菲娅斩钉截铁地重复。「大大的不妙！」
+
+「怎么讲？」费多西娅说，脸上那副滑稽的好奇越发夸张。
+
+「她要藏啊，藏啊，藏没了。」阿加菲娅神秘地低语，小心地朝门口瞟。
+
+「你说什么呢！」费多西娅吓了一跳。
+
+「我说的实话，记住我的话，」阿加菲娅还是那样笃定而诡秘地说下去。「这是顶灵的兆头。」
+
+这兆头是老太婆自己忽发奇想编出来的；她显然得意得很。
+
+### III / 三
+===Original===
+
+Lelechka was asleep, and Serafima Alexandrovna was sitting in her own room, thinking with joy and tenderness of Lelechka. Lelechka was in her thoughts, first a sweet, tiny girl, then a sweet, big girl, then again a delightful little girl; and so until the end she remained mamma’s little Lelechka.
+Serafima Alexandrovna did not even notice that Fedosya came up to her and paused before her. Fedosya had a worried, frightened look.
+“*Barinya, barinya*” she said quietly, in a trembling voice.
+Serafima Alexandrovna gave a start. Fedosya’s face made her anxious.
+“What is it, Fedosya?” she asked with great concern. “Is there anything wrong with Lelechka?”
+“No, *barinya*,” said Fedosya, as she gesticulated with her hands to reassure her mistress and to make her sit down. “Lelechka is asleep, may God be with her! Only I’d like to say something﻿—you see﻿—Lelechka is always hiding herself﻿—that’s not good.”
+Fedosya looked at her mistress with fixed eyes, which had grown round from fright.
+“Why not good?” asked Serafima Alexandrovna, with vexation, succumbing involuntarily to vague fears.
+“I can’t tell you how bad it is,” said Fedosya, and her face expressed the most decided confidence.
+“Please speak in a sensible way,” observed Serafima Alexandrovna dryly. “I understand nothing of what you are saying.”
+“You see, *barinya*, it’s a kind of omen,” explained Fedosya abruptly, in a shamefaced way.
+“Nonsense!” said Serafima Alexandrovna.
+She did not wish to hear any further as to the sort of omen it was, and what it foreboded. But, somehow, a sense of fear and of sadness crept into her mood, and it was humiliating to feel that an absurd tale should disturb her beloved fancies, and should agitate her so deeply.
+“Of course I know that gentlefolk don’t believe in omens, but it’s a bad omen, *barinya*,” Fedosya went on in a doleful voice, “the young lady will hide, and hide.﻿ ﻿…”
+Suddenly she burst into tears, sobbing out loudly: “She’ll hide, and hide, and hide away, angelic little soul, in a damp grave,” she continued, as she wiped her tears with her apron and blew her nose.
+“Who told you all this?” asked Serafima Alexandrovna in an austere low voice.
+“Agathya says so, *barinya*,” answered Fedosya; “it’s she that knows.”
+“Knows!” exclaimed Serafima Alexandrovna in irritation, as though she wished to protect herself somehow from this sudden anxiety. “What nonsense!
+
+===Chinese===
+
+列列奇卡睡着了，谢拉菲玛·亚历山德罗夫娜坐在自己房里，怀着喜悦和温柔想列列奇卡。在她思绪里，列列奇卡一会儿是甜甜的小小姑娘，一会儿是甜甜的大姑娘，一会儿又是可人的小小姑娘；直到最后，她始终是妈妈的小列列奇卡。
+
+费多西娅走到跟前、立在她面前，她都没觉察。费多西娅一脸惶惶的惧色。
+
+「*太太*，*太太*」她轻轻地说，声音发抖。
+
+谢拉菲玛·亚历山德罗夫娜一惊。费多西娅的脸叫她不安。
+
+「怎么了，费多西娅？」她关切地问。「列列奇卡出事了？」
+
+「没事，*太太*，」费多西娅说着，连连摆手安抚女主人、请她坐下。「列列奇卡睡着了，上帝保佑她！只是有句话想对您说——您瞧——列列奇卡老爱藏起来——这可不好。」
+
+费多西娅直勾勾望着女主人，眼睛惊得圆了。
+
+「怎么不好？」谢拉菲玛·亚历山德罗夫娜问，带着愠意，不由自主也染上了那说不清的怕。
+
+「不好到什么地步，我说不上，」费多西娅说，脸上是一副笃定到底的神情。
+
+「请你说话讲点道理，」谢拉菲玛·亚历山德罗夫娜干巴巴地说。「你说的我一句也不懂。」
+
+「您瞧，*太太*，这是个兆头。」费多西娅突兀地解释，一脸的忸怩。
+
+「胡说！」谢拉菲玛·亚历山德罗夫娜说。
+
+她不愿再听那是什么兆头、主什么吉凶。可不知怎么，一种恐惧和哀愁爬进了她的心绪，而一句荒唐话竟搅扰了她心爱的遐想、把她激荡成这样，又叫她觉得屈辱。
+
+「我自然知道上流人不信兆头，可这是坏兆，*太太*，」费多西娅哀声说下去，「小姐要藏啊，藏啊。……」
+
+忽然她放声大哭，抽噎着：「她要藏啊，藏啊，藏没了，小天使，藏进湿冷的坟里。」她一面说，一面用围裙擦泪、擤鼻涕。
+
+「这些话谁教你的？」谢拉菲玛·亚历山德罗夫娜严厉地低声问。
+
+「阿加菲娅说的，*太太*，」费多西娅答；「她懂得。」
+
+「懂！」谢拉菲玛·亚历山德罗夫娜恼怒地喊，仿佛要护住自己，挡开这突然的焦灼。「什么胡话！
+
+===Original===
+
+Please don’t come to me with any such notions in the future. Now you may go.”
+Fedosya, dejected, her feelings hurt, left her mistress.
+“What nonsense! As though Lelechka could die!” thought Serafima Alexandrovna to herself, trying to conquer the feeling of coldness and fear which took possession of her at the thought of the possible death of Lelechka. Serafima Alexandrovna, upon reflection, attributed these women’s beliefs in omens to ignorance. She saw clearly that there could be no possible connection between a child’s quite ordinary diversion and the continuation of the child’s life. She made a special effort that evening to occupy her mind with other matters, but her thoughts returned involuntarily to the fact that Lelechka loved to hide herself.
+When Lelechka, was still quite small, and had learned to distinguish between her mother and her nurse, she sometimes, sitting in her nurse’s arms, made a sudden roguish grimace, and hid her laughing face in the nurse’s shoulder. Then she would look out with a sly glance.
+Of late, in those rare moments of the *barinya’s* absence from the nursery, Fedosya had again taught Lelechka to hide; and when Lelechka’s mother, on coming in, saw how lovely the child looked when she was hiding, she herself began to play hide and seek with her tiny daughter.
+
+===Chinese===
+
+往后再不许拿这套念头来见我。去吧。」
+
+费多西娅垂头丧气、一肚子委屈地走了。
+
+「胡说！列列奇卡怎么会死！」谢拉菲玛·亚历山德罗夫娜心里说，想压下那股一想到列列奇卡可能死便攫住她的冰冷和恐惧。细想之后，她把这些女人们的信兆归之于愚昧。她看得清楚：孩子一件顶寻常的消遣，同孩子生命的存续，不可能有半点牵连。那晚她特意叫心思去忙别的，可念头总是不由自主地绕回列列奇卡爱藏这件事上。
+
+列列奇卡还很小、刚学会分清妈妈和保姆的时候，有时坐在保姆怀里，忽然做个淘气的鬼脸，把笑成一朵的小脸埋进保姆的肩窝，随后又狡黠地觑出一只眼。
+
+近来，趁*太太*难得不在育儿室的空当，费多西娅又教会了列列奇卡藏猫猫；列列奇卡的母亲进来时，看见孩子藏起来时那副可爱模样，便也同小小女儿玩起了捉迷藏。
+
+### IV / 四
+===Original===
+
+The next day Serafima Alexandrovna, absorbed in her joyous cares for Lelechka, had forgotten Fedosya’s words of the day before.
+But when she returned to the nursery, after having ordered the dinner, and she heard Lelechka suddenly cry “*Tiu-tiu!*” from under the table, a feeling of fear suddenly took hold of her. Though she reproached herself at once for this unfounded, superstitious dread, nevertheless she could not enter wholeheartedly into the spirit of Lelechka’s favourite game, and she tried to divert Lelechka’s attention to something else.
+Lelechka was a lovely and obedient child. She eagerly complied with her mother’s new wishes. But as she had got into the habit of hiding from her mother in some corner, and of crying out “*Tiu-tiu!*” so even that day she returned more than once to the game.
+Serafima Alexandrovna tried desperately to amuse Lelechka. This was not so easy because restless, threatening thoughts obtruded themselves constantly.
+“Why does Lelechka keep on recalling the *tiu-tiu*? Why does she not get tired of the same thing﻿—of eternally closing her eyes, and of hiding her face? Perhaps,” thought Serafima Alexandrovna, “she is not as strongly drawn to the world as other children, who are attracted by many things. If this is so, is it not a sign of organic weakness? Is it not a germ of the unconscious non-desire to live?”
+Serafima Alexandrovna was tormented by presentiments. She felt ashamed of herself for ceasing to play hide and seek with Lelechka before Fedosya. But this game had become agonizing to her, all the more agonizing because she had a real desire to play it, and because something drew her very strongly to hide herself from Lelechka and to seek out the hiding child. Serafima Alexandrovna herself began the game once or twice, though she played it with a heavy heart. She suffered as though committing an evil deed with full consciousness.
+It was a sad day for Serafima Alexandrovna.
+
+===Chinese===
+
+第二天，谢拉菲玛·亚历山德罗夫娜一心沉浸在对列列奇卡的欢喜照料里，忘了费多西娅头天的话。
+
+可当她吩咐完晚饭回到育儿室，听见列列奇卡忽然在桌子底下喊「*蒂乌-蒂乌*！」时，一阵恐惧猛地攫住了她。虽然她当即责备自己这种毫无来由的迷信，可她再不能全身心投进列列奇卡心爱的游戏里去，她试着把列列奇卡的注意引向别的。
+
+列列奇卡是个可爱听话的孩子。她欢欢喜喜顺从了母亲的新主意。可她已养成了习惯，要找个角落从妈妈跟前藏起来，喊一声「*蒂乌-蒂乌*！」所以就在那一天，她也不止一次回到这游戏里。
+
+谢拉菲玛·亚历山德罗夫娜拼命逗列列奇卡开心。这并不容易，因为那些不安的、凶兆似的念头总来纠缠。
+
+「列列奇卡为什么老念着*蒂乌-蒂乌*？为什么老一样的事也不腻——没完没了地闭眼、藏脸？说不定，」谢拉菲玛·亚历山德罗夫娜想，「她不像别的孩子那样恋着这个世界，别的孩子被那么多东西勾着。若真这样，岂不是身体里虚弱的征兆？岂不是一种不自知的不想活的胚芽？」
+
+预感折磨着谢拉菲玛·亚历山德罗夫娜。她羞于自己在费多西娅面前不肯再同列列奇卡玩捉迷藏。可这游戏对她已成了苦刑，尤其苦在：她当真心想玩它，有股力量强烈地吸着她，想从列列奇卡跟前藏起来、去找那藏着的孩子。谢拉菲玛·亚历山德罗夫娜自己也开过一两回头，可玩得心情沉重。她像在明知故犯地做一件恶事。
+
+对谢拉菲玛·亚历山德罗夫娜，这是悲哀的一天。
+
+### V / 五
+===Original===
+
+Lelechka was about to fall asleep. No sooner had she climbed into her little bed, protected by a network on all sides, than her eyes began to close from fatigue. Her mother covered her with a blue blanket. Lelechka drew her sweet little hands from under the blanket and stretched them out to embrace her mother. Her mother bent down. Lelechka, with a tender expression on her sleepy face, kissed her mother and let her head fall on the pillow. As her hands hid themselves under the blanket Lelechka whispered: “The hands *tiu-tiu*!”
+The mother’s heart seemed to stop﻿—Lelechka lay there so small, so frail, so quiet. Lelechka smiled gently, closed her eyes and said quietly: “The eyes *tiu-tiu*!”
+Then even more quietly: “Lelechka *tiu-tiu!*”
+With these words she fell asleep, her face pressing the pillow. She seemed so small and so frail under the blanket that covered her. Her mother looked at her with sad eyes.
+Serafima Alexandrovna remained standing over Lelechka’s bed a long while, and she kept looking at Lelechka with tenderness and fear.
+“I’m a mother: is it possible that I shouldn’t be able to protect her?” she thought, as she imagined the various ills that might befall Lelechka.
+She prayed long that night, but the prayer did not relieve her sadness.
+
+===Chinese===
+
+列列奇卡快要睡着了。她一爬进四面围着网围的小床，倦意就合上了眼。母亲给她掖上蓝毯子。列列奇卡从毯子底下伸出甜甜的小手，张臂要抱妈妈。母亲俯下身。列列奇卡睡意惺忪的小脸上满是温柔，亲了亲妈妈，把头落回枕上。小手缩回毯子里时，列列奇卡悄悄说：「小手*蒂乌-蒂乌*！」
+
+母亲的心仿佛停了——列列奇卡躺在那儿，那么小，那么弱，那么静。列列奇卡轻轻微笑，阖上眼，轻轻说：「眼睛*蒂乌-蒂乌*！」
+
+更轻地：「列列奇卡*蒂乌-蒂乌*！」
+
+说着这话她睡着了，脸贴着枕头。盖着毯子的她显得那么小、那么弱。母亲用悲伤的眼睛望着她。
+
+谢拉菲玛·亚历山德罗夫娜在列列奇卡床边立了很久，一直怀着温柔和恐惧望着她。
+
+「我是母亲：难道我竟护不住她？」她想着，一面想象着列列奇卡可能遭到的种种灾祸。
+
+那一夜她祷了很久，可祷告没有卸去她的悲伤。
+
+### VI / 六
+===Original===
+
+Several days passed. Lelechka caught cold. The fever came upon her at night. When Serafima Alexandrovna, awakened by Fedosya, came to Lelechka and saw her looking so hot, so restless, and so tormented, she instantly recalled the evil omen, and a hopeless despair took possession of her from the first moments.
+A doctor was called, and everything was done that is usual on such occasions﻿—but the inevitable happened. Serafima Alexandrovna tried to console herself with the hope that Lelechka would get well, and would again laugh and play﻿—yet this seemed to her an unthinkable happiness! And Lelechka grew feebler from hour to hour.
+All simulated tranquillity, so as not to frighten Serafima Alexandrovna, but their masked faces only made her sad.
+Nothing made her so unhappy as the reiterations of Fedosya, uttered between sobs: “She hid herself and hid herself, our Lelechka!”
+But the thoughts of Serafima Alexandrovna were confused, and she could not quite grasp what was happening.
+Fever was consuming Lelechka, and there were times when she lost consciousness and spoke in delirium. But when she returned to herself she bore her pain and her fatigue with gentle good nature; she smiled feebly at her *mamochka*, so that her *mamochka* should not see how much she suffered. Three days passed, torturing like a nightmare. Lelechka grew quite feeble She did not know that she was dying.
+She glanced at her mother with her dimmed eyes, and lisped in a scarcely audible, hoarse voice: “*Tiu-tiu*, *mamochka*! Make *tiu-tiu*, *mamochka*!”
+Serafima Alexandrovna hid her face behind the curtains near Lelechka’s bed. How tragic!
+“*Mamochka!*” called Lelechka in an almost inaudible voice.
+Lelechka’s mother bent over her, and Lelechka, her vision grown still more dim, saw her mother’s pale, despairing face for the last time.
+“A white *mamochka*!” whispered Lelechka. *Mamochka’s* white face became blurred, and everything grew dark before Lelechka. She caught the edge of the bedcover feebly with her hands and whispered: “*Tiu-tiu!*”
+Something rattled in her throat; Lelechka opened and again closed her rapidly paling lips, and died.
+Serafima Alexandrovna was in dumb despair as she left Lelechka, and went out of the room. She met her husband.
+“Lelechka is dead,” she said in a quiet, dull voice.
+Sergei Modestovich looked anxiously at her pale face.
+
+===Chinese===
+
+过了几天。列列奇卡着了凉。夜里发起烧来。谢拉菲玛·亚历山德罗夫娜被费多西娅叫醒，来到列列奇卡床前，见她烧得那样烫、那样烦躁、那样受罪，立刻想起了那个凶兆，从最初一刻起便被一种无望的绝望攫住了。
+
+请了医生，照例能做的都做了——可该来的还是来了。谢拉菲玛·亚历山德罗夫娜试着拿希望安慰自己：列列奇卡会好起来，会重新又笑又玩——可这幸福在她看来已不可想象！而列列奇卡一个钟头比一个钟头更虚弱。
+
+人人强装平静，为的不吓着谢拉菲玛·亚历山德罗夫娜，可那些遮了面具的脸只叫她悲伤。
+
+最叫她受不住的，是费多西娅抽抽噎噎地反复念叨：「她藏啊藏啊，咱们的列列奇卡！」
+
+可谢拉菲玛·亚历山德罗夫娜的思路乱了，抓不住正在发生的事。
+
+高烧煎熬着列列奇卡，有几次她失了神，说着胡话。可一回到自己，她就带着温柔的好性子忍受疼痛和疲乏；她朝*妈妈*虚弱地笑笑，好叫*妈妈*看不出她多难受。三天过去了，像梦魇一样折磨人。列列奇卡已十分虚弱。她不知道自己要死了。
+
+她用黯淡的眼睛望望母亲，用几乎听不见的哑嗓子里咿着：「*蒂乌-蒂乌*，妈妈！藏*蒂乌-蒂乌*，妈妈！」
+
+谢拉菲玛·亚历山德罗夫娜把脸藏到列列奇卡床边的帷幔后面。多惨啊！
+
+「*妈妈*！」列列奇卡用几乎听不见的声音喊。
+
+列列奇卡的母亲俯向她，列列奇卡视力已更加昏暗，末一次看见母亲苍白而绝望的脸。
+
+「白色的*妈妈*！」列列奇卡低语。*妈妈*的白脸模糊了，列列奇卡眼前一切都黑了。她无力地抓住床罩的一角，低声说：「*蒂乌-蒂乌*！」
+
+她喉咙里咯的一响；列列奇卡张开又闭上迅速褪色的嘴唇，死了。
+
+谢拉菲玛·亚历山德罗夫娜离开列列奇卡，走出房间，默默绝望着。她迎面遇上丈夫。
+
+「列列奇卡死了。」她用又轻又钝的声音说。
+
+谢尔盖·莫德斯特维奇不安地看着她苍白的脸。
+
+===Original===
+
+He was struck by the strange stupor in her formerly animated handsome features.
+
+===Chinese===
+
+她那张原先生动标致的脸上一片木然，叫他吃了一惊。
+
+### VII / 七
+===Original===
+
+Lelechka was dressed, placed in a little coffin, and carried into the parlour. Serafima Alexandrovna was standing by the coffin and looking dully at her dead child. Sergei Modestovich went to his wife and, consoling her with cold, empty words, tried to draw her away from the coffin. Serafima Alexandrovna smiled.
+“Go away,” she said quietly. “Lelechka is playing. She’ll be up in a minute.”
+“Sima, my dear, don’t agitate yourself,” said Sergei Modestovich in a whisper. “You must resign yourself to your fate.”
+“She’ll be up in a minute,” persisted Serafima Alexandrovna, her eyes fixed on the dead little girl.
+Sergei Modestovich looked round him cautiously: he was afraid of the unseemly and of the ridiculous.
+“Sima, don’t agitate yourself,” he repeated. “This would be a miracle, and miracles do not happen in the nineteenth century.”
+No sooner had he said these words than Sergei Modestovich felt their irrelevance to what had happened. He was confused and annoyed.
+He took his wife by the arm, and cautiously led her away from the coffin. She did not oppose him.
+Her face seemed tranquil and her eyes were dry. She went into the nursery and began to walk round the room, looking into those places where Lelechka used to hide herself. She walked all about the room, and bent now and then to look under the table or under the bed, and kept on repeating cheerfully: “Where is my little one? Where is my Lelechka?”
+After she had walked round the room once she began to make her quest anew. Fedosya, motionless, with dejected face, sat in a corner, and looked frightened at her mistress; then she suddenly burst out sobbing, and she wailed loudly:
+“She hid herself, and hid herself, our Lelechka, our angelic little soul!”
+Serafima Alexandrovna trembled, paused, cast a perplexed look at Fedosya, began to weep, and left the nursery quietly.
+
+===Chinese===
+
+列列奇卡穿好了衣裳，放进小棺材，抬进了客厅。谢拉菲玛·亚历山德罗夫娜立在棺旁，呆呆望着她死了的孩子。谢尔盖·莫德斯特维奇走到妻子身边，用冷而空的话安慰她，想把她从棺前引开。谢拉菲玛·亚历山德罗夫娜笑了。
+
+「去吧，」她轻轻说。「列列奇卡在玩呢。她这就起来。」
+
+「西玛，亲爱的，别激动，」谢尔盖·莫德斯特维奇低声说。「你必须认命。」
+
+「她这就起来，」谢拉菲玛·亚历山德罗夫娜固执地说，眼睛钉着死去的小姑娘。
+
+谢尔盖·莫德斯特ovich谨慎地四下看看：他怕失体面，也怕可笑。
+
+「西玛，别激动，」他重复。「这得是奇迹，而十九世纪是没有奇迹的。」
+
+话一出口，谢尔盖·莫德斯特维奇便觉出这话同眼前的事全不相干。他又窘又恼。
+
+他挽住妻子的胳膊，小心地把她从棺前引开。她没有抗拒。
+
+她的脸看似平静，眼睛是干的。她走进育儿室，开始绕屋走，往列列奇卡从前藏身的那些地方看。她满屋走，不时弯腰看看桌子底下、床底下，一路快快活活地念叨：「我的小宝贝在哪儿？我的列列奇卡在哪儿？」
+
+绕完一圈，她又从头找起。费多西娅一动不动坐在角落里，一脸沮丧，惊惶地望着女主人；随后她忽然嚎啕大哭，大声哀号：
+
+「她藏啊藏啊，咱们的列列奇卡，咱们的小天使！」
+
+谢拉菲玛·亚历山德罗夫娜一颤，站住，困惑地看了费多西娅一眼，哭起来，悄悄离开了育儿室。
+
+### VIII / 八
+===Original===
+
+Sergei Modestovich hurried the funeral. He saw that Serafima Alexandrovna was terribly shocked by her sudden misfortune, and as he feared for her reason he thought she would more readily be diverted and consoled when Lelechka was buried.
+Next morning Serafima Alexandrovna dressed with particular care﻿—for Lelechka. When she entered the parlour there were several people between her and Lelechka. The priest and deacon paced up and down the room; clouds of blue smoke drifted in the air, and there was a smell of incense. There was an oppressive feeling of heaviness in Serafima Alexandrovna’s head as she approached Lelechka. Lelechka lay there still and pale, and smiled pathetically. Serafima Alexandrovna laid her cheek upon the edge of Lelechka’s coffin, and whispered: “*Tiu-tiu*, little one!”
+The little one did not reply. Then there was some kind of stir and confusion around Serafima Alexandrovna; strange, unnecessary faces bent over her, someone held her﻿—and Lelechka was carried away somewhere.
+Serafima Alexandrovna stood up erect, sighed in a lost way, smiled, and called loudly: “Lelechka!”
+Lelechka was being carried out. The mother threw herself after the coffin with despairing sobs, but she was held back. She sprang behind the door, through which Lelechka had passed, sat down there on the floor, and as she looked through the crevice, she cried out: “Lelechka, *tiu-tiu*!”
+Then she put her head out from behind the door, and began to laugh.
+Lelechka was quickly carried away from her mother, and those who carried her seemed to run rather than to walk.
+
+===Chinese===
+
+谢尔盖·莫德斯特ovich催办了丧事。他看出谢拉菲玛·亚历山德罗夫娜叫这飞来的横祸震得不轻，担心她的理智，想列列奇卡下葬之后，她会更容易分心、更容易得安慰。
+
+第二天早晨，谢拉菲玛·亚历山德罗夫娜打扮得格外经心——为列列奇卡。她走进客厅时，她与列列奇卡之间隔着好几个人。司铎和辅祭在屋里踱来踱去；蓝烟一团团浮在空气里，有香炉的气味。走近列列奇卡时，谢拉菲玛·亚历山德罗夫娜的头里有一种沉重的压逼感。列列奇卡静静躺在那儿，脸色苍白，凄凄地微笑。谢拉菲玛·亚历山德罗夫娜把脸颊贴上棺沿，低语：「*蒂乌-蒂乌*，小宝贝！」
+
+小宝贝没有回答。随后谢拉菲玛·亚历山德罗夫娜身边起了一阵骚动和慌乱；陌生的、多余的脸朝她俯下来，有人扶着她——列列奇卡被抬到什么地方去了。
+
+谢拉菲玛·亚历山德罗夫娜直起身，茫然地叹口气，微笑着，大声喊：「列列奇卡！」
+
+列列奇卡正被抬出去。母亲扑向棺木，绝望地抽咽，可人们拉住了她。她窜到列列奇卡经过的那扇门后，坐在地上，顺着门缝望着，喊：「列列奇卡，*蒂乌-蒂乌*！」
+
+随后她从门后探出头，笑起来。
+
+人们快步把列列奇卡从她母亲那里抬走，抬棺的人与其说在走，不如说在跑。
+
+## The Smile / 微笑
+===Original===
+
+
+
+===Chinese===
+
+微笑
+
+### I / 一
+
+### I /
+
+### I / 
+===Original===
+
+Some fifteen boys and girls and several young men and women had gathered in the garden belonging to the Semiboyarinov cottage to celebrate the birthday of one of the sons of the house, Lesha by name, a student of the second class. Lesha’s birthday was made indeed an occasion for bringing eligible young men to the house for his grown sisters’ sake.
+All were merry and smiling﻿—the older members of the party as well as the young boys and girls, who ran up and down the yellow sand of the well-kept footpaths; a pale, unimpressive boy, who was sitting alone on a bench under a lilac bush and looking silently at the other boys, was also smiling. His loneliness, his silence, and his well-worn though clean clothes, all pointed to his poverty and to his embarrassment in the company of these lively, well-dressed children. His face was timid and thin, his chest sunken, and his lean hands lay so meekly that it aroused one’s pity to look at him. Still, he smiled; but even his smile seemed pitiful; it was as though it depressed him to watch the games and the happiness of other children, or as though he were afraid to annoy others by his sad looks and his poor dress.
+He was called Grisha Igumnov. His father had died not long ago; Grisha’s mother occasionally sent her son to her rich relatives with whom he always felt depressed and uneasy.
+“Why do you sit alone? Get up and run about!” said the blue-eyed Lydochka Semiboyarinov as she passed him.
+Grisha did not dare to disobey; his heart beat violently, his face became covered with small beads of perspiration. He approached the happy, red-cheeked boys timidly. They looked at him unfriendlily as at a stranger, and Grisha himself felt at once that he was not like them: he could not speak so boldly and so loudly; and he had neither such yellow boots, nor such a round little cap with a woolly red visor turned jauntily upwards as the boy nearest to him had.
+The boys continued to talk among themselves as though there were no Grisha. Grisha stood near them in an uneasy pose; his thin shoulders stooped somewhat, his slender fingers held fast to his narrow girdle, and he smiled timidly. He did not know what to do, and in his confusion did not hear what the lively boys were saying. They finished their conversation and scattered suddenly.
+
+===Chinese===
+
+十几个男孩女孩，加上几个青年男女，聚在谢米博亚里诺夫家（Semiboyarinov）别墅的花园里，庆祝这家一个儿子的生日——那孩子叫廖沙（Lesha），二年级中学生。廖沙的生日，其实也是给他成年的姐妹们引见合适青年男子的一个由头。
+人人都快活、都笑着——年长的如此，孩子们也如此，在收拾得干干净净的小径的黄沙上跑来跑去；一个脸色苍白、不起眼的男孩，独自坐在丁香丛下一条长椅上，默默地看别的孩子，也在笑。他的孤单，他的沉默，他那身旧得发亮却干净的衣裳，都指明他的穷，指明他在这一群鲜衣怒马的孩子中间的窘迫。他的脸怯而生薄，胸口凹陷，瘦瘦的两只手安安分分地放着，看一眼就叫人可怜。可他还是在笑；可连他的笑也显得可怜；仿佛看着别的孩子的游戏和幸福，叫他心里发沉，又仿佛他怕自己愁苦的脸和寒酸的衣裳惹人不痛快。
+他叫格里沙·伊古姆诺夫（Grisha Igumnov）。父亲不久前去世了；母亲偶尔打发儿子到有钱的亲戚家去，而在那些人家里，他总是又压抑又不安。
+「干吗一个人坐着？起来跑跑呀！」蓝眼睛的莉多奇卡·谢米博亚里诺娃（Lydochka）走过他身边时说。
+格里沙不敢不听；他的心咚咚直跳，脸上沁出一层细汗。他怯生生地走向那伙快活的、红脸蛋的男孩。他们不友好地看他，像看一个生人；格里沙自己也立刻觉出他同他们不一样：他不能那样大胆、那样响亮地说话；他既没有那样的黄靴子，也没有旁边那男孩那样的小圆帽——红毛呢帽檐神气地翘着。
+男孩们只管自己说话，仿佛没有格里沙这个人。格里沙别别扭扭地站在他们近旁；瘦肩膀微微佝偻着，细手指紧紧攥住窄腰带，怯怯地笑。他不知做什么好，一慌，连那些活泼孩子说的话也没听清。他们谈完了，忽然一哄而散。
+
+===Original===
+
+Grisha, his timid, guilty smile still on his face, walked back uneasily on the sandy path and sat down once more on the bench. He was ashamed because he had walked up to the boys, yet had not spoken to anyone, and because nothing had come of it. As he sat down he looked timidly round him﻿—no one paid him the slightest attention, and no one laughed at him. Grisha grew calm.
+Just then two little girls, their arms round each other, passed him. Under their fixed stare Grisha shrank, grew red, and smiled guiltily.
+When the little girls had passed by the youngest of them, with fair hair, asked loudly: “Who’s this ugly duckling?”
+The elder girl, who was red-cheeked and black-browed, laughed and answered: “I don’t know. We had better ask Lydochka. It’s most likely a poor relation.”
+“What an absurd boy,” said the little blonde. “He spreads his ears out, and sits there and smiles.”
+They disappeared behind the bushes at the turn of the path, and Grisha no longer heard their voices. He felt hurt, and when he thought that he might have to sit there a long time, until his mother should come for him, he was sick at heart.
+A big-eyed, slender student with a stubborn crest of hair sticking up from his high forehead noticed that Grisha was sitting alone there like an orphan, and he wished to be kind to him, and to make him feel more at his ease; so he sat down near him.
+“What’s your name?” he asked.
+Grisha told him quietly.
+“And my name is Mitya,” said the student. “Are you here alone, or with anyone?”
+“With mother,” whispered Grisha.
+“Why do you sit here all by yourself?” asked Mitya.
+Grisha stirred nervously, and did not know what to say.
+“Why don’t you play?”
+“I don’t want to.”
+Mitya did not hear him so he asked: “What did you say?”
+“I don’t feel like it,” said Grisha somewhat more loudly.
+The student, astonished, continued: “Why don’t you feel like it?”
+Grisha again did not know what to say; he smiled in a lost way. Mitya was looking at him attentively. Glances of strangers always embarrassed Grisha; it was as though he feared that they might find something absurd in his appearance.
+Mitya was silent for a while, as he thought of something else that he might ask.
+“What do you collect?” he asked. “You’ve got a collection of something, haven’t you? We all collect: I﻿—stamps, Katya Pokrivalova﻿—shells, Lesha﻿—butterflies. What do you collect?”
+
+===Chinese===
+
+格里沙脸上还挂着那怯生生的、赔着小心的笑，不安地顺着沙径走回去，又坐回长椅上。他臊得慌：走到男孩们跟前，却谁也没搭上话，什么也没落着。坐下时他怯怯地四下一望——谁也没拿正眼看他，也没人笑他。格里沙定下心来。
+正这时，两个小姑娘互相摟着，从他面前走过。她们定定地盯着他看，格里沙缩了缩，红了脸，赔着笑。
+小姑娘们走过去后，小的那个金发的大声问：「这只丑小鸭是谁呀？」
+大的那个红脸蛋黑眉毛的笑了，答：「不知道。问莉多奇卡去。八成是个穷亲戚。」
+「多可笑的男孩，」小金发说。「支棱着耳朵，坐在那儿笑。」
+她们在拐弯处隐进灌木后头，格里沙听不见她们的声音了。他觉得委屈；一想到没准得在那儿一直坐到母亲来接，他心里就发苦。
+一个大眼睛的、细挑个子的学生——高高的额头上翘着一绺倔强的头发——看见格里沙像个孤儿似的独自坐在那里，想对他好一点，叫他自在些，便挨着他坐下。
+「你叫什么名字？」他问。
+格里沙轻轻告诉了他。
+「我叫米佳（Mitya），」学生说。「你一个人来的，还是同谁一起？」
+「同妈妈，」格里沙悄声说。
+「干吗一个人坐在这儿？」米佳问。
+格里沙紧张地动了动，不知说什么好。
+「怎么不去玩？」
+「不想玩。」
+米佳没听清，又问：「你说什么？」
+「不想玩，」格里沙声音略大了些。
+学生很诧异，接着问：「怎么不想玩呢？」
+格里沙又不知道说什么好了；他茫然地笑着。米佳细细打量他。生人的目光总叫格里沙发窘；他仿佛怕人家从他身上找出什么可笑的东西来。
+米佳静了一会儿，想着再找点什么问。
+「你收藏什么？」他问。「你总收藏点什么吧？我们都收藏：我——邮票，卡佳·波克里瓦洛娃（Katya Pokrivalova）——贝壳，廖沙——蝴蝶。你收藏什么？」
+
+===Original===
+
+“Nothing,” said Grisha, flushing.
+“Well, well,” said Mitya with artless astonishment. “So you collect nothing! That’s very curious.”
+Grisha felt ashamed that he was not collecting anything, and that he had disclosed the fact.
+“I, too, must collect something!” he thought to himself, but he could not decide to say this aloud.
+Mitya sat a little longer, then left him. Grisha felt a relief. But a new ordeal was in store for him.
+The nurse engaged by the Semiboyarinovs for their youngest son was strolling along the garden paths with the one-year-old child in her arms. She wished to rest, and chose the same bench upon which Grisha was sitting. He again felt uneasy. He looked straight before him, and could not even decide to move away from the nurse to the other end of the bench.
+The infant’s attention soon became drawn to Grisha’s protruding ears, and he leant forward towards one of them. The nurse, a robust, red-cheeked woman, concluded that Grisha would not mind. She brought her charge nearer to Grisha, and the pink infant caught Grisha’s ear with his fat little hand. Grisha was paralysed with confusion, but could not decide to protest. The child, laughing loudly and merrily, now let go Grisha’s ear, now caught hold of it again. The red-cheeked nurse, who enjoyed the game not less than the infant, kept on repeating: “Let’s go for him! Let’s give it to him!”
+One of the boys saw the scene, and told the other boys that little Georgik was obstreperous with the quiet boy who was sitting so long on the bench. The children gathered round Georgik and Grisha, and laughed noisily. Grisha tried to show that he didn’t mind, that he felt no pain, and that he also enjoyed the fun. But it grew harder and harder for him to smile, and he had a very strong desire to cry. He knew that he ought not to cry, that it was a disgrace, and he restrained himself with an effort.
+Happily he was soon delivered. The blue-eyed Lydochka, upon hearing the children’s boisterous laughter, went to see what had happened. She reproached the nurse: “Aren’t you ashamed to go on like this?”
+She herself had difficulty to keep from laughing at Grisha’s pitiful, confused face. But she restrained herself, and upheld her dignity as a grown young woman before the nurse and the children.
+The nurse rose and said, laughing: “Georginka did it quite gently. The boy himself didn’t say that it hurt him.”
+
+===Chinese===
+
+「什么也不收藏，」格里沙红着脸说。
+「嗬，嗬，」米佳天真地惊讶道。「你什么也不收藏！这倒新鲜。」
+格里沙为自己什么也不收藏、又把这说了出来而害臊。
+「我也得收藏点什么！」他心里想，可下不了决心说出口。
+米佳又坐了一会儿，走了。格里沙松了口气。可一场新的磨难正等着他。
+谢米博亚里诺夫家为小儿子雇的保姆，抱着那一周岁的小孩在园中小径上遛。她想歇一歇，偏偏挑中了格里沙坐的那条长椅。他又不安起来。他眼睛直直望着前面，连挪到长椅另一头去都不敢。
+婴儿的注意很快被格里沙支棱的耳朵吸引了，朝其中一只探过身去。保姆是个健壮的红脸女人，认定格里沙不会见怪，便把怀里的宝贝凑近格里沙；那粉团似的小孩伸出胖乎乎的小手，一把抓住了格里沙的耳朵。格里沙窘得僵住了，却下不了决心抗议。那孩子响亮快活地笑着，一会儿放开格里沙的耳朵，一会儿又抓住。红脸保姆玩得兴致不亚于婴儿，一迭声重复：「揍他！给他一下子！」
+一个男孩看见了这一幕，告诉别的男孩，说小乔治克（Georgik）欺负那个老坐在长椅上的闷孩子。孩子们围住乔治克和格里沙，哄笑起来。格里沙竭力装出不在乎的样子，装出不疼、也觉得好玩的样子。可他的笑越来越难挂住了，他有一股强烈的想哭的欲。他知道不能哭，哭是丢脸的，便拼命忍住。
+幸好他很快得了解救。蓝眼睛的莉多奇卡听见孩子们闹，过来看出了什么事。她责备保姆：「你害不害臊，这样闹下去！」
+她自己望着格里沙那可怜的窘脸，也差一点笑出来。可她忍住了，在保姆和孩子们面前端起大姑娘的架子。
+保姆站起来，笑着说：「乔治卡轻轻地揪的。这孩子自己也没说疼。」
+
+===Original===
+
+“You mustn’t do such things,” said Lydochka sternly.
+Georgik, unhappy because they had taken him away from Grisha, raised a cry. Lydochka took him in her arms and carried him away to quiet him. The nurse followed her. But the boys and the girls remained. They thronged round Grisha and eyed him unceremoniously.
+“Perhaps he’s got stuck-on ears,” suggested one of the boys, “that’s why he doesn’t feel any pain.”
+“I rather think you like to be held by your ears,” said another.
+“Tell us,” said the little girl with the large blue eyes, “which ear does your mother catch hold of most?”
+“His ears have been stretched out to order in a workshop,” cried a merry youngster, and laughed loudly at his own joke.
+“No,” another corrected him, “he was born like that. When he was very small he was led not by his hand but by his ear.”
+Grisha looked at his tormentors like a small beast at bay, with a fixed smile on his face, when, suddenly, wholly unexpectedly to the cheerful company, he burst into tears. Many small drops fell on his jacket. The children grew quiet at once. They became uneasy. They exchanged embarrassed glances, and looked silently at Grisha as he wiped the tears from his face with his thin hands; he appeared to be ashamed of his tears.
+“Why should he be offended?” said the beautiful, flaxen-haired Katya angrily. “Who’s done him any harm? The ugly duckling!”
+“He’s not an ugly duckling. You’re an ugly duckling yourself,” intervened Mitya.
+“I can’t stand rude people,” said Katya, growing red with vexation.
+A little, brown-faced girl in a red dress looked long at Grisha, and knitted her brows as in reflection. Then she scanned the other children with her perplexed eyes, and asked quietly:
+“Why then did he smile?”
+
+===Chinese===
+
+「不许再这样，」莉多奇卡厉声说。
+乔治克叫人从格里沙身边抱走，不乐意了，哭起来。莉多奇卡把他抱进怀里，抱走去哄。保姆跟着走了。可男孩们女孩们还围着。他们簇在格里沙四周，毫无顾忌地打量他。
+「说不定他耳朵是粘上去的，」一个男孩猜，「所以不觉得疼。」
+「我看你是喜欢叫人拎耳朵，」另一个说。
+「你说说，」那个大蓝眼睛的小姑娘说，「你妈妈最常揪你哪只耳朵？」
+「他那耳朵是作坊里定做拉伸出来的，」一个爱闹的小家伙喊，为自己的笑话大笑起来。
+「不对，」另一个纠正他，「他生来就这样。他小时候，大人不牵他手，牵他耳朵。」
+格里沙像一头被围住的小兽，望着折腾他的人们，脸上挂着一动不动的笑；忽然，全然出乎这一伙快活人意料，他放声哭了。泪珠一滴滴落在他的上衣上。孩子们立刻静了。他们不自在了，尴尬地交换眼色，默默地看格里沙用瘦手抹脸上的泪；他像是在为自己的眼泪害臊。
+「他生什么气？」美丽的亚麻色头发的卡佳气恼地说。「谁招他了？丑小鸭！」
+「他不是丑小鸭。你自己才是丑小鸭，」米佳插进来。
+「我最受不了没礼貌的人，」卡佳恼红了脸说。
+一个红裙子的小棕脸姑娘久久望着格里沙，皱着眉，像在思索。随后她用困惑的眼睛扫了扫别的孩子，轻轻地问：
+「那他刚才为什么笑呢？」
+
+### II / 二
+
+### II / 
+===Original===
+
+It was not often that Grisha’s wardrobe received important additions. His mother could not afford it; hence, every item gave Grisha great joy. The autumn cold came, and Grisha’s mother bought an overcoat, a hat and mittens. The mittens pleased Grisha more than anything else.
+On the holiday, after Mass, he put on his new things and went out to play. He loved to walk about in the streets, and he used to go out alone; his mother had no time to go out with him. She looked proudly out of the window as Grisha walked gravely by. She recalled at that moment her well-to-do relatives who had promised her so much, and had done so little, and she thought: “Well, I’ve managed it without them, thank God!”
+It was a cold, clear day; the sun did not shine with its full brightness; the waters of the canals in the city were covered with their first thin ice. Grisha walked the streets, rejoicing in this brisk cold, in his new clothes, and with his naive fancies; he always loved to dream when he was alone, and he dreamt always of great deeds, of fame, of a bright, happy life in a rich house, indeed of everything that was unlike the sad reality.
+As Grisha stood on the bank of the canal and looked through the iron railings at the thin ice that floated on the surface, he was approached by a street urchin in threadbare attire, and with hands red from the cold. He entered into conversation with Grisha. Grisha was not afraid of him, and even pitied him because of his benumbed hands. His new acquaintance informed him that he was called Mishka, but that his family name was Babushkin, because he and his mother lived with his babushka.6
+“But then what is your mother’s family name?”
+“My mother’s name?” repeated Mishka, smiling. “She’s called Matushkin, because my babushka is no babushka to her, but is her *matushka.*”7
+“That’s strange,” said Grisha with astonishment. “My mother and I have one family name; we are called the Igumnovs.”
+“That’s because,” explained Mishka with animation, “your grandfather was an *igumen*.”8
+“No,” said Grisha, “my grandfather was a colonel.”
+“All the same it’s likely that his father, or someone else was an *igumen*, and so you have all become the Igumnovs.”
+Grisha did not know who his great-grandfather was, so he said nothing, Mishka kept on eyeing his mittens.
+“You have handsome mittens,” he said.
+“New ones,” Grisha explained, with a joyous smile.
+
+===Chinese===
+
+格里沙的衣箱难得添上一件像样的东西。母亲添不起；因此每一样都给格里沙天大的欢喜。秋凉来了，母亲给格里沙买了一件大衣、一顶帽子、一副连指手套。手套最叫格里沙欢喜。
+节日那天，望过弥撒，他穿上新东西出去玩。他爱在街上溜达，向来是一个人出去；母亲没有工夫陪他。格里沙一本正经地从窗前走过时，她骄傲地从窗口望着。那一刻她想起那些答应了她许多、却做得极少的有钱亲戚，心想：「瞧，没有他们我也对付过来了，谢天谢地！」
+那天又冷又晴；太阳不十分亮；城里的运河罩上了头一层薄冰。格里沙在街上走，为这干冷的天气欢喜，为新衣裳欢喜，也为他那天真的幻想欢喜；他独自一人时总爱做梦，梦的永远是大事业、名声、富宅子里光明幸福的生活——总之，一切不像这愁苦现实的东西。
+格里沙正立在运河岸边，隔着铁栏杆看水面上漂的薄冰，一个街头野孩子凑了过来，衣裳破烂，两手冻得通红。他同格里沙攀谈。格里沙不怕他，还因为那双冻僵的手可怜他。新相识告诉他，他叫米什卡（Mishka），姓巴布什金（Babushkin），因为他同妈妈住在奶奶（babushka）家。6
+「那你妈妈姓什么？」
+「我妈妈？」米什卡笑着重复。「她叫马图什金娜，因为奶奶对她可不是奶奶，是她的妈妈（matushka）。」7
+「真怪，」格里沙吃惊地说。「我同妈妈是一个姓；我们都姓伊古姆诺夫。」
+「这是因为，」米什卡起劲地解释，「你爷爷当过修道院院长（igumen）。」8
+「不对，」格里沙说，「我爷爷是上校。」
+「反正多半是他的爸爸，或是别的什么人当过修道院院长，你们才都成了伊古姆诺夫家。」
+格里沙不知道自己的曾祖父是谁，就没言语。米什卡一直盯着他的手套看。
+「你这手套真俊，」他说。
+「新的，」格里沙喜滋滋地笑着解释。
+
+===Original===
+
+“It’s the first time I’ve put them on; d’you see, here is a little string drawn through!”
+“Well, you’re a lucky one! And are they quite warm?”
+“Rather!”
+“I have also mittens at home, but I haven’t put them on because I don’t like them. They are yellow, and I don’t like yellow ones. Let me put yours on, and I’ll run along and show them to my babushka, and ask her to get me a pair like them.”
+Mishka looked at Grisha pleadingly, and his eyes sparkled enviously.
+“You won’t keep me waiting long?” asked Grisha.
+“No, I live quite near here, just round the corner. Don’t be afraid! Upon my word, in a minute!”
+Grisha trustfully took off his mittens and gave them to Mishka.
+“I’ll be back in a minute, wait here, don’t go away,” exclaimed Mishka, as he ran off with Grisha’s mittens. He disappeared round the corner, and Grisha was left waiting. He did not imagine that Mishka would fool him; he thought that he would simply run home, show his mittens, and return with them. He stood there long and waited, and Mishka did not even dream of returning.
+The short autumn day was already darkening; Grisha’s mother, restless because of her boy’s long absence, went out to look for him. Grisha at last understood that Mishka would not return. The poor boy turned sadly toward home and he met his mother.
+“Grisha, what have you done with yourself?” she asked, angry and glad at finding her son.
+Grisha did not reply. He seemed embarrassed as he rubbed his hands, red with cold. His mother then noticed that he did not wear his mittens.
+“Where are your mittens?” she asked angrily, as she searched his overcoat pockets.
+Grisha smiled and said: “I lent them to a boy for a short time, and he didn’t bring them back.”
+
+===Chinese===
+
+「头一回戴；你瞧，这儿还穿着一根小绳！」
+「嗬，你真走运！暖和吗？」
+「那还用说！」
+「我家也有手套，可我没戴，因为我不喜欢。黄的，我不喜欢黄的。借我戴戴，我跑去给奶奶看看，叫她也给我弄这么一副。」
+米什卡眼巴巴地望着格里沙，眼里羡慕地放光。
+「你可别叫我久等？」格里沙问。
+「不，我家就在这儿附近，拐过弯就是。别怕！真的，马上就回！」
+格里沙信了，脱下手套给米什卡。
+「马上就回，你在这儿等着，别走开，」米什卡一边喊，一边带着手套跑了。他拐过弯不见了，格里沙留在那儿等。他没想米什卡会耍他；他想他不过跑回家，把手套给他们看看，就戴回来。他站了许久许久地等，米什卡压根儿没打算回来。
+短短的秋日已经黑了；母亲见儿子久久不归，心里不安，出来找他。格里沙到底明白米什卡不会回来了。可怜的男孩怏怏地转身回家，迎面遇见了母亲。
+「格里沙，你野到哪儿去了？」她又气又喜地问。
+格里沙不答。他握着冻红的手，一脸的窘。母亲随即发觉他手上没戴手套。
+「手套呢？」她一面翻他大衣口袋，一面气冲冲地问。
+格里沙笑着说：「借给一个男孩戴一会儿，他没送回来。」
+
+### III / 三
+
+### III / 
+===Original===
+
+Years passed after years. The bold and pushing children who once had gathered on Lesha Semiboyarinov’s birthday became bold and pushing men and women, and the urchin who had fooled Grisha, it goes without saying, found his way in life﻿—while Grisha, of course, became a failure. As in his childhood, he went on dreaming, and in his dreams he conquered his kingdom; but in real life he could not protect himself from any enterprising person who pushed him unceremoniously out of his way. His relations with women were equally unsuccessful, and his fainthearted attentions were not once rewarded by a responsive feeling. He had no friends. His mother alone loved him.
+Igumnov rejoiced when he found a position at a small salary, because his mother could live calmly now without worrying about a crust of bread. But his happiness was of short duration; soon his mother died. Grisha fell into depression, lost his spirits. Life seemed to him to be aimless. Apathy took hold of him; he had no interest in his work. He lost his place, and was soon in great need.
+Igumnov finally pawned his last possession, his mother’s ring; as he walked out of the place he smiled﻿—and his smile kept him from bursting into tears of self-pity.
+He had to see various people and to ask them for work. But Igumnov was not good at this. He was backward and quiet, and he experienced a helpless confusion that prevented him from persisting in his dealings with men. While yet on the stairway of a man’s house a fear would seize him, his heart would beat painfully, his legs would grow heavy, and his hand would stretch toward the bell irresolutely.
+During one of his most depressing and hungry days Igumnov sat in the sumptuous private office of Aleksei Stepanovich Semiboyarinov, the father of the same Lesha whose birthday party remained memorable to him. Igumnov had already sent a letter to Aleksei Stepanovich: after all it was much easier to ask on paper than by word of mouth. And now he came for his answer.
+From the restless, solicitous manner of Semiboyarinov, a small, dry, old man, with closely-cut, silver-grey hair, he guessed that he would have a refusal. This made him feel wretched, but he could not help smiling an artless pleasant smile, as though he wished to show that it did not matter in the least, that he really did not count on anything. The smile evidently irritated Semiboyarinov.
+
+===Chinese===
+
+一年年过去。当年聚在廖沙·谢米博亚里诺夫生日会上的那些又胆大又霸道的孩子们，长成了又胆大又霸道的男女；耍了格里沙的那个野孩子，不用说，在生活中闯出了路——格里沙呢，自然是落魄了。同小时候一样，他还在做梦，梦里他征服了他的王国；可现实生活里，随便哪个野心家不客气地把他挤到一旁，他都招架不住。他同女人的关系同样不顺，他怯生生的殷勤，一次也没有换来回应的情意。他没有朋友。只有母亲爱他。
+伊古姆诺夫找到了一个薪水微薄的位子，很欢喜，因为母亲从此可以安心，不必为一口面包发愁。可他的好景不长；不久母亲死了。格里沙消沉下去，没了精气神。生活在他眼里没了目的。一种麻木攫住了他；他对工作没了兴致。他丢了差事，很快陷入穷困。
+伊古姆诺夫末了当掉了他最后的一样东西——母亲的戒指；走出当铺时他微笑着——那笑拦住了他，没叫他涌出一场自怜的泪。
+他得见各样的人，向他们求事。可这他不内行。他木讷、寡言，一到人跟前就一阵无依无靠的慌乱，叫他没法把事情坚持到底。还没上人家的楼梯，一阵恐惧就攫住他，心痛苦地跳，两腿发沉，手朝门铃伸过去，又缩回来。
+在他顶消沉、顶饥饿的一天，伊古姆诺夫坐在阿列克谢·斯捷潘诺维奇·谢米博亚里诺夫（Aleksei Stepanovich Semiboyarinov）华丽的私室里——正是那家廖沙的父亲，廖沙的生日会他至今记得。伊古姆诺夫先给阿列克谢·斯捷潘诺维奇去过一封信：毕竟纸面上求人，比嘴上容易得多。他如今是来听回音的。
+谢米博亚里诺夫是个干瘦的小老头，剪得短短的银灰头发；从他不安的、关切的样子，伊古姆诺夫猜到要吃闭门羹。这叫他心里发苦，可他还是挂出一个天真的、讨好的笑，仿佛想表明：这毫无关系，他本来就没抱什么指望。这笑显然惹恼了谢米博亚里诺夫。
+
+===Original===
+
+“I’ve got your letter, my dear fellow,” said he at last in his dry, deliberate voice. “But there’s nothing that I can see just now.”
+“Nothing?” mumbled Igumnov, growing red.
+“Absolutely nothing, my dear fellow. Every place is taken. And I don’t see anything in prospect for the near future. Perhaps something might be done for you at New Year.”
+“I’ll be glad of a chance even then,” said Igumnov, smiling in such a way as to suggest that a mere eight months was of no account to him.
+“Yes, I’ll be very glad to do something then. If it depended upon me you’d get your place today. I’d like very much to be of use to you, my good man.”
+“Thank you,” said Igumnov.
+“But tell me,” asked Semiboyarinov sympathetically, “why did you leave your old place?”
+“They found no use for me,” answered Igumnov, confused.
+“No use for you? Well, I hope we’ll find some use for you. Let me have your address, my good fellow.”
+Semiboyarinov began to rummage on his table for a piece of paper. Igumnov just then caught sight of his own letter under a marble paperweight.
+“My address is in the letter,” he said.
+“So it is!” said his host briskly. “I’ll make a note of it.”
+“I have the habit,” observed Igumnov, rising from his place, “always to write my address at the beginning of a letter.”
+“A European habit,” commended his host.
+Igumnov took his leave and went out smiling, proud of his European habits, which, however, did not prevent him from feeling hungry. He was almost glad that the unpleasant conversation was at an end. He recalled all the polite words, and especially those that contained the promise; foolish hopes awakened in him. But a few minutes later, as he was walking in the street, he realized that the promise would come to nothing. Besides, it was made for the future, and he had need of food now, and he must go to his lodgings with a heavy heart﻿—what would his landlady say? What could he say to her?
+Igumnov began to walk more slowly, then he turned in the opposite direction. Lost in gloom, he walked on, pale and hungry, through the noisy streets of the capital, past busy satiated people. His smile vanished. The look of dark despair gave a certain significance to his usually little expressive features.
+He was now close to the Niva. The huge dome of the Isakiyevski Cathedral glowed golden in the wide expanse of blue sky.
+
+===Chinese===
+
+「你的信我收到了，老弟，」他末了用干巴巴、字斟句酌的嗓音说。「可眼下我看不出有什么。」
+「没有什么？」伊古姆诺夫喃喃地红了脸。
+「完全没有，老弟。位子都满着。近期也看不出有什么指望。兴许新年前后能给你想点办法。」
+「到那时我也乐意等，」伊古姆诺夫说，笑得叫人觉得，区区八个月在他不算一回事。
+「是，到那时我很乐意帮你一把。这事要是依我，你今天就上位子。我很想帮上你的忙，老弟。」
+「谢谢您，」伊古姆诺夫说。
+「不过你倒说说，」谢米博亚里诺夫关切地问，「你怎么丢了从前的差事？」
+「人家用不着我了，」伊古姆诺夫窘着答。
+「用不着你？嗯，希望我们用得着你。把你的地址留下，老弟。」
+谢米博亚里诺夫开始在桌上翻纸。伊古姆诺夫恰好一眼瞥见，自己那封信就压在大理石镇纸底下。
+「地址在信上写着呢，」他说。
+「可不是！」主人爽快地说。「我记下了。」
+「我有个习惯，」伊古姆诺夫从座位上起身，说，「写信总把地址写在信头上。」
+「欧洲式的习惯，」主人夸道。
+伊古姆诺夫笑着告辞出来，为自己这欧洲式的习惯得意——可这习惯拦不住他肚子饿。那场不痛快的谈话总算完了，他几乎有些高兴。他把那些客气话回想了一遍，尤其是带许诺的那几句；愚蠢的希望在他心里醒了。可几分钟后，走在街上，他明白那许诺是一场空。再说，那许诺是给将来的，他眼下就要吃的；他得怀着沉重的心回住处——女房东会说什么呢？他对她说什么好呢？
+伊古姆诺夫越走越慢，随后掉头朝相反的方向去了。他失魂落魄地走着，苍白，饥饿，穿过首都喧闹的街，走过忙碌餍足的人群。他的笑不见了。阴沉绝望的神色，给他平日少有表情的脸添了一种分量。
+他如今走近了涅瓦河。伊萨基耶夫斯基大教堂巨大的穹顶，在广阔的蓝天里泛着金光。
+
+===Original===
+
+The large open squares and streets were enveloped in the gentle, scarcely perceptible, dust-like haze of the rays of the setting sun. The din of carriages was softened in these magnificent open spaces. Everything seemed strange and hostile to the hungry, helpless man. The beautiful, rich-coloured fruits behind the shop windows could not have been more inaccessible if they were under the watch of a strong guard.
+Children were playing merrily in the green square. Igumnov looked at them and smiled. Unpleasant memories of his own childhood tormented him with an intense pity for himself. He reflected that it was only left to him to die. The thought frightened him. And again he reflected: “Why shouldn’t I die? Wasn’t there a time when I did not exist? I shall have rest, eternal oblivion.”
+Fragments of wise strange thoughts came to him and soothed him.
+Igumnov was now on the embankment. He leant against the granite parapet and watched the restless waters of the river. A single move, he thought, and everything would be ended. But it was terrible to think of drowning, of struggling with one’s mouth full of water, of being strangled by these heavy, cold sweeps of water, of battling helplessly, and of at last sinking from sheer exhaustion to the bottom, there to be carried by the undercurrents, and at last to be cast out, a shapeless corpse, upon some coast of the sea.
+Igumnov shivered and moved away from the river. He suddenly espied not far away his former colleague Kurkov. Smartly dressed, cheerful and self-satisfied, Kurkov was walking slowly and swinging a thin cane with a fancy handle.
+“Ah, Grigory Petrovich!” he exclaimed, as though he were glad of the meeting. “Are you strolling, or are you on business?”
+“Yes, I’m strolling, that is on business,” said Igumnov.
+“I think we are going the same way?”
+They walked on together. Kurkov’s cheerful chatter only intensified Igumnov’s mood. Moving his shoulders nervously he addressed Kurkov with sudden resolution: “Nikolai Sergeyevich, do you happen to have a rouble on you?”
+“A rouble?” said Kurkov in astonishment. “Why do you want it?”
+Igumnov flushed, and began to explain in stammers. “You see, I﻿ ﻿… just one rouble is lacking.﻿ ﻿… I have to get something﻿ ﻿… something, you see.﻿ ﻿…”
+He breathed heavily in his agitation. He grew silent, and smiled a pitiful, fixed smile.
+
+===Chinese===
+
+开阔的广场和街道，笼在落日光线那温柔的、几乎看不见的、粉尘似的薄霭里。车马的喧声，在这些壮丽的开阔地里柔和下去。这又饿又无助的人觉得，样样都陌生，样样都与他为敌。橱窗后那些美丽的、色彩浓艳的水果，纵有重兵看守，也不过这样够不着。
+孩子们在绿广场上快活地玩。伊古姆诺夫望着他们，笑了。他自己童年的不快活的记忆，夹着对自己的痛惜，磨折着他。他想，摆在他面前的只有死了。这念头吓了他一跳。可他又想：「为什么不该死？我不是也有过不存在的时候吗？我将得到安息，永恒的遗忘。」
+智慧的古怪念头的断片飘到他心里，安抚着他。
+伊古姆诺夫走上河堤。他倚着花岗石栏，看河水不安地流。只消一动，他想，一切就完了。可一想到溺水的滋味——满口的水，挣扎，叫这一记记又重又冷的水头勒住喉咙，无望地扑腾，末了脱力沉底，叫潜流卷走，末了化作一具不成形的尸首，抛上海边的什么岸——就可怕。
+伊古姆诺夫一哆嗦，从河边走开。他忽然远远认出了从前的同事库尔科夫（Kurkov）。库尔科夫穿得漂漂亮亮，快活而自得，慢慢走着，摆一根花头手杖的细手杖。
+「啊，格里戈里·彼得罗维奇！」他喊，像为这次相逢高兴。「散步呢，还是有事？」
+「是，散步，也就是说，有事，」伊古姆诺夫说。
+「咱们好像顺路？」
+两人一道走。库尔科夫快活的絮叨只叫伊古姆诺夫的心境更沉。他肩膀紧张地动了动，忽然下了决心，对库尔科夫说：「尼古拉·谢尔盖耶维奇，您身上碰巧有一卢布吗？」
+「一卢布？」库尔科夫惊讶地说。「你要它做什么？」
+伊古姆诺夫红了脸，结结巴巴地解释：「是这样的，我……就差一卢布。……我得买点……买点什么，您知道。……」
+他激动得喘不上气。他不言语了，挂出一个可怜的、僵住的笑。
+
+===Original===
+
+“That means I shan’t get it back,” thought Kurkov.
+And now he spoke no longer in the same careless tone as before.
+“I’d like to, but I haven’t any spare cash, not a copeck. I had to borrow some yesterday myself.”
+“Well, if you haven’t it, you can’t help it,” mumbled Igumnov, and continued to smile. “I’ll simply have to get along without it.”
+His smile irritated Kurkov, perhaps because it was such a pitiful, helpless affair.
+“Why does he smile?” thought Kurkov in vexation. “Doesn’t he believe me? Well, I don’t care if he doesn’t﻿—I don’t own the Government exchequer.”
+“Why don’t you come in sometimes and see us?” he asked Igumnov in a careless, dry manner, as he looked elsewhere.
+“I am always meaning to. Of course I’ll come in,” answered Igumnov in a trembling voice. “What about today?”
+There rose before him a picture of the cosy dining-room of the Kurkovs, the hospitable hostess, the samovar on the table and the various tasty titbits.
+“Today?” asked Kurkov in the same careless, dry voice. “No, we shan’t be home today. But do step in some day before long. Well, I must turn up this lane. Goodbye!”
+And he made haste to cross the wooden walk of the embankment. Igumnov looked after him, and smiled. Slow, incoherent thoughts crept through his brain.
+As Kurkov disappeared up the lane Igumnov again approached the granite parapet, and, trembling in cold terror, began slowly and awkwardly to climb over it.
+There was no one near.
+
+===Chinese===
+
+「这就是说，有去无回，」库尔科夫想。
+他的话音立刻不再是先头那副满不在乎了。
+「我倒想借，可我一个闲钱也没有，一个戈比也没有。昨天我自己还张口借了呢。」
+「嗯，您没有，那也没法子，」伊古姆诺夫咕哝着，还在笑。「我就这么对付吧。」
+他的笑惹恼了库尔科夫，也许就因为这笑是这样一副可怜无助的相。
+「他笑什么？」库尔科夫恼火地想。「不信我？不信拉倒——国库又不是我开的。」
+「怎么不上我们家坐坐？」他心不在焉地望着别处，随口干巴巴地问伊古姆诺夫。
+「一直想去。当然要去，」伊古姆诺夫声音发颤地答。「今天去怎么样？」
+他眼前浮起库尔科夫家那间舒适的饭厅，好客的主妇，桌上的茶炊，各样可口的小吃。
+「今天？」库尔科夫还是那副随口的、干巴巴的腔调。「不，今天我们不在家。改天务必来一趟。好，我打这条巷子拐了。再见！」
+说罢他急急跨过河堤的木便道。伊古姆诺夫望着他的背影，微笑着。迟缓的、不连贯的念头爬过他的脑子。
+库尔科夫的背影在巷子里消失了，伊古姆诺夫又走回花岗石栏，冷冷地恐惧着，哆嗦着，开始慢慢地、笨拙地朝栏杆外爬。
+近旁一个人也没有。
+
+## The Hoop / 铁环
+===Original===
+
+
+
+===Chinese===
+
+铁环
+
+### I / 一
+===Original===
+
+A woman was taking her morning stroll in a lonely suburban street; a boy of four was with her. She was young and smart and she was smiling brightly; she was casting affectionate glances at her son, whose red cheeks beamed with happiness. The boy was bowling a hoop; a large, new, bright yellow hoop. He ran after his hoop awkwardly, laughed uproariously with joy, thrust forward his plump little legs, bare at the knee, and flourished his stick. He needn’t have raised his stick so high above his head﻿—but what of that?
+What happiness! He had never had a hoop before; how briskly it made him run!
+And nothing of this had existed for him before; everything was new to him﻿—the streets in early morning, the merry sun, and the distant din of the city. Everything was new to the boy﻿—and joyous and pure.
+
+===Chinese===
+
+一个女人在郊外一条僻静的街上晨游；身边跟着个四岁的男孩。她年轻、时髦，笑得明亮；恩爱地瞟着儿子，儿子红扑扑的脸上放光，全是幸福。男孩在滚铁环；一只又大又新的、鲜黄的铁环。他笨拙地追着铁环跑，欢畅地大笑，胖乎乎的小腿——膝盖以下是光着的——朝前蹬，小棍子挥得老高。小棍原本用不着举过头顶——可那又算什么！
+多幸福啊！他从来没有过铁环；它叫他跑得多欢！
+这一切，从前都不曾为他存在过；样样都是新的——清早的街，快活的太阳，远处城市的喧嚣。样样都是新的——又欢喜，又干净。
+
+### II / 二
+===Original===
+
+A shabbily dressed old man, with coarse hands stood at the street crossing. He pressed close to the wall to let the woman and the boy pass. The old man looked at the boy with dull eyes and smiled stupidly. Confused, sluggish thoughts struggled within his almost bald head.
+“A little gentleman!” said he to himself. “Quite a small fellow. And simply bursting with joy. Just look at him cutting his paces!”
+He could not quite understand it. Somehow it seemed strange to him.
+Here was a child﻿—a thing to be pulled about by the hair! Play is mischief. Children, as everyone knows, are mischief-makers.
+And there was the mother﻿—she uttered no reproach, she made no fuss, she did not scold. She was smart and bright. It was quite easy to see that they were used to warmth and comfort.
+On the other hand, when he, the old man, was a boy he lived a dog’s life! There was nothing particularly rosy in his life even now; though, to be sure, he was no longer thrashed and he had plenty to eat. He recalled his younger days﻿—their hunger, their cold, their drubbings. He had never had fun with a hoop, or other playthings of well-to-do folks. Thus passed all his life﻿—in poverty, in care, in misery. And he could recall nothing﻿—not a single joy.
+He smiled with his toothless mouth at the boy, and he envied him. He reflected:
+“What a silly sport!”
+But envy tormented him.
+He went to work﻿—to the factory where he had worked from childhood, where he had grown old. And all day he thought of the boy.
+It was a fixed, deep-rooted thought. He simply could not get the boy out of his mind. He saw him running, laughing, stamping his feet, bowling the hoop. What plump little legs he had, bared at the knee!﻿ ﻿…
+All day long, amid the din of the factory wheels, the boy with the hoop appeared to him. And at night he saw the boy in a dream.
+
+===Chinese===
+
+一个衣衫槛褛的老人，一双手粗粗拉拉，站在街口上。他紧贴着墙，让女人和男孩过去。老人用迟钝的眼睛看男孩，傻傻地笑。他那几乎光秃的脑袋里，迟缓粘滞的念头挣扎着。
+「一位小少爷！」他自言自语。「小小的一点儿个儿。简直叫欢喜涨破了。瞧他迈那步子！」
+他有点明白不过来。不知怎么，他觉得怪。
+这是一个孩子——一个该揪着头发拽的东西！玩耍就是淘气。孩子嘛，谁不知道，都是捣蛋鬼。
+可那位母亲呢——不骂一句，不咋呼一声，不训一句。她又俊又亮。一看就知道，他们是过惯了温暖舒服日子的。
+反过来呢，他，这老头儿，小时候过的是狗日子！如今的日子也说不上多红——不过说真的，倒是不挨打了，也有得吃了。他想起自己年轻的时候——饿，冷，挨揍。他从没拿铁环玩过，也没摸过有钱人家孩子的别的玩意儿。他这一辈子就这么过去了——穷，操劳，苦。他什么都想不起来——一件快活事也没有。
+他瘪着没牙的嘴朝男孩笑，眼馋他。他想：
+「多傻的玩意儿！」
+可眼馋煎熬着他。
+他上工去了——那家工厂，他从小做工、做到老的地方。一整天，他想的都是那男孩。
+那是一个钉死了的、扎了根的念头。他就是把那男孩从脑子里撵不出去。他看见他跑，笑，跺脚，滚铁环。他那小腿多胖啊，膝盖以下是光的！……
+一整天，工厂轮子的轰响里，那个滚铁环的男孩都在他眼前。夜里，他又在梦里看见那男孩。
+
+### III / 三
+===Original===
+
+Next morning his reveries again pursued the old man.
+The machines were clattering, the labour was monotonous, automatic. The hands were busy at their accustomed tasks; the toothless mouth was smiling at a diverting fancy. The air was thick with dust, and under the high ceiling strap after strap, with hissing sound, glided quickly from wheel to wheel, endless in number. The far corners were invisible for the dense escaping vapours. Men emerged here and there like phantoms, and the human voice was not heard for the incessant din of the machines.
+The old man’s fancy was at work﻿—he had become a little boy for the moment, his mother was a gentlewoman, and he had his hoop and his little stick; he was playing, driving the hoop with the little stick. He wore a white costume, his little legs were plump, bare at the knee.﻿ ﻿…
+The days passed; the work went on, the fancy persisted.
+
+===Chinese===
+
+第二天早上，老人的梦还在追着他。
+机器哐当哐当地响，活儿单调、机械。手照旧忙着惯常的活计；没牙的嘴朝一个逗趣的遐想笑着。空气里粉尘稠浓；高高的天花板底下，皮带一条接一条，嘶嘶地叫着，飞快地从一个轮子滑向另一个轮子，数也数不清。远处的角落叫腾腾的雾气吞得看不见。人影东一个西一个地现出来，像幽灵；机器不停的轰响里，人声一点也听不见。
+老人的遐想在忙——这一刻他变回了一个小男孩，他的母亲是位太太，他有他的铁环、他的小棍；他玩着，拿小棍赶铁环。他穿一身白衣裳，小腿胖胖的，膝盖以下是光的。……
+日子过去；活儿照旧，遐想不散。
+
+### IV / 四
+===Original===
+
+The old man was returning from work one evening when he saw the hoop of an old barrel lying in the street. It was a rough, dirty object. The old man trembled with happiness, and tears appeared in his dull eyes. A sudden, almost irresistible desire took possession of him.
+He glanced cautiously around him; then he bent down, picked up the hoop with trembling hands, and smiling shamefacedly, carried it home with him.
+No one noticed him, no one questioned him. Whose concern was it? A ragged old man was carrying an old, battered, useless hoop﻿—who cared?
+He carried it stealthily, afraid of ridicule. Why he picked it up and why he carried it, he himself could not tell. Still, it was like the boy’s hoop, and this was enough. There was no harm in it lying about.
+He could look at it; he could touch it. It would stimulate his reveries; the whistle and turmoil of the factory would grow fainter, the escaping vapours less dense.﻿ ﻿…
+For several days the hoop lay under the bed in the old man’s poor, cramped quarters. Sometimes he would take it from its place and look at it; the dirty, grey hoop soothed the old man, and the sight of it quickened his persistent thoughts about the happy little boy.
+
+===Chinese===
+
+一天傍晚，老人下工回来，看见街上躺着一只旧桶箍。一件又粗又脏的东西。老人欢喜得发抖，迟钝的眼睛里涌上了泪。一阵突发的、几乎按不住的欲望抓住了他。
+他小心地四下一望；随后弯下腰，哆哆嗦嗦的双手拾起桶箍，臊眉臊眼地笑着，抱回家去。
+谁也没看见他，谁也没问他。碍着谁了呢？一个破衣烂衫的老头子，抱着一只旧旧的、瘪瘪的、没用的桶箍——谁在乎呢？
+他偷偷地抱着，怕人笑话。他为什么拾它、为什么抱它，自己也说不上来。可它像那男孩的铁环，这就够了。搁着，又不碍事。
+他可以看它；可以摸它。它能喂他的遐想；工厂的哨音和轰响会远一些，腾腾的雾气会稀一些。……
+有几天，桶箍就躺在老人那间又穷又窄的屋子里的床底下。有时他把它从那里拿出来看看；那只脏兮兮的灰桶箍安抚着老人，一看见它，他心里那关于幸福的男孩的念头就又活起来。
+
+### V / 五
+===Original===
+
+It was a clear, warm morning, and the birds were chirping away in the consumptive urban trees somewhat more cheerfully than usual. The old man rose early, took his hoop, and walked a little distance out of town.
+He coughed as he made his way among the old trees and the thorny bushes in the woods. The trees, covered with their dry, blackish, bursting bark, seemed to him incomprehensibly and sternly silent. The odours were strange, the insects astonishing, the ferns of gigantic growth. There was neither dust nor din here, and the gentle, exquisite morning mist lay behind the trees. The old feet glided over the dry leaves and stumbled across the old gnarled roots.
+The old man broke off a dry limb and hung his hoop upon it.
+He came upon an opening, full of daylight and of calm. The dewdrops, countless and opalescent, gleamed upon the green blades of newly mown grass.
+Suddenly the old man let the hoop slide off the stick. He struck with the stick, and sent the hoop rolling across the green lawn. The old man laughed, brightened at once, and pursued the hoop like that little boy. He kicked up his feet and drove the hoop with his stick, which he flourished high over his head, just as that little boy did.
+It seemed to him that he was small, beloved, and happy. It seemed to him that he was being looked after by his mother, who was following close behind and smiling. Like a child on his first outing, he felt refreshed on the bright grass, and on the still mosses.
+His goat-like, dust-grey beard, that harmonized with his sallow face, trembled, while his cough mingled with his laughter, and raucous sounds came from his toothless mouth.
+
+===Chinese===
+
+一个晴暖的早晨，城里的疹病树上，鸟儿叫得比平日欢了些。老人起个早，带上桶箍，出城走了一小段路。
+他在林子里的老树和多刺的灌木间走着，一路咳嗽。那些树，披着干黑迸裂的树皮，在他眼里显出一种难解的、严厉的沉默。气味陌生，虫子惊人，蕨长得高得出奇。这儿没有尘土也没有轰响，轻柔精美的晨雾卧在树后。一双老脚在干叶子上滑，绊过一根根虬结的老根。
+老人折下一根干枝，把桶箍挑在上头。
+他走到一片空地上，满是天光和安宁。新割的草的绿叶上，无数露珠闪着蛋白石的光。
+忽然，老人让桶箍从枝上滑落。他一枝子抽上去，桶箍滚过绿草坪。老人笑了，一下子亮堂了，像那个小男孩一样追起桶箍来。他踢着脚，拿枝子赶桶箍，把枝子高举过头顶挥舞，正像那个小男孩那样。
+他觉得他自己小小的、被人疼着、幸福着。他觉得母亲在照看他，紧跟着他，微笑着。像头一回出门的孩子，他觉得亮绿的草上、静静的苔上，浑身清爽。
+他那一把山羊似的、尘灰色的胡子——同他蜡黄的脸正相配——颤着；咳嗽混进笑声里，没牙的嘴里发出哑哑的声音。
+
+### VI / 六
+===Original===
+
+And the old man grew to love his morning hour in the woods with the hoop.
+He sometimes thought he might be discovered, and ridiculed﻿—and this aroused him to a keen sense of shame. This shame resembled fear; he would grow numb, and his knees would give way under him. He would look round him with fright and timidity.
+But no﻿—there was no one to be seen, or to be heard.﻿ ﻿…
+And having diverted himself to his heart’s content he would return to the city, smiling gently and joyously.
+
+===Chinese===
+
+老人渐渐爱上了他这拿着桶箍在林子里过的早晨时辰。
+他有时想，万一叫人撞见，遭人笑话——这就勾起他一阵锐利的羞耻。这羞耻像恐惧；他会僵住，膝盖发软。他会又惊又怯地四下张望。
+可是不——一个人影也没有，一点声息也没有。……
+玩了个心满意足，他便回城去，温柔而欢喜地笑着。
+
+### VII / 七
+===Original===
+
+No one had ever found him out. And nothing unusual ever happened. The old man played peacefully for several days, and one very dewy morning he caught cold. He went to bed, and soon died. Dying in the factory hospital, among strangers, indifferent people, he smiled serenely.
+His memories soothed him. He, too, had been a child; he, too, had laughed and scampered across the green grass, among the dark trees﻿—his beloved mother had followed him with her eyes.
+
+===Chinese===
+
+从没有人发觉他。也从来没有出过什么岔子。老人安安稳稳地玩了些日子；一个露水极重的早晨，他着了凉。他躺倒了，不久就死了。死在工厂医院里，死在一群陌生的、冷漠的人中间，他安详地微笑着。
+他的回忆安抚着他。他也曾是个孩子；他也曾笑着蹦跳着跑过绿草地，跑过黑黑的树间——他亲爱的母亲，眼睛一路跟着他。
+
+## The Search / 搜查
+===Original===
+
+
+
+===Chinese===
+
+（搜查）
+
+### I / 一
+===Original===
+
+The pleasant in life has a way of mixing with the unpleasant. It is pleasant to be a student of the first class, for it gives one a certain standing in the world. But even the life of a student of the first class is not free from unpleasantness.
+The first thing of which Shura was conscious when he awoke one morning was that something was tearing on his person. He felt uncomfortable. As he turned on his side he was even more clearly aware of the damage that his shirt had suffered. There was a large gap under the armpits, and presently he realized that it extended down to the very bottom.
+Shura was sad. He remembered having told his mother only the day before about the condition of his shirt.
+“Wear it another day, Shurochka,” she answered him.
+Shura frowned and said rather sadly: “Mother, it won’t stand another day’s wear. Tomorrow I shall be a ragamuffin.”
+Without looking up from her work she grumbled.
+“Let me have some peace. I have already promised you a change tomorrow evening. If you’d only be less mischievous your clothes would last longer. You’d wear out iron.”
+Shura, who was a quiet lad, growled back in reply:
+“One simply couldn’t be less mischievous than I. Only sometimes you can’t help it, and then in a reasonable sort of way.”
+His request went unheeded. And here was the consequence. His shirt was torn to its very hem. It was now good for nothing, all for want of a little foresight.
+He jumped out of bed, and ran semi-nude into the next-room, where his mother was making ready to go out to bring back some paying homework. The thought of going to school in discomfort and of waiting till evening vexed him.
+“What did I tell you?” he exclaimed. “You wouldn’t give me a shirt when I asked you yesterday. Now look what’s happened!”
+Deeply annoyed, she looked at Shura and complained.
+“Aren’t you ashamed to run about like that? I fear I’ll never drum any sense into you. You always come bothering me when I’m in a hurry.”
+Still, it was quite evident that it would not do to let the lad go in tatters. She found a brand new shirt and gave it to Shura somewhat reluctantly, as she had intended giving him one of the old ones, which were not due to arrive from the laundry until the evening.
+Shura was overjoyed. The new linen gave him a pleasant sensation, its harsh cold surface tickled the skin most pleasantly.
+
+===Chinese===
+
+生活中的快活事，总有法子跟烦恼掺和在一起。当个优等班的学生是快活的，因为这在世上多少算个体面。可就是优等班学生的日子，也免不了烦恼。
+一天早晨，舒拉醒来，头一件觉出来的事，就是身上有什么东西撕破了。他浑身不自在。一侧身，越发清楚地觉出衬衫遭的殃：腋下裂了个大口子，不多会儿他就明白，这口子一直裂到了底边。
+舒拉发愁了。他想起就在昨天，他还跟母亲提过这件衬衫的事。
+「再穿一天吧，舒罗奇卡。」她答道。
+舒拉皱起眉头，挺难过地说：「妈，它撑不过明天了。到明天我就成小叫花子了。」
+母亲手里干着活，头也不抬，嘟囔道：
+「让我清净一会儿吧。不是答应你明晚给换么。你要是少淘点气，衣裳也经穿些。铁打的衣裳也架不住你糟践。」
+舒拉本来是个安静的孩子，咕哝着回了一句：
+「我已经是不能再不淘气的了。只是有时免不了，而且都有个缘故。」
+他的请求没人理睬。这不，报应来了。衬衫裂到了底边，如今一点用处没有了——全怪少了一点先见之明。
+他跳下床，半光着身子跑进隔壁屋。母亲正在收拾，要出门去取计件活。一想到得别别扭扭地去上学、还得挨到晚上，他心里直冒火。
+「我昨天怎么跟您说的？」他嚷道。「昨天我要衬衫您不给。瞧瞧现在这样！」
+母亲又气又恼，看了看舒拉，抱怨道：
+「你这么光着身子乱跑，害不害臊？我看你是永远不懂事了。我一忙你就来搅和。」
+话虽如此，让孩子穿着破烂去上学，分明是不行的。她翻出一件崭新的衬衫，不大情愿地给了舒拉——她原打算给他一件旧的，可旧的要到晚上才能从洗衣坊取回来。
+舒拉乐坏了。新衬衫叫他浑身舒坦，那粗硬冰凉的布面蹭着皮肤，痒得说不出的受用。
+
+===Original===
+
+He laughed, and he pranced about the room as he dressed; and his mother was not there to scold him.
+
+===Chinese===
+
+他笑着，一面穿衣一面在屋里蹦蹦跳跳；母亲不在跟前，没人骂他。
+
+### II / 二
+===Original===
+
+The school, as always, seemed such a strange place. It was both gay and depressing, and hummed with a kind of unnatural industry. It was gay in the intervals between the lessons, and extremely tedious during the lessons.
+The subjects of study were most singular and useless. They concerned: folk, who had died long ago and did no good while they lived, and whom, for some unknown reason, it was necessary to recall after all these centuries, although some of the personages had never even existed; verbs, which were conjugated with something; nouns, which were declined for some purpose or other, though no use could be found for them in living speech; figures, which call for proofs of something which need not be proven at all; and much else, equally inconsequential and absurd. And there was nothing in all this that one could not do without; there was no correlation of facts, there was no straightforward answer to the eternal question: Why and Wherefore?
+
+===Chinese===
+
+学校照例显得那么古怪。它又快活又沉闷，嗡嗡响着一种做出来的勤勉。课间是快活的，课上则乏味透顶。
+学的科目顶是稀奇、顶是无用。它们讲的是：一些早已死掉的人，活着时也没干什么好事，不知为什么，隔了几百年还非得把他们想起来不可——其中有些人压根儿就没存在过；动词，得跟什么东西变位；名词，得为个什么名目变格，虽然活人说话里根本用不上；数字，要证明一些根本无须证明的东西；还有许多同样莫名其妙、荒唐透顶的玩意儿。这一切没有一样是少得了的；事实之间毫无关联，对那个永恒的问题——为什么，为了什么？——也没有一句痛快的回答。
+
+### III / 三
+===Original===
+
+That morning early, in the assembly room, Mitya Krinin asked Shura: “Well, have you brought it?”
+Shura recalled that he had promised to bring Krinin a book of popular songs. He replied: “Just a moment. I’ve left it in my overcoat.”
+He ran into the dressing-room. The bells suddenly rang out in all parts of the building, calling the students to prayer, without which the lessons could hardly be expected to begin.
+Shura made haste. He put his hand in the overcoat pocket, found nothing; then, on discovering that it was someone else’s overcoat, he exclaimed in vexation:
+“There now, that’s something new﻿—my hand in another boy’s overcoat!”
+And he began to search in his own.
+There was an outburst of derisive laughter. He looked around, startled, to find there the mischievous Dutikov, who called out in his unpleasant voice: “So, my boy, you’re going through other people’s pockets!”
+Shura growled back angrily: “It’s not your affair. Anyway, I’m not going through yours.”
+He found his book and ran back to the assembly room, where the students were already ranging themselves for the service, forming into long rows, according to height. The smaller students stood in front, near to the icons, the taller behind; and in each row, in gradation, the lads on the right were taller than those on the left. The school faculty considered it necessary for them to pray in rows, and according to height; otherwise the prayer might come to nothing. Apart from them, there was a group of boys more proficient in chanting, and the leader of these, at the beginning of each chant, changed his voice several times﻿—this was called “setting the tone.” The singing was loud, rapid, expressionless; they might have all been beating drums. The head student was reading in the prayer book the prayers which it was customary to read and not to sing﻿—and his reading was just as loud, just as expressionless. In a word, it was the same as ever.
+But after prayers something happened.
+
+===Chinese===
+
+那天一大早，在集合厅里，米佳·克里宁问舒拉：「喂，带来了没有？」
+舒拉想起自己答应过给克里宁带一本民歌集。他答道：「等一下，落在大衣里了。」
+他跑进更衣室。忽然，满楼各处的铃一齐响起来，召学生们去做祷告——不做祷告，课是断然开不成的。
+舒拉赶紧的。他把手伸进大衣口袋，什么也没摸着；再一瞧，发现那是别人的大衣，便懊恼地叫出声：
+「瞧，新鲜事——手伸到人家大衣里去了！」
+他便动手翻自己那件。
+哄的一声，爆出一片嘲笑。他吃惊地回头一看，是那个促狭鬼杜季科夫站在那里，扯着他那难听的嗓门喊：「好啊，小子，翻人家口袋来了！」
+舒拉气呼呼地回敬：「关你什么事。我又没翻你的。」
+他找到了书，跑回集合厅。学生们已经按个头高矮，排成长列，站好了祷告的队形。小个子的站前排，挨着圣像；高个子的在后面；每一行从高到矮，右边总比左边高。学校当局认定，祷告必须排队、必须按个头来，不然祷告兴许就不灵了。此外还有一组更擅长唱赞歌的孩子，每段赞歌起头，领唱的都要变几次嗓音——这叫作「定调」。唱得又响又快，毫无表情，跟敲鼓差不多。班长在祷告书里诵着照例要念不唱的祷文——念得同样响亮，同样毫无表情。总而言之，一切照旧。
+可祷告之后，出事了。
+
+### IV / 四
+===Original===
+
+Student Epiphanov, of the second class, brought with him to school that morning a pearl-handled penknife and a silver rouble, and now these were nowhere to be found. He raised a cry and went to complain.
+An investigation was started.
+Dutikov reported that he had seen Shura Dolinin going through the pockets of someone’s overcoat. Shura was called into the cabinet of the director.
+Sergey Ivanovich, the director, fixed his suspicious eyes on the lad. The old tutor, who saw an excellent chance of catching a thief, and incidentally of balancing accounts somewhat for tricks that had been played upon him by the mischievous lads, experienced malicious pleasure and pounced upon the confused, flushing lad with questions.
+“Why were you in the dressing-room during prayer?”
+“Before prayer, Sergey Ivanovich,” whimpered Shura in a voice squeaky from fright.
+“Very well, before prayer,” said the director with irony in his voice. “What I want to know is why were you there?”
+Shura explained.
+The director continued: “Very well, after a book. But why in someone else’s pocket?”
+“It was a mistake,” said Shura, distressed.
+“A nice mistake,” remarked the director dryly. “Now confess, haven’t you taken by mistake a penknife and a rouble. By mistake, mind you? Look through your pockets, my lad.”
+Shura began to cry, and said through his tears: “I haven’t stolen anything.”
+The director smiled. It was pleasant to provoke tears. Such beautiful and such large childish tears trickled down the pink cheeks in three separate streams: two streams of tears came from one eye, and only one from the other.
+“If you haven’t stolen anything why do you cry?” said the director in a bantering tone. “I don’t even say that you have stolen. I assume that you merely made a mistake: caught hold of something that came into your hand, and then forgot all about it. Suppose you look through your pockets.”
+Shura quickly drew from his pockets all the absurd trifles usually found on boys, and then turned both his pockets inside out.
+“Nothing,” he said sadly.
+The director gave him a searching look.
+“You are sure it hasn’t dropped down in your clothes somewhere﻿—the knife might have slipped into your boots, eh?”
+He rang. The watchman came.
+Shura was crying. And everything round him seemed to float in a rose mist, in the incomprehensible mental void of his degradation.
+
+===Chinese===
+
+二年级学生叶皮法诺夫，那天早晨带了一把珍珠柄小刀和一个银卢布到学校，如今这两样东西不知去向。他大喊起来，跑去告状。
+调查开始了。
+杜季科夫报告说，他亲眼看见舒拉·多利宁翻过别人大衣的口袋。舒拉被叫进了校长室。
+校长谢尔盖·伊万诺维奇把那双多疑的眼睛钉在孩子身上。那位老学监见这是个抓贼的良机，顺带还能为顽童们捉弄他的旧账出一口气，心里怀着恶毒的快意，劈头盖脸地向这个涨红了脸、慌了神的孩子问个不停。
+「祷告的时候你到更衣室去做什么？」
+「祷告之前，谢尔盖·伊万诺维奇。」舒拉吓得嗓音又尖又细，呜咽着说。
+「好吧，祷告之前。」校长话里带着讥诮。「我要知道的是，你去那儿做什么？」
+舒拉解释了。
+校长接着说：「好吧，为了一本书。可为什么伸进别人的口袋？」
+「是拿错了。」舒拉痛苦地说。
+「好一个拿错。」校长冷冷地说。「快招了吧，你不是顺手拿错了一把小刀和一个卢布？拿错的，啊？翻翻你的口袋，小子。」
+舒拉哭起来，哭着说：「我什么也没偷。」
+校长微微一笑。惹人掉眼泪是件愉快的事。那么美、那么大的孩子的泪珠，顺着粉红的脸颊淌下来，分成三股：一只眼睛里两股，另一只里才一股。
+「没偷什么，你哭什么？」校长用打趣的口吻说。「我都没说你偷。我只当你拿错了：一把抓住了到手的东西，过后就忘了。这样吧，翻翻你的口袋。」
+舒拉飞快地掏出口袋里男孩子常有的那些破玩意儿，又把两个口袋都翻了个底朝天。
+「没有。」他难过地说。
+校长把他仔细打量了一番。
+「你敢保没掉进衣裳里哪儿——刀子兴许滑进靴筒里了呢，啊？」
+他按了铃。门房进来了。
+舒拉哭着。周围的一切仿佛都漂在一片玫瑰色的雾里，漂在他那受了羞辱的、懵懂一片的心里。
+
+===Original===
+
+They turned Shura about, felt him all over, searched him. Little by little they undressed him. First they took off his boots and shook them out; they did the same with his stockings. His belt, blouse and breeches followed. Everything was shaken out and searched.
+And through all this torment of shame, through all this indignity of a degrading and needless ceremony there penetrated one resplendent ray of joy; the torn shirt was at home, and the new, clean one rustled in the coarse hands of the zealous pedagogue.
+Shura stood in his shirt, crying. Behind the door he could hear tumultuous voices and cries of joy.
+The door burst open, and a little, red-cheeked, smiling chap entered hurriedly. And through his shame, through his tears, and through his joy about the new shirt, Shura heard a confused and panting voice say:
+“It’s been found, Sergey Ivanovich. On Epiphanov himself. There was a hole in his pocket﻿—the penknife and rouble slipped down into his boot.”
+Then, suddenly, they became gentle with Shura. They stroked his head, comforted him, and helped him to dress.
+
+===Chinese===
+
+他们把舒拉转过来倒过去，浑身上下摸了一遍，搜了一遍。一点一点地，把他的衣裳剥了下来。先脱靴子抖了抖；袜子照办。接着是腰带、上衣、裤子。样样都抖过了，搜过了。
+在这场羞耻的煎熬里，在这场既屈辱又无谓的搜查仪式里，却透进一线亮堂堂的欢喜：那件破衬衫在家里，身上这件干净的崭新衬衫，正在热心学监的粗手里窸窣作响。
+舒拉穿着衬衫站着，哭着。门后他听得见乱哄哄的人声和欢叫。
+门猛地开了，一个红脸蛋、笑嘻嘻的小家伙气喘吁吁地跑进来。透过羞耻，透过眼泪，也透过新衬衫带来的欢喜，舒拉听见一个气喘吁吁的声音慌乱地说：
+「找到了，谢尔盖·伊万诺维奇。就在叶皮法诺夫自己身上。他口袋有个窟窿——小刀和卢布都滑进靴筒里了。」
+于是，他们忽然对舒拉和气起来。他们摸摸他的头，安慰他，帮他穿好衣裳。
+
+### V / 五
+===Original===
+
+Now he cried, now he laughed. At home he again cried and laughed. He complained:
+“I was entirely undressed. It would have been nice, wouldn’t it, if I had been wearing that torn shirt!”
+Later﻿—yes, what happened later? His mother would go to the director. She wished to make a scene. Afterwards she would lodge a complaint against him. But she recalled, in the street, that her boy was a non-paying student. There was no scene. Besides, the director received her pleasantly. He was so apologetic.
+The impression of his degradation remained with the boy. All its incidents had impressed themselves upon him: he had been suspected of theft, and searched, and he had stood, almost naked, undergoing the scrutiny of an officious person. Shameful? Let us, by all means, console ourselves that it is an experience useful to life.
+Weeping, the mother said: “Who knows﻿—perhaps when you grow up, something of the sort will really happen. We’ve heard of such things in our time.”
+
+===Chinese===
+
+他一会儿哭，一会儿笑。到了家，又哭又笑。他诉苦说：
+「他们把我剥得精光。幸亏我没穿那件破衬衫，要不然多好！」
+后来呢——是啊，后来怎么样了？母亲要去找校长。她想大闹一场，随后再告他一状。可她在街上一想，自己的儿子是免学费的学生。于是没有闹。再说，校长接待得很客气，一个劲儿赔不是。
+受辱的印象留在了孩子心里。种种情节都刻在他身上：他被当贼疑过，被搜过身，他几乎光着身子站在那里，受一个多事之人的审视。丢人吗？那就让我们想尽法子宽慰自己吧：这是于人生有益的一课。
+母亲流着泪说：「谁知道呢——兴许你长大了，真会遇到这样的事。我们那时候也听说过这种事。」
+
+## The White Mother / 白色母亲
+===Original===
+
+
+
+===Chinese===
+
+白色母亲
+
+### I / 一
+
+### I /
+
+### I / 
+===Original===
+
+Easter was near. Esper Constantinovich Saksaoolov was in a painful and undecided state of mind. It seemed to have begun when he was asked at the Gorodischevs: “Where are you greeting the holiday?”
+Saksaoolov, for some reason, did not reply at once. The housewife, who was stout, shortsighted and fussy, went on: “Come to us.”
+Saksaoolov felt vexed﻿—most likely at the young girl, who at the words of her mother gave him a quick glance, then averted it, and continued her conversation with a professor’s young assistant.
+Mothers of grown daughters saw a possible husband in Saksaoolov, which annoyed him. He considered himself an old bachelor at thirty-seven.
+He answered sharply: “Thank you. But I always pass that night at home.”
+The girl glanced at him with a smile and asked: “With whom?”
+“Alone,” answered Saksaoolov with a shade of astonishment in his voice.
+“You’re a misanthrope,” said Madame Gorodischeva, with a sour smile.
+Saksaoolov valued his freedom. It seemed strange to him, whenever he thought of it, that he had been so near marriage once. He had lived long in his small but tastefully furnished apartment, had got used to his man attendant, the elderly and steady Fedota, and to Fedota’s not less reliable spouse, who cooked his dinner; and he persuaded himself that he ought to remain single out of memory to his first love. In truth, his heart was growing cold from indifference born of a lonely, incomplete life.
+He had his own fortune, his father and mother had died long ago, and he had no near relatives. He lived methodically and quietly; had something to do with a government department; was intimately acquainted with contemporary literature and art; and was something of an epicurean﻿—but life itself seemed to him to be empty and aimless. Were it not that one pure, radiant fancy visited him at times he would have become entirely cold, like many others.
+
+===Chinese===
+
+复活节近了。埃斯佩尔·康斯坦丁诺维奇·萨克萨奥洛夫（Esper Constantinovich Saksaoolov）心里又苦又乱。事情像是打戈罗季谢夫家那一问起的：「节日您在哪儿过？」
+不知怎么，萨克萨奥洛夫没有立刻回答。主妇——胖胖的、近视的、絮叨的——接着说：「上我们家来吧。」
+萨克萨奥洛夫恼了——多半是恼那位小姐：听了母亲的话，她飞快瞟了他一眼，随即移开，接着同教授的年轻助教谈下去。
+有成年女儿的母亲们，都在萨克萨奥洛夫身上看见一个可能的女婿，这叫他烦。三十七岁上，他自认是个老光棍。
+他生硬地答：「谢谢。可那一夜我素来在家过。」
+姑娘含笑瞥他一眼，问：「同谁？」
+「一个人，」萨克萨奥洛夫答，声音里带一点诧异。
+「您是个厌世的人，」戈罗季谢娃太太酸酸地一笑。
+萨克萨奥洛夫看重他的自由。每想起来，他都觉得奇怪：自己竟有一次离结婚那样近。他在他那套不大却雅致的寓所里住了多年，惯了他的听差——上了年纪、稳重的费多塔（Fedota）——和费多塔同样可靠的、给他做饭的老婆；他劝自己说，为了纪念初恋，就该独身到底。实情是，他的心在孤独的、不完满的生活养出的冷淡里，渐渐凉了。
+他有自己的财产，父母早已去世，近亲一个没有。他过得有条不紊、安安静静；在某个官署里挂点事；同当代的文学艺术相当熟；也算得半个享乐主义者——可生活本身，在他看来，又空又没有目的。若不是偶尔有一片纯洁、光明的幻想来造访，他早已同许多人一样，彻底凉透了。
+
+### II / 二
+
+### II /
+
+### II / 
+===Original===
+
+His first and only love, which ended before it had time to blossom, wrapt him closely in sad and sweet reveries, usually in the evenings. Five years earlier he had met a young girl who left an indelible impression upon him. She was pale, gentle, slender, with blue eyes, and fair wavy hair. She almost seemed to him not to belong to this earth, but was like a creature of air and mist, blown for a brief moment by fate into the city turmoil. Her movements were slow; her gentle, clear voice was soft, like the murmur of a brook purling over stones.
+Saksaoolov, whether by chance or not, saw her always in a white dress. The impression of white had become inseparable from his thought of her. Her very name, Tamar, suggested to him something as white as the snow on the mountain tops.
+He began to visit her at the house of her parents. More than once he had resolved to say to her those words which bind human fates together. But she never let him go on; she would always grow frightened and shy, and she would rise and leave him. What frightened her? Saksaoolov read signs of virgin love in her face; her eyes grew brighter when he entered, and a light flush suffused her cheeks.
+But one never-to-be-forgotten day she listened to him. It was in the early spring. The ice on the river was gone, and the trees were covered with a soft green veil. Tamar and Saksaoolov were sitting before the window in the city house, and looking out on the Niva. He spoke, scarcely knowing what he said, but his words were both gentle and terrible to her. She grew pale, smiled vaguely, and rose. Her slender hand trembled on the carved top of the chair.
+“Tomorrow,” Tamar said quietly, and went out.
+Saksaoolov gazed with intense feeling toward the door behind which Tamar had disappeared. His head was in a whirl. His eye fell upon a sprig of white lilac; he picked it up almost absently, and left without bidding his hosts goodbye.
+He could not sleep that night. He stood at the window and looked out into the far-stretching streets, at first dark, then lighter at dawn; he smiled and pressed the sprig of lilac between his fingers. When it grew light he noticed that the floor of the room was strewn with white petals of lilac. This seemed both curious and of happy omen to Saksaoolov. He felt the cool of the breeze on his heated face. He took a bath and he felt refreshed. Then he went to Tamar.
+
+===Chinese===
+
+他的初恋，也是唯一的一次恋爱，还没来得及开花就完了，却把他紧紧裹进又愁又甜的遐想里——多半在晚上。五年前，他遇见过一个年轻的姑娘，在他心上留下了磨灭不掉的印象。她苍白、温柔、纤细，蓝眼睛，浅色的波浪头发。他几乎觉得她不属于这尘世，像风和雾造出的一个生灵，被命运短短地吹进了城市的喧嚣。她的动作慢慢的；她那温柔清亮的嗓音软软的，像溪水淌过卵石的絮语。
+也不知是巧还是不巧，萨克萨奥洛夫见她，总是穿一身白。白的印象，同他对她的想望，再也分不开了。连她的名字，塔玛尔（Tamar），在他听来也白得像山顶的雪。
+他开始到她父母家拜访。不止一次，他打定主意要对她说出那把人的命运拴在一起的话。可她从不让他说下去；总是又惊又羞地站起来，走开。她怕什么呢？萨克萨奥洛夫在她脸上读得出少女初恋的征候：他一进门，她的眼睛就亮起来，两颊浮起一层浅红。
+可是有一个永不能忘的日子，她听他说了下去。那是早春。河上的冰化了，树蒙上了一层柔绿的面纱。塔玛尔和萨克萨奥洛夫坐在城里的宅子窗前，望着涅瓦河。他说着，几乎不知道自己说的是什么；可他的话，对她又温柔又可怕。她白了脸，茫然地笑笑，站起来。她纤细的手，扶着椅子雕花的靠背，抖着。
+「明天，」塔玛尔轻轻说，走了出去。
+萨克萨奥洛夫满腔深情地望着塔玛尔消失在其后的那扇门。他头晕。他的目光落在一小枝白丁香上；他几乎是无意地拾起来，也不向主人道别，就走了。
+那一夜他睡不着。他站在窗前，望着远远伸展开的街道，先是黑，随后天亮起来泛白；他微笑着，把那枝丁香夹在指间。天亮时他发觉，屋里满地撒着白色的丁香花瓣。这在萨克萨奥洛夫看来，又古怪，又是吉兆。他觉出微风拂在滚烫的脸上。他洗了个澡，浑身清爽。随后他到塔玛尔家去了。
+
+===Original===
+
+They told him that she was ill, that she had caught a cold somewhere. And Saksaoolov never saw her again; she died within two weeks. He did not go to her funeral. Her death left him quite calm, and he no longer knew whether he had loved her or whether it was a short, passing fascination.
+He mused about her sometimes in the evening; but he gradually learned to forget her; and Saksaoolov had no portrait of her. But after a few years﻿—more precisely, only a year ago﻿—in the spring, upon seeing a sprig of lilac sadly out of place among rich eatables in a restaurant window, he remembered Tamar. And from that time on he loved to think of Tamar again during the evenings.
+Sometimes, as he fell into a light sleep, he dreamt that Tamar came to him, sat opposite him, and looked at him with unaverted, fond eyes; and that she had something to tell him. And it was painful to feel Tamar’s expectant glance upon him, and not know what she wanted of him.
+Now, leaving the Gorodischevs, he thought timidly: “She will come to give me the kiss of Easter.”
+A feeling of fear and loneliness took hold of him with such intensity that the idea came to him: “Perhaps it would be well to marry so as not to be alone on holy, mysterious nights.”
+He thought of Valeria Mikhailovna, the Gorodischev girl. She was by no means a beauty, but she was always dressed becomingly to set off her looks. She apparently liked him, and was not likely to reject him if he asked her.
+The throng and din in the street distracted him and his usual somewhat ironic mood swayed his thoughts of the Gorodischev girl. Could he prove false to Tamar’s memory for anyone else? Everything in the world seemed so paltry to him that he wished no one but Tamar to give him the kiss of Easter.
+“But,” thought he, “she will again look at me with expectancy. White, gentle Tamar, what does she want? Will her gentle lips kiss me?”
+
+===Chinese===
+
+人家告诉他，她病了，说是在哪儿着了凉。萨克萨奥洛夫从此没有再见到她；不出两个礼拜，她死了。他没有去送葬。她的死，留给他的是一片安静；他已经说不清，自己究竟爱过她，还是那不过是一阵短短的、过眼的心醉。
+晚上，他有时想起她；可他渐渐学会了忘掉她；萨克萨奥洛夫连她一张画像也没有。可是过了几年——确切说，就是一年前——春天，他看见餐馆橱窗里、丰盛的吃食中间，凄凄地捾着一小枝丁香，想起了塔玛尔。从那时起，他又爱在晚上想塔玛尔了。
+有时他蒙眬睡去，梦见塔玛尔来了，坐在他对面，用不移开的、爱怜的眼睛望着他，像有话要对他说。觉着塔玛尔那等待的目光落在身上，却不知道她要什么，是痛苦的。
+此刻，离开戈罗季谢夫家，他怯怯地想：「她会来给我复活的吻的。」
+一阵恐惧和孤单攫住了他，攫得那样紧，以致他起了这个念头：「也许还是结了婚好，圣洁神秘的夜里，好歹不孤单。」
+他想起戈罗季谢夫家的小姐，瓦列里娅·米哈伊洛夫娜（Valeria Mikhailovna）。她算不上美人，可衣着总是得体，衬得出她的样子。她分明喜欢他；他若开口，她多半不会拒绝。
+街上的拥挤和喧闹岔开他的心思，他惯常的那点讥诮，又摆布起他对戈罗季谢夫家小姐的念头来。难道他能为另一个人负了塔玛尔的记忆？世上的一切在他眼里那样琐屑，他只愿塔玛尔一个人来给他复活的吻。
+「可是，」他想，「她又要那样期待地望着我了。洁白的、温柔的塔玛尔，你要什么呢？你温柔的嘴唇，会吻我吗？」
+
+### III / 三
+
+### III / 
+===Original===
+
+Saksaoolov thought sadly of Tamar as he wandered in the streets, and looking into the faces of the passersby he thought many of the older people unpleasantly coarse. He recalled that there was no one with whom he would exchange the kiss of Easter with real desire and joy. There would be many coarse lips and prickly beards, smelling of wine, to kiss the first day.
+It was much pleasanter to kiss the children. Children’s faces grew lovely in Saksaoolov’s eyes.
+He walked a long time, and when he was tired he entered a church enclosure just off the noisy street. A pale lad sat on a form and looked up frightened at Saksaoolov; then he once more began to gaze absently before him. His blue eyes were gentle and sad, like Tamar’s. He was so small that his feet projected from the seat.
+Saksaoolov, who sat near him, began to eye him, half with pity, half with curiosity. There was something in this youngster that stirred his memory with joy, and at the same time excited him. In appearance he was a most ordinary urchin; he had on ragged clothes, a white fur cap on his bright hair, and a pair of dirty boots, worse for wear.
+He sat long on the form, then he rose suddenly and gave a cry. He ran out of the gate into the street, then stopped, turned quickly in another direction, and again stopped. It was clear that he did not know which way to turn. He began to weep quietly, making no ado, and large tears ran down his cheeks. A crowd gathered. A policeman came. They began to ask him where he lived.
+“At the Gliukhov house,” he lisped in a childlike but indistinct tone.
+“In what street,” the policeman asked.
+The boy did not know, and only kept on repeating: “At the Gliukhov house.”
+The young and good-natured policeman thought awhile, and decided that there was no such house near.
+“With whom do you live?” asked a gruff workman. “With your father?”
+“I have no father,” answered the boy, as he scanned the faces round him with his tearful eyes.
+“So you’ve got no father, that’s how it is,” said the workman gravely, and shook his head. “Then where’s your mother?”
+“I have a mother,” the boy replied.
+“What’s her name?”
+“Mamma,” said the boy; then, upon reflection, he added, “black mamma.”
+Someone laughed in the crowd.
+“Black? I wonder whether that’s the name of the family?” suggested the gruff workman.
+“First it was a white mamma, and now it’s a black mamma,” said the boy.
+
+===Chinese===
+
+萨克萨奥洛夫在街上走着，凄凄地想塔玛尔；望进行人的脸，他觉得许多上了年纪的人粗得叫人生厌。他想起来，没有一个他愿意真心欢喜地与之互赠复活之吻的人。节日头一天，会凑上来许多粗糙的嘴唇、扎人的胡子，一股酒气。
+吻孩子们可就惬意多了。孩子们的脸，在萨克萨奥洛夫眼里变得可爱。
+他走了很久，走累了，进了一座教堂的院子，就在喧闹的街边。一个脸色苍白的小子坐在长凳上，吓了一跳似的抬头看萨克萨奥洛夫；随后又接着茫然地望前面。他的蓝眼睛温柔而愁，像塔玛尔的。他人小，两只脚从凳子边悬下来。
+挨他坐着的萨克萨奥洛夫打量起他来，一半怜惜，一半好奇。这小家伙身上有点什么，欢喜地搅动他的记忆，同时又叫他激动。论模样，他不过是个顶平常的野孩子；衣裳破烂，亮亮的头发上一顶白毛帽，脚上一双脏靴子，快穿烂了。
+他在长凳上坐了很久，忽然站起来喊了一声。他跑出大门上了街，又站住，飞快折向另一边，又站住。分明他不知道该往哪儿拐。他无声无息地哭起来，不声张，大颗的泪顺着脸颊滚。围上一堆人。来了一个警察。大家开始问他住在哪儿。
+「在格柳霍夫家（Gliukhov），」他咿咿呀呀地说，孩子的腔，含含糊糊。
+「在哪条街？」警察问。
+孩子不知道，只翻来覆去说：「在格柳霍夫家。」
+年轻和气的警察想了一会儿，断定左近没有这么一家人家。
+「你同谁住？」一个粗嗓子的工人问。「同爸爸？」
+「我没有爸爸，」孩子答，一双泪眼扫着四下的脸。
+「没有爸爸，是这样啊，」工人郑重地说，摇摇头。「那妈妈呢？」
+「我有妈妈，」孩子答。
+「她叫什么？」
+「妈妈，」孩子说；随后想了想，添一句：「黑妈妈。」
+人群里有人笑了。
+「黑？这算个什么姓呢？」粗嗓工人猜。
+「先是白妈妈，现在是黑妈妈，」孩子说。
+
+===Original===
+
+“There’s no making head or tail of this,” decided the policeman. “I’ll take him to the station. They’ll telephone about it.”
+He went to the gate and rang. But the house-porter had already seen the policeman and, besom in hand, he was coming to the gate. The policeman ordered him to take the boy to the station. But the boy suddenly bethought himself, and cried out: “Never mind, let me go, I’ll find the way myself.”
+Perhaps he was frightened of the house-porter’s besom, or perhaps he had really recalled something; at any rate he ran off so hard that Saksaoolov almost lost sight of him. But soon the boy walked more quietly. He turned street corners and ran from one side to the other searching for, but not finding, his home. Saksaoolov followed him in silence. He was not an adept at talking to children.
+At last the boy grew tired. He stopped before a lamppost and leant against it. Tears gleamed in his eyes.
+“My dear boy,” said Saksaoolov, “haven’t you found it yet?”
+The lad looked at him with his sad, soft eyes, and Saksaoolov suddenly understood what had impelled him to follow the boy with such resolution. There was something in the face and glance of the little wanderer that gave him an unusual likeness to Tamar.
+“My dear boy, what’s your name?” asked Saksaoolov in a tender and agitated voice.
+“Lesha,” said the boy.
+“Tell me, dear Lesha, do you live with your mother?”
+“Yes, with mamma. Only now it’s a black mamma﻿—and before it was a white mamma.”
+Saksaoolov thought that by black mamma he meant a nun.
+“How did you get lost?” he asked.
+“I walked with mamma, and we walked and walked. She told me to sit down and wait, and then she went away. And I got frightened.”
+“Who is your mother?”
+“My mamma? She’s so black and so angry.”
+“What does she do?”
+The boy thought awhile.
+“She drinks coffee,” he said.
+“What else does she do?”
+“She quarrels with the lodgers,” answered Lesha after a pause.
+“And where is your white mamma?”
+“She was carried away. She was put into a coffin and carried away. And papa was carried away.”
+The boy pointed into the distance somewhere and burst into tears.
+“What’s to be done with him?” thought Saksaoolov.
+Then suddenly the boy began to run again. After he had turned a few corners he went more quietly. Saksaoolov overtook him a second time. The lad’s face expressed a strange mixture of joy and fear.
+
+===Chinese===
+
+「这事莫名其妙，」警察断定。「我带他上分局去。打电话问。」
+他走到大门口摇铃。可看门人早看见了警察，正提着扫帚往门口来。警察吩咐他把孩子带到分局去。可孩子忽然开了窍，喊：「不用了，放我走吧，我自己认得路！」
+也许是怕看门人的扫帚，也许当真想起了什么；反正他跑得那样急，萨克萨奥洛夫差点跟丢。可不久孩子走得安静了。他拐过一个个街角，从街这边跑到那边，找着家，找不着。萨克萨奥洛夫默默跟着。他不善同孩子说话。
+末了孩子累了。他在一根灯柱前站住，倚着柱子。眼睛里泪光闪闪。
+「亲爱的孩子，」萨克萨奥洛夫说，「还没找到吗？」
+孩子用那双又愁又软的眼睛望他，萨克萨奥洛夫忽然明白，是什么叫他这样执拗地跟定了这孩子。这小浪人脸上、眼里有点什么，叫他出奇地像塔玛尔。
+「亲爱的孩子，你叫什么名字？」萨克萨奥洛夫温柔而激动地问。
+「廖沙（Lesha），」孩子说。
+「告诉我，亲爱的廖沙，你同妈妈住在一起？」
+「同妈妈。只是现在是黑妈妈了——从前是白妈妈。」
+萨克萨奥洛夫想，黑妈妈说的是修女。
+「你怎么走丢的？」他问。
+「我同妈妈走，走啊走。她叫我坐下等着，随后她就走了。我害怕了。」
+「你妈妈是做什么的？」
+「我妈妈？她那么黑，那么凶。」
+「她干什么呢？」
+孩子想了一会儿。
+「她喝咖啡，」他说。
+「还干什么？」
+「同房客吵架，」廖沙顿了顿答。
+「那你的白妈妈呢？」
+「叫人抬走了。把她放进一口棺材，抬走了。爸爸也叫人抬走了。」
+孩子朝远远什么地方一指，放声哭了。
+「拿他怎么办呢？」萨克萨奥洛夫想。
+随后孩子忽然又跑起来。拐过几个街角，他走得安静些了。萨克萨奥洛夫第二次追上他。孩子脸上是一种欢喜和恐惧的古怪混合。
+
+===Original===
+
+“Here’s the Gliukhov house,” he said to Saksaoolov, as he pointed to a huge, five-storeyed monstrosity.
+At this moment there appeared at the gates of the Gliukhov house a black-haired, black-eyed woman in a black dress, a black kerchief with white dots on her head. The boy shrank back in fear.
+“Mamma,” he whispered.
+His stepmother looked at him with astonishment.
+“How did you get here, you young whelp!” she shrieked out. “I told you to sit on the bench, didn’t I?”
+She seemed to be on the point of whipping him when she noticed that some sort of gentleman, serious and dignified in appearance, was watching them, and she spoke more softly.
+“Can’t I leave you for a half-hour anywhere without you taking to your heels? I’ve walked my feet off looking for you, you young whelp!”
+She caught the child’s very small hand in her own huge one and dragged him within the gate. Saksaoolov made a note of the house number and the name of the street, and went home.
+
+===Chinese===
+
+「这就是格柳霍夫家，」他指着那座五层的庞然大物，对萨克萨奥洛夫说。
+正在这时，格柳霍夫家大门口出现一个黑头发、黑眼睛的女人，黑裙子，头上白点的黑头巾。孩子吓得缩了缩。
+「妈妈，」他悄声说。
+继母诧异地看他。
+「你怎么跑这儿来了，小狗崽子！」她尖叫。「我叫你坐在长凳上，是不是？」
+她眼看要抽他了，忽然看见旁边站着一位先生，模样郑重体面，正看着他们，话就软了下来。
+「我离开你半个钟头都不行，你就撒腿跑？找你把我的腿都走断了，小狗崽子！」
+她拿自己那只大手攥住孩子小小的手，把他拽进大门。萨克萨奥洛夫记下了门牌和街名，回家了。
+
+### IV / 四
+
+### IV / 
+===Original===
+
+Saksaoolov liked to listen to the opinions of Fedota. When he returned home he told him about the boy Lesha.
+“She did it on purpose,” decided Fedota. “Just think what a witch she is to take the boy such a way from home!”
+“Why should she?” Saksaoolov asked.
+“It’s simple enough. What can you expect of a stupid woman! She thought the boy would get lost somewhere, and someone would pick him up. After all, she’s a stepmother. What’s a homeless child to her?”
+Saksaoolov was incredulous. He observed: “But the police would have found her out.”
+“Of course they would; but you can’t tell, she may have meant to leave town; then find her if you can.”
+Saksaoolov smiled.
+“Really,” he thought, “my Fedota should be a district attorney.”
+He fell into a doze that evening as he sat reading before a lamp. Tamar appeared to him﻿—the gentle, white Tamar﻿—and sat down beside him. Her face was strangely like Lesha’s face. She looked steadily and persistently, and awaited something. It tormented Saksaoolov to see her bright, pleading eyes, and not to know what she wanted. He rose quickly and went to the armchair where he thought he saw Tamar sitting. He stopped before her and asked loudly and with emotion:
+“What do you wish? Tell me.”
+But she was no longer there.
+“It was only a dream,” thought Saksaoolov sadly.
+
+===Chinese===
+
+萨克萨奥洛夫爱听费多塔的高见。回到家，他把廖沙的事讲给他听。
+「她是故意的，」费多塔断定。「您想想，把这么点孩子从家里带出这么远，多毒的婆娘！」
+「图什么呢？」萨克萨奥洛夫问。
+「简单得很。愚蠢的女人，还能指望什么！她当孩子走丢了，会叫人捾去。到底是个后娘。没家的孩子，碍她什么？」
+萨克萨奥洛夫不信。他说：「可警察会查出她的。」
+「当然会；可也说不准，她兴许想出城呢；那时您找去。」
+萨克萨奥洛夫笑了。
+「真的，」他想，「我这费多塔该去当检察官。」
+那天晚上，他坐在灯下读书，打起盹来。塔玛尔出现了——温柔的、洁白的塔玛尔——在他身边坐下。她的脸，古怪地像廖沙的脸。她定定地、执拗地望着，等着什么。望着她那明亮的、恳求的眼睛，却不知道她要什么，磨折着萨克萨奥洛夫。他快步起身，走向他仿佛看见塔玛尔坐着的那把扶手椅。他在她面前站住，激动地大声问：
+「你要什么？告诉我。」
+可她已经不在了。
+「不过是个梦，」萨克萨奥洛夫凄凄地想。
+
+### V / 五
+===Original===
+
+The next day, as he was leaving the academy exhibition, Saksaoolov met the Gorodischevs. He told the girl about Lesha.
+“Poor boy,” said Valeria Mikhailovna quietly. “His stepmother is trying to get rid of him.”
+“That’s yet to be proved,” said Saksaoolov.
+He felt annoyed that everyone, including Fedota and Valeria, should look so tragically upon a simple incident.
+“That’s quite evident,” said Valeria Mikhailovna warmly. “There’s no father, and only a stepmother to whom he is simply a burden. No good will come of it﻿—the boy will have a sad end.”
+“You take too gloomy a view of the matter,” observed Saksaoolov, with a smile.
+“You ought to take him to yourself,” Valeria Mikhailovna advised him.
+“I?” asked Saksaoolov with astonishment.
+“You are living alone,” Valeria Mikhailovna persisted. “You have no one. Here’s a chance for you to do a good deed at Eastertime! At least, you’ll have someone with whom to exchange the kiss of Easter.”
+“I beg you to tell me, Valeria Mikhailovna, what am I to do with a child?”
+“You might engage a governess. Fate itself is sending the boy to you.”
+Saksaoolov looked with amazement and involuntary tenderness at the girl’s flushed, animated face.
+When Tamar again appeared to him that evening he seemed already to know her wish. It was as though, in the silence of the room, he heard her tranquilly spoken words: “Do as she advised you.”
+Saksaoolov rose joyously and rubbed his drowsy eyes with his hand. He saw a sprig of white lilac on the table, and was astonished. How did it come there? Did Tamar leave it there as a sign of her wish?
+And he suddenly thought that if he married the Gorodischeva girl and took Lesha into his house he would be carrying out the will of Tamar. He breathed in the lilac’s aroma happily. He suddenly remembered that he himself had bought the sprig of lilac that same day.
+Then he argued with himself: “It really doesn’t matter that I had bought it myself; its real significance is that I had an impulse to buy it; and that later I forgot that I had bought it.”
+
+===Chinese===
+
+第二天，他从美术学院画展出来，遇见了戈罗季谢夫一家。他把廖沙的事讲给小姐听。
+「可怜的孩子，」瓦列里娅·米哈伊洛夫娜轻声说。「他继母是想甩掉他。」
+「这还得证实，」萨克萨奥洛夫说。
+人人——连费多塔带瓦列里娅——都把一桩小事看得这样悲惨，叫他着恼。
+「这不是明摆着的，」瓦列里娅·米哈伊洛夫娜热烈地说。「没有父亲，只有个继母，孩子在她纯粹是个累赘。不会有好结果的——这孩子要落个凄惨的下场。」
+「您把事情看得太阴暗了，」萨克萨奥洛夫含笑说。
+「您该把他领到自己身边，」瓦列里娅·米哈伊洛夫娜劝他。
+「我？」萨克萨奥洛夫诧异地问。
+「您一个人过，」瓦列里娅·米哈伊洛夫娜坚持道。「您身边一个人也没有。正好在复活节行一桩善事！至少，您总算有个可以互赠复活之吻的人了。」
+「那我请问您，瓦列里娅·米哈伊洛夫娜，我要个孩子做什么？」
+「可以雇个女家庭教师。是命运亲自把这孩子送给您的。」
+萨克萨奥洛夫又惊又不禁温柔地，望着姑娘那张红扑扑、活生生的脸。
+当晚塔玛尔再出现时，他仿佛已经知道她的心愿了。仿佛在屋子的寂静里，他听见她平静地说出的话：「照她劝你的做。」
+萨克萨奥洛夫欢欢喜喜地站起来，用手揉着惺忪的眼。他看见桌上一小枝白丁香，吃了一惊。它怎么来的？是塔玛尔留下的、表明心愿的记号吗？
+他忽然想，要是他娶了戈罗季谢娃家的小姐，把廖沙领进家门，他就是奉行了塔玛尔的意旨。他幸福地吸着丁香的香气。随后忽然想起来，那枝丁香是他当天自己买的。
+随后他同自己辩道：「是我自己买的，这并不打紧；要紧的是我起了买它的冲动；是后来我忘了买过它。」
+
+### VI / 六
+===Original===
+
+Next morning he went to fetch Lesha. The boy met him at the gate and showed him where he lived. Lesha’s black mamma was drinking coffee, and was quarrelling with her red-nosed lodger. Saksaoolov learnt something about Lesha from her.
+The lad lost his mother when he was three. His father married this black woman, and himself died within a year. The black woman, Irina Ivanovna, had her own son, now a year old. She was about to marry again. The wedding would take place in a few days and after the ceremony she would go with her husband to the provinces. Lesha was a stranger to her and she would rather do without him.
+“Give him to me,” suggested Saksaoolov.
+“With great pleasure,” said Irina Ivanovna with unconcealed and malignant joy.
+She added after a short silence: “Only you will pay for his clothes.”
+And so Lesha was presently installed at Saksaoolov’s. The Gorodischeva girl helped in the finding of a governess and in other details of Lesha’s comfort. This required her to visit Saksaoolov’s apartments. She assumed a different appearance in Saksaoolov’s eyes as she busied herself in these various cares. It was as though the door to her soul opened itself to him. Her eyes had become beaming and gentle, and she was permeated with almost the same tranquillity that breathed from Tamar.
+
+===Chinese===
+
+第二天一早他去接廖沙。孩子在大门口迎着他，指给他自家住的地方。廖沙的黑妈妈正喝着咖啡，同红鼻子的房客吵架。萨克萨奥洛夫从她那里打听到廖沙的一些事。
+孩子三岁上没了母亲。父亲娶了这个黑女人，不出一年自己也死了。黑女人伊琳娜·伊万诺夫娜（Irina Ivanovna）自己有个儿子，如今一岁。她就要再嫁了。婚礼几天后举行，礼成她就同丈夫外省去。廖沙于她是外人，她巴不得没有他才好。
+「把他给我吧，」萨克萨奥洛夫提出。
+「求之不得，」伊琳娜·伊万诺夫娜说，掩不住恶毒的欢喜。
+她顿了一顿又说：「只是他的衣裳钱，您得出。」
+就这样，廖沙很快安顿到了萨克萨奥洛夫家。找家庭教师、置办廖沙各样起居，都是戈罗季谢娃家小姐帮的忙。这就得常到萨克萨奥洛夫寓所来。她在这许多操劳里忙着，在萨克萨奥洛夫眼里换了一副样子。仿佛她魂灵的门，朝他自行敞开了。她的眼睛变得明净温柔，浑身透着一种恬静，几乎同塔玛尔身上呼吸着的一样。
+
+### VII / 七
+===Original===
+
+Lesha’s stories about the white mamma won over Fedota and his wife. As they put him to bed on Easter eve, they hung a white candied egg above his head.
+“It’s from the white mamma,” said Christina, “only you darling mustn’t touch it; at least not until the resurrection, when you’ll hear the bell ring.”
+Lesha lay down obediently. He looked long at the egg of joy and at last fell asleep.
+Saksaoolov was sitting alone in another room. Just before midnight an unconquerable drowsiness again closed his eyes, and he was glad that he would soon see Tamar.
+At last she came, all in white, joyous, bringing with her glad tidings from afar. She smiled gently, then bent over him, and﻿—unspeakable happiness!﻿—Saksaoolov’s lips felt a tender contact.
+A sweet voice said softly: “*Christoss Voskress!*” (Christ has risen).
+Saksaoolov, without opening his eyes stretched out his arms and embraced a slender, gentle body. It was Lesha who climbed on his knees and gave him the kiss of Easter.
+The church bell had awakened the boy. He seized the white egg and ran to Saksaoolov.
+Saksaoolov opened his eyes. Lesha laughed as he showed him the egg.
+“White mamma has sent it,” he lisped, “and I’ll give it to you, and you can give it to Aunt Valeria.”
+“Very well, my dear boy, I’ll do as you say,” said Saksaoolov.
+He put Lesha to bed, then went to Valeria Mikhailovna with Lesha’s white egg, a gift from the white mamma, but which really seemed to him at that moment to be a gift from Tamar herself.
+
+===Chinese===
+
+廖沙讲的白妈妈的故事，收服了费多塔两口子。复活节前夜安顿他睡下时，他们在他头顶上方挂了一只白色的糖蛋。
+「这是白妈妈给的，」克里斯蒂娜（Christina）说，「只是你这个小宝贝不许碰；至少得等到复活，等你听见钟响。」
+廖沙乖乖躺下。他久久望着那只喜蛋，末了睡着了。
+萨克萨奥洛夫独自坐在另一间屋里。将近午夜，一阵抵挡不住的瞌睡又阖上他的眼，他欢喜：马上要见塔玛尔了。
+她终于来了，一身白，欢欢喜喜，从远方带来喜讯。她温柔地笑着，随后俯下身来——说不出的幸福！——萨克萨奥洛夫的嘴唇觉出一个温柔的相触。
+一个甜美的嗓音轻轻说：「基督复活了！（Christoss Voskress）」
+萨克萨奥洛夫不睁眼，伸出双臂，摟住一个纤细温柔的身体。是廖沙爬上他的膝头，给了他复活的吻。
+教堂的钟把孩子敲醒了。他抓起白蛋，跑到萨克萨奥洛夫跟前。
+萨克萨奥洛夫睁开眼。廖沙笑着，把蛋举给他看。
+「白妈妈送来的，」他咿咿呀呀地说，「我送给你，你可以送给瓦列里娅姑姑。」
+「好，亲爱的孩子，我照你说的办，」萨克萨奥洛夫说。
+他安顿廖沙睡下，随后带着廖沙的白蛋——白妈妈的礼物，可这会儿在他心里，真像是塔玛尔亲自送出的礼物——到瓦列里娅·米哈伊洛夫娜家去了。
+
+## Wings / 翅膀
+===Original===
+
+A peasant girl was feeding geese, and she wept. The farmer’s daughter came by and asked, “What are you blubbering about?”
+“I haven’t got any wings,” cried the peasant girl. “Oh, I wish I could grow some wings.”
+“You stupid!” said the farmer’s daughter. “Of course you haven’t got wings. What do you want wings for?”
+“I want to fly up into the sky and sing my little songs there,” answered the little peasant girl.
+Then the farmer’s daughter was angry, and said again, “You stupid! How can you ever expect to grow wings? Your father’s only a farm-labourer. They might grow on me, but not on you.”
+When the farmer’s daughter had said that, she went away to the well, sprinkled some water on her shoulders, and stood out among the vegetables in the garden, waiting for her wings to sprout. She really believed the sun would bring them out quite soon.
+But in a little while a merchant’s daughter came along the road and called out to the girl who was trying to grow wings in the garden, “What are you doing standing out there, red face?”
+“I am growing wings,” said the farmer’s daughter. “I want to fly.”
+Then the merchant’s daughter laughed loudly, and cried out, “You stupid farm-girl; if you had wings they would only be a weight on your back.”
+The merchant’s daughter thought she knew who was most likely to grow wings. And when she went back to the town where she lived she bought some olive-oil and rubbed it on her shoulders, and went out into the garden and waited for her wings to grow.
+By and by a young lady of the Court came along and said to her, “What are you doing out there, my child?”
+When the tradesman’s daughter said that she was growing wings, the young lady’s face flushed and she looked quite vexed. “That’s not for you to do,” she said. “It is only real ladies who can grow wings.”
+And she went on home, and when she got indoors she filled a tub with milk and bathed herself in it, and then went into her garden and stood in the sun and waited for her wings to come out.
+Presently a princess passed by the garden, and when she saw the young lady standing there she sent a servant to inquire what she was doing. The servant came back and told her that as the young lady had wanted to be able to fly she had bathed herself in milk and was waiting for her wings to grow.
+The princess laughed scornfully and exclaimed, “What a foolish girl! She’s giving herself trouble for nothing.
+
+===Chinese===
+
+一个农家小姑娘在放鹅，一边放一边哭。农场主的女儿打这儿过，问：「你哭天抹泪的干什么？」
+「我没有翅膀。」农家小姑娘哭着说。「啊，真想长出翅膀来。」
+「傻丫头！」农场主的女儿说。「你当然没有翅膀。要翅膀干什么？」
+「我想飞上天去，在那儿唱我的小曲儿。」小姑娘答道。
+农场主的女儿生了气，又说：「傻丫头！你怎么指望长翅膀？你爹不过是个雇工。我兴许长得出来，你可长不出来。」
+农场主的女儿说完这话，便到井边去，往肩上洒了些水，站到园子的菜畦间，等翅膀发芽。她真心相信，太阳很快就会把翅膀晒出来的。
+可没过多久，一位商人的女儿沿路走来，朝这个正在园子里等翅膀的姑娘喊道：「你杵在那儿干什么呢，红脸蛋？」
+「我在长翅膀。」农场主的女儿说。「我想飞。」
+商人的女儿放声大笑，嚷道：「傻乡下丫头；就算长了翅膀，那也不过是你背上的累赘。」
+商人的女儿心想，她可知道谁最可能长翅膀。她回到自己住的城里，买来橄榄油，抹在肩膀上，走进花园，等翅膀长出来。
+过了不久，一位宫廷贵妇路过，对她说：「我的孩子，你在那儿做什么？」
+听说商人的女儿在长翅膀，贵妇的脸涨红了，一脸的不痛快。「那轮得到你吗，」她说。「只有真正的淑女才长得出翅膀。」
+她径直回家，进屋便倒满一盆牛奶，泡了进去，随后走进花园，立在太阳底下，等翅膀出来。
+不多时，一位公主打花园边经过，看见贵妇站在那里，便打发一个侍女去问她在做什么。侍女回来说，那位贵妇想要飞，用牛奶洗了澡，正在等翅膀长出来。
+公主轻蔑地笑了，说道：「多蠢的姑娘！白费那个劲。
+
+===Original===
+
+No one who is not a princess can ever grow wings.”
+The princess turned the matter over in her mind, and when she arrived at her father’s palace she went into her chamber, anointed herself with sweet-smelling perfumes, and then went down into the palace garden to wait for her wings to come.
+Very soon all the young girls in the country round about went out into their gardens and stood among the vegetables so that they might get wings.
+The Fairy of the Wings heard about this strange happening and she flew down to earth, and, looking at the waiting girls, she said, “If I give you all wings and let you all go flying in the sky, who will want to stay at home to cook the porridge and look after the children? I had better only give wings to one of you, namely to her who wanted them first of all.”
+So wings grew from the little peasant girl’s shoulders, and she was able to fly up into the sky and sing.
+
+===Chinese===
+
+不是公主，谁也长不出翅膀。」
+公主心里盘算着这件事。回到父王的宫里，她进了自己的闺房，浑身抹上香喷喷的香油，然后下到御花园，等她的翅膀到来。
+很快，这一带全国的姑娘们都走到自家花园里，站在菜畦中间，好长翅膀。
+翅膀仙女听说了这桩怪事，飞落人间，望着这些等候的姑娘，说道：「我要是把翅膀都给了你们，放你们满天飞，那谁还肯待在家里熬粥看孩子？我还是只给一个吧——就给头一个想要翅膀的那个。」
+于是，翅膀从小农家女的肩上长了出来。她飞上了天，在天上唱起了歌。
+
+## The Sweet-Scented Name / 芬芳的名字
+===Original===
+
+A little peasant girl lay ill in her bed. And in heaven God called an angel to His side and bade her go down to earth and dance before the little girl and amuse her. But the angel thought it unbecoming to her dignity to dance before the people of the earth.
+And God knew the proud thoughts of the angel and ordained a punishment for her. She was born into the world of men and became a little child there﻿—a princess in a royal house﻿—and she forgot all that she had known of heaven and her former life, forgot even her own name.
+Now the angel had been called by a name of purity and fragrance, and the people of the earth know no such names as these. So when she became an earthly princess she had only a human name, and was called the Princess Margaret.
+When the little princess grew up she often felt as if she wanted to remember something she had once known, but she could not think what it might be, and she became unhappy because she could not remember.
+One day she asked her father:
+“How is it we cannot hear the sunshine?”
+The king smiled at the question, but he could not answer it, and the little princess looked very grieved.
+Another day she said to her mother:
+“The roses smell very sweet; how is it I cannot see their scent?”
+And when her mother laughed at the strange question the princess felt sadder than ever.
+Some time afterwards she came to her nurse and said:
+“How is it that names are not sweet-scented?”
+The old nurse laughed at her, and again the princess was grieved that no one could answer any of her questions. Then a rumour went about the land that the king’s daughter was different from other people, and that her mind was weak. And everybody tried to think of some means to cure her and make her well.
+She was a quiet and melancholy child, and was always asking strange and unusual questions. She was thin and pale, and no one thought her beautiful. But she grew older, and at last the time came for her to marry. Many young princes came to her father’s court to woo her, but when she began to talk to them no one wanted to have her as a wife. At last a prince named Maximilian arrived, and when the princess saw him she said to him:
+“With us human beings everything seems quite separate from other things﻿—I can only *hear* words, I cannot smell them; and though I can see flowers and smell their scent, yet I cannot hear them.
+
+===Chinese===
+
+一个农家小姑娘病倒在床上。天上，上帝唤来一位天使，吩咐她下凡到人间，到小姑娘面前跳舞，逗她欢喜。可天使觉得，在凡人面前跳舞，有失她的体面。
+上帝知道天使起了骄傲的念头，便给她降下惩罚。她投生到人间，成了一个小小的人——王宫里的一位公主——把天上的事、前世的种种忘得一千二净，连自己的名字也忘了。
+这位天使原本有一个纯洁芬芳的名字，而世上的人不知道这样的名字。她成了人间的公主，便只有一个人间的名字，叫作玛格丽特公主。
+小公主长大了，常常觉得自己想要记起一件早就知道的事，却怎么也想不起是什么，为这想不起，她闷闷不乐。
+有一天她问父王：
+「为什么我们听不见阳光？」
+国王听了这问题直笑，可他答不上来，小公主满脸愁容。
+又有一天，她对母后说：
+「玫瑰这么香；为什么我看不见它们的香味？」
+母后笑她问得古怪，公主比先前更难过了。
+过了些日子，她到保姆跟前，问：
+「为什么名字没有香味呢？」
+老保姆也笑她。没有人答得出她任何一个问题，公主又难过起来。于是国内纷纷传说，国王的女儿跟别人不一样，脑子不健全。人人都想方设法要治好她。
+她是个安静忧郁的孩子，总问些稀奇古怪的问题。她又瘦又白，没人觉得她好看。可她渐渐大了，终于到了出嫁的年纪。许多年轻王子到她父亲的宫廷来向她求婚，可她一开口同他们说话，就没有一个再想要她为妻了。后来来了个王子，名叫马克西米利安，公主一见他，就对他说：
+「我们人啊，样样东西好像都同别的隔开了——话语我只能*听见*，闻不着；花朵我能看见、能闻香，却听不见它们。
+
+===Original===
+
+It makes life dull and uninteresting, don’t you think?”
+“What would make life more beautiful for you?” said Maximilian.
+The princess was silent for some time, but at last she said, “I should so much like to have a sweet-smelling name.”
+“Yes, fair princess,” said he, “the name Margaret is not nearly good enough for you. You ought to have a name of sweet fragrance, but there are no such names known upon the earth.” Then the poor little princess wept sad tears, and Maximilian felt very sorry for her, and he loved her more than anyone else in the whole world. He tried to comfort her by saying, “Do not weep, dear princess. I will try and find out if there are such names, and come and tell you of them.”
+The princess smiled through her tears and said, “If you can find for me a name which gives forth a sweet odour when it is spoken, then I will kiss your stirrup-leather.” And she blushed as she said this, for she was a princess and very proud.
+Hearing this, Maximilian grew bolder and said, “And will you then be my wife?” And the princess answered that she would.
+So Maximilian departed to search throughout all the world until he found a name which would give forth a sweet fragrance and perfume the air when it was spoken. He travelled into far lands and made inquiries of rich and poor, learned and ignorant; but everybody laughed at his quest, and told him he had set out upon a foolish errand. At last, after long journeying, he came again to the town where the princess dwelt. Just outside the town was a peasant’s cottage, and at the door stood an old white-haired man. As soon as Maximilian saw him he thought in his heart “the old man will know,” and he went up to him and told him of his quest, and how he was in search of a sweet-smelling name.
+The old man looked up gladly and answered at once, “Yes, yes; there is such a name﻿—a holy and spiritual name it is. I myself do not know this name, but my little grandchild has heard it.”
+So Maximilian went with the old man into the poor cottage, and there he saw a little peasant girl lying ill in her bed. The old man went up to her and said, “Doonia, here is a gentleman who wants to know the holy name you told me of; can you remember it and tell him?”
+The little girl looked joyfully at Maximilian and smiled sweetly at him, but she could not remember the wonderful name.
+
+===Chinese===
+
+这样日子就过得又乏味又没意思，你说是不是？」
+「什么能让日子对你变得更美呢？」马克西米利安问。
+公主沉默了好一会儿，末了说：「我多想有一个香喷喷的名字啊。」
+「是啊，美丽的公主，」他说，「玛格丽特这名字实在配不上你。你该有个芬芳的名字，可世上没有人知道这样的名字。」可怜的小公主落下伤心的泪，马克西米利安心里怜惜极了，他爱她胜过世上一切人。他安慰她说：「别哭，亲爱的公主。我去打听打听有没有这样的名字，找到就来告诉你。」
+公主破涕一笑，说：「你要是能替我找到一个说出口就吐露芬芳的名字，我就亲你的马镫皮带。」说这话时她红了脸，因为她是公主，性子很高傲。
+听了这话，马克西米利安胆子壮了，问：「那你就肯做我的妻子吗？」公主说，她肯。
+于是马克西米利安动身走遍天下，去寻一个说出口便香气四溢、满室生香的名字。他走了许多远邦异国，向富人穷人、博学的无知的一一打听；可人人都笑他这桩事，说他干的是件傻差事。走了许久许久，他终于又回到公主住的城。城外有座农舍，门口站着一个白头发老头儿。马克西米利安一见他，心里就想：「这老人准知道。」他走上前去，把自己的来由讲给他听，说他要寻一个芬芳的名字。
+老人欢喜地抬起头，立刻答道：「有，有；有这么一个名字——一个神圣属天的名字。我自己不知道，可我的小孙女听见过。」
+马克西米利安跟着老人进了那座破农舍，看见一个农家小姑娘病倒在床上。老人走到她跟前说：「杜妮娅，来了一位先生，想知道你跟我讲过的那个圣名；你还记得么，能告诉他么？」
+小姑娘欢喜地望着马克西米利安，朝他甜甜地笑，可那个奇妙的名字，她想不起来了。
+
+===Original===
+
+She told the prince that in a dream an angel had come to her and danced before her, and as she watched the angel she saw that his garment was of many colours, like a soft rainbow. Then the angel had talked to her, and had told her that soon another angel would come and visit her and would dance before her in still more beautiful colours than those she had seen. He told her the angel’s name, and as she heard the name she smelt a delicious fragrance, and all the air was filled with a sweet scent. “But now,” said the child, “I cannot remember that wonderful name, though it still makes me happy to think about it. If only I could remember it and say it myself I think I should be quite well again. But the beautiful angel will soon come, and then I shall remember the name.”
+Maximilian went away to the palace and told the princess all that had befallen him, and she came with him to the cottage to visit the sick girl. As soon as she saw the child she was filled with pity for her, and sat down by her side and petted her, and tried to think of something that would amuse her and make her forget her pain.
+By and by she got up and began to dance before the sick child, clapping her hands together, and singing. And as the little girl watched the princess she saw all kinds of lovely colours and heard many beautiful sounds. She felt very happy, and she laughed aloud in her happiness. And suddenly she remembered the name of the angel and spoke it aloud. And all the cottage was filled with a sweet scent as of flowers.
+Then the princess remembered all she had been trying to recall, and she knew that the sweet-scented name that she had been seeking was her own heavenly name, and she remembered why she had been sent upon the earth.
+The little peasant girl soon became quite well, and the princess married Maximilian and lived with him happily on the earth until the time came for her to return to her heavenly home and God’s eternal kingdom.
+
+===Chinese===
+
+她告诉王子，梦里来过一位天使，在她面前跳舞；她望着那天使，看见他的衣裳五光十色，像一道柔和的虹。后来天使对她说话，告诉她不久还会有一位天使来看她，穿比她见过的更美的颜色，在她面前跳舞。天使告诉了她那位天使的名字，她一听见那名字，就闻到一股妙不可言的香气，满空气都甜丝丝的。「可是现在，」孩子说，「那个奇妙的名字我想不起来了，不过想想它，我还是快活。要是我能想起来、亲口说出来，我想我的病就全好了。反正那位美丽的天使快来了，到那时我就会记起那名字。」
+马克西米利安回到宫里，把自己的遭遇统统告诉了公主，公主随他一同到农舍去看望病中的小姑娘。她一见到孩子就满心怜惜，在她身边坐下，抚爱她，想着法儿逗她乐，好叫她忘了疼。
+过了一会儿，她站起来，在病孩子面前跳起舞，一面拍着手，一面唱。小姑娘望着公主，看见种种可爱的颜色，听见种种好听的声音。她快活极了，快活得笑出声来。忽然，她记起了天使的名字，大声说了出来。整座农舍顿时充满花香般的甜香。
+这时公主也记起了一直想记起的一切。她明白了，她苦苦寻觅的那个芬芳的名字，就是她自己天上的名字；她也记起了自己为什么被派到人间来。
+农家小姑娘很快痊愈了。公主嫁给了马克西米利安，同他在人间幸福地生活，直到该回她天上的家、回上帝永恒国度的时候。
+
+## Turandina / 图兰蒂娜
+===Original===
+
+
+
+===Chinese===
+
+（图兰蒂娜）
+
+### I / 一
+
+### I / 
+===Original===
+
+Peter Antònovitch Bulanin was spending the summer in the country with the family of his cousin, a teacher of philology. Bulanin himself was a young advocate of thirty years of age, having finished his course at the University only two years before.
+The past year had been a comparatively fortunate one. He had successfully defended two criminal cases on the nomination of the Court, as well as a civil case undertaken at the instigation of his own heart. All three cases had been won by his brilliant pleading. The jury had acquitted the young man who had killed his father out of pity because the old man fasted too assiduously and suffered in consequence; they had acquitted the poor seamstress who had thrown vitriol at the girl her lover wished to marry; and in the civil court the judge had awarded the plaintiff a hundred and fifty roubles, saying that his rights were indisputable, though the defendant asserted that the sum had previously been paid. For all this good work Peter Antònovitch himself had received only fifteen roubles, this money having been paid to him by the man who had received the hundred and fifty.
+But, as will be understood, one cannot live a whole year on fifteen roubles, and Peter Antònovitch had to fall back on his own resources, that is, on the money his father sent him from home. As far as the law was concerned there was as yet nothing for him but fame.
+But his fame was not at present great, and as his receipts from his father were but moderate Peter Antònovitch often fell into a despondent and elegiac mood. He looked on life rather pessimistically, and captivated young ladies by the eloquent pallor of his face and by the sarcastic utterances which he gave forth on every possible occasion.
+One evening, after a sharp thunderstorm had cleared and refreshed the air, Peter Antònovitch went out for a walk alone. He wandered along the narrow field-paths until he found himself far from home.
+A picture of entrancing beauty stretched itself out before him, canopied by the bright-blue dome of heaven besprinkled with scattered cloudlets and illumined by the soft and tender rays of the departing sun. The narrow path by which he had come led along the high bank of a stream rippling along in the winding curves of its narrow bed﻿—the shallow water of the stream was transparent and gave a pleasant sense of cool freshness.
+
+===Chinese===
+
+彼得·安东诺维奇·布拉宁夏天住在乡下堂兄家——堂兄是位语文学教师。布拉宁本人是个三十岁的年轻律师，两年前才念完大学。
+过去这一年，他过得算是顺当。他受法院指派，成功地辩护了两桩刑事案件，又出于自己良心的驱使，接了一桩民事案。三桩官司都凭他出色的辩护赢了。陪审团宣告那个出于怜悯杀死父亲的年轻人无罪——只因老人斋戒过勤、苦了自己；他们宣告那个穷女裁缝无罪——她朝情人要娶的姑娘泼了镪水；民事庭里，法官判原告得一百五十卢布，说他的权利无可争议，虽然被告一口咬定这笔钱早已付过。这一番善举，彼得·安东诺维奇自己统共到手十五卢布——是那位得了一百五十卢布的人付给他的。
+可是，谁都知道，十五卢布过不了一年，彼得·安东诺维奇只好靠自己的进项，也就是靠父亲从家里寄钱。就律师本行而言，他眼下除了名声，一无所有。
+可他的名声眼下又不算大，父亲寄的钱也有限，彼得·安东诺维奇便常常陷入消沉的哀歌心境。他把人生看得相当悲观，凭他那张善于雄辩的苍白的脸，加上逢场必发的刻薄话，倒很能迷住年轻小姐们。
+一天傍晚，一场迅雷急雨过后，空气清新了。彼得·安东诺维奇独自出门散步。他沿着窄窄的田间小路信步走去，不觉离家已远。
+一幅迷人的美景在他面前铺展开来，头顶是湛蓝如洗的天穹，缀着零星的云朵，斜阳柔和的光辉照着一切。来路那条窄径沿着小溪高高的堤岸蜿蜒——浅浅的溪水清澈见底，透着一股凉爽的快意，叫人心头一爽。
+
+===Original===
+
+It looked as if one need only step into it to be at once filled with the joy of simple happiness, to feel as full of life and easy grace of movement as the rosy-bodied boys bathing there.
+Not far away were the shades of the quiet forest; beyond the river lay an immense semicircular plain, dotted here and there with woods and villages, a dusty ribbon of a road curving snakelike across it. On the distant horizon gleamed golden stars, the crosses of faraway churches and belfries shining in the sunlight.
+Everything looked fresh and sweet and simple, yet Peter Antònovitch was sad. And it seemed to him that his sadness was but intensified by the beauty around; as if some evil tempter were seeking to allure him to evil by some entrancing vision.
+For to Peter Antònovitch all this earthly beauty, all this enchantment of the eyes, all this delicate sweetness pouring itself into his young and vigorous body, was only as a veil of golden tissue spread out by the devil to hide from the simple gaze of man the impurity, the imperfection, and the evil of Nature.
+This life, adorning itself in beauty and breathing forth perfumes, was in reality, thought Peter Antònovitch, only the dull prosaic iron chain of cause and effect﻿—the burdensome slavery from which mankind could never get free.
+Tortured by such thoughts Peter Antònovitch had often felt himself as unhappy as if in him there had awakened the soul of some ancient monster who had howled piteously outside the village at night. And now he thought:
+“If only a fairytale could come into one’s life and for a time upset the ordered arrangement of predetermined Fate! Oh, fairytale, fashioned by the wayward desires of men who are in captivity to life and who cannot be reconciled to their captivity﻿—sweet fairytale, where art thou?”
+He remembered an article he had read the day before in a magazine, written by the Minister of Education; some words in it had specially haunted his memory. The article spoke of the old fairytale tradition of the forest enchantress, Turandina. She had loved a shepherd and had left for him her enchanted home, and with him had lived some happy years on earth until she had been recalled by the mysterious voices of the forest. She had gone away, but the happy years had remained as a grateful memory to mankind.
+
+===Chinese===
+
+看上去，人只消往水里一踏，立刻就会充满纯朴的幸福，像那几个正在洗澡的红皮肤孩子一样，浑身是生机，浑身是轻快的劲儿。
+不远处是静谧的林荫；河对岸铺开一片半圆形的辽阔平原，点缀着树林和村庄，一条尘土飞扬的带子似的公路蛇一般蜿蜒其上。遥远的地平线上闪着金星——那是远方教堂和钟楼的十字架，在阳光里发亮。
+一切显得那样新鲜、甜美、单纯，可彼得·安东诺维奇心里发闷。他只觉得，四围的美越发加重了他的愁绪，仿佛有个恶毒的诱惑者，正拿迷人的幻景诱他入彀。
+因为在彼得·安东诺维奇看来，这人世的一切美、这一切悦目的魔力、这一切流进他年轻旺盛的身体里的柔甜，不过是一层金纱，是魔鬼铺开来遮住世人朴素的眼睛，好叫他们看不见自然的污秽、残缺与丑恶。
+这披着美、吐着香的生命，其实——彼得·安东诺维奇想——不过是因果相衔的沉闷乏味的铁链，是人类永远挣不脱的苦役。
+被这些念头折磨着，彼得·安东诺维奇常常觉得自己不幸得很，仿佛他体内醒来了某个上古巨兽的灵魂，夜里在村外哀号。此刻他想：
+「要是童话能闯进人的生命里，把那命定的秩序搅乱一时，该有多好！啊，童话，被生活的囚禁、又不肯安于囚禁的人们的任性愿望编成的童话——甜蜜的童话，你在哪里？」
+他想起前一天在杂志上读到的一篇文章，作者是国民教育大臣；里面有几句话特别盘踞在他记忆里。文章讲的是森林仙子图兰蒂娜的古老传说。她爱过一个牧人，为他离开了施了魔法的家，同他在人间过了几年幸福的日子，直到森林的神秘呼声把她召回。她走了，可那几年幸福留在人间，成了人们感念的回忆。
+
+===Original===
+
+Peter Antònovitch gave himself up to the fancy﻿—oh for the fairytale, for a few enchanted years, a few days﻿ ﻿… ! And he cried aloud and said:
+“Turandina, where art thou?”
+
+===Chinese===
+
+彼得·安东诺维奇沉入了痴想——啊，来一场童话吧，来几个魔法之年、几天也好……！他放声喊道：
+「图兰蒂娜，你在哪里？」
+
+### II / 二
+
+### II / 
+===Original===
+
+The sun was low down in the sky. The calm of even had fallen on the spreading fields. The neighbouring forest was hushed. No sound was heard, the air was still, and the grass still sparkling with raindrops was motionless.
+It was a moment when the desires of a man fulfil themselves, the one moment which perhaps comes once in his life to every man. It seemed that all around was waiting in a tension of expectation.
+Looking before him into the shining misty vapour, Peter Antònovitch cried again:
+“Turandina, where art thou?”
+And under the spell of the silence that encompassed him, his own separate individual will became one with the great universal Will, and with great power and authority he spoke as only once in his life a man has power to speak:
+“Turandina, come!”
+And in a sweet and gentle voice he heard the answer:
+“I am here.”
+Peter Antònovitch trembled and looked about. Everything seemed again quite ordinary and his soul was as usual the soul of a poor human being, separate from the universal Soul﻿—he was again an ordinary man, just like you and me, who dwell in days and hours of time. Yet before him stood she whom he had called.
+She was a beautiful maiden, wearing a narrow circlet of gold upon her head, and dressed in a short white garment. Her long plaits of hair came below her waist and seemed to have taken to themselves the golden rays of the sunlight. Her eyes, as she gazed intently at the young man, were as blue as if in them a heaven revealed itself, more clear and pure than the skies of earth. Her features were so regular and her hands and feet so well-formed, so perfect were the lines of the figure revealed by the folds of her dress that she seemed an embodiment of perfect maiden loveliness. She would have seemed like an angel from heaven had not her heavy black eyebrows met and so disclosed her witchery; if her skin had not been dark as if tanned by the rays of a burning sun.
+Peter Antònovitch could not speak for wonder at her, and she spoke first:
+“Thou didst call me and so I came to thee. Thou calledst to me just when I was in need of an earthly shelter in the world of men. Thou wilt take me to thy home. I have nothing of my own except this crown upon my brow, this dress, and this wallet in my hand.”
+She spoke quietly, so quietly that the tones of her voice could not have been heard above earthly sounds.
+
+===Chinese===
+
+太阳西沉。黄昏的宁静落在漫展的田野上。近处的森林静默了。四下无声，空气凝住，缀着雨珠的青草也一动不动。
+这是人的愿望自己成全自己的一刻，也许一生只降临一次的一刻。仿佛四围一切都在紧张的期待里屏息等待。
+彼得·安东诺维奇望着前方闪亮的薄雾，又喊了一声：
+「图兰蒂娜，你在哪里？」
+在包围着他的静默的法力之下，他个人渺小的意志同那伟大的宇宙意志合而为一，于是他以巨大的力量与威权，说出了一生中只有一次才说得出的话：
+「图兰蒂娜，来！」
+他听见一个甜美温柔的声音答道：
+「我在这里。」
+彼得·安东诺维奇浑身一颤，环顾四周。一切又显得平平常常，他的灵魂又照旧是穷苦凡人的灵魂，同宇宙的大灵魂隔开——他又是个寻常人了，同你、同我一样，住在时与日的一分一秒里。可是，他唤的那个人，就站在他面前。
+那是一位美丽的少女，头上箍着一圈窄窄的金冠，身上穿一件短短的白衣。长长的发辫垂过腰际，仿佛把太阳的金光都收进了自己身上。她凝望着年轻人，那双眼睛蓝得像里面展开了一方天空，比人间的天更清、更纯。她的眉目那样端正，手足那样匀停，衣裙褶裥里透出的身段线条那样完美，她简直就是少女之美的化身。要不是那两道浓黑的眉毛几乎连在一起，泄露了她的魔力；要不是她的皮肤黝黑，像被烈日灼过，她真要算一位天上的天使了。
+彼得·安东诺维奇惊奇得说不出话来，倒是她先开了口：
+「你唤了我，我便来了。你唤我，恰在我需要在人间寻一个安身之处的时候。你要带我回你的家。我一无所有，只有额上这顶冠冕、这身衣裳，和手里这个小包。」
+她说得那样轻，轻得人世的声响一高就能盖过她的嗓音。
+
+===Original===
+
+But so clear was her speech and so tender its tone that even the most indifferent man would have been touched by the least sound of her voice.
+When she spoke about going home with him and of her three possessions, Peter Antònovitch saw that she held in her hand a little bag of red leather drawn together by a golden cord﻿—a very simple and beautiful little bag; something like those in which ladies carry their opera-glasses to the theatre.
+Then he asked:
+“And who art thou?”
+“I am Turandina, the daughter of King Turandon. My father loved me greatly, but I did that which was not for me to do﻿—out of simple curiosity I disclosed the future of mankind. For this my father was displeased with me and drove me from his kingdom. Some day I shall be forgiven and recalled to my father’s home. But now for a time I must dwell among men, and to me have been given these three things: a golden crown, the sign of my birth; a white garment, my poor covering; and this wallet, which contains all that I shall need. It is good that I have met with thee. Thou art a man who defendeth the unhappy, and who devoteth his life to the triumph of Truth among men. Take me with thee to thy home; thou wilt never regret thy deed.”
+Peter Antònovitch did not know what to do or what to think. One thing was clear: this maiden, dressed so lightly, speaking so strangely, must be sheltered by him; he could not leave her alone in the forest, far from any human dwelling.
+He thought she might be a runaway, hiding her real name and inventing some unlikely story. Perhaps she had escaped from an asylum, or from her own home.
+There was nothing in her face or in her appearance, however, except her scanty clothing and her words, to indicate anything strange in her mind. She was perfectly quiet and calm. If she called herself Turandina it was doubtless because she had heard someone mention the name, or she might even have read the fairy-story of Turandina.
+
+===Chinese===
+
+可她的话那样清朗，语调那样温存，就是最冷漠的人，听了她最轻的一声，也要动心。
+她说到随他回家、说到她那三样东西时，彼得·安东诺维奇才看清她手里提着一只小小的红皮包，用一根金绳束口——顶简单、顶漂亮的小包，有些像太太们上戏园子装望远镜用的那种。
+他问：
+「那么你是谁呢？」
+「我是图兰蒂娜，图兰东国王的女儿。父亲极疼我，可我做了不该做的事——出于单纯的好奇，我泄露了人类的未来。父亲为此恼了我，把我赶出他的王国。总有一天，我会得到宽恕，被召回父亲的家。可眼下我得在人间住些时候。他们给了我这三样东西：一顶金冠，是我出身的凭证；一件白衣，是我寒素的遮身之物；还有这个小包，我要用的一切都在里面。遇见你，真好。你是个护卫不幸者的人，是把一生献给让真理在人间得胜的人。带我回你的家吧；你永远不会后悔这件事。」
+彼得·安东诺维奇不知如何是好，也不知怎么想。只有一点清楚：这位衣衫单薄、言语古怪的姑娘，必须由他收留；他不能把她一个人摞在林子里，四下不见人烟。
+他想，她也许是个从家里跑出来的，隐了真名，编了一套不像话的故事。兴许是从疯人院逃的，或是从自己家里逃的。
+可她的脸、她的仪态，除了衣着的单薄和她的言语，没有一点显示她神志反常。她安安静静，从容不迫。她自称图兰蒂娜，多半是听谁说起过这名字，兴许还读到过图兰蒂娜的童话呢。
+
+### III / 三
+
+### III / 
+===Original===
+
+With such thoughts in his mind Peter Antònovitch said to the beautiful unknown:
+“Very well, dear young lady, I will take you home with me. But I ought to warn you that I do not live alone, and therefore I advise you to tell me your real name. I’m afraid that my relatives will not believe that you are the daughter of King Turandon. As far as I know there is no such king at the present time.”
+Turandina smiled as she said:
+“I have told thee the truth, whether thy people believe it or not. It is sufficient for me that thou shouldst believe. And if thou believest me, thou wilt defend me from all evil and from all unhappiness, for thou art a man who hast chosen for thyself the calling in which thou canst uphold the truth and defend the weak.”
+Peter Antònovitch shrugged his shoulders.
+“If you persist in this story,” answered he, “I must wash my hands of the matter, and I cannot be answerable for any possible consequences. Of course I will take you home with me until you can find a more suitable place, and I will do all I can to help you. But as a lawyer I very strongly advise you not to hide your real name.”
+Turandina listened to him with a smile, and when he stopped speaking she said:
+“Do not be at all anxious; everything will be well. Thou wilt see that I shall bring happiness to thee if thou canst show me kindness and love. And do not speak to me so much about my real name. I have spoken the truth to thee, and more I may not say, it is forbidden me to tell thee all. Take me home with thee. Night is coming on; I have journeyed far and am in need of rest.”
+Peter Antònovitch was quick to apologise.
+“Ah, pardon me, please. I am sorry that this is such an out-of-the-way place; it’s quite impossible to get a carriage.”
+He began to walk in the direction of his home, and Turandina went with him. She did not walk as though she were tired; her feet seemed hardly to touch the ground, though they had to walk over stiff clay and sharp stones, and the moist grass and rain-soaked pathway did not seem to soil her little feet.
+When they reached the high bank of the river and could see the first houses of the village, Peter Antònovitch glanced uneasily at his companion and said somewhat awkwardly:
+“Pardon me, dear young lady﻿ ﻿…”
+Turandina looked at him, and with a little frown interrupted him, saying reproachfully:
+“Hast thou forgotten who I am and what is my name?
+
+===Chinese===
+
+彼得·安东诺维奇揣着这些念头，对美丽的陌生姑娘说：
+「好吧，亲爱的小姐，我带您回家。不过我得提醒您，我不是一个人住，所以奉劝您把真名告诉我。只怕我的亲眷不会相信您是图兰东国王的女儿。据我所知，如今可没有这么一位国王。」
+图兰蒂娜笑了，说：
+「我已对你说了实话，信不信随你的人。只要你信，就够了。你若信我，就会护我不遭一切凶厄、一切不幸，因为你是个选定了伸张真理、护卫弱者这一行当的人。」
+彼得·安东诺维奇耸耸肩。
+「您要坚持这么说，」他答道，「那我就管不着了，往后有什么后果，我也担待不起。带您回家自然没问题，住到您找到更合适的地方为止，我尽力帮您。不过，作为律师，我劝您一句：千万别隐真名。」
+图兰蒂娜含笑听他说完，说：
+「别担心；一切都会好的。你若能善待我、爱我，你自会看到我给你带来幸福。别再跟我纠缠什么真名了。我对你说的句句是实话，多的却不能说，把一切告诉你，是我被禁止的。带我回家吧。天快黑了；我走了远路，需要歇息。」
+彼得·安东诺维奇忙不迭地赔不是。
+「啊，请您原谅。可惜这地方太偏，马车是万万叫不到的。」
+他朝家的方向走去，图兰蒂娜随行。她走得毫无倦态；那双脚仿佛不沾地似的，虽然一路是硬泥和尖石，湿漉漉的草和雨浸的小径，竟也玷污不了她那双小小的脚。
+走到河岸高处，望得见村里头几座房子时，彼得·安东诺维奇不安地瞟了同伴一眼，讷讷地说：
+「对不起，亲爱的小姐……」
+图兰蒂娜望着他，微微蹙眉，打断他，带着责备说：
+「你忘了我是谁、叫什么名字？
+
+===Original===
+
+I am Turandina, and not ‘dear young lady.’ I am the daughter of King Turandon.”
+“Your pardon, please, Mademoiselle Turandina﻿—it is a very beautiful name, though it is never used now﻿—I wanted to ask you a question.”
+“Why dost thou speak so to me?” asked Turandina, interrupting him once more. “Speak not as to one of the young ladies of thy acquaintance. Say ‘thou’ to me, and address me as a true knight would speak to his fair lady.”
+She spoke with such insistence and authority that Peter Antònovitch felt compelled to obey. And when he turned to Turandina and for the first time spoke to her intimately and called her by her name, he at once felt more at ease.
+“Turandina, hast thou not a dress to wear? My people would expect thee to wear an ordinary dress.”
+Turandina smiled once more and said:
+“I don’t know. Isn’t my one garment enough? I was told that in this wallet I should find everything that I should need in the world of men. Take it and look within; perhaps thou wilt find there what thou desirest.”
+With these words she held out to him her little bag. And as he pulled apart the cord and opened it, Peter Antònovitch thought to himself, “It will be good if someone has put in some kind of frock for her.”
+He put his hand into the wallet and feeling something soft he drew out a small parcel, so small that Turandina could have closed her hand over it. And when he unwrapped the parcel, there was just what he wanted, a dress such as most young girls were wearing at that time.
+He helped Turandina to put it on, and he fastened it for her, for, of course, it buttoned at the back.
+“Is that all right now?” asked Turandina.
+Peter Antònovitch looked regretfully at the little bag. It looked much too small to hold a pair of shoes. But he put in his hand again and thought, “A pair of sandals would do nicely.”
+His fingers touched a little strap, and he drew forth a tiny pair of golden sandals. And then he dried her feet and put on the sandals and fastened the straps for her.
+“Now is everything all right?” asked Turandina again.
+There was such a humility in her voice and gesture as she spoke that Peter Antònovitch felt quite happy. It would be quite easy to manage her now, he thought. So he said, “Oh yes; we can get a hat later on.”
+
+===Chinese===
+
+我是图兰蒂娜，不是『亲爱的小姐』。我是图兰东国王的女儿。」
+「请您原谅，图兰蒂娜小姐——这名字很美，虽说如今没人用了——我想请教您一件事。」
+「你为什么这样同我说话？」图兰蒂娜又一次打断他。「别像同你相熟的小姐们那样。对我说『你』，像一位真正的骑士对他的意中人说话那样。」
+她说得那样执拗、那样有威严，彼得·安东诺维奇不由得从命。等他转向图兰蒂娜，头一回亲密地对她说话、唤她的名字时，他顿时自在多了。
+「图兰蒂娜，你没有换穿的衣裳吗？我家里人会指望你穿一身寻常的衣服。」
+图兰蒂娜又笑了，说：
+「我不知道。我这一件还不够吗？他们告诉我，人间要用的东西，这小包里样样都有。拿去瞧瞧吧，也许你要的就在里面。」
+说着她把小包递给他。彼得·安东诺维奇解开绳口打开包，心里想着：「要是有人给她塞了件袍子进去，那才好呢。」
+他把手伸进包里，摸到一样软软的东西，掏出一个小包，小得图兰蒂娜一只手就能攒没。他打开小包——正合他的心愿：一条如今大多数姑娘都穿的那种裙子。
+他帮图兰蒂娜穿上，替她系好——衣扣自然是开在背后的。
+「这下都好了？」图兰蒂娜问。
+彼得·安东诺维奇惋惜地看看小包。它那么小，连一双鞋也装不下。可他又把手伸进去，心想：「一双凉鞋也凑合。」
+指尖碰到一根小带子，他抽出一双小小的金凉鞋。他给她擦干脚，穿上凉鞋，系好鞋带。
+「这下什么都好了？」图兰蒂娜又问。
+她说话的声音和姿态里透着那样的温顺，彼得·安东诺维奇心里美滋滋的。如今她好摆布了，他想。于是他说：「啊，都好了；帽子回头再想办法。」
+
+### IV / 四
+===Original===
+
+And so there came a fairy-story into the life of a man. Of course, it seemed sometimes as if the young lawyer’s life were quite unsuited for such a thing. His relatives were utterly unable to believe the account their young guest gave of herself, and even Peter Antònovitch himself lacked faith. Many times he begged Turandina to tell him her real name, and he played various tricks on her to trap her into confessing that her story was not really true. But Turandina was never angry at his persistence. She smiled sweetly and simply, and with great patience said over and over again:
+“I have told you the truth.”
+“But where is the land over which King Turandon reigns?” Peter Antònovitch would ask.
+“It is far away,” Turandina would answer, “and yet if you wish it, it is near also. But none of you can go thither. Only we who have been born in the enchanted kingdom of King Turandon can ever get to that wonderful country.”
+“But can you not show me how to go there?” asked Peter Antònovitch.
+“No, I cannot,” answered Turandina.
+“And can you return yourself?” said he.
+“Now, I cannot,” said she, “but when my father calls me, I shall return.”
+There was no sadness in her voice and expression, nor any joy, as she spoke of her expulsion from the enchanted land and of her return. Her voice was always calm and gentle. She looked on all she saw with inquiring eyes, as if seeing everything for the first time, but with a quiet calmness, as if knowing that she would soon become accustomed to all new and strange things, and would easily recognise them again. When she once knew a thing she never made a mistake nor confused it with anything else. All ordinary rules of conduct that people told her or that she herself noticed, were lightly and easily followed, as if she had been accustomed to them from her childhood. She remembered names and faces of people after having once seen them.
+Turandina never quarrelled with anyone, and she never said anything untrue. When she was advised to use the ordinary Society evasions she shook her head and said:
+“One must never say what is untrue. The earth hears everything.”
+At home and in the company of others Turandina behaved with such dignity and graciousness that all who could believe in a fairytale were obliged to believe that they were in the presence of a beautiful princess, the daughter of a great and wise king.
+
+===Chinese===
+
+就这样，童话走进了一个人的生活。当然，有时也显得这位年轻律师的生活同童话全不相配。他的亲眷死活不信这位年轻客人对自己的说法，连彼得·安东诺维奇自己也缺那点信心。多少回他求图兰蒂娜说出真名，还设下种种圈套，想诱她承认那故事并非实情。可图兰蒂娜从不为他的纠缠动气。她甜甜地、纯纯地笑着，极有耐心地一遍遍说：
+「我对你说的是实话。」
+「可图兰东国王统治的国家在哪儿呢？」彼得·安东诺维奇问。
+「很远，」图兰蒂娜答，「可只要你想，它也很近。不过你们谁也去不了。只有我们这些生在图兰东国王魔法之国里的人，才到得了那奇妙的国度。」
+「那你不能指点我怎样去吗？」彼得·安东诺维奇问。
+「不能。」图兰蒂娜答。
+「那你自己回得去吗？」他说。
+「现在回不去，」她说，「可等父亲召我，我就回去。」
+说起她被逐出魔法之国、说起她的归去，她的声音和神色里既无悲伤，也无欢喜。她的声音永远平静温柔。她看什么都用探询的眼光，仿佛件件都是头一回见，却又安安静静，仿佛知道自己很快就会惯了这一切新鲜生疏的东西，再见时轻易就能认出。一样东西她一经认得，便再不会认错，也不会同别样混淆。人们告诉她的、或她自己留意到的种种寻常规矩，她都轻轻巧巧地照办，仿佛自幼便惯熟。人的姓名脸孔，她见过一遍就记住了。
+图兰蒂娜从不与人争吵，也从不说不真的话。有人劝她学学社交场上的敷衍搪塞，她摇摇头说：
+「人永远不能说不真的话。大地什么都听得见。」
+无论在家还是在人前，图兰蒂娜的举止那样雍容仁和，凡肯相信童话的人，都不得不相信自己是在一位美丽公主、一位伟大而睿智的国王的女儿面前。
+
+===Original===
+
+But the fairytale was somewhat difficult to reconcile with the ordinary life of the young lawyer and his people. There was a perpetual struggle between the two, and many difficulties arose in consequence.
+
+===Chinese===
+
+可是，这童话同年轻律师和他亲眷们的寻常日子，总有点合不拢。两者之间长年角着劲，种种为难也就跟着来了。
+
+### V / 五
+===Original===
+
+When Turandina had been living with the family for a few days, an official came to the house and said to the servant:
+“They say there’s a young lady visitor here. She must send in her passport and have it signed.”
+The servant told her mistress, who spoke to her husband about the matter. He asked Peter Antònovitch about the passport, and the latter went to find Turandina and ask her. Turandina was sitting on the verandah reading a book with much enjoyment.
+“Turandina,” said Peter Antònovitch, going out to her. “The police have sent to ask for your passport. It must be sent to be signed.”
+Turandina listened very attentively to what Peter Antònovitch had to say. And then she asked:
+“What is a passport?”
+“Oh, a passport,” said he, “don’t you know, is﻿—a passport. A paper on which is written your name and your father’s name, your age, your rank. You can’t possibly live anywhere without a passport.”
+“If it’s necessary,” said Turandina calmly, “then, of course, it ought to be in my little bag. Look, there’s the bag, take it and see if the passport is inside.”
+And in the wonderful little bag there was found a passport﻿—a small book in a brown cover, which had been obtained in the province of Astrakhan, in which was inscribed the name of the Princess Tamara Timofeevna Turandon, seventeen years of age, and unmarried. Everything was in order: the seal, the official signature, the signature of the princess herself, and so on, just as in all passport books.
+Peter Antònovitch looked at Turandina and smiled:
+“So that’s who you are,” said he, “you are a princess, and your name is Tamara.”
+But Turandina shook her head.
+“No,” said she, “I’ve never been called Tamara. That passport doesn’t tell the truth; it’s only for the police and for those people who do not know and cannot know the truth. I am Turandina, the daughter of King Turandon. Since I have lived in this world I have learnt that people here don’t want to know the truth. I don’t know anything about the passport. Whoever put it in my little bag must have known that I should need it. But for thee, my word should be enough.”
+After the passport had been signed Turandina was known as the princess, or Tamara Timofeevna, but her own people continued to call her Turandina.
+
+===Chinese===
+
+图兰蒂娜在这家住下没几天，家里来了个官员，对仆人说：
+「听说府上来了一位小姐。请她交护照来签字。」
+仆人回禀太太，太太同丈夫商量，丈夫问彼得·安东诺维奇护照的事，彼得便去找图兰蒂娜。图兰蒂娜正坐在凉台上，津津有味地读一本书。
+「图兰蒂娜，」彼得·安东诺维奇走到她跟前说，「警察局来要你的护照，得送去签字。」
+图兰蒂娜专心听完，问：
+「护照是什么？」
+「哦，护照，」他说，「你不知道吗，就是——护照嘛。一个小本子，写着你的名字、父名、年纪、身份。没有护照，你哪儿也住不成。」
+「要是必需的话，」图兰蒂娜平平静静地说，「那它自然在我小包里。喏，包在这儿，拿去看看护照在不在里面。」
+那只奇妙的小包里果然有护照——棕色封面的小册子，是阿斯特拉罕省发的，里面写着：塔玛拉·季莫费耶夫娜·图兰东公主，十七岁，未婚。样样齐全：火漆印、官员签字、公主亲笔签名，等等，同一切护照册子一模一样。
+彼得·安东诺维奇看着图兰蒂娜，笑了：
+「原来如此，」他说，「你是位公主，名叫塔玛拉。」
+图兰蒂娜却摇头。
+「不，」她说，「从来没人叫过我塔玛拉。那护照说的不是真话；它只是给警察、给那些不知道也无从知道真相的人预备的。我是图兰蒂娜，图兰东国王的女儿。自到这世上来，我知道了这里的人不想知道真相。护照的事我一点不晓得。把它放进我小包里的那位，想必知道我用得着它。可对你，我的话就该够了。」
+护照签过字后，图兰蒂娜便以公主相称，或称塔玛拉·季莫费耶夫娜，可自家人照旧叫她图兰蒂娜。
+
+### VI / 六
+===Original===
+
+Her own people﻿—for they came to be her own people. The fairytale came into a man’s life, and as often happens in a fairytale, so it now occurred in life. Peter Antònovitch fell in love with Turandina and Turandina loved him also. He made up his mind to marry her, and this led to slight difficulties in the family.
+The teacher-cousin and his wife said: “In spite of her mysterious origin and her obstinate silence about her family, your Turandina is a very dear girl, beautiful, intelligent, very good and capable, and well brought up. In short, she is everything that one could wish. But you ought to remember that you have no money, and neither has she.
+“It will be difficult for two people to live in Petersburg on the money your father allows you.
+“Especially with a princess.
+“You must remember that in spite of her sweet ways she’s probably accustomed to live in good style.
+“She has very small soft hands. True, she has been very modest here, and you say she was barefoot when you met her first and had very little clothing. But we don’t know what kind of garments she will want to wear in a town.”
+Peter Antònovitch himself was rather pessimistic at first. But by and by he remembered how he had found a dress for Turandina in the little bag. A bold thought came into his mind, and he smiled and said:
+“I found a house-frock for Turandina in her little bag. Perhaps if I were to rummage in it again I might find a ball-dress for her.”
+But the teacher’s wife, a kind young woman with a genius for housekeeping, said:
+“Much better if you could find some money. If only she had five hundred roubles we could manage to get her a good trousseau.”
+“We ought to find five hundred thousand﻿—for a princess’s dowry,” said Peter Antònovitch, laughing.
+“Oh, a hundred thousand would be quite enough for you,” laughed his cousin in reply.
+Just then Turandina came quietly up the steps leading from the garden, and Peter Antònovitch called to her and said:
+“Turandina, show me your little bag, dear. Perhaps you have a hundred thousand roubles there.”
+Turandina held out her little bag to him and said:
+“If it’s necessary, you will find it in the bag.”
+And Peter Antònovitch again put his hand into the little bag and drew forth a large packet of notes. He began to count them, but without counting he could see they represented a large quantity of money.
+
+===Chinese===
+
+自家人——因为她果然成了自家人。童话走进了人的生活，而且像童话里常有的那样，如今在生活里也应验了：彼得·安东诺维奇爱上了图兰蒂娜，图兰蒂娜也爱他。他决意娶她，家里于是起了一点小风波。
+教师堂兄两口子说：「别看她来历神秘、问她家世又死不肯说，你这个图兰蒂娜是个顶可爱的姑娘，漂亮、聪明、心地极好、又能干，教养也好。总之，人要什么样她就是什么样。可你得记住，你没有钱，她也没有。
+「靠你父亲给的那点钱，两个人在彼得堡过日子，难。
+「尤其还带着一位公主。
+「你别看她温温柔柔，多半是过惯了好日子的。
+「她那双手又小又软。不错，她在这儿很俭朴，你也说她跟你相遇时光着脚，衣裳也没几件。可到了城里，她要穿什么衣裳，咱们谁说得准。」
+彼得·安东诺维奇起初自己也挺悲观。可后来他想起，是怎样从那只小包里给图兰蒂娜找出家常裙子的。他心里冒出一个大胆的念头，笑道：
+「我从她小包里给图兰蒂娜找出了一件家常袍子。说不定再翻一翻，还能给她翻出一件舞衣来呢。」
+可教师太太——一位精于持家的好心年轻妇人——说：
+「能翻出钱来才好呢。她只要有五百卢布，咱们就能给她置办一份像样的嫁妆。」
+「要翻就翻五十万——公主的嫁妆嘛。」彼得·安东诺维奇笑道。
+「嗐，十万就尽够你们花的了。」堂兄也笑着回敬。
+正说着，图兰蒂娜从花园里悄悄走上台阶，彼得·安东诺维奇唤住她，说：
+「图兰蒂娜，亲爱的，把你的小包给我。说不定里面就有十万卢布呢。」
+图兰蒂娜把小包递给他，说：
+「要是必需，包里自会有的。」
+彼得·安东诺维奇又把手伸进小包，抽出一大沓钞票。他数起来，其实不数也看得出，那是好大一笔钱。
+
+### VII / 七
+===Original===
+
+So this great fairytale came into the young man’s life. And though it didn’t seem well suited to the taking-in of a fairytale, yet room was found for it somewhere. The fairytale bought a place in his life﻿—with its own charm and the treasures of the enchanted bag.
+Turandina and the young lawyer were married. And Turandina had first a little son and then a daughter. The boy was like his mother, and grew up to be a gentle dreamy child. The girl was like her father, gay and intelligent.
+And so the years went by. Every summer, when the days were at their longest, a strange melancholy overshadowed Turandina. She used to go out in the mornings to the edge of the forest and stand there listening to the forest voices. And after some time she would walk home again slowly and sadly.
+And once, standing there at midday, she heard a loud voice calling to her:
+“Turandina, come. Your father has forgiven you.”
+And so she went away and never returned. Her little son was then seven years old and her daughter three.
+Thus the fairytale departed from this life and never came back. But Turandina’s little son never forgot his mother.
+Sometimes he would wander away by himself so as to be quite alone. And when he came home again there was such an expression upon his face that the teacher’s wife said to her husband in a whisper:
+“He has been with Turandina.”
+
+===Chinese===
+
+就这样，这场大童话走进了年轻人的生活。这生活虽然显得不配收留童话，可它到底还是给童话腾出了地方。童话用它的魔力和魔法小包里的财宝，在生活里买下了一席之地。
+图兰蒂娜同年轻律师结了婚。图兰蒂娜先生了一个小儿子，又生了一个女儿。男孩像母亲，长成个温柔爱梦想的孩子；女孩像父亲，快活，聪明。
+就这样一年年过去。每年夏天，白昼最长的时候，一种莫名的忧郁便笼罩图兰蒂娜。她常常一早到林边去，站在那里听森林的声音。过一阵，再缓缓地、郁郁地走回家。
+有一回，正午时分站在那里，她听见一个响亮的声音唤她：
+「图兰蒂娜，来吧。你父亲宽恕你了。」
+她就这样走了，再没有回来。那时她的小儿子七岁，女儿三岁。
+童话就这样离开了这生活，再没有回来。可图兰蒂娜的小儿子从没忘记母亲。
+有时他独自走开，想一个人待着。等回到家，他脸上的神情总是那样，惹得教师太太悄声对丈夫说：
+「他见图兰蒂娜去了。」
 
 ## Lohengrin / 罗恩格林
 ===Original===
@@ -4969,284 +6790,271 @@ Perhaps Mashenka was a little disappointed also that everything had turned out s
 秘密里没有任何可怕的东西，玛申卡同母亲都欢喜。女婿是个做工的，母亲本想再咕哝几句，可玛申卡担保说，他的装订做的是艺术路子，这门营生还能做大，母亲也就让自己顺了这口气。只有谢廖沙实实在在失望；他梦想的是夜间出征，如今再也没有钻人家窗户的机会了。
 样样事情到头来这样简单平常，说不定玛申卡也有点失望。可不管怎样，罗恩格林永远是她的罗恩格林，她梦里的形象永远不会褪色；因为爱情不但比死亡更有力量，还能战胜平常日子里那可怕的沉闷。
 
-## On the Other Side of the River Mairure / 迈鲁雷河彼岸
+## Who Art Thou? / 你是谁？
 ===Original===
 
 
 
 ===Chinese===
 
-迈鲁雷河彼岸
+你是谁？
 
 ### I / 一
 
 ### I / 
 ===Original===
 
-The two weeks spent by my brother Sin and myself in the magnificent capital, a vicious if splendid city, passed by as quickly and confusedly as the story of a dream. It was astonishing and bewildering to us, this proud imperial city full of human ingenuity and enticement, and we felt far from it, not only because our native villages were far away, but because our morals and customs were further still removed. Alack, too late I learned that the town was not simply wonderful, glorious, noisy, populous, but also fearsone and terrible to the young untried heart fresh with the innocence of the country. It was my fate to endure incomparable temptation and mortification. But my young brother! Ah, that I had never brought him with me to this place!
-Our friend Sarroo, with whom we stayed, wished to show us some return for the hospitality which he enjoyed when he had been staying some time back up in our own country. He gave himself up to us entirely, and we were, you may say, inseparable; he put himself to infinite trouble that we might miss nothing in this great and wonderful town. Other men await the departure of their guests with scarcely feigned impatience, but our good friend was even mortified because we could not stay the whole year round with him and witness the cycle of pageants, festivities, and offerings of sacrifice.
-Sarroo showed us everything: the temples of gracious and ingracious gods, the woods sacred to mysterious spirits, the dark towers of tranquillity, the sweet-smelling gardens of voluptuous delight, the taverns where caresses may be bought for money, bazaars full of beautiful cloth and carpets, weapons, precious stones, perfumes, chattering birds, monkeys, slaves of all skins and colours, from delicate rose to darkest black, coffeehouses, shows﻿—strange sights without number. But the calamity that befell us lay not in the many things that we saw. I have not yet mentioned the singular temptation that involved ourselves and our villages in the greatest unhappiness.
-O that I had never visited that town! Or that I had not brought with me a child so weak to withstand temptation!
-One morning our friend Sarroo said to us: “Today I will show you the imperial menagerie”﻿—at that time the menagerie might be seen not only by ourselves but by foreigners.
-My brother Sin agreed with shouts of pleasure.
+One year follows after another, the centuries pass away, and still to man is never revealed the mystery of the world and the greater mystery of his own soul.
+Man seeks and questions, but does not find an answer. Wise men are as children; they do not know. And there are some people who have not even got so far as to ask the question:
+“Who am I?”
+It was the end of May and already hot weather in the large town. In the side-street it was hot and stifling, and still worse in the courtyard. The brownish-red iron roofs of the five-storey stone buildings on each of the four sides of the yard were burning hot, as were also the large cobblestones of its dirty pavement. A new house was being built at the side, just such another ugly heap of pretension, a modern building with an ugly front. From this building came a pungent smell of lime and dry brick-dust.
+Several children were running about in the yard, shrieking and quarrelling. They belonged to the doorkeeper, the servants, and the humbler inhabitants of the building. Little twelve-year-old Grishka, the son of Anushka, the cook at No. 17, looked out on them all from the fourth-floor kitchen window. He lay on his stomach in the window-seat, his thin little legs in their short dark-blue knickers, and his bare feet stretched out behind him.
+Grishka’s mother wouldn’t let him go out into the yard this morning; she was in a bad temper. She remembered that Grishka had broken a cup yesterday; and though he had been beaten then as a punishment, she had reminded him of it again this morning.
+“You’re just spoilt,” said she. “There’s no need for you to run about in the yard. You’ll stay indoors today, and you can learn your lessons.”
+“I haven’t got any examination,” Grishka reminded her with some pride. And as usual, when he remembered his school triumphs he laughed joyfully. But his mother looked sternly at him and said:
+“Well, all the same, you’ll stay indoors unless you want a whipping. What are you grinning at? If I were you I shouldn’t find anything to laugh about.”
+Anushka was fond of repeating this phrase﻿—quite enigmatical to Grishka. Ever since her husband’s death, which obliged her to go out as a servant, she had looked upon Grishka and herself as unhappy creatures, and when she thought about the child’s future she always painted it in dark colours. Grishka ceased to smile and began to feel uncomfortable.
 
 ===Chinese===
 
-我同弟弟辛（Sin）在这座辉煌的都城度过的两个礼拜——一座穷奢极欲也确实壮丽的城市——过去得像一场梦，又快又乱。这座骄矜的帝都，满是人力的机巧和诱惑，叫我们又惊又惑；我们觉得自己离它远远的，不单因为家乡的村子离得远，更因为我们的风俗礼法离得更远。唉，我知道得太晚了：这座城不单是奇妙、堂皇、喧闹、人烟稠密，对一颗带着乡间清白、未经世事的年轻的心，它还是险恶可怕的。我命里注定要经受无可比拟的诱惑和屈辱。可是我年轻的弟弟！唉，真不该带他到这个地方来！
-我们的朋友萨鲁（Sarroo）——我们住在他家——想报答我们一番，从前他在我们家乡盘桓时，我们也曾这样款待他。他整个人都交给了我们，可以说我们形影不离；他不辞万难，务要我们在这座伟大奇妙的城市里什么也不错过。别人家盼客人走，那点不耐烦连装都懒得装；我们的好朋友却懊恼我们不能一年到头住在他家，看全那一整轮的庆典、欢宴和献祭。
-萨鲁领我们看了个够：慈祥的神和阴狠的神的庙宇，奉献给神秘精灵的圣林，幽暗的静塔，香气扑鼻的欢乐园，花钱能买温存的酒馆，摆满漂亮布匹地毯、兵器、宝石、香料、饶舌的鸟、猴子、各色皮肤从浅玫瑰到深黑的奴隶的集市，咖啡馆，种种演出——数不清的奇观。可是降在我们头上的灾祸，并不在这许多看过的东西里。我还没有说那桩特别的诱惑，正是它把我们自己和我们的村子拖进了最大的不幸。
-唉，真不该到那座城去！真不该带上一颗这样经不起诱惑的孩子的心！
-一天早晨，我们的朋友萨鲁对我们说：「今天我领你们去看御苑兽苑。」——那时候兽苑不但我们看得，连外国人也可以看。
-弟弟辛欢欢喜喜地叫好。
+一年跟着一年，世纪跟着世纪过去，人还是不曾得知世界的谜，也不曾得知他自己魂灵的那个更大的谜。
+人寻找，发问，却寻不见回答。智者同孩子一样；他们不知道。还有些人，甚至连那个问题都还没问出口：
+「我是谁？」
+五月末，大城里已经热了。横街里又热又闷，院子里更糟。院子四面五层石楼的褐红色铁皮屋顶烧得滚烫，院里脏污路面的大鹅卵石也滚烫。旁边正在起一座新楼，又是一个一样难看的、装腔作势的大堆，一座门脸丑陋的现代建筑。楼里飘出一股呛人的石灰和干砖粉味。
+几个孩子在院里跑来跑去，尖叫着，吵嚷着。他们是看门人的、仆人们的、楼里穷住户的孩子。十二岁的小格里什卡（Grishka）——17号宅厨娘阿努什卡（Anushka）的儿子——从四楼厨房的窗子里，俯看着他们这一切。他趴在窗台上，肚皮贴着，穿短短的深蓝短裤的两条细小腿支棱着，光脚丫伸在后面。
+早晨，格里什卡的妈妈不放他下院子；她心里正不顺。她记着格里什卡昨天打碎了一只茶杯；虽然当时已经为这个捱过打，今早她又提起了这事。
+「就是惯的，」她说。「用不着你上院子里疯。今天你给我待在家里，温功课。」
+「我又没有考试，」格里什卡带着几分骄傲提醒她。他一想起学校里的得意事，照例就欢欢喜喜地笑。可母亲严厉地看他，说：
+「不行，反正你得待在家里，除非想捱鞭子。你龇牙笑什么？我要是你，没什么可笑的。」
+阿努什卡爱重复这句话——对格里什卡完全是个谜。自打丈夫去世、逼得她出门帮工以来，她就把格里什卡和自己看作一对苦命人；一想到孩子的前程，她总把它描得黑黑的。格里什卡收了笑，开始不自在了。
 
 ===Original===
 
-I, for my part, hesitated, for I had had, the night before, a dream in which I saw a beast of immeasurable power and fierceness, whose roaring was like that of him who dwells in the woods on the other side of the river Mairure. And I did not wish to visit the accursed beast-garden, but I did not like to offend our kind host.
+However, he didn’t much want to go into the yard. He wasn’t dull indoors. He had a picture-book which he hadn’t yet read, and he betook himself to that enjoyment. But he didn’t read for very long. He climbed up on the window-seat and looked out upon the children in the yard. Presently, trying to forget a slight headache, he let himself dream a little.
+To dream﻿—that was Grishka’s favourite occupation. He imagined all sorts of things in all sorts of ways, but he himself was always in the centre﻿—he dreamed about himself and the world. When he went to bed Grishka always tried to think of something tender, joyful, a little painful and shameful perhaps, and sometimes dreadful. Then a pleasant feeling stole over him, though the day might have been an unpleasant one. Many unpleasant things often fell to his lot in the daytime, this poor little boy, brought up in the kitchen with his poor, irritable, capricious, discontented mother. But the more unpleasantnesses there were, the pleasanter it was to console himself by his fancies. It was with a mixture of feelings that he snuggled his head into the pillow and imagined terrible things.
+When he woke in the morning Grishka never hurried to get up. It was dark and stuffy in the corridor where he slept; the box on which his bed was made up was not so soft as the spring mattress on the mistress’s bed where he had sometimes thrown himself when his mother wasn’t looking and the people of the house were away. But all the same it was comfortable and quiet there as long as he didn’t remember that it was time to go to school, or on a holiday, until his mother called to him to get up. And this only happened when it was necessary to send him to a shop to buy something, or for him to help in some way. At other times his mother didn’t trouble about him, and she was even glad to think he was asleep and not bothering her, not getting in her way or staring at what she was doing.
+“It’s tiring enough without you,” she often said to him.
+And so Grishka often lay in bed quite a long time, nestling under the torn wadded quilt covering him both winter and summer, though in summer, and when there was a big fire in the kitchen, it was very hot for him. And again he would dream of something pleasant, joyful, gay, but not at all dreadful.
+The most insignificant reasons gave rise to Grishka’s varied dreams.
 
 ===Chinese===
 
-我却犹豫了。前一天夜里，我做了个梦，梦见一头威力无边的猛兽，它的吼声，同住在迈鲁雷河（Mairure）彼岸林中的那一位的吼声一样。我不想去看那该诅咒的兽园，可又不忍拂逆好心的主人。
+不过他也并不很想下院子。屋里他不闷。他有一本还没看过的画书，他便去享受那个。可没看多久，他就爬上窗台，看院子里的孩子们了。不多时，为忘掉隐隐的头疼，他由着自己做起梦来。
+做梦——这是格里什卡顶心爱的营生。他什么都想象，怎么想象都行，可他自己永远在正当中——他梦的是自己，和世界。上床时，格里什卡总想着点温柔的、快活的、也许有点痛有点羞、有时还有点可怕的事。于是一股愉快的感觉悄悄漫上来，哪怕白天过得不痛快。白天，这个可怜的小东西常落到许多不痛快里——他在厨房里长大，跟着他那穷苦、暴躁、喜怒无常、怨天怨地的母亲。可不痛快越多，拿幻想安慰自己也就越甜。他把头拱进枕头，想象着可怕的事，心里百味杂陈。
+早晨醒来，格里什卡从不急着起。他睡的过道里又黑又闷；打地铺的那只箱子，不如太太床上的弹簧垫软——趁母亲不看、宅里人不在时，他偶尔也偷偷扑上去过。可只要不记起该上学了——或者赶上节日，直到母亲喊他起来——那儿总还舒服、清净。而喊他，也只在要打发他上铺子买什么、或要他帮一把的时候。旁的时候，母亲不来烦他，甚至乐意他睡着，不搅她，不碍她的道，不盯着她干活。
+「没有你就够累的了，」她常对他说。
+于是格里什卡常在床上躺好久，缩在他那床冬夏都盖的破棉被底下——夏天，厨房里烧着大火的时候，他热得够呛。他又做起愉快的、快活的、开心的梦，一点也不可怕。
+顶不起眼的小由头，也能勾起格里什卡各式各样的梦。
+
+===Original===
+
+Sometimes he had enjoyed reading a story or a fairy tale from some old and torn book, one of those given out by the teacher at school once a week from the school library; sometimes he remembered a curious episode from a book he had been reading aloud to his mother. Everything that happened, everything heard by him from somebody or other that excited his imagination, set him dreaming and imagining in his own way.
+He went every day to a school in the town and learnt easily but moderately, only﻿—he had no time. There was so much to dream about. Also, whenever his mother was free to sit down with some sewing or knitting, Grishka had to read aloud to her some novel or other. She was very fond of novels, though she had never learnt to read herself, and she liked to listen to stories of adventure, and was greatly attracted by the adventures of Sherlock Holmes and *The Key of Happiness*. But she also listened greedily to old novels of Dickens and Thackeray and Eliot. Anushka got some books to read from her mistress, some from the girl student who lived in No. 14.
+Anushka had a good memory for the stories she had heard, and she loved to tell them in detail to her friends﻿—to the seamstress Dusha, and to the housemaid of the general’s wife at No. 3.
+And so very often in the evenings, planting his elbows affectedly on the white wooden kitchen table, pressing his thin little chest in his blue cotton shirt up against it, crossing under the table his spindly legs that were too short to reach the floor, Grishka used to read aloud, quickly and clearly, not understanding all he read, but often very much agitated by the love passages. He was much interested in situations of difficulty and danger, but still more in the scenes of love or jealousy or tenderness, in caressing words, in words expressing the passion, the torture, and the languor of lovers whose happiness was frustrated by the evil of others.
+And most of all in his dreams Grishka pictured to himself beautiful ladies who smiled and were tender and gentle, though occasionally cruel, and graceful, fair-haired, blue-eyed pages.
+
+===Chinese===
+
+有时是他读了某个旧得破烂的本子里的一篇故事或童话——学校图书室每礼拜由老师发一回的那些书；有时是他想起给母亲朗读过的书里一段有意思的情节。发生的种种、从什么人那里听来的种种，只要勾得动他的想象，就叫他用他自己的法子做起梦来。
+他天天进城里的学校，学得不费劲，可也只是平平——只是，他没有工夫。要梦的事太多了。再有，每逢母亲得空坐下做点针线，格里什卡就得给她念小说。她顶爱小说，自己却从没学过认字；她爱听冒险故事，被歇洛克·福尔摩斯的探案和《幸福之钥》迷得不行。可狄更斯、萨克雷、爱略特的旧小说，她也贪婪地听。阿努什卡的书，有的是向太太借的，有的是向住在14号的女大学生借的。
+阿努什卡听过的故事记性好，爱一五一十讲给她的朋友们——做裁缝的杜莎（Dusha），还有3号将军太太家的女仆。
+于是常常在晚上，格里什卡把胳膊肘做作地支在白木的厨房桌上，蓝布衫里单薄的胸口抵着桌沿，够不着地的两条细胞腿在桌子底下交叠着，快快地、清清楚楚地朗读——念的什么他不全懂，可碰上爱情的段落，常常激动得很。他对困境和险境大感兴趣，可对爱情、嫉妒、温存的场面，对爱抚的话，对写出情人的激情、煎熬和慵倦的字句——那些幸福叫恶人毁掉的情人的字句——更感兴趣。
+而梦里的格里什卡，想得最多的是美丽的夫人们——她们微笑着，温柔和婉，偶尔残忍——还有俊俏的、金发蓝眼的侍童。
+
+===Original===
+
+The beautiful ladies had ruby lips, and they kissed so sweetly and smiled so tenderly and spoke so gently, and yet their words were sometimes without mercy; they had soft white hands with long thin fingers﻿—soft hands, though they were sometimes strong and cruel, and they could promise all the joy and pain that one human being can give to another. The sweet young pages all had long golden curls reaching to their shoulders; their blue eyes sparkled; they wore pointed slippers and white silk stockings on their shapely legs. Grishka heard their careless laughter, their rosy lips bloomed tranquilly, the crimson of their cheeks glowed brightly; if there were any tears shed sometimes, they came only from the eyes of the sweet little pages. The ladies themselves, beautiful and merciless as they were, never wept, they could only laugh and caress and torture.
+For some days past Grishka had been occupied in dreaming about some far-off beautiful and happy land in which wise people dwelt﻿—people, of course, quite unlike all those he saw about him in this dull house that seemed to him like a prison, in these stifling roads and side-streets, everywhere in this dull northern metropolis. What sort of people lived in it? Here were no beautiful and affectionate ladies like those of his dreams, but self-important and rude mistresses and peasant servants, women and girls, noisy, quarrelsome, bad. There were no knights or pages either. No one wore his lady’s scarf, and he had never heard of anyone fighting giants in order to protect the weak. The gentlemen here were unpleasant and remote, and either rude or contemptuously familiar; the peasants were also rude, and they were also remote from Grishka, and their simplicity was as dreadful to him and as artful as the incomprehensible complexity of the gentlefolk.
+Nothing that Grishka saw in real life pleased him; it all afflicted his tender soul. He even hated his own name. Even when his mother in a rare interval of unexpected tenderness would suddenly begin to call him Grishenka, even this pet name did not please him. But this stupid diminutive Grishka, the name everybody called him by﻿—his mother, her mistress, the young ladies, and everyone in the yard﻿—seemed altogether foreign, altogether unsuitable to what he thought himself.
+
+===Chinese===
+
+美丽的夫人们有红宝石的嘴唇，吻得那样甜，笑得那样温柔，说话那样轻；可她们的话有时毫不留情；她们有柔软白皙的手，手指细细长长——手虽软，有时却有力而残忍；她们能许下一个人能给另一个人的全部欢喜和痛苦。甜甜的小侍童都披着垂肩的金色长鬈发；蓝眼睛闪着光；匀称的腿上是尖头便鞋和白丝袜。格里什卡听得见他们无忧无虑的笑；他们玫瑰色的嘴唇安静地开着；脸颊的红艳艳地烧；若是有泪，也只从甜甜的小侍童眼睛里流。夫人们自己，美丽而无情，从不哭；她们只会笑，只会爱抚，只会磨折。
+连日来，格里什卡一心梦着一片遥远的、美丽幸福的国土，那里住着智慧的人——当然，全不像他在这座他看着像监狱的沉闷宅子里、在这些闷人的大街小胡同里、在这沉闷的北方都城的处处见到的人。那里住着什么样的人呢？这儿没有他梦里那样美丽多情的夫人，只有自大粗鲁的太太们和村里来的男女仆人、姑娘丫头，吵吵闹闹，爱吵架，心眼坏。也没有骑士，没有侍童。没有人佩他夫人的围巾，他从没听说谁为保护弱者同巨人打过仗。这儿的先生们讨厌而疏远，不是粗鲁，就是轻蔑地套近乎；庄稼人也粗鲁，也同格里什卡疏远；他们的憨直，同老爷们那套莫测的高深一样，叫他害怕，一样地有心眼。
+现实生活里格里什卡看到的一切，没有一样叫他欢喜；样样都磨他那颗柔嫩的心。他连自己的名字都恨。哪怕母亲难得温柔起来，忽然叫他格里申卡（Grishenka），连这个爱称他也不喜欢。至于格里什卡这个蠢乎乎的小名——人人这样叫他：母亲、太太、小姐们、院里所有的人——更像是全然别人的，全然配不上他心里自认的那个自己。
+
+===Original===
+
+It seemed to him sometimes that it would drop from him, as a badly stuck-on label comes off a wine-bottle.
+
+===Chinese===
+
+他有时觉得，这名字会从他身上掉下去，像贴歪的酒瓶标签从瓶子上掉下来一样。
 
 ### II / 二
-
-### II / 
 ===Original===
 
-First of all we wandered through a park which seemed almost limitless in extent, and we saw a marvellous diversity of birds all shut in cages. We saw gigantic birds with great wings able to carry in their talons fat sheep, and we saw birds almost devoid of wings, but of wonderfully beautiful plumage which reminded us of the luminous stones which we find in the sand of the river Mairure, birds whose melodious singing charmed our ears, even birds who could speak the language of that land, but not very well, though quite loudly and distinctly.
-In immense tanks we saw the wonders of the seas and the rivers. In cages and glasshouses we saw poisonous adders and immense cobras﻿—they distended their jaws with such rage, and thrusting out their dreadful stings we trembled involuntarily. Before their eyes we quailed, and at moments seemed rooted to the ground before their gaze. They say that their teeth and poison-bags have been removed, otherwise visitors might yet be drawn to their death by the power of the serpents’ eyes.
-And we saw innumerable beasts both fierce and gentle, camels with two humps, rhinoceroses, hippopotamuses, unheard-of beasts with terrible claws, monsters with noses like serpents.
-My young brother Sin was elated by the sights. I for my part, under the influence of such a variety of impressions and emotions, revolting odours and appalling sounds, grew more and more confused.
-“In a minute I will show you a beast that is truly royal,” said our friend Sarroo at length; but before he had time to tell us its name I was overcome by an inexplicable emotion, and I heard a sound which forced me to fling myself on my face on the ground. Out of all the mingled cries and voices of the menagerie there suddenly rose up a threatening roar﻿—the voice of the dweller in the woods on the other side of the Mairure.
-That roar, in the quiet of our village nights, had often broken on our hearts telling us that the dwellers of the woods thirsted anew for a victim, and behold we heard it in the menagerie of the Great Emperor. Lying prostrate on the ground I waited that he should make his choice, and my heart was full of terror. I said goodbye to life﻿—never had I heard that roaring so near to me before.
+Anushka wanted to put a dish on the window-seat. She seized Grishka’s thin ankles in her large rough hand and dragged him down, saying in a needlessly rough way:
+“You sprawl about everywhere. And even without you there’s not enough room, no place to stand anything.”
+Grishka sprang away. He looked with frightened eyes at the stern, lean face of his mother, red from the heat of the kitchen stove, and at her red arms, bare to the elbow. It was stifling in the kitchen; something was smoking and spluttering on the stove; there was a bitter smell and a smell of burning. The door on to the outer stairway was open. Grishka stood at the door, then, seeing his mother busy at the stove and taking no notice of him, he went out on to the staircase. It was only then, when he felt the hard dirty pavement of the landing under his feet, that he noticed that his head was aching and giddy; he felt faint, his body was overcome by a feverish lassitude.
+“How stuffy it was in the kitchen,” he thought.
+He looked about him in a kind of perplexity, at the grey stone steps of the staircase, worn and dirty, running upwards and downwards from the narrow landing on which he stood. Opposite their door on the other side of the landing was another door, and from behind it came the sounds of two women’s shrill voices; someone was scolding another. The words rained out like drops of lead from a carelessly unscrewn hanging lamp, and it seemed to Grishka that they must be running about on the dry kitchen floor and making a noise, knocking themselves against the iron and the stove. There were many words, but they all ran into one another in a shrieking hubbub of scolding words. Grishka laughed mirthlessly. He knew the people in that flat were always quarrelling, and that they often beat their naughty, dirty little children.
+There was a window on the landing like the one in the kitchen, and from it one could look out on to the same crowded, uninteresting world﻿—the red roofs, the yellow walls, the dusty yard. Everything was strange, foreign, unnecessary﻿—quite unlike the sweet intimate figures of his dreams.
+Grishka climbed up on to the worn slab of the window-seat, and leaned his back up against one of the wide-open frames, but he did not look out into the yard.
 
 ===Chinese===
 
-我们先逛了一片几乎望不到边的园子，看见种种奇禽，全关在笼里。有硕大无朋的鸟，巨翅一展，爪子能抓起肥羊；也有几乎没有翅膀的鸟，羽色却美得出奇，叫我们想起在迈鲁雷河沙里捾到的发光的石头；有鸣声婉转、叫我们心醉的鸟，甚至还有会讲本地话的鸟——讲得不很好，却响亮清楚。
-在巨大的水槽里，我们看见了海与河的奇观。在兽笼和玻璃房里，我们看见了毒媳和巨大的眼镜蛇——它们狂怒地张着大口，吐出骇人的信子，叫我们不寒而栗。在它们眼前我们发怆，有一瞬简直钉在地上。据说它们的毒牙和毒囊都拔了，不然，凭蛇眼的魔力，看的人还许被勾去死呢。
-我们又看了数不清的兽，凶的驯的都有：双峰骆驼，犀牛，河马，长着可怕爪子的、没听说过的兽，鼻子像蛇一样的怪物。
-弟弟辛看了兴高采烈。我呢，被这许多纷繁的印象和情绪、呛人的气味和骇人的声响搅得，越看越糊涂。
-「这就带你们去看一头真正称王的兽，」我们的朋友萨鲁末了说；他还没来得及说出它的名字，我已经被一种说不清的情绪压倒，听见一声吼，叫我扑倒在地。兽苑里千百种啼叫混杂的声音中，莫地腾起一声威胁的吼——迈鲁雷河彼岸林中居住者的声音。
-在故乡静静的夜里，那吼声多少回砸在我们心头，告诉我们林中的那位又渴想要一个祭品了；看哪，如今我们在大皇帝的兽苑里听见了它。我伏在地上，等他拣选，心里满是恐惧。我同生命道了别——从前从来没有听得这样近过。
+阿努什卡要往窗台上放一只盘子。她拿粗糙的大手攝住格里什卡的细脚脖子，把他拽下来，没来由地粗声说：
+「你哪儿都摊着。没有你就够挤的了，没处搁东西。」
+格里什卡一闪跳开。他怯怯地望着母亲那张板着的瘦脸——叫炉火烤红的——和两条裸到肘上的红胳膊。厨房里闷得很；炉子上有什么在冒烟、在噼啪响；一股苦味，一股焦味。通外面楼梯的门开着。格里什卡在门口站了站，见母亲忙着对付炉子，没理会他，就溜到楼梯上去了。直到赤脚踩上楼梯口又硬又脏的地面，他才觉出头疼、头发晕；他一阵发虚，浑身烧乏无力。
+「厨房里多闷啊，」他想。
+他有些发懵地四下打量：灰色的石头台阶，磨得又脏又旧，从他站的窄楼梯口向上、向下伸展。楼梯口对面他们的门旁还有一扇门，门后传出两个女人尖利的嗓音；一个在骂另一个。字句像没拧紧的吊灯里洒落的铅滴，一句句砸下来；格里什卡仿佛看见它们在干硬的厨房地板上乱跑乱响，撞在铁器上、炉子上。话很多，全搅成一片尖叫的吵骂。格里什卡无笑意地笑了一声。他知道那一家子总在吵架，还常打他们那些淘气的脏孩子。
+楼梯口有一扇窗，同厨房那扇一样，望出去还是那片拥挤无趣的世界——红屋顶，黄墙，灰扑扑的院子。一切都陌生、隔膜、多余——全不像他梦里那些甜蜜的身影。
+格里什卡爬上窗台磨旧的石板，背靠着敞开的窗框，却没有朝院里看。
 
 ===Original===
 
-Then whilst my brother and I lay there in the dust and waited, we heard a noise louder than the roaring of the beast﻿—the laughter of the people in the garden, and our friend Sarroo, laughing like the rest, tried to raise us from the earth.
-“Don’t fear,” said he, “the beast is only dangerous when it is free. It is now imprisoned in a cage, and couldn’t get out of it even were it five times as strong as it is. The man who made the cage knew his work. And think, friends, how could there be any danger from the beasts in the king’s pleasure-ground?”
-Then, not raising my head, I answered my friend Sarroo: “My heart knows not fear, and does not tremble even in moments of mortal danger, but I heard the roar of the dweller in the woods on the other side of the river Mairure, and at that sound it becomes a man to lie in the dust and wait till the choice of a victim has been made.”
-Then, laughing as before, Sarroo replied: “That is only a beast in a cage roaring, and it is quite harmless. Look! Even little children go right up to the cage and are not afraid; the wire cannot be broken. The beast is fed by the keepers, and the meat they give him he has, and no more.”
-As I lay in the dust the roaring continued. I remembered the many nights in the village when, awakening in my tent, I heard the same awful demands for a victim, and I dared not get up. But at last I heard my brother Sin say to me, “I have dared to look up; it seems the roaring proceeds from a beast shut in a cage.”
-Hearing that, I did not know what to think or what to do. Had any demon such power as to dare to imitate his threatening roar? Could demons dare so much, were they so strong? Did the dweller on the other side of the river Mairure conceal himself in the hide of an imprisoned and harmless beast? did he mock the pitiful blind people who looked at him and from them make choice of a victim? But could the great and stern one descend to such a degree as to hide himself in the skin of a caught beast? Or could it be thought that the contemptible demon of this dishonourable town had wrought a spell?
-Did it not augur innumerable misfortunes for myself and my brother Sin that we dared to take part in the false triumph of the people of this debauched and cursed city, even though we lay humbly in the dust before the horrible cage? And what meant this fearful, overwhelming thing?
+A brightly decorated palace showed itself to his gaze; he saw in front of him a door leading to the apartment of the auburn-haired Princess Turandina. The door was opened wide, and the princess herself, seated before a high narrow window, weaving fine linen, looked round at the sound of the opening door, and stopping with her shapely white hand the noisily humming spinning-wheel, looked at him with a tender smile, saying:
+“Come nearer to me, dear boy. I have waited a long time for you. Don’t be afraid, come along.”
+Grishka went up to her and knelt at her feet, and she asked him:
+“Do you know who I am?”
+Grishka was charmed by the golden tones of her voice, and he answered:
+“Yes, I know who you are. You are the most beautiful Princess Turandina, daughter of the mighty king of this land, Turandon.”
+The princess smiled gaily and said to him:
+“Yes, you know that, but you don’t know all. I learnt from my father, the wise King Turandon, how to weave spells and enchantments, and I am able to do with you as I will. I wanted to have a little game with you, and so I cast a spell over you and you went away from your princely home and from your father, and now, you see, you have forgotten your real name, and you have become the child of a cook, and you are called by the name of Grishka. You have forgotten who you are, and you can’t remember until I choose that you should.”
+“Who am I?” asked Grishka.
+Turandina laughed. An evil light gleamed in her cornflower-blue eyes like the light in the eyes of a young witch not yet accustomed to the art of sorcery. Her long fingers pressed hard against the boy’s thin shoulder. She teased him, speaking like a little street-girl:
+“Shan’t tell you. Shan’t tell you for anything. Guess yourself. Shan’t tell you, shan’t. If you don’t guess yourself you’ll always be called Grishka. Listen, there’s your mother the cook calling you. Go along and be obedient to her. Go quickly or she’ll beat you.”
 
 ===Chinese===
 
-我和弟弟伏在尘土里等着的当口，听见一个比兽吼更响的声音——园子里人们的哄笑。我们的朋友萨鲁也同大家一道笑着，来扶我们起身。
-「别怕，」他说，「这兽只有自由的时候才危险。如今它关在笼里，力气再大五倍也出不来。造笼子的人是行家。再说，朋友们，在国王的游乐园里，兽还能有什么危险？」
-于是我仍不抬头，答我的朋友萨鲁道：「我的心不知道怕，到了性命交关的时刻也不发抖；可我听见了迈鲁雷河彼岸林中居住者的吼声，听见这个声音，人就理当伏在尘土里，等他拣定了祭品。」
-萨鲁还是笑着答：「那不过是一头笼中兽在叫，一点不伤人。瞧！连小孩子都径直走到笼子跟前，不怕；铁丝网挣不断的。饲养的人喂它，给它多少肉，它就有多少。」
-我伏在尘土里，吼声一阵接一阵。我想起村里许多个夜晚，在帐篷里醒来，听见这同样的、可怕的索要祭品的声音，不敢起身。可到后来，我听见弟弟辛对我说：「我斗胆抬了头；吼声像是从一头关在笼里的兽那里发出来的。」
-听了这话，我不知道想什么、做什么好了。哪个恶魔有这样的胆力，敢摹仿他那威胁的吼声？恶魔们敢到这个地步吗，他们有这样强吗？是迈鲁雷河彼岸的那一位，藏进了一张被囚的无害的兽皮吗？他在嘲弄这些可怜的瞎子，在他们中间挑祭品吗？可那伟大严厉的一位，能屈尊藏进一张落网的兽皮吗？抑或是这座无耻之城的下贱恶魔，施了什么妖法？
-我们竟敢参与这座荒淫该咒之城的子民那虚假的凯旋——哪怕我们卑微地伏在可怕的笼前尘土里——这难道不预示着我同弟弟辛数不清的灾祸吗？这骇人的、压倒一切的事，又是什么意思？
-
-===Original===
-
-It was incomprehensible to us, perhaps altogether beyond the understanding of the weak mind of man. At least it was insulting to the covenants of our blessed country.
-Then whilst I lay in the dust, and the dishonourable made mock of us, my brother Sin said to me:
-“Let us go hence.”
-But was it possible to go whilst he roared over us? And what if I saw him whom none of us had ever looked in the face? If it were indeed he, how could we go away and how could we leave him there in shame and insult? But staying, did we not share in the most disgusting of human sins? I resolved to go; there was no way else, though such a thought had been so far from me when first the roaring broke upon our ears.
-But first, before I rose, I carefully covered up the face of my brother Sin with my cloak, for I thought if one of us must perish meeting the enraged gaze let it be the elder of us, for he, my brother, had yet to taste the sweetest moments of life. And I also thought he might perhaps do something rash, and having seen once, by accident and without retribution might on his own account dare to look a second time, and I know by experience that it is madness to tempt Fate.
-So we slunk out of the gardens followed by the coarse and laughing crowd. Truly that people, their accursed city, and its walls crowned by towers, are worthy of a great punishment!
-
-===Chinese===
-
-我们不明白，也许本来就超出人软弱的悟性。至少，这是对我们蒙福家邦的约法的冒犯。
-我伏在尘土里、无耻之徒们嘲弄我们的时候，弟弟辛对我说：
-「我们走吧。」
-可他还在我们头上吼着，怎么走？万一我看见了他——我们从没有谁敢正视他的脸——那怎么办？倘若真是他，我们怎么能走，怎么能把他丢在那里受辱？可留下来，我们岂不是同最丑恶的人罪有份？我决计走；没有别的路——虽然初闻吼声时，这念头离我那样远。
-可在起身之前，我先用斗篷仔细蒙住弟弟辛的脸。我想，万一两人中要有一个葬身于那暴怒的目光，该是我这个做兄长的；他，我的弟弟，还没尝过生命里最甜的时辰呢。我又想，他也许会做出什么鲁莽的事来：偶然看了一眼，没遭报应，就会仗着胆子再看第二眼；经验告诉我，试探命运是疯狂。
-我们就这样溜出园子，粗野哄笑的人群跟在后头。真的，那个民族、他们那座该咒的城、那些塔顶加冕的城墙，都合该受一场大惩罚！
+一座装饰华彩的宫殿在他眼前亮起来；他看见面前一扇门，通往栗发公主图兰迪娜（Turandina）的住处。门大敞着，公主本人坐在一扇又高又窄的窗前，织着细麻布；听见开门声，她回过头，用她白皙好看的手止住嗡嗡作响的纺车，含着温柔的笑望他，说：
+「到我跟前来，亲爱的孩子。我等你很久了。别怕，来呀。」
+格里什卡走上前去，跪在她脚边；她问他：
+「你知道我是谁吗？」
+格里什卡叫她嗓音里金子般的音色迷住了，答道：
+「知道，我知道您是谁。您是最美丽的图兰迪娜公主，这片国土上威严的王图兰东（Turandon）的女儿。」
+公主欢快地一笑，对他说：
+「是，这你知道，可你不知道全部。我从我父亲、智慧的图兰东王那里学会了织咒语和妖法，我能随心处置你。我想同你玩一个小小的游戏，就对你施了咒；于是你离开了你的王子的家、你的父亲，如今，你瞧，你忘掉了自己真正的名字，成了厨娘的孩子，叫人喊作格里什卡。你忘了你是谁；我不叫你想起来，你就想不起来。」
+「我是谁？」格里什卡问。
+图兰迪娜笑了。她矢车菊蓝的眼睛里闪过一道邪光，像一个小女巫——还玩不熟巫术的小女巫——眼里的光。长长的手指紧紧按住男孩瘦削的肩膀。她逗弄他，说得像个街头小姑娘：
+「不告诉你。怎么也不告诉你。自己猜吧。不告诉你，不告诉。自己猜不出来，你就一辈子叫格里什卡。听，你那厨娘妈妈喊你了。去吧，乖乖听她的话。快去，不然她要打你。」
 
 ### III / 三
 ===Original===
 
-That very day we laded our camels, and before sunset had left the horrible town.
-We had much time on the way to think on what had happened to us at the menagerie of the Great Emperor. But the phenomenon entirely baffled us.
-It was not necessary to think that it portented evil and frightful misfortune, nor could we take it as a sign of blessing. Do we ever hear of the most powerful one appearing with the single object of being a sign to man? No, when even in the most ancient traditions, true, it has been handed down that the dweller on the other side of the river Mairure showed himself as a sign of impending calamity or blessing, or that he came to prophesy at all﻿—he always came roaring threateningly, and took the one of us on whom his choice fell.
-For a long time we wandered through the desert saying not a word to one another. I knew by my brother’s gloomy silence that he also thought on what had happened. At last, when we were but three days’ journey from home, he broke silence, saying, “Whilst we lay on the ground and the people laughed at us, and I lifted my head, I saw the open jaws of the beast. There could be no mistake, the roaring proceeded from one of the caught beasts that were shut in the cages.”
-And I said to my brother Sin:
-“Of such bodeful appearances it is better to be silent. So our forefathers enjoined. There is much in the world that is inexplicable, and even if it is possible to consider it familiarly and without fear, we ought always to hold ourselves humbly and reverently toward it.”
-Sin was a long time without words, but towards sunset he broke silence, saying: “It was the same roaring which we heard outside our village when he came for a victim. He to whom we prostrate ourselves with such humility and who has devoured countless delicate girls and pretty children is a wild beast with green cat’s eyes, with yellow hide sown all over with black spots. And it is possible to catch him and put him in a cage.”
-I was horrified, and forbade my brother Sin to speak such dishonouring words. But Sin was possessed of the spirit that eternally strives against the dweller on the other side of the river Mairure, and he turned upon me in rage and cried out:
-“I saw that it was a wild beast. Why should we make any more sacrifices to him?
+Grishka listened; he heard his mother’s harsh voice calling from the kitchen:
+“Grishka, Grishka, where are you? you bad boy, where have you hidden yourself?”
+Grishka jumped quickly down from the window-seat and ran into the kitchen. He knew when his mother called like that he mustn’t dawdle, he must go at once. And all the more just now when his mother was busy preparing dinner. She was always angry then, and especially when the kitchen was hot and stuffy. The bright apartment of the Princess Turandina faded from his sight. The blue smoke of something burning on the kitchen stove floated out to him. He was again conscious that his head ached and swam; he at once felt tired and languid.
+His mother called out to him:
+“Now look lively; run along quickly to Milligan’s and buy half a pound of lemon biscuits and a shillingsworth of cakes. Hurry up, I’ve just got to take in tea; the mistress has some visitors﻿—some devil has brought them here at this outlandish hour.”
+Grishka ran off into the corridor to find his shoes and stockings, but Anushka cried after him angrily:
+“What are you doing there? There’s no time to get your shoes﻿—go as you are. You must run there and back in no time.”
+Grishka took the money, a silver rouble, and held it tight in his burning palm. Then he put on his hat and ran off down the staircase. And as he ran he thought:
+“Who am I? How can I have forgotten my real name?”
+He had a long way to go, several streets away, because the cakes his mother wanted couldn’t be got in the shop opposite but only in this distant one. The mistress thought that the cakes in the shop near by were always flyblown and not well made, but those in the other shop, where she herself made purchases, were good and clean and specially nice.
+“Who am I?” thought Grishka persistently.
+All his dreams about the beautiful Princess Turandina were interrupted by this tiresome question. He ran along quickly in his bare feet on the hard pavements of the noisy streets, meeting many strangers, getting in front of strangers, among this multitude of rough, unpleasant people, all hurrying somewhere, pushing their way along and looking contemptuously at little Grishka in his blue print shirt and short little dark-blue knickers.
 
 ===Chinese===
 
-就在那一天，我们装好骆驼，日落之前离开了那座可怕的城。
-一路上有的是工夫，细想在御苑兽苑里落到我们头上的事。可这桩异象把我们完全难住了。
-不必当它是凶兆、是可怕的祸事，也不能当它是祝福的记号。谁听说过全能的那一位显现，单单是为了给人一个兆头？没有。纵然在最古老的传说里，确实传下来说，迈鲁雷河彼岸的那一位曾显身作灾祸或祝福的先兆，或者说他来临预言什么——他来时总是威胁地吼着，把他选中的我们中间的一个带走。
-我们在沙漠里走了很久，彼此一句话不说。我从弟弟阴郁的沉默里知道，他也在想那件事。离家乡只剩三天路程时，他终于开了口：「我们伏在地上、人们笑我们的时候，我抬起头，看见那兽张开的口。错不了，吼声是关在笼里的落网兽里的一头发出来的。」
-我对弟弟辛说：
-「这样的凶兆，还是不说为好。祖先们这样告诫过。世上说不清的事多着呢；就算能平平静静、不慌不怕地看待它，我们也该永远怀着谦卑和敬畏。」
-辛好半天不言语，日头快落时又开口：「那正是我们村外听见过的吼声，他来取祭品的那回。我们那样匍匐礼拜的这位，吞掉过无数娇嫩的姑娘和好看的孩子，他不过是一头野兽，绿猫眼，黄皮上撒满黑斑点。而他是可以捉的，可以关进笼子的。」
-我吓坏了，不许弟弟辛再说这样亵渎的话。可辛身上附着那股永远同迈鲁雷河彼岸的那一位相抗的魂灵，他狂怒地冲我喊：
-「我看见了，那就是一头野兽。为什么还要向他献祭？
+格里什卡侧耳听；听见厨房里母亲那粗厉的嗓音在喊：
+「格里什卡，格里什卡，你死哪儿去了？坏小子，藏哪儿去了？」
+格里什卡飞快跳下窗台，跑进厨房。他知道，母亲这样喊时，不能磨蹭，得立刻去。尤其是这会儿，母亲正忙备午饭。那阵子她总在气头上，厨房又热又闷时尤其如此。图兰迪娜公主那明亮的居所，从他眼前消隐了。厨房炉子上什么烧糊了的青烟朝他飘来。他又觉出头疼、发晕；顿时又乏又软。
+母亲朝他喊：
+「麻利点；快跑一趟米利根铺子，买半磅柠檬饼干，一先令的蛋糕。快去，我这就得上茶了；太太家来了客——鬼把他们这时候领来。」
+格里什卡跑进过道找鞋袜，阿努什卡在后面气冲冲地喊：
+「磨蹭什么？来不及穿鞋了——就这么去。跑个来回，越快越好。」
+格里什卡接过钱——一枚银卢布——攥在滚烫的手心里。随后他戴上帽子，顺着楼梯跑下去了。一路跑，一路想：
+「我是谁？我怎么会忘了自己真正的名字？」
+路不近，隔着好几条街，因为母亲要的蛋糕，对面的铺子里买不着，只有那家远铺子有。太太认为近处铺子的蛋糕总有苍蝇叮过、做得不好；另一家——她自己买东西的那家——的蛋糕，又好又干净又特别精美。
+「我是谁？」格里什卡执拗地想。
+关于美丽的图兰迪娜公主的一切梦，都叫这个恼人的问题打断了。他光着脚，在喧闹街道的硬路面上快跑，遇见许多生人，超到生人前头，夹在这一大群粗鲁讨厌的人中间——人人急着奔哪儿去，推推搡搡，轻蔑地看一眼穿蓝布衫、短短的深蓝短裤的小格里什卡。
 
 ===Original===
 
-Can we not also build a cage for him﻿—a worthy chamber﻿—and make him live peacefully there, so saving ourselves and our families from terror and death? I am not so mad as to think that we can live without him, but why not feed him on the flesh of sheep or bulls? Why should we weep for our children when he can make such an excellent repast on cattle?”
-In vain I forbade my brother, in vain did I mercilessly beat him, his tongue continued to utter the same lying and dishonourable words.
-And we returned home.
+Grishka was again conscious of the strangeness and incongruity of the fact that he, who knew so many delightful stories, and who loved to dream about fair ladies, should be living in this dull and cruel town, should have grown up in just this place, in a wretched stuffy kitchen, where everything was so strange and foreign to him. He remembered how, a few days ago, the captain’s son, Volodya, who lived in No. 24 flat, had called across from the second-floor window of the opposite block and asked him to come and have a talk. Volodya was the same age as Grishka, a lively, affectionate boy, and the two children sat down on the window-seat and chatted gaily together. Suddenly the door opened, and Volodya’s mother, a sour-faced woman, appeared on the threshold. Screwing up her eyes, she scrutinised Grishka from head to foot, making him feel suddenly frightened, and then she drawled, in a contemptuous tone of voice:
+“What’s this, Volodya? Why have you got this wretched little barefooted boy here? Go off indoors, and in future don’t dare to try and make his acquaintance.”
+Volodya got red and muttered something or other, but Grishka had already run off home to the kitchen.
+Now, in the street, he thought to himself:
+“It’s impossible that it’s all like that. I can’t be really only Grishka, the cook’s little boy, whom nice children like Volodya and the general’s son aren’t allowed to know.”
+And in the baker’s shop, when he was buying the cakes he had been sent for﻿—none of which would fall to his own share﻿—and all along his homeward way, Grishka was thinking sometimes about the beautiful Turandina, the proud and wise princess, sometimes of the strange actuality of the life around him, and he thought again:
+“Who am I? And what is my own real name?”
+He imagined that he was the son of an emperor, and that the proud palace of his forefathers stood in a beautiful far-off land. He had long been suffering from a grievous complaint, and lay in his quiet sleeping-chamber. He was lying on a soft down bed under a golden canopy, covered by a light satin counterpane, and in his delirium he imagined himself to be Grishka, the cook’s little son. Through the wide open window was wafted in to the sick child the sweet scent of flowering roses, the voices of his beloved nightingales, and the splash of a pearly fountain.
 
 ===Chinese===
 
-我们何不也给他造个笼子——一间配得上他的屋子——叫他在里面安安分分住着，救我们自己、救我们的家人脱出恐怖和死亡？我没有疯到想我们没了他也活得成；可为什么不用羊肉牛肉喂他？他既然能把牛羊吃成一顿美餐，我们何必为我们的孩子哭？」
-我禁止弟弟，白白地禁止；我狠狠打他，也白打；他的舌头还是往外吐同样的、说谎的、亵渎的话。
-我们回到了家。
+格里什卡又觉出那件怪事的不对榫：他，知道这么多动人的故事、爱梦见美丽的夫人的他，竟住在这沉闷残酷的城里，竟偏偏在这地方、在一间又破又闷的厨房里长大——那里的一切同他这样陌生、这样隔膜。他想起几天前，大尉的儿子沃洛佳（Volodya）——住在24号寓所的——隔着对面楼二层的窗子喊他过去说话。沃洛佳同格里什卡同岁，是个活泼亲热的男孩；两个孩子坐在窗台上，快快活活地聊。忽然门开了，沃洛佳的母亲——一张酸脸的女人——出现在门口。她眯起眼，把格里什卡从头到脚打量了一遍，打量得他猛地害怕起来；随后她拖长了声音，轻蔑地说：
+「这是怎么啦，沃洛佳？你把这么个光脚的小要饭的弄来做什么？进去，往后不许同他搭伙。」
+沃洛佳红了脸，咕哝了一句什么，可格里什卡已经跑回家、回厨房去了。
+此刻在街上，他想：
+「不可能全是这样的。我不可能当真只是格里什卡，厨娘的小子，好人家孩子——沃洛佳啊，将军的儿子啊——都不许沾的。」
+在点心铺里买蛋糕时——那些蛋糕没有一块会落到他头上——还有一路回家的全程，格里什卡时而想着美丽的图兰迪娜，那骄傲而智慧的公主，时而想着四周围生活的怪异的实情，又想：
+「我是谁？我真正的名字又是什么？」
+他想象自己是一位皇帝的儿子，祖先那座骄傲的宫殿立在一片美丽的远国。他久病缠身，躺在静静的寝宫里。他躺在金华盖下一张软绒床上，盖着轻薄的光缎被；谵妄里，他把自己当作格里什卡，当作厨娘的小儿子。敞开的大窗里，飘进来玫瑰花开放的甜香、他心爱的夜莺的歌声、珍珠喷泉的水声。
+
+===Original===
+
+His mother, the Empress, sat at the head of his bed, and wept as she caressed her child. Her eyes were gentle and full of sorrow, her hands were soft, for she never washed the clothes or prepared the dinner or did sewing. When this dear mother of his worked with her fingers she only embroidered in coloured silks on golden canvas for satin cushions, and from under her delicate fingers there grew crimson roses, white lilies, and peacocks with long eye-laden tails. She was weeping now because her son lay ill, and because when at times he opened his fever-dimmed eyes he spoke strange words in an unintelligible language.
+But the day would come when the little prince would recover his health and would rise from his royal bed and would remember who he was and what was his real name, and then he would laugh at his delirious fancies.
+
+===Chinese===
+
+他的母亲，皇后，坐在床头，一边爱抚孩子一边垂泪。她的眼睛温柔而满是哀愁；她的手柔软，因为她从不洗衣裳、备午饭、做针线。这位亲爱的母亲动手时，只在金色的帆布上用彩色的丝线绣靠垫——她纤细的手指底下，长出绯红的玫瑰、白百合、拖着长尾的孔雀。此刻她哭，因为儿子病着，因为他时时睁开烧昏了的眼睛，说一种听不懂的语言里的怪话。
+可总有一天，小王子会恢复健康，从他的王家床榻上起来，记起他是谁、他真正的名字；那时他要笑他谵妄里的这些幻想。
 
 ### IV / 四
 ===Original===
 
-Soon the young people of our village began to hold secret meetings, my brother Sin gathering them together and delighting them with his foolish thoughts and deliberations. Alas! I was myself actually called upon to confirm the story of what we had heard in the imperial gardens. I was asked to say that the threatening roar came from a wild beast caught by cunning and powerful hunters and placed by them in a great barred chamber, where he was harmless.
-Certainly I did not tire of explaining to the hesitant that the dweller on the other side of the river Mairure could not possibly be in a cage, and that the roaring proceeding from the cage was simply one of those inexplicable phenomena which again and again prove too much for weak human reason, and about which it is better to preserve silence. But they did not listen to me, and were more ready to believe the evil suggestion of my brother Sin.
-At length there grew up a decided opposition of opinion﻿—one half the people believing one way, one half the other. The one half held to the tradition of our fathers and preserved the belief that he who dwells in the impenetrable thickets of the other side of the stream is incomprehensible to the human kind, and that he comes out of the Jungle by night, announcing to the villages by his roaring that he requires another sacrifice. They held also that his presence near a village brought good fortune, saving us from many calamities and giving us success in the hunt and at our labours. The other half, with absurd vehemence and obstinacy, repeated the foolish story of the beast in the cage and turned a deaf ear to the wisdom of their elders.
-There was much confusion and exasperation, fights, murders even, and brother rose against brother, son against father. Throughout all the countryside sweet peace was broken and quarrels began.
+Grishka felt more joyful when this thought came into his mind. He ran along more quickly, noticing nothing around him. But suddenly an unexpected shock brought him to his senses. He felt frightened, even before he understood what had taken place.
+The bag containing the cakes and biscuits fell from his hand, the thin paper burst, and the yellow lemon biscuits were scattered over the worn and dirty grey pavement.
+“You horrid little boy, how dare you knock into me!” cried the shrill voice of a tall stout lady against whom Grishka had run.
+She smelt unpleasantly of scent, and she held up to her small angry eyes a horrible tortoiseshell lorgnette. Her whole face looked rude and angry and repulsive, and Grishka was filled with terror and distress. He looked up at her in fright, and did not know what to do. He thought that perhaps *dvorniks* and policemen, dreadful fantastic beings, would come from all directions and seize him and drag him away somewhere.
+By the side of the lady stood a young man, very much overdressed, wearing a top hat and horrible yellow gloves. He looked down upon Grishka with his fierce protruding reddish eyes, and everything about him looked red and angry.
+“Good-for-nothing little hooligan,” he hissed through his teeth.
+With a careless movement he knocked off the child’s cap from his head, gave him a box on the ear, and turning again to the lady, said:
+“Come along, mamma. It’s not worth having anything more to do with such a creature.”
+“But what a rude and daring boy he is,” said the lady, turning away. “Dirty little ragamuffin, where were you pushing yourself? You’ve quite upset me. Fancy not being able to walk quietly along the streets. What can the policemen be doing?”
+The lady and her companion, talking angrily to one another, walked away. Grishka picked up his cap and collected as many as he could of the scattered cakes and biscuits, putting them into the torn paper bag, and ran off home. He felt ashamed and he wanted to weep, but no tears came. He could no longer dream about Turandina, and he thought:
+“She’s just as bad as everybody here. She cast me into a terrible dream, and I shall never wake out of that dream, and forever I shall be unable to remember my real name. And I shall never be able to answer truly the question, ‘Who am I?’ ”
+Who am I, sent into this world by an unknown will for an unknown end?
 
 ===Chinese===
 
-不久，村里的年轻人开始聚会，秘密地聚；弟弟辛把他们拢在一起，拿他那些愚蠢的念头和计议逗他们欢喜。唉！竟然还把我叫了去，要我证实我们在御苑里听见的事。他们要我承认，那威胁的吼声出自一头野兽，叫又狡又强的猎人捉住了，关进一间钉着粗栏的大屋里，在那儿伤不了人。
-我自然不厌其烦地向犹豫的人解释：迈鲁雷河彼岸的那一位绝不可能在笼子里；笼中发出的吼声，不过是那些说不清的异象之一——它们一而再、再而三地压垮人软弱的理性，对它们，缄默为上。可他们不听，倒更乐意信我弟弟辛的恶言。
-末了，村里分成了壁垒分明的两派，一半人信一头，一半人信另一头。一派守着祖先的传承，坚信住在河彼岸穿不透的丛林里的那一位，非人类所能了然；他夜里出林，用吼声晓谕各村：他要一个新的祭品。他们还信，他临近哪个村，哪个村就交好运，免了许多灾殃，打猎营生都顺遂。另一派，荒唐地激烈、固执，重复着笼中兽的蠢话，对长辈的智慧充耳不闻。
-于是生出许多纷乱和怨怒，斗殴，甚至杀人，兄弟阋墙，父子反目。整个乡里，甜蜜的安宁破了口子，争吵开了头。
-
-### V / 五
-===Original===
-
-At last the wise Bellessis became possessed of a wily but deceptive thought, and many who liked to find middle paths were brought to a peaceful state of mind. Thus spake the wise Bellessis:
-“Our fathers taught us to reverence the dweller in the woods who takes of us human sacrifice, and the teaching of our forefathers should in no wise be forgotten or laid aside. The whole system on which our life is framed would fall to pieces if we learned to have no fear before the eyes of green fire that shine on us out of the darkness of our nights. And if we elders and teachers should encourage a frivolous and neglectful attitude towards the mysterious one, it is certain that our boisterous and self-willed youths, dismissing the serious thought, losing the trembling in the night, will fall into the most excessive debauch and rascality.”
-The old men and the teachers welcomed these wise words with loud commendations, but having thus ingratiated himself in the heart of the elders the wise Bellessis went on and tried to make himself pleasing to the foolish. Thus he spake:
-“On the other hand, we cannot doubt the probity of our common friend Melech, and the truth of the story his son tells. They say that they saw a finely ornamented place they call a cage, but which was no doubt a magnificent apartment worthy to be the palace of the dweller on the other side of the river Mairure. They heard a voice proceeding from this wonderful palace. It seemed to be the roaring which we know, and both Melech and Sin fell down in reverence to him who was in the cage. Then our rash Sin actually dared to look up and see what it was that roared thus at that time; Melech and Sin were bowed to the ground, but the rabble in the garden laughed at them and gave a witness of their impoliteness. And Sin saw that that which roared was like a beast. Such is the story they brought home from the great city, and how can we disbelieve it? And why cannot the dweller on the other side of the river Mairure have the appearance of a beast? What does the devourer of our young ones demand of us? Do we not know that he wants living flesh and blood? We know he does not roast his meat or smoke it or salt it, but just devours it live. But how do we know that he needs flesh that is human? If we build him as fine a place as that which was given the beast in the Emperor’s menagerie, will he not bless our work?
-
-===Chinese===
-
-末了，智者贝莱西斯（Bellessis）得了一条狡黠而欺人的妙计，许多爱走中间道路的人，心便安定了。智者贝莱西斯这样说：
-「先父教我们敬畏林中的那一位，他取我们的人作祭；先人的教导，万万不可忘记、不可抛却。我们安身立命的整个根基，一旦我们学会在黑夜里不再害怕那双望着我们的绿色的火眼，就要土崩瓦解。倘若我们这些做长辈、做师长的，纵容对神秘者轻慢疏忽的态度，那么我们这些浮躁任性的年轻人，必定抛开严肃的念头，丢掉黑夜里的战栗，坠入最过分的放荡和无赖。」
-老人们和师长们高声称赞这些智慧的话。可智者贝莱西斯这样讨得了长辈的欢心之后，又接着说，想法子也要讨愚蠢之人的欢心。他说：
-「不过呢，我们共同的朋友梅莱赫（Melech）的正直，他儿子带回来的故事的真实，我们也不能怀疑。据说他们看见了一个装饰华美的地方，人家管它叫笼子；那无疑是一座堂皇的殿堂，配得上做迈鲁雷河彼岸那一位的宫殿。他们听见一个声音从这座奇妙的宫殿里发出来。那声音像是我们熟悉的吼声，梅莱赫和辛都朝笼中的他拜倒了。随后我们莽撞的辛竟敢抬起头来，看那时吼叫的究竟是什么；梅莱赫和辛伏在地上，园子里的贱民却笑他们，见证了他们的失礼。辛看见了，那吼叫的，像是一头兽。这就是他们从大城带回来的故事，我们怎能不信？迈鲁雷河彼岸的那一位，为什么就不能是一头兽的模样呢？吞吃我们孩子的那一位，向我们要的是什么？我们不是知道，他要活肉活血吗？我们知道，他不烤、不熏、不腌他的肉，只活生生地吞。可我们怎么就知道，他要的肉必须是人？倘若我们给他造一座同皇帝兽苑里那座一样好的地方，他岂不也会降福我们的事业？
-
-===Original===
-
-Perhaps when we have built a palace for him he will change his desires and prefer to be fed with living calf or lamb.”
-The young men and the girls welcomed this speech with wild shouts and exclamations.
-“Let us build a palace,” said they.
-The more foolish even dared to say, “Build him rather a cage and drive him into it. He has lived on our loveliest long enough.” These were very stupid young ones truly, for they thought that life was the greatest blessing.
-But in vain did the wise and aged strive to restrain the people in the faith of their forefathers; in vain did they try and save them from the fearful act. Alack! Even the aged, many of them, were won over to the young, for they loved their children more than they should.
-
-===Chinese===
-
-说不定宫殿造好之后，他就改了心愿，宁愿吃活的牛犊羔羊了呢。」
-年轻人们和姑娘们狂呼高叫，欢迎这一篇话。
-「我们给他造宫殿，」他们说。
-更蠢的甚至敢说：「干脆给他造个笼子，把他轰进去。他吃我们最俊的孩子，吃得够久了。」这真是顶蠢的年轻人，他们竟当生命是最大的福气。
-可智慧和年老的人白费力气，想拉住众人守住祖先的信仰，白费力气想救他们脱离那可怕的举动。唉！连老人中也有许多倒向了年轻人一边——他们爱自己的孩子，爱过了本分。
-
-### VI / 六
-===Original===
-
-While they were building what they called a palace, but which was after all only a cage, several of the more impatient made a party and went to the other side of the river Mairure to hunt with arrows and spears. Of course they met their doom.
-And another thing happened which greatly confused the honourable people of our countryside and emboldened the youth.
-Young Zakkir, one of the bravest and cleverest of our hunters, went by himself and abode in the jungle a long time. We gave him up for dead; and since he did not return the girls sang him sweet funeral chants.
-But a week later Zakkir returned, weak from loss of blood, covered with horrible wounds, but all the same radiant with joy and daring. Very unwillingly and evasively did he answer the questions of the oldest of us, but we often saw him talking to his comrades and the young fellows in lonely places. Very soon a rumour was spread through the village that Zakkir had met the dweller on the other side of the river Mairure and had battle with him.
-We could not tolerate the blasphemous stories and the enmity which was being worked up against the oldest and wisest of the village. So Zakkir was taken and put to the torture in order that we might know what had in truth befallen him.
-But Zakkir did not endure much torment, he confessed, and we listened to him in dread. These were his words:
-“The night was calm, and there was no moon when I approached the thicket that stretches a three days’ journey beyond the river Mairure. My dagger was sharp and ready, my arrows poisoned, for I had firmly resolved to follow up and kill the monster. Suddenly, as near from me as a maiden stands looking at the youth she loves, as near as a little child throws a stone at the first attempt, I heard the roaring break forth. Moved by the power of the habit I fell down on my face on the earth and waited. I heard the heavy approach and the crackling of dry branches under feet. I waited. But a cold lizard slid along my leg as I lay and reminded me of the Emperor’s menagerie and the story of the beast in the palace. I already felt his hot and fiery breath upon me when I jumped to my feet and pulled out my dagger. I don’t know whether he whom I saw was of the stock of demons or of wild beasts, but he was immense fierce, green-eyed. His jaws were open to devour me, and the great white teeth made me tremble.
-
-===Chinese===
-
-他们造那座所谓宫殿——说到底不过是笼子——的当口，几个性急的结了伙，带弓箭长矛到迈鲁雷河彼岸打猎去了。他们自然是自寻了死路。
-又出了一件事，大大搅乱了我们乡里体面的人，也壮了年轻人的胆。
-年轻的扎基尔（Zakkir）——我们猎人里顶勇敢、顶伶俐的一个——独自去了，在丛林里住了很久。我们都当他死了；他不回来，姑娘们给他唱起了甜甜的挽歌。
-可一个礼拜后，扎基尔回来了，失血衰弱，浑身可怕的伤，却依然神采飞扬，一脸的欢欣和胆气。我们的长者问他话，他老大不情愿，闪烁其词；可我们常见他同他的伙伴、同年轻人在僻静处交谈。很快村里传开一个谣言：扎基尔遇见了迈鲁雷河彼岸的那一位，同他斗了一场。
-这亵渎的故事，这针对村里最老最智者的敌意，我们无法容忍。于是扎基尔被拿住，上了刑，好叫我们知道他到底遭遇了什么。
-扎基尔没受多少苦就招了。我们战战兢兢地听。他说的是这样：
-「那晚没有月亮，静静的，我走近那片丛林——它从迈鲁雷河再往外绵延三天的路程。我的匕首磨得飞快，箭上了毒，因为我拿定主意要追踪那怪物，杀死它。忽然，近得很——像姑娘望着心上人那样近，像小孩子第一回扔石头那样近——吼声炸开了。习惯的伟力叫我伏倒在地，等着。我听见沉重的脚步近了，干树枝在脚底下噼啪响。我等着。一条冰凉的蜥蜴顺着我趴着的腿爬过去，叫我想起皇帝的兽苑，想起兽在宫殿里的故事。我已经觉出他火热燎人的呼吸了，我一跃而起，拔出匕首。我看见的那位，是妖魔的种还是野兽的种，我不知道；只知他巨大、凶猛、绿眼睛。他张口要吞我，白森森的大牙叫我发抖。
+这念头一进心里，格里什卡就欢快起来。他跑得更快了，四下什么都看不见了。可忽然一下没料到的冲撞叫他回过神来。他害怕了，甚至还没明白出了什么事。
+装着蛋糕饼干的纸袋从手里飞出去，薄纸破了，黄黄的柠檬饼干撒了一地，撒在磨旧肮脏的灰石板路上。
+「讨厌的小子，敢撞我！」一个又高又胖的太太尖声喊——格里什卡正是撞在了她身上。
+她一身刺鼻的香水味，往她那双冒火的小眼睛前举起一副难看的玳瑁长柄眼镜。她整张脸显得又粗又怒又讨厌；格里什卡又惊又苦。他怯怯地仰头看她，不知如何是好。他想，说不定看门人（dvorniks）和警察——可怕的怪物——会从四面八方扑来，抓住他，拖到哪儿去。
+太太身边站着一个年轻男人，穿得极其讲究，大礼帽，难看的黄手套。他凸出的红眼睛朝下瞪着格里什卡，周身一片通红的怒气。
+「没出息的小流氓，」他从牙缝里嘶出一句。
+他漫不经心一挥，打掉孩子头上的帽子，给了他一个耳光，随后又转向那位太太，说：
+「走吧，妈妈。同这种东西犯不上再多费唇舌。」
+「多粗野、多胆大的孩子，」太太扭过脸去说。「脏小子，你往哪儿挤？把我撞得好好的。你看看，安安生生在街上走路都不行。警察都是干什么吃的？」
+太太和她的同伴彼此气冲冲说着，走远了。格里什卡拾起帽子，把撒了的蛋糕饼干能捡的都捡起来，放进撕破的纸袋，跑回家去。他又臊又想哭，可眼泪流不出来。他再梦不成图兰迪娜了，他想：
+「她同这儿所有的人一样坏。她把我扔进了一场可怕的梦，我永远醒不过来了，永远想不起我真正的名字。我永远答不上那个问题：『我是谁？』」
+我是谁？被一种未知的意志送进这世界、奔一种未知的结局的我，是谁？
 
 ===Original===
 
-In truth, whether demon, god, or beast, he is mighty and terrible. I don’t know how I kept my feet and did not fall down again before him. It was some power stronger than I that kept me face to face with him and made me slave of fate. I resolved to fight the monster whatever he was. The beast crouched to spring like a cat, and once more gave out the terrible roaring which filled me with quaking. But I followed his movements, and when he sprang I turned craftily and hid behind a tree. The beast prepared to spring again. His failure seemed to give him a grieved and shamed appearance; he slunk away and hid himself﻿—cunning, cautious, evil. I hurriedly prepared an arrow, and its poisoned copper thrummed in the air and struck the beast as he sprang a second time. This time I did not succeed in dodging, and the cruel claws rent my body. But I plucked forth my dagger and fought with that till I fell to the ground unconscious from loss of blood. What happened I know not, but the beast went away without touching my body again. When I regained consciousness night was already over. As I lay, weak and smeared with blood, I saw the trace of the beast’s footsteps away from me. Then I understood that I had wounded him grievously, and that he had gone away to die perhaps, perhaps to heal his wounds with forest leaves.”
-The old men deliberated a long while over the crime of Zakkir﻿—could not make up their minds what to do, but at last the crafty Bellessis made a suggestion that won much praise.
-“Let us wait till we hear the roaring again,” said he. “If we hear the voice again that will show the victory of the dweller on the other side of the river Mairure over death, and we will then deliver to him Zakkir, naked and bound. So shall we be requited for the insult, and his anger not fall upon us.”
-The boys and girls of the village rejoiced, assuming that the beast was dead. “He is dead,” they cried; “he will not come and roar any more outside our houses.”
-They crowned the rash and beautiful hunter with flowers, danced round him, and sang, and the sounds of flute and cymbal rose higher than the clouds.
-But their joy did not last. Not a week passed before we heard the threatening voice once more.
-And Zakkir was taken, made naked, bound, and placed in the jungle beyond the river. Next day, not far from the place where we left him, we found his bones.
+If I am a slave, then whence have I the power to judge and to condemn, and whence come my lofty desires? If I am more than a slave, then why does all the world around me lie in wickedness, ugliness, and falsehood?
+Who am I?
+The cruel but still beautiful Turandina laughs at poor Grishka, at his dreams and his vain questionings.
 
 ===Chinese===
 
-真的，不管他是魔、是神、还是兽，他强大而可怕。我不知道自己怎么站住了，没有又拜倒在他面前。是一种比我更强的力量，叫我同他面对面站着，做了命运的奴隶。我打定主意，不管他是什么，同这怪物斗到底。那兽像猫一样弓身要扑，又发出那可怕的吼，吼得我浑身打颤。可我盯住他的动作；他扑来时，我狡猾地一闪，藏到一棵树后。那兽又要扑。失手像是叫他显出委屈和羞惭；他悄悄溜开，藏了起来——狡猾，谨慎，阴毒。我急忙搭箭，毒铜镞在空中嗡的一声，正扎在二次扑来的兽身上。这一回我没躲开，残酷的爪子撕开了我的身子。可我拔出匕首，一直斗到失血过多、昏死过去。后来的事我不知道，只知那兽走了，没有再碰我的身子。我醒过来，夜已经过了。我躺着，浑身无力，血糊淋漓，看见那兽的脚印离我远去。于是我明白，我把他伤得很重；他走了，也许是去死，也许去找林子里的叶子疗伤。」
-老人们就扎基尔的罪商量了很久——拿不定主意怎么办。末了，狡黠的贝莱西斯出了个主意，赢得满堂喝彩。
-「我们等着，等再听见吼声，」他说。「若是那声音再响起来，就说明迈鲁雷河彼岸的那一位战胜了死亡；那时我们就把扎基尔赤条条捆了送给他。这样，我们既报了辱慢之仇，他的怒火也不至于烧到我们头上。」
-村里的少男少女欢天喜地，认定那兽死了。「他死了，」他们喊，「再不会来我们家门外吼了。」
-他们给这莽撞俊美的猎人戴上花冠，围着他跳舞唱歌，笛子和铙钹的声音高过了云。
-可他们的欢喜没有多久。不出一个礼拜，我们又听见了那威胁的声音。
-扎基尔被拿住，剥光了，捆起来，放到河彼岸的丛林里。第二天，在留下他的地方不远，我们找到了他的骨头。
+我若是奴隶，这判断和谴责的力从哪里来，这些高远的愿望又从哪里来？我若不只是奴隶，那为什么四围的世界尽卧在邪恶、丑陋和虚谎里？
+我是谁？
+残忍却依然美丽的图兰迪娜，笑着可怜的格里什卡，笑他的梦和他那徒劳的追问。
 
+## The Dress of the Lily and of the Cabbage / 百合的衣裳和卷心菜的衣裳
 ===Original===
 
-The boys and girls wept inconsolably, and the memory of Zakkir was ineffaceably printed on their hearts. But the elders cursed the daring one.
+In a flowerbed in a garden grew a lily. She was all white and red﻿—proud and beautiful.
+She spoke gently to the wind passing over her. “Be more careful,” said she. “I am a royal lily, and even Solomon, the wisest of men, was not clothed so luxuriously and so beautifully as I.”
+Not far away, in the kitchen garden, a cabbage was growing.
+She heard the lily’s words, and she laughed and said:
+“That old Solomon, in my opinion, was just a sansculotte. How did they clothe themselves, these ancients? They cut out somehow or other a garment to cover their nakedness, and they imagined that they were arrayed in the very best fashion. But *I* taught people how to dress themselves, and the credit ought to be given to me.
+“You take a bare cabbage-stalk and you put on it the first covering, an under-vest; over that something to fasten it; then an underskirt and fastenings for it; over this you put a skirt and its fastenings, and then a buckle. After the buckle you put on another vest and skirt and fastenings and bodice and buckle. Then you cover it all up from the sides, over the top and up from the bottom, so that the cabbage-stalk is quite hidden. And then it’s quite warm and decent.”
 
 ===Chinese===
 
-少男少女们痛哭不止，扎基尔的记号再磨灭不掉地印在他们心上。可长老们诅咒了这大胆的人。
-
-### VII / 七
-===Original===
-
-But behold, the painted palace was ready. We placed it on the shore of the river Mairure, just at the place where he walks when awaiting his victim. In the cage we put for him as a last and dainty human victim the young and beautiful Hannai, taking away her dress so as not to put him to any unnecessary trouble.
-We did not wait long. He came for his prey. We went to meet him with music and chanting. There was a strange excitement among all those who expected for the first time to see him face to face. And many felt a sweet pleasure at the thought that they would henceforth meet him openly with songs rather than as before in secret and with sorrow.
-We were all attired as for a festival, our skins annointed with sweet oils, our heads crowned with flowers and sweet-smelling herbs. Not one of us carried a weapon﻿—we obeyed the advice of the oldest, who warned us not to anger him with the sight of arms as one of us had already so foolishly done. Calmly and joyfully we went forth to meet him, singing the sacred hymns. Nearer and nearer sounded his voice, and behold at last the velvet light of our torches fell upon his face.
-We stood around the cage, leaving him a wide and open road to the door of it. But he did not enter and take his victim, but bounded into a crowd of our children and struck to earth my daughter Lotta.
-He tore the dear body of my daughter Lotta, growling with greediness, mewing with pleasure, and I looked up suddenly and I saw that he to whom we had forever bowed ourselves, and for whom we had sacrificed an infinite number of our tribe, was indeed a ferocious bloodthirsty beast, strong only because we were weak, dreadful only because we trembled before him.
-We also saw how the beast’s body was yellow with ugly blotches of black upon it, and we cried out through our wailing, “Truly it is a wild and evil beast. Now we have seen with our eyes who it is that dwells in the thickets beyond the river Mairure, and we know the miserable fate of our children who have been victims, and of Zakkir, devoured by the ferocious, senseless beast.”
-But the beast set upon us again and took another victim. We fled, and he followed after us, tearing many with his claws, and choosing for his prey the youngest and sweetest.
-On that day the beast was glutted with our blood. We shut ourselves in our huts and mourned. And we prepared to take vengeance.
-
-===Chinese===
-
-可是看哪，彩画的宫殿落成了。我们把它安在迈鲁雷河岸边，正安在他等候祭品时行走的地方。笼里，我们给他放了最后一个讲究的人牲：年轻美丽的汉奈（Hannai），剥去她的衣裳，省得给他添不必要的麻烦。
-我们没等多久。他来取他的猎物了。我们奏着乐、唱着歌去迎他。所有头一回要同他面对面的人，都怀着一种异样的激动。许多人想着，从今往后可以唱着歌同他公开相会，不像从前那样偷偷摸摸、悲悲戚戚，心里一阵甜。
-大家都打扮得像过节，皮肤上涂了香膏，头上戴着花和香草。谁也不带武器——我们听了最老者的告诫，他警告我们别叫兵器的样子惹恼他，我们中间已经有一个那样愚蠢过了。我们平静而欢喜地出去迎他，唱着圣歌。他的声音越来越近；看哪，末了，我们火把的绒光落在他脸上了。
-我们围着笼子站开，给他让出一条宽宽的、通畅的路，直通笼门。可他不进笼取他的祭品，却一头扑进我们孩子堆里，把我的女儿洛塔（Lotta）扑倒在地。
-他撕扯我女儿洛塔可爱的身子，贪馋地低吼，餍足地咪叫；我猛然抬眼，看见我们永远叩拜的这位、我们献上了族里无数人的这一位，当真是一头嗜血的凶兽——他强，只因为我们弱；他可怕，只因为我们在他面前发抖。
-我们也看清了那兽的身子是黄的，满身丑陋的黑斑。我们哭喊着叫出声来：「真的是一头凶恶的野兽。如今我们亲眼看见迈鲁雷河彼岸丛林里住的是谁了；我们知道了做祭品的孩子们的可怜下场，知道了扎基尔的下场——被这凶残无知的兽吞吃了。」
-可那兽又朝我们扑来，又抓走一个。我们逃，他追，爪子撕开许多人，专拣最年幼最可爱的下口。
-那一天，那兽用我们的血喂饱了自己。我们关在茅屋里哀悼，并且准备复仇。
-
-### VIII / 八
-===Original===
-
-The days went on. The crafty beast hid himself. There were diverse opinions held about him, but not many adhered to the ancient faith. Many rash youths perished in the jungle through incautious hunting.
-The aged for the most part reproved the youths, saying, “Foolish ones, what do you strive for? What do you want? Think what will happen if you kill him? How can we live without him? You will overthrow all the traditions of our ancestors﻿—but upon what will you rebuild our life?”
-Alack! We did not know about that, nor did we care to think. All we wished was to be rid of the cruel beast!
-And, behold, one morning there were joyful shouts ringing through the village streets, and all the children ran about crying, “The beast is wounded! The beast is dying!”
-The girls of the village clapped their hands and danced and sang, saying, “The beast is dead, is dead!”
-On the banks of the river Mairure the beast lay dying, wounded by a poisoned arrow. His green eyes burned with powerless rage, and his fearful claws tore the earth and the herbage, all defiled by his foul blood.
-Those who still feared the beast hid themselves in their huts and wept.
-But we rejoiced that day.
-We didn’t think how we were going to live.
-We did not consider who might come to the shore of the river Mairure and enslave us by another and more evil tyranny.
-
-===Chinese===
-
-日子一天天过去。狡猾的兽藏起来了。关于他，众说纷纭，可守着古老信仰的人已经不多。许多莽撞的年轻人死在丛林里，死在轻率的狩猎上。
-老人们多半责备年轻人：「糊涂东西，你们争的什么？要的什么？想想，你们杀了他，会怎样？没有了他，我们怎么活？你们要推翻祖先的全部传统——可你们拿什么重立我们的日子？」
-唉！这个我们不知道，也不愿想。我们一心只想除掉这残酷的兽！
-看哪，一天早晨，欢呼声响遍村里的街巷，孩子们满处跑着喊：「兽受伤了！兽要死了！」
-村里的姑娘们拍手、跳舞、唱歌：「兽死了，死了！」
-迈鲁雷河岸上，那兽中了毒箭，躺在那里等死。绿眼睛里烧着无力的狂怒，可怕的爪子撕着大地和草叶，全叫他的秽血玷污了。
-仍旧怕那兽的人，躲进茅屋哭泣。
-可那一天，我们欢庆。
-我们没有去想往后的日子怎么过。
-我们没有想一想，还有谁会来到迈鲁雷河岸上，用另一种更恶的暴虐奴役我们。
+花园的花坛里长着一株百合。她周身又白又红——骄傲而美丽。
+她温柔地对掠过身边的风说话。「小心些，」她说。「我是王者之百合，就连人类中最有智慧的所罗门，穿得也没有我这样华美。」
+不远的菜园里，长着一棵卷心菜。
+她听见了百合的话，笑道：
+「那个老所罗门，依我看，不过是个槛褴衫汉。古时候的人怎么穿衣裳？胡乱裁一件东西遮遮身子，就当自己穿得再时髦不过了。可是教人穿衣裳的是我，这份功劳该归我。
+「你拿一根光秃秃的菜心，先给它罩上头一层，一件贴身小袄；外面加一道系束；再套一条衬裙，带上系束；衬裙外头罩一条裙子，带上系束，再别一枚扣。扣子后头，再穿一件小袄、一条裙子、一套系束、一件胸衣、一枚扣。然后从两边、从上头、从底下，一齐盖严实，叫菜心一点不露。这样就又暖和，又体面。」
 
 ## She Who Wore a Crown / 戴冠的她
 ===Original===
@@ -5407,218 +7215,104 @@ And now after many years, as she stood by the window waiting for her little son,
 如今，多年以后，她站在窗前等她的小儿子，衣衫虽然寒旧，却一面回想她一生加冕的那一天，一面对自己轻声说：
 「人能战胜世界。」
 
-## Slayers of Innocent Babes / 杀害无辜孩童的人
+## The Delicate Child / 娇嫩的孩子
 ===Original===
 
-Having with great success quelled the rebellion of those who had refused to offer sacrifice and bow before the effigy of the godlike emperor, the detachment of Roman horse returned to camp. Much blood had been shed, many of those disrespectful unto Caesar had been slain, and the tired soldiers looked forward impatiently to the joyful hour when they could get to their tents, where they could without disturbance take delight in the company of the wives and daughters that they had borne off from the villages of the rebellious.
-These women and maids, seized at the very moment of the slaying of their husbands and fathers, at the moment of the burning of their farms, lay bound on straw at the bottom of the heavy carts drawn by stout horses, and they had been sent on in advance by the direct road to the camp.
-The horsemen themselves had chosen a roundabout road home, for, according to the Centurion, several of the insurgent villagers had taken to flight and hidden themselves in out-of-the-way parts, and he thought to come up with some of them and despatch them. For though their swords had been made into long-toothed saws by the fighting and were covered with blood, though their spears were blunted with hard work, their Roman appetite still craved the fresh hot blood of further victims.
-It was a sultry day, and the hottest hour of the day, just afternoon. The sky was cloudlessly and mercilessly bright. The fiery Dragon of the sky quivering with fury poured streams of fierce rage into the vast and tired emptiness. The withered grass held to the thirsting and parched earth, and grieved with her, and lay stifling under the hot dust.
-Smoke of dust rose from the horses’ feet and remained a cloud in the still air. The dust settled on the armour of the tired horsemen and gave a dull glimmer of velvet to their accoutrements. Through the clouds of their own dust the country through which they passed seemed portentous, gloomy, melancholy.
-Earth herself, burned up by the fierce Dragon, lay submissive under the horses’ hoofs. The empty road trembled and jingled under the blows of the iron horseshoes.
-At rare intervals they came upon poor villages and collections of wretched huts, but the Centurion, overcome by the heat, relented in his purpose of searching out those who might be in hiding.
+There once lived a delicate child.
+When he was born they put him in a glass bell-jar, so that flies should not torment him.
+So he lived in the bell-jar.
+The boy looked out through the glass and saw the birch tree shaking in the wind. But he did not know that it was from the wind, the delicate boy did not know.
+And he cried out to the birch tree:
+“Don’t shake, stupid birch, you’ll break yourself.”
+The wind ceased to blow and the birch became still. And the delicate boy was very pleased, and so cried out:
+“That’s a sensible tree, I’m glad you listened to me.”
 
 ===Chinese===
 
-镇压了那些不肯献祭、不肯向神圣皇帝塑像下拜的人的叛乱，大获全胜之后，这支罗马骑兵分队回营来了。血流了不少，许多不敬凯撒的人被杀了；疲惫的士兵们巴望着那快活的时辰，好钻进帐篷，不受搅扰地受用他们从叛乱者村子里掳来的妻女。
-这些妇人姑娘，是在她们的丈夫父亲被杀的那一刻、她们的农庄被烧的那一刻被抢走的，此刻被捆着，躺在壮马拉的重车车底的干草上，已经先打发上直通营地的大路走了。
-骑兵们自己却挑了条绕远的路回营；照百夫长的说法，有几个造反的村民逃了，藏在偏僻地方，他想撞上几个，打发掉。他们的剑砍得锯了齿、糊着血，长矛干钝了活儿，可他们的罗马胃口，还馋着新的牺牲者的滚烫鲜血。
-这是个闷热的天，又是天里最热的时辰，刚过晌午。天空万里无云，亮得无情。天上的火龙狂怒地颤抖着，把一道道凶焰倾进浩大而疲惫的虚空。枯草贴着干渴焦灼的土地，同它一起悲戚，在滚烫的尘土底下闷着。
-尘烟从马蹄下腾起，在凝滞的空气里凝成云。尘土落在疲惫骑兵的甲上，给他们的装具蒙上一层天鹅绒似的暗光。隔着自身扬起的尘云，他们一路经过的乡野显得凶险、阴沉、忧郁。
-大地叫凶龙烤焦了，驯顺地躺在马蹄底下。空荡荡的路在铁掌的敲打下颤抖、叮当。
-他们偶尔撞见几个穷村子和一片片破窝棚；可百夫长叫暑气压倒了，搜捕藏匿者的心思松了。
+从前有个娇嫩的孩子。
+他一生下来，人们就把他罩进玻璃罩里，免得苍蝇描他。
+他就这样住在罩子里。
+男孩隔着玻璃望出去，看见白桦树在风里摇。可他不知道那是风摇的，娇嫩的男孩不知道。
+他朝白桦树喊：
+「别摇了，傻瓜桦树，你会把自己摇断的。」
+风停了，白桦静了。娇嫩的男孩很欢喜，喊道：
+「这才是棵懂事的树，听我的话了，我真高兴。」
 
+## The Bit of Candy / 一块糖
 ===Original===
 
-As he sat in his saddle, jogging rhythmically with his horse’s movement, he thought merely of the end of the journey, the escape from the heat, the cool tent, the night tide, the new bride.
-A young soldier, however, interrupted his thoughts, saying:
-“Over there by the roadside I see a crowd of people. Order us, Marcellus, and we will whirl down upon them and scatter them. The wind which our horses will make will disperse the stupor into which the heat has cast us, and will fan away the dust and tiredness from both you and us.”
-The Centurion cast his sharp gaze in the direction indicated by the soldier, and looked attentively.
-“No, Lucillus,” said he, smiling, “that crowd is a crowd of children playing by the roadside. It’s not worth chasing them. Let them look at our fine horses, at our gallant troop, and so gain in early years a strong impression of the grandeur of the Roman arms and the fame of our unconquerable and godlike Caesar.”
-Young Lucillus did not dare to object to the Centurion’s words. But his face grew dark. He dropped back into his accustomed position in the troop and said in a whisper to his neighbour, also a young man:
-“These children are perhaps the offspring of that same rebellious gang. I’d cut them up with joy. Our Centurion has become too sensitive and is losing the true valour of a soldier.”
-But his friend replied in displeasure: “Why should we fight with children? What glory would there be in that? It is enough for us to fight with those who can defend themselves.”
-Lucillus thereupon turned red and was silent.
-The soldiers approached the children. The children ceased their game and stood at the side of the road and gazed at the soldiers, wondering at their fine horses, at their shining armour, their sunburnt faces. They wondered, lisped, stared﻿—stared with widely-opened eyes.
-Suddenly one of the children, the beautiful boy Lin, cried out an unexpected word, and his black eyes glowed with sacred rage:
-“Murderers!”
-And he pointed his little hand at the Centurion, who for his part went past gloomily, not hearing what the child said.
-The children, frightened at the words of little Lin, crowded round him and implored him not to say anything more. And they whispered:
-“Let’s run, else they’ll kill us all.”
-And the girls began to cry.
+A little girl had some candy in a piece of paper.
+At first there was much candy, but she ate it till there was only one lump left.
+And she asked herself should she eat this lump also or should she give it to the poor.
+“I’ll give it to a poor girl,” said she.
+But after a while she thought: “Perhaps it would be better to divide the candy in half and share it.” So she ate up half the lump.
+Then she thought about the bit that was left, and she said to herself: “I’ll break that in two again and give half of it to the little girl.”
+At last so little remained of the lump of candy that it wasn’t worth while giving it to the poor girl﻿—so she ate up what was left.
 
 ===Chinese===
 
-他在鞍上坐着，随马的步子一颠一颠地打着节拍，心里只想着赶完这趟路，躲开暑热，想那凉快的帐篷，夜潮，新掳的新娘。
-可一个年轻士兵打断了他的心思：
-「路边上我看见一堆人。下令吧，马尔库斯（Marcellus），我们旋风似的冲过去，冲散他们。我们的马带起的风，会把暑气压进我们身里的那股昏沉吹散，也把你我身上的尘土和疲惫扇掉。」
-百夫长朝士兵指的方向投去锐利的一瞥，细细看了看。
-「不，卢基卢斯（Lucillus），」他微笑着说，「那一堆，是路边玩耍的一堆孩子。不值得追。叫他们看看我们的骏马，看看我们威武的队伍，从小在心上刻下罗马武功的伟大、我们不可战胜的神圣凯撒的威名。」
-年轻的卢基卢斯不敢驳百夫长的话，脸却沉了。他落回队伍里自己惯常的位置，对旁边那个也是年轻人的，悄声说：
-「这帮孩子，说不定就是那伙反贼的种。我乐意把他们剁了。咱们这位百夫长心肠变软了，丢了军人的真勇。」
-可他的同伴不乐意地答：「同孩子打什么仗？那有什么光荣？同那些能自卫的人打，尽够了。」
-卢基卢斯臊红了脸，不言语了。
-士兵们逼近孩子们。孩子们停了游戏，站在路边，瞪着士兵，惊叹他们的骏马，惊叹他们发亮的甲胄、晒黑的脸。他们惊奇，咿咿呀呀，瞪着眼——瞪大了眼睛看。
-忽然，其中一个孩子，俊美的男孩林（Lin），喊出一个谁也没想到的字眼，黑眼睛里燃起神圣的怒火：
-「杀人凶手！」
-小手指着百夫长；百夫长阴沉沉地走了过去，没听见孩子的话。
-孩子们叫小林这一声吓坏了，围住他，求他再别作声，悄声说：
-「快跑，不然他们要把我们都杀了。」
-姑娘们哭起来。
+一个小姑娘用纸包着几块糖。
+起初糖很多，她吃着吃着，只剩下一块了。
+她问自己：这块是也吃了呢，还是送给穷人。
+「我送给一个穷小姑娘吧，」她说。
+可过了一会儿她又想：「把糖掰成两半分着吃，兴许更好。」于是她把那块糖吃掉了一半。
+随后她想着剩下的那一小块，自言自语：「再掰成两半，送一半给小姑娘。」
+到末了，那块糖剩得实在太少，不值得再送给穷小姑娘了——她把剩下的也吃了。
 
+## The Lump of Sugar / 一块方糖
 ===Original===
 
-But beautiful Lin got free of the little crowd and fearlessly shook his fist in the faces of the soldiers, and once more cried out:
-“Executioners! Torturers of innocent people!”
-His black eyes glowed with rage and he repeated his cries:
-“Executioners! Executioners!”
-The children wailed aloud in order to smother the sound of the boy’s words, and several of them took him by the arms and drew him away, but he broke away from them and turned to the horsemen of the emperor and cursed them once more.
-The horsemen stopped, and the youngest of them exclaimed:
-“Spawn of unbelievers. They’ve got the taint in their hearts. They ought to be destroyed. There’s no room in the world for those who insult the Roman warrior.”
-And even the older soldiers went to the Centurion and said:
-“The impudence of these rascals deserves condign punishment. Command us to go after them and slaughter them. We should destroy the unbelievers whilst they are young and weak, for when they grow up they will be capable of combining and doing much damage.”
-And the Centurion yielded and said:
-“You go after them, kill those who shouted at us and punish the rest, so that they may remember to the end of their days what it means to insult the Roman soldier.”
-And the Centurion and the troop of horse turned back and galloped through the dust after the children.
-Lin saw the soldiers coming after them and cried to the others:
-“Leave me. You cannot save me, but if we all flee together then we shall all be killed by this dishonourable and pitiless troop. I will go and meet them. They will kill me only, and I have no wish to go on living in a world where such ugly things are done.”
-Lin stopped, and his tired and frightened companions could not drag him further. They all came to a standstill and the horsemen quickly came up and surrounded them.
-The drawn swords gleamed in the sunlight. The children trembled, burst into sobs, and clung close together in a bunch.
-The fiery Dragon of the sky urged the soldiers to murder, inflamed their blood, and was ready even to kiss the innocent blood of the children and to breathe his sultry heat upon their dismembered bodies. But the boy Lin came bravely forth from the crowd and thus addressed the Centurion:
-“Old man, it was I who called your men murderers and executioners, I who cursed you and called down vengeance from the true lord upon you.
+There was once a landlady. She had a little key to unlock a little cupboard. In the little cupboard was a little box, and in the little box was a wee wee lump of sugar.
+And the landlady had a little doggie, and the doggie was very capricious and liked to catch hold of the end of the landlady’s skirt and tug at it.
+The landlady took her little key and opened the little cupboard, found the little box and took out the wee wee lump of sugar. The little doggie looked up at her and wagged his tail.
+But the landlady said:
+“You tugged at my skirt, Capriza Petrovna, so see this little lump of sugar, well, you shan’t have it.”
+And she put the sugar back where it was before. The little doggie repented, yes, but it was too late.
 
 ===Chinese===
 
-可俊美的林挣出小小的人群，无所畏惧地朝士兵们的脸挥着拳头，又喊起来：
-「刽子手！残害无辜百姓的刽子手！」
-黑眼睛烧着怒火，他一遍遍地喊：
-「刽子手！刽子手！」
-孩子们放声哭嚎，想盖住男孩的声音；几个孩子拉住他的胳膊往回拖，可他挣脱出来，又转向皇帝的骑兵，再骂了一遍。
-骑兵们停住了，最年轻的一个嚷道：
-「不信神的崽子。心里带着邪根。就该除掉。世上容不下辱骂罗马军人的东西。」
-连老兵们也走向百夫长，说：
-「这帮小流氓的放肆，合受重罚。下令去追，宰了他们。不信神的东西，得趁他们还小还弱的时候除掉；等他们长大，就会联结起来，闯大祸。」
-百夫长让步了，说：
-「你们去追，杀了叫骂的，其余的惩办，叫他们一辈子记得辱骂罗马军人是什么下场。」
-百夫长和骑兵队折回去，扬着尘土朝孩子们疾驰。
-林看见士兵们追来，对同伴们喊：
-「放开我。你们救不了我；可我们要是一起逃，就都要叫这支无耻狠毒的队伍杀光。我去迎他们。他们杀我一个就够了；再说，做出这种丑事的世界，我也不想活了。」
-林站住了；又累又怕的同伴们拖不动他。大家全站住了，骑兵们转眼赶上，围住了他们。
-出鞘的剑在日光里闪。孩子们发着抖，放声哭，紧紧挤成一团。
-天上的火龙撺掇着士兵们杀人，烧着他们的血，随时准备去亲孩子们的血，把闷热的气息吐在他们支离的尸身上。可男孩林勇敢地走出人群，对百夫长说：
-「老头，骂你的人是我，骂他们杀人凶手、刽子手的是我，骂你们的、向真正的神主呼唤降罚的也是我。
+从前有一位女房东。她有一把小钥匙，开一个小柜子。小柜子里放着一个小盒子，小盒子里放着一块小小小小的方糖。
+女房东还养着一只小狗。小狗娇气得很，最爱叼住女房东的裙角，使劲拽。
+女房东拿出小钥匙，打开小柜子，找出小盒子，取出那块小小小小的方糖。小狗仰头望着她，直摇尾巴。
+可女房东说：
+「你拽我的裙子，卡普丽莎·彼得罗夫娜，那好，这块小方糖你瞧着吧——偏不给你。」
+说着她把糖放回了原处。小狗后悔了，是的，可是已经晚了。
 
+## The Bull / 牛
 ===Original===
 
-These others are only children trembling and weeping. They are afraid that your wicked men will kill them and that they will follow and kill our fathers and mothers. They are submissive unto you. Therefore, if you are not yet sated with murder, kill me only. I am not afraid of you; I hate you. I despise your sword and your unjust sway over our country. I do not wish to live on the earth which is trampled by the horses of your false troops. My hands are weak, and I am not yet tall enough to fight you or I would. So kill me whilst you have the chance.”
-The Centurion listened in astonishment, but answered:
-“No, cockatrice, not as you will but as I will. You shall die, but not you only.”
-And to the troops he said:
-“Kill them all. Don’t leave one of the serpent brood alive. The words of this bold boy will have fallen as seed in their hearts. Kill them all without mercy, big and little, babes also.”
-The soldiers fell upon them and cut them to bits with their merciless swords. The gloomy valley and the dusty road became tremblingly vocal with children’s shrieks. The misty horizon echoed painfully, and echoed again and was silent. The horses deflated their nostrils and smelt the smoking blood, and with their iron-shod hoofs they trod on the poor bodies.
-Then the warriors returned to the road laughing joyfully and cruelly. They hastened homeward to their camp conversing and rejoicing.
-But the road went on, still went on dusty as ever, ravaged by the fiery eyes of the Dragon. Afternoon turned to evening and the Dragon effaced himself in shadow, but there came no evening coolness. The wind, as if enchanted by silence and fear, lay asleep. The sultry Dragon sinking into darkness looked in the eyes of the Centurion and seemed to smile a calm and dreadful smile. The twilight was calm and sultry and shadowy; the beat of the horses’ feet was even and rhythmical and drowsy, and the Centurion felt sad at heart.
-So measured was the beat of the sounding hoofs, and so grey, so hopeless and unlifting was the column of dust in which they moved, that it seemed as if they were on an endless journey. The greyer became the night the more lonely and remote they seemed, and the empty clangour of their beating hoofs resounded in the far distance of the wilderness. A sense of dread came over him, a dread to which as to his tiredness he saw no term.
+A little boy had a mama who wore light blue spectacles and a papa who wore dark blue ones.
+They weighed in a pair of scales all that the little boy ate, meat, bread, milk, weighed it all.
+At last, one day, papa said to mama: “Our boy has today finished his first bull, tomorrow he starts on his second.”
+When the little boy heard this he began to cry, and he said:
+“I don’t want to eat a bull﻿—a bull has got horns.”
 
 ===Chinese===
 
-这些不过是些又抖又哭的孩子。他们怕你的恶徒杀了他们，又去杀我们的爹娘。他们顺服你。所以，你要是还没杀够，就杀我一个。我不怕你；我恨你。我看不起你的剑，看不起你们对我们国土横行的不义。我不愿活在这片叫你们那支邪军的马蹄践踏的土地上。我的手还弱，个子还没长够同你交手的高，不然我早动手了。趁你有机会，杀我吧。」
-百夫长诧异地听完，答道：
-「不，小毒蛇，不由你，由我。你死，可不止你一个。」
-他对队伍说：
-「全杀了。蛇窝里一个活口不留。这大胆孩子的话，就是撒进他们心里的种。不分大小，一个不留地处死，吃奶的也杀。」
-士兵们扑上去，用无情的剑把他们剁成了碎块。阴沉的山谷和尘土的道路，叫孩子们的尖叫震得发颤。迷蒙的地平线痛苦地回响，回响又回响，静了。马匹张着鼻孔，嗅着冒热气的血，铁掌踏在可怜的尸身上。
-武士们欢畅而残忍地大笑着回到路上，催马回营，一路说笑着、欢庆着。
-路还在走，照旧尘土飞扬，叫火龙烧灼的眼睛糟蹋着。午后转向傍晚，火龙没入暗影，凉爽却没有来。风像叫寂静和恐惧施了法，睡着。沉入黑暗的闷热的火龙望着百夫长的眼睛，仿佛平静而可怕地微笑。暮色安静、闷热、幽暗；马蹄的节拍均匀、催眠；百夫长心里悲哀起来。
-蹄声这样地有板有眼，他们裹身的那柱尘烟这样灰暗、这样无望、沉也不起，仿佛他们在走一条无穷无尽的路。夜越灰，他们显得越孤零、越遥远，空落的蹄声在旷野深处回荡。一阵恐惧攫住了他——这恐惧同他的疲惫一样，望不到头。
+一个小男孩，妈妈戴浅蓝色眼镜，爸爸戴深蓝色眼镜。
+他们拿一杆秤，称小男孩吃下的一切：肉啊，面包啊，牛奶啊，样样都称。
+末了，有一天，爸爸对妈妈说：「咱们孩子今天吃完了他的第一头牛，明天开始吃第二头。」
+小男孩听了就哭了，说：
+「我不要吃牛——牛长着角呢。」
 
+## The Golden Post / 金柱子
 ===Original===
 
-He seemed to hear the sounds of wailing somewhere afar.
-The earth trembled and murmured under the beat of the horses’ hoofs.
-Someone was running towards them.
-A dim voice, a voice like that of the boy began to cry.
-The Centurion looked round on his soldiers. The shadow of night lay on their bowed faces, distorted with dust, sunken with tiredness, and a look of confused terror hung on their countenances.
-The parched lips of Lucillus whispered nervously, “Oh that the camp were in sight.”
-“What is it, Lucillus?” asked the Centurion looking fixedly into the tired face of the young soldier.
-And Lucillus whispered in reply:
-“I am in dread.”
-And then, blushing to have confessed to fear, he added in a louder voice:
-“It’s terribly hot.”
-And then relapsing into a whisper, he shuddered and went on.
-“That accursed boy is on my conscience, his face pursues me. He was in league with sorcerers, and though we cut him down we could not lay him, he was enchanted﻿ ﻿…”
-The Centurion scanned the dark landscape. There was not a soul to be seen, near or far.
-“Have you lost the amulet you received from the old priest at Carthage? I remember it was said that he who wore that amulet was immune from the spells of night enchantments,” said the Centurion.
-“I am wearing it now,” said the young man. “But it is burning into my chest. There are earth-fiends after us; I hear the murmur of the earth disgorging the hurrying fiends.”
-“Oh, you make a mistake,” said the Centurion, seeking to reassure him by reasonable words. “The earth fiends are mightily beholden unto us for giving them a rich feast today. In any case, fear should find no place in the heart of a valiant soldier, not even the fear engendered by the moaning of sprites in the night in the wilderness.”
-“Oh, I fear, I fear,” cried Lucillus. “I hear the voice of that strange child following us.”
-Then suddenly in the sultry silence of the night a moaning and maledictory voice broke forth:
-“Curses﻿ ﻿… curses upon the heads of the murderers.”
-The soldiers shuddered, spurred their horses and clattered along more quickly. But the voice of an unseen spirit pursued them and cried out all about them, now in front of them, now behind, now at one side, now another, sharply, distinctly:
-“Murderers! Slayers of innocent babes! Merciless soldiers; ye yourselves shall not receive mercy!”
+Bobby was angry with his papa and said to his nurse:
+“As soon as I grow up I’ll get to be a general, and I’ll come to papa’s house with a cannon and take him prisoner and tie him up to a post.”
+Papa, overhearing, cried out:
+“Ah, you bad boy! Tie papa to a post, would you? That would hurt papa badly.”
+Bobby took fright, and said hesitatingly:
+“But, papa, you know it would be a golden post, with a bit of writing on it﻿—‘For Bravery.’ ”
 
 ===Chinese===
 
-他仿佛听见远处什么地方有哭声。
-大地在马蹄的敲打下颤抖、喃喃。
-有人朝他们跑来。
-一个模糊的声音，一个像那男孩的声音，哭喊起来。
-百夫长环视他的士兵。夜的暗影落在他们低垂的脸上——尘垢歪斜、疲惫塌陷的脸上；一片惶惑的恐怖挂在他们的眉眼间。
-卢基卢斯焦裂的嘴唇紧张地悄声说：「唉，营地要是看得见就好了。」
-「怎么了，卢基卢斯？」百夫长问，死死盯着年轻士兵疲惫的脸。
-卢基卢斯悄声答：
-「我害怕。」
-随即他红了脸——招认了害怕——又放大声音添一句：
-「热得厉害。」
-随后又落回悄声，哆嗦着说下去：
-「那个该死的孩子压在我良心上，他的脸追着我不放。他同巫师串通一气，我们砍了他，也镇不住他，他着了魔……」
-百夫长扫视黑沉沉的四野。远远近近，一个人影也没有。
-「你从迦太基老祭司手里得的那件护符，丢了？我记得人说过，戴那护符的，夜里妖法的咒全不灵，」百夫长说。
-「我戴着呢，」年轻人说。「可它烧进我的胸口。地里的魔鬼追着我们；我听得见大地往外涌魔鬼的咕哝声。」
-「嘨，你想岔了，」百夫长说，想拿道理宽他的心。「地里的魔鬼令儿个受了我们一顿丰盛宴请，正感激不尽呢。再说，勇敢的军人心头不该有怕，哪怕旷野夜里精灵呜咽勾出来的怕，也不该有。」
-「啊，我怕，我怕，」卢基卢斯喊。「我听见那怪孩子的声音跟着我们。」
-忽然，在夜闷热的寂静里，一个呜咽的、咒诅的声音炸开了：
-「咒诅……咒诅落在杀人凶手的头上。」
-士兵们一哆嗦，催马加快了嘚嘚的蹄声。可那看不见的精灵的声音追着他们，在他们四面八方叫喊——忽而在前，忽而在后，忽而在这边，忽而在那边，又尖又清楚：
-「杀人凶手！杀害无辜孩童的凶手！残忍的兵；你们自己也休得怜悯！」
-
-===Original===
-
-The soldiers took fright and spurred their steeds and hastened. But the old Centurion was angry and scolded them, crying:
-“For shame! Of whom are you afraid. Are soldiers of the mighty and godlike Emperor afraid of shadows. From whom do you flee? From a boy whom you killed, from a dead body raised to life by unclean charms! Pull yourselves together, men, and remember that the Roman arms triumph not only over our enemies, but over the enchantments of the enemy also.”
-The soldiers took shame. At the bidding of the Centurion they came to a halt. They were still and listened to the noises of the night. Someone was distinctly on their tracks following after them, waiting and denouncing. No shape was seen in the darkness or upon the vague shadowiness of the landscape, but a small intense voice of a child cried out incessantly.
-“Let us find out who it is,” said one soldier, and the troop spurred their horses across the waste in the direction of the sound. And when they had lost sight of the road they came suddenly upon a strange child running on the heath, his garments torn, his dark hair dabbled in blood. And the child streaming blood as he ran, moaned and shouted and threatened with a maledictory hand.
-With wild rage the soldiers drew their swords and dashed at the boy and slew him again, hacking him into a hundred bits and trampling the flesh under their horses’ feet. And before they resumed their journey they scattered the remains of the dead child’s body and flung portions north, south, east, and west.
-Then they wiped their swords in the grass, got into their saddles, and hastened once more onward on the long roundabout homeward road. But hardly had they resumed their journey than the moody silence that was between them and around them was broken by a sharp exclamation: “Murderers!” and once more they were assailed by a running accompaniment of curses and denunciation from an unseen child.
-They turned their horses in terror and rage, and sought the spirit out again, and away in the darkness once more they saw the strange boy running with torn garments and black hair dabbled in blood, with blood streaming from his hands. And once more they set upon him and cut him down, and stamped upon the body and scattered the severed limbs and galloped away.
-But again and again the wailing child came after them.
-
-===Chinese===
-
-士兵们胆寒了，催着坐骑疾奔。可老百夫长动了怒，斥骂他们：
-「不害臊！你们怕什么？威武神圣皇帝的军人，怕影子？你们逃谁？逃一个你们杀掉的男孩，一具叫邪法还了魂的死尸！振作起来，弟兄们，记住：罗马的武功，不但胜过敌人，也胜过敌人的妖法。」
-士兵们臊了。百夫长一声令下，队伍勒住了。他们静下来，听夜里的动静。分明有什么东西缀在后面，跟着，等着，咒骂。黑暗里、朦胧的旷野上，什么形也看不见，只有一个尖细的、急切的孩子声音，叫个不住。
-「看看是谁，」一个士兵说。全队催马离开大路，朝声音的方向穿过荒原。走丢了路，他们猛地撞见一个怪孩子，在荒野上跑着，衣裳撕烂了，黑头发凝着血。那孩子一边跑一边淌血，呜咽着、喊叫着，扬着咒诅的手。
-士兵们狂怒地拔剑，扑向那男孩，再杀了他一遍，把他剁成百块，马蹄把肉踏进土里。重新上路之前，他们又把死孩子的残骸扬了，东南西北各抛了几块。
-随后他们在草上擦净剑，上鞍，又赶那漫长的绕远的归程。可上路没有多久，笼罩着他们、围绕他们的阴郁的寂静，又被一声尖利的叫喊划破：「杀人凶手！」——看不见的孩子又一路咒骂着、数落着，缠上了他们。
-他们又惊又怒地拨转马头，再去寻那精灵；黑暗里远处，又看见那怪孩子在跑，衣裳撕烂，黑发凝血，手上淌着血。他们又一次扑上去砍倒他，踏上那身子，剁散肢体，纵马跑了。
-可那哭嚎的孩子，一遍又一遍地追上来。
-
-===Original===
-
-And in the rage of murder that had no end and of wails and denunciations that never ceased the troop missed the way to the Camp and went round and round the wild district where the children had been slain by them. The grandeur of night spread over the valley and the stars glimmered, sinless, innocent, remote.
-The soldiers followed on their own tracks, and the cries of the boy on the heath were heavy on their souls. Round and round they wandered and killed in fury and yet could not kill.
-At last, just before sunrise, with madness at their heels the troop galloped on to the shore of the sea. And the waves boiled under the frenzied onrush of the horses.
-So perished all the horsemen and with them the Centurion Marcellus.
-And to the far silent spot where by the roadway lay the bodies of the boy Lin and the other children, bloodstained, unburied, wolves came creeping stealthily, fearfully, and they sated themselves with the innocent and sweet bodies of the children.
-
-===Chinese===
-
-在无休无止的杀戮的狂怒里，在不停歇的哭嚎和咒诅里，队伍迷失了回营的路，在他们屠杀孩子们的荒僻地方转了一圈又一圈。夜的庄严铺满山谷，星星闪烁，无罪、无辜、遥远。
-士兵们循着自己的蹄印走，荒野上男孩的哭喊压着他们的魂灵。他们转着圈地流浪，狂怒地杀，却怎么也杀不死。
-末了，日出之前，疯狂钉着他们的脚跟，全队冲上了海岸。波涛在疯马的狂冲之下沸腾了。
-骑兵全军覆没，百夫长马尔库斯同他们一道。
-在路边躺着男孩林和其余孩子的尸首的那个僻远安静的地方，血污的、无人掩埋的尸首旁，狼蹑手蹑脚、提心吊胆地来了，把孩子们无辜香甜的身子吃了个饱。
+博比生爸爸的气，对保姆说：
+「等我长大了，我要当将军，带着大炮上爸爸家，把他俘虏了，拴在柱子上。」
+爸爸听见了，喊道：
+「啊，你这个坏孩子！要把爸爸拴在柱子上？那爸爸可疼坏了。」
+博比吓了一跳，吞吞吐吐地说：
+「可是爸爸，您知道那是根金柱子呀，上头还刻着字呢——『因骁勇授予』。」
 
 ## So Arose a Misunderstanding / 误会就这样起来了
 ===Original===
@@ -5661,93 +7355,652 @@ In that way arose a misunderstanding.
 男孩哭了，说不出要来的是什么。
 误会就这样起来了。
 
-## The Affectionate Boy / 甜嘴的孩子
+## Frogs / 青蛙
 ===Original===
 
-Sasha loved sweets.
-But his mother did not give him many sweets in order not to spoil his teeth.
-He thought of a way of begging some from her﻿—he knew that she had some bonbons, and so he would begin to kiss her and coax her:
-“You are my sweet little bonbon, my handsome little bonbon.”
-His mother would laugh and give Sasha a bonbon.
-Once his pockmarked uncle came and brought some honey-cakes. Sasha got up on his knees, and said coaxingly:
-“You are my lovely little honey-cake, my handsome little honey-cake!”
-But the pockmarked uncle replied:
-“I don’t like little beggars.”
-And he put the honey-cakes back into his pocket.
+Two frogs met, one a little older, the other a little younger. Said the older: “Can you croak in other ways?”
+“Rather,” said the younger, “I should think I could.”
+“Then go ahead,” said the elder.
+The younger frog then began to croak in this way:
+“*Kva*﻿ ﻿… *kva*-*kva*﻿ ﻿…” and tried various tones, but the elder cried out:
+“Oh, ho, you’re only croaking Russian just the same.”
+“How else should I croak?” asked the younger.
+“Well in French for instance,” replied the elder.
+“No one croaks in French,” said the younger.
+“Yes they do,” said the elder.
+“Then you do it,” said the younger.
+“*Kvew*, *kvew*, *kvew*,” said the elder.
+“I can do that,” said the younger.
+“Go ahead, then,” said the elder.
+“*Kvee*, *kvee*, *kvee*,” said the younger one, trying.
+But the elder one laughed and cried out: “That sounds more like German than French, you with your *kvee*.”
+The younger one tried hard but couldn’t make *kvew*. Cried a little and then said:
+“Russian frogs croak better than French ones﻿—more clearly.”
 
 ===Chinese===
 
-萨沙爱吃甜。
-可母亲不多给他甜的，怕糟蹋了他的牙。
-他想出一个讨甜吃的法子——他知道她藏着糖，便搂住她亲，味她：
-「你是我甜甜的小糖球，我漂亮的小糖球。」
-母亲笑一笑，给萨沙一颗糖。
-有一回，麻子舅舅来了，带来几块蜜糕。萨沙爬上他的膝头，味道：
-「你是我可爱的小蜜糕，我漂亮的小蜜糕！」
-可麻子舅舅答：
-「我不喜欢小叫花子。」
-说着把蜜糕塞回口袋里去了。
+两只青蛙相遇，一只稍老，一只稍少。老的说：「你会用别的法子叫吗？」
 
-## The Bit of Candy / 一块糖
+「那还用说，」少的说，「我寻思我会。」
+
+「那你叫叫看。」老的说。
+
+小青蛙便这样叫起来：
+
+「*呱*……*呱呱*……」换了好几种调门，可老青蛙喊起来：
+
+「嗬，你叫来叫去还是俄国呱。」
+
+「不然怎么叫呢？」小的问。
+
+「比方说，用法国话叫。」老的答。
+
+「没人用法国话叫。」小的说。
+
+「有的。」老的说。
+
+「那你叫叫。」小的说。
+
+「*呱呜*，*呱呜*，*呱呜*。」老的说。
+
+「这个我也会。」小的说。
+
+「那就叫吧。」老的说。
+
+「*呱咿*，*呱咿*，*呱咿*。」小青蛙试着叫。
+
+可老青蛙笑道：「你这个*呱咿*，听着倒更像德国呱，不像法国呱。」
+
+小青蛙使足了劲，还是叫不出*呱呜*。哭了一小会儿，然后说：
+
+「俄国青蛙叫得比法国青蛙好——更清楚。」
+
+## The Lady in Fetters / 戴镣的夫人
 ===Original===
 
-A little girl had some candy in a piece of paper.
-At first there was much candy, but she ate it till there was only one lump left.
-And she asked herself should she eat this lump also or should she give it to the poor.
-“I’ll give it to a poor girl,” said she.
-But after a while she thought: “Perhaps it would be better to divide the candy in half and share it.” So she ate up half the lump.
-Then she thought about the bit that was left, and she said to herself: “I’ll break that in two again and give half of it to the little girl.”
-At last so little remained of the lump of candy that it wasn’t worth while giving it to the poor girl﻿—so she ate up what was left.
+In the house of a certain Moscow physician there is a magnificent picture gallery, which after the death of its owner will become the property of the town, though now it is little known and difficult to get at. In this gallery hangs a picture, strange in its conception but marvellously painted, not at all well known, though it is the work of a highly-gifted Russian artist. In the catalogue this picture is designated by the title, *A Legend of the White Night*.
+The picture is of a young lady dressed in an exquisitely simple black gown, and wearing a broad-brimmed black hat with a white feather. She is seated on a bench in a garden just budding into Spring. Her face is very beautiful, but it holds an enigmatical expression. In the unreal and enchanting light of the white night which the artist has so marvellously represented it seems at times that the lady is smiling in joy, and at times the same smile seems to possess a haggard expression of terror and despair.
+Her hands are not seen﻿—they are folded behind her back, and from the pose of her shoulders one feels that her arms are bound. Her feet are bare and very beautiful. They are encircled with gold bracelets and fastened together by a short gold chain. The contrast of the black dress and white naked feet is beautiful yet strange.
+The picture was painted some years ago by the young artist Andrew Pavlovitch Kragaef, after a strange white night spent by him with the lady of the picture﻿—Irene Vladimirovna Omejina﻿—in her country villa outside Petersburg.
+It was at the end of May. The day had been warm and enchantingly clear. In the morning, or rather about the time when the working-folk are going to their dinner, Kragaef was called up on the telephone. A well-known woman’s voice said:
+“It’s I﻿—Madame Omejina. Are you disengaged tonight, Andrew Pavlovitch? I shall expect you here punctually at two o’clock.”
+“Thank you, Irene Vladimirovna﻿—” began Kragaef.
+But the lady interrupted him.
+“That’s right. I shall expect you. Exactly at two.”
+And she hung up the receiver. Her voice sounded unusually cold and unmoved﻿—the voice of someone preparing for some significant action. This and the brief conversation made Kragaef wonder not a little. He was accustomed to have long talks on the telephone, and with a lady the conversation often went on quite a while.
 
 ===Chinese===
 
-一个小姑娘用纸包着几块糖。
-起初糖很多，她吃着吃着，只剩下一块了。
-她问自己：这块是也吃了呢，还是送给穷人。
-「我送给一个穷小姑娘吧，」她说。
-可过了一会儿她又想：「把糖掰成两半分着吃，兴许更好。」于是她把那块糖吃掉了一半。
-随后她想着剩下的那一小块，自言自语：「再掰成两半，送一半给小姑娘。」
-到末了，那块糖剩得实在太少，不值得再送给穷小姑娘了——她把剩下的也吃了。
+在一位莫斯科医生的宅邸里，有一座了不起的画廊，主人死后将归城市所有，如今却少有人知，也难登门。画廊里挂着一幅画，构思古怪，画技却神妙，虽出自一位极有天赋的俄国画家之手，却全然无名。目录里，这幅画题为《白夜传奇》（A Legend of the White Night）。
+画上是一位少妇，穿一身精致得近乎素净的黑裙，戴一顶宽檐黑帽，帽上插一支白羽。她坐在一座方才萌动春意的花园里的长椅上。她的脸很美，却含着谜一样的神情。在画家妙笔绘出的白夜那非人间的迷人光线里，这夫人一时像在欢喜地笑，一时那同一抹笑，又像带着惊惧和绝望的枯槁。
+她的手看不见——交叠在背后；从肩膀的姿势看得出，两臂是缚着的。她一双赤足很美，脚踝上套着金镯，一条短短的金链把两只脚锁在一起。黑裙与雪白赤足的对照，美，又古怪。
+这幅画是几年前青年画家安德烈·帕夫洛维奇·克拉加耶夫（Andrew Pavlovitch Kragaef）画的，画于他同画中这位夫人——伊琳娜·弗拉基米罗夫娜·奥梅金娜（Irene Vladimirovna Omejina）——在她彼得堡郊外别墅里共度的一个古怪的白夜之后。
+那是五月末。白天暖和，晴得出奇。早晨，更准确说，在干活人正去吃晌午饭的时辰，克拉加耶夫被叫去听电话。一个熟悉的女人声音说：
+「是我——奥梅金娜太太。您今晚有空吗，安德烈·帕夫洛维奇？我在这里等您，两点整。」
+「谢谢您，伊琳娜·弗拉基米罗夫娜——」克拉加耶夫刚开口。
+可那夫人打断了他。
+「就这样。我等您。两点整。」
+她挂上了听筒。她的嗓音冷得出奇、无动于衷——像一个人在为一桩重大行动做准备。这一样，加上通话这样短，叫克拉加耶夫好生纳闷。他惯于在电话里长谈，同女人谈起来更是常常要谈好一阵。
 
-## The Bull / 牛
 ===Original===
 
-A little boy had a mama who wore light blue spectacles and a papa who wore dark blue ones.
-They weighed in a pair of scales all that the little boy ate, meat, bread, milk, weighed it all.
-At last, one day, papa said to mama: “Our boy has today finished his first bull, tomorrow he starts on his second.”
-When the little boy heard this he began to cry, and he said:
-“I don’t want to eat a bull﻿—a bull has got horns.”
+Irene Vladimirovna had been no exception to this, and her brevity was something new and unexpected﻿—the young man’s curiosity was aroused.
+He resolved to be most punctual and to get there at two o’clock precisely. He ordered a motor in good time to take him there﻿—he hadn’t one of his own.
+Kragaef was fairly well acquainted with Madame Omejina, though not intimate with her. She was the widow of a rich landowner who had died some years before. She had her own estates, and the villa to which she had invited Kragaef that evening belonged to her.
+There had been strange rumours about her married life. It had been said that her husband often beat her cruelly. And people often wondered that she, an independent woman, should endure this and not leave him. There were no children, and people thought it strange that they went on living together.
+It was exactly two o’clock by Kragaef’s watch, and already quite light when the automobile slowed up at the entrance to the familiar villa. Kragaef had been there several times during the previous summer. On this occasion, however, he felt a curious perturbation.
+“I wonder if there will be anyone else, or if I’m the only visitor,” thought he. “It would be more pleasant to be alone with her on such a beautiful night.”
+No other carriage was to be seen at the gates. Everything was quiet in the dark garden, and there were no lights to be seen in the windows.
+“Shall I wait?” asked the chauffeur.
+“No, it’s not necessary,” said Kragaef, as he paid and dismissed him.
+The side gate was open a little way. Kragaef went in and shut it after him. He glanced at the gate and saw the key in it, and impelled by some undefined presentiment, he turned the key in the lock.
+He walked quietly up the gravel-path to the house. There was a cool air from the river; somewhere in the bushes the first birds of the morning twittered faintly and uncertainly.
+Suddenly a familiar voice called out to him﻿—the voice he had heard on the telephone﻿—that strangely cold and indifferent voice.
+“I’m here, Andrew Pavlovitch,” said Mme. Omejina.
+Kragaef turned in the direction of the voice and saw his hostess seated on a bench near a flowerbed.
+She sat there and looked up at him smiling.
 
 ===Chinese===
 
-一个小男孩，妈妈戴浅蓝色眼镜，爸爸戴深蓝色眼镜。
-他们拿一杆秤，称小男孩吃下的一切：肉啊，面包啊，牛奶啊，样样都称。
-末了，有一天，爸爸对妈妈说：「咱们孩子今天吃完了他的第一头牛，明天开始吃第二头。」
-小男孩听了就哭了，说：
-「我不要吃牛——牛长着角呢。」
+伊琳娜·弗拉基米罗夫娜从前也不在例外；这份简短是新的、意外的——年轻人的好奇心起来了。
+他决意守时守刻，两点整准到。他早早叫了一辆汽车——自己是没有的。
+克拉加耶夫同奥梅金娜太太相当熟，却谈不上亲密。她是一个几年前去世的富地主的遗孀，有自己的产业，那晚请他去的那座别墅就是她的。
+关于她的婚后生活，有过种种怪传闻。都说她丈夫常常毒打她。人们又常常奇怪：她一个独立自主的女人，怎么受得住、不离开他。两人没有孩子，人们又奇怪他们怎么还住在一起。
+照克拉加耶夫的表，正是两点；汽车在那座熟别墅的门口放缓时，天已大亮。前一年夏天，克拉加耶夫来过几回。可这一回，他心里有一种古怪的悸动。
+「不知还有没有旁的客，还是只我一个，」他想。「这样的良夜，同她单独在一处，更叫人愉快。」
+门口看不见别的车马。黑黢黢的园子里一切安安静静，窗里也看不见灯火。
+「要等吗？」司机问。
+「不用了，」克拉加耶夫说，付了钱，打发他走。
+侧门虚掩着一条缝。克拉加耶夫走进去，随手掩上。他瞥了一眼门，看见钥匙插在上头；一种说不清的预感支使着他，他把钥匙在锁里转了一转。
+他顺着砂砾小径轻轻走向宅子。河上吹来凉气；灌木丛里，清早头一批鸟儿怯怯地、犹犹豫豫地啁啾。
+忽然，一个熟悉的声音唤他——正是电话里那个声音——那冷得出奇、淡得出奇的声音。
+「我在这儿，安德烈·帕夫洛维奇，」奥梅金娜太太说。
+克拉加耶夫循声转过身，看见女主人坐在花坛近旁一条长椅上。
+她坐在那里，仰脸朝他笑着。
 
-## The Candles / 蜡烛
 ===Original===
 
-There were two candles burning, and many lamps along the walls. A man was reading from an exercise-book, and others were silent and listened.
-The flames trembled. The candles also listened﻿—they liked listening; but there was a draught from somewhere, and they trembled.
-The man finished. The candles were blown out and the people went away.
-And it was just as before.
-There was one grey candle burning. A woman sat and sewed. A child slept, and coughed in his sleep. There was a draught from the walls. The candles wept white, heavy tears. The tears trickled away and froze. It began to dawn. The woman with red eyes still sewed on. She blew out the candle. She sewed on.
-And it was just as before.
-Three yellow candles were burning. A man lay in a coffin﻿—yellow and cold. Someone was reading from a book. A woman wept. The candles were dying from fear and sorrow. A crowd arrived. They sang; they flung incense. They lifted up the coffin. The candles were blown out. They went away.
-And it was just as before.
+She was dressed exactly as he afterwards painted her in the picture; in the same black gown of an exquisitely simple cut, entirely without any ornament or trimming﻿—in the same black broad-brimmed hat with a white feather﻿—her hands were clasped behind her back and seemed to be fastened there﻿—there, calmly resting on the gravel-path were her bare white feet encircled by golden bracelets﻿—the thin gold chain which fastened them just glittering in the half-light.
+She was smiling just that same uncertain smile which Kragaef afterwards showed in her portrait, and she said to him:
+“Good evening, Andrew Pavlovitch. I felt sure somehow that you would not fail to come at the appointed time. Pardon me for not giving you my hand﻿—my arms are fastened behind me.”
+Then, seeing his movement towards her, she laughed constrainedly and said:
+“No, no, don’t be alarmed! You needn’t unfasten me. It’s all necessary﻿—it’s what he wishes. His night has come once more. Sit down here beside me.”
+“Whom do you mean?” asked Kragaef, sitting down beside her and speaking cautiously and in wonder.
+“My husband,” answered she quietly. “Today is the anniversary of his death. He died just at this hour, and every year on this night and at this moment I give myself up to his power. Every year he chooses someone into whom he sends his spirit, and he comes to me and tortures me for hours. He cannot be restrained. He goes away, and I am free till the following year. This time he has chosen you. But I can see that you are astounded﻿—you are ready to think that I am mad.”
+“Pardon me, Irene Vladimirovna,” Kragaef was beginning to say.
+The lady stopped him with a slight movement of her head, and said:
+“No, I’m not out of my mind. Listen! I’ll tell you all about it, and you will understand me. It’s not possible that such a sensitive and responsive person as yourself﻿—such a wonderful and delicate artist﻿—should not understand.”
+Now, when a man is appealed to as a sensitive and delicate person, of course he is prepared to understand all that is wanted. And Kragaef began to feel himself in sympathy with the spiritual condition of the lady. He wanted to kiss her hand in token of his sympathy, and he thought with pleasure of raising her small delicate hand to his lips. But this he could not do﻿—he contented himself with gently squeezing her elbow in his hand.
 
 ===Chinese===
 
-两支蜡烛燃着，沿墙点着许多灯。一个男人在一本练习簿上念着什么，其余人静默地听。
-火苗颤抖。蜡烛也在听——它们爱听；可不知哪里来的风，它们发着抖。
-男人念完了。蜡烛吹灭了，人们散去了。
-一切照旧。
-一支灰蜡烛燃着。一个女人坐着缝衣。孩子睡着，睡梦里咳嗽。墙缝里透风。蜡烛淌下白色沉重的泪。泪水淌开去，冻住了。天开始亮了。红着眼睛的女人还在缝。她吹灭蜡烛。还在缝。
-一切照旧。
-三支黄蜡烛燃着。一个男人躺在棺材里——黄而冰冷。有人在念书。一个女人哭。蜡烛恐惧而悲伤，奄奄待尽。来了一群人。他们唱起来；撒着香。他们抬起棺材。蜡烛吹灭了。人们去了。
-一切照旧。
+她的装束，同他后来画进画里的分毫不差：同样那身剪裁精致得近乎素净的黑裙，不带一点首饰镶边——同样那顶插白羽的宽檐黑帽——双手交叠在背后，像是缚在那里——雪白的赤足安安静静踏在砂砾小径上，踝上套着金镯——锁着它们的那条细金链，在熹微里微微闪。
+她微笑着，正是克拉加耶夫后来画进她肖像里的那捉摸不定的一抹笑。她对他说：
+「晚上好，安德烈·帕夫洛维奇。我不知怎么就笃定，您决不会误了约定的时辰。原谅我不伸手给您——我的胳膊缚在背后呢。」
+随后，见他朝她动了一动，她勉强地笑了，说：
+「不，不，别慌！不必给我解开。这都得这样——是他要这样。他的夜又来了。坐到我旁边来吧。」
+「您说的是谁？」克拉加耶夫问，挨着她坐下，说得又小心又惊奇。
+「我丈夫，」她安静地答。「今天是他死的周年。他正是这个时辰死的。每年，就在这一夜、这一刻，我把自己交给他的权力。每年他拣一个人，把自己的魂灵送进去；他到我这儿来，折磨我几个钟头。拦不住他。他走了，我就自由到下一年。这一回，他拣中了您。可我看得出，您惊住了——您要当我疯了。」
+「原谅我，伊琳娜·弗拉基米罗夫娜，」克拉加耶夫正要说。
+那夫人头轻轻一动，止住他，说：
+「不，我没有疯。听着！我把原委全讲给您，您会懂我的。像您这样敏感、这样肯回应的人——这样一位精妙入微的艺术家——不可能不懂。」
+一个人被当作敏感细腻的人来恳求时，自然就预备好去懂一切要他懂的了。克拉加耶夫开始觉得自己同夫人的心境相通了。他想吻她的手，致一份同情；他愉快地想着，把她那只纤小的手举到唇边。可这办不到——他只把她的臂肘轻轻握了握，聊以自慰。
+
+===Original===
+
+The lady responded by an inclination of her head. Smiling uncertainly and strangely, so that it was impossible to know whether it were for happiness or a desire to weep, she said:
+“My husband was a weak and a wicked man. I cannot understand even now why I loved him and couldn’t leave him.
+“He tortured me﻿—at first timidly, but every year more openly and cruelly. He inflicted all kinds of torture on me, and he soon discovered a very simple and ordinary way. I can’t think why I put up with it. Perhaps I expected something from it﻿—but, however it may be, I became weak and wicked before him, as a humble slave.”
+And then she calmly began to tell in detail how her husband had treated her. She spoke as if it were of someone other than herself who had endured all his cruelty and mockery.
+Kragaef listened with pity and indignation, but her voice sounded so unmoved, and there was so much evil contagion in her words, that he suddenly began to feel within himself a wild desire to throw her on to the ground and beat her as her husband had done. The longer she talked and the more she described in detail how her husband had treated her, the stronger became his feeling and the greater his desire. At first it seemed to him that his anger at the shameless frankness with which she told of her sufferings, with her quiet, almost innocent cynicism, aroused this wild desire in him. But soon he understood that there was a much deeper reason for this wicked feeling.
+Was it not, in truth, the soul of the dead husband becoming incarnate in himself, the monstrous spirit of an evil, weak torturer? He was terrified at first, but soon this momentary pang of terror died away in his soul, and more powerfully there arose in him the lust for torture﻿—the evil and mean infection.
+“I endured all this,” continued the lady, “and never once did I complain. Even my spirit was unmurmuring. But one day in Springtime I became just as weak as he. A strong desire arose in me that he should die. Perhaps his cruelty was greater just then, or it may be that the beautiful white nights of Spring acted upon me in this way. I don’t know how the desire arose within me. So strange it was! I had never before been weak or wicked. Some days I struggled with the shameful wish.
+
+===Chinese===
+
+夫人点头作答。她笑着，又恍惚又古怪，叫人分不清是幸福，还是想哭。她说：
+「我丈夫是个又软弱又恶毒的人。我到如今也不明白，我怎么爱他，怎么离不了他。
+「他折磨我——起先还怯生生，一年比一年放肆、狠毒。他对我用尽了种种酷虐，很快就找着了一条顶简单顶平常的路子。我想不通我怎么受下来。也许我盼着从中得点什么——不管怎样吧，我在他面前变得又软弱又下贱，像一个卑顺的奴隶。」
+随后她平平静静，一五一十讲起丈夫怎样待她。那口气，仿佛受这一切残忍和嘲弄的是另一个人，不是她自己。
+克拉加耶夫听着，又怜又愤；可她的嗓音那样平静，她的话里又带着那样重的恶的传染，他忽然觉出自己心里生出一股狂野的欲——想把她攤倒在地，像她丈夫那样打她。她讲得越久，把丈夫怎样待她描得越细，这感觉就越强，欲也就越大。起初他以为，是她在无耻的坦白里、以那安静的、几乎是天真的犬儒，讲自己的苦难，惹恼了他，才唤起这股狂欲。可他很快就明白，这恶感另有一个深得多的根由。
+这岂不正是那死去的丈夫的魂灵，附进了他自己的身体——那又恶又弱的虐待者的怪灵？他起先吓了一跳，可这一阵惊惧很快在魂灵里散了，更猛地在他身上起来的，是虐人的欲——那又恶又贱的传染。
+「这一切我都受了，」夫人接着说，「一次也没有抱怨过。连我的魂灵都不吭一声。可是有一年春天，我变得同他一样软弱了。我心里生出一股强烈的欲：要他死。也许那时他的残忍正更凶，也许是我们北方之城春天的白夜叫我这样。这欲怎么生出来的，我不知道。多怪啊！我从前从不软弱、从不恶毒。好些天，我同这可耻的愿望搏斗。
+
+===Original===
+
+I sat at the window at night, and looked out at the quiet twilight of the night of our northern city, and in grief and anger I pressed my hands together and thought with insistent evil force, ‘Die, cursed one, die!’ And it happened that he did die suddenly, on this very day, exactly at two o’clock. But I didn’t kill him﻿—oh, don’t think it was I who killed him.”
+“Mercy on us, I don’t think it!” said Kragaef, though his voice sounded almost angry.
+“He died of his own accord,” continued she. “Or perhaps it was the force of my will that sent him to his grave. Perhaps the will of man is sometimes as strong as that, eh? I don’t know. But I did not feel repentant. My conscience was clear. And I lived calmly on until the next Spring. But then my mind grew disturbed, and the clearer became the nights the worse it was with me. My distress increased more and more. At last, on the anniversary of his death, he suddenly came to me and spent many hours torturing me as he had done in life.”
+“Ah-ha, he came!” said Kragaef, with sudden malice.
+“Of course you understand,” said Mme. Omejina, “that it was not the deceased come from his grave. He was too well brought up and too much of a townsman for such a fraud as that. He knew how to arrange it differently. He took possession of the will and spirit of a man who, like yourself, came to me that night and tortured me long and cruelly. And when he went away and left me powerless from suffering, I wept as if I had been a ruined girl. But my soul was calm, and I did not think of him again until the following year. But every year when the white nights come on I am tormented with distress, and on the night of his death my torturer comes to me.”
+“Every year?” asked Kragaef, his voice hoarse with malice or agitation.
+“Every year,” said she, “somebody comes to me at this time, and every year it is as if the actual soul of my husband rejoiced in my accidental tormentor. Then, after my dreadful night, my anguish leaves me and I can live again in the world. It happens so every year. This year he wanted you to come to me. He desired me to wait for you here in this garden, dressed as I am, barefoot and with my hands bound. And I have obeyed his will, and I sit here and wait.”
+She looked at Kragaef, and on her face was that blending of expression which he afterwards represented with such art in the picture.
+
+===Chinese===
+
+夜里我坐在窗前，望着我们北方的城那安静的夜色，又悲又愤地把两手紧紧攥在一起，执拗地、恶狠狠地想：『死吧，遭咒的，死吧！』恰巧他真的突然死了——就在这一天，正好两点钟。可不是我杀的——哦，别以为是我杀了他。」
+「天哪，我没有这样想！」克拉加耶夫说，可他的嗓音听着几乎带怒。
+「他是自己死的，」她接着说。「也许，是我意志的力送他进的坟。人的意志有时竟有这样强，是不是？我不知道。可我不曾悔。我的良心是干净的。我安安稳稳过到第二年春天。可随后我的心绪乱了；夜越亮，我越难熬。烦乱一阵紧似一阵。末了，到他死的周年，他忽然来了，用生前那一套，折磨了我好几个钟头。」
+「啊哈，他来了！」克拉加耶夫说，突然带着恶意。
+「您当然明白，」奥梅金娜太太说，「来的不是从坟里起来的死者。他教养太好，也太是个城里人，干不来这种鬼把戏。他自有别的安排。他占住了一个男人的意志和魂灵——那男人同您一样，那晚到我这儿来，把我久久地、狠狠地折磨了。他走了，把我丢在痛楚里没了力气，我哭得像个被毁了名声的姑娘。可我的魂灵是静的，第二年之前，我不再想他。可每年白夜一来，我就被烦乱煎熬；到他死的那一夜，我的虐待者就来找我。」
+「每年？」克拉加耶夫问，嗓音哑了，不知是恶意还是激动。
+「每年，」她说，「这个时节总有一个人到我这儿来；每年，都仿佛我丈夫真的魂灵在我这偶然的虐待者身上欢喜。可怕的一夜过去，我的苦就散了，我又能在世上过活。年年如此。今年，他要您来。他要我这样穿戴着，赤着脚，缚着手，在这园子里等您。我顺了他的意，坐在这里，等着。」
+她望着克拉加耶夫，脸上正是他后来以妙笔绘进画里的那融合的神情。
+
+===Original===
+
+He got up with a somewhat unnecessary haste; his face had become very pale. He felt in himself an evil passion, and seizing the lady by the shoulder he cried out to her in a hoarse voice which he could not recognise as his own:
+“It’s been like this every year, and this year will be no different from the others. Come!”
+She stood up and began to weep. Kragaef, still grasping her by the shoulder, drew her towards the house, and she followed him, trembling with cold and the dampness of the gravel path under her bare feet, hastening and stumbling, feeling at each step the painful restraint of her golden chain, and making her golden anklets jangle﻿—so they passed into the house.
+
+===Chinese===
+
+他站起身，起得多少有些没来由地急；他的脸很白了。他觉出身上一股恶的情欲，一把抓住夫人的肩膀，用一副连自己都认不出的哑嗓子朝她喊：
+「年年是这样，今年也同往年一样。来！」
+她站起来，哭起来。克拉加耶夫攥着她的肩，把她拽向宅子；她跟着他走，哆嗦着——冷的，还有赤脚底下湿砂砾的凉——急急匆匆，跌跌绊绊，每一步都觉出金链那痛楚的拘束，脚镯叮当乱响——就这样，他们进了宅子。
+
+## The Kiss of the Unborn / 未生者的吻
+===Original===
+
+
+
+===Chinese===
+
+未生者的吻
+
+### I / 一
+
+### I / 
+===Original===
+
+A pert little boy in buttons put his close-cropped head in at the door of a room where five lady-typists were clattering on their machines, and said:
+“Nadezhda Alexevna, Mrs. Kolimstcheva is asking for you on the telephone.”
+A tall well-built girl of twenty-seven got up and went downstairs to the telephone. She walked with quiet self-possession, and had that deep steadfastness of gaze only given to those who have outlived heavy sorrows and patiently endured them to the end. She was thinking to herself:
+“What has happened now?”
+She knew already that if her sister wanted to speak to her it was because something unpleasant had occurred﻿—the children were ill, the husband worried over business, they were in need of money﻿—something of that sort. She would have to go there and see what could be done﻿—to help, to sympathise, to put matters right. Her sister was ten years older than herself, and as she lived in a remote suburb they rarely met.
+She went into the tiny telephone-box, smelling of tobacco, beer, and mice, took up the speaking-tube, and said:
+“Yes. Is it you, Tanichka?”
+The voice of her sister, tearful, agitated, exactly as she had expected to hear it, answered her:
+“Nadia, for God’s sake come here quickly! Something dreadful has happened. Serezha is dead. He’s shot himself.”
+Nadezhda Alexevna could hardly realise the news. Her little nephew was dead﻿—dear little Serezha, only fifteen years old. She spoke hurriedly and incoherently:
+“*What* is it, Tanya? How terrible! Why did he do it? When did it happen?”
+And neither hearing nor waiting for answer, she added quickly:
+“I’ll come at once, at once.”
+She put down the speaking-tube, forgetting even to hang it up in its place again, and hurried away to ask the manager for leave of absence.
+It was given her, though unwillingly. “You know we have a specially busy time just now, before the holidays,” grumbled the manager. “You always seem to want leave at the most awkward moment. You can go if it’s really necessary, but don’t forget that your work must be made up.”
+
+===Chinese===
+
+一个伶俐的制服小听差，把他那剪得平平的头探进一间屋里——五位女打字员正噼里啪啦敲着机子——说：
+「娜杰日达·阿列克谢耶夫娜（Nadezhda Alexevna），科利姆谢娃太太请您听电话。」
+一个二十七岁的高挑健美的姑娘站起来，下楼去接电话。她步态沉静自持；那目光里深沉的镇定，只有熬过重大悲苦、又耐着性子熬到了头的人才有。她一路想：
+「又出什么事了？」
+她早已知道，姐姐要同她说话，准是出了什么不痛快——孩子病了，丈夫为生意发愁，缺钱——总归这一类。她又得跑一趟，看能帮上什么——搭把手，宽宽心，把事情理顺。姐姐比她大十岁，又住在很远的郊外，姐妹们难得见面。
+她走进那间小小的电话亭——烟味、啤酒味、耗子味——拿起话筒，说：
+「喂，是塔尼奇卡（Tanichka）吗？」
+姐姐的声音，带着哭，激动，同她料想的分毫不差：
+「娜佳（Nadia），看在上帝份上快过来！出了大祸了。谢廖沙（Serezha）死了。他开枪打死了自己。」
+娜杰日达·阿列克谢耶夫娜一时明白不过来这消息。她的小外甥死了——亲爱的小谢廖沙，才十五岁。她慌乱地、语无伦次地说：
+「什么，塔尼娅？多可怕！他为什么？什么时候的事？」
+不等答话，她又急急添上一句：
+「我就来，马上就来。」
+她放下话筒，连挂回原处都忘了，急忙去找经理请假。
+假准了，可不情愿。「你知道眼下正是节前的特忙时候，」经理咕哝说。「你老是在顶别扭的时候要假。真有要事就去吧，可别忘了，你的活儿得补上。」
+
+### II / 二
+
+### II / 
+===Original===
+
+A few minutes later Nadezhda Alexevna got into a tramcar and began her twenty minutes’ journey. She felt depressed and uncertain. Spasms of keen pity for her sister and regret for the dead boy caught at her heart.
+It was terrible to think that this fifteen-year-old child, but lately a lighthearted schoolboy, should have suddenly shot himself﻿—painful to imagine the mother’s grief. How she would weep﻿—her life seemed always to have been unhappy and unsuccessful.
+Yet Nadezhda Alexevna could not give herself up entirely to such thoughts. Her mind was dwelling on something else. It was always so with her when she came to one of those times common enough in this life of unexpected happenings﻿—the interruption of the ordinary daily routine by some unpleasant occurrence. There was an event in the background of her own life which weighed her down with a continuous and gnawing sorrow. For her there could be no relief in tears, they seemed to have been stopped at their source; rare indeed was it for a few miserable drops to force themselves to her eyes. She generally looked out upon the world with an expression of dull indifference.
+So now, once again, memory revolved before her that passionate flaming circle of her past life. She recalled once more that short time of love and self-forgetfulness, of passion and of self-abandonment.
+Those bright summer days had been a festival. The blue heaven had outspread itself joyously for her delight, the summer rain had pattered down for her amusement. For her the pine odours had been more intoxicatingly sweet than roses. Roses would not grow in such a climate. Yet it was a place that the heart loved. The greeny-grey moss in the dark forest was a soft and tender couch; the forest rivulets flowing over the tumbled boulders lisped clear and sweet as streams of Arcady; their coolness gladdened and refreshed.
+How quickly had the days passed in the glad rapture of love! The last day dawned, which she knew not then to be the last. The sky was cloudless, the heavens clear. Simple happiness was all around. The broad shadowy glades of the scented pine-forest were cool and dreamy, the tender moss underfoot was soft and warm. All was as it had been on other days. Only the birds had ceased to sing﻿—they had nested and flown away with their little ones.
+
+===Chinese===
+
+几分钟后，娜杰日达·阿列克谢耶夫娜上了电车，开始她那二十分钟的路程。她又沮丧又不安。一阵阵对姐姐的痛惜、对死去男孩的哀痛，揪着她的心。
+想想多可怕：这个十五岁的孩子，不久前还是个无忧无虑的中学生，竟突然开枪打死了自己——想想那位母亲的悲伤，又叫人难受。她会哭成什么样——她这辈子，好像就一直不幸、一直不顺。
+可娜杰日达·阿列克谢耶夫娜不能把自己全交给这些念头。她的心思盘桓在别处。每逢这种时刻——这意外频出的人生里顶常见的时刻——日常的轨道叫什么不快的事打断，她总是这样。她自己的生活里有一桩旧事，压着她，是一种不断啮咬的哀伤。眼泪于她已无宽解，泪仿佛在源头就堵住了；难得有几滴苦泪挤到眼边。她望这世界，一般总是漠然的一副神色。
+此刻又是这样，记忆又在她面前转起她过往生活那一圈炽烈的火焰。她又想起那短短一段恋爱和忘我、激情和抛却的时日。
+那些晴亮的夏日曾是一场节日。蓝天欢欢喜喜为她铺开，夏雨淅淅沥沥逗她开心。松林的气息，于她比玫瑰还醉人地甜。那样的气候本不长玫瑰。可那却是一颗心爱着的地方。暗林里灰绿的苔是柔软温柔的床；林间小溪淌过乱石，像阿卡狄亚的溪水，清亮甜美地絮语；那清凉叫人欢喜、叫人爽。
+爱的欢狂里，日子过去得多快啊！最后一天来了——那时她还不知道那是最后一天。天上无云，晴空澄澈。简单的幸福四围着。馨香松林里宽阔幽荫的林间草地又凉又像梦，脚下的青苔软软的暖暖的。一切都同别的日子一样。只是鸟儿不唱了——它们筑完巢，带着小鸟飞走了。
+
+===Original===
+
+But there had been a shadow on the countenance of her beloved﻿—he had received an unpleasant letter that morning.
+As he himself said:
+“A dreadfully unpleasant letter. I am desperate. So many days before I see you again!”
+“How is that?” she had said. Sadness had not yet touched her.
+“My father writes to say that my mother is ill and that I ought to go home.”
+His father had written something quite different﻿—but Nadezhda Alexevna did not know that. She had not yet learnt that it is possible to be deceived in love, that the lips that kiss may speak lies instead of truth.
+With his arms around her and his lips kissing hers he had said:
+“I must go, there’s nothing else to do. How lonely I shall be! I can’t think anything serious is the matter, but I shall be obliged to go.”
+“Why, of course,” said she. “If your mother is ill, how could you stay! Write to me every day; it will be so dull when you are gone.”
+She went with him as usual as far as the high road, and then home again along the forest path, sad at his departure, yet certain of his return. And he had never come back.
+She had received two or three letters from him, strange letters, confused, full of half-expressed feelings, hints of something she could not understand. Then no more. Nadezhda Alexevna began to realise that he had ceased to love her. And when the summer had come to an end she heard a chance conversation which told her of his marriage.
+“Why, haven’t you heard? Last week. They went off to Nice for the honeymoon.”
+“Yes, he’s fortunate. He’s married a rich and beautiful girl.”
+“She has a large dowry, I suppose.”
+“Yes, indeed. Her father﻿ ﻿…”
+Nadezhda Alexevna did not stay to hear about the father. She moved away.
+She often remembered all that had happened afterwards. Not that she wished to remember﻿—she had striven to stifle recollection and to forget the past. It had all been so grievous and humiliating, and there had seemed no way of escape. It was then, in those first dreadful days after she knew he was married to another, in those sweet places made dear to her by the memory of his kisses, that she had first felt the movements of her child﻿—and linked with the first thoughts of a new life had come the forebodings of death. No child must ever be born to her!
+No one at home had ever known﻿—she had thought out some pretext for getting away.
+
+===Chinese===
+
+可爱人的脸上罩着一层阴影——那天早晨他收到一封不痛快的信。
+照他自己说的：
+「一封糟透了的信。我都绝望了。还要等那么多天才能再见到你！」
+「怎么会？」她说。悲伤还没有沾到她。
+「我父亲来信说，我母亲病了，我该回家去。」
+他的父亲写的其实是全然另一回事——可娜杰日达·阿列克谢耶夫娜不知道。她还没有学会：爱情里也会受骗，吻着的嘴唇也会说谎，不说真话。
+他摟着她、吻着她的嘴唇，说：
+「我必须走，没有别的法子。我会多孤单啊！我不信有什么要紧的事，可我不能不走。」
+「那当然，」她说。「母亲病了，你怎么能待得住！天天给我写信啊；你走了，日子会多闷。」
+她照常送他到大路上，再顺着林间小径回家，为他的离去难过，却笃定他会回来。可他再也没有回来。
+她收到过他两三封信，古怪的信，颠三倒四，满纸说了一半的心情，暗示着什么她不懂的东西。随后就再没有了。娜杰日达·阿列克谢耶夫娜渐渐明白，他不爱她了。夏天过完，她偶然听见一段谈话，知道了他的婚事。
+「怎么，你没听说？上礼拜的事。小两口去尼斯度蜜月了。」
+「是，他走运。娶了个又有钱又漂亮的姑娘。」
+「嫁妆想必很可观吧。」
+「可不是。她父亲……」
+她父亲怎样，娜杰日达·阿列克谢耶夫娜没站着听完。她走开了。
+此后发生的一切，她常常记起。不是她愿意记——她曾拼命压住回忆、忘掉过去。那一切太惨、太辱，又像是无路可逃。正是在那知道他另娶了之后的最初几日可怕的时辰里，在那些因他的吻而叫她珍爱的甜蜜地方，她第一次觉出腹中孩子的动静——同新生命的最初念头一起来的，是死亡的预感。决不能让孩子生下来！
+家里谁也不知道——她编了个由头，脱身走了。
+
+===Original===
+
+Somehow or other, with great difficulty, she had got enough money together and had managed everything﻿—she never wished to remember how﻿—and had returned to her home, weak and ill, with pallid face and tired body, yet with heroic strength of spirit to conceal her pain and terror.
+Memory often tried to remind her of all that had taken place, but Nadezhda Alexevna refused to acknowledge its power. When sometimes in a flash she recalled everything, she would shudder with horror and repulsion and resolutely turn her mind away at once from the picture.
+But in her heart there was one memory which she treasured; she had a child, though it had never come to birth, and she often saw before her a sweet yet terrible image of the little one.
+Whenever she was alone and sitting quietly by herself, if she closed her eyes, the child came to her. She felt that she watched him grow. So vividly did she see him that at times it seemed to her that day after day and year after year she had lived with him as an actual mother with her living child. Her breasts were full of milk for him. At a sudden noise she trembled﻿—perhaps the child had fallen and would be hurt.
+Sometimes she put out her hand to stroke his soft, bright, golden curls, to touch his hand, to draw him nearer. But he always escaped her touch, her hand met empty air, and yet she heard his little laughing voice as if he were still near and hiding just behind her chair.
+She knew his face﻿—the face of her child who had never been born. It was quite clear to her﻿—that dear yet terrible blending of the features of him who had taken her love and discarded it, who had taken her soul and drained it and forgotten, the blending of the features of him who, in spite of all, was still so dear with her own features.
+His grey eyes and wavy golden hair and the soft outline of his lips and chin were all his father’s. The little pinky shell-like ears, the rounded limbs, the rosy dimpled cheeks were her own.
+She knew all his little body﻿—all. And his little baby ways﻿—how he would hold his tiny hands, how he would cross one foot over the other﻿—learning from the father he had never seen. His smile was like her own﻿—he had just that same trick of dropping his head on one side in blushing confusion.
+Painfully sweet memories. The tender, rosy fingers of her child touched her deep wounds, and were cruel though dear. So painful!
+
+===Chinese===
+
+她好歹、千难万难地凑够了钱，把一切料理了——那经过她永远不愿再想——回到家，虚弱，带病，脸色苍白，身子疲乏，却有一股英雄般的精神，撑着掩住她的痛苦和恐惧。
+记忆常想提醒她那一切，可娜杰日达·阿列克谢耶夫娜不认它的权。有时一闪念间全想起来了，她会恐惧厌恶地一抖，断然把心思从那幅画面上扭开。
+可她心里有一段记忆，是她珍藏的；她有过一个孩子，虽然不曾出生；她常看见那小家伙又甜又可怕的形象。
+每逢她独自安安静静坐着，一闭上眼，孩子就来了。她觉得自己看着他长大。她看得那样真切，有时竟仿佛自己一年年、一天天同他一起过活，像一个真的母亲同她活着的孩子。她的乳房为他涨满奶。一有突然的声响她就发抖——怕是孩子摔了、磕着了。
+有时她伸手去抚他柔软明亮的金色鬈发，去碰他的手，把他拉近。可他总从她指边溜掉，手只碰到空空的气；可她又听得见他那小小的笑声，仿佛他还在近旁，就藏在她椅子背后。
+她认得他的脸——她那个未曾出生的孩子的脸。那张脸在她心里清清楚楚——那可爱的又可怕的融合：那个拿走了她的爱又丢弃的人的眉目，那个拿走了她的魂灵、吸干了它又忘了的人的眉目——那个人纵使这样、于她依然那样亲——同她自己的眉目，融在一处。
+灰眼睛，波浪似的金发，嘴唇和下巴柔和的轮廓，全是父亲的。小小的粉红的贝壳似的耳朵，圆圆的胳膊腿，红晕晕带酒窝的脸蛋，全是她自己的。
+他小小的身子她全认得——全认得。还有他小小的一举一动——小手怎样握着，怎样一只脚搭在另一只上——都学着他从未见过的父亲。他的笑像她自己——正是她那种红着脸、把头朝一边一歪的憨态。
+苦甜的回忆。孩子那粉嫩的小手指，抚着她深深的伤口，又亲，又狠。多痛啊！
+
+===Original===
+
+But she never wished to drive him away.
+“I cannot, cannot do without thee, dear little unborn son of mine. If only thou wert really living! If only I could give thee life!”
+For it was only a dream-life! It was for her alone. The unborn can never rejoice or weep for himself. He lives, but not for himself. In the world of the living, in the midst of people and earthly things, he doesn’t exist at all. So full of life, so dear, so bright, and yet he is not.
+Nadezhda Alexevna used to say to herself, “And this is my doing. Now he is small and he doesn’t understand. But when he grows up he will know﻿—he will compare himself with living children, he will want to live a real life, and then he will reproach me and I shall want to die.”
+She never thought how foolish were such thoughts in the light of reality. She could not imagine that the unborn child renounced by her had never been the habitation of a human soul. No﻿—for Nadezhda Alexevna her unborn child lived, and tortured her heart with an endless grief.
+To her he was as a shining one, clad in bright garments, with little white hands and feet, clear innocent eyes and pure smile. When he laughed his laugh was happy and musical. True, when she wanted to caress him he evaded her, but he never went far away, he was always hiding somewhere near. He ran away from her embraces, but all the same he often seemed to put his soft, warm little arms about her neck and press his tender lips to her cheek﻿—at those times when she sat quietly alone and closed her eyes. But never once had he kissed her on the lips.
+“When he grows up he will understand,” she thought. “He will be sorry, and he will go away and never come back any more. And then I shall die.”
+And now as she sat in the noisy, crowded tramcar, in the company of strangers, pushing and jostling one another, Nadezhda Alexevna closed her eyes and remembered her own little child. Once more she looked into his clear eyes, once more she heard the tender lispings of his unuttered words﻿ ﻿… all the way to the end of her journey, when the time came for her to get out of the car.
+
+===Chinese===
+
+可她从不想攆他走。
+「没有你我不能活，不能活，我亲爱的小小的、未生的儿子。你要是真活着多好！要是我能给你生命多好！」
+因为这不过是一场梦里的活！只为她一个人。未生者永不能为自己欢喜或哭泣。他活着，却不为自己。在活人的世界里，在人和俗世的物中间，他压根儿不存在。这样生气勃勃、这样亲爱、这样明亮——可他没有。
+娜杰日达·阿列克谢耶夫娜常对自己说：「这是我造下的。如今他还小，不懂。可他长大了就会知道——他会拿自己同比人间的孩子，他要过真的日子，那时他要怨我，我就只剩想死了。」
+她从不想想，这些念头在现实的光底下有多痴。她想不出，她舍弃的那个胎儿，从来不曾是一个人的魂灵的居所。不——在娜杰日达·阿列克谢耶夫娜心里，她未生的孩子活着，用一场无尽的哀伤，磨折着她的心。
+在她眼里，他是一位发光的小人，穿一身亮衣裳，小小的白手白脚，清白无辜的眼睛，纯净的笑。他笑起来，笑声快活，像音乐。真的，她要抚他，他就躲；可他从不走远，总藏在近旁什么地方。他从她的怀抱里跑开，却又常常——每逢她静静独坐、闭上眼睛的时候——把软软暖暖的小胳膊搭上她的脖子，把娇嫩的嘴唇贴上她的脸颊。可他从没有一次吻过她的嘴唇。
+「他长大了会懂的，」她想。「他会难过，会走掉，再不回来。那时我就死了。」
+此刻，她坐在又吵又挤的电车里，夹在一群推推搡搡的陌生人中间，闭上眼，想起她自己小小的孩子。她又望进他清亮的眼睛，又听见他那些没说出口的话的柔柔哽语……一路直到旅程尽头，到该下车的时候。
+
+### III / 三
+===Original===
+
+When the tram stopped Nadezhda Alexevna made her way along the snow-covered streets, past the low wooden and stone houses, past the gardens and enclosed spaces of the remote suburb. She was alone. Many of the other passengers had been met, but for her there was no companion. And she thought to herself as she walked along:
+“My sin will always remain with me; I can never get away from it. How is it that I go on living? Even little Serezha is dead.”
+A dull pain gnawed at her heart; she could not answer her own question:
+“Why do I go on living? Yet why should I die?”
+And again she thought:
+“He is always with me, my dear little one. But he is growing up now; he is eight years old, and he must be beginning to understand. Why isn’t he angry with me? Doesn’t he want to be able to go and play with the other children; to ride on the frozen snow in his little sledge? Doesn’t all this winter beauty attract him? I feel it all so delightful; even in spite of its illusions the world is so beautiful and so enchanting. Is it possible for him not to want to live here in reality?”
+Then, as she went on and on, all alone, through the monotonous streets, she began to think of those to whom she had come: her hard-worked brother-in-law, her tired sister, the crowd of fretful children always asking for something or other, the poverty-stricken home, the lack of money. She remembered her favourite nephews and nieces﻿—and little Serezha who had shot himself.
+Who could have expected him to die? He had been so gay, so lively.
+And then she remembered her talk with the boy last week. Serezha had been sad and upset then. He had been reading some incident recorded in the newspapers and had said:
+“Things are bad at home, and if you take up a newspaper you only read about horrors and shameful happenings.”
+She had said something which she herself did not believe, in order to divert the boy’s attention. Serezha had smiled grimly and then continued:
+“But, Auntie Nadia, how bad it all is! Just think what is going on all around us. Don’t you think it dreadful that one of the best of people, an old, old man, went away from his home to find a place in which to die? It must have been because he saw more plainly than we do the horrors around us, and he couldn’t endure to live any longer. So he went away and died. Terrible!”
+
+===Chinese===
+
+电车停了，娜杰日达·阿列克谢耶夫娜顺着积雪的街道走，过了低矮的木屋石屋，过了郊外远远近近的园子和空场。她独自一人。别的乘客多有人接，她却没有伴。她一路走，一路想：
+「我的罪永远跟着我；我永远逃不开。我怎么还活着？连小谢廖沙都死了。」
+一阵钝痛咬着她的心；她答不上自己：
+「我为什么活着？可又为什么要死？」
+她又想：
+「他总在我身边，我亲爱的小家伙。可他如今长大了；八岁了，该开始懂事了。他怎么不生我的气？他不想去同别的孩子玩吗？不想坐他的小雪橇在冻雪上滑吗？这满眼的冬日的美就引不动他？我样样觉得这样可爱；这世界纵有种种虚幻，还是这样美、这样迷人。难道他当真不想在这里真真切切地活？」
+随后，她独自一人走过一条条单调的街，又想起她要去的那些人：操劳过度的姐夫，疲惫的姐姐，一群总有事要的孩子，穷家，缺钱。她想起她疼爱的外甥外甥女们——还有开枪自杀的小谢廖沙。
+谁能想到他会死？他那样快活、那样活泼。
+随后她想起上礼拜同那孩子的谈话。谢廖沙那天又愁又烦。他正读着报上记的一件事，说：
+「家里事事糟，拿起报来，读到的又全是恐怖和丑事。」
+她说了几句连她自己也不信的话，想岔开孩子的心思。谢廖沙苦笑了一下，接着说：
+「可是，娜佳姨妈，这一切多糟啊！想想我们四周围发生的事。一个顶好的人，很老很老的老人，离开家去找一个死的地方——您不觉得可怕吗？一定是因为他比我们把四周的恐怖看得更清楚，再也受不住活着了。他就走掉，死了。可怕！」
+
+===Original===
+
+And after a little silence he went on:
+“Auntie Nadia, I tell you just what I think, because you’re always kind to me and you understand﻿—I don’t want to live at all in a world where such things happen. I know I’m just as weak as everybody else, and what is there for me to do? Only by degrees to begin to get used to it all. Auntie, Nekrasof was right when he said, ‘It is good to die young.’ ”
+Nadezhda Alexevna remembered that she had felt anxious about the child and had had a long talk with him. It seemed as if he were convinced at last. He had smiled again in his old way, and had said in his usual careless tone:
+“Ah, well, we shall live, and we shall see. Progress is still going forward, and we do not yet understand its aim.”
+And now Serezha no longer lived﻿—he had killed himself. So he hadn’t wanted to live and look on at the majestic march of Progress. And what was his mother doing just now? Perhaps kissing his little waxen hand, or perhaps getting supper for the hungry little ones who were doubtless frightened and crying, looking pitiful in their worn-out and untidy clothes. Perhaps she had thrown herself down upon her bed and was weeping﻿—weeping endlessly. Happy woman, happy, if she could weep. What in this world is sweeter than the comfort of tears!
+
+===Chinese===
+
+沉默了一会儿，他又说：
+「娜佳姨妈，我把心里话都告诉您，因为您一向疼我，又懂事——这样的事一桩桩发生，我压根不想活在这样一个世上。我知道我同旁人一样软弱，我又能怎样呢？只有一点一点慢慢习惯这一切。姨妈，涅克拉索夫（Nekrasof）说『死得年轻是好事』，他说得对。」
+娜杰日达·阿列克谢耶夫娜记得，她那时为孩子悬了心，同他长谈了一场。末了他像是想通了，又照他旧日的样子笑了，用他平常那满不在乎的腔调说：
+「啊，反正我们会活下去，会看得见的。进步还在往前走呢，只是我们还不明白它的目的。」
+如今谢廖沙不在了——他自杀了。原来他竟不想活着看进步那庄严的进军了。他的母亲此刻在做什么呢？也许在吻他蜡白的小手；也许在给那些饿了的小家伙弄晚饭——他们准都吓坏了，哭着，一身破旧邋遢的衣裳，怪可怜的。也许她扑倒在床上，哭着——无尽地哭着。幸福的女人，幸福，如果她哭得出来。这世上还有什么比眼泪的安慰更甜！
+
+### IV / 四
+===Original===
+
+At length Nadezhda Alexevna reached her sister’s home, and went up the staircase to the fourth floor. It was a narrow stone staircase with very steep flights of stairs, and she went up so quickly, almost running, that she lost her breath, and stopped outside the door to rest before going in. She breathed heavily, holding on to the balustrade with her woollen-gloved hand.
+The door was covered with felt, over which oilcloth had been stretched, and on this oilcloth was a cross of narrow black strips, partly, perhaps, for ornament, partly for strength. One of the strips was half torn off and hanging down, and behind it, through a hole in the oilcloth, protruded the grey felt. For some reason or other this suddenly seemed pitiful and painful to Nadezhda Alexevna. Her shoulders heaved quickly. Covering her face with her hands she burst into loud sobbing. She felt suddenly weak, and sitting down hastily on the top step she wept. For a long time she sat there hiding her face in her hands. A warm rain of tears flowed over her woollen gloves.
+It was nearly dark, and very cold and silent on the staircase﻿—the doors on the landing stood dumb and rigid. Long, long she wept.﻿ ﻿… Then suddenly she heard a light, familiar step, and as she waited in expectation she felt her child come nearer and put his arms about her neck. His cheek pressed close to hers, and his warm little fingers tried to push away the hands which were screening and hiding her face. He put his lips to her cheek and whispered gently:
+“Why do you weep? How can you have done wrong?”
+Silently she sat and listened; she dare not move or open her eyes lest the child should disappear. She let her right hand drop on to her knee, but still kept her eyes covered with the left. Gradually her weeping became less; she must not frighten the child with her woman’s tears, the tears of a sinful woman.
+And the child went on, kissing her cheek as he spoke, “You haven’t done wrong at all.”
+Then he spoke again, and now his words were those of Serezha:
+“I don’t want to live in this world. I’m very thankful to you, mother dear.”
+And again:
+“Indeed, dear mother, I don’t want to be alive.”
+
+===Chinese===
+
+娜杰日达·阿列克谢耶夫娜终于到了姐姐家，上楼梯到四楼。楼梯是窄窄的石梯，一段段陡得很；她上得太急，几乎跑着，到了顶上直喘，便在门外站住歇一歇再进去。她抓着栏杆——毛手套握着铁栏杆——喘得沉。
+门上包着毛毡，毡外绷着漆布，漆布上钉着黑布条拼的十字，一半为装饰，一半为结实。一条布条撕脱了半边，耷拉下来，布条后面，漆布的破洞里，探出灰毡。不知怎么，这忽然叫娜杰日达·阿列克谢耶夫娜觉得又可怜、又痛。她的肩膀急促地耸动起来。她双手摀住脸，放声抽泣。她忽然虚了，急忙坐到最高一级台阶上，哭起来。她把脸埋在手里，坐了很久很久。一阵热热的泪雨流过她的毛手套。
+楼梯上快黑了，又冷又静——楼道里几扇门呆呆地、直挺挺地立着。她哭了很久很久。……忽然她听见一阵轻轻的、熟悉的脚步；她屏息期待着，觉出她的孩子走近来，把胳膊搭上她的脖颈。他的脸颊紧贴着她的，温热的小手指，想掰开那遮着她脸的手。他把嘴唇贴上她的脸颊，轻轻说：
+「你哭什么？你怎么会做了错事？」
+她无声地坐着，听；不敢动，不敢睁眼，怕孩子消失。她让右手垂到膝上，左手还掩着眼。哭声渐渐小了；不能拿她女人的眼泪——一个罪女人的眼泪——吓着孩子。
+孩子一面吻着她的脸颊，一面接着说：「你一点错也没有。」
+随后他又说话了，这一回，是谢廖沙的话：
+「我不想活在这个世上。我很感谢您，亲爱的妈妈。」
+又说：
+「真的，亲爱的妈妈，我不想活着。」
+
+===Original===
+
+These words had sounded terrible in her ears when Serezha had spoken them﻿—terrible because spoken by one who, having received from unseen Powers the living form of mankind, ought to have held as a precious treasure the life committed to his care, and not have wished to destroy it. But these same words, spoken by the child who had never been born into this world, rejoiced his mother’s heart. Gently and timidly, as if afraid of frightening him by the sound of an earthly voice, she asked:
+“And my dear one forgives me?”
+And heard the answer:
+“You haven’t done wrong at all; yet if you want to hear me say so, ‘I forgive you.’ ”
+And suddenly her heart overflowed with a foretaste of an unlooked-for happiness. Hardly daring to hope, hardly knowing what to expect, she slowly and fearfully stretched out her hands﻿—and felt her child on her knees, with his little hands on her shoulders, his lips pressed close to hers in a long, long kiss.
+Her eyes were fast closed still, for she feared to look on that which it is not given to mankind to see, yet it seemed to her that the child’s eyes looked into hers﻿—and that he breathed a blessing upon her﻿—and shone upon her like a Sun.
+Then she felt the arms unclose, and on the staircase she heard the light patter of feet, and knew that the child was gone.
+She got up, dried her tears, and rang the bell. When she went in to her sister she was full of calm and happiness, she had power to strengthen and console.
+
+===Chinese===
+
+这些话，谢廖沙说出来的时候，在她耳中曾那样可怕——可怕就可怕在：说这话的人，既从不可见的大能手里领受了人的活的形体，就该把托付给他的生命当宝贝守着，不该存心毁掉它。可这些话，出自这个从未生到世上来的孩子，却叫他母亲的心欢喜。她轻轻地、怯怯地问，像怕人间的嗓音惊了他：
+「我亲爱的，他饶恕我吗？」
+她听见答话：
+「你一点错也没有；不过你要听我这样说——『我饶恕你。』」
+忽然，她心里涨满了一种不期而至的幸福的预感。她几乎不敢指望，几乎不知盼着什么，慢慢地、怕怕地伸出双手——觉出孩子坐在她膝上，小手搭着她肩，嘴唇紧紧贴着她的嘴唇，一个长长的、长长的吻。
+她的眼睛还闭得紧紧的，因为她怕看那人眼看不到的东西；可她觉得孩子的眼睛望进了她的眼睛——觉得他朝她呼出一声祝福——像一轮太阳，照着她。
+随后她觉得那双小臂松开了；楼梯上响起轻轻的脚步声，她知道，孩子去了。
+她站起来，擦干眼泪，按了门铃。走进姐姐屋里时，她满心的平静和幸福；她有了安慰人、撑扶人的力量。
+
+## The Little Stick / 小棍
+===Original===
+
+There is upon the earth a very wonderful little stick which will cause all things to disappear and turn your life into a dream if you touch your head with it.
+If you don’t like your life just take the little stick and put it to one of your temples﻿—and suddenly all you didn’t like will become a dream and you will start something quite new.
+Of that sort is the wonderful little stick.
+
+===Chinese===
+
+世上有一根非常奇妙的小棍，谁用它碰一碰自己的头，万物便会消失，你的一生就会变成一场梦。
+你要是不喜欢自己的日子，只消拿起这根小棍，往太阳穴上一贴——霎时间，你所不喜欢的一切都化作梦，你会开始一种全新的生活。
+这根奇妙的小棍，就是这样的东西。
+
+## Equality / 平等
+===Original===
+
+A big fish overtook a little one and wanted to swallow him.
+The little fish squeaked out:
+“It is unjust. I also want to live. All fishes are equal before the law.”
+The big fish answered:
+“What’s the matter? I won’t discuss whether we are equal, but if you don’t want me to eat you, then do you please swallow me if you can﻿—swallow me, don’t be afraid, I shan’t set on you.”
+The little fish opened his mouth and poked about trying to get the big fish in, sighed at last and said:
+“You have it. Swallow me.”
+
+===Chinese===
+
+一条大鱼追上一条小鱼，想吞了它。
+
+小鱼尖叫：
+
+「这不公道。我也想活。一切鱼在法律面前一律平等。」
+
+大鱼答：
+
+「那又怎样？咱们平不平等，我不争论；可你若不愿我吃你，那就请你也来吞我——吞吧，别怕，我不会扑你。」
+
+小鱼张开嘴，比划了半天想把关鱼吞进去，末了叹口气说：
+
+「算你赢。吞了我吧。」
+
+## Adventures of a Cobblestone / 一块鹅卵石的奇遇
+===Original===
+
+There was in the town a cobbled roadway. A wheel of a passing cart loosened one of the stones. The stone said to himself, “Why should I lie here close packed with others of my kind? I will live separately.”
+A boy came along and picked up the cobblestone.
+Thought the stone to himself: “I wanted to travel and I travel. I only had to wish sufficiently strongly.”
+The boy threw the stone at a house. Thought the stone: “I wish to fly and I fly. It’s quite simple﻿—I just willed it.”
+Bang went the stone against the window-glass. The glass broke and in doing so cried out:
+“Oh, you scoundrel! What are you doing?”
+But the stone replied:
+“You’d have done better to get out of the way. I don’t like people getting in my way. Everything arranged for my benefit﻿—that’s my motto.”
+The stone fell on a soft bed and thought: “I’ve flown a bit, and now I’ll lie down for a while and rest.”
+A servant came and took the stone off the bed and threw it out at the window again so that it fell back on the cobbled roadway.
+Then the stone cried out to his fellow-cobbles: “Brothers, good health, I’ve just been paying a call at one of the mansions, but I did not at all care for the aristocracy, my heart yearned for the common people, so I returned.”
+
+===Chinese===
+
+城里有一条鹅卵石铺的路。一辆过路大车的轮子震松了其中一块石头。石头自言自语：「我干吗同自家兄弟们挤在这儿？我要单独过日子。」
+
+一个男孩走过来，捡起了这块石头。
+
+石头心想：「我想旅行，就旅行上了。只消愿望够强烈就行。」
+
+男孩朝一座房子扔石头。石头想：「我想飞，就飞起来了。真简单——我一动念就成了。」
+
+砰的一声，石头砸在窗玻璃上。玻璃破了，破的时候喊起来：
+
+「哦，你这个恶棍！你干什么？」
+
+石头却答：
+
+「你早些让路就好了。我最不喜欢人挡我的道。一切都为我安排妥帖——这是我的座右铭。」
+
+石头落在一张软床上，心想：「飞了一阵了，这会儿我躺一躺，歇口气。」
+
+仆人进来，把石头从床上拿起来，又从窗户扔了出去，石头又落回了卵石路上。
+
+于是石头朝它的卵石兄弟们喊：「兄弟们，大家好啊！我刚去一座公馆里作了趟客，可那帮贵族我实在瞧不上，我这颗心啊，惦记的是老百姓，我就回来了。」
+
+## The Future / 未来
+===Original===
+
+No one knows what the future will bring. But there is a place where the future gleams through an azure veil of desire. This is the place where those who are as yet unborn rest in peace. There everything is joyful, peaceful, freshly cool. No grief is there, and instead of air there is diffused an atmosphere of pure joy, in which the unborn have their being.
+And no one ever leaves that land unless he desires to leave it.
+Once there were four souls who all wished at the same moment to be born into this world. And in the azure mist of desire our four elements were revealed to them.
+And one said:
+“I love the earth﻿—it is soft and warm and firm.”
+And another said:
+“I love water﻿—eternally falling, cool, and translucent.”
+The third said:
+“I love fire﻿—gay and bright it is, and purifying.”
+And the fourth said:
+“I love the air﻿—stretching out so broad and high﻿—the light breath of life.”
+And this is what life brought to them.
+The first became a miner, and while he was at work a shaft fell and buried him in the earth.
+And the second shed tears like water, and at length was drowned.
+And the third perished by fire in a burning house.
+And the fourth was hanged.
+Poor innocent elements! Foolish desiring ones!
+Oh, why did Will lead them forth from the happy place of nonexistence!
+
+===Chinese===
+
+谁也不知道未来带来什么。可有一个地方，未来透过欲望的碧纱微微发光。那是尚未出生的人们安睡的地方。那里一切都欢愉、安宁、清新凉爽。那里没有悲哀，代替空气的，弥漫着一派纯粹的欢喜，未生者们就在其中存在。
+谁也不曾离开那片国土，除非他自己愿意。
+有一回，四个魂灵同时想生到这世上来。在欲望的碧雾里，四元素向他们显现了。
+一个说：
+「我爱土——它柔软、温暖、坚实。」
+另一个说：
+「我爱水——永远流淌，清凉，透明。」
+第三个说：
+「我爱火——它欢快明亮，能涤净一切。」
+第四个说：
+「我爱空气——铺得那样宽、那样高——生命的轻息。」
+生活给他们的，是这样的。
+第一个做了矿工，干活的时候矿場塌了，把他埋进了土里。
+第二个像水一样流泪，末了淹死了。
+第三个死在失火的屋子里，葬身火中。
+第四个被绞死了。
+可怜的无辜的元素！愚蠢的怀愿者！
+哦，为什么意志要把他们领出那幸福的、不存在的地方！
+
+## The Road and the Light / 路与光
+===Original===
+
+On a long country road came people with horses and wagons, and only the stars gave them light.
+The night was a long one, but their eyes were accustomed to the darkness, and they were able to distinguish all the unevennesses and windings of the road.
+But the way being long it became dull for one of the men, and he said:
+“Hadn’t we better light lanterns so as to see the way? Then the horses will move more quickly and we shall get to our destination sooner.”
+The others believed him and lighted lanterns, and not content with that, broke off branches from the trees and made torches﻿—they even lighted bonfires, taking much trouble over the lighting of the way.
+The horses stood still. “Never mind,” said the men, “we shall get on quicker afterwards.”
+And all around them was a bright light, and the light of the stars was darkened. Then the wayfarers saw that there was not one road only, but many sidetracks and bypaths. And each road seemed to someone the shortest road to take.
+They quarrelled among themselves as to which road to take, and they separated. The morning light found them all on different ways and far from the place whither they were bound.
+
+===Chinese===
+
+一条长长的乡间大路上，走来一些赶着马车的行人，只有星星给他们照路。
+夜很长，可他们的眼睛早已惯了黑暗，路上的坑洼曲折，都辨得清清楚楚。
+可是路太长，有一个人走腻了，便说：
+「咱们不如点起灯笼来照路吧？那样马走得快，咱们也能早些到。」
+众人都信了他的话，点起了灯笼；还不满足，又折下树枝扎成火把——甚至生起篝火，不辞辛劳地把路照得亮堂堂。
+马反倒站住不动了。「不要紧，」众人说，「回头咱们会走得更快。」
+他们四下里一片亮，星光却被盖灭了。这时行人们才看清，原来路不止一条，岔道旁径有好许多。而每一条路，在某个人眼里都像是顶近的一条。
+他们为走哪条路争吵起来，吵着吵着就各奔东西了。晨光找到他们时，人人都在不同的路上，离他们原本要去的地方，已经很远很远。
+
+## The Keys / 钥匙们
+===Original===
+
+A skeleton-key said to her neighbour:
+“I go about everywhere, but you lie still. Where have I not been, but you’ve always remained at home. What are you thinking about?”
+The old key did not want to answer, but she said:
+“There is a strong oaken door. I lock it, and when the time comes I unlock it again.”
+“Well,” said the skeleton-key, “but aren’t there a great many doors in the world?”
+“I don’t need to know about any other doors,” said the key. “I can’t open them.”
+“Can’t you? But I can open every door!”
+And the skeleton-key thought to herself:
+“This key is really stupid if it can only open one door.” But the key said to her:
+“You’re a thieves’ skeleton-key, but I am a true and honest door-key.”
+This the skeleton-key did not understand. She did not know what truth and honesty were, and she thought that the door-key was so old that she had gone out of her mind.
+
+===Chinese===
+
+一把万能钥匙对旁边的钥匙说：
+「我四处走，你却总躺着。哪儿我没去过？你却老是待在家里。你在想什么呢？」
+老钥匙本不想答，可还是说了：
+「有一扇结实的橡木门。我把它锁上；时辰到了，再把它打开。」
+「哼，」万能钥匙说，「可世上不是有好多好多的门吗？」
+「旁的门我不需要知道，」钥匙说。「我开不了它们。」
+「开不了？我可是什么门都开得了！」
+万能钥匙心里想：
+「这钥匙只开得了 一扇门，真是蠢。」可钥匙对她说：
+「你是贼的万能钥匙，我是一把正派的、诚实的门钥匙。」
+这话万能钥匙不懂。她不知道什么叫正派、什么叫诚实，心想这把门钥匙太老了，老糊涂了。
+
+## The Independent Leaves / 要独立的叶子
+===Original===
+
+Some leaves with very strong stalks were hanging from a branch, and they found life very dull. It was very unpleasant﻿—they could see the birds flying and the kittens running about; even the clouds were being carried along﻿—and they were still on the branch. They swung themselves about, trying to break off from their stalks and be free.
+They said to one another:
+“We can live independent lives. We are quite grown up. But here we are under guardianship, stuck fast to this old stupid branch.”
+They swung themselves about and at last got free. They fell to the ground and withered. Presently the gardener came and swept them away with the refuse.
+
+===Chinese===
+
+几片叶柄长得很结实的叶子，挂在一根枝上，觉得日子乏味透了。真叫人不痛快——它们看得见鸟在飞，小猫在满处跑；连云彩都有人推着走——它们却还挂在枝上。它们摇来晃去，想挣断叶柄，得个自由。
+它们彼此说：
+「我们能过独立的日子了。我们早长大了。可这儿呢，还有人管着，死粘在这根又老又蠢的枝上。」
+它们摇呀晃呀，末了真挣脱了。它们落在地上，枯了。不多时园丁来了，把它们同垃圾一起扫走了。
 
 ## The Crimson Ribbon / 深红缎带
 ===Original===
@@ -6082,400 +8335,218 @@ On the threshold of their home Edward Roggenfeldt paused for a moment and said:
 在自家门槛上，爱德华·罗根费尔德特站住片刻，说：
 「是，他说得对。这些木头乐手真可怕。我高兴，再听不见他们奏乐了。可是你同我，阿格尼丝，我们在生活里奏自己的声部，可不是没有灵感的！」
 
-## The Delicate Child / 娇嫩的孩子
+## Slayers of Innocent Babes / 杀害无辜孩童的人
 ===Original===
 
-There once lived a delicate child.
-When he was born they put him in a glass bell-jar, so that flies should not torment him.
-So he lived in the bell-jar.
-The boy looked out through the glass and saw the birch tree shaking in the wind. But he did not know that it was from the wind, the delicate boy did not know.
-And he cried out to the birch tree:
-“Don’t shake, stupid birch, you’ll break yourself.”
-The wind ceased to blow and the birch became still. And the delicate boy was very pleased, and so cried out:
-“That’s a sensible tree, I’m glad you listened to me.”
+Having with great success quelled the rebellion of those who had refused to offer sacrifice and bow before the effigy of the godlike emperor, the detachment of Roman horse returned to camp. Much blood had been shed, many of those disrespectful unto Caesar had been slain, and the tired soldiers looked forward impatiently to the joyful hour when they could get to their tents, where they could without disturbance take delight in the company of the wives and daughters that they had borne off from the villages of the rebellious.
+These women and maids, seized at the very moment of the slaying of their husbands and fathers, at the moment of the burning of their farms, lay bound on straw at the bottom of the heavy carts drawn by stout horses, and they had been sent on in advance by the direct road to the camp.
+The horsemen themselves had chosen a roundabout road home, for, according to the Centurion, several of the insurgent villagers had taken to flight and hidden themselves in out-of-the-way parts, and he thought to come up with some of them and despatch them. For though their swords had been made into long-toothed saws by the fighting and were covered with blood, though their spears were blunted with hard work, their Roman appetite still craved the fresh hot blood of further victims.
+It was a sultry day, and the hottest hour of the day, just afternoon. The sky was cloudlessly and mercilessly bright. The fiery Dragon of the sky quivering with fury poured streams of fierce rage into the vast and tired emptiness. The withered grass held to the thirsting and parched earth, and grieved with her, and lay stifling under the hot dust.
+Smoke of dust rose from the horses’ feet and remained a cloud in the still air. The dust settled on the armour of the tired horsemen and gave a dull glimmer of velvet to their accoutrements. Through the clouds of their own dust the country through which they passed seemed portentous, gloomy, melancholy.
+Earth herself, burned up by the fierce Dragon, lay submissive under the horses’ hoofs. The empty road trembled and jingled under the blows of the iron horseshoes.
+At rare intervals they came upon poor villages and collections of wretched huts, but the Centurion, overcome by the heat, relented in his purpose of searching out those who might be in hiding.
 
 ===Chinese===
 
-从前有个娇嫩的孩子。
-他一生下来，人们就把他罩进玻璃罩里，免得苍蝇描他。
-他就这样住在罩子里。
-男孩隔着玻璃望出去，看见白桦树在风里摇。可他不知道那是风摇的，娇嫩的男孩不知道。
-他朝白桦树喊：
-「别摇了，傻瓜桦树，你会把自己摇断的。」
-风停了，白桦静了。娇嫩的男孩很欢喜，喊道：
-「这才是棵懂事的树，听我的话了，我真高兴。」
-
-## The Dress of the Lily and of the Cabbage / 百合的衣裳和卷心菜的衣裳
-===Original===
-
-In a flowerbed in a garden grew a lily. She was all white and red﻿—proud and beautiful.
-She spoke gently to the wind passing over her. “Be more careful,” said she. “I am a royal lily, and even Solomon, the wisest of men, was not clothed so luxuriously and so beautifully as I.”
-Not far away, in the kitchen garden, a cabbage was growing.
-She heard the lily’s words, and she laughed and said:
-“That old Solomon, in my opinion, was just a sansculotte. How did they clothe themselves, these ancients? They cut out somehow or other a garment to cover their nakedness, and they imagined that they were arrayed in the very best fashion. But *I* taught people how to dress themselves, and the credit ought to be given to me.
-“You take a bare cabbage-stalk and you put on it the first covering, an under-vest; over that something to fasten it; then an underskirt and fastenings for it; over this you put a skirt and its fastenings, and then a buckle. After the buckle you put on another vest and skirt and fastenings and bodice and buckle. Then you cover it all up from the sides, over the top and up from the bottom, so that the cabbage-stalk is quite hidden. And then it’s quite warm and decent.”
-
-===Chinese===
-
-花园的花坛里长着一株百合。她周身又白又红——骄傲而美丽。
-她温柔地对掠过身边的风说话。「小心些，」她说。「我是王者之百合，就连人类中最有智慧的所罗门，穿得也没有我这样华美。」
-不远的菜园里，长着一棵卷心菜。
-她听见了百合的话，笑道：
-「那个老所罗门，依我看，不过是个槛褴衫汉。古时候的人怎么穿衣裳？胡乱裁一件东西遮遮身子，就当自己穿得再时髦不过了。可是教人穿衣裳的是我，这份功劳该归我。
-「你拿一根光秃秃的菜心，先给它罩上头一层，一件贴身小袄；外面加一道系束；再套一条衬裙，带上系束；衬裙外头罩一条裙子，带上系束，再别一枚扣。扣子后头，再穿一件小袄、一条裙子、一套系束、一件胸衣、一枚扣。然后从两边、从上头、从底下，一齐盖严实，叫菜心一点不露。这样就又暖和，又体面。」
-
-## The Future / 未来
-===Original===
-
-No one knows what the future will bring. But there is a place where the future gleams through an azure veil of desire. This is the place where those who are as yet unborn rest in peace. There everything is joyful, peaceful, freshly cool. No grief is there, and instead of air there is diffused an atmosphere of pure joy, in which the unborn have their being.
-And no one ever leaves that land unless he desires to leave it.
-Once there were four souls who all wished at the same moment to be born into this world. And in the azure mist of desire our four elements were revealed to them.
-And one said:
-“I love the earth﻿—it is soft and warm and firm.”
-And another said:
-“I love water﻿—eternally falling, cool, and translucent.”
-The third said:
-“I love fire﻿—gay and bright it is, and purifying.”
-And the fourth said:
-“I love the air﻿—stretching out so broad and high﻿—the light breath of life.”
-And this is what life brought to them.
-The first became a miner, and while he was at work a shaft fell and buried him in the earth.
-And the second shed tears like water, and at length was drowned.
-And the third perished by fire in a burning house.
-And the fourth was hanged.
-Poor innocent elements! Foolish desiring ones!
-Oh, why did Will lead them forth from the happy place of nonexistence!
-
-===Chinese===
-
-谁也不知道未来带来什么。可有一个地方，未来透过欲望的碧纱微微发光。那是尚未出生的人们安睡的地方。那里一切都欢愉、安宁、清新凉爽。那里没有悲哀，代替空气的，弥漫着一派纯粹的欢喜，未生者们就在其中存在。
-谁也不曾离开那片国土，除非他自己愿意。
-有一回，四个魂灵同时想生到这世上来。在欲望的碧雾里，四元素向他们显现了。
-一个说：
-「我爱土——它柔软、温暖、坚实。」
-另一个说：
-「我爱水——永远流淌，清凉，透明。」
-第三个说：
-「我爱火——它欢快明亮，能涤净一切。」
-第四个说：
-「我爱空气——铺得那样宽、那样高——生命的轻息。」
-生活给他们的，是这样的。
-第一个做了矿工，干活的时候矿場塌了，把他埋进了土里。
-第二个像水一样流泪，末了淹死了。
-第三个死在失火的屋子里，葬身火中。
-第四个被绞死了。
-可怜的无辜的元素！愚蠢的怀愿者！
-哦，为什么意志要把他们领出那幸福的、不存在的地方！
-
-## The Glimmer of Hunger / 饥饿的微光
-===Original===
-
-Sergei Matveyevich Moshkin had dined very well that day﻿—that is comparatively well﻿—when you stop to consider that he was only a village schoolmaster who had lost his place, and had been knocking about already a year or so on strange stairways, in search of work. Nevertheless, the glimmer of hunger persisted in his dark, sad eyes, and it gave his lean, smooth face a kind of unlooked-for significance.
-Moshkin spent his last three-rouble note on this dinner, and now a few coppers jingled in his pocket, while his purse contained a smooth fifteen-copeck piece. He banqueted out of sheer joy. He knew quite well that it was stupid to rejoice prematurely and without sufficient cause. But he had been seeking work so long, and had been having such a time of it, that even the shadow of a hope gave him joy.
-Moshkin had put an advertisement in the *Novo Vremya*. He announced himself a pedagogue who had command of the pen; he based his claim on the fact that he corresponded for a provincial newspaper. This, indeed, was why he had lost his place; it was discovered that he had written articles reflecting unfavourably on the authorities; the chief official of the district called the attention of the inspector of public schools to this, and the inspector, of course, would not brook such doings by any of his staff.
-“We don’t want that kind,” the inspector said to him in a personal interview.
-Moshkin asked: “What kind do you want?”
-The inspector, without replying to this irrelevant question, remarked dryly: “Goodbye. I hope to meet you in the next world.”
-Moshkin stated further in his advertisement that he wished to be a secretary, a permanent collaborator on a newspaper, a private tutor; also that he was willing to accompany his employer to the Caucasus or the Crimea, and to make himself useful in the house, etc. He gave an assurance of his reasonableness, and that he had no objections to travelling.
-He waited. One postcard came. It inspired him with hope; he hardly knew why.
-It came in the morning while Moshkin was drinking his tea. The landlady brought it in herself. There was a glitter in her dark, snakelike eyes as she remarked tauntingly:
-“Here’s some correspondence for Mr. Sergei Matveyevich Moshkin.”
-And while he was reading she smoothed her black hair down her triangular yellow forehead, and hissed: “What’s the good of getting letters?
-
-===Chinese===
-
-谢尔盖·马特维耶维奇·莫什金（Sergei Matveyevich Moshkin）那天吃了一顿很饱的饭——是比较饱——想想他不过是个丢了位子的乡村教师，在陌生的楼梯间已经漂泊了一年上下，到处找事做。尽管这样，他那双忧郁的黑眼睛里，饥饿的微光还是不灭，给他那张瘦削光洁的脸添了一种意想不到的分量。
-这顿饭吃掉了莫什金最后一张三卢布钞票，如今口袋里只剩几个铜子儿叮当作响，钱包里躺着光溜溜的一枚十五戈比。他摆这顿筵席，纯粹是高兴。他很明白，提早高兴、没有足够的由头就高兴，是愚蠢的。可他找工作找了这么久，吃了这么些苦，连希望的影子也给他欢喜。
-莫什金在《新时代报》上登了一条启事。他自称是一名握得动笔的教育工作者；他的本钱，是给一家省报当过通信员。这也正是他丢位子的缘故：人家查出他写过文章非议当局；县里的长官把这事提请督学注意，督学自然容不得手下人干这种事。
-「我们不要那种人，」督学当面对他。
-莫什金问：「那你们要哪种人？」
-督学不理这离题的问题，干巴巴地说：「再见。愿我们来世再见。」
-莫什金在启事里还说，他愿意做秘书、做报馆的长期撰稿人、做家庭教师；也愿意随雇主去高加索或克里米亚，愿意在宅子里打杂，等等。他保证自己要价公道，并且不反对出差。
-他等着。来了一张明信片。它给了他指望；他自己也说不清为什么。
-早上，莫什金正喝茶，明信片来了。女房东亲自送进来的。她那双蛇一样的黑眼睛里闪着光，讥诮地说：
-「谢尔盖·马特维耶维奇·莫什金先生的信来了。」
-他读着，她一面把黑头发往那三角形的黄脑门上抿，一面嘶嘶地说：「来信有什么用？
+镇压了那些不肯献祭、不肯向神圣皇帝塑像下拜的人的叛乱，大获全胜之后，这支罗马骑兵分队回营来了。血流了不少，许多不敬凯撒的人被杀了；疲惫的士兵们巴望着那快活的时辰，好钻进帐篷，不受搅扰地受用他们从叛乱者村子里掳来的妻女。
+这些妇人姑娘，是在她们的丈夫父亲被杀的那一刻、她们的农庄被烧的那一刻被抢走的，此刻被捆着，躺在壮马拉的重车车底的干草上，已经先打发上直通营地的大路走了。
+骑兵们自己却挑了条绕远的路回营；照百夫长的说法，有几个造反的村民逃了，藏在偏僻地方，他想撞上几个，打发掉。他们的剑砍得锯了齿、糊着血，长矛干钝了活儿，可他们的罗马胃口，还馋着新的牺牲者的滚烫鲜血。
+这是个闷热的天，又是天里最热的时辰，刚过晌午。天空万里无云，亮得无情。天上的火龙狂怒地颤抖着，把一道道凶焰倾进浩大而疲惫的虚空。枯草贴着干渴焦灼的土地，同它一起悲戚，在滚烫的尘土底下闷着。
+尘烟从马蹄下腾起，在凝滞的空气里凝成云。尘土落在疲惫骑兵的甲上，给他们的装具蒙上一层天鹅绒似的暗光。隔着自身扬起的尘云，他们一路经过的乡野显得凶险、阴沉、忧郁。
+大地叫凶龙烤焦了，驯顺地躺在马蹄底下。空荡荡的路在铁掌的敲打下颤抖、叮当。
+他们偶尔撞见几个穷村子和一片片破窝棚；可百夫长叫暑气压倒了，搜捕藏匿者的心思松了。
 
 ===Original===
 
-Much better if you paid for your board and lodging. A letter won’t feed your hunger; you ought to go among people, look for a job and not expect things to come to you.”
-He read:
-
-> “Be so good as to come in for a talk, between 6 and 7 in the evening, at Row 6, House 78, Apartment 57.”
+As he sat in his saddle, jogging rhythmically with his horse’s movement, he thought merely of the end of the journey, the escape from the heat, the cool tent, the night tide, the new bride.
+A young soldier, however, interrupted his thoughts, saying:
+“Over there by the roadside I see a crowd of people. Order us, Marcellus, and we will whirl down upon them and scatter them. The wind which our horses will make will disperse the stupor into which the heat has cast us, and will fan away the dust and tiredness from both you and us.”
+The Centurion cast his sharp gaze in the direction indicated by the soldier, and looked attentively.
+“No, Lucillus,” said he, smiling, “that crowd is a crowd of children playing by the roadside. It’s not worth chasing them. Let them look at our fine horses, at our gallant troop, and so gain in early years a strong impression of the grandeur of the Roman arms and the fame of our unconquerable and godlike Caesar.”
+Young Lucillus did not dare to object to the Centurion’s words. But his face grew dark. He dropped back into his accustomed position in the troop and said in a whisper to his neighbour, also a young man:
+“These children are perhaps the offspring of that same rebellious gang. I’d cut them up with joy. Our Centurion has become too sensitive and is losing the true valour of a soldier.”
+But his friend replied in displeasure: “Why should we fight with children? What glory would there be in that? It is enough for us to fight with those who can defend themselves.”
+Lucillus thereupon turned red and was silent.
+The soldiers approached the children. The children ceased their game and stood at the side of the road and gazed at the soldiers, wondering at their fine horses, at their shining armour, their sunburnt faces. They wondered, lisped, stared﻿—stared with widely-opened eyes.
+Suddenly one of the children, the beautiful boy Lin, cried out an unexpected word, and his black eyes glowed with sacred rage:
+“Murderers!”
+And he pointed his little hand at the Centurion, who for his part went past gloomily, not hearing what the child said.
+The children, frightened at the words of little Lin, crowded round him and implored him not to say anything more. And they whispered:
+“Let’s run, else they’ll kill us all.”
+And the girls began to cry.
 
 ===Chinese===
 
-趸早把食宿钱付了，强得多。信填不饱肚子；你该到人堆里去，找活儿干，别指望东西自己上门。」
-他读的是：
-
-> 「请于晚六至七时移步一叙。六排78号，57寓。」
+他在鞍上坐着，随马的步子一颠一颠地打着节拍，心里只想着赶完这趟路，躲开暑热，想那凉快的帐篷，夜潮，新掳的新娘。
+可一个年轻士兵打断了他的心思：
+「路边上我看见一堆人。下令吧，马尔库斯（Marcellus），我们旋风似的冲过去，冲散他们。我们的马带起的风，会把暑气压进我们身里的那股昏沉吹散，也把你我身上的尘土和疲惫扇掉。」
+百夫长朝士兵指的方向投去锐利的一瞥，细细看了看。
+「不，卢基卢斯（Lucillus），」他微笑着说，「那一堆，是路边玩耍的一堆孩子。不值得追。叫他们看看我们的骏马，看看我们威武的队伍，从小在心上刻下罗马武功的伟大、我们不可战胜的神圣凯撒的威名。」
+年轻的卢基卢斯不敢驳百夫长的话，脸却沉了。他落回队伍里自己惯常的位置，对旁边那个也是年轻人的，悄声说：
+「这帮孩子，说不定就是那伙反贼的种。我乐意把他们剁了。咱们这位百夫长心肠变软了，丢了军人的真勇。」
+可他的同伴不乐意地答：「同孩子打什么仗？那有什么光荣？同那些能自卫的人打，尽够了。」
+卢基卢斯臊红了脸，不言语了。
+士兵们逼近孩子们。孩子们停了游戏，站在路边，瞪着士兵，惊叹他们的骏马，惊叹他们发亮的甲胄、晒黑的脸。他们惊奇，咿咿呀呀，瞪着眼——瞪大了眼睛看。
+忽然，其中一个孩子，俊美的男孩林（Lin），喊出一个谁也没想到的字眼，黑眼睛里燃起神圣的怒火：
+「杀人凶手！」
+小手指着百夫长；百夫长阴沉沉地走了过去，没听见孩子的话。
+孩子们叫小林这一声吓坏了，围住他，求他再别作声，悄声说：
+「快跑，不然他们要把我们都杀了。」
+姑娘们哭起来。
 
 ===Original===
 
-There was no signature.
-Moshkin glanced angrily at his landlady. She was broad and erect, and as she stood there at the door quite calm, with lowered arms, she was like a doll; she seemed deliberately malicious, and she looked at him with her motionless, anger-provoking eyes.
-Moshkin exclaimed: “Basta!”
-He hit the table with his fist. Then he rose, and paced up and down the room. He kept on repeating: “Basta!”
-The landlady asked quietly and spitefully: “Are you going to pay or not, you Kazan and Astrakhan correspondent, you impudent face?”
-Moshkin stopped in front of her, put out his empty palm, and said: “That’s all I have.”
-He said nothing about his last three-rouble note. The landlady hissed: “I’m not hard on you, but I need money. Wood’s seven roubles a load now, how am I to pay it? You can’t live on nothing. Can’t you find someone to look after you? You’re a young man of ability, and you have quite a charming appearance. You can always get hold of some goose or other. But how am I to pay? Whichever way you turn you’ve got to put down money.”
-Moshkin replied: “Don’t worry, Praskovya Petrovna, I am getting a job tonight, and I’ll pay what I owe you.”
-He began to pace the room again, making a flapping noise with his slippers.
-The landlady paused at the door, and kept on with her grumbling. When she went at last, she cried out: “Another in my place would have shown you the door long ago.”
-For some time after she had left there still remained in his memory her strange, erect figure, with relaxed arms; her broad, yellow forehead, shaped like a triangle under her smoothly-oiled hair; her worn yellow dress, cut away like a narrow triangle, and her red, sniffling nose shaped like a small triangle. Three triangles in all.
-All day long Moshkin was hungry, cheerful, and indignant. He walked aimlessly in the streets. He looked at the girls, and they all seemed to him to be lovable, happy, and accessible﻿—to the rich. He stopped before the shop windows, where expensive goods were displayed. The glimmer of hunger in his eyes grew keener and keener.
-He bought a newspaper. He read as he sat on a form in the square, where the children laughed and ran, where the nurses tried to look fashionable, where there was a smell of dust and of consumptive trees﻿—and where the smells of the street and of the garden mingled unpleasantly, reminding him of the smell of gutta-percha.
+But beautiful Lin got free of the little crowd and fearlessly shook his fist in the faces of the soldiers, and once more cried out:
+“Executioners! Torturers of innocent people!”
+His black eyes glowed with rage and he repeated his cries:
+“Executioners! Executioners!”
+The children wailed aloud in order to smother the sound of the boy’s words, and several of them took him by the arms and drew him away, but he broke away from them and turned to the horsemen of the emperor and cursed them once more.
+The horsemen stopped, and the youngest of them exclaimed:
+“Spawn of unbelievers. They’ve got the taint in their hearts. They ought to be destroyed. There’s no room in the world for those who insult the Roman warrior.”
+And even the older soldiers went to the Centurion and said:
+“The impudence of these rascals deserves condign punishment. Command us to go after them and slaughter them. We should destroy the unbelievers whilst they are young and weak, for when they grow up they will be capable of combining and doing much damage.”
+And the Centurion yielded and said:
+“You go after them, kill those who shouted at us and punish the rest, so that they may remember to the end of their days what it means to insult the Roman soldier.”
+And the Centurion and the troop of horse turned back and galloped through the dust after the children.
+Lin saw the soldiers coming after them and cried to the others:
+“Leave me. You cannot save me, but if we all flee together then we shall all be killed by this dishonourable and pitiless troop. I will go and meet them. They will kill me only, and I have no wish to go on living in a world where such ugly things are done.”
+Lin stopped, and his tired and frightened companions could not drag him further. They all came to a standstill and the horsemen quickly came up and surrounded them.
+The drawn swords gleamed in the sunlight. The children trembled, burst into sobs, and clung close together in a bunch.
+The fiery Dragon of the sky urged the soldiers to murder, inflamed their blood, and was ready even to kiss the innocent blood of the children and to breathe his sultry heat upon their dismembered bodies. But the boy Lin came bravely forth from the crowd and thus addressed the Centurion:
+“Old man, it was I who called your men murderers and executioners, I who cursed you and called down vengeance from the true lord upon you.
 
 ===Chinese===
 
-没有署名。
-莫什金恼恼地瞪了女房东一眼。她身宽体直，立在门口，垂着胳膊，安安静静，像个玩偶；她像是存心使坏，用那双一动不动、惹人冒火的眼睛望着他。
-莫什金喊：「够了！」
-他一拳捶在桌上。随后站起身，在屋里踱来踱去，不住地重复：「够了！」
-女房东又轻又毒地问：「你到底付不付钱，你这喀山阿斯特拉罕的通信员，你这厚脸皮？」
-莫什金在她面前站住，摊开空空的手心，说：「我全部家当在这儿。」
-最后那三卢布的事，他一个字没提。女房东嘶嘶地说：「我不是跟你过不去，可我要钱。如今一车柴七卢布，我怎么付？人不能喝西北风活着。你就不能找个人照看你？你是个有才的年轻人，模样也怪招人的。随便逮住哪只鹅都成。可我怎么付钱？转来转去，处处都得往外掏。」
-莫什金答：「别愁，普拉斯科维娅·彼得罗夫娜，我今晚上就有了差事，欠您的都还上。」
-他又在屋里踱起来，拖鞋趿拉趿拉地响。
-女房东在门口站住，还在咕哝。到末了她喊了一声：「换个别人，早把你攆出门了！」
-她走后好半天，他脑子里还留着她那奇怪的、笔直的身形，垂着的胳膊；那宽大的、三角形的黄脑门，罩在抹得油光的头发底下；那件穿旧的黄裙子，裁得又窄又尖；还有她那红红的、吸溜着鼻涕的鼻子，小小的三角形。一共三个三角形。
-一整天，莫什金又饿、又快活、又愤懑。他在街上漫无目的地走。他看姑娘们，个个都可爱、快活、亲近得着——亲近得着的，是有钱人。他在橱窗前站住，里面陈着昂贵的货。他眼里饥饿的微光，越来越尖。
-他买了一份报，坐在广场一条长凳上读。广场上孩子们笑着跑着，保姆们捐首弄姿，空气里一股尘土味和疹病树的味——街上的气味和园子里的气味难闻地混在一处，叫人想起古塔波胶的气味。
+可俊美的林挣出小小的人群，无所畏惧地朝士兵们的脸挥着拳头，又喊起来：
+「刽子手！残害无辜百姓的刽子手！」
+黑眼睛烧着怒火，他一遍遍地喊：
+「刽子手！刽子手！」
+孩子们放声哭嚎，想盖住男孩的声音；几个孩子拉住他的胳膊往回拖，可他挣脱出来，又转向皇帝的骑兵，再骂了一遍。
+骑兵们停住了，最年轻的一个嚷道：
+「不信神的崽子。心里带着邪根。就该除掉。世上容不下辱骂罗马军人的东西。」
+连老兵们也走向百夫长，说：
+「这帮小流氓的放肆，合受重罚。下令去追，宰了他们。不信神的东西，得趁他们还小还弱的时候除掉；等他们长大，就会联结起来，闯大祸。」
+百夫长让步了，说：
+「你们去追，杀了叫骂的，其余的惩办，叫他们一辈子记得辱骂罗马军人是什么下场。」
+百夫长和骑兵队折回去，扬着尘土朝孩子们疾驰。
+林看见士兵们追来，对同伴们喊：
+「放开我。你们救不了我；可我们要是一起逃，就都要叫这支无耻狠毒的队伍杀光。我去迎他们。他们杀我一个就够了；再说，做出这种丑事的世界，我也不想活了。」
+林站住了；又累又怕的同伴们拖不动他。大家全站住了，骑兵们转眼赶上，围住了他们。
+出鞘的剑在日光里闪。孩子们发着抖，放声哭，紧紧挤成一团。
+天上的火龙撺掇着士兵们杀人，烧着他们的血，随时准备去亲孩子们的血，把闷热的气息吐在他们支离的尸身上。可男孩林勇敢地走出人群，对百夫长说：
+「老头，骂你的人是我，骂他们杀人凶手、刽子手的是我，骂你们的、向真正的神主呼唤降罚的也是我。
 
 ===Original===
 
-Moshkin was very much struck by an account in the newspaper of a hungry fanatic who had slashed a picture by a celebrated artist in the museum.
-“Now that’s something I can understand!”
-Moshkin walked briskly along the path. He repeated: “Now that’s something I can understand!”
-And afterwards, as he walked in the streets and looked at the huge and stately houses, at the exposed wealth of the shops, at the elegant dress of the people of fashion, at the swiftly moving carriages, at all these beauties and comforts of life, accessible to all who have money, and inaccessible to him﻿—as he looked and observed and envied, he felt more and more keenly the mood of destructive rage.
-“Now that’s something I can understand!”
-He walked up to a stout and pompous house-porter, and shouted: “Now that’s something I can understand!”
-The porter looked at him with silent scorn. Moshkin laughed joyously, and said: “Clever chaps those anarchists!”
-“Be off with you!” exclaimed the porter angrily. “And see that you don’t overeat yourself.”
-Moshkin was about to leave him but stopped short in fright. There was a policeman quite near, and his white gloves stood out with startling sharpness. Moshkin thought in his sadness:
-“A bomb might come in handy here.”
-The porter spat angrily after him, and turned away.
-Moshkin walked on. At six o’clock he entered a restaurant of the middle rank. He chose a table by the window. He had some vodka, and followed it with anchovies. He ordered a seventy-five copeck dinner. He had a bottle of chablis on ice; after dinner a liqueur. He got slightly intoxicated. His head went round at the sound of music. He did not take his change. He left, reeling slightly, accompanied respectfully by a porter, into whose hand he stuck a twenty-copeck piece.
-He looked at his nickelled watch. It was just past seven. It was time to go. He had to make haste. They might hire another. He strode impetuously toward his destination.
+These others are only children trembling and weeping. They are afraid that your wicked men will kill them and that they will follow and kill our fathers and mothers. They are submissive unto you. Therefore, if you are not yet sated with murder, kill me only. I am not afraid of you; I hate you. I despise your sword and your unjust sway over our country. I do not wish to live on the earth which is trampled by the horses of your false troops. My hands are weak, and I am not yet tall enough to fight you or I would. So kill me whilst you have the chance.”
+The Centurion listened in astonishment, but answered:
+“No, cockatrice, not as you will but as I will. You shall die, but not you only.”
+And to the troops he said:
+“Kill them all. Don’t leave one of the serpent brood alive. The words of this bold boy will have fallen as seed in their hearts. Kill them all without mercy, big and little, babes also.”
+The soldiers fell upon them and cut them to bits with their merciless swords. The gloomy valley and the dusty road became tremblingly vocal with children’s shrieks. The misty horizon echoed painfully, and echoed again and was silent. The horses deflated their nostrils and smelt the smoking blood, and with their iron-shod hoofs they trod on the poor bodies.
+Then the warriors returned to the road laughing joyfully and cruelly. They hastened homeward to their camp conversing and rejoicing.
+But the road went on, still went on dusty as ever, ravaged by the fiery eyes of the Dragon. Afternoon turned to evening and the Dragon effaced himself in shadow, but there came no evening coolness. The wind, as if enchanted by silence and fear, lay asleep. The sultry Dragon sinking into darkness looked in the eyes of the Centurion and seemed to smile a calm and dreadful smile. The twilight was calm and sultry and shadowy; the beat of the horses’ feet was even and rhythmical and drowsy, and the Centurion felt sad at heart.
+So measured was the beat of the sounding hoofs, and so grey, so hopeless and unlifting was the column of dust in which they moved, that it seemed as if they were on an endless journey. The greyer became the night the more lonely and remote they seemed, and the empty clangour of their beating hoofs resounded in the far distance of the wilderness. A sense of dread came over him, a dread to which as to his tiredness he saw no term.
 
 ===Chinese===
 
-报上一条新闻叫莫什金大为震动：一个饥饿的狂徒，在博物馆里割破了一位名画家的一幅画。
-「这个，我懂！」
-莫什金顺着小径快步走，一路重复：「这个，我懂！」
-随后，他走在街上，望着高大堂皇的宅子，望着铺子里亮出来的财富，望着时髦人考究的衣着，望着疾驰的马车，望着这一切生活的华美和舒适——有钱人个个够得着，唯独他够不着——他望着，瞧着，妒着，那股毁灭的狂怒就越攥他攥得越紧。
-「这个，我懂！」
-他走到一个脑满肠肥、神气活现的看门人跟前，喊：「这个，我懂！」
-看门人默默地轻蔑看他。莫什金欢畅地笑，说：「无政府主义者都是聪明家伙！」
-「滚开！」看门人气冲冲地喊。「留神别撑着。」
-莫什金正要走，吓得猛地站住。近旁就站着一个警察，白手套扎眼得吓人。莫什金悲哀地想：
-「这儿要是有一颗炸弹就好了。」
-看门人朝他背后狠狠啐了一口，扭过脸去。
-莫什金接着走。六点钟，他进了一家中档馆子，挑了张靠窗的桌子。喝了伏特加，就着鏹鱼。点了一份七十五戈比的客饭。又要了一小瓶冰镇夏布利；饭后一杯利口酒。他微微醉了。音乐一响，脑袋直转。找的零钱也不要了。起身时脚下稍晃，由一个茶房恭恭敬敬送出来——他往人家手里塞了一枚二十戈比。
-他看看镀镍怀表。刚过七点。该走了。得赶紧。人家兴许另雇了人。他大步流星直奔目的地。
+这些不过是些又抖又哭的孩子。他们怕你的恶徒杀了他们，又去杀我们的爹娘。他们顺服你。所以，你要是还没杀够，就杀我一个。我不怕你；我恨你。我看不起你的剑，看不起你们对我们国土横行的不义。我不愿活在这片叫你们那支邪军的马蹄践踏的土地上。我的手还弱，个子还没长够同你交手的高，不然我早动手了。趁你有机会，杀我吧。」
+百夫长诧异地听完，答道：
+「不，小毒蛇，不由你，由我。你死，可不止你一个。」
+他对队伍说：
+「全杀了。蛇窝里一个活口不留。这大胆孩子的话，就是撒进他们心里的种。不分大小，一个不留地处死，吃奶的也杀。」
+士兵们扑上去，用无情的剑把他们剁成了碎块。阴沉的山谷和尘土的道路，叫孩子们的尖叫震得发颤。迷蒙的地平线痛苦地回响，回响又回响，静了。马匹张着鼻孔，嗅着冒热气的血，铁掌踏在可怜的尸身上。
+武士们欢畅而残忍地大笑着回到路上，催马回营，一路说笑着、欢庆着。
+路还在走，照旧尘土飞扬，叫火龙烧灼的眼睛糟蹋着。午后转向傍晚，火龙没入暗影，凉爽却没有来。风像叫寂静和恐惧施了法，睡着。沉入黑暗的闷热的火龙望着百夫长的眼睛，仿佛平静而可怕地微笑。暮色安静、闷热、幽暗；马蹄的节拍均匀、催眠；百夫长心里悲哀起来。
+蹄声这样地有板有眼，他们裹身的那柱尘烟这样灰暗、这样无望、沉也不起，仿佛他们在走一条无穷无尽的路。夜越灰，他们显得越孤零、越遥远，空落的蹄声在旷野深处回荡。一阵恐惧攫住了他——这恐惧同他的疲惫一样，望不到头。
 
 ===Original===
 
-He was hindered by: dug up pavements; superannuated, eternally somnolent cabbies, at street crossings; passersby, especially muzhiks and women; those who came toward him, without stepping aside at all, or who stepped aside more often to the left than to the right﻿—while those whom he had to overtake joggled along indifferently on the narrow way, and it was hard to tell at once on which side to pass them; beggars﻿—these clung to him; and the mechanical process of walking itself.
-How difficult to conquer space and time when one is in a hurry! Truly the earth drew him to itself and he purchased every step with violence and exhaustion. He felt pains in his legs. This increased his spite, and intensified the glimmer of hunger in his eyes.
-Moshkin thought:
-“I’d like to chuck it all to the devil! To all the devils!”
-At last he got there.
-Here was the Row, and here was House No. 78. It was a four-storey house, in a state of neglect; the two approaches had a gloomy look, the gates in the middle stood wide agape. He looked at the plates at the approaches; the first numbers were here, and there was no No. 57. No one was in sight. There was a white button at the gates; and on the brass plate, below, buried under dirt, was the word “porter.”
-He pressed the button and entered the gate to look for the directory of the tenants. Before he had got that far he was met by the porter, a man of insinuating appearance, with a black beard.
-“Where is apartment No. 57?”
-Moshkin asked the question in a careless manner, borrowed from the district official who had caused him to lose his place. He also knew from experience that one must address porters just like this, and not like that. Wandering in strange gates and on strange staircases gives one a certain polish.
-The porter asked somewhat suspiciously: “Who do you want?”
-Moshkin drawled out his words with artless carelessness: “I don’t exactly know. I’ve come in answer to an announcement. I’ve received a letter, but the name is not signed. Only the address is given. Who lives at No. 57?”
-“Madame Engelhardova,” said the porter.
-“Engelhardt?” asked Moshkin.
-The porter repeated: “Engelhardova.”
-Moshkin smiled. “And what’s her Russian name?”
-“Elena Petrovna,” the porter answered.
-“Is she a bad-tempered hag?” asked Moshkin for some reason or other.
-“No-o, she’s a young lady. Quite stylish. Turn to the right of the gate.”
+He seemed to hear the sounds of wailing somewhere afar.
+The earth trembled and murmured under the beat of the horses’ hoofs.
+Someone was running towards them.
+A dim voice, a voice like that of the boy began to cry.
+The Centurion looked round on his soldiers. The shadow of night lay on their bowed faces, distorted with dust, sunken with tiredness, and a look of confused terror hung on their countenances.
+The parched lips of Lucillus whispered nervously, “Oh that the camp were in sight.”
+“What is it, Lucillus?” asked the Centurion looking fixedly into the tired face of the young soldier.
+And Lucillus whispered in reply:
+“I am in dread.”
+And then, blushing to have confessed to fear, he added in a louder voice:
+“It’s terribly hot.”
+And then relapsing into a whisper, he shuddered and went on.
+“That accursed boy is on my conscience, his face pursues me. He was in league with sorcerers, and though we cut him down we could not lay him, he was enchanted﻿ ﻿…”
+The Centurion scanned the dark landscape. There was not a soul to be seen, near or far.
+“Have you lost the amulet you received from the old priest at Carthage? I remember it was said that he who wore that amulet was immune from the spells of night enchantments,” said the Centurion.
+“I am wearing it now,” said the young man. “But it is burning into my chest. There are earth-fiends after us; I hear the murmur of the earth disgorging the hurrying fiends.”
+“Oh, you make a mistake,” said the Centurion, seeking to reassure him by reasonable words. “The earth fiends are mightily beholden unto us for giving them a rich feast today. In any case, fear should find no place in the heart of a valiant soldier, not even the fear engendered by the moaning of sprites in the night in the wilderness.”
+“Oh, I fear, I fear,” cried Lucillus. “I hear the voice of that strange child following us.”
+Then suddenly in the sultry silence of the night a moaning and maledictory voice broke forth:
+“Curses﻿ ﻿… curses upon the heads of the murderers.”
+The soldiers shuddered, spurred their horses and clattered along more quickly. But the voice of an unseen spirit pursued them and cried out all about them, now in front of them, now behind, now at one side, now another, sharply, distinctly:
+“Murderers! Slayers of innocent babes! Merciless soldiers; ye yourselves shall not receive mercy!”
 
 ===Chinese===
 
-碍他事的：翻开的人行道；街口上那些老掉了牙、永远打盹的车夫；行人，尤其是乡下汉和女人们；迎面来的，一点不让路，或者多半朝左让而不是朝右——他要超过去的，又在窄道上木然摇晃，一时说不清该从哪边绕；乞丐——死缠着他；还有走路这套机械活儿本身。
-人一急，征服空间和时间有多难！真真地是大地拖着他，他每一步都是用暴力和衰竭买来的。他腿疼起来。这更添了他的怨毒，把他眼里饥饿的微光烧得更尖。
-莫什金想：
-「我真想把这一切统统扔给魔鬼！扔给所有的魔鬼！」
-他总算到了。
-这就是那一排，这就是78号。一座四层楼，年久失修；两边门洞阴沉沉的，中间的大门敞得老大。他看门洞里的名牌：这边是一号的门牌，没有57号。一个人影也没有。大门上有一个白色按钮；底下铜牌上的字埋在污垢里：「门房」。
-他按了铃，进大门找住户的名录。还没走到跟前，看门人迎上来，一脸谄笑的模样，黑胡子。
-「57寓在哪儿？」
-莫什金问得漫不经心——这做派是从害他丢位子的那位县官那儿借来的。他凭经验也知道，对看门人就得这样问，不能那样问。在陌生的大门和陌生的楼梯间里转悠，是能磨出一点派头的。
-看门人带点疑心：「您找谁？」
-莫什金拖着腔，装出没心没肺的懒散：「说不准。我是应启事来的。接到一封信，没署名，只有地址。57寓住的是谁？」
-「恩格尔哈多娃太太，」看门人说。
-「恩格尔哈特？」莫什金问。
-看门人重复：「恩格尔哈多娃。」
-莫什金一笑。「她俄文名叫什么？」
-「叶莲娜·彼得罗夫娜，」看门人答。
-「是个脾气坏的老妖婆？」莫什金不知怎么问了这么一句。
-「不——是位小姐。挺时髦。大门往右。」
+他仿佛听见远处什么地方有哭声。
+大地在马蹄的敲打下颤抖、喃喃。
+有人朝他们跑来。
+一个模糊的声音，一个像那男孩的声音，哭喊起来。
+百夫长环视他的士兵。夜的暗影落在他们低垂的脸上——尘垢歪斜、疲惫塌陷的脸上；一片惶惑的恐怖挂在他们的眉眼间。
+卢基卢斯焦裂的嘴唇紧张地悄声说：「唉，营地要是看得见就好了。」
+「怎么了，卢基卢斯？」百夫长问，死死盯着年轻士兵疲惫的脸。
+卢基卢斯悄声答：
+「我害怕。」
+随即他红了脸——招认了害怕——又放大声音添一句：
+「热得厉害。」
+随后又落回悄声，哆嗦着说下去：
+「那个该死的孩子压在我良心上，他的脸追着我不放。他同巫师串通一气，我们砍了他，也镇不住他，他着了魔……」
+百夫长扫视黑沉沉的四野。远远近近，一个人影也没有。
+「你从迦太基老祭司手里得的那件护符，丢了？我记得人说过，戴那护符的，夜里妖法的咒全不灵，」百夫长说。
+「我戴着呢，」年轻人说。「可它烧进我的胸口。地里的魔鬼追着我们；我听得见大地往外涌魔鬼的咕哝声。」
+「嘨，你想岔了，」百夫长说，想拿道理宽他的心。「地里的魔鬼令儿个受了我们一顿丰盛宴请，正感激不尽呢。再说，勇敢的军人心头不该有怕，哪怕旷野夜里精灵呜咽勾出来的怕，也不该有。」
+「啊，我怕，我怕，」卢基卢斯喊。「我听见那怪孩子的声音跟着我们。」
+忽然，在夜闷热的寂静里，一个呜咽的、咒诅的声音炸开了：
+「咒诅……咒诅落在杀人凶手的头上。」
+士兵们一哆嗦，催马加快了嘚嘚的蹄声。可那看不见的精灵的声音追着他们，在他们四面八方叫喊——忽而在前，忽而在后，忽而在这边，忽而在那边，又尖又清楚：
+「杀人凶手！杀害无辜孩童的凶手！残忍的兵；你们自己也休得怜悯！」
 
 ===Original===
 
-“Only the first numbers are given there,” said Moshkin.
-The porter said: “No, you’ll also find 57 there. At the very bottom.”
-Moshkin asked: “What does she do? Does she run a business of some sort? A school? Or a journal?”
-No. Madame Engelhardova had neither a school, nor a journal.
-“She lives on her capital,” explained the porter.
-Madame Engelhardova’s maid, who looked like a village girl, led him into the drawing-room, to the right of the dark anteroom, and asked him to wait.
-He waited. It was tedious and annoying. He began to examine the contents of the elaborately furnished room. There were armchairs, tables, stools, folding screens, fire-screens, bookshelves, and small columns upon which rested busts, lamps, and artistic gewgaws; there were mirrors, lithographs, and clocks on the walls; while the windows were decorated with hangings and flowers. All these made the room crowded, oppressive and dark. Moshkin paced through this depression over the rugs. He looked at the pictures and the statues with hate.
-“I’d like to chuck all this to the devil! To all the devils!”
-But when the mistress of the house walked in suddenly he lowered his eyes, and hid his glimmer of hunger.
-She was young, pink, and tall and quite good-looking. She walked quickly and with decision, like the mistress of a village house, and swung, not altogether gracefully, her strong, handsome white arms bared from above the elbows.
-She came to him and held out her hand, a little high﻿—to be pressed, or to be kissed, as he chose. He kissed it. There was spite in his kiss. He did it with a quick, resounding smack, and one of his teeth scratched her skin slightly, so that she winced. But she said nothing. She walked toward the divan, got behind the table and sat down. She showed him an armchair.
-When he had seated himself, she asked him: “Was that your announcement in yesterday’s paper?”
-He said: “Mine.”
-He reconsidered, and said more politely: “Yes, mine.”
-He felt vexed, and he thought to himself: “I’d like to send her to the devil!”
-She went on talking. She asked him what he could do, where he had studied, where he had worked. She approached the subject very cautiously, as though afraid to say too much before the proper time.
-He gathered that she wished to publish a journal﻿—she had not yet decided what sort. Some sort. A small one. She was negotiating for the purchase of a property.
+The soldiers took fright and spurred their steeds and hastened. But the old Centurion was angry and scolded them, crying:
+“For shame! Of whom are you afraid. Are soldiers of the mighty and godlike Emperor afraid of shadows. From whom do you flee? From a boy whom you killed, from a dead body raised to life by unclean charms! Pull yourselves together, men, and remember that the Roman arms triumph not only over our enemies, but over the enchantments of the enemy also.”
+The soldiers took shame. At the bidding of the Centurion they came to a halt. They were still and listened to the noises of the night. Someone was distinctly on their tracks following after them, waiting and denouncing. No shape was seen in the darkness or upon the vague shadowiness of the landscape, but a small intense voice of a child cried out incessantly.
+“Let us find out who it is,” said one soldier, and the troop spurred their horses across the waste in the direction of the sound. And when they had lost sight of the road they came suddenly upon a strange child running on the heath, his garments torn, his dark hair dabbled in blood. And the child streaming blood as he ran, moaned and shouted and threatened with a maledictory hand.
+With wild rage the soldiers drew their swords and dashed at the boy and slew him again, hacking him into a hundred bits and trampling the flesh under their horses’ feet. And before they resumed their journey they scattered the remains of the dead child’s body and flung portions north, south, east, and west.
+Then they wiped their swords in the grass, got into their saddles, and hastened once more onward on the long roundabout homeward road. But hardly had they resumed their journey than the moody silence that was between them and around them was broken by a sharp exclamation: “Murderers!” and once more they were assailed by a running accompaniment of curses and denunciation from an unseen child.
+They turned their horses in terror and rage, and sought the spirit out again, and away in the darkness once more they saw the strange boy running with torn garments and black hair dabbled in blood, with blood streaming from his hands. And once more they set upon him and cut him down, and stamped upon the body and scattered the severed limbs and galloped away.
+But again and again the wailing child came after them.
 
 ===Chinese===
 
-「那边只标着一号的门牌，」莫什金说。
-看门人说：「不，57也在那儿。在顶底下。」
-莫什金问：「她是干什么的？做什么买卖？办学堂？还是办杂志？」
-都不是。恩格尔哈多娃太太既不办学堂，也不办杂志。
-「她靠产业过活，」看门人解释。
-恩格尔哈多娃太太的女仆——模样像个村姑——把他领进客厅，在黑黢黢的前厅右边，请他稍候。
-他等着。又腻又烦。他开始打量这间布置得满满当当的屋子。扶手椅、桌子、凳子、折屏、火屏、书架，还有一根根小柱，柱上顶着胸像、灯和艺术小摆设；墙上有镜子、石印画和钟；窗上挂着帷幔、摆着花。这一切把屋子挤得又满、又闷、又暗。莫什金踏着地毯在这份压抑里踱步，又恨又气地看那些画和雕像。
-「我真想把这一切统统扔给魔鬼！扔给所有的魔鬼！」
-可女主人突然走进来时，他垂下了眼睛，藏起他饥饿的微光。
-她年轻、粉嫩、高挑，相当好看。走得又快又果断，像农庄的女主人，两条从肘上裸露出来的、结实好看的白胳膊摆动着，摆得不算怎样优雅。
-她走到他跟前，把手伸过来，伸得略高——随他握，还是随他吻。他吻了。吻里带着恨。他咂得又快又响，一颗牙齿轻轻刮着她的皮肤，刮得她一缩。可她什么也没说。她朝长榻走去，绕到桌子后面坐下，指给他一把扶手椅。
-他坐下了，她问：「昨天报上的启事，是您登的吗？」
-他说：「是我。」
-随即改口，客气一点：「是，是我登的。」
-他心里冒火，暗想：「我真想把她打发去见魔鬼！」
-她接着谈。问他能做什么，在哪儿念的书，在哪儿做过事。她把话题凑得极小心，像是怕时候不到就说漏了。
-他听明白了，她想办一份杂志——还没定什么样的一份。总之是一份。小小的一份。她正谈着买一宗产业。
+士兵们胆寒了，催着坐骑疾奔。可老百夫长动了怒，斥骂他们：
+「不害臊！你们怕什么？威武神圣皇帝的军人，怕影子？你们逃谁？逃一个你们杀掉的男孩，一具叫邪法还了魂的死尸！振作起来，弟兄们，记住：罗马的武功，不但胜过敌人，也胜过敌人的妖法。」
+士兵们臊了。百夫长一声令下，队伍勒住了。他们静下来，听夜里的动静。分明有什么东西缀在后面，跟着，等着，咒骂。黑暗里、朦胧的旷野上，什么形也看不见，只有一个尖细的、急切的孩子声音，叫个不住。
+「看看是谁，」一个士兵说。全队催马离开大路，朝声音的方向穿过荒原。走丢了路，他们猛地撞见一个怪孩子，在荒野上跑着，衣裳撕烂了，黑头发凝着血。那孩子一边跑一边淌血，呜咽着、喊叫着，扬着咒诅的手。
+士兵们狂怒地拔剑，扑向那男孩，再杀了他一遍，把他剁成百块，马蹄把肉踏进土里。重新上路之前，他们又把死孩子的残骸扬了，东南西北各抛了几块。
+随后他们在草上擦净剑，上鞍，又赶那漫长的绕远的归程。可上路没有多久，笼罩着他们、围绕他们的阴郁的寂静，又被一声尖利的叫喊划破：「杀人凶手！」——看不见的孩子又一路咒骂着、数落着，缠上了他们。
+他们又惊又怒地拨转马头，再去寻那精灵；黑暗里远处，又看见那怪孩子在跑，衣裳撕烂，黑发凝血，手上淌着血。他们又一次扑上去砍倒他，踏上那身子，剁散肢体，纵马跑了。
+可那哭嚎的孩子，一遍又一遍地追上来。
 
 ===Original===
 
-Of the nature of the journal she said nothing.
-She needed someone for the office. As he had said in his announcement that he was a pedagogue she thought that he had taught in one of the higher schools.
-In any case, she wanted someone to keep the books in the office, to receive subscriptions, to carry on the editorial and the office correspondence, to receive money by post, to put the journals in wrappers, to send them to the post, to read proofs, and something else﻿ ﻿… and still something else.﻿ ﻿…
-The young woman spoke for half an hour. She recounted the various duties in an unintelligent way.
-“You need several people for all these tasks,” said Moshkin sharply.
-The young woman grew red with vexation. She made a wry face as she remarked eagerly: “The journal will be a small one, of a special nature. If I hired several people for such a small undertaking they would have nothing to do.”
-He smiled, and observed: “Well, anyhow there’ll be no chance for boredom. How many hours a day will you want me to work?”
-“Well, let us say from nine in the morning until seven in the evening. Sometimes, when the work is in a hurry you might remain a little longer, or you might come in on a holiday﻿—I believe you are free?”
-“How much do you think of paying?”
-“Would eighteen roubles a month be enough for you?”
-He reflected a while, then he laughed.
-“Too little.”
-“I can’t afford more than twenty-two.”
-“Very well.”
-He rose suddenly in his rage, thrust his hand into his pocket, drew out the latchkey to his house, and said quietly but resolutely: “Hands up!”
-“Oh!” exclaimed the young woman, and she quickly raised her arms.
-She was sitting on the divan. She was pale and trembling.
-They formed a contrast﻿—she large and strong; and he small and meagre.
-The sleeves of her dress fell to her shoulders, and the two bare white arms, stretching upward, seemed like the plump legs of a woman acrobat practising at home. She was evidently strong enough to hold up her arms for a long time. But her frightened face betrayed the deep terror of her ordeal.
-Moshkin, enjoying her plight, uttered slowly and sternly: “Move, if you dare! Or give a single whisper!”
-He approached a picture.
-“How much does this cost?”
-“Two hundred and twenty, without the frame,” said the young woman in a trembling voice.
-He searched in his pocket and found a penknife.
+And in the rage of murder that had no end and of wails and denunciations that never ceased the troop missed the way to the Camp and went round and round the wild district where the children had been slain by them. The grandeur of night spread over the valley and the stars glimmered, sinless, innocent, remote.
+The soldiers followed on their own tracks, and the cries of the boy on the heath were heavy on their souls. Round and round they wandered and killed in fury and yet could not kill.
+At last, just before sunrise, with madness at their heels the troop galloped on to the shore of the sea. And the waves boiled under the frenzied onrush of the horses.
+So perished all the horsemen and with them the Centurion Marcellus.
+And to the far silent spot where by the roadway lay the bodies of the boy Lin and the other children, bloodstained, unburied, wolves came creeping stealthily, fearfully, and they sated themselves with the innocent and sweet bodies of the children.
 
 ===Chinese===
 
-杂志的性质，她一字不提。
-她的办事房里要一个人。因为他启事里自称教育工作者，她当他是在高等学堂教过书的。
-不管怎样，她要的是一个人，在办事房记账、收订户、经办编辑部和办事房的通信、收取邮汇的款子、给杂志套封皮、寄邮、看校样，还有些别的……还有别的……
-年轻女人讲了半个钟头，把各样职守讲得毫无条理。
-「这些活儿得用好几个人，」莫什金尖利地说。
-年轻女人臊红了脸，做了个苦脸，急急地说：「杂志是小小的，性质特殊。这么小的一摊事雇好几个人，他们就没活干了。」
-他一笑，说：「嗯，反正闲是闲不着的。一天要我干几个钟头？」
-「嗯，就算早九点到晚七点吧。有时候活儿催得紧，就多留一会儿，或者节日里也来一趟——您节日有空吧？」
-「您打算出多少钱？」
-「十八卢布一个月，您看行吗？」
-他想了一阵，笑了。
-「太少。」
-「二十二，我出不起更多了。」
-「好吧。」
-他忽然带着一身怒气站起来，手伸进衣袋，掏出他家门上的钥匙，又轻又狠地说：「举起手来！」
-「啊！」年轻女人喊了一声，很快举起了双臂。
-她坐在长榻上，脸白了，抖着。
-两人成了个对照——她高大结实；他瘦小干瘪。
-她的衣袖褪到肩头，两条裸露的白胳膊朝上伸着，像杂技女演员在家练功的两条丰腴的腿。她分明有那力气，能把手臂举上很久。可那张吓坏了的脸，泄出了这场磨难的深深恐怖。
-莫什金欣赏着她的窘态，又慢又狠地说：「敢动一动！敢出一点声！」
-他走到一幅画跟前。
-「这值多少钱？」
-「连框二百二，」年轻女人声音发颤。
-他在衣袋里摸出一把铅笔刀。
-
-===Original===
-
-He cut the picture from top to bottom, and from right to left.
-“Oh!” the young woman cried out.
-He approached a small marble head.
-“What does this cost?”
-“Three hundred.”
-He used his latchkey, and struck off the ear and the nose, and he mutilated the cheeks. The young woman sighed quietly; and it was pleasant to hear her quiet sighing.
-He cut up a few more pictures, and the armchair coverings, and broke a few of the gewgaws.
-He then approached the young woman, and exclaimed: “Get under the divan!”
-She obeyed.
-“Lie there quietly, until someone comes. Or else I’ll throw a bomb.”
-He left. He met no one, either in the anteroom, or on the stairs.
-The same house-porter stood at the gates. Moshkin went up to him and said: “What a strange young lady you have in your house.”
-“Why?”
-“She doesn’t know how to behave. She loves a brawl. You had better go to her.”
-“No use my going as long as I’m not called.”
-“Just as you please.”
-He left. The glimmer of hunger grew fainter in his eyes.
-Moshkin continued to walk the streets. His mind realized in a slow, dull way the drawing-room scene, the mutilated pictures, and the young woman under the divan.
-The dull waters of the canal lured him. The receding light of the setting sun made their surface beautiful and sad, like the music of a mad composer. How rough the stone slabs were on the canal’s banks, and how dusty the stones of the pavements, and what stupid and dirty children ran to meet him! Everything seemed shut against him and everything seemed hostile to him.
-The green, golden waters of the canal lured him, and the glimmer of hunger in his eyes went out forever.
-What a noise the swift splash of water made, as, ring after ring, the dead black rings spread out and out, and cut the green golden waters of the canal.
-
-===Chinese===
-
-他把那幅画从上到下、从右到左割破了。
-「哦！」年轻女人叫出声。
-他走到一座大理石头像跟前。
-「这值多少？」
-「三百。」
-他抡起门钥匙，敲掉了耳朵和鼻子，又毁了双颊。年轻女人轻轻叹息；听她轻轻的叹息，是愉快的。
-他又割了几幅画，割了扶手椅的椅面，砸了几件小摆设。
-随后他走到年轻女人跟前，喊：「钻到长榻底下去！」
-她照办了。
-「趴着别动，等有人来。不然我扔炸弹。」
-他走了。前厅里、楼梯上，一个人也没碰见。
-大门边还是那个看门人。莫什金走上去说：「你们宅里这位小姐好生奇怪。」
-「怎么？」
-「她不懂规矩。爱撒泼。你最好去看看她。」
-「没人叫，我去干什么。」
-「随你的便。」
-他走了。他眼里饥饿的微光淡下去了。
-莫什金继续在街上走。他的头脑迟钝而麻木地回放着客厅里的一幕、割破的画、长榻底下的年轻女人。
-运河那暗沉沉的水引诱着他。落日退去的光把水面照得又美又愁，像一位疯作曲家的音乐。运河岸上的石板多硌脚，人行道的石头多积尘，迎面跑来的孩子多蠢多脏！样样都对他关着门，样样都同他作对。
-运河碧金色的水引诱着他，他眼里饥饿的微光，永远地熄了。
-水花溅起的声音多大——一圈套一圈，黑黑的死亡之环扩散开去、扩散开去，割开运河碧金色的水。
-
-## The Golden Post / 金柱子
-===Original===
-
-Bobby was angry with his papa and said to his nurse:
-“As soon as I grow up I’ll get to be a general, and I’ll come to papa’s house with a cannon and take him prisoner and tie him up to a post.”
-Papa, overhearing, cried out:
-“Ah, you bad boy! Tie papa to a post, would you? That would hurt papa badly.”
-Bobby took fright, and said hesitatingly:
-“But, papa, you know it would be a golden post, with a bit of writing on it﻿—‘For Bravery.’ ”
-
-===Chinese===
-
-博比生爸爸的气，对保姆说：
-「等我长大了，我要当将军，带着大炮上爸爸家，把他俘虏了，拴在柱子上。」
-爸爸听见了，喊道：
-「啊，你这个坏孩子！要把爸爸拴在柱子上？那爸爸可疼坏了。」
-博比吓了一跳，吞吞吐吐地说：
-「可是爸爸，您知道那是根金柱子呀，上头还刻着字呢——『因骁勇授予』。」
+在无休无止的杀戮的狂怒里，在不停歇的哭嚎和咒诅里，队伍迷失了回营的路，在他们屠杀孩子们的荒僻地方转了一圈又一圈。夜的庄严铺满山谷，星星闪烁，无罪、无辜、遥远。
+士兵们循着自己的蹄印走，荒野上男孩的哭喊压着他们的魂灵。他们转着圈地流浪，狂怒地杀，却怎么也杀不死。
+末了，日出之前，疯狂钉着他们的脚跟，全队冲上了海岸。波涛在疯马的狂冲之下沸腾了。
+骑兵全军覆没，百夫长马尔库斯同他们一道。
+在路边躺着男孩林和其余孩子的尸首的那个僻远安静的地方，血污的、无人掩埋的尸首旁，狼蹑手蹑脚、提心吊胆地来了，把孩子们无辜香甜的身子吃了个饱。
 
 ## The Herald of the Beast / 兽的前驱
 ===Original===
@@ -6675,581 +8746,567 @@ An awful pain shattered his body. And looking at him with gleaming bloody-eyes t
 
 一阵剧痛碎了他的身子。那兽目光血亮地盯着他，伏在古罗夫身上，牙齿磨着他的骨头，吞吃他那颗还在跳动的心。
 
-## The Hoop / 铁环
+## On the Other Side of the River Mairure / 迈鲁雷河彼岸
 ===Original===
 
 
 
 ===Chinese===
 
-铁环
-
-### I / 一
-===Original===
-
-A woman was taking her morning stroll in a lonely suburban street; a boy of four was with her. She was young and smart and she was smiling brightly; she was casting affectionate glances at her son, whose red cheeks beamed with happiness. The boy was bowling a hoop; a large, new, bright yellow hoop. He ran after his hoop awkwardly, laughed uproariously with joy, thrust forward his plump little legs, bare at the knee, and flourished his stick. He needn’t have raised his stick so high above his head﻿—but what of that?
-What happiness! He had never had a hoop before; how briskly it made him run!
-And nothing of this had existed for him before; everything was new to him﻿—the streets in early morning, the merry sun, and the distant din of the city. Everything was new to the boy﻿—and joyous and pure.
-
-===Chinese===
-
-一个女人在郊外一条僻静的街上晨游；身边跟着个四岁的男孩。她年轻、时髦，笑得明亮；恩爱地瞟着儿子，儿子红扑扑的脸上放光，全是幸福。男孩在滚铁环；一只又大又新的、鲜黄的铁环。他笨拙地追着铁环跑，欢畅地大笑，胖乎乎的小腿——膝盖以下是光着的——朝前蹬，小棍子挥得老高。小棍原本用不着举过头顶——可那又算什么！
-多幸福啊！他从来没有过铁环；它叫他跑得多欢！
-这一切，从前都不曾为他存在过；样样都是新的——清早的街，快活的太阳，远处城市的喧嚣。样样都是新的——又欢喜，又干净。
-
-### II / 二
-===Original===
-
-A shabbily dressed old man, with coarse hands stood at the street crossing. He pressed close to the wall to let the woman and the boy pass. The old man looked at the boy with dull eyes and smiled stupidly. Confused, sluggish thoughts struggled within his almost bald head.
-“A little gentleman!” said he to himself. “Quite a small fellow. And simply bursting with joy. Just look at him cutting his paces!”
-He could not quite understand it. Somehow it seemed strange to him.
-Here was a child﻿—a thing to be pulled about by the hair! Play is mischief. Children, as everyone knows, are mischief-makers.
-And there was the mother﻿—she uttered no reproach, she made no fuss, she did not scold. She was smart and bright. It was quite easy to see that they were used to warmth and comfort.
-On the other hand, when he, the old man, was a boy he lived a dog’s life! There was nothing particularly rosy in his life even now; though, to be sure, he was no longer thrashed and he had plenty to eat. He recalled his younger days﻿—their hunger, their cold, their drubbings. He had never had fun with a hoop, or other playthings of well-to-do folks. Thus passed all his life﻿—in poverty, in care, in misery. And he could recall nothing﻿—not a single joy.
-He smiled with his toothless mouth at the boy, and he envied him. He reflected:
-“What a silly sport!”
-But envy tormented him.
-He went to work﻿—to the factory where he had worked from childhood, where he had grown old. And all day he thought of the boy.
-It was a fixed, deep-rooted thought. He simply could not get the boy out of his mind. He saw him running, laughing, stamping his feet, bowling the hoop. What plump little legs he had, bared at the knee!﻿ ﻿…
-All day long, amid the din of the factory wheels, the boy with the hoop appeared to him. And at night he saw the boy in a dream.
-
-===Chinese===
-
-一个衣衫槛褛的老人，一双手粗粗拉拉，站在街口上。他紧贴着墙，让女人和男孩过去。老人用迟钝的眼睛看男孩，傻傻地笑。他那几乎光秃的脑袋里，迟缓粘滞的念头挣扎着。
-「一位小少爷！」他自言自语。「小小的一点儿个儿。简直叫欢喜涨破了。瞧他迈那步子！」
-他有点明白不过来。不知怎么，他觉得怪。
-这是一个孩子——一个该揪着头发拽的东西！玩耍就是淘气。孩子嘛，谁不知道，都是捣蛋鬼。
-可那位母亲呢——不骂一句，不咋呼一声，不训一句。她又俊又亮。一看就知道，他们是过惯了温暖舒服日子的。
-反过来呢，他，这老头儿，小时候过的是狗日子！如今的日子也说不上多红——不过说真的，倒是不挨打了，也有得吃了。他想起自己年轻的时候——饿，冷，挨揍。他从没拿铁环玩过，也没摸过有钱人家孩子的别的玩意儿。他这一辈子就这么过去了——穷，操劳，苦。他什么都想不起来——一件快活事也没有。
-他瘪着没牙的嘴朝男孩笑，眼馋他。他想：
-「多傻的玩意儿！」
-可眼馋煎熬着他。
-他上工去了——那家工厂，他从小做工、做到老的地方。一整天，他想的都是那男孩。
-那是一个钉死了的、扎了根的念头。他就是把那男孩从脑子里撵不出去。他看见他跑，笑，跺脚，滚铁环。他那小腿多胖啊，膝盖以下是光的！……
-一整天，工厂轮子的轰响里，那个滚铁环的男孩都在他眼前。夜里，他又在梦里看见那男孩。
-
-### III / 三
-===Original===
-
-Next morning his reveries again pursued the old man.
-The machines were clattering, the labour was monotonous, automatic. The hands were busy at their accustomed tasks; the toothless mouth was smiling at a diverting fancy. The air was thick with dust, and under the high ceiling strap after strap, with hissing sound, glided quickly from wheel to wheel, endless in number. The far corners were invisible for the dense escaping vapours. Men emerged here and there like phantoms, and the human voice was not heard for the incessant din of the machines.
-The old man’s fancy was at work﻿—he had become a little boy for the moment, his mother was a gentlewoman, and he had his hoop and his little stick; he was playing, driving the hoop with the little stick. He wore a white costume, his little legs were plump, bare at the knee.﻿ ﻿…
-The days passed; the work went on, the fancy persisted.
-
-===Chinese===
-
-第二天早上，老人的梦还在追着他。
-机器哐当哐当地响，活儿单调、机械。手照旧忙着惯常的活计；没牙的嘴朝一个逗趣的遐想笑着。空气里粉尘稠浓；高高的天花板底下，皮带一条接一条，嘶嘶地叫着，飞快地从一个轮子滑向另一个轮子，数也数不清。远处的角落叫腾腾的雾气吞得看不见。人影东一个西一个地现出来，像幽灵；机器不停的轰响里，人声一点也听不见。
-老人的遐想在忙——这一刻他变回了一个小男孩，他的母亲是位太太，他有他的铁环、他的小棍；他玩着，拿小棍赶铁环。他穿一身白衣裳，小腿胖胖的，膝盖以下是光的。……
-日子过去；活儿照旧，遐想不散。
-
-### IV / 四
-===Original===
-
-The old man was returning from work one evening when he saw the hoop of an old barrel lying in the street. It was a rough, dirty object. The old man trembled with happiness, and tears appeared in his dull eyes. A sudden, almost irresistible desire took possession of him.
-He glanced cautiously around him; then he bent down, picked up the hoop with trembling hands, and smiling shamefacedly, carried it home with him.
-No one noticed him, no one questioned him. Whose concern was it? A ragged old man was carrying an old, battered, useless hoop﻿—who cared?
-He carried it stealthily, afraid of ridicule. Why he picked it up and why he carried it, he himself could not tell. Still, it was like the boy’s hoop, and this was enough. There was no harm in it lying about.
-He could look at it; he could touch it. It would stimulate his reveries; the whistle and turmoil of the factory would grow fainter, the escaping vapours less dense.﻿ ﻿…
-For several days the hoop lay under the bed in the old man’s poor, cramped quarters. Sometimes he would take it from its place and look at it; the dirty, grey hoop soothed the old man, and the sight of it quickened his persistent thoughts about the happy little boy.
-
-===Chinese===
-
-一天傍晚，老人下工回来，看见街上躺着一只旧桶箍。一件又粗又脏的东西。老人欢喜得发抖，迟钝的眼睛里涌上了泪。一阵突发的、几乎按不住的欲望抓住了他。
-他小心地四下一望；随后弯下腰，哆哆嗦嗦的双手拾起桶箍，臊眉臊眼地笑着，抱回家去。
-谁也没看见他，谁也没问他。碍着谁了呢？一个破衣烂衫的老头子，抱着一只旧旧的、瘪瘪的、没用的桶箍——谁在乎呢？
-他偷偷地抱着，怕人笑话。他为什么拾它、为什么抱它，自己也说不上来。可它像那男孩的铁环，这就够了。搁着，又不碍事。
-他可以看它；可以摸它。它能喂他的遐想；工厂的哨音和轰响会远一些，腾腾的雾气会稀一些。……
-有几天，桶箍就躺在老人那间又穷又窄的屋子里的床底下。有时他把它从那里拿出来看看；那只脏兮兮的灰桶箍安抚着老人，一看见它，他心里那关于幸福的男孩的念头就又活起来。
-
-### V / 五
-===Original===
-
-It was a clear, warm morning, and the birds were chirping away in the consumptive urban trees somewhat more cheerfully than usual. The old man rose early, took his hoop, and walked a little distance out of town.
-He coughed as he made his way among the old trees and the thorny bushes in the woods. The trees, covered with their dry, blackish, bursting bark, seemed to him incomprehensibly and sternly silent. The odours were strange, the insects astonishing, the ferns of gigantic growth. There was neither dust nor din here, and the gentle, exquisite morning mist lay behind the trees. The old feet glided over the dry leaves and stumbled across the old gnarled roots.
-The old man broke off a dry limb and hung his hoop upon it.
-He came upon an opening, full of daylight and of calm. The dewdrops, countless and opalescent, gleamed upon the green blades of newly mown grass.
-Suddenly the old man let the hoop slide off the stick. He struck with the stick, and sent the hoop rolling across the green lawn. The old man laughed, brightened at once, and pursued the hoop like that little boy. He kicked up his feet and drove the hoop with his stick, which he flourished high over his head, just as that little boy did.
-It seemed to him that he was small, beloved, and happy. It seemed to him that he was being looked after by his mother, who was following close behind and smiling. Like a child on his first outing, he felt refreshed on the bright grass, and on the still mosses.
-His goat-like, dust-grey beard, that harmonized with his sallow face, trembled, while his cough mingled with his laughter, and raucous sounds came from his toothless mouth.
-
-===Chinese===
-
-一个晴暖的早晨，城里的疹病树上，鸟儿叫得比平日欢了些。老人起个早，带上桶箍，出城走了一小段路。
-他在林子里的老树和多刺的灌木间走着，一路咳嗽。那些树，披着干黑迸裂的树皮，在他眼里显出一种难解的、严厉的沉默。气味陌生，虫子惊人，蕨长得高得出奇。这儿没有尘土也没有轰响，轻柔精美的晨雾卧在树后。一双老脚在干叶子上滑，绊过一根根虬结的老根。
-老人折下一根干枝，把桶箍挑在上头。
-他走到一片空地上，满是天光和安宁。新割的草的绿叶上，无数露珠闪着蛋白石的光。
-忽然，老人让桶箍从枝上滑落。他一枝子抽上去，桶箍滚过绿草坪。老人笑了，一下子亮堂了，像那个小男孩一样追起桶箍来。他踢着脚，拿枝子赶桶箍，把枝子高举过头顶挥舞，正像那个小男孩那样。
-他觉得他自己小小的、被人疼着、幸福着。他觉得母亲在照看他，紧跟着他，微笑着。像头一回出门的孩子，他觉得亮绿的草上、静静的苔上，浑身清爽。
-他那一把山羊似的、尘灰色的胡子——同他蜡黄的脸正相配——颤着；咳嗽混进笑声里，没牙的嘴里发出哑哑的声音。
-
-### VI / 六
-===Original===
-
-And the old man grew to love his morning hour in the woods with the hoop.
-He sometimes thought he might be discovered, and ridiculed﻿—and this aroused him to a keen sense of shame. This shame resembled fear; he would grow numb, and his knees would give way under him. He would look round him with fright and timidity.
-But no﻿—there was no one to be seen, or to be heard.﻿ ﻿…
-And having diverted himself to his heart’s content he would return to the city, smiling gently and joyously.
-
-===Chinese===
-
-老人渐渐爱上了他这拿着桶箍在林子里过的早晨时辰。
-他有时想，万一叫人撞见，遭人笑话——这就勾起他一阵锐利的羞耻。这羞耻像恐惧；他会僵住，膝盖发软。他会又惊又怯地四下张望。
-可是不——一个人影也没有，一点声息也没有。……
-玩了个心满意足，他便回城去，温柔而欢喜地笑着。
-
-### VII / 七
-===Original===
-
-No one had ever found him out. And nothing unusual ever happened. The old man played peacefully for several days, and one very dewy morning he caught cold. He went to bed, and soon died. Dying in the factory hospital, among strangers, indifferent people, he smiled serenely.
-His memories soothed him. He, too, had been a child; he, too, had laughed and scampered across the green grass, among the dark trees﻿—his beloved mother had followed him with her eyes.
-
-===Chinese===
-
-从没有人发觉他。也从来没有出过什么岔子。老人安安稳稳地玩了些日子；一个露水极重的早晨，他着了凉。他躺倒了，不久就死了。死在工厂医院里，死在一群陌生的、冷漠的人中间，他安详地微笑着。
-他的回忆安抚着他。他也曾是个孩子；他也曾笑着蹦跳着跑过绿草地，跑过黑黑的树间——他亲爱的母亲，眼睛一路跟着他。
-
-## The Independent Leaves / 要独立的叶子
-===Original===
-
-Some leaves with very strong stalks were hanging from a branch, and they found life very dull. It was very unpleasant﻿—they could see the birds flying and the kittens running about; even the clouds were being carried along﻿—and they were still on the branch. They swung themselves about, trying to break off from their stalks and be free.
-They said to one another:
-“We can live independent lives. We are quite grown up. But here we are under guardianship, stuck fast to this old stupid branch.”
-They swung themselves about and at last got free. They fell to the ground and withered. Presently the gardener came and swept them away with the refuse.
-
-===Chinese===
-
-几片叶柄长得很结实的叶子，挂在一根枝上，觉得日子乏味透了。真叫人不痛快——它们看得见鸟在飞，小猫在满处跑；连云彩都有人推着走——它们却还挂在枝上。它们摇来晃去，想挣断叶柄，得个自由。
-它们彼此说：
-「我们能过独立的日子了。我们早长大了。可这儿呢，还有人管着，死粘在这根又老又蠢的枝上。」
-它们摇呀晃呀，末了真挣脱了。它们落在地上，枯了。不多时园丁来了，把它们同垃圾一起扫走了。
-
-## The Keys / 钥匙们
-===Original===
-
-A skeleton-key said to her neighbour:
-“I go about everywhere, but you lie still. Where have I not been, but you’ve always remained at home. What are you thinking about?”
-The old key did not want to answer, but she said:
-“There is a strong oaken door. I lock it, and when the time comes I unlock it again.”
-“Well,” said the skeleton-key, “but aren’t there a great many doors in the world?”
-“I don’t need to know about any other doors,” said the key. “I can’t open them.”
-“Can’t you? But I can open every door!”
-And the skeleton-key thought to herself:
-“This key is really stupid if it can only open one door.” But the key said to her:
-“You’re a thieves’ skeleton-key, but I am a true and honest door-key.”
-This the skeleton-key did not understand. She did not know what truth and honesty were, and she thought that the door-key was so old that she had gone out of her mind.
-
-===Chinese===
-
-一把万能钥匙对旁边的钥匙说：
-「我四处走，你却总躺着。哪儿我没去过？你却老是待在家里。你在想什么呢？」
-老钥匙本不想答，可还是说了：
-「有一扇结实的橡木门。我把它锁上；时辰到了，再把它打开。」
-「哼，」万能钥匙说，「可世上不是有好多好多的门吗？」
-「旁的门我不需要知道，」钥匙说。「我开不了它们。」
-「开不了？我可是什么门都开得了！」
-万能钥匙心里想：
-「这钥匙只开得了 一扇门，真是蠢。」可钥匙对她说：
-「你是贼的万能钥匙，我是一把正派的、诚实的门钥匙。」
-这话万能钥匙不懂。她不知道什么叫正派、什么叫诚实，心想这把门钥匙太老了，老糊涂了。
-
-## The Kiss of the Unborn / 未生者的吻
-===Original===
-
-
-
-===Chinese===
-
-未生者的吻
+迈鲁雷河彼岸
 
 ### I / 一
 
 ### I / 
 ===Original===
 
-A pert little boy in buttons put his close-cropped head in at the door of a room where five lady-typists were clattering on their machines, and said:
-“Nadezhda Alexevna, Mrs. Kolimstcheva is asking for you on the telephone.”
-A tall well-built girl of twenty-seven got up and went downstairs to the telephone. She walked with quiet self-possession, and had that deep steadfastness of gaze only given to those who have outlived heavy sorrows and patiently endured them to the end. She was thinking to herself:
-“What has happened now?”
-She knew already that if her sister wanted to speak to her it was because something unpleasant had occurred﻿—the children were ill, the husband worried over business, they were in need of money﻿—something of that sort. She would have to go there and see what could be done﻿—to help, to sympathise, to put matters right. Her sister was ten years older than herself, and as she lived in a remote suburb they rarely met.
-She went into the tiny telephone-box, smelling of tobacco, beer, and mice, took up the speaking-tube, and said:
-“Yes. Is it you, Tanichka?”
-The voice of her sister, tearful, agitated, exactly as she had expected to hear it, answered her:
-“Nadia, for God’s sake come here quickly! Something dreadful has happened. Serezha is dead. He’s shot himself.”
-Nadezhda Alexevna could hardly realise the news. Her little nephew was dead﻿—dear little Serezha, only fifteen years old. She spoke hurriedly and incoherently:
-“*What* is it, Tanya? How terrible! Why did he do it? When did it happen?”
-And neither hearing nor waiting for answer, she added quickly:
-“I’ll come at once, at once.”
-She put down the speaking-tube, forgetting even to hang it up in its place again, and hurried away to ask the manager for leave of absence.
-It was given her, though unwillingly. “You know we have a specially busy time just now, before the holidays,” grumbled the manager. “You always seem to want leave at the most awkward moment. You can go if it’s really necessary, but don’t forget that your work must be made up.”
+The two weeks spent by my brother Sin and myself in the magnificent capital, a vicious if splendid city, passed by as quickly and confusedly as the story of a dream. It was astonishing and bewildering to us, this proud imperial city full of human ingenuity and enticement, and we felt far from it, not only because our native villages were far away, but because our morals and customs were further still removed. Alack, too late I learned that the town was not simply wonderful, glorious, noisy, populous, but also fearsone and terrible to the young untried heart fresh with the innocence of the country. It was my fate to endure incomparable temptation and mortification. But my young brother! Ah, that I had never brought him with me to this place!
+Our friend Sarroo, with whom we stayed, wished to show us some return for the hospitality which he enjoyed when he had been staying some time back up in our own country. He gave himself up to us entirely, and we were, you may say, inseparable; he put himself to infinite trouble that we might miss nothing in this great and wonderful town. Other men await the departure of their guests with scarcely feigned impatience, but our good friend was even mortified because we could not stay the whole year round with him and witness the cycle of pageants, festivities, and offerings of sacrifice.
+Sarroo showed us everything: the temples of gracious and ingracious gods, the woods sacred to mysterious spirits, the dark towers of tranquillity, the sweet-smelling gardens of voluptuous delight, the taverns where caresses may be bought for money, bazaars full of beautiful cloth and carpets, weapons, precious stones, perfumes, chattering birds, monkeys, slaves of all skins and colours, from delicate rose to darkest black, coffeehouses, shows﻿—strange sights without number. But the calamity that befell us lay not in the many things that we saw. I have not yet mentioned the singular temptation that involved ourselves and our villages in the greatest unhappiness.
+O that I had never visited that town! Or that I had not brought with me a child so weak to withstand temptation!
+One morning our friend Sarroo said to us: “Today I will show you the imperial menagerie”﻿—at that time the menagerie might be seen not only by ourselves but by foreigners.
+My brother Sin agreed with shouts of pleasure.
 
 ===Chinese===
 
-一个伶俐的制服小听差，把他那剪得平平的头探进一间屋里——五位女打字员正噼里啪啦敲着机子——说：
-「娜杰日达·阿列克谢耶夫娜（Nadezhda Alexevna），科利姆谢娃太太请您听电话。」
-一个二十七岁的高挑健美的姑娘站起来，下楼去接电话。她步态沉静自持；那目光里深沉的镇定，只有熬过重大悲苦、又耐着性子熬到了头的人才有。她一路想：
-「又出什么事了？」
-她早已知道，姐姐要同她说话，准是出了什么不痛快——孩子病了，丈夫为生意发愁，缺钱——总归这一类。她又得跑一趟，看能帮上什么——搭把手，宽宽心，把事情理顺。姐姐比她大十岁，又住在很远的郊外，姐妹们难得见面。
-她走进那间小小的电话亭——烟味、啤酒味、耗子味——拿起话筒，说：
-「喂，是塔尼奇卡（Tanichka）吗？」
-姐姐的声音，带着哭，激动，同她料想的分毫不差：
-「娜佳（Nadia），看在上帝份上快过来！出了大祸了。谢廖沙（Serezha）死了。他开枪打死了自己。」
-娜杰日达·阿列克谢耶夫娜一时明白不过来这消息。她的小外甥死了——亲爱的小谢廖沙，才十五岁。她慌乱地、语无伦次地说：
-「什么，塔尼娅？多可怕！他为什么？什么时候的事？」
-不等答话，她又急急添上一句：
-「我就来，马上就来。」
-她放下话筒，连挂回原处都忘了，急忙去找经理请假。
-假准了，可不情愿。「你知道眼下正是节前的特忙时候，」经理咕哝说。「你老是在顶别扭的时候要假。真有要事就去吧，可别忘了，你的活儿得补上。」
+我同弟弟辛（Sin）在这座辉煌的都城度过的两个礼拜——一座穷奢极欲也确实壮丽的城市——过去得像一场梦，又快又乱。这座骄矜的帝都，满是人力的机巧和诱惑，叫我们又惊又惑；我们觉得自己离它远远的，不单因为家乡的村子离得远，更因为我们的风俗礼法离得更远。唉，我知道得太晚了：这座城不单是奇妙、堂皇、喧闹、人烟稠密，对一颗带着乡间清白、未经世事的年轻的心，它还是险恶可怕的。我命里注定要经受无可比拟的诱惑和屈辱。可是我年轻的弟弟！唉，真不该带他到这个地方来！
+我们的朋友萨鲁（Sarroo）——我们住在他家——想报答我们一番，从前他在我们家乡盘桓时，我们也曾这样款待他。他整个人都交给了我们，可以说我们形影不离；他不辞万难，务要我们在这座伟大奇妙的城市里什么也不错过。别人家盼客人走，那点不耐烦连装都懒得装；我们的好朋友却懊恼我们不能一年到头住在他家，看全那一整轮的庆典、欢宴和献祭。
+萨鲁领我们看了个够：慈祥的神和阴狠的神的庙宇，奉献给神秘精灵的圣林，幽暗的静塔，香气扑鼻的欢乐园，花钱能买温存的酒馆，摆满漂亮布匹地毯、兵器、宝石、香料、饶舌的鸟、猴子、各色皮肤从浅玫瑰到深黑的奴隶的集市，咖啡馆，种种演出——数不清的奇观。可是降在我们头上的灾祸，并不在这许多看过的东西里。我还没有说那桩特别的诱惑，正是它把我们自己和我们的村子拖进了最大的不幸。
+唉，真不该到那座城去！真不该带上一颗这样经不起诱惑的孩子的心！
+一天早晨，我们的朋友萨鲁对我们说：「今天我领你们去看御苑兽苑。」——那时候兽苑不但我们看得，连外国人也可以看。
+弟弟辛欢欢喜喜地叫好。
+
+===Original===
+
+I, for my part, hesitated, for I had had, the night before, a dream in which I saw a beast of immeasurable power and fierceness, whose roaring was like that of him who dwells in the woods on the other side of the river Mairure. And I did not wish to visit the accursed beast-garden, but I did not like to offend our kind host.
+
+===Chinese===
+
+我却犹豫了。前一天夜里，我做了个梦，梦见一头威力无边的猛兽，它的吼声，同住在迈鲁雷河（Mairure）彼岸林中的那一位的吼声一样。我不想去看那该诅咒的兽园，可又不忍拂逆好心的主人。
 
 ### II / 二
 
 ### II / 
 ===Original===
 
-A few minutes later Nadezhda Alexevna got into a tramcar and began her twenty minutes’ journey. She felt depressed and uncertain. Spasms of keen pity for her sister and regret for the dead boy caught at her heart.
-It was terrible to think that this fifteen-year-old child, but lately a lighthearted schoolboy, should have suddenly shot himself﻿—painful to imagine the mother’s grief. How she would weep﻿—her life seemed always to have been unhappy and unsuccessful.
-Yet Nadezhda Alexevna could not give herself up entirely to such thoughts. Her mind was dwelling on something else. It was always so with her when she came to one of those times common enough in this life of unexpected happenings﻿—the interruption of the ordinary daily routine by some unpleasant occurrence. There was an event in the background of her own life which weighed her down with a continuous and gnawing sorrow. For her there could be no relief in tears, they seemed to have been stopped at their source; rare indeed was it for a few miserable drops to force themselves to her eyes. She generally looked out upon the world with an expression of dull indifference.
-So now, once again, memory revolved before her that passionate flaming circle of her past life. She recalled once more that short time of love and self-forgetfulness, of passion and of self-abandonment.
-Those bright summer days had been a festival. The blue heaven had outspread itself joyously for her delight, the summer rain had pattered down for her amusement. For her the pine odours had been more intoxicatingly sweet than roses. Roses would not grow in such a climate. Yet it was a place that the heart loved. The greeny-grey moss in the dark forest was a soft and tender couch; the forest rivulets flowing over the tumbled boulders lisped clear and sweet as streams of Arcady; their coolness gladdened and refreshed.
-How quickly had the days passed in the glad rapture of love! The last day dawned, which she knew not then to be the last. The sky was cloudless, the heavens clear. Simple happiness was all around. The broad shadowy glades of the scented pine-forest were cool and dreamy, the tender moss underfoot was soft and warm. All was as it had been on other days. Only the birds had ceased to sing﻿—they had nested and flown away with their little ones.
+First of all we wandered through a park which seemed almost limitless in extent, and we saw a marvellous diversity of birds all shut in cages. We saw gigantic birds with great wings able to carry in their talons fat sheep, and we saw birds almost devoid of wings, but of wonderfully beautiful plumage which reminded us of the luminous stones which we find in the sand of the river Mairure, birds whose melodious singing charmed our ears, even birds who could speak the language of that land, but not very well, though quite loudly and distinctly.
+In immense tanks we saw the wonders of the seas and the rivers. In cages and glasshouses we saw poisonous adders and immense cobras﻿—they distended their jaws with such rage, and thrusting out their dreadful stings we trembled involuntarily. Before their eyes we quailed, and at moments seemed rooted to the ground before their gaze. They say that their teeth and poison-bags have been removed, otherwise visitors might yet be drawn to their death by the power of the serpents’ eyes.
+And we saw innumerable beasts both fierce and gentle, camels with two humps, rhinoceroses, hippopotamuses, unheard-of beasts with terrible claws, monsters with noses like serpents.
+My young brother Sin was elated by the sights. I for my part, under the influence of such a variety of impressions and emotions, revolting odours and appalling sounds, grew more and more confused.
+“In a minute I will show you a beast that is truly royal,” said our friend Sarroo at length; but before he had time to tell us its name I was overcome by an inexplicable emotion, and I heard a sound which forced me to fling myself on my face on the ground. Out of all the mingled cries and voices of the menagerie there suddenly rose up a threatening roar﻿—the voice of the dweller in the woods on the other side of the Mairure.
+That roar, in the quiet of our village nights, had often broken on our hearts telling us that the dwellers of the woods thirsted anew for a victim, and behold we heard it in the menagerie of the Great Emperor. Lying prostrate on the ground I waited that he should make his choice, and my heart was full of terror. I said goodbye to life﻿—never had I heard that roaring so near to me before.
 
 ===Chinese===
 
-几分钟后，娜杰日达·阿列克谢耶夫娜上了电车，开始她那二十分钟的路程。她又沮丧又不安。一阵阵对姐姐的痛惜、对死去男孩的哀痛，揪着她的心。
-想想多可怕：这个十五岁的孩子，不久前还是个无忧无虑的中学生，竟突然开枪打死了自己——想想那位母亲的悲伤，又叫人难受。她会哭成什么样——她这辈子，好像就一直不幸、一直不顺。
-可娜杰日达·阿列克谢耶夫娜不能把自己全交给这些念头。她的心思盘桓在别处。每逢这种时刻——这意外频出的人生里顶常见的时刻——日常的轨道叫什么不快的事打断，她总是这样。她自己的生活里有一桩旧事，压着她，是一种不断啮咬的哀伤。眼泪于她已无宽解，泪仿佛在源头就堵住了；难得有几滴苦泪挤到眼边。她望这世界，一般总是漠然的一副神色。
-此刻又是这样，记忆又在她面前转起她过往生活那一圈炽烈的火焰。她又想起那短短一段恋爱和忘我、激情和抛却的时日。
-那些晴亮的夏日曾是一场节日。蓝天欢欢喜喜为她铺开，夏雨淅淅沥沥逗她开心。松林的气息，于她比玫瑰还醉人地甜。那样的气候本不长玫瑰。可那却是一颗心爱着的地方。暗林里灰绿的苔是柔软温柔的床；林间小溪淌过乱石，像阿卡狄亚的溪水，清亮甜美地絮语；那清凉叫人欢喜、叫人爽。
-爱的欢狂里，日子过去得多快啊！最后一天来了——那时她还不知道那是最后一天。天上无云，晴空澄澈。简单的幸福四围着。馨香松林里宽阔幽荫的林间草地又凉又像梦，脚下的青苔软软的暖暖的。一切都同别的日子一样。只是鸟儿不唱了——它们筑完巢，带着小鸟飞走了。
+我们先逛了一片几乎望不到边的园子，看见种种奇禽，全关在笼里。有硕大无朋的鸟，巨翅一展，爪子能抓起肥羊；也有几乎没有翅膀的鸟，羽色却美得出奇，叫我们想起在迈鲁雷河沙里捾到的发光的石头；有鸣声婉转、叫我们心醉的鸟，甚至还有会讲本地话的鸟——讲得不很好，却响亮清楚。
+在巨大的水槽里，我们看见了海与河的奇观。在兽笼和玻璃房里，我们看见了毒媳和巨大的眼镜蛇——它们狂怒地张着大口，吐出骇人的信子，叫我们不寒而栗。在它们眼前我们发怆，有一瞬简直钉在地上。据说它们的毒牙和毒囊都拔了，不然，凭蛇眼的魔力，看的人还许被勾去死呢。
+我们又看了数不清的兽，凶的驯的都有：双峰骆驼，犀牛，河马，长着可怕爪子的、没听说过的兽，鼻子像蛇一样的怪物。
+弟弟辛看了兴高采烈。我呢，被这许多纷繁的印象和情绪、呛人的气味和骇人的声响搅得，越看越糊涂。
+「这就带你们去看一头真正称王的兽，」我们的朋友萨鲁末了说；他还没来得及说出它的名字，我已经被一种说不清的情绪压倒，听见一声吼，叫我扑倒在地。兽苑里千百种啼叫混杂的声音中，莫地腾起一声威胁的吼——迈鲁雷河彼岸林中居住者的声音。
+在故乡静静的夜里，那吼声多少回砸在我们心头，告诉我们林中的那位又渴想要一个祭品了；看哪，如今我们在大皇帝的兽苑里听见了它。我伏在地上，等他拣选，心里满是恐惧。我同生命道了别——从前从来没有听得这样近过。
 
 ===Original===
 
-But there had been a shadow on the countenance of her beloved﻿—he had received an unpleasant letter that morning.
-As he himself said:
-“A dreadfully unpleasant letter. I am desperate. So many days before I see you again!”
-“How is that?” she had said. Sadness had not yet touched her.
-“My father writes to say that my mother is ill and that I ought to go home.”
-His father had written something quite different﻿—but Nadezhda Alexevna did not know that. She had not yet learnt that it is possible to be deceived in love, that the lips that kiss may speak lies instead of truth.
-With his arms around her and his lips kissing hers he had said:
-“I must go, there’s nothing else to do. How lonely I shall be! I can’t think anything serious is the matter, but I shall be obliged to go.”
-“Why, of course,” said she. “If your mother is ill, how could you stay! Write to me every day; it will be so dull when you are gone.”
-She went with him as usual as far as the high road, and then home again along the forest path, sad at his departure, yet certain of his return. And he had never come back.
-She had received two or three letters from him, strange letters, confused, full of half-expressed feelings, hints of something she could not understand. Then no more. Nadezhda Alexevna began to realise that he had ceased to love her. And when the summer had come to an end she heard a chance conversation which told her of his marriage.
-“Why, haven’t you heard? Last week. They went off to Nice for the honeymoon.”
-“Yes, he’s fortunate. He’s married a rich and beautiful girl.”
-“She has a large dowry, I suppose.”
-“Yes, indeed. Her father﻿ ﻿…”
-Nadezhda Alexevna did not stay to hear about the father. She moved away.
-She often remembered all that had happened afterwards. Not that she wished to remember﻿—she had striven to stifle recollection and to forget the past. It had all been so grievous and humiliating, and there had seemed no way of escape. It was then, in those first dreadful days after she knew he was married to another, in those sweet places made dear to her by the memory of his kisses, that she had first felt the movements of her child﻿—and linked with the first thoughts of a new life had come the forebodings of death. No child must ever be born to her!
-No one at home had ever known﻿—she had thought out some pretext for getting away.
+Then whilst my brother and I lay there in the dust and waited, we heard a noise louder than the roaring of the beast﻿—the laughter of the people in the garden, and our friend Sarroo, laughing like the rest, tried to raise us from the earth.
+“Don’t fear,” said he, “the beast is only dangerous when it is free. It is now imprisoned in a cage, and couldn’t get out of it even were it five times as strong as it is. The man who made the cage knew his work. And think, friends, how could there be any danger from the beasts in the king’s pleasure-ground?”
+Then, not raising my head, I answered my friend Sarroo: “My heart knows not fear, and does not tremble even in moments of mortal danger, but I heard the roar of the dweller in the woods on the other side of the river Mairure, and at that sound it becomes a man to lie in the dust and wait till the choice of a victim has been made.”
+Then, laughing as before, Sarroo replied: “That is only a beast in a cage roaring, and it is quite harmless. Look! Even little children go right up to the cage and are not afraid; the wire cannot be broken. The beast is fed by the keepers, and the meat they give him he has, and no more.”
+As I lay in the dust the roaring continued. I remembered the many nights in the village when, awakening in my tent, I heard the same awful demands for a victim, and I dared not get up. But at last I heard my brother Sin say to me, “I have dared to look up; it seems the roaring proceeds from a beast shut in a cage.”
+Hearing that, I did not know what to think or what to do. Had any demon such power as to dare to imitate his threatening roar? Could demons dare so much, were they so strong? Did the dweller on the other side of the river Mairure conceal himself in the hide of an imprisoned and harmless beast? did he mock the pitiful blind people who looked at him and from them make choice of a victim? But could the great and stern one descend to such a degree as to hide himself in the skin of a caught beast? Or could it be thought that the contemptible demon of this dishonourable town had wrought a spell?
+Did it not augur innumerable misfortunes for myself and my brother Sin that we dared to take part in the false triumph of the people of this debauched and cursed city, even though we lay humbly in the dust before the horrible cage? And what meant this fearful, overwhelming thing?
 
 ===Chinese===
 
-可爱人的脸上罩着一层阴影——那天早晨他收到一封不痛快的信。
-照他自己说的：
-「一封糟透了的信。我都绝望了。还要等那么多天才能再见到你！」
-「怎么会？」她说。悲伤还没有沾到她。
-「我父亲来信说，我母亲病了，我该回家去。」
-他的父亲写的其实是全然另一回事——可娜杰日达·阿列克谢耶夫娜不知道。她还没有学会：爱情里也会受骗，吻着的嘴唇也会说谎，不说真话。
-他摟着她、吻着她的嘴唇，说：
-「我必须走，没有别的法子。我会多孤单啊！我不信有什么要紧的事，可我不能不走。」
-「那当然，」她说。「母亲病了，你怎么能待得住！天天给我写信啊；你走了，日子会多闷。」
-她照常送他到大路上，再顺着林间小径回家，为他的离去难过，却笃定他会回来。可他再也没有回来。
-她收到过他两三封信，古怪的信，颠三倒四，满纸说了一半的心情，暗示着什么她不懂的东西。随后就再没有了。娜杰日达·阿列克谢耶夫娜渐渐明白，他不爱她了。夏天过完，她偶然听见一段谈话，知道了他的婚事。
-「怎么，你没听说？上礼拜的事。小两口去尼斯度蜜月了。」
-「是，他走运。娶了个又有钱又漂亮的姑娘。」
-「嫁妆想必很可观吧。」
-「可不是。她父亲……」
-她父亲怎样，娜杰日达·阿列克谢耶夫娜没站着听完。她走开了。
-此后发生的一切，她常常记起。不是她愿意记——她曾拼命压住回忆、忘掉过去。那一切太惨、太辱，又像是无路可逃。正是在那知道他另娶了之后的最初几日可怕的时辰里，在那些因他的吻而叫她珍爱的甜蜜地方，她第一次觉出腹中孩子的动静——同新生命的最初念头一起来的，是死亡的预感。决不能让孩子生下来！
-家里谁也不知道——她编了个由头，脱身走了。
+我和弟弟伏在尘土里等着的当口，听见一个比兽吼更响的声音——园子里人们的哄笑。我们的朋友萨鲁也同大家一道笑着，来扶我们起身。
+「别怕，」他说，「这兽只有自由的时候才危险。如今它关在笼里，力气再大五倍也出不来。造笼子的人是行家。再说，朋友们，在国王的游乐园里，兽还能有什么危险？」
+于是我仍不抬头，答我的朋友萨鲁道：「我的心不知道怕，到了性命交关的时刻也不发抖；可我听见了迈鲁雷河彼岸林中居住者的吼声，听见这个声音，人就理当伏在尘土里，等他拣定了祭品。」
+萨鲁还是笑着答：「那不过是一头笼中兽在叫，一点不伤人。瞧！连小孩子都径直走到笼子跟前，不怕；铁丝网挣不断的。饲养的人喂它，给它多少肉，它就有多少。」
+我伏在尘土里，吼声一阵接一阵。我想起村里许多个夜晚，在帐篷里醒来，听见这同样的、可怕的索要祭品的声音，不敢起身。可到后来，我听见弟弟辛对我说：「我斗胆抬了头；吼声像是从一头关在笼里的兽那里发出来的。」
+听了这话，我不知道想什么、做什么好了。哪个恶魔有这样的胆力，敢摹仿他那威胁的吼声？恶魔们敢到这个地步吗，他们有这样强吗？是迈鲁雷河彼岸的那一位，藏进了一张被囚的无害的兽皮吗？他在嘲弄这些可怜的瞎子，在他们中间挑祭品吗？可那伟大严厉的一位，能屈尊藏进一张落网的兽皮吗？抑或是这座无耻之城的下贱恶魔，施了什么妖法？
+我们竟敢参与这座荒淫该咒之城的子民那虚假的凯旋——哪怕我们卑微地伏在可怕的笼前尘土里——这难道不预示着我同弟弟辛数不清的灾祸吗？这骇人的、压倒一切的事，又是什么意思？
 
 ===Original===
 
-Somehow or other, with great difficulty, she had got enough money together and had managed everything﻿—she never wished to remember how﻿—and had returned to her home, weak and ill, with pallid face and tired body, yet with heroic strength of spirit to conceal her pain and terror.
-Memory often tried to remind her of all that had taken place, but Nadezhda Alexevna refused to acknowledge its power. When sometimes in a flash she recalled everything, she would shudder with horror and repulsion and resolutely turn her mind away at once from the picture.
-But in her heart there was one memory which she treasured; she had a child, though it had never come to birth, and she often saw before her a sweet yet terrible image of the little one.
-Whenever she was alone and sitting quietly by herself, if she closed her eyes, the child came to her. She felt that she watched him grow. So vividly did she see him that at times it seemed to her that day after day and year after year she had lived with him as an actual mother with her living child. Her breasts were full of milk for him. At a sudden noise she trembled﻿—perhaps the child had fallen and would be hurt.
-Sometimes she put out her hand to stroke his soft, bright, golden curls, to touch his hand, to draw him nearer. But he always escaped her touch, her hand met empty air, and yet she heard his little laughing voice as if he were still near and hiding just behind her chair.
-She knew his face﻿—the face of her child who had never been born. It was quite clear to her﻿—that dear yet terrible blending of the features of him who had taken her love and discarded it, who had taken her soul and drained it and forgotten, the blending of the features of him who, in spite of all, was still so dear with her own features.
-His grey eyes and wavy golden hair and the soft outline of his lips and chin were all his father’s. The little pinky shell-like ears, the rounded limbs, the rosy dimpled cheeks were her own.
-She knew all his little body﻿—all. And his little baby ways﻿—how he would hold his tiny hands, how he would cross one foot over the other﻿—learning from the father he had never seen. His smile was like her own﻿—he had just that same trick of dropping his head on one side in blushing confusion.
-Painfully sweet memories. The tender, rosy fingers of her child touched her deep wounds, and were cruel though dear. So painful!
+It was incomprehensible to us, perhaps altogether beyond the understanding of the weak mind of man. At least it was insulting to the covenants of our blessed country.
+Then whilst I lay in the dust, and the dishonourable made mock of us, my brother Sin said to me:
+“Let us go hence.”
+But was it possible to go whilst he roared over us? And what if I saw him whom none of us had ever looked in the face? If it were indeed he, how could we go away and how could we leave him there in shame and insult? But staying, did we not share in the most disgusting of human sins? I resolved to go; there was no way else, though such a thought had been so far from me when first the roaring broke upon our ears.
+But first, before I rose, I carefully covered up the face of my brother Sin with my cloak, for I thought if one of us must perish meeting the enraged gaze let it be the elder of us, for he, my brother, had yet to taste the sweetest moments of life. And I also thought he might perhaps do something rash, and having seen once, by accident and without retribution might on his own account dare to look a second time, and I know by experience that it is madness to tempt Fate.
+So we slunk out of the gardens followed by the coarse and laughing crowd. Truly that people, their accursed city, and its walls crowned by towers, are worthy of a great punishment!
 
 ===Chinese===
 
-她好歹、千难万难地凑够了钱，把一切料理了——那经过她永远不愿再想——回到家，虚弱，带病，脸色苍白，身子疲乏，却有一股英雄般的精神，撑着掩住她的痛苦和恐惧。
-记忆常想提醒她那一切，可娜杰日达·阿列克谢耶夫娜不认它的权。有时一闪念间全想起来了，她会恐惧厌恶地一抖，断然把心思从那幅画面上扭开。
-可她心里有一段记忆，是她珍藏的；她有过一个孩子，虽然不曾出生；她常看见那小家伙又甜又可怕的形象。
-每逢她独自安安静静坐着，一闭上眼，孩子就来了。她觉得自己看着他长大。她看得那样真切，有时竟仿佛自己一年年、一天天同他一起过活，像一个真的母亲同她活着的孩子。她的乳房为他涨满奶。一有突然的声响她就发抖——怕是孩子摔了、磕着了。
-有时她伸手去抚他柔软明亮的金色鬈发，去碰他的手，把他拉近。可他总从她指边溜掉，手只碰到空空的气；可她又听得见他那小小的笑声，仿佛他还在近旁，就藏在她椅子背后。
-她认得他的脸——她那个未曾出生的孩子的脸。那张脸在她心里清清楚楚——那可爱的又可怕的融合：那个拿走了她的爱又丢弃的人的眉目，那个拿走了她的魂灵、吸干了它又忘了的人的眉目——那个人纵使这样、于她依然那样亲——同她自己的眉目，融在一处。
-灰眼睛，波浪似的金发，嘴唇和下巴柔和的轮廓，全是父亲的。小小的粉红的贝壳似的耳朵，圆圆的胳膊腿，红晕晕带酒窝的脸蛋，全是她自己的。
-他小小的身子她全认得——全认得。还有他小小的一举一动——小手怎样握着，怎样一只脚搭在另一只上——都学着他从未见过的父亲。他的笑像她自己——正是她那种红着脸、把头朝一边一歪的憨态。
-苦甜的回忆。孩子那粉嫩的小手指，抚着她深深的伤口，又亲，又狠。多痛啊！
-
-===Original===
-
-But she never wished to drive him away.
-“I cannot, cannot do without thee, dear little unborn son of mine. If only thou wert really living! If only I could give thee life!”
-For it was only a dream-life! It was for her alone. The unborn can never rejoice or weep for himself. He lives, but not for himself. In the world of the living, in the midst of people and earthly things, he doesn’t exist at all. So full of life, so dear, so bright, and yet he is not.
-Nadezhda Alexevna used to say to herself, “And this is my doing. Now he is small and he doesn’t understand. But when he grows up he will know﻿—he will compare himself with living children, he will want to live a real life, and then he will reproach me and I shall want to die.”
-She never thought how foolish were such thoughts in the light of reality. She could not imagine that the unborn child renounced by her had never been the habitation of a human soul. No﻿—for Nadezhda Alexevna her unborn child lived, and tortured her heart with an endless grief.
-To her he was as a shining one, clad in bright garments, with little white hands and feet, clear innocent eyes and pure smile. When he laughed his laugh was happy and musical. True, when she wanted to caress him he evaded her, but he never went far away, he was always hiding somewhere near. He ran away from her embraces, but all the same he often seemed to put his soft, warm little arms about her neck and press his tender lips to her cheek﻿—at those times when she sat quietly alone and closed her eyes. But never once had he kissed her on the lips.
-“When he grows up he will understand,” she thought. “He will be sorry, and he will go away and never come back any more. And then I shall die.”
-And now as she sat in the noisy, crowded tramcar, in the company of strangers, pushing and jostling one another, Nadezhda Alexevna closed her eyes and remembered her own little child. Once more she looked into his clear eyes, once more she heard the tender lispings of his unuttered words﻿ ﻿… all the way to the end of her journey, when the time came for her to get out of the car.
-
-===Chinese===
-
-可她从不想攆他走。
-「没有你我不能活，不能活，我亲爱的小小的、未生的儿子。你要是真活着多好！要是我能给你生命多好！」
-因为这不过是一场梦里的活！只为她一个人。未生者永不能为自己欢喜或哭泣。他活着，却不为自己。在活人的世界里，在人和俗世的物中间，他压根儿不存在。这样生气勃勃、这样亲爱、这样明亮——可他没有。
-娜杰日达·阿列克谢耶夫娜常对自己说：「这是我造下的。如今他还小，不懂。可他长大了就会知道——他会拿自己同比人间的孩子，他要过真的日子，那时他要怨我，我就只剩想死了。」
-她从不想想，这些念头在现实的光底下有多痴。她想不出，她舍弃的那个胎儿，从来不曾是一个人的魂灵的居所。不——在娜杰日达·阿列克谢耶夫娜心里，她未生的孩子活着，用一场无尽的哀伤，磨折着她的心。
-在她眼里，他是一位发光的小人，穿一身亮衣裳，小小的白手白脚，清白无辜的眼睛，纯净的笑。他笑起来，笑声快活，像音乐。真的，她要抚他，他就躲；可他从不走远，总藏在近旁什么地方。他从她的怀抱里跑开，却又常常——每逢她静静独坐、闭上眼睛的时候——把软软暖暖的小胳膊搭上她的脖子，把娇嫩的嘴唇贴上她的脸颊。可他从没有一次吻过她的嘴唇。
-「他长大了会懂的，」她想。「他会难过，会走掉，再不回来。那时我就死了。」
-此刻，她坐在又吵又挤的电车里，夹在一群推推搡搡的陌生人中间，闭上眼，想起她自己小小的孩子。她又望进他清亮的眼睛，又听见他那些没说出口的话的柔柔哽语……一路直到旅程尽头，到该下车的时候。
+我们不明白，也许本来就超出人软弱的悟性。至少，这是对我们蒙福家邦的约法的冒犯。
+我伏在尘土里、无耻之徒们嘲弄我们的时候，弟弟辛对我说：
+「我们走吧。」
+可他还在我们头上吼着，怎么走？万一我看见了他——我们从没有谁敢正视他的脸——那怎么办？倘若真是他，我们怎么能走，怎么能把他丢在那里受辱？可留下来，我们岂不是同最丑恶的人罪有份？我决计走；没有别的路——虽然初闻吼声时，这念头离我那样远。
+可在起身之前，我先用斗篷仔细蒙住弟弟辛的脸。我想，万一两人中要有一个葬身于那暴怒的目光，该是我这个做兄长的；他，我的弟弟，还没尝过生命里最甜的时辰呢。我又想，他也许会做出什么鲁莽的事来：偶然看了一眼，没遭报应，就会仗着胆子再看第二眼；经验告诉我，试探命运是疯狂。
+我们就这样溜出园子，粗野哄笑的人群跟在后头。真的，那个民族、他们那座该咒的城、那些塔顶加冕的城墙，都合该受一场大惩罚！
 
 ### III / 三
 ===Original===
 
-When the tram stopped Nadezhda Alexevna made her way along the snow-covered streets, past the low wooden and stone houses, past the gardens and enclosed spaces of the remote suburb. She was alone. Many of the other passengers had been met, but for her there was no companion. And she thought to herself as she walked along:
-“My sin will always remain with me; I can never get away from it. How is it that I go on living? Even little Serezha is dead.”
-A dull pain gnawed at her heart; she could not answer her own question:
-“Why do I go on living? Yet why should I die?”
-And again she thought:
-“He is always with me, my dear little one. But he is growing up now; he is eight years old, and he must be beginning to understand. Why isn’t he angry with me? Doesn’t he want to be able to go and play with the other children; to ride on the frozen snow in his little sledge? Doesn’t all this winter beauty attract him? I feel it all so delightful; even in spite of its illusions the world is so beautiful and so enchanting. Is it possible for him not to want to live here in reality?”
-Then, as she went on and on, all alone, through the monotonous streets, she began to think of those to whom she had come: her hard-worked brother-in-law, her tired sister, the crowd of fretful children always asking for something or other, the poverty-stricken home, the lack of money. She remembered her favourite nephews and nieces﻿—and little Serezha who had shot himself.
-Who could have expected him to die? He had been so gay, so lively.
-And then she remembered her talk with the boy last week. Serezha had been sad and upset then. He had been reading some incident recorded in the newspapers and had said:
-“Things are bad at home, and if you take up a newspaper you only read about horrors and shameful happenings.”
-She had said something which she herself did not believe, in order to divert the boy’s attention. Serezha had smiled grimly and then continued:
-“But, Auntie Nadia, how bad it all is! Just think what is going on all around us. Don’t you think it dreadful that one of the best of people, an old, old man, went away from his home to find a place in which to die? It must have been because he saw more plainly than we do the horrors around us, and he couldn’t endure to live any longer. So he went away and died. Terrible!”
+That very day we laded our camels, and before sunset had left the horrible town.
+We had much time on the way to think on what had happened to us at the menagerie of the Great Emperor. But the phenomenon entirely baffled us.
+It was not necessary to think that it portented evil and frightful misfortune, nor could we take it as a sign of blessing. Do we ever hear of the most powerful one appearing with the single object of being a sign to man? No, when even in the most ancient traditions, true, it has been handed down that the dweller on the other side of the river Mairure showed himself as a sign of impending calamity or blessing, or that he came to prophesy at all﻿—he always came roaring threateningly, and took the one of us on whom his choice fell.
+For a long time we wandered through the desert saying not a word to one another. I knew by my brother’s gloomy silence that he also thought on what had happened. At last, when we were but three days’ journey from home, he broke silence, saying, “Whilst we lay on the ground and the people laughed at us, and I lifted my head, I saw the open jaws of the beast. There could be no mistake, the roaring proceeded from one of the caught beasts that were shut in the cages.”
+And I said to my brother Sin:
+“Of such bodeful appearances it is better to be silent. So our forefathers enjoined. There is much in the world that is inexplicable, and even if it is possible to consider it familiarly and without fear, we ought always to hold ourselves humbly and reverently toward it.”
+Sin was a long time without words, but towards sunset he broke silence, saying: “It was the same roaring which we heard outside our village when he came for a victim. He to whom we prostrate ourselves with such humility and who has devoured countless delicate girls and pretty children is a wild beast with green cat’s eyes, with yellow hide sown all over with black spots. And it is possible to catch him and put him in a cage.”
+I was horrified, and forbade my brother Sin to speak such dishonouring words. But Sin was possessed of the spirit that eternally strives against the dweller on the other side of the river Mairure, and he turned upon me in rage and cried out:
+“I saw that it was a wild beast. Why should we make any more sacrifices to him?
 
 ===Chinese===
 
-电车停了，娜杰日达·阿列克谢耶夫娜顺着积雪的街道走，过了低矮的木屋石屋，过了郊外远远近近的园子和空场。她独自一人。别的乘客多有人接，她却没有伴。她一路走，一路想：
-「我的罪永远跟着我；我永远逃不开。我怎么还活着？连小谢廖沙都死了。」
-一阵钝痛咬着她的心；她答不上自己：
-「我为什么活着？可又为什么要死？」
-她又想：
-「他总在我身边，我亲爱的小家伙。可他如今长大了；八岁了，该开始懂事了。他怎么不生我的气？他不想去同别的孩子玩吗？不想坐他的小雪橇在冻雪上滑吗？这满眼的冬日的美就引不动他？我样样觉得这样可爱；这世界纵有种种虚幻，还是这样美、这样迷人。难道他当真不想在这里真真切切地活？」
-随后，她独自一人走过一条条单调的街，又想起她要去的那些人：操劳过度的姐夫，疲惫的姐姐，一群总有事要的孩子，穷家，缺钱。她想起她疼爱的外甥外甥女们——还有开枪自杀的小谢廖沙。
-谁能想到他会死？他那样快活、那样活泼。
-随后她想起上礼拜同那孩子的谈话。谢廖沙那天又愁又烦。他正读着报上记的一件事，说：
-「家里事事糟，拿起报来，读到的又全是恐怖和丑事。」
-她说了几句连她自己也不信的话，想岔开孩子的心思。谢廖沙苦笑了一下，接着说：
-「可是，娜佳姨妈，这一切多糟啊！想想我们四周围发生的事。一个顶好的人，很老很老的老人，离开家去找一个死的地方——您不觉得可怕吗？一定是因为他比我们把四周的恐怖看得更清楚，再也受不住活着了。他就走掉，死了。可怕！」
+就在那一天，我们装好骆驼，日落之前离开了那座可怕的城。
+一路上有的是工夫，细想在御苑兽苑里落到我们头上的事。可这桩异象把我们完全难住了。
+不必当它是凶兆、是可怕的祸事，也不能当它是祝福的记号。谁听说过全能的那一位显现，单单是为了给人一个兆头？没有。纵然在最古老的传说里，确实传下来说，迈鲁雷河彼岸的那一位曾显身作灾祸或祝福的先兆，或者说他来临预言什么——他来时总是威胁地吼着，把他选中的我们中间的一个带走。
+我们在沙漠里走了很久，彼此一句话不说。我从弟弟阴郁的沉默里知道，他也在想那件事。离家乡只剩三天路程时，他终于开了口：「我们伏在地上、人们笑我们的时候，我抬起头，看见那兽张开的口。错不了，吼声是关在笼里的落网兽里的一头发出来的。」
+我对弟弟辛说：
+「这样的凶兆，还是不说为好。祖先们这样告诫过。世上说不清的事多着呢；就算能平平静静、不慌不怕地看待它，我们也该永远怀着谦卑和敬畏。」
+辛好半天不言语，日头快落时又开口：「那正是我们村外听见过的吼声，他来取祭品的那回。我们那样匍匐礼拜的这位，吞掉过无数娇嫩的姑娘和好看的孩子，他不过是一头野兽，绿猫眼，黄皮上撒满黑斑点。而他是可以捉的，可以关进笼子的。」
+我吓坏了，不许弟弟辛再说这样亵渎的话。可辛身上附着那股永远同迈鲁雷河彼岸的那一位相抗的魂灵，他狂怒地冲我喊：
+「我看见了，那就是一头野兽。为什么还要向他献祭？
 
 ===Original===
 
-And after a little silence he went on:
-“Auntie Nadia, I tell you just what I think, because you’re always kind to me and you understand﻿—I don’t want to live at all in a world where such things happen. I know I’m just as weak as everybody else, and what is there for me to do? Only by degrees to begin to get used to it all. Auntie, Nekrasof was right when he said, ‘It is good to die young.’ ”
-Nadezhda Alexevna remembered that she had felt anxious about the child and had had a long talk with him. It seemed as if he were convinced at last. He had smiled again in his old way, and had said in his usual careless tone:
-“Ah, well, we shall live, and we shall see. Progress is still going forward, and we do not yet understand its aim.”
-And now Serezha no longer lived﻿—he had killed himself. So he hadn’t wanted to live and look on at the majestic march of Progress. And what was his mother doing just now? Perhaps kissing his little waxen hand, or perhaps getting supper for the hungry little ones who were doubtless frightened and crying, looking pitiful in their worn-out and untidy clothes. Perhaps she had thrown herself down upon her bed and was weeping﻿—weeping endlessly. Happy woman, happy, if she could weep. What in this world is sweeter than the comfort of tears!
+Can we not also build a cage for him﻿—a worthy chamber﻿—and make him live peacefully there, so saving ourselves and our families from terror and death? I am not so mad as to think that we can live without him, but why not feed him on the flesh of sheep or bulls? Why should we weep for our children when he can make such an excellent repast on cattle?”
+In vain I forbade my brother, in vain did I mercilessly beat him, his tongue continued to utter the same lying and dishonourable words.
+And we returned home.
 
 ===Chinese===
 
-沉默了一会儿，他又说：
-「娜佳姨妈，我把心里话都告诉您，因为您一向疼我，又懂事——这样的事一桩桩发生，我压根不想活在这样一个世上。我知道我同旁人一样软弱，我又能怎样呢？只有一点一点慢慢习惯这一切。姨妈，涅克拉索夫（Nekrasof）说『死得年轻是好事』，他说得对。」
-娜杰日达·阿列克谢耶夫娜记得，她那时为孩子悬了心，同他长谈了一场。末了他像是想通了，又照他旧日的样子笑了，用他平常那满不在乎的腔调说：
-「啊，反正我们会活下去，会看得见的。进步还在往前走呢，只是我们还不明白它的目的。」
-如今谢廖沙不在了——他自杀了。原来他竟不想活着看进步那庄严的进军了。他的母亲此刻在做什么呢？也许在吻他蜡白的小手；也许在给那些饿了的小家伙弄晚饭——他们准都吓坏了，哭着，一身破旧邋遢的衣裳，怪可怜的。也许她扑倒在床上，哭着——无尽地哭着。幸福的女人，幸福，如果她哭得出来。这世上还有什么比眼泪的安慰更甜！
+我们何不也给他造个笼子——一间配得上他的屋子——叫他在里面安安分分住着，救我们自己、救我们的家人脱出恐怖和死亡？我没有疯到想我们没了他也活得成；可为什么不用羊肉牛肉喂他？他既然能把牛羊吃成一顿美餐，我们何必为我们的孩子哭？」
+我禁止弟弟，白白地禁止；我狠狠打他，也白打；他的舌头还是往外吐同样的、说谎的、亵渎的话。
+我们回到了家。
 
 ### IV / 四
 ===Original===
 
-At length Nadezhda Alexevna reached her sister’s home, and went up the staircase to the fourth floor. It was a narrow stone staircase with very steep flights of stairs, and she went up so quickly, almost running, that she lost her breath, and stopped outside the door to rest before going in. She breathed heavily, holding on to the balustrade with her woollen-gloved hand.
-The door was covered with felt, over which oilcloth had been stretched, and on this oilcloth was a cross of narrow black strips, partly, perhaps, for ornament, partly for strength. One of the strips was half torn off and hanging down, and behind it, through a hole in the oilcloth, protruded the grey felt. For some reason or other this suddenly seemed pitiful and painful to Nadezhda Alexevna. Her shoulders heaved quickly. Covering her face with her hands she burst into loud sobbing. She felt suddenly weak, and sitting down hastily on the top step she wept. For a long time she sat there hiding her face in her hands. A warm rain of tears flowed over her woollen gloves.
-It was nearly dark, and very cold and silent on the staircase﻿—the doors on the landing stood dumb and rigid. Long, long she wept.﻿ ﻿… Then suddenly she heard a light, familiar step, and as she waited in expectation she felt her child come nearer and put his arms about her neck. His cheek pressed close to hers, and his warm little fingers tried to push away the hands which were screening and hiding her face. He put his lips to her cheek and whispered gently:
-“Why do you weep? How can you have done wrong?”
-Silently she sat and listened; she dare not move or open her eyes lest the child should disappear. She let her right hand drop on to her knee, but still kept her eyes covered with the left. Gradually her weeping became less; she must not frighten the child with her woman’s tears, the tears of a sinful woman.
-And the child went on, kissing her cheek as he spoke, “You haven’t done wrong at all.”
-Then he spoke again, and now his words were those of Serezha:
-“I don’t want to live in this world. I’m very thankful to you, mother dear.”
-And again:
-“Indeed, dear mother, I don’t want to be alive.”
+Soon the young people of our village began to hold secret meetings, my brother Sin gathering them together and delighting them with his foolish thoughts and deliberations. Alas! I was myself actually called upon to confirm the story of what we had heard in the imperial gardens. I was asked to say that the threatening roar came from a wild beast caught by cunning and powerful hunters and placed by them in a great barred chamber, where he was harmless.
+Certainly I did not tire of explaining to the hesitant that the dweller on the other side of the river Mairure could not possibly be in a cage, and that the roaring proceeding from the cage was simply one of those inexplicable phenomena which again and again prove too much for weak human reason, and about which it is better to preserve silence. But they did not listen to me, and were more ready to believe the evil suggestion of my brother Sin.
+At length there grew up a decided opposition of opinion﻿—one half the people believing one way, one half the other. The one half held to the tradition of our fathers and preserved the belief that he who dwells in the impenetrable thickets of the other side of the stream is incomprehensible to the human kind, and that he comes out of the Jungle by night, announcing to the villages by his roaring that he requires another sacrifice. They held also that his presence near a village brought good fortune, saving us from many calamities and giving us success in the hunt and at our labours. The other half, with absurd vehemence and obstinacy, repeated the foolish story of the beast in the cage and turned a deaf ear to the wisdom of their elders.
+There was much confusion and exasperation, fights, murders even, and brother rose against brother, son against father. Throughout all the countryside sweet peace was broken and quarrels began.
 
 ===Chinese===
 
-娜杰日达·阿列克谢耶夫娜终于到了姐姐家，上楼梯到四楼。楼梯是窄窄的石梯，一段段陡得很；她上得太急，几乎跑着，到了顶上直喘，便在门外站住歇一歇再进去。她抓着栏杆——毛手套握着铁栏杆——喘得沉。
-门上包着毛毡，毡外绷着漆布，漆布上钉着黑布条拼的十字，一半为装饰，一半为结实。一条布条撕脱了半边，耷拉下来，布条后面，漆布的破洞里，探出灰毡。不知怎么，这忽然叫娜杰日达·阿列克谢耶夫娜觉得又可怜、又痛。她的肩膀急促地耸动起来。她双手摀住脸，放声抽泣。她忽然虚了，急忙坐到最高一级台阶上，哭起来。她把脸埋在手里，坐了很久很久。一阵热热的泪雨流过她的毛手套。
-楼梯上快黑了，又冷又静——楼道里几扇门呆呆地、直挺挺地立着。她哭了很久很久。……忽然她听见一阵轻轻的、熟悉的脚步；她屏息期待着，觉出她的孩子走近来，把胳膊搭上她的脖颈。他的脸颊紧贴着她的，温热的小手指，想掰开那遮着她脸的手。他把嘴唇贴上她的脸颊，轻轻说：
-「你哭什么？你怎么会做了错事？」
-她无声地坐着，听；不敢动，不敢睁眼，怕孩子消失。她让右手垂到膝上，左手还掩着眼。哭声渐渐小了；不能拿她女人的眼泪——一个罪女人的眼泪——吓着孩子。
-孩子一面吻着她的脸颊，一面接着说：「你一点错也没有。」
-随后他又说话了，这一回，是谢廖沙的话：
-「我不想活在这个世上。我很感谢您，亲爱的妈妈。」
-又说：
-「真的，亲爱的妈妈，我不想活着。」
+不久，村里的年轻人开始聚会，秘密地聚；弟弟辛把他们拢在一起，拿他那些愚蠢的念头和计议逗他们欢喜。唉！竟然还把我叫了去，要我证实我们在御苑里听见的事。他们要我承认，那威胁的吼声出自一头野兽，叫又狡又强的猎人捉住了，关进一间钉着粗栏的大屋里，在那儿伤不了人。
+我自然不厌其烦地向犹豫的人解释：迈鲁雷河彼岸的那一位绝不可能在笼子里；笼中发出的吼声，不过是那些说不清的异象之一——它们一而再、再而三地压垮人软弱的理性，对它们，缄默为上。可他们不听，倒更乐意信我弟弟辛的恶言。
+末了，村里分成了壁垒分明的两派，一半人信一头，一半人信另一头。一派守着祖先的传承，坚信住在河彼岸穿不透的丛林里的那一位，非人类所能了然；他夜里出林，用吼声晓谕各村：他要一个新的祭品。他们还信，他临近哪个村，哪个村就交好运，免了许多灾殃，打猎营生都顺遂。另一派，荒唐地激烈、固执，重复着笼中兽的蠢话，对长辈的智慧充耳不闻。
+于是生出许多纷乱和怨怒，斗殴，甚至杀人，兄弟阋墙，父子反目。整个乡里，甜蜜的安宁破了口子，争吵开了头。
+
+### V / 五
+===Original===
+
+At last the wise Bellessis became possessed of a wily but deceptive thought, and many who liked to find middle paths were brought to a peaceful state of mind. Thus spake the wise Bellessis:
+“Our fathers taught us to reverence the dweller in the woods who takes of us human sacrifice, and the teaching of our forefathers should in no wise be forgotten or laid aside. The whole system on which our life is framed would fall to pieces if we learned to have no fear before the eyes of green fire that shine on us out of the darkness of our nights. And if we elders and teachers should encourage a frivolous and neglectful attitude towards the mysterious one, it is certain that our boisterous and self-willed youths, dismissing the serious thought, losing the trembling in the night, will fall into the most excessive debauch and rascality.”
+The old men and the teachers welcomed these wise words with loud commendations, but having thus ingratiated himself in the heart of the elders the wise Bellessis went on and tried to make himself pleasing to the foolish. Thus he spake:
+“On the other hand, we cannot doubt the probity of our common friend Melech, and the truth of the story his son tells. They say that they saw a finely ornamented place they call a cage, but which was no doubt a magnificent apartment worthy to be the palace of the dweller on the other side of the river Mairure. They heard a voice proceeding from this wonderful palace. It seemed to be the roaring which we know, and both Melech and Sin fell down in reverence to him who was in the cage. Then our rash Sin actually dared to look up and see what it was that roared thus at that time; Melech and Sin were bowed to the ground, but the rabble in the garden laughed at them and gave a witness of their impoliteness. And Sin saw that that which roared was like a beast. Such is the story they brought home from the great city, and how can we disbelieve it? And why cannot the dweller on the other side of the river Mairure have the appearance of a beast? What does the devourer of our young ones demand of us? Do we not know that he wants living flesh and blood? We know he does not roast his meat or smoke it or salt it, but just devours it live. But how do we know that he needs flesh that is human? If we build him as fine a place as that which was given the beast in the Emperor’s menagerie, will he not bless our work?
+
+===Chinese===
+
+末了，智者贝莱西斯（Bellessis）得了一条狡黠而欺人的妙计，许多爱走中间道路的人，心便安定了。智者贝莱西斯这样说：
+「先父教我们敬畏林中的那一位，他取我们的人作祭；先人的教导，万万不可忘记、不可抛却。我们安身立命的整个根基，一旦我们学会在黑夜里不再害怕那双望着我们的绿色的火眼，就要土崩瓦解。倘若我们这些做长辈、做师长的，纵容对神秘者轻慢疏忽的态度，那么我们这些浮躁任性的年轻人，必定抛开严肃的念头，丢掉黑夜里的战栗，坠入最过分的放荡和无赖。」
+老人们和师长们高声称赞这些智慧的话。可智者贝莱西斯这样讨得了长辈的欢心之后，又接着说，想法子也要讨愚蠢之人的欢心。他说：
+「不过呢，我们共同的朋友梅莱赫（Melech）的正直，他儿子带回来的故事的真实，我们也不能怀疑。据说他们看见了一个装饰华美的地方，人家管它叫笼子；那无疑是一座堂皇的殿堂，配得上做迈鲁雷河彼岸那一位的宫殿。他们听见一个声音从这座奇妙的宫殿里发出来。那声音像是我们熟悉的吼声，梅莱赫和辛都朝笼中的他拜倒了。随后我们莽撞的辛竟敢抬起头来，看那时吼叫的究竟是什么；梅莱赫和辛伏在地上，园子里的贱民却笑他们，见证了他们的失礼。辛看见了，那吼叫的，像是一头兽。这就是他们从大城带回来的故事，我们怎能不信？迈鲁雷河彼岸的那一位，为什么就不能是一头兽的模样呢？吞吃我们孩子的那一位，向我们要的是什么？我们不是知道，他要活肉活血吗？我们知道，他不烤、不熏、不腌他的肉，只活生生地吞。可我们怎么就知道，他要的肉必须是人？倘若我们给他造一座同皇帝兽苑里那座一样好的地方，他岂不也会降福我们的事业？
 
 ===Original===
 
-These words had sounded terrible in her ears when Serezha had spoken them﻿—terrible because spoken by one who, having received from unseen Powers the living form of mankind, ought to have held as a precious treasure the life committed to his care, and not have wished to destroy it. But these same words, spoken by the child who had never been born into this world, rejoiced his mother’s heart. Gently and timidly, as if afraid of frightening him by the sound of an earthly voice, she asked:
-“And my dear one forgives me?”
-And heard the answer:
-“You haven’t done wrong at all; yet if you want to hear me say so, ‘I forgive you.’ ”
-And suddenly her heart overflowed with a foretaste of an unlooked-for happiness. Hardly daring to hope, hardly knowing what to expect, she slowly and fearfully stretched out her hands﻿—and felt her child on her knees, with his little hands on her shoulders, his lips pressed close to hers in a long, long kiss.
-Her eyes were fast closed still, for she feared to look on that which it is not given to mankind to see, yet it seemed to her that the child’s eyes looked into hers﻿—and that he breathed a blessing upon her﻿—and shone upon her like a Sun.
-Then she felt the arms unclose, and on the staircase she heard the light patter of feet, and knew that the child was gone.
-She got up, dried her tears, and rang the bell. When she went in to her sister she was full of calm and happiness, she had power to strengthen and console.
+Perhaps when we have built a palace for him he will change his desires and prefer to be fed with living calf or lamb.”
+The young men and the girls welcomed this speech with wild shouts and exclamations.
+“Let us build a palace,” said they.
+The more foolish even dared to say, “Build him rather a cage and drive him into it. He has lived on our loveliest long enough.” These were very stupid young ones truly, for they thought that life was the greatest blessing.
+But in vain did the wise and aged strive to restrain the people in the faith of their forefathers; in vain did they try and save them from the fearful act. Alack! Even the aged, many of them, were won over to the young, for they loved their children more than they should.
 
 ===Chinese===
 
-这些话，谢廖沙说出来的时候，在她耳中曾那样可怕——可怕就可怕在：说这话的人，既从不可见的大能手里领受了人的活的形体，就该把托付给他的生命当宝贝守着，不该存心毁掉它。可这些话，出自这个从未生到世上来的孩子，却叫他母亲的心欢喜。她轻轻地、怯怯地问，像怕人间的嗓音惊了他：
-「我亲爱的，他饶恕我吗？」
-她听见答话：
-「你一点错也没有；不过你要听我这样说——『我饶恕你。』」
-忽然，她心里涨满了一种不期而至的幸福的预感。她几乎不敢指望，几乎不知盼着什么，慢慢地、怕怕地伸出双手——觉出孩子坐在她膝上，小手搭着她肩，嘴唇紧紧贴着她的嘴唇，一个长长的、长长的吻。
-她的眼睛还闭得紧紧的，因为她怕看那人眼看不到的东西；可她觉得孩子的眼睛望进了她的眼睛——觉得他朝她呼出一声祝福——像一轮太阳，照着她。
-随后她觉得那双小臂松开了；楼梯上响起轻轻的脚步声，她知道，孩子去了。
-她站起来，擦干眼泪，按了门铃。走进姐姐屋里时，她满心的平静和幸福；她有了安慰人、撑扶人的力量。
+说不定宫殿造好之后，他就改了心愿，宁愿吃活的牛犊羔羊了呢。」
+年轻人们和姑娘们狂呼高叫，欢迎这一篇话。
+「我们给他造宫殿，」他们说。
+更蠢的甚至敢说：「干脆给他造个笼子，把他轰进去。他吃我们最俊的孩子，吃得够久了。」这真是顶蠢的年轻人，他们竟当生命是最大的福气。
+可智慧和年老的人白费力气，想拉住众人守住祖先的信仰，白费力气想救他们脱离那可怕的举动。唉！连老人中也有许多倒向了年轻人一边——他们爱自己的孩子，爱过了本分。
 
-## The Lady in Fetters / 戴镣的夫人
+### VI / 六
 ===Original===
 
-In the house of a certain Moscow physician there is a magnificent picture gallery, which after the death of its owner will become the property of the town, though now it is little known and difficult to get at. In this gallery hangs a picture, strange in its conception but marvellously painted, not at all well known, though it is the work of a highly-gifted Russian artist. In the catalogue this picture is designated by the title, *A Legend of the White Night*.
-The picture is of a young lady dressed in an exquisitely simple black gown, and wearing a broad-brimmed black hat with a white feather. She is seated on a bench in a garden just budding into Spring. Her face is very beautiful, but it holds an enigmatical expression. In the unreal and enchanting light of the white night which the artist has so marvellously represented it seems at times that the lady is smiling in joy, and at times the same smile seems to possess a haggard expression of terror and despair.
-Her hands are not seen﻿—they are folded behind her back, and from the pose of her shoulders one feels that her arms are bound. Her feet are bare and very beautiful. They are encircled with gold bracelets and fastened together by a short gold chain. The contrast of the black dress and white naked feet is beautiful yet strange.
-The picture was painted some years ago by the young artist Andrew Pavlovitch Kragaef, after a strange white night spent by him with the lady of the picture﻿—Irene Vladimirovna Omejina﻿—in her country villa outside Petersburg.
-It was at the end of May. The day had been warm and enchantingly clear. In the morning, or rather about the time when the working-folk are going to their dinner, Kragaef was called up on the telephone. A well-known woman’s voice said:
-“It’s I﻿—Madame Omejina. Are you disengaged tonight, Andrew Pavlovitch? I shall expect you here punctually at two o’clock.”
-“Thank you, Irene Vladimirovna﻿—” began Kragaef.
-But the lady interrupted him.
-“That’s right. I shall expect you. Exactly at two.”
-And she hung up the receiver. Her voice sounded unusually cold and unmoved﻿—the voice of someone preparing for some significant action. This and the brief conversation made Kragaef wonder not a little. He was accustomed to have long talks on the telephone, and with a lady the conversation often went on quite a while.
+While they were building what they called a palace, but which was after all only a cage, several of the more impatient made a party and went to the other side of the river Mairure to hunt with arrows and spears. Of course they met their doom.
+And another thing happened which greatly confused the honourable people of our countryside and emboldened the youth.
+Young Zakkir, one of the bravest and cleverest of our hunters, went by himself and abode in the jungle a long time. We gave him up for dead; and since he did not return the girls sang him sweet funeral chants.
+But a week later Zakkir returned, weak from loss of blood, covered with horrible wounds, but all the same radiant with joy and daring. Very unwillingly and evasively did he answer the questions of the oldest of us, but we often saw him talking to his comrades and the young fellows in lonely places. Very soon a rumour was spread through the village that Zakkir had met the dweller on the other side of the river Mairure and had battle with him.
+We could not tolerate the blasphemous stories and the enmity which was being worked up against the oldest and wisest of the village. So Zakkir was taken and put to the torture in order that we might know what had in truth befallen him.
+But Zakkir did not endure much torment, he confessed, and we listened to him in dread. These were his words:
+“The night was calm, and there was no moon when I approached the thicket that stretches a three days’ journey beyond the river Mairure. My dagger was sharp and ready, my arrows poisoned, for I had firmly resolved to follow up and kill the monster. Suddenly, as near from me as a maiden stands looking at the youth she loves, as near as a little child throws a stone at the first attempt, I heard the roaring break forth. Moved by the power of the habit I fell down on my face on the earth and waited. I heard the heavy approach and the crackling of dry branches under feet. I waited. But a cold lizard slid along my leg as I lay and reminded me of the Emperor’s menagerie and the story of the beast in the palace. I already felt his hot and fiery breath upon me when I jumped to my feet and pulled out my dagger. I don’t know whether he whom I saw was of the stock of demons or of wild beasts, but he was immense fierce, green-eyed. His jaws were open to devour me, and the great white teeth made me tremble.
 
 ===Chinese===
 
-在一位莫斯科医生的宅邸里，有一座了不起的画廊，主人死后将归城市所有，如今却少有人知，也难登门。画廊里挂着一幅画，构思古怪，画技却神妙，虽出自一位极有天赋的俄国画家之手，却全然无名。目录里，这幅画题为《白夜传奇》（A Legend of the White Night）。
-画上是一位少妇，穿一身精致得近乎素净的黑裙，戴一顶宽檐黑帽，帽上插一支白羽。她坐在一座方才萌动春意的花园里的长椅上。她的脸很美，却含着谜一样的神情。在画家妙笔绘出的白夜那非人间的迷人光线里，这夫人一时像在欢喜地笑，一时那同一抹笑，又像带着惊惧和绝望的枯槁。
-她的手看不见——交叠在背后；从肩膀的姿势看得出，两臂是缚着的。她一双赤足很美，脚踝上套着金镯，一条短短的金链把两只脚锁在一起。黑裙与雪白赤足的对照，美，又古怪。
-这幅画是几年前青年画家安德烈·帕夫洛维奇·克拉加耶夫（Andrew Pavlovitch Kragaef）画的，画于他同画中这位夫人——伊琳娜·弗拉基米罗夫娜·奥梅金娜（Irene Vladimirovna Omejina）——在她彼得堡郊外别墅里共度的一个古怪的白夜之后。
-那是五月末。白天暖和，晴得出奇。早晨，更准确说，在干活人正去吃晌午饭的时辰，克拉加耶夫被叫去听电话。一个熟悉的女人声音说：
-「是我——奥梅金娜太太。您今晚有空吗，安德烈·帕夫洛维奇？我在这里等您，两点整。」
-「谢谢您，伊琳娜·弗拉基米罗夫娜——」克拉加耶夫刚开口。
-可那夫人打断了他。
-「就这样。我等您。两点整。」
-她挂上了听筒。她的嗓音冷得出奇、无动于衷——像一个人在为一桩重大行动做准备。这一样，加上通话这样短，叫克拉加耶夫好生纳闷。他惯于在电话里长谈，同女人谈起来更是常常要谈好一阵。
+他们造那座所谓宫殿——说到底不过是笼子——的当口，几个性急的结了伙，带弓箭长矛到迈鲁雷河彼岸打猎去了。他们自然是自寻了死路。
+又出了一件事，大大搅乱了我们乡里体面的人，也壮了年轻人的胆。
+年轻的扎基尔（Zakkir）——我们猎人里顶勇敢、顶伶俐的一个——独自去了，在丛林里住了很久。我们都当他死了；他不回来，姑娘们给他唱起了甜甜的挽歌。
+可一个礼拜后，扎基尔回来了，失血衰弱，浑身可怕的伤，却依然神采飞扬，一脸的欢欣和胆气。我们的长者问他话，他老大不情愿，闪烁其词；可我们常见他同他的伙伴、同年轻人在僻静处交谈。很快村里传开一个谣言：扎基尔遇见了迈鲁雷河彼岸的那一位，同他斗了一场。
+这亵渎的故事，这针对村里最老最智者的敌意，我们无法容忍。于是扎基尔被拿住，上了刑，好叫我们知道他到底遭遇了什么。
+扎基尔没受多少苦就招了。我们战战兢兢地听。他说的是这样：
+「那晚没有月亮，静静的，我走近那片丛林——它从迈鲁雷河再往外绵延三天的路程。我的匕首磨得飞快，箭上了毒，因为我拿定主意要追踪那怪物，杀死它。忽然，近得很——像姑娘望着心上人那样近，像小孩子第一回扔石头那样近——吼声炸开了。习惯的伟力叫我伏倒在地，等着。我听见沉重的脚步近了，干树枝在脚底下噼啪响。我等着。一条冰凉的蜥蜴顺着我趴着的腿爬过去，叫我想起皇帝的兽苑，想起兽在宫殿里的故事。我已经觉出他火热燎人的呼吸了，我一跃而起，拔出匕首。我看见的那位，是妖魔的种还是野兽的种，我不知道；只知他巨大、凶猛、绿眼睛。他张口要吞我，白森森的大牙叫我发抖。
 
 ===Original===
 
-Irene Vladimirovna had been no exception to this, and her brevity was something new and unexpected﻿—the young man’s curiosity was aroused.
-He resolved to be most punctual and to get there at two o’clock precisely. He ordered a motor in good time to take him there﻿—he hadn’t one of his own.
-Kragaef was fairly well acquainted with Madame Omejina, though not intimate with her. She was the widow of a rich landowner who had died some years before. She had her own estates, and the villa to which she had invited Kragaef that evening belonged to her.
-There had been strange rumours about her married life. It had been said that her husband often beat her cruelly. And people often wondered that she, an independent woman, should endure this and not leave him. There were no children, and people thought it strange that they went on living together.
-It was exactly two o’clock by Kragaef’s watch, and already quite light when the automobile slowed up at the entrance to the familiar villa. Kragaef had been there several times during the previous summer. On this occasion, however, he felt a curious perturbation.
-“I wonder if there will be anyone else, or if I’m the only visitor,” thought he. “It would be more pleasant to be alone with her on such a beautiful night.”
-No other carriage was to be seen at the gates. Everything was quiet in the dark garden, and there were no lights to be seen in the windows.
-“Shall I wait?” asked the chauffeur.
-“No, it’s not necessary,” said Kragaef, as he paid and dismissed him.
-The side gate was open a little way. Kragaef went in and shut it after him. He glanced at the gate and saw the key in it, and impelled by some undefined presentiment, he turned the key in the lock.
-He walked quietly up the gravel-path to the house. There was a cool air from the river; somewhere in the bushes the first birds of the morning twittered faintly and uncertainly.
-Suddenly a familiar voice called out to him﻿—the voice he had heard on the telephone﻿—that strangely cold and indifferent voice.
-“I’m here, Andrew Pavlovitch,” said Mme. Omejina.
-Kragaef turned in the direction of the voice and saw his hostess seated on a bench near a flowerbed.
-She sat there and looked up at him smiling.
+In truth, whether demon, god, or beast, he is mighty and terrible. I don’t know how I kept my feet and did not fall down again before him. It was some power stronger than I that kept me face to face with him and made me slave of fate. I resolved to fight the monster whatever he was. The beast crouched to spring like a cat, and once more gave out the terrible roaring which filled me with quaking. But I followed his movements, and when he sprang I turned craftily and hid behind a tree. The beast prepared to spring again. His failure seemed to give him a grieved and shamed appearance; he slunk away and hid himself﻿—cunning, cautious, evil. I hurriedly prepared an arrow, and its poisoned copper thrummed in the air and struck the beast as he sprang a second time. This time I did not succeed in dodging, and the cruel claws rent my body. But I plucked forth my dagger and fought with that till I fell to the ground unconscious from loss of blood. What happened I know not, but the beast went away without touching my body again. When I regained consciousness night was already over. As I lay, weak and smeared with blood, I saw the trace of the beast’s footsteps away from me. Then I understood that I had wounded him grievously, and that he had gone away to die perhaps, perhaps to heal his wounds with forest leaves.”
+The old men deliberated a long while over the crime of Zakkir﻿—could not make up their minds what to do, but at last the crafty Bellessis made a suggestion that won much praise.
+“Let us wait till we hear the roaring again,” said he. “If we hear the voice again that will show the victory of the dweller on the other side of the river Mairure over death, and we will then deliver to him Zakkir, naked and bound. So shall we be requited for the insult, and his anger not fall upon us.”
+The boys and girls of the village rejoiced, assuming that the beast was dead. “He is dead,” they cried; “he will not come and roar any more outside our houses.”
+They crowned the rash and beautiful hunter with flowers, danced round him, and sang, and the sounds of flute and cymbal rose higher than the clouds.
+But their joy did not last. Not a week passed before we heard the threatening voice once more.
+And Zakkir was taken, made naked, bound, and placed in the jungle beyond the river. Next day, not far from the place where we left him, we found his bones.
 
 ===Chinese===
 
-伊琳娜·弗拉基米罗夫娜从前也不在例外；这份简短是新的、意外的——年轻人的好奇心起来了。
-他决意守时守刻，两点整准到。他早早叫了一辆汽车——自己是没有的。
-克拉加耶夫同奥梅金娜太太相当熟，却谈不上亲密。她是一个几年前去世的富地主的遗孀，有自己的产业，那晚请他去的那座别墅就是她的。
-关于她的婚后生活，有过种种怪传闻。都说她丈夫常常毒打她。人们又常常奇怪：她一个独立自主的女人，怎么受得住、不离开他。两人没有孩子，人们又奇怪他们怎么还住在一起。
-照克拉加耶夫的表，正是两点；汽车在那座熟别墅的门口放缓时，天已大亮。前一年夏天，克拉加耶夫来过几回。可这一回，他心里有一种古怪的悸动。
-「不知还有没有旁的客，还是只我一个，」他想。「这样的良夜，同她单独在一处，更叫人愉快。」
-门口看不见别的车马。黑黢黢的园子里一切安安静静，窗里也看不见灯火。
-「要等吗？」司机问。
-「不用了，」克拉加耶夫说，付了钱，打发他走。
-侧门虚掩着一条缝。克拉加耶夫走进去，随手掩上。他瞥了一眼门，看见钥匙插在上头；一种说不清的预感支使着他，他把钥匙在锁里转了一转。
-他顺着砂砾小径轻轻走向宅子。河上吹来凉气；灌木丛里，清早头一批鸟儿怯怯地、犹犹豫豫地啁啾。
-忽然，一个熟悉的声音唤他——正是电话里那个声音——那冷得出奇、淡得出奇的声音。
-「我在这儿，安德烈·帕夫洛维奇，」奥梅金娜太太说。
-克拉加耶夫循声转过身，看见女主人坐在花坛近旁一条长椅上。
-她坐在那里，仰脸朝他笑着。
+真的，不管他是魔、是神、还是兽，他强大而可怕。我不知道自己怎么站住了，没有又拜倒在他面前。是一种比我更强的力量，叫我同他面对面站着，做了命运的奴隶。我打定主意，不管他是什么，同这怪物斗到底。那兽像猫一样弓身要扑，又发出那可怕的吼，吼得我浑身打颤。可我盯住他的动作；他扑来时，我狡猾地一闪，藏到一棵树后。那兽又要扑。失手像是叫他显出委屈和羞惭；他悄悄溜开，藏了起来——狡猾，谨慎，阴毒。我急忙搭箭，毒铜镞在空中嗡的一声，正扎在二次扑来的兽身上。这一回我没躲开，残酷的爪子撕开了我的身子。可我拔出匕首，一直斗到失血过多、昏死过去。后来的事我不知道，只知那兽走了，没有再碰我的身子。我醒过来，夜已经过了。我躺着，浑身无力，血糊淋漓，看见那兽的脚印离我远去。于是我明白，我把他伤得很重；他走了，也许是去死，也许去找林子里的叶子疗伤。」
+老人们就扎基尔的罪商量了很久——拿不定主意怎么办。末了，狡黠的贝莱西斯出了个主意，赢得满堂喝彩。
+「我们等着，等再听见吼声，」他说。「若是那声音再响起来，就说明迈鲁雷河彼岸的那一位战胜了死亡；那时我们就把扎基尔赤条条捆了送给他。这样，我们既报了辱慢之仇，他的怒火也不至于烧到我们头上。」
+村里的少男少女欢天喜地，认定那兽死了。「他死了，」他们喊，「再不会来我们家门外吼了。」
+他们给这莽撞俊美的猎人戴上花冠，围着他跳舞唱歌，笛子和铙钹的声音高过了云。
+可他们的欢喜没有多久。不出一个礼拜，我们又听见了那威胁的声音。
+扎基尔被拿住，剥光了，捆起来，放到河彼岸的丛林里。第二天，在留下他的地方不远，我们找到了他的骨头。
 
 ===Original===
 
-She was dressed exactly as he afterwards painted her in the picture; in the same black gown of an exquisitely simple cut, entirely without any ornament or trimming﻿—in the same black broad-brimmed hat with a white feather﻿—her hands were clasped behind her back and seemed to be fastened there﻿—there, calmly resting on the gravel-path were her bare white feet encircled by golden bracelets﻿—the thin gold chain which fastened them just glittering in the half-light.
-She was smiling just that same uncertain smile which Kragaef afterwards showed in her portrait, and she said to him:
-“Good evening, Andrew Pavlovitch. I felt sure somehow that you would not fail to come at the appointed time. Pardon me for not giving you my hand﻿—my arms are fastened behind me.”
-Then, seeing his movement towards her, she laughed constrainedly and said:
-“No, no, don’t be alarmed! You needn’t unfasten me. It’s all necessary﻿—it’s what he wishes. His night has come once more. Sit down here beside me.”
-“Whom do you mean?” asked Kragaef, sitting down beside her and speaking cautiously and in wonder.
-“My husband,” answered she quietly. “Today is the anniversary of his death. He died just at this hour, and every year on this night and at this moment I give myself up to his power. Every year he chooses someone into whom he sends his spirit, and he comes to me and tortures me for hours. He cannot be restrained. He goes away, and I am free till the following year. This time he has chosen you. But I can see that you are astounded﻿—you are ready to think that I am mad.”
-“Pardon me, Irene Vladimirovna,” Kragaef was beginning to say.
-The lady stopped him with a slight movement of her head, and said:
-“No, I’m not out of my mind. Listen! I’ll tell you all about it, and you will understand me. It’s not possible that such a sensitive and responsive person as yourself﻿—such a wonderful and delicate artist﻿—should not understand.”
-Now, when a man is appealed to as a sensitive and delicate person, of course he is prepared to understand all that is wanted. And Kragaef began to feel himself in sympathy with the spiritual condition of the lady. He wanted to kiss her hand in token of his sympathy, and he thought with pleasure of raising her small delicate hand to his lips. But this he could not do﻿—he contented himself with gently squeezing her elbow in his hand.
+The boys and girls wept inconsolably, and the memory of Zakkir was ineffaceably printed on their hearts. But the elders cursed the daring one.
 
 ===Chinese===
 
-她的装束，同他后来画进画里的分毫不差：同样那身剪裁精致得近乎素净的黑裙，不带一点首饰镶边——同样那顶插白羽的宽檐黑帽——双手交叠在背后，像是缚在那里——雪白的赤足安安静静踏在砂砾小径上，踝上套着金镯——锁着它们的那条细金链，在熹微里微微闪。
-她微笑着，正是克拉加耶夫后来画进她肖像里的那捉摸不定的一抹笑。她对他说：
-「晚上好，安德烈·帕夫洛维奇。我不知怎么就笃定，您决不会误了约定的时辰。原谅我不伸手给您——我的胳膊缚在背后呢。」
-随后，见他朝她动了一动，她勉强地笑了，说：
-「不，不，别慌！不必给我解开。这都得这样——是他要这样。他的夜又来了。坐到我旁边来吧。」
-「您说的是谁？」克拉加耶夫问，挨着她坐下，说得又小心又惊奇。
-「我丈夫，」她安静地答。「今天是他死的周年。他正是这个时辰死的。每年，就在这一夜、这一刻，我把自己交给他的权力。每年他拣一个人，把自己的魂灵送进去；他到我这儿来，折磨我几个钟头。拦不住他。他走了，我就自由到下一年。这一回，他拣中了您。可我看得出，您惊住了——您要当我疯了。」
-「原谅我，伊琳娜·弗拉基米罗夫娜，」克拉加耶夫正要说。
-那夫人头轻轻一动，止住他，说：
-「不，我没有疯。听着！我把原委全讲给您，您会懂我的。像您这样敏感、这样肯回应的人——这样一位精妙入微的艺术家——不可能不懂。」
-一个人被当作敏感细腻的人来恳求时，自然就预备好去懂一切要他懂的了。克拉加耶夫开始觉得自己同夫人的心境相通了。他想吻她的手，致一份同情；他愉快地想着，把她那只纤小的手举到唇边。可这办不到——他只把她的臂肘轻轻握了握，聊以自慰。
+少男少女们痛哭不止，扎基尔的记号再磨灭不掉地印在他们心上。可长老们诅咒了这大胆的人。
 
+### VII / 七
 ===Original===
 
-The lady responded by an inclination of her head. Smiling uncertainly and strangely, so that it was impossible to know whether it were for happiness or a desire to weep, she said:
-“My husband was a weak and a wicked man. I cannot understand even now why I loved him and couldn’t leave him.
-“He tortured me﻿—at first timidly, but every year more openly and cruelly. He inflicted all kinds of torture on me, and he soon discovered a very simple and ordinary way. I can’t think why I put up with it. Perhaps I expected something from it﻿—but, however it may be, I became weak and wicked before him, as a humble slave.”
-And then she calmly began to tell in detail how her husband had treated her. She spoke as if it were of someone other than herself who had endured all his cruelty and mockery.
-Kragaef listened with pity and indignation, but her voice sounded so unmoved, and there was so much evil contagion in her words, that he suddenly began to feel within himself a wild desire to throw her on to the ground and beat her as her husband had done. The longer she talked and the more she described in detail how her husband had treated her, the stronger became his feeling and the greater his desire. At first it seemed to him that his anger at the shameless frankness with which she told of her sufferings, with her quiet, almost innocent cynicism, aroused this wild desire in him. But soon he understood that there was a much deeper reason for this wicked feeling.
-Was it not, in truth, the soul of the dead husband becoming incarnate in himself, the monstrous spirit of an evil, weak torturer? He was terrified at first, but soon this momentary pang of terror died away in his soul, and more powerfully there arose in him the lust for torture﻿—the evil and mean infection.
-“I endured all this,” continued the lady, “and never once did I complain. Even my spirit was unmurmuring. But one day in Springtime I became just as weak as he. A strong desire arose in me that he should die. Perhaps his cruelty was greater just then, or it may be that the beautiful white nights of Spring acted upon me in this way. I don’t know how the desire arose within me. So strange it was! I had never before been weak or wicked. Some days I struggled with the shameful wish.
+But behold, the painted palace was ready. We placed it on the shore of the river Mairure, just at the place where he walks when awaiting his victim. In the cage we put for him as a last and dainty human victim the young and beautiful Hannai, taking away her dress so as not to put him to any unnecessary trouble.
+We did not wait long. He came for his prey. We went to meet him with music and chanting. There was a strange excitement among all those who expected for the first time to see him face to face. And many felt a sweet pleasure at the thought that they would henceforth meet him openly with songs rather than as before in secret and with sorrow.
+We were all attired as for a festival, our skins annointed with sweet oils, our heads crowned with flowers and sweet-smelling herbs. Not one of us carried a weapon﻿—we obeyed the advice of the oldest, who warned us not to anger him with the sight of arms as one of us had already so foolishly done. Calmly and joyfully we went forth to meet him, singing the sacred hymns. Nearer and nearer sounded his voice, and behold at last the velvet light of our torches fell upon his face.
+We stood around the cage, leaving him a wide and open road to the door of it. But he did not enter and take his victim, but bounded into a crowd of our children and struck to earth my daughter Lotta.
+He tore the dear body of my daughter Lotta, growling with greediness, mewing with pleasure, and I looked up suddenly and I saw that he to whom we had forever bowed ourselves, and for whom we had sacrificed an infinite number of our tribe, was indeed a ferocious bloodthirsty beast, strong only because we were weak, dreadful only because we trembled before him.
+We also saw how the beast’s body was yellow with ugly blotches of black upon it, and we cried out through our wailing, “Truly it is a wild and evil beast. Now we have seen with our eyes who it is that dwells in the thickets beyond the river Mairure, and we know the miserable fate of our children who have been victims, and of Zakkir, devoured by the ferocious, senseless beast.”
+But the beast set upon us again and took another victim. We fled, and he followed after us, tearing many with his claws, and choosing for his prey the youngest and sweetest.
+On that day the beast was glutted with our blood. We shut ourselves in our huts and mourned. And we prepared to take vengeance.
 
 ===Chinese===
 
-夫人点头作答。她笑着，又恍惚又古怪，叫人分不清是幸福，还是想哭。她说：
-「我丈夫是个又软弱又恶毒的人。我到如今也不明白，我怎么爱他，怎么离不了他。
-「他折磨我——起先还怯生生，一年比一年放肆、狠毒。他对我用尽了种种酷虐，很快就找着了一条顶简单顶平常的路子。我想不通我怎么受下来。也许我盼着从中得点什么——不管怎样吧，我在他面前变得又软弱又下贱，像一个卑顺的奴隶。」
-随后她平平静静，一五一十讲起丈夫怎样待她。那口气，仿佛受这一切残忍和嘲弄的是另一个人，不是她自己。
-克拉加耶夫听着，又怜又愤；可她的嗓音那样平静，她的话里又带着那样重的恶的传染，他忽然觉出自己心里生出一股狂野的欲——想把她攤倒在地，像她丈夫那样打她。她讲得越久，把丈夫怎样待她描得越细，这感觉就越强，欲也就越大。起初他以为，是她在无耻的坦白里、以那安静的、几乎是天真的犬儒，讲自己的苦难，惹恼了他，才唤起这股狂欲。可他很快就明白，这恶感另有一个深得多的根由。
-这岂不正是那死去的丈夫的魂灵，附进了他自己的身体——那又恶又弱的虐待者的怪灵？他起先吓了一跳，可这一阵惊惧很快在魂灵里散了，更猛地在他身上起来的，是虐人的欲——那又恶又贱的传染。
-「这一切我都受了，」夫人接着说，「一次也没有抱怨过。连我的魂灵都不吭一声。可是有一年春天，我变得同他一样软弱了。我心里生出一股强烈的欲：要他死。也许那时他的残忍正更凶，也许是我们北方之城春天的白夜叫我这样。这欲怎么生出来的，我不知道。多怪啊！我从前从不软弱、从不恶毒。好些天，我同这可耻的愿望搏斗。
+可是看哪，彩画的宫殿落成了。我们把它安在迈鲁雷河岸边，正安在他等候祭品时行走的地方。笼里，我们给他放了最后一个讲究的人牲：年轻美丽的汉奈（Hannai），剥去她的衣裳，省得给他添不必要的麻烦。
+我们没等多久。他来取他的猎物了。我们奏着乐、唱着歌去迎他。所有头一回要同他面对面的人，都怀着一种异样的激动。许多人想着，从今往后可以唱着歌同他公开相会，不像从前那样偷偷摸摸、悲悲戚戚，心里一阵甜。
+大家都打扮得像过节，皮肤上涂了香膏，头上戴着花和香草。谁也不带武器——我们听了最老者的告诫，他警告我们别叫兵器的样子惹恼他，我们中间已经有一个那样愚蠢过了。我们平静而欢喜地出去迎他，唱着圣歌。他的声音越来越近；看哪，末了，我们火把的绒光落在他脸上了。
+我们围着笼子站开，给他让出一条宽宽的、通畅的路，直通笼门。可他不进笼取他的祭品，却一头扑进我们孩子堆里，把我的女儿洛塔（Lotta）扑倒在地。
+他撕扯我女儿洛塔可爱的身子，贪馋地低吼，餍足地咪叫；我猛然抬眼，看见我们永远叩拜的这位、我们献上了族里无数人的这一位，当真是一头嗜血的凶兽——他强，只因为我们弱；他可怕，只因为我们在他面前发抖。
+我们也看清了那兽的身子是黄的，满身丑陋的黑斑。我们哭喊着叫出声来：「真的是一头凶恶的野兽。如今我们亲眼看见迈鲁雷河彼岸丛林里住的是谁了；我们知道了做祭品的孩子们的可怜下场，知道了扎基尔的下场——被这凶残无知的兽吞吃了。」
+可那兽又朝我们扑来，又抓走一个。我们逃，他追，爪子撕开许多人，专拣最年幼最可爱的下口。
+那一天，那兽用我们的血喂饱了自己。我们关在茅屋里哀悼，并且准备复仇。
 
+### VIII / 八
 ===Original===
 
-I sat at the window at night, and looked out at the quiet twilight of the night of our northern city, and in grief and anger I pressed my hands together and thought with insistent evil force, ‘Die, cursed one, die!’ And it happened that he did die suddenly, on this very day, exactly at two o’clock. But I didn’t kill him﻿—oh, don’t think it was I who killed him.”
-“Mercy on us, I don’t think it!” said Kragaef, though his voice sounded almost angry.
-“He died of his own accord,” continued she. “Or perhaps it was the force of my will that sent him to his grave. Perhaps the will of man is sometimes as strong as that, eh? I don’t know. But I did not feel repentant. My conscience was clear. And I lived calmly on until the next Spring. But then my mind grew disturbed, and the clearer became the nights the worse it was with me. My distress increased more and more. At last, on the anniversary of his death, he suddenly came to me and spent many hours torturing me as he had done in life.”
-“Ah-ha, he came!” said Kragaef, with sudden malice.
-“Of course you understand,” said Mme. Omejina, “that it was not the deceased come from his grave. He was too well brought up and too much of a townsman for such a fraud as that. He knew how to arrange it differently. He took possession of the will and spirit of a man who, like yourself, came to me that night and tortured me long and cruelly. And when he went away and left me powerless from suffering, I wept as if I had been a ruined girl. But my soul was calm, and I did not think of him again until the following year. But every year when the white nights come on I am tormented with distress, and on the night of his death my torturer comes to me.”
-“Every year?” asked Kragaef, his voice hoarse with malice or agitation.
-“Every year,” said she, “somebody comes to me at this time, and every year it is as if the actual soul of my husband rejoiced in my accidental tormentor. Then, after my dreadful night, my anguish leaves me and I can live again in the world. It happens so every year. This year he wanted you to come to me. He desired me to wait for you here in this garden, dressed as I am, barefoot and with my hands bound. And I have obeyed his will, and I sit here and wait.”
-She looked at Kragaef, and on her face was that blending of expression which he afterwards represented with such art in the picture.
+The days went on. The crafty beast hid himself. There were diverse opinions held about him, but not many adhered to the ancient faith. Many rash youths perished in the jungle through incautious hunting.
+The aged for the most part reproved the youths, saying, “Foolish ones, what do you strive for? What do you want? Think what will happen if you kill him? How can we live without him? You will overthrow all the traditions of our ancestors﻿—but upon what will you rebuild our life?”
+Alack! We did not know about that, nor did we care to think. All we wished was to be rid of the cruel beast!
+And, behold, one morning there were joyful shouts ringing through the village streets, and all the children ran about crying, “The beast is wounded! The beast is dying!”
+The girls of the village clapped their hands and danced and sang, saying, “The beast is dead, is dead!”
+On the banks of the river Mairure the beast lay dying, wounded by a poisoned arrow. His green eyes burned with powerless rage, and his fearful claws tore the earth and the herbage, all defiled by his foul blood.
+Those who still feared the beast hid themselves in their huts and wept.
+But we rejoiced that day.
+We didn’t think how we were going to live.
+We did not consider who might come to the shore of the river Mairure and enslave us by another and more evil tyranny.
 
 ===Chinese===
 
-夜里我坐在窗前，望着我们北方的城那安静的夜色，又悲又愤地把两手紧紧攥在一起，执拗地、恶狠狠地想：『死吧，遭咒的，死吧！』恰巧他真的突然死了——就在这一天，正好两点钟。可不是我杀的——哦，别以为是我杀了他。」
-「天哪，我没有这样想！」克拉加耶夫说，可他的嗓音听着几乎带怒。
-「他是自己死的，」她接着说。「也许，是我意志的力送他进的坟。人的意志有时竟有这样强，是不是？我不知道。可我不曾悔。我的良心是干净的。我安安稳稳过到第二年春天。可随后我的心绪乱了；夜越亮，我越难熬。烦乱一阵紧似一阵。末了，到他死的周年，他忽然来了，用生前那一套，折磨了我好几个钟头。」
-「啊哈，他来了！」克拉加耶夫说，突然带着恶意。
-「您当然明白，」奥梅金娜太太说，「来的不是从坟里起来的死者。他教养太好，也太是个城里人，干不来这种鬼把戏。他自有别的安排。他占住了一个男人的意志和魂灵——那男人同您一样，那晚到我这儿来，把我久久地、狠狠地折磨了。他走了，把我丢在痛楚里没了力气，我哭得像个被毁了名声的姑娘。可我的魂灵是静的，第二年之前，我不再想他。可每年白夜一来，我就被烦乱煎熬；到他死的那一夜，我的虐待者就来找我。」
-「每年？」克拉加耶夫问，嗓音哑了，不知是恶意还是激动。
-「每年，」她说，「这个时节总有一个人到我这儿来；每年，都仿佛我丈夫真的魂灵在我这偶然的虐待者身上欢喜。可怕的一夜过去，我的苦就散了，我又能在世上过活。年年如此。今年，他要您来。他要我这样穿戴着，赤着脚，缚着手，在这园子里等您。我顺了他的意，坐在这里，等着。」
-她望着克拉加耶夫，脸上正是他后来以妙笔绘进画里的那融合的神情。
+日子一天天过去。狡猾的兽藏起来了。关于他，众说纷纭，可守着古老信仰的人已经不多。许多莽撞的年轻人死在丛林里，死在轻率的狩猎上。
+老人们多半责备年轻人：「糊涂东西，你们争的什么？要的什么？想想，你们杀了他，会怎样？没有了他，我们怎么活？你们要推翻祖先的全部传统——可你们拿什么重立我们的日子？」
+唉！这个我们不知道，也不愿想。我们一心只想除掉这残酷的兽！
+看哪，一天早晨，欢呼声响遍村里的街巷，孩子们满处跑着喊：「兽受伤了！兽要死了！」
+村里的姑娘们拍手、跳舞、唱歌：「兽死了，死了！」
+迈鲁雷河岸上，那兽中了毒箭，躺在那里等死。绿眼睛里烧着无力的狂怒，可怕的爪子撕着大地和草叶，全叫他的秽血玷污了。
+仍旧怕那兽的人，躲进茅屋哭泣。
+可那一天，我们欢庆。
+我们没有去想往后的日子怎么过。
+我们没有想一想，还有谁会来到迈鲁雷河岸上，用另一种更恶的暴虐奴役我们。
 
+## The Candles / 蜡烛
 ===Original===
 
-He got up with a somewhat unnecessary haste; his face had become very pale. He felt in himself an evil passion, and seizing the lady by the shoulder he cried out to her in a hoarse voice which he could not recognise as his own:
-“It’s been like this every year, and this year will be no different from the others. Come!”
-She stood up and began to weep. Kragaef, still grasping her by the shoulder, drew her towards the house, and she followed him, trembling with cold and the dampness of the gravel path under her bare feet, hastening and stumbling, feeling at each step the painful restraint of her golden chain, and making her golden anklets jangle﻿—so they passed into the house.
+There were two candles burning, and many lamps along the walls. A man was reading from an exercise-book, and others were silent and listened.
+The flames trembled. The candles also listened﻿—they liked listening; but there was a draught from somewhere, and they trembled.
+The man finished. The candles were blown out and the people went away.
+And it was just as before.
+There was one grey candle burning. A woman sat and sewed. A child slept, and coughed in his sleep. There was a draught from the walls. The candles wept white, heavy tears. The tears trickled away and froze. It began to dawn. The woman with red eyes still sewed on. She blew out the candle. She sewed on.
+And it was just as before.
+Three yellow candles were burning. A man lay in a coffin﻿—yellow and cold. Someone was reading from a book. A woman wept. The candles were dying from fear and sorrow. A crowd arrived. They sang; they flung incense. They lifted up the coffin. The candles were blown out. They went away.
+And it was just as before.
 
 ===Chinese===
 
-他站起身，起得多少有些没来由地急；他的脸很白了。他觉出身上一股恶的情欲，一把抓住夫人的肩膀，用一副连自己都认不出的哑嗓子朝她喊：
-「年年是这样，今年也同往年一样。来！」
-她站起来，哭起来。克拉加耶夫攥着她的肩，把她拽向宅子；她跟着他走，哆嗦着——冷的，还有赤脚底下湿砂砾的凉——急急匆匆，跌跌绊绊，每一步都觉出金链那痛楚的拘束，脚镯叮当乱响——就这样，他们进了宅子。
+两支蜡烛燃着，沿墙点着许多灯。一个男人在一本练习簿上念着什么，其余人静默地听。
+火苗颤抖。蜡烛也在听——它们爱听；可不知哪里来的风，它们发着抖。
+男人念完了。蜡烛吹灭了，人们散去了。
+一切照旧。
+一支灰蜡烛燃着。一个女人坐着缝衣。孩子睡着，睡梦里咳嗽。墙缝里透风。蜡烛淌下白色沉重的泪。泪水淌开去，冻住了。天开始亮了。红着眼睛的女人还在缝。她吹灭蜡烛。还在缝。
+一切照旧。
+三支黄蜡烛燃着。一个男人躺在棺材里——黄而冰冷。有人在念书。一个女人哭。蜡烛恐惧而悲伤，奄奄待尽。来了一群人。他们唱起来；撒着香。他们抬起棺材。蜡烛吹灭了。人们去了。
+一切照旧。
+
+## He Became Better / 他变好了
+===Original===
+
+There are all sorts of boys in this world, good ones and bad ones.
+Once there were two boys, a good boy and a truant. A magician came to them﻿—it was Uncle Better.
+He asked them:
+“Would you like to be better?”
+“I’d like to be better, uncle dear,” replied the good boy. “A good man is well off everywhere.”
+“There’s no need for me to be better,” said the truant. “I am good enough as I am. Too much goodness might tear my mouth apart with yawning.”
+“Well, remain a truant,” Uncle Better said to him. “As for you, my good boy, you will become so sweet that everyone will marvel at you.”
+Then he went away.
+The good boy became so sweet that he began to ooze with treacle. Hardly anyone was glad to see him. Wherever he went he made the place sticky with treacle. His mother was angry with him.
+“On account of your sweetness,” she said, “it’s impossible to keep you supplied with clothes. I’d much rather see you a hooligan.”
+The good boy enjoyed gathering in the outpour of treacle. So he remained. He grew up, and gave pleasure to others: he rolled pound horns out of paper, and poured treacle into them, and gave them to the poor.
+
+===Chinese===
+
+世上的男孩形形色色，有好的，有坏的。
+
+从前有两个男孩，一个好孩子，一个逃学的。一位魔法师来找他们——是「变好叔叔」。
+
+他问他们：
+
+「你们愿意变得更好吗？」
+
+「我愿意变得更好，亲爱的叔叔，」好孩子答。「好人到处吃香。」
+
+「我用不着变好，」逃学的说。「我现在这样就够好的了。太好心了，怕要把我无聊得嘴都打哈欠扯裂。」
+
+「那你就继续逃学去吧。」变好叔叔对他说。「至于你，我的好孩子，你会变得甜甜的，甜得人人都要称奇。」
+
+说完他就走了。
+
+好孩子变得那样甜，浑身往外渗糖蜜。见了他高兴的人寥寥无几。他走到哪儿，就把哪儿粘得一塌糊涂。他的母亲恼了他。
+
+「就冲你这身甜，」她说，「给你置衣裳都置不起。我倒宁可看你做个小无赖。」
+
+好孩子喜欢把流出来的糖蜜收拢。他就那样长住了下去。他长大了，给别人送去快乐：他拿纸卷成一磅装的喇叭筒，把糖蜜倒进去，分给穷人。
+
+## Three Gobs of Spit / 三口唾沫
+===Original===
+
+A man went by, and spat three gobs of spit.
+He walked away, the gobs remained.
+Said one of the gobs:
+“We are here, but the man is not here.”
+Said the second:
+“He has gone.”
+Said the third:
+“He came precisely for the purpose of planting us here. We are the goal of man’s life. He has gone, but we have remained.”
+
+===Chinese===
+
+一个人走过，吐了三口唾沫。
+他走远了，唾沫留了下来。
+一口唾沫说：
+「我们在这儿，那个人却不在这儿了。」
+第二口说：
+「他走了。」
+第三口说：
+「他来，正是为了把我们栽种在这儿。我们就是人生的目的。他走了，可我们留下来了。」
+
+## Fairy Tales in the Garden, and Fairy Tales at Court / 花园里的童话与宫里的童话
+===Original===
+
+There was a garden in which fairy tales grew in the beds along the paths.
+All sorts of fairy tales grew there﻿—white ones, red ones, blue ones, purple ones, and yellow ones. Some of the tales had an agreeable perfume, while others made up in beauty what they lacked in perfume.
+The gardener’s little son went every morning into the garden to delight in the fairy tales.
+He learnt them all, and often told them to his companions in the street; no common children were permitted into the garden, for it was the garden of a great queen.
+The children told about these fairy tales to their mammas and papas, and these told them to their acquaintances, until their fame spread far and wide. The queen also heard at last that fairy tales grew in her garden. She asked to see them.
+And so one early morning the gardener cut down many of the fairy tales, gathered them into a beautiful sumptuous bouquet, and sent them to Court.
+The gardener’s young son cried because they were cutting down the fairy tales, but no one would listen to him.
+As if there were not enough things that one might choose to cry about!
+The queen looked at the fairy tales, and asked in astonishment:
+“What’s interesting about them? Why do you call them fairy tales? They are the most common flowers.”
+They threw the poor fairy tales into the backyard, and gave the gardener’s little son a birching so that he should not speak such nonsense again.
+
+===Chinese===
+
+有一座花园，童话就长在小径两边的花畦里。
+
+那里长着各色的童话——白的、红的、蓝的、紫的，还有黄的。有的童话香气宜人，有的没有香气，便以颜色补足。
+
+园丁的小儿子每天早晨进园，看童话取乐。
+
+他把它们统统记熟了，常讲给街上的小伙伴听；寻常的孩子是不许进园的，因为那是位伟大女王的花园。
+
+孩子们把这些童话讲给爸爸妈妈听，爸爸妈妈又讲给熟人听，童话的名声便传得又远又广。女王末了也听说她的花园里长着童话。她要看。
+
+于是一天清早，园丁割下许多童话，扎成一束华美丰盛的花束，送进了宫。
+
+园丁的小儿子哭他们割童话，可谁也不听他的。
+
+好像世上能哭的事还不够多似的！
+
+女王看了看那些童话，诧异地问：
+
+「这有什么好玩的？你们怎么管它们叫童话？这是最平常的花嘛。」
+
+人们把可怜的童话扔进了后院，还把园丁的小儿子抽了一顿桦条，叫他往后不许再胡说。
+
+## A Marriage / 一桩婚姻
+===Original===
+
+A drop of rain fell through the air, a speck of dust lay on the ground.
+The drop wished to unite with a hard substance; it was tired of its free, active existence.
+It joined itself to the speck of dust﻿—and lay on the ground a blob of mud.
+
+===Chinese===
+
+一滴雨从空中落下，一粒尘土躺在地上。
+
+雨滴渴望同一个坚实的形体结合；它过腻了自由而活跃的日子。
+
+它同那粒尘土合在了一处——于是躺在地上的，成了一滩泥。
+
+## Captive Death / 被囚的死神
+===Original===
+
+A long time ago there lived a brave and invincible Knight.
+One day he happened to capture Death herself.
+He brought her to his strong castle, and put her in a cell.
+Death sat there﻿—and people ceased to die.
+The Knight was overjoyed, and thought:
+“Now it is well, but it is rather a worry to keep a watch on her. Perhaps it would be better to destroy her altogether.”
+But the Knight was a very just man﻿—he could not kill her without judgment.
+He went to the cell, and, pausing before the small window, he said:
+“Death, I want to cut your head off﻿—you’ve done a lot of harm upon the earth.”
+But Death was silent.
+The Knight continued:
+“I’ll give you a chance﻿—defend yourself if you can. What have you to say for yourself?”
+And Death answered:
+“I’ll say nothing just yet; let Life put in a word for me.”
+And the Knight suddenly saw Life standing beside him; she was a robust and red-checked but expressionless woman.
+And she began to say such brazen and ungodly things that the brave, invincible Knight trembled, and made haste to open the cell.
+Death went out﻿—and men began to die once more. The Knight himself died when his time came﻿—and he told no one upon the earth what that expressionless, brazen woman, Life, had said to him.
+
+===Chinese===
+
+很久以前，有一位勇敢无敌的骑士。
+
+有一天，他碰巧活捉了死神本尊。
+
+他把她带回自己坚固的城堡，关进了囚室。
+
+死神坐在里面——人们便不再死了。
+
+骑士大喜，想道：
+
+「如今好了，只是看守她颇为操心。不如索性把她除掉更好。」
+
+可骑士是个极公正的人——不经审判，他不能杀她。
+
+他走到囚室前，在那扇小窗前站住，说：
+
+「死神，我要砍你的头——你在世上作恶太多。」
+
+可死神不作声。
+
+骑士接着说：
+
+「我给你一个机会——能辩护你就辩护吧。你有什么可说的？」
+
+死神答：
+
+「我暂且什么也不说；叫生命替我说一句吧。」
+
+骑士猛然看见生命立在自己身旁；她是个结实健壮、两颊红润、却没有表情的女人。
+
+她说起话来，尽是那样厚颜、那样渎神的内容，勇敢无敌的骑士竟发起抖来，赶紧去开了囚室。
+
+死神走了出去——人们又开始死了。骑士自己，到大限来时也死了——而那个没有表情的、厚颜的女人，生命，到底对他说了些什么，他没有告诉世上任何人。
+
+## The Man Who Became Smaller / 变小了的人
+===Original===
+
+There was a man who bought some land and a house. The land was so small that if you took one step, then another you ran into the fence. The house was so small that you had to bend down to enter it.
+It made the man feel unhappy.
+An old sparrow said to him:
+“It would be a good thing if you became smaller.”
+The man replied in a very reasonable way:
+“I should be indeed glad to do so, but unfortunately I was born such a giant.”
+“You had better go to the German apothecary,” said the old sparrow, “whisper to him on the quiet, and stick a nice bit of money into his hand﻿—he will give you some reducing drops from under his microscope, and you will become a very tiny fellow.”
+The man was overjoyed, he did everything as the old sparrow told him to do, and became as small as a tin soldier.
+He arrived at his house, and on his land﻿—and everything fitted him splendidly.
+The house became large, ever so large﻿—in every room you might dance a quadrille in seven thousand pairs. He divided up the house into sections, and let them out to other little men in order to gain a large profit out of his small fortune.
+The land too became so large that when the little man went for a stroll and attempted to walk round his property he got into a terrible perspiration from fatigue. The little man then divided up the land, and built on it little kennel-cottages, let them out and made good money out of them. He made money and took it to the bank. The little man began to get fat and rich.
+But a huge crow happened to fly by, caught the little man by his collar, and took him off to its nest, to feed its tots with. The little man repented for having obeyed the old sparrow, but it was too late.
+Perhaps the old sparrow had purposely prearranged the whole thing.
+
+===Chinese===
+
+有一个人，买了块地、买了座房。那地小得很，迈一步，再迈一步，就撞上栅栏了。那房也小得很，进门得弯下腰。
+这人心里很不痛快。
+一只老麻雀对他说：
+「你要是能变小一点，那才好呢。」
+这人回答得头头是道：
+「我倒是求之不得，可惜我生来就是个巨人。」
+「那你最好去找那个德国药剂师，」老麻雀说，「悄悄跟他咬耳朵，往他手里塞上一小笔漂亮的钱——他就会从显微镜底下取几滴缩身药水给你，你就会变成一个小不点儿了。」
+这人大喜过望，一切都照老麻雀说的办，果然变得只有锡兵那么大。
+他回到自己的房子里、自己的地上——一切都合身极了。
+房子变大了，大得没边儿——每个房间里都能容七千对舞伴跳四方舞。他把房子隔成一间一间，租给别的小人，指望用这点小家当捞一大笔。
+地也变得那么大，小人儿出去散步，想绕着自己的产业走一圈，累得满身大汗。小人儿便把地分了，在上头盖起一间间狗窝似的小屋，租出去，赚了不少钱。他赚了钱，就存进银行。小人儿渐渐发福，发了财。
+可是偏偏飞来一只大乌鸦，一口叼住小人的领子，把他抓回窝里，去喂它的小乌鸦。小人儿后悔不该听老麻雀的话，可是已经晚了。
+说不定，这一切本来就是老麻雀存心安排好的。
+
+## Dotard and Dotardess / 糊涂老头与糊涂老太婆
+===Original===
+
+There once lived an old dotard and old dotardess.
+The dotard had lived five hundred years, the dotardess four hundred.
+The dotard received a big pension, and gave it to the dotardess for expenses.
+The dotard wore an under-waistcoat close to his body, the dotardess used to dye her hair.
+The dotard took snuff, and went to take steam baths﻿—the dotardess ate sweets, and went to the Russian opera.
+Once the dotard went to the bath, steamed himself, steamed himself, and oversteamed himself, and died on the bench.
+The dotardess went to the opera, called encore to the singer, shouted and shouted, and overshouted herself, and died in the gallery.
+The old dotard and dotardess were buried.
+There is nothing to grieve about: there will always be dotards and dotardesses.
+
+===Chinese===
+
+从前有一个老糊涂和一个老糊涂婆。
+
+老糊涂活了五百岁，老糊涂婆活了四百岁。
+
+老糊涂领着一笔优厚的年金，都交给老糊涂婆当开销。
+
+老糊涂贴身穿一件小马甲，老糊涂婆惯于染头发。
+
+老糊涂吸鼻烟，去洗蒸汽浴——老糊涂婆吃甜食，去看俄国歌剧。
+
+一次老糊涂去澡堂，蒸啊蒸，蒸过了头，死在了澡凳上。
+
+老糊涂婆去看歌剧，朝歌手喊「再来一个」，喊啊喊，喊过了头，死在了顶层楼座里。
+
+老糊涂和老糊涂婆给埋了。
+
+没什么可悲伤的：糊涂老头和糊涂老太婆，永远都会有。
+
+## Little Songs / 小歌
+===Original===
+
+He was quite a rake in appearance﻿—he loafed about in the streets and in the roads, sat for hours in the taverns and looked on at the jolly wenches; nothing was sacred to him, and because of that he received very little respect.
+Only sometimes he walked out to the crossroads, and began to sing; he knew such words that everything answered him at that moment﻿—the birds in the woods, and the wind in the fields, and the waves in the sea.
+The little dog, Sillybark, said:
+“It’s bad, bad! It’s all nonsense.”
+And the cunning fox said:
+“Bad, bad! He sings only earthly songs, he has forgotten God.”
+What did it matter? Everything living answered him: the birds of the woods, the waves of the sea, and the roving winds.
+
+===Chinese===
+
+他模样活脱一个浪荡子——在街上湯，在大路上闲逛，在小酒馆里一坐就是几个钟头，眼睛盯着快活的大姑娘小媳妇瞧；什么神圣的东西在他眼里都不算数，因此他也落不到多少敬重。
+只是他有时会走到十字路口，唱起歌来；他懂得那样的词句，一开口，万物都应和他——林中的鸟，田野的风，海里的浪。
+小狗「傻吠」（Sillybark）说：
+「不好，不好！全是胡唱。」
+狡猾的狐狸说：
+「不好，不好！他唱的只是尘世的歌，他把上帝忘了。」
+那又有什么要紧？凡是活着的都在应和他：林中的鸟，海里的浪，还有四处游荡的风。
 
 ## The Little Ray in the Little Cell / 小牢房里的小光线
 ===Original===
@@ -7288,680 +9345,63 @@ The poor little ray began to cry, but there was nothing left to do but to follow
 「你昨天净淘气，什么不该看的地方都探头去瞧，现在你就得在小黑牢里待着，哪怕五分钟也行。」
 可怜的小光线哭了起来，可是没有办法，只得听从太阳的吩咐。它满肚子不高兴，绷着脸，缩着身子，在黑黑的小牢房里陪那可怜的囚徒待了五分钟。可对那可怜的囚徒来说，就连这个，也是一场大大的节日。
 
-## The Little Stick / 小棍
+## The Affectionate Boy / 甜嘴的孩子
 ===Original===
 
-There is upon the earth a very wonderful little stick which will cause all things to disappear and turn your life into a dream if you touch your head with it.
-If you don’t like your life just take the little stick and put it to one of your temples﻿—and suddenly all you didn’t like will become a dream and you will start something quite new.
-Of that sort is the wonderful little stick.
+Sasha loved sweets.
+But his mother did not give him many sweets in order not to spoil his teeth.
+He thought of a way of begging some from her﻿—he knew that she had some bonbons, and so he would begin to kiss her and coax her:
+“You are my sweet little bonbon, my handsome little bonbon.”
+His mother would laugh and give Sasha a bonbon.
+Once his pockmarked uncle came and brought some honey-cakes. Sasha got up on his knees, and said coaxingly:
+“You are my lovely little honey-cake, my handsome little honey-cake!”
+But the pockmarked uncle replied:
+“I don’t like little beggars.”
+And he put the honey-cakes back into his pocket.
 
 ===Chinese===
 
-世上有一根非常奇妙的小棍，谁用它碰一碰自己的头，万物便会消失，你的一生就会变成一场梦。
-你要是不喜欢自己的日子，只消拿起这根小棍，往太阳穴上一贴——霎时间，你所不喜欢的一切都化作梦，你会开始一种全新的生活。
-这根奇妙的小棍，就是这样的东西。
+萨沙爱吃甜。
+可母亲不多给他甜的，怕糟蹋了他的牙。
+他想出一个讨甜吃的法子——他知道她藏着糖，便搂住她亲，味她：
+「你是我甜甜的小糖球，我漂亮的小糖球。」
+母亲笑一笑，给萨沙一颗糖。
+有一回，麻子舅舅来了，带来几块蜜糕。萨沙爬上他的膝头，味道：
+「你是我可爱的小蜜糕，我漂亮的小蜜糕！」
+可麻子舅舅答：
+「我不喜欢小叫花子。」
+说着把蜜糕塞回口袋里去了。
 
-## The Lump of Sugar / 一块方糖
+## They / 他们
 ===Original===
 
-There was once a landlady. She had a little key to unlock a little cupboard. In the little cupboard was a little box, and in the little box was a wee wee lump of sugar.
-And the landlady had a little doggie, and the doggie was very capricious and liked to catch hold of the end of the landlady’s skirt and tug at it.
-The landlady took her little key and opened the little cupboard, found the little box and took out the wee wee lump of sugar. The little doggie looked up at her and wagged his tail.
-But the landlady said:
-“You tugged at my skirt, Capriza Petrovna, so see this little lump of sugar, well, you shan’t have it.”
-And she put the sugar back where it was before. The little doggie repented, yes, but it was too late.
+We could see them if we liked to, though they are not at all as we are, and almost do not notice us. How indeed can we interest them?
+Once I caught sight of one.
+It was evening, and I was together with my sadness in the silent embrace of my walls.
+The minutes burned, because I did not yet know how to extinguish their consuming flame.
+And my reverie struggled helplessly on the yellow, shining boards of my floor.
+The objects importuned me, and I believed them.
+Then there was one brief moment﻿ ﻿…
+Oh, if I could only find words to describe him!
+Everything visionary, everything habitual was lit up by his light, and departed from my attention﻿—and there fell on me his unspeakable glance.
+And answering my dread, he merely said to me:
+“Don’t be afraid.”
+Then again the time came on, and the objects once more bewitched me.
 
 ===Chinese===
 
-从前有一位女房东。她有一把小钥匙，开一个小柜子。小柜子里放着一个小盒子，小盒子里放着一块小小小小的方糖。
-女房东还养着一只小狗。小狗娇气得很，最爱叼住女房东的裙角，使劲拽。
-女房东拿出小钥匙，打开小柜子，找出小盒子，取出那块小小小小的方糖。小狗仰头望着她，直摇尾巴。
-可女房东说：
-「你拽我的裙子，卡普丽莎·彼得罗夫娜，那好，这块小方糖你瞧着吧——偏不给你。」
-说着她把糖放回了原处。小狗后悔了，是的，可是已经晚了。
-
-## The Man Who Became Smaller / 变小了的人
-===Original===
-
-There was a man who bought some land and a house. The land was so small that if you took one step, then another you ran into the fence. The house was so small that you had to bend down to enter it.
-It made the man feel unhappy.
-An old sparrow said to him:
-“It would be a good thing if you became smaller.”
-The man replied in a very reasonable way:
-“I should be indeed glad to do so, but unfortunately I was born such a giant.”
-“You had better go to the German apothecary,” said the old sparrow, “whisper to him on the quiet, and stick a nice bit of money into his hand﻿—he will give you some reducing drops from under his microscope, and you will become a very tiny fellow.”
-The man was overjoyed, he did everything as the old sparrow told him to do, and became as small as a tin soldier.
-He arrived at his house, and on his land﻿—and everything fitted him splendidly.
-The house became large, ever so large﻿—in every room you might dance a quadrille in seven thousand pairs. He divided up the house into sections, and let them out to other little men in order to gain a large profit out of his small fortune.
-The land too became so large that when the little man went for a stroll and attempted to walk round his property he got into a terrible perspiration from fatigue. The little man then divided up the land, and built on it little kennel-cottages, let them out and made good money out of them. He made money and took it to the bank. The little man began to get fat and rich.
-But a huge crow happened to fly by, caught the little man by his collar, and took him off to its nest, to feed its tots with. The little man repented for having obeyed the old sparrow, but it was too late.
-Perhaps the old sparrow had purposely prearranged the whole thing.
-
-===Chinese===
-
-有一个人，买了块地、买了座房。那地小得很，迈一步，再迈一步，就撞上栅栏了。那房也小得很，进门得弯下腰。
-这人心里很不痛快。
-一只老麻雀对他说：
-「你要是能变小一点，那才好呢。」
-这人回答得头头是道：
-「我倒是求之不得，可惜我生来就是个巨人。」
-「那你最好去找那个德国药剂师，」老麻雀说，「悄悄跟他咬耳朵，往他手里塞上一小笔漂亮的钱——他就会从显微镜底下取几滴缩身药水给你，你就会变成一个小不点儿了。」
-这人大喜过望，一切都照老麻雀说的办，果然变得只有锡兵那么大。
-他回到自己的房子里、自己的地上——一切都合身极了。
-房子变大了，大得没边儿——每个房间里都能容七千对舞伴跳四方舞。他把房子隔成一间一间，租给别的小人，指望用这点小家当捞一大笔。
-地也变得那么大，小人儿出去散步，想绕着自己的产业走一圈，累得满身大汗。小人儿便把地分了，在上头盖起一间间狗窝似的小屋，租出去，赚了不少钱。他赚了钱，就存进银行。小人儿渐渐发福，发了财。
-可是偏偏飞来一只大乌鸦，一口叼住小人的领子，把他抓回窝里，去喂它的小乌鸦。小人儿后悔不该听老麻雀的话，可是已经晚了。
-说不定，这一切本来就是老麻雀存心安排好的。
-
-## The Road and the Light / 路与光
-===Original===
-
-On a long country road came people with horses and wagons, and only the stars gave them light.
-The night was a long one, but their eyes were accustomed to the darkness, and they were able to distinguish all the unevennesses and windings of the road.
-But the way being long it became dull for one of the men, and he said:
-“Hadn’t we better light lanterns so as to see the way? Then the horses will move more quickly and we shall get to our destination sooner.”
-The others believed him and lighted lanterns, and not content with that, broke off branches from the trees and made torches﻿—they even lighted bonfires, taking much trouble over the lighting of the way.
-The horses stood still. “Never mind,” said the men, “we shall get on quicker afterwards.”
-And all around them was a bright light, and the light of the stars was darkened. Then the wayfarers saw that there was not one road only, but many sidetracks and bypaths. And each road seemed to someone the shortest road to take.
-They quarrelled among themselves as to which road to take, and they separated. The morning light found them all on different ways and far from the place whither they were bound.
-
-===Chinese===
-
-一条长长的乡间大路上，走来一些赶着马车的行人，只有星星给他们照路。
-夜很长，可他们的眼睛早已惯了黑暗，路上的坑洼曲折，都辨得清清楚楚。
-可是路太长，有一个人走腻了，便说：
-「咱们不如点起灯笼来照路吧？那样马走得快，咱们也能早些到。」
-众人都信了他的话，点起了灯笼；还不满足，又折下树枝扎成火把——甚至生起篝火，不辞辛劳地把路照得亮堂堂。
-马反倒站住不动了。「不要紧，」众人说，「回头咱们会走得更快。」
-他们四下里一片亮，星光却被盖灭了。这时行人们才看清，原来路不止一条，岔道旁径有好许多。而每一条路，在某个人眼里都像是顶近的一条。
-他们为走哪条路争吵起来，吵着吵着就各奔东西了。晨光找到他们时，人人都在不同的路上，离他们原本要去的地方，已经很远很远。
-
-## The Search / 搜查
-===Original===
-
-
-
-===Chinese===
-
-（搜查）
-
-### I / 一
-===Original===
-
-The pleasant in life has a way of mixing with the unpleasant. It is pleasant to be a student of the first class, for it gives one a certain standing in the world. But even the life of a student of the first class is not free from unpleasantness.
-The first thing of which Shura was conscious when he awoke one morning was that something was tearing on his person. He felt uncomfortable. As he turned on his side he was even more clearly aware of the damage that his shirt had suffered. There was a large gap under the armpits, and presently he realized that it extended down to the very bottom.
-Shura was sad. He remembered having told his mother only the day before about the condition of his shirt.
-“Wear it another day, Shurochka,” she answered him.
-Shura frowned and said rather sadly: “Mother, it won’t stand another day’s wear. Tomorrow I shall be a ragamuffin.”
-Without looking up from her work she grumbled.
-“Let me have some peace. I have already promised you a change tomorrow evening. If you’d only be less mischievous your clothes would last longer. You’d wear out iron.”
-Shura, who was a quiet lad, growled back in reply:
-“One simply couldn’t be less mischievous than I. Only sometimes you can’t help it, and then in a reasonable sort of way.”
-His request went unheeded. And here was the consequence. His shirt was torn to its very hem. It was now good for nothing, all for want of a little foresight.
-He jumped out of bed, and ran semi-nude into the next-room, where his mother was making ready to go out to bring back some paying homework. The thought of going to school in discomfort and of waiting till evening vexed him.
-“What did I tell you?” he exclaimed. “You wouldn’t give me a shirt when I asked you yesterday. Now look what’s happened!”
-Deeply annoyed, she looked at Shura and complained.
-“Aren’t you ashamed to run about like that? I fear I’ll never drum any sense into you. You always come bothering me when I’m in a hurry.”
-Still, it was quite evident that it would not do to let the lad go in tatters. She found a brand new shirt and gave it to Shura somewhat reluctantly, as she had intended giving him one of the old ones, which were not due to arrive from the laundry until the evening.
-Shura was overjoyed. The new linen gave him a pleasant sensation, its harsh cold surface tickled the skin most pleasantly.
-
-===Chinese===
-
-生活中的快活事，总有法子跟烦恼掺和在一起。当个优等班的学生是快活的，因为这在世上多少算个体面。可就是优等班学生的日子，也免不了烦恼。
-一天早晨，舒拉醒来，头一件觉出来的事，就是身上有什么东西撕破了。他浑身不自在。一侧身，越发清楚地觉出衬衫遭的殃：腋下裂了个大口子，不多会儿他就明白，这口子一直裂到了底边。
-舒拉发愁了。他想起就在昨天，他还跟母亲提过这件衬衫的事。
-「再穿一天吧，舒罗奇卡。」她答道。
-舒拉皱起眉头，挺难过地说：「妈，它撑不过明天了。到明天我就成小叫花子了。」
-母亲手里干着活，头也不抬，嘟囔道：
-「让我清净一会儿吧。不是答应你明晚给换么。你要是少淘点气，衣裳也经穿些。铁打的衣裳也架不住你糟践。」
-舒拉本来是个安静的孩子，咕哝着回了一句：
-「我已经是不能再不淘气的了。只是有时免不了，而且都有个缘故。」
-他的请求没人理睬。这不，报应来了。衬衫裂到了底边，如今一点用处没有了——全怪少了一点先见之明。
-他跳下床，半光着身子跑进隔壁屋。母亲正在收拾，要出门去取计件活。一想到得别别扭扭地去上学、还得挨到晚上，他心里直冒火。
-「我昨天怎么跟您说的？」他嚷道。「昨天我要衬衫您不给。瞧瞧现在这样！」
-母亲又气又恼，看了看舒拉，抱怨道：
-「你这么光着身子乱跑，害不害臊？我看你是永远不懂事了。我一忙你就来搅和。」
-话虽如此，让孩子穿着破烂去上学，分明是不行的。她翻出一件崭新的衬衫，不大情愿地给了舒拉——她原打算给他一件旧的，可旧的要到晚上才能从洗衣坊取回来。
-舒拉乐坏了。新衬衫叫他浑身舒坦，那粗硬冰凉的布面蹭着皮肤，痒得说不出的受用。
-
-===Original===
-
-He laughed, and he pranced about the room as he dressed; and his mother was not there to scold him.
-
-===Chinese===
-
-他笑着，一面穿衣一面在屋里蹦蹦跳跳；母亲不在跟前，没人骂他。
-
-### II / 二
-===Original===
-
-The school, as always, seemed such a strange place. It was both gay and depressing, and hummed with a kind of unnatural industry. It was gay in the intervals between the lessons, and extremely tedious during the lessons.
-The subjects of study were most singular and useless. They concerned: folk, who had died long ago and did no good while they lived, and whom, for some unknown reason, it was necessary to recall after all these centuries, although some of the personages had never even existed; verbs, which were conjugated with something; nouns, which were declined for some purpose or other, though no use could be found for them in living speech; figures, which call for proofs of something which need not be proven at all; and much else, equally inconsequential and absurd. And there was nothing in all this that one could not do without; there was no correlation of facts, there was no straightforward answer to the eternal question: Why and Wherefore?
-
-===Chinese===
-
-学校照例显得那么古怪。它又快活又沉闷，嗡嗡响着一种做出来的勤勉。课间是快活的，课上则乏味透顶。
-学的科目顶是稀奇、顶是无用。它们讲的是：一些早已死掉的人，活着时也没干什么好事，不知为什么，隔了几百年还非得把他们想起来不可——其中有些人压根儿就没存在过；动词，得跟什么东西变位；名词，得为个什么名目变格，虽然活人说话里根本用不上；数字，要证明一些根本无须证明的东西；还有许多同样莫名其妙、荒唐透顶的玩意儿。这一切没有一样是少得了的；事实之间毫无关联，对那个永恒的问题——为什么，为了什么？——也没有一句痛快的回答。
-
-### III / 三
-===Original===
-
-That morning early, in the assembly room, Mitya Krinin asked Shura: “Well, have you brought it?”
-Shura recalled that he had promised to bring Krinin a book of popular songs. He replied: “Just a moment. I’ve left it in my overcoat.”
-He ran into the dressing-room. The bells suddenly rang out in all parts of the building, calling the students to prayer, without which the lessons could hardly be expected to begin.
-Shura made haste. He put his hand in the overcoat pocket, found nothing; then, on discovering that it was someone else’s overcoat, he exclaimed in vexation:
-“There now, that’s something new﻿—my hand in another boy’s overcoat!”
-And he began to search in his own.
-There was an outburst of derisive laughter. He looked around, startled, to find there the mischievous Dutikov, who called out in his unpleasant voice: “So, my boy, you’re going through other people’s pockets!”
-Shura growled back angrily: “It’s not your affair. Anyway, I’m not going through yours.”
-He found his book and ran back to the assembly room, where the students were already ranging themselves for the service, forming into long rows, according to height. The smaller students stood in front, near to the icons, the taller behind; and in each row, in gradation, the lads on the right were taller than those on the left. The school faculty considered it necessary for them to pray in rows, and according to height; otherwise the prayer might come to nothing. Apart from them, there was a group of boys more proficient in chanting, and the leader of these, at the beginning of each chant, changed his voice several times﻿—this was called “setting the tone.” The singing was loud, rapid, expressionless; they might have all been beating drums. The head student was reading in the prayer book the prayers which it was customary to read and not to sing﻿—and his reading was just as loud, just as expressionless. In a word, it was the same as ever.
-But after prayers something happened.
-
-===Chinese===
-
-那天一大早，在集合厅里，米佳·克里宁问舒拉：「喂，带来了没有？」
-舒拉想起自己答应过给克里宁带一本民歌集。他答道：「等一下，落在大衣里了。」
-他跑进更衣室。忽然，满楼各处的铃一齐响起来，召学生们去做祷告——不做祷告，课是断然开不成的。
-舒拉赶紧的。他把手伸进大衣口袋，什么也没摸着；再一瞧，发现那是别人的大衣，便懊恼地叫出声：
-「瞧，新鲜事——手伸到人家大衣里去了！」
-他便动手翻自己那件。
-哄的一声，爆出一片嘲笑。他吃惊地回头一看，是那个促狭鬼杜季科夫站在那里，扯着他那难听的嗓门喊：「好啊，小子，翻人家口袋来了！」
-舒拉气呼呼地回敬：「关你什么事。我又没翻你的。」
-他找到了书，跑回集合厅。学生们已经按个头高矮，排成长列，站好了祷告的队形。小个子的站前排，挨着圣像；高个子的在后面；每一行从高到矮，右边总比左边高。学校当局认定，祷告必须排队、必须按个头来，不然祷告兴许就不灵了。此外还有一组更擅长唱赞歌的孩子，每段赞歌起头，领唱的都要变几次嗓音——这叫作「定调」。唱得又响又快，毫无表情，跟敲鼓差不多。班长在祷告书里诵着照例要念不唱的祷文——念得同样响亮，同样毫无表情。总而言之，一切照旧。
-可祷告之后，出事了。
-
-### IV / 四
-===Original===
-
-Student Epiphanov, of the second class, brought with him to school that morning a pearl-handled penknife and a silver rouble, and now these were nowhere to be found. He raised a cry and went to complain.
-An investigation was started.
-Dutikov reported that he had seen Shura Dolinin going through the pockets of someone’s overcoat. Shura was called into the cabinet of the director.
-Sergey Ivanovich, the director, fixed his suspicious eyes on the lad. The old tutor, who saw an excellent chance of catching a thief, and incidentally of balancing accounts somewhat for tricks that had been played upon him by the mischievous lads, experienced malicious pleasure and pounced upon the confused, flushing lad with questions.
-“Why were you in the dressing-room during prayer?”
-“Before prayer, Sergey Ivanovich,” whimpered Shura in a voice squeaky from fright.
-“Very well, before prayer,” said the director with irony in his voice. “What I want to know is why were you there?”
-Shura explained.
-The director continued: “Very well, after a book. But why in someone else’s pocket?”
-“It was a mistake,” said Shura, distressed.
-“A nice mistake,” remarked the director dryly. “Now confess, haven’t you taken by mistake a penknife and a rouble. By mistake, mind you? Look through your pockets, my lad.”
-Shura began to cry, and said through his tears: “I haven’t stolen anything.”
-The director smiled. It was pleasant to provoke tears. Such beautiful and such large childish tears trickled down the pink cheeks in three separate streams: two streams of tears came from one eye, and only one from the other.
-“If you haven’t stolen anything why do you cry?” said the director in a bantering tone. “I don’t even say that you have stolen. I assume that you merely made a mistake: caught hold of something that came into your hand, and then forgot all about it. Suppose you look through your pockets.”
-Shura quickly drew from his pockets all the absurd trifles usually found on boys, and then turned both his pockets inside out.
-“Nothing,” he said sadly.
-The director gave him a searching look.
-“You are sure it hasn’t dropped down in your clothes somewhere﻿—the knife might have slipped into your boots, eh?”
-He rang. The watchman came.
-Shura was crying. And everything round him seemed to float in a rose mist, in the incomprehensible mental void of his degradation.
-
-===Chinese===
-
-二年级学生叶皮法诺夫，那天早晨带了一把珍珠柄小刀和一个银卢布到学校，如今这两样东西不知去向。他大喊起来，跑去告状。
-调查开始了。
-杜季科夫报告说，他亲眼看见舒拉·多利宁翻过别人大衣的口袋。舒拉被叫进了校长室。
-校长谢尔盖·伊万诺维奇把那双多疑的眼睛钉在孩子身上。那位老学监见这是个抓贼的良机，顺带还能为顽童们捉弄他的旧账出一口气，心里怀着恶毒的快意，劈头盖脸地向这个涨红了脸、慌了神的孩子问个不停。
-「祷告的时候你到更衣室去做什么？」
-「祷告之前，谢尔盖·伊万诺维奇。」舒拉吓得嗓音又尖又细，呜咽着说。
-「好吧，祷告之前。」校长话里带着讥诮。「我要知道的是，你去那儿做什么？」
-舒拉解释了。
-校长接着说：「好吧，为了一本书。可为什么伸进别人的口袋？」
-「是拿错了。」舒拉痛苦地说。
-「好一个拿错。」校长冷冷地说。「快招了吧，你不是顺手拿错了一把小刀和一个卢布？拿错的，啊？翻翻你的口袋，小子。」
-舒拉哭起来，哭着说：「我什么也没偷。」
-校长微微一笑。惹人掉眼泪是件愉快的事。那么美、那么大的孩子的泪珠，顺着粉红的脸颊淌下来，分成三股：一只眼睛里两股，另一只里才一股。
-「没偷什么，你哭什么？」校长用打趣的口吻说。「我都没说你偷。我只当你拿错了：一把抓住了到手的东西，过后就忘了。这样吧，翻翻你的口袋。」
-舒拉飞快地掏出口袋里男孩子常有的那些破玩意儿，又把两个口袋都翻了个底朝天。
-「没有。」他难过地说。
-校长把他仔细打量了一番。
-「你敢保没掉进衣裳里哪儿——刀子兴许滑进靴筒里了呢，啊？」
-他按了铃。门房进来了。
-舒拉哭着。周围的一切仿佛都漂在一片玫瑰色的雾里，漂在他那受了羞辱的、懵懂一片的心里。
-
-===Original===
-
-They turned Shura about, felt him all over, searched him. Little by little they undressed him. First they took off his boots and shook them out; they did the same with his stockings. His belt, blouse and breeches followed. Everything was shaken out and searched.
-And through all this torment of shame, through all this indignity of a degrading and needless ceremony there penetrated one resplendent ray of joy; the torn shirt was at home, and the new, clean one rustled in the coarse hands of the zealous pedagogue.
-Shura stood in his shirt, crying. Behind the door he could hear tumultuous voices and cries of joy.
-The door burst open, and a little, red-cheeked, smiling chap entered hurriedly. And through his shame, through his tears, and through his joy about the new shirt, Shura heard a confused and panting voice say:
-“It’s been found, Sergey Ivanovich. On Epiphanov himself. There was a hole in his pocket﻿—the penknife and rouble slipped down into his boot.”
-Then, suddenly, they became gentle with Shura. They stroked his head, comforted him, and helped him to dress.
-
-===Chinese===
-
-他们把舒拉转过来倒过去，浑身上下摸了一遍，搜了一遍。一点一点地，把他的衣裳剥了下来。先脱靴子抖了抖；袜子照办。接着是腰带、上衣、裤子。样样都抖过了，搜过了。
-在这场羞耻的煎熬里，在这场既屈辱又无谓的搜查仪式里，却透进一线亮堂堂的欢喜：那件破衬衫在家里，身上这件干净的崭新衬衫，正在热心学监的粗手里窸窣作响。
-舒拉穿着衬衫站着，哭着。门后他听得见乱哄哄的人声和欢叫。
-门猛地开了，一个红脸蛋、笑嘻嘻的小家伙气喘吁吁地跑进来。透过羞耻，透过眼泪，也透过新衬衫带来的欢喜，舒拉听见一个气喘吁吁的声音慌乱地说：
-「找到了，谢尔盖·伊万诺维奇。就在叶皮法诺夫自己身上。他口袋有个窟窿——小刀和卢布都滑进靴筒里了。」
-于是，他们忽然对舒拉和气起来。他们摸摸他的头，安慰他，帮他穿好衣裳。
-
-### V / 五
-===Original===
-
-Now he cried, now he laughed. At home he again cried and laughed. He complained:
-“I was entirely undressed. It would have been nice, wouldn’t it, if I had been wearing that torn shirt!”
-Later﻿—yes, what happened later? His mother would go to the director. She wished to make a scene. Afterwards she would lodge a complaint against him. But she recalled, in the street, that her boy was a non-paying student. There was no scene. Besides, the director received her pleasantly. He was so apologetic.
-The impression of his degradation remained with the boy. All its incidents had impressed themselves upon him: he had been suspected of theft, and searched, and he had stood, almost naked, undergoing the scrutiny of an officious person. Shameful? Let us, by all means, console ourselves that it is an experience useful to life.
-Weeping, the mother said: “Who knows﻿—perhaps when you grow up, something of the sort will really happen. We’ve heard of such things in our time.”
-
-===Chinese===
-
-他一会儿哭，一会儿笑。到了家，又哭又笑。他诉苦说：
-「他们把我剥得精光。幸亏我没穿那件破衬衫，要不然多好！」
-后来呢——是啊，后来怎么样了？母亲要去找校长。她想大闹一场，随后再告他一状。可她在街上一想，自己的儿子是免学费的学生。于是没有闹。再说，校长接待得很客气，一个劲儿赔不是。
-受辱的印象留在了孩子心里。种种情节都刻在他身上：他被当贼疑过，被搜过身，他几乎光着身子站在那里，受一个多事之人的审视。丢人吗？那就让我们想尽法子宽慰自己吧：这是于人生有益的一课。
-母亲流着泪说：「谁知道呢——兴许你长大了，真会遇到这样的事。我们那时候也听说过这种事。」
-
-## The Smile / 微笑
-===Original===
-
-
-
-===Chinese===
-
-微笑
-
-### I / 一
-
-### I /
-
-### I / 
-===Original===
-
-Some fifteen boys and girls and several young men and women had gathered in the garden belonging to the Semiboyarinov cottage to celebrate the birthday of one of the sons of the house, Lesha by name, a student of the second class. Lesha’s birthday was made indeed an occasion for bringing eligible young men to the house for his grown sisters’ sake.
-All were merry and smiling﻿—the older members of the party as well as the young boys and girls, who ran up and down the yellow sand of the well-kept footpaths; a pale, unimpressive boy, who was sitting alone on a bench under a lilac bush and looking silently at the other boys, was also smiling. His loneliness, his silence, and his well-worn though clean clothes, all pointed to his poverty and to his embarrassment in the company of these lively, well-dressed children. His face was timid and thin, his chest sunken, and his lean hands lay so meekly that it aroused one’s pity to look at him. Still, he smiled; but even his smile seemed pitiful; it was as though it depressed him to watch the games and the happiness of other children, or as though he were afraid to annoy others by his sad looks and his poor dress.
-He was called Grisha Igumnov. His father had died not long ago; Grisha’s mother occasionally sent her son to her rich relatives with whom he always felt depressed and uneasy.
-“Why do you sit alone? Get up and run about!” said the blue-eyed Lydochka Semiboyarinov as she passed him.
-Grisha did not dare to disobey; his heart beat violently, his face became covered with small beads of perspiration. He approached the happy, red-cheeked boys timidly. They looked at him unfriendlily as at a stranger, and Grisha himself felt at once that he was not like them: he could not speak so boldly and so loudly; and he had neither such yellow boots, nor such a round little cap with a woolly red visor turned jauntily upwards as the boy nearest to him had.
-The boys continued to talk among themselves as though there were no Grisha. Grisha stood near them in an uneasy pose; his thin shoulders stooped somewhat, his slender fingers held fast to his narrow girdle, and he smiled timidly. He did not know what to do, and in his confusion did not hear what the lively boys were saying. They finished their conversation and scattered suddenly.
-
-===Chinese===
-
-十几个男孩女孩，加上几个青年男女，聚在谢米博亚里诺夫家（Semiboyarinov）别墅的花园里，庆祝这家一个儿子的生日——那孩子叫廖沙（Lesha），二年级中学生。廖沙的生日，其实也是给他成年的姐妹们引见合适青年男子的一个由头。
-人人都快活、都笑着——年长的如此，孩子们也如此，在收拾得干干净净的小径的黄沙上跑来跑去；一个脸色苍白、不起眼的男孩，独自坐在丁香丛下一条长椅上，默默地看别的孩子，也在笑。他的孤单，他的沉默，他那身旧得发亮却干净的衣裳，都指明他的穷，指明他在这一群鲜衣怒马的孩子中间的窘迫。他的脸怯而生薄，胸口凹陷，瘦瘦的两只手安安分分地放着，看一眼就叫人可怜。可他还是在笑；可连他的笑也显得可怜；仿佛看着别的孩子的游戏和幸福，叫他心里发沉，又仿佛他怕自己愁苦的脸和寒酸的衣裳惹人不痛快。
-他叫格里沙·伊古姆诺夫（Grisha Igumnov）。父亲不久前去世了；母亲偶尔打发儿子到有钱的亲戚家去，而在那些人家里，他总是又压抑又不安。
-「干吗一个人坐着？起来跑跑呀！」蓝眼睛的莉多奇卡·谢米博亚里诺娃（Lydochka）走过他身边时说。
-格里沙不敢不听；他的心咚咚直跳，脸上沁出一层细汗。他怯生生地走向那伙快活的、红脸蛋的男孩。他们不友好地看他，像看一个生人；格里沙自己也立刻觉出他同他们不一样：他不能那样大胆、那样响亮地说话；他既没有那样的黄靴子，也没有旁边那男孩那样的小圆帽——红毛呢帽檐神气地翘着。
-男孩们只管自己说话，仿佛没有格里沙这个人。格里沙别别扭扭地站在他们近旁；瘦肩膀微微佝偻着，细手指紧紧攥住窄腰带，怯怯地笑。他不知做什么好，一慌，连那些活泼孩子说的话也没听清。他们谈完了，忽然一哄而散。
-
-===Original===
-
-Grisha, his timid, guilty smile still on his face, walked back uneasily on the sandy path and sat down once more on the bench. He was ashamed because he had walked up to the boys, yet had not spoken to anyone, and because nothing had come of it. As he sat down he looked timidly round him﻿—no one paid him the slightest attention, and no one laughed at him. Grisha grew calm.
-Just then two little girls, their arms round each other, passed him. Under their fixed stare Grisha shrank, grew red, and smiled guiltily.
-When the little girls had passed by the youngest of them, with fair hair, asked loudly: “Who’s this ugly duckling?”
-The elder girl, who was red-cheeked and black-browed, laughed and answered: “I don’t know. We had better ask Lydochka. It’s most likely a poor relation.”
-“What an absurd boy,” said the little blonde. “He spreads his ears out, and sits there and smiles.”
-They disappeared behind the bushes at the turn of the path, and Grisha no longer heard their voices. He felt hurt, and when he thought that he might have to sit there a long time, until his mother should come for him, he was sick at heart.
-A big-eyed, slender student with a stubborn crest of hair sticking up from his high forehead noticed that Grisha was sitting alone there like an orphan, and he wished to be kind to him, and to make him feel more at his ease; so he sat down near him.
-“What’s your name?” he asked.
-Grisha told him quietly.
-“And my name is Mitya,” said the student. “Are you here alone, or with anyone?”
-“With mother,” whispered Grisha.
-“Why do you sit here all by yourself?” asked Mitya.
-Grisha stirred nervously, and did not know what to say.
-“Why don’t you play?”
-“I don’t want to.”
-Mitya did not hear him so he asked: “What did you say?”
-“I don’t feel like it,” said Grisha somewhat more loudly.
-The student, astonished, continued: “Why don’t you feel like it?”
-Grisha again did not know what to say; he smiled in a lost way. Mitya was looking at him attentively. Glances of strangers always embarrassed Grisha; it was as though he feared that they might find something absurd in his appearance.
-Mitya was silent for a while, as he thought of something else that he might ask.
-“What do you collect?” he asked. “You’ve got a collection of something, haven’t you? We all collect: I﻿—stamps, Katya Pokrivalova﻿—shells, Lesha﻿—butterflies. What do you collect?”
-
-===Chinese===
-
-格里沙脸上还挂着那怯生生的、赔着小心的笑，不安地顺着沙径走回去，又坐回长椅上。他臊得慌：走到男孩们跟前，却谁也没搭上话，什么也没落着。坐下时他怯怯地四下一望——谁也没拿正眼看他，也没人笑他。格里沙定下心来。
-正这时，两个小姑娘互相摟着，从他面前走过。她们定定地盯着他看，格里沙缩了缩，红了脸，赔着笑。
-小姑娘们走过去后，小的那个金发的大声问：「这只丑小鸭是谁呀？」
-大的那个红脸蛋黑眉毛的笑了，答：「不知道。问莉多奇卡去。八成是个穷亲戚。」
-「多可笑的男孩，」小金发说。「支棱着耳朵，坐在那儿笑。」
-她们在拐弯处隐进灌木后头，格里沙听不见她们的声音了。他觉得委屈；一想到没准得在那儿一直坐到母亲来接，他心里就发苦。
-一个大眼睛的、细挑个子的学生——高高的额头上翘着一绺倔强的头发——看见格里沙像个孤儿似的独自坐在那里，想对他好一点，叫他自在些，便挨着他坐下。
-「你叫什么名字？」他问。
-格里沙轻轻告诉了他。
-「我叫米佳（Mitya），」学生说。「你一个人来的，还是同谁一起？」
-「同妈妈，」格里沙悄声说。
-「干吗一个人坐在这儿？」米佳问。
-格里沙紧张地动了动，不知说什么好。
-「怎么不去玩？」
-「不想玩。」
-米佳没听清，又问：「你说什么？」
-「不想玩，」格里沙声音略大了些。
-学生很诧异，接着问：「怎么不想玩呢？」
-格里沙又不知道说什么好了；他茫然地笑着。米佳细细打量他。生人的目光总叫格里沙发窘；他仿佛怕人家从他身上找出什么可笑的东西来。
-米佳静了一会儿，想着再找点什么问。
-「你收藏什么？」他问。「你总收藏点什么吧？我们都收藏：我——邮票，卡佳·波克里瓦洛娃（Katya Pokrivalova）——贝壳，廖沙——蝴蝶。你收藏什么？」
-
-===Original===
-
-“Nothing,” said Grisha, flushing.
-“Well, well,” said Mitya with artless astonishment. “So you collect nothing! That’s very curious.”
-Grisha felt ashamed that he was not collecting anything, and that he had disclosed the fact.
-“I, too, must collect something!” he thought to himself, but he could not decide to say this aloud.
-Mitya sat a little longer, then left him. Grisha felt a relief. But a new ordeal was in store for him.
-The nurse engaged by the Semiboyarinovs for their youngest son was strolling along the garden paths with the one-year-old child in her arms. She wished to rest, and chose the same bench upon which Grisha was sitting. He again felt uneasy. He looked straight before him, and could not even decide to move away from the nurse to the other end of the bench.
-The infant’s attention soon became drawn to Grisha’s protruding ears, and he leant forward towards one of them. The nurse, a robust, red-cheeked woman, concluded that Grisha would not mind. She brought her charge nearer to Grisha, and the pink infant caught Grisha’s ear with his fat little hand. Grisha was paralysed with confusion, but could not decide to protest. The child, laughing loudly and merrily, now let go Grisha’s ear, now caught hold of it again. The red-cheeked nurse, who enjoyed the game not less than the infant, kept on repeating: “Let’s go for him! Let’s give it to him!”
-One of the boys saw the scene, and told the other boys that little Georgik was obstreperous with the quiet boy who was sitting so long on the bench. The children gathered round Georgik and Grisha, and laughed noisily. Grisha tried to show that he didn’t mind, that he felt no pain, and that he also enjoyed the fun. But it grew harder and harder for him to smile, and he had a very strong desire to cry. He knew that he ought not to cry, that it was a disgrace, and he restrained himself with an effort.
-Happily he was soon delivered. The blue-eyed Lydochka, upon hearing the children’s boisterous laughter, went to see what had happened. She reproached the nurse: “Aren’t you ashamed to go on like this?”
-She herself had difficulty to keep from laughing at Grisha’s pitiful, confused face. But she restrained herself, and upheld her dignity as a grown young woman before the nurse and the children.
-The nurse rose and said, laughing: “Georginka did it quite gently. The boy himself didn’t say that it hurt him.”
-
-===Chinese===
-
-「什么也不收藏，」格里沙红着脸说。
-「嗬，嗬，」米佳天真地惊讶道。「你什么也不收藏！这倒新鲜。」
-格里沙为自己什么也不收藏、又把这说了出来而害臊。
-「我也得收藏点什么！」他心里想，可下不了决心说出口。
-米佳又坐了一会儿，走了。格里沙松了口气。可一场新的磨难正等着他。
-谢米博亚里诺夫家为小儿子雇的保姆，抱着那一周岁的小孩在园中小径上遛。她想歇一歇，偏偏挑中了格里沙坐的那条长椅。他又不安起来。他眼睛直直望着前面，连挪到长椅另一头去都不敢。
-婴儿的注意很快被格里沙支棱的耳朵吸引了，朝其中一只探过身去。保姆是个健壮的红脸女人，认定格里沙不会见怪，便把怀里的宝贝凑近格里沙；那粉团似的小孩伸出胖乎乎的小手，一把抓住了格里沙的耳朵。格里沙窘得僵住了，却下不了决心抗议。那孩子响亮快活地笑着，一会儿放开格里沙的耳朵，一会儿又抓住。红脸保姆玩得兴致不亚于婴儿，一迭声重复：「揍他！给他一下子！」
-一个男孩看见了这一幕，告诉别的男孩，说小乔治克（Georgik）欺负那个老坐在长椅上的闷孩子。孩子们围住乔治克和格里沙，哄笑起来。格里沙竭力装出不在乎的样子，装出不疼、也觉得好玩的样子。可他的笑越来越难挂住了，他有一股强烈的想哭的欲。他知道不能哭，哭是丢脸的，便拼命忍住。
-幸好他很快得了解救。蓝眼睛的莉多奇卡听见孩子们闹，过来看出了什么事。她责备保姆：「你害不害臊，这样闹下去！」
-她自己望着格里沙那可怜的窘脸，也差一点笑出来。可她忍住了，在保姆和孩子们面前端起大姑娘的架子。
-保姆站起来，笑着说：「乔治卡轻轻地揪的。这孩子自己也没说疼。」
-
-===Original===
-
-“You mustn’t do such things,” said Lydochka sternly.
-Georgik, unhappy because they had taken him away from Grisha, raised a cry. Lydochka took him in her arms and carried him away to quiet him. The nurse followed her. But the boys and the girls remained. They thronged round Grisha and eyed him unceremoniously.
-“Perhaps he’s got stuck-on ears,” suggested one of the boys, “that’s why he doesn’t feel any pain.”
-“I rather think you like to be held by your ears,” said another.
-“Tell us,” said the little girl with the large blue eyes, “which ear does your mother catch hold of most?”
-“His ears have been stretched out to order in a workshop,” cried a merry youngster, and laughed loudly at his own joke.
-“No,” another corrected him, “he was born like that. When he was very small he was led not by his hand but by his ear.”
-Grisha looked at his tormentors like a small beast at bay, with a fixed smile on his face, when, suddenly, wholly unexpectedly to the cheerful company, he burst into tears. Many small drops fell on his jacket. The children grew quiet at once. They became uneasy. They exchanged embarrassed glances, and looked silently at Grisha as he wiped the tears from his face with his thin hands; he appeared to be ashamed of his tears.
-“Why should he be offended?” said the beautiful, flaxen-haired Katya angrily. “Who’s done him any harm? The ugly duckling!”
-“He’s not an ugly duckling. You’re an ugly duckling yourself,” intervened Mitya.
-“I can’t stand rude people,” said Katya, growing red with vexation.
-A little, brown-faced girl in a red dress looked long at Grisha, and knitted her brows as in reflection. Then she scanned the other children with her perplexed eyes, and asked quietly:
-“Why then did he smile?”
-
-===Chinese===
-
-「不许再这样，」莉多奇卡厉声说。
-乔治克叫人从格里沙身边抱走，不乐意了，哭起来。莉多奇卡把他抱进怀里，抱走去哄。保姆跟着走了。可男孩们女孩们还围着。他们簇在格里沙四周，毫无顾忌地打量他。
-「说不定他耳朵是粘上去的，」一个男孩猜，「所以不觉得疼。」
-「我看你是喜欢叫人拎耳朵，」另一个说。
-「你说说，」那个大蓝眼睛的小姑娘说，「你妈妈最常揪你哪只耳朵？」
-「他那耳朵是作坊里定做拉伸出来的，」一个爱闹的小家伙喊，为自己的笑话大笑起来。
-「不对，」另一个纠正他，「他生来就这样。他小时候，大人不牵他手，牵他耳朵。」
-格里沙像一头被围住的小兽，望着折腾他的人们，脸上挂着一动不动的笑；忽然，全然出乎这一伙快活人意料，他放声哭了。泪珠一滴滴落在他的上衣上。孩子们立刻静了。他们不自在了，尴尬地交换眼色，默默地看格里沙用瘦手抹脸上的泪；他像是在为自己的眼泪害臊。
-「他生什么气？」美丽的亚麻色头发的卡佳气恼地说。「谁招他了？丑小鸭！」
-「他不是丑小鸭。你自己才是丑小鸭，」米佳插进来。
-「我最受不了没礼貌的人，」卡佳恼红了脸说。
-一个红裙子的小棕脸姑娘久久望着格里沙，皱着眉，像在思索。随后她用困惑的眼睛扫了扫别的孩子，轻轻地问：
-「那他刚才为什么笑呢？」
-
-### II / 二
-
-### II / 
-===Original===
-
-It was not often that Grisha’s wardrobe received important additions. His mother could not afford it; hence, every item gave Grisha great joy. The autumn cold came, and Grisha’s mother bought an overcoat, a hat and mittens. The mittens pleased Grisha more than anything else.
-On the holiday, after Mass, he put on his new things and went out to play. He loved to walk about in the streets, and he used to go out alone; his mother had no time to go out with him. She looked proudly out of the window as Grisha walked gravely by. She recalled at that moment her well-to-do relatives who had promised her so much, and had done so little, and she thought: “Well, I’ve managed it without them, thank God!”
-It was a cold, clear day; the sun did not shine with its full brightness; the waters of the canals in the city were covered with their first thin ice. Grisha walked the streets, rejoicing in this brisk cold, in his new clothes, and with his naive fancies; he always loved to dream when he was alone, and he dreamt always of great deeds, of fame, of a bright, happy life in a rich house, indeed of everything that was unlike the sad reality.
-As Grisha stood on the bank of the canal and looked through the iron railings at the thin ice that floated on the surface, he was approached by a street urchin in threadbare attire, and with hands red from the cold. He entered into conversation with Grisha. Grisha was not afraid of him, and even pitied him because of his benumbed hands. His new acquaintance informed him that he was called Mishka, but that his family name was Babushkin, because he and his mother lived with his babushka.6
-“But then what is your mother’s family name?”
-“My mother’s name?” repeated Mishka, smiling. “She’s called Matushkin, because my babushka is no babushka to her, but is her *matushka.*”7
-“That’s strange,” said Grisha with astonishment. “My mother and I have one family name; we are called the Igumnovs.”
-“That’s because,” explained Mishka with animation, “your grandfather was an *igumen*.”8
-“No,” said Grisha, “my grandfather was a colonel.”
-“All the same it’s likely that his father, or someone else was an *igumen*, and so you have all become the Igumnovs.”
-Grisha did not know who his great-grandfather was, so he said nothing, Mishka kept on eyeing his mittens.
-“You have handsome mittens,” he said.
-“New ones,” Grisha explained, with a joyous smile.
-
-===Chinese===
-
-格里沙的衣箱难得添上一件像样的东西。母亲添不起；因此每一样都给格里沙天大的欢喜。秋凉来了，母亲给格里沙买了一件大衣、一顶帽子、一副连指手套。手套最叫格里沙欢喜。
-节日那天，望过弥撒，他穿上新东西出去玩。他爱在街上溜达，向来是一个人出去；母亲没有工夫陪他。格里沙一本正经地从窗前走过时，她骄傲地从窗口望着。那一刻她想起那些答应了她许多、却做得极少的有钱亲戚，心想：「瞧，没有他们我也对付过来了，谢天谢地！」
-那天又冷又晴；太阳不十分亮；城里的运河罩上了头一层薄冰。格里沙在街上走，为这干冷的天气欢喜，为新衣裳欢喜，也为他那天真的幻想欢喜；他独自一人时总爱做梦，梦的永远是大事业、名声、富宅子里光明幸福的生活——总之，一切不像这愁苦现实的东西。
-格里沙正立在运河岸边，隔着铁栏杆看水面上漂的薄冰，一个街头野孩子凑了过来，衣裳破烂，两手冻得通红。他同格里沙攀谈。格里沙不怕他，还因为那双冻僵的手可怜他。新相识告诉他，他叫米什卡（Mishka），姓巴布什金（Babushkin），因为他同妈妈住在奶奶（babushka）家。6
-「那你妈妈姓什么？」
-「我妈妈？」米什卡笑着重复。「她叫马图什金娜，因为奶奶对她可不是奶奶，是她的妈妈（matushka）。」7
-「真怪，」格里沙吃惊地说。「我同妈妈是一个姓；我们都姓伊古姆诺夫。」
-「这是因为，」米什卡起劲地解释，「你爷爷当过修道院院长（igumen）。」8
-「不对，」格里沙说，「我爷爷是上校。」
-「反正多半是他的爸爸，或是别的什么人当过修道院院长，你们才都成了伊古姆诺夫家。」
-格里沙不知道自己的曾祖父是谁，就没言语。米什卡一直盯着他的手套看。
-「你这手套真俊，」他说。
-「新的，」格里沙喜滋滋地笑着解释。
-
-===Original===
-
-“It’s the first time I’ve put them on; d’you see, here is a little string drawn through!”
-“Well, you’re a lucky one! And are they quite warm?”
-“Rather!”
-“I have also mittens at home, but I haven’t put them on because I don’t like them. They are yellow, and I don’t like yellow ones. Let me put yours on, and I’ll run along and show them to my babushka, and ask her to get me a pair like them.”
-Mishka looked at Grisha pleadingly, and his eyes sparkled enviously.
-“You won’t keep me waiting long?” asked Grisha.
-“No, I live quite near here, just round the corner. Don’t be afraid! Upon my word, in a minute!”
-Grisha trustfully took off his mittens and gave them to Mishka.
-“I’ll be back in a minute, wait here, don’t go away,” exclaimed Mishka, as he ran off with Grisha’s mittens. He disappeared round the corner, and Grisha was left waiting. He did not imagine that Mishka would fool him; he thought that he would simply run home, show his mittens, and return with them. He stood there long and waited, and Mishka did not even dream of returning.
-The short autumn day was already darkening; Grisha’s mother, restless because of her boy’s long absence, went out to look for him. Grisha at last understood that Mishka would not return. The poor boy turned sadly toward home and he met his mother.
-“Grisha, what have you done with yourself?” she asked, angry and glad at finding her son.
-Grisha did not reply. He seemed embarrassed as he rubbed his hands, red with cold. His mother then noticed that he did not wear his mittens.
-“Where are your mittens?” she asked angrily, as she searched his overcoat pockets.
-Grisha smiled and said: “I lent them to a boy for a short time, and he didn’t bring them back.”
-
-===Chinese===
-
-「头一回戴；你瞧，这儿还穿着一根小绳！」
-「嗬，你真走运！暖和吗？」
-「那还用说！」
-「我家也有手套，可我没戴，因为我不喜欢。黄的，我不喜欢黄的。借我戴戴，我跑去给奶奶看看，叫她也给我弄这么一副。」
-米什卡眼巴巴地望着格里沙，眼里羡慕地放光。
-「你可别叫我久等？」格里沙问。
-「不，我家就在这儿附近，拐过弯就是。别怕！真的，马上就回！」
-格里沙信了，脱下手套给米什卡。
-「马上就回，你在这儿等着，别走开，」米什卡一边喊，一边带着手套跑了。他拐过弯不见了，格里沙留在那儿等。他没想米什卡会耍他；他想他不过跑回家，把手套给他们看看，就戴回来。他站了许久许久地等，米什卡压根儿没打算回来。
-短短的秋日已经黑了；母亲见儿子久久不归，心里不安，出来找他。格里沙到底明白米什卡不会回来了。可怜的男孩怏怏地转身回家，迎面遇见了母亲。
-「格里沙，你野到哪儿去了？」她又气又喜地问。
-格里沙不答。他握着冻红的手，一脸的窘。母亲随即发觉他手上没戴手套。
-「手套呢？」她一面翻他大衣口袋，一面气冲冲地问。
-格里沙笑着说：「借给一个男孩戴一会儿，他没送回来。」
-
-### III / 三
-
-### III / 
-===Original===
-
-Years passed after years. The bold and pushing children who once had gathered on Lesha Semiboyarinov’s birthday became bold and pushing men and women, and the urchin who had fooled Grisha, it goes without saying, found his way in life﻿—while Grisha, of course, became a failure. As in his childhood, he went on dreaming, and in his dreams he conquered his kingdom; but in real life he could not protect himself from any enterprising person who pushed him unceremoniously out of his way. His relations with women were equally unsuccessful, and his fainthearted attentions were not once rewarded by a responsive feeling. He had no friends. His mother alone loved him.
-Igumnov rejoiced when he found a position at a small salary, because his mother could live calmly now without worrying about a crust of bread. But his happiness was of short duration; soon his mother died. Grisha fell into depression, lost his spirits. Life seemed to him to be aimless. Apathy took hold of him; he had no interest in his work. He lost his place, and was soon in great need.
-Igumnov finally pawned his last possession, his mother’s ring; as he walked out of the place he smiled﻿—and his smile kept him from bursting into tears of self-pity.
-He had to see various people and to ask them for work. But Igumnov was not good at this. He was backward and quiet, and he experienced a helpless confusion that prevented him from persisting in his dealings with men. While yet on the stairway of a man’s house a fear would seize him, his heart would beat painfully, his legs would grow heavy, and his hand would stretch toward the bell irresolutely.
-During one of his most depressing and hungry days Igumnov sat in the sumptuous private office of Aleksei Stepanovich Semiboyarinov, the father of the same Lesha whose birthday party remained memorable to him. Igumnov had already sent a letter to Aleksei Stepanovich: after all it was much easier to ask on paper than by word of mouth. And now he came for his answer.
-From the restless, solicitous manner of Semiboyarinov, a small, dry, old man, with closely-cut, silver-grey hair, he guessed that he would have a refusal. This made him feel wretched, but he could not help smiling an artless pleasant smile, as though he wished to show that it did not matter in the least, that he really did not count on anything. The smile evidently irritated Semiboyarinov.
-
-===Chinese===
-
-一年年过去。当年聚在廖沙·谢米博亚里诺夫生日会上的那些又胆大又霸道的孩子们，长成了又胆大又霸道的男女；耍了格里沙的那个野孩子，不用说，在生活中闯出了路——格里沙呢，自然是落魄了。同小时候一样，他还在做梦，梦里他征服了他的王国；可现实生活里，随便哪个野心家不客气地把他挤到一旁，他都招架不住。他同女人的关系同样不顺，他怯生生的殷勤，一次也没有换来回应的情意。他没有朋友。只有母亲爱他。
-伊古姆诺夫找到了一个薪水微薄的位子，很欢喜，因为母亲从此可以安心，不必为一口面包发愁。可他的好景不长；不久母亲死了。格里沙消沉下去，没了精气神。生活在他眼里没了目的。一种麻木攫住了他；他对工作没了兴致。他丢了差事，很快陷入穷困。
-伊古姆诺夫末了当掉了他最后的一样东西——母亲的戒指；走出当铺时他微笑着——那笑拦住了他，没叫他涌出一场自怜的泪。
-他得见各样的人，向他们求事。可这他不内行。他木讷、寡言，一到人跟前就一阵无依无靠的慌乱，叫他没法把事情坚持到底。还没上人家的楼梯，一阵恐惧就攫住他，心痛苦地跳，两腿发沉，手朝门铃伸过去，又缩回来。
-在他顶消沉、顶饥饿的一天，伊古姆诺夫坐在阿列克谢·斯捷潘诺维奇·谢米博亚里诺夫（Aleksei Stepanovich Semiboyarinov）华丽的私室里——正是那家廖沙的父亲，廖沙的生日会他至今记得。伊古姆诺夫先给阿列克谢·斯捷潘诺维奇去过一封信：毕竟纸面上求人，比嘴上容易得多。他如今是来听回音的。
-谢米博亚里诺夫是个干瘦的小老头，剪得短短的银灰头发；从他不安的、关切的样子，伊古姆诺夫猜到要吃闭门羹。这叫他心里发苦，可他还是挂出一个天真的、讨好的笑，仿佛想表明：这毫无关系，他本来就没抱什么指望。这笑显然惹恼了谢米博亚里诺夫。
-
-===Original===
-
-“I’ve got your letter, my dear fellow,” said he at last in his dry, deliberate voice. “But there’s nothing that I can see just now.”
-“Nothing?” mumbled Igumnov, growing red.
-“Absolutely nothing, my dear fellow. Every place is taken. And I don’t see anything in prospect for the near future. Perhaps something might be done for you at New Year.”
-“I’ll be glad of a chance even then,” said Igumnov, smiling in such a way as to suggest that a mere eight months was of no account to him.
-“Yes, I’ll be very glad to do something then. If it depended upon me you’d get your place today. I’d like very much to be of use to you, my good man.”
-“Thank you,” said Igumnov.
-“But tell me,” asked Semiboyarinov sympathetically, “why did you leave your old place?”
-“They found no use for me,” answered Igumnov, confused.
-“No use for you? Well, I hope we’ll find some use for you. Let me have your address, my good fellow.”
-Semiboyarinov began to rummage on his table for a piece of paper. Igumnov just then caught sight of his own letter under a marble paperweight.
-“My address is in the letter,” he said.
-“So it is!” said his host briskly. “I’ll make a note of it.”
-“I have the habit,” observed Igumnov, rising from his place, “always to write my address at the beginning of a letter.”
-“A European habit,” commended his host.
-Igumnov took his leave and went out smiling, proud of his European habits, which, however, did not prevent him from feeling hungry. He was almost glad that the unpleasant conversation was at an end. He recalled all the polite words, and especially those that contained the promise; foolish hopes awakened in him. But a few minutes later, as he was walking in the street, he realized that the promise would come to nothing. Besides, it was made for the future, and he had need of food now, and he must go to his lodgings with a heavy heart﻿—what would his landlady say? What could he say to her?
-Igumnov began to walk more slowly, then he turned in the opposite direction. Lost in gloom, he walked on, pale and hungry, through the noisy streets of the capital, past busy satiated people. His smile vanished. The look of dark despair gave a certain significance to his usually little expressive features.
-He was now close to the Niva. The huge dome of the Isakiyevski Cathedral glowed golden in the wide expanse of blue sky.
-
-===Chinese===
-
-「你的信我收到了，老弟，」他末了用干巴巴、字斟句酌的嗓音说。「可眼下我看不出有什么。」
-「没有什么？」伊古姆诺夫喃喃地红了脸。
-「完全没有，老弟。位子都满着。近期也看不出有什么指望。兴许新年前后能给你想点办法。」
-「到那时我也乐意等，」伊古姆诺夫说，笑得叫人觉得，区区八个月在他不算一回事。
-「是，到那时我很乐意帮你一把。这事要是依我，你今天就上位子。我很想帮上你的忙，老弟。」
-「谢谢您，」伊古姆诺夫说。
-「不过你倒说说，」谢米博亚里诺夫关切地问，「你怎么丢了从前的差事？」
-「人家用不着我了，」伊古姆诺夫窘着答。
-「用不着你？嗯，希望我们用得着你。把你的地址留下，老弟。」
-谢米博亚里诺夫开始在桌上翻纸。伊古姆诺夫恰好一眼瞥见，自己那封信就压在大理石镇纸底下。
-「地址在信上写着呢，」他说。
-「可不是！」主人爽快地说。「我记下了。」
-「我有个习惯，」伊古姆诺夫从座位上起身，说，「写信总把地址写在信头上。」
-「欧洲式的习惯，」主人夸道。
-伊古姆诺夫笑着告辞出来，为自己这欧洲式的习惯得意——可这习惯拦不住他肚子饿。那场不痛快的谈话总算完了，他几乎有些高兴。他把那些客气话回想了一遍，尤其是带许诺的那几句；愚蠢的希望在他心里醒了。可几分钟后，走在街上，他明白那许诺是一场空。再说，那许诺是给将来的，他眼下就要吃的；他得怀着沉重的心回住处——女房东会说什么呢？他对她说什么好呢？
-伊古姆诺夫越走越慢，随后掉头朝相反的方向去了。他失魂落魄地走着，苍白，饥饿，穿过首都喧闹的街，走过忙碌餍足的人群。他的笑不见了。阴沉绝望的神色，给他平日少有表情的脸添了一种分量。
-他如今走近了涅瓦河。伊萨基耶夫斯基大教堂巨大的穹顶，在广阔的蓝天里泛着金光。
-
-===Original===
-
-The large open squares and streets were enveloped in the gentle, scarcely perceptible, dust-like haze of the rays of the setting sun. The din of carriages was softened in these magnificent open spaces. Everything seemed strange and hostile to the hungry, helpless man. The beautiful, rich-coloured fruits behind the shop windows could not have been more inaccessible if they were under the watch of a strong guard.
-Children were playing merrily in the green square. Igumnov looked at them and smiled. Unpleasant memories of his own childhood tormented him with an intense pity for himself. He reflected that it was only left to him to die. The thought frightened him. And again he reflected: “Why shouldn’t I die? Wasn’t there a time when I did not exist? I shall have rest, eternal oblivion.”
-Fragments of wise strange thoughts came to him and soothed him.
-Igumnov was now on the embankment. He leant against the granite parapet and watched the restless waters of the river. A single move, he thought, and everything would be ended. But it was terrible to think of drowning, of struggling with one’s mouth full of water, of being strangled by these heavy, cold sweeps of water, of battling helplessly, and of at last sinking from sheer exhaustion to the bottom, there to be carried by the undercurrents, and at last to be cast out, a shapeless corpse, upon some coast of the sea.
-Igumnov shivered and moved away from the river. He suddenly espied not far away his former colleague Kurkov. Smartly dressed, cheerful and self-satisfied, Kurkov was walking slowly and swinging a thin cane with a fancy handle.
-“Ah, Grigory Petrovich!” he exclaimed, as though he were glad of the meeting. “Are you strolling, or are you on business?”
-“Yes, I’m strolling, that is on business,” said Igumnov.
-“I think we are going the same way?”
-They walked on together. Kurkov’s cheerful chatter only intensified Igumnov’s mood. Moving his shoulders nervously he addressed Kurkov with sudden resolution: “Nikolai Sergeyevich, do you happen to have a rouble on you?”
-“A rouble?” said Kurkov in astonishment. “Why do you want it?”
-Igumnov flushed, and began to explain in stammers. “You see, I﻿ ﻿… just one rouble is lacking.﻿ ﻿… I have to get something﻿ ﻿… something, you see.﻿ ﻿…”
-He breathed heavily in his agitation. He grew silent, and smiled a pitiful, fixed smile.
-
-===Chinese===
-
-开阔的广场和街道，笼在落日光线那温柔的、几乎看不见的、粉尘似的薄霭里。车马的喧声，在这些壮丽的开阔地里柔和下去。这又饿又无助的人觉得，样样都陌生，样样都与他为敌。橱窗后那些美丽的、色彩浓艳的水果，纵有重兵看守，也不过这样够不着。
-孩子们在绿广场上快活地玩。伊古姆诺夫望着他们，笑了。他自己童年的不快活的记忆，夹着对自己的痛惜，磨折着他。他想，摆在他面前的只有死了。这念头吓了他一跳。可他又想：「为什么不该死？我不是也有过不存在的时候吗？我将得到安息，永恒的遗忘。」
-智慧的古怪念头的断片飘到他心里，安抚着他。
-伊古姆诺夫走上河堤。他倚着花岗石栏，看河水不安地流。只消一动，他想，一切就完了。可一想到溺水的滋味——满口的水，挣扎，叫这一记记又重又冷的水头勒住喉咙，无望地扑腾，末了脱力沉底，叫潜流卷走，末了化作一具不成形的尸首，抛上海边的什么岸——就可怕。
-伊古姆诺夫一哆嗦，从河边走开。他忽然远远认出了从前的同事库尔科夫（Kurkov）。库尔科夫穿得漂漂亮亮，快活而自得，慢慢走着，摆一根花头手杖的细手杖。
-「啊，格里戈里·彼得罗维奇！」他喊，像为这次相逢高兴。「散步呢，还是有事？」
-「是，散步，也就是说，有事，」伊古姆诺夫说。
-「咱们好像顺路？」
-两人一道走。库尔科夫快活的絮叨只叫伊古姆诺夫的心境更沉。他肩膀紧张地动了动，忽然下了决心，对库尔科夫说：「尼古拉·谢尔盖耶维奇，您身上碰巧有一卢布吗？」
-「一卢布？」库尔科夫惊讶地说。「你要它做什么？」
-伊古姆诺夫红了脸，结结巴巴地解释：「是这样的，我……就差一卢布。……我得买点……买点什么，您知道。……」
-他激动得喘不上气。他不言语了，挂出一个可怜的、僵住的笑。
-
-===Original===
-
-“That means I shan’t get it back,” thought Kurkov.
-And now he spoke no longer in the same careless tone as before.
-“I’d like to, but I haven’t any spare cash, not a copeck. I had to borrow some yesterday myself.”
-“Well, if you haven’t it, you can’t help it,” mumbled Igumnov, and continued to smile. “I’ll simply have to get along without it.”
-His smile irritated Kurkov, perhaps because it was such a pitiful, helpless affair.
-“Why does he smile?” thought Kurkov in vexation. “Doesn’t he believe me? Well, I don’t care if he doesn’t﻿—I don’t own the Government exchequer.”
-“Why don’t you come in sometimes and see us?” he asked Igumnov in a careless, dry manner, as he looked elsewhere.
-“I am always meaning to. Of course I’ll come in,” answered Igumnov in a trembling voice. “What about today?”
-There rose before him a picture of the cosy dining-room of the Kurkovs, the hospitable hostess, the samovar on the table and the various tasty titbits.
-“Today?” asked Kurkov in the same careless, dry voice. “No, we shan’t be home today. But do step in some day before long. Well, I must turn up this lane. Goodbye!”
-And he made haste to cross the wooden walk of the embankment. Igumnov looked after him, and smiled. Slow, incoherent thoughts crept through his brain.
-As Kurkov disappeared up the lane Igumnov again approached the granite parapet, and, trembling in cold terror, began slowly and awkwardly to climb over it.
-There was no one near.
-
-===Chinese===
-
-「这就是说，有去无回，」库尔科夫想。
-他的话音立刻不再是先头那副满不在乎了。
-「我倒想借，可我一个闲钱也没有，一个戈比也没有。昨天我自己还张口借了呢。」
-「嗯，您没有，那也没法子，」伊古姆诺夫咕哝着，还在笑。「我就这么对付吧。」
-他的笑惹恼了库尔科夫，也许就因为这笑是这样一副可怜无助的相。
-「他笑什么？」库尔科夫恼火地想。「不信我？不信拉倒——国库又不是我开的。」
-「怎么不上我们家坐坐？」他心不在焉地望着别处，随口干巴巴地问伊古姆诺夫。
-「一直想去。当然要去，」伊古姆诺夫声音发颤地答。「今天去怎么样？」
-他眼前浮起库尔科夫家那间舒适的饭厅，好客的主妇，桌上的茶炊，各样可口的小吃。
-「今天？」库尔科夫还是那副随口的、干巴巴的腔调。「不，今天我们不在家。改天务必来一趟。好，我打这条巷子拐了。再见！」
-说罢他急急跨过河堤的木便道。伊古姆诺夫望着他的背影，微笑着。迟缓的、不连贯的念头爬过他的脑子。
-库尔科夫的背影在巷子里消失了，伊古姆诺夫又走回花岗石栏，冷冷地恐惧着，哆嗦着，开始慢慢地、笨拙地朝栏杆外爬。
-近旁一个人也没有。
-
-## The Sweet-Scented Name / 芬芳的名字
-===Original===
-
-A little peasant girl lay ill in her bed. And in heaven God called an angel to His side and bade her go down to earth and dance before the little girl and amuse her. But the angel thought it unbecoming to her dignity to dance before the people of the earth.
-And God knew the proud thoughts of the angel and ordained a punishment for her. She was born into the world of men and became a little child there﻿—a princess in a royal house﻿—and she forgot all that she had known of heaven and her former life, forgot even her own name.
-Now the angel had been called by a name of purity and fragrance, and the people of the earth know no such names as these. So when she became an earthly princess she had only a human name, and was called the Princess Margaret.
-When the little princess grew up she often felt as if she wanted to remember something she had once known, but she could not think what it might be, and she became unhappy because she could not remember.
-One day she asked her father:
-“How is it we cannot hear the sunshine?”
-The king smiled at the question, but he could not answer it, and the little princess looked very grieved.
-Another day she said to her mother:
-“The roses smell very sweet; how is it I cannot see their scent?”
-And when her mother laughed at the strange question the princess felt sadder than ever.
-Some time afterwards she came to her nurse and said:
-“How is it that names are not sweet-scented?”
-The old nurse laughed at her, and again the princess was grieved that no one could answer any of her questions. Then a rumour went about the land that the king’s daughter was different from other people, and that her mind was weak. And everybody tried to think of some means to cure her and make her well.
-She was a quiet and melancholy child, and was always asking strange and unusual questions. She was thin and pale, and no one thought her beautiful. But she grew older, and at last the time came for her to marry. Many young princes came to her father’s court to woo her, but when she began to talk to them no one wanted to have her as a wife. At last a prince named Maximilian arrived, and when the princess saw him she said to him:
-“With us human beings everything seems quite separate from other things﻿—I can only *hear* words, I cannot smell them; and though I can see flowers and smell their scent, yet I cannot hear them.
-
-===Chinese===
-
-一个农家小姑娘病倒在床上。天上，上帝唤来一位天使，吩咐她下凡到人间，到小姑娘面前跳舞，逗她欢喜。可天使觉得，在凡人面前跳舞，有失她的体面。
-上帝知道天使起了骄傲的念头，便给她降下惩罚。她投生到人间，成了一个小小的人——王宫里的一位公主——把天上的事、前世的种种忘得一千二净，连自己的名字也忘了。
-这位天使原本有一个纯洁芬芳的名字，而世上的人不知道这样的名字。她成了人间的公主，便只有一个人间的名字，叫作玛格丽特公主。
-小公主长大了，常常觉得自己想要记起一件早就知道的事，却怎么也想不起是什么，为这想不起，她闷闷不乐。
-有一天她问父王：
-「为什么我们听不见阳光？」
-国王听了这问题直笑，可他答不上来，小公主满脸愁容。
-又有一天，她对母后说：
-「玫瑰这么香；为什么我看不见它们的香味？」
-母后笑她问得古怪，公主比先前更难过了。
-过了些日子，她到保姆跟前，问：
-「为什么名字没有香味呢？」
-老保姆也笑她。没有人答得出她任何一个问题，公主又难过起来。于是国内纷纷传说，国王的女儿跟别人不一样，脑子不健全。人人都想方设法要治好她。
-她是个安静忧郁的孩子，总问些稀奇古怪的问题。她又瘦又白，没人觉得她好看。可她渐渐大了，终于到了出嫁的年纪。许多年轻王子到她父亲的宫廷来向她求婚，可她一开口同他们说话，就没有一个再想要她为妻了。后来来了个王子，名叫马克西米利安，公主一见他，就对他说：
-「我们人啊，样样东西好像都同别的隔开了——话语我只能*听见*，闻不着；花朵我能看见、能闻香，却听不见它们。
-
-===Original===
-
-It makes life dull and uninteresting, don’t you think?”
-“What would make life more beautiful for you?” said Maximilian.
-The princess was silent for some time, but at last she said, “I should so much like to have a sweet-smelling name.”
-“Yes, fair princess,” said he, “the name Margaret is not nearly good enough for you. You ought to have a name of sweet fragrance, but there are no such names known upon the earth.” Then the poor little princess wept sad tears, and Maximilian felt very sorry for her, and he loved her more than anyone else in the whole world. He tried to comfort her by saying, “Do not weep, dear princess. I will try and find out if there are such names, and come and tell you of them.”
-The princess smiled through her tears and said, “If you can find for me a name which gives forth a sweet odour when it is spoken, then I will kiss your stirrup-leather.” And she blushed as she said this, for she was a princess and very proud.
-Hearing this, Maximilian grew bolder and said, “And will you then be my wife?” And the princess answered that she would.
-So Maximilian departed to search throughout all the world until he found a name which would give forth a sweet fragrance and perfume the air when it was spoken. He travelled into far lands and made inquiries of rich and poor, learned and ignorant; but everybody laughed at his quest, and told him he had set out upon a foolish errand. At last, after long journeying, he came again to the town where the princess dwelt. Just outside the town was a peasant’s cottage, and at the door stood an old white-haired man. As soon as Maximilian saw him he thought in his heart “the old man will know,” and he went up to him and told him of his quest, and how he was in search of a sweet-smelling name.
-The old man looked up gladly and answered at once, “Yes, yes; there is such a name﻿—a holy and spiritual name it is. I myself do not know this name, but my little grandchild has heard it.”
-So Maximilian went with the old man into the poor cottage, and there he saw a little peasant girl lying ill in her bed. The old man went up to her and said, “Doonia, here is a gentleman who wants to know the holy name you told me of; can you remember it and tell him?”
-The little girl looked joyfully at Maximilian and smiled sweetly at him, but she could not remember the wonderful name.
-
-===Chinese===
-
-这样日子就过得又乏味又没意思，你说是不是？」
-「什么能让日子对你变得更美呢？」马克西米利安问。
-公主沉默了好一会儿，末了说：「我多想有一个香喷喷的名字啊。」
-「是啊，美丽的公主，」他说，「玛格丽特这名字实在配不上你。你该有个芬芳的名字，可世上没有人知道这样的名字。」可怜的小公主落下伤心的泪，马克西米利安心里怜惜极了，他爱她胜过世上一切人。他安慰她说：「别哭，亲爱的公主。我去打听打听有没有这样的名字，找到就来告诉你。」
-公主破涕一笑，说：「你要是能替我找到一个说出口就吐露芬芳的名字，我就亲你的马镫皮带。」说这话时她红了脸，因为她是公主，性子很高傲。
-听了这话，马克西米利安胆子壮了，问：「那你就肯做我的妻子吗？」公主说，她肯。
-于是马克西米利安动身走遍天下，去寻一个说出口便香气四溢、满室生香的名字。他走了许多远邦异国，向富人穷人、博学的无知的一一打听；可人人都笑他这桩事，说他干的是件傻差事。走了许久许久，他终于又回到公主住的城。城外有座农舍，门口站着一个白头发老头儿。马克西米利安一见他，心里就想：「这老人准知道。」他走上前去，把自己的来由讲给他听，说他要寻一个芬芳的名字。
-老人欢喜地抬起头，立刻答道：「有，有；有这么一个名字——一个神圣属天的名字。我自己不知道，可我的小孙女听见过。」
-马克西米利安跟着老人进了那座破农舍，看见一个农家小姑娘病倒在床上。老人走到她跟前说：「杜妮娅，来了一位先生，想知道你跟我讲过的那个圣名；你还记得么，能告诉他么？」
-小姑娘欢喜地望着马克西米利安，朝他甜甜地笑，可那个奇妙的名字，她想不起来了。
-
-===Original===
-
-She told the prince that in a dream an angel had come to her and danced before her, and as she watched the angel she saw that his garment was of many colours, like a soft rainbow. Then the angel had talked to her, and had told her that soon another angel would come and visit her and would dance before her in still more beautiful colours than those she had seen. He told her the angel’s name, and as she heard the name she smelt a delicious fragrance, and all the air was filled with a sweet scent. “But now,” said the child, “I cannot remember that wonderful name, though it still makes me happy to think about it. If only I could remember it and say it myself I think I should be quite well again. But the beautiful angel will soon come, and then I shall remember the name.”
-Maximilian went away to the palace and told the princess all that had befallen him, and she came with him to the cottage to visit the sick girl. As soon as she saw the child she was filled with pity for her, and sat down by her side and petted her, and tried to think of something that would amuse her and make her forget her pain.
-By and by she got up and began to dance before the sick child, clapping her hands together, and singing. And as the little girl watched the princess she saw all kinds of lovely colours and heard many beautiful sounds. She felt very happy, and she laughed aloud in her happiness. And suddenly she remembered the name of the angel and spoke it aloud. And all the cottage was filled with a sweet scent as of flowers.
-Then the princess remembered all she had been trying to recall, and she knew that the sweet-scented name that she had been seeking was her own heavenly name, and she remembered why she had been sent upon the earth.
-The little peasant girl soon became quite well, and the princess married Maximilian and lived with him happily on the earth until the time came for her to return to her heavenly home and God’s eternal kingdom.
-
-===Chinese===
-
-她告诉王子，梦里来过一位天使，在她面前跳舞；她望着那天使，看见他的衣裳五光十色，像一道柔和的虹。后来天使对她说话，告诉她不久还会有一位天使来看她，穿比她见过的更美的颜色，在她面前跳舞。天使告诉了她那位天使的名字，她一听见那名字，就闻到一股妙不可言的香气，满空气都甜丝丝的。「可是现在，」孩子说，「那个奇妙的名字我想不起来了，不过想想它，我还是快活。要是我能想起来、亲口说出来，我想我的病就全好了。反正那位美丽的天使快来了，到那时我就会记起那名字。」
-马克西米利安回到宫里，把自己的遭遇统统告诉了公主，公主随他一同到农舍去看望病中的小姑娘。她一见到孩子就满心怜惜，在她身边坐下，抚爱她，想着法儿逗她乐，好叫她忘了疼。
-过了一会儿，她站起来，在病孩子面前跳起舞，一面拍着手，一面唱。小姑娘望着公主，看见种种可爱的颜色，听见种种好听的声音。她快活极了，快活得笑出声来。忽然，她记起了天使的名字，大声说了出来。整座农舍顿时充满花香般的甜香。
-这时公主也记起了一直想记起的一切。她明白了，她苦苦寻觅的那个芬芳的名字，就是她自己天上的名字；她也记起了自己为什么被派到人间来。
-农家小姑娘很快痊愈了。公主嫁给了马克西米利安，同他在人间幸福地生活，直到该回她天上的家、回上帝永恒国度的时候。
+我们若愿意，原可以看见他们，只是他们同我们全然两样，几乎不曾留意我们。何况，我们又怎能引起他们的兴趣呢？
+有一回，我瞥见了其中一个。
+那是个傍晚，我同我的忧愁一起，默然偎在我四面墙壁的怀抱里。
+分分秒秒在燃烧，因为我还不知道怎样熄灭它们那噬人的火。
+我的玄思在我黄澄澄、亮闪闪的地板上无助地挣扎。
+件件东西都在缠磨我，而我相信了它们。
+随后，来了短短的一瞬……
+啊，但愿我能找到言辞来描画他！
+一切虚幻的、一切惯常的东西，都被他的光照亮，从我的注意里退去——他那不可言说的目光，落在我身上。
+他应答着我的惶恐，只对我说了一句：
+「别怕。」
+随后时间又照旧流淌，那些东西又把我迷住了。
 
 ## The Tiny Man / 小男人
 ===Original===
@@ -8813,1465 +10253,25 @@ Saranin was finished with.
 随后就把他忘了。
 萨兰宁的事，就此了结。
 
-## The Uniter of Souls / 结合魂灵者
+## Endnotes / 译注
 ===Original===
 
-Garmonov was extremely young, and had not yet learnt to time his visits; he usually came at the wrong hour and did not know when to leave. He realized at last that he was boring Sonpolyev almost to madness. It dawned upon him that he was taking Sonpolyev from his work. He recalled that Sonpolyev had borne himself with a constrained politeness toward him, and that at times a caustic phrase escaped his lips.
-Garmonov grew painfully red, a sudden flame spread itself under the smooth skin of his drawn cheeks. He rose irresolutely. Then he sat down again, for he saw that Sonpolyev was about to say something. Sonpolyev took up the thread of the conversation in a depressed voice:
-“So you’ve put a mask on! What do you want me to understand by that?”
-Garmonov muttered in a confused way:
-“It’s necessary to dissemble sometimes.”
-Sonpolyev would not listen further, but gave way to his irritation:
-“What do you understand about it? What do you know of masks? There is no mask without a responding soul. It is impossible to put on a mask without harmonizing your soul with its soul. Otherwise the mask is uncovered.”
-Sonpolyev grew silent, and looked miserably before him. He did not look at Garmonov. He felt again a strange, instinctive hate for him, such as he felt at their first meeting. He had always tried to hide this hate under a mask of great heartiness; he had urged Garmonov most earnestly to visit him, and praised Garmonov’s verses to everyone. But from time to time he spoke coarse, malicious words to the timid young man, who then flushed violently and shrank back within himself. Sonpolyev was quick to pity him, but soon again he detested his cautious, sluggish ways; he thought him secretive and cunning.
-Garmonov rose, said goodbye, and went out. Sonpolyev was left alone. He felt miserable because his work had been interrupted. He no longer felt in the same working mood. A secret malice tormented him. Why should this seemingly insignificant youth, Garmonov, evoke such bitterness in him? He had a large mouth, a long, very smooth face; his movements were slow, his voice had a drawl; there was something ambiguous about him, and enigmatical.
-Sonpolyev began sadly to pace the room. He stopped before the wall, and began to speak. There are many people nowadays who have long conversations with the wall﻿—the wall, indeed, makes an interested interlocutor, and a faithful one.
+1. In collaboration with Anastasya Chebotarevskaya. —﻿J. C. ↩︎
+2. Means “gentlewoman,” and is a common form of salutation from servant to mistress. —﻿J. C. ↩︎
+3. Literally: “Little mother﻿—gentlewoman.” —﻿J. C. ↩︎
+4. Little nurse. —﻿J. C. ↩︎
+5. Gentlewoman. —﻿J. C. ↩︎
+6. Grandmother. —﻿J. C. ↩︎
+7. Mother. —﻿J. C. ↩︎
+8. An abbot. —﻿J. C. ↩︎
 
 ===Chinese===
 
-加尔莫诺夫（Garmonov）年轻得很，还没学会掐着时辰拜访；他总是来在不该来的钟点，又不知道何时该走。他终于明白过来，他把松波利耶夫（Sonpolyev）烦得几乎要发疯。他醒悟到，他在耽误松波利耶夫的工作。他回想起，松波利耶夫待他一直是拘谨的客气，有时话里还溜出尖刻的一句。
-加尔莫诺夫痛苦地红了脸，一阵火辣辣的热，在他紧绷的双颊平滑的皮肤下漫开。他犹犹豫豫地站起来。随后又坐下了，因为他看见松波利耶夫要说话。松波利耶夫用低沉的嗓音接起话头：
-「这么说，你戴上了面具！你要我由此明白什么？」
-加尔莫诺夫慌乱地咕哝：
-「有时候不得不掩饰。」
-松波利耶夫不听下去，把火气放了出来：
-「你懂什么？面具你知道多少？没有相应的魂灵，就没有面具。不把你的魂灵同面具的魂灵调得和谐，就戴不上面具。不然，面具就要被识破。」
-松波利耶夫静下来，凄凄地望着前面。他不看加尔莫诺夫。他又觉出那股初见时就有的、本能的恨。他一直把这份恨藏在一副极其热络的假面底下；他一再恳切地劝加尔莫诺夫来做客，逢人就夸加尔莫诺夫的诗。可他时不时对这胆怯的年轻人说出粗鲁恶毒的话，年轻人便满脸通红，缩回自己壳里。松波利耶夫很快又可怜他，可不久又厌恶他那谨慎、迟缓的做派；觉得他又阴又滑。
-加尔莫诺夫站起来，道了别，出去了。松波利耶夫独自留下。他难受，因为工作叫人打断了。他再没有先前那股工作的兴致了。一股无名的恶毒磨折着他。为什么这个貌不惊人的年轻人加尔莫诺夫，能在他心里勾起这样的怨毒？他大嘴，一张长长的、很光洁的脸；动作慢，说话拖着腔；他身上有点含混的东西，叫人猜不透。
-松波利耶夫悲哀地在屋里踱步。他在墙前站住，开始说话。如今同墙长谈的人多得很——墙实在是一位肯上心的谈伴，又是一位忠实的。
-
-===Original===
-
-“It is possible,” he said, “to hate so strongly and so poignantly only that which is near to one. But in what does this devilish nearness consist? By what impure magic has some demon bound our souls together? Souls so unlike one another! Mine, that of a man of action with a bent for repose; and his, the soul of a large-mouthed fledgling, who is as cunning as a conspirator, and as cautious as a coward. And what is there in his character that conflicts so strangely with his appearance? Who has stolen the best and most needful part from this moly-coddle’s soul?”
-He spoke quietly, almost in a murmur. Then he exclaimed as though in a rage:
-“Who has done this? Man, or the enemy of man?”
-And he heard the strange answer:
-“I!”
-Someone spoke this word in a clear, shrill voice. It was like the sharp yet subdued ring of rusty steel. Sonpolyev trembled nervously. He looked round him. There was no one in the room.
-He sat down in the armchair and looked, scowling, on the table, buried under books and papers; and he waited. He awaited something. The waiting grew painful. He said loudly:
-“Well, why do you hide? You’ve begun to speak, you might as well appear. What do you wish to say? What is it?”
-He began to listen intently. His nerves were strained. It seemed as though the slightest noise would have sounded like an archangel’s trumpet.
-Then there was sudden laughter. It was sharp, and it was like the sound of rusty metal. The spring of some elaborate toy seemed to unwind itself, and trembled and tinkled in the subdued quiet of the evening. Sonpolyev put the palms of his hands over his temples, and rested upon his elbows. He listened intently. The laugh died away with mechanical evenness. It was evident that it came from somewhere quite near, perhaps from the table itself.
-Sonpolyev waited. He gazed with intent eyes at the bronze inkstand. He asked derisively: “Ink sprite, was it not you that laughed?”
-The sharp voice, quite unlike the muffled voice of phantoms, answered with the same derision: “No, you are mistaken; and you are not very brilliant. I am not an ink sprite. Don’t you know the rustling voices of ink sprites? You are a poor observer.”
-And again there was laughter, again the rusty spring tinkled as it unwound itself.
-Sonpolyev said: “I don’t know who you are﻿—and how should I know! I cannot see you.
-
-===Chinese===
-
-「人，」他说，「能恨得这样强、这样痛的，只有贴着自己的东西。可这魔鬼般的贴近，又是什么？是哪一种不洁的妖法，叫什么恶魔把我们的魂灵拴在了一起？这样不相像的两个魂灵！我的，一个干实事、又向静的人的；他的，一个大嘴毛头小子的——滑得像阴谋家，怯得像懦夫。他性子里又是什么，同他这副相貌这样古怪地顶着？是谁，从这娘娘腔的魂灵里，偷走了最好、最要紧的那一半？」
-他说得轻，几乎是呢喃。随后他像发怒一样喊：
-「这是谁干的？是人，还是人的仇敌？」
-他听见古怪的答话：
-「我！」
-有人用清亮、尖利的声音说了这个字。像锈钢那又锐又闷的一响。松波利耶夫神经质地一颤。他四下张望。屋里没有人。
-他坐进扶手椅，皱着眉望着埋在书纸底下的桌子；他等着。他等着什么。等待变得难受了。他大声说：
-「怎么样，干吗藏着？话都开了头，索性现身吧。你要说什么？是什么？」
-他凝神听。他的神经绷紧了。仿佛极轻的一点声响，也会响得像总领天使的号角。
-随后忽然响起笑声。又尖，又像锈金属的声音。仿佛一件精巧玩具的发条松开了，在黄昏低沉的寂静里颤着、叮着。松波利耶夫把手掌摀在两太阳穴上，支着胳膊肘。他凝神听。那笑机械地、匀匀地消下去。听得出来，它来自极近的地方，也许就来自桌子本身。
-松波利耶夫等着。他目光灼灼地盯着那座青铜墨水台。他讥诮地问：「墨水精，方才笑的是你？」
-那尖利的嗓音——全不像幽灵的闷嗓——带着同样的讥诮答道：「不，你想岔了；你也不怎么高明。我不是墨水精。墨水精那种沙沙的嗓音，你不知道吗？你观察力太差。」
-又是一阵笑，又是那锈发条松开的叮当。
-松波利耶夫说：「我不知道你是谁——我又怎么知道！我见不着你。
-
-===Original===
-
-Only I think that you are like the rest of your fraternity: you are always near us, you poke your noses into everything, and you bring sadness and evil spells upon us; yet you dare not show yourselves before our eyes.”
-The metallic voice replied: “The fact is, I came to have a talk with you. I love to talk with such as yourself﻿—with half-folk.”
-The voice grew silent, and Sonpolyev waited for it to laugh. He thought: “He must punctuate his every phrase with that hideous laughter.”
-Indeed, he was not mistaken. The strange visitor really talked in this way: first he would speak a few words, then he would burst out into his sharp, rusty laughter. It seemed as though he used his words to wind up the spring, and that later the spring relaxed itself with his laughter.
-And while his laughter was still dying away with mechanical evenness the guest showed himself from behind the inkstand.
-He was small, and was no taller from head to foot than the fourth finger. He was grey-steel in colour. Owing to his small stature and to his rapid movements it was hard to tell whether the dim glow came from the body, or from a garment that stretched lightly over it. In any case it was something smooth, something expressly simple. The body seemed like a slender keg, broader at the belt, narrower at the shoulders and below. The arms and legs were of equal length and thickness, and of like nimbleness and flexibility; it seemed as though the arms were very long and thick, and the legs disproportionately short and thin. The neck was short. The face was hardy. The legs were widely astride. At the end of the back something was visible in the nature of a tail or a thick cone; like growths were upon the sides, under the elbows. The strange figure moved quickly, nimbly, and surely.
-The monster sat down on the bronze ridge of the inkstand, pushing aside the wooden pen-holder with his foot in order to be more comfortable. He grew quiet.
-Sonpolyev examined his face. It was lean, grey, and smooth. His eyes were small and glowed brightly. His mouth was large. His ears stuck out and were pointed at the top.
-He sat there, grasping the ridge with his hands, like a monkey. Sonpolyev asked: “Gracious guest, what do you want to say to me?”
-
-===Chinese===
-
-只是我想，你同你那一伙都一样：总在我们近旁，事事伸鼻子，给我们带来愁苦和妖祟；却不敢现到我们眼前。」
-金属的嗓音答道：「实对你说，我是来找你谈谈的。我爱同你这样的人谈——半个人。」
-嗓音静了，松波利耶夫等着它笑。他想：「他准是每说一句，都要拿那可憎的笑打个句点。」
-果然他没有猜错。这位古怪的客人真是这样说话的：先说几个字，随后迸出他那尖利的、生锈的笑。仿佛他拿字句上发条，随后发条松开，就是他的笑。
-笑还没机械地、匀匀地消尽，客人已经从墨水台后头现了身。
-他小小的，从头到脚还没有无名指高。灰钢的颜色。因为他个子小、动作快，很难说清那朦胧的光是从身体上发出来的，还是从轻笼在身上的一件衣裳上发出来的。不管怎样，那是某种光滑的、特意求简的东西。身子像一只细长的桶，腰带处宽，肩上和底下窄。胳膊和腿一样长、一样粗，一样灵便柔韧；看着又像胳膊极长极粗，腿短细得不合比例。脖子短。脸皮放肆。两腿叉得很开。背梢上看得见一样东西，像尾巴，又像一个粗锥子；身侧肘下也有类似的赘瘤。这古怪的形体动得快，灵，稳。
-那怪物在墨水台的铜脊上坐下，一脚蹬开木头笔架，好坐得舒服些。他静下来了。
-松波利耶夫端详他的脸。瘦，灰，光洁。眼睛小小的，亮亮地放光。嘴大。耳朵支棱着，耳尖尖。他坐在那儿，两手扒着铜脊，像只猴子。松波利耶夫问：「尊贵的客人，你要对我说什么？」
-
-===Original===
-
-And in answer a slight voice﻿—mechanically even, unpleasantly sharp and rather rusty in tone﻿—made itself heard: “Man with a single head and a single soul, recall your past, your primitive experience of those ancient days when you and he lived in the same body.”
-And again there was laughter, shrill and sharp, piercing the ear.
-While he was still laughing, the guest, with mechanical agility, turned a somersault; he stood on his hands, and Sonpolyev saw for the first time what he had taken for a tail was really a second head. This head did not differ in any way, as far as he could see, from the other head. Whether the heads were too small for him to observe, or whether the heads did not actually differ, it was quite certain that Sonpolyev did not see the slightest distinction between them. The arms reversed themselves as on hinges, and became quite like the legs; the first head, then losing its colour, hid itself between these arm-legs; while the former legs reversed themselves mechanically and became the arms.
-Sonpolyev looked at his strange guest with astonishment. The guest made wry faces and danced. And when at last he grew still and his laughter gradually died away, the second head began to speak: “How many souls have you, and how many consciousnesses? Can you tell me that? You pride yourself on the amazing differentiation of your organs, you have an idea that each member of your body fulfils its own well-defined functions. But tell me, stupid man, have you anything whereby to preserve the memory of your previous existences? The other head contains the rest of you, your early memories and your earlier experience. You argue subtly and craftily across the threshold of your pitiful consciousness, but your misfortune is that you have only one head.”
-The guest burst out again into rusty, metallic laughter, and he laughed this time rather long. He laughed and he danced at the same time. He turned somersaults, or he rested upon one arm and upon one leg, thereby causing one of his sides to turn upward﻿—until it was impossible to distinguish any of his four extremities. Afterwards his limbs again turned mechanically, and it became obvious that the growths on his sides were also heads. Each head spoke and laughed in its turn. Each head grimaced, mocked at him.
-Sonpolyev exclaimed in great fury: “Be silent!”
-The guest danced, shouted, and laughed.
-
-===Chinese===
-
-回答他的是一个细小的嗓音——机械地平匀，尖得叫人不舒服，带着锈味：「一个头、一个魂的人，回想你的过去，回想那远古日子里的原始经历——那时，你同他住在同一个身体里。」
-又是一阵笑，尖利刺耳。
-他还在笑，客人已经机械地灵巧一个筋斗，倒立起来；松波利耶夫头一回看清，他当作尾巴的那个，原来是一颗第二的头。这颗头，就他看出的来说，同那颗毫无分别。也许头太小，观察不出；也许两颗头当真没有分别——总之松波利耶夫看不出它们之间一丝一毫的差别。胳膊像装了铰链似的翻过来，变得同腿一模一样；先前那颗头随即褪了色，藏进这臂腿之间；先前的腿也机械地翻过来，变成了胳膊。
-松波利耶夫惊异地望着他的怪客。客人做着鬼脸，跳着舞。末了他静下来、笑声渐渐消尽时，第二颗头开口了：「你有几个魂灵，几个意识？你能告诉我吗？你为你器官惊人的分工自负，你以为你身上每个肢体都各司其职。可是告诉我，蠢人，你有什么，能保住你前几世的记忆？那另一颗头里装着你的其余，你早年的记忆和你早先的经历。你在你那可怜的意识的门槛这边，精细地、狡猾地推理；你的不幸，在于你只有一个头。」
-客人又迸出锈金属的笑，这一回笑了好一阵。他一面笑一面舞。他翻筋斗，又单臂单腿地撑着，把一侧身子翻上来——直到他四条肢体再分不清哪条是哪条。随后他的肢体又机械地一转，看清了：他身侧的赘瘤原来也是头。每颗头轮流说话，轮流笑。每颗头做鬼脸，嘲弄他。
-松波利耶夫大怒，喊：「住口！」
-客人舞着，叫着，笑着。
-
-===Original===
-
-Sonpolyev thought: “I must catch him and crush him. Or I must smash the monster with a blow of the heavy press.”
-But the guest continued to laugh and to make wry faces.
-“I dare not take him with my hands,” thought Sonpolyev. “He might burn or scorch me. A knife would be better.”
-He opened his penknife. Then he quickly directed its sharp point toward the middle of his guest’s body. The four-headed monster gathered himself into a ball, flapped his four paws, and burst into piercing laughter. Sonpolyev threw his knife on the table, and exclaimed: “Hateful monster! What do you want of me?”
-The guest jumped upon the sharply pointed lid of the inkstand, perched himself upon one foot, stretched his arms upward, and exclaimed in an ugly, shrill voice: “Man with one head, recall your remote past when you and he were in the same body. The time you shared together in a dangerous adventure. Recall the dance of that terrible hour.”
-Suddenly it grew dark. The laughter resounded, hoarse and hideous. The head was going round.﻿ ﻿…
-Light columns moved forward out of the darkness. The ceiling was low. The torches glowed dimly. The red tongues of flame wavered in the scented air. The flute poured out its notes. Handsome young limbs moved in measure to its music.
-And it seemed to Sonpolyev that he was young and powerful, and that he was dancing round a banqueting table. A shrivelled, insolent, drunken face was looking at him; the banqueter was laughing uproariously, he was happy, and the dance of the half-naked youths pleased him. Sonpolyev felt that a furious rage was strangling him, and was hindering him from carrying out his project. He danced past the carousing man and his hands trembled. A reddish mist of hate dimmed his sight.
-His second soul wakened at the same time; it was the cunning, the sidling, the feline soul. This time the youth smiled at the happy man; he floated gracefully past him, a sweet, gentle boy. The banqueter laughed loudly. The youth’s naked limbs and bared torso cheered the lord of the feast.
-And again there was hate, which dimmed his eyes with a red haze, and caused his hands to tremble with fury.
-Someone whispered angrily: “Are we going to twirl so long fruitlessly? It is time. It is time. Put an end to it!”
-The friendly spirits prevailed. The two souls flowed together. Hate and cunning became one.
-
-===Chinese===
-
-松波利耶夫想：「得逮住他，捏死他。要不，拿沉重的镇纸一击，把这怪物砸烂。」
-可客人只管笑着，做着鬼脸。
-「我不敢用手拿他，」松波利耶夫想。「他兴许会烧我、燎我。用刀好些。」
-他打开铅笔刀，迅速把尖头对准客人的身子正中。四头怪物蜷成一团，扑腾着四只爪，迸出一阵刺耳的笑。松波利耶夫把刀扔在桌上，喊：「可恶的怪物！你到底要我怎样？」
-客人跳上墨水台尖尖的盖顶，单脚立着，双臂朝上伸直，用难听的尖嗓子喊道：「一个头的人，回想你遥远的过去，那时你同他同一个身体。回想你们同经一场凶险奇遇的时辰。回想那可怕时辰的舞蹈。」
-忽然黑了下来。笑声回荡，哑而狞。头在旋转。……
-光的柱子从黑暗里移出来。天花板低低的。火把幽幽地亮。红红的火舌在香气浮动的空气里摇。笛声流泻。俊美的年轻的肢体，合着乐声按拍而动。
-松波利耶夫觉得自己又年轻又有力，正绕着一张筵席的桌子跳舞。一张干瘪、狂傲、醉醺醺的脸望着他；那赴宴的人放声大笑，他快活，半裸的少年们的舞叫他欢喜。松波利耶夫觉得一股狂怒扼住他，碍着他下手。他舞过那纵饮的人身边，手直抖。一层淡红的恨的雾，蒙住他的眼。
-他的第二个魂灵同时醒了；那是狡猾的、侧身潜行的、猫一样的魂灵。这一回，少年朝那快活的人微笑；他姿态曼妙地飘过他身旁，一个甜甜的、温顺的男孩。赴宴的人大声笑。少年裸露的肢体和袒着的胸膛，叫这筵席的主人开心。
-恨又来了，红雾又蒙住他的眼，叫他双手气得发抖。
-有人恼怒地低语：「就这样白转下去吗？到时候了。到时候了。了结了吧！」
-两下的魂灵占了上风。两个魂灵合流。恨与狡诈，成了一体。
-
-===Original===
-
-There was a light, floating movement, then a powerful stroke; nimble feet swept the youth into the swift, beautiful dance. There was a hoarse outcry. Then an uproar. Everything became confused.﻿ ﻿…
-And again there was darkness.
-Sonpolyev awoke: the same small monster was dancing on the table, grimacing and laughing uproariously.
-Sonpolyev asked: “What’s the meaning of this?”
-His guest replied: “Two souls once dwelt in this youth, and one of them is now yours; it is a soul of exultant emotions and of passionate desires, it is an ever insatiable, trembling soul.”
-Then there was laughter, jarring on the ear. The monster danced on.
-Sonpolyev shouted: “Stop, you dance devil! It seems to me you wish to say that the second soul of this primitive youth lives in the feeble body of this despicable, smooth-faced youngster?”
-The guest stopped laughing and exclaimed:
-“Man, you have at last understood what I wished to tell you. Now perhaps you will guess who I am, and why I have come.”
-Sonpolyev waited until the trembling, shrill laughter ceased, and he answered his guest:
-“You are the uniter of souls. But why did you not join us at our birth?”
-The monster hissed, curled up, then stopped and threw upward one of his side heads and exclaimed:
-“We can repair this if you like. Do you wish it?”
-“I wish it,” Sonpolyev replied quickly.
-“Call him to you on New Year’s Eve, and call me. This hair will enable you to summon me.”
-The monster ran quickly to the lamp, and placing upon its stand a short, thin black hair continued speaking: “When you light it I’ll come. But you ought to know that neither you nor he will preserve afterward a separate existence. And the man who will depart from here shall contain both souls, but it will be neither you nor he.”
-Then he disappeared. His shrill, rusty laughter still resounded and tormented the ear, but Sonpolyev no longer saw anyone before him. Only a black hair on the flat stand of the lamp reminded him of his guest.
-Sonpolyev took the hair and put it into his purse.
----
-The last day of the year was approaching midnight.
-Garmonov was sitting once more at Sonpolyev’s. They spoke quietly, in subdued voices. It was painful. Sonpolyev asked: “You do not regret coming to my lonely party?”
-The smooth-faced young man smiled, and this made his teeth seem very white.
-
-===Chinese===
-
-一个轻飘飘的旋身，随后是狠狠一击；轻捷的双足把少年卷进那疾速美妙的舞。一声嘶哑的惨呼。随后大乱。一切都乱了。……
-又是黑暗。
-松波利耶夫醒过来：还是那个小怪物在桌上跳舞，做鬼脸，放声笑。
-松波利耶夫问：「这是什么意思？」
-客人答：「这少年身上曾住着两个魂灵，如今其中一个归了你；那是一个欢狂的情绪、炽烈的欲望的魂灵，一个永远贪饞、永远颤动的魂灵。」
-随后是笑声，刺耳。怪物接着舞。
-松波利耶夫喊：「站住，你这舞鬼！我看你想说，这原始少年的第二个魂灵，如今活在这个卑琐的、白净脸的小子这副软塌塌的身体里？」
-客人收了笑，喊道：
-「人，你总算懂了我要告诉你的。这会儿你兴许也猜到我是谁、为什么来了。」
-松波利耶夫等那颤动的尖笑停了，回答他的客人：
-「你是结合魂灵者。可你为什么不趁我们出生时把我们结合？」
-怪物嘶了一声，蜷起来，随后停住，甩上来他侧边的一颗头，喊道：
-「你愿意的话，还可以补救。你愿意吗？」
-「我愿意，」松波利耶夫很快地答。
-「除夕夜把他叫到你这儿来，也叫我。这根毛会把你召唤我的咒传给我。」
-怪物快步跑到灯前，把一根又短又细的黑毛搁在灯座上，接着说：「你一点着它，我就来。可你该知道：事成之后，你也好，他也好，都保不住各自的存在。从这儿走出去的那个人，将装着两个魂灵，可他既不是你，也不是他。」
-随后他不见了。那尖利的、生锈的笑声还在回荡，磨着人的耳朵；可松波利耶夫面前再看不见谁。只有灯座平板上的一根黑毛，叫他想起他的客人。
-松波利耶夫拾起那根毛，放进钱夹。
----
-这一年的最后一天，将近午夜。
-加尔莫诺夫又坐在松波利耶夫家。两人轻轻地、压着嗓子说话。气氛痛苦。松波利耶夫问：「来陪我过这个冷清的守岁，不后悔吧？」
-白净脸的年轻人微微一笑，这一笑，他的牙齿显得很白。
-
-===Original===
-
-He drawled out his words very slowly, and what he said was so tedious and so empty that Sonpolyev had no desire to listen to him. Sonpolyev, without continuing the conversation, asked quite bluntly: “You remember your earlier existence?”
-“Not very well,” answered Garmonov.
-It was clear that he did not understand the question, and that he thought Sonpolyev had asked him about his childhood.
-Sonpolyev frowned in his vexation. He began to explain what he wished to say. He felt that his speech was involved and long. And this vexed him still more.
-But Garmonov had understood. He grew cheerful. He flushed slightly. His words had a more animated sound than usual: “Yes, yes, I sometimes feel that I have lived before. It is such a strange feeling. It’s as though that life was fuller, bolder and freer; and that I dared to do things that I dare not do now.
-“And isn’t it true,” asked Sonpolyev in some agitation, “that you feel as though you had lost something, as though you now lack the most significant part of your being?”
-“Yes,” answered Garmonov with emphasis. “That’s precisely my feeling.”
-“Would you like to restore this missing part?” Sonpolyev continued to question. “To be once more as before, whole and bold; to contain in one body﻿—which shall feel itself light and young and free﻿—the fullness of life and the union of the antagonistic identities of our human breed. To be, indeed, more than whole; to feel as it were, in one’s breast, the beating of a doubled heart; to be this and that; to join two clashing souls within oneself, and to wrest the necessary manhood and hardihood for great deeds from the fiery struggle of intense contradictions.”
-“Yes, yes,” said Garmonov, “I, too, sometimes dream about this.”
-Sonpolyev was afraid to look at the irresolute, confused, smooth face of his young visitor. He vaguely feared that Garmonov’s face would disconcert him. He made haste.
-Besides, midnight was approaching. Sonpolyev said quietly: “I have the means in my hands to realize this dream. Do you wish to have it realized?”
-“I should like to,” said Garmonov irresolutely.
-Sonpolyev raised his eyes. He looked at Garmonov with firmness and decision, as though he demanded something urgent and indispensable from him.
-
-===Chinese===
-
-他把话拖得极慢，说的又那样乏味、那样空，松波利耶夫懒得听。他不再顺着话谈，直截了当地问：「你记得你前世的生存吗？」
-「记不太清，」加尔莫诺夫答。
-分明他没懂这问题，当松波利耶夫问的是他的童年。
-松波利耶夫懊恼地皱起眉。他开始解释他要说的。他觉得自己的话又绕又长。这更叫他恼。
-可加尔莫诺夫懂了。他精神起来，微微红了脸。他的话比平常有了活气：「是，是，我有时觉得我从前活过。那感觉真怪。仿佛那一辈子更充实、更大胆、更自由；仿佛那时我敢做如今不敢做的事。」
-「你是不是也觉得，」松波利耶夫有些激动地问，「仿佛失掉了什么，仿佛如今缺了你身上顶要紧的那一半？」
-「是，」加尔莫诺夫着重地答。「正是这样的感觉。」
-「愿不愿意把缺的补上？」松波利耶夫接着问。「重新像从前那样，完整而大胆；把生命的丰满、把人这个族类里相争各方的合一，装进一个身体——一个自觉轻快、年轻、自由的身体？做成的，岂止是完整；是在一个胸膛里，觉出两颗心的跳动；是这个又是那个；在自己身上把两个相冲的魂灵接合起来，从烈火般矛盾的激烈角斗里，夺出干大事所需的男子气和胆魄。」
-「是，是，」加尔莫诺夫说，「我有时也梦见这个。」
-松波利耶夫不敢看这位年轻客人那张犹豫的、惶惑的、白净的脸。他模糊地怕加尔莫诺夫的脸会搅乱他。他加紧了。
-再说，午夜近了。松波利耶夫轻声说：「把这梦变成真的法子，就在我手里。你愿意实现它吗？」
-「我愿意，」加尔莫诺夫犹犹豫豫地说。
-松波利耶夫抬起眼睛。他坚定决断地望着加尔莫诺夫，像向他索要一样紧迫的、必不可少的东西。
-
-===Original===
-
-He looked with a fixed intentness into the dark youthful eyes, which should have flamed fire, but instead they were the cold, crafty eyes of a little man with half a soul.
-But it seemed to Sonpolyev that under his fixed fiery gaze Garmonov’s eyes were becoming inflamed with enthusiasm and burning wrath. The young man’s smooth face had suddenly become significant and stern.
-“Do you wish it?” Sonpolyev asked him once more.
-Garmonov replied quickly, with decision:
-“I wish it.”
-And then a strange, sharp, shrill voice pronounced: “Oh, small and cunning man; you who once during your ancient existence did a deed of great hardihood﻿—that was when you joined your crafty soul to the flaming soul of an indignant man﻿—tell us in this great, rare hour, have you firmly decided to merge your soul with the other, the different soul?”
-And Garmonov answered even more quickly and more decisively: “I wish to!”
-Sonpolyev listened to the shrill voice of the questioner. He recognized him. He was not mistaken: the “I wish to!” of Garmonov had already lost itself in the rusty, metallic laughter of that extraordinary visitor.
-Sonpolyev waited until the laughter ceased; then he said: “But you should know that you will have to reject all dissembling. And all the joys of separate existence. Once I achieve my magic we shall both perish, and we shall set free our souls, or rather we shall fuse them together, and there shall be neither I nor you﻿—there will be one in our place, and he shall be fiery in his conception, and cold in his execution. Both of us will have to go, in order to give a place to him, in whom both of us will be united. My friend, have you resolved upon this terrible thing? It is a great and terrible thing.”
-Garmonov smiled a strange, faltering smile. But the fiery glance of Sonpolyev extinguished the smile; and the young man, as if submitting to some inevitable and fated command, pronounced in a dim, lifeless voice: “I have decided. I wish it. I am not afraid.”
-Sonpolyev took the hair out of his wallet with trembling fingers. He lit a candle. Behind it hid the four-headed visitor. His grey body seemed to quake; and it vacillated in the wavering flame that fondled in its flickering embraces the white body of the submissive candle.
-Garmonov opened his eyes wide, and they steadfastly followed Sonpolyev’s movements. Sonpolyev put one end of the hair to the flame.
-
-===Chinese===
-
-他定定地望进那双年轻的黑眼睛——本该烧出火来的眼睛，却是一个只有半个魂灵的小人物那又冷又狡的眼睛。
-可松波利耶夫觉得，在他灼灼的逼视底下，加尔莫诺夫的眼睛燃起了热情和烈怒。年轻人那张白净的脸，忽然变得郑重而严厉。
-「你愿意？」松波利耶夫再问一遍。
-加尔莫诺夫答得又快又决断：
-「我愿意。」
-随后一个古怪的、尖利的嗓音说道：「哦，渺小而狡黠的人；你在远古的生存里，曾干过一件大胆绝伦的事——那就是你把你狡黠的魂灵，同一个义愤者的烈焰魂灵接在了一起——在这伟大而稀有的时辰，告诉我们：你拿定主意，要把你的魂灵同另一个、同那相异的魂灵融合了吗？」
-加尔莫诺夫答得更快更决断：「我愿意！」
-松波利耶夫听着提问者尖利的嗓音。他认出他了。他没有认错：加尔莫诺夫那一声「我愿意！」已经消进那位非凡来客锈金属的笑声里了。
-松波利耶夫等笑声停了，随后说：「可你该知道，你得抛掉一切掩饰，抛掉单独存在的一切快乐。我的法术一旦做成，我们两个都要死，我们要放我们的魂灵自由——不如说，把它们熔成一体——那时既没有我，也没有你——顶了我们的是一个人，他构思起来烈火一般，执行起来冷冰一般。我们俩都得让位，好给他腾出地方——我们两个，都要在他身上合一。我的朋友，这可怕的事，你拿定主意了？这可是伟大而可怕的事。」
-加尔莫诺夫笑了，一个古怪的、迟疑的笑。可松波利耶夫烈火般的目光把这笑压熄了；年轻人像顺从一个无可避免的天命，用一种黯淡的、没了生气的嗓音说：「我拿定了主意。我愿意。我不怕。」
-松波利耶夫用颤抖的手指从钱夹里取出那根毛。他点起一支蜡烛。四头的客人藏在蜡烛后面。他灰色的身子似乎在颤动；在摇曳的火苗里晃着——那火苗用闪烁的拥抱，爱抚着顺从的蜡烛的白身子。
-加尔莫诺夫睁大了眼睛，紧紧随着松波利耶夫的动作。松波利耶夫把毛的一头凑近火苗。
-
-===Original===
-
-The hair curled slightly, grew red, gave a flare. It burned very slowly, with a quiet rhythmic crackle, which resembled the laugh of the nocturnal guest.
-The words of the strange guest were simple but terrible. At first Sonpolyev was barely conscious of them; he was so agitated and so absorbed by the burning of the magic hair that he could see no connection with the simple, familiar words of the monster. Suddenly terror came upon him. He had understood. There was derision in those simple, terribly simple words.
-“Little soul, failing little soul, timid little soul.”
-Sonpolyev, frightened, looked at Garmonov. The smooth-faced young man sat there strangely shrunken. His face was pale. Beads of perspiration showed on his forehead. A pitiful, forced smile twisted his lips. When he saw that Sonpolyev was looking at him he shrank even more, and whispered in a broken, hollow voice, as though against his will: “It is terrible. It is painful. It is unnecessary.”
-Suddenly he hunched like a cat﻿—a cunning, timid, evil cat﻿—and sprang forward; thus deformed, he pushed out his over-red lips and blew upon the almost consumed hair. The flame flickered upward, trembled and died. A tiny cloud of blue smoke spread itself in the still air. The shrill laughter of the nocturnal guest pierced the ears.
-The hideous words resounded: “Miscarried! Miscarried!”
-Garmonov sat down. He smiled guiltily and cunningly. Sonpolyev looked at him with unseeing eyes.
-The clock began to strike in the next room. And to each stroke the uniter of souls responded with the hoarse outcry: “Miscarried!”
-And he laughed again his metallic laughter like a wound-up spring. He whirled round and grimaced; he seemed to lose himself in the lifeless yellow electric light.
-At the twelfth stroke, the last voice of the passing year, the hideous voice grew silent.
-“Miscarried!”
-And the horrible laughter of the vanishing monster died away. Garmonov, truly rejoicing over his deliverance from an unhappy fate, rose, and said: “A happy New Year!”
-
-===Chinese===
-
-那根毛微微卷起，红了，爆出一朵火。它烧得极慢，发出安静的、有节奏的噼啪，像那夜客的笑。
-怪客的话简单，却可怕。起初松波利耶夫几乎没有听进去；他太激动了，全神在着那根魔毛的燃烧上，对怪物那简单熟惯的字句，连不起意思来。忽然一阵恐怖罩住他。他懂了。那简单的、简单得可怕的字句里，全是嘲弄：
-「小小的魂灵，残缺的小魂灵，胆怯的小魂灵。」
-松波利耶夫惊恐地看加尔莫诺夫。白净脸的年轻人坐在那里，古怪地缩成了一小团。他脸白，额上沁着汗珠，一个可怜的、强撑的笑扭着他的嘴唇。见松波利耶夫看他，他缩得更小了，用一种断续的、空洞的嗓音，像不由自主地，低声说：「可怕。痛。不必。」
-忽然他弓起身子，像一只猫——一只狡猾、怯懦、凶恶的猫——朝前一扑；就这样变了形，他努出发红的厚嘴唇，朝那根快烧尽的毛吹去。火苗向上窜了窜，颤了颤，灭了。一小缕青烟在凝滞的空气里散开。夜客尖利的笑声刺着人的耳朵。
-狞恶的字句响起来：「砸了！砸了！」
-加尔莫诺夫坐下，负疚而狡黠地笑着。松波利耶夫目光空空地看着他。
-隔壁屋里钟敲起来。每一响，那结合魂灵者都应一声嘶哑的喊：「砸了！」
-他又笑起他那上足发条似的金属的笑。他旋转着，做鬼脸；仿佛渐渐溶进那无生气的黄黄的灯光里。
-第十二响，那旧年最后的一声，狞恶的声音静了。
-「砸了！」
-那消散中的怪物可怕的笑声，沉了下去。加尔莫诺夫——真心为自己摆脱了不幸的命运而欢喜——站起来说：「新年好！」
-
-## The White Dog / 白狗
-===Original===
-
-Everything grew irksome for Alexandra Ivanovna in the workshop of this out-of-the-way town﻿—the patterns, the clatter of machines, the complaints of the customers; it was the shop in which she had served as apprentice and now for several years as cutter. Everything irritated Alexandra Ivanovna; she quarrelled with everyone and abused the innocent apprentices. Among others to suffer from her outbursts of temper was Tanechka, the youngest of the seamstresses, who only lately had been an apprentice. In the beginning Tanechka submitted to her abuse in silence. In the end she revolted, and, addressing herself to her assailant, said, quite calmly and affably, so that everyone laughed:
-“Alexandra Ivanovna, you are a downright dog!”
-Alexandra Ivanovna felt humiliated.
-“You are a dog yourself!” she exclaimed.
-Tanechka sat there sewing. She paused now and then from her work and said in a calm, deliberate manner:
-“You always whine.﻿ ﻿… Certainly, you are a dog.﻿ ﻿… You have a dog’s snout.﻿ ﻿… And a dog’s ears.﻿ ﻿… And a wagging tail.﻿ ﻿… The mistress will soon drive you out of doors, because you are the most detestable of dogs, a poodle.”
-Tanechka was a young, plump, rosy-cheeked girl with an innocent, good-natured face, which revealed, however, a trace of cunning. She sat there so demure, barefooted, still dressed in her apprentice clothes; her eyes were clear, and her brows were highly arched on her fine curved white forehead, framed by straight, dark chestnut hair, which in the distance looked black. Tanechka’s voice was clear, even, sweet, insinuating, and if one could have heard its sound only, and not given heed to the words, it would have given the impression that she was paying Alexandra Ivanovna compliments.
-The other seamstresses laughed, the apprentices chuckled, they covered their faces with their black aprons and cast side glances at Alexandra Ivanovna. As for Alexandra Ivanovna, she was livid with rage.
-“Wretch!” she exclaimed. “I will pull your ears for you! I won’t leave a hair on your head.”
-Tanechka replied in a gentle voice:
-“The paws are a trifle short.﻿ ﻿… The poodle bites as well as barks.﻿ ﻿… It may be necessary to buy a muzzle.”
-Alexandra Ivanovna made a movement toward Tanechka. But before Tanechka had time to lay aside her work and get up, the mistress of the establishment, a large, serious-looking woman, entered, rustling her dress.
-
-===Chinese===
-
-这座偏僻小城的裁缝铺里，样样都叫亚历山德拉·伊万诺夫娜（Alexandra Ivanovna）腻烦——图样，机器的哐当，顾客的挑剔；她就是在这铺子里当的学徒，如今当了几年裁剪。样样都惹恼她；她逢人就吵，骂那些无辜的学徒。受她脾气之害的有一个塔涅奇卡（Tanechka），女工里最小的一个，不久前才升上来。起初塔涅奇卡默默受她的骂。末了她反抗了，冲着骂她的人，说得又平静又和气，叫大家都笑了：
-「亚历山德拉·伊万诺夫娜，您真是条不折不扣的狗！」
-亚历山德拉·伊万诺夫娜觉得受了辱。
-「你才是狗！」她喊。
-塔涅奇卡坐着做针线，不时停下来，不慌不忙地说：
-「您老是哼哼。……可不，您是条狗。……您有一张狗嘴脸。……狗耳朵。……还有一条摇来摇去的尾巴。……老板娘快要把您轰出门了，因为您是狗里头顶讨人嫌的——一条卷毛狗。」
-塔涅奇卡是个年轻的、丰满的、红脸蛋的姑娘，一脸的憨厚，却透着一点狡黠。她端端正正坐着，光着一双脚，还穿着学徒的衣裳；眼睛清亮，好看的弓形白额头上，眉毛高高地弯着，一头深栗色的直发镶着脸，远处看着像黑的。塔涅奇卡的嗓音清亮、平匀、甜美、熨帖；要是只听声音不听字句，会当她是在恭维亚历山德拉·伊万诺夫娜呢。
-别的女工笑了，学徒们哧哧地笑，拿黑围裙摀着脸，斜眼瞟亚历山德拉·伊万诺夫娜。至于亚历山德拉·伊万诺夫娜，气得脸发青。
-「贱货！」她喊。「我扯掉你的耳朵！拔光你头上的毛！」
-塔涅奇卡温和地答：
-「爪子略短了点。……卷毛狗又会咬又会叫。……兴许得买个口套。」
-亚历山德拉·伊万诺夫娜朝塔涅奇卡一冲。还没等塔涅奇卡放下活计起身，老板娘——一个高大、板正的女人——窸窸窣窣地进来了。
-
-===Original===
-
-She said sternly: “Alexandra Ivanovna, what do you mean by making such a fuss?”
-Alexandra Ivanovna, much agitated, replied: “Irina Petrovna, I wish you would forbid her to call me a dog!”
-Tanechka in her turn complained: “She is always snarling at something or other. Always quibbling at the smallest trifles.”
-But the mistress looked at her sternly and said: “Tanechka, I can see through you. Are you sure you didn’t begin? You needn’t think that because you are a seamstress now you are an important person. If it weren’t for your mother’s sake﻿—”
-Tanechka grew red, but preserved her innocent and affable manner. She addressed her mistress in a subdued voice: “Forgive me, Irina Petrovna, I will not do it again. But it wasn’t altogether my fault.﻿ ﻿…”
----
-Alexandra Ivanovna returned home almost ill with rage. Tanechka had guessed her weakness.
-“A dog! Well, then I am a dog,” thought Alexandra Ivanovna, “but it is none of her affair! Have I looked to see whether she is a serpent or a fox? It is easy to find one out, but why make a fuss about it? Is a dog worse than any other animal?”
-The clear summer night languished and sighed, a soft breeze from the adjacent fields occasionally blew down the peaceful streets. The moon rose clear and full, that very same moon which rose long ago at another place, over the broad desolate steppe, the home of the wild, of those who ran free, and whined in their ancient earthly travail. The very same, as then and in that region.
-And now, as then, glowed eyes sick with longing; and her heart, still wild, not forgetting in town the great spaciousness of the steppe, felt oppressed; her throat was troubled with a tormenting desire to howl like a wild thing.
-She was about to undress, but what was the use? She could not sleep, anyway.
-She went into the passage. The warm planks of the floor bent and creaked under her, and small shavings and sand which covered them tickled her feet not unpleasantly.
-She went out on the doorstep. There sat the babushka Stepanida, a black figure in her black shawl, gaunt and shrivelled. She sat with her head bent, and it seemed as though she were warming herself in the rays of the cold moon.
-Alexandra Ivanovna sat down beside her. She kept looking at the old woman sideways. The large curved nose of her companion seemed to her like the beak of an old bird.
-“A crow?” Alexandra Ivanovna asked herself.
-
-===Chinese===
-
-她严厉地说：「亚历山德拉·伊万诺夫娜，这样大吵大闹，是干什么？」
-亚历山德拉·伊万诺夫娜激动地答：「伊琳娜·彼得罗夫娜（Irina Petrovna），求您禁止她管我叫狗！」
-塔涅奇卡也告状：「她老是为点什么龇牙。鸡毛蒜皮的事也挑刺。」
-可老板娘严厉地看她，说：「塔涅奇卡，你当我看不透你。你敢保证不是你起的头？别以为当了女工就是人物了。要不是看你母亲的份上——」
-塔涅奇卡红了脸，却还保持着那副无辜和气。她低声对老板娘说：「原谅我，伊琳娜·彼得罗夫娜，我下次不了。可也不全怨我。……」
----
-亚历山德拉·伊万诺夫娜回到家，几乎气出病来。塔涅奇卡猜中了她的软处。
-「狗！好啊，我就是狗，」亚历山德拉·伊万诺夫娜想，「可跟她什么相干！我看没看过她是蛇还是狐狸？看出来容易，可嚷嚷什么？狗比别的畜生坏吗？」
-晴朗的夏夜慵倦地叹息，邻近田野的软风一阵阵拂过静静的街。月亮升起来，又圆又亮——正是那同一轮月亮，很久以前在另一个地方升起的，在荒凉的大草原上空——那是野物的家，自由奔跑者的家，它们在亘古的大地阵痛里呜咽。同一轮，同那时、同那地一样。
-此刻也同那时一样，害着渴欲的眼睛发着光；她的心还是野的，在城里也没有忘记草原的辽阔，只觉得压抑；喉咙里搅着一阵难熬的欲，想像野物一样长噪。
-她正要脱衣裳——脱了又怎样？横竖睡不着。
-她走进过道。温暖的木板在她脚下弯着、响着，板上的刨花和沙土痒痒地蹭她的脚，并不难受。
-她走上门槛。门槛上坐着斯捷潘妮达奶奶（babushka Stepanida），黑头巾下一个黑色的身影，干瘦枯槁。她低着头坐着，像在冷月的射线里取暖。
-亚历山德拉·伊万诺夫娜挨她坐下，斜着眼不住打量老太太。同伴那只又大又弯的鼻子，在她眼里像一只老鸟的喙。
-「乌鸦？」亚历山德拉·伊万诺夫娜问自己。
-
-===Original===
-
-She smiled, forgetting for the moment her longing and her fears. Shrewd as the eyes of a dog her own lighted up with the joy of her discovery. In the pale green light of the moon the wrinkles of her faded face became altogether invisible, and she seemed once more young and merry and lighthearted, just as she was ten years ago, when the moon had not yet called upon her to bark and bay of nights before the windows of the dark bathhouse.
-She moved closer to the old woman, and said affably: “Babushka Stepanida, there is something I have been wanting to ask you.”
-The old woman turned to her, her dark face furrowed with wrinkles, and asked in a sharp, oldish voice that sounded like a caw:
-“Well, my dear? Go ahead and ask.”
-Alexandra Ivanovna gave a repressed laugh; her thin shoulders suddenly trembled from a chill that ran down her spine.
-She spoke very quietly: “Babushka Stepanida, it seems to me﻿—tell me is it true?﻿—I don’t know exactly how to put it﻿—but you, babushka, please don’t take offence﻿—it is not from malice that I﻿—”
-“Go on, my dear, never fear, say it,” said the old woman.
-She looked at Alexandra Ivanovna with glowing, penetrating eyes.
-“It seems to me, babushka﻿—please, now, don’t take offence﻿—as though you, babushka were a crow.”
-The old woman turned away. She was silent and merely nodded her head. She had the appearance of one who had recalled something. Her head, with its sharply outlined nose, bowed and nodded, and at last it seemed to Alexandra Ivanovna that the old woman was dozing. Dozing, and mumbling something under her nose. Nodding her head and mumbling some old forgotten words﻿—old magic words.
-An intense quiet reigned out of doors. It was neither light nor dark, and everything seemed bewitched with the inarticulate mumbling of old forgotten words. Everything languished and seemed lost in apathy. Again a longing oppressed her heart. And it was neither a dream nor an illusion. A thousand perfumes, imperceptible by day, became subtly distinguishable, and they recalled something ancient and primitive, something forgotten in the long ages.
-In a barely audible voice the old woman mumbled: “Yes, I am a crow. Only I have no wings. But there are times when I caw, and I caw, and tell of woe. And I am given to forebodings, my dear; each time I have one I simply must caw. People are not particularly anxious to hear me.
-
-===Chinese===
-
-她笑了，一时忘了渴欲和恐惧。她那双狗一样机警的眼睛，因这发现亮起欢喜。月亮淡绿的光里，她那张褪了色的脸上的皱纹全看不见了；她又显得年轻、快活、无忧无虑，正像十年前那样——那时月亮还没有叫她夜里去黑澡堂的窗前吠、噪。
-她凑近老太太，和气地说：「斯捷潘妮达奶奶，我有件事想问您。」
-老太太转过脸来，黑脸上沟壑纵横，用又尖又老的、像鸦叫的嗓音问：
-「什么事，亲爱的？问吧。」
-亚历山德拉·伊万诺夫娜压着嗓子笑了一声；瘦削的肩膀突然一阵哆嗦——一股凉顺着脊梁溜下去。
-她说得极轻：「斯捷潘妮达奶奶，我觉得——您说是不是真的？——我不知道怎么说才好——您呢，奶奶，可别见怪——我不是存心——」
-「说吧，亲爱的，别怕，说，」老太太说。
-她用灼灼的、看透人的眼睛望着亚历山德拉·伊万诺夫娜。
-「我觉得，奶奶——您千万别见怪——您，奶奶，是只乌鸦。」
-老太太扭过脸去。她静着，只点了点头。她那样子，像一个人想起了什么。她的头——轮廓尖削的鼻子——低下又点动，末了亚历山德拉·伊万诺夫娜只当老太太打起盹来了。打着盹，鼻子底下咕哝着什么。点着头，咕哝着一些古老的、忘掉的字句——古老的、有魔力的字句。
-门外一片深浓的静。不亮，也不黑，一切都像叫那听不清的、古老忘掉的字句的咕哝施了法。一切都慵倦着，像沉进了麻木。一阵渴欲又压上她的心。这不是梦，也不是幻。千百种白天闻不出的香气，此刻丝丝可辨，它们唤起一种古老的、原始的东西，一种在漫长世代里忘掉了的东西。
-老太太用几乎听不见的声音咕哝：「是，我是乌鸦。只是没有翅膀。可也有那样的时候，我哑哑地叫，叫了又叫，报着凶信。我还爱有预感，亲爱的；每回预感一来，我就非叫不可。人们不太爱听我。
-
-===Original===
-
-And when I see a doomed person I have such a strong desire to caw.”
-The old woman suddenly made a sweeping movement with her arms, and in a shrill voice cried out twice: “*Kar-r*, *Kar-r*!”
-Alexandra Ivanovna shuddered, and asked: “Babushka, at whom are you cawing?”
-The old woman answered: “At you, my dear﻿—at you.”
-It had become too painful to sit with the old woman any longer. Alexandra Ivanovna went to her own room. She sat down before the open window and listened to two voices at the gate.
-“It simply won’t stop whining!” said a low and harsh voice.
-“And uncle, did you see﻿—?” asked an agreeable young tenor.
-Alexandra Ivanovna recognized in this last the voice of the curly-headed, somewhat red, freckled-faced lad who lived in the same court.
-A brief and depressing silence followed. Then she heard a hoarse and harsh voice say suddenly: “Yes, I saw. It’s very large﻿—and white. Lies near the bathhouse, and bays at the moon.”
-The voice gave her an image of the man, of his shovel-shaped beard, his low, furrowed forehead, his small, piggish eyes, and his spread-out fat legs.
-“And why does it bay, uncle?” asked the agreeable voice.
-And again the hoarse voice did not reply at once.
-“Certainly to no good purpose﻿—and where it came from is more than I can say.”
-“Do you think, uncle, it may be a werewolf?” asked the agreeable voice.
-“I should not advise you to investigate,” replied the hoarse voice.
-She could not quite understand what these words implied, nor did she wish to think of them. She did not feel inclined to listen further. What was the sound and significance of human words to *her*?
-The moon looked straight into her face, and persistently called her and tormented her. Her heart was restless with a dark longing, and she could not sit still.
-Alexandra Ivanovna quickly undressed herself. Naked, all white, she silently stole through the passage; she then opened the outer door﻿—there was no one on the step or outside﻿—and ran quickly across the court and the vegetable garden, and reached the bathhouse. The sharp contact of her body with the cold air and her feet with the cold ground gave her pleasure. But soon her body was warm.
-She lay down in the grass, on her stomach. Then, raising herself on her elbows, she lifted her face toward the pale, brooding moon, and gave a long-drawn-out whine.
-
-===Chinese===
-
-看见命里注定的人，我就有一股强烈的、想叫的欲。」
-老太太忽然双臂一挥，用尖嗓子叫了两声：「哑——！哑——！」
-亚历山德拉·伊万诺夫娜一哆嗦，问：「奶奶，您朝谁叫？」
-老太太答：「朝你，亲爱的——朝你。」
-再同老太太坐下去，太难受了。亚历山德拉·伊万诺夫娜回自己屋里。她在敞开的窗前坐下，听大门口两个说话的声音。
-「它就是不肯停地哼！」一个低而哑的嗓音说。
-「叔叔，您看见了吗——？」一个挺好听的年轻男高音问。
-亚历山德拉·伊万诺夫娜听出，这是住在同一院里那个卷头发、微红脸、有雀斑的小子的嗓音。
-随后是一阵短促的、叫人发闷的沉默。忽然那哑嗓说：「看见了。很大——白的。躺在澡堂边上，冲着月亮噪。」
-那嗓音叫她想象出那个人来：铲子形的胡子，低低的、有皱纹的额头，小小的猪眼睛，叉开的肥腿。
-「它为什么噪，叔叔？」好听的嗓音问。
-哑嗓又没有立刻回答。
-「反正不为好事——哪来的，我说不上。」
-「叔叔，您看它兴许是妖狗？」好听的嗓音问。
-「我劝你别去探看，」哑嗓答。
-这些话里是什么意思，她不很懂，也不愿去想。她不想再听。人的话，对她——又有什么分量？
-月亮直直照着她的脸，执拗地唤她、磨她。她的心叫一股幽暗的渴欲搅得不安生，坐也坐不住。
-亚历山德拉·伊万诺夫娜飞快脱了衣裳。赤裸着，浑身雪白，她悄悄溜过过道；拉开外门——台阶上、外头一个人也没有——快步跑过院子、跑过菜园，到了澡堂。身子触着冷空气、脚底触着冷地，那尖锐的凉给她快意。不久身子就暖了。
-她伏在草里，肚皮贴地。随后撑起胳膊肘，把脸仰向那轮苍白、沉思的月亮，拖长声音呜咽起来。
-
-===Original===
-
-“Listen, uncle, it is whining,” said the curly-haired lad at the gate.
-The agreeable tenor voice trembled perceptibly.
-“Whining again, the accursed one,” said the hoarse, harsh voice slowly.
-They rose from the bench. The gate latch clicked.
-They went silently across the courtyard and the vegetable garden, the two of them. The older man, black-bearded and powerful, walked in front, a gun in his hand. The curly-headed lad followed tremblingly, and looked constantly behind.
-Near the bathhouse, in the grass, lay a huge white dog, whining piteously. Its head, black on the crown, was raised to the moon, which pursued its way in the cold sky; its hind legs were strangely thrown backward, while the front ones, firm and straight, pressed hard against the ground.
-In the pale green and unreal light of the moon it seemed enormous, so huge a dog was surely never seen on earth. It was thick and fat. The black spot, which began at the head and stretched in uneven strands down the entire spine, seemed like a woman’s loosened hair. No tail was visible, presumably it was turned under. The fur on the body was so short that in the distance the dog seemed wholly naked, and its hide shone dimly in the moonlight, so that altogether it resembled the body of a nude woman, who lay in the grass and bayed at the moon.
-The man with the black beard took aim. The curly-haired lad crossed himself and mumbled something.
-The discharge of a rifle sounded in the night air. The dog gave a groan, jumped up on its hind legs, became a naked woman, who, her body covered with blood, started to run, all the while groaning, weeping and raising cries of distress.
-The black-bearded one and the curly-haired one threw themselves in the grass, and began to moan in wild terror.
-
-===Chinese===
-
-「听，叔叔，它哼呢，」大门口卷发小子说。
-好听的高音明显地发颤。
-「又哼了，遭咒的，」哑嗓慢慢地说。
-两人从长凳上起来。门闩咔哒一响。
-两人默默地穿过院子和菜园。年长的那个黑胡子、大身量，走在前头，手里一杆枪。卷发小子哆哆嗦嗦跟在后头，不住回头。
-澡堂边，草里，卧着一条巨大的白狗，哀哀地呜咽。它的头——头顶是黑的——朝着月亮；月亮在寒冷的天上走它的路。它的后腿怪样地向后甩着，前腿却笔直坚牢，死死抵着地。
-月亮淡绿的、非人间的光里，它显得硕大无朋——地上从来没有见过这样大的狗。它粗壮，肥厚。那块从头起、顺着整条脊梁歪歪扭扭拖下去的黑斑，像女人披散的长发。看不见尾巴，多半压在身子底下。身上的毛那样短，远处看去这条狗竟像全身赤裸，皮在月光下幽幽地亮——整个看去，它就像一个赤裸的女人的身体，卧在草里，对着月亮长噪。
-黑胡子的人举枪瞄准。卷发小子画了个十字，嘴里念念叨叨。
-一声枪响划破夜空。那狗呻吟了一声，后腿一撑跳起来——变成了一个赤裸的女人，浑身是血，奔跑起来，一路呻吟、哭喊、哀号。
-黑胡子和卷发两个扑倒在草里，疯狂地恐惧地嚎起来。
-
-## The White Mother / 白色母亲
-===Original===
-
-
-
-===Chinese===
-
-白色母亲
-
-### I / 一
-
-### I /
-
-### I / 
-===Original===
-
-Easter was near. Esper Constantinovich Saksaoolov was in a painful and undecided state of mind. It seemed to have begun when he was asked at the Gorodischevs: “Where are you greeting the holiday?”
-Saksaoolov, for some reason, did not reply at once. The housewife, who was stout, shortsighted and fussy, went on: “Come to us.”
-Saksaoolov felt vexed﻿—most likely at the young girl, who at the words of her mother gave him a quick glance, then averted it, and continued her conversation with a professor’s young assistant.
-Mothers of grown daughters saw a possible husband in Saksaoolov, which annoyed him. He considered himself an old bachelor at thirty-seven.
-He answered sharply: “Thank you. But I always pass that night at home.”
-The girl glanced at him with a smile and asked: “With whom?”
-“Alone,” answered Saksaoolov with a shade of astonishment in his voice.
-“You’re a misanthrope,” said Madame Gorodischeva, with a sour smile.
-Saksaoolov valued his freedom. It seemed strange to him, whenever he thought of it, that he had been so near marriage once. He had lived long in his small but tastefully furnished apartment, had got used to his man attendant, the elderly and steady Fedota, and to Fedota’s not less reliable spouse, who cooked his dinner; and he persuaded himself that he ought to remain single out of memory to his first love. In truth, his heart was growing cold from indifference born of a lonely, incomplete life.
-He had his own fortune, his father and mother had died long ago, and he had no near relatives. He lived methodically and quietly; had something to do with a government department; was intimately acquainted with contemporary literature and art; and was something of an epicurean﻿—but life itself seemed to him to be empty and aimless. Were it not that one pure, radiant fancy visited him at times he would have become entirely cold, like many others.
-
-===Chinese===
-
-复活节近了。埃斯佩尔·康斯坦丁诺维奇·萨克萨奥洛夫（Esper Constantinovich Saksaoolov）心里又苦又乱。事情像是打戈罗季谢夫家那一问起的：「节日您在哪儿过？」
-不知怎么，萨克萨奥洛夫没有立刻回答。主妇——胖胖的、近视的、絮叨的——接着说：「上我们家来吧。」
-萨克萨奥洛夫恼了——多半是恼那位小姐：听了母亲的话，她飞快瞟了他一眼，随即移开，接着同教授的年轻助教谈下去。
-有成年女儿的母亲们，都在萨克萨奥洛夫身上看见一个可能的女婿，这叫他烦。三十七岁上，他自认是个老光棍。
-他生硬地答：「谢谢。可那一夜我素来在家过。」
-姑娘含笑瞥他一眼，问：「同谁？」
-「一个人，」萨克萨奥洛夫答，声音里带一点诧异。
-「您是个厌世的人，」戈罗季谢娃太太酸酸地一笑。
-萨克萨奥洛夫看重他的自由。每想起来，他都觉得奇怪：自己竟有一次离结婚那样近。他在他那套不大却雅致的寓所里住了多年，惯了他的听差——上了年纪、稳重的费多塔（Fedota）——和费多塔同样可靠的、给他做饭的老婆；他劝自己说，为了纪念初恋，就该独身到底。实情是，他的心在孤独的、不完满的生活养出的冷淡里，渐渐凉了。
-他有自己的财产，父母早已去世，近亲一个没有。他过得有条不紊、安安静静；在某个官署里挂点事；同当代的文学艺术相当熟；也算得半个享乐主义者——可生活本身，在他看来，又空又没有目的。若不是偶尔有一片纯洁、光明的幻想来造访，他早已同许多人一样，彻底凉透了。
-
-### II / 二
-
-### II /
-
-### II / 
-===Original===
-
-His first and only love, which ended before it had time to blossom, wrapt him closely in sad and sweet reveries, usually in the evenings. Five years earlier he had met a young girl who left an indelible impression upon him. She was pale, gentle, slender, with blue eyes, and fair wavy hair. She almost seemed to him not to belong to this earth, but was like a creature of air and mist, blown for a brief moment by fate into the city turmoil. Her movements were slow; her gentle, clear voice was soft, like the murmur of a brook purling over stones.
-Saksaoolov, whether by chance or not, saw her always in a white dress. The impression of white had become inseparable from his thought of her. Her very name, Tamar, suggested to him something as white as the snow on the mountain tops.
-He began to visit her at the house of her parents. More than once he had resolved to say to her those words which bind human fates together. But she never let him go on; she would always grow frightened and shy, and she would rise and leave him. What frightened her? Saksaoolov read signs of virgin love in her face; her eyes grew brighter when he entered, and a light flush suffused her cheeks.
-But one never-to-be-forgotten day she listened to him. It was in the early spring. The ice on the river was gone, and the trees were covered with a soft green veil. Tamar and Saksaoolov were sitting before the window in the city house, and looking out on the Niva. He spoke, scarcely knowing what he said, but his words were both gentle and terrible to her. She grew pale, smiled vaguely, and rose. Her slender hand trembled on the carved top of the chair.
-“Tomorrow,” Tamar said quietly, and went out.
-Saksaoolov gazed with intense feeling toward the door behind which Tamar had disappeared. His head was in a whirl. His eye fell upon a sprig of white lilac; he picked it up almost absently, and left without bidding his hosts goodbye.
-He could not sleep that night. He stood at the window and looked out into the far-stretching streets, at first dark, then lighter at dawn; he smiled and pressed the sprig of lilac between his fingers. When it grew light he noticed that the floor of the room was strewn with white petals of lilac. This seemed both curious and of happy omen to Saksaoolov. He felt the cool of the breeze on his heated face. He took a bath and he felt refreshed. Then he went to Tamar.
-
-===Chinese===
-
-他的初恋，也是唯一的一次恋爱，还没来得及开花就完了，却把他紧紧裹进又愁又甜的遐想里——多半在晚上。五年前，他遇见过一个年轻的姑娘，在他心上留下了磨灭不掉的印象。她苍白、温柔、纤细，蓝眼睛，浅色的波浪头发。他几乎觉得她不属于这尘世，像风和雾造出的一个生灵，被命运短短地吹进了城市的喧嚣。她的动作慢慢的；她那温柔清亮的嗓音软软的，像溪水淌过卵石的絮语。
-也不知是巧还是不巧，萨克萨奥洛夫见她，总是穿一身白。白的印象，同他对她的想望，再也分不开了。连她的名字，塔玛尔（Tamar），在他听来也白得像山顶的雪。
-他开始到她父母家拜访。不止一次，他打定主意要对她说出那把人的命运拴在一起的话。可她从不让他说下去；总是又惊又羞地站起来，走开。她怕什么呢？萨克萨奥洛夫在她脸上读得出少女初恋的征候：他一进门，她的眼睛就亮起来，两颊浮起一层浅红。
-可是有一个永不能忘的日子，她听他说了下去。那是早春。河上的冰化了，树蒙上了一层柔绿的面纱。塔玛尔和萨克萨奥洛夫坐在城里的宅子窗前，望着涅瓦河。他说着，几乎不知道自己说的是什么；可他的话，对她又温柔又可怕。她白了脸，茫然地笑笑，站起来。她纤细的手，扶着椅子雕花的靠背，抖着。
-「明天，」塔玛尔轻轻说，走了出去。
-萨克萨奥洛夫满腔深情地望着塔玛尔消失在其后的那扇门。他头晕。他的目光落在一小枝白丁香上；他几乎是无意地拾起来，也不向主人道别，就走了。
-那一夜他睡不着。他站在窗前，望着远远伸展开的街道，先是黑，随后天亮起来泛白；他微笑着，把那枝丁香夹在指间。天亮时他发觉，屋里满地撒着白色的丁香花瓣。这在萨克萨奥洛夫看来，又古怪，又是吉兆。他觉出微风拂在滚烫的脸上。他洗了个澡，浑身清爽。随后他到塔玛尔家去了。
-
-===Original===
-
-They told him that she was ill, that she had caught a cold somewhere. And Saksaoolov never saw her again; she died within two weeks. He did not go to her funeral. Her death left him quite calm, and he no longer knew whether he had loved her or whether it was a short, passing fascination.
-He mused about her sometimes in the evening; but he gradually learned to forget her; and Saksaoolov had no portrait of her. But after a few years﻿—more precisely, only a year ago﻿—in the spring, upon seeing a sprig of lilac sadly out of place among rich eatables in a restaurant window, he remembered Tamar. And from that time on he loved to think of Tamar again during the evenings.
-Sometimes, as he fell into a light sleep, he dreamt that Tamar came to him, sat opposite him, and looked at him with unaverted, fond eyes; and that she had something to tell him. And it was painful to feel Tamar’s expectant glance upon him, and not know what she wanted of him.
-Now, leaving the Gorodischevs, he thought timidly: “She will come to give me the kiss of Easter.”
-A feeling of fear and loneliness took hold of him with such intensity that the idea came to him: “Perhaps it would be well to marry so as not to be alone on holy, mysterious nights.”
-He thought of Valeria Mikhailovna, the Gorodischev girl. She was by no means a beauty, but she was always dressed becomingly to set off her looks. She apparently liked him, and was not likely to reject him if he asked her.
-The throng and din in the street distracted him and his usual somewhat ironic mood swayed his thoughts of the Gorodischev girl. Could he prove false to Tamar’s memory for anyone else? Everything in the world seemed so paltry to him that he wished no one but Tamar to give him the kiss of Easter.
-“But,” thought he, “she will again look at me with expectancy. White, gentle Tamar, what does she want? Will her gentle lips kiss me?”
-
-===Chinese===
-
-人家告诉他，她病了，说是在哪儿着了凉。萨克萨奥洛夫从此没有再见到她；不出两个礼拜，她死了。他没有去送葬。她的死，留给他的是一片安静；他已经说不清，自己究竟爱过她，还是那不过是一阵短短的、过眼的心醉。
-晚上，他有时想起她；可他渐渐学会了忘掉她；萨克萨奥洛夫连她一张画像也没有。可是过了几年——确切说，就是一年前——春天，他看见餐馆橱窗里、丰盛的吃食中间，凄凄地捾着一小枝丁香，想起了塔玛尔。从那时起，他又爱在晚上想塔玛尔了。
-有时他蒙眬睡去，梦见塔玛尔来了，坐在他对面，用不移开的、爱怜的眼睛望着他，像有话要对他说。觉着塔玛尔那等待的目光落在身上，却不知道她要什么，是痛苦的。
-此刻，离开戈罗季谢夫家，他怯怯地想：「她会来给我复活的吻的。」
-一阵恐惧和孤单攫住了他，攫得那样紧，以致他起了这个念头：「也许还是结了婚好，圣洁神秘的夜里，好歹不孤单。」
-他想起戈罗季谢夫家的小姐，瓦列里娅·米哈伊洛夫娜（Valeria Mikhailovna）。她算不上美人，可衣着总是得体，衬得出她的样子。她分明喜欢他；他若开口，她多半不会拒绝。
-街上的拥挤和喧闹岔开他的心思，他惯常的那点讥诮，又摆布起他对戈罗季谢夫家小姐的念头来。难道他能为另一个人负了塔玛尔的记忆？世上的一切在他眼里那样琐屑，他只愿塔玛尔一个人来给他复活的吻。
-「可是，」他想，「她又要那样期待地望着我了。洁白的、温柔的塔玛尔，你要什么呢？你温柔的嘴唇，会吻我吗？」
-
-### III / 三
-
-### III / 
-===Original===
-
-Saksaoolov thought sadly of Tamar as he wandered in the streets, and looking into the faces of the passersby he thought many of the older people unpleasantly coarse. He recalled that there was no one with whom he would exchange the kiss of Easter with real desire and joy. There would be many coarse lips and prickly beards, smelling of wine, to kiss the first day.
-It was much pleasanter to kiss the children. Children’s faces grew lovely in Saksaoolov’s eyes.
-He walked a long time, and when he was tired he entered a church enclosure just off the noisy street. A pale lad sat on a form and looked up frightened at Saksaoolov; then he once more began to gaze absently before him. His blue eyes were gentle and sad, like Tamar’s. He was so small that his feet projected from the seat.
-Saksaoolov, who sat near him, began to eye him, half with pity, half with curiosity. There was something in this youngster that stirred his memory with joy, and at the same time excited him. In appearance he was a most ordinary urchin; he had on ragged clothes, a white fur cap on his bright hair, and a pair of dirty boots, worse for wear.
-He sat long on the form, then he rose suddenly and gave a cry. He ran out of the gate into the street, then stopped, turned quickly in another direction, and again stopped. It was clear that he did not know which way to turn. He began to weep quietly, making no ado, and large tears ran down his cheeks. A crowd gathered. A policeman came. They began to ask him where he lived.
-“At the Gliukhov house,” he lisped in a childlike but indistinct tone.
-“In what street,” the policeman asked.
-The boy did not know, and only kept on repeating: “At the Gliukhov house.”
-The young and good-natured policeman thought awhile, and decided that there was no such house near.
-“With whom do you live?” asked a gruff workman. “With your father?”
-“I have no father,” answered the boy, as he scanned the faces round him with his tearful eyes.
-“So you’ve got no father, that’s how it is,” said the workman gravely, and shook his head. “Then where’s your mother?”
-“I have a mother,” the boy replied.
-“What’s her name?”
-“Mamma,” said the boy; then, upon reflection, he added, “black mamma.”
-Someone laughed in the crowd.
-“Black? I wonder whether that’s the name of the family?” suggested the gruff workman.
-“First it was a white mamma, and now it’s a black mamma,” said the boy.
-
-===Chinese===
-
-萨克萨奥洛夫在街上走着，凄凄地想塔玛尔；望进行人的脸，他觉得许多上了年纪的人粗得叫人生厌。他想起来，没有一个他愿意真心欢喜地与之互赠复活之吻的人。节日头一天，会凑上来许多粗糙的嘴唇、扎人的胡子，一股酒气。
-吻孩子们可就惬意多了。孩子们的脸，在萨克萨奥洛夫眼里变得可爱。
-他走了很久，走累了，进了一座教堂的院子，就在喧闹的街边。一个脸色苍白的小子坐在长凳上，吓了一跳似的抬头看萨克萨奥洛夫；随后又接着茫然地望前面。他的蓝眼睛温柔而愁，像塔玛尔的。他人小，两只脚从凳子边悬下来。
-挨他坐着的萨克萨奥洛夫打量起他来，一半怜惜，一半好奇。这小家伙身上有点什么，欢喜地搅动他的记忆，同时又叫他激动。论模样，他不过是个顶平常的野孩子；衣裳破烂，亮亮的头发上一顶白毛帽，脚上一双脏靴子，快穿烂了。
-他在长凳上坐了很久，忽然站起来喊了一声。他跑出大门上了街，又站住，飞快折向另一边，又站住。分明他不知道该往哪儿拐。他无声无息地哭起来，不声张，大颗的泪顺着脸颊滚。围上一堆人。来了一个警察。大家开始问他住在哪儿。
-「在格柳霍夫家（Gliukhov），」他咿咿呀呀地说，孩子的腔，含含糊糊。
-「在哪条街？」警察问。
-孩子不知道，只翻来覆去说：「在格柳霍夫家。」
-年轻和气的警察想了一会儿，断定左近没有这么一家人家。
-「你同谁住？」一个粗嗓子的工人问。「同爸爸？」
-「我没有爸爸，」孩子答，一双泪眼扫着四下的脸。
-「没有爸爸，是这样啊，」工人郑重地说，摇摇头。「那妈妈呢？」
-「我有妈妈，」孩子答。
-「她叫什么？」
-「妈妈，」孩子说；随后想了想，添一句：「黑妈妈。」
-人群里有人笑了。
-「黑？这算个什么姓呢？」粗嗓工人猜。
-「先是白妈妈，现在是黑妈妈，」孩子说。
-
-===Original===
-
-“There’s no making head or tail of this,” decided the policeman. “I’ll take him to the station. They’ll telephone about it.”
-He went to the gate and rang. But the house-porter had already seen the policeman and, besom in hand, he was coming to the gate. The policeman ordered him to take the boy to the station. But the boy suddenly bethought himself, and cried out: “Never mind, let me go, I’ll find the way myself.”
-Perhaps he was frightened of the house-porter’s besom, or perhaps he had really recalled something; at any rate he ran off so hard that Saksaoolov almost lost sight of him. But soon the boy walked more quietly. He turned street corners and ran from one side to the other searching for, but not finding, his home. Saksaoolov followed him in silence. He was not an adept at talking to children.
-At last the boy grew tired. He stopped before a lamppost and leant against it. Tears gleamed in his eyes.
-“My dear boy,” said Saksaoolov, “haven’t you found it yet?”
-The lad looked at him with his sad, soft eyes, and Saksaoolov suddenly understood what had impelled him to follow the boy with such resolution. There was something in the face and glance of the little wanderer that gave him an unusual likeness to Tamar.
-“My dear boy, what’s your name?” asked Saksaoolov in a tender and agitated voice.
-“Lesha,” said the boy.
-“Tell me, dear Lesha, do you live with your mother?”
-“Yes, with mamma. Only now it’s a black mamma﻿—and before it was a white mamma.”
-Saksaoolov thought that by black mamma he meant a nun.
-“How did you get lost?” he asked.
-“I walked with mamma, and we walked and walked. She told me to sit down and wait, and then she went away. And I got frightened.”
-“Who is your mother?”
-“My mamma? She’s so black and so angry.”
-“What does she do?”
-The boy thought awhile.
-“She drinks coffee,” he said.
-“What else does she do?”
-“She quarrels with the lodgers,” answered Lesha after a pause.
-“And where is your white mamma?”
-“She was carried away. She was put into a coffin and carried away. And papa was carried away.”
-The boy pointed into the distance somewhere and burst into tears.
-“What’s to be done with him?” thought Saksaoolov.
-Then suddenly the boy began to run again. After he had turned a few corners he went more quietly. Saksaoolov overtook him a second time. The lad’s face expressed a strange mixture of joy and fear.
-
-===Chinese===
-
-「这事莫名其妙，」警察断定。「我带他上分局去。打电话问。」
-他走到大门口摇铃。可看门人早看见了警察，正提着扫帚往门口来。警察吩咐他把孩子带到分局去。可孩子忽然开了窍，喊：「不用了，放我走吧，我自己认得路！」
-也许是怕看门人的扫帚，也许当真想起了什么；反正他跑得那样急，萨克萨奥洛夫差点跟丢。可不久孩子走得安静了。他拐过一个个街角，从街这边跑到那边，找着家，找不着。萨克萨奥洛夫默默跟着。他不善同孩子说话。
-末了孩子累了。他在一根灯柱前站住，倚着柱子。眼睛里泪光闪闪。
-「亲爱的孩子，」萨克萨奥洛夫说，「还没找到吗？」
-孩子用那双又愁又软的眼睛望他，萨克萨奥洛夫忽然明白，是什么叫他这样执拗地跟定了这孩子。这小浪人脸上、眼里有点什么，叫他出奇地像塔玛尔。
-「亲爱的孩子，你叫什么名字？」萨克萨奥洛夫温柔而激动地问。
-「廖沙（Lesha），」孩子说。
-「告诉我，亲爱的廖沙，你同妈妈住在一起？」
-「同妈妈。只是现在是黑妈妈了——从前是白妈妈。」
-萨克萨奥洛夫想，黑妈妈说的是修女。
-「你怎么走丢的？」他问。
-「我同妈妈走，走啊走。她叫我坐下等着，随后她就走了。我害怕了。」
-「你妈妈是做什么的？」
-「我妈妈？她那么黑，那么凶。」
-「她干什么呢？」
-孩子想了一会儿。
-「她喝咖啡，」他说。
-「还干什么？」
-「同房客吵架，」廖沙顿了顿答。
-「那你的白妈妈呢？」
-「叫人抬走了。把她放进一口棺材，抬走了。爸爸也叫人抬走了。」
-孩子朝远远什么地方一指，放声哭了。
-「拿他怎么办呢？」萨克萨奥洛夫想。
-随后孩子忽然又跑起来。拐过几个街角，他走得安静些了。萨克萨奥洛夫第二次追上他。孩子脸上是一种欢喜和恐惧的古怪混合。
-
-===Original===
-
-“Here’s the Gliukhov house,” he said to Saksaoolov, as he pointed to a huge, five-storeyed monstrosity.
-At this moment there appeared at the gates of the Gliukhov house a black-haired, black-eyed woman in a black dress, a black kerchief with white dots on her head. The boy shrank back in fear.
-“Mamma,” he whispered.
-His stepmother looked at him with astonishment.
-“How did you get here, you young whelp!” she shrieked out. “I told you to sit on the bench, didn’t I?”
-She seemed to be on the point of whipping him when she noticed that some sort of gentleman, serious and dignified in appearance, was watching them, and she spoke more softly.
-“Can’t I leave you for a half-hour anywhere without you taking to your heels? I’ve walked my feet off looking for you, you young whelp!”
-She caught the child’s very small hand in her own huge one and dragged him within the gate. Saksaoolov made a note of the house number and the name of the street, and went home.
-
-===Chinese===
-
-「这就是格柳霍夫家，」他指着那座五层的庞然大物，对萨克萨奥洛夫说。
-正在这时，格柳霍夫家大门口出现一个黑头发、黑眼睛的女人，黑裙子，头上白点的黑头巾。孩子吓得缩了缩。
-「妈妈，」他悄声说。
-继母诧异地看他。
-「你怎么跑这儿来了，小狗崽子！」她尖叫。「我叫你坐在长凳上，是不是？」
-她眼看要抽他了，忽然看见旁边站着一位先生，模样郑重体面，正看着他们，话就软了下来。
-「我离开你半个钟头都不行，你就撒腿跑？找你把我的腿都走断了，小狗崽子！」
-她拿自己那只大手攥住孩子小小的手，把他拽进大门。萨克萨奥洛夫记下了门牌和街名，回家了。
-
-### IV / 四
-
-### IV / 
-===Original===
-
-Saksaoolov liked to listen to the opinions of Fedota. When he returned home he told him about the boy Lesha.
-“She did it on purpose,” decided Fedota. “Just think what a witch she is to take the boy such a way from home!”
-“Why should she?” Saksaoolov asked.
-“It’s simple enough. What can you expect of a stupid woman! She thought the boy would get lost somewhere, and someone would pick him up. After all, she’s a stepmother. What’s a homeless child to her?”
-Saksaoolov was incredulous. He observed: “But the police would have found her out.”
-“Of course they would; but you can’t tell, she may have meant to leave town; then find her if you can.”
-Saksaoolov smiled.
-“Really,” he thought, “my Fedota should be a district attorney.”
-He fell into a doze that evening as he sat reading before a lamp. Tamar appeared to him﻿—the gentle, white Tamar﻿—and sat down beside him. Her face was strangely like Lesha’s face. She looked steadily and persistently, and awaited something. It tormented Saksaoolov to see her bright, pleading eyes, and not to know what she wanted. He rose quickly and went to the armchair where he thought he saw Tamar sitting. He stopped before her and asked loudly and with emotion:
-“What do you wish? Tell me.”
-But she was no longer there.
-“It was only a dream,” thought Saksaoolov sadly.
-
-===Chinese===
-
-萨克萨奥洛夫爱听费多塔的高见。回到家，他把廖沙的事讲给他听。
-「她是故意的，」费多塔断定。「您想想，把这么点孩子从家里带出这么远，多毒的婆娘！」
-「图什么呢？」萨克萨奥洛夫问。
-「简单得很。愚蠢的女人，还能指望什么！她当孩子走丢了，会叫人捾去。到底是个后娘。没家的孩子，碍她什么？」
-萨克萨奥洛夫不信。他说：「可警察会查出她的。」
-「当然会；可也说不准，她兴许想出城呢；那时您找去。」
-萨克萨奥洛夫笑了。
-「真的，」他想，「我这费多塔该去当检察官。」
-那天晚上，他坐在灯下读书，打起盹来。塔玛尔出现了——温柔的、洁白的塔玛尔——在他身边坐下。她的脸，古怪地像廖沙的脸。她定定地、执拗地望着，等着什么。望着她那明亮的、恳求的眼睛，却不知道她要什么，磨折着萨克萨奥洛夫。他快步起身，走向他仿佛看见塔玛尔坐着的那把扶手椅。他在她面前站住，激动地大声问：
-「你要什么？告诉我。」
-可她已经不在了。
-「不过是个梦，」萨克萨奥洛夫凄凄地想。
-
-### V / 五
-===Original===
-
-The next day, as he was leaving the academy exhibition, Saksaoolov met the Gorodischevs. He told the girl about Lesha.
-“Poor boy,” said Valeria Mikhailovna quietly. “His stepmother is trying to get rid of him.”
-“That’s yet to be proved,” said Saksaoolov.
-He felt annoyed that everyone, including Fedota and Valeria, should look so tragically upon a simple incident.
-“That’s quite evident,” said Valeria Mikhailovna warmly. “There’s no father, and only a stepmother to whom he is simply a burden. No good will come of it﻿—the boy will have a sad end.”
-“You take too gloomy a view of the matter,” observed Saksaoolov, with a smile.
-“You ought to take him to yourself,” Valeria Mikhailovna advised him.
-“I?” asked Saksaoolov with astonishment.
-“You are living alone,” Valeria Mikhailovna persisted. “You have no one. Here’s a chance for you to do a good deed at Eastertime! At least, you’ll have someone with whom to exchange the kiss of Easter.”
-“I beg you to tell me, Valeria Mikhailovna, what am I to do with a child?”
-“You might engage a governess. Fate itself is sending the boy to you.”
-Saksaoolov looked with amazement and involuntary tenderness at the girl’s flushed, animated face.
-When Tamar again appeared to him that evening he seemed already to know her wish. It was as though, in the silence of the room, he heard her tranquilly spoken words: “Do as she advised you.”
-Saksaoolov rose joyously and rubbed his drowsy eyes with his hand. He saw a sprig of white lilac on the table, and was astonished. How did it come there? Did Tamar leave it there as a sign of her wish?
-And he suddenly thought that if he married the Gorodischeva girl and took Lesha into his house he would be carrying out the will of Tamar. He breathed in the lilac’s aroma happily. He suddenly remembered that he himself had bought the sprig of lilac that same day.
-Then he argued with himself: “It really doesn’t matter that I had bought it myself; its real significance is that I had an impulse to buy it; and that later I forgot that I had bought it.”
-
-===Chinese===
-
-第二天，他从美术学院画展出来，遇见了戈罗季谢夫一家。他把廖沙的事讲给小姐听。
-「可怜的孩子，」瓦列里娅·米哈伊洛夫娜轻声说。「他继母是想甩掉他。」
-「这还得证实，」萨克萨奥洛夫说。
-人人——连费多塔带瓦列里娅——都把一桩小事看得这样悲惨，叫他着恼。
-「这不是明摆着的，」瓦列里娅·米哈伊洛夫娜热烈地说。「没有父亲，只有个继母，孩子在她纯粹是个累赘。不会有好结果的——这孩子要落个凄惨的下场。」
-「您把事情看得太阴暗了，」萨克萨奥洛夫含笑说。
-「您该把他领到自己身边，」瓦列里娅·米哈伊洛夫娜劝他。
-「我？」萨克萨奥洛夫诧异地问。
-「您一个人过，」瓦列里娅·米哈伊洛夫娜坚持道。「您身边一个人也没有。正好在复活节行一桩善事！至少，您总算有个可以互赠复活之吻的人了。」
-「那我请问您，瓦列里娅·米哈伊洛夫娜，我要个孩子做什么？」
-「可以雇个女家庭教师。是命运亲自把这孩子送给您的。」
-萨克萨奥洛夫又惊又不禁温柔地，望着姑娘那张红扑扑、活生生的脸。
-当晚塔玛尔再出现时，他仿佛已经知道她的心愿了。仿佛在屋子的寂静里，他听见她平静地说出的话：「照她劝你的做。」
-萨克萨奥洛夫欢欢喜喜地站起来，用手揉着惺忪的眼。他看见桌上一小枝白丁香，吃了一惊。它怎么来的？是塔玛尔留下的、表明心愿的记号吗？
-他忽然想，要是他娶了戈罗季谢娃家的小姐，把廖沙领进家门，他就是奉行了塔玛尔的意旨。他幸福地吸着丁香的香气。随后忽然想起来，那枝丁香是他当天自己买的。
-随后他同自己辩道：「是我自己买的，这并不打紧；要紧的是我起了买它的冲动；是后来我忘了买过它。」
-
-### VI / 六
-===Original===
-
-Next morning he went to fetch Lesha. The boy met him at the gate and showed him where he lived. Lesha’s black mamma was drinking coffee, and was quarrelling with her red-nosed lodger. Saksaoolov learnt something about Lesha from her.
-The lad lost his mother when he was three. His father married this black woman, and himself died within a year. The black woman, Irina Ivanovna, had her own son, now a year old. She was about to marry again. The wedding would take place in a few days and after the ceremony she would go with her husband to the provinces. Lesha was a stranger to her and she would rather do without him.
-“Give him to me,” suggested Saksaoolov.
-“With great pleasure,” said Irina Ivanovna with unconcealed and malignant joy.
-She added after a short silence: “Only you will pay for his clothes.”
-And so Lesha was presently installed at Saksaoolov’s. The Gorodischeva girl helped in the finding of a governess and in other details of Lesha’s comfort. This required her to visit Saksaoolov’s apartments. She assumed a different appearance in Saksaoolov’s eyes as she busied herself in these various cares. It was as though the door to her soul opened itself to him. Her eyes had become beaming and gentle, and she was permeated with almost the same tranquillity that breathed from Tamar.
-
-===Chinese===
-
-第二天一早他去接廖沙。孩子在大门口迎着他，指给他自家住的地方。廖沙的黑妈妈正喝着咖啡，同红鼻子的房客吵架。萨克萨奥洛夫从她那里打听到廖沙的一些事。
-孩子三岁上没了母亲。父亲娶了这个黑女人，不出一年自己也死了。黑女人伊琳娜·伊万诺夫娜（Irina Ivanovna）自己有个儿子，如今一岁。她就要再嫁了。婚礼几天后举行，礼成她就同丈夫外省去。廖沙于她是外人，她巴不得没有他才好。
-「把他给我吧，」萨克萨奥洛夫提出。
-「求之不得，」伊琳娜·伊万诺夫娜说，掩不住恶毒的欢喜。
-她顿了一顿又说：「只是他的衣裳钱，您得出。」
-就这样，廖沙很快安顿到了萨克萨奥洛夫家。找家庭教师、置办廖沙各样起居，都是戈罗季谢娃家小姐帮的忙。这就得常到萨克萨奥洛夫寓所来。她在这许多操劳里忙着，在萨克萨奥洛夫眼里换了一副样子。仿佛她魂灵的门，朝他自行敞开了。她的眼睛变得明净温柔，浑身透着一种恬静，几乎同塔玛尔身上呼吸着的一样。
-
-### VII / 七
-===Original===
-
-Lesha’s stories about the white mamma won over Fedota and his wife. As they put him to bed on Easter eve, they hung a white candied egg above his head.
-“It’s from the white mamma,” said Christina, “only you darling mustn’t touch it; at least not until the resurrection, when you’ll hear the bell ring.”
-Lesha lay down obediently. He looked long at the egg of joy and at last fell asleep.
-Saksaoolov was sitting alone in another room. Just before midnight an unconquerable drowsiness again closed his eyes, and he was glad that he would soon see Tamar.
-At last she came, all in white, joyous, bringing with her glad tidings from afar. She smiled gently, then bent over him, and﻿—unspeakable happiness!﻿—Saksaoolov’s lips felt a tender contact.
-A sweet voice said softly: “*Christoss Voskress!*” (Christ has risen).
-Saksaoolov, without opening his eyes stretched out his arms and embraced a slender, gentle body. It was Lesha who climbed on his knees and gave him the kiss of Easter.
-The church bell had awakened the boy. He seized the white egg and ran to Saksaoolov.
-Saksaoolov opened his eyes. Lesha laughed as he showed him the egg.
-“White mamma has sent it,” he lisped, “and I’ll give it to you, and you can give it to Aunt Valeria.”
-“Very well, my dear boy, I’ll do as you say,” said Saksaoolov.
-He put Lesha to bed, then went to Valeria Mikhailovna with Lesha’s white egg, a gift from the white mamma, but which really seemed to him at that moment to be a gift from Tamar herself.
-
-===Chinese===
-
-廖沙讲的白妈妈的故事，收服了费多塔两口子。复活节前夜安顿他睡下时，他们在他头顶上方挂了一只白色的糖蛋。
-「这是白妈妈给的，」克里斯蒂娜（Christina）说，「只是你这个小宝贝不许碰；至少得等到复活，等你听见钟响。」
-廖沙乖乖躺下。他久久望着那只喜蛋，末了睡着了。
-萨克萨奥洛夫独自坐在另一间屋里。将近午夜，一阵抵挡不住的瞌睡又阖上他的眼，他欢喜：马上要见塔玛尔了。
-她终于来了，一身白，欢欢喜喜，从远方带来喜讯。她温柔地笑着，随后俯下身来——说不出的幸福！——萨克萨奥洛夫的嘴唇觉出一个温柔的相触。
-一个甜美的嗓音轻轻说：「基督复活了！（Christoss Voskress）」
-萨克萨奥洛夫不睁眼，伸出双臂，摟住一个纤细温柔的身体。是廖沙爬上他的膝头，给了他复活的吻。
-教堂的钟把孩子敲醒了。他抓起白蛋，跑到萨克萨奥洛夫跟前。
-萨克萨奥洛夫睁开眼。廖沙笑着，把蛋举给他看。
-「白妈妈送来的，」他咿咿呀呀地说，「我送给你，你可以送给瓦列里娅姑姑。」
-「好，亲爱的孩子，我照你说的办，」萨克萨奥洛夫说。
-他安顿廖沙睡下，随后带着廖沙的白蛋——白妈妈的礼物，可这会儿在他心里，真像是塔玛尔亲自送出的礼物——到瓦列里娅·米哈伊洛夫娜家去了。
-
-## They / 他们
-===Original===
-
-We could see them if we liked to, though they are not at all as we are, and almost do not notice us. How indeed can we interest them?
-Once I caught sight of one.
-It was evening, and I was together with my sadness in the silent embrace of my walls.
-The minutes burned, because I did not yet know how to extinguish their consuming flame.
-And my reverie struggled helplessly on the yellow, shining boards of my floor.
-The objects importuned me, and I believed them.
-Then there was one brief moment﻿ ﻿…
-Oh, if I could only find words to describe him!
-Everything visionary, everything habitual was lit up by his light, and departed from my attention﻿—and there fell on me his unspeakable glance.
-And answering my dread, he merely said to me:
-“Don’t be afraid.”
-Then again the time came on, and the objects once more bewitched me.
-
-===Chinese===
-
-我们若愿意，原可以看见他们，只是他们同我们全然两样，几乎不曾留意我们。何况，我们又怎能引起他们的兴趣呢？
-有一回，我瞥见了其中一个。
-那是个傍晚，我同我的忧愁一起，默然偎在我四面墙壁的怀抱里。
-分分秒秒在燃烧，因为我还不知道怎样熄灭它们那噬人的火。
-我的玄思在我黄澄澄、亮闪闪的地板上无助地挣扎。
-件件东西都在缠磨我，而我相信了它们。
-随后，来了短短的一瞬……
-啊，但愿我能找到言辞来描画他！
-一切虚幻的、一切惯常的东西，都被他的光照亮，从我的注意里退去——他那不可言说的目光，落在我身上。
-他应答着我的惶恐，只对我说了一句：
-「别怕。」
-随后时间又照旧流淌，那些东西又把我迷住了。
-
-## Three Gobs of Spit / 三口唾沫
-===Original===
-
-A man went by, and spat three gobs of spit.
-He walked away, the gobs remained.
-Said one of the gobs:
-“We are here, but the man is not here.”
-Said the second:
-“He has gone.”
-Said the third:
-“He came precisely for the purpose of planting us here. We are the goal of man’s life. He has gone, but we have remained.”
-
-===Chinese===
-
-一个人走过，吐了三口唾沫。
-他走远了，唾沫留了下来。
-一口唾沫说：
-「我们在这儿，那个人却不在这儿了。」
-第二口说：
-「他走了。」
-第三口说：
-「他来，正是为了把我们栽种在这儿。我们就是人生的目的。他走了，可我们留下来了。」
-
-## Turandina / 图兰蒂娜
-===Original===
-
-
-
-===Chinese===
-
-（图兰蒂娜）
-
-### I / 一
-
-### I / 
-===Original===
-
-Peter Antònovitch Bulanin was spending the summer in the country with the family of his cousin, a teacher of philology. Bulanin himself was a young advocate of thirty years of age, having finished his course at the University only two years before.
-The past year had been a comparatively fortunate one. He had successfully defended two criminal cases on the nomination of the Court, as well as a civil case undertaken at the instigation of his own heart. All three cases had been won by his brilliant pleading. The jury had acquitted the young man who had killed his father out of pity because the old man fasted too assiduously and suffered in consequence; they had acquitted the poor seamstress who had thrown vitriol at the girl her lover wished to marry; and in the civil court the judge had awarded the plaintiff a hundred and fifty roubles, saying that his rights were indisputable, though the defendant asserted that the sum had previously been paid. For all this good work Peter Antònovitch himself had received only fifteen roubles, this money having been paid to him by the man who had received the hundred and fifty.
-But, as will be understood, one cannot live a whole year on fifteen roubles, and Peter Antònovitch had to fall back on his own resources, that is, on the money his father sent him from home. As far as the law was concerned there was as yet nothing for him but fame.
-But his fame was not at present great, and as his receipts from his father were but moderate Peter Antònovitch often fell into a despondent and elegiac mood. He looked on life rather pessimistically, and captivated young ladies by the eloquent pallor of his face and by the sarcastic utterances which he gave forth on every possible occasion.
-One evening, after a sharp thunderstorm had cleared and refreshed the air, Peter Antònovitch went out for a walk alone. He wandered along the narrow field-paths until he found himself far from home.
-A picture of entrancing beauty stretched itself out before him, canopied by the bright-blue dome of heaven besprinkled with scattered cloudlets and illumined by the soft and tender rays of the departing sun. The narrow path by which he had come led along the high bank of a stream rippling along in the winding curves of its narrow bed﻿—the shallow water of the stream was transparent and gave a pleasant sense of cool freshness.
-
-===Chinese===
-
-彼得·安东诺维奇·布拉宁夏天住在乡下堂兄家——堂兄是位语文学教师。布拉宁本人是个三十岁的年轻律师，两年前才念完大学。
-过去这一年，他过得算是顺当。他受法院指派，成功地辩护了两桩刑事案件，又出于自己良心的驱使，接了一桩民事案。三桩官司都凭他出色的辩护赢了。陪审团宣告那个出于怜悯杀死父亲的年轻人无罪——只因老人斋戒过勤、苦了自己；他们宣告那个穷女裁缝无罪——她朝情人要娶的姑娘泼了镪水；民事庭里，法官判原告得一百五十卢布，说他的权利无可争议，虽然被告一口咬定这笔钱早已付过。这一番善举，彼得·安东诺维奇自己统共到手十五卢布——是那位得了一百五十卢布的人付给他的。
-可是，谁都知道，十五卢布过不了一年，彼得·安东诺维奇只好靠自己的进项，也就是靠父亲从家里寄钱。就律师本行而言，他眼下除了名声，一无所有。
-可他的名声眼下又不算大，父亲寄的钱也有限，彼得·安东诺维奇便常常陷入消沉的哀歌心境。他把人生看得相当悲观，凭他那张善于雄辩的苍白的脸，加上逢场必发的刻薄话，倒很能迷住年轻小姐们。
-一天傍晚，一场迅雷急雨过后，空气清新了。彼得·安东诺维奇独自出门散步。他沿着窄窄的田间小路信步走去，不觉离家已远。
-一幅迷人的美景在他面前铺展开来，头顶是湛蓝如洗的天穹，缀着零星的云朵，斜阳柔和的光辉照着一切。来路那条窄径沿着小溪高高的堤岸蜿蜒——浅浅的溪水清澈见底，透着一股凉爽的快意，叫人心头一爽。
-
-===Original===
-
-It looked as if one need only step into it to be at once filled with the joy of simple happiness, to feel as full of life and easy grace of movement as the rosy-bodied boys bathing there.
-Not far away were the shades of the quiet forest; beyond the river lay an immense semicircular plain, dotted here and there with woods and villages, a dusty ribbon of a road curving snakelike across it. On the distant horizon gleamed golden stars, the crosses of faraway churches and belfries shining in the sunlight.
-Everything looked fresh and sweet and simple, yet Peter Antònovitch was sad. And it seemed to him that his sadness was but intensified by the beauty around; as if some evil tempter were seeking to allure him to evil by some entrancing vision.
-For to Peter Antònovitch all this earthly beauty, all this enchantment of the eyes, all this delicate sweetness pouring itself into his young and vigorous body, was only as a veil of golden tissue spread out by the devil to hide from the simple gaze of man the impurity, the imperfection, and the evil of Nature.
-This life, adorning itself in beauty and breathing forth perfumes, was in reality, thought Peter Antònovitch, only the dull prosaic iron chain of cause and effect﻿—the burdensome slavery from which mankind could never get free.
-Tortured by such thoughts Peter Antònovitch had often felt himself as unhappy as if in him there had awakened the soul of some ancient monster who had howled piteously outside the village at night. And now he thought:
-“If only a fairytale could come into one’s life and for a time upset the ordered arrangement of predetermined Fate! Oh, fairytale, fashioned by the wayward desires of men who are in captivity to life and who cannot be reconciled to their captivity﻿—sweet fairytale, where art thou?”
-He remembered an article he had read the day before in a magazine, written by the Minister of Education; some words in it had specially haunted his memory. The article spoke of the old fairytale tradition of the forest enchantress, Turandina. She had loved a shepherd and had left for him her enchanted home, and with him had lived some happy years on earth until she had been recalled by the mysterious voices of the forest. She had gone away, but the happy years had remained as a grateful memory to mankind.
-
-===Chinese===
-
-看上去，人只消往水里一踏，立刻就会充满纯朴的幸福，像那几个正在洗澡的红皮肤孩子一样，浑身是生机，浑身是轻快的劲儿。
-不远处是静谧的林荫；河对岸铺开一片半圆形的辽阔平原，点缀着树林和村庄，一条尘土飞扬的带子似的公路蛇一般蜿蜒其上。遥远的地平线上闪着金星——那是远方教堂和钟楼的十字架，在阳光里发亮。
-一切显得那样新鲜、甜美、单纯，可彼得·安东诺维奇心里发闷。他只觉得，四围的美越发加重了他的愁绪，仿佛有个恶毒的诱惑者，正拿迷人的幻景诱他入彀。
-因为在彼得·安东诺维奇看来，这人世的一切美、这一切悦目的魔力、这一切流进他年轻旺盛的身体里的柔甜，不过是一层金纱，是魔鬼铺开来遮住世人朴素的眼睛，好叫他们看不见自然的污秽、残缺与丑恶。
-这披着美、吐着香的生命，其实——彼得·安东诺维奇想——不过是因果相衔的沉闷乏味的铁链，是人类永远挣不脱的苦役。
-被这些念头折磨着，彼得·安东诺维奇常常觉得自己不幸得很，仿佛他体内醒来了某个上古巨兽的灵魂，夜里在村外哀号。此刻他想：
-「要是童话能闯进人的生命里，把那命定的秩序搅乱一时，该有多好！啊，童话，被生活的囚禁、又不肯安于囚禁的人们的任性愿望编成的童话——甜蜜的童话，你在哪里？」
-他想起前一天在杂志上读到的一篇文章，作者是国民教育大臣；里面有几句话特别盘踞在他记忆里。文章讲的是森林仙子图兰蒂娜的古老传说。她爱过一个牧人，为他离开了施了魔法的家，同他在人间过了几年幸福的日子，直到森林的神秘呼声把她召回。她走了，可那几年幸福留在人间，成了人们感念的回忆。
-
-===Original===
-
-Peter Antònovitch gave himself up to the fancy﻿—oh for the fairytale, for a few enchanted years, a few days﻿ ﻿… ! And he cried aloud and said:
-“Turandina, where art thou?”
-
-===Chinese===
-
-彼得·安东诺维奇沉入了痴想——啊，来一场童话吧，来几个魔法之年、几天也好……！他放声喊道：
-「图兰蒂娜，你在哪里？」
-
-### II / 二
-
-### II / 
-===Original===
-
-The sun was low down in the sky. The calm of even had fallen on the spreading fields. The neighbouring forest was hushed. No sound was heard, the air was still, and the grass still sparkling with raindrops was motionless.
-It was a moment when the desires of a man fulfil themselves, the one moment which perhaps comes once in his life to every man. It seemed that all around was waiting in a tension of expectation.
-Looking before him into the shining misty vapour, Peter Antònovitch cried again:
-“Turandina, where art thou?”
-And under the spell of the silence that encompassed him, his own separate individual will became one with the great universal Will, and with great power and authority he spoke as only once in his life a man has power to speak:
-“Turandina, come!”
-And in a sweet and gentle voice he heard the answer:
-“I am here.”
-Peter Antònovitch trembled and looked about. Everything seemed again quite ordinary and his soul was as usual the soul of a poor human being, separate from the universal Soul﻿—he was again an ordinary man, just like you and me, who dwell in days and hours of time. Yet before him stood she whom he had called.
-She was a beautiful maiden, wearing a narrow circlet of gold upon her head, and dressed in a short white garment. Her long plaits of hair came below her waist and seemed to have taken to themselves the golden rays of the sunlight. Her eyes, as she gazed intently at the young man, were as blue as if in them a heaven revealed itself, more clear and pure than the skies of earth. Her features were so regular and her hands and feet so well-formed, so perfect were the lines of the figure revealed by the folds of her dress that she seemed an embodiment of perfect maiden loveliness. She would have seemed like an angel from heaven had not her heavy black eyebrows met and so disclosed her witchery; if her skin had not been dark as if tanned by the rays of a burning sun.
-Peter Antònovitch could not speak for wonder at her, and she spoke first:
-“Thou didst call me and so I came to thee. Thou calledst to me just when I was in need of an earthly shelter in the world of men. Thou wilt take me to thy home. I have nothing of my own except this crown upon my brow, this dress, and this wallet in my hand.”
-She spoke quietly, so quietly that the tones of her voice could not have been heard above earthly sounds.
-
-===Chinese===
-
-太阳西沉。黄昏的宁静落在漫展的田野上。近处的森林静默了。四下无声，空气凝住，缀着雨珠的青草也一动不动。
-这是人的愿望自己成全自己的一刻，也许一生只降临一次的一刻。仿佛四围一切都在紧张的期待里屏息等待。
-彼得·安东诺维奇望着前方闪亮的薄雾，又喊了一声：
-「图兰蒂娜，你在哪里？」
-在包围着他的静默的法力之下，他个人渺小的意志同那伟大的宇宙意志合而为一，于是他以巨大的力量与威权，说出了一生中只有一次才说得出的话：
-「图兰蒂娜，来！」
-他听见一个甜美温柔的声音答道：
-「我在这里。」
-彼得·安东诺维奇浑身一颤，环顾四周。一切又显得平平常常，他的灵魂又照旧是穷苦凡人的灵魂，同宇宙的大灵魂隔开——他又是个寻常人了，同你、同我一样，住在时与日的一分一秒里。可是，他唤的那个人，就站在他面前。
-那是一位美丽的少女，头上箍着一圈窄窄的金冠，身上穿一件短短的白衣。长长的发辫垂过腰际，仿佛把太阳的金光都收进了自己身上。她凝望着年轻人，那双眼睛蓝得像里面展开了一方天空，比人间的天更清、更纯。她的眉目那样端正，手足那样匀停，衣裙褶裥里透出的身段线条那样完美，她简直就是少女之美的化身。要不是那两道浓黑的眉毛几乎连在一起，泄露了她的魔力；要不是她的皮肤黝黑，像被烈日灼过，她真要算一位天上的天使了。
-彼得·安东诺维奇惊奇得说不出话来，倒是她先开了口：
-「你唤了我，我便来了。你唤我，恰在我需要在人间寻一个安身之处的时候。你要带我回你的家。我一无所有，只有额上这顶冠冕、这身衣裳，和手里这个小包。」
-她说得那样轻，轻得人世的声响一高就能盖过她的嗓音。
-
-===Original===
-
-But so clear was her speech and so tender its tone that even the most indifferent man would have been touched by the least sound of her voice.
-When she spoke about going home with him and of her three possessions, Peter Antònovitch saw that she held in her hand a little bag of red leather drawn together by a golden cord﻿—a very simple and beautiful little bag; something like those in which ladies carry their opera-glasses to the theatre.
-Then he asked:
-“And who art thou?”
-“I am Turandina, the daughter of King Turandon. My father loved me greatly, but I did that which was not for me to do﻿—out of simple curiosity I disclosed the future of mankind. For this my father was displeased with me and drove me from his kingdom. Some day I shall be forgiven and recalled to my father’s home. But now for a time I must dwell among men, and to me have been given these three things: a golden crown, the sign of my birth; a white garment, my poor covering; and this wallet, which contains all that I shall need. It is good that I have met with thee. Thou art a man who defendeth the unhappy, and who devoteth his life to the triumph of Truth among men. Take me with thee to thy home; thou wilt never regret thy deed.”
-Peter Antònovitch did not know what to do or what to think. One thing was clear: this maiden, dressed so lightly, speaking so strangely, must be sheltered by him; he could not leave her alone in the forest, far from any human dwelling.
-He thought she might be a runaway, hiding her real name and inventing some unlikely story. Perhaps she had escaped from an asylum, or from her own home.
-There was nothing in her face or in her appearance, however, except her scanty clothing and her words, to indicate anything strange in her mind. She was perfectly quiet and calm. If she called herself Turandina it was doubtless because she had heard someone mention the name, or she might even have read the fairy-story of Turandina.
-
-===Chinese===
-
-可她的话那样清朗，语调那样温存，就是最冷漠的人，听了她最轻的一声，也要动心。
-她说到随他回家、说到她那三样东西时，彼得·安东诺维奇才看清她手里提着一只小小的红皮包，用一根金绳束口——顶简单、顶漂亮的小包，有些像太太们上戏园子装望远镜用的那种。
-他问：
-「那么你是谁呢？」
-「我是图兰蒂娜，图兰东国王的女儿。父亲极疼我，可我做了不该做的事——出于单纯的好奇，我泄露了人类的未来。父亲为此恼了我，把我赶出他的王国。总有一天，我会得到宽恕，被召回父亲的家。可眼下我得在人间住些时候。他们给了我这三样东西：一顶金冠，是我出身的凭证；一件白衣，是我寒素的遮身之物；还有这个小包，我要用的一切都在里面。遇见你，真好。你是个护卫不幸者的人，是把一生献给让真理在人间得胜的人。带我回你的家吧；你永远不会后悔这件事。」
-彼得·安东诺维奇不知如何是好，也不知怎么想。只有一点清楚：这位衣衫单薄、言语古怪的姑娘，必须由他收留；他不能把她一个人摞在林子里，四下不见人烟。
-他想，她也许是个从家里跑出来的，隐了真名，编了一套不像话的故事。兴许是从疯人院逃的，或是从自己家里逃的。
-可她的脸、她的仪态，除了衣着的单薄和她的言语，没有一点显示她神志反常。她安安静静，从容不迫。她自称图兰蒂娜，多半是听谁说起过这名字，兴许还读到过图兰蒂娜的童话呢。
-
-### III / 三
-
-### III / 
-===Original===
-
-With such thoughts in his mind Peter Antònovitch said to the beautiful unknown:
-“Very well, dear young lady, I will take you home with me. But I ought to warn you that I do not live alone, and therefore I advise you to tell me your real name. I’m afraid that my relatives will not believe that you are the daughter of King Turandon. As far as I know there is no such king at the present time.”
-Turandina smiled as she said:
-“I have told thee the truth, whether thy people believe it or not. It is sufficient for me that thou shouldst believe. And if thou believest me, thou wilt defend me from all evil and from all unhappiness, for thou art a man who hast chosen for thyself the calling in which thou canst uphold the truth and defend the weak.”
-Peter Antònovitch shrugged his shoulders.
-“If you persist in this story,” answered he, “I must wash my hands of the matter, and I cannot be answerable for any possible consequences. Of course I will take you home with me until you can find a more suitable place, and I will do all I can to help you. But as a lawyer I very strongly advise you not to hide your real name.”
-Turandina listened to him with a smile, and when he stopped speaking she said:
-“Do not be at all anxious; everything will be well. Thou wilt see that I shall bring happiness to thee if thou canst show me kindness and love. And do not speak to me so much about my real name. I have spoken the truth to thee, and more I may not say, it is forbidden me to tell thee all. Take me home with thee. Night is coming on; I have journeyed far and am in need of rest.”
-Peter Antònovitch was quick to apologise.
-“Ah, pardon me, please. I am sorry that this is such an out-of-the-way place; it’s quite impossible to get a carriage.”
-He began to walk in the direction of his home, and Turandina went with him. She did not walk as though she were tired; her feet seemed hardly to touch the ground, though they had to walk over stiff clay and sharp stones, and the moist grass and rain-soaked pathway did not seem to soil her little feet.
-When they reached the high bank of the river and could see the first houses of the village, Peter Antònovitch glanced uneasily at his companion and said somewhat awkwardly:
-“Pardon me, dear young lady﻿ ﻿…”
-Turandina looked at him, and with a little frown interrupted him, saying reproachfully:
-“Hast thou forgotten who I am and what is my name?
-
-===Chinese===
-
-彼得·安东诺维奇揣着这些念头，对美丽的陌生姑娘说：
-「好吧，亲爱的小姐，我带您回家。不过我得提醒您，我不是一个人住，所以奉劝您把真名告诉我。只怕我的亲眷不会相信您是图兰东国王的女儿。据我所知，如今可没有这么一位国王。」
-图兰蒂娜笑了，说：
-「我已对你说了实话，信不信随你的人。只要你信，就够了。你若信我，就会护我不遭一切凶厄、一切不幸，因为你是个选定了伸张真理、护卫弱者这一行当的人。」
-彼得·安东诺维奇耸耸肩。
-「您要坚持这么说，」他答道，「那我就管不着了，往后有什么后果，我也担待不起。带您回家自然没问题，住到您找到更合适的地方为止，我尽力帮您。不过，作为律师，我劝您一句：千万别隐真名。」
-图兰蒂娜含笑听他说完，说：
-「别担心；一切都会好的。你若能善待我、爱我，你自会看到我给你带来幸福。别再跟我纠缠什么真名了。我对你说的句句是实话，多的却不能说，把一切告诉你，是我被禁止的。带我回家吧。天快黑了；我走了远路，需要歇息。」
-彼得·安东诺维奇忙不迭地赔不是。
-「啊，请您原谅。可惜这地方太偏，马车是万万叫不到的。」
-他朝家的方向走去，图兰蒂娜随行。她走得毫无倦态；那双脚仿佛不沾地似的，虽然一路是硬泥和尖石，湿漉漉的草和雨浸的小径，竟也玷污不了她那双小小的脚。
-走到河岸高处，望得见村里头几座房子时，彼得·安东诺维奇不安地瞟了同伴一眼，讷讷地说：
-「对不起，亲爱的小姐……」
-图兰蒂娜望着他，微微蹙眉，打断他，带着责备说：
-「你忘了我是谁、叫什么名字？
-
-===Original===
-
-I am Turandina, and not ‘dear young lady.’ I am the daughter of King Turandon.”
-“Your pardon, please, Mademoiselle Turandina﻿—it is a very beautiful name, though it is never used now﻿—I wanted to ask you a question.”
-“Why dost thou speak so to me?” asked Turandina, interrupting him once more. “Speak not as to one of the young ladies of thy acquaintance. Say ‘thou’ to me, and address me as a true knight would speak to his fair lady.”
-She spoke with such insistence and authority that Peter Antònovitch felt compelled to obey. And when he turned to Turandina and for the first time spoke to her intimately and called her by her name, he at once felt more at ease.
-“Turandina, hast thou not a dress to wear? My people would expect thee to wear an ordinary dress.”
-Turandina smiled once more and said:
-“I don’t know. Isn’t my one garment enough? I was told that in this wallet I should find everything that I should need in the world of men. Take it and look within; perhaps thou wilt find there what thou desirest.”
-With these words she held out to him her little bag. And as he pulled apart the cord and opened it, Peter Antònovitch thought to himself, “It will be good if someone has put in some kind of frock for her.”
-He put his hand into the wallet and feeling something soft he drew out a small parcel, so small that Turandina could have closed her hand over it. And when he unwrapped the parcel, there was just what he wanted, a dress such as most young girls were wearing at that time.
-He helped Turandina to put it on, and he fastened it for her, for, of course, it buttoned at the back.
-“Is that all right now?” asked Turandina.
-Peter Antònovitch looked regretfully at the little bag. It looked much too small to hold a pair of shoes. But he put in his hand again and thought, “A pair of sandals would do nicely.”
-His fingers touched a little strap, and he drew forth a tiny pair of golden sandals. And then he dried her feet and put on the sandals and fastened the straps for her.
-“Now is everything all right?” asked Turandina again.
-There was such a humility in her voice and gesture as she spoke that Peter Antònovitch felt quite happy. It would be quite easy to manage her now, he thought. So he said, “Oh yes; we can get a hat later on.”
-
-===Chinese===
-
-我是图兰蒂娜，不是『亲爱的小姐』。我是图兰东国王的女儿。」
-「请您原谅，图兰蒂娜小姐——这名字很美，虽说如今没人用了——我想请教您一件事。」
-「你为什么这样同我说话？」图兰蒂娜又一次打断他。「别像同你相熟的小姐们那样。对我说『你』，像一位真正的骑士对他的意中人说话那样。」
-她说得那样执拗、那样有威严，彼得·安东诺维奇不由得从命。等他转向图兰蒂娜，头一回亲密地对她说话、唤她的名字时，他顿时自在多了。
-「图兰蒂娜，你没有换穿的衣裳吗？我家里人会指望你穿一身寻常的衣服。」
-图兰蒂娜又笑了，说：
-「我不知道。我这一件还不够吗？他们告诉我，人间要用的东西，这小包里样样都有。拿去瞧瞧吧，也许你要的就在里面。」
-说着她把小包递给他。彼得·安东诺维奇解开绳口打开包，心里想着：「要是有人给她塞了件袍子进去，那才好呢。」
-他把手伸进包里，摸到一样软软的东西，掏出一个小包，小得图兰蒂娜一只手就能攒没。他打开小包——正合他的心愿：一条如今大多数姑娘都穿的那种裙子。
-他帮图兰蒂娜穿上，替她系好——衣扣自然是开在背后的。
-「这下都好了？」图兰蒂娜问。
-彼得·安东诺维奇惋惜地看看小包。它那么小，连一双鞋也装不下。可他又把手伸进去，心想：「一双凉鞋也凑合。」
-指尖碰到一根小带子，他抽出一双小小的金凉鞋。他给她擦干脚，穿上凉鞋，系好鞋带。
-「这下什么都好了？」图兰蒂娜又问。
-她说话的声音和姿态里透着那样的温顺，彼得·安东诺维奇心里美滋滋的。如今她好摆布了，他想。于是他说：「啊，都好了；帽子回头再想办法。」
-
-### IV / 四
-===Original===
-
-And so there came a fairy-story into the life of a man. Of course, it seemed sometimes as if the young lawyer’s life were quite unsuited for such a thing. His relatives were utterly unable to believe the account their young guest gave of herself, and even Peter Antònovitch himself lacked faith. Many times he begged Turandina to tell him her real name, and he played various tricks on her to trap her into confessing that her story was not really true. But Turandina was never angry at his persistence. She smiled sweetly and simply, and with great patience said over and over again:
-“I have told you the truth.”
-“But where is the land over which King Turandon reigns?” Peter Antònovitch would ask.
-“It is far away,” Turandina would answer, “and yet if you wish it, it is near also. But none of you can go thither. Only we who have been born in the enchanted kingdom of King Turandon can ever get to that wonderful country.”
-“But can you not show me how to go there?” asked Peter Antònovitch.
-“No, I cannot,” answered Turandina.
-“And can you return yourself?” said he.
-“Now, I cannot,” said she, “but when my father calls me, I shall return.”
-There was no sadness in her voice and expression, nor any joy, as she spoke of her expulsion from the enchanted land and of her return. Her voice was always calm and gentle. She looked on all she saw with inquiring eyes, as if seeing everything for the first time, but with a quiet calmness, as if knowing that she would soon become accustomed to all new and strange things, and would easily recognise them again. When she once knew a thing she never made a mistake nor confused it with anything else. All ordinary rules of conduct that people told her or that she herself noticed, were lightly and easily followed, as if she had been accustomed to them from her childhood. She remembered names and faces of people after having once seen them.
-Turandina never quarrelled with anyone, and she never said anything untrue. When she was advised to use the ordinary Society evasions she shook her head and said:
-“One must never say what is untrue. The earth hears everything.”
-At home and in the company of others Turandina behaved with such dignity and graciousness that all who could believe in a fairytale were obliged to believe that they were in the presence of a beautiful princess, the daughter of a great and wise king.
-
-===Chinese===
-
-就这样，童话走进了一个人的生活。当然，有时也显得这位年轻律师的生活同童话全不相配。他的亲眷死活不信这位年轻客人对自己的说法，连彼得·安东诺维奇自己也缺那点信心。多少回他求图兰蒂娜说出真名，还设下种种圈套，想诱她承认那故事并非实情。可图兰蒂娜从不为他的纠缠动气。她甜甜地、纯纯地笑着，极有耐心地一遍遍说：
-「我对你说的是实话。」
-「可图兰东国王统治的国家在哪儿呢？」彼得·安东诺维奇问。
-「很远，」图兰蒂娜答，「可只要你想，它也很近。不过你们谁也去不了。只有我们这些生在图兰东国王魔法之国里的人，才到得了那奇妙的国度。」
-「那你不能指点我怎样去吗？」彼得·安东诺维奇问。
-「不能。」图兰蒂娜答。
-「那你自己回得去吗？」他说。
-「现在回不去，」她说，「可等父亲召我，我就回去。」
-说起她被逐出魔法之国、说起她的归去，她的声音和神色里既无悲伤，也无欢喜。她的声音永远平静温柔。她看什么都用探询的眼光，仿佛件件都是头一回见，却又安安静静，仿佛知道自己很快就会惯了这一切新鲜生疏的东西，再见时轻易就能认出。一样东西她一经认得，便再不会认错，也不会同别样混淆。人们告诉她的、或她自己留意到的种种寻常规矩，她都轻轻巧巧地照办，仿佛自幼便惯熟。人的姓名脸孔，她见过一遍就记住了。
-图兰蒂娜从不与人争吵，也从不说不真的话。有人劝她学学社交场上的敷衍搪塞，她摇摇头说：
-「人永远不能说不真的话。大地什么都听得见。」
-无论在家还是在人前，图兰蒂娜的举止那样雍容仁和，凡肯相信童话的人，都不得不相信自己是在一位美丽公主、一位伟大而睿智的国王的女儿面前。
-
-===Original===
-
-But the fairytale was somewhat difficult to reconcile with the ordinary life of the young lawyer and his people. There was a perpetual struggle between the two, and many difficulties arose in consequence.
-
-===Chinese===
-
-可是，这童话同年轻律师和他亲眷们的寻常日子，总有点合不拢。两者之间长年角着劲，种种为难也就跟着来了。
-
-### V / 五
-===Original===
-
-When Turandina had been living with the family for a few days, an official came to the house and said to the servant:
-“They say there’s a young lady visitor here. She must send in her passport and have it signed.”
-The servant told her mistress, who spoke to her husband about the matter. He asked Peter Antònovitch about the passport, and the latter went to find Turandina and ask her. Turandina was sitting on the verandah reading a book with much enjoyment.
-“Turandina,” said Peter Antònovitch, going out to her. “The police have sent to ask for your passport. It must be sent to be signed.”
-Turandina listened very attentively to what Peter Antònovitch had to say. And then she asked:
-“What is a passport?”
-“Oh, a passport,” said he, “don’t you know, is﻿—a passport. A paper on which is written your name and your father’s name, your age, your rank. You can’t possibly live anywhere without a passport.”
-“If it’s necessary,” said Turandina calmly, “then, of course, it ought to be in my little bag. Look, there’s the bag, take it and see if the passport is inside.”
-And in the wonderful little bag there was found a passport﻿—a small book in a brown cover, which had been obtained in the province of Astrakhan, in which was inscribed the name of the Princess Tamara Timofeevna Turandon, seventeen years of age, and unmarried. Everything was in order: the seal, the official signature, the signature of the princess herself, and so on, just as in all passport books.
-Peter Antònovitch looked at Turandina and smiled:
-“So that’s who you are,” said he, “you are a princess, and your name is Tamara.”
-But Turandina shook her head.
-“No,” said she, “I’ve never been called Tamara. That passport doesn’t tell the truth; it’s only for the police and for those people who do not know and cannot know the truth. I am Turandina, the daughter of King Turandon. Since I have lived in this world I have learnt that people here don’t want to know the truth. I don’t know anything about the passport. Whoever put it in my little bag must have known that I should need it. But for thee, my word should be enough.”
-After the passport had been signed Turandina was known as the princess, or Tamara Timofeevna, but her own people continued to call her Turandina.
-
-===Chinese===
-
-图兰蒂娜在这家住下没几天，家里来了个官员，对仆人说：
-「听说府上来了一位小姐。请她交护照来签字。」
-仆人回禀太太，太太同丈夫商量，丈夫问彼得·安东诺维奇护照的事，彼得便去找图兰蒂娜。图兰蒂娜正坐在凉台上，津津有味地读一本书。
-「图兰蒂娜，」彼得·安东诺维奇走到她跟前说，「警察局来要你的护照，得送去签字。」
-图兰蒂娜专心听完，问：
-「护照是什么？」
-「哦，护照，」他说，「你不知道吗，就是——护照嘛。一个小本子，写着你的名字、父名、年纪、身份。没有护照，你哪儿也住不成。」
-「要是必需的话，」图兰蒂娜平平静静地说，「那它自然在我小包里。喏，包在这儿，拿去看看护照在不在里面。」
-那只奇妙的小包里果然有护照——棕色封面的小册子，是阿斯特拉罕省发的，里面写着：塔玛拉·季莫费耶夫娜·图兰东公主，十七岁，未婚。样样齐全：火漆印、官员签字、公主亲笔签名，等等，同一切护照册子一模一样。
-彼得·安东诺维奇看着图兰蒂娜，笑了：
-「原来如此，」他说，「你是位公主，名叫塔玛拉。」
-图兰蒂娜却摇头。
-「不，」她说，「从来没人叫过我塔玛拉。那护照说的不是真话；它只是给警察、给那些不知道也无从知道真相的人预备的。我是图兰蒂娜，图兰东国王的女儿。自到这世上来，我知道了这里的人不想知道真相。护照的事我一点不晓得。把它放进我小包里的那位，想必知道我用得着它。可对你，我的话就该够了。」
-护照签过字后，图兰蒂娜便以公主相称，或称塔玛拉·季莫费耶夫娜，可自家人照旧叫她图兰蒂娜。
-
-### VI / 六
-===Original===
-
-Her own people﻿—for they came to be her own people. The fairytale came into a man’s life, and as often happens in a fairytale, so it now occurred in life. Peter Antònovitch fell in love with Turandina and Turandina loved him also. He made up his mind to marry her, and this led to slight difficulties in the family.
-The teacher-cousin and his wife said: “In spite of her mysterious origin and her obstinate silence about her family, your Turandina is a very dear girl, beautiful, intelligent, very good and capable, and well brought up. In short, she is everything that one could wish. But you ought to remember that you have no money, and neither has she.
-“It will be difficult for two people to live in Petersburg on the money your father allows you.
-“Especially with a princess.
-“You must remember that in spite of her sweet ways she’s probably accustomed to live in good style.
-“She has very small soft hands. True, she has been very modest here, and you say she was barefoot when you met her first and had very little clothing. But we don’t know what kind of garments she will want to wear in a town.”
-Peter Antònovitch himself was rather pessimistic at first. But by and by he remembered how he had found a dress for Turandina in the little bag. A bold thought came into his mind, and he smiled and said:
-“I found a house-frock for Turandina in her little bag. Perhaps if I were to rummage in it again I might find a ball-dress for her.”
-But the teacher’s wife, a kind young woman with a genius for housekeeping, said:
-“Much better if you could find some money. If only she had five hundred roubles we could manage to get her a good trousseau.”
-“We ought to find five hundred thousand﻿—for a princess’s dowry,” said Peter Antònovitch, laughing.
-“Oh, a hundred thousand would be quite enough for you,” laughed his cousin in reply.
-Just then Turandina came quietly up the steps leading from the garden, and Peter Antònovitch called to her and said:
-“Turandina, show me your little bag, dear. Perhaps you have a hundred thousand roubles there.”
-Turandina held out her little bag to him and said:
-“If it’s necessary, you will find it in the bag.”
-And Peter Antònovitch again put his hand into the little bag and drew forth a large packet of notes. He began to count them, but without counting he could see they represented a large quantity of money.
-
-===Chinese===
-
-自家人——因为她果然成了自家人。童话走进了人的生活，而且像童话里常有的那样，如今在生活里也应验了：彼得·安东诺维奇爱上了图兰蒂娜，图兰蒂娜也爱他。他决意娶她，家里于是起了一点小风波。
-教师堂兄两口子说：「别看她来历神秘、问她家世又死不肯说，你这个图兰蒂娜是个顶可爱的姑娘，漂亮、聪明、心地极好、又能干，教养也好。总之，人要什么样她就是什么样。可你得记住，你没有钱，她也没有。
-「靠你父亲给的那点钱，两个人在彼得堡过日子，难。
-「尤其还带着一位公主。
-「你别看她温温柔柔，多半是过惯了好日子的。
-「她那双手又小又软。不错，她在这儿很俭朴，你也说她跟你相遇时光着脚，衣裳也没几件。可到了城里，她要穿什么衣裳，咱们谁说得准。」
-彼得·安东诺维奇起初自己也挺悲观。可后来他想起，是怎样从那只小包里给图兰蒂娜找出家常裙子的。他心里冒出一个大胆的念头，笑道：
-「我从她小包里给图兰蒂娜找出了一件家常袍子。说不定再翻一翻，还能给她翻出一件舞衣来呢。」
-可教师太太——一位精于持家的好心年轻妇人——说：
-「能翻出钱来才好呢。她只要有五百卢布，咱们就能给她置办一份像样的嫁妆。」
-「要翻就翻五十万——公主的嫁妆嘛。」彼得·安东诺维奇笑道。
-「嗐，十万就尽够你们花的了。」堂兄也笑着回敬。
-正说着，图兰蒂娜从花园里悄悄走上台阶，彼得·安东诺维奇唤住她，说：
-「图兰蒂娜，亲爱的，把你的小包给我。说不定里面就有十万卢布呢。」
-图兰蒂娜把小包递给他，说：
-「要是必需，包里自会有的。」
-彼得·安东诺维奇又把手伸进小包，抽出一大沓钞票。他数起来，其实不数也看得出，那是好大一笔钱。
-
-### VII / 七
-===Original===
-
-So this great fairytale came into the young man’s life. And though it didn’t seem well suited to the taking-in of a fairytale, yet room was found for it somewhere. The fairytale bought a place in his life﻿—with its own charm and the treasures of the enchanted bag.
-Turandina and the young lawyer were married. And Turandina had first a little son and then a daughter. The boy was like his mother, and grew up to be a gentle dreamy child. The girl was like her father, gay and intelligent.
-And so the years went by. Every summer, when the days were at their longest, a strange melancholy overshadowed Turandina. She used to go out in the mornings to the edge of the forest and stand there listening to the forest voices. And after some time she would walk home again slowly and sadly.
-And once, standing there at midday, she heard a loud voice calling to her:
-“Turandina, come. Your father has forgiven you.”
-And so she went away and never returned. Her little son was then seven years old and her daughter three.
-Thus the fairytale departed from this life and never came back. But Turandina’s little son never forgot his mother.
-Sometimes he would wander away by himself so as to be quite alone. And when he came home again there was such an expression upon his face that the teacher’s wife said to her husband in a whisper:
-“He has been with Turandina.”
-
-===Chinese===
-
-就这样，这场大童话走进了年轻人的生活。这生活虽然显得不配收留童话，可它到底还是给童话腾出了地方。童话用它的魔力和魔法小包里的财宝，在生活里买下了一席之地。
-图兰蒂娜同年轻律师结了婚。图兰蒂娜先生了一个小儿子，又生了一个女儿。男孩像母亲，长成个温柔爱梦想的孩子；女孩像父亲，快活，聪明。
-就这样一年年过去。每年夏天，白昼最长的时候，一种莫名的忧郁便笼罩图兰蒂娜。她常常一早到林边去，站在那里听森林的声音。过一阵，再缓缓地、郁郁地走回家。
-有一回，正午时分站在那里，她听见一个响亮的声音唤她：
-「图兰蒂娜，来吧。你父亲宽恕你了。」
-她就这样走了，再没有回来。那时她的小儿子七岁，女儿三岁。
-童话就这样离开了这生活，再没有回来。可图兰蒂娜的小儿子从没忘记母亲。
-有时他独自走开，想一个人待着。等回到家，他脸上的神情总是那样，惹得教师太太悄声对丈夫说：
-「他见图兰蒂娜去了。」
-
-## Who Art Thou? / 你是谁？
-===Original===
-
-
-
-===Chinese===
-
-你是谁？
-
-### I / 一
-
-### I / 
-===Original===
-
-One year follows after another, the centuries pass away, and still to man is never revealed the mystery of the world and the greater mystery of his own soul.
-Man seeks and questions, but does not find an answer. Wise men are as children; they do not know. And there are some people who have not even got so far as to ask the question:
-“Who am I?”
-It was the end of May and already hot weather in the large town. In the side-street it was hot and stifling, and still worse in the courtyard. The brownish-red iron roofs of the five-storey stone buildings on each of the four sides of the yard were burning hot, as were also the large cobblestones of its dirty pavement. A new house was being built at the side, just such another ugly heap of pretension, a modern building with an ugly front. From this building came a pungent smell of lime and dry brick-dust.
-Several children were running about in the yard, shrieking and quarrelling. They belonged to the doorkeeper, the servants, and the humbler inhabitants of the building. Little twelve-year-old Grishka, the son of Anushka, the cook at No. 17, looked out on them all from the fourth-floor kitchen window. He lay on his stomach in the window-seat, his thin little legs in their short dark-blue knickers, and his bare feet stretched out behind him.
-Grishka’s mother wouldn’t let him go out into the yard this morning; she was in a bad temper. She remembered that Grishka had broken a cup yesterday; and though he had been beaten then as a punishment, she had reminded him of it again this morning.
-“You’re just spoilt,” said she. “There’s no need for you to run about in the yard. You’ll stay indoors today, and you can learn your lessons.”
-“I haven’t got any examination,” Grishka reminded her with some pride. And as usual, when he remembered his school triumphs he laughed joyfully. But his mother looked sternly at him and said:
-“Well, all the same, you’ll stay indoors unless you want a whipping. What are you grinning at? If I were you I shouldn’t find anything to laugh about.”
-Anushka was fond of repeating this phrase﻿—quite enigmatical to Grishka. Ever since her husband’s death, which obliged her to go out as a servant, she had looked upon Grishka and herself as unhappy creatures, and when she thought about the child’s future she always painted it in dark colours. Grishka ceased to smile and began to feel uncomfortable.
-
-===Chinese===
-
-一年跟着一年，世纪跟着世纪过去，人还是不曾得知世界的谜，也不曾得知他自己魂灵的那个更大的谜。
-人寻找，发问，却寻不见回答。智者同孩子一样；他们不知道。还有些人，甚至连那个问题都还没问出口：
-「我是谁？」
-五月末，大城里已经热了。横街里又热又闷，院子里更糟。院子四面五层石楼的褐红色铁皮屋顶烧得滚烫，院里脏污路面的大鹅卵石也滚烫。旁边正在起一座新楼，又是一个一样难看的、装腔作势的大堆，一座门脸丑陋的现代建筑。楼里飘出一股呛人的石灰和干砖粉味。
-几个孩子在院里跑来跑去，尖叫着，吵嚷着。他们是看门人的、仆人们的、楼里穷住户的孩子。十二岁的小格里什卡（Grishka）——17号宅厨娘阿努什卡（Anushka）的儿子——从四楼厨房的窗子里，俯看着他们这一切。他趴在窗台上，肚皮贴着，穿短短的深蓝短裤的两条细小腿支棱着，光脚丫伸在后面。
-早晨，格里什卡的妈妈不放他下院子；她心里正不顺。她记着格里什卡昨天打碎了一只茶杯；虽然当时已经为这个捱过打，今早她又提起了这事。
-「就是惯的，」她说。「用不着你上院子里疯。今天你给我待在家里，温功课。」
-「我又没有考试，」格里什卡带着几分骄傲提醒她。他一想起学校里的得意事，照例就欢欢喜喜地笑。可母亲严厉地看他，说：
-「不行，反正你得待在家里，除非想捱鞭子。你龇牙笑什么？我要是你，没什么可笑的。」
-阿努什卡爱重复这句话——对格里什卡完全是个谜。自打丈夫去世、逼得她出门帮工以来，她就把格里什卡和自己看作一对苦命人；一想到孩子的前程，她总把它描得黑黑的。格里什卡收了笑，开始不自在了。
-
-===Original===
-
-However, he didn’t much want to go into the yard. He wasn’t dull indoors. He had a picture-book which he hadn’t yet read, and he betook himself to that enjoyment. But he didn’t read for very long. He climbed up on the window-seat and looked out upon the children in the yard. Presently, trying to forget a slight headache, he let himself dream a little.
-To dream﻿—that was Grishka’s favourite occupation. He imagined all sorts of things in all sorts of ways, but he himself was always in the centre﻿—he dreamed about himself and the world. When he went to bed Grishka always tried to think of something tender, joyful, a little painful and shameful perhaps, and sometimes dreadful. Then a pleasant feeling stole over him, though the day might have been an unpleasant one. Many unpleasant things often fell to his lot in the daytime, this poor little boy, brought up in the kitchen with his poor, irritable, capricious, discontented mother. But the more unpleasantnesses there were, the pleasanter it was to console himself by his fancies. It was with a mixture of feelings that he snuggled his head into the pillow and imagined terrible things.
-When he woke in the morning Grishka never hurried to get up. It was dark and stuffy in the corridor where he slept; the box on which his bed was made up was not so soft as the spring mattress on the mistress’s bed where he had sometimes thrown himself when his mother wasn’t looking and the people of the house were away. But all the same it was comfortable and quiet there as long as he didn’t remember that it was time to go to school, or on a holiday, until his mother called to him to get up. And this only happened when it was necessary to send him to a shop to buy something, or for him to help in some way. At other times his mother didn’t trouble about him, and she was even glad to think he was asleep and not bothering her, not getting in her way or staring at what she was doing.
-“It’s tiring enough without you,” she often said to him.
-And so Grishka often lay in bed quite a long time, nestling under the torn wadded quilt covering him both winter and summer, though in summer, and when there was a big fire in the kitchen, it was very hot for him. And again he would dream of something pleasant, joyful, gay, but not at all dreadful.
-The most insignificant reasons gave rise to Grishka’s varied dreams.
-
-===Chinese===
-
-不过他也并不很想下院子。屋里他不闷。他有一本还没看过的画书，他便去享受那个。可没看多久，他就爬上窗台，看院子里的孩子们了。不多时，为忘掉隐隐的头疼，他由着自己做起梦来。
-做梦——这是格里什卡顶心爱的营生。他什么都想象，怎么想象都行，可他自己永远在正当中——他梦的是自己，和世界。上床时，格里什卡总想着点温柔的、快活的、也许有点痛有点羞、有时还有点可怕的事。于是一股愉快的感觉悄悄漫上来，哪怕白天过得不痛快。白天，这个可怜的小东西常落到许多不痛快里——他在厨房里长大，跟着他那穷苦、暴躁、喜怒无常、怨天怨地的母亲。可不痛快越多，拿幻想安慰自己也就越甜。他把头拱进枕头，想象着可怕的事，心里百味杂陈。
-早晨醒来，格里什卡从不急着起。他睡的过道里又黑又闷；打地铺的那只箱子，不如太太床上的弹簧垫软——趁母亲不看、宅里人不在时，他偶尔也偷偷扑上去过。可只要不记起该上学了——或者赶上节日，直到母亲喊他起来——那儿总还舒服、清净。而喊他，也只在要打发他上铺子买什么、或要他帮一把的时候。旁的时候，母亲不来烦他，甚至乐意他睡着，不搅她，不碍她的道，不盯着她干活。
-「没有你就够累的了，」她常对他说。
-于是格里什卡常在床上躺好久，缩在他那床冬夏都盖的破棉被底下——夏天，厨房里烧着大火的时候，他热得够呛。他又做起愉快的、快活的、开心的梦，一点也不可怕。
-顶不起眼的小由头，也能勾起格里什卡各式各样的梦。
-
-===Original===
-
-Sometimes he had enjoyed reading a story or a fairy tale from some old and torn book, one of those given out by the teacher at school once a week from the school library; sometimes he remembered a curious episode from a book he had been reading aloud to his mother. Everything that happened, everything heard by him from somebody or other that excited his imagination, set him dreaming and imagining in his own way.
-He went every day to a school in the town and learnt easily but moderately, only﻿—he had no time. There was so much to dream about. Also, whenever his mother was free to sit down with some sewing or knitting, Grishka had to read aloud to her some novel or other. She was very fond of novels, though she had never learnt to read herself, and she liked to listen to stories of adventure, and was greatly attracted by the adventures of Sherlock Holmes and *The Key of Happiness*. But she also listened greedily to old novels of Dickens and Thackeray and Eliot. Anushka got some books to read from her mistress, some from the girl student who lived in No. 14.
-Anushka had a good memory for the stories she had heard, and she loved to tell them in detail to her friends﻿—to the seamstress Dusha, and to the housemaid of the general’s wife at No. 3.
-And so very often in the evenings, planting his elbows affectedly on the white wooden kitchen table, pressing his thin little chest in his blue cotton shirt up against it, crossing under the table his spindly legs that were too short to reach the floor, Grishka used to read aloud, quickly and clearly, not understanding all he read, but often very much agitated by the love passages. He was much interested in situations of difficulty and danger, but still more in the scenes of love or jealousy or tenderness, in caressing words, in words expressing the passion, the torture, and the languor of lovers whose happiness was frustrated by the evil of others.
-And most of all in his dreams Grishka pictured to himself beautiful ladies who smiled and were tender and gentle, though occasionally cruel, and graceful, fair-haired, blue-eyed pages.
-
-===Chinese===
-
-有时是他读了某个旧得破烂的本子里的一篇故事或童话——学校图书室每礼拜由老师发一回的那些书；有时是他想起给母亲朗读过的书里一段有意思的情节。发生的种种、从什么人那里听来的种种，只要勾得动他的想象，就叫他用他自己的法子做起梦来。
-他天天进城里的学校，学得不费劲，可也只是平平——只是，他没有工夫。要梦的事太多了。再有，每逢母亲得空坐下做点针线，格里什卡就得给她念小说。她顶爱小说，自己却从没学过认字；她爱听冒险故事，被歇洛克·福尔摩斯的探案和《幸福之钥》迷得不行。可狄更斯、萨克雷、爱略特的旧小说，她也贪婪地听。阿努什卡的书，有的是向太太借的，有的是向住在14号的女大学生借的。
-阿努什卡听过的故事记性好，爱一五一十讲给她的朋友们——做裁缝的杜莎（Dusha），还有3号将军太太家的女仆。
-于是常常在晚上，格里什卡把胳膊肘做作地支在白木的厨房桌上，蓝布衫里单薄的胸口抵着桌沿，够不着地的两条细胞腿在桌子底下交叠着，快快地、清清楚楚地朗读——念的什么他不全懂，可碰上爱情的段落，常常激动得很。他对困境和险境大感兴趣，可对爱情、嫉妒、温存的场面，对爱抚的话，对写出情人的激情、煎熬和慵倦的字句——那些幸福叫恶人毁掉的情人的字句——更感兴趣。
-而梦里的格里什卡，想得最多的是美丽的夫人们——她们微笑着，温柔和婉，偶尔残忍——还有俊俏的、金发蓝眼的侍童。
-
-===Original===
-
-The beautiful ladies had ruby lips, and they kissed so sweetly and smiled so tenderly and spoke so gently, and yet their words were sometimes without mercy; they had soft white hands with long thin fingers﻿—soft hands, though they were sometimes strong and cruel, and they could promise all the joy and pain that one human being can give to another. The sweet young pages all had long golden curls reaching to their shoulders; their blue eyes sparkled; they wore pointed slippers and white silk stockings on their shapely legs. Grishka heard their careless laughter, their rosy lips bloomed tranquilly, the crimson of their cheeks glowed brightly; if there were any tears shed sometimes, they came only from the eyes of the sweet little pages. The ladies themselves, beautiful and merciless as they were, never wept, they could only laugh and caress and torture.
-For some days past Grishka had been occupied in dreaming about some far-off beautiful and happy land in which wise people dwelt﻿—people, of course, quite unlike all those he saw about him in this dull house that seemed to him like a prison, in these stifling roads and side-streets, everywhere in this dull northern metropolis. What sort of people lived in it? Here were no beautiful and affectionate ladies like those of his dreams, but self-important and rude mistresses and peasant servants, women and girls, noisy, quarrelsome, bad. There were no knights or pages either. No one wore his lady’s scarf, and he had never heard of anyone fighting giants in order to protect the weak. The gentlemen here were unpleasant and remote, and either rude or contemptuously familiar; the peasants were also rude, and they were also remote from Grishka, and their simplicity was as dreadful to him and as artful as the incomprehensible complexity of the gentlefolk.
-Nothing that Grishka saw in real life pleased him; it all afflicted his tender soul. He even hated his own name. Even when his mother in a rare interval of unexpected tenderness would suddenly begin to call him Grishenka, even this pet name did not please him. But this stupid diminutive Grishka, the name everybody called him by﻿—his mother, her mistress, the young ladies, and everyone in the yard﻿—seemed altogether foreign, altogether unsuitable to what he thought himself.
-
-===Chinese===
-
-美丽的夫人们有红宝石的嘴唇，吻得那样甜，笑得那样温柔，说话那样轻；可她们的话有时毫不留情；她们有柔软白皙的手，手指细细长长——手虽软，有时却有力而残忍；她们能许下一个人能给另一个人的全部欢喜和痛苦。甜甜的小侍童都披着垂肩的金色长鬈发；蓝眼睛闪着光；匀称的腿上是尖头便鞋和白丝袜。格里什卡听得见他们无忧无虑的笑；他们玫瑰色的嘴唇安静地开着；脸颊的红艳艳地烧；若是有泪，也只从甜甜的小侍童眼睛里流。夫人们自己，美丽而无情，从不哭；她们只会笑，只会爱抚，只会磨折。
-连日来，格里什卡一心梦着一片遥远的、美丽幸福的国土，那里住着智慧的人——当然，全不像他在这座他看着像监狱的沉闷宅子里、在这些闷人的大街小胡同里、在这沉闷的北方都城的处处见到的人。那里住着什么样的人呢？这儿没有他梦里那样美丽多情的夫人，只有自大粗鲁的太太们和村里来的男女仆人、姑娘丫头，吵吵闹闹，爱吵架，心眼坏。也没有骑士，没有侍童。没有人佩他夫人的围巾，他从没听说谁为保护弱者同巨人打过仗。这儿的先生们讨厌而疏远，不是粗鲁，就是轻蔑地套近乎；庄稼人也粗鲁，也同格里什卡疏远；他们的憨直，同老爷们那套莫测的高深一样，叫他害怕，一样地有心眼。
-现实生活里格里什卡看到的一切，没有一样叫他欢喜；样样都磨他那颗柔嫩的心。他连自己的名字都恨。哪怕母亲难得温柔起来，忽然叫他格里申卡（Grishenka），连这个爱称他也不喜欢。至于格里什卡这个蠢乎乎的小名——人人这样叫他：母亲、太太、小姐们、院里所有的人——更像是全然别人的，全然配不上他心里自认的那个自己。
-
-===Original===
-
-It seemed to him sometimes that it would drop from him, as a badly stuck-on label comes off a wine-bottle.
-
-===Chinese===
-
-他有时觉得，这名字会从他身上掉下去，像贴歪的酒瓶标签从瓶子上掉下来一样。
-
-### II / 二
-===Original===
-
-Anushka wanted to put a dish on the window-seat. She seized Grishka’s thin ankles in her large rough hand and dragged him down, saying in a needlessly rough way:
-“You sprawl about everywhere. And even without you there’s not enough room, no place to stand anything.”
-Grishka sprang away. He looked with frightened eyes at the stern, lean face of his mother, red from the heat of the kitchen stove, and at her red arms, bare to the elbow. It was stifling in the kitchen; something was smoking and spluttering on the stove; there was a bitter smell and a smell of burning. The door on to the outer stairway was open. Grishka stood at the door, then, seeing his mother busy at the stove and taking no notice of him, he went out on to the staircase. It was only then, when he felt the hard dirty pavement of the landing under his feet, that he noticed that his head was aching and giddy; he felt faint, his body was overcome by a feverish lassitude.
-“How stuffy it was in the kitchen,” he thought.
-He looked about him in a kind of perplexity, at the grey stone steps of the staircase, worn and dirty, running upwards and downwards from the narrow landing on which he stood. Opposite their door on the other side of the landing was another door, and from behind it came the sounds of two women’s shrill voices; someone was scolding another. The words rained out like drops of lead from a carelessly unscrewn hanging lamp, and it seemed to Grishka that they must be running about on the dry kitchen floor and making a noise, knocking themselves against the iron and the stove. There were many words, but they all ran into one another in a shrieking hubbub of scolding words. Grishka laughed mirthlessly. He knew the people in that flat were always quarrelling, and that they often beat their naughty, dirty little children.
-There was a window on the landing like the one in the kitchen, and from it one could look out on to the same crowded, uninteresting world﻿—the red roofs, the yellow walls, the dusty yard. Everything was strange, foreign, unnecessary﻿—quite unlike the sweet intimate figures of his dreams.
-Grishka climbed up on to the worn slab of the window-seat, and leaned his back up against one of the wide-open frames, but he did not look out into the yard.
-
-===Chinese===
-
-阿努什卡要往窗台上放一只盘子。她拿粗糙的大手攝住格里什卡的细脚脖子，把他拽下来，没来由地粗声说：
-「你哪儿都摊着。没有你就够挤的了，没处搁东西。」
-格里什卡一闪跳开。他怯怯地望着母亲那张板着的瘦脸——叫炉火烤红的——和两条裸到肘上的红胳膊。厨房里闷得很；炉子上有什么在冒烟、在噼啪响；一股苦味，一股焦味。通外面楼梯的门开着。格里什卡在门口站了站，见母亲忙着对付炉子，没理会他，就溜到楼梯上去了。直到赤脚踩上楼梯口又硬又脏的地面，他才觉出头疼、头发晕；他一阵发虚，浑身烧乏无力。
-「厨房里多闷啊，」他想。
-他有些发懵地四下打量：灰色的石头台阶，磨得又脏又旧，从他站的窄楼梯口向上、向下伸展。楼梯口对面他们的门旁还有一扇门，门后传出两个女人尖利的嗓音；一个在骂另一个。字句像没拧紧的吊灯里洒落的铅滴，一句句砸下来；格里什卡仿佛看见它们在干硬的厨房地板上乱跑乱响，撞在铁器上、炉子上。话很多，全搅成一片尖叫的吵骂。格里什卡无笑意地笑了一声。他知道那一家子总在吵架，还常打他们那些淘气的脏孩子。
-楼梯口有一扇窗，同厨房那扇一样，望出去还是那片拥挤无趣的世界——红屋顶，黄墙，灰扑扑的院子。一切都陌生、隔膜、多余——全不像他梦里那些甜蜜的身影。
-格里什卡爬上窗台磨旧的石板，背靠着敞开的窗框，却没有朝院里看。
-
-===Original===
-
-A brightly decorated palace showed itself to his gaze; he saw in front of him a door leading to the apartment of the auburn-haired Princess Turandina. The door was opened wide, and the princess herself, seated before a high narrow window, weaving fine linen, looked round at the sound of the opening door, and stopping with her shapely white hand the noisily humming spinning-wheel, looked at him with a tender smile, saying:
-“Come nearer to me, dear boy. I have waited a long time for you. Don’t be afraid, come along.”
-Grishka went up to her and knelt at her feet, and she asked him:
-“Do you know who I am?”
-Grishka was charmed by the golden tones of her voice, and he answered:
-“Yes, I know who you are. You are the most beautiful Princess Turandina, daughter of the mighty king of this land, Turandon.”
-The princess smiled gaily and said to him:
-“Yes, you know that, but you don’t know all. I learnt from my father, the wise King Turandon, how to weave spells and enchantments, and I am able to do with you as I will. I wanted to have a little game with you, and so I cast a spell over you and you went away from your princely home and from your father, and now, you see, you have forgotten your real name, and you have become the child of a cook, and you are called by the name of Grishka. You have forgotten who you are, and you can’t remember until I choose that you should.”
-“Who am I?” asked Grishka.
-Turandina laughed. An evil light gleamed in her cornflower-blue eyes like the light in the eyes of a young witch not yet accustomed to the art of sorcery. Her long fingers pressed hard against the boy’s thin shoulder. She teased him, speaking like a little street-girl:
-“Shan’t tell you. Shan’t tell you for anything. Guess yourself. Shan’t tell you, shan’t. If you don’t guess yourself you’ll always be called Grishka. Listen, there’s your mother the cook calling you. Go along and be obedient to her. Go quickly or she’ll beat you.”
-
-===Chinese===
-
-一座装饰华彩的宫殿在他眼前亮起来；他看见面前一扇门，通往栗发公主图兰迪娜（Turandina）的住处。门大敞着，公主本人坐在一扇又高又窄的窗前，织着细麻布；听见开门声，她回过头，用她白皙好看的手止住嗡嗡作响的纺车，含着温柔的笑望他，说：
-「到我跟前来，亲爱的孩子。我等你很久了。别怕，来呀。」
-格里什卡走上前去，跪在她脚边；她问他：
-「你知道我是谁吗？」
-格里什卡叫她嗓音里金子般的音色迷住了，答道：
-「知道，我知道您是谁。您是最美丽的图兰迪娜公主，这片国土上威严的王图兰东（Turandon）的女儿。」
-公主欢快地一笑，对他说：
-「是，这你知道，可你不知道全部。我从我父亲、智慧的图兰东王那里学会了织咒语和妖法，我能随心处置你。我想同你玩一个小小的游戏，就对你施了咒；于是你离开了你的王子的家、你的父亲，如今，你瞧，你忘掉了自己真正的名字，成了厨娘的孩子，叫人喊作格里什卡。你忘了你是谁；我不叫你想起来，你就想不起来。」
-「我是谁？」格里什卡问。
-图兰迪娜笑了。她矢车菊蓝的眼睛里闪过一道邪光，像一个小女巫——还玩不熟巫术的小女巫——眼里的光。长长的手指紧紧按住男孩瘦削的肩膀。她逗弄他，说得像个街头小姑娘：
-「不告诉你。怎么也不告诉你。自己猜吧。不告诉你，不告诉。自己猜不出来，你就一辈子叫格里什卡。听，你那厨娘妈妈喊你了。去吧，乖乖听她的话。快去，不然她要打你。」
-
-### III / 三
-===Original===
-
-Grishka listened; he heard his mother’s harsh voice calling from the kitchen:
-“Grishka, Grishka, where are you? you bad boy, where have you hidden yourself?”
-Grishka jumped quickly down from the window-seat and ran into the kitchen. He knew when his mother called like that he mustn’t dawdle, he must go at once. And all the more just now when his mother was busy preparing dinner. She was always angry then, and especially when the kitchen was hot and stuffy. The bright apartment of the Princess Turandina faded from his sight. The blue smoke of something burning on the kitchen stove floated out to him. He was again conscious that his head ached and swam; he at once felt tired and languid.
-His mother called out to him:
-“Now look lively; run along quickly to Milligan’s and buy half a pound of lemon biscuits and a shillingsworth of cakes. Hurry up, I’ve just got to take in tea; the mistress has some visitors﻿—some devil has brought them here at this outlandish hour.”
-Grishka ran off into the corridor to find his shoes and stockings, but Anushka cried after him angrily:
-“What are you doing there? There’s no time to get your shoes﻿—go as you are. You must run there and back in no time.”
-Grishka took the money, a silver rouble, and held it tight in his burning palm. Then he put on his hat and ran off down the staircase. And as he ran he thought:
-“Who am I? How can I have forgotten my real name?”
-He had a long way to go, several streets away, because the cakes his mother wanted couldn’t be got in the shop opposite but only in this distant one. The mistress thought that the cakes in the shop near by were always flyblown and not well made, but those in the other shop, where she herself made purchases, were good and clean and specially nice.
-“Who am I?” thought Grishka persistently.
-All his dreams about the beautiful Princess Turandina were interrupted by this tiresome question. He ran along quickly in his bare feet on the hard pavements of the noisy streets, meeting many strangers, getting in front of strangers, among this multitude of rough, unpleasant people, all hurrying somewhere, pushing their way along and looking contemptuously at little Grishka in his blue print shirt and short little dark-blue knickers.
-
-===Chinese===
-
-格里什卡侧耳听；听见厨房里母亲那粗厉的嗓音在喊：
-「格里什卡，格里什卡，你死哪儿去了？坏小子，藏哪儿去了？」
-格里什卡飞快跳下窗台，跑进厨房。他知道，母亲这样喊时，不能磨蹭，得立刻去。尤其是这会儿，母亲正忙备午饭。那阵子她总在气头上，厨房又热又闷时尤其如此。图兰迪娜公主那明亮的居所，从他眼前消隐了。厨房炉子上什么烧糊了的青烟朝他飘来。他又觉出头疼、发晕；顿时又乏又软。
-母亲朝他喊：
-「麻利点；快跑一趟米利根铺子，买半磅柠檬饼干，一先令的蛋糕。快去，我这就得上茶了；太太家来了客——鬼把他们这时候领来。」
-格里什卡跑进过道找鞋袜，阿努什卡在后面气冲冲地喊：
-「磨蹭什么？来不及穿鞋了——就这么去。跑个来回，越快越好。」
-格里什卡接过钱——一枚银卢布——攥在滚烫的手心里。随后他戴上帽子，顺着楼梯跑下去了。一路跑，一路想：
-「我是谁？我怎么会忘了自己真正的名字？」
-路不近，隔着好几条街，因为母亲要的蛋糕，对面的铺子里买不着，只有那家远铺子有。太太认为近处铺子的蛋糕总有苍蝇叮过、做得不好；另一家——她自己买东西的那家——的蛋糕，又好又干净又特别精美。
-「我是谁？」格里什卡执拗地想。
-关于美丽的图兰迪娜公主的一切梦，都叫这个恼人的问题打断了。他光着脚，在喧闹街道的硬路面上快跑，遇见许多生人，超到生人前头，夹在这一大群粗鲁讨厌的人中间——人人急着奔哪儿去，推推搡搡，轻蔑地看一眼穿蓝布衫、短短的深蓝短裤的小格里什卡。
-
-===Original===
-
-Grishka was again conscious of the strangeness and incongruity of the fact that he, who knew so many delightful stories, and who loved to dream about fair ladies, should be living in this dull and cruel town, should have grown up in just this place, in a wretched stuffy kitchen, where everything was so strange and foreign to him. He remembered how, a few days ago, the captain’s son, Volodya, who lived in No. 24 flat, had called across from the second-floor window of the opposite block and asked him to come and have a talk. Volodya was the same age as Grishka, a lively, affectionate boy, and the two children sat down on the window-seat and chatted gaily together. Suddenly the door opened, and Volodya’s mother, a sour-faced woman, appeared on the threshold. Screwing up her eyes, she scrutinised Grishka from head to foot, making him feel suddenly frightened, and then she drawled, in a contemptuous tone of voice:
-“What’s this, Volodya? Why have you got this wretched little barefooted boy here? Go off indoors, and in future don’t dare to try and make his acquaintance.”
-Volodya got red and muttered something or other, but Grishka had already run off home to the kitchen.
-Now, in the street, he thought to himself:
-“It’s impossible that it’s all like that. I can’t be really only Grishka, the cook’s little boy, whom nice children like Volodya and the general’s son aren’t allowed to know.”
-And in the baker’s shop, when he was buying the cakes he had been sent for﻿—none of which would fall to his own share﻿—and all along his homeward way, Grishka was thinking sometimes about the beautiful Turandina, the proud and wise princess, sometimes of the strange actuality of the life around him, and he thought again:
-“Who am I? And what is my own real name?”
-He imagined that he was the son of an emperor, and that the proud palace of his forefathers stood in a beautiful far-off land. He had long been suffering from a grievous complaint, and lay in his quiet sleeping-chamber. He was lying on a soft down bed under a golden canopy, covered by a light satin counterpane, and in his delirium he imagined himself to be Grishka, the cook’s little son. Through the wide open window was wafted in to the sick child the sweet scent of flowering roses, the voices of his beloved nightingales, and the splash of a pearly fountain.
-
-===Chinese===
-
-格里什卡又觉出那件怪事的不对榫：他，知道这么多动人的故事、爱梦见美丽的夫人的他，竟住在这沉闷残酷的城里，竟偏偏在这地方、在一间又破又闷的厨房里长大——那里的一切同他这样陌生、这样隔膜。他想起几天前，大尉的儿子沃洛佳（Volodya）——住在24号寓所的——隔着对面楼二层的窗子喊他过去说话。沃洛佳同格里什卡同岁，是个活泼亲热的男孩；两个孩子坐在窗台上，快快活活地聊。忽然门开了，沃洛佳的母亲——一张酸脸的女人——出现在门口。她眯起眼，把格里什卡从头到脚打量了一遍，打量得他猛地害怕起来；随后她拖长了声音，轻蔑地说：
-「这是怎么啦，沃洛佳？你把这么个光脚的小要饭的弄来做什么？进去，往后不许同他搭伙。」
-沃洛佳红了脸，咕哝了一句什么，可格里什卡已经跑回家、回厨房去了。
-此刻在街上，他想：
-「不可能全是这样的。我不可能当真只是格里什卡，厨娘的小子，好人家孩子——沃洛佳啊，将军的儿子啊——都不许沾的。」
-在点心铺里买蛋糕时——那些蛋糕没有一块会落到他头上——还有一路回家的全程，格里什卡时而想着美丽的图兰迪娜，那骄傲而智慧的公主，时而想着四周围生活的怪异的实情，又想：
-「我是谁？我真正的名字又是什么？」
-他想象自己是一位皇帝的儿子，祖先那座骄傲的宫殿立在一片美丽的远国。他久病缠身，躺在静静的寝宫里。他躺在金华盖下一张软绒床上，盖着轻薄的光缎被；谵妄里，他把自己当作格里什卡，当作厨娘的小儿子。敞开的大窗里，飘进来玫瑰花开放的甜香、他心爱的夜莺的歌声、珍珠喷泉的水声。
-
-===Original===
-
-His mother, the Empress, sat at the head of his bed, and wept as she caressed her child. Her eyes were gentle and full of sorrow, her hands were soft, for she never washed the clothes or prepared the dinner or did sewing. When this dear mother of his worked with her fingers she only embroidered in coloured silks on golden canvas for satin cushions, and from under her delicate fingers there grew crimson roses, white lilies, and peacocks with long eye-laden tails. She was weeping now because her son lay ill, and because when at times he opened his fever-dimmed eyes he spoke strange words in an unintelligible language.
-But the day would come when the little prince would recover his health and would rise from his royal bed and would remember who he was and what was his real name, and then he would laugh at his delirious fancies.
-
-===Chinese===
-
-他的母亲，皇后，坐在床头，一边爱抚孩子一边垂泪。她的眼睛温柔而满是哀愁；她的手柔软，因为她从不洗衣裳、备午饭、做针线。这位亲爱的母亲动手时，只在金色的帆布上用彩色的丝线绣靠垫——她纤细的手指底下，长出绯红的玫瑰、白百合、拖着长尾的孔雀。此刻她哭，因为儿子病着，因为他时时睁开烧昏了的眼睛，说一种听不懂的语言里的怪话。
-可总有一天，小王子会恢复健康，从他的王家床榻上起来，记起他是谁、他真正的名字；那时他要笑他谵妄里的这些幻想。
-
-### IV / 四
-===Original===
-
-Grishka felt more joyful when this thought came into his mind. He ran along more quickly, noticing nothing around him. But suddenly an unexpected shock brought him to his senses. He felt frightened, even before he understood what had taken place.
-The bag containing the cakes and biscuits fell from his hand, the thin paper burst, and the yellow lemon biscuits were scattered over the worn and dirty grey pavement.
-“You horrid little boy, how dare you knock into me!” cried the shrill voice of a tall stout lady against whom Grishka had run.
-She smelt unpleasantly of scent, and she held up to her small angry eyes a horrible tortoiseshell lorgnette. Her whole face looked rude and angry and repulsive, and Grishka was filled with terror and distress. He looked up at her in fright, and did not know what to do. He thought that perhaps *dvorniks* and policemen, dreadful fantastic beings, would come from all directions and seize him and drag him away somewhere.
-By the side of the lady stood a young man, very much overdressed, wearing a top hat and horrible yellow gloves. He looked down upon Grishka with his fierce protruding reddish eyes, and everything about him looked red and angry.
-“Good-for-nothing little hooligan,” he hissed through his teeth.
-With a careless movement he knocked off the child’s cap from his head, gave him a box on the ear, and turning again to the lady, said:
-“Come along, mamma. It’s not worth having anything more to do with such a creature.”
-“But what a rude and daring boy he is,” said the lady, turning away. “Dirty little ragamuffin, where were you pushing yourself? You’ve quite upset me. Fancy not being able to walk quietly along the streets. What can the policemen be doing?”
-The lady and her companion, talking angrily to one another, walked away. Grishka picked up his cap and collected as many as he could of the scattered cakes and biscuits, putting them into the torn paper bag, and ran off home. He felt ashamed and he wanted to weep, but no tears came. He could no longer dream about Turandina, and he thought:
-“She’s just as bad as everybody here. She cast me into a terrible dream, and I shall never wake out of that dream, and forever I shall be unable to remember my real name. And I shall never be able to answer truly the question, ‘Who am I?’ ”
-Who am I, sent into this world by an unknown will for an unknown end?
-
-===Chinese===
-
-这念头一进心里，格里什卡就欢快起来。他跑得更快了，四下什么都看不见了。可忽然一下没料到的冲撞叫他回过神来。他害怕了，甚至还没明白出了什么事。
-装着蛋糕饼干的纸袋从手里飞出去，薄纸破了，黄黄的柠檬饼干撒了一地，撒在磨旧肮脏的灰石板路上。
-「讨厌的小子，敢撞我！」一个又高又胖的太太尖声喊——格里什卡正是撞在了她身上。
-她一身刺鼻的香水味，往她那双冒火的小眼睛前举起一副难看的玳瑁长柄眼镜。她整张脸显得又粗又怒又讨厌；格里什卡又惊又苦。他怯怯地仰头看她，不知如何是好。他想，说不定看门人（dvorniks）和警察——可怕的怪物——会从四面八方扑来，抓住他，拖到哪儿去。
-太太身边站着一个年轻男人，穿得极其讲究，大礼帽，难看的黄手套。他凸出的红眼睛朝下瞪着格里什卡，周身一片通红的怒气。
-「没出息的小流氓，」他从牙缝里嘶出一句。
-他漫不经心一挥，打掉孩子头上的帽子，给了他一个耳光，随后又转向那位太太，说：
-「走吧，妈妈。同这种东西犯不上再多费唇舌。」
-「多粗野、多胆大的孩子，」太太扭过脸去说。「脏小子，你往哪儿挤？把我撞得好好的。你看看，安安生生在街上走路都不行。警察都是干什么吃的？」
-太太和她的同伴彼此气冲冲说着，走远了。格里什卡拾起帽子，把撒了的蛋糕饼干能捡的都捡起来，放进撕破的纸袋，跑回家去。他又臊又想哭，可眼泪流不出来。他再梦不成图兰迪娜了，他想：
-「她同这儿所有的人一样坏。她把我扔进了一场可怕的梦，我永远醒不过来了，永远想不起我真正的名字。我永远答不上那个问题：『我是谁？』」
-我是谁？被一种未知的意志送进这世界、奔一种未知的结局的我，是谁？
-
-===Original===
-
-If I am a slave, then whence have I the power to judge and to condemn, and whence come my lofty desires? If I am more than a slave, then why does all the world around me lie in wickedness, ugliness, and falsehood?
-Who am I?
-The cruel but still beautiful Turandina laughs at poor Grishka, at his dreams and his vain questionings.
-
-===Chinese===
-
-我若是奴隶，这判断和谴责的力从哪里来，这些高远的愿望又从哪里来？我若不只是奴隶，那为什么四围的世界尽卧在邪恶、丑陋和虚谎里？
-我是谁？
-残忍却依然美丽的图兰迪娜，笑着可怜的格里什卡，笑他的梦和他那徒劳的追问。
-
-## Wings / 翅膀
-===Original===
-
-A peasant girl was feeding geese, and she wept. The farmer’s daughter came by and asked, “What are you blubbering about?”
-“I haven’t got any wings,” cried the peasant girl. “Oh, I wish I could grow some wings.”
-“You stupid!” said the farmer’s daughter. “Of course you haven’t got wings. What do you want wings for?”
-“I want to fly up into the sky and sing my little songs there,” answered the little peasant girl.
-Then the farmer’s daughter was angry, and said again, “You stupid! How can you ever expect to grow wings? Your father’s only a farm-labourer. They might grow on me, but not on you.”
-When the farmer’s daughter had said that, she went away to the well, sprinkled some water on her shoulders, and stood out among the vegetables in the garden, waiting for her wings to sprout. She really believed the sun would bring them out quite soon.
-But in a little while a merchant’s daughter came along the road and called out to the girl who was trying to grow wings in the garden, “What are you doing standing out there, red face?”
-“I am growing wings,” said the farmer’s daughter. “I want to fly.”
-Then the merchant’s daughter laughed loudly, and cried out, “You stupid farm-girl; if you had wings they would only be a weight on your back.”
-The merchant’s daughter thought she knew who was most likely to grow wings. And when she went back to the town where she lived she bought some olive-oil and rubbed it on her shoulders, and went out into the garden and waited for her wings to grow.
-By and by a young lady of the Court came along and said to her, “What are you doing out there, my child?”
-When the tradesman’s daughter said that she was growing wings, the young lady’s face flushed and she looked quite vexed. “That’s not for you to do,” she said. “It is only real ladies who can grow wings.”
-And she went on home, and when she got indoors she filled a tub with milk and bathed herself in it, and then went into her garden and stood in the sun and waited for her wings to come out.
-Presently a princess passed by the garden, and when she saw the young lady standing there she sent a servant to inquire what she was doing. The servant came back and told her that as the young lady had wanted to be able to fly she had bathed herself in milk and was waiting for her wings to grow.
-The princess laughed scornfully and exclaimed, “What a foolish girl! She’s giving herself trouble for nothing.
-
-===Chinese===
-
-一个农家小姑娘在放鹅，一边放一边哭。农场主的女儿打这儿过，问：「你哭天抹泪的干什么？」
-「我没有翅膀。」农家小姑娘哭着说。「啊，真想长出翅膀来。」
-「傻丫头！」农场主的女儿说。「你当然没有翅膀。要翅膀干什么？」
-「我想飞上天去，在那儿唱我的小曲儿。」小姑娘答道。
-农场主的女儿生了气，又说：「傻丫头！你怎么指望长翅膀？你爹不过是个雇工。我兴许长得出来，你可长不出来。」
-农场主的女儿说完这话，便到井边去，往肩上洒了些水，站到园子的菜畦间，等翅膀发芽。她真心相信，太阳很快就会把翅膀晒出来的。
-可没过多久，一位商人的女儿沿路走来，朝这个正在园子里等翅膀的姑娘喊道：「你杵在那儿干什么呢，红脸蛋？」
-「我在长翅膀。」农场主的女儿说。「我想飞。」
-商人的女儿放声大笑，嚷道：「傻乡下丫头；就算长了翅膀，那也不过是你背上的累赘。」
-商人的女儿心想，她可知道谁最可能长翅膀。她回到自己住的城里，买来橄榄油，抹在肩膀上，走进花园，等翅膀长出来。
-过了不久，一位宫廷贵妇路过，对她说：「我的孩子，你在那儿做什么？」
-听说商人的女儿在长翅膀，贵妇的脸涨红了，一脸的不痛快。「那轮得到你吗，」她说。「只有真正的淑女才长得出翅膀。」
-她径直回家，进屋便倒满一盆牛奶，泡了进去，随后走进花园，立在太阳底下，等翅膀出来。
-不多时，一位公主打花园边经过，看见贵妇站在那里，便打发一个侍女去问她在做什么。侍女回来说，那位贵妇想要飞，用牛奶洗了澡，正在等翅膀长出来。
-公主轻蔑地笑了，说道：「多蠢的姑娘！白费那个劲。
-
-===Original===
-
-No one who is not a princess can ever grow wings.”
-The princess turned the matter over in her mind, and when she arrived at her father’s palace she went into her chamber, anointed herself with sweet-smelling perfumes, and then went down into the palace garden to wait for her wings to come.
-Very soon all the young girls in the country round about went out into their gardens and stood among the vegetables so that they might get wings.
-The Fairy of the Wings heard about this strange happening and she flew down to earth, and, looking at the waiting girls, she said, “If I give you all wings and let you all go flying in the sky, who will want to stay at home to cook the porridge and look after the children? I had better only give wings to one of you, namely to her who wanted them first of all.”
-So wings grew from the little peasant girl’s shoulders, and she was able to fly up into the sky and sing.
-
-===Chinese===
-
-不是公主，谁也长不出翅膀。」
-公主心里盘算着这件事。回到父王的宫里，她进了自己的闺房，浑身抹上香喷喷的香油，然后下到御花园，等她的翅膀到来。
-很快，这一带全国的姑娘们都走到自家花园里，站在菜畦中间，好长翅膀。
-翅膀仙女听说了这桩怪事，飞落人间，望着这些等候的姑娘，说道：「我要是把翅膀都给了你们，放你们满天飞，那谁还肯待在家里熬粥看孩子？我还是只给一个吧——就给头一个想要翅膀的那个。」
-于是，翅膀从小农家女的肩上长了出来。她飞上了天，在天上唱起了歌。
+1. 与阿纳斯塔西娅·切博塔列夫斯卡娅合写。——J. C. ↩︎
+2. 意为「太太」，仆人对女主人常用的称呼。——J. C. ↩︎
+3. 直译为：「小妈妈——太太」。——J. C. ↩︎
+4. 小保姆。——J. C. ↩︎
+5. 太太。——J. C. ↩︎
+6. 外婆/祖母。——J. C. ↩︎
+7. 母亲。——J. C. ↩︎
+8. 修道院院长。——J. C. ↩︎

@@ -1,27 +1,3 @@
-## List of Illustrations / 插图列表
-===Original===
-
-1. A crossword puzzle grid with rows numbered with Arabic numerals and columns numbered with Roman numerals. Most cells are black or white, but some additional reddish cells create a square pattern midway to the center of the puzzle.
-2. A sketch map of the area near the parish church of Little Doddering. North is to the left, south to the right. At top left is Mortimer’s house and the village of Abbott’s Bolton; middle left is the village of Frimpton. At the center bottom of the map is the village of Petering Friars. Little Doddering, with its old priory is at the right of the map, across the road from the War Memorial. Bridle paths connect Mortimer’s house to a barn and then to Dead Man’s Post, Little Doddering, Petering Friars and the road to Lympton.
-3. A page from Münster’s Cosmographia Universalis, showing a fanciful map of the discoveries in the New World made by Christopher Columbus. Overwritten on the map are the words: “Hic in capite draconis ardet perpetuo Sol.”
-4. A crossword puzzle grid with the solution filled in. Revealed on the reddish cells are the words TESTAMENT, VERSICLES, CANTICLES and THIRTYONE.
-
-===Chinese===
-
-1. 一幅填字游戏网格，行以阿拉伯数字编号，列以罗马数字编号。格子大多为黑或白，另有若干淡红色格子，在拼图半途向中心处构成一个方形图案。
-2. 小多德林（Little Doddering）教区教堂附近的示意地图。左为北，右为南。左上方是莫蒂默（Mortimer）的宅子和阿博茨博尔顿（Abbott's Bolton）村；左中部是弗林普顿（Frimpton）村。地图底部中央是皮特林修士村（Petering Friars）。小多德林及其古老的小修道院在地图右侧，与战争纪念碑隔路相望。马道把莫蒂默的宅子连到一座谷仓，再连到死人桩（Dead Man's Post）、小多德林、皮特林修士村和通往林普顿（Lympton）的大路。
-3. 明斯特（Münster）《宇宙通志》（Cosmographia Universalis）的一页，绘有一幅关于克里斯托弗·哥伦布新大陆发现的想象地图。地图上覆写着一行字：“Hic in capite draconis ardet perpetuo Sol（在龙头之处，太阳永燃）。”
-4. 一幅已填入答案的填字游戏网格。淡红色格子上显现出 TESTAMENT（遗嘱）、VERSICLES（短颂）、CANTICLES（颂歌）与 THIRTYONE（三十一）四个词。
-
-## Solution to the Crossword in Uncle Mealager’s Will / 米拉格叔叔遗嘱中填字游戏的答案
-===Original===
-
-
-
-===Chinese===
-
-米拉格叔叔遗嘱中填字游戏的答案
-
 ## The Abominable History of the Man with Copper Fingers / 铜指人的骇人史
 ===Original===
 
@@ -447,1319 +423,6 @@ I really don’t think I could improve upon his account. When I’d seen him and
 “那张榻后来怎么处置了？”史密斯-哈灵顿过了一会儿问。
 “洛德遗物拍卖，我把它买了下来，”温西说，“又寻到我认识的一位亲爱的老天主教神父，在严守缄默的圣誓之下把整个故事讲给他听。他是位极通情理、极有心的老先生。于是一个月夜，邦特和我用车把那件东西拉出城，运到他自己那座小教堂，在墓地一隅给了它一场基督教的葬礼。我想，这是最好的办法了。”
 
-## The Adventurous Exploit of the Cave of Ali Baba / 阿里巴巴洞穴的冒险功业
-===Original===
-
-In the front room of a grim and narrow house in Lambeth a man sat eating kippers and glancing through the *Morning Post*. He was smallish and spare, with brown hair rather too regularly waved and a strong, brown beard, cut to a point. His double-breasted suit of navy-blue and his socks, tie, and handkerchief, all scrupulously matched, were a trifle more point-device than the best taste approves, and his boots were slightly too bright a brown. He did not look a gentleman, not even a gentleman’s gentleman, yet there was something about his appearance which suggested that he was accustomed to the manner of life in good families. The breakfast-table, which he had set with his own hands, was arrayed with the attention to detail which is exacted of good-class servants. His action, as he walked over to a little side-table and carved himself a plate of ham, was the action of a superior butler; yet he was not old enough to be a retired butler; a footman, perhaps, who had come into a legacy.
-He finished the ham with good appetite, and, as he sipped his coffee, read through attentively a paragraph which he had already noticed and put aside for consideration.
-
-> The will of Lord Peter Wimsey, who was killed last December while shooting big game in Tanganyika, was proved yesterday at £500,000. A sum of £10,000 was left to various charities, including [here followed a list of bequests]. To his valet, Mervyn Bunter, was left an annuity of £500 and the lease of the testator’s flat in Piccadilly. [Then followed a number of personal bequests.] The remainder of the estate, including the valuable collection of books and pictures at 110A Piccadilly, was left to the testator’s mother, the Dowager Duchess of Denver.
-> Lord Peter Wimsey was thirty-seven at the time of his death. He was the younger brother of the present Duke of Denver, who is the wealthiest peer in the United Kingdom. Lord Peter was distinguished as a criminologist and took an active part in the solution of several famous mysteries. He was a well-known book collector and man-about-town.
-
-===Chinese===
-
-兰贝斯一幢阴沉逼仄的房子的前屋里，一个男人坐着吃腌鯡鱼，随手翻着《晨邮报》（*Morning Post*）。他个子偏小，精瘦，一头棕发烫得过于规整的波浪，一部浓密的棕色胡，修成尖形。他那身藏青双排扣西装，连同袜子、领带、手帕，搭配得一板一眼，讲究得略微过了头，不是最有品味的人肯赞成的那个分寸；靴子的棕色也稍嫌太亮。他看上去不像绅士，连绅士的贴身仆人都不像，可他周身又有种东西，暗示他过惯了上等人家的生活。他自己亲手摆好的早餐桌，细节之讲究，堪比上等仆役的水准。他走到一张小边桌旁给自己切了一盘火腿，那做派是一流管家的做派；只是他年纪又不够做退了休的管家；或许是个月入不菲的男仆，继承了点什么遗产吧。
-他把火腿吃得津津有味，一面啜着咖啡，把先前就留意到、搁在一旁待细看的一段文字，从头到尾仔细读了一遍。
-
-> 彼得·温西勋爵（Lord Peter Wimsey）去年十二月在坦噶尼喀猎杀大动物时身亡，其遗嘱昨日验证，遗产五十万英镑。一万英镑遗予多家慈善机构，包括[以下为遗赠清单]。其贴身男仆默文·邦特（Mervyn Bunter）获年金五百英镑及遗嘱人位于皮卡迪利的寓所租约。[后接多项个人遗赠。]其余遗产，包括皮卡迪利大街110A号（110A Piccadilly）价值连城的藏书与藏画，留给遗嘱人之母、丹佛公爵遗孀。
-> 彼得·温西勋爵卒时三十七岁。他是现任丹佛公爵（Duke of Denver）之弟；公爵是不列颠首富之贵胄。彼得勋爵以犯罪学家著称，曾积极参与侦破数桩著名疑案。他是知名的藏书家和社交名流。
-
-===Original===
-
-The man gave a sigh of relief.
-“No doubt about that,” he said aloud. “People don’t give their money away if they’re going to come back again. The blighter’s dead and buried right enough. I’m free.”
-He finished his coffee, cleared the table, and washed up the crockery, took his bowler hat from the hall-stand, and went out.
-A bus took him to Bermondsey. He alighted, and plunged into a network of gloomy streets, arriving after a quarter of an hour’s walk at a seedy-looking public-house in a low quarter. He entered and called for a double whisky.
-The house had only just opened, but a number of customers, who had apparently been waiting on the doorstep for this desirable event, were already clustered about the bar. The man who might have been a footman reached for his glass, and in doing so jostled the elbow of a flash person in a check suit and regrettable tie.
-“Here!” expostulated the flash person, “What d’yer mean by it? We don’t want your sort here. Get out!”
-He emphasised his remarks with a few highly coloured words, and a violent push in the chest.
-“Bar’s free to everybody, isn’t it?” said the other, returning the shove with interest.
-“Now then!” said the barmaid, “none o’ that. The gentleman didn’t do it intentional, Mr. Jukes.”
-“Didn’t he?” said Mr. Jukes. “Well, I *did*.”
-“And you ought to be ashamed of yourself,” retorted the young lady, with a toss of the head. “I’ll have no quarrelling in my bar﻿—not this time in the morning.”
-“It was quite an accident,” said the man from Lambeth. “I’m not one to make a disturbance, having always been used to the best houses. But if any gentleman *wants* to make trouble﻿—”
-“All right, all right,” said Mr. Jukes, more pacifically. “I’m not keen to give you a new face. Not but what any alteration wouldn’t be for the better. Mind your manners another time, that’s all. What’ll you have?”
-“No, no,” protested the other, “this one must be on me. Sorry I pushed you. I didn’t mean it. But I didn’t like to be taken up so short.”
-“Say no more about it,” said Mr. Jukes generously. “I’m standing this. Another double whisky, miss, and one of the usual. Come over here where there isn’t so much of a crowd, or you’ll be getting yourself into trouble again.”
-He led the way to a small table in the corner of the room.
-“That’s all right,” said Mr. Jukes. “Very nicely done.
-
-===Chinese===
-
-那男人如释重负地舒了口气。
-“这错不了，”他出声说。“人若打算回来，就不会把钱送人。那家伙死透了、埋实了。我自由了。”
-他喝完咖啡，收拾桌子，洗净杯盘，从衣帽架上取下圆顶礼帽，出了门。
-一辆公共汽车把他载到伯蒙德赛。他下了车，一头扎进阴沉沉的街巷迷宫，步行一刻钟后，来到下等街区一家看着寒碜的酒馆。他进去，要了双份威士忌。
-酒馆刚开门，可一批显然一直在门槛上恭候这桩美事的客人，已经围聚在吧台边。这个或许是男仆的男人伸手去端杯子，胳膊肘撞上了一个花哨人物——格子西装，一条不敢恭维的领带。
-“喂！”花哨人物抗议，“你什么意思？我们这儿不待见你这种人。滚出去！”
-他用几句不堪入耳的话给演说加了色，又朝对方胸口猛推一把。
-“酒吧对谁都开放，不是么？”另一位回敬了一记更重的推捾。
-“行了行了！”酒吧女招待说，“别来这套。这位先生不是故意的，朱克斯先生。”
-“不是么？”朱克斯先生说。“哼，我是故意的。”
-“你可真该害臊，”年轻姑娘甩一下头，回敬道。“我这吧台里不许吵架——大清早的更不许。”
-“纯属意外，”从兰贝斯来的男人说。“我不是惹事的人，我素来在上等人家做事。可哪位先生存心找碴——”
-“好啦，好啦，”朱克斯先生口气缓和下来。“我没兴致给你换张脸。不过话说回来，换换总归是改善。下回放规矩点，就这样。你喝什么？”
-“不，不，”另一位坚持，“这杯一定我请。抱歉推了你。不是有意的。只是不乐意让人抢白得那么狠。”
-“别再提了，”朱克斯先生大方地说。“这杯我请。小姐，再来一杯双份威士忌，还有老规矩那种。到这边来，人少些，免得你又惹麻烦。”
-他领路走到屋子角落一张小桌旁。
-“这就对了，”朱克斯先生说。“干得漂亮。
-
-===Original===
-
-I don’t think there’s any danger here, but you can’t be too careful. Now, what about it, Rogers? Have you made up your mind to come in with us?”
-“Yes,” said Rogers, with a glance over his shoulder, “yes, I have. That is, mind you, if everything seems all right. I’m not looking for trouble, and I don’t want to get let in for any dangerous games. I don’t mind giving you information, but it’s understood as I take no active part in whatever goes on. Is that straight?”
-“You wouldn’t be allowed to take an active part if you wanted to,” said Mr. Jukes. “Why, you poor fish, Number One wouldn’t have anybody but experts on his jobs. All you have to do is to let us know where the stuff is and how to get it. The Society does the rest. It’s some organisation, I can tell you. You won’t even know who’s doing it, or how it’s done. You won’t know anybody, and nobody will know you﻿—except Number One, of course. He knows everybody.”
-“And you,” said Rogers.
-“And me, of course. But I shall be transferred to another district. We shan’t meet again after today, except at the general meetings, and then we shall all be masked.”
-“Go on!” said Rogers incredulously.
-“Fact. You’ll be taken to Number One﻿—he’ll see you but you won’t see him. Then, if he thinks you’re any good, you’ll be put on the roll, and after that you’ll be told where to make your reports to. There is a divisional meeting called once a fortnight, and every three months there’s a general meeting and share-out. Each member is called up by number and has his whack handed over to him. That’s all.”
-“Well, but suppose two members are put on the same job together?”
-“If it’s a daylight job, they’ll be so disguised their mothers wouldn’t know ’em. But it’s mostly night work.”
-“I see. But, look here﻿—what’s to prevent somebody following me home and giving me away to the police?”
-“Nothing, of course. Only I wouldn’t advise him to try it, that’s all. The last man who had that bright idea was fished out of the river down Rotherhithe way, before he had time to get his precious report in. Number One knows everybody, you see.”
-“Oh!﻿—and who is this Number One?”
-“There’s lots of people would give a good bit to know that.”
-“Does nobody know?”
-“Nobody. He’s a fair marvel, is Number One. He’s a gentleman, I can tell you that, and a pretty high-up one, from his ways. *And* he’s got eyes all round his head.
-
-===Chinese===
-
-我看这里没什么危险，不过小心无大错。怎么样，罗杰斯？拿定主意入伙了么？”
-“是，”罗杰斯回头扫了一眼，“是，拿定了。不过话说清楚，前提是一切看着都没问题。我不想惹事，也不想被拉进什么危险的勾当。给你们通风报信我不在乎，可有个先决条件：无论你们干什么，我一概不参与。这算说定了？”
-“就算你想参与，也不容你参与，”朱克斯先生说。“嗐，你这可怜虫，一号的手底下，只用行家。你只消告诉我们货在哪儿、怎么到手。其余的会社全代劳。我跟你说，这组织可了不得。你连谁干的、怎么干的都不会知道。你不认识任何人，也没人认识你——当然，一号除外。他谁都认识。”
-“还有你，”罗杰斯说。
-“当然还有我。不过我会调去别的区。今天以后咱们不会再见面，除非开全体大会，那时候大家都戴面具。”
-“瞎说！”罗杰斯不信。
-“真的。会带你去见一号——他看得见你，你看不见他。他觉得你有用，就把你列进名册，之后会告诉你把情报报到哪里。分区会每两周开一次，每三个月开一次全体大会分赃。点名点号，各人的份子当面交割。就这么些。”
-“那要是两个会员被派了同一桩活呢？”
-“白天的活，会化装化得亲妈都认不出。不过多半是夜活。”
-“明白。可是你瞧——要是有人跟踪我到家，去向警察告密呢？”
-“当然拦不住。不过我劝那人别试，就这样。上一个起这妙主意的人，还没来得及把宝贵的报告递上去，就在罗瑟希德下游被人从河里捞起来了。你瞧，一号谁都认识。”
-“哦！——这位一号是谁？”
-“多少人肯出大价钱打听这个呢。”
-“没人知道？”
-“没人。一号是个真正的奇人。告诉你吧，他是位绅士，从做派看，还是位了不得的高等绅士。而且他脑袋前后全长着眼。
-
-===Original===
-
-*And* he’s got an arm as long as from here to Australia. *But* nobody knows anything about him, unless it’s Number Two, and I’m not even sure about her.”
-“There are women in it, then?”
-“You can bet your boots there are. You can’t do a job without ’em nowadays. But that needn’t worry you. The women are safe enough. They don’t want to come to a sticky end, no more than you and me.”
-“But, look here, Jukes﻿—how about the money? It’s a big risk to take. Is it worth it?”
-“Worth it?” Jukes leant across the little marble-topped table and whispered.
-“Coo!” gasped Rogers. “And how much of that would I get, now?”
-“You’d share and share alike with the rest, whether you’d been in that particular job or not. There’s fifty members, and you’d get one-fiftieth, same as Number One and same as me.”
-“Really? No kidding?”
-“See that wet, see that dry!” Jukes laughed. “Say, can you beat it? There’s never been anything like it. It’s the biggest thing ever been known. He’s a great man, is Number One.”
-“And do you pull off many jobs?”
-“Many? Listen. You remember the Carruthers necklace, and the Gorleston Bank robbery? And the Faversham burglary? And the big Rubens that disappeared from the National Gallery? And the Frensham pearls? All done by the Society. And never one of them cleared up.”
-Rogers licked his lips.
-“But now, look here,” he said cautiously. “Supposing I was a spy, as you might say, and supposing I was to go straight off and tell the police about what you’ve been saying?”
-“Ah,” said Jukes, “suppose you did, eh? Well, supposing something nasty didn’t happen to you on the way there﻿—which I wouldn’t answer for, mind﻿—”
-“Do you mean to say you’ve got me watched?”
-“You can bet your sweet life we have. Yes. Well, *supposing* nothing happened on the way there, and you was to bring the slops to this pub, looking for yours truly﻿—”
-“Yes?”
-“You wouldn’t find me, that’s all. I should have gone to Number Five.”
-“Who’s Number Five?”
-“Ah! I don’t know. But he’s the man that makes you a new face while you wait. Plastic surgery, they call it. And new fingerprints. New everything. We go in for up-to-date methods in our show.”
-Rogers whistled.
-“Well, how about it?” asked Jukes, eyeing his acquaintance over the rim of his tumbler.
-“Look here﻿—you’ve told me a lot of things. Shall I be safe if I say ‘no’?”
-“Oh, yes﻿—if you behave yourself and don’t make trouble for us.”
-“H’m, I see.
-
-===Chinese===
-
-胳膊还长得从这儿伸到澳大利亚。可谁也不了解他，除了二号——二号我都没底。”
-“这么说，里面有女人？”
-“这你算赌对了。如今没女人办不成事。可这不消你操心。女人们稳当得很。她们不想落个横死，同你我一样。”
-“不过你瞧，朱克斯——钱怎么说？这风险不小。值当吗？”
-“值当？”朱克斯隔着那张大理石面小桌倾身过来，耳语了几句。
-“嚯！”罗杰斯倒抽一口气。“那我能分到多少？”
-“同大家均分，管你参加没参加那桩活。会员五十人，你拿五十分之一，一号同我一样。”
-“真的？不哄人？”
-“湿的干的摆在这儿！”朱克斯笑了。“你说，还有比这更神的么？史无前例。有史以来最大的买卖。一号是位大人物。”
-“那你们干成的活多不多？”
-“多？听着。卡鲁瑟斯项链，戈尔斯顿银行劫案，记得吧？法弗舍姆入室盗案？国家美术馆失踪的那幅大鲁本斯？弗伦沙姆珍珠？全是会社干的。一桩也没破过。”
-罗杰斯舐了舔嘴唇。
-“不过你瞧，”他小心地说，“假如，比方说，我是个奸细，假如我这就跑去把你的话一五一十报告警察呢？”
-“啊，”朱克斯说，“你倒是试试？好啊，假如你没在半道上出点不愉快——这个我可不打包票，提醒你——”
-“你是说，你们盯着我？”
-“这你尽管放心。是的。好，就算半道上没事，你把条子们带到这酒馆来找在下——”
-“然后呢？”
-“你找不着人，就这样。我早去找五号了。”
-“五号是谁？”
-“嘿！我不知道。不过那人能立等可取地给你换张新脸。整形外科，他们这么叫。还有新指纹。新的一切。咱们这摊买卖，讲究的就是先进方法。”
-罗杰斯打了个呼哨。
-“怎么样？”朱克斯隔着酒杯沿打量他的相识。
-“你瞧——你给我交了不少底。我要是说‘不’，能保平安么？”
-“哦，能——只要你放乖，不给咱们找麻烦。”
-“嗯，明白。
-
-===Original===
-
-And if I say ‘yes’?”
-“Then you’ll be a rich man in less than no time, with money in your pocket to live like a gentleman. And nothing to do for it, except to tell us what you know about the houses you’ve been to when you were in service. It’s money for jam if you act straight by the Society.”
-Rogers was silent, thinking it over.
-“I’ll do it!” he said at last.
-“Good for you. Miss! The same again, please. Here’s to it, Rogers! I knew you were one of the right sort the minute I set eyes on you. Here’s to money for jam, and take care of Number One! Talking of Number One, you’d better come round and see him tonight. No time like the present.”
-“Right you are. Where’ll I come to? Here?”
-“Nix. No more of this little pub for us. It’s a pity, because it’s nice and comfortable, but it can’t be helped. Now, what you’ve got to do is this. At ten o’clock tonight exactly, you walk north across Lambeth Bridge,” (Rogers winced at this intimation that his abode was known), “and you’ll see a yellow taxi standing there, with the driver doing something to his engine. You’ll say to him, ‘Is your bus fit to go?’ and he’ll say, ‘Depends where you want to go to.’ And you’ll say. Take me to Number One, London.’ There’s a shop called that, by the way, but he won’t take you there. You won’t know where he *is* taking you, because the taxi-windows will be covered up, but you mustn’t mind that. It’s the rule for the first visit. Afterwards, when you’re regularly one of us, you’ll be told the name of the place. And when you get there, do as you’re told and speak the truth, because, if you don’t, Number One will deal with you. See?”
-“I see.”
-“Are you game? You’re not afraid?”
-“Of course I’m not afraid.”
-“Good man! Well, we’d better be moving now. And I’ll say goodbye, because we shan’t see each other again. Goodbye﻿—and good luck!”
-“Goodbye.”
-They passed through the swing-doors, and out into the mean and dirty street.
----
-The two years subsequent to the enrolment of the ex-footman Rogers in a crook society were marked by a number of startling and successful raids on the houses of distinguished people.
-
-===Chinese===
-
-我要是说‘是’呢？”
-“那你转眼就是个阔人，兜里有钱，活得像个绅士。要做的不过一件事：把你在人家宅子里当差时摸清的情形告诉我们。只要你对会社够意思，这就是白捡的钱。”
-罗杰斯不作声，盘算着。
-“我干！”他终于说。
-“好样的。小姐！照旧再来一轮。为这事儿干一杯，罗杰斯！我第一眼就看出你是自己人。为白捡的钱干杯，也为小心一号干杯！说起一号，你今晚最好就来见他。眼下正是时候。”
-“好嘞。上哪儿去？这儿？”
-“想得美。这家小酒馆咱们不再来了。可惜，这儿又舒服又惬意，可没法子。听好，你要办的是这么几件：今晚十点整，你往北穿过兰贝斯桥，”这话点明他的住处早已被掌握，罗杰斯缩了一下——“你会看见一辆黄色出租车停在那儿，司机在摆弄引擎。你对他说：‘你这车能走么？’他答：‘看你要去哪儿。’你就说：‘带我去伦敦一号。’顺便说一句，真有一家店叫这名字，可他不会带你去。他拉你去哪儿你不会知道，车窗都遮着，你别介意。头一回拜访，规矩如此。往后你正式入了伙，自然会告诉你那地方的名字。到了那儿，叫你做什么就做什么，问什么答什么都说实话——不然，一号会收拾你。明白？”
-“明白。”
-“敢不敢去？不怕吧？”
-“我当然不怕。”
-“好汉！咱们现在该动身了。就此别过——往后不会再见了。再见——祝好运！”
-“再见。”
-他们穿过弹簧门，走进卑污肮脏的街道。
----
-前男仆罗杰斯入伙贼党之后的两年间，一连串骇人听闻而屡屡得手的大案，降临在名流显贵的宅邸上。
-
-===Original===
-
-There was the theft of the great diamond tiara from the Dowager Duchess of Denver; the burglary at the flat formerly occupied by the late Lord Peter Wimsey, resulting in the disappearance of £7,000 worth of silver and gold plate; the burglary at the country mansion of Theodore Winthrop, the millionaire﻿—which, incidentally, exposed that thriving gentleman as a confirmed Society blackmailer and caused a reverberating scandal in Mayfair; and the snatching of the famous eight-string necklace of pearls from the neck of the Marchioness of Dinglewood during the singing of the Jewel Song in *Faust* at Covent Garden. It is true that the pearls turned out to be imitation, the original string having been pawned by the noble lady under circumstances highly painful to the Marquis, but the coup was nevertheless a sensational one.
-On a Saturday afternoon in January, Rogers was sitting in his room in Lambeth, when a slight noise at the front door caught his ear. He sprang up almost before it had ceased, dashed through the small hallway, and flung the door open. The street was deserted. Nevertheless, as he turned back to the sitting-room, he saw an envelope lying on the hatstand. It was addressed briefly to “Number Twenty-one.” Accustomed by this time to the somewhat dramatic methods used by the Society to deliver its correspondence, he merely shrugged his shoulders, and opened the note.
-It was written in cipher, and, when transcribed, ran thus:
-
-> Number Twenty-one﻿—An Extraordinary General Meeting will be held tonight at the house of Number One at 11:30. You will be absent at your peril. The word is **Finality**.
-
-===Chinese===
-
-丹佛公爵遗孀的大钻石头冠失窃；已故彼得·温西勋爵的旧寓所遭窃，价值七千英镑的金银餐具不翼而飞；百万富翁西奥多·温思罗普的乡间豪宅失盗——顺带把这位生意兴隆的先生揭了个底朝天，原来他是个惯会敲诈上流社会的人物，在梅费尔激起一场轩然大波；还有丁格尔伍德侯爵夫人的著名八股珍珠项链，在科文特花园《浮士德》的《珠宝之歌》唱到一半时，被人从脖子上生生摘走。诚然，那串珍珠事后查明是仿品——原串早被尊贵的夫人当了出去，情形令侯爵大为难堪——可这一手依旧轰动一时。
-一月的一个星期六下午，罗杰斯正坐在兰贝斯的寓所里，前门一声轻响钻进他耳朵。响声未绝他已跃起，冲过小门厅，猛地拉开门。街上空无一人。然而转回客厅时，他看见衣帽架上躺着一封信。信封上简简单单写着“二十一号”。会社递送信函的手法向来带点戏剧性，他早已习惯，只耸耸肩，拆开了便条。
-便条用密码写成，誊出来是这样的：
-
-> 二十一号——今晚十一时三十分，于一号宅邸召开非常全体大会。缺席者后果自负。口令：终局（Finality）。
-
-===Original===
-
-Rogers stood for a little time considering this. Then he made his way to a room at the back of the house, in which there was a tall safe, built into the wall. He manipulated the combination and walked into the safe, which ran back for some distance, forming, indeed, a small strongroom. He pulled out a drawer marked “Correspondence,” and added the paper he had just received to the contents.
-After a few moments he emerged, reset the lock to a new combination, and returned to the sitting-room.
-“Finality,” he said. “Yes﻿—I think so.” He stretched out his hand to the telephone﻿—then appeared to alter his mind.
-He went upstairs to an attic, and thence climbed into a loft close under the roof. Crawling among the rafters, he made his way into the farthest corner, then carefully pressed a knot on the timber-work. A concealed trapdoor swung open. He crept through it, and found himself in the corresponding loft of the next house. A soft cooing noise greeted him as he entered. Under the skylight stood three cages, each containing a carrier pigeon.
-He glanced cautiously out of the skylight, which looked out upon a high blank wall at the back of some factory or other. There was nobody in the dim little courtyard, and no window within sight. He drew his head in again, and, taking a small fragment of thin paper from his pocketbook, wrote a few letters and numbers upon it. Going to the nearest cage, he took out the pigeon and attached the message to its wing. Then he carefully set the bird on the window-ledge. It hesitated a moment, shifted its pink feet a few times, lifted its wings, and was gone. He saw it tower up into the already darkening sky over the factory roof and vanish into the distance.
-He glanced at his watch and returned downstairs. An hour later he released the second pigeon, and in another hour the third. Then he sat down to wait.
-At half-past nine he went up to the attic again. It was dark, but a few frosty stars were shining, and a cold air blew through the open window. Something pale gleamed faintly on the floor. He picked it up﻿—it was warm and feathery. The answer had come.
-He ruffled the soft plumes and found the paper. Before reading it, he fed the pigeon and put it into one of the cages. As he was about to fasten the door, he checked himself.
-“If anything happens to me,” he said, “there’s no need for you to starve to death, my child.”
-
-===Chinese===
-
-罗杰斯立着想了一会儿。随后他走进屋后的一间房，房里嵌墙立着一座高大的保险柜。他拨动密码锁，走进了柜内——柜身向里延伸颇深，实为一间小型保险库。他拉开一个标着“函件”的抽屉，把刚收到的纸添了进去。
-片刻后他出来，把锁重新拨到一组新密码，回到客厅。
-“终局，”他说。“是——我想是了。”他伸手去够电话——又似乎改了主意。
-他上楼进了阁楼，又从那里爬进紧贴屋顶的一间棚屋。他在椽木间匍匐前行，摸到最远的角落，小心按了按木架上的一处木节。一扇暗设的活板门应声荡开。他钻过去，发觉自己已置身于隔壁人家同样的棚屋里。一阵轻柔的咕咕声迎他而来。天窗下立着三只笼子，各关着一只信鸽。
-他小心地朝天窗外张了一眼——窗外正对某家工厂背后一堵高高的光秃秃的墙。昏暗的小院里没人，视野里也没有一扇窗。他缩回头，从记事本上撕下一小片薄纸，写上几个字母和数字。走到最近的笼前，他取出鸽子，把信系在翅膀上，随即小心地把鸟放上窗台。鸽子迟疑了一瞬，粉红的爪子挪了几下，振翅而去。他望着它腾上工厂屋顶上那片已经暗下来的天空，消失在远处。
-他看看表，下楼去了。一小时后他放了第二只，再一小时后放了第三只。然后他坐下来等。
-九点半，他又上了阁楼。天黑了，几颗寒星闪烁，冷风从敞开的天窗灌进来。地板上有什么浅色的东西微微发亮。他拾起来——暖乎乎，毛茸茸。回信到了。
-他拨开柔软的羽毛找到纸条。读之前，他先喂了鸽子，把它放进一只笼子。正要关笼门，他停住了手。
-“我要是出了事，”他说，“你们也犯不着饿死，小家伙们。”
-
-===Original===
-
-He pushed the window a little wider open and went downstairs again. The paper in his hand bore only the two letters, “OK.” It seemed to have been written hurriedly, for there was a long smear of ink in the upper left-hand corner. He noted this with a smile, put the paper in the fire, and, going out into the kitchen, prepared and ate a hearty meal of eggs and corned beef from a new tin. He ate it without bread, though there was a loaf on the shelf near at hand, and washed it down with water from the tap, which he let run for some time before venturing to drink it. Even then he carefully wiped the tap, both inside and outside, before drinking.
-When he had finished, he took a revolver from a locked drawer, inspecting the mechanism with attention to see that it was in working order, and loaded it with new cartridges from an unbroken packet. Then he sat down to wait again.
-At a quarter before eleven, he rose and went out into the street. He walked briskly, keeping well away from the wall, till he came out into a well-lighted thoroughfare. Here he took a bus, securing the corner seat next the conductor, from which he could see everybody who got on and off. A succession of buses eventually brought him to a respectable residential quarter of Hampstead. Here he alighted and, still keeping well away from the walls, made his way up to the Heath.
-The night was moonless, but not altogether black, and, as he crossed a deserted part of the Heath, he observed one or two other dark forms closing in upon him from various directions. He paused in the shelter of a large tree, and adjusted to his face a black velvet mask, which covered him from brow to chin. At its base the number 21 was clearly embroidered in white thread.
-At length a slight dip in the ground disclosed one of those agreeable villas which stand, somewhat isolated, among the rural surroundings of the Heath. One of the windows was lighted. As he made his way to the door, other dark figures, masked like himself, pressed forward and surrounded him. He counted six of them.
-The foremost man knocked on the door of the solitary house. After a moment, it was opened slightly. The man advanced his head to the opening; there was a murmur, and the door opened wide. The man stepped in, and the door was shut.
-When three of the men had entered, Rogers found himself to be the next in turn.
-
-===Chinese===
-
-他把窗又推开了些，重新下楼。手里的纸条只有两个字母：“OK”。写得似乎匆忙，左上角拖着一道长长的墨迹。他注意到了，微微一笑，把纸条投进火里，然后走进厨房，开了听新罐头，给自己做了顿鸡蛋咸牛肉，吃得心满意足。面包就在手边架子上，他偏不就着吃；喝的是自来水，放了好一阵水才敢喝。就这，喝之前他还把龙头里里外外仔细擦了一遍。
-吃完饭，他从上锁的抽屉里取出一把左轮手枪，仔细检查机件是否灵光，又从一封未拆的原装弹盒里装上新子弹。然后他坐下再等。
-十一点差一刻，他起身出门上街。他脚步轻快，始终离墙根远远的，直到走进一条灯火通明的大街。在这儿他上了公共汽车，抢到紧挨售票员的角落座，从那里能看清每一个上下车的人。换了几趟车，他最终来到汉普斯特德一处体面的住宅区。下了车，仍旧躲着墙根，一路上了荒原。
-夜里无月，却不算全黑。他穿过荒原上一片无人的地段，觉察出一两条黑影正从各个方向朝他围拢。他在一棵大树的掩护下停住，往脸上戴好一副黑丝绒面具——从额头罩到下巴。面具下缘用白线绣着清晰的“21”号。
-终于，地面一处浅浅的洼地那边，露出那种惹人喜爱的别墅——孤零零立在荒原的村野景致之间。一扇窗亮着灯。他朝门口走去时，几条同他一样蒙面的黑影抢上前来，把他围在中间。他数了数，六条。
-最前面那人敲了敲这座孤宅的门。片刻，门开了一道缝。那人把头凑到缝前；一阵低语，门大开。那人进去，门又关上。
-进去三人之后，罗杰斯发现轮到了自己。
-
-===Original===
-
-He knocked, three times loudly, then twice faintly. The door opened to the extent of two or three inches, and an ear was presented to the chink. Rogers whispered “Finality.” The ear was withdrawn, the door opened, and he passed in.
-Without any further word of greeting, Number Twenty-one passed into a small room on the left, which was furnished like an office, with a desk, a safe, and a couple of chairs. At the desk sat a massive man in evening dress, with a ledger before him. The new arrival shut the door carefully after him; it clicked to, on a spring lock. Advancing to the desk, he announced, “Number Twenty-one, sir,” and stood respectfully waiting. The big man looked up, showing the number 1 startlingly white on his velvet mask. His eyes, of a curious hard blue, scanned Rogers attentively. At a sign from him, Rogers removed his mask. Having verified his identity with care, the President said, “Very well, Number Twenty-one,” and made an entry in the ledger. The voice was hard and metallic, like his eyes. The close scrutiny from behind the immovable black mask seemed to make Rogers uneasy; he shifted his feet, and his eyes fell. Number One made a sign of dismissal, and Rogers, with a faint sigh as though of relief, replaced his mask and left the room. As he came out, the next comer passed in in his place.
-The room in which the Society met was a large one, made by knocking the two largest of the first-floor rooms into one. It was furnished in the standardised taste of twentieth-century suburbia and brilliantly lighted. A gramophone in one corner blared out a jazz tune, to which about ten couples of masked men and women were dancing, some in evening dress and others in tweeds and jumpers.
-In one corner of the room was an American bar. Rogers went up and asked the masked man in charge for a double whisky. He consumed it slowly, leaning on the bar. The room filled. Presently somebody moved across to the gramophone and stopped it. He looked round. Number One had appeared on the threshold. A tall woman in black stood beside him. The mask, embroidered with a white 2, covered hair and face completely; only her fine bearing and her white arms and bosom and the dark eyes shining through the eye-slits proclaimed her a woman of power and physical attraction.
-“Ladies and gentlemen.” Number One was standing at the upper end of the room.
-
-===Chinese===
-
-他敲了门，重三下，轻两下。门开出两三英寸，一道缝隙里递过来一只耳朵。罗杰斯低声说：“终局。”耳朵缩回，门开了，他走了进去。
-二十一号没有再多寒暄，径直进了左边一间小屋。屋里布置得像间办公室：一张书桌、一座保险柜、几把椅子。桌后坐着个魁梧的男人，穿晚礼服，面前摊着一本账簿。新来的人小心地随手带上门——弹簧锁咔哒一声扣上。他走到桌前，报名：“二十一号，先生。”恭候在一旁。大块头抬起头，丝绒面具上的“1”号白得扎眼。他一双奇特的冷硬蓝眼睛，把罗杰斯上上下下打量。他一示意，罗杰斯摘下面具。会长仔细验明了他的身份，说：“很好，二十一号。”在账簿上落了一笔。那嗓音同他的眼睛一样，又硬又带金属声。那张纹丝不动的黑面具后面逼视过来的目光，似乎叫罗杰斯不大自在；他挪了挪脚，垂下眼睛。一号摆手放行，罗杰斯轻轻舒了口气，像是如释重负，重新戴好面具出屋。他出来时，下一位补了他的空。
-会社聚会的厅堂很大，由二楼最大的两间屋打通而成。陈设是二十世纪郊区住宅的标准化趣味，灯烛辉煌。角落里一架留声机吼着一支爵士乐曲，十来对蒙面的男女踏着乐声起舞，有的穿晚礼服，有的穿花呢装、针织衫。
-厅堂一角设着美式酒吧。罗杰斯走过去，向管吧的蒙面人要了双份威士忌，倚着吧台慢慢喝。厅里渐渐坐满。不一会儿有人走到留声机前把机关了。他环顾四周。一号已在门口现身。他身边立着一名黑衣高个女子。绣着白“2”号的面具把头发脸庞遮得严严实实；唯有她挺拔的仪态、雪白的手臂与胸脯、以及从眼缝里灼灼闪亮的黑眼睛，表明这是一个有权势、有魅力的女人。
-“女士们，先生们。”一号立在大厅上首。
-
-===Original===
-
-The woman sat beside him; her eyes were cast down and betrayed nothing, but her hands were clenched on the arms of the chair and her whole figure seemed tensely aware.
-“Ladies and gentlemen. Our numbers are two short tonight.” The masks moved; eyes were turned, seeking and counting. “I need not inform you of the disastrous failure of our plan for securing the plans of the Court-Windlesham helicopter. Our courageous and devoted comrades, Number Fifteen and Number Forty-eight, were betrayed and taken by the police.”
-An uneasy murmur arose among the company.
-“It may have occurred to some of you that even the well-known steadfastness of these comrades might give way under examination. There is no cause for alarm. The usual orders have been issued, and I have this evening received the report that their tongues have been effectually silenced. You will, I am sure, be glad to know that these two brave men have been spared the ordeal of so great a temptation to dishonour, and that they will not be called upon to face a public trial and the rigours of a long imprisonment.”
-A hiss of intaken breath moved across the assembled members like the wind over a barley-field.
-“Their dependants will be discreetly compensated in the usual manner. I call upon Numbers Twelve and Thirty-four to undertake this agreeable task. They will attend me in my office for their instructions after the meeting. Will the Numbers I have named kindly signify that they are able and willing to perform this duty?”
-Two hands were raised in salute. The President continued, looking at his watch:
-“Ladies and gentlemen, please take your partners for the next dance.”
-The gramophone struck up again. Rogers turned to a girl near him in a red dress. She nodded, and they slipped into the movement of a foxtrot. The couples gyrated solemnly and in silence. Their shadows were flung against the blinds as they turned and stepped to and fro.
-“What has happened?” breathed the girl in a whisper, scarcely moving her lips. “I’m frightened, aren’t you? I feel as if something awful was going to happen.”
-“It does take one a bit short, the President’s way of doing things,” agreed Rogers, “but it’s safer like that.”
-“Those poor men﻿—”
-A dancer, turning and following on their heels, touched Rogers on the shoulder.
-“No talking, please,” he said.
-
-===Chinese===
-
-女子在他身旁落座；双眼低垂，不露声色，可双手紧扣着椅臂，整个人仿佛绷紧了弦。
-“女士们，先生们。今晚，我们的名册短了两名。”面具们动了；眼睛转来转去，搜寻着、点数着。“我无须再向诸位通报我们夺取考特-温德尔沙姆直升机图纸计划的惨败。我们英勇忠贞的同志，十五号和四十八号，被人出卖，落入了警察之手。”
-人群里泛起一阵不安的低语。
-“诸位中或许有人想过：这两位同志那出了名的坚定，在审讯之下会不会松动。无需惊慌。惯例的命令已经发出，今晚我已收到报告：他们的舌头已被彻底封住。我相信诸位一定乐于得知，这两位勇士已得免于那样一场巨大诱惑的考验，不必再面对公开审判和漫长监禁的严酷了。”
-一片倒吸冷气的嘶声掠过全体会员，像风扫过大麦田。
-“他们的家属将照惯例获得审慎的抚恤。我委派十二号和三十四号承担这桩美差。散会后请到我的办公室领受指示。被我点到号的两位，可否示意，你们能够且愿意履行此项职责？”
-两只手举起致敬。会长看看表，继续说：
-“女士们，先生们，请携起你们的舞伴，共跳下一支舞。”
-留声机重新响起。罗杰斯转向身旁一个红裙姑娘。她点点头，两人滑入狐步的律动。一对对舞伴沉默而庄重地旋转，身影随着进退回旋投在窗帘上。
-“出什么事了？”姑娘几乎不动嘴唇，气声问。“我害怕，你不怕么？我总觉得要出什么可怕的事。”
-“会长这套行事，确实叫人心里发紧，”罗杰斯附和，“可这样更稳妥。”
-“那两个可怜的人——”
-一名舞伴旋转着跟到他们身后，碰了碰罗杰斯的肩。
-“请勿交谈。”他说。
-
-===Original===
-
-His eyes gleamed sternly; he twirled his partner into the middle of the crowd and was gone. The girl shuddered.
-The gramophone stopped. There was a burst of clapping. The dancers again clustered before the President’s seat.
-“Ladies and gentlemen. You may wonder why this extraordinary meeting has been called. The reason is a serious one. The failure of our recent attempt was no accident. The police were not on the premises that night by chance. We have a traitor among us.”
-Partners who had been standing close together fell distrustfully apart. Each member seemed to shrink, as a snail shrinks from the touch of a finger.
-“You will remember the disappointing outcome of the Dinglewood affair,” went on the President, in his harsh voice. “You may recall other smaller matters which have not turned out satisfactorily. All these troubles have been traced to their origin. I am happy to say that our minds can now be easy. The offender has been discovered and will be removed. There will be no more mistakes. The misguided member who introduced the traitor to our Society will be placed in a position where his lack of caution will have no further ill-effects. There is no cause for alarm.”
-Every eye roved about the company, searching for the traitor and his unfortunate sponsor. Somewhere beneath the black masks a face must have turned white; somewhere under the stifling velvet there must have been a brow sweating, not with the heat of the dance. But the masks hid everything.
-“Ladies and gentlemen, please take your partners for the next dance.”
-The gramophone struck into an old and half-forgotten tune: “There ain’t nobody loves me.” The girl in red was claimed by a tall mask in evening dress. A hand laid on Rogers’s arm made him start. A small, plump woman in a green jumper slipped a cold hand into his. The dance went on.
-When it stopped, amid the usual applause, everyone stood, detached, stiffened in expectation. The President’s voice was raised again.
-“Ladies and gentlemen, please behave naturally. This is a dance, not a public meeting.”
-Rogers led his partner to a chair and fetched her an ice. As he stooped over her, he noticed the hurried rise and fall of her bosom.
-“Ladies and gentlemen.” The endless interval was over. “You will no doubt wish to be immediately relieved from suspense. I will name the persons involved. Number Thirty-seven!”
-
-===Chinese===
-
-他眼里闪着冷峻的光；把舞伴旋进人堆，转眼不见。姑娘打了个寒噤。
-留声机停了。爆出一阵掌声。舞者们重新聚到会长座前。
-“女士们，先生们。诸位或许多少诧异，为何召开这次非常大会。缘由十分严重。我们最近一次行动的失利，绝非偶然。那晚警察出现在现场，不是碰巧。我们中间，出了内奸。”
-方才还紧挨着的舞伴们互相戒备地散开。每个会员都似乎缩了一缩，像蜗牛缩避指头的触碰。
-“诸位当记得丁格尔伍德那桩买卖令人失望的结局，”会长用他刺耳的嗓音继续道，“或还记得别几件不顺手的小事。这些祸患，都已追根溯源。我很高兴地宣布：如今大家可以安心了。祸首已经查出，即将清除。不会再有闪失。那位把内奸引进会社的、行事欠思量的会员，也将被安置到一个位置上，他的疏忽大意在那里不会再造成任何恶果。无需惊慌。”
-每一双眼睛都在人群里逡巡，搜寻内奸和他那位倒霉的保荐人。黑面具底下，不知哪一张脸必定白了；窒息的丝绒下面，不知哪一方额头必定沁着汗——不是跳舞的热汗。可面具遮住了一切。
-“女士们，先生们，请携起你们的舞伴，共跳下一支舞。”
-留声机奏起一支半被遗忘的老曲子：“没有人爱我”。红裙姑娘被一个穿晚礼服的高个子面具领走。一只手搭上罗杰斯的手臂，吓了他一跳。一个穿绿色针织衫的矮胖女子把一只冰凉的手塞进他掌心。舞继续跳。
-舞罢，照例一阵掌声，人人站着，各自分开，屏息以待。会长的声音再度扬起。
-“女士们，先生们，请自然些。这是舞会，不是公众集会。”
-罗杰斯领舞伴到椅边，给她取来一份冰淇淋。俯身时，他注意到她胸口急促地起伏。
-“女士们，先生们。”无尽的间歇终于熬完。“诸位无疑希望立刻从悬念中解脱。我来点名相关人等。三十七号！
-
-===Original===
-
-A man sprang up with a fearful, strangled cry.
-“Silence!”
-The wretch choked and gasped.
-“I never﻿—I swear I never﻿—I’m innocent.”
-“Silence. You have failed in discretion. You will be dealt with. If you have anything to say in defence of your folly, I will hear it later. Sit down.”
-Number Thirty-seven sank down upon a chair. He pushed his handkerchief under the mask to wipe his face. Two tall men closed in upon him. The rest fell back, feeling the recoil of humanity from one stricken by mortal disease.
-The gramophone struck up.
-“Ladies and gentlemen, I will now name the traitor. Number Twenty-one, stand forward.”
-Rogers stepped forward. The concentrated fear and loathing of forty-eight pairs of eyes burned upon him. The miserable Jukes set up a fresh wail.
-“Oh, my God! Oh, my God!”
-“Silence! Number Twenty-one, take off your mask.”
-The traitor pulled the thick covering from his face. The intense hatred of the eyes devoured him.
-“Number Thirty-seven, this man was introduced here by you, under the name of Joseph Rogers, formerly second footman in the service of the Duke of Denver, dismissed for pilfering. Did you take steps to verify that statement?”
-“I did﻿—I did! As God’s my witness, it was all straight. I had him identified by two of the servants. I made enquiries. The tale was straight﻿—I’ll swear it was.”
-The President consulted a paper before him, then he looked at his watch again.
-“Ladies and gentlemen, please take your partners﻿ ﻿…”
-Number Twenty-one, his arms twisted behind him and bound, and his wrists handcuffed, stood motionless, while the dance of doom circled about him. The clapping, as it ended, sounded like the clapping of the men and women who sat, thirsty-lipped beneath the guillotine.
-“Number Twenty-one, your name has been given as Joseph Rogers, footman, dismissed for theft. Is that your real name?”
-“No.”
-“What is your name?”
-“Peter Death Bredon Wimsey.”
-“We thought you were dead.”
-“Naturally. You were intended to think so.”
-“What has become of the genuine Joseph Rogers?”
-“He died abroad. I took his place. I may say that no real blame attaches to your people for not having realised who I was. I not only took Rogers’s place; I *was* Rogers. Even when I was alone, I walked like Rogers, I sat like Rogers, I read Rogers’s books, and wore Rogers’s clothes. In the end, I almost thought Rogers’s thoughts.
-
-===Chinese===
-
-一个男人跳起来，发出一声可怕的、被扼住的喊叫。
-“肃静！”
-那可怜虫呛着、喘着。
-“我从来没有——我发誓我从来没有——我是清白的。”
-“肃静。你失于不慎。自会处置。你若有什么为自己蠢行辩护的话，回头再听。坐下。”
-三十七号瘫坐进椅子里。他把手帕塞进面具底下擦脸。两条大汉朝他逼近。其余人纷纷退开——那是人类对染了瘟疫者的本能退避。
-留声机又响起来。
-“女士们，先生们，现在我宣布内奸之名。二十一号，出列。”
-罗杰斯出列。四十八双眼睛凝聚的恐惧与憎恨，烧在他身上。可怜的朱克斯又嚎起来。
-“哦，上帝！哦，上帝！”
-“肃静！二十一号，摘下面具。”
-内奸把厚厚的面罩从脸上扯下。那一圈眼睛里浓烈的恨意，几乎要把他吞了。
-“三十七号，此人由你引进会社，用的名字是约瑟夫·罗杰斯，前丹佛公爵府二等男仆，因小偷小摸被辞退。你可曾设法核实这套说辞？”
-“核了——核了！上帝作证，全是实情。我找了两个仆人验明正身。我四处打听过。说辞属实——我敢发誓。”
-会长看了一眼面前的纸，又看了看表。
-“女士们，先生们，请携起你们的舞伴……”
-二十一号双臂反剪捆住、腕上加了手铐，一动不动地立着，死亡的舞会绕着他回旋。曲终的掌声，听来像断头台下那些口干唇燥的看客的鼓掌。
-“二十一号，你登记的名字是约瑟夫·罗杰斯，男仆，因行窃被辞。这是你的真名么？”
-“不是。”
-“你叫什么名字？”
-“彼得·迪斯·布雷登·温西。”
-“我们以为你死了。”
-“当然。本来就是打算让你们这么以为的。”
-“真正的约瑟夫·罗杰斯怎么样了？”
-“死在国外了。我顶了他的位置。可以说，你们的人没认出我是谁，实在怪不得谁。我不只是顶替了罗杰斯；我就是罗杰斯。哪怕独处时，我走路像罗杰斯，坐像罗杰斯，读罗杰斯的书，穿罗杰斯的衣裳。到后来，我几乎连念头都是罗杰斯的。
-
-===Original===
-
-The only way to keep up a successful impersonation is never to relax.”
-“I see. The robbery of your own flat was arranged?”
-“Obviously.”
-“The robbery of the Dowager Duchess, your mother, was connived at by you?”
-“It was. It was a very ugly tiara﻿—no real loss to anybody with decent taste. May I smoke, by the way?”
-“You may not. Ladies and gentlemen﻿ ﻿…”
-The dance was like the mechanical jigging of puppets. Limbs jerked, feet faltered. The prisoner watched with an air of critical detachment.
-“Numbers Fifteen, Twenty-two, and Forty-nine. You have watched the prisoner. Has he made any attempts to communicate with anybody?”
-“None.” Number Twenty-two was the spokesman. “His letters and parcels have been opened, his telephone tapped, and his movements followed. His water-pipes have been under observation for Morse signals.”
-“You are sure of what you say?”
-“Absolutely.”
-“Prisoner, have you been alone in this adventure? Speak the truth, or things will be made somewhat more unpleasant for you than they might otherwise be.”
-“I have been alone. I have taken no unnecessary risks.”
-“It may be so. It will, however, be as well that steps should be taken to silence the man at Scotland Yard﻿—what is his name?﻿—Parker. Also the prisoner’s manservant, Mervyn Bunter, and possibly also his mother and sister. The brother is a stupid oaf, and not, I think, likely to have been taken into the prisoner’s confidence. A precautionary watch will, I think, meet the necessities of his case.”
-The prisoner appeared, for the first time, to be moved.
-“Sir, I assure you that my mother and sister know nothing which could possibly bring danger on the Society.”
-“You should have thought of their situation earlier. Ladies and gentlemen, please take﻿—”
-“No﻿—no!” Flesh and blood could endure the mockery no longer. “No! Finish with him. Get it over. Break up the meeting. It’s dangerous. The police﻿—”
-“Silence!”
-The President glanced round at the crowd. It had a dangerous look about it. He gave way.
-“Very well. Take the prisoner away and silence him. He will receive Number 4 treatment. And be sure you explain it to him carefully first.”
-“Ah!”
-The eyes expressed a wolfish satisfaction. Strong hands gripped Wimsey’s arms.
-“One moment﻿—for God’s sake, let me die decently.”
-“You should have thought this over earlier. Take him away. Ladies and gentlemen, be satisfied﻿—he will not die quickly.”
-“Stop! Wait!”
-
-===Chinese===
-
-要把一个角色扮演到底，唯一的诀窍是从不松懈。”
-“明白了。你自己寓所的盗窃案，是安排好的？”
-“明摆着。”
-“丹佛公爵遗孀、令堂的失窃案，也是你默许的？”
-“正是。那头冠丑得很——对品味尚可的人，算不上真损失。顺便问一句，我可以抽烟么？”
-“不可以。女士们，先生们……”
-舞跳得像木偶的机械抽动。四肢僵扯，脚步趔趄。囚徒冷眼旁观，一副挑剔的超然。
-“十五号、二十二号、四十九号。你们负责监视囚徒。他可曾企图同任何人联络？”
-“没有。”二十二号发言。“他的信件包裹一律拆检，电话搭了线，行动有人盯。连他家的水管，都盯过有没有摩尔斯信号。”
-“你们担保所言属实？”
-“绝对属实。”
-“囚徒。这趟冒险，你是孤身一人？说实话——不然，你的处境会比原本更不愉快一些。”
-“孤身一人。我没冒不必要的险。”
-“也许如此。不过，为稳妥起见，还是该采取措施封住苏格兰场那个人——他叫什么来着？——帕克。还有囚徒的贴身男仆默文·邦特，可能还有他母亲和妹妹。他哥哥是个蠢货，我想不至于被引为心腹。对他，布一道防范性的监视即可。”
-囚徒头一回显出动了容。
-“先生，我担保我母亲和妹妹绝不知情，丝毫牵连不到会社。”
-“你早该想到她们的位置。女士们，先生们，请携——”
-“不——不！”血肉之躯再也受不了这番戏弄。“不！跟他做个了断。速战速决。散会吧。太危险了。警察——”
-“肃静！”
-会长扫视人群。人群透出一股凶险之气。他让了步。
-“很好。把囚徒带下去处置。上四号处理法。务必先仔仔细细向他讲解清楚。”
-“啊！”
-那一圈眼睛露出豺狼般的餍足。有力的手掌攥住温西的双臂。
-“等一等——看在上帝份上，让我死得像个人。”
-“这你早该想好。带下去。女士们，先生们，放心——他死不了那么快。”
-“住手！慢着！”
-
-===Original===
-
-cried Wimsey desperately. “I have something to say. I don’t ask for life﻿—only for a quick death. I﻿—I have something to sell.”
-“To sell?”
-“Yes.”
-“We make no bargains with traitors.”
-“No﻿—but listen! Do you think I have not thought of this? I am not so mad. I have left a letter.”
-“Ah! now it is coming. A letter. To whom?”
-“To the police. If I do not return tomorrow﻿—”
-“Well?”
-“The letter will be opened.”
-“Sir,” broke in Number Fifteen. “This is bluff. The prisoner has not sent any letter. He has been strictly watched for many months.”
-“Ah! but listen, I left the letter before I came to Lambeth.”
-“Then it can contain no information of value.”
-“Oh, but it does.”
-“What?”
-“The combination of my safe.”
-“Indeed? Has this man’s safe been searched?”
-“Yes, sir.”
-“What did it contain?”
-“No information of importance, sir. An outline of our organisation﻿—the name of this house﻿—nothing that cannot be altered and covered before morning.”
-Wimsey smiled.
-“Did you investigate the inner compartment of the safe?”
-There was a pause.
-“You hear what he says,” snapped the President sharply. “Did you find this inner compartment?”
-“There was no inner compartment, sir. He is trying to bluff.”
-“I hate to contradict you,” said Wimsey, with an effort at his ordinary pleasant tone, “but I really think you must have overlooked the inner compartment.”
-“Well,” said the President, “and what do you say is in this inner compartment, if it does exist?”
-“The names of every member of this Society, with their addresses, photographs, and fingerprints.”
-“What?”
-The eyes round him now were ugly with fear. Wimsey kept his face steadily turned towards the President.
-“How do you say you have contrived to get this information?”
-“Well, I have been doing a little detective work on my own, you know.”
-“But you have been watched.”
-“True. The fingerprints of my watchers adorn the first page of the collection.”
-“This statement can be proved?”
-“Certainly. I will prove it. The name of Number Fifty, for example﻿—”
-A fierce muttering arose. The President silenced it with a gesture.
-“If you mention names here, you will certainly have no hope of mercy. There is a fifth treatment﻿—kept specially for people who mention names. Bring the prisoner to my office. Keep the dance going.”
-The President took an automatic from his hip-pocket and faced his tightly fettered prisoner across the desk.
-“Now speak!” he said.
-
-===Chinese===
-
-温西绝望地喊。“我有话要说。我不求活命——只求速死。我——我有点东西要卖。”
-“要卖？”
-“是。”
-“我们不同叛徒做交易。”
-“不——听着！你以为我没料到这一步？我没疯到那地步。我留了一封信。”
-“啊！来了。一封信。给谁的？”
-“给警察的。我明天若不回去——”
-“然后呢？”
-“信就会拆封。”
-“先生，”十五号插话，“这是唬人。囚徒没有寄出过任何信。几个月来他被严加监视。”
-“啊！可你听着，那封信是我搬来兰贝斯之前就留下的。”
-“那它不可能含有什么有价值的情报。”
-“哦，偏偏有。”
-“什么？”
-“我保险柜的密码。”
-“哦？这人的保险柜搜过了？”
-“搜过了，先生。”
-“里面有什么？”
-“无重要情报，先生。一份我们会社的组织大纲——这所宅子的地址——天亮前来得及改掉、盖住的东西。”
-温西微微一笑。
-“你们查过保险柜的内隔间么？”
-一阵沉默。
-“听见他的话了，”会长厉声喝问。“你们发现那个内隔间了么？”
-“没有什么内隔间，先生。他在唬人。”
-“恕我抬杠，”温西拿出平日那副轻快腔调，“可我实在觉得，你们准是漏掉了那个内隔间。”
-“好，”会长说，“假如真有这个内隔间，你说里面有什么？”
-“本会社全体会员的姓名，附住址、照片和指纹。”
-“什么？”
-他四周那圈眼睛，此刻因恐惧而狰狞。温西的脸始终稳稳对着会长。
-“你说，你是怎么弄到这些情报的？”
-“这个嘛，我自己也做了点侦探工作，你知道。”
-“可你一直被监视着。”
-“不假。监视我的人的指纹，就装点着这本名录的第一页。”
-“这话能证实？”
-“当然。我来证实。比如五十号的名字——”
-一片凶狠的嘀咕腾起。会长抬手压下。
-“你敢在这儿报名字，就休想有半分宽宥。还有个五号处理法——专门留给报名字的人。把囚徒带到我办公室。舞接着跳。”
-会长从后腰掏出一把自动手枪，隔着办公桌，面对捆得结结实实的囚徒。
-“说吧！”他说。
-
-===Original===
-
-“I should put that thing away, if I were you,” said Wimsey contemptuously. “It would be a much pleasanter form of death than treatment Number 5, and I might be tempted to ask for it.”
-“Ingenious,” said the President, “but a little too ingenious. Now, be quick; tell me what you know.”
-“Will you spare me if I tell you?”
-“I make no promises. Be quick.”
-Wimsey shrugged his bound and aching shoulders.
-“Certainly. I will tell you what I know. Stop me when you have heard enough.”
-He leaned forward and spoke low. Overhead the noise of the gramophone and the shuffling of feet bore witness that the dance was going on. Stray passersby crossing the Heath noted that the people in the lonely house were making a night of it again.
----
-“Well,” said Wimsey, “am I to go on?”
-From beneath the mask the President’s voice sounded as though he were grimly smiling.
-“My lord,” he said, “your story fills me with regret that you are not, in fact, a member of our Society. Wit, courage, and industry are valuable to an association like ours. I fear I cannot persuade you? No﻿—I supposed not.”
-He touched a bell on his desk.
-“Ask the members kindly to proceed to the supper room,” he said to the mask who entered.
-The “supper-room” was on the ground-floor, shuttered and curtained. Down its centre ran a long, bare table, with chairs set about it.
-“A Barmecide feast, I see,” said Wimsey pleasantly. It was the first time he had seen this room. At the far end, a trapdoor in the floor gaped ominously.
-The President took the head of the table.
-“Ladies and gentlemen,” he began, as usual﻿—and the foolish courtesy had never sounded so sinister﻿—“I will not conceal from you the seriousness of the situation. The prisoner has recited to me more than twenty names and addresses which were thought to be unknown, except to their owners and to me. There has been great carelessness”﻿—his voice rang harshly﻿—“which will have to be looked into. Fingerprints have been obtained﻿—he has shown me the photographs of some of them. How our investigators came to overlook the inner door of this safe is a matter which calls for enquiry.”
-“Don’t blame them,” put in Wimsey. “It was meant to be overlooked, you know. I made it like that on purpose.”
-The President went on, without seeming to notice the interruption.
-
-===Chinese===
-
-“换了我，就把那玩意儿收起来，”温西不屑地说。“那比五号处理法痛快多了，我保不齐要讨这一种。”
-“有点门道，”会长说，“可惜太有点门道。快；把你知道的说出来。”
-“我说了，你们饒我？”
-“不许诺。快。”
-温西耸了耸捆着且酸痛的肩膀。
-“行。我把我知道的都告诉你们。听够了就喊停。”
-他倾身向前，压低声音。头顶上，留声机的喧响和脚步的杂沓作证：舞会还在继续。深夜穿过荒原的稀落行人，都注意到那座孤宅里的人，又是一个通宵达旦。
----
-“怎么样，”温西说，“我接着说？”
-面具底下，会长的声音听来像在冷笑。
-“勋爵大人，”他说，“阁下这番经历，只可惜不能真成为我们会社的一员。机智、胆略、勤勉，于我会社这样的团体，何等宝贵。恕我无法说服您入伙？不能——料到了。”
-他按了桌上的铃。
-“请诸位会员移步夜宵厅。”他对进来的面具说。
-“夜宵厅”在底层，百叶窗闭，帘幕低垂。厅堂正中摆着一条空荡荡的长桌，四面围放着椅子。
-“原来是空桌宴，”温西愉快地说。这屋子他还是头一回见。远处那头，地板上一扇活板门不祥地张着口。
-会长在桌首落座。
-“女士们，先生们，”他照例开场——这愚蠢的客套从未显得如此阴森——“我不向诸位隐瞒局势的严重。囚徒向我背出了二十多个姓名住址，都是除了本人和我之外、本以为无人知晓的。出了极大的疏漏”——他嗓音铮铮刺耳——“必须彻查。指纹也弄到了——他给我看过其中几张照片。我们的调查员怎么会漏掉这保险柜的内层门，此事亦须追究。”
-“别怪他们，”温西插话。“那门就是打算叫人漏掉的，你知道。我特意做成那样。”
-会长恍若未闻，继续说。
-
-===Original===
-
-“The prisoner informs me that the book with the names and addresses is to be found in this inner compartment, together with certain letters and papers stolen from the houses of members, and numerous objects bearing authentic fingerprints. I believe him to be telling the truth. He offers the combination of the safe in exchange for a quick death. I think the offer should be accepted. What is your opinion, ladies and gentlemen?”
-“The combination is known already,” said Number Twenty-two.
-“Imbecile! This man has told us, and has proved to me, that he is Lord Peter Wimsey. Do you think he will have forgotten to alter the combination? And then there is the secret of the inner door. If he disappears tonight and the police enter his house﻿—”
-“I say,” said a woman’s rich voice, “that the promise should be given and the information used﻿—and quickly. Time is getting short.”
-A murmur of agreement went round the table.
-“You hear,” said the President, addressing Wimsey. “The Society offers you the privilege of a quick death in return for the combination of the safe and the secret of the inner door.”
-“I have your word for it?”
-“You have.”
-“Thank you. And my mother and sister?”
-“If you in your turn will give us your word﻿—you are a man of honour﻿—that these women know nothing that could harm us, they shall be spared.”
-“Thank you, sir. You may rest assured, upon my honour, that they know nothing. I should not think of burdening any woman with such dangerous secrets﻿—particularly those who are dear to me.”
-“Very well. It is agreed﻿—yes?”
-The murmur of assent was given, though with less readiness than before.
-“Then I am willing to give you the information you want. The word of the combination is **Unreliability**.”
-“And the inner door?”
-“In anticipation of the visit of the police, the inner door﻿—which might have presented difficulties﻿—is open.”
-“Good! You understand that if the police interfere with our messenger﻿—”
-“That would not help me, would it?”
-“It is a risk,” said the President thoughtfully, “but a risk which I think we must take. Carry the prisoner down to the cellar. He can amuse himself by contemplating apparatus Number 5. In the meantime, Numbers Twelve and Forty-six﻿—”
-“No, no!”
-A sullen mutter of dissent arose and swelled threateningly.
-“No,” said a tall man with a voice like treacle. “No﻿—why should any members be put in possession of this evidence?
-
-===Chinese===
-
-“囚徒告知我，载有姓名住址的册子就在那内隔间里，同放一起的还有从会员宅邸窃得的若干信件文书，以及大量留有真实指纹的物件。我相信他说的是实话。他提出以保险柜密码换取速死。我认为此议可取。诸位意下如何？”
-“密码早已到手，”二十二号说。
-“蠢材！此人已向我们言明，并向我证实，他便是彼得·温西勋爵。你们以为他会忘了改密码？何况还有内层门的秘密。他今晚若是失踪，警察进了他的宅子——”
-“我说，”一个女子浑圆的嗓音道，“许诺便许诺，情报到手要用——还得快。时间不多了。”
-一圈低声的附和绕桌而行。
-“你听见了，”会长对温西说。“会社许你速死之特权，以换取保险柜密码与内层门的秘密。”
-“你一言为定？”
-“一言为定。”
-“多谢。那我母亲和妹妹呢？”
-“倘若你反过来向我们担保——你是讲荣誉的人——这两位女士毫不知情、无损于我们会社，则饒她们不死。”
-“多谢，先生。以我的荣誉起誓，尽管放心：她们一无所知。这样危险的秘密，我绝不会加在任何一个女人身上——尤其是我亲爱的人身上。”
-“很好。就此说定——同意？”
-低低的赞同声起了，虽不如方才爽快。
-“那么，我乐意奉告。密码的字眼是：不可靠（Unreliability）。”
-“内层门呢？”
-“料到警察要来，内层门——原本或有些许麻烦——是开着的。”
-“好！你明白，警察若是坏了我们信使的事——”
-“那也救不了我，对吧？”
-“这是一重风险，”会长沉吟道，“但我想必须一赌。把囚徒押到地窖去。他可以对着五号器械，慢慢消遣。与此同时，十二号、四十六号——”
-“不，不行！”
-一片阴沉的反对声起了，越涨越凶。
-“不，”一个嗓音甜腻的高个子男人说。“不行——凭什么让个别会员独吞这份证据？今晚我们已经抓出一个内奸，外加不止一个蠢货。我们凭什么担保十二号和四十六号就不是蠢货和内奸？”
-那两人凶狠地转向说话人，一个尖利激动的姑娘嗓音劈进争论。
-
-===Original===
-
-We have found one traitor among us tonight and more than one fool. How are we to know that Numbers Twelve and Forty-six are not fools and traitors also?”
-The two men turned savagely upon the speaker, but a girl’s voice struck into the discussion, high and agitated.
-“Hear, hear! That’s right, I say. How about us? We ain’t going to have our names read by somebody we don’t know nothing about. I’ve had enough of this. They might sell the ’ole lot of us to the narks.”
-“I agree,” said another member. “Nobody ought to be trusted, nobody at all.”
-The President shrugged his shoulders.
-“Then what, ladies and gentlemen, do you suggest?”
-There was a pause. Then the same girl shrilled out again:
-“I say Mr. President oughter go himself. He’s the only one as knows all the names. It won’t be no cop to him. Why should we take all the risk and trouble and him sit at home and collar the money? Let him go himself, that’s what I say.”
-A long rustle of approbation went round the table.
-“I second that motion,” said a stout man who wore a bunch of gold seals at his fob. Wimsey smiled as he looked at the seals; it was that trifling vanity which had led him directly to the name and address of the stout man, and he felt a certain affection for the trinkets on that account.
-The President looked round.
-“It is the wish of the meeting, then, that I should go?” he said, in an ominous voice.
-Forty-five hands were raised in approbation. Only the woman known as Number Two remained motionless and silent, her strong white hands clenched on the arm of the chair.
-The President rolled his eyes slowly round the threatening ring till they rested upon her.
-“Am I to take it that this vote is unanimous?” he enquired.
-The woman raised her head.
-“Don’t go,” she gasped faintly.
-“You hear,” said the President, in a faintly derisive tone, “This lady says, don’t go.”
-“I submit that what Number Two says is neither here nor there,” said the man with the treacly voice. “Our own ladies might not like us to be going, if they were in madam’s privileged position.” His voice was an insult.
-“Hear, hear!” cried another man. “This is a democratic society, this is. We don’t want no privileged classes.”
-“Very well,” said the President. “You hear, Number Two. The feeling of the meeting is against you. Have you any reasons to put forward in favour of your opinion?”
-“A hundred.
-
-===Chinese===
-
-“对，对！说得对。那我们算什么？我们才不要让什么来路不明的人念我们的名字。这摊子事我受够了。他们没准儿会把咱们这一大票人全卖给条子。”
-“我同意，”另一名会员说。“谁也不能信，谁都不能。”
-会长耸耸肩。
-“那么，女士们，先生们，你们有何高见？”
-一阵冷场。随后还是那姑娘尖声叫起来：
-“我说，该会长自己去。全会的名字只有他一人门儿清。落到他手里也不算白便宜外人。凭什么风险辛苦咱们全担，他倒坐在家里搂钱？要我说，就让他自己去。”
-一圈长长的赞同声绕桌而行。
-“我附议，”一个胖子说，表链上挂着一串金印章。温西望着那串印章微微一笑——正是这件小小的虚荣，让他顺藤摸瓜直接查到了胖子的姓名住址；为此他对那串小玩意儿生出几分好感。
-会长环视一周。
-“那么，这是大会的意愿，要我去？”他说，声音不祥。
-四十五只手举起来赞成。唯有那位二号，纹丝不动，一言不发，一双有力的白手紧扣着椅臂。
-会长缓缓转动眼珠，扫过那圈虎视眈眈的人，最后落在她身上。
-“我是否可以认为，这项表决是一致的？”他问。
-女子抬起头。
-“别去，”她气若游丝地说。
-“诸位听见了，”会长用一丝讥讽的口吻说，“这位女士说，别去。”
-“我提议，二号的意见无关痛痒，”甜嗓子男人说。“换了咱们自家的太太，坐在夫人的位份上，也未必乐意咱们去。”这话本身就是一记侮辱。
-“对，对！”另一条汉子喊。“咱们这是民主团体。不要什么特权阶级。”
-“很好，”会长说。“你听见了，二号。大会的意见同你相左。你可有什么理由，为你的主张辩护？”
-“一百条。”
-
-===Original===
-
-The President is the head and soul of our Society. If anything should happen to him﻿—where should we be? You”﻿—she swept the company magnificently with her eyes﻿—“you have all blundered. We have your carelessness to thank for all this. Do you think we should be safe for five minutes if the President were not here to repair your follies?”
-“Something in that,” said a man who had not hitherto spoken.
-“Pardon my suggesting,” said Wimsey maliciously, “that, as the lady appears to be in a position peculiarly favourable for the reception of the President’s confidences, the contents of my modest volume will probably be no news to her. Why should not Number Two go herself?”
-“Because I say she must not,” said the President sternly, checking the quick reply that rose to his companion’s lips. “If it is the will of the meeting, I will go. Give me the key of the house.”
-One of the men extracted it from Wimsey’s jacket-pocket and handed it over.
-“Is the house watched?” he demanded of Wimsey.
-“No.”
-“That is the truth?”
-“It is the truth.”
-The President turned at the door.
-“If I have not returned in two hours’ time,” he said, “act for the best to save yourselves, and do what you like with the prisoner. Number Two will give orders in my absence.”
-He left the room. Number Two rose from her seat with a gesture of command.
-“Ladies and gentlemen. Supper is now considered over. Start the dancing again.”
----
-Down in the cellar the time passed slowly, in the contemplation of apparatus Number 5. The miserable Jukes, alternately wailing and raving, at length shrieked himself into exhaustion. The four members guarding the prisoners whispered together from time to time.
-“An hour and a half since the President left,” said one.
-Wimsey glanced up. Then he returned to his examination of the room. There were many curious things in it, which he wanted to memorise.
-Presently the trapdoor was flung open. “Bring him up!” cried a voice. Wimsey rose immediately, and his face was rather pale.
-The members of the gang were again seated round the table. Number Two occupied the President’s chair, and her eyes fastened on Wimsey’s face with a tigerish fury, but when she spoke it was with a self-control which roused his admiration.
-“The President has been two hours gone,” she said. “What has happened to him? Traitor twice over﻿—what has happened to him?”
-“How should I know?” said Wimsey.
-
-===Chinese===
-
-“第一：会长是我们会社的首脑与灵魂。他若出了事——我们将何以自处？你们”——她的目光威仪堂堂地扫过全场——“你们全都失了手。眼前这一切，全拜你们的大意所赐。若不是会长在此替你们收拾蠢行，你们以为还能安坐五分钟么？”
-“有几分道理，”一个此前未开过口的男人说。
-“恕我多嘴，”温西促狭地说，“这位女士既然坐享会长的枕边机密，我那本拙录的内容，于她多半算不得新闻。何不请二号亲自走一趟？”
-“因为我说她不许去，”会长厉声道，堵住同伴冲到嘴边的反驳。“既是大会的意思，我去。把宅门的钥匙给我。”
-一名汉子从温西上衣口袋里搜出钥匙，呈了上去。
-“那宅子有人盯么？”他质问温西。
-“没有。”
-“是实话？”
-“是实话。”
-会长在门口回身。
-“两小时后我若未归，”他说，“你们各自逃命，囚徒随意处置。我不在时，由二号发号施令。”
-他离开大厅。二号从座上起身，一个手势便镇住了全场。
-“女士们，先生们。夜宵到此为止。舞会继续。”
----
-地窖里，时间在对五号器械的观摩中缓缓流逝。可怜的朱克斯一阵哀嚎一阵狂言，终于喊得脱了力。看守囚徒的四名会员不时交头接耳。
-“会长走了一个半钟头了，”一个说。
-温西抬眼看看，又低头继续查勘这间屋子。屋里许多古怪东西，他都要一一记牢。
-不多时活板门猛然掠开。“带他上来！”一个声音喊。温西立刻起身，脸色颇有几分苍白。
-匪徒们重新围桌而坐。二号占了会长的座位，一双眼睛虎狼似的钉在温西脸上；可她一开口，那份自制力倒叫他心折。
-“会长走了两个钟头了，”她说。“他出了什么事？两次叛卖的内奸——他出了什么事？”
-“我怎么知道？”温西说。
-
-===Original===
-
-“Perhaps he has looked after Number One and gone while the going was good!”
-She sprang up with a little cry of rage, and came close to him.
-“Beast! liar!” she said, and struck him on the mouth. “You know he would never do that. He is faithful to his friends. What have you done with him? Speak﻿—or I will make you speak. You two, there﻿—bring the irons. He *shall* speak!”
-“I can only form a guess, Madame,” replied Wimsey, “and I shall not guess any the better for being stimulated with hot irons, like Pantaloon at the circus. Calm yourself, and I will tell you what I think. I think﻿—indeed, I greatly fear﻿—that Monsieur le President in his hurry to examine the interesting exhibits in my safe may, quite inadvertently, no doubt, have let the door of the inner compartment close behind him. In which case﻿—”
-He raised his eyebrows, his shoulders being too sore for shrugging, and gazed at her with a limpid and innocent regret.
-“What do you mean?”
-Wimsey glanced round the circle.
-“I think,” he said, “I had better begin from the beginning by explaining to you the mechanism of my safe. It is rather a nice safe,” he added plaintively. “I invented the idea myself﻿—not the principle of its working, of course; that is a matter for scientists﻿—but just the idea of the thing.
-“The combination I gave you is perfectly correct as far as it goes. It is a three-alphabet thirteen-letter lock by Bunn & Fishett﻿—a very good one of its kind. It opens the outer door, leading into the ordinary strongroom, where I keep my cash and my Froth Blower’s cufflinks and all that. But there is an inner compartment with two doors, which open in a quite different manner. The outermost of these two inner doors is merely a thin steel skin, painted to look like the back of the safe and fitting closely, so as not to betray any join. It lies in the same plane as the wall of the room, you understand, so that if you were to measure the outside and the inside of the safe you would discover no discrepancy. It opens outwards with an ordinary key, and, as I truly assured the President, it was left open when I quitted my flat.”
-“Do you think,” said the woman sneeringly, “that the President is so simple as to be caught in a so obvious trap? He will have wedged open that inner door undoubtedly.”
-“Undoubtedly, madame.
-
-===Chinese===
-
-“说不定他只顾自己一号、见好就收了！”
-她一声怒叱跳起来，逼近他。
-“畜生！骗子！”她说，一掌掴在他嘴上。“你知道他绝不会那样。他对朋友忠心。你把他怎么了？说——不然我叫你说。你们两个——拿烙铁来。他必须说！”
-“我只能猜一猜，夫人，”温西答道，“而拿烧红的烙铁伺候，好比马戏班伺候潘塔洛内，只会叫人猜得更糟。且请息怒，我把想法告诉您。我想——不，我深恐——会长先生急着验看我保险柜里那些有趣的展品时，难免——想必全然无心——让内隔间的门在他身后关上了。若是那样——”
-他扬了扬眉毛——肩膀疼得耸不动了——用一汪清澈无辜的遗憾望着她。
-“你什么意思？”
-温西扫视一圈。
-“我看，”他说，“最好还是从头讲起，先给诸位讲讲我这保险柜的构造。这柜子相当精巧，”他委屈地补了一句。“点子是我想出来的——工作原理当然不归我，那归科学家——只是这玩意的点子。
-“我给的密码，就其而言分毫不差。那是邦恩-菲谢特厂的三转盘十三字头锁——同类中的上品。它开的是外门，通向寻常的保险库，我的现款、吹泡客的袖扣之类都在那儿。可里面还有个带两道门的内隔间，开法截然不同。两道内门中靠外的一道，只是一层薄钢皮，漆成柜背的模样，严丝合缝，不露接缝。它同房间的墙面在同一平面上，明白么——你从柜外量到柜里，量不出半寸差池。它用一把寻常钥匙向外开，而且，我向会长担保的句句属实：我离开寓所时，它是敞着的。”
-“你以为，”女子讥诮道，“会长那样的人物，会栽在这么明显的圈套里？他必定拿东西楔住了那道内门。”
-“必定如此，夫人。
-
-===Original===
-
-But the sole purpose of that outer inner door, if I may so express myself, is to appear to be the only inner door. But hidden behind the hinge of that door is another door, a sliding panel, set so closely in the thickness of the wall that you would hardly see it unless you knew it was there. This door was also left open. Our revered Number One had nothing to do but to walk straight through into the inner compartment of the safe, which, by the way, is built into the chimney of the old basement kitchen, which runs up the house at that point. I hope I make myself clear?”
-“Yes, yes﻿—get on. Make your story short.”
-Wimsey bowed, and, speaking with even greater deliberation than ever, resumed:
-“Now, this interesting list of the Society’s activities which I have had the honour of compiling, is written in a very large book﻿—bigger, even, than Monsieur le President’s ledger which he uses downstairs. (I trust, by the way, madame, that you have borne in mind the necessity of putting that ledger in a safe place. Apart from the risk of investigation by some officious policeman, it would be inadvisable that any junior member of the Society should get hold of it. The feeling of the meeting would, I fancy be opposed to such an occurrence.)”
-“It is secure,” she answered hastily. “*Mon dieu!* get on with your story.”
-“Thank you﻿—you have relieved my mind. Very good. This big book lies on a steel shelf at the back of the inner compartment. Just a moment. I have not described this inner compartment to you. It is six feet high, three feet wide, and three feet deep. One can stand up in it quite comfortably, unless one is very tall. It suits me nicely﻿—as you may see, I am not more than five feet eight and a half. The President has the advantage of me in height; he might be a little cramped, but there would be room for him to squat if he grew tired of standing. By the way, don’t know if you know it, but you have tied me up rather tightly.”
-“I would have you tied till your bones were locked together. Beat him, you! He is trying to gain time.”
-“If you beat me,” said Wimsey, “I’m damned if I’ll speak at all. Control yourself, madame; it does not do to move hastily when your king is in check.”
-“Get on!” she cried again, stamping with rage.
-“Where was I? Ah! the inner compartment. As I say, it is a little snug﻿—the more so that it is not ventilated in any way.
-
-===Chinese===
-
-可那道“外内门”——恕我生造——唯一的用处，就是冒充唯一的内门。而它铰链背后，还藏着另一道门，一扇滑板，嵌进墙体厚处，嵌得那样密，不识货的根本看不见。这道门，我同样留着没关。我们敬爱的一号只需径直穿行，便进了我保险柜的内隔间——顺带一说，那隔间砌在地下室旧厨房的烟道里，烟道顺那一点直贯全宅。我讲清楚了么？”
-“清楚，清楚——往下讲。长话短说。”
-温西一躬，用比先前更从容的语速续道：
-“现在，我有幸编纂的这本会社活动名录，写在一本很大的册子上——比会长先生楼下用的那本账簿还要大。（顺便一句，夫人，想必您没有忘记，那本账簿务必收进稳妥地方。拋开好事警察查抄的风险不谈，落到会社任何下级会员手里，也属不妥。此事若发生，我想大会的舆论是不会答应的。）”
-“收好了，”她急忙答道。“我的上帝！快讲你的故事。”
-“谢谢——您让我宽了心。很好。这本大册子搁在内隔间深处的一块钢架上。且慢。我还没向诸位描述这个内隔间。它高六英尺，宽三英尺，深三英尺。人站在里面相当宽绰，除非个子很高。我进去正合适——诸位看得见，我不过五英尺八英寸半。会长在身高上占我便宜；他也许得稍稍委屈些，站累了也蹲得下。顺带说一句，不知诸位知不知道，你们把我捆得实在太紧了。”
-“我恨不得把你捆到骨头锁死。打他，你们！他在拖时间。”
-“你们要是打我，”温西说，“我就一个字也不说了，说到做到。自制些，夫人；王被将着军的时候，切忌走急棋。”
-“接着讲！”她又跺脚喝道。
-“讲到哪儿了？啊！内隔间。我说过，它有点逼仄——更糟的是，它没有任何通风。
-
-===Original===
-
-Did I mention that the book lay on a steel shelf?”
-“You did.”
-“Yes. The steel shelf is balanced on a very delicate concealed spring. When the weight of the book﻿—a heavy one, as I said﻿—is lifted, the shelf rises almost imperceptibly. In rising it makes an electrical contact. Imagine to yourself, madame; our revered President steps in﻿—propping the false door open behind him﻿—he sees the book﻿—quickly he snatches it up. To make sure that it is the right one, he opens it﻿—he studies the pages. He looks about for the other objects I have mentioned, which bear the marks of fingerprints. And silently, but very, very quickly﻿—you can imagine it, can you not?﻿—the secret panel, released by the rising of the shelf, leaps across like a panther behind him. Rather a trite simile, but apt, don’t you think?”
-“My God! oh, my God!” Her hand went up as though to tear the choking mask from her face. “You﻿—you devil﻿—devil! What is the word that opens the inner door? Quick! I will have it torn out of you﻿—the word!”
-“It is not a hard word to remember, madame﻿—though it has been forgotten before now. Do you recollect, when you were a child, being told the tale of ‘Ali Baba and the Forty Thieves’? When I had that door made, my mind reverted, with rather a pretty touch of sentimentality, in my opinion, to the happy hours of my childhood. The words that open the door are﻿—‘Open Sesame.’ ”
-“Ah! How long can a man live in this devil’s trap of yours?”
-“Oh,” said Wimsey cheerfully, “I should think he might hold out a few hours if he kept cool and didn’t use up the available oxygen by shouting and hammering. If we went there at once, I dare say we should find him fairly all right.”
-“I shall go myself. Take this man and﻿—do your worst with him. Don’t finish him till I come back. I want to see him die!”
-“A moment,” said Wimsey, unmoved by this amiable wish. “I think you had better take me with you.”
-“Why﻿—why?”
-“Because, you see, I’m the only person who can open the door.”
-“But you have given me the word. Was that a lie?”
-“No﻿—the word’s all right. But, you see, it’s one of these new-style electric doors. In fact, it’s really the very latest thing in doors. I’m rather proud of it. It opens to the words ‘Open Sesame’ all right﻿—*but to my voice only*.”
-“Your voice? I will choke your voice with my own hands. What do you mean﻿—your voice only?”
-“Just what I say.
-
-===Chinese===
-
-我提没提过，册子搁在钢架上？”
-“提过。”
-“是。那钢架，架在一具极精密的暗簧上。册子的分量——我说过，是本重的——一被拿起，钢架便几乎无形无迹地翘起。翘起时接通了一处电路。夫人，请您想象：我们敬爱的会长跨进门来——用东西撑住身后的假门——他看见了册子——一把抓起。为验明正身，他翻开——细读。他又四下寻找我提过的其余物件，那些带指纹的东西。而悄无声息地、却极其极其迅速地——您想象得出，不是么？——那扇暗板，被翘起的钢架释放，豹子一般从他身后扑合过来。比喻俗了点，但贴切，您说呢？”
-“我的上帝！哦，我的上帝！”她抬手像要扯下闷死人的面具。“你——你这魔鬼——魔鬼！开那内门的咒语是什么？快说！我要把它从你嘴里抠出来——咒语！”
-“那不是个难记的词，夫人——尽管从前也有人忘过。您可还记得，小时候听人讲过《阿里巴巴与四十大盗》？我定做那道门的时候，心头——依我看，带着一抹相当雅致的怀旧——回到了童年的快乐时光。开门的咒语是——‘芝麻开门。’”
-“啊！在你这魔鬼机关里，人能活多久？”
-“哦，”温西轻快地说，“依我看，他若沉得住气，不靠喊叫捶打耗光现成的氧气，撑上几个钟头不成问题。咱们这就赶去的话，我敢说还能见他囫囵个儿。”
-“我亲自去。把这人带下去——随你们怎么收拾。我回来之前不许弄死他。我要亲眼看他死！”
-“稍等，”温西对这份美意无动于衷。“我看，您最好带我同去。”
-“为什么——为什么？”
-“因为，您瞧，天下能开那道门的，只我一人。”
-“可咒语你已给了我。那是谎话？”
-“不——咒语没错。可是您瞧，这是新式电动门。说实在的，是门中最新的一款。我颇引以为傲。‘芝麻开门’这四个字它确实认——但只认我的嗓音。”
-“你的嗓音？我这就亲手掐了你的嗓音。你什么意思——只认你的嗓音？”
-“就是我说的话。
-
-===Original===
-
-Don’t clutch my throat like that, or you may alter my voice so that the door won’t recognise it. That’s better. It’s apt to be rather pernickety about voices. It got stuck up for a week once, when I had a cold and could only implore it in a hoarse whisper. Even in the ordinary way, I sometimes have to try several times before I hit on the exact right intonation.”
-She turned and appealed to a short, thickset man standing beside her.
-“Is this true? Is it possible?”
-“Perfectly, ma’am, I’m afraid,” said the man civilly. From his voice Wimsey took him to be a superior workman of some kind﻿—probably an engineer.
-“Is it an electrical device? Do you understand it?”
-“Yes, ma’am. It will have a microphone arrangement somewhere, which converts the sound into a series of vibrations controlling an electric needle. When the needle has traced the correct pattern, the circuit is completed and the door opens. The same thing can be done by light vibrations equally easily.”
-“Couldn’t you open it with tools?”
-“In time, yes, ma’am. But only by smashing the mechanism, which is probably well protected.”
-“You may take that for granted,” interjected Wimsey reassuringly.
-She put her hands to her head.
-“I’m afraid we’re done in,” said the engineer, with a kind of respect in his tone for a good job of work.
-“No﻿—wait! Somebody must know﻿—the workmen who made this thing?”
-“In Germany,” said Wimsey briefly.
-“Or﻿—yes, yes, I have it﻿—a gramophone. This﻿—this﻿—*he*﻿—shall be made to say the word for us. Quick﻿—how can it be done?”
-“Not possible, ma’am. Where should we get the apparatus at half-past three on a Sunday morning? The poor gentleman would be dead long before﻿—”
-There was a silence, during which the sounds of the awakening day came through the shuttered windows. A motor-horn sounded distantly.
-“I give in,” she said. “We must let him go. Take the ropes off him. You will free him, won’t you?” she went on, turning piteously to Wimsey. “Devil as you are, you are not such a devil as that! You will go straight back and save him!”
-“Let him go, nothing!” broke in one of the men. “He doesn’t go to preach to the police, my lady, don’t you think it. The President’s done in, that’s all, and we’d all better make tracks while we can. It’s all up, boys. Chuck this fellow down the cellar and fasten him in, so he can’t make a row and wake the place up. I’m going to destroy the ledgers.
-
-===Chinese===
-
-别这样掐我喉咙，不然我的嗓音变了样，门就认不出了。这就对了。它挑嗓音挑得很刁。有一回我感冒，只能用沙哑的气声央告它，它整整一个星期不理不睬。平日里，我也常常要试好几遍，才摸准那个不多不少的声调。”
-她转身求证于身旁一个矮壮汉子。
-“这是真的？可能有这种事？”
-“恐怕千真万确，夫人，”那人客客气气地说。听嗓音，温西断定他是位上等工匠——多半是个工程师。
-“是电气装置？你说得清原理么？”
-“说得清，夫人。它里面某处装有一套麦克风机件，把声音化作一连串振动，牵动一根电针。电针描出正确的纹样，电路便通了，门就开。同样的道理，用光的振动也一样办得到。”
-“用工具砸不开么？”
-“假以时日，能，夫人。但只能砸毁机件——机件多半防护得很严实。”
-“这一点尽管放心，”温西宽慰地插了一句。
-她双手抱住头。
-“我看咱们栽了，”工程师说，语气里对这件漂亮的活计竟带着几分敬意。
-“不——等等！总有人知道——造这东西的工人？”
-“在德国。”温西言简意赅。
-“要不——对，对，有了——留声机。让这——这——让他——替我们把咒语灌进去。快——怎么弄？”
-“办不到，夫人。星期天凌晨三点半，上哪儿找设备去？可怜的先生早就——”
-一阵沉默。苏醒的白昼之声，穿过百叶窗渗进来。远处响起一声车喇叭。
-“我服了，”她说。“只能放了他。给他松绑。”她转向温西，凄惶地说。“你虽是魔鬼，总不至于恶到这一步！你会径直回去救他的，对不对？”
-“放他，放不得！”一条汉子插进来。“夫人，别做梦了，他出去还能不去给警察布道？会长完了，就这么回事，咱们趁早各奔前程。弟兄们，全完了。把这家伙扔地窖里锁好，省得他嚷嚷惊动四邻。我去毁账簿。
-
-===Original===
-
-You can see it done if you don’t trust me. And you, Thirty, you know where the switch is. Give us a quarter of an hour to clear, and then you can blow the place to glory.”
-“No! You can’t go﻿—you can’t leave him to die﻿—your President﻿—your leader﻿—my﻿—I won’t let it happen. Set this devil free. Help me, one of you, with the ropes﻿—”
-“None of that, now,” said the man who had spoken before. He caught her by the wrists, and she twisted, shrieking, in his arms, biting and struggling to get free.
-“Think, think,” said the man with the treacly voice. “It’s getting on to morning. It’ll be light in an hour or two. The police may be here any minute.”
-“The police!” She seemed to control herself by a violent effort. “Yes, yes, you are right. We must not imperil the safety of all for the sake of one man. *He* himself would not wish it. That is so. We will put this carrion in the cellar where it cannot harm us, and depart, every one to his own place, while there is time.”
-“And the other prisoner?”
-“He? Poor fool﻿—he can do no harm. He knows nothing. Let him go,” she answered contemptuously.
-In a few minutes’ time Wimsey found himself bundled unceremoniously into the depths of the cellar. He was a little puzzled. That they should refuse to let him go, even at the price of Number One’s life, he could understand. He had taken the risk with his eyes open. But that they should leave him as a witness against them seemed incredible.
-The men who had taken him down strapped his ankles together and departed, switching the lights out as they went.
-“Hi! Kamerad!” said Wimsey. “It’s a bit lonely sitting here. You might leave the light on.”
-“It’s all right, my friend,” was the reply. “You will not be in the dark long. They have set the time-fuse.”
-The other man laughed with rich enjoyment, and they went out together. So that was it. He was to be blown up with the house. In that case the President would certainly be dead before he was extricated. This worried Wimsey: he would rather have been able to bring the big crook to justice. After all, Scotland Yard had been waiting six years to break up this gang.
-He waited, straining his ears. It seemed to him that he heard footsteps over his head. The gang had all crept out by this time.﻿ ﻿…
-There was certainly a creak. The trapdoor had opened; he felt, rather than heard, somebody creeping into the cellar.
-“Hush!” said a voice in his ear.
-
-===Chinese===
-
-信不过我，可以看着烧。还有你，三十号，你知道开关在哪儿。放我们一刻钟跑路，然后送这地方上西天。”
-“不！你们不能走——不能丢下他死——你们的会长——你们的头儿——我的——我不许这样。放了这魔鬼。来个人，帮我解绳子——”
-“少来这套，”先前说话那汉子说。他攥住她的双腕，她在他怀里尖叫着挣扎，又咬又踢，只想脱身。
-“想想，想想，”甜嗓子男人说。“快天亮了。一两个钟头后就放亮。警察随时会到。”
-“警察！”她似乎狠狠一番自制，才定住神。“是，是，你们说得对。不能为一个人，置全体于险地。他自己也不愿如此。就这样吧。把这腐肉扔进地窖，叫他害不了我们，然后各自趁早散去。”
-“那另一个囚徒呢？”
-“他？可怜的蠢货——他成不了事。他什么都不知道。放了吧。”她轻蔑地答。
-几分钟内，温西便被不由分说地塞进了地窖深处。他有点纳闷。他们不肯放他，哪怕拿一号的命来换——这他明白。这险他是睁着眼冒的。可他们竟肯把他留作指证自己的证人，这就匪夷所思了。
-押他下来的汉子绑住他的脚踝，出门时顺手关了灯。
-“喂！伙计！”温西喊。“一个人坐着怪冷清的。留盏灯行行好。”
-“放心，我的朋友，”回答来了。“你黑不了多久。定时引信已经点上了。”
-另一条汉子开怀大笑，两人一道出去。原来如此。他要同这宅子一起上天。这样一来，会长在被弄出来之前必定死透了。这让温西很懊恼：他本更想把这条巨鳄绳之以法。毕竟，苏格兰场等了六年，就为端掉这一伙。
-他等着，竖起耳朵。头顶上似乎有脚步。匪徒们此刻该都溜光了。……
-确有一声吱呀。活板门开了；与其说听见，不如说感觉到，有人爬进了地窖。
-“嘘！”耳边一个声音说。
-
-===Original===
-
-Soft hands passed over his face, and went fumbling about his body. There came the cold touch of steel on his wrists. The ropes slackened and dropped off. A key clicked in the handcuffs. The strap about his ankles was unbuckled.
-“Quick! quick! they have set the time-switch. The house is mined. Follow me as fast as you can. I stole back﻿—I said I had left my jewellery. It was true. I left it on purpose. *He* must be saved﻿—only you can do it. Make haste.”
-Wimsey, staggering with pain, as the blood rushed back into his bound and numbed arms, crawled after her into the room above. A moment, and she had flung back the shutters and thrown the window open.
-“Now go! Release him! You promise?”
-“I promise. And I warn you, madame, that this house is surrounded. When my safe-door closed it gave a signal which sent my servant to Scotland Yard. Your friends are all taken﻿—”
-“Ah! But you go﻿—never mind me﻿—quick! The time is almost up.”
-“Come away from this!”
-He caught her by the arm, and they went running and stumbling across the little garden. An electric torch shone suddenly in the bushes.
-“That you, Parker?” cried Wimsey. “Get your fellows away. Quick! the house is going up in a minute.”
-The garden seemed suddenly full of shouting, hurrying men. Wimsey, floundering in the darkness, was brought up violently against the wall. He made a leap at the coping, caught it, and hoisted himself up. His hands groped for the woman; he swung her up beside him. They jumped; everyone was jumping; the woman caught her foot and fell with a gasping cry. Wimsey tried to stop himself, tripped over a stone, and came down headlong. Then, with a flash and a roar, the night went up in fire.
----
-Wimsey picked himself painfully out from among the debris of the garden wall. A faint moaning near him proclaimed that his companion was still alive. A lantern was turned suddenly upon them.
-“Here you are!” said a cheerful voice. “Are you all right, old thing? Good lord! what a hairy monster!”
-“All right,” said Wimsey. “Only a bit winded. Is the lady safe? H’m﻿—arm broken, apparently﻿—otherwise sound. What’s happened?”
-“About half a dozen of ’em got blown up; the rest we’ve bagged.” Wimsey became aware of a circle of dark forms in the wintry dawn. “Good Lord, what a day! What a comeback for a public character! You old stinker﻿—to let us go on for two years thinking you were dead!
-
-===Chinese===
-
-一双柔软的手抚过他的脸，又在他周身摸索。腕上一凉，是钢。绳索松开，褪落。钥匙在手铐里咔哒一响。脚踝上的皮带解了。
-“快！快！他们装了定时开关。宅子埋了炸药。跟上我，越快越好。我溜回来的——我说落了首饰。是真话。我故意留下的。必须救他——只有你办得到。快。”
-血液涌回捆麻了的双臂，疼得温西踉踉跄跄，跟着她爬进楼上房间。一转眼，她已推开百叶、敞开窗户。
-“去吧！放他出来！你答应？”
-“答应。同时奉劝一句，夫人，这宅子已被包围。我的柜门一关，便发出信号，我的仆人即刻去了苏格兰场。你的朋友们都落网了——”
-“啊！可你得走——别管我——快！时间快到了。”
-“离这儿远点！”
-他拽住她的手臂，两人连跑带绊地穿过小花园。一柄电筒在灌木丛里骤然亮起。
-“是你么，帕克？”温西喊。“带你的人撤。快！房子马上就上天。”
-花园里霎时挤满了叫喊奔跑的人。温西在黑暗中跌跌撞撞，一头撞上院墙。他跃起攀住墙头，撑起身子，双手摸索那女子，把她拽上墙并肩。两人跳下；人人都在跳；女子绊了脚，一声抽气般的惊叫跌倒。温西想收步，让石头绊了个正着，一头栽倒。随后，一道闪光一声巨响，黑夜在烈火中升腾。
----
-温西从花园断墙的瓦砾里疼得龇牙咧嘴地爬起来。身旁微弱的呻吟表明同伴还活着。一盏提灯蓦地照向他们。
-“可找着你们了！”一个欢快的声音说。“没事吧，老伙计？好家伙！好一只毛怪！”
-“没事，”温西说。“就是岔了气。这位夫人没事吧？嗯——胳膊断了，看样子——旁的都囫囵。情况怎么样？”
-“炸死了约莫半打，其余全兜住了。”冬日的晨光里，温西看清了四下一圈黑影。“老天爷，多么风光的一天！公众人物这么个复出法！你这老混蛋——让我们整整两年当你死透了！
-
-===Original===
-
-I bought a bit of black for an armband. I did, really. Did anybody know, besides Bunter?”
-“Only my mother and sister. I put it in a secret trust﻿—you know, the thing you send to executors and people. We shall have an awful time with the lawyers, I’m afraid, proving I’m me. Hullo! Is that friend Sugg?”
-“Yes, my lord,” said Inspector Sugg, grinning and nearly weeping with excitement. “Damned glad to see your lordship again. Fine piece of work, your lordship. They’re all wanting to shake hands with you, sir.”
-“Oh, Lord! I wish I could get washed and shaved first. Awfully glad to see you all again, after two years’ exile in Lambeth. Been a good little show, hasn’t it?”
-“Is he safe?”
-Wimsey started at the agonised cry.
-“Good Lord!” he cried. “I forgot the gentleman in the safe. Here, fetch a car, quickly. I’ve got the great big top Moriarty of the whole bunch quietly asphyxiating at home. Here﻿—hop in, and put the lady in too. I promised we’d get back and save him﻿—though” (he finished the sentence in Parker’s ear) “there may be murder charges too, and I wouldn’t give much for his chance at the Old Bailey. Whack her up. He can’t last much longer shut up there. He’s the bloke you’ve been wanting, the man at the back of the Morrison case and the Hope-Wilmington case, and hundreds of others.”
----
-The cold morning had turned the streets grey when they drew up before the door of the house in Lambeth. Wimsey took the woman by the arm and helped her out. The mask was off now, and showed her face, haggard and desperate, and white with fear and pain.
-“Russian, eh?” whispered Parker in Wimsey’s ear.
-“Something of the sort. Damn! the front door’s blown shut, and the blighter’s got the key with him in the safe. Hop through the window, will you?”
-Parker bundled obligingly in, and in a few seconds threw open the door to them. The house seemed very still. Wimsey led the way to the back room, where the strong room stood. The outer door and the second door stood propped open with chairs. The inner door faced them like a blank green wall.
-“Only hope he hasn’t upset the adjustment with thumping at it,” muttered Wimsey. The anxious hand on his arm clutched feverishly. He pulled himself together, forcing his tone to one of cheerful commonplace.
-“Come on, old thing,” he said, addressing himself conversationally to the door. “Show us your paces. Open Sesame, confound you.
-
-===Chinese===
-
-我还真买了一截黑纱戴袖章。真的，真买了。除了邦特，还有人知道么？”
-“只有我母亲和妹妹。我立了秘密信托——你知道，就是交给遗嘱执行人那种东西。只怕往后跟律师们有得纠缠，证明我是我。喂！那不是萨格兄么？”
-“是，爵爷，”萨格探长咧着嘴，激动得几乎落泪。“又见到爵爷，真是高兴坏了。漂亮活儿，爵爷。大伙儿都等着同您握手呢，先生。”
-“哦，老天！但愿能先洗把脸刮个胡子。兰贝斯流放两年，再见诸位，高兴得很。这出小戏唱得不赖吧？”
-“他还活着么？”
-温西被那声惨叫惊得一激灵。
-“老天爷！”他喊。“我把柜子里那位先生忘了。来人，找辆车，快。我把这窝里的总头号莫里亚雷，安安静静闷在家里呢。上车——夫人也一起。我答应了赶回去救他——不过”（后半句凑在帕克耳边说完）“杀人罪的指控怕也少不了，老贝利的官司，我不看好他的活路。快开车。他在里头撑不了多久了。他就是你们要的那号人——莫里森案、霍普-威尔明顿案，还有几百桩案子的幕后。”
----
-车停在兰贝斯宅门前时，寒冷的清晨已把街道染灰。温西搀着那女子下车。面具已摘，露出她的脸——憔悴、绝望，因恐惧和疼痛而惨白。
-“俄国人，嗯？”帕克在温西耳边低语。
-“差不多吧。见鬼！前门被风吹得锁死了，钥匙在那家伙身上，还锁在柜子里。翻窗进去，劳驾？”
-帕克痛快地翻了进去，几秒钟后替他们敞开正门。宅子里一片死寂。温西领路进了后屋，保险库立在那里。外门和第二道门用椅子撑开着。内门迎着他们，像一堵光秃秃的绿墙。
-“只盼他没把它捶得走了调，”温西咕哝。臂上那只焦灼的手滚烫地攥紧。他定了定神，把声调强拉回轻快的家常。
-“来吧，老伙计，”他对着那扇门家常地攀谈。“露一手瞧瞧。芝麻开门，你这作死的。
-
-===Original===
-
-Open Sesame!”
-The green door slid suddenly away into the wall. The woman sprang forward and caught in her arms the humped and senseless thing that rolled out from the safe. Its clothes were torn to ribbons, and its battered hands dripped blood.
-“It’s all right,” said Wimsey, “it’s all right! He’ll live﻿—to stand his trial.”
-
-===Chinese===
-
-芝麻开门！”
-绿门倏地滑进墙里。女子抢上前，一把抱住从柜中滚出的那团蜷缩不省人事的东西。它的衣裳成了碎条，血肉模糊的双手滴着血。
-“没事了，”温西说，“没事了！他会活下去的——好出庭受审。”
-
-## The Bibulous Business of a Matter of Taste / 鉴味辨伪的杯中事
-===Original===
-
-“Halte-là!﻿ ﻿… Attention!﻿ ﻿… F﻿—﻿—﻿e!”
-The young man in the grey suit pushed his way through the protesting porters and leapt nimbly for the footboard of the guard’s van as the Paris-Evreux express steamed out of the Invalides. The guard, with an eye to a tip, fielded him adroitly from among the detaining hands.
-“It is happy for monsieur that he is so agile,” he remarked. “Monsieur is in a hurry?”
-“Somewhat. Thank you. I can get through by the corridor?”
-“But certainly. The *premières* are two coaches away, beyond the luggage-van.”
-The young man rewarded his rescuer, and made his way forward, mopping his face. As he passed the piled-up luggage, something caught his eye, and he stopped to investigate. It was a suitcase, nearly new, of expensive-looking leather, labelled conspicuously:
-
-> Lord Peter Wimsey,
-
-Hôtel Saumon d’Or,
-
-Verneuil-sur-Eure
-
-and bore witness to its itinerary thus:
-
-> **London﻿–﻿Paris**
-
-(Waterloo) (Gare St. Lazare)
-
-via Southampton-Havre
-> **Paris﻿–﻿Verneuil**
-
-(Ch. de Fer de l’Ouest)
-
-===Chinese===
-
-“站住！……立正！……呃——喂！”
-灰衣青年掙开纷纷抗议的搬运夫，趁巴黎—埃夫勒快车驶出荣军院站的当口，敏捷地一跃登上押运车厢的踏板。押运员指望赏钱，灵巧地把他从那些拉扯的手里“接”了过去。
-“先生身手这么矫健，真是运气。”他说。“先生有急事？”
-“有一点。多谢。我可以走连通过道过去吗？”
-“当然可以。头等车厢在前面两节，过了行李车就是。”
-青年酬谢了恩人，一路向前挤，抹着脸上的汗。走过堆成山的行李时，一样东西攫住了他的目光，他停下来细看。那是一只手提箱，几乎全新，皮革看着昂贵，行李签扎眼地写着：
-
-> 彼得·温西勋爵（Lord Peter Wimsey），
-> 金鮭旅馆，
-> 厄尔河畔韦尔讷伊
-
-箱上的行程签则作证如下：
-
-> **伦敦—巴黎**
-> （滑铁卢站）（圣拉扎尔站）
-> 经南安普敦—勒阿弗尔
-> **巴黎—韦尔讷伊**
-> （西线铁路）
-
-===Original===
-
-The young man whistled, and sat down on a trunk to think it out.
-Somewhere there had been a leakage, and they were on his trail. Nor did they care who knew it. There were hundreds of people in London and Paris who would know the name of Wimsey, not counting the police of both countries. In addition to belonging to one of the oldest ducal families in England, Lord Peter had made himself conspicuous by his meddling with crime detection. A label like this was a gratuitous advertisement.
-But the amazing thing was that the pursuers were not troubling to hide themselves from the pursued. That argued very great confidence. That he should have got into the guard’s van was, of course, an accident, but, even so, he might have seen it on the platform, or anywhere.
-An accident? It occurred to him﻿—not for the first time, but definitely now, and without doubt﻿—that it was indeed an accident for them that he was here. The series of maddening delays that had held him up between London and the Invalides presented itself to him with an air of prearrangement. The preposterous accusation, for instance, of the woman who had accosted him in Piccadilly, and the slow process of extricating himself at Marlborough Street. It was easy to hold a man up on some trumped-up charge till an important plan had matured. Then there was the lavatory door at Waterloo, which had so ludicrously locked itself upon him. Being athletic, he had climbed over the partition, to find the attendant mysteriously absent. And, in Paris, was it by chance that he had had a deaf taxi-driver, who mistook the direction “Quai d’Orléans” for “Gare de Lyon,” and drove a mile and a half in the wrong direction before the shouts of his fare attracted his attention? They were clever, the pursuers, and circumspect. They had accurate information; they would delay him, but without taking any overt step; they knew that, if only they could keep time on their side, they needed no other ally.
-Did they know he was on the train? If not, he still kept the advantage, for they would travel in a false security, thinking him to be left, raging and helpless, in the Invalides. He decided to make a cautious reconnaissance.
-The first step was to change his grey suit for another of inconspicuous navy-blue cloth, which he had in his small black bag.
-
-===Chinese===
-
-青年吹了声口哨，在一只大衣箱上坐下，把这事想了半天。
-某处走漏了消息，他们盯上他了。而且他们不在乎叫人知道。伦敦巴黎认得温西这名字的人成百上千，还不算两国的警察。彼得勋爵既出身英国最古老的公爵门第之一，又因插手刑案侦缉而名声在外。这样一张行李签，等于白送的广告。
-可惊的是，追踪者竟不惮叫被追者看见他们。这说明他们自信极足。他上了押运车厢固然是偶然；可即便如此，月台上、随便哪儿，他都可能撞见它。
-偶然？他忽然想到——不是头一回想，此刻却是铁板钉钉、无可置疑——他出现在这里，对他们才是偶然。从伦敦到荣军院一路死死拖住他的那一连串叫人发疯的延误，此刻在他眼里透着一股预先安排的味道。比如皮卡迪利那个上前搭讪的女人横加的荒唐指控，比如马尔伯勒街法庭脱身的磨人过程。要拖住一个人，捏造个由头就行，等一桩要紧的计谋办成。还有滑铁卢站那间厕所门，竟那样荒唐地把自己锁在里面。他身手好，翻过隔板出来，却发现看门人蹊跷地不在。到了巴黎，雇上的出租车司机偏偏是聋子，把“奥尔良码头”听成“里昂车站”，朝反方向开出足足一英里半，才被乘客的喊声惊动——这也是碰巧？追踪者们精明，而且周密。他们的情报准确；他们拖住他，却不采取任何公开动作；他们知道，只要把时间拉到自己这边，别的帮手一概不需要。
-他们知道他在车上吗？若不知道，优势仍在他手里，因为他们将带着虚假的安全感旅行，只当他被丢在荣军院里干瞪眼、动弹不得。他决定谨慎地侦察一番。
-第一步，是把灰西装换成另一套不起眼的藏青呢料的，就装在他的小黑包里。
-
-===Original===
-
-This he did in the privacy of the toilet, substituting for his grey soft hat a large travelling-cap, which pulled well down over his eyes.
-There was little difficulty in locating the man he was in search of. He found him seated in the inner corner of a first-class compartment, facing the engine, so that the watcher could approach unseen from behind. On the rack was a handsome dressing-case, with the initials P. D. B. W. The young man was familiar with Wimsey’s narrow, beaky face, flat yellow hair, and insolent dropped eyelids. He smiled a little grimly.
-“He is confident,” he thought, “and has regrettably made the mistake of underrating the enemy. Good! This is where I retire into a *seconde* and keep my eyes open. The next act of this melodrama will take place, I fancy, at Dreux.”
----
-It is a rule on the Chemin de Fer de l’Ouest that all Paris-Evreux trains, whether of Grande Vitesse or what Lord Peter Wimsey preferred to call Grande Paresse, shall halt for an interminable period at Dreux. The young man (now in navy-blue) watched his quarry safely into the refreshment-room, and slipped unobtrusively out of the station. In a quarter of an hour he was back﻿—this time in a heavy motoring-coat, helmet, and goggles, at the wheel of a powerful hired Peugeot. Coming quietly on to the platform, he took up his station behind the wall of the *lampisterie*, whence he could keep an eye on the train and the buffet door. After fifteen minutes his patience was rewarded by the sight of his man again boarding the express, dressing-case in hand. The porters slammed the doors, crying: “Next stop Verneuil!” The engine panted and groaned; the long train of grey-green carriages clanked slowly away. The motorist drew a breath of satisfaction, and, hurrying past the barrier, started up the car. He knew that he had a good eighty miles an hour under his bonnet, and there is no speed-limit in France.
----
-Mon Souci, the seat of that eccentric and eremitical genius the Comte de Rueil, is situated three kilometres from Verneuil. It is a sorrowful and decayed château, desolate at the termination of its neglected avenue of pines. The mournful state of a nobility without an allegiance surrounds it. The stone nymphs droop greenly over their dry and mouldering fountains. An occasional peasant creaks with a single wagon-load of wood along the ill-forested glades.
-
-===Chinese===
-
-他在厕所的私密中换好，又把灰色软帽换成一顶大旅行帽，拉得低低的压住眼睛。
-要找他要找的那个人，没费什么难。此人坐在头等车厢最里面的角落，面朝机车，好叫观察者能从背后悄没声地接近。行李架上是一只漂亮的手提梳妆箱，烫着P. D. B. W.的花体。青年对温西那张瘦削带钩的脸、平塌塌的黄头发、倨傲耷拉的眼皮熟得很。他略带冷酷地笑了。
-“他很有信心，”他想，“可惜犯了低估敌人的错误。好！这一场戏我退到二等车厢去看。这出情节剧的下一幕，我想是在德勒上演。”
----
-西线铁路有条规矩：凡巴黎—埃夫勒的列车，不管名目是“大快车”还是彼得·温西勋爵所谓的“大慢车”，一律要在德勒停上没完没了的一长段。青年（此刻一身藏青）盯住目标安然进了车站食堂，便不动声色溜出车站。一刻钟后他回来了——这回裹一件厚重的摩托车大衣，戴着盔帽和风镜，坐在一辆马力强劲的租来的标致车方向盘后。他悄悄开上月台，在灯房的墙后占了位，从那儿看得住火车，也看得住餐厅的门。熬到第十五分钟，耐心得了报偿：那人手提梳妆箱，重新登上了快车。搬运夫摔上车门，喊着：“下一站韦尔讷伊！”机车喘息呻吟；灰绿色的长长一列车厢哐当着缓缓开走。开车的深深满意地呼出一口气，抢过栅栏，发动了汽车。他知道引擎盖下足有每小时八十英里的好力气，而法国没有限速。
----
-蒙苏西，那位性情古怪的隐居天才雷伊尔伯爵的产业，距韦尔讷伊三公里。那是一座愁惨破败的城堡，孤零零守着久已失修的松林甬道的尽头。一种没了君上的贵族的凄凉气象四下围拢着它。石雕宁芙青苔满面，垂首于干涸霉烂的喷泉之上。偶尔一个农夫，拉着一车木柴，吱吱嘎嘎碾过林木稀疏的林间道。
-
-===Original===
-
-It has the atmosphere of sunset at all hours of the day. The woodwork is dry and gaping for lack of paint. Through the jalousies one sees the prim salon, with its beautiful and faded furniture. Even the last of its ill-dressed, ill-favoured women has withered away from Mon Souci, with her inbred, exaggerated features and her long white gloves. But at the rear of the château a chimney smokes incessantly. It is the furnace of the laboratory, the only living and modern thing among the old and dying; the only place tended and loved, petted and spoiled, heir to the long solicitude which counts of a more lighthearted day had given to stable and kennel, portrait-gallery and ballroom. And below, in the cool cellar, lie row upon row the dusty bottles, each an enchanted glass coffin in which the Sleeping Beauty of the vine grows ever more ravishing in sleep.
-As the Peugeot came to a standstill in the courtyard, the driver observed with considerable surprise that he was not the count’s only visitor. An immense super-Renault, like a *merveilleuse* of the Directoire, all bonnet and no body, had been drawn so ostentatiously across the entrance as to embarrass the approach of any newcomer. Its glittering panels were embellished with a coat of arms, and the count’s elderly servant was at that moment staggering beneath the weight of two large and elaborate suitcases, bearing in silver letters that could be read a mile away the legend: “**Lord Peter Wimsey**.”
-The Peugeot driver gazed with astonishment at this display, and grinned sardonically. “Lord Peter seems rather ubiquitous in this country,” he observed to himself. Then, taking pen and paper from his bag, he busied himself with a little letter-writing. By the time that the suitcases had been carried in, and the Renault had purred its smooth way to the outbuildings, the document was complete and enclosed in an envelope addressed to the Comte de Rueil. “The hoist with his own petard touch,” said the young man, and, stepping up to the door, presented the envelope to the manservant.
-“I am the bearer of a letter of introduction to monsieur le comte,” he said. “Will you have the obligingness to present it to him? My name is Bredon﻿—Death Bredon.”
-The man bowed, and begged him to enter.
-“If monsieur will have the goodness to seat himself in the hall for a few moments.
-
-===Chinese===
-
-它终日带着一种日暮的气息。木作干裂开口，缺漆少油。透过百叶窗，看得见一丝不苟的客厅和它美丽而褪色的家具。连它最后一位衣衫寒磣、姿色平平的女主人，也带着她那张内族通婚、走了样的脸和她那双长长白手套，从蒙苏西凋零而去。唯独城堡后部，一道烟囱冒烟不歇。那是实验室的炉子，是老朽将死之物中间唯一活着的、现代的东西；唯一被照料、被疼爱、被娇惯的地方，承接着当年那些更逍遥的伯爵们倾注给马厩犬舍、画像长廊和舞厅的经年心血。而在下面清凉的地窖里，一排又一排蒙尘的酒瓶安卧，每一只都是一口着魔的玻璃棺，藤上的睡美人在其中越睡越动人。
-标致车在院子里停稳，开车人相当吃惊地发现，自己并不是伯爵唯一的客人。一辆巨大的超级雷诺，活像督政府年代的一位“风流美人”——整个儿一顶车头，没有身子——招摇地横在入口，逼得后来的车难以靠近。它锃亮的车板上镶着一枚纹章；伯爵的老仆正压着两大只精致手提箱的分量，踉踉跄跄，箱上银字母一英里外就认得出：“彼得·温西勋爵”。
-标致司机愕然望着这场面，讥诮地咧嘴一笑。“彼得勋爵在这个国家未免无处不在。”他自语道。随即他从包里取出纸笔，忙着写了封短信。待手提箱搬进屋、雷诺车呜呜地滑向厢房，信已写就，封进信皮，抬头雷伊尔伯爵。“搬起石头砸他自己的脚，这一手妙。”青年说着，踱到门前，把信交给男仆。
-“我给伯爵大人带来一封引荐信。”他说。“劳驾递呈，可否？敝姓布雷登——迪斯·布雷登（Death Bredon）。”
-男仆欠身，请他进门。
-“请先生在大厅稍坐片刻。
-
-===Original===
-
-Monsieur le comte is engaged with another gentleman, but I will lose no time in making monsieur’s arrival known.”
-The young man sat down and waited. The windows of the hall looked out upon the entrance, and it was not long before the château’s sleep was disturbed by the hooting of yet another motor-horn. A station taxicab came noisily up the avenue. The man from the first-class carriage and the luggage labelled P. D. B. W. were deposited upon the doorstep. Lord Peter Wimsey dismissed the driver and rang the bell.
-“Now,” said Mr. Bredon, “the fun is going to begin.” He effaced himself as far as possible in the shadow of a tall *armoire normande*.
-“Good evening,” said the newcomer to the manservant, in admirable French, “I am Lord Peter Wimsey. I arrive upon the invitation of Monsieur le comte de Rueil. Monsieur le comte is at liberty?”
-“Milord Peter Wimsey? Pardon, monsieur, but I do not understand. Milord de Wimsey is already arrived and is with monsieur le comte at this moment.”
-“You surprise me,” said the other, with complete imperturbability, “for certainly no one but myself has any right to that name. It seems as though some person more ingenious than honest has had the bright idea of impersonating me.”
-The servant was clearly at a loss.
-“Perhaps,” he suggested, “monsieur can show his *papiers d’identité*.”
-“Although it is somewhat unusual to produce one’s credentials on the doorstep when paying a private visit,” replied his lordship, with unaltered good humour, “I have not the slightest objection. Here is my passport, here is a *permis de sejour* granted to me in Paris, here my visiting-card, and here a quantity of correspondence addressed to me at the Hotel Meurice, Paris, at my flat in Piccadilly, London, at the Marlborough Club, London, and at my brother’s house at King’s Denver. Is that sufficiently in order?”
-The servant perused the documents carefully, appearing particularly impressed by the *permis de sejour*.
-“It appears there is some mistake,” he murmured dubiously; “if monsieur will follow me, I will acquaint monsieur le comte.”
-They disappeared through the folding doors at the back of the hall, and Bredon was left alone.
-“Quite a little boom in Richmonds today,” he observed, “each of us more unscrupulous than the last. The occasion obviously calls for a refined subtlety of method.”
-
-===Chinese===
-
-伯爵大人正与另一位先生有事，但我即刻通报先生驾到，不敢耽搁。”
-青年坐下等候。大厅的窗子正对大门，不多时，城堡的酣梦又被一声汽车喇叭攪醒。一辆车站出租车轰隆隆驶上甬道。头等车厢来的那位先生，连同P. D. B. W.的行李，卸在了台阶前。彼得·温西勋爵打发走司机，按了铃。
-“好戏要开锣了。”布雷登先生说。他把自己尽量缩进一口高大的诺曼底大柜的阴影里。
-“晚上好，”来客对男仆说，一口漂亮法语，“我是彼得·温西勋爵。应雷伊尔伯爵先生之邀而来。伯爵先生得空吗？”
-“温西勋爵？对不起，先生，我不明白。温西勋爵已经到了，这会儿正陪着伯爵先生呢。”
-“这倒奇怪，”对方全然不动声色，“那个名字，除了我，当然谁也无权使用。看来是有那么一位机灵有余、诚实不足的先生，想出了冒充我的高招。”
-仆人显然没了主意。
-“要不，”他提议，“先生可否出示身份证件？”
-“私人拜访，在门口就掏证件，虽说不合惯例，”这位勋爵答道，好脾气分毫不变，“我也毫无异议。这是我的护照，这是巴黎发给我的居留证，这是我的名片，这是一沓寄给我的信件，收信地址有巴黎默里斯旅馆、伦敦皮卡迪利我的公寓、伦敦马尔伯勒俱乐部，还有我兄弟在金斯丹佛的宅邸。够清楚了吗？”
-仆人细细验看那些证件，对居留证尤其肃然。
-“看来出了点差错。”他迟疑地咕哝道，“请先生随我来，我这就禀报伯爵大人。”
-两人从大厅后部的折叠门里消失，只剩布雷登一人。
-“今天‘里士满’们小小地走俏了一阵，”他评论道，“一个比一个无法无天。这局面，显然得拿出一点精致微妙的手腕来对付。”
-
-===Original===
-
-After what he judged to be a hectic ten minutes in the count’s library, the servant reappeared, searching for him.
-“Monsieur le comte’s compliments, and would monsieur step this way?”
-Bredon entered the room with a jaunty step. He had created for himself the mastery of this situation. The count, a thin, elderly man, his fingers deeply stained with chemicals, sat, with a perturbed expression, at his desk. In two armchairs sat the two Wimseys. Bredon noted that, while the Wimsey he had seen in the train (whom he mentally named Peter I) retained his unruffled smile, Peter II (he of the Renault) had the flushed and indignant air of an Englishman affronted. The two men were superficially alike﻿—both fair, lean, and long-nosed, with the nondescript, inelastic face which predominates in any assembly of well-bred Anglo-Saxons.
-“Mr. Bredon,” said the count, “I am charmed to have the pleasure of making your acquaintance, and regret that I must at once call upon you for a service as singular as it is important. You have presented to me a letter of introduction from your cousin, Lord Peter Wimsey. Will you now be good enough to inform me which of these gentlemen he is?”
-Bredon let his glance pass slowly from the one claimant to the other, meditating what answer would best serve his own ends. One, at any rate, of the men in this room was a formidable intellect, trained in the detection of imposture.
-“Well?” said Peter II. “Are you going to acknowledge me, Bredon?”
-Peter I extracted a cigarette from a silver case. “Your confederate does not seem very well up in his part,” he remarked, with a quiet smile at Peter II.
-“Monsieur le comte,” said Bredon, “I regret extremely that I cannot assist you in the matter. My acquaintance with my cousin, like your own, has been made and maintained entirely through correspondence on a subject of common interest. My profession,” he added, “has made me unpopular with my family.”
-There was a very slight sigh of relief somewhere. The false Wimsey﻿—whichever he was﻿—had gained a respite. Bredon smiled.
-“An excellent move, Mr. Bredon,” said Peter I, “but it will hardly explain﻿—Allow me.” He took the letter from the count’s hesitating hand.
-
-===Chinese===
-
-他估摸伯爵书房里那十分钟想必闹得热闹，仆人回来了，四下寻他。
-“伯爵大人致意，请先生移步。”
-布雷登迈着轻快得意的步子进了屋。这局面的主动权，他已亲手攥在掌心。伯爵是个清瘦的老者，指头浸着深深的药品渍，满面愁容坐在书案后。两张扶手椅里坐着两位温西。布雷登注意到：他在火车上见过的那位温西（他心里叫他彼得一世）笑容依旧纹丝不乱；彼得二世（雷诺车的那位）则涨红着脸，一脸受了冒犯的英国人的义憤。两人表面相像——都金发、清瘦、长鼻，都长着任何上流撒克逊人聚会里最常见的那种毫无特色、不苟言笑的脸。
-“布雷登先生，”伯爵说，“得识尊驾，不胜荣幸；只是遗憾，我必须立刻请先生帮一个既奇特又要紧的忙。您交给我一封令亲彼得·温西勋爵的引荐信。现在可否劳驾告诉我，两位先生中哪一位是他？”
-布雷登让目光慢慢从一位主张者挪到另一位，掂量着怎样的回答于自己的目的最有利。这屋里至少有一位，是受过识破冒名顶替训练的可畏头脑。
-“怎么？”彼得二世说，“你打算认我了吗，布雷登？”
-彼得一世从银烟盒里抽出一支烟。“你的同伙，戏文背得不怎么熟哇。”他冲彼得二世文静静一笑。
-“伯爵先生，”布雷登说，“极其抱歉，此事我帮不上忙。我同我这位表亲的交往，同您一样，全在通信上——为一个共同关心的话题。我的职业，”他添一句，“使我在家里不受欢迎。”
-不知哪里，有一声极轻的舒气。假温西——不管他是哪一位——争得了一个喘息。布雷登笑了。
-“好一着棋，布雷登先生，”彼得一世说，“可惜解释不了——借光。”他从伯爵迟疑的手里抽走了那封信。
-
-===Original===
-
-“It will hardly explain the fact that the ink of this letter of recommendation, dated three weeks ago, is even now scarcely dry﻿—though I congratulate you on the very plausible imitation of my handwriting.”
-“If *you* can forge my handwriting,” said Peter II, “so can this Mr. Bredon.” He read the letter aloud over his double’s shoulder.
-“ ‘Monsieur le comte﻿—I have the honour to present to you my friend and cousin, Mr. Death Bredon, who, I understand, is to be travelling in your part of France next month. He is very anxious to view your interesting library. Although a journalist by profession, he really knows something about books.’ I am delighted to learn for the first time that I have such a cousin. An interviewer’s trick, I fancy, monsieur le comte. Fleet Street appears well informed about our family names. Possibly it is equally well informed about the object of my visit to Mon Souci?”
-“If,” said Bredon boldly, “you refer to the acquisition of the de Rueil formula for poison gas for the British Government, I can answer for my own knowledge, though possibly the rest of Fleet Street is less completely enlightened.” He weighed his words carefully now, warned by his slip. The sharp eyes and detective ability of Peter I alarmed him far more than the caustic tongue of Peter II.
-The count uttered an exclamation of dismay.
-“Gentlemen,” he said, “one thing is obvious﻿—that there has been somewhere a disastrous leakage of information. Which of you is the Lord Peter Wimsey to whom I should entrust the formula I do not know. Both of you are supplied with papers of identity; both appear completely instructed in this matter; both of your handwritings correspond with the letters I have previously received from Lord Peter, and both of you have offered me the sum agreed upon in Bank of England notes. In addition, this third gentleman arrives endowed with an equal facility in handwritings, an introductory letter surrounded by most suspicious circumstances, and a degree of acquaintance with this whole matter which alarms me. I can see but one solution. All of you must remain here at the château while I send to England for some elucidation of this mystery. To the genuine Lord Peter I offer my apologies, and assure him that I will endeavour to make his stay as agreeable as possible. Will this satisfy you? It will? I am delighted to hear it.
-
-===Chinese===
-
-“这封信三个星期前落款，墨迹此刻还没干透——不过您模仿我的笔迹，仿得着实可信，先道一声恭喜。”
-“你既会伪造我的笔迹，”彼得二世说，“这位布雷登先生自然也会。”他从替身的肩膀后头，把信念出声来。
-“‘伯爵先生——谨为先生引荐我的朋友兼表亲迪斯·布雷登先生；据悉他下月将行经先生治下的法国。他极想瞻仰先生那座有趣的藏书楼。他虽以新闻为业，于书却是真懂行的。’我头一回得知我有这么位表亲，真是荣并。伯爵先生，我看这是访员的伎俩。舰队街对我们家的名字，消息倒灵通。说不定对我此行蒙苏西的目的，也一样灵通？”
-“倘若，”布雷登斗胆道，“您指的是为大英政府收购雷伊尔毒气配方一事，那我可以担保我自己的消息，至于舰队街其余诸公是否也这般消息灵通，就难说了。”他此刻字字斟酌，那一个漏洞给了他警醒。彼得一世那双锐眼和侦探本事，远比彼得二世的毒舌叫他心惊。
-伯爵惊呼一声，满面惶急。
-“诸位先生，”他说，“有一件事摆在明处——某处出了灾难性的走漏。二位之中，哪一位是我该把配方托付给他的彼得·温西勋爵，我无从知晓。二位都备有身份文书；二位对此事仿佛都了如指掌；二位的笔迹都同我先前收到的温西勋爵的来信对得上；二位都向我报出了议定的价钱，付英格兰银行钞票。此外，第三位先生又到了，同样一笔好仿字，一封情形可疑到极点的引荐信，还有一份对这整桩事情的知情程度，叫我心惊。我看只有一条出路。诸位都得暂留城堡，我这边打发人去英国，请个水落石出。我向货真价实的那位温西勋爵致歉，并保证尽力使他的居留愉快。这样可好？好？那再好不过。
-
-===Original===
-
-My servants will show you to your bedrooms, and dinner will be at half-past seven.”
----
-“It is delightful to think,” said Mr. Bredon, as he fingered his glass and passed it before his nostrils with the air of a connoisseur, “that whichever of these gentlemen has the right to the name which he assumes is assured tonight of a truly Olympian satisfaction.” His impudence had returned to him, and he challenged the company with an air. “Your cellars, monsieur le comte, are as well known among men endowed with a palate as your talents among men of science. No eloquence could say more.”
-The two Lord Peters murmured assent.
-“I am the more pleased by your commendation,” said the count, “that it suggests to me a little test which, with your kind cooperation, will, I think, assist us very much in determining which of you gentleman is Lord Peter Wimsey and which his talented impersonator. Is it not matter of common notoriety that Lord Peter has a palate for wine almost unequalled in Europe?”
-“You flatter me, monsieur le comte,” said Peter II modestly.
-“I wouldn’t like to say unequalled,” said Peter I, chiming in like a well-trained duet; “let’s call it fair to middling. Less liable to misconstruction and all that.”
-“Your lordship does yourself an injustice,” said Bredon, addressing both men with impartial deference. “The bet which you won from Mr. Frederick Arbuthnot at the Egotists’ Club, when he challenged you to name the vintage years of seventeen wines blindfold, received its due prominence in the *Evening Wire*.”
-“I was in extra form that night,” said Peter I.
-“A fluke,” laughed Peter II.
-“The test I propose, gentlemen, is on similar lines,” pursued the count, “though somewhat less strenuous. There are six courses ordered for dinner tonight. With each we will drink a different wine, which my butler shall bring in with the label concealed. You shall each in turn give me your opinion upon the vintage. By this means we shall perhaps arrive at something, since the most brilliant forger﻿—of whom I gather I have at least two at my table tonight﻿—can scarcely forge a palate for wine. If too hazardous a mixture of wines should produce a temporary incommodity in the morning, you will, I feel sure, suffer it gladly for this once in the cause of truth.”
-The two Wimseys bowed.
-“*In vino veritas*,” said Mr. Bredon, with a laugh.
-
-===Chinese===
-
-仆人们这就领诸位上卧房，晚饭七点半开。”
----
-“想起来真妙，”布雷登先生捻着酒杯，行家派头地在鼻前缓缓晃过，“今晚，二位先生中无论哪一位有权顶用这个名字，都笃定要享一回真正奥林帕斯级的满足。”他的无赖劲又回来了，一副挑衅的神气扫视全场。“伯爵先生，您的地窖，在有舌头的众人里的名声，正等您在科学之士中间的才华一样响亮。再有夸赞，都属多余。”
-两位彼得勋爵嗡嗡附和。
-“诸位称许，我尤其高兴，”伯爵说，“因为它提醒了我一个小小的测验；有诸位好意襄助，我想它能大大帮助我们弄清，哪一位是温西勋爵，哪一位是他的高明替身。彼得勋爵那条品酒的舌头，在欧洲几乎无出其右者，这不是尽人皆知的事吗？”
-“您过奖了，伯爵先生。”彼得二世谦虚道。
-“无出其右我不敢当，”彼得一世接口，配合得像操练纯熟的二重唱，“不如说中上之才吧。少些误解，如此等等。”
-“大人这话委屈自己了，”布雷登说，不偏不倚地对两位同样恭敬。“您在自我主义者俱乐部同弗雷德里克·阿巴思诺特先生打赌，蒙眼报出十七种酒的年份，赢了他——此事在《晚间电讯报》上登得风风光光。”
-“那晚我状态超常。”彼得一世说。
-“碰运气罢了。”彼得二世笑道。
-“我提议的测验，诸位，同一性质，”伯爵接着说，“只是不那样吃重。今晚的晚餐定了六道。每道配一种酒，由我的管家把标签蒙了端上来。二位轮流把对年份的意见告诉我。这样，我们兴许能探出点名堂，因为再了不起的伪造能手——今晚我桌上少说坐着两位——也伪造不出一条品酒的舌头。万一酒的杂拌儿太险，明早带来些小小的不适，我深信，为了真相，诸位这一次是甘愿领受的。”
-两位温西鞠躬。
-“酒中见真章（In vino veritas）。”布雷登先生笑道。”
-
-===Original===
-
-He at least was well seasoned and foresaw opportunities for himself.
-“Accident, and my butler, having placed you at my right hand, monsieur,” went on the count, addressing Peter I, “I will ask you to begin by pronouncing, as accurately as may be, upon the wine which you have just drunk.”
-“That is scarcely a searching ordeal,” said the other, with a smile. “I can say definitely that it is a very pleasant and well-matured Chablis Moutonne; and, since ten years is an excellent age for a Chablis﻿—a real Chablis﻿—I should vote for 1916, which was perhaps the best of the war vintages in that district.”
-“Have you anything to add to that opinion, monsieur?” enquired the count, deferentially, of Peter II.
-“I wouldn’t like to be dogmatic to a year or so,” said that gentleman, critically, “but if I must commit myself, don’t you know, I should say 1915﻿—decidedly 1915.”
-The count bowed, and turned to Bredon.
-“Perhaps you, too, monsieur, would be interested to give an opinion,” he suggested, with the exquisite courtesy always shown to the plain man in the society of experts.
-“I’d rather not set a standard which I might not be able to live up to,” replied Bredon, a little maliciously. “I know that it is 1915, for I happened to see the label.”
-Peter II looked a little disconcerted.
-“We will arrange matters better in future,” said the count. “Pardon me.” He stepped apart for a few moments’ conference with the butler, who presently advanced to remove the oysters and bring in the soup.
-The next candidate for attention arrived swathed to the lip in damask.
-“It is your turn to speak first, monsieur,” said the count to Peter II. “Permit me to offer you an olive to cleanse the palate. No haste, I beg. Even for the most excellent political ends, good wine must not be used with disrespect.”
-The rebuke was not unnecessary, for, after a preliminary sip, Peter II had taken a deep draught of the heady white richness. Under Peter I’s quizzical eye he wilted quite visibly.
-“It is﻿—it is Sauterne,” he began, and stopped. Then, gathering encouragement from Bredon’s smile, he said, with more aplomb, “Château Yquem, 1911﻿—ah! the queen of white wines, sir, as what’s-his-name says.” He drained his glass defiantly.
-The count’s face was a study as he slowly detached his fascinated gaze from Peter II to fix it on Peter I.
-
-===Chinese===
-
-至少他久经沙场，而且给自己看出了机会。
-“凑巧，我的管家把您安排在我右手，先生，”伯爵对彼得一世说，“就请您先来，就您刚喝下的这种酒，尽您所能精确地高论一番。”
-“这算不得什么严刑拷问。”另一位微笑道。“我可以断言，这是一瓶非常可口、陈酿得恰到好处的夏布利·穆通；既然十年正是一瓶夏布利——真正的夏布利——的妙龄，我投一九一六年，那也许是那一带战时年份里最好的一年。”
-“这一高见，先生可有补充？”伯爵转向彼得二世，礼数周全。
-“差个一年半载的，我不敢把话说死，”那位先生品评道，“可若非要我表态，不晓得怎的，我说一九一五——铁定一九一五。”
-伯爵欠身，又转向布雷登。
-“先生您，兴许也有雅兴赐教一二。”他提议道，对专家环伺中的凡人，永远拿出这份精微的体贴。
-“我宁可不定一个自己未必活得成的标准。”布雷登答，微微使坏。“我知道它是一九一五，因为我碰巧看见了标签。”
-彼得二世神色微乱。
-“往后的酒，我们安排得再妥当些。”伯爵说。“失陪。”他走开同管家密议片刻，管家随即上前撤下牡蛎，端上汤。
-下一位候审的，浑身裹在锦缎里只露个瓶颈。
-“这回该您先开口了，先生。”伯爵对彼得二世说。“请允许我奉上一枚橄榄，清清口味。切勿急。哪怕为了最了不起的政治目的，好酒也不可慢待。”
-这一训诫并非多余，因为彼得二世浅尝之后，竟就着那浓醇的白酒深深灌了一大口。在彼得一世揶揄的注视下，他肉眼可见地蕪了。
-“这是——这是苏玳。”他起了个头，顿住了。随后从布雷登的微笑里汲取了勇气，气派恢复了几分：“伊甘堡，一九一一——啊！白葡萄酒中的王后，先生，正如那位什么的名家所说。”他破罐破摔，一饮而尽。
-伯爵脸上的表情够人玩味半天：他缓缓把着了魔似的目光从彼得二世身上摘下来，钉到彼得一世身上。
-
-===Original===
-
-“If I had to be impersonated by somebody,” murmured the latter gently, “it would have been more flattering to have had it undertaken by a person to whom all white wines were *not* alike. Well, now, sir, this admirable vintage is, of course, a Montrachet of﻿—let me see”﻿—he rolled the wine delicately upon his tongue﻿—“of 1911. And a very attractive wine it is, though, with all due deference to yourself, monsieur le comte, I feel that it is perhaps slightly too sweet to occupy its present place in the menu. True, with this excellent *consommé marmite*, a sweetish wine is not altogether out of place, but, in my own humble opinion, it would have shown to better advantage with the confitures.”
-“There, now,” said Bredon innocently, “it just shows how one may be misled. Had not I had the advantage of Lord Peter’s expert opinion﻿—for certainly nobody who could mistake Montrachet for Sauterne has any claim to the name of Wimsey﻿—I should have pronounced this to be, not the Montrachet-Aîné, but the Chevalier-Montrachet of the same year, which is a trifle sweeter. But no doubt, as your lordship says, drinking it with the soup has caused it to appear sweeter to me than it actually is.”
-The count looked sharply at him, but made no comment.
-“Have another olive,” said Peter I kindly. “You can’t judge wine if your mind is on other flavours.”
-“Thanks frightfully,” said Bredon. “And that reminds me﻿—” He launched into a rather pointless story about olives, which lasted out the soup and bridged the interval to the entrance of an exquisitely cooked sole.
-The count’s eye followed the pale amber wine rather thoughtfully as it trilled into the glasses. Bredon raised his in the approved manner to his nostrils, and his face flushed a little. With the first sip he turned excitedly to his host.
-“Good God, sir﻿—” he began.
-The lifted hand cautioned him to silence.
-Peter I sipped, inhaled, sipped again, and his brows clouded. Peter II had by this time apparently abandoned his pretensions. He drank thirstily, with a beaming smile and a lessening hold upon reality.
-“*Eh bien, monsieur?*” enquired the count gently.
-“This,” said Peter I, “is certainly hock, and the noblest hock I have ever tasted, but I must admit that for the moment I cannot precisely place it.”
-“No?” said Bredon. His voice was like bean-honey now, sweet and harsh together. “Nor the other gentleman?
-
-===Chinese===
-
-“倘若注定要被人冒名顶替，”后者轻轻咕哝，“顶替者若能把白葡萄酒分出个彼此，倒还体面些。好，先生，这瓶妙酿，自然是蒙哈榭——年份嘛，让我想想”——他把酒在舌上细细一滚——“一九一一。很迷人的一瓶酒；不过恕我直言，伯爵先生，我觉得它略甜了些，不甚合乎它此刻在菜单上的位置。诚然，配这道出色的砂锅清汤，微甜的酒未尝不可；只是依我浅见，它同果酱一道，更能显出好处。”
-“瞧瞧，”布雷登无辜地说，“可见人是多么容易看走眼。若不是沾了彼得勋爵专家意见的光——把蒙哈榭认成苏玳的人，实在没资格姓温西——我就要断它不是同年份的蒙哈榭-艾奈，而是骑士蒙哈榭了，后者还略甜一分。不过想必正像大人说的，就着汤喝，它在我嘴里便显得比实际甜些。”
-伯爵锐利地看他一眼，不置一词。
-“再来一枚橄榄。”彼得一世好心地说。“心里惦着别的味道，是评不了酒的。”
-“多谢之至。”布雷登说。“这倒提醒了我——”他扯起一段关于橄榄的相当无聊的闲话，恰好把汤喝完，也恰好搭桥搭到一道烹调得精美绝伦的鮽鱼上场。
-伯爵若有所思地看着淡琥珀色的酒液叮咚斟进杯中。布雷登以标准姿势把杯举到鼻前，脸微微涨红。头一口刚沾唇，他激动地转向主人。
-“天哪，先生——”他开了头。
-主人抬手，止住他。
-彼得一世抿，闻，再抿，眉头聚拢了。彼得二世此时显然已放弃主张，只管大口畅饮，笑眯眯的，对现实的把握渐去渐远。
-“怎么样，先生？”伯爵轻问。
-“这瓶，”彼得一世说，“确凿是莱茵白，而且是我平生所尝最高贵的一瓶莱茵白；但我必须承认，眼下我一时说不出它的来路。”
-“说不出？”布雷登说。他的嗓音此刻像荆条蜜，甜与涩搅作一处。“那位先生也说不出？可我自忖能把它圈定在方圆两英里之内，虽然在此时此地的一座法国地窖里撞见它，实出我意料。它是莱茵白，诚如大人所言；不但如此，它是约翰尼斯堡。不是那表房的远亲，是正牌的城堡园约翰尼斯堡——echter Schloss Johannisberger。大人想必是战时几年同它失之交臂了（损失不小）。先父去世前一年埋下过几瓶；看来丹佛（Denver）的公爵地窖，存货不及我家充足。”
-“这桩缺憾，我必着手弥补。”硕果仅存的那位彼得斩钉截铁地说。”
-
-===Original===
-
-And yet I fancy I could place it within a couple of miles, though it is a wine I had hardly looked to find in a French cellar at this time. It is hock, as your lordship says, and at that it is Johannisberger. Not the plebeian cousin, but the *echter* Schloss Johannisberger from the castle vineyard itself. Your lordship must have missed it (to your great loss) during the war years. My father laid some down the year before he died, but it appears that the ducal cellars at Denver were less well furnished.”
-“I must set about remedying the omission,” said the remaining Peter, with determination.
-The *poulet* was served to the accompaniment of an argument over the Lafitte, his lordship placing it at 1878, Bredon maintaining it to be a relic of the glorious ’seventy-fives, slightly over-matured, but both agreeing as to its great age and noble pedigree.
-As to the Clos-Vougeôt, on the other hand, there was complete agreement; after a tentative suggestion of 1915, it was pronounced finally by Peter I to belong to the equally admirable though slightly lighter 1911 crop. The *pré-salé* was removed amid general applause, and the dessert was brought in.
-“Is it necessary,” asked Peter I, with a slight smile in the direction of Peter II﻿—now happily murmuring, “Damn good wine, damn good dinner, damn good show”﻿—“is it necessary to prolong this farce any further?”
-“Your lordship will not, surely, refuse to proceed with the discussion?” cried the count.
-“The point is sufficiently made, I fancy.”
-“But no one will surely ever refuse to discuss wine,” said Bredon, “least of all your lordship, who is so great an authority.”
-“Not on this,” said the other. “Frankly, it is a wine I do not care about. It is sweet and coarse, qualities that would damn any wine in the eyes﻿—the mouth, rather﻿—of a connoisseur. Did your excellent father have this laid down also, Mr. Bredon?”
-Bredon shook his head.
-“No,” he said, “no. Genuine Imperial Tokay is beyond the opportunities of Grub Street, I fear. Though I agree with you that it is horribly overrated﻿—with all due deference to yourself, monsieur le comte.”
-“In that case,” said the count, “we will pass at once to the liqueur. I admit that I had thought of puzzling these gentlemen with the local product, but, since one competitor seems to have scratched, it shall be brandy﻿—the only fitting close to a good wine-list.”
-
-===Chinese===
-
-上鸡的当口，两人为拉菲吵了一场：勋爵定它一八七八，布雷登咬定它是辉煌的七五年遗珍、略过熟了些；但两人都同意它年纪之大、出身之贵。
-而伏旧园上桌，两人意见倒完全一致；试探性地提过一回一九一五年之后，最终由彼得一世断为一九一一——同样可敬，只是稍轻一分的一年。海盐草地羊在满堂喝彩中撤下，甜点上来了。
-“还有必要，”彼得一世含笑瞥一眼彼得二世——此刻正美滋滋地咕哝“好酒，好饭，好戏”——“把这出闹剧再拖下去吗？”
-“大人总不至于拒不肯继续品评了吧？”伯爵失声喊。
-“话说得够清楚了，我想。”
-“可是谁也不至于拒谈美酒啊，”布雷登说，“大人这样的权威，尤其不至于。”
-“这一瓶谈不上，”另一位说。“老实讲，这酒我不喜欢。又甜又粗，这两条毛病，落在行家眼里——不如说嘴里——足以判任何酒死刑。您那位可敬的父亲也埋过这个吗，布雷登先生？”
-布雷登摇头。
-“没有，”他说，“没有。正牌帝国托卡伊，怕是格拉布街消受不起的。不过我同意您的看法，它被捧得太高——对您，伯爵先生，恕我直言。”
-“既然如此，”伯爵说，“我们这就进入利口酒。本想拿本地特产难一难诸位先生；如今既然一位选手似乎已退了赛，那就上白兰地——一张好酒单唯一体面的收梢。”
-
-===Original===
-
-In a slightly embarrassing silence the huge, round-bellied balloon glasses were set upon the table, and the few precious drops poured gently into each and set lightly swinging to release the bouquet.
-“This,” said Peter I, charmed again into amiability, “is, indeed, a wonderful old French brandy. Half a century old, I suppose.”
-“Your lordship’s praise lacks warmth,” replied Bredon. “This is *the* brandy﻿—the brandy of brandies﻿—the superb﻿—the incomparable﻿—the true Napoleon. It should be honoured like the emperor it is.”
-He rose to his feet, his napkin in his hand.
-“Sir,” said the count, turning to him, “I have on my right a most admirable judge of wine, but you are unique.” He motioned to Pierre, who solemnly brought forward the empty bottles, unswathed now, from the humble Chablis to the stately Napoleon, with the imperial seal blown in the glass. “Every time you have been correct as to growth and year. There cannot be six men in the world with such a palate as yours, and I thought that but one of them was an Englishman. Will you not favour us, this time, with your real name?”
-“It doesn’t matter what his name is,” said Peter I. He rose. “Put up your hands all of you. Count, the formula!”
-Bredon’s hands came up with a jerk, still clutching the napkin. The white folds spurted flame as his shot struck the other’s revolver cleanly between trigger and barrel, exploding the charge, to the extreme detriment of the glass chandelier. Peter I stood shaking his paralysed hand and cursing.
-Bredon kept him covered while he cocked a wary eye at Peter II, who, his rosy visions scattered by the report, seemed struggling back to aggressiveness.
-“Since the entertainment appears to be taking a lively turn,” observed Bredon, “perhaps you would be so good, count, as to search these gentlemen for further firearms. Thank you. Now, why should we not all sit down again and pass the bottle round?”
-“You﻿—*you* are﻿—” growled Peter I.
-“Oh, my name is Bredon all right,” said the young man cheerfully. “I loathe aliases. Like another fellow’s clothes, you know﻿—never seem quite to fit. Peter Death Bredon Wimsey﻿—a bit lengthy and all that, but handy when taken in instalments. I’ve got a passport and all those things, too, but I didn’t offer them, as their reputation here seems a little blown upon, so to speak.
-
-===Chinese===
-
-在一片微微尴尬的静默中，圆滚滚的大肚球形杯摆上了桌，每只里轻轻注入宝贵的几滴，轻轻旋着，叫香气醒来。
-“这，”彼得一世重新和悦起来，“确是一瓶神妙的法国陈年白兰地。半个世纪了吧，我猜。”
-“大人的赞词欠些热度。”布雷登答。“这可是白兰地——白兰地中的白兰地——超群——绝伦——真正的拿破仑。当以敬帝之礼敬之。”
-他站起身，餐巾在手。
-“先生，”伯爵转向他，“我右手这位是品酒的大行家；而您，独一无二。”他示意皮埃尔；皮埃尔神情庄重地把空酒瓶一一捧上，此时已褪尽锦裹，从谦逊的夏布利一路到气度俨然、瓶身吹铸着帝国印玺的拿破仑。“每一瓶，产地年份，您句句皆中。世上有着您这样一条舌头的，不出六人；而我原以为其中英国人只占一位。可否请您这回赏个真名？”
-“他姓什么无关紧要。”彼得一世说着站起。“都把手举起来。伯爵，配方！”
-布雷登的手霍然举起，仍攥着餐巾。白布间火光一喷——他那一枪，端端正正打在对方左轮的扳机与枪管之间，引燃了膛中的火，玻璃吊灯遭了大殃。彼得一世站在那儿，甩着震麻的手咒骂。
-布雷登一面对他保持瞄准，一面机警地瞟着彼得二世；枪声震散了那位的玫瑰色幻梦，他正挣扎着杀回好斗的状态。
-“既然余兴节目眼看越发热闹，”布雷登说，“伯爵，可否有劳您搜一搜两位先生身上还有没有火器？谢谢。现在，咱们何不都重新坐下，把这瓶酒轮着传一圈？”
-“你——你——到底——”彼得一世低吼。
-“哦，我姓布雷登，货真价实。”青年愉快地说。“我最恨化名。跟穿别人的衣裳一样，晓得吧——总不合身。彼得·迪斯·布雷登·温西——长了点，如此等等，分期使用倒还顺手。护照那一套我也有，只是没敢拿出来——它们在这儿的信誉，可以说是有点让风刮坏了。”
-
-===Original===
-
-As regards the formula, I think I’d better give you my personal cheque for it﻿—all sorts of people seem able to go about flourishing Bank of England notes. Personally, I think all this secret diplomacy work is a mistake, but that’s the War Office’s pigeon. I suppose we all brought similar credentials. Yes, I thought so. Some bright person seems to have sold himself very successfully in two places at once. But you two must have been having a lively time, each thinking the other was me.”
-“My lord,” said the count heavily, “these two men are, or were, Englishmen, I suppose. I do not care to know what Governments have purchased their treachery. But where they stand, I, alas! stand too. To our venal and corrupt Republic I, as a Royalist, acknowledge no allegiance. But it is in my heart that I have agreed to sell my country to England because of my poverty. Go back to your War Office and say I will not give you the formula. If war should come between our countries﻿—which may God avert!﻿—I will be found on the side of France. That, my lord, is my last word.”
-Wimsey bowed.
-“Sir,” he said, “it appears that my mission has, after all, failed. I am glad of it. This trafficking in destruction is a dirty kind of business after all. Let us shut the door upon these two, who are neither flesh nor fowl, and finish the brandy in the library.”
-
-===Chinese===
-
-至于配方，我想最好付您我私人签的支票——英格兰银行钞票，如今好像人人都揣着满街晃。就我个人而言，这种秘密外交的差事，我本以为就是桩错；不过那是陆军部的事。咱们仨的凭证想必一个路数。是了，我就料到。哪位能人把自己成功地在两处各卖了一回。可你们二位这一路必定热闹，各把对方当成了我。”
-“大人，”伯爵沉声道，“这两位，想必曾经是英国人。他们效忠过谁，我不愿知晓。可他们今日站在哪里，唉，我也站在哪里。作为一个保王党人，我对这个唯利是图的腐败共和政府，本不承认有任何效忠。然而我心中明白，只因贫穷，我应允过把祖国卖给英国。请回禀贵国陆军部：配方我不给了。倘若两国之间当真起了战事——愿上帝拦住它！——人们会发现我站在法国一边。大人，这是我的最后一言。”
-温西躬身。
-“先生，”他说，“看来我的使命终究失败了。我很高兴它失败。这种拿毁灭做买卖的营生，到底肮脏。咱们把这两位不伦不类的先生关在门外，到书房把那瓶白兰地喝完吧。”
-
 ## The Entertaining Episode of the Article in Question / 那起冠词趣案
 ===Original===
 
@@ -2070,340 +733,6 @@ For indeed the Dowager Duchess of Medway had been notable in her day.
 那张严酷的老嘴松动了一丝。
 “说到底，”太公夫人说，心里美滋滋地知道这话要叫她儿媳吓一跳，“我这个年纪的女人，能夸同样这一口的，可没几个。看来我们怎么活，就怎么死，亲爱的。”
 要知道，梅德韦太公夫人当年，可是赫赫有名的人物。
-
-## The Fantastic Horror of the Cat in the Bag / 袋中猫的骇人奇谭
-===Original===
-
-The Great North Road wound away like a flat, steel-grey ribbon. Up it, with the sun and wind behind them, two black specks moved swiftly. To the yokel in charge of the hay-wagon they were only two of “they dratted motorcyclists,” as they barked and zoomed past him in rapid succession. A little farther on, a family man, driving delicately with a two-seater sidecar, grinned as the sharp rattle of the o.h.v. Norton was succeeded by the feline shriek of an angry Scott Flying-Squirrel. He, too, in bachelor days, had taken a side in that perennial feud. He sighed regretfully as he watched the racing machines dwindle away northwards.
-At that abominable and unexpected S-bend across the bridge above Hatfield, the Norton man, in the pride of his heart, turned to wave a defiant hand at his pursuer. In that second, the enormous bulk of a loaded charabanc loomed down upon him from the bridgehead. He wrenched himself away from it in a fierce wobble, and the Scott, cornering melodramatically, with left and right footrests alternately skimming the tarmac, gained a few triumphant yards. The Norton leapt forward with wide-open throttle. A party of children, seized with sudden panic, rushed helter-skelter across the road. The Scott lurched through them in drunken swerves. The road was clear, and the chase settled down once more.
-It is not known why motorists, who sing the joys of the open road, spend so much petrol every weekend grinding their way to Southend and Brighton and Margate, in the stench of each other’s exhausts, one hand on the horn and one foot on the brake, their eyes starting from their orbits in the nerve-racking search for cops, corners, blind turnings, and crossroad suicides. They ride in a baffled fury, hating each other. They arrive with shattered nerves and fight for parking places. They return, blinded by the headlights of fresh arrivals, whom they hate even worse than they hate each other. And all the time the Great North Road winds away like a long, flat, steel-grey ribbon﻿—a surface like a racetrack, without traps, without hedges, without side-roads, and without traffic. True, it leads to nowhere in particular; but, after all, one pub is very much like another.
-The tarmac reeled away, mile after mile.
-
-===Chinese===
-
-大北公路像一条扁平的钢灰色缎带蜿蜒远去。迎着背后的阳光与风，两个黑点在路上飞驰。在赶干草车的乡巴佬眼里，这两辆摩托车轰鸣着接连从身边掠过，不过是“那帮该死的摩托佬”里的两个。再往前些，一位拖家带口的男人，小心翼翼地驾着带双座边斗的摩托，咧嘴笑了：顶置气门诺顿的尖厉炸响过后，接上一辆狂怒的斯科特“飞鼠”那猫叫般的嘶鸣。他单身时，也曾在这场经年宿怨里站过队。他怅然叹息，望着那两辆赛车缩成远去的北影。
-在哈特菲尔德桥头那处可恶又出其不意的S形弯道上，诺顿骑士正得意扬扬，回头朝追兵挥了一挑衅的手。就在那一秒，一辆满载的游览大巴的庞大身躯从桥对面压了过来。他猛地一晃，死命挣开；斯科特戏剧性地拐过弯，左右脚踏交替擦着柏油路面，得意地抢进了几码。诺顿油门大开，一跃而出。一群孩子突然惊慌失措，四散奔过马路。斯科特东倒西歪、醉汉般蛇行着从他们中间穿过。路面清了，追逐重归胶着。
-没人说得清，高唱“畅行大道”之乐的开车人，为何每逢周末耗掉那么多汽油，在彼此的废气里一路蹭到绍森德、布莱顿、马盖特——一手按喇叭，一脚踩刹车，眼珠子瞪出眼眶，神经紧张地搜寻警察、弯道、盲区和路口上的亡命徒。他们憋着一腔无名的火赶路，彼此憎恨。到达时神经支离破碎，还要抢车位。回程又被新来者的车灯晃盲眼——对这帮人，他们恨得比对彼此还狠。而大北公路始终在那里，像一条绵长扁平的钢灰色缎带蜿蜒远去——路面如赛道，无陷阱，无树篱，无岔路，无车流。诚然，它不特别通向哪里；可话说回来，天下的酒馆本就大同小异。
-柏油路一英里又一英里地向后翻卷。
-
-===Original===
-
-The sharp turn to the right at Baldock, the involute intricacies of Biggleswade, with its multiplication of signposts, gave temporary check, but brought the pursuer no nearer. Through Tempsford at full speed, with bellowing horn and exhaust, then, screaming like a hurricane past the R.A.C. post where the road forks in from Bedford. The Norton rider again glanced back; the Scott rider again sounded his horn ferociously. Flat as a chessboard, dyke and field revolved about the horizon.
-The constable at Eaton Socon was by no means an anti-motor fiend. In fact, he had just alighted from his push-bike to pass the time of day with the A.A. man on point duty at the crossroads. But he was just and God-fearing. The sight of two maniacs careering at seventy miles an hour into his protectorate was more than he could be expected to countenance﻿—the more, that the local magistrate happened to be passing at that very moment in a pony-trap. He advanced to the middle of the road, spreading his arms in a majestic manner. The Norton rider looked, saw the road beyond complicated by the pony-trap and a traction-engine, and resigned himself to the inevitable. He flung the throttle-lever back, stamped on his squealing brakes, and skidded to a standstill. The Scott, having had notice, came up mincingly, with a voice like a pleased kitten.
-“Now, then,” said the constable, in a tone of reproof, “ain’t you got no more sense than to come drivin’ into the town at a ’undred mile an hour. This ain’t Brooklands, you know. I never see anything like it. ’Ave to take your names and numbers, if *you* please. You’ll bear witness, Mr. Nadgett, as they was doin’ over eighty.”
-The A.A. man, after a swift glance over the two sets of handlebars to assure himself that the black sheep were not of his flock, said, with an air of impartial accuracy, “About sixty-six and a half, I should say, if you was to ask me in court.”
-“Look here, you blighter,” said the Scott man indignantly to the Norton man, “why the hell couldn’t you stop when you heard me hoot? I’ve been chasing you with your beastly bag nearly thirty miles. Why can’t you look after your own rotten luggage?”
-He indicated a small, stout bag, tied with string to his own carrier.
-“That?” said the Norton man, with scorn. “What do you mean? It’s not mine. Never saw it in my life.”
-
-===Chinese===
-
-鲍尔多克那个向右的急弯，比格尔兹韦德那迷宫般的盘错路网连同密密的路牌，暂时延缓了这场追逐，却没让追兵拉近分毫。全速穿过坦普斯福德，喇叭与排气管一路咆哮；随后飓风般嘶叫着掠过公路从贝德福德分岔而来的皇家汽车会哨站。诺顿骑士又回头看了一眼；斯科特骑士又狠狠按了一通喇叭。沟渠与田野平得像棋盘，绕着地平线旋转。
-伊顿索康的巡警绝非仇视摩托车的恶神。事实上，他刚从自行车上下来，正同在十字路口值勤的汽车协会员寒暄。可他公正而敬畏上帝。两个疯子以每小时七十英里的速度冲进他的辖区——这一幕，超出了他的职责所能容忍的限度；更何况，本地治安法官恰在此时乘轻便马车经过。他走到路中央，威严地张开双臂。诺顿骑士一看，见前方路上又有马车和蒸汽压路机撞在一起，只得认命。他把油门杆一推到底，踩响尖啸的刹车，一个甩尾停住。斯科特得了信儿，迈着碎步上来，嗓音像只得意的猫崽。
-“喂，”巡警用训诫的口吻说，“你们就不能长点脑子，一百英里的时速往镇里冲？这儿可不是布鲁克兰兹赛道，知道么。我从没见过这阵仗。对不住，得记下二位的大名和车号。纳吉特先生，请你作证，他们开过了八十。”
-汽车协会员飞快扫了一眼两组车把，确认这两只害群之马不属于自家羊群，便摆出公正精确的气派说：“要上法庭问我嘛，我该说，六十六英里半左右。”
-“我说，你这混蛋，”斯科特骑士愤愤地冲诺顿骑士说，“听见我按喇叭，你他妈就不能停停？拖着你那只该死的提包，我追了你快三十英里。自己的破行李就不能自己照管好？”
-他指了指用绳子系在自己行李架上的那只矮墩墩的小提包。
-“那个？”诺顿骑士一脸不屑。“什么意思？不是我的。这辈子没见过。”
-
-===Original===
-
-This barefaced denial threatened to render the Scott rider speechless.
-“Of all the﻿—” he gasped. “Why, you crimson idiot, I saw it fall off, just the other side of Hatfield. I yelled and blew like fury. I suppose that overhead gear of yours makes so much noise you can’t hear anything else. I take the trouble to pick the thing up, and go after you, and all you do is to race off like a lunatic and run me into a cop. Fat lot of thanks one gets for trying to be decent to fools on the road.”
-“That ain’t neither here nor there,” said the policeman. “Your license, please, sir.”
-“Here you are,” said the Scott man, ferociously flapping out his pocketbook. “My name’s Walters, and it’s the last time I’ll try to do anybody a good turn, you can lay your shirt.”
-“Walters,” said the constable, entering the particulars laboriously in his notebook, “and Simpkins. You’ll ’ave your summonses in doo course. It’ll be for about a week ’ence, on Monday or thereabouts, I shouldn’t wonder.”
-“Another forty bob gone west,” growled Mr. Simpkins, toying with his throttle. “Oh, well, can’t be helped, I suppose.”
-“Forty bob?” snorted the constable. “What do *you* think? Furious driving to the common danger, that’s wot it is. You’ll be lucky to get off with five quid apiece.”
-“Oh, blast!” said the other, stamping furiously on the kick-starter. The engine roared into life, but Mr. Walters dexterously swung his machine across the Norton’s path.
-“Oh, no, you don’t,” he said viciously. “You jolly well take your bleeding bag, and no nonsense. I tell you, I *saw* it fall off.”
-“Now, no language,” began the constable, when he suddenly became aware that the A.A. man was staring in a very odd manner at the bag and making signs to him.
-“ ’Ullo,” he demanded, “wot’s the matter with the﻿—bleedin’ bag, did you say? ’Ere, I’d like to ’ave a look at that ’ere bag, sir, if you don’t mind.”
-“It’s nothing to do with me,” said Mr. Walters, handing it over. “I saw it fall off and﻿—” His voice died away in his throat, and his eyes became fixed upon one corner of the bag, where something damp and horrible was seeping darkly through.
-“Did you notice this ’ere corner when you picked it up?” asked the constable. He prodded it gingerly and looked at his fingers.
-“I don’t know﻿—no﻿—not particularly,” stammered Walters. “I didn’t notice anything. I﻿—I expect it burst when it hit the road.”
-
-===Chinese===
-
-这番厚颜无耻的抵赖差点让斯科特骑士说不出话。
-“天下竟有——”他喘着气。“你这彻头彻尾的大蠢货，我亲眼见它掉下去的，就在哈特菲尔德那头。我喊破了嗓子、按爆了喇叭。约莫你那顶置气门响得震天，别的什么都听不见。我好心好意把它捡起来，追着还你，你倒好，疯子一样狂奔，把我甩进警察手里。对路上的傻瓜行好，落的就这么点谢。”
-“那是另一码事，”警察说。“驾照，先生，请出示。”
-“拿去，”斯科特骑士恶狠狠地掏出驾照本。“我叫沃尔特斯。这是我最后一回多管闲事，你把宝押上。”
-“沃尔特斯，”巡警吃力地把详情记进本子，“和辛普金斯。传票不久便到。我估摸着，一个星期后，星期一前后，八九不离十。”
-“又四十先令打水漂，”辛普金斯先生拨弄着油门，哝哝道。“唉，算了，没法子。”
-“四十先令？”巡警嗤之以鼻。“想什么呢？危害公众的疯狂驾驶，就这个罪名。一人五英镑能脱身，算你们走运。”
-“哦，见鬼！”另一位狠踩起动杆。引擎轰然点火，沃尔特斯先生却机灵地把车一横，挡住诺顿的去路。
-“想溜，没门，”他恶声恶气地说。“把你那宝贝提包乖乖拿走，别废话。我告诉你，我亲眼见它掉的。”
-“注意言辞，”巡警刚开口，忽然察觉汽车协会员正异样地盯着提包，直给他使眼色。
-“怎么，”他追问，“那——那宝贝提包怎么回事来着？劳驾，先生，让我瞧瞧那只包，行不。”
-“与我无关，”沃尔特斯先生把包递过去。“我见它掉下来，就——”话音在他喉咙里消散，他的眼睛钉在提包的一角：一团又湿又可怕的东西，正黑黢黢地淌出来。
-“捡的时候，注意到这个角了么？”巡警问。他小心翼翼地戳了戳，看了看手指。
-“不知道——没——没特别留意，”沃尔特斯结结巴巴。“我什么也没见。我——我估摸着，是摔在路上摔破的。”
-
-===Original===
-
-The constable probed the split seam in silence, and then turned hurriedly round to wave away a couple of young women who had stopped to stare. The A.A. man peered curiously, and then started back with a sensation of sickness.
-“Ow, Gawd!” he gasped. “It’s curly﻿—it’s a woman’s.”
-“It’s not me,” screamed Simpkins. “I swear to heaven it’s not mine. This man’s trying to put it across me.”
-“Me?” gasped Walters. “Me? Why, you filthy, murdering brute, I tell you I saw it fall off your carrier. No wonder you blinded off when you saw me coming. Arrest him, constable. Take him away to prison﻿—”
-“Hullo, officer!” said a voice behind them. “What’s all the excitement? You haven’t seen a motorcyclist go by with a little bag on his carrier, I suppose?”
-A big open car with an unnaturally long bonnet had slipped up to them, silent as an owl. The whole agitated party with one accord turned upon the driver.
-“Would this be it, sir?”
-The motorist pushed off his goggles, disclosing a long, narrow nose and a pair of rather cynical-looking grey eyes.
-“It looks rather﻿—” he began; and then, catching sight of the horrid relic protruding from one corner, “In God’s name,” he enquired, “what’s that?”
-“That’s what we’d like to know, sir,” said the constable grimly.
-“H’m,” said the motorist, “I seem to have chosen an uncommonly suitable moment for enquirin’ after my bag. Tactless. To say now that it is not my bag is simple, though in no way convincing. As a matter of fact, it is not mine, and I may say that, if it had been, I should not have been at any pains to pursue it.”
-The constable scratched his head.
-“Both these gentlemen﻿—” he began.
-The two cyclists burst into simultaneous and heated disclaimers. By this time a small crowd had collected, which the A.A. scout helpfully tried to shoo away.
-“You’ll all ’ave to come with me to the station,” said the harassed constable. “Can’t stand ’ere ’oldin’ up the traffic. No tricks, now. You wheel them bikes, and I’ll come in the car with you, sir.”
-“But supposing I was to let her rip and kidnap you,” said the motorist, with a grin. “Where’d you be? Here,” he added, turning to the A.A. man, “can you handle this outfit?”
-“You bet,” said the scout, his eye running lovingly over the long sweep of the exhaust and the rakish lines of the car.
-“Right. Hop in. Now, officer, you can toddle along with the other suspects and keep an eye on them.
-
-===Chinese===
-
-巡警默默探查那道裂开的缝，随即急忙转身，挥手赶走两个停下围观的年轻女子。汽车协会员好奇地凑近，猛地缩回，一阵反胃。
-“哦，上帝！”他喘道。“是鬈发——是女人的。”
-“不是我，”辛普金斯尖叫。“我对天发誓不是我的。这家伙存心栽赃我。”
-“我？”沃尔特斯倒抽气。“我？你个肮脏的杀人畜生，我告诉你，我亲眼见它从你行李架上掉的。难怪你见我追来就溜。逮捕他，巡警。把他押进大牢——”
-“喂，警官！”身后一个声音说。“出什么事了，这么热闹？没碰见一个摩托骑士过去吧，行李架上带着只小提包？”
-一辆引擎盖长得超乎寻常的大敞篷车，猫头鹰般悄无声息地滑到他们身边。整群激动的人齐刷刷转向驾车人。
-“是这只么，先生？”
-驾车人推开风镜，露出一只狭长的鼻子和一双略显玩世的灰眼睛。
-“看着有点像——”他刚开口，窽见一角露出的那件可怖的遗物，“看在上帝份上，”他问，“那是什么？”
-“这正是我们想知道的，先生。”巡警面色铁青。
-“唔，”驾车人说，“我打听自己那只包，似乎挑了个再合适不过的时机。失礼了。现在再声明它不是我的包，话说来简单，却毫无说服力。不过事实如此：它不是我的；而且我可以说，倘若真是，我也犯不着费这么大劲追它。”
-巡警挠挠头。
-“这两位先生——”他刚开口。
-两个骑士同时炸了锅，火气十足地互相推卸。这时已围拢了一小群人，汽车协会巡路员好心地帮着驱赶。
-“你们都得跟我去趟警察局，”巡警不胜其烦。“不能站在这儿堵交通。都别耍花样。你们俩推车，先生，我坐你的车。”
-“可我要是猛踩油门，把你拐跑了怎么办？”驾车人咧嘴一笑。“你往哪儿搁？这样，”他转向汽车协会员，“这车你摆弄得来？”
-“包在我身上。”巡路员的目光爱怜地滑过那道修长的排气管和车身轻狂的线条。
-“好。上车。警官，你呢，同其余嫌疑犯一路慢慢走，看住他们。
-
-===Original===
-
-Wonderful head I’ve got for detail. By the way, that foot-brake’s on the fierce side. Don’t bully it, or you’ll surprise yourself.”
-The lock of the bag was forced at the police-station in the midst of an excitement unparalleled in the calm annals of Eaton Socon, and the dreadful contents laid reverently upon a table. Beyond a quantity of cheesecloth in which they had been wrapped, there was nothing to supply any clue to the mystery.
-“Now,” said the superintendent, “what do you gentlemen know about this?”
-“Nothing whatever,” said Mr. Simpkins, with a ghastly countenance, “except that this man tried to palm it off on me.”
-“I saw it fall off this man’s carrier just the other side of Hatfield,” repeated Mr. Walters firmly, “and I rode after him for thirty miles trying to stop him. That’s all I know about it, and I wish to God I’d never touched the beastly thing.”
-“Nor do I know anything about it personally,” said the car-owner, “but I fancy I know what it is.”
-“What’s that?” asked the superintendent sharply.
-“I rather imagine it’s the head of the Finsbury Park murder﻿—though, mind you, that’s only a guess.”
-“That’s just what I’ve been thinking myself,” agreed the superintendent, glancing at a daily paper which lay on his desk, its headlines lurid with the details of that very horrid crime, “and, if so, you are to be congratulated, constable, on a very important capture.”
-“Thank you, sir,” said the gratified officer, saluting.
-“Now I’d better take all your statements,” said the superintendent. “No, no; I’ll hear the constable first. Yes, Briggs?”
-The constable, the A.A. man, and the two motorcyclists having given their versions of the story, the superintendent turned to the motorist.
-“And what have you got to say about it?” he enquired. “First of all, your name and address.”
-The other produced a card, which the superintendent copied out and returned to him respectfully.
-“A bag of mine, containing some valuable jewellery, was stolen from my car yesterday, in Piccadilly,” began the motorist. “It is very much like this, but has a cipher lock. I made enquiries through Scotland Yard, and was informed today that a bag of precisely similar appearance had been cloak-roomed yesterday afternoon at Paddington, main line. I hurried round there, and was told by the clerk that just before the police warning came through the bag had been claimed by a man in motorcycling kit.
-
-===Chinese===
-
-我对细节的记性可是好得惊人。对了，那脚闸偏猛。别欺负它，不然有你好惊的。”
-提包的锁在警察局被撞开——伊顿索康平静的史册上前所未有的一场轰动——那可怖的内容物被恭恭敬敬地摆上一张桌子。除了包裹它们的一大块干酪布，再无一物可为这桩疑案提供提示。
-“那么，”所长说，“几位先生对此知道些什么？”
-“一无所知，”辛普金斯先生面如死灰，“只知道这人想把栽到我头上。”
-“我亲眼见它从这人行李架上掉下来，就在哈特菲尔德那头，”沃尔特斯先生坚定地重复，“我追了他三十英里想拦住他。我知道的就这些；只求上帝保佑我从没碰过这该死的东西。”
-“我本人也一无所知，”车主说，“不过我猜得到它是什么。”
-“是什么？”所长厉声问。
-“我倾向于认为，它是芬斯伯里公园凶案的头颅——不过提醒一句，纯属猜测。”
-“我也正这么想，”所长表示同意，窽了一眼摊在桌上的日报，大字标题把那桩骇人命案的细节渲染得触目惊心，“若果然如此，巡警，你立了一桩大功，值得道贺。”
-“谢谢您，长官。”这位受用的警官敬了个礼。
-“现在我最好把各位的口供都录了，”所长说。“不，不；先听巡警的。说吧，布里格斯？”
-巡警、汽车协会员和两名摩托骑士各自陈述完毕，所长转向车主。
-“您对此有何话说？”他问。“首先，尊姓大名，住址。”
-对方递出一张名片，所长抄录下来，恭恭敬敬递还。
-“昨天，我的一只提包在皮卡迪利被人从车上偷走，里面有些贵重珠宝，”车主开讲。“同这只非常相像，但装的是密码锁。我通过苏格兰场查询，今天获知：昨天下午，一只外观一模一样的包，被寄存在了帕丁顿总站的行李寄存处。我赶过去，售票员告诉我，警察的协查通知刚到之前，包被一个穿摩托车行头的男人取走了。
-
-===Original===
-
-A porter said he saw the man leave the station, and a loiterer observed him riding off on a motor-bicycle. That was about an hour before. It seemed pretty hopeless, as, of course, nobody had noticed even the make of the bike, let alone the number. Fortunately, however, there was a smart little girl. The smart little girl had been dawdling round outside the station, and had heard a motorcyclist ask a taxi-driver the quickest route to Finchley. I left the police hunting for the taxi-driver, and started off, and in Finchley I found an intelligent boy-scout. He had seen a motorcyclist with a bag on the carrier, and had waved and shouted to him that the strap was loose. The cyclist had got off and tightened the strap, and gone straight on up the road towards Chipping Barnet. The boy hadn’t been near enough to identify the machine﻿—the only thing he knew for certain was that it wasn’t a Douglas, his brother having one of that sort. At Barnet I got an odd little story of a man in a motor-coat who had staggered into a pub with a ghastly white face and drunk two double brandies and gone out and ridden off furiously. Number?﻿—of course not. The barmaid told me. *She* didn’t notice the number. After that it was a tale of furious driving all along the road. After Hatfield, I got the story of a road-race. And here we are.”
-“It seems to me my lord,” said the superintendent, “that the furious driving can’t have been all on one side.”
-“I admit it,” said the other, “though I do plead in extenuation that I spared the women and children and hit up the miles in the wide, open spaces. The point at the moment is﻿—”
-“Well, my lord,” said the superintendent, “I’ve got your story, and if it’s all right, it can be verified by enquiry at Paddington and Finchley and so on. Now, as for these two gentlemen﻿—”
-“It’s perfectly obvious,” broke in Mr. Walters, “the bag dropped off this man’s carrier, and when he saw me coming after him with it, he thought it was a good opportunity to saddle me with the cursed thing. Nothing could be clearer.”
-“It’s a lie,” said Mr. Simpkins. “Here’s this fellow has got hold of the bag I don’t say how, but I can guess﻿—and he has the bright idea of shoving the blame on me. It’s easy enough to *say* a thing’s fallen off a man’s carrier. Where’s the proof? Where’s the strap? If his story’s true, you’d find the broken strap on my bus.
-
-===Chinese===
-
-一个搬运工说，他见那人出了站；一个闲逛的人说，见他骑摩托车走了。那是一个钟头前的事。看着挺无望——当然，连车的牌子都没人留意，更别说车牌。所幸，有个机灵的小姑娘。机灵的小姑娘在站外磨蹭，听见一个摩托骑士向出租汽车司机打听去芬奇利的近路。我把找司机的事留给警察，自己出发了。在芬奇利，我遇到一个伶俐的童子军。他见过一个行李架上带提包的摩托骑士，还挥手喊话，提醒他皮带松了。骑士下车紧了皮带，径直朝奇平巴尼特方向去了。那男孩隔得远，认不出车型——他唯一有把握的是：那不是道格拉斯，因为他哥哥有一辆。到了巴尼特，我听到一桩小怪事：一个穿摩托风衣的男人，脸白得吓人，踉跄着闯进酒馆，灌下两杯双份白兰地，出门便狂奔而去。车号？——自然没人记得。是酒吧女招待告诉我的。她也没留意车号。再往后，一路都是疯狂驾驶的故事。过了哈特菲尔德，我听说的就是一场公路赛车了。然后，就到这儿了。”
-“照我看，爵爷，”所长说，“这疯狂驾驶，怕不是单方面的。”
-“我认，”对方说，“不过求个酌情：妇女儿童我一概让过，提速也挑在开阔地段。眼下的问题是——”
-“是，爵爷，”所长说，“您的话我记下了，如果属实，到帕丁顿、芬奇利等处一查便知。至于这两位先生——”
-“明摆着的事，”沃尔特斯先生插进来，“包是从这人行李架上掉的，他见我拎着包追来，觉得正好机会，把这倒霉玩意栽给我。再清楚不过了。”
-“撒谎，”辛普金斯先生说。“这家伙弄到了那只包——怎么弄到的我不说，可我猜得出——就起了妙想，把罪名推给我。说东西从谁车上掉下来，嘴一张就来。证据呢？皮带呢？他若说的是真话，我车上该找得到断皮带。包是在他车上——捆得结结实实。”
-
-===Original===
-
-The bag *was* on *his* machine﻿—tied on, tight.”
-“Yes, with string,” retorted the other. “If I’d gone and murdered someone and run off with their head, do you think I’d be such an ass as to tie it on with a bit of twopenny twine? The strap’s worked loose and fallen off on the road somewhere; that’s what’s happened to that.”
-“Well, look here,” said the man addressed as “my lord,” “I’ve got an idea for what it’s worth. Suppose, superintendent, you turn out as many of your men as you think adequate to keep an eye on three desperate criminals, and we all tool down to Hatfield together. I can take two in my bus at a pinch, and no doubt you have a police car. If this thing *did* fall off the carrier, somebody beside Mr. Walters may have seen it fall.”
-“They didn’t,” said Mr. Simpkins.
-“There wasn’t a soul,” said Mr. Walters, “but how do *you* know there wasn’t, eh? I thought you didn’t know anything about it.”
-“I mean, it didn’t fall off, so nobody *could* have seen it,” gasped the other.
-“Well, my lord,” said the superintendent, “I’m inclined to accept your suggestion, as it gives us a chance of enquiring into your story at the same time. Mind you, I’m not saying I doubt it, you being who you are. I’ve read about some of your detective work, my lord, and very smart I considered it. But, still, it wouldn’t be my duty not to get corroborative evidence if possible.”
-“Good egg! Quite right,” said his lordship. “Forward the light brigade. We can do it easily in﻿—that is to say, at the legal rate of progress it needn’t take us much over an hour and a half.”
----
-About three-quarters of an hour later, the racing car and the police car loped quietly side by side into Hatfield. Henceforward, the four-seater, in which Walters and Simpkins sat glaring at each other, took the lead, and presently Walters waved his hand and both cars came to a stop.
-“It was just about here, as near as I can remember, that it fell off,” he said. “Of course, there’s no trace of it now.”
-“You’re quite sure as there wasn’t a strap fell off with it?” suggested the superintendent, “because, you see, there must ’a’ been something holding it on.”
-“Of course there wasn’t a strap,” said Simpkins, white with passion. “You haven’t any business to ask him leading questions like that.”
-“Wait a minute,” said Walters slowly. “No, there was no strap.
-
-===Chinese===
-
-“是啊，用麻绳捆的，”对方反唇相讥。“我要真杀了人、带着人头跑路，你说我会蠢到拿两便士的麻线把它拴上？是皮带自己松了，掉在路上了；就这么回事。”
-“这样，”被称作“爵爷”的那位说，“我有个主意，值不值另说。所长，你派出你认为足以看住三个亡命徒的人手，咱们一齐开去哈特菲尔德。挤一挤我车能带俩，你们想必有警车。这东西若真从行李架上掉过，除了沃尔特斯先生，保不齐还有别人瞧见。”
-“没人瞧见。”辛普金斯先生说。
-“一个人影都没有，”沃尔特斯先生说，“可你怎么知道没有，嗯？我还当你一无所知呢。”
-“我是说，它没掉过，所以谁也瞧不见。”另一位喘着气。
-“好吧，爵爷，”所长说，“我倾向于接受您的提议——顺路也好查证您那番话。说明一句，我不是信不过您，以您的身份。您侦破的那些案子我读过几桩，爵爷，依我看漂亮得很。不过，能取佐证而不取，也非我职责所在。”
-“好极了！应该的，”爵爷道。“轻骑旅，前进。咱们轻轻松松就能——我是说，按法定车速，个把半小时尽够。”
----
-三刻钟后，赛车同警车并辔小跑，静静驶进哈特菲尔德。此后，沃尔特斯和辛普金斯怒目相向的四座车领了先；不多时沃尔特斯一挥手，两车齐停。
-“大约就在这儿，凭我记忆，它掉的。”他说。“当然，如今踪迹全无了。”
-“你拿得准，没有皮带跟着一起掉？”所长提示道，“要知道，总得有个东西绑着它。”
-“当然没有皮带，”辛普金斯气得发白。“你无权这样诱导性提问。”
-“慢着，”沃尔特斯缓缓地说。“没有，是没有皮带。可我隐约记得，前面约莫四分之一英里的路上，见过个什么东西。
-
-===Original===
-
-But I’ve got a sort of recollection of seeing something on the road about a quarter of a mile farther up.
-“It’s a lie!” screamed Simpkins. “He’s inventing it.”
-“Just about where we passed that man with the sidecar a minute or two ago,” said his lordship. “I told you we ought to have stopped and asked if we could help him, superintendent. Courtesy of the road, you know, and all that.”
-“He couldn’t have told us anything,” said the superintendent. “He’d probably only just stopped.”
-“I’m not so sure,” said the other. “Didn’t you notice what he was doing? Oh, dear, dear, where were your eyes? Hullo! here he comes.”
-He sprang out into the road and waved to the rider, who, seeing four policemen, thought it better to pull up.
-“Excuse me,” said his lordship. “Thought we’d just like to stop you and ask if you were all right, and all that sort of thing, you know. Wanted to stop in passing, throttle jammed open, couldn’t shut the confounded thing. Little trouble, what?”
-“Oh, yes, perfectly all right, thanks, except that I would be glad if you could spare a gallon of petrol. Tank came adrift. Beastly nuisance. Had a bit of a struggle. Happily, Providence placed a broken strap in my way and I’ve fixed it. Spilt a bit, though, where that bolt came off. Lucky not to have an explosion, but there’s a special cherub for motorcyclists.”
-“Strap, eh?” said the superintendent. “Afraid I’ll have to trouble you to let me have a look at that.”
-“What?” said the other. “And just as I’ve got the damned thing fixed? What﻿—? All right, dear, all right”﻿—to his passenger. “Is it something serious, officer?”
-“Afraid so, sir. Sorry to trouble you.”
-“Hi!” yelled one of the policemen, neatly fielding Mr. Simpkins as he was taking a dive over the back of the car. “No use doin’ that. You’re for it, my lad.”
-“No doubt about it,” said the superintendent triumphantly, snatching at the strap which the sidecar rider held out to him. “Here’s his name on it, ‘J. Simpkins,’ written on in ink as large as life. Very much obliged to *you* sir, I’m sure. You’ve helped us effect a very important capture.”
-“No! *Who* is it?” cried the girl in the sidecar. “How frightfully thrilling! Is it a murder?”
-“Look in your paper tomorrow, miss,” said the superintendent, “and you may see something. Here, Briggs, better put the handcuffs on him.”
-“And how about my tank?” said the man mournfully.
-
-===Chinese===
-
-“撒谎！”辛普金斯尖叫。“他瞎编的。”
-“差不多就是一两分钟前，我们超过那辆带边斗的地方。”爵爷说。“我早说过，该停下来问问要不要帮忙的，所长。路上讲个礼数，这一套嘛。”
-“他也说不出什么，”所长说。“估计刚停下。”
-“未必，”另一位说。“你们没注意他在干什么？哎呀呀，各位的眼睛都上哪儿去了？瞧！他来了。”
-他跳上路，朝那骑士挥手。骑士一见四名警察，觉得还是停下为妙。
-“冒昧，”爵爷说。“我们想着，停下来问问您一切可好，诸如此类，您知道的。本想路过就停的，油门卡死了，那玩意儿关不上。小小故障，是吧？”
-“哦，好得很，多谢，只求诸位能匀我一加仑汽油。油箱脱开了。烦死人了。折腾了一阵。幸亏上天开眼，半路赐我一根断皮带，正好派上用场。不过洒了点——就在那颗螺栓松脱的地方。没炸算万幸，摩托骑士自有专守护天使。”
-“皮带，嗯？”所长说。“恐怕得劳驾让我瞧上一瞧。”
-“什么？”对方说。“我刚把这破玩意弄好？什么——？好了，亲爱的，别急”——对边斗里的人说。“警官，事情严重么？”
-“只怕是，先生。打扰了。”
-“嗨！”一名警察大喊，辛普金斯先生正从车后扑出去，被他利落地一把接住。“跑是没用的。小子，你栽了。”
-“铁证如山，”所长得意地接过边斗骑士递来的皮带。“这不是他的名字么：‘J. 辛普金斯’，墨水写的，端端正正。实在感激不尽，先生。您帮我们拿下了一名要犯。”
-“不会吧！是谁呀？”边斗里的姑娘喊。“太刺激了！是凶杀案么？”
-“小姐，明儿看报纸吧，”所长说，“兴许有得瞧。布里格斯，给他上铐。”
-“那我的油箱怎么办？”那人哀哀地问。
-
-===Original===
-
-“It’s all right for you to be excited, Babs, but you’ll have to get out and help push.”
-“Oh, no,” said his lordship. “Here’s a strap. A *much* nicer strap. A really superior strap. And petrol. *And* a pocket-flask. Everything a young man ought to know. And, when you’re in town, mind you both look me up. Lord Peter Wimsey, 110A Piccadilly. Delighted to see you any time. Chin, chin!”
-“Cheerio!” said the other, wiping his lips and much mollified. “Only too charmed to be of use. Remember it in my favour, officer, next time you catch me speeding.”
-“Very fortunate we spotted him,” said the superintendent complacently, as they continued their way into Hatfield. “Quite providential, as you might say.”
----
-“I’ll come across with it,” said the wretched Simpkins, sitting handcuffed in the Hatfield police-station. “I swear to God I know nothing whatever about it﻿—about the murder, I mean. There’s a man I know who has a jewellery business in Birmingham. I don’t know him very well. In fact, I only met him at Southend last Easter, and we got pally. His name’s Owen﻿—Thomas Owen. He wrote me yesterday and said he’d accidentally left a bag in the cloakroom at Paddington and asked if I’d take it out﻿—he enclosed the ticket﻿—and bring it up next time I came that way. I’m in transport service, you see﻿—you’ve got my card﻿—and I’m always up and down the country. As it happened, I was just going up in that direction with this Norton, so I fetched the thing out at lunchtime and started off with it. I didn’t notice the date on the cloakroom ticket. I know there wasn’t anything to pay on it, so it can’t have been there long. Well, it all went just as you said up to Finchley, and there that boy told me my strap was loose and I went to tighten it up. And then I noticed that the corner of the bag was split, and it was damp﻿—and﻿—well, I saw what you saw. That sort of turned me over, and I lost my head. The only thing I could think of was to get rid of it, quick. I remembered there were a lot of lonely stretches on the Great North Road, so I cut the strap nearly through﻿—that was when I stopped for that drink at Barnet﻿—and then, when I thought there wasn’t anybody in sight, I just reached back and gave it a tug, and it went﻿—strap and all; I hadn’t put it through the slots. It fell off, just like a great weight dropping off my mind.
-
-===Chinese===
-
-“巴巴斯，你兴奋归兴奋，还得下车帮忙推车。”
-“哦，不必，”爵爷说。“这儿有根皮带。一根好得多的皮带。真正上等的皮带。还有汽油。还有一只随身酒壶。年轻郎君该会的样样齐备。对了，进城的时候，二位务必来找我。彼得·温西勋爵，皮卡迪利大街110A号（110A Piccadilly）。随时恭候。请了请了！”
-“多谢多谢！”那人抹抹嘴唇，气顺了大半。“能效劳荣幸之至。警官，下回抓我超速，记着这份情。”
-“亏得我们撞见了他，”一行人继续驶入哈特菲尔德，所长悠然自得。“可以说，纯属天意。”
----
-“我全招，”倒霉的辛普金斯戴着手铐坐在哈特菲尔德警察局里。“我对天发誓，这事我一无所知——我是说凶案。我认得一个人，在伯明翰做珠宝生意。交情不深。其实，去年复活节才在绍森德认识的，处得挺热络。他叫欧文——托马斯·欧文。他昨天写信给我，说自己把一只包误存在帕丁顿寄存处了，问我能不能取出来——票随信附上——改天路过捎过去。我是跑运输的，你们有我名片——常年全国各地跑。赶巧，我正要骑这辆诺顿北上，便午间把东西取了出来，带着上了路。寄存票上的日期我没细看。只记得不用补钱，想来存的时间不长。之后的一切，同您说的一样，直到芬奇利：那男孩提醒我皮带松了，我下车去紧。就在那时，我发觉包角裂了，还湿着——后来——我看见了你们看见的东西。这下我整个人都翻了，慌了神。一心只想快把这东西甩掉。我记得大北公路上有的是僻静路段，便把皮带几乎割断——就是我在巴尼特停下来喝酒那回——随后，看看四下没人，我伸手往后一拽，它就下去了——连皮带一块；我没把皮带穿过扣眼。它掉下去，就像一块大石头从我心上落了地。
-
-===Original===
-
-I suppose Walters must just have come round into sight as it fell. I had to slow down a mile or two farther on for some sheep going into a field, and then I heard him hooting at me﻿—and﻿—oh, my God!”
-He groaned, and buried his head in his hands.
-“I see,” said the Eaton Socon superintendent. “Well, that’s your statement. Now, about this Thomas Owen﻿—”
-“Oh,” cried Lord Peter Wimsey, “never mind Thomas Owen. He’s not the man you want. You can’t suppose that a bloke who’d committed a murder would want a fellow tailin’ after him to Birmingham with the head. It stands to reason that was intended to stay in Paddington cloakroom till the ingenious perpetrator had skipped, or till it was unrecognisable, or both. Which, by the way, is where we’ll find those family heirlooms of mine, which your engaging friend Mr. Owen lifted out of my car. Now, Mr. Simpkins, just pull yourself together and tell us who was standing next to you at the cloakroom when you took out that bag. Try hard to remember, because this jolly little island is no place for him, and he’ll be taking the next boat while we stand talking.
-“I can’t remember,” moaned Simpkins. “I didn’t notice. My head’s all in a whirl.”
-“Never mind. Go back. Think quietly. Make a picture of yourself getting off your machine﻿—leaning it up against something﻿—”
-“No, I put it on the stand.”
-“Good! That’s the way. Now, think﻿—you’re taking the cloakroom ticket out of your pocket and going up﻿—trying to attract the man’s attention.”
-“I couldn’t at first. There was an old lady trying to cloakroom a canary, and a very bustling man in a hurry with some golf-clubs. He was quite rude to a quiet little man with a﻿—by Jove! yes, a handbag like that one. Yes, that’s it. The timid man had had it on the counter quite a long time, and the big man pushed him aside. I don’t know what happened, quite, because mine was handed out to me just then. The big man pushed his luggage in front of both of us and I had to reach over it﻿—and I suppose﻿—yes, I must have taken the wrong one. Good God! Do you mean to say that that timid little insignificant-looking man was a murderer?”
-“Lots of ’em like that,” put in the Hatfield superintendent. “But what was he like﻿—come!”
-“He was only about five foot five, and he wore a soft hat and a long, dust-coloured coat.
-
-===Chinese===
-
-想必它掉下去的当口，沃尔特斯恰好转进了视野。往前一两英里，一群进圈的羊逼得我减速，接着我听见他在背后按喇叭——然后——哦，我的上帝！”
-他呻吟一声，双手抱头。
-“明白了，”伊顿索康的所长说。“好，这就是你的口供。那么，这位托马斯·欧文——”
-“哦，”彼得·温西勋爵喊道，“别管托马斯·欧文了。他要的不是你们要的人。你们想想，一个杀了人的家伙，会乐意让人拎着人头一路跟到伯明翰去么？按理，那东西就该在帕丁顿寄存处躺着——等足智多谋的凶手溜之大吉，或者等它面目全非，或者两样全等到。顺便说一句，我那几件传家宝也该在那儿——正是你那位可爱的朋友欧文先生从我车上提走的。好了，辛普金斯先生，打起精神，告诉我们：你取包的时候，寄存处里站在你旁边的是谁。使劲想——这座快活的小岛可不是他待的地方，咱们在这儿说句话的工夫，人家就该赶下一班船了。
-“记不得，”辛普金斯哀声说。“没留意。脑子一团乱。”
-“不要紧。回到那儿去。静静想。想象你自己下了车——把车靠在什么上——”
-“不是，我撑了车架。”
-“好！就是这个路子。现在想——你正从兜里掏寄存票，走上去——想法子引起那职员的注意。”
-“起初顾不上我。有个老太太要寄存一只金丝雀，还有个风风火火的家伙，赶时间，带着几根高尔夫球杆。他对一个安安静静的小个子男人相当粗鲁，那人提着一只——天哪！对了，一只跟那只一样的手提包。对，就是它。那胆怯的小个子把包在柜台上放了老半天，大块头把他挤到一边。后来怎样我不很清楚，因为我的包恰在那时递到了我手里。大块头把行李往我们俩面前一望，我只得探身去够——想来——是了，我准是拿错了。老天！你是说，那个胆小怕事、不起眼的小个子，是个杀人凶手？”
-“这种人多得很，”哈特菲尔德的所长插话。“他长什么样——快说！”
-“五英尺五上下，戴软呢帽，穿一件烟灰色的长大衣。相貌平平，眼睛偏凸、有点无神，我记得；可再见面认不认得出，没把握。哦，慢着！有一样我记得清清楚楚。他左眼底下有道怪疤——月牙形的。”
-
-===Original===
-
-He was very ordinary, with rather weak, prominent eyes, I think, but I’m not sure I should know him again. Oh, wait a minute! I do remember one thing. He had an odd scar﻿—crescent shaped﻿—under his left eye.”
-“That settles it,” said Lord Peter. “I thought as much. Did you recognise the﻿—the face when we took it out, superintendent? No? I did. It was Dahlia Dallmeyer, the actress, who is supposed to have sailed for America last week. And the short man with the crescent-shaped scar is her husband, Philip Storey. Sordid tale and all that. She ruined him, treated him like dirt, and was unfaithful to him, but it looks as though he had had the last word in the argument. And now, I imagine, the Law will have the last word with him. Get busy on the wires, superintendent, and you might ring up the Paddington people and tell ’em to let me have my bag before Mr. Thomas Owen tumbles to it that there’s been a slight mistake.”
-“Well, anyhow,” said Mr. Walters, extending a magnanimous hand to the abashed Mr. Simpkins, “it was a top-hole race﻿—well worth a summons. We must have a return match one of these days.”
----
-Early the following morning a little, insignificant-looking man stepped aboard the transatlantic liner *Volucria*. At the head of the gangway two men blundered into him. The younger of the two, who carried a small bag, was turning to apologise, when a light of recognition flashed across his face.
-“Why, if it isn’t Mr. Storey!” he exclaimed loudly. “Where are you off to? I haven’t seen you for an age.”
-“I’m afraid,” said Philip Storey, “I haven’t the pleasure﻿—”
-“Cut it out,” said the other, laughing. “I’d know that scar of yours anywhere. Going out to the States?”
-“Well, yes,” said the other, seeing that his acquaintance’s boisterous manner was attracting attention. “I beg your pardon. It’s Lord Peter Wimsey, isn’t it? Yes. I’m joining the wife out there.”
-“And how is she?” enquired Wimsey, steering the way into the bar and sitting down at a table. “Left last week, didn’t she? I saw it in the papers.”
-“Yes. She’s just cabled me to join her. We’re﻿—er﻿—taking a holiday in﻿—er﻿—the lakes. Very pleasant there in summer.”
-“Cabled you, did she? And so here we are on the same boat. Odd how things turn out, what? I only got my sailing orders at the last minute. Chasing criminals﻿—my hobby, you know.”
-“Oh, really?” Mr. Storey licked his lips.
-“Yes.
-
-===Chinese===
-
-“这就结了，”彼得勋爵说。“我料想正是。取出来的时候，你们认出那张——那张脸了么，所长？没有？我认出来了。是女演员达莉亚·达尔迈耶，报上说上周已经坐船去了美国。而那个带月牙疤的矮个子，是她丈夫菲利普·斯托里。又是那类肮脏故事。她毁了他，拿他当泥土作践，还对他不忠；不过这场争执，看来是他说了最后一句。而现在，我料想，法律要同他说最后一句了。所长，快发电报去；顺便给帕丁顿那边挂个电话，叫他们赶在托马斯·欧文先生醒悟出了一点小差错之前，把我的包还给我。”
-“不过话说回来，”沃尔特斯先生朝面红耳赤的辛普金斯先生豁达地伸出手，“那场比赛一流——吃张传票值了。哪天咱们再赛一场。”
----
-第二天清晨，一个不起眼的小个子男人登上跨洋邮轮“沃卢克里亚号”（*Volucria*）。舷梯顶上，两个男人撞上了他。较年轻的那位提着一只小提包，正要转身道歉，脸上忽然闪过认出对方的光。
-“哎呀，这不是斯托里先生么！”他高声嚷道。“这是上哪儿去？好久不见啦。”
-“抱歉，”菲利普·斯托里说，“我不记得有幸——”
-“装什么装，”对方笑道。“你那道疤，走到天边我也认得。去美国？”
-“呃，是，”对方见这位相识的大嗓门招来了目光。“恕我眼拙。您是彼得·温西勋爵，对吧？是的。我去同内子会合。”
-“她可好？”温西问，一边把人引进酒吧，拣张桌子坐下。“上周走的，是吧？报上看到了。”
-“是。她刚来电报叫我过去。我们——呃——去——呃——湖区度假。夏天那儿很宜人。”
-“来电报叫你，是么？瞧，咱们倒同了船。世事真是奇妙，是吧？我的船票临开船才定的。追捕罪犯——我的业余爱好，您知道。”
-“哦，是么？”斯托里先生舐了舐嘴唇。
-“是。
-
-===Original===
-
-This is Detective-Inspector Parker of Scotland Yard﻿—great pal of mine. Yes. Very unpleasant matter, annoying and all that. Bag that ought to have been reposin’ peacefully at Paddington Station turns up at Eaton Socon. No business there, what?”
-He smacked the bag on the table so violently that the lock sprang open.
-Storey leapt to his feet with a shriek, flinging his arms across the opening of the bag as though to hide its contents.
-“How did you get that?” he screamed. “Eaton Socon? It﻿—I never﻿—”
-“It’s mine,” said Wimsey quietly, as the wretched man sank back, realising that he had betrayed himself. “Some jewellery of my mother’s. What did you think it was?”
-Detective Parker touched his charge gently on the shoulder.
-“You needn’t answer that,” he said. “I arrest you, Philip Storey, for the murder of your wife. Anything that you say may be used against you.”
-
-===Chinese===
-
-这位是苏格兰场的帕克探长（Inspector Parker）——我的至交。是这么回事。很不愉快的案子，烦人归烦人。本该在帕丁顿车站安安稳稳躺着的提包，跑到了伊顿索康。它去那儿干什么呢，是吧？”
-他把提包砰地砸在桌上，力道之大，锁应声弹开。
-斯托里一声尖叫跳起来，双臂死死攜住包口，像要把里面的东西遮住。
-“你们怎么拿到它的？”他尖叫。“伊顿索康？它——我从没——”
-“它是我的，”温西平静地说，那可怜人瘫回椅中，明白自己露了馅。“家母的一些首饰。你还以为是什么？”
-侦探帕克轻轻按住被他逮捕的人的肩膀。
-“这个你不必回答。”他说。“菲利普·斯托里，你因谋杀你的妻子被逮捕了。你所说的任何话，都可能成为呈堂证供。”
 
 ## The Fascinating Problem of Uncle Meleager’s Will / 米拉格叔叔遗嘱的迷人难题
 ===Original===
@@ -3642,1133 +1971,738 @@ Mr. Bunter interposed.
 “若蒙大人不弃，”邦特先生说着，从口袋里摸出一张小纸，“请赏小人一个六字母的南非四足兽，Q打头。”
 **注**。—*填字游戏的答案见书末。*
 
-## The Learned Adventure of the Dragon’s Head / 龙首的博学奇遇
+## The Fantastic Horror of the Cat in the Bag / 袋中猫的骇人奇谭
 ===Original===
 
-“Uncle Peter!”
-“Half a jiff, Gherkins. No, I don’t think I’ll take the Catullus, Mr. Ffolliott. After all, thirteen guineas is a bit steep without either the title or the last folio, what? But you might send me round the Vitruvius and the *Satyricon* when they come in; I’d like to have a look at them, anyhow. Well, old man, what is it?”
-“Do come and look at these pictures, Uncle Peter. I’m sure it’s an awfully old book.”
-Lord Peter Wimsey sighed as he picked his way out of Mr. Ffolliott’s dark back shop, strewn with the flotsam and jetsam of many libraries. An unexpected outbreak of measles at Mr. Bultridge’s excellent preparatory school, coinciding with the absence of the Duke and Duchess of Denver on the Continent, had saddled his lordship with his ten-year-old nephew, Viscount St. George, more commonly known as Young Jerry, Jerrykins, or Pickled Gherkins. Lord Peter was not one of those born uncles who delight old nurses by their fascinating “way with” children. He succeeded, however, in earning tolerance on honourable terms by treating the young with the same scrupulous politeness which he extended to their elders. He therefore prepared to receive Gherkins’s discovery with respect, though a child’s taste was not to be trusted, and the book might quite well be some horror of woolly mezzotints or an inferior modern reprint adorned with leprous electros. Nothing much better was really to be expected from the “cheap shelf” exposed to the dust of the street.
-“Uncle! there’s a funny man here, with a great long nose and ears and a tail and dogs’ heads all over his body. *Monstrum hoc Cracoviae*﻿—that’s a monster, isn’t it? I should jolly well think it was. What’s *Cracoviae*, Uncle Peter?”
-“Oh,” said Lord Peter, greatly relieved, “the Krakow monster?” A portrait of that distressing infant certainly argued a respectable antiquity. “Let’s have a look. Quite right, it’s a very old book﻿—Münster’s *Cosmographia Universalis*. I’m glad you know good stuff when you see it, Gherkins. What’s the *Cosmographia* doing out here, Mr. Ffolliott, at five bob?”
-“Well, my lord,” said the bookseller, who had followed his customers to the door, “it’s in a very bad state, you see; covers loose and nearly all the double-page maps missing. It came in a few weeks ago﻿—dumped in with a collection we bought from a gentleman in Norfolk﻿—you’ll find his name in it﻿—Dr.
+The Great North Road wound away like a flat, steel-grey ribbon. Up it, with the sun and wind behind them, two black specks moved swiftly. To the yokel in charge of the hay-wagon they were only two of “they dratted motorcyclists,” as they barked and zoomed past him in rapid succession. A little farther on, a family man, driving delicately with a two-seater sidecar, grinned as the sharp rattle of the o.h.v. Norton was succeeded by the feline shriek of an angry Scott Flying-Squirrel. He, too, in bachelor days, had taken a side in that perennial feud. He sighed regretfully as he watched the racing machines dwindle away northwards.
+At that abominable and unexpected S-bend across the bridge above Hatfield, the Norton man, in the pride of his heart, turned to wave a defiant hand at his pursuer. In that second, the enormous bulk of a loaded charabanc loomed down upon him from the bridgehead. He wrenched himself away from it in a fierce wobble, and the Scott, cornering melodramatically, with left and right footrests alternately skimming the tarmac, gained a few triumphant yards. The Norton leapt forward with wide-open throttle. A party of children, seized with sudden panic, rushed helter-skelter across the road. The Scott lurched through them in drunken swerves. The road was clear, and the chase settled down once more.
+It is not known why motorists, who sing the joys of the open road, spend so much petrol every weekend grinding their way to Southend and Brighton and Margate, in the stench of each other’s exhausts, one hand on the horn and one foot on the brake, their eyes starting from their orbits in the nerve-racking search for cops, corners, blind turnings, and crossroad suicides. They ride in a baffled fury, hating each other. They arrive with shattered nerves and fight for parking places. They return, blinded by the headlights of fresh arrivals, whom they hate even worse than they hate each other. And all the time the Great North Road winds away like a long, flat, steel-grey ribbon﻿—a surface like a racetrack, without traps, without hedges, without side-roads, and without traffic. True, it leads to nowhere in particular; but, after all, one pub is very much like another.
+The tarmac reeled away, mile after mile.
 
 ===Chinese===
 
-“彼得叔叔！”
-“稍等一瞬，小黄瓜。不，卡图卢斯我看就算了，福利奥特先生。缺了书名页又缺末叶的东西，十三几尼终究贵了点，对吧？不过《建筑十书》和《萨蒂利孔》到货时给我送来；无论如何我想过过目。好了，老伙计，什么事？”
-“快来看这些图，彼得叔叔。我敢说这是本特别老的书。”
-彼得·温西勋爵叹了口气，从福利奥特先生那间昏暗的里店择路而出——店里四处堆着各家藏书的漂流残骸。布尔布里奇先生那所极好的预备学校意外暴发麻疹，恰逢丹佛公爵夫妇身在欧陆，爵爷便背上了一个包衢：他十岁的外甥圣乔治子爵——通称小杰里、杰里金，或者“脆黄瓜”。彼得勋爵不属于天生的叔叔那一类——靠迷人的“哄孩子的本事”博老保姆们欢心。不过他以体面的条件赢得了容忍：对幼者，他施以同长者一模一样的一丝不苟的礼貌。于是他准备郑重其事地验收小黄瓜的发现，虽说孩子的眼光信不得，那书也完全可能是一堆毛糊糊的锌版画恐怖，或者一部缀满斑驳电铸版的劣质现代重印本。说实在的，摆在临街扬尘的“廉价架”上，本也不该指望好过这个。
-“叔叔！这儿有个怪人，长鼻子大耳朵一条尾巴，浑身全是狗头。*Monstrum hoc Cracoviae*——这是怪物吧？我看像极了。*Cracoviae*是什么，彼得叔叔？”
-“哦，”彼得勋爵大松一口气，“克拉科夫怪物？”这幅叫人过目难忘的怪婴的画像，足证年代可观。“让我瞧瞧。没错，很老的书——明斯特的《宇宙通志》（*Cosmographia Universalis*）。小黄瓜，你能识货，我很高兴。《宇宙通志》怎么摆到这儿来了，福利奥特先生，才卖五先令？”
-“唉，爵爷，”书商跟着顾客走到门口，“您瞧，品相很糟；封面松脱，双页地图几乎全缺。几周前收进来的——混在一批我们从诺福克一位先生手里购进的藏书中——书里有他的名字——
+大北公路像一条扁平的钢灰色缎带蜿蜒远去。迎着背后的阳光与风，两个黑点在路上飞驰。在赶干草车的乡巴佬眼里，这两辆摩托车轰鸣着接连从身边掠过，不过是“那帮该死的摩托佬”里的两个。再往前些，一位拖家带口的男人，小心翼翼地驾着带双座边斗的摩托，咧嘴笑了：顶置气门诺顿的尖厉炸响过后，接上一辆狂怒的斯科特“飞鼠”那猫叫般的嘶鸣。他单身时，也曾在这场经年宿怨里站过队。他怅然叹息，望着那两辆赛车缩成远去的北影。
+在哈特菲尔德桥头那处可恶又出其不意的S形弯道上，诺顿骑士正得意扬扬，回头朝追兵挥了一挑衅的手。就在那一秒，一辆满载的游览大巴的庞大身躯从桥对面压了过来。他猛地一晃，死命挣开；斯科特戏剧性地拐过弯，左右脚踏交替擦着柏油路面，得意地抢进了几码。诺顿油门大开，一跃而出。一群孩子突然惊慌失措，四散奔过马路。斯科特东倒西歪、醉汉般蛇行着从他们中间穿过。路面清了，追逐重归胶着。
+没人说得清，高唱“畅行大道”之乐的开车人，为何每逢周末耗掉那么多汽油，在彼此的废气里一路蹭到绍森德、布莱顿、马盖特——一手按喇叭，一脚踩刹车，眼珠子瞪出眼眶，神经紧张地搜寻警察、弯道、盲区和路口上的亡命徒。他们憋着一腔无名的火赶路，彼此憎恨。到达时神经支离破碎，还要抢车位。回程又被新来者的车灯晃盲眼——对这帮人，他们恨得比对彼此还狠。而大北公路始终在那里，像一条绵长扁平的钢灰色缎带蜿蜒远去——路面如赛道，无陷阱，无树篱，无岔路，无车流。诚然，它不特别通向哪里；可话说回来，天下的酒馆本就大同小异。
+柏油路一英里又一英里地向后翻卷。
 
 ===Original===
 
-Conyers of Yelsall Manor. Of course, we might keep it and try to make up a complete copy when we get another example. But it’s rather out of our line, as you know, classical authors being our speciality. So we just put it out to go for what it would fetch in the status quo, as you might say.”
-“Oh, look!” broke in Gherkins. “Here’s a picture of a man being chopped up in little bits. What does it say about it?”
-“I thought you could read Latin.”
-“Well, but it’s all full of sort of pothooks. What do they mean?”
-“They’re just contractions,” said Lord Peter patiently. “ ‘*Solent quoque hujus insulae cultores*’﻿—it is the custom of the dwellers in this island, when they see their parents stricken in years and of no further use, to take them down into the marketplace and sell them to the cannibals, who kill them and eat them for food. This they do also with younger persons when they fall into any desperate sickness.”
-“Ha, ha!” said Mr. Ffolliott. “Rather sharp practice on the poor cannibals. They never got anything but tough old joints or diseased meat, eh?”
-“The inhabitants seem to have had thoroughly advanced notions of business,” agreed his lordship.
-The viscount was enthralled.
-“I *do* like this book,” he said; “could I buy it out of my pocket-money, please?”
-“Another problem for uncles,” thought Lord Peter, rapidly ransacking his recollections of the *Cosmographia* to determine whether any of its illustrations were indelicate; for he knew the duchess to be straitlaced. On consideration, he could only remember one that was dubious, and there was a sporting chance that the duchess might fail to light upon it.
-“Well,” he said judicially, “in your place, Gherkins, I should be inclined to buy it. It’s in a bad state, as Mr. Ffolliott has honourably told you﻿—otherwise, of course, it would be exceedingly valuable; but, apart from the lost pages, it’s a very nice clean copy, and certainly worth five shillings to you, if you think of starting a collection.”
-Till that moment, the viscount had obviously been more impressed by the cannibals than by the state of the margins, but the idea of figuring next term at Mr. Bultridge’s as a collector of rare editions had undeniable charm.
-“None of the other fellows collect books,” he said; “they collect stamps, mostly. I think stamps are rather ordinary, don’t you, Uncle Peter? I was rather thinking of giving up stamps. Mr.
+The sharp turn to the right at Baldock, the involute intricacies of Biggleswade, with its multiplication of signposts, gave temporary check, but brought the pursuer no nearer. Through Tempsford at full speed, with bellowing horn and exhaust, then, screaming like a hurricane past the R.A.C. post where the road forks in from Bedford. The Norton rider again glanced back; the Scott rider again sounded his horn ferociously. Flat as a chessboard, dyke and field revolved about the horizon.
+The constable at Eaton Socon was by no means an anti-motor fiend. In fact, he had just alighted from his push-bike to pass the time of day with the A.A. man on point duty at the crossroads. But he was just and God-fearing. The sight of two maniacs careering at seventy miles an hour into his protectorate was more than he could be expected to countenance﻿—the more, that the local magistrate happened to be passing at that very moment in a pony-trap. He advanced to the middle of the road, spreading his arms in a majestic manner. The Norton rider looked, saw the road beyond complicated by the pony-trap and a traction-engine, and resigned himself to the inevitable. He flung the throttle-lever back, stamped on his squealing brakes, and skidded to a standstill. The Scott, having had notice, came up mincingly, with a voice like a pleased kitten.
+“Now, then,” said the constable, in a tone of reproof, “ain’t you got no more sense than to come drivin’ into the town at a ’undred mile an hour. This ain’t Brooklands, you know. I never see anything like it. ’Ave to take your names and numbers, if *you* please. You’ll bear witness, Mr. Nadgett, as they was doin’ over eighty.”
+The A.A. man, after a swift glance over the two sets of handlebars to assure himself that the black sheep were not of his flock, said, with an air of impartial accuracy, “About sixty-six and a half, I should say, if you was to ask me in court.”
+“Look here, you blighter,” said the Scott man indignantly to the Norton man, “why the hell couldn’t you stop when you heard me hoot? I’ve been chasing you with your beastly bag nearly thirty miles. Why can’t you look after your own rotten luggage?”
+He indicated a small, stout bag, tied with string to his own carrier.
+“That?” said the Norton man, with scorn. “What do you mean? It’s not mine. Never saw it in my life.”
 
 ===Chinese===
 
-耶尔索尔庄园的康纳斯医生。当然，我们可以留着，等再收到一部凑成全帙。可这有点出我们的行当，您知道，古典名家才是本店的专长。所以就照原样摆出去，能卖几个算几个，您可以说。”
-“哦，看！”小黄瓜插话。“这有张图，一个人被剁成小块。上面说什么？”
-“我还当你能读拉丁文。”
-“能啊，可满页都是弯弯钩钩。什么意思？”
-“那不过是缩写，”彼得勋爵耐心地说。“‘*Solent quoque hujus insulae cultores*’——此岛居民习于：见父母年迈无用，便带往集市，卖给食人族；食人族杀之，以为食粮。后辈若染不治之症，他们亦照此办理。”
-“哈哈！”福利奥特先生说。“对可怜的食人族可够精的。到手的净是嚼不动的老肉、病肉，嗯？”
-“这岛民的生意经，看来是相当前卫，”爵爷表示同意。
-子爵听入了迷。
-“我太喜欢这书了，”他说；“能用我的零花钱买下么，求您？”
-“又一道叔叔的难题，”彼得勋爵心想，一面飞快翻检自己对《宇宙通志》的记忆，看有没有不雅的插图——他知道公爵夫人古板。想来想去，可疑的只记得一幅，而公爵夫人未必偏偏翻到它，这把赌可以打。
-“这个嘛，”他摆出裁决的口气，“我要是你，小黄瓜，就倾向买下。品相不佳，福利奥特先生已如实相告——不然当然价值不菲；但除去缺页，这是很干净的一部好本子；你若打算搞收藏，五先令绝对值。”
-到那一刻为止，子爵显然对食人族的印象远比对书边品相深；可下学期以珍本收藏家的身份现身布尔布里奇先生的学校——这个前景自有不容否认的魅力。
-“别的家伙没一个藏书，”他说；“多半集邮。我觉得邮票太平常了，你说呢，彼得叔叔？我正想放弃集邮呢。
+鲍尔多克那个向右的急弯，比格尔兹韦德那迷宫般的盘错路网连同密密的路牌，暂时延缓了这场追逐，却没让追兵拉近分毫。全速穿过坦普斯福德，喇叭与排气管一路咆哮；随后飓风般嘶叫着掠过公路从贝德福德分岔而来的皇家汽车会哨站。诺顿骑士又回头看了一眼；斯科特骑士又狠狠按了一通喇叭。沟渠与田野平得像棋盘，绕着地平线旋转。
+伊顿索康的巡警绝非仇视摩托车的恶神。事实上，他刚从自行车上下来，正同在十字路口值勤的汽车协会员寒暄。可他公正而敬畏上帝。两个疯子以每小时七十英里的速度冲进他的辖区——这一幕，超出了他的职责所能容忍的限度；更何况，本地治安法官恰在此时乘轻便马车经过。他走到路中央，威严地张开双臂。诺顿骑士一看，见前方路上又有马车和蒸汽压路机撞在一起，只得认命。他把油门杆一推到底，踩响尖啸的刹车，一个甩尾停住。斯科特得了信儿，迈着碎步上来，嗓音像只得意的猫崽。
+“喂，”巡警用训诫的口吻说，“你们就不能长点脑子，一百英里的时速往镇里冲？这儿可不是布鲁克兰兹赛道，知道么。我从没见过这阵仗。对不住，得记下二位的大名和车号。纳吉特先生，请你作证，他们开过了八十。”
+汽车协会员飞快扫了一眼两组车把，确认这两只害群之马不属于自家羊群，便摆出公正精确的气派说：“要上法庭问我嘛，我该说，六十六英里半左右。”
+“我说，你这混蛋，”斯科特骑士愤愤地冲诺顿骑士说，“听见我按喇叭，你他妈就不能停停？拖着你那只该死的提包，我追了你快三十英里。自己的破行李就不能自己照管好？”
+他指了指用绳子系在自己行李架上的那只矮墩墩的小提包。
+“那个？”诺顿骑士一脸不屑。“什么意思？不是我的。这辈子没见过。”
 
 ===Original===
 
-Porter, who takes us for history, has got a lot of books like yours, and he is a splendid man at footer.”
-Rightly interpreting this reference to Mr. Porter, Lord Peter gave it as his opinion that book-collecting could be a perfectly manly pursuit. Girls, he said, practically never took it up, because it meant so much learning about dates and typefaces and other technicalities which called for a masculine brain.
-“Besides,” he added, “it’s a very interesting book in itself, you know. Well worth dipping into.”
-“I’ll take it, please,” said the viscount, blushing a little at transacting so important and expensive a piece of business; for the duchess did not encourage lavish spending by little boys, and was strict in the matter of allowances.
-Mr. Ffolliott bowed, and took the *Cosmographia* away to wrap it up.
-“Are you all right for cash?” enquired Lord Peter discreetly. “Or can I be of temporary assistance?”
-“No, thank you, uncle; I’ve got Aunt Mary’s half-crown and four shillings of my pocket-money, because, you see, with the measles happening, we didn’t have our dormitory spread, and I was saving up for that.”
-The business being settled in this gentlemanly manner, and the budding bibliophile taking personal and immediate charge of the stout, square volume, a taxi was chartered which, in due course of traffic delays, brought the *Cosmographia* to 110A Piccadilly.
+This barefaced denial threatened to render the Scott rider speechless.
+“Of all the﻿—” he gasped. “Why, you crimson idiot, I saw it fall off, just the other side of Hatfield. I yelled and blew like fury. I suppose that overhead gear of yours makes so much noise you can’t hear anything else. I take the trouble to pick the thing up, and go after you, and all you do is to race off like a lunatic and run me into a cop. Fat lot of thanks one gets for trying to be decent to fools on the road.”
+“That ain’t neither here nor there,” said the policeman. “Your license, please, sir.”
+“Here you are,” said the Scott man, ferociously flapping out his pocketbook. “My name’s Walters, and it’s the last time I’ll try to do anybody a good turn, you can lay your shirt.”
+“Walters,” said the constable, entering the particulars laboriously in his notebook, “and Simpkins. You’ll ’ave your summonses in doo course. It’ll be for about a week ’ence, on Monday or thereabouts, I shouldn’t wonder.”
+“Another forty bob gone west,” growled Mr. Simpkins, toying with his throttle. “Oh, well, can’t be helped, I suppose.”
+“Forty bob?” snorted the constable. “What do *you* think? Furious driving to the common danger, that’s wot it is. You’ll be lucky to get off with five quid apiece.”
+“Oh, blast!” said the other, stamping furiously on the kick-starter. The engine roared into life, but Mr. Walters dexterously swung his machine across the Norton’s path.
+“Oh, no, you don’t,” he said viciously. “You jolly well take your bleeding bag, and no nonsense. I tell you, I *saw* it fall off.”
+“Now, no language,” began the constable, when he suddenly became aware that the A.A. man was staring in a very odd manner at the bag and making signs to him.
+“ ’Ullo,” he demanded, “wot’s the matter with the﻿—bleedin’ bag, did you say? ’Ere, I’d like to ’ave a look at that ’ere bag, sir, if you don’t mind.”
+“It’s nothing to do with me,” said Mr. Walters, handing it over. “I saw it fall off and﻿—” His voice died away in his throat, and his eyes became fixed upon one corner of the bag, where something damp and horrible was seeping darkly through.
+“Did you notice this ’ere corner when you picked it up?” asked the constable. He prodded it gingerly and looked at his fingers.
+“I don’t know﻿—no﻿—not particularly,” stammered Walters. “I didn’t notice anything. I﻿—I expect it burst when it hit the road.”
+
+===Chinese===
+
+这番厚颜无耻的抵赖差点让斯科特骑士说不出话。
+“天下竟有——”他喘着气。“你这彻头彻尾的大蠢货，我亲眼见它掉下去的，就在哈特菲尔德那头。我喊破了嗓子、按爆了喇叭。约莫你那顶置气门响得震天，别的什么都听不见。我好心好意把它捡起来，追着还你，你倒好，疯子一样狂奔，把我甩进警察手里。对路上的傻瓜行好，落的就这么点谢。”
+“那是另一码事，”警察说。“驾照，先生，请出示。”
+“拿去，”斯科特骑士恶狠狠地掏出驾照本。“我叫沃尔特斯。这是我最后一回多管闲事，你把宝押上。”
+“沃尔特斯，”巡警吃力地把详情记进本子，“和辛普金斯。传票不久便到。我估摸着，一个星期后，星期一前后，八九不离十。”
+“又四十先令打水漂，”辛普金斯先生拨弄着油门，哝哝道。“唉，算了，没法子。”
+“四十先令？”巡警嗤之以鼻。“想什么呢？危害公众的疯狂驾驶，就这个罪名。一人五英镑能脱身，算你们走运。”
+“哦，见鬼！”另一位狠踩起动杆。引擎轰然点火，沃尔特斯先生却机灵地把车一横，挡住诺顿的去路。
+“想溜，没门，”他恶声恶气地说。“把你那宝贝提包乖乖拿走，别废话。我告诉你，我亲眼见它掉的。”
+“注意言辞，”巡警刚开口，忽然察觉汽车协会员正异样地盯着提包，直给他使眼色。
+“怎么，”他追问，“那——那宝贝提包怎么回事来着？劳驾，先生，让我瞧瞧那只包，行不。”
+“与我无关，”沃尔特斯先生把包递过去。“我见它掉下来，就——”话音在他喉咙里消散，他的眼睛钉在提包的一角：一团又湿又可怕的东西，正黑黢黢地淌出来。
+“捡的时候，注意到这个角了么？”巡警问。他小心翼翼地戳了戳，看了看手指。
+“不知道——没——没特别留意，”沃尔特斯结结巴巴。“我什么也没见。我——我估摸着，是摔在路上摔破的。”
+
+===Original===
+
+The constable probed the split seam in silence, and then turned hurriedly round to wave away a couple of young women who had stopped to stare. The A.A. man peered curiously, and then started back with a sensation of sickness.
+“Ow, Gawd!” he gasped. “It’s curly﻿—it’s a woman’s.”
+“It’s not me,” screamed Simpkins. “I swear to heaven it’s not mine. This man’s trying to put it across me.”
+“Me?” gasped Walters. “Me? Why, you filthy, murdering brute, I tell you I saw it fall off your carrier. No wonder you blinded off when you saw me coming. Arrest him, constable. Take him away to prison﻿—”
+“Hullo, officer!” said a voice behind them. “What’s all the excitement? You haven’t seen a motorcyclist go by with a little bag on his carrier, I suppose?”
+A big open car with an unnaturally long bonnet had slipped up to them, silent as an owl. The whole agitated party with one accord turned upon the driver.
+“Would this be it, sir?”
+The motorist pushed off his goggles, disclosing a long, narrow nose and a pair of rather cynical-looking grey eyes.
+“It looks rather﻿—” he began; and then, catching sight of the horrid relic protruding from one corner, “In God’s name,” he enquired, “what’s that?”
+“That’s what we’d like to know, sir,” said the constable grimly.
+“H’m,” said the motorist, “I seem to have chosen an uncommonly suitable moment for enquirin’ after my bag. Tactless. To say now that it is not my bag is simple, though in no way convincing. As a matter of fact, it is not mine, and I may say that, if it had been, I should not have been at any pains to pursue it.”
+The constable scratched his head.
+“Both these gentlemen﻿—” he began.
+The two cyclists burst into simultaneous and heated disclaimers. By this time a small crowd had collected, which the A.A. scout helpfully tried to shoo away.
+“You’ll all ’ave to come with me to the station,” said the harassed constable. “Can’t stand ’ere ’oldin’ up the traffic. No tricks, now. You wheel them bikes, and I’ll come in the car with you, sir.”
+“But supposing I was to let her rip and kidnap you,” said the motorist, with a grin. “Where’d you be? Here,” he added, turning to the A.A. man, “can you handle this outfit?”
+“You bet,” said the scout, his eye running lovingly over the long sweep of the exhaust and the rakish lines of the car.
+“Right. Hop in. Now, officer, you can toddle along with the other suspects and keep an eye on them.
+
+===Chinese===
+
+巡警默默探查那道裂开的缝，随即急忙转身，挥手赶走两个停下围观的年轻女子。汽车协会员好奇地凑近，猛地缩回，一阵反胃。
+“哦，上帝！”他喘道。“是鬈发——是女人的。”
+“不是我，”辛普金斯尖叫。“我对天发誓不是我的。这家伙存心栽赃我。”
+“我？”沃尔特斯倒抽气。“我？你个肮脏的杀人畜生，我告诉你，我亲眼见它从你行李架上掉的。难怪你见我追来就溜。逮捕他，巡警。把他押进大牢——”
+“喂，警官！”身后一个声音说。“出什么事了，这么热闹？没碰见一个摩托骑士过去吧，行李架上带着只小提包？”
+一辆引擎盖长得超乎寻常的大敞篷车，猫头鹰般悄无声息地滑到他们身边。整群激动的人齐刷刷转向驾车人。
+“是这只么，先生？”
+驾车人推开风镜，露出一只狭长的鼻子和一双略显玩世的灰眼睛。
+“看着有点像——”他刚开口，窽见一角露出的那件可怖的遗物，“看在上帝份上，”他问，“那是什么？”
+“这正是我们想知道的，先生。”巡警面色铁青。
+“唔，”驾车人说，“我打听自己那只包，似乎挑了个再合适不过的时机。失礼了。现在再声明它不是我的包，话说来简单，却毫无说服力。不过事实如此：它不是我的；而且我可以说，倘若真是，我也犯不着费这么大劲追它。”
+巡警挠挠头。
+“这两位先生——”他刚开口。
+两个骑士同时炸了锅，火气十足地互相推卸。这时已围拢了一小群人，汽车协会巡路员好心地帮着驱赶。
+“你们都得跟我去趟警察局，”巡警不胜其烦。“不能站在这儿堵交通。都别耍花样。你们俩推车，先生，我坐你的车。”
+“可我要是猛踩油门，把你拐跑了怎么办？”驾车人咧嘴一笑。“你往哪儿搁？这样，”他转向汽车协会员，“这车你摆弄得来？”
+“包在我身上。”巡路员的目光爱怜地滑过那道修长的排气管和车身轻狂的线条。
+“好。上车。警官，你呢，同其余嫌疑犯一路慢慢走，看住他们。
+
+===Original===
+
+Wonderful head I’ve got for detail. By the way, that foot-brake’s on the fierce side. Don’t bully it, or you’ll surprise yourself.”
+The lock of the bag was forced at the police-station in the midst of an excitement unparalleled in the calm annals of Eaton Socon, and the dreadful contents laid reverently upon a table. Beyond a quantity of cheesecloth in which they had been wrapped, there was nothing to supply any clue to the mystery.
+“Now,” said the superintendent, “what do you gentlemen know about this?”
+“Nothing whatever,” said Mr. Simpkins, with a ghastly countenance, “except that this man tried to palm it off on me.”
+“I saw it fall off this man’s carrier just the other side of Hatfield,” repeated Mr. Walters firmly, “and I rode after him for thirty miles trying to stop him. That’s all I know about it, and I wish to God I’d never touched the beastly thing.”
+“Nor do I know anything about it personally,” said the car-owner, “but I fancy I know what it is.”
+“What’s that?” asked the superintendent sharply.
+“I rather imagine it’s the head of the Finsbury Park murder﻿—though, mind you, that’s only a guess.”
+“That’s just what I’ve been thinking myself,” agreed the superintendent, glancing at a daily paper which lay on his desk, its headlines lurid with the details of that very horrid crime, “and, if so, you are to be congratulated, constable, on a very important capture.”
+“Thank you, sir,” said the gratified officer, saluting.
+“Now I’d better take all your statements,” said the superintendent. “No, no; I’ll hear the constable first. Yes, Briggs?”
+The constable, the A.A. man, and the two motorcyclists having given their versions of the story, the superintendent turned to the motorist.
+“And what have you got to say about it?” he enquired. “First of all, your name and address.”
+The other produced a card, which the superintendent copied out and returned to him respectfully.
+“A bag of mine, containing some valuable jewellery, was stolen from my car yesterday, in Piccadilly,” began the motorist. “It is very much like this, but has a cipher lock. I made enquiries through Scotland Yard, and was informed today that a bag of precisely similar appearance had been cloak-roomed yesterday afternoon at Paddington, main line. I hurried round there, and was told by the clerk that just before the police warning came through the bag had been claimed by a man in motorcycling kit.
+
+===Chinese===
+
+我对细节的记性可是好得惊人。对了，那脚闸偏猛。别欺负它，不然有你好惊的。”
+提包的锁在警察局被撞开——伊顿索康平静的史册上前所未有的一场轰动——那可怖的内容物被恭恭敬敬地摆上一张桌子。除了包裹它们的一大块干酪布，再无一物可为这桩疑案提供提示。
+“那么，”所长说，“几位先生对此知道些什么？”
+“一无所知，”辛普金斯先生面如死灰，“只知道这人想把栽到我头上。”
+“我亲眼见它从这人行李架上掉下来，就在哈特菲尔德那头，”沃尔特斯先生坚定地重复，“我追了他三十英里想拦住他。我知道的就这些；只求上帝保佑我从没碰过这该死的东西。”
+“我本人也一无所知，”车主说，“不过我猜得到它是什么。”
+“是什么？”所长厉声问。
+“我倾向于认为，它是芬斯伯里公园凶案的头颅——不过提醒一句，纯属猜测。”
+“我也正这么想，”所长表示同意，窽了一眼摊在桌上的日报，大字标题把那桩骇人命案的细节渲染得触目惊心，“若果然如此，巡警，你立了一桩大功，值得道贺。”
+“谢谢您，长官。”这位受用的警官敬了个礼。
+“现在我最好把各位的口供都录了，”所长说。“不，不；先听巡警的。说吧，布里格斯？”
+巡警、汽车协会员和两名摩托骑士各自陈述完毕，所长转向车主。
+“您对此有何话说？”他问。“首先，尊姓大名，住址。”
+对方递出一张名片，所长抄录下来，恭恭敬敬递还。
+“昨天，我的一只提包在皮卡迪利被人从车上偷走，里面有些贵重珠宝，”车主开讲。“同这只非常相像，但装的是密码锁。我通过苏格兰场查询，今天获知：昨天下午，一只外观一模一样的包，被寄存在了帕丁顿总站的行李寄存处。我赶过去，售票员告诉我，警察的协查通知刚到之前，包被一个穿摩托车行头的男人取走了。
+
+===Original===
+
+A porter said he saw the man leave the station, and a loiterer observed him riding off on a motor-bicycle. That was about an hour before. It seemed pretty hopeless, as, of course, nobody had noticed even the make of the bike, let alone the number. Fortunately, however, there was a smart little girl. The smart little girl had been dawdling round outside the station, and had heard a motorcyclist ask a taxi-driver the quickest route to Finchley. I left the police hunting for the taxi-driver, and started off, and in Finchley I found an intelligent boy-scout. He had seen a motorcyclist with a bag on the carrier, and had waved and shouted to him that the strap was loose. The cyclist had got off and tightened the strap, and gone straight on up the road towards Chipping Barnet. The boy hadn’t been near enough to identify the machine﻿—the only thing he knew for certain was that it wasn’t a Douglas, his brother having one of that sort. At Barnet I got an odd little story of a man in a motor-coat who had staggered into a pub with a ghastly white face and drunk two double brandies and gone out and ridden off furiously. Number?﻿—of course not. The barmaid told me. *She* didn’t notice the number. After that it was a tale of furious driving all along the road. After Hatfield, I got the story of a road-race. And here we are.”
+“It seems to me my lord,” said the superintendent, “that the furious driving can’t have been all on one side.”
+“I admit it,” said the other, “though I do plead in extenuation that I spared the women and children and hit up the miles in the wide, open spaces. The point at the moment is﻿—”
+“Well, my lord,” said the superintendent, “I’ve got your story, and if it’s all right, it can be verified by enquiry at Paddington and Finchley and so on. Now, as for these two gentlemen﻿—”
+“It’s perfectly obvious,” broke in Mr. Walters, “the bag dropped off this man’s carrier, and when he saw me coming after him with it, he thought it was a good opportunity to saddle me with the cursed thing. Nothing could be clearer.”
+“It’s a lie,” said Mr. Simpkins. “Here’s this fellow has got hold of the bag I don’t say how, but I can guess﻿—and he has the bright idea of shoving the blame on me. It’s easy enough to *say* a thing’s fallen off a man’s carrier. Where’s the proof? Where’s the strap? If his story’s true, you’d find the broken strap on my bus.
+
+===Chinese===
+
+一个搬运工说，他见那人出了站；一个闲逛的人说，见他骑摩托车走了。那是一个钟头前的事。看着挺无望——当然，连车的牌子都没人留意，更别说车牌。所幸，有个机灵的小姑娘。机灵的小姑娘在站外磨蹭，听见一个摩托骑士向出租汽车司机打听去芬奇利的近路。我把找司机的事留给警察，自己出发了。在芬奇利，我遇到一个伶俐的童子军。他见过一个行李架上带提包的摩托骑士，还挥手喊话，提醒他皮带松了。骑士下车紧了皮带，径直朝奇平巴尼特方向去了。那男孩隔得远，认不出车型——他唯一有把握的是：那不是道格拉斯，因为他哥哥有一辆。到了巴尼特，我听到一桩小怪事：一个穿摩托风衣的男人，脸白得吓人，踉跄着闯进酒馆，灌下两杯双份白兰地，出门便狂奔而去。车号？——自然没人记得。是酒吧女招待告诉我的。她也没留意车号。再往后，一路都是疯狂驾驶的故事。过了哈特菲尔德，我听说的就是一场公路赛车了。然后，就到这儿了。”
+“照我看，爵爷，”所长说，“这疯狂驾驶，怕不是单方面的。”
+“我认，”对方说，“不过求个酌情：妇女儿童我一概让过，提速也挑在开阔地段。眼下的问题是——”
+“是，爵爷，”所长说，“您的话我记下了，如果属实，到帕丁顿、芬奇利等处一查便知。至于这两位先生——”
+“明摆着的事，”沃尔特斯先生插进来，“包是从这人行李架上掉的，他见我拎着包追来，觉得正好机会，把这倒霉玩意栽给我。再清楚不过了。”
+“撒谎，”辛普金斯先生说。“这家伙弄到了那只包——怎么弄到的我不说，可我猜得出——就起了妙想，把罪名推给我。说东西从谁车上掉下来，嘴一张就来。证据呢？皮带呢？他若说的是真话，我车上该找得到断皮带。包是在他车上——捆得结结实实。”
+
+===Original===
+
+The bag *was* on *his* machine﻿—tied on, tight.”
+“Yes, with string,” retorted the other. “If I’d gone and murdered someone and run off with their head, do you think I’d be such an ass as to tie it on with a bit of twopenny twine? The strap’s worked loose and fallen off on the road somewhere; that’s what’s happened to that.”
+“Well, look here,” said the man addressed as “my lord,” “I’ve got an idea for what it’s worth. Suppose, superintendent, you turn out as many of your men as you think adequate to keep an eye on three desperate criminals, and we all tool down to Hatfield together. I can take two in my bus at a pinch, and no doubt you have a police car. If this thing *did* fall off the carrier, somebody beside Mr. Walters may have seen it fall.”
+“They didn’t,” said Mr. Simpkins.
+“There wasn’t a soul,” said Mr. Walters, “but how do *you* know there wasn’t, eh? I thought you didn’t know anything about it.”
+“I mean, it didn’t fall off, so nobody *could* have seen it,” gasped the other.
+“Well, my lord,” said the superintendent, “I’m inclined to accept your suggestion, as it gives us a chance of enquiring into your story at the same time. Mind you, I’m not saying I doubt it, you being who you are. I’ve read about some of your detective work, my lord, and very smart I considered it. But, still, it wouldn’t be my duty not to get corroborative evidence if possible.”
+“Good egg! Quite right,” said his lordship. “Forward the light brigade. We can do it easily in﻿—that is to say, at the legal rate of progress it needn’t take us much over an hour and a half.”
 ---
-“And who, Bunter, is Mr. Wilberforce Pope?”
-“I do not think we know the gentleman, my lord. He is asking to see your lordship for a few minutes on business.”
-“He probably wants me to find a lost dog for his maiden aunt. What it is to have acquired a reputation as a sleuth! Show him in. Gherkins, if this good gentleman’s business turns out to be private, you’d better retire into the dining-room.”
-“Yes, Uncle Peter,” said the viscount dutifully. He was extended on his stomach on the library hearthrug, laboriously picking his way through the more exciting-looking bits of the *Cosmographia*, with the aid of Messrs. Lewis & Short, whose monumental compilation he had hitherto looked upon as a barbarous invention for the annoyance of upper forms.
-Mr. Wilberforce Pope turned out to be a rather plump, fair gentleman in the late thirties, with a prematurely bald forehead, horn-rimmed spectacles, and an engaging manner.
-“You will excuse my intrusion, won’t you?” he began.
+About three-quarters of an hour later, the racing car and the police car loped quietly side by side into Hatfield. Henceforward, the four-seater, in which Walters and Simpkins sat glaring at each other, took the lead, and presently Walters waved his hand and both cars came to a stop.
+“It was just about here, as near as I can remember, that it fell off,” he said. “Of course, there’s no trace of it now.”
+“You’re quite sure as there wasn’t a strap fell off with it?” suggested the superintendent, “because, you see, there must ’a’ been something holding it on.”
+“Of course there wasn’t a strap,” said Simpkins, white with passion. “You haven’t any business to ask him leading questions like that.”
+“Wait a minute,” said Walters slowly. “No, there was no strap.
 
 ===Chinese===
 
-波特先生——教我们历史的——有好多您这样的书，他还是踢足球的一把好手。”
-彼得勋爵准确地解读了这句关于波特先生的考语，发表意见说：藏书完全可以是一种有男子气的营生。女孩子，他说，几乎从不染指，因为这需要大量钻研年代、字体和种种技术名目，非男性头脑不可。
-“再说了，”他补充，“这书本身就非常有趣，你知道。很值得随时翻翻。”
-“我买了，劳驾。”子爵说，经手这样一桩重大而破费的买卖，脸微微红了——公爵夫人不鼓励小孩子大手大脚，零用钱上管得极严。
-福利奥特先生一躬身，把《宇宙通志》拿去打包。
-“现钱够么？”彼得勋爵婉转地问。“要不要我暂且周转一下？”
-“不用，谢谢叔叔；我有玛丽姑妈给的半克朗，还有零花钱里的四先令——您知道，赶上闹麻疹，宿舍茶会没开成，那笔钱我正省着呢。”
-买卖以这般君子风度成交，崭露头角的爱书人亲自即时抱起那部厚实的方本书，一辆出租汽车被雇下，照例一路堵着，终于把《宇宙通志》送到了皮卡迪利大街110A号（110A Piccadilly）。
+“是啊，用麻绳捆的，”对方反唇相讥。“我要真杀了人、带着人头跑路，你说我会蠢到拿两便士的麻线把它拴上？是皮带自己松了，掉在路上了；就这么回事。”
+“这样，”被称作“爵爷”的那位说，“我有个主意，值不值另说。所长，你派出你认为足以看住三个亡命徒的人手，咱们一齐开去哈特菲尔德。挤一挤我车能带俩，你们想必有警车。这东西若真从行李架上掉过，除了沃尔特斯先生，保不齐还有别人瞧见。”
+“没人瞧见。”辛普金斯先生说。
+“一个人影都没有，”沃尔特斯先生说，“可你怎么知道没有，嗯？我还当你一无所知呢。”
+“我是说，它没掉过，所以谁也瞧不见。”另一位喘着气。
+“好吧，爵爷，”所长说，“我倾向于接受您的提议——顺路也好查证您那番话。说明一句，我不是信不过您，以您的身份。您侦破的那些案子我读过几桩，爵爷，依我看漂亮得很。不过，能取佐证而不取，也非我职责所在。”
+“好极了！应该的，”爵爷道。“轻骑旅，前进。咱们轻轻松松就能——我是说，按法定车速，个把半小时尽够。”
 ---
-“邦特，这位威尔伯福斯·波普先生是谁？”
-“我想我们不认识这位先生，爵爷。他求见爵爷几分钟，谈点事务。”
-“八成是要我替他的老小姐姑妈找条走失的狗。得了神探的名声，就是这个下场！请他进来。小黄瓜，这位好先生的事务若涉及隐私，你最好退到饭厅去。”
-“是，彼得叔叔。”子爵乖乖地应了。他趴在书房壁炉前的地毯上，借着刘易斯-肖特那部大词典的帮忙，费力地啿着《宇宙通志》里看着最来劲的段落——那部皇皇巨编，他此前一直视作专门折腾高年级的野蛮发明。
-威尔伯福斯·波普先生原来是位白白胖胖的绅士，三十七八年纪，额顶早秃，戴角质框眼镜，做派讨喜。
-“您一定原谅我这番唐突，好不好？”他开了口。
+三刻钟后，赛车同警车并辔小跑，静静驶进哈特菲尔德。此后，沃尔特斯和辛普金斯怒目相向的四座车领了先；不多时沃尔特斯一挥手，两车齐停。
+“大约就在这儿，凭我记忆，它掉的。”他说。“当然，如今踪迹全无了。”
+“你拿得准，没有皮带跟着一起掉？”所长提示道，“要知道，总得有个东西绑着它。”
+“当然没有皮带，”辛普金斯气得发白。“你无权这样诱导性提问。”
+“慢着，”沃尔特斯缓缓地说。“没有，是没有皮带。可我隐约记得，前面约莫四分之一英里的路上，见过个什么东西。
 
 ===Original===
 
-“I’m sure you must think me a terrible nuisance. But I wormed your name and address out of Mr. Ffolliott. Not his fault, really. You won’t blame him, will you? I positively badgered the poor man. Sat down on his doorstep and refused to go, though the boy was putting up the shutters. I’m afraid you will think me very silly when you know what it’s all about. But you really mustn’t hold poor Mr. Ffolliott responsible, now, will you?”
-“Not at all,” said his lordship. “I mean, I’m charmed and all that sort of thing. Something I can do for you about books? You’re a collector, perhaps? Will you have a drink or anything?”
-“Well, no,” said Mr. Pope, with a faint giggle. “No, not exactly a collector. Thank you very much, just a spot﻿—no, literally a spot. Thank you; no”﻿—he glanced round the bookshelves, with their rows of rich old leather bindings﻿—“certainly not a collector. But I happen to be﻿—er, interested﻿—sentimentally interested﻿—in a purchase you made yesterday. Really, such a very small matter. You will think it foolish. But I am told you are the present owner of a copy of Münster’s *Cosmographia*, which used to belong to my uncle, Dr. Conyers.”
-Gherkins looked up suddenly, seeing that the conversation had a personal interest for him.
-“Well, that’s not quite correct,” said Wimsey. “I was there at the time, but the actual purchaser is my nephew. Gerald, Mr. Pope is interested in your *Cosmographia*. My nephew, Lord St. George.”
-“How do you do, young man,” said Mr. Pope affably. “I see that the collecting spirit runs in the family. A great Latin scholar too, I expect, eh? Ready to decline *jusjurandum* with the best of us? Ha, ha! And what are you going to do when you grow up? Be Lord Chancellor, eh? Now, I bet you think you’d rather be an engine-driver, what, what?”
-“No, thank you,” said the viscount, with aloofness.
-“What, not an engine-driver? Well, now, I want you to be a real business man this time. Put through a book deal, you know. Your uncle will see I offer you a fair price, what? Ha, ha! Now, you see, that picture-book of yours has a great value for me that it wouldn’t have for anybody else. When *I* was a little boy of your age it was one of my very greatest joys. I used to have it to look at on Sundays. Ah, dear!
+But I’ve got a sort of recollection of seeing something on the road about a quarter of a mile farther up.
+“It’s a lie!” screamed Simpkins. “He’s inventing it.”
+“Just about where we passed that man with the sidecar a minute or two ago,” said his lordship. “I told you we ought to have stopped and asked if we could help him, superintendent. Courtesy of the road, you know, and all that.”
+“He couldn’t have told us anything,” said the superintendent. “He’d probably only just stopped.”
+“I’m not so sure,” said the other. “Didn’t you notice what he was doing? Oh, dear, dear, where were your eyes? Hullo! here he comes.”
+He sprang out into the road and waved to the rider, who, seeing four policemen, thought it better to pull up.
+“Excuse me,” said his lordship. “Thought we’d just like to stop you and ask if you were all right, and all that sort of thing, you know. Wanted to stop in passing, throttle jammed open, couldn’t shut the confounded thing. Little trouble, what?”
+“Oh, yes, perfectly all right, thanks, except that I would be glad if you could spare a gallon of petrol. Tank came adrift. Beastly nuisance. Had a bit of a struggle. Happily, Providence placed a broken strap in my way and I’ve fixed it. Spilt a bit, though, where that bolt came off. Lucky not to have an explosion, but there’s a special cherub for motorcyclists.”
+“Strap, eh?” said the superintendent. “Afraid I’ll have to trouble you to let me have a look at that.”
+“What?” said the other. “And just as I’ve got the damned thing fixed? What﻿—? All right, dear, all right”﻿—to his passenger. “Is it something serious, officer?”
+“Afraid so, sir. Sorry to trouble you.”
+“Hi!” yelled one of the policemen, neatly fielding Mr. Simpkins as he was taking a dive over the back of the car. “No use doin’ that. You’re for it, my lad.”
+“No doubt about it,” said the superintendent triumphantly, snatching at the strap which the sidecar rider held out to him. “Here’s his name on it, ‘J. Simpkins,’ written on in ink as large as life. Very much obliged to *you* sir, I’m sure. You’ve helped us effect a very important capture.”
+“No! *Who* is it?” cried the girl in the sidecar. “How frightfully thrilling! Is it a murder?”
+“Look in your paper tomorrow, miss,” said the superintendent, “and you may see something. Here, Briggs, better put the handcuffs on him.”
+“And how about my tank?” said the man mournfully.
 
 ===Chinese===
 
-“您心里准觉得我讨厌透顶。可您的大名住址，是我从福利奥特先生那儿磨出来的。实在怪不得他。您不会怪他吧？我把那可怜人缠惨了。坐在他店门口不肯走，伙计都上门板了。等您知道事情原委，只怕要觉得我蠢得很。可您千万不能让可怜的福利奥特先生担干系，行不行？”
-“哪里的话，”爵爷说。“我是说，不胜荣幸，云云。书上面有什么可效劳的？您是位收藏家？喝点什么？”
-“呢，不是，”波普先生轻轻唂唂一笑。“不，算不上收藏家。多谢，就一丁点——不，真就一丁点。谢谢；不喝了”——他环顾四壁书架，一排排古雅的旧皮面装帧——“绝对算不上。只是我恰好——呢——对——怀着感情——对您昨天购进的一件东西怀着感情。实在是桩顶小的事。您要觉得傻气的。可我听说，明斯特《宇宙通志》的一部本子，如今正在您手上，它原先属于我伯父康纳斯医生。”
-小黄瓜猛地抬头，发觉这话题同自己切身相关。
-“唔，这说法不太准确，”温西说。“当时我在场，可真正掏钱的是我外甥。杰拉德，波普先生对你的《宇宙通志》感兴趣。我外甥，圣乔治勋爵。”
-“你好啊，年轻人，”波普先生和蕔可亲。“看来收藏的癖好是家传的。拉丁文想必也是大行家，嗯？随时能同我们一样变格*jusjurandum*？哈哈！长大打算做什么呀？做大法官，嗯？我打赌，你心里其实更想当火车司机，对不对？”
-“不想，谢谢。”子爵矜持地说。
-“什么，不想当火车司机？好，这回我要请你当一回真正的生意人。谈成一笔图书买卖，懂吧。你叔叔会见证我出价公道，嗯？哈哈！你瞧，你那本画书，于我有一份对旁人来说没有的巨大价值。我做你这么大的小男孩时，它是我最大的几桩乐事之一。从前每到星期天，都让我翻着看。啊，天哪！
+“撒谎！”辛普金斯尖叫。“他瞎编的。”
+“差不多就是一两分钟前，我们超过那辆带边斗的地方。”爵爷说。“我早说过，该停下来问问要不要帮忙的，所长。路上讲个礼数，这一套嘛。”
+“他也说不出什么，”所长说。“估计刚停下。”
+“未必，”另一位说。“你们没注意他在干什么？哎呀呀，各位的眼睛都上哪儿去了？瞧！他来了。”
+他跳上路，朝那骑士挥手。骑士一见四名警察，觉得还是停下为妙。
+“冒昧，”爵爷说。“我们想着，停下来问问您一切可好，诸如此类，您知道的。本想路过就停的，油门卡死了，那玩意儿关不上。小小故障，是吧？”
+“哦，好得很，多谢，只求诸位能匀我一加仑汽油。油箱脱开了。烦死人了。折腾了一阵。幸亏上天开眼，半路赐我一根断皮带，正好派上用场。不过洒了点——就在那颗螺栓松脱的地方。没炸算万幸，摩托骑士自有专守护天使。”
+“皮带，嗯？”所长说。“恐怕得劳驾让我瞧上一瞧。”
+“什么？”对方说。“我刚把这破玩意弄好？什么——？好了，亲爱的，别急”——对边斗里的人说。“警官，事情严重么？”
+“只怕是，先生。打扰了。”
+“嗨！”一名警察大喊，辛普金斯先生正从车后扑出去，被他利落地一把接住。“跑是没用的。小子，你栽了。”
+“铁证如山，”所长得意地接过边斗骑士递来的皮带。“这不是他的名字么：‘J. 辛普金斯’，墨水写的，端端正正。实在感激不尽，先生。您帮我们拿下了一名要犯。”
+“不会吧！是谁呀？”边斗里的姑娘喊。“太刺激了！是凶杀案么？”
+“小姐，明儿看报纸吧，”所长说，“兴许有得瞧。布里格斯，给他上铐。”
+“那我的油箱怎么办？”那人哀哀地问。
 
 ===Original===
 
-the happy hours I used to spend with those quaint old engravings, and the funny old maps with the ships and salamanders and ‘*Hic dracones*’﻿—you know what *that* means, I dare say. What does it mean?”
-“Here are dragons,” said the viscount, unwillingly but still politely.
-“Quite right. I *knew* you were a scholar.”
-“It’s a very attractive book,” said Lord Peter. “My nephew was quite entranced by the famous Krakow monster.”
-“Ah yes﻿—a glorious monster, isn’t it?” agreed Mr. Pope, with enthusiasm. “Many’s the time I’ve fancied myself as Sir Lancelot or somebody on a white war horse, charging that monster, lance in rest, with the captive princess cheering me on. Ah! childhood! You’re living the happiest days of your life, young man. You won’t believe me, but you are.”
-“Now what is it exactly you want my nephew to do?” enquired Lord Peter a little sharply.
-“Quite right, quite right. Well now, you know, my uncle, Dr. Conyers, sold his library a few months ago. I was abroad at the time, and it was only yesterday, when I went down to Yelsall on a visit, that I learnt the dear old book had gone with the rest. I can’t tell you how distressed I was. I know it’s not valuable﻿—a great many pages missing and all that﻿—but I can’t bear to think of its being gone. So, purely from sentimental reasons, as I said, I hurried off to Ffolliott’s to see if I could get it back. I was quite upset to find I was too late, and gave poor Mr. Ffolliott no peace till he told me the name of the purchaser. Now, you see, Lord St. George, I’m here to make you an offer for the book. Come, now, double what you gave for it. That’s a good offer, isn’t it, Lord Peter? Ha, ha! And you will be doing me a very great kindness as well.”
-Viscount St. George looked rather distressed, and turned appealingly to his uncle.
-“Well, Gerald,” said Lord Peter, “it’s your affair, you know. What do you say?”
-The viscount stood first on one leg and then on the other. The career of a book collector evidently had its problems, like other careers.
-“If you please, Uncle Peter,” he said, with embarrassment, “may I whisper?”
-“It’s not usually considered the thing to whisper, Gherkins, but you could ask Mr. Pope for time to consider his offer. Or you could say you would prefer to consult me first. That would be quite in order.”
-“Then, if you don’t mind, Mr. Pope, I should like to consult my uncle first.”
-
-===Chinese===
-
-——同那些古雅的老雕版、同那些好玩的旧地图一起度过的快活时辰：地图上有帆船、蝾螈，还有‘*Hic dracones*’——它什么意思，你想必知道。说说看？”
-“此处有龙。”子爵不情愿却依然礼貌地答。
-“完全正确。我就知道你是位学者。”
-“这书确实引人，”彼得勋爵说。“我外甥让那头著名的克拉科夫怪物迷得不轻。”
-“可不是——一头威风的怪物，嗯？”波普先生热情附和。“多少回，我把自己想成兰斯洛特爵士，或者哪位骑白马的骑士，挺枪冲向那怪物，被俘的公主在旁为我呐喊助威。啊！童年！年轻人，你正过着一生最幸福的日子。你不会信，可就是。”
-“那么，您究竟想请我外甥做什么？”彼得勋爵问，语气略带锋芒。
-“对，对。是这样的：我伯父康纳斯医生，几个月前把藏书卖了。我当时在国外，直到昨天去耶尔索尔做客，才知道那本心爱的老书也跟着散出去了。您不知道我多难受。我知道它不值钱——缺了好多页什么的——可一想到它没了，我就受不了。所以呢，正如所说，纯粹出于感情，我赶到福利奥特店里想赎回来。发觉晚了一步，心里好不是滋味，缠着可怜的福利奥特先生不放，直到他说出买主大名。喏，圣乔治勋爵，你瞧，我就是来向你出价的。来吧，你出价的加倍。这条件不坏吧，彼得勋爵？哈哈！而且你也算帮了我一个大忙。”
-圣乔治子爵显得挺为难，向舅舅投去求援的目光。
-“这个，杰拉德，”彼得勋爵说，“你知道，这是你的事。你怎么说？”
-子爵先是单脚站，又换另一只脚。藏书家这行当，看来同别的行当一样，也有它的难处。
-“对不起，彼得叔叔，”他窘迫地说，“我能咬耳朵吗？”
-“咬耳朵一般不算规矩，小黄瓜，不过你可以请波普先生给你时间考虑。或者就说，你想先同我商量一下。这都合乎章法。”
-“那么，您别见怪，波普先生，我想先同舅舅商量一下。”
-
-===Original===
-
-“Certainly, certainly; ha, ha!” said Mr. Pope. “Very prudent to consult a collector of greater experience, what? Ah! the younger generation, eh, Lord Peter? Regular little business men already.”
-“Excuse us, then, for one moment,” said Lord Peter, and drew his nephew into the dining-room.
-“I say, Uncle Peter,” said the collector breathlessly, when the door was shut, “*need* I give him my book? I don’t think he’s a very nice man. I *hate* people who ask you to decline nouns for them.”
-“Certainly you needn’t, Gherkins, if you don’t want to. The book is yours, and you’ve a right to it.”
-“What would *you* do, uncle?”
-Before replying, Lord Peter, in the most surprising manner, tiptoed gently to the door which communicated with the library and flung it suddenly open, in time to catch Mr. Pope kneeling on the hearthrug intently turning over the pages of the coveted volume, which lay as the owner had left it. He started to his feet in a flurried manner as the door opened.
-“Do help yourself, Mr. Pope, won’t you?” cried Lord Peter hospitably, and closed the door again.
-“What is it, Uncle Peter?”
-“If you want my advice, Gherkins, I should be rather careful how you had any dealings with Mr. Pope. I don’t think he’s telling the truth. He called those woodcuts engravings﻿—although, of course, that may be just his ignorance. But I can’t believe that he spent all his childhood’s Sunday afternoons studying those maps and picking out the dragons in them, because, as you may have noticed for yourself, old Münster put very few dragons into his maps. They’re mostly just plain maps﻿—a bit queer to our ideas of geography, but perfectly straightforward. That was why I brought in the Krakow monster, and, you see, he thought it was some sort of dragon.”
-“Oh, I say, uncle! So you said that on purpose!”
-“If Mr. Pope wants the *Cosmographia*, it’s for some reason he doesn’t want to tell us about. And, that being so, I wouldn’t be in too big a hurry to sell, if the book were mine. See?”
-“Do you mean there’s something frightfully valuable about the book, which we don’t know?”
-“Possibly.”
-“How exciting! It’s just like a story in the *Boy’s Friend Library*. What am I to say to him, uncle?”
-“Well, in your place I wouldn’t be dramatic or anything. I’d just say you’ve considered the matter, and you’ve taken a fancy to the book and have decided not to sell.
-
-===Chinese===
-
-“当然，当然；哈哈！”波普先生说。“请教经验更老的收藏家，非常审慎，嗯？啊！年轻一代，是吧，彼得勋爵？已经是规矩的小生意人了。”
-“那就失陪片刻。”彼得勋爵说着，把外甥带进饭厅。
-“我说，彼得叔叔，”门一关上，小收藏家就急促地问，“我非得把书给他么？我觉得他不是个很好的人。我最恨叫你给名词变格的人。”
-“当然不必，小黄瓜，你不想给就不给。书是你的，你有这个权利。”
-“换了您怎么办，叔叔？”
-答话之前，彼得勋爵以最出人意料的方式，踹脚溜到通往书房的那道门边，猛地拉开——正撞见波普先生跪在壁炉地毯上，聚精会神地翻着那部惹眼的书；书还摊在小主人搁下的地方。门一开，他慌忙跳起来。
-“请随意，波普先生，别客气！”彼得勋爵热络地喊，随手又把门带上。
-“怎么了，彼得叔叔？”
-“要听我的意见，小黄瓜，同波普先生打交道，得多加小心。我认为他没说实话。他把那些木刻叫作雕版——当然，也可能只是无知。可我不信他童年的每个星期天下午都在钻研那些地图、把里面的龙挑出来——因为你自己也留意到了，老明斯特往地图里画的龙极少。多半就是寻常地图——按我们的地理观念有点古怪，但端端正正。正因如此，我才把克拉科夫怪物提出来，你瞧，他真当它是什么龙了。”
-“哦，我说，叔叔！您是故意说的！”
-“波普先生要这书《宇宙通志》，为的是某个他不愿明说的缘故。既然如此，书若是我的，我不急着卖。明白？”
-“您是说，书里有什么我们不知道的、了不得的值钱东西？”
-“有可能。”
-“太带劲了！跟《少年之友文库》里的故事一模一样。我怎么跟他说，叔叔？”
-“这个嘛，我要是你，就不来戏剧腔什么的。只说：你考虑过了，喜欢上了这书，决定不卖。
-
-===Original===
-
-You thank him for his offer, of course.”
-“Yes﻿—er, won’t you say it for me, uncle?”
-“I think it would look better if you did it yourself.”
-“Yes, perhaps it would. Will he be very cross?”
-“Possibly,” said Lord Peter, “but, if he is, he won’t let on. Ready?”
-The consulting committee accordingly returned to the library. Mr. Pope had prudently retired from the hearthrug and was examining a distant bookcase.
-“Thank you very much for your offer, Mr. Pope,” said the viscount, striding stoutly up to him, “but I have considered it, and I have taken a﻿—a﻿—a fancy for the book and decided not to sell.”
-“Sorry and all that,” put in Lord Peter, “but my nephew’s adamant about it. No, it isn’t the price; he wants the book. Wish I could oblige you, but it isn’t in my hands. Won’t you take something else before you go? Really? Ring the bell, Gherkins. My man will see you to the lift. *Good* evening.”
-When the visitor had gone, Lord Peter returned and thoughtfully picked up the book.
-“We were awful idiots to leave him with it, Gherkins, even for a moment. Luckily, there’s no harm done.”
-“You don’t think he found out anything while we were away, do you, uncle?” gasped Gherkins, open-eyed.
-“I’m sure he didn’t.”
-“Why?”
-“He offered me fifty pounds for it on the way to the door. Gave the game away. H’m! Bunter.”
-“My lord?”
-“Put this book in the safe and bring me back the keys. And you’d better set all the burglar alarms when you lock up.”
-“Oo﻿—er!” said Viscount St. George.
+“It’s all right for you to be excited, Babs, but you’ll have to get out and help push.”
+“Oh, no,” said his lordship. “Here’s a strap. A *much* nicer strap. A really superior strap. And petrol. *And* a pocket-flask. Everything a young man ought to know. And, when you’re in town, mind you both look me up. Lord Peter Wimsey, 110A Piccadilly. Delighted to see you any time. Chin, chin!”
+“Cheerio!” said the other, wiping his lips and much mollified. “Only too charmed to be of use. Remember it in my favour, officer, next time you catch me speeding.”
+“Very fortunate we spotted him,” said the superintendent complacently, as they continued their way into Hatfield. “Quite providential, as you might say.”
 ---
-On the third morning after the visit of Mr. Wilberforce Pope, the viscount was seated at a very late breakfast in his uncle’s flat, after the most glorious and soul-satisfying night that ever boy experienced. He was almost too excited to eat the kidneys and bacon placed before him by Bunter, whose usual impeccable manner was not in the least impaired by a rapidly swelling and blackening eye.
-It was about two in the morning that Gherkins﻿—who had not slept very well, owing to too lavish and grown-up a dinner and theatre the evening before﻿—became aware of a stealthy sound somewhere in the direction of the fire-escape. He had got out of bed and crept very softly into Lord Peter’s room and woken him up. He had said: “Uncle Peter, I’m sure there’s burglars on the fire-escape.”
+“I’ll come across with it,” said the wretched Simpkins, sitting handcuffed in the Hatfield police-station. “I swear to God I know nothing whatever about it﻿—about the murder, I mean. There’s a man I know who has a jewellery business in Birmingham. I don’t know him very well. In fact, I only met him at Southend last Easter, and we got pally. His name’s Owen﻿—Thomas Owen. He wrote me yesterday and said he’d accidentally left a bag in the cloakroom at Paddington and asked if I’d take it out﻿—he enclosed the ticket﻿—and bring it up next time I came that way. I’m in transport service, you see﻿—you’ve got my card﻿—and I’m always up and down the country. As it happened, I was just going up in that direction with this Norton, so I fetched the thing out at lunchtime and started off with it. I didn’t notice the date on the cloakroom ticket. I know there wasn’t anything to pay on it, so it can’t have been there long. Well, it all went just as you said up to Finchley, and there that boy told me my strap was loose and I went to tighten it up. And then I noticed that the corner of the bag was split, and it was damp﻿—and﻿—well, I saw what you saw. That sort of turned me over, and I lost my head. The only thing I could think of was to get rid of it, quick. I remembered there were a lot of lonely stretches on the Great North Road, so I cut the strap nearly through﻿—that was when I stopped for that drink at Barnet﻿—and then, when I thought there wasn’t anybody in sight, I just reached back and gave it a tug, and it went﻿—strap and all; I hadn’t put it through the slots. It fell off, just like a great weight dropping off my mind.
 
 ===Chinese===
 
-当然，还要谢谢他的好意。”
-“是——呢，您不能替我说么，叔叔？”
-“你自己说，样子更好。”
-“是，也许。他会很恼火么？”
-“可能，”彼得勋爵说，“不过就算恼火，他也不会露出来。准备好了？”
-咨询委员会于是回到书房。波普先生已审慎地从壁炉地毯撤防，正在察看远处的一只书柜。
-“多谢您的好意，波普先生，”子爵昂然大步走上前去，“可我考虑过了，我——我——我喜欢上了这本书，决定不卖。”
-“抱歉之至，云云，”彼得勋爵插话，“可我外甥铁了心。不，不是价钱的事；他就是想要这书。但愿能效劳，可这事不在我手里。走之前不再来点什么？真不？按铃，小黄瓜。我的人会送您到电梯口。晚安。”
-客人走后，彼得勋爵回来，若有所思地拿起书。
-“把他单独留在书旁边，哪怕一分钟，咱们也是蠢透了，小黄瓜。所幸没出岔子。”
-“您不觉得我们出去那会儿他查出了什么吧，叔叔？”小黄瓜瞪圆了眼。
-“我确信没有。”
-“为什么？”
-“送他出门的半道上，他开价五十镑买它。自己把底泄了。嗯！邦特。”
-“爵爷？”
-“把这本书放进保险柜，钥匙拿来还我。今晚锁门时，最好把防贼警铃全上上。”
-“哦——啊！”圣乔治子爵说。
+“巴巴斯，你兴奋归兴奋，还得下车帮忙推车。”
+“哦，不必，”爵爷说。“这儿有根皮带。一根好得多的皮带。真正上等的皮带。还有汽油。还有一只随身酒壶。年轻郎君该会的样样齐备。对了，进城的时候，二位务必来找我。彼得·温西勋爵，皮卡迪利大街110A号（110A Piccadilly）。随时恭候。请了请了！”
+“多谢多谢！”那人抹抹嘴唇，气顺了大半。“能效劳荣幸之至。警官，下回抓我超速，记着这份情。”
+“亏得我们撞见了他，”一行人继续驶入哈特菲尔德，所长悠然自得。“可以说，纯属天意。”
 ---
-威尔伯福斯·波普先生来访后的第三个早晨，子爵在舅舅的公寓里吃着迟迟的早餐——此前是一个男孩所能经历的最辉煌、最荡气回肠的夜晚。他激动得几乎吃不下邦特端来的腰子熏肉；而邦特那一贯无懈可击的仪态，丝毫没有因为一只迅速肿起发青的眼睛而减色。
-凌晨两点钟左右，小黄瓜——前一晚的晚餐和戏剧太铺张、太成人化，他睡得不沉——察觉太平梯方向有一阵鬼祟的响动。他下了床，蹑手蹑脚溜进彼得勋爵的房间，叫醒了他。他说：“彼得叔叔，我敢肯定，太平梯上有贼。”
+“我全招，”倒霉的辛普金斯戴着手铐坐在哈特菲尔德警察局里。“我对天发誓，这事我一无所知——我是说凶案。我认得一个人，在伯明翰做珠宝生意。交情不深。其实，去年复活节才在绍森德认识的，处得挺热络。他叫欧文——托马斯·欧文。他昨天写信给我，说自己把一只包误存在帕丁顿寄存处了，问我能不能取出来——票随信附上——改天路过捎过去。我是跑运输的，你们有我名片——常年全国各地跑。赶巧，我正要骑这辆诺顿北上，便午间把东西取了出来，带着上了路。寄存票上的日期我没细看。只记得不用补钱，想来存的时间不长。之后的一切，同您说的一样，直到芬奇利：那男孩提醒我皮带松了，我下车去紧。就在那时，我发觉包角裂了，还湿着——后来——我看见了你们看见的东西。这下我整个人都翻了，慌了神。一心只想快把这东西甩掉。我记得大北公路上有的是僻静路段，便把皮带几乎割断——就是我在巴尼特停下来喝酒那回——随后，看看四下没人，我伸手往后一拽，它就下去了——连皮带一块；我没把皮带穿过扣眼。它掉下去，就像一块大石头从我心上落了地。
 
 ===Original===
 
-And Uncle Peter, instead of saying, “Nonsense, Gherkins, hurry up and get back to bed,” had sat up and listened and said: “By Jove, Gherkins, I believe you’re right.” And had sent Gherkins to call Bunter. And on his return, Gherkins, who had always regarded his uncle as a very top-hatted sort of person, actually saw him take from his handkerchief-drawer an undeniable automatic pistol.
-It was at this point that Lord Peter was apotheosed from the state of Quite Decent Uncle to that of Glorified Uncle. He said:
-“Look here, Gherkins, we don’t know how many of these blighters there’ll be, so you must be jolly smart and do anything I say sharp, on the word of command﻿—even if I have to say ‘Scoot.’ Promise?”
-Gherkins promised, with his heart thumping, and they sat waiting in the dark, till suddenly a little electric bell rang sharply just over the head of Lord Peter’s bed and a green light shone out.
-“The library window,” said his lordship, promptly silencing the bell by turning a switch. “If they heard, they may think better of it. We’ll give them a few minutes.”
-They gave them five minutes, and then crept very quietly down the passage.
-“Go round by the dining-room, Bunter,” said his lordship; “they may bolt that way.”
-With infinite precaution, he unlocked and opened the library door, and Gherkins noticed how silently the locks moved.
-A circle of light from an electric torch was moving slowly along the bookshelves. The burglars had obviously heard nothing of the counterattack. Indeed, they seemed to have troubles enough of their own to keep their attention occupied. As his eyes grew accustomed to the dim light, Gherkins made out that one man was standing holding the torch, while the other took down and examined the books. It was fascinating to watch his apparently disembodied hands move along the shelves in the torchlight.
-The man muttered discontentedly. Obviously the job was proving a harder one than they had bargained for. The habit of ancient authors of abbreviating the titles on the backs of their volumes, or leaving them completely untitled, made things extremely awkward. From time to time the man with the torch extended his hand into the light. It held a piece of paper, which they anxiously compared with the titlepage of a book. Then the volume was replaced and the tedious search went on.
+I suppose Walters must just have come round into sight as it fell. I had to slow down a mile or two farther on for some sheep going into a field, and then I heard him hooting at me﻿—and﻿—oh, my God!”
+He groaned, and buried his head in his hands.
+“I see,” said the Eaton Socon superintendent. “Well, that’s your statement. Now, about this Thomas Owen﻿—”
+“Oh,” cried Lord Peter Wimsey, “never mind Thomas Owen. He’s not the man you want. You can’t suppose that a bloke who’d committed a murder would want a fellow tailin’ after him to Birmingham with the head. It stands to reason that was intended to stay in Paddington cloakroom till the ingenious perpetrator had skipped, or till it was unrecognisable, or both. Which, by the way, is where we’ll find those family heirlooms of mine, which your engaging friend Mr. Owen lifted out of my car. Now, Mr. Simpkins, just pull yourself together and tell us who was standing next to you at the cloakroom when you took out that bag. Try hard to remember, because this jolly little island is no place for him, and he’ll be taking the next boat while we stand talking.
+“I can’t remember,” moaned Simpkins. “I didn’t notice. My head’s all in a whirl.”
+“Never mind. Go back. Think quietly. Make a picture of yourself getting off your machine﻿—leaning it up against something﻿—”
+“No, I put it on the stand.”
+“Good! That’s the way. Now, think﻿—you’re taking the cloakroom ticket out of your pocket and going up﻿—trying to attract the man’s attention.”
+“I couldn’t at first. There was an old lady trying to cloakroom a canary, and a very bustling man in a hurry with some golf-clubs. He was quite rude to a quiet little man with a﻿—by Jove! yes, a handbag like that one. Yes, that’s it. The timid man had had it on the counter quite a long time, and the big man pushed him aside. I don’t know what happened, quite, because mine was handed out to me just then. The big man pushed his luggage in front of both of us and I had to reach over it﻿—and I suppose﻿—yes, I must have taken the wrong one. Good God! Do you mean to say that that timid little insignificant-looking man was a murderer?”
+“Lots of ’em like that,” put in the Hatfield superintendent. “But what was he like﻿—come!”
+“He was only about five foot five, and he wore a soft hat and a long, dust-coloured coat.
 
 ===Chinese===
 
-而彼得叔叔呢，没说“胡说，小黄瓜，快回床上去”，反而坐起来听了听，说：“天哪，小黄瓜，我看你说得对。”还派小黄瓜去叫邦特。回来时，一向把舅舅视作高礼帽式体面人物的小黄瓜，亲眼看见他从手帕抽屉里取出一把如假包换的自动手枪。
-正是在这一刻，彼得勋爵从“相当不错的舅舅”升格为“神化的舅舅”。他说：
-“听着，小黄瓜，不知道这帮家伙来几个，所以你务必机灵，我一声令下立刻照办——哪怕我喊‘快溜’。答应？”
-小黄瓜答应了，心口咚咚直跳。两人摸黑坐着等，忽然，彼得勋爵床头正上方一只小电铃尖锐地响了，一盏绿灯亮起。
-“书房窗户，”爵爷说着，一拨开关把铃掐灭。“他们若听见了，兴许知难而退。给他们几分钟。”
-他们给了五分钟，随后悄没声地摸下走廊。
-“绕饭厅走，邦特，”爵爷说；“他们兴许往那边跑。”
-他万般小心地开锁推开门，小黄瓜注意到锁簧动得何其无声。
-一环电筒光正沿书架缓缓移动。窃贼显然毫无察觉反击将至。其实，他们自家够多的事已占满了心神。眼睛适应了微光，小黄瓜辨认出：一人持电筒站着，另一人取书翻验。看那双仿佛无主的手在电筒光里沿架游走，着实迷人。
-那人咕咕哝哝地不满。显然，这活比讲好的难啿。古代作者爱在书脊上缩写书名、或索性不题书名的积习，把事情搅得别扭至极。持电筒的不时把手伸进光里。手里捏着一张纸，同某本书的书名页急急比对。书放回去，乏味的搜查继续。
+想必它掉下去的当口，沃尔特斯恰好转进了视野。往前一两英里，一群进圈的羊逼得我减速，接着我听见他在背后按喇叭——然后——哦，我的上帝！”
+他呻吟一声，双手抱头。
+“明白了，”伊顿索康的所长说。“好，这就是你的口供。那么，这位托马斯·欧文——”
+“哦，”彼得·温西勋爵喊道，“别管托马斯·欧文了。他要的不是你们要的人。你们想想，一个杀了人的家伙，会乐意让人拎着人头一路跟到伯明翰去么？按理，那东西就该在帕丁顿寄存处躺着——等足智多谋的凶手溜之大吉，或者等它面目全非，或者两样全等到。顺便说一句，我那几件传家宝也该在那儿——正是你那位可爱的朋友欧文先生从我车上提走的。好了，辛普金斯先生，打起精神，告诉我们：你取包的时候，寄存处里站在你旁边的是谁。使劲想——这座快活的小岛可不是他待的地方，咱们在这儿说句话的工夫，人家就该赶下一班船了。
+“记不得，”辛普金斯哀声说。“没留意。脑子一团乱。”
+“不要紧。回到那儿去。静静想。想象你自己下了车——把车靠在什么上——”
+“不是，我撑了车架。”
+“好！就是这个路子。现在想——你正从兜里掏寄存票，走上去——想法子引起那职员的注意。”
+“起初顾不上我。有个老太太要寄存一只金丝雀，还有个风风火火的家伙，赶时间，带着几根高尔夫球杆。他对一个安安静静的小个子男人相当粗鲁，那人提着一只——天哪！对了，一只跟那只一样的手提包。对，就是它。那胆怯的小个子把包在柜台上放了老半天，大块头把他挤到一边。后来怎样我不很清楚，因为我的包恰在那时递到了我手里。大块头把行李往我们俩面前一望，我只得探身去够——想来——是了，我准是拿错了。老天！你是说，那个胆小怕事、不起眼的小个子，是个杀人凶手？”
+“这种人多得很，”哈特菲尔德的所长插话。“他长什么样——快说！”
+“五英尺五上下，戴软呢帽，穿一件烟灰色的长大衣。相貌平平，眼睛偏凸、有点无神，我记得；可再见面认不认得出，没把握。哦，慢着！有一样我记得清清楚楚。他左眼底下有道怪疤——月牙形的。”
 
 ===Original===
 
-Suddenly some slight noise﻿—Gherkins was sure *he* did not make it; it may have been Bunter in the dining-room﻿—seemed to catch the ear of the kneeling man.
-“Wot’s that?” he gasped, and his startled face swung round into view.
-“Hands up!” said Lord Peter, and switched the light on.
-The second man made one leap for the dining-room door, where a smash and an oath proclaimed that he had encountered Bunter. The kneeling man shot his hands up like a marionette.
-“Gherkins,” said Lord Peter, “do you think you can go across to that gentleman by the bookcase and relieve him of the article which is so inelegantly distending the right-hand pocket of his coat? Wait a minute. Don’t on any account get between him and my pistol, and mind you take the thing out *very* carefully. There’s no hurry. That’s splendid. Just point it at the floor while you bring it across, would you? Thanks. Bunter has managed for himself, I see. Now run into my bedroom, and in the bottom of my wardrobe you will find a bundle of stout cord. Oh! I beg your pardon; yes, put your hands down by all means. It must be very tiring exercise.”
-The arms of the intruders being secured behind their backs with a neatness which Gherkins felt to be worthy of the best traditions of Sexton Blake, Lord Peter motioned his captives, to sit down and despatched Bunter for whiskey-and-soda.
-“Before we send for the police,” said Lord Peter, “you would do me a great personal favour by telling me what you were looking for, and who sent you. Ah! thanks, Bunter. As our guests are not at liberty to use their hands, perhaps you would be kind enough to assist them to a drink. Now then, say when.”
-“Well you’re a gentleman, guv’nor,” said the First Burglar, wiping his mouth politely on his shoulder, the back of his hand not being available. “If we’d a known wot a job this wos goin’ ter be, blow me if we’d a touched it. The bloke said, ses ’e, ‘It’s takin’ candy from a baby,’ ’e ses. ‘The gentleman’s a reg’lar softie,’ ’e ses, ‘one o’ these ’ere sersiety toffs wiv a maggot fer old books,’ that’s wot ’e ses, ‘an’ ef yer can find this ’ere old book fer me, ’e ses, ‘there’s a pony fer yer.’ Well! Sech a job! ’E didn’t mention as ’ow there’d be five ’undred fousand bleedin’ ole books all as alike as a regiment o’ bleedin’ dragoons.
-
-===Chinese===
-
-忽然，一声轻响——小黄瓜确信不是自己弄的；也许是饭厅里的邦特——钻进了跪着那人的耳朵。
-“什么？”他倒抽一口气，惊惶的脸转进光里。
-“举手！”彼得勋爵说，把灯打开。
-另一人朝饭厅门纵身一扑——那边一声闷响加一句咒骂，宣告他撞上了邦特。跪着的那个双手直挺挺弹起，像提线木偶。
-“小黄瓜，”彼得勋爵说，“你能不能过去到书柜旁那位先生身边，把他上衣右袋里撑得不好看的那个物件缴下来？慢着。千万站在他同我的手枪的连线之外，取的时候务必非常小心。不用急。好极了。拿过来时枪口朝地，行么？多谢。看得出邦特自己料理好了。现在跑去我卧室，衣柜底层有一捆粗绳。哦！对不住；是，手放下尽管放下。这姿势想必很累。”
-两位不速之客的双臂被反剪捆好，手法之利落，小黄瓜觉得足配塞克斯顿·布莱克的最优传统。彼得勋爵示意俘虏坐下，派邦特去取威士忌苏打。
-“在叫警察之前，”彼得勋爵说，“二位若肯告诉我你们找什么、谁差你们来的，便帮了我个人一个大忙。啊！多谢，邦特。咱们的客人双手不便，劳驾你喂他们喝一口。好了，满了说一声。”
-“您可真是位君子，长官，”大贼说——手背用不上，礼貌地拿肩膀擦了擦嘴。“早知道这活这么难缠，打死我们也不接。那家伙说，他说：‘这跟从娃娃手里抢糖一个样，’他说。‘那位爷是个十足的面瓜，’他说，‘就是那种迷老书的上流款爷’，他说，‘你们要能把这本老书给我找着，’他说，‘二十五镑归你们。’好家伙！这叫什么活！他可没提这儿会有五十万本破老书，一个模子刻的，跟一团龙骑兵似的。
-
-===Original===
-
-Nor as ’ow yer kept a nice little machine-gun like that ’andy by the bedside, *nor* yet as ’ow yer was so bleedin’ good at tyin’ knots in a bit o’ string. No﻿—’e didn’t think ter mention them things.”
-“Deuced unsporting of him,” said his lordship. “Do you happen to know the gentleman’s name?”
-“No﻿—that was another o’ them things wot ’e didn’t mention. ’E’s a stout, fair party, wiv ’orn rims to ’is goggles and a bald ’ead. One o’ these ’ere philanthropists, I reckon. A friend o’ mine, wot got inter trouble onct, got work froo ’im, and the gentleman comes round and ses to ’im, ’e ses, ‘could yer find me a couple o’ lads ter do a little job?’ ’e ses, an’ my friend, finkin’ no ’arm, you see, guv’nor, but wot it might be a bit of a joke like, ’e gets ’old of my pal an’ me, an’ we meets the gentleman in a pub dahn Whitechapel way. W’ich we was ter meet ’im there again Friday night, us ’avin’ allowed that time fer ter git ’old of the book.”
-“The book being, if I may hazard a guess, the *Cosmographia Universalis*?”
-“Sumfink like that, guv’nor. I got its jaw-breakin’ name wrote down on a bit o’ paper, wot my pal ’ad in ’is ’and. Wot did yer do wiv that ’ere bit o’ paper, Bill?”
-“Well, look here,” said Lord Peter, “I’m afraid I must send for the police, but I think it likely, if you give us your assistance to get hold of your gentleman, whose name I strongly suspect to be Wilberforce Pope, that you will get off pretty easily. Telephone the police, Bunter, and then go and put something on that eye of yours. Gherkins, we’ll give these gentlemen another drink, and then I think perhaps you’d better hop back to bed; the fun’s over. No? Well, put on a good thick coat, there’s a good fellow, because what your mother will say to me if you catch a cold I don’t like to think.”
-So the police had come and taken the burglars away, and now Detective-Inspector Parker, of Scotland Yard, a great personal friend of Lord Peter’s, sat toying with a cup of coffee and listening to the story.
-“But what’s the matter with the jolly old book, anyhow, to make it so popular?” he demanded.
-“I don’t know,” replied Wimsey, “but after Mr. Pope’s little visit the other day I got kind of intrigued about it and had a look through it. I’ve got a hunch it may turn out rather valuable, after all. Unsuspected beauties and all that sort of thing. If only Mr.
-
-===Chinese===
-
-也没提您床头顺手搁着那么一把小巧的机关枪，更没提您拿根小绳打结打得这么地道。没有——这些事他没想到提。”
-“太不讲牌品了，”爵爷说。“碰巧知道那位先生的大名么？”
-“不知道——这也是他没提的事里的一件。是个白白胖胖的家伙，眼镜角质边，脑袋秃顶。我算计着，是那种慈善家。我一个朋友，从前惹过事，通过他找着了活儿；这位先生就找上门去，他说：‘你能给我寻两个小子干点小事么？’他说。我朋友呢，您瞧，长官，寻思无妨——顶多算个玩笑——就把我和我伙计找来，在白教堂那边的酒馆见了这位先生。我们还约好星期五夜里再在那儿碰头，算是留出取书的工夫。”
-“那本书，容我猜一猜，是《宇宙通志》（*Cosmographia Universalis*）？”
-“差不离吧，长官。那拗口的名字写在一张纸上，在我伙计手里。那张纸你弄哪儿去了，比尔？”
-“这样，”彼得勋爵说，“警察恐怕必须叫；不过我想，你们若肯帮忙擒下你们那位先生——他的大名我强烈怀疑是威尔伯福斯·波普——你们的日子会好过得多。打电话叫警察，邦特，打完去给眼睛上点药。小黄瓜，咱们再请这两位先生喝一杯，然后你最好跳回床上去；戏收场了。不去？好吧，披件厚外套，好孩子——你要是着了凉，你妈会怎么说我，我想都不敢想。”
-于是警察来把窃贼带走了。现在，苏格兰场的侦探帕克探长（Inspector Parker）——彼得勋爵的至交——坐着拨弄一杯咖啡，听完了全部故事。
-“可这本宝贝老书到底怎么回事，这么招人？”他问。
-“不知道，”温西答道，“不过波普先生那天来访之后，我起了点疑心，把它通翻了一遍。我有种预感，它说不定相当值钱。深藏不露的美玉，那一类。只可惜
-
-===Original===
-
-Pope had been a trifle more accurate in his facts, he might have got away with something to which I feel pretty sure he isn’t entitled. Anyway, when I’d seen﻿—what I saw, I wrote off to Dr. Conyers of Yelsall Manor, the late owner﻿—”
-“Conyers, the cancer man?”
-“Yes. He’s done some pretty important research in his time, I fancy. Getting on now, though; about seventy-eight, I fancy. I hope he’s more honest than his nephew, with one foot in the grave like that. Anyway, I wrote (with Gherkins’s permission, naturally) to say we had the book and had been specially interested by something we found there, and would he be so obliging as to tell us something of its history. I also﻿—”
-“But what did you find in it?”
-“I don’t think we’ll tell him yet, Gherkins, shall we? I like to keep policemen guessing. As I was saying, when you so rudely interrupted me, I also asked him whether he knew anything about his good nephew’s offer to buy it back. His answer has just arrived. He says he knows of nothing specially interesting about the book. It has been in the library untold years, and the tearing out of the maps must have been done a long time ago by some family vandal. He can’t think why his nephew should be so keen on it, as he certainly never pored over it as a boy. In fact, the old man declares the engaging Wilberforce has never even set foot in Yelsall Manor to his knowledge. So much for the fire-breathing monsters and the pleasant Sunday afternoons.”
-“Naughty Wilberforce!”
-“M’m. Yes. So, after last night’s little dustup, I wired the old boy we were tooling down to Yelsall to have a heart-to-heart talk with him about his picture-book and his nephew.”
-“Are you taking the book down with you?” asked Parker. “I can give you a police escort for it if you like.”
-“That’s not a bad idea,” said Wimsey. “We don’t know where the insinuating Mr. Pope may be hanging out, and I wouldn’t put it past him to make another attempt.”
-“Better be on the safe side,” said Parker. “I can’t come myself, but I’ll send down a couple of men with you.”
-“Good egg,” said Lord Peter. “Call up your myrmidons. We’ll get a car round at once. You’re coming, Gherkins, I suppose? God knows what your mother would say. Don’t ever be an uncle, Charles; it’s frightfully difficult to be fair to all parties.”
-
-===Chinese===
-
-波普先生的事实再准那么一点，他说不定真就把一件我敢肯定不属于他的东西弄到手了。总之，我见了——我见的东西之后，便给耶尔索尔庄园的康纳斯医生、原书主人去了信——”
-“康纳斯？研究癌症的那位？”
-“正是。当年想必做过些相当要紧的研究。如今老了；七十八了吧，我猜。一只脚已踏进坟墓，希望他比他侄儿诚实。总之我写了信（自然经小黄瓜首肯），说书在我们手上，里头见到一样东西令我们格外在意，烦请他惠示此书来历。我还——”
-“可你们在里头发现了什么？”
-“暂且不告诉他，好不好，小黄瓜？我就爱让警察猜。我方才说到——你打岔打得真无礼——我还问他，他那位好侄儿要赎书的事他知道不知道。回信刚到。他说不知此书有何特别可观。它在藏书室里不知放了多少年，地图早被家中哪位败家子撕去，必是很久以前的事。他想不通侄儿为何这样上心，因为他小时候绝没翻过它。老先生甚至断言：据他所知，那位讨喜的威尔伯福斯压根没踏进过耶尔索尔庄园。喷火怪和快活的星期天下午，就这么收场。”
-“淘气的威尔伯福斯！”
-“嗯。是。于是，昨夜那场小骚动之后，我给老先生拍了电报，说我们要驱车去耶尔索尔，同他就他的画书和他侄儿推心置腹谈一谈。”
-“书带下去么？”帕克问。“需要的话，我给你派警力护送。”
-“这主意不坏，”温西说。“那位会来事的波普先生蛰在哪儿，咱们不知道；再干一票，他也干得出来。”
-“稳妥为上，”帕克说。“我本人来不了，派两个人随你去。”
-“好极了，”彼得勋爵说。“把你的鹰犬叫来。车这就叫。你也去，小黄瓜，我猜？天知道你妈会说什么。查尔斯，千万别当舅舅；想面面公平，难得吓人。”
-
-===Original===
-
+He was very ordinary, with rather weak, prominent eyes, I think, but I’m not sure I should know him again. Oh, wait a minute! I do remember one thing. He had an odd scar﻿—crescent shaped﻿—under his left eye.”
+“That settles it,” said Lord Peter. “I thought as much. Did you recognise the﻿—the face when we took it out, superintendent? No? I did. It was Dahlia Dallmeyer, the actress, who is supposed to have sailed for America last week. And the short man with the crescent-shaped scar is her husband, Philip Storey. Sordid tale and all that. She ruined him, treated him like dirt, and was unfaithful to him, but it looks as though he had had the last word in the argument. And now, I imagine, the Law will have the last word with him. Get busy on the wires, superintendent, and you might ring up the Paddington people and tell ’em to let me have my bag before Mr. Thomas Owen tumbles to it that there’s been a slight mistake.”
+“Well, anyhow,” said Mr. Walters, extending a magnanimous hand to the abashed Mr. Simpkins, “it was a top-hole race﻿—well worth a summons. We must have a return match one of these days.”
 ---
-Yelsall Manor was one of those large, decaying country mansions which speak eloquently of times more spacious than our own. The original late Tudor construction had been masked by the addition of a wide frontage in the Italian manner, with a kind of classical portico surmounted by a pediment and approached by a semicircular flight of steps. The grounds had originally been laid out in that formal manner in which grove nods to grove and each half duly reflects the other. A late owner, however, had burst out into the more eccentric sort of landscape gardening which is associated with the name of Capability Brown. A Chinese pagoda, somewhat resembling Sir William Chambers’s erection in Kew Gardens but smaller, rose out of a grove of laurustinus towards the eastern extremity of the house, while at the rear appeared a large artificial lake, dotted with numerous islands, on which odd little temples, grottos, teahouses, and bridges peeped out from among clumps of shrubs, once ornamental, but now sadly overgrown. A boathouse, with wide eaves like the designs on a willow-pattern plate, stood at one corner, its landing-stage fallen into decay and wreathed with melancholy weeds.
-“My disreputable old ancestor, Cuthbert Conyers, settled down here when he retired from the sea in 1732,” said Dr. Conyers, smiling faintly. “His elder brother died childless, so the black sheep returned to the fold with the determination to become respectable and found a family. I fear he did not succeed altogether. There were very queer tales as where his money came from. He is said to have been a pirate, and to have sailed with the notorious Captain Blackbeard. In the village, to this day, he is remembered and spoken of as Cutthroat Conyers. It used to make the old man very angry, and there is an unpleasant story of his slicing the ears off a groom who had been heard to call him ‘Old Cutthroat.’ He was not an uncultivated person, though. It was he who did the landscape-gardening round at the back, and he built the pagoda for his telescope. He was reputed to study the Black Art, and there were certainly a number of astrological works in the library with his name on the flyleaf, but probably the telescope was only a remembrance of his seafaring days.
-“Anyhow, towards the end of his life he became more and more odd and morose.
+Early the following morning a little, insignificant-looking man stepped aboard the transatlantic liner *Volucria*. At the head of the gangway two men blundered into him. The younger of the two, who carried a small bag, was turning to apologise, when a light of recognition flashed across his face.
+“Why, if it isn’t Mr. Storey!” he exclaimed loudly. “Where are you off to? I haven’t seen you for an age.”
+“I’m afraid,” said Philip Storey, “I haven’t the pleasure﻿—”
+“Cut it out,” said the other, laughing. “I’d know that scar of yours anywhere. Going out to the States?”
+“Well, yes,” said the other, seeing that his acquaintance’s boisterous manner was attracting attention. “I beg your pardon. It’s Lord Peter Wimsey, isn’t it? Yes. I’m joining the wife out there.”
+“And how is she?” enquired Wimsey, steering the way into the bar and sitting down at a table. “Left last week, didn’t she? I saw it in the papers.”
+“Yes. She’s just cabled me to join her. We’re﻿—er﻿—taking a holiday in﻿—er﻿—the lakes. Very pleasant there in summer.”
+“Cabled you, did she? And so here we are on the same boat. Odd how things turn out, what? I only got my sailing orders at the last minute. Chasing criminals﻿—my hobby, you know.”
+“Oh, really?” Mr. Storey licked his lips.
+“Yes.
 
 ===Chinese===
 
+“这就结了，”彼得勋爵说。“我料想正是。取出来的时候，你们认出那张——那张脸了么，所长？没有？我认出来了。是女演员达莉亚·达尔迈耶，报上说上周已经坐船去了美国。而那个带月牙疤的矮个子，是她丈夫菲利普·斯托里。又是那类肮脏故事。她毁了他，拿他当泥土作践，还对他不忠；不过这场争执，看来是他说了最后一句。而现在，我料想，法律要同他说最后一句了。所长，快发电报去；顺便给帕丁顿那边挂个电话，叫他们赶在托马斯·欧文先生醒悟出了一点小差错之前，把我的包还给我。”
+“不过话说回来，”沃尔特斯先生朝面红耳赤的辛普金斯先生豁达地伸出手，“那场比赛一流——吃张传票值了。哪天咱们再赛一场。”
 ---
-耶尔索尔庄园是那种正在倾颓的大乡宅，雄辩地诉说着一个比我们这时代更恢廓的时代。都铎晚期的老屋被一道意大利式宽阔门面遮住了，配着古典柱廊、山花顶，由一道半圆石阶引入。园子最初按规整式布置，树影对树影，两两相照如镜。后来的一位主人却大兴“万能布朗”式的奇僻造园之风。一座中国宝塔——同邱园里威廉·钱伯斯爵士那座相仿而稍小——从一片月桂树丛中拔起，在宅子东端；宅后则是一片浩大的人工湖，点缀着无数岛屿，岛上一座座古怪的小庙、洞窟、茶室、小桥，从一丛丛昔日齐整、如今疯长得不成体统的灌木间探头探脑。一角立着船屋，飞檐宽展，宛如柳纹瓷盘上的画样；码头朽坏，缠满愁惨的水草。
-“我那位不光彩的老祖先卡斯伯特·康纳斯，一七三二年从海上退隐后，便在此落脚，”康纳斯医生淡淡笑着说。“他兄长无嗣而终，这头害群之马便带着洗心革面、成家立业的决心归了圈。恐怕他没能全遂愿。他的钱从哪儿来，传闻稀奇古怪。据说他当过海盗，跟着那恶名昭著的黑胡子船长跑过船。直到今天，村里人提起他，还是叫他‘割喉康纳斯’。老头子生前为此大动肝火，还有一段不愉快的掌故：他割掉过一个马夫的耳朵，只因那家伙叫人听见喊他‘老割喉’。不过他并非没有教养。宅后那片园子便是他布置的，宝塔是为他的望远镜盖的。相传他研习黑术，藏书室里确实有好多部占星书，扉页上都有他的名字；不过那望远镜，多半只是对航海岁月的纪念。
-“总之，到了晚年，他愈发古怪阴沉。
+第二天清晨，一个不起眼的小个子男人登上跨洋邮轮“沃卢克里亚号”（*Volucria*）。舷梯顶上，两个男人撞上了他。较年轻的那位提着一只小提包，正要转身道歉，脸上忽然闪过认出对方的光。
+“哎呀，这不是斯托里先生么！”他高声嚷道。“这是上哪儿去？好久不见啦。”
+“抱歉，”菲利普·斯托里说，“我不记得有幸——”
+“装什么装，”对方笑道。“你那道疤，走到天边我也认得。去美国？”
+“呃，是，”对方见这位相识的大嗓门招来了目光。“恕我眼拙。您是彼得·温西勋爵，对吧？是的。我去同内子会合。”
+“她可好？”温西问，一边把人引进酒吧，拣张桌子坐下。“上周走的，是吧？报上看到了。”
+“是。她刚来电报叫我过去。我们——呃——去——呃——湖区度假。夏天那儿很宜人。”
+“来电报叫你，是么？瞧，咱们倒同了船。世事真是奇妙，是吧？我的船票临开船才定的。追捕罪犯——我的业余爱好，您知道。”
+“哦，是么？”斯托里先生舐了舐嘴唇。
+“是。
 
 ===Original===
 
-He quarrelled with his family, and turned his younger son out of doors with his wife and children. An unpleasant old fellow.
-“On his deathbed he was attended by the parson﻿—a good, earnest, God-fearing sort of man, who must have put up with a deal of insult in carrying out what he firmly believed to be the sacred duty of reconciling the old man to this shamefully treated son. Eventually, ‘Old Cutthroat’ relented so far as to make a will, leaving to the younger son ‘My treasure which I have buried in Münster.’ The parson represented to him that it was useless to bequeath a treasure unless he also bequeathed the information where to find it, but the horrid old pirate only chuckled spitefully, and said that, as he had been at the pains to collect the treasure, his son might well be at the pains of looking for it. Further than that he would not go, and so he died, and I dare say went to a very bad place.
-“Since then the family has died out, and I am the sole representative of the Conyers, and heir to the treasure, whatever and wherever it is, for it was never discovered. I do not suppose it was very honestly come by, but, since it would be useless now to try and find the original owners, I imagine I have a better right to it than anybody living.
-“You may think it very unseemly, Lord Peter, that an old, lonely man like myself should be greedy for a hoard of pirate’s gold. But my whole life has been devoted to studying the disease of cancer, and I believe myself to be very close to a solution of one part at least of the terrible problem. Research costs money, and my limited means are very nearly exhausted. The property is mortgaged up to the hilt, and I do most urgently desire to complete my experiments before I die, and to leave a sufficient sum to found a clinic where the work can be carried on.
-“During the last year I have made very great efforts to solve the mystery of ‘Old Cutthroat’s’ treasure. I have been able to leave much of my experimental work in the most capable hands of my assistant, Dr. Forbes, while I pursued my researches with the very slender clue I had to go upon. It was the more expensive and difficult that Cuthbert had left no indication in his will whether Münster in Germany or Münster in Ireland was the hiding-place of the treasure. My journeys and my search in both places cost money and brought me no further on my quest.
+This is Detective-Inspector Parker of Scotland Yard﻿—great pal of mine. Yes. Very unpleasant matter, annoying and all that. Bag that ought to have been reposin’ peacefully at Paddington Station turns up at Eaton Socon. No business there, what?”
+He smacked the bag on the table so violently that the lock sprang open.
+Storey leapt to his feet with a shriek, flinging his arms across the opening of the bag as though to hide its contents.
+“How did you get that?” he screamed. “Eaton Socon? It﻿—I never﻿—”
+“It’s mine,” said Wimsey quietly, as the wretched man sank back, realising that he had betrayed himself. “Some jewellery of my mother’s. What did you think it was?”
+Detective Parker touched his charge gently on the shoulder.
+“You needn’t answer that,” he said. “I arrest you, Philip Storey, for the murder of your wife. Anything that you say may be used against you.”
 
 ===Chinese===
 
-他同家人反目，把小儿子连同妻儿撵出了门。一个不痛快的老家伙。
-“临终时，牧师守在他床边——一位善良、恳挚、敬畏上帝的人；他坚信使老人同蒙冤的儿子和解是神圣义务，为此受的气想必少不了。最后，‘老割喉’总算软了心，立下遗嘱，留给小儿子‘吾埋藏于明斯特之财宝’。牧师向他进言：遗下财宝而不遗下寻找之法，等于白遗。可那老海盗只是恶毒地唂唂一笑，说：既然搜集财宝的辛苦他受过了，寻宝的辛苦就不妨留给儿子。再多一个字也不肯说，就这么死了——我料想，去了一个很糟的地方。
-“打那以后，家族凋零，我是康纳斯家仅存的苗裔，也是那笔财宝的继承人——无论它是什么、在哪里，反正从没被发现过。我不指望它来路多么清白；可如今再想寻访原主已属徒劳，我想，比之世上任何活人，我对它有更好的权利。
-“彼得勋爵，您也许觉得，我这样孤老头子还觊觎一窖海盗黄金，有失体统。可我毕生致力于癌症研究，而且我相信，那道可怕难题至少有一部分，我已濒临解出。研究要钱，而我有限的资财几乎耗尽。产业抵押到了顶，我极盼死前完成实验，并留下一笔足够的钱，创办一所把这事业延续下去的诊所。
-“去年一年，我为解开‘老割喉’宝藏之谜下了大力气。实验工作多托付给我的助手福布斯医生——最能干的一个人——我自己凭着仅有的一点蛛丝马迹四处追索。麻烦在于，卡斯伯特遗嘱里根本没指明藏宝处是德国的明斯特，还是爱尔兰的明斯特，这使搜寻加倍费钱费力。两地都跑遍了，钱花了，追寻却毫无长进。
+这位是苏格兰场的帕克探长（Inspector Parker）——我的至交。是这么回事。很不愉快的案子，烦人归烦人。本该在帕丁顿车站安安稳稳躺着的提包，跑到了伊顿索康。它去那儿干什么呢，是吧？”
+他把提包砰地砸在桌上，力道之大，锁应声弹开。
+斯托里一声尖叫跳起来，双臂死死攜住包口，像要把里面的东西遮住。
+“你们怎么拿到它的？”他尖叫。“伊顿索康？它——我从没——”
+“它是我的，”温西平静地说，那可怜人瘫回椅中，明白自己露了馅。“家母的一些首饰。你还以为是什么？”
+侦探帕克轻轻按住被他逮捕的人的肩膀。
+“这个你不必回答。”他说。“菲利普·斯托里，你因谋杀你的妻子被逮捕了。你所说的任何话，都可能成为呈堂证供。”
 
+## The Unprincipled Affair of the Practical Joker / 恶作剧者的无行事件
 ===Original===
 
-I returned, disheartened, in August, and found myself obliged to sell my library, in order to defray my expenses and obtain a little money with which to struggle on with my sadly delayed experiments.”
-“Ah!” said Lord Peter. “I begin to see light.”
-The old physician looked at him enquiringly. They had finished tea, and were seated around the great fireplace in the study. Lord Peter’s interested questions about the beautiful, dilapidated old house and estate had led the conversation naturally to Dr. Conyer’s family, shelving for the time the problem of the *Cosmographia*, which lay on a table beside them.
-“Everything you say fits into the puzzle,” went on Wimsey, “and I think there’s not the smallest doubt what Mr. Wilberforce Pope was after, though how he knew that you had the *Cosmographia* here, I couldn’t say.”
-“When I disposed of the library, I sent him a catalogue,” said Dr. Conyers. “As a relative, I thought he ought to have the right to buy anything he fancied. I can’t think why he didn’t secure the book then, instead of behaving in this most shocking fashion.”
-Lord Peter hooted with laughter.
-“Why, because he never tumbled to it till afterwards,” he said. “And oh, dear, how wild he must have been! I forgive him everything. Although,” he added, “I don’t want to raise your hopes too high, sir, for, even when we’ve solved old Cuthbert’s riddle, I don’t know that we’re very much nearer to the treasure.”
-“To the *treasure*?”
-“Well, now, sir. I want you first to look at this page, where there’s a name scrawled in the margin. Our ancestors had an untidy way of signing their possessions higgledy-piggledy in margins instead of in a decent, Christian way in the flyleaf. This is a handwriting of somewhere about Charles I’s reign: ‘Jac: Coniers.’ I take it that goes to prove that the book was in the possession of your family at any rate as early as the first half of the seventeenth century, and has remained there ever since. Right. Now we turn to page 1099, where we find a description of the discoveries of Christopher Columbus. It’s headed, you see, by a kind of map, with some of Mr. Pope’s monsters swimming about in it, and apparently representing the Canaries, or, as they used to be called, the Fortunate Isles.
+The *Zambesi*, they said, was expected to dock at six in the morning. Mrs. Ruyslaender booked a bedroom at the Magnifical, with despair in her heart. A bare nine hours and she would be greeting her husband. After that would begin the sickening period of waiting﻿—it might be days, it might be weeks, possibly even months﻿—for the inevitable discovery.
+The reception-clerk twirled the register towards her. Mechanically, as she signed it, she glanced at the preceding entry:
+
+> Lord Peter Wimsey and valet﻿—London﻿—Suite 24.
 
 ===Chinese===
 
-八月里，我心灰意冷地回来，不得已卖掉了藏书，偿付开销，再筹一点钱，让严重耽搁的实验勉强续下去。”
-“啊！”彼得勋爵说。“我看见亮了。”
-老医生询问地望着他。茶已用罢，三人围坐在书房大壁炉旁。彼得勋爵对这座破落老宅和产业的一连串问题，使话题自然而然引到了康纳斯的家史，《宇宙通志》之谜暂且靠边——书就摊在手边的桌上。
-“您说的每一件都对上了这盘谜，”温西接着说，“威尔伯福斯·波普先生图什么，我看毫无疑义；只是他怎么知道《宇宙通志》在您这儿，我说不上。”
-“处理藏书时，我给他寄了份目录，”康纳斯医生说。“念在亲戚份上，我想他该有优先购下心爱之物的权利。想不通他当时为何不把书定下，反倒闹出这般骇人的把戏。”
-彼得勋爵哈哈大笑。
-“嗨，因为他到事后才回过味来呗，”他说。“哦天哪，他得气成什么样！我全原谅他了。不过，”他补了一句，“我不想把您的指望抬太高，先生——即便解开老卡斯伯特的谜，我们离财宝近了多少，也还难说。”
-“离财宝？”
-“是这样，先生。先请您看这一页，页边上涂着一个名字。我们的祖先署名认领物件，不规规矩矩写在扉页，倒爱乱涂在页边。这笔迹大约是查理一世年间：‘Jac: Coniers’（雅各·科尼尔斯）。我想这足证：至迟十七世纪上半叶，此书已入贵府，且从此未离。好。现在翻到一〇九九页，是讲克里斯托弗·哥伦布发现的章节。您看，开头配着一幅地图，波普先生那些怪物在里头游来游去；画的显然是加那利群岛——旧称‘幸运群岛’。
+据说赞比西号定于清晨六点靠港。罗伊斯兰德夫人在华丽酒店订了间卧室，心里一片绝望。再空等九个小时，她就要同丈夫见面了。此后将开始那段叫人作呕的等待——也许几天，也许几周，甚至可能几个月——等着那桩不可避免的败露。
+接待员把登记簿转过来推给她。她签字时，目光机械地扫过前一条：
+
+> 彼得·温西勋爵（Lord Peter Wimsey）及仆人——伦敦——24号套房。
 
 ===Original===
 
-It doesn’t look much more accurate than old maps usually are, but I take it the big island on the right is meant for Lanzarote, and the two nearest to it may be Teneriffe and Gran Canaria.”
-“But what’s that writing in the middle?”
-“That’s just the point. The writing is later than ‘Jac: Coniers’s’ signature; I should put it about 1700﻿—but, of course, it may have been written a good deal later still. I mean, a man who was elderly in 1730 would still use the style of writing he adopted as a young man, especially if, like your ancestor the pirate, he had spent the early part of his life in outdoor pursuits and hadn’t done much writing.”
-“Do you mean to say, Uncle Peter,” broke in the viscount excitedly, “that that’s ‘Old Cutthroat’s’ writing?”
-“I’d be ready to lay a sporting bet it is. Look here, sir, you’ve been scouring round Münster in Germany and Münster in Ireland﻿—but how about good old Sebastian Münster here in the library at home?”
-“God bless my soul! Is it possible?”
-“It’s pretty nearly certain, sir. Here’s what he says, written, you see, round the head of that sort of sea-dragon:
-
-> *Hic in capite draconis ardet perpetuo Sol.*
-
-Here the sun shines perpetually upon the Dragon’s Head.
+Mrs. Ruyslaender’s heart seemed to stop for a second. Was it possible that, even now, God had left a loophole? She expected little from Him﻿—all her life He had shown Himself a sufficiently stern creditor. It was fantastic to base the frailest hope on this signature of a man she had never even seen.
+Yet the name remained in her mind while she dined in her own room. She dismissed her maid presently, and sat for a long time looking at her own haggard reflection in the mirror. Twice she rose and went to the door﻿—then turned back, calling herself a fool. The third time she turned the handle quickly and hurried down the corridor, without giving herself time to think.
+A large golden arrow at the corner directed her to Suite 24. It was 11 o’clock, and nobody was within view. Mrs. Ruyslaender gave a sharp knock on Lord Peter Wimsey’s door and stood back, waiting, with the sort of desperate relief one experiences after hearing a dangerous letter thump the bottom of the pillar-box. Whatever the adventure, she was committed to it.
+The manservant was of the imperturbable sort. He neither invited nor rejected, but stood respectfully upon the threshold.
+“Lord Peter Wimsey?” murmured Mrs. Ruyslaender.
+“Yes, madam.”
+“Could I speak to him for a moment?”
+“His lordship has just retired, madam. If you will step in, I will enquire.”
+Mrs. Ruyslaender followed him into one of those palatial sitting-rooms which the Magnifical provides for the wealthy pilgrim.
+“Will you take a seat, madam?”
+The man stepped noiselessly to the bedroom door and passed in, shutting it behind him. The lock, however, failed to catch, and Mrs. Ruyslaender caught the conversation.
+“Pardon me, my lord, a lady has called. She mentioned no appointment, so I considered it better to acquaint your lordship.”
+“Excellent discretion,” said a voice. It had a slow, sarcastic intonation, which brought a painful flush to Mrs. Ruyslaender’s cheek. “I never make appointments. Do I know the lady?”
+“No, my lord. But﻿—hem﻿—I know her by sight, my lord. It is Mrs. Ruyslaender.”
+“Oh, the diamond merchant’s wife. Well, find out tactfully what it’s all about, and, unless it’s urgent, ask her to call tomorrow.”
+The valet’s next remark was inaudible, but the reply was:
+“Don’t be coarse, Bunter.”
+The valet returned.
+“His lordship desires me to ask you, madam, in what way he can be of service to you.”
 
 ===Chinese===
 
-准头同旧地图的通常水准差不多；不过我猜，右边那座大岛是兰萨罗特，挨着它的两座，大概是特内里费和大加那利。”
-“可中间那行字是什么？”
-“这正是要害。这行字晚于‘Jac: Coniers’的签名；我断在一七〇〇年前后——当然，实际书写还可以晚得多。我是说，一个人一七三〇年上了年纪，笔迹仍会是年轻时的路数——尤其像您那位海盗先祖，前半生干的是露天的营生，不大动笔。”
-“彼得叔叔，您的意思是，”子爵激动地插进来，“那是‘老割喉’的手笔？”
-“我敢下注赌它是。您瞧，先生：您跑遍了德国的明斯特、爱尔兰的明斯特——可怎么没想到家里书房这位老塞巴斯蒂安·明斯特呢？”
-“我的天！竟有此可能？”
-“几乎可以断定，先生。他写的话在这儿——您看，就绕着那头海龙的龙头：
-
-> *Hic in capite draconis ardet perpetuo Sol.*
-
-此处，太阳永照龙头。
+罗伊斯兰德夫人的心仿佛停跳了一秒。莫非事到如今，上帝竟还留了一个活口？她本不对他抱什么指望——这辈子，他一向是位够严酷的债主。把最微弱的一点希望，押在一个她连面都没见过的人的签名上，纯属异想天开。
+然而进晚餐时，那名字仍盘踞在她心里。她随即打发走女仆，久久坐着，端详镜中自己憔悴的影子。有两回她起身走到门口——又折回来，骂自己傻。第三回，她飞快拧动把手，急急奔下走廊，不给自己思考的工夫。
+拐角一枚金色大箭头把她指向24号套房。十一点钟，四下无人。罗伊斯兰德夫人朝彼得·温西勋爵的门上笃笃敲了两下，退后静候，心头是那种把一封凶险的信扔进邮筒、听它咚地落底之后不顾一切的轻快。无论等着她的是什么冒险，她已经踏进去了。
+那男仆是处变不惊的一类。他既不请进也不拒客，只恭恭敬敬立在门边。
+“彼得·温西勋爵？”罗伊斯兰德夫人低声问。
+“是，夫人。”
+“能同他说句话吗？”
+“大人刚歇下了，夫人。您请进，我这就去问。”
+罗伊斯兰德夫人随他走进华丽酒店为阔绰香客预备的那种殿堂式客厅之一。
+“您请坐，夫人。”
+男仆悄没声地踱到卧室门口，闪身进去，掩上门。锁却没扣严，罗伊斯兰德夫人把里面的对话听了个正着。
+“恕打扰，大人，有位女士来访。她没提有约，小的想还是先寲报大人为好。”
+“斟酌得极是，”一个声音说。那语调缓慢而带讥诮，听得罗伊斯兰德夫人脸上阵阵发烧。“我从不预约。这位女士我认得吗？”
+“不认得，大人。不过——咳——小的认得她的脸，大人。是罗伊斯兰德夫人。”
+“哦，钻石商太太。好，得体地问问来意；不急的话，请她明天再来。”
+男仆接下来说的话听不见了，回答是：
+“说话别粗俗，邦特。”
+男仆出来了。
+“大人命小的请问夫人，能为您效什么劳。”
 
 ===Original===
 
-Rather doggy Latin﻿—sea-dog Latin, you might say, in fact.”
-“I’m afraid,” said Dr. Conyers, “I must be very stupid, but I can’t see where that leads us.”
-“No; ‘Old Cutthroat’ was rather clever. No doubt he thought that, if anybody read it, they’d think it was just an allusion to where it says, further down, that ‘the islands were called *Fortunatae* because of the wonderful temperature of the air and the clemency of the skies.’ But the cunning old astrologer up in his pagoda had a meaning of his own. Here’s a little book published in 1678﻿—Middleton’s *Practical Astrology*﻿—just the sort of popular handbook an amateur like ‘Old Cutthroat’ would use. Here you are: ‘If in your figure you find Jupiter or Venus or *Dragon’s head*, you may be confident there is Treasure in the place supposed﻿—If you find *Sol* to be the Significator of the hidden Treasure, you may conclude there is Gold, or some jewels.’ You know, sir, I think we may conclude it.”
-“Dear me!” said Dr. Conyers. “I believe, indeed, you must be right. And I am ashamed to think that if anybody had suggested to me that it could ever be profitable to me to learn the terms of astrology, I should have replied in my vanity that my time was too valuable to waste on such foolishness. I am deeply indebted to you.”
-“Yes,” said Gherkins, “but where *is* the treasure, uncle?”
-“That’s just it,” said Lord Peter. “The map is very vague; there is no latitude or longitude given; and the directions, such as they are, seem not even to refer to any spot on the islands, but to some place in the middle of the sea. Besides, it is nearly two hundred years since the treasure was hidden, and it may already have been found by somebody or other.”
-Dr. Conyers stood up.
-“I am an old man,” he said, “but I still have some strength. If I can by any means get together the money for an expedition, I will not rest till I have made every possible effort to find the treasure and to endow my clinic.”
-“Then, sir, I hope you’ll let me give a hand to the good work,” said Lord Peter.
+“Will you say to him that I have heard of him in connection with the Attenbury diamond case, and am anxious to ask his advice.”
+“Certainly, madam. May I suggest that, as his lordship is greatly fatigued, he would be better able to assist you after he has slept.”
+“If tomorrow would have done, I would not have thought of disturbing him tonight. Tell him, I am aware of the trouble I am giving﻿—”
+“Excuse me one moment, madam.”
+This time the door shut properly. After a short interval Bunter returned to say, “His lordship will be with you immediately, madam,” and to place a decanter of wine and a box of Sobranies beside her.
+Mrs. Ruyslaender lit a cigarette, but had barely sampled its flavour when she was aware of a soft step beside her. Looking round, she perceived a young man, attired in a mauve dressing-gown of great splendour, from beneath the hem of which peeped coyly a pair of primrose silk pyjamas.
+“You must think it very strange of me, thrusting myself on you at this hour,” she said, with a nervous laugh.
+Lord Peter put his head on one side.
+“Don’t know the answer to that,” he said. “If I say, ‘Not at all,’ it sounds abandoned. If I say, ‘Yes, very,’ it’s rude. Supposin’ we give it a miss, what? and you tell me what I can do for you.”
+Mrs. Ruyslaender hesitated. Lord Peter was not what she had expected. She noted the sleek, straw-coloured hair, brushed flat back from a rather sloping forehead, the ugly, lean, arched nose, and the faintly foolish smile, and her heart sank within her.
+“I﻿—I’m afraid it’s ridiculous of me to suppose you can help me,” she began.
+“Always my unfortunate appearance,” moaned Lord Peter, with such alarming acumen as to double her discomfort. “Would it invite confidence more, d’you suppose, if I dyed my hair black an’ grew a Newgate fringe? It’s very tryin’, you can’t think, always to look as if one’s name was Algy.”
+“I only meant,” said Mrs. Ruyslaender, “that I don’t think *anybody* could possibly help. But I saw your name in the hotel book, and it seemed just a chance.”
+Lord Peter filled the glasses and sat down.
+“Carry on,” he said cheerfully; “it sounds interestin’.”
+Mrs. Ruyslaender took the plunge.
+“My husband,” she explained, “is Henry Ruyslaender, the diamond merchant. We came over from Kimberley ten years ago, and settled in England.
+
+===Chinese===
+
+“请转告他，我久闻他在阿滕伯里钻石案里的名头，急欲向他讨个主意。”
+“好的，夫人。容小的进一言：大人一路劳顿，睡过一觉再为您效力，兴许更周全。”
+“明天来得及，我就不来今晚搅扰他了。告诉他，添的这份麻烦我知道——”
+“失陪片刻，夫人。”
+这一回门关严了。不多时邦特（Bunter）出来说：“大人即刻便到，夫人。”又在她手边搁上一细颈瓶酒和一盒索布拉尼。
+罗伊斯兰德夫人点了支烟，才咂出一点滋味，便觉身边一阵轻软的脚步。回头一看，是位青年男子，裹一件华美之极的淡紫晨衣，衣摆下怯生生探出一角樱草色绸睡衣。
+“您一定觉得我这人怪得很，这个时辰硬闯上门。”她说，不安地一笑。
+彼得勋爵把头一歪。
+“这句我答不上来。”他说。“答‘一点也不’吧，看着放荡。答‘是，很怪’吧，又失礼。咱们干脆跳过，怎么样？您直说有什么要我效劳。”
+罗伊斯兰德夫人迟疑了。彼得勋爵全然不是她料想的样子。她细看那头抿平的稻草色头发——从微塌的额上一丝不乱地梳回，那又丑又瘦的鹰钩鼻，那略带傻气的笑——心直往下沉。
+“我——我怕是糊涂了，才当您帮得上我。”她开口。
+“倒霉的永远是我这张脸。”彼得勋爵哀叹道，那份惊人的洞见反倒叫她加倍难堪。“依你看，我把头发染黑、再留一蓬纽盖特络腮，是不是更叫人信得过？你不知道这有多磨人：永远长得像叫‘阿尔吉’的人。”
+“我的意思只是，”罗伊斯兰德夫人说，“我想不出有谁能帮得上。可我在旅客簿上见了您的名字，想着碰碰运气。”
+彼得勋爵斟满酒杯，坐下。
+“往下讲，”他欢快地说，“听着有意思。”
+罗伊斯兰德夫人横下一条心。
+“我丈夫，”她说，“是亨利·罗伊斯兰德，钻石商。我们十年前从金伯利过来，在英国落了脚。”
+
+===Original===
+
+He spends several months in Africa every year on business, and I am expecting him back on the *Zambesi* tomorrow morning. Now, this is the trouble. Last year he gave me a magnificent diamond necklace of a hundred and fifteen stones﻿—”
+“The Light of Africa﻿—I know,” said Wimsey.
+She looked a little surprised, but assented. “The necklace has been stolen from me, and I can’t hope to conceal the loss from him. No duplicate would deceive him for an instant.”
+She paused, and Lord Peter prompted gently:
+“You have come to me, I presume, because it is not to be a police matter. Will you tell me quite frankly why?”
+“The police would be useless. I know who took it.”
+“Yes?”
+“There is a man we both know slightly﻿—a man called Paul Melville.”
+Lord Peter’s eyes narrowed. “M’m, yes, I fancy I’ve seen him about the clubs. New Army, but transferred himself into the Regulars. Dark. Showy. Bit of an ampelopsis, what?”
+“Ampelopsis?”
+“Suburban plant that climbs by suction. *You* know﻿—first year, tender little shoots﻿—second year, fine show﻿—next year, all over the shop. Now tell me I am rude.”
+Mrs. Ruyslaender giggled. “Now you mention it, he is *exactly* like an ampelopsis. What a relief to be able to think of him as that.﻿ ﻿… Well, he is some sort of distant relation of my husband’s. He called one evening when I was alone. We talked about jewels, and I brought down my jewel-box and showed him the Light of Africa. He knows a good deal about stones. I was in and out of the room two or three times, but didn’t think to lock up the box. After he left, I was putting the things away, and I opened the jeweller’s case the diamonds were in﻿—and they had gone!”
+“H’m﻿—pretty barefaced. Look here, Mrs. Ruyslaender, you agree he’s an ampelopsis, but you won’t call in the police. Honestly, now﻿—forgive me; you’re askin’ my advice, you know﻿—is he worth botherin’ about?”
+“It’s not that,” said the woman, in a low tone. “Oh, no! But he took something else as well. He took﻿—a portrait﻿—a small painting set with diamonds.”
+“Oh!”
+“Yes. It was in a secret drawer in the jewel-box. I can’t imagine how he knew it was there, but the box was an old casket, belonging to my husband’s family, and I fancy he must have known about the drawer and﻿—well, thought that investigation might prove profitable.
+
+===Chinese===
+
+他每年有几个月在非洲跑生意，赞比西号明早到港，我正等他回来。麻烦在这儿。去年他送了我一条极阔气的钻石项链，一百一十五颗——”
+“《非洲之光》——知道。”温西说。
+她微微一夣，随即点头。“项链被人偷了，这个损失，瞒他是瞒不住的。再逼真的复制品也骗不过他一秒钟。”
+她顿住，彼得勋爵轻轻催道：
+“您来找我，想必因为这桩事不打算经官。能坦白告诉我为什么吗？”
+“经官没用。我知道是谁拿的。”
+“哦？”
+“有个男人，我们两口子都算面熟——叫保罗·梅尔维尔。”
+彼得勋爵眯起眼。“唔，见过，俱乐部里有这号人。先是新军，又转进了正规军。黑，招摇。有点爬山虎的意思，呃？”
+“爬山虎？”
+“郊区院墙上靠吸盘往上爬的那号植物。你懂的——头一年，嫩芽怯生生；第二年，满架子风光；再一年，爬得满世界都是。好了，现在骂我无礼吧。”
+罗伊斯兰德夫人噗哧一声。“经您一说，他可不正是一株爬山虎。能这样想想他，真是松了口气。……喨，他算我丈夫哪一房的远亲。有天晚上他来访，正赶上我一人在家。我们聊宝石，我把首饰匣拿下来给他看了《非洲之光》。宝石他懂行得很。我出出进进了两三回，没想到锁匣子。他走后我收拾东西，打开装钻石的首饰盒——没了！”
+“唔——脸皮够厚的。我说，罗伊斯兰德夫人，您认他是爬山虎，却又不肯报警。老实讲——恕我直言；您这不是来讨主意的嘛——这人值得您费心吗？”
+“不是那个。”妇人低声说。“哦，不是！他还拿了别的东西。他拿了——一幅肖像——一幅小小的、镶着钻石的画像。”
+“哦！”
+“是。它收在首饰匣一个暗抽屉里。我想不出他怎么知道那儿藏着东西；可匣子是件老古董，我丈夫家的旧物，我猜他必是早知道那抽屉，于是——喨，想着翻一翻兴许有赚头。”
+
+===Original===
+
+Anyway, the evening the diamonds went the portrait went too, and he knows I daren’t try to get the necklace back because they’d both be found together.”
+“Was there something more than just the portrait, then? A portrait in itself isn’t necessarily hopeless of explanation. It was given you to take care of, say.”
+“The names were on it﻿—and﻿—and an inscription which nothing, *nothing* could ever explain away. A﻿—a passage from Petronius.”
+“Oh, dear!” said Lord Peter, “dear me, yes. Rather a lively author.”
+“I was married very young,” said Mrs. Ruyslaender, “and my husband and I have never got on well. Then one year, when he was in Africa, it all happened. We were wonderful﻿—and shameless. It came to an end. I was bitter. I wish I had not been. He left me, you see, and I couldn’t forgive it. I prayed day and night for revenge. Only now﻿—I don’t want it to be through me!”
+“Wait a moment,” said Wimsey, “you mean that, if the diamonds are found and the portrait is found too, all this story is bound to come out.”
+“My husband would get a divorce. He would never forgive me﻿—or him. It is not so much that I mind paying the price myself, but﻿—”
+She clenched her hands.
+“I have cursed him again and again, and the clever girl who married him. She played her cards so well. This would ruin them both.”
+“But if *you* were the instrument of vengeance,” said Wimsey gently, “you would hate yourself. And it would be terrible to you because he would hate you. A woman like you couldn’t stoop to get your own back. I see that. If God makes a thunderbolt, how awful and satisfying﻿—if you help to make a beastly row, what a rotten business it would be.”
+“You seem to understand,” said Mrs. Ruyslaender. “How unusual.”
+“I understand perfectly. Though let me tell you,” said Wimsey, with a wry little twist of the lips, “that it’s sheer foolishness for a woman to have a sense of honour in such matters. It only gives her excruciating pain, and nobody expects it, anyway. Look here, don’t let’s get all worked up. You certainly shan’t have your vengeance thrust on you by an ampelopsis. Why should you? Nasty fellow. We’ll have him up﻿—root, branch, and little suckers. Don’t worry. Let’s see. My business here will only take a day. Then I’ve got to get to know Melville﻿—say a week. Then I’ve got to get the doings﻿—say another week, provided he hasn’t sold them yet, which isn’t likely.
+
+===Chinese===
+
+总之，钻石丢的那晚肖像也丢了；他也知道，我不敢去追讨项链，因为两样东西一准儿在一处。”
+“那么，单是肖像之外，还有更说不清的？一幅肖像本身，未必没有辩头。可以说是托您保管，如此等等。”
+“上面有名字——还有——还有一段题辞，任什么、任什么也辩不掉的题辞。一段——佩特罗尼乌斯。”
+“哦老天，”彼得勋爵说，“可不是嘛。够活泼的一位作家。”
+“我嫁得早，”罗伊斯兰德夫人说，“同丈夫一直不睦。后来有一年，他在非洲，一切都发生了。我们轰轰烈烈——也寡廉鲜耻。它结束了。我心怀怨毒。但愿我没有。您瞧，是他离开了我，我咽不下这口气。我日夜祈祷报应。可如今——我不愿这报应由我经手！”
+“慢着，”温西说，“您是说，钻石一旦寻获，肖像也必然一并曝光，这段旧事就非兜出来不可。”
+“我丈夫会离婚。他永远不会饶我——也不会饶他。倒不是我自己怕付这个代价，只是——”
+她攢紧双手。
+“我咒过他一遍又一遍，也咒过娶了他的那个精明姑娘。她的牌打得多漂亮。这一下要毁掉他们两个。”
+“可倘若报应的刑杖握在您手里，”温西轻声说，“您会恨死自己。而且可怕就可怕在他会恨您。您这样的女人，弯不下腰去亲自讨还。这我明白。上帝亲手劈下雷霆，何等骇人、何等快意——可若是您帮着掀一场恶臭的大吵大闹，那多没劲。”
+“您像是懂。”罗伊斯兰德夫人说。“难得。”
+“全懂。不过请容我说一句，”温西嘴角一歪，“女人在这种事上讲信义，纯属犯傻。只会叫自己痛入骨髓，况且也没人指望。好了，咱们别激动。您的报应，断不能叫一株爬山虎硬塞给您。凭什么？讨厌的家伙。咱们把他连根带枝带小须须整个端起来。别愁。我算算。我在这儿的事只消一天。接着得结识梅尔维尔——算一星期。再得把货弄到手——再算一星期，前提是他还没脱手，这倒不大像。”
+
+===Original===
+
+Can you hold your husband off ’em for a fortnight, d’you think?”
+“Oh, yes. I’ll say they’re in the country, or being cleaned, or something. But do you really think you can﻿—?”
+“I’ll have a jolly good try, anyhow, Mrs. Ruyslaender. Is the fellow hard up, to start stealing diamonds?”
+“I fancy he has got into debt over horses lately. And possibly poker.”
+“Oh! Poker player, is he? That makes an excellent excuse for gettin’ to know him. Well, cheer up﻿—we’ll get the goods, even if we have to buy ’em. But we won’t, if we can help it. Bunter!”
+“My lord?” The valet appeared from the inner room.
+“Just go an’ give the ‘All Clear,’ will you?”
+Mr. Bunter accordingly stepped into the passage, and, having seen an old gentleman safely away to the bathroom and a young lady in a pink kimono pop her head out of an adjacent door and hurriedly pop it back on beholding him, blew his nose with a loud, trumpeting sound.
+“Good night,” said Mrs. Ruyslaender, “and thank you.”
+She slipped back to her room unobserved.
 ---
-Dr. Conyers had invited his guests to stay the night, and, after the excited viscount had been packed off to bed, Wimsey and the old man sat late, consulting maps and diligently reading Münster’s chapter “*De Novis Insulis*,” in the hope of discovering some further clue. At length, however, they separated, and Lord Peter went upstairs, the book under his arm.
+“Whatever has induced you, my dear boy,” said Colonel Marchbanks, “to take up with that very objectionable fellow Melville?”
+“Diamonds,” said Lord Peter. “Do you find him so, really?”
+“Perfectly dreadful man,” said the Hon. Frederick Arbuthnot. “Hearts. What did you want to go and get him a room here for? This used to be a quite decent club.”
+“Two clubs?” said Sir Impey Biggs, who had been ordering a whisky, and had only caught the last word.
+“No, no, one heart.”
+“I beg your pardon. Well, partner, how about spades? Perfectly good suit.”
+“Pass,” said the Colonel. “I don’t know what the Army’s coming to nowadays.”
+“No trumps,” said Wimsey. “It’s all right, children. Trust your Uncle Pete. Come on, Freddy, how many of those hearts are you going to shout for?”
+“None, the Colonel havin’ let me down so ’orrid,” said the Hon. Freddy.
+“Cautious blighter. All content? Righty-ho! Bring out your dead, partner. Oh, very pretty indeed. We’ll make it a slam this time. I’m rather glad to hear that expression of opinion from you, Colonel, because I particularly want you and Biggy to hang on this evening and take a hand with Melville and me.”
+“What happens to me?” enquired the Hon. Freddy.
+“You have an engagement to go home early, dear old thing. I’ve specially invited friend Melville to meet the redoubtable Colonel Marchbanks and our greatest criminal lawyer.
 
 ===Chinese===
 
-拉丁文颇带海狗腔——老水手拉丁文，可以说。”
-“只怕我太愚钝，”康纳斯医生说，“看不出这能把我们引向哪里。”
-“看不出，才对；‘老割喉’相当高明。他必定盘算过：谁读到它，都当只是照应下文那句——‘诸岛因空气温煦、天宇和暖，得名*Fortunatae*（幸运岛）’。可宝塔上那个狡黠的老占星家自有私意。这儿有本小书，一六七八年版——米德尔顿的《实用占星术》——正是‘老割喉’这路业余爱好者会用的那种通俗手册。您听：‘若于命盘中见木星、金星或龙首，可确信所疑之处有宝——若见太阳为藏宝之征星，可断其地为黄金，或珠宝。’您知道么，先生，我想咱们可以断一断了。”
-“天哪！”康纳斯医生说。“我相信您必定是对的。说来惭愧：若有人从前劝我，说学占星术语于我有利，我定会自负地答，我的光阴太宝贵，不能抛掷在这等蠢事上。受您大恩了。”
-“是呀，”小黄瓜说，“可宝藏在哪儿呢，叔叔？”
-“症结正在这儿，”彼得勋爵说。“地图语焉不详；经纬度一概没有；那点指示，看来指的甚至不是岛上哪一点，而是海当间儿的某个地方。何况藏宝至今将近两百年，保不齐早叫什么人找去了。”
-康纳斯医生站起身。
-“我是老人了，”他说，“可还有些力气。只要能想方设法凑出远征的款项，我必不歇息，直到竭尽一切努力寻到宝藏，为我诊所置下根基。”
-“那么，先生，这桩善举，望您容我搭把手。”彼得勋爵说。
+您能把你丈夫稳住半个月吗？”
+“哦，能。我就说项链在乡下，或者送去清洗了，什么的。可您当真觉得您能——？”
+“至少痛痛快快试一场，罗伊斯兰德夫人。那家伙缺钱缺到偷钻石了？”
+“我猜他近来在马身上背了债。兴许还有扑克。”
+“哦！打扑克的？那正好是结识他的绝好由头。好了，打起精神——货咱们弄到手，大不了买回来。能不买就不买。邦特！”
+“大人？”贴身仆人从里屋现身。
+“去发个‘警报解除’，劳驾。”
+于是邦特先生踱进走廊，眼见一位老先生安然进了浴室，又眼见隔壁门里探出一位粉和服小姐的头、一见他慌忙缩回，这才拿出鼻子，象吼般擤了一声。
+“晚安，”罗伊斯兰德夫人说，“多谢。”
+她悄没声地溜回自己房里。
 ---
-康纳斯医生留客过夜。兴奋的子爵被打发上床后，温西同老人又坐到深夜，查对地图，勤读明斯特《论新诸岛》一章，指望再找出些提示。终于各自散去，彼得勋爵夹着书上楼。
+“我说老弟，”马奇班克斯上校说，“你怎么同梅尔维尔那个讨厌家伙厮混上了？”
+“钻石。”彼得勋爵说。“您也觉得他讨厌？”
+“糟糕透顶的家伙。”尊贵的弗雷德里克·阿巴思诺特说。“红心。谁叫你去给他弄间房的？这俱乐部从前还挺像样。”
+“两家俱乐部？”伊姆皮·比格斯爵士问——他方才在点威士忌，只听清末一个词。
+“不不，一红心。”
+“失敬失敬。那么，搭档，黑桃怎么样？相当好的一门。”
+“不叫。”上校说。“如今的军队是没救了。”
+“无将。”温西说。“没事的，孩子们。信你们彼得叔叔。来，弗雷迪，那门红心你打算叫几轮？”
+“一轮不叫，上校‘缺德’地拆了我的台。”尊贵的弗雷迪说。
+“谨慎鬼。都通过？好嘆！亮牌吧，搭档。哦，漂亮极了。这回咱们打个满贯。上校，听您发这番高论我倒挺高兴，因为我正要请您同比格今晚留一留，陪梅尔维尔同我打几圈。”
+“那我呢？”尊贵的弗雷迪问。
+“你今晚有个早退的约会，老伙计。我特意请梅尔维尔朋友来见见威名赫赫的马奇班克斯上校和咱们最伟大的刑法律师。”
 
 ===Original===
 
-He was restless, however, and, instead of going to bed, sat for a long time at his window, which looked out upon the lake. The moon, a few days past the full, was riding high among small, windy clouds, and picked out the sharp eaves of the Chinese teahouses and the straggling tops of the unpruned shrubs. “Old Cutthroat” and his landscape-gardening! Wimsey could have fancied that the old pirate was sitting now beside his telescope in the preposterous pagoda, chuckling over his riddling testament and counting the craters of the moon. “If *Luna*, there is silver.” The water of the lake was silver enough; there was a great smooth path across it, broken by the sinister wedge of the boathouse, the black shadows of the islands, and, almost in the middle of the lake, a decayed fountain, a writhing Celestial dragon-shape, spiny-backed and ridiculous.
-Wimsey rubbed his eyes. There was something strangely familiar about the lake; from moment to moment it assumed the queer unreality of a place which one recognises without having ever known it. It was like one’s first sight of the Leaning Tower of Pisa﻿—too like its picture to be quite believable. Surely, thought Wimsey, he knew that elongated island on the right, shaped rather like a winged monster, with its two little clumps of buildings. And the island to the left of it, like the British Isles, but warped out of shape. And the third island, between the others, and nearer. The three formed a triangle, with the Chinese fountain in the centre, the moon shining steadily upon its dragon head. “*Hic in capite draconis ardet perpetuo*”﻿—
-Lord Peter sprang up with a loud exclamation, and flung open the door into the dressing-room. A small figure wrapped in an eiderdown hurriedly uncoiled itself from the window-seat.
-“I’m sorry, Uncle Peter,” said Gherkins. “I was so *dreadfully* wide awake, it wasn’t any good staying in bed.”
-“Come here,” said Lord Peter, “and tell me if I’m mad or dreaming. Look out of the window and compare it with the map﻿—Old Cutthroat’s ‘New Islands.’ He made ’em, Gherkins; he put ’em here. Aren’t they laid out just like the Canaries? Those three islands in a triangle, and the fourth down here in the corner? And the boathouse where the big ship is in the picture? And the dragon fountain where the dragon’s head is? Well, my son, that’s where your hidden treasure’s gone to.
+Which hand am I supposed to be playin’ this from? Oh, yes. Come on, Colonel﻿—you’ve got to hike that old king out some time, why not now?”
+“It’s a plot,” said Mr. Arbuthnot, with an exaggerated expression of mystery. “Carry on, don’t mind me.”
+“I take it you have your own reasons for cultivating the man,” said Sir Impey.
+“The rest are mine, I fancy. Well, yes, I have. You and the Colonel would really do me a favour by letting Melville cut in tonight.”
+“If you wish it,” growled the Colonel, “but I hope the impudent young beggar won’t presume on the acquaintance.”
+“I’ll see to that,” said his lordship. “Your cards, Freddy. Who had the ace of hearts? Oh! I had it myself, of course. Our honours.﻿ ﻿… Hullo! Evenin’, Melville.”
+The ampelopsis was rather a good-looking creature in his own way. Tall and bronzed, with a fine row of very persuasive teeth. He greeted Wimsey and Arbuthnot heartily, the Colonel with a shade too much familiarity, and expressed himself delighted to be introduced to Sir Impey Biggs.
+“You’re just in time to hold Freddy’s hand,” said Wimsey; “he’s got a date. Not his little paddy-paw, I don’t mean﻿—but the dam’ rotten hand he generally gets dealt him. Joke.”
+“Oh, well,” said the obedient Freddy, rising, “I s’pose I’d better make a noise like a hoop and roll away. Night, night, everybody.”
+Melville took his place, and the game continued with varying fortunes for two hours, at the end of which time Colonel Marchbanks, who had suffered much under his partner’s eloquent theory of the game, was beginning to wilt visibly.
+Wimsey yawned.
+“Gettin’ a bit bored. Colonel? Wish they’d invent somethin’ to liven this game up a bit.”
+“Oh, Bridge is a one-horse show, anyway,” said Melville. “Why not have a little flutter at poker. Colonel? Do you all the good in the world. What d’you say, Biggs?”
+Sir Impey turned on Wimsey a thoughtful eye, accustomed to the sizing-up of witnesses. Then he replied:
+“I’m quite willing, if the others are.”
+“Damn good idea,” said Lord Peter. “Come now, Colonel, be a sport. You’ll find the chips in that drawer, I think. I always lose money at poker, but what’s the odds so long as you’re happy. Let’s have a new pack.”
+“Any limit?”
+“What do *you* say, Colonel?”
+The Colonel proposed a twenty-shilling limit. Melville, with a grimace, amended this to one-tenth of the pool.
 
 ===Chinese===
 
-可他心绪不定，没上床，在临湖的窗前坐了许久。月亮过望几日，高悬在疾走的小云间，勾出中国茶亭的尖檐和从未修剪的灌木乱蓬蓬的顶。‘老割喉’同他的造园！温西几乎能想见老海盗此刻正坐在那座荒唐的宝塔里他的望远镜旁，为自己的谜语遗嘱窃笑，数着月亮的环形山。“逢月座，则有银。”湖水的银够瞧的了；一道宽阔平滑的光路横贯湖面，被船屋不祥的楔形、岛屿的黑影截断；而几乎正在湖心，立着一座朽坏的喷泉——一条盘曲的中国龙形，脊背带刺，滑稽可笑。
-温西揉了揉眼。这湖有种奇异的熟悉；时时刻刻，它显出一种古怪的不真实——认得出、却从未到过的地方。就像初次看见比萨斜塔——同画上太像，反倒不敢信。温西想，右边那座狭长的岛他必定认得：形状像一头有翼的怪物，带着两小簇屋宇。它左边那座，像不列颠诸岛，只是走了形。还有第三座，夹在两岛之间，近些。三岛成三角，正中是那座中国喷泉，月光稳稳照着龙头。“*Hic in capite draconis ardet perpetuo*”——龙首之上，太阳恒照——
-彼得勋爵一声高呼跳起来，猛开化妆室的门。一个裹着羽绒被的小身影从窗座上慌忙展开。
-“对不起，彼得叔叔，”小黄瓜说。“我精神得不得了，躺着白躺。”
-“过来，”彼得勋爵说，“告诉我，是我疯了还是做梦。朝窗外看，同那幅地图比——‘老割喉’的‘新诸岛’。岛是他造的，小黄瓜；他把它们安在这儿了。布置得不是同加那利一模一样么？三岛成三角，第四座在下头角落里？画里大船的位置，正是船屋？画里龙头的位置，正是龙形喷泉？好了，我的孩子，你的藏宝，就藏到那儿去了。
+我这手牌又是打的哪一出？哦，对。出吧，上校——那张老K你横竖得拆，何必不趁现在？”
+“有阴谋。”阿巴思诺特先生说，做出一副夸张的神秘相。“打你们的，别管我。”
+“我猜你结交此人自有道理。”伊姆皮爵士说。
+“牌是我摸的。呃，是。您二位若肯让梅尔维尔今晚插进来，真是帮我大忙。”
+“你既然开口，”上校咕哝，“可别叫这狂妄的小子蹬鼻子上脸。”
+“这有我。”这位勋爵说。“你的牌，弗雷迪。红心A在谁手里？哦！在我自己手里，可不是。我方的荣誉。……哟！晚上好，梅尔维尔。”
+那株爬山虎，就他本行而言，算得相当齐整的人物。高个子，古铜色皮肤，一排极有说服力的好牙。他热络地招呼温西和阿巴思诺特；对上校则熟稔得过了半分；又表示与伊姆皮·比格斯爵士相识，不胜荣并。
+“你来得正好，接替弗雷迪管管他的牌，”温西说，“他有个约会。不是指他的小肉掌——我是说他回回摸到的那手烂牌。玩笑。”
+“哦，好吧，”听话的弗雷迪起身，“我这就学个铁环，滚蛋了。各位晚安。”
+梅尔维尔补了位。牌局风云变幻地打了两个钟头，到末了，马奇班克斯上校——他在搭档那套雄辩的牌理底下受了大罪——明显蕪了下去。
+温西打了个哈欠。
+“腻了吧，上校？真盼谁发明点什么，给这游戏提提神。”
+“哦，桥牌本来就是老掉牙的玩意儿。”梅尔维尔说。“来点扑克小赌一把怎么样，上校？保准对您大有好处。比格斯，你意下如何？”
+伊姆皮爵士把一只惯于探量证人的眼睛转向温西，然后答道：
+“别人都肯，我没意见。”
+“好主意。”彼得勋爵说。“来嘛，上校，赏个脸。筹码大概在那个抽屉里。打扑克我回回输钱，可只要你痛快，输赢算什么。换副新牌。”
+“有上限吗？”
+“上校您说呢？”
+上校提议上限二十先令。梅尔维尔做了个鬼脸，改成彩池的十分之一。”
 
 ===Original===
 
-Get your things on, Gherkins, and damn the time when all good little boys should be in bed! We’re going for a row on the lake, if there’s a tub in that boathouse that’ll float.”
-“Oh, Uncle Peter! This is a *real* adventure!”
-“All right,” said Wimsey. “Fifteen men on the dead man’s chest, and all that! Yo-ho-ho, and a bottle of Johnny Walker! Pirate expedition fitted out in dead of night to seek hidden treasure and explore the Fortunate Isles! Come on, crew!”
+The amendment was carried and the cards cut, the deal falling to the Colonel.
+Contrary to his own prophecy, Wimsey began by winning considerably, and grew so garrulously imbecile in the process that even the experienced Melville began to wonder whether this indescribable fatuity was the cloak of ignorance or the mask of the hardened poker-player. Soon, however, he was reassured. The luck came over to his side, and he found himself winning hands down, steadily from Sir Impey and the Colonel, who played cautiously and took little risk﻿—heavily from Wimsey, who appeared reckless and slightly drunk, and was staking foolishly on quite impossible cards.
+“I never knew such luck as yours, Melville,” said Sir Impey, when that young man had scooped in the proceeds from a handsome straight-flush.
+“My turn tonight, yours tomorrow,” said Melville, pushing the cards across to Biggs, whose deal it was.
+Colonel Marchbanks required one card. Wimsey laughed vacantly and demanded an entirely fresh hand; Biggs asked for three; and Melville, after a pause for consideration, took one.
+It seemed as though everybody had something respectable this time﻿—though Wimsey was not to be depended upon, frequently going the limit upon a pair of jacks in order, as he expressed it, to keep the pot a-boiling. He became peculiarly obstinate now, throwing his chips in with a flushed face, in spite of Melville’s confident air.
+The Colonel got out, and after a short time Biggs followed his example. Melville held on till the pool mounted to something under a hundred pounds, when Wimsey suddenly turned restive and demanded to see him.
+“Four kings,” said Melville.
+“Blast you!” said Lord Peter, laying down four queens. “No holdin’ this feller tonight, is there. Here, take the ruddy cards, Melville, and give somebody else a look in, will you.”
+He shuffled them as he spoke, and handed them over. Melville dealt, satisfied the demands of the other three players, and was in the act of taking three new cards for himself, when Wimsey gave a sudden exclamation, and shot a swift hand across the table.
+“Hullo! Melville,” he said, in a chill tone which bore no resemblance to his ordinary speech, “What exactly does this mean?”
+He lifted Melville’s left arm clear of the table and, with a sharp gesture, shook it. From the sleeve something fluttered to the table and glided away to the floor.
+
+===Chinese===
+
+修正案通过，切牌，上校坐庄。
+同他自己的预言相反，温西一上手就赢了不少，赢的过程里愈发饶舌犯傻，连老练的梅尔维尔都开始犯咕唧：这份没法形容的蠢相，究竟是愚昧的外衣，还是扑克老手的面具。不过他很快放了心。运气转到他那一边，他赢得不费吹灰之力：同比格斯爵士和上校赢得平稳——两位打得谨慎，不肯冒险；同温西赢得凶狠——这位看着莽撞、微醺，拿着一手全无指望的牌也蠢蠢地加注。
+“从没见过你这样的手气，梅尔维尔。”伊姆皮爵士说——那年轻人刚用一手漂亮的同花顺把彩池舀了去。
+“今夜轮我，明夜轮你。”梅尔维尔说着把牌推给该坐庄的比格斯。
+马奇班克斯上校要一张牌。温西空虚地笑着，要求整手牌换新；比格斯要三张；梅尔维尔略一沉吟，拿了一张。
+这回人人手里似乎都像点样——温西除外，这人靠不住：常拿着一对J就顶到上限，用他的话说，好叫锅常沸。此刻他犟得反常，涨红着脸把筹码往里推，全不顾梅尔维尔那一脸的胜券在握。
+上校退了；不多时比格斯也效法。梅尔维尔撑到彩池涨到百镑上下，温西突然翻脸，非要看牌。
+“四个K。”梅尔维尔说。
+“撞你个鬼！”彼得勋爵说着，摊下四个Q。“今晚谁攥得住这家伙。喨，牌拿去，梅尔维尔，也让别人喝口汤。”
+他一面说一面洗了牌，递过去。梅尔维尔发牌，满足了另外三家的需求，正给自己换三张新牌，温西突然一声低呼，一只手闪电般横过桌面。
+“喂！梅尔维尔，”他说，声调冷得不似他平日的谈吐，“这到底是怎么回事？”
+他把梅尔维尔的左臂整个提起，猛地一抖。袖管里一样东西飘落桌上，又滑到地板上。”
+
+===Original===
+
+Colonel Marchbanks picked it up, and in a dreadful silence laid the joker on the table.
+“Good God!” said Sir Impey.
+“You young blackguard!” gasped the Colonel, recovering speech.
+“What the hell do you mean by this?” gasped Melville, with a face like chalk. “How dare you! This is a trick﻿—a plant﻿—” A horrible fury gripped him. “You dare to say that I have been cheating. You liar! You filthy sharper. You put it there. I tell you, gentlemen,” he cried, looking desperately round the table, “he must have put it there.”
+“Come, come,” said Colonel Marchbanks, “no good carryin’ on that way, Melville. Dear me, no good at all. Only makes matters worse. We all saw it, you know. Dear, dear, I don’t know what the Army’s coming to.”
+“Do you mean you believe it?” shrieked Melville. “For God’s sake, Wimsey, is this a joke or what? Biggs﻿—you’ve got a head on your shoulders﻿—are you going to believe this half-drunk fool and this doddering old idiot who ought to be in his grave?”
+“That language won’t do you any good, Melville,” said Sir Impey. “I’m afraid we all saw it clearly enough.”
+“I’ve been suspectin’ this some time, y’ know,” said Wimsey. “That’s why I asked you two to stay tonight. We don’t want to make a public row, but﻿—”
+“Gentlemen,” said Melville more soberly, “I swear to you that I am absolutely innocent of this ghastly thing. Can’t you believe me?”
+“I can believe the evidence of my own eyes, sir,” said the colonel, with some heat.
+“For the good of the club,” said Wimsey, “this couldn’t go on, but﻿—also for the good of the club﻿—I think we should all prefer the matter to be quietly arranged. In the face of what Sir Impey and the Colonel can witness, Melville, I’m afraid your protestations are not likely to be credited.”
+Melville looked from the soldier’s face to that of the great criminal lawyer.
+“I don’t know what your game is,” he said sullenly to Wimsey, “but I can see you’ve laid a trap and pulled it off all right.”
+“I think, gentlemen,” said Wimsey, “that, if I might have a word in private with Melville in his own room, I could get the thing settled satisfactorily, without undue fuss.”
+“He’ll have to resign his commission,” growled the Colonel.
+“I’ll put it to him in that light,” said Peter. “May we go to your room for a minute, Melville?”
+With a lowering brow, the young soldier led the way. Once alone with Wimsey, he turned furiously on him.
+
+===Chinese===
+
+马奇班克斯上校拾起来，在一片死寂里，把那张百搭的丑角牌摆上桌面。
+“天哪！”伊姆皮爵士说。
+“你这小流氓！”上校缓过气来，骂道。
+“你这是什么意思？”梅尔维尔喘着，脸白如灰。“你敢！这是圈套——是栽赃——”一阵骇人的狂怒攝住了他。“你敢说我作弊。你这骗子！你这下流的老千。是你放的。我告诉你们，诸位，”他狂乱地环视牌桌，“准是他放进去的。”
+“得了，得了，”马奇班克斯上校说，“这么闹没用，梅尔维尔。老天，一点用没有。只会越闹越糟。我们都看见了，你知道。哎呀呀，如今的军队不知成了什么样子。”
+“你当真信了？”梅尔维尔尖声喊。“看在上帝份上，温西，这是个玩笑还是什么？比格斯——你脑袋是长在肩膀上的——你也要信这个半醉的蠢货，和那个早该进坟墓的老糊涂？”
+“这话对你没好处，梅尔维尔。”伊姆皮爵士说。“恐怕我们都看得清清楚楚。”
+“我起疑有些日子了，晓得吧。”温西说。“所以才请二位今晚留下。咱们不想闹得满城风雨，可是——”
+“诸位先生，”梅尔维尔清醒了些，“我向你们起誓，这桩可怕的事我绝对无辜。就不能信我吗？”
+“我只信我这双眼睛的证据，先生。”上校动气道。
+“为俱乐部着想，这种事不能再犯；可是——同样为俱乐部着想——我想诸位都情愿私下了结。铁证摆在伊姆皮爵士同上校二位眼前，梅尔维尔，你的喊冤恐怕没人肯信了。”
+梅尔维尔的目光从军人的脸移到那位大刑法律师的脸上。
+“不知道你葫芦里卖的什么药，”他阴沉地对温西说，“可我看得出来，你设了套，也稳稳收了口。”
+“我看，诸位，”温西说，“若容我同梅尔维尔到他房里单独说几句，这事准能体体面面了结，不必多生枝节。”
+“他得辞军职。”上校咕哝。
+“我就朝这个方向劝他。”彼得说。“借你房间用一分钟，可以吗，梅尔维尔？”
+那年轻的军人沉着脸引路。同温西单独一处，他劈头就发作。”
+
+===Original===
+
+“What do you want? What do you mean by making this monstrous charge? I’ll take action for libel!”
+“Do,” said Wimsey coolly, “if you think anybody is likely to believe your story.”
+He lit a cigarette, and smiled lazily at the angry young man.
+“Well, what’s the meaning of it, anyway?”
+“The meaning,” said Wimsey, “is simply that you, an officer and a member of this club, have been caught red-handed cheating at cards while playing for money, the witnesses being Sir Impey Biggs, Colonel Marchbanks, and myself. Now, I suggest to you, Captain Melville, that your best plan is to let me take charge of Mrs. Ruyslaender’s diamond necklace and portrait, and then just to trickle away quiet-like from these halls of dazzlin’ light﻿—without any questions asked.”
+Melville leapt to his feet.
+“My God!” he cried. “I can see it now. It’s blackmail.”
+“You may certainly call it blackmail, and theft too,” said Lord Peter, with a shrug. “But why use ugly names? I hold five aces, you see. Better chuck in your hand.”
+“Suppose I say I never heard of the diamonds?”
+“It’s a bit late now, isn’t it?” said Wimsey affably. “But, in that case, I’m beastly sorry and all that, of course, but we shall have to make tonight’s business public.”
+“Damn you!” muttered Melville, “you sneering devil.”
+He showed all his white teeth, half springing, with crouched shoulders. Wimsey waited quietly, his hands in his pockets.
+The rush did not come. With a furious gesture, Melville pulled out his keys and unlocked his dressing-case.
+“Take them,” he growled, flinging a small parcel on the table; “you’ve got me. Take ’em and go to hell.”
+“Eventually﻿—why not now?” murmured his lordship. “Thanks frightfully. Man of peace myself, you know﻿—hate unpleasantness and all that.” He scrutinised his booty carefully, running the stones expertly between his fingers. Over the portrait he pursed up his lips. “Yes,” he murmured, “that *would* have made a row.” He replaced the wrapping and slipped the parcel into his pocket.
+“Well, good night, Melville﻿—and thanks for a pleasant game.”
 ---
-Lord Peter hitched the leaky dinghy to the dragon’s knobbly tail and climbed out carefully, for the base of the fountain was green and weedy.
-“I’m afraid it’s your job to sit there and bail, Gherkins,” he said. “All the best captains bag the really interesting jobs for themselves. We’d better start with the head. If the old blighter said head, he probably meant it.” He passed an arm affectionately round the creature’s neck for support, while he methodically pressed and pulled the various knobs and bumps of its anatomy. “It seems beastly solid, but I’m sure there’s a spring somewhere. You won’t forget to bail, will you? I’d simply hate to turn round and find the boat gone. Pirate chief marooned on island and all that. Well, it isn’t its back hair, anyhow. We’ll try its eyes. I say, Gherkins, I’m sure I felt something move, only it’s frightfully stiff. We might have thought to bring some oil. Never mind; it’s dogged as does it. It’s coming. It’s coming. Booh! Pah!”
-A fierce effort thrust the rusted knob inwards, releasing a huge spout of water into his face from the dragon’s gaping throat. The fountain, dry for many years, soared rejoicingly heavenwards, drenching the treasure-hunters, and making rainbows in the moonlight.
-“I suppose this is ‘Old Cutthroat’s’ idea of humour,” grumbled Wimsey, retreating cautiously round the dragon’s neck. “And now I can’t turn it off again. Well, dash it all, let’s try the other eye.”
-He pressed for a few moments in vain. Then with a grinding clang, the bronze wings of the monster clapped down to its sides, revealing a deep square hole, and the fountain ceased to play.
-“Gherkins!” said Lord Peter, “we’ve done it. (But don’t neglect bailing on that account!) There’s a box here. And it’s beastly heavy. No; all right, I can manage. Gimme the boat-hook. Now I do hope the old sinner really did have a treasure. What a bore if it’s only one of his little jokes.
+“I say, Biggs,” said Wimsey, when he had returned to the cardroom. “You’ve had a lot of experience. What tactics d’you think one’s justified in usin’ with a blackmailer?”
+“Ah!” said the K.C. “There you’ve put your finger on Society’s sore place, where the Law is helpless. Speaking as a man, I’d say nothing could be too bad for the brute.
 
 ===Chinese===
 
-穿衣裳，小黄瓜，管他什么乖孩子上床的钟点！咱们这就下湖划船——只要船屋里还有条能漂的划子。”
-“哦，彼得叔叔！这才是真正的冒险！”
-“好嘞，”温西说。“‘十五个人扒死人箱’，全套来一套！哟嗬嗬，再来一瓶约翰尼·沃克！海盗远征队深夜出航，寻宝藏、探幸运群岛！开船，水手们！”
+“你要什么？你兴师动众扣这顶帽子，是什么意思？我要告你诽谤！”
+“告好了，”温西冷冷地说，“若是你以为有谁会信你那套说法。”
+他点上一支烟，懒懒地冲着怒气冲冲的年轻人一笑。
+“那么，到底什么意思？”
+“意思是，”温西说，“你，一位军官、本俱乐部会员，赌钱时作弊，被当场拿获，证人是伊姆皮·比格斯爵士、马奇班克斯上校，以及鄙人。现在，梅尔维尔上尉，我向你提个建议：你最好的出路，是把罗伊斯兰德夫人的钻石项链和肖像交我保管，然后悄悄地、悄悄地溜出这座辉煌的殿堂——无人再问一句。”
+梅尔维尔一跃而起。
+“天哪！”他喊，“我明白了。这是讹诈。”
+“你尽管管它叫讹诈，外加偷窃。”彼得勋爵一耸肩。“何必用难听的名字？我手里五张A，你瞧。还是缴牌的好。”
+“假如我说，钻石的事我压根没听说过呢？”
+“现在说，晚了一点，是不是？”温西和气地说。“不过真那样的话，自然，我万分抱歉，如此等等——今晚这桩事就只好公开了。”
+“该死的！”梅尔维尔咬牙，“你这阴阳怪气的魔鬼。”
+他品出一口白牙，耸肩半蹲，眼看要扑。温西静静等着，双手插兜。
+那一扑终究没来。梅尔维尔狂怒地掏出钥匙，开了手提箱。
+“拿去。”他吼道，把一只小包裹攼在桌上。“你逮着我了。拿了滚蛋吧。”
+“早晚的事——何必等到将来？”这位勋爵喃喃道。“感激不尽。本人是个爱好和平的人，晓得吧——最恨不愉快，如此等等。”他细细验看战利品，指尖行家似的捻过颗颗钻石。看到那幅肖像，他哋了哋嘴。“是，”他喃喃，“这要兜出来，准是一场大风波。”他重新包好，把包裹塞进口袋。
+“那么，晚安，梅尔维尔——谢你一场好局。”
 ---
-彼得勋爵把漏水的小划子系上龙那疙疙瘩瘩的尾巴，小心爬上喷泉——泉座上青苔水草，滑腻得很。
-“恐怕只能委屈你坐在那儿舀水了，小黄瓜，”他说。“最好的船长总是把顶有意思的活儿留给自己。咱们从龙头下手。老家伙既然说头，多半就是头。”他一条胳膊亲热地搂住那畜生的脖子借力，一边有条不紊地按、拉它周身上下各处疙瘩和凸起。“结实得可恨，可准有个机关在哪儿。别忘了舀水啊？回头一转身船没了，我可受不了。海盗头子被放逐荒岛云云。嗯，脊背上没有。试试眼睛。我说，小黄瓜，我肯定觉出有什么动了，就是僵得要命。该想到带点油来的。不管它；天下无难事，只怕有心人。动了。动了。嚯！呸！”
-狠狠一使劲，锈死的旋钮压了进去，龙喉咙里喷出一大股水，正劈头浇在他脸上。干涸多年的喷泉欢天喜地直冲云霄，把寻宝人浇成落汤鸡，月光里挂出道道虹。
-“这想必就是‘老割喉’式的幽默，”温西绕着龙脖子小心后撤，哝哝道。“这下还关不上了。见鬼，试试另一只眼。”
-他按了几下，徒劳。随后一声轧轧巨响，怪物的铜翅向两翼扑落，露出一个方方的深洞，喷泉应声而止。
-“小黄瓜！”彼得勋爵说，“成了。（可别因此误了舀水！）这儿有只箱子。沉得要命。不；行了，我来。拿船钩来。现在，只盼老罪人真有宝。若又是一场小玩笑，那才扫兴。
+“我说，比格斯，”温西回到牌室，“你阅历深。依你看，对付讹诈犯，用什么手段才算正当？”
+“啊！”这位王室法律顾问说。“这一下你按在了社会的疮疤上——法律鞭长莫及之处。作为一个人，我说：对这种畜生，多坏都不为过。”
 
 ===Original===
 
-Never mind﻿—hold the boat steady. There. Always remember, Gherkins, that you can make quite an effective crane with a boat-hook and a stout pair of braces. Got it? That’s right. Now for home and beauty.﻿ ﻿… Hullo! what’s all that?”
-As he paddled the boat round, it was evident that something was happening down by the boathouse. Lights were moving about, and a sound of voices came across the lake.
-“They think we’re burglars, Gherkins. Always misunderstood. Give way, my hearties﻿—
-
-> “A-roving, a-roving, since roving’s been my ru-i-in,
-
-I’ll go no more a-roving with you, fair maid.”
-
-“Is that you, my lord?” said a man’s voice as they drew in to the boathouse.
-“Why, it’s our faithful sleuths!” cried his lordship. “What’s the excitement?”
-“We found this fellow sneaking round the boathouse,” said the man from Scotland Yard. “He says he’s the old gentleman’s nephew. Do you know him, my lord?”
-“I rather fancy I do,” said Wimsey. “Mr. Pope, I think. Good evening. Were you looking for anything? Not a treasure, by any chance? Because we’ve just found one. Oh! don’t say that. *Maxima reverentia*, you know. Lord St. George is of tender years. And, by the way, thank you so much for sending your delightful friends to call on me last night. Oh, yes, Thompson, I’ll charge him all right. You there, doctor? Splendid. Now, if anybody’s got a spanner or anything handy, we’ll have a look at Great-grandpapa Cuthbert. And if he turns out to be old iron, Mr. Pope, you’ll have had an uncommonly good joke for your money.”
-An iron bar was produced from the boathouse and thrust under the hasp of the chest. It creaked and burst. Dr. Conyers knelt down tremulously and threw open the lid.
-There was a little pause.
-“The drinks are on you, Mr. Pope,” said Lord Peter. “I think, doctor, it ought to be a jolly good hospital when it’s finished.”
+It’s a crime crueller and infinitely worse in its results than murder. As a lawyer, I can only say that I have consistently refused to defend a blackmailer or to prosecute any poor devil who does away with his tormentor.”
+“H’m,” replied Wimsey. “What do you say, Colonel?”
+“A man like that’s a filthy pest,” said the little warrior stoutly. “Shootin’s too good for him. I knew a man﻿—close personal friend, in fact﻿—hounded to death﻿—blew his brains out﻿—one of the best. Don’t like to talk about it.”
+“I want to show you something,” said Wimsey.
+He picked up the pack which still lay scattered on the table, and shuffled it together.
+“Catch hold of these, Colonel, and lay ’em out face downwards. That’s right. First of all you cut ’em at the twentieth card﻿—you’ll see the seven of diamonds at the bottom. Correct? Now I’ll call ’em. Ten of hearts, ace of spades, three of clubs, five of clubs, king of diamonds, nine, jack, two of hearts. Right? I could pick ’em all out, you see, except the ace of hearts, and that’s here.”
+He leaned forward and produced it dexterously from Sir Impey’s breast-pocket.
+“I learnt it from a man who shared my dugout near Ypres,” he said. “You needn’t mention tonight’s business, you two. There are crimes which the Law cannot reach.”
 
 ===Chinese===
 
-别管——把船稳住。起——记住喽，小黄瓜：一根船钩加一副结实的背带，就是一架像样的吊车。钩住了？好。这就打道回府……哟！那边怎么回事？”
-他把船划转过来，船屋那边分明出了事。灯火晃动，人声隔着湖面传来。
-“他们把咱们当贼了，小黄瓜。人总是被误解。划呀，弟兄们——
-
-> “四海漂泊，漂泊，漂泊毁了我此生，
-
-今生不再漂泊，随你同行，姑娘。”
-
-“是您么，爵爷？”船靠上船屋时，一个男人问。
-“哎呀，是咱们忠实的神探们！”爵爷喊。“出什么热闹了？”
-“我们撞见这家伙在船屋周围鬼鬼祟祟，”苏格兰场的人说。“他自称老先生的侄儿。您认得他么，爵爷？”
-“我想我认得，”温西说。“波普先生，没走眼吧。晚上好。您在找什么？不会碰巧是宝藏吧？因为我们刚找着一处。哦！别骂人。*Maxima reverentia*（大敬大畏），知道么。圣乔治勋爵年纪还嫩。对了，多谢您昨夜派那几位可爱的朋友来拜访我。哦，是的，汤普森，这项指控我一定提。您在么，医生？好极了。来人，谁手边有扳手什么的，咱们这就开箱看看曾祖父卡斯伯特。若是开出一箱子破铁，波普先生，您这笔钱买的笑话可就高级了。”
-船屋里寻出一根铁棍，插进箱扣底下。吱嘎一声，绷裂了。康纳斯医生颤巍巍跪下，掠开箱盖。
-小小的静默。
-“酒钱记您账上，波普先生，”彼得勋爵说。“我说医生，等它落成，该是一所顶呱呱的好医院。”
-
-## The Piscatorial Farce of the Stolen Stomach / 失窃胃囊的垂钓闹剧
-===Original===
-
-“What in the world,” said Lord Peter Wimsey, “is that?”
-Thomas Macpherson disengaged the tall jar from its final swathings of paper and straw and set it tenderly upright beside the coffeepot.
-“That,” he said, “is Great-Uncle Joseph’s legacy.”
-“And who is Great-Uncle Joseph?”
-“He was my mother’s uncle. Name of Ferguson. Eccentric old boy. I was rather a favourite of his.”
-“It looks like it. Was that all he left you?”
-“Imph’m. He said a good digestion was the most precious thing a man could have.”
-“Well, he was right there. Is this his? Was it a good one?”
-“Good enough. He lived to be ninety-five, and never had a day’s illness.”
-Wimsey looked at the jar with increased respect.
-“What did he die of?”
-“Chucked himself out of a sixth-story window. He had a stroke, and the doctors told him﻿—or he guessed for himself﻿—that it was the beginning of the end. He left a letter. Said he had never been ill in his life and wasn’t going to begin now. They brought it in temporary insanity, of course, but I think he was thoroughly sensible.”
-“I should say so. What was he when he was functioning?”
-“He used to be in business﻿—something to do with shipbuilding, I believe, but he retired long ago. He was what the papers call a recluse. Lived all by himself in a little top flat in Glasgow, and saw nobody. Used to go off by himself for days at a time, nobody knew where or why. I used to look him up about once a year and take him a bottle of whisky.”
-“Had he any money?”
-“Nobody knew. He ought to have had﻿—he was a rich man when he retired. But, when we came to look into it, it turned out he only had a balance of about five hundred pounds in the Glasgow Bank. Apparently he drew out almost everything he had about twenty years ago. There were one or two big bank failures round about that time, and they thought he must have got the wind up. But what he did with it, goodness only knows.”
-“Kept it in an old stocking, I expect.”
-“I should think Cousin Robert devoutly hopes so.”
-“Cousin Robert?”
-“He’s the residuary legatee. Distant connection of mine, and the only remaining Ferguson. He was awfully wild when he found he’d only got five hundred. He’s rather a bright lad, is Robert, and a few thousands would have come in handy.”
-“I see. Well, how about a bit of brekker? You might stick Great Uncle Joseph out of the way somewhere. I don’t care about the looks of him.”
-
-===Chinese===
-
-“这到底是什么？”彼得·温西勋爵（Lord Peter Wimsey）问。
-托马斯·麦克弗森把那只高罐子从最后一层纸和稻草里解脱出来，轻轻地立在咖啡壶旁边。
-“这个，”他说，“是约瑟夫舅公的遗产。”
-“约瑟夫舅公又是哪位？”
-“我母亲的叔叔。姓弗格森。古怪的老家伙。我算他挺待见的一个。”
-“看得出来。他就给你留了这个？”
-“可不。他说，一副好肠胃，是人能有的最金贵的东西。”
-“这个嘛，他说得对。这是他的肠胃？是好肠胃？”
-“不赖。他活到九十五，一天病没生过。”
-温西看那罐子的眼光添了几分敬意。
-“那他怎么死的？”
-“从六楼窗户里跳了出去。他中风了，医生告诉他——或者他自己猜到——这是末路的开始。他留下一封信。说他这辈子从没病过，也不打算现在开这个头。当然，陪审团裁了个临时精神失常；我倒觉得他清醒得很。”
-“我也这么看。他生前是干什么的？”
-“从前做生意——好像是造船那一行，不过早就退了。用报上的话说，是个隐士。一个人住在格拉斯哥一套顶层小公寓里，谁也不见。常常独自出门，一走好几天，没人知道去哪儿、为什么。我过去每年去探他一回，带一瓶威士忌。”
-“他有钱吗？”
-“没人知道。照理该有——他退休时是阔人。可等我们一查，他格拉斯哥银行里只剩五百镑上下。看样子，约二十年前他把钱几乎全提走了。那阵子前后有过一两回银行倒闭的大风潮，他们猜他准是吓着了。钱弄哪儿去了，天晓得。”
-“我猜是塞进了旧线袜。”
-“罗伯特表哥怕正烧香盼着这样。”
-“罗伯特表哥？”
-“他是剩余遗产继承人。我的一个远亲，弗格森家最后一根苗。他发现自己只捞着五百镑，气得够啺。罗伯特是个挺灵的小伙子，几千镑对他不无小补。”
-“明白了。那么，来点早饭？你把约瑟夫舅公攴一边去。他那副尊容我看不惯。”
-
-===Original===
-
-“I thought you were rather partial to anatomical specimens.”
-“So I am, but not on the breakfast-table. ‘A place for everything and everything in its place,’ as my grandmother used to say. Besides, it would give Maggie a shock if she saw it.”
-Macpherson laughed, and transferred the jar to a cupboard.
-“Maggie’s shock-proof. I brought a few odd bones and things with me, by way of a holiday task. I’m getting near my final, you know. She’ll just think this is another of them. Ring the bell, old man, would you? We’ll see what the trout’s like.”
-The door opened to admit the housekeeper, with a dish of grilled trout and a plate of fried scones.
-“These look good, Maggie,” said Wimsey, drawing his chair up and sniffing appreciatively.
-“Aye, sir, they’re gude, but they’re awfu’ wee fish.”
-“Don’t grumble at them,” said Macpherson. “They’re the sole result of a day’s purgatory up on Loch Whyneon. What with the sun fit to roast you and an east wind, I’m pretty well flayed alive. I very nearly didn’t shave at all this morning.” He passed a reminiscent hand over his red and excoriated face. “Ugh! It’s a stiff pull up that hill, and the boat was going wallop, wallop all the time, like being in the Bay of Biscay.”
-“Damnable, I should think. But there’s a change coming. The glass is going back. We’ll be having some rain before we’re many days older.”
-“Time, too,” said Macpherson. “The burns are nearly dry, and there’s not much water in the Fleet.” He glanced out of the window to where the little river ran tinkling and skinkling over the stones at the bottom of the garden. “If only we get a few days’ rain now, there’ll be some grand fishing.”
-“It *would* come just as I’ve got to go, naturally,” remarked Wimsey.
-“Yes; can’t you stay a bit longer? I want to have a try for some sea-trout.”
-“Sorry, old man, can’t be done. I must be in town on Wednesday. Never mind. I’ve had a fine time in the fresh air and got in some good rounds of golf.”
-“You must come up another time. I’m here for a month﻿—getting my strength up for the exams and all that. If you can’t get away before I go, we’ll put it off till August and have a shot at the grouse. The cottage is always at your service, you know, Wimsey.”
-“Many thanks. I may get my business over quicker than I think, and, if I do, I’ll turn up here again. When did you say your great-uncle died?”
-Macpherson stared at him.
-
-===Chinese===
-
-“我还当你挺偏爱解剖标本。”
-“偏爱归偏爱，可不在早餐桌上。‘物各有位，各归其位’，我祖母常说。再说，叫玛吉瞧见了要吓一跳。”
-麦克弗森笑着把罐子挪进碗柜。
-“玛吉惊不倒。我随身带了几根零碎骨头什么的，当假期功课。我的毕业考快到了，晓得吧。她只当这又是其中一件。按铃，老兄，劳驾？看看鳟鱼怎么样。”
-门开了，管家端进一盘烤鳟鱼、一碟烤饼。
-“这看着就好，玛吉。”温西拖椅子上桌，欣赏地嗅着。
-“是嘞先生，鱼好，就是小得可怜。”
-“别嫌了，”麦克弗森说。“这是我在怀尼恩湖上炼了一整天的狱，独一份的收成。太阳烤得人冒油，又顶着东风，我快给剥了层皮。今天早上差一点索性不刮脸了。”他怀念地摸了摸那张红红的、脱了皮的脸。“呸！爬那道坡是真累人，船一路哐当哐当颠，跟在比斯开湾里似的。”
-“要我说，够受的。不过天要变了。晴雨表在回落。不出几天就要下雨。”
-“也该下了，”麦克弗森说。“溪沟都快干了，弗利特河里水也不多。”他朝窗外瞥了一眼——小河在花园尽头，在石头上叮叮咚咚地淌。“这会儿若能下他几天雨，钓鱼才叫美。”
-“偏赶上我要走，它自然要来。”温西说。
-“是啊；不能多留几天？我还想试试海鳟呢。”
-“抱歉，老兄，不成。星期三我必须到城里。不要紧。新鲜空气我享受够了，高尔夫也打了个痛快。”
-“下回一定再来。我在这儿待一个月——养足精神应付考试，等等。我走前你脱不开身的话，推到八月，打松鸡。这农舍随时候着你，温西。”
-“多谢。我的事也许办得比预想快；真是那样，我就再摸过来。你说舅公是几时去世的来着？”
-麦克弗森瞪着他。
-
-===Original===
-
-“Some time in April, as far as I can remember. Why?”
-“Oh, nothing﻿—I just wondered. You were a favourite of his, didn’t you say?”
-“In a sense. I think the old boy liked my remembering him from time to time. Old people are pleased by little attentions, you know.”
-“M’m. Well, it’s a queer world. What did you say his name was?”
-“Ferguson﻿—Joseph Alexander Ferguson, to be exact. You seem extraordinarily interested in Great-Uncle Joseph.”
-“I thought, while I was about it, I might look up a man I know in the shipbuilding line, and see if he knows anything about where the money went to.”
-“If you can do that, Cousin Robert will give you a medal. But, if you really want to exercise your detective powers on the problem, you’d better have a hunt through the flat in Glasgow.”
-“Yes﻿—what is the address, by the way?”
-Macpherson told him the address.
-“I’ll make a note of it, and, if anything occurs to me, I’ll communicate with Cousin Robert. Where does he hang out?”
-“Oh, he’s in London, in a solicitor’s office. Crosbie & Plump, somewhere in Bloomsbury. Robert was studying for the Scottish Bar, you know, but he made rather a mess of things, so they pushed him off among the Sassenachs. His father died a couple of years ago﻿—he was a Writer to the Signet in Edinburgh﻿—and I fancy Robert has rather gone to the bow-wows since then. Got among a cheerful crowd down there, don’t you know, and wasted his substance somewhat.”
-“Terrible! Scotsmen shouldn’t be allowed to leave home. What are you going to do with Great-Uncle?”
-“Oh, I don’t know. Keep him for a bit, I think. I liked the old fellow, and I don’t want to throw him away. He’ll look rather well in my consulting-room, don’t you think, when I’m qualified and set up my brass plate. I’ll say he was presented by a grateful patient on whom I performed a marvellous operation.”
-“That’s a good idea. Stomach-grafting. Miracle of surgery never before attempted. He’ll bring sufferers to your door in flocks.”
-“Good old Great-Uncle﻿—he may be worth a fortune to me after all.”
-“So he may. I don’t suppose you’ve got such a thing as a photograph of him, have you?”
-“A photograph?” Macpherson stared again. “Great-Uncle seems to be becoming a passion with you. I don’t suppose the old man had a photograph taken these thirty years. There was one done then﻿—when he retired from business. I expect Robert’s got that.”
-
-===Chinese===
-
-“记得是四月里某天。怎么？”
-“哦，没什么——随便问问。你说过，你是他待见的人？”
-“某种意义上。我想老头子喜欢我时时记着他。老人嘛，小殷勤就受用，晓得吧。”
-“唔。这世道也怪。你说他叫什么来着？”
-“弗格森——约瑟夫·亚历山大·弗格森，全称。你对约瑟夫舅公的兴趣可非同小可。”
-“既然赶上了，我想顺道去打听个造船行的熟人，看他知不知道那笔钱的下落。”
-“你若打听出来，罗伯特表哥该给你发枚奖章。不过你当真想在那难题上过过侦探瘾，最好去格拉斯哥那套公寓翻一翻。”
-“是——对了，地址是哪儿？”
-麦克弗森告诉了他。
-“我记下。有了什么主意，就同罗伯特表哥联络。他住在哪儿？”
-“哦，他在伦敦，一家律师事务所。克罗斯比-普伦普，在布卢姆斯伯里什么地方。罗伯特本来在读苏格兰律师，搞砸了，家里就把他推给撒克逊佬了。他父亲——爱丁堡的御玺文书——前两年去世；我看打那以后，罗伯特就有点往下出溜。在南边交了一帮快活朋友，晓得吧，家底折腾掉了一些。”
-“可怕！苏格兰人不该放他们离家。舅公你打算怎么处置？”
-“哦，没想好。先留一阵吧。我喜欢那老头，不想把他扔了。等我考出来、挂上铜牌，他摆在我的诊室里倒挺体面，你说是不是？我就说，他是一位感激的病人敬赠的——我在他身上做过一桩神乎其神的大手术。”
-“好主意。胃移植。外科史上未有的奇迹。病人要成群结队堵你的门。”
-“好舅公——到头来他也许给我带来一笔家当。”
-“谁说不是。你手头不会有他一张照片吧？”
-“照片？”麦克弗森又瞪眼。“舅公简直要变成你的心头好了。老头子这三十年怕是没照过相。当年倒是照过一张——他退休那会儿。想必在罗伯特手里。”
-
-===Original===
-
-“Och aye,” said Wimsey, in the language of the country.
----
-Wimsey left Scotland that evening, and drove down through the night towards London, thinking hard as he went. He handled the wheel mechanically, swerving now and again to avoid the green eyes of rabbits as they bolted from the roadside to squat fascinated in the glare of his headlamps. He was accustomed to say that his brain worked better when his immediate attention was occupied by the incidents of the road.
-Monday morning found him in town with his business finished and his thinking done. A consultation with his shipbuilding friend had put him in possession of some facts about Great-Uncle Joseph’s money, together with a copy of Great-Uncle Joseph’s photograph, supplied by the London representative of the Glasgow firm to which he had belonged. It appeared that old Ferguson had been a man of mark in his day. The portrait showed a fine, dour old face, long-lipped and high in the cheekbones﻿—one of those faces which alter little in a lifetime. Wimsey looked at the photograph with satisfaction as he slipped it into his pocket and made a beeline for Somerset House.
-Here he wandered timidly about the wills department, till a uniformed official took pity on him and enquired what he wanted.
-“Oh, thank you,” said Wimsey effusively, “thank you so much. Always feel nervous in these places. All these big desks and things, don’t you know, so awe-inspiring and businesslike. Yes, I just wanted to have a squint at a will. I’m told you can see anybody’s will for a shilling. Is that really so?”
-“Yes, sir, certainly. Anybody’s will in particular, sir?”
-“Oh, yes, of course﻿—how silly of me. Yes. Curious, isn’t it, that when you’re dead any stranger can come and snoop round your private affairs﻿—see how much you cut up for and who your lady friends were, and all that. Yes. Not at all nice. Horrid lack of privacy, what?”
-The attendant laughed.
-“I expect it’s all one when you’re dead, sir.”
-“That’s awfully true. Yes, naturally, you’re dead by then and it doesn’t matter. May be a bit trying for your relations, of course, to learn what a bad boy you’ve been. Great fun annoyin’ one’s relations. Always do it myself. Now, what were we sayin’? Ah! yes﻿—the will. (I’m always so absentminded.) Whose will, you said?
-
-===Chinese===
-
-“可不是嘛。”温西用当地的土话应道。
----
-当晚温西离开苏格兰，连夜驱车南下伦敦，一路苦苦地想。他机械地打着方向盘，不时一让，避开兔子那双绿灯似的眼睛——它们从路边窜出，又在车灯里蹲住不动。他常说，当眼前被路上的种种事故占满时，他的脑子转得最灵。
-星期一早晨，他人在城里，事已办完，想也想透了。同造船行那位朋友一商量，他掌握了约瑟夫舅公那笔钱的几样事实，还拿到一张约瑟夫舅公的照片，是他原先那家格拉斯哥商行的伦敦代表提供的。看来老弗格森当年是个人物。相片上一张倔强的老脸，气度堂堂，唇长颧高——一生少改的那一类脸。温西满意地看着照片，揣进兜里，直奔萨默塞特宫。
-在遗嘱部门，他怯生生地转来转去，直到一位制服官员动了恻隐，问他要什么。
-“哦，多谢，”温西热络地说，“太感谢了。这些地方我总发怵。这么多大桌子什么的，晓得吧，威风凛凛，公事公办。是，我只想瞄一眼一份遗嘱。听说一先令（shilling）就能看随便谁的遗嘱。真有这事？”
-“有的，先生，当然。特别要看哪一位的，先生？”
-“哦，是，当然——瞧我多糊涂。是。说来也怪，人一死，随便哪个生人都能来扒你的私事——看你刮下多少油水，你的相好都是谁，等等。是。不怎么体面。隐私上头，缺得很，呃？”
-侍者笑了。
-“我想要是死了，也就都无所谓了，先生。”
-“这话对极了。是啊，人到那时已经死了，自然无所谓。当然，对亲戚们可能有点扎心，叫他们知道你原来这么不成器。气亲戚，其乐无穷。我就常干。咦，咱们说到哪儿了？啊！对——遗嘱。（我这人总是这么心不在焉。）你说，谁的遗嘱？”
-
-===Original===
-
-Well, it’s an old Scots gentleman called Joseph Alexander Ferguson that died at Glasgow﻿—you know Glasgow, where the accent’s so strong that even Scotsmen faint when they hear it﻿—in April, this last April as ever was. If it’s not troubling you too much, may I have a bob’s-worth of Joseph Alexander Ferguson?”
-The attendant assured him that he might, adding the caution that he must memorise the contents of the will and not on any account take notes. Thus warned, Wimsey was conducted into a retired corner, where in a short time the will was placed before him.
-It was a commendably brief document, written in holograph, and was dated the previous January. After the usual preamble and the bequest of a few small sums and articles of personal ornament to friends, it proceeded somewhat as follows:
-
-> And I direct that, after my death, the alimentary organs be removed entire with their contents from my body, commencing with the oesophagus and ending with the anal canal, and that they be properly secured at both ends with a suitable ligature, and be enclosed in a proper preservative medium in a glass vessel and given to my great-nephew Thomas Macpherson of the Stone Cottage, Gatehouse-of-the-Fleet, in Kirkcudbrightshire, now studying medicine in Aberdeen. And I bequeath him these my alimentary organs with their contents for his study and edification, they having served me for ninety-five years without failure or defect, because I wish him to understand that no riches in the world are comparable to the riches of a good digestion. And I desire of him that he will, in the exercise of his medical profession, use his best endeavours to preserve to his patients the blessing of good digestion unimpaired, not needlessly filling their stomachs with drugs out of concern for his own pocket, but exhorting them to sober and temperate life agreeably to the design of Almighty Providence.
-
-===Chinese===
-
-是位苏格兰老绅士，叫约瑟夫·亚历山大·弗格森，殁于格拉斯哥——晓得格拉斯哥吧，口音重得连苏格兰人听了都要晕过去——四月里，就是刚过去的这个四月。若不太麻烦，给我来一先令的约瑟夫·亚历山大·弗格森。”
-侍者担保可以，又告诫他务必记在脑子里，万万不可抄录。得了这一警告，温西被领进一处僻静角落，不多时，遗嘱摆到了他面前。
-这是份简短得可嘉的文件，亲笔全文，日期是前一年一月。套话之后，是给友人几笔小款和几件随身饰物，接下来大意如此：
-
-> 我嘱托，在我死后，将消化道连同内容物自我尸体完整取出，自食管始，至肛管止；两端以合适的结扎妥善扎紧，盛入适当的保存液，置于玻璃器皿中，赠予我的外甥孙托马斯·麦克弗森，柯库布里郡弗利特河畔门豪斯石屋，现在阿伯丁习医。我将这些连同内容物的消化道遗赠给他，供其研习与策励；此套器官为我效力九十五年，无一日怠工，无一处缺损；因我愿他明白：世上任何财富，比不得一副好肠胃的财富。我并期望他，在行医之时，竭尽全力保全病人无亏的好消化这一福分，切勿出于一己私囊之虑，无谓地拿药去填病人的胃，而当劬勉他们过清醒节制的生活，以合全能天意之设计。
-
-===Original===
-
-After this remarkable passage, the document went on to make Robert Ferguson residuary legatee without particular specification of any property, and to appoint a firm of lawyers in Glasgow executors of the will.
-Wimsey considered the bequest for some time. From the phraseology he concluded that old Mr. Ferguson had drawn up his own will without legal aid, and he was glad of it, for its wording thus afforded a valuable clue to the testator’s mood and intention. He mentally noted three points: the “alimentary organs with their contents” were mentioned twice over, with a certain emphasis; they were to be ligatured top and bottom; and the legacy was accompanied by the expression of a wish that the legatee should not allow his financial necessities to interfere with the conscientious exercise of his professional duties. Wimsey chuckled. He felt he rather liked Great-Uncle Joseph.
-He got up, collected his hat, gloves, and stick, and advanced with the will in his hand to return it to the attendant. The latter was engaged in conversation with a young man, who seemed to be expostulating about something.
-“I’m sorry sir,” said the attendant, “but I don’t suppose the other gentleman will be very long. Ah!” He turned and saw Wimsey. “Here is the gentleman.”
-The young man, whose reddish hair, long nose, and slightly sodden eyes gave him the appearance of a dissipated fox, greeted Wimsey with a disagreeable stare.
-“What’s up? Want me?” asked his lordship airily.
-“Yes, sir. Very curious thing, sir; here’s a gentleman enquiring for that very same document as you’ve been studying, sir. I’ve been in this department fifteen years, and I don’t know as I ever remember such a thing happening before.”
-“No,” said Wimsey, “I don’t suppose there’s much of a run on any of your lines as a rule.”
-“It’s a very curious thing indeed,” said the stranger, with marked displeasure in his voice.
-“Member of the family?” suggested Wimsey.
-“I *am* a member of the family,” said the foxy-faced man. “May I ask whether *you* have any connection with us?”
-“By all means,” replied Wimsey graciously.
-“I don’t believe it. I don’t know you.”
-“No, no﻿—I meant you might ask, by all means.”
-The young man positively showed his teeth.
-“Do you mind telling me who you are, anyhow, and why you’re so damned inquisitive about my great-uncle’s will?”
-Wimsey extracted a card from his case and presented it with a smile.
-
-===Chinese===
-
-这段惊世骇俗的文字之后，遗嘱指定罗伯特·弗格森为剩余遗产继承人，未列明任何具体财产，并指定格拉斯哥一家律师行充任遗嘱执行人。
-温西把这项遗赠琢磨了好一阵。从措辞看，他断定老弗格森没请律师，遗嘱是自己拟的；他为此高兴，因为这样一来，字句便是立遗嘱人心绪与用意的宝贵提示（clue）。他在心里记下三点：“消化道连同内容物”提了两遍，带几分强调；要上下两端结扎；遗赠之外还附带一个愿望——受赠人不可让经济上的窘迫妨害职业良知的行使。温西暗笑。他觉得他相当喜欢约瑟夫舅公。
-他起身，收好帽子、手套和手杖，拿着遗嘱走向侍者交还。侍者正同一个年轻人谈话，那人像在为什么事抗议。
-“对不起，先生，”侍者说，“不过另一位先生想必很快就好。啊！”他转身看见温西。“这位先生来了。”
-那年轻人红头发、长鼻子、眼睛微微泡着，活像一只喝高了的狐狸，不痛快地瞪了温西一眼。
-“什么事？找我？”这位勋爵大大咧咧地问。
-“是，先生。巧得很，先生；这位先生打听的，正是您方才研读的那份文件。小的在这部门待了十五年，不记得出过这样的巧事。”
-“是啊，”温西说，“你们各条货品想必平时都不怎么抢手。”
-“实在是巧得很。”陌生人说，话音里透着明显的不悦。
-“府上的亲友？”温西试探。
-“我正是府上的亲友。”狐狸脸说。“可否请问，您同我们家有什么相干？”
-“尽管问。”温西和颜悦色。
-“我不信。我不认得你。”
-“不，不——我是说，你尽管问。”
-那年轻人干脆品出了牙。
-“你到底是谁？为什么对我舅公的遗嘱这么穷追不舍，能不能赏个话？”
-温西从名片匣里抽出一张，含笑奉上。
-
-===Original===
-
-Mr. Robert Ferguson changed colour.
-“If you would like a reference as to my respectability,” went on Wimsey affably, “Mr. Thomas Macpherson will, I am sure, be happy to tell you about me. I am inquisitive,” said his lordship﻿—“a student of humanity. Your cousin mentioned to me the curious clause relating to your esteemed great-uncle’s﻿—er﻿—stomach and appurtenances. Curious clauses are a passion with me. I came to look it up and add it to my collection of curious wills. I am engaged in writing a book on the subject﻿—*Clauses and Consequences*. My publishers tell me it should enjoy a ready sale. I regret that my random jottings should have encroached upon your doubtless far more serious studies. I wish you a very good morning.”
-As he beamed his way out, Wimsey, who had quick ears, heard the attendant informing the indignant Mr. Ferguson that he was “a very funny gentleman﻿—not quite all there, sir.” It seemed that his criminological fame had not penetrated to the quiet recesses of Somerset House. “But,” said Wimsey to himself, “I am sadly afraid that Cousin Robert has been given food for thought.”
----
-Under the spur of this alarming idea, Wimsey wasted no time, but took a taxi down to Hatton Garden, to call upon a friend of his. This gentleman, rather curly in the nose and fleshy about the eyelids, nevertheless came under Mr. Chesterton’s definition of a nice Jew, for his name was neither Montagu nor McDonald, but Nathan Abrahams, and he greeted Lord Peter with a hospitality amounting to enthusiasm.
-“So pleased to see you. Sit down and have a drink. You have come at last to select the diamonds for the future Lady Peter, eh?”
-“Not yet,” said Wimsey.
-“No? That’s too bad. You should make haste and settle down. It is time you became a family man. Years ago we arranged I should have the privilege of decking the bride for the happy day. That is a promise, you know. I think of it when the fine stones pass through my hands. I say, ‘That would be the very thing for my friend Lord Peter.’ But I hear nothing, and I sell them to stupid Americans who think only of the price and not of the beauty.”
-“Time enough to think of the diamonds when I’ve found the lady.”
-Mr. Abrahams threw up his hands.
-“Oh, yes! And then everything will be done in a hurry! ‘Quick, Mr. Abrahams! I have fallen in love yesterday and I am being married tomorrow.’
-
-===Chinese===
-
-罗伯特·弗格森先生变了脸色。
-“若需担保我人还端正，”温西接着和蕥地说，“托马斯·麦克弗森先生一定乐于奉告。我这人好奇，”这位勋爵说——“是个研究人性的。令亲同我提起贵舅公那一条——呃——胃及附件的奇特条款。奇特条款是我的嗜好。我来查一查，收进我那本奇特遗嘱集子。我正在写这么一本书——《条款及其后果》。出版商说销路一定好。可惜我的乱涂乱记，搅扰了您想必郑重得多的研究。祝您早安。”
-他笑吟吟往外走，耳朵尖的温西听见侍者正向怒气冲冲的弗格森先生介绍：他是“一位顶好笑的先生——脑子不大齐全，先生”。看来他刑侦学的名头，还没传进萨默塞特宫这些清净角落。“不过，”温西自语，“我怕是给罗伯特表哥送去了一份精神食粮。”
----
-被这个惊人的念头鞭策着，温西不敢耽搁，雇车直奔哈顿花园，去访他的一位朋友。此人鼻子略弯、眼皮肉厚，却当得起切斯特顿先生“好犹太人”的定义，因为他既不叫蒙塔古也不叫麦克唐纳，而叫内森·亚伯拉罕斯；他迎接彼得勋爵，殷勤得近乎热烈。
-“真高兴见你。坐，喝一杯。你到底来给未来的彼得夫人挑钻石了，嗯？”
-“还没呢。”温西说。
-“没有？太不像话。你该抓紧成家。早该当家立业了。多年前我们讲好的，大喜的日子，由我来给新娘子添妆。这可是答应了的事。好石头过手的时候我就想：‘这正配我朋友彼得勋爵。’可左等右等没动静，只好卖给那些只认价钱不认美的美国冤大头。”
-“等找着了那位夫人，再想钻石不迟。”
-亚伯拉罕斯先生双手一摊。
-“哦，是了！到那时什么都得赶！‘快呀，亚伯拉罕斯先生！我昨天恋的爱，明天就结婚。’
-
-===Original===
-
-But it may take months﻿—years﻿—to find and match perfect stones. It can’t be done between today and tomorrow. Your bride will be married in something ready-made from the jeweller’s.”
-“If three days are enough to choose a wife,” said Wimsey, laughing, “one day should surely be enough for a necklace.”
-“That is the way with Christians,” replied the diamond-merchant resignedly. “You are so casual. You do not think of the future. Three days to choose a wife! No wonder the divorce-courts are busy. My son Moses is being married next week. It has been arranged in the family these ten years. Rachel Goldstein, it is. A good girl, and her father is in a very good position. We are all very pleased, I can tell you. Moses is a good son, a very good son, and I am taking him into partnership.”
-“I congratulate you,” said Wimsey heartily. “I hope they will be very happy.”
-“Thank you, Lord Peter. They will be happy, I am sure. Rachel is a sweet girl and very fond of children. And she is pretty, too. Prettiness is not everything, but it is an advantage for a young man in these days. It is easier for him to behave well to a pretty wife.”
-“True,” said Wimsey. “I will bear it in mind when my time comes. To the health of the happy pair, and may you soon be an ancestor. Talking of ancestors, I’ve got an old bird here that you may be able to tell me something about.”
-“Ah, yes! Always delighted to help you in any way, Lord Peter.”
-“This photograph was taken some thirty years ago, but you may possibly recognise it.”
-Mr. Abrahams put on a pair of horn-rimmed spectacles, and examined the portrait of Great-Uncle Joseph with serious attention.
-“Oh, yes, I know him quite well. What do you want to know about him, eh?” He shot a swift and cautious glance at Wimsey.
-“Nothing to his disadvantage. He’s dead, anyhow. I thought it just possible he had been buying precious stones lately.”
-“It is not exactly business to give information about a customer,” said Mr. Abrahams.
-“I’ll tell you what I want it for,” said Wimsey. He lightly sketched the career of Great-Uncle Joseph, and went on: “You see, I looked at it this way. When a man gets a distrust of banks, what does he do with his money? He puts it into property of some kind. It may be land, it may be houses﻿—but that means rent, and more money to put into banks. He is more likely to keep it in gold or notes, or to put it into precious stones.
-
-===Chinese===
-
-“可挑石头配石头，要几个月——几年！哪能今天明天之间办妥？你的新娘只好戴珠宝行现成的东西上礼堂。”
-“三天挑得中老婆，”温西笑道，“一天总挑得中一条项链。”
-“基督徒就是这个德行，”钻石商听天由命地说。“你们太随便。不为将来打算。三天挑老婆！难怪离婚法院生意兴隆。我儿子摩西下礼拜结婚。家里张罗了十年了。娶的是拉结·戈德斯坦。好姑娘，她父亲也体面。我可以告诉你，我们全家都欢喜。摩西是好儿子，顶好的儿子，我要收他入伙。”
-“恭喜恭喜，”温西由衷地说，“祝他们白头偕老。”
-“谢谢你，彼得勋爵。他们一定幸福，我拿得准。拉结是个甜姑娘，又爱孩子。人也好俊。俊不是一切，可对如今的年轻人是一利。对着俊太太，人也容易学好。”
-“是这么回事，”温西说，“轮到我，我记住这条。为这幸福的一对干一杯，也祝您早日当上老祖宗。说起老祖宗，我带了只老鸟儿来，您兴许能给我说说道道。”
-“啊，好说！凡有吩咐，无不乐意，彼得勋爵。”
-“这张照片摄于约三十年前，不过您没准认得出。”
-亚伯拉罕斯先生戴上一副角框眼镜，郑重其事地端详约瑟夫舅公的相片。
-“哦，认得，熟得很。您想打听他什么，嗯？”他朝温西飞快而审慎地一瞥。
-“不是他的短处。人反正死了。我只是想，他近来兴许买过宝石。”
-“把主顾的事说出去，不算正经买卖。”亚伯拉罕斯先生说。
-“我告诉您我要它做什么。”温西说着，把约瑟夫舅公的生平轻轻勾了一笔，又道：“您看，我是这么想的：一个人对银行起了疑心，钱怎么处置？换成某种财产。兴许置地，兴许置房——可那要收租，收了租又是钱，还得进银行。他更可能存金子、钞票，或者买宝石。”
-
-===Original===
-
-Gold and notes are comparatively bulky; stones are small. Circumstances in this case led me to think he might have chosen stones. Unless we can discover what he did with the money, there will be a great loss to his heirs.”
-“I see. Well, if it is as you say, there is no harm in telling you. I know you to be an honourable man, and I will break my rule for you. This gentleman, Mr. Wallace﻿—”
-“Wallace, did he call himself?”
-“That was not his name? They are funny, these secretive old gentlemen. But that is nothing unusual. Often, when they buy stones, they are afraid of being robbed, so they give another name. Yes, yes. Well, this Mr. Wallace used to come to see me from time to time, and I had instructions to find diamonds for him. He was looking for twelve big stones, all matching perfectly and of superb quality. It took a long time to find them, you know.”
-“Of course.”
-“Yes. I supplied him with seven altogether, over a period of twenty years or so. And other dealers supplied him also. He is well known in this street. I found the last one for him﻿—let me see﻿—in last December, I think. A beautiful stone﻿—beautiful! He paid seven thousand pounds for it.”
-“Some stone. If they were all as good as that, the collection must be worth something.”
-“Worth anything. It is difficult to tell how much. As you know, the twelve stones, all matched together, would be worth far more than the sum of the twelve separate prices paid for the individual diamonds.”
-“Naturally they would. Do you mind telling me how he was accustomed to pay for them?”
-“In Bank of England notes﻿—always﻿—cash on the nail. He insisted on discount for cash,” added Mr. Abrahams, with a chuckle.
-“He was a Scotsman,” replied Wimsey. “Well, that’s clear enough. He had a safe-deposit somewhere, no doubt. And, having collected the stones, he made his will. That’s clear as daylight, too.”
-“But what has become of the stones?” enquired Mr. Abrahams, with professional anxiety.
-“I think I know that too,” said Wimsey. “I’m enormously obliged to you, and so, I fancy, will his heir be.”
-“If they should come into the market again﻿—” suggested Mr. Abrahams.
-“I’ll see you have the handling of them,” said Wimsey promptly.
-“That is kind of you,” said Mr. Abrahams. “Business is business. Always delighted to oblige you. Beautiful stones﻿—beautiful.
-
-===Chinese===
-
-金子钞票嫌大，宝石小。这桩案子的种种情形叫我想到，他多半挑了宝石。查不清他把钱弄哪儿去了，他的继承人可要大吃亏。”
-“明白了。唔，若真如您所说，告诉您也无妨。您是体面人，我为您破一回例。这位先生——华莱士先生——”
-“华莱士？他报的这个名？”
-“不是他的本名？这些守口的老先生，真是妙。不过也不稀奇。他们买石头，常怕遭抢，就报个假名。是，是。喨，这位华莱士先生从前时不时来找我，托我替他物色钻石。他要找十二颗大钻，颗颗配得严丝合缝，成色一等。您知道，找了很久。”
-“自然。”
-“是啊。前后二十年上下，我一共供了他七颗。别的行家也供过他。这条街上他都出名。最后一颗是我替他找的——我想想——该是去年十二月。一颗美钻——美！他付了七千镑。”
-“好家伙。颗颗都这样，这一套可值了大钱。”
-“值多少不好说。您知道，十二颗配成一套，远贵过十二颗单卖之和。”
-“理当如此。他惯用什么方式付款？”
-“英格兰银行钞票——回回如此——现钱当场两讫。他还非要现金折扣。”亚伯拉罕斯先生添一句，咯咯一笑。
-“苏格兰人嘛。”温西答道。“好，这一层清清楚楚。不用说，他在哪儿租了保险箱。石头收齐了，他立下遗嘱。这也明白如昼。”
-“可石头现在哪儿呢？”亚伯拉罕斯先生问，带着行家的焦灼。
-“这个我想我也知道。”温西说。“欠您天大的人情；我想他的继承人也会欠您的。”
-“它们若再回到市场——”亚伯拉罕斯先生提点。
-“经手的一定是您。”温西斩钉截铁。
-“您真客气。”亚伯拉罕斯先生说。“生意归生意。为您效劳，无任欢迎。美钻——美。
-
-===Original===
-
-If you thought of being the purchaser, I would charge you a special commission, as my friend.”
-“Thank you,” said Wimsey, “but as yet I have no occasion for diamonds, you know.”
-“Pity, pity,” said Mr. Abrahams. “Well, very glad to have been of service to you. You are not interested in rubies? No? Because I have something very pretty here.”
-He thrust his hand casually into a pocket, and brought out a little pool of crimson fire like a miniature sunset.
-“Look nice in a ring, now, wouldn’t it?” said Mr. Abrahams. “An engagement ring, eh?”
-Wimsey laughed, and made his escape.
-He was strongly tempted to return to Scotland and attend personally to the matter of Great-Uncle Joseph, but the thought of an important book sale next day deterred him. There was a manuscript of Catullus which he was passionately anxious to secure, and he never entrusted his interests to dealers. He contented himself with sending a wire to Thomas Macpherson:
-
-> Advise opening up Greatuncle Joseph immediately.
-
-===Chinese===
-
-您若想到自己要做买主，看朋友份上，我给您一个特别佣金。”
-“谢谢，”温西说，“不过眼下我还没有用钻石的场合，晓得吧。”
-“可惜，可惜。”亚伯拉罕斯先生说。“好，很高兴帮上了忙。红宝石您不感兴趣？不？我这儿有件顶俏的东西。”
-他随手往兜里一伸，掏出一小汪绯红的火，像一缩千倍的落日。
-“嵌个戒指，多好，是不是？”亚伯拉罕斯先生说。“订婚戒指，嗯？”
-温西大笑，夺门而出。
-他极想立刻回苏格兰，亲自料理约瑟夫舅公那桩事，但想到第二天一场要紧的书籍拍卖，忍住了。有一部卡图卢斯的手稿，他志在必得；而他从不把自己的利益托付给书商。他只给托马斯·麦克弗森拍了封电报：
-
-> 劝君即刻开膛舅公约瑟夫。
-
-===Original===
-
-The girl at the post-office repeated the message aloud and rather doubtfully. “Quite right,” said Wimsey, and dismissed the affair from his mind.
----
-He had great fun at the sale next day. He found a ring of dealers in possession, happily engaged in conducting a knockout. Having lain low for an hour in a retired position behind a large piece of statuary, he emerged, just as the hammer was falling upon the Catullus for a price representing the tenth part of its value, with an overbid so large, prompt, and sonorous that the ring gasped with a sense of outrage. Skrymes﻿—a dealer who had sworn an eternal enmity to Wimsey, on account of a previous little encounter over a Justinian﻿—pulled himself together and offered a fifty-pound advance. Wimsey promptly doubled his bid. Skrymes overbid him fifty again. Wimsey instantly jumped another hundred, in the tone of a man prepared to go on till Doomsday. Skrymes scowled and was silent. Somebody raised it fifty more; Wimsey made it guineas and the hammer fell. Encouraged by this success, Wimsey, feeling that his hand was in, romped happily into the bidding for the next lot, a *Hypnerotomachia* which he already possessed, and for which he felt no desire whatever. Skrymes, annoyed by his defeat, set his teeth, determining that, if Wimsey was in the bidding mood, he should pay through the nose for his rashness. Wimsey, entering into the spirit of the thing, skied the bidding with enthusiasm. The dealers, knowing his reputation as a collector, and fancying that there must be some special excellence about the book that they had failed to observe, joined in wholeheartedly, and the fun became fast and furious. Eventually they all dropped out again leaving Skrymes and Wimsey in together. At which point Wimsey, observing a note of hesitation in the dealer’s voice, neatly extricated himself and left Mr. Skyrmes with the baby. After this disaster, the ring became sulky and demoralised and refused to bid at all, and a timid little outsider, suddenly flinging himself into the arena, became the owner of a fine fourteenth-century missal at bargain price. Crimson with excitement and surprise, he paid for his purchase and ran out of the room like a rabbit, hugging the missal as though he expected to have it snatched from him.
-
-===Chinese===
-
-邮局里的姑娘把电文朗声念了一遍，将信将疑。“没错。”温西说，随即把这事丢在了脑后。
----
-第二天拍卖会上他玩得痛快。他发现一伙书商结成了围标的圈子，正得意洋洋地压价。他在一尊大雕像背后觅了个僻静角落猫了一个钟头，待卡图卢斯落槌在十分之一价上时翩然出手，加价之高、之快、之声若洪钟，惊得围标圈子倒抽冷气，齐呼岂有此理。斯凯姆斯——一个书商，先前为一部查士丁尼同温西小小交过一回手，从此誓不两立——定了定神，加五十镑。温西旋即加倍。斯凯姆斯再加五十。温西立刻跳涨一百，那口气像准备竞到世界末日。斯凯姆斯沉脸闭嘴。有人又添五十；温西改成基尼计价，槌落。旗开得胜，温西自觉手风正顺，兴冲冲又扑向下一件拍品——一部他早已藏有的《寻爱绮梦》，其实毫无想要的意思。斯凯姆斯输得恼火，咬定牙关：温西既然来了兴头，就叫他为自己的莽撞大放血。温西也来了劲，兴高采烈地把价抬上天。众书商久闻这位收藏大家的名头，只道那本书必有他们没看出的特别好处，也倾力加入，战况白热。最后众人再度纷纷退出，只剩斯凯姆斯同温西单挑。就在此刻，温西听出书商嗓音里一丝迟疑，干净利落地抽身，把这块烫手的婴儿留给了斯凯姆斯先生。经此一役，围标圈子蕪了，干脆拒绝出价；一个怯生生的小外行猛地杀进场子，捡了个大便宜，成了一部精美的十四世纪弥撒书的主人。他激动得满脸紫涨，付了钱，兔子似的蹿出屋子，把弥撒书紧紧掳着，活怕谁一把抢了去。
-
-===Original===
-
-Wimsey thereupon set himself seriously to acquire a few fine early printed books, and, having accomplished this, retired, covered with laurels and hatred.
-After this delightful and satisfying day, he felt vaguely hurt at receiving no ecstatic telegram from Macpherson. He refused to imagine that his deductions had been wrong, and supposed rather that the rapture of Macpherson was too great to be confined to telegraphic expression and would come next day by post. However, at eleven next morning the telegram arrived. It said:
-
-> Just got your wire what does it mean greatuncle stolen last night burglar escaped please write fully.
-
-Wimsey committed himself to a brief comment in language usually confined to the soldiery. Robert had undoubtedly got Great-Uncle Joseph, and, even if they could trace the burglary to him, the legacy was by this time gone forever. He had never felt so furiously helpless. He even cursed the Catullus, which had kept him from going north and dealing with the matter personally.
-While he was meditating what to do, a second telegram was brought in. It ran:
-
-> Greatuncle’s bottle found broken in fleet dropped by burglar in flight contents gone what next.
-
-Wimsey pondered this.
-“Of course,” he said. “If the thief simply emptied the bottle and put Great-Uncle in his pocket, we’re done. Or if he’s simply emptied Great-Uncle and put the contents in his pocket, we’re done. But ‘dropped in flight’ sounds rather as though Great-Uncle had gone overboard lock, stock, and barrel. Why can’t the fool of a Scotsman put a few more details into his wires? It’d only cost him a penny or two. I suppose I’d better go up myself. Meanwhile a little healthy occupation won’t hurt him.”
-He took a telegraph form from the desk and despatched a further message:
-
-> Was greatuncle in bottle when dropped if so drag river if not pursue burglar probably Robert Ferguson spare no pains starting for Scotland tonight hope arrive early tomorrow urgent important put your back into it will explain.
-
-===Chinese===
-
-温西接着正儿八经地收进了几部精美的早期印本，功成身退，载誉而归，也结了一身仇。
-痛快圆满的一天过后，竟没等来麦克弗森狂喜的电报，他隐约觉得受了伤。他不肯想自己的推理错了，只当麦克弗森的狂喜大到电报盛不下，要等第二天信到。然而第二天上午十一点，电报到了。写着：
-
-> 电悉舅公何意昨夜被盗贼窃去逃逸乞详告。
-
-温西用了一句通常只属于行伍的话来发表评论。罗伯特准是把约瑟夫舅公弄到手了；就算把盗窃案追到他头上，那份遗产此刻也已永远没了。他从来没有这么狂怒又这么无能为力过。他连卡图卢斯都咒了——就是它害他没能北上亲自了断。
-他正琢磨怎么办，第二封电报送到了。写着：
-
-> 舅公瓶已在弗利特河寻获摔碎系贼奔逃时失落内容物无存下一步如何。
-
-温西沉吟。
-“这还用说，”他说。“贼若只是倒空瓶子、把舅公揣进兜里，咱们完了。或者他只是掏空了舅公、把内容物揣进兜里，咱们也完了。可‘奔逃时失落’听着倒像舅公连人带装整个下了水。这苏格兰傻子怎么不肯在电报里多写几个字？多花不了几个便士。看来只好我亲自跑一趟。先给他派点有益的活计，不碍事。”
-他从桌上拿起一张电报纸，又发一封：
-
-> 舅公失落时在瓶内乎在则捞河不在则追贼疑为罗伯特·弗格森不遗余力今晚北上明晨可到紧要万望卖力容当面详。
-
-===Original===
-
----
-The night express decanted Lord Peter Wimsey at Dumfries early the following morning, and a hired car deposited him at the Stone Cottage in time for breakfast. The door was opened to him by Maggie, who greeted him with hearty cordiality:
-“Come awa’ in, sir. All’s ready for ye, and Mr. Macpherson will be back in a few minutes, I’m thinkin’. Ye’ll be tired with your long journey, and hungry, maybe? Aye. Will ye tak’ a bit parritch to your eggs and bacon? There’s nae troot the day, though yesterday was a gran’ day for the fush. Mr. Macpherson has been up and doun, up and doun the river wi’ my Jock, lookin’ for ane of his specimens, as he ca’s them, that was dropped by the thief that cam’ in. I dinna ken what the thing may be﻿—my Jock says it’s like a calf’s pluck to look at, by what Mr. Macpherson tells him.”
-“Dear me!” said Wimsey. “And how did the burglary happen, Maggie?”
-“Indeed, sir, it was a vera’ remarkable circumstance. Mr. Macpherson was awa’ all day Monday and Tuesday, up at the big loch by the viaduct, fishin’. There was a big rain Saturday and Sunday, ye may remember, and Mr. Macpherson says, ‘There’ll be grand fishin’ the morn, Jock,’ says he. ‘We’ll go up to the viaduct if it stops rainin’ and we’ll spend the nicht at the keeper’s lodge.’ So on Monday it stoppit rainin’ and was a grand warm, soft day, so aff they went together. There was a telegram come for him Tuesday mornin’, and I set it up on the mantelpiece, where he’d see it when he cam’ in, but it’s been in my mind since that maybe that telegram had something to do wi’ the burglary.”
-“I wouldn’t say but you might be right, Maggie,” replied Wimsey gravely.
-“Aye, sir, that wadna surprise me.” Maggie set down a generous dish of eggs and bacon before the guest and took up her tale again.
-“Well, I was sittin’ in my kitchen the Tuesday night, waitin’ for Mr. Macpherson and Jock to come hame, and sair I pitied them, the puir souls, for the rain was peltin’ down again, and the nicht wes sae dark I was afraid they micht ha’ tummelt into a bog-pool. Weel, I was listenin’ for the sound o’ the door-sneck when I heard something movin’ in the front room. The door wasna lockit, ye ken, because Mr. Macpherson was expectit back. So I up from my chair and I thocht they had mebbe came in and I not heard them. I waited a meenute to set the kettle on the fire, and then I heard a crackin’ sound.
-
-===Chinese===
-
----
-夜班快车第二天一早把彼得·温西勋爵卸在邓弗里斯，一辆雇来的车把他放在石屋农舍门口，正赶上早饭。开门的是玛吉，热热络络地迎他：
-“先生快请进。都给您备好了，麦克弗森先生俺看一忽儿就回。您一路乏了，兴许还饿？是吧。鸡蛋咸肉之外，来点麦片粥不？今儿可没有鳟鱼喽，昨儿倒是钓鱼的好天。麦克弗森先生带着俺家乔克，在河里上上下下、上上下下，捞他说的什么‘标本’——就是那贼进门掉下的东西。俺是个啥也不懂——乔克说，听麦克弗森先生讲，那玩意儿瞅着像小牛的下水。”
-“哎哟！”温西说。“那贼案是怎么出的，玛吉？”
-“说起来，先生，可真是邪门。礼拜一礼拜二，麦克弗森先生一整天不在家，上高架桥那边大湖钓鱼去了。礼拜六礼拜天落了大雨，您兴许记得；麦克弗森先生就说：‘明儿鱼情准好，乔克，’他说，‘雨一停咱上高架桥去，夜宿守林人小屋。’于是礼拜一天一放晴，又暖和又软和，爷俩就去了。礼拜二早上来了封他的电报，俺给立在壁炉台上，他一进门就瞧得见；可俺后来心里直犯咕唧：那电报，兴许同这偷儿有点干系。”
-“玛吉，你这话说不好说，可也没准儿不对。”温西正色道。
-“是嘞先生，俺也不惊怪。”玛吉给客人端上满满一盘鸡蛋咸肉，接着讲。
-“喨，礼拜二夜里，俺正坐俺那厨房里，等麦克弗森先生同乔克家来，怪心疼他们爷俩的，雨又泼下来了，天黑得怕人，俺直怕他们栽进泥塘里。正听着门闩响动，忽听得前屋里有动静。门没锁，您晓得，反正等着麦克弗森先生回。俺就从椅子上起来，寻思莫不是他们家来了俺没听见。俺呆了一分钟，正要把水壶坐上火，就听见咔啦一声响。
-
-===Original===
-
-So I cam’ out and I called, ‘Is’t you, Mr. Macpherson?’ And there was nae answer, only anither big crackin’ noise, so I ran forrit, and a man cam’ quickly oot o’ the front room, brushin’ past me an’ puttin’ me aside wi’ his hand, so, and oot o’ the front door like a flash o’ lightin’. So, wi’ that, I let oot a skelloch, an’ Jock’s voice answered me fra’ the gairden gate. ‘Och!’ I says, ‘Jock! here’s a burrglar been i’ the hoose!’ An’ I heered him runnin’ across the gairden, doun tae the river, tramplin’ doun a’ the young kail and the stra’berry beds, the blackguard!”
-Wimsey expressed his sympathy.
-“Aye, that was a bad business. An’ the next thing, there was Mr. Macpherson and Jock helter-skelter after him. If Davie Murray’s cattle had brokken in, they couldna ha’ done mair deevastation. An’ then there was a big splashin’ an’ crashin, an’ after a bit, back comes Mr. Macpherson an’ he says, ‘He’s jumpit intil the Fleet,’ he says, ‘an’ he’s awa’. What has he taken?’ he says. ‘I dinna ken,’ says I, ‘for it all happened sae quickly I couldna see onything.’ ‘Come awa ben,’ says he, ‘an’ we’ll see what’s missin’.’ So we lookit high and low, an’ all we could find was the cupboard door in the front room broken open, and naething taken but this bottle wi’ the specimen.”
-“Aha!” said Wimsey.
-“Ah! an’ they baith went oot togither wi’ lichts, but naething could they see of the thief. Sae Mr. Macpherson comes bak, and ‘I’m gaun to ma bed,’ says he, ‘for I’m that tired I can dae nae mair the nicht,’ says he. ‘Oh!’ I said ‘I daurna gae tae bed; I’m frichtened.’ An’ Jock said, ‘Hoots, wumman, dinna fash yersel’. There’ll be nae mair burglars the nicht, wi’ the fricht we’ve gied ’em.’ So we lockit up a’ the doors an’ windies an’ gaed to oor beds, but I couldna sleep a wink.”
-“Very natural,” said Wimsey.
-“It wasna till the next mornin’,” said Maggie, “that Mr. Macpherson opened yon telegram. Eh! but he was in a taking. An’ then the telegrams startit. Back an’ forrit, back an’ forrit atween the hoose an’ the post-office. An’ then they fund the bits o’ the bottle that the specimen was in, stuck between twa stanes i’ the river. And aff goes Mr. Macpherson an’ Jock wi’ their waders on an’ a couple o’ gaffs, huntin’ in a’ the pools an’ under the stanes to find the specimen. An’ they’re still at it.”
-At this point three heavy thumps sounded on the ceiling.
-“Gude save us!”
-
-===Chinese===
-
-“俺就出来喊：‘是麦克弗森先生么？’没人应，又是老大一声咔啦。俺往前一跑，一条汉子从前屋里冲出来，把俺往边上一搡——这么一搡——出了前门，一道闪电似的没了影。俺放声一嗓子，乔克的声音从园子门口应了俺。‘哎呀！’俺说，‘乔克！家里进贼啦！’俺听见他跑过园子、直奔河去，把小菜秧子、草莓畦踩了个稀烂，这挨刀的！”
-温西深表同情。
-“是嘞，坏透了。紧跟着，麦克弗森先生同乔克撒开腿就追。戴维·默里家的牛要是闯了进来，糟蹋也不过如此。跟着就是河里扑通扑通、哗啦哗啦，过了一阵，麦克弗森先生回来了，说：‘他跳进弗利特河了，’他说，‘跑了。拿了什么？’他说。‘俺不晓得，’俺说，‘事情太快，俺啥也没看清。’‘进来，’他说，‘咱们点点缺什么。’于是俺们高高低低一通找，统共只寻见前屋碗柜门被攽开，除了盛标本的那只瓶，一样没少。”
-“啊哈！”温西说。
-“啊！爷俩又打着灯一齐出去，贼影子也没见。麦克弗森先生就回来了。‘俺要睡了，’他说，‘今晚累得一步也挪不动了。’‘哎呀！’俺说，‘俺不敢睡；俺怕。’乔克说：‘嗬，婆娘，别自家折腾。吓成这样，今夜哪还有贼再来。’于是俺们锁死一应门窗，各自上床，可俺一夜没合眼。”
-“人之常情。”温西说。
-“第二天早上，”玛吉说，“麦克弗森先生才拆那封电报。哎哟！他那个坐立不安哟。跟着电报就一趟趟地来。家里、邮局，来回跑。再跟着，他们在河里两块石头当中，寻着了装标本那瓶子的碎片。麦克弗森先生同乔克蹬上涉水裤、拎起两杆搭钩就去了，一个潭一个潭摸，一块石头一块石头翻，找那标本。这会儿还在河里呢。”
-正说着，天花板上咚咚咚三记闷响。
-“老天爷！”
-
-===Original===
-
-ejaculated Maggie, “I was forgettin’ the puir gentleman.”
-“What gentleman?” enquired Wimsey.
-“Him that was feshed oot o’ the Fleet,” replied Maggie. “Excuse me juist a moment, sir.”
-She fled swiftly upstairs. Wimsey poured himself out a third cup of coffee and lit a pipe.
-Presently a thought occurred to him. He finished the coffee﻿—not being a man to deprive himself of his pleasures﻿—and walked quietly upstairs in Maggie’s wake. Facing him stood a bedroom door, half open﻿—the room which he had occupied during his stay at the cottage. He pushed it open. In the bed lay a redheaded gentleman, whose long, foxy countenance was in no way beautified by a white bandage, tilted rakishly across the left temple. A breakfast-tray stood on a table by the bed. Wimsey stepped forward with extended hand.
-“Good morning, Mr. Ferguson,” said he. “This is an unexpected pleasure.”
-“Good morning,” said Mr. Ferguson snappishly.
-“I had no idea, when we last met,” pursued Wimsey, advancing to the bed and sitting down upon it, “that you were thinking of visiting my friend Macpherson.”
-“Get off my leg,” growled the invalid. “I’ve broken my kneecap.”
-“What a nuisance! Frightfully painful, isn’t it? And they say it takes years to get right﻿—if it ever does get right. Is it what they call a Potts fracture? I don’t know who Potts was, but it sounds impressive. How did you get it? Fishing?”
-“Yes. A slip in that damned river.”
-“Beastly. Sort of thing that might happen to anybody. A keen fisher, Mr. Ferguson?”
-“So-so.”
-“So am I, when I get the opportunity. What kind of fly do you fancy for this part of the country. I rather like a Greenaway’s Gadget myself. Ever tried it?”
-“No,” said Mr. Ferguson briefly.
-“Some people find a Pink Sisket better, so they tell me. Do you use one? Have you got your fly-book here?”
-“Yes﻿—no,” said Mr. Ferguson. “I dropped it.”
-“Pity. But do give me your opinion of the Pink Sisket.”
-“Not so bad,” said Mr. Ferguson. “I’ve sometimes caught trout with it.”
-“You surprise me,” said Wimsey, not unnaturally, since he had invented the Pink Sisket on the spur of the moment, and had hardly expected his improvisation to pass muster. “Well, I suppose this unlucky accident has put a stop to your sport for the season. Damned bad luck. Otherwise, you might have helped us to have a go at the Patriarch.”
-“What’s that? A trout?”
-“Yes﻿—a frightfully wily old fish.
-
-===Chinese===
-
-玛吉失声道，“俺把那位可怜的先生忘了个干净。”
-“哪位先生？”温西问。
-“弗利特河里捞上来的那位。”玛吉答道。“先生您稍坐。”
-她一溜烟上了楼。温西给自己斟了第三杯咖啡，点起烟斗。
-不多时他想起一件事。他把咖啡喝完——他可不是肯亏待自己口福的人——蹑着脚跟在玛吉身后上了楼。迎面一间卧室门半开——正是他上回小住的那间。他推开门。床上躺着一位红头发先生，那张长长的狐狸脸，被一条歪戴在左额上的白绷带弄得更无看头。床边小桌上一份早餐托盘。温西趋前伸出手。
-“早上好，弗格森先生。”他说。“不期之喜。”
-“早上好。”弗格森先生没好气。
-“咱们上次见面，我可没想到，”温西踱到床边坐下，“你竟打算来拜访我的朋友麦克弗森。”
-“从我的腿上挪开。”病号低吼。“髕骨断了。”
-“多糟心！疼得凶吧？听说要好几年——运气好才好得了。这算不算他们说的波茨骨折？波茨是谁我不认识，可听着唬人。怎么弄的？钓鱼？”
-“是。在那条鬼河里滑了一跤。”
-“倒霉。谁碰上都一样。弗格森先生是钓鱼的行家？”
-“马马虎虎。”
-“我也是，逮着机会就钓。这一带您喜欢什么蝇钩？我个人偏爱‘格林纳威小机关’。试过吗？”
-“没有。”弗格森先生言简意赅。
-“有人说‘粉红金雀’更好，听说而已。您用不用？蝇钩本子带在身边吗？”
-“带——没带。”弗格森先生说。“掉了。”
-“可惜。不过务必赐教：您对‘粉红金雀’怎么看？”
-“还不赖。”弗格森先生说。“我有时拿它钓着过鳟鱼。”
-“您吓我一跳。”温西说——毫不奇怪，因为‘粉红金雀’是他此刻灵机一动现编的，本以为未必编得圆。“唉，这一跤，您这个钓季怕是报销了。运气坏透。不然，您还能帮我们去斗一斗那位老祖宗。”
-“什么？鳟鱼？”
-“是——一条老奸巨猾的大鱼。”
-
-===Original===
-
-Lurks about in the Fleet. You never know where to find him. Any moment he may turn up in some pool or other. I’m going out with Mac to try for him today. He’s a jewel of a fellow. We’ve nicknamed him Great-Uncle Joseph. Hi! don’t joggle about like that﻿—you’ll hurt that knee of yours. Is there anything I can get for you?”
-He grinned amiably, and turned to answer a shout from the stairs.
-“Hullo! Wimsey! is that you?”
-“It is. How’s sport?”
-Macpherson came up the stairs four steps at a time, and met Wimsey on the landing as he emerged from the bedroom.
-“I say, d’you know who that is? It’s Robert.”
-“I know. I saw him in town. Never mind him. Have you found Great-Uncle?”
-“No, we haven’t. What’s all this mystery about? And what’s Robert doing here? What did you mean by saying he was the burglar? And why is Great-Uncle Joseph so important?”
-“One thing at a time. Let’s find the old boy first. What have you been doing?”
-“Well, when I got your extraordinary messages I thought, of course, you were off your rocker.” (Wimsey groaned with impatience.) “But then I considered what a funny thing it was that somebody should have thought Great-Uncle worth stealing, and thought there might be some sense in what you said, after all.” (“Dashed good of you,” said Wimsey.) “So I went out and poked about a bit, you know. Not that I think there’s the faintest chance of finding anything, with the river coming down like this. Well, I hadn’t got very far﻿—by the way, I took Jock with me. I’m sure he thinks I’m mad, too. Not that he says anything; these people here never commit themselves﻿—”
-“Confound Jock! Get on with it.”
-“Oh﻿—well, before we’d got very far, we saw a fellow wading about in the river with a rod and a creel. I didn’t pay much attention, because, you see, I was wondering what you﻿—Yes. Well! Jock noticed him and said to me, ‘Yon’s a queer kind of a fisherman, I’m thinkin’.’ So I had a look, and there he was, staggering about among the stones with his fly floating away down the stream in front of him; and he was peering into all the pools he came to, and poking about with a gaff. So I hailed him, and he turned round, and then he put the gaff away in a bit of a hurry and started to reel in his line. He made an awful mess of it,” added Macpherson appreciatively.
-“I can believe it,” said Wimsey.
-
-===Chinese===
-
-窝在弗利特河里。神出鬼没。说不上哪一刻就在哪个潭里冒头。我今天要同麦克去会它。它是块宝。我们给它起了诨名，叫约瑟夫舅公。嗨！别这么乱动——您那膝盖要吃亏的。有什么要我给您拿的吗？”
-他和气地咧嘴一笑，转身应楼梯上的一声喊。
-“喂！温西！是你？”
-“是我。战况如何？”
-麦克弗森一步四级蹿上楼，在楼梯口迎着从卧室出来的温西。
-“我说，知道那是谁吗？是罗伯特。”
-“知道。城里见过他。别管他。舅公找着没有？”
-“没有，没找着。你这套哑谜到底是怎么回事？罗伯特跑这儿干什么？你凭什么说贼就是他？约瑟夫舅公又为什么这样要紧？”
-“一件一件来。先把老头子找着。你们都干什么了？”
-“喨，接到你那些没头没脑的电报，我当然当你脑子出了毛病。”（温西不耐烦地哼了一声。）“可转念一想，有人居然觉得舅公值得一偷，这事儿邪门；你那话里兴许到底有点道理。”（“承情承情。”温西说。）“我就出去转了转，四处扒拉。倒不是指望河这么涨法还能找着什么。喨，没走出去多远——对了，乔克跟的我。他保准也当我疯了。倒不说出口；这一带的人从不说满话——”
-“乔克见鬼去吧！讲正题。”
-“哦——好。我们没走多远，就瞧见一条汉子在河里蹚来蹚去，拎着钓竿和鱼篓。我起先没大留意，因为，你晓得，我正琢磨你——是。嘿！乔克瞅见他了，同我说：‘那是个啥路数钓鱼的，俺瞅着。’我一看，可不是么：他在石头里深一脚浅一脚地踉跄，毛钩顺水漂在前头；逢潭就凑上去瞅，还拿搭钩捅来捅去。我就喊他；他一回头，慌里慌张把搭钩收起来，开始绕线。绕得那叫一个惨不忍睹。”麦克弗森品评道。
-“我信。”温西说。
-
-===Original===
-
-“A man who admits to catching trout with a Pink Sisket would make a mess of anything.”
-“A pink what?”
-“Never mind. I only meant that Robert was no fisher. Get on.”
-“Well, he got the line hooked round something, and he was pulling and hauling, you know, and splashing about, and then it came out all of a sudden, and he waved it all over the place and got my hat. That made me pretty wild, and I made after him, and he looked round again, and I yelled out, ‘Good God, it’s Robert!’ And he dropped his rod and took to his heels. And of course he slipped on the stones and came down an awful crack. We rushed forward and scooped him up and brought him home. He’s got a nasty bang on the head and a fractured patella. Very interesting. I should have liked to have a shot at setting it myself, but it wouldn’t do, you know, so I sent for Strachan. He’s a good man.”
-“You’ve had extraordinary luck about this business so far,” said Wimsey. “Now the only thing left is to find Great-Uncle. How far down have you got?”
-“Not very far. You see, what with getting Robert home and setting his knee and so on, we couldn’t do much yesterday.”
-“Damn Robert! Great-Uncle may be away out to sea by this time. Let’s get down to it.”
-He took up a gaff from the umbrella-stand (“Robert’s” interjected Macpherson), and led the way out. The little river was foaming down in a brown spate, rattling stones and small boulders along in its passage. Every hole, every eddy might be a lurk-place for Great-Uncle Joseph. Wimsey peered irresolutely here and there﻿—then turned suddenly to Jock.
-“Where’s the nearest spit of land where things usually get washed up?” he demanded.
-“Eh, well! there’s the Battery Pool, about a mile doon the river. Ye’ll whiles find things washed up there. Aye. Imph’m. There’s a pool and a bit sand, where the river mak’s a bend. Ye’ll mebbe find it there, I’m thinkin’. Mebbe no. I couldna say.”
-“Let’s have a look, anyway.”
-Macpherson, to whom the prospect of searching the stream in detail appeared rather a dreary one, brightened a little at this.
-“That’s a good idea. If we take the car down to just above Gatehouse, we’ve only got two fields to cross.”
-The car was still at the door; the hired driver was enjoying the hospitality of the cottage. They pried him loose from Maggie’s scones and slipped down the road to Gatehouse.
-
-===Chinese===
-
-“一个肯承认拿‘粉红金雀’钓着过鳟鱼的人，干什么都是一团糟。”
-“粉红什么？”
-“不提了。我只是说罗伯特不是钓鱼的料。接着讲。”
-“喨，他的线缠住了什么东西，又拽又拉，你晓得，哗啦哗啦溅水，忽然线一下松了，他甩得满天飞，钩住了我的帽子。这下把我惹火了，我朝他冲过去；他一回头，我大吼一声：‘天哪，是罗伯特！’他掠下竿子撒腿就跑。石头上当然一滑，摔了个结结实实的大跟头。我们抢上前，把他兜起来抬回了家。他头上磕了个包，髕骨骨折。很有意思。我本想亲手给他正一正，可这不行，晓得吧，就把斯特拉坎请来了。他手艺不坏。”
-“这桩事你的运气一直好得离谱。”温西说。“现在只剩一件：找到舅公。你们摸到下游多远了？”
-“没多远。昨天又是抬罗伯特，又是接骨什么的，没干成什么。”
-“罗伯特见鬼去！舅公这会儿没准漂进海了。动手吧。”
-他从伞架里抄起一杆搭钩（“罗伯特的。”麦克弗森插一句），领头出门。小河挟着褐色的山洪奔腾而下，一路把石头小卵石轰隆隆推着走。每一个洞、每一处回水，都可能是约瑟夫舅公的潜伏地。温西迟疑地东张西望——忽然转身问乔克：
-“冲下来的东西，通常在哪块滩上搁住？最近的。”
-“呃，这个！炮台潭，河往下约一英里。冲下来的东西，有时就搁那儿。是。可不。一潭水加一小片沙，河打弯的地方。兴许在那儿，俺寻思。兴许不在。俺说不好。”
-“不管怎样，去瞧瞧。”
-在麦克弗森看来，把河道一寸寸筛过去的前景着实无趣，闻言略见精神。
-“好主意。把车开到门豪斯镇子上头，就剩两块地要穿。”
-车还在门口；雇来的司机正受着农舍的款待。两人把他从玛吉的烤饼边上攽开，溜上路直奔门豪斯。
-
-===Original===
-
-“Those gulls seem rather active about something,” said Wimsey, as they crossed the second field. The white wings swooped backwards and forwards in narrowing circles over the yellow shoal. Raucous cries rose on the wind. Wimsey pointed silently with his hand. A long, unseemly object, like a drab purse, lay on the shore. The gulls, indignant, rose higher, squawking at the intruders. Wimsey ran forward, stooped, rose again with the long bag dangling from his fingers.
-“Great-Uncle Joseph, I presume,” he said, and raised his hat with old-fashioned courtesy.
-“The gulls have had a wee peck at it here and there,” said Jock. “It’ll be tough for them. Aye. They havena done so vera much with it.”
-“Aren’t you going to open it?” said Macpherson impatiently.
-“Not here,” said Wimsey. “We might lose something.” He dropped it into Jock’s creel. “We’ll take it home first and show it to Robert.”
-Robert greeted them with ill-disguised irritation.
-“We’ve been fishing,” said Wimsey cheerfully. “Look at our bonny wee fush.” He weighed the catch in his hand. “What’s inside this wee fush, Mr. Ferguson?”
-“I haven’t the faintest idea,” said Robert.
-“Then why did you go fishing for it?” asked Wimsey pleasantly. “Have you got a surgical knife there, Mac?”
-“Yes﻿—here. Hurry up.”
-“I’ll leave it to you. Be careful. I should begin with the stomach.”
-Macpherson laid Great-Uncle Joseph on the table, and slit him open with a practised hand.
-“Gude be gracious to us!” cried Maggie, peering over his shoulder. “What’ll that be?”
-Wimsey inserted a delicate finger and thumb into the cavities of Uncle Joseph. “One﻿—two﻿—three﻿—” The stones glittered like fire as he laid them on the table. “Seven﻿—eight﻿—nine. That seems to be all. Try a little further down, Mac.”
-Speechless with astonishment, Mr. Macpherson dissected his legacy.
-“Ten﻿—eleven,” said Wimsey. “I’m afraid the seagulls have got number twelve. I’m sorry, Mac.”
-“But how did they get there?” demanded Robert foolishly.
-“Simple as shelling peas. Great-Uncle Joseph makes his will, swallows his diamonds﻿—”
-“He must ha’ been a grand man for a pill,” said Maggie, with respect.
-“﻿—and jumps out of the window. It was as clear as crystal to anybody who read the will. He told you, Mac, that the stomach was given you to study.”
-Robert Ferguson gave a deep groan.
-“I knew there was something in it,” he said. “That’s why I went to look up the will.
-
-===Chinese===
-
-“那些海鸥像在为什么忙活。”穿过第二块地时温西说。白色的翅膀在黄色的沙洲上空兜着越收越紧的圈。粗厉的啼声随风而起。温西默默用手一指。岸上卧着一件长长、不体面的东西，像一只土黄色的皮囊。海鸥愤愤地飞高，朝闯入者尖叫。温西抢上前，俯身，起身时那长袋已提在指尖晃荡。
-“想必就是约瑟夫舅公了。”他说，摘帽行了个旧式的礼。
-“海鸥这儿那儿啄了几小口，”乔克说。“够它们嚼的。是。倒也没糟蹋多少。”
-“不在这儿剖吗？”麦克弗森不耐烦。
-“不在。”温西说。“怕丢东西。”他把它放进乔克的鱼篓。“先带家去，给罗伯特开开眼。”
-罗伯特迎着他们，火气掩都掩不住。
-“我们钓鱼去了。”温西欢欢喜喜。“瞧瞧俺们这条俊小鱼。”他把猎物在手里掂了掂。“这条小鱼肚子里是什么，弗格森先生？”
-“我毫无头绪。”罗伯特说。
-“那你下河钓它做什么？”温西和气地问。“麦克，手术刀带了吗？”
-“带了——喨。快点。”
-“你来吧。当心。我主张先开胃。”
-麦克弗森把约瑟夫舅公摊上桌面，一只熟手剖开了他。
-“老天爷开恩！”玛吉从他肩后探头。“这是个啥呀？”
-温西用两根纤指探进约瑟夫舅公的腔子里。“一——二——三——”钻石放上桌面，粒粒如火。“七——八——九。像是没了。麦克，再往底下掳掳。”
-麦克弗森先生目瞪口呆，解剖起自己的遗产。
-“十——十一。”温西数。“第十二颗怕是进海鸥肚了。对不住，麦克。”
-“可它们怎么进的肚子？”罗伯特傻头傻脑地问。
-“跟剥豆一样简单。约瑟夫舅公立好遗嘱，吞下他的钻石——”
-“他吃起药丸来准是把好手。”玛吉肃然起敬。
-“——然后跳窗。遗嘱读得仔细的人，一目了然。麦克，他不是白纸黑字告诉过你，那胃是给你研习的。”
-罗伯特·弗格森深深一声呻吟。
-“我早知道这里头有名堂。”他说。“所以我才去查遗嘱。”
-
-===Original===
-
-And when I saw *you* there, I knew I was right. (Curse this leg of mine!) But I never imagined for a moment﻿—”
-His eyes appraised the diamonds greedily.
-“And what will the value of these same stones be?” enquired Jock.
-“About seven thousand pounds apiece, taken separately. More than that, taken together.”
-“The old man was mad,” said Robert angrily. “I shall dispute the will.”
-“I think not,” said Wimsey. “There’s such an offence as entering and stealing, you know.”
-“My God!” said Macpherson, handling the diamonds like a man in a dream. “My God!”
-“Seven thousan’ pund,” said Jock. “Did I unnerstan’ ye richtly to say that one o’ they gulls is gaun aboot noo wi’ seven thousan’ pund’s worth o’ diamonds in his wame? Ech! It’s just awfu’ to think of. Guid day to you, sirs. I’ll be gaun round to Jimmy McTaggart to ask will he lend me the loan o’ a gun.”
-
-===Chinese===
-
-“又看见你在那儿，我就知道我猜对了。（这条腿真该死！）可我做梦也没想到——”
-他的眼睛贪婪地估量着那堆钻石。
-“这些石头能值多少？”乔克问。
-“单颗约七千镑。合起来，不止。”
-“老头子疯了。”罗伯特怒道。“我要争这份遗嘱。”
-“我看不妥。”温西说。“私闯盗窃，可是有这个罪名的，晓得吧。”
-“老天爷！”麦克弗森捧着钻石，如在梦中。“老天爷！”
-“七千镑。”乔克说。“俺没听岔吧，您是说这会儿有只海鸥，肚里揣着七千镑的钻石满世界飞？哎！想想都吓人。二位先生再见。俺这就去吉米·麦克塔格特家，问问肯不肯借俺一杆枪。”
+这门罪，论后果，比杀人还残忍、还恶劣得多。作为一个律师，我只能说：讹诈犯的案子我一贯拒绝辩护；哪个可怜鬼结果了逼他的人，我也一概拒绝起诉。”
+“唔。”温西应道。“上校高见？”
+“那种人是肮脏的祸害。”小个子军人斩钉截铁。“枪毙都便宜了他。我认得一个人——实话说，是私交极好的朋友——被这种人逼死了——一枪打碎了自己的头——顶好的人。不愿多提。”
+“给你们看样东西。”温西说。
+他拾起桌上还摊着的那副牌，归拢洗过。
+“接住，上校，牌面朝下摆开。对。先在第二十张切一刀——你会看见底下是方块七。对吧？现在我报名字：红心十、黑桃A、梅花三、梅花五、方块K、九、J、红心二。对吧？瞧见没有，张张我都挑得出——除了红心A，它在这儿。”
+他俯身上前，麻利地从伊姆皮爵士胸袋里把它抽了出来。
+“这是伊普尔附近同我合住一个掩体的那人教的。”他说。“今晚的事，二位不必再提。世上有法律够不着的罪。”
 
 ## The Undignified Melodrama of the Bone of Contention / 争执之骨的失态传奇
 ===Original===
@@ -6311,404 +4245,1986 @@ He slipped in the clutch, and faded away into the wet, white fog.
 “哦，好嘞！”温西说。
 他松开离合器，消失在湿漉漉的白雾里。
 
-## The Unprincipled Affair of the Practical Joker / 恶作剧者的无行事件
+## The Vindictive Story of the Footsteps That Ran / 奔跑的脚步声之复仇记
 ===Original===
 
-The *Zambesi*, they said, was expected to dock at six in the morning. Mrs. Ruyslaender booked a bedroom at the Magnifical, with despair in her heart. A bare nine hours and she would be greeting her husband. After that would begin the sickening period of waiting﻿—it might be days, it might be weeks, possibly even months﻿—for the inevitable discovery.
-The reception-clerk twirled the register towards her. Mechanically, as she signed it, she glanced at the preceding entry:
-
-> Lord Peter Wimsey and valet﻿—London﻿—Suite 24.
+Mr. Bunter withdrew his head from beneath the focusing cloth.
+“I fancy that will be quite adequate, sir,” he said deferentially, “unless there are any further patients, if I may call them so, which you would wish put on record.”
+“Not today,” replied the doctor. He took the last stricken rat gently from the table, and replaced it in its cage with an air of satisfaction. “Perhaps on Wednesday, if Lord Peter can kindly spare your services once again﻿—”
+“What’s that?” murmured his lordship, withdrawing his long nose from the investigation of a number of unattractive-looking glass jars. “Nice old dog,” he added vaguely. “Wags his tail when you mention his name, what? Are these monkey-glands, Hartman, or a southwest elevation of Cleopatra’s duodenum?”
+“You don’t know anything, do you?” said the young physician, laughing. “No use playing your bally-fool-with-an-eyeglass tricks on me, Wimsey. I’m up to them. I was saying to Bunter that I’d be no end grateful if you’d let him turn up again three days hence to register the progress of the specimens﻿—always supposing they do progress, that is.”
+“Why ask, dear old thing?” said his lordship. “Always a pleasure to assist a fellow-sleuth, don’t you know. Trackin’ down murderers﻿—all in the same way of business and all that. All finished? Good egg! By the way, if you don’t have that cage mended you’ll lose one of your patients﻿—Number 5. The last wire but one is workin’ loose﻿—assisted by the intelligent occupant. Jolly little beasts, ain’t they? No need of dentists﻿—wish I was a rat﻿—wire much better for the nerves than that fizzlin’ drill.”
+Dr. Hartman uttered a little exclamation.
+“How in the world did you notice that, Wimsey? I didn’t think you’d even looked at the cage.”
+“Built noticin’﻿—improved by practice,” said Lord Peter quietly. “Anythin’ wrong leaves a kind of impression on the eye; brain trots along afterwards with the warnin’. I saw that when we came in. Only just grasped it. Can’t say my mind was glued on the matter. Shows the victim’s improvin’, anyhow. All serene, Bunter?”
+“Everything perfectly satisfactory, I trust, my lord,” replied the manservant. He had packed up his camera and plates, and was quietly restoring order in the little laboratory, whose fittings﻿—compact as those of an ocean liner﻿—had been disarranged for the experiment.
 
 ===Chinese===
 
-据说赞比西号定于清晨六点靠港。罗伊斯兰德夫人在华丽酒店订了间卧室，心里一片绝望。再空等九个小时，她就要同丈夫见面了。此后将开始那段叫人作呕的等待——也许几天，也许几周，甚至可能几个月——等着那桩不可避免的败露。
-接待员把登记簿转过来推给她。她签字时，目光机械地扫过前一条：
-
-> 彼得·温西勋爵（Lord Peter Wimsey）及仆人——伦敦——24号套房。
+邦特先生（Bunter）从聚焦布底下探出头。
+“我想这就足够了，先生。”他恭恭敬敬地说，“除非还有别的——容我如此称呼——病号，需要您留下记录。”
+“今天没有了。”医生答道。他把最后一只中了招的老鼠轻轻从桌上捧起，心满意足地放回笼里。“也许星期三，若彼得勋爵肯再借您一用——”
+“什么？”这位勋爵咕哝着，把长鼻子从一排其貌不扬的玻璃罐中间拔出来。“好一条老狗，”他心不在焉地加一句，“一提名字就摇尾巴，呃？这些是猴子的腺体吗，哈特曼，还是克娄巴特拉十二指肠的西南立面图？”
+“你什么都不懂，是吧？”年轻医生笑道。“跟我耍你那套戴单片眼镜的傻把戏没用，温西，我门儿清。我正同邦特说，三天后您肯再让他来一趟，把标本的进展记录下来，我感激不尽——当然，前提是它们真有进展。”
+“这还用问，老伙计？”这位勋爵说。“助同道一臂之力，总是乐事，晓得吧。追凶缉凶——本是同行，如此等等。都完了？好极！顺便说一句，那笼子不修，你就要跑一个病号了——五号。倒数第二根铁丝松了——笼里那位聪明的住客还出了力。讨人喜欢的小畜生，是不是？用不着牙医——恨不得自己也当老鼠——铁丝对神经，可比那吱吱叫的牙钻强多了。”
+哈特曼医生轻轻惊呼一声。
+“你怎么看出来的，温西？我以为你根本没看那笼子。”
+“天生会看——练出来的。”彼得勋爵静静地说。不对头的东西会在眼睛上留个印子；脑子随后才追上警告。进来时我就看见了。方才才抓住。心思并没拴在上头。可见伤员的伤在好转。都妥了，邦特？”
+“回大人，一切尽如人意。”男仆答道。他已收好相机和底片，正静静归置那间小实验室——它的设备同远洋邮轮一般紧凑——方才做实验翻乱了。
 
 ===Original===
 
-Mrs. Ruyslaender’s heart seemed to stop for a second. Was it possible that, even now, God had left a loophole? She expected little from Him﻿—all her life He had shown Himself a sufficiently stern creditor. It was fantastic to base the frailest hope on this signature of a man she had never even seen.
-Yet the name remained in her mind while she dined in her own room. She dismissed her maid presently, and sat for a long time looking at her own haggard reflection in the mirror. Twice she rose and went to the door﻿—then turned back, calling herself a fool. The third time she turned the handle quickly and hurried down the corridor, without giving herself time to think.
-A large golden arrow at the corner directed her to Suite 24. It was 11 o’clock, and nobody was within view. Mrs. Ruyslaender gave a sharp knock on Lord Peter Wimsey’s door and stood back, waiting, with the sort of desperate relief one experiences after hearing a dangerous letter thump the bottom of the pillar-box. Whatever the adventure, she was committed to it.
-The manservant was of the imperturbable sort. He neither invited nor rejected, but stood respectfully upon the threshold.
-“Lord Peter Wimsey?” murmured Mrs. Ruyslaender.
-“Yes, madam.”
-“Could I speak to him for a moment?”
-“His lordship has just retired, madam. If you will step in, I will enquire.”
-Mrs. Ruyslaender followed him into one of those palatial sitting-rooms which the Magnifical provides for the wealthy pilgrim.
-“Will you take a seat, madam?”
-The man stepped noiselessly to the bedroom door and passed in, shutting it behind him. The lock, however, failed to catch, and Mrs. Ruyslaender caught the conversation.
-“Pardon me, my lord, a lady has called. She mentioned no appointment, so I considered it better to acquaint your lordship.”
-“Excellent discretion,” said a voice. It had a slow, sarcastic intonation, which brought a painful flush to Mrs. Ruyslaender’s cheek. “I never make appointments. Do I know the lady?”
-“No, my lord. But﻿—hem﻿—I know her by sight, my lord. It is Mrs. Ruyslaender.”
-“Oh, the diamond merchant’s wife. Well, find out tactfully what it’s all about, and, unless it’s urgent, ask her to call tomorrow.”
-The valet’s next remark was inaudible, but the reply was:
-“Don’t be coarse, Bunter.”
-The valet returned.
-“His lordship desires me to ask you, madam, in what way he can be of service to you.”
+“Well,” said the doctor, “I am enormously obliged to you, Lord Peter, and to Bunter too. I am hoping for a great result from these experiments, and you cannot imagine how valuable an assistance it will be to me to have a really good series of photographs. I can’t afford this sort of thing﻿—yet,” he added, his rather haggard young face wistful as he looked at the great camera, “and I can’t do the work at the hospital. There’s no time; I’ve got to be here. A struggling G.P. can’t afford to let his practice go, even in Bloomsbury. There are times when even a half-crown visit makes all the difference between making both ends meet and having an ugly hiatus.”
+“As Mr. Micawber said,” replied Wimsey, “ ‘Income twenty pounds, expenditure nineteen, nineteen, six﻿—result: happiness; expenditure twenty pounds, ought, six﻿—result: misery.’ Don’t prostrate yourself in gratitude, old bean; nothin’ Bunter loves like messin’ round with pyro and hyposulphite. Keeps his hand in. All kinds of practice welcome. Fingerprints and process plates spell seventh what-you-may-call-it of bliss, but focal-plane work on scurvy-ridden rodents (good phrase!) acceptable if no crime forthcoming. Crimes have been rather short lately. Been eatin’ our heads off, haven’t we, Bunter? Don’t know what’s come over London. I’ve taken to prying into my neighbour’s affairs to keep from goin’ stale. Frightened the postman into a fit the other day by askin’ him how his young lady at Croydon was. He’s a married man, livin’ in Great Ormond Street.”
+“How did you know?”
+“Well, I didn’t really. But he lives just opposite to a friend of mine﻿—Inspector Parker; and his wife﻿—not Parker’s; he’s unmarried; the postman’s, I mean﻿—asked Parker the other day whether the flyin’ shows at Croydon went on all night. Parker, bein’ flummoxed, said ‘No,’ without thinkin’. Bit of a giveaway, what? Thought I’d give the poor devil a word in season, don’t you know. Uncommonly thoughtless of Parker.”
+The doctor laughed. “You’ll stay to lunch, won’t you?” he said. “Only cold meat and salad, I’m afraid. My woman won’t come Sundays. Have to answer my own door. Deuced unprofessional, I’m afraid, but it can’t be helped.”
+“Pleasure,” said Wimsey, as they emerged from the laboratory and entered the dark little flat by the back door. “Did you build this place on?”
+“No,” said Hartman; “the last tenant did that. He was an artist.
 
 ===Chinese===
 
-罗伊斯兰德夫人的心仿佛停跳了一秒。莫非事到如今，上帝竟还留了一个活口？她本不对他抱什么指望——这辈子，他一向是位够严酷的债主。把最微弱的一点希望，押在一个她连面都没见过的人的签名上，纯属异想天开。
-然而进晚餐时，那名字仍盘踞在她心里。她随即打发走女仆，久久坐着，端详镜中自己憔悴的影子。有两回她起身走到门口——又折回来，骂自己傻。第三回，她飞快拧动把手，急急奔下走廊，不给自己思考的工夫。
-拐角一枚金色大箭头把她指向24号套房。十一点钟，四下无人。罗伊斯兰德夫人朝彼得·温西勋爵的门上笃笃敲了两下，退后静候，心头是那种把一封凶险的信扔进邮筒、听它咚地落底之后不顾一切的轻快。无论等着她的是什么冒险，她已经踏进去了。
-那男仆是处变不惊的一类。他既不请进也不拒客，只恭恭敬敬立在门边。
-“彼得·温西勋爵？”罗伊斯兰德夫人低声问。
-“是，夫人。”
-“能同他说句话吗？”
-“大人刚歇下了，夫人。您请进，我这就去问。”
-罗伊斯兰德夫人随他走进华丽酒店为阔绰香客预备的那种殿堂式客厅之一。
-“您请坐，夫人。”
-男仆悄没声地踱到卧室门口，闪身进去，掩上门。锁却没扣严，罗伊斯兰德夫人把里面的对话听了个正着。
-“恕打扰，大人，有位女士来访。她没提有约，小的想还是先寲报大人为好。”
-“斟酌得极是，”一个声音说。那语调缓慢而带讥诮，听得罗伊斯兰德夫人脸上阵阵发烧。“我从不预约。这位女士我认得吗？”
-“不认得，大人。不过——咳——小的认得她的脸，大人。是罗伊斯兰德夫人。”
-“哦，钻石商太太。好，得体地问问来意；不急的话，请她明天再来。”
-男仆接下来说的话听不见了，回答是：
-“说话别粗俗，邦特。”
-男仆出来了。
-“大人命小的请问夫人，能为您效什么劳。”
+“那么，”医生说，“多谢二位，彼得勋爵，还有邦特。我对这些实验寄予厚望；有一套真正像样的照片，对我的帮助之大您想象不出。这种排场我置办不起——眼下置办不起。”他补一句，清苦的年轻脸上带着渴慕，望着那台大相机，“而这活儿又不能在医院做。没有工夫；我得守在这儿。一个挣扎开业的通科医生，哪怕在布卢姆斯伯里，也不敢掠下病人。有些时候，一趟半个克朗的出诊，就是收支相抵同亏一截窟窿的全部分野。”
+“正如米考伯先生所言，”温西答，“‘年收入二十镑，支出十九镑十九先令六便士——结果：幸福；支出二十镑零六便士——结果：痛苦。’不必感激涕零，老伙计；没什么比摆弄焦性没食子酸和海波更叫邦特快活。练手嘛。各式练习一概欢迎。指纹加制版底片，等于第七重极乐；不过拿焦平面快门对付害坏血病的老鼠（好词！），在没案子的时候也可接受。近来罪案奇缺。咱们坐吃山空，是不是，邦特？不知伦敦怎么了。我只好窥探邻居的私事，免得脑筋生锈。前两天把邮差吓了个半死——我问他克罗伊登那位相好可好。他是位有妇之夫，住大奥蒙德街。”
+“你怎么知道的？”
+“其实不知道。可他住的楼正对一位朋友家——帕克探长（Inspector Parker）；他太太——不是帕克的太太；帕克没结婚；我说的是邮差的太太——前两天问帕克，克罗伊登的飞行表演是不是通宵达旦。帕克一时发懛，脱口说了个‘不是’。露馅露得不轻，呃？我想着给那可怜鬼递句点醒的话，晓得吧。帕克粗心得不像话。”
+医生笑了。“留下吃午饭吧？恐怕只有冷肉和沙拉。礼拜天我的女佣不来。只好自己应门。太不专业了，我知道，可没法子。”
+“荣幸。”温西说着，随他出了实验室，从后门进这套昏暗的小公寓。“这间是您自己接的？”
+“不是，”哈特曼说；“前一位房客接的。他是个画家。
 
 ===Original===
 
-“Will you say to him that I have heard of him in connection with the Attenbury diamond case, and am anxious to ask his advice.”
-“Certainly, madam. May I suggest that, as his lordship is greatly fatigued, he would be better able to assist you after he has slept.”
-“If tomorrow would have done, I would not have thought of disturbing him tonight. Tell him, I am aware of the trouble I am giving﻿—”
-“Excuse me one moment, madam.”
-This time the door shut properly. After a short interval Bunter returned to say, “His lordship will be with you immediately, madam,” and to place a decanter of wine and a box of Sobranies beside her.
-Mrs. Ruyslaender lit a cigarette, but had barely sampled its flavour when she was aware of a soft step beside her. Looking round, she perceived a young man, attired in a mauve dressing-gown of great splendour, from beneath the hem of which peeped coyly a pair of primrose silk pyjamas.
-“You must think it very strange of me, thrusting myself on you at this hour,” she said, with a nervous laugh.
-Lord Peter put his head on one side.
-“Don’t know the answer to that,” he said. “If I say, ‘Not at all,’ it sounds abandoned. If I say, ‘Yes, very,’ it’s rude. Supposin’ we give it a miss, what? and you tell me what I can do for you.”
-Mrs. Ruyslaender hesitated. Lord Peter was not what she had expected. She noted the sleek, straw-coloured hair, brushed flat back from a rather sloping forehead, the ugly, lean, arched nose, and the faintly foolish smile, and her heart sank within her.
-“I﻿—I’m afraid it’s ridiculous of me to suppose you can help me,” she began.
-“Always my unfortunate appearance,” moaned Lord Peter, with such alarming acumen as to double her discomfort. “Would it invite confidence more, d’you suppose, if I dyed my hair black an’ grew a Newgate fringe? It’s very tryin’, you can’t think, always to look as if one’s name was Algy.”
-“I only meant,” said Mrs. Ruyslaender, “that I don’t think *anybody* could possibly help. But I saw your name in the hotel book, and it seemed just a chance.”
-Lord Peter filled the glasses and sat down.
-“Carry on,” he said cheerfully; “it sounds interestin’.”
-Mrs. Ruyslaender took the plunge.
-“My husband,” she explained, “is Henry Ruyslaender, the diamond merchant. We came over from Kimberley ten years ago, and settled in England.
+That’s why I took the place. It comes in very useful, ramshackle as it is, though the glass roof is a bit sweltering on a hot day like this. Still, I had to have something on the ground floor, cheap, and it’ll do till times get better.”
+“Till your vitamin experiments make you famous, eh?” said Peter cheerfully. “You’re goin’ to be the comin’ man, you know. Feel it in my bones. Uncommonly neat little kitchen you’ve got, anyhow.”
+“It does,” said the doctor. “The lab makes it a bit gloomy, but the woman’s only here in the daytime.”
+He led the way into a narrow little dining-room, where the table was laid for a cold lunch. The one window at the end farthest from the kitchen looked out into Great James Street. The room was little more than a passage, and full of doors﻿—the kitchen door, a door in the adjacent wall leading into the entrance-hall, and a third on the opposite side, through which his visitor caught a glimpse of a moderate-sized consulting-room.
+Lord Peter Wimsey and his host sat down to table, and the doctor expressed a hope that Mr. Bunter would sit down with them. That correct person, however, deprecated any such suggestion.
+“If I might venture to indicate my own preference, sir,” he said, “it would be to wait upon you and his lordship in the usual manner.”
+“It’s no use,” said Wimsey. “Bunter likes me to know my place. Terrorisin’ sort of man, Bunter. Can’t call my soul my own. Carry on, Bunter; we wouldn’t presume for the world.”
+Mr. Bunter handed the salad, and poured out the water with a grave decency appropriate to a crusted old tawny port.
+It was a Sunday afternoon in that halcyon summer of 1921. The sordid little street was almost empty. The ice-cream man alone seemed thriving and active. He leaned luxuriously on the green post at the corner, in the intervals of driving a busy trade. Bloomsbury’s swarm of able-bodied and able-voiced infants was still; presumably within-doors, eating steamy Sunday dinners inappropriate to the tropical weather. The only disturbing sounds came from the flat above, where heavy footsteps passed rapidly to and fro.
+“Who’s the merry-and-bright bloke above?” enquired Lord Peter presently. “Not an early riser, I take it. Not that anybody is on a Sunday mornin’. Why an inscrutable Providence ever inflicted such a ghastly day on people livin’ in town I can’t imagine.
 
 ===Chinese===
 
-“请转告他，我久闻他在阿滕伯里钻石案里的名头，急欲向他讨个主意。”
-“好的，夫人。容小的进一言：大人一路劳顿，睡过一觉再为您效力，兴许更周全。”
-“明天来得及，我就不来今晚搅扰他了。告诉他，添的这份麻烦我知道——”
-“失陪片刻，夫人。”
-这一回门关严了。不多时邦特（Bunter）出来说：“大人即刻便到，夫人。”又在她手边搁上一细颈瓶酒和一盒索布拉尼。
-罗伊斯兰德夫人点了支烟，才咂出一点滋味，便觉身边一阵轻软的脚步。回头一看，是位青年男子，裹一件华美之极的淡紫晨衣，衣摆下怯生生探出一角樱草色绸睡衣。
-“您一定觉得我这人怪得很，这个时辰硬闯上门。”她说，不安地一笑。
-彼得勋爵把头一歪。
-“这句我答不上来。”他说。“答‘一点也不’吧，看着放荡。答‘是，很怪’吧，又失礼。咱们干脆跳过，怎么样？您直说有什么要我效劳。”
-罗伊斯兰德夫人迟疑了。彼得勋爵全然不是她料想的样子。她细看那头抿平的稻草色头发——从微塌的额上一丝不乱地梳回，那又丑又瘦的鹰钩鼻，那略带傻气的笑——心直往下沉。
-“我——我怕是糊涂了，才当您帮得上我。”她开口。
-“倒霉的永远是我这张脸。”彼得勋爵哀叹道，那份惊人的洞见反倒叫她加倍难堪。“依你看，我把头发染黑、再留一蓬纽盖特络腮，是不是更叫人信得过？你不知道这有多磨人：永远长得像叫‘阿尔吉’的人。”
-“我的意思只是，”罗伊斯兰德夫人说，“我想不出有谁能帮得上。可我在旅客簿上见了您的名字，想着碰碰运气。”
-彼得勋爵斟满酒杯，坐下。
-“往下讲，”他欢快地说，“听着有意思。”
-罗伊斯兰德夫人横下一条心。
-“我丈夫，”她说，“是亨利·罗伊斯兰德，钻石商。我们十年前从金伯利过来，在英国落了脚。”
+所以我才租下这里。虽破，倒顶合用；就是这样的热天，玻璃顶棚有点蒸人。总之，我得在底层找点什么，便宜，凑合到时来运转。”
+“等您的维生素实验叫您名满天下，呃？”彼得欢快地说。“您要成风云人物了，晓得吧。骨头里都觉出来了。您这小厨房，不管怎么说，收拾得真利落。”
+“正是。”医生说。“实验室把它挤得暗了点，好在女佣只白天来。”
+他领路进一间窄小的餐室，桌上摆好了冷餐。离厨房最远那头唯一的窗子望得见大詹姆斯街。那屋子窄得同过道差不多，四壁净是门——厨房门，邻墙上通门厅的门，还有对面第三扇，客人从那儿看见一间中等大小的诊室。
+彼得·温西勋爵同主人落座；医生表示，希望邦特先生也一同入席。那位一丝不苟的人却敬谢不敏。
+“若容小的斗胆自陈所愿，先生，”他说，“小的情愿照旧伺候您同大人用饭。”
+“没用的。”温西说。“邦特就爱叫我认清本分。专制得很，邦特。灵魂都不归自己做主。去忙吧，邦特；我们万万不敢俉越。”
+邦特先生布沙拉、斟水，神情庄重得体，仿佛侍奉的是一坛陈年茶色波特。
+这是一九二一年那个太平盛夏的一个礼拜天下午。腌臜的小街几乎空了。只有卖冰淇淋的生意兴隆、精神抖擞，在做买卖的间隙里，舒舒服服倚着街角的绿柱子。布卢姆斯伯里那群嗓门洪亮的小娃娃没了声息，想必都关在屋里，就着热带的天气，吃热腾腾的礼拜天正餐。唯一的声响来自楼上：沉重的脚步急促地来来去去。
+“楼上那位乐呵人是谁？”彼得勋爵过了一会儿问。“起得晚，我猜。礼拜天早上谁也起不来。冥冥上苍为什么偏把这等鬼天气砸给住在城里的人，我实在想不通。”
 
 ===Original===
 
-He spends several months in Africa every year on business, and I am expecting him back on the *Zambesi* tomorrow morning. Now, this is the trouble. Last year he gave me a magnificent diamond necklace of a hundred and fifteen stones﻿—”
-“The Light of Africa﻿—I know,” said Wimsey.
-She looked a little surprised, but assented. “The necklace has been stolen from me, and I can’t hope to conceal the loss from him. No duplicate would deceive him for an instant.”
-She paused, and Lord Peter prompted gently:
-“You have come to me, I presume, because it is not to be a police matter. Will you tell me quite frankly why?”
-“The police would be useless. I know who took it.”
-“Yes?”
-“There is a man we both know slightly﻿—a man called Paul Melville.”
-Lord Peter’s eyes narrowed. “M’m, yes, I fancy I’ve seen him about the clubs. New Army, but transferred himself into the Regulars. Dark. Showy. Bit of an ampelopsis, what?”
-“Ampelopsis?”
-“Suburban plant that climbs by suction. *You* know﻿—first year, tender little shoots﻿—second year, fine show﻿—next year, all over the shop. Now tell me I am rude.”
-Mrs. Ruyslaender giggled. “Now you mention it, he is *exactly* like an ampelopsis. What a relief to be able to think of him as that.﻿ ﻿… Well, he is some sort of distant relation of my husband’s. He called one evening when I was alone. We talked about jewels, and I brought down my jewel-box and showed him the Light of Africa. He knows a good deal about stones. I was in and out of the room two or three times, but didn’t think to lock up the box. After he left, I was putting the things away, and I opened the jeweller’s case the diamonds were in﻿—and they had gone!”
-“H’m﻿—pretty barefaced. Look here, Mrs. Ruyslaender, you agree he’s an ampelopsis, but you won’t call in the police. Honestly, now﻿—forgive me; you’re askin’ my advice, you know﻿—is he worth botherin’ about?”
-“It’s not that,” said the woman, in a low tone. “Oh, no! But he took something else as well. He took﻿—a portrait﻿—a small painting set with diamonds.”
-“Oh!”
-“Yes. It was in a secret drawer in the jewel-box. I can’t imagine how he knew it was there, but the box was an old casket, belonging to my husband’s family, and I fancy he must have known about the drawer and﻿—well, thought that investigation might prove profitable.
+I ought to be in the country, but I’ve got to meet a friend at Victoria this afternoon. Such a day to choose.﻿ ﻿… Who’s the lady? Wife or accomplished friend? Gather she takes a properly submissive view of woman’s duties in the home, either way. That’s the bedroom overhead, I take it.”
+Hartman looked at Lord Peter in some surprise.
+“ ’Scuse my beastly inquisitiveness, old thing,” said Wimsey. “Bad habit. Not my business.”
+“How did you﻿—?”
+“Guesswork,” said Lord Peter, with disarming frankness. “I heard the squawk of an iron bedstead on the ceiling and a heavy fellow get out with a bump, but it may quite well be a couch or something. Anyway, he’s been potterin’ about in his stocking feet over these few feet of floor for the last half-hour, while the woman has been clatterin’ to and fro, in and out of the kitchen and away into the sittin’-room, with her high heels on, ever since we’ve been here. Hence deduction as to domestic habits of the first-floor tenants.”
+“I thought,” said the doctor, with an aggrieved expression, “you’d been listening to my valuable exposition of the beneficial effects of Vitamin B, and Lind’s treatment of scurvy with fresh lemons in 1755.”
+“I was listenin’,” agreed Lord Peter hastily, “but I heard the footsteps as well. Fellow’s toddled into the kitchen﻿—only wanted matches, though; he’s gone off into the sittin’-room and left her to carry on the good work. What was I sayin’? Oh, yes! You see, as I was sayin’ before, one hears a thing or sees it without knowin’ or thinkin’ about it. Then afterwards one starts meditatin’, and it all comes back, and one sorts out one’s impressions. Like those plates of Bunter’s. Picture’s all there, l﻿—la﻿—what’s the word I want, Bunter?”
+“Latent, my lord.”
+“That’s it. My right-hand man, Bunter; couldn’t do a thing without him. The picture’s latent till you put the developer on. Same with the brain. No mystery. Little grey books all my respected grandmother! Little grey matter’s all you want to remember things with. As a matter of curiosity, was I right about those people above?”
+“Perfectly. The man’s a gas-company’s inspector. A bit surly, but devoted (after his own fashion) to his wife. I mean, he doesn’t mind hulking in bed on a Sunday morning and letting her do the chores, but he spends all the money he can spare on giving her pretty hats and fur coats and whatnot.
 
 ===Chinese===
 
-他每年有几个月在非洲跑生意，赞比西号明早到港，我正等他回来。麻烦在这儿。去年他送了我一条极阔气的钻石项链，一百一十五颗——”
-“《非洲之光》——知道。”温西说。
-她微微一夣，随即点头。“项链被人偷了，这个损失，瞒他是瞒不住的。再逼真的复制品也骗不过他一秒钟。”
-她顿住，彼得勋爵轻轻催道：
-“您来找我，想必因为这桩事不打算经官。能坦白告诉我为什么吗？”
-“经官没用。我知道是谁拿的。”
-“哦？”
-“有个男人，我们两口子都算面熟——叫保罗·梅尔维尔。”
-彼得勋爵眯起眼。“唔，见过，俱乐部里有这号人。先是新军，又转进了正规军。黑，招摇。有点爬山虎的意思，呃？”
-“爬山虎？”
-“郊区院墙上靠吸盘往上爬的那号植物。你懂的——头一年，嫩芽怯生生；第二年，满架子风光；再一年，爬得满世界都是。好了，现在骂我无礼吧。”
-罗伊斯兰德夫人噗哧一声。“经您一说，他可不正是一株爬山虎。能这样想想他，真是松了口气。……喨，他算我丈夫哪一房的远亲。有天晚上他来访，正赶上我一人在家。我们聊宝石，我把首饰匣拿下来给他看了《非洲之光》。宝石他懂行得很。我出出进进了两三回，没想到锁匣子。他走后我收拾东西，打开装钻石的首饰盒——没了！”
-“唔——脸皮够厚的。我说，罗伊斯兰德夫人，您认他是爬山虎，却又不肯报警。老实讲——恕我直言；您这不是来讨主意的嘛——这人值得您费心吗？”
-“不是那个。”妇人低声说。“哦，不是！他还拿了别的东西。他拿了——一幅肖像——一幅小小的、镶着钻石的画像。”
-“哦！”
-“是。它收在首饰匣一个暗抽屉里。我想不出他怎么知道那儿藏着东西；可匣子是件老古董，我丈夫家的旧物，我猜他必是早知道那抽屉，于是——喨，想着翻一翻兴许有赚头。”
+我本该在乡下，可今天下午得去维多利亚站接朋友。偏挑这么一天。……那位太太是谁？太太呢，还是多才多艺的女友？总之，听得出来，她对女人持家本分的态度恭顺得很。我头顶上这间该是卧室吧。”
+哈特曼诧异地看看彼得勋爵。
+“恕我多嘴，老伙计，”温西说。“坏毛病。不干我事。”
+“你怎么——？”
+“瞎猜的。”彼得勋爵坦诚得叫人无法见怪。“我听见天花板上一声铁床的吱哟，一个沉重家伙咚地下了地；不过也尽可以是张睡榻。总之，这半个钟头他一直趿着袜子在那几步地板上磨蹭，那位太太呢，打咱们一来，就踩着高跟鞋，厨房进出、客厅来回地嗒嗒奔忙。由是对一楼住户的家常做派演绎如上。”
+“我还当你一直在听我那篇宝贵的论述呢，”医生一脸委屈，“维生素B的种种益处，还有一七五五年林德用鲜柠檬治坏血病。”
+“在听，在听，”彼得勋爵连忙认账，“可脚步声也听见了。这伙计蹕进厨房了——只找火柴；他又回了客厅，活儿全留给她接着干。我说到哪儿了？哦，对！你瞧，方才说了，人是先听见或看见一件事，自己并不知觉，也不留意。事后一琢磨，它全回来了，印象也理清了。就像邦特的底片。图全在，潜在的，潜——那个词怎么说，邦特？”
+“潜影，大人。”
+“正是。我的左右手，邦特；离了他寸步难行。显影液一上，图就出来了。脑子一样。毫无神秘。什么小灰皮书，见我敬爱的祖母去！记事用的，无非一点灰质。顺便好奇问问：楼上那两位，我猜对了没有？”
+“全对。男的是煤气公司的查表员。脾气有点倞，对太太倒是（按他的方式）一片心。我是说，礼拜天早上赖在床上、家务全归她，他不介意；可但凡省得下钱，全花在给她置漂亮帽子、皮大衣和种种上头。”
 
 ===Original===
 
-Anyway, the evening the diamonds went the portrait went too, and he knows I daren’t try to get the necklace back because they’d both be found together.”
-“Was there something more than just the portrait, then? A portrait in itself isn’t necessarily hopeless of explanation. It was given you to take care of, say.”
-“The names were on it﻿—and﻿—and an inscription which nothing, *nothing* could ever explain away. A﻿—a passage from Petronius.”
-“Oh, dear!” said Lord Peter, “dear me, yes. Rather a lively author.”
-“I was married very young,” said Mrs. Ruyslaender, “and my husband and I have never got on well. Then one year, when he was in Africa, it all happened. We were wonderful﻿—and shameless. It came to an end. I was bitter. I wish I had not been. He left me, you see, and I couldn’t forgive it. I prayed day and night for revenge. Only now﻿—I don’t want it to be through me!”
-“Wait a moment,” said Wimsey, “you mean that, if the diamonds are found and the portrait is found too, all this story is bound to come out.”
-“My husband would get a divorce. He would never forgive me﻿—or him. It is not so much that I mind paying the price myself, but﻿—”
-She clenched her hands.
-“I have cursed him again and again, and the clever girl who married him. She played her cards so well. This would ruin them both.”
-“But if *you* were the instrument of vengeance,” said Wimsey gently, “you would hate yourself. And it would be terrible to you because he would hate you. A woman like you couldn’t stoop to get your own back. I see that. If God makes a thunderbolt, how awful and satisfying﻿—if you help to make a beastly row, what a rotten business it would be.”
-“You seem to understand,” said Mrs. Ruyslaender. “How unusual.”
-“I understand perfectly. Though let me tell you,” said Wimsey, with a wry little twist of the lips, “that it’s sheer foolishness for a woman to have a sense of honour in such matters. It only gives her excruciating pain, and nobody expects it, anyway. Look here, don’t let’s get all worked up. You certainly shan’t have your vengeance thrust on you by an ampelopsis. Why should you? Nasty fellow. We’ll have him up﻿—root, branch, and little suckers. Don’t worry. Let’s see. My business here will only take a day. Then I’ve got to get to know Melville﻿—say a week. Then I’ve got to get the doings﻿—say another week, provided he hasn’t sold them yet, which isn’t likely.
+They’ve only been married about six months. I was called in to her when she had a touch of flu in the spring, and he was almost off his head with anxiety. She’s a lovely little woman, I must say﻿—Italian. He picked her up in some eating-place in Soho, I believe. Glorious dark hair and eyes: Venus sort of figure; proper contours in all the right places; good skin﻿—all that sort of thing. She was a bit of a draw to that restaurant while she was there, I fancy. Lively. She had an old admirer round here one day﻿—awkward little Italian fellow, with a knife﻿—active as a monkey. Might have been unpleasant, but I happened to be on the spot, and her husband came along. People are always laying one another out in these streets. Good for business, of course, but one gets tired of tying up broken heads and slits in the jugular. Still, I suppose the girl can’t help being attractive, though I don’t say she’s what you might call standoffish in her manner. She’s sincerely fond of Brotherton, I think, though﻿—that’s his name.”
+Wimsey nodded inattentively. “I suppose life is a bit monotonous here,” he said.
+“Professionally, yes. Births and drunks and wife-beatings are pretty common. And all the usual ailments, of course. Just at present I’m living on infant diarrhoea chiefly﻿—bound to, this hot weather, you know. With the autumn, flu and bronchitis set in. I may get an occasional pneumonia. Legs, of course, and varicose veins﻿—God!” cried the doctor explosively, “if only I could get away and do my experiments!”
+“Ah!” said Peter, “where’s that eccentric old millionaire with a mysterious disease, who always figures in the novels? A lightning diagnosis﻿—a miraculous cure﻿—‘God bless you, doctor; here are five thousand pounds’﻿—Harley Street﻿—”
+“That sort doesn’t live in Bloomsbury,” said the doctor.
+“It must be fascinatin’, diagnosin’ things,” said Peter thoughtfully. “How d’you do it? I mean, is there a regular set of symptoms for each disease, like callin’ a club to show you want your partner to go no trumps? You don’t just say: This fellow’s got a pimple on his nose, therefore he has fatty degeneration of the heart﻿—’ ”
+“I hope not,” said the doctor drily.
+“Or is it more like gettin’ a clue to a crime?” went on Peter.
 
 ===Chinese===
 
-总之，钻石丢的那晚肖像也丢了；他也知道，我不敢去追讨项链，因为两样东西一准儿在一处。”
-“那么，单是肖像之外，还有更说不清的？一幅肖像本身，未必没有辩头。可以说是托您保管，如此等等。”
-“上面有名字——还有——还有一段题辞，任什么、任什么也辩不掉的题辞。一段——佩特罗尼乌斯。”
-“哦老天，”彼得勋爵说，“可不是嘛。够活泼的一位作家。”
-“我嫁得早，”罗伊斯兰德夫人说，“同丈夫一直不睦。后来有一年，他在非洲，一切都发生了。我们轰轰烈烈——也寡廉鲜耻。它结束了。我心怀怨毒。但愿我没有。您瞧，是他离开了我，我咽不下这口气。我日夜祈祷报应。可如今——我不愿这报应由我经手！”
-“慢着，”温西说，“您是说，钻石一旦寻获，肖像也必然一并曝光，这段旧事就非兜出来不可。”
-“我丈夫会离婚。他永远不会饶我——也不会饶他。倒不是我自己怕付这个代价，只是——”
-她攢紧双手。
-“我咒过他一遍又一遍，也咒过娶了他的那个精明姑娘。她的牌打得多漂亮。这一下要毁掉他们两个。”
-“可倘若报应的刑杖握在您手里，”温西轻声说，“您会恨死自己。而且可怕就可怕在他会恨您。您这样的女人，弯不下腰去亲自讨还。这我明白。上帝亲手劈下雷霆，何等骇人、何等快意——可若是您帮着掀一场恶臭的大吵大闹，那多没劲。”
-“您像是懂。”罗伊斯兰德夫人说。“难得。”
-“全懂。不过请容我说一句，”温西嘴角一歪，“女人在这种事上讲信义，纯属犯傻。只会叫自己痛入骨髓，况且也没人指望。好了，咱们别激动。您的报应，断不能叫一株爬山虎硬塞给您。凭什么？讨厌的家伙。咱们把他连根带枝带小须须整个端起来。别愁。我算算。我在这儿的事只消一天。接着得结识梅尔维尔——算一星期。再得把货弄到手——再算一星期，前提是他还没脱手，这倒不大像。”
+他们结婚才六个月光景。春天她闹流感，我去应诊，他急得几乎失魂。说句实话，那小女人真可爱——意大利人。我记得他是在苏荷哪家馆子里把她拾掇来的。一头漂亮的黑发黑眼：维纳斯一路的身段；该凸的凸，该凹的凹；皮肤也好——这一路。她在那家馆子的时候，馆子怕是多亏她招客。人活泼。有一天，一个旧相好寻到这一带来——矮矮的意大利伙计，带着刀——猴子一样机灵。差点不愉快，恰好我在场，她丈夫也回来了。这一带的街上，人们动不动就彼此放倒。生意自然好，可整天缝脑袋、缝颈静脉上的口子，也叫人腻。不过嘛，姑娘招人，自己也管不住；我没说她对人有什么冷若冰霜的意思。我看她对布罗瑟顿倒是一片真心——他姓布罗瑟顿。”
+温西心不在焉地点头。“这里的生活想必有点单调。”他说。
+“行医上讲，是。接生、醉鬼、打老婆，家常便饭。常见的病痛自然也全有。眼下我主要靠婴儿腹泻糊口——这样的热天，免不了。入秋，流感和支气管炎上场。运气好碰上一两例肺炎。腿病自然有，静脉曲张——上帝！”医生炸了，“能让我走开做我的实验就好了！”
+“啊！”彼得说，“那种古怪的老年百万富翁哪儿去了？害着神秘的顽疾，专在小说里出场的。闪电诊断——奇迹痊愈——‘上帝保佑您，大夫；这是五千镑’——哈利街——”
+“那号人不住布卢姆斯伯里。”医生说。
+“给人诊断，想必其乐无穷。”彼得若有所思。“您怎么诊？我是说，每种病有一套固定症状吗？好比叫一个梅花，示意搭档叫无将？总不能光说：这家伙鼻子上一个痘，故而心脏脂肪变性——”
+“但愿不能。”医生干巴巴地说。
+“还是更像循着提示（clue）破案？”彼得接着说。
 
 ===Original===
 
-Can you hold your husband off ’em for a fortnight, d’you think?”
-“Oh, yes. I’ll say they’re in the country, or being cleaned, or something. But do you really think you can﻿—?”
-“I’ll have a jolly good try, anyhow, Mrs. Ruyslaender. Is the fellow hard up, to start stealing diamonds?”
-“I fancy he has got into debt over horses lately. And possibly poker.”
-“Oh! Poker player, is he? That makes an excellent excuse for gettin’ to know him. Well, cheer up﻿—we’ll get the goods, even if we have to buy ’em. But we won’t, if we can help it. Bunter!”
-“My lord?” The valet appeared from the inner room.
-“Just go an’ give the ‘All Clear,’ will you?”
-Mr. Bunter accordingly stepped into the passage, and, having seen an old gentleman safely away to the bathroom and a young lady in a pink kimono pop her head out of an adjacent door and hurriedly pop it back on beholding him, blew his nose with a loud, trumpeting sound.
-“Good night,” said Mrs. Ruyslaender, “and thank you.”
-She slipped back to her room unobserved.
+“You see somethin’﻿—a room, or a body, say, all knocked about anyhow, and there’s a damn sight of symptoms of somethin’ wrong, and you’ve got just to pick out the ones which tell the story?”
+“That’s more like it,” said Dr. Hartman. “Some symptoms are significant in themselves﻿—like the condition of the gums in scurvy, let us say﻿—others in conjunction with﻿—”
+He broke off, and both sprang to their feet as a shrill scream sounded suddenly from the flat above, followed by a heavy thud. A man’s voice cried out lamentably; feet ran violently to and fro; then, as the doctor and his guests stood frozen in consternation, came the man himself﻿—falling down the stairs in his haste, hammering at Hartman’s door.
+“Help! Help! Let me in! My wife! He’s murdered her!”
 ---
-“Whatever has induced you, my dear boy,” said Colonel Marchbanks, “to take up with that very objectionable fellow Melville?”
-“Diamonds,” said Lord Peter. “Do you find him so, really?”
-“Perfectly dreadful man,” said the Hon. Frederick Arbuthnot. “Hearts. What did you want to go and get him a room here for? This used to be a quite decent club.”
-“Two clubs?” said Sir Impey Biggs, who had been ordering a whisky, and had only caught the last word.
-“No, no, one heart.”
-“I beg your pardon. Well, partner, how about spades? Perfectly good suit.”
-“Pass,” said the Colonel. “I don’t know what the Army’s coming to nowadays.”
-“No trumps,” said Wimsey. “It’s all right, children. Trust your Uncle Pete. Come on, Freddy, how many of those hearts are you going to shout for?”
-“None, the Colonel havin’ let me down so ’orrid,” said the Hon. Freddy.
-“Cautious blighter. All content? Righty-ho! Bring out your dead, partner. Oh, very pretty indeed. We’ll make it a slam this time. I’m rather glad to hear that expression of opinion from you, Colonel, because I particularly want you and Biggy to hang on this evening and take a hand with Melville and me.”
-“What happens to me?” enquired the Hon. Freddy.
-“You have an engagement to go home early, dear old thing. I’ve specially invited friend Melville to meet the redoubtable Colonel Marchbanks and our greatest criminal lawyer.
-
-===Chinese===
-
-您能把你丈夫稳住半个月吗？”
-“哦，能。我就说项链在乡下，或者送去清洗了，什么的。可您当真觉得您能——？”
-“至少痛痛快快试一场，罗伊斯兰德夫人。那家伙缺钱缺到偷钻石了？”
-“我猜他近来在马身上背了债。兴许还有扑克。”
-“哦！打扑克的？那正好是结识他的绝好由头。好了，打起精神——货咱们弄到手，大不了买回来。能不买就不买。邦特！”
-“大人？”贴身仆人从里屋现身。
-“去发个‘警报解除’，劳驾。”
-于是邦特先生踱进走廊，眼见一位老先生安然进了浴室，又眼见隔壁门里探出一位粉和服小姐的头、一见他慌忙缩回，这才拿出鼻子，象吼般擤了一声。
-“晚安，”罗伊斯兰德夫人说，“多谢。”
-她悄没声地溜回自己房里。
+They ran hastily to the door and let him in. He was a big, fair man, in his shirtsleeves and stockings. His hair stood up, and his face was set in bewildered misery.
+“She is dead﻿—dead. He was her lover,” he groaned. “Come and look﻿—take her away﻿—Doctor! I have lost my wife! My Maddalena﻿—” He paused, looked wildly for a moment, and then said hoarsely, “Someone’s been in﻿—somehow﻿—stabbed her﻿—murdered her. I’ll have the law on him, doctor. Come quickly﻿—she was cooking the chicken for my dinner-Ah-h-h!”
+He gave a long, hysterical shriek, which ended in a hiccupping laugh. The doctor took him roughly by the arm and shook him. “Pull yourself together, Mr. Brotherton,” he said sharply. “Perhaps she is only hurt. Stand out of the way!”
+“Only hurt?” said the man, sitting heavily down on the nearest chair. “No﻿—no﻿—she is dead﻿—little Maddalena﻿—Oh, my God!”
+Dr. Hartman had snatched a roll of bandages and a few surgical appliances from the consulting-room, and he ran upstairs, followed closely by Lord Peter. Bunter remained for a few moments to combat hysterics with cold water. Then he stepped across to the dining-room window and shouted.
+“Well, wot is it?” cried a voice from the street.
+“Would you be so kind as to step in here a minute, officer?” said Mr. Bunter. “There’s been murder done.”
 ---
-“我说老弟，”马奇班克斯上校说，“你怎么同梅尔维尔那个讨厌家伙厮混上了？”
-“钻石。”彼得勋爵说。“您也觉得他讨厌？”
-“糟糕透顶的家伙。”尊贵的弗雷德里克·阿巴思诺特说。“红心。谁叫你去给他弄间房的？这俱乐部从前还挺像样。”
-“两家俱乐部？”伊姆皮·比格斯爵士问——他方才在点威士忌，只听清末一个词。
-“不不，一红心。”
-“失敬失敬。那么，搭档，黑桃怎么样？相当好的一门。”
-“不叫。”上校说。“如今的军队是没救了。”
-“无将。”温西说。“没事的，孩子们。信你们彼得叔叔。来，弗雷迪，那门红心你打算叫几轮？”
-“一轮不叫，上校‘缺德’地拆了我的台。”尊贵的弗雷迪说。
-“谨慎鬼。都通过？好嘆！亮牌吧，搭档。哦，漂亮极了。这回咱们打个满贯。上校，听您发这番高论我倒挺高兴，因为我正要请您同比格今晚留一留，陪梅尔维尔同我打几圈。”
-“那我呢？”尊贵的弗雷迪问。
-“你今晚有个早退的约会，老伙计。我特意请梅尔维尔朋友来见见威名赫赫的马奇班克斯上校和咱们最伟大的刑法律师。”
-
-===Original===
-
-Which hand am I supposed to be playin’ this from? Oh, yes. Come on, Colonel﻿—you’ve got to hike that old king out some time, why not now?”
-“It’s a plot,” said Mr. Arbuthnot, with an exaggerated expression of mystery. “Carry on, don’t mind me.”
-“I take it you have your own reasons for cultivating the man,” said Sir Impey.
-“The rest are mine, I fancy. Well, yes, I have. You and the Colonel would really do me a favour by letting Melville cut in tonight.”
-“If you wish it,” growled the Colonel, “but I hope the impudent young beggar won’t presume on the acquaintance.”
-“I’ll see to that,” said his lordship. “Your cards, Freddy. Who had the ace of hearts? Oh! I had it myself, of course. Our honours.﻿ ﻿… Hullo! Evenin’, Melville.”
-The ampelopsis was rather a good-looking creature in his own way. Tall and bronzed, with a fine row of very persuasive teeth. He greeted Wimsey and Arbuthnot heartily, the Colonel with a shade too much familiarity, and expressed himself delighted to be introduced to Sir Impey Biggs.
-“You’re just in time to hold Freddy’s hand,” said Wimsey; “he’s got a date. Not his little paddy-paw, I don’t mean﻿—but the dam’ rotten hand he generally gets dealt him. Joke.”
-“Oh, well,” said the obedient Freddy, rising, “I s’pose I’d better make a noise like a hoop and roll away. Night, night, everybody.”
-Melville took his place, and the game continued with varying fortunes for two hours, at the end of which time Colonel Marchbanks, who had suffered much under his partner’s eloquent theory of the game, was beginning to wilt visibly.
-Wimsey yawned.
-“Gettin’ a bit bored. Colonel? Wish they’d invent somethin’ to liven this game up a bit.”
-“Oh, Bridge is a one-horse show, anyway,” said Melville. “Why not have a little flutter at poker. Colonel? Do you all the good in the world. What d’you say, Biggs?”
-Sir Impey turned on Wimsey a thoughtful eye, accustomed to the sizing-up of witnesses. Then he replied:
-“I’m quite willing, if the others are.”
-“Damn good idea,” said Lord Peter. “Come now, Colonel, be a sport. You’ll find the chips in that drawer, I think. I always lose money at poker, but what’s the odds so long as you’re happy. Let’s have a new pack.”
-“Any limit?”
-“What do *you* say, Colonel?”
-The Colonel proposed a twenty-shilling limit. Melville, with a grimace, amended this to one-tenth of the pool.
+When Brotherton and Bunter arrived upstairs with the constable, they found Dr. Hartman and Lord Peter in the little kitchen. The doctor was kneeling beside the woman’s body. At their entrance he looked up, and shook his head.
+“Death instantaneous,” he said. “Clean through the heart. Poor child.
 
 ===Chinese===
 
-我这手牌又是打的哪一出？哦，对。出吧，上校——那张老K你横竖得拆，何必不趁现在？”
-“有阴谋。”阿巴思诺特先生说，做出一副夸张的神秘相。“打你们的，别管我。”
-“我猜你结交此人自有道理。”伊姆皮爵士说。
-“牌是我摸的。呃，是。您二位若肯让梅尔维尔今晚插进来，真是帮我大忙。”
-“你既然开口，”上校咕哝，“可别叫这狂妄的小子蹬鼻子上脸。”
-“这有我。”这位勋爵说。“你的牌，弗雷迪。红心A在谁手里？哦！在我自己手里，可不是。我方的荣誉。……哟！晚上好，梅尔维尔。”
-那株爬山虎，就他本行而言，算得相当齐整的人物。高个子，古铜色皮肤，一排极有说服力的好牙。他热络地招呼温西和阿巴思诺特；对上校则熟稔得过了半分；又表示与伊姆皮·比格斯爵士相识，不胜荣并。
-“你来得正好，接替弗雷迪管管他的牌，”温西说，“他有个约会。不是指他的小肉掌——我是说他回回摸到的那手烂牌。玩笑。”
-“哦，好吧，”听话的弗雷迪起身，“我这就学个铁环，滚蛋了。各位晚安。”
-梅尔维尔补了位。牌局风云变幻地打了两个钟头，到末了，马奇班克斯上校——他在搭档那套雄辩的牌理底下受了大罪——明显蕪了下去。
-温西打了个哈欠。
-“腻了吧，上校？真盼谁发明点什么，给这游戏提提神。”
-“哦，桥牌本来就是老掉牙的玩意儿。”梅尔维尔说。“来点扑克小赌一把怎么样，上校？保准对您大有好处。比格斯，你意下如何？”
-伊姆皮爵士把一只惯于探量证人的眼睛转向温西，然后答道：
-“别人都肯，我没意见。”
-“好主意。”彼得勋爵说。“来嘛，上校，赏个脸。筹码大概在那个抽屉里。打扑克我回回输钱，可只要你痛快，输赢算什么。换副新牌。”
-“有上限吗？”
-“上校您说呢？”
-上校提议上限二十先令。梅尔维尔做了个鬼脸，改成彩池的十分之一。”
-
-===Original===
-
-The amendment was carried and the cards cut, the deal falling to the Colonel.
-Contrary to his own prophecy, Wimsey began by winning considerably, and grew so garrulously imbecile in the process that even the experienced Melville began to wonder whether this indescribable fatuity was the cloak of ignorance or the mask of the hardened poker-player. Soon, however, he was reassured. The luck came over to his side, and he found himself winning hands down, steadily from Sir Impey and the Colonel, who played cautiously and took little risk﻿—heavily from Wimsey, who appeared reckless and slightly drunk, and was staking foolishly on quite impossible cards.
-“I never knew such luck as yours, Melville,” said Sir Impey, when that young man had scooped in the proceeds from a handsome straight-flush.
-“My turn tonight, yours tomorrow,” said Melville, pushing the cards across to Biggs, whose deal it was.
-Colonel Marchbanks required one card. Wimsey laughed vacantly and demanded an entirely fresh hand; Biggs asked for three; and Melville, after a pause for consideration, took one.
-It seemed as though everybody had something respectable this time﻿—though Wimsey was not to be depended upon, frequently going the limit upon a pair of jacks in order, as he expressed it, to keep the pot a-boiling. He became peculiarly obstinate now, throwing his chips in with a flushed face, in spite of Melville’s confident air.
-The Colonel got out, and after a short time Biggs followed his example. Melville held on till the pool mounted to something under a hundred pounds, when Wimsey suddenly turned restive and demanded to see him.
-“Four kings,” said Melville.
-“Blast you!” said Lord Peter, laying down four queens. “No holdin’ this feller tonight, is there. Here, take the ruddy cards, Melville, and give somebody else a look in, will you.”
-He shuffled them as he spoke, and handed them over. Melville dealt, satisfied the demands of the other three players, and was in the act of taking three new cards for himself, when Wimsey gave a sudden exclamation, and shot a swift hand across the table.
-“Hullo! Melville,” he said, in a chill tone which bore no resemblance to his ordinary speech, “What exactly does this mean?”
-He lifted Melville’s left arm clear of the table and, with a sharp gesture, shook it. From the sleeve something fluttered to the table and glided away to the floor.
-
-===Chinese===
-
-修正案通过，切牌，上校坐庄。
-同他自己的预言相反，温西一上手就赢了不少，赢的过程里愈发饶舌犯傻，连老练的梅尔维尔都开始犯咕唧：这份没法形容的蠢相，究竟是愚昧的外衣，还是扑克老手的面具。不过他很快放了心。运气转到他那一边，他赢得不费吹灰之力：同比格斯爵士和上校赢得平稳——两位打得谨慎，不肯冒险；同温西赢得凶狠——这位看着莽撞、微醺，拿着一手全无指望的牌也蠢蠢地加注。
-“从没见过你这样的手气，梅尔维尔。”伊姆皮爵士说——那年轻人刚用一手漂亮的同花顺把彩池舀了去。
-“今夜轮我，明夜轮你。”梅尔维尔说着把牌推给该坐庄的比格斯。
-马奇班克斯上校要一张牌。温西空虚地笑着，要求整手牌换新；比格斯要三张；梅尔维尔略一沉吟，拿了一张。
-这回人人手里似乎都像点样——温西除外，这人靠不住：常拿着一对J就顶到上限，用他的话说，好叫锅常沸。此刻他犟得反常，涨红着脸把筹码往里推，全不顾梅尔维尔那一脸的胜券在握。
-上校退了；不多时比格斯也效法。梅尔维尔撑到彩池涨到百镑上下，温西突然翻脸，非要看牌。
-“四个K。”梅尔维尔说。
-“撞你个鬼！”彼得勋爵说着，摊下四个Q。“今晚谁攥得住这家伙。喨，牌拿去，梅尔维尔，也让别人喝口汤。”
-他一面说一面洗了牌，递过去。梅尔维尔发牌，满足了另外三家的需求，正给自己换三张新牌，温西突然一声低呼，一只手闪电般横过桌面。
-“喂！梅尔维尔，”他说，声调冷得不似他平日的谈吐，“这到底是怎么回事？”
-他把梅尔维尔的左臂整个提起，猛地一抖。袖管里一样东西飘落桌上，又滑到地板上。”
-
-===Original===
-
-Colonel Marchbanks picked it up, and in a dreadful silence laid the joker on the table.
-“Good God!” said Sir Impey.
-“You young blackguard!” gasped the Colonel, recovering speech.
-“What the hell do you mean by this?” gasped Melville, with a face like chalk. “How dare you! This is a trick﻿—a plant﻿—” A horrible fury gripped him. “You dare to say that I have been cheating. You liar! You filthy sharper. You put it there. I tell you, gentlemen,” he cried, looking desperately round the table, “he must have put it there.”
-“Come, come,” said Colonel Marchbanks, “no good carryin’ on that way, Melville. Dear me, no good at all. Only makes matters worse. We all saw it, you know. Dear, dear, I don’t know what the Army’s coming to.”
-“Do you mean you believe it?” shrieked Melville. “For God’s sake, Wimsey, is this a joke or what? Biggs﻿—you’ve got a head on your shoulders﻿—are you going to believe this half-drunk fool and this doddering old idiot who ought to be in his grave?”
-“That language won’t do you any good, Melville,” said Sir Impey. “I’m afraid we all saw it clearly enough.”
-“I’ve been suspectin’ this some time, y’ know,” said Wimsey. “That’s why I asked you two to stay tonight. We don’t want to make a public row, but﻿—”
-“Gentlemen,” said Melville more soberly, “I swear to you that I am absolutely innocent of this ghastly thing. Can’t you believe me?”
-“I can believe the evidence of my own eyes, sir,” said the colonel, with some heat.
-“For the good of the club,” said Wimsey, “this couldn’t go on, but﻿—also for the good of the club﻿—I think we should all prefer the matter to be quietly arranged. In the face of what Sir Impey and the Colonel can witness, Melville, I’m afraid your protestations are not likely to be credited.”
-Melville looked from the soldier’s face to that of the great criminal lawyer.
-“I don’t know what your game is,” he said sullenly to Wimsey, “but I can see you’ve laid a trap and pulled it off all right.”
-“I think, gentlemen,” said Wimsey, “that, if I might have a word in private with Melville in his own room, I could get the thing settled satisfactorily, without undue fuss.”
-“He’ll have to resign his commission,” growled the Colonel.
-“I’ll put it to him in that light,” said Peter. “May we go to your room for a minute, Melville?”
-With a lowering brow, the young soldier led the way. Once alone with Wimsey, he turned furiously on him.
-
-===Chinese===
-
-马奇班克斯上校拾起来，在一片死寂里，把那张百搭的丑角牌摆上桌面。
-“天哪！”伊姆皮爵士说。
-“你这小流氓！”上校缓过气来，骂道。
-“你这是什么意思？”梅尔维尔喘着，脸白如灰。“你敢！这是圈套——是栽赃——”一阵骇人的狂怒攝住了他。“你敢说我作弊。你这骗子！你这下流的老千。是你放的。我告诉你们，诸位，”他狂乱地环视牌桌，“准是他放进去的。”
-“得了，得了，”马奇班克斯上校说，“这么闹没用，梅尔维尔。老天，一点用没有。只会越闹越糟。我们都看见了，你知道。哎呀呀，如今的军队不知成了什么样子。”
-“你当真信了？”梅尔维尔尖声喊。“看在上帝份上，温西，这是个玩笑还是什么？比格斯——你脑袋是长在肩膀上的——你也要信这个半醉的蠢货，和那个早该进坟墓的老糊涂？”
-“这话对你没好处，梅尔维尔。”伊姆皮爵士说。“恐怕我们都看得清清楚楚。”
-“我起疑有些日子了，晓得吧。”温西说。“所以才请二位今晚留下。咱们不想闹得满城风雨，可是——”
-“诸位先生，”梅尔维尔清醒了些，“我向你们起誓，这桩可怕的事我绝对无辜。就不能信我吗？”
-“我只信我这双眼睛的证据，先生。”上校动气道。
-“为俱乐部着想，这种事不能再犯；可是——同样为俱乐部着想——我想诸位都情愿私下了结。铁证摆在伊姆皮爵士同上校二位眼前，梅尔维尔，你的喊冤恐怕没人肯信了。”
-梅尔维尔的目光从军人的脸移到那位大刑法律师的脸上。
-“不知道你葫芦里卖的什么药，”他阴沉地对温西说，“可我看得出来，你设了套，也稳稳收了口。”
-“我看，诸位，”温西说，“若容我同梅尔维尔到他房里单独说几句，这事准能体体面面了结，不必多生枝节。”
-“他得辞军职。”上校咕哝。
-“我就朝这个方向劝他。”彼得说。“借你房间用一分钟，可以吗，梅尔维尔？”
-那年轻的军人沉着脸引路。同温西单独一处，他劈头就发作。”
-
-===Original===
-
-“What do you want? What do you mean by making this monstrous charge? I’ll take action for libel!”
-“Do,” said Wimsey coolly, “if you think anybody is likely to believe your story.”
-He lit a cigarette, and smiled lazily at the angry young man.
-“Well, what’s the meaning of it, anyway?”
-“The meaning,” said Wimsey, “is simply that you, an officer and a member of this club, have been caught red-handed cheating at cards while playing for money, the witnesses being Sir Impey Biggs, Colonel Marchbanks, and myself. Now, I suggest to you, Captain Melville, that your best plan is to let me take charge of Mrs. Ruyslaender’s diamond necklace and portrait, and then just to trickle away quiet-like from these halls of dazzlin’ light﻿—without any questions asked.”
-Melville leapt to his feet.
-“My God!” he cried. “I can see it now. It’s blackmail.”
-“You may certainly call it blackmail, and theft too,” said Lord Peter, with a shrug. “But why use ugly names? I hold five aces, you see. Better chuck in your hand.”
-“Suppose I say I never heard of the diamonds?”
-“It’s a bit late now, isn’t it?” said Wimsey affably. “But, in that case, I’m beastly sorry and all that, of course, but we shall have to make tonight’s business public.”
-“Damn you!” muttered Melville, “you sneering devil.”
-He showed all his white teeth, half springing, with crouched shoulders. Wimsey waited quietly, his hands in his pockets.
-The rush did not come. With a furious gesture, Melville pulled out his keys and unlocked his dressing-case.
-“Take them,” he growled, flinging a small parcel on the table; “you’ve got me. Take ’em and go to hell.”
-“Eventually﻿—why not now?” murmured his lordship. “Thanks frightfully. Man of peace myself, you know﻿—hate unpleasantness and all that.” He scrutinised his booty carefully, running the stones expertly between his fingers. Over the portrait he pursed up his lips. “Yes,” he murmured, “that *would* have made a row.” He replaced the wrapping and slipped the parcel into his pocket.
-“Well, good night, Melville﻿—and thanks for a pleasant game.”
+“你看见点什么——一间屋子，或者一具尸体，随你怎么弄乱的——不对头的症状一大堆，你只消挑出能讲故事的那几样？”
+“这就沾边了。”哈特曼医生说。“有的症状本身就够判——比如坏血病的牙龈；有的要合起来看——”
+他话没说完。两人霍然起立：楼上一声尖叫，跟着一记沉重的闷响。一个男人凄惨地喊；脚步狂乱地奔来奔去；随即，正当医生同客人惊得僵立，那人自己冲下来了——急得跌跌撞撞滚下楼梯，擂响哈特曼的门。
+“救命！救命！让我进去！我妻子！他杀了她！”
 ---
-“I say, Biggs,” said Wimsey, when he had returned to the cardroom. “You’ve had a lot of experience. What tactics d’you think one’s justified in usin’ with a blackmailer?”
-“Ah!” said the K.C. “There you’ve put your finger on Society’s sore place, where the Law is helpless. Speaking as a man, I’d say nothing could be too bad for the brute.
-
-===Chinese===
-
-“你要什么？你兴师动众扣这顶帽子，是什么意思？我要告你诽谤！”
-“告好了，”温西冷冷地说，“若是你以为有谁会信你那套说法。”
-他点上一支烟，懒懒地冲着怒气冲冲的年轻人一笑。
-“那么，到底什么意思？”
-“意思是，”温西说，“你，一位军官、本俱乐部会员，赌钱时作弊，被当场拿获，证人是伊姆皮·比格斯爵士、马奇班克斯上校，以及鄙人。现在，梅尔维尔上尉，我向你提个建议：你最好的出路，是把罗伊斯兰德夫人的钻石项链和肖像交我保管，然后悄悄地、悄悄地溜出这座辉煌的殿堂——无人再问一句。”
-梅尔维尔一跃而起。
-“天哪！”他喊，“我明白了。这是讹诈。”
-“你尽管管它叫讹诈，外加偷窃。”彼得勋爵一耸肩。“何必用难听的名字？我手里五张A，你瞧。还是缴牌的好。”
-“假如我说，钻石的事我压根没听说过呢？”
-“现在说，晚了一点，是不是？”温西和气地说。“不过真那样的话，自然，我万分抱歉，如此等等——今晚这桩事就只好公开了。”
-“该死的！”梅尔维尔咬牙，“你这阴阳怪气的魔鬼。”
-他品出一口白牙，耸肩半蹲，眼看要扑。温西静静等着，双手插兜。
-那一扑终究没来。梅尔维尔狂怒地掏出钥匙，开了手提箱。
-“拿去。”他吼道，把一只小包裹攼在桌上。“你逮着我了。拿了滚蛋吧。”
-“早晚的事——何必等到将来？”这位勋爵喃喃道。“感激不尽。本人是个爱好和平的人，晓得吧——最恨不愉快，如此等等。”他细细验看战利品，指尖行家似的捻过颗颗钻石。看到那幅肖像，他哋了哋嘴。“是，”他喃喃，“这要兜出来，准是一场大风波。”他重新包好，把包裹塞进口袋。
-“那么，晚安，梅尔维尔——谢你一场好局。”
+他们抢步开门放他进来。一个高大的金发汉子，只穿衬衫和袜子。头发根根倒竖，脸上凝固着茫然的痛苦。
+“她死了——死了。他是她的情人。”他呻吟。“去看看——把她抬走——医生！我没了妻子了！我的玛达莱娜——”他顿住，狂乱地四顾片刻，随即嘶声道：“有人进来过——不知怎么——捅了她——杀了她。我要他吃官司，医生。快来——她正在给我炖礼拜天的鸡——啊——啊！”
+他发出一声长长的癔性尖叫，末了化作打嗝似的笑。医生一把攥住他胳膊，摇他。“撑住，布罗瑟顿先生。”他厉声说。“兴许只是受了伤。让开！”
+“只是受伤？”那人说，一屁股坐进最近的椅子。“不——不——她死了——小玛达莱娜——哦，我的上帝！”
+哈特曼医生已从诊室抓起一卷绷带和几件器械，奔上楼去，彼得勋爵紧随。邦特留下片刻，用凉水对付癔症。随后他踱到餐室窗前，朝街上喊。
+“喂，出什么事了？”街上一条嗓门喊。
+“劳驾进来一下，警官？”邦特先生说。“出了人命。”
 ---
-“我说，比格斯，”温西回到牌室，“你阅历深。依你看，对付讹诈犯，用什么手段才算正当？”
-“啊！”这位王室法律顾问说。“这一下你按在了社会的疮疤上——法律鞭长莫及之处。作为一个人，我说：对这种畜生，多坏都不为过。”
+布罗瑟顿同邦特随警察上楼时，哈特曼医生同彼得勋爵正在小厨房里。医生跪在女尸旁边。见人进来，他抬头摇了摇头。
+“当场毙命。”他说。“正穿心脏。可怜的姑娘。”
 
 ===Original===
 
-It’s a crime crueller and infinitely worse in its results than murder. As a lawyer, I can only say that I have consistently refused to defend a blackmailer or to prosecute any poor devil who does away with his tormentor.”
-“H’m,” replied Wimsey. “What do you say, Colonel?”
-“A man like that’s a filthy pest,” said the little warrior stoutly. “Shootin’s too good for him. I knew a man﻿—close personal friend, in fact﻿—hounded to death﻿—blew his brains out﻿—one of the best. Don’t like to talk about it.”
-“I want to show you something,” said Wimsey.
-He picked up the pack which still lay scattered on the table, and shuffled it together.
-“Catch hold of these, Colonel, and lay ’em out face downwards. That’s right. First of all you cut ’em at the twentieth card﻿—you’ll see the seven of diamonds at the bottom. Correct? Now I’ll call ’em. Ten of hearts, ace of spades, three of clubs, five of clubs, king of diamonds, nine, jack, two of hearts. Right? I could pick ’em all out, you see, except the ace of hearts, and that’s here.”
-He leaned forward and produced it dexterously from Sir Impey’s breast-pocket.
-“I learnt it from a man who shared my dugout near Ypres,” he said. “You needn’t mention tonight’s business, you two. There are crimes which the Law cannot reach.”
+She cannot have suffered at all. Oh, constable, it is very fortunate you are here. Murder appears to have been done﻿—though I’m afraid the man has escaped. Probably Mr. Brotherton can give us some help. He was in the flat at the time.”
+The man had sunk down on a chair, and was gazing at the body with a face from which all meaning seemed to have been struck out. The policeman produced a notebook.
+“Now, sir,” he said, “don’t let’s waste any time. Sooner we can get to work the more likely we are to catch our man. Now, you was ’ere at the time, was you?”
+Brotherton stared a moment, then, making a violent effort, he answered steadily:
+“I was in the sitting-room, smoking and reading the paper. My﻿—*she*﻿—was getting the dinner ready in here. I heard her give a scream, and I rushed in and found her lying on the floor. She didn’t have time to say anything. When I found she was dead, I rushed to the window, and saw the fellow scrambling away over the glass roof there. I yelled at him, but he disappeared. Then I ran down﻿—”
+“ ’Arf a mo’,” said the policeman. “Now, see ’ere, sir, didn’t you think to go after ’im at once?”
+“My first thought was for her,” said the man. “I thought maybe she wasn’t dead. I tried to bring her round﻿—” His speech ended in a groan.
+“You say he came in through the window,” said the policeman.
+“I beg your pardon, officer,” interrupted Lord Peter, who had been apparently making a mental inventory of the contents of the kitchen. “Mr. Brotherton suggested that the man went *out* through the window. It’s better to be accurate.”
+“It’s the same thing,” said the doctor. “It’s the only way he could have come in. These flats are all alike. The staircase door leads into the sitting-room, and Mr. Brotherton was there, so the man couldn’t have come that way.”
+“And,” said Peter, “he didn’t get in through the bedroom window, or we should have seen him. We were in the room below. Unless, indeed, he let himself down from the roof. Was the door between the bedroom and the sitting-room open?” he asked suddenly, turning to Brotherton.
+The man hesitated a moment. “Yes,” he said finally. “Yes, I’m sure it was.”
+“Could you have seen the man if he had come through the bedroom window?”
+“I couldn’t have helped seeing him.”
+“Come, come, sir,” said the policeman, with some irritation, “better let *me* ask the questions.
 
 ===Chinese===
 
-这门罪，论后果，比杀人还残忍、还恶劣得多。作为一个律师，我只能说：讹诈犯的案子我一贯拒绝辩护；哪个可怜鬼结果了逼他的人，我也一概拒绝起诉。”
-“唔。”温西应道。“上校高见？”
-“那种人是肮脏的祸害。”小个子军人斩钉截铁。“枪毙都便宜了他。我认得一个人——实话说，是私交极好的朋友——被这种人逼死了——一枪打碎了自己的头——顶好的人。不愿多提。”
-“给你们看样东西。”温西说。
-他拾起桌上还摊着的那副牌，归拢洗过。
-“接住，上校，牌面朝下摆开。对。先在第二十张切一刀——你会看见底下是方块七。对吧？现在我报名字：红心十、黑桃A、梅花三、梅花五、方块K、九、J、红心二。对吧？瞧见没有，张张我都挑得出——除了红心A，它在这儿。”
-他俯身上前，麻利地从伊姆皮爵士胸袋里把它抽了出来。
-“这是伊普尔附近同我合住一个掩体的那人教的。”他说。“今晚的事，二位不必再提。世上有法律够不着的罪。”
+她一点罪也没受。哦，警官，您来得正好。这是谋杀——不过凶手怕是跑了。布罗瑟顿先生多半能帮上忙。案发时他在屋里。”
+那汉子瘫坐在椅上，瞪着尸体，脸上的一切表情仿佛都被击了出去。警察掣出小本。
+“那么，先生，”他说，“咱们别浪费时间。动手越快，越有指望逮着人。案发时您在屋里，是吧？”
+布罗瑟顿怔了一怔，随即狠一使劲，稳稳答道：
+“我在客厅，抽烟看报。我——她——在这儿备饭。我听见她尖叫，冲进来，见她躺在地上。她连话都没来得及说。我一见人没了气，就扑到窗口，看见那家伙正从那边玻璃顶棚上爬走。我朝他吼，他人没了。我就跑下楼——”
+“且慢。”警察说。“我说先生，您当时就没想着立刻追？”
+“我头一个念头是她。”那人说。“我想兴许还没死。我试着救她——”话音在呻吟里断了。
+“您说他是从窗户进来的。”警察说。
+“对不起，警官，”彼得勋爵插话——他方才显然在心里盘点厨房的家当。“布罗瑟顿先生的意思是，那人从窗户出去。精确些好。”
+“一回事。”医生说。“他只能从那儿进来。这些公寓格局全一样。楼梯门通客厅，布罗瑟顿先生在那儿，那人便不可能走那条路。”
+“还有，”彼得说，“他也不曾从卧室窗进来，不然我们早看见他了。我们就在楼下的屋里。除非他是从房顶缒下来的。卧室同客厅之间那扇门，开着吗？”他突然转向布罗瑟顿。
+那汉子迟疑片刻。“开着。”他终于说。“是，我记准了是开着。”
+“他若从卧室窗进来，您会看见吗？”
+“不可能看不见。”
+“得啦得啦，先生，”警察不耐烦了，“问话最好还是让我来。”
+
+===Original===
+
+Stands to reason the fellow wouldn’t get in through the bedroom window in full view of the street.”
+“How clever of you to think of that,” said Wimsey. “Of course not. Never occurred to me. Then it must have been this window, as you say.”
+“And, what’s more, here’s his marks on the windowsill,” said the constable triumphantly, pointing to some blurred traces among the London soot. “That’s right. Down he goes by that drainpipe, over the glass roof down there﻿—what’s that the roof of?”
+“My laboratory,” said the doctor. “Heavens! to think that while we were there at dinner this murdering villain﻿—”
+“Quite so, sir,” agreed the constable. “Well, he’d get away over the wall into the court be’ind. ’E’ll ’ave been seen there, no fear; you needn’t anticipate much trouble in layin’ ’ands on ’im, sir. I’ll go round there in ’arf a tick. Now then, sir”﻿—turning to Brotherton﻿—“ ’ave you any idea wot this party might have looked like?”
+Brotherton lifted a wild face, and the doctor interposed.
+“I think you ought to know, constable,” he said, “that there was﻿—well, not a murderous attack, but what might have been one, made on this woman before﻿—about eight weeks ago﻿—by a man named Marinetti﻿—an Italian waiter﻿—with a knife.”
+“Ah!” The policeman licked his pencil eagerly. “Do you know this party as ’as been mentioned?” he enquired of Brotherton.
+“That’s the man,” said Brotherton, with concentrated fury. “Coming here after my wife﻿—God curse him! I wish to God I had him dead here beside her!”
+“Quite so,” said the policeman. “Now, sir”﻿—to the doctor﻿—“ ’ave you got the weapon wot the crime was committed with?”
+“No,” said Hartman, “there was no weapon in the body when I arrived.”
+“Did *you* take it out?” pursued the constable, to Brotherton.
+“No,” said Brotherton, “he took it with him.”
+“Took it with ’im,” the constable entered the fact in his notes. “Phew! Wonderful ’ot it is in ’ere, ain’t it, sir?” he added, mopping his brow.
+“It’s the gas-oven, I think,” said Peter mildly. “Uncommon hot thing, a gas-oven, in the middle of July. D’you mind if I turn it out? There’s the chicken inside, but I don’t suppose you want﻿—”
+Brotherton groaned, and the constable said: “Quite right, sir. A man wouldn’t ’ardly fancy ’is dinner after a thing like this. Thank you, sir. Well now, doctor, wot kind of weapon do you take this to ’ave been?”
+
+===Chinese===
+
+想想也知道，那家伙断不会当着满街的眼从卧室窗进来。”
+“亏您想得到。”温西说。“当然。我竟没想到。那必是这扇窗，如您所说。”
+“不但如此，窗台上还有他的印子。”巡警得意地说，指着伦敦煤烟里几道模糊的痕迹。“没错。顺着那根落水管下去，翻过那边的玻璃顶棚——那是什么的顶？”
+“我的实验室。”医生说。“老天！想想咱们在楼下吃饭那阵，这个杀人的恶棍——”
+“正是，先生。”巡警附和。“喨，他翻过墙就进了后头的院子。在那儿一定叫人瞧见了，错不了；您放心，逮他费不了大事，先生。我这就绕过去。半分钟。那么，先生”——转向布罗瑟顿——“这位长什么模样，您有数吗？”
+布罗瑟顿抬起一张狂乱的脸；医生插了话。
+“警官，有件事您该知道，”他说，“这位太太从前——呃，不能算行凶，可也算一回险些成真的行凶——大约八个星期前——对方叫马里内蒂——一个意大利侍者——动过刀。”
+“啊！”警察急急舔了舔铅笔。“提到的这位，您认得？”他问布罗瑟顿。
+“就是他。”布罗瑟顿说，怒得字字咬紧。“缠着我妻子不放——上帝咒他！我恨不得他这会儿死在她旁边！”
+“正是。”警察说。“那么，先生”——转向医生——“作案的家伙，您收着了吗？”
+“没有，”哈特曼说，“我到的时候，身上没有凶器。”
+“是您拔了吧？”巡警追问布罗瑟顿。
+“不是，”布罗瑟顿说，“他带走了。”
+“带走了。”巡警记下这一条。“嚯！这屋里真够热的，是不是，先生？”他抹着脑门添一句。
+“是煤气炉，我看。”彼得温温地说。“七月中，煤气炉是个了不得的热东西。关掉行吗？里头有只鸡，不过想必您不要——”
+布罗瑟顿呻吟了一声，巡警说：“对，先生。出了这种事，人多半吃不下饭。多谢，先生。好，医生，依您看，那是什么家伙事儿？”
+
+===Original===
+
+“It was a long, narrow weapon﻿—something like an Italian stiletto, I imagine,” said the doctor, “about six inches long. It was thrust in with great force under the fifth rib, and I should say it had pierced the heart centrally. As you see, there has been practically no bleeding. Such a wound would cause instant death. Was she lying just as she is now when you first saw her, Mr. Brotherton?”
+“On her back, just as she is,” replied the husband.
+“Well, that seems clear enough,” said the policeman. “This ’ere Marinetti, or wotever ’is name is, ’as a grudge against the poor young lady﻿—”
+“I believe he was an admirer,” put in the doctor.
+“Quite so,” agreed the constable. “Of course, these foreigners are like that﻿—even the decentest of ’em. Stabbin’ and suchlike seems to come nateral to them, as you might say. Well, this ’ere Marinetti climbs in ’ere, sees the poor young lady standin’ ’ere by the table all alone, gettin’ the dinner ready; ’e comes in be’ind, catches ’er round the waist, stabs ’er﻿—easy job, you see; no corsets nor nothink﻿—she shrieks out, ’e pulls ’is stiletty out of ’er an’ makes tracks. Well, now we’ve got to find ’im and by your leave, sir, I’ll be gettin’ along. We’ll ’ave ’im by the ’eels before long, sir, don’t you worry. I’ll ’ave to put a man in charge ’ere, sir, to keep folks out, but that needn’t worry you. Good mornin’, gentlemen.”
+“May we move the poor girl now?” asked the doctor.
+“Certainly. Like me to ’elp you, sir?”
+“No. Don’t lose any time. We can manage.” Dr. Hartman turned to Peter as the constable clattered downstairs. “Will you help me, Lord Peter?”
+“Bunter’s better at that sort of thing,” said Wimsey, with a hard mouth.
+The doctor looked at him in some surprise, but said nothing, and he and Bunter carried the still form away. Brotherton did not follow them. He sat in a grief-stricken heap, with his head buried in his hands. Lord Peter walked about the little kitchen, turning over the various knives and kitchen utensils, peering into the sink bucket, and apparently taking an inventory of the bread, butter, condiments, vegetables, and so forth which lay about in preparation for the Sunday meal. There were potatoes in the sink, half peeled, a pathetic witness to the quiet domestic life which had been so horribly interrupted. The colander was filled with green peas.
+
+===Chinese===
+
+“细长的一样家伙——我想近乎意大利短剑，”医生说，“约六英寸长。自第五肋下猛力刺入，我看正穿心脏中央。您也见到，几乎没出血。这样的伤当场致命。您头一眼见她时，她就是这样仰卧着的吗，布罗瑟顿先生？”
+“仰面，就这姿势。”丈夫答。
+“喨，这就够清楚了。”警察说。“这位马里内蒂，管他姓什么，同这位可怜的小太太有仇——”
+“我看是求爱不遂。”医生插话。
+“正是。”巡警附和。“外国人嘛，都这样——顶体面的也免不了。动刀子这一路，在他们算得与生俱来。于是这位马里内蒂翻窗进来，见可怜的小太太一个人立在桌边备饭；他背后掩上来，搂住她的腰，一刀进去——容易，您瞧；连胸衣都没一层——她尖叫，他拔出他的小短剑，撒腿开溜。喨，如今只消找到他。少陪，先生，我这便去。不久就能揪住他的脚后跟，先生，您甭急。这儿得留个人把门，先生，不叫闲人进，您也别操心。日安，诸位。”
+“可怜的姑娘这就能挪了吗？”医生问。
+“当然。要我搭把手？”
+“不必。一分钟也别耽搁。我们弄得来。”巡警咚咚下楼，哈特曼医生转向彼得。“帮我搭把手，彼得勋爵？”
+“这一路活儿，邦特在行。”温西说，嘴角一硬。
+医生诧异地看他一眼，没言语，同邦特把那具纹丝不动的身子抬走了。布罗瑟顿没有跟去。他抱头坐着，瘫作一堆悲伤。彼得勋爵在小厨房里踱来踱去，翻检各色刀子厨具，探头看水槽里的桶，又像盘点似的查看摊在各处、预备礼拜天正餐的面包、黄油、作料、蔬菜。水槽里的土豆削了一半，是那被骇人打断的安静家庭生活的可怜见证。滤锅里盛着青豌豆。”
+
+===Original===
+
+Lord Peter turned these things over with an inquisitive finger, gazed into the smooth surface of a bowl of dripping as though it were a divining-crystal, ran his hands several times right through a bowl of flour﻿—then drew his pipe from his pocket and filled it slowly.
+The doctor returned, and put his hand on Brotherton’s shoulder.
+“Come,” he said gently, “we have laid her in the other bedroom. She looks very peaceful. You must remember that, except for that moment of terror when she saw the knife, she suffered nothing. It is terrible for you, but you must try not to give way. The police﻿—”
+“The police can’t bring her back to life,” said the man savagely. “She’s dead. Leave me alone, curse you! Leave me alone, I say!”
+He stood up, with a violent gesture.
+“You must not sit here,” said Hartman firmly. “I will give you something to take, and you must try to keep calm. Then we will leave you, but if you don’t control yourself﻿—”
+After some further persuasion, Brotherton allowed himself to be led away.
+“Bunter,” said Lord Peter, as the kitchen door closed behind them, “do you know why I am doubtful about the success of those rat experiments?”
+“Meaning Dr. Hartman’s, my lord?”
+“Yes. Dr. Hartman has a theory. In any investigation, my Bunter, it is most damnably dangerous to have a theory.”
+“I have heard you say so, my lord.”
+“Confound you﻿—you know it as well as I do! What is wrong with the doctor’s theories, Bunter?”
+“You wish me to reply, my lord, that he only sees the facts which fit in with the theory.”
+“Thought-reader!” exclaimed Lord Peter bitterly.
+“And that he supplies them to the police, my lord.”
+“Hush!” said Peter, as the doctor returned.
+---
+“I have got him to lie down,” said Dr. Hartman, “and I think the best thing we can do is to leave him to himself.”
+“D’you know,” said Wimsey, “I don’t cotton to that idea, somehow.”
+“Why? Do you think he’s likely to destroy himself?”
+“That’s as good a reason to give as any other, I suppose,” said Wimsey, “when you haven’t got any reason which can be put into words. But my advice is, don’t leave him for a moment.”
+“But why? Frequently, with a deep grief like this, the presence of other people is merely an irritant. He begged me to leave him.”
+“Then for God’s sake go back to him,” said Peter.
+“Really, Lord Peter,” said the doctor, “I think I ought to know what is best for my patient.”
+
+===Chinese===
+
+彼得勋爵用一根好奇的指头翻检这些东西，端详一碗油脂平滑的表面，仿佛那是占卜的水晶，又把一只手在面粉碗里插了几回——然后掣出烟斗，慢慢装上。
+医生回来了，手搭在布罗瑟顿肩上。
+“来，”他温和地说，“我们把她安放在另一间卧室了。她看上去很安详。您要记住，除了见到刀子的那一瞬恐惧，她什么罪也没受。您自然痛不欲生，可千万撑住。警察——”
+“警察还能叫她活过来？”那人凶狠地说。“她死了。别缠我，该死的！别缠我，听见没有！”
+他暴然起身。
+“您不能在这儿干坐。”哈特曼坚决地说。“我给您点药吃，务必镇定。然后我们走开；您若管不住自己——”
+又劝了一阵，布罗瑟顿才由人搜走。
+“邦特，”厨房门在身后合上，彼得勋爵说，“你可知道，我为什么对那些老鼠实验不看好？”
+“是说哈特曼医生的，大人？”
+“是。哈特曼医生有一套理论。我的邦特，办案这行里，最最要命的就是先有理论。”
+“大人这话小的听过。”
+“该死——你同我一样清楚！医生的理论错在哪儿，邦特？”
+“大人是要小的回答：他只看得见合乎理论的事实。”
+“肚里的蛔虫！”彼得勋爵苦笑。
+“而且把这些事实喂给了警察，大人。”
+“嘘！”彼得说，医生回来了。
+---
+“我安顿他躺下了，”哈特曼医生说，“我看咱们最好由他一个人待着。”
+“跟你说，”温西说，“这主意我不知怎么的不喜欢。”
+“为什么？怕他自戕？”
+“没有说得出口的理由时，这理由同别的理由一样好使。”温西说。“不过我的忠告是：一刻也别离开他。”
+“可为什么？深创巨痛之下，旁人在场往往只是火上浇油。他求我走开。”
+“那看在上帝份上，快回他身边去。”彼得说。
+“说真的，彼得勋爵，”医生说，“我想我还分得清什么对病人最好。”
+
+===Original===
+
+“Doctor,” said Wimsey, “this is not a question of your patient. A crime has been committed.”
+“But there is no mystery.”
+“There are twenty mysteries. For one thing, when was the window-cleaner here last?”
+“The window-cleaner?”
+“Who shall fathom the ebony-black enigma of the window-cleaner?” pursued Peter lightly, putting a match to his pipe. “You are quietly in your bath, in a state of more or less innocent nature, when an intrusive head appears at the window, like the ghost of Hamilton Tighe, and a gruff voice, suspended between earth and heaven, says ‘Good morning, sir.’ Where do window-cleaners go between visits? Do they hibernate, like busy bees? Do they﻿—?”
+“Really, Lord Peter,” said the doctor, “don’t you think you’re going a bit beyond the limit?”
+“Sorry you feel like that,” said Peter, “but I really want to know about the window-cleaner. Look how clear these panes are.”
+“He came yesterday, if you want to know,” said Dr. Hartman, rather stiffly.
+“You are sure?”
+“He did mine at the same time.”
+“I thought as much,” said Lord Peter. “In the words of the song:
+
+> “ ‘I thought as much,
+
+It was a little﻿—window-cleaner.’
+
+===Chinese===
+
+“医生，”温西说，“这不再是您病人的问题。这是刑案。”
+“可这案子没有疑团。”
+“疑团有二十个。头一件：擦窗工上次来是什么时候？”
+“擦窗工？”
+“谁能参透擦窗工那乌木般的黑谜？”彼得轻轻巧巧划火点烟。“您正安安稳稳泡在浴缸里，半呈天真状态，窗口忽然冒出一颗不速的头颅，像汉密尔顿·泰的鬼魂，一条粗嗓门悬在天壤之间，道声‘早上好，先生’。擦窗工两次来访之间去了哪里？他们也冬眠吗，像忙碌的蜜蜂？他们——？”
+“说真的，彼得勋爵，”医生说，“您不觉得有点过火了吗？”
+“您这么看我抱歉，”彼得说，“可我真的想知道擦窗工。瞧这些玻璃多亮。”
+“您既然要问，他昨天来的。”哈特曼医生没好气地说。
+“确定？”
+“我的窗他是一块儿擦的。”
+“我就料到。”彼得勋爵说。套句歌里唱的：
+
+> “‘我早就料到，
+> 那是个小——擦窗工。’”
+
+===Original===
+
+“In that case,” he added, “it is absolutely imperative that Brotherton should not be left alone for a moment. Bunter! Confound it all, where’s that fellow got to?”
+The door into the bedroom opened.
+“My lord?” Mr. Bunter unobtrusively appeared, as he had unobtrusively stolen out to keep an unobtrusive eye upon the patient.
+“Good,” said Wimsey. “Stay where you are.” His lackadaisical manner had gone, and he looked at the doctor as four years previously he might have looked at a refractory subaltern.
+“Dr. Hartman,” he said, “something is wrong. Cast your mind back. We were talking about symptoms. Then came the scream. Then came the sound of feet running. *Which direction did they run in?*”
+“I’m sure I don’t know.”
+“Don’t you? Symptomatic, though, doctor. They have been troubling me all the time, subconsciously. Now I know why. They ran *from the kitchen*.”
+“Well?”
+“Well! And now the window-cleaner﻿—”
+“What about him?”
+“Could you swear that it wasn’t the window-cleaner who made those marks on the sill?”
+“And the man Brotherton saw﻿—?”
+“Have we examined your laboratory roof for his footsteps?”
+“But the weapon? Wimsey, this is madness! Someone took the weapon.”
+“I know. But did you think the edge of the wound was clean enough to have been made by a smooth stiletto? It looked ragged to me.”
+“Wimsey, what are you driving at?”
+“There’s a clue here in the flat﻿—and I’m damned if I can remember it. I’ve seen it﻿—I know I’ve seen it. It’ll come to me presently. Meanwhile, don’t let Brotherton﻿—”
+“What?”
+“Do whatever it is he’s going to do.”
+“But what is it?”
+“If I could tell you that I could show you the clue. Why couldn’t he make up his mind whether the bedroom door was open or shut? Very good story, but not quite thought out. Anyhow﻿—I say, doctor, make some excuse, and strip him, and bring me his clothes. And send Bunter to me.”
+The doctor stared at him, puzzled. Then he made a gesture of acquiescence and passed into the bedroom. Lord Peter followed him, casting a ruminating glance at Brotherton as he went. Once in the sitting-room, Lord Peter sat down on a red velvet armchair, fixed his eyes on a gilt-framed oleograph, and became wrapped in contemplation.
+Presently Bunter came in, with his arms full of clothing. Wimsey took it, and began to search it, methodically enough, but listlessly. Suddenly he dropped the garments, and turned to the manservant.
+
+===Chinese===
+
+“既然如此，”他补一句，“布罗瑟顿就一分钟也不许独处，此乃头等要务。邦特！见鬼，那家伙哪儿去了？”
+通卧室的门开了。
+“大人？”邦特先生不显山不露水地出现——他方才同样不显山不露水地溜出去，不显山不露水地照看病人去了。
+“好。”温西说。“守着别动。”他那副懒散劲儿没了，看医生的眼神，同四年前看一个抗命的少尉没有两样。
+“哈特曼医生，”他说，“事情不对。回想一下。咱们正谈症状。然后是尖叫。然后是奔跑的脚步。脚步朝哪个方向跑的？”
+“我实在没留意。”
+“没留意？可说明问题啊，医生。它们一直在我下意识里作祟。如今我知道为什么了。脚步是从厨房跑出去的。”
+“那又怎样？”
+“怎样！再加上擦窗工——”
+“他怎么了？”
+“窗台上的印子，您能起誓不是擦窗工留的吗？”
+“那布罗瑟顿看见的人——？”
+“您实验室的顶棚，咱们查过他的脚印吗？”
+“可凶器呢？温西，这是疯话！有人带走了凶器。”
+“我知道。可您不觉得，伤口的边缘未免太齐整，不像一支光滑的短剑？我看是毛的。”
+“温西，你到底想说什么？”
+“这公寓里有一样提示——见鬼，我偏偏想不起来。我见过它——我知道我见过。过一会儿自会浮现。眼下，别让布罗瑟顿——”
+“别让什么？”
+“他要干什么，就让他干。”
+“他要干什么？”
+“我说得出这个，就把提示拿给您看了。卧室那扇门开没开，他为什么拿不定主意？故事编得不坏，只是没想周全。总之——我说医生，寻个由头，把他衣裳剥下来，给我送来。再叫邦特来。”
+医生愕然瞪他，随即做个依从的手势，进了卧室。彼得勋爵跟进去，路过布罗瑟顿时沉吟地扫了一眼。一到客厅，彼得勋爵在一张红丝绒扶手椅上坐下，双眼盯住一幅金框石印画，陷入沉思。
+不多时邦特进来了，怀里抱着一摞衣裳。温西接过来搜检，有条不紊，却意兴阑珊。忽然他把衣裳一掠，转向男仆。
+
+===Original===
+
+“No,” he said, “this is a precaution, Bunter mine, but I’m on the wrong tack. It wasn’t here I saw﻿—whatever I did see. It was in the kitchen. Now, what was it?”
+“I could not say, my lord, but I entertain a conviction that I was also, in a manner of speaking, conscious﻿—not consciously conscious, my lord, if you understand me, but still conscious of an incongruity.”
+“Hurray!” said Wimsey suddenly. “Cheer-oh! for the subconscious what’s-his-name! Now let’s remember the kitchen. I cleared out of it because I was gettin’ obfuscated. Now then. Begin at the door. Fryin’-pans and saucepans on the wall. Gas-stove﻿—oven goin’﻿—chicken inside. Rack of wooden spoons on the wall, gas-lighter, pan-lifter. Stop me when I’m gettin’ hot. Mantelpiece. Spice-boxes and stuff. Anything wrong with them? no. Dresser. Plates. Knives and forks﻿—all clean; flour dredger﻿—milk-jug﻿—sieve on the wall﻿—nutmeg-grater. Three-tier steamer. Looked inside﻿—no grisly secrets in the steamer.”
+“Did you look in all the dresser drawers, my lord?”
+“No. That could be done. But the point is, I *did* notice somethin’. What did I notice? That’s the point. Never mind. On with the dance﻿—let joy be unconfined! Knife-board. Knife-powder. Kitchen table. Did you speak?”
+“No,” said Bunter, who had moved from his attitude of wooden deference.
+“Table stirs a chord. Very good. On table. Choppin’-board. Remains of ham and herb stuffin’. Packet of suet. Another sieve. Several plates. Butter in a glass dish. Bowl of drippin’﻿—”
+“Ah!”
+“Drippin’﻿—! Yes, there was﻿—”
+“Something unsatisfactory, my lord﻿—”
+“About the drippin’! Oh, my head! What’s that they say in *Dear Brutus*, Bunter? ‘Hold on to the workbox.’ That’s right. Hold on to the drippin’. Beastly slimy stuff to hold on to﻿—Wait!”
+There was a pause.
+“When I was a kid,” said Wimsey, “I used to love to go down into the kitchen and talk to old cookie. Good old soul she was, too. I can see her now, gettin’ chicken ready, with me danglin’ my legs on the table. *She* used to pluck an’ draw ’em herself. I revelled in it. Little beasts boys are, ain’t they, Bunter? Pluck it, draw it, wash it, stuff it, tuck its little tail through its little what-you-may-call-it, truss it, grease the dish-Bunter?”
+“My lord!”
+“Hold on to the dripping!”
+“The bowl, my lord﻿—”
+“The bowl﻿—visualise it﻿—what was wrong?”
+“It was full, my lord!”
+“Got it﻿—got it﻿—*got* it!
+
+===Chinese===
+
+“不对，”他说，“这是防一手，我的邦特，可我摸错了线。我看见的——不管看见的是什么——不在这儿。在厨房。是什么呢？”
+“小的说不上，大人。不过小的抱有一个信念：方才小的，可以说，也有所觉察——不是有知觉的知觉，大人，您明白小的的意思——总之觉察到一桩不谐。”
+“乌拉！”温西猛然道。“为下意识那玩意儿喝彩！好，咱们来回忆厨房。我方才从里头退出来，是因为脑子开始糊。这就来。从门口起。煎锅汤锅挂在墙上。煤气灶——烤箱烧着——里头一只鸡。墙上一排木勺，点火的枪，起锅的钩。我热起来就拦我。壁炉台。香料罐那一套。有毛病吗？没有。餐具柜。盘子。刀叉——全干净；撒面粉的罐——奶罐——墙上筛子——磨肉豆蔻的。三层蒸锅。看过了——蒸锅里没藏着血案。”
+“碗柜的抽屉，大人全拉开看了吗？”
+“没有。可以补。可要紧的是：我确实注意到了一点什么。注意到了什么？这才是要害。别管它。接着跳咱们的舞——让欢乐放开了来！磨刀板。磨刀粉。案桌。你说话了？”
+“没有。”邦特说，他已从那副木头般的恭立里动了。
+“案桌牵动一根弦。好。案桌上。切菜板。火腿和香草填料的残余。一包板油。又一只筛。好几摞盘子。玻璃碟里的黄油。一碗油脂——”
+“啊！”
+“油脂——！是，有一碗——”
+“有一样东西不谐，大人——”
+“在油脂上！哦，我的脑袋！《亲爱的布鲁图斯》里那句怎么说来着，邦特？‘攥住针线盒不撒手。’对。攥住油脂不撒手。黏答答的东西，真难攥——慢着！”
+静了一静。
+“我小时候，”温西说，“顶爱下楼进厨房同老厨娘聊天。她也是位好得不得了的老人家。此刻我还看得见她收拾鸡的样子，我呢，晃着两条腿坐在案桌上。拔毛、开膛，全是她亲手来。我看得津津有味。男孩子就是些小畜生，是不是，邦特？拔毛，开膛，洗净，填馅，把小尾巴掠进它的小什么玩意儿，捆好，给烤盘抹油——邦特？”
+“大人！”
+“攥住油脂！”
+“那碗，大人——”
+“那碗——把它想出来——哪儿不对？”
+“它是满的，大人！”
+“逮着了——逮着了——逮着了！”
+
+===Original===
+
+The bowl was full﻿—smooth surface. Golly! I knew there was something queer about it. Now why shouldn’t it be full? Hold on to the﻿—”
+“The bird was in the oven.”
+“Without dripping!”
+“Very careless cookery, my lord.”
+“The bird﻿—in the oven﻿—no dripping. Bunter! Suppose it was never put in till after she was dead? Thrust in hurriedly by someone who had something to hide﻿—horrible!”
+“But with what object, my lord?”
+“Yes, why? That’s the point. One more mental association with the bird. It’s just coming. Wait a moment. Pluck, draw, wash, stuff, tuck up, truss﻿—By God!”
+“My lord?”
+“Come on, Bunter. Thank Heaven we turned off the gas!”
+He dashed through the bedroom, disregarding the doctor and the patient, who sat up with a smothered shriek. He flung open the oven door and snatched out the baking-tin. The skin of the bird had just begun to discolour. With a little gasp of triumph, Wimsey caught the iron ring that protruded from the wing, and jerked out﻿—the six-inch spiral skewer.
+The doctor was struggling with the excited Brotherton in the doorway. Wimsey caught the man as he broke away, and shook him into the corner with a jiujitsu twist.
+“Here is the weapon,” he said.
+“Prove it, blast you!” said Brotherton savagely.
+“I will,” said Wimsey. “Bunter, call in the policeman whom you will find at the door. Doctor, we shall need your microscope.”
+---
+In the laboratory the doctor bent over the microscope. A thin layer of blood from the skewer had been spread upon the slide.
+“Well?” said Wimsey impatiently.
+“It’s all right,” said Hartman. “The roasting didn’t get anywhere near the middle. My God, Wimsey, yes, you’re right﻿—round corpuscles, diameter ¹⁄₃₆₂₁﻿—mammalian blood﻿—probably human﻿—”
+“Her blood,” said Wimsey.
+---
+“It was very clever, Bunter,” said Lord Peter, as the taxi trundled along the way to his flat in Piccadilly. “If that fowl had gone on roasting a bit longer the blood-corpuscles might easily have been destroyed beyond all hope of recognition. It all goes to show that the unpremeditated crime is usually the safest.”
+“And what does your lordship take the man’s motive to have been?”
+“In my youth,” said Wimsey meditatively, “they used to make me read the Bible. Trouble was, the only books I ever took to naturally were the ones they weren’t over and above keen on. But I got to know the Song of Songs pretty well by heart.
+
+===Chinese===
+
+碗是满的——表面平滑。天！我就知道它邪门。可满的又怎样？攥住——”
+“鸡在烤箱里。”
+“没抹油！”
+“粗心得可以，大人。”
+“鸡——进了烤箱——没有油。邦特！倘若它是她死后才塞进去的呢？一个有东西要藏的人，慌慌张张塞进去的——可怕！”
+“可图的是什么呢，大人？”
+“是啊，图什么？这正是要害。同这只鸡再联一条线。快来了。稍待。拔，开，洗，填，掠，捆——上帝！”
+“大人？”
+“来，邦特。谢天谢地咱们关了煤气！”
+他冲过卧室，顾不得医生和病人——病人闷哼一声坐了起来。他扯开烤箱门，拽出烤盘。鸡皮刚刚开始变色。温西小小一声得意的抽气，捏住鸡翅上凸出的铁环，猛地一带——拔出那支六英寸的螺旋烤签。
+医生正在门口同激动的布罗瑟顿纠缠。布罗瑟顿挣脱的一瞬，温西一把捞住他，一个柔道拧转，把他摔进墙角。
+“凶器在这儿。”他说。
+“有本事你证明！”布罗瑟顿恶狠狠地说。
+“我证明。”温西说。“邦特，去请门口那位警察进来。医生，您的显微镜借光。”
+---
+实验室里，医生俯在显微镜上。烤签上的一层薄血已涂上载玻片。
+“怎么样？”温西不耐烦地问。
+“成了。”哈特曼说。“烘烤的热力远远没透到中心。我的天，温西，是，你对——圆血球，直径三千六百二十一分之一英寸——哺乳类的血——多半是人的——”
+“她的血。”温西说。
+---
+“实在高明，邦特。”出租车一路朝皮卡迪利的公寓轱辘驶去，彼得勋爵说。“那鸡再烤上一阵，血球只怕毁得再无辨认之望。这再次说明：未经预谋的罪，往往最稳妥。”
+“大人以为，那人的动机是什么？”
+“我小时候，”温西若有所思，“家里逼我读圣经。麻烦在于，我天生读得进去的，偏是他们不热衷的那几卷。不过《雅歌》，我倒背得八九不离十。”
+
+===Original===
+
+Look it up, Bunter; at your age it won’t hurt you; it talks sense about jealousy.”
+“I have perused the work in question, your lordship,” replied Mr. Bunter, with a sallow blush. “It says, if I remember rightly: ‘*Jealousy is cruel as the grave.*’ ”
+
+===Chinese===
+
+“回头查一查，邦特；你这年纪，看了也无妨；论嫉妒，它讲的是正经话。”
+“那一卷小的曾经研读过，大人。”邦特先生答，黄脸微微一红。“记得它说：‘嫉妒如阴间之残忍。’”
+
+## The Bibulous Business of a Matter of Taste / 鉴味辨伪的杯中事
+===Original===
+
+“Halte-là!﻿ ﻿… Attention!﻿ ﻿… F﻿—﻿—﻿e!”
+The young man in the grey suit pushed his way through the protesting porters and leapt nimbly for the footboard of the guard’s van as the Paris-Evreux express steamed out of the Invalides. The guard, with an eye to a tip, fielded him adroitly from among the detaining hands.
+“It is happy for monsieur that he is so agile,” he remarked. “Monsieur is in a hurry?”
+“Somewhat. Thank you. I can get through by the corridor?”
+“But certainly. The *premières* are two coaches away, beyond the luggage-van.”
+The young man rewarded his rescuer, and made his way forward, mopping his face. As he passed the piled-up luggage, something caught his eye, and he stopped to investigate. It was a suitcase, nearly new, of expensive-looking leather, labelled conspicuously:
+
+> Lord Peter Wimsey,
+
+Hôtel Saumon d’Or,
+
+Verneuil-sur-Eure
+
+and bore witness to its itinerary thus:
+
+> **London﻿–﻿Paris**
+
+(Waterloo) (Gare St. Lazare)
+
+via Southampton-Havre
+> **Paris﻿–﻿Verneuil**
+
+(Ch. de Fer de l’Ouest)
+
+===Chinese===
+
+“站住！……立正！……呃——喂！”
+灰衣青年掙开纷纷抗议的搬运夫，趁巴黎—埃夫勒快车驶出荣军院站的当口，敏捷地一跃登上押运车厢的踏板。押运员指望赏钱，灵巧地把他从那些拉扯的手里“接”了过去。
+“先生身手这么矫健，真是运气。”他说。“先生有急事？”
+“有一点。多谢。我可以走连通过道过去吗？”
+“当然可以。头等车厢在前面两节，过了行李车就是。”
+青年酬谢了恩人，一路向前挤，抹着脸上的汗。走过堆成山的行李时，一样东西攫住了他的目光，他停下来细看。那是一只手提箱，几乎全新，皮革看着昂贵，行李签扎眼地写着：
+
+> 彼得·温西勋爵（Lord Peter Wimsey），
+> 金鮭旅馆，
+> 厄尔河畔韦尔讷伊
+
+箱上的行程签则作证如下：
+
+> **伦敦—巴黎**
+> （滑铁卢站）（圣拉扎尔站）
+> 经南安普敦—勒阿弗尔
+> **巴黎—韦尔讷伊**
+> （西线铁路）
+
+===Original===
+
+The young man whistled, and sat down on a trunk to think it out.
+Somewhere there had been a leakage, and they were on his trail. Nor did they care who knew it. There were hundreds of people in London and Paris who would know the name of Wimsey, not counting the police of both countries. In addition to belonging to one of the oldest ducal families in England, Lord Peter had made himself conspicuous by his meddling with crime detection. A label like this was a gratuitous advertisement.
+But the amazing thing was that the pursuers were not troubling to hide themselves from the pursued. That argued very great confidence. That he should have got into the guard’s van was, of course, an accident, but, even so, he might have seen it on the platform, or anywhere.
+An accident? It occurred to him﻿—not for the first time, but definitely now, and without doubt﻿—that it was indeed an accident for them that he was here. The series of maddening delays that had held him up between London and the Invalides presented itself to him with an air of prearrangement. The preposterous accusation, for instance, of the woman who had accosted him in Piccadilly, and the slow process of extricating himself at Marlborough Street. It was easy to hold a man up on some trumped-up charge till an important plan had matured. Then there was the lavatory door at Waterloo, which had so ludicrously locked itself upon him. Being athletic, he had climbed over the partition, to find the attendant mysteriously absent. And, in Paris, was it by chance that he had had a deaf taxi-driver, who mistook the direction “Quai d’Orléans” for “Gare de Lyon,” and drove a mile and a half in the wrong direction before the shouts of his fare attracted his attention? They were clever, the pursuers, and circumspect. They had accurate information; they would delay him, but without taking any overt step; they knew that, if only they could keep time on their side, they needed no other ally.
+Did they know he was on the train? If not, he still kept the advantage, for they would travel in a false security, thinking him to be left, raging and helpless, in the Invalides. He decided to make a cautious reconnaissance.
+The first step was to change his grey suit for another of inconspicuous navy-blue cloth, which he had in his small black bag.
+
+===Chinese===
+
+青年吹了声口哨，在一只大衣箱上坐下，把这事想了半天。
+某处走漏了消息，他们盯上他了。而且他们不在乎叫人知道。伦敦巴黎认得温西这名字的人成百上千，还不算两国的警察。彼得勋爵既出身英国最古老的公爵门第之一，又因插手刑案侦缉而名声在外。这样一张行李签，等于白送的广告。
+可惊的是，追踪者竟不惮叫被追者看见他们。这说明他们自信极足。他上了押运车厢固然是偶然；可即便如此，月台上、随便哪儿，他都可能撞见它。
+偶然？他忽然想到——不是头一回想，此刻却是铁板钉钉、无可置疑——他出现在这里，对他们才是偶然。从伦敦到荣军院一路死死拖住他的那一连串叫人发疯的延误，此刻在他眼里透着一股预先安排的味道。比如皮卡迪利那个上前搭讪的女人横加的荒唐指控，比如马尔伯勒街法庭脱身的磨人过程。要拖住一个人，捏造个由头就行，等一桩要紧的计谋办成。还有滑铁卢站那间厕所门，竟那样荒唐地把自己锁在里面。他身手好，翻过隔板出来，却发现看门人蹊跷地不在。到了巴黎，雇上的出租车司机偏偏是聋子，把“奥尔良码头”听成“里昂车站”，朝反方向开出足足一英里半，才被乘客的喊声惊动——这也是碰巧？追踪者们精明，而且周密。他们的情报准确；他们拖住他，却不采取任何公开动作；他们知道，只要把时间拉到自己这边，别的帮手一概不需要。
+他们知道他在车上吗？若不知道，优势仍在他手里，因为他们将带着虚假的安全感旅行，只当他被丢在荣军院里干瞪眼、动弹不得。他决定谨慎地侦察一番。
+第一步，是把灰西装换成另一套不起眼的藏青呢料的，就装在他的小黑包里。
+
+===Original===
+
+This he did in the privacy of the toilet, substituting for his grey soft hat a large travelling-cap, which pulled well down over his eyes.
+There was little difficulty in locating the man he was in search of. He found him seated in the inner corner of a first-class compartment, facing the engine, so that the watcher could approach unseen from behind. On the rack was a handsome dressing-case, with the initials P. D. B. W. The young man was familiar with Wimsey’s narrow, beaky face, flat yellow hair, and insolent dropped eyelids. He smiled a little grimly.
+“He is confident,” he thought, “and has regrettably made the mistake of underrating the enemy. Good! This is where I retire into a *seconde* and keep my eyes open. The next act of this melodrama will take place, I fancy, at Dreux.”
+---
+It is a rule on the Chemin de Fer de l’Ouest that all Paris-Evreux trains, whether of Grande Vitesse or what Lord Peter Wimsey preferred to call Grande Paresse, shall halt for an interminable period at Dreux. The young man (now in navy-blue) watched his quarry safely into the refreshment-room, and slipped unobtrusively out of the station. In a quarter of an hour he was back﻿—this time in a heavy motoring-coat, helmet, and goggles, at the wheel of a powerful hired Peugeot. Coming quietly on to the platform, he took up his station behind the wall of the *lampisterie*, whence he could keep an eye on the train and the buffet door. After fifteen minutes his patience was rewarded by the sight of his man again boarding the express, dressing-case in hand. The porters slammed the doors, crying: “Next stop Verneuil!” The engine panted and groaned; the long train of grey-green carriages clanked slowly away. The motorist drew a breath of satisfaction, and, hurrying past the barrier, started up the car. He knew that he had a good eighty miles an hour under his bonnet, and there is no speed-limit in France.
+---
+Mon Souci, the seat of that eccentric and eremitical genius the Comte de Rueil, is situated three kilometres from Verneuil. It is a sorrowful and decayed château, desolate at the termination of its neglected avenue of pines. The mournful state of a nobility without an allegiance surrounds it. The stone nymphs droop greenly over their dry and mouldering fountains. An occasional peasant creaks with a single wagon-load of wood along the ill-forested glades.
+
+===Chinese===
+
+他在厕所的私密中换好，又把灰色软帽换成一顶大旅行帽，拉得低低的压住眼睛。
+要找他要找的那个人，没费什么难。此人坐在头等车厢最里面的角落，面朝机车，好叫观察者能从背后悄没声地接近。行李架上是一只漂亮的手提梳妆箱，烫着P. D. B. W.的花体。青年对温西那张瘦削带钩的脸、平塌塌的黄头发、倨傲耷拉的眼皮熟得很。他略带冷酷地笑了。
+“他很有信心，”他想，“可惜犯了低估敌人的错误。好！这一场戏我退到二等车厢去看。这出情节剧的下一幕，我想是在德勒上演。”
+---
+西线铁路有条规矩：凡巴黎—埃夫勒的列车，不管名目是“大快车”还是彼得·温西勋爵所谓的“大慢车”，一律要在德勒停上没完没了的一长段。青年（此刻一身藏青）盯住目标安然进了车站食堂，便不动声色溜出车站。一刻钟后他回来了——这回裹一件厚重的摩托车大衣，戴着盔帽和风镜，坐在一辆马力强劲的租来的标致车方向盘后。他悄悄开上月台，在灯房的墙后占了位，从那儿看得住火车，也看得住餐厅的门。熬到第十五分钟，耐心得了报偿：那人手提梳妆箱，重新登上了快车。搬运夫摔上车门，喊着：“下一站韦尔讷伊！”机车喘息呻吟；灰绿色的长长一列车厢哐当着缓缓开走。开车的深深满意地呼出一口气，抢过栅栏，发动了汽车。他知道引擎盖下足有每小时八十英里的好力气，而法国没有限速。
+---
+蒙苏西，那位性情古怪的隐居天才雷伊尔伯爵的产业，距韦尔讷伊三公里。那是一座愁惨破败的城堡，孤零零守着久已失修的松林甬道的尽头。一种没了君上的贵族的凄凉气象四下围拢着它。石雕宁芙青苔满面，垂首于干涸霉烂的喷泉之上。偶尔一个农夫，拉着一车木柴，吱吱嘎嘎碾过林木稀疏的林间道。
+
+===Original===
+
+It has the atmosphere of sunset at all hours of the day. The woodwork is dry and gaping for lack of paint. Through the jalousies one sees the prim salon, with its beautiful and faded furniture. Even the last of its ill-dressed, ill-favoured women has withered away from Mon Souci, with her inbred, exaggerated features and her long white gloves. But at the rear of the château a chimney smokes incessantly. It is the furnace of the laboratory, the only living and modern thing among the old and dying; the only place tended and loved, petted and spoiled, heir to the long solicitude which counts of a more lighthearted day had given to stable and kennel, portrait-gallery and ballroom. And below, in the cool cellar, lie row upon row the dusty bottles, each an enchanted glass coffin in which the Sleeping Beauty of the vine grows ever more ravishing in sleep.
+As the Peugeot came to a standstill in the courtyard, the driver observed with considerable surprise that he was not the count’s only visitor. An immense super-Renault, like a *merveilleuse* of the Directoire, all bonnet and no body, had been drawn so ostentatiously across the entrance as to embarrass the approach of any newcomer. Its glittering panels were embellished with a coat of arms, and the count’s elderly servant was at that moment staggering beneath the weight of two large and elaborate suitcases, bearing in silver letters that could be read a mile away the legend: “**Lord Peter Wimsey**.”
+The Peugeot driver gazed with astonishment at this display, and grinned sardonically. “Lord Peter seems rather ubiquitous in this country,” he observed to himself. Then, taking pen and paper from his bag, he busied himself with a little letter-writing. By the time that the suitcases had been carried in, and the Renault had purred its smooth way to the outbuildings, the document was complete and enclosed in an envelope addressed to the Comte de Rueil. “The hoist with his own petard touch,” said the young man, and, stepping up to the door, presented the envelope to the manservant.
+“I am the bearer of a letter of introduction to monsieur le comte,” he said. “Will you have the obligingness to present it to him? My name is Bredon﻿—Death Bredon.”
+The man bowed, and begged him to enter.
+“If monsieur will have the goodness to seat himself in the hall for a few moments.
+
+===Chinese===
+
+它终日带着一种日暮的气息。木作干裂开口，缺漆少油。透过百叶窗，看得见一丝不苟的客厅和它美丽而褪色的家具。连它最后一位衣衫寒磣、姿色平平的女主人，也带着她那张内族通婚、走了样的脸和她那双长长白手套，从蒙苏西凋零而去。唯独城堡后部，一道烟囱冒烟不歇。那是实验室的炉子，是老朽将死之物中间唯一活着的、现代的东西；唯一被照料、被疼爱、被娇惯的地方，承接着当年那些更逍遥的伯爵们倾注给马厩犬舍、画像长廊和舞厅的经年心血。而在下面清凉的地窖里，一排又一排蒙尘的酒瓶安卧，每一只都是一口着魔的玻璃棺，藤上的睡美人在其中越睡越动人。
+标致车在院子里停稳，开车人相当吃惊地发现，自己并不是伯爵唯一的客人。一辆巨大的超级雷诺，活像督政府年代的一位“风流美人”——整个儿一顶车头，没有身子——招摇地横在入口，逼得后来的车难以靠近。它锃亮的车板上镶着一枚纹章；伯爵的老仆正压着两大只精致手提箱的分量，踉踉跄跄，箱上银字母一英里外就认得出：“彼得·温西勋爵”。
+标致司机愕然望着这场面，讥诮地咧嘴一笑。“彼得勋爵在这个国家未免无处不在。”他自语道。随即他从包里取出纸笔，忙着写了封短信。待手提箱搬进屋、雷诺车呜呜地滑向厢房，信已写就，封进信皮，抬头雷伊尔伯爵。“搬起石头砸他自己的脚，这一手妙。”青年说着，踱到门前，把信交给男仆。
+“我给伯爵大人带来一封引荐信。”他说。“劳驾递呈，可否？敝姓布雷登——迪斯·布雷登（Death Bredon）。”
+男仆欠身，请他进门。
+“请先生在大厅稍坐片刻。
+
+===Original===
+
+Monsieur le comte is engaged with another gentleman, but I will lose no time in making monsieur’s arrival known.”
+The young man sat down and waited. The windows of the hall looked out upon the entrance, and it was not long before the château’s sleep was disturbed by the hooting of yet another motor-horn. A station taxicab came noisily up the avenue. The man from the first-class carriage and the luggage labelled P. D. B. W. were deposited upon the doorstep. Lord Peter Wimsey dismissed the driver and rang the bell.
+“Now,” said Mr. Bredon, “the fun is going to begin.” He effaced himself as far as possible in the shadow of a tall *armoire normande*.
+“Good evening,” said the newcomer to the manservant, in admirable French, “I am Lord Peter Wimsey. I arrive upon the invitation of Monsieur le comte de Rueil. Monsieur le comte is at liberty?”
+“Milord Peter Wimsey? Pardon, monsieur, but I do not understand. Milord de Wimsey is already arrived and is with monsieur le comte at this moment.”
+“You surprise me,” said the other, with complete imperturbability, “for certainly no one but myself has any right to that name. It seems as though some person more ingenious than honest has had the bright idea of impersonating me.”
+The servant was clearly at a loss.
+“Perhaps,” he suggested, “monsieur can show his *papiers d’identité*.”
+“Although it is somewhat unusual to produce one’s credentials on the doorstep when paying a private visit,” replied his lordship, with unaltered good humour, “I have not the slightest objection. Here is my passport, here is a *permis de sejour* granted to me in Paris, here my visiting-card, and here a quantity of correspondence addressed to me at the Hotel Meurice, Paris, at my flat in Piccadilly, London, at the Marlborough Club, London, and at my brother’s house at King’s Denver. Is that sufficiently in order?”
+The servant perused the documents carefully, appearing particularly impressed by the *permis de sejour*.
+“It appears there is some mistake,” he murmured dubiously; “if monsieur will follow me, I will acquaint monsieur le comte.”
+They disappeared through the folding doors at the back of the hall, and Bredon was left alone.
+“Quite a little boom in Richmonds today,” he observed, “each of us more unscrupulous than the last. The occasion obviously calls for a refined subtlety of method.”
+
+===Chinese===
+
+伯爵大人正与另一位先生有事，但我即刻通报先生驾到，不敢耽搁。”
+青年坐下等候。大厅的窗子正对大门，不多时，城堡的酣梦又被一声汽车喇叭攪醒。一辆车站出租车轰隆隆驶上甬道。头等车厢来的那位先生，连同P. D. B. W.的行李，卸在了台阶前。彼得·温西勋爵打发走司机，按了铃。
+“好戏要开锣了。”布雷登先生说。他把自己尽量缩进一口高大的诺曼底大柜的阴影里。
+“晚上好，”来客对男仆说，一口漂亮法语，“我是彼得·温西勋爵。应雷伊尔伯爵先生之邀而来。伯爵先生得空吗？”
+“温西勋爵？对不起，先生，我不明白。温西勋爵已经到了，这会儿正陪着伯爵先生呢。”
+“这倒奇怪，”对方全然不动声色，“那个名字，除了我，当然谁也无权使用。看来是有那么一位机灵有余、诚实不足的先生，想出了冒充我的高招。”
+仆人显然没了主意。
+“要不，”他提议，“先生可否出示身份证件？”
+“私人拜访，在门口就掏证件，虽说不合惯例，”这位勋爵答道，好脾气分毫不变，“我也毫无异议。这是我的护照，这是巴黎发给我的居留证，这是我的名片，这是一沓寄给我的信件，收信地址有巴黎默里斯旅馆、伦敦皮卡迪利我的公寓、伦敦马尔伯勒俱乐部，还有我兄弟在金斯丹佛的宅邸。够清楚了吗？”
+仆人细细验看那些证件，对居留证尤其肃然。
+“看来出了点差错。”他迟疑地咕哝道，“请先生随我来，我这就禀报伯爵大人。”
+两人从大厅后部的折叠门里消失，只剩布雷登一人。
+“今天‘里士满’们小小地走俏了一阵，”他评论道，“一个比一个无法无天。这局面，显然得拿出一点精致微妙的手腕来对付。”
+
+===Original===
+
+After what he judged to be a hectic ten minutes in the count’s library, the servant reappeared, searching for him.
+“Monsieur le comte’s compliments, and would monsieur step this way?”
+Bredon entered the room with a jaunty step. He had created for himself the mastery of this situation. The count, a thin, elderly man, his fingers deeply stained with chemicals, sat, with a perturbed expression, at his desk. In two armchairs sat the two Wimseys. Bredon noted that, while the Wimsey he had seen in the train (whom he mentally named Peter I) retained his unruffled smile, Peter II (he of the Renault) had the flushed and indignant air of an Englishman affronted. The two men were superficially alike﻿—both fair, lean, and long-nosed, with the nondescript, inelastic face which predominates in any assembly of well-bred Anglo-Saxons.
+“Mr. Bredon,” said the count, “I am charmed to have the pleasure of making your acquaintance, and regret that I must at once call upon you for a service as singular as it is important. You have presented to me a letter of introduction from your cousin, Lord Peter Wimsey. Will you now be good enough to inform me which of these gentlemen he is?”
+Bredon let his glance pass slowly from the one claimant to the other, meditating what answer would best serve his own ends. One, at any rate, of the men in this room was a formidable intellect, trained in the detection of imposture.
+“Well?” said Peter II. “Are you going to acknowledge me, Bredon?”
+Peter I extracted a cigarette from a silver case. “Your confederate does not seem very well up in his part,” he remarked, with a quiet smile at Peter II.
+“Monsieur le comte,” said Bredon, “I regret extremely that I cannot assist you in the matter. My acquaintance with my cousin, like your own, has been made and maintained entirely through correspondence on a subject of common interest. My profession,” he added, “has made me unpopular with my family.”
+There was a very slight sigh of relief somewhere. The false Wimsey﻿—whichever he was﻿—had gained a respite. Bredon smiled.
+“An excellent move, Mr. Bredon,” said Peter I, “but it will hardly explain﻿—Allow me.” He took the letter from the count’s hesitating hand.
+
+===Chinese===
+
+他估摸伯爵书房里那十分钟想必闹得热闹，仆人回来了，四下寻他。
+“伯爵大人致意，请先生移步。”
+布雷登迈着轻快得意的步子进了屋。这局面的主动权，他已亲手攥在掌心。伯爵是个清瘦的老者，指头浸着深深的药品渍，满面愁容坐在书案后。两张扶手椅里坐着两位温西。布雷登注意到：他在火车上见过的那位温西（他心里叫他彼得一世）笑容依旧纹丝不乱；彼得二世（雷诺车的那位）则涨红着脸，一脸受了冒犯的英国人的义憤。两人表面相像——都金发、清瘦、长鼻，都长着任何上流撒克逊人聚会里最常见的那种毫无特色、不苟言笑的脸。
+“布雷登先生，”伯爵说，“得识尊驾，不胜荣幸；只是遗憾，我必须立刻请先生帮一个既奇特又要紧的忙。您交给我一封令亲彼得·温西勋爵的引荐信。现在可否劳驾告诉我，两位先生中哪一位是他？”
+布雷登让目光慢慢从一位主张者挪到另一位，掂量着怎样的回答于自己的目的最有利。这屋里至少有一位，是受过识破冒名顶替训练的可畏头脑。
+“怎么？”彼得二世说，“你打算认我了吗，布雷登？”
+彼得一世从银烟盒里抽出一支烟。“你的同伙，戏文背得不怎么熟哇。”他冲彼得二世文静静一笑。
+“伯爵先生，”布雷登说，“极其抱歉，此事我帮不上忙。我同我这位表亲的交往，同您一样，全在通信上——为一个共同关心的话题。我的职业，”他添一句，“使我在家里不受欢迎。”
+不知哪里，有一声极轻的舒气。假温西——不管他是哪一位——争得了一个喘息。布雷登笑了。
+“好一着棋，布雷登先生，”彼得一世说，“可惜解释不了——借光。”他从伯爵迟疑的手里抽走了那封信。
+
+===Original===
+
+“It will hardly explain the fact that the ink of this letter of recommendation, dated three weeks ago, is even now scarcely dry﻿—though I congratulate you on the very plausible imitation of my handwriting.”
+“If *you* can forge my handwriting,” said Peter II, “so can this Mr. Bredon.” He read the letter aloud over his double’s shoulder.
+“ ‘Monsieur le comte﻿—I have the honour to present to you my friend and cousin, Mr. Death Bredon, who, I understand, is to be travelling in your part of France next month. He is very anxious to view your interesting library. Although a journalist by profession, he really knows something about books.’ I am delighted to learn for the first time that I have such a cousin. An interviewer’s trick, I fancy, monsieur le comte. Fleet Street appears well informed about our family names. Possibly it is equally well informed about the object of my visit to Mon Souci?”
+“If,” said Bredon boldly, “you refer to the acquisition of the de Rueil formula for poison gas for the British Government, I can answer for my own knowledge, though possibly the rest of Fleet Street is less completely enlightened.” He weighed his words carefully now, warned by his slip. The sharp eyes and detective ability of Peter I alarmed him far more than the caustic tongue of Peter II.
+The count uttered an exclamation of dismay.
+“Gentlemen,” he said, “one thing is obvious﻿—that there has been somewhere a disastrous leakage of information. Which of you is the Lord Peter Wimsey to whom I should entrust the formula I do not know. Both of you are supplied with papers of identity; both appear completely instructed in this matter; both of your handwritings correspond with the letters I have previously received from Lord Peter, and both of you have offered me the sum agreed upon in Bank of England notes. In addition, this third gentleman arrives endowed with an equal facility in handwritings, an introductory letter surrounded by most suspicious circumstances, and a degree of acquaintance with this whole matter which alarms me. I can see but one solution. All of you must remain here at the château while I send to England for some elucidation of this mystery. To the genuine Lord Peter I offer my apologies, and assure him that I will endeavour to make his stay as agreeable as possible. Will this satisfy you? It will? I am delighted to hear it.
+
+===Chinese===
+
+“这封信三个星期前落款，墨迹此刻还没干透——不过您模仿我的笔迹，仿得着实可信，先道一声恭喜。”
+“你既会伪造我的笔迹，”彼得二世说，“这位布雷登先生自然也会。”他从替身的肩膀后头，把信念出声来。
+“‘伯爵先生——谨为先生引荐我的朋友兼表亲迪斯·布雷登先生；据悉他下月将行经先生治下的法国。他极想瞻仰先生那座有趣的藏书楼。他虽以新闻为业，于书却是真懂行的。’我头一回得知我有这么位表亲，真是荣并。伯爵先生，我看这是访员的伎俩。舰队街对我们家的名字，消息倒灵通。说不定对我此行蒙苏西的目的，也一样灵通？”
+“倘若，”布雷登斗胆道，“您指的是为大英政府收购雷伊尔毒气配方一事，那我可以担保我自己的消息，至于舰队街其余诸公是否也这般消息灵通，就难说了。”他此刻字字斟酌，那一个漏洞给了他警醒。彼得一世那双锐眼和侦探本事，远比彼得二世的毒舌叫他心惊。
+伯爵惊呼一声，满面惶急。
+“诸位先生，”他说，“有一件事摆在明处——某处出了灾难性的走漏。二位之中，哪一位是我该把配方托付给他的彼得·温西勋爵，我无从知晓。二位都备有身份文书；二位对此事仿佛都了如指掌；二位的笔迹都同我先前收到的温西勋爵的来信对得上；二位都向我报出了议定的价钱，付英格兰银行钞票。此外，第三位先生又到了，同样一笔好仿字，一封情形可疑到极点的引荐信，还有一份对这整桩事情的知情程度，叫我心惊。我看只有一条出路。诸位都得暂留城堡，我这边打发人去英国，请个水落石出。我向货真价实的那位温西勋爵致歉，并保证尽力使他的居留愉快。这样可好？好？那再好不过。
+
+===Original===
+
+My servants will show you to your bedrooms, and dinner will be at half-past seven.”
+---
+“It is delightful to think,” said Mr. Bredon, as he fingered his glass and passed it before his nostrils with the air of a connoisseur, “that whichever of these gentlemen has the right to the name which he assumes is assured tonight of a truly Olympian satisfaction.” His impudence had returned to him, and he challenged the company with an air. “Your cellars, monsieur le comte, are as well known among men endowed with a palate as your talents among men of science. No eloquence could say more.”
+The two Lord Peters murmured assent.
+“I am the more pleased by your commendation,” said the count, “that it suggests to me a little test which, with your kind cooperation, will, I think, assist us very much in determining which of you gentleman is Lord Peter Wimsey and which his talented impersonator. Is it not matter of common notoriety that Lord Peter has a palate for wine almost unequalled in Europe?”
+“You flatter me, monsieur le comte,” said Peter II modestly.
+“I wouldn’t like to say unequalled,” said Peter I, chiming in like a well-trained duet; “let’s call it fair to middling. Less liable to misconstruction and all that.”
+“Your lordship does yourself an injustice,” said Bredon, addressing both men with impartial deference. “The bet which you won from Mr. Frederick Arbuthnot at the Egotists’ Club, when he challenged you to name the vintage years of seventeen wines blindfold, received its due prominence in the *Evening Wire*.”
+“I was in extra form that night,” said Peter I.
+“A fluke,” laughed Peter II.
+“The test I propose, gentlemen, is on similar lines,” pursued the count, “though somewhat less strenuous. There are six courses ordered for dinner tonight. With each we will drink a different wine, which my butler shall bring in with the label concealed. You shall each in turn give me your opinion upon the vintage. By this means we shall perhaps arrive at something, since the most brilliant forger﻿—of whom I gather I have at least two at my table tonight﻿—can scarcely forge a palate for wine. If too hazardous a mixture of wines should produce a temporary incommodity in the morning, you will, I feel sure, suffer it gladly for this once in the cause of truth.”
+The two Wimseys bowed.
+“*In vino veritas*,” said Mr. Bredon, with a laugh.
+
+===Chinese===
+
+仆人们这就领诸位上卧房，晚饭七点半开。”
+---
+“想起来真妙，”布雷登先生捻着酒杯，行家派头地在鼻前缓缓晃过，“今晚，二位先生中无论哪一位有权顶用这个名字，都笃定要享一回真正奥林帕斯级的满足。”他的无赖劲又回来了，一副挑衅的神气扫视全场。“伯爵先生，您的地窖，在有舌头的众人里的名声，正等您在科学之士中间的才华一样响亮。再有夸赞，都属多余。”
+两位彼得勋爵嗡嗡附和。
+“诸位称许，我尤其高兴，”伯爵说，“因为它提醒了我一个小小的测验；有诸位好意襄助，我想它能大大帮助我们弄清，哪一位是温西勋爵，哪一位是他的高明替身。彼得勋爵那条品酒的舌头，在欧洲几乎无出其右者，这不是尽人皆知的事吗？”
+“您过奖了，伯爵先生。”彼得二世谦虚道。
+“无出其右我不敢当，”彼得一世接口，配合得像操练纯熟的二重唱，“不如说中上之才吧。少些误解，如此等等。”
+“大人这话委屈自己了，”布雷登说，不偏不倚地对两位同样恭敬。“您在自我主义者俱乐部同弗雷德里克·阿巴思诺特先生打赌，蒙眼报出十七种酒的年份，赢了他——此事在《晚间电讯报》上登得风风光光。”
+“那晚我状态超常。”彼得一世说。
+“碰运气罢了。”彼得二世笑道。
+“我提议的测验，诸位，同一性质，”伯爵接着说，“只是不那样吃重。今晚的晚餐定了六道。每道配一种酒，由我的管家把标签蒙了端上来。二位轮流把对年份的意见告诉我。这样，我们兴许能探出点名堂，因为再了不起的伪造能手——今晚我桌上少说坐着两位——也伪造不出一条品酒的舌头。万一酒的杂拌儿太险，明早带来些小小的不适，我深信，为了真相，诸位这一次是甘愿领受的。”
+两位温西鞠躬。
+“酒中见真章（In vino veritas）。”布雷登先生笑道。”
+
+===Original===
+
+He at least was well seasoned and foresaw opportunities for himself.
+“Accident, and my butler, having placed you at my right hand, monsieur,” went on the count, addressing Peter I, “I will ask you to begin by pronouncing, as accurately as may be, upon the wine which you have just drunk.”
+“That is scarcely a searching ordeal,” said the other, with a smile. “I can say definitely that it is a very pleasant and well-matured Chablis Moutonne; and, since ten years is an excellent age for a Chablis﻿—a real Chablis﻿—I should vote for 1916, which was perhaps the best of the war vintages in that district.”
+“Have you anything to add to that opinion, monsieur?” enquired the count, deferentially, of Peter II.
+“I wouldn’t like to be dogmatic to a year or so,” said that gentleman, critically, “but if I must commit myself, don’t you know, I should say 1915﻿—decidedly 1915.”
+The count bowed, and turned to Bredon.
+“Perhaps you, too, monsieur, would be interested to give an opinion,” he suggested, with the exquisite courtesy always shown to the plain man in the society of experts.
+“I’d rather not set a standard which I might not be able to live up to,” replied Bredon, a little maliciously. “I know that it is 1915, for I happened to see the label.”
+Peter II looked a little disconcerted.
+“We will arrange matters better in future,” said the count. “Pardon me.” He stepped apart for a few moments’ conference with the butler, who presently advanced to remove the oysters and bring in the soup.
+The next candidate for attention arrived swathed to the lip in damask.
+“It is your turn to speak first, monsieur,” said the count to Peter II. “Permit me to offer you an olive to cleanse the palate. No haste, I beg. Even for the most excellent political ends, good wine must not be used with disrespect.”
+The rebuke was not unnecessary, for, after a preliminary sip, Peter II had taken a deep draught of the heady white richness. Under Peter I’s quizzical eye he wilted quite visibly.
+“It is﻿—it is Sauterne,” he began, and stopped. Then, gathering encouragement from Bredon’s smile, he said, with more aplomb, “Château Yquem, 1911﻿—ah! the queen of white wines, sir, as what’s-his-name says.” He drained his glass defiantly.
+The count’s face was a study as he slowly detached his fascinated gaze from Peter II to fix it on Peter I.
+
+===Chinese===
+
+至少他久经沙场，而且给自己看出了机会。
+“凑巧，我的管家把您安排在我右手，先生，”伯爵对彼得一世说，“就请您先来，就您刚喝下的这种酒，尽您所能精确地高论一番。”
+“这算不得什么严刑拷问。”另一位微笑道。“我可以断言，这是一瓶非常可口、陈酿得恰到好处的夏布利·穆通；既然十年正是一瓶夏布利——真正的夏布利——的妙龄，我投一九一六年，那也许是那一带战时年份里最好的一年。”
+“这一高见，先生可有补充？”伯爵转向彼得二世，礼数周全。
+“差个一年半载的，我不敢把话说死，”那位先生品评道，“可若非要我表态，不晓得怎的，我说一九一五——铁定一九一五。”
+伯爵欠身，又转向布雷登。
+“先生您，兴许也有雅兴赐教一二。”他提议道，对专家环伺中的凡人，永远拿出这份精微的体贴。
+“我宁可不定一个自己未必活得成的标准。”布雷登答，微微使坏。“我知道它是一九一五，因为我碰巧看见了标签。”
+彼得二世神色微乱。
+“往后的酒，我们安排得再妥当些。”伯爵说。“失陪。”他走开同管家密议片刻，管家随即上前撤下牡蛎，端上汤。
+下一位候审的，浑身裹在锦缎里只露个瓶颈。
+“这回该您先开口了，先生。”伯爵对彼得二世说。“请允许我奉上一枚橄榄，清清口味。切勿急。哪怕为了最了不起的政治目的，好酒也不可慢待。”
+这一训诫并非多余，因为彼得二世浅尝之后，竟就着那浓醇的白酒深深灌了一大口。在彼得一世揶揄的注视下，他肉眼可见地蕪了。
+“这是——这是苏玳。”他起了个头，顿住了。随后从布雷登的微笑里汲取了勇气，气派恢复了几分：“伊甘堡，一九一一——啊！白葡萄酒中的王后，先生，正如那位什么的名家所说。”他破罐破摔，一饮而尽。
+伯爵脸上的表情够人玩味半天：他缓缓把着了魔似的目光从彼得二世身上摘下来，钉到彼得一世身上。
+
+===Original===
+
+“If I had to be impersonated by somebody,” murmured the latter gently, “it would have been more flattering to have had it undertaken by a person to whom all white wines were *not* alike. Well, now, sir, this admirable vintage is, of course, a Montrachet of﻿—let me see”﻿—he rolled the wine delicately upon his tongue﻿—“of 1911. And a very attractive wine it is, though, with all due deference to yourself, monsieur le comte, I feel that it is perhaps slightly too sweet to occupy its present place in the menu. True, with this excellent *consommé marmite*, a sweetish wine is not altogether out of place, but, in my own humble opinion, it would have shown to better advantage with the confitures.”
+“There, now,” said Bredon innocently, “it just shows how one may be misled. Had not I had the advantage of Lord Peter’s expert opinion﻿—for certainly nobody who could mistake Montrachet for Sauterne has any claim to the name of Wimsey﻿—I should have pronounced this to be, not the Montrachet-Aîné, but the Chevalier-Montrachet of the same year, which is a trifle sweeter. But no doubt, as your lordship says, drinking it with the soup has caused it to appear sweeter to me than it actually is.”
+The count looked sharply at him, but made no comment.
+“Have another olive,” said Peter I kindly. “You can’t judge wine if your mind is on other flavours.”
+“Thanks frightfully,” said Bredon. “And that reminds me﻿—” He launched into a rather pointless story about olives, which lasted out the soup and bridged the interval to the entrance of an exquisitely cooked sole.
+The count’s eye followed the pale amber wine rather thoughtfully as it trilled into the glasses. Bredon raised his in the approved manner to his nostrils, and his face flushed a little. With the first sip he turned excitedly to his host.
+“Good God, sir﻿—” he began.
+The lifted hand cautioned him to silence.
+Peter I sipped, inhaled, sipped again, and his brows clouded. Peter II had by this time apparently abandoned his pretensions. He drank thirstily, with a beaming smile and a lessening hold upon reality.
+“*Eh bien, monsieur?*” enquired the count gently.
+“This,” said Peter I, “is certainly hock, and the noblest hock I have ever tasted, but I must admit that for the moment I cannot precisely place it.”
+“No?” said Bredon. His voice was like bean-honey now, sweet and harsh together. “Nor the other gentleman?
+
+===Chinese===
+
+“倘若注定要被人冒名顶替，”后者轻轻咕哝，“顶替者若能把白葡萄酒分出个彼此，倒还体面些。好，先生，这瓶妙酿，自然是蒙哈榭——年份嘛，让我想想”——他把酒在舌上细细一滚——“一九一一。很迷人的一瓶酒；不过恕我直言，伯爵先生，我觉得它略甜了些，不甚合乎它此刻在菜单上的位置。诚然，配这道出色的砂锅清汤，微甜的酒未尝不可；只是依我浅见，它同果酱一道，更能显出好处。”
+“瞧瞧，”布雷登无辜地说，“可见人是多么容易看走眼。若不是沾了彼得勋爵专家意见的光——把蒙哈榭认成苏玳的人，实在没资格姓温西——我就要断它不是同年份的蒙哈榭-艾奈，而是骑士蒙哈榭了，后者还略甜一分。不过想必正像大人说的，就着汤喝，它在我嘴里便显得比实际甜些。”
+伯爵锐利地看他一眼，不置一词。
+“再来一枚橄榄。”彼得一世好心地说。“心里惦着别的味道，是评不了酒的。”
+“多谢之至。”布雷登说。“这倒提醒了我——”他扯起一段关于橄榄的相当无聊的闲话，恰好把汤喝完，也恰好搭桥搭到一道烹调得精美绝伦的鮽鱼上场。
+伯爵若有所思地看着淡琥珀色的酒液叮咚斟进杯中。布雷登以标准姿势把杯举到鼻前，脸微微涨红。头一口刚沾唇，他激动地转向主人。
+“天哪，先生——”他开了头。
+主人抬手，止住他。
+彼得一世抿，闻，再抿，眉头聚拢了。彼得二世此时显然已放弃主张，只管大口畅饮，笑眯眯的，对现实的把握渐去渐远。
+“怎么样，先生？”伯爵轻问。
+“这瓶，”彼得一世说，“确凿是莱茵白，而且是我平生所尝最高贵的一瓶莱茵白；但我必须承认，眼下我一时说不出它的来路。”
+“说不出？”布雷登说。他的嗓音此刻像荆条蜜，甜与涩搅作一处。“那位先生也说不出？可我自忖能把它圈定在方圆两英里之内，虽然在此时此地的一座法国地窖里撞见它，实出我意料。它是莱茵白，诚如大人所言；不但如此，它是约翰尼斯堡。不是那表房的远亲，是正牌的城堡园约翰尼斯堡——echter Schloss Johannisberger。大人想必是战时几年同它失之交臂了（损失不小）。先父去世前一年埋下过几瓶；看来丹佛（Denver）的公爵地窖，存货不及我家充足。”
+“这桩缺憾，我必着手弥补。”硕果仅存的那位彼得斩钉截铁地说。”
+
+===Original===
+
+And yet I fancy I could place it within a couple of miles, though it is a wine I had hardly looked to find in a French cellar at this time. It is hock, as your lordship says, and at that it is Johannisberger. Not the plebeian cousin, but the *echter* Schloss Johannisberger from the castle vineyard itself. Your lordship must have missed it (to your great loss) during the war years. My father laid some down the year before he died, but it appears that the ducal cellars at Denver were less well furnished.”
+“I must set about remedying the omission,” said the remaining Peter, with determination.
+The *poulet* was served to the accompaniment of an argument over the Lafitte, his lordship placing it at 1878, Bredon maintaining it to be a relic of the glorious ’seventy-fives, slightly over-matured, but both agreeing as to its great age and noble pedigree.
+As to the Clos-Vougeôt, on the other hand, there was complete agreement; after a tentative suggestion of 1915, it was pronounced finally by Peter I to belong to the equally admirable though slightly lighter 1911 crop. The *pré-salé* was removed amid general applause, and the dessert was brought in.
+“Is it necessary,” asked Peter I, with a slight smile in the direction of Peter II﻿—now happily murmuring, “Damn good wine, damn good dinner, damn good show”﻿—“is it necessary to prolong this farce any further?”
+“Your lordship will not, surely, refuse to proceed with the discussion?” cried the count.
+“The point is sufficiently made, I fancy.”
+“But no one will surely ever refuse to discuss wine,” said Bredon, “least of all your lordship, who is so great an authority.”
+“Not on this,” said the other. “Frankly, it is a wine I do not care about. It is sweet and coarse, qualities that would damn any wine in the eyes﻿—the mouth, rather﻿—of a connoisseur. Did your excellent father have this laid down also, Mr. Bredon?”
+Bredon shook his head.
+“No,” he said, “no. Genuine Imperial Tokay is beyond the opportunities of Grub Street, I fear. Though I agree with you that it is horribly overrated﻿—with all due deference to yourself, monsieur le comte.”
+“In that case,” said the count, “we will pass at once to the liqueur. I admit that I had thought of puzzling these gentlemen with the local product, but, since one competitor seems to have scratched, it shall be brandy﻿—the only fitting close to a good wine-list.”
+
+===Chinese===
+
+上鸡的当口，两人为拉菲吵了一场：勋爵定它一八七八，布雷登咬定它是辉煌的七五年遗珍、略过熟了些；但两人都同意它年纪之大、出身之贵。
+而伏旧园上桌，两人意见倒完全一致；试探性地提过一回一九一五年之后，最终由彼得一世断为一九一一——同样可敬，只是稍轻一分的一年。海盐草地羊在满堂喝彩中撤下，甜点上来了。
+“还有必要，”彼得一世含笑瞥一眼彼得二世——此刻正美滋滋地咕哝“好酒，好饭，好戏”——“把这出闹剧再拖下去吗？”
+“大人总不至于拒不肯继续品评了吧？”伯爵失声喊。
+“话说得够清楚了，我想。”
+“可是谁也不至于拒谈美酒啊，”布雷登说，“大人这样的权威，尤其不至于。”
+“这一瓶谈不上，”另一位说。“老实讲，这酒我不喜欢。又甜又粗，这两条毛病，落在行家眼里——不如说嘴里——足以判任何酒死刑。您那位可敬的父亲也埋过这个吗，布雷登先生？”
+布雷登摇头。
+“没有，”他说，“没有。正牌帝国托卡伊，怕是格拉布街消受不起的。不过我同意您的看法，它被捧得太高——对您，伯爵先生，恕我直言。”
+“既然如此，”伯爵说，“我们这就进入利口酒。本想拿本地特产难一难诸位先生；如今既然一位选手似乎已退了赛，那就上白兰地——一张好酒单唯一体面的收梢。”
+
+===Original===
+
+In a slightly embarrassing silence the huge, round-bellied balloon glasses were set upon the table, and the few precious drops poured gently into each and set lightly swinging to release the bouquet.
+“This,” said Peter I, charmed again into amiability, “is, indeed, a wonderful old French brandy. Half a century old, I suppose.”
+“Your lordship’s praise lacks warmth,” replied Bredon. “This is *the* brandy﻿—the brandy of brandies﻿—the superb﻿—the incomparable﻿—the true Napoleon. It should be honoured like the emperor it is.”
+He rose to his feet, his napkin in his hand.
+“Sir,” said the count, turning to him, “I have on my right a most admirable judge of wine, but you are unique.” He motioned to Pierre, who solemnly brought forward the empty bottles, unswathed now, from the humble Chablis to the stately Napoleon, with the imperial seal blown in the glass. “Every time you have been correct as to growth and year. There cannot be six men in the world with such a palate as yours, and I thought that but one of them was an Englishman. Will you not favour us, this time, with your real name?”
+“It doesn’t matter what his name is,” said Peter I. He rose. “Put up your hands all of you. Count, the formula!”
+Bredon’s hands came up with a jerk, still clutching the napkin. The white folds spurted flame as his shot struck the other’s revolver cleanly between trigger and barrel, exploding the charge, to the extreme detriment of the glass chandelier. Peter I stood shaking his paralysed hand and cursing.
+Bredon kept him covered while he cocked a wary eye at Peter II, who, his rosy visions scattered by the report, seemed struggling back to aggressiveness.
+“Since the entertainment appears to be taking a lively turn,” observed Bredon, “perhaps you would be so good, count, as to search these gentlemen for further firearms. Thank you. Now, why should we not all sit down again and pass the bottle round?”
+“You﻿—*you* are﻿—” growled Peter I.
+“Oh, my name is Bredon all right,” said the young man cheerfully. “I loathe aliases. Like another fellow’s clothes, you know﻿—never seem quite to fit. Peter Death Bredon Wimsey﻿—a bit lengthy and all that, but handy when taken in instalments. I’ve got a passport and all those things, too, but I didn’t offer them, as their reputation here seems a little blown upon, so to speak.
+
+===Chinese===
+
+在一片微微尴尬的静默中，圆滚滚的大肚球形杯摆上了桌，每只里轻轻注入宝贵的几滴，轻轻旋着，叫香气醒来。
+“这，”彼得一世重新和悦起来，“确是一瓶神妙的法国陈年白兰地。半个世纪了吧，我猜。”
+“大人的赞词欠些热度。”布雷登答。“这可是白兰地——白兰地中的白兰地——超群——绝伦——真正的拿破仑。当以敬帝之礼敬之。”
+他站起身，餐巾在手。
+“先生，”伯爵转向他，“我右手这位是品酒的大行家；而您，独一无二。”他示意皮埃尔；皮埃尔神情庄重地把空酒瓶一一捧上，此时已褪尽锦裹，从谦逊的夏布利一路到气度俨然、瓶身吹铸着帝国印玺的拿破仑。“每一瓶，产地年份，您句句皆中。世上有着您这样一条舌头的，不出六人；而我原以为其中英国人只占一位。可否请您这回赏个真名？”
+“他姓什么无关紧要。”彼得一世说着站起。“都把手举起来。伯爵，配方！”
+布雷登的手霍然举起，仍攥着餐巾。白布间火光一喷——他那一枪，端端正正打在对方左轮的扳机与枪管之间，引燃了膛中的火，玻璃吊灯遭了大殃。彼得一世站在那儿，甩着震麻的手咒骂。
+布雷登一面对他保持瞄准，一面机警地瞟着彼得二世；枪声震散了那位的玫瑰色幻梦，他正挣扎着杀回好斗的状态。
+“既然余兴节目眼看越发热闹，”布雷登说，“伯爵，可否有劳您搜一搜两位先生身上还有没有火器？谢谢。现在，咱们何不都重新坐下，把这瓶酒轮着传一圈？”
+“你——你——到底——”彼得一世低吼。
+“哦，我姓布雷登，货真价实。”青年愉快地说。“我最恨化名。跟穿别人的衣裳一样，晓得吧——总不合身。彼得·迪斯·布雷登·温西——长了点，如此等等，分期使用倒还顺手。护照那一套我也有，只是没敢拿出来——它们在这儿的信誉，可以说是有点让风刮坏了。”
+
+===Original===
+
+As regards the formula, I think I’d better give you my personal cheque for it﻿—all sorts of people seem able to go about flourishing Bank of England notes. Personally, I think all this secret diplomacy work is a mistake, but that’s the War Office’s pigeon. I suppose we all brought similar credentials. Yes, I thought so. Some bright person seems to have sold himself very successfully in two places at once. But you two must have been having a lively time, each thinking the other was me.”
+“My lord,” said the count heavily, “these two men are, or were, Englishmen, I suppose. I do not care to know what Governments have purchased their treachery. But where they stand, I, alas! stand too. To our venal and corrupt Republic I, as a Royalist, acknowledge no allegiance. But it is in my heart that I have agreed to sell my country to England because of my poverty. Go back to your War Office and say I will not give you the formula. If war should come between our countries﻿—which may God avert!﻿—I will be found on the side of France. That, my lord, is my last word.”
+Wimsey bowed.
+“Sir,” he said, “it appears that my mission has, after all, failed. I am glad of it. This trafficking in destruction is a dirty kind of business after all. Let us shut the door upon these two, who are neither flesh nor fowl, and finish the brandy in the library.”
+
+===Chinese===
+
+至于配方，我想最好付您我私人签的支票——英格兰银行钞票，如今好像人人都揣着满街晃。就我个人而言，这种秘密外交的差事，我本以为就是桩错；不过那是陆军部的事。咱们仨的凭证想必一个路数。是了，我就料到。哪位能人把自己成功地在两处各卖了一回。可你们二位这一路必定热闹，各把对方当成了我。”
+“大人，”伯爵沉声道，“这两位，想必曾经是英国人。他们效忠过谁，我不愿知晓。可他们今日站在哪里，唉，我也站在哪里。作为一个保王党人，我对这个唯利是图的腐败共和政府，本不承认有任何效忠。然而我心中明白，只因贫穷，我应允过把祖国卖给英国。请回禀贵国陆军部：配方我不给了。倘若两国之间当真起了战事——愿上帝拦住它！——人们会发现我站在法国一边。大人，这是我的最后一言。”
+温西躬身。
+“先生，”他说，“看来我的使命终究失败了。我很高兴它失败。这种拿毁灭做买卖的营生，到底肮脏。咱们把这两位不伦不类的先生关在门外，到书房把那瓶白兰地喝完吧。”
+
+## The Learned Adventure of the Dragon’s Head / 龙首的博学奇遇
+===Original===
+
+“Uncle Peter!”
+“Half a jiff, Gherkins. No, I don’t think I’ll take the Catullus, Mr. Ffolliott. After all, thirteen guineas is a bit steep without either the title or the last folio, what? But you might send me round the Vitruvius and the *Satyricon* when they come in; I’d like to have a look at them, anyhow. Well, old man, what is it?”
+“Do come and look at these pictures, Uncle Peter. I’m sure it’s an awfully old book.”
+Lord Peter Wimsey sighed as he picked his way out of Mr. Ffolliott’s dark back shop, strewn with the flotsam and jetsam of many libraries. An unexpected outbreak of measles at Mr. Bultridge’s excellent preparatory school, coinciding with the absence of the Duke and Duchess of Denver on the Continent, had saddled his lordship with his ten-year-old nephew, Viscount St. George, more commonly known as Young Jerry, Jerrykins, or Pickled Gherkins. Lord Peter was not one of those born uncles who delight old nurses by their fascinating “way with” children. He succeeded, however, in earning tolerance on honourable terms by treating the young with the same scrupulous politeness which he extended to their elders. He therefore prepared to receive Gherkins’s discovery with respect, though a child’s taste was not to be trusted, and the book might quite well be some horror of woolly mezzotints or an inferior modern reprint adorned with leprous electros. Nothing much better was really to be expected from the “cheap shelf” exposed to the dust of the street.
+“Uncle! there’s a funny man here, with a great long nose and ears and a tail and dogs’ heads all over his body. *Monstrum hoc Cracoviae*﻿—that’s a monster, isn’t it? I should jolly well think it was. What’s *Cracoviae*, Uncle Peter?”
+“Oh,” said Lord Peter, greatly relieved, “the Krakow monster?” A portrait of that distressing infant certainly argued a respectable antiquity. “Let’s have a look. Quite right, it’s a very old book﻿—Münster’s *Cosmographia Universalis*. I’m glad you know good stuff when you see it, Gherkins. What’s the *Cosmographia* doing out here, Mr. Ffolliott, at five bob?”
+“Well, my lord,” said the bookseller, who had followed his customers to the door, “it’s in a very bad state, you see; covers loose and nearly all the double-page maps missing. It came in a few weeks ago﻿—dumped in with a collection we bought from a gentleman in Norfolk﻿—you’ll find his name in it﻿—Dr.
+
+===Chinese===
+
+“彼得叔叔！”
+“稍等一瞬，小黄瓜。不，卡图卢斯我看就算了，福利奥特先生。缺了书名页又缺末叶的东西，十三几尼终究贵了点，对吧？不过《建筑十书》和《萨蒂利孔》到货时给我送来；无论如何我想过过目。好了，老伙计，什么事？”
+“快来看这些图，彼得叔叔。我敢说这是本特别老的书。”
+彼得·温西勋爵叹了口气，从福利奥特先生那间昏暗的里店择路而出——店里四处堆着各家藏书的漂流残骸。布尔布里奇先生那所极好的预备学校意外暴发麻疹，恰逢丹佛公爵夫妇身在欧陆，爵爷便背上了一个包衢：他十岁的外甥圣乔治子爵——通称小杰里、杰里金，或者“脆黄瓜”。彼得勋爵不属于天生的叔叔那一类——靠迷人的“哄孩子的本事”博老保姆们欢心。不过他以体面的条件赢得了容忍：对幼者，他施以同长者一模一样的一丝不苟的礼貌。于是他准备郑重其事地验收小黄瓜的发现，虽说孩子的眼光信不得，那书也完全可能是一堆毛糊糊的锌版画恐怖，或者一部缀满斑驳电铸版的劣质现代重印本。说实在的，摆在临街扬尘的“廉价架”上，本也不该指望好过这个。
+“叔叔！这儿有个怪人，长鼻子大耳朵一条尾巴，浑身全是狗头。*Monstrum hoc Cracoviae*——这是怪物吧？我看像极了。*Cracoviae*是什么，彼得叔叔？”
+“哦，”彼得勋爵大松一口气，“克拉科夫怪物？”这幅叫人过目难忘的怪婴的画像，足证年代可观。“让我瞧瞧。没错，很老的书——明斯特的《宇宙通志》（*Cosmographia Universalis*）。小黄瓜，你能识货，我很高兴。《宇宙通志》怎么摆到这儿来了，福利奥特先生，才卖五先令？”
+“唉，爵爷，”书商跟着顾客走到门口，“您瞧，品相很糟；封面松脱，双页地图几乎全缺。几周前收进来的——混在一批我们从诺福克一位先生手里购进的藏书中——书里有他的名字——
+
+===Original===
+
+Conyers of Yelsall Manor. Of course, we might keep it and try to make up a complete copy when we get another example. But it’s rather out of our line, as you know, classical authors being our speciality. So we just put it out to go for what it would fetch in the status quo, as you might say.”
+“Oh, look!” broke in Gherkins. “Here’s a picture of a man being chopped up in little bits. What does it say about it?”
+“I thought you could read Latin.”
+“Well, but it’s all full of sort of pothooks. What do they mean?”
+“They’re just contractions,” said Lord Peter patiently. “ ‘*Solent quoque hujus insulae cultores*’﻿—it is the custom of the dwellers in this island, when they see their parents stricken in years and of no further use, to take them down into the marketplace and sell them to the cannibals, who kill them and eat them for food. This they do also with younger persons when they fall into any desperate sickness.”
+“Ha, ha!” said Mr. Ffolliott. “Rather sharp practice on the poor cannibals. They never got anything but tough old joints or diseased meat, eh?”
+“The inhabitants seem to have had thoroughly advanced notions of business,” agreed his lordship.
+The viscount was enthralled.
+“I *do* like this book,” he said; “could I buy it out of my pocket-money, please?”
+“Another problem for uncles,” thought Lord Peter, rapidly ransacking his recollections of the *Cosmographia* to determine whether any of its illustrations were indelicate; for he knew the duchess to be straitlaced. On consideration, he could only remember one that was dubious, and there was a sporting chance that the duchess might fail to light upon it.
+“Well,” he said judicially, “in your place, Gherkins, I should be inclined to buy it. It’s in a bad state, as Mr. Ffolliott has honourably told you﻿—otherwise, of course, it would be exceedingly valuable; but, apart from the lost pages, it’s a very nice clean copy, and certainly worth five shillings to you, if you think of starting a collection.”
+Till that moment, the viscount had obviously been more impressed by the cannibals than by the state of the margins, but the idea of figuring next term at Mr. Bultridge’s as a collector of rare editions had undeniable charm.
+“None of the other fellows collect books,” he said; “they collect stamps, mostly. I think stamps are rather ordinary, don’t you, Uncle Peter? I was rather thinking of giving up stamps. Mr.
+
+===Chinese===
+
+耶尔索尔庄园的康纳斯医生。当然，我们可以留着，等再收到一部凑成全帙。可这有点出我们的行当，您知道，古典名家才是本店的专长。所以就照原样摆出去，能卖几个算几个，您可以说。”
+“哦，看！”小黄瓜插话。“这有张图，一个人被剁成小块。上面说什么？”
+“我还当你能读拉丁文。”
+“能啊，可满页都是弯弯钩钩。什么意思？”
+“那不过是缩写，”彼得勋爵耐心地说。“‘*Solent quoque hujus insulae cultores*’——此岛居民习于：见父母年迈无用，便带往集市，卖给食人族；食人族杀之，以为食粮。后辈若染不治之症，他们亦照此办理。”
+“哈哈！”福利奥特先生说。“对可怜的食人族可够精的。到手的净是嚼不动的老肉、病肉，嗯？”
+“这岛民的生意经，看来是相当前卫，”爵爷表示同意。
+子爵听入了迷。
+“我太喜欢这书了，”他说；“能用我的零花钱买下么，求您？”
+“又一道叔叔的难题，”彼得勋爵心想，一面飞快翻检自己对《宇宙通志》的记忆，看有没有不雅的插图——他知道公爵夫人古板。想来想去，可疑的只记得一幅，而公爵夫人未必偏偏翻到它，这把赌可以打。
+“这个嘛，”他摆出裁决的口气，“我要是你，小黄瓜，就倾向买下。品相不佳，福利奥特先生已如实相告——不然当然价值不菲；但除去缺页，这是很干净的一部好本子；你若打算搞收藏，五先令绝对值。”
+到那一刻为止，子爵显然对食人族的印象远比对书边品相深；可下学期以珍本收藏家的身份现身布尔布里奇先生的学校——这个前景自有不容否认的魅力。
+“别的家伙没一个藏书，”他说；“多半集邮。我觉得邮票太平常了，你说呢，彼得叔叔？我正想放弃集邮呢。
+
+===Original===
+
+Porter, who takes us for history, has got a lot of books like yours, and he is a splendid man at footer.”
+Rightly interpreting this reference to Mr. Porter, Lord Peter gave it as his opinion that book-collecting could be a perfectly manly pursuit. Girls, he said, practically never took it up, because it meant so much learning about dates and typefaces and other technicalities which called for a masculine brain.
+“Besides,” he added, “it’s a very interesting book in itself, you know. Well worth dipping into.”
+“I’ll take it, please,” said the viscount, blushing a little at transacting so important and expensive a piece of business; for the duchess did not encourage lavish spending by little boys, and was strict in the matter of allowances.
+Mr. Ffolliott bowed, and took the *Cosmographia* away to wrap it up.
+“Are you all right for cash?” enquired Lord Peter discreetly. “Or can I be of temporary assistance?”
+“No, thank you, uncle; I’ve got Aunt Mary’s half-crown and four shillings of my pocket-money, because, you see, with the measles happening, we didn’t have our dormitory spread, and I was saving up for that.”
+The business being settled in this gentlemanly manner, and the budding bibliophile taking personal and immediate charge of the stout, square volume, a taxi was chartered which, in due course of traffic delays, brought the *Cosmographia* to 110A Piccadilly.
+---
+“And who, Bunter, is Mr. Wilberforce Pope?”
+“I do not think we know the gentleman, my lord. He is asking to see your lordship for a few minutes on business.”
+“He probably wants me to find a lost dog for his maiden aunt. What it is to have acquired a reputation as a sleuth! Show him in. Gherkins, if this good gentleman’s business turns out to be private, you’d better retire into the dining-room.”
+“Yes, Uncle Peter,” said the viscount dutifully. He was extended on his stomach on the library hearthrug, laboriously picking his way through the more exciting-looking bits of the *Cosmographia*, with the aid of Messrs. Lewis & Short, whose monumental compilation he had hitherto looked upon as a barbarous invention for the annoyance of upper forms.
+Mr. Wilberforce Pope turned out to be a rather plump, fair gentleman in the late thirties, with a prematurely bald forehead, horn-rimmed spectacles, and an engaging manner.
+“You will excuse my intrusion, won’t you?” he began.
+
+===Chinese===
+
+波特先生——教我们历史的——有好多您这样的书，他还是踢足球的一把好手。”
+彼得勋爵准确地解读了这句关于波特先生的考语，发表意见说：藏书完全可以是一种有男子气的营生。女孩子，他说，几乎从不染指，因为这需要大量钻研年代、字体和种种技术名目，非男性头脑不可。
+“再说了，”他补充，“这书本身就非常有趣，你知道。很值得随时翻翻。”
+“我买了，劳驾。”子爵说，经手这样一桩重大而破费的买卖，脸微微红了——公爵夫人不鼓励小孩子大手大脚，零用钱上管得极严。
+福利奥特先生一躬身，把《宇宙通志》拿去打包。
+“现钱够么？”彼得勋爵婉转地问。“要不要我暂且周转一下？”
+“不用，谢谢叔叔；我有玛丽姑妈给的半克朗，还有零花钱里的四先令——您知道，赶上闹麻疹，宿舍茶会没开成，那笔钱我正省着呢。”
+买卖以这般君子风度成交，崭露头角的爱书人亲自即时抱起那部厚实的方本书，一辆出租汽车被雇下，照例一路堵着，终于把《宇宙通志》送到了皮卡迪利大街110A号（110A Piccadilly）。
+---
+“邦特，这位威尔伯福斯·波普先生是谁？”
+“我想我们不认识这位先生，爵爷。他求见爵爷几分钟，谈点事务。”
+“八成是要我替他的老小姐姑妈找条走失的狗。得了神探的名声，就是这个下场！请他进来。小黄瓜，这位好先生的事务若涉及隐私，你最好退到饭厅去。”
+“是，彼得叔叔。”子爵乖乖地应了。他趴在书房壁炉前的地毯上，借着刘易斯-肖特那部大词典的帮忙，费力地啿着《宇宙通志》里看着最来劲的段落——那部皇皇巨编，他此前一直视作专门折腾高年级的野蛮发明。
+威尔伯福斯·波普先生原来是位白白胖胖的绅士，三十七八年纪，额顶早秃，戴角质框眼镜，做派讨喜。
+“您一定原谅我这番唐突，好不好？”他开了口。
+
+===Original===
+
+“I’m sure you must think me a terrible nuisance. But I wormed your name and address out of Mr. Ffolliott. Not his fault, really. You won’t blame him, will you? I positively badgered the poor man. Sat down on his doorstep and refused to go, though the boy was putting up the shutters. I’m afraid you will think me very silly when you know what it’s all about. But you really mustn’t hold poor Mr. Ffolliott responsible, now, will you?”
+“Not at all,” said his lordship. “I mean, I’m charmed and all that sort of thing. Something I can do for you about books? You’re a collector, perhaps? Will you have a drink or anything?”
+“Well, no,” said Mr. Pope, with a faint giggle. “No, not exactly a collector. Thank you very much, just a spot﻿—no, literally a spot. Thank you; no”﻿—he glanced round the bookshelves, with their rows of rich old leather bindings﻿—“certainly not a collector. But I happen to be﻿—er, interested﻿—sentimentally interested﻿—in a purchase you made yesterday. Really, such a very small matter. You will think it foolish. But I am told you are the present owner of a copy of Münster’s *Cosmographia*, which used to belong to my uncle, Dr. Conyers.”
+Gherkins looked up suddenly, seeing that the conversation had a personal interest for him.
+“Well, that’s not quite correct,” said Wimsey. “I was there at the time, but the actual purchaser is my nephew. Gerald, Mr. Pope is interested in your *Cosmographia*. My nephew, Lord St. George.”
+“How do you do, young man,” said Mr. Pope affably. “I see that the collecting spirit runs in the family. A great Latin scholar too, I expect, eh? Ready to decline *jusjurandum* with the best of us? Ha, ha! And what are you going to do when you grow up? Be Lord Chancellor, eh? Now, I bet you think you’d rather be an engine-driver, what, what?”
+“No, thank you,” said the viscount, with aloofness.
+“What, not an engine-driver? Well, now, I want you to be a real business man this time. Put through a book deal, you know. Your uncle will see I offer you a fair price, what? Ha, ha! Now, you see, that picture-book of yours has a great value for me that it wouldn’t have for anybody else. When *I* was a little boy of your age it was one of my very greatest joys. I used to have it to look at on Sundays. Ah, dear!
+
+===Chinese===
+
+“您心里准觉得我讨厌透顶。可您的大名住址，是我从福利奥特先生那儿磨出来的。实在怪不得他。您不会怪他吧？我把那可怜人缠惨了。坐在他店门口不肯走，伙计都上门板了。等您知道事情原委，只怕要觉得我蠢得很。可您千万不能让可怜的福利奥特先生担干系，行不行？”
+“哪里的话，”爵爷说。“我是说，不胜荣幸，云云。书上面有什么可效劳的？您是位收藏家？喝点什么？”
+“呢，不是，”波普先生轻轻唂唂一笑。“不，算不上收藏家。多谢，就一丁点——不，真就一丁点。谢谢；不喝了”——他环顾四壁书架，一排排古雅的旧皮面装帧——“绝对算不上。只是我恰好——呢——对——怀着感情——对您昨天购进的一件东西怀着感情。实在是桩顶小的事。您要觉得傻气的。可我听说，明斯特《宇宙通志》的一部本子，如今正在您手上，它原先属于我伯父康纳斯医生。”
+小黄瓜猛地抬头，发觉这话题同自己切身相关。
+“唔，这说法不太准确，”温西说。“当时我在场，可真正掏钱的是我外甥。杰拉德，波普先生对你的《宇宙通志》感兴趣。我外甥，圣乔治勋爵。”
+“你好啊，年轻人，”波普先生和蕔可亲。“看来收藏的癖好是家传的。拉丁文想必也是大行家，嗯？随时能同我们一样变格*jusjurandum*？哈哈！长大打算做什么呀？做大法官，嗯？我打赌，你心里其实更想当火车司机，对不对？”
+“不想，谢谢。”子爵矜持地说。
+“什么，不想当火车司机？好，这回我要请你当一回真正的生意人。谈成一笔图书买卖，懂吧。你叔叔会见证我出价公道，嗯？哈哈！你瞧，你那本画书，于我有一份对旁人来说没有的巨大价值。我做你这么大的小男孩时，它是我最大的几桩乐事之一。从前每到星期天，都让我翻着看。啊，天哪！
+
+===Original===
+
+the happy hours I used to spend with those quaint old engravings, and the funny old maps with the ships and salamanders and ‘*Hic dracones*’﻿—you know what *that* means, I dare say. What does it mean?”
+“Here are dragons,” said the viscount, unwillingly but still politely.
+“Quite right. I *knew* you were a scholar.”
+“It’s a very attractive book,” said Lord Peter. “My nephew was quite entranced by the famous Krakow monster.”
+“Ah yes﻿—a glorious monster, isn’t it?” agreed Mr. Pope, with enthusiasm. “Many’s the time I’ve fancied myself as Sir Lancelot or somebody on a white war horse, charging that monster, lance in rest, with the captive princess cheering me on. Ah! childhood! You’re living the happiest days of your life, young man. You won’t believe me, but you are.”
+“Now what is it exactly you want my nephew to do?” enquired Lord Peter a little sharply.
+“Quite right, quite right. Well now, you know, my uncle, Dr. Conyers, sold his library a few months ago. I was abroad at the time, and it was only yesterday, when I went down to Yelsall on a visit, that I learnt the dear old book had gone with the rest. I can’t tell you how distressed I was. I know it’s not valuable﻿—a great many pages missing and all that﻿—but I can’t bear to think of its being gone. So, purely from sentimental reasons, as I said, I hurried off to Ffolliott’s to see if I could get it back. I was quite upset to find I was too late, and gave poor Mr. Ffolliott no peace till he told me the name of the purchaser. Now, you see, Lord St. George, I’m here to make you an offer for the book. Come, now, double what you gave for it. That’s a good offer, isn’t it, Lord Peter? Ha, ha! And you will be doing me a very great kindness as well.”
+Viscount St. George looked rather distressed, and turned appealingly to his uncle.
+“Well, Gerald,” said Lord Peter, “it’s your affair, you know. What do you say?”
+The viscount stood first on one leg and then on the other. The career of a book collector evidently had its problems, like other careers.
+“If you please, Uncle Peter,” he said, with embarrassment, “may I whisper?”
+“It’s not usually considered the thing to whisper, Gherkins, but you could ask Mr. Pope for time to consider his offer. Or you could say you would prefer to consult me first. That would be quite in order.”
+“Then, if you don’t mind, Mr. Pope, I should like to consult my uncle first.”
+
+===Chinese===
+
+——同那些古雅的老雕版、同那些好玩的旧地图一起度过的快活时辰：地图上有帆船、蝾螈，还有‘*Hic dracones*’——它什么意思，你想必知道。说说看？”
+“此处有龙。”子爵不情愿却依然礼貌地答。
+“完全正确。我就知道你是位学者。”
+“这书确实引人，”彼得勋爵说。“我外甥让那头著名的克拉科夫怪物迷得不轻。”
+“可不是——一头威风的怪物，嗯？”波普先生热情附和。“多少回，我把自己想成兰斯洛特爵士，或者哪位骑白马的骑士，挺枪冲向那怪物，被俘的公主在旁为我呐喊助威。啊！童年！年轻人，你正过着一生最幸福的日子。你不会信，可就是。”
+“那么，您究竟想请我外甥做什么？”彼得勋爵问，语气略带锋芒。
+“对，对。是这样的：我伯父康纳斯医生，几个月前把藏书卖了。我当时在国外，直到昨天去耶尔索尔做客，才知道那本心爱的老书也跟着散出去了。您不知道我多难受。我知道它不值钱——缺了好多页什么的——可一想到它没了，我就受不了。所以呢，正如所说，纯粹出于感情，我赶到福利奥特店里想赎回来。发觉晚了一步，心里好不是滋味，缠着可怜的福利奥特先生不放，直到他说出买主大名。喏，圣乔治勋爵，你瞧，我就是来向你出价的。来吧，你出价的加倍。这条件不坏吧，彼得勋爵？哈哈！而且你也算帮了我一个大忙。”
+圣乔治子爵显得挺为难，向舅舅投去求援的目光。
+“这个，杰拉德，”彼得勋爵说，“你知道，这是你的事。你怎么说？”
+子爵先是单脚站，又换另一只脚。藏书家这行当，看来同别的行当一样，也有它的难处。
+“对不起，彼得叔叔，”他窘迫地说，“我能咬耳朵吗？”
+“咬耳朵一般不算规矩，小黄瓜，不过你可以请波普先生给你时间考虑。或者就说，你想先同我商量一下。这都合乎章法。”
+“那么，您别见怪，波普先生，我想先同舅舅商量一下。”
+
+===Original===
+
+“Certainly, certainly; ha, ha!” said Mr. Pope. “Very prudent to consult a collector of greater experience, what? Ah! the younger generation, eh, Lord Peter? Regular little business men already.”
+“Excuse us, then, for one moment,” said Lord Peter, and drew his nephew into the dining-room.
+“I say, Uncle Peter,” said the collector breathlessly, when the door was shut, “*need* I give him my book? I don’t think he’s a very nice man. I *hate* people who ask you to decline nouns for them.”
+“Certainly you needn’t, Gherkins, if you don’t want to. The book is yours, and you’ve a right to it.”
+“What would *you* do, uncle?”
+Before replying, Lord Peter, in the most surprising manner, tiptoed gently to the door which communicated with the library and flung it suddenly open, in time to catch Mr. Pope kneeling on the hearthrug intently turning over the pages of the coveted volume, which lay as the owner had left it. He started to his feet in a flurried manner as the door opened.
+“Do help yourself, Mr. Pope, won’t you?” cried Lord Peter hospitably, and closed the door again.
+“What is it, Uncle Peter?”
+“If you want my advice, Gherkins, I should be rather careful how you had any dealings with Mr. Pope. I don’t think he’s telling the truth. He called those woodcuts engravings﻿—although, of course, that may be just his ignorance. But I can’t believe that he spent all his childhood’s Sunday afternoons studying those maps and picking out the dragons in them, because, as you may have noticed for yourself, old Münster put very few dragons into his maps. They’re mostly just plain maps﻿—a bit queer to our ideas of geography, but perfectly straightforward. That was why I brought in the Krakow monster, and, you see, he thought it was some sort of dragon.”
+“Oh, I say, uncle! So you said that on purpose!”
+“If Mr. Pope wants the *Cosmographia*, it’s for some reason he doesn’t want to tell us about. And, that being so, I wouldn’t be in too big a hurry to sell, if the book were mine. See?”
+“Do you mean there’s something frightfully valuable about the book, which we don’t know?”
+“Possibly.”
+“How exciting! It’s just like a story in the *Boy’s Friend Library*. What am I to say to him, uncle?”
+“Well, in your place I wouldn’t be dramatic or anything. I’d just say you’ve considered the matter, and you’ve taken a fancy to the book and have decided not to sell.
+
+===Chinese===
+
+“当然，当然；哈哈！”波普先生说。“请教经验更老的收藏家，非常审慎，嗯？啊！年轻一代，是吧，彼得勋爵？已经是规矩的小生意人了。”
+“那就失陪片刻。”彼得勋爵说着，把外甥带进饭厅。
+“我说，彼得叔叔，”门一关上，小收藏家就急促地问，“我非得把书给他么？我觉得他不是个很好的人。我最恨叫你给名词变格的人。”
+“当然不必，小黄瓜，你不想给就不给。书是你的，你有这个权利。”
+“换了您怎么办，叔叔？”
+答话之前，彼得勋爵以最出人意料的方式，踹脚溜到通往书房的那道门边，猛地拉开——正撞见波普先生跪在壁炉地毯上，聚精会神地翻着那部惹眼的书；书还摊在小主人搁下的地方。门一开，他慌忙跳起来。
+“请随意，波普先生，别客气！”彼得勋爵热络地喊，随手又把门带上。
+“怎么了，彼得叔叔？”
+“要听我的意见，小黄瓜，同波普先生打交道，得多加小心。我认为他没说实话。他把那些木刻叫作雕版——当然，也可能只是无知。可我不信他童年的每个星期天下午都在钻研那些地图、把里面的龙挑出来——因为你自己也留意到了，老明斯特往地图里画的龙极少。多半就是寻常地图——按我们的地理观念有点古怪，但端端正正。正因如此，我才把克拉科夫怪物提出来，你瞧，他真当它是什么龙了。”
+“哦，我说，叔叔！您是故意说的！”
+“波普先生要这书《宇宙通志》，为的是某个他不愿明说的缘故。既然如此，书若是我的，我不急着卖。明白？”
+“您是说，书里有什么我们不知道的、了不得的值钱东西？”
+“有可能。”
+“太带劲了！跟《少年之友文库》里的故事一模一样。我怎么跟他说，叔叔？”
+“这个嘛，我要是你，就不来戏剧腔什么的。只说：你考虑过了，喜欢上了这书，决定不卖。
+
+===Original===
+
+You thank him for his offer, of course.”
+“Yes﻿—er, won’t you say it for me, uncle?”
+“I think it would look better if you did it yourself.”
+“Yes, perhaps it would. Will he be very cross?”
+“Possibly,” said Lord Peter, “but, if he is, he won’t let on. Ready?”
+The consulting committee accordingly returned to the library. Mr. Pope had prudently retired from the hearthrug and was examining a distant bookcase.
+“Thank you very much for your offer, Mr. Pope,” said the viscount, striding stoutly up to him, “but I have considered it, and I have taken a﻿—a﻿—a fancy for the book and decided not to sell.”
+“Sorry and all that,” put in Lord Peter, “but my nephew’s adamant about it. No, it isn’t the price; he wants the book. Wish I could oblige you, but it isn’t in my hands. Won’t you take something else before you go? Really? Ring the bell, Gherkins. My man will see you to the lift. *Good* evening.”
+When the visitor had gone, Lord Peter returned and thoughtfully picked up the book.
+“We were awful idiots to leave him with it, Gherkins, even for a moment. Luckily, there’s no harm done.”
+“You don’t think he found out anything while we were away, do you, uncle?” gasped Gherkins, open-eyed.
+“I’m sure he didn’t.”
+“Why?”
+“He offered me fifty pounds for it on the way to the door. Gave the game away. H’m! Bunter.”
+“My lord?”
+“Put this book in the safe and bring me back the keys. And you’d better set all the burglar alarms when you lock up.”
+“Oo﻿—er!” said Viscount St. George.
+---
+On the third morning after the visit of Mr. Wilberforce Pope, the viscount was seated at a very late breakfast in his uncle’s flat, after the most glorious and soul-satisfying night that ever boy experienced. He was almost too excited to eat the kidneys and bacon placed before him by Bunter, whose usual impeccable manner was not in the least impaired by a rapidly swelling and blackening eye.
+It was about two in the morning that Gherkins﻿—who had not slept very well, owing to too lavish and grown-up a dinner and theatre the evening before﻿—became aware of a stealthy sound somewhere in the direction of the fire-escape. He had got out of bed and crept very softly into Lord Peter’s room and woken him up. He had said: “Uncle Peter, I’m sure there’s burglars on the fire-escape.”
+
+===Chinese===
+
+当然，还要谢谢他的好意。”
+“是——呢，您不能替我说么，叔叔？”
+“你自己说，样子更好。”
+“是，也许。他会很恼火么？”
+“可能，”彼得勋爵说，“不过就算恼火，他也不会露出来。准备好了？”
+咨询委员会于是回到书房。波普先生已审慎地从壁炉地毯撤防，正在察看远处的一只书柜。
+“多谢您的好意，波普先生，”子爵昂然大步走上前去，“可我考虑过了，我——我——我喜欢上了这本书，决定不卖。”
+“抱歉之至，云云，”彼得勋爵插话，“可我外甥铁了心。不，不是价钱的事；他就是想要这书。但愿能效劳，可这事不在我手里。走之前不再来点什么？真不？按铃，小黄瓜。我的人会送您到电梯口。晚安。”
+客人走后，彼得勋爵回来，若有所思地拿起书。
+“把他单独留在书旁边，哪怕一分钟，咱们也是蠢透了，小黄瓜。所幸没出岔子。”
+“您不觉得我们出去那会儿他查出了什么吧，叔叔？”小黄瓜瞪圆了眼。
+“我确信没有。”
+“为什么？”
+“送他出门的半道上，他开价五十镑买它。自己把底泄了。嗯！邦特。”
+“爵爷？”
+“把这本书放进保险柜，钥匙拿来还我。今晚锁门时，最好把防贼警铃全上上。”
+“哦——啊！”圣乔治子爵说。
+---
+威尔伯福斯·波普先生来访后的第三个早晨，子爵在舅舅的公寓里吃着迟迟的早餐——此前是一个男孩所能经历的最辉煌、最荡气回肠的夜晚。他激动得几乎吃不下邦特端来的腰子熏肉；而邦特那一贯无懈可击的仪态，丝毫没有因为一只迅速肿起发青的眼睛而减色。
+凌晨两点钟左右，小黄瓜——前一晚的晚餐和戏剧太铺张、太成人化，他睡得不沉——察觉太平梯方向有一阵鬼祟的响动。他下了床，蹑手蹑脚溜进彼得勋爵的房间，叫醒了他。他说：“彼得叔叔，我敢肯定，太平梯上有贼。”
+
+===Original===
+
+And Uncle Peter, instead of saying, “Nonsense, Gherkins, hurry up and get back to bed,” had sat up and listened and said: “By Jove, Gherkins, I believe you’re right.” And had sent Gherkins to call Bunter. And on his return, Gherkins, who had always regarded his uncle as a very top-hatted sort of person, actually saw him take from his handkerchief-drawer an undeniable automatic pistol.
+It was at this point that Lord Peter was apotheosed from the state of Quite Decent Uncle to that of Glorified Uncle. He said:
+“Look here, Gherkins, we don’t know how many of these blighters there’ll be, so you must be jolly smart and do anything I say sharp, on the word of command﻿—even if I have to say ‘Scoot.’ Promise?”
+Gherkins promised, with his heart thumping, and they sat waiting in the dark, till suddenly a little electric bell rang sharply just over the head of Lord Peter’s bed and a green light shone out.
+“The library window,” said his lordship, promptly silencing the bell by turning a switch. “If they heard, they may think better of it. We’ll give them a few minutes.”
+They gave them five minutes, and then crept very quietly down the passage.
+“Go round by the dining-room, Bunter,” said his lordship; “they may bolt that way.”
+With infinite precaution, he unlocked and opened the library door, and Gherkins noticed how silently the locks moved.
+A circle of light from an electric torch was moving slowly along the bookshelves. The burglars had obviously heard nothing of the counterattack. Indeed, they seemed to have troubles enough of their own to keep their attention occupied. As his eyes grew accustomed to the dim light, Gherkins made out that one man was standing holding the torch, while the other took down and examined the books. It was fascinating to watch his apparently disembodied hands move along the shelves in the torchlight.
+The man muttered discontentedly. Obviously the job was proving a harder one than they had bargained for. The habit of ancient authors of abbreviating the titles on the backs of their volumes, or leaving them completely untitled, made things extremely awkward. From time to time the man with the torch extended his hand into the light. It held a piece of paper, which they anxiously compared with the titlepage of a book. Then the volume was replaced and the tedious search went on.
+
+===Chinese===
+
+而彼得叔叔呢，没说“胡说，小黄瓜，快回床上去”，反而坐起来听了听，说：“天哪，小黄瓜，我看你说得对。”还派小黄瓜去叫邦特。回来时，一向把舅舅视作高礼帽式体面人物的小黄瓜，亲眼看见他从手帕抽屉里取出一把如假包换的自动手枪。
+正是在这一刻，彼得勋爵从“相当不错的舅舅”升格为“神化的舅舅”。他说：
+“听着，小黄瓜，不知道这帮家伙来几个，所以你务必机灵，我一声令下立刻照办——哪怕我喊‘快溜’。答应？”
+小黄瓜答应了，心口咚咚直跳。两人摸黑坐着等，忽然，彼得勋爵床头正上方一只小电铃尖锐地响了，一盏绿灯亮起。
+“书房窗户，”爵爷说着，一拨开关把铃掐灭。“他们若听见了，兴许知难而退。给他们几分钟。”
+他们给了五分钟，随后悄没声地摸下走廊。
+“绕饭厅走，邦特，”爵爷说；“他们兴许往那边跑。”
+他万般小心地开锁推开门，小黄瓜注意到锁簧动得何其无声。
+一环电筒光正沿书架缓缓移动。窃贼显然毫无察觉反击将至。其实，他们自家够多的事已占满了心神。眼睛适应了微光，小黄瓜辨认出：一人持电筒站着，另一人取书翻验。看那双仿佛无主的手在电筒光里沿架游走，着实迷人。
+那人咕咕哝哝地不满。显然，这活比讲好的难啿。古代作者爱在书脊上缩写书名、或索性不题书名的积习，把事情搅得别扭至极。持电筒的不时把手伸进光里。手里捏着一张纸，同某本书的书名页急急比对。书放回去，乏味的搜查继续。
+
+===Original===
+
+Suddenly some slight noise﻿—Gherkins was sure *he* did not make it; it may have been Bunter in the dining-room﻿—seemed to catch the ear of the kneeling man.
+“Wot’s that?” he gasped, and his startled face swung round into view.
+“Hands up!” said Lord Peter, and switched the light on.
+The second man made one leap for the dining-room door, where a smash and an oath proclaimed that he had encountered Bunter. The kneeling man shot his hands up like a marionette.
+“Gherkins,” said Lord Peter, “do you think you can go across to that gentleman by the bookcase and relieve him of the article which is so inelegantly distending the right-hand pocket of his coat? Wait a minute. Don’t on any account get between him and my pistol, and mind you take the thing out *very* carefully. There’s no hurry. That’s splendid. Just point it at the floor while you bring it across, would you? Thanks. Bunter has managed for himself, I see. Now run into my bedroom, and in the bottom of my wardrobe you will find a bundle of stout cord. Oh! I beg your pardon; yes, put your hands down by all means. It must be very tiring exercise.”
+The arms of the intruders being secured behind their backs with a neatness which Gherkins felt to be worthy of the best traditions of Sexton Blake, Lord Peter motioned his captives, to sit down and despatched Bunter for whiskey-and-soda.
+“Before we send for the police,” said Lord Peter, “you would do me a great personal favour by telling me what you were looking for, and who sent you. Ah! thanks, Bunter. As our guests are not at liberty to use their hands, perhaps you would be kind enough to assist them to a drink. Now then, say when.”
+“Well you’re a gentleman, guv’nor,” said the First Burglar, wiping his mouth politely on his shoulder, the back of his hand not being available. “If we’d a known wot a job this wos goin’ ter be, blow me if we’d a touched it. The bloke said, ses ’e, ‘It’s takin’ candy from a baby,’ ’e ses. ‘The gentleman’s a reg’lar softie,’ ’e ses, ‘one o’ these ’ere sersiety toffs wiv a maggot fer old books,’ that’s wot ’e ses, ‘an’ ef yer can find this ’ere old book fer me, ’e ses, ‘there’s a pony fer yer.’ Well! Sech a job! ’E didn’t mention as ’ow there’d be five ’undred fousand bleedin’ ole books all as alike as a regiment o’ bleedin’ dragoons.
+
+===Chinese===
+
+忽然，一声轻响——小黄瓜确信不是自己弄的；也许是饭厅里的邦特——钻进了跪着那人的耳朵。
+“什么？”他倒抽一口气，惊惶的脸转进光里。
+“举手！”彼得勋爵说，把灯打开。
+另一人朝饭厅门纵身一扑——那边一声闷响加一句咒骂，宣告他撞上了邦特。跪着的那个双手直挺挺弹起，像提线木偶。
+“小黄瓜，”彼得勋爵说，“你能不能过去到书柜旁那位先生身边，把他上衣右袋里撑得不好看的那个物件缴下来？慢着。千万站在他同我的手枪的连线之外，取的时候务必非常小心。不用急。好极了。拿过来时枪口朝地，行么？多谢。看得出邦特自己料理好了。现在跑去我卧室，衣柜底层有一捆粗绳。哦！对不住；是，手放下尽管放下。这姿势想必很累。”
+两位不速之客的双臂被反剪捆好，手法之利落，小黄瓜觉得足配塞克斯顿·布莱克的最优传统。彼得勋爵示意俘虏坐下，派邦特去取威士忌苏打。
+“在叫警察之前，”彼得勋爵说，“二位若肯告诉我你们找什么、谁差你们来的，便帮了我个人一个大忙。啊！多谢，邦特。咱们的客人双手不便，劳驾你喂他们喝一口。好了，满了说一声。”
+“您可真是位君子，长官，”大贼说——手背用不上，礼貌地拿肩膀擦了擦嘴。“早知道这活这么难缠，打死我们也不接。那家伙说，他说：‘这跟从娃娃手里抢糖一个样，’他说。‘那位爷是个十足的面瓜，’他说，‘就是那种迷老书的上流款爷’，他说，‘你们要能把这本老书给我找着，’他说，‘二十五镑归你们。’好家伙！这叫什么活！他可没提这儿会有五十万本破老书，一个模子刻的，跟一团龙骑兵似的。
+
+===Original===
+
+Nor as ’ow yer kept a nice little machine-gun like that ’andy by the bedside, *nor* yet as ’ow yer was so bleedin’ good at tyin’ knots in a bit o’ string. No﻿—’e didn’t think ter mention them things.”
+“Deuced unsporting of him,” said his lordship. “Do you happen to know the gentleman’s name?”
+“No﻿—that was another o’ them things wot ’e didn’t mention. ’E’s a stout, fair party, wiv ’orn rims to ’is goggles and a bald ’ead. One o’ these ’ere philanthropists, I reckon. A friend o’ mine, wot got inter trouble onct, got work froo ’im, and the gentleman comes round and ses to ’im, ’e ses, ‘could yer find me a couple o’ lads ter do a little job?’ ’e ses, an’ my friend, finkin’ no ’arm, you see, guv’nor, but wot it might be a bit of a joke like, ’e gets ’old of my pal an’ me, an’ we meets the gentleman in a pub dahn Whitechapel way. W’ich we was ter meet ’im there again Friday night, us ’avin’ allowed that time fer ter git ’old of the book.”
+“The book being, if I may hazard a guess, the *Cosmographia Universalis*?”
+“Sumfink like that, guv’nor. I got its jaw-breakin’ name wrote down on a bit o’ paper, wot my pal ’ad in ’is ’and. Wot did yer do wiv that ’ere bit o’ paper, Bill?”
+“Well, look here,” said Lord Peter, “I’m afraid I must send for the police, but I think it likely, if you give us your assistance to get hold of your gentleman, whose name I strongly suspect to be Wilberforce Pope, that you will get off pretty easily. Telephone the police, Bunter, and then go and put something on that eye of yours. Gherkins, we’ll give these gentlemen another drink, and then I think perhaps you’d better hop back to bed; the fun’s over. No? Well, put on a good thick coat, there’s a good fellow, because what your mother will say to me if you catch a cold I don’t like to think.”
+So the police had come and taken the burglars away, and now Detective-Inspector Parker, of Scotland Yard, a great personal friend of Lord Peter’s, sat toying with a cup of coffee and listening to the story.
+“But what’s the matter with the jolly old book, anyhow, to make it so popular?” he demanded.
+“I don’t know,” replied Wimsey, “but after Mr. Pope’s little visit the other day I got kind of intrigued about it and had a look through it. I’ve got a hunch it may turn out rather valuable, after all. Unsuspected beauties and all that sort of thing. If only Mr.
+
+===Chinese===
+
+也没提您床头顺手搁着那么一把小巧的机关枪，更没提您拿根小绳打结打得这么地道。没有——这些事他没想到提。”
+“太不讲牌品了，”爵爷说。“碰巧知道那位先生的大名么？”
+“不知道——这也是他没提的事里的一件。是个白白胖胖的家伙，眼镜角质边，脑袋秃顶。我算计着，是那种慈善家。我一个朋友，从前惹过事，通过他找着了活儿；这位先生就找上门去，他说：‘你能给我寻两个小子干点小事么？’他说。我朋友呢，您瞧，长官，寻思无妨——顶多算个玩笑——就把我和我伙计找来，在白教堂那边的酒馆见了这位先生。我们还约好星期五夜里再在那儿碰头，算是留出取书的工夫。”
+“那本书，容我猜一猜，是《宇宙通志》（*Cosmographia Universalis*）？”
+“差不离吧，长官。那拗口的名字写在一张纸上，在我伙计手里。那张纸你弄哪儿去了，比尔？”
+“这样，”彼得勋爵说，“警察恐怕必须叫；不过我想，你们若肯帮忙擒下你们那位先生——他的大名我强烈怀疑是威尔伯福斯·波普——你们的日子会好过得多。打电话叫警察，邦特，打完去给眼睛上点药。小黄瓜，咱们再请这两位先生喝一杯，然后你最好跳回床上去；戏收场了。不去？好吧，披件厚外套，好孩子——你要是着了凉，你妈会怎么说我，我想都不敢想。”
+于是警察来把窃贼带走了。现在，苏格兰场的侦探帕克探长（Inspector Parker）——彼得勋爵的至交——坐着拨弄一杯咖啡，听完了全部故事。
+“可这本宝贝老书到底怎么回事，这么招人？”他问。
+“不知道，”温西答道，“不过波普先生那天来访之后，我起了点疑心，把它通翻了一遍。我有种预感，它说不定相当值钱。深藏不露的美玉，那一类。只可惜
+
+===Original===
+
+Pope had been a trifle more accurate in his facts, he might have got away with something to which I feel pretty sure he isn’t entitled. Anyway, when I’d seen﻿—what I saw, I wrote off to Dr. Conyers of Yelsall Manor, the late owner﻿—”
+“Conyers, the cancer man?”
+“Yes. He’s done some pretty important research in his time, I fancy. Getting on now, though; about seventy-eight, I fancy. I hope he’s more honest than his nephew, with one foot in the grave like that. Anyway, I wrote (with Gherkins’s permission, naturally) to say we had the book and had been specially interested by something we found there, and would he be so obliging as to tell us something of its history. I also﻿—”
+“But what did you find in it?”
+“I don’t think we’ll tell him yet, Gherkins, shall we? I like to keep policemen guessing. As I was saying, when you so rudely interrupted me, I also asked him whether he knew anything about his good nephew’s offer to buy it back. His answer has just arrived. He says he knows of nothing specially interesting about the book. It has been in the library untold years, and the tearing out of the maps must have been done a long time ago by some family vandal. He can’t think why his nephew should be so keen on it, as he certainly never pored over it as a boy. In fact, the old man declares the engaging Wilberforce has never even set foot in Yelsall Manor to his knowledge. So much for the fire-breathing monsters and the pleasant Sunday afternoons.”
+“Naughty Wilberforce!”
+“M’m. Yes. So, after last night’s little dustup, I wired the old boy we were tooling down to Yelsall to have a heart-to-heart talk with him about his picture-book and his nephew.”
+“Are you taking the book down with you?” asked Parker. “I can give you a police escort for it if you like.”
+“That’s not a bad idea,” said Wimsey. “We don’t know where the insinuating Mr. Pope may be hanging out, and I wouldn’t put it past him to make another attempt.”
+“Better be on the safe side,” said Parker. “I can’t come myself, but I’ll send down a couple of men with you.”
+“Good egg,” said Lord Peter. “Call up your myrmidons. We’ll get a car round at once. You’re coming, Gherkins, I suppose? God knows what your mother would say. Don’t ever be an uncle, Charles; it’s frightfully difficult to be fair to all parties.”
+
+===Chinese===
+
+波普先生的事实再准那么一点，他说不定真就把一件我敢肯定不属于他的东西弄到手了。总之，我见了——我见的东西之后，便给耶尔索尔庄园的康纳斯医生、原书主人去了信——”
+“康纳斯？研究癌症的那位？”
+“正是。当年想必做过些相当要紧的研究。如今老了；七十八了吧，我猜。一只脚已踏进坟墓，希望他比他侄儿诚实。总之我写了信（自然经小黄瓜首肯），说书在我们手上，里头见到一样东西令我们格外在意，烦请他惠示此书来历。我还——”
+“可你们在里头发现了什么？”
+“暂且不告诉他，好不好，小黄瓜？我就爱让警察猜。我方才说到——你打岔打得真无礼——我还问他，他那位好侄儿要赎书的事他知道不知道。回信刚到。他说不知此书有何特别可观。它在藏书室里不知放了多少年，地图早被家中哪位败家子撕去，必是很久以前的事。他想不通侄儿为何这样上心，因为他小时候绝没翻过它。老先生甚至断言：据他所知，那位讨喜的威尔伯福斯压根没踏进过耶尔索尔庄园。喷火怪和快活的星期天下午，就这么收场。”
+“淘气的威尔伯福斯！”
+“嗯。是。于是，昨夜那场小骚动之后，我给老先生拍了电报，说我们要驱车去耶尔索尔，同他就他的画书和他侄儿推心置腹谈一谈。”
+“书带下去么？”帕克问。“需要的话，我给你派警力护送。”
+“这主意不坏，”温西说。“那位会来事的波普先生蛰在哪儿，咱们不知道；再干一票，他也干得出来。”
+“稳妥为上，”帕克说。“我本人来不了，派两个人随你去。”
+“好极了，”彼得勋爵说。“把你的鹰犬叫来。车这就叫。你也去，小黄瓜，我猜？天知道你妈会说什么。查尔斯，千万别当舅舅；想面面公平，难得吓人。”
+
+===Original===
+
+---
+Yelsall Manor was one of those large, decaying country mansions which speak eloquently of times more spacious than our own. The original late Tudor construction had been masked by the addition of a wide frontage in the Italian manner, with a kind of classical portico surmounted by a pediment and approached by a semicircular flight of steps. The grounds had originally been laid out in that formal manner in which grove nods to grove and each half duly reflects the other. A late owner, however, had burst out into the more eccentric sort of landscape gardening which is associated with the name of Capability Brown. A Chinese pagoda, somewhat resembling Sir William Chambers’s erection in Kew Gardens but smaller, rose out of a grove of laurustinus towards the eastern extremity of the house, while at the rear appeared a large artificial lake, dotted with numerous islands, on which odd little temples, grottos, teahouses, and bridges peeped out from among clumps of shrubs, once ornamental, but now sadly overgrown. A boathouse, with wide eaves like the designs on a willow-pattern plate, stood at one corner, its landing-stage fallen into decay and wreathed with melancholy weeds.
+“My disreputable old ancestor, Cuthbert Conyers, settled down here when he retired from the sea in 1732,” said Dr. Conyers, smiling faintly. “His elder brother died childless, so the black sheep returned to the fold with the determination to become respectable and found a family. I fear he did not succeed altogether. There were very queer tales as where his money came from. He is said to have been a pirate, and to have sailed with the notorious Captain Blackbeard. In the village, to this day, he is remembered and spoken of as Cutthroat Conyers. It used to make the old man very angry, and there is an unpleasant story of his slicing the ears off a groom who had been heard to call him ‘Old Cutthroat.’ He was not an uncultivated person, though. It was he who did the landscape-gardening round at the back, and he built the pagoda for his telescope. He was reputed to study the Black Art, and there were certainly a number of astrological works in the library with his name on the flyleaf, but probably the telescope was only a remembrance of his seafaring days.
+“Anyhow, towards the end of his life he became more and more odd and morose.
+
+===Chinese===
+
+---
+耶尔索尔庄园是那种正在倾颓的大乡宅，雄辩地诉说着一个比我们这时代更恢廓的时代。都铎晚期的老屋被一道意大利式宽阔门面遮住了，配着古典柱廊、山花顶，由一道半圆石阶引入。园子最初按规整式布置，树影对树影，两两相照如镜。后来的一位主人却大兴“万能布朗”式的奇僻造园之风。一座中国宝塔——同邱园里威廉·钱伯斯爵士那座相仿而稍小——从一片月桂树丛中拔起，在宅子东端；宅后则是一片浩大的人工湖，点缀着无数岛屿，岛上一座座古怪的小庙、洞窟、茶室、小桥，从一丛丛昔日齐整、如今疯长得不成体统的灌木间探头探脑。一角立着船屋，飞檐宽展，宛如柳纹瓷盘上的画样；码头朽坏，缠满愁惨的水草。
+“我那位不光彩的老祖先卡斯伯特·康纳斯，一七三二年从海上退隐后，便在此落脚，”康纳斯医生淡淡笑着说。“他兄长无嗣而终，这头害群之马便带着洗心革面、成家立业的决心归了圈。恐怕他没能全遂愿。他的钱从哪儿来，传闻稀奇古怪。据说他当过海盗，跟着那恶名昭著的黑胡子船长跑过船。直到今天，村里人提起他，还是叫他‘割喉康纳斯’。老头子生前为此大动肝火，还有一段不愉快的掌故：他割掉过一个马夫的耳朵，只因那家伙叫人听见喊他‘老割喉’。不过他并非没有教养。宅后那片园子便是他布置的，宝塔是为他的望远镜盖的。相传他研习黑术，藏书室里确实有好多部占星书，扉页上都有他的名字；不过那望远镜，多半只是对航海岁月的纪念。
+“总之，到了晚年，他愈发古怪阴沉。
+
+===Original===
+
+He quarrelled with his family, and turned his younger son out of doors with his wife and children. An unpleasant old fellow.
+“On his deathbed he was attended by the parson﻿—a good, earnest, God-fearing sort of man, who must have put up with a deal of insult in carrying out what he firmly believed to be the sacred duty of reconciling the old man to this shamefully treated son. Eventually, ‘Old Cutthroat’ relented so far as to make a will, leaving to the younger son ‘My treasure which I have buried in Münster.’ The parson represented to him that it was useless to bequeath a treasure unless he also bequeathed the information where to find it, but the horrid old pirate only chuckled spitefully, and said that, as he had been at the pains to collect the treasure, his son might well be at the pains of looking for it. Further than that he would not go, and so he died, and I dare say went to a very bad place.
+“Since then the family has died out, and I am the sole representative of the Conyers, and heir to the treasure, whatever and wherever it is, for it was never discovered. I do not suppose it was very honestly come by, but, since it would be useless now to try and find the original owners, I imagine I have a better right to it than anybody living.
+“You may think it very unseemly, Lord Peter, that an old, lonely man like myself should be greedy for a hoard of pirate’s gold. But my whole life has been devoted to studying the disease of cancer, and I believe myself to be very close to a solution of one part at least of the terrible problem. Research costs money, and my limited means are very nearly exhausted. The property is mortgaged up to the hilt, and I do most urgently desire to complete my experiments before I die, and to leave a sufficient sum to found a clinic where the work can be carried on.
+“During the last year I have made very great efforts to solve the mystery of ‘Old Cutthroat’s’ treasure. I have been able to leave much of my experimental work in the most capable hands of my assistant, Dr. Forbes, while I pursued my researches with the very slender clue I had to go upon. It was the more expensive and difficult that Cuthbert had left no indication in his will whether Münster in Germany or Münster in Ireland was the hiding-place of the treasure. My journeys and my search in both places cost money and brought me no further on my quest.
+
+===Chinese===
+
+他同家人反目，把小儿子连同妻儿撵出了门。一个不痛快的老家伙。
+“临终时，牧师守在他床边——一位善良、恳挚、敬畏上帝的人；他坚信使老人同蒙冤的儿子和解是神圣义务，为此受的气想必少不了。最后，‘老割喉’总算软了心，立下遗嘱，留给小儿子‘吾埋藏于明斯特之财宝’。牧师向他进言：遗下财宝而不遗下寻找之法，等于白遗。可那老海盗只是恶毒地唂唂一笑，说：既然搜集财宝的辛苦他受过了，寻宝的辛苦就不妨留给儿子。再多一个字也不肯说，就这么死了——我料想，去了一个很糟的地方。
+“打那以后，家族凋零，我是康纳斯家仅存的苗裔，也是那笔财宝的继承人——无论它是什么、在哪里，反正从没被发现过。我不指望它来路多么清白；可如今再想寻访原主已属徒劳，我想，比之世上任何活人，我对它有更好的权利。
+“彼得勋爵，您也许觉得，我这样孤老头子还觊觎一窖海盗黄金，有失体统。可我毕生致力于癌症研究，而且我相信，那道可怕难题至少有一部分，我已濒临解出。研究要钱，而我有限的资财几乎耗尽。产业抵押到了顶，我极盼死前完成实验，并留下一笔足够的钱，创办一所把这事业延续下去的诊所。
+“去年一年，我为解开‘老割喉’宝藏之谜下了大力气。实验工作多托付给我的助手福布斯医生——最能干的一个人——我自己凭着仅有的一点蛛丝马迹四处追索。麻烦在于，卡斯伯特遗嘱里根本没指明藏宝处是德国的明斯特，还是爱尔兰的明斯特，这使搜寻加倍费钱费力。两地都跑遍了，钱花了，追寻却毫无长进。
+
+===Original===
+
+I returned, disheartened, in August, and found myself obliged to sell my library, in order to defray my expenses and obtain a little money with which to struggle on with my sadly delayed experiments.”
+“Ah!” said Lord Peter. “I begin to see light.”
+The old physician looked at him enquiringly. They had finished tea, and were seated around the great fireplace in the study. Lord Peter’s interested questions about the beautiful, dilapidated old house and estate had led the conversation naturally to Dr. Conyer’s family, shelving for the time the problem of the *Cosmographia*, which lay on a table beside them.
+“Everything you say fits into the puzzle,” went on Wimsey, “and I think there’s not the smallest doubt what Mr. Wilberforce Pope was after, though how he knew that you had the *Cosmographia* here, I couldn’t say.”
+“When I disposed of the library, I sent him a catalogue,” said Dr. Conyers. “As a relative, I thought he ought to have the right to buy anything he fancied. I can’t think why he didn’t secure the book then, instead of behaving in this most shocking fashion.”
+Lord Peter hooted with laughter.
+“Why, because he never tumbled to it till afterwards,” he said. “And oh, dear, how wild he must have been! I forgive him everything. Although,” he added, “I don’t want to raise your hopes too high, sir, for, even when we’ve solved old Cuthbert’s riddle, I don’t know that we’re very much nearer to the treasure.”
+“To the *treasure*?”
+“Well, now, sir. I want you first to look at this page, where there’s a name scrawled in the margin. Our ancestors had an untidy way of signing their possessions higgledy-piggledy in margins instead of in a decent, Christian way in the flyleaf. This is a handwriting of somewhere about Charles I’s reign: ‘Jac: Coniers.’ I take it that goes to prove that the book was in the possession of your family at any rate as early as the first half of the seventeenth century, and has remained there ever since. Right. Now we turn to page 1099, where we find a description of the discoveries of Christopher Columbus. It’s headed, you see, by a kind of map, with some of Mr. Pope’s monsters swimming about in it, and apparently representing the Canaries, or, as they used to be called, the Fortunate Isles.
+
+===Chinese===
+
+八月里，我心灰意冷地回来，不得已卖掉了藏书，偿付开销，再筹一点钱，让严重耽搁的实验勉强续下去。”
+“啊！”彼得勋爵说。“我看见亮了。”
+老医生询问地望着他。茶已用罢，三人围坐在书房大壁炉旁。彼得勋爵对这座破落老宅和产业的一连串问题，使话题自然而然引到了康纳斯的家史，《宇宙通志》之谜暂且靠边——书就摊在手边的桌上。
+“您说的每一件都对上了这盘谜，”温西接着说，“威尔伯福斯·波普先生图什么，我看毫无疑义；只是他怎么知道《宇宙通志》在您这儿，我说不上。”
+“处理藏书时，我给他寄了份目录，”康纳斯医生说。“念在亲戚份上，我想他该有优先购下心爱之物的权利。想不通他当时为何不把书定下，反倒闹出这般骇人的把戏。”
+彼得勋爵哈哈大笑。
+“嗨，因为他到事后才回过味来呗，”他说。“哦天哪，他得气成什么样！我全原谅他了。不过，”他补了一句，“我不想把您的指望抬太高，先生——即便解开老卡斯伯特的谜，我们离财宝近了多少，也还难说。”
+“离财宝？”
+“是这样，先生。先请您看这一页，页边上涂着一个名字。我们的祖先署名认领物件，不规规矩矩写在扉页，倒爱乱涂在页边。这笔迹大约是查理一世年间：‘Jac: Coniers’（雅各·科尼尔斯）。我想这足证：至迟十七世纪上半叶，此书已入贵府，且从此未离。好。现在翻到一〇九九页，是讲克里斯托弗·哥伦布发现的章节。您看，开头配着一幅地图，波普先生那些怪物在里头游来游去；画的显然是加那利群岛——旧称‘幸运群岛’。
+
+===Original===
+
+It doesn’t look much more accurate than old maps usually are, but I take it the big island on the right is meant for Lanzarote, and the two nearest to it may be Teneriffe and Gran Canaria.”
+“But what’s that writing in the middle?”
+“That’s just the point. The writing is later than ‘Jac: Coniers’s’ signature; I should put it about 1700﻿—but, of course, it may have been written a good deal later still. I mean, a man who was elderly in 1730 would still use the style of writing he adopted as a young man, especially if, like your ancestor the pirate, he had spent the early part of his life in outdoor pursuits and hadn’t done much writing.”
+“Do you mean to say, Uncle Peter,” broke in the viscount excitedly, “that that’s ‘Old Cutthroat’s’ writing?”
+“I’d be ready to lay a sporting bet it is. Look here, sir, you’ve been scouring round Münster in Germany and Münster in Ireland﻿—but how about good old Sebastian Münster here in the library at home?”
+“God bless my soul! Is it possible?”
+“It’s pretty nearly certain, sir. Here’s what he says, written, you see, round the head of that sort of sea-dragon:
+
+> *Hic in capite draconis ardet perpetuo Sol.*
+
+Here the sun shines perpetually upon the Dragon’s Head.
+
+===Chinese===
+
+准头同旧地图的通常水准差不多；不过我猜，右边那座大岛是兰萨罗特，挨着它的两座，大概是特内里费和大加那利。”
+“可中间那行字是什么？”
+“这正是要害。这行字晚于‘Jac: Coniers’的签名；我断在一七〇〇年前后——当然，实际书写还可以晚得多。我是说，一个人一七三〇年上了年纪，笔迹仍会是年轻时的路数——尤其像您那位海盗先祖，前半生干的是露天的营生，不大动笔。”
+“彼得叔叔，您的意思是，”子爵激动地插进来，“那是‘老割喉’的手笔？”
+“我敢下注赌它是。您瞧，先生：您跑遍了德国的明斯特、爱尔兰的明斯特——可怎么没想到家里书房这位老塞巴斯蒂安·明斯特呢？”
+“我的天！竟有此可能？”
+“几乎可以断定，先生。他写的话在这儿——您看，就绕着那头海龙的龙头：
+
+> *Hic in capite draconis ardet perpetuo Sol.*
+
+此处，太阳永照龙头。
+
+===Original===
+
+Rather doggy Latin﻿—sea-dog Latin, you might say, in fact.”
+“I’m afraid,” said Dr. Conyers, “I must be very stupid, but I can’t see where that leads us.”
+“No; ‘Old Cutthroat’ was rather clever. No doubt he thought that, if anybody read it, they’d think it was just an allusion to where it says, further down, that ‘the islands were called *Fortunatae* because of the wonderful temperature of the air and the clemency of the skies.’ But the cunning old astrologer up in his pagoda had a meaning of his own. Here’s a little book published in 1678﻿—Middleton’s *Practical Astrology*﻿—just the sort of popular handbook an amateur like ‘Old Cutthroat’ would use. Here you are: ‘If in your figure you find Jupiter or Venus or *Dragon’s head*, you may be confident there is Treasure in the place supposed﻿—If you find *Sol* to be the Significator of the hidden Treasure, you may conclude there is Gold, or some jewels.’ You know, sir, I think we may conclude it.”
+“Dear me!” said Dr. Conyers. “I believe, indeed, you must be right. And I am ashamed to think that if anybody had suggested to me that it could ever be profitable to me to learn the terms of astrology, I should have replied in my vanity that my time was too valuable to waste on such foolishness. I am deeply indebted to you.”
+“Yes,” said Gherkins, “but where *is* the treasure, uncle?”
+“That’s just it,” said Lord Peter. “The map is very vague; there is no latitude or longitude given; and the directions, such as they are, seem not even to refer to any spot on the islands, but to some place in the middle of the sea. Besides, it is nearly two hundred years since the treasure was hidden, and it may already have been found by somebody or other.”
+Dr. Conyers stood up.
+“I am an old man,” he said, “but I still have some strength. If I can by any means get together the money for an expedition, I will not rest till I have made every possible effort to find the treasure and to endow my clinic.”
+“Then, sir, I hope you’ll let me give a hand to the good work,” said Lord Peter.
+---
+Dr. Conyers had invited his guests to stay the night, and, after the excited viscount had been packed off to bed, Wimsey and the old man sat late, consulting maps and diligently reading Münster’s chapter “*De Novis Insulis*,” in the hope of discovering some further clue. At length, however, they separated, and Lord Peter went upstairs, the book under his arm.
+
+===Chinese===
+
+拉丁文颇带海狗腔——老水手拉丁文，可以说。”
+“只怕我太愚钝，”康纳斯医生说，“看不出这能把我们引向哪里。”
+“看不出，才对；‘老割喉’相当高明。他必定盘算过：谁读到它，都当只是照应下文那句——‘诸岛因空气温煦、天宇和暖，得名*Fortunatae*（幸运岛）’。可宝塔上那个狡黠的老占星家自有私意。这儿有本小书，一六七八年版——米德尔顿的《实用占星术》——正是‘老割喉’这路业余爱好者会用的那种通俗手册。您听：‘若于命盘中见木星、金星或龙首，可确信所疑之处有宝——若见太阳为藏宝之征星，可断其地为黄金，或珠宝。’您知道么，先生，我想咱们可以断一断了。”
+“天哪！”康纳斯医生说。“我相信您必定是对的。说来惭愧：若有人从前劝我，说学占星术语于我有利，我定会自负地答，我的光阴太宝贵，不能抛掷在这等蠢事上。受您大恩了。”
+“是呀，”小黄瓜说，“可宝藏在哪儿呢，叔叔？”
+“症结正在这儿，”彼得勋爵说。“地图语焉不详；经纬度一概没有；那点指示，看来指的甚至不是岛上哪一点，而是海当间儿的某个地方。何况藏宝至今将近两百年，保不齐早叫什么人找去了。”
+康纳斯医生站起身。
+“我是老人了，”他说，“可还有些力气。只要能想方设法凑出远征的款项，我必不歇息，直到竭尽一切努力寻到宝藏，为我诊所置下根基。”
+“那么，先生，这桩善举，望您容我搭把手。”彼得勋爵说。
+---
+康纳斯医生留客过夜。兴奋的子爵被打发上床后，温西同老人又坐到深夜，查对地图，勤读明斯特《论新诸岛》一章，指望再找出些提示。终于各自散去，彼得勋爵夹着书上楼。
+
+===Original===
+
+He was restless, however, and, instead of going to bed, sat for a long time at his window, which looked out upon the lake. The moon, a few days past the full, was riding high among small, windy clouds, and picked out the sharp eaves of the Chinese teahouses and the straggling tops of the unpruned shrubs. “Old Cutthroat” and his landscape-gardening! Wimsey could have fancied that the old pirate was sitting now beside his telescope in the preposterous pagoda, chuckling over his riddling testament and counting the craters of the moon. “If *Luna*, there is silver.” The water of the lake was silver enough; there was a great smooth path across it, broken by the sinister wedge of the boathouse, the black shadows of the islands, and, almost in the middle of the lake, a decayed fountain, a writhing Celestial dragon-shape, spiny-backed and ridiculous.
+Wimsey rubbed his eyes. There was something strangely familiar about the lake; from moment to moment it assumed the queer unreality of a place which one recognises without having ever known it. It was like one’s first sight of the Leaning Tower of Pisa﻿—too like its picture to be quite believable. Surely, thought Wimsey, he knew that elongated island on the right, shaped rather like a winged monster, with its two little clumps of buildings. And the island to the left of it, like the British Isles, but warped out of shape. And the third island, between the others, and nearer. The three formed a triangle, with the Chinese fountain in the centre, the moon shining steadily upon its dragon head. “*Hic in capite draconis ardet perpetuo*”﻿—
+Lord Peter sprang up with a loud exclamation, and flung open the door into the dressing-room. A small figure wrapped in an eiderdown hurriedly uncoiled itself from the window-seat.
+“I’m sorry, Uncle Peter,” said Gherkins. “I was so *dreadfully* wide awake, it wasn’t any good staying in bed.”
+“Come here,” said Lord Peter, “and tell me if I’m mad or dreaming. Look out of the window and compare it with the map﻿—Old Cutthroat’s ‘New Islands.’ He made ’em, Gherkins; he put ’em here. Aren’t they laid out just like the Canaries? Those three islands in a triangle, and the fourth down here in the corner? And the boathouse where the big ship is in the picture? And the dragon fountain where the dragon’s head is? Well, my son, that’s where your hidden treasure’s gone to.
+
+===Chinese===
+
+可他心绪不定，没上床，在临湖的窗前坐了许久。月亮过望几日，高悬在疾走的小云间，勾出中国茶亭的尖檐和从未修剪的灌木乱蓬蓬的顶。‘老割喉’同他的造园！温西几乎能想见老海盗此刻正坐在那座荒唐的宝塔里他的望远镜旁，为自己的谜语遗嘱窃笑，数着月亮的环形山。“逢月座，则有银。”湖水的银够瞧的了；一道宽阔平滑的光路横贯湖面，被船屋不祥的楔形、岛屿的黑影截断；而几乎正在湖心，立着一座朽坏的喷泉——一条盘曲的中国龙形，脊背带刺，滑稽可笑。
+温西揉了揉眼。这湖有种奇异的熟悉；时时刻刻，它显出一种古怪的不真实——认得出、却从未到过的地方。就像初次看见比萨斜塔——同画上太像，反倒不敢信。温西想，右边那座狭长的岛他必定认得：形状像一头有翼的怪物，带着两小簇屋宇。它左边那座，像不列颠诸岛，只是走了形。还有第三座，夹在两岛之间，近些。三岛成三角，正中是那座中国喷泉，月光稳稳照着龙头。“*Hic in capite draconis ardet perpetuo*”——龙首之上，太阳恒照——
+彼得勋爵一声高呼跳起来，猛开化妆室的门。一个裹着羽绒被的小身影从窗座上慌忙展开。
+“对不起，彼得叔叔，”小黄瓜说。“我精神得不得了，躺着白躺。”
+“过来，”彼得勋爵说，“告诉我，是我疯了还是做梦。朝窗外看，同那幅地图比——‘老割喉’的‘新诸岛’。岛是他造的，小黄瓜；他把它们安在这儿了。布置得不是同加那利一模一样么？三岛成三角，第四座在下头角落里？画里大船的位置，正是船屋？画里龙头的位置，正是龙形喷泉？好了，我的孩子，你的藏宝，就藏到那儿去了。
+
+===Original===
+
+Get your things on, Gherkins, and damn the time when all good little boys should be in bed! We’re going for a row on the lake, if there’s a tub in that boathouse that’ll float.”
+“Oh, Uncle Peter! This is a *real* adventure!”
+“All right,” said Wimsey. “Fifteen men on the dead man’s chest, and all that! Yo-ho-ho, and a bottle of Johnny Walker! Pirate expedition fitted out in dead of night to seek hidden treasure and explore the Fortunate Isles! Come on, crew!”
+---
+Lord Peter hitched the leaky dinghy to the dragon’s knobbly tail and climbed out carefully, for the base of the fountain was green and weedy.
+“I’m afraid it’s your job to sit there and bail, Gherkins,” he said. “All the best captains bag the really interesting jobs for themselves. We’d better start with the head. If the old blighter said head, he probably meant it.” He passed an arm affectionately round the creature’s neck for support, while he methodically pressed and pulled the various knobs and bumps of its anatomy. “It seems beastly solid, but I’m sure there’s a spring somewhere. You won’t forget to bail, will you? I’d simply hate to turn round and find the boat gone. Pirate chief marooned on island and all that. Well, it isn’t its back hair, anyhow. We’ll try its eyes. I say, Gherkins, I’m sure I felt something move, only it’s frightfully stiff. We might have thought to bring some oil. Never mind; it’s dogged as does it. It’s coming. It’s coming. Booh! Pah!”
+A fierce effort thrust the rusted knob inwards, releasing a huge spout of water into his face from the dragon’s gaping throat. The fountain, dry for many years, soared rejoicingly heavenwards, drenching the treasure-hunters, and making rainbows in the moonlight.
+“I suppose this is ‘Old Cutthroat’s’ idea of humour,” grumbled Wimsey, retreating cautiously round the dragon’s neck. “And now I can’t turn it off again. Well, dash it all, let’s try the other eye.”
+He pressed for a few moments in vain. Then with a grinding clang, the bronze wings of the monster clapped down to its sides, revealing a deep square hole, and the fountain ceased to play.
+“Gherkins!” said Lord Peter, “we’ve done it. (But don’t neglect bailing on that account!) There’s a box here. And it’s beastly heavy. No; all right, I can manage. Gimme the boat-hook. Now I do hope the old sinner really did have a treasure. What a bore if it’s only one of his little jokes.
+
+===Chinese===
+
+穿衣裳，小黄瓜，管他什么乖孩子上床的钟点！咱们这就下湖划船——只要船屋里还有条能漂的划子。”
+“哦，彼得叔叔！这才是真正的冒险！”
+“好嘞，”温西说。“‘十五个人扒死人箱’，全套来一套！哟嗬嗬，再来一瓶约翰尼·沃克！海盗远征队深夜出航，寻宝藏、探幸运群岛！开船，水手们！”
+---
+彼得勋爵把漏水的小划子系上龙那疙疙瘩瘩的尾巴，小心爬上喷泉——泉座上青苔水草，滑腻得很。
+“恐怕只能委屈你坐在那儿舀水了，小黄瓜，”他说。“最好的船长总是把顶有意思的活儿留给自己。咱们从龙头下手。老家伙既然说头，多半就是头。”他一条胳膊亲热地搂住那畜生的脖子借力，一边有条不紊地按、拉它周身上下各处疙瘩和凸起。“结实得可恨，可准有个机关在哪儿。别忘了舀水啊？回头一转身船没了，我可受不了。海盗头子被放逐荒岛云云。嗯，脊背上没有。试试眼睛。我说，小黄瓜，我肯定觉出有什么动了，就是僵得要命。该想到带点油来的。不管它；天下无难事，只怕有心人。动了。动了。嚯！呸！”
+狠狠一使劲，锈死的旋钮压了进去，龙喉咙里喷出一大股水，正劈头浇在他脸上。干涸多年的喷泉欢天喜地直冲云霄，把寻宝人浇成落汤鸡，月光里挂出道道虹。
+“这想必就是‘老割喉’式的幽默，”温西绕着龙脖子小心后撤，哝哝道。“这下还关不上了。见鬼，试试另一只眼。”
+他按了几下，徒劳。随后一声轧轧巨响，怪物的铜翅向两翼扑落，露出一个方方的深洞，喷泉应声而止。
+“小黄瓜！”彼得勋爵说，“成了。（可别因此误了舀水！）这儿有只箱子。沉得要命。不；行了，我来。拿船钩来。现在，只盼老罪人真有宝。若又是一场小玩笑，那才扫兴。
+
+===Original===
+
+Never mind﻿—hold the boat steady. There. Always remember, Gherkins, that you can make quite an effective crane with a boat-hook and a stout pair of braces. Got it? That’s right. Now for home and beauty.﻿ ﻿… Hullo! what’s all that?”
+As he paddled the boat round, it was evident that something was happening down by the boathouse. Lights were moving about, and a sound of voices came across the lake.
+“They think we’re burglars, Gherkins. Always misunderstood. Give way, my hearties﻿—
+
+> “A-roving, a-roving, since roving’s been my ru-i-in,
+
+I’ll go no more a-roving with you, fair maid.”
+
+“Is that you, my lord?” said a man’s voice as they drew in to the boathouse.
+“Why, it’s our faithful sleuths!” cried his lordship. “What’s the excitement?”
+“We found this fellow sneaking round the boathouse,” said the man from Scotland Yard. “He says he’s the old gentleman’s nephew. Do you know him, my lord?”
+“I rather fancy I do,” said Wimsey. “Mr. Pope, I think. Good evening. Were you looking for anything? Not a treasure, by any chance? Because we’ve just found one. Oh! don’t say that. *Maxima reverentia*, you know. Lord St. George is of tender years. And, by the way, thank you so much for sending your delightful friends to call on me last night. Oh, yes, Thompson, I’ll charge him all right. You there, doctor? Splendid. Now, if anybody’s got a spanner or anything handy, we’ll have a look at Great-grandpapa Cuthbert. And if he turns out to be old iron, Mr. Pope, you’ll have had an uncommonly good joke for your money.”
+An iron bar was produced from the boathouse and thrust under the hasp of the chest. It creaked and burst. Dr. Conyers knelt down tremulously and threw open the lid.
+There was a little pause.
+“The drinks are on you, Mr. Pope,” said Lord Peter. “I think, doctor, it ought to be a jolly good hospital when it’s finished.”
+
+===Chinese===
+
+别管——把船稳住。起——记住喽，小黄瓜：一根船钩加一副结实的背带，就是一架像样的吊车。钩住了？好。这就打道回府……哟！那边怎么回事？”
+他把船划转过来，船屋那边分明出了事。灯火晃动，人声隔着湖面传来。
+“他们把咱们当贼了，小黄瓜。人总是被误解。划呀，弟兄们——
+
+> “四海漂泊，漂泊，漂泊毁了我此生，
+
+今生不再漂泊，随你同行，姑娘。”
+
+“是您么，爵爷？”船靠上船屋时，一个男人问。
+“哎呀，是咱们忠实的神探们！”爵爷喊。“出什么热闹了？”
+“我们撞见这家伙在船屋周围鬼鬼祟祟，”苏格兰场的人说。“他自称老先生的侄儿。您认得他么，爵爷？”
+“我想我认得，”温西说。“波普先生，没走眼吧。晚上好。您在找什么？不会碰巧是宝藏吧？因为我们刚找着一处。哦！别骂人。*Maxima reverentia*（大敬大畏），知道么。圣乔治勋爵年纪还嫩。对了，多谢您昨夜派那几位可爱的朋友来拜访我。哦，是的，汤普森，这项指控我一定提。您在么，医生？好极了。来人，谁手边有扳手什么的，咱们这就开箱看看曾祖父卡斯伯特。若是开出一箱子破铁，波普先生，您这笔钱买的笑话可就高级了。”
+船屋里寻出一根铁棍，插进箱扣底下。吱嘎一声，绷裂了。康纳斯医生颤巍巍跪下，掠开箱盖。
+小小的静默。
+“酒钱记您账上，波普先生，”彼得勋爵说。“我说医生，等它落成，该是一所顶呱呱的好医院。”
+
+## The Piscatorial Farce of the Stolen Stomach / 失窃胃囊的垂钓闹剧
+===Original===
+
+“What in the world,” said Lord Peter Wimsey, “is that?”
+Thomas Macpherson disengaged the tall jar from its final swathings of paper and straw and set it tenderly upright beside the coffeepot.
+“That,” he said, “is Great-Uncle Joseph’s legacy.”
+“And who is Great-Uncle Joseph?”
+“He was my mother’s uncle. Name of Ferguson. Eccentric old boy. I was rather a favourite of his.”
+“It looks like it. Was that all he left you?”
+“Imph’m. He said a good digestion was the most precious thing a man could have.”
+“Well, he was right there. Is this his? Was it a good one?”
+“Good enough. He lived to be ninety-five, and never had a day’s illness.”
+Wimsey looked at the jar with increased respect.
+“What did he die of?”
+“Chucked himself out of a sixth-story window. He had a stroke, and the doctors told him﻿—or he guessed for himself﻿—that it was the beginning of the end. He left a letter. Said he had never been ill in his life and wasn’t going to begin now. They brought it in temporary insanity, of course, but I think he was thoroughly sensible.”
+“I should say so. What was he when he was functioning?”
+“He used to be in business﻿—something to do with shipbuilding, I believe, but he retired long ago. He was what the papers call a recluse. Lived all by himself in a little top flat in Glasgow, and saw nobody. Used to go off by himself for days at a time, nobody knew where or why. I used to look him up about once a year and take him a bottle of whisky.”
+“Had he any money?”
+“Nobody knew. He ought to have had﻿—he was a rich man when he retired. But, when we came to look into it, it turned out he only had a balance of about five hundred pounds in the Glasgow Bank. Apparently he drew out almost everything he had about twenty years ago. There were one or two big bank failures round about that time, and they thought he must have got the wind up. But what he did with it, goodness only knows.”
+“Kept it in an old stocking, I expect.”
+“I should think Cousin Robert devoutly hopes so.”
+“Cousin Robert?”
+“He’s the residuary legatee. Distant connection of mine, and the only remaining Ferguson. He was awfully wild when he found he’d only got five hundred. He’s rather a bright lad, is Robert, and a few thousands would have come in handy.”
+“I see. Well, how about a bit of brekker? You might stick Great Uncle Joseph out of the way somewhere. I don’t care about the looks of him.”
+
+===Chinese===
+
+“这到底是什么？”彼得·温西勋爵（Lord Peter Wimsey）问。
+托马斯·麦克弗森把那只高罐子从最后一层纸和稻草里解脱出来，轻轻地立在咖啡壶旁边。
+“这个，”他说，“是约瑟夫舅公的遗产。”
+“约瑟夫舅公又是哪位？”
+“我母亲的叔叔。姓弗格森。古怪的老家伙。我算他挺待见的一个。”
+“看得出来。他就给你留了这个？”
+“可不。他说，一副好肠胃，是人能有的最金贵的东西。”
+“这个嘛，他说得对。这是他的肠胃？是好肠胃？”
+“不赖。他活到九十五，一天病没生过。”
+温西看那罐子的眼光添了几分敬意。
+“那他怎么死的？”
+“从六楼窗户里跳了出去。他中风了，医生告诉他——或者他自己猜到——这是末路的开始。他留下一封信。说他这辈子从没病过，也不打算现在开这个头。当然，陪审团裁了个临时精神失常；我倒觉得他清醒得很。”
+“我也这么看。他生前是干什么的？”
+“从前做生意——好像是造船那一行，不过早就退了。用报上的话说，是个隐士。一个人住在格拉斯哥一套顶层小公寓里，谁也不见。常常独自出门，一走好几天，没人知道去哪儿、为什么。我过去每年去探他一回，带一瓶威士忌。”
+“他有钱吗？”
+“没人知道。照理该有——他退休时是阔人。可等我们一查，他格拉斯哥银行里只剩五百镑上下。看样子，约二十年前他把钱几乎全提走了。那阵子前后有过一两回银行倒闭的大风潮，他们猜他准是吓着了。钱弄哪儿去了，天晓得。”
+“我猜是塞进了旧线袜。”
+“罗伯特表哥怕正烧香盼着这样。”
+“罗伯特表哥？”
+“他是剩余遗产继承人。我的一个远亲，弗格森家最后一根苗。他发现自己只捞着五百镑，气得够啺。罗伯特是个挺灵的小伙子，几千镑对他不无小补。”
+“明白了。那么，来点早饭？你把约瑟夫舅公攴一边去。他那副尊容我看不惯。”
+
+===Original===
+
+“I thought you were rather partial to anatomical specimens.”
+“So I am, but not on the breakfast-table. ‘A place for everything and everything in its place,’ as my grandmother used to say. Besides, it would give Maggie a shock if she saw it.”
+Macpherson laughed, and transferred the jar to a cupboard.
+“Maggie’s shock-proof. I brought a few odd bones and things with me, by way of a holiday task. I’m getting near my final, you know. She’ll just think this is another of them. Ring the bell, old man, would you? We’ll see what the trout’s like.”
+The door opened to admit the housekeeper, with a dish of grilled trout and a plate of fried scones.
+“These look good, Maggie,” said Wimsey, drawing his chair up and sniffing appreciatively.
+“Aye, sir, they’re gude, but they’re awfu’ wee fish.”
+“Don’t grumble at them,” said Macpherson. “They’re the sole result of a day’s purgatory up on Loch Whyneon. What with the sun fit to roast you and an east wind, I’m pretty well flayed alive. I very nearly didn’t shave at all this morning.” He passed a reminiscent hand over his red and excoriated face. “Ugh! It’s a stiff pull up that hill, and the boat was going wallop, wallop all the time, like being in the Bay of Biscay.”
+“Damnable, I should think. But there’s a change coming. The glass is going back. We’ll be having some rain before we’re many days older.”
+“Time, too,” said Macpherson. “The burns are nearly dry, and there’s not much water in the Fleet.” He glanced out of the window to where the little river ran tinkling and skinkling over the stones at the bottom of the garden. “If only we get a few days’ rain now, there’ll be some grand fishing.”
+“It *would* come just as I’ve got to go, naturally,” remarked Wimsey.
+“Yes; can’t you stay a bit longer? I want to have a try for some sea-trout.”
+“Sorry, old man, can’t be done. I must be in town on Wednesday. Never mind. I’ve had a fine time in the fresh air and got in some good rounds of golf.”
+“You must come up another time. I’m here for a month﻿—getting my strength up for the exams and all that. If you can’t get away before I go, we’ll put it off till August and have a shot at the grouse. The cottage is always at your service, you know, Wimsey.”
+“Many thanks. I may get my business over quicker than I think, and, if I do, I’ll turn up here again. When did you say your great-uncle died?”
+Macpherson stared at him.
+
+===Chinese===
+
+“我还当你挺偏爱解剖标本。”
+“偏爱归偏爱，可不在早餐桌上。‘物各有位，各归其位’，我祖母常说。再说，叫玛吉瞧见了要吓一跳。”
+麦克弗森笑着把罐子挪进碗柜。
+“玛吉惊不倒。我随身带了几根零碎骨头什么的，当假期功课。我的毕业考快到了，晓得吧。她只当这又是其中一件。按铃，老兄，劳驾？看看鳟鱼怎么样。”
+门开了，管家端进一盘烤鳟鱼、一碟烤饼。
+“这看着就好，玛吉。”温西拖椅子上桌，欣赏地嗅着。
+“是嘞先生，鱼好，就是小得可怜。”
+“别嫌了，”麦克弗森说。“这是我在怀尼恩湖上炼了一整天的狱，独一份的收成。太阳烤得人冒油，又顶着东风，我快给剥了层皮。今天早上差一点索性不刮脸了。”他怀念地摸了摸那张红红的、脱了皮的脸。“呸！爬那道坡是真累人，船一路哐当哐当颠，跟在比斯开湾里似的。”
+“要我说，够受的。不过天要变了。晴雨表在回落。不出几天就要下雨。”
+“也该下了，”麦克弗森说。“溪沟都快干了，弗利特河里水也不多。”他朝窗外瞥了一眼——小河在花园尽头，在石头上叮叮咚咚地淌。“这会儿若能下他几天雨，钓鱼才叫美。”
+“偏赶上我要走，它自然要来。”温西说。
+“是啊；不能多留几天？我还想试试海鳟呢。”
+“抱歉，老兄，不成。星期三我必须到城里。不要紧。新鲜空气我享受够了，高尔夫也打了个痛快。”
+“下回一定再来。我在这儿待一个月——养足精神应付考试，等等。我走前你脱不开身的话，推到八月，打松鸡。这农舍随时候着你，温西。”
+“多谢。我的事也许办得比预想快；真是那样，我就再摸过来。你说舅公是几时去世的来着？”
+麦克弗森瞪着他。
+
+===Original===
+
+“Some time in April, as far as I can remember. Why?”
+“Oh, nothing﻿—I just wondered. You were a favourite of his, didn’t you say?”
+“In a sense. I think the old boy liked my remembering him from time to time. Old people are pleased by little attentions, you know.”
+“M’m. Well, it’s a queer world. What did you say his name was?”
+“Ferguson﻿—Joseph Alexander Ferguson, to be exact. You seem extraordinarily interested in Great-Uncle Joseph.”
+“I thought, while I was about it, I might look up a man I know in the shipbuilding line, and see if he knows anything about where the money went to.”
+“If you can do that, Cousin Robert will give you a medal. But, if you really want to exercise your detective powers on the problem, you’d better have a hunt through the flat in Glasgow.”
+“Yes﻿—what is the address, by the way?”
+Macpherson told him the address.
+“I’ll make a note of it, and, if anything occurs to me, I’ll communicate with Cousin Robert. Where does he hang out?”
+“Oh, he’s in London, in a solicitor’s office. Crosbie & Plump, somewhere in Bloomsbury. Robert was studying for the Scottish Bar, you know, but he made rather a mess of things, so they pushed him off among the Sassenachs. His father died a couple of years ago﻿—he was a Writer to the Signet in Edinburgh﻿—and I fancy Robert has rather gone to the bow-wows since then. Got among a cheerful crowd down there, don’t you know, and wasted his substance somewhat.”
+“Terrible! Scotsmen shouldn’t be allowed to leave home. What are you going to do with Great-Uncle?”
+“Oh, I don’t know. Keep him for a bit, I think. I liked the old fellow, and I don’t want to throw him away. He’ll look rather well in my consulting-room, don’t you think, when I’m qualified and set up my brass plate. I’ll say he was presented by a grateful patient on whom I performed a marvellous operation.”
+“That’s a good idea. Stomach-grafting. Miracle of surgery never before attempted. He’ll bring sufferers to your door in flocks.”
+“Good old Great-Uncle﻿—he may be worth a fortune to me after all.”
+“So he may. I don’t suppose you’ve got such a thing as a photograph of him, have you?”
+“A photograph?” Macpherson stared again. “Great-Uncle seems to be becoming a passion with you. I don’t suppose the old man had a photograph taken these thirty years. There was one done then﻿—when he retired from business. I expect Robert’s got that.”
+
+===Chinese===
+
+“记得是四月里某天。怎么？”
+“哦，没什么——随便问问。你说过，你是他待见的人？”
+“某种意义上。我想老头子喜欢我时时记着他。老人嘛，小殷勤就受用，晓得吧。”
+“唔。这世道也怪。你说他叫什么来着？”
+“弗格森——约瑟夫·亚历山大·弗格森，全称。你对约瑟夫舅公的兴趣可非同小可。”
+“既然赶上了，我想顺道去打听个造船行的熟人，看他知不知道那笔钱的下落。”
+“你若打听出来，罗伯特表哥该给你发枚奖章。不过你当真想在那难题上过过侦探瘾，最好去格拉斯哥那套公寓翻一翻。”
+“是——对了，地址是哪儿？”
+麦克弗森告诉了他。
+“我记下。有了什么主意，就同罗伯特表哥联络。他住在哪儿？”
+“哦，他在伦敦，一家律师事务所。克罗斯比-普伦普，在布卢姆斯伯里什么地方。罗伯特本来在读苏格兰律师，搞砸了，家里就把他推给撒克逊佬了。他父亲——爱丁堡的御玺文书——前两年去世；我看打那以后，罗伯特就有点往下出溜。在南边交了一帮快活朋友，晓得吧，家底折腾掉了一些。”
+“可怕！苏格兰人不该放他们离家。舅公你打算怎么处置？”
+“哦，没想好。先留一阵吧。我喜欢那老头，不想把他扔了。等我考出来、挂上铜牌，他摆在我的诊室里倒挺体面，你说是不是？我就说，他是一位感激的病人敬赠的——我在他身上做过一桩神乎其神的大手术。”
+“好主意。胃移植。外科史上未有的奇迹。病人要成群结队堵你的门。”
+“好舅公——到头来他也许给我带来一笔家当。”
+“谁说不是。你手头不会有他一张照片吧？”
+“照片？”麦克弗森又瞪眼。“舅公简直要变成你的心头好了。老头子这三十年怕是没照过相。当年倒是照过一张——他退休那会儿。想必在罗伯特手里。”
+
+===Original===
+
+“Och aye,” said Wimsey, in the language of the country.
+---
+Wimsey left Scotland that evening, and drove down through the night towards London, thinking hard as he went. He handled the wheel mechanically, swerving now and again to avoid the green eyes of rabbits as they bolted from the roadside to squat fascinated in the glare of his headlamps. He was accustomed to say that his brain worked better when his immediate attention was occupied by the incidents of the road.
+Monday morning found him in town with his business finished and his thinking done. A consultation with his shipbuilding friend had put him in possession of some facts about Great-Uncle Joseph’s money, together with a copy of Great-Uncle Joseph’s photograph, supplied by the London representative of the Glasgow firm to which he had belonged. It appeared that old Ferguson had been a man of mark in his day. The portrait showed a fine, dour old face, long-lipped and high in the cheekbones﻿—one of those faces which alter little in a lifetime. Wimsey looked at the photograph with satisfaction as he slipped it into his pocket and made a beeline for Somerset House.
+Here he wandered timidly about the wills department, till a uniformed official took pity on him and enquired what he wanted.
+“Oh, thank you,” said Wimsey effusively, “thank you so much. Always feel nervous in these places. All these big desks and things, don’t you know, so awe-inspiring and businesslike. Yes, I just wanted to have a squint at a will. I’m told you can see anybody’s will for a shilling. Is that really so?”
+“Yes, sir, certainly. Anybody’s will in particular, sir?”
+“Oh, yes, of course﻿—how silly of me. Yes. Curious, isn’t it, that when you’re dead any stranger can come and snoop round your private affairs﻿—see how much you cut up for and who your lady friends were, and all that. Yes. Not at all nice. Horrid lack of privacy, what?”
+The attendant laughed.
+“I expect it’s all one when you’re dead, sir.”
+“That’s awfully true. Yes, naturally, you’re dead by then and it doesn’t matter. May be a bit trying for your relations, of course, to learn what a bad boy you’ve been. Great fun annoyin’ one’s relations. Always do it myself. Now, what were we sayin’? Ah! yes﻿—the will. (I’m always so absentminded.) Whose will, you said?
+
+===Chinese===
+
+“可不是嘛。”温西用当地的土话应道。
+---
+当晚温西离开苏格兰，连夜驱车南下伦敦，一路苦苦地想。他机械地打着方向盘，不时一让，避开兔子那双绿灯似的眼睛——它们从路边窜出，又在车灯里蹲住不动。他常说，当眼前被路上的种种事故占满时，他的脑子转得最灵。
+星期一早晨，他人在城里，事已办完，想也想透了。同造船行那位朋友一商量，他掌握了约瑟夫舅公那笔钱的几样事实，还拿到一张约瑟夫舅公的照片，是他原先那家格拉斯哥商行的伦敦代表提供的。看来老弗格森当年是个人物。相片上一张倔强的老脸，气度堂堂，唇长颧高——一生少改的那一类脸。温西满意地看着照片，揣进兜里，直奔萨默塞特宫。
+在遗嘱部门，他怯生生地转来转去，直到一位制服官员动了恻隐，问他要什么。
+“哦，多谢，”温西热络地说，“太感谢了。这些地方我总发怵。这么多大桌子什么的，晓得吧，威风凛凛，公事公办。是，我只想瞄一眼一份遗嘱。听说一先令（shilling）就能看随便谁的遗嘱。真有这事？”
+“有的，先生，当然。特别要看哪一位的，先生？”
+“哦，是，当然——瞧我多糊涂。是。说来也怪，人一死，随便哪个生人都能来扒你的私事——看你刮下多少油水，你的相好都是谁，等等。是。不怎么体面。隐私上头，缺得很，呃？”
+侍者笑了。
+“我想要是死了，也就都无所谓了，先生。”
+“这话对极了。是啊，人到那时已经死了，自然无所谓。当然，对亲戚们可能有点扎心，叫他们知道你原来这么不成器。气亲戚，其乐无穷。我就常干。咦，咱们说到哪儿了？啊！对——遗嘱。（我这人总是这么心不在焉。）你说，谁的遗嘱？”
+
+===Original===
+
+Well, it’s an old Scots gentleman called Joseph Alexander Ferguson that died at Glasgow﻿—you know Glasgow, where the accent’s so strong that even Scotsmen faint when they hear it﻿—in April, this last April as ever was. If it’s not troubling you too much, may I have a bob’s-worth of Joseph Alexander Ferguson?”
+The attendant assured him that he might, adding the caution that he must memorise the contents of the will and not on any account take notes. Thus warned, Wimsey was conducted into a retired corner, where in a short time the will was placed before him.
+It was a commendably brief document, written in holograph, and was dated the previous January. After the usual preamble and the bequest of a few small sums and articles of personal ornament to friends, it proceeded somewhat as follows:
+
+> And I direct that, after my death, the alimentary organs be removed entire with their contents from my body, commencing with the oesophagus and ending with the anal canal, and that they be properly secured at both ends with a suitable ligature, and be enclosed in a proper preservative medium in a glass vessel and given to my great-nephew Thomas Macpherson of the Stone Cottage, Gatehouse-of-the-Fleet, in Kirkcudbrightshire, now studying medicine in Aberdeen. And I bequeath him these my alimentary organs with their contents for his study and edification, they having served me for ninety-five years without failure or defect, because I wish him to understand that no riches in the world are comparable to the riches of a good digestion. And I desire of him that he will, in the exercise of his medical profession, use his best endeavours to preserve to his patients the blessing of good digestion unimpaired, not needlessly filling their stomachs with drugs out of concern for his own pocket, but exhorting them to sober and temperate life agreeably to the design of Almighty Providence.
+
+===Chinese===
+
+是位苏格兰老绅士，叫约瑟夫·亚历山大·弗格森，殁于格拉斯哥——晓得格拉斯哥吧，口音重得连苏格兰人听了都要晕过去——四月里，就是刚过去的这个四月。若不太麻烦，给我来一先令的约瑟夫·亚历山大·弗格森。”
+侍者担保可以，又告诫他务必记在脑子里，万万不可抄录。得了这一警告，温西被领进一处僻静角落，不多时，遗嘱摆到了他面前。
+这是份简短得可嘉的文件，亲笔全文，日期是前一年一月。套话之后，是给友人几笔小款和几件随身饰物，接下来大意如此：
+
+> 我嘱托，在我死后，将消化道连同内容物自我尸体完整取出，自食管始，至肛管止；两端以合适的结扎妥善扎紧，盛入适当的保存液，置于玻璃器皿中，赠予我的外甥孙托马斯·麦克弗森，柯库布里郡弗利特河畔门豪斯石屋，现在阿伯丁习医。我将这些连同内容物的消化道遗赠给他，供其研习与策励；此套器官为我效力九十五年，无一日怠工，无一处缺损；因我愿他明白：世上任何财富，比不得一副好肠胃的财富。我并期望他，在行医之时，竭尽全力保全病人无亏的好消化这一福分，切勿出于一己私囊之虑，无谓地拿药去填病人的胃，而当劬勉他们过清醒节制的生活，以合全能天意之设计。
+
+===Original===
+
+After this remarkable passage, the document went on to make Robert Ferguson residuary legatee without particular specification of any property, and to appoint a firm of lawyers in Glasgow executors of the will.
+Wimsey considered the bequest for some time. From the phraseology he concluded that old Mr. Ferguson had drawn up his own will without legal aid, and he was glad of it, for its wording thus afforded a valuable clue to the testator’s mood and intention. He mentally noted three points: the “alimentary organs with their contents” were mentioned twice over, with a certain emphasis; they were to be ligatured top and bottom; and the legacy was accompanied by the expression of a wish that the legatee should not allow his financial necessities to interfere with the conscientious exercise of his professional duties. Wimsey chuckled. He felt he rather liked Great-Uncle Joseph.
+He got up, collected his hat, gloves, and stick, and advanced with the will in his hand to return it to the attendant. The latter was engaged in conversation with a young man, who seemed to be expostulating about something.
+“I’m sorry sir,” said the attendant, “but I don’t suppose the other gentleman will be very long. Ah!” He turned and saw Wimsey. “Here is the gentleman.”
+The young man, whose reddish hair, long nose, and slightly sodden eyes gave him the appearance of a dissipated fox, greeted Wimsey with a disagreeable stare.
+“What’s up? Want me?” asked his lordship airily.
+“Yes, sir. Very curious thing, sir; here’s a gentleman enquiring for that very same document as you’ve been studying, sir. I’ve been in this department fifteen years, and I don’t know as I ever remember such a thing happening before.”
+“No,” said Wimsey, “I don’t suppose there’s much of a run on any of your lines as a rule.”
+“It’s a very curious thing indeed,” said the stranger, with marked displeasure in his voice.
+“Member of the family?” suggested Wimsey.
+“I *am* a member of the family,” said the foxy-faced man. “May I ask whether *you* have any connection with us?”
+“By all means,” replied Wimsey graciously.
+“I don’t believe it. I don’t know you.”
+“No, no﻿—I meant you might ask, by all means.”
+The young man positively showed his teeth.
+“Do you mind telling me who you are, anyhow, and why you’re so damned inquisitive about my great-uncle’s will?”
+Wimsey extracted a card from his case and presented it with a smile.
+
+===Chinese===
+
+这段惊世骇俗的文字之后，遗嘱指定罗伯特·弗格森为剩余遗产继承人，未列明任何具体财产，并指定格拉斯哥一家律师行充任遗嘱执行人。
+温西把这项遗赠琢磨了好一阵。从措辞看，他断定老弗格森没请律师，遗嘱是自己拟的；他为此高兴，因为这样一来，字句便是立遗嘱人心绪与用意的宝贵提示（clue）。他在心里记下三点：“消化道连同内容物”提了两遍，带几分强调；要上下两端结扎；遗赠之外还附带一个愿望——受赠人不可让经济上的窘迫妨害职业良知的行使。温西暗笑。他觉得他相当喜欢约瑟夫舅公。
+他起身，收好帽子、手套和手杖，拿着遗嘱走向侍者交还。侍者正同一个年轻人谈话，那人像在为什么事抗议。
+“对不起，先生，”侍者说，“不过另一位先生想必很快就好。啊！”他转身看见温西。“这位先生来了。”
+那年轻人红头发、长鼻子、眼睛微微泡着，活像一只喝高了的狐狸，不痛快地瞪了温西一眼。
+“什么事？找我？”这位勋爵大大咧咧地问。
+“是，先生。巧得很，先生；这位先生打听的，正是您方才研读的那份文件。小的在这部门待了十五年，不记得出过这样的巧事。”
+“是啊，”温西说，“你们各条货品想必平时都不怎么抢手。”
+“实在是巧得很。”陌生人说，话音里透着明显的不悦。
+“府上的亲友？”温西试探。
+“我正是府上的亲友。”狐狸脸说。“可否请问，您同我们家有什么相干？”
+“尽管问。”温西和颜悦色。
+“我不信。我不认得你。”
+“不，不——我是说，你尽管问。”
+那年轻人干脆品出了牙。
+“你到底是谁？为什么对我舅公的遗嘱这么穷追不舍，能不能赏个话？”
+温西从名片匣里抽出一张，含笑奉上。
+
+===Original===
+
+Mr. Robert Ferguson changed colour.
+“If you would like a reference as to my respectability,” went on Wimsey affably, “Mr. Thomas Macpherson will, I am sure, be happy to tell you about me. I am inquisitive,” said his lordship﻿—“a student of humanity. Your cousin mentioned to me the curious clause relating to your esteemed great-uncle’s﻿—er﻿—stomach and appurtenances. Curious clauses are a passion with me. I came to look it up and add it to my collection of curious wills. I am engaged in writing a book on the subject﻿—*Clauses and Consequences*. My publishers tell me it should enjoy a ready sale. I regret that my random jottings should have encroached upon your doubtless far more serious studies. I wish you a very good morning.”
+As he beamed his way out, Wimsey, who had quick ears, heard the attendant informing the indignant Mr. Ferguson that he was “a very funny gentleman﻿—not quite all there, sir.” It seemed that his criminological fame had not penetrated to the quiet recesses of Somerset House. “But,” said Wimsey to himself, “I am sadly afraid that Cousin Robert has been given food for thought.”
+---
+Under the spur of this alarming idea, Wimsey wasted no time, but took a taxi down to Hatton Garden, to call upon a friend of his. This gentleman, rather curly in the nose and fleshy about the eyelids, nevertheless came under Mr. Chesterton’s definition of a nice Jew, for his name was neither Montagu nor McDonald, but Nathan Abrahams, and he greeted Lord Peter with a hospitality amounting to enthusiasm.
+“So pleased to see you. Sit down and have a drink. You have come at last to select the diamonds for the future Lady Peter, eh?”
+“Not yet,” said Wimsey.
+“No? That’s too bad. You should make haste and settle down. It is time you became a family man. Years ago we arranged I should have the privilege of decking the bride for the happy day. That is a promise, you know. I think of it when the fine stones pass through my hands. I say, ‘That would be the very thing for my friend Lord Peter.’ But I hear nothing, and I sell them to stupid Americans who think only of the price and not of the beauty.”
+“Time enough to think of the diamonds when I’ve found the lady.”
+Mr. Abrahams threw up his hands.
+“Oh, yes! And then everything will be done in a hurry! ‘Quick, Mr. Abrahams! I have fallen in love yesterday and I am being married tomorrow.’
+
+===Chinese===
+
+罗伯特·弗格森先生变了脸色。
+“若需担保我人还端正，”温西接着和蕥地说，“托马斯·麦克弗森先生一定乐于奉告。我这人好奇，”这位勋爵说——“是个研究人性的。令亲同我提起贵舅公那一条——呃——胃及附件的奇特条款。奇特条款是我的嗜好。我来查一查，收进我那本奇特遗嘱集子。我正在写这么一本书——《条款及其后果》。出版商说销路一定好。可惜我的乱涂乱记，搅扰了您想必郑重得多的研究。祝您早安。”
+他笑吟吟往外走，耳朵尖的温西听见侍者正向怒气冲冲的弗格森先生介绍：他是“一位顶好笑的先生——脑子不大齐全，先生”。看来他刑侦学的名头，还没传进萨默塞特宫这些清净角落。“不过，”温西自语，“我怕是给罗伯特表哥送去了一份精神食粮。”
+---
+被这个惊人的念头鞭策着，温西不敢耽搁，雇车直奔哈顿花园，去访他的一位朋友。此人鼻子略弯、眼皮肉厚，却当得起切斯特顿先生“好犹太人”的定义，因为他既不叫蒙塔古也不叫麦克唐纳，而叫内森·亚伯拉罕斯；他迎接彼得勋爵，殷勤得近乎热烈。
+“真高兴见你。坐，喝一杯。你到底来给未来的彼得夫人挑钻石了，嗯？”
+“还没呢。”温西说。
+“没有？太不像话。你该抓紧成家。早该当家立业了。多年前我们讲好的，大喜的日子，由我来给新娘子添妆。这可是答应了的事。好石头过手的时候我就想：‘这正配我朋友彼得勋爵。’可左等右等没动静，只好卖给那些只认价钱不认美的美国冤大头。”
+“等找着了那位夫人，再想钻石不迟。”
+亚伯拉罕斯先生双手一摊。
+“哦，是了！到那时什么都得赶！‘快呀，亚伯拉罕斯先生！我昨天恋的爱，明天就结婚。’
+
+===Original===
+
+But it may take months﻿—years﻿—to find and match perfect stones. It can’t be done between today and tomorrow. Your bride will be married in something ready-made from the jeweller’s.”
+“If three days are enough to choose a wife,” said Wimsey, laughing, “one day should surely be enough for a necklace.”
+“That is the way with Christians,” replied the diamond-merchant resignedly. “You are so casual. You do not think of the future. Three days to choose a wife! No wonder the divorce-courts are busy. My son Moses is being married next week. It has been arranged in the family these ten years. Rachel Goldstein, it is. A good girl, and her father is in a very good position. We are all very pleased, I can tell you. Moses is a good son, a very good son, and I am taking him into partnership.”
+“I congratulate you,” said Wimsey heartily. “I hope they will be very happy.”
+“Thank you, Lord Peter. They will be happy, I am sure. Rachel is a sweet girl and very fond of children. And she is pretty, too. Prettiness is not everything, but it is an advantage for a young man in these days. It is easier for him to behave well to a pretty wife.”
+“True,” said Wimsey. “I will bear it in mind when my time comes. To the health of the happy pair, and may you soon be an ancestor. Talking of ancestors, I’ve got an old bird here that you may be able to tell me something about.”
+“Ah, yes! Always delighted to help you in any way, Lord Peter.”
+“This photograph was taken some thirty years ago, but you may possibly recognise it.”
+Mr. Abrahams put on a pair of horn-rimmed spectacles, and examined the portrait of Great-Uncle Joseph with serious attention.
+“Oh, yes, I know him quite well. What do you want to know about him, eh?” He shot a swift and cautious glance at Wimsey.
+“Nothing to his disadvantage. He’s dead, anyhow. I thought it just possible he had been buying precious stones lately.”
+“It is not exactly business to give information about a customer,” said Mr. Abrahams.
+“I’ll tell you what I want it for,” said Wimsey. He lightly sketched the career of Great-Uncle Joseph, and went on: “You see, I looked at it this way. When a man gets a distrust of banks, what does he do with his money? He puts it into property of some kind. It may be land, it may be houses﻿—but that means rent, and more money to put into banks. He is more likely to keep it in gold or notes, or to put it into precious stones.
+
+===Chinese===
+
+“可挑石头配石头，要几个月——几年！哪能今天明天之间办妥？你的新娘只好戴珠宝行现成的东西上礼堂。”
+“三天挑得中老婆，”温西笑道，“一天总挑得中一条项链。”
+“基督徒就是这个德行，”钻石商听天由命地说。“你们太随便。不为将来打算。三天挑老婆！难怪离婚法院生意兴隆。我儿子摩西下礼拜结婚。家里张罗了十年了。娶的是拉结·戈德斯坦。好姑娘，她父亲也体面。我可以告诉你，我们全家都欢喜。摩西是好儿子，顶好的儿子，我要收他入伙。”
+“恭喜恭喜，”温西由衷地说，“祝他们白头偕老。”
+“谢谢你，彼得勋爵。他们一定幸福，我拿得准。拉结是个甜姑娘，又爱孩子。人也好俊。俊不是一切，可对如今的年轻人是一利。对着俊太太，人也容易学好。”
+“是这么回事，”温西说，“轮到我，我记住这条。为这幸福的一对干一杯，也祝您早日当上老祖宗。说起老祖宗，我带了只老鸟儿来，您兴许能给我说说道道。”
+“啊，好说！凡有吩咐，无不乐意，彼得勋爵。”
+“这张照片摄于约三十年前，不过您没准认得出。”
+亚伯拉罕斯先生戴上一副角框眼镜，郑重其事地端详约瑟夫舅公的相片。
+“哦，认得，熟得很。您想打听他什么，嗯？”他朝温西飞快而审慎地一瞥。
+“不是他的短处。人反正死了。我只是想，他近来兴许买过宝石。”
+“把主顾的事说出去，不算正经买卖。”亚伯拉罕斯先生说。
+“我告诉您我要它做什么。”温西说着，把约瑟夫舅公的生平轻轻勾了一笔，又道：“您看，我是这么想的：一个人对银行起了疑心，钱怎么处置？换成某种财产。兴许置地，兴许置房——可那要收租，收了租又是钱，还得进银行。他更可能存金子、钞票，或者买宝石。”
+
+===Original===
+
+Gold and notes are comparatively bulky; stones are small. Circumstances in this case led me to think he might have chosen stones. Unless we can discover what he did with the money, there will be a great loss to his heirs.”
+“I see. Well, if it is as you say, there is no harm in telling you. I know you to be an honourable man, and I will break my rule for you. This gentleman, Mr. Wallace﻿—”
+“Wallace, did he call himself?”
+“That was not his name? They are funny, these secretive old gentlemen. But that is nothing unusual. Often, when they buy stones, they are afraid of being robbed, so they give another name. Yes, yes. Well, this Mr. Wallace used to come to see me from time to time, and I had instructions to find diamonds for him. He was looking for twelve big stones, all matching perfectly and of superb quality. It took a long time to find them, you know.”
+“Of course.”
+“Yes. I supplied him with seven altogether, over a period of twenty years or so. And other dealers supplied him also. He is well known in this street. I found the last one for him﻿—let me see﻿—in last December, I think. A beautiful stone﻿—beautiful! He paid seven thousand pounds for it.”
+“Some stone. If they were all as good as that, the collection must be worth something.”
+“Worth anything. It is difficult to tell how much. As you know, the twelve stones, all matched together, would be worth far more than the sum of the twelve separate prices paid for the individual diamonds.”
+“Naturally they would. Do you mind telling me how he was accustomed to pay for them?”
+“In Bank of England notes﻿—always﻿—cash on the nail. He insisted on discount for cash,” added Mr. Abrahams, with a chuckle.
+“He was a Scotsman,” replied Wimsey. “Well, that’s clear enough. He had a safe-deposit somewhere, no doubt. And, having collected the stones, he made his will. That’s clear as daylight, too.”
+“But what has become of the stones?” enquired Mr. Abrahams, with professional anxiety.
+“I think I know that too,” said Wimsey. “I’m enormously obliged to you, and so, I fancy, will his heir be.”
+“If they should come into the market again﻿—” suggested Mr. Abrahams.
+“I’ll see you have the handling of them,” said Wimsey promptly.
+“That is kind of you,” said Mr. Abrahams. “Business is business. Always delighted to oblige you. Beautiful stones﻿—beautiful.
+
+===Chinese===
+
+金子钞票嫌大，宝石小。这桩案子的种种情形叫我想到，他多半挑了宝石。查不清他把钱弄哪儿去了，他的继承人可要大吃亏。”
+“明白了。唔，若真如您所说，告诉您也无妨。您是体面人，我为您破一回例。这位先生——华莱士先生——”
+“华莱士？他报的这个名？”
+“不是他的本名？这些守口的老先生，真是妙。不过也不稀奇。他们买石头，常怕遭抢，就报个假名。是，是。喨，这位华莱士先生从前时不时来找我，托我替他物色钻石。他要找十二颗大钻，颗颗配得严丝合缝，成色一等。您知道，找了很久。”
+“自然。”
+“是啊。前后二十年上下，我一共供了他七颗。别的行家也供过他。这条街上他都出名。最后一颗是我替他找的——我想想——该是去年十二月。一颗美钻——美！他付了七千镑。”
+“好家伙。颗颗都这样，这一套可值了大钱。”
+“值多少不好说。您知道，十二颗配成一套，远贵过十二颗单卖之和。”
+“理当如此。他惯用什么方式付款？”
+“英格兰银行钞票——回回如此——现钱当场两讫。他还非要现金折扣。”亚伯拉罕斯先生添一句，咯咯一笑。
+“苏格兰人嘛。”温西答道。“好，这一层清清楚楚。不用说，他在哪儿租了保险箱。石头收齐了，他立下遗嘱。这也明白如昼。”
+“可石头现在哪儿呢？”亚伯拉罕斯先生问，带着行家的焦灼。
+“这个我想我也知道。”温西说。“欠您天大的人情；我想他的继承人也会欠您的。”
+“它们若再回到市场——”亚伯拉罕斯先生提点。
+“经手的一定是您。”温西斩钉截铁。
+“您真客气。”亚伯拉罕斯先生说。“生意归生意。为您效劳，无任欢迎。美钻——美。
+
+===Original===
+
+If you thought of being the purchaser, I would charge you a special commission, as my friend.”
+“Thank you,” said Wimsey, “but as yet I have no occasion for diamonds, you know.”
+“Pity, pity,” said Mr. Abrahams. “Well, very glad to have been of service to you. You are not interested in rubies? No? Because I have something very pretty here.”
+He thrust his hand casually into a pocket, and brought out a little pool of crimson fire like a miniature sunset.
+“Look nice in a ring, now, wouldn’t it?” said Mr. Abrahams. “An engagement ring, eh?”
+Wimsey laughed, and made his escape.
+He was strongly tempted to return to Scotland and attend personally to the matter of Great-Uncle Joseph, but the thought of an important book sale next day deterred him. There was a manuscript of Catullus which he was passionately anxious to secure, and he never entrusted his interests to dealers. He contented himself with sending a wire to Thomas Macpherson:
+
+> Advise opening up Greatuncle Joseph immediately.
+
+===Chinese===
+
+您若想到自己要做买主，看朋友份上，我给您一个特别佣金。”
+“谢谢，”温西说，“不过眼下我还没有用钻石的场合，晓得吧。”
+“可惜，可惜。”亚伯拉罕斯先生说。“好，很高兴帮上了忙。红宝石您不感兴趣？不？我这儿有件顶俏的东西。”
+他随手往兜里一伸，掏出一小汪绯红的火，像一缩千倍的落日。
+“嵌个戒指，多好，是不是？”亚伯拉罕斯先生说。“订婚戒指，嗯？”
+温西大笑，夺门而出。
+他极想立刻回苏格兰，亲自料理约瑟夫舅公那桩事，但想到第二天一场要紧的书籍拍卖，忍住了。有一部卡图卢斯的手稿，他志在必得；而他从不把自己的利益托付给书商。他只给托马斯·麦克弗森拍了封电报：
+
+> 劝君即刻开膛舅公约瑟夫。
+
+===Original===
+
+The girl at the post-office repeated the message aloud and rather doubtfully. “Quite right,” said Wimsey, and dismissed the affair from his mind.
+---
+He had great fun at the sale next day. He found a ring of dealers in possession, happily engaged in conducting a knockout. Having lain low for an hour in a retired position behind a large piece of statuary, he emerged, just as the hammer was falling upon the Catullus for a price representing the tenth part of its value, with an overbid so large, prompt, and sonorous that the ring gasped with a sense of outrage. Skrymes﻿—a dealer who had sworn an eternal enmity to Wimsey, on account of a previous little encounter over a Justinian﻿—pulled himself together and offered a fifty-pound advance. Wimsey promptly doubled his bid. Skrymes overbid him fifty again. Wimsey instantly jumped another hundred, in the tone of a man prepared to go on till Doomsday. Skrymes scowled and was silent. Somebody raised it fifty more; Wimsey made it guineas and the hammer fell. Encouraged by this success, Wimsey, feeling that his hand was in, romped happily into the bidding for the next lot, a *Hypnerotomachia* which he already possessed, and for which he felt no desire whatever. Skrymes, annoyed by his defeat, set his teeth, determining that, if Wimsey was in the bidding mood, he should pay through the nose for his rashness. Wimsey, entering into the spirit of the thing, skied the bidding with enthusiasm. The dealers, knowing his reputation as a collector, and fancying that there must be some special excellence about the book that they had failed to observe, joined in wholeheartedly, and the fun became fast and furious. Eventually they all dropped out again leaving Skrymes and Wimsey in together. At which point Wimsey, observing a note of hesitation in the dealer’s voice, neatly extricated himself and left Mr. Skyrmes with the baby. After this disaster, the ring became sulky and demoralised and refused to bid at all, and a timid little outsider, suddenly flinging himself into the arena, became the owner of a fine fourteenth-century missal at bargain price. Crimson with excitement and surprise, he paid for his purchase and ran out of the room like a rabbit, hugging the missal as though he expected to have it snatched from him.
+
+===Chinese===
+
+邮局里的姑娘把电文朗声念了一遍，将信将疑。“没错。”温西说，随即把这事丢在了脑后。
+---
+第二天拍卖会上他玩得痛快。他发现一伙书商结成了围标的圈子，正得意洋洋地压价。他在一尊大雕像背后觅了个僻静角落猫了一个钟头，待卡图卢斯落槌在十分之一价上时翩然出手，加价之高、之快、之声若洪钟，惊得围标圈子倒抽冷气，齐呼岂有此理。斯凯姆斯——一个书商，先前为一部查士丁尼同温西小小交过一回手，从此誓不两立——定了定神，加五十镑。温西旋即加倍。斯凯姆斯再加五十。温西立刻跳涨一百，那口气像准备竞到世界末日。斯凯姆斯沉脸闭嘴。有人又添五十；温西改成基尼计价，槌落。旗开得胜，温西自觉手风正顺，兴冲冲又扑向下一件拍品——一部他早已藏有的《寻爱绮梦》，其实毫无想要的意思。斯凯姆斯输得恼火，咬定牙关：温西既然来了兴头，就叫他为自己的莽撞大放血。温西也来了劲，兴高采烈地把价抬上天。众书商久闻这位收藏大家的名头，只道那本书必有他们没看出的特别好处，也倾力加入，战况白热。最后众人再度纷纷退出，只剩斯凯姆斯同温西单挑。就在此刻，温西听出书商嗓音里一丝迟疑，干净利落地抽身，把这块烫手的婴儿留给了斯凯姆斯先生。经此一役，围标圈子蕪了，干脆拒绝出价；一个怯生生的小外行猛地杀进场子，捡了个大便宜，成了一部精美的十四世纪弥撒书的主人。他激动得满脸紫涨，付了钱，兔子似的蹿出屋子，把弥撒书紧紧掳着，活怕谁一把抢了去。
+
+===Original===
+
+Wimsey thereupon set himself seriously to acquire a few fine early printed books, and, having accomplished this, retired, covered with laurels and hatred.
+After this delightful and satisfying day, he felt vaguely hurt at receiving no ecstatic telegram from Macpherson. He refused to imagine that his deductions had been wrong, and supposed rather that the rapture of Macpherson was too great to be confined to telegraphic expression and would come next day by post. However, at eleven next morning the telegram arrived. It said:
+
+> Just got your wire what does it mean greatuncle stolen last night burglar escaped please write fully.
+
+Wimsey committed himself to a brief comment in language usually confined to the soldiery. Robert had undoubtedly got Great-Uncle Joseph, and, even if they could trace the burglary to him, the legacy was by this time gone forever. He had never felt so furiously helpless. He even cursed the Catullus, which had kept him from going north and dealing with the matter personally.
+While he was meditating what to do, a second telegram was brought in. It ran:
+
+> Greatuncle’s bottle found broken in fleet dropped by burglar in flight contents gone what next.
+
+Wimsey pondered this.
+“Of course,” he said. “If the thief simply emptied the bottle and put Great-Uncle in his pocket, we’re done. Or if he’s simply emptied Great-Uncle and put the contents in his pocket, we’re done. But ‘dropped in flight’ sounds rather as though Great-Uncle had gone overboard lock, stock, and barrel. Why can’t the fool of a Scotsman put a few more details into his wires? It’d only cost him a penny or two. I suppose I’d better go up myself. Meanwhile a little healthy occupation won’t hurt him.”
+He took a telegraph form from the desk and despatched a further message:
+
+> Was greatuncle in bottle when dropped if so drag river if not pursue burglar probably Robert Ferguson spare no pains starting for Scotland tonight hope arrive early tomorrow urgent important put your back into it will explain.
+
+===Chinese===
+
+温西接着正儿八经地收进了几部精美的早期印本，功成身退，载誉而归，也结了一身仇。
+痛快圆满的一天过后，竟没等来麦克弗森狂喜的电报，他隐约觉得受了伤。他不肯想自己的推理错了，只当麦克弗森的狂喜大到电报盛不下，要等第二天信到。然而第二天上午十一点，电报到了。写着：
+
+> 电悉舅公何意昨夜被盗贼窃去逃逸乞详告。
+
+温西用了一句通常只属于行伍的话来发表评论。罗伯特准是把约瑟夫舅公弄到手了；就算把盗窃案追到他头上，那份遗产此刻也已永远没了。他从来没有这么狂怒又这么无能为力过。他连卡图卢斯都咒了——就是它害他没能北上亲自了断。
+他正琢磨怎么办，第二封电报送到了。写着：
+
+> 舅公瓶已在弗利特河寻获摔碎系贼奔逃时失落内容物无存下一步如何。
+
+温西沉吟。
+“这还用说，”他说。“贼若只是倒空瓶子、把舅公揣进兜里，咱们完了。或者他只是掏空了舅公、把内容物揣进兜里，咱们也完了。可‘奔逃时失落’听着倒像舅公连人带装整个下了水。这苏格兰傻子怎么不肯在电报里多写几个字？多花不了几个便士。看来只好我亲自跑一趟。先给他派点有益的活计，不碍事。”
+他从桌上拿起一张电报纸，又发一封：
+
+> 舅公失落时在瓶内乎在则捞河不在则追贼疑为罗伯特·弗格森不遗余力今晚北上明晨可到紧要万望卖力容当面详。
+
+===Original===
+
+---
+The night express decanted Lord Peter Wimsey at Dumfries early the following morning, and a hired car deposited him at the Stone Cottage in time for breakfast. The door was opened to him by Maggie, who greeted him with hearty cordiality:
+“Come awa’ in, sir. All’s ready for ye, and Mr. Macpherson will be back in a few minutes, I’m thinkin’. Ye’ll be tired with your long journey, and hungry, maybe? Aye. Will ye tak’ a bit parritch to your eggs and bacon? There’s nae troot the day, though yesterday was a gran’ day for the fush. Mr. Macpherson has been up and doun, up and doun the river wi’ my Jock, lookin’ for ane of his specimens, as he ca’s them, that was dropped by the thief that cam’ in. I dinna ken what the thing may be﻿—my Jock says it’s like a calf’s pluck to look at, by what Mr. Macpherson tells him.”
+“Dear me!” said Wimsey. “And how did the burglary happen, Maggie?”
+“Indeed, sir, it was a vera’ remarkable circumstance. Mr. Macpherson was awa’ all day Monday and Tuesday, up at the big loch by the viaduct, fishin’. There was a big rain Saturday and Sunday, ye may remember, and Mr. Macpherson says, ‘There’ll be grand fishin’ the morn, Jock,’ says he. ‘We’ll go up to the viaduct if it stops rainin’ and we’ll spend the nicht at the keeper’s lodge.’ So on Monday it stoppit rainin’ and was a grand warm, soft day, so aff they went together. There was a telegram come for him Tuesday mornin’, and I set it up on the mantelpiece, where he’d see it when he cam’ in, but it’s been in my mind since that maybe that telegram had something to do wi’ the burglary.”
+“I wouldn’t say but you might be right, Maggie,” replied Wimsey gravely.
+“Aye, sir, that wadna surprise me.” Maggie set down a generous dish of eggs and bacon before the guest and took up her tale again.
+“Well, I was sittin’ in my kitchen the Tuesday night, waitin’ for Mr. Macpherson and Jock to come hame, and sair I pitied them, the puir souls, for the rain was peltin’ down again, and the nicht wes sae dark I was afraid they micht ha’ tummelt into a bog-pool. Weel, I was listenin’ for the sound o’ the door-sneck when I heard something movin’ in the front room. The door wasna lockit, ye ken, because Mr. Macpherson was expectit back. So I up from my chair and I thocht they had mebbe came in and I not heard them. I waited a meenute to set the kettle on the fire, and then I heard a crackin’ sound.
+
+===Chinese===
+
+---
+夜班快车第二天一早把彼得·温西勋爵卸在邓弗里斯，一辆雇来的车把他放在石屋农舍门口，正赶上早饭。开门的是玛吉，热热络络地迎他：
+“先生快请进。都给您备好了，麦克弗森先生俺看一忽儿就回。您一路乏了，兴许还饿？是吧。鸡蛋咸肉之外，来点麦片粥不？今儿可没有鳟鱼喽，昨儿倒是钓鱼的好天。麦克弗森先生带着俺家乔克，在河里上上下下、上上下下，捞他说的什么‘标本’——就是那贼进门掉下的东西。俺是个啥也不懂——乔克说，听麦克弗森先生讲，那玩意儿瞅着像小牛的下水。”
+“哎哟！”温西说。“那贼案是怎么出的，玛吉？”
+“说起来，先生，可真是邪门。礼拜一礼拜二，麦克弗森先生一整天不在家，上高架桥那边大湖钓鱼去了。礼拜六礼拜天落了大雨，您兴许记得；麦克弗森先生就说：‘明儿鱼情准好，乔克，’他说，‘雨一停咱上高架桥去，夜宿守林人小屋。’于是礼拜一天一放晴，又暖和又软和，爷俩就去了。礼拜二早上来了封他的电报，俺给立在壁炉台上，他一进门就瞧得见；可俺后来心里直犯咕唧：那电报，兴许同这偷儿有点干系。”
+“玛吉，你这话说不好说，可也没准儿不对。”温西正色道。
+“是嘞先生，俺也不惊怪。”玛吉给客人端上满满一盘鸡蛋咸肉，接着讲。
+“喨，礼拜二夜里，俺正坐俺那厨房里，等麦克弗森先生同乔克家来，怪心疼他们爷俩的，雨又泼下来了，天黑得怕人，俺直怕他们栽进泥塘里。正听着门闩响动，忽听得前屋里有动静。门没锁，您晓得，反正等着麦克弗森先生回。俺就从椅子上起来，寻思莫不是他们家来了俺没听见。俺呆了一分钟，正要把水壶坐上火，就听见咔啦一声响。
+
+===Original===
+
+So I cam’ out and I called, ‘Is’t you, Mr. Macpherson?’ And there was nae answer, only anither big crackin’ noise, so I ran forrit, and a man cam’ quickly oot o’ the front room, brushin’ past me an’ puttin’ me aside wi’ his hand, so, and oot o’ the front door like a flash o’ lightin’. So, wi’ that, I let oot a skelloch, an’ Jock’s voice answered me fra’ the gairden gate. ‘Och!’ I says, ‘Jock! here’s a burrglar been i’ the hoose!’ An’ I heered him runnin’ across the gairden, doun tae the river, tramplin’ doun a’ the young kail and the stra’berry beds, the blackguard!”
+Wimsey expressed his sympathy.
+“Aye, that was a bad business. An’ the next thing, there was Mr. Macpherson and Jock helter-skelter after him. If Davie Murray’s cattle had brokken in, they couldna ha’ done mair deevastation. An’ then there was a big splashin’ an’ crashin, an’ after a bit, back comes Mr. Macpherson an’ he says, ‘He’s jumpit intil the Fleet,’ he says, ‘an’ he’s awa’. What has he taken?’ he says. ‘I dinna ken,’ says I, ‘for it all happened sae quickly I couldna see onything.’ ‘Come awa ben,’ says he, ‘an’ we’ll see what’s missin’.’ So we lookit high and low, an’ all we could find was the cupboard door in the front room broken open, and naething taken but this bottle wi’ the specimen.”
+“Aha!” said Wimsey.
+“Ah! an’ they baith went oot togither wi’ lichts, but naething could they see of the thief. Sae Mr. Macpherson comes bak, and ‘I’m gaun to ma bed,’ says he, ‘for I’m that tired I can dae nae mair the nicht,’ says he. ‘Oh!’ I said ‘I daurna gae tae bed; I’m frichtened.’ An’ Jock said, ‘Hoots, wumman, dinna fash yersel’. There’ll be nae mair burglars the nicht, wi’ the fricht we’ve gied ’em.’ So we lockit up a’ the doors an’ windies an’ gaed to oor beds, but I couldna sleep a wink.”
+“Very natural,” said Wimsey.
+“It wasna till the next mornin’,” said Maggie, “that Mr. Macpherson opened yon telegram. Eh! but he was in a taking. An’ then the telegrams startit. Back an’ forrit, back an’ forrit atween the hoose an’ the post-office. An’ then they fund the bits o’ the bottle that the specimen was in, stuck between twa stanes i’ the river. And aff goes Mr. Macpherson an’ Jock wi’ their waders on an’ a couple o’ gaffs, huntin’ in a’ the pools an’ under the stanes to find the specimen. An’ they’re still at it.”
+At this point three heavy thumps sounded on the ceiling.
+“Gude save us!”
+
+===Chinese===
+
+“俺就出来喊：‘是麦克弗森先生么？’没人应，又是老大一声咔啦。俺往前一跑，一条汉子从前屋里冲出来，把俺往边上一搡——这么一搡——出了前门，一道闪电似的没了影。俺放声一嗓子，乔克的声音从园子门口应了俺。‘哎呀！’俺说，‘乔克！家里进贼啦！’俺听见他跑过园子、直奔河去，把小菜秧子、草莓畦踩了个稀烂，这挨刀的！”
+温西深表同情。
+“是嘞，坏透了。紧跟着，麦克弗森先生同乔克撒开腿就追。戴维·默里家的牛要是闯了进来，糟蹋也不过如此。跟着就是河里扑通扑通、哗啦哗啦，过了一阵，麦克弗森先生回来了，说：‘他跳进弗利特河了，’他说，‘跑了。拿了什么？’他说。‘俺不晓得，’俺说，‘事情太快，俺啥也没看清。’‘进来，’他说，‘咱们点点缺什么。’于是俺们高高低低一通找，统共只寻见前屋碗柜门被攽开，除了盛标本的那只瓶，一样没少。”
+“啊哈！”温西说。
+“啊！爷俩又打着灯一齐出去，贼影子也没见。麦克弗森先生就回来了。‘俺要睡了，’他说，‘今晚累得一步也挪不动了。’‘哎呀！’俺说，‘俺不敢睡；俺怕。’乔克说：‘嗬，婆娘，别自家折腾。吓成这样，今夜哪还有贼再来。’于是俺们锁死一应门窗，各自上床，可俺一夜没合眼。”
+“人之常情。”温西说。
+“第二天早上，”玛吉说，“麦克弗森先生才拆那封电报。哎哟！他那个坐立不安哟。跟着电报就一趟趟地来。家里、邮局，来回跑。再跟着，他们在河里两块石头当中，寻着了装标本那瓶子的碎片。麦克弗森先生同乔克蹬上涉水裤、拎起两杆搭钩就去了，一个潭一个潭摸，一块石头一块石头翻，找那标本。这会儿还在河里呢。”
+正说着，天花板上咚咚咚三记闷响。
+“老天爷！”
+
+===Original===
+
+ejaculated Maggie, “I was forgettin’ the puir gentleman.”
+“What gentleman?” enquired Wimsey.
+“Him that was feshed oot o’ the Fleet,” replied Maggie. “Excuse me juist a moment, sir.”
+She fled swiftly upstairs. Wimsey poured himself out a third cup of coffee and lit a pipe.
+Presently a thought occurred to him. He finished the coffee﻿—not being a man to deprive himself of his pleasures﻿—and walked quietly upstairs in Maggie’s wake. Facing him stood a bedroom door, half open﻿—the room which he had occupied during his stay at the cottage. He pushed it open. In the bed lay a redheaded gentleman, whose long, foxy countenance was in no way beautified by a white bandage, tilted rakishly across the left temple. A breakfast-tray stood on a table by the bed. Wimsey stepped forward with extended hand.
+“Good morning, Mr. Ferguson,” said he. “This is an unexpected pleasure.”
+“Good morning,” said Mr. Ferguson snappishly.
+“I had no idea, when we last met,” pursued Wimsey, advancing to the bed and sitting down upon it, “that you were thinking of visiting my friend Macpherson.”
+“Get off my leg,” growled the invalid. “I’ve broken my kneecap.”
+“What a nuisance! Frightfully painful, isn’t it? And they say it takes years to get right﻿—if it ever does get right. Is it what they call a Potts fracture? I don’t know who Potts was, but it sounds impressive. How did you get it? Fishing?”
+“Yes. A slip in that damned river.”
+“Beastly. Sort of thing that might happen to anybody. A keen fisher, Mr. Ferguson?”
+“So-so.”
+“So am I, when I get the opportunity. What kind of fly do you fancy for this part of the country. I rather like a Greenaway’s Gadget myself. Ever tried it?”
+“No,” said Mr. Ferguson briefly.
+“Some people find a Pink Sisket better, so they tell me. Do you use one? Have you got your fly-book here?”
+“Yes﻿—no,” said Mr. Ferguson. “I dropped it.”
+“Pity. But do give me your opinion of the Pink Sisket.”
+“Not so bad,” said Mr. Ferguson. “I’ve sometimes caught trout with it.”
+“You surprise me,” said Wimsey, not unnaturally, since he had invented the Pink Sisket on the spur of the moment, and had hardly expected his improvisation to pass muster. “Well, I suppose this unlucky accident has put a stop to your sport for the season. Damned bad luck. Otherwise, you might have helped us to have a go at the Patriarch.”
+“What’s that? A trout?”
+“Yes﻿—a frightfully wily old fish.
+
+===Chinese===
+
+玛吉失声道，“俺把那位可怜的先生忘了个干净。”
+“哪位先生？”温西问。
+“弗利特河里捞上来的那位。”玛吉答道。“先生您稍坐。”
+她一溜烟上了楼。温西给自己斟了第三杯咖啡，点起烟斗。
+不多时他想起一件事。他把咖啡喝完——他可不是肯亏待自己口福的人——蹑着脚跟在玛吉身后上了楼。迎面一间卧室门半开——正是他上回小住的那间。他推开门。床上躺着一位红头发先生，那张长长的狐狸脸，被一条歪戴在左额上的白绷带弄得更无看头。床边小桌上一份早餐托盘。温西趋前伸出手。
+“早上好，弗格森先生。”他说。“不期之喜。”
+“早上好。”弗格森先生没好气。
+“咱们上次见面，我可没想到，”温西踱到床边坐下，“你竟打算来拜访我的朋友麦克弗森。”
+“从我的腿上挪开。”病号低吼。“髕骨断了。”
+“多糟心！疼得凶吧？听说要好几年——运气好才好得了。这算不算他们说的波茨骨折？波茨是谁我不认识，可听着唬人。怎么弄的？钓鱼？”
+“是。在那条鬼河里滑了一跤。”
+“倒霉。谁碰上都一样。弗格森先生是钓鱼的行家？”
+“马马虎虎。”
+“我也是，逮着机会就钓。这一带您喜欢什么蝇钩？我个人偏爱‘格林纳威小机关’。试过吗？”
+“没有。”弗格森先生言简意赅。
+“有人说‘粉红金雀’更好，听说而已。您用不用？蝇钩本子带在身边吗？”
+“带——没带。”弗格森先生说。“掉了。”
+“可惜。不过务必赐教：您对‘粉红金雀’怎么看？”
+“还不赖。”弗格森先生说。“我有时拿它钓着过鳟鱼。”
+“您吓我一跳。”温西说——毫不奇怪，因为‘粉红金雀’是他此刻灵机一动现编的，本以为未必编得圆。“唉，这一跤，您这个钓季怕是报销了。运气坏透。不然，您还能帮我们去斗一斗那位老祖宗。”
+“什么？鳟鱼？”
+“是——一条老奸巨猾的大鱼。”
+
+===Original===
+
+Lurks about in the Fleet. You never know where to find him. Any moment he may turn up in some pool or other. I’m going out with Mac to try for him today. He’s a jewel of a fellow. We’ve nicknamed him Great-Uncle Joseph. Hi! don’t joggle about like that﻿—you’ll hurt that knee of yours. Is there anything I can get for you?”
+He grinned amiably, and turned to answer a shout from the stairs.
+“Hullo! Wimsey! is that you?”
+“It is. How’s sport?”
+Macpherson came up the stairs four steps at a time, and met Wimsey on the landing as he emerged from the bedroom.
+“I say, d’you know who that is? It’s Robert.”
+“I know. I saw him in town. Never mind him. Have you found Great-Uncle?”
+“No, we haven’t. What’s all this mystery about? And what’s Robert doing here? What did you mean by saying he was the burglar? And why is Great-Uncle Joseph so important?”
+“One thing at a time. Let’s find the old boy first. What have you been doing?”
+“Well, when I got your extraordinary messages I thought, of course, you were off your rocker.” (Wimsey groaned with impatience.) “But then I considered what a funny thing it was that somebody should have thought Great-Uncle worth stealing, and thought there might be some sense in what you said, after all.” (“Dashed good of you,” said Wimsey.) “So I went out and poked about a bit, you know. Not that I think there’s the faintest chance of finding anything, with the river coming down like this. Well, I hadn’t got very far﻿—by the way, I took Jock with me. I’m sure he thinks I’m mad, too. Not that he says anything; these people here never commit themselves﻿—”
+“Confound Jock! Get on with it.”
+“Oh﻿—well, before we’d got very far, we saw a fellow wading about in the river with a rod and a creel. I didn’t pay much attention, because, you see, I was wondering what you﻿—Yes. Well! Jock noticed him and said to me, ‘Yon’s a queer kind of a fisherman, I’m thinkin’.’ So I had a look, and there he was, staggering about among the stones with his fly floating away down the stream in front of him; and he was peering into all the pools he came to, and poking about with a gaff. So I hailed him, and he turned round, and then he put the gaff away in a bit of a hurry and started to reel in his line. He made an awful mess of it,” added Macpherson appreciatively.
+“I can believe it,” said Wimsey.
+
+===Chinese===
+
+窝在弗利特河里。神出鬼没。说不上哪一刻就在哪个潭里冒头。我今天要同麦克去会它。它是块宝。我们给它起了诨名，叫约瑟夫舅公。嗨！别这么乱动——您那膝盖要吃亏的。有什么要我给您拿的吗？”
+他和气地咧嘴一笑，转身应楼梯上的一声喊。
+“喂！温西！是你？”
+“是我。战况如何？”
+麦克弗森一步四级蹿上楼，在楼梯口迎着从卧室出来的温西。
+“我说，知道那是谁吗？是罗伯特。”
+“知道。城里见过他。别管他。舅公找着没有？”
+“没有，没找着。你这套哑谜到底是怎么回事？罗伯特跑这儿干什么？你凭什么说贼就是他？约瑟夫舅公又为什么这样要紧？”
+“一件一件来。先把老头子找着。你们都干什么了？”
+“喨，接到你那些没头没脑的电报，我当然当你脑子出了毛病。”（温西不耐烦地哼了一声。）“可转念一想，有人居然觉得舅公值得一偷，这事儿邪门；你那话里兴许到底有点道理。”（“承情承情。”温西说。）“我就出去转了转，四处扒拉。倒不是指望河这么涨法还能找着什么。喨，没走出去多远——对了，乔克跟的我。他保准也当我疯了。倒不说出口；这一带的人从不说满话——”
+“乔克见鬼去吧！讲正题。”
+“哦——好。我们没走多远，就瞧见一条汉子在河里蹚来蹚去，拎着钓竿和鱼篓。我起先没大留意，因为，你晓得，我正琢磨你——是。嘿！乔克瞅见他了，同我说：‘那是个啥路数钓鱼的，俺瞅着。’我一看，可不是么：他在石头里深一脚浅一脚地踉跄，毛钩顺水漂在前头；逢潭就凑上去瞅，还拿搭钩捅来捅去。我就喊他；他一回头，慌里慌张把搭钩收起来，开始绕线。绕得那叫一个惨不忍睹。”麦克弗森品评道。
+“我信。”温西说。
+
+===Original===
+
+“A man who admits to catching trout with a Pink Sisket would make a mess of anything.”
+“A pink what?”
+“Never mind. I only meant that Robert was no fisher. Get on.”
+“Well, he got the line hooked round something, and he was pulling and hauling, you know, and splashing about, and then it came out all of a sudden, and he waved it all over the place and got my hat. That made me pretty wild, and I made after him, and he looked round again, and I yelled out, ‘Good God, it’s Robert!’ And he dropped his rod and took to his heels. And of course he slipped on the stones and came down an awful crack. We rushed forward and scooped him up and brought him home. He’s got a nasty bang on the head and a fractured patella. Very interesting. I should have liked to have a shot at setting it myself, but it wouldn’t do, you know, so I sent for Strachan. He’s a good man.”
+“You’ve had extraordinary luck about this business so far,” said Wimsey. “Now the only thing left is to find Great-Uncle. How far down have you got?”
+“Not very far. You see, what with getting Robert home and setting his knee and so on, we couldn’t do much yesterday.”
+“Damn Robert! Great-Uncle may be away out to sea by this time. Let’s get down to it.”
+He took up a gaff from the umbrella-stand (“Robert’s” interjected Macpherson), and led the way out. The little river was foaming down in a brown spate, rattling stones and small boulders along in its passage. Every hole, every eddy might be a lurk-place for Great-Uncle Joseph. Wimsey peered irresolutely here and there﻿—then turned suddenly to Jock.
+“Where’s the nearest spit of land where things usually get washed up?” he demanded.
+“Eh, well! there’s the Battery Pool, about a mile doon the river. Ye’ll whiles find things washed up there. Aye. Imph’m. There’s a pool and a bit sand, where the river mak’s a bend. Ye’ll mebbe find it there, I’m thinkin’. Mebbe no. I couldna say.”
+“Let’s have a look, anyway.”
+Macpherson, to whom the prospect of searching the stream in detail appeared rather a dreary one, brightened a little at this.
+“That’s a good idea. If we take the car down to just above Gatehouse, we’ve only got two fields to cross.”
+The car was still at the door; the hired driver was enjoying the hospitality of the cottage. They pried him loose from Maggie’s scones and slipped down the road to Gatehouse.
+
+===Chinese===
+
+“一个肯承认拿‘粉红金雀’钓着过鳟鱼的人，干什么都是一团糟。”
+“粉红什么？”
+“不提了。我只是说罗伯特不是钓鱼的料。接着讲。”
+“喨，他的线缠住了什么东西，又拽又拉，你晓得，哗啦哗啦溅水，忽然线一下松了，他甩得满天飞，钩住了我的帽子。这下把我惹火了，我朝他冲过去；他一回头，我大吼一声：‘天哪，是罗伯特！’他掠下竿子撒腿就跑。石头上当然一滑，摔了个结结实实的大跟头。我们抢上前，把他兜起来抬回了家。他头上磕了个包，髕骨骨折。很有意思。我本想亲手给他正一正，可这不行，晓得吧，就把斯特拉坎请来了。他手艺不坏。”
+“这桩事你的运气一直好得离谱。”温西说。“现在只剩一件：找到舅公。你们摸到下游多远了？”
+“没多远。昨天又是抬罗伯特，又是接骨什么的，没干成什么。”
+“罗伯特见鬼去！舅公这会儿没准漂进海了。动手吧。”
+他从伞架里抄起一杆搭钩（“罗伯特的。”麦克弗森插一句），领头出门。小河挟着褐色的山洪奔腾而下，一路把石头小卵石轰隆隆推着走。每一个洞、每一处回水，都可能是约瑟夫舅公的潜伏地。温西迟疑地东张西望——忽然转身问乔克：
+“冲下来的东西，通常在哪块滩上搁住？最近的。”
+“呃，这个！炮台潭，河往下约一英里。冲下来的东西，有时就搁那儿。是。可不。一潭水加一小片沙，河打弯的地方。兴许在那儿，俺寻思。兴许不在。俺说不好。”
+“不管怎样，去瞧瞧。”
+在麦克弗森看来，把河道一寸寸筛过去的前景着实无趣，闻言略见精神。
+“好主意。把车开到门豪斯镇子上头，就剩两块地要穿。”
+车还在门口；雇来的司机正受着农舍的款待。两人把他从玛吉的烤饼边上攽开，溜上路直奔门豪斯。
+
+===Original===
+
+“Those gulls seem rather active about something,” said Wimsey, as they crossed the second field. The white wings swooped backwards and forwards in narrowing circles over the yellow shoal. Raucous cries rose on the wind. Wimsey pointed silently with his hand. A long, unseemly object, like a drab purse, lay on the shore. The gulls, indignant, rose higher, squawking at the intruders. Wimsey ran forward, stooped, rose again with the long bag dangling from his fingers.
+“Great-Uncle Joseph, I presume,” he said, and raised his hat with old-fashioned courtesy.
+“The gulls have had a wee peck at it here and there,” said Jock. “It’ll be tough for them. Aye. They havena done so vera much with it.”
+“Aren’t you going to open it?” said Macpherson impatiently.
+“Not here,” said Wimsey. “We might lose something.” He dropped it into Jock’s creel. “We’ll take it home first and show it to Robert.”
+Robert greeted them with ill-disguised irritation.
+“We’ve been fishing,” said Wimsey cheerfully. “Look at our bonny wee fush.” He weighed the catch in his hand. “What’s inside this wee fush, Mr. Ferguson?”
+“I haven’t the faintest idea,” said Robert.
+“Then why did you go fishing for it?” asked Wimsey pleasantly. “Have you got a surgical knife there, Mac?”
+“Yes﻿—here. Hurry up.”
+“I’ll leave it to you. Be careful. I should begin with the stomach.”
+Macpherson laid Great-Uncle Joseph on the table, and slit him open with a practised hand.
+“Gude be gracious to us!” cried Maggie, peering over his shoulder. “What’ll that be?”
+Wimsey inserted a delicate finger and thumb into the cavities of Uncle Joseph. “One﻿—two﻿—three﻿—” The stones glittered like fire as he laid them on the table. “Seven﻿—eight﻿—nine. That seems to be all. Try a little further down, Mac.”
+Speechless with astonishment, Mr. Macpherson dissected his legacy.
+“Ten﻿—eleven,” said Wimsey. “I’m afraid the seagulls have got number twelve. I’m sorry, Mac.”
+“But how did they get there?” demanded Robert foolishly.
+“Simple as shelling peas. Great-Uncle Joseph makes his will, swallows his diamonds﻿—”
+“He must ha’ been a grand man for a pill,” said Maggie, with respect.
+“﻿—and jumps out of the window. It was as clear as crystal to anybody who read the will. He told you, Mac, that the stomach was given you to study.”
+Robert Ferguson gave a deep groan.
+“I knew there was something in it,” he said. “That’s why I went to look up the will.
+
+===Chinese===
+
+“那些海鸥像在为什么忙活。”穿过第二块地时温西说。白色的翅膀在黄色的沙洲上空兜着越收越紧的圈。粗厉的啼声随风而起。温西默默用手一指。岸上卧着一件长长、不体面的东西，像一只土黄色的皮囊。海鸥愤愤地飞高，朝闯入者尖叫。温西抢上前，俯身，起身时那长袋已提在指尖晃荡。
+“想必就是约瑟夫舅公了。”他说，摘帽行了个旧式的礼。
+“海鸥这儿那儿啄了几小口，”乔克说。“够它们嚼的。是。倒也没糟蹋多少。”
+“不在这儿剖吗？”麦克弗森不耐烦。
+“不在。”温西说。“怕丢东西。”他把它放进乔克的鱼篓。“先带家去，给罗伯特开开眼。”
+罗伯特迎着他们，火气掩都掩不住。
+“我们钓鱼去了。”温西欢欢喜喜。“瞧瞧俺们这条俊小鱼。”他把猎物在手里掂了掂。“这条小鱼肚子里是什么，弗格森先生？”
+“我毫无头绪。”罗伯特说。
+“那你下河钓它做什么？”温西和气地问。“麦克，手术刀带了吗？”
+“带了——喨。快点。”
+“你来吧。当心。我主张先开胃。”
+麦克弗森把约瑟夫舅公摊上桌面，一只熟手剖开了他。
+“老天爷开恩！”玛吉从他肩后探头。“这是个啥呀？”
+温西用两根纤指探进约瑟夫舅公的腔子里。“一——二——三——”钻石放上桌面，粒粒如火。“七——八——九。像是没了。麦克，再往底下掳掳。”
+麦克弗森先生目瞪口呆，解剖起自己的遗产。
+“十——十一。”温西数。“第十二颗怕是进海鸥肚了。对不住，麦克。”
+“可它们怎么进的肚子？”罗伯特傻头傻脑地问。
+“跟剥豆一样简单。约瑟夫舅公立好遗嘱，吞下他的钻石——”
+“他吃起药丸来准是把好手。”玛吉肃然起敬。
+“——然后跳窗。遗嘱读得仔细的人，一目了然。麦克，他不是白纸黑字告诉过你，那胃是给你研习的。”
+罗伯特·弗格森深深一声呻吟。
+“我早知道这里头有名堂。”他说。“所以我才去查遗嘱。”
+
+===Original===
+
+And when I saw *you* there, I knew I was right. (Curse this leg of mine!) But I never imagined for a moment﻿—”
+His eyes appraised the diamonds greedily.
+“And what will the value of these same stones be?” enquired Jock.
+“About seven thousand pounds apiece, taken separately. More than that, taken together.”
+“The old man was mad,” said Robert angrily. “I shall dispute the will.”
+“I think not,” said Wimsey. “There’s such an offence as entering and stealing, you know.”
+“My God!” said Macpherson, handling the diamonds like a man in a dream. “My God!”
+“Seven thousan’ pund,” said Jock. “Did I unnerstan’ ye richtly to say that one o’ they gulls is gaun aboot noo wi’ seven thousan’ pund’s worth o’ diamonds in his wame? Ech! It’s just awfu’ to think of. Guid day to you, sirs. I’ll be gaun round to Jimmy McTaggart to ask will he lend me the loan o’ a gun.”
+
+===Chinese===
+
+“又看见你在那儿，我就知道我猜对了。（这条腿真该死！）可我做梦也没想到——”
+他的眼睛贪婪地估量着那堆钻石。
+“这些石头能值多少？”乔克问。
+“单颗约七千镑。合起来，不止。”
+“老头子疯了。”罗伯特怒道。“我要争这份遗嘱。”
+“我看不妥。”温西说。“私闯盗窃，可是有这个罪名的，晓得吧。”
+“老天爷！”麦克弗森捧着钻石，如在梦中。“老天爷！”
+“七千镑。”乔克说。“俺没听岔吧，您是说这会儿有只海鸥，肚里揣着七千镑的钻石满世界飞？哎！想想都吓人。二位先生再见。俺这就去吉米·麦克塔格特家，问问肯不肯借俺一杆枪。”
 
 ## The Unsolved Puzzle of the Man with No Face / 无面人的未解之谜
 ===Original===
@@ -7531,506 +7047,990 @@ Wimsey remained after he had gone, still looking at the portrait.
 他走后，温西仍留在原地，望着那幅肖像。
 “‘何谓真理？’戏言的彼拉多说。难怪，既然真理这样彻头彻尾地不可信。……我本可以证明……只要我愿意……可那人生着一张恶棍的脸，而世上好的画家，没有几个。”
 
-## The Vindictive Story of the Footsteps That Ran / 奔跑的脚步声之复仇记
+## The Adventurous Exploit of the Cave of Ali Baba / 阿里巴巴洞穴的冒险功业
 ===Original===
 
-Mr. Bunter withdrew his head from beneath the focusing cloth.
-“I fancy that will be quite adequate, sir,” he said deferentially, “unless there are any further patients, if I may call them so, which you would wish put on record.”
-“Not today,” replied the doctor. He took the last stricken rat gently from the table, and replaced it in its cage with an air of satisfaction. “Perhaps on Wednesday, if Lord Peter can kindly spare your services once again﻿—”
-“What’s that?” murmured his lordship, withdrawing his long nose from the investigation of a number of unattractive-looking glass jars. “Nice old dog,” he added vaguely. “Wags his tail when you mention his name, what? Are these monkey-glands, Hartman, or a southwest elevation of Cleopatra’s duodenum?”
-“You don’t know anything, do you?” said the young physician, laughing. “No use playing your bally-fool-with-an-eyeglass tricks on me, Wimsey. I’m up to them. I was saying to Bunter that I’d be no end grateful if you’d let him turn up again three days hence to register the progress of the specimens﻿—always supposing they do progress, that is.”
-“Why ask, dear old thing?” said his lordship. “Always a pleasure to assist a fellow-sleuth, don’t you know. Trackin’ down murderers﻿—all in the same way of business and all that. All finished? Good egg! By the way, if you don’t have that cage mended you’ll lose one of your patients﻿—Number 5. The last wire but one is workin’ loose﻿—assisted by the intelligent occupant. Jolly little beasts, ain’t they? No need of dentists﻿—wish I was a rat﻿—wire much better for the nerves than that fizzlin’ drill.”
-Dr. Hartman uttered a little exclamation.
-“How in the world did you notice that, Wimsey? I didn’t think you’d even looked at the cage.”
-“Built noticin’﻿—improved by practice,” said Lord Peter quietly. “Anythin’ wrong leaves a kind of impression on the eye; brain trots along afterwards with the warnin’. I saw that when we came in. Only just grasped it. Can’t say my mind was glued on the matter. Shows the victim’s improvin’, anyhow. All serene, Bunter?”
-“Everything perfectly satisfactory, I trust, my lord,” replied the manservant. He had packed up his camera and plates, and was quietly restoring order in the little laboratory, whose fittings﻿—compact as those of an ocean liner﻿—had been disarranged for the experiment.
+In the front room of a grim and narrow house in Lambeth a man sat eating kippers and glancing through the *Morning Post*. He was smallish and spare, with brown hair rather too regularly waved and a strong, brown beard, cut to a point. His double-breasted suit of navy-blue and his socks, tie, and handkerchief, all scrupulously matched, were a trifle more point-device than the best taste approves, and his boots were slightly too bright a brown. He did not look a gentleman, not even a gentleman’s gentleman, yet there was something about his appearance which suggested that he was accustomed to the manner of life in good families. The breakfast-table, which he had set with his own hands, was arrayed with the attention to detail which is exacted of good-class servants. His action, as he walked over to a little side-table and carved himself a plate of ham, was the action of a superior butler; yet he was not old enough to be a retired butler; a footman, perhaps, who had come into a legacy.
+He finished the ham with good appetite, and, as he sipped his coffee, read through attentively a paragraph which he had already noticed and put aside for consideration.
+
+> The will of Lord Peter Wimsey, who was killed last December while shooting big game in Tanganyika, was proved yesterday at £500,000. A sum of £10,000 was left to various charities, including [here followed a list of bequests]. To his valet, Mervyn Bunter, was left an annuity of £500 and the lease of the testator’s flat in Piccadilly. [Then followed a number of personal bequests.] The remainder of the estate, including the valuable collection of books and pictures at 110A Piccadilly, was left to the testator’s mother, the Dowager Duchess of Denver.
+> Lord Peter Wimsey was thirty-seven at the time of his death. He was the younger brother of the present Duke of Denver, who is the wealthiest peer in the United Kingdom. Lord Peter was distinguished as a criminologist and took an active part in the solution of several famous mysteries. He was a well-known book collector and man-about-town.
 
 ===Chinese===
 
-邦特先生（Bunter）从聚焦布底下探出头。
-“我想这就足够了，先生。”他恭恭敬敬地说，“除非还有别的——容我如此称呼——病号，需要您留下记录。”
-“今天没有了。”医生答道。他把最后一只中了招的老鼠轻轻从桌上捧起，心满意足地放回笼里。“也许星期三，若彼得勋爵肯再借您一用——”
-“什么？”这位勋爵咕哝着，把长鼻子从一排其貌不扬的玻璃罐中间拔出来。“好一条老狗，”他心不在焉地加一句，“一提名字就摇尾巴，呃？这些是猴子的腺体吗，哈特曼，还是克娄巴特拉十二指肠的西南立面图？”
-“你什么都不懂，是吧？”年轻医生笑道。“跟我耍你那套戴单片眼镜的傻把戏没用，温西，我门儿清。我正同邦特说，三天后您肯再让他来一趟，把标本的进展记录下来，我感激不尽——当然，前提是它们真有进展。”
-“这还用问，老伙计？”这位勋爵说。“助同道一臂之力，总是乐事，晓得吧。追凶缉凶——本是同行，如此等等。都完了？好极！顺便说一句，那笼子不修，你就要跑一个病号了——五号。倒数第二根铁丝松了——笼里那位聪明的住客还出了力。讨人喜欢的小畜生，是不是？用不着牙医——恨不得自己也当老鼠——铁丝对神经，可比那吱吱叫的牙钻强多了。”
-哈特曼医生轻轻惊呼一声。
-“你怎么看出来的，温西？我以为你根本没看那笼子。”
-“天生会看——练出来的。”彼得勋爵静静地说。不对头的东西会在眼睛上留个印子；脑子随后才追上警告。进来时我就看见了。方才才抓住。心思并没拴在上头。可见伤员的伤在好转。都妥了，邦特？”
-“回大人，一切尽如人意。”男仆答道。他已收好相机和底片，正静静归置那间小实验室——它的设备同远洋邮轮一般紧凑——方才做实验翻乱了。
+兰贝斯一幢阴沉逼仄的房子的前屋里，一个男人坐着吃腌鯡鱼，随手翻着《晨邮报》（*Morning Post*）。他个子偏小，精瘦，一头棕发烫得过于规整的波浪，一部浓密的棕色胡，修成尖形。他那身藏青双排扣西装，连同袜子、领带、手帕，搭配得一板一眼，讲究得略微过了头，不是最有品味的人肯赞成的那个分寸；靴子的棕色也稍嫌太亮。他看上去不像绅士，连绅士的贴身仆人都不像，可他周身又有种东西，暗示他过惯了上等人家的生活。他自己亲手摆好的早餐桌，细节之讲究，堪比上等仆役的水准。他走到一张小边桌旁给自己切了一盘火腿，那做派是一流管家的做派；只是他年纪又不够做退了休的管家；或许是个月入不菲的男仆，继承了点什么遗产吧。
+他把火腿吃得津津有味，一面啜着咖啡，把先前就留意到、搁在一旁待细看的一段文字，从头到尾仔细读了一遍。
+
+> 彼得·温西勋爵（Lord Peter Wimsey）去年十二月在坦噶尼喀猎杀大动物时身亡，其遗嘱昨日验证，遗产五十万英镑。一万英镑遗予多家慈善机构，包括[以下为遗赠清单]。其贴身男仆默文·邦特（Mervyn Bunter）获年金五百英镑及遗嘱人位于皮卡迪利的寓所租约。[后接多项个人遗赠。]其余遗产，包括皮卡迪利大街110A号（110A Piccadilly）价值连城的藏书与藏画，留给遗嘱人之母、丹佛公爵遗孀。
+> 彼得·温西勋爵卒时三十七岁。他是现任丹佛公爵（Duke of Denver）之弟；公爵是不列颠首富之贵胄。彼得勋爵以犯罪学家著称，曾积极参与侦破数桩著名疑案。他是知名的藏书家和社交名流。
 
 ===Original===
 
-“Well,” said the doctor, “I am enormously obliged to you, Lord Peter, and to Bunter too. I am hoping for a great result from these experiments, and you cannot imagine how valuable an assistance it will be to me to have a really good series of photographs. I can’t afford this sort of thing﻿—yet,” he added, his rather haggard young face wistful as he looked at the great camera, “and I can’t do the work at the hospital. There’s no time; I’ve got to be here. A struggling G.P. can’t afford to let his practice go, even in Bloomsbury. There are times when even a half-crown visit makes all the difference between making both ends meet and having an ugly hiatus.”
-“As Mr. Micawber said,” replied Wimsey, “ ‘Income twenty pounds, expenditure nineteen, nineteen, six﻿—result: happiness; expenditure twenty pounds, ought, six﻿—result: misery.’ Don’t prostrate yourself in gratitude, old bean; nothin’ Bunter loves like messin’ round with pyro and hyposulphite. Keeps his hand in. All kinds of practice welcome. Fingerprints and process plates spell seventh what-you-may-call-it of bliss, but focal-plane work on scurvy-ridden rodents (good phrase!) acceptable if no crime forthcoming. Crimes have been rather short lately. Been eatin’ our heads off, haven’t we, Bunter? Don’t know what’s come over London. I’ve taken to prying into my neighbour’s affairs to keep from goin’ stale. Frightened the postman into a fit the other day by askin’ him how his young lady at Croydon was. He’s a married man, livin’ in Great Ormond Street.”
-“How did you know?”
-“Well, I didn’t really. But he lives just opposite to a friend of mine﻿—Inspector Parker; and his wife﻿—not Parker’s; he’s unmarried; the postman’s, I mean﻿—asked Parker the other day whether the flyin’ shows at Croydon went on all night. Parker, bein’ flummoxed, said ‘No,’ without thinkin’. Bit of a giveaway, what? Thought I’d give the poor devil a word in season, don’t you know. Uncommonly thoughtless of Parker.”
-The doctor laughed. “You’ll stay to lunch, won’t you?” he said. “Only cold meat and salad, I’m afraid. My woman won’t come Sundays. Have to answer my own door. Deuced unprofessional, I’m afraid, but it can’t be helped.”
-“Pleasure,” said Wimsey, as they emerged from the laboratory and entered the dark little flat by the back door. “Did you build this place on?”
-“No,” said Hartman; “the last tenant did that. He was an artist.
+The man gave a sigh of relief.
+“No doubt about that,” he said aloud. “People don’t give their money away if they’re going to come back again. The blighter’s dead and buried right enough. I’m free.”
+He finished his coffee, cleared the table, and washed up the crockery, took his bowler hat from the hall-stand, and went out.
+A bus took him to Bermondsey. He alighted, and plunged into a network of gloomy streets, arriving after a quarter of an hour’s walk at a seedy-looking public-house in a low quarter. He entered and called for a double whisky.
+The house had only just opened, but a number of customers, who had apparently been waiting on the doorstep for this desirable event, were already clustered about the bar. The man who might have been a footman reached for his glass, and in doing so jostled the elbow of a flash person in a check suit and regrettable tie.
+“Here!” expostulated the flash person, “What d’yer mean by it? We don’t want your sort here. Get out!”
+He emphasised his remarks with a few highly coloured words, and a violent push in the chest.
+“Bar’s free to everybody, isn’t it?” said the other, returning the shove with interest.
+“Now then!” said the barmaid, “none o’ that. The gentleman didn’t do it intentional, Mr. Jukes.”
+“Didn’t he?” said Mr. Jukes. “Well, I *did*.”
+“And you ought to be ashamed of yourself,” retorted the young lady, with a toss of the head. “I’ll have no quarrelling in my bar﻿—not this time in the morning.”
+“It was quite an accident,” said the man from Lambeth. “I’m not one to make a disturbance, having always been used to the best houses. But if any gentleman *wants* to make trouble﻿—”
+“All right, all right,” said Mr. Jukes, more pacifically. “I’m not keen to give you a new face. Not but what any alteration wouldn’t be for the better. Mind your manners another time, that’s all. What’ll you have?”
+“No, no,” protested the other, “this one must be on me. Sorry I pushed you. I didn’t mean it. But I didn’t like to be taken up so short.”
+“Say no more about it,” said Mr. Jukes generously. “I’m standing this. Another double whisky, miss, and one of the usual. Come over here where there isn’t so much of a crowd, or you’ll be getting yourself into trouble again.”
+He led the way to a small table in the corner of the room.
+“That’s all right,” said Mr. Jukes. “Very nicely done.
 
 ===Chinese===
 
-“那么，”医生说，“多谢二位，彼得勋爵，还有邦特。我对这些实验寄予厚望；有一套真正像样的照片，对我的帮助之大您想象不出。这种排场我置办不起——眼下置办不起。”他补一句，清苦的年轻脸上带着渴慕，望着那台大相机，“而这活儿又不能在医院做。没有工夫；我得守在这儿。一个挣扎开业的通科医生，哪怕在布卢姆斯伯里，也不敢掠下病人。有些时候，一趟半个克朗的出诊，就是收支相抵同亏一截窟窿的全部分野。”
-“正如米考伯先生所言，”温西答，“‘年收入二十镑，支出十九镑十九先令六便士——结果：幸福；支出二十镑零六便士——结果：痛苦。’不必感激涕零，老伙计；没什么比摆弄焦性没食子酸和海波更叫邦特快活。练手嘛。各式练习一概欢迎。指纹加制版底片，等于第七重极乐；不过拿焦平面快门对付害坏血病的老鼠（好词！），在没案子的时候也可接受。近来罪案奇缺。咱们坐吃山空，是不是，邦特？不知伦敦怎么了。我只好窥探邻居的私事，免得脑筋生锈。前两天把邮差吓了个半死——我问他克罗伊登那位相好可好。他是位有妇之夫，住大奥蒙德街。”
-“你怎么知道的？”
-“其实不知道。可他住的楼正对一位朋友家——帕克探长（Inspector Parker）；他太太——不是帕克的太太；帕克没结婚；我说的是邮差的太太——前两天问帕克，克罗伊登的飞行表演是不是通宵达旦。帕克一时发懛，脱口说了个‘不是’。露馅露得不轻，呃？我想着给那可怜鬼递句点醒的话，晓得吧。帕克粗心得不像话。”
-医生笑了。“留下吃午饭吧？恐怕只有冷肉和沙拉。礼拜天我的女佣不来。只好自己应门。太不专业了，我知道，可没法子。”
-“荣幸。”温西说着，随他出了实验室，从后门进这套昏暗的小公寓。“这间是您自己接的？”
-“不是，”哈特曼说；“前一位房客接的。他是个画家。
+那男人如释重负地舒了口气。
+“这错不了，”他出声说。“人若打算回来，就不会把钱送人。那家伙死透了、埋实了。我自由了。”
+他喝完咖啡，收拾桌子，洗净杯盘，从衣帽架上取下圆顶礼帽，出了门。
+一辆公共汽车把他载到伯蒙德赛。他下了车，一头扎进阴沉沉的街巷迷宫，步行一刻钟后，来到下等街区一家看着寒碜的酒馆。他进去，要了双份威士忌。
+酒馆刚开门，可一批显然一直在门槛上恭候这桩美事的客人，已经围聚在吧台边。这个或许是男仆的男人伸手去端杯子，胳膊肘撞上了一个花哨人物——格子西装，一条不敢恭维的领带。
+“喂！”花哨人物抗议，“你什么意思？我们这儿不待见你这种人。滚出去！”
+他用几句不堪入耳的话给演说加了色，又朝对方胸口猛推一把。
+“酒吧对谁都开放，不是么？”另一位回敬了一记更重的推捾。
+“行了行了！”酒吧女招待说，“别来这套。这位先生不是故意的，朱克斯先生。”
+“不是么？”朱克斯先生说。“哼，我是故意的。”
+“你可真该害臊，”年轻姑娘甩一下头，回敬道。“我这吧台里不许吵架——大清早的更不许。”
+“纯属意外，”从兰贝斯来的男人说。“我不是惹事的人，我素来在上等人家做事。可哪位先生存心找碴——”
+“好啦，好啦，”朱克斯先生口气缓和下来。“我没兴致给你换张脸。不过话说回来，换换总归是改善。下回放规矩点，就这样。你喝什么？”
+“不，不，”另一位坚持，“这杯一定我请。抱歉推了你。不是有意的。只是不乐意让人抢白得那么狠。”
+“别再提了，”朱克斯先生大方地说。“这杯我请。小姐，再来一杯双份威士忌，还有老规矩那种。到这边来，人少些，免得你又惹麻烦。”
+他领路走到屋子角落一张小桌旁。
+“这就对了，”朱克斯先生说。“干得漂亮。
 
 ===Original===
 
-That’s why I took the place. It comes in very useful, ramshackle as it is, though the glass roof is a bit sweltering on a hot day like this. Still, I had to have something on the ground floor, cheap, and it’ll do till times get better.”
-“Till your vitamin experiments make you famous, eh?” said Peter cheerfully. “You’re goin’ to be the comin’ man, you know. Feel it in my bones. Uncommonly neat little kitchen you’ve got, anyhow.”
-“It does,” said the doctor. “The lab makes it a bit gloomy, but the woman’s only here in the daytime.”
-He led the way into a narrow little dining-room, where the table was laid for a cold lunch. The one window at the end farthest from the kitchen looked out into Great James Street. The room was little more than a passage, and full of doors﻿—the kitchen door, a door in the adjacent wall leading into the entrance-hall, and a third on the opposite side, through which his visitor caught a glimpse of a moderate-sized consulting-room.
-Lord Peter Wimsey and his host sat down to table, and the doctor expressed a hope that Mr. Bunter would sit down with them. That correct person, however, deprecated any such suggestion.
-“If I might venture to indicate my own preference, sir,” he said, “it would be to wait upon you and his lordship in the usual manner.”
-“It’s no use,” said Wimsey. “Bunter likes me to know my place. Terrorisin’ sort of man, Bunter. Can’t call my soul my own. Carry on, Bunter; we wouldn’t presume for the world.”
-Mr. Bunter handed the salad, and poured out the water with a grave decency appropriate to a crusted old tawny port.
-It was a Sunday afternoon in that halcyon summer of 1921. The sordid little street was almost empty. The ice-cream man alone seemed thriving and active. He leaned luxuriously on the green post at the corner, in the intervals of driving a busy trade. Bloomsbury’s swarm of able-bodied and able-voiced infants was still; presumably within-doors, eating steamy Sunday dinners inappropriate to the tropical weather. The only disturbing sounds came from the flat above, where heavy footsteps passed rapidly to and fro.
-“Who’s the merry-and-bright bloke above?” enquired Lord Peter presently. “Not an early riser, I take it. Not that anybody is on a Sunday mornin’. Why an inscrutable Providence ever inflicted such a ghastly day on people livin’ in town I can’t imagine.
+I don’t think there’s any danger here, but you can’t be too careful. Now, what about it, Rogers? Have you made up your mind to come in with us?”
+“Yes,” said Rogers, with a glance over his shoulder, “yes, I have. That is, mind you, if everything seems all right. I’m not looking for trouble, and I don’t want to get let in for any dangerous games. I don’t mind giving you information, but it’s understood as I take no active part in whatever goes on. Is that straight?”
+“You wouldn’t be allowed to take an active part if you wanted to,” said Mr. Jukes. “Why, you poor fish, Number One wouldn’t have anybody but experts on his jobs. All you have to do is to let us know where the stuff is and how to get it. The Society does the rest. It’s some organisation, I can tell you. You won’t even know who’s doing it, or how it’s done. You won’t know anybody, and nobody will know you﻿—except Number One, of course. He knows everybody.”
+“And you,” said Rogers.
+“And me, of course. But I shall be transferred to another district. We shan’t meet again after today, except at the general meetings, and then we shall all be masked.”
+“Go on!” said Rogers incredulously.
+“Fact. You’ll be taken to Number One﻿—he’ll see you but you won’t see him. Then, if he thinks you’re any good, you’ll be put on the roll, and after that you’ll be told where to make your reports to. There is a divisional meeting called once a fortnight, and every three months there’s a general meeting and share-out. Each member is called up by number and has his whack handed over to him. That’s all.”
+“Well, but suppose two members are put on the same job together?”
+“If it’s a daylight job, they’ll be so disguised their mothers wouldn’t know ’em. But it’s mostly night work.”
+“I see. But, look here﻿—what’s to prevent somebody following me home and giving me away to the police?”
+“Nothing, of course. Only I wouldn’t advise him to try it, that’s all. The last man who had that bright idea was fished out of the river down Rotherhithe way, before he had time to get his precious report in. Number One knows everybody, you see.”
+“Oh!﻿—and who is this Number One?”
+“There’s lots of people would give a good bit to know that.”
+“Does nobody know?”
+“Nobody. He’s a fair marvel, is Number One. He’s a gentleman, I can tell you that, and a pretty high-up one, from his ways. *And* he’s got eyes all round his head.
 
 ===Chinese===
 
-所以我才租下这里。虽破，倒顶合用；就是这样的热天，玻璃顶棚有点蒸人。总之，我得在底层找点什么，便宜，凑合到时来运转。”
-“等您的维生素实验叫您名满天下，呃？”彼得欢快地说。“您要成风云人物了，晓得吧。骨头里都觉出来了。您这小厨房，不管怎么说，收拾得真利落。”
-“正是。”医生说。“实验室把它挤得暗了点，好在女佣只白天来。”
-他领路进一间窄小的餐室，桌上摆好了冷餐。离厨房最远那头唯一的窗子望得见大詹姆斯街。那屋子窄得同过道差不多，四壁净是门——厨房门，邻墙上通门厅的门，还有对面第三扇，客人从那儿看见一间中等大小的诊室。
-彼得·温西勋爵同主人落座；医生表示，希望邦特先生也一同入席。那位一丝不苟的人却敬谢不敏。
-“若容小的斗胆自陈所愿，先生，”他说，“小的情愿照旧伺候您同大人用饭。”
-“没用的。”温西说。“邦特就爱叫我认清本分。专制得很，邦特。灵魂都不归自己做主。去忙吧，邦特；我们万万不敢俉越。”
-邦特先生布沙拉、斟水，神情庄重得体，仿佛侍奉的是一坛陈年茶色波特。
-这是一九二一年那个太平盛夏的一个礼拜天下午。腌臜的小街几乎空了。只有卖冰淇淋的生意兴隆、精神抖擞，在做买卖的间隙里，舒舒服服倚着街角的绿柱子。布卢姆斯伯里那群嗓门洪亮的小娃娃没了声息，想必都关在屋里，就着热带的天气，吃热腾腾的礼拜天正餐。唯一的声响来自楼上：沉重的脚步急促地来来去去。
-“楼上那位乐呵人是谁？”彼得勋爵过了一会儿问。“起得晚，我猜。礼拜天早上谁也起不来。冥冥上苍为什么偏把这等鬼天气砸给住在城里的人，我实在想不通。”
+我看这里没什么危险，不过小心无大错。怎么样，罗杰斯？拿定主意入伙了么？”
+“是，”罗杰斯回头扫了一眼，“是，拿定了。不过话说清楚，前提是一切看着都没问题。我不想惹事，也不想被拉进什么危险的勾当。给你们通风报信我不在乎，可有个先决条件：无论你们干什么，我一概不参与。这算说定了？”
+“就算你想参与，也不容你参与，”朱克斯先生说。“嗐，你这可怜虫，一号的手底下，只用行家。你只消告诉我们货在哪儿、怎么到手。其余的会社全代劳。我跟你说，这组织可了不得。你连谁干的、怎么干的都不会知道。你不认识任何人，也没人认识你——当然，一号除外。他谁都认识。”
+“还有你，”罗杰斯说。
+“当然还有我。不过我会调去别的区。今天以后咱们不会再见面，除非开全体大会，那时候大家都戴面具。”
+“瞎说！”罗杰斯不信。
+“真的。会带你去见一号——他看得见你，你看不见他。他觉得你有用，就把你列进名册，之后会告诉你把情报报到哪里。分区会每两周开一次，每三个月开一次全体大会分赃。点名点号，各人的份子当面交割。就这么些。”
+“那要是两个会员被派了同一桩活呢？”
+“白天的活，会化装化得亲妈都认不出。不过多半是夜活。”
+“明白。可是你瞧——要是有人跟踪我到家，去向警察告密呢？”
+“当然拦不住。不过我劝那人别试，就这样。上一个起这妙主意的人，还没来得及把宝贵的报告递上去，就在罗瑟希德下游被人从河里捞起来了。你瞧，一号谁都认识。”
+“哦！——这位一号是谁？”
+“多少人肯出大价钱打听这个呢。”
+“没人知道？”
+“没人。一号是个真正的奇人。告诉你吧，他是位绅士，从做派看，还是位了不得的高等绅士。而且他脑袋前后全长着眼。
 
 ===Original===
 
-I ought to be in the country, but I’ve got to meet a friend at Victoria this afternoon. Such a day to choose.﻿ ﻿… Who’s the lady? Wife or accomplished friend? Gather she takes a properly submissive view of woman’s duties in the home, either way. That’s the bedroom overhead, I take it.”
-Hartman looked at Lord Peter in some surprise.
-“ ’Scuse my beastly inquisitiveness, old thing,” said Wimsey. “Bad habit. Not my business.”
-“How did you﻿—?”
-“Guesswork,” said Lord Peter, with disarming frankness. “I heard the squawk of an iron bedstead on the ceiling and a heavy fellow get out with a bump, but it may quite well be a couch or something. Anyway, he’s been potterin’ about in his stocking feet over these few feet of floor for the last half-hour, while the woman has been clatterin’ to and fro, in and out of the kitchen and away into the sittin’-room, with her high heels on, ever since we’ve been here. Hence deduction as to domestic habits of the first-floor tenants.”
-“I thought,” said the doctor, with an aggrieved expression, “you’d been listening to my valuable exposition of the beneficial effects of Vitamin B, and Lind’s treatment of scurvy with fresh lemons in 1755.”
-“I was listenin’,” agreed Lord Peter hastily, “but I heard the footsteps as well. Fellow’s toddled into the kitchen﻿—only wanted matches, though; he’s gone off into the sittin’-room and left her to carry on the good work. What was I sayin’? Oh, yes! You see, as I was sayin’ before, one hears a thing or sees it without knowin’ or thinkin’ about it. Then afterwards one starts meditatin’, and it all comes back, and one sorts out one’s impressions. Like those plates of Bunter’s. Picture’s all there, l﻿—la﻿—what’s the word I want, Bunter?”
-“Latent, my lord.”
-“That’s it. My right-hand man, Bunter; couldn’t do a thing without him. The picture’s latent till you put the developer on. Same with the brain. No mystery. Little grey books all my respected grandmother! Little grey matter’s all you want to remember things with. As a matter of curiosity, was I right about those people above?”
-“Perfectly. The man’s a gas-company’s inspector. A bit surly, but devoted (after his own fashion) to his wife. I mean, he doesn’t mind hulking in bed on a Sunday morning and letting her do the chores, but he spends all the money he can spare on giving her pretty hats and fur coats and whatnot.
+*And* he’s got an arm as long as from here to Australia. *But* nobody knows anything about him, unless it’s Number Two, and I’m not even sure about her.”
+“There are women in it, then?”
+“You can bet your boots there are. You can’t do a job without ’em nowadays. But that needn’t worry you. The women are safe enough. They don’t want to come to a sticky end, no more than you and me.”
+“But, look here, Jukes﻿—how about the money? It’s a big risk to take. Is it worth it?”
+“Worth it?” Jukes leant across the little marble-topped table and whispered.
+“Coo!” gasped Rogers. “And how much of that would I get, now?”
+“You’d share and share alike with the rest, whether you’d been in that particular job or not. There’s fifty members, and you’d get one-fiftieth, same as Number One and same as me.”
+“Really? No kidding?”
+“See that wet, see that dry!” Jukes laughed. “Say, can you beat it? There’s never been anything like it. It’s the biggest thing ever been known. He’s a great man, is Number One.”
+“And do you pull off many jobs?”
+“Many? Listen. You remember the Carruthers necklace, and the Gorleston Bank robbery? And the Faversham burglary? And the big Rubens that disappeared from the National Gallery? And the Frensham pearls? All done by the Society. And never one of them cleared up.”
+Rogers licked his lips.
+“But now, look here,” he said cautiously. “Supposing I was a spy, as you might say, and supposing I was to go straight off and tell the police about what you’ve been saying?”
+“Ah,” said Jukes, “suppose you did, eh? Well, supposing something nasty didn’t happen to you on the way there﻿—which I wouldn’t answer for, mind﻿—”
+“Do you mean to say you’ve got me watched?”
+“You can bet your sweet life we have. Yes. Well, *supposing* nothing happened on the way there, and you was to bring the slops to this pub, looking for yours truly﻿—”
+“Yes?”
+“You wouldn’t find me, that’s all. I should have gone to Number Five.”
+“Who’s Number Five?”
+“Ah! I don’t know. But he’s the man that makes you a new face while you wait. Plastic surgery, they call it. And new fingerprints. New everything. We go in for up-to-date methods in our show.”
+Rogers whistled.
+“Well, how about it?” asked Jukes, eyeing his acquaintance over the rim of his tumbler.
+“Look here﻿—you’ve told me a lot of things. Shall I be safe if I say ‘no’?”
+“Oh, yes﻿—if you behave yourself and don’t make trouble for us.”
+“H’m, I see.
 
 ===Chinese===
 
-我本该在乡下，可今天下午得去维多利亚站接朋友。偏挑这么一天。……那位太太是谁？太太呢，还是多才多艺的女友？总之，听得出来，她对女人持家本分的态度恭顺得很。我头顶上这间该是卧室吧。”
-哈特曼诧异地看看彼得勋爵。
-“恕我多嘴，老伙计，”温西说。“坏毛病。不干我事。”
-“你怎么——？”
-“瞎猜的。”彼得勋爵坦诚得叫人无法见怪。“我听见天花板上一声铁床的吱哟，一个沉重家伙咚地下了地；不过也尽可以是张睡榻。总之，这半个钟头他一直趿着袜子在那几步地板上磨蹭，那位太太呢，打咱们一来，就踩着高跟鞋，厨房进出、客厅来回地嗒嗒奔忙。由是对一楼住户的家常做派演绎如上。”
-“我还当你一直在听我那篇宝贵的论述呢，”医生一脸委屈，“维生素B的种种益处，还有一七五五年林德用鲜柠檬治坏血病。”
-“在听，在听，”彼得勋爵连忙认账，“可脚步声也听见了。这伙计蹕进厨房了——只找火柴；他又回了客厅，活儿全留给她接着干。我说到哪儿了？哦，对！你瞧，方才说了，人是先听见或看见一件事，自己并不知觉，也不留意。事后一琢磨，它全回来了，印象也理清了。就像邦特的底片。图全在，潜在的，潜——那个词怎么说，邦特？”
-“潜影，大人。”
-“正是。我的左右手，邦特；离了他寸步难行。显影液一上，图就出来了。脑子一样。毫无神秘。什么小灰皮书，见我敬爱的祖母去！记事用的，无非一点灰质。顺便好奇问问：楼上那两位，我猜对了没有？”
-“全对。男的是煤气公司的查表员。脾气有点倞，对太太倒是（按他的方式）一片心。我是说，礼拜天早上赖在床上、家务全归她，他不介意；可但凡省得下钱，全花在给她置漂亮帽子、皮大衣和种种上头。”
+胳膊还长得从这儿伸到澳大利亚。可谁也不了解他，除了二号——二号我都没底。”
+“这么说，里面有女人？”
+“这你算赌对了。如今没女人办不成事。可这不消你操心。女人们稳当得很。她们不想落个横死，同你我一样。”
+“不过你瞧，朱克斯——钱怎么说？这风险不小。值当吗？”
+“值当？”朱克斯隔着那张大理石面小桌倾身过来，耳语了几句。
+“嚯！”罗杰斯倒抽一口气。“那我能分到多少？”
+“同大家均分，管你参加没参加那桩活。会员五十人，你拿五十分之一，一号同我一样。”
+“真的？不哄人？”
+“湿的干的摆在这儿！”朱克斯笑了。“你说，还有比这更神的么？史无前例。有史以来最大的买卖。一号是位大人物。”
+“那你们干成的活多不多？”
+“多？听着。卡鲁瑟斯项链，戈尔斯顿银行劫案，记得吧？法弗舍姆入室盗案？国家美术馆失踪的那幅大鲁本斯？弗伦沙姆珍珠？全是会社干的。一桩也没破过。”
+罗杰斯舐了舔嘴唇。
+“不过你瞧，”他小心地说，“假如，比方说，我是个奸细，假如我这就跑去把你的话一五一十报告警察呢？”
+“啊，”朱克斯说，“你倒是试试？好啊，假如你没在半道上出点不愉快——这个我可不打包票，提醒你——”
+“你是说，你们盯着我？”
+“这你尽管放心。是的。好，就算半道上没事，你把条子们带到这酒馆来找在下——”
+“然后呢？”
+“你找不着人，就这样。我早去找五号了。”
+“五号是谁？”
+“嘿！我不知道。不过那人能立等可取地给你换张新脸。整形外科，他们这么叫。还有新指纹。新的一切。咱们这摊买卖，讲究的就是先进方法。”
+罗杰斯打了个呼哨。
+“怎么样？”朱克斯隔着酒杯沿打量他的相识。
+“你瞧——你给我交了不少底。我要是说‘不’，能保平安么？”
+“哦，能——只要你放乖，不给咱们找麻烦。”
+“嗯，明白。
 
 ===Original===
 
-They’ve only been married about six months. I was called in to her when she had a touch of flu in the spring, and he was almost off his head with anxiety. She’s a lovely little woman, I must say﻿—Italian. He picked her up in some eating-place in Soho, I believe. Glorious dark hair and eyes: Venus sort of figure; proper contours in all the right places; good skin﻿—all that sort of thing. She was a bit of a draw to that restaurant while she was there, I fancy. Lively. She had an old admirer round here one day﻿—awkward little Italian fellow, with a knife﻿—active as a monkey. Might have been unpleasant, but I happened to be on the spot, and her husband came along. People are always laying one another out in these streets. Good for business, of course, but one gets tired of tying up broken heads and slits in the jugular. Still, I suppose the girl can’t help being attractive, though I don’t say she’s what you might call standoffish in her manner. She’s sincerely fond of Brotherton, I think, though﻿—that’s his name.”
-Wimsey nodded inattentively. “I suppose life is a bit monotonous here,” he said.
-“Professionally, yes. Births and drunks and wife-beatings are pretty common. And all the usual ailments, of course. Just at present I’m living on infant diarrhoea chiefly﻿—bound to, this hot weather, you know. With the autumn, flu and bronchitis set in. I may get an occasional pneumonia. Legs, of course, and varicose veins﻿—God!” cried the doctor explosively, “if only I could get away and do my experiments!”
-“Ah!” said Peter, “where’s that eccentric old millionaire with a mysterious disease, who always figures in the novels? A lightning diagnosis﻿—a miraculous cure﻿—‘God bless you, doctor; here are five thousand pounds’﻿—Harley Street﻿—”
-“That sort doesn’t live in Bloomsbury,” said the doctor.
-“It must be fascinatin’, diagnosin’ things,” said Peter thoughtfully. “How d’you do it? I mean, is there a regular set of symptoms for each disease, like callin’ a club to show you want your partner to go no trumps? You don’t just say: This fellow’s got a pimple on his nose, therefore he has fatty degeneration of the heart﻿—’ ”
-“I hope not,” said the doctor drily.
-“Or is it more like gettin’ a clue to a crime?” went on Peter.
-
-===Chinese===
-
-他们结婚才六个月光景。春天她闹流感，我去应诊，他急得几乎失魂。说句实话，那小女人真可爱——意大利人。我记得他是在苏荷哪家馆子里把她拾掇来的。一头漂亮的黑发黑眼：维纳斯一路的身段；该凸的凸，该凹的凹；皮肤也好——这一路。她在那家馆子的时候，馆子怕是多亏她招客。人活泼。有一天，一个旧相好寻到这一带来——矮矮的意大利伙计，带着刀——猴子一样机灵。差点不愉快，恰好我在场，她丈夫也回来了。这一带的街上，人们动不动就彼此放倒。生意自然好，可整天缝脑袋、缝颈静脉上的口子，也叫人腻。不过嘛，姑娘招人，自己也管不住；我没说她对人有什么冷若冰霜的意思。我看她对布罗瑟顿倒是一片真心——他姓布罗瑟顿。”
-温西心不在焉地点头。“这里的生活想必有点单调。”他说。
-“行医上讲，是。接生、醉鬼、打老婆，家常便饭。常见的病痛自然也全有。眼下我主要靠婴儿腹泻糊口——这样的热天，免不了。入秋，流感和支气管炎上场。运气好碰上一两例肺炎。腿病自然有，静脉曲张——上帝！”医生炸了，“能让我走开做我的实验就好了！”
-“啊！”彼得说，“那种古怪的老年百万富翁哪儿去了？害着神秘的顽疾，专在小说里出场的。闪电诊断——奇迹痊愈——‘上帝保佑您，大夫；这是五千镑’——哈利街——”
-“那号人不住布卢姆斯伯里。”医生说。
-“给人诊断，想必其乐无穷。”彼得若有所思。“您怎么诊？我是说，每种病有一套固定症状吗？好比叫一个梅花，示意搭档叫无将？总不能光说：这家伙鼻子上一个痘，故而心脏脂肪变性——”
-“但愿不能。”医生干巴巴地说。
-“还是更像循着提示（clue）破案？”彼得接着说。
-
-===Original===
-
-“You see somethin’﻿—a room, or a body, say, all knocked about anyhow, and there’s a damn sight of symptoms of somethin’ wrong, and you’ve got just to pick out the ones which tell the story?”
-“That’s more like it,” said Dr. Hartman. “Some symptoms are significant in themselves﻿—like the condition of the gums in scurvy, let us say﻿—others in conjunction with﻿—”
-He broke off, and both sprang to their feet as a shrill scream sounded suddenly from the flat above, followed by a heavy thud. A man’s voice cried out lamentably; feet ran violently to and fro; then, as the doctor and his guests stood frozen in consternation, came the man himself﻿—falling down the stairs in his haste, hammering at Hartman’s door.
-“Help! Help! Let me in! My wife! He’s murdered her!”
+And if I say ‘yes’?”
+“Then you’ll be a rich man in less than no time, with money in your pocket to live like a gentleman. And nothing to do for it, except to tell us what you know about the houses you’ve been to when you were in service. It’s money for jam if you act straight by the Society.”
+Rogers was silent, thinking it over.
+“I’ll do it!” he said at last.
+“Good for you. Miss! The same again, please. Here’s to it, Rogers! I knew you were one of the right sort the minute I set eyes on you. Here’s to money for jam, and take care of Number One! Talking of Number One, you’d better come round and see him tonight. No time like the present.”
+“Right you are. Where’ll I come to? Here?”
+“Nix. No more of this little pub for us. It’s a pity, because it’s nice and comfortable, but it can’t be helped. Now, what you’ve got to do is this. At ten o’clock tonight exactly, you walk north across Lambeth Bridge,” (Rogers winced at this intimation that his abode was known), “and you’ll see a yellow taxi standing there, with the driver doing something to his engine. You’ll say to him, ‘Is your bus fit to go?’ and he’ll say, ‘Depends where you want to go to.’ And you’ll say. Take me to Number One, London.’ There’s a shop called that, by the way, but he won’t take you there. You won’t know where he *is* taking you, because the taxi-windows will be covered up, but you mustn’t mind that. It’s the rule for the first visit. Afterwards, when you’re regularly one of us, you’ll be told the name of the place. And when you get there, do as you’re told and speak the truth, because, if you don’t, Number One will deal with you. See?”
+“I see.”
+“Are you game? You’re not afraid?”
+“Of course I’m not afraid.”
+“Good man! Well, we’d better be moving now. And I’ll say goodbye, because we shan’t see each other again. Goodbye﻿—and good luck!”
+“Goodbye.”
+They passed through the swing-doors, and out into the mean and dirty street.
 ---
-They ran hastily to the door and let him in. He was a big, fair man, in his shirtsleeves and stockings. His hair stood up, and his face was set in bewildered misery.
-“She is dead﻿—dead. He was her lover,” he groaned. “Come and look﻿—take her away﻿—Doctor! I have lost my wife! My Maddalena﻿—” He paused, looked wildly for a moment, and then said hoarsely, “Someone’s been in﻿—somehow﻿—stabbed her﻿—murdered her. I’ll have the law on him, doctor. Come quickly﻿—she was cooking the chicken for my dinner-Ah-h-h!”
-He gave a long, hysterical shriek, which ended in a hiccupping laugh. The doctor took him roughly by the arm and shook him. “Pull yourself together, Mr. Brotherton,” he said sharply. “Perhaps she is only hurt. Stand out of the way!”
-“Only hurt?” said the man, sitting heavily down on the nearest chair. “No﻿—no﻿—she is dead﻿—little Maddalena﻿—Oh, my God!”
-Dr. Hartman had snatched a roll of bandages and a few surgical appliances from the consulting-room, and he ran upstairs, followed closely by Lord Peter. Bunter remained for a few moments to combat hysterics with cold water. Then he stepped across to the dining-room window and shouted.
-“Well, wot is it?” cried a voice from the street.
-“Would you be so kind as to step in here a minute, officer?” said Mr. Bunter. “There’s been murder done.”
+The two years subsequent to the enrolment of the ex-footman Rogers in a crook society were marked by a number of startling and successful raids on the houses of distinguished people.
+
+===Chinese===
+
+我要是说‘是’呢？”
+“那你转眼就是个阔人，兜里有钱，活得像个绅士。要做的不过一件事：把你在人家宅子里当差时摸清的情形告诉我们。只要你对会社够意思，这就是白捡的钱。”
+罗杰斯不作声，盘算着。
+“我干！”他终于说。
+“好样的。小姐！照旧再来一轮。为这事儿干一杯，罗杰斯！我第一眼就看出你是自己人。为白捡的钱干杯，也为小心一号干杯！说起一号，你今晚最好就来见他。眼下正是时候。”
+“好嘞。上哪儿去？这儿？”
+“想得美。这家小酒馆咱们不再来了。可惜，这儿又舒服又惬意，可没法子。听好，你要办的是这么几件：今晚十点整，你往北穿过兰贝斯桥，”这话点明他的住处早已被掌握，罗杰斯缩了一下——“你会看见一辆黄色出租车停在那儿，司机在摆弄引擎。你对他说：‘你这车能走么？’他答：‘看你要去哪儿。’你就说：‘带我去伦敦一号。’顺便说一句，真有一家店叫这名字，可他不会带你去。他拉你去哪儿你不会知道，车窗都遮着，你别介意。头一回拜访，规矩如此。往后你正式入了伙，自然会告诉你那地方的名字。到了那儿，叫你做什么就做什么，问什么答什么都说实话——不然，一号会收拾你。明白？”
+“明白。”
+“敢不敢去？不怕吧？”
+“我当然不怕。”
+“好汉！咱们现在该动身了。就此别过——往后不会再见了。再见——祝好运！”
+“再见。”
+他们穿过弹簧门，走进卑污肮脏的街道。
 ---
-When Brotherton and Bunter arrived upstairs with the constable, they found Dr. Hartman and Lord Peter in the little kitchen. The doctor was kneeling beside the woman’s body. At their entrance he looked up, and shook his head.
-“Death instantaneous,” he said. “Clean through the heart. Poor child.
-
-===Chinese===
-
-“你看见点什么——一间屋子，或者一具尸体，随你怎么弄乱的——不对头的症状一大堆，你只消挑出能讲故事的那几样？”
-“这就沾边了。”哈特曼医生说。“有的症状本身就够判——比如坏血病的牙龈；有的要合起来看——”
-他话没说完。两人霍然起立：楼上一声尖叫，跟着一记沉重的闷响。一个男人凄惨地喊；脚步狂乱地奔来奔去；随即，正当医生同客人惊得僵立，那人自己冲下来了——急得跌跌撞撞滚下楼梯，擂响哈特曼的门。
-“救命！救命！让我进去！我妻子！他杀了她！”
----
-他们抢步开门放他进来。一个高大的金发汉子，只穿衬衫和袜子。头发根根倒竖，脸上凝固着茫然的痛苦。
-“她死了——死了。他是她的情人。”他呻吟。“去看看——把她抬走——医生！我没了妻子了！我的玛达莱娜——”他顿住，狂乱地四顾片刻，随即嘶声道：“有人进来过——不知怎么——捅了她——杀了她。我要他吃官司，医生。快来——她正在给我炖礼拜天的鸡——啊——啊！”
-他发出一声长长的癔性尖叫，末了化作打嗝似的笑。医生一把攥住他胳膊，摇他。“撑住，布罗瑟顿先生。”他厉声说。“兴许只是受了伤。让开！”
-“只是受伤？”那人说，一屁股坐进最近的椅子。“不——不——她死了——小玛达莱娜——哦，我的上帝！”
-哈特曼医生已从诊室抓起一卷绷带和几件器械，奔上楼去，彼得勋爵紧随。邦特留下片刻，用凉水对付癔症。随后他踱到餐室窗前，朝街上喊。
-“喂，出什么事了？”街上一条嗓门喊。
-“劳驾进来一下，警官？”邦特先生说。“出了人命。”
----
-布罗瑟顿同邦特随警察上楼时，哈特曼医生同彼得勋爵正在小厨房里。医生跪在女尸旁边。见人进来，他抬头摇了摇头。
-“当场毙命。”他说。“正穿心脏。可怜的姑娘。”
+前男仆罗杰斯入伙贼党之后的两年间，一连串骇人听闻而屡屡得手的大案，降临在名流显贵的宅邸上。
 
 ===Original===
 
-She cannot have suffered at all. Oh, constable, it is very fortunate you are here. Murder appears to have been done﻿—though I’m afraid the man has escaped. Probably Mr. Brotherton can give us some help. He was in the flat at the time.”
-The man had sunk down on a chair, and was gazing at the body with a face from which all meaning seemed to have been struck out. The policeman produced a notebook.
-“Now, sir,” he said, “don’t let’s waste any time. Sooner we can get to work the more likely we are to catch our man. Now, you was ’ere at the time, was you?”
-Brotherton stared a moment, then, making a violent effort, he answered steadily:
-“I was in the sitting-room, smoking and reading the paper. My﻿—*she*﻿—was getting the dinner ready in here. I heard her give a scream, and I rushed in and found her lying on the floor. She didn’t have time to say anything. When I found she was dead, I rushed to the window, and saw the fellow scrambling away over the glass roof there. I yelled at him, but he disappeared. Then I ran down﻿—”
-“ ’Arf a mo’,” said the policeman. “Now, see ’ere, sir, didn’t you think to go after ’im at once?”
-“My first thought was for her,” said the man. “I thought maybe she wasn’t dead. I tried to bring her round﻿—” His speech ended in a groan.
-“You say he came in through the window,” said the policeman.
-“I beg your pardon, officer,” interrupted Lord Peter, who had been apparently making a mental inventory of the contents of the kitchen. “Mr. Brotherton suggested that the man went *out* through the window. It’s better to be accurate.”
-“It’s the same thing,” said the doctor. “It’s the only way he could have come in. These flats are all alike. The staircase door leads into the sitting-room, and Mr. Brotherton was there, so the man couldn’t have come that way.”
-“And,” said Peter, “he didn’t get in through the bedroom window, or we should have seen him. We were in the room below. Unless, indeed, he let himself down from the roof. Was the door between the bedroom and the sitting-room open?” he asked suddenly, turning to Brotherton.
-The man hesitated a moment. “Yes,” he said finally. “Yes, I’m sure it was.”
-“Could you have seen the man if he had come through the bedroom window?”
-“I couldn’t have helped seeing him.”
-“Come, come, sir,” said the policeman, with some irritation, “better let *me* ask the questions.
+There was the theft of the great diamond tiara from the Dowager Duchess of Denver; the burglary at the flat formerly occupied by the late Lord Peter Wimsey, resulting in the disappearance of £7,000 worth of silver and gold plate; the burglary at the country mansion of Theodore Winthrop, the millionaire﻿—which, incidentally, exposed that thriving gentleman as a confirmed Society blackmailer and caused a reverberating scandal in Mayfair; and the snatching of the famous eight-string necklace of pearls from the neck of the Marchioness of Dinglewood during the singing of the Jewel Song in *Faust* at Covent Garden. It is true that the pearls turned out to be imitation, the original string having been pawned by the noble lady under circumstances highly painful to the Marquis, but the coup was nevertheless a sensational one.
+On a Saturday afternoon in January, Rogers was sitting in his room in Lambeth, when a slight noise at the front door caught his ear. He sprang up almost before it had ceased, dashed through the small hallway, and flung the door open. The street was deserted. Nevertheless, as he turned back to the sitting-room, he saw an envelope lying on the hatstand. It was addressed briefly to “Number Twenty-one.” Accustomed by this time to the somewhat dramatic methods used by the Society to deliver its correspondence, he merely shrugged his shoulders, and opened the note.
+It was written in cipher, and, when transcribed, ran thus:
+
+> Number Twenty-one﻿—An Extraordinary General Meeting will be held tonight at the house of Number One at 11:30. You will be absent at your peril. The word is **Finality**.
 
 ===Chinese===
 
-她一点罪也没受。哦，警官，您来得正好。这是谋杀——不过凶手怕是跑了。布罗瑟顿先生多半能帮上忙。案发时他在屋里。”
-那汉子瘫坐在椅上，瞪着尸体，脸上的一切表情仿佛都被击了出去。警察掣出小本。
-“那么，先生，”他说，“咱们别浪费时间。动手越快，越有指望逮着人。案发时您在屋里，是吧？”
-布罗瑟顿怔了一怔，随即狠一使劲，稳稳答道：
-“我在客厅，抽烟看报。我——她——在这儿备饭。我听见她尖叫，冲进来，见她躺在地上。她连话都没来得及说。我一见人没了气，就扑到窗口，看见那家伙正从那边玻璃顶棚上爬走。我朝他吼，他人没了。我就跑下楼——”
-“且慢。”警察说。“我说先生，您当时就没想着立刻追？”
-“我头一个念头是她。”那人说。“我想兴许还没死。我试着救她——”话音在呻吟里断了。
-“您说他是从窗户进来的。”警察说。
-“对不起，警官，”彼得勋爵插话——他方才显然在心里盘点厨房的家当。“布罗瑟顿先生的意思是，那人从窗户出去。精确些好。”
-“一回事。”医生说。“他只能从那儿进来。这些公寓格局全一样。楼梯门通客厅，布罗瑟顿先生在那儿，那人便不可能走那条路。”
-“还有，”彼得说，“他也不曾从卧室窗进来，不然我们早看见他了。我们就在楼下的屋里。除非他是从房顶缒下来的。卧室同客厅之间那扇门，开着吗？”他突然转向布罗瑟顿。
-那汉子迟疑片刻。“开着。”他终于说。“是，我记准了是开着。”
-“他若从卧室窗进来，您会看见吗？”
-“不可能看不见。”
-“得啦得啦，先生，”警察不耐烦了，“问话最好还是让我来。”
+丹佛公爵遗孀的大钻石头冠失窃；已故彼得·温西勋爵的旧寓所遭窃，价值七千英镑的金银餐具不翼而飞；百万富翁西奥多·温思罗普的乡间豪宅失盗——顺带把这位生意兴隆的先生揭了个底朝天，原来他是个惯会敲诈上流社会的人物，在梅费尔激起一场轩然大波；还有丁格尔伍德侯爵夫人的著名八股珍珠项链，在科文特花园《浮士德》的《珠宝之歌》唱到一半时，被人从脖子上生生摘走。诚然，那串珍珠事后查明是仿品——原串早被尊贵的夫人当了出去，情形令侯爵大为难堪——可这一手依旧轰动一时。
+一月的一个星期六下午，罗杰斯正坐在兰贝斯的寓所里，前门一声轻响钻进他耳朵。响声未绝他已跃起，冲过小门厅，猛地拉开门。街上空无一人。然而转回客厅时，他看见衣帽架上躺着一封信。信封上简简单单写着“二十一号”。会社递送信函的手法向来带点戏剧性，他早已习惯，只耸耸肩，拆开了便条。
+便条用密码写成，誊出来是这样的：
+
+> 二十一号——今晚十一时三十分，于一号宅邸召开非常全体大会。缺席者后果自负。口令：终局（Finality）。
 
 ===Original===
 
-Stands to reason the fellow wouldn’t get in through the bedroom window in full view of the street.”
-“How clever of you to think of that,” said Wimsey. “Of course not. Never occurred to me. Then it must have been this window, as you say.”
-“And, what’s more, here’s his marks on the windowsill,” said the constable triumphantly, pointing to some blurred traces among the London soot. “That’s right. Down he goes by that drainpipe, over the glass roof down there﻿—what’s that the roof of?”
-“My laboratory,” said the doctor. “Heavens! to think that while we were there at dinner this murdering villain﻿—”
-“Quite so, sir,” agreed the constable. “Well, he’d get away over the wall into the court be’ind. ’E’ll ’ave been seen there, no fear; you needn’t anticipate much trouble in layin’ ’ands on ’im, sir. I’ll go round there in ’arf a tick. Now then, sir”﻿—turning to Brotherton﻿—“ ’ave you any idea wot this party might have looked like?”
-Brotherton lifted a wild face, and the doctor interposed.
-“I think you ought to know, constable,” he said, “that there was﻿—well, not a murderous attack, but what might have been one, made on this woman before﻿—about eight weeks ago﻿—by a man named Marinetti﻿—an Italian waiter﻿—with a knife.”
-“Ah!” The policeman licked his pencil eagerly. “Do you know this party as ’as been mentioned?” he enquired of Brotherton.
-“That’s the man,” said Brotherton, with concentrated fury. “Coming here after my wife﻿—God curse him! I wish to God I had him dead here beside her!”
-“Quite so,” said the policeman. “Now, sir”﻿—to the doctor﻿—“ ’ave you got the weapon wot the crime was committed with?”
-“No,” said Hartman, “there was no weapon in the body when I arrived.”
-“Did *you* take it out?” pursued the constable, to Brotherton.
-“No,” said Brotherton, “he took it with him.”
-“Took it with ’im,” the constable entered the fact in his notes. “Phew! Wonderful ’ot it is in ’ere, ain’t it, sir?” he added, mopping his brow.
-“It’s the gas-oven, I think,” said Peter mildly. “Uncommon hot thing, a gas-oven, in the middle of July. D’you mind if I turn it out? There’s the chicken inside, but I don’t suppose you want﻿—”
-Brotherton groaned, and the constable said: “Quite right, sir. A man wouldn’t ’ardly fancy ’is dinner after a thing like this. Thank you, sir. Well now, doctor, wot kind of weapon do you take this to ’ave been?”
+Rogers stood for a little time considering this. Then he made his way to a room at the back of the house, in which there was a tall safe, built into the wall. He manipulated the combination and walked into the safe, which ran back for some distance, forming, indeed, a small strongroom. He pulled out a drawer marked “Correspondence,” and added the paper he had just received to the contents.
+After a few moments he emerged, reset the lock to a new combination, and returned to the sitting-room.
+“Finality,” he said. “Yes﻿—I think so.” He stretched out his hand to the telephone﻿—then appeared to alter his mind.
+He went upstairs to an attic, and thence climbed into a loft close under the roof. Crawling among the rafters, he made his way into the farthest corner, then carefully pressed a knot on the timber-work. A concealed trapdoor swung open. He crept through it, and found himself in the corresponding loft of the next house. A soft cooing noise greeted him as he entered. Under the skylight stood three cages, each containing a carrier pigeon.
+He glanced cautiously out of the skylight, which looked out upon a high blank wall at the back of some factory or other. There was nobody in the dim little courtyard, and no window within sight. He drew his head in again, and, taking a small fragment of thin paper from his pocketbook, wrote a few letters and numbers upon it. Going to the nearest cage, he took out the pigeon and attached the message to its wing. Then he carefully set the bird on the window-ledge. It hesitated a moment, shifted its pink feet a few times, lifted its wings, and was gone. He saw it tower up into the already darkening sky over the factory roof and vanish into the distance.
+He glanced at his watch and returned downstairs. An hour later he released the second pigeon, and in another hour the third. Then he sat down to wait.
+At half-past nine he went up to the attic again. It was dark, but a few frosty stars were shining, and a cold air blew through the open window. Something pale gleamed faintly on the floor. He picked it up﻿—it was warm and feathery. The answer had come.
+He ruffled the soft plumes and found the paper. Before reading it, he fed the pigeon and put it into one of the cages. As he was about to fasten the door, he checked himself.
+“If anything happens to me,” he said, “there’s no need for you to starve to death, my child.”
 
 ===Chinese===
 
-想想也知道，那家伙断不会当着满街的眼从卧室窗进来。”
-“亏您想得到。”温西说。“当然。我竟没想到。那必是这扇窗，如您所说。”
-“不但如此，窗台上还有他的印子。”巡警得意地说，指着伦敦煤烟里几道模糊的痕迹。“没错。顺着那根落水管下去，翻过那边的玻璃顶棚——那是什么的顶？”
-“我的实验室。”医生说。“老天！想想咱们在楼下吃饭那阵，这个杀人的恶棍——”
-“正是，先生。”巡警附和。“喨，他翻过墙就进了后头的院子。在那儿一定叫人瞧见了，错不了；您放心，逮他费不了大事，先生。我这就绕过去。半分钟。那么，先生”——转向布罗瑟顿——“这位长什么模样，您有数吗？”
-布罗瑟顿抬起一张狂乱的脸；医生插了话。
-“警官，有件事您该知道，”他说，“这位太太从前——呃，不能算行凶，可也算一回险些成真的行凶——大约八个星期前——对方叫马里内蒂——一个意大利侍者——动过刀。”
-“啊！”警察急急舔了舔铅笔。“提到的这位，您认得？”他问布罗瑟顿。
-“就是他。”布罗瑟顿说，怒得字字咬紧。“缠着我妻子不放——上帝咒他！我恨不得他这会儿死在她旁边！”
-“正是。”警察说。“那么，先生”——转向医生——“作案的家伙，您收着了吗？”
-“没有，”哈特曼说，“我到的时候，身上没有凶器。”
-“是您拔了吧？”巡警追问布罗瑟顿。
-“不是，”布罗瑟顿说，“他带走了。”
-“带走了。”巡警记下这一条。“嚯！这屋里真够热的，是不是，先生？”他抹着脑门添一句。
-“是煤气炉，我看。”彼得温温地说。“七月中，煤气炉是个了不得的热东西。关掉行吗？里头有只鸡，不过想必您不要——”
-布罗瑟顿呻吟了一声，巡警说：“对，先生。出了这种事，人多半吃不下饭。多谢，先生。好，医生，依您看，那是什么家伙事儿？”
+罗杰斯立着想了一会儿。随后他走进屋后的一间房，房里嵌墙立着一座高大的保险柜。他拨动密码锁，走进了柜内——柜身向里延伸颇深，实为一间小型保险库。他拉开一个标着“函件”的抽屉，把刚收到的纸添了进去。
+片刻后他出来，把锁重新拨到一组新密码，回到客厅。
+“终局，”他说。“是——我想是了。”他伸手去够电话——又似乎改了主意。
+他上楼进了阁楼，又从那里爬进紧贴屋顶的一间棚屋。他在椽木间匍匐前行，摸到最远的角落，小心按了按木架上的一处木节。一扇暗设的活板门应声荡开。他钻过去，发觉自己已置身于隔壁人家同样的棚屋里。一阵轻柔的咕咕声迎他而来。天窗下立着三只笼子，各关着一只信鸽。
+他小心地朝天窗外张了一眼——窗外正对某家工厂背后一堵高高的光秃秃的墙。昏暗的小院里没人，视野里也没有一扇窗。他缩回头，从记事本上撕下一小片薄纸，写上几个字母和数字。走到最近的笼前，他取出鸽子，把信系在翅膀上，随即小心地把鸟放上窗台。鸽子迟疑了一瞬，粉红的爪子挪了几下，振翅而去。他望着它腾上工厂屋顶上那片已经暗下来的天空，消失在远处。
+他看看表，下楼去了。一小时后他放了第二只，再一小时后放了第三只。然后他坐下来等。
+九点半，他又上了阁楼。天黑了，几颗寒星闪烁，冷风从敞开的天窗灌进来。地板上有什么浅色的东西微微发亮。他拾起来——暖乎乎，毛茸茸。回信到了。
+他拨开柔软的羽毛找到纸条。读之前，他先喂了鸽子，把它放进一只笼子。正要关笼门，他停住了手。
+“我要是出了事，”他说，“你们也犯不着饿死，小家伙们。”
 
 ===Original===
 
-“It was a long, narrow weapon﻿—something like an Italian stiletto, I imagine,” said the doctor, “about six inches long. It was thrust in with great force under the fifth rib, and I should say it had pierced the heart centrally. As you see, there has been practically no bleeding. Such a wound would cause instant death. Was she lying just as she is now when you first saw her, Mr. Brotherton?”
-“On her back, just as she is,” replied the husband.
-“Well, that seems clear enough,” said the policeman. “This ’ere Marinetti, or wotever ’is name is, ’as a grudge against the poor young lady﻿—”
-“I believe he was an admirer,” put in the doctor.
-“Quite so,” agreed the constable. “Of course, these foreigners are like that﻿—even the decentest of ’em. Stabbin’ and suchlike seems to come nateral to them, as you might say. Well, this ’ere Marinetti climbs in ’ere, sees the poor young lady standin’ ’ere by the table all alone, gettin’ the dinner ready; ’e comes in be’ind, catches ’er round the waist, stabs ’er﻿—easy job, you see; no corsets nor nothink﻿—she shrieks out, ’e pulls ’is stiletty out of ’er an’ makes tracks. Well, now we’ve got to find ’im and by your leave, sir, I’ll be gettin’ along. We’ll ’ave ’im by the ’eels before long, sir, don’t you worry. I’ll ’ave to put a man in charge ’ere, sir, to keep folks out, but that needn’t worry you. Good mornin’, gentlemen.”
-“May we move the poor girl now?” asked the doctor.
-“Certainly. Like me to ’elp you, sir?”
-“No. Don’t lose any time. We can manage.” Dr. Hartman turned to Peter as the constable clattered downstairs. “Will you help me, Lord Peter?”
-“Bunter’s better at that sort of thing,” said Wimsey, with a hard mouth.
-The doctor looked at him in some surprise, but said nothing, and he and Bunter carried the still form away. Brotherton did not follow them. He sat in a grief-stricken heap, with his head buried in his hands. Lord Peter walked about the little kitchen, turning over the various knives and kitchen utensils, peering into the sink bucket, and apparently taking an inventory of the bread, butter, condiments, vegetables, and so forth which lay about in preparation for the Sunday meal. There were potatoes in the sink, half peeled, a pathetic witness to the quiet domestic life which had been so horribly interrupted. The colander was filled with green peas.
+He pushed the window a little wider open and went downstairs again. The paper in his hand bore only the two letters, “OK.” It seemed to have been written hurriedly, for there was a long smear of ink in the upper left-hand corner. He noted this with a smile, put the paper in the fire, and, going out into the kitchen, prepared and ate a hearty meal of eggs and corned beef from a new tin. He ate it without bread, though there was a loaf on the shelf near at hand, and washed it down with water from the tap, which he let run for some time before venturing to drink it. Even then he carefully wiped the tap, both inside and outside, before drinking.
+When he had finished, he took a revolver from a locked drawer, inspecting the mechanism with attention to see that it was in working order, and loaded it with new cartridges from an unbroken packet. Then he sat down to wait again.
+At a quarter before eleven, he rose and went out into the street. He walked briskly, keeping well away from the wall, till he came out into a well-lighted thoroughfare. Here he took a bus, securing the corner seat next the conductor, from which he could see everybody who got on and off. A succession of buses eventually brought him to a respectable residential quarter of Hampstead. Here he alighted and, still keeping well away from the walls, made his way up to the Heath.
+The night was moonless, but not altogether black, and, as he crossed a deserted part of the Heath, he observed one or two other dark forms closing in upon him from various directions. He paused in the shelter of a large tree, and adjusted to his face a black velvet mask, which covered him from brow to chin. At its base the number 21 was clearly embroidered in white thread.
+At length a slight dip in the ground disclosed one of those agreeable villas which stand, somewhat isolated, among the rural surroundings of the Heath. One of the windows was lighted. As he made his way to the door, other dark figures, masked like himself, pressed forward and surrounded him. He counted six of them.
+The foremost man knocked on the door of the solitary house. After a moment, it was opened slightly. The man advanced his head to the opening; there was a murmur, and the door opened wide. The man stepped in, and the door was shut.
+When three of the men had entered, Rogers found himself to be the next in turn.
 
 ===Chinese===
 
-“细长的一样家伙——我想近乎意大利短剑，”医生说，“约六英寸长。自第五肋下猛力刺入，我看正穿心脏中央。您也见到，几乎没出血。这样的伤当场致命。您头一眼见她时，她就是这样仰卧着的吗，布罗瑟顿先生？”
-“仰面，就这姿势。”丈夫答。
-“喨，这就够清楚了。”警察说。“这位马里内蒂，管他姓什么，同这位可怜的小太太有仇——”
-“我看是求爱不遂。”医生插话。
-“正是。”巡警附和。“外国人嘛，都这样——顶体面的也免不了。动刀子这一路，在他们算得与生俱来。于是这位马里内蒂翻窗进来，见可怜的小太太一个人立在桌边备饭；他背后掩上来，搂住她的腰，一刀进去——容易，您瞧；连胸衣都没一层——她尖叫，他拔出他的小短剑，撒腿开溜。喨，如今只消找到他。少陪，先生，我这便去。不久就能揪住他的脚后跟，先生，您甭急。这儿得留个人把门，先生，不叫闲人进，您也别操心。日安，诸位。”
-“可怜的姑娘这就能挪了吗？”医生问。
-“当然。要我搭把手？”
-“不必。一分钟也别耽搁。我们弄得来。”巡警咚咚下楼，哈特曼医生转向彼得。“帮我搭把手，彼得勋爵？”
-“这一路活儿，邦特在行。”温西说，嘴角一硬。
-医生诧异地看他一眼，没言语，同邦特把那具纹丝不动的身子抬走了。布罗瑟顿没有跟去。他抱头坐着，瘫作一堆悲伤。彼得勋爵在小厨房里踱来踱去，翻检各色刀子厨具，探头看水槽里的桶，又像盘点似的查看摊在各处、预备礼拜天正餐的面包、黄油、作料、蔬菜。水槽里的土豆削了一半，是那被骇人打断的安静家庭生活的可怜见证。滤锅里盛着青豌豆。”
+他把窗又推开了些，重新下楼。手里的纸条只有两个字母：“OK”。写得似乎匆忙，左上角拖着一道长长的墨迹。他注意到了，微微一笑，把纸条投进火里，然后走进厨房，开了听新罐头，给自己做了顿鸡蛋咸牛肉，吃得心满意足。面包就在手边架子上，他偏不就着吃；喝的是自来水，放了好一阵水才敢喝。就这，喝之前他还把龙头里里外外仔细擦了一遍。
+吃完饭，他从上锁的抽屉里取出一把左轮手枪，仔细检查机件是否灵光，又从一封未拆的原装弹盒里装上新子弹。然后他坐下再等。
+十一点差一刻，他起身出门上街。他脚步轻快，始终离墙根远远的，直到走进一条灯火通明的大街。在这儿他上了公共汽车，抢到紧挨售票员的角落座，从那里能看清每一个上下车的人。换了几趟车，他最终来到汉普斯特德一处体面的住宅区。下了车，仍旧躲着墙根，一路上了荒原。
+夜里无月，却不算全黑。他穿过荒原上一片无人的地段，觉察出一两条黑影正从各个方向朝他围拢。他在一棵大树的掩护下停住，往脸上戴好一副黑丝绒面具——从额头罩到下巴。面具下缘用白线绣着清晰的“21”号。
+终于，地面一处浅浅的洼地那边，露出那种惹人喜爱的别墅——孤零零立在荒原的村野景致之间。一扇窗亮着灯。他朝门口走去时，几条同他一样蒙面的黑影抢上前来，把他围在中间。他数了数，六条。
+最前面那人敲了敲这座孤宅的门。片刻，门开了一道缝。那人把头凑到缝前；一阵低语，门大开。那人进去，门又关上。
+进去三人之后，罗杰斯发现轮到了自己。
 
 ===Original===
 
-Lord Peter turned these things over with an inquisitive finger, gazed into the smooth surface of a bowl of dripping as though it were a divining-crystal, ran his hands several times right through a bowl of flour﻿—then drew his pipe from his pocket and filled it slowly.
-The doctor returned, and put his hand on Brotherton’s shoulder.
-“Come,” he said gently, “we have laid her in the other bedroom. She looks very peaceful. You must remember that, except for that moment of terror when she saw the knife, she suffered nothing. It is terrible for you, but you must try not to give way. The police﻿—”
-“The police can’t bring her back to life,” said the man savagely. “She’s dead. Leave me alone, curse you! Leave me alone, I say!”
-He stood up, with a violent gesture.
-“You must not sit here,” said Hartman firmly. “I will give you something to take, and you must try to keep calm. Then we will leave you, but if you don’t control yourself﻿—”
-After some further persuasion, Brotherton allowed himself to be led away.
-“Bunter,” said Lord Peter, as the kitchen door closed behind them, “do you know why I am doubtful about the success of those rat experiments?”
-“Meaning Dr. Hartman’s, my lord?”
-“Yes. Dr. Hartman has a theory. In any investigation, my Bunter, it is most damnably dangerous to have a theory.”
-“I have heard you say so, my lord.”
-“Confound you﻿—you know it as well as I do! What is wrong with the doctor’s theories, Bunter?”
-“You wish me to reply, my lord, that he only sees the facts which fit in with the theory.”
-“Thought-reader!” exclaimed Lord Peter bitterly.
-“And that he supplies them to the police, my lord.”
-“Hush!” said Peter, as the doctor returned.
----
-“I have got him to lie down,” said Dr. Hartman, “and I think the best thing we can do is to leave him to himself.”
-“D’you know,” said Wimsey, “I don’t cotton to that idea, somehow.”
-“Why? Do you think he’s likely to destroy himself?”
-“That’s as good a reason to give as any other, I suppose,” said Wimsey, “when you haven’t got any reason which can be put into words. But my advice is, don’t leave him for a moment.”
-“But why? Frequently, with a deep grief like this, the presence of other people is merely an irritant. He begged me to leave him.”
-“Then for God’s sake go back to him,” said Peter.
-“Really, Lord Peter,” said the doctor, “I think I ought to know what is best for my patient.”
+He knocked, three times loudly, then twice faintly. The door opened to the extent of two or three inches, and an ear was presented to the chink. Rogers whispered “Finality.” The ear was withdrawn, the door opened, and he passed in.
+Without any further word of greeting, Number Twenty-one passed into a small room on the left, which was furnished like an office, with a desk, a safe, and a couple of chairs. At the desk sat a massive man in evening dress, with a ledger before him. The new arrival shut the door carefully after him; it clicked to, on a spring lock. Advancing to the desk, he announced, “Number Twenty-one, sir,” and stood respectfully waiting. The big man looked up, showing the number 1 startlingly white on his velvet mask. His eyes, of a curious hard blue, scanned Rogers attentively. At a sign from him, Rogers removed his mask. Having verified his identity with care, the President said, “Very well, Number Twenty-one,” and made an entry in the ledger. The voice was hard and metallic, like his eyes. The close scrutiny from behind the immovable black mask seemed to make Rogers uneasy; he shifted his feet, and his eyes fell. Number One made a sign of dismissal, and Rogers, with a faint sigh as though of relief, replaced his mask and left the room. As he came out, the next comer passed in in his place.
+The room in which the Society met was a large one, made by knocking the two largest of the first-floor rooms into one. It was furnished in the standardised taste of twentieth-century suburbia and brilliantly lighted. A gramophone in one corner blared out a jazz tune, to which about ten couples of masked men and women were dancing, some in evening dress and others in tweeds and jumpers.
+In one corner of the room was an American bar. Rogers went up and asked the masked man in charge for a double whisky. He consumed it slowly, leaning on the bar. The room filled. Presently somebody moved across to the gramophone and stopped it. He looked round. Number One had appeared on the threshold. A tall woman in black stood beside him. The mask, embroidered with a white 2, covered hair and face completely; only her fine bearing and her white arms and bosom and the dark eyes shining through the eye-slits proclaimed her a woman of power and physical attraction.
+“Ladies and gentlemen.” Number One was standing at the upper end of the room.
 
 ===Chinese===
 
-彼得勋爵用一根好奇的指头翻检这些东西，端详一碗油脂平滑的表面，仿佛那是占卜的水晶，又把一只手在面粉碗里插了几回——然后掣出烟斗，慢慢装上。
-医生回来了，手搭在布罗瑟顿肩上。
-“来，”他温和地说，“我们把她安放在另一间卧室了。她看上去很安详。您要记住，除了见到刀子的那一瞬恐惧，她什么罪也没受。您自然痛不欲生，可千万撑住。警察——”
-“警察还能叫她活过来？”那人凶狠地说。“她死了。别缠我，该死的！别缠我，听见没有！”
-他暴然起身。
-“您不能在这儿干坐。”哈特曼坚决地说。“我给您点药吃，务必镇定。然后我们走开；您若管不住自己——”
-又劝了一阵，布罗瑟顿才由人搜走。
-“邦特，”厨房门在身后合上，彼得勋爵说，“你可知道，我为什么对那些老鼠实验不看好？”
-“是说哈特曼医生的，大人？”
-“是。哈特曼医生有一套理论。我的邦特，办案这行里，最最要命的就是先有理论。”
-“大人这话小的听过。”
-“该死——你同我一样清楚！医生的理论错在哪儿，邦特？”
-“大人是要小的回答：他只看得见合乎理论的事实。”
-“肚里的蛔虫！”彼得勋爵苦笑。
-“而且把这些事实喂给了警察，大人。”
-“嘘！”彼得说，医生回来了。
----
-“我安顿他躺下了，”哈特曼医生说，“我看咱们最好由他一个人待着。”
-“跟你说，”温西说，“这主意我不知怎么的不喜欢。”
-“为什么？怕他自戕？”
-“没有说得出口的理由时，这理由同别的理由一样好使。”温西说。“不过我的忠告是：一刻也别离开他。”
-“可为什么？深创巨痛之下，旁人在场往往只是火上浇油。他求我走开。”
-“那看在上帝份上，快回他身边去。”彼得说。
-“说真的，彼得勋爵，”医生说，“我想我还分得清什么对病人最好。”
+他敲了门，重三下，轻两下。门开出两三英寸，一道缝隙里递过来一只耳朵。罗杰斯低声说：“终局。”耳朵缩回，门开了，他走了进去。
+二十一号没有再多寒暄，径直进了左边一间小屋。屋里布置得像间办公室：一张书桌、一座保险柜、几把椅子。桌后坐着个魁梧的男人，穿晚礼服，面前摊着一本账簿。新来的人小心地随手带上门——弹簧锁咔哒一声扣上。他走到桌前，报名：“二十一号，先生。”恭候在一旁。大块头抬起头，丝绒面具上的“1”号白得扎眼。他一双奇特的冷硬蓝眼睛，把罗杰斯上上下下打量。他一示意，罗杰斯摘下面具。会长仔细验明了他的身份，说：“很好，二十一号。”在账簿上落了一笔。那嗓音同他的眼睛一样，又硬又带金属声。那张纹丝不动的黑面具后面逼视过来的目光，似乎叫罗杰斯不大自在；他挪了挪脚，垂下眼睛。一号摆手放行，罗杰斯轻轻舒了口气，像是如释重负，重新戴好面具出屋。他出来时，下一位补了他的空。
+会社聚会的厅堂很大，由二楼最大的两间屋打通而成。陈设是二十世纪郊区住宅的标准化趣味，灯烛辉煌。角落里一架留声机吼着一支爵士乐曲，十来对蒙面的男女踏着乐声起舞，有的穿晚礼服，有的穿花呢装、针织衫。
+厅堂一角设着美式酒吧。罗杰斯走过去，向管吧的蒙面人要了双份威士忌，倚着吧台慢慢喝。厅里渐渐坐满。不一会儿有人走到留声机前把机关了。他环顾四周。一号已在门口现身。他身边立着一名黑衣高个女子。绣着白“2”号的面具把头发脸庞遮得严严实实；唯有她挺拔的仪态、雪白的手臂与胸脯、以及从眼缝里灼灼闪亮的黑眼睛，表明这是一个有权势、有魅力的女人。
+“女士们，先生们。”一号立在大厅上首。
 
 ===Original===
 
-“Doctor,” said Wimsey, “this is not a question of your patient. A crime has been committed.”
-“But there is no mystery.”
-“There are twenty mysteries. For one thing, when was the window-cleaner here last?”
-“The window-cleaner?”
-“Who shall fathom the ebony-black enigma of the window-cleaner?” pursued Peter lightly, putting a match to his pipe. “You are quietly in your bath, in a state of more or less innocent nature, when an intrusive head appears at the window, like the ghost of Hamilton Tighe, and a gruff voice, suspended between earth and heaven, says ‘Good morning, sir.’ Where do window-cleaners go between visits? Do they hibernate, like busy bees? Do they﻿—?”
-“Really, Lord Peter,” said the doctor, “don’t you think you’re going a bit beyond the limit?”
-“Sorry you feel like that,” said Peter, “but I really want to know about the window-cleaner. Look how clear these panes are.”
-“He came yesterday, if you want to know,” said Dr. Hartman, rather stiffly.
-“You are sure?”
-“He did mine at the same time.”
-“I thought as much,” said Lord Peter. “In the words of the song:
-
-> “ ‘I thought as much,
-
-It was a little﻿—window-cleaner.’
+The woman sat beside him; her eyes were cast down and betrayed nothing, but her hands were clenched on the arms of the chair and her whole figure seemed tensely aware.
+“Ladies and gentlemen. Our numbers are two short tonight.” The masks moved; eyes were turned, seeking and counting. “I need not inform you of the disastrous failure of our plan for securing the plans of the Court-Windlesham helicopter. Our courageous and devoted comrades, Number Fifteen and Number Forty-eight, were betrayed and taken by the police.”
+An uneasy murmur arose among the company.
+“It may have occurred to some of you that even the well-known steadfastness of these comrades might give way under examination. There is no cause for alarm. The usual orders have been issued, and I have this evening received the report that their tongues have been effectually silenced. You will, I am sure, be glad to know that these two brave men have been spared the ordeal of so great a temptation to dishonour, and that they will not be called upon to face a public trial and the rigours of a long imprisonment.”
+A hiss of intaken breath moved across the assembled members like the wind over a barley-field.
+“Their dependants will be discreetly compensated in the usual manner. I call upon Numbers Twelve and Thirty-four to undertake this agreeable task. They will attend me in my office for their instructions after the meeting. Will the Numbers I have named kindly signify that they are able and willing to perform this duty?”
+Two hands were raised in salute. The President continued, looking at his watch:
+“Ladies and gentlemen, please take your partners for the next dance.”
+The gramophone struck up again. Rogers turned to a girl near him in a red dress. She nodded, and they slipped into the movement of a foxtrot. The couples gyrated solemnly and in silence. Their shadows were flung against the blinds as they turned and stepped to and fro.
+“What has happened?” breathed the girl in a whisper, scarcely moving her lips. “I’m frightened, aren’t you? I feel as if something awful was going to happen.”
+“It does take one a bit short, the President’s way of doing things,” agreed Rogers, “but it’s safer like that.”
+“Those poor men﻿—”
+A dancer, turning and following on their heels, touched Rogers on the shoulder.
+“No talking, please,” he said.
 
 ===Chinese===
 
-“医生，”温西说，“这不再是您病人的问题。这是刑案。”
-“可这案子没有疑团。”
-“疑团有二十个。头一件：擦窗工上次来是什么时候？”
-“擦窗工？”
-“谁能参透擦窗工那乌木般的黑谜？”彼得轻轻巧巧划火点烟。“您正安安稳稳泡在浴缸里，半呈天真状态，窗口忽然冒出一颗不速的头颅，像汉密尔顿·泰的鬼魂，一条粗嗓门悬在天壤之间，道声‘早上好，先生’。擦窗工两次来访之间去了哪里？他们也冬眠吗，像忙碌的蜜蜂？他们——？”
-“说真的，彼得勋爵，”医生说，“您不觉得有点过火了吗？”
-“您这么看我抱歉，”彼得说，“可我真的想知道擦窗工。瞧这些玻璃多亮。”
-“您既然要问，他昨天来的。”哈特曼医生没好气地说。
-“确定？”
-“我的窗他是一块儿擦的。”
-“我就料到。”彼得勋爵说。套句歌里唱的：
-
-> “‘我早就料到，
-> 那是个小——擦窗工。’”
+女子在他身旁落座；双眼低垂，不露声色，可双手紧扣着椅臂，整个人仿佛绷紧了弦。
+“女士们，先生们。今晚，我们的名册短了两名。”面具们动了；眼睛转来转去，搜寻着、点数着。“我无须再向诸位通报我们夺取考特-温德尔沙姆直升机图纸计划的惨败。我们英勇忠贞的同志，十五号和四十八号，被人出卖，落入了警察之手。”
+人群里泛起一阵不安的低语。
+“诸位中或许有人想过：这两位同志那出了名的坚定，在审讯之下会不会松动。无需惊慌。惯例的命令已经发出，今晚我已收到报告：他们的舌头已被彻底封住。我相信诸位一定乐于得知，这两位勇士已得免于那样一场巨大诱惑的考验，不必再面对公开审判和漫长监禁的严酷了。”
+一片倒吸冷气的嘶声掠过全体会员，像风扫过大麦田。
+“他们的家属将照惯例获得审慎的抚恤。我委派十二号和三十四号承担这桩美差。散会后请到我的办公室领受指示。被我点到号的两位，可否示意，你们能够且愿意履行此项职责？”
+两只手举起致敬。会长看看表，继续说：
+“女士们，先生们，请携起你们的舞伴，共跳下一支舞。”
+留声机重新响起。罗杰斯转向身旁一个红裙姑娘。她点点头，两人滑入狐步的律动。一对对舞伴沉默而庄重地旋转，身影随着进退回旋投在窗帘上。
+“出什么事了？”姑娘几乎不动嘴唇，气声问。“我害怕，你不怕么？我总觉得要出什么可怕的事。”
+“会长这套行事，确实叫人心里发紧，”罗杰斯附和，“可这样更稳妥。”
+“那两个可怜的人——”
+一名舞伴旋转着跟到他们身后，碰了碰罗杰斯的肩。
+“请勿交谈。”他说。
 
 ===Original===
 
-“In that case,” he added, “it is absolutely imperative that Brotherton should not be left alone for a moment. Bunter! Confound it all, where’s that fellow got to?”
-The door into the bedroom opened.
-“My lord?” Mr. Bunter unobtrusively appeared, as he had unobtrusively stolen out to keep an unobtrusive eye upon the patient.
-“Good,” said Wimsey. “Stay where you are.” His lackadaisical manner had gone, and he looked at the doctor as four years previously he might have looked at a refractory subaltern.
-“Dr. Hartman,” he said, “something is wrong. Cast your mind back. We were talking about symptoms. Then came the scream. Then came the sound of feet running. *Which direction did they run in?*”
-“I’m sure I don’t know.”
-“Don’t you? Symptomatic, though, doctor. They have been troubling me all the time, subconsciously. Now I know why. They ran *from the kitchen*.”
-“Well?”
-“Well! And now the window-cleaner﻿—”
-“What about him?”
-“Could you swear that it wasn’t the window-cleaner who made those marks on the sill?”
-“And the man Brotherton saw﻿—?”
-“Have we examined your laboratory roof for his footsteps?”
-“But the weapon? Wimsey, this is madness! Someone took the weapon.”
-“I know. But did you think the edge of the wound was clean enough to have been made by a smooth stiletto? It looked ragged to me.”
-“Wimsey, what are you driving at?”
-“There’s a clue here in the flat﻿—and I’m damned if I can remember it. I’ve seen it﻿—I know I’ve seen it. It’ll come to me presently. Meanwhile, don’t let Brotherton﻿—”
-“What?”
-“Do whatever it is he’s going to do.”
-“But what is it?”
-“If I could tell you that I could show you the clue. Why couldn’t he make up his mind whether the bedroom door was open or shut? Very good story, but not quite thought out. Anyhow﻿—I say, doctor, make some excuse, and strip him, and bring me his clothes. And send Bunter to me.”
-The doctor stared at him, puzzled. Then he made a gesture of acquiescence and passed into the bedroom. Lord Peter followed him, casting a ruminating glance at Brotherton as he went. Once in the sitting-room, Lord Peter sat down on a red velvet armchair, fixed his eyes on a gilt-framed oleograph, and became wrapped in contemplation.
-Presently Bunter came in, with his arms full of clothing. Wimsey took it, and began to search it, methodically enough, but listlessly. Suddenly he dropped the garments, and turned to the manservant.
+His eyes gleamed sternly; he twirled his partner into the middle of the crowd and was gone. The girl shuddered.
+The gramophone stopped. There was a burst of clapping. The dancers again clustered before the President’s seat.
+“Ladies and gentlemen. You may wonder why this extraordinary meeting has been called. The reason is a serious one. The failure of our recent attempt was no accident. The police were not on the premises that night by chance. We have a traitor among us.”
+Partners who had been standing close together fell distrustfully apart. Each member seemed to shrink, as a snail shrinks from the touch of a finger.
+“You will remember the disappointing outcome of the Dinglewood affair,” went on the President, in his harsh voice. “You may recall other smaller matters which have not turned out satisfactorily. All these troubles have been traced to their origin. I am happy to say that our minds can now be easy. The offender has been discovered and will be removed. There will be no more mistakes. The misguided member who introduced the traitor to our Society will be placed in a position where his lack of caution will have no further ill-effects. There is no cause for alarm.”
+Every eye roved about the company, searching for the traitor and his unfortunate sponsor. Somewhere beneath the black masks a face must have turned white; somewhere under the stifling velvet there must have been a brow sweating, not with the heat of the dance. But the masks hid everything.
+“Ladies and gentlemen, please take your partners for the next dance.”
+The gramophone struck into an old and half-forgotten tune: “There ain’t nobody loves me.” The girl in red was claimed by a tall mask in evening dress. A hand laid on Rogers’s arm made him start. A small, plump woman in a green jumper slipped a cold hand into his. The dance went on.
+When it stopped, amid the usual applause, everyone stood, detached, stiffened in expectation. The President’s voice was raised again.
+“Ladies and gentlemen, please behave naturally. This is a dance, not a public meeting.”
+Rogers led his partner to a chair and fetched her an ice. As he stooped over her, he noticed the hurried rise and fall of her bosom.
+“Ladies and gentlemen.” The endless interval was over. “You will no doubt wish to be immediately relieved from suspense. I will name the persons involved. Number Thirty-seven!”
 
 ===Chinese===
 
-“既然如此，”他补一句，“布罗瑟顿就一分钟也不许独处，此乃头等要务。邦特！见鬼，那家伙哪儿去了？”
-通卧室的门开了。
-“大人？”邦特先生不显山不露水地出现——他方才同样不显山不露水地溜出去，不显山不露水地照看病人去了。
-“好。”温西说。“守着别动。”他那副懒散劲儿没了，看医生的眼神，同四年前看一个抗命的少尉没有两样。
-“哈特曼医生，”他说，“事情不对。回想一下。咱们正谈症状。然后是尖叫。然后是奔跑的脚步。脚步朝哪个方向跑的？”
-“我实在没留意。”
-“没留意？可说明问题啊，医生。它们一直在我下意识里作祟。如今我知道为什么了。脚步是从厨房跑出去的。”
-“那又怎样？”
-“怎样！再加上擦窗工——”
-“他怎么了？”
-“窗台上的印子，您能起誓不是擦窗工留的吗？”
-“那布罗瑟顿看见的人——？”
-“您实验室的顶棚，咱们查过他的脚印吗？”
-“可凶器呢？温西，这是疯话！有人带走了凶器。”
-“我知道。可您不觉得，伤口的边缘未免太齐整，不像一支光滑的短剑？我看是毛的。”
-“温西，你到底想说什么？”
-“这公寓里有一样提示——见鬼，我偏偏想不起来。我见过它——我知道我见过。过一会儿自会浮现。眼下，别让布罗瑟顿——”
-“别让什么？”
-“他要干什么，就让他干。”
-“他要干什么？”
-“我说得出这个，就把提示拿给您看了。卧室那扇门开没开，他为什么拿不定主意？故事编得不坏，只是没想周全。总之——我说医生，寻个由头，把他衣裳剥下来，给我送来。再叫邦特来。”
-医生愕然瞪他，随即做个依从的手势，进了卧室。彼得勋爵跟进去，路过布罗瑟顿时沉吟地扫了一眼。一到客厅，彼得勋爵在一张红丝绒扶手椅上坐下，双眼盯住一幅金框石印画，陷入沉思。
-不多时邦特进来了，怀里抱着一摞衣裳。温西接过来搜检，有条不紊，却意兴阑珊。忽然他把衣裳一掠，转向男仆。
+他眼里闪着冷峻的光；把舞伴旋进人堆，转眼不见。姑娘打了个寒噤。
+留声机停了。爆出一阵掌声。舞者们重新聚到会长座前。
+“女士们，先生们。诸位或许多少诧异，为何召开这次非常大会。缘由十分严重。我们最近一次行动的失利，绝非偶然。那晚警察出现在现场，不是碰巧。我们中间，出了内奸。”
+方才还紧挨着的舞伴们互相戒备地散开。每个会员都似乎缩了一缩，像蜗牛缩避指头的触碰。
+“诸位当记得丁格尔伍德那桩买卖令人失望的结局，”会长用他刺耳的嗓音继续道，“或还记得别几件不顺手的小事。这些祸患，都已追根溯源。我很高兴地宣布：如今大家可以安心了。祸首已经查出，即将清除。不会再有闪失。那位把内奸引进会社的、行事欠思量的会员，也将被安置到一个位置上，他的疏忽大意在那里不会再造成任何恶果。无需惊慌。”
+每一双眼睛都在人群里逡巡，搜寻内奸和他那位倒霉的保荐人。黑面具底下，不知哪一张脸必定白了；窒息的丝绒下面，不知哪一方额头必定沁着汗——不是跳舞的热汗。可面具遮住了一切。
+“女士们，先生们，请携起你们的舞伴，共跳下一支舞。”
+留声机奏起一支半被遗忘的老曲子：“没有人爱我”。红裙姑娘被一个穿晚礼服的高个子面具领走。一只手搭上罗杰斯的手臂，吓了他一跳。一个穿绿色针织衫的矮胖女子把一只冰凉的手塞进他掌心。舞继续跳。
+舞罢，照例一阵掌声，人人站着，各自分开，屏息以待。会长的声音再度扬起。
+“女士们，先生们，请自然些。这是舞会，不是公众集会。”
+罗杰斯领舞伴到椅边，给她取来一份冰淇淋。俯身时，他注意到她胸口急促地起伏。
+“女士们，先生们。”无尽的间歇终于熬完。“诸位无疑希望立刻从悬念中解脱。我来点名相关人等。三十七号！
 
 ===Original===
 
-“No,” he said, “this is a precaution, Bunter mine, but I’m on the wrong tack. It wasn’t here I saw﻿—whatever I did see. It was in the kitchen. Now, what was it?”
-“I could not say, my lord, but I entertain a conviction that I was also, in a manner of speaking, conscious﻿—not consciously conscious, my lord, if you understand me, but still conscious of an incongruity.”
-“Hurray!” said Wimsey suddenly. “Cheer-oh! for the subconscious what’s-his-name! Now let’s remember the kitchen. I cleared out of it because I was gettin’ obfuscated. Now then. Begin at the door. Fryin’-pans and saucepans on the wall. Gas-stove﻿—oven goin’﻿—chicken inside. Rack of wooden spoons on the wall, gas-lighter, pan-lifter. Stop me when I’m gettin’ hot. Mantelpiece. Spice-boxes and stuff. Anything wrong with them? no. Dresser. Plates. Knives and forks﻿—all clean; flour dredger﻿—milk-jug﻿—sieve on the wall﻿—nutmeg-grater. Three-tier steamer. Looked inside﻿—no grisly secrets in the steamer.”
-“Did you look in all the dresser drawers, my lord?”
-“No. That could be done. But the point is, I *did* notice somethin’. What did I notice? That’s the point. Never mind. On with the dance﻿—let joy be unconfined! Knife-board. Knife-powder. Kitchen table. Did you speak?”
-“No,” said Bunter, who had moved from his attitude of wooden deference.
-“Table stirs a chord. Very good. On table. Choppin’-board. Remains of ham and herb stuffin’. Packet of suet. Another sieve. Several plates. Butter in a glass dish. Bowl of drippin’﻿—”
+A man sprang up with a fearful, strangled cry.
+“Silence!”
+The wretch choked and gasped.
+“I never﻿—I swear I never﻿—I’m innocent.”
+“Silence. You have failed in discretion. You will be dealt with. If you have anything to say in defence of your folly, I will hear it later. Sit down.”
+Number Thirty-seven sank down upon a chair. He pushed his handkerchief under the mask to wipe his face. Two tall men closed in upon him. The rest fell back, feeling the recoil of humanity from one stricken by mortal disease.
+The gramophone struck up.
+“Ladies and gentlemen, I will now name the traitor. Number Twenty-one, stand forward.”
+Rogers stepped forward. The concentrated fear and loathing of forty-eight pairs of eyes burned upon him. The miserable Jukes set up a fresh wail.
+“Oh, my God! Oh, my God!”
+“Silence! Number Twenty-one, take off your mask.”
+The traitor pulled the thick covering from his face. The intense hatred of the eyes devoured him.
+“Number Thirty-seven, this man was introduced here by you, under the name of Joseph Rogers, formerly second footman in the service of the Duke of Denver, dismissed for pilfering. Did you take steps to verify that statement?”
+“I did﻿—I did! As God’s my witness, it was all straight. I had him identified by two of the servants. I made enquiries. The tale was straight﻿—I’ll swear it was.”
+The President consulted a paper before him, then he looked at his watch again.
+“Ladies and gentlemen, please take your partners﻿ ﻿…”
+Number Twenty-one, his arms twisted behind him and bound, and his wrists handcuffed, stood motionless, while the dance of doom circled about him. The clapping, as it ended, sounded like the clapping of the men and women who sat, thirsty-lipped beneath the guillotine.
+“Number Twenty-one, your name has been given as Joseph Rogers, footman, dismissed for theft. Is that your real name?”
+“No.”
+“What is your name?”
+“Peter Death Bredon Wimsey.”
+“We thought you were dead.”
+“Naturally. You were intended to think so.”
+“What has become of the genuine Joseph Rogers?”
+“He died abroad. I took his place. I may say that no real blame attaches to your people for not having realised who I was. I not only took Rogers’s place; I *was* Rogers. Even when I was alone, I walked like Rogers, I sat like Rogers, I read Rogers’s books, and wore Rogers’s clothes. In the end, I almost thought Rogers’s thoughts.
+
+===Chinese===
+
+一个男人跳起来，发出一声可怕的、被扼住的喊叫。
+“肃静！”
+那可怜虫呛着、喘着。
+“我从来没有——我发誓我从来没有——我是清白的。”
+“肃静。你失于不慎。自会处置。你若有什么为自己蠢行辩护的话，回头再听。坐下。”
+三十七号瘫坐进椅子里。他把手帕塞进面具底下擦脸。两条大汉朝他逼近。其余人纷纷退开——那是人类对染了瘟疫者的本能退避。
+留声机又响起来。
+“女士们，先生们，现在我宣布内奸之名。二十一号，出列。”
+罗杰斯出列。四十八双眼睛凝聚的恐惧与憎恨，烧在他身上。可怜的朱克斯又嚎起来。
+“哦，上帝！哦，上帝！”
+“肃静！二十一号，摘下面具。”
+内奸把厚厚的面罩从脸上扯下。那一圈眼睛里浓烈的恨意，几乎要把他吞了。
+“三十七号，此人由你引进会社，用的名字是约瑟夫·罗杰斯，前丹佛公爵府二等男仆，因小偷小摸被辞退。你可曾设法核实这套说辞？”
+“核了——核了！上帝作证，全是实情。我找了两个仆人验明正身。我四处打听过。说辞属实——我敢发誓。”
+会长看了一眼面前的纸，又看了看表。
+“女士们，先生们，请携起你们的舞伴……”
+二十一号双臂反剪捆住、腕上加了手铐，一动不动地立着，死亡的舞会绕着他回旋。曲终的掌声，听来像断头台下那些口干唇燥的看客的鼓掌。
+“二十一号，你登记的名字是约瑟夫·罗杰斯，男仆，因行窃被辞。这是你的真名么？”
+“不是。”
+“你叫什么名字？”
+“彼得·迪斯·布雷登·温西。”
+“我们以为你死了。”
+“当然。本来就是打算让你们这么以为的。”
+“真正的约瑟夫·罗杰斯怎么样了？”
+“死在国外了。我顶了他的位置。可以说，你们的人没认出我是谁，实在怪不得谁。我不只是顶替了罗杰斯；我就是罗杰斯。哪怕独处时，我走路像罗杰斯，坐像罗杰斯，读罗杰斯的书，穿罗杰斯的衣裳。到后来，我几乎连念头都是罗杰斯的。
+
+===Original===
+
+The only way to keep up a successful impersonation is never to relax.”
+“I see. The robbery of your own flat was arranged?”
+“Obviously.”
+“The robbery of the Dowager Duchess, your mother, was connived at by you?”
+“It was. It was a very ugly tiara﻿—no real loss to anybody with decent taste. May I smoke, by the way?”
+“You may not. Ladies and gentlemen﻿ ﻿…”
+The dance was like the mechanical jigging of puppets. Limbs jerked, feet faltered. The prisoner watched with an air of critical detachment.
+“Numbers Fifteen, Twenty-two, and Forty-nine. You have watched the prisoner. Has he made any attempts to communicate with anybody?”
+“None.” Number Twenty-two was the spokesman. “His letters and parcels have been opened, his telephone tapped, and his movements followed. His water-pipes have been under observation for Morse signals.”
+“You are sure of what you say?”
+“Absolutely.”
+“Prisoner, have you been alone in this adventure? Speak the truth, or things will be made somewhat more unpleasant for you than they might otherwise be.”
+“I have been alone. I have taken no unnecessary risks.”
+“It may be so. It will, however, be as well that steps should be taken to silence the man at Scotland Yard﻿—what is his name?﻿—Parker. Also the prisoner’s manservant, Mervyn Bunter, and possibly also his mother and sister. The brother is a stupid oaf, and not, I think, likely to have been taken into the prisoner’s confidence. A precautionary watch will, I think, meet the necessities of his case.”
+The prisoner appeared, for the first time, to be moved.
+“Sir, I assure you that my mother and sister know nothing which could possibly bring danger on the Society.”
+“You should have thought of their situation earlier. Ladies and gentlemen, please take﻿—”
+“No﻿—no!” Flesh and blood could endure the mockery no longer. “No! Finish with him. Get it over. Break up the meeting. It’s dangerous. The police﻿—”
+“Silence!”
+The President glanced round at the crowd. It had a dangerous look about it. He gave way.
+“Very well. Take the prisoner away and silence him. He will receive Number 4 treatment. And be sure you explain it to him carefully first.”
 “Ah!”
-“Drippin’﻿—! Yes, there was﻿—”
-“Something unsatisfactory, my lord﻿—”
-“About the drippin’! Oh, my head! What’s that they say in *Dear Brutus*, Bunter? ‘Hold on to the workbox.’ That’s right. Hold on to the drippin’. Beastly slimy stuff to hold on to﻿—Wait!”
-There was a pause.
-“When I was a kid,” said Wimsey, “I used to love to go down into the kitchen and talk to old cookie. Good old soul she was, too. I can see her now, gettin’ chicken ready, with me danglin’ my legs on the table. *She* used to pluck an’ draw ’em herself. I revelled in it. Little beasts boys are, ain’t they, Bunter? Pluck it, draw it, wash it, stuff it, tuck its little tail through its little what-you-may-call-it, truss it, grease the dish-Bunter?”
-“My lord!”
-“Hold on to the dripping!”
-“The bowl, my lord﻿—”
-“The bowl﻿—visualise it﻿—what was wrong?”
-“It was full, my lord!”
-“Got it﻿—got it﻿—*got* it!
+The eyes expressed a wolfish satisfaction. Strong hands gripped Wimsey’s arms.
+“One moment﻿—for God’s sake, let me die decently.”
+“You should have thought this over earlier. Take him away. Ladies and gentlemen, be satisfied﻿—he will not die quickly.”
+“Stop! Wait!”
 
 ===Chinese===
 
-“不对，”他说，“这是防一手，我的邦特，可我摸错了线。我看见的——不管看见的是什么——不在这儿。在厨房。是什么呢？”
-“小的说不上，大人。不过小的抱有一个信念：方才小的，可以说，也有所觉察——不是有知觉的知觉，大人，您明白小的的意思——总之觉察到一桩不谐。”
-“乌拉！”温西猛然道。“为下意识那玩意儿喝彩！好，咱们来回忆厨房。我方才从里头退出来，是因为脑子开始糊。这就来。从门口起。煎锅汤锅挂在墙上。煤气灶——烤箱烧着——里头一只鸡。墙上一排木勺，点火的枪，起锅的钩。我热起来就拦我。壁炉台。香料罐那一套。有毛病吗？没有。餐具柜。盘子。刀叉——全干净；撒面粉的罐——奶罐——墙上筛子——磨肉豆蔻的。三层蒸锅。看过了——蒸锅里没藏着血案。”
-“碗柜的抽屉，大人全拉开看了吗？”
-“没有。可以补。可要紧的是：我确实注意到了一点什么。注意到了什么？这才是要害。别管它。接着跳咱们的舞——让欢乐放开了来！磨刀板。磨刀粉。案桌。你说话了？”
-“没有。”邦特说，他已从那副木头般的恭立里动了。
-“案桌牵动一根弦。好。案桌上。切菜板。火腿和香草填料的残余。一包板油。又一只筛。好几摞盘子。玻璃碟里的黄油。一碗油脂——”
+要把一个角色扮演到底，唯一的诀窍是从不松懈。”
+“明白了。你自己寓所的盗窃案，是安排好的？”
+“明摆着。”
+“丹佛公爵遗孀、令堂的失窃案，也是你默许的？”
+“正是。那头冠丑得很——对品味尚可的人，算不上真损失。顺便问一句，我可以抽烟么？”
+“不可以。女士们，先生们……”
+舞跳得像木偶的机械抽动。四肢僵扯，脚步趔趄。囚徒冷眼旁观，一副挑剔的超然。
+“十五号、二十二号、四十九号。你们负责监视囚徒。他可曾企图同任何人联络？”
+“没有。”二十二号发言。“他的信件包裹一律拆检，电话搭了线，行动有人盯。连他家的水管，都盯过有没有摩尔斯信号。”
+“你们担保所言属实？”
+“绝对属实。”
+“囚徒。这趟冒险，你是孤身一人？说实话——不然，你的处境会比原本更不愉快一些。”
+“孤身一人。我没冒不必要的险。”
+“也许如此。不过，为稳妥起见，还是该采取措施封住苏格兰场那个人——他叫什么来着？——帕克。还有囚徒的贴身男仆默文·邦特，可能还有他母亲和妹妹。他哥哥是个蠢货，我想不至于被引为心腹。对他，布一道防范性的监视即可。”
+囚徒头一回显出动了容。
+“先生，我担保我母亲和妹妹绝不知情，丝毫牵连不到会社。”
+“你早该想到她们的位置。女士们，先生们，请携——”
+“不——不！”血肉之躯再也受不了这番戏弄。“不！跟他做个了断。速战速决。散会吧。太危险了。警察——”
+“肃静！”
+会长扫视人群。人群透出一股凶险之气。他让了步。
+“很好。把囚徒带下去处置。上四号处理法。务必先仔仔细细向他讲解清楚。”
 “啊！”
-“油脂——！是，有一碗——”
-“有一样东西不谐，大人——”
-“在油脂上！哦，我的脑袋！《亲爱的布鲁图斯》里那句怎么说来着，邦特？‘攥住针线盒不撒手。’对。攥住油脂不撒手。黏答答的东西，真难攥——慢着！”
-静了一静。
-“我小时候，”温西说，“顶爱下楼进厨房同老厨娘聊天。她也是位好得不得了的老人家。此刻我还看得见她收拾鸡的样子，我呢，晃着两条腿坐在案桌上。拔毛、开膛，全是她亲手来。我看得津津有味。男孩子就是些小畜生，是不是，邦特？拔毛，开膛，洗净，填馅，把小尾巴掠进它的小什么玩意儿，捆好，给烤盘抹油——邦特？”
-“大人！”
-“攥住油脂！”
-“那碗，大人——”
-“那碗——把它想出来——哪儿不对？”
-“它是满的，大人！”
-“逮着了——逮着了——逮着了！”
+那一圈眼睛露出豺狼般的餍足。有力的手掌攥住温西的双臂。
+“等一等——看在上帝份上，让我死得像个人。”
+“这你早该想好。带下去。女士们，先生们，放心——他死不了那么快。”
+“住手！慢着！”
 
 ===Original===
 
-The bowl was full﻿—smooth surface. Golly! I knew there was something queer about it. Now why shouldn’t it be full? Hold on to the﻿—”
-“The bird was in the oven.”
-“Without dripping!”
-“Very careless cookery, my lord.”
-“The bird﻿—in the oven﻿—no dripping. Bunter! Suppose it was never put in till after she was dead? Thrust in hurriedly by someone who had something to hide﻿—horrible!”
-“But with what object, my lord?”
-“Yes, why? That’s the point. One more mental association with the bird. It’s just coming. Wait a moment. Pluck, draw, wash, stuff, tuck up, truss﻿—By God!”
-“My lord?”
-“Come on, Bunter. Thank Heaven we turned off the gas!”
-He dashed through the bedroom, disregarding the doctor and the patient, who sat up with a smothered shriek. He flung open the oven door and snatched out the baking-tin. The skin of the bird had just begun to discolour. With a little gasp of triumph, Wimsey caught the iron ring that protruded from the wing, and jerked out﻿—the six-inch spiral skewer.
-The doctor was struggling with the excited Brotherton in the doorway. Wimsey caught the man as he broke away, and shook him into the corner with a jiujitsu twist.
-“Here is the weapon,” he said.
-“Prove it, blast you!” said Brotherton savagely.
-“I will,” said Wimsey. “Bunter, call in the policeman whom you will find at the door. Doctor, we shall need your microscope.”
----
-In the laboratory the doctor bent over the microscope. A thin layer of blood from the skewer had been spread upon the slide.
-“Well?” said Wimsey impatiently.
-“It’s all right,” said Hartman. “The roasting didn’t get anywhere near the middle. My God, Wimsey, yes, you’re right﻿—round corpuscles, diameter ¹⁄₃₆₂₁﻿—mammalian blood﻿—probably human﻿—”
-“Her blood,” said Wimsey.
----
-“It was very clever, Bunter,” said Lord Peter, as the taxi trundled along the way to his flat in Piccadilly. “If that fowl had gone on roasting a bit longer the blood-corpuscles might easily have been destroyed beyond all hope of recognition. It all goes to show that the unpremeditated crime is usually the safest.”
-“And what does your lordship take the man’s motive to have been?”
-“In my youth,” said Wimsey meditatively, “they used to make me read the Bible. Trouble was, the only books I ever took to naturally were the ones they weren’t over and above keen on. But I got to know the Song of Songs pretty well by heart.
+cried Wimsey desperately. “I have something to say. I don’t ask for life﻿—only for a quick death. I﻿—I have something to sell.”
+“To sell?”
+“Yes.”
+“We make no bargains with traitors.”
+“No﻿—but listen! Do you think I have not thought of this? I am not so mad. I have left a letter.”
+“Ah! now it is coming. A letter. To whom?”
+“To the police. If I do not return tomorrow﻿—”
+“Well?”
+“The letter will be opened.”
+“Sir,” broke in Number Fifteen. “This is bluff. The prisoner has not sent any letter. He has been strictly watched for many months.”
+“Ah! but listen, I left the letter before I came to Lambeth.”
+“Then it can contain no information of value.”
+“Oh, but it does.”
+“What?”
+“The combination of my safe.”
+“Indeed? Has this man’s safe been searched?”
+“Yes, sir.”
+“What did it contain?”
+“No information of importance, sir. An outline of our organisation﻿—the name of this house﻿—nothing that cannot be altered and covered before morning.”
+Wimsey smiled.
+“Did you investigate the inner compartment of the safe?”
+There was a pause.
+“You hear what he says,” snapped the President sharply. “Did you find this inner compartment?”
+“There was no inner compartment, sir. He is trying to bluff.”
+“I hate to contradict you,” said Wimsey, with an effort at his ordinary pleasant tone, “but I really think you must have overlooked the inner compartment.”
+“Well,” said the President, “and what do you say is in this inner compartment, if it does exist?”
+“The names of every member of this Society, with their addresses, photographs, and fingerprints.”
+“What?”
+The eyes round him now were ugly with fear. Wimsey kept his face steadily turned towards the President.
+“How do you say you have contrived to get this information?”
+“Well, I have been doing a little detective work on my own, you know.”
+“But you have been watched.”
+“True. The fingerprints of my watchers adorn the first page of the collection.”
+“This statement can be proved?”
+“Certainly. I will prove it. The name of Number Fifty, for example﻿—”
+A fierce muttering arose. The President silenced it with a gesture.
+“If you mention names here, you will certainly have no hope of mercy. There is a fifth treatment﻿—kept specially for people who mention names. Bring the prisoner to my office. Keep the dance going.”
+The President took an automatic from his hip-pocket and faced his tightly fettered prisoner across the desk.
+“Now speak!” he said.
 
 ===Chinese===
 
-碗是满的——表面平滑。天！我就知道它邪门。可满的又怎样？攥住——”
-“鸡在烤箱里。”
-“没抹油！”
-“粗心得可以，大人。”
-“鸡——进了烤箱——没有油。邦特！倘若它是她死后才塞进去的呢？一个有东西要藏的人，慌慌张张塞进去的——可怕！”
-“可图的是什么呢，大人？”
-“是啊，图什么？这正是要害。同这只鸡再联一条线。快来了。稍待。拔，开，洗，填，掠，捆——上帝！”
-“大人？”
-“来，邦特。谢天谢地咱们关了煤气！”
-他冲过卧室，顾不得医生和病人——病人闷哼一声坐了起来。他扯开烤箱门，拽出烤盘。鸡皮刚刚开始变色。温西小小一声得意的抽气，捏住鸡翅上凸出的铁环，猛地一带——拔出那支六英寸的螺旋烤签。
-医生正在门口同激动的布罗瑟顿纠缠。布罗瑟顿挣脱的一瞬，温西一把捞住他，一个柔道拧转，把他摔进墙角。
-“凶器在这儿。”他说。
-“有本事你证明！”布罗瑟顿恶狠狠地说。
-“我证明。”温西说。“邦特，去请门口那位警察进来。医生，您的显微镜借光。”
----
-实验室里，医生俯在显微镜上。烤签上的一层薄血已涂上载玻片。
-“怎么样？”温西不耐烦地问。
-“成了。”哈特曼说。“烘烤的热力远远没透到中心。我的天，温西，是，你对——圆血球，直径三千六百二十一分之一英寸——哺乳类的血——多半是人的——”
-“她的血。”温西说。
----
-“实在高明，邦特。”出租车一路朝皮卡迪利的公寓轱辘驶去，彼得勋爵说。“那鸡再烤上一阵，血球只怕毁得再无辨认之望。这再次说明：未经预谋的罪，往往最稳妥。”
-“大人以为，那人的动机是什么？”
-“我小时候，”温西若有所思，“家里逼我读圣经。麻烦在于，我天生读得进去的，偏是他们不热衷的那几卷。不过《雅歌》，我倒背得八九不离十。”
+温西绝望地喊。“我有话要说。我不求活命——只求速死。我——我有点东西要卖。”
+“要卖？”
+“是。”
+“我们不同叛徒做交易。”
+“不——听着！你以为我没料到这一步？我没疯到那地步。我留了一封信。”
+“啊！来了。一封信。给谁的？”
+“给警察的。我明天若不回去——”
+“然后呢？”
+“信就会拆封。”
+“先生，”十五号插话，“这是唬人。囚徒没有寄出过任何信。几个月来他被严加监视。”
+“啊！可你听着，那封信是我搬来兰贝斯之前就留下的。”
+“那它不可能含有什么有价值的情报。”
+“哦，偏偏有。”
+“什么？”
+“我保险柜的密码。”
+“哦？这人的保险柜搜过了？”
+“搜过了，先生。”
+“里面有什么？”
+“无重要情报，先生。一份我们会社的组织大纲——这所宅子的地址——天亮前来得及改掉、盖住的东西。”
+温西微微一笑。
+“你们查过保险柜的内隔间么？”
+一阵沉默。
+“听见他的话了，”会长厉声喝问。“你们发现那个内隔间了么？”
+“没有什么内隔间，先生。他在唬人。”
+“恕我抬杠，”温西拿出平日那副轻快腔调，“可我实在觉得，你们准是漏掉了那个内隔间。”
+“好，”会长说，“假如真有这个内隔间，你说里面有什么？”
+“本会社全体会员的姓名，附住址、照片和指纹。”
+“什么？”
+他四周那圈眼睛，此刻因恐惧而狰狞。温西的脸始终稳稳对着会长。
+“你说，你是怎么弄到这些情报的？”
+“这个嘛，我自己也做了点侦探工作，你知道。”
+“可你一直被监视着。”
+“不假。监视我的人的指纹，就装点着这本名录的第一页。”
+“这话能证实？”
+“当然。我来证实。比如五十号的名字——”
+一片凶狠的嘀咕腾起。会长抬手压下。
+“你敢在这儿报名字，就休想有半分宽宥。还有个五号处理法——专门留给报名字的人。把囚徒带到我办公室。舞接着跳。”
+会长从后腰掏出一把自动手枪，隔着办公桌，面对捆得结结实实的囚徒。
+“说吧！”他说。
 
 ===Original===
 
-Look it up, Bunter; at your age it won’t hurt you; it talks sense about jealousy.”
-“I have perused the work in question, your lordship,” replied Mr. Bunter, with a sallow blush. “It says, if I remember rightly: ‘*Jealousy is cruel as the grave.*’ ”
+“I should put that thing away, if I were you,” said Wimsey contemptuously. “It would be a much pleasanter form of death than treatment Number 5, and I might be tempted to ask for it.”
+“Ingenious,” said the President, “but a little too ingenious. Now, be quick; tell me what you know.”
+“Will you spare me if I tell you?”
+“I make no promises. Be quick.”
+Wimsey shrugged his bound and aching shoulders.
+“Certainly. I will tell you what I know. Stop me when you have heard enough.”
+He leaned forward and spoke low. Overhead the noise of the gramophone and the shuffling of feet bore witness that the dance was going on. Stray passersby crossing the Heath noted that the people in the lonely house were making a night of it again.
+---
+“Well,” said Wimsey, “am I to go on?”
+From beneath the mask the President’s voice sounded as though he were grimly smiling.
+“My lord,” he said, “your story fills me with regret that you are not, in fact, a member of our Society. Wit, courage, and industry are valuable to an association like ours. I fear I cannot persuade you? No﻿—I supposed not.”
+He touched a bell on his desk.
+“Ask the members kindly to proceed to the supper room,” he said to the mask who entered.
+The “supper-room” was on the ground-floor, shuttered and curtained. Down its centre ran a long, bare table, with chairs set about it.
+“A Barmecide feast, I see,” said Wimsey pleasantly. It was the first time he had seen this room. At the far end, a trapdoor in the floor gaped ominously.
+The President took the head of the table.
+“Ladies and gentlemen,” he began, as usual﻿—and the foolish courtesy had never sounded so sinister﻿—“I will not conceal from you the seriousness of the situation. The prisoner has recited to me more than twenty names and addresses which were thought to be unknown, except to their owners and to me. There has been great carelessness”﻿—his voice rang harshly﻿—“which will have to be looked into. Fingerprints have been obtained﻿—he has shown me the photographs of some of them. How our investigators came to overlook the inner door of this safe is a matter which calls for enquiry.”
+“Don’t blame them,” put in Wimsey. “It was meant to be overlooked, you know. I made it like that on purpose.”
+The President went on, without seeming to notice the interruption.
 
 ===Chinese===
 
-“回头查一查，邦特；你这年纪，看了也无妨；论嫉妒，它讲的是正经话。”
-“那一卷小的曾经研读过，大人。”邦特先生答，黄脸微微一红。“记得它说：‘嫉妒如阴间之残忍。’”
+“换了我，就把那玩意儿收起来，”温西不屑地说。“那比五号处理法痛快多了，我保不齐要讨这一种。”
+“有点门道，”会长说，“可惜太有点门道。快；把你知道的说出来。”
+“我说了，你们饒我？”
+“不许诺。快。”
+温西耸了耸捆着且酸痛的肩膀。
+“行。我把我知道的都告诉你们。听够了就喊停。”
+他倾身向前，压低声音。头顶上，留声机的喧响和脚步的杂沓作证：舞会还在继续。深夜穿过荒原的稀落行人，都注意到那座孤宅里的人，又是一个通宵达旦。
+---
+“怎么样，”温西说，“我接着说？”
+面具底下，会长的声音听来像在冷笑。
+“勋爵大人，”他说，“阁下这番经历，只可惜不能真成为我们会社的一员。机智、胆略、勤勉，于我会社这样的团体，何等宝贵。恕我无法说服您入伙？不能——料到了。”
+他按了桌上的铃。
+“请诸位会员移步夜宵厅。”他对进来的面具说。
+“夜宵厅”在底层，百叶窗闭，帘幕低垂。厅堂正中摆着一条空荡荡的长桌，四面围放着椅子。
+“原来是空桌宴，”温西愉快地说。这屋子他还是头一回见。远处那头，地板上一扇活板门不祥地张着口。
+会长在桌首落座。
+“女士们，先生们，”他照例开场——这愚蠢的客套从未显得如此阴森——“我不向诸位隐瞒局势的严重。囚徒向我背出了二十多个姓名住址，都是除了本人和我之外、本以为无人知晓的。出了极大的疏漏”——他嗓音铮铮刺耳——“必须彻查。指纹也弄到了——他给我看过其中几张照片。我们的调查员怎么会漏掉这保险柜的内层门，此事亦须追究。”
+“别怪他们，”温西插话。“那门就是打算叫人漏掉的，你知道。我特意做成那样。”
+会长恍若未闻，继续说。
+
+===Original===
+
+“The prisoner informs me that the book with the names and addresses is to be found in this inner compartment, together with certain letters and papers stolen from the houses of members, and numerous objects bearing authentic fingerprints. I believe him to be telling the truth. He offers the combination of the safe in exchange for a quick death. I think the offer should be accepted. What is your opinion, ladies and gentlemen?”
+“The combination is known already,” said Number Twenty-two.
+“Imbecile! This man has told us, and has proved to me, that he is Lord Peter Wimsey. Do you think he will have forgotten to alter the combination? And then there is the secret of the inner door. If he disappears tonight and the police enter his house﻿—”
+“I say,” said a woman’s rich voice, “that the promise should be given and the information used﻿—and quickly. Time is getting short.”
+A murmur of agreement went round the table.
+“You hear,” said the President, addressing Wimsey. “The Society offers you the privilege of a quick death in return for the combination of the safe and the secret of the inner door.”
+“I have your word for it?”
+“You have.”
+“Thank you. And my mother and sister?”
+“If you in your turn will give us your word﻿—you are a man of honour﻿—that these women know nothing that could harm us, they shall be spared.”
+“Thank you, sir. You may rest assured, upon my honour, that they know nothing. I should not think of burdening any woman with such dangerous secrets﻿—particularly those who are dear to me.”
+“Very well. It is agreed﻿—yes?”
+The murmur of assent was given, though with less readiness than before.
+“Then I am willing to give you the information you want. The word of the combination is **Unreliability**.”
+“And the inner door?”
+“In anticipation of the visit of the police, the inner door﻿—which might have presented difficulties﻿—is open.”
+“Good! You understand that if the police interfere with our messenger﻿—”
+“That would not help me, would it?”
+“It is a risk,” said the President thoughtfully, “but a risk which I think we must take. Carry the prisoner down to the cellar. He can amuse himself by contemplating apparatus Number 5. In the meantime, Numbers Twelve and Forty-six﻿—”
+“No, no!”
+A sullen mutter of dissent arose and swelled threateningly.
+“No,” said a tall man with a voice like treacle. “No﻿—why should any members be put in possession of this evidence?
+
+===Chinese===
+
+“囚徒告知我，载有姓名住址的册子就在那内隔间里，同放一起的还有从会员宅邸窃得的若干信件文书，以及大量留有真实指纹的物件。我相信他说的是实话。他提出以保险柜密码换取速死。我认为此议可取。诸位意下如何？”
+“密码早已到手，”二十二号说。
+“蠢材！此人已向我们言明，并向我证实，他便是彼得·温西勋爵。你们以为他会忘了改密码？何况还有内层门的秘密。他今晚若是失踪，警察进了他的宅子——”
+“我说，”一个女子浑圆的嗓音道，“许诺便许诺，情报到手要用——还得快。时间不多了。”
+一圈低声的附和绕桌而行。
+“你听见了，”会长对温西说。“会社许你速死之特权，以换取保险柜密码与内层门的秘密。”
+“你一言为定？”
+“一言为定。”
+“多谢。那我母亲和妹妹呢？”
+“倘若你反过来向我们担保——你是讲荣誉的人——这两位女士毫不知情、无损于我们会社，则饒她们不死。”
+“多谢，先生。以我的荣誉起誓，尽管放心：她们一无所知。这样危险的秘密，我绝不会加在任何一个女人身上——尤其是我亲爱的人身上。”
+“很好。就此说定——同意？”
+低低的赞同声起了，虽不如方才爽快。
+“那么，我乐意奉告。密码的字眼是：不可靠（Unreliability）。”
+“内层门呢？”
+“料到警察要来，内层门——原本或有些许麻烦——是开着的。”
+“好！你明白，警察若是坏了我们信使的事——”
+“那也救不了我，对吧？”
+“这是一重风险，”会长沉吟道，“但我想必须一赌。把囚徒押到地窖去。他可以对着五号器械，慢慢消遣。与此同时，十二号、四十六号——”
+“不，不行！”
+一片阴沉的反对声起了，越涨越凶。
+“不，”一个嗓音甜腻的高个子男人说。“不行——凭什么让个别会员独吞这份证据？今晚我们已经抓出一个内奸，外加不止一个蠢货。我们凭什么担保十二号和四十六号就不是蠢货和内奸？”
+那两人凶狠地转向说话人，一个尖利激动的姑娘嗓音劈进争论。
+
+===Original===
+
+We have found one traitor among us tonight and more than one fool. How are we to know that Numbers Twelve and Forty-six are not fools and traitors also?”
+The two men turned savagely upon the speaker, but a girl’s voice struck into the discussion, high and agitated.
+“Hear, hear! That’s right, I say. How about us? We ain’t going to have our names read by somebody we don’t know nothing about. I’ve had enough of this. They might sell the ’ole lot of us to the narks.”
+“I agree,” said another member. “Nobody ought to be trusted, nobody at all.”
+The President shrugged his shoulders.
+“Then what, ladies and gentlemen, do you suggest?”
+There was a pause. Then the same girl shrilled out again:
+“I say Mr. President oughter go himself. He’s the only one as knows all the names. It won’t be no cop to him. Why should we take all the risk and trouble and him sit at home and collar the money? Let him go himself, that’s what I say.”
+A long rustle of approbation went round the table.
+“I second that motion,” said a stout man who wore a bunch of gold seals at his fob. Wimsey smiled as he looked at the seals; it was that trifling vanity which had led him directly to the name and address of the stout man, and he felt a certain affection for the trinkets on that account.
+The President looked round.
+“It is the wish of the meeting, then, that I should go?” he said, in an ominous voice.
+Forty-five hands were raised in approbation. Only the woman known as Number Two remained motionless and silent, her strong white hands clenched on the arm of the chair.
+The President rolled his eyes slowly round the threatening ring till they rested upon her.
+“Am I to take it that this vote is unanimous?” he enquired.
+The woman raised her head.
+“Don’t go,” she gasped faintly.
+“You hear,” said the President, in a faintly derisive tone, “This lady says, don’t go.”
+“I submit that what Number Two says is neither here nor there,” said the man with the treacly voice. “Our own ladies might not like us to be going, if they were in madam’s privileged position.” His voice was an insult.
+“Hear, hear!” cried another man. “This is a democratic society, this is. We don’t want no privileged classes.”
+“Very well,” said the President. “You hear, Number Two. The feeling of the meeting is against you. Have you any reasons to put forward in favour of your opinion?”
+“A hundred.
+
+===Chinese===
+
+“对，对！说得对。那我们算什么？我们才不要让什么来路不明的人念我们的名字。这摊子事我受够了。他们没准儿会把咱们这一大票人全卖给条子。”
+“我同意，”另一名会员说。“谁也不能信，谁都不能。”
+会长耸耸肩。
+“那么，女士们，先生们，你们有何高见？”
+一阵冷场。随后还是那姑娘尖声叫起来：
+“我说，该会长自己去。全会的名字只有他一人门儿清。落到他手里也不算白便宜外人。凭什么风险辛苦咱们全担，他倒坐在家里搂钱？要我说，就让他自己去。”
+一圈长长的赞同声绕桌而行。
+“我附议，”一个胖子说，表链上挂着一串金印章。温西望着那串印章微微一笑——正是这件小小的虚荣，让他顺藤摸瓜直接查到了胖子的姓名住址；为此他对那串小玩意儿生出几分好感。
+会长环视一周。
+“那么，这是大会的意愿，要我去？”他说，声音不祥。
+四十五只手举起来赞成。唯有那位二号，纹丝不动，一言不发，一双有力的白手紧扣着椅臂。
+会长缓缓转动眼珠，扫过那圈虎视眈眈的人，最后落在她身上。
+“我是否可以认为，这项表决是一致的？”他问。
+女子抬起头。
+“别去，”她气若游丝地说。
+“诸位听见了，”会长用一丝讥讽的口吻说，“这位女士说，别去。”
+“我提议，二号的意见无关痛痒，”甜嗓子男人说。“换了咱们自家的太太，坐在夫人的位份上，也未必乐意咱们去。”这话本身就是一记侮辱。
+“对，对！”另一条汉子喊。“咱们这是民主团体。不要什么特权阶级。”
+“很好，”会长说。“你听见了，二号。大会的意见同你相左。你可有什么理由，为你的主张辩护？”
+“一百条。”
+
+===Original===
+
+The President is the head and soul of our Society. If anything should happen to him﻿—where should we be? You”﻿—she swept the company magnificently with her eyes﻿—“you have all blundered. We have your carelessness to thank for all this. Do you think we should be safe for five minutes if the President were not here to repair your follies?”
+“Something in that,” said a man who had not hitherto spoken.
+“Pardon my suggesting,” said Wimsey maliciously, “that, as the lady appears to be in a position peculiarly favourable for the reception of the President’s confidences, the contents of my modest volume will probably be no news to her. Why should not Number Two go herself?”
+“Because I say she must not,” said the President sternly, checking the quick reply that rose to his companion’s lips. “If it is the will of the meeting, I will go. Give me the key of the house.”
+One of the men extracted it from Wimsey’s jacket-pocket and handed it over.
+“Is the house watched?” he demanded of Wimsey.
+“No.”
+“That is the truth?”
+“It is the truth.”
+The President turned at the door.
+“If I have not returned in two hours’ time,” he said, “act for the best to save yourselves, and do what you like with the prisoner. Number Two will give orders in my absence.”
+He left the room. Number Two rose from her seat with a gesture of command.
+“Ladies and gentlemen. Supper is now considered over. Start the dancing again.”
+---
+Down in the cellar the time passed slowly, in the contemplation of apparatus Number 5. The miserable Jukes, alternately wailing and raving, at length shrieked himself into exhaustion. The four members guarding the prisoners whispered together from time to time.
+“An hour and a half since the President left,” said one.
+Wimsey glanced up. Then he returned to his examination of the room. There were many curious things in it, which he wanted to memorise.
+Presently the trapdoor was flung open. “Bring him up!” cried a voice. Wimsey rose immediately, and his face was rather pale.
+The members of the gang were again seated round the table. Number Two occupied the President’s chair, and her eyes fastened on Wimsey’s face with a tigerish fury, but when she spoke it was with a self-control which roused his admiration.
+“The President has been two hours gone,” she said. “What has happened to him? Traitor twice over﻿—what has happened to him?”
+“How should I know?” said Wimsey.
+
+===Chinese===
+
+“第一：会长是我们会社的首脑与灵魂。他若出了事——我们将何以自处？你们”——她的目光威仪堂堂地扫过全场——“你们全都失了手。眼前这一切，全拜你们的大意所赐。若不是会长在此替你们收拾蠢行，你们以为还能安坐五分钟么？”
+“有几分道理，”一个此前未开过口的男人说。
+“恕我多嘴，”温西促狭地说，“这位女士既然坐享会长的枕边机密，我那本拙录的内容，于她多半算不得新闻。何不请二号亲自走一趟？”
+“因为我说她不许去，”会长厉声道，堵住同伴冲到嘴边的反驳。“既是大会的意思，我去。把宅门的钥匙给我。”
+一名汉子从温西上衣口袋里搜出钥匙，呈了上去。
+“那宅子有人盯么？”他质问温西。
+“没有。”
+“是实话？”
+“是实话。”
+会长在门口回身。
+“两小时后我若未归，”他说，“你们各自逃命，囚徒随意处置。我不在时，由二号发号施令。”
+他离开大厅。二号从座上起身，一个手势便镇住了全场。
+“女士们，先生们。夜宵到此为止。舞会继续。”
+---
+地窖里，时间在对五号器械的观摩中缓缓流逝。可怜的朱克斯一阵哀嚎一阵狂言，终于喊得脱了力。看守囚徒的四名会员不时交头接耳。
+“会长走了一个半钟头了，”一个说。
+温西抬眼看看，又低头继续查勘这间屋子。屋里许多古怪东西，他都要一一记牢。
+不多时活板门猛然掠开。“带他上来！”一个声音喊。温西立刻起身，脸色颇有几分苍白。
+匪徒们重新围桌而坐。二号占了会长的座位，一双眼睛虎狼似的钉在温西脸上；可她一开口，那份自制力倒叫他心折。
+“会长走了两个钟头了，”她说。“他出了什么事？两次叛卖的内奸——他出了什么事？”
+“我怎么知道？”温西说。
+
+===Original===
+
+“Perhaps he has looked after Number One and gone while the going was good!”
+She sprang up with a little cry of rage, and came close to him.
+“Beast! liar!” she said, and struck him on the mouth. “You know he would never do that. He is faithful to his friends. What have you done with him? Speak﻿—or I will make you speak. You two, there﻿—bring the irons. He *shall* speak!”
+“I can only form a guess, Madame,” replied Wimsey, “and I shall not guess any the better for being stimulated with hot irons, like Pantaloon at the circus. Calm yourself, and I will tell you what I think. I think﻿—indeed, I greatly fear﻿—that Monsieur le President in his hurry to examine the interesting exhibits in my safe may, quite inadvertently, no doubt, have let the door of the inner compartment close behind him. In which case﻿—”
+He raised his eyebrows, his shoulders being too sore for shrugging, and gazed at her with a limpid and innocent regret.
+“What do you mean?”
+Wimsey glanced round the circle.
+“I think,” he said, “I had better begin from the beginning by explaining to you the mechanism of my safe. It is rather a nice safe,” he added plaintively. “I invented the idea myself﻿—not the principle of its working, of course; that is a matter for scientists﻿—but just the idea of the thing.
+“The combination I gave you is perfectly correct as far as it goes. It is a three-alphabet thirteen-letter lock by Bunn & Fishett﻿—a very good one of its kind. It opens the outer door, leading into the ordinary strongroom, where I keep my cash and my Froth Blower’s cufflinks and all that. But there is an inner compartment with two doors, which open in a quite different manner. The outermost of these two inner doors is merely a thin steel skin, painted to look like the back of the safe and fitting closely, so as not to betray any join. It lies in the same plane as the wall of the room, you understand, so that if you were to measure the outside and the inside of the safe you would discover no discrepancy. It opens outwards with an ordinary key, and, as I truly assured the President, it was left open when I quitted my flat.”
+“Do you think,” said the woman sneeringly, “that the President is so simple as to be caught in a so obvious trap? He will have wedged open that inner door undoubtedly.”
+“Undoubtedly, madame.
+
+===Chinese===
+
+“说不定他只顾自己一号、见好就收了！”
+她一声怒叱跳起来，逼近他。
+“畜生！骗子！”她说，一掌掴在他嘴上。“你知道他绝不会那样。他对朋友忠心。你把他怎么了？说——不然我叫你说。你们两个——拿烙铁来。他必须说！”
+“我只能猜一猜，夫人，”温西答道，“而拿烧红的烙铁伺候，好比马戏班伺候潘塔洛内，只会叫人猜得更糟。且请息怒，我把想法告诉您。我想——不，我深恐——会长先生急着验看我保险柜里那些有趣的展品时，难免——想必全然无心——让内隔间的门在他身后关上了。若是那样——”
+他扬了扬眉毛——肩膀疼得耸不动了——用一汪清澈无辜的遗憾望着她。
+“你什么意思？”
+温西扫视一圈。
+“我看，”他说，“最好还是从头讲起，先给诸位讲讲我这保险柜的构造。这柜子相当精巧，”他委屈地补了一句。“点子是我想出来的——工作原理当然不归我，那归科学家——只是这玩意的点子。
+“我给的密码，就其而言分毫不差。那是邦恩-菲谢特厂的三转盘十三字头锁——同类中的上品。它开的是外门，通向寻常的保险库，我的现款、吹泡客的袖扣之类都在那儿。可里面还有个带两道门的内隔间，开法截然不同。两道内门中靠外的一道，只是一层薄钢皮，漆成柜背的模样，严丝合缝，不露接缝。它同房间的墙面在同一平面上，明白么——你从柜外量到柜里，量不出半寸差池。它用一把寻常钥匙向外开，而且，我向会长担保的句句属实：我离开寓所时，它是敞着的。”
+“你以为，”女子讥诮道，“会长那样的人物，会栽在这么明显的圈套里？他必定拿东西楔住了那道内门。”
+“必定如此，夫人。
+
+===Original===
+
+But the sole purpose of that outer inner door, if I may so express myself, is to appear to be the only inner door. But hidden behind the hinge of that door is another door, a sliding panel, set so closely in the thickness of the wall that you would hardly see it unless you knew it was there. This door was also left open. Our revered Number One had nothing to do but to walk straight through into the inner compartment of the safe, which, by the way, is built into the chimney of the old basement kitchen, which runs up the house at that point. I hope I make myself clear?”
+“Yes, yes﻿—get on. Make your story short.”
+Wimsey bowed, and, speaking with even greater deliberation than ever, resumed:
+“Now, this interesting list of the Society’s activities which I have had the honour of compiling, is written in a very large book﻿—bigger, even, than Monsieur le President’s ledger which he uses downstairs. (I trust, by the way, madame, that you have borne in mind the necessity of putting that ledger in a safe place. Apart from the risk of investigation by some officious policeman, it would be inadvisable that any junior member of the Society should get hold of it. The feeling of the meeting would, I fancy be opposed to such an occurrence.)”
+“It is secure,” she answered hastily. “*Mon dieu!* get on with your story.”
+“Thank you﻿—you have relieved my mind. Very good. This big book lies on a steel shelf at the back of the inner compartment. Just a moment. I have not described this inner compartment to you. It is six feet high, three feet wide, and three feet deep. One can stand up in it quite comfortably, unless one is very tall. It suits me nicely﻿—as you may see, I am not more than five feet eight and a half. The President has the advantage of me in height; he might be a little cramped, but there would be room for him to squat if he grew tired of standing. By the way, don’t know if you know it, but you have tied me up rather tightly.”
+“I would have you tied till your bones were locked together. Beat him, you! He is trying to gain time.”
+“If you beat me,” said Wimsey, “I’m damned if I’ll speak at all. Control yourself, madame; it does not do to move hastily when your king is in check.”
+“Get on!” she cried again, stamping with rage.
+“Where was I? Ah! the inner compartment. As I say, it is a little snug﻿—the more so that it is not ventilated in any way.
+
+===Chinese===
+
+可那道“外内门”——恕我生造——唯一的用处，就是冒充唯一的内门。而它铰链背后，还藏着另一道门，一扇滑板，嵌进墙体厚处，嵌得那样密，不识货的根本看不见。这道门，我同样留着没关。我们敬爱的一号只需径直穿行，便进了我保险柜的内隔间——顺带一说，那隔间砌在地下室旧厨房的烟道里，烟道顺那一点直贯全宅。我讲清楚了么？”
+“清楚，清楚——往下讲。长话短说。”
+温西一躬，用比先前更从容的语速续道：
+“现在，我有幸编纂的这本会社活动名录，写在一本很大的册子上——比会长先生楼下用的那本账簿还要大。（顺便一句，夫人，想必您没有忘记，那本账簿务必收进稳妥地方。拋开好事警察查抄的风险不谈，落到会社任何下级会员手里，也属不妥。此事若发生，我想大会的舆论是不会答应的。）”
+“收好了，”她急忙答道。“我的上帝！快讲你的故事。”
+“谢谢——您让我宽了心。很好。这本大册子搁在内隔间深处的一块钢架上。且慢。我还没向诸位描述这个内隔间。它高六英尺，宽三英尺，深三英尺。人站在里面相当宽绰，除非个子很高。我进去正合适——诸位看得见，我不过五英尺八英寸半。会长在身高上占我便宜；他也许得稍稍委屈些，站累了也蹲得下。顺带说一句，不知诸位知不知道，你们把我捆得实在太紧了。”
+“我恨不得把你捆到骨头锁死。打他，你们！他在拖时间。”
+“你们要是打我，”温西说，“我就一个字也不说了，说到做到。自制些，夫人；王被将着军的时候，切忌走急棋。”
+“接着讲！”她又跺脚喝道。
+“讲到哪儿了？啊！内隔间。我说过，它有点逼仄——更糟的是，它没有任何通风。
+
+===Original===
+
+Did I mention that the book lay on a steel shelf?”
+“You did.”
+“Yes. The steel shelf is balanced on a very delicate concealed spring. When the weight of the book﻿—a heavy one, as I said﻿—is lifted, the shelf rises almost imperceptibly. In rising it makes an electrical contact. Imagine to yourself, madame; our revered President steps in﻿—propping the false door open behind him﻿—he sees the book﻿—quickly he snatches it up. To make sure that it is the right one, he opens it﻿—he studies the pages. He looks about for the other objects I have mentioned, which bear the marks of fingerprints. And silently, but very, very quickly﻿—you can imagine it, can you not?﻿—the secret panel, released by the rising of the shelf, leaps across like a panther behind him. Rather a trite simile, but apt, don’t you think?”
+“My God! oh, my God!” Her hand went up as though to tear the choking mask from her face. “You﻿—you devil﻿—devil! What is the word that opens the inner door? Quick! I will have it torn out of you﻿—the word!”
+“It is not a hard word to remember, madame﻿—though it has been forgotten before now. Do you recollect, when you were a child, being told the tale of ‘Ali Baba and the Forty Thieves’? When I had that door made, my mind reverted, with rather a pretty touch of sentimentality, in my opinion, to the happy hours of my childhood. The words that open the door are﻿—‘Open Sesame.’ ”
+“Ah! How long can a man live in this devil’s trap of yours?”
+“Oh,” said Wimsey cheerfully, “I should think he might hold out a few hours if he kept cool and didn’t use up the available oxygen by shouting and hammering. If we went there at once, I dare say we should find him fairly all right.”
+“I shall go myself. Take this man and﻿—do your worst with him. Don’t finish him till I come back. I want to see him die!”
+“A moment,” said Wimsey, unmoved by this amiable wish. “I think you had better take me with you.”
+“Why﻿—why?”
+“Because, you see, I’m the only person who can open the door.”
+“But you have given me the word. Was that a lie?”
+“No﻿—the word’s all right. But, you see, it’s one of these new-style electric doors. In fact, it’s really the very latest thing in doors. I’m rather proud of it. It opens to the words ‘Open Sesame’ all right﻿—*but to my voice only*.”
+“Your voice? I will choke your voice with my own hands. What do you mean﻿—your voice only?”
+“Just what I say.
+
+===Chinese===
+
+我提没提过，册子搁在钢架上？”
+“提过。”
+“是。那钢架，架在一具极精密的暗簧上。册子的分量——我说过，是本重的——一被拿起，钢架便几乎无形无迹地翘起。翘起时接通了一处电路。夫人，请您想象：我们敬爱的会长跨进门来——用东西撑住身后的假门——他看见了册子——一把抓起。为验明正身，他翻开——细读。他又四下寻找我提过的其余物件，那些带指纹的东西。而悄无声息地、却极其极其迅速地——您想象得出，不是么？——那扇暗板，被翘起的钢架释放，豹子一般从他身后扑合过来。比喻俗了点，但贴切，您说呢？”
+“我的上帝！哦，我的上帝！”她抬手像要扯下闷死人的面具。“你——你这魔鬼——魔鬼！开那内门的咒语是什么？快说！我要把它从你嘴里抠出来——咒语！”
+“那不是个难记的词，夫人——尽管从前也有人忘过。您可还记得，小时候听人讲过《阿里巴巴与四十大盗》？我定做那道门的时候，心头——依我看，带着一抹相当雅致的怀旧——回到了童年的快乐时光。开门的咒语是——‘芝麻开门。’”
+“啊！在你这魔鬼机关里，人能活多久？”
+“哦，”温西轻快地说，“依我看，他若沉得住气，不靠喊叫捶打耗光现成的氧气，撑上几个钟头不成问题。咱们这就赶去的话，我敢说还能见他囫囵个儿。”
+“我亲自去。把这人带下去——随你们怎么收拾。我回来之前不许弄死他。我要亲眼看他死！”
+“稍等，”温西对这份美意无动于衷。“我看，您最好带我同去。”
+“为什么——为什么？”
+“因为，您瞧，天下能开那道门的，只我一人。”
+“可咒语你已给了我。那是谎话？”
+“不——咒语没错。可是您瞧，这是新式电动门。说实在的，是门中最新的一款。我颇引以为傲。‘芝麻开门’这四个字它确实认——但只认我的嗓音。”
+“你的嗓音？我这就亲手掐了你的嗓音。你什么意思——只认你的嗓音？”
+“就是我说的话。
+
+===Original===
+
+Don’t clutch my throat like that, or you may alter my voice so that the door won’t recognise it. That’s better. It’s apt to be rather pernickety about voices. It got stuck up for a week once, when I had a cold and could only implore it in a hoarse whisper. Even in the ordinary way, I sometimes have to try several times before I hit on the exact right intonation.”
+She turned and appealed to a short, thickset man standing beside her.
+“Is this true? Is it possible?”
+“Perfectly, ma’am, I’m afraid,” said the man civilly. From his voice Wimsey took him to be a superior workman of some kind﻿—probably an engineer.
+“Is it an electrical device? Do you understand it?”
+“Yes, ma’am. It will have a microphone arrangement somewhere, which converts the sound into a series of vibrations controlling an electric needle. When the needle has traced the correct pattern, the circuit is completed and the door opens. The same thing can be done by light vibrations equally easily.”
+“Couldn’t you open it with tools?”
+“In time, yes, ma’am. But only by smashing the mechanism, which is probably well protected.”
+“You may take that for granted,” interjected Wimsey reassuringly.
+She put her hands to her head.
+“I’m afraid we’re done in,” said the engineer, with a kind of respect in his tone for a good job of work.
+“No﻿—wait! Somebody must know﻿—the workmen who made this thing?”
+“In Germany,” said Wimsey briefly.
+“Or﻿—yes, yes, I have it﻿—a gramophone. This﻿—this﻿—*he*﻿—shall be made to say the word for us. Quick﻿—how can it be done?”
+“Not possible, ma’am. Where should we get the apparatus at half-past three on a Sunday morning? The poor gentleman would be dead long before﻿—”
+There was a silence, during which the sounds of the awakening day came through the shuttered windows. A motor-horn sounded distantly.
+“I give in,” she said. “We must let him go. Take the ropes off him. You will free him, won’t you?” she went on, turning piteously to Wimsey. “Devil as you are, you are not such a devil as that! You will go straight back and save him!”
+“Let him go, nothing!” broke in one of the men. “He doesn’t go to preach to the police, my lady, don’t you think it. The President’s done in, that’s all, and we’d all better make tracks while we can. It’s all up, boys. Chuck this fellow down the cellar and fasten him in, so he can’t make a row and wake the place up. I’m going to destroy the ledgers.
+
+===Chinese===
+
+别这样掐我喉咙，不然我的嗓音变了样，门就认不出了。这就对了。它挑嗓音挑得很刁。有一回我感冒，只能用沙哑的气声央告它，它整整一个星期不理不睬。平日里，我也常常要试好几遍，才摸准那个不多不少的声调。”
+她转身求证于身旁一个矮壮汉子。
+“这是真的？可能有这种事？”
+“恐怕千真万确，夫人，”那人客客气气地说。听嗓音，温西断定他是位上等工匠——多半是个工程师。
+“是电气装置？你说得清原理么？”
+“说得清，夫人。它里面某处装有一套麦克风机件，把声音化作一连串振动，牵动一根电针。电针描出正确的纹样，电路便通了，门就开。同样的道理，用光的振动也一样办得到。”
+“用工具砸不开么？”
+“假以时日，能，夫人。但只能砸毁机件——机件多半防护得很严实。”
+“这一点尽管放心，”温西宽慰地插了一句。
+她双手抱住头。
+“我看咱们栽了，”工程师说，语气里对这件漂亮的活计竟带着几分敬意。
+“不——等等！总有人知道——造这东西的工人？”
+“在德国。”温西言简意赅。
+“要不——对，对，有了——留声机。让这——这——让他——替我们把咒语灌进去。快——怎么弄？”
+“办不到，夫人。星期天凌晨三点半，上哪儿找设备去？可怜的先生早就——”
+一阵沉默。苏醒的白昼之声，穿过百叶窗渗进来。远处响起一声车喇叭。
+“我服了，”她说。“只能放了他。给他松绑。”她转向温西，凄惶地说。“你虽是魔鬼，总不至于恶到这一步！你会径直回去救他的，对不对？”
+“放他，放不得！”一条汉子插进来。“夫人，别做梦了，他出去还能不去给警察布道？会长完了，就这么回事，咱们趁早各奔前程。弟兄们，全完了。把这家伙扔地窖里锁好，省得他嚷嚷惊动四邻。我去毁账簿。
+
+===Original===
+
+You can see it done if you don’t trust me. And you, Thirty, you know where the switch is. Give us a quarter of an hour to clear, and then you can blow the place to glory.”
+“No! You can’t go﻿—you can’t leave him to die﻿—your President﻿—your leader﻿—my﻿—I won’t let it happen. Set this devil free. Help me, one of you, with the ropes﻿—”
+“None of that, now,” said the man who had spoken before. He caught her by the wrists, and she twisted, shrieking, in his arms, biting and struggling to get free.
+“Think, think,” said the man with the treacly voice. “It’s getting on to morning. It’ll be light in an hour or two. The police may be here any minute.”
+“The police!” She seemed to control herself by a violent effort. “Yes, yes, you are right. We must not imperil the safety of all for the sake of one man. *He* himself would not wish it. That is so. We will put this carrion in the cellar where it cannot harm us, and depart, every one to his own place, while there is time.”
+“And the other prisoner?”
+“He? Poor fool﻿—he can do no harm. He knows nothing. Let him go,” she answered contemptuously.
+In a few minutes’ time Wimsey found himself bundled unceremoniously into the depths of the cellar. He was a little puzzled. That they should refuse to let him go, even at the price of Number One’s life, he could understand. He had taken the risk with his eyes open. But that they should leave him as a witness against them seemed incredible.
+The men who had taken him down strapped his ankles together and departed, switching the lights out as they went.
+“Hi! Kamerad!” said Wimsey. “It’s a bit lonely sitting here. You might leave the light on.”
+“It’s all right, my friend,” was the reply. “You will not be in the dark long. They have set the time-fuse.”
+The other man laughed with rich enjoyment, and they went out together. So that was it. He was to be blown up with the house. In that case the President would certainly be dead before he was extricated. This worried Wimsey: he would rather have been able to bring the big crook to justice. After all, Scotland Yard had been waiting six years to break up this gang.
+He waited, straining his ears. It seemed to him that he heard footsteps over his head. The gang had all crept out by this time.﻿ ﻿…
+There was certainly a creak. The trapdoor had opened; he felt, rather than heard, somebody creeping into the cellar.
+“Hush!” said a voice in his ear.
+
+===Chinese===
+
+信不过我，可以看着烧。还有你，三十号，你知道开关在哪儿。放我们一刻钟跑路，然后送这地方上西天。”
+“不！你们不能走——不能丢下他死——你们的会长——你们的头儿——我的——我不许这样。放了这魔鬼。来个人，帮我解绳子——”
+“少来这套，”先前说话那汉子说。他攥住她的双腕，她在他怀里尖叫着挣扎，又咬又踢，只想脱身。
+“想想，想想，”甜嗓子男人说。“快天亮了。一两个钟头后就放亮。警察随时会到。”
+“警察！”她似乎狠狠一番自制，才定住神。“是，是，你们说得对。不能为一个人，置全体于险地。他自己也不愿如此。就这样吧。把这腐肉扔进地窖，叫他害不了我们，然后各自趁早散去。”
+“那另一个囚徒呢？”
+“他？可怜的蠢货——他成不了事。他什么都不知道。放了吧。”她轻蔑地答。
+几分钟内，温西便被不由分说地塞进了地窖深处。他有点纳闷。他们不肯放他，哪怕拿一号的命来换——这他明白。这险他是睁着眼冒的。可他们竟肯把他留作指证自己的证人，这就匪夷所思了。
+押他下来的汉子绑住他的脚踝，出门时顺手关了灯。
+“喂！伙计！”温西喊。“一个人坐着怪冷清的。留盏灯行行好。”
+“放心，我的朋友，”回答来了。“你黑不了多久。定时引信已经点上了。”
+另一条汉子开怀大笑，两人一道出去。原来如此。他要同这宅子一起上天。这样一来，会长在被弄出来之前必定死透了。这让温西很懊恼：他本更想把这条巨鳄绳之以法。毕竟，苏格兰场等了六年，就为端掉这一伙。
+他等着，竖起耳朵。头顶上似乎有脚步。匪徒们此刻该都溜光了。……
+确有一声吱呀。活板门开了；与其说听见，不如说感觉到，有人爬进了地窖。
+“嘘！”耳边一个声音说。
+
+===Original===
+
+Soft hands passed over his face, and went fumbling about his body. There came the cold touch of steel on his wrists. The ropes slackened and dropped off. A key clicked in the handcuffs. The strap about his ankles was unbuckled.
+“Quick! quick! they have set the time-switch. The house is mined. Follow me as fast as you can. I stole back﻿—I said I had left my jewellery. It was true. I left it on purpose. *He* must be saved﻿—only you can do it. Make haste.”
+Wimsey, staggering with pain, as the blood rushed back into his bound and numbed arms, crawled after her into the room above. A moment, and she had flung back the shutters and thrown the window open.
+“Now go! Release him! You promise?”
+“I promise. And I warn you, madame, that this house is surrounded. When my safe-door closed it gave a signal which sent my servant to Scotland Yard. Your friends are all taken﻿—”
+“Ah! But you go﻿—never mind me﻿—quick! The time is almost up.”
+“Come away from this!”
+He caught her by the arm, and they went running and stumbling across the little garden. An electric torch shone suddenly in the bushes.
+“That you, Parker?” cried Wimsey. “Get your fellows away. Quick! the house is going up in a minute.”
+The garden seemed suddenly full of shouting, hurrying men. Wimsey, floundering in the darkness, was brought up violently against the wall. He made a leap at the coping, caught it, and hoisted himself up. His hands groped for the woman; he swung her up beside him. They jumped; everyone was jumping; the woman caught her foot and fell with a gasping cry. Wimsey tried to stop himself, tripped over a stone, and came down headlong. Then, with a flash and a roar, the night went up in fire.
+---
+Wimsey picked himself painfully out from among the debris of the garden wall. A faint moaning near him proclaimed that his companion was still alive. A lantern was turned suddenly upon them.
+“Here you are!” said a cheerful voice. “Are you all right, old thing? Good lord! what a hairy monster!”
+“All right,” said Wimsey. “Only a bit winded. Is the lady safe? H’m﻿—arm broken, apparently﻿—otherwise sound. What’s happened?”
+“About half a dozen of ’em got blown up; the rest we’ve bagged.” Wimsey became aware of a circle of dark forms in the wintry dawn. “Good Lord, what a day! What a comeback for a public character! You old stinker﻿—to let us go on for two years thinking you were dead!
+
+===Chinese===
+
+一双柔软的手抚过他的脸，又在他周身摸索。腕上一凉，是钢。绳索松开，褪落。钥匙在手铐里咔哒一响。脚踝上的皮带解了。
+“快！快！他们装了定时开关。宅子埋了炸药。跟上我，越快越好。我溜回来的——我说落了首饰。是真话。我故意留下的。必须救他——只有你办得到。快。”
+血液涌回捆麻了的双臂，疼得温西踉踉跄跄，跟着她爬进楼上房间。一转眼，她已推开百叶、敞开窗户。
+“去吧！放他出来！你答应？”
+“答应。同时奉劝一句，夫人，这宅子已被包围。我的柜门一关，便发出信号，我的仆人即刻去了苏格兰场。你的朋友们都落网了——”
+“啊！可你得走——别管我——快！时间快到了。”
+“离这儿远点！”
+他拽住她的手臂，两人连跑带绊地穿过小花园。一柄电筒在灌木丛里骤然亮起。
+“是你么，帕克？”温西喊。“带你的人撤。快！房子马上就上天。”
+花园里霎时挤满了叫喊奔跑的人。温西在黑暗中跌跌撞撞，一头撞上院墙。他跃起攀住墙头，撑起身子，双手摸索那女子，把她拽上墙并肩。两人跳下；人人都在跳；女子绊了脚，一声抽气般的惊叫跌倒。温西想收步，让石头绊了个正着，一头栽倒。随后，一道闪光一声巨响，黑夜在烈火中升腾。
+---
+温西从花园断墙的瓦砾里疼得龇牙咧嘴地爬起来。身旁微弱的呻吟表明同伴还活着。一盏提灯蓦地照向他们。
+“可找着你们了！”一个欢快的声音说。“没事吧，老伙计？好家伙！好一只毛怪！”
+“没事，”温西说。“就是岔了气。这位夫人没事吧？嗯——胳膊断了，看样子——旁的都囫囵。情况怎么样？”
+“炸死了约莫半打，其余全兜住了。”冬日的晨光里，温西看清了四下一圈黑影。“老天爷，多么风光的一天！公众人物这么个复出法！你这老混蛋——让我们整整两年当你死透了！
+
+===Original===
+
+I bought a bit of black for an armband. I did, really. Did anybody know, besides Bunter?”
+“Only my mother and sister. I put it in a secret trust﻿—you know, the thing you send to executors and people. We shall have an awful time with the lawyers, I’m afraid, proving I’m me. Hullo! Is that friend Sugg?”
+“Yes, my lord,” said Inspector Sugg, grinning and nearly weeping with excitement. “Damned glad to see your lordship again. Fine piece of work, your lordship. They’re all wanting to shake hands with you, sir.”
+“Oh, Lord! I wish I could get washed and shaved first. Awfully glad to see you all again, after two years’ exile in Lambeth. Been a good little show, hasn’t it?”
+“Is he safe?”
+Wimsey started at the agonised cry.
+“Good Lord!” he cried. “I forgot the gentleman in the safe. Here, fetch a car, quickly. I’ve got the great big top Moriarty of the whole bunch quietly asphyxiating at home. Here﻿—hop in, and put the lady in too. I promised we’d get back and save him﻿—though” (he finished the sentence in Parker’s ear) “there may be murder charges too, and I wouldn’t give much for his chance at the Old Bailey. Whack her up. He can’t last much longer shut up there. He’s the bloke you’ve been wanting, the man at the back of the Morrison case and the Hope-Wilmington case, and hundreds of others.”
+---
+The cold morning had turned the streets grey when they drew up before the door of the house in Lambeth. Wimsey took the woman by the arm and helped her out. The mask was off now, and showed her face, haggard and desperate, and white with fear and pain.
+“Russian, eh?” whispered Parker in Wimsey’s ear.
+“Something of the sort. Damn! the front door’s blown shut, and the blighter’s got the key with him in the safe. Hop through the window, will you?”
+Parker bundled obligingly in, and in a few seconds threw open the door to them. The house seemed very still. Wimsey led the way to the back room, where the strong room stood. The outer door and the second door stood propped open with chairs. The inner door faced them like a blank green wall.
+“Only hope he hasn’t upset the adjustment with thumping at it,” muttered Wimsey. The anxious hand on his arm clutched feverishly. He pulled himself together, forcing his tone to one of cheerful commonplace.
+“Come on, old thing,” he said, addressing himself conversationally to the door. “Show us your paces. Open Sesame, confound you.
+
+===Chinese===
+
+我还真买了一截黑纱戴袖章。真的，真买了。除了邦特，还有人知道么？”
+“只有我母亲和妹妹。我立了秘密信托——你知道，就是交给遗嘱执行人那种东西。只怕往后跟律师们有得纠缠，证明我是我。喂！那不是萨格兄么？”
+“是，爵爷，”萨格探长咧着嘴，激动得几乎落泪。“又见到爵爷，真是高兴坏了。漂亮活儿，爵爷。大伙儿都等着同您握手呢，先生。”
+“哦，老天！但愿能先洗把脸刮个胡子。兰贝斯流放两年，再见诸位，高兴得很。这出小戏唱得不赖吧？”
+“他还活着么？”
+温西被那声惨叫惊得一激灵。
+“老天爷！”他喊。“我把柜子里那位先生忘了。来人，找辆车，快。我把这窝里的总头号莫里亚雷，安安静静闷在家里呢。上车——夫人也一起。我答应了赶回去救他——不过”（后半句凑在帕克耳边说完）“杀人罪的指控怕也少不了，老贝利的官司，我不看好他的活路。快开车。他在里头撑不了多久了。他就是你们要的那号人——莫里森案、霍普-威尔明顿案，还有几百桩案子的幕后。”
+---
+车停在兰贝斯宅门前时，寒冷的清晨已把街道染灰。温西搀着那女子下车。面具已摘，露出她的脸——憔悴、绝望，因恐惧和疼痛而惨白。
+“俄国人，嗯？”帕克在温西耳边低语。
+“差不多吧。见鬼！前门被风吹得锁死了，钥匙在那家伙身上，还锁在柜子里。翻窗进去，劳驾？”
+帕克痛快地翻了进去，几秒钟后替他们敞开正门。宅子里一片死寂。温西领路进了后屋，保险库立在那里。外门和第二道门用椅子撑开着。内门迎着他们，像一堵光秃秃的绿墙。
+“只盼他没把它捶得走了调，”温西咕哝。臂上那只焦灼的手滚烫地攥紧。他定了定神，把声调强拉回轻快的家常。
+“来吧，老伙计，”他对着那扇门家常地攀谈。“露一手瞧瞧。芝麻开门，你这作死的。
+
+===Original===
+
+Open Sesame!”
+The green door slid suddenly away into the wall. The woman sprang forward and caught in her arms the humped and senseless thing that rolled out from the safe. Its clothes were torn to ribbons, and its battered hands dripped blood.
+“It’s all right,” said Wimsey, “it’s all right! He’ll live﻿—to stand his trial.”
+
+===Chinese===
+
+芝麻开门！”
+绿门倏地滑进墙里。女子抢上前，一把抱住从柜中滚出的那团蜷缩不省人事的东西。它的衣裳成了碎条，血肉模糊的双手滴着血。
+“没事了，”温西说，“没事了！他会活下去的——好出庭受审。”
+
+## Solution to the Crossword in Uncle Mealager’s Will / 米拉格叔叔遗嘱中填字游戏的答案
+===Original===
+
+
+
+===Chinese===
+
+米拉格叔叔遗嘱中填字游戏的答案
+
+## List of Illustrations / 插图列表
+===Original===
+
+1. A crossword puzzle grid with rows numbered with Arabic numerals and columns numbered with Roman numerals. Most cells are black or white, but some additional reddish cells create a square pattern midway to the center of the puzzle.
+2. A sketch map of the area near the parish church of Little Doddering. North is to the left, south to the right. At top left is Mortimer’s house and the village of Abbott’s Bolton; middle left is the village of Frimpton. At the center bottom of the map is the village of Petering Friars. Little Doddering, with its old priory is at the right of the map, across the road from the War Memorial. Bridle paths connect Mortimer’s house to a barn and then to Dead Man’s Post, Little Doddering, Petering Friars and the road to Lympton.
+3. A page from Münster’s Cosmographia Universalis, showing a fanciful map of the discoveries in the New World made by Christopher Columbus. Overwritten on the map are the words: “Hic in capite draconis ardet perpetuo Sol.”
+4. A crossword puzzle grid with the solution filled in. Revealed on the reddish cells are the words TESTAMENT, VERSICLES, CANTICLES and THIRTYONE.
+
+===Chinese===
+
+1. 一幅填字游戏网格，行以阿拉伯数字编号，列以罗马数字编号。格子大多为黑或白，另有若干淡红色格子，在拼图半途向中心处构成一个方形图案。
+2. 小多德林（Little Doddering）教区教堂附近的示意地图。左为北，右为南。左上方是莫蒂默（Mortimer）的宅子和阿博茨博尔顿（Abbott's Bolton）村；左中部是弗林普顿（Frimpton）村。地图底部中央是皮特林修士村（Petering Friars）。小多德林及其古老的小修道院在地图右侧，与战争纪念碑隔路相望。马道把莫蒂默的宅子连到一座谷仓，再连到死人桩（Dead Man's Post）、小多德林、皮特林修士村和通往林普顿（Lympton）的大路。
+3. 明斯特（Münster）《宇宙通志》（Cosmographia Universalis）的一页，绘有一幅关于克里斯托弗·哥伦布新大陆发现的想象地图。地图上覆写着一行字：“Hic in capite draconis ardet perpetuo Sol（在龙头之处，太阳永燃）。”
+4. 一幅已填入答案的填字游戏网格。淡红色格子上显现出 TESTAMENT（遗嘱）、VERSICLES（短颂）、CANTICLES（颂歌）与 THIRTYONE（三十一）四个词。

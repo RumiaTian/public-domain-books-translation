@@ -1,11 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-1. Marriage portions. ↩︎
-
-===Chinese===
-1. 嫁妆（marriage portions）。 ↩︎
-
 ## There Is No Life or Death / 没有生，也没有死
 
 ===Original===
@@ -91,3 +83,11 @@ There is no Life or Death,
 而温驯之物
 
 没有浩瀚。
+
+## Endnotes / 尾注
+
+===Original===
+1. Marriage portions. ↩︎
+
+===Chinese===
+1. 嫁妆（marriage portions）。 ↩︎

@@ -11,8 +11,6 @@
 
 ## I /
 
-## I /
-
 ## I / 
 ===Original===
 
@@ -328,8 +326,6 @@ Clarke had tried his best to disbelieve it all, but at the end of the account, a
 魔鬼成了肉身。人成了人。
 
 ## III / III
-
-## III /
 
 ## III /
 

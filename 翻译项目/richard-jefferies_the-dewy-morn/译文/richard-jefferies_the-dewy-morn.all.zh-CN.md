@@ -1,1861 +1,11 @@
-### I / 一
+## Volume I / 第一卷
 ===Original===
 
-Felise drove rapidly out of the town, and as she passed glanced carelessly once more at the brilliant flowers in the bow-window.
-“Ah, she knows I live here﻿—she is triumphing over me!” said Rosa to herself, writhing, the cruel fangs of jealousy striking deeply into her. Rosa went to the mirror, looked at herself, and turned away trembling. The truth went home to her like a thrust from a poniard﻿—she had but prettiness, her rival was beautiful. It was a beauty with which competition was impossible.
-Till now the poor girl had held on to a secret hope; in time, long time, still perhaps in time, some remembrance of the face he once praised, some memory of the features which had once delighted him might move Martial, might bring him repentant to her side.
-He had tired of her face; well, in time he might tire of another’s face. After all, the other was only a woman like herself.
-This woman was not like herself.
-Rosa recognised it in a moment. A woman can see a woman so clearly﻿—faults, excellences, details, all are so clear to her. Rosa recognised the loveliness of the face, the nobleness of the proportioned head, the form, the very way she sat in the plain, old-fashioned pony-carriage was sufficient. This woman was not like herself. This was a woman with whom she could never enter into competition.
-Martial was gone from her forever. No use any more to cultivate these poor flowers, to watch him passing once now and then; all was over.
-The bitter tears flowed, and were not checked; the brave woman who had borne up against all else broke down utterly now.
-She could not have put it into words, but she felt that she was fighting against something stronger than human beings﻿—against an influence﻿—a power which directed circumstances against her. It was not her own fault, not even her lack of singular and exceptional loveliness, not Martial’s fickleness; it was the irresistible Event which decides life. For all might have been﻿—all would have been well had not Felise existed.
-The fact of Felise’s existence﻿—her birth, her life, her breathing existence at that moment﻿—was the cruel fact that sternly shut her out from happiness. Nothing that Felise had done﻿—no act of hers﻿—simply because she was; that was enough.
-Rosa was weeping the iron tyranny of the universe﻿—of the laws of life which decree pain and unhappiness for no cause whatsoever upon those whom chance selects.
-Rosa had done no wrong﻿—why should she suffer? There never lived a better woman; yet she was punished and tortured to the very heart’s core.
-Human dramatists arrange for all their characters to find happiness in the end. If there be any difficulty someone transfers his or her love with the greatest facility to another person; and thus being all paired off, they dance down the stage to the tune of “Sir Roger de Coverley.”
-The drama of real life never ends like this. Someone has to suffer﻿—always someone has to suffer.
-The old Greeks dwelt on the tendency of human affairs to drift downwards irresistibly to unhappiness. Guilt﻿—that is, untoward and often involuntary actions﻿—pulls generation after generation heavily as lead down, down, down. Sophocles, Aeschylus﻿—take which you will, still the same thought pervades their sculptured groups (for they are sculptured in words, nude, noble, unhappy). Grief falls upon human beings as the rain, not selecting good or evil, visiting the innocent, condemning those who have done no wrong.
-Rosa, presently becoming calmer, began to reflect, and thought how admirably this beautiful woman would fit in with those poetical fancies of Martial. She had listened to him unmoved; she knew she did not care for these delicate sentiments﻿—these dreams of the imagination. If only she could have taken an interest in them, perhaps this might have been averted. Martial doubtless had at last found that she was not the ideal goddess of his fancy.
-But this woman﻿—this Felise, with her features, her beautiful head, her form﻿—this was the ideal Martial imagined. To her he would joyfully transfer his poetical reveries; and to her, Rosa owned bitterly to herself﻿—to her they were fitted.
-Another mood, and now losing touch of the deep chords of life which dignified her sorrow, Rosa fell to the level of a mere woman. Martial had not been taken from her by fair means﻿—he had been inveigled, trapped with golden hair, with sweet, false smiles, warm hints of unutterable love. Shameless coquetry﻿—she could see it all﻿—bold advances. How should a man distinguish the false from the true?
-A man was so easily beguiled﻿—a man could not see a woman as a woman saw her. These trickeries and soft enchantments﻿—so bold and obvious to a woman﻿—to a man were real. It was a shame. She was indignant he should have been so deceived. For doubtless with this creature’s singular outward loveliness there went a corresponding degree of evil fascination.
-Rosa hated her as a jealous woman only can hate. Felise’s meanness was even worse than her shamelessness. Rosa easily learned from the merchant that Goring was by no means well-to-do; this penniless wretch, then, was in reality aiming at Martial’s house and home far more than at him. It was simply disgusting. Rosa felt righteous in her own ample dower.
+
 
 ===Chinese===
 
-费丽丝（Felise）赶着车疾速驶出镇子，经过时又漫不经心地瞥了一眼凸窗里那簇鲜艳夺目的花。
-「啊，她知道我住在这儿——她这是在向我耀武扬威！」罗莎（Rosa）暗自说道，心如刀绞，妒忌的毒牙深深咬进她的心。罗莎走到镜前，端详着自己，随即颤抖着转过身去。真相像匕首一击般刺进她的心——她只有几分姿色，而她的对手却是真正的美人。那是一种根本无从抗衡的美。
-直到此刻，这可怜的姑娘心里还偷偷存着一丝指望：日子久了，很久很久以后，也许还来得及，他记起那张他曾赞美的脸，忆起那副曾令他心醉的眉目，或许会为之动容，或许会幡然悔悟，回到她身边。
-他已经厌倦了她的脸；好吧，日子久了他也会厌倦另一张脸。说到底，对方不过是个和她一样的女人。
-这个女人却和她不一样。
-罗莎一眼就看出来了。女人看女人最是分明——缺点、长处、一颦一笑的细节，在她眼里纤毫毕现。罗莎看清了那张脸的动人，那颗匀称头颅的高贵，那副身段——单看她坐在那辆朴素的老式小马车里的姿态，就已经足够说明一切。这个女人和她不一样。这是一个她永远无法与之争胜的女人。
-马夏尔（Martial）永远地离开她了。再侍弄这些可怜的花也没有用了，再守着他偶尔经过也没有用了；一切都完了。
-苦涩的泪水夺眶而出，再也止不住；这个在一切别的关头都挺得住的坚强女人，此刻彻底垮了。
-她说不出个所以然来，但她感到自己在与某种比人更强大的东西抗争——与一种无形的影响抗争——与一种操纵着世事与她作对的力量抗争。这不是她的过错，甚至也不是她缺少那种出众绝伦的美貌，更不是马夏尔的薄情；这是决定人生的不可抗拒的命数。因为本可以一切都好——若不是费丽丝存在，一切本都会好好的。
-费丽丝存在着——她的降生、她的生命、她此刻正呼吸着的存在——这一事实，便是把她狠狠关在幸福门外的残酷事实。不是费丽丝做过什么——不是她的任何举动——只因她存在着；这就够了。
-罗莎哭的是宇宙的铁腕专横——哭的是那些生命的法则：它们毫无缘由地降下痛苦与不幸，落在谁头上，全凭偶然点选。
-罗莎没有做错什么——凭什么要她受苦？天底下再没有比她更好的女人了；然而她却受着惩罚，被折磨到心的最深处。
-人间的戏剧家总要安排笔下所有人物到头来都寻得幸福。若有什么为难之处，便让谁轻而易举地把爱情转付他人；于是人人配了对，踏着《罗杰·德·科弗利爵士》的舞曲，双双对对舞着退下场去。
-真实人生的戏剧从不这样收场。总得有人受苦——总得有人受苦。
-古希腊人反复吟咏着人事不可抗拒地向不幸沉沦的趋势。罪愆——也就是种种逆忤的、往往并非出于本心的行为——像铅块一般，拖着一辈又一辈人往下沉，沉，沉。索福克勒斯、埃斯库罗斯——随你挑哪一个，他们的文字群像中贯穿着同一种思想（因为那是以文字雕成的群像，赤裸、高贵而不幸）。忧患降临于人，如同降雨，不问善恶，造访无辜，惩罚无过之人。
-罗莎渐渐平静下来，开始思索，心想这位美人多么天造地设地配得上马夏尔那些诗意的遐想。她从前听他倾吐这些时无动于衷；她知道自己并不喜欢那些细腻的情思——那些想象中的幻梦。倘若她当初能对这些生出一点兴致，今日之事或许还能避免。马夏尔无疑终究发现，她并非他幻想中那位理想的女神。
-而这个女人——这个费丽丝，她的眉目、她秀美的头颅、她的身段——这正是马夏尔想象中的理想。他会满心欢喜地把他的诗情遐想倾注到她身上；而她——罗莎痛苦地暗自承认——正是这一切的绝配。
-又是一阵心绪翻涌，如今失了那为她悲伤平添庄严的人生深沉琴音，罗莎跌落成一个寻常妇人的水准。马夏尔不是被人凭正当手段从她身边夺走的——他是被诱骗走的，被一头金发织成的罗网困住的，被甜蜜而虚伪的笑、被炽热地暗示着难以言表之爱的眼波迷住的。无耻的卖弄风情——她全都看得清楚——还有大胆的挑逗。男人又如何分辨得出真假呢？
-男人太容易上当了——男人看不透女人，女人却看得透女人。这些伎俩、这些软绵绵的迷魂阵——在女人眼里那样露骨、那样明显——在男人眼里却都是真的。真是无耻。她为他受骗如此之深而愤愤不平。因为毫无疑问，这尤物出众的姿色之下，必伴着相应的邪恶魅惑。
-罗莎恨她，恨得只有妒火中烧的女人才恨得出。费丽丝的卑鄙比她的无耻更甚。罗莎轻而易举地从那商人处打听到，戈林（Goring）家远谈不上殷实；原来这身无分文的家伙，实际上图的与其说是马夏尔这个人，不如说是他的宅子和家业。简直令人作呕。罗莎想到自己丰厚的嫁妆，只觉理直气壮。
-
-### II / 二
-===Original===
-
-Felise was not long reaching home, and Abner came to take charge of the pony. She asked him to meet her that evening at seven o’clock at Mr. Godwin’s, just outside in the path, and not to mention to anyone that he was going there. The good-natured, loyal fellow promised to do so; it was indeed a pleasure to him to do anything for her.
-Upstairs in her room Felise printed a few words with pen and ink on a slip of notepaper, so that the writer could not be guessed from the handwriting; and then waited till seven, which hour she had chosen because Abner would have finished his work.
-He was waiting for her just outside Godwin’s premises, ready to do her bidding, let it be what it might.
-“Here is the money,” said Felise, handing a bag heavy with gold to Robert Godwin in the little side parlour to which he had conducted her.
-They were alone. Robert counted it methodically, and began to write a receipt.
-“Do not put my name in the receipt,” said Felise, a sudden thought occurring to her.
-Robert did as he was bid, and omitted the name. The receipt simply ran, “Received £70 for the bay horse, Ruy.﻿—﻿Robert Godwin.”
-“Now give me the horse,” said she, taking up the paper.
-“Tonight? I will have him groomed and sent over﻿—”
-“No, no﻿—now. Come,” rising and going to the door.
-Robert could not refuse. He walked as slowly as he could, wishing to make her stay as long as possible, for she came and went like the wind. Felise with her own hand took Ruy’s halter﻿—he was nothing loth to come with her, remembering the apples﻿—and led him towards the gate.
-“But you will permit me to help you; let me go with you﻿—”
-“There is no need; I have Abner waiting outside.”
-Robert Godwin’s face at the name became black as night; he said not another word, but merely accompanied her to the gate, and raised his hat in silence.
-Felise did not relinquish her hold of the halter, though Abner immediately joined her, till a turn of the lane hid them from Robert Godwin’s view.
-“Abner,” said Felise, stopping, “I think﻿—I believe you would be true to me.”
-“That indeed I would, miss!” His blue eyes lit up, and his countenance grew for the moment handsome with earnestness.
-“I want you to do something for me, and not to tell a single person﻿—not one, mind﻿—not even your sweetheart.”
-Abner grew red﻿—Felise did not know whether he had or had not a sweetheart. His face looked guilty.
-“I won’t tell nobody﻿—not a word, miss; bless you, you may be sure of I.”
-“I believe I may.” She took the receipt for Ruy, and doubled it up inside the slip of paper with the printed message in the form of a note, and gave it to Abner.
-“I want you to take this horse over to the Manor House, and leave him in Mr. Barnard’s stables; and then go up to the house and see him﻿—wait till you do see him﻿—and give him the note, and come away without a word. Don’t answer a single question; if he asks any, if anyone asks any﻿—say﻿—let me see﻿—say﻿—say, another man gave you sixpence to bring the horse because he was tired. On the road you met him, you know, by chance, and so you don’t know anything.”
-“All right, miss; I’ll tell ’em a tale﻿—never fear.”
-“And then I shall want to know if you have done it; but I don’t want you to call at our house﻿—ah! what is that tune you are always whistling?”
-“ ‘Jump Into the Wagon’?”
-“Yes, ‘Phyllis Dear’﻿—that’s it. Now, when you come back, stop outside our gate and whistle it as hard as you can, and I shall understand.”
-“So I will.”
-“I shall have two shillings on Saturday, and you shall have them.”
-“No, miss; if you please, I don’t want no money﻿—you have a-been terrable good to our folk.”
-“But you shall have the two shillings.”
-“Bless you, miss, sixpence will be aplenty for such a little job as this here!”
-“Well, well! wait till Saturday,” said Felise, determined he should have the two shillings all the same. “Now, you’re sure you quite understand?”
-“I understands; all right, miss; I shall do it famous.” He touched his cap and started.
-Felise watched him and Ruy till they turned the corner, and then returned home. She found Mr. Goring in some anxiety about Mary Shaw, who had had a fainting-fit and was lying on the sofa. Felise ran to her side and found poor Mary, usually red as a peony, as white as a sheet; she had fainted all at once as she was running in from the garden, hearing Mr. Goring call.
-“And you fell upstairs yesterday.”
-“That’s lucky,” said Mary, with a faint smile.
-“And you’re always complaining of a pain in your side.”
-“It’s nothing﻿—it’s the heat﻿—and I ate too many cherries.”
-“Well, if it happens again you must see the doctor.”
-At which terrible word Mary burst into tears.
-“Oh, don’t you let I see the doctor﻿—now don’t you! I should die of fright, I knows I should; you don’t mean that now﻿—do you, now? Say as you don’t mean it. I can’t abear no doctors.”
-To pacify her, for she was trembling all over, Felise promised that the doctor should not be called in unless it was a very bad case indeed.
-Quite suddenly Mary sat up, and declared she felt as well as ever; and certainly her colour began to return, and she laughed at her tumbling down.
-“I fell﻿—whop! like a sack out of window﻿—like them sacks the miller pitches out of his window into a cart.”
-In ten minutes she was humming merrily as she went about the house. But these little incidents made Felise fear that the girl﻿—to whom she was much attached﻿—had overgrown herself, and that in spite of her stoutness and rosiness she was not really very strong. She was remarkably timid, but all cottage folk (and indeed most country people) dislike the idea of a doctor because they seldom resort to one except in serious illness, and the doctor is associated with great troubles.
-After awhile Abner reflected that the horse might as well carry him, and by the help of a gate got on Ruy’s back, and so arrived very pleasantly at the Manor House. There was but one labourer about, who showed him the stable, and whose questions he easily parried. He had, however, to wait some time for Martial, and spoke to him at last at the porch; Martial, who was not in a good-humour, thrust the note in his pocket on hearing no answer was expected, and thought no more about it, supposing it to be some trifling business. Some hours consequently elapsed before he opened it; he remembered it just as he was about to retire.
-The note contained the printed message: “One who thinks of you returns you your favourite,” and the receipt for Ruy, £70, signed Robert Godwin.
-Martial rushed to the stable, and there found his favourite comfortably munching in his old stall. His surprise and delight were about equal. He stayed with Ruy a long time, wondering who it could have been who had made him this magnificent present. Young as he was, it was years now since he had received the least kindness from anyone; the mercenary manner in which the old merchant had broken off the engagement with Rosa on finding out his poverty was not calculated to increase his faith in the generosity of the world generally.
-The note itself gave him no clue; the letters might have been printed by a man or woman﻿—indeed, by a child; the watermark, as he held the strip up to the lantern, was partly visible, but the same watermark is impressed on tons of paper. From the labourer who had received the horse not the slightest information could be obtained, and the messenger who had brought him had disappeared hours ago. It was dark when the man gave him the note, and he would not know him again; indeed, he had taken no notice of him whatever.
-Robert Godwin could tell him, no doubt; but Martial instantly decided that Robert Godwin would shut his lips and absolutely refuse. He knew the man too well. It could only have been﻿—it must have been one or other of those wealthy London friends who had petted him in boyhood, and deserted him when of an age to appreciate assistance. They had not then forgotten him.
-With this conclusion Martial returned to bed, but woke up in the night with the sudden thought that it was Rosa. She had plenty of money; she knew how fond he was of Ruy; she had bought him back. He jumped up and partly dressed; he was so annoyed at the thought that he was ready to return Ruy that very night to Godwin. It would look rather absurd riding over to Godwin’s at three in the morning, so he decided to wait till breakfast. By breakfast-time, after a look at Ruy and at the downs they had so often breasted together, his attachment for the horse conquered his pride; he could not send him away.
-His cousins had of course heard of the mysterious return of Ruy, and plied him with questions. Martial did not show them the note, but could not conceal the facts. “It was Rosa, of course,” they said. “What a dear good girl she is, and what a time it is since we have seen her! We must go and call on her.”
-Martial left the room in anger. He saddled Ruy; yet even the freshness and beauty of the morning, and the pleasure of riding his favourite once more, could not overcome the bitterness of the thought that he owed that delight to Rosa. So entirely had his nature turned against the woman he once adored.
-“Wait for the Wagon” echoed in the stillness of the night round the gables of Beechknoll﻿—the jolly old tune, mellow and loud. Three times Abner whistled it, and Felise, listening in her chamber, knew that Martial had received the horse. Someone else heard the tune too; a window was gently opened, and a low voice called:
-“Good night, Ab.”
-“Night, you,” said Abner, stumping on down the road.
-
-===Chinese===
-
-费丽丝（Felise）没多久便到了家，阿布纳（Abner）过来照管她的小马。她请他当晚七点到戈德温先生家外头的小路上等她，并叮嘱他不要对任何人提起要去那儿。这个好心的忠厚汉子一口答应；能为她效点劳，在他实在是件乐事。
-上楼回到自己房里，费丽丝用钢笔墨水在一张便笺上一笔一画印下寥寥数字，叫人无从由笔迹猜出写信的人；随后便一直等到七点——选这个时辰，是因为阿布纳那时已收了工。
-他正在戈德温家的院外候着她，无论她吩咐什么，都乐意照办。
-“钱在这儿。”费丽丝说着，把一袋沉甸甸的金币递给罗伯特·戈德温（Robert Godwin），就在他引她进去的那间小侧厅里。
-屋里只有他们两个。罗伯特一板一眼地把钱数过，动手写起收据。
-“收据上别写我的名字。”费丽丝忽然想到一件事，说道。
-罗伯特依言照办，略去了名字。收据上只有一句：“今收到枣红马鲁伊价款70英镑。——罗伯特·戈德温”
-“现在把马给我。”她拿起收据说。
-“今晚就要？我让人把它梳洗好送过去——”
-“不，不——现在就要。走。”她起身走向门口。
-罗伯特无法拒绝。他走得尽量地慢，想让她多留片刻，因为她来去就像一阵风。费丽丝亲手牵起鲁伊（Ruy）的笼头——那马儿惦记着先前吃过的苹果，倒很乐意跟她走——径直把它牵向大门。
-“可总得容我帮帮你；让我送你——”
-“用不着；阿布纳在外面等着我。”
-一听这名字，罗伯特·戈德温的脸色顿时黑得像夜。他一言不发，只把她送到大门口，默默举帽致意。
-阿布纳随即上前接应，费丽丝却仍不松开笼头，直到车道一拐弯，把两人挡在罗伯特·戈德温的视线之外。
-“阿布纳，”费丽丝停住脚，“我想——我相信你待我是忠心的。”
-“那可不，小姐！”他蓝眼睛倏地一亮，一脸的热切，一时之间竟显出几分英俊来。
-“我要你替我做件事，一个字也不许对人讲——谁都不行，记住——连你的心上人也不行。”
-阿布纳涨红了脸——费丽丝原不知道他到底有没有心上人。他那张脸倒像是心虚了。
-“俺谁也不告诉——一个字也不说，小姐；上帝保佑您，您尽管放心俺。”
-“我想我是可以放心。”她把鲁伊的收据折小，夹进那张印着字迹的纸里，折成信函模样，交给阿布纳。
-“我要你把这匹马牵到庄园宅邸去，安置在巴纳德（Barnard）先生的马厩里；然后上正屋见他——一定要等到见着他——把字条交给他，一句话不说就回来。什么问题也别答；他要是问，不管谁问——就说——让我想想——就说——半道上有个赶路的乏了，出六便士托你把马牵来。你是碰巧在路上遇上他的，明白吧，旁的你一概不知。”
-“成，小姐；俺给他们编个说法——您甭担心。”
-“回头我还得知道你办妥了没有；可我不想让你上我家来——啊！你老吹的那支曲子叫什么来着？”
-“《跳上马车》？”
-“对，《菲莉斯亲爱的》——就是这支。那么你回来的时候，就在我家大门口外头使劲吹这调子，我就明白了。”
-“俺一定吹。”
-“星期六我能拿到两先令，都归你。”
-“不成，小姐；谢谢您了，俺不要钱——您待俺们一家子实在好得很。”
-“可这两先令你是一定要收的。”
-“上帝保佑您，小姐，这么点儿小事，六便士就足足有余了！”
-“好吧，好吧！那就等星期六再说。”费丽丝嘴上应着，心里已打定主意，这两先令无论如何都得给他。“那么，你确实听明白了？”
-“俺明白；放心吧小姐；俺保管办得漂漂亮亮。”他碰了碰帽檐，动身走了。
-费丽丝望着他和鲁伊转过街角，方才回家。她发现戈林（Goring）先生正为玛丽·肖（Mary Shaw）的事犯愁：姑娘晕厥了一阵，正躺在沙发上。费丽丝奔到她身边，只见平日里红得像朵芍药的可怜玛丽，此刻白得像张纸；她是听见戈林先生叫唤、从园子里往屋里跑时猛地晕倒的。
-“你昨天还从楼梯上摔下来。”
-“那算走运了。”玛丽淡淡一笑。
-“你还总说胁边疼。”
-“没什么——是天太热——再就是樱桃吃多了。”
-“要是再犯，你就得去看大夫。”
-一听这可怕的字眼，玛丽顿时放声大哭。
-“哎呀，千万别叫俺去看大夫——可别啊！俺会吓死的，俺知道自己会；您不是当真的吧——是吧，嗯？您说说您不是当真的。俺可受不得大夫。”
-见她浑身发抖，费丽丝为安她的心，答应除非当真病得凶险，决不请大夫。
-冷不丁地，玛丽坐起身来，一口咬定自己跟平常一样好好的；她的气色果真渐渐回转，还笑起自己摔的那一跤。
-“俺摔下去——扑通！像一口袋东西从窗户里扔出来——像磨坊主从窗口往车里甩的那些麻袋。”
-十分钟后，她已满屋子转着、轻快地哼起曲子来。可这些小小的变故让费丽丝心里发沉——她实在疼这姑娘——只怕她是长过了头、撑不住自己：别看她身板壮实、脸色红润，其实底子并不硬朗。她胆子又特别小；而庄稼人家（其实多数乡下人都如此）一想到大夫就发怵，因为除非病得厉害，他们轻易不求医，大夫在他们的念想里总是同大灾大难连在一处。
-且说阿布纳走了一程，寻思这马横竖要跑一趟，不如驮上自己，便借一道栅栏蹬上鲁伊的背，一路舒舒服服到了庄园宅邸。宅子附近只有一个雇工，领他去马厩，几句盘问也被他轻巧挡了过去。只是马夏尔（Martial）让他等了好些时候，末了才在门廊跟前说上话。马夏尔心里正不痛快，听说不必回话，便把字条往口袋里一塞，丢在脑后，只当是桩鸡毛蒜皮的小事。于是隔了好几个钟头他才拆开来看——恰在要上床就寝时才想起来。
-字条上印着一行字：“惦念你的人，奉还你的心爱之物。”另附鲁伊的收据：价款70英镑，署名罗伯特·戈德温。
-马夏尔直奔马厩，果然见他的爱马正在旧马槽间安闲地嚼着草料。他又惊又喜，两下里不相上下。他在鲁伊身边待了许久，猜不透究竟是谁送了他这份厚礼。他年纪虽轻，却已接连好些年不曾从任何人手里领受过一丝一毫的善意；那位老商人一旦探明他的穷困，便以那样唯利是图的方式毁弃了同罗莎（Rosa）的婚约，实在无从教他多信一分——世间到底还有慷慨这回事。
-字条本身给不出半点线索：那几个字，男人印得出，女人也印得出——连小孩子都印得出；他把纸条举到灯前照看，水印隐约可辨，可同样的水印压在成吨成吨的纸上。从接马的那个雇工嘴里，半点消息也掏不出来；送信的人更是几个钟头前便没了踪影。那人递字条时天已擦黑，他再也认不出他来；说实话，他压根儿没留意过那人。
-罗伯特·戈德温无疑能给他答案；可马夏尔当即断定，罗伯特·戈德温必定闭紧嘴唇，一口回绝。他太了解这个人了。那只能是——准是当年那些阔气的伦敦朋友里的一位：小的时候宠他疼他，待他长到正需要人扶一把的年纪，却把他撇下了。看来他们到底没有忘了他。
-这样想着，马夏尔回床睡下；可半夜里猛然惊醒，忽然想到：是罗莎。她有的是钱；她知道他多么疼鲁伊；是她把马赎了回来。他一骨碌跳起来，胡乱穿上一半衣裳；这念头搅得他恼恨，恨不得当夜就把鲁伊送还戈德温。可凌晨三点骑马上戈德温家去未免太不像话，于是他决意忍到早饭后再说。到了早饭时分，他望了望鲁伊，又望了望他俩曾无数次并肩冲上的那片丘坡，对爱马的眷恋终于压倒了自尊：他终究舍不得把它送走。
-表亲们自然也听说了鲁伊神秘归来这桩事，缠着他七问八问。马夏尔没把字条给他们看，事实却是瞒不住的。“当然是罗莎，”他们说，“她是个多么亲、多么好的姑娘啊！咱们有多久没见着她了！得去看看她才是。”
-马夏尔一怒之下出了屋。他给鲁伊备上鞍子；然而纵是清晨的鲜洁明媚，纵是重新跨上爱马的欢快，也化不开心头那阵苦涩——这快乐竟是罗莎所赐。他心性里对这个他曾倾心爱慕的女人，就这样整个儿翻转了过来。
-《等着马车》的调子在夜的沉静里绕着山毛榉庄（Beechknoll）的山墙回荡——那支欢快的老曲子，圆润而嘹亮。阿布纳吹了三遍，费丽丝在自己房里侧耳听着，知道马夏尔收下马了。还有一个人也听见了这调子；一扇窗子轻轻推开，一个低低的声音唤道：
-“晚安，阿布。”
-“你也好。”阿布纳应了一声，咚咚地顺着大路走远了。
-
-### III / 三
-===Original===
-
-The miller of Glads Mill was a happy man. How many times in her girlhood had the little Felise, wandering round the hamlet, stayed to listen to the rumble of the great wheel, and to glance furtively at the whitened half-length of the miller leaning on the hatch! So few doors now are constructed in this manner that, for the miller’s attitude to be understood, it is almost necessary to explain that a hatch is a door which shuts in two pieces. The upper half may be left open to admit air, while the lower half is closed; and it was upon the top of this lower half that the miller leant his arms and razed steadfastly outwards. This attitude has been the chosen one of millers for many generations.
-Luke Bond, the miller of Glads Mill, was seldom seen in any other position. He was there most of the day, and far into the evening, rarely going down into the hamlet. Stout, short, redheaded, and broad of face, his arms, shoulders, and big head filled the upper half of the doorway.
-Innumerable wooden witticisms were showered on him by the hamlet youth; he was compared to the moon rising in a fog; sometimes they shouted “Sunset” at him; they alleged that of a dark evening they came up there to see their watches by the light of his red head. Old Bond never took the least heed; he continued to rise, and set, and shine in the doorway more steadfast than all the other luminaries.
-The little Felise looked at him furtively, almost afraid; then, as a dog passed by the door and he did not hurt it, by degrees she gathered courage and ventured to stand by the great waterwheel.
-Driven by the pent-up force of water in the deep black pool above, the moss-grown, dripping wheel rolled round and round, the ground trembled under her feet, and the spray and splash beneath foamed white at the foot of the circle.
-Forth from a narrow window, like an arrow-slit in the dark wall above the wheel, there drifted out an impalpable dust of flour, which settled on the grass and ivy and blue veronica flowers, and on Felise’s jacket. The hard nether millstone ground small and relentlessly, and the white powder of the crushed wheat floated out into the air.
-She would stand there for half an hour at a time, watching the green wheel rolling on itself, listening to the musical rhythm of the hopper beating time to the heavy rumble and the splash. Old Bond’s eye never moved from her.
-Sometimes she went round up the steps to the edge of the black pool in the rickyard, and gazed down into the dark water. If she stayed there too long old Bond used to come up after her and say, “Now, miss, your uncle will be a-wanting of you.” He did not like her to look earnestly down into the pool. There is an old country superstition that if you gaze too long and too intently at water, ultimately it will draw you into it. Old Bond would not let her stay there long. Felise made no resistance, but went away whenever he wished.
-Once when she came she had three red roses in her hand; and, after looking awhile at the green wheel, presently she went quickly up to old Bond, and put the three roses into his hand. Before he could open his slow mouth to speak she was gone. The ploughboys used to say that if you wanted Luke to look at anything you must get someone with a lever to turn his head for him, as sailors turn a capstan.
-Bond never forgot the three red roses. “She be a lady, she be,” he said.
-He had drilled his under-worker into wheel-like regularity. The fellow had no volition; he minded the millstones, and the hopper, and the bins as if he had been a pear-tree cog himself in the machinery of the mill, while Bond shone at the doorway the day through.
-But in the evenings of summer this happy man shot rats, hiding himself behind a low rick of stubble near the black pool in the rickyard, so as to fire down upon them as they scampered across to his pigsties﻿—these were land-rats, ordinary rascals﻿—or thinning out the brown water-rats as they swam in the brooklet below the mill. Sitting on a log Bond waited so quiet, so patient, so still, that in the end the rats were no match for him. The most patient creature in the world is the toad, which will squat a whole day till he catches his fly. Bond was not one whit behind the toad.
-Every beast of the wood, or the hedge, or the burrow, over and above the beasts of the chase and of the warren, according to the ancient writers, is to be called “rascal.” Bond applied that term freely both to land and water rats, for the first took his barley-meal, and the second was forever drilling holes in the banks of the stream and wasting the water. He watched for them with the patience of relentless hatred. Ofttimes he sat there through the long stilly evenings of summer, till the solitary candle of the mill was lit and shone feebly forth upon the green wheel under him, casting vast, uncertain, and moving shadows on the wall and dam.
-Thus the miller of Glads Mill was a happy man, for he possessed an inexhaustible fund of stolidity. No nervousness and haste, no rushing to and fro, no worry and wear and tear; nor any aspiration deep and high after the beautiful or the true. No longing for any man’s applause; no sigh for the light in any woman’s eye. He was complete in himself, like a tree.
-If a man could select his fate, what better could he choose than this?
-To be in strong, good health; to have plenty of simple food and a never-failing appetite; to sleep like the wall of the mill; to feel no anxiety for wife or children; to labour for no ever-receding ideal of fortune or art; above all, to be content.
-See the thin fallen cheek of the man who labours with thought; see the brow from which the hair wears at the temples; see the dark rims beneath the eyelids; the stoop, the ever-increasing ailments that undermine the constitution. Compare these with the oaklike health of the stolid miller.
-Beauty﻿—what is beauty, forsooth? Form and colour; that is, surface only. Fortune﻿—what is fortune? Nothing is ever a pleasure or a real profit to him who has to labour for it. Truth﻿—you die in the pursuit, and the sea beats the beach as It did a thousand years ago.
-The stolid are alone happy. Yet there drops from the azure heaven a beam of light, and whomsoever that ray touches must follow it to the end, though cheeks grow pale, though shoulders stoop, though ache and pain increase. The path of the gods pursues beauty, but the stolid are alone happy.
-The miller existed, and in his existence﻿—in all the years the heavy wheel had rolled round, till now that streaks of grey appeared in his hair﻿—he had never known but one moment when a flash from the world of romance lit up the neutral tones of his life. This was when Felise put the three red roses in his hand. These were the only flowers planted in his path, but these had never faded.
-He never forgot the gift. Clad in immovable content, nothing could rouse any latent aspiration in his heart; but still he dwelt much upon these roses in his quiet mind, wondered about them, puzzled over the memory of them, tried to understand what they meant. There are some flowers that never die.
-
-===Chinese===
-
-格拉兹磨坊的磨坊主是个快乐的人。小费丽丝（Felise）童年时在村子四周闲逛，多少次驻足聆听那大水轮的轰隆声，偷偷打量磨坊主那雪白的半截身影——他正倚在半门上！如今这样的门已很少见了，要想让人明白磨坊主的姿势，几乎得先解释一句：所谓半门（hatch），是分成上下两扇关合的门。上扇可以敞开通风，下扇关着；磨坊主便把双臂搭在下扇的顶上，稳稳地朝外凝望。这个姿势，是磨坊主们世世代代相沿的择定之姿。
-格拉兹磨坊的磨坊主卢克·邦德（Luke Bond）很少以别的姿势见人。他大半天都待在那儿，一直待到夜深，很少下到村里去。他矮胖结实，红头发，宽脸盘，两条胳膊、一副肩膀和那颗大脑袋把门洞的上半截塞得满满的。
-村里的年轻人把数不清的木头木脑的俏皮话劈头盖脸浇到他身上；他们把他比作雾里升起的月亮；有时冲他喊「日落啦」；他们还声称，天黑的傍晚，就上他那儿借他红脑袋的光来看表。老邦德从不动一丝声色；他照旧升起，落下，在门洞里放光，比天上所有明灯都沉着。
-小费丽丝偷偷看他，几乎有些怕；后来见一条狗从门前经过而他并没有伤害它，才渐渐壮起胆子，敢站到大水轮旁边去了。
-上面深黑水潭里蓄积的水力推动着那长满青苔、水淋淋的水轮一圈圈滚转，她脚下的大地在颤抖，轮下溅起的水沫在轮圈脚下泛着白。
-从水轮上方黑墙上一道窄窗——形如箭孔——里，飘出一种摸不着的面粉微尘，落在青草、常春藤和蓝色的婆婆纳花上，也落在费丽丝的外衣上。坚硬的下磨石细密而不留情面地碾磨着，麦子磨成的白粉飘散到空气里。
-她常常一站就是半个钟头，望着绿轮盘自转不息，听那料斗合着重重的轰隆声与泼溅声打拍子，节奏如乐。老邦德的眼睛从不离开她。
-有时她绕上台阶，走到草料场那黑水潭边上，俯望幽暗的水。若是待得久了，老邦德就会跟上来对她说：「好了，小姐，你叔叔该找你啦。」他不喜欢她盯着潭水出神。乡下有种古老的迷信：若是盯着水看得太久、太专注，水到头来就会把你吸进去。老邦德不愿让她在那儿久留。费丽丝从不违拗，他什么时候叫走，她就什么时候走。
-有一回她来时手里拿着三支红玫瑰；望了一会儿绿轮盘之后，她快步走到老邦德跟前，把三支玫瑰放进他手里。不等他那张慢吞吞的嘴张开说话，她已经跑远了。庄稼汉们常说，你要想让卢克看什么东西，得找个人拿撬棍替他扭过头来，就像水手绞动起锚机那样。
-邦德永远忘不了那三支红玫瑰。「她是位贵小姐，真是。」他说。
-他把他的下手调教得像水轮一样规规矩矩。那家伙全无主见；他照管磨石、料斗和粮箱，仿佛自己就是磨坊机器里的一枚梨木齿轮，而邦德则整天在门洞里放着光。
-可到了夏日傍晚，这个快乐的人便打起老鼠来。他藏身在草料场黑水潭旁一个矮矮的麦秸垛后面，朝那些窜向猪圈的耗子开枪——那是些旱老鼠，寻常的宵小之辈——或是朝磨坊下面小溪里游水的棕色水老鼠放几枪，替它们减减员。邦德坐在一段木头上守候，那样安静，那样耐心，那样纹丝不动，到最后老鼠们根本不是他的对手。世上最耐心的生物是蟾蜍，它能蹲上一整天，直到逮住那只苍蝇。邦德比蟾蜍不差分毫。
-照古书上的说法，猎兽与圈兔之外，凡林中、篱下、穴里的野兽，统统该唤作「宵小」。邦德把这个称呼大方地加在旱老鼠和水老鼠头上，因为前者偷他的大麦粉，后者则没完没了地在溪岸上钻洞、糟蹋水。他以毫不容情的仇恨所特有的耐心守候它们。他常常在夏日漫长而寂静的暮色里一坐到底，直到磨坊里那支孤烛点起，微弱地照在脚下绿色的水轮上，在墙坝上投下巨大、游移而晃动的影子。
-就这样，格拉兹磨坊的磨坊主是个快乐的人，因为他拥有一笔取之不尽的木然。没有焦躁与匆忙，没有奔来跑去，没有忧愁与损耗；也没有对美或对真深沉高远的渴慕。不渴望任何人的喝彩；不为任何女人眼中的光而叹息。他自足于自身，像一棵树。
-倘若人能挑选自己的命运，还有什么比这更好的选择呢？
-有强健的好体格；有充足的粗茶淡饭和永不衰退的胃口；睡得像磨坊的墙一样沉；不为妻儿牵肠挂肚；不为那永远后退一步的财富或艺术的理想而操劳；最要紧的，是知足。
-瞧瞧劳心者的两颊怎样瘦削下陷；瞧瞧鬓角怎样磨秃了头发；瞧瞧眼睑下的黑圈、佝偻的身形，还有那日渐增多、掏空身子的病痛。拿这些同木然磨坊主橡树一般的健康比一比吧。
-美——美又算得了什么？无非形与色；也就是表面罢了。财富——财富又是什么？凡是得劳神费力去挣的东西，从来就算不上乐趣，也算不上真正的益处。真理——你追逐至死，海浪拍岸，依旧同千年前一样。
-唯有木然者独享快乐。然而碧空之中自会垂落一缕光，凡被那道光触到的人，就必须随它走到底，哪怕面色苍白，哪怕双肩佝偻，哪怕病痛与日俱增。众神之路追寻的是美，但唯有木然者独享快乐。
-磨坊主活着；在他活着的岁月里——在那沉重的轮子一年年滚转、直到如今他头发里现出几缕灰白的岁月里——他只经历过一个瞬间，传奇世界的一道闪光照亮了他那平淡的生活底色。那就是费丽丝把三支红玫瑰放进他手里的那一刻。这是他一生路上仅有的几朵花，而这仅有的花从不曾凋谢。
-他从未忘记那份馈赠。他裹着一层纹丝不动的知足，什么也唤不起他心底任何潜藏的向往；但在他那安静的心里，他仍常常想起这几支玫瑰，为它们纳闷，为这份记忆苦苦思索，想弄明白它们意味着什么。有些花是永不凋死的。
-
-### IV / 四
-===Original===
-
-The miller did not shoot the rascal rats on Sundays; but habit led him one Sunday evening to take his place on the log by the stubble-rick. It was thus he became conscious that some other creatures besides rats were about, and stealthily shifting himself along the log till he could see round into the rickyard﻿—between the rick and an elder-bush﻿—he watched them without difficulty.
-Mary Shaw and Abner Brown had made this retired spot their trysting-place. As a rule, people in the dusk of the evening rather avoided the neighbourhood of the deep and dangerous mill-pool. This suited them very nicely, and here they spent an hour or so on Sunday evenings in amorous converse.
-Miller Bond did not interfere or spoil the game; in a rude sort of way he rather liked to see it, never having had experience in this line. Nor did he spy on them at all in the spy’s spirit; he looked occasionally, grinned, and said nothing to anyone.
-There was scarce another man in his condition in the hamlet who would have been as kindly as this. Had anyone else discovered the lovers, there would have been some horseplay, some trick or other played upon them. The discreditable knaves who loiter about hamlets on Sundays, often make it their especial business to watch those who go off in couples, to track them secretly, and presently annoy them. It is difficult to imagine a practice more low.
-Miller Bond chuckled and said nothing. He chuckled first at the loving passages, and secondly because Polly Shaw had rather the character of a prude﻿—not a common character in hamlets. Prude is not exactly the word; she was not a coquette then, and she bore a stainless reputation.
-You might on a Sunday see Mary coming down the road, dressed in her best (and she dressed very well, having caught the idea of it from Felise), with her parasol in her hand, swinging it like a walking-stick, so that the tip just touched the grass at the side, tossing her proud little head disdainfully as the hamlet lads made loud remarks on her personal appearance.
-A very pretty, plump, merry little girl she looked; the pink of neatness, with her laughing eyes and rosy cheeks, her hair so cleverly arranged, and a silver brooch﻿—real silver (Felise’s present)﻿—at her neck, and an air as much as to say, “I’m Mary Shaw; you may laugh, and I will laugh with you, but none of your coarse jests for me. Hands off!”
-It had always been “hands off” with pretty Polly Shaw.
-A hamlet girl of the cottage order has a rude ordeal to go through as she enters her teens, and few of them succeed in preserving their modesty, not to mention their reputation.
-One harvest, not long before Mary entered service at Mr. Goring’s, she was tying up sheaves in the wheatfield, and happened to be quite alone. By-and-by Mr. Robert Godwin walked up, and without any preamble or preliminary courting made her a dishonourable proposal, at the same time holding out his hand on which glittered a silver sixpence. Always the miser.
-Polly snatched up a reaping-hook that was lying near and cut at him; it was only by jumping aside that he escaped a fearful gash. He swore at and threatened her with the law for assault, but of course nothing came of it. He never spoke to her again, but he did not forget or forgive.
-A rejected lover has the quickest of eyes, second only to those of a jealous woman; and long afterwards Robert Godwin was the only one who suspected Mary Shaw and Abner Brown. From that hour he determined the old couple should be turned out, in order to injure Mary’s prospects as much as possible. He knew there was no other cottage available for them in the hamlet: they could be married and go home there; but if that was shut to them, their future was gloomy and uncertain.
-Shaw’s mother, when the girl told her of the incident in the wheatfield, severely rebuked her for being such a fool, and missing such a chance. Measter Godwin had heaps of money; she might never catch such a one as he again.
-The mother, in fact, would gladly have sold her daughter. All she expressed indignation about was the sixpence.
-These morals are born of generations of cruel poverty, and they are perpetuated by the brutal modern system which leaves for the worn-out labourer or labourer’s wife no refuge but the workhouse or the grave. Workhouse and grave lower in the distance all their lives, as a cloud lowers on the horizon. They snatch, therefore, at any means of present enjoyment﻿—drink, or worse; why not? They have no hereafter on earth; no age of ease and comfort. “Hang it, let’s take what us can!” is their maxim.
-Some will say, I suppose, that I am painting Robert Godwin in too black colours, and that to be true to nature he ought to have one redeeming trait.
-This is one of the special cants of the nineteenth century. A drunken blackguard navvy or low seaman stabs his woman, then he begs for a lock of her hair. An extraordinary brute﻿—extraordinary even among a collection of brutes﻿—the other day took up a heavy hammer and smashed his own children on their mother’s breast; but as some redeeming trait﻿—some redeeming cant﻿—was found in his character, he was reprieved from the gallows. A bank secretary steals thousands of pounds which people had deposited for safety; when he is in prison he begs that they will not confiscate his sister’s property. I fail to see anything redeeming in it; it seems to me the most infernal humbug.
-Robert Godwin had no such redeeming trait, and to my idea that was the best thing about him﻿—he was no hypocrite. He was absolutely without any redeeming trait.
-He was simply true to his nature. Nor was there anything exceptionally bad in his proffer to Mary Shaw; it in no degree stamped him as unusually evil; it was only what others do. Of course that makes it no better; still this is the real state of things. Such proffers are made every day of the year by the dozen to such poor girls, both by the rich and by those in their own rank of life. Mary herself had had five or six from various individuals. If you had explained to Robert Godwin that he had done a very wicked thing he would have been unfeignedly surprised, for he had never seen it in that light.
-Mary was really a good girl, incapable of baseness. She was not to be bought or tempted; but she loved with all her heart, and she had a very warm, generous, affectionate heart. Big, broad-chested, loyal Abner and pretty Polly Shaw made in every way a desirable couple.
-He was always in the garden, Polly was always running in and out; it was no wonder the flame was communicated to the tinder. Mr. Goring, full of his trees and his philosophies, never noticed it. Felise, dreaming of Martial, never noticed it; but the colourless eye of Robert Godwin﻿—the rejected﻿—saw it, and hated Abner.
-After a time Miller Bond made another discovery while engaged with these rascal rats, and this was that a second individual occasionally met Mary Shaw in the rickyard by the mill-pool. Mary was frequently sent down into the hamlet; she had always the excuse of calling for a minute on her mother if she wished to run out after work was over, and Felise never said no. So she had plenty of opportunities.
-Who this second man was, Bond did not know; he had so long been isolated at the mill that he knew scarcely any except those who lived in the hamlet, or sent their corn to be ground. It was a gentleman evidently﻿—a gentleman who whispered with Mary Shaw for a few minutes, and gave her silver money, and sometimes stole a kiss, Mary not making much resistance. Why should she? What’s in a kiss unseen?﻿—a gentleman, too.
-Miller Bond said nothing, but was careful how he fired at the rats not to disturb this pretty little comedy in the rickyard.
-It was Martial Barnard who met Mary Shaw in the rickyard, and his object was to learn beforehand the best opportunities of studying the Picture.
-Martial had found it difficult to study the Picture because of Felise’s uncertain movements, so that he seldom knew where or when to waylay her. By making friends with Felise’s maid﻿—not a difficult task to a handsome young gentleman free with his silver﻿—he managed to discover what Felise was likely to do, and where she would probably walk on the following day; information which Mary extracted by sly questions from her unsuspecting mistress.
-Mary was only too delighted to play her part in helping Felise to a lover. In her opinion so beautiful a young lady, and so kind and nice and unaffected, ought to have had several long before now. She was really happy in the idea that she was furthering her dear mistress’s interest, for of course she put down Martial as a lover; she could not have understood the fine divisions which Martial had drawn in his mind.
-She only wondered why Martial, who was not at all shy with her, did not follow up his lady boldly and openly; that was her idea of making love, following up, and it was not a bad one.
-Mary, however, was shrewd enough not to tell Martial of Felise’s morning visits to Robert Godwin’s, thinking that she might cause mischief; for Mary, who had hitherto believed her mistress heart-whole, could not at all understand these visits. Felise quite threw out her calculations by suddenly going into Maasbury (to the silversmith’s), and the result was that on that day Martial missed seeing the Picture, which was the cause of his lack of good-humour when Abner gave him the note about Ruy at his porch.
-
-===Chinese===
-
-磨坊主星期天不打那些宵小老鼠；但一个星期天的傍晚，习惯还是把他引到了麦秸垛旁那段木头上。就这样，他察觉到附近除了老鼠之外还有别的活物。他悄悄地沿木头挪动身子，直到能望进草料场——望到草垛和一丛接骨木之间——毫不费力地盯住了他们。
-玛丽·肖（Mary Shaw）和阿布纳·布朗（Abner Brown）把这个僻静角落当成了幽会之地。一般来说，暮色四合时，人们都躲着那又深又险的磨坊水潭远远的。这正合他们的意，星期天傍晚，他们就在这里卿卿我我地消磨个把钟头。
-磨坊主邦德没有去搅黄这场好戏；以他那粗人的方式，他倒挺爱看，因为他这辈子没沾过这种事的边。他也绝无窥探者的那种心思去偷窥；偶尔望上一眼，咧嘴一笑，对谁也不提一个字。
-村里他这号人里，难得有第二个这么厚道的。换了别人撞见这对恋人，总要搞点恶作剧，耍点什么捉弄的花样。那些星期天在村里游荡的下流坯子，常常专以盯梢成双成对的人为业，偷偷跟踪，随即上前纠缠搅闹。再难想象比这更下作的行径了。
-磨坊主邦德暗自好笑，什么也不说。他先是为那些恩爱光景发笑，其次是因为波莉·肖颇有几分假正经的名声——这在小村子里可不多见。假正经这词也不尽确切；她并非卖弄风情之人，名声白璧无瑕。
-星期天你可以看见玛丽沿着大路走来，穿着她最好的衣裳（她穿得很有品味，这讲究劲儿是从费丽丝那里学来的），手里拿着阳伞，像挥文明棍一样甩着，伞尖恰好擦过路边的草；村里的少年们大声品评她的模样，她便把那颗骄傲的小脑袋不屑地一扬。
-她看上去是个十分标致、丰润、快活的小姑娘；干净利落到极点，笑盈盈的眼睛，红扑扑的脸蛋，头发梳得精巧，颈间别着一枚银胸针——真银的（费丽丝送的）——那副神气仿佛在说：「我是玛丽·肖；你们笑，我可以跟着你们笑，粗俗的玩笑可别冲我来。放规矩点！」
-漂亮的波莉·肖向来都是「放规矩点」。
-村里穷人家的姑娘一进十几岁，就要经历一场粗野的磨难，能保住清白之身的寥寥无几，名声就更不必说了。
-有一年收获季，就在玛丽进戈林（Goring）先生家帮工前不久，她正在麦田里捆麦捆，四下恰好无人。不多时，罗伯特·戈德温（Robert Godwin）先生踱了过来，开场白没有，事先的殷勤也没有，径直向她提出了一桩见不得人的要求，同时伸出手来，掌心里一枚银光闪闪的六便士。守财奴本色。
-波莉抄起旁边放着的一把镰钩就朝他砍去；他闪身一跳，才躲开一道可怕的口子。他咒骂她，扬言要以伤害罪告她，当然最后不了了之。他再没同她讲过话，却也没忘记，更没原谅。
-求欢被拒的人眼尖无比，仅次于妒火中烧的女人；此后许久，只有罗伯特·戈德温一人疑到了玛丽·肖和阿布纳·布朗头上。从那一刻起，他就打定主意要把这老两口撵走，好叫玛丽的前途尽可能地毁了。他知道村里再没有别的小屋可供他们安身：他们本可以成了亲，搬回去住；可这条路一旦堵死，他们的将来便灰暗难料。
-肖家老娘听了女儿讲麦田里的事，反倒痛骂她是傻瓜，白白错失这样的机会。戈德温老爷有的是钱；这样的人，她这辈子未必再碰得上第二个。
-做母亲的，其实巴不得把女儿卖了。她唯一愤愤不平的，只是那六便士。
-这样的道德观，是一代代残酷贫困生出来的，而那个把累垮的劳工或劳工之妻逼到除济贫院和坟墓之外无路可走的野蛮的现代制度，又使它绵延不绝。济贫院和坟墓像天边压顶的乌云，笼罩他们一生。所以他们抓住眼前能到手的任何享乐不放——喝酒，或者更糟；为什么不呢？他们在人世间没有将来；没有安逸舒适的晚年。「管他妈的，能捞就捞！」是他们的信条。
-想必有人会说，我把罗伯特·戈德温涂得太黑了，要合乎真实人性，总该给他添一笔可取之处。
-这是十九世纪特有的伪善之一。喝醉的挖土工恶棍或下等水手捅了他的女人一刀，转过头来又讨她一缕头发。前些日子有个出格的畜生——即便在一窝畜生里也出格——抡起大铁锤，当着母亲的面砸死了自己的孩子；可因为从他品性里找出了什么可取之处——什么可取的伪善——居然免了他上绞架。银行秘书偷了人家存进来求安稳的成千上万英镑；进了监狱，又恳求别没收他妹妹的财产。我看不出这里面有任何可取之处；在我看来，这是最恶毒的伪善。
-罗伯特·戈德温没有这类可取之处，在我看来，这倒是他身上最好的一点——他不做伪君子。他完全没有一丝一毫可取之处。
-他不过是率性而为罢了。他对玛丽·肖的那番提议也没有什么格外歹毒之处；丝毫不能说明他恶得出奇；不过是别人都在做的事。这当然不能给那件事减轻半分罪过；但实情便是如此。这样的提议，一年到头每天都有人成打成打地向这类穷姑娘提出来，提的人既有阔人，也有她们本阶层的人。玛丽自己就从各色人等那里领教过五六回。倘若你向罗伯特·戈德温指出他干了件极缺德的事，他会由衷地吃惊，因为他从来不曾往那处想过。
-玛丽实在是个好姑娘，干不出卑贱的事。她收买不动，诱惑不动；但她一心一意地爱着，而且她有一颗非常火热、宽厚、多情的心。高大、宽胸膛、忠心耿耿的阿布纳和漂亮的波莉·肖，从哪方面看都是天造地设的一对。
-他成天在园子里，波莉成天跑进跑出；火苗蹭上引火物，一点就着，毫不足怪。戈林先生满脑子是他的树木和他的哲学，从没留意。费丽丝一心梦着马夏尔（Martial），从没留意；倒是求欢被拒的罗伯特·戈德温那只无神的眼睛看在眼里，恨上了阿布纳。
-过了一阵，磨坊主邦德在收拾那些宵小老鼠时又有一桩发现：偶尔还有第二个人到磨坊水潭边的草料场来会玛丽·肖。玛丽常被打发到村里去办事；活儿干完想溜出去，她永远有个借口——去看娘一分钟，而费丽丝从不说不。所以她的机会多得很。
-这第二个人是谁，邦德不知道；他在磨坊独处太久，除了村里住户和送谷子来磨的，几乎谁也不认得。看得出是位绅士——这位绅士同玛丽·肖咬几分钟耳朵，给她银币，有时还偷个吻，玛丽也不怎么抗拒。她抗拒什么呢？无人看见的吻又算得了什么？何况还是位绅士。
-磨坊主邦德什么也不说，只是朝老鼠开枪时小心翼翼，不打扰草料场里这出可爱的小喜剧。
-到草料场来会玛丽·肖的，正是马夏尔·巴纳德，他的目的，是预先打听研究那幅「画」的最佳时机。
-马夏尔一直觉得研究那幅「画」很难，因为费丽丝行踪不定，他很少知道该在何处何时守候她。同费丽丝的女仆交个朋友——对一位出手大方的年轻漂亮绅士来说算不得难事——他就摸清了费丽丝第二天大概要做什么、可能去哪里散步；这些情报，是玛丽用狡黠的盘问从毫无戒心的女主人那里套出来的。
-玛丽乐于在帮费丽丝找个情人这件事上尽一分力，高兴还来不及呢。在她看来，这样一位美丽的小姐，这样和气、可亲、不做作，早该有过好几个情人才对。想到自己在成全亲爱的女主人的好事，她真心欢喜，因为她自然把马夏尔当成了情人；马夏尔心里划下的那些微妙界限，她是无论如何理解不了的。
-她只是纳闷，马夏尔同她在一起毫不害臊，怎么不干脆大大方方去追他的心上人；在她看来，求爱就该穷追不舍，这主意倒也不坏。
-不过玛丽精明得很，没有把费丽丝早晨去罗伯特·戈德温家的事告诉马夏尔，怕惹出乱子；因为玛丽一直相信女主人心里干干净净，全然不明白这些拜访是怎么回事。费丽丝突然进马斯伯里（Maasbury）城里去（去了银匠铺），把她的算盘全打乱了；结果那天马夏尔没看成那幅「画」，所以阿布纳到门廊把关于鲁伊（Ruy）的字条交给他时，他才没好气。
-
-### IX / 九
-===Original===
-
-His morning cigar usually led him across the now secluded and private park, and along a narrow wagon-track to the gamekeeper’s. After looking at the puppies or the coops without a word, the Squire would go back into the wagon-track, and post himself against a gate under an oak-tree.
-He often had dogs with him; and, as he began his second cigar, he let these dogs hunt as they listed, driving pheasants one way, chicks another, giving tongue at rabbits, “and jest playing old Harry, hang ’em!” said the keeper, with an accent on “ ’em” that made it sound perilously like “him.” Here the Squire enjoyed his cigar in the sunshine, and looked downwards at nothing. He was often here for an hour at a time.
-Sometimes the dogs would come back to his feet, fawn on him, and streak his trousers with their sandy paws; finding he took no notice, away they ran again to chivy everything in the hedge.
-Occasionally a blue jay crossed over from the firs and screamed to his fellow just as he reached the ash cover. Squirrels darted out into the lane, limping along the ground, and rushed back at the sound of the scampering dogs.
-The white clouds drifted over﻿—shadow and sunshine; light airs rustled the oak leaves; sweet summer sounds whispered over grass and spray.
-Enclosed within its thick bark the oak was passive to the beauty of the summer hours. As unobservant as the oak, it seemed that the man, enclosed in a thick bark of indifference, was passive as the timber; he neither saw nor heard.
-A maxim, well established, is that the man or the woman always come out in their deeds. Whatever they may profess, in time the act betrays them, and upon that outward act and deed the world invariably bases its opinion of their character. Is this just?
-Do you always do as you would like to do were it in your power? I find that circumstances force me often to act in a manner quite opposite to what I should prefer; I am of course judged by my acts, but do they really afford a true key to my character? I think not.
-What passes in a man’s mind it is not possible to tell, and in despite of Cornleigh’s apparent indifference, it occurs to me to hazard the inquiry whether after all, he did not see the sunshine, the green leaf, the flower-grown grass. Did he in some dim way enter into the frolic joy of his dogs, released from control? Did he enjoy the quiet﻿—the absolute do-nothing of the lane? Did he slumber awake under the rich colour of the sky, seeing it without looking?
-There was no Letitia in nature; no one with a loud voice who must be obeyed.
-The keeper believed the Squire, when the family were at their house in London, made up pretences to rund own a day or two, just to come and do his cigar in the lane. “He likes to do nothing with nobody to help him,” said the keeper.
-There was some resemblance in this to the oak’s passive happiness in self-absorption﻿—receiving the sun’s rays, receiving the air as it blew; silent under the song of birds; doing nothing, saying nothing; simply existing. So it seemed as if Cornleigh simply existed.
-Wits in the town asked the question if Cornleigh did or did not know himself to be a fool? Some thought his mind so perfect a blank as to be also oblivious to his own failings. Others thought they detected a painful consciousness of his own defects, and averred that his supineness was only a cloak. The dispute was never settled.
-A French saying, I think, points out that everyone has his own way of getting out of the rain. Possibly quiescence﻿—doing as he was bid, without will of his own﻿—was Cornleigh’s method.
-But if indeed the man was conscious, or partly conscious of mental deficiency, then a great sadness is wound up with the lot of Cornleigh Cornleigh, master of so many many acres; a mere helpless jelly in the hands of Letitia.
-How singularly just and thoughtful the world was in its way! “Just the thing for Cornleigh! Capital thing for Cornleigh! Most energetic woman﻿—just the thing for Cornleigh!”
-The oak’s passive existence was perhaps his only refuge. There was, indeed, a whisper that Letitia even could not drive him beyond a certain point; he would have his ease; he would not work and slave in society all the year round; he would smoke his cigar in the lane. Wise in her generation, Letitia soon learned to let him alone in this one particular.
-The dogs came back again and fawned upon him﻿—he did not stroke them﻿—they rolled on the grass and left him once more for the hedges. All dogs and animals were very fond of him, though he showed not the slightest interest in them; perhaps they saw some companionship in his helpless state to their own dumb condition.
-Yet you must understand that there was no deficiency you could fix on. Cornleigh could write a letter, add up accounts, go through all the routine of life as perfectly as Letitia herself. Those who most bitterly denounced the fool could not mention a single foolish whim, a single foolish word, not so much as a false step of which he had been guilty.
-The fool was very self-possessed and reasonable in all his ways and actions.
-Cornleigh Cornleigh was taken a wide round of travel by the most energetic woman, but he saw nothing in the countries he was carried through. He was once heard to remark that there were a good many fir-trees in Russia﻿—having ridden in a train for six hundred miles through fir-woods﻿—but that was the only circumstance he had noticed.
-His speeches at election-times were written out for him by his solicitor and Letitia; he learned them by heart and jerked them out, bits at a time, interspersed with hums and haws. This had not mattered in the least; the place had been under Robert Godwin’s thumb, and his return had been certain. If the Squire had held up a dog in his arms to bark for him to the crowd, his success would have been equally great. Some awkward changes, however, had of late begun to creep even into Maasbury. He had sat already nearly twenty-five years in Parliament without once opening his lips, but he was punctually there at the divisions, and invariably on the right side.
-The question was once propounded﻿—so many questions were propounded about Cornleigh﻿—why on earth such a man as this was chosen by the gentry as the representative of the Borough and Hundreds of Maasbury? Could they not pick a smarter man than this from their ranks?
-Analysis was made, and it was found that there were about fourteen other landowners and J. P.’s in that district, each of whom was possessed of sufficient wealth to sit in the House of Commons. Yet these fourteen had selected Cornleigh﻿—for the crowd of voters merely recorded their selection. How could this be.
-On examining the characters of each one of these fourteen magnates, however, a remarkable discovery was made. Every one of these possessed qualities of stupidity more marked than Cornleigh’s; little acts, words, ways, could be mentioned by which each had branded himself as a more or less consummate ass.
-The reason was now apparent why Cornleigh was chosen; he was the least foolish of the lot.
-What the state of *their* minds must have been, considering that Cornleigh Cornleigh stood out as the most sensible of the number, it is difficult to conjecture. What ever could these other fourteen have been like?
-From the date when this discovery was made Cornleigh rose considerably in the estimation of Maasbury; they began to be proud of him, and as someone said, “After all, silence is golden.”
-Moreover, the world always appreciates a solid plum, and approves those who get the solid plum. Now it was understood that Cornleigh’s patient voting on the right side in every division for five-and-twenty years had at last aroused his party to the necessity of rewarding such diligence, to encourage the others. A promise of a baronetage had been made, and if only Cornleigh could hold on, and appear in Parliament when next his party obtained the Government, he would be Sir Edward Cornleigh Cornleigh, Bart., to a certainty. My Lady Letitia Cornleigh already claimed all the precedence the title could give her.
-A baronetage is a baronetage, or it is not a baronetage. Conferred upon an upstart millionaire it is nothing; conferred upon an ancient county family it indicates very considerable social rank. The antiquity of the house gilds the title. There was no questioning the fact that the House of Cornleigh was one of the most ancient in the county.
-When it was known that such a promise had been given in the responsible quarter, a great many wise old fogies, who had never looked upon Cornleigh as very bright, began to change their tone, and “By Jove, you know, there must be something in the fellow after all! But of course it’s all Letitia’s doing. Wonderful woman﻿—most energetic woman﻿—just the woman for Cornleigh!”
-Some manoeuvres in connection with the political future rendered Cornleigh’s presence in the county desirable just now. This was why he was at home while Parliament was sitting; he ran up to vote in important divisions, and returned to his cigar in the lane.
-
-===Chinese===
-
-清晨的雪茄往往领着他穿过如今幽静私属的庄园园林，沿一条窄窄的车道走到猎场看守人那儿。一言不发地看过幼犬或是育雏笼之后，乡绅便折回车道，在一棵橡树下的栅门边站定。
-他身边常带着狗；点上第二支雪茄后，他便任凭那些狗随意追逐，把野鸡往这边赶，把小鸟往那边撵，见了兔子便吠个不停。「简直是胡闹捣蛋，真该吊死它们！」看守人说，把那个「它们」咬得重重的，听着险些就成了「他」。乡绅就在这儿晒着太阳享用雪茄，朝下面望着虚无。他常常在这儿一待就是一个钟头。
-有时狗会回到他脚边，亲昵地蹭他，沙色的爪子在他裤腿上留下一道道印子；见他不理不睬，它们又跑开了，去追赶篱笆里的一切活物。
-偶尔一只蓝檬鸟从冷杉林那边飞过来，刚到白蜡树梢便向同伴尖声叫起来。松鼠窜到车道上，贴着地面一颠一颠地跑，一听见狗群奔来的动静，又慌忙缩了回去。
-白云飘过——光影明灭；微微的风拂响橡树叶；夏日的妙音在草叶和枝梢间低语。
-橡树裹在厚厚的树皮里，对夏日时辰的美无动于衷。这人正如橡树一般视而不见，他裹在一层厚厚的漠然之皮里，木然如一段木料；他既不看，也不听。
-有一条颠扑不破的格言：是人是鬼，终究要在行止上现出原形。无论嘴上如何标榜，日久天长，行迹总会把他们出卖；而世人评判一个人的品性，也永远以外在的行迹为据。这公平吗？
-倘若力所能及，你做事从来都随心所欲吗？我发觉世事常逼得我行出与我本愿截然相反的事来；旁人当然凭我的行为论断我，可这些行为真能充当解读我品性的钥匙吗？我看不能。
-人心里转着什么念头，旁人无从知晓；尽管康利（Cornleigh）表面上一片淡漠，我却忍不住想冒昧问一句：他毕竟还是看见了那阳光、那绿叶、那开满花的草地的吧？他是否以某种朦胧的方式，分享了他那几条狗脱缰撒欢的快乐？他是否也享受这份清静——这条道上彻头彻尾的无为？他可曾在天穹浓丽的色彩下睁着眼打盹，不望而见？
-自然界里没有莉蒂西娅（Letitia）；没有那个大嗓门、人人必须服从的人。
-看守人认定，全家住在伦敦宅子里的时候，乡绅总要编些借口跑下来待上一两天，就为了来这条道上抽他的雪茄。「他就喜欢自个儿待着什么事也不干，不要人搭手。」看守人说。
-这同橡树自足的被动幸福有几分相像——承受太阳的光线，承受吹拂的空气；在鸟歌声中默然；无所为，无所言；仅仅是存在着。如此看来，康利仿佛也只是存在着而已。
-镇上的聪明人提出一个问题：康利知不知道自己是个傻瓜？有人认为他脑子里一片纯粹的空白，连自己的短处也浑然不觉。有人则以为察觉出他对自身缺陷怀着一种痛苦的自觉，断言他那副懒散样子不过是块遮羞布。这场官司从来没有定谳。
-记得有句法国谚语说，人人都有自己躲雨的门路。沉默随顺——叫干什么就干什么，全无自己的意志——说不定正是康利的门路。
-可这人若当真意识到、或半意识到自己心智的欠缺，那么坐拥千顷良田的康利·康利（Cornleigh Cornleigh）——这摊在莉蒂西娅手里任人拿捏的软泥——他的命运里便缠着一大悲哀。
-世人的评断是何等地公正周到啊！「康利正需要这个！对康利是桩好事！最能干的女人——康利正需要这个！」
-橡树式的被动存在，或许是他唯一的避难所。确实有过耳语，说连莉蒂西娅也无法逼他越过某条界线；他要享他的清福；他不肯一年到头在上流社会里做牛做马；他要在这条道上抽他的雪茄。莉蒂西娅有她这代人的精明，很快便学会了独独在这一件事上随他去。
-狗又回到他跟前撒娇——他不抚摸它们——它们在草地上打几个滚，又撇下他奔篱笆去了。所有的狗和牲畜都很喜欢他，尽管他对它们没有丝毫兴致；或许它们从他那无助的境况里，看出了与自己不能言语的处境有几分同病相怜。
-然而你得明白，谁也指不出他有哪一样具体的短处。康利会写信，会算账，过日子的一切常规，他做得同莉蒂西娅本人一样无可挑剔。骂这傻瓜骂得最凶的人，也举不出他一桩糊涂的心血来潮，一句糊涂话，甚至连一步失脚都举不出来。
-这傻瓜的一举一动，却是十分沉着，十分在理。
-那位最能干的女人带着康利·康利周游列国，兜了大大一个圈子，可他途经诸国什么也没看见。有一次听他说，俄国的冷杉树真不少——因为他坐火车穿过冷杉林走了六百英里——但那是他注意到的唯一一件事。
-竞选时的演讲稿由他的事务律师和莉蒂西娅代拟；他背熟了，一段一段地往外迸，中间夹杂着嗯嗯啊啊。这从来无伤大雅；这地方一直在罗伯特·戈德温（Robert Godwin）的股掌之中，他的当选万无一失。哪怕乡绅抱起一条狗替他向人群吠几声，他照样稳操胜券。不过近来，连马斯伯里（Maasbury）也开始悄悄渗进一些令人尬尴的变化。他在议会里坐了将近二十五年，从未开过一次口，但每逢表决必准时到场，而且永远站在正确的一边。
-有人提出过这样一个问题——关于康利提出的问题真不少——绅士们究竟为什么偏偏挑中这样一个人，来做马斯伯里邑及各百户区的代表？难道他们中间挑不出一个比他更灵光些的人吗？
-有人作过一番分析，发现那一带还有大约十四位地主和治安官，个个都有足够的财富坐进下议院。可这十四位偏偏选中了康利——那群选民不过是照录他们的选择罢了。这怎么可能呢？
-然而，把这十四位显赫人物逐个查验一番之后，便有了一个惊人的发现：他们每一个人的愚钝都比康利更胜一筹；各人的小行止、小言语、小做派，桩桩件件都可举出来，证明他们个个多少算一头十足的蠢驴。
-康利中选的缘由如今水落石出了：他是这一伙里最不蠢的。
-既然康利·康利已是这拨人里出类拔萃的明白人，其余十四位的心智状况究竟如何，实在难以悬想。那另外十四位到底能是些什么样的人物呢？
-自这一发现问世之日起，康利在马斯伯里的身价便大涨；大家开始以他为荣，正如有人说的：「毕竟，沉默是金。」
-况且，世人向来敬重实打实的好处，也赞许捞到实打实好处的人。如今人们明白了：康利二十五年来每逢表决都耐心地投对票，终于让他的党派醒悟过来，该犒赏这般勤勉，以勉励其余的人。从男爵的册封已得了承诺，只要康利撑得住，等他的党下次组阁时准时现身议会，他保准能当上爱德华·康利·康利从男爵爵士。我们的莉蒂西娅·康利夫人已经把这头衔能带来的一切优先权都预先支用了。
-从男爵就是从男爵，否则就不算从男爵。封给暴发的百万富翁，它一文不值；封给古老的郡中旧族，它便意味着相当可观的社会地位。门第的古老给头衔镀了金。康利家是全郡最古老的门第之一，这一点无可置疑。
-等消息传出，说那位说了算的大人物确实许下了这样的承诺，许多从来不觉得康利有多少亮色的聪明的老顽固便开始改口了：「老天在上，你瞧，这家伙到底还是有几分货色的！不过嘛，这自然全是莉蒂西娅的功劳。了不得的女人——最能干的女人——配康利正合适的女人！」
-同政治前途相关的种种运作，眼下正需要康利待在郡里。这就是议会开会期间他却待在家中的缘故；遇上重要表决他便赶去投上一票，然后再回到车道上来抽他的雪茄。
-
-### V / 五
-===Original===
-
-“If I was to tell you something now,” said Mary Shaw, as she brushed Felise’s hair one morning, “should you be very angry?” blushing scarlet all over her neck, and even partly up her forehead as she spoke.
-“You’ve a sweetheart,” said Felise, laughing at the blush which she saw reflected in the mirror. “I can see it in your face.”
-“Well, perhaps,” said Mary; and, encouraged by her mistress’s smile, went on to tell her by little and little of her engagement to Abner.
-“How sly you have been!” said Felise; “and no one ever suspected you.”
-“I didn’t know how you would like it,” pleaded Mary; and, the confession over, went on to explain the trouble they were in, and to beg Felise’s help.
-If Abner’s aged parents were turned out of the cottage there would be no possibility of Mary’s marriage with Abner, for he would have no home to give her.
-A separate home was out of the question﻿—it could not be got; the utmost they (or other village lovers) could expect was to live with the parents of bride or bridegroom. At Abner’s home there was room; at Mary Shaw’s there was no room. The Shaw cottage was very small, and fully occupied by her own parents, an aged uncle who had a sort of right to reside with the family, and a crippled cousin (a girl). No place could be found for a fresh couple.
-Once old Abner and his wife were turned out of doors, and their hope of future union dissolved altogether. There was no other home for them. Abner might get a bed somewhere, or he could sleep in a tallet (the room over a stable), but cottage there would be none for wife or children.
-So bitterly does the scarcity of homes weigh on the labouring class in the country﻿—a scarcity consequent upon the fact that almost all existing cottages belong to the landowners. Labourers are not able to erect houses for themselves, chiefly because they cannot get the land for the purpose. The few square yards necessary to put a cottage on are inaccessible, no one will sell them such a plot, most waste places have long since been claimed, and squatters are warned off those that remain.
-The policy of landowners (or landowners’ agents) has for many years been directed to keep down the population, or rather so to manage it as to retain control over it. There has been a strong current setting against the small proprietor, who has not been permitted to come into existence. No man has been allowed to settle in a parish unless under the immediate thumb of the landowner or his tenants.
-Now Abner was in ill-favour with the steward, and there was no chance for him.
-Already solicitous enough for the poor old man and his wife, Felise became still more anxious when she understood how Mary’s future was concerned. She could not think what to do; she had already applied to Robert Godwin, and been firmly, almost rudely denied.
-Mary now came to the pith of her communication. Old Abner Brown was under the impression that if he could but see the Squire in person, he should succeed. The old man dwelt much upon the familiar intercourse he had held with the Squire’s grandfather in the olden times, when the distinction between the cottage and the mansion was not so sharply drawn.
-He had had small “deals” with the old Squire; he had run beside the pony when the present Squire’s father was learning to ride; he had worked half a century ago in the gardens attached to the mansion at Maasbury. If he could but see “t’Squire” face to face and speak with him, he felt sure he should not be turned out of his cottage and garden.
-To Felise, unlearned in the ways of the world, this seemed reasonable, and she went at once to Mr. Goring, to ask him how best they could obtain an audience of “t’Squire.”
-Mr. Goring, in snowy shirtsleeves, was sitting under his favourite russet apple-tree, taking his luncheon, which consisted of fruit, bread, and a little Burgundy in a tall old glass. From that spot there was a pleasant glimpse﻿—not a view﻿—a glimpse of the meadows which came up to the orchard fence.
-He laughed at the idea of “t’Squire” taking into account the services old Abner had rendered to his grandfather. Besides, he would be in London, as Parliament was sitting﻿—no, on second thoughts, he remembered Cornleigh Cornleigh, Esq., was at home pending some political proceedings in contemplation, of which more presently. The man was at home, and could be seen every Wednesday﻿—this was Wednesday﻿—about noon in the justice-room at The House.
-He sat there when at home to administer the law upon rogues and vagabonds﻿—such offences as could be dealt with by one magistrate; the petty sessions being held once a fortnight. It would be easy to see him there, and old Abner no doubt could make his application as soon as the rogues were disposed of; but it was perfectly useless.
-Felise wished to try﻿—Mr. Goring would not say he did not mind her trying, and yet he did not say she should not. In truth, any application to such a person was distasteful to him; yet there was the incontrovertible fact of his being in authority, and no one else could save poor old Abner from his doom. While Goring hesitated, Felise ran and ordered the pony-carriage, and sent Shaw down to tell the old man she would call for him in ten minutes.
-Mr. Goring sat by his luncheon, which was now unheeded, and heard the pony-carriage go rattling down the road. The glass of Burgundy was untouched﻿—a wasp came to the fruit upon his plate.
-This was one of the bitter moments of his life, bringing home to him his impotence to do good. Had he bustled about in the world, perhaps by this time he would have made sufficient money to enable him to carry out his wishes. How easily a cottage might have been built had he but had a hundred and fifty pounds at his disposal!
-He had neglected to struggle with the world, and the world was his master. He had retired out of the dust of the battle, weary of the selfishness, the sham, and cant. As a result, in the midst of his peaceful trees, he was powerless. He had not even made political capital of his views, and had no circle of friends to back him up.
-If anyone elects to dwell with himself alone in a garden planted with his own trees, and a mind stocked with his own ideas, he must suffer this deprivation.
-It was not the first time he had felt this; but he thought he had shut out the world behind his trees, and behind his own advancing years. Now he found he had not done so.
-Meditating thus the wine became tasteless, the fruit sour; his trees appeared but timber, the meadow only grass﻿—the idea, the thought, the fancy was gone from all. Had he then wasted upon these the mind that should have been devoted to his fellow-creatures?
-One thing he determined upon; he would no longer remain silent. He would make the wants and the sufferings of these poor people known; he would appeal to old friends whose letters had ceased to reach him these twenty years; he would stir, and act, and speak as well as dream among his flowers and trees.
-
-===Chinese===
-
-「俺要是这会儿告诉您一件事，」一天早晨，玛丽·肖（Mary Shaw）一边替费丽丝（Felise）梳头，一边说，「您会不会很生气？」她说着，脖子红得透亮，连额头上也红了一片。
-「你有心上人了，」费丽丝说，她从镜子里瞧见那片红晕，不由笑了，「我从你脸上就看得出来。」
-「嗯，兴许是吧。」玛丽说；得了女主人一笑的鼓励，便一点一点把自己同阿布纳（Abner）订亲的事说了出来。
-「你这事瞒得可真紧！」费丽丝说，「竟没有一个人起过疑心。」
-「俺不知道您会不会乐意。」玛丽辩解道。交了底之后，她又接着讲起两人眼下的难处，恳求费丽丝相帮。
-若是阿布纳年迈的双亲被从小屋里赶出去，玛丽同阿布纳的亲事就断无指望了，因为他将没有家可以安顿她。
-另立门户想也不用想——根本办不到；他们（或是村里旁的恋人）所能指望的极限，便是同新娘或新郎的父母住在一处。阿布纳家里有地方；玛丽·肖家里没有。肖家的小屋极窄小，早已住得满满当当：她自己的爹娘，一位按老理儿有权跟着过活的老伯父，还有个瘸腿的堂妹。再也腾不出地方安插一对新婚夫妻了。
-老阿布纳夫妇一旦被扫地出门，两个年轻人日后成家的指望也就全然化空。此外再没有别的家可去。小阿布纳兴许能在什么地方讨个床位，或是睡在马厩顶上的小阁楼里，可要妻子儿女有个屋檐，就断断不能了。
-住房的匮乏就是这样沉重地压在乡下劳作阶层的身上——这匮乏，根子在于现存的农舍几乎全都归地主所有。雇工们无力自己盖房，主要因为他们弄不到盖房的地皮。盖一座小屋所需的那寥寥几码地，对他们来说高不可攀；没有人肯卖给他们这样一块地；荒地大多早被人占了去，剩下的一点，私自落脚的人也会被撵走。
-多年以来，地主们（或其代理人）的方针，就是压住人口——或者不如说，把人口管得服服帖帖，牢牢攥在手心。一股强大的潜流始终与小地产主作对，小地产主压根儿不许诞生。谁也别想在一教区里落脚安家，除非直接匍匐在地主或其佃户的拇指之下。
-偏巧阿布纳又不讨地产管家的欢心，半点指望也没有了。
-费丽丝本就为可怜的老两口忧心，待明白这事还牵着玛丽的终身，愈发焦灼起来。她想不出办法；她已经求过罗伯特·戈德温（Robert Godwin），却被一口回绝，几乎可以说是不留情面。
-玛丽这才说到正题。老阿布纳·布朗（Abner Brown）认定，只要能当面见到老爷，事情就成了。老头儿念念不忘从前同老爷祖父的那份交情——那时节，茅舍与高门大宅之间的界线还不曾划得这样分明。
-他同老老爷做过几桩小小的「买卖」；如今这位老爷的父亲学骑马那阵子，他还在旁边牵着小马跑；半个世纪前，他在马斯伯里（Maasbury）宅邸的园子里做过工。只要能同「老爷」面对面说上话，他笃信自己决不会被从小屋和园子里赶出去。
-费丽丝不谙世事，倒觉得这话在理，便立刻去找戈林（Goring）先生，问怎样才能求见「老爷」。
-戈林先生只穿着雪白的衬衫，坐在他心爱的那棵赤褐苹果树下用午饭：几样水果、面包，还有高脚老杯里的一点勃艮第。从那个位置可以望见草场——算不上景色，只是一瞥——草场一直延伸到果园的栅栏边。
-听到「老爷」会念及老阿布纳当年侍奉他祖父的功劳，他不由失笑。再说，老爷眼下该在伦敦——议会正开着会——不，再一想，他记起来了：康利·康利乡绅（Cornleigh Cornleigh, Esq.）正在家里待着，为的是正酝酿中的某桩政治举动，此事且待后文分解。这位老爷在家时，每逢星期三——今天正是星期三——正午前后都在府邸的执法房里见人。
-他在家时便坐在那里，对流氓无赖们发落王法——尽是些一名治安法官就能了断的案子；轻罪法庭每两星期开庭一回。要在那儿见他并不难，等那帮流氓发落完了，老阿布纳无疑就可以上前陈情；但这完全是白费功夫。
-费丽丝想试一试——戈林先生不肯说自己不介意她去试，可也不说她不该去。说实话，向这样一个人求告，他打心底里厌恶；可事实明摆着，此人大权在握，除了他，谁也救不了可怜的老阿布纳，使他免于厄运。戈林还在迟疑，费丽丝已经跑去吩咐套小马车，又打发肖家人去告诉老人，说十分钟后就去接他。
-戈林先生坐在没人再理会的午饭旁，听着小马车豁啷啷地顺着大路远去。那杯勃艮第一口没动——一只黄蜂落在他盘中的水果上。
-这是他一生中最苦涩的时刻之一，让他痛感自己行善无力。倘若他当年在尘世里奔走营营，此刻也许早已挣下足够的钱，好随心行事了。只要手头有150英镑，盖一座小屋岂非易事！
-他懒得与世相争，如今世界便做了他的主人。他早已退出战场的尘烟，厌倦了自私、虚伪与道貌岸然。结果，安坐在静谧的树木中间，他却无能为力。他甚至不曾把自己的见识变成政治资本，也没有一班朋友替他撑腰。
-谁若甘愿独居在一座亲手栽满树木的园子里，守着一脑子自己的思想，就得承受这种缺憾。
-这样的滋味他不是头一回尝到；只是他原以为，树墙挡住了尘世，自己的迟暮之年也挡住了尘世。如今他发现自己并没有做到。
-这样想着，酒变得寡淡，果子也酸了；他的树看上去不过是木材，草地只是荒草——意趣、思绪、灵光，都从这一切中消失了。他这一颗本该用来造福同胞的头脑，难道竟虚掷在这些东西上了么？
-有一件事他打定了主意：他不再保持沉默。他要让世人知道这些穷苦人的匮乏与苦难；他要向那些二十年来音信断绝的老友呼吁；他要在花草树木之间，不仅做梦，也要奔走、行动、发声。
-
-### VI / 六
-===Original===
-
-“I knowed there was something as I had to tell you,” said old Abner, crouched in the pony-carriage, his knees nearly touching his chin, and holding one of his sticks with both hands. “I knowed there was something when you called that day. But bless you, they won’t never turn I out of that there garden.”
-Entering the outskirts of the town they saw Mrs. Cornleigh Cornleigh, a shaven young cleric with her, just coming from a model farm-building. Felise glanced at her, half drew rein, hesitated, and drove on again. To appeal to a woman would in theory be the best proceeding, yet Felise did not do so. Something prevented her from making the attempt, partly perhaps the reluctance one woman feels to beg anything of another woman﻿—partly some recollection of the character Mrs. Cornleigh Cornleigh bore.
-A handsome woman, she had not the least beauty. Letitia Cornleigh Cornleigh possessed a good figure; a little full perhaps, but not so full as is usual at her age, for she had long passed forty. Indeed, an air of hard self-preservation was her most pronounced expression. She seemed, as you looked at her, to defy you and Time and all alike.
-Her features were small, well-cut, and regular; her teeth singularly good, and pearly; her hair pale yellow; her eyes a clear light blue, with long lashes. She had most of the groundwork and foundation of loveliness; she was handsome, yet without beauty. Perhaps it was her haughty boldness which repelled the observer﻿—the so haughty boldness which said, “I am so high, so irreproachable, I can say anything, do anything, go anywhere, because I am Letitia Cornleigh Cornleigh.”
-At a distance this expression was not seen; looked at, for instance, by gaslight from the balcony of a ballroom, Mrs. Cornleigh Cornleigh appeared superb. Could she have been painted from a distance she would have been pronounced an exceptionally handsome woman.
-This haughty, innocent boldness sometimes led to queer positions, as when she questioned the veterinary surgeon so closely respecting a horse they were examining as to put the poor man to the blush.
-Letitia was very clever, very clever; and it was quite understood that she was the ruler﻿—Cornleigh reigned, and Letitia governed. In fact, she had been selected (being almost dowerless) for this purpose, for Cornleigh’s parents and friends were aware that someone with a strong will was needed to guide him. So the marriage was negotiated, and everyone said, “What a good thing it was for Cornleigh! Wonderful woman of business! Capital thing for Cornleigh!”
-The phrase became established, and it was the regular thing to remark, whenever the improvements at Maasbury town were mentioned, or any allusion made to the family, “By the by, what a good thing it was for Cornleigh when he married Letitia! Capital thing for Cornleigh!”
-All the improvements which had straitened the old town, depriving it of its pleasant appearance and of its ancient freedom, sprang from Mrs. Cornleigh Cornleigh.
-With her, too, there came into existence a new law, especially applicable to and enforced in the country part of the estate; but whether this law originated with her, or from the swarm of shaven clericalism around her, was never quite clear. With her reign, at all events, it was first promulgated, and had since been carried out with the utmost severity. As she was undoubtedly the master-spirit at The House, popular opinion appeared in the right in attributing the execution﻿—if not the inception﻿—to Letitia.
-This statute ordained that if any cottage girl disgraced herself and became the mother of illegitimate offspring, forthwith the cottage was to be cleared of all its inhabitants. The girl, the parents, the grandfather, all and single who chanced to dwell within its walls were summarily cleared out, and denied any residence upon the estate. If the marriage ceremony had been performed﻿—however late in the day﻿—the matter was permitted to drop. If not, if it had been omitted﻿—no matter what the extenuating circumstances﻿—out they must turn, bag and baggage, young, middle-aged, and decrepit, to take their chance in the world.
-Punishment was thus dealt out in a retrospective manner to everyone, however remotely concerned, and might fall on four generations: on the helpless infant, the mother, her parents, and grandparents. It would be impossible to imagine anything more cruel, more unjust, more utterly inhuman.
-The cottage was simply cleaned out, as it might be for sanitary purposes during a plague, and the whole family swept as if with a broom from off the countryside.
-This inhuman and abominable law, surpassing all that transpires in the darkest places of Russia, was strictly enforced.
-The rulers at The House, whether the haughty lady or her shaven advisers, looked with such sacerdotal horror upon this inexpiable crime that nothing less than absolute extinction could suffice. The estate﻿—the lands of Cornleigh Cornleigh, Esq.﻿—must be made sweet and clean. Such horrible contamination must be removed from the surface of that part of the earth which he possessed.
-Village girls are exposed to great temptation, and have to go through a rude ordeal.
-Besides which they have feelings, these poor girls, and sometimes succumb to love; you would scarce believe it, would you? The scarcity of cottages, and the difficulty of obtaining possession of one, often put an almost insurmountable obstacle in the way of marriage, which obstacle is mainly due to the policy of keeping cottages under the tenant-farmer’s control for the supposed benefit of the estate. The House thus kept the population short of cottages, and then punished those who transgressed for want of a home of their own.
-This law had been put in force several times since Felise came as a child to Beechknoll, but she had never heard of it. No one ever spoke to her of such things. Something in the child’s aspect stilled the giddy tongues that gossiped so freely. To the woman grown, no one﻿—not even Mary Shaw, favourite as she was﻿—would have presumed to mention it. Her pure beauty surrounded her with a rampart across which no evil could penetrate.
-Feudal statutes of this kind still exist here and there, although this particular law is not common. Not only the law, but the power to make the law was the wrong in Mr. Goring’s opinion. Why should any one person possess the power to issue such a ukase? They do possess the power, and will do so while nine-tenths of each agricultural hamlet are at the absolute disposal of the proprietor of the soil.
-If the people lived in their own houses, however humble those houses might be, nothing of the sort would be possible. But they do not live in their own houses. All the efforts of generations after generations of Cornleigh Cornleighs have been directed to compel them to dwell in landowners’ houses, under the thumb of the tenant-farmer and the steward.
-It may be said, there is nothing to prevent a man living in his own house; but how can you build a house without land to put it on? How can you get that land if Cornleigh Cornleigh will not sell it to you?
-Cornleigh Cornleigh, Esq., had got the land.
-Felise glanced at the upright form of Mrs. Cornleigh Cornleigh, and decided not to appeal to her. She drove on to the lodge-gates, and asked there for the justice-room; at that word she was rudely told to go round to the back, and left to find her way to the back as well as she might. A passerby gave her the information﻿—he was a young man, and glad to assist beauty.
-They had to go round some distance and approach The House from another quarter up a long lane; but found a high iron gate across the lane, and had to wait till it pleased a woman to open it. Then it was a regulation that no horse or vehicle must pass farther; the pony-carriage had to be left there, just inside the gate, to fare as it might. Felise and her client went down the lane afoot; there was a wall twenty feet high each side.
-
-===Chinese===
-
-「俺就知道有件事得告诉您，」老阿布纳（Abner）说，他蜷在小马车里，膝盖几乎顶着下巴，两只手攥着一根拐棍。「那天您来叫俺的时候，俺就知道有事。可您放心，他们休想把俺从那园子里撵出去。」
-进了镇子边沿，她们望见康利·康利夫人（Mrs. Cornleigh Cornleigh），身边跟着一位脸到得精光的年轻教士，正从一座模范农舍里出来。费丽丝瞥了她一眼，勒了半勒缰绳，迟疑了一下，又赶着车往前去了。按理说，去向一位女人求告是再好不过的路数，可费丽丝没有这么做。有什么东西拦住了她：一半也许是一个女人不愿向另一个女人开口求恳的天性——一半是对康利·康利夫人为人的某些记忆。
-她是个标致的女人，却丝毫谈不上美。莉蒂西娅·康利·康利（Letitia Cornleigh Cornleigh）身段不错；或许略丰满些，但以她的年纪——她早过了四十——还算不上通常的那样发福。的确，她脸上最鲜明的，是一种硬邦邦的自我保全的神气。你望着她时，她仿佛在向你、向时间、向一切示威。
-她五官小巧、匀净、端正；牙齿出奇地好，珍珠一般；头发淡黄；眼睛是清澈的浅蓝，睫毛很长。可爱的大半根基和底子她都占全了；她标致，然而不美。也许正是她那股傲慢的无所顾忌令观者生厌——那股傲气仿佛在说：「我这么高不可攀，这么无可指摘，我什么话都可以说，什么事都可以做，什么地方都可以去，因为我是莉蒂西娅·康利·康利。」
-这副神气隔着距离便看不见了；比如从舞厅的包厢就着煤气灯望去，康利·康利夫人显得雍容华贵。倘若能隔着距离给她画一幅像，人们准会认定她是个格外标致的女人。
-这种傲慢而天真的无所顾忌，有时会把她引到尬尴的境地，比如有一回，她追根究底地问兽医他们查看的那匹马的情形，问得那可怜人脸都红了。
-莉蒂西娅非常精明，非常精明；人人心里都明白，当家的是她——康利坐朝，莉蒂西娅听政。事实上，她（几乎不带嫁妆）正是为这个被挑中的，因为康利的父母亲友都清楚，需要一个意志坚强的人来引导他。于是这桩婚事便议定了，人人称颂：「这对康利是多好的事啊！了不得的当家女人！康利的好福气！」
-这句话成了定评；每当提起马斯伯里（Maasbury）镇上的种种改进，或是稍稍谈及这家人家，人们照例要说一句：「说起康利娶了莉蒂西娅，真是天大的好事！康利的好福气！」
-老镇被勒得紧紧的那些「改进」——夺去了它宜人的面貌，也夺去了它古已有之的自由——全都出自康利·康利夫人之手。
-随她而来的，还有一条新法令，特别施行于庄园的乡村地界；但这法究竟是出自她本人，还是出自她身边那一群脸到得精光的教士派人物，始终无人说得清。无论如何，它是随着她的当政首次颁布的，此后一直雷厉风行。既然府里当家做主的无疑是她，把这条法令的执行——就算不是首创——归到莉蒂西娅头上，众口一词，倒也不冤。
-这法令规定：凡是村舍姑娘失身丢丑、生下私生子的，那村舍立即清空全部住户。姑娘、爹娘、祖父，凡碰巧住在那四面墙里的，一概即刻扫地出门，且不许再在庄园地界内栖身。倘若补行了婚礼——不论拖到多晚——这事便一笔勾销。若没有，若婚礼始终缺着——无论情有可原到什么地步——全家老小、中年的、老朽的，都得卷铺盖走人，到世上去自谋生路。
-惩罚就这样回溯性地落在每一个人头上，不管牵连多么逼远，能砸到四代人：无助的婴儿、母亲、她的父母、祖父母。再难想象比这更残酷、更不公、更全无人性的东西了。
-那村舍就那样被清了个空，仿佛瘟疫年间出于防疫的需要；一家人像被一把扫帚似的，从这片乡土上扫了出去。
-这条灭绝人性的可憎法令，连俄国最黑暗的角落里发生的事都比不上它的严酷，却被一丝不苟地执行着。
-府里的统治者们，不论是那位傲慢的夫人还是她那些脸到得精光的谋士，一看到这桩不可赎的罪便升起一股祭司般的恐怖，觉得非斩尽杀绝不能了事。这份产业——康利·康利（Cornleigh Cornleigh）先生的领地——必须弄得香喷喷、干干净净。这般可怕的污秽，必须从他所拥有的那一片地表上清除出去。
-村姑们受着极大的诱惑，要闯过一场粗野的难关。
-何况这些可怜的姑娘也是有感情的，有时还会屈服于爱情；你简直不肯相信，是吗？村舍稀缺，想弄到一处难上加难，这常常给婚姻造成一道几乎翻不过去的障碍，而这障碍，主要归咎于那套为了产业利益把村舍攥在租地农场主手里的规矩。府上就这样让百姓住不上房子，回过头来又惩罚那些因没有自己的家而失足的人。
-自打费丽丝小时候来到比奇诺尔（Beechknoll），这条法令已动用过好几回，可她从未听人说起。谁也不对她讲这类事。这孩子面相里有什么，能叫那些闲言碎语的轻狂舌头安静下来。等她长成了妇人，更没有人——连最受宠的玛丽·肖（Mary Shaw）也不例外——敢在她面前提起。她那纯净的美环绕着她，筑起一道壁垒，任何邪恶都渗不进去。
-这类封建法令至今仍各地零星存在，尽管这一条并不常见。在戈林（Goring）先生看来，错不单在这法令本身，更在制定法令的权力。凭什么某一个人就该握有颁布这样一道敕令的权力？他们确实握有这权力，而且只要每个农业村落十之八九的生计都任凭地主支配一天，他们就会继续握有下去。
-倘若人们住的是自己的房子，哪怕再寒酸，这类事也断无可能发生。可他们住的偏不是自己的房子。一代又一代康利·康利家族的全部努力，就是逼着他们住进地主的房子，捏在租地农场主和管家的手心里。
-也许有人会说，谁也拦不住一个人住自己的房子；可是没有一块地，房子往哪儿盖？康利·康利不肯把地卖给你，你又能上哪儿弄地去？
-地，都在康利·康利先生手里。
-费丽丝望了望康利·康利夫人那挺直的身形，决定不去向她求告。她驱车来到门房的铁门前，在那里打听问事房在哪儿；一听这话，便有人粗声粗气地叫她绕到后头去，路怎么走全由她自己摸。一个过路人给了她指点——是个年轻人，乐得为美人效劳。
-她们只得绕上好一段路，从另一头沿一条长巷走向府邸；却见一道高高的铁门横在巷中，只好等门里那位太太高兴了来开门。接着又有一条规矩：车马不得再往前走；小马车只好拤在门内，听天由命。费丽丝和她的委托人步行下了长巷；巷子两侧是二十英尺高的墙。
-
-### VII / 七
-===Original===
-
-The old man walked very slowly with two sticks, and paused each step to look about him. He was puzzled; he had not been into the town for years, and the place was so altered he did not know it.
-“Why, this lane,” he said presently, speaking in his own dialect which I translate, “used to be a public road, and that side was the park; it was all open then. What, won’t they let nobody go in the park, then? That side there was a row of big elms; they be cut down then, and that there wall builded. Well, to be sure! Where’s the church?” he asked, as they came to a turning. “Be he gone, then?”
-He had forgotten that he had heard all about the changes from others. To the very aged, as to children, to hear of a thing is very different to seeing it; they do not realise it till they see it.
-The church was gone, sure enough, and nothing left to mark the site; tombs, stones, all moved out of the way. It dated from the twelfth century, and was considered an architectural treasure; it was, too, pleasant to look at, with its ivy, the great elms adjacent, and the rookery in them, where the rooks in springtime caw, caw, and the jackdaws jack, jack, daw﻿—made such a noise to compensate for the silence of the dead under them.
-Wood-pigeons came to the elms sometimes; thrushes sang in the ancient gnarled hawthorns, old as the days of matchlocks; they came, too, to the walls of the old church for the ivy-berries. There were grey buttresses propping up the bank of the graveyard, and in these grey buttresses the blue tits had nests deep in the cavities. Old Abner minded taking a tit’s nest there when he was a boy﻿—seventy years ago.
-The church was gone; the graveyard clean dug away, buttresses and all; the elms down, and the site occupied by the various “offices” common to the precincts of a mansion.
-Letitia did not like the church﻿—that grey antiquity﻿—so near the drawing-room; there were funerals in churches, babies brought to be christened, and bells were rung. Besides, it obstructed that clear sweep which ought to be found round a mansion; in short, it was in the way: there could be no ring-fence while it stood there with the public road leading up to it.
-Her shaven advisers hailed the idea of removing it﻿—which entailed building a new one elsewhere﻿—with vast delight. To build a great new church was to them an immense profit﻿—the profit of the personal social influence which repays those who “labour” in these movements. Such is the secret motive in half the church restorations throughout the country﻿—the glorification of the “labourer” who sets all this afoot.
-Those who understand human nature will readily perceive that the town subscribed liberally to this work which was to deprive it of its chief feature, to shut up its park, and to close a valuable right of way.
-Many a painter had come to look at and sketch the ancient building. Therein reposed the entire history of Maasbury town. The births, the marriages, the deaths of six hundred years were enclosed in it like a casket. All the associations of the old families of the town were bound up in it.
-The children for hundreds of years had played in the park, gathering the buttercups, inhaling the fresh sweet air, building up their little frames with store of health.
-The open lane gave access to one side of the town﻿—the only access for vehicles without going round a long distance.
-To deprive themselves of these advantages the inhabitants subscribed most liberally; they held public meetings to give the necessary sanction to the enterprise; they signed petitions and memorials, and never ceased to agitate till it was accomplished. Nor were they satisfied till the very bones of their ancestors had been shovelled away and stables built on the site of their ancient altar. Such is Public Spirit.
-Those who do not understand human nature would have expected a strenuous opposition to be offered to these changes. Very likely they will, too, repeat the satisfied remark we so often hear about our successful system of self-government.
-Our towns are governed by servility or clique; true self-government is totally unknown.
-“Where’s the mill?” was the old man’s next inquiry.
-The mill which stood under the elms and rookery, and was remarkable for a curious wheel, was gone too.
-“Where’s the dove-cot?” said he.
-The dove-cot, which the monks had erected four hundred years since, had disappeared.
-Letitia had succeeded in forming a clear sweep round the mansion, and its privacy was now complete. It was absolutely isolated, and guarded by lodge-keepers in every direction.
-High walls shut in the view, and led the intruder, like a covered way, to a narrow passage, damp and cold even on a summer’s day, in which was a door and bell. On justice-room days if you rang the bell you were admitted to the justice-room.
-When people saw how Letitia was enclosing the mansion, making all things modern and taking an iron grip of Maasbury, they said, “Capital thing for Cornleigh! Just the wife for Cornleigh!”
-It took Felise full a quarter of an hour to get the old man along from the iron gate to the door in the damp passage, so exercised was he over these changes. They seemed to quite turn his brain, and set his mind upside down﻿—as the world had been turned since his day.
-Inside the door they mounted a flight of dark steps, and emerged in the justice-room.
-There were two large windows in it looking on the “offices” which covered the site of the ancient church; a large table in the centre at which were two chairs, one an armchair; a bookcase, and a form against the wall. About the table there was a carpet: that part of the room where the public stood was carpetless.
-The bookcase, curiously enough, stood near the door by which the public entered. It was filled from the top to the bottom shelf with a set of volumes exactly alike, bound in morocco; and Felise, as she passed it, noticed that the backs of the books were lettered in gold, *The Sporting Calendar*.
-Cornleigh Cornleigh was very exact in this particular: *The Sporting Calendar* was specially bound for him year after year in the same style, and deposited in this bookcase. One would have fancied that a favourite work would have been kept in the library, or in the Squire’s private study, not in a semipublic apartment, bare and comfortless.
-This was one of the Cornleigh Cornleigh anomalies; and yet perhaps it was not so singular, as the Squire never entered the library, and had no private study, nor did he ever open these sporting volumes he so carefully accumulated. He had been to racecourses, and had heard the slang of the ring from his youth up; but he had never made a bet in his life.
-*The Sporting Calendar* was absolutely useless to him. You may frequently observe analogous cases﻿—valuable volumes on the shelves of persons who never consult them, while genuine students can scarcely obtain an extract. Why Cornleigh Cornleigh put so much stress upon the possession of *The Sporting Calendar*, why he did this and many other things, is not to be easily come at.
-“T’ Squire!” ejaculated old Abner, as he caught sight of the magistrate at the table.
-“Silence!” cried a constable; then seeing Felise, his aggressive voice dropped, and he motioned them to a hard wooden form placed against the wall opposite the table. There they sat down﻿—Felise and the ancient labourer﻿—side by side, like Beauty and the Beast.
-Some uninteresting cases were being disposed of; they must wait till public business was finished.
-
-===Chinese===
-
-老人拄着两根拐棍走得极慢，每迈一步都要停下来四下张望。他懵了；他好些年没进过镇子，这地方变得他认不出来了。
-「咦，这条巷子，」他开口了，说的是他那口方言（此处译成通行话），「原先本是条大路，那边是园子；那时候全都敞着。怎么，如今他们连园子也不让人进了？那边原先是一排大榆树；这么说树也砍了，那道墙也砌起来了。哎，真是的！教堂呢？」走到一个拐角，他问，「也没了？」
-他早忘了自己曾听人讲过这些变迁。对高龄的老人，正如对孩子，听说一回事同亲眼看见一回事大不相同；不见到，他们便不能信。
-教堂确实没了，原址上连个标记也没留下；坟墓、墓碑，统统挪走了。那教堂始建于十二世纪，被看作一件建筑珍品；看着也叫人喜欢：满墙常春藤，近旁大榆树成行，树上栖满白嘴鸦的鸦巢，一到春天，白嘴鸦哇哇叫，寒鸦嘎嘎鸣——闹出这么大动静，来补偿树下亡人的沉寂。
-斑鸠有时飞到榆树上来；鸫鸟在虬曲的老山楂树里歌唱，那些树老得可以上溯到火绳枪的年代；鸟儿也到老教堂的墙上来啄常春藤的浆果。墓园的土坡由几道灰色的扶壁撑着，蓝山雀就在这些灰色扶壁的孔洞深处做巢。老阿布纳还记得小时候在那儿捫过一只山雀窝——那是七十年前的事了。
-教堂没了；墓园连土带壁掘了个精光；榆树倒了，原址上盖起宅邸外围常见的各种「杂用房」。
-莉蒂西娅不喜欢那教堂——那件灰扑扑的古物——离客厅那么近；教堂里有丧事，有抱来受洗的婴儿，还要敲钟。再说，它挡了府邸四周本应有的一片开阔；总之，它碍事：只要它立在那儿，一条大路直通到它跟前，四面合围的围墙便无从谈起。
-她那些脸到得精光的谋士一听拆除之议——反正可以在别处另建一座新的——欢喜不迭。盖一座宏伟的新教堂，在他们是一笔厚利——个人社会声望之利，酬劳那些在这类事业里「操劳」的人。全国半数的教堂修缮，暗地里都是这个动机——颂扬那个把这一切发动起来的「操劳者」。
-懂得人性的人不难明白：镇民为这项工程慷慨解囊——而那工程要夺走全镇最紧要的景致，封掉他们的园子，断绝一条值钱的通行权。
-多少画家曾来瞻仰这座古建筑、为它写生。马斯伯里全镇的全部历史就安息在其中。六百年间的生、婚、死，像收在一个匣子里。镇上各旧族的情缘，全都系在它身上。
-几百年来，孩子们在园子里玩耍，采毛茛花，呼吸新鲜甜润的空气，把小小的身骨养得结结实实。
-那条敞开的巷子通到镇子一侧——是车辆不必绕远路的唯一通道。
-为了夺走自己的这些好处，居民们捐输最为慷慨；他们开公民大会给这项事业盖上必需的认可之印；他们联名请愿、上书陈情，奔走鼓噪，不到大功告成决不休止。及至祖先的骸骨真的被一铲一铲运走、古老的祭坛原址上盖起了马厩，他们才心满意足。这便是公众精神。
-不懂得人性的人，本会指望这些变更遭到强烈的反对。他们多半还会心满意足地重复那句我们常听到的、夸我们自治制度如何成功的话。
-我们的市镇，或由奴性统治，或由朋党统治；真正的自治，闻所未闻。
-「磨坊呢？」是老人的下一问。
-那座立在榆树和鸦巢底下、以一座古怪水轮著称的磨坊，也没了。
-「鸽子棚呢？」他又问。
-修士们四百年前盖起的鸽舍，也消失了。
-莉蒂西娅终于做到了让府邸四周一片空阔，它的私属如今十全十美。它彻底与世隔绝，四面八方都有门房看守。
-高墙挡断了视线，领着闯入者，像走一条暗道似的，走进一条窄巷——盛夏的日子里也是又湿又冷——巷中有一扇门、一只铃。逢问事房开门的日子，你按了铃，便被放进问事房。
-人们看着莉蒂西娅如何把府邸围起来，如何使一切都现代化，如何把马斯伯里攥进铁掌，便说：「康利的好福气！配康利正合适的太太！」
-从铁门到湿巷里那扇门，费丽丝足足搀了一刻钟才把老人带到，这些变迁实在太让他心神不宁了。它们仿佛把他的脑子整个翻转过来，把他的心思搅了个底朝天——正如他那个年代以来，世界本身也被翻了个个儿。
-进了门，他们登上一段昏暗的台阶，来到问事房。
-房里有两扇大窗，正对着盖在古教堂原址上的那些「杂用房」；中央一张大桌子，桌旁两把椅子，其中一把是扶手椅；墙边一只书柜、一条长凳。桌子四周铺着地毯：公众站立的那片地面上，却什么也没铺。
-说来奇怪，那书柜就摆在公众进出的那扇门旁边。从上格到下格装满了清一色的一套书，摩洛哥皮面；费丽丝走过时瞥见书脊上烫着金字：《赛马年鉴》（The Sporting Calendar）。
-在这件事上康利·康利一丝不苟：《赛马年鉴》年年照同样的式样专门为他装订，存进这只书柜。照理说，一部心爱的书该收在藏书室，或乡绅的私人书房里，而不是搁在一间半公开的、光秃秃毫不舒适的屋子里。
-这是康利·康利的一桩怪处；不过也许算不得太怪，因为乡绅从不进藏书室，也没有私人书房，他那么经心攒下的这些赛马书，也从来不曾翻开过。赛马场他去过，赌马场上的行话他自幼听惯；可他一辈子没下过一回注。
-《赛马年鉴》于他毫无用处。类似的例子你常常可见——珍贵的书卷摆在不读它们的人的架上，而真正的学人却难得摘引一页。康利·康利为何如此看重《赛马年鉴》的收藏，为何做这个又做许多别的事，不容易说得清。
-「乡绅老爷！」老阿布纳望见桌后的治安官，失声叫了出来。
-「肃静！」一个警察喝道；待看见费丽丝，他那逼人的嗓门低了下去，示意他们到桌子对面靠墙的一条硬木长凳上去。他们便在那儿坐下——费丽丝和那老长工——并排坐着，恰似美女与野兽。
-几桩无趣的案子正一件件发落；他们只得等公事办完。
-
-### VIII / 八
-===Original===
-
-Cornleigh Cornleigh sat sideways in his armchair, facing a little towards the window, and apparently listened with the deepest attention to the details of the prosecution. His whole mind seemed to be concentrated upon the business before him.
-His youthful face was rather prepossessing; he was a blonde man, and his features had an expression of ingenuousness, such as is proper to youth. The countenance of eighteen had been carried on through the years, and remained set on the shoulders of the man of fifty. The face had not grown with time.
-His light hair was parted at the side, and brushed back precisely as his fond mother had parted it and brushed it back in his schooldays. It had never obtained a distinctive set and character. Nor was there the least trace of beard or moustache.
-A line﻿—one single thin line﻿—ran up his forehead, and remained there always, the groove of effort, of mental labour. A little mind has to work harder than a great one, and such work leaves traces behind it. His chin was the best part, being well cut, and somewhat indicative of will, an indication it so far fulfilled that although he was the worst hand at speechmaking in the world, he never shrank from the task, and it was whispered that even Letitia had discovered he could not be driven beyond a certain point.
-A habit of always looking downwards, as if listening to a sermon, concealed very good blue eyes, which, half-closed in this way, were conspicuously fringed with whitish eyelashes.
-You saw nothing but the eyelids and the whitish eyelashes.
-It was his way to sit sideways in this manner, his hands folded, ingenuously looking downwards, in a state of the profoundest attention﻿—or of the most perfect indifference.
-Not a trace of his fifty years appeared in his countenance or hair; he looked not a day over thirty. His dress was faultless, marked with a red-silk handkerchief, the corner of which always projected from the breast-pocket. Only long practice and great skill could have so folded the inevitable red-silk handkerchief, that precisely the same extent of its edge should invariably be visible. In this particular, as in “The Sporting Calendar,” the Squire was very exact.
-Nothing in his attitude betrayed the slightest interest in the entry of Felise, although such a person was seldom indeed to be seen in the justice-room. No curiosity was shown by casual glances in her direction; it might have been a matter of conjecture if he had or had not seen her come in. The fringe of whitish eyelashes was not raised﻿—not the faintest sparkle of inquiry could be traced in the expression of his face.
-Yet they were a singular and unique pair, these two sitting upon the hard wooden form, side by side in the justice-room, at the rear of constables, and ill-savoured rogues and vagabonds standing up for sentence.
-Clad in the simplest and plainest of black dresses, Felise’s exceptional loveliness only shone the purer.
-His two sticks in one withered hand, his chin not far from his knees, his shrunken cheeks the hue of clay, colourless for lack of blood﻿—of beefsteaks and ale﻿—the patriarch swung his body to and fro, muttering to himself, “I knowed yer grandfather.”
-The magistrate’s clerk, who also sat at the table, was quite alive to the contrast, and frequently glanced towards the form; so did the sergeant of police present, and even the rogue and vagabond in the corner just sentenced to fourteen days for begging.
-But whether Cornleigh Cornleigh saw Felise or not, it was impossible to determine. The man was inscrutable.
-People for years past had asked themselves similar questions about Cornleigh; if he saw, or did not see? whether he saw and kept things to himself, or whether his mind was a blank? He seemed to be listening intently, to be pondering profoundly, but nothing ever came of it.
-The gamekeeper, who knew him best, used to puzzle in his cups over the point, and told many anecdotes illustrating the subject. When out alone with the Squire shooting, he had seen a hare run right between Cornleigh’s legs, and Cornleigh never so much as took his gun from under his arm. The hare ran by and escaped. “For, of course, I couldn’t fire till he did,” said the keeper; “I couldn’t take the game out of his mouth. But he never lifted his gun.”
-Another time the Squire did put up his gun and aim at a partridge, or at least point it at a covey; and after a minute or two, during which the birds flew out of range, he took it down again without pulling the trigger. On the other hand, when there was a party of sportsmen out with him, the Squire shot better than any of them, and was noted as a marksman.
-“Nobody can’t make him out,” said the keeper. “But let folk say what they likes agen him, there’s one thing as *I* can say. He have never give me nothing﻿—he bean’t freehanded loike some gennelmen﻿—but he never don’t find no fault. He comes and looks at the chicks or at the puppies, but he never finds no fault. He don’t nag. I have been with him nineteen year, and he have never said a word to I.”
-This, however, did not decide the question as to whether the Squire did or did not see things.
-“But you look here,” went on the keeper, growing warm over his ale. “ ’Tis very well knowed as he takes after his grandfather in his face﻿—well, now you look here. His grandfather, as folk says, knowed all the pretty wenches for ten mile round, and knowed a deuced sight too much about ’em. But this yer one never looks at no girls.”
-Inscrutability was the Squire’s chief characteristic.
-Ingenuous and docile, he had always done as he was bid. He obeyed his mother without question; he married Letitia because the sagacious old lady bade him. Since then he had obeyed Letitia.
-He did as he was bid by his steward, Robert Godwin. He did as he was bid by his solicitor, who prompted him at public meetings. By virtue of his position, he sat as chairman at the Petty Sessions, and pronounced the sentences whispered to him by his right-hand man. He did as he was bid by the party-whip in Parliament.
-“Just the thing for Cornleigh! Capital thing for Cornleigh! Just the wife for Cornleigh!” they said when it was seen how she was leading him in the correct path; how the waste lands were claimed; the lanes diverted; the estate enclosed in a rigid ring-fence; the town straitened﻿—all for the profit of the property. “Most energetic woman, and just the wife for Cornleigh!”
-There were ladies in the town who, in strict privacy, could not endure Letitia. “So masterful you know, dear;” because, in short, she was the grey mare. Every woman likes her own way, but no woman can endure to see another woman master even over a man who does not concern her. They hated the grey mare, and very carefully copied the dresses she wore.
-Hard sentences were frequently pronounced at the Petty Sessions where Cornleigh sat as chairman﻿—justice’s justice﻿—it was not peculiar to Maasbury. Cornleigh delivered them sitting sideways with folded hands, looking downwards, and every now and then raising the whitish fringe of his eyelids and jerking his words out, to again relapse into the downward gaze. Not the slightest sympathy, pity, or interest ever appeared in his face or in the tones of his voice. With right and equity he had nothing to do; he simply said what was put into his mouth.
-Some of the old folk in the town, well-to-do folk who remembered his handsome grandfather﻿—said to have disputed the first place for nobility of appearance with Byron﻿—felt a sneaking kindness for the Squire in spite of the straitened town, in spite of his absolute lack of interest in the place which belonged to him, and the innumerable petty acts of oppression perpetrated under his authority.
-There was not one of these old families that had not at different times rendered services to the House of Cornleigh. They would have been amply satisfied with recognition in the streets, with a nod, a wave of the hand; they fancied they were entitled to this. They did not receive it.
-Cornleigh never saw them; he passed them just as he passed the pillar-box; he would look them right in the face without knowing it. Yet if he was spoken to he would answer affably, and even offer a cigar, and the next day go by the same individual without turning his head.
-As for Letitia, she trampled on them in contemptuous indifference. “Such a capital thing for Cornleigh! Just the wife for Cornleigh!” Now in course of time it usually happens that great houses, even houses like the House of Cornleigh, come to need friends: Letitia’s was hardly the way to secure them.
-But there are people in this servile world who will endure any trampling, and at the first beck rush delightedly to proffer their assistance. Perhaps Letitia understood this. These old folk﻿—in order to disguise their inborn servility from themselves﻿—used to say that after all it was not Cornleigh; he was all right; he did not do these things, only his agents, and of course a gentleman could not be expected to know everything his groom was about. If only Cornleigh Cornleigh could be got at he would be a very good fellow indeed.
-The Squire was inimitable in doing nothing. He pottered about in a way not easily described, because to describe you must mention something, and Cornleigh did nothing to mention. If he took up the newspaper he did not read it; in fact, he never read anything. He sat about, and presently strolled down to the estate-office; then came out and stood in the doorway, and lit his cigar and looked up and down the street, seeing no one.
-His cigar was always an especially good one﻿—Cornleigh was exact in his cigars as in his “Sporting Calendar;” it was a common remark in the hotel bars, “This cigar is equal to Cornleigh’s!”
-
-===Chinese===
-
-康利·康利（Cornleigh Cornleigh）侧身坐在扶手椅里，脸微微朝着窗子，似乎正以最深切的专注听着起诉的细枝末节。他的全部心思仿佛都凝在眼前这桩公事上。
-他那张年轻的脸颇为讨人喜欢：金发碧眼般的浅色容貌，五官带着一副诚实相，正是少年人该有的神情。十八岁的脸孔一年年带了下来，原封不动地安在五十岁人的肩膀上。这张脸没有随岁月长过。
-浅色的头发从旁边分开，一丝不苟地往后梳，恰如他慈爱的母亲在他学童时代替他分头、往后梳的样子。这头发从没长出过自己独特的样式与品格。脸上也寻不出半点胡子的痕迹。
-一道纹——细细的一线——竖在额头上，永远留在那里，那是用力的沟痕、心思劳作的沟痕。小脑袋瓜得比大脑袋瓜更费力地运转，而这种劳作是要留下痕迹的。下巴倒是脸上最好的部分，轮廓分明，颇显出几分意志；这一点也确实应验了——他是天底下最不会演讲的人，却从不畏缩推辞；私下有人传说，连莱蒂西娅（Letitia）也发现了他有一步决不肯越过。
-他有个总往下看的习惯，仿佛在听布道，把一双极好的蓝眼睛遮了起来；这样半阖着，眼上那圈发白的睫毛便格外显眼。
-你看到的只有眼皮和发白的睫毛。
-他惯常就这样侧身坐着，双手交叠，一副老实相地垂着眼，神情专注到了极点——或者是漠然到了极点。
-他的脸上和头发上看不出五十岁的痕迹；看上去顶多三十岁。他衣着无可挑剔，标志是那方红绸手帕，帕角永远从胸袋里探出来。若非长年习练、功夫深厚，决计不能把那方少不得的红绸手帕折得如此精确，露出的一线边缘回回分毫不差。在这一节上，正如在《赛马年鉴》上一样，这位老爷一丝不苟。
-费丽丝（Felise）走了进来，他的姿态却没有流露出一丝一毫的兴致，虽说这样一位人物在执法房里实在少见。他也不朝她那边随意瞥上一眼以示好奇；他究竟看见没看见她进来，只有天晓得。那圈发白的睫毛纹丝不抬——他脸上寻不出半点探询的神采。
-然而，这并排坐在执法房硬木长凳上的两个人，实在是一对稀世无双的组合——身后是警察，还有那股子馊味、正站着候判的流氓乞丐。
-费丽丝一身再素净不过的黑衣裳，那份出尘的美反倒愈发纯净地焕发光彩。
-两只手杖攥在一只干枯的手里，下巴快抵到膝盖，凹陷的两颊是泥土的颜色——因为没有血色，因为少了牛排和麦酒——老汉身子一摇一晃，喃喃自语：「俺认得你爷爷。」
-同样坐在案前的治安官书记员，对这反差心知肚明，频频朝长凳这边张望；在场的警察巡佐如此，连角落里那个刚因行乞被判了十四天的流氓乞丐也不例外。
-可康利·康利究竟看没看见费丽丝，谁也说不准。这个人高深莫测。
-多年来，人们对康利问过自己同样的问题：他看见了，还是没看见？是看见了藏在心里，还是脑子里一片空白？他似乎在凝神细听，在深深思索，可从来不见下文。
-最摸他底细的猎场看守，喝了酒便为这事犯嘀咕，讲过许多这方面的轶事。有一回单独陪老爷出去打猎，他眼见一只野兔从康利两腿之间窜过去，康利连枪都没从腋下拿出来。野兔跑掉了。「俺当然不能抢在他头里开枪，」看守人说，「不能夺他的猎物啊。可他压根儿没端枪。」
-又有一回，老爷真把枪端起来瞄一只鹧鸪，至少是朝一群鸟比了比；过了一两分钟，鸟都飞出了射程，他又不扣扳机把枪放了下来。可反过来，若是有一班子猎人同他一起出猎，老爷打得比谁都准，是出了名的好枪法。
-「谁也摸不透他，」看守人说。「不过随人家爱怎么编排他，有一句话俺可是敢说。他从来没给过俺啥——他不比有些老爷们那样出手大方——可他从不挑俺的错。他来瞧瞧小鸡儿、瞧瞧小狗儿，可从不挑错。他不絮叨。俺跟他十九年了，他从没跟俺说过一句重话。」
-然而这也不能断定，老爷到底是看见还是没看见。
-「可你听着，」看守人麦酒下肚，兴致上来了，接着说道。「人家都知道，他那脸蛋随他祖父——嘿，你听好。他祖父啊，照大伙儿说，方圆十英里内的俊闺女没一个不认得，跟她们的事儿也知道的邪乎多。可这一个呢，打眼都不瞧姑娘们一下。」
-莫测高深是这位老爷的头号品性。
-他老实温顺，向来叫干什么就干什么。他毫无异议地听母亲的；娶莱蒂西娅，是因为那位精明的老太太吩咐他娶。打那以后，他就听莱蒂西娅的。
-地产管家罗伯特·戈德温（Robert Godwin）怎么吩咐，他就怎么做。律师怎么提词，他就在公众集会上怎么说。凭着他那个身份，他坐上轻罪法庭的主席位，判词全由右手边的人低声念给他听。在议会里，党鞭叫他怎么做，他就怎么做。
-「正配康利！康利娶她真是再好不过！正是康利的贤内助！」人们见她如何领着康利走正路：荒地如何被圈占，小路如何被改道，田产如何被一圈严严实实的围栏圈死，镇子如何被步步收紧——一切为了产业的收益。「多能干的女人，正是康利的贤内助！」
-镇上有几位太太，私底下是断断容不下莱蒂西娅的。「太专断了，亲爱的，你知道的；」说到底，因为她是那匹当家的灰母马。哪个女人都想自己说了算，可哪个女人也见不得另一个女人骑在男人头上——哪怕那男人与自己毫不相干。她们恨这匹灰母马，却又一丝不苟地仿制她穿的那些衣裳。
-康利坐镇的轻罪法庭，判词常常严酷——官样的公道——这并非马斯伯里（Maasbury）独有。宣判时康利侧身坐着，双手交叠，眼往下看，隔一阵抬起那圈发白的睫毛，把判词一句一顿地甩出来，随即又沉回垂视里。他的脸上、声调里，从不见一丝同情、怜悯或兴致。是非曲直与他无干；放进他嘴里的，他照说就是。
-镇上有些老人，家道殷实，还记得他那位英俊的祖父——据说当年论仪表气度，可与拜伦（Byron）争第一——尽管镇子被一步步勒紧，尽管他对名下这片地方全然无心，尽管在他的名义下干出了无数细碎的压迫勾当，他们对这位老爷仍存着一份说不出口的好感。
-这些旧家族，没有一家不曾在不同年月里为康利府效过力。街上遇见时认他们一认、点个头、招一招手，他们就心满意足了；他们觉得自己有资格得这个礼数。他们没有得着。
-康利从来看不见他们；他从他们身边走过，就像从邮筒边走过一样；他会正对着他们的脸瞧过去，却浑然不觉。可若有人跟他搭话，他也和和气气地应答，甚至敬人一支雪茄，第二天再碰见同一个人，却又头也不回地走过去。
-至于莱蒂西娅，她带着轻蔑的冷漠把他们踩在脚下。「康利娶了她真是天大的好事！正是康利的贤内助！」然而天长日久，豪门大户——哪怕像康利府这样的人家——通常总有需要朋友的一天：莱蒂西娅这条路数，实在交不下朋友。
-可在这个奴性的世上，偏有人受得住任何踩踏，一招手便欢天喜地地凑上来效力。也许莱蒂西娅看透了这一层。这些老人——为了不叫自己看清骨子里的奴性——惯常说：说到底那不是康利；康利人不坏；这些事不是他干的，是他手底下人干的，再说一位绅士总不能连马夫干的每件事都门儿清。只要能见得着康利·康利本人，他实在是再好不过的人。
-论无所事事，这位老爷无人能及。他磨磨蹭蹭地闲逛，那样子难以描摹，因为要描摹总得说点他在做什么，而康利根本没做什么可说的。拿起报纸他不看；其实他什么也不读。东坐坐西坐坐，慢慢踱到地产账房；出来站在门口，点上雪茄，朝街两头望一望，谁也没看见。
-他的雪茄永远是上上之品——康利对雪茄的讲究，一如对《赛马年鉴》；旅馆酒柜前常听得人说：「这支雪茄，赶得上康利的了！」
-
-### X / 十
-===Original===
-
-A spectre had risen up of recent years to disturb the repose of the House of Cornleigh. Since the passing of the Ballot Act, Letitia had never felt quite secure upon her throne, for it seemed to her that it threatened to cut the very ground away from under their feet, especially if, as was threatened, the power to vote was extended to the agricultural labourers.
-If the agricultural labourer was allowed to vote﻿—in secret and free from control by aid of the Ballot﻿—what would he do to the House of Cornleigh?
-Robert Godwin reassured her, the family solicitor reassured her, the fourteen other district magnates reassured her; but Letitia was a clever woman, and she had instincts which far surpassed, in clearness of insight, all their logical training and boasted masculine superiority. Letitia was certain that the Ballot, if the labourers obtained votes, would put the axe to the root of the tree of Cornleigh.
-After the promise of the baronetage her anxiety redoubled, for it became an object of the utmost importance that Cornleigh should be returned once more to Parliament. Even supposing his party did not enter into power, still they retained great influence in a high quarter, and it was morally certain that he would become Sir Edward.
-Bitterness therefore was heaped upon the abominable Ballot Act: it was the symbol of all things vile in the eyes of the Cornleigh party, it was un-English, it was directed against the dearest traditions of our country; in short, the Ballot Act, as Gambetta said of something else, was the Enemy.
-The Ballot Act is the Act which enables every person to go and record his vote without fear of after-consequences from the vengeance of any party whose wishes he has crossed.
-The Ballot Act is the Magna Charta of modern days.
-Under it a man can act as he thinks and feels, and knows to be right, and is not to be overawed by any threat, fear, or authority.
-It secures to every Englishman genuine liberty, and under it free voting took place for the first time in all English history.
-The boast of Britain is freedom, but there was no freedom till the Ballot became law.
-I went as a boy to an election to see the fighting. Boys like to see fighting; it is their nature. There was a crowd about the polling booths armed with stout sticks, and all wearing a certain colour. If any man dared to so much as pass by whose colour was not their colour, he was set upon and beaten.
-I retain a vivid mental picture of one man on a white horse, who boldly rode up to record his vote with his colour﻿—not the crowd’s colour﻿—in his buttonhole. They swarmed round him, these noble freeborn people armed with sticks; they beat him on his horse, and they beat his horse; they dragged him off his horse and beat him, holding him up for the purpose; at last he fell down and they beat him on the ground, and presently began to drag and haul him along like a sack, helpless and insensible as he was. I lost sight of him in the surging mass of freeborn electors, and what became of him I do not know.
-This was fine fun for boys to look at. Now I went to see the fighting, but I never forgot the man on the white horse.
-To call this freedom appeared to me ever afterwards as simply a deliberate lie.
-Instead of freedom it was despotism of the worst and most tyrannous description.
-Under the Ballot Act the man on the white horse, if still living, can go up and record his vote in perfect safety; the vote he has given will never be known; and no Robert Godwin can harass him for acting according to his conscience.
-So deep is the impression made on the popular mind by the oppressions visited on those who dared to vote as they thought, that even now at this day, people have but partly rid themselves of the fear that someone will seek private and secret vengeance on them for doing as they believe right. Those who desire to uphold the cause of liberty should see that the secrecy of the Ballot is really secrecy, for suspicions have got about that it is not always so even now.
-You can now understand how an enormous power was taken from the hands of Robert Godwin when the new Magna Charta was passed, and why Letitia, clever woman as she was, dreaded the enfranchisement of the agricultural labourer.
-The view taken by the Cornleigh party was that the Ballot (which secures freedom) was demoralising (now just think!) in its action on the people, *who had always hitherto been accustomed to an atmosphere of freedom*.
-Is not this a deliberate lie?
-This sentence written out by Letitia was acquired by heart by the Squire, and introduced as a climax upon every public occasion. The respectable inhabitants of Maasbury applauded it to the echo.
-This deliberate lie became the motto of the Cornleigh party. It is a lie so flagrant﻿—so palpable﻿—so coarse and unscrupulous, that it is a marvel any English gentleman can make up his mind to utter it.
-Though there was no special trade in Maasbury﻿—and not many shoemakers with their radical awls﻿—still there were large workshops, there was a railway station and its attendant workmen, there were bricklayers (fearfully wicked, self-willed people, bricklayers﻿—nearly as bad as shoemakers), and some very large brickfields, the home of desperation, according to the Cornleigh creed.
-At the last election these folk, voting at last without fear of Robert Godwin and his agents (wonderful it is that such men should find so many willing tools in the practice of oppression), these men ran Cornleigh Cornleigh, Esq., very hard indeed, and reduced his usual majority to a mere handful.
-Was it not natural then that Letitia, with the title of “My Lady” hanging before her eyes, should be fearful of the next election?
-Even if the next election came and found the agricultural labourers still without the right to vote, it must not be forgotten that it would be Cornleigh’s final chance. The labourers’ claims could not be postponed any longer; if not at the next election, at the next after that they would be sure to vote, and how then with Cornleigh Cornleigh?
-And there was another consideration. An election is a costly matter: if he was secure of return, the money was well spent; but if Cornleigh’s narrow majority melted away and he lost it, the money would be wasted.
-The diabolical Ballot Act﻿—the abominable Ballot Act﻿—with its demoralising influence on a people hitherto accustomed to an atmosphere of freedom!
-There had been rumours flying about for some time that in despite of having married so energetic a woman, and in despite of having wrung the last shilling from the tenants, Cornleigh was not so rich as he ought to be, considering the extent of his property. Seasons had been bad, and although the district had partially escaped at first, still they had been trying and unprofitable, and there was now very serious trouble among the tenants. The expenses of the exquisite Letitia, and of the young Cornleigh boys and girls, were no trifle. Personally the Squire never seemed to spend a shilling, unless for a new silk handkerchief for his coat-pocket.
-Yet there were rumours of borrowed money; rumours of the mansion being about to be let﻿—imagine the loss to the town in the absence of “the family” on the Continent!﻿—rumours of the Squire’s being afraid to face the cost of another and perhaps dubious election; rumours of his having intimated an intention of not appearing again as a candidate unless the party liberally supported him with money.
-These rumours had so far an aspect of truth, that the Squire, instead of being in London, was at home while Parliament was sitting. But everyone was confident that Letitia would manage things: “Just the woman for Cornleigh! Capital thing for Cornleigh!”
-
-===Chinese===
-
-近年来，一个幽灵升起，搅扰着康利家的安宁。
-自《投票法案》通过以来，莉蒂西娅在她的宝座上就再没安稳过；在她看来，那法案大有把他们脚下的地基整个挖掉之势，倘若投票权真如所威胁的那样扩及农业雇工，就更不得了。
-若是让农业雇工也投了票——靠着无记名投票，偷偷地投，不受人挟制——他会把康利家怎么样？
-罗伯特·戈德温安慰她，家族事务律师安慰她，另外十四位本区显贵安慰她；可莉蒂西娅是个精明的女人，她的直觉洞察之透彻，远胜过他们全部的逻辑训练和自诩的男子优越。莉蒂西娅认定：一旦雇工们得了选票，无记名投票就会把斧头砍进康利这棵树的树根。
-得了从男爵的许诺之后，她的焦虑加倍了，因为康利能否再度当选进议会，成了头等要紧的事。纵然他的党一时不能执政，在上头也还有偌大的势力，他当上爱德华爵士，几乎是板上钉钉。
-于是种种恶毒都泼到那可憎的《投票法案》头上：在康利党人眼里，它是万恶的化身，它不合英国国性，它冲着我国最珍贵的传统而来；总而言之，《投票法案》，正如甘必大（Gambetta）评说另一桩东西时讲的，就是敌人。
-《投票法案》是这样一部法律：它让每个人都能去投下自己的一票，不必惧怕开罪了哪个党派而遭日后报复。
-《投票法案》是现代的大宪章。
-在它之下，一个人可以照自己的想法、自己的感受、自己明知是对的去行事，任何威吓、恐惧或权势都吓不倒他。
-它保障每个英国人真正的自由；在它之下，英国有史以来第一次出现了自由的投票。
-不列颠夸耀的是自由；可直到无记名投票成为法律，才有了自由。
-我少年时去看过一次选举，为的是看打架。男孩子爱看打架；天性如此。投票棚四周聚着一群人，人人手执粗棍，全佩同一种颜色的标志。谁若胆敢从旁走过而佩的不是他们那种颜色，便会被围住痛打。
-我脑子里至今留着一个人骑白马的鲜明画面：他扣眼里别着自己的标志——不是人群的那种颜色——堂堂正正策马上前来投票。这伙高贵的生而自由的人民挥着棍棒蜂拥而上；他们在他马上打他，也打他的马；把他拽下马来打，还专门把他架起来打；末了他倒在地上，他们就在地上打，随即开始像拖一只口袋似的拖拽他，那时他已人事不省，全无反抗之力。他在那片汹涌的自由选民的人海里从我眼前消失了，后来怎样，我不得而知。
-这对看热闹的男孩子是桩妙事。我本是去看打架的，可骑白马的那个人，我一辈子没有忘记。
-从那以后，把这种事唤作自由，在我看来自始至终就是一句存心的谎话。
-这不是自由，这是最坏、最暴虐的专制。
-在《投票法案》之下，那骑白马的人若还活着，便可以安然无恙地去投上一票；他投了什么票永无人知；任何罗伯特·戈德温都不能再因他凭良心行事而刁难他。
-当年加在敢照自己想法投票的人头上的迫害，在百姓心里刻下的印痕如此之深，以致时至今日，人们也只是部分摆脱了那种恐惧——怕有人会因他们做了自认正当的事，而寻上门来私下暗算。凡愿捍卫自由事业的人，都该盯紧无记名投票的机密是不是真正的机密，因为早有风言风语，说如今也未必回回做得到。
-如今你便明白，新的大宪章通过之时，罗伯特·戈德温手里被夺走了怎样一股巨大的权力；也便明白，莉蒂西娅虽是个精明女人，为什么惧怕给农业雇工选举权。
-康利党人的见解是：无记名投票（那保障自由的东西）败坏（你倒想想！）民心——对这班向来过惯了自由空气的人民。
-这难道不是一句存心的谎话？
-这句由莉蒂西娅写下的话，乡绅背得滚瓜烂熟，每逢公开场合便拿出来当压轴。马斯伯里的体面居民们把它捧上了天。
-这句存心的谎话成了康利党的口号。这谎撒得那么露骨——那么彰明——那么粗鄙而无所忌惮，任何一个英国绅士居然能下决心把它说出口，真是奇事一桩。
-马斯伯里虽没有什么特别的行当——制鞋匠连同他们那激进的锥子也不多——却有大工场，有火车站和车站上的工人，有砌砖匠（顶顶邪恶、顶顶任性的货色，砌砖匠——差不多和鞋匠一样坏），还有几片很大的砖场——按康利家的信条，那可是铤而走险之徒的老窝。
-到了上一次选举，这班人终于不再惧怕罗伯特·戈德温和他的爪牙（说来奇怪，这种人居然能在欺压百姓的营生里找到这许多甘心的帮凶），把康利·康利先生逼得好紧，把他惯常的多数票削得只剩一小撮。
-「夫人」的头衔就在眼前晃着，莉蒂西娅对下一届选举心惊胆战，岂不是顺理成章？
-纵使下一届选举来临时农业雇工仍无投票权，也别忘了那将是康利最后的机合。雇工们的诉求再也拖不下去了；这一届不给，下一届必定要投，到那时康利·康利又当如何？
-还有一层计较。选举是件花钱的事：稳操胜券，钱便花得值；可若是康利那点微弱的多数化掉了、他落了选，钱便打了水漂。
-魔鬼般的《投票法案》——可憎的《投票法案》——败坏着这班过惯自由空气的人民的民心！
-一时以来流言四起，说康利尽管娶了这么个能干的老婆，尽管把佃户们拧到了最后一个先令，以他的产业之大而论，家底远不及应有的厚。年成一直不好，本地起初虽侥幸躲过一些，终究艰难而无利可图，佃户中间如今已有很严重的困厄。讲究精致的莉蒂西娅，还有康利家那群少爷小姐，开销不是小数。乡绅本人倒好像从不花一个先令，除了给上衣口袋添一条新绸帕。
-然而有借债的传言；有府邸即将出租的传言——想想看，「这一家子」去了欧陆，镇上要损失多少！——有乡绅不敢再掏钱应付一场胜负未卜的选举的传言；有他已经放话、除非本党大方地津贴他银钱、否则不再出面作候选人的传言。
-这些传言有几分像真的：议会开会期间，乡绅不在伦敦，偏偏待在家里。但人人都信心十足，莉蒂西娅自有办法：「配康利正合适的女人！康利的好福气！」
-
-### XI / 十一
-===Original===
-
-But some thought it strange that the House of Cornleigh should fear the serfs upon its wide domain﻿—those serfs who had enjoyed for so many centuries its fostering care. Why fear those poor helpless cottagers whose destinies they had swayed so long﻿—whose hearts they had doubtless gained by centuries of kindness?
-Oh foolish House of Cornleigh! Foolish Houses of Cornleigh﻿—very much in the plural, for they are a multitude in number﻿—not to have made friends with Flesh and Blood, instead of grasping so blindly only at the mud underneath; neglecting and utterly ignoring the hearts that beat in the homesteads, laying hands so ambitiously on the mere surface of the earth.
-Assuredly the Houses of Cornleigh will be swept away when the Browns and Shaws and similar folk can give utterance to their minds in the practical form of the vote under the shelter of Modern Magna Charta.
-There is nothing so good as Law; nothing so evil as the Letter of the Law. Sitting alone in his justice-room, or in the midst of the fourteen other magnates at the Petty Sessions, Cornleigh administered the Letter of the Law in its harshest form to the labourers and poor folk who came under the jurisdiction of his tribunal. Most unjust﻿—though strictly legal﻿—were the sentences delivered upon the men who had nominally broken their contracts of service with the tenant farmers.
-It was policy﻿—deep statesmanship﻿—on the part of the landowning Petty Sessions in every case to strictly administer the Law in favour of their own tenants. Nor were the tenants themselves blameless in bringing such charges﻿—legally, yet foolishly﻿—against their men, well knowing that the men would not receive equity.
-Foolish Houses of Cornleigh, making yourselves infamous for unjust justice.
-The wits in Maasbury dubbed the Squire, Mr. Justice Shallow Cornleigh.
-The name stuck, but it was unjust to Shakespeare’s Justice Shallow; for it is a remarkable fact that in Shakespeare even the despicable characters have traits of manliness. Even Pistol beat a man.
-Justice Shallow had heard the chimes at midnight, had made the acquaintance of the bona robas, had been intoxicated (by inference), had sown wild oats in his youth.
-Mr. Justice Shallow Cornleigh had never been man enough to hear the chimes at midnight, nor to sow wild oats. His youth was blameless.
-Justice Shallow had corn and beeves﻿—riches gained by his own perseverance and parsimony in his settled middle-age.
-Mr. Justice Shallow Cornleigh had indeed land and beeves, but he had them in the same way as the puppy gets the hearthrug﻿—because he was born in the family, not because of any exertions of his own.
-Justice Shallow had spirit enough left in his old days to lend Falstaff a thousand pounds to push him at Court.
-Mr. Justice Shallow Cornleigh scrupulously bound every volume of “The Sporting Calendar,” but had never made a bet.
-Justice Shallow, lean and foolish, had traits of manliness; but of Cornleigh nothing of the sort had ever been recorded. The head of the House of Cornleigh was a nonentity.
-This was his fault, his guilt, his crime, in that he did nothing﻿—that he left all things to his steward Robert Godwin, to his Letitia, to the fourteen other magnates whose sentences he pronounced in Petty Sessions.
-With his authority he stamped their folly, and became responsible for it. Iniquity was done in his name, and he cast down his eyes and did not see it.
-It is a terrible thing when a fool sits in the place of power. Oppression is done without redress.
-The system is beyond defence which permits fools to sit in the place of power.
-Cornleigh himself was personally guiltless, but he made possible the crimes of others; he signed his name and sanctioned their tyrannies. Yet even in Maasbury, where so much had been done to alienate everyone, there was no animosity against the Squire himself. It was felt that it was not him.
-“Just the thing for Cornleigh! Capital thing for Cornleigh! Most energetic woman﻿—just the woman for Cornleigh!”
-Whenever an important division was at hand, the Squire ran up to town, patiently sat out the debate, recorded his vote on the right side, and came down home again to his morning cigar in the lane.
-His morning cigar in the lane under the oak was Cornleigh’s real life. Cast down upon the sward, his gaze did not appear conscious of the sunshine or the shade, the white clouds drifting over, the squirrels leaping, the blackbirds passing from time to time. But we do not see with our eyes only; we possess a sense which enables us to feel that things are there without actually seeing them. The outward appearance is not always an indication of the inner feelings, any more than the acts by which the world judges are always of our own free will. The inscrutable Squire may have seen, may have felt, and understood much more than he was credited with. “He never looks at no girls,” said the keeper.
-Possibly Cornleigh saw the “girls” without exhibiting signs of admiration; possibly he had sometimes met women whose gentleness of demeanour reminded him that a happier fate might have been his had not a Letitia appeared; possibly sweeter feminine influences might have led him to act a little for himself, to examine and think before he affixed his signature to documents, of the real effect of which he was now profoundly ignorant or indifferent.
-Still she was “just the woman for Cornleigh.”
-Possibly the Squire, sitting sideways in his justice-room, was really perfectly conscious of Felise’s presence, and not insensible to her loveliness.
-When at last the business was over, and someone asked if anyone wished to make an application to the magistrate, Felise motioned old Abner to rise, and advanced with him to the table. For a moment the Squire glanced at her, instantly resuming his downward look.
-“You wish to make an application?” said the magistrate’s clerk. Old Abner did not answer him, but stared hard at Cornleigh.
-“I knowed yer grandfeyther,” he said, shaking as he held on to the edge of the table in lieu of his sticks. For once I must write the words as he spoke them.
-The Squire did not reply.
-“I knowed yer grandfeyther,” repeated the old labourer. “You bean’t such a man as he wur.”
-“What is it you want?” asked the clerk.
-“State what you want,” repeated Cornleigh.
-“You bean’t half the man yer grandfeyther wur,” said old Abner. “Why doan’t yer do summat? Why be yer allus at home? Yer grandfeyther used to come round to us folk.”
-“This is irrelevant,” said the clerk.
-“Irrelevant,” said the Squire.
-“Don’t you know what you want?” asked the clerk. Had not Felise been there they would have quickly hustled the old fellow away.
-“Want! of course I knows. I wants to know why *he* doan’t do summat. There be a passel [parcel] of fools about, I can tell ’ee.”
-“His worship cannot sit here to listen to this,” said the clerk.
-“Why bean’t yer gone up to Parliament House?” said old Brown, quite heedless of the clerk.
-“Perhaps you will be good enough to explain what the man wants,” said the clerk, addressing Felise.
-A little confused by the unfamiliar surroundings, Felise tried to make them understand. The clerk helped her by cross-questioning, and at last it was clear that the application was for permission for the aged labourer to end his days in his cottage.
-“He has made such a capital garden,” said Felise, able to speak now. “He will never be able to live away from his garden. Could you not let him stay, Mr. Cornleigh? He worked for your grandfather and for your father﻿—he really has been a faithful old servant, and he cannot have much longer to live. It is not a great thing to grant. Do, please, think how very old and helpless he is!”
-The Squire glanced at her﻿—the excitement had flushed her cheek; she was radiantly beautiful﻿—and as quickly looked down again.
-“It is clearly a matter for Mr. Godwin,” said the clerk.
-“Evidently it is a matter for Godwin,” said the Squire, who always repeated what his advisers had said for him.
-“No, no,” said Felise quickly. “Do, please, decide this one little thing yourself, Mr. Cornleigh.”
-The Squire got up and went into the next room, followed by the clerk; they held a short consultation, and returned again.
-“His worship will confer with his steward,” said the clerk.
-“But﻿—but,” said Felise, “if you would look into it yourself, Mr. Cornleigh, you would see﻿—you would﻿—”
-“Mr. Cornleigh will confer with his steward,” said the clerk, closing his book and rising.
-“I﻿—I﻿—hum﻿—ah﻿—I mean,” said the Squire, as he too rose and began to retreat, glancing momentarily, “I will confer with my steward.”
-“But doan’t you know I?” said old Abner, as the Squire turned his back. “Doan’t you know I? Bless ’ee, I bought pegs of yer grandfeyther!”
-Squire and clerk were gone together; old Abner became very indignant.
-“Why didn’t he speak to I?” he grumbled. “I knowed his grandfeyther. Why doan’t he do summat hisself? A bean’t half the man his grandfeyther wur.”
-Felise could not persuade him to come away till the sergeant of police approached, and taking the old man by the arm quietly led him downstairs, and out into the roadway. There he went quietly with her, still muttering to himself about the Squire’s “grandfeyther.” She drove him home, and left him at the cottage.
-Mr. Goring was not in the least surprised at the failure of the attempt; for they considered it a failure since the Squire was going to consult with Mr. Godwin.
-Mary Shaw was very dull and downhearted when she heard about it; she had had such hopes in her mistress, believing that her beauty would be sure to carry the day.
-In his cottage old Abner was complaining to his wife of Felise’s interference and bad management. He was sure he should have got on all right if he had seen the Squire by himself, but she spoilt everything. “Hur would keep talking,” he said. “Hur kept on talk, talk, talk.” The truth being that he could say nothing for himself, and Felise had explained everything.
-Ingratitude is the nature of old Abner’s race; so many hundred years of hard poverty and petty oppression have crushed out the better feelings, especially in the aged. For one act of kindness in eighty years, why should they feel grateful?
-Still the fact remains that they are ungrateful, speaking ill of those who wish them well, incapable of understanding goodness of heart; the fact remains and renders them uninteresting and repellent, so that sympathy cannot attach itself to them. A little experience of their ways is sufficient to destroy the interest of the kindest-hearted.
-
-===Chinese===
-
-可有人觉得奇怪，康利府竟会怕自家广大领地上的农奴——那些几百年来受着它悉心照料的农奴。为什么要怕那些可怜无助的小屋人家呢？他们的命脉被攥了这么久，他们的心，几百年的恩情想必早收服了。
-哦，愚蠢的康利府！愚蠢的众康利府们——大大地要用复数，因为他们数不胜数——竟不知道去同血肉之人交好，只会一味瞎抓脚下的泥土；把田庄里那些跳动的心一概冷落、全然无视，野心勃勃地把手掌只按在薄薄的地皮上。
-等到布朗家、肖家和与他们一样的人，能在现代大宪章的庇护下用选票这种实际形式说出心里话的那一天，这些康利府们笃定要被一扫而光。
-没有什么比法律更好；也没有什么比法律的死条文更坏。独坐执法房也罢，坐在轻罪法庭上十四位显贵中间也罢，康利对他法庭辖下的雇工穷人们，一贯以最严酷的形式施行法律的死条文。对那些名义上毁了同佃户雇主佣工合同的汉子们，判词大多不公——虽说条条于法有据。
-地主把持的轻罪法庭逢案便严执法律、偏袒自家佃户，这是方针——是深谋远虑的治国术。佃户们自己也并非无过：明知手下的汉子讨不到公道，还要依法——却是愚蠢地——提出这些控告。
-愚蠢的众康利府们，以不公的公道把自己弄得声名狼藉。
-马斯伯里（Maasbury）的俏皮人给老爷起了个诨号：夏禄·康利法官大人。
-这名字叫开了，可冤枉了莎士比亚（Shakespeare）笔下的夏禄；因为有个值得注意的事实：在莎士比亚笔下，连可鄙的角色也有几分丈夫气。毕斯托尔（Pistol）还揍过人呢。
-夏禄法官听过午夜钟声，结识过那些花娘，喝醉过酒（这是推断），年轻时也荒唐过。
-夏禄·康利法官大人呢，从来算不得男子汉，不曾听过午夜钟声，也没荒唐过。他的青春无可指摘。
-夏禄法官有谷子有牛——那是他安顿下来的中年靠自己的勤勉和吝啬挣下的家当。
-夏禄·康利法官大人固然有地有牛，可他得来的路数，跟小狗趴上炉前地毯一样——只因为生在这户人家里，不是靠自己挣的。
-夏禄法官到了晚年还有精神头，肯借给福斯塔夫（Falstaff）一千英镑，好去朝廷钻营。
-夏禄·康利法官大人则一丝不苟地给《赛马年鉴》每卷装订成册，却从来不曾下过一回注。
-夏禄法官干瘦愚蠢，好歹有几分丈夫气；康利呢，这一类的事一桩也无案可查。康利府的家主是个空壳子。
-这正是他的过失、他的罪咎、他的罪孽：他无所作为——把一切都丢给管家罗伯特·戈德温（Robert Godwin），丢给他的莱蒂西娅，丢给那十四位大人物，再由他在轻罪法庭上宣读他们的判词。
-他用自家的威权给他们的愚行盖了印，也就替它们担了干系。恶行借他的名义施行，他垂下眼皮，视而不见。
-傻子坐上权位，是件可怕的事。压迫横行，无处申冤。
-一种容许傻子坐上权位的制度，是无可辩护的。
-康利本人倒是清白无辜，可别人的罪孽因他而成为可能；他签下自己的名字，为他们的暴虐背书。然而，连在马斯伯里这个人人被伤透了心的地方，也没有谁恨这位老爷本人。人们总觉得那不是他。
-「正配康利！康利娶她真是再好不过！多能干的女人——正是康利的贤内助！」
-每逢重要表决在即，老爷便赶进城去，耐着性子听完辩论，在该投的一边记下自己一票，再回到乡下，回到小路上他那支晨间雪茄跟前。
-橡树下小路上的那支晨间雪茄，才是康利真正的生活。目光垂落在草皮上，似乎不见阳光与浓荫，不见白云飘过、松鼠腾跃，也不见时时掠过的乌鸫。可我们并非只用眼睛看；我们另有一种感觉，不必真看见，也能觉出万物就在那里。外表未必总能说明内心，正如世人据以评断的那些行为，未必都出于我们自己的意愿。这位莫测高深的老爷，看见的、感到的、明白的，也许远比人们以为的要多。「他打眼都不瞧姑娘们一下，」看守人说。
-也许康利看见过那些「姑娘」，只是不露倾慕之色；也许他有时遇见过一些女子，她们的温婉举止令他想起来：若不是莱蒂西娅出现，他本可以有一份更好的命数；也许更温柔的女性影响本可以引他多少为自己做点主，在签字画押之前先审量一番、思索一番——如今他对那些文书究竟有何实效，或是一无所知，或是漠不关心。
-可她依然是「正是康利的贤内助」。
-也许侧坐在执法房里的老爷，其实清清楚楚觉出了费丽丝（Felise）在场，也并非对她的美貌无动于衷。
-案子终于了结，有人问还有没有人要向治安官递申请，费丽丝便示意老阿布纳起身，同他一起走向案前。老爷朝她瞥了一眼，随即又恢复了垂视。
-「你要递申请？」治安官书记员问。老阿布纳不理他，只死死盯着康利。
-「俺认得你爷爷，」他说，两只手没了手杖，只好扒着桌沿，身子直颤。这一回，我得照他说话的原样把词儿记下来。
-老爷没有答话。
-「俺认得你爷爷，」老雇工重复道。「你可赶不上他那个人儿。」
-「你到底要什么？」书记员问。
-「说说你要什么，」康利照样重复。
-「你连你爷爷的一半儿都赶不上，」老阿布纳说。「你咋不干点儿啥？咋成天价蹲在家里？你爷爷往常还来俺们这些人家里转转呢。」
-「这不相干，」书记员说。「不相干，」老爷跟着说。
-「你不知道自己想要什么吗？」书记员又问。若不是费丽丝在场，他们早把这个老头儿轰出去了。
-「要啥！俺当然知道。俺想知道他咋不干点儿啥。周遭有一大帮子傻子，俺跟你说咧。」
-「老爷大人不能坐在这儿听这些，」书记员说。
-「你咋还不滚去国会大厦？」布朗老头说，全然不理会书记员。
-「麻烦您说说这老头儿到底要什么吧，」书记员对费丽丝说。
-费丽丝被这生疏的场面弄得有些慌，还是尽力让他们明白。书记员连连追问帮腔，末了总算说清了：申请的是让这位老雇工获准在自己的小屋里终老天年。
-「他把园子侍弄得那样好，」费丽丝这下能开口了。「离了他的园子他活不成的。康利先生，您就不能让他留下吗？他给您的祖父做过工，也给您的父亲做过工——他实在是忠心耿耿的老仆人，也活不了多久了。这算不得什么大恩典。求求您，想想他多么老、多么无助吧！」
-老爷朝她瞥了一眼——激动染红了她的脸颊；她美得灼灼照人——随即又飞快地垂下眼去。
-「这显然该归戈德温先生管，」书记员说。「显然该归戈德温管，」老爷说——替他说话的人怎么说，他总是照怎么说。
-「不，不，」费丽丝急忙说。「康利先生，求您了，就这一件小事，您自己拿个主意吧。」
-老爷起身进了隔壁房间，书记员跟着；两人短短商议了一回，又回来了。
-「老爷大人要同管家商量，」书记员说。
-「可是——可是，」费丽丝说，「康利先生，您要是亲自过问一下，您就会明白——您就会——」
-「康利先生要同管家商量，」书记员合上本子，站起身来。
-「我——我——呃——啊——我是说，」老爷也站起身，一边退一边匆匆瞥了一眼，「我去同管家商量。」
-「你不认得俺？」老爷转过身去时，老阿布纳还在说。「你不认得俺？老天爷保佑你，俺还买过你爷爷的木橛子呢！」
-老爷和书记员一道走了；老阿布纳气得不行。
-「他咋不跟俺说话？」他咕哝道。「俺认得他爷爷。他咋自己不干点儿啥？他连他爷爷的一半儿都赶不上。」
-费丽丝怎么劝他都不肯走，直到警察巡佐走过来，拉住老人的胳膊，把他悄悄带下楼，带到外面的路上。这他才安安分分跟着她走，嘴里还咕哝着老爷的「爷爷」。她驾车送他回家，把他送到小屋门口。
-这一趟无功而返，戈林（Goring）先生毫不意外；老爷既要去同戈德温先生商量，他们便认定这是败了。
-玛丽·肖（Mary Shaw）听了这事，蔫蔫地满心沮丧；她原本对女主人抱着好大的指望，相信她的美貌必能马到成功。
-小屋里，老阿布纳正向老伴抱怨费丽丝多事、不会办事。他笃定，若是自己单独见老爷，本可以一切顺顺当当，偏是她把事情全搅坏了。「她就光会说话，」他说。「她就是说呀、说呀，说个没完。」其实呢，他自己什么也说不出口，全靠费丽丝把话讲明白。
-忘恩负义，是老阿布纳这一族人的天性；几百年的赤贫与小压迫，早把较好的情感碾轧殆尽，尤其在老人身上。八十年里只得一回善遇，凭什么要他们感恩？
-然而事实终究是：他们不知感恩，说盼着他们好的人的坏话，领会不了好心肠；这事实摆在那里，使他们显得乏味可憎，叫同情也无处附着。同他们稍稍打过一点交道，便足以磨掉最热的心肠。
-
-### XII / 十二
-===Original===
-
-Felise was sitting with Martial in the shade of the trees in Robert Godwin’s garden. This was a week after the return of Ruy, whose return had in fact brought it about, though in a manner unknown to either of them. The scanty foliage of the tall poplars and dying sycamores scarce gave them shelter from the slant rays of the evening sun.
-In that garden nothing had been planted afresh for generations; the boughs fell away with age, and no new spray grew to fill the interstice, till by degrees there was not much left beyond the trunks, stark and sere-tipped.
-The apples had ceased to bear, and the plums, as the felt slips rotted from the nails, drooped forward from the wall, destroying themselves with their own weight.
-The caterpillar had worked its fell intent, and the leaves remaining were shrivelled and brown.
-Mosses grew along the coping of the wall, and marked with green lines the mortar between the stones.
-A ragged hedge had encroached inwards on the grass plot; briars and brambles laid their hands on the turf.
-The sward was whitish-green; neglected for twenty years, it had been recently mown, and the stalks of the grasses gave it this colour.
-A sense of scantiness﻿—meanness and scantiness﻿—was everywhere about the place. Before them was the end wall of the house; it was narrow and low, and the roof sharp-pitched; the grey-stone slates weighed heavily on it. Some lichen had partly covered the brick against which the red sunset had shone so many years. The one small window at this end overlooking the garden was discoloured, and the panes seemed to have lost their transparency.
-Beyond the house the farm-buildings and ricks stood out plainly; no trees intervened to give seclusion to the homestead.
-The mean and scanty house, the bare trees, the whitish-green grass plot, the entire absence of flowers, the gravel path unweeded, the neglect and desolation indicated that the owners for generations had found their solace elsewhere than in the culture of home.
-The butterflies from the meadows at hand floated over, and left this sullen patch in the midst of the summer cloth of gold far behind them. The swallows did not descend to the eaves, for their nests had been thrust down with poles year after year till their affectionate clinging had at last been repulsed.
-All the glory of the summer evening could not light up the meanness of the place.
-A great passion renders the eyes of the imaginative as unobservant as those who possess no imagination. Felise did not see the scanty foliage which hardly prevented the sun from burning her cheek, the mean and flowerless garden, or the narrow and discoloured window. Her heart was occupied, and the sterile scene was nothing. Martial was there, and that was enough.
-They were talking of things not in the least relevant to their thoughts, as is often the case when the world, if it could see, would smile and say, “They are lovemaking.” Deeds in no degree exhibit the real character, nor do words express the ideas in the inmost mind. Even the deepest lovers whose hearts are as one often talk quite apart from their thoughts. But Martial was not a lover.
-“I like to see Shakespeare played,” Martial was saying, “without any scenery or accessories.”
-Newspaper topics, the passing book, some allusion to the theatre﻿—these were the subjects they had discussed, as chance acquaintances discuss them. Felise happened to remark that she much wished to see Shakespeare on the stage.
-“He is spoiled,” said Martial, “with rich dresses and diamond rings on the actresses’ fingers, with gorgeous scenery, with the very accuracy of the imitation of his era. It is not Shakespeare﻿—it is dress and glitter, and strut and mouthing; and you can never forget the advertisements which tell you you must admire it, it is so real, so lifelike. But that is just what makes it so unreal.”
-“Too mechanical,” said Felise.
-“Yes, that is it, too much machinery and upholstery﻿—the spirit of the play buried under Turkey-pile carpets, smothered and lost. But if you can only see Shakespeare on bare planks, in a common room﻿—a mere bare platform﻿—and perhaps but badly lighted, and the players in their ordinary dresses, or but just distinguished with a sword, or some emblem, and without any scenery at all, then, indeed, it is most beautiful.”
-“He is full of beautiful thoughts,” she said.
-“And then those beautiful thoughts come straight to you,” he went on, “and you feel them and think with them. It does not matter in the least if the actors are good or bad, indeed it does not want any acting at all﻿—the words are enough; and as you listen, lo! the bare planks of the platform fade away, and the depth of the green forest comes, and you hear the sound of falling water, and the song of birds, and yonder are deer in the glade. Something goes right to your heart, and it is so real and so true that the tears rise in your eyes﻿—for there is something sad in life always, and there is something sad in the very joyfulness of Shakespeare’s songs. When they sing, ‘For love is crowned with the prime’﻿—you remember ‘Between the acres of the rye’﻿—you can see the green corn and hear the nightingale, who sings while the corn is green. It is so beautiful, and yet it is so sad.”
-“I wish I could see it played like that.”
-“There are no actors then﻿—Shakespeare plays to you,” said Martial. “He plays himself, and speaks to you. It needs no actors. The best actors are in the way, they interfere; you see them and not Shakespeare. It is very wonderful, I cannot understand it, but there is that in Shakespeare which is not in any other book﻿—something that makes things real, as when Juliet tears down the artificial green leaves and throws them to Romeo; the leaves are as real as real can be.”
-“I will try and hear the plays without good actors,” said Felise.
-“You can see the stars plainly when Jessica’s lover speaks of them,” went on Martial, excited with a favourite subject and all aglow with his fired imagination; “you can see the heavens inlaid. You have seen the sky, I am sure you have, thickly studded with stars, so close together that the point of a needle would scarcely go between them. Once now and then the sky is like this. When I hear the words spoken on the stage I can shut my eyes and see the sky white with these myriads of stars. Shakespeare was always out-of-doors, in the fields and woods, and on the hills﻿—you may be certain that he was; some of his plays ought to be played in a green meadow. And the poems, they are hawthorn and June roses. But no one seems to care about them now﻿—no one cares for anything outside cities. In the sonnets﻿—” he stopped suddenly, and looked at his watch. “Mr. Godwin is a long time,” in a different and ordinary tone of voice.
-Martial had caught himself at his old extravagances, his old romancing, his old ideals coming up again, and beside a woman. This would not do. He would guard himself carefully in future, and talk of anything but the ideal or imaginative.
-All that Felise had once found in her solitary communings among the woods and far hills, now came to her in the tones of his voice. Yet she had scarcely heard the words he had uttered, and barely followed their meaning. She was thinking so deeply of the man, she could not think of what he said; she was silent for some time after he ceased.
-Presently, remembering he was one of Cornleigh’s largest tenants, she mentioned the case of old Abner, and asked if Martial would use his influence with the Squire.
-“I have no influence,” said Martial; “I am very sorry. I can do nothing. Don’t you know that farmers are despised? This Cornleigh Cornleigh was once asked by a tenant to put down a plank-floor in his house, as he suffered from rheumatism, and the stone-floor was cold. The Squire said stone-floors were good enough for farmers.”
-“I have heard that Mrs. Cornleigh says it is ridiculous farmers’ daughters should be called ‘Miss.’ ”
-“There is not the least chance for your aged cottager,” said Martial. “To the workhouse he must go; it’s good enough for him, you see. It is brutally cruel.”
-“Why are people so unfeeling?” said Felise. “I cannot understand why they are so harsh.”
-“Perhaps it is a lack of perception,” said Martial. “They do not see the misery they are causing; they cannot put themselves in someone else’s place. Has Mr. Goring been asked to sign the requisition and subscribe to the testimonial?”
-“Testimonial?”
-“To Edward Cornleigh Cornleigh, Esq., for his long and faithful service in Parliament. There is to be a grand demonstration to induce him to continue our representative. Everybody will go to Maasbury that day.”
-“Papa﻿—I mean Mr. Goring﻿—will not subscribe, I am sure.”
-Of trifles like these they talked while the sun declined, conversing not of what was in their thoughts, but making up little speeches addressed to the audience, as it were.
-
-===Chinese===
-
-费丽丝和马夏尔坐在罗伯特·戈德温家花园的树荫里。这是鲁伊回来一周之后；事实上正是鲁伊的归来促成了这一幕，只是促成的方式他们两个都无从知晓。高高的白杨和垂死的老梧桐只剩稀疏的叶子，几乎遮不住西斜的太阳。
-那园子里几代人不曾新栽过一草一木；枝条老去脱落，没有新梢长出来填补空隙，渐渐地，只剩下光秃秃、梢头枯焦的树干。
-苹果树早已不结果了；李树呢，随着拴枝的毡条从钉子上朽烂，从墙头向前垂下来，被自己的重量压垮。
-毛虫做成了它们狠毒的功业，残存的叶子皱缩而枯黄。
-青苔沿着墙帽蔓延，用绿线在石缝的灰浆上画出道道印子。
-一道破败的树篱朝草地里侵进来；野蔷薇和荆棘把爪子搭上了草皮。
-草地泛着白绿色；荒了二十年，最近刚割过，草梗子便给它染上这么个颜色。
-一种寒俭之感——寒酸而俭啬之感——弥漫在这地方的每个角落。他们面前是房子的山墙；墙窄而低，屋顶尖陡，灰石板沉沉地压在上面。多年来红艳艳的落日一直照着的那面砖墙，如今半覆着地衣。这一头俯瞰花园的唯一一扇小窗已经变色，窗玻璃仿佛失掉了透明。
-房子那边，农舍建筑和草垛赫然在目；没有一树一木遮隔，庄宅毫无隐蔽可言。
-这寒酸俭啬的房子，光秃的树，白绿的草地，花卉的一概阙如，长满杂草的碎石小径，这一片荒芜破败都表明：主人家多少代人，是在家园的经营之外别寻慰藉的。
-近旁草甸里的蝴蝶翩翩飞来，又飞过去，把这盛夏金缕衣当中一片阴沉沉的角落远远抛在身后。燕子不肯落到檐下来，因为它们的巢年复一年被竹竿捅掉，那一片痴恋的栖依，到底叫人给绝了。
-夏日黄昏的全部光华，也照不亮这地方的寒碜。
-炽烈的情感使富于想象的人变得同没有想象的人一样视而不见。费丽丝看不见那挡不住太阳灼她脸颊的稀疏树叶，看不见那寒碜的无花花园，也看不见那扇窄而变色的窗。她的心被占满了，这片荒芜的景致什么也算不上。马夏尔在这儿，这就够了。
-他们谈的事情同各自的心思毫不相干——世上人若瞧见了，常会含笑说一句「他们在谈情」的时候，多半正是这般情形。行止丝毫显不出真品性，言语也道不出心底最深处的念头。就连心心相印的爱侣，谈的也常常全然岔开心事。何况马夏尔并不是爱侣。
-「我喜欢看莎士比亚的戏，」马夏尔正说着，「不带一点布景和行头。」
-报纸上的话题，眼下流行的书，几句关于剧院的闲话——他们谈的就是这些，像萍水相逢的熟人那样。费丽丝偶然说了一句，她很想看舞台上演的莎士比亚。
-「叫他给糟蹋了，」马夏尔说，「华服呀，女演员指头上的钻戒呀，绚烂的布景呀，还有对他那个时代亦步亦趋的考究仿造。那不是莎士比亚——那是衣裳和光亮，是装腔和做势；何况你总忘不了那些广告，说您务必赏叹，多逼真，多栩栩如生。可恰恰是这一点，叫它假透了。」
-「太机械了。」费丽丝说。
-「对，正是这样，机关和铺垫太多了——戏的神魂埋在土耳其长绒地毯底下，闷死了，埋没了。可你要是能在光板子上、在一间寻常屋子里看莎士比亚——就一座光秃秃的台子——灯光兴许还昏暗，演员穿平常衣裳，或者只凭一柄剑、一样标记分辨角色，压根儿没有布景——那才真是美极了。」
-「他满是最美的思想。」她说。
-「于是那些美的思想便直直地送到你心里，」他接着说，「你感到它们，随着它们想。演员演得好坏全不相干，其实压根用不着演——有那些词句就够了；你听着听着，看哪！台子的光板褪去了，绿林的深处来了，你听见瀑布的水声、鸟儿的歌唱，林间空地上那边还有鹿。有什么东西直抵你的心，那样真，那样实，泪水涌上你的眼眶——因为人生总含着几分悲伤，就连莎士比亚那些歌的欢快本身里，也含着几分悲伤。他们唱『爱以青春为冠冕』的时候——你记得那首『在黑麦的田垄之间』——你看得见青青的麦子，听得见夜莺，麦子青青的时候它一直在唱。那么美，却又那么哀。」
-「但愿我能看到那样演的戏。」
-「那时便没有演员了——是莎士比亚亲自演给你看，」马夏尔说。「他自己扮演自己，对你说话。用不着演员。最好的演员反倒碍事，他们横在中间；你看见的是他们，不是莎士比亚。这真是奇妙，我也说不明白，可莎士比亚身上有一种任何别的书里都没有的东西——一种叫万事变得真实的东西，就像朱丽叶扯下那假造的绿叶抛给罗密欧的时候；那叶子真得不能再真。」
-「往后我要试着去听没有好演员的戏。」费丽丝说。
-「杰西卡的恋人讲起星星的时候，你就能清清楚楚看见那些星星，」马夏尔继续说，为这个心爱的话题所激动，点燃的想象使他满面生光；「你看得见那镶满星斗的天穹。那样的天空你见过的，准见过，繁星密布，星与星近得针尖都插不进去。天穹偶尔会有这样一夜。在台上听到那些词句时，我能闭上眼，看见满天繁星把夜空照成一片白。莎士比亚总是在户外，在田野和树林里，在山冈上——这一点你可以笃定；他的有些戏，就该在青青草地上演。还有那些诗，它们就是山楂花和六月的玫瑰。可如今似乎谁也不把他们放在心上了——城市之外的东西谁也不放在心上。说到十四行诗——」他猛地刹住，看了看表。「戈德温先生去了好久了。」换了一种平平常常的声调。
-马夏尔及时收住了自己——他的老毛病，他那些旧日的遐想、旧日的理想又冒头了，而且还是当着一个女人。这可不行。往后他要严严守住自己，什么都可以谈，独独不谈理想，不谈想象。
-费丽丝从前在树林间、远山上独自神游时所寻见的一切，此刻都在他的声调里来到她身边。然而他说出的话她几乎没有听进，意思也几乎没有跟上。她太深地想着这个人，想不了他说的话；他停下之后，她还沉默了好一阵。
-过了一会儿，想起他是康利家最大的佃户之一，她便提起老阿布纳的事，问马夏尔可愿在乡绅面前代为说项。
-「我没有影响可言，」马夏尔说，「非常抱歉。我无能为力。你不知道庄稼人是叫人瞧不起的吗？这个康利·康利，曾有佃户求他在屋里铺一层木板地，因为那人有风湿病，石板地太凉。乡绅说，石板地对庄稼人已经够好的了。」
-「我听说康利夫人说过，庄稼人的女儿也配称『小姐』，简直可笑。」
-「你那老村户没有半点指望，」马夏尔说。「他只能进济贫院；你瞧，那对他就算好的了。狠得残忍。」
-「人们为什么这样无情？」费丽丝说。「我不明白他们为什么这样狠心。」
-「也许是感觉迟钝，」马夏尔说。「他们看不见自己造下的苦；他们设身处地不了别人。请愿书和赠礼的认捐，请过戈林先生签名了吗？」
-「赠礼？」
-「献给爱德华·康利·康利先生的，酬谢他在议会里长期忠实的效力。还要办一场盛大的集会，劝他继续做我们的代表。那天人人都要去马斯伯里。」
-「爸爸——我是说戈林先生——肯定不会捐的。」
-日头西沉，他们谈的就是这些琐事；谈的全不是心里想的，倒像是编些小话，说给旁观的人们听。
-
-### XIII / 十三
-===Original===
-
-Felise was thinking: “How well he talks﻿—what ideas he has! his voice is low, but it is deep and strong; his lips are well-shaped﻿—I should like a kiss. That is a shabby old coat; yes, your coat is much worn, sir, but it suits you; you look a gentleman all the more, perhaps. How I should like to give you a new one! Who gave you that gold pin in your tie, I wonder﻿—some woman? His ears are good; most men have ill-formed ears. His hair is very fine, like silk. I wonder what he is thinking of﻿—me﻿—is he thinking of me at all? There is a small mole on his neck. Why doesn’t he look at me﻿—he has such fine eyes? Your hands are not small, sir, nor are they white. I do not like white hands; they look as if they could not do anything. Your hands are a little sun-browned, and they are not small and feeble; I think you could give anyone a hard knock, though you are not very big. Why don’t you look at me? Look at me straight in the face, now do, there’s a dear! I hope he is trustful, but why does he look away?﻿—he looks anywhere rather than at me. Yes, you have a very good neck﻿—that makes your head appear so good. Why do you want to hide your eyes? I wish my hair was just the same shade as his; how nice it must be to have hair that colour! His boots have been mended. Ah! it is hard times with him﻿—wish I was sharing them! His handkerchief wants darning. How glad I am I gave him his horse again! How angry papa will be when he finds out what I did! He *is* handsome﻿—I wonder how many girls have flattered him! I dare say he is quite spoilt. Will he ever like me? He will not look at me; I will contradict him presently, then perhaps he will.”
-Martial was thinking: “How fortunate I exhausted all my romance before I met her! There is no knowing to what lengths I should have gone; but luckily all those extravagances are gone by. These are very common old Windsor chairs. I don’t believe our miserly steward has a respectable chair in his dog-kennel, i.e. his house﻿—wretched hard old chairs; but how gracefully she rests herself in hers! Her body seems to poise on itself and repose without the chair, as if the chair was merely put there to content the eye of the spectator; she rests like an Immortal on the ether. Really she does do things nicely﻿—to see her walk, it is a picture. I think she sighs now and then. I believe she breathed more deeply just then; of course she does that because it makes her bust swell and fall more. Oh yes, the cunning of these women is something beyond the power of man to circumvent. Breathe as deeply as you like, it is no use. I am case-hardened. I have been through all these experiences﻿—old birds and chaff, you have heard. Very beautiful no doubt, but still a woman. Very interesting indeed. I know more than you think. What a lovely shoulder she has beneath that dress﻿—I shall never forget it. You don’t know what a view I had when you were bathing. And her hair reaches down to her knee, very nearly; thick, too, wavy and fine. But that is nothing to her shape and her knee﻿—there, she has just moved her knee. I can see it quite plainly through the dress as I saw it then, white and dewy from the water. She makes believe to listen to everything I say﻿—just as if she cared, just as if she liked what I say about things. What a stupid I am to talk to her of anything beside a bonnet! I can feel she keeps looking at me; very likely she wants to try another glance on me﻿—long and passionate. No, no, nothing of the kind; I won’t permit you. I will keep my eyes on the grass or the trees as firm as possible. In the sonnets there is a line﻿—pooh! I will not remember such folly. I wish she would move a little farther away. I can feel her sitting near me. I don’t like this﻿—when’s Godwin coming? I must get out of it. Her shoulder and her neck, and her white knee﻿—her dress is quite transparent to me. I never could have thought there was anyone so lovely in the world. Now her hand﻿—there it is drooping; it is not only white, it is lit up within with some delicious light﻿—some clearness, as if it was the dawn under the skin. There, she has raised her hand; she rests her head against it a moment. Now see, it is not transparent like that of anyone very ill; it is plump, but it is alight, aglow﻿—the dawn is inside it. She is Greek, and yet she is not; she is English-Greek; the mingling of the styles of the antique and the English produces the greatest beauty. She feels delicious to sit by; something seems to influence me; it is extraordinarily pleasant sitting by her. There is something dreamy in it, as if she were Cytherea. Here, what am I at! Romancing. She’s only a woman. However, I need not worry myself about occasional lapses. I am hardened enough, in all conscience. This sort of creature is very well as a Picture; you don’t want to get excited over it. She looked straight at me then. No, I am *not* going to look at you﻿—much too cold for that. Must say something, I suppose. Now I have sat by her once, I could do so every day without the least danger. There, the sunlight has touched her hair﻿—”
-Aloud he said: “The sun is still very warm, although sinking.”
-“The warm weather is welcome to you, I suppose; it is good for your wheat, is it not?” she replied.
-“Yes, it is; still it is not much use. It is too late﻿—or seems so. Any weather is good enough for a despised farmer.”
-“I do not see why they should be despised.”
-“I am weary of it,” said Martial, suddenly throwing off his air of studied indifference. “We go on﻿—at least I do﻿—from hand to mouth, year after year; it is a most unpleasant position. We are permitted to exist﻿—on charity. As a great favour, out of his gracious benevolence our landlord presents us with ten percent﻿—as a present, not as our right. I think I shall get out of it. I am very much inclined to sell off and go to the States﻿—”
-“The States!” repeated Felise in a low voice, shocked and alarmed.
-“Yes, I think so. This system of touch-the-hat is too much for me. Certainly the farmers are very much to blame; it is perfectly sickening to see their servility, all praising and be-lauding and applauding the very men they hate. There is nothing sturdy or independent about the British farmer of our day﻿—truckling to the landlord, and truckling to the steward, and truckling to the solicitor, and truckling to the parson; it is most contemptible. If they had had the courage to say what they thought, and if they had had the common sense to combine together, they could have done whatever they chose. But as for combination, they are incapable of it. Now it is too late.
-“Why too late?”
-“The labourers﻿—your old cottager, for instance﻿—are going to have votes, and in future the country, I mean the rural districts, will be in their hands. The farmers as a governing class will disappear.”
-“Then old Abner will be able to stay in his cottage,” said Felise, naturally jumping to a conclusion.
-“Events will not move quick enough to serve him, I fear,” said Martial. “His wrong is but one among so many. What rouses my indignation is the complacent assertion that there is really nothing wrong. So much philanthropy, and so many reforms in workhouses and prisons, and in the laws, they say, have removed everything cruel and harsh, while I believe it is just the reverse; I believe there is just as much cruelty and harshness in the workhouses and prisons and infirmaries﻿—in the whole system﻿—as ever there was. Really, I do think that the more philanthropy is talked about, and especially scientific philanthropy, the more individual suffering there is. It is all so vague. They give thousands to hospitals﻿—not a penny to a poor man. Cornleigh Cornleigh would subscribe a hundred pounds to a new hospital, but he would not permit your aged cottager to stay in his home﻿—nothing of the sort; drive him to the workhouse. There is nothing so cold-hearted as philanthropy.”
-“You mean it is all given to the buildings, and not to the sufferers.”
-“That is it; but I am afraid the sun is too warm for you.” The sunset-glow now came full upon Felise’s face.
-“No, not at all. Besides, I have my sunshade.”
-She had her sunshade, indeed, and had thrown it carelessly over her shoulder, so that if the sun had been shining at her back it would have protected her; but the rays came from the right hand﻿—across Martial﻿—so that the parasol was useless in the position she had it. If she had shaded herself from the sun she could not have seen him, as the parasol would intervene﻿—that was the reason of her apparent carelessness.
-The door of the house creaked, and Robert Godwin came out; they rose and met him. He said that he should not require Martial’s services further that evening﻿—would he come the day after next? Martial agreed, and went to fetch Ruy from the stable. Both of them accompanied Felise some way towards her home, then wished her “good evening,” and parted.
-The same scene occurred on the next occasion of Barnard’s visit to Godwin; Martial and Felise sat in the scanty shade of the poplars on the white-green lawn, thinking of one thing, and talking of another.
-That the altered position of their affairs might be thrown into relief, it seemed best to delineate the circumstances first before explaining them; just as actors come on the stage and begin to tell their story afterwards. Robert Godwin had contrived this, and every other evening Felise and Martial, in the shade of the tall poplar, sat on his lawn, idle, side by side, till the glow of the sunset touched her cheek.
-
-===Chinese===
-
-费丽丝心里想的是：「他谈得多好——他多有思想！他的嗓音低，却深沉有力；他的唇形生得好——我真想要一个吻。那是件寒酸的旧上衣；是啊，您这件上衣穿得很旧了，先生，可它很称您；说不定反倒更显得您是位绅士。我多想送您一件新的！您领带上那枚金别针是谁送的——是哪个女人吗？他的耳朵生得好；多数男人的耳朵都长得不成样子。他的头发真细，像丝一样。不知他在想什么——想我——他到底想没想我？他脖子上有一颗小痣。他为什么不看我——他有那么好看的眼睛？您的手不小，先生，也不白。我不喜欢白手；白手看上去什么都干不了。您的手让太阳晒得微黑，不细小也不软塌；我想您能给谁狠狠一击，虽然您个头不算大。您为什么不看我？直直地看着我的脸吧，看吧，好个亲人儿！但愿他是可信的，可他为什么把眼光挪开？——他看哪儿都行，就是不肯看我。是啊，您的颈子生得真好——这才衬得您的头那么好看。您为什么要把眼睛藏起来？但愿我的头发同他的一色；有那样颜色的头发该多好！他的靴子补过。啊！他的日子不好过——真愿同他一起熬！他的手帕需要织补了。我把马还给了他，多高兴啊！爸爸发现我干的事，该多生气！他真俊——不知多少姑娘奉承过他！说不定他早给惯坏了。他会喜欢我吗？他不肯看我；待会儿我偏要驳他一句，那时他也许就看了。」
-马夏尔心里想的是：「多亏我在遇见她之前把满腔罗曼史耗光了！否则天知道我会痴到什么地步；幸好那些狂想都成了过去。这些温莎旧椅真够寒碜。我们那位吝啬的管家，他那狗窝——我是说他的屋子——里我担保找不出一把体面椅子——全是硬邦邦的破旧椅子；可她坐在椅子里，姿态多么优雅！她的身子仿佛自成支点，不倚椅子也能安坐，那椅子不过是摆在那儿悦观众之目罢了；她像一位不朽的神祇，栖在清气之上。她做事真是样样妥帖——看她走路，就是一幅画。我想她不时在叹息。方才她呼吸深了一下；她那样做，自然是为了叫胸脯起伏得更动人。哦是的，这些女人的狡黠，男人的心智根本斗不过。随您深呼吸去吧，没有用。我早已刀枪不入。这一套我全经历过——老鸟不上谷糠的当，这话你总听过。无疑非常美，但终究是个女人。确实非常有味。我知道的比您想的多。她的肩在裙子底下多可爱——我一辈子忘不了。您不知道您洗澡时让我看了个多全面。她的头发一直垂到膝头，差不多了；还厚，波浪似的，又细。可这同她的身段和膝头相比又算不得什么——瞧，她刚动了动膝盖。隔着裙子我看得清清楚楚，就像当时亲眼所见，白白的，带着水珠莹润。她假装听我说的每一句话——好像真的在听，好像我喜欢谈的那些事她也喜欢。我真蠢，同她谈什么不好，偏谈帽子以外的事！我觉出她在不停看我；多半是想对我再试一回那种眼波——悠长而炽热的。不，不，没那回事；我不容许您。我要把眼睛牢牢钉在草地上、树上。十四行诗里有一行——呸！我才不记这种蠢话。但愿她挪远一点。我感觉得到她坐在我近旁。我不喜欢这样——戈德温什么时候来？我必须脱身。她的肩，她的颈，她白白的膝——她的裙子在我眼里是透明的。我从没想到世上会有这样可爱的人。瞧她的手——正垂着；不只白，里头还透着一种美妙的光——一种清亮，仿佛皮肤底下是黎明。瞧，她抬起手了；把头倚在上面歇了一会儿。再看，它不像重病之人的手那样透明；它丰润，却发着光，燃着亮——黎明就在它里面。她是希腊式的，又不是；她是英国希腊式；古典风与英国风的交融，造出了至美的美。坐在她身旁甜美极了；仿佛有什么在影响我；坐在她身边异样地愉快。这里头有一种梦境般的东西，仿佛她是库忒瑞亚。嘿，我在干什么！又痴想起来了。她不过是个女人。不过，偶尔失一回神，也犯不着自寻烦恼。凭良心说，我的心肠够硬了。这种造物当一幅画看看很好；犯不上为她动情。她方才直直地看了我一眼。不，我才不看您——看您就太没分寸了。总得说点什么吧。如今我在她身边坐过一回，往后天天坐也不带一丝危险。瞧，阳光落到她头发上了——」
-出声他说的是：「太阳虽在下沉，还是挺暖的。」
-「这样的暖天您是巴望的吧；对您的小麦有好处，不是吗？」她答道。
-「是，有好处；可也没有多大用了。太迟了——或者是显得迟了。对叫人瞧不起的庄稼人，什么天气都够好的了。」
-「我不明白他们为什么该被瞧不起。」
-「我厌倦透了，」马夏尔说，突然卸下那副刻意装出的淡漠。「我们这么熬着——至少我是——一年一年勉强糊口；这处境再难受不过了。我们被容许活着——靠施舍。我们那位地主大发慈悲，格外开恩，赏给我们一成利——是赏的，不是我们的权利。我想我要抽身了。我很想把家当卖掉，去美国——」
-「美国！」费丽丝低声重复，又惊又慌。
-「是的，我想是这样。这套脱帽哈腰的制度，我受够了。当然，庄稼人自己也大可责怪；眼看他们奴颜婢膝，把心里恨的人夸了又夸、捧了又捧、赞了又赞，真叫人恶心透了。如今的英国庄稼人身上没有一点硬骨或独立——向地主献媚，向管家献媚，向律师献媚，向牧师献媚；最是可鄙。倘若他们有胆量说出心里话，倘若他们有常识懂得抱成团，他们想干什么就能干成什么。可说到抱团，他们没这个本事。如今太迟了。」
-「为什么太迟？」
-「雇工们——比如你那位老村户——就要有选票了，往后这乡下——我是说乡村地区——要捏在他们手里。庄稼人作为一个发号施令的阶层，就要消失了。」
-「那老阿布纳就能留在他的小屋里了。」费丽丝说，自然而然一下子跳到了这个结论。
-「只怕时局走不了那么快，帮不上他，」马夏尔说。「他受的冤屈只是千百桩里的一桩。真正激起我义愤的，是那种心满意足的断言，说天下其实并无不公。他们说，慈善事业这么多，济贫院、监狱和法律的改革这么多，一切残酷严苛都已革除；我却信恰恰相反；我信济贫院、监狱、医务所里——在整个制度里——残酷与严苛同从前一样多。说真的，我确实认为，慈善谈得越多——尤其是科学的慈善——个人的苦难就越多。一切都是那么空泛。他们几千几千地捐给医院——却不肯给穷人一个便士。康利·康利肯为一座新医院认捐一百镑，却不许你那位老村户留在自己家里——决不；非把他赶进济贫院不可。再没有比慈善更冷心肠的东西了。」
-「您是说，钱都给了房子，没给受苦的人。」
-「正是；不过，只怕太阳对您太晒了。」落日的余晖此刻正满满照在费丽丝脸上。
-「不，一点不晒。再说，我有阳伞。」
-她确实带着阳伞，还漫不经心地把它搭在肩后；倘若太阳在她背后，这样倒是遮得住的；可光线从右手边来——隔着马夏尔斜照过来——阳伞拤在那个位置便毫无用处。她若真拿伞遮阳，就看不见他了，因为伞会横在中间——这才是她那副看似粗心的样子背后的缘故。
-屋门吱呀一响，罗伯特·戈德温走了出来；两人起身迎上去。他说当晚不再需要马夏尔效劳了——后天再来一趟可好？马夏尔应承了，去马厩牵鲁伊。两人陪费丽丝走了一段回程的路，道了「晚安」，分了手。
-巴纳德下一次来访戈德温时，同样的光景又演了一回；马夏尔和费丽丝坐在白绿草地上白杨稀疏的荫凉里，心里想的是一回事，嘴里谈的是另一回事。
-要叫他们处境的这一变化显得分明，最好先把情景描画出来，再作解说；正如演员先上台亮相，随后才开讲来历。这一切都是罗伯特·戈德温安排的；每隔一个晚上，费丽丝和马夏尔就在他园子里高高的白杨树荫下，闲闲地并肩坐在草地上，直到落日的余晖染上她的脸颊。
-
-### XIV / 十四
-===Original===
-
-If our old habits are suspended, how rapidly the touch of living hands disappears from our inanimate surroundings. Almost the instant the living hand is withdrawn, dust settles on the furniture and the room.
-Dust thickens in the ink; the pen corrodes; papers become gritty; the moisture of the air or the heat of the sun curls photographs; desolation dwells in every nook and corner.
-The smooth surface of the polished table is strewn with the fine particles deposited by the atmosphere; it is sown with dust. Time so soon asserts his reign. But a day or two is sufficient; the flowers left in the vase wither, and the air becomes dull and lifeless let but the door be closed for three days.
-When I return to my chamber and find it thus, I hasten to push the books aslant from the positions in which they have been lying, to upset some of the papers and give them a new aspect, to flick the dust from the table, to open the window. The change is instant; immediately the chairs appear comfortable, and the room a habitation for the living. Yet it is sorrowful to reflect how soon﻿—but a day or two﻿—and already the dust has gathered over the place we filled.
-Robert Godwin was sitting at his desk in his bedroom﻿—his desk you will remember was the washstand, and stood by the narrow window. Half the embrasure of the window﻿—deep in the thick wall﻿—was lit by the slant rays of the evening sun. Cobwebs had grown in the corner of the casement, and stretched out over the piles of papers.
-They were gritty with dust; they had not been touched lately. Dust was thickening the ink; the pen was corroding; fragments of a torn-up envelope lay on the floor. He sat there, but the desk and the window were full of desolation. Old habits were suspended; the touch of the living hand was withdrawn. The pen was not dipped in the ink, the papers remained unmoved, and dust collected in the folds, and spiders spun threads about them.
-He sat with his left arm on the washstand in such a position that he could see what was doing in the garden underneath. He was watching Felise and Martial, whom he had himself set there to be watched.
-The slow sun scarcely moved in the western sky, and the lines of shade cast by the bars of the casement dragged upwards. Flies buzzed against the pane﻿—buzzed and crawled and buzzed again﻿—the only sound in the still room.
-Fixed and intent upon the pair in the shade of the grey poplar-tree, Robert Godwin sat and watched and watched, and held this thing up close and closer to his mind to see and understand it.
-He had worked it out in this way: so soon as Felise had purchased Ruy she ceased to walk over; that was reasonable enough, because there was nothing to attract her. But what had become of the horse? She did not ride him, and Godwin could not hear that it was at Mr. Goring’s. There were plenty to bring him information, for although they hated him they hastened to serve his will.
-This is man. Not man as he would be if his aspirations were encouraged instead of being beaten out of him, but man as he exists on sufferance, the slave-man. His meanest and basest parts are encouraged, his servility rewarded, his treachery accounted a merit. This is the slave-man.
-No tyrant, however evil, has yet lacked ready hands to execute his most abominable will. To read how eagerly men have rushed to serve the despot is the bitterest, the saddest matter of history; it is the saddest sight in our own day.
-Godwin had mean tools enough ready to serve him with hand or tongue; yet he never paid them. They received no reward, to serve him was its own reward﻿—to such a depth of degradation does the slave-man descend.
-These miserable village wretches, from whom this despot took away the spring, from whom he had tried to take their common, over whom he had domineered so long, were only too proud and glad if they could do him some mean service. He paid his labourers the lowest of all the farmers, yet he never wanted for ploughman or carter. They would work for him sixpence cheaper than for any other, and overtime for nothing; they would submit to be driven and hectored; they clung to his employment as a glad thing.
-The meanness of man﻿—slave-man﻿—is inexpressible. Some, I verily believe, delight to be slave-men; it is a joy to them, and they would not change their condition; not only miserable village wretches, but men in good position, well-to-do sycophants.
-Godwin had but to ask once if Ruy was at Mr. Goring’s, and several tongues informed him that the horse had never been there.
-Three or four days afterwards he met Martial on Ruy. Neither of them said anything about the horse﻿—Martial, because he knew the man well, and that he would not give him any information; Robert, for several reasons.
-With the clue in his hands, and behind the scenes, Godwin easily understood how Ruy had passed back into Martial’s possession.
-Felise had bought the horse to give him to her lover.
-She had come over morning after morning to feed the bay with apples because she loved his original owner. She stroked his neck﻿—it was as if she had stroked Martial’s head; she spoke to him gently as if she caressed her lover; she walked beside him, and reluctantly left him at the stall.
-She was poor, yet she had got seventy pounds together to return her lover his favourite.
-This thing then had been in her mind that sleepless night when he delved by the lantern, when after nine years hope began to shine like a sunrise upon him.
-This was in her mind as she stood at his side, when he felt the touch of her dress, and inhaled the sweetness of her breath. While the sunrise of hope shone upon him, her heart was given to another; given, too, in the boldest, the most open manner﻿—a manner at which the world would make mock and mouthing as beyond a modest affection.
-The lash was laid upon his naked heart; it cut deeply, but he made no sign.
-It would have been easy for him to set mischief afoot; he had no doubt Felise had kept her uncle in ignorance of what she had done. But he said nothing; he watched and waited.
-He held a secret with Felise; this was a strong position. In a measure she was in his power.
-He would not play into her hands and let another man﻿—let Martial know that she had done this for love of him.
-Would any woman now have let another woman know that a man had in secret gone to some great length for her?
-The solace of his hands was lost; no occupation could numb the biting of the sharp pain within. From his workmen he suddenly snatched their tools, and beat his heart as it were against solid stone and timber. From the stone-breaker in the yard he seized his hammer and broke the very stones﻿—the hard flints﻿—shattering them as if the blow destroyed the nerve. He used the saw and the axe; he stooped and put his shoulder to the heavy beams and trunks of timber; with vehement energy he strove to overcome.
-There were always works in progress upon the estate; he visited them, and threw his body against the weight and inertia of dull matter. It availed nothing; the pain was not to be beaten out.
-One thing only he could not do now﻿—he could not write. The pen was laid aside, and the dust thickened in the ink, and rendered the papers gritty.
-The carpenter can plane and hammer, and the mason can use his trowel; the blacksmith can swing his sledge and whistle at his bellows; the ploughman can follow his plough though the load of sorrow be at his heart, and the grief, never to be wholly healed, remain open. But to write﻿—who can write? The spectre rises between the mind and the paper; letters may be traced, but meaning flies before it can be transcribed.
-There is no labour so heavy as writing when the heart is cruelly hurt.
-He could not do it; nothing else was neglected, but letters accumulated and piles of accounts lay as they were thrown in the ledge of the window.
-So long as he had Felise to himself, so long he had endured. For, in a sense, he had had her to himself.
-Dwelling upon her the whole day through, and day after day, month after month, for nine years, she had come to be his own. Bitter as his thought was, he had poured it all out upon her﻿—he had surrounded her with his feelings; she was unconscious of it, but it was the same to him as if she had known. Round her he had thrown a circle of his bitterness﻿—an invisible ring; enclosed in that circle she was inaccessible to him, but no one else had her.
-She no longer walked alone.
-Upon a ledge high up an inaccessible cliff there was a great treasure of gold. A man saw it﻿—it was his discovery; but he was not strong enough to climb to it. He passed beneath every day and looked at it. In time another man came, stronger or cleverer than he, who climbed up and seized the treasure.
-Robert Godwin had discovered this woman in her girlhood. He could not obtain her; he had watched her growth; then came another and bore her away.
-The cruelty to Rosa of Felise’s existence was surpassed by the cruelty to Godwin of Martial’s existence. Godwin had done him no wrong; he received this terrible blow.
-As Felise had been to Rosa, so was Martial to Godwin. The dramatist renders all his characters happy; human life leaves half at least in sorrow.
-There was no solace in his hands, nor in riding to and fro, nor in aught that he could do. His candle burned through the night, for he could not sleep; but he did not seek to pass the hours in working with his hands. The hours passed; that was all.
-
-===Chinese===
-
-一旦我们旧日的生活习惯停了下来，活人的手迹从无生命的四壁间消退得何其快。活手才一抽走，尘埃几乎立刻就落满家具和房间。
-灰尘在墨水里变稠；笔尖锈蚀；纸页发涩；潮气或日头把相片晒得卷边；荒凉住进了每一个角落。
-上过光的桌面，光滑的表面落满空气沉淀下的细尘；它被播上了灰。时间这么快就宣示了他的统治。只消一两天就够了；花瓶里剩下的花蔫了；门只要关上三天，空气便沉闷死寂。
-我回到自己房里，见它是这般光景，便赶紧把一直平放着的书推得斜斜的，弄乱几叠纸换一副新样，掸去桌上的灰，推开窗。变化立竿见影；椅子顿时显得舒适，房间顿时又成了活人的居所。然而想想还是心酸：不过一两天，我们坐过的地方竟已蒙上了灰。
-罗伯特·戈德温（Robert Godwin）坐在卧室的书桌前——您还记得，他的书桌就是那张盥洗架，摆在窄窗旁边。窗洞深深凹在厚墙里，一半正照着西斜的阳光。窗角结了蛛网，一直伸展到一沓沓纸上。
-纸上蒙灰发涩；有些日子没动过了。灰尘在墨水里变稠；笔尖在锈蚀；撕碎的信封残片散在地板上。人坐在那里，可书桌和窗前一片荒凉。旧日的习惯停了；活人的手抽走了。笔不再蘸墨，纸页一动不动，灰积在折缝里，蜘蛛绕着它们牵起了丝。
-他左臂支在盥洗架上，坐的姿势正好能看见底下园子里的动静。他望着费丽丝（Felise）和马夏尔（Martial）——这两个人，正是他亲手放到那里、好让自己望着的。
-迟缓的太阳在西天几乎不动，窗棂投下的影子一寸寸往上拖。苍蝇贴着玻璃嗡嗡——嗡嗡、爬动、又嗡嗡——是寂静房间里唯一的声音。
-罗伯特·戈德温定定地盯着灰白杨树荫下的那一对人，坐着望了又望，把这件事往心里凑近、再凑近，要看明白，要弄懂。
-他是这样理出头绪的：费丽丝一买下鲁伊（Ruy），就不再走过来；这好理解，因为没有东西再吸引她了。可那匹马呢？她不骑，戈德温也没听说马在戈林（Goring）先生那里。给他递消息的人多得很：他们恨他，却抢着听他差遣。
-这就是人。不是志向受到鼓励而非被打击殆尽时他本可成为的那种人，而是苟活着的人——奴性的人。他最卑劣最下贱的部分受到鼓励，他的奴颜得到奖赏，他的告密被算作功劳。这就是奴性的人。
-再邪恶的暴君，也不缺乐意的双手去执行他最可憎的意志。读到人们怎样蜂拥着去侍奉暴君，是史册里最苦、最惨的一页；也是我们这个时代最惨的景象。
-戈德温手下有的是卑贱的工具，手也使得、嘴也使得；他却从不付钱。他们得不到报酬，为他效力本身就是报酬——奴性的人就堕落到这般地步。
-这些可怜的村里穷人，这个暴君夺走了他们的泉水，又想夺走他们的公地，骑在他们头上作威作福了这么久——可若能替他办点卑贱的差事，他们反倒受宠若惊、满心欢喜。他付的工钱比哪个农场主都低，却从没缺过犁田的赶车的。给他干活，比给谁干都便宜六便士，加班白加；受人驱使喝斥也忍着；还把在他手下干活当成一件美差，紧紧抓住不放。
-人——奴性的人——的卑贱，无法言表。有些人，我深信，就爱做奴才；那是他们的乐子，叫换都不肯换；不只是可怜的村里穷人，还有体面人物、家道殷实的谄媚之徒。
-戈德温只消问一句鲁伊是不是在戈林先生那里，就有好几条舌头告诉他：那马压根儿没去过。
-三四天后，他遇见马夏尔骑着鲁伊。两人谁也没提这马——马夏尔是深知此人，知道他什么也不会透露；罗伯特，则有种种缘故。
-线索在手，又身在幕后，戈德温不难明白鲁伊是怎么回到马夏尔手里的。
-费丽丝买下这匹马，是要送给她的爱人。
-她一天又一天地过来拿苹果喂这匹枣红马，因为她爱它原先的主人。她抚摸它的脖颈——就像抚摸马夏尔的头；她柔声跟它说话，如同温存她的爱人；她在它身旁走着，到了马厩才恋恋不舍地离开。
-她那么穷，却凑足了70英镑，好把心爱之物还给她的爱人。
-原来，在那个无眠之夜，在他提灯挖掘的时候，她心里想的就是这件事——九年之后，希望开始像日出一样照到他身上。
-她站在他身边时，心里想的也是这个——那时他觉到她衣裳的轻触，吸进她呼吸的甜香。希望的朝阳正照在他身上，她的心却给了另一个人；而且是那样大胆、那样毫不遮掩地给了——那份情意的公开，世人定要嘲笑作态，说它越出了淑女之情。
-鞭子抽在赤裸的心上；抽得很深，他却不露声色。
-他要挑起祸事本不费难；他毫不怀疑，费丽丝瞒着她舅父，没让他知道自己干了什么。可他什么也不说；他只是望着，等着。
-他同费丽丝共享一个秘密；这是个强势的地位。某种程度上，她落在了他的手心里。
-他不会遂她的愿，让另一个男人——让马夏尔知道她这样做是为了对他的爱。
-话说回来，哪个女人肯让另一个女人知道，有个男人曾暗地里为她下过那样的血本？
-双手的慰藉失去了；什么活计也麻不掉心里那阵钻心的疼。他从工人手里猛地夺过家伙，仿佛要把自己的心往石头木头上撞。他从院子里碎石工手里夺过大锤，亲手碎石——砸那些坚硬的燧石——把它们砸得粉碎，好像每一锤下去都能砸断那根神经。他使锯，抡斧；弯腰用肩膀去扛沉重的梁木和整根的原木；他拼尽全力，要以力气压过它。
-庄园里总有正在进行的工程；他一处处去看，把身子撞向沉重呆滞的物质的分量与惰性。全无用处；那疼痛是砸不出去的。
-只有一件事他如今做不来了——写。笔搁在一边，墨水里的灰尘越积越厚，纸页摸上去发涩。
-木匠可以刨可以敲，泥瓦匠可以挥他的瓦刀；铁匠可以抡大锤、对着风箱吹口哨；犁田人可以跟在犁后走，哪怕心头压满悲伤，那永不痊愈的哀痛豁着口子。可是写——谁能写得下去？幽灵在心智与纸之间升起；字母描得出来，意思却在落笔之前逃散。
-心受重创时，天底下没有比写更沉的劳作。
-他写不下去；别的事一概没有耽误，只是信件越积越多，一沓沓账单扔在窗台上，扔成什么样就什么样。
-只要费丽丝还算他一个人的，他就受得住。因为，从某种意义上说，他曾独自拥有过她。
-整日整日地想她，一天又一天、一月又一月，想了九年，她便成了他的人。他的念想再苦，也统统倾倒在她身上——他用种种情愫把她围了起来；她毫无知觉，可对他来说，她知不知道都一样。他绕着她画了一圈自己的苦楚——一道看不见的环；圈在环里的她，他够不着，可别人也得不到。
-如今她不再独自走路了。
-高不可攀的悬崖上，一处岩架上藏着一大宗金子。有个人看见了——那是他发现的；可他没有力气爬上去。他天天从崖下经过，抬头望着。后来来了另一个人，比他强壮些或机灵些，爬上去把金子夺了。
-罗伯特·戈德温在她少女时代就发现了这个女子。他得不到她；他望着她长成；后来另一个人来，把她带走了。
-费丽丝的存在加在罗莎（Rosa）身上的残忍，还比不上马夏尔的存在加在戈德温身上的残忍。戈德温不曾亏待过他；却挨了这狠狠一击。
-费丽丝之于罗莎，正如马夏尔之于戈德温。戏剧家让他笔下人人物物皆大欢喜；人生却至少把一半留在哀愁里。
-双手给不了他慰藉，骑马跑来跑去也不行，他能做的什么都不行。蜡烛燃过整夜，因为他睡不着；可他也不用干活来熬那些钟点。钟点过去了；仅此而已。
-
-### XIX / 十九
-===Original===
-
-“No rope!” cried Martial; “then get a chain.”
-“Gawd!” said the miller’s man. “A chain. To be zure.”
-As if the substitution of a chain for a rope was indeed a wonderful idea. He started again for a chain﻿—this time more quickly; Martial had begun to animate him. These slow and stolid minds, while under the immediate influence of a stronger intelligence, can be forced into activity; but once let that stronger intelligence go far enough away for them to escape its personal influence and they sink back into immovability.
-The marvellous intellect of the great Julius Caesar exercised the most extraordinary power over the men with whom he was surrounded, insomuch that nothing was too much for them, no danger too great, no fatigue too prolonged, no rapidity of movement too trying. But when once the sea divided him from part of his forces, those very men fell by degrees into stolid immovability, so that neither orders, threats, nor persuasions could for months induce them to sail to his assistance, though they well understood his danger. It is recorded of him that he had his eyes turned day and night towards the sea; still they delayed to send, so dense already had their stolidity become. So, too, when a great genius who has stirred the world and wakened its dull heart ceases to address it, it speedily falls back into stolidity.
-The miller’s man started quickly for the chain; but, out of sight of Martial, his feet resumed their accustomed slowness of motion.
-“Wood﻿—throw something of wood﻿—timber!” cried Martial again to the miller, whose red head projected over the fence.
-“When was you and she going to be married?” said the miller.
-“Wood﻿—rails﻿—posts!” reiterated Martial. “Chain,” said the miller’s man, appearing with a set of chain-traces such as are used on wagons. He let the end of the chain down, Martial grasped it. The miller took hold above behind his man, and they began to haul; but Martial was obliged to let the chain slip through his fingers﻿—his wrist was not strong enough. When he and Mary began to rise out of the water their combined weight was too much for his sinews. In endeavouring to get out of the water, as for instance into a boat, the weight of the body seems suddenly increased.
-Martial was not Herculean in proportions or strength; he was sinewy and able to bear fatigue, but not powerful in the manner of a dray-horse. There was nothing gigantic in his muscles.
-Already wearied and chilled by the icy well-water, he could not endure so great a strain. They ceased hauling; he held the chain, and it was so far an advantage to him that it supported him; he had not to tread water or paddle.
-Once more with some failing at heart, he tried to think. What could he do if in their place? Endeavouring to reverse the actual condition of things, he said to himself, “I am trying to get out: suppose I was trying to get in safely, what should I do? I should put down a ladder.”
-“A ladder!” he shouted. “Fetch a ladder!”
-“Gawd!” cried the miller’s man, opening his mouth, overcome with amazement that anyone should have so many ideas. “Come, master; takes two with a long ladder.”
-The miller turned to go with his man.
-“Fasten the chain first,” said Martial.
-But their minds were occupied with the new notion of a ladder, and they forgot the chain. It slipped from the fence and immediately sank; had they fastened it Martial could have clung to it. He was obliged to recommence treading water; then, weary of that, he began to swim slowly in a circle.
-Chilled so as to have lost feeling in his extremities, his arms were growing stiff, and he felt that his chest did not inflate itself fully, so that he lost the sense of buoyancy proper to a swimmer. The store of force inherent in his frame was slipping from him; the limbs were there and the muscles remained, but the invisible power which moves them oozed away. Round the dark pool he partly dragged, partly supported his burden; it was better to swim on than to try and keep in one spot.
-Would they never come with the ladder? Perhaps they would not find one in time. Someone might have called at the mill, and they were stopping to load his cart with sacks of flour before they returned to assist him.
-The pool was in deep shadow, being under a hill. Blackness everywhere about him; no gleam or glisten on the surface; the shadow was heavy on the pool.
-Would they never come with the ladder? The mill-clack was audible in the well-like cavity of the pool; it beat time﻿—time that was ebbing fast. How slow they were!
-The shadow had been idle on the dial in the hour of love; now it shot forward, racing to the edge, slipping from which it would disappear and end with the ending of life.
-Suddenly a glow of lovely light poured down into the darksome pit, a delicate rosy brilliance gleaming on the ripples of his progress, tinting the white chalk walls. He looked up and saw overhead a cloud, which by some magic had been filled with the hues of the sunset, and reflected them like a mirror down upon him. Mary’s pale inanimate face, washed by the cold water, seemed to take upon itself the colours of happy childhood﻿—the roseate tint of laughing joyfulness. The sunset was thrown from the sky into the depth of the pit.
-His heart awoke again at the sight of it; the old, old love of the beautiful﻿—the strength of the hills filled with the light of the sun﻿—all the strong desire of life and colour and loveliness filled him again with fresh effort.
-Felise appeared to his mind in the glow of the rosy cloud. Till that moment, absorbed in the struggle, he had not thought of her. She came to him with the light. A low sound escaped from his lips. He should lose her﻿—if he sank he should lose her; she would not be his.
-The greatest gift, the most wonderful and precious given to man; the deep love, the ideal beauty﻿—he should lose it. He had himself purposely kept away from her. Oh, the folly of his scrupulous fancy! His freedom; his poverty; his paltry excuses to himself﻿—the folly, the exceeding folly of it! Felise!﻿—he spoke the name on his lips, yet the word did not issue as sound. If only those moments would return again, but it was too late.
-It was unfortunate for him that he had thought of Felise; It weakened him; it affected his heart. His head seemed to become a blank﻿—the pit, the chalk walls, the rosy cloud disappeared; all was blank, as it felt to him, for an illimitable length of time, really the one-hundredth of a second; for that fragmentary moment he had fainted. But his heart beat again, and he saw a ladder descending, as it were, from the rosy glow above.
-Felise! he tried to say, as he grasped it; he clung to it; he got his foot on it, and paused and breathed﻿—breathed fully. He began to go up carrying poor Mary; he paused again and breathed. Up again; they hauled him over the fence, and he fell on the grass exhausted.
-“Hur’s dead,” said the miller’s man, pushing Mary as she lay, having dropped from Martial’s arms, with his foot. His heavy shoe partly rolled her over; as he withdrew it she rolled back again.
-“All auver with hur,” he said.
-At this Martial stood up, collecting his energies, and insisted upon one of them going for assistance. Then on the spot he began at once to follow the instructions for resuscitation, which he fortunately remembered. She soon showed signs of life﻿—animation had not been really suspended at all, and they carried her down to the mill.
-Naturally what followed was confused; women came, and Mary was put to bed with blankets and brandy, A group stood about the mill-door. Martial, as soon as he was certain Mary was safe, was going, when the women above called for a doctor. A horse was found, and Martial rode in his wet clothes over to Maasbury for medical help. Thence he went home as quick as he could in a hired conveyance, but his dress had dried almost by the time he reached the Manor House.
-Towards the morning Mary gave birth to a female child, which appeared healthy and strong, despite its untimely arrival. Mary never saw it. She had been conscious at intervals, and told the doctor and the women something which agitated them; but after the birth she sank, and died in about two hours.
-
-===Chinese===
-
-「没有绳子！」马夏尔喊道，「那就拿链子来。」
-「老天爷！」磨坊的伙计说。「链子。可不咋的。」
-仿佛拿链子换绳子当真是了不得的妙主意。他又动身去取链子——这回快了些；马夏尔开始把劲头灌输给他了。这等迟缓木讷的头脑，一旦处在更强智力的直接影响之下，也能被逼得活动起来；可只要那更强的智力离得够远，逃脱了它当面的压力，他们便重新沉入纹丝不动之中。
-伟大的尤利乌斯·凯撒那不可思议的才智，对他身边的将士施展出最为非凡的威力，以致他们无事不能干，无险不敢赴，无倦不可耐，无疾不能行。可一旦大海把他同一部分军队隔开，正是这批人便渐渐堕入木然不动，任凭命令、威吓、劝诱，几个月里也催不动他们扬帆去援，尽管他们十分清楚他的危境。史载他日日夜夜眼望大海；他们依然迟迟不发——他们的木然已经积得那么厚。同样，一位搅动了世界、唤醒了世界沉闷心脏的天才，一旦不再对它说话，它便很快重新跌回木然之中。
-磨坊的伙计快步去取链子；可一走出马夏尔的视线，他的脚便恢复了惯常的慢条斯理。
-「木头——扔点木头下来——木料！」马夏尔又朝磨坊主喊，那颗红脑袋正从栅栏上探出来。
-「你跟她原打算几时成亲来着？」磨坊主说。
-「木头——栅条——木桩！」马夏尔连声喊。「链子来了。」磨坊的伙计说着，扛来一挂大车上用的链子挽具。他把链子头放下去，马夏尔一把攥住。磨坊主在伙计身后上方抓住链子，两人开始往上拉；可马夏尔只得任链子从指缝里滑走——他的腕子吃不消。他和玛丽一开始离水上升，两人加在一起的分量便远非他的筋骨所能支撑。想从水里脱身的时候，比如爬进一条小船，身体的分量仿佛陡然增加了。
-论体格和力气，马夏尔并非赫拉克勒斯式的雄壮；他筋骨结实，耐得住劳苦，却没有拉车大马那样的蛮力。他的肌肉里没有一分夸张。
-早已被冰冷的井水浸得疲乏透凉，他受不住这么大的负荷。他们停止了拖拉；他攥着链子，这对他多少是个好处，链子托住了他；他不必踩水，也不必划动了。
-他心头又是一阵发虚，再一次强使自己想。换了他在他们的位置上，能做什么？他把眼前的处境倒过来想，对自己说：「我想出去：假如我是想平安地进去，我会怎么办？我会放一架梯子下去。」
-「梯子！」他大喊。「去拿架梯子来！」
-「老天爷！」磨坊的伙计喊，张大了嘴，惊讶得不行，一个人脑子里怎么会有这么多的主意。「来吧，掌柜的；长梯子得俩人抬。」
-磨坊主转身要跟伙计一起去。
-「先把链子拴住。」马夏尔说。
-可他们的心思全叫梯子这个新主意占满了，把链子忘了个干净。链子从栅栏上滑落，立刻沉了下去；方才他们若拴住了，马夏尔便有东西可攀。他只得重新踩水；踩乏了，便开始缓缓兜着圈子游。
-冻得四肢都失去了知觉，两条胳膊渐渐发僵，他觉得胸口涨不满了，游泳人本有的那份浮感也随之失去。他体魄里蓄积的力气正从身上溜走；四肢还在，肌肉还在，可驱动它们的那股无形之力正一丝丝渗掉。围着黑沉沉的水潭，他一半拖曳、一半托扶着他的负担；往前游，总好过死守在一个点上。
-他们到底什么时候才拿梯子来？兴许他们不能及时找到一架。说不定磨坊里来了主顾，他们正忙着往人家车上装面粉袋，才迟迟不来救他。
-水潭处在一座山冈底下，笼罩在深影里。他四下里一片黑；水面不见一丝闪光；阴影沉沉压在水潭上。
-他们到底什么时候才拿梯子来？磨坊的嗒嗒声在井筒似的潭穴里听得见；它打着拍子——那正飞快流走的时辰的拍子。他们多么慢啊！
-恋爱的时辰里，日晷上的影子曾何其慵懒；此刻它飞掠向前，直奔晷缘，再滑出去，它便将消失，生命也随之告终。
-忽然，一片可爱的光晕泻进这幽暗的深坑，细柔的玫瑰色光华在他游动漾开的涟漪上闪烁，给白垩的井壁染上颜色。他抬头望去，头顶上有一朵云，不知受了什么魔法，浸满了落日的千色，像一面镜子，把它们反照到他身上。玛丽那张被冷水洗过的苍白死寂的脸，仿佛也染上了幸福童年的颜色——欢笑愉悦的玫瑰色。落日从天空投进了深坑的坑底。
-一见这光，他的心又醒了；那对美的古老的、古老的爱恋——充盈着阳光的群山的伟力——生命、色彩和可爱的一切的强烈渴望，重新灌满他，给他新的气力。
-在那玫瑰色云彩的光晕里，费丽丝来到了他的心头。直到那一刻，他一直埋头苦斗，不曾想起她。她伴着光来到他身边。他唇间逸出一声低吟。他将失去她——他若沉下去，便将失去她；她不会是他的了。
-上天赐给人的至大礼物，最奇妙、最珍贵的礼物；深挚的爱情，理想的美——他都将失去了。是他自己刻意躲开她的。哦，他那一丝不苟的痴念何其愚蠢！他的自由；他的贫穷；他给自己找的种种不值一提的借口——愚蠢啊，愚蠢透顶啊！费丽丝！——他唇动了动，念出这个名字，却没有发出声音。但愿那些时光能再回来，可是太迟了。
-他想起费丽丝，实在是不幸；这削弱了他；动了他的心。他的头脑仿佛变成一片空白——深坑、白垩壁、玫瑰色的云都不见了；在他感觉里，一切都是空白，空白了无穷无尽的一段时间，实际上不过百分之一秒；就在那转瞬的断片里，他昏厥了过去。但他的心又跳起来，他看见一架梯子正从头顶那片玫瑰色的光晕里降下来。
-费丽丝！他攥住梯子时想喊；他攀住它；一只脚踏上去，停下来喘气——深深地喘气。他抱着可怜的玛丽开始往上爬；他又停下喘气。再往上；他们把他拉过栅栏，他瘫倒在草地上，力气使尽了。
-「她死咧。」磨坊的伙计说，用脚拨了拨从马夏尔怀里滑落在地的玛丽。他那沉重的靴子把她拱得半翻过身；脚一抽，她又滚了回去。
-「她完咧。」他说。
-一听这话马夏尔站起身，攒足力气，非要他们中的一个去讨救兵不可。随即他当场立刻按着救生的法子施救，所幸他还记得。她很快显出生气来——其实生命迹象本就没有真正停止——他们把她抬下了磨坊。
-接下来的事自然是一片忙乱；女人们来了，玛丽被安放到床上，裹毯子，灌白兰地。一群人围在磨坊门口。马夏尔一见玛丽脱险便要离去，楼上女人们却叫着要请医生。寻来一匹马，马夏尔穿着湿衣裳驰往马斯伯里求医。随后他雇了辆车，尽快赶回家去，等到了庄园宅邸，身上的衣裳已差不多干了。
-将近清晨，玛丽产下一个女婴，尽管早产，看上去却健康结实。玛丽始终没有看上一眼。她一度时昏时醒，对医生和女人们说了些什么，说得她们心绪难平；产后她便衰败下去，约莫两个钟头后就死了。
-
-### XV / 十五
-===Original===
-
-A reflex action caused by the continual concentration and self-suppression had made Robert Godwin bitter towards those whom he should have cultivated. He rendered himself odious of set purpose in the sight of the woman he loved. The same reflex action now led him on to desire the strangest of strange things. He desired to see with his own eyes the love that passed between Felise and Martial.
-Can there be anything more bitter than the view of happiness to the miserable? To the hungry to watch the banquet, to the thirsty to see the spring, to the sleepless to watch the slumberer; but these are little indeed to the torture of the jealous. The kiss that thrills the heart of the one, sears the senses of the other, as though molten iron had flowed in its sweet dew.
-This was the molten iron that Robert Godwin proposed to pour over his naked heart.
-Reflex action of the mind was taking him backwards along the path, setting his steps opposite to the goal; leading him to a darkness and a terror.
-He contrived it: he fastened himself to the leathern bed of torture; he turned the screws; he stretched the sinews of his limbs upon the rack; while his spectre﻿—his double﻿—watched the writhing of the victim﻿—of himself.
-Why are these miserable things? Why cannot we be happy? Why is it so rare? There are some who consider a certain amount of pain and misery as part and parcel of the very scheme of existence; they find some considerable pleasure in observing torture, for they see in every pang a confirmation of their favourite belief; how pleasant it is to find ourselves in the right! So, no doubt, the Inquisitors watched the flare of the faggots and the agony of the wretch at the stake; his sufferings confirmed their faith; they went home well satisfied, having carried out the scheme of the universe, which ordains that there must be pain.
-Godwin tortured himself without conscious knowledge of what he was doing: he was driven along﻿—a force had fastened on him and urged him.
-There had been something mooted about an average being taken of the wheat-crop on the Cornleigh estate; the idea had been started by some scientific agriculturist who thought that such statistics would “be of the utmost value.” Such is the invariable phrase﻿—“of the utmost value.” Godwin had begun to work out this average from returns furnished to him by the various tenants, and one day he went to the Manor House and asked Martial to assist him. Barnard disliked the steward; still he was the steward, and the request was civilly put. He consented, and it was arranged that he should come to Godwin’s every other afternoon, and spend two hours or so upon the papers.
-Next Godwin ordered his sister, who never inquired into his objects, much less disputed his will, to go and beg Miss Goring to call upon them, “as Ruy was there again.”
-Felise was naturally extremely surprised, and could not imagine how this had happened. She was easily entrapped into going, and found not only Ruy, but Martial. Godwin proposed that they should stroll round the garden; seats had been placed for them. By-and-by he begged them to rest; he would rejoin them in ten minutes. They sat down﻿—he went to his window. Ten minutes reached on to half-an-hour; on again, and an hour had passed before he returned.
-Any trap is good enough for birds that desire to be caught. Felise was only too eager; Martial not unwilling. What had happened once happened again and again﻿—it is unnecessary to recount the little circumstances which attended each particular meeting. That no pretext might be wanting, Godwin, who had caused the lawn to be mown after so many years’ neglect, actually furnished it with tennis. Evening after evening they played and rested, played and rested before him.
-From his window behind the accumulated papers, with his left arm on the washstand, he watched the scene in the garden. He could not hear what they said; he had no doubt they conversed of their love. He stretched himself on the leathern bed of torture; he turned the screws and tore himself on the rack. He gloated over his own misery.
-Two facts by degrees became impressed upon his mind: the first was that Felise was the lover; Felise was courting, not courted; Felise was the passionate one. Martial received her love rather than sought it; she pressed herself upon him; he quietly accepted without enthusiasm. Sometimes Godwin asked himself if Martial loved at all.
-To the struggling man, labouring for mere subsistence, can there be greater provocation than to hear of another already well to do receiving a large legacy of no value to him?
-Martial did not care for her, did not value her; yet he had her﻿—for nothing.
-Godwin, who would have given his life for her, was despised.
-The question occurred to him by-and-by, did Martial in reality know who had returned him the horse? Was that why he had never mentioned the subject, or made inquiries? it looked like previous knowledge.
-Godwin snorted at the meanness of the man who could knowingly permit a penniless girl to go to so great a sacrifice on his behalf.
-Martial took the gift of Ruy as a matter of course; he had Felise at his beck and call﻿—a mere mistress to him.
-For step by step, Robert Godwin studying these two﻿—holding them up close and closer to his mental vision as those with weak sight hold up objects to their eyes﻿—step by step, thought by thought came at last to believe that Martial’s indifference could only arise from possession. How else could he be indifferent to such beauty? How else except he was cloyed?
-She was Martial’s mistress﻿—his willing mistress. This was the secret, and explained all.
-Many observed in these days that Robert Godwin, as he rode through the town, was black in the face, as if an invisible hand gripped him by the throat and choked him. They said he was apoplectic; yet apopletic people were purple, but Godwin’s face was black. “He looks like a black ram,” said the shepherd in the fold.
-The evening sun shone upon the whitish-green lawn, the tall grey poplar cast its narrow shadow, the angular scanty house stood gaunt and unsupported. Not all the glory of the summer could illumine the meanness, the scantiness, the harshness of the leafless place.
-Dust thickened in the ink, dust thickened among the folds of the papers in the window-ledge, dust strewed the desk except where Robert Godwin’s left arm rested.
-One thing leads to another. It was natural that Martial should walk a little way home with Felise; it was an easy step to go as far as the wicket-gate; easy to meet Mr. Goring; not difficult to enter. But a short time elapsed before Martial was a frequent guest at Beechknoll, He did not conceal his opinions, and Mr. Goring found them in a great measure to coincide with his own. He knew a great deal about botany; Mr. Goring was a gardener for his own amusement﻿—a grower of trees and of flowers. Besides, Felise’s will was law and government; her uncle could not have thwarted her in anything.
-Seeing this, Robert Godwin abandoned the statistics under pretence that the materials were incomplete, and released Martial from his attendance. Instead of meeting at Godwin’s, they met at Felise’s home still more frequently, with still less restraint, with far more opportunities. Robert Godwin knew that they sat among the flowers, and by the sundial﻿—that they strolled in the copse by the trout-pond; the sweet dew of their kisses was as molten iron on his lips.
-He knew these things as he sat at his window, gazing down upon the now vacant lawn. What they talked of, what they did, the close embrace too ardent for words﻿—he knew all; in his mind he saw all gazing from his window.
-The narrow shadow of the poplar faded as the sun went down into the dusk of night. His candle burned on till the dawn.
-He must have slept at times, but he did not know it.
-At last, in the midst of the night Robert Godwin found some work for his hands to do. In the attic where he had arranged and sorted the lumber, the two old flintlock pistols he had turned up were lying on an oaken press, as he had left them. With sand he rubbed away the rust from the barrels﻿—there was not much, for they had been in a dry place﻿—with oil he loosened the locks. In the road by daylight he found splinters of flint, and fitted them to the weapons. As he tried the trigger the sparks flew; had there been powder in the pans it would have exploded.
-They were ordinary pistols, such as people commonly carried when they drove on a journey in the days before railways﻿—in the beginning of the century. They were in perfect preservation, and would send a ball almost as true as ever. They were the only firearms in the house, for he had never been a sportsman.
-In the midst of the night Robert Godwin polished and scoured them, oiled the locks, and fitted the flints.
-
-===Chinese===
-
-经年累月的凝神与自我压抑生出一种反向作用，使罗伯特·戈德温（Robert Godwin）对他本该笼络的人尖刻无比。他存心让自己在所爱的女人眼里面目可憎。如今，同一种反向作用又引着他去渴望最离奇不过的离奇之事：他要亲眼去看费丽丝（Felise）与马夏尔（Martial）之间往来的爱。
-对苦命人，还有比目睹幸福更苦的事么？饥饿的人看人赴宴，干渴的人看泉水，失眠的人看酣睡的人；可这些比起妒忌者的酷刑，实在算不得什么。令一方心颤神荡的吻，灼焦另一方的感官，仿佛那甜的津露里流进了熔化的铁水。
-这铁水，罗伯特·戈德温偏要浇上自己赤裸的心。
-心智的反向作用引着他沿原路倒行，一步步踏上与目标背道而驰的方向；把他引向一片黑暗、一场恐怖。
-他精心安排了这一切：他把自己绑上皮刑床；他拧紧螺钮；他把自己四肢的筋腱拉上拉肢刑架；而他的幽灵——他的另一个自己——在旁看着受刑者的挣扎——看着他自己的挣扎。
-为什么有这些苦事？我们为什么不能幸福？幸福为何如此稀罕？有些人把一定分量的痛苦与悲惨看作生存蓝图中题中应有之义；他们旁观酷刑时竟获得相当的快意，因为每一阵抽搐都印证了他们钟爱的信条；发现自己站在正确一边，多么惬意！宗教裁判所的审判官们无疑就是这样看着柴堆燃起、看着受刑人在火刑柱上挣扎的；他的苦难证实了他们的信仰；他们心满意足地回家去，自以为执行了宇宙的方案——那注定人间必须有痛的方案。
-戈德温折磨着自己，却并不自觉自己在做什么：他被推着走——一股力量咬住了他，驱赶着他。
-先前有人提议，对康利庄园的小麦收成算一个平均数；这主意是某位科学农学家起的头，他认为这类统计数字将「具有极高价值」。永远是这句话——「具有极高价值」。戈德温已着手根据各佃户报送的报表来算这个平均数，一天他去庄园宅邸，请马夏尔帮忙。巴纳德不喜欢这位管家；可他毕竟是管家，请求又提得客气。马夏尔应允了，说定每隔一天下午来戈德温家，在纸堆上花两个钟头左右。
-接着，戈德温吩咐妹妹去请戈林小姐上门来做客——「鲁伊又回来了」——他妹妹从不问他图什么，更不会违拗他的意志。
-费丽丝自然惊诧万分，想不出这是怎么一回事。她轻而易举就被诱了去，到那儿发现不光有鲁伊，还有马夏尔。戈德温提议他们到园子里走走；座儿都给他们备好了。过不多时，他请二位歇息，说自己十分钟后就来。他们坐下了——他上楼回到窗前。十分钟拖成半个钟头；再拖下去，等他回来，一个钟头已经过去了。
-对一心想落网的鸟儿，什么罗网都够好。费丽丝求之不得；马夏尔也并非不情愿。有过一回，便有了一回又一回——每次相会的种种细情，不必一一细表。为了不叫借口有半点短缺，戈德温叫人把荒了多年的草坪修剪出来，居然还给它置办了网球。一晚又一晚，他们在他的注视下打打球、歇一歇，打打球、歇一歇。
-他在窗前，隔着越积越高的纸堆，左臂支在盥洗架上，望着园中景象。他们说什么他听不见；他毫不怀疑，他们谈的是他们的爱。他把自己摊上皮刑床；他拧紧螺钮，在刑架上把自己拉扯。他咂摸着自己的悲惨。
-有两桩事实渐渐烙进他心里：其一，费丽丝才是求爱的那一个；费丽丝在追求，而不是被追求；费丽丝才是痴情的人。马夏尔是承受她的爱，而非求得她的爱；是她贴上去；他不冷不热，静静受用。有时戈德温自问：马夏尔到底爱不爱。
-一个为糊口挣扎、苦干的人，听说另一个早已衣食无忧的人白得一大笔于他毫无用处的遗产，还有比这更气人的么？
-马夏尔不把她放在心上，不知珍惜；却拥有着她——分文未付。
-戈德温肯为她舍命，却受人轻贱。
-后来他想起一个问题：马夏尔到底知不知道还马的人是谁？莫非正因如此，他才从不提这事、也从不打听？瞧着倒像是事先知情。
-想到一个男子明知内情，却任凭一个身无分文的姑娘为他付出这样大的牺牲，戈德温不由嗤之以鼻。
-马夏尔收下鲁伊这件礼物理所当然；费丽丝随叫随到——在他不过一个情妇。
-就这样，罗伯特·戈德温一步步端详这两个人——像眼力不济的人把东西举到眼前，越举越近——一步一步、一念一念，终于相信：马夏尔的冷淡只能出自已然占有。否则，面对这样的美貌他怎能无动于衷？除非他早已餍足，还能有什么？
-她是马夏尔的情妇——心甘情愿的情妇。这就是秘密，说明了一切。
-那些日子，许多人注意到罗伯特·戈德温骑马穿过镇子时脸色发黑，仿佛有一只看不见的手掐着他的喉咙，憋得他喘不上气。他们说他得了中风症；可中风的人脸色发紫，戈德温的脸却是黑的。「他瞧着像头黑公羊，」羊圈里的羊倌说。
-夕阳照着泛白的绿草坪，高大的灰杨投下窄窄的影子，那栋棱角嶙峋、瘦小寒酸的房子孤零零立着，无依无靠。夏日全部的荣光，也照不亮这地方的简陋、寒酸与粗粝——那栋光秃秃的房子。
-灰尘在墨水里变稠，在窗台纸页的折缝里变稠，铺满了书桌——只有罗伯特·戈德温左臂压着的那一块是干净的。
-一桩事引出另一桩事。马夏尔陪费丽丝走一段回家的路，本属自然；走到小栅门跟前，不过顺脚；见着戈林（Goring）先生，也就顺理成章；进门坐坐，更无难处。不多时，马夏尔便成了山毛榉庄（Beechknoll）的常客。他不隐瞒自己的见解，戈林先生发现这些见解大半同自己的相合。他懂得许多植物学；戈林先生是自娱的园艺家——栽树莳花的人。再说，费丽丝的意志就是家中的法律和政府；她舅父什么事也拗不过她。
-眼看这些，罗伯特·戈德温借口材料不全，撂下了那些统计，免了马夏尔的差。相会之地从戈德温家挪到了费丽丝家，比先前更勤，更无拘束，机会也更多。罗伯特·戈德温知道他们坐在花丛间，坐在日晷旁——知道他们在鳟鱼池边的矮林里散步；他们吻上的甜露，落在他唇上就是熔化的铁水。
-他坐在窗前，俯望着如今空荡荡的草坪，便知道了这一切。他们说什么，他们做什么，那连言语都嫌多余的紧紧相拥——他全知道；坐在窗前，他在心里看见了全部。
-太阳落进夜色，白杨的窄影渐渐淡去。他的蜡烛一直燃到天明。
-他想必也睡过几觉，只是自己不知道。
-终于，一天深夜，罗伯特·戈德温给双手找到了活儿。在他整理归置旧物的阁楼里，那两支翻出来的老燧发手枪正躺在一口橡木柜上，还是他撂下时的原样。他用砂子擦去枪管上的锈——锈不多，它们一直搁在干燥的地方——又用油润开机括。白天，他在路上寻了些燧石碎片，给枪装上。一扣扳机，火星飞溅；只要药池里有火药，就能打得响。
-那是两支寻常手枪，铁路通车以前的年头——本世纪初——人们出门赶车时惯常随身带的那种。保存得完好无损，射出的弹丸几乎和当年一样准。这是屋里仅有的火器，因为他从来不是个猎人。
-夜半，罗伯特·戈德温把它们擦得锃亮，给机括上油，装好燧石。
-
-### XVI / 十六
-===Original===
-
-In August the loveliest day is when the thunder booms far off at sea, while over the cornfields the sun shines with increased brilliance. The sky over the wheat is blue, but in the distance some large clouds stay motionless. The upper slopes of these mount-like vapours reflect the rays of the sun, beneath they melt away in an indefinite mist which does not throw back the light. The massy ridges above have no foundation beneath reaching to the horizon; they do not threaten; they add to the beauty of the level azure, as hills about a plain.
-Rolling in from the south comes, the wave of heavy sound, too distant to cause uneasiness﻿—the boom of an immense breaker on the shore of heaven. After each burst the sun seems to glow fiercer, the warm haze thickens, the rich blue sky is richer, the insects in the air vibrate their wings more rapidly, and a shriller hum arises; butterflies are busier, and in the wheat the reapers bend, cutting at the yellow straw.
-Instead of uneasiness the thunder increases the sense of luxurious, tropical sunlight, colour, and glowing life. All things appear aware that the lightning will not approach﻿—it will remain miles at sea﻿—and they throb and pant with pulses quickened by the discharge of electricity.
-The lovers were sitting on a green dry bank near the sundial, in the shade of a beech. Round spots of sunlight came through its branches and dotted the grass at their feet. Behind them there was a belt of beeches, on the right hand a thick and high yew-hedge, on the left a great thicket of hawthorn trees; so that they were enclosed on three sides, but in front the view was open. A square of green sward, raised like a terrace, was before them; at its edge the ground dropped a few feet, and the meadows commenced. Far down their slope the brook passed, and beyond it were the cornfields, undulating away to the hills.
-Meadow and brook, wheatfields and hills﻿—a simple landscape, yet such as is not to be surpassed by any on the earth. A common landscape﻿—there are hundreds such in our England﻿—yet beyond compare. There are none like it elsewhere in the wide world.
-This green raised platform, like a deck, was the only spot at Beechknoll where a view could be obtained without ascending the steep coombeside by the copse. Mr. Goring had planted himself so round about with trees that nothing could be seen beyond them except in this one place. He had placed a trunk of oak, prepared as a seat, near the sundial under a sycamore by the yew-hedge, but the lovers today preferred the dry green bank.
-Beyond the brook in the rising field reapers were labouring at the wheat; afar off the yellow slopes were scarce distinguishable in the August haze. It was one of those loveliest of August mornings when the idle thunder booms at sea.
-Felise had dreamed here so many, many times in the past, it was natural she should bring *him* here. Nominally they were examining a broad portfolio of etchings; in truth they were purely idle.
-The reapers were working hard in the dry, hot wheat, the straw warm to the touch, the earth warm beneath and opening in crevices with heat; a dry rustling of straw; a dry impalpable dust filling their throats. The days are long in August, but never long enough for the reapers.
-On the greenish face of the sundial, weather-stained and tarnished, the shadow of the gnomon seemed to rest, so slowly the sun moved on his high summer circle. Love and Time were idle, but the reapers toiled in the corn.
-Red berries and pink flowers were on the sprays of the brambles that thrust forth from the thicket of hawthorn. There were nuts on the hazel-rods among the hawthorns, and along the edge of the grass disks of knapweed, and yellow bedstraw, and purple vetch. Where the terrace sloped to the meadow two or three harebells drooped; the light air scarcely swung them.
-Butterflies, whose blue wings were edged with another blue, came up the terrace, and fluttered along its verge. Bees visited the clover still flowering in the long grass. In the air, invisible, many thousand insect-wings vibrating: beat it to a continuous hum.
-The light feet of squirrels in the beeches and among the ferns and moss scarcely made a rustle, unless they moved a dry leaf; the rushing of the water over the hatch at the trout-pond farther away now lifted itself and now decreased, the sound floated among the tree-trunks. As the dry, warm air came from the corn, the round dots of sunlight shot to and fro on the sward, following the leaves above.
-A fervour of heat and light glowed in the atmosphere and was caught and held in the haze. Over the beech-tree the blue shone with light. Rolling along, the boom from the sea passed like a great organ-note, and the earth and air, the grass and living things responded; the light was yet more brilliant, the colours yet more warm; the earth offered the fullness of the harvest.
-Two lovers, but one only loving. Martial had yielded and slumbered at the feet of love, yet he did not love. As the vehement August heat causes a slumberous feeling, so the vehement passion of Felise overthrew him, and his nature slumbered at her feet. He was there, and yet he was not hers.
-Felise made no inquiry. It was enough that he was there; she wanted him, she did not ask if he needed her. All she required was that he should be where she could give herself to him.
-For she had given herself to him from the depth of her soul. With tenfold quickened perceptions she saw the beauty of the earth, and with that beauty she loved.
-She saw the clear definition of the trees, their colour, and the fineness of the extended branches﻿—she was aware of the delicate leaves; she saw the hues of the wheat, shading from pale yellow to ruddy gold; her senses were alive to the minutest difference of tint or sound; to the rustle of the squirrel touching the dry leaf, the rush of the falling water, the hum of the insect-wing; keen to the difference of motion, the gliding of the dots of sunlight on the sward, the broad flutter of the peacock-butterfly, the quick vibration of the wasp-fly’s vane. Her exalted passion strung her naturally fine and sensitive nature; she seemed to feel the sun’s majestic onward sweep in the deep azure﻿—her love made earth divine.
-Sometimes under the power of sweet music from an organ﻿—sweet, yet deep and noble﻿—there wakes up within the heart another consciousness, till we seem capable of perceiving more than is usually apparent to the senses. Invisible things are shadowed forth and stand in the air.
-Tenfold more so her heart, listening to the music of its own passion, was able to perceive the deeper knowledge shut and closed except to love. This was inwardly; outwardly she saw hitherto unknown glories in the light and beauty of the day, an art divine in these things.
-There came the low boom of the distant thunder; but the hills slumbered, and the clouds were still. The reapers laboured in the corn.
-All the unwritten and inexpressible aspirations of her nature, her noble nature, crowded into this one emotion. In her love was her all, her existence, her breath, her thought, the very expression of her form; as a flower grows and bears its one colour and perfume, so she lived and bore this one feeling. Of all else, of the world and of herself, she was utterly careless and unconcerned.
-So great was her joy in her love, it seemed the width of the dome of the sky was not wide enough to express it.
-Upon the green and tarnished face of the ancient sundial there was written in worn letters, *Nihil nisi umbra*﻿—Nothing without shadow; no, not even love. The fervour of passion must needs cast the deepest shadow beside it. Let us welcome the shadow if only we can have the sunlight of love.
-Through Martial’s mind, as he reclined beside her, there passed images of ancient Greece﻿—of the ideal of human beauty expressed in marble as Aphrodite sought the bath, expressed in words resounding to this day. The idea of perfect human beauty﻿—the idea of shape and curve and motion﻿—flows through all their works, even those of pure thought, as Plato’s. Without direct mention or description, still the idea is there. These images passed through Martial’s mind﻿—this beauty was hers. In life, in flesh and blood, and actual reality, the ideal was there with him. He worshipped her beauty, and said to himself, “I do not love.”
-Her soul pursued his. She felt as if his man’s intellect gave a godlike meaning to the beauty of the sunlight and of the earth. In the expanse of loveliness through which she had wandered dreaming for years﻿—through wood and mead, by stream and hill and wide sea﻿—she had found the central figure, that which made all things plain and completed them.
-Till he came the fields, the woods, the hills, the broad sea were incomplete; to all he gave a meaning. She endowed him with all that she perceived in the glory and mystery around her by day and by night.
-Of old time the shadow of the gnomon glided over marble; sometimes they built great structures to show the passage of the shadow more distinctly﻿—observatories of shadow. Not only on this round horizontal disk of greenish metal, not only on those ancient marble slabs, but over the whole earth the shadow advances, for the earth is the gnomon of night. The sunlight and the night, year by year, century by century, cycle by cycle; how long is it? Can anyone say? So long has love, too, endured, passing on and handed down from heart to heart.
-The long Roll of Love reaching back into the profoundest abyss of Time, upon it fresh names are written day by day.
-Felise’s love was pure indeed; yet what is there that the purest love is not capable of for the one to whom the soul is devoted?
-Self-immolation, self-sacrifice, death﻿—is there anything love refuses?
-Still the shadow slips on the green rust of the dial. Let even life pass from us if only we can have love.
-Felise saw the beauty of the earth, and with that beauty she loved; the cool green flags in the meadow-brook; the reeds which moved forward and advanced as if about to step forth from the water as they swayed; the deep blue of the sky; the ruddy gold of the wheat under the pale yellow haze.
-The rolling boom of the thunder came through the fields of light, the earth glowed warmer.
-That the wonderful mechanism of the mind, the heart, of life, should be capable of emotion so divine, and yet should so soon perish﻿—is it not unutterably cruel?
-So many, and so many, who have loved in the long passage of time, but are gone as the shadow goes from the dial when the sun sinks. Are, then, our noblest feelings to fade and become void?
-Upon the sundial there were curious graven circles and interwoven angles, remnants of the ancient lore which saw fate in the stars and read things above nature in nature. Symbols and signs are still needed, for the earth and life are still mysterious; they cannot be written, they require the inarticulate sign of the magician.
-Let us not outlive love in our days, and come to look back with sorrow on those times.
-You have seen the ships upon the sea; they sail hither and thither thousands of miles. Do they find aught equal to love? Can they bring back precious gems to rival it from the rich south?
-The reapers have been in the corn these thousand years, the miners in the earth, the toilers in the city; in all the labour and long-suffering is there anything like unto love? Any reward or profit in the ships, the mines, the warehouses?
-What are the institutions of man, the tawdry state, the false law, the subsidized superstition, and poor morality, that pale shadow of truth﻿—what are these by love?
-Could but love stay, could but love have its will, and no more would be needed for eternity.
-Overcome with her beauty, he was at her feet as at the feet of an immortal, such as moved among the violets in the early days.
-Her dress was transparent to his eyes﻿—the image of the beautiful knees dewy from the bath could never fade. No dress could hide her. He slumbered in worship at her knees.
-The reapers laboured cutting at the wheat, and with bowed backs bound up the sheaves; the doves came out from the copse and fed among the stubble. Among the beech-trees there floated the sound of the falling of water on its way to the cool green flags of the brook. Faint rustling of squirrels’ feet, the hum of invisible insects, the flutter of butterflies’ wings, the hum of a humble bee wandering among the fern, the call of the grasshoppers in the grass, the amorous sigh of the breeze, the quick maze of the sunlight dots, the sense of all summer things, the distant thunder deepening with the pressure of its note the voices of the sunlit earth, the fullness of the harvest, the touch of a loving hand.
-His head rested upon her left knee﻿—not on her lap, but on her left knee. His weight had been there so long it had compressed a vein, and her limb was growing numb. What of that? if the limb had been dying she would not have moved, she would not have changed her position one iota. She was sitting higher on the bank than he was, so that his head naturally rested there. He remembered the white knee dewy from the water; it was on that he really rested. Her arms like a bower hung over embracing; he looked up, he saw her loving eyes; her lips descended upon his.
-
-===Chinese===
-
-八月里最可爱的一天，是雷声在远海上隆隆滚响、麦田上空的太阳却愈发灿烂的时候。麦田上面的天空湛蓝，远处却有几朵大云静止不动。这些山岳般的水汽，上坡映着日光，底下则消融为一片漫漶的薄雾，不反光。上面厚重的云脊脚下没有根基直抵天边；它们并不威吓人；它们给平坦的碧空添美，正如平原四周的群山。
-沉重的声浪从南方滚滚而来，远得不足以令人不安——那是天岸上巨浪拍岸的轰鸣。每一声炸响过后，太阳仿佛烧得更烈，暖霭更浓，浓丽的蓝天更浓丽，空中的虫儿振翅更急，嗡声更尖；蝴蝶更忙碌，麦田里割麦人弯着腰，割着黄黄的麦秆。
-雷声不带来不安，反倒加深了那奢华的、热带般的阳光、色彩与炽热生命的感觉。万物仿佛都知道闪电不会逼近——它将留在数里外的海上——它们只因电流的释放而脉搏加快，悸动着，喘息着。
-这对恋人生在日晷近旁一道干燥的绿坡上，在一棵山毛榉的荫凉里。圆圆的日斑穿过枝叶，星星点点落在他们脚边的草上。他们身后是一带山毛榉，右手是一堵又密又高的紫杉树篱，左手是一大片山楂树丛；三面都围拢了，唯独正面视野开阔。面前是一方绿草皮，像一座高起的平台；草皮边上地面陡落数尺，草甸由此开始。草甸斜坡的远处流过小溪，溪那边是麦田，起伏着绵延到山冈。
-草甸与小溪，麦田与山冈——一幅简朴的风景，却是世上任何景致都不能超越的。一幅寻常的风景——我们的英格兰这样的风景成百上千——然而无与伦比。在广袤世界的别处，再没有与它相似的。
-这方高起的绿台，像一片甲板，是比奇诺尔唯一不必攀上杂木林旁的陡坡便能望见风景的地方。戈林先生在住宅四周种满了树，除了这一处，树外什么都看不见。他在紫杉树篱旁一株梧桐树下的日晷边，安放了一段橡树干充作坐凳，但这对恋人今天更喜欢那道干燥的绿坡。
-溪那边渐升的麦田里，割麦人正在苦干；远远的黄色坡地在八月的霭气里几乎分辨不出。又是那样一个最可爱的八月清晨，慵懒的雷声在海上滚动。
-割麦人正在又干又热的麦子里苦干，麦秆摸上去发烫，脚下的土地也发烫，晒得裂开一道道缝；麦秆发出干燥的窸窣声；无孔不入的干尘呛满他们的喉咙。八月白昼长，可对割麦人来说永远不够长。
-在日晷那风雨斑驳、晦暗发绿的晷面上，晷针的影子仿佛静止不动，太阳在它高高的夏日轨道上移动得那样慢。爱神与时光都闲着，割麦人却还在麦浪里辛劳。
-从山楂树丛里探出的悬钩子枝条上，挂着红果和粉花。山楂树间的榛条上有榛子，草地边沿有一盘盘的矢车菊、黄的蓬子菜、紫的野豌豆。平台斜向草甸的地方，两三株圆叶风铃草垂着头；轻风几乎摇不动它们。
-蓝色的蝴蝶，翅膀镶着另一种蓝的边，登上平台，沿着边缘翩翩翻飞。蜜蜂造访长草里还在开花的三叶草。空中，千万只看不见的虫翅振颤着，把它敲成一片连绵的嗡鸣。
-松鼠在山毛榉间、在蕨丛和苔藓上的轻脚几乎不出声响，除非踩动了一片枯叶；远处鳟鱼池闸口上流水的奔泻声一阵高、一阵低，音响在树干之间漂浮。干燥的暖风从麦田吹来，圆圆的日斑在草皮上来回窜动，随着头顶的叶片游走。
-光与热的热烈在空气里发亮，被霭气捕捉、留住。山毛榉上空的蓝天透着光。海上滚来的轰鸣像一记深沉的风琴音滚过，大地与空气、青草与万物应和着；光更明亮了，色彩更温暖了；大地献上了丰收的圆满。
-一对恋人，相爱的却只有一个。马夏尔屈服了，昏睡在爱的脚边，可他并不爱。正如八月炽烈的暑气催人入眠，费丽丝炽烈的激情也把他降服了，他的天性在她的脚边沉睡。他在这里，却还不属于她。
-费丽丝什么也不追问。他在，这就够了；她要的是他，并不问他是否需要她。她唯一要求的，是他待在她能把自身交付给他的地方。
-因为她已经从灵魂最深处把自己交付给了他。她的感知敏锐了十倍，她看见大地的美，也借着这美去爱。
-她看见树木分明的轮廓、它们的颜色、伸展的枝条的细巧——她觉察到每一片精致的叶子；她看见麦子的色泽，从淡黄晕染到赤金；她的感官对色调或声响最细微的差别都活着：松鼠碰响枯叶的窸窣、落水的奔流、虫翅的嗡鸣；对动态的差别同样敏锐：日斑在草皮上的滑行、孔雀蝶大翅的翻飞、虻蝇翅翼急促的震颤。她那升华的激情把她天生细腻敏感的天性绷紧了；她仿佛感觉得到太阳在深穹里庄严前行——她的爱把大地点化成了神境。
-有时，在风琴奏出的甜美乐音——甜美而深沉高贵——的力量之下，心里会醒来另一种知觉，直到我们仿佛能感知感官平日所见之外的东西。无形之物投下轮廓，立在空气之中。
-十倍于此的，是她的心，它听着自身激情的音乐，得以窥见那扇只向爱敞开的更深的智慧。这是内里；在外，她看见了白昼的光与美中前所未有的荣光，看见这些事物里一种神圣的艺术。
-远方又传来低低的雷声；山冈沉睡着，云也不动。割麦人还在麦浪里劳作。
-她天性中一切不曾写下、也无法言说的渴望——她那高贵的天性——全都涌进了这一种情感。她的爱就是她的全部，她的存在、她的呼吸、她的思想、她形体的全部表达；正如一朵花生长，开出它唯一的颜色与芬芳，她活着，也只怀有这一种情感。对其余的一切，对世界，对她自己，她全然无所挂心。
-她爱的欢愉如此之大，仿佛穹顶的宽度也不足以把它盛下。
-古老的日晷那发绿晦暗的晷面上，有磨损的刻字：Nihil nisi umbra——无影则无物；是啊，连爱也不例外。激情的炽烈身旁，必然投下最深的影子。只要能拥有爱的阳光，就让我们欢迎那影子吧。
-马夏尔斜倚在她身旁，古希腊的种种形象从他心中流过——那用大理石表达的人类美的理想，阿芙罗狄忒走向浴池；用至今回响的文字表达的人类美的理想。完美的人体美之观念——形与曲线与动态之观念——流贯他们的一切作品，连柏拉图那些纯思辨的著作也不例外。不加直接的提及或描画，这观念仍在。这些形象流过马夏尔的心——这美是她的。在生命中，在血肉里，在活生生的现实中，理想就在他身边。他崇拜她的美，对自己说：「我并不爱。」
-她的灵魂追随着他的灵魂。她觉得，仿佛是他那男子的心智，给阳光与大地的美赋予了一种神明的意义。在那她多年来梦游其间的可爱的广阔天地里——穿过树林与草甸，沿着溪流、山冈与浩瀚的大海——她找到了中心的人物，那使一切豁然明朗、使一切圆满的。
-他来之前，田野、树林、山冈、辽阔的大海都不完整；他给这一切以意义。她把她昼昼夜夜在周围的荣耀与神秘中所感知到的一切，都加在他身上。
-古时候，晷针的影子在大理石上滑行；有时人们筑起巨大的建筑，好把影子的行程显示得更分明——影子的观象台。不只在这块泛绿的圆金属盘上，不只在那古老的石板上，影子在整个大地上行进，因为大地就是黑夜的晷针。日光与黑夜，一年又一年，一世纪又一世纪，一轮又一轮；有多久了？谁说得清？爱，也就这样久远地存续着，传递下去，从一颗心传到另一颗心。
-爱的长卷回溯到时间最深的渊底，卷上日复一日写着新的名字。
-费丽丝的爱确实纯净；然而对那灵魂所归依的人，最纯净的爱又有什么做不到的呢？
-自焚、自献、死亡——爱拒绝过什么吗？
-影子仍在晷面绿锈上悄悄滑行。只要能拥有爱，就算生命离开我们也罢。
-费丽丝看见大地的美，也借着这美去爱：草甸溪水里清凉的绿菖蒲；芦苇摇曳着向前俯倾，仿佛要从水中举步走出；天空的深蓝；淡黄霭气下麦子的赤金。
-滚滚的雷声穿过光的田野传来，大地烧得更暖。
-心智、心灵、生命这奇妙的机体，竟能怀有如此神圣的情感，却又如此速朽——这难道不是难以言表的残忍吗？
-那么多、那么多的人，在时间的长途中爱过，却都如日沉时晷上的影子一般消逝了。那么，我们最高贵的情感，也终要褪色、终要成空吗？
-日晷上还刻着些奇特的圆纹和交错的角纹，那是古学的遗痕——在星辰里看命运、在自然中读超自然的古学。象征与符记至今仍然需要，因为大地与生命仍然神秘；它们写不成文字，它们需要术士那无声的符记。
-愿我们不要活到爱已消尽的岁月，再来悲伤地回望那些时日。
-你见过海上的船；它们南来北往几千里。它们寻到过什么可与爱相比的东西吗？它们能从富庶的南方带回宝石来同它匹敌吗？
-千年以来，割麦人一直在麦浪里，矿工在地底，劳碌者在城中；在这一切劳苦与坚忍里，有什么能同爱相似吗？船里、矿里、货栈里，有什么报偿或利益吗？
-人的种种建制算什么——俗艳的排场、虚假的法律、拿钱豢养的迷信，还有可怜的道德、真理那苍白的影子——比起爱来，它们算什么？
-只要爱能长驻，只要爱能如愿，直到永恒，再不需要别的了。
-他为她的美所折服，拜倒在她脚边，如同拜倒在一位不朽者的脚边——像太初时代穿行于紫罗兰之间的神祇。
-在他眼里她的衣裙是透明的——那双出浴后带着水珠的美妙的膝，影像永远不会褪去。任何衣裙都遮不住她。他在她的膝前，在崇拜中昏昏睡去。
-割麦人弯腰挥镰，捆起一束束麦捆；鸽子从树丛里出来，在麦茬间啄食。山毛榉之间飘着水声——水流向小溪清凉的绿菖蒲去。松鼠细脚的轻响，看不见的虫儿的嗡鸣，蝴蝶翅膀的翻动，大黄蜂在蕨丛间游走的营营，草里蚱蜢的鸣叫，微风多情的叹息，日斑倏忽的迷宫，一切夏之物候的感觉，远方雷声用它低沉的音压深了阳光大地的声息，丰收的圆满，一只爱侣的手的抚触。
-他的头枕在她的左膝上——不是枕在她怀里，而是枕在左膝上。他的头压在那儿太久，压住了一条血管，她的腿渐渐麻了。那又算什么？就算那条腿正在坏死，她也不会挪动，她的姿势一丝一毫也不会改变。她在坡上坐得比他高，他的头便自然而然枕在那里。他记起那出浴后带着水珠的白膝；他真正枕着的，是那记忆。她的双臂像一座凉亭垂覆下来，环抱着他；他抬起眼，看见她含情的眼睛；她的唇落到他的唇上。
-
-### XVII / 十七
-===Original===
-
-The happiest lady in the land is the lady who can sing like the adorable Patti. The construction of this sentence is not harmonious, and yet perhaps it will convey the meaning better than if it had been studied. She who can sing like Patti.
-Upon the sounds of her sweet throat the multitude hang entranced, and for the song they half worship the singer. To be thus courted, thus admired, must indeed be a pleasure, because it is for something personal and genuine, not for any adventitious advantage of position, not because of a crown or wealth, simply for one’s self. She may be excused﻿—nay, she may be praised for pride and vanity in so glorious a possession.
-Such joy﻿—such supreme triumph﻿—is only for woman; for man there is no similar altitude, he cannot climb so high. It is not for any man to be like this.
-For him the nearest approach﻿—many miles asunder﻿—is to be able to write a really good Opera Bouffe. Something that will set the feet of all a-shuffling, the eyes gleaming, the ears tingling, the whole body aglow with music, and hearts the better for a merry hour. Nothing so good as a good Opera Bouffe. The music, the crossing of the intertwining feet, the graceful chorus-dancing, the changing colour﻿—there is nothing so good as this in our days.
-How many hundred dozen Archbishops of Canterbury would it take to equal one bar of “Madame Angot”?
-But then this is far, very far beneath the singer who can sing like the adorable Patti. To her must the foremost position in all the world be given. For crowned heads are only bowed to because they are crowned, statesmen because they are in place, generals because they are in command, millionaires because they have money. But the singer﻿—the divine singer, the divine Patti﻿—is worshipped because of herself. How delicious to be a little like her! Even to be a little like her is reserved for woman; a man is out of the competition.
-I came to these conclusions while I was endeavouring to construct this book in such a manner that the reader should see the events and the people, one after the other, without any wearisome explanations between as to how it came to be so. While I was considering and trying to surmount the difficulty it occurred to me how happy the dramatist must be, since he places his hero and his heroine in living shape at once before you.
-There they are on the stage﻿—you see them, they walk, they breathe, they talk, they accompany their words with appropriate action, and convey their meaning in an indisputable manner.
-They stand there before you at once in their full growth. The dramatist has not to present his heroine to you at first as an infant in arms, then as a girl at boarding-school, finally as a full-grown woman. You understand her at once.
-The unfortunate narrator is not permitted these advantages. It takes me pages upon pages to describe a single character, and then very probably you do not see half what I hoped you would see. There is no sound of voice, no movement or gesture to convey the impression. But this is not all.
-The happy dramatist lets down the curtain upon one scene in town, and lifts it upon another scene in the country; the curtain falls in England and rises in the backwoods of America, and the change is accepted instantly. He has not to set someone before the footlights to laboriously explain (while the scenes are shifted) how his people get into a train and go down to Somerset, or to follow them three thousand miles, day by day, across the Atlantic. Up rolls the curtain, and there they are at once.
-The unfortunate narrator has to tell you how the change came about, why it came about, and when; and to explain every little circumstance, or else it would appear that he was violating probability. He has to show you the why and wherefore, and to tell you how certain people got into certain positions at a certain time. My arm and hand very often ache with the labour of writing just to explain the simplest set of circumstances, which upon the stage would not have been thought of. They would be taken for granted. This is very hard upon me, I think. Could not you let me write my scenes one after the other, and supply the connecting-links for me out of your own imagination, as you do on the stage?
-We left Felise and Martial in a very loving attitude, which, however, was not observable at a distance because of the shadow of the beech-tree. But the next day Martial did not return, nor did he appear the day after, leaving Felise to a wearisome uncertainty. Several days passed, and still he did not come.
-She was almost inclined to boldly go over to the Manor House and try and see him, but a trifling circumstance had occurred which deterred her. Miss Barnard sent for the album of Dante instead of fetching it herself, as she had promised to do. Felise fancied this was an indication of disapproval﻿—a silent declaration of opposition. His cousins then had discovered her secret; they considered their Martial might do better.
-Her conjecture was correct. When the younger Miss Barnard came home and heard the elder’s account of Felise’s visit, she at once pronounced that there must be some concealed motive. The elder sister, full of Dante, looked over and above the lesser motives which animate people, and took them at their word. Her ideal so far elevated her that she regarded affairs with pure eyes, and did not search for pettiness. Such is the effect of an ideal; let us all try and possess some ideal for this reason.
-The younger sister, having no Dante, thought more of petty ambitions, and instantly suspected Felise of designs upon Martial. Now as a sharp woman, this young lady (young by comparison) much desired Martial’s marriage with Rosa, whose wealth would be so useful in the family, and would enable them to enter more into society. In short, she quite hoped, under the cover, as it were, of this advantageous connection, to be some day advanced to the marriage state herself.
-On seeing Rosa, and hearing Rosa’s conjecture that Felise was the woman, she at once agreed; there could not be a doubt about it: besides, they tracked him and ascertained the direction in which he went. Between them, no doubt, they would have found out that it was Felise who sent back Ruy as a present, had not their eyes been blinded by their own estimate of money. They knew Felise was poor, and it never occurred to them that the poor in purse but great in spirit are capable of efforts which the rich become too indolent to make.
-The younger sister, being overbearing and masterful, bore down the elder’s admiration of Felise, and persuaded her not to go for the album. Felise was right in supposing the sending, instead of coming for it, an indication of hostility. Meantime the younger Miss Barnard left no opportunity of openly proclaiming in Martial’s hearing how mean a proceeding it was for a man who had no money to marry a girl with none, and so to drag her down to share his own pitiable condition. Apart, two poor persons might get on; together, they must sink.
-These remarks were not very palatable to Martial; besides, he was aware that his cousins sympathized with Rosa, that they visited her, condoled with her, and regarded his conduct as cruel in the extreme.
-Just at this time a curious event occurred: Rosa (who was rich already) received a legacy of four thousand pounds, so devised as to be entirely at her own disposal. It is a very different thing to be rich through another person, as Rosa was in the existence of her father, and to be rich one’s self. By this legacy Rosa’s position became exalted beyond all competition In Maasbury. Being of age, she could do exactly what she chose with the money. Such is the irony of life﻿—to those who have, more comes; yet, as in Rosa’s case, it often happens that they cannot enjoy it.
-Rosa, poor girl, felt this legacy as the bitterest blow she had yet received. It mocked her. The day she saw Felise pass and recognised her as “the other woman,” she fancied she found some consolation in the thought of her money, which gave her a sense of injured righteousness. That had faded, and now this announcement struck her heavily.
-Four thousand pounds, entirely her own, absolutely at her fingers’-ends; four thousand pounds, and not one moment of happiness! Though the legacy could not be paid over till the usual period, still, as the daughter of a commercial man, she well knew she could obtain a large portion of it as an advance. But with all that money she could not buy one moment’s peace of heart.
-She reflected that if she had possessed this money but a short time ago, she need not have consented to a postponement of her engagement with Martial. It would have been enough to have freed his farm from every embarrassment; and if her father had objected, he could not have prevented her from doing as she chose. In her misery Rosa was not so dutiful in her ideas as she had been in her days of moderate happiness. She would have defied her father now.
-Too late. The money had come too late; her character had strengthened too late﻿—it was a bitter irony.
-Since this had happened, of course the Misses Barnard (or the younger and more practical of them) still more earnestly desired the renewal of Martial’s engagement with Rosa, and would have done anything feminine spite could devise to have destroyed his increasing admiration of Felise. Martial heard much in an indirect way of Rosa’s sufferings, of her improved personal appearance, of the forwardness of women who relied upon their assurance, and so forth, till it was with the utmost difficulty he restrained his inclination to order the backbiters out of his house.
-But he had other matters to trouble him; he had made no secret to Felise, nor indeed to Mr. Goring, of his financial difficulties. Ever since so large a sum had been borrowed for the purchase of the houses for the Misses Barnard﻿—a piece of unpractical generosity on his part﻿—things had gone from bad to worse. The harvest, beautiful to look at, was worth so little in the market that it scarcely repaid the cost of cultivation. Heavy tithes﻿—the curse of agriculture﻿—had to be deducted from it.
-The deduction allowed from the rent was too small to be of practical value, just enough to enable the landlord to pose as a benevolent friend of the farmers. When land itself has fallen from 25 to 50 percent in value, the return of 10 or 15 percent of the rent is evidently far below the true proportion. To correspond with the fall in freehold value, it ought not to be less than twice as much. Disease was among the cattle and sheep, and those that were healthy could scarcely be sold because the markets were closed.
-Martial was at the end of his resources, and had not cash to pay the reapers labouring in the wheat, while Love and Time were idle, the sun glowed, and the distant thunder rolled in from the sea.
-Felise counselled him to sell his horse again, and he was obliged to do it. Little did he imagine that he was selling her present. Ruy returned to Robert Godwin, and the reapers were paid.
-These influences were not without effect; they rendered Martial more sensitive than usual. He felt that he ought not to go into the society of a beautiful woman whom he could not marry, and of whom he said to himself, “I do not love her,” merely because he worshipped her beauty. Yet he went.
-After the delirium of exquisite pleasure that lovely morning under the shade of the beech, when ideal beauty came to him unsought, when the dream of his life descended to him in actual reality, as the Immortals descended in the early days of Greece to favoured man, he forcibly woke himself up with a strong wrench.
-He would not see her, he would not enter into the circle of her power; he would resist it and retain his freedom, that freedom so dearly bought before with loss of self-respect. By sheer strength of will he resolved to retain his individuality﻿—to stand clear of dreams and ideals﻿—to be himself alone.
-For some days, with severe self-restraint, he continued in this resolution; but at last, so deeply ingrained in his nature was his worship of the beautiful, he was compelled to own to himself that he must look upon the Picture. He would not go near it or speak to it, but he must look at it.
-Wednesday evening he knew was the time when Mary Shaw could generally be found in the rickyard (it was her evening out). She would obtain him a glance at the Picture.
-
-===Chinese===
-
-这世上最快活的太太，莫过于能像可爱的帕蒂（Patti）那样歌唱的太太。这句话的句法不算和谐，可不加雕琢，也许反倒把意思传达得更清楚。能像帕蒂那样歌唱的她。
-众生听得她甜美歌喉里的乐音，如痴如醉，为那歌声，他们对歌者也奉上了半个神的敬意。这样被人追求、这样受人仰慕，想必确是一桩乐事，因为那是冲着某个属于本人、货真价实的东西——不是冲着地位带来的便宜，不是冲着王冠或财富，单纯是冲着她自己。拥有这样一件荣耀的宝物，她的骄傲与虚荣非但可以原谅——简直值得称道。
-这样的欢悦——这样的至高凯旋——只属于女人；男人没有相应的高处，爬不了那么高。哪个男人也当不成这样。
-对男人来说，最近似的高度——隔着好几里地呢——是写出一部真正好的轻歌剧（Opera Bouffe）。一样能让满场的脚跟着打拍子、眼睛发亮、耳朵发痒、浑身上下让音乐点着了火、一颗心因一个欢快时辰而变得更好的东西。再没有比一部好轻歌剧更好的了。那音乐，那交错穿插的脚步，那袅娜的群舞，那变幻的色彩——我们这个时代再没有比这更好的了。
-得多少百打坎特伯雷大主教，才抵得上《昂戈夫人》里的一个小节？
-可话又说回来，这比起能像可爱的帕蒂那样歌唱的歌者，又低了不知多少。全天下的头把交椅，非她莫属。戴王冠的受人鞠躬，只因为他们戴着王冠；政治家，只因为他们当权；将军，只因为他们统兵；百万富翁，只因为他们有钱。可歌者——神圣的歌者、神圣的帕蒂——受人崇拜，只因为她自己。哪怕只像她一点点，都是多么甜美！而这一点点像她的福分，也只留给女人；男人连竞争的资格都没有。
-我得出这些结论，是在我设法搭建这本书的时候：我想让读者看见一桩桩事、一个个人物依次登场，中间不必夹着那些「事情怎么会这样」的烦人交代。我一面琢磨、一面想翻过这道坎，忽然想到戏剧家该多么幸福——他把男女主人公活生生地一下子放到你眼前。
-他们就在台上——你看得见他们，他们走路，他们呼吸，他们说话，说着说着配上恰到好处的动作，把意思传达得明明白白，不容置疑。
-他们完完整整地站在你面前。戏剧家不必先把女主角作为襁褓中的婴儿端给你看，再作为寄宿学校的小姑娘，最后才是长成的妇人。你一下子就懂了她。
-不幸的叙述者得不到这些便宜。描一个人物要我一页又一页地写，写了之后，我盼你看见的东西，你多半连一半也没看见。没有声音，没有动作手势来传递印象。这还不算完。
-幸福的戏剧家把幕布落下，城里的一场便收了；再把幕布掀起，乡下的一场又开了。幕布在英格兰落下，在美国的荒林里升起，观众立时便认了这场转换。他不必派个人站到脚灯前，趁换布景的工夫费劲解释他的人马如何上了火车、如何去了萨默塞特；也不必跟着他们日复一日跨越大西洋，走三千英里。幕布一卷而起，人就都在那儿了。
-不幸的叙述者却得告诉你变故如何发生、为何发生、几时发生；每一处细枝末节都得交代，否则便显得他悖逆情理。他得给你演示前因后果，告诉你某些人如何在某个时刻落到了某种境地。为了交代一套最简单的情形，我的胳膊和手常常写得发酸——这些情形若在舞台上，根本不会有人想到，自然就算过去了。这实在委屈了我，我想。你们就不能容我把一幕幕场景挨个儿写下，衔接之处由你们用自己的想象补上，就像在剧场里那样？
-先前我们把费丽丝（Felise）和马夏尔（Martial）留在一片缠绵的光景里——只是多亏山毛榉树荫遮着，远处瞧不见。可第二天马夏尔没有回来，第三天也不露面，把费丽丝丢在难熬的悬心里。几天过去，他还是不来。
-她几乎想豁出去，径直到庄园宅邸走一趟，设法见他，可发生了一桩小事，把她拦住了。巴纳德小姐没有像先前答应的那样亲自来取那本但丁（Dante）画册，而是打发人来取。费丽丝觉得这是不满的表示——一声不响的反对宣言。这么说，他的表亲们发现了她的秘密；他们觉得她们的马夏尔配得上更好的。
-她猜得不错。巴纳德家的小妹回到家，听了大姐讲述费丽丝来访的情形，当即断定其中必有藏着的动机。大姐满脑子但丁，看事情总越过人们行事的小算计，人家说什么便信什么。她的理想把她举得那样高，看世事用的是一双纯净的眼睛，不去搜检卑琐。理想的作用便是如此；为这个缘故，愿我们人人都设法怀有个理想。
-小妹没有但丁可读，想的多半是琐碎的算计，登时就疑心费丽丝对马夏尔图谋什么。这位小姐（只是相比之下年轻些）是个精明人，一心盼着马夏尔娶罗莎（Rosa）——那份财产对家里大有用处，还能让他们更上一层社交场。说穿了，她巴不得借着这桩体面亲事的遮掩，自己哪天也嫁出去。
-一见到罗莎，又听罗莎猜那女人正是费丽丝，她立刻赞同：这还用说；再说，她们还盯过他的梢，查明了他走的方向。若不是被自己对钱财的估价蒙了眼，她们俩合计合计，本不难查出送还鲁伊（Ruy）这份厚礼的正是费丽丝。她们知道费丽丝穷，压根儿想不到：囊中空空而心气高的人，做得出富人懒怠去做的事。
-小妹性子强横专断，硬是把大姐对费丽丝的好感压了下去，劝她别去取画册。费丽丝料得不差：打发人来取而不亲自来，就是敌意的表示。与此同时，巴纳德小小姐逮着机会便当着马夏尔的面公开宣扬：一个没钱的男人娶一个没钱的姑娘，是多么下作的事——这是把她拖下水，陪他一块儿受穷。分开来，两个穷人各自还过得下去；凑到一起，就只有沉底。
-这些话马夏尔听着很不入耳；何况他也明白，表亲们同情罗莎，去看她，安慰她，把他的行径看作狠心到了极处。
-恰在这时，发生了一桩稀奇事：罗莎（本已富有）又得了一笔4000英镑的遗产，遗嘱立得妥帖，全由她自主支配。靠别人而富——罗莎在父亲在世时便是如此——同自己有钱，是全然不同的两回事。这笔遗产使罗莎在马斯伯里（Maasbury）的地位拔地而起，再无人可与比肩。她已成年，这笔钱她想怎么用便怎么用。人生就是这样嘲弄人：有的，还要给他；然而正如罗莎这样，得到的往往无福消受。
-罗莎，可怜的姑娘，觉得这笔遗产是她到那时为止挨过的最狠的一击。它在嘲弄她。那天她看见费丽丝经过、认出她就是「那个女人」时，还自以为从自己的钱财里寻到了些安慰——那笔钱给她一种受了亏待的正义感。如今那点安慰褪了色，这个消息又结结实实砸在她身上。
-4000英镑，全归自己，就在指尖上；4000英镑，却换不来一刻欢愉！遗产虽要照惯例到期才能交付，可她是商人的女儿，深知可以先支出一大笔。只是任凭多少钱，也买不来心里一刻安宁。
-她想，倘若这笔钱早来那么一小会儿，她当初就不必答应推迟同马夏尔的婚约了。它尽够把他的农场从一切窘迫里解救出来；父亲就算反对，也拦不住她自行其是。身处苦楚的罗莎，心思已不似她那点安稳幸福的日子里那么孝顺了。搁在如今，她是敢同父亲对着干的。
-太迟了。钱来得太迟；她的性子硬得太迟——好一场刻毒的嘲弄。
-此事一出，巴纳德家两位小姐（或者说其中更年轻、更讲实际的那位）自然愈发热切地盼望马夏尔同罗莎重续婚约，但凡女人的醋劲想得出的招数，都使得出来，只求毁掉他对费丽丝与日俱增的爱慕。马夏尔左耳朵右耳朵听了许多闲话：罗莎怎样憔悴，她的人怎样出落得越发标致，那种仗着脸皮的女人怎样不知检点，等等等等——他好容易才按住性子，没叫这帮嚼舌头的滚出他的家门。
-可还有别的事更叫他心烦；他的拮据，对费丽丝、乃至对戈林（Goring）先生，他都不曾隐瞒。自打为巴纳德家两位小姐买宅子借下那么一大笔钱——那是他一时不切实际的慷慨——境况便每况愈下。庄稼看着喜人，市价却贱得连耕种的本钱都换不回来。沉重的什一税——农业的祸根——还得从里头扣除。
-地租上允准的折减，微薄得没有半点实际用处，仅够让地主摆出一副农夫慈友的架势。地价本身既已跌去25%到50%，地租只退回10%或15%，显然远远低于应有的比例。要同永业地价的跌幅相称，起码还得加倍。牛羊中间闹着瘟病，没病的也几乎卖不出去，因为市场关闭了。
-马夏尔罗掘俱穷，连雇在麦田里挥镰的收割工的钱都拿不出来；而爱与光阴都在一旁闲着，太阳灼灼地晒，远处的雷声从海上滚滚而来。
-费丽丝劝他再把马卖了，他也只好依办。他哪里想得到，自己卖掉的是她的礼物。鲁伊回到了罗伯特·戈德温（Robert Godwin）手里，收割工领到了工钱。
-这些种种并非不起作用；它们把马夏尔磨得比平日更敏感。他觉得自己不该再往一个他娶不起的美人跟前凑——他在心里对她说过：「我并不爱她」——仅仅因为他礼拜她的美。可他还是去了。
-山毛榉荫下那个可爱的早晨，销魂的欢愉如痴如醉——理想之美不请自来，他此生的梦竟化作真身降临到他身上，一如上古希腊的不朽诸神降身于蒙恩的凡人——那之后，他猛地一挣，硬生生把自己摇醒了。
-他不要再见到她，不要踏进她魔力的圈子；他要抗住它，保住自己的自由——那自由，先前是拿自尊的丧失才换来的。他要凭纯粹的意志力守住自我——同梦幻与理想划清界线——只做他自己。
-有好些天，他凭着严苛的自制守着这个决心；可他天性里对美的礼拜根扎得太深，末了他不得不对自己承认：他非得看一眼那幅「画」不可。他不走近它，也不同它说话，可他必须看它一眼。
-他知道，星期三晚上多半能在干草场里找见玛丽·肖（Mary Shaw）（那是她歇工外出的晚上）。她能替他谋得看那幅「画」一眼的机会。
-
-### XVIII / 十八
-===Original===
-
-Miller Bond had long since found out, in an indirect way, who the gentleman was that met the hamlet prude Mary Shaw in the rickyard by the mill-pool. He had observed, too, that of late this gentleman had ceased to come, and he had heard through his assistant (who watched the machinery while Bond looked over the hatch) of Barnard’s frequent visits to Beechknoll.
-It was a matter of common hamlet gossip how Miss Felise had thrown over Mr. Godwin “all of a sudden” and “took” to “that there idle Barnard fellow”; not much of a change for her either, but “hur be a flighty one, hur be,” was their comment.
-The miller had noticed, too, that when Mary Shaw and Abner met in the rickyard, their courting generally ended in Mary’s having a burst of crying, sometimes passionately weeping, and becoming so convulsed and overcome that it was with difficulty he could soothe her.
-One evening﻿—it was Wednesday﻿—after witnessing such a scene from behind the stubble-rick and elder-bush, the miller saw Abner and Mary start to go away, Mary still hanging upon him, and apparently sobbing. After they had gone the miller composed himself upon the log of timber, hoisted up his gun on his knees, and prepared to shoot the first rat that ventured out now he could do so without disturbing the lovers.
-Two or three minutes afterwards he heard a slight cry and a great splash in the mill-pool, and jumped up in alarm to see what it could be. He had to run some yards before he could see down into the pool. Leaning over the fence he strained his short neck and saw Mary Shaw struggling and gasping in the water.
-Some kind of shout or loud exclamation issued from his lips, and then, as if by mechanism, he put his gun to his shoulder and fired up in the air.
-At the same moment Martial came up﻿—looked over﻿—exclaimed﻿—tore off his coat, and then paused, for he remembered his heavy boots. They were laced and tied tightly; he got his penknife and slit the laces, kicked them off, stepped upon the fence, balanced himself a second, and sprang forward.
-The miller, at the sound of the splash when Martial struck the surface, hurled his gun away and set up another shout. He then began dancing, stamping his feet up and down like a child in a rage.
-Martial went down feet first, holding his breath; the water closed over him. In another second he rose and began to swim, and in half a minute﻿—he had to go round a little to seize her properly﻿—he had hold of poor Mary. She fainted immediately after he touched her.
-Martial instantly swam with her towards the side of the pool, for a moment forgetting that he could not land on a perpendicular wall of chalk. As he neared the side he looked up and remembered that there were no means of exit from the pool, which was, in fact, a very large well. He began to tread water and paddle with one hand (holding Mary with the other) while he considered how to get out.
-He could not see a way out; steep walls of chalk enclosed him on every side. Another face was now gazing down at him; the miller’s man had run up at the sound of the gun, expecting to see a dead rat, instead of which there were two human beings in a trap.
-“Is there no way to get out?” said Martial.
-“No, that there bean’t,” said the miller’s man. “There bean’t no way out. You be drownded.”
-The miller himself stopped dancing with his feet, and now sucked the forefinger first of one hand and then of the other, staring the while without blinking at the pair in the water. First he thrust one finger in his mouth, and then the other, and pulled them out with a sucking sound. His shock head of red hair, as he strained his neck over the fence, was dimly reflected on the ripples of the pool. Martial’s movements sent ripples breaking against the cliffs of chalk.
-So far as Martial could see there was not a root, nor a piece of ivy, nor any plant, nor even a blade of grass in a crevice to which he could cling. There was no hatch in the pool; it was outside where the water ran from a culvert into the mill-wheel trough.
-So long as he could tread water, or swim to and fro, he should survive; as his strength decreased he must sink unless help came. The two fools looking down were evidently too stupid to assist him.
-“Help!” shouted Martial at the top of his voice. “Help! help!” hoping someone passing might hear and bring the aid of intelligence to direct mere muscles. The perpendicular wall-like sides of chalk sent his voice straight up; it rose into the air instead of spreading laterally. No one could have heard at a short distance from the edge of the pool.
-“Us can’t help,” said the miller’s man, stolidly looking down, with his arms crossed miller-fashion on the fence. “You be drownded.”
-“Fetch someone else!” said Martial, angry and anxious.
-“Bean’t no good. Bean’t nobody about.”
-Aware that he could not possibly hold out very long with Mary’s dead-weight to support, Martial began to swim with her slowly round the pool, eagerly scanning the chalk walls for some hole or chink or ledge upon which he could rest his hand and so support himself. There was none. He tried to scrape a hole﻿—the chalk crumbled a little, but was hard under the immediate surface; his nails would be worn to the quick, and even then he could not do it. He might perhaps have done it with his penknife, but he had dropped it on the grass after cutting his laces.
-“Be quick!” he called. “Fetch someone﻿—quick!”
-“They be all gone to Jones’s sale,” said the miller’s man. “You won’t last long.”
-Had not Martial been in so dangerous a position I doubt not he would have cursed him with set teeth. But extreme danger silences anger; now danger was increasing every moment, Martial lost his rage at their stupidity. He ceased to regard them as human beings whose disposition concerned him, at whose senselessness he should feel annoyed, or hurt at their callousness. All his faculties were strained to discover means of escape, and the personal characters of the fools on the brink above faded out of sight. He forgot them as men; he looked at them as machines.
-Could he animate these stolidities? Could he set their slow minds in operation by any suggestion?
-He asked himself, as he again trod water and paddled with one hand, what he should try to do if he were in their place on the bank and others were in peril.
-“Get a rope!” he shouted immediately, as the answer to his thought.
-“A raup?”
-“Yes, a rope﻿—quick!”
-The miller’s man looked over his shoulder once or twice, lifted his greasy hat and scratched his head; then he turned and walked slowly away to try and find a rope.
-Though it was the height of the summer the water was cold; the rays of the sun never reached it, and Martial felt a distinct loss of heat. It suggested a calculation. How long could he endure?
-He crushed down the thought, and addressed himself again to the task of animating the other stolidity on the bank above.
-“Miller! throw me something to hold﻿—something that will float!”
-“You be Miss Goring’s man,” said Bond, finding speech at last.
-“Throw me a plank﻿—a pole﻿—a rail﻿—”
-“You be hur man. I knows who you be.”
-“Fling me something﻿—a log﻿—a gate﻿—anything!”
-“Hur will go mad,” said the miller, to whom Martial’s death by drowning was a foregone and accepted conclusion.
-He thought not of Martial, but of Felise﻿—Felise who had once given him three red roses.
-The sight of Mary in the pool had upset the balance of his brain, which had hung level like scales not in use so many years. This rude jolt sent his mind oscillating up and down as if the scales had been struck with a fist. Off went his gun﻿—bang! He danced with his feet. He sucked his forefingers.
-By degrees the scales settled, and he grasped the terrible meaning Martial’s death would have to the child who had given him the three red roses. Now Miller Bond would gladly have worked day and night for her sake; he would have faced great danger; he would have done anything for her; his heart was still grateful for those flowers. This very anxiety upset the scales again; and, in short. Miller Bond lost his head.
-“A gate,” said Martial; “unhinge a gate! Throw me something that will float!”
-“Thur,” said the miller with an idiotic grin, plucking off his hat and hurling it into the water, as if Martial could cling to the greasy felt﻿—a straw indeed for a drowning man.
-Next came his apron, then a shower of little sticks torn from the fence, then a handful of dock leaves; then he ran to and fro and returned with a heavy iron sheep-trough, which he raised above his head.
-“Take care!” shouted Martial, for if the trough struck him it would stun him, perhaps kill him instantly.
-Splash came the trough, raising a wave which washed Martial and his burden to and fro; the trough sank immediately.
-“Wood!” shouted Martial; “not iron﻿—iron sinks.” Danger made him as patient as a mother explaining the properties of things to a little child. “Get some wood.”
-“Hur will go mad,” said the miller, whose brain-scales were settling again. He paused, and gazed down at the pair in the water.
-“Thur bean’t no raup,” said the miller’s man, coming back.
-
-===Chinese===
-
-磨坊主邦德早就旁敲侧击地打听出来了，那位到磨坊水潭边草料场来会村里假正经姑娘玛丽·肖的绅士是谁。他还留意到，近来这位绅士不来了；又从他的下手那里（邦德在半门边张望时，便由下手看着机器）听说了巴纳德频频走访比奇诺尔的事。
-费丽丝小姐如何「一下子」甩了戈德温先生、「跟了那个游手好闲的巴纳德」，已是村里人人嚼烂的闲话；对她来说这也不算什么大变故，不过「她就是个轻浮性儿，就是」——这是他们的考语。
-磨坊主还留意到，玛丽·肖和阿布纳在草料场相会时，他们的温存往往以玛丽的一场大哭收场，有时哭得死去活来，抽搐得直不起身，他要费好大气力才哄得住她。
-一天傍晚——是个星期三——在麦秸垛和接骨木后面看完这样一场戏，磨坊主望着阿布纳和玛丽动身离去，玛丽还偎在他身上，看样子在抽噎。他们走后，磨坊主在木头上坐定，把枪架上膝盖，准备着这下可以不惊动恋人了，头一只敢出来的老鼠就打发它。
-过了两三分钟，他听见一声短短的惊叫和磨坊水潭里一声巨响，吓得跳起来去看出了什么事。他得跑上好几码才能望进潭里。他伏在栅栏上，伸长那截短脖子，看见玛丽·肖正在水里挣扎、喘气。
-他嘴里发出某种喊叫或大声惊呼，接着仿佛机械似的，把枪端上肩，朝天开了一枪。
-就在这一到儿，马夏尔赶了上来——探头一望——惊叫一声——扯掉外衣，随即又停住，因为想起脚上那双重靴。靴带系得紧紧的；他掏出小刀割断带子，把靴子甩掉，跨上栅栏，稳了一秒钟，纵身一跃。
-马夏尔入水那一声巨响，惊得磨坊主把枪一丢，又喊叫起来。随后他手舞足蹈，像个撒泼的孩子一样双脚乱跺。
-马夏尔屏住气，脚朝下扎了下去；水在他头上合拢。转瞬他浮上来开始游水，不到半分钟——还得稍稍绕一下才能抓得妥当——他攥住了可怜的玛丽。他的手一碰到她，她立刻晕了过去。
-马夏尔立刻带着她朝潭边游去，一时忘了自己无法攀上垂直的白垩壁。游近潭边，他抬头一看才想起，这潭子根本没有出路——它其实是口极大的井。他开始踩水，一只手划着（另一只手抱着玛丽），一边思量怎么出去。
-他看不出出路；陡直的白垩壁四面围住他。这时又有一张脸朝下望着他；磨坊的伙计听见枪声跑了来，满心以为会看见一只死老鼠，看到的却是阱中的两条人命。
-「有没有出去的路？」马夏尔说。
-「没有，那儿没得。」磨坊的伙计说。「没得路。你们要淹死咧。」
-磨坊主本人也不跺脚了，先嘬一只手的食指，再嘬另一只的，眼睛一眨不眨地盯着水里那一对。他先把一根指头塞进嘴里，又换一根，拔出来时啧啧作响。他伸长脖子伏在栅栏上，那头浓乱的红发隐约倒映在潭面的涟漪上。马夏尔的划动搅起圈圈涟漪，拍打着白垩的崖壁。
-马夏尔看得见的范围内，没有一个树根、一绪常春藤、一株草，甚至一条缝里的草叶可以攀附。潭里没有闸门；闸门在外头，水从涵洞流进磨坊水轮的槽里去。
-只要还踩得动水、来回游得动，他就死不了；力气一衰他就得沉，除非有人来救。上面往下看的两个傻瓜，显然蠢得帮不上他的忙。
-「救命！」马夏尔扯开嗓子喊。「救命！救命！」指望有过路人听见，带来一点智力，指挥指挥那些光有肌肉的蠢材。白垩垂直如壁的潭帮把他的声音直直送上天去；声音往天上冒，不往四下里传。离潭沿不远的人也未必听得见。
-「俺们帮不上。」磨坊的伙计说，木然地朝下望着，两条胳膊学着磨坊主的做派交叠在栅栏上。「你们要淹死咧。」
-「去叫别人来！」马夏尔又急又怒。
-「叫也没得用。附近没得人。」
-马夏尔明白，抱着玛丽这死沉的分量，他支撑不了多久，便开始带着她绕着潭子慢慢游，急切地细看白垩壁，想找一处洞、一道缝、一级可以搭手的坎，好把自己撑住。没有。他试着抠一个洞——白垩掉下少许碎屑，表皮底下却硬得很；指甲磨到肉也抠不动。有那把小刀或许抠得动，可割完靴带他把刀撂在草地上了。
-「快点！」他喊。「去找人——快！」
-「他们都上琼斯家的拍卖会去咧。」磨坊的伙计说。「你撑不了多久咧。」
-若不是处境如此凶险，马夏尔准会咬着牙咒骂他。但极度的危险能叫怒气噤声；此刻危险正一分一秒地加紧，马夏尔对他们的愚蠢也怒不起来了。他不再把他们当人看，不再关心他们的性情，不再为他们的麻木气恼或伤心。他全部的心力都绷在寻找脱身之法上，潭边上那两个蠢货的品性从他的视界里退了出去。他忘了他们是人；他看他们是机器。
-他能不能激发这两团木然？能不能用一句提示，发动他们那迟缓的头脑？
-他一边继续踩水、单手划动，一边问自己：若他处在他们岸上的位置，别人身在险境，他会怎么办？
-「拿根绳子来！」他当即喊出声来，作为对自己心思的回答。
-「绳的？」
-「对，绳子——快！」
-磨坊的伙计回头望了一两回，掀起油腻的帽子挠挠头；然后转身慢吞吞地走了，去找绳子。
-虽是盛夏，潭水却冷；太阳光从来照不进来，马夏尔清清楚楚觉得身上的热量在流失。这让人不由得算计起来。他还能撑多久？
-他把这念头压下去，重新去鼓动岸上另一团木然。
-「磨坊主！扔个能抓的东西给我——能浮的东西！」
-「你是戈林小姐的人。」邦德终于开出口来。
-「扔块木板——根杆子——条栅条——」
-「你是她的人。俺认得你。」
-「扔点东西——根木头——扇门——什么都行！」
-「她要疯咧。」磨坊主说，对他说来，马夏尔淹死是早已注定的、默认了的结论。
-他想的不是马夏尔，而是费丽丝——那个从前送过他三支红玫瑰的费丽丝。
-看见玛丽落水，把他脑子里的平衡打翻了；那杆秤多年来闲置着，一直端端正正。这狠狠的一磕，把他的心思打得上下摇晃，仿佛秤盘叫人攥了一拳。枪飞了出去——碎！他乱跺脚。他嘬着两根食指。
-渐渐地秤又停当了，他这才抓住马夏尔之死对那个送他三支红玫瑰的姑娘意味着什么。如今磨坊主邦德甘愿为她日夜苦干；甘愿赴汤蹈火；甘愿为她做一切；他的心还念着那几支花的情。正是这份焦急又把秤打翻了；总而言之，磨坊主邦德乱了方寸。
-「门，」马夏尔说，「卸扇门下来！扔个能浮的东西给我！」
-「给你。」磨坊主傻笑着说，一把扯下帽子丢进水里，仿佛马夏尔能攀住那顶油腻的毡帽似的——对落水的人，这真是一根稻草。
-接着是他的围裙，然后是一把从栅栏上劈下来的小木条，再一把酸模叶子；随后他跑来跑去，扛起一口沉重的铁制羊槽，高高举过头顶。
-「当心！」马夏尔大喊，那槽子砸上他，非砸晕不可，说不定当场毙命。
-扑通一声槽子落了水，掀起一浪，把马夏尔和他的负担冲得前后摇晃；槽子立刻沉了底。
-「木头！」马夏尔喊。「不是铁的——铁要沉。」危险使他耐心得像一位母亲，给小孩子一样样讲解东西的道理。「找木头去。」
-「她要疯咧。」磨坊主说，他脑子里的秤又停当了。他停下脚，呆望着水里的一对。
-「没得绳的。」磨坊的伙计回来说。
-
-### XX / 二十
-===Original===
-
-By the old barn under one of the Spanish chestnut-trees, Felise sat down to wait for Martial. She was clad in black﻿—mourning for Mary Shaw. The thickness of the chestnut spray did not permit a single ray of the morning sun to reach her, as the beech had done. No rounded dot of sunshine lit up the black shadow of her dress under the green boughs. The swallows were still about the barn, as they had been when she came with her rod along the brook. They would never quite leave it till they flew to warmer lands; even in October they would rest in a row on the ridge, and twitter of their coming journey. But the songs in the wood hard-by were silent, the thrush and the blackbird had ceased, and the cuckoo had long been gone. There was no music of sweet birds’ throats as dry August stooped under her sheaves.
-The prickly green fruit of the chestnuts was visible among the boughs, and in the hedge by the copse the red berries of the bryony clustered thickly. Pouting at the top, the thistles which always strew the sward by a wood were ready to pour forth a shower of thistledown. Two large dragonflies shot to and fro, excited into swiftest motion by the heat. Once a green and golden woodpecker passed, sweeping downwards in his flight almost to the ground, and rising again to the height of the trees.
-From afar came the hum of a threshing-machine, winnowing out the fresh corn from the ear. A hum that sank to a mournful note and rose again﻿—a curve of sound. There is something inarticulately human in the cry of the threshing-machine. Wheat and bread﻿—labour and life﻿—the past of the sowing, the future of the uncertain autumn, hazy and deepening into the gloom of winter. In the glow, and light, and heat of today, forget not that the leaves shall fall and the stubble be beaten by the rains and whitened by the snow; yet hope on, because the sunlight and the flowers shall assuredly succeed again. Inarticulately expressing the meaning of the years and the rise and fall of time, the low hum stretches itself across the wide fields of grain.
-The sparrows that had chattered so loudly round the eaves of the barn had gone out into the wheat. The swallows came at intervals and again soared into the air. Only the two dragonflies remained, rushing to and fro.
-Martial had told her all, manfully laying bare the recesses of his heart; warned thereto by his experience of the mill-pool, which told him not to trifle longer with the shadow on the dial. While we linger﻿—while we stay﻿—the shadow slips from the edge of the disk into universal night.
-“He cannot love me;” this was the burden of her thoughts. “He cannot love me.”
-He could admire her, he could worship her beauty, he could appreciate her worth, he could value her love, he could and would labour for her with all his powers, but he could not love.
-He had loved another woman before her, and the spring of love was dry.
-A woman will be able to understand the bitterness of this to her﻿—he had loved another, therefore he could not love her.
-A creaking of wagon-wheels went by in the narrow lane, it was a load of yellow sheaves, heavily jolting over the ruts, crushing the rushes that had grown in the way, the sheaves brushing against the wild clematis still flowering high up the bushes. She could see the top of the load above the hawthorn and hazel, slowly ascending the hill by the wood.
-“He cannot love me.”
-He was hers, and yet he was not hers.
-Thus Rosa was in part avenged, and returned bitterness for bitterness to the heart of her rival. Though now forsaken, she had received the firstfruits of love, and they could not be given to another. If Felise’s existence was cruel to Rosa, so now Rosa’s existence was cruel to Felise﻿—yet not so cruel.
-For with a deep sigh Felise became content.
-“It is better,” she said﻿—“it is better than not to have him at all. Had that been so, if I could not have had him, then it would have been best that the deep sea should cover me.”
-To the bitter jealousy of his first love given to another, she became superior, and overcame the sting and venom of the thought.
-It mattered not﻿—he was Martial﻿—he was hers.
-But this was not all that her love had overcome. Rumours had been spread abroad since Mary Shaw’s death, of a kind which might have easily caused years of misunderstanding, might even have changed the course of their lives, had it not been for the steadfastness of Felise.
-There was a scandal in the hamlet, that the child of Mary Shaw could claim another parent than the common labourer, Abner Brown. A gentleman had been seen to meet her clandestinely. Miller Bond had done this mischief unwittingly. At the inquest they cross-questioned and worried him; they ascertained that Abner was the last person seen with her, and also that another person﻿—Martial Barnard﻿—had frequently met her there. The jury returned a verdict of suicide, but immediately afterwards Abner was arrested by the police on suspicion of murder, and put in the cell at Maasbury.
-No one had seen Mary leap in. She had admitted herself on her deathbed that she did so, but that might be to shield Abner. At all events he would have to go before the magistrates and explain where he was when she did it. Abner said he had walked down into the road on quitting Mary, and heard nothing of the event till hours afterwards. He had left her to go home by herself in the same manner scores of times. Still he was in the cell at Maasbury.
-The official theory was very simple and suggestive. They said, “Here is a poor girl who has a gentleman lover and a labourer lover. It is easy to see that the common labourer would be jealous of the gentleman. On this fateful evening the gentleman is said to have come after the labourer had left. But we are not bound to believe this; the gentleman may have been there first﻿—the labourer may have seen him. Certainly the miller declares the labourer went away; but then he owns he did not look any longer, so that it is possible the labourer may have returned and thrown her in. Miller Bond states he heard a cry, showing the girl’s terror as Abner seized her. These conjectures are sufficient to justify the committal of Abner Brown to await examination. As for the dying admissions of the girl, they are much lessened in value by the extraordinary statement she also made, and which cannot be taken into consideration for a moment. A girl who could say such a thing cannot be believed even on her deathbed.”
-So Abner went to the cell at Maasbury, and scandal was very rife at the hamlet, waxing bigger every hour. Miller Bond was in no small degree responsible for this. His confused statements could so easily be twisted to their purpose by malignant minds. In his heart he was anxious above all others to please Felise; as a fact he did or said exactly what was most calculated to give her pain.
-The hamlet would not believe Abner, and would not believe the dead; it fastened eagerly on a scandal which implicated a gentleman. It was not without foundation, because Martial could not publicly explain why he had met Mary Shaw.
-Robert Godwin saw in these circumstances, which had so suddenly arisen, a means of gratifying the reflex action in his mind, which prompted him to injure the very person he loved. At his suggestion the police acted in securing Abner; he pointed out the possibility of Abner’s guilt; without much possibility a hint from such a quarter was sufficient. This was a savage cut at the unfortunate labourer, and at the same time an unpleasant incident for Mr. Goring.
-But it was Felise whom he desired to reach. The hamlet gossips gladly carried the tale to Beechknoll. That the shaft might go home Robert Godwin himself came over. He found Mr. Goring in the garden, and in despite of the other’s plainspoken desire to avoid him, forced him to hear the story. That Martial, while paying attentions to Miss Goring, had taken an unmanly advantage of this poor girl. Goring, as usual, was working in the garden when Robert would not be shaken off.
-“The whole story is an abominable falsehood,” said Mr. Goring. “Mr. Barnard is incapable of such a thing. I know the real reason for the meetings between them. I must really decline, Mr. Godwin, to discuss the matter further with you.”
-“Barnard will have to tell the truth before the magistrates,” said Godwin, not in the least abashed. “This is not the first discreditable transaction in which he has been engaged. He promised marriage to Miss Rosa Wood, and jilted her. He has wasted his substance and that of his cousins﻿—he is a spendthrift and a scoundrel!”
-“Sir, I request you to quit my premises!”
-“Sir, your name, and that of your niece, will figure largely in the public investigation.”
-“Investigation! I bid you beware of investigation. The world knows already why Mary Shaw committed suicide.”
-“I dare anyone to repeat that statement; they shall be prosecuted for slander.”
-“I repeat the statement. Mary Shaw committed suicide because she knew that her aged father and mother, and all her family, would be expelled from their cottage if her disgrace became known. The poor girl died to save their home for them.”
-“Most infamous!﻿—you shall certainly be prosecuted for slander.”
-“Most infamous, certainly﻿—I cast the word in your teeth, Mr. Godwin. I despise you. You left this poor girl no refuge. You ordered her lover’s parents to quit their home﻿—there was no possibility of their marriage. She was aware of the penalty if she was not married. Rather than see her aged parents turned into the road﻿—to starve or end their broken days in the workhouse﻿—she did this dreadful thing-.”
-“You shall be served for slander immediately.”
-“By all means let me be served﻿—I desire nothing better. So much the quicker will your reign come to an end. And now, quit my premises!”
-Having no further threat or disclosure to make, Godwin at last retired, so far discomfited.
-Martial had acquainted Felise and Mr. Goring with every circumstance the instant after the inquest. Consequently Godwin could make no impression; yet, as he retired discomfited and burning with anger, he reflected that at least he had given form, shape, and substance to an indefinite rumour. He had delivered it at his opponent’s gates, and thrust it home.
-Far less causes have led to lifelong separations.
-Deeply hurt by poor Mary’s untimely death, Felise could not do enough to satisfy herself for the infant at the mill. She engaged a nurse for it, and saw that every necessity was supplied.
-“If she had only told me,” Felise repeated; “if she had only told me, all would then have been prevented.”
-“I would have sold my land but that they should have had a home,” said Mr. Goring. “I blame Abner greatly. He should have told me. But we were all blind﻿—we should have guessed. Mary could hardly walk upstairs sometimes﻿—and her fainting-fit. Poor child!﻿—poor child!”
-The shock of Mary’s death, the imputations against Martial, the arrest of Abner, came very heavily upon Felise. Martial she never doubted for an instant; yet, certain of his innocence as she was, these envenomed shafts always leave a wound. An unwonted gloom fell upon her. The shadow had grown deep and dark upon the dial.
-Her love carried her straight past the pitfall of doubt which had been opened beside her path. Her love shone the brighter and the steadier as she overcame. But she had known sorrow.
-Again Rosa was avenged﻿—her rival had known sorrow.
-A lesser love might have doubted, might have made inquiries; words might have been spoken never to be forgotten. But this great heart was untouched. Had these insinuations been true, and had she known them to be true, it would have made no difference. No matter what he had done, he would still have been hers. But her glory was that she had not doubted.
-Still she had known sorrow, and her head drooped as she waited under the Spanish chestnut. There were no songs in the copse now.
-“He cannot love me,” she thought. “He is mine, but he cannot love me.”
-Once, gazing into the clear water of the trout-pool and seeing her own face reflected, she had triumphantly believed in her power to make him love her. She had failed.
-Opposite to her the interior of the barn opened wide and gaunt where the great doors had formerly been. Diffused light lit the interior immediately opposite; farther in there was shadow in the summer day. Burnt by sun and beaten by rain, the red tiles of the broad roof, coated with orange moss, glowed under the fervent heat of the August morning. The surface of the roof seemed to fluctuate, as if the colour came and went﻿—now deep, now paler, red-orange alight with sunbeams. Almost touching it, the boughs of the other chestnut massed their cool green against the tiles. Underneath was the shadow of the vast cavern-like interior.
-Since Martial had returned and told her all, it seemed as if she could not part from him. Perhaps the sudden loss of Mary had unconsciously rendered her anxious﻿—snatched away without warning; perhaps she feared for him too, so that, though he came every day, yet she dreaded the moment of parting. She had got into the habit of walking with him as far as the old barn on his way home in the evening, and of coming as far as that to meet him in the morning.
-As she sat opposite the barn suddenly she looked up﻿—some slight movement in the cavern-like interior had caught her eye; but, on gazing steadily, she could not see anything. It must have been fancy. She recollected the idle tale that the barn was haunted, only to accuse herself of nervousness. Besides, it was broad daylight.
-Immediately afterwards the sound of a shot in the copse startled her; but she smiled, knowing who had fired. Three minutes afterwards Martial came towards her, carrying his little oval-bore rook and rabbit rifle. It was too early for game, but the young rabbits were now ready.
-They did not sit down, but walked on towards Beechknoll, past the still elms of the meadows, past the gnarled oaks, by the copses, by the green flags of the brook, pausing now and then in the shade for those glances which speak so much silently. Be sure she did not think the less of him because he had risked his life in the mill-pool. Natural enough that she should exalt his deed into heroism. When we think so highly of another, it seems impossible but that they must in some degree incline to our wishes. We transfer our feelings to them.
-In the dreamy woodlands, by the running brook, it seemed to her that by-and-by surely he must love her.
-
-===Chinese===
-
-老谷仓旁，一棵西班牙栗树下，费丽丝（Felise）坐下来等马夏尔（Martial）。她一身黑衣——为玛丽·肖（Mary Shaw）服丧。栗树繁密的枝叶把晨光挡得一丝不透，不像那棵山毛榉。绿枝底下她黑裙的暗影里，再没有圆圆的光斑来点亮。燕子还绕着谷仓，同她拎着钓竿沿溪走来那时一样。不等到飞往暖乡的那天，它们总不肯真正离开这里；到了十月，它们还会一排排在屋脊上歇脚，啁啾着议论将来的旅程。可近旁林子里的歌声已然沉寂，画眉和乌鸫不再开口，布谷鸟更是早走了。八月干燥，在一捆捆麦束下弯着腰，再没有甜蜜鸟喉的音乐。
-栗树枝叶间看得见刺人的青果；矮林边的树篱里，泻根的红浆果攒得密密的。林边草地上素来散生的蓟草，顶上鼓着嘴，正待撒下一蓬蓟絮。两只大蜻蜓窜来窜去，被热气激得飞快。一只绿金色啄木鸟掠过，飞行中俯冲得几乎贴地，又腾起回到树梢那么高。
-远处传来打麦机的嗡鸣，正把新麦从穗上脱下来。那嗡鸣沉下去成一声哀音，又扬起来——一道声音的弧线。打麦机的叫喊里，有某种说不出口的人味。麦子与面包——劳作与生计——播种的往昔，莫测的秋天的前路，迷蒙着，一步步深进冬天的昏暗。在今日的光焰、明光与热力里，别忘了叶子会落，麦茬会挨雨打、被雪漂白；然而仍要指望下去，因为日光与花必定还会再来。那低低的嗡鸣就这样不成言语地说出岁月的意义、时光的起落，铺展在宽宽的谷田上。
-先前绕着谷仓檐下聒噪得震天的麻雀都进了麦田。燕子隔一阵来一回，又腾入空中。只剩那两只蜻蜓，来回急窜。
-马夏尔已向她和盘托出，磊磊落落袒露了心底的隐处；是磨坊水池那一番经历提醒了他，叫他不要再拿日晷上的影子当儿戏。我们一迟疑——一停留——影子便从晷盘的边缘滑下去，滑进茫茫的黑夜。
-「他不会爱我」；这是她心头反复的叠句。「他不会爱我。」
-他能仰慕她，能礼拜她的美，能赏识她的价值，能珍重她的爱，能够也愿意为她倾尽全力地操劳，可他不会爱。
-在她之前他爱过另一个女人，爱的泉眼已经干涸。
-女人自能体会这话对她的苦涩——他爱过另一个，所以他不会再爱她。
-窄巷里辚辚驶过大车的轮响，是一车金黄的麦捆，在车辙上颠得沉甸甸的，碾烂了路心长出的灯心草，麦捆蹭过灌木高处仍在开花的野铁线莲。隔着山楂和榛树，她望得见车货的顶，沿着林边慢慢爬坡。
-「他不会爱我。」
-他是她的，却又不是她的。
-罗莎（Rosa）就这样报了部分仇，把苦涩如数还进了情敌的心。她如今虽被辜负，却领受过爱的头茬果实，那头茬是给不了第二个人的。倘若费丽丝的存在对罗莎残忍，如今罗莎的存在也对费丽丝残忍——只是没那么残忍。
-费丽丝深深叹了口气，也就知足了。
-「这样也好，」她说，「总好过压根儿得不到他。倘若真是那样——我若得不到他——那顶好是让深深的海水把我盖住。」
-对他的初恋给了别人这份酸苦的妒意，她超脱了，胜过了这念头的刺与毒。
-没关系——他是马夏尔——他是她的。
-可她的爱胜过的还不止这些。玛丽·肖死后，四下里传开了种种流言——若不是费丽丝坚定，那些话轻易就能造成多年的误会，甚至改写他们一生的路径。
-小村里起了一场风波：说玛丽·肖那个孩子，认的爹未必要是庄稼汉阿布纳·布朗。有人见过一位绅士同她偷偷碰面。这祸是磨坊主邦德（Bond）无心闯下的。验尸审讯上他们连番盘问，把老头儿挤兑得够呛；他们查实阿布纳是最后一个被人见到同她在一起的人，还查实另一个人——马夏尔·巴纳德——也常在那里同她会面。陪审团裁定了自杀，可紧跟着阿布纳便因涉嫌谋杀被警察抓走，关进了马斯伯里（Maasbury）的牢房。
-玛丽跳下去，没有人瞧见。她临终前自己承认是她跳的，可那也可能是护着阿布纳。无论如何，他得上治安官跟前交代清楚，她出事时他在哪儿。阿布纳说，离开玛丽后他走到了大路上，直到几个钟头后才听说出了事。这样撇下她让她独自回家，他做过几十回上百回。可他还是蹲在马斯伯里的牢房里。
-官面上的推断简单又顺嘴。他们说：「这可怜姑娘有一位绅士情人，还有一个庄稼汉情人。不难想见，庄稼汉要妒忌那位绅士。出事那晚，据说绅士是在庄稼汉走了之后来的。可我们没必要信这个；说不定绅士先到——庄稼汉兴许瞧见了他。磨坊主当然咬定庄稼汉走了；可他自己也承认没再看着，那么庄稼汉回去、把她推下水，也是可能的。磨坊主邦德声称听见一声喊叫，可见阿布纳抓她时姑娘吓坏了。这些揣测尽够把阿布纳·布朗收押候审了。至于姑娘临终的招认，因为她同时说的那句离奇话，可信度大打折扣，根本不能拿来当数。一个说得出那种话的姑娘，就是死在床上也不能信。」
-就这样，阿布纳进了马斯伯里的牢房，小村流言沸沸扬扬，一个钟头比一个钟头涨。这里头磨坊主邦德难辞其咎。他那颠三倒四的证词，存坏心的人一拧便合用。他心里比谁都想讨好费丽丝；可事实上，他的一言一行偏偏回回最伤她的心。
-小村人不信阿布纳，也不信死者；一头咬住了牵涉一位绅士的风流公案，咬得兴兴头头。这流言也并非全无来由，因为马夏尔没法公开解释自己为何同玛丽·肖碰面。
-罗伯特·戈德温（Robert Godwin）从这突如其来的局面里，看出了一条路子，好满足他心里那股反向冲动——那冲动催他去伤害的，正是他爱的人。抓捕阿布纳便是他出的主意；他点出阿布纳有罪的可能；可能性纵然不大，从这样一位人物嘴里递出的一句暗示也就够了。这对倒霉的庄稼汉是狠命一刀，对戈林（Goring）先生同时也是一桩难堪事。
-可他想刺中的是费丽丝。村里的长舌妇巴不得把这话捎到山毛榉庄（Beechknoll）去。为了叫这支箭射得深，罗伯特·戈德温亲自登了门。他在园子里找到戈林先生，不顾对方明明白白表示不愿搭理，硬逼着他听完了这段故事：马夏尔一边向戈林小姐献着殷勤，一边卑劣地占了这可怜姑娘的便宜。戈林照例在园子里做活，罗伯特却赖着不走。
-「这整套故事是可恶的谎言，」戈林先生说。「巴纳德先生做不出这种事。他们两人碰面的真正缘由，我清楚。戈德温先生，恕我失陪，这事我不必再同你谈下去。」
-「巴纳德到治安官面前就得说实话了，」戈德温说，没有半点羞惭。「这不是他头一件见不得人的勾当。他向罗莎·伍德（Rosa Wood）小姐许过婚约，又把她甩了。他败光了自己的家当，也糟蹋了他表亲们的——他是个败家子，是个恶棍！」
-「先生，请你离开我家！」
-「先生，令名同令侄女的名字，将在公开侦查里大出风头。」
-「侦查！我倒要提醒你小心侦查。玛丽·肖为什么自尽，世人已经知道了。」
-「我看谁敢把这话再说一遍；说的人要吃诽谤官司。」
-「我就再说一遍。玛丽·肖自尽，是因为她知道，一旦她的丑事传开，她年迈的爹娘、她全家，都要被从小屋里赶出去。这可怜的姑娘是舍了自己的命，替他们保住那个家。」
-「无耻至极！——你一定得吃诽谤官司。」
-「无耻至极，说得对——这话我原样掷还给你，戈德温先生。我看不起你。是你没给这可怜姑娘留一条活路。是你下令撵她情人的父母搬家——害他们婚事无望。她清楚不结婚是什么下场。她不忍看年迈的爹娘被赶到大街上——挨饿，或在济贫院里了却残年——才做了这件可怕的事。」
-「诽谤传票立刻就会送到你手上。」
-「尽管送来——我求之不得。你的好日子也正好早些完。现在，请你离开我家！」
-再没有别的恫吓或揭露可抖搂，戈德温终于退了，一时相当狼狈。
-验尸审讯一结束，马夏尔便把每一节情由都对费丽丝和戈林先生说了个明白。因此戈德温没能撼动分毫；然而他败退下去、怒火中烧之际，心想自己至少给一桩没影儿的流言定了形、赋了体、落了实。他把它送到对手的门口，直捅进门里去。
-比这轻得多的因由，都造成过一生的离散。
-可怜的玛丽夭亡，费丽丝痛惜不已，对磨坊里那个婴儿，怎么照料都觉得不够。她雇了奶妈，事事都亲见安排周全。
-「她要是告诉我就好了，」费丽丝翻来覆去地说，「她只要告诉了我一声，这一切本都可以避免。」
-「我宁肯卖了自己的地，也要给他们安个家，」戈林先生说。「阿布纳这个我着实怪他。他早该告诉我。可我们全都瞎了眼——本该猜到的。玛丽有时上楼都吃力——还有她那回晕厥。可怜的孩子！——可怜的孩子！」
-玛丽的死讯、对马夏尔的污蔑、阿布纳的被捕，接二连三压在费丽丝身上。对马夏尔她一刻也没有疑心过；然而，纵然确信他清白，这些淬了毒的箭总是要留下伤。一种罕见的阴郁罩住了她。日晷上的影子，已经长得又深又黑。
-她的爱载着她径直越过路旁新掘的疑心陷阱。她胜过这一切，爱也愈发明亮、愈发坚定。可她已经尝过哀伤了。
-罗莎又报了一次仇——她的情敌尝到了哀伤。
-换成浅一点的爱，也许就疑了，也许要打听；也许说出些一辈子忘不掉的话来。可这颗伟大的心纹丝未动。那些含沙射影即便属实，即便她知道属实，也改变不了什么。无论他做过什么，他终究是她的。而她的荣光在于：她不曾疑心。
-她终究是尝过了哀伤，在西班牙栗树下等候时，头也垂了下去。矮林里如今没有歌声。
-「他不会爱我，」她想。「他是我的，可他不会爱我。」
-曾经，她凝望鳟鱼池清澈的水，望着自己映出的脸，得意地相信凭自己的力量能叫他爱上她。她失败了。
-她对面，谷仓在原先安大门的地方敞着一个大而空荡的口。漫射的光照亮正对的一带；再往里，夏日里便是一片幽暗。宽阔屋顶的红瓦，经了日晒雨打，覆着一层橙色苔藓，在八月清晨的灼热里发着光。屋面仿佛在浮动，颜色来了又去——一时深，一时浅，红橙的瓦被日光点亮。另一棵栗树的枝叶几乎贴着屋瓦，把清凉的绿堆在瓦上。底下是那洞穴般的巨大空膛里的阴影。
-自打马夏尔回来向她倾吐了一切，她仿佛一刻也离不开他了。也许玛丽的暴逝让她不知不觉地悬着心——说没就没了；也许她也替他担心，于是尽管他天天来，她还是怕那分别的时刻。她惯了傍晚送他回家，一直送到老谷仓；清晨也到那儿去接他。
-她坐在谷仓对面，忽然抬起头——洞穴般的仓膛里什么轻轻一动，落进了她的眼角；可定睛细看，又什么也看不见。想必是眼花。她想起村里那闲话，说这谷仓闹鬼——想罢又怪自己神经过敏。再说，这可是大白天。
-紧接着，矮林里一声枪响，惊了她一跳；可她随即笑了，知道是谁放的枪。三分钟后，马夏尔朝她走来，提着他那支小口径打白嘴鸦和野兔的椭圆膛线枪。猎野味还太早，可小兔崽子如今正肥。
-两人没有坐下，径往山毛榉庄走去，经过草场上纹丝不动的榆树，经过虬结的老橡树，沿着矮林，沿着溪畔绿色的菖蒲，不时在树荫里停下，交换那些无言胜有言的一眼。放心，她绝不因为他险些把命搭进磨坊水池，就少看他一分。她把他的举动抬升成英雄行径，再自然不过。我们把一个人看得那样高，便觉得他们无论如何总该几分迁就我们的心愿。我们是把自己的心思移到了他们身上。
-在这恍然的林间，在奔流的溪畔，她觉得，日子久了他必定会爱她的。
-
-### XXI / 二十一
-===Original===
-
-The key turned, the heavy door of the cell swung open, and the constable who had just come on guard-duty looked in upon Abner.
-“They’ve put her in,” he said. “It’s all over.”
-“Yes,” said Abner, without lifting his gaze. He understood what was meant.
-“They’ve planted her,” said the constable; his words to us would have sounded hard and cruel in their bareness and naked meaning, but he meant kindly. “They’ve planted her.”
-Mary Shaw had been interred. Abner still said nothing.
-“Her was buried in oak,” continued the constable. “Not many of her sort as has oak planking.”
-“Who did that?” asked the prisoner, looking up.
-“Miss Goring paid for it. Leastways her had it done; s’pose Mr. Goring paid for it. She said she could not abear her to be buried in deal like the workhouse folk. So her lies in oak. The kid is all right; Miss Goring have had it seed to. Don’t you fret; there ain’t no case agen you when it comes to a full bench.”
-Abner had been simply remanded by Cornleigh Cornleigh till the day of the magistrates’ meeting.
-“I knows that,” said the prisoner. “You knows I didn’t do it; they must be fools as says so.”
-“Well, I told you I’d tell you all as there was,” said the constable, preparing to lock the door. “She could not have been buried nicer if she’d been a young lady. You’ll be discharged directly you sees the Bench.” The cell-door was closed.
-The prisoner’s chin drooped on his broad chest. Out from his silent sorrow flowed warm tears, tears which neither the bitter loss of Mary nor the insult and injustice of his confinement could cause, but which flowed at a touch of kindness, Felise’s kindness went to his heart, already growing stubborn under the stony handling of fate.
-To the dead there is no difference between deal and oak, or elm﻿—a ditch is the same as a tomb; but to the living, who will one day die, there is every difference. Depend upon it, too great respect cannot be paid to the dead. Therein the deepest, the most subtle of the chords of human nature is touched.
-In London the coffins of the “pauper” dead (let the word “pauper” be accursed!) have been seen to tumble into the stony street; a heap of the dead carted at once, like the carcases of animals, till they broke down the carriage. What terrible folly our boasted self-government of boards is capable of﻿—this uttermost folly of destroying respect for the dead to save a few miserable shillings!
-Abner Brown was by nature loyal and true﻿—of that “grit” and character of which Nelson’s worthies were made. He was willing to work and to laugh in his work, and to serve with faithful service for three score years and ten. Do you not think he had cause to be grateful? He had three principal causes of gratitude.
-His aged and helpless parents were to be turned into the road.
-His sweetheart had committed suicide because her parents should not be punished for her disgrace.
-He was himself in prison, labelled forever as a suspected murderer, simply because he was poor; for no man who wore broadcloth and gold watch-chain would have been committed on so unsupported a charge.
-
-===Chinese===
-
-钥匙一转，牢房沉重的门荡开，刚来接班看守的警察朝里看了看阿布纳。
-「他们把她入土了。」他说。「都完事了。」
-「嗯。」阿布纳说，眼皮也不抬。他明白这话的意思。
-「把她栽下去了。」警察说；这话说得赤裸裸的，在我们听来未免生硬残酷，他却是好意。「把她栽下去了。」
-玛丽·肖已经下葬了。阿布纳仍不作声。
-「她睡的是橡木棺。」警察接着说。「她那号人，用得上橡木板的没几个。」
-「谁出的？」囚犯抬起头问。
-「戈林小姐出的钱。至少是她张罗的；想来是戈林先生付的账。她说她受不得她像济贫院那些人一样，用冷杉板下葬。所以她睡上了橡木。娃娃好好的；戈林小姐安排妥了。你别愁；等治安官齐堂会审，没你的案子。」
-阿布纳不过是叫康利·康利收押候审，等治安官开会那天发落。
-「这个俺知道。」囚犯说。「你晓得不是俺干的；说是俺干的，准是傻子。」
-「好了，俺说过的，有啥都告诉你。」警察说着，准备锁门。「就算她是位千金小姐，也埋不过这么体面了。你一见堂，当场就放。」牢门关上了。
-囚犯的下巴垂落在宽阔的胸膛上。从他默默的悲哀里涌出热泪——失去玛丽的锥心之痛逼不出这泪，监禁的羞辱与冤屈也逼不出，唯有这一点善意的轻触叫它涌流；费丽丝的善意直抵他的心，那颗心在命运石手般的摆弄下，正一天天硬起来。
-对死者说来，冷杉与橡木、与榆木并无分别——一道沟就是一座坟；可对总有一天也要死的活人说来，差别却是天大的。请相信，对死者的敬意，怎样都不为过。这里触到的，是人性琴弦中最深、最微妙的那一根。
-在伦敦，「贫民」（让「贫民」这个词遭诅咒吧！）死者的棺木，有人亲眼见它们摔落在石头街上；一堆死人一车拉走，像拉牲口的尸体，拉得车都压垮了。我们夸耀的委员会自治能干出多么可怕的蠢事——为了省下几个可怜的先令，竟毁掉对死者的敬意，蠢到这般地步！
-阿布纳·布朗天性忠厚实在——正是造就纳尔逊麾下那班好汉的那种「血性」和品格。他愿意干活，愿意在干活时笑，愿意忠心效力七十年。您不觉得他有理由感恩吗？他有三条感恩的主要理由。
-他年迈无依的爹娘，就要被扫地出门，撵到大路上去。
-他的恋人自杀了，为的是不让爹娘因她的丑事受连累。
-他自己身陷牢狱，永远贴上了杀人嫌疑犯的标签，只因为他穷；穿宽幅呢、戴金表链的人，凭这么一桩毫无凭据的指控，是决不会被收押的。
-
-### XXII / 二十二
-===Original===
-
-The day of the great presentation to Cornleigh Cornleigh, Esq., happening just now, Mr. Goring drove Felise in to Maasbury to attend the meeting. For five-and-twenty years he had avoided all such movements, retired among his trees, till at the moment when he desired to act he found himself powerless. Absolute silence﻿—absolute retirement, destroys a man’s hold on the world. Not for the best of all objects could he now obtain the attention of the well-disposed; he could call no one to assist the innocent and helpless.
-Alone, a man is powerless. It is when his voice acts like a lever that he is mighty; a lever that stirs those that hear it, and in their turn they stir others, till the circle widening, an irresistible wave is formed. He had to begin again at the beginning; first, to see and be present at what was going on; next, to make friends; and finally, to set foot in the ring and do battle.
-Though happy with Martial, Felise, when by herself, was greatly depressed by the loss of Mary. If I have not set forth her sorrow in so many words, it is because it must be apparent that a nature like hers would be deeply grieved. Mr. Goring did not like her to remain at home alone, and persuaded her to accompany him into the town, thinking it would be in some degree a change. Martial was to join them there and return with them.
-At the door of the assembly-room, in Maasbury, they were advised to go up in the gallery, as there was a considerable gathering of the opposition party, and a fight was probable. The gallery was reserved for ladies, or those who wished to be spectators merely. They went up, and found it already crowded with ladies, many of whom felt an interest in certain proceedings which were to precede the presentation.
-Rosa was there, and saw Felise immediately﻿—from that moment her eyes were fixed upon Felise﻿—her glance crossed the looks of all others in the gallery: their eyes were bent upon the platform or the scene beneath; Rosa’s glance was across their line of sight. Felise was unconscious of Rosa’s presence, and was occupied in looking for Martial in the crowd below; at length Mr. Goring pointed him out on the platform.
-When an eye looks steadily across the general line of view there seems something sinister in its gaze. Have you never chanced to look aside for a moment from the stage, or the concert, and accidentally caught such a glance regarding someone pitilessly? Your thought has just been filled with noble sentiment, or the ear with sweet sound; this interrupted glance reminds you that behind the scene of life passions or resentments are still burning.
-The front of the crowd in the hall beneath was composed of farmers, or the farming interest, and of respectable tradesmen of Maasbury, who supported the platform with a firm cordon of the “right sort.” For some depth it was in fact packed with the Cornleigh Cornleigh party. But on the left side there began the thin end of the wedge of opposition, which gradually thickened till at the rear it widened out and held the whole hall by the doorway.
-Anyone in the gallery with an eye for tactics could see that if danger was brewing, it would take effect through the thin end of the wedge, which went up within four or five of the platform. If this end were forced forwards by the thick part of the wedge behind, the opposition might very likely succeed in storming the platform.
-To defend a position like a platform effectually you require a very stout cordon in front of it﻿—a cordon equally thick everywhere, and a second body posted towards the other end of the hall to take assailants in flank. Military talent was, however, scarcely to be expected in Maasbury. Robert Godwin was on the platform, of course.
-The opposition was composed of smaller tradesmen, work-people, lower middle-class people living in their own houses, men working in small factories, some very respectable persons from the villages (independent freeholders in a small way), a few labourers of strong political opinion who had stumped in and stood with their hands in their pockets, the tenants of rows of little houses that had been built in the suburbs on ground that did not belong to Cornleigh Cornleigh; in short, of “all sorts and conditions of men.”
-Some rushes had occurred already, and a woman who had foolishly ventured into the hall had to be dragged out fainting.
-“Quite a different scene, I assure you,” whispered Cornleigh Cornleigh’s solicitor (and prompter) to a London visitor at The House who was on the platform﻿—“altogether a different scene to what we used to have at public meetings a few years ago. We used to have such orderly pleasant meetings, and everything went off smoothly and as you would wish. This is all owing to the ballot, you know; devilish thing, sir, the ballot!”
-Somehow the Maasbury world had begun to lose its reverent awe of Cornleigh Cornleigh, Esq.
-Felise was full of wonder at what she saw beneath her; she could not understand it. She had read the great speeches of Demosthenes; they read so calm and composed, as if delivered in an atmosphere of perfect peace. They soothed the mind and disposed it to think, and thought is quiet. Why did these people on the floor of the hall appear to hate each other so intensely? Why did they push and jostle with brutal rudeness, and use expressions of savage violence? It did not look human.
-That men, each in the same likeness, clad alike, speaking the same tongue, living in the same neighbourhood, should be ready to treat each other as blocks of timber to be kicked, pushed, shoved, and thrust about, was inexplicable to her.
-The first view of an excited public meeting is very puzzling and disappointing to a mind accustomed to study and to hold opinions without rancour.
-Felise felt hurt at the spectacle. It was not right. There was not the least necessity for this roughness﻿—no cause whatever. It seemed to lower humanity.
-“This is mildness itself, as yet,” said Mr. Goring, replying to her. “I remember scenes at elections thirty years ago which made one’s blood curdle. The brutality used to be rather encouraged. The more brutal you could be the better you were esteemed. Now you see why the ballot is such an advance; people can honestly express their views without this personal violence.”
-“Is it quite safe for Martial?” asked Felise, anxious about him; the roar of the surging crowd seemed to threaten *him* most, because it was of him she thought.
-“Not the least danger at present.”
-“I wish he would leave the platform,” said Felise. “I do not like it; these people seem as if they would crush anyone who displeased them.”
-Ostensibly the meeting had been called for two objects: first, for the formation of a Society for the Encouragement of Art Culture in the Homes of the Poor; secondly, for the presentation of a testimonial to Cornleigh Cornleigh, Esq., on the completion of his twenty-fifth year of Parliamentary service. In reality it was the commencement of a series of operations designed to raise up and unite the supporters of Cornleigh Cornleigh, and the cause he represented.
-It had long been felt in the select circle that worked the party thereabouts that something must be done. A certain amount of apathy had manifested itself even among the farmers; they did not exactly say so, but they seemed to lay the losses and in some cases the ruin that had overtaken them at the door of the landowners, and to the Toryism they represented. Enthusiasm was absent; there was a coldness among the sturdiest of them. A race remarkable for loyalty even to a bad cause or to a bad man, they stood somewhat aloof.
-Speeches had been made by some of them of an advanced character, not at all of a resigned and praise-the-authorities-that-be description. Something must be done to stir them up, to get them together and talk to them. Much is sometimes accomplished by getting people together and talking to them.
-Besides encouraging their own ranks, there was still harder work to be carried out among the small voters, who had much increased in the neighbourhood of the town; there was the terrible Ballot Act to be countermined; and lastly, there was the enfranchisement of the agricultural labourer looming within “measurable distance.”
-Mrs. Cornleigh Cornleigh was in high spirits at the success of her political management. A hint had been dropped, that owing to diminished income, the Squire thought of retiring from the representation at the next election, and this, too, on the eve of his baronetcy. The fourteen other magnates were much discomposed at this; there was no one among themselves with Cornleigh’s prestige to take his place, and they did not want a stranger sent down by the London clubs; they naturally wished to keep the thing a close preserve. Accordingly purses were opened more freely than could have been expected, and a guarantee fund was formed; besides which an additional amount was subscribed for immediate political or politico-social work.
-“We want to get into the houses of the working-classes and of the labourers,” said Letitia. “We want to lift up their ideas, to raise their aspirations. Let us begin with Art.”
-The proposed Society for the Encouragement of Art Culture in the Homes of the Poor was to furnish the labourer’s cottage with an approved selection of prints and engravings from the works of the great masters, together with watercolours executed by members of the organization. The latter idea proved a great bait, and attracted all the amateurs in the town; every lady who dabbled in paint looked forward to seeing her picture hung at an exhibition that was presently to be held in the house of Cornleigh Cornleigh.
-Of all the odd movements that have been started in the last few years, this for ornamenting the cottage with works of art is the most grotesque. To suppose that any man is likely to be the better because a picture is graciously hung on his walls above the heads of squalling children, and over the table scarcely supplied with bread, is indeed a monstrous perversion of common sense.
-Unless he be a slave-man out of whom poverty has ground all independence, he is much more likely to curse it, to tear it down and trample it under foot, and to abominate the name of Art as synonymous with insult ever afterwards.
-Insult it is of the cruellest and harshest kind. The wretched beings require food, and you give them a picture.
-Felise gave old Abner Brown half-a-crown to purchase himself a beefsteak and a quart of good ale; that is to say, to buy himself fresh blood to circulate in those old and withered limbs.
-Good beef and beer are what the poor want, and you would find it difficult to supply too much of it.
-But somehow or other your modern philanthropist cannot endure the idea of beef and beer.
-He organizes societies to teach the poor how to cook (ye gods, how to cook! with nothing in the frying-pan nor any lard to grease it), and offers them a cold drink from the pump. In the midst of squalling children, over the deal table scarce supplied with bread, he hangs up a picture.
-For the enjoyment of art it is first of all necessary to have a full belly.
-May I inquire, too, of any painter, if such chances to light on these pages, whether he would consider it likely to encourage a love of art merely to hang a picture on a wall? whether he has not known even well educated and wealthy people who possessed scores of valuable pictures without the least love of art? whether, in short, even he, a painter of pictures, considered pictures the whole end and aim of art?
-Is not art rather in the man than on the wall?
-Once now and then I have been into the cottages of farm labourers (who had the good fortune to possess security of tenure) and found old oak furniture; curious grotesque crockery, generally much coloured﻿—the favourite colour red; ancient brazen-faced upright clocks ticking slowly, as the stars go slowly past in the quiet hours of night; odd things on the mantelpiece; an old gun with brass fittings, polished brass ornaments; two or three old books with leather bindings; on the walls quaint smoke-tinted pictures threescore years old.
-Outside, trees in the garden﻿—plums, pears, damsons﻿—trees planted by the owner for fruit and shade, but mostly for solace, since it is a pleasant thing to see a tree grow. These people, having no fear of being turned out of doors, had accumulated such treasures, a chair at a time, making the interior homelike. And out of doors they had planted trees; without love of trees, I doubt if there be any art. Of art itself in itself they had had no thought; not one had ever tried to draw or paint. They had coloured their strips of flower-garden or bordering with bright yellow flowers; that was all the paint they knew.
-Yet I think this home-life in itself was something like true art. There was a sense of the fitness of things, and good instinctive taste in the selection of interior fittings, furniture, and even of colour.
-Oak is our national wood, old oak, dark and deep-shaded﻿—Rembrandt oak﻿—oak is part of our national art. Brass polishes and gleams in sunlight through the window, or glows in the sparkle from winter’s fire. It sets off the black oak. Red-coloured chinaware (perhaps it is a shade of pink) is gay and bright under low-pitched ceilings with dark wood beams and no white ceiling. Yellow flowers light up the brown mould. Altogether a realistic picture painted in actual dark oak, actual brass, actual red china, and actual yellow flowers.
-Here then there was art in the man. Can you put that taste in by hanging a picture on the wall? Letitia’s pictures were chiefly of the pre-Raphaelite ecclesiastical order﻿—saints, saints’ lives and deaths, such as were painted in the fourteenth century, and with which life at the present day has no sort of sympathy.
-There was not a cottage-tenant on the estate of Cornleigh Cornleigh who could call his cottage his own securely for more than six months. How then was it possible for taste to grow up, or to exercise itself if it was there?
-There can be no art in a people who know that at any moment they may be thrust out of doors. Art is of slow growth.
-Up in the north they say there is a district where the labourers spend their idle hours in cutting out and sticking together fiddles. I do not care twopence for a fiddle as a fiddle; but still I think if a labouring man coming home from plough, and exposure to rough wind, and living on coarse fare, can still have spirit enough left to sit down and patiently carve out bits of maple wood and fit them together into a complete and tunable fiddle, then he must have within him some of the true idea of art, and that fiddle is in itself a work of art.
-Nothing of the sort will ever be possible in our cottage homes till the people in them know that they can live therein as long as they please provided they pay the rent, and are not liable to be ordered off into the next county or anywhere because they have displeased someone.
-However, the movement in Maasbury had proved a social success; it was already well patronized; there were many amateurs up in the gallery who had begun to study for the honour of exhibiting in the house of Cornleigh Cornleigh.
-Looking down upon the crowd in the hall from the gallery, it did not appear to care much for art﻿—which is quiet. The hubbub increased, and the jostling was renewed at short intervals; the meeting was impatient and wanted things to begin.
-The first speakers in nowise concern us; they were heard sometimes with cheers, and now and then with hoots; they explained the general organization of the Society.
-
-===Chinese===
-
-恰逢向康利·康利先生盛大赠礼的日子，戈林先生驾车带费丽丝进马斯伯里赴会。二十五年来他避尽这类活动，退隐在他的树木中间，待到想要行动的一刻，才发现自己已无能为力。绝对的沉默——绝对的退隐，会毁掉一个人对世界的把持。如今哪怕为了天底下最好的目标，他也唤不起好心人的注意；他叫不动一个人来救助无辜无告的人。
-孤身一人，便无力量。人的声音要像杠杆一样起作用，他才强大；这杠杆撬动听众，听众再去撬动旁人，圈子一圈圈扩大，终于汇成一股不可抗拒的浪潮。他只得从头开始：先去看，到现场看个明白；其次，交朋友；最后，踏进竞技场，开战。
-费丽丝同马夏尔在一起时是幸福的，可独自一人时，却为失去玛丽深深消沉。我之所以没有用多少笔墨细写她的哀伤，是因为像她这样的天性会何等悲痛，不写自明。戈林先生不愿她独自闷在家里，劝她随自己进城，想着多少也算换换环境。马夏尔将在城里同他们会合，再一同回来。
-在马斯伯里会场门口，有人劝他们上楼廊去，因为反对党到场的人不少，多半要动手。楼廊是留给女士们和纯看热闹的人的。他们上去了，发现那里已挤满了女士，其中许多人对赠礼之前将要进行的某几项议程颇感兴趣。
-罗莎也在那儿，一眼就看见了费丽丝——从那一刻起，她的眼睛就钉在费丽丝身上——她的目光横穿过楼廊里所有别人的视线：别人的眼睛都朝着讲台或楼下的场面；罗莎的目光却横切过他们的视线。费丽丝没有觉察罗莎在场，正忙着在楼下人群中寻找马夏尔；末了是戈林先生指给她看，他才在讲台上。
-当一只眼睛稳稳地横越过众人一致的视线，那目光里便有几分阴森。你可曾在戏院或音乐会上，一时偶然从台上移开眼，不经意撞见这样一道正冷酷地盯着某个人的目光？你方才满脑子还是高贵的情感，或耳中还是甜美的乐音；这被打断的一瞥提醒你：人生的幕布后面，情欲与怨毒仍在燃烧。
-楼下大厅里人群的前部由庄稼人、农业一方和马斯伯里的体面商人组成，用一道「正派人」的结实人墙撑住讲台。往里相当深的一段，实际挤满了康利·康利一党。但左手边开始楔入反对派的楔子尖，渐渐增厚，到后场便拓宽开来，凭门口把整个大厅占住。
-楼廊里凡有点战术眼光的人都能看出，倘若风浪将起，必从那楔子尖上发作——那尖子离讲台只有四五排。楔子尖若被身后粗大的楔身往前顶，反对派很可能一举冲垮讲台。
-要守住讲台这样的阵地，得在它前面布一道极结实的人墙——处处一样厚的人墙——还得在大厅另一头部署第二支队伍，侧击来犯者。只是军事才干在马斯伯里原是难指望的。罗伯特·戈德温当然在讲台上。
-反对派由小商人、做工的、住自家房子的下层中产者、小工厂里的工人、村里来的几位很可敬的人（小本经营的自耕农）、几个政治观点强烈的雇工——他们大步走进来，双手插兜站着——还有郊区成排小屋的住户，那些房子盖在不属于康利·康利的地上；总之，「各色人等，一应俱全」。
-已经冲撞过几回，一个冒失闯进大厅的女人，被人拖出来时已晕了过去。
-「场面真是大不一样了，我向您保证，」康利·康利的事务律师（兼提词人）对台上一位来自府上的伦敦客人耳语道——「同几年前的公众集会完全两样。那时候我们的集会多规矩、多愉快，样样顺顺当当。这全拜投票所赐，您知道；魔鬼的玩意儿，先生，那个无记名投票！」
-不知怎么，马斯伯里这世界对康利·康利先生的敬畏，开始淡了。
-费丽丝望着脚下所见的一切，满心困惑；她不能理解。她读过德摩斯梯尼的伟大演说；读来那样平静从容，仿佛是在一派祥和的气氛中宣读的。它们使人心境安宁，引人思索，而思索是安静的。为什么大厅里这些人彼此显得仇恨如此之深？为什么他们粗野地推搡冲撞，说出凶横的话？这不像是人。
-同样面目的人，穿同样的衣裳，讲同样的话，住在同一片地方，竟准备把彼此当木墩子踢来推去、挤来撞去——她无法索解。
-头一回见到群情激愤的公众集会，对惯于读书、惯于不带怨毒地持论的心灵，是非常令人迷惘而失望的。
-费丽丝看着这光景，心里难受。这是不对的。这样的粗野毫无必要——毫无来由。它仿佛把人性贬低了。
-「这会儿已经算顶温和的了，」戈林先生回答她。「我记得三十年前选举时的场面，叫人血液凝固。那时候暴行还颇受鼓励。你越横，人越敬你。如今你明白投票是多大的进步了；人们可以坦陈见解，不必动粗。」
-「马夏尔在那儿不会有事吧？」费丽丝问，为他悬着心；人群翻涌的吼声仿佛最威胁的是他，因为她心里想着的是他。
-「眼下毫无危险。」
-「但愿他离开讲台，」费丽丝说。「我不喜欢这样；这些人好像谁惹了他们，就要把谁碾碎似的。」
-这场集会名义上为两件事而开：其一，成立一个「贫困家庭艺术陶冶鼓励会」；其二，向服务议会届满二十五年的康利·康利先生赠礼。实际上，它是一连串行动的开端，意在振作并联合康利·康利的支持者，以及他所代表的那个事业。
-在当地操纵党务的小圈子里，人们早已感到必须有所动作。连庄稼人中间也显出了几分冷淡；他们嘴上不明说，却似乎把他们遭受的亏损、有些甚至是倾家荡产，归到地主头上，归到地主所代表的托利主义头上。热忱不见了；连最硬朗的人里也有了一层寒意。这个出了名的连坏事业、坏主子也肯效忠的种族，如今竟有些袖手旁观了。
-他们中有人已经发表过言辞激进的演说，全不是那种逆来顺受、歌颂当权的腔调。总得想个法子把他们鼓动起来，把他们聚拢来，对他们讲讲话。把人聚拢来讲讲话，有时能成不少事。
-除了给自家队伍打气，还有更难的活儿，要做小选民的工作——这一带的小选民已大大增加；还有那可怕的《投票法案》要设法挖它的墙脚；末了，还有农业雇工的选举权，已到了「可以估量的距离」之内，步步逼近。
-康利·康利夫人为她政治经营的成效兴高采烈。有人递过话来，说乡绅因进项缩减，有意下届选举后不再出任代表——而这时又恰在他的从男爵爵位唾手可得的前夕。另外十四位显贵闻讯大为狼狈；他们中间没有一个有康利的威望可以接班，又不情愿伦敦俱乐部派个生人来；他们自然想把这块地盘圈作自家的禁苑。于是钱袋比意料中松快地打开了，成立了一笔保证金；此外又认捐了一笔款子，供当前的政治及政治社会工作之用。
-「我们要走进工人和雇工的家门，」莉蒂西娅说。「我们要提升他们的思想，振拔他们的志气。就从艺术开始吧。」
-拟议中的「贫困家庭艺术陶冶鼓励会」，要给雇工的小屋配上经过审定的名家版画印品，外加该会会员亲笔绘制的水彩画。后一个主意被证明是绝妙的诱饵，把全镇的业余爱好者都招来了；每一位弄过两笔油彩的太太小姐，都巴望自己的画挂进不久将在康利·康利府邸举办的画展。
-近年来发起的种种古怪运动里，这一件——用艺术品装点雇工小屋——要算最荒诞的。以为墙上恭恭敬敬挂一幅画，挂在啼哭的孩子头顶、挨着几乎见不着面包的饭桌，屋主人就会因此好起来——这实在是对常识的莫大歪曲。
-除非他是个被贫穷磨尽了骨气的奴隶人，否则他多半要咒骂它，把它扯下来踩进泥里，从此把「艺术」二字当作侮辱的同义词，深恶痛绝。
-这是一种最残酷、最刻毒的侮辱。这些可怜人要的是吃的，你却给他们一幅画。
-费丽丝给了老阿布纳·布朗半克朗，让他给自己买一份牛排、一品脱好麦酒；也就是说，让他给自己买些新鲜的血，好在那枯老的肢体内流转。
-好牛肉和好啤酒才是穷人要的；你要供，只怕供不够。
-可不知怎么，你们现代的慈善家就是见不得牛肉和啤酒这四个字。
-他组织学会，教穷人怎么烹调（老天爷，怎么烹调！煎锅里空空如也，抹锅的猪油也没有），再从水泵里请他们喝口凉水。在啼哭的孩子中间，在几乎见不着面包的杉木桌上头，他挂起一幅画。
-要享受艺术，头一件事是肚皮要填饱。
-我还想请教任何一位画家——倘若他碰巧读到这几页——单在墙上挂一幅画，便算鼓励了对艺术的爱吗？他难道不认识一些受过良好教育、家资豪富的人，家里挂着几十幅名贵画，对艺术却没有一丝热爱？说到底，就连他这位画画的，难道认为画就是艺术的全部目的和归宿吗？
-艺术不在于墙上，而在于人身上吗？
-我偶尔进过几个雇工的小屋（主人有幸握有稳定的租佃权），见过老旧的橡木家具；古怪诙谐的陶器，多半颜色浓丽——最受宠爱的是红色；黄铜钟面的老立钟慢慢滴答，正如夜静时分星辰缓缓行过；壁炉台上摆着些稀奇物什；一支镶黄铜的老枪，擦得锃亮的铜饰件；两三本皮面的旧书；墙上挂着烟熏出古色的画，六十个年头了。
-屋外，园子里有树——李树、梨树、棠梨——是主人亲手栽的，为果子，为荫凉，但多半为的是慰藉，因为看着一棵树长大是件快活事。这些人不怕被人扫地出门，便这样一件一件攒下这些珍藏，一把椅子一把椅子地攒，攒出一个家的模样。屋外又栽了树；不爱树，我疑心就没有艺术。至于艺术本身，他们从没有想到过；没有一个学过描一笔画。他们把花畦镶上明黄的花边；那就是他们全部的丹青。
-可我认为这家居生活本身，就近乎真正的艺术。这里有对万物各得其所的体察，在选择屋内陈设、家具、乃至颜色上，有一种良好的、出于天性的品味。
-橡木是我们的民族木材，老橡木，色深而荫浓——伦勃朗式的橡木——橡木是我们民族艺术的一部分。黄铜在窗前日光里擦得锃亮，或在冬天炉火的火花里发红光。它衬着黑橡木正好。红色的瓷（也许带一分粉）在低矮的、黑木梁、没有白顶棚的天花板下，显得欢快明亮。黄花照亮褐色的泥土。合起来，便是一幅用真实的深色橡木、真实的黄铜、真实的红瓷和真实的黄花画成的写实画。
-这中间，艺术就在人的身上。这品味，你靠墙上挂一幅画就挂得进去吗？莉蒂西娅的画多半是拉斐尔前派的教会路数——圣徒、圣徒的生与死，画法一律照十四世纪的老样，与今日的人生没有半点相干。
-康利·康利庄园上，没有一个村舍佃户能稳稳当当地把他的村舍称作自己的超过六个月。品味又怎么可能生出来？就算生出来了，又哪里有施展的余地？
-一个随时知道自己可能被扫地出门的民族，是不会有什么艺术的。艺术是慢慢生长的。
-听说在北方有个地方，雇工们把闲暇都用在削削拼拼做提琴上。作为提琴，一把提琴在我眼里不值两便士；可我仍然想，一个扶了一天犁、顶着狂风、吃着粗食回家的做工的人，居然还有心气坐下来，耐心地雕出一块块枫木，拼成一把囫囵的、能调准音的提琴——那他心里必有真正的艺术之念，那把提琴本身就是一件艺术品。
-这一类事，在我们的村舍人家永远无从谈起，除非里面的人知道：只要交着房租，愿住多久住多久，不会因为得罪了谁，就被撵到邻县或随便什么地方去。
-不过，马斯伯里这场运动已证明是一场社交上的成功；赞助者已然不少；楼廊上有许多业余爱好者，已开始用功，为的是争得在康利·康利府邸展出作品的荣誉。
-从楼廊俯望大厅里的人群，他们对艺术——那是安静的东西——似乎并不怎么放在心上。喧声愈来愈高，推搡隔不多久便来一回；集会的人不耐烦了，催着快开场。
-最先上台的几位演说者与我们无关紧要；他们的讲话时而赢得欢呼，时而招来嘘声；他们说明了学会的大致章程。
-
-### XXIII / 二十三
-===Original===
-
-At length Cornleigh Cornleigh rose and said:
-“Mr. Chairman, Ladies and Gentlemen﻿—Upon this very important occasion, I﻿—I﻿—hum﻿—ha [‘think,’ whispered the family solicitor behind him]﻿—I think﻿—the﻿—ah﻿—the [‘sympathies,’ whisper] sympathies of all right-minded persons, to whichever party they [hear, hear!﻿—hoo, hoo! ‘Hoo, hoo!’ will do for groans﻿—modern meetings do not groan, they ‘hoo, hoo!’] There is no doubt that in the future of this great country [hear, hear!]﻿—textile fabrics very important﻿—commercial interest﻿—depend on knowledge of colour﻿—education of the eye﻿—practical value﻿—I﻿—I think﻿—hum﻿—ha﻿—ha﻿—that is [‘competition,’ whisper]﻿—enable us to compete successfully with foreign artists, traders﻿—manufacturers﻿—they should be able to choose the right form, the right hue, and the right place. [Hear, hear!] Connection between agriculture and commerce now﻿—now [‘admitted,’ whisper]﻿—admitted, and the depression of farming [hear, hear!] seen to be injurious, and to﻿—to [‘react,’ whisper]﻿—react upon trade as in this town no doubt [hear, hear! from the tradesmen]﻿—most sincerely hope the worst time past﻿—the spending classes restricted﻿—money﻿—circulation, disastrous﻿—disastrous to working men. [Hoo, hoo, hoo!] The object of this Society is to elevate the artistic ideas of the agricultural labourer [hear, hear!﻿—hoo, hoo!]﻿—contemplation of art﻿—require surroundings﻿—support art manufacture. But incomparably the﻿—the﻿—the﻿—hum﻿—ha [‘highest influence,’ whisper]﻿—the highest effect﻿—influence﻿—art is on the moral and social well-being of the community, and I, for one, Mr. Chairman, shall be delighted to forward the movement to the utmost of my power. [Hear, hear!] This is not a political meeting [hoo, hoo, hoo!], else I might be tempted to address you. In anticipation of the course of Parliamentary discussion﻿—not a good plan﻿—stupid to﻿—I mean awkward﻿—before subject well-threshed out. Still [hear, hear!﻿—hoo, hoo!]﻿—still [hear, hear!﻿—hoo, hoo!]﻿—still [hear, hear!﻿—hoo, hoo, hoo!] But [hear, hear!﻿—hoo, hoo!]﻿—may be permitted, as appealing to the grand sympathies of Englishmen﻿—Englishmen﻿—to allude in the briefest possible manner to innovation﻿—I﻿—hum﻿—ha﻿—ha﻿—I﻿—the [‘From earliest times,’ whisper]﻿—From earliest times the grand boast of the Englishman has been freedom﻿—freedom to express, and say what he likes, voting﻿—open air﻿—light of day [hear, hear!]﻿—no sneaking behind anonymous [hear, hear!]﻿—go to the poll like men﻿—honest men [hear, hear!﻿—hoo, hoo!]﻿—there can be no doubt﻿—I believe the Ballot Act to be demoralizing in its action on the people who have hitherto been accustomed﻿—accustomed﻿—I﻿—ah﻿—hum﻿—[‘atmosphere,’ whisper]﻿—atmosphere of freedom! [Hear, hear!﻿—hoo, hoo!] The time is coming when that measure, so obnoxious and so﻿—I﻿—I﻿—[‘injurious,’ whisper]﻿—in its action﻿—must be﻿—repealed. [Hoo, hoo!﻿—hear, hear!﻿—hoo, hoo﻿—a rush towards the platform with difficulty repelled.] I﻿—I﻿—anxious to calm﻿—I am sincerely desirous [hoo, hoo!] ever to promote the﻿—the﻿—ah﻿—beneficial﻿—and as I enjoy remarkable good health the late hours of the House of Commons not so﻿—ah﻿—ah﻿—I﻿—able to attend to my duties, and to vote [hoo, hoo!]﻿—your interests﻿—acknowledging your very kind reception, I﻿—I﻿—ah﻿—” the speaker sat down in the midst of a perfect howl of hear, hear! and hoo, hoo!
-This was a very long and successful speech for Cornleigh Cornleigh. He delivered it by bending his body forwards at each sentence and jerking the words out﻿—throwing them across the hall. The speech had been written for him by Letitia, and was well expressed in the draft; but his memory, which retained the principal words, forgot the connecting links.
-There was a great uproar as he concluded, and one man in the crowd wished to mount the platform and address the meeting on the Ballot; but this the chairman would not permit, on the pretext that the assemblage was nonpolitical. A rush was again made and repelled; suddenly the chairman asked for a show of hands, and some resolution or other was declared carried. A storm of hisses came from near the doorway, met with cries of “Turn them out!”
-Cornleigh did not appear to hear the disturbance. He sat near the chairman in full view of all, his hands folded, his eyes cast down; the most marked point about him was the red silk handkerchief projecting from his breast-pocket. It would have been difficult to decide whether the utter quietude of his attitude and expression was due to insensibility, to mere incapacity, or to studied purpose. Cornleigh was inscrutable.
-Felise saw Cornleigh’s solicitor (and prompter) place a piece of paper in Martial’s hand. Martial seemed to remonstrate and wish to return it; but it was pressed upon him.
-The Society being now formally established, next came the presentation proceedings. The Vicar of Maasbury advanced and began to speak with the volubility of his order. They had all known the House of Cornleigh [A voice: “Too long!”]﻿—it was established in the midst of them, and was endeared to them all by a thousand deeds of kindness and sympathy; it was interlaced with the prosperity of the town at large; it was interwoven with the progress of every individual inhabitant. For seven hundred years the House of Cornleigh [“What good have ’em done all that time?”] had dwelt in their midst [“Who shut up the park?”], and they were all proud of the historic interest conferred upon the place by that ancient mansion. [“Who stopped up the road?”] In all that lapse of time there was not on record a single instance of their refusing to assist and to lead with all their prestige movements valuable to the people, or to the trade and manufacture of the town. [“Who buys all their grocery in London?”] That beautiful﻿—that noble﻿—that magnificent new parish church of which they were all so proud [“Where’s the old church?” “Where’s the old bones?” “Who built a stable in the churchyard?”] owed its origin to the initiation of a lady, to mention whose name was at once sufficient [hoo﻿—hoo!﻿—“The grey mare!”] to secure the heartiest applause. [Hoo, hoo, hoo!] Were he to recount but one half of what the family of Cornleigh had accomplished for the benefit of Maasbury [Hoo, hoo, hoo!﻿—hear, hear, hear!﻿—two rushes and several free fights.] But the immediate object of his addressing them that afternoon was to recall to their memories﻿—if indeed it wanted recalling, if it was not fresh in their minds﻿—to recall to their memories the services Edward Cornleigh Cornleigh had rendered to them, to the town, to the neighbourhood, to agriculture, and to the country at large by his long, patient, and laborious attendance in the House of Commons as their representative. [Hear, hear!﻿—hear, hear! The Cornleigh party yelled till they overcame the hooting for once.] Fortunately for them Mr. Cornleigh was peculiarly fitted for Parliamentary duties, being blessed with remarkably good health [“So are cows!”], which good health he devoted with unremitting and disinterested assiduity to the service of his constituency. [Oh, oh!] There was reason to believe that this unremitting attention would, in a short time, receive a reward [“Yah! my Lady Letitia!”] by no means equal to the efforts he had made, but sufficient nevertheless to cast a reflected lustre over the constituency which had returned him for five-and-twenty years. [“And won’t do it again!”] Some persons of a flippant turn of mind were easily captured with long speeches﻿—with mere wind and bombast﻿—but men of a right way of thinking valued actions, valued deeds, beyond the mere piling of words upon words. The manner in which Mr. Cornleigh had sat through the wearisome debates, the manner in which he had recorded his vote [“Against everything any good of!”]﻿—these patient actions far surpassed the vain ambitions of talkative politicians. [Hear, hear!﻿—hear, hear!﻿—free fights﻿—a hat thrown on the platform.] Sufficient notice, indeed, could not be taken of this noble exception to the current vice of the day﻿—the vice of self-advertisement﻿—the talk, talk, talking of one’s self into observation. [“He’d talk if he could!”] It was no wonder that the subscriptions to the testimonial had proved so large﻿—no wonder that it had extended far beyond the expectations of the most sanguine, when they looked back in this way upon the services of Mr. Cornleigh to the town and to agriculture. [Hear, hear! from the compact body of tenant-farmers.] Around the town of Maasbury there reached a wide domain﻿—the domain of the House of Cornleigh, which, under their fostering care, had reached a pitch of cultivation rarely seen. [Cheers from the tenant-farmers.] Upon that domain they saw smiling homesteads in the midst of trees, or under the hills, surrounded with corn and grass lands, with groups of cattle in the fields and well-paid labourers [hoo, hoo!﻿—hoo, hoo!]; and they saw fields drained and in the utmost order﻿—they saw the smoke curling upwards from the peaceful villages, so contented and prosperous under Mr. Cornleigh’s rule﻿—a rule which was a happy mingling of lenity and severity, such as a good parent displayed. [Oh, oh! “Pull him down!” “Robert Godwin!” Hiss! Robert was on the platform.] When they saw these things they realised the blessing of a landlord [hoo, hoo, hoo!]﻿—they realised the blessing of a system of land-ownership which it was now so madly desired to destroy﻿—a system which enabled a benevolent and clear-sighted man to arbitrate in all cases of dispute, to eliminate seeds of discord, and to create around him a fortunate, a happy, and a contented tenantry. [Hear, hear!﻿—hear, hear! The tenant-farmers howled their loudest applause.] But not content with what he and his predecessors had accomplished, Mr., Cornleigh, ably assisted by his talented and beloved lady, desired to still farther extend the sphere of his usefulness and benevolence by entering into the cottage home, and placing upon the wall the images of those sainted men and women which the greatest masters of art had handed down to us, in order that the ploughman and the carter might enjoy privileges as great as those of the wealthiest, in order that they might lift up their aspirations, in order [Hear, hear!﻿—hear, hear.] He would not trespass longer upon them﻿—he had to propose that a testimonial be presented to Edward Cornleigh Cornleigh, Esq., in recognition of his long and faithful service in Parliament, and of his devoted labours for the benefit of the town of Maasbury and of agriculture. [Hear, hear!﻿—hoo, hoo!]
-A still more violent attempt was made to storm the platform as the speaker concluded. It was frustrated by the compact body of tenants in the front, but the result of all this pushing was that the thin end of the wedge had become much thickened. On the platform Robert Godwin had fixed his glance upon Martial somewhat in the same way as Rosa had fastened hers upon Felise. His colourless eyes, like those of a fish, never moved from Barnard.
-“Look, Martial is going to speak!” said Felise. Martial had advanced to the edge of the platform; at this even Rosa looked that way. In his hand he held a piece of paper; he had, in fact, been selected by the solicitor to the House of Cornleigh to second the resolution moved by the last speaker. He had remonstrated, but they would take no denial. The largest tenant upon the estate was ill; it fell to him as the next on the roll to laud the House of Cornleigh.
-He was cheered by the compact body of tenant-farmers in front; at the rear they did not know him, and shouted “Who are you?”
-
-===Chinese===
-
-终于，康利·康利站起来说：
-「主席先生，女士们，先生们——在这个非常重大的场合，我——我——嗯——啊〔家庭律师在身后低声提词：「认为」〕——我认为——那——啊——那〔提词：「同情」〕所有心术端正的人的同情，无论他们属于哪个党〔好哇！好哇！——呜，呜！「呜，呜！」顶呻吟用——现代的集会不呻吟了，改「呜，呜！」〕。毫无疑问，在这个伟大国家的未来〔好哇！好哇！〕——纺织品类非常重要——商业利益——系于色彩之学识——眼睛的教育——实际价值——我——我认为——嗯——啊——啊——也就是〔提词：「竞争」〕——使我们能同外国艺术家、商人——厂商——一较短长，他们应能选出恰当的形式、恰当的色调、恰当的位置。〔好哇！好哇！〕农业与商业之间的联系如今——如今〔提词：「公认」〕——已获公认，而农业之萧条〔好哇！好哇！〕已见其有害，并——并〔提词：「反作用于」〕——反作用于贸易，在咱们这座镇上无疑〔好哇！好哇！（商人们喝彩）〕——我衷心希望最坏的时辰已经过去——消费阶层缩减了——货币——流通，灾难性的——对劳动的人是灾难性的。〔呜，呜，呜！〕本会的宗旨，在提高农业雇工的艺术观念〔好哇！好哇！——呜，呜！〕——对艺术的观照——需要环境的陶冶——支持艺术制造。但无可比拟地，那——那——那——嗯——啊〔提词：「至高的影响」〕——至高的效果——影响——艺术是在于社群的道德与社会福祉，而我，主席先生，就是头一个，乐意竭尽绵力推进这项运动。〔好哇！好哇！〕今天不是政治集会〔呜，呜，呜！〕，不然我倒要忍不住对诸位讲几句了。料到议会里将有怎样的辩论——那不是好办法——蠢——我是说难堪——在议题充分翻晒之前。尽管如此〔好哇！好哇！——呜，呜！〕——尽管如此〔好哇！好哇！——呜，呜！〕——尽管如此〔好哇！好哇！——呜，呜，呜！〕但〔好哇！好哇！——呜，呜！〕——或可获准——既然诉诸的是英国人博大的同情——英国人——用最简短的方式提一提革新——我——嗯——啊——啊——我——那〔提词：「自远古以来」〕——自远古以来，英国人最大的自豪就是自由——自由表达、想说什么就说什么的自由，投票——露天——天日之下〔好哇！好哇！〕——不许躲在匿名后头鬼鬼祟祟〔好哇！好哇！〕——像男子汉一样去投票——诚实的男子汉〔好哇！好哇！——呜，呜！〕——毫无疑问——我相信《无记名投票法》败坏了民风，败坏了向来习惯——习惯——我——啊——嗯——〔提词：「氛围」〕——自由氛围里的人！〔好哇！好哇！——呜，呜！〕那项如此可憎、如此——我——我——〔提词：「为害」〕——为害甚烈的措施，终有一天必须——废除。〔呜，呜！——好哇，好哇！——呜，呜——人群向讲台冲去，好不容易才被挡住。〕我——我——亟欲平息——我诚心诚意〔呜，呜！〕愿永远促进那——那——啊——有益的——而本人又享有格外强健的体魄，下议院熬夜开会也不那么——啊——啊——我——能恪尽职守，投得动票〔呜，呜！〕——为诸位的利益——多蒙诸位如此盛情相迎，我——我——啊——」演说家在一片好哇、好哇和呜、呜的大合唱中坐下了。
-对康利·康利来说，这是一场很长也很成功的演说。他讲的时候，每念一句便朝前俯一俯身，把字一句一顿地甩出来——扔过整个大厅。讲稿是莱蒂西娅（Letitia）替他写的，底稿上文从字顺；可他的记性只留得住要点字眼，连接的环节全忘了。
-他一讲完，场内大乱，人群里有一个人想上台就投票法发言；主席以集会不涉政治为由，不许他上台。又一阵冲击，又被挡回；冷不丁主席要求举手表决，某项什么决议便宣告通过。门口一带响起风暴似的嘘声，迎头撞上「把他们轰出去！」的喊声。
-康利似乎听不见这场骚动。他坐在主席旁边，人人看得见的地方，双手交叠，眼帘低垂；他身上最醒目的，还是从胸袋里探出来的那方红绸手帕。他那姿态与神情全然的安静，究竟出于麻木、出于无能，还是出于深藏的用意，实在难以断定。康利这个人，高深莫测。
-费丽丝（Felise）看见康利的律师（兼提词人）把一片纸塞进马夏尔（Martial）手里。马夏尔像是在推辞，想把纸还回去；却被硬塞下了。
-本会既已正式成立，接下来便是赠礼议程。马斯伯里（Maasbury）教区牧师走上前来，以他那一行的滔滔口才开始致辞。康利府，大家都是熟识的〔一个声音：「熟得太久了！」〕——它就坐落在他们中间，以千百件仁慈友爱的事迹，赢得了众人的爱戴；它同全镇的繁荣血脉交织；它同每一个居民的进步经纬相织。七百年来，康利府〔「这么些年干过一件好事没有？」〕就住在他们中间〔「公园是谁圈上的？」〕，那座古老宅邸给这地方带来的历史荣光，他们人人引以为傲。〔「大路是谁堵死的？」〕在那漫长的岁月里，史册上找不出一例他们拒绝襄助、拒绝以全部威望带领任何于民众、于本镇工商有益的义举的记录。〔「人家吃的用的可都是在伦敦买的！」〕那座美丽的——那座高贵的——那座辉煌的新教区教堂，他们人人引以为傲〔「老教堂呢？」「老骨头呢？」「谁在教堂墓地里盖了马厩？」〕——它的缘起，出自一位夫人的倡议，只消提一提她的名字，就足以〔呜——呜！——「灰母马！」〕赢得最衷心的喝彩。〔呜，呜，呜！〕倘若他要细数康利家族为马斯伯里造福的种种，哪怕只说上一半〔呜，呜，呜！——好哇，好哇，好哇！——两次冲击，几场全武行。〕——但他今天下午登台，眼下要说的是：唤起诸位的回忆——倘若这回忆当真需要唤起，倘若它不在诸位心头鲜亮亮地摆着——唤起诸位的回忆，想想爱德华·康利·康利乡绅为他们、为本镇、为乡邻、为农业、更为整个国家立下的功劳：他在下议院身为他们的代表，那漫长、坚忍而辛劳的出席。〔好哇，好哇！——好哇，好哇！康利一党吼得震天，一时竟压倒了倒彩。〕诸位有幸，康利先生天生宜于议会之职，承蒙上天眷顾，身康体健〔「牛也健康！」〕，而他把这副康健，以不懈的、无私的勤勉，奉献给了他选区的福祉。〔哦，哦！〕有理由相信，这份不懈的尽忠，不久便将获得酬报〔「呸！咱们的莱蒂西娅太太！」〕——纵然绝比不上他的辛劳，却也足以给这个二十五年来把他送进议会的选区，添上一道反照的光彩。〔「再也不选他了！」〕有些轻浮之徒，最容易被长篇演说迷住——被空话和浮词糊弄——而心术端正的人看重的是行动，看重的是事迹，胜过那一层层的空话叠空话。康利先生熬过一场场令人昏昏欲睡的辩论的那种样子，他投下自己一票的那种样子〔「回回净投反对好事的票！」〕——这些坚忍的行动，远远胜过那些夸夸其谈的政客的虚荣野心。〔好哇，好哇！——好哇，好哇！——全武行——一顶帽子扔上讲台。〕时下的恶习——自我标榜的恶习——絮絮叨叨把自己说进众人眼里的恶习，出了这样一位高贵的例外，怎么称道都不为过。〔「他倒是想唠叨，可惜不会！」〕赠礼的认捐如此踊跃，不足为奇——远远超出最乐观者的期望，不足为奇——只要他们这样回望康利先生为本镇、为农业立的功劳。〔好哇，好哇！（佃户们结成的方阵。）〕马斯伯里镇的四周，铺展着一片广袤的领地——康利府的领地，在他们的悉心照拂下，耕作之精，世所罕见。〔佃户们的欢呼。〕在那片领地上，他们看见掩映在树木间的、山脚下的怡人田庄，四周环着麦田和草场，田里一群群牛，雇工们工钱优厚〔呜，呜！——呜，呜！〕；他们看见田地排水通畅、井然有序——他们看见炊烟从安宁的村庄袅袅升起，在康利先生治下那样知足而兴旺——那是宽严相济的治理，恰似一位慈父。〔哦，哦！「把他拽下来！」「罗伯特·戈德温！」嘘声！罗伯特已经上了讲台。〕他们见了这些，方才懂得地主之福〔呜，呜，呜！〕——方才懂得这套如今有人疯魔地要加以摧毁的土地所有制之福——正是它，使一位仁厚而明察的绅士得以在一切纠纷里居中裁断，拔除嫌隙的种子，在他身边造出一群富足、快活而安分的佃户。〔好哇，好哇！——好哇，好哇！佃户们把最响亮的喝彩吼了出来。〕而康利先生并不以他和先人们已有的成就为足，在他那位才华出众、众望所归的夫人的得力襄助下，还愿再拓一层他造福施仁的疆域：走进雇工的小家，把历代艺术大师传给我们的那些圣徒男女的画像挂上墙头——好叫犁田的、赶车的也享得上最豪富之人同等的福分，好叫他们的志气得以上升，好叫——〔好哇，好哇！——好哇，好哇。〕他不愿再多占诸位的时候了——他谨提议：向爱德华·康利·康利乡绅敬呈赠礼，以表彰他在议会长期忠勤的效力，以及他为本镇马斯伯里与农业献身的辛劳。〔好哇，好哇！——呜，呜！〕
-致辞人话音刚落，冲击讲台的势头愈发凶猛。前排佃户们结成的方阵把它挡住了，可这一番推撞的结果，是楔子的尖头已经粗了不少。讲台上，罗伯特·戈德温（Robert Godwin）把目光钉在马夏尔身上，那样子，同罗莎（Rosa）当初把目光钉在费丽丝身上如出一辙。他那一双鱼一般的无色眼睛，再没离开过巴纳德。
-「看，马夏尔要讲话了！」费丽丝说。马夏尔已经走到讲台边上；这一下连罗莎也朝那边望去。他手里捏着一片纸；原来，康利府的律师点了他，请他附议方才那位发言人提出的决议。他推辞过，可他们说什么也不依。庄园里最大的佃户病了；按名册顺下来轮到他，只好由他来颂扬康利府。
-前排佃户们结成的方阵为他喝彩；后排的人不认得他，直着嗓子喊：「你是谁？」
-
-### XXIV / 二十四
-===Original===
-
-“Gentlemen,” said Martial in a faltering voice, nervously twisting the piece of paper, “this piece of paper has been put into my hands much against my will [‘Speak up!’]﻿—much against my will. [‘Throw it down then!’] It contains the words in which I am to second the resolution. But I really feel﻿—I do not wish﻿—I am in an awkward position [‘Go home to bed!’], you must understand. [‘Yah! Open your mouth,’ from the opposition. Hear, hear! ‘Let him speak! Fair play﻿—fair play!’ from the tenant-farmers.] My private opinions, then, are not﻿—are not﻿—I [Hear, hear!﻿—hoo, hoo! ‘Why can’t you say what you mean?’] So I will, gentlemen,” said Martial, his face flushed, and his temper rising and overcoming his nervousness; “I will do as that gentleman recommends, I will say what I mean, which is the best thing to do after all. We have just listened to a long and I suppose we must call it an eloquent speech [hear, hear!], the burden of which was the great advantage we all derive﻿—and especially agriculturists like myself﻿—from the interest taken in us by Mr. Cornleigh, [Hear, hear!﻿—hear, hear! from the tenant-farmers.] I suppose you all know I am a farmer. I will now give you a fact﻿—not a speech but a fact﻿—in illustration, or rather as a practical comment upon that eloquent speech. [Hear, hear!﻿—hear, hear! from the tenant-farmers.] Gentlemen, this afternoon before I entered this hall I posted a letter formally stating that I intended﻿—that I was compelled﻿—to give up my farm [sensation], and of course that will be followed by a sale by auction of my stock and effects. Gentlemen, I am ruined. Gentlemen, I do not believe I shall have fifty pounds over when the auction takes place. I beg you to receive this as a practical comment upon the eloquent speech to which you have just listened. [Hear, hear!﻿—cheers from the opposition; tenant-farmers in dead silence; whispering on the platform.] You will now understand why I shrank from seconding a resolution to the terms of which I could not conscientiously subscribe. [Hear, hear!﻿—opposition cheers.] But as it has been forced upon me, I feel entitled to speak out. [‘Goon﻿—go on!﻿—hurrah!’ tremendous opposition applause; dead silence among the tenant-farmers; agitation on the platform.] It was well﻿—it was appropriate﻿—it was fitting that the eloquent speech we have just heard should have been addressed to you by a person interested in maintaining a subsidised falsehood [shouts of applause from the opposition]﻿—by a person interested in maintaining that huge octopus, the Church﻿—that huge octopus which saps with its innumerable suckers the strength out of the land. It was well and it was fitting that the Church which takes our substance in its tithes should eloquently support the landowner who takes our substance in rent. [Frantic applause from the opposition; hoots and yells from the tenant-farmers; another great push for the platform; free fights; Robert Godwin conferring with the solicitor, Cornleigh’s prompter.] Gentlemen, for long years past we have been suffering heavy losses from various causes which fall under two divisions, prominent in the first division being the inclement seasons and the enormous competition of America; for these no man is responsible, and I lay no blame at any man’s door. In the second division of the causes which have increased the depression, there stands out in strong relief the high and disproportionate rents which we were compelled to pay in seasons of prosperity. There stands out in strong relief the tithes which in seasons of prosperity and adversity alike we have been compelled to pay to the Church. These two together are more than equal to the incidence of competition and the failure of sunshine. In our years of prosperity the landlord forced from us the last shilling, so that we were unable to lay by savings for the future. When times of adversity came we had no reserve to meet them with. Tardily, very tardily, the landlord has at length somewhat lowered his rent, but this relief has come too late; slight in itself, grudgingly given, it is too late. [Hear, hear! from the opposition.] But if the landlord has at last, under irresistible pressure﻿—bear this in mind, under irresistible pressure and not from any benevolence﻿—if at last he has reduced his rent, the Church has not reduced its rent. No, not one penny﻿—not one penny﻿—after all that it has received from the tenant-farmers in years gone by, the subscriptions, the moral and physical support﻿—in our distress this Church, which preaches kindness and consideration for others, has not abated one single penny, but has taken from our sides its pound of flesh. [Shouts from the opposition; shouts from the tenant-farmers, and indescribable uproar. Robert Godwin advanced and put his hand on Martial’s shoulder, but Cornleigh’s solicitor drew him back.] I repeat, its pound of flesh; for there are men whom I know, men with families, with growing sons and daughters, and with little children who have been forced, first to partially starve themselves and their children, and finally to go forth penniless into the world. Let me ask you whether we ought to feel grateful? [Uproar and fighting. ‘Pull him down!’ from the tenant-farmers; ‘Go on!’ from the opposition.] Gentlemen, I do not hesitate to denounce the whole system as a cruel farce. [‘Pull him down!’ from the tenants.] We have often, very often, at our public dinners and meetings, heard persons get up and make eloquent speeches, attributing every species of benevolence to our landlords and to our landlords’ agents. [‘Robert Godwin!’ hoo, hoo, hoo! from the opposition.] The truth, as we all know, is exactly the reverse. In return for our loyalty they have oppressed us, and, I will add, they have insulted us in every possible manner. We have been less than dogs [‘Pull him down!’ from the tenant-farmers]; we have been expected to cringe with our hats off [hiss, hiss! from the tenant-farmers: ‘Let him speak!’ ‘Fair play; fair play!’ from the opposition]; we have been expected to look down humbly and to be only too thankful to be noticed, like a dog you pat with your hand [hoo, hoo, hoo! from the tenant-farmers. Angry cries from the opposition: ‘Let him speak, or we’ll drive everyone off the platform!’]; we have been expected to kowtow to our landlords, and not only to them, but to all their agents, friends, and hangers-on; to stand hat in hand before their parsons, and before their solicitors, and before their stewards, and before their gardeners and their gamekeepers﻿—before their very grooms! I deeply regret to say﻿—the truth is forced from me﻿—gentlemen, I deeply regret to own to you that a very large proportion of farmers have consented to this kowtowing, this hat-touching, this contemptible humility. [Yells from the tenant-farmers, who made an effort to tear Barnard from the platform, but were pulled back by the opposition: fighting and hard blows exchanged; at length comparative quiet.] The very memory of it fills me with disgust; such servility has probably never been equalled on the part of free men﻿—such servility as that exhibited by the mass of farmers to their landlord’s circle, down to his very gardener! But why was there this servility? Does anyone suppose that farmers humiliated themselves in this manner of their own free will? No, indeed. The guilt﻿—for it is nothing less than guilt﻿—lies with the landlords, who, through their agents, forced us to this infamy. [Hear, hear! from the Opposition; cheers and counter-cheers.] I say “guilt,” because it is a criminal thing to force a man to part with his own self-respect. [Cheers and uproar.] Either bow the knee and touch the hat﻿—either do as we bid you, vote as we please, give up your very conscience﻿—either bow the knee and touch your hat or leave your farm. [‘Shame!’ cheers and yelling.] We have been asked by a clergyman in an eloquent speech to acknowledge the advantages we have derived from a landlord. I ask you again whether you think we have reason to be grateful? [‘No, no!’ cheers; hoo-hooing from the tenant-farmers.] Gentlemen, I cannot express my astonishment that a member of a Church which professes to hold a falsehood as an abomination [cheers] can have the cool assurance to stand here in the light of day and deliver statements so absolutely at variance with fact. [Agitation on the platform; Robert Godwin held back by the solicitor.] I tell you﻿—and you are, most of you, aware of the fact yourselves﻿—that there does not exist a race of free men on the face of the earth who have been so completely under the thumb as farmers. There are many tenants of Mr. Cornleigh’s here this afternoon. There is not one of these who would dare, were voting not now secret under the Ballot Act, to vote contrary to Mr. Cornleigh’s wishes. [Uproar﻿—savage blows exchanged; Robert Godwin seizes Martial by the shoulder; excited cries, “Let him alone﻿—let him speak!” Martial shakes Robert off roughly.] You see how much liberty﻿—you see we should not be allowed even to speak! [Cheers.] Till the Ballot Act was passed not a farmer dared to vote contrary to his landlord’s opinion; I warn you all that the Ballot Act is not perfect; the secrets of voting are allowed to leak out, and pressure is still put on. I warn you of this! I say that the man who discloses the secret of another man’s vote, deserves as severe a punishment as is awarded to perjury. [Hear, hear! from the opposition; uproar from the tenant-farmers.] We hear very much nowadays of this or that landlord having reduced rent, or having returned ten, twenty, or thirty percent, at audit. This is generous indeed, is it not? For the very same land has fallen in value fifty percent.﻿—﻿an acre that was worth £70 is now hardly worth £35, and in fact you cannot get a purchaser at all. What better proof could there be that the letting value must have depreciated equally? We know that the trade and commerce of this country are declining; it is traced to the depression of farming, and who is responsible for the depression of farming? [Shouts of ‘Cornleigh, Cornleigh!’] Now let us kowtow and bend the knee and touch the hat to our landlords’ grooms and gardeners, stewards, solicitors, agents, and sycophants. [Uproar.] We hear now of landlords seeking tenants; using every blandishment, offering every advantage﻿—even the shooting﻿—fancy, permission to shoot!﻿—lowering rents, and doing everything possible to attract tenants now they find their rent-rolls diminishing and their cash disappearing. Was there ever anything more despicable? To grind us and oppress us, to insult us and ride over us in their time of prosperity; and now to fawn on us and treat us as equals, to beckon to us, and to hope to get over us with such manifestations of affection! [Cheers from the opposition; groans from the tenant-farmers.] The whole thing is a farce, a disgraceful farce and national shame [cheers, met with frantic yelling from the farmers]; a disgraceful farce﻿—I am disgusted with it﻿—I see you are disgusted with it﻿—every man of commonsense in the country is disgusted with it. There never will be any more prosperity in English agriculture till the entire system is revised; till a man can cultivate the land free from vexatious hindrances, medieval hindrances, superstitious hindrances, and burdens such as tithes, ordinary and extraordinary; till there be nothing to contend against but the seasons and the honest competition of the United States. I am thankful to say I have done with it. To me it is not so serious a matter as it is to many. I am young; I can work [cheers from the opposition]; if need be, I can emigrate to those United States. But it is a bitter thing to older men thus forced from their homesteads. To me, too, it will be a bitter thing to quit the old home where I was born, where my father lived, where my grandfather lived, with which all my associations are bound up; but there will be one great compensation for me﻿—from this afternoon I have done with the landlord’s agent; I have done with the steward, with the solicitor, with the parson, with the gardener and the gamekeeper; I have done with the groom, and the whole circle of despicable sycophants!”
-Tremendous cheering and groaning, in the midst of which Martial got off the platform into the crowd. Felise drew her breath, for to her it seemed that in the surging mass he was knocked to and fro like a tennis-ball. The opposition helped him towards the door; the tenant-farmers pushed and struggled and struck to crush him, hooting their loudest at the man who had expressed the very thoughts in their own hearts. He got out at last without hurt, having lost his hat; his coat, having been torn open violently, was split. At the foot of the gallery staircase he found Mr. Goring and Felise; he had to buy a new hat before they started for Beechknoll. The meeting continued for some time, and several speeches were made; but the testimonial was declared to be voted unanimously.
-“It is the first time the truth has been spoken in Maasbury since﻿—since the Crusades,” said Mr. Goring, as they drove homewards. “Did you notice Cornleigh?”
-“I never thought of him﻿—personally,” said Martial. “It was the whole system I thought of.”
-“Well, there he sat demurely all the time, with that faint scarce perceptible smile on his face. I wonder whether it is conceit or stupidity﻿—his hands folded, and looking down in the same innocent manner as if it did not concern him in the least?”
-“Are you quite sure you are not hurt?” said Felise.
-“My shoulder is bruised a little﻿—nothing else.”
-Presently they saw in the distance the village church by which Mary Shaw was buried.
-“Could there be anything more grotesque﻿—more hideous in its mockery?” said Mr. Goring, “than to hang up pictures in cottages, and Mary lying there for want of a home?”
-
-===Chinese===
-
-「诸位先生，」马夏尔用发颤的声音说，神经质地绞着手里的纸片，「这张纸塞到我手里，实在大大违背我的本意〔大声点！〕——大大违背我的本意。〔那就扔掉它！〕上面写着要我附议这项决议的措辞。可我实在觉得——我不愿意——我的处境很尴尬〔回家睡觉去吧！〕，诸位必须明白。〔呀！张开嘴，〕反对派里有人喊。好哇，好哇！「让他说！公道——公道！」租地农场主们喊。那么，我的私见不是——不是——我〔好哇，好哇！——呼，呼！「你怎么不直说？」〕那我就直说，诸位先生，」马夏尔涨红了脸，火气上来压过了紧张，「我就照那位先生劝的办，有什么说什么，这毕竟是上策。我们方才听了一篇冗长的、想必得称之为雄辩的演说〔好，好！〕，它的大意是说康利先生对我们关怀备至，我们大家——尤其像我这样的务农人——从中受益无穷〔好哇，好哇！——租地农场主们喊〕。诸位想必都知道我是个庄稼人。现在我给大家一桩事实——不是演说，是事实——权作那篇雄辩演说的实证评注。〔好哇，好哇！——租地农场主们喊〕诸位先生，今天下午走进这个大厅之前，我寄出了一封信，正式声明我打算——我不得不——放弃我的农场〔全场震动〕，接下来自然就是拍卖我的牲畜和家什。诸位先生，我破产了。诸位先生，我估计到拍卖那天，我剩不下五十镑。请大家把这话当作方才那篇雄辩演说的实证评注，照单收下。〔好，好！——反对派欢呼；租地农场主死一般寂静；讲台上窃窃私语。〕诸位现在该明白，我为什么不肯附议一项我凭良心无法赞同的决议了。〔好，好！——反对派欢呼。〕可它既然硬塞给了我，我就有权把话说透。〔说下去——说下去！——好啊！〕反对派掌声雷动；租地农场主死一般沉寂；讲台上一阵慌乱。我们方才听到的这篇雄辩演说，由一位靠豢养谎言吃饭的人讲给诸位听——合宜——相称——再合适不过〔反对派欢呼〕——由一位靠维持教会那头巨大章鱼吃饭的人——那头章鱼用无数吸盘把土地的膏血吸干。教会拿什一税取走我们的血肉，又雄辩地支持用地租取走我们血肉的地主，这真是合宜，真是相称。〔反对派狂热的掌声；租地农场主的嘘声与吼叫；又一次朝讲台猛冲；混战；罗伯特·戈德温同那位律师、康利的提词人紧急商议。〕诸位先生，多年来我们因种种原因承受着沉重亏损，这些原因可归为两类：第一类里最显眼的是恶年的天时和美国的巨大竞争；这些没有谁该负责，我不怪罪任何人。第二类加深萧条的原因里，最扎眼的是年景好的年头我们被迫缴纳的高得离谱的地租。最扎眼的是丰年荒年一样都得缴给教会的什一税。这两项加在一起，超过了竞争和天灾的总和。年景好时，地主从我们身上拧走最后一个先令，弄得我们无法为将来攒下储蓄。荒年一到，我们手里没有半点储备抵挡。迟了，太迟了，地主总算略微减了租，可这救济来得太晚；本就微薄，又是吝啬给的，太晚了。〔好，好！反对派喊。〕可地主纵然终于——在不可抗拒的压力之下，请记住，是压力之下，不是出于什么仁心——纵然终于减了租，教会可没有减它的租。没有，一便士也没减——一便士也没减——收了佃户们历年多少捐输、多少道义上和力量上的支持之后——在我们困厄之时，这个满口爱人如己的教会，一文未减，反而从我们胁下割走了它那一磅肉。〔反对派的呐喊；租地农场主的呐喊，一片无法形容的大乱。罗伯特·戈德温上前把手搭上马夏尔的肩，却被康利的律师拉了回去。〕我再说一遍，它那一磅肉；因为我认得一些人，拖家带口的人，儿女一天天长大的人，还有小孩子的人，他们先是被迫让自己和孩子半饥半饱，末了一文不名地被赶到世上讨生活。请问，我们该感恩吗？〔大乱，武斗。租地农场主喊：「把他拽下来！」反对派喊：「说下去！」〕诸位先生，我毫不犹豫地断言，这整个制度是一场残忍的闹剧。〔「把他拽下来！」佃户们喊。〕在一次次公宴和集会上，我们常常、太常常听人站起来发表雄辩的演说，把种种仁德都归到我们的地主和地主的代理人头上。〔「罗伯特·戈德温！」呼，呼，呼！反对派喊。〕真相，正如我们都知道的，恰恰相反。我们忠于他们，回报我们的却是压榨，而且我还要说，他们还千方百计地羞辱我们。我们连狗都不如〔「把他拽下来！」租地农场主喊〕；他们要我们脱帽哈腰〔嘘，嘘！租地农场主发嘘声；「让他说！」「公道！公道！」反对派喊〕；他们要我们低眉顺眼，被人看上一眼就感激涕零，像一条你伸手拍拍的狗〔呼，呼，呼！租地农场主喊。反对派怒吼：「让他说话，不然我们把台上的人全赶下去！」〕；他们要我们向地主磕头，不但向地主，还向他全部的代理人、朋友和食客；要我们在他们的牧师面前、他们的律师面前、他们的管家面前、他们的园丁和猎场看守面前——就在他们的马夫面前！——脱帽侍立。我沉痛地说——实情逼着我说——诸位先生，我沉痛地向诸位承认：很大一部分庄稼人竟甘心了这磕头，这脱帽，这可鄙的卑顺。〔租地农场主的吼叫，他们奋力要把巴纳德从台上扯下来，却被反对派拉了回去：武斗，狠拳相向；末了才大致平静。〕单单回想起这些我就作呕；自由人身上这样的奴性，恐怕史所未见——庄稼人这一大群人对地主一党的卑顺，一直卑顺到他的园丁！可为什么会有这奴性？谁以为庄稼人是自愿这样作践自己？不，绝不是。罪——这实在是罪——在地主们，是他们通过代理人逼我们落到这步丑恶。〔好，好！反对派喊；欢呼对欢呼。〕我说「罪」，因为逼一个人交出自己的自尊，是一桩罪。〔欢呼与大乱。〕要么屈膝脱帽——要么照我们吩咐的做，照我们中意的投，连良心也交出来——要么屈膝脱帽，要么滚出你的农场。〔「无耻！」欢呼与喊叫。〕一位牧师在一篇雄辩的演说里请我们承认从地主那里得了好处。我再问诸位一遍：诸位以为我们有理由感恩吗？〔「不，不！」欢呼声；租地农场主一片嘘声。〕诸位先生，我真无法表达我的惊异：一个属于口称以谎言为可憎的教会的人〔欢呼〕，竟有这副冷静的胆量，光天化日之下站在这里，说出同事实截然相反的话来。〔讲台上一阵骚动；罗伯特·戈德温被律师拦住。〕我告诉诸位——诸位多半自己都清楚——普天之下，再没有哪一个自由人的族群，像庄稼人这样彻底捏在人家手心里。今天下午在场的就有许多康利先生的佃户。倘若今天投票还不是《投票法案》下的秘密投票，这些人里没有一个敢投违背康利先生意愿的票。〔大乱——野蛮的拳脚相向；罗伯特·戈德温一把抓住马夏尔的肩膀；激愤的喊声，「放开他——让他说！」马夏尔粗暴地甩开了罗伯特。〕诸位看见了，我们的自由有多少——诸位看见了，我们连说话都不被容许！〔欢呼。〕《投票法案》通过之前，没有一个庄稼人敢违背地主的意思投票；我警告诸位，《投票法案》并不完善；投票的秘密照样有人让它泄漏，压力照样在施加。我警告诸位！我说，泄露他人投票秘密的人，该受伪证罪同样的重罚。〔好，好！反对派喊；租地农场主大乱。〕如今我们听多了这个地主减租、那个地主在结账时退一成两成三成的话。真是大方极了，不是吗？要知道同一样的地，价值已经跌了五成——先前值七十镑一英亩的，如今值不到三十五镑，而且事实上根本找不到买主。还有什么比这更能证明租价必定也同等地跌了？我们知道本国的商业正在衰退；根源追到农业的萧条上，那么谁该对农业萧条负责？〔「康利！康利！」的呐喊。〕来吧，让我们向地主们的马夫和园丁、管家、律师、代理人和帮闲磕头、屈膝、脱帽。〔大乱。〕如今又听说地主们四处找佃户；好话说尽，好处给尽——连打猎都给——想想吧，准你打猎！——减租，千方百计招揽佃户，只因他们见租折日薄、现钱外流。还有比这更下贱的吗？年景好时压榨我们、欺侮我们、侮辱我们、骑在我们头上；如今却向我们献媚，把我们当平辈相待，向我们招手，指望靠这点亲热的表示把我们哄回去！〔反对派欢呼；租地农场主一片嗟叹。〕这整个是一场闹剧，一场丢人的闹剧，一国之耻〔欢呼，招来农场主们狂怒的喊叫〕；一场丢人的闹剧——我恶心透了——我看诸位也恶心透了——全国凡是有点常识的人都恶心透了。英国的农业永远不会再有兴旺之日，除非整个制度得到通盘的改造；除非一个人耕种土地时能摆脱种种恼人的、中世纪的、迷信的障碍和捐税，如什一税，寻常的、非常的，一概摆脱；除非要对付的只剩天时和合众国堂堂正正的竞争。谢天谢地，我已经脱身了。这对我，不比对许多人那样了不得。我还年轻；我还能干活〔反对派欢呼〕；不得已时，我还能移居合众国。可对年长的人，这样被赶出家园是锥心之事。对我来说，离开这出生的老屋——我父亲住过的、我祖父住过的、我一生情缘所系的老屋——也是锥心之事；但我有一桩大大的补偿——从今天下午起，我同地主的代理人一刀两断；同管家一刀两断，同律师、同牧师、同园丁、同猎场看守一刀两断；同马夫，同那一整圈可鄙的帮闲，一刀两断！」
-震耳的欢呼与嗟叹声中，马夏尔下了讲台，走进人群。费丽丝倒吸一口气——在她眼里，他在汹涌的人潮里像只网球被颠来簸去。反对派护着他往门口去；租地农场主们推的推、挤的挤、打的打，要碾碎他，朝这个说出了他们心底话的人拼命喝倒彩。他终于毫发无伤地挤了出来，帽子丢了，外衣被狠狠扯开，撕了道口子。在楼廊楼梯脚下，他找到了戈林先生和费丽丝；动身回比奇诺尔之前，他得先买顶新帽子。会又开了好一阵，又有几个人演说；但赠礼还是被宣布一致通过。
-「这是自打——自打十字军东征以来，头一回有人在马斯伯里说真话，」驱车回家的路上，戈林先生说。「你留意康利了吗？」
-「我没想过他——没想过他这个人，」马夏尔说。「我想的是整个制度。」
-「嘿，他倒从头到尾端端正正坐在那儿，脸上挂着那一丝几乎看不出的笑。不知那是自负还是愚蠢——双手叠着，眼神无辜地朝下望，仿佛这事同他毫不相干？」
-「你真没伤着吗？」费丽丝说。
-「肩膀上擦青了一块——别处没有。」
-不多时，他们望见了远处那座乡村教堂，玛丽·肖就葬在教堂近旁。
-「还有比这更荒诞——更丑恶得近于嘲弄的吗？」戈林先生说，「一面要在村舍里挂画，一面玛丽却因为没有个家，躺在了那儿？」
-
-### XXV / 二十五
-===Original===
-
-A few days afterwards Felise started early in the morning to meet Martial. She was half an hour before the usual time; she was restless and anxious, and could not wait. There was no definite cause for her anxiety﻿—it was a vague feeling of uneasiness, traceable in a great measure to the unhappy death of Mary. By that sudden loss her confidence in the future had been shaken.
-Till some sharp sorrow comes we look forward frankly, and never question the certainty that tomorrow will bring the same settled and pleasant circumstances which surround us today.
-Her confidence in the future was shaken. Martial was hers now﻿—but tomorrow?
-Mary had only left the house an hour, when under the uncontrollable impulse of her secret unhappiness she leaped into the mill-pool.
-Felise could not bear Martial to be away from her; so long as he was near, her heart was at peace; the instant he was gone, her uneasiness returned. She could not wait till the usual time, but started too soon.
-There was also the thought that now Martial had given up his farm, in a little while he would leave his house, and would perhaps go from her for months﻿—no one could say for how long.
-The brook by which she walked flowed on through the meadow, now with its waters level with the sward, now deep between steep banks where the current had worn away the earth. Sometimes a blackbird rushed out from under a hawthorn-bush at her approach; the blackbird loves the water always, and most of all in the warm August days. Now and again the breeze rustled the green flags, tipped with brown, and the tall reeds in the corner seemed to advance and step towards her as they bowed. Felise walked musing by the brook, dreaming in the sunshine, through the shadow of the willows and alders, by the purple loosestrife lifting its spires almost to her hand, by the green rushes where the furrow came to the stream.
-Far, far up in the azure there were thin wisps of white cloud idling motionless in the air, flecks such as a painter might throw from his brush; and between them yet more faint and extended webs of vapour. It was hardly cloud﻿—it was thistledown cloud﻿—so fine, delicate, and vanishing, the eye could scarcely trace the lines and pencilling on the sky.
-Less brilliantly white because it passed through these, the sunshine fell softly upon the aftermath﻿—on the short grass; and in the brook, looking down from the high bank, she saw the image of the sun, shorn of his dazzling rays, reflected in the water.
-The heat was not so overwhelming, the light not so fiery and white-hot; the breeze which blew at times came almost cool, and the rustling of the flags sounded dreamily. A softness and repose had settled on the aftermath and on the stubble; there was haze in the distance, and the masses of elm foliage were rounded and smooth.
-The cawing of the rooks going over scarce disturbed the silence of the morning; there was a tone of complacent rest in their calls to each other. Nothing was quick or suggested haste but the *hist-hist* of a wood-pigeon’s wings cleaving the air with vehement strokes.
-Flags and tall grasses and green things, growing down to the water’s edge and encroaching on the bank, hid the forget-me-nots under their tangled cover.
-Once again the shadow was idle on the dial; Time was idle, drowsy in summer indolence.
-Away in the stubble women were gleaning, gathering ears of wheat from among the streaked convolvulus and the pale field veronica. A sound of pastoral things stays in the word “gleaning;” yet It is the most aching of labours﻿—stoop, stoop, stoop. They laboured and sought the ears of wheat while the summer was slumbering around them.
-Love lingered by the brook and watched the running water, touching the reeds and letting them slip through the fingers, pausing to gather a flower, and then in the act sparing it. Let it bloom; do not injure a flower; let it stay in the sunshine by the running stream.
-All things seem possible in the open air.
-By the water some part of her old faith returned to her. The voice of the sunshine was hope; in the breeze there was a soothing reassurance; a swallow flew before her, following the winding brook low over the sward, and thought shot forward swifter than he.
-There are moments when the earth is so beautiful that sorrow seems a dream. It cannot be﻿—it is not real, this regret; we have fancied it, or surely the sun would not shine, the water sparkle like this. To the beautiful, sadness is unknown﻿—it is not in its sphere; is this why we instinctively cling to loveliness?
-He had said that he could not love her; yet by the running water, in the soft light of the cloud-shaded sunshine, she felt that it was not true: he would love her, he must love. Some day he must love her.
-So by the stream and through the woodlands Felise came to the old barn, and sat down under the chestnut-tree. A jackdaw flew from it, calling *jack-jack-daw* as he passed over the ridge of yellow-red tiles. In a minute or two she got up﻿—she had sat down opposite the cavernous space where the doors of the barn had been﻿—and went round the tree and sat down so as to have it between her and the barn. Either there had been some slight scarce perceptible movement of something in the barn, or the shadow had deepened, or her imagination, more nervous than usual, fancied it. Of course it was nothing﻿—she would have laughed at the idea of the barn being haunted; yet she went round and sat down behind the chestnut.
-Almost immediately a hand was placed on her shoulder; she started, and, as happens in sudden alarm, her lips parted. Before she could cry out a handkerchief was thrust between her teeth, choking the sound in her throat. A loop of stout cord descended round her shoulders and was drawn tight effectually pinioning her arms. Savage force was used to throw her on the ground, and the cord rapidly wound round and round her body to her ankles till she lay swathed in rope. So swiftly was it done that she was helpless before she recognised Robert Godwin.
-He knew her strength; it would have been difficult even for him, powerful as he was, to have mastered her in fair wrestling: at least it would have taken time﻿—there would have been a struggle.
-But the sudden gag in her mouth not only prevented her crying out, it seemed for the moment to stop her breath; she was, too, sitting down, a position unfavourable to effort. The loop of rope fastened her arms; she was thrown and bound, at his mercy.
-Roughly turning her over and over to wind the cord about her, he had not recked that her beautiful face must touch the earth. Now she lay as he had left her on her back, extended at full length; there were marks where a root had pressed into the soft cheek, and a dry leaf adhered to her forehead. Her hat had fallen off﻿—her head was bare.
-From below the shoulder to her ankles she was wrapped in a spiral of rope, preventing all movement of her limbs; she could lift her head, her limbs were powerless.
-An undulation﻿—a wave of muscular exertion went along her form; with all her strength she strove to burst the cords. They would not yield; her breast heaved﻿—her torso seemed to enlarge as she inflated her chest, and setting her shoulders firmly, arched her back and lifted herself, suspended between the neck and the feet. Twice the undulation passed along her form﻿—twice she raised herself on her neck and heels, the body suspended between﻿—arched﻿—and with her limbs pressed outwards against her bonds. All the strength of her beautiful torso﻿—all the strength inhaled upon the hills﻿—was put forth in those great efforts; the rope stretched, but would not give way. Then she lay still and looked up at Godwin.
-His face, usually so black, was blanched to a ghastly paleness﻿—a paleness behind which the dark and sombre expression still remained. Without a word he rushed inside the barn and brought out Ruy, who had been tethered to the broken plough inside.
-The reflex action﻿—the brooding﻿—had done this. It was his duty to punish her.
-The evil thought had grown in his mind﻿—all her conduct had strengthened his belief that she was Martial’s mistress.
-His unapproachable idol had degraded herself﻿—she must be punished﻿—her beauty must be broken as idols were broken. Not in revenge for her loving another, but because she had destroyed her ideal self. She was guilty of crime against herself, and that beauty which she had debased must be ground out of her face forever with Ruy’s iron hoof.
-Her lover’s horse﻿—the horse she had fed and petted; yes, under Ruy’s hoof her beauty should perish. One stamp of that hoof and the lovely mould of her features would become indistinguishable. To kill her was nothing; he did not intend that, but that she should live in her crushed shame.
-There could have been no more distinct proof of his insanity than his thinking to break the mould without inflicting death, for Ruy’s weight would press down the very brain.
-For this chance he had watched morning after morning; but Martial had come too soon, or she had sat looking towards his place of ambush﻿—some little circumstance had delayed him. It was his or Ruy’s movements in the shadow that Felise had seen.
-Holding the bridle, he stood a moment and looked down upon the captive.
-One glance of intolerable indignation shot from her eyes; then she lifted her head and looked towards the wood﻿—looking for Martial.
-He understood, and drew Ruy forward; the horse hesitated to advance, seeing her on the ground almost under him. At the trampling of his hoofs she turned her head again, and comprehended what Godwin intended to do. Her features flushed﻿—it was the suppression of the cry which her gagged lips endeavoured to utter.
-Godwin pulled at the bridle. Ruy came up till his hoof cut the sward within a few inches of her ear, but would not step farther. Godwin struggled with the horse and tugged at the bridle. Ruy drew back; for the third time the man conquered and dragged him to her.
-In that moment the undulation passed along her form, and she struggled to roll over﻿—to shield her face, to turn it to the ground. Godwin put his foot upon her chest, and pressing firmly prevented her. Dragging at the bridle he had aroused Ruy’s temper; Ruy jerked his head and would not come. Godwin paused and took out his pocketknife, intending to stab the horse and drive him by sudden pain over her.
-His foot pressed heavily on her chest.
-She raised her head; she saw a quick something pass through the air; it was in itself invisible, yet something passed; there was a sharp report, and she fainted.
-The bullet struck Ruy by the temple; he staggered back, reared, and fell over on his side. By main strength Martial dragged Felise away along the ground, lest the last plunging kicks of the horse should strike her; but Ruy did not turn after he fell﻿—he was dead almost instantly. Robert had rushed from the spot at the sound of the rifle.
-The little Lancaster oval-bore from which the shot had been fired lay among the thistles at the edge of the copse where Martial had dropped it. Emerging from the wood as he came to meet Felise, he saw Godwin’s foot upon her breast and the horse angrily jerking at his bridle. A shout died on his lips, and the rifle came up to his shoulder. As Robert took out his knife the tube was levelled, and in another instant the ball would have crashed through his brain. But Martial’s good genius, at the instant his finger felt the trigger, caused him to change his aim from the man to the horse; the tube scarcely moved a quarter of an inch, but that quarter of an inch made the entire difference.
-In after-days he shuddered at the recollection that in his anger and fear for Felise he might have shot Godwin; the deed might be justifiable, still it would have been homicide, and a weight on his mind for years. The mere change of his thought﻿—a change effected in the hundredth part of a second﻿—had saved him from this.
-He cut the rope; he lifted her head; he called upon her name. His kisses fell fast on her lips, and under those kisses she awoke to the consciousness of a stream of incoherent words full of one meaning﻿—love. Passion poured upon her﻿—a flood of love fell upon her heart. His trembling arms held her to his breast, his eyes swam with tears; she knew that he loved her, and her joy was supreme.
-
-===Chinese===
-
-几天后，一天清晨，费丽丝（Felise）早早动身去接马夏尔（Martial）。比平常的时辰早了半个钟头；她心神不定、焦灼难安，等不下去。这焦灼说不出个确切的缘由——只是一种含糊的不安，细究起来，大半是因为玛丽的不幸亡故。那场骤然的丧失，把她对将来的信心动摇了。
-在没有遭逢利刃般的哀痛之前，我们总是坦然向前望，从不怀疑：明天自会带来今日环绕着我们的这份安稳与和乐。
-她对将来的信心动摇了。马夏尔如今是她的——可明天呢？
-玛丽离开家门不过一个钟头，便在隐秘愁苦那不可遏制的冲动里，纵身跳进了磨坊水池。
-费丽丝受不得马夏尔离开身边；只要他在近处，她的心便安宁；他一走，不安立刻回来。她等不到惯常的时辰，动身动得太早了。
-还有一层想头：马夏尔既然已经退了农场，不久便要离开他的房子，也许要离开她好几个月——多久，谁也说不上。
-她沿溪而行，溪水穿过草场，一时漫得同草皮齐平，一时又深深夹在被水流掏空的陡岸之间。她走近时，乌鸫有时从山楂丛下扑棱而出；乌鸫素来恋水，暖和的八月里恋得最甚。风时不时把尖上带褐的绿菖蒲吹得沙沙响，拐角里的高苇一低头，仿佛朝她迎前一步。费丽丝沿溪想着心事，在阳光里做梦，穿过柳树和桤木的浓荫，走过几乎递到她手边的紫色千屈菜的花穗，走过犁沟尽头衔接溪流的绿油油的灯心草。
-极高极高的碧空里，几缕薄薄的白云闲悬不动，像画家随手从笔端甩上去的几点；云与云之间，还有更淡、更散的水汽织成的网。那几乎算不上云——那是蓟絮般的云——这样细，这样轻，这样转瞬即逝，眼睛几乎描不出它们在天上画下的线条与笔痕。
-因为穿过这层薄絮，日光不再那样白得耀眼，柔柔地落在再生草上——落在短短的草上；从高岸上俯望，她看见溪水里映着太阳的影子，耀眼的光芒剥去了。
-热不再那样逼人，光不再那样灼白；时时拂来的风已近于凉，菖蒲的沙沙声听来恍恍惚惚。一种柔软、一种安歇落在了再生草和麦茬地上；远处浮着霭，榆树的团团叶冠浑圆而光润。
-白嘴鸦呱呱地掠过，几乎搅不破清晨的寂静；它们彼此的呼应里，带着一种志得意满的安闲。只有斑鸠双翅奋力劈开空气的那阵「飒飒——飒飒」，才显得急促，透着匆促。
-菖蒲、高草和种种绿意，一路长到水边、侵占上岸来，把勿忘我掩在了它们纷披的荫盖底下。
-日晷上的影子又闲着不动了；时光闲着，在夏日的慵懒里打着盹。
-远处麦茬地里，妇人们正拾穗，从条纹的旋花和浅色的田野婆婆纳中间捡拾麦穗。「拾穗」这个词里留着田园牧歌的余音；可它是最折磨人的苦工——弯腰，弯腰，弯腰。夏天在她们四周沉睡，她们却弯着腰、寻着麦穗地劳作。
-爱在溪畔流连，望着流水，抚一抚芦苇，任它们从指间滑走，停下来要摘一朵花，摘到一半又罢手。让它开吧；不要伤一朵花；让它留在奔流的溪水边的阳光里。
-在露天里，样样事都显得可能。
-到了水边，她旧日的信心回来了一部分。阳光的声音就是希望；风里有一种抚慰的宽心；一只燕子飞在她前头，顺着蜿蜒的溪谷低低掠过草地，而思绪比它窜得更快。
-有些时刻，大地美得让哀愁都像一场梦。不可能是真的——这遗憾不是真的；是我们自己想出来的，要不然太阳怎么会这样照耀，水怎么会这样闪光。在美里面，悲哀是无从知晓的——它不属那个境界；莫非正为这个，我们才本能地依恋着美？
-他说过他不会爱她；可是在流水边，在薄云筛过的柔和日光里，她觉得那不是真的：他会爱她的，他必定会爱。总有一天，他必定会爱她。
-就这样，沿着溪流、穿过树林，费丽丝来到老谷仓，在栗树下坐了。一只寒鸦从树上飞起，掠过黄红色的屋脊，一路「啾——啾——啾」地叫。过了一两分钟她站起身——她方才正对着原先安谷仓大门的那个洞穴般的大口坐着——绕到树后头，拣了个树身隔在她和谷仓之间的位置坐下。或是仓里有什么东西轻轻动了一动、几乎察觉不到，或是影子深了一层，或是她那比平日更紧张的想象生出来的幻象。当然什么也没有——若说谷仓闹鬼，她只会一笑置之；可她还是绕过去，坐在了栗树背后。
-几乎同时，一只手按上了她的肩头；她惊得一颤，人在骤然惊吓里嘴唇总会张开。不等她喊出声，一方手帕便塞进了齿间，把声音堵死在喉咙里。一个粗绳圈从肩上罩下来，勒紧，把她的双臂牢牢缚住。一股蛮力把她掼倒在地，绳子飞快地绕着她一圈又一圈，从身子缠到脚踝，直缠得她整个儿裹在绳里。这一切快得她还没认出是罗伯特·戈德温（Robert Godwin），人已经动弹不得了。
-他知道她的力气；纵然他那样有力气，要凭光明正大的角力降住她，也不容易：至少要费些时候——总有一场搏斗。
-可那一下突如其来的堵嘴，不但封住了她的喊声，一时竟像断了她的呼吸；何况她是坐着的，那个姿势使不上劲。绳圈锁死了她的双臂；她被掼倒、被捆住，任凭他摆布。
-为了绕绳，他把她一滚再滚地翻过来，全不顾她那张美丽的脸必得贴着泥土。此刻她仰面躺在他撂下她的地方，身子挺得笔直；软软的脸颊上压出了树根的印子，一片枯叶粘在额头上。帽子掉了——她的头裸露着。
-从肩下到脚踝，她裹在一螺旋的绳子里，四肢全动不得；她抬得起头，四肢却使不上分毫力气。
-一阵起伏——一股肌肉发力的波涛顺着她的身躯滚过；她用尽全身的力气要崩断绳索。绳索纹丝不让；她的胸膛剧烈起伏——吸气时上身仿佛涨大了，她把肩膀撑稳，弓起背脊，把自己拱起来，悬在颈项和脚跟之间。这股力浪两次滚过她的身躯——两次她以颈和踵撑地，身子悬在中间——弓着——四肢抵着绳结向外撑。她那美丽上身里的全部力气——在山冈上吸进胸中的全部力气——都在这几下里使尽了；绳子绷紧了，却不肯断。她便躺着不动，仰望戈德温。
-他的脸，平日那样黑，此刻白得像纸——一层死白，白底下那副阴沉幽暗的神色依然在。他一言不发，冲进谷仓，牵出了鲁伊（Ruy）——马一直拴在里面那架破犁上。
-是那反向的冲动——那日复一日的苦思冥想——干下了这个。惩罚她，是他的本分。
-恶念在他心里长成了——她的一举一动，都坐实了他的信念：她是马夏尔的情妇。
-他那高不可攀的偶像自甘堕落了——她必须受罚——她的美必须像砸偶像那样砸碎。不是报复她爱了别人，而是因为她毁掉了自己理想的本相。她对自己犯了罪，她玷污了的这张美，必须用鲁伊的铁蹄，从她脸上永远碾灭。
-她爱人的马——她喂过、宠过的那匹马；对，就在鲁伊的蹄下，她的美当归于消灭。那蹄子落一下，她眉目那可爱的模子便再也辨不出来。杀了她倒不算什么；他不想那样——他要她活在她被碾碎的耻辱里。
-他自以为砸碎这副模子又能不致死命，这便是他神智失常最明白的证据——鲁伊的分量会把脑浆都压塌。
-为着这个机会，他一天一个清晨地守；可马夏尔来得太早，或是她坐的方向正对着他埋伏的地方——总有这样那样的细枝末节把他耽搁了。费丽丝先前看见的，正是他或鲁伊在暗处的动静。
-他攥着缰绳，站了片刻，低头看这被缚的人。
-她眼里射出不堪忍受的一瞥怒火；随即她抬起头，朝树林那边望去——她在找马夏尔。
-他懂了，牵鲁伊上前；那马见她躺在自己蹄下，踟蹰不肯进。蹄声橐橐，她回过头，明白了戈德温要干什么。她满脸涨红——那是被堵住的嘴拼命要喊、却喊不出的一声哀号。
-戈德温拽缰绳。鲁伊挨到蹄子切进草皮、离她耳朵不过几寸的地方，说什么也不再往前。戈德温同马较劲，死拽缰绳。鲁伊直往后缩；那人第三次制住它，把它硬拖到她跟前。
-就在这一瞬，那股力浪又滚过她的身躯，她拼命要翻滚——要护住脸，把脸转向地面。戈德温一只脚踏上她的胸口，牢牢踩住，不叫她动。他拽缰绳拽得鲁伊起了性子；鲁伊甩着头，死活不来。戈德温顿了顿，掏出随身的小刀——要用突然的剧痛刺它上前，逼它从她身上踏过去。
-他的脚沉沉压在她的胸口上。
-她抬起头；她看见有个疾快的东西穿过空气；那东西本身看不见，可有什么过去了；一声尖锐的爆响，她晕了过去。
-子弹打中了鲁伊的太阳穴；它踉跄后退，人立起来，侧身倒下。马夏尔用尽气力把费丽丝连拖带拽弄离原地，怕马倒地前最后的乱踢伤着她；可鲁伊倒下后再没有动——它几乎当场就死了。枪声一响，罗伯特便从那地方逃走了。
-开枪的那支小小的兰开斯特椭圆膛线枪，躺在他撂下的矮林边蓟草丛里。他出林来接费丽丝，一眼看见戈德温的脚踏在她胸上，那匹马愤怒地甩着缰绳。一声呐喊死在他唇边，枪已抵上肩头。罗伯特掏刀的那一刻，枪口已对平了，再过一瞬，弹丸便要轰进他的脑颅。可就在指尖触到扳机的一刹那，马夏尔心底的善灵叫他挪了准头，从人挪到马；枪管不过移了四分之一英寸——就是这四分之一英寸，改换了整个结局。
-后来想起，他仍不寒而栗：那一瞬间他盛怒交惧，为着费丽丝，他本可能一枪打中戈德温；那一枪纵然情有可原，终究是杀了人，是他心上经年的重负。仅仅是一念之转——在百分之一秒里完成的一转——救了他。
-他割断绳子；托起她的头；一声声唤她的名字。他的吻急雨般落在她唇上，在那些吻里她醒了过来，听见一连串语无伦次的话，千言万语只有一个意思——爱。激情倾泻到她身上——一股爱的洪流浇上她的心。他颤抖的手臂把她搂进胸怀，他的眼里漫着泪；她知道他爱她了，她的欢喜无以复加。
+第一卷
 
 ### I / 一
 ===Original===
@@ -2044,67 +194,6 @@ Felise raised herself higher on her arm, and looked boldly at the blue sea-line.
 他并不知道——那又何妨？他也许永远不知道——那又何妨？她已把生命交给了他，而且交得欢喜。可那欢喜里也缠着一缕知与思的低音：她永远、永远——哪怕他的手臂环着她——也无法把心倾洒净尽，让他懂得她。他怎么会懂她？她又怎么说得出口？而即使在最圆满的境地里，她为他做得到的一切，也抵不上她想做的一百份中的一份。在含泪的这一刻她明白了：人间心愿的圆满，永远及不上心愿本身。极限早就、早就到了。一切都差得太远。
 她的呼吸又通畅了，远处的海看得清清楚楚——眼里的雾散了。云雀又婉转地唱起来，她听着。我们纵然够不到理想之物，至少可以多做些切近尘世的事。云雀飞不上九天，却在巢顶高声歌唱，歌声甜美，泽被身下一切。
 费丽丝把手臂撑得更高些，大胆地凝望蓝色的海平线。她的心又昂扬起来；体内那股勇气给它打气。她明艳可爱一如清晨，站起身来，无畏而决绝。她的意志被爱锻炼过，强了十倍。她要像太阳一样大胆，像白昼一样磊落；她要遂她的心愿；她把爱认作自己的权利。无论来的是什么，她要成为他的。
-
-### IX / 九
-===Original===
-
-The very thought of the waiting depressed her; as if a darkness had fallen on her heart in the midst of the sunshine. Her gloom had increased till it verged on anger﻿—the two are near together; gloom and anger are like twins. She grew angry, she knew not with what, and stood up. The blackbird who had been singing uttered a loud *ching-ching*, as if alarmed at her change of attitude; a moorhen at the other end of the little lake scuttled into the bulrush-flags.
-She stood up in the sunshine, lowering her sunshade, drawn to her full height, her features set, a slight flush on her cheeks. A silent and unchangeable resolve had been forming in her mind. She would, she must, she would have him with her. If he did not love her﻿—if he could not love her﻿—there was the end. But he should be in her society; he should feel her presence; he should see the meaning in her eyes; if she had any beauty he should come within reach of its power. He should talk with her, sit by her, do as she was doing; not once, or now and then﻿—continually, till by degrees his heart warmed, if it could warm towards her.
-The forms of society were nothing to her﻿—she had already broken them. What the world said did not trouble her. She was reckless, ready for the most violent effort. She did not care; she would. She did not stamp her foot, the resolve was too deep to require a tangible emphasis; there was no fear of its vanishing.
-Her features resumed their natural expression, her attitude became easy, but her cheeks grew hotter. Though she looked straight in front she saw nothing. Her whole consciousness was rapt in resolution.
-It lasted a moment, and then the question arose, How?
-Immediately she raised her sunshade, and sat down again. It is curious that when we act, we stand; when we think, we sit. The difference is discernible in actors on the stage: so long as they address each other standing, the play is followed with interest; the moment they sit down, though the dialogue be ever so brilliant, people take up their opera-glasses and look round them.
-Stage-players should always stand﻿—it lends a force to the smallest incident. To lie down is more effective than to sit, it is next to standing; as, for example, the power Sarah Bernhardt exercises extended on a sofa﻿—not a chair.
-Felise thought and sat down. She asked herself, How could this be accomplished? She thrust away from her mind the contemplation of the powerlessness of women, and concentrated her ideas upon the way it could be done. She would not submit; she would not wait, to the burden of “He cometh not.” She would force circumstances to her will, and mould her fate in her hands. The precipice was perpendicular, yet she would scale it. It was natural for a woman to attempt the impossible.
-All the strength of her limbs seemed to support her resolution. Should she who could race up the steep hillside, who could swim, not only in this level lake, but in the swelling sea, who could run apace with the hounds﻿—should she tamely stand by and see her prize fall to another winner in life’s battle?
-The strong limbs, the deep chest, the intense sense of life within her, urged her to the effort, and promised success.
-Her face would never be seen at a window as the face I observed. Her nature was too strong, too vehement; if she failed, she would be utterly broken; if she failed, the end would come quickly. She could not live without her love.
-Some dim presentiment of this perhaps passed through her mind, for a tear came into her eyes. If he could not love her when she had gained her immediate object, what then? Of that possibility she dared not think.
-The question was, How? How obtain access to him﻿—how bring him into her society? Not for once, or twice, but day by day. To be with him hour after hour; her heart beat faster at the idea of it. To look into his face; to hear his voice; to come to understand his thoughts; to have one existence with him﻿—the happiness would be almost too great. That alone﻿—merely to be in his society﻿—would be sufficient reward for all the sacrifice she could make. It must be, but how?
-Has anyone thought for an instant upon the extreme difficulty of knowing a person? Really to know him, or her, to speak in a friendly way, to visit and revisit, and converse without reserve, and become company with, and part of their group. Acquaintance is often difficult enough to acquire; to really come to know a stranger, or comparative stranger, is most difficult.
-People’s entire destiny depends upon those whom they know. One’s friends lift one or depress one to their level. A genius is raised up to the skies, or struggles unnoticed in the grimy ranks accordingly as his acquaintances happen to be first-class or third-rate. Some men are fortunate from their youth, and are thrust forward upon the gilded shoulders of money and title till the world accepts them. So all-important is it on what level we begin life.
-We cannot select our company. Our power in this matter is simply negative; we can avoid what is notoriously bad, but we cannot thrust ourselves in upon the good. A soldier may steadfastly refrain from the canteen, but he cannot invite himself to the officers’ mess.
-The greatest difficulty in the world is to know people. How are you even to let them understand that you wish to know them﻿—which would often expedite the desired end very considerably? Reflect upon the vast multitude of people who enter and depart from London every day in 2,200 trains. How can you know any one of these?
-There is a pretty woman in every train. This is a physiological fact which I have often observed, but how are you going to get introduced to them?
-It is possible to be invited to the same dinner-party, to belong to the same club, the same hunt, to go so far as to salute whenever meeting, and yet not to know one another. The cordial greeting, the pressing invitation, the glad spirit is wanting. It is a nod and nothing more.
-But for a woman to introduce herself to a man﻿—to select her acquaintance and her friend from the ranks of the other sex﻿—is it not almost impossible?
-We live in little groups. These groups have not been formed upon any definite principle; they have grown up in the course of time, partly from family causes, partly from casual introductions, also from causes that defy analysis. Each of these little groups is complete in itself, and those outside it cannot get in. Observe a train, you will find that it runs upon rails; another train may be near, but cannot move itself upon those rails; each train has its metals. These groups remain in their grooves.
-Yet the singularity of the thing is that although perseverance, application and admitted merit will not prevail to get an outsider into such a group, the merest outsider may enter at a moment’s notice by some little chance.
-Women consequently marry inside this group, with someone with whom they have been brought into contact through family connections. Or else they leap, as it were, quite beyond the group, and are carried away by a total outsider accidentally met. If they do not belong to any group, and do not meet an outsider, then they have to continue unmarried. They cannot choose their friends, or their partners; they can refuse (the negative); they cannot select.
-Some method is clearly required by which people without scandal or solecism might communicate with each other, and make it understood that they wish to be acquainted. At the present moment, even a man cannot ride up to a house and say, “Sir, I admire your niece (or your daughter). Permit me to visit you. So-and-so are my references. I await your reply after you have made inquiries.” But why not? It would be quite reasonable; people would soon agree to the custom.
-However, the ladies would demand a corresponding right. Could they not be permitted to send a card with a few lithographed words in a conventional sentence amounting to a permission to visit them?
-The very novelists, with all their ingenuity, have been troubled for ages to discover a means of introducing their characters to each other. Sometimes they cause their heroes to break a leg and be carried into a stranger’s house, where they are nursed, and win a heart. Or a horse runs away with the lady, who is gallantly rescued. In real life such events are as rare as legacies. A lady, in Boccaccio’s collection of stories, ingeniously uses the confessional as a means of securing a lover, showing that the difficulty was felt even then.
-Half the flower-shows, the working-parties, the “causes” got up and pursued so zealously, are only supported because people unconsciously recognise in them a means of mixing with each other.
-
-===Chinese===
-
-单是想到等待，她就郁郁了；仿佛一片阴翳落在心头，正当阳光满怀。她的阴郁滋长着，渐渐逼近愠怒——这两样本是近邻；阴郁与愠怒像一对孪生子。她恼起来，不知恼的是什么，站起了身。方才一直在唱的乌鸙高叫了一声丁丁，仿佛被她神色的变化惊动；小湖另一头的一只黑水鸡急忙钻进了菖蒲丛。
-她立在阳光里，收低了阳伞，挺直了整个身子，五官绷紧，双颊微微泛红。一个沉默而不可更改的决心在她心里成形。她要，她必须，她要他留在她身边。倘若他不爱她——倘若他不能爱她——那就到了尽头。但他得同她往来；他得感到她在跟前；他得看见她眼里的意思；她若当真有美，他得走进那美的威力所及之处。他要同她谈话，坐在她身旁，做她做的事；不是一回两回，不是偶尔——是天天如此，直到他的心渐渐暖起来，若它还能为她暖起来的话。
-礼法规矩于她算不得什么——她早已破过了。世人说什么也不放在心上。她豁出去了，准备做最猛烈的努身。她不在乎；她要。她没有跺脚——这决心太深，用不着有形的强调；也不怕它会消散。
-她的五官恢复了自然的神色，姿态也松弛下来，可双颊更烫了。她虽然直望着前方，却什么也没看见。她的整个意识都凝在这决断里。
-这情形持续了片刻，随后问题来了：怎么做到？
-她立刻撑起阳伞，重新坐下。说来有趣：行动时，我们站着；思索时，我们坐下。这分别连台上的演员也看得出来：只要他们站着对答，戏就有人看；他们一坐下，无论对话多么精彩，人们便举起观剧镜，东张西望了。
-演员应当永远站着——站着，最小的事故也有力量。躺比坐更有力，仅次于站；比如萨拉·伯恩哈特那种力量，是在沙发上伸展着施展的——不是在椅子上。
-费丽丝想了想，坐下了。她问自己：这事如何成就？她把「女人多么无能为力」的盘算从心里推开，把念头聚在怎么做成上。她不甘服；她不要守着「良人不至」的重担苦等。她要逼时势就范，把命运捏在自己手里。悬崖是垂直的，她也要攀上去。女人天生就要尝试不可能之事。
-她四肢的全部力量仿佛都在支撑这决心。她——能一口气奔上陡坡，能游泳，不只在这平湖里，也能在涌浪的大海里，能跟着猎犬一路疾跑——难道要她乖乖站在一旁，眼看她的奖赏在人生的战场上落入另一个胜者之手？
-强健的四肢、深厚的胸膛、体内炽烈的生命感，都在催她奋起，并且许给她成功。
-她的脸永远不会出现在窗口，像我见过的那张脸一样。她的天性太强、太烈；她若失败，便彻底碎了；她若失败，结局来得会很快。没有爱，她活不成。
-也许有一线模糊的预感掠过她心头，因为她眼里涌上一滴泪。倘若她赢得了眼前的目标，他仍不能爱她，那又如何？这个可能，她不敢想。
-问题是：怎么做？怎么接近他——怎么把他带进她的交往？不是一回，两回，而是日复一日。同他一小时一小时地在一起；想到这个，她的心跳得更快了。望着他的脸；听他的声音；渐渐懂得他的思想；与他同一种存在——那幸福几乎太大了。单是这一样——仅仅同他往来——就足以报偿她可能做出的一切牺牲。一定要做到，可是怎么做？
-可有人稍稍想过，认识一个人是何等之难？真正认识他，或她，友好地说话，往来再往来，倾心地交谈，成为他们的伴侶、他们圈子的一份子。相识常常已够难了；真正认识一个陌生人，或半生不熟的人，最难。
-人的全部命运系于他认识的人。朋友把你抬起来，或把你压下去，压到他们的水准。一个天才被举上天去，或挣扎于油腻浊流而无人识，全看他的相识别碰巧是一流还是三流。有人从年轻时就走运，被金钱与头衔镀金的肩膀一路推着，直到世人接纳他们。可见人生从哪一层起步，何等要紧。
-我们挑选不了自己的交往。在这件事上，我们的力量纯粹是消极的；我们可以躲开声名狼藉的，却挤不进良善的圈子。一个士兵可以坚定地不进营部酒馆，却不能自行请入军官的食堂。
-世上最难的事，是认识人。你甚至怎么让他们明白你想认识他们——这一层往往能大大促成所愿？想想每天乘两千二百班火车进出伦敦的芸芸众口。你怎能认识其中任何一个？
-每班火车里都有一位漂亮女人。这是我屡屡观察到的生理事实；可你怎么经人介绍去认识她们？
-可能被邀去同一场晚宴，进同一个俱乐部，参加同一场猎会，甚至见面便点头为礼，却依旧互不相识。少了那声热诚的问候、那番恳切的邀约、那股欢喜的劲儿。只一个点头，再无其他。
-至于一个女人主动引荐给一个男人——从异性中挑选自己的相熟与朋友——这岂非难如登天？
-我们生活在小小的圈子里。这些圈子并非依什么明确的原则结成；它们是岁月里长起来的，一半出于家族的渊源，一半出于偶然的引荐，还有些缘由无从分析。每个小圈子自成一统，圈外人进不去。看一列火车，它走在铁轨上；另一列火车可以在近旁，却不能开上这条轨；每列车有自己的铁轨。这些圈子便各守各的槽。
-然而奇就奇在：坚忍、勤勉、公认的才具，都打不开一个外人的门；而最不相干的外人，却可能凭一点微小的机缘，顷刻之间就进去了。
-于是女人们在这个圈子里嫁人，嫁给经家族关系引到面前的人。再不就一跃而出，跳出圈子，被一个偶然相遇的圈外之人带走。若是既无圈子可属，又无缘遇见圈外人，那就只好待字闺中。她们挑不得朋友，也挑不得伴侣；她们只能拒绝（消极的）；不能选择。
-显然需要某种法子，让人们不失体面、不犯失礼地彼此通气，表明愿结相识。眼下，就连一个男人也不能策马到人家门前说：「先生，我倾慕您的侄女（或令嫒）。请允许我登门拜访。某公某公可作我的担保。候您查询之后示复。」可是为什么不呢？这原是十分合理的；人们很快就会认可这个习俗。
-不过女士们会要求对等的权利。可否容许她们递上一张名片，印上几句套式的话，等于许可对方来访？
-就连小说家们，凭他们的机巧，也世世代代为让笔下人物彼此相识而绞尽脑汁。有时他们叫男主人公跌断腿，被抬进陌生人家养伤，赢得一颗心。或者马惊了，载着小姐狂奔，被英勇地救下。现实生活中这类事和遗产一样稀罕。薄伽丘的故事集里，有位小姐巧妙地利用告解室获得了心上人——可见这个难处，古已有之。
-花展、工作聚会、被如此热心鼓吹的种种「事业」，一半之所以有人捧场，只因为人们在其中不自觉地认出了一条彼此交往的门路。
 
 ### V / 五
 ===Original===
@@ -2396,23 +485,66 @@ How bitter it is to be a woman sometimes! On the other hand, no one triumphs lik
 她不知不觉把肘支在膝上，脸颊托在手里；单是想到等待，便把她压成了这样一副愁思的姿态。
 做女人有时多么苦！可另一方面，女人一旦得胜，无人及得她的凯旋。凯撒的战利品与凯旋车驶过喝彩的罗马，比起一个女人的胜利，不过是玩物。
 
-## Volume I / 第一卷
+### IX / 九
 ===Original===
 
-
+The very thought of the waiting depressed her; as if a darkness had fallen on her heart in the midst of the sunshine. Her gloom had increased till it verged on anger﻿—the two are near together; gloom and anger are like twins. She grew angry, she knew not with what, and stood up. The blackbird who had been singing uttered a loud *ching-ching*, as if alarmed at her change of attitude; a moorhen at the other end of the little lake scuttled into the bulrush-flags.
+She stood up in the sunshine, lowering her sunshade, drawn to her full height, her features set, a slight flush on her cheeks. A silent and unchangeable resolve had been forming in her mind. She would, she must, she would have him with her. If he did not love her﻿—if he could not love her﻿—there was the end. But he should be in her society; he should feel her presence; he should see the meaning in her eyes; if she had any beauty he should come within reach of its power. He should talk with her, sit by her, do as she was doing; not once, or now and then﻿—continually, till by degrees his heart warmed, if it could warm towards her.
+The forms of society were nothing to her﻿—she had already broken them. What the world said did not trouble her. She was reckless, ready for the most violent effort. She did not care; she would. She did not stamp her foot, the resolve was too deep to require a tangible emphasis; there was no fear of its vanishing.
+Her features resumed their natural expression, her attitude became easy, but her cheeks grew hotter. Though she looked straight in front she saw nothing. Her whole consciousness was rapt in resolution.
+It lasted a moment, and then the question arose, How?
+Immediately she raised her sunshade, and sat down again. It is curious that when we act, we stand; when we think, we sit. The difference is discernible in actors on the stage: so long as they address each other standing, the play is followed with interest; the moment they sit down, though the dialogue be ever so brilliant, people take up their opera-glasses and look round them.
+Stage-players should always stand﻿—it lends a force to the smallest incident. To lie down is more effective than to sit, it is next to standing; as, for example, the power Sarah Bernhardt exercises extended on a sofa﻿—not a chair.
+Felise thought and sat down. She asked herself, How could this be accomplished? She thrust away from her mind the contemplation of the powerlessness of women, and concentrated her ideas upon the way it could be done. She would not submit; she would not wait, to the burden of “He cometh not.” She would force circumstances to her will, and mould her fate in her hands. The precipice was perpendicular, yet she would scale it. It was natural for a woman to attempt the impossible.
+All the strength of her limbs seemed to support her resolution. Should she who could race up the steep hillside, who could swim, not only in this level lake, but in the swelling sea, who could run apace with the hounds﻿—should she tamely stand by and see her prize fall to another winner in life’s battle?
+The strong limbs, the deep chest, the intense sense of life within her, urged her to the effort, and promised success.
+Her face would never be seen at a window as the face I observed. Her nature was too strong, too vehement; if she failed, she would be utterly broken; if she failed, the end would come quickly. She could not live without her love.
+Some dim presentiment of this perhaps passed through her mind, for a tear came into her eyes. If he could not love her when she had gained her immediate object, what then? Of that possibility she dared not think.
+The question was, How? How obtain access to him﻿—how bring him into her society? Not for once, or twice, but day by day. To be with him hour after hour; her heart beat faster at the idea of it. To look into his face; to hear his voice; to come to understand his thoughts; to have one existence with him﻿—the happiness would be almost too great. That alone﻿—merely to be in his society﻿—would be sufficient reward for all the sacrifice she could make. It must be, but how?
+Has anyone thought for an instant upon the extreme difficulty of knowing a person? Really to know him, or her, to speak in a friendly way, to visit and revisit, and converse without reserve, and become company with, and part of their group. Acquaintance is often difficult enough to acquire; to really come to know a stranger, or comparative stranger, is most difficult.
+People’s entire destiny depends upon those whom they know. One’s friends lift one or depress one to their level. A genius is raised up to the skies, or struggles unnoticed in the grimy ranks accordingly as his acquaintances happen to be first-class or third-rate. Some men are fortunate from their youth, and are thrust forward upon the gilded shoulders of money and title till the world accepts them. So all-important is it on what level we begin life.
+We cannot select our company. Our power in this matter is simply negative; we can avoid what is notoriously bad, but we cannot thrust ourselves in upon the good. A soldier may steadfastly refrain from the canteen, but he cannot invite himself to the officers’ mess.
+The greatest difficulty in the world is to know people. How are you even to let them understand that you wish to know them﻿—which would often expedite the desired end very considerably? Reflect upon the vast multitude of people who enter and depart from London every day in 2,200 trains. How can you know any one of these?
+There is a pretty woman in every train. This is a physiological fact which I have often observed, but how are you going to get introduced to them?
+It is possible to be invited to the same dinner-party, to belong to the same club, the same hunt, to go so far as to salute whenever meeting, and yet not to know one another. The cordial greeting, the pressing invitation, the glad spirit is wanting. It is a nod and nothing more.
+But for a woman to introduce herself to a man﻿—to select her acquaintance and her friend from the ranks of the other sex﻿—is it not almost impossible?
+We live in little groups. These groups have not been formed upon any definite principle; they have grown up in the course of time, partly from family causes, partly from casual introductions, also from causes that defy analysis. Each of these little groups is complete in itself, and those outside it cannot get in. Observe a train, you will find that it runs upon rails; another train may be near, but cannot move itself upon those rails; each train has its metals. These groups remain in their grooves.
+Yet the singularity of the thing is that although perseverance, application and admitted merit will not prevail to get an outsider into such a group, the merest outsider may enter at a moment’s notice by some little chance.
+Women consequently marry inside this group, with someone with whom they have been brought into contact through family connections. Or else they leap, as it were, quite beyond the group, and are carried away by a total outsider accidentally met. If they do not belong to any group, and do not meet an outsider, then they have to continue unmarried. They cannot choose their friends, or their partners; they can refuse (the negative); they cannot select.
+Some method is clearly required by which people without scandal or solecism might communicate with each other, and make it understood that they wish to be acquainted. At the present moment, even a man cannot ride up to a house and say, “Sir, I admire your niece (or your daughter). Permit me to visit you. So-and-so are my references. I await your reply after you have made inquiries.” But why not? It would be quite reasonable; people would soon agree to the custom.
+However, the ladies would demand a corresponding right. Could they not be permitted to send a card with a few lithographed words in a conventional sentence amounting to a permission to visit them?
+The very novelists, with all their ingenuity, have been troubled for ages to discover a means of introducing their characters to each other. Sometimes they cause their heroes to break a leg and be carried into a stranger’s house, where they are nursed, and win a heart. Or a horse runs away with the lady, who is gallantly rescued. In real life such events are as rare as legacies. A lady, in Boccaccio’s collection of stories, ingeniously uses the confessional as a means of securing a lover, showing that the difficulty was felt even then.
+Half the flower-shows, the working-parties, the “causes” got up and pursued so zealously, are only supported because people unconsciously recognise in them a means of mixing with each other.
 
 ===Chinese===
 
-第一卷
-
-## Volume II / 第二卷
-===Original===
-
-
-
-===Chinese===
-
-第二卷
+单是想到等待，她就郁郁了；仿佛一片阴翳落在心头，正当阳光满怀。她的阴郁滋长着，渐渐逼近愠怒——这两样本是近邻；阴郁与愠怒像一对孪生子。她恼起来，不知恼的是什么，站起了身。方才一直在唱的乌鸙高叫了一声丁丁，仿佛被她神色的变化惊动；小湖另一头的一只黑水鸡急忙钻进了菖蒲丛。
+她立在阳光里，收低了阳伞，挺直了整个身子，五官绷紧，双颊微微泛红。一个沉默而不可更改的决心在她心里成形。她要，她必须，她要他留在她身边。倘若他不爱她——倘若他不能爱她——那就到了尽头。但他得同她往来；他得感到她在跟前；他得看见她眼里的意思；她若当真有美，他得走进那美的威力所及之处。他要同她谈话，坐在她身旁，做她做的事；不是一回两回，不是偶尔——是天天如此，直到他的心渐渐暖起来，若它还能为她暖起来的话。
+礼法规矩于她算不得什么——她早已破过了。世人说什么也不放在心上。她豁出去了，准备做最猛烈的努身。她不在乎；她要。她没有跺脚——这决心太深，用不着有形的强调；也不怕它会消散。
+她的五官恢复了自然的神色，姿态也松弛下来，可双颊更烫了。她虽然直望着前方，却什么也没看见。她的整个意识都凝在这决断里。
+这情形持续了片刻，随后问题来了：怎么做到？
+她立刻撑起阳伞，重新坐下。说来有趣：行动时，我们站着；思索时，我们坐下。这分别连台上的演员也看得出来：只要他们站着对答，戏就有人看；他们一坐下，无论对话多么精彩，人们便举起观剧镜，东张西望了。
+演员应当永远站着——站着，最小的事故也有力量。躺比坐更有力，仅次于站；比如萨拉·伯恩哈特那种力量，是在沙发上伸展着施展的——不是在椅子上。
+费丽丝想了想，坐下了。她问自己：这事如何成就？她把「女人多么无能为力」的盘算从心里推开，把念头聚在怎么做成上。她不甘服；她不要守着「良人不至」的重担苦等。她要逼时势就范，把命运捏在自己手里。悬崖是垂直的，她也要攀上去。女人天生就要尝试不可能之事。
+她四肢的全部力量仿佛都在支撑这决心。她——能一口气奔上陡坡，能游泳，不只在这平湖里，也能在涌浪的大海里，能跟着猎犬一路疾跑——难道要她乖乖站在一旁，眼看她的奖赏在人生的战场上落入另一个胜者之手？
+强健的四肢、深厚的胸膛、体内炽烈的生命感，都在催她奋起，并且许给她成功。
+她的脸永远不会出现在窗口，像我见过的那张脸一样。她的天性太强、太烈；她若失败，便彻底碎了；她若失败，结局来得会很快。没有爱，她活不成。
+也许有一线模糊的预感掠过她心头，因为她眼里涌上一滴泪。倘若她赢得了眼前的目标，他仍不能爱她，那又如何？这个可能，她不敢想。
+问题是：怎么做？怎么接近他——怎么把他带进她的交往？不是一回，两回，而是日复一日。同他一小时一小时地在一起；想到这个，她的心跳得更快了。望着他的脸；听他的声音；渐渐懂得他的思想；与他同一种存在——那幸福几乎太大了。单是这一样——仅仅同他往来——就足以报偿她可能做出的一切牺牲。一定要做到，可是怎么做？
+可有人稍稍想过，认识一个人是何等之难？真正认识他，或她，友好地说话，往来再往来，倾心地交谈，成为他们的伴侶、他们圈子的一份子。相识常常已够难了；真正认识一个陌生人，或半生不熟的人，最难。
+人的全部命运系于他认识的人。朋友把你抬起来，或把你压下去，压到他们的水准。一个天才被举上天去，或挣扎于油腻浊流而无人识，全看他的相识别碰巧是一流还是三流。有人从年轻时就走运，被金钱与头衔镀金的肩膀一路推着，直到世人接纳他们。可见人生从哪一层起步，何等要紧。
+我们挑选不了自己的交往。在这件事上，我们的力量纯粹是消极的；我们可以躲开声名狼藉的，却挤不进良善的圈子。一个士兵可以坚定地不进营部酒馆，却不能自行请入军官的食堂。
+世上最难的事，是认识人。你甚至怎么让他们明白你想认识他们——这一层往往能大大促成所愿？想想每天乘两千二百班火车进出伦敦的芸芸众口。你怎能认识其中任何一个？
+每班火车里都有一位漂亮女人。这是我屡屡观察到的生理事实；可你怎么经人介绍去认识她们？
+可能被邀去同一场晚宴，进同一个俱乐部，参加同一场猎会，甚至见面便点头为礼，却依旧互不相识。少了那声热诚的问候、那番恳切的邀约、那股欢喜的劲儿。只一个点头，再无其他。
+至于一个女人主动引荐给一个男人——从异性中挑选自己的相熟与朋友——这岂非难如登天？
+我们生活在小小的圈子里。这些圈子并非依什么明确的原则结成；它们是岁月里长起来的，一半出于家族的渊源，一半出于偶然的引荐，还有些缘由无从分析。每个小圈子自成一统，圈外人进不去。看一列火车，它走在铁轨上；另一列火车可以在近旁，却不能开上这条轨；每列车有自己的铁轨。这些圈子便各守各的槽。
+然而奇就奇在：坚忍、勤勉、公认的才具，都打不开一个外人的门；而最不相干的外人，却可能凭一点微小的机缘，顷刻之间就进去了。
+于是女人们在这个圈子里嫁人，嫁给经家族关系引到面前的人。再不就一跃而出，跳出圈子，被一个偶然相遇的圈外之人带走。若是既无圈子可属，又无缘遇见圈外人，那就只好待字闺中。她们挑不得朋友，也挑不得伴侣；她们只能拒绝（消极的）；不能选择。
+显然需要某种法子，让人们不失体面、不犯失礼地彼此通气，表明愿结相识。眼下，就连一个男人也不能策马到人家门前说：「先生，我倾慕您的侄女（或令嫒）。请允许我登门拜访。某公某公可作我的担保。候您查询之后示复。」可是为什么不呢？这原是十分合理的；人们很快就会认可这个习俗。
+不过女士们会要求对等的权利。可否容许她们递上一张名片，印上几句套式的话，等于许可对方来访？
+就连小说家们，凭他们的机巧，也世世代代为让笔下人物彼此相识而绞尽脑汁。有时他们叫男主人公跌断腿，被抬进陌生人家养伤，赢得一颗心。或者马惊了，载着小姐狂奔，被英勇地救下。现实生活中这类事和遗产一样稀罕。薄伽丘的故事集里，有位小姐巧妙地利用告解室获得了心上人——可见这个难处，古已有之。
+花展、工作聚会、被如此热心鼓吹的种种「事业」，一半之所以有人捧场，只因为人们在其中不自觉地认出了一条彼此交往的门路。
 
 ### X / 十
 ===Original===
@@ -2760,99 +892,6 @@ He could use every opportunity of studying the picture. But he would not speak t
 这多么叫人欢喜！（对罗莎的残忍早忘光了。）他再不会干蠢事，再不会犯痴、培养多情的感伤了。他全然凌驾其上。他从未这样自由过；从种种爱的书本里吸来的那些诡辩，烟消云散。证据就在这一桩事上：那些书里无一不说，看见无与伦比的美，必爱上它；可他看了——他当时、此刻都痴迷在激赏里——却不爱。恰恰相反，这一见给了他自由——心的完全的自由。
 他比两年来任何时候都快活，因为自足回来了。他找回了自己的青春。
 他可以抓住一切机会研究这幅画。但他不同她说话，也不同她相会。他不要被顾盼磨得疲惫——那种蠢事到头了。她将被隔在一段距离之外；隔着那段距离，不受轻薄的搅扰，他可以把她当作一件艺术品，平静地激赏。
-
-### XIX / 十九
-===Original===
-
-Is it best to have a strong imagination, or to be entirely without it? An imaginative mind creates for itself a beautiful world; but upon entering into practical life, at every step, first one and then another portion of the structure is shattered till the entire fabric falls to pieces. Dust under foot and bitterness to the taste are all that remain; a void heart, a hopeless future, a weary present. The commonplace crushes the ideal as a cannonball might a statue.
-The world, therefore, has long since decided that the imaginative is to be avoided. Have nothing to do with books, pictures, sculpture, with thought or dream. Above all things be practical.
-Those who do not possess an imagination are clearly the gainers in this life; horses, carriages, money, expensive wines, or, if they prefer it, the solid applause of well-to-do folk, are given to them. The imaginative dream of flowers, but the practical possess a garden. The infinite superiority of the non-imaginative is established.
-Robert Godwin had never any difficulty in choosing between these two courses﻿—the imaginative and the practical﻿—because he had not even imagination enough to see that there were two courses. By nature he was absolutely devoid of imagination. He took things as he saw them, and the idea of there being anything beyond never occurred to him.
-There were the hills visible from his window; he knew by experience that hills were steep, and that a horse had to pull against the collar to draw him over them. The higher they were the thinner the soil, the smaller the crops, and the less rent to be obtained. Occasionally he glanced at them to see if the descending or ascending mist, the clearness or dimness of outline, promised rain or sunshine﻿—and so much for the hills. This practical knowledge completed his concern in these mounds of chalk.
-The depth of the rich blue sky, the sweep of the clouds, the sunrise, the colours of sunset, the stars so clear seen at an altitude﻿—these mere imaginative things were invisible to him altogether. He simply did not see them, any more than if a thick curtain had been drawn before his eyes.
-The thoughts which flow from the contemplation of the azure, the noble hope of sunrise, the godlike promise of the stars, were to him nonexistent; as he could not see the things that suggested the thought, so his mind was blind to the thought itself.
-Yet further, that scarce definable culture﻿—that idea which exists in the heart and soul independent of outward appearances﻿—the sense of a beautiful inner life﻿—so delicate a music was soundless to his ears.
-The ground was solid under his feet; the sky afar off a mere translucent roof; the sun a round ball of heat, never seen unless he chanced to be driving westwards towards sunset. He measured trees, and put a red mark against those to be felled, so many every year; they were timber﻿—wood; they were hard, oak some of them; he could tell the cubical contents, and how many feet of planking they would saw up into. The shape of the oak, the shadow, the birds who came to it, all its varied associations﻿—its dream﻿—had no meaning to him. Sometimes he saw the sea, its green plain, from the higher ground; but it did not attract him to the shore.
-Through the woods in springtime his feet waded among pools, broad lakes of azure-purple, acres upon acres of bluebells, so crowded they could not swing; he crushed the tender anemone; he passed the white June rose.
-Robert Godwin never walked by the sea, nor gathered a flower.
-The old books which had accumulated in the house of his forefathers remained upon the shelves untouched. Since his schooldays, when it was compulsory, he had never opened any other book than the almanac.
-He handled cattle and sheep, he inspected horses, he visited men at plough, at harrow, at harvest, at building, at sawing, smith’s work, every kind of labour. He attended markets and fairs, he drove and rode to and fro; he kept his accounts; he looked to every detail of the estate and of his own farm. He was always in action; when he returned from a long day’s round, so soon as he alighted he walked briskly down into the garden to see if the gardener had fulfilled a full day’s task.
-Robert Godwin drove men as cattle are never driven. For cattle are let linger by the roadside that they may crop the clover which likes to grow in trodden places; cattle are permitted to drink at the pond, and to rest in the shade of the elm-trees. The evening comes and they are turned into a field to graze, and chew the cud, and consider, as it were, till the morning.
-No man rested that Robert Godwin could get at to drive. His own farm labourers, the men who did the estate work, the woodcutters, the drain-diggers, the masons and smiths, the very messengers to and fro the Squire’s house and his farm﻿—he drove them all. He would waylay the rural postman at six in the morning, and bully him for not coming at half-past five: what business had he to waste time taking a draught of milk at the farmhouse yonder? He should be reported. Robert Godwin stood at the stile and shouted to the children, and threatened them with the stick if they did not hasten on to school.
-Yet when Robert Godwin’s back was turned and the hedge had hidden him from view, the ploughman relaxed his hold on the stilts of his plough, and the team stayed as he listened to the peaceful caw of the rooks. But Godwin’s back was never turned upon himself. He drove himself forever. He was always up at six, often at five; from then till dusk he moved to and fro his own farm, and the estate he managed; after dusk a cheap candle was lit for him, and he worked at his accounts till bedtime. He never listened to the caw, caw of the rooks.
-Reading by the open window of a sunny day, when the mind for a moment pauses from its dwelling on the page, and the glance goes out into the light, it is very pleasant to hear them﻿—these peaceful rooks caw, cawing over to their favourite furrows. Doubtless you have heard them and rested. Robert Godwin never heard them.
-Incessant physical occupation was a necessity of his existence. But surely there must have been times when, his hands being still and his frame reposing in the early evening, “between the lights,” his mind roamed in reverie, when fancy bore sway, when a dream or thought came to him?
-No. When his hands were still and his frame reposed, his mind was simply vacant, like that of a horse looking from his stabledoor, or a dog by his kennel. He saw the wall, or the fireplace, nothing more. His mind was simply quiescent﻿—vacant﻿—like a mirror turned face downwards, as old countryfolk place them on the bed in a storm of thunder and lightning.
-In such a position the glass reflects nothing, and so when his hands were still Godwin’s mind reflected nothing. It did not work within itself. Thus it was that on lying down at bedtime he fell instantly asleep, sound, undisturbed, complete, like an animal’s. No long train of aerial fancies passed through his mind; that organ, like a muscle unemployed, fell into perfect repose.
-This incessant work was not persevered in as a “religion,” such as it is the fashion nowadays to “dignify” toil for the benefit of those who own factories. Nor was it the restless energy of a great genius, for Godwin had no ambition, and to drive nails in a carpenter’s shop would have contented him as well as to lead the army at Pharsalia, Nor was it nervous restlessness; he was quite without nerves. It was his nature.
-Just as rooks fly because they are rooks, so Godwin worked because he was Godwin, worked and accumulated money, and drove himself, and every human being with whom he came into the smallest contact, and knew no more rest or fatigue than the old mill-wheel.
-His forefathers had had money; it was a family, a hereditary trait﻿—this faculty for accumulation. Robert got together more, and it was whispered that he had lent a large sum to the Squire. Certainly his will was law on the Cornleigh estate; it was no use appealing to the Squire, who merely referred applicants back to his steward.
-There could not have been a more faithful steward. There was not a halfpenny wasted on that property, not the value of a rusty nail. Economy, rigid control, perfect accounts; every shilling brought to the board. Everything organized and in order; no confusion, no uncertainty. Above all, no weak paltering with tenants who had had losses, or suffered from illness or infirmity; no feeble yielding to the entreaties of the widow, or the fatherless children, or the unfortunate. The same rigid rule was applied unfalteringly to all alike, so that there could be no favouritism: “Pay or go.”
-The steward allowed no time, consented to no compromise. “Pay or go.” Three omnipotent words, which brought to the Squire’s pockets an unfailing supply of gold twice a year.
-Some did, indeed, say that the reputation thereby acquired prevented tenants with large capital from applying when farms were vacant; they would rather go farther and have more freedom and kindliness of treatment. However that might be, for the present, at all events, the Godwin rule was a success.
-It was thought that the succession of bad seasons must necessitate a relaxation of this iron government, but fortune sometimes favours the hardest natures, and in this case favoured Robert Godwin. By a piece of good luck that neighbourhood did not suffer so severely at first as many districts; the crops were below the average, but not so seriously; some little allowance had to be made, but not much; the tenants certainly lost money, yet they could not make out a sufficiently pressing case to obtain much reduction of rent. Of late there had been more serious complaint. No appreciable difference was caused in the Godwin government.
-He was ever on the alert, just the same, to detect the least infringement of the strict letter of the agreement; ever ready with objections if any expenditure was applied for; always watching for an opportunity to assert the authority of his master.
-A labourer began to build a hut on waste ground by the wayside. Godwin had the materials carted away, as he had commenced without permission from the lord of the manor. A cottager had made a garden in a hedge, leaving enough of the fence each side to prevent cattle straying; he worked on the estate, but Godwin spied out the encroachment and had quickset thorns planted among the potatoes.
-The thatched roofs of the cottages in one of the hamlets were rotten, and let the rain through; the poor inhabitants begged for repairs. Nothing of the sort: they could buy straw and repair the roofs if they wished; if not, the wet might drip on their beds.
-Enclosure of the common had already begun when Mr. Goring came forward and contested the right of Cornleigh Cornleigh, Esq., to enclose. Godwin blustered and thundered; letters were written on blue paper; but public opinion had been drawn to the question, emissaries from powerful societies appeared on the scene, and the scheme was let drop.
-Some day, perhaps, Mr. Goring would leave. These objectors have never much status or stability. They are not fixed like great hereditary owners. The Pope is dead﻿—long live the Pope! The interests of hereditary estates are handed on generation after generation, much like the will of Peter the Great; but objectors, such as Mr. Goring, usually disappear in a few years. The hand that repairs the embankment once withdrawn, the sea soon rushes in.
-Godwin was ceaselessly on the alert to extend the authority of his employer. Footpaths were stopped, and odd corners of waste ground enclosed with stone walls costing thrice the value of the land, in order that no one might “squat” and presently assert a right to a few square yards of their own country.
-These proceedings were by no means confined to the outlying agricultural places, where the well-to-do people were almost all tenants, and the remainder poor and without organization. Robert Godwin attacked the town with equal zest and equal success. The Cornleigh Cornleigh property included a considerable part of the town, and his “rights” extended more or less over the rest.
-Except by long and costly legal process it was impossible to tell where those “rights” really began or ended. The steward made the fullest use of this uncertainty. Old byways and paths were blocked, corners enclosed, possession asserted and taken, and not a voice was raised. The whole town was straitened, and a band as it were drawn tight about it so that it could scarce breathe.
-The park was closed, though the inhabitants had used it for a hundred years as a recreation ground, and had undoubted claims to roads across it. Not a voice was raised. Old inhabitants retained a respect for “the family,” and would not oppose its will. Tradespeople wished to enjoy its custom and patronage, though, as a matter of fact, they got neither, as “the family” bought all they required in London; still they did not like to shut the door in their own faces. There were not enough shoemakers in Maasbury.
-Long since there had been a glove industry in the surrounding villages﻿—an industry at which the poor folk worked in their own cottages. For the most part it had disappeared, yet to this day the magistrates could distinguish the hamlets where it had once flourished by the records in their books. To this day half the cases brought before them came from these hamlets.
-Your artisan who works at home﻿—your cottage glovemaker, or shoemaker﻿—is a terrible radical, a fearful character, a frequenter of taverns, a fisticuff fellow, and above all things a contemner of authority. He will get into trouble for no other purpose than to show his despite of authority. His descendants had it in their blood, and still continued to exhibit the same disposition. But the industry had died out, and there were no shoemakers to speak of in Maasbury town. Consequently Mr. Godwin ruled as he chose.
-The result was that the property was trimmed, walled, enclosed, and improved in every possible manner. Had it been set out to sale, the auctioneer could have honestly laid stress on the singular completeness of the estate. It was in perfect order. The “family” reaped that advantage.
-A breathless hatred of Robert Godwin prevailed from north to south, east to west, of that broad stretch of land. From the tenant of a thousand acres, and the wealthy tradesman (like Rosa’s father) down to the miserable old woman in her shanty, living on tea and soaked bread, the hatred of Robert Godwin was universal.
-The well-to-do exhibited this feeling by asking him to every entertainment they gave﻿—invitations seldom accepted, for Godwin was a solitary man﻿—by publicly praising him at every meeting, by treating him with the greatest respect, and by holding their tongues in private. No one ever abused Robert Godwin.
-Even the old women did not curse him, as they do in storybooks, for they have come to learn﻿—these old women﻿—in the nineteenth century that curses are as harmless as thistledown. They looked after him as he passed﻿—simply folded their arms and looked after him.
-His mind, hard set upon the subject in hand, was clear and practical, consequently upon agricultural topics, and such as came within his reach, Godwin could make a good speech. He frequently spoke, expressing himself in plain and forcible language; his speeches appeared in full in the local prints, and were even transferred to the London agricultural papers. He possessed a considerable reputation of this kind, and justly so, for he spoke out of the fullness of practical knowledge.
-
-===Chinese===
-
-有一副强大的想象力好，还是全然没有好？富于想象的心给自己造出一个美的世界；可一踏进实际生活，步步都是碰碎：先是这里塌一角，又是那里塌一角，直到整座建筑倒成瓦砾。脚下只剩尘土，舌上只剩苦味；一颗空心，一个无望的未来，一个厌倦的现在。平庸碾碎理想，正如炮弹碾碎雕像。
-于是世人早已裁定：想象力这东西要躲开。书、画、雕塑、思想、梦，一概莫沾。比什么都紧要的是：讲实际。
-没有想象力的人，在此生显然是赢家；马匹、车驾、钱财、名贵的酒——或者，若他们更爱，还有殷实人众扎实的喝彩——都归他们。想象者梦花，实际者拥有花园。无想象力者的无限优越，就此定谳。
-罗伯特·戈德温在两条路——想象的与实际的——之间选择，从来没有过为难，因为他连「有两条路」的想象力都没有。他天性绝对地缺乏想象。他见什么是什么；至于表面之外还有别的什么，这念头从未在他脑中闪过。
-从他的窗口望得见群山；他凭经验知道山陡，知道马要把人拉过山去，须得皮套受力。山越高，土越薄，收成越小，可收的租也越少。他偶尔瞥它们一眼，看下山或上山的雾、轮廓的清或浊，是主雨还是主晴——山的事，到此为止。这点实用的学问，就是他对这几座白垩土冈的全部关切。
-富丽蓝天的深处，云的奔涌，日出，落日的颜色，高处方才看得清的星——这些纯属想象的物事，他一概视而不见。他就是看不见它们，仿佛眼前挂了一幅厚帘。
-凝望碧空所流出的一切思绪，日出时那种高贵的希望，星辰那种神明般的许诺，于他都不存在；他既看不见引发思绪的物象，他的头脑对思绪本身也就是盲的。
-再进一步，那种几乎无法界定的教养——那种不依附于外表、存在于心灵深处的心念——那种内在美的生命之感——如此细微的一种音乐，他的耳朵听不见。
-脚下的地是实的；远远的天只是一层透亮的顶；太阳是一团烧热的圆球，除非碰巧朝西迎着落日赶车，他从不看它。他丈量树木，在要伐的树上画个红记号，每年伐这么多；它们是木料——木材；它们坚实，有几棵是橡木；他能报出立方材积，能算出可锯多少英尺板材。橡树的形、橡树的荫、来树上的鸟，它的一切千般关联——它的梦——于他毫无意义。有时在高地上他望见大海那绿色的平原；可它引不动他到岸边去。
-春天，穿过树林时，他的脚蹚过一片片蓝色的湖——蓝铃花的湖，一英亩又一英亩，密得花枝都摇不动；他踩碎柔嫩的银莲花；他从六月的白玫瑰旁走过。
-罗伯特·戈德温从不沿海滨散步，也从不摘一朵花。
-祖宅里积存的老书，原封不动地立在架上。自学生时代（那是被迫的）以来，他开卷读过的不出历书以外。
-他经手牛羊，相看马匹；他去看人犁地、耙地、收成、砌墙、锯木、打铁，各样劳作都看。他赶集赴市，驾车骑马来来去去；他记账；产业的每一细节连同他自家的农庄，他事事过问。他永远在动；一天巡回下来刚下马，便又快步走进花园，看园工是不是做满了整日的活。
-罗伯特·戈德温赶人，比赶牲口还狠。牲口还许在路旁流连，啃几口车辙边爱长的三叶草；牲口还许到塘边饮水，在榆树荫里歇晌。傍晚到了，它们被赶进地里吃草、倒嚼，仿佛还能想想事情，直到天明。
-凡罗伯特·戈德温够得着赶的人，没有一个得歇。他自己农庄上的雇工、干产业活计的人、伐木的、挖沟的、砌墙的、打铁的，连给他和乡绅府之间跑腿送信的——他一个不落地赶。清晨六点他会在半路堵住乡邮员，骂他为何不五点半就到：他有什么权利在那边农家喝一口牛奶耽误工夫？该告他一状。罗伯特·戈德温站在栅栏阶上，冲上学的孩子们吼，吓唬说再不快走就要挨棍子。
-可只要罗伯特·戈德温一转过背、身影叫树篱遮住，扶犁的手便松了犁柄，耕马也停了蹄，人听着白嘴鸦安宁的哇哇声出神。但戈德温对自己从不转过背。他永远赶着自己。他总是六点起身，常常五点；从那时直到天黑，他在自己的农庄和他经管的产业上来回奔走；天黑之后，给他点上一支贱价的蜡烛，他坐在账本前一直算到就寝。他从不听白嘴鸦哇哇。
-晴天里倚着敞开的窗读书，一时心思离开书页，目光放出去浴在光里，那时刻听它们——这些安宁的白嘴鸦朝着心爱的犁沟哇哇飞去——多么惬意。你一定听见过它们，并且歇息过。罗伯特·戈德温从来没有听见过。
-不停的体力营生，是他存在的必需。可总该有些时候吧——双手闲下、身躯在傍晚「昼尽夜未至」的微光里歇着——他的心思总会漫游入梦，幻想总会当权，总有一个梦、一个念头来到他跟前？
-没有。双手闲下时，他的头脑只是空的，像一匹马从厩门口望出去，像一条狗蹲在窝边。他看见墙，或者壁炉，再无其他。他的头脑只是静着——空着——像一面扣过去的镜子，像乡下老人在雷雨大作时把镜面朝下放在床上那样。
-镜面朝下，照不出任何东西；他的手一闲，戈德温的头脑也照不出任何东西。它不在自身之内运转。所以他一躺到床上便即刻入睡，沉酣、无扰、囫囵，像一头兽的觉。没有一长列飘飘的幻想从他脑中经过；那个器官像一块闲置的肌肉，坠入完全的安歇。
-这没完没了的操劳，并不是当作一种「宗教」来奉行的——如今时兴这样「尊崇」劳作，好让开厂的人得利。也不是伟大天才那种躁动不宁的精力，因为戈德温没有野心：在木匠铺里钉钉子，同在法萨卢斯统率大军，在他是一样的满足。也不是神经质的坐立不安；他全然没有神经。这是他的天性。
-正如白嘴鸦因为它是白嘴鸦所以飞，戈德温因为他是戈德温所以劳作：劳作，积钱，赶自己，赶每一个同他有过一星半点接触的人；同那副老磨轮一样，不知歇息，也不知疲倦。
-他的祖上就有钱；这是一种家族的、遗传的秉性——积攒的本事。罗伯特积得更多；还有耳语说，他借了一大笔钱给乡绅。在康利产业上，他的意志无疑就是法；向乡绅申诉毫无用处，乡绅只会把来人打发回他的管家那里去。
-再找不出比他更忠心的管家了。那份产业上半个便士也不曾浪费，连一枚锈钉的价钱也不曾。节俭，铁一般的管制，一清二楚的账目；每一个先令都收拢到账台上来。样样组织停当，井井有条；没有紊乱，没有含糊。尤其难得的是：对遭了亏损、害了病、落了残的佃户，绝不心软迁就；对孤孀的哀告、孤儿的恳求、不幸者的祈求，绝不软弱让步。同一条铁律，对所有人一视同仁、绝无动摇，所以谁也说不上偏心：「交租，或走人。」
-管家不容期限，不许折中。「交租，或走人。」三个万能的字，每年两次给乡绅的口袋源源不断送来黄金。
-确实有人说，这样挣来的名声，使得农场一有空缺，手头有大本钱的佃户反而不肯来投；他们宁可走远些，换些自由和厚道的待遇。姑无论真假，至少眼下，戈德温的统治是成功的。
-人们以为，连年的坏天时必叫这铁腕政府松一松；可命运有时偏偏偏爱最硬的心肠，这一次就偏爱了罗伯特·戈德温。托好运的福，那一带起初受的苦不及许多地区深；收成低于常年，但不至于太惨；减免是免不了些的，但不多；佃户们确实亏了钱，却罗列不出足够紧迫的案由，讨不来多少减租。近来怨声重了些。戈德温政府里没有因此起一点看得出的变化。
-他照旧时刻警觉，察觉协议条文最细微的违犯；照旧有人申请一项开支，他便有一堆异议等着；照旧处处寻机，张他主人的威权。
-一个雇工在路旁荒地上动手搭一间小棚。戈德温叫人把材料运走，因为他未经庄园领主许可就动了工。一个村户在篱间开出一片园子，两边留足了栅，牲口钻不过去；他就在这产业上做工，可戈德温侦察出这侵占，叫人在他的土豆地里插上山楂刺。
-某个村子里的茅屋顶朽了，漏雨；穷住户们恳求修缮。休想：他们愿意，可以自己买草修顶；不愿意，就让雨滴在床上好了。
-圈占公地的工程已经动手，戈林先生挺身而出，质疑康利·康利先生圈占的权利。戈德温咆哮如雷，放话说要打官司；蓝纸的信写了一封又一封；可舆论已被引到这个问题上来，几个有力团体的密使也到了现场，那计策便悄悄撂下了。
-也许有朝一日，戈林先生会走的。这类反对派从来就没有多少地位，也没有多少根底。他们不像大地主世家那样钉在地上。教皇死了——教皇万岁！世袭产业的利益一代代传下去，很像彼得大帝的遗嘱；而反对派，比如戈林先生，通常不出几年就没了踪影。修堤的手一旦抽走，海水立刻涌进来。
-戈德温无时不刻不在设法扩张他主人的权柄。小径被堵死；荒地的零星角落砌上石墙圈起来，墙的造价三倍于地的价值——为的是不叫人「落地生根」，过些时主张起自家乡土上那几平方码的权利。
-这些行事绝不限于偏远的农业村落——那里的殷实人家几乎全是佃户，其余的是穷人，没有组织。罗伯特·戈德温进攻镇子，同样的兴头，同样的成功。康利·康利的产业包括镇上好大一片，他的「权利」又多多少少伸延到其余的地方。
-若不打一场旷日持久、耗资巨大的官司，谁也说不清那些「权利」究竟从哪里起、到哪里止。管家把这份含混利用到十足。旧的小路和便道被堵死，墙角被圈占，占有的主张一经提出便算坐实，没有一个人出声。整座镇子被勒紧了，仿佛箍上一道带子，箍得它喘不过气。
-园子封闭了，尽管镇民把它当游乐场用了一百年，而且对穿越园中的道路有无可置疑的权利。没有一个人出声。老住户们对「这一家子」还存着敬意，不愿违逆它的意旨。商贾们想享它的光顾与照拂——虽然实际上一样也没捞着，因为「这一家子」的东西全在伦敦买——可总不愿把门朝自己脸上关。马斯伯里的鞋匠不够多。
-早年间，四乡曾有过一门手套营生——穷人坐在自家小屋里做的营生。它大半已经绝了，可直到今天，治安官们还能从簿册的记录上认出它曾兴盛过的那些村子。直到今天，送到他们面前的案子，一半出自这些村子。
-在家做工的匠人——你那小屋里的制手套工、制鞋匠——是个可怕的激进派，是个吓人的角色，泡酒馆，爱斗拳，尤其蔑视权威。他惹祸就为一点：显示他对权威的轻蔑。他的后人血里带着这个，至今仍是那副脾性。可营生死了，马斯伯里镇上的鞋匠屈指可数。于是戈德温先生爱怎么统治就怎么统治。
-结果是：产业被修剪、砌墙、圈占，无所不用其极地「改善」。倘使拿出来拍卖，拍卖商尽可以老实夸耀这份产业无可比拟的完整。它井然有序，完好无缺。「这一家子」坐享其成。
-对罗伯特·戈德温的无声的恨，从南到北、从东到西，弥漫在那片广土之上。从坐拥千英亩的佃户、殷实的商家（如罗莎的父亲），直到窝棚里靠茶水泡面包过活的老太婆，对罗伯特·戈德温的恨，一视同仁。
-殷实人等表达这份情感的方式是：请他赴他们举办的一切宴会——难得请动，因为戈德温是个孤僻的人——在一切集会上公开颂扬他，待他以最大的恭敬，私下里则闭紧嘴巴。谁也不曾骂过罗伯特·戈德温。
-连老太婆们也不咒他，不像旧小说里那样；因为她们——这些老太婆——在十九世纪已经懂得，咒骂同蓟絮一样伤不了人。他走过时，她们目送他——只是抱起胳膊，目送他走过去。
-他的头脑钉在手头的事上时，清楚而实际；因此在农业题目上，在他够得着的范围里，戈德温能作一篇好演说。他常常演讲，语言质朴有力；他的演说整篇登在当地报刊上，甚至转载到伦敦的农业报上。他在这上头颇有名声，也得其所哉，因为他是从满腹实用的学问里讲出来的。
 
 ### XV / 十五
 ===Original===
@@ -3226,6 +1265,99 @@ Still Godwin lingered, Ruy fidgeted; Goring wished to go to his garden-work, but
 「知道，他是个暴君；可我是去看鲁伊的。」
 「鲁伊？」
 「哦，我是说那匹马。方才听见它的名字了。多好的一匹马啊，是不是？」
+
+### XIX / 十九
+===Original===
+
+Is it best to have a strong imagination, or to be entirely without it? An imaginative mind creates for itself a beautiful world; but upon entering into practical life, at every step, first one and then another portion of the structure is shattered till the entire fabric falls to pieces. Dust under foot and bitterness to the taste are all that remain; a void heart, a hopeless future, a weary present. The commonplace crushes the ideal as a cannonball might a statue.
+The world, therefore, has long since decided that the imaginative is to be avoided. Have nothing to do with books, pictures, sculpture, with thought or dream. Above all things be practical.
+Those who do not possess an imagination are clearly the gainers in this life; horses, carriages, money, expensive wines, or, if they prefer it, the solid applause of well-to-do folk, are given to them. The imaginative dream of flowers, but the practical possess a garden. The infinite superiority of the non-imaginative is established.
+Robert Godwin had never any difficulty in choosing between these two courses﻿—the imaginative and the practical﻿—because he had not even imagination enough to see that there were two courses. By nature he was absolutely devoid of imagination. He took things as he saw them, and the idea of there being anything beyond never occurred to him.
+There were the hills visible from his window; he knew by experience that hills were steep, and that a horse had to pull against the collar to draw him over them. The higher they were the thinner the soil, the smaller the crops, and the less rent to be obtained. Occasionally he glanced at them to see if the descending or ascending mist, the clearness or dimness of outline, promised rain or sunshine﻿—and so much for the hills. This practical knowledge completed his concern in these mounds of chalk.
+The depth of the rich blue sky, the sweep of the clouds, the sunrise, the colours of sunset, the stars so clear seen at an altitude﻿—these mere imaginative things were invisible to him altogether. He simply did not see them, any more than if a thick curtain had been drawn before his eyes.
+The thoughts which flow from the contemplation of the azure, the noble hope of sunrise, the godlike promise of the stars, were to him nonexistent; as he could not see the things that suggested the thought, so his mind was blind to the thought itself.
+Yet further, that scarce definable culture﻿—that idea which exists in the heart and soul independent of outward appearances﻿—the sense of a beautiful inner life﻿—so delicate a music was soundless to his ears.
+The ground was solid under his feet; the sky afar off a mere translucent roof; the sun a round ball of heat, never seen unless he chanced to be driving westwards towards sunset. He measured trees, and put a red mark against those to be felled, so many every year; they were timber﻿—wood; they were hard, oak some of them; he could tell the cubical contents, and how many feet of planking they would saw up into. The shape of the oak, the shadow, the birds who came to it, all its varied associations﻿—its dream﻿—had no meaning to him. Sometimes he saw the sea, its green plain, from the higher ground; but it did not attract him to the shore.
+Through the woods in springtime his feet waded among pools, broad lakes of azure-purple, acres upon acres of bluebells, so crowded they could not swing; he crushed the tender anemone; he passed the white June rose.
+Robert Godwin never walked by the sea, nor gathered a flower.
+The old books which had accumulated in the house of his forefathers remained upon the shelves untouched. Since his schooldays, when it was compulsory, he had never opened any other book than the almanac.
+He handled cattle and sheep, he inspected horses, he visited men at plough, at harrow, at harvest, at building, at sawing, smith’s work, every kind of labour. He attended markets and fairs, he drove and rode to and fro; he kept his accounts; he looked to every detail of the estate and of his own farm. He was always in action; when he returned from a long day’s round, so soon as he alighted he walked briskly down into the garden to see if the gardener had fulfilled a full day’s task.
+Robert Godwin drove men as cattle are never driven. For cattle are let linger by the roadside that they may crop the clover which likes to grow in trodden places; cattle are permitted to drink at the pond, and to rest in the shade of the elm-trees. The evening comes and they are turned into a field to graze, and chew the cud, and consider, as it were, till the morning.
+No man rested that Robert Godwin could get at to drive. His own farm labourers, the men who did the estate work, the woodcutters, the drain-diggers, the masons and smiths, the very messengers to and fro the Squire’s house and his farm﻿—he drove them all. He would waylay the rural postman at six in the morning, and bully him for not coming at half-past five: what business had he to waste time taking a draught of milk at the farmhouse yonder? He should be reported. Robert Godwin stood at the stile and shouted to the children, and threatened them with the stick if they did not hasten on to school.
+Yet when Robert Godwin’s back was turned and the hedge had hidden him from view, the ploughman relaxed his hold on the stilts of his plough, and the team stayed as he listened to the peaceful caw of the rooks. But Godwin’s back was never turned upon himself. He drove himself forever. He was always up at six, often at five; from then till dusk he moved to and fro his own farm, and the estate he managed; after dusk a cheap candle was lit for him, and he worked at his accounts till bedtime. He never listened to the caw, caw of the rooks.
+Reading by the open window of a sunny day, when the mind for a moment pauses from its dwelling on the page, and the glance goes out into the light, it is very pleasant to hear them﻿—these peaceful rooks caw, cawing over to their favourite furrows. Doubtless you have heard them and rested. Robert Godwin never heard them.
+Incessant physical occupation was a necessity of his existence. But surely there must have been times when, his hands being still and his frame reposing in the early evening, “between the lights,” his mind roamed in reverie, when fancy bore sway, when a dream or thought came to him?
+No. When his hands were still and his frame reposed, his mind was simply vacant, like that of a horse looking from his stabledoor, or a dog by his kennel. He saw the wall, or the fireplace, nothing more. His mind was simply quiescent﻿—vacant﻿—like a mirror turned face downwards, as old countryfolk place them on the bed in a storm of thunder and lightning.
+In such a position the glass reflects nothing, and so when his hands were still Godwin’s mind reflected nothing. It did not work within itself. Thus it was that on lying down at bedtime he fell instantly asleep, sound, undisturbed, complete, like an animal’s. No long train of aerial fancies passed through his mind; that organ, like a muscle unemployed, fell into perfect repose.
+This incessant work was not persevered in as a “religion,” such as it is the fashion nowadays to “dignify” toil for the benefit of those who own factories. Nor was it the restless energy of a great genius, for Godwin had no ambition, and to drive nails in a carpenter’s shop would have contented him as well as to lead the army at Pharsalia, Nor was it nervous restlessness; he was quite without nerves. It was his nature.
+Just as rooks fly because they are rooks, so Godwin worked because he was Godwin, worked and accumulated money, and drove himself, and every human being with whom he came into the smallest contact, and knew no more rest or fatigue than the old mill-wheel.
+His forefathers had had money; it was a family, a hereditary trait﻿—this faculty for accumulation. Robert got together more, and it was whispered that he had lent a large sum to the Squire. Certainly his will was law on the Cornleigh estate; it was no use appealing to the Squire, who merely referred applicants back to his steward.
+There could not have been a more faithful steward. There was not a halfpenny wasted on that property, not the value of a rusty nail. Economy, rigid control, perfect accounts; every shilling brought to the board. Everything organized and in order; no confusion, no uncertainty. Above all, no weak paltering with tenants who had had losses, or suffered from illness or infirmity; no feeble yielding to the entreaties of the widow, or the fatherless children, or the unfortunate. The same rigid rule was applied unfalteringly to all alike, so that there could be no favouritism: “Pay or go.”
+The steward allowed no time, consented to no compromise. “Pay or go.” Three omnipotent words, which brought to the Squire’s pockets an unfailing supply of gold twice a year.
+Some did, indeed, say that the reputation thereby acquired prevented tenants with large capital from applying when farms were vacant; they would rather go farther and have more freedom and kindliness of treatment. However that might be, for the present, at all events, the Godwin rule was a success.
+It was thought that the succession of bad seasons must necessitate a relaxation of this iron government, but fortune sometimes favours the hardest natures, and in this case favoured Robert Godwin. By a piece of good luck that neighbourhood did not suffer so severely at first as many districts; the crops were below the average, but not so seriously; some little allowance had to be made, but not much; the tenants certainly lost money, yet they could not make out a sufficiently pressing case to obtain much reduction of rent. Of late there had been more serious complaint. No appreciable difference was caused in the Godwin government.
+He was ever on the alert, just the same, to detect the least infringement of the strict letter of the agreement; ever ready with objections if any expenditure was applied for; always watching for an opportunity to assert the authority of his master.
+A labourer began to build a hut on waste ground by the wayside. Godwin had the materials carted away, as he had commenced without permission from the lord of the manor. A cottager had made a garden in a hedge, leaving enough of the fence each side to prevent cattle straying; he worked on the estate, but Godwin spied out the encroachment and had quickset thorns planted among the potatoes.
+The thatched roofs of the cottages in one of the hamlets were rotten, and let the rain through; the poor inhabitants begged for repairs. Nothing of the sort: they could buy straw and repair the roofs if they wished; if not, the wet might drip on their beds.
+Enclosure of the common had already begun when Mr. Goring came forward and contested the right of Cornleigh Cornleigh, Esq., to enclose. Godwin blustered and thundered; letters were written on blue paper; but public opinion had been drawn to the question, emissaries from powerful societies appeared on the scene, and the scheme was let drop.
+Some day, perhaps, Mr. Goring would leave. These objectors have never much status or stability. They are not fixed like great hereditary owners. The Pope is dead﻿—long live the Pope! The interests of hereditary estates are handed on generation after generation, much like the will of Peter the Great; but objectors, such as Mr. Goring, usually disappear in a few years. The hand that repairs the embankment once withdrawn, the sea soon rushes in.
+Godwin was ceaselessly on the alert to extend the authority of his employer. Footpaths were stopped, and odd corners of waste ground enclosed with stone walls costing thrice the value of the land, in order that no one might “squat” and presently assert a right to a few square yards of their own country.
+These proceedings were by no means confined to the outlying agricultural places, where the well-to-do people were almost all tenants, and the remainder poor and without organization. Robert Godwin attacked the town with equal zest and equal success. The Cornleigh Cornleigh property included a considerable part of the town, and his “rights” extended more or less over the rest.
+Except by long and costly legal process it was impossible to tell where those “rights” really began or ended. The steward made the fullest use of this uncertainty. Old byways and paths were blocked, corners enclosed, possession asserted and taken, and not a voice was raised. The whole town was straitened, and a band as it were drawn tight about it so that it could scarce breathe.
+The park was closed, though the inhabitants had used it for a hundred years as a recreation ground, and had undoubted claims to roads across it. Not a voice was raised. Old inhabitants retained a respect for “the family,” and would not oppose its will. Tradespeople wished to enjoy its custom and patronage, though, as a matter of fact, they got neither, as “the family” bought all they required in London; still they did not like to shut the door in their own faces. There were not enough shoemakers in Maasbury.
+Long since there had been a glove industry in the surrounding villages﻿—an industry at which the poor folk worked in their own cottages. For the most part it had disappeared, yet to this day the magistrates could distinguish the hamlets where it had once flourished by the records in their books. To this day half the cases brought before them came from these hamlets.
+Your artisan who works at home﻿—your cottage glovemaker, or shoemaker﻿—is a terrible radical, a fearful character, a frequenter of taverns, a fisticuff fellow, and above all things a contemner of authority. He will get into trouble for no other purpose than to show his despite of authority. His descendants had it in their blood, and still continued to exhibit the same disposition. But the industry had died out, and there were no shoemakers to speak of in Maasbury town. Consequently Mr. Godwin ruled as he chose.
+The result was that the property was trimmed, walled, enclosed, and improved in every possible manner. Had it been set out to sale, the auctioneer could have honestly laid stress on the singular completeness of the estate. It was in perfect order. The “family” reaped that advantage.
+A breathless hatred of Robert Godwin prevailed from north to south, east to west, of that broad stretch of land. From the tenant of a thousand acres, and the wealthy tradesman (like Rosa’s father) down to the miserable old woman in her shanty, living on tea and soaked bread, the hatred of Robert Godwin was universal.
+The well-to-do exhibited this feeling by asking him to every entertainment they gave﻿—invitations seldom accepted, for Godwin was a solitary man﻿—by publicly praising him at every meeting, by treating him with the greatest respect, and by holding their tongues in private. No one ever abused Robert Godwin.
+Even the old women did not curse him, as they do in storybooks, for they have come to learn﻿—these old women﻿—in the nineteenth century that curses are as harmless as thistledown. They looked after him as he passed﻿—simply folded their arms and looked after him.
+His mind, hard set upon the subject in hand, was clear and practical, consequently upon agricultural topics, and such as came within his reach, Godwin could make a good speech. He frequently spoke, expressing himself in plain and forcible language; his speeches appeared in full in the local prints, and were even transferred to the London agricultural papers. He possessed a considerable reputation of this kind, and justly so, for he spoke out of the fullness of practical knowledge.
+
+===Chinese===
+
+有一副强大的想象力好，还是全然没有好？富于想象的心给自己造出一个美的世界；可一踏进实际生活，步步都是碰碎：先是这里塌一角，又是那里塌一角，直到整座建筑倒成瓦砾。脚下只剩尘土，舌上只剩苦味；一颗空心，一个无望的未来，一个厌倦的现在。平庸碾碎理想，正如炮弹碾碎雕像。
+于是世人早已裁定：想象力这东西要躲开。书、画、雕塑、思想、梦，一概莫沾。比什么都紧要的是：讲实际。
+没有想象力的人，在此生显然是赢家；马匹、车驾、钱财、名贵的酒——或者，若他们更爱，还有殷实人众扎实的喝彩——都归他们。想象者梦花，实际者拥有花园。无想象力者的无限优越，就此定谳。
+罗伯特·戈德温在两条路——想象的与实际的——之间选择，从来没有过为难，因为他连「有两条路」的想象力都没有。他天性绝对地缺乏想象。他见什么是什么；至于表面之外还有别的什么，这念头从未在他脑中闪过。
+从他的窗口望得见群山；他凭经验知道山陡，知道马要把人拉过山去，须得皮套受力。山越高，土越薄，收成越小，可收的租也越少。他偶尔瞥它们一眼，看下山或上山的雾、轮廓的清或浊，是主雨还是主晴——山的事，到此为止。这点实用的学问，就是他对这几座白垩土冈的全部关切。
+富丽蓝天的深处，云的奔涌，日出，落日的颜色，高处方才看得清的星——这些纯属想象的物事，他一概视而不见。他就是看不见它们，仿佛眼前挂了一幅厚帘。
+凝望碧空所流出的一切思绪，日出时那种高贵的希望，星辰那种神明般的许诺，于他都不存在；他既看不见引发思绪的物象，他的头脑对思绪本身也就是盲的。
+再进一步，那种几乎无法界定的教养——那种不依附于外表、存在于心灵深处的心念——那种内在美的生命之感——如此细微的一种音乐，他的耳朵听不见。
+脚下的地是实的；远远的天只是一层透亮的顶；太阳是一团烧热的圆球，除非碰巧朝西迎着落日赶车，他从不看它。他丈量树木，在要伐的树上画个红记号，每年伐这么多；它们是木料——木材；它们坚实，有几棵是橡木；他能报出立方材积，能算出可锯多少英尺板材。橡树的形、橡树的荫、来树上的鸟，它的一切千般关联——它的梦——于他毫无意义。有时在高地上他望见大海那绿色的平原；可它引不动他到岸边去。
+春天，穿过树林时，他的脚蹚过一片片蓝色的湖——蓝铃花的湖，一英亩又一英亩，密得花枝都摇不动；他踩碎柔嫩的银莲花；他从六月的白玫瑰旁走过。
+罗伯特·戈德温从不沿海滨散步，也从不摘一朵花。
+祖宅里积存的老书，原封不动地立在架上。自学生时代（那是被迫的）以来，他开卷读过的不出历书以外。
+他经手牛羊，相看马匹；他去看人犁地、耙地、收成、砌墙、锯木、打铁，各样劳作都看。他赶集赴市，驾车骑马来来去去；他记账；产业的每一细节连同他自家的农庄，他事事过问。他永远在动；一天巡回下来刚下马，便又快步走进花园，看园工是不是做满了整日的活。
+罗伯特·戈德温赶人，比赶牲口还狠。牲口还许在路旁流连，啃几口车辙边爱长的三叶草；牲口还许到塘边饮水，在榆树荫里歇晌。傍晚到了，它们被赶进地里吃草、倒嚼，仿佛还能想想事情，直到天明。
+凡罗伯特·戈德温够得着赶的人，没有一个得歇。他自己农庄上的雇工、干产业活计的人、伐木的、挖沟的、砌墙的、打铁的，连给他和乡绅府之间跑腿送信的——他一个不落地赶。清晨六点他会在半路堵住乡邮员，骂他为何不五点半就到：他有什么权利在那边农家喝一口牛奶耽误工夫？该告他一状。罗伯特·戈德温站在栅栏阶上，冲上学的孩子们吼，吓唬说再不快走就要挨棍子。
+可只要罗伯特·戈德温一转过背、身影叫树篱遮住，扶犁的手便松了犁柄，耕马也停了蹄，人听着白嘴鸦安宁的哇哇声出神。但戈德温对自己从不转过背。他永远赶着自己。他总是六点起身，常常五点；从那时直到天黑，他在自己的农庄和他经管的产业上来回奔走；天黑之后，给他点上一支贱价的蜡烛，他坐在账本前一直算到就寝。他从不听白嘴鸦哇哇。
+晴天里倚着敞开的窗读书，一时心思离开书页，目光放出去浴在光里，那时刻听它们——这些安宁的白嘴鸦朝着心爱的犁沟哇哇飞去——多么惬意。你一定听见过它们，并且歇息过。罗伯特·戈德温从来没有听见过。
+不停的体力营生，是他存在的必需。可总该有些时候吧——双手闲下、身躯在傍晚「昼尽夜未至」的微光里歇着——他的心思总会漫游入梦，幻想总会当权，总有一个梦、一个念头来到他跟前？
+没有。双手闲下时，他的头脑只是空的，像一匹马从厩门口望出去，像一条狗蹲在窝边。他看见墙，或者壁炉，再无其他。他的头脑只是静着——空着——像一面扣过去的镜子，像乡下老人在雷雨大作时把镜面朝下放在床上那样。
+镜面朝下，照不出任何东西；他的手一闲，戈德温的头脑也照不出任何东西。它不在自身之内运转。所以他一躺到床上便即刻入睡，沉酣、无扰、囫囵，像一头兽的觉。没有一长列飘飘的幻想从他脑中经过；那个器官像一块闲置的肌肉，坠入完全的安歇。
+这没完没了的操劳，并不是当作一种「宗教」来奉行的——如今时兴这样「尊崇」劳作，好让开厂的人得利。也不是伟大天才那种躁动不宁的精力，因为戈德温没有野心：在木匠铺里钉钉子，同在法萨卢斯统率大军，在他是一样的满足。也不是神经质的坐立不安；他全然没有神经。这是他的天性。
+正如白嘴鸦因为它是白嘴鸦所以飞，戈德温因为他是戈德温所以劳作：劳作，积钱，赶自己，赶每一个同他有过一星半点接触的人；同那副老磨轮一样，不知歇息，也不知疲倦。
+他的祖上就有钱；这是一种家族的、遗传的秉性——积攒的本事。罗伯特积得更多；还有耳语说，他借了一大笔钱给乡绅。在康利产业上，他的意志无疑就是法；向乡绅申诉毫无用处，乡绅只会把来人打发回他的管家那里去。
+再找不出比他更忠心的管家了。那份产业上半个便士也不曾浪费，连一枚锈钉的价钱也不曾。节俭，铁一般的管制，一清二楚的账目；每一个先令都收拢到账台上来。样样组织停当，井井有条；没有紊乱，没有含糊。尤其难得的是：对遭了亏损、害了病、落了残的佃户，绝不心软迁就；对孤孀的哀告、孤儿的恳求、不幸者的祈求，绝不软弱让步。同一条铁律，对所有人一视同仁、绝无动摇，所以谁也说不上偏心：「交租，或走人。」
+管家不容期限，不许折中。「交租，或走人。」三个万能的字，每年两次给乡绅的口袋源源不断送来黄金。
+确实有人说，这样挣来的名声，使得农场一有空缺，手头有大本钱的佃户反而不肯来投；他们宁可走远些，换些自由和厚道的待遇。姑无论真假，至少眼下，戈德温的统治是成功的。
+人们以为，连年的坏天时必叫这铁腕政府松一松；可命运有时偏偏偏爱最硬的心肠，这一次就偏爱了罗伯特·戈德温。托好运的福，那一带起初受的苦不及许多地区深；收成低于常年，但不至于太惨；减免是免不了些的，但不多；佃户们确实亏了钱，却罗列不出足够紧迫的案由，讨不来多少减租。近来怨声重了些。戈德温政府里没有因此起一点看得出的变化。
+他照旧时刻警觉，察觉协议条文最细微的违犯；照旧有人申请一项开支，他便有一堆异议等着；照旧处处寻机，张他主人的威权。
+一个雇工在路旁荒地上动手搭一间小棚。戈德温叫人把材料运走，因为他未经庄园领主许可就动了工。一个村户在篱间开出一片园子，两边留足了栅，牲口钻不过去；他就在这产业上做工，可戈德温侦察出这侵占，叫人在他的土豆地里插上山楂刺。
+某个村子里的茅屋顶朽了，漏雨；穷住户们恳求修缮。休想：他们愿意，可以自己买草修顶；不愿意，就让雨滴在床上好了。
+圈占公地的工程已经动手，戈林先生挺身而出，质疑康利·康利先生圈占的权利。戈德温咆哮如雷，放话说要打官司；蓝纸的信写了一封又一封；可舆论已被引到这个问题上来，几个有力团体的密使也到了现场，那计策便悄悄撂下了。
+也许有朝一日，戈林先生会走的。这类反对派从来就没有多少地位，也没有多少根底。他们不像大地主世家那样钉在地上。教皇死了——教皇万岁！世袭产业的利益一代代传下去，很像彼得大帝的遗嘱；而反对派，比如戈林先生，通常不出几年就没了踪影。修堤的手一旦抽走，海水立刻涌进来。
+戈德温无时不刻不在设法扩张他主人的权柄。小径被堵死；荒地的零星角落砌上石墙圈起来，墙的造价三倍于地的价值——为的是不叫人「落地生根」，过些时主张起自家乡土上那几平方码的权利。
+这些行事绝不限于偏远的农业村落——那里的殷实人家几乎全是佃户，其余的是穷人，没有组织。罗伯特·戈德温进攻镇子，同样的兴头，同样的成功。康利·康利的产业包括镇上好大一片，他的「权利」又多多少少伸延到其余的地方。
+若不打一场旷日持久、耗资巨大的官司，谁也说不清那些「权利」究竟从哪里起、到哪里止。管家把这份含混利用到十足。旧的小路和便道被堵死，墙角被圈占，占有的主张一经提出便算坐实，没有一个人出声。整座镇子被勒紧了，仿佛箍上一道带子，箍得它喘不过气。
+园子封闭了，尽管镇民把它当游乐场用了一百年，而且对穿越园中的道路有无可置疑的权利。没有一个人出声。老住户们对「这一家子」还存着敬意，不愿违逆它的意旨。商贾们想享它的光顾与照拂——虽然实际上一样也没捞着，因为「这一家子」的东西全在伦敦买——可总不愿把门朝自己脸上关。马斯伯里的鞋匠不够多。
+早年间，四乡曾有过一门手套营生——穷人坐在自家小屋里做的营生。它大半已经绝了，可直到今天，治安官们还能从簿册的记录上认出它曾兴盛过的那些村子。直到今天，送到他们面前的案子，一半出自这些村子。
+在家做工的匠人——你那小屋里的制手套工、制鞋匠——是个可怕的激进派，是个吓人的角色，泡酒馆，爱斗拳，尤其蔑视权威。他惹祸就为一点：显示他对权威的轻蔑。他的后人血里带着这个，至今仍是那副脾性。可营生死了，马斯伯里镇上的鞋匠屈指可数。于是戈德温先生爱怎么统治就怎么统治。
+结果是：产业被修剪、砌墙、圈占，无所不用其极地「改善」。倘使拿出来拍卖，拍卖商尽可以老实夸耀这份产业无可比拟的完整。它井然有序，完好无缺。「这一家子」坐享其成。
+对罗伯特·戈德温的无声的恨，从南到北、从东到西，弥漫在那片广土之上。从坐拥千英亩的佃户、殷实的商家（如罗莎的父亲），直到窝棚里靠茶水泡面包过活的老太婆，对罗伯特·戈德温的恨，一视同仁。
+殷实人等表达这份情感的方式是：请他赴他们举办的一切宴会——难得请动，因为戈德温是个孤僻的人——在一切集会上公开颂扬他，待他以最大的恭敬，私下里则闭紧嘴巴。谁也不曾骂过罗伯特·戈德温。
+连老太婆们也不咒他，不像旧小说里那样；因为她们——这些老太婆——在十九世纪已经懂得，咒骂同蓟絮一样伤不了人。他走过时，她们目送他——只是抱起胳膊，目送他走过去。
+他的头脑钉在手头的事上时，清楚而实际；因此在农业题目上，在他够得着的范围里，戈德温能作一篇好演说。他常常演讲，语言质朴有力；他的演说整篇登在当地报刊上，甚至转载到伦敦的农业报上。他在这上头颇有名声，也得其所哉，因为他是从满腹实用的学问里讲出来的。
 
 ### XX / 二十
 ===Original===
@@ -3742,71 +1874,6 @@ The greed of the miser; the agony of the lover who knows that he cannot be loved
 我们这些愤世的现代人，不信命运，到底信得对不对？这里会不会真有命运，真有那种索福克勒斯笔下跨越一代又一代强行其意志的不可抗拒的定数？无人理会的小小际遇引人一步步、一念念、一件件走下去；这便是命运吗？
 守财奴的贪；明知得不到爱的爱人的苦；暴君无情的敌意，经反作用掉转头来扑向他所爱的人；那柄只照见「倘若如何便会如何」的希望的利剑——这些，都是可怕的鞭刺。
 
-### XXIX / 二十九
-===Original===
-
-He had not stayed to look at the stars, or to consider before his deed in the shadow of the chestnut tree. His purpose was death, and he had walked to it straight without looking to the right or to the left. The dim outline of the hills was nothing to him; he had seen in the hills nothing but mounds of chalk in life, why gaze at them on the eve of death? In the years of his life he had never lifted his eyes to the stars except to see if the sky was clear from cloud.
-There was no meaning to him in the stars, or in the hills, or in the sea whose long low surge beat the beach beyond them. The idea of immortality had never been grasped, nor the idea of anything beyond the material and tangible. It is questionable whether he had ever grasped even the idea of a gas, as it is invisible﻿—that which he could see and touch was all that Godwin knew.
-There are many who repeat words of the like import freely, and have no conception of their meaning any more than veritable parrots.
-Godwin was true to himself, and repeated no words the import of which he did not understand.
-He had been insane when he attacked Felise; he had been insane when he struggled so violently in the room at Beechknoll; but he was not insane at the moment of his death.
-The fit had passed from him, and he saw things clearly. As thunder dispels the heaviness of the atmosphere, so the sultry gloom of his brain had been dispelled by that vehement passage of hate and personal violence. His brooding burst out in uncontrollable action, and immediately afterwards his mind was relieved.
-He knew then that the last nine years of his life had been in vain; that he might as well have been dead those nine years; that he might as well have been dead from the very moment he beheld her, and his unattainable love began.
-How powerful, and yet how uncontrollable by ourselves, is the influence of our life upon the lives of others! To Robert Godwin the life﻿—the mere existence of Felise had been a terrible fate. For aught you can tell, your existence may be a fate to another﻿—another’s to you.
-From that instant he might as well have been dead, for his existence since had merely been an increasing madness of desire for the unattainable.
-If anyone could have argued with him and pointed out that however great his trouble now, in time﻿—slow time﻿—the trouble would wear away; in time﻿—slow time﻿—the memory itself would become dull and the vivid impressions fade; that he would come to live again, and to go about his duties as of old﻿—then Robert Godwin would have laughed in derision.
-He did not want his trouble to wear away, nor to return to his former self. So deep and so organic was the change produced by inalienable passion that his former condition before it commenced, even in his unhappiness, appeared to him worthless. He would not have returned to it if he could have done so.
-The moment he came to himself and saw how hopeless his life had been these nine years past, he was dead. The act had not been committed, but he was dead of intent. He saw that, according to the strict logic of his nature, he should have slain himself nine years since.
-The absence of imagination prevented him from amusing himself with possibilities of another life in another land, of finding a face some day in another country which might in part be to him as this one had been. This absence of imagination prevented him from seeing anything that was not immediately before him; it slew him, but it rendered him faithful to his passion and to himself in his death.
-His death atoned for nothing. The manner and the time of it were absolutely and purely selfish. He died for himself and for no other.
-It rendered no reparation﻿—even imaginary or sentimental﻿—for poor Mary Shaw; it had no appearance even of sacrifice for the sake of those whom he had so harshly treated; there was no redeeming regret. There was no nobility, however mistaken, nor elevation in it; with no thought of any other but himself he died, and it seemed to be no matter to the earth any more than the death of the horse beside which he lay.
-By-and-by the night-crows returned to the carcase of the horse in the moonbeams before the chestnut-tree.
-Godwin had left his papers in perfect order, notwithstanding the fact that he had done no pen-work for some time. They were all sorted and filed, and a memorandum had been drawn up stating where the money in hand was to be found, and directing the person who should be deputed for the purpose how to make up the accounts from the sorted papers. Not one sixpence of Cornleigh Cornleigh’s money was missing, so faithful a servant had he had. The mechanical precision with which this had been done was characteristic of the man.
-This was the writing which he had gone upstairs to do, as the constable said, quite quiet and like a lamb. It had occupied him﻿—with intervals of thought﻿—till dusk. He sat awhile after it was finished, then took one of the pistols from the attic where he had accidentally found them, and walked to the barn. As for the act, it scarcely took three minutes till he was stretched lifeless with his face crushing the yellow fungi.
-The silence about the chestnuts and the barn was unbroken till in the morning the rooks awoke in the wood on the hill and flew out over the fields.
-Godwin’s will had been drawn up years before; it left his property to his sister, with the strictest proviso that in case of her marriage the money should devolve upon her children. Beyond receiving the interest, her power over it was little. His estate, real and personal, was estimated at about twenty thousand pounds; an immense sum to be accumulated under such conditions, for sums must be measured by circumstances. That which is a trifle to the financial monarchs of London is a vast amount in the country. What grinding self-denial, what harsh economy to himself and others that twenty thousand pounds represented!
-When it became known in the morning that Godwin had destroyed himself, Mr. Goring and Martial reproached themselves for not at least having endeavoured to obtain his arrest. The circumstances of the assault on Felise, if sworn to before a magistrate, would have secured his detention, and might thus have saved his life.
-That they should have thought thus, again shows how little we understand even those who live close to us, and whose actions appear to give a clue to their minds. Had Robert Godwin been confined in a cell for a month, or six months, it would not have altered his purpose. At the first opportunity he would have carried out his determination. Martial had been eager to bring him to answer for his conduct, but Felise had begged so hard that if possible the matter might not be made public, he had submitted.
-Artistically speaking, Robert Godwin ought not to have committed suicide; he should have removed himself in some other way﻿—he might have gone off to America, or disappeared. He rather spoils the narrative, giving a cold deadly sensation to the finale; but he really could not help it﻿—it was his nature.
-Martial received a notification through Cornleigh’s solicitor, that if he would reconsider his resolution matters could be arranged for him. Either the Squire was advised to make friends with the enemy, or it was feared that Martial’s example might spread, and others leave. Too many had gone already. There seemed the greatest reluctance to part with a tenant, a state of sentiment which to the older farmers contrasted singularly with the treatment they had received a very few years ago.
-Rosa wrote him a letter repeating her noble offer; but despite these persuasions Martial remained unmoved, and took steps to leave the old place. Generous as Rosa’s offer was, he could not endure the idea of marrying with the aid of her money. Nothing could induce him to accept it; Rosa had not even this mournful pleasure.
-What he should do when the stock was sold, and he stepped for the last time over the threshold of the house his forefathers had dwelt in, Martial had but the vaguest idea. While he was considering one plan and another the thing was settled for him.
-A report of his speech at the Maasbury meeting got into the hands of his former London friends, who were so delighted with his independent spirit and opinions﻿—particularly as these chanced to fit their own﻿—that they sent for him to town. The former understanding was renewed, and the old quarrel forgotten. As the years had stolen on, the old folk too began to consider the end; they had no other natural heir but Martial, and with him personally had never disagreed.
-An allowance﻿—a very handsome one﻿—was offered to him; but he refused to accept it unless employed in some way. The upshot was he was engaged in the design department of the great firm of marine engineers in which his friends were the principals. Here his ingenious turn of mind soon found scope. His time was really his own, and he was naturally often at Beechknoll. His friends have given him to understand that at the next election, if it can be arranged, he will be put forward to contest Maasbury independently.
-Before the golden tints had faded from the trees, Felise and Martial were married.
-
-===Chinese===
-
-他没有停下来看星星，也没有在栗树荫下、举事之前细想。他的目的就是死，他径直朝它走去，目不斜视。山冈朦胧的轮廓于他什么也不是；活着的时候，他在山里只看见一堆堆白垩，临死的前夜又何必凝望它们？有生之年，他从不曾抬眼看星，除非为了看看天上有没有云。
-星辰于他没有意义，山冈没有，海也没有——海那长长的低浪，就在山外拍打着海滩。不朽这个观念，他从未抓住过；一切超乎物质、超乎可触之物的观念，他都没有抓住过。甚至「气体」这样的概念他是否抓住过，也成疑问——因为气体看不见。看得见、摸得着的，就是戈德温（Godwin）所知的一切。
-世上多的是人，把这类字眼挂在嘴边随口就说，对其含义却毫无所感，同真正的鹦鹉无异。
-戈德温忠于自己，凡他不解其义的词，一概不说。
-袭击费丽丝（Felise）时，他是疯的；在山毛榉庄（Beechknoll）那间屋里那样死命挣扎时，他是疯的；可死的那一刻，他不疯。
-癫狂过去了，他看事情清清楚楚。正如雷声驱散大气的沉滞，他脑中郁积的阴霾，也被那一场仇恨与暴行的疾风骤雨驱散了。他的苦思冥想迸发成不可遏制的行动，随即，他的心便得了释放。
-他于是明白：这最后的九年白活了；这九年他不如死了干净；从望见她的那一刻、从他那份无望的爱开始的那一刻起，他就不如死了干净。
-我们的生命施加于旁人生命的影响，何其有力，又何其非我们自己所能掌控！对罗伯特·戈德温来说，费丽丝的生命——单是她存在于世这一件事——便是一场可怕的命数。天知道呢，你的存在，也许正是另一个人的命数——另一个人的存在，也正是你的。
-从那一刻起他就等于死了，因为那以后他的存在，不过是对可望不可即之物一场愈烧愈烈的癫狂。
-若有人能同他理论，指出他眼下再苦，日子久了——慢慢地——苦总会磨薄；日子久了——慢慢地——记忆本身也会钝了，鲜活的印象淡了；他还会活转来，照旧当差办事——那罗伯特·戈德温只会冷笑。
-他不要他的苦磨薄，也不要变回从前的自己。那不可移易的激情带来的变化，扎得那样深、那样入了骨，以至于它发生之前的旧光景——哪怕旧光景里也有不快——在他眼里一文不值。纵然回得去，他也不回去。
-他神志清明、看清这九年光阴何等无望的那一刻，他已经死了。事还没做，他已存了必死之心。他明白，按他本性那套严苛的逻辑，他九年前就该杀了自己。
-想象力的缺失，使他不能拿种种可能来自宽：去异邦过另一种日子，在别的国度寻一张脸，或许有一天能几分顶替这一张。这想象力的缺失，也使他看不见眼前之外的任何东西；是它杀了他，可也是它，叫他在死里对他的激情、对他自己，忠贞不渝。
-他的死什么也没有赎。死的方式和时机，彻头彻尾、干干净净是自私的。他为自己而死，不为任何别人。
-它没有补偿可怜的玛丽·肖（Mary Shaw）——连想象的、情感上的补偿也没有；对于他苛待过的那些人，它连一点牺牲的姿态都没有；没有一丝救赎性的悔恨。这里面没有高贵——哪怕是错付的高贵——也没有升华；他死时心里没有别人，只有自己；对大地来说，他的死同他身旁那匹马的死一样，无关紧要。
-后来，夜鸦又回到栗树前的月光里，落向马的尸身。
-戈德温留下的文件井井有条，尽管他有些日子没动过笔了。全部整理归档，还写了一份备忘录，注明手头的现金在何处可寻，并指点奉派办交接的人如何依这些分类文件结账。康利·康利（Cornleigh Cornleigh）的钱，一个六便士也不缺——他竟有过这样忠心的管家。办这一切时那机械般的精确，正是这个人的本色。
-警员说，他上楼去做的，就是这桩笔墨活，安安静静，乖得像头羔羊。这活计——中间夹着一阵阵的出神——占去了他一整天，直到天擦黑。写完他又坐了一会儿，然后从阁楼上——他无意间发现那两支枪的地方——取了一支，走向谷仓。至于那件事，前后不过三分钟，他便直挺挺躺下了，没了气息，脸压碎了黄色的菌子。
-栗树和谷仓四周的寂静，直到清晨才被打破：白嘴鸦在山上林子里醒来，飞出田野上空。
-戈德温的遗嘱是多年前立的；财产留给妹妹，却附着一款最严苛的条件：她若嫁人，这笔钱便转归她的儿女。除按期收取利息外，她对它几乎没有支配之权。他的产业，不动产动产合计，估计约有20000英镑——在这样的境况下攒出这么一笔钱，实属巨款；钱的分量，须看境况来量。在伦敦的金融君王们眼里不足挂齿的数目，在乡下便是天文学。那20000英镑，凝结着怎样的克己自虐，怎样对自己、对旁人的刻薄节俭！
-早晨传来戈德温自戕的消息，戈林（Goring）先生和马夏尔（Martial）都自责不已：早知如此，至少也该设法叫人把他抓起来。费丽丝遭袭的案情，只要在治安官面前宣誓作证，便足以把他收押，说不定就此救他一命。
-他们竟这样想，恰恰又证明：连身边朝夕相处的人，连其行迹似乎透露了心思的人，我们了解得也多么少。罗伯特·戈德温哪怕关上一个月、六个月，他的决心也不会改。头一个机会一来，他就要照他的主意办。马夏尔原本一心要叫他对自己的行径伏法，可费丽丝苦苦哀求，求他若能不声张就不声张，他只好依了她。
-从艺术上讲，罗伯特·戈德温本不该自杀；他本该换个法子退场——去美洲，或者就此失踪。他这样一死，未免败坏了叙事，给结局蒙上一层冷冰冰的死气；可他实在由不得自己——本性如此。
-透过康利的律师，马夏尔接到一个口信：他若肯回心转意，凡事都好商量。或是有人劝老爷同对头修好，或是怕马夏尔这先例一开、旁人跟着走。走掉的人已经太多了。如今要送走一个佃户，竟像是万般不舍——这份心思，同老一辈农场主几年前所受的对待两相对照，何其古怪。
-罗莎（Rosa）来信，重申了她那高贵的提议；可任凭这些劝留，马夏尔不为所动，着手料理旧宅的事，预备离开。罗莎的提议再慷慨，他也受不得靠她的钱成婚这个念头。什么也不能叫他接受；罗莎连这一点哀伤的欢喜也没有落着。
-牲畜家当变卖之后、最后一次跨出祖辈居住的门槛之后做什么，马夏尔只有一个极模糊的念头。他正盘算这个方案那个方案，事情已替他定了。
-他在马斯伯里（Maasbury）集会上那篇演说的报道，辗转到了伦敦旧友手里；他们见他这股独立不羁的气概和见识，欢喜得了不得——尤其这些恰好合乎他们自己的口味——便把他召进城去。旧日的情谊重续，宿怨一笔勾销。岁月悄悄往前爬，老人们也开始考虑身后；除了马夏尔，他们别无子嗣可承，而同他本人，又从无不快。
-他们提出给他一笔年金——十分可观的一笔；他不肯白受，非要有点事情做不可。结果，他进了那家大轮机工程行的设计部——他的朋友们正是那家行的老板。他那机巧的头脑很快有了用武之地。时间真正归他自己支配，人自然常在山毛榉庄。朋友们已向他示意：下届选举，若安排得成，将推他出来，以无党派之身竞选马斯伯里。
-树上的金黄还未褪尽，费丽丝同马夏尔成了婚。
-
 ### XXV / 二十五
 ===Original===
 
@@ -3941,6 +2008,1874 @@ The lame silversmith was a sort of person with whom, if you had dealings, it was
 「带把刀去，在他家地下室的窗台上开。」
 可老先生为什么非要牡蛎在他家门口开壳呢？难道牡蛎有本事在路上把自己从本地种变成蓝点种？还是说，铺子里成打开壳时偶尔会有差错，「本地种」同别的品种混了？老先生要它们带着从海底捞上来的那副壳进他的门；他怕的是那邪恶的牡蛎的机诈与深心。
 同这位跛脚银匠打交道，道理也一样：最好叫牡蛎在你自家门口开壳。
+
+## Volume II / 第二卷
+===Original===
+
+
+
+===Chinese===
+
+第二卷
+
+### I / 一
+===Original===
+
+Felise drove rapidly out of the town, and as she passed glanced carelessly once more at the brilliant flowers in the bow-window.
+“Ah, she knows I live here﻿—she is triumphing over me!” said Rosa to herself, writhing, the cruel fangs of jealousy striking deeply into her. Rosa went to the mirror, looked at herself, and turned away trembling. The truth went home to her like a thrust from a poniard﻿—she had but prettiness, her rival was beautiful. It was a beauty with which competition was impossible.
+Till now the poor girl had held on to a secret hope; in time, long time, still perhaps in time, some remembrance of the face he once praised, some memory of the features which had once delighted him might move Martial, might bring him repentant to her side.
+He had tired of her face; well, in time he might tire of another’s face. After all, the other was only a woman like herself.
+This woman was not like herself.
+Rosa recognised it in a moment. A woman can see a woman so clearly﻿—faults, excellences, details, all are so clear to her. Rosa recognised the loveliness of the face, the nobleness of the proportioned head, the form, the very way she sat in the plain, old-fashioned pony-carriage was sufficient. This woman was not like herself. This was a woman with whom she could never enter into competition.
+Martial was gone from her forever. No use any more to cultivate these poor flowers, to watch him passing once now and then; all was over.
+The bitter tears flowed, and were not checked; the brave woman who had borne up against all else broke down utterly now.
+She could not have put it into words, but she felt that she was fighting against something stronger than human beings﻿—against an influence﻿—a power which directed circumstances against her. It was not her own fault, not even her lack of singular and exceptional loveliness, not Martial’s fickleness; it was the irresistible Event which decides life. For all might have been﻿—all would have been well had not Felise existed.
+The fact of Felise’s existence﻿—her birth, her life, her breathing existence at that moment﻿—was the cruel fact that sternly shut her out from happiness. Nothing that Felise had done﻿—no act of hers﻿—simply because she was; that was enough.
+Rosa was weeping the iron tyranny of the universe﻿—of the laws of life which decree pain and unhappiness for no cause whatsoever upon those whom chance selects.
+Rosa had done no wrong﻿—why should she suffer? There never lived a better woman; yet she was punished and tortured to the very heart’s core.
+Human dramatists arrange for all their characters to find happiness in the end. If there be any difficulty someone transfers his or her love with the greatest facility to another person; and thus being all paired off, they dance down the stage to the tune of “Sir Roger de Coverley.”
+The drama of real life never ends like this. Someone has to suffer﻿—always someone has to suffer.
+The old Greeks dwelt on the tendency of human affairs to drift downwards irresistibly to unhappiness. Guilt﻿—that is, untoward and often involuntary actions﻿—pulls generation after generation heavily as lead down, down, down. Sophocles, Aeschylus﻿—take which you will, still the same thought pervades their sculptured groups (for they are sculptured in words, nude, noble, unhappy). Grief falls upon human beings as the rain, not selecting good or evil, visiting the innocent, condemning those who have done no wrong.
+Rosa, presently becoming calmer, began to reflect, and thought how admirably this beautiful woman would fit in with those poetical fancies of Martial. She had listened to him unmoved; she knew she did not care for these delicate sentiments﻿—these dreams of the imagination. If only she could have taken an interest in them, perhaps this might have been averted. Martial doubtless had at last found that she was not the ideal goddess of his fancy.
+But this woman﻿—this Felise, with her features, her beautiful head, her form﻿—this was the ideal Martial imagined. To her he would joyfully transfer his poetical reveries; and to her, Rosa owned bitterly to herself﻿—to her they were fitted.
+Another mood, and now losing touch of the deep chords of life which dignified her sorrow, Rosa fell to the level of a mere woman. Martial had not been taken from her by fair means﻿—he had been inveigled, trapped with golden hair, with sweet, false smiles, warm hints of unutterable love. Shameless coquetry﻿—she could see it all﻿—bold advances. How should a man distinguish the false from the true?
+A man was so easily beguiled﻿—a man could not see a woman as a woman saw her. These trickeries and soft enchantments﻿—so bold and obvious to a woman﻿—to a man were real. It was a shame. She was indignant he should have been so deceived. For doubtless with this creature’s singular outward loveliness there went a corresponding degree of evil fascination.
+Rosa hated her as a jealous woman only can hate. Felise’s meanness was even worse than her shamelessness. Rosa easily learned from the merchant that Goring was by no means well-to-do; this penniless wretch, then, was in reality aiming at Martial’s house and home far more than at him. It was simply disgusting. Rosa felt righteous in her own ample dower.
+
+===Chinese===
+
+费丽丝（Felise）赶着车疾速驶出镇子，经过时又漫不经心地瞥了一眼凸窗里那簇鲜艳夺目的花。
+「啊，她知道我住在这儿——她这是在向我耀武扬威！」罗莎（Rosa）暗自说道，心如刀绞，妒忌的毒牙深深咬进她的心。罗莎走到镜前，端详着自己，随即颤抖着转过身去。真相像匕首一击般刺进她的心——她只有几分姿色，而她的对手却是真正的美人。那是一种根本无从抗衡的美。
+直到此刻，这可怜的姑娘心里还偷偷存着一丝指望：日子久了，很久很久以后，也许还来得及，他记起那张他曾赞美的脸，忆起那副曾令他心醉的眉目，或许会为之动容，或许会幡然悔悟，回到她身边。
+他已经厌倦了她的脸；好吧，日子久了他也会厌倦另一张脸。说到底，对方不过是个和她一样的女人。
+这个女人却和她不一样。
+罗莎一眼就看出来了。女人看女人最是分明——缺点、长处、一颦一笑的细节，在她眼里纤毫毕现。罗莎看清了那张脸的动人，那颗匀称头颅的高贵，那副身段——单看她坐在那辆朴素的老式小马车里的姿态，就已经足够说明一切。这个女人和她不一样。这是一个她永远无法与之争胜的女人。
+马夏尔（Martial）永远地离开她了。再侍弄这些可怜的花也没有用了，再守着他偶尔经过也没有用了；一切都完了。
+苦涩的泪水夺眶而出，再也止不住；这个在一切别的关头都挺得住的坚强女人，此刻彻底垮了。
+她说不出个所以然来，但她感到自己在与某种比人更强大的东西抗争——与一种无形的影响抗争——与一种操纵着世事与她作对的力量抗争。这不是她的过错，甚至也不是她缺少那种出众绝伦的美貌，更不是马夏尔的薄情；这是决定人生的不可抗拒的命数。因为本可以一切都好——若不是费丽丝存在，一切本都会好好的。
+费丽丝存在着——她的降生、她的生命、她此刻正呼吸着的存在——这一事实，便是把她狠狠关在幸福门外的残酷事实。不是费丽丝做过什么——不是她的任何举动——只因她存在着；这就够了。
+罗莎哭的是宇宙的铁腕专横——哭的是那些生命的法则：它们毫无缘由地降下痛苦与不幸，落在谁头上，全凭偶然点选。
+罗莎没有做错什么——凭什么要她受苦？天底下再没有比她更好的女人了；然而她却受着惩罚，被折磨到心的最深处。
+人间的戏剧家总要安排笔下所有人物到头来都寻得幸福。若有什么为难之处，便让谁轻而易举地把爱情转付他人；于是人人配了对，踏着《罗杰·德·科弗利爵士》的舞曲，双双对对舞着退下场去。
+真实人生的戏剧从不这样收场。总得有人受苦——总得有人受苦。
+古希腊人反复吟咏着人事不可抗拒地向不幸沉沦的趋势。罪愆——也就是种种逆忤的、往往并非出于本心的行为——像铅块一般，拖着一辈又一辈人往下沉，沉，沉。索福克勒斯、埃斯库罗斯——随你挑哪一个，他们的文字群像中贯穿着同一种思想（因为那是以文字雕成的群像，赤裸、高贵而不幸）。忧患降临于人，如同降雨，不问善恶，造访无辜，惩罚无过之人。
+罗莎渐渐平静下来，开始思索，心想这位美人多么天造地设地配得上马夏尔那些诗意的遐想。她从前听他倾吐这些时无动于衷；她知道自己并不喜欢那些细腻的情思——那些想象中的幻梦。倘若她当初能对这些生出一点兴致，今日之事或许还能避免。马夏尔无疑终究发现，她并非他幻想中那位理想的女神。
+而这个女人——这个费丽丝，她的眉目、她秀美的头颅、她的身段——这正是马夏尔想象中的理想。他会满心欢喜地把他的诗情遐想倾注到她身上；而她——罗莎痛苦地暗自承认——正是这一切的绝配。
+又是一阵心绪翻涌，如今失了那为她悲伤平添庄严的人生深沉琴音，罗莎跌落成一个寻常妇人的水准。马夏尔不是被人凭正当手段从她身边夺走的——他是被诱骗走的，被一头金发织成的罗网困住的，被甜蜜而虚伪的笑、被炽热地暗示着难以言表之爱的眼波迷住的。无耻的卖弄风情——她全都看得清楚——还有大胆的挑逗。男人又如何分辨得出真假呢？
+男人太容易上当了——男人看不透女人，女人却看得透女人。这些伎俩、这些软绵绵的迷魂阵——在女人眼里那样露骨、那样明显——在男人眼里却都是真的。真是无耻。她为他受骗如此之深而愤愤不平。因为毫无疑问，这尤物出众的姿色之下，必伴着相应的邪恶魅惑。
+罗莎恨她，恨得只有妒火中烧的女人才恨得出。费丽丝的卑鄙比她的无耻更甚。罗莎轻而易举地从那商人处打听到，戈林（Goring）家远谈不上殷实；原来这身无分文的家伙，实际上图的与其说是马夏尔这个人，不如说是他的宅子和家业。简直令人作呕。罗莎想到自己丰厚的嫁妆，只觉理直气壮。
+
+### II / 二
+===Original===
+
+Felise was not long reaching home, and Abner came to take charge of the pony. She asked him to meet her that evening at seven o’clock at Mr. Godwin’s, just outside in the path, and not to mention to anyone that he was going there. The good-natured, loyal fellow promised to do so; it was indeed a pleasure to him to do anything for her.
+Upstairs in her room Felise printed a few words with pen and ink on a slip of notepaper, so that the writer could not be guessed from the handwriting; and then waited till seven, which hour she had chosen because Abner would have finished his work.
+He was waiting for her just outside Godwin’s premises, ready to do her bidding, let it be what it might.
+“Here is the money,” said Felise, handing a bag heavy with gold to Robert Godwin in the little side parlour to which he had conducted her.
+They were alone. Robert counted it methodically, and began to write a receipt.
+“Do not put my name in the receipt,” said Felise, a sudden thought occurring to her.
+Robert did as he was bid, and omitted the name. The receipt simply ran, “Received £70 for the bay horse, Ruy.﻿—﻿Robert Godwin.”
+“Now give me the horse,” said she, taking up the paper.
+“Tonight? I will have him groomed and sent over﻿—”
+“No, no﻿—now. Come,” rising and going to the door.
+Robert could not refuse. He walked as slowly as he could, wishing to make her stay as long as possible, for she came and went like the wind. Felise with her own hand took Ruy’s halter﻿—he was nothing loth to come with her, remembering the apples﻿—and led him towards the gate.
+“But you will permit me to help you; let me go with you﻿—”
+“There is no need; I have Abner waiting outside.”
+Robert Godwin’s face at the name became black as night; he said not another word, but merely accompanied her to the gate, and raised his hat in silence.
+Felise did not relinquish her hold of the halter, though Abner immediately joined her, till a turn of the lane hid them from Robert Godwin’s view.
+“Abner,” said Felise, stopping, “I think﻿—I believe you would be true to me.”
+“That indeed I would, miss!” His blue eyes lit up, and his countenance grew for the moment handsome with earnestness.
+“I want you to do something for me, and not to tell a single person﻿—not one, mind﻿—not even your sweetheart.”
+Abner grew red﻿—Felise did not know whether he had or had not a sweetheart. His face looked guilty.
+“I won’t tell nobody﻿—not a word, miss; bless you, you may be sure of I.”
+“I believe I may.” She took the receipt for Ruy, and doubled it up inside the slip of paper with the printed message in the form of a note, and gave it to Abner.
+“I want you to take this horse over to the Manor House, and leave him in Mr. Barnard’s stables; and then go up to the house and see him﻿—wait till you do see him﻿—and give him the note, and come away without a word. Don’t answer a single question; if he asks any, if anyone asks any﻿—say﻿—let me see﻿—say﻿—say, another man gave you sixpence to bring the horse because he was tired. On the road you met him, you know, by chance, and so you don’t know anything.”
+“All right, miss; I’ll tell ’em a tale﻿—never fear.”
+“And then I shall want to know if you have done it; but I don’t want you to call at our house﻿—ah! what is that tune you are always whistling?”
+“ ‘Jump Into the Wagon’?”
+“Yes, ‘Phyllis Dear’﻿—that’s it. Now, when you come back, stop outside our gate and whistle it as hard as you can, and I shall understand.”
+“So I will.”
+“I shall have two shillings on Saturday, and you shall have them.”
+“No, miss; if you please, I don’t want no money﻿—you have a-been terrable good to our folk.”
+“But you shall have the two shillings.”
+“Bless you, miss, sixpence will be aplenty for such a little job as this here!”
+“Well, well! wait till Saturday,” said Felise, determined he should have the two shillings all the same. “Now, you’re sure you quite understand?”
+“I understands; all right, miss; I shall do it famous.” He touched his cap and started.
+Felise watched him and Ruy till they turned the corner, and then returned home. She found Mr. Goring in some anxiety about Mary Shaw, who had had a fainting-fit and was lying on the sofa. Felise ran to her side and found poor Mary, usually red as a peony, as white as a sheet; she had fainted all at once as she was running in from the garden, hearing Mr. Goring call.
+“And you fell upstairs yesterday.”
+“That’s lucky,” said Mary, with a faint smile.
+“And you’re always complaining of a pain in your side.”
+“It’s nothing﻿—it’s the heat﻿—and I ate too many cherries.”
+“Well, if it happens again you must see the doctor.”
+At which terrible word Mary burst into tears.
+“Oh, don’t you let I see the doctor﻿—now don’t you! I should die of fright, I knows I should; you don’t mean that now﻿—do you, now? Say as you don’t mean it. I can’t abear no doctors.”
+To pacify her, for she was trembling all over, Felise promised that the doctor should not be called in unless it was a very bad case indeed.
+Quite suddenly Mary sat up, and declared she felt as well as ever; and certainly her colour began to return, and she laughed at her tumbling down.
+“I fell﻿—whop! like a sack out of window﻿—like them sacks the miller pitches out of his window into a cart.”
+In ten minutes she was humming merrily as she went about the house. But these little incidents made Felise fear that the girl﻿—to whom she was much attached﻿—had overgrown herself, and that in spite of her stoutness and rosiness she was not really very strong. She was remarkably timid, but all cottage folk (and indeed most country people) dislike the idea of a doctor because they seldom resort to one except in serious illness, and the doctor is associated with great troubles.
+After awhile Abner reflected that the horse might as well carry him, and by the help of a gate got on Ruy’s back, and so arrived very pleasantly at the Manor House. There was but one labourer about, who showed him the stable, and whose questions he easily parried. He had, however, to wait some time for Martial, and spoke to him at last at the porch; Martial, who was not in a good-humour, thrust the note in his pocket on hearing no answer was expected, and thought no more about it, supposing it to be some trifling business. Some hours consequently elapsed before he opened it; he remembered it just as he was about to retire.
+The note contained the printed message: “One who thinks of you returns you your favourite,” and the receipt for Ruy, £70, signed Robert Godwin.
+Martial rushed to the stable, and there found his favourite comfortably munching in his old stall. His surprise and delight were about equal. He stayed with Ruy a long time, wondering who it could have been who had made him this magnificent present. Young as he was, it was years now since he had received the least kindness from anyone; the mercenary manner in which the old merchant had broken off the engagement with Rosa on finding out his poverty was not calculated to increase his faith in the generosity of the world generally.
+The note itself gave him no clue; the letters might have been printed by a man or woman﻿—indeed, by a child; the watermark, as he held the strip up to the lantern, was partly visible, but the same watermark is impressed on tons of paper. From the labourer who had received the horse not the slightest information could be obtained, and the messenger who had brought him had disappeared hours ago. It was dark when the man gave him the note, and he would not know him again; indeed, he had taken no notice of him whatever.
+Robert Godwin could tell him, no doubt; but Martial instantly decided that Robert Godwin would shut his lips and absolutely refuse. He knew the man too well. It could only have been﻿—it must have been one or other of those wealthy London friends who had petted him in boyhood, and deserted him when of an age to appreciate assistance. They had not then forgotten him.
+With this conclusion Martial returned to bed, but woke up in the night with the sudden thought that it was Rosa. She had plenty of money; she knew how fond he was of Ruy; she had bought him back. He jumped up and partly dressed; he was so annoyed at the thought that he was ready to return Ruy that very night to Godwin. It would look rather absurd riding over to Godwin’s at three in the morning, so he decided to wait till breakfast. By breakfast-time, after a look at Ruy and at the downs they had so often breasted together, his attachment for the horse conquered his pride; he could not send him away.
+His cousins had of course heard of the mysterious return of Ruy, and plied him with questions. Martial did not show them the note, but could not conceal the facts. “It was Rosa, of course,” they said. “What a dear good girl she is, and what a time it is since we have seen her! We must go and call on her.”
+Martial left the room in anger. He saddled Ruy; yet even the freshness and beauty of the morning, and the pleasure of riding his favourite once more, could not overcome the bitterness of the thought that he owed that delight to Rosa. So entirely had his nature turned against the woman he once adored.
+“Wait for the Wagon” echoed in the stillness of the night round the gables of Beechknoll﻿—the jolly old tune, mellow and loud. Three times Abner whistled it, and Felise, listening in her chamber, knew that Martial had received the horse. Someone else heard the tune too; a window was gently opened, and a low voice called:
+“Good night, Ab.”
+“Night, you,” said Abner, stumping on down the road.
+
+===Chinese===
+
+费丽丝（Felise）没多久便到了家，阿布纳（Abner）过来照管她的小马。她请他当晚七点到戈德温先生家外头的小路上等她，并叮嘱他不要对任何人提起要去那儿。这个好心的忠厚汉子一口答应；能为她效点劳，在他实在是件乐事。
+上楼回到自己房里，费丽丝用钢笔墨水在一张便笺上一笔一画印下寥寥数字，叫人无从由笔迹猜出写信的人；随后便一直等到七点——选这个时辰，是因为阿布纳那时已收了工。
+他正在戈德温家的院外候着她，无论她吩咐什么，都乐意照办。
+“钱在这儿。”费丽丝说着，把一袋沉甸甸的金币递给罗伯特·戈德温（Robert Godwin），就在他引她进去的那间小侧厅里。
+屋里只有他们两个。罗伯特一板一眼地把钱数过，动手写起收据。
+“收据上别写我的名字。”费丽丝忽然想到一件事，说道。
+罗伯特依言照办，略去了名字。收据上只有一句：“今收到枣红马鲁伊价款70英镑。——罗伯特·戈德温”
+“现在把马给我。”她拿起收据说。
+“今晚就要？我让人把它梳洗好送过去——”
+“不，不——现在就要。走。”她起身走向门口。
+罗伯特无法拒绝。他走得尽量地慢，想让她多留片刻，因为她来去就像一阵风。费丽丝亲手牵起鲁伊（Ruy）的笼头——那马儿惦记着先前吃过的苹果，倒很乐意跟她走——径直把它牵向大门。
+“可总得容我帮帮你；让我送你——”
+“用不着；阿布纳在外面等着我。”
+一听这名字，罗伯特·戈德温的脸色顿时黑得像夜。他一言不发，只把她送到大门口，默默举帽致意。
+阿布纳随即上前接应，费丽丝却仍不松开笼头，直到车道一拐弯，把两人挡在罗伯特·戈德温的视线之外。
+“阿布纳，”费丽丝停住脚，“我想——我相信你待我是忠心的。”
+“那可不，小姐！”他蓝眼睛倏地一亮，一脸的热切，一时之间竟显出几分英俊来。
+“我要你替我做件事，一个字也不许对人讲——谁都不行，记住——连你的心上人也不行。”
+阿布纳涨红了脸——费丽丝原不知道他到底有没有心上人。他那张脸倒像是心虚了。
+“俺谁也不告诉——一个字也不说，小姐；上帝保佑您，您尽管放心俺。”
+“我想我是可以放心。”她把鲁伊的收据折小，夹进那张印着字迹的纸里，折成信函模样，交给阿布纳。
+“我要你把这匹马牵到庄园宅邸去，安置在巴纳德（Barnard）先生的马厩里；然后上正屋见他——一定要等到见着他——把字条交给他，一句话不说就回来。什么问题也别答；他要是问，不管谁问——就说——让我想想——就说——半道上有个赶路的乏了，出六便士托你把马牵来。你是碰巧在路上遇上他的，明白吧，旁的你一概不知。”
+“成，小姐；俺给他们编个说法——您甭担心。”
+“回头我还得知道你办妥了没有；可我不想让你上我家来——啊！你老吹的那支曲子叫什么来着？”
+“《跳上马车》？”
+“对，《菲莉斯亲爱的》——就是这支。那么你回来的时候，就在我家大门口外头使劲吹这调子，我就明白了。”
+“俺一定吹。”
+“星期六我能拿到两先令，都归你。”
+“不成，小姐；谢谢您了，俺不要钱——您待俺们一家子实在好得很。”
+“可这两先令你是一定要收的。”
+“上帝保佑您，小姐，这么点儿小事，六便士就足足有余了！”
+“好吧，好吧！那就等星期六再说。”费丽丝嘴上应着，心里已打定主意，这两先令无论如何都得给他。“那么，你确实听明白了？”
+“俺明白；放心吧小姐；俺保管办得漂漂亮亮。”他碰了碰帽檐，动身走了。
+费丽丝望着他和鲁伊转过街角，方才回家。她发现戈林（Goring）先生正为玛丽·肖（Mary Shaw）的事犯愁：姑娘晕厥了一阵，正躺在沙发上。费丽丝奔到她身边，只见平日里红得像朵芍药的可怜玛丽，此刻白得像张纸；她是听见戈林先生叫唤、从园子里往屋里跑时猛地晕倒的。
+“你昨天还从楼梯上摔下来。”
+“那算走运了。”玛丽淡淡一笑。
+“你还总说胁边疼。”
+“没什么——是天太热——再就是樱桃吃多了。”
+“要是再犯，你就得去看大夫。”
+一听这可怕的字眼，玛丽顿时放声大哭。
+“哎呀，千万别叫俺去看大夫——可别啊！俺会吓死的，俺知道自己会；您不是当真的吧——是吧，嗯？您说说您不是当真的。俺可受不得大夫。”
+见她浑身发抖，费丽丝为安她的心，答应除非当真病得凶险，决不请大夫。
+冷不丁地，玛丽坐起身来，一口咬定自己跟平常一样好好的；她的气色果真渐渐回转，还笑起自己摔的那一跤。
+“俺摔下去——扑通！像一口袋东西从窗户里扔出来——像磨坊主从窗口往车里甩的那些麻袋。”
+十分钟后，她已满屋子转着、轻快地哼起曲子来。可这些小小的变故让费丽丝心里发沉——她实在疼这姑娘——只怕她是长过了头、撑不住自己：别看她身板壮实、脸色红润，其实底子并不硬朗。她胆子又特别小；而庄稼人家（其实多数乡下人都如此）一想到大夫就发怵，因为除非病得厉害，他们轻易不求医，大夫在他们的念想里总是同大灾大难连在一处。
+且说阿布纳走了一程，寻思这马横竖要跑一趟，不如驮上自己，便借一道栅栏蹬上鲁伊的背，一路舒舒服服到了庄园宅邸。宅子附近只有一个雇工，领他去马厩，几句盘问也被他轻巧挡了过去。只是马夏尔（Martial）让他等了好些时候，末了才在门廊跟前说上话。马夏尔心里正不痛快，听说不必回话，便把字条往口袋里一塞，丢在脑后，只当是桩鸡毛蒜皮的小事。于是隔了好几个钟头他才拆开来看——恰在要上床就寝时才想起来。
+字条上印着一行字：“惦念你的人，奉还你的心爱之物。”另附鲁伊的收据：价款70英镑，署名罗伯特·戈德温。
+马夏尔直奔马厩，果然见他的爱马正在旧马槽间安闲地嚼着草料。他又惊又喜，两下里不相上下。他在鲁伊身边待了许久，猜不透究竟是谁送了他这份厚礼。他年纪虽轻，却已接连好些年不曾从任何人手里领受过一丝一毫的善意；那位老商人一旦探明他的穷困，便以那样唯利是图的方式毁弃了同罗莎（Rosa）的婚约，实在无从教他多信一分——世间到底还有慷慨这回事。
+字条本身给不出半点线索：那几个字，男人印得出，女人也印得出——连小孩子都印得出；他把纸条举到灯前照看，水印隐约可辨，可同样的水印压在成吨成吨的纸上。从接马的那个雇工嘴里，半点消息也掏不出来；送信的人更是几个钟头前便没了踪影。那人递字条时天已擦黑，他再也认不出他来；说实话，他压根儿没留意过那人。
+罗伯特·戈德温无疑能给他答案；可马夏尔当即断定，罗伯特·戈德温必定闭紧嘴唇，一口回绝。他太了解这个人了。那只能是——准是当年那些阔气的伦敦朋友里的一位：小的时候宠他疼他，待他长到正需要人扶一把的年纪，却把他撇下了。看来他们到底没有忘了他。
+这样想着，马夏尔回床睡下；可半夜里猛然惊醒，忽然想到：是罗莎。她有的是钱；她知道他多么疼鲁伊；是她把马赎了回来。他一骨碌跳起来，胡乱穿上一半衣裳；这念头搅得他恼恨，恨不得当夜就把鲁伊送还戈德温。可凌晨三点骑马上戈德温家去未免太不像话，于是他决意忍到早饭后再说。到了早饭时分，他望了望鲁伊，又望了望他俩曾无数次并肩冲上的那片丘坡，对爱马的眷恋终于压倒了自尊：他终究舍不得把它送走。
+表亲们自然也听说了鲁伊神秘归来这桩事，缠着他七问八问。马夏尔没把字条给他们看，事实却是瞒不住的。“当然是罗莎，”他们说，“她是个多么亲、多么好的姑娘啊！咱们有多久没见着她了！得去看看她才是。”
+马夏尔一怒之下出了屋。他给鲁伊备上鞍子；然而纵是清晨的鲜洁明媚，纵是重新跨上爱马的欢快，也化不开心头那阵苦涩——这快乐竟是罗莎所赐。他心性里对这个他曾倾心爱慕的女人，就这样整个儿翻转了过来。
+《等着马车》的调子在夜的沉静里绕着山毛榉庄（Beechknoll）的山墙回荡——那支欢快的老曲子，圆润而嘹亮。阿布纳吹了三遍，费丽丝在自己房里侧耳听着，知道马夏尔收下马了。还有一个人也听见了这调子；一扇窗子轻轻推开，一个低低的声音唤道：
+“晚安，阿布。”
+“你也好。”阿布纳应了一声，咚咚地顺着大路走远了。
+
+### III / 三
+===Original===
+
+The miller of Glads Mill was a happy man. How many times in her girlhood had the little Felise, wandering round the hamlet, stayed to listen to the rumble of the great wheel, and to glance furtively at the whitened half-length of the miller leaning on the hatch! So few doors now are constructed in this manner that, for the miller’s attitude to be understood, it is almost necessary to explain that a hatch is a door which shuts in two pieces. The upper half may be left open to admit air, while the lower half is closed; and it was upon the top of this lower half that the miller leant his arms and razed steadfastly outwards. This attitude has been the chosen one of millers for many generations.
+Luke Bond, the miller of Glads Mill, was seldom seen in any other position. He was there most of the day, and far into the evening, rarely going down into the hamlet. Stout, short, redheaded, and broad of face, his arms, shoulders, and big head filled the upper half of the doorway.
+Innumerable wooden witticisms were showered on him by the hamlet youth; he was compared to the moon rising in a fog; sometimes they shouted “Sunset” at him; they alleged that of a dark evening they came up there to see their watches by the light of his red head. Old Bond never took the least heed; he continued to rise, and set, and shine in the doorway more steadfast than all the other luminaries.
+The little Felise looked at him furtively, almost afraid; then, as a dog passed by the door and he did not hurt it, by degrees she gathered courage and ventured to stand by the great waterwheel.
+Driven by the pent-up force of water in the deep black pool above, the moss-grown, dripping wheel rolled round and round, the ground trembled under her feet, and the spray and splash beneath foamed white at the foot of the circle.
+Forth from a narrow window, like an arrow-slit in the dark wall above the wheel, there drifted out an impalpable dust of flour, which settled on the grass and ivy and blue veronica flowers, and on Felise’s jacket. The hard nether millstone ground small and relentlessly, and the white powder of the crushed wheat floated out into the air.
+She would stand there for half an hour at a time, watching the green wheel rolling on itself, listening to the musical rhythm of the hopper beating time to the heavy rumble and the splash. Old Bond’s eye never moved from her.
+Sometimes she went round up the steps to the edge of the black pool in the rickyard, and gazed down into the dark water. If she stayed there too long old Bond used to come up after her and say, “Now, miss, your uncle will be a-wanting of you.” He did not like her to look earnestly down into the pool. There is an old country superstition that if you gaze too long and too intently at water, ultimately it will draw you into it. Old Bond would not let her stay there long. Felise made no resistance, but went away whenever he wished.
+Once when she came she had three red roses in her hand; and, after looking awhile at the green wheel, presently she went quickly up to old Bond, and put the three roses into his hand. Before he could open his slow mouth to speak she was gone. The ploughboys used to say that if you wanted Luke to look at anything you must get someone with a lever to turn his head for him, as sailors turn a capstan.
+Bond never forgot the three red roses. “She be a lady, she be,” he said.
+He had drilled his under-worker into wheel-like regularity. The fellow had no volition; he minded the millstones, and the hopper, and the bins as if he had been a pear-tree cog himself in the machinery of the mill, while Bond shone at the doorway the day through.
+But in the evenings of summer this happy man shot rats, hiding himself behind a low rick of stubble near the black pool in the rickyard, so as to fire down upon them as they scampered across to his pigsties﻿—these were land-rats, ordinary rascals﻿—or thinning out the brown water-rats as they swam in the brooklet below the mill. Sitting on a log Bond waited so quiet, so patient, so still, that in the end the rats were no match for him. The most patient creature in the world is the toad, which will squat a whole day till he catches his fly. Bond was not one whit behind the toad.
+Every beast of the wood, or the hedge, or the burrow, over and above the beasts of the chase and of the warren, according to the ancient writers, is to be called “rascal.” Bond applied that term freely both to land and water rats, for the first took his barley-meal, and the second was forever drilling holes in the banks of the stream and wasting the water. He watched for them with the patience of relentless hatred. Ofttimes he sat there through the long stilly evenings of summer, till the solitary candle of the mill was lit and shone feebly forth upon the green wheel under him, casting vast, uncertain, and moving shadows on the wall and dam.
+Thus the miller of Glads Mill was a happy man, for he possessed an inexhaustible fund of stolidity. No nervousness and haste, no rushing to and fro, no worry and wear and tear; nor any aspiration deep and high after the beautiful or the true. No longing for any man’s applause; no sigh for the light in any woman’s eye. He was complete in himself, like a tree.
+If a man could select his fate, what better could he choose than this?
+To be in strong, good health; to have plenty of simple food and a never-failing appetite; to sleep like the wall of the mill; to feel no anxiety for wife or children; to labour for no ever-receding ideal of fortune or art; above all, to be content.
+See the thin fallen cheek of the man who labours with thought; see the brow from which the hair wears at the temples; see the dark rims beneath the eyelids; the stoop, the ever-increasing ailments that undermine the constitution. Compare these with the oaklike health of the stolid miller.
+Beauty﻿—what is beauty, forsooth? Form and colour; that is, surface only. Fortune﻿—what is fortune? Nothing is ever a pleasure or a real profit to him who has to labour for it. Truth﻿—you die in the pursuit, and the sea beats the beach as It did a thousand years ago.
+The stolid are alone happy. Yet there drops from the azure heaven a beam of light, and whomsoever that ray touches must follow it to the end, though cheeks grow pale, though shoulders stoop, though ache and pain increase. The path of the gods pursues beauty, but the stolid are alone happy.
+The miller existed, and in his existence﻿—in all the years the heavy wheel had rolled round, till now that streaks of grey appeared in his hair﻿—he had never known but one moment when a flash from the world of romance lit up the neutral tones of his life. This was when Felise put the three red roses in his hand. These were the only flowers planted in his path, but these had never faded.
+He never forgot the gift. Clad in immovable content, nothing could rouse any latent aspiration in his heart; but still he dwelt much upon these roses in his quiet mind, wondered about them, puzzled over the memory of them, tried to understand what they meant. There are some flowers that never die.
+
+===Chinese===
+
+格拉兹磨坊的磨坊主是个快乐的人。小费丽丝（Felise）童年时在村子四周闲逛，多少次驻足聆听那大水轮的轰隆声，偷偷打量磨坊主那雪白的半截身影——他正倚在半门上！如今这样的门已很少见了，要想让人明白磨坊主的姿势，几乎得先解释一句：所谓半门（hatch），是分成上下两扇关合的门。上扇可以敞开通风，下扇关着；磨坊主便把双臂搭在下扇的顶上，稳稳地朝外凝望。这个姿势，是磨坊主们世世代代相沿的择定之姿。
+格拉兹磨坊的磨坊主卢克·邦德（Luke Bond）很少以别的姿势见人。他大半天都待在那儿，一直待到夜深，很少下到村里去。他矮胖结实，红头发，宽脸盘，两条胳膊、一副肩膀和那颗大脑袋把门洞的上半截塞得满满的。
+村里的年轻人把数不清的木头木脑的俏皮话劈头盖脸浇到他身上；他们把他比作雾里升起的月亮；有时冲他喊「日落啦」；他们还声称，天黑的傍晚，就上他那儿借他红脑袋的光来看表。老邦德从不动一丝声色；他照旧升起，落下，在门洞里放光，比天上所有明灯都沉着。
+小费丽丝偷偷看他，几乎有些怕；后来见一条狗从门前经过而他并没有伤害它，才渐渐壮起胆子，敢站到大水轮旁边去了。
+上面深黑水潭里蓄积的水力推动着那长满青苔、水淋淋的水轮一圈圈滚转，她脚下的大地在颤抖，轮下溅起的水沫在轮圈脚下泛着白。
+从水轮上方黑墙上一道窄窗——形如箭孔——里，飘出一种摸不着的面粉微尘，落在青草、常春藤和蓝色的婆婆纳花上，也落在费丽丝的外衣上。坚硬的下磨石细密而不留情面地碾磨着，麦子磨成的白粉飘散到空气里。
+她常常一站就是半个钟头，望着绿轮盘自转不息，听那料斗合着重重的轰隆声与泼溅声打拍子，节奏如乐。老邦德的眼睛从不离开她。
+有时她绕上台阶，走到草料场那黑水潭边上，俯望幽暗的水。若是待得久了，老邦德就会跟上来对她说：「好了，小姐，你叔叔该找你啦。」他不喜欢她盯着潭水出神。乡下有种古老的迷信：若是盯着水看得太久、太专注，水到头来就会把你吸进去。老邦德不愿让她在那儿久留。费丽丝从不违拗，他什么时候叫走，她就什么时候走。
+有一回她来时手里拿着三支红玫瑰；望了一会儿绿轮盘之后，她快步走到老邦德跟前，把三支玫瑰放进他手里。不等他那张慢吞吞的嘴张开说话，她已经跑远了。庄稼汉们常说，你要想让卢克看什么东西，得找个人拿撬棍替他扭过头来，就像水手绞动起锚机那样。
+邦德永远忘不了那三支红玫瑰。「她是位贵小姐，真是。」他说。
+他把他的下手调教得像水轮一样规规矩矩。那家伙全无主见；他照管磨石、料斗和粮箱，仿佛自己就是磨坊机器里的一枚梨木齿轮，而邦德则整天在门洞里放着光。
+可到了夏日傍晚，这个快乐的人便打起老鼠来。他藏身在草料场黑水潭旁一个矮矮的麦秸垛后面，朝那些窜向猪圈的耗子开枪——那是些旱老鼠，寻常的宵小之辈——或是朝磨坊下面小溪里游水的棕色水老鼠放几枪，替它们减减员。邦德坐在一段木头上守候，那样安静，那样耐心，那样纹丝不动，到最后老鼠们根本不是他的对手。世上最耐心的生物是蟾蜍，它能蹲上一整天，直到逮住那只苍蝇。邦德比蟾蜍不差分毫。
+照古书上的说法，猎兽与圈兔之外，凡林中、篱下、穴里的野兽，统统该唤作「宵小」。邦德把这个称呼大方地加在旱老鼠和水老鼠头上，因为前者偷他的大麦粉，后者则没完没了地在溪岸上钻洞、糟蹋水。他以毫不容情的仇恨所特有的耐心守候它们。他常常在夏日漫长而寂静的暮色里一坐到底，直到磨坊里那支孤烛点起，微弱地照在脚下绿色的水轮上，在墙坝上投下巨大、游移而晃动的影子。
+就这样，格拉兹磨坊的磨坊主是个快乐的人，因为他拥有一笔取之不尽的木然。没有焦躁与匆忙，没有奔来跑去，没有忧愁与损耗；也没有对美或对真深沉高远的渴慕。不渴望任何人的喝彩；不为任何女人眼中的光而叹息。他自足于自身，像一棵树。
+倘若人能挑选自己的命运，还有什么比这更好的选择呢？
+有强健的好体格；有充足的粗茶淡饭和永不衰退的胃口；睡得像磨坊的墙一样沉；不为妻儿牵肠挂肚；不为那永远后退一步的财富或艺术的理想而操劳；最要紧的，是知足。
+瞧瞧劳心者的两颊怎样瘦削下陷；瞧瞧鬓角怎样磨秃了头发；瞧瞧眼睑下的黑圈、佝偻的身形，还有那日渐增多、掏空身子的病痛。拿这些同木然磨坊主橡树一般的健康比一比吧。
+美——美又算得了什么？无非形与色；也就是表面罢了。财富——财富又是什么？凡是得劳神费力去挣的东西，从来就算不上乐趣，也算不上真正的益处。真理——你追逐至死，海浪拍岸，依旧同千年前一样。
+唯有木然者独享快乐。然而碧空之中自会垂落一缕光，凡被那道光触到的人，就必须随它走到底，哪怕面色苍白，哪怕双肩佝偻，哪怕病痛与日俱增。众神之路追寻的是美，但唯有木然者独享快乐。
+磨坊主活着；在他活着的岁月里——在那沉重的轮子一年年滚转、直到如今他头发里现出几缕灰白的岁月里——他只经历过一个瞬间，传奇世界的一道闪光照亮了他那平淡的生活底色。那就是费丽丝把三支红玫瑰放进他手里的那一刻。这是他一生路上仅有的几朵花，而这仅有的花从不曾凋谢。
+他从未忘记那份馈赠。他裹着一层纹丝不动的知足，什么也唤不起他心底任何潜藏的向往；但在他那安静的心里，他仍常常想起这几支玫瑰，为它们纳闷，为这份记忆苦苦思索，想弄明白它们意味着什么。有些花是永不凋死的。
+
+### IV / 四
+===Original===
+
+The miller did not shoot the rascal rats on Sundays; but habit led him one Sunday evening to take his place on the log by the stubble-rick. It was thus he became conscious that some other creatures besides rats were about, and stealthily shifting himself along the log till he could see round into the rickyard﻿—between the rick and an elder-bush﻿—he watched them without difficulty.
+Mary Shaw and Abner Brown had made this retired spot their trysting-place. As a rule, people in the dusk of the evening rather avoided the neighbourhood of the deep and dangerous mill-pool. This suited them very nicely, and here they spent an hour or so on Sunday evenings in amorous converse.
+Miller Bond did not interfere or spoil the game; in a rude sort of way he rather liked to see it, never having had experience in this line. Nor did he spy on them at all in the spy’s spirit; he looked occasionally, grinned, and said nothing to anyone.
+There was scarce another man in his condition in the hamlet who would have been as kindly as this. Had anyone else discovered the lovers, there would have been some horseplay, some trick or other played upon them. The discreditable knaves who loiter about hamlets on Sundays, often make it their especial business to watch those who go off in couples, to track them secretly, and presently annoy them. It is difficult to imagine a practice more low.
+Miller Bond chuckled and said nothing. He chuckled first at the loving passages, and secondly because Polly Shaw had rather the character of a prude﻿—not a common character in hamlets. Prude is not exactly the word; she was not a coquette then, and she bore a stainless reputation.
+You might on a Sunday see Mary coming down the road, dressed in her best (and she dressed very well, having caught the idea of it from Felise), with her parasol in her hand, swinging it like a walking-stick, so that the tip just touched the grass at the side, tossing her proud little head disdainfully as the hamlet lads made loud remarks on her personal appearance.
+A very pretty, plump, merry little girl she looked; the pink of neatness, with her laughing eyes and rosy cheeks, her hair so cleverly arranged, and a silver brooch﻿—real silver (Felise’s present)﻿—at her neck, and an air as much as to say, “I’m Mary Shaw; you may laugh, and I will laugh with you, but none of your coarse jests for me. Hands off!”
+It had always been “hands off” with pretty Polly Shaw.
+A hamlet girl of the cottage order has a rude ordeal to go through as she enters her teens, and few of them succeed in preserving their modesty, not to mention their reputation.
+One harvest, not long before Mary entered service at Mr. Goring’s, she was tying up sheaves in the wheatfield, and happened to be quite alone. By-and-by Mr. Robert Godwin walked up, and without any preamble or preliminary courting made her a dishonourable proposal, at the same time holding out his hand on which glittered a silver sixpence. Always the miser.
+Polly snatched up a reaping-hook that was lying near and cut at him; it was only by jumping aside that he escaped a fearful gash. He swore at and threatened her with the law for assault, but of course nothing came of it. He never spoke to her again, but he did not forget or forgive.
+A rejected lover has the quickest of eyes, second only to those of a jealous woman; and long afterwards Robert Godwin was the only one who suspected Mary Shaw and Abner Brown. From that hour he determined the old couple should be turned out, in order to injure Mary’s prospects as much as possible. He knew there was no other cottage available for them in the hamlet: they could be married and go home there; but if that was shut to them, their future was gloomy and uncertain.
+Shaw’s mother, when the girl told her of the incident in the wheatfield, severely rebuked her for being such a fool, and missing such a chance. Measter Godwin had heaps of money; she might never catch such a one as he again.
+The mother, in fact, would gladly have sold her daughter. All she expressed indignation about was the sixpence.
+These morals are born of generations of cruel poverty, and they are perpetuated by the brutal modern system which leaves for the worn-out labourer or labourer’s wife no refuge but the workhouse or the grave. Workhouse and grave lower in the distance all their lives, as a cloud lowers on the horizon. They snatch, therefore, at any means of present enjoyment﻿—drink, or worse; why not? They have no hereafter on earth; no age of ease and comfort. “Hang it, let’s take what us can!” is their maxim.
+Some will say, I suppose, that I am painting Robert Godwin in too black colours, and that to be true to nature he ought to have one redeeming trait.
+This is one of the special cants of the nineteenth century. A drunken blackguard navvy or low seaman stabs his woman, then he begs for a lock of her hair. An extraordinary brute﻿—extraordinary even among a collection of brutes﻿—the other day took up a heavy hammer and smashed his own children on their mother’s breast; but as some redeeming trait﻿—some redeeming cant﻿—was found in his character, he was reprieved from the gallows. A bank secretary steals thousands of pounds which people had deposited for safety; when he is in prison he begs that they will not confiscate his sister’s property. I fail to see anything redeeming in it; it seems to me the most infernal humbug.
+Robert Godwin had no such redeeming trait, and to my idea that was the best thing about him﻿—he was no hypocrite. He was absolutely without any redeeming trait.
+He was simply true to his nature. Nor was there anything exceptionally bad in his proffer to Mary Shaw; it in no degree stamped him as unusually evil; it was only what others do. Of course that makes it no better; still this is the real state of things. Such proffers are made every day of the year by the dozen to such poor girls, both by the rich and by those in their own rank of life. Mary herself had had five or six from various individuals. If you had explained to Robert Godwin that he had done a very wicked thing he would have been unfeignedly surprised, for he had never seen it in that light.
+Mary was really a good girl, incapable of baseness. She was not to be bought or tempted; but she loved with all her heart, and she had a very warm, generous, affectionate heart. Big, broad-chested, loyal Abner and pretty Polly Shaw made in every way a desirable couple.
+He was always in the garden, Polly was always running in and out; it was no wonder the flame was communicated to the tinder. Mr. Goring, full of his trees and his philosophies, never noticed it. Felise, dreaming of Martial, never noticed it; but the colourless eye of Robert Godwin﻿—the rejected﻿—saw it, and hated Abner.
+After a time Miller Bond made another discovery while engaged with these rascal rats, and this was that a second individual occasionally met Mary Shaw in the rickyard by the mill-pool. Mary was frequently sent down into the hamlet; she had always the excuse of calling for a minute on her mother if she wished to run out after work was over, and Felise never said no. So she had plenty of opportunities.
+Who this second man was, Bond did not know; he had so long been isolated at the mill that he knew scarcely any except those who lived in the hamlet, or sent their corn to be ground. It was a gentleman evidently﻿—a gentleman who whispered with Mary Shaw for a few minutes, and gave her silver money, and sometimes stole a kiss, Mary not making much resistance. Why should she? What’s in a kiss unseen?﻿—a gentleman, too.
+Miller Bond said nothing, but was careful how he fired at the rats not to disturb this pretty little comedy in the rickyard.
+It was Martial Barnard who met Mary Shaw in the rickyard, and his object was to learn beforehand the best opportunities of studying the Picture.
+Martial had found it difficult to study the Picture because of Felise’s uncertain movements, so that he seldom knew where or when to waylay her. By making friends with Felise’s maid﻿—not a difficult task to a handsome young gentleman free with his silver﻿—he managed to discover what Felise was likely to do, and where she would probably walk on the following day; information which Mary extracted by sly questions from her unsuspecting mistress.
+Mary was only too delighted to play her part in helping Felise to a lover. In her opinion so beautiful a young lady, and so kind and nice and unaffected, ought to have had several long before now. She was really happy in the idea that she was furthering her dear mistress’s interest, for of course she put down Martial as a lover; she could not have understood the fine divisions which Martial had drawn in his mind.
+She only wondered why Martial, who was not at all shy with her, did not follow up his lady boldly and openly; that was her idea of making love, following up, and it was not a bad one.
+Mary, however, was shrewd enough not to tell Martial of Felise’s morning visits to Robert Godwin’s, thinking that she might cause mischief; for Mary, who had hitherto believed her mistress heart-whole, could not at all understand these visits. Felise quite threw out her calculations by suddenly going into Maasbury (to the silversmith’s), and the result was that on that day Martial missed seeing the Picture, which was the cause of his lack of good-humour when Abner gave him the note about Ruy at his porch.
+
+===Chinese===
+
+磨坊主星期天不打那些宵小老鼠；但一个星期天的傍晚，习惯还是把他引到了麦秸垛旁那段木头上。就这样，他察觉到附近除了老鼠之外还有别的活物。他悄悄地沿木头挪动身子，直到能望进草料场——望到草垛和一丛接骨木之间——毫不费力地盯住了他们。
+玛丽·肖（Mary Shaw）和阿布纳·布朗（Abner Brown）把这个僻静角落当成了幽会之地。一般来说，暮色四合时，人们都躲着那又深又险的磨坊水潭远远的。这正合他们的意，星期天傍晚，他们就在这里卿卿我我地消磨个把钟头。
+磨坊主邦德没有去搅黄这场好戏；以他那粗人的方式，他倒挺爱看，因为他这辈子没沾过这种事的边。他也绝无窥探者的那种心思去偷窥；偶尔望上一眼，咧嘴一笑，对谁也不提一个字。
+村里他这号人里，难得有第二个这么厚道的。换了别人撞见这对恋人，总要搞点恶作剧，耍点什么捉弄的花样。那些星期天在村里游荡的下流坯子，常常专以盯梢成双成对的人为业，偷偷跟踪，随即上前纠缠搅闹。再难想象比这更下作的行径了。
+磨坊主邦德暗自好笑，什么也不说。他先是为那些恩爱光景发笑，其次是因为波莉·肖颇有几分假正经的名声——这在小村子里可不多见。假正经这词也不尽确切；她并非卖弄风情之人，名声白璧无瑕。
+星期天你可以看见玛丽沿着大路走来，穿着她最好的衣裳（她穿得很有品味，这讲究劲儿是从费丽丝那里学来的），手里拿着阳伞，像挥文明棍一样甩着，伞尖恰好擦过路边的草；村里的少年们大声品评她的模样，她便把那颗骄傲的小脑袋不屑地一扬。
+她看上去是个十分标致、丰润、快活的小姑娘；干净利落到极点，笑盈盈的眼睛，红扑扑的脸蛋，头发梳得精巧，颈间别着一枚银胸针——真银的（费丽丝送的）——那副神气仿佛在说：「我是玛丽·肖；你们笑，我可以跟着你们笑，粗俗的玩笑可别冲我来。放规矩点！」
+漂亮的波莉·肖向来都是「放规矩点」。
+村里穷人家的姑娘一进十几岁，就要经历一场粗野的磨难，能保住清白之身的寥寥无几，名声就更不必说了。
+有一年收获季，就在玛丽进戈林（Goring）先生家帮工前不久，她正在麦田里捆麦捆，四下恰好无人。不多时，罗伯特·戈德温（Robert Godwin）先生踱了过来，开场白没有，事先的殷勤也没有，径直向她提出了一桩见不得人的要求，同时伸出手来，掌心里一枚银光闪闪的六便士。守财奴本色。
+波莉抄起旁边放着的一把镰钩就朝他砍去；他闪身一跳，才躲开一道可怕的口子。他咒骂她，扬言要以伤害罪告她，当然最后不了了之。他再没同她讲过话，却也没忘记，更没原谅。
+求欢被拒的人眼尖无比，仅次于妒火中烧的女人；此后许久，只有罗伯特·戈德温一人疑到了玛丽·肖和阿布纳·布朗头上。从那一刻起，他就打定主意要把这老两口撵走，好叫玛丽的前途尽可能地毁了。他知道村里再没有别的小屋可供他们安身：他们本可以成了亲，搬回去住；可这条路一旦堵死，他们的将来便灰暗难料。
+肖家老娘听了女儿讲麦田里的事，反倒痛骂她是傻瓜，白白错失这样的机会。戈德温老爷有的是钱；这样的人，她这辈子未必再碰得上第二个。
+做母亲的，其实巴不得把女儿卖了。她唯一愤愤不平的，只是那六便士。
+这样的道德观，是一代代残酷贫困生出来的，而那个把累垮的劳工或劳工之妻逼到除济贫院和坟墓之外无路可走的野蛮的现代制度，又使它绵延不绝。济贫院和坟墓像天边压顶的乌云，笼罩他们一生。所以他们抓住眼前能到手的任何享乐不放——喝酒，或者更糟；为什么不呢？他们在人世间没有将来；没有安逸舒适的晚年。「管他妈的，能捞就捞！」是他们的信条。
+想必有人会说，我把罗伯特·戈德温涂得太黑了，要合乎真实人性，总该给他添一笔可取之处。
+这是十九世纪特有的伪善之一。喝醉的挖土工恶棍或下等水手捅了他的女人一刀，转过头来又讨她一缕头发。前些日子有个出格的畜生——即便在一窝畜生里也出格——抡起大铁锤，当着母亲的面砸死了自己的孩子；可因为从他品性里找出了什么可取之处——什么可取的伪善——居然免了他上绞架。银行秘书偷了人家存进来求安稳的成千上万英镑；进了监狱，又恳求别没收他妹妹的财产。我看不出这里面有任何可取之处；在我看来，这是最恶毒的伪善。
+罗伯特·戈德温没有这类可取之处，在我看来，这倒是他身上最好的一点——他不做伪君子。他完全没有一丝一毫可取之处。
+他不过是率性而为罢了。他对玛丽·肖的那番提议也没有什么格外歹毒之处；丝毫不能说明他恶得出奇；不过是别人都在做的事。这当然不能给那件事减轻半分罪过；但实情便是如此。这样的提议，一年到头每天都有人成打成打地向这类穷姑娘提出来，提的人既有阔人，也有她们本阶层的人。玛丽自己就从各色人等那里领教过五六回。倘若你向罗伯特·戈德温指出他干了件极缺德的事，他会由衷地吃惊，因为他从来不曾往那处想过。
+玛丽实在是个好姑娘，干不出卑贱的事。她收买不动，诱惑不动；但她一心一意地爱着，而且她有一颗非常火热、宽厚、多情的心。高大、宽胸膛、忠心耿耿的阿布纳和漂亮的波莉·肖，从哪方面看都是天造地设的一对。
+他成天在园子里，波莉成天跑进跑出；火苗蹭上引火物，一点就着，毫不足怪。戈林先生满脑子是他的树木和他的哲学，从没留意。费丽丝一心梦着马夏尔（Martial），从没留意；倒是求欢被拒的罗伯特·戈德温那只无神的眼睛看在眼里，恨上了阿布纳。
+过了一阵，磨坊主邦德在收拾那些宵小老鼠时又有一桩发现：偶尔还有第二个人到磨坊水潭边的草料场来会玛丽·肖。玛丽常被打发到村里去办事；活儿干完想溜出去，她永远有个借口——去看娘一分钟，而费丽丝从不说不。所以她的机会多得很。
+这第二个人是谁，邦德不知道；他在磨坊独处太久，除了村里住户和送谷子来磨的，几乎谁也不认得。看得出是位绅士——这位绅士同玛丽·肖咬几分钟耳朵，给她银币，有时还偷个吻，玛丽也不怎么抗拒。她抗拒什么呢？无人看见的吻又算得了什么？何况还是位绅士。
+磨坊主邦德什么也不说，只是朝老鼠开枪时小心翼翼，不打扰草料场里这出可爱的小喜剧。
+到草料场来会玛丽·肖的，正是马夏尔·巴纳德，他的目的，是预先打听研究那幅「画」的最佳时机。
+马夏尔一直觉得研究那幅「画」很难，因为费丽丝行踪不定，他很少知道该在何处何时守候她。同费丽丝的女仆交个朋友——对一位出手大方的年轻漂亮绅士来说算不得难事——他就摸清了费丽丝第二天大概要做什么、可能去哪里散步；这些情报，是玛丽用狡黠的盘问从毫无戒心的女主人那里套出来的。
+玛丽乐于在帮费丽丝找个情人这件事上尽一分力，高兴还来不及呢。在她看来，这样一位美丽的小姐，这样和气、可亲、不做作，早该有过好几个情人才对。想到自己在成全亲爱的女主人的好事，她真心欢喜，因为她自然把马夏尔当成了情人；马夏尔心里划下的那些微妙界限，她是无论如何理解不了的。
+她只是纳闷，马夏尔同她在一起毫不害臊，怎么不干脆大大方方去追他的心上人；在她看来，求爱就该穷追不舍，这主意倒也不坏。
+不过玛丽精明得很，没有把费丽丝早晨去罗伯特·戈德温家的事告诉马夏尔，怕惹出乱子；因为玛丽一直相信女主人心里干干净净，全然不明白这些拜访是怎么回事。费丽丝突然进马斯伯里（Maasbury）城里去（去了银匠铺），把她的算盘全打乱了；结果那天马夏尔没看成那幅「画」，所以阿布纳到门廊把关于鲁伊（Ruy）的字条交给他时，他才没好气。
+
+### V / 五
+===Original===
+
+“If I was to tell you something now,” said Mary Shaw, as she brushed Felise’s hair one morning, “should you be very angry?” blushing scarlet all over her neck, and even partly up her forehead as she spoke.
+“You’ve a sweetheart,” said Felise, laughing at the blush which she saw reflected in the mirror. “I can see it in your face.”
+“Well, perhaps,” said Mary; and, encouraged by her mistress’s smile, went on to tell her by little and little of her engagement to Abner.
+“How sly you have been!” said Felise; “and no one ever suspected you.”
+“I didn’t know how you would like it,” pleaded Mary; and, the confession over, went on to explain the trouble they were in, and to beg Felise’s help.
+If Abner’s aged parents were turned out of the cottage there would be no possibility of Mary’s marriage with Abner, for he would have no home to give her.
+A separate home was out of the question﻿—it could not be got; the utmost they (or other village lovers) could expect was to live with the parents of bride or bridegroom. At Abner’s home there was room; at Mary Shaw’s there was no room. The Shaw cottage was very small, and fully occupied by her own parents, an aged uncle who had a sort of right to reside with the family, and a crippled cousin (a girl). No place could be found for a fresh couple.
+Once old Abner and his wife were turned out of doors, and their hope of future union dissolved altogether. There was no other home for them. Abner might get a bed somewhere, or he could sleep in a tallet (the room over a stable), but cottage there would be none for wife or children.
+So bitterly does the scarcity of homes weigh on the labouring class in the country﻿—a scarcity consequent upon the fact that almost all existing cottages belong to the landowners. Labourers are not able to erect houses for themselves, chiefly because they cannot get the land for the purpose. The few square yards necessary to put a cottage on are inaccessible, no one will sell them such a plot, most waste places have long since been claimed, and squatters are warned off those that remain.
+The policy of landowners (or landowners’ agents) has for many years been directed to keep down the population, or rather so to manage it as to retain control over it. There has been a strong current setting against the small proprietor, who has not been permitted to come into existence. No man has been allowed to settle in a parish unless under the immediate thumb of the landowner or his tenants.
+Now Abner was in ill-favour with the steward, and there was no chance for him.
+Already solicitous enough for the poor old man and his wife, Felise became still more anxious when she understood how Mary’s future was concerned. She could not think what to do; she had already applied to Robert Godwin, and been firmly, almost rudely denied.
+Mary now came to the pith of her communication. Old Abner Brown was under the impression that if he could but see the Squire in person, he should succeed. The old man dwelt much upon the familiar intercourse he had held with the Squire’s grandfather in the olden times, when the distinction between the cottage and the mansion was not so sharply drawn.
+He had had small “deals” with the old Squire; he had run beside the pony when the present Squire’s father was learning to ride; he had worked half a century ago in the gardens attached to the mansion at Maasbury. If he could but see “t’Squire” face to face and speak with him, he felt sure he should not be turned out of his cottage and garden.
+To Felise, unlearned in the ways of the world, this seemed reasonable, and she went at once to Mr. Goring, to ask him how best they could obtain an audience of “t’Squire.”
+Mr. Goring, in snowy shirtsleeves, was sitting under his favourite russet apple-tree, taking his luncheon, which consisted of fruit, bread, and a little Burgundy in a tall old glass. From that spot there was a pleasant glimpse﻿—not a view﻿—a glimpse of the meadows which came up to the orchard fence.
+He laughed at the idea of “t’Squire” taking into account the services old Abner had rendered to his grandfather. Besides, he would be in London, as Parliament was sitting﻿—no, on second thoughts, he remembered Cornleigh Cornleigh, Esq., was at home pending some political proceedings in contemplation, of which more presently. The man was at home, and could be seen every Wednesday﻿—this was Wednesday﻿—about noon in the justice-room at The House.
+He sat there when at home to administer the law upon rogues and vagabonds﻿—such offences as could be dealt with by one magistrate; the petty sessions being held once a fortnight. It would be easy to see him there, and old Abner no doubt could make his application as soon as the rogues were disposed of; but it was perfectly useless.
+Felise wished to try﻿—Mr. Goring would not say he did not mind her trying, and yet he did not say she should not. In truth, any application to such a person was distasteful to him; yet there was the incontrovertible fact of his being in authority, and no one else could save poor old Abner from his doom. While Goring hesitated, Felise ran and ordered the pony-carriage, and sent Shaw down to tell the old man she would call for him in ten minutes.
+Mr. Goring sat by his luncheon, which was now unheeded, and heard the pony-carriage go rattling down the road. The glass of Burgundy was untouched﻿—a wasp came to the fruit upon his plate.
+This was one of the bitter moments of his life, bringing home to him his impotence to do good. Had he bustled about in the world, perhaps by this time he would have made sufficient money to enable him to carry out his wishes. How easily a cottage might have been built had he but had a hundred and fifty pounds at his disposal!
+He had neglected to struggle with the world, and the world was his master. He had retired out of the dust of the battle, weary of the selfishness, the sham, and cant. As a result, in the midst of his peaceful trees, he was powerless. He had not even made political capital of his views, and had no circle of friends to back him up.
+If anyone elects to dwell with himself alone in a garden planted with his own trees, and a mind stocked with his own ideas, he must suffer this deprivation.
+It was not the first time he had felt this; but he thought he had shut out the world behind his trees, and behind his own advancing years. Now he found he had not done so.
+Meditating thus the wine became tasteless, the fruit sour; his trees appeared but timber, the meadow only grass﻿—the idea, the thought, the fancy was gone from all. Had he then wasted upon these the mind that should have been devoted to his fellow-creatures?
+One thing he determined upon; he would no longer remain silent. He would make the wants and the sufferings of these poor people known; he would appeal to old friends whose letters had ceased to reach him these twenty years; he would stir, and act, and speak as well as dream among his flowers and trees.
+
+===Chinese===
+
+「俺要是这会儿告诉您一件事，」一天早晨，玛丽·肖（Mary Shaw）一边替费丽丝（Felise）梳头，一边说，「您会不会很生气？」她说着，脖子红得透亮，连额头上也红了一片。
+「你有心上人了，」费丽丝说，她从镜子里瞧见那片红晕，不由笑了，「我从你脸上就看得出来。」
+「嗯，兴许是吧。」玛丽说；得了女主人一笑的鼓励，便一点一点把自己同阿布纳（Abner）订亲的事说了出来。
+「你这事瞒得可真紧！」费丽丝说，「竟没有一个人起过疑心。」
+「俺不知道您会不会乐意。」玛丽辩解道。交了底之后，她又接着讲起两人眼下的难处，恳求费丽丝相帮。
+若是阿布纳年迈的双亲被从小屋里赶出去，玛丽同阿布纳的亲事就断无指望了，因为他将没有家可以安顿她。
+另立门户想也不用想——根本办不到；他们（或是村里旁的恋人）所能指望的极限，便是同新娘或新郎的父母住在一处。阿布纳家里有地方；玛丽·肖家里没有。肖家的小屋极窄小，早已住得满满当当：她自己的爹娘，一位按老理儿有权跟着过活的老伯父，还有个瘸腿的堂妹。再也腾不出地方安插一对新婚夫妻了。
+老阿布纳夫妇一旦被扫地出门，两个年轻人日后成家的指望也就全然化空。此外再没有别的家可去。小阿布纳兴许能在什么地方讨个床位，或是睡在马厩顶上的小阁楼里，可要妻子儿女有个屋檐，就断断不能了。
+住房的匮乏就是这样沉重地压在乡下劳作阶层的身上——这匮乏，根子在于现存的农舍几乎全都归地主所有。雇工们无力自己盖房，主要因为他们弄不到盖房的地皮。盖一座小屋所需的那寥寥几码地，对他们来说高不可攀；没有人肯卖给他们这样一块地；荒地大多早被人占了去，剩下的一点，私自落脚的人也会被撵走。
+多年以来，地主们（或其代理人）的方针，就是压住人口——或者不如说，把人口管得服服帖帖，牢牢攥在手心。一股强大的潜流始终与小地产主作对，小地产主压根儿不许诞生。谁也别想在一教区里落脚安家，除非直接匍匐在地主或其佃户的拇指之下。
+偏巧阿布纳又不讨地产管家的欢心，半点指望也没有了。
+费丽丝本就为可怜的老两口忧心，待明白这事还牵着玛丽的终身，愈发焦灼起来。她想不出办法；她已经求过罗伯特·戈德温（Robert Godwin），却被一口回绝，几乎可以说是不留情面。
+玛丽这才说到正题。老阿布纳·布朗（Abner Brown）认定，只要能当面见到老爷，事情就成了。老头儿念念不忘从前同老爷祖父的那份交情——那时节，茅舍与高门大宅之间的界线还不曾划得这样分明。
+他同老老爷做过几桩小小的「买卖」；如今这位老爷的父亲学骑马那阵子，他还在旁边牵着小马跑；半个世纪前，他在马斯伯里（Maasbury）宅邸的园子里做过工。只要能同「老爷」面对面说上话，他笃信自己决不会被从小屋和园子里赶出去。
+费丽丝不谙世事，倒觉得这话在理，便立刻去找戈林（Goring）先生，问怎样才能求见「老爷」。
+戈林先生只穿着雪白的衬衫，坐在他心爱的那棵赤褐苹果树下用午饭：几样水果、面包，还有高脚老杯里的一点勃艮第。从那个位置可以望见草场——算不上景色，只是一瞥——草场一直延伸到果园的栅栏边。
+听到「老爷」会念及老阿布纳当年侍奉他祖父的功劳，他不由失笑。再说，老爷眼下该在伦敦——议会正开着会——不，再一想，他记起来了：康利·康利乡绅（Cornleigh Cornleigh, Esq.）正在家里待着，为的是正酝酿中的某桩政治举动，此事且待后文分解。这位老爷在家时，每逢星期三——今天正是星期三——正午前后都在府邸的执法房里见人。
+他在家时便坐在那里，对流氓无赖们发落王法——尽是些一名治安法官就能了断的案子；轻罪法庭每两星期开庭一回。要在那儿见他并不难，等那帮流氓发落完了，老阿布纳无疑就可以上前陈情；但这完全是白费功夫。
+费丽丝想试一试——戈林先生不肯说自己不介意她去试，可也不说她不该去。说实话，向这样一个人求告，他打心底里厌恶；可事实明摆着，此人大权在握，除了他，谁也救不了可怜的老阿布纳，使他免于厄运。戈林还在迟疑，费丽丝已经跑去吩咐套小马车，又打发肖家人去告诉老人，说十分钟后就去接他。
+戈林先生坐在没人再理会的午饭旁，听着小马车豁啷啷地顺着大路远去。那杯勃艮第一口没动——一只黄蜂落在他盘中的水果上。
+这是他一生中最苦涩的时刻之一，让他痛感自己行善无力。倘若他当年在尘世里奔走营营，此刻也许早已挣下足够的钱，好随心行事了。只要手头有150英镑，盖一座小屋岂非易事！
+他懒得与世相争，如今世界便做了他的主人。他早已退出战场的尘烟，厌倦了自私、虚伪与道貌岸然。结果，安坐在静谧的树木中间，他却无能为力。他甚至不曾把自己的见识变成政治资本，也没有一班朋友替他撑腰。
+谁若甘愿独居在一座亲手栽满树木的园子里，守着一脑子自己的思想，就得承受这种缺憾。
+这样的滋味他不是头一回尝到；只是他原以为，树墙挡住了尘世，自己的迟暮之年也挡住了尘世。如今他发现自己并没有做到。
+这样想着，酒变得寡淡，果子也酸了；他的树看上去不过是木材，草地只是荒草——意趣、思绪、灵光，都从这一切中消失了。他这一颗本该用来造福同胞的头脑，难道竟虚掷在这些东西上了么？
+有一件事他打定了主意：他不再保持沉默。他要让世人知道这些穷苦人的匮乏与苦难；他要向那些二十年来音信断绝的老友呼吁；他要在花草树木之间，不仅做梦，也要奔走、行动、发声。
+
+### VI / 六
+===Original===
+
+“I knowed there was something as I had to tell you,” said old Abner, crouched in the pony-carriage, his knees nearly touching his chin, and holding one of his sticks with both hands. “I knowed there was something when you called that day. But bless you, they won’t never turn I out of that there garden.”
+Entering the outskirts of the town they saw Mrs. Cornleigh Cornleigh, a shaven young cleric with her, just coming from a model farm-building. Felise glanced at her, half drew rein, hesitated, and drove on again. To appeal to a woman would in theory be the best proceeding, yet Felise did not do so. Something prevented her from making the attempt, partly perhaps the reluctance one woman feels to beg anything of another woman﻿—partly some recollection of the character Mrs. Cornleigh Cornleigh bore.
+A handsome woman, she had not the least beauty. Letitia Cornleigh Cornleigh possessed a good figure; a little full perhaps, but not so full as is usual at her age, for she had long passed forty. Indeed, an air of hard self-preservation was her most pronounced expression. She seemed, as you looked at her, to defy you and Time and all alike.
+Her features were small, well-cut, and regular; her teeth singularly good, and pearly; her hair pale yellow; her eyes a clear light blue, with long lashes. She had most of the groundwork and foundation of loveliness; she was handsome, yet without beauty. Perhaps it was her haughty boldness which repelled the observer﻿—the so haughty boldness which said, “I am so high, so irreproachable, I can say anything, do anything, go anywhere, because I am Letitia Cornleigh Cornleigh.”
+At a distance this expression was not seen; looked at, for instance, by gaslight from the balcony of a ballroom, Mrs. Cornleigh Cornleigh appeared superb. Could she have been painted from a distance she would have been pronounced an exceptionally handsome woman.
+This haughty, innocent boldness sometimes led to queer positions, as when she questioned the veterinary surgeon so closely respecting a horse they were examining as to put the poor man to the blush.
+Letitia was very clever, very clever; and it was quite understood that she was the ruler﻿—Cornleigh reigned, and Letitia governed. In fact, she had been selected (being almost dowerless) for this purpose, for Cornleigh’s parents and friends were aware that someone with a strong will was needed to guide him. So the marriage was negotiated, and everyone said, “What a good thing it was for Cornleigh! Wonderful woman of business! Capital thing for Cornleigh!”
+The phrase became established, and it was the regular thing to remark, whenever the improvements at Maasbury town were mentioned, or any allusion made to the family, “By the by, what a good thing it was for Cornleigh when he married Letitia! Capital thing for Cornleigh!”
+All the improvements which had straitened the old town, depriving it of its pleasant appearance and of its ancient freedom, sprang from Mrs. Cornleigh Cornleigh.
+With her, too, there came into existence a new law, especially applicable to and enforced in the country part of the estate; but whether this law originated with her, or from the swarm of shaven clericalism around her, was never quite clear. With her reign, at all events, it was first promulgated, and had since been carried out with the utmost severity. As she was undoubtedly the master-spirit at The House, popular opinion appeared in the right in attributing the execution﻿—if not the inception﻿—to Letitia.
+This statute ordained that if any cottage girl disgraced herself and became the mother of illegitimate offspring, forthwith the cottage was to be cleared of all its inhabitants. The girl, the parents, the grandfather, all and single who chanced to dwell within its walls were summarily cleared out, and denied any residence upon the estate. If the marriage ceremony had been performed﻿—however late in the day﻿—the matter was permitted to drop. If not, if it had been omitted﻿—no matter what the extenuating circumstances﻿—out they must turn, bag and baggage, young, middle-aged, and decrepit, to take their chance in the world.
+Punishment was thus dealt out in a retrospective manner to everyone, however remotely concerned, and might fall on four generations: on the helpless infant, the mother, her parents, and grandparents. It would be impossible to imagine anything more cruel, more unjust, more utterly inhuman.
+The cottage was simply cleaned out, as it might be for sanitary purposes during a plague, and the whole family swept as if with a broom from off the countryside.
+This inhuman and abominable law, surpassing all that transpires in the darkest places of Russia, was strictly enforced.
+The rulers at The House, whether the haughty lady or her shaven advisers, looked with such sacerdotal horror upon this inexpiable crime that nothing less than absolute extinction could suffice. The estate﻿—the lands of Cornleigh Cornleigh, Esq.﻿—must be made sweet and clean. Such horrible contamination must be removed from the surface of that part of the earth which he possessed.
+Village girls are exposed to great temptation, and have to go through a rude ordeal.
+Besides which they have feelings, these poor girls, and sometimes succumb to love; you would scarce believe it, would you? The scarcity of cottages, and the difficulty of obtaining possession of one, often put an almost insurmountable obstacle in the way of marriage, which obstacle is mainly due to the policy of keeping cottages under the tenant-farmer’s control for the supposed benefit of the estate. The House thus kept the population short of cottages, and then punished those who transgressed for want of a home of their own.
+This law had been put in force several times since Felise came as a child to Beechknoll, but she had never heard of it. No one ever spoke to her of such things. Something in the child’s aspect stilled the giddy tongues that gossiped so freely. To the woman grown, no one﻿—not even Mary Shaw, favourite as she was﻿—would have presumed to mention it. Her pure beauty surrounded her with a rampart across which no evil could penetrate.
+Feudal statutes of this kind still exist here and there, although this particular law is not common. Not only the law, but the power to make the law was the wrong in Mr. Goring’s opinion. Why should any one person possess the power to issue such a ukase? They do possess the power, and will do so while nine-tenths of each agricultural hamlet are at the absolute disposal of the proprietor of the soil.
+If the people lived in their own houses, however humble those houses might be, nothing of the sort would be possible. But they do not live in their own houses. All the efforts of generations after generations of Cornleigh Cornleighs have been directed to compel them to dwell in landowners’ houses, under the thumb of the tenant-farmer and the steward.
+It may be said, there is nothing to prevent a man living in his own house; but how can you build a house without land to put it on? How can you get that land if Cornleigh Cornleigh will not sell it to you?
+Cornleigh Cornleigh, Esq., had got the land.
+Felise glanced at the upright form of Mrs. Cornleigh Cornleigh, and decided not to appeal to her. She drove on to the lodge-gates, and asked there for the justice-room; at that word she was rudely told to go round to the back, and left to find her way to the back as well as she might. A passerby gave her the information﻿—he was a young man, and glad to assist beauty.
+They had to go round some distance and approach The House from another quarter up a long lane; but found a high iron gate across the lane, and had to wait till it pleased a woman to open it. Then it was a regulation that no horse or vehicle must pass farther; the pony-carriage had to be left there, just inside the gate, to fare as it might. Felise and her client went down the lane afoot; there was a wall twenty feet high each side.
+
+===Chinese===
+
+「俺就知道有件事得告诉您，」老阿布纳（Abner）说，他蜷在小马车里，膝盖几乎顶着下巴，两只手攥着一根拐棍。「那天您来叫俺的时候，俺就知道有事。可您放心，他们休想把俺从那园子里撵出去。」
+进了镇子边沿，她们望见康利·康利夫人（Mrs. Cornleigh Cornleigh），身边跟着一位脸到得精光的年轻教士，正从一座模范农舍里出来。费丽丝瞥了她一眼，勒了半勒缰绳，迟疑了一下，又赶着车往前去了。按理说，去向一位女人求告是再好不过的路数，可费丽丝没有这么做。有什么东西拦住了她：一半也许是一个女人不愿向另一个女人开口求恳的天性——一半是对康利·康利夫人为人的某些记忆。
+她是个标致的女人，却丝毫谈不上美。莉蒂西娅·康利·康利（Letitia Cornleigh Cornleigh）身段不错；或许略丰满些，但以她的年纪——她早过了四十——还算不上通常的那样发福。的确，她脸上最鲜明的，是一种硬邦邦的自我保全的神气。你望着她时，她仿佛在向你、向时间、向一切示威。
+她五官小巧、匀净、端正；牙齿出奇地好，珍珠一般；头发淡黄；眼睛是清澈的浅蓝，睫毛很长。可爱的大半根基和底子她都占全了；她标致，然而不美。也许正是她那股傲慢的无所顾忌令观者生厌——那股傲气仿佛在说：「我这么高不可攀，这么无可指摘，我什么话都可以说，什么事都可以做，什么地方都可以去，因为我是莉蒂西娅·康利·康利。」
+这副神气隔着距离便看不见了；比如从舞厅的包厢就着煤气灯望去，康利·康利夫人显得雍容华贵。倘若能隔着距离给她画一幅像，人们准会认定她是个格外标致的女人。
+这种傲慢而天真的无所顾忌，有时会把她引到尬尴的境地，比如有一回，她追根究底地问兽医他们查看的那匹马的情形，问得那可怜人脸都红了。
+莉蒂西娅非常精明，非常精明；人人心里都明白，当家的是她——康利坐朝，莉蒂西娅听政。事实上，她（几乎不带嫁妆）正是为这个被挑中的，因为康利的父母亲友都清楚，需要一个意志坚强的人来引导他。于是这桩婚事便议定了，人人称颂：「这对康利是多好的事啊！了不得的当家女人！康利的好福气！」
+这句话成了定评；每当提起马斯伯里（Maasbury）镇上的种种改进，或是稍稍谈及这家人家，人们照例要说一句：「说起康利娶了莉蒂西娅，真是天大的好事！康利的好福气！」
+老镇被勒得紧紧的那些「改进」——夺去了它宜人的面貌，也夺去了它古已有之的自由——全都出自康利·康利夫人之手。
+随她而来的，还有一条新法令，特别施行于庄园的乡村地界；但这法究竟是出自她本人，还是出自她身边那一群脸到得精光的教士派人物，始终无人说得清。无论如何，它是随着她的当政首次颁布的，此后一直雷厉风行。既然府里当家做主的无疑是她，把这条法令的执行——就算不是首创——归到莉蒂西娅头上，众口一词，倒也不冤。
+这法令规定：凡是村舍姑娘失身丢丑、生下私生子的，那村舍立即清空全部住户。姑娘、爹娘、祖父，凡碰巧住在那四面墙里的，一概即刻扫地出门，且不许再在庄园地界内栖身。倘若补行了婚礼——不论拖到多晚——这事便一笔勾销。若没有，若婚礼始终缺着——无论情有可原到什么地步——全家老小、中年的、老朽的，都得卷铺盖走人，到世上去自谋生路。
+惩罚就这样回溯性地落在每一个人头上，不管牵连多么逼远，能砸到四代人：无助的婴儿、母亲、她的父母、祖父母。再难想象比这更残酷、更不公、更全无人性的东西了。
+那村舍就那样被清了个空，仿佛瘟疫年间出于防疫的需要；一家人像被一把扫帚似的，从这片乡土上扫了出去。
+这条灭绝人性的可憎法令，连俄国最黑暗的角落里发生的事都比不上它的严酷，却被一丝不苟地执行着。
+府里的统治者们，不论是那位傲慢的夫人还是她那些脸到得精光的谋士，一看到这桩不可赎的罪便升起一股祭司般的恐怖，觉得非斩尽杀绝不能了事。这份产业——康利·康利（Cornleigh Cornleigh）先生的领地——必须弄得香喷喷、干干净净。这般可怕的污秽，必须从他所拥有的那一片地表上清除出去。
+村姑们受着极大的诱惑，要闯过一场粗野的难关。
+何况这些可怜的姑娘也是有感情的，有时还会屈服于爱情；你简直不肯相信，是吗？村舍稀缺，想弄到一处难上加难，这常常给婚姻造成一道几乎翻不过去的障碍，而这障碍，主要归咎于那套为了产业利益把村舍攥在租地农场主手里的规矩。府上就这样让百姓住不上房子，回过头来又惩罚那些因没有自己的家而失足的人。
+自打费丽丝小时候来到比奇诺尔（Beechknoll），这条法令已动用过好几回，可她从未听人说起。谁也不对她讲这类事。这孩子面相里有什么，能叫那些闲言碎语的轻狂舌头安静下来。等她长成了妇人，更没有人——连最受宠的玛丽·肖（Mary Shaw）也不例外——敢在她面前提起。她那纯净的美环绕着她，筑起一道壁垒，任何邪恶都渗不进去。
+这类封建法令至今仍各地零星存在，尽管这一条并不常见。在戈林（Goring）先生看来，错不单在这法令本身，更在制定法令的权力。凭什么某一个人就该握有颁布这样一道敕令的权力？他们确实握有这权力，而且只要每个农业村落十之八九的生计都任凭地主支配一天，他们就会继续握有下去。
+倘若人们住的是自己的房子，哪怕再寒酸，这类事也断无可能发生。可他们住的偏不是自己的房子。一代又一代康利·康利家族的全部努力，就是逼着他们住进地主的房子，捏在租地农场主和管家的手心里。
+也许有人会说，谁也拦不住一个人住自己的房子；可是没有一块地，房子往哪儿盖？康利·康利不肯把地卖给你，你又能上哪儿弄地去？
+地，都在康利·康利先生手里。
+费丽丝望了望康利·康利夫人那挺直的身形，决定不去向她求告。她驱车来到门房的铁门前，在那里打听问事房在哪儿；一听这话，便有人粗声粗气地叫她绕到后头去，路怎么走全由她自己摸。一个过路人给了她指点——是个年轻人，乐得为美人效劳。
+她们只得绕上好一段路，从另一头沿一条长巷走向府邸；却见一道高高的铁门横在巷中，只好等门里那位太太高兴了来开门。接着又有一条规矩：车马不得再往前走；小马车只好拤在门内，听天由命。费丽丝和她的委托人步行下了长巷；巷子两侧是二十英尺高的墙。
+
+### VII / 七
+===Original===
+
+The old man walked very slowly with two sticks, and paused each step to look about him. He was puzzled; he had not been into the town for years, and the place was so altered he did not know it.
+“Why, this lane,” he said presently, speaking in his own dialect which I translate, “used to be a public road, and that side was the park; it was all open then. What, won’t they let nobody go in the park, then? That side there was a row of big elms; they be cut down then, and that there wall builded. Well, to be sure! Where’s the church?” he asked, as they came to a turning. “Be he gone, then?”
+He had forgotten that he had heard all about the changes from others. To the very aged, as to children, to hear of a thing is very different to seeing it; they do not realise it till they see it.
+The church was gone, sure enough, and nothing left to mark the site; tombs, stones, all moved out of the way. It dated from the twelfth century, and was considered an architectural treasure; it was, too, pleasant to look at, with its ivy, the great elms adjacent, and the rookery in them, where the rooks in springtime caw, caw, and the jackdaws jack, jack, daw﻿—made such a noise to compensate for the silence of the dead under them.
+Wood-pigeons came to the elms sometimes; thrushes sang in the ancient gnarled hawthorns, old as the days of matchlocks; they came, too, to the walls of the old church for the ivy-berries. There were grey buttresses propping up the bank of the graveyard, and in these grey buttresses the blue tits had nests deep in the cavities. Old Abner minded taking a tit’s nest there when he was a boy﻿—seventy years ago.
+The church was gone; the graveyard clean dug away, buttresses and all; the elms down, and the site occupied by the various “offices” common to the precincts of a mansion.
+Letitia did not like the church﻿—that grey antiquity﻿—so near the drawing-room; there were funerals in churches, babies brought to be christened, and bells were rung. Besides, it obstructed that clear sweep which ought to be found round a mansion; in short, it was in the way: there could be no ring-fence while it stood there with the public road leading up to it.
+Her shaven advisers hailed the idea of removing it﻿—which entailed building a new one elsewhere﻿—with vast delight. To build a great new church was to them an immense profit﻿—the profit of the personal social influence which repays those who “labour” in these movements. Such is the secret motive in half the church restorations throughout the country﻿—the glorification of the “labourer” who sets all this afoot.
+Those who understand human nature will readily perceive that the town subscribed liberally to this work which was to deprive it of its chief feature, to shut up its park, and to close a valuable right of way.
+Many a painter had come to look at and sketch the ancient building. Therein reposed the entire history of Maasbury town. The births, the marriages, the deaths of six hundred years were enclosed in it like a casket. All the associations of the old families of the town were bound up in it.
+The children for hundreds of years had played in the park, gathering the buttercups, inhaling the fresh sweet air, building up their little frames with store of health.
+The open lane gave access to one side of the town﻿—the only access for vehicles without going round a long distance.
+To deprive themselves of these advantages the inhabitants subscribed most liberally; they held public meetings to give the necessary sanction to the enterprise; they signed petitions and memorials, and never ceased to agitate till it was accomplished. Nor were they satisfied till the very bones of their ancestors had been shovelled away and stables built on the site of their ancient altar. Such is Public Spirit.
+Those who do not understand human nature would have expected a strenuous opposition to be offered to these changes. Very likely they will, too, repeat the satisfied remark we so often hear about our successful system of self-government.
+Our towns are governed by servility or clique; true self-government is totally unknown.
+“Where’s the mill?” was the old man’s next inquiry.
+The mill which stood under the elms and rookery, and was remarkable for a curious wheel, was gone too.
+“Where’s the dove-cot?” said he.
+The dove-cot, which the monks had erected four hundred years since, had disappeared.
+Letitia had succeeded in forming a clear sweep round the mansion, and its privacy was now complete. It was absolutely isolated, and guarded by lodge-keepers in every direction.
+High walls shut in the view, and led the intruder, like a covered way, to a narrow passage, damp and cold even on a summer’s day, in which was a door and bell. On justice-room days if you rang the bell you were admitted to the justice-room.
+When people saw how Letitia was enclosing the mansion, making all things modern and taking an iron grip of Maasbury, they said, “Capital thing for Cornleigh! Just the wife for Cornleigh!”
+It took Felise full a quarter of an hour to get the old man along from the iron gate to the door in the damp passage, so exercised was he over these changes. They seemed to quite turn his brain, and set his mind upside down﻿—as the world had been turned since his day.
+Inside the door they mounted a flight of dark steps, and emerged in the justice-room.
+There were two large windows in it looking on the “offices” which covered the site of the ancient church; a large table in the centre at which were two chairs, one an armchair; a bookcase, and a form against the wall. About the table there was a carpet: that part of the room where the public stood was carpetless.
+The bookcase, curiously enough, stood near the door by which the public entered. It was filled from the top to the bottom shelf with a set of volumes exactly alike, bound in morocco; and Felise, as she passed it, noticed that the backs of the books were lettered in gold, *The Sporting Calendar*.
+Cornleigh Cornleigh was very exact in this particular: *The Sporting Calendar* was specially bound for him year after year in the same style, and deposited in this bookcase. One would have fancied that a favourite work would have been kept in the library, or in the Squire’s private study, not in a semipublic apartment, bare and comfortless.
+This was one of the Cornleigh Cornleigh anomalies; and yet perhaps it was not so singular, as the Squire never entered the library, and had no private study, nor did he ever open these sporting volumes he so carefully accumulated. He had been to racecourses, and had heard the slang of the ring from his youth up; but he had never made a bet in his life.
+*The Sporting Calendar* was absolutely useless to him. You may frequently observe analogous cases﻿—valuable volumes on the shelves of persons who never consult them, while genuine students can scarcely obtain an extract. Why Cornleigh Cornleigh put so much stress upon the possession of *The Sporting Calendar*, why he did this and many other things, is not to be easily come at.
+“T’ Squire!” ejaculated old Abner, as he caught sight of the magistrate at the table.
+“Silence!” cried a constable; then seeing Felise, his aggressive voice dropped, and he motioned them to a hard wooden form placed against the wall opposite the table. There they sat down﻿—Felise and the ancient labourer﻿—side by side, like Beauty and the Beast.
+Some uninteresting cases were being disposed of; they must wait till public business was finished.
+
+===Chinese===
+
+老人拄着两根拐棍走得极慢，每迈一步都要停下来四下张望。他懵了；他好些年没进过镇子，这地方变得他认不出来了。
+「咦，这条巷子，」他开口了，说的是他那口方言（此处译成通行话），「原先本是条大路，那边是园子；那时候全都敞着。怎么，如今他们连园子也不让人进了？那边原先是一排大榆树；这么说树也砍了，那道墙也砌起来了。哎，真是的！教堂呢？」走到一个拐角，他问，「也没了？」
+他早忘了自己曾听人讲过这些变迁。对高龄的老人，正如对孩子，听说一回事同亲眼看见一回事大不相同；不见到，他们便不能信。
+教堂确实没了，原址上连个标记也没留下；坟墓、墓碑，统统挪走了。那教堂始建于十二世纪，被看作一件建筑珍品；看着也叫人喜欢：满墙常春藤，近旁大榆树成行，树上栖满白嘴鸦的鸦巢，一到春天，白嘴鸦哇哇叫，寒鸦嘎嘎鸣——闹出这么大动静，来补偿树下亡人的沉寂。
+斑鸠有时飞到榆树上来；鸫鸟在虬曲的老山楂树里歌唱，那些树老得可以上溯到火绳枪的年代；鸟儿也到老教堂的墙上来啄常春藤的浆果。墓园的土坡由几道灰色的扶壁撑着，蓝山雀就在这些灰色扶壁的孔洞深处做巢。老阿布纳还记得小时候在那儿捫过一只山雀窝——那是七十年前的事了。
+教堂没了；墓园连土带壁掘了个精光；榆树倒了，原址上盖起宅邸外围常见的各种「杂用房」。
+莉蒂西娅不喜欢那教堂——那件灰扑扑的古物——离客厅那么近；教堂里有丧事，有抱来受洗的婴儿，还要敲钟。再说，它挡了府邸四周本应有的一片开阔；总之，它碍事：只要它立在那儿，一条大路直通到它跟前，四面合围的围墙便无从谈起。
+她那些脸到得精光的谋士一听拆除之议——反正可以在别处另建一座新的——欢喜不迭。盖一座宏伟的新教堂，在他们是一笔厚利——个人社会声望之利，酬劳那些在这类事业里「操劳」的人。全国半数的教堂修缮，暗地里都是这个动机——颂扬那个把这一切发动起来的「操劳者」。
+懂得人性的人不难明白：镇民为这项工程慷慨解囊——而那工程要夺走全镇最紧要的景致，封掉他们的园子，断绝一条值钱的通行权。
+多少画家曾来瞻仰这座古建筑、为它写生。马斯伯里全镇的全部历史就安息在其中。六百年间的生、婚、死，像收在一个匣子里。镇上各旧族的情缘，全都系在它身上。
+几百年来，孩子们在园子里玩耍，采毛茛花，呼吸新鲜甜润的空气，把小小的身骨养得结结实实。
+那条敞开的巷子通到镇子一侧——是车辆不必绕远路的唯一通道。
+为了夺走自己的这些好处，居民们捐输最为慷慨；他们开公民大会给这项事业盖上必需的认可之印；他们联名请愿、上书陈情，奔走鼓噪，不到大功告成决不休止。及至祖先的骸骨真的被一铲一铲运走、古老的祭坛原址上盖起了马厩，他们才心满意足。这便是公众精神。
+不懂得人性的人，本会指望这些变更遭到强烈的反对。他们多半还会心满意足地重复那句我们常听到的、夸我们自治制度如何成功的话。
+我们的市镇，或由奴性统治，或由朋党统治；真正的自治，闻所未闻。
+「磨坊呢？」是老人的下一问。
+那座立在榆树和鸦巢底下、以一座古怪水轮著称的磨坊，也没了。
+「鸽子棚呢？」他又问。
+修士们四百年前盖起的鸽舍，也消失了。
+莉蒂西娅终于做到了让府邸四周一片空阔，它的私属如今十全十美。它彻底与世隔绝，四面八方都有门房看守。
+高墙挡断了视线，领着闯入者，像走一条暗道似的，走进一条窄巷——盛夏的日子里也是又湿又冷——巷中有一扇门、一只铃。逢问事房开门的日子，你按了铃，便被放进问事房。
+人们看着莉蒂西娅如何把府邸围起来，如何使一切都现代化，如何把马斯伯里攥进铁掌，便说：「康利的好福气！配康利正合适的太太！」
+从铁门到湿巷里那扇门，费丽丝足足搀了一刻钟才把老人带到，这些变迁实在太让他心神不宁了。它们仿佛把他的脑子整个翻转过来，把他的心思搅了个底朝天——正如他那个年代以来，世界本身也被翻了个个儿。
+进了门，他们登上一段昏暗的台阶，来到问事房。
+房里有两扇大窗，正对着盖在古教堂原址上的那些「杂用房」；中央一张大桌子，桌旁两把椅子，其中一把是扶手椅；墙边一只书柜、一条长凳。桌子四周铺着地毯：公众站立的那片地面上，却什么也没铺。
+说来奇怪，那书柜就摆在公众进出的那扇门旁边。从上格到下格装满了清一色的一套书，摩洛哥皮面；费丽丝走过时瞥见书脊上烫着金字：《赛马年鉴》（The Sporting Calendar）。
+在这件事上康利·康利一丝不苟：《赛马年鉴》年年照同样的式样专门为他装订，存进这只书柜。照理说，一部心爱的书该收在藏书室，或乡绅的私人书房里，而不是搁在一间半公开的、光秃秃毫不舒适的屋子里。
+这是康利·康利的一桩怪处；不过也许算不得太怪，因为乡绅从不进藏书室，也没有私人书房，他那么经心攒下的这些赛马书，也从来不曾翻开过。赛马场他去过，赌马场上的行话他自幼听惯；可他一辈子没下过一回注。
+《赛马年鉴》于他毫无用处。类似的例子你常常可见——珍贵的书卷摆在不读它们的人的架上，而真正的学人却难得摘引一页。康利·康利为何如此看重《赛马年鉴》的收藏，为何做这个又做许多别的事，不容易说得清。
+「乡绅老爷！」老阿布纳望见桌后的治安官，失声叫了出来。
+「肃静！」一个警察喝道；待看见费丽丝，他那逼人的嗓门低了下去，示意他们到桌子对面靠墙的一条硬木长凳上去。他们便在那儿坐下——费丽丝和那老长工——并排坐着，恰似美女与野兽。
+几桩无趣的案子正一件件发落；他们只得等公事办完。
+
+### VIII / 八
+===Original===
+
+Cornleigh Cornleigh sat sideways in his armchair, facing a little towards the window, and apparently listened with the deepest attention to the details of the prosecution. His whole mind seemed to be concentrated upon the business before him.
+His youthful face was rather prepossessing; he was a blonde man, and his features had an expression of ingenuousness, such as is proper to youth. The countenance of eighteen had been carried on through the years, and remained set on the shoulders of the man of fifty. The face had not grown with time.
+His light hair was parted at the side, and brushed back precisely as his fond mother had parted it and brushed it back in his schooldays. It had never obtained a distinctive set and character. Nor was there the least trace of beard or moustache.
+A line﻿—one single thin line﻿—ran up his forehead, and remained there always, the groove of effort, of mental labour. A little mind has to work harder than a great one, and such work leaves traces behind it. His chin was the best part, being well cut, and somewhat indicative of will, an indication it so far fulfilled that although he was the worst hand at speechmaking in the world, he never shrank from the task, and it was whispered that even Letitia had discovered he could not be driven beyond a certain point.
+A habit of always looking downwards, as if listening to a sermon, concealed very good blue eyes, which, half-closed in this way, were conspicuously fringed with whitish eyelashes.
+You saw nothing but the eyelids and the whitish eyelashes.
+It was his way to sit sideways in this manner, his hands folded, ingenuously looking downwards, in a state of the profoundest attention﻿—or of the most perfect indifference.
+Not a trace of his fifty years appeared in his countenance or hair; he looked not a day over thirty. His dress was faultless, marked with a red-silk handkerchief, the corner of which always projected from the breast-pocket. Only long practice and great skill could have so folded the inevitable red-silk handkerchief, that precisely the same extent of its edge should invariably be visible. In this particular, as in “The Sporting Calendar,” the Squire was very exact.
+Nothing in his attitude betrayed the slightest interest in the entry of Felise, although such a person was seldom indeed to be seen in the justice-room. No curiosity was shown by casual glances in her direction; it might have been a matter of conjecture if he had or had not seen her come in. The fringe of whitish eyelashes was not raised﻿—not the faintest sparkle of inquiry could be traced in the expression of his face.
+Yet they were a singular and unique pair, these two sitting upon the hard wooden form, side by side in the justice-room, at the rear of constables, and ill-savoured rogues and vagabonds standing up for sentence.
+Clad in the simplest and plainest of black dresses, Felise’s exceptional loveliness only shone the purer.
+His two sticks in one withered hand, his chin not far from his knees, his shrunken cheeks the hue of clay, colourless for lack of blood﻿—of beefsteaks and ale﻿—the patriarch swung his body to and fro, muttering to himself, “I knowed yer grandfather.”
+The magistrate’s clerk, who also sat at the table, was quite alive to the contrast, and frequently glanced towards the form; so did the sergeant of police present, and even the rogue and vagabond in the corner just sentenced to fourteen days for begging.
+But whether Cornleigh Cornleigh saw Felise or not, it was impossible to determine. The man was inscrutable.
+People for years past had asked themselves similar questions about Cornleigh; if he saw, or did not see? whether he saw and kept things to himself, or whether his mind was a blank? He seemed to be listening intently, to be pondering profoundly, but nothing ever came of it.
+The gamekeeper, who knew him best, used to puzzle in his cups over the point, and told many anecdotes illustrating the subject. When out alone with the Squire shooting, he had seen a hare run right between Cornleigh’s legs, and Cornleigh never so much as took his gun from under his arm. The hare ran by and escaped. “For, of course, I couldn’t fire till he did,” said the keeper; “I couldn’t take the game out of his mouth. But he never lifted his gun.”
+Another time the Squire did put up his gun and aim at a partridge, or at least point it at a covey; and after a minute or two, during which the birds flew out of range, he took it down again without pulling the trigger. On the other hand, when there was a party of sportsmen out with him, the Squire shot better than any of them, and was noted as a marksman.
+“Nobody can’t make him out,” said the keeper. “But let folk say what they likes agen him, there’s one thing as *I* can say. He have never give me nothing﻿—he bean’t freehanded loike some gennelmen﻿—but he never don’t find no fault. He comes and looks at the chicks or at the puppies, but he never finds no fault. He don’t nag. I have been with him nineteen year, and he have never said a word to I.”
+This, however, did not decide the question as to whether the Squire did or did not see things.
+“But you look here,” went on the keeper, growing warm over his ale. “ ’Tis very well knowed as he takes after his grandfather in his face﻿—well, now you look here. His grandfather, as folk says, knowed all the pretty wenches for ten mile round, and knowed a deuced sight too much about ’em. But this yer one never looks at no girls.”
+Inscrutability was the Squire’s chief characteristic.
+Ingenuous and docile, he had always done as he was bid. He obeyed his mother without question; he married Letitia because the sagacious old lady bade him. Since then he had obeyed Letitia.
+He did as he was bid by his steward, Robert Godwin. He did as he was bid by his solicitor, who prompted him at public meetings. By virtue of his position, he sat as chairman at the Petty Sessions, and pronounced the sentences whispered to him by his right-hand man. He did as he was bid by the party-whip in Parliament.
+“Just the thing for Cornleigh! Capital thing for Cornleigh! Just the wife for Cornleigh!” they said when it was seen how she was leading him in the correct path; how the waste lands were claimed; the lanes diverted; the estate enclosed in a rigid ring-fence; the town straitened﻿—all for the profit of the property. “Most energetic woman, and just the wife for Cornleigh!”
+There were ladies in the town who, in strict privacy, could not endure Letitia. “So masterful you know, dear;” because, in short, she was the grey mare. Every woman likes her own way, but no woman can endure to see another woman master even over a man who does not concern her. They hated the grey mare, and very carefully copied the dresses she wore.
+Hard sentences were frequently pronounced at the Petty Sessions where Cornleigh sat as chairman﻿—justice’s justice﻿—it was not peculiar to Maasbury. Cornleigh delivered them sitting sideways with folded hands, looking downwards, and every now and then raising the whitish fringe of his eyelids and jerking his words out, to again relapse into the downward gaze. Not the slightest sympathy, pity, or interest ever appeared in his face or in the tones of his voice. With right and equity he had nothing to do; he simply said what was put into his mouth.
+Some of the old folk in the town, well-to-do folk who remembered his handsome grandfather﻿—said to have disputed the first place for nobility of appearance with Byron﻿—felt a sneaking kindness for the Squire in spite of the straitened town, in spite of his absolute lack of interest in the place which belonged to him, and the innumerable petty acts of oppression perpetrated under his authority.
+There was not one of these old families that had not at different times rendered services to the House of Cornleigh. They would have been amply satisfied with recognition in the streets, with a nod, a wave of the hand; they fancied they were entitled to this. They did not receive it.
+Cornleigh never saw them; he passed them just as he passed the pillar-box; he would look them right in the face without knowing it. Yet if he was spoken to he would answer affably, and even offer a cigar, and the next day go by the same individual without turning his head.
+As for Letitia, she trampled on them in contemptuous indifference. “Such a capital thing for Cornleigh! Just the wife for Cornleigh!” Now in course of time it usually happens that great houses, even houses like the House of Cornleigh, come to need friends: Letitia’s was hardly the way to secure them.
+But there are people in this servile world who will endure any trampling, and at the first beck rush delightedly to proffer their assistance. Perhaps Letitia understood this. These old folk﻿—in order to disguise their inborn servility from themselves﻿—used to say that after all it was not Cornleigh; he was all right; he did not do these things, only his agents, and of course a gentleman could not be expected to know everything his groom was about. If only Cornleigh Cornleigh could be got at he would be a very good fellow indeed.
+The Squire was inimitable in doing nothing. He pottered about in a way not easily described, because to describe you must mention something, and Cornleigh did nothing to mention. If he took up the newspaper he did not read it; in fact, he never read anything. He sat about, and presently strolled down to the estate-office; then came out and stood in the doorway, and lit his cigar and looked up and down the street, seeing no one.
+His cigar was always an especially good one﻿—Cornleigh was exact in his cigars as in his “Sporting Calendar;” it was a common remark in the hotel bars, “This cigar is equal to Cornleigh’s!”
+
+===Chinese===
+
+康利·康利（Cornleigh Cornleigh）侧身坐在扶手椅里，脸微微朝着窗子，似乎正以最深切的专注听着起诉的细枝末节。他的全部心思仿佛都凝在眼前这桩公事上。
+他那张年轻的脸颇为讨人喜欢：金发碧眼般的浅色容貌，五官带着一副诚实相，正是少年人该有的神情。十八岁的脸孔一年年带了下来，原封不动地安在五十岁人的肩膀上。这张脸没有随岁月长过。
+浅色的头发从旁边分开，一丝不苟地往后梳，恰如他慈爱的母亲在他学童时代替他分头、往后梳的样子。这头发从没长出过自己独特的样式与品格。脸上也寻不出半点胡子的痕迹。
+一道纹——细细的一线——竖在额头上，永远留在那里，那是用力的沟痕、心思劳作的沟痕。小脑袋瓜得比大脑袋瓜更费力地运转，而这种劳作是要留下痕迹的。下巴倒是脸上最好的部分，轮廓分明，颇显出几分意志；这一点也确实应验了——他是天底下最不会演讲的人，却从不畏缩推辞；私下有人传说，连莱蒂西娅（Letitia）也发现了他有一步决不肯越过。
+他有个总往下看的习惯，仿佛在听布道，把一双极好的蓝眼睛遮了起来；这样半阖着，眼上那圈发白的睫毛便格外显眼。
+你看到的只有眼皮和发白的睫毛。
+他惯常就这样侧身坐着，双手交叠，一副老实相地垂着眼，神情专注到了极点——或者是漠然到了极点。
+他的脸上和头发上看不出五十岁的痕迹；看上去顶多三十岁。他衣着无可挑剔，标志是那方红绸手帕，帕角永远从胸袋里探出来。若非长年习练、功夫深厚，决计不能把那方少不得的红绸手帕折得如此精确，露出的一线边缘回回分毫不差。在这一节上，正如在《赛马年鉴》上一样，这位老爷一丝不苟。
+费丽丝（Felise）走了进来，他的姿态却没有流露出一丝一毫的兴致，虽说这样一位人物在执法房里实在少见。他也不朝她那边随意瞥上一眼以示好奇；他究竟看见没看见她进来，只有天晓得。那圈发白的睫毛纹丝不抬——他脸上寻不出半点探询的神采。
+然而，这并排坐在执法房硬木长凳上的两个人，实在是一对稀世无双的组合——身后是警察，还有那股子馊味、正站着候判的流氓乞丐。
+费丽丝一身再素净不过的黑衣裳，那份出尘的美反倒愈发纯净地焕发光彩。
+两只手杖攥在一只干枯的手里，下巴快抵到膝盖，凹陷的两颊是泥土的颜色——因为没有血色，因为少了牛排和麦酒——老汉身子一摇一晃，喃喃自语：「俺认得你爷爷。」
+同样坐在案前的治安官书记员，对这反差心知肚明，频频朝长凳这边张望；在场的警察巡佐如此，连角落里那个刚因行乞被判了十四天的流氓乞丐也不例外。
+可康利·康利究竟看没看见费丽丝，谁也说不准。这个人高深莫测。
+多年来，人们对康利问过自己同样的问题：他看见了，还是没看见？是看见了藏在心里，还是脑子里一片空白？他似乎在凝神细听，在深深思索，可从来不见下文。
+最摸他底细的猎场看守，喝了酒便为这事犯嘀咕，讲过许多这方面的轶事。有一回单独陪老爷出去打猎，他眼见一只野兔从康利两腿之间窜过去，康利连枪都没从腋下拿出来。野兔跑掉了。「俺当然不能抢在他头里开枪，」看守人说，「不能夺他的猎物啊。可他压根儿没端枪。」
+又有一回，老爷真把枪端起来瞄一只鹧鸪，至少是朝一群鸟比了比；过了一两分钟，鸟都飞出了射程，他又不扣扳机把枪放了下来。可反过来，若是有一班子猎人同他一起出猎，老爷打得比谁都准，是出了名的好枪法。
+「谁也摸不透他，」看守人说。「不过随人家爱怎么编排他，有一句话俺可是敢说。他从来没给过俺啥——他不比有些老爷们那样出手大方——可他从不挑俺的错。他来瞧瞧小鸡儿、瞧瞧小狗儿，可从不挑错。他不絮叨。俺跟他十九年了，他从没跟俺说过一句重话。」
+然而这也不能断定，老爷到底是看见还是没看见。
+「可你听着，」看守人麦酒下肚，兴致上来了，接着说道。「人家都知道，他那脸蛋随他祖父——嘿，你听好。他祖父啊，照大伙儿说，方圆十英里内的俊闺女没一个不认得，跟她们的事儿也知道的邪乎多。可这一个呢，打眼都不瞧姑娘们一下。」
+莫测高深是这位老爷的头号品性。
+他老实温顺，向来叫干什么就干什么。他毫无异议地听母亲的；娶莱蒂西娅，是因为那位精明的老太太吩咐他娶。打那以后，他就听莱蒂西娅的。
+地产管家罗伯特·戈德温（Robert Godwin）怎么吩咐，他就怎么做。律师怎么提词，他就在公众集会上怎么说。凭着他那个身份，他坐上轻罪法庭的主席位，判词全由右手边的人低声念给他听。在议会里，党鞭叫他怎么做，他就怎么做。
+「正配康利！康利娶她真是再好不过！正是康利的贤内助！」人们见她如何领着康利走正路：荒地如何被圈占，小路如何被改道，田产如何被一圈严严实实的围栏圈死，镇子如何被步步收紧——一切为了产业的收益。「多能干的女人，正是康利的贤内助！」
+镇上有几位太太，私底下是断断容不下莱蒂西娅的。「太专断了，亲爱的，你知道的；」说到底，因为她是那匹当家的灰母马。哪个女人都想自己说了算，可哪个女人也见不得另一个女人骑在男人头上——哪怕那男人与自己毫不相干。她们恨这匹灰母马，却又一丝不苟地仿制她穿的那些衣裳。
+康利坐镇的轻罪法庭，判词常常严酷——官样的公道——这并非马斯伯里（Maasbury）独有。宣判时康利侧身坐着，双手交叠，眼往下看，隔一阵抬起那圈发白的睫毛，把判词一句一顿地甩出来，随即又沉回垂视里。他的脸上、声调里，从不见一丝同情、怜悯或兴致。是非曲直与他无干；放进他嘴里的，他照说就是。
+镇上有些老人，家道殷实，还记得他那位英俊的祖父——据说当年论仪表气度，可与拜伦（Byron）争第一——尽管镇子被一步步勒紧，尽管他对名下这片地方全然无心，尽管在他的名义下干出了无数细碎的压迫勾当，他们对这位老爷仍存着一份说不出口的好感。
+这些旧家族，没有一家不曾在不同年月里为康利府效过力。街上遇见时认他们一认、点个头、招一招手，他们就心满意足了；他们觉得自己有资格得这个礼数。他们没有得着。
+康利从来看不见他们；他从他们身边走过，就像从邮筒边走过一样；他会正对着他们的脸瞧过去，却浑然不觉。可若有人跟他搭话，他也和和气气地应答，甚至敬人一支雪茄，第二天再碰见同一个人，却又头也不回地走过去。
+至于莱蒂西娅，她带着轻蔑的冷漠把他们踩在脚下。「康利娶了她真是天大的好事！正是康利的贤内助！」然而天长日久，豪门大户——哪怕像康利府这样的人家——通常总有需要朋友的一天：莱蒂西娅这条路数，实在交不下朋友。
+可在这个奴性的世上，偏有人受得住任何踩踏，一招手便欢天喜地地凑上来效力。也许莱蒂西娅看透了这一层。这些老人——为了不叫自己看清骨子里的奴性——惯常说：说到底那不是康利；康利人不坏；这些事不是他干的，是他手底下人干的，再说一位绅士总不能连马夫干的每件事都门儿清。只要能见得着康利·康利本人，他实在是再好不过的人。
+论无所事事，这位老爷无人能及。他磨磨蹭蹭地闲逛，那样子难以描摹，因为要描摹总得说点他在做什么，而康利根本没做什么可说的。拿起报纸他不看；其实他什么也不读。东坐坐西坐坐，慢慢踱到地产账房；出来站在门口，点上雪茄，朝街两头望一望，谁也没看见。
+他的雪茄永远是上上之品——康利对雪茄的讲究，一如对《赛马年鉴》；旅馆酒柜前常听得人说：「这支雪茄，赶得上康利的了！」
+
+### IX / 九
+===Original===
+
+His morning cigar usually led him across the now secluded and private park, and along a narrow wagon-track to the gamekeeper’s. After looking at the puppies or the coops without a word, the Squire would go back into the wagon-track, and post himself against a gate under an oak-tree.
+He often had dogs with him; and, as he began his second cigar, he let these dogs hunt as they listed, driving pheasants one way, chicks another, giving tongue at rabbits, “and jest playing old Harry, hang ’em!” said the keeper, with an accent on “ ’em” that made it sound perilously like “him.” Here the Squire enjoyed his cigar in the sunshine, and looked downwards at nothing. He was often here for an hour at a time.
+Sometimes the dogs would come back to his feet, fawn on him, and streak his trousers with their sandy paws; finding he took no notice, away they ran again to chivy everything in the hedge.
+Occasionally a blue jay crossed over from the firs and screamed to his fellow just as he reached the ash cover. Squirrels darted out into the lane, limping along the ground, and rushed back at the sound of the scampering dogs.
+The white clouds drifted over﻿—shadow and sunshine; light airs rustled the oak leaves; sweet summer sounds whispered over grass and spray.
+Enclosed within its thick bark the oak was passive to the beauty of the summer hours. As unobservant as the oak, it seemed that the man, enclosed in a thick bark of indifference, was passive as the timber; he neither saw nor heard.
+A maxim, well established, is that the man or the woman always come out in their deeds. Whatever they may profess, in time the act betrays them, and upon that outward act and deed the world invariably bases its opinion of their character. Is this just?
+Do you always do as you would like to do were it in your power? I find that circumstances force me often to act in a manner quite opposite to what I should prefer; I am of course judged by my acts, but do they really afford a true key to my character? I think not.
+What passes in a man’s mind it is not possible to tell, and in despite of Cornleigh’s apparent indifference, it occurs to me to hazard the inquiry whether after all, he did not see the sunshine, the green leaf, the flower-grown grass. Did he in some dim way enter into the frolic joy of his dogs, released from control? Did he enjoy the quiet﻿—the absolute do-nothing of the lane? Did he slumber awake under the rich colour of the sky, seeing it without looking?
+There was no Letitia in nature; no one with a loud voice who must be obeyed.
+The keeper believed the Squire, when the family were at their house in London, made up pretences to rund own a day or two, just to come and do his cigar in the lane. “He likes to do nothing with nobody to help him,” said the keeper.
+There was some resemblance in this to the oak’s passive happiness in self-absorption﻿—receiving the sun’s rays, receiving the air as it blew; silent under the song of birds; doing nothing, saying nothing; simply existing. So it seemed as if Cornleigh simply existed.
+Wits in the town asked the question if Cornleigh did or did not know himself to be a fool? Some thought his mind so perfect a blank as to be also oblivious to his own failings. Others thought they detected a painful consciousness of his own defects, and averred that his supineness was only a cloak. The dispute was never settled.
+A French saying, I think, points out that everyone has his own way of getting out of the rain. Possibly quiescence﻿—doing as he was bid, without will of his own﻿—was Cornleigh’s method.
+But if indeed the man was conscious, or partly conscious of mental deficiency, then a great sadness is wound up with the lot of Cornleigh Cornleigh, master of so many many acres; a mere helpless jelly in the hands of Letitia.
+How singularly just and thoughtful the world was in its way! “Just the thing for Cornleigh! Capital thing for Cornleigh! Most energetic woman﻿—just the thing for Cornleigh!”
+The oak’s passive existence was perhaps his only refuge. There was, indeed, a whisper that Letitia even could not drive him beyond a certain point; he would have his ease; he would not work and slave in society all the year round; he would smoke his cigar in the lane. Wise in her generation, Letitia soon learned to let him alone in this one particular.
+The dogs came back again and fawned upon him﻿—he did not stroke them﻿—they rolled on the grass and left him once more for the hedges. All dogs and animals were very fond of him, though he showed not the slightest interest in them; perhaps they saw some companionship in his helpless state to their own dumb condition.
+Yet you must understand that there was no deficiency you could fix on. Cornleigh could write a letter, add up accounts, go through all the routine of life as perfectly as Letitia herself. Those who most bitterly denounced the fool could not mention a single foolish whim, a single foolish word, not so much as a false step of which he had been guilty.
+The fool was very self-possessed and reasonable in all his ways and actions.
+Cornleigh Cornleigh was taken a wide round of travel by the most energetic woman, but he saw nothing in the countries he was carried through. He was once heard to remark that there were a good many fir-trees in Russia﻿—having ridden in a train for six hundred miles through fir-woods﻿—but that was the only circumstance he had noticed.
+His speeches at election-times were written out for him by his solicitor and Letitia; he learned them by heart and jerked them out, bits at a time, interspersed with hums and haws. This had not mattered in the least; the place had been under Robert Godwin’s thumb, and his return had been certain. If the Squire had held up a dog in his arms to bark for him to the crowd, his success would have been equally great. Some awkward changes, however, had of late begun to creep even into Maasbury. He had sat already nearly twenty-five years in Parliament without once opening his lips, but he was punctually there at the divisions, and invariably on the right side.
+The question was once propounded﻿—so many questions were propounded about Cornleigh﻿—why on earth such a man as this was chosen by the gentry as the representative of the Borough and Hundreds of Maasbury? Could they not pick a smarter man than this from their ranks?
+Analysis was made, and it was found that there were about fourteen other landowners and J. P.’s in that district, each of whom was possessed of sufficient wealth to sit in the House of Commons. Yet these fourteen had selected Cornleigh﻿—for the crowd of voters merely recorded their selection. How could this be.
+On examining the characters of each one of these fourteen magnates, however, a remarkable discovery was made. Every one of these possessed qualities of stupidity more marked than Cornleigh’s; little acts, words, ways, could be mentioned by which each had branded himself as a more or less consummate ass.
+The reason was now apparent why Cornleigh was chosen; he was the least foolish of the lot.
+What the state of *their* minds must have been, considering that Cornleigh Cornleigh stood out as the most sensible of the number, it is difficult to conjecture. What ever could these other fourteen have been like?
+From the date when this discovery was made Cornleigh rose considerably in the estimation of Maasbury; they began to be proud of him, and as someone said, “After all, silence is golden.”
+Moreover, the world always appreciates a solid plum, and approves those who get the solid plum. Now it was understood that Cornleigh’s patient voting on the right side in every division for five-and-twenty years had at last aroused his party to the necessity of rewarding such diligence, to encourage the others. A promise of a baronetage had been made, and if only Cornleigh could hold on, and appear in Parliament when next his party obtained the Government, he would be Sir Edward Cornleigh Cornleigh, Bart., to a certainty. My Lady Letitia Cornleigh already claimed all the precedence the title could give her.
+A baronetage is a baronetage, or it is not a baronetage. Conferred upon an upstart millionaire it is nothing; conferred upon an ancient county family it indicates very considerable social rank. The antiquity of the house gilds the title. There was no questioning the fact that the House of Cornleigh was one of the most ancient in the county.
+When it was known that such a promise had been given in the responsible quarter, a great many wise old fogies, who had never looked upon Cornleigh as very bright, began to change their tone, and “By Jove, you know, there must be something in the fellow after all! But of course it’s all Letitia’s doing. Wonderful woman﻿—most energetic woman﻿—just the woman for Cornleigh!”
+Some manoeuvres in connection with the political future rendered Cornleigh’s presence in the county desirable just now. This was why he was at home while Parliament was sitting; he ran up to vote in important divisions, and returned to his cigar in the lane.
+
+===Chinese===
+
+清晨的雪茄往往领着他穿过如今幽静私属的庄园园林，沿一条窄窄的车道走到猎场看守人那儿。一言不发地看过幼犬或是育雏笼之后，乡绅便折回车道，在一棵橡树下的栅门边站定。
+他身边常带着狗；点上第二支雪茄后，他便任凭那些狗随意追逐，把野鸡往这边赶，把小鸟往那边撵，见了兔子便吠个不停。「简直是胡闹捣蛋，真该吊死它们！」看守人说，把那个「它们」咬得重重的，听着险些就成了「他」。乡绅就在这儿晒着太阳享用雪茄，朝下面望着虚无。他常常在这儿一待就是一个钟头。
+有时狗会回到他脚边，亲昵地蹭他，沙色的爪子在他裤腿上留下一道道印子；见他不理不睬，它们又跑开了，去追赶篱笆里的一切活物。
+偶尔一只蓝檬鸟从冷杉林那边飞过来，刚到白蜡树梢便向同伴尖声叫起来。松鼠窜到车道上，贴着地面一颠一颠地跑，一听见狗群奔来的动静，又慌忙缩了回去。
+白云飘过——光影明灭；微微的风拂响橡树叶；夏日的妙音在草叶和枝梢间低语。
+橡树裹在厚厚的树皮里，对夏日时辰的美无动于衷。这人正如橡树一般视而不见，他裹在一层厚厚的漠然之皮里，木然如一段木料；他既不看，也不听。
+有一条颠扑不破的格言：是人是鬼，终究要在行止上现出原形。无论嘴上如何标榜，日久天长，行迹总会把他们出卖；而世人评判一个人的品性，也永远以外在的行迹为据。这公平吗？
+倘若力所能及，你做事从来都随心所欲吗？我发觉世事常逼得我行出与我本愿截然相反的事来；旁人当然凭我的行为论断我，可这些行为真能充当解读我品性的钥匙吗？我看不能。
+人心里转着什么念头，旁人无从知晓；尽管康利（Cornleigh）表面上一片淡漠，我却忍不住想冒昧问一句：他毕竟还是看见了那阳光、那绿叶、那开满花的草地的吧？他是否以某种朦胧的方式，分享了他那几条狗脱缰撒欢的快乐？他是否也享受这份清静——这条道上彻头彻尾的无为？他可曾在天穹浓丽的色彩下睁着眼打盹，不望而见？
+自然界里没有莉蒂西娅（Letitia）；没有那个大嗓门、人人必须服从的人。
+看守人认定，全家住在伦敦宅子里的时候，乡绅总要编些借口跑下来待上一两天，就为了来这条道上抽他的雪茄。「他就喜欢自个儿待着什么事也不干，不要人搭手。」看守人说。
+这同橡树自足的被动幸福有几分相像——承受太阳的光线，承受吹拂的空气；在鸟歌声中默然；无所为，无所言；仅仅是存在着。如此看来，康利仿佛也只是存在着而已。
+镇上的聪明人提出一个问题：康利知不知道自己是个傻瓜？有人认为他脑子里一片纯粹的空白，连自己的短处也浑然不觉。有人则以为察觉出他对自身缺陷怀着一种痛苦的自觉，断言他那副懒散样子不过是块遮羞布。这场官司从来没有定谳。
+记得有句法国谚语说，人人都有自己躲雨的门路。沉默随顺——叫干什么就干什么，全无自己的意志——说不定正是康利的门路。
+可这人若当真意识到、或半意识到自己心智的欠缺，那么坐拥千顷良田的康利·康利（Cornleigh Cornleigh）——这摊在莉蒂西娅手里任人拿捏的软泥——他的命运里便缠着一大悲哀。
+世人的评断是何等地公正周到啊！「康利正需要这个！对康利是桩好事！最能干的女人——康利正需要这个！」
+橡树式的被动存在，或许是他唯一的避难所。确实有过耳语，说连莉蒂西娅也无法逼他越过某条界线；他要享他的清福；他不肯一年到头在上流社会里做牛做马；他要在这条道上抽他的雪茄。莉蒂西娅有她这代人的精明，很快便学会了独独在这一件事上随他去。
+狗又回到他跟前撒娇——他不抚摸它们——它们在草地上打几个滚，又撇下他奔篱笆去了。所有的狗和牲畜都很喜欢他，尽管他对它们没有丝毫兴致；或许它们从他那无助的境况里，看出了与自己不能言语的处境有几分同病相怜。
+然而你得明白，谁也指不出他有哪一样具体的短处。康利会写信，会算账，过日子的一切常规，他做得同莉蒂西娅本人一样无可挑剔。骂这傻瓜骂得最凶的人，也举不出他一桩糊涂的心血来潮，一句糊涂话，甚至连一步失脚都举不出来。
+这傻瓜的一举一动，却是十分沉着，十分在理。
+那位最能干的女人带着康利·康利周游列国，兜了大大一个圈子，可他途经诸国什么也没看见。有一次听他说，俄国的冷杉树真不少——因为他坐火车穿过冷杉林走了六百英里——但那是他注意到的唯一一件事。
+竞选时的演讲稿由他的事务律师和莉蒂西娅代拟；他背熟了，一段一段地往外迸，中间夹杂着嗯嗯啊啊。这从来无伤大雅；这地方一直在罗伯特·戈德温（Robert Godwin）的股掌之中，他的当选万无一失。哪怕乡绅抱起一条狗替他向人群吠几声，他照样稳操胜券。不过近来，连马斯伯里（Maasbury）也开始悄悄渗进一些令人尬尴的变化。他在议会里坐了将近二十五年，从未开过一次口，但每逢表决必准时到场，而且永远站在正确的一边。
+有人提出过这样一个问题——关于康利提出的问题真不少——绅士们究竟为什么偏偏挑中这样一个人，来做马斯伯里邑及各百户区的代表？难道他们中间挑不出一个比他更灵光些的人吗？
+有人作过一番分析，发现那一带还有大约十四位地主和治安官，个个都有足够的财富坐进下议院。可这十四位偏偏选中了康利——那群选民不过是照录他们的选择罢了。这怎么可能呢？
+然而，把这十四位显赫人物逐个查验一番之后，便有了一个惊人的发现：他们每一个人的愚钝都比康利更胜一筹；各人的小行止、小言语、小做派，桩桩件件都可举出来，证明他们个个多少算一头十足的蠢驴。
+康利中选的缘由如今水落石出了：他是这一伙里最不蠢的。
+既然康利·康利已是这拨人里出类拔萃的明白人，其余十四位的心智状况究竟如何，实在难以悬想。那另外十四位到底能是些什么样的人物呢？
+自这一发现问世之日起，康利在马斯伯里的身价便大涨；大家开始以他为荣，正如有人说的：「毕竟，沉默是金。」
+况且，世人向来敬重实打实的好处，也赞许捞到实打实好处的人。如今人们明白了：康利二十五年来每逢表决都耐心地投对票，终于让他的党派醒悟过来，该犒赏这般勤勉，以勉励其余的人。从男爵的册封已得了承诺，只要康利撑得住，等他的党下次组阁时准时现身议会，他保准能当上爱德华·康利·康利从男爵爵士。我们的莉蒂西娅·康利夫人已经把这头衔能带来的一切优先权都预先支用了。
+从男爵就是从男爵，否则就不算从男爵。封给暴发的百万富翁，它一文不值；封给古老的郡中旧族，它便意味着相当可观的社会地位。门第的古老给头衔镀了金。康利家是全郡最古老的门第之一，这一点无可置疑。
+等消息传出，说那位说了算的大人物确实许下了这样的承诺，许多从来不觉得康利有多少亮色的聪明的老顽固便开始改口了：「老天在上，你瞧，这家伙到底还是有几分货色的！不过嘛，这自然全是莉蒂西娅的功劳。了不得的女人——最能干的女人——配康利正合适的女人！」
+同政治前途相关的种种运作，眼下正需要康利待在郡里。这就是议会开会期间他却待在家中的缘故；遇上重要表决他便赶去投上一票，然后再回到车道上来抽他的雪茄。
+
+### X / 十
+===Original===
+
+A spectre had risen up of recent years to disturb the repose of the House of Cornleigh. Since the passing of the Ballot Act, Letitia had never felt quite secure upon her throne, for it seemed to her that it threatened to cut the very ground away from under their feet, especially if, as was threatened, the power to vote was extended to the agricultural labourers.
+If the agricultural labourer was allowed to vote﻿—in secret and free from control by aid of the Ballot﻿—what would he do to the House of Cornleigh?
+Robert Godwin reassured her, the family solicitor reassured her, the fourteen other district magnates reassured her; but Letitia was a clever woman, and she had instincts which far surpassed, in clearness of insight, all their logical training and boasted masculine superiority. Letitia was certain that the Ballot, if the labourers obtained votes, would put the axe to the root of the tree of Cornleigh.
+After the promise of the baronetage her anxiety redoubled, for it became an object of the utmost importance that Cornleigh should be returned once more to Parliament. Even supposing his party did not enter into power, still they retained great influence in a high quarter, and it was morally certain that he would become Sir Edward.
+Bitterness therefore was heaped upon the abominable Ballot Act: it was the symbol of all things vile in the eyes of the Cornleigh party, it was un-English, it was directed against the dearest traditions of our country; in short, the Ballot Act, as Gambetta said of something else, was the Enemy.
+The Ballot Act is the Act which enables every person to go and record his vote without fear of after-consequences from the vengeance of any party whose wishes he has crossed.
+The Ballot Act is the Magna Charta of modern days.
+Under it a man can act as he thinks and feels, and knows to be right, and is not to be overawed by any threat, fear, or authority.
+It secures to every Englishman genuine liberty, and under it free voting took place for the first time in all English history.
+The boast of Britain is freedom, but there was no freedom till the Ballot became law.
+I went as a boy to an election to see the fighting. Boys like to see fighting; it is their nature. There was a crowd about the polling booths armed with stout sticks, and all wearing a certain colour. If any man dared to so much as pass by whose colour was not their colour, he was set upon and beaten.
+I retain a vivid mental picture of one man on a white horse, who boldly rode up to record his vote with his colour﻿—not the crowd’s colour﻿—in his buttonhole. They swarmed round him, these noble freeborn people armed with sticks; they beat him on his horse, and they beat his horse; they dragged him off his horse and beat him, holding him up for the purpose; at last he fell down and they beat him on the ground, and presently began to drag and haul him along like a sack, helpless and insensible as he was. I lost sight of him in the surging mass of freeborn electors, and what became of him I do not know.
+This was fine fun for boys to look at. Now I went to see the fighting, but I never forgot the man on the white horse.
+To call this freedom appeared to me ever afterwards as simply a deliberate lie.
+Instead of freedom it was despotism of the worst and most tyrannous description.
+Under the Ballot Act the man on the white horse, if still living, can go up and record his vote in perfect safety; the vote he has given will never be known; and no Robert Godwin can harass him for acting according to his conscience.
+So deep is the impression made on the popular mind by the oppressions visited on those who dared to vote as they thought, that even now at this day, people have but partly rid themselves of the fear that someone will seek private and secret vengeance on them for doing as they believe right. Those who desire to uphold the cause of liberty should see that the secrecy of the Ballot is really secrecy, for suspicions have got about that it is not always so even now.
+You can now understand how an enormous power was taken from the hands of Robert Godwin when the new Magna Charta was passed, and why Letitia, clever woman as she was, dreaded the enfranchisement of the agricultural labourer.
+The view taken by the Cornleigh party was that the Ballot (which secures freedom) was demoralising (now just think!) in its action on the people, *who had always hitherto been accustomed to an atmosphere of freedom*.
+Is not this a deliberate lie?
+This sentence written out by Letitia was acquired by heart by the Squire, and introduced as a climax upon every public occasion. The respectable inhabitants of Maasbury applauded it to the echo.
+This deliberate lie became the motto of the Cornleigh party. It is a lie so flagrant﻿—so palpable﻿—so coarse and unscrupulous, that it is a marvel any English gentleman can make up his mind to utter it.
+Though there was no special trade in Maasbury﻿—and not many shoemakers with their radical awls﻿—still there were large workshops, there was a railway station and its attendant workmen, there were bricklayers (fearfully wicked, self-willed people, bricklayers﻿—nearly as bad as shoemakers), and some very large brickfields, the home of desperation, according to the Cornleigh creed.
+At the last election these folk, voting at last without fear of Robert Godwin and his agents (wonderful it is that such men should find so many willing tools in the practice of oppression), these men ran Cornleigh Cornleigh, Esq., very hard indeed, and reduced his usual majority to a mere handful.
+Was it not natural then that Letitia, with the title of “My Lady” hanging before her eyes, should be fearful of the next election?
+Even if the next election came and found the agricultural labourers still without the right to vote, it must not be forgotten that it would be Cornleigh’s final chance. The labourers’ claims could not be postponed any longer; if not at the next election, at the next after that they would be sure to vote, and how then with Cornleigh Cornleigh?
+And there was another consideration. An election is a costly matter: if he was secure of return, the money was well spent; but if Cornleigh’s narrow majority melted away and he lost it, the money would be wasted.
+The diabolical Ballot Act﻿—the abominable Ballot Act﻿—with its demoralising influence on a people hitherto accustomed to an atmosphere of freedom!
+There had been rumours flying about for some time that in despite of having married so energetic a woman, and in despite of having wrung the last shilling from the tenants, Cornleigh was not so rich as he ought to be, considering the extent of his property. Seasons had been bad, and although the district had partially escaped at first, still they had been trying and unprofitable, and there was now very serious trouble among the tenants. The expenses of the exquisite Letitia, and of the young Cornleigh boys and girls, were no trifle. Personally the Squire never seemed to spend a shilling, unless for a new silk handkerchief for his coat-pocket.
+Yet there were rumours of borrowed money; rumours of the mansion being about to be let﻿—imagine the loss to the town in the absence of “the family” on the Continent!﻿—rumours of the Squire’s being afraid to face the cost of another and perhaps dubious election; rumours of his having intimated an intention of not appearing again as a candidate unless the party liberally supported him with money.
+These rumours had so far an aspect of truth, that the Squire, instead of being in London, was at home while Parliament was sitting. But everyone was confident that Letitia would manage things: “Just the woman for Cornleigh! Capital thing for Cornleigh!”
+
+===Chinese===
+
+近年来，一个幽灵升起，搅扰着康利家的安宁。
+自《投票法案》通过以来，莉蒂西娅在她的宝座上就再没安稳过；在她看来，那法案大有把他们脚下的地基整个挖掉之势，倘若投票权真如所威胁的那样扩及农业雇工，就更不得了。
+若是让农业雇工也投了票——靠着无记名投票，偷偷地投，不受人挟制——他会把康利家怎么样？
+罗伯特·戈德温安慰她，家族事务律师安慰她，另外十四位本区显贵安慰她；可莉蒂西娅是个精明的女人，她的直觉洞察之透彻，远胜过他们全部的逻辑训练和自诩的男子优越。莉蒂西娅认定：一旦雇工们得了选票，无记名投票就会把斧头砍进康利这棵树的树根。
+得了从男爵的许诺之后，她的焦虑加倍了，因为康利能否再度当选进议会，成了头等要紧的事。纵然他的党一时不能执政，在上头也还有偌大的势力，他当上爱德华爵士，几乎是板上钉钉。
+于是种种恶毒都泼到那可憎的《投票法案》头上：在康利党人眼里，它是万恶的化身，它不合英国国性，它冲着我国最珍贵的传统而来；总而言之，《投票法案》，正如甘必大（Gambetta）评说另一桩东西时讲的，就是敌人。
+《投票法案》是这样一部法律：它让每个人都能去投下自己的一票，不必惧怕开罪了哪个党派而遭日后报复。
+《投票法案》是现代的大宪章。
+在它之下，一个人可以照自己的想法、自己的感受、自己明知是对的去行事，任何威吓、恐惧或权势都吓不倒他。
+它保障每个英国人真正的自由；在它之下，英国有史以来第一次出现了自由的投票。
+不列颠夸耀的是自由；可直到无记名投票成为法律，才有了自由。
+我少年时去看过一次选举，为的是看打架。男孩子爱看打架；天性如此。投票棚四周聚着一群人，人人手执粗棍，全佩同一种颜色的标志。谁若胆敢从旁走过而佩的不是他们那种颜色，便会被围住痛打。
+我脑子里至今留着一个人骑白马的鲜明画面：他扣眼里别着自己的标志——不是人群的那种颜色——堂堂正正策马上前来投票。这伙高贵的生而自由的人民挥着棍棒蜂拥而上；他们在他马上打他，也打他的马；把他拽下马来打，还专门把他架起来打；末了他倒在地上，他们就在地上打，随即开始像拖一只口袋似的拖拽他，那时他已人事不省，全无反抗之力。他在那片汹涌的自由选民的人海里从我眼前消失了，后来怎样，我不得而知。
+这对看热闹的男孩子是桩妙事。我本是去看打架的，可骑白马的那个人，我一辈子没有忘记。
+从那以后，把这种事唤作自由，在我看来自始至终就是一句存心的谎话。
+这不是自由，这是最坏、最暴虐的专制。
+在《投票法案》之下，那骑白马的人若还活着，便可以安然无恙地去投上一票；他投了什么票永无人知；任何罗伯特·戈德温都不能再因他凭良心行事而刁难他。
+当年加在敢照自己想法投票的人头上的迫害，在百姓心里刻下的印痕如此之深，以致时至今日，人们也只是部分摆脱了那种恐惧——怕有人会因他们做了自认正当的事，而寻上门来私下暗算。凡愿捍卫自由事业的人，都该盯紧无记名投票的机密是不是真正的机密，因为早有风言风语，说如今也未必回回做得到。
+如今你便明白，新的大宪章通过之时，罗伯特·戈德温手里被夺走了怎样一股巨大的权力；也便明白，莉蒂西娅虽是个精明女人，为什么惧怕给农业雇工选举权。
+康利党人的见解是：无记名投票（那保障自由的东西）败坏（你倒想想！）民心——对这班向来过惯了自由空气的人民。
+这难道不是一句存心的谎话？
+这句由莉蒂西娅写下的话，乡绅背得滚瓜烂熟，每逢公开场合便拿出来当压轴。马斯伯里的体面居民们把它捧上了天。
+这句存心的谎话成了康利党的口号。这谎撒得那么露骨——那么彰明——那么粗鄙而无所忌惮，任何一个英国绅士居然能下决心把它说出口，真是奇事一桩。
+马斯伯里虽没有什么特别的行当——制鞋匠连同他们那激进的锥子也不多——却有大工场，有火车站和车站上的工人，有砌砖匠（顶顶邪恶、顶顶任性的货色，砌砖匠——差不多和鞋匠一样坏），还有几片很大的砖场——按康利家的信条，那可是铤而走险之徒的老窝。
+到了上一次选举，这班人终于不再惧怕罗伯特·戈德温和他的爪牙（说来奇怪，这种人居然能在欺压百姓的营生里找到这许多甘心的帮凶），把康利·康利先生逼得好紧，把他惯常的多数票削得只剩一小撮。
+「夫人」的头衔就在眼前晃着，莉蒂西娅对下一届选举心惊胆战，岂不是顺理成章？
+纵使下一届选举来临时农业雇工仍无投票权，也别忘了那将是康利最后的机合。雇工们的诉求再也拖不下去了；这一届不给，下一届必定要投，到那时康利·康利又当如何？
+还有一层计较。选举是件花钱的事：稳操胜券，钱便花得值；可若是康利那点微弱的多数化掉了、他落了选，钱便打了水漂。
+魔鬼般的《投票法案》——可憎的《投票法案》——败坏着这班过惯自由空气的人民的民心！
+一时以来流言四起，说康利尽管娶了这么个能干的老婆，尽管把佃户们拧到了最后一个先令，以他的产业之大而论，家底远不及应有的厚。年成一直不好，本地起初虽侥幸躲过一些，终究艰难而无利可图，佃户中间如今已有很严重的困厄。讲究精致的莉蒂西娅，还有康利家那群少爷小姐，开销不是小数。乡绅本人倒好像从不花一个先令，除了给上衣口袋添一条新绸帕。
+然而有借债的传言；有府邸即将出租的传言——想想看，「这一家子」去了欧陆，镇上要损失多少！——有乡绅不敢再掏钱应付一场胜负未卜的选举的传言；有他已经放话、除非本党大方地津贴他银钱、否则不再出面作候选人的传言。
+这些传言有几分像真的：议会开会期间，乡绅不在伦敦，偏偏待在家里。但人人都信心十足，莉蒂西娅自有办法：「配康利正合适的女人！康利的好福气！」
+
+### XI / 十一
+===Original===
+
+But some thought it strange that the House of Cornleigh should fear the serfs upon its wide domain﻿—those serfs who had enjoyed for so many centuries its fostering care. Why fear those poor helpless cottagers whose destinies they had swayed so long﻿—whose hearts they had doubtless gained by centuries of kindness?
+Oh foolish House of Cornleigh! Foolish Houses of Cornleigh﻿—very much in the plural, for they are a multitude in number﻿—not to have made friends with Flesh and Blood, instead of grasping so blindly only at the mud underneath; neglecting and utterly ignoring the hearts that beat in the homesteads, laying hands so ambitiously on the mere surface of the earth.
+Assuredly the Houses of Cornleigh will be swept away when the Browns and Shaws and similar folk can give utterance to their minds in the practical form of the vote under the shelter of Modern Magna Charta.
+There is nothing so good as Law; nothing so evil as the Letter of the Law. Sitting alone in his justice-room, or in the midst of the fourteen other magnates at the Petty Sessions, Cornleigh administered the Letter of the Law in its harshest form to the labourers and poor folk who came under the jurisdiction of his tribunal. Most unjust﻿—though strictly legal﻿—were the sentences delivered upon the men who had nominally broken their contracts of service with the tenant farmers.
+It was policy﻿—deep statesmanship﻿—on the part of the landowning Petty Sessions in every case to strictly administer the Law in favour of their own tenants. Nor were the tenants themselves blameless in bringing such charges﻿—legally, yet foolishly﻿—against their men, well knowing that the men would not receive equity.
+Foolish Houses of Cornleigh, making yourselves infamous for unjust justice.
+The wits in Maasbury dubbed the Squire, Mr. Justice Shallow Cornleigh.
+The name stuck, but it was unjust to Shakespeare’s Justice Shallow; for it is a remarkable fact that in Shakespeare even the despicable characters have traits of manliness. Even Pistol beat a man.
+Justice Shallow had heard the chimes at midnight, had made the acquaintance of the bona robas, had been intoxicated (by inference), had sown wild oats in his youth.
+Mr. Justice Shallow Cornleigh had never been man enough to hear the chimes at midnight, nor to sow wild oats. His youth was blameless.
+Justice Shallow had corn and beeves﻿—riches gained by his own perseverance and parsimony in his settled middle-age.
+Mr. Justice Shallow Cornleigh had indeed land and beeves, but he had them in the same way as the puppy gets the hearthrug﻿—because he was born in the family, not because of any exertions of his own.
+Justice Shallow had spirit enough left in his old days to lend Falstaff a thousand pounds to push him at Court.
+Mr. Justice Shallow Cornleigh scrupulously bound every volume of “The Sporting Calendar,” but had never made a bet.
+Justice Shallow, lean and foolish, had traits of manliness; but of Cornleigh nothing of the sort had ever been recorded. The head of the House of Cornleigh was a nonentity.
+This was his fault, his guilt, his crime, in that he did nothing﻿—that he left all things to his steward Robert Godwin, to his Letitia, to the fourteen other magnates whose sentences he pronounced in Petty Sessions.
+With his authority he stamped their folly, and became responsible for it. Iniquity was done in his name, and he cast down his eyes and did not see it.
+It is a terrible thing when a fool sits in the place of power. Oppression is done without redress.
+The system is beyond defence which permits fools to sit in the place of power.
+Cornleigh himself was personally guiltless, but he made possible the crimes of others; he signed his name and sanctioned their tyrannies. Yet even in Maasbury, where so much had been done to alienate everyone, there was no animosity against the Squire himself. It was felt that it was not him.
+“Just the thing for Cornleigh! Capital thing for Cornleigh! Most energetic woman﻿—just the woman for Cornleigh!”
+Whenever an important division was at hand, the Squire ran up to town, patiently sat out the debate, recorded his vote on the right side, and came down home again to his morning cigar in the lane.
+His morning cigar in the lane under the oak was Cornleigh’s real life. Cast down upon the sward, his gaze did not appear conscious of the sunshine or the shade, the white clouds drifting over, the squirrels leaping, the blackbirds passing from time to time. But we do not see with our eyes only; we possess a sense which enables us to feel that things are there without actually seeing them. The outward appearance is not always an indication of the inner feelings, any more than the acts by which the world judges are always of our own free will. The inscrutable Squire may have seen, may have felt, and understood much more than he was credited with. “He never looks at no girls,” said the keeper.
+Possibly Cornleigh saw the “girls” without exhibiting signs of admiration; possibly he had sometimes met women whose gentleness of demeanour reminded him that a happier fate might have been his had not a Letitia appeared; possibly sweeter feminine influences might have led him to act a little for himself, to examine and think before he affixed his signature to documents, of the real effect of which he was now profoundly ignorant or indifferent.
+Still she was “just the woman for Cornleigh.”
+Possibly the Squire, sitting sideways in his justice-room, was really perfectly conscious of Felise’s presence, and not insensible to her loveliness.
+When at last the business was over, and someone asked if anyone wished to make an application to the magistrate, Felise motioned old Abner to rise, and advanced with him to the table. For a moment the Squire glanced at her, instantly resuming his downward look.
+“You wish to make an application?” said the magistrate’s clerk. Old Abner did not answer him, but stared hard at Cornleigh.
+“I knowed yer grandfeyther,” he said, shaking as he held on to the edge of the table in lieu of his sticks. For once I must write the words as he spoke them.
+The Squire did not reply.
+“I knowed yer grandfeyther,” repeated the old labourer. “You bean’t such a man as he wur.”
+“What is it you want?” asked the clerk.
+“State what you want,” repeated Cornleigh.
+“You bean’t half the man yer grandfeyther wur,” said old Abner. “Why doan’t yer do summat? Why be yer allus at home? Yer grandfeyther used to come round to us folk.”
+“This is irrelevant,” said the clerk.
+“Irrelevant,” said the Squire.
+“Don’t you know what you want?” asked the clerk. Had not Felise been there they would have quickly hustled the old fellow away.
+“Want! of course I knows. I wants to know why *he* doan’t do summat. There be a passel [parcel] of fools about, I can tell ’ee.”
+“His worship cannot sit here to listen to this,” said the clerk.
+“Why bean’t yer gone up to Parliament House?” said old Brown, quite heedless of the clerk.
+“Perhaps you will be good enough to explain what the man wants,” said the clerk, addressing Felise.
+A little confused by the unfamiliar surroundings, Felise tried to make them understand. The clerk helped her by cross-questioning, and at last it was clear that the application was for permission for the aged labourer to end his days in his cottage.
+“He has made such a capital garden,” said Felise, able to speak now. “He will never be able to live away from his garden. Could you not let him stay, Mr. Cornleigh? He worked for your grandfather and for your father﻿—he really has been a faithful old servant, and he cannot have much longer to live. It is not a great thing to grant. Do, please, think how very old and helpless he is!”
+The Squire glanced at her﻿—the excitement had flushed her cheek; she was radiantly beautiful﻿—and as quickly looked down again.
+“It is clearly a matter for Mr. Godwin,” said the clerk.
+“Evidently it is a matter for Godwin,” said the Squire, who always repeated what his advisers had said for him.
+“No, no,” said Felise quickly. “Do, please, decide this one little thing yourself, Mr. Cornleigh.”
+The Squire got up and went into the next room, followed by the clerk; they held a short consultation, and returned again.
+“His worship will confer with his steward,” said the clerk.
+“But﻿—but,” said Felise, “if you would look into it yourself, Mr. Cornleigh, you would see﻿—you would﻿—”
+“Mr. Cornleigh will confer with his steward,” said the clerk, closing his book and rising.
+“I﻿—I﻿—hum﻿—ah﻿—I mean,” said the Squire, as he too rose and began to retreat, glancing momentarily, “I will confer with my steward.”
+“But doan’t you know I?” said old Abner, as the Squire turned his back. “Doan’t you know I? Bless ’ee, I bought pegs of yer grandfeyther!”
+Squire and clerk were gone together; old Abner became very indignant.
+“Why didn’t he speak to I?” he grumbled. “I knowed his grandfeyther. Why doan’t he do summat hisself? A bean’t half the man his grandfeyther wur.”
+Felise could not persuade him to come away till the sergeant of police approached, and taking the old man by the arm quietly led him downstairs, and out into the roadway. There he went quietly with her, still muttering to himself about the Squire’s “grandfeyther.” She drove him home, and left him at the cottage.
+Mr. Goring was not in the least surprised at the failure of the attempt; for they considered it a failure since the Squire was going to consult with Mr. Godwin.
+Mary Shaw was very dull and downhearted when she heard about it; she had had such hopes in her mistress, believing that her beauty would be sure to carry the day.
+In his cottage old Abner was complaining to his wife of Felise’s interference and bad management. He was sure he should have got on all right if he had seen the Squire by himself, but she spoilt everything. “Hur would keep talking,” he said. “Hur kept on talk, talk, talk.” The truth being that he could say nothing for himself, and Felise had explained everything.
+Ingratitude is the nature of old Abner’s race; so many hundred years of hard poverty and petty oppression have crushed out the better feelings, especially in the aged. For one act of kindness in eighty years, why should they feel grateful?
+Still the fact remains that they are ungrateful, speaking ill of those who wish them well, incapable of understanding goodness of heart; the fact remains and renders them uninteresting and repellent, so that sympathy cannot attach itself to them. A little experience of their ways is sufficient to destroy the interest of the kindest-hearted.
+
+===Chinese===
+
+可有人觉得奇怪，康利府竟会怕自家广大领地上的农奴——那些几百年来受着它悉心照料的农奴。为什么要怕那些可怜无助的小屋人家呢？他们的命脉被攥了这么久，他们的心，几百年的恩情想必早收服了。
+哦，愚蠢的康利府！愚蠢的众康利府们——大大地要用复数，因为他们数不胜数——竟不知道去同血肉之人交好，只会一味瞎抓脚下的泥土；把田庄里那些跳动的心一概冷落、全然无视，野心勃勃地把手掌只按在薄薄的地皮上。
+等到布朗家、肖家和与他们一样的人，能在现代大宪章的庇护下用选票这种实际形式说出心里话的那一天，这些康利府们笃定要被一扫而光。
+没有什么比法律更好；也没有什么比法律的死条文更坏。独坐执法房也罢，坐在轻罪法庭上十四位显贵中间也罢，康利对他法庭辖下的雇工穷人们，一贯以最严酷的形式施行法律的死条文。对那些名义上毁了同佃户雇主佣工合同的汉子们，判词大多不公——虽说条条于法有据。
+地主把持的轻罪法庭逢案便严执法律、偏袒自家佃户，这是方针——是深谋远虑的治国术。佃户们自己也并非无过：明知手下的汉子讨不到公道，还要依法——却是愚蠢地——提出这些控告。
+愚蠢的众康利府们，以不公的公道把自己弄得声名狼藉。
+马斯伯里（Maasbury）的俏皮人给老爷起了个诨号：夏禄·康利法官大人。
+这名字叫开了，可冤枉了莎士比亚（Shakespeare）笔下的夏禄；因为有个值得注意的事实：在莎士比亚笔下，连可鄙的角色也有几分丈夫气。毕斯托尔（Pistol）还揍过人呢。
+夏禄法官听过午夜钟声，结识过那些花娘，喝醉过酒（这是推断），年轻时也荒唐过。
+夏禄·康利法官大人呢，从来算不得男子汉，不曾听过午夜钟声，也没荒唐过。他的青春无可指摘。
+夏禄法官有谷子有牛——那是他安顿下来的中年靠自己的勤勉和吝啬挣下的家当。
+夏禄·康利法官大人固然有地有牛，可他得来的路数，跟小狗趴上炉前地毯一样——只因为生在这户人家里，不是靠自己挣的。
+夏禄法官到了晚年还有精神头，肯借给福斯塔夫（Falstaff）一千英镑，好去朝廷钻营。
+夏禄·康利法官大人则一丝不苟地给《赛马年鉴》每卷装订成册，却从来不曾下过一回注。
+夏禄法官干瘦愚蠢，好歹有几分丈夫气；康利呢，这一类的事一桩也无案可查。康利府的家主是个空壳子。
+这正是他的过失、他的罪咎、他的罪孽：他无所作为——把一切都丢给管家罗伯特·戈德温（Robert Godwin），丢给他的莱蒂西娅，丢给那十四位大人物，再由他在轻罪法庭上宣读他们的判词。
+他用自家的威权给他们的愚行盖了印，也就替它们担了干系。恶行借他的名义施行，他垂下眼皮，视而不见。
+傻子坐上权位，是件可怕的事。压迫横行，无处申冤。
+一种容许傻子坐上权位的制度，是无可辩护的。
+康利本人倒是清白无辜，可别人的罪孽因他而成为可能；他签下自己的名字，为他们的暴虐背书。然而，连在马斯伯里这个人人被伤透了心的地方，也没有谁恨这位老爷本人。人们总觉得那不是他。
+「正配康利！康利娶她真是再好不过！多能干的女人——正是康利的贤内助！」
+每逢重要表决在即，老爷便赶进城去，耐着性子听完辩论，在该投的一边记下自己一票，再回到乡下，回到小路上他那支晨间雪茄跟前。
+橡树下小路上的那支晨间雪茄，才是康利真正的生活。目光垂落在草皮上，似乎不见阳光与浓荫，不见白云飘过、松鼠腾跃，也不见时时掠过的乌鸫。可我们并非只用眼睛看；我们另有一种感觉，不必真看见，也能觉出万物就在那里。外表未必总能说明内心，正如世人据以评断的那些行为，未必都出于我们自己的意愿。这位莫测高深的老爷，看见的、感到的、明白的，也许远比人们以为的要多。「他打眼都不瞧姑娘们一下，」看守人说。
+也许康利看见过那些「姑娘」，只是不露倾慕之色；也许他有时遇见过一些女子，她们的温婉举止令他想起来：若不是莱蒂西娅出现，他本可以有一份更好的命数；也许更温柔的女性影响本可以引他多少为自己做点主，在签字画押之前先审量一番、思索一番——如今他对那些文书究竟有何实效，或是一无所知，或是漠不关心。
+可她依然是「正是康利的贤内助」。
+也许侧坐在执法房里的老爷，其实清清楚楚觉出了费丽丝（Felise）在场，也并非对她的美貌无动于衷。
+案子终于了结，有人问还有没有人要向治安官递申请，费丽丝便示意老阿布纳起身，同他一起走向案前。老爷朝她瞥了一眼，随即又恢复了垂视。
+「你要递申请？」治安官书记员问。老阿布纳不理他，只死死盯着康利。
+「俺认得你爷爷，」他说，两只手没了手杖，只好扒着桌沿，身子直颤。这一回，我得照他说话的原样把词儿记下来。
+老爷没有答话。
+「俺认得你爷爷，」老雇工重复道。「你可赶不上他那个人儿。」
+「你到底要什么？」书记员问。
+「说说你要什么，」康利照样重复。
+「你连你爷爷的一半儿都赶不上，」老阿布纳说。「你咋不干点儿啥？咋成天价蹲在家里？你爷爷往常还来俺们这些人家里转转呢。」
+「这不相干，」书记员说。「不相干，」老爷跟着说。
+「你不知道自己想要什么吗？」书记员又问。若不是费丽丝在场，他们早把这个老头儿轰出去了。
+「要啥！俺当然知道。俺想知道他咋不干点儿啥。周遭有一大帮子傻子，俺跟你说咧。」
+「老爷大人不能坐在这儿听这些，」书记员说。
+「你咋还不滚去国会大厦？」布朗老头说，全然不理会书记员。
+「麻烦您说说这老头儿到底要什么吧，」书记员对费丽丝说。
+费丽丝被这生疏的场面弄得有些慌，还是尽力让他们明白。书记员连连追问帮腔，末了总算说清了：申请的是让这位老雇工获准在自己的小屋里终老天年。
+「他把园子侍弄得那样好，」费丽丝这下能开口了。「离了他的园子他活不成的。康利先生，您就不能让他留下吗？他给您的祖父做过工，也给您的父亲做过工——他实在是忠心耿耿的老仆人，也活不了多久了。这算不得什么大恩典。求求您，想想他多么老、多么无助吧！」
+老爷朝她瞥了一眼——激动染红了她的脸颊；她美得灼灼照人——随即又飞快地垂下眼去。
+「这显然该归戈德温先生管，」书记员说。「显然该归戈德温管，」老爷说——替他说话的人怎么说，他总是照怎么说。
+「不，不，」费丽丝急忙说。「康利先生，求您了，就这一件小事，您自己拿个主意吧。」
+老爷起身进了隔壁房间，书记员跟着；两人短短商议了一回，又回来了。
+「老爷大人要同管家商量，」书记员说。
+「可是——可是，」费丽丝说，「康利先生，您要是亲自过问一下，您就会明白——您就会——」
+「康利先生要同管家商量，」书记员合上本子，站起身来。
+「我——我——呃——啊——我是说，」老爷也站起身，一边退一边匆匆瞥了一眼，「我去同管家商量。」
+「你不认得俺？」老爷转过身去时，老阿布纳还在说。「你不认得俺？老天爷保佑你，俺还买过你爷爷的木橛子呢！」
+老爷和书记员一道走了；老阿布纳气得不行。
+「他咋不跟俺说话？」他咕哝道。「俺认得他爷爷。他咋自己不干点儿啥？他连他爷爷的一半儿都赶不上。」
+费丽丝怎么劝他都不肯走，直到警察巡佐走过来，拉住老人的胳膊，把他悄悄带下楼，带到外面的路上。这他才安安分分跟着她走，嘴里还咕哝着老爷的「爷爷」。她驾车送他回家，把他送到小屋门口。
+这一趟无功而返，戈林（Goring）先生毫不意外；老爷既要去同戈德温先生商量，他们便认定这是败了。
+玛丽·肖（Mary Shaw）听了这事，蔫蔫地满心沮丧；她原本对女主人抱着好大的指望，相信她的美貌必能马到成功。
+小屋里，老阿布纳正向老伴抱怨费丽丝多事、不会办事。他笃定，若是自己单独见老爷，本可以一切顺顺当当，偏是她把事情全搅坏了。「她就光会说话，」他说。「她就是说呀、说呀，说个没完。」其实呢，他自己什么也说不出口，全靠费丽丝把话讲明白。
+忘恩负义，是老阿布纳这一族人的天性；几百年的赤贫与小压迫，早把较好的情感碾轧殆尽，尤其在老人身上。八十年里只得一回善遇，凭什么要他们感恩？
+然而事实终究是：他们不知感恩，说盼着他们好的人的坏话，领会不了好心肠；这事实摆在那里，使他们显得乏味可憎，叫同情也无处附着。同他们稍稍打过一点交道，便足以磨掉最热的心肠。
+
+### XII / 十二
+===Original===
+
+Felise was sitting with Martial in the shade of the trees in Robert Godwin’s garden. This was a week after the return of Ruy, whose return had in fact brought it about, though in a manner unknown to either of them. The scanty foliage of the tall poplars and dying sycamores scarce gave them shelter from the slant rays of the evening sun.
+In that garden nothing had been planted afresh for generations; the boughs fell away with age, and no new spray grew to fill the interstice, till by degrees there was not much left beyond the trunks, stark and sere-tipped.
+The apples had ceased to bear, and the plums, as the felt slips rotted from the nails, drooped forward from the wall, destroying themselves with their own weight.
+The caterpillar had worked its fell intent, and the leaves remaining were shrivelled and brown.
+Mosses grew along the coping of the wall, and marked with green lines the mortar between the stones.
+A ragged hedge had encroached inwards on the grass plot; briars and brambles laid their hands on the turf.
+The sward was whitish-green; neglected for twenty years, it had been recently mown, and the stalks of the grasses gave it this colour.
+A sense of scantiness﻿—meanness and scantiness﻿—was everywhere about the place. Before them was the end wall of the house; it was narrow and low, and the roof sharp-pitched; the grey-stone slates weighed heavily on it. Some lichen had partly covered the brick against which the red sunset had shone so many years. The one small window at this end overlooking the garden was discoloured, and the panes seemed to have lost their transparency.
+Beyond the house the farm-buildings and ricks stood out plainly; no trees intervened to give seclusion to the homestead.
+The mean and scanty house, the bare trees, the whitish-green grass plot, the entire absence of flowers, the gravel path unweeded, the neglect and desolation indicated that the owners for generations had found their solace elsewhere than in the culture of home.
+The butterflies from the meadows at hand floated over, and left this sullen patch in the midst of the summer cloth of gold far behind them. The swallows did not descend to the eaves, for their nests had been thrust down with poles year after year till their affectionate clinging had at last been repulsed.
+All the glory of the summer evening could not light up the meanness of the place.
+A great passion renders the eyes of the imaginative as unobservant as those who possess no imagination. Felise did not see the scanty foliage which hardly prevented the sun from burning her cheek, the mean and flowerless garden, or the narrow and discoloured window. Her heart was occupied, and the sterile scene was nothing. Martial was there, and that was enough.
+They were talking of things not in the least relevant to their thoughts, as is often the case when the world, if it could see, would smile and say, “They are lovemaking.” Deeds in no degree exhibit the real character, nor do words express the ideas in the inmost mind. Even the deepest lovers whose hearts are as one often talk quite apart from their thoughts. But Martial was not a lover.
+“I like to see Shakespeare played,” Martial was saying, “without any scenery or accessories.”
+Newspaper topics, the passing book, some allusion to the theatre﻿—these were the subjects they had discussed, as chance acquaintances discuss them. Felise happened to remark that she much wished to see Shakespeare on the stage.
+“He is spoiled,” said Martial, “with rich dresses and diamond rings on the actresses’ fingers, with gorgeous scenery, with the very accuracy of the imitation of his era. It is not Shakespeare﻿—it is dress and glitter, and strut and mouthing; and you can never forget the advertisements which tell you you must admire it, it is so real, so lifelike. But that is just what makes it so unreal.”
+“Too mechanical,” said Felise.
+“Yes, that is it, too much machinery and upholstery﻿—the spirit of the play buried under Turkey-pile carpets, smothered and lost. But if you can only see Shakespeare on bare planks, in a common room﻿—a mere bare platform﻿—and perhaps but badly lighted, and the players in their ordinary dresses, or but just distinguished with a sword, or some emblem, and without any scenery at all, then, indeed, it is most beautiful.”
+“He is full of beautiful thoughts,” she said.
+“And then those beautiful thoughts come straight to you,” he went on, “and you feel them and think with them. It does not matter in the least if the actors are good or bad, indeed it does not want any acting at all﻿—the words are enough; and as you listen, lo! the bare planks of the platform fade away, and the depth of the green forest comes, and you hear the sound of falling water, and the song of birds, and yonder are deer in the glade. Something goes right to your heart, and it is so real and so true that the tears rise in your eyes﻿—for there is something sad in life always, and there is something sad in the very joyfulness of Shakespeare’s songs. When they sing, ‘For love is crowned with the prime’﻿—you remember ‘Between the acres of the rye’﻿—you can see the green corn and hear the nightingale, who sings while the corn is green. It is so beautiful, and yet it is so sad.”
+“I wish I could see it played like that.”
+“There are no actors then﻿—Shakespeare plays to you,” said Martial. “He plays himself, and speaks to you. It needs no actors. The best actors are in the way, they interfere; you see them and not Shakespeare. It is very wonderful, I cannot understand it, but there is that in Shakespeare which is not in any other book﻿—something that makes things real, as when Juliet tears down the artificial green leaves and throws them to Romeo; the leaves are as real as real can be.”
+“I will try and hear the plays without good actors,” said Felise.
+“You can see the stars plainly when Jessica’s lover speaks of them,” went on Martial, excited with a favourite subject and all aglow with his fired imagination; “you can see the heavens inlaid. You have seen the sky, I am sure you have, thickly studded with stars, so close together that the point of a needle would scarcely go between them. Once now and then the sky is like this. When I hear the words spoken on the stage I can shut my eyes and see the sky white with these myriads of stars. Shakespeare was always out-of-doors, in the fields and woods, and on the hills﻿—you may be certain that he was; some of his plays ought to be played in a green meadow. And the poems, they are hawthorn and June roses. But no one seems to care about them now﻿—no one cares for anything outside cities. In the sonnets﻿—” he stopped suddenly, and looked at his watch. “Mr. Godwin is a long time,” in a different and ordinary tone of voice.
+Martial had caught himself at his old extravagances, his old romancing, his old ideals coming up again, and beside a woman. This would not do. He would guard himself carefully in future, and talk of anything but the ideal or imaginative.
+All that Felise had once found in her solitary communings among the woods and far hills, now came to her in the tones of his voice. Yet she had scarcely heard the words he had uttered, and barely followed their meaning. She was thinking so deeply of the man, she could not think of what he said; she was silent for some time after he ceased.
+Presently, remembering he was one of Cornleigh’s largest tenants, she mentioned the case of old Abner, and asked if Martial would use his influence with the Squire.
+“I have no influence,” said Martial; “I am very sorry. I can do nothing. Don’t you know that farmers are despised? This Cornleigh Cornleigh was once asked by a tenant to put down a plank-floor in his house, as he suffered from rheumatism, and the stone-floor was cold. The Squire said stone-floors were good enough for farmers.”
+“I have heard that Mrs. Cornleigh says it is ridiculous farmers’ daughters should be called ‘Miss.’ ”
+“There is not the least chance for your aged cottager,” said Martial. “To the workhouse he must go; it’s good enough for him, you see. It is brutally cruel.”
+“Why are people so unfeeling?” said Felise. “I cannot understand why they are so harsh.”
+“Perhaps it is a lack of perception,” said Martial. “They do not see the misery they are causing; they cannot put themselves in someone else’s place. Has Mr. Goring been asked to sign the requisition and subscribe to the testimonial?”
+“Testimonial?”
+“To Edward Cornleigh Cornleigh, Esq., for his long and faithful service in Parliament. There is to be a grand demonstration to induce him to continue our representative. Everybody will go to Maasbury that day.”
+“Papa﻿—I mean Mr. Goring﻿—will not subscribe, I am sure.”
+Of trifles like these they talked while the sun declined, conversing not of what was in their thoughts, but making up little speeches addressed to the audience, as it were.
+
+===Chinese===
+
+费丽丝和马夏尔坐在罗伯特·戈德温家花园的树荫里。这是鲁伊回来一周之后；事实上正是鲁伊的归来促成了这一幕，只是促成的方式他们两个都无从知晓。高高的白杨和垂死的老梧桐只剩稀疏的叶子，几乎遮不住西斜的太阳。
+那园子里几代人不曾新栽过一草一木；枝条老去脱落，没有新梢长出来填补空隙，渐渐地，只剩下光秃秃、梢头枯焦的树干。
+苹果树早已不结果了；李树呢，随着拴枝的毡条从钉子上朽烂，从墙头向前垂下来，被自己的重量压垮。
+毛虫做成了它们狠毒的功业，残存的叶子皱缩而枯黄。
+青苔沿着墙帽蔓延，用绿线在石缝的灰浆上画出道道印子。
+一道破败的树篱朝草地里侵进来；野蔷薇和荆棘把爪子搭上了草皮。
+草地泛着白绿色；荒了二十年，最近刚割过，草梗子便给它染上这么个颜色。
+一种寒俭之感——寒酸而俭啬之感——弥漫在这地方的每个角落。他们面前是房子的山墙；墙窄而低，屋顶尖陡，灰石板沉沉地压在上面。多年来红艳艳的落日一直照着的那面砖墙，如今半覆着地衣。这一头俯瞰花园的唯一一扇小窗已经变色，窗玻璃仿佛失掉了透明。
+房子那边，农舍建筑和草垛赫然在目；没有一树一木遮隔，庄宅毫无隐蔽可言。
+这寒酸俭啬的房子，光秃的树，白绿的草地，花卉的一概阙如，长满杂草的碎石小径，这一片荒芜破败都表明：主人家多少代人，是在家园的经营之外别寻慰藉的。
+近旁草甸里的蝴蝶翩翩飞来，又飞过去，把这盛夏金缕衣当中一片阴沉沉的角落远远抛在身后。燕子不肯落到檐下来，因为它们的巢年复一年被竹竿捅掉，那一片痴恋的栖依，到底叫人给绝了。
+夏日黄昏的全部光华，也照不亮这地方的寒碜。
+炽烈的情感使富于想象的人变得同没有想象的人一样视而不见。费丽丝看不见那挡不住太阳灼她脸颊的稀疏树叶，看不见那寒碜的无花花园，也看不见那扇窄而变色的窗。她的心被占满了，这片荒芜的景致什么也算不上。马夏尔在这儿，这就够了。
+他们谈的事情同各自的心思毫不相干——世上人若瞧见了，常会含笑说一句「他们在谈情」的时候，多半正是这般情形。行止丝毫显不出真品性，言语也道不出心底最深处的念头。就连心心相印的爱侣，谈的也常常全然岔开心事。何况马夏尔并不是爱侣。
+「我喜欢看莎士比亚的戏，」马夏尔正说着，「不带一点布景和行头。」
+报纸上的话题，眼下流行的书，几句关于剧院的闲话——他们谈的就是这些，像萍水相逢的熟人那样。费丽丝偶然说了一句，她很想看舞台上演的莎士比亚。
+「叫他给糟蹋了，」马夏尔说，「华服呀，女演员指头上的钻戒呀，绚烂的布景呀，还有对他那个时代亦步亦趋的考究仿造。那不是莎士比亚——那是衣裳和光亮，是装腔和做势；何况你总忘不了那些广告，说您务必赏叹，多逼真，多栩栩如生。可恰恰是这一点，叫它假透了。」
+「太机械了。」费丽丝说。
+「对，正是这样，机关和铺垫太多了——戏的神魂埋在土耳其长绒地毯底下，闷死了，埋没了。可你要是能在光板子上、在一间寻常屋子里看莎士比亚——就一座光秃秃的台子——灯光兴许还昏暗，演员穿平常衣裳，或者只凭一柄剑、一样标记分辨角色，压根儿没有布景——那才真是美极了。」
+「他满是最美的思想。」她说。
+「于是那些美的思想便直直地送到你心里，」他接着说，「你感到它们，随着它们想。演员演得好坏全不相干，其实压根用不着演——有那些词句就够了；你听着听着，看哪！台子的光板褪去了，绿林的深处来了，你听见瀑布的水声、鸟儿的歌唱，林间空地上那边还有鹿。有什么东西直抵你的心，那样真，那样实，泪水涌上你的眼眶——因为人生总含着几分悲伤，就连莎士比亚那些歌的欢快本身里，也含着几分悲伤。他们唱『爱以青春为冠冕』的时候——你记得那首『在黑麦的田垄之间』——你看得见青青的麦子，听得见夜莺，麦子青青的时候它一直在唱。那么美，却又那么哀。」
+「但愿我能看到那样演的戏。」
+「那时便没有演员了——是莎士比亚亲自演给你看，」马夏尔说。「他自己扮演自己，对你说话。用不着演员。最好的演员反倒碍事，他们横在中间；你看见的是他们，不是莎士比亚。这真是奇妙，我也说不明白，可莎士比亚身上有一种任何别的书里都没有的东西——一种叫万事变得真实的东西，就像朱丽叶扯下那假造的绿叶抛给罗密欧的时候；那叶子真得不能再真。」
+「往后我要试着去听没有好演员的戏。」费丽丝说。
+「杰西卡的恋人讲起星星的时候，你就能清清楚楚看见那些星星，」马夏尔继续说，为这个心爱的话题所激动，点燃的想象使他满面生光；「你看得见那镶满星斗的天穹。那样的天空你见过的，准见过，繁星密布，星与星近得针尖都插不进去。天穹偶尔会有这样一夜。在台上听到那些词句时，我能闭上眼，看见满天繁星把夜空照成一片白。莎士比亚总是在户外，在田野和树林里，在山冈上——这一点你可以笃定；他的有些戏，就该在青青草地上演。还有那些诗，它们就是山楂花和六月的玫瑰。可如今似乎谁也不把他们放在心上了——城市之外的东西谁也不放在心上。说到十四行诗——」他猛地刹住，看了看表。「戈德温先生去了好久了。」换了一种平平常常的声调。
+马夏尔及时收住了自己——他的老毛病，他那些旧日的遐想、旧日的理想又冒头了，而且还是当着一个女人。这可不行。往后他要严严守住自己，什么都可以谈，独独不谈理想，不谈想象。
+费丽丝从前在树林间、远山上独自神游时所寻见的一切，此刻都在他的声调里来到她身边。然而他说出的话她几乎没有听进，意思也几乎没有跟上。她太深地想着这个人，想不了他说的话；他停下之后，她还沉默了好一阵。
+过了一会儿，想起他是康利家最大的佃户之一，她便提起老阿布纳的事，问马夏尔可愿在乡绅面前代为说项。
+「我没有影响可言，」马夏尔说，「非常抱歉。我无能为力。你不知道庄稼人是叫人瞧不起的吗？这个康利·康利，曾有佃户求他在屋里铺一层木板地，因为那人有风湿病，石板地太凉。乡绅说，石板地对庄稼人已经够好的了。」
+「我听说康利夫人说过，庄稼人的女儿也配称『小姐』，简直可笑。」
+「你那老村户没有半点指望，」马夏尔说。「他只能进济贫院；你瞧，那对他就算好的了。狠得残忍。」
+「人们为什么这样无情？」费丽丝说。「我不明白他们为什么这样狠心。」
+「也许是感觉迟钝，」马夏尔说。「他们看不见自己造下的苦；他们设身处地不了别人。请愿书和赠礼的认捐，请过戈林先生签名了吗？」
+「赠礼？」
+「献给爱德华·康利·康利先生的，酬谢他在议会里长期忠实的效力。还要办一场盛大的集会，劝他继续做我们的代表。那天人人都要去马斯伯里。」
+「爸爸——我是说戈林先生——肯定不会捐的。」
+日头西沉，他们谈的就是这些琐事；谈的全不是心里想的，倒像是编些小话，说给旁观的人们听。
+
+### XIII / 十三
+===Original===
+
+Felise was thinking: “How well he talks﻿—what ideas he has! his voice is low, but it is deep and strong; his lips are well-shaped﻿—I should like a kiss. That is a shabby old coat; yes, your coat is much worn, sir, but it suits you; you look a gentleman all the more, perhaps. How I should like to give you a new one! Who gave you that gold pin in your tie, I wonder﻿—some woman? His ears are good; most men have ill-formed ears. His hair is very fine, like silk. I wonder what he is thinking of﻿—me﻿—is he thinking of me at all? There is a small mole on his neck. Why doesn’t he look at me﻿—he has such fine eyes? Your hands are not small, sir, nor are they white. I do not like white hands; they look as if they could not do anything. Your hands are a little sun-browned, and they are not small and feeble; I think you could give anyone a hard knock, though you are not very big. Why don’t you look at me? Look at me straight in the face, now do, there’s a dear! I hope he is trustful, but why does he look away?﻿—he looks anywhere rather than at me. Yes, you have a very good neck﻿—that makes your head appear so good. Why do you want to hide your eyes? I wish my hair was just the same shade as his; how nice it must be to have hair that colour! His boots have been mended. Ah! it is hard times with him﻿—wish I was sharing them! His handkerchief wants darning. How glad I am I gave him his horse again! How angry papa will be when he finds out what I did! He *is* handsome﻿—I wonder how many girls have flattered him! I dare say he is quite spoilt. Will he ever like me? He will not look at me; I will contradict him presently, then perhaps he will.”
+Martial was thinking: “How fortunate I exhausted all my romance before I met her! There is no knowing to what lengths I should have gone; but luckily all those extravagances are gone by. These are very common old Windsor chairs. I don’t believe our miserly steward has a respectable chair in his dog-kennel, i.e. his house﻿—wretched hard old chairs; but how gracefully she rests herself in hers! Her body seems to poise on itself and repose without the chair, as if the chair was merely put there to content the eye of the spectator; she rests like an Immortal on the ether. Really she does do things nicely﻿—to see her walk, it is a picture. I think she sighs now and then. I believe she breathed more deeply just then; of course she does that because it makes her bust swell and fall more. Oh yes, the cunning of these women is something beyond the power of man to circumvent. Breathe as deeply as you like, it is no use. I am case-hardened. I have been through all these experiences﻿—old birds and chaff, you have heard. Very beautiful no doubt, but still a woman. Very interesting indeed. I know more than you think. What a lovely shoulder she has beneath that dress﻿—I shall never forget it. You don’t know what a view I had when you were bathing. And her hair reaches down to her knee, very nearly; thick, too, wavy and fine. But that is nothing to her shape and her knee﻿—there, she has just moved her knee. I can see it quite plainly through the dress as I saw it then, white and dewy from the water. She makes believe to listen to everything I say﻿—just as if she cared, just as if she liked what I say about things. What a stupid I am to talk to her of anything beside a bonnet! I can feel she keeps looking at me; very likely she wants to try another glance on me﻿—long and passionate. No, no, nothing of the kind; I won’t permit you. I will keep my eyes on the grass or the trees as firm as possible. In the sonnets there is a line﻿—pooh! I will not remember such folly. I wish she would move a little farther away. I can feel her sitting near me. I don’t like this﻿—when’s Godwin coming? I must get out of it. Her shoulder and her neck, and her white knee﻿—her dress is quite transparent to me. I never could have thought there was anyone so lovely in the world. Now her hand﻿—there it is drooping; it is not only white, it is lit up within with some delicious light﻿—some clearness, as if it was the dawn under the skin. There, she has raised her hand; she rests her head against it a moment. Now see, it is not transparent like that of anyone very ill; it is plump, but it is alight, aglow﻿—the dawn is inside it. She is Greek, and yet she is not; she is English-Greek; the mingling of the styles of the antique and the English produces the greatest beauty. She feels delicious to sit by; something seems to influence me; it is extraordinarily pleasant sitting by her. There is something dreamy in it, as if she were Cytherea. Here, what am I at! Romancing. She’s only a woman. However, I need not worry myself about occasional lapses. I am hardened enough, in all conscience. This sort of creature is very well as a Picture; you don’t want to get excited over it. She looked straight at me then. No, I am *not* going to look at you﻿—much too cold for that. Must say something, I suppose. Now I have sat by her once, I could do so every day without the least danger. There, the sunlight has touched her hair﻿—”
+Aloud he said: “The sun is still very warm, although sinking.”
+“The warm weather is welcome to you, I suppose; it is good for your wheat, is it not?” she replied.
+“Yes, it is; still it is not much use. It is too late﻿—or seems so. Any weather is good enough for a despised farmer.”
+“I do not see why they should be despised.”
+“I am weary of it,” said Martial, suddenly throwing off his air of studied indifference. “We go on﻿—at least I do﻿—from hand to mouth, year after year; it is a most unpleasant position. We are permitted to exist﻿—on charity. As a great favour, out of his gracious benevolence our landlord presents us with ten percent﻿—as a present, not as our right. I think I shall get out of it. I am very much inclined to sell off and go to the States﻿—”
+“The States!” repeated Felise in a low voice, shocked and alarmed.
+“Yes, I think so. This system of touch-the-hat is too much for me. Certainly the farmers are very much to blame; it is perfectly sickening to see their servility, all praising and be-lauding and applauding the very men they hate. There is nothing sturdy or independent about the British farmer of our day﻿—truckling to the landlord, and truckling to the steward, and truckling to the solicitor, and truckling to the parson; it is most contemptible. If they had had the courage to say what they thought, and if they had had the common sense to combine together, they could have done whatever they chose. But as for combination, they are incapable of it. Now it is too late.
+“Why too late?”
+“The labourers﻿—your old cottager, for instance﻿—are going to have votes, and in future the country, I mean the rural districts, will be in their hands. The farmers as a governing class will disappear.”
+“Then old Abner will be able to stay in his cottage,” said Felise, naturally jumping to a conclusion.
+“Events will not move quick enough to serve him, I fear,” said Martial. “His wrong is but one among so many. What rouses my indignation is the complacent assertion that there is really nothing wrong. So much philanthropy, and so many reforms in workhouses and prisons, and in the laws, they say, have removed everything cruel and harsh, while I believe it is just the reverse; I believe there is just as much cruelty and harshness in the workhouses and prisons and infirmaries﻿—in the whole system﻿—as ever there was. Really, I do think that the more philanthropy is talked about, and especially scientific philanthropy, the more individual suffering there is. It is all so vague. They give thousands to hospitals﻿—not a penny to a poor man. Cornleigh Cornleigh would subscribe a hundred pounds to a new hospital, but he would not permit your aged cottager to stay in his home﻿—nothing of the sort; drive him to the workhouse. There is nothing so cold-hearted as philanthropy.”
+“You mean it is all given to the buildings, and not to the sufferers.”
+“That is it; but I am afraid the sun is too warm for you.” The sunset-glow now came full upon Felise’s face.
+“No, not at all. Besides, I have my sunshade.”
+She had her sunshade, indeed, and had thrown it carelessly over her shoulder, so that if the sun had been shining at her back it would have protected her; but the rays came from the right hand﻿—across Martial﻿—so that the parasol was useless in the position she had it. If she had shaded herself from the sun she could not have seen him, as the parasol would intervene﻿—that was the reason of her apparent carelessness.
+The door of the house creaked, and Robert Godwin came out; they rose and met him. He said that he should not require Martial’s services further that evening﻿—would he come the day after next? Martial agreed, and went to fetch Ruy from the stable. Both of them accompanied Felise some way towards her home, then wished her “good evening,” and parted.
+The same scene occurred on the next occasion of Barnard’s visit to Godwin; Martial and Felise sat in the scanty shade of the poplars on the white-green lawn, thinking of one thing, and talking of another.
+That the altered position of their affairs might be thrown into relief, it seemed best to delineate the circumstances first before explaining them; just as actors come on the stage and begin to tell their story afterwards. Robert Godwin had contrived this, and every other evening Felise and Martial, in the shade of the tall poplar, sat on his lawn, idle, side by side, till the glow of the sunset touched her cheek.
+
+===Chinese===
+
+费丽丝心里想的是：「他谈得多好——他多有思想！他的嗓音低，却深沉有力；他的唇形生得好——我真想要一个吻。那是件寒酸的旧上衣；是啊，您这件上衣穿得很旧了，先生，可它很称您；说不定反倒更显得您是位绅士。我多想送您一件新的！您领带上那枚金别针是谁送的——是哪个女人吗？他的耳朵生得好；多数男人的耳朵都长得不成样子。他的头发真细，像丝一样。不知他在想什么——想我——他到底想没想我？他脖子上有一颗小痣。他为什么不看我——他有那么好看的眼睛？您的手不小，先生，也不白。我不喜欢白手；白手看上去什么都干不了。您的手让太阳晒得微黑，不细小也不软塌；我想您能给谁狠狠一击，虽然您个头不算大。您为什么不看我？直直地看着我的脸吧，看吧，好个亲人儿！但愿他是可信的，可他为什么把眼光挪开？——他看哪儿都行，就是不肯看我。是啊，您的颈子生得真好——这才衬得您的头那么好看。您为什么要把眼睛藏起来？但愿我的头发同他的一色；有那样颜色的头发该多好！他的靴子补过。啊！他的日子不好过——真愿同他一起熬！他的手帕需要织补了。我把马还给了他，多高兴啊！爸爸发现我干的事，该多生气！他真俊——不知多少姑娘奉承过他！说不定他早给惯坏了。他会喜欢我吗？他不肯看我；待会儿我偏要驳他一句，那时他也许就看了。」
+马夏尔心里想的是：「多亏我在遇见她之前把满腔罗曼史耗光了！否则天知道我会痴到什么地步；幸好那些狂想都成了过去。这些温莎旧椅真够寒碜。我们那位吝啬的管家，他那狗窝——我是说他的屋子——里我担保找不出一把体面椅子——全是硬邦邦的破旧椅子；可她坐在椅子里，姿态多么优雅！她的身子仿佛自成支点，不倚椅子也能安坐，那椅子不过是摆在那儿悦观众之目罢了；她像一位不朽的神祇，栖在清气之上。她做事真是样样妥帖——看她走路，就是一幅画。我想她不时在叹息。方才她呼吸深了一下；她那样做，自然是为了叫胸脯起伏得更动人。哦是的，这些女人的狡黠，男人的心智根本斗不过。随您深呼吸去吧，没有用。我早已刀枪不入。这一套我全经历过——老鸟不上谷糠的当，这话你总听过。无疑非常美，但终究是个女人。确实非常有味。我知道的比您想的多。她的肩在裙子底下多可爱——我一辈子忘不了。您不知道您洗澡时让我看了个多全面。她的头发一直垂到膝头，差不多了；还厚，波浪似的，又细。可这同她的身段和膝头相比又算不得什么——瞧，她刚动了动膝盖。隔着裙子我看得清清楚楚，就像当时亲眼所见，白白的，带着水珠莹润。她假装听我说的每一句话——好像真的在听，好像我喜欢谈的那些事她也喜欢。我真蠢，同她谈什么不好，偏谈帽子以外的事！我觉出她在不停看我；多半是想对我再试一回那种眼波——悠长而炽热的。不，不，没那回事；我不容许您。我要把眼睛牢牢钉在草地上、树上。十四行诗里有一行——呸！我才不记这种蠢话。但愿她挪远一点。我感觉得到她坐在我近旁。我不喜欢这样——戈德温什么时候来？我必须脱身。她的肩，她的颈，她白白的膝——她的裙子在我眼里是透明的。我从没想到世上会有这样可爱的人。瞧她的手——正垂着；不只白，里头还透着一种美妙的光——一种清亮，仿佛皮肤底下是黎明。瞧，她抬起手了；把头倚在上面歇了一会儿。再看，它不像重病之人的手那样透明；它丰润，却发着光，燃着亮——黎明就在它里面。她是希腊式的，又不是；她是英国希腊式；古典风与英国风的交融，造出了至美的美。坐在她身旁甜美极了；仿佛有什么在影响我；坐在她身边异样地愉快。这里头有一种梦境般的东西，仿佛她是库忒瑞亚。嘿，我在干什么！又痴想起来了。她不过是个女人。不过，偶尔失一回神，也犯不着自寻烦恼。凭良心说，我的心肠够硬了。这种造物当一幅画看看很好；犯不上为她动情。她方才直直地看了我一眼。不，我才不看您——看您就太没分寸了。总得说点什么吧。如今我在她身边坐过一回，往后天天坐也不带一丝危险。瞧，阳光落到她头发上了——」
+出声他说的是：「太阳虽在下沉，还是挺暖的。」
+「这样的暖天您是巴望的吧；对您的小麦有好处，不是吗？」她答道。
+「是，有好处；可也没有多大用了。太迟了——或者是显得迟了。对叫人瞧不起的庄稼人，什么天气都够好的了。」
+「我不明白他们为什么该被瞧不起。」
+「我厌倦透了，」马夏尔说，突然卸下那副刻意装出的淡漠。「我们这么熬着——至少我是——一年一年勉强糊口；这处境再难受不过了。我们被容许活着——靠施舍。我们那位地主大发慈悲，格外开恩，赏给我们一成利——是赏的，不是我们的权利。我想我要抽身了。我很想把家当卖掉，去美国——」
+「美国！」费丽丝低声重复，又惊又慌。
+「是的，我想是这样。这套脱帽哈腰的制度，我受够了。当然，庄稼人自己也大可责怪；眼看他们奴颜婢膝，把心里恨的人夸了又夸、捧了又捧、赞了又赞，真叫人恶心透了。如今的英国庄稼人身上没有一点硬骨或独立——向地主献媚，向管家献媚，向律师献媚，向牧师献媚；最是可鄙。倘若他们有胆量说出心里话，倘若他们有常识懂得抱成团，他们想干什么就能干成什么。可说到抱团，他们没这个本事。如今太迟了。」
+「为什么太迟？」
+「雇工们——比如你那位老村户——就要有选票了，往后这乡下——我是说乡村地区——要捏在他们手里。庄稼人作为一个发号施令的阶层，就要消失了。」
+「那老阿布纳就能留在他的小屋里了。」费丽丝说，自然而然一下子跳到了这个结论。
+「只怕时局走不了那么快，帮不上他，」马夏尔说。「他受的冤屈只是千百桩里的一桩。真正激起我义愤的，是那种心满意足的断言，说天下其实并无不公。他们说，慈善事业这么多，济贫院、监狱和法律的改革这么多，一切残酷严苛都已革除；我却信恰恰相反；我信济贫院、监狱、医务所里——在整个制度里——残酷与严苛同从前一样多。说真的，我确实认为，慈善谈得越多——尤其是科学的慈善——个人的苦难就越多。一切都是那么空泛。他们几千几千地捐给医院——却不肯给穷人一个便士。康利·康利肯为一座新医院认捐一百镑，却不许你那位老村户留在自己家里——决不；非把他赶进济贫院不可。再没有比慈善更冷心肠的东西了。」
+「您是说，钱都给了房子，没给受苦的人。」
+「正是；不过，只怕太阳对您太晒了。」落日的余晖此刻正满满照在费丽丝脸上。
+「不，一点不晒。再说，我有阳伞。」
+她确实带着阳伞，还漫不经心地把它搭在肩后；倘若太阳在她背后，这样倒是遮得住的；可光线从右手边来——隔着马夏尔斜照过来——阳伞拤在那个位置便毫无用处。她若真拿伞遮阳，就看不见他了，因为伞会横在中间——这才是她那副看似粗心的样子背后的缘故。
+屋门吱呀一响，罗伯特·戈德温走了出来；两人起身迎上去。他说当晚不再需要马夏尔效劳了——后天再来一趟可好？马夏尔应承了，去马厩牵鲁伊。两人陪费丽丝走了一段回程的路，道了「晚安」，分了手。
+巴纳德下一次来访戈德温时，同样的光景又演了一回；马夏尔和费丽丝坐在白绿草地上白杨稀疏的荫凉里，心里想的是一回事，嘴里谈的是另一回事。
+要叫他们处境的这一变化显得分明，最好先把情景描画出来，再作解说；正如演员先上台亮相，随后才开讲来历。这一切都是罗伯特·戈德温安排的；每隔一个晚上，费丽丝和马夏尔就在他园子里高高的白杨树荫下，闲闲地并肩坐在草地上，直到落日的余晖染上她的脸颊。
+
+### XIV / 十四
+===Original===
+
+If our old habits are suspended, how rapidly the touch of living hands disappears from our inanimate surroundings. Almost the instant the living hand is withdrawn, dust settles on the furniture and the room.
+Dust thickens in the ink; the pen corrodes; papers become gritty; the moisture of the air or the heat of the sun curls photographs; desolation dwells in every nook and corner.
+The smooth surface of the polished table is strewn with the fine particles deposited by the atmosphere; it is sown with dust. Time so soon asserts his reign. But a day or two is sufficient; the flowers left in the vase wither, and the air becomes dull and lifeless let but the door be closed for three days.
+When I return to my chamber and find it thus, I hasten to push the books aslant from the positions in which they have been lying, to upset some of the papers and give them a new aspect, to flick the dust from the table, to open the window. The change is instant; immediately the chairs appear comfortable, and the room a habitation for the living. Yet it is sorrowful to reflect how soon﻿—but a day or two﻿—and already the dust has gathered over the place we filled.
+Robert Godwin was sitting at his desk in his bedroom﻿—his desk you will remember was the washstand, and stood by the narrow window. Half the embrasure of the window﻿—deep in the thick wall﻿—was lit by the slant rays of the evening sun. Cobwebs had grown in the corner of the casement, and stretched out over the piles of papers.
+They were gritty with dust; they had not been touched lately. Dust was thickening the ink; the pen was corroding; fragments of a torn-up envelope lay on the floor. He sat there, but the desk and the window were full of desolation. Old habits were suspended; the touch of the living hand was withdrawn. The pen was not dipped in the ink, the papers remained unmoved, and dust collected in the folds, and spiders spun threads about them.
+He sat with his left arm on the washstand in such a position that he could see what was doing in the garden underneath. He was watching Felise and Martial, whom he had himself set there to be watched.
+The slow sun scarcely moved in the western sky, and the lines of shade cast by the bars of the casement dragged upwards. Flies buzzed against the pane﻿—buzzed and crawled and buzzed again﻿—the only sound in the still room.
+Fixed and intent upon the pair in the shade of the grey poplar-tree, Robert Godwin sat and watched and watched, and held this thing up close and closer to his mind to see and understand it.
+He had worked it out in this way: so soon as Felise had purchased Ruy she ceased to walk over; that was reasonable enough, because there was nothing to attract her. But what had become of the horse? She did not ride him, and Godwin could not hear that it was at Mr. Goring’s. There were plenty to bring him information, for although they hated him they hastened to serve his will.
+This is man. Not man as he would be if his aspirations were encouraged instead of being beaten out of him, but man as he exists on sufferance, the slave-man. His meanest and basest parts are encouraged, his servility rewarded, his treachery accounted a merit. This is the slave-man.
+No tyrant, however evil, has yet lacked ready hands to execute his most abominable will. To read how eagerly men have rushed to serve the despot is the bitterest, the saddest matter of history; it is the saddest sight in our own day.
+Godwin had mean tools enough ready to serve him with hand or tongue; yet he never paid them. They received no reward, to serve him was its own reward﻿—to such a depth of degradation does the slave-man descend.
+These miserable village wretches, from whom this despot took away the spring, from whom he had tried to take their common, over whom he had domineered so long, were only too proud and glad if they could do him some mean service. He paid his labourers the lowest of all the farmers, yet he never wanted for ploughman or carter. They would work for him sixpence cheaper than for any other, and overtime for nothing; they would submit to be driven and hectored; they clung to his employment as a glad thing.
+The meanness of man﻿—slave-man﻿—is inexpressible. Some, I verily believe, delight to be slave-men; it is a joy to them, and they would not change their condition; not only miserable village wretches, but men in good position, well-to-do sycophants.
+Godwin had but to ask once if Ruy was at Mr. Goring’s, and several tongues informed him that the horse had never been there.
+Three or four days afterwards he met Martial on Ruy. Neither of them said anything about the horse﻿—Martial, because he knew the man well, and that he would not give him any information; Robert, for several reasons.
+With the clue in his hands, and behind the scenes, Godwin easily understood how Ruy had passed back into Martial’s possession.
+Felise had bought the horse to give him to her lover.
+She had come over morning after morning to feed the bay with apples because she loved his original owner. She stroked his neck﻿—it was as if she had stroked Martial’s head; she spoke to him gently as if she caressed her lover; she walked beside him, and reluctantly left him at the stall.
+She was poor, yet she had got seventy pounds together to return her lover his favourite.
+This thing then had been in her mind that sleepless night when he delved by the lantern, when after nine years hope began to shine like a sunrise upon him.
+This was in her mind as she stood at his side, when he felt the touch of her dress, and inhaled the sweetness of her breath. While the sunrise of hope shone upon him, her heart was given to another; given, too, in the boldest, the most open manner﻿—a manner at which the world would make mock and mouthing as beyond a modest affection.
+The lash was laid upon his naked heart; it cut deeply, but he made no sign.
+It would have been easy for him to set mischief afoot; he had no doubt Felise had kept her uncle in ignorance of what she had done. But he said nothing; he watched and waited.
+He held a secret with Felise; this was a strong position. In a measure she was in his power.
+He would not play into her hands and let another man﻿—let Martial know that she had done this for love of him.
+Would any woman now have let another woman know that a man had in secret gone to some great length for her?
+The solace of his hands was lost; no occupation could numb the biting of the sharp pain within. From his workmen he suddenly snatched their tools, and beat his heart as it were against solid stone and timber. From the stone-breaker in the yard he seized his hammer and broke the very stones﻿—the hard flints﻿—shattering them as if the blow destroyed the nerve. He used the saw and the axe; he stooped and put his shoulder to the heavy beams and trunks of timber; with vehement energy he strove to overcome.
+There were always works in progress upon the estate; he visited them, and threw his body against the weight and inertia of dull matter. It availed nothing; the pain was not to be beaten out.
+One thing only he could not do now﻿—he could not write. The pen was laid aside, and the dust thickened in the ink, and rendered the papers gritty.
+The carpenter can plane and hammer, and the mason can use his trowel; the blacksmith can swing his sledge and whistle at his bellows; the ploughman can follow his plough though the load of sorrow be at his heart, and the grief, never to be wholly healed, remain open. But to write﻿—who can write? The spectre rises between the mind and the paper; letters may be traced, but meaning flies before it can be transcribed.
+There is no labour so heavy as writing when the heart is cruelly hurt.
+He could not do it; nothing else was neglected, but letters accumulated and piles of accounts lay as they were thrown in the ledge of the window.
+So long as he had Felise to himself, so long he had endured. For, in a sense, he had had her to himself.
+Dwelling upon her the whole day through, and day after day, month after month, for nine years, she had come to be his own. Bitter as his thought was, he had poured it all out upon her﻿—he had surrounded her with his feelings; she was unconscious of it, but it was the same to him as if she had known. Round her he had thrown a circle of his bitterness﻿—an invisible ring; enclosed in that circle she was inaccessible to him, but no one else had her.
+She no longer walked alone.
+Upon a ledge high up an inaccessible cliff there was a great treasure of gold. A man saw it﻿—it was his discovery; but he was not strong enough to climb to it. He passed beneath every day and looked at it. In time another man came, stronger or cleverer than he, who climbed up and seized the treasure.
+Robert Godwin had discovered this woman in her girlhood. He could not obtain her; he had watched her growth; then came another and bore her away.
+The cruelty to Rosa of Felise’s existence was surpassed by the cruelty to Godwin of Martial’s existence. Godwin had done him no wrong; he received this terrible blow.
+As Felise had been to Rosa, so was Martial to Godwin. The dramatist renders all his characters happy; human life leaves half at least in sorrow.
+There was no solace in his hands, nor in riding to and fro, nor in aught that he could do. His candle burned through the night, for he could not sleep; but he did not seek to pass the hours in working with his hands. The hours passed; that was all.
+
+===Chinese===
+
+一旦我们旧日的生活习惯停了下来，活人的手迹从无生命的四壁间消退得何其快。活手才一抽走，尘埃几乎立刻就落满家具和房间。
+灰尘在墨水里变稠；笔尖锈蚀；纸页发涩；潮气或日头把相片晒得卷边；荒凉住进了每一个角落。
+上过光的桌面，光滑的表面落满空气沉淀下的细尘；它被播上了灰。时间这么快就宣示了他的统治。只消一两天就够了；花瓶里剩下的花蔫了；门只要关上三天，空气便沉闷死寂。
+我回到自己房里，见它是这般光景，便赶紧把一直平放着的书推得斜斜的，弄乱几叠纸换一副新样，掸去桌上的灰，推开窗。变化立竿见影；椅子顿时显得舒适，房间顿时又成了活人的居所。然而想想还是心酸：不过一两天，我们坐过的地方竟已蒙上了灰。
+罗伯特·戈德温（Robert Godwin）坐在卧室的书桌前——您还记得，他的书桌就是那张盥洗架，摆在窄窗旁边。窗洞深深凹在厚墙里，一半正照着西斜的阳光。窗角结了蛛网，一直伸展到一沓沓纸上。
+纸上蒙灰发涩；有些日子没动过了。灰尘在墨水里变稠；笔尖在锈蚀；撕碎的信封残片散在地板上。人坐在那里，可书桌和窗前一片荒凉。旧日的习惯停了；活人的手抽走了。笔不再蘸墨，纸页一动不动，灰积在折缝里，蜘蛛绕着它们牵起了丝。
+他左臂支在盥洗架上，坐的姿势正好能看见底下园子里的动静。他望着费丽丝（Felise）和马夏尔（Martial）——这两个人，正是他亲手放到那里、好让自己望着的。
+迟缓的太阳在西天几乎不动，窗棂投下的影子一寸寸往上拖。苍蝇贴着玻璃嗡嗡——嗡嗡、爬动、又嗡嗡——是寂静房间里唯一的声音。
+罗伯特·戈德温定定地盯着灰白杨树荫下的那一对人，坐着望了又望，把这件事往心里凑近、再凑近，要看明白，要弄懂。
+他是这样理出头绪的：费丽丝一买下鲁伊（Ruy），就不再走过来；这好理解，因为没有东西再吸引她了。可那匹马呢？她不骑，戈德温也没听说马在戈林（Goring）先生那里。给他递消息的人多得很：他们恨他，却抢着听他差遣。
+这就是人。不是志向受到鼓励而非被打击殆尽时他本可成为的那种人，而是苟活着的人——奴性的人。他最卑劣最下贱的部分受到鼓励，他的奴颜得到奖赏，他的告密被算作功劳。这就是奴性的人。
+再邪恶的暴君，也不缺乐意的双手去执行他最可憎的意志。读到人们怎样蜂拥着去侍奉暴君，是史册里最苦、最惨的一页；也是我们这个时代最惨的景象。
+戈德温手下有的是卑贱的工具，手也使得、嘴也使得；他却从不付钱。他们得不到报酬，为他效力本身就是报酬——奴性的人就堕落到这般地步。
+这些可怜的村里穷人，这个暴君夺走了他们的泉水，又想夺走他们的公地，骑在他们头上作威作福了这么久——可若能替他办点卑贱的差事，他们反倒受宠若惊、满心欢喜。他付的工钱比哪个农场主都低，却从没缺过犁田的赶车的。给他干活，比给谁干都便宜六便士，加班白加；受人驱使喝斥也忍着；还把在他手下干活当成一件美差，紧紧抓住不放。
+人——奴性的人——的卑贱，无法言表。有些人，我深信，就爱做奴才；那是他们的乐子，叫换都不肯换；不只是可怜的村里穷人，还有体面人物、家道殷实的谄媚之徒。
+戈德温只消问一句鲁伊是不是在戈林先生那里，就有好几条舌头告诉他：那马压根儿没去过。
+三四天后，他遇见马夏尔骑着鲁伊。两人谁也没提这马——马夏尔是深知此人，知道他什么也不会透露；罗伯特，则有种种缘故。
+线索在手，又身在幕后，戈德温不难明白鲁伊是怎么回到马夏尔手里的。
+费丽丝买下这匹马，是要送给她的爱人。
+她一天又一天地过来拿苹果喂这匹枣红马，因为她爱它原先的主人。她抚摸它的脖颈——就像抚摸马夏尔的头；她柔声跟它说话，如同温存她的爱人；她在它身旁走着，到了马厩才恋恋不舍地离开。
+她那么穷，却凑足了70英镑，好把心爱之物还给她的爱人。
+原来，在那个无眠之夜，在他提灯挖掘的时候，她心里想的就是这件事——九年之后，希望开始像日出一样照到他身上。
+她站在他身边时，心里想的也是这个——那时他觉到她衣裳的轻触，吸进她呼吸的甜香。希望的朝阳正照在他身上，她的心却给了另一个人；而且是那样大胆、那样毫不遮掩地给了——那份情意的公开，世人定要嘲笑作态，说它越出了淑女之情。
+鞭子抽在赤裸的心上；抽得很深，他却不露声色。
+他要挑起祸事本不费难；他毫不怀疑，费丽丝瞒着她舅父，没让他知道自己干了什么。可他什么也不说；他只是望着，等着。
+他同费丽丝共享一个秘密；这是个强势的地位。某种程度上，她落在了他的手心里。
+他不会遂她的愿，让另一个男人——让马夏尔知道她这样做是为了对他的爱。
+话说回来，哪个女人肯让另一个女人知道，有个男人曾暗地里为她下过那样的血本？
+双手的慰藉失去了；什么活计也麻不掉心里那阵钻心的疼。他从工人手里猛地夺过家伙，仿佛要把自己的心往石头木头上撞。他从院子里碎石工手里夺过大锤，亲手碎石——砸那些坚硬的燧石——把它们砸得粉碎，好像每一锤下去都能砸断那根神经。他使锯，抡斧；弯腰用肩膀去扛沉重的梁木和整根的原木；他拼尽全力，要以力气压过它。
+庄园里总有正在进行的工程；他一处处去看，把身子撞向沉重呆滞的物质的分量与惰性。全无用处；那疼痛是砸不出去的。
+只有一件事他如今做不来了——写。笔搁在一边，墨水里的灰尘越积越厚，纸页摸上去发涩。
+木匠可以刨可以敲，泥瓦匠可以挥他的瓦刀；铁匠可以抡大锤、对着风箱吹口哨；犁田人可以跟在犁后走，哪怕心头压满悲伤，那永不痊愈的哀痛豁着口子。可是写——谁能写得下去？幽灵在心智与纸之间升起；字母描得出来，意思却在落笔之前逃散。
+心受重创时，天底下没有比写更沉的劳作。
+他写不下去；别的事一概没有耽误，只是信件越积越多，一沓沓账单扔在窗台上，扔成什么样就什么样。
+只要费丽丝还算他一个人的，他就受得住。因为，从某种意义上说，他曾独自拥有过她。
+整日整日地想她，一天又一天、一月又一月，想了九年，她便成了他的人。他的念想再苦，也统统倾倒在她身上——他用种种情愫把她围了起来；她毫无知觉，可对他来说，她知不知道都一样。他绕着她画了一圈自己的苦楚——一道看不见的环；圈在环里的她，他够不着，可别人也得不到。
+如今她不再独自走路了。
+高不可攀的悬崖上，一处岩架上藏着一大宗金子。有个人看见了——那是他发现的；可他没有力气爬上去。他天天从崖下经过，抬头望着。后来来了另一个人，比他强壮些或机灵些，爬上去把金子夺了。
+罗伯特·戈德温在她少女时代就发现了这个女子。他得不到她；他望着她长成；后来另一个人来，把她带走了。
+费丽丝的存在加在罗莎（Rosa）身上的残忍，还比不上马夏尔的存在加在戈德温身上的残忍。戈德温不曾亏待过他；却挨了这狠狠一击。
+费丽丝之于罗莎，正如马夏尔之于戈德温。戏剧家让他笔下人人物物皆大欢喜；人生却至少把一半留在哀愁里。
+双手给不了他慰藉，骑马跑来跑去也不行，他能做的什么都不行。蜡烛燃过整夜，因为他睡不着；可他也不用干活来熬那些钟点。钟点过去了；仅此而已。
+
+### XV / 十五
+===Original===
+
+A reflex action caused by the continual concentration and self-suppression had made Robert Godwin bitter towards those whom he should have cultivated. He rendered himself odious of set purpose in the sight of the woman he loved. The same reflex action now led him on to desire the strangest of strange things. He desired to see with his own eyes the love that passed between Felise and Martial.
+Can there be anything more bitter than the view of happiness to the miserable? To the hungry to watch the banquet, to the thirsty to see the spring, to the sleepless to watch the slumberer; but these are little indeed to the torture of the jealous. The kiss that thrills the heart of the one, sears the senses of the other, as though molten iron had flowed in its sweet dew.
+This was the molten iron that Robert Godwin proposed to pour over his naked heart.
+Reflex action of the mind was taking him backwards along the path, setting his steps opposite to the goal; leading him to a darkness and a terror.
+He contrived it: he fastened himself to the leathern bed of torture; he turned the screws; he stretched the sinews of his limbs upon the rack; while his spectre﻿—his double﻿—watched the writhing of the victim﻿—of himself.
+Why are these miserable things? Why cannot we be happy? Why is it so rare? There are some who consider a certain amount of pain and misery as part and parcel of the very scheme of existence; they find some considerable pleasure in observing torture, for they see in every pang a confirmation of their favourite belief; how pleasant it is to find ourselves in the right! So, no doubt, the Inquisitors watched the flare of the faggots and the agony of the wretch at the stake; his sufferings confirmed their faith; they went home well satisfied, having carried out the scheme of the universe, which ordains that there must be pain.
+Godwin tortured himself without conscious knowledge of what he was doing: he was driven along﻿—a force had fastened on him and urged him.
+There had been something mooted about an average being taken of the wheat-crop on the Cornleigh estate; the idea had been started by some scientific agriculturist who thought that such statistics would “be of the utmost value.” Such is the invariable phrase﻿—“of the utmost value.” Godwin had begun to work out this average from returns furnished to him by the various tenants, and one day he went to the Manor House and asked Martial to assist him. Barnard disliked the steward; still he was the steward, and the request was civilly put. He consented, and it was arranged that he should come to Godwin’s every other afternoon, and spend two hours or so upon the papers.
+Next Godwin ordered his sister, who never inquired into his objects, much less disputed his will, to go and beg Miss Goring to call upon them, “as Ruy was there again.”
+Felise was naturally extremely surprised, and could not imagine how this had happened. She was easily entrapped into going, and found not only Ruy, but Martial. Godwin proposed that they should stroll round the garden; seats had been placed for them. By-and-by he begged them to rest; he would rejoin them in ten minutes. They sat down﻿—he went to his window. Ten minutes reached on to half-an-hour; on again, and an hour had passed before he returned.
+Any trap is good enough for birds that desire to be caught. Felise was only too eager; Martial not unwilling. What had happened once happened again and again﻿—it is unnecessary to recount the little circumstances which attended each particular meeting. That no pretext might be wanting, Godwin, who had caused the lawn to be mown after so many years’ neglect, actually furnished it with tennis. Evening after evening they played and rested, played and rested before him.
+From his window behind the accumulated papers, with his left arm on the washstand, he watched the scene in the garden. He could not hear what they said; he had no doubt they conversed of their love. He stretched himself on the leathern bed of torture; he turned the screws and tore himself on the rack. He gloated over his own misery.
+Two facts by degrees became impressed upon his mind: the first was that Felise was the lover; Felise was courting, not courted; Felise was the passionate one. Martial received her love rather than sought it; she pressed herself upon him; he quietly accepted without enthusiasm. Sometimes Godwin asked himself if Martial loved at all.
+To the struggling man, labouring for mere subsistence, can there be greater provocation than to hear of another already well to do receiving a large legacy of no value to him?
+Martial did not care for her, did not value her; yet he had her﻿—for nothing.
+Godwin, who would have given his life for her, was despised.
+The question occurred to him by-and-by, did Martial in reality know who had returned him the horse? Was that why he had never mentioned the subject, or made inquiries? it looked like previous knowledge.
+Godwin snorted at the meanness of the man who could knowingly permit a penniless girl to go to so great a sacrifice on his behalf.
+Martial took the gift of Ruy as a matter of course; he had Felise at his beck and call﻿—a mere mistress to him.
+For step by step, Robert Godwin studying these two﻿—holding them up close and closer to his mental vision as those with weak sight hold up objects to their eyes﻿—step by step, thought by thought came at last to believe that Martial’s indifference could only arise from possession. How else could he be indifferent to such beauty? How else except he was cloyed?
+She was Martial’s mistress﻿—his willing mistress. This was the secret, and explained all.
+Many observed in these days that Robert Godwin, as he rode through the town, was black in the face, as if an invisible hand gripped him by the throat and choked him. They said he was apoplectic; yet apopletic people were purple, but Godwin’s face was black. “He looks like a black ram,” said the shepherd in the fold.
+The evening sun shone upon the whitish-green lawn, the tall grey poplar cast its narrow shadow, the angular scanty house stood gaunt and unsupported. Not all the glory of the summer could illumine the meanness, the scantiness, the harshness of the leafless place.
+Dust thickened in the ink, dust thickened among the folds of the papers in the window-ledge, dust strewed the desk except where Robert Godwin’s left arm rested.
+One thing leads to another. It was natural that Martial should walk a little way home with Felise; it was an easy step to go as far as the wicket-gate; easy to meet Mr. Goring; not difficult to enter. But a short time elapsed before Martial was a frequent guest at Beechknoll, He did not conceal his opinions, and Mr. Goring found them in a great measure to coincide with his own. He knew a great deal about botany; Mr. Goring was a gardener for his own amusement﻿—a grower of trees and of flowers. Besides, Felise’s will was law and government; her uncle could not have thwarted her in anything.
+Seeing this, Robert Godwin abandoned the statistics under pretence that the materials were incomplete, and released Martial from his attendance. Instead of meeting at Godwin’s, they met at Felise’s home still more frequently, with still less restraint, with far more opportunities. Robert Godwin knew that they sat among the flowers, and by the sundial﻿—that they strolled in the copse by the trout-pond; the sweet dew of their kisses was as molten iron on his lips.
+He knew these things as he sat at his window, gazing down upon the now vacant lawn. What they talked of, what they did, the close embrace too ardent for words﻿—he knew all; in his mind he saw all gazing from his window.
+The narrow shadow of the poplar faded as the sun went down into the dusk of night. His candle burned on till the dawn.
+He must have slept at times, but he did not know it.
+At last, in the midst of the night Robert Godwin found some work for his hands to do. In the attic where he had arranged and sorted the lumber, the two old flintlock pistols he had turned up were lying on an oaken press, as he had left them. With sand he rubbed away the rust from the barrels﻿—there was not much, for they had been in a dry place﻿—with oil he loosened the locks. In the road by daylight he found splinters of flint, and fitted them to the weapons. As he tried the trigger the sparks flew; had there been powder in the pans it would have exploded.
+They were ordinary pistols, such as people commonly carried when they drove on a journey in the days before railways﻿—in the beginning of the century. They were in perfect preservation, and would send a ball almost as true as ever. They were the only firearms in the house, for he had never been a sportsman.
+In the midst of the night Robert Godwin polished and scoured them, oiled the locks, and fitted the flints.
+
+===Chinese===
+
+经年累月的凝神与自我压抑生出一种反向作用，使罗伯特·戈德温（Robert Godwin）对他本该笼络的人尖刻无比。他存心让自己在所爱的女人眼里面目可憎。如今，同一种反向作用又引着他去渴望最离奇不过的离奇之事：他要亲眼去看费丽丝（Felise）与马夏尔（Martial）之间往来的爱。
+对苦命人，还有比目睹幸福更苦的事么？饥饿的人看人赴宴，干渴的人看泉水，失眠的人看酣睡的人；可这些比起妒忌者的酷刑，实在算不得什么。令一方心颤神荡的吻，灼焦另一方的感官，仿佛那甜的津露里流进了熔化的铁水。
+这铁水，罗伯特·戈德温偏要浇上自己赤裸的心。
+心智的反向作用引着他沿原路倒行，一步步踏上与目标背道而驰的方向；把他引向一片黑暗、一场恐怖。
+他精心安排了这一切：他把自己绑上皮刑床；他拧紧螺钮；他把自己四肢的筋腱拉上拉肢刑架；而他的幽灵——他的另一个自己——在旁看着受刑者的挣扎——看着他自己的挣扎。
+为什么有这些苦事？我们为什么不能幸福？幸福为何如此稀罕？有些人把一定分量的痛苦与悲惨看作生存蓝图中题中应有之义；他们旁观酷刑时竟获得相当的快意，因为每一阵抽搐都印证了他们钟爱的信条；发现自己站在正确一边，多么惬意！宗教裁判所的审判官们无疑就是这样看着柴堆燃起、看着受刑人在火刑柱上挣扎的；他的苦难证实了他们的信仰；他们心满意足地回家去，自以为执行了宇宙的方案——那注定人间必须有痛的方案。
+戈德温折磨着自己，却并不自觉自己在做什么：他被推着走——一股力量咬住了他，驱赶着他。
+先前有人提议，对康利庄园的小麦收成算一个平均数；这主意是某位科学农学家起的头，他认为这类统计数字将「具有极高价值」。永远是这句话——「具有极高价值」。戈德温已着手根据各佃户报送的报表来算这个平均数，一天他去庄园宅邸，请马夏尔帮忙。巴纳德不喜欢这位管家；可他毕竟是管家，请求又提得客气。马夏尔应允了，说定每隔一天下午来戈德温家，在纸堆上花两个钟头左右。
+接着，戈德温吩咐妹妹去请戈林小姐上门来做客——「鲁伊又回来了」——他妹妹从不问他图什么，更不会违拗他的意志。
+费丽丝自然惊诧万分，想不出这是怎么一回事。她轻而易举就被诱了去，到那儿发现不光有鲁伊，还有马夏尔。戈德温提议他们到园子里走走；座儿都给他们备好了。过不多时，他请二位歇息，说自己十分钟后就来。他们坐下了——他上楼回到窗前。十分钟拖成半个钟头；再拖下去，等他回来，一个钟头已经过去了。
+对一心想落网的鸟儿，什么罗网都够好。费丽丝求之不得；马夏尔也并非不情愿。有过一回，便有了一回又一回——每次相会的种种细情，不必一一细表。为了不叫借口有半点短缺，戈德温叫人把荒了多年的草坪修剪出来，居然还给它置办了网球。一晚又一晚，他们在他的注视下打打球、歇一歇，打打球、歇一歇。
+他在窗前，隔着越积越高的纸堆，左臂支在盥洗架上，望着园中景象。他们说什么他听不见；他毫不怀疑，他们谈的是他们的爱。他把自己摊上皮刑床；他拧紧螺钮，在刑架上把自己拉扯。他咂摸着自己的悲惨。
+有两桩事实渐渐烙进他心里：其一，费丽丝才是求爱的那一个；费丽丝在追求，而不是被追求；费丽丝才是痴情的人。马夏尔是承受她的爱，而非求得她的爱；是她贴上去；他不冷不热，静静受用。有时戈德温自问：马夏尔到底爱不爱。
+一个为糊口挣扎、苦干的人，听说另一个早已衣食无忧的人白得一大笔于他毫无用处的遗产，还有比这更气人的么？
+马夏尔不把她放在心上，不知珍惜；却拥有着她——分文未付。
+戈德温肯为她舍命，却受人轻贱。
+后来他想起一个问题：马夏尔到底知不知道还马的人是谁？莫非正因如此，他才从不提这事、也从不打听？瞧着倒像是事先知情。
+想到一个男子明知内情，却任凭一个身无分文的姑娘为他付出这样大的牺牲，戈德温不由嗤之以鼻。
+马夏尔收下鲁伊这件礼物理所当然；费丽丝随叫随到——在他不过一个情妇。
+就这样，罗伯特·戈德温一步步端详这两个人——像眼力不济的人把东西举到眼前，越举越近——一步一步、一念一念，终于相信：马夏尔的冷淡只能出自已然占有。否则，面对这样的美貌他怎能无动于衷？除非他早已餍足，还能有什么？
+她是马夏尔的情妇——心甘情愿的情妇。这就是秘密，说明了一切。
+那些日子，许多人注意到罗伯特·戈德温骑马穿过镇子时脸色发黑，仿佛有一只看不见的手掐着他的喉咙，憋得他喘不上气。他们说他得了中风症；可中风的人脸色发紫，戈德温的脸却是黑的。「他瞧着像头黑公羊，」羊圈里的羊倌说。
+夕阳照着泛白的绿草坪，高大的灰杨投下窄窄的影子，那栋棱角嶙峋、瘦小寒酸的房子孤零零立着，无依无靠。夏日全部的荣光，也照不亮这地方的简陋、寒酸与粗粝——那栋光秃秃的房子。
+灰尘在墨水里变稠，在窗台纸页的折缝里变稠，铺满了书桌——只有罗伯特·戈德温左臂压着的那一块是干净的。
+一桩事引出另一桩事。马夏尔陪费丽丝走一段回家的路，本属自然；走到小栅门跟前，不过顺脚；见着戈林（Goring）先生，也就顺理成章；进门坐坐，更无难处。不多时，马夏尔便成了山毛榉庄（Beechknoll）的常客。他不隐瞒自己的见解，戈林先生发现这些见解大半同自己的相合。他懂得许多植物学；戈林先生是自娱的园艺家——栽树莳花的人。再说，费丽丝的意志就是家中的法律和政府；她舅父什么事也拗不过她。
+眼看这些，罗伯特·戈德温借口材料不全，撂下了那些统计，免了马夏尔的差。相会之地从戈德温家挪到了费丽丝家，比先前更勤，更无拘束，机会也更多。罗伯特·戈德温知道他们坐在花丛间，坐在日晷旁——知道他们在鳟鱼池边的矮林里散步；他们吻上的甜露，落在他唇上就是熔化的铁水。
+他坐在窗前，俯望着如今空荡荡的草坪，便知道了这一切。他们说什么，他们做什么，那连言语都嫌多余的紧紧相拥——他全知道；坐在窗前，他在心里看见了全部。
+太阳落进夜色，白杨的窄影渐渐淡去。他的蜡烛一直燃到天明。
+他想必也睡过几觉，只是自己不知道。
+终于，一天深夜，罗伯特·戈德温给双手找到了活儿。在他整理归置旧物的阁楼里，那两支翻出来的老燧发手枪正躺在一口橡木柜上，还是他撂下时的原样。他用砂子擦去枪管上的锈——锈不多，它们一直搁在干燥的地方——又用油润开机括。白天，他在路上寻了些燧石碎片，给枪装上。一扣扳机，火星飞溅；只要药池里有火药，就能打得响。
+那是两支寻常手枪，铁路通车以前的年头——本世纪初——人们出门赶车时惯常随身带的那种。保存得完好无损，射出的弹丸几乎和当年一样准。这是屋里仅有的火器，因为他从来不是个猎人。
+夜半，罗伯特·戈德温把它们擦得锃亮，给机括上油，装好燧石。
+
+### XVI / 十六
+===Original===
+
+In August the loveliest day is when the thunder booms far off at sea, while over the cornfields the sun shines with increased brilliance. The sky over the wheat is blue, but in the distance some large clouds stay motionless. The upper slopes of these mount-like vapours reflect the rays of the sun, beneath they melt away in an indefinite mist which does not throw back the light. The massy ridges above have no foundation beneath reaching to the horizon; they do not threaten; they add to the beauty of the level azure, as hills about a plain.
+Rolling in from the south comes, the wave of heavy sound, too distant to cause uneasiness﻿—the boom of an immense breaker on the shore of heaven. After each burst the sun seems to glow fiercer, the warm haze thickens, the rich blue sky is richer, the insects in the air vibrate their wings more rapidly, and a shriller hum arises; butterflies are busier, and in the wheat the reapers bend, cutting at the yellow straw.
+Instead of uneasiness the thunder increases the sense of luxurious, tropical sunlight, colour, and glowing life. All things appear aware that the lightning will not approach﻿—it will remain miles at sea﻿—and they throb and pant with pulses quickened by the discharge of electricity.
+The lovers were sitting on a green dry bank near the sundial, in the shade of a beech. Round spots of sunlight came through its branches and dotted the grass at their feet. Behind them there was a belt of beeches, on the right hand a thick and high yew-hedge, on the left a great thicket of hawthorn trees; so that they were enclosed on three sides, but in front the view was open. A square of green sward, raised like a terrace, was before them; at its edge the ground dropped a few feet, and the meadows commenced. Far down their slope the brook passed, and beyond it were the cornfields, undulating away to the hills.
+Meadow and brook, wheatfields and hills﻿—a simple landscape, yet such as is not to be surpassed by any on the earth. A common landscape﻿—there are hundreds such in our England﻿—yet beyond compare. There are none like it elsewhere in the wide world.
+This green raised platform, like a deck, was the only spot at Beechknoll where a view could be obtained without ascending the steep coombeside by the copse. Mr. Goring had planted himself so round about with trees that nothing could be seen beyond them except in this one place. He had placed a trunk of oak, prepared as a seat, near the sundial under a sycamore by the yew-hedge, but the lovers today preferred the dry green bank.
+Beyond the brook in the rising field reapers were labouring at the wheat; afar off the yellow slopes were scarce distinguishable in the August haze. It was one of those loveliest of August mornings when the idle thunder booms at sea.
+Felise had dreamed here so many, many times in the past, it was natural she should bring *him* here. Nominally they were examining a broad portfolio of etchings; in truth they were purely idle.
+The reapers were working hard in the dry, hot wheat, the straw warm to the touch, the earth warm beneath and opening in crevices with heat; a dry rustling of straw; a dry impalpable dust filling their throats. The days are long in August, but never long enough for the reapers.
+On the greenish face of the sundial, weather-stained and tarnished, the shadow of the gnomon seemed to rest, so slowly the sun moved on his high summer circle. Love and Time were idle, but the reapers toiled in the corn.
+Red berries and pink flowers were on the sprays of the brambles that thrust forth from the thicket of hawthorn. There were nuts on the hazel-rods among the hawthorns, and along the edge of the grass disks of knapweed, and yellow bedstraw, and purple vetch. Where the terrace sloped to the meadow two or three harebells drooped; the light air scarcely swung them.
+Butterflies, whose blue wings were edged with another blue, came up the terrace, and fluttered along its verge. Bees visited the clover still flowering in the long grass. In the air, invisible, many thousand insect-wings vibrating: beat it to a continuous hum.
+The light feet of squirrels in the beeches and among the ferns and moss scarcely made a rustle, unless they moved a dry leaf; the rushing of the water over the hatch at the trout-pond farther away now lifted itself and now decreased, the sound floated among the tree-trunks. As the dry, warm air came from the corn, the round dots of sunlight shot to and fro on the sward, following the leaves above.
+A fervour of heat and light glowed in the atmosphere and was caught and held in the haze. Over the beech-tree the blue shone with light. Rolling along, the boom from the sea passed like a great organ-note, and the earth and air, the grass and living things responded; the light was yet more brilliant, the colours yet more warm; the earth offered the fullness of the harvest.
+Two lovers, but one only loving. Martial had yielded and slumbered at the feet of love, yet he did not love. As the vehement August heat causes a slumberous feeling, so the vehement passion of Felise overthrew him, and his nature slumbered at her feet. He was there, and yet he was not hers.
+Felise made no inquiry. It was enough that he was there; she wanted him, she did not ask if he needed her. All she required was that he should be where she could give herself to him.
+For she had given herself to him from the depth of her soul. With tenfold quickened perceptions she saw the beauty of the earth, and with that beauty she loved.
+She saw the clear definition of the trees, their colour, and the fineness of the extended branches﻿—she was aware of the delicate leaves; she saw the hues of the wheat, shading from pale yellow to ruddy gold; her senses were alive to the minutest difference of tint or sound; to the rustle of the squirrel touching the dry leaf, the rush of the falling water, the hum of the insect-wing; keen to the difference of motion, the gliding of the dots of sunlight on the sward, the broad flutter of the peacock-butterfly, the quick vibration of the wasp-fly’s vane. Her exalted passion strung her naturally fine and sensitive nature; she seemed to feel the sun’s majestic onward sweep in the deep azure﻿—her love made earth divine.
+Sometimes under the power of sweet music from an organ﻿—sweet, yet deep and noble﻿—there wakes up within the heart another consciousness, till we seem capable of perceiving more than is usually apparent to the senses. Invisible things are shadowed forth and stand in the air.
+Tenfold more so her heart, listening to the music of its own passion, was able to perceive the deeper knowledge shut and closed except to love. This was inwardly; outwardly she saw hitherto unknown glories in the light and beauty of the day, an art divine in these things.
+There came the low boom of the distant thunder; but the hills slumbered, and the clouds were still. The reapers laboured in the corn.
+All the unwritten and inexpressible aspirations of her nature, her noble nature, crowded into this one emotion. In her love was her all, her existence, her breath, her thought, the very expression of her form; as a flower grows and bears its one colour and perfume, so she lived and bore this one feeling. Of all else, of the world and of herself, she was utterly careless and unconcerned.
+So great was her joy in her love, it seemed the width of the dome of the sky was not wide enough to express it.
+Upon the green and tarnished face of the ancient sundial there was written in worn letters, *Nihil nisi umbra*﻿—Nothing without shadow; no, not even love. The fervour of passion must needs cast the deepest shadow beside it. Let us welcome the shadow if only we can have the sunlight of love.
+Through Martial’s mind, as he reclined beside her, there passed images of ancient Greece﻿—of the ideal of human beauty expressed in marble as Aphrodite sought the bath, expressed in words resounding to this day. The idea of perfect human beauty﻿—the idea of shape and curve and motion﻿—flows through all their works, even those of pure thought, as Plato’s. Without direct mention or description, still the idea is there. These images passed through Martial’s mind﻿—this beauty was hers. In life, in flesh and blood, and actual reality, the ideal was there with him. He worshipped her beauty, and said to himself, “I do not love.”
+Her soul pursued his. She felt as if his man’s intellect gave a godlike meaning to the beauty of the sunlight and of the earth. In the expanse of loveliness through which she had wandered dreaming for years﻿—through wood and mead, by stream and hill and wide sea﻿—she had found the central figure, that which made all things plain and completed them.
+Till he came the fields, the woods, the hills, the broad sea were incomplete; to all he gave a meaning. She endowed him with all that she perceived in the glory and mystery around her by day and by night.
+Of old time the shadow of the gnomon glided over marble; sometimes they built great structures to show the passage of the shadow more distinctly﻿—observatories of shadow. Not only on this round horizontal disk of greenish metal, not only on those ancient marble slabs, but over the whole earth the shadow advances, for the earth is the gnomon of night. The sunlight and the night, year by year, century by century, cycle by cycle; how long is it? Can anyone say? So long has love, too, endured, passing on and handed down from heart to heart.
+The long Roll of Love reaching back into the profoundest abyss of Time, upon it fresh names are written day by day.
+Felise’s love was pure indeed; yet what is there that the purest love is not capable of for the one to whom the soul is devoted?
+Self-immolation, self-sacrifice, death﻿—is there anything love refuses?
+Still the shadow slips on the green rust of the dial. Let even life pass from us if only we can have love.
+Felise saw the beauty of the earth, and with that beauty she loved; the cool green flags in the meadow-brook; the reeds which moved forward and advanced as if about to step forth from the water as they swayed; the deep blue of the sky; the ruddy gold of the wheat under the pale yellow haze.
+The rolling boom of the thunder came through the fields of light, the earth glowed warmer.
+That the wonderful mechanism of the mind, the heart, of life, should be capable of emotion so divine, and yet should so soon perish﻿—is it not unutterably cruel?
+So many, and so many, who have loved in the long passage of time, but are gone as the shadow goes from the dial when the sun sinks. Are, then, our noblest feelings to fade and become void?
+Upon the sundial there were curious graven circles and interwoven angles, remnants of the ancient lore which saw fate in the stars and read things above nature in nature. Symbols and signs are still needed, for the earth and life are still mysterious; they cannot be written, they require the inarticulate sign of the magician.
+Let us not outlive love in our days, and come to look back with sorrow on those times.
+You have seen the ships upon the sea; they sail hither and thither thousands of miles. Do they find aught equal to love? Can they bring back precious gems to rival it from the rich south?
+The reapers have been in the corn these thousand years, the miners in the earth, the toilers in the city; in all the labour and long-suffering is there anything like unto love? Any reward or profit in the ships, the mines, the warehouses?
+What are the institutions of man, the tawdry state, the false law, the subsidized superstition, and poor morality, that pale shadow of truth﻿—what are these by love?
+Could but love stay, could but love have its will, and no more would be needed for eternity.
+Overcome with her beauty, he was at her feet as at the feet of an immortal, such as moved among the violets in the early days.
+Her dress was transparent to his eyes﻿—the image of the beautiful knees dewy from the bath could never fade. No dress could hide her. He slumbered in worship at her knees.
+The reapers laboured cutting at the wheat, and with bowed backs bound up the sheaves; the doves came out from the copse and fed among the stubble. Among the beech-trees there floated the sound of the falling of water on its way to the cool green flags of the brook. Faint rustling of squirrels’ feet, the hum of invisible insects, the flutter of butterflies’ wings, the hum of a humble bee wandering among the fern, the call of the grasshoppers in the grass, the amorous sigh of the breeze, the quick maze of the sunlight dots, the sense of all summer things, the distant thunder deepening with the pressure of its note the voices of the sunlit earth, the fullness of the harvest, the touch of a loving hand.
+His head rested upon her left knee﻿—not on her lap, but on her left knee. His weight had been there so long it had compressed a vein, and her limb was growing numb. What of that? if the limb had been dying she would not have moved, she would not have changed her position one iota. She was sitting higher on the bank than he was, so that his head naturally rested there. He remembered the white knee dewy from the water; it was on that he really rested. Her arms like a bower hung over embracing; he looked up, he saw her loving eyes; her lips descended upon his.
+
+===Chinese===
+
+八月里最可爱的一天，是雷声在远海上隆隆滚响、麦田上空的太阳却愈发灿烂的时候。麦田上面的天空湛蓝，远处却有几朵大云静止不动。这些山岳般的水汽，上坡映着日光，底下则消融为一片漫漶的薄雾，不反光。上面厚重的云脊脚下没有根基直抵天边；它们并不威吓人；它们给平坦的碧空添美，正如平原四周的群山。
+沉重的声浪从南方滚滚而来，远得不足以令人不安——那是天岸上巨浪拍岸的轰鸣。每一声炸响过后，太阳仿佛烧得更烈，暖霭更浓，浓丽的蓝天更浓丽，空中的虫儿振翅更急，嗡声更尖；蝴蝶更忙碌，麦田里割麦人弯着腰，割着黄黄的麦秆。
+雷声不带来不安，反倒加深了那奢华的、热带般的阳光、色彩与炽热生命的感觉。万物仿佛都知道闪电不会逼近——它将留在数里外的海上——它们只因电流的释放而脉搏加快，悸动着，喘息着。
+这对恋人生在日晷近旁一道干燥的绿坡上，在一棵山毛榉的荫凉里。圆圆的日斑穿过枝叶，星星点点落在他们脚边的草上。他们身后是一带山毛榉，右手是一堵又密又高的紫杉树篱，左手是一大片山楂树丛；三面都围拢了，唯独正面视野开阔。面前是一方绿草皮，像一座高起的平台；草皮边上地面陡落数尺，草甸由此开始。草甸斜坡的远处流过小溪，溪那边是麦田，起伏着绵延到山冈。
+草甸与小溪，麦田与山冈——一幅简朴的风景，却是世上任何景致都不能超越的。一幅寻常的风景——我们的英格兰这样的风景成百上千——然而无与伦比。在广袤世界的别处，再没有与它相似的。
+这方高起的绿台，像一片甲板，是比奇诺尔唯一不必攀上杂木林旁的陡坡便能望见风景的地方。戈林先生在住宅四周种满了树，除了这一处，树外什么都看不见。他在紫杉树篱旁一株梧桐树下的日晷边，安放了一段橡树干充作坐凳，但这对恋人今天更喜欢那道干燥的绿坡。
+溪那边渐升的麦田里，割麦人正在苦干；远远的黄色坡地在八月的霭气里几乎分辨不出。又是那样一个最可爱的八月清晨，慵懒的雷声在海上滚动。
+割麦人正在又干又热的麦子里苦干，麦秆摸上去发烫，脚下的土地也发烫，晒得裂开一道道缝；麦秆发出干燥的窸窣声；无孔不入的干尘呛满他们的喉咙。八月白昼长，可对割麦人来说永远不够长。
+在日晷那风雨斑驳、晦暗发绿的晷面上，晷针的影子仿佛静止不动，太阳在它高高的夏日轨道上移动得那样慢。爱神与时光都闲着，割麦人却还在麦浪里辛劳。
+从山楂树丛里探出的悬钩子枝条上，挂着红果和粉花。山楂树间的榛条上有榛子，草地边沿有一盘盘的矢车菊、黄的蓬子菜、紫的野豌豆。平台斜向草甸的地方，两三株圆叶风铃草垂着头；轻风几乎摇不动它们。
+蓝色的蝴蝶，翅膀镶着另一种蓝的边，登上平台，沿着边缘翩翩翻飞。蜜蜂造访长草里还在开花的三叶草。空中，千万只看不见的虫翅振颤着，把它敲成一片连绵的嗡鸣。
+松鼠在山毛榉间、在蕨丛和苔藓上的轻脚几乎不出声响，除非踩动了一片枯叶；远处鳟鱼池闸口上流水的奔泻声一阵高、一阵低，音响在树干之间漂浮。干燥的暖风从麦田吹来，圆圆的日斑在草皮上来回窜动，随着头顶的叶片游走。
+光与热的热烈在空气里发亮，被霭气捕捉、留住。山毛榉上空的蓝天透着光。海上滚来的轰鸣像一记深沉的风琴音滚过，大地与空气、青草与万物应和着；光更明亮了，色彩更温暖了；大地献上了丰收的圆满。
+一对恋人，相爱的却只有一个。马夏尔屈服了，昏睡在爱的脚边，可他并不爱。正如八月炽烈的暑气催人入眠，费丽丝炽烈的激情也把他降服了，他的天性在她的脚边沉睡。他在这里，却还不属于她。
+费丽丝什么也不追问。他在，这就够了；她要的是他，并不问他是否需要她。她唯一要求的，是他待在她能把自身交付给他的地方。
+因为她已经从灵魂最深处把自己交付给了他。她的感知敏锐了十倍，她看见大地的美，也借着这美去爱。
+她看见树木分明的轮廓、它们的颜色、伸展的枝条的细巧——她觉察到每一片精致的叶子；她看见麦子的色泽，从淡黄晕染到赤金；她的感官对色调或声响最细微的差别都活着：松鼠碰响枯叶的窸窣、落水的奔流、虫翅的嗡鸣；对动态的差别同样敏锐：日斑在草皮上的滑行、孔雀蝶大翅的翻飞、虻蝇翅翼急促的震颤。她那升华的激情把她天生细腻敏感的天性绷紧了；她仿佛感觉得到太阳在深穹里庄严前行——她的爱把大地点化成了神境。
+有时，在风琴奏出的甜美乐音——甜美而深沉高贵——的力量之下，心里会醒来另一种知觉，直到我们仿佛能感知感官平日所见之外的东西。无形之物投下轮廓，立在空气之中。
+十倍于此的，是她的心，它听着自身激情的音乐，得以窥见那扇只向爱敞开的更深的智慧。这是内里；在外，她看见了白昼的光与美中前所未有的荣光，看见这些事物里一种神圣的艺术。
+远方又传来低低的雷声；山冈沉睡着，云也不动。割麦人还在麦浪里劳作。
+她天性中一切不曾写下、也无法言说的渴望——她那高贵的天性——全都涌进了这一种情感。她的爱就是她的全部，她的存在、她的呼吸、她的思想、她形体的全部表达；正如一朵花生长，开出它唯一的颜色与芬芳，她活着，也只怀有这一种情感。对其余的一切，对世界，对她自己，她全然无所挂心。
+她爱的欢愉如此之大，仿佛穹顶的宽度也不足以把它盛下。
+古老的日晷那发绿晦暗的晷面上，有磨损的刻字：Nihil nisi umbra——无影则无物；是啊，连爱也不例外。激情的炽烈身旁，必然投下最深的影子。只要能拥有爱的阳光，就让我们欢迎那影子吧。
+马夏尔斜倚在她身旁，古希腊的种种形象从他心中流过——那用大理石表达的人类美的理想，阿芙罗狄忒走向浴池；用至今回响的文字表达的人类美的理想。完美的人体美之观念——形与曲线与动态之观念——流贯他们的一切作品，连柏拉图那些纯思辨的著作也不例外。不加直接的提及或描画，这观念仍在。这些形象流过马夏尔的心——这美是她的。在生命中，在血肉里，在活生生的现实中，理想就在他身边。他崇拜她的美，对自己说：「我并不爱。」
+她的灵魂追随着他的灵魂。她觉得，仿佛是他那男子的心智，给阳光与大地的美赋予了一种神明的意义。在那她多年来梦游其间的可爱的广阔天地里——穿过树林与草甸，沿着溪流、山冈与浩瀚的大海——她找到了中心的人物，那使一切豁然明朗、使一切圆满的。
+他来之前，田野、树林、山冈、辽阔的大海都不完整；他给这一切以意义。她把她昼昼夜夜在周围的荣耀与神秘中所感知到的一切，都加在他身上。
+古时候，晷针的影子在大理石上滑行；有时人们筑起巨大的建筑，好把影子的行程显示得更分明——影子的观象台。不只在这块泛绿的圆金属盘上，不只在那古老的石板上，影子在整个大地上行进，因为大地就是黑夜的晷针。日光与黑夜，一年又一年，一世纪又一世纪，一轮又一轮；有多久了？谁说得清？爱，也就这样久远地存续着，传递下去，从一颗心传到另一颗心。
+爱的长卷回溯到时间最深的渊底，卷上日复一日写着新的名字。
+费丽丝的爱确实纯净；然而对那灵魂所归依的人，最纯净的爱又有什么做不到的呢？
+自焚、自献、死亡——爱拒绝过什么吗？
+影子仍在晷面绿锈上悄悄滑行。只要能拥有爱，就算生命离开我们也罢。
+费丽丝看见大地的美，也借着这美去爱：草甸溪水里清凉的绿菖蒲；芦苇摇曳着向前俯倾，仿佛要从水中举步走出；天空的深蓝；淡黄霭气下麦子的赤金。
+滚滚的雷声穿过光的田野传来，大地烧得更暖。
+心智、心灵、生命这奇妙的机体，竟能怀有如此神圣的情感，却又如此速朽——这难道不是难以言表的残忍吗？
+那么多、那么多的人，在时间的长途中爱过，却都如日沉时晷上的影子一般消逝了。那么，我们最高贵的情感，也终要褪色、终要成空吗？
+日晷上还刻着些奇特的圆纹和交错的角纹，那是古学的遗痕——在星辰里看命运、在自然中读超自然的古学。象征与符记至今仍然需要，因为大地与生命仍然神秘；它们写不成文字，它们需要术士那无声的符记。
+愿我们不要活到爱已消尽的岁月，再来悲伤地回望那些时日。
+你见过海上的船；它们南来北往几千里。它们寻到过什么可与爱相比的东西吗？它们能从富庶的南方带回宝石来同它匹敌吗？
+千年以来，割麦人一直在麦浪里，矿工在地底，劳碌者在城中；在这一切劳苦与坚忍里，有什么能同爱相似吗？船里、矿里、货栈里，有什么报偿或利益吗？
+人的种种建制算什么——俗艳的排场、虚假的法律、拿钱豢养的迷信，还有可怜的道德、真理那苍白的影子——比起爱来，它们算什么？
+只要爱能长驻，只要爱能如愿，直到永恒，再不需要别的了。
+他为她的美所折服，拜倒在她脚边，如同拜倒在一位不朽者的脚边——像太初时代穿行于紫罗兰之间的神祇。
+在他眼里她的衣裙是透明的——那双出浴后带着水珠的美妙的膝，影像永远不会褪去。任何衣裙都遮不住她。他在她的膝前，在崇拜中昏昏睡去。
+割麦人弯腰挥镰，捆起一束束麦捆；鸽子从树丛里出来，在麦茬间啄食。山毛榉之间飘着水声——水流向小溪清凉的绿菖蒲去。松鼠细脚的轻响，看不见的虫儿的嗡鸣，蝴蝶翅膀的翻动，大黄蜂在蕨丛间游走的营营，草里蚱蜢的鸣叫，微风多情的叹息，日斑倏忽的迷宫，一切夏之物候的感觉，远方雷声用它低沉的音压深了阳光大地的声息，丰收的圆满，一只爱侣的手的抚触。
+他的头枕在她的左膝上——不是枕在她怀里，而是枕在左膝上。他的头压在那儿太久，压住了一条血管，她的腿渐渐麻了。那又算什么？就算那条腿正在坏死，她也不会挪动，她的姿势一丝一毫也不会改变。她在坡上坐得比他高，他的头便自然而然枕在那里。他记起那出浴后带着水珠的白膝；他真正枕着的，是那记忆。她的双臂像一座凉亭垂覆下来，环抱着他；他抬起眼，看见她含情的眼睛；她的唇落到他的唇上。
+
+### XVII / 十七
+===Original===
+
+The happiest lady in the land is the lady who can sing like the adorable Patti. The construction of this sentence is not harmonious, and yet perhaps it will convey the meaning better than if it had been studied. She who can sing like Patti.
+Upon the sounds of her sweet throat the multitude hang entranced, and for the song they half worship the singer. To be thus courted, thus admired, must indeed be a pleasure, because it is for something personal and genuine, not for any adventitious advantage of position, not because of a crown or wealth, simply for one’s self. She may be excused﻿—nay, she may be praised for pride and vanity in so glorious a possession.
+Such joy﻿—such supreme triumph﻿—is only for woman; for man there is no similar altitude, he cannot climb so high. It is not for any man to be like this.
+For him the nearest approach﻿—many miles asunder﻿—is to be able to write a really good Opera Bouffe. Something that will set the feet of all a-shuffling, the eyes gleaming, the ears tingling, the whole body aglow with music, and hearts the better for a merry hour. Nothing so good as a good Opera Bouffe. The music, the crossing of the intertwining feet, the graceful chorus-dancing, the changing colour﻿—there is nothing so good as this in our days.
+How many hundred dozen Archbishops of Canterbury would it take to equal one bar of “Madame Angot”?
+But then this is far, very far beneath the singer who can sing like the adorable Patti. To her must the foremost position in all the world be given. For crowned heads are only bowed to because they are crowned, statesmen because they are in place, generals because they are in command, millionaires because they have money. But the singer﻿—the divine singer, the divine Patti﻿—is worshipped because of herself. How delicious to be a little like her! Even to be a little like her is reserved for woman; a man is out of the competition.
+I came to these conclusions while I was endeavouring to construct this book in such a manner that the reader should see the events and the people, one after the other, without any wearisome explanations between as to how it came to be so. While I was considering and trying to surmount the difficulty it occurred to me how happy the dramatist must be, since he places his hero and his heroine in living shape at once before you.
+There they are on the stage﻿—you see them, they walk, they breathe, they talk, they accompany their words with appropriate action, and convey their meaning in an indisputable manner.
+They stand there before you at once in their full growth. The dramatist has not to present his heroine to you at first as an infant in arms, then as a girl at boarding-school, finally as a full-grown woman. You understand her at once.
+The unfortunate narrator is not permitted these advantages. It takes me pages upon pages to describe a single character, and then very probably you do not see half what I hoped you would see. There is no sound of voice, no movement or gesture to convey the impression. But this is not all.
+The happy dramatist lets down the curtain upon one scene in town, and lifts it upon another scene in the country; the curtain falls in England and rises in the backwoods of America, and the change is accepted instantly. He has not to set someone before the footlights to laboriously explain (while the scenes are shifted) how his people get into a train and go down to Somerset, or to follow them three thousand miles, day by day, across the Atlantic. Up rolls the curtain, and there they are at once.
+The unfortunate narrator has to tell you how the change came about, why it came about, and when; and to explain every little circumstance, or else it would appear that he was violating probability. He has to show you the why and wherefore, and to tell you how certain people got into certain positions at a certain time. My arm and hand very often ache with the labour of writing just to explain the simplest set of circumstances, which upon the stage would not have been thought of. They would be taken for granted. This is very hard upon me, I think. Could not you let me write my scenes one after the other, and supply the connecting-links for me out of your own imagination, as you do on the stage?
+We left Felise and Martial in a very loving attitude, which, however, was not observable at a distance because of the shadow of the beech-tree. But the next day Martial did not return, nor did he appear the day after, leaving Felise to a wearisome uncertainty. Several days passed, and still he did not come.
+She was almost inclined to boldly go over to the Manor House and try and see him, but a trifling circumstance had occurred which deterred her. Miss Barnard sent for the album of Dante instead of fetching it herself, as she had promised to do. Felise fancied this was an indication of disapproval﻿—a silent declaration of opposition. His cousins then had discovered her secret; they considered their Martial might do better.
+Her conjecture was correct. When the younger Miss Barnard came home and heard the elder’s account of Felise’s visit, she at once pronounced that there must be some concealed motive. The elder sister, full of Dante, looked over and above the lesser motives which animate people, and took them at their word. Her ideal so far elevated her that she regarded affairs with pure eyes, and did not search for pettiness. Such is the effect of an ideal; let us all try and possess some ideal for this reason.
+The younger sister, having no Dante, thought more of petty ambitions, and instantly suspected Felise of designs upon Martial. Now as a sharp woman, this young lady (young by comparison) much desired Martial’s marriage with Rosa, whose wealth would be so useful in the family, and would enable them to enter more into society. In short, she quite hoped, under the cover, as it were, of this advantageous connection, to be some day advanced to the marriage state herself.
+On seeing Rosa, and hearing Rosa’s conjecture that Felise was the woman, she at once agreed; there could not be a doubt about it: besides, they tracked him and ascertained the direction in which he went. Between them, no doubt, they would have found out that it was Felise who sent back Ruy as a present, had not their eyes been blinded by their own estimate of money. They knew Felise was poor, and it never occurred to them that the poor in purse but great in spirit are capable of efforts which the rich become too indolent to make.
+The younger sister, being overbearing and masterful, bore down the elder’s admiration of Felise, and persuaded her not to go for the album. Felise was right in supposing the sending, instead of coming for it, an indication of hostility. Meantime the younger Miss Barnard left no opportunity of openly proclaiming in Martial’s hearing how mean a proceeding it was for a man who had no money to marry a girl with none, and so to drag her down to share his own pitiable condition. Apart, two poor persons might get on; together, they must sink.
+These remarks were not very palatable to Martial; besides, he was aware that his cousins sympathized with Rosa, that they visited her, condoled with her, and regarded his conduct as cruel in the extreme.
+Just at this time a curious event occurred: Rosa (who was rich already) received a legacy of four thousand pounds, so devised as to be entirely at her own disposal. It is a very different thing to be rich through another person, as Rosa was in the existence of her father, and to be rich one’s self. By this legacy Rosa’s position became exalted beyond all competition In Maasbury. Being of age, she could do exactly what she chose with the money. Such is the irony of life﻿—to those who have, more comes; yet, as in Rosa’s case, it often happens that they cannot enjoy it.
+Rosa, poor girl, felt this legacy as the bitterest blow she had yet received. It mocked her. The day she saw Felise pass and recognised her as “the other woman,” she fancied she found some consolation in the thought of her money, which gave her a sense of injured righteousness. That had faded, and now this announcement struck her heavily.
+Four thousand pounds, entirely her own, absolutely at her fingers’-ends; four thousand pounds, and not one moment of happiness! Though the legacy could not be paid over till the usual period, still, as the daughter of a commercial man, she well knew she could obtain a large portion of it as an advance. But with all that money she could not buy one moment’s peace of heart.
+She reflected that if she had possessed this money but a short time ago, she need not have consented to a postponement of her engagement with Martial. It would have been enough to have freed his farm from every embarrassment; and if her father had objected, he could not have prevented her from doing as she chose. In her misery Rosa was not so dutiful in her ideas as she had been in her days of moderate happiness. She would have defied her father now.
+Too late. The money had come too late; her character had strengthened too late﻿—it was a bitter irony.
+Since this had happened, of course the Misses Barnard (or the younger and more practical of them) still more earnestly desired the renewal of Martial’s engagement with Rosa, and would have done anything feminine spite could devise to have destroyed his increasing admiration of Felise. Martial heard much in an indirect way of Rosa’s sufferings, of her improved personal appearance, of the forwardness of women who relied upon their assurance, and so forth, till it was with the utmost difficulty he restrained his inclination to order the backbiters out of his house.
+But he had other matters to trouble him; he had made no secret to Felise, nor indeed to Mr. Goring, of his financial difficulties. Ever since so large a sum had been borrowed for the purchase of the houses for the Misses Barnard﻿—a piece of unpractical generosity on his part﻿—things had gone from bad to worse. The harvest, beautiful to look at, was worth so little in the market that it scarcely repaid the cost of cultivation. Heavy tithes﻿—the curse of agriculture﻿—had to be deducted from it.
+The deduction allowed from the rent was too small to be of practical value, just enough to enable the landlord to pose as a benevolent friend of the farmers. When land itself has fallen from 25 to 50 percent in value, the return of 10 or 15 percent of the rent is evidently far below the true proportion. To correspond with the fall in freehold value, it ought not to be less than twice as much. Disease was among the cattle and sheep, and those that were healthy could scarcely be sold because the markets were closed.
+Martial was at the end of his resources, and had not cash to pay the reapers labouring in the wheat, while Love and Time were idle, the sun glowed, and the distant thunder rolled in from the sea.
+Felise counselled him to sell his horse again, and he was obliged to do it. Little did he imagine that he was selling her present. Ruy returned to Robert Godwin, and the reapers were paid.
+These influences were not without effect; they rendered Martial more sensitive than usual. He felt that he ought not to go into the society of a beautiful woman whom he could not marry, and of whom he said to himself, “I do not love her,” merely because he worshipped her beauty. Yet he went.
+After the delirium of exquisite pleasure that lovely morning under the shade of the beech, when ideal beauty came to him unsought, when the dream of his life descended to him in actual reality, as the Immortals descended in the early days of Greece to favoured man, he forcibly woke himself up with a strong wrench.
+He would not see her, he would not enter into the circle of her power; he would resist it and retain his freedom, that freedom so dearly bought before with loss of self-respect. By sheer strength of will he resolved to retain his individuality﻿—to stand clear of dreams and ideals﻿—to be himself alone.
+For some days, with severe self-restraint, he continued in this resolution; but at last, so deeply ingrained in his nature was his worship of the beautiful, he was compelled to own to himself that he must look upon the Picture. He would not go near it or speak to it, but he must look at it.
+Wednesday evening he knew was the time when Mary Shaw could generally be found in the rickyard (it was her evening out). She would obtain him a glance at the Picture.
+
+===Chinese===
+
+这世上最快活的太太，莫过于能像可爱的帕蒂（Patti）那样歌唱的太太。这句话的句法不算和谐，可不加雕琢，也许反倒把意思传达得更清楚。能像帕蒂那样歌唱的她。
+众生听得她甜美歌喉里的乐音，如痴如醉，为那歌声，他们对歌者也奉上了半个神的敬意。这样被人追求、这样受人仰慕，想必确是一桩乐事，因为那是冲着某个属于本人、货真价实的东西——不是冲着地位带来的便宜，不是冲着王冠或财富，单纯是冲着她自己。拥有这样一件荣耀的宝物，她的骄傲与虚荣非但可以原谅——简直值得称道。
+这样的欢悦——这样的至高凯旋——只属于女人；男人没有相应的高处，爬不了那么高。哪个男人也当不成这样。
+对男人来说，最近似的高度——隔着好几里地呢——是写出一部真正好的轻歌剧（Opera Bouffe）。一样能让满场的脚跟着打拍子、眼睛发亮、耳朵发痒、浑身上下让音乐点着了火、一颗心因一个欢快时辰而变得更好的东西。再没有比一部好轻歌剧更好的了。那音乐，那交错穿插的脚步，那袅娜的群舞，那变幻的色彩——我们这个时代再没有比这更好的了。
+得多少百打坎特伯雷大主教，才抵得上《昂戈夫人》里的一个小节？
+可话又说回来，这比起能像可爱的帕蒂那样歌唱的歌者，又低了不知多少。全天下的头把交椅，非她莫属。戴王冠的受人鞠躬，只因为他们戴着王冠；政治家，只因为他们当权；将军，只因为他们统兵；百万富翁，只因为他们有钱。可歌者——神圣的歌者、神圣的帕蒂——受人崇拜，只因为她自己。哪怕只像她一点点，都是多么甜美！而这一点点像她的福分，也只留给女人；男人连竞争的资格都没有。
+我得出这些结论，是在我设法搭建这本书的时候：我想让读者看见一桩桩事、一个个人物依次登场，中间不必夹着那些「事情怎么会这样」的烦人交代。我一面琢磨、一面想翻过这道坎，忽然想到戏剧家该多么幸福——他把男女主人公活生生地一下子放到你眼前。
+他们就在台上——你看得见他们，他们走路，他们呼吸，他们说话，说着说着配上恰到好处的动作，把意思传达得明明白白，不容置疑。
+他们完完整整地站在你面前。戏剧家不必先把女主角作为襁褓中的婴儿端给你看，再作为寄宿学校的小姑娘，最后才是长成的妇人。你一下子就懂了她。
+不幸的叙述者得不到这些便宜。描一个人物要我一页又一页地写，写了之后，我盼你看见的东西，你多半连一半也没看见。没有声音，没有动作手势来传递印象。这还不算完。
+幸福的戏剧家把幕布落下，城里的一场便收了；再把幕布掀起，乡下的一场又开了。幕布在英格兰落下，在美国的荒林里升起，观众立时便认了这场转换。他不必派个人站到脚灯前，趁换布景的工夫费劲解释他的人马如何上了火车、如何去了萨默塞特；也不必跟着他们日复一日跨越大西洋，走三千英里。幕布一卷而起，人就都在那儿了。
+不幸的叙述者却得告诉你变故如何发生、为何发生、几时发生；每一处细枝末节都得交代，否则便显得他悖逆情理。他得给你演示前因后果，告诉你某些人如何在某个时刻落到了某种境地。为了交代一套最简单的情形，我的胳膊和手常常写得发酸——这些情形若在舞台上，根本不会有人想到，自然就算过去了。这实在委屈了我，我想。你们就不能容我把一幕幕场景挨个儿写下，衔接之处由你们用自己的想象补上，就像在剧场里那样？
+先前我们把费丽丝（Felise）和马夏尔（Martial）留在一片缠绵的光景里——只是多亏山毛榉树荫遮着，远处瞧不见。可第二天马夏尔没有回来，第三天也不露面，把费丽丝丢在难熬的悬心里。几天过去，他还是不来。
+她几乎想豁出去，径直到庄园宅邸走一趟，设法见他，可发生了一桩小事，把她拦住了。巴纳德小姐没有像先前答应的那样亲自来取那本但丁（Dante）画册，而是打发人来取。费丽丝觉得这是不满的表示——一声不响的反对宣言。这么说，他的表亲们发现了她的秘密；他们觉得她们的马夏尔配得上更好的。
+她猜得不错。巴纳德家的小妹回到家，听了大姐讲述费丽丝来访的情形，当即断定其中必有藏着的动机。大姐满脑子但丁，看事情总越过人们行事的小算计，人家说什么便信什么。她的理想把她举得那样高，看世事用的是一双纯净的眼睛，不去搜检卑琐。理想的作用便是如此；为这个缘故，愿我们人人都设法怀有个理想。
+小妹没有但丁可读，想的多半是琐碎的算计，登时就疑心费丽丝对马夏尔图谋什么。这位小姐（只是相比之下年轻些）是个精明人，一心盼着马夏尔娶罗莎（Rosa）——那份财产对家里大有用处，还能让他们更上一层社交场。说穿了，她巴不得借着这桩体面亲事的遮掩，自己哪天也嫁出去。
+一见到罗莎，又听罗莎猜那女人正是费丽丝，她立刻赞同：这还用说；再说，她们还盯过他的梢，查明了他走的方向。若不是被自己对钱财的估价蒙了眼，她们俩合计合计，本不难查出送还鲁伊（Ruy）这份厚礼的正是费丽丝。她们知道费丽丝穷，压根儿想不到：囊中空空而心气高的人，做得出富人懒怠去做的事。
+小妹性子强横专断，硬是把大姐对费丽丝的好感压了下去，劝她别去取画册。费丽丝料得不差：打发人来取而不亲自来，就是敌意的表示。与此同时，巴纳德小小姐逮着机会便当着马夏尔的面公开宣扬：一个没钱的男人娶一个没钱的姑娘，是多么下作的事——这是把她拖下水，陪他一块儿受穷。分开来，两个穷人各自还过得下去；凑到一起，就只有沉底。
+这些话马夏尔听着很不入耳；何况他也明白，表亲们同情罗莎，去看她，安慰她，把他的行径看作狠心到了极处。
+恰在这时，发生了一桩稀奇事：罗莎（本已富有）又得了一笔4000英镑的遗产，遗嘱立得妥帖，全由她自主支配。靠别人而富——罗莎在父亲在世时便是如此——同自己有钱，是全然不同的两回事。这笔遗产使罗莎在马斯伯里（Maasbury）的地位拔地而起，再无人可与比肩。她已成年，这笔钱她想怎么用便怎么用。人生就是这样嘲弄人：有的，还要给他；然而正如罗莎这样，得到的往往无福消受。
+罗莎，可怜的姑娘，觉得这笔遗产是她到那时为止挨过的最狠的一击。它在嘲弄她。那天她看见费丽丝经过、认出她就是「那个女人」时，还自以为从自己的钱财里寻到了些安慰——那笔钱给她一种受了亏待的正义感。如今那点安慰褪了色，这个消息又结结实实砸在她身上。
+4000英镑，全归自己，就在指尖上；4000英镑，却换不来一刻欢愉！遗产虽要照惯例到期才能交付，可她是商人的女儿，深知可以先支出一大笔。只是任凭多少钱，也买不来心里一刻安宁。
+她想，倘若这笔钱早来那么一小会儿，她当初就不必答应推迟同马夏尔的婚约了。它尽够把他的农场从一切窘迫里解救出来；父亲就算反对，也拦不住她自行其是。身处苦楚的罗莎，心思已不似她那点安稳幸福的日子里那么孝顺了。搁在如今，她是敢同父亲对着干的。
+太迟了。钱来得太迟；她的性子硬得太迟——好一场刻毒的嘲弄。
+此事一出，巴纳德家两位小姐（或者说其中更年轻、更讲实际的那位）自然愈发热切地盼望马夏尔同罗莎重续婚约，但凡女人的醋劲想得出的招数，都使得出来，只求毁掉他对费丽丝与日俱增的爱慕。马夏尔左耳朵右耳朵听了许多闲话：罗莎怎样憔悴，她的人怎样出落得越发标致，那种仗着脸皮的女人怎样不知检点，等等等等——他好容易才按住性子，没叫这帮嚼舌头的滚出他的家门。
+可还有别的事更叫他心烦；他的拮据，对费丽丝、乃至对戈林（Goring）先生，他都不曾隐瞒。自打为巴纳德家两位小姐买宅子借下那么一大笔钱——那是他一时不切实际的慷慨——境况便每况愈下。庄稼看着喜人，市价却贱得连耕种的本钱都换不回来。沉重的什一税——农业的祸根——还得从里头扣除。
+地租上允准的折减，微薄得没有半点实际用处，仅够让地主摆出一副农夫慈友的架势。地价本身既已跌去25%到50%，地租只退回10%或15%，显然远远低于应有的比例。要同永业地价的跌幅相称，起码还得加倍。牛羊中间闹着瘟病，没病的也几乎卖不出去，因为市场关闭了。
+马夏尔罗掘俱穷，连雇在麦田里挥镰的收割工的钱都拿不出来；而爱与光阴都在一旁闲着，太阳灼灼地晒，远处的雷声从海上滚滚而来。
+费丽丝劝他再把马卖了，他也只好依办。他哪里想得到，自己卖掉的是她的礼物。鲁伊回到了罗伯特·戈德温（Robert Godwin）手里，收割工领到了工钱。
+这些种种并非不起作用；它们把马夏尔磨得比平日更敏感。他觉得自己不该再往一个他娶不起的美人跟前凑——他在心里对她说过：「我并不爱她」——仅仅因为他礼拜她的美。可他还是去了。
+山毛榉荫下那个可爱的早晨，销魂的欢愉如痴如醉——理想之美不请自来，他此生的梦竟化作真身降临到他身上，一如上古希腊的不朽诸神降身于蒙恩的凡人——那之后，他猛地一挣，硬生生把自己摇醒了。
+他不要再见到她，不要踏进她魔力的圈子；他要抗住它，保住自己的自由——那自由，先前是拿自尊的丧失才换来的。他要凭纯粹的意志力守住自我——同梦幻与理想划清界线——只做他自己。
+有好些天，他凭着严苛的自制守着这个决心；可他天性里对美的礼拜根扎得太深，末了他不得不对自己承认：他非得看一眼那幅「画」不可。他不走近它，也不同它说话，可他必须看它一眼。
+他知道，星期三晚上多半能在干草场里找见玛丽·肖（Mary Shaw）（那是她歇工外出的晚上）。她能替他谋得看那幅「画」一眼的机会。
+
+### XVIII / 十八
+===Original===
+
+Miller Bond had long since found out, in an indirect way, who the gentleman was that met the hamlet prude Mary Shaw in the rickyard by the mill-pool. He had observed, too, that of late this gentleman had ceased to come, and he had heard through his assistant (who watched the machinery while Bond looked over the hatch) of Barnard’s frequent visits to Beechknoll.
+It was a matter of common hamlet gossip how Miss Felise had thrown over Mr. Godwin “all of a sudden” and “took” to “that there idle Barnard fellow”; not much of a change for her either, but “hur be a flighty one, hur be,” was their comment.
+The miller had noticed, too, that when Mary Shaw and Abner met in the rickyard, their courting generally ended in Mary’s having a burst of crying, sometimes passionately weeping, and becoming so convulsed and overcome that it was with difficulty he could soothe her.
+One evening﻿—it was Wednesday﻿—after witnessing such a scene from behind the stubble-rick and elder-bush, the miller saw Abner and Mary start to go away, Mary still hanging upon him, and apparently sobbing. After they had gone the miller composed himself upon the log of timber, hoisted up his gun on his knees, and prepared to shoot the first rat that ventured out now he could do so without disturbing the lovers.
+Two or three minutes afterwards he heard a slight cry and a great splash in the mill-pool, and jumped up in alarm to see what it could be. He had to run some yards before he could see down into the pool. Leaning over the fence he strained his short neck and saw Mary Shaw struggling and gasping in the water.
+Some kind of shout or loud exclamation issued from his lips, and then, as if by mechanism, he put his gun to his shoulder and fired up in the air.
+At the same moment Martial came up﻿—looked over﻿—exclaimed﻿—tore off his coat, and then paused, for he remembered his heavy boots. They were laced and tied tightly; he got his penknife and slit the laces, kicked them off, stepped upon the fence, balanced himself a second, and sprang forward.
+The miller, at the sound of the splash when Martial struck the surface, hurled his gun away and set up another shout. He then began dancing, stamping his feet up and down like a child in a rage.
+Martial went down feet first, holding his breath; the water closed over him. In another second he rose and began to swim, and in half a minute﻿—he had to go round a little to seize her properly﻿—he had hold of poor Mary. She fainted immediately after he touched her.
+Martial instantly swam with her towards the side of the pool, for a moment forgetting that he could not land on a perpendicular wall of chalk. As he neared the side he looked up and remembered that there were no means of exit from the pool, which was, in fact, a very large well. He began to tread water and paddle with one hand (holding Mary with the other) while he considered how to get out.
+He could not see a way out; steep walls of chalk enclosed him on every side. Another face was now gazing down at him; the miller’s man had run up at the sound of the gun, expecting to see a dead rat, instead of which there were two human beings in a trap.
+“Is there no way to get out?” said Martial.
+“No, that there bean’t,” said the miller’s man. “There bean’t no way out. You be drownded.”
+The miller himself stopped dancing with his feet, and now sucked the forefinger first of one hand and then of the other, staring the while without blinking at the pair in the water. First he thrust one finger in his mouth, and then the other, and pulled them out with a sucking sound. His shock head of red hair, as he strained his neck over the fence, was dimly reflected on the ripples of the pool. Martial’s movements sent ripples breaking against the cliffs of chalk.
+So far as Martial could see there was not a root, nor a piece of ivy, nor any plant, nor even a blade of grass in a crevice to which he could cling. There was no hatch in the pool; it was outside where the water ran from a culvert into the mill-wheel trough.
+So long as he could tread water, or swim to and fro, he should survive; as his strength decreased he must sink unless help came. The two fools looking down were evidently too stupid to assist him.
+“Help!” shouted Martial at the top of his voice. “Help! help!” hoping someone passing might hear and bring the aid of intelligence to direct mere muscles. The perpendicular wall-like sides of chalk sent his voice straight up; it rose into the air instead of spreading laterally. No one could have heard at a short distance from the edge of the pool.
+“Us can’t help,” said the miller’s man, stolidly looking down, with his arms crossed miller-fashion on the fence. “You be drownded.”
+“Fetch someone else!” said Martial, angry and anxious.
+“Bean’t no good. Bean’t nobody about.”
+Aware that he could not possibly hold out very long with Mary’s dead-weight to support, Martial began to swim with her slowly round the pool, eagerly scanning the chalk walls for some hole or chink or ledge upon which he could rest his hand and so support himself. There was none. He tried to scrape a hole﻿—the chalk crumbled a little, but was hard under the immediate surface; his nails would be worn to the quick, and even then he could not do it. He might perhaps have done it with his penknife, but he had dropped it on the grass after cutting his laces.
+“Be quick!” he called. “Fetch someone﻿—quick!”
+“They be all gone to Jones’s sale,” said the miller’s man. “You won’t last long.”
+Had not Martial been in so dangerous a position I doubt not he would have cursed him with set teeth. But extreme danger silences anger; now danger was increasing every moment, Martial lost his rage at their stupidity. He ceased to regard them as human beings whose disposition concerned him, at whose senselessness he should feel annoyed, or hurt at their callousness. All his faculties were strained to discover means of escape, and the personal characters of the fools on the brink above faded out of sight. He forgot them as men; he looked at them as machines.
+Could he animate these stolidities? Could he set their slow minds in operation by any suggestion?
+He asked himself, as he again trod water and paddled with one hand, what he should try to do if he were in their place on the bank and others were in peril.
+“Get a rope!” he shouted immediately, as the answer to his thought.
+“A raup?”
+“Yes, a rope﻿—quick!”
+The miller’s man looked over his shoulder once or twice, lifted his greasy hat and scratched his head; then he turned and walked slowly away to try and find a rope.
+Though it was the height of the summer the water was cold; the rays of the sun never reached it, and Martial felt a distinct loss of heat. It suggested a calculation. How long could he endure?
+He crushed down the thought, and addressed himself again to the task of animating the other stolidity on the bank above.
+“Miller! throw me something to hold﻿—something that will float!”
+“You be Miss Goring’s man,” said Bond, finding speech at last.
+“Throw me a plank﻿—a pole﻿—a rail﻿—”
+“You be hur man. I knows who you be.”
+“Fling me something﻿—a log﻿—a gate﻿—anything!”
+“Hur will go mad,” said the miller, to whom Martial’s death by drowning was a foregone and accepted conclusion.
+He thought not of Martial, but of Felise﻿—Felise who had once given him three red roses.
+The sight of Mary in the pool had upset the balance of his brain, which had hung level like scales not in use so many years. This rude jolt sent his mind oscillating up and down as if the scales had been struck with a fist. Off went his gun﻿—bang! He danced with his feet. He sucked his forefingers.
+By degrees the scales settled, and he grasped the terrible meaning Martial’s death would have to the child who had given him the three red roses. Now Miller Bond would gladly have worked day and night for her sake; he would have faced great danger; he would have done anything for her; his heart was still grateful for those flowers. This very anxiety upset the scales again; and, in short. Miller Bond lost his head.
+“A gate,” said Martial; “unhinge a gate! Throw me something that will float!”
+“Thur,” said the miller with an idiotic grin, plucking off his hat and hurling it into the water, as if Martial could cling to the greasy felt﻿—a straw indeed for a drowning man.
+Next came his apron, then a shower of little sticks torn from the fence, then a handful of dock leaves; then he ran to and fro and returned with a heavy iron sheep-trough, which he raised above his head.
+“Take care!” shouted Martial, for if the trough struck him it would stun him, perhaps kill him instantly.
+Splash came the trough, raising a wave which washed Martial and his burden to and fro; the trough sank immediately.
+“Wood!” shouted Martial; “not iron﻿—iron sinks.” Danger made him as patient as a mother explaining the properties of things to a little child. “Get some wood.”
+“Hur will go mad,” said the miller, whose brain-scales were settling again. He paused, and gazed down at the pair in the water.
+“Thur bean’t no raup,” said the miller’s man, coming back.
+
+===Chinese===
+
+磨坊主邦德早就旁敲侧击地打听出来了，那位到磨坊水潭边草料场来会村里假正经姑娘玛丽·肖的绅士是谁。他还留意到，近来这位绅士不来了；又从他的下手那里（邦德在半门边张望时，便由下手看着机器）听说了巴纳德频频走访比奇诺尔的事。
+费丽丝小姐如何「一下子」甩了戈德温先生、「跟了那个游手好闲的巴纳德」，已是村里人人嚼烂的闲话；对她来说这也不算什么大变故，不过「她就是个轻浮性儿，就是」——这是他们的考语。
+磨坊主还留意到，玛丽·肖和阿布纳在草料场相会时，他们的温存往往以玛丽的一场大哭收场，有时哭得死去活来，抽搐得直不起身，他要费好大气力才哄得住她。
+一天傍晚——是个星期三——在麦秸垛和接骨木后面看完这样一场戏，磨坊主望着阿布纳和玛丽动身离去，玛丽还偎在他身上，看样子在抽噎。他们走后，磨坊主在木头上坐定，把枪架上膝盖，准备着这下可以不惊动恋人了，头一只敢出来的老鼠就打发它。
+过了两三分钟，他听见一声短短的惊叫和磨坊水潭里一声巨响，吓得跳起来去看出了什么事。他得跑上好几码才能望进潭里。他伏在栅栏上，伸长那截短脖子，看见玛丽·肖正在水里挣扎、喘气。
+他嘴里发出某种喊叫或大声惊呼，接着仿佛机械似的，把枪端上肩，朝天开了一枪。
+就在这一到儿，马夏尔赶了上来——探头一望——惊叫一声——扯掉外衣，随即又停住，因为想起脚上那双重靴。靴带系得紧紧的；他掏出小刀割断带子，把靴子甩掉，跨上栅栏，稳了一秒钟，纵身一跃。
+马夏尔入水那一声巨响，惊得磨坊主把枪一丢，又喊叫起来。随后他手舞足蹈，像个撒泼的孩子一样双脚乱跺。
+马夏尔屏住气，脚朝下扎了下去；水在他头上合拢。转瞬他浮上来开始游水，不到半分钟——还得稍稍绕一下才能抓得妥当——他攥住了可怜的玛丽。他的手一碰到她，她立刻晕了过去。
+马夏尔立刻带着她朝潭边游去，一时忘了自己无法攀上垂直的白垩壁。游近潭边，他抬头一看才想起，这潭子根本没有出路——它其实是口极大的井。他开始踩水，一只手划着（另一只手抱着玛丽），一边思量怎么出去。
+他看不出出路；陡直的白垩壁四面围住他。这时又有一张脸朝下望着他；磨坊的伙计听见枪声跑了来，满心以为会看见一只死老鼠，看到的却是阱中的两条人命。
+「有没有出去的路？」马夏尔说。
+「没有，那儿没得。」磨坊的伙计说。「没得路。你们要淹死咧。」
+磨坊主本人也不跺脚了，先嘬一只手的食指，再嘬另一只的，眼睛一眨不眨地盯着水里那一对。他先把一根指头塞进嘴里，又换一根，拔出来时啧啧作响。他伸长脖子伏在栅栏上，那头浓乱的红发隐约倒映在潭面的涟漪上。马夏尔的划动搅起圈圈涟漪，拍打着白垩的崖壁。
+马夏尔看得见的范围内，没有一个树根、一绪常春藤、一株草，甚至一条缝里的草叶可以攀附。潭里没有闸门；闸门在外头，水从涵洞流进磨坊水轮的槽里去。
+只要还踩得动水、来回游得动，他就死不了；力气一衰他就得沉，除非有人来救。上面往下看的两个傻瓜，显然蠢得帮不上他的忙。
+「救命！」马夏尔扯开嗓子喊。「救命！救命！」指望有过路人听见，带来一点智力，指挥指挥那些光有肌肉的蠢材。白垩垂直如壁的潭帮把他的声音直直送上天去；声音往天上冒，不往四下里传。离潭沿不远的人也未必听得见。
+「俺们帮不上。」磨坊的伙计说，木然地朝下望着，两条胳膊学着磨坊主的做派交叠在栅栏上。「你们要淹死咧。」
+「去叫别人来！」马夏尔又急又怒。
+「叫也没得用。附近没得人。」
+马夏尔明白，抱着玛丽这死沉的分量，他支撑不了多久，便开始带着她绕着潭子慢慢游，急切地细看白垩壁，想找一处洞、一道缝、一级可以搭手的坎，好把自己撑住。没有。他试着抠一个洞——白垩掉下少许碎屑，表皮底下却硬得很；指甲磨到肉也抠不动。有那把小刀或许抠得动，可割完靴带他把刀撂在草地上了。
+「快点！」他喊。「去找人——快！」
+「他们都上琼斯家的拍卖会去咧。」磨坊的伙计说。「你撑不了多久咧。」
+若不是处境如此凶险，马夏尔准会咬着牙咒骂他。但极度的危险能叫怒气噤声；此刻危险正一分一秒地加紧，马夏尔对他们的愚蠢也怒不起来了。他不再把他们当人看，不再关心他们的性情，不再为他们的麻木气恼或伤心。他全部的心力都绷在寻找脱身之法上，潭边上那两个蠢货的品性从他的视界里退了出去。他忘了他们是人；他看他们是机器。
+他能不能激发这两团木然？能不能用一句提示，发动他们那迟缓的头脑？
+他一边继续踩水、单手划动，一边问自己：若他处在他们岸上的位置，别人身在险境，他会怎么办？
+「拿根绳子来！」他当即喊出声来，作为对自己心思的回答。
+「绳的？」
+「对，绳子——快！」
+磨坊的伙计回头望了一两回，掀起油腻的帽子挠挠头；然后转身慢吞吞地走了，去找绳子。
+虽是盛夏，潭水却冷；太阳光从来照不进来，马夏尔清清楚楚觉得身上的热量在流失。这让人不由得算计起来。他还能撑多久？
+他把这念头压下去，重新去鼓动岸上另一团木然。
+「磨坊主！扔个能抓的东西给我——能浮的东西！」
+「你是戈林小姐的人。」邦德终于开出口来。
+「扔块木板——根杆子——条栅条——」
+「你是她的人。俺认得你。」
+「扔点东西——根木头——扇门——什么都行！」
+「她要疯咧。」磨坊主说，对他说来，马夏尔淹死是早已注定的、默认了的结论。
+他想的不是马夏尔，而是费丽丝——那个从前送过他三支红玫瑰的费丽丝。
+看见玛丽落水，把他脑子里的平衡打翻了；那杆秤多年来闲置着，一直端端正正。这狠狠的一磕，把他的心思打得上下摇晃，仿佛秤盘叫人攥了一拳。枪飞了出去——碎！他乱跺脚。他嘬着两根食指。
+渐渐地秤又停当了，他这才抓住马夏尔之死对那个送他三支红玫瑰的姑娘意味着什么。如今磨坊主邦德甘愿为她日夜苦干；甘愿赴汤蹈火；甘愿为她做一切；他的心还念着那几支花的情。正是这份焦急又把秤打翻了；总而言之，磨坊主邦德乱了方寸。
+「门，」马夏尔说，「卸扇门下来！扔个能浮的东西给我！」
+「给你。」磨坊主傻笑着说，一把扯下帽子丢进水里，仿佛马夏尔能攀住那顶油腻的毡帽似的——对落水的人，这真是一根稻草。
+接着是他的围裙，然后是一把从栅栏上劈下来的小木条，再一把酸模叶子；随后他跑来跑去，扛起一口沉重的铁制羊槽，高高举过头顶。
+「当心！」马夏尔大喊，那槽子砸上他，非砸晕不可，说不定当场毙命。
+扑通一声槽子落了水，掀起一浪，把马夏尔和他的负担冲得前后摇晃；槽子立刻沉了底。
+「木头！」马夏尔喊。「不是铁的——铁要沉。」危险使他耐心得像一位母亲，给小孩子一样样讲解东西的道理。「找木头去。」
+「她要疯咧。」磨坊主说，他脑子里的秤又停当了。他停下脚，呆望着水里的一对。
+「没得绳的。」磨坊的伙计回来说。
+
+### XIX / 十九
+===Original===
+
+“No rope!” cried Martial; “then get a chain.”
+“Gawd!” said the miller’s man. “A chain. To be zure.”
+As if the substitution of a chain for a rope was indeed a wonderful idea. He started again for a chain﻿—this time more quickly; Martial had begun to animate him. These slow and stolid minds, while under the immediate influence of a stronger intelligence, can be forced into activity; but once let that stronger intelligence go far enough away for them to escape its personal influence and they sink back into immovability.
+The marvellous intellect of the great Julius Caesar exercised the most extraordinary power over the men with whom he was surrounded, insomuch that nothing was too much for them, no danger too great, no fatigue too prolonged, no rapidity of movement too trying. But when once the sea divided him from part of his forces, those very men fell by degrees into stolid immovability, so that neither orders, threats, nor persuasions could for months induce them to sail to his assistance, though they well understood his danger. It is recorded of him that he had his eyes turned day and night towards the sea; still they delayed to send, so dense already had their stolidity become. So, too, when a great genius who has stirred the world and wakened its dull heart ceases to address it, it speedily falls back into stolidity.
+The miller’s man started quickly for the chain; but, out of sight of Martial, his feet resumed their accustomed slowness of motion.
+“Wood﻿—throw something of wood﻿—timber!” cried Martial again to the miller, whose red head projected over the fence.
+“When was you and she going to be married?” said the miller.
+“Wood﻿—rails﻿—posts!” reiterated Martial. “Chain,” said the miller’s man, appearing with a set of chain-traces such as are used on wagons. He let the end of the chain down, Martial grasped it. The miller took hold above behind his man, and they began to haul; but Martial was obliged to let the chain slip through his fingers﻿—his wrist was not strong enough. When he and Mary began to rise out of the water their combined weight was too much for his sinews. In endeavouring to get out of the water, as for instance into a boat, the weight of the body seems suddenly increased.
+Martial was not Herculean in proportions or strength; he was sinewy and able to bear fatigue, but not powerful in the manner of a dray-horse. There was nothing gigantic in his muscles.
+Already wearied and chilled by the icy well-water, he could not endure so great a strain. They ceased hauling; he held the chain, and it was so far an advantage to him that it supported him; he had not to tread water or paddle.
+Once more with some failing at heart, he tried to think. What could he do if in their place? Endeavouring to reverse the actual condition of things, he said to himself, “I am trying to get out: suppose I was trying to get in safely, what should I do? I should put down a ladder.”
+“A ladder!” he shouted. “Fetch a ladder!”
+“Gawd!” cried the miller’s man, opening his mouth, overcome with amazement that anyone should have so many ideas. “Come, master; takes two with a long ladder.”
+The miller turned to go with his man.
+“Fasten the chain first,” said Martial.
+But their minds were occupied with the new notion of a ladder, and they forgot the chain. It slipped from the fence and immediately sank; had they fastened it Martial could have clung to it. He was obliged to recommence treading water; then, weary of that, he began to swim slowly in a circle.
+Chilled so as to have lost feeling in his extremities, his arms were growing stiff, and he felt that his chest did not inflate itself fully, so that he lost the sense of buoyancy proper to a swimmer. The store of force inherent in his frame was slipping from him; the limbs were there and the muscles remained, but the invisible power which moves them oozed away. Round the dark pool he partly dragged, partly supported his burden; it was better to swim on than to try and keep in one spot.
+Would they never come with the ladder? Perhaps they would not find one in time. Someone might have called at the mill, and they were stopping to load his cart with sacks of flour before they returned to assist him.
+The pool was in deep shadow, being under a hill. Blackness everywhere about him; no gleam or glisten on the surface; the shadow was heavy on the pool.
+Would they never come with the ladder? The mill-clack was audible in the well-like cavity of the pool; it beat time﻿—time that was ebbing fast. How slow they were!
+The shadow had been idle on the dial in the hour of love; now it shot forward, racing to the edge, slipping from which it would disappear and end with the ending of life.
+Suddenly a glow of lovely light poured down into the darksome pit, a delicate rosy brilliance gleaming on the ripples of his progress, tinting the white chalk walls. He looked up and saw overhead a cloud, which by some magic had been filled with the hues of the sunset, and reflected them like a mirror down upon him. Mary’s pale inanimate face, washed by the cold water, seemed to take upon itself the colours of happy childhood﻿—the roseate tint of laughing joyfulness. The sunset was thrown from the sky into the depth of the pit.
+His heart awoke again at the sight of it; the old, old love of the beautiful﻿—the strength of the hills filled with the light of the sun﻿—all the strong desire of life and colour and loveliness filled him again with fresh effort.
+Felise appeared to his mind in the glow of the rosy cloud. Till that moment, absorbed in the struggle, he had not thought of her. She came to him with the light. A low sound escaped from his lips. He should lose her﻿—if he sank he should lose her; she would not be his.
+The greatest gift, the most wonderful and precious given to man; the deep love, the ideal beauty﻿—he should lose it. He had himself purposely kept away from her. Oh, the folly of his scrupulous fancy! His freedom; his poverty; his paltry excuses to himself﻿—the folly, the exceeding folly of it! Felise!﻿—he spoke the name on his lips, yet the word did not issue as sound. If only those moments would return again, but it was too late.
+It was unfortunate for him that he had thought of Felise; It weakened him; it affected his heart. His head seemed to become a blank﻿—the pit, the chalk walls, the rosy cloud disappeared; all was blank, as it felt to him, for an illimitable length of time, really the one-hundredth of a second; for that fragmentary moment he had fainted. But his heart beat again, and he saw a ladder descending, as it were, from the rosy glow above.
+Felise! he tried to say, as he grasped it; he clung to it; he got his foot on it, and paused and breathed﻿—breathed fully. He began to go up carrying poor Mary; he paused again and breathed. Up again; they hauled him over the fence, and he fell on the grass exhausted.
+“Hur’s dead,” said the miller’s man, pushing Mary as she lay, having dropped from Martial’s arms, with his foot. His heavy shoe partly rolled her over; as he withdrew it she rolled back again.
+“All auver with hur,” he said.
+At this Martial stood up, collecting his energies, and insisted upon one of them going for assistance. Then on the spot he began at once to follow the instructions for resuscitation, which he fortunately remembered. She soon showed signs of life﻿—animation had not been really suspended at all, and they carried her down to the mill.
+Naturally what followed was confused; women came, and Mary was put to bed with blankets and brandy, A group stood about the mill-door. Martial, as soon as he was certain Mary was safe, was going, when the women above called for a doctor. A horse was found, and Martial rode in his wet clothes over to Maasbury for medical help. Thence he went home as quick as he could in a hired conveyance, but his dress had dried almost by the time he reached the Manor House.
+Towards the morning Mary gave birth to a female child, which appeared healthy and strong, despite its untimely arrival. Mary never saw it. She had been conscious at intervals, and told the doctor and the women something which agitated them; but after the birth she sank, and died in about two hours.
+
+===Chinese===
+
+「没有绳子！」马夏尔喊道，「那就拿链子来。」
+「老天爷！」磨坊的伙计说。「链子。可不咋的。」
+仿佛拿链子换绳子当真是了不得的妙主意。他又动身去取链子——这回快了些；马夏尔开始把劲头灌输给他了。这等迟缓木讷的头脑，一旦处在更强智力的直接影响之下，也能被逼得活动起来；可只要那更强的智力离得够远，逃脱了它当面的压力，他们便重新沉入纹丝不动之中。
+伟大的尤利乌斯·凯撒那不可思议的才智，对他身边的将士施展出最为非凡的威力，以致他们无事不能干，无险不敢赴，无倦不可耐，无疾不能行。可一旦大海把他同一部分军队隔开，正是这批人便渐渐堕入木然不动，任凭命令、威吓、劝诱，几个月里也催不动他们扬帆去援，尽管他们十分清楚他的危境。史载他日日夜夜眼望大海；他们依然迟迟不发——他们的木然已经积得那么厚。同样，一位搅动了世界、唤醒了世界沉闷心脏的天才，一旦不再对它说话，它便很快重新跌回木然之中。
+磨坊的伙计快步去取链子；可一走出马夏尔的视线，他的脚便恢复了惯常的慢条斯理。
+「木头——扔点木头下来——木料！」马夏尔又朝磨坊主喊，那颗红脑袋正从栅栏上探出来。
+「你跟她原打算几时成亲来着？」磨坊主说。
+「木头——栅条——木桩！」马夏尔连声喊。「链子来了。」磨坊的伙计说着，扛来一挂大车上用的链子挽具。他把链子头放下去，马夏尔一把攥住。磨坊主在伙计身后上方抓住链子，两人开始往上拉；可马夏尔只得任链子从指缝里滑走——他的腕子吃不消。他和玛丽一开始离水上升，两人加在一起的分量便远非他的筋骨所能支撑。想从水里脱身的时候，比如爬进一条小船，身体的分量仿佛陡然增加了。
+论体格和力气，马夏尔并非赫拉克勒斯式的雄壮；他筋骨结实，耐得住劳苦，却没有拉车大马那样的蛮力。他的肌肉里没有一分夸张。
+早已被冰冷的井水浸得疲乏透凉，他受不住这么大的负荷。他们停止了拖拉；他攥着链子，这对他多少是个好处，链子托住了他；他不必踩水，也不必划动了。
+他心头又是一阵发虚，再一次强使自己想。换了他在他们的位置上，能做什么？他把眼前的处境倒过来想，对自己说：「我想出去：假如我是想平安地进去，我会怎么办？我会放一架梯子下去。」
+「梯子！」他大喊。「去拿架梯子来！」
+「老天爷！」磨坊的伙计喊，张大了嘴，惊讶得不行，一个人脑子里怎么会有这么多的主意。「来吧，掌柜的；长梯子得俩人抬。」
+磨坊主转身要跟伙计一起去。
+「先把链子拴住。」马夏尔说。
+可他们的心思全叫梯子这个新主意占满了，把链子忘了个干净。链子从栅栏上滑落，立刻沉了下去；方才他们若拴住了，马夏尔便有东西可攀。他只得重新踩水；踩乏了，便开始缓缓兜着圈子游。
+冻得四肢都失去了知觉，两条胳膊渐渐发僵，他觉得胸口涨不满了，游泳人本有的那份浮感也随之失去。他体魄里蓄积的力气正从身上溜走；四肢还在，肌肉还在，可驱动它们的那股无形之力正一丝丝渗掉。围着黑沉沉的水潭，他一半拖曳、一半托扶着他的负担；往前游，总好过死守在一个点上。
+他们到底什么时候才拿梯子来？兴许他们不能及时找到一架。说不定磨坊里来了主顾，他们正忙着往人家车上装面粉袋，才迟迟不来救他。
+水潭处在一座山冈底下，笼罩在深影里。他四下里一片黑；水面不见一丝闪光；阴影沉沉压在水潭上。
+他们到底什么时候才拿梯子来？磨坊的嗒嗒声在井筒似的潭穴里听得见；它打着拍子——那正飞快流走的时辰的拍子。他们多么慢啊！
+恋爱的时辰里，日晷上的影子曾何其慵懒；此刻它飞掠向前，直奔晷缘，再滑出去，它便将消失，生命也随之告终。
+忽然，一片可爱的光晕泻进这幽暗的深坑，细柔的玫瑰色光华在他游动漾开的涟漪上闪烁，给白垩的井壁染上颜色。他抬头望去，头顶上有一朵云，不知受了什么魔法，浸满了落日的千色，像一面镜子，把它们反照到他身上。玛丽那张被冷水洗过的苍白死寂的脸，仿佛也染上了幸福童年的颜色——欢笑愉悦的玫瑰色。落日从天空投进了深坑的坑底。
+一见这光，他的心又醒了；那对美的古老的、古老的爱恋——充盈着阳光的群山的伟力——生命、色彩和可爱的一切的强烈渴望，重新灌满他，给他新的气力。
+在那玫瑰色云彩的光晕里，费丽丝来到了他的心头。直到那一刻，他一直埋头苦斗，不曾想起她。她伴着光来到他身边。他唇间逸出一声低吟。他将失去她——他若沉下去，便将失去她；她不会是他的了。
+上天赐给人的至大礼物，最奇妙、最珍贵的礼物；深挚的爱情，理想的美——他都将失去了。是他自己刻意躲开她的。哦，他那一丝不苟的痴念何其愚蠢！他的自由；他的贫穷；他给自己找的种种不值一提的借口——愚蠢啊，愚蠢透顶啊！费丽丝！——他唇动了动，念出这个名字，却没有发出声音。但愿那些时光能再回来，可是太迟了。
+他想起费丽丝，实在是不幸；这削弱了他；动了他的心。他的头脑仿佛变成一片空白——深坑、白垩壁、玫瑰色的云都不见了；在他感觉里，一切都是空白，空白了无穷无尽的一段时间，实际上不过百分之一秒；就在那转瞬的断片里，他昏厥了过去。但他的心又跳起来，他看见一架梯子正从头顶那片玫瑰色的光晕里降下来。
+费丽丝！他攥住梯子时想喊；他攀住它；一只脚踏上去，停下来喘气——深深地喘气。他抱着可怜的玛丽开始往上爬；他又停下喘气。再往上；他们把他拉过栅栏，他瘫倒在草地上，力气使尽了。
+「她死咧。」磨坊的伙计说，用脚拨了拨从马夏尔怀里滑落在地的玛丽。他那沉重的靴子把她拱得半翻过身；脚一抽，她又滚了回去。
+「她完咧。」他说。
+一听这话马夏尔站起身，攒足力气，非要他们中的一个去讨救兵不可。随即他当场立刻按着救生的法子施救，所幸他还记得。她很快显出生气来——其实生命迹象本就没有真正停止——他们把她抬下了磨坊。
+接下来的事自然是一片忙乱；女人们来了，玛丽被安放到床上，裹毯子，灌白兰地。一群人围在磨坊门口。马夏尔一见玛丽脱险便要离去，楼上女人们却叫着要请医生。寻来一匹马，马夏尔穿着湿衣裳驰往马斯伯里求医。随后他雇了辆车，尽快赶回家去，等到了庄园宅邸，身上的衣裳已差不多干了。
+将近清晨，玛丽产下一个女婴，尽管早产，看上去却健康结实。玛丽始终没有看上一眼。她一度时昏时醒，对医生和女人们说了些什么，说得她们心绪难平；产后她便衰败下去，约莫两个钟头后就死了。
+
+### XX / 二十
+===Original===
+
+By the old barn under one of the Spanish chestnut-trees, Felise sat down to wait for Martial. She was clad in black﻿—mourning for Mary Shaw. The thickness of the chestnut spray did not permit a single ray of the morning sun to reach her, as the beech had done. No rounded dot of sunshine lit up the black shadow of her dress under the green boughs. The swallows were still about the barn, as they had been when she came with her rod along the brook. They would never quite leave it till they flew to warmer lands; even in October they would rest in a row on the ridge, and twitter of their coming journey. But the songs in the wood hard-by were silent, the thrush and the blackbird had ceased, and the cuckoo had long been gone. There was no music of sweet birds’ throats as dry August stooped under her sheaves.
+The prickly green fruit of the chestnuts was visible among the boughs, and in the hedge by the copse the red berries of the bryony clustered thickly. Pouting at the top, the thistles which always strew the sward by a wood were ready to pour forth a shower of thistledown. Two large dragonflies shot to and fro, excited into swiftest motion by the heat. Once a green and golden woodpecker passed, sweeping downwards in his flight almost to the ground, and rising again to the height of the trees.
+From afar came the hum of a threshing-machine, winnowing out the fresh corn from the ear. A hum that sank to a mournful note and rose again﻿—a curve of sound. There is something inarticulately human in the cry of the threshing-machine. Wheat and bread﻿—labour and life﻿—the past of the sowing, the future of the uncertain autumn, hazy and deepening into the gloom of winter. In the glow, and light, and heat of today, forget not that the leaves shall fall and the stubble be beaten by the rains and whitened by the snow; yet hope on, because the sunlight and the flowers shall assuredly succeed again. Inarticulately expressing the meaning of the years and the rise and fall of time, the low hum stretches itself across the wide fields of grain.
+The sparrows that had chattered so loudly round the eaves of the barn had gone out into the wheat. The swallows came at intervals and again soared into the air. Only the two dragonflies remained, rushing to and fro.
+Martial had told her all, manfully laying bare the recesses of his heart; warned thereto by his experience of the mill-pool, which told him not to trifle longer with the shadow on the dial. While we linger﻿—while we stay﻿—the shadow slips from the edge of the disk into universal night.
+“He cannot love me;” this was the burden of her thoughts. “He cannot love me.”
+He could admire her, he could worship her beauty, he could appreciate her worth, he could value her love, he could and would labour for her with all his powers, but he could not love.
+He had loved another woman before her, and the spring of love was dry.
+A woman will be able to understand the bitterness of this to her﻿—he had loved another, therefore he could not love her.
+A creaking of wagon-wheels went by in the narrow lane, it was a load of yellow sheaves, heavily jolting over the ruts, crushing the rushes that had grown in the way, the sheaves brushing against the wild clematis still flowering high up the bushes. She could see the top of the load above the hawthorn and hazel, slowly ascending the hill by the wood.
+“He cannot love me.”
+He was hers, and yet he was not hers.
+Thus Rosa was in part avenged, and returned bitterness for bitterness to the heart of her rival. Though now forsaken, she had received the firstfruits of love, and they could not be given to another. If Felise’s existence was cruel to Rosa, so now Rosa’s existence was cruel to Felise﻿—yet not so cruel.
+For with a deep sigh Felise became content.
+“It is better,” she said﻿—“it is better than not to have him at all. Had that been so, if I could not have had him, then it would have been best that the deep sea should cover me.”
+To the bitter jealousy of his first love given to another, she became superior, and overcame the sting and venom of the thought.
+It mattered not﻿—he was Martial﻿—he was hers.
+But this was not all that her love had overcome. Rumours had been spread abroad since Mary Shaw’s death, of a kind which might have easily caused years of misunderstanding, might even have changed the course of their lives, had it not been for the steadfastness of Felise.
+There was a scandal in the hamlet, that the child of Mary Shaw could claim another parent than the common labourer, Abner Brown. A gentleman had been seen to meet her clandestinely. Miller Bond had done this mischief unwittingly. At the inquest they cross-questioned and worried him; they ascertained that Abner was the last person seen with her, and also that another person﻿—Martial Barnard﻿—had frequently met her there. The jury returned a verdict of suicide, but immediately afterwards Abner was arrested by the police on suspicion of murder, and put in the cell at Maasbury.
+No one had seen Mary leap in. She had admitted herself on her deathbed that she did so, but that might be to shield Abner. At all events he would have to go before the magistrates and explain where he was when she did it. Abner said he had walked down into the road on quitting Mary, and heard nothing of the event till hours afterwards. He had left her to go home by herself in the same manner scores of times. Still he was in the cell at Maasbury.
+The official theory was very simple and suggestive. They said, “Here is a poor girl who has a gentleman lover and a labourer lover. It is easy to see that the common labourer would be jealous of the gentleman. On this fateful evening the gentleman is said to have come after the labourer had left. But we are not bound to believe this; the gentleman may have been there first﻿—the labourer may have seen him. Certainly the miller declares the labourer went away; but then he owns he did not look any longer, so that it is possible the labourer may have returned and thrown her in. Miller Bond states he heard a cry, showing the girl’s terror as Abner seized her. These conjectures are sufficient to justify the committal of Abner Brown to await examination. As for the dying admissions of the girl, they are much lessened in value by the extraordinary statement she also made, and which cannot be taken into consideration for a moment. A girl who could say such a thing cannot be believed even on her deathbed.”
+So Abner went to the cell at Maasbury, and scandal was very rife at the hamlet, waxing bigger every hour. Miller Bond was in no small degree responsible for this. His confused statements could so easily be twisted to their purpose by malignant minds. In his heart he was anxious above all others to please Felise; as a fact he did or said exactly what was most calculated to give her pain.
+The hamlet would not believe Abner, and would not believe the dead; it fastened eagerly on a scandal which implicated a gentleman. It was not without foundation, because Martial could not publicly explain why he had met Mary Shaw.
+Robert Godwin saw in these circumstances, which had so suddenly arisen, a means of gratifying the reflex action in his mind, which prompted him to injure the very person he loved. At his suggestion the police acted in securing Abner; he pointed out the possibility of Abner’s guilt; without much possibility a hint from such a quarter was sufficient. This was a savage cut at the unfortunate labourer, and at the same time an unpleasant incident for Mr. Goring.
+But it was Felise whom he desired to reach. The hamlet gossips gladly carried the tale to Beechknoll. That the shaft might go home Robert Godwin himself came over. He found Mr. Goring in the garden, and in despite of the other’s plainspoken desire to avoid him, forced him to hear the story. That Martial, while paying attentions to Miss Goring, had taken an unmanly advantage of this poor girl. Goring, as usual, was working in the garden when Robert would not be shaken off.
+“The whole story is an abominable falsehood,” said Mr. Goring. “Mr. Barnard is incapable of such a thing. I know the real reason for the meetings between them. I must really decline, Mr. Godwin, to discuss the matter further with you.”
+“Barnard will have to tell the truth before the magistrates,” said Godwin, not in the least abashed. “This is not the first discreditable transaction in which he has been engaged. He promised marriage to Miss Rosa Wood, and jilted her. He has wasted his substance and that of his cousins﻿—he is a spendthrift and a scoundrel!”
+“Sir, I request you to quit my premises!”
+“Sir, your name, and that of your niece, will figure largely in the public investigation.”
+“Investigation! I bid you beware of investigation. The world knows already why Mary Shaw committed suicide.”
+“I dare anyone to repeat that statement; they shall be prosecuted for slander.”
+“I repeat the statement. Mary Shaw committed suicide because she knew that her aged father and mother, and all her family, would be expelled from their cottage if her disgrace became known. The poor girl died to save their home for them.”
+“Most infamous!﻿—you shall certainly be prosecuted for slander.”
+“Most infamous, certainly﻿—I cast the word in your teeth, Mr. Godwin. I despise you. You left this poor girl no refuge. You ordered her lover’s parents to quit their home﻿—there was no possibility of their marriage. She was aware of the penalty if she was not married. Rather than see her aged parents turned into the road﻿—to starve or end their broken days in the workhouse﻿—she did this dreadful thing-.”
+“You shall be served for slander immediately.”
+“By all means let me be served﻿—I desire nothing better. So much the quicker will your reign come to an end. And now, quit my premises!”
+Having no further threat or disclosure to make, Godwin at last retired, so far discomfited.
+Martial had acquainted Felise and Mr. Goring with every circumstance the instant after the inquest. Consequently Godwin could make no impression; yet, as he retired discomfited and burning with anger, he reflected that at least he had given form, shape, and substance to an indefinite rumour. He had delivered it at his opponent’s gates, and thrust it home.
+Far less causes have led to lifelong separations.
+Deeply hurt by poor Mary’s untimely death, Felise could not do enough to satisfy herself for the infant at the mill. She engaged a nurse for it, and saw that every necessity was supplied.
+“If she had only told me,” Felise repeated; “if she had only told me, all would then have been prevented.”
+“I would have sold my land but that they should have had a home,” said Mr. Goring. “I blame Abner greatly. He should have told me. But we were all blind﻿—we should have guessed. Mary could hardly walk upstairs sometimes﻿—and her fainting-fit. Poor child!﻿—poor child!”
+The shock of Mary’s death, the imputations against Martial, the arrest of Abner, came very heavily upon Felise. Martial she never doubted for an instant; yet, certain of his innocence as she was, these envenomed shafts always leave a wound. An unwonted gloom fell upon her. The shadow had grown deep and dark upon the dial.
+Her love carried her straight past the pitfall of doubt which had been opened beside her path. Her love shone the brighter and the steadier as she overcame. But she had known sorrow.
+Again Rosa was avenged﻿—her rival had known sorrow.
+A lesser love might have doubted, might have made inquiries; words might have been spoken never to be forgotten. But this great heart was untouched. Had these insinuations been true, and had she known them to be true, it would have made no difference. No matter what he had done, he would still have been hers. But her glory was that she had not doubted.
+Still she had known sorrow, and her head drooped as she waited under the Spanish chestnut. There were no songs in the copse now.
+“He cannot love me,” she thought. “He is mine, but he cannot love me.”
+Once, gazing into the clear water of the trout-pool and seeing her own face reflected, she had triumphantly believed in her power to make him love her. She had failed.
+Opposite to her the interior of the barn opened wide and gaunt where the great doors had formerly been. Diffused light lit the interior immediately opposite; farther in there was shadow in the summer day. Burnt by sun and beaten by rain, the red tiles of the broad roof, coated with orange moss, glowed under the fervent heat of the August morning. The surface of the roof seemed to fluctuate, as if the colour came and went﻿—now deep, now paler, red-orange alight with sunbeams. Almost touching it, the boughs of the other chestnut massed their cool green against the tiles. Underneath was the shadow of the vast cavern-like interior.
+Since Martial had returned and told her all, it seemed as if she could not part from him. Perhaps the sudden loss of Mary had unconsciously rendered her anxious﻿—snatched away without warning; perhaps she feared for him too, so that, though he came every day, yet she dreaded the moment of parting. She had got into the habit of walking with him as far as the old barn on his way home in the evening, and of coming as far as that to meet him in the morning.
+As she sat opposite the barn suddenly she looked up﻿—some slight movement in the cavern-like interior had caught her eye; but, on gazing steadily, she could not see anything. It must have been fancy. She recollected the idle tale that the barn was haunted, only to accuse herself of nervousness. Besides, it was broad daylight.
+Immediately afterwards the sound of a shot in the copse startled her; but she smiled, knowing who had fired. Three minutes afterwards Martial came towards her, carrying his little oval-bore rook and rabbit rifle. It was too early for game, but the young rabbits were now ready.
+They did not sit down, but walked on towards Beechknoll, past the still elms of the meadows, past the gnarled oaks, by the copses, by the green flags of the brook, pausing now and then in the shade for those glances which speak so much silently. Be sure she did not think the less of him because he had risked his life in the mill-pool. Natural enough that she should exalt his deed into heroism. When we think so highly of another, it seems impossible but that they must in some degree incline to our wishes. We transfer our feelings to them.
+In the dreamy woodlands, by the running brook, it seemed to her that by-and-by surely he must love her.
+
+===Chinese===
+
+老谷仓旁，一棵西班牙栗树下，费丽丝（Felise）坐下来等马夏尔（Martial）。她一身黑衣——为玛丽·肖（Mary Shaw）服丧。栗树繁密的枝叶把晨光挡得一丝不透，不像那棵山毛榉。绿枝底下她黑裙的暗影里，再没有圆圆的光斑来点亮。燕子还绕着谷仓，同她拎着钓竿沿溪走来那时一样。不等到飞往暖乡的那天，它们总不肯真正离开这里；到了十月，它们还会一排排在屋脊上歇脚，啁啾着议论将来的旅程。可近旁林子里的歌声已然沉寂，画眉和乌鸫不再开口，布谷鸟更是早走了。八月干燥，在一捆捆麦束下弯着腰，再没有甜蜜鸟喉的音乐。
+栗树枝叶间看得见刺人的青果；矮林边的树篱里，泻根的红浆果攒得密密的。林边草地上素来散生的蓟草，顶上鼓着嘴，正待撒下一蓬蓟絮。两只大蜻蜓窜来窜去，被热气激得飞快。一只绿金色啄木鸟掠过，飞行中俯冲得几乎贴地，又腾起回到树梢那么高。
+远处传来打麦机的嗡鸣，正把新麦从穗上脱下来。那嗡鸣沉下去成一声哀音，又扬起来——一道声音的弧线。打麦机的叫喊里，有某种说不出口的人味。麦子与面包——劳作与生计——播种的往昔，莫测的秋天的前路，迷蒙着，一步步深进冬天的昏暗。在今日的光焰、明光与热力里，别忘了叶子会落，麦茬会挨雨打、被雪漂白；然而仍要指望下去，因为日光与花必定还会再来。那低低的嗡鸣就这样不成言语地说出岁月的意义、时光的起落，铺展在宽宽的谷田上。
+先前绕着谷仓檐下聒噪得震天的麻雀都进了麦田。燕子隔一阵来一回，又腾入空中。只剩那两只蜻蜓，来回急窜。
+马夏尔已向她和盘托出，磊磊落落袒露了心底的隐处；是磨坊水池那一番经历提醒了他，叫他不要再拿日晷上的影子当儿戏。我们一迟疑——一停留——影子便从晷盘的边缘滑下去，滑进茫茫的黑夜。
+「他不会爱我」；这是她心头反复的叠句。「他不会爱我。」
+他能仰慕她，能礼拜她的美，能赏识她的价值，能珍重她的爱，能够也愿意为她倾尽全力地操劳，可他不会爱。
+在她之前他爱过另一个女人，爱的泉眼已经干涸。
+女人自能体会这话对她的苦涩——他爱过另一个，所以他不会再爱她。
+窄巷里辚辚驶过大车的轮响，是一车金黄的麦捆，在车辙上颠得沉甸甸的，碾烂了路心长出的灯心草，麦捆蹭过灌木高处仍在开花的野铁线莲。隔着山楂和榛树，她望得见车货的顶，沿着林边慢慢爬坡。
+「他不会爱我。」
+他是她的，却又不是她的。
+罗莎（Rosa）就这样报了部分仇，把苦涩如数还进了情敌的心。她如今虽被辜负，却领受过爱的头茬果实，那头茬是给不了第二个人的。倘若费丽丝的存在对罗莎残忍，如今罗莎的存在也对费丽丝残忍——只是没那么残忍。
+费丽丝深深叹了口气，也就知足了。
+「这样也好，」她说，「总好过压根儿得不到他。倘若真是那样——我若得不到他——那顶好是让深深的海水把我盖住。」
+对他的初恋给了别人这份酸苦的妒意，她超脱了，胜过了这念头的刺与毒。
+没关系——他是马夏尔——他是她的。
+可她的爱胜过的还不止这些。玛丽·肖死后，四下里传开了种种流言——若不是费丽丝坚定，那些话轻易就能造成多年的误会，甚至改写他们一生的路径。
+小村里起了一场风波：说玛丽·肖那个孩子，认的爹未必要是庄稼汉阿布纳·布朗。有人见过一位绅士同她偷偷碰面。这祸是磨坊主邦德（Bond）无心闯下的。验尸审讯上他们连番盘问，把老头儿挤兑得够呛；他们查实阿布纳是最后一个被人见到同她在一起的人，还查实另一个人——马夏尔·巴纳德——也常在那里同她会面。陪审团裁定了自杀，可紧跟着阿布纳便因涉嫌谋杀被警察抓走，关进了马斯伯里（Maasbury）的牢房。
+玛丽跳下去，没有人瞧见。她临终前自己承认是她跳的，可那也可能是护着阿布纳。无论如何，他得上治安官跟前交代清楚，她出事时他在哪儿。阿布纳说，离开玛丽后他走到了大路上，直到几个钟头后才听说出了事。这样撇下她让她独自回家，他做过几十回上百回。可他还是蹲在马斯伯里的牢房里。
+官面上的推断简单又顺嘴。他们说：「这可怜姑娘有一位绅士情人，还有一个庄稼汉情人。不难想见，庄稼汉要妒忌那位绅士。出事那晚，据说绅士是在庄稼汉走了之后来的。可我们没必要信这个；说不定绅士先到——庄稼汉兴许瞧见了他。磨坊主当然咬定庄稼汉走了；可他自己也承认没再看着，那么庄稼汉回去、把她推下水，也是可能的。磨坊主邦德声称听见一声喊叫，可见阿布纳抓她时姑娘吓坏了。这些揣测尽够把阿布纳·布朗收押候审了。至于姑娘临终的招认，因为她同时说的那句离奇话，可信度大打折扣，根本不能拿来当数。一个说得出那种话的姑娘，就是死在床上也不能信。」
+就这样，阿布纳进了马斯伯里的牢房，小村流言沸沸扬扬，一个钟头比一个钟头涨。这里头磨坊主邦德难辞其咎。他那颠三倒四的证词，存坏心的人一拧便合用。他心里比谁都想讨好费丽丝；可事实上，他的一言一行偏偏回回最伤她的心。
+小村人不信阿布纳，也不信死者；一头咬住了牵涉一位绅士的风流公案，咬得兴兴头头。这流言也并非全无来由，因为马夏尔没法公开解释自己为何同玛丽·肖碰面。
+罗伯特·戈德温（Robert Godwin）从这突如其来的局面里，看出了一条路子，好满足他心里那股反向冲动——那冲动催他去伤害的，正是他爱的人。抓捕阿布纳便是他出的主意；他点出阿布纳有罪的可能；可能性纵然不大，从这样一位人物嘴里递出的一句暗示也就够了。这对倒霉的庄稼汉是狠命一刀，对戈林（Goring）先生同时也是一桩难堪事。
+可他想刺中的是费丽丝。村里的长舌妇巴不得把这话捎到山毛榉庄（Beechknoll）去。为了叫这支箭射得深，罗伯特·戈德温亲自登了门。他在园子里找到戈林先生，不顾对方明明白白表示不愿搭理，硬逼着他听完了这段故事：马夏尔一边向戈林小姐献着殷勤，一边卑劣地占了这可怜姑娘的便宜。戈林照例在园子里做活，罗伯特却赖着不走。
+「这整套故事是可恶的谎言，」戈林先生说。「巴纳德先生做不出这种事。他们两人碰面的真正缘由，我清楚。戈德温先生，恕我失陪，这事我不必再同你谈下去。」
+「巴纳德到治安官面前就得说实话了，」戈德温说，没有半点羞惭。「这不是他头一件见不得人的勾当。他向罗莎·伍德（Rosa Wood）小姐许过婚约，又把她甩了。他败光了自己的家当，也糟蹋了他表亲们的——他是个败家子，是个恶棍！」
+「先生，请你离开我家！」
+「先生，令名同令侄女的名字，将在公开侦查里大出风头。」
+「侦查！我倒要提醒你小心侦查。玛丽·肖为什么自尽，世人已经知道了。」
+「我看谁敢把这话再说一遍；说的人要吃诽谤官司。」
+「我就再说一遍。玛丽·肖自尽，是因为她知道，一旦她的丑事传开，她年迈的爹娘、她全家，都要被从小屋里赶出去。这可怜的姑娘是舍了自己的命，替他们保住那个家。」
+「无耻至极！——你一定得吃诽谤官司。」
+「无耻至极，说得对——这话我原样掷还给你，戈德温先生。我看不起你。是你没给这可怜姑娘留一条活路。是你下令撵她情人的父母搬家——害他们婚事无望。她清楚不结婚是什么下场。她不忍看年迈的爹娘被赶到大街上——挨饿，或在济贫院里了却残年——才做了这件可怕的事。」
+「诽谤传票立刻就会送到你手上。」
+「尽管送来——我求之不得。你的好日子也正好早些完。现在，请你离开我家！」
+再没有别的恫吓或揭露可抖搂，戈德温终于退了，一时相当狼狈。
+验尸审讯一结束，马夏尔便把每一节情由都对费丽丝和戈林先生说了个明白。因此戈德温没能撼动分毫；然而他败退下去、怒火中烧之际，心想自己至少给一桩没影儿的流言定了形、赋了体、落了实。他把它送到对手的门口，直捅进门里去。
+比这轻得多的因由，都造成过一生的离散。
+可怜的玛丽夭亡，费丽丝痛惜不已，对磨坊里那个婴儿，怎么照料都觉得不够。她雇了奶妈，事事都亲见安排周全。
+「她要是告诉我就好了，」费丽丝翻来覆去地说，「她只要告诉了我一声，这一切本都可以避免。」
+「我宁肯卖了自己的地，也要给他们安个家，」戈林先生说。「阿布纳这个我着实怪他。他早该告诉我。可我们全都瞎了眼——本该猜到的。玛丽有时上楼都吃力——还有她那回晕厥。可怜的孩子！——可怜的孩子！」
+玛丽的死讯、对马夏尔的污蔑、阿布纳的被捕，接二连三压在费丽丝身上。对马夏尔她一刻也没有疑心过；然而，纵然确信他清白，这些淬了毒的箭总是要留下伤。一种罕见的阴郁罩住了她。日晷上的影子，已经长得又深又黑。
+她的爱载着她径直越过路旁新掘的疑心陷阱。她胜过这一切，爱也愈发明亮、愈发坚定。可她已经尝过哀伤了。
+罗莎又报了一次仇——她的情敌尝到了哀伤。
+换成浅一点的爱，也许就疑了，也许要打听；也许说出些一辈子忘不掉的话来。可这颗伟大的心纹丝未动。那些含沙射影即便属实，即便她知道属实，也改变不了什么。无论他做过什么，他终究是她的。而她的荣光在于：她不曾疑心。
+她终究是尝过了哀伤，在西班牙栗树下等候时，头也垂了下去。矮林里如今没有歌声。
+「他不会爱我，」她想。「他是我的，可他不会爱我。」
+曾经，她凝望鳟鱼池清澈的水，望着自己映出的脸，得意地相信凭自己的力量能叫他爱上她。她失败了。
+她对面，谷仓在原先安大门的地方敞着一个大而空荡的口。漫射的光照亮正对的一带；再往里，夏日里便是一片幽暗。宽阔屋顶的红瓦，经了日晒雨打，覆着一层橙色苔藓，在八月清晨的灼热里发着光。屋面仿佛在浮动，颜色来了又去——一时深，一时浅，红橙的瓦被日光点亮。另一棵栗树的枝叶几乎贴着屋瓦，把清凉的绿堆在瓦上。底下是那洞穴般的巨大空膛里的阴影。
+自打马夏尔回来向她倾吐了一切，她仿佛一刻也离不开他了。也许玛丽的暴逝让她不知不觉地悬着心——说没就没了；也许她也替他担心，于是尽管他天天来，她还是怕那分别的时刻。她惯了傍晚送他回家，一直送到老谷仓；清晨也到那儿去接他。
+她坐在谷仓对面，忽然抬起头——洞穴般的仓膛里什么轻轻一动，落进了她的眼角；可定睛细看，又什么也看不见。想必是眼花。她想起村里那闲话，说这谷仓闹鬼——想罢又怪自己神经过敏。再说，这可是大白天。
+紧接着，矮林里一声枪响，惊了她一跳；可她随即笑了，知道是谁放的枪。三分钟后，马夏尔朝她走来，提着他那支小口径打白嘴鸦和野兔的椭圆膛线枪。猎野味还太早，可小兔崽子如今正肥。
+两人没有坐下，径往山毛榉庄走去，经过草场上纹丝不动的榆树，经过虬结的老橡树，沿着矮林，沿着溪畔绿色的菖蒲，不时在树荫里停下，交换那些无言胜有言的一眼。放心，她绝不因为他险些把命搭进磨坊水池，就少看他一分。她把他的举动抬升成英雄行径，再自然不过。我们把一个人看得那样高，便觉得他们无论如何总该几分迁就我们的心愿。我们是把自己的心思移到了他们身上。
+在这恍然的林间，在奔流的溪畔，她觉得，日子久了他必定会爱她的。
+
+### XXI / 二十一
+===Original===
+
+The key turned, the heavy door of the cell swung open, and the constable who had just come on guard-duty looked in upon Abner.
+“They’ve put her in,” he said. “It’s all over.”
+“Yes,” said Abner, without lifting his gaze. He understood what was meant.
+“They’ve planted her,” said the constable; his words to us would have sounded hard and cruel in their bareness and naked meaning, but he meant kindly. “They’ve planted her.”
+Mary Shaw had been interred. Abner still said nothing.
+“Her was buried in oak,” continued the constable. “Not many of her sort as has oak planking.”
+“Who did that?” asked the prisoner, looking up.
+“Miss Goring paid for it. Leastways her had it done; s’pose Mr. Goring paid for it. She said she could not abear her to be buried in deal like the workhouse folk. So her lies in oak. The kid is all right; Miss Goring have had it seed to. Don’t you fret; there ain’t no case agen you when it comes to a full bench.”
+Abner had been simply remanded by Cornleigh Cornleigh till the day of the magistrates’ meeting.
+“I knows that,” said the prisoner. “You knows I didn’t do it; they must be fools as says so.”
+“Well, I told you I’d tell you all as there was,” said the constable, preparing to lock the door. “She could not have been buried nicer if she’d been a young lady. You’ll be discharged directly you sees the Bench.” The cell-door was closed.
+The prisoner’s chin drooped on his broad chest. Out from his silent sorrow flowed warm tears, tears which neither the bitter loss of Mary nor the insult and injustice of his confinement could cause, but which flowed at a touch of kindness, Felise’s kindness went to his heart, already growing stubborn under the stony handling of fate.
+To the dead there is no difference between deal and oak, or elm﻿—a ditch is the same as a tomb; but to the living, who will one day die, there is every difference. Depend upon it, too great respect cannot be paid to the dead. Therein the deepest, the most subtle of the chords of human nature is touched.
+In London the coffins of the “pauper” dead (let the word “pauper” be accursed!) have been seen to tumble into the stony street; a heap of the dead carted at once, like the carcases of animals, till they broke down the carriage. What terrible folly our boasted self-government of boards is capable of﻿—this uttermost folly of destroying respect for the dead to save a few miserable shillings!
+Abner Brown was by nature loyal and true﻿—of that “grit” and character of which Nelson’s worthies were made. He was willing to work and to laugh in his work, and to serve with faithful service for three score years and ten. Do you not think he had cause to be grateful? He had three principal causes of gratitude.
+His aged and helpless parents were to be turned into the road.
+His sweetheart had committed suicide because her parents should not be punished for her disgrace.
+He was himself in prison, labelled forever as a suspected murderer, simply because he was poor; for no man who wore broadcloth and gold watch-chain would have been committed on so unsupported a charge.
+
+===Chinese===
+
+钥匙一转，牢房沉重的门荡开，刚来接班看守的警察朝里看了看阿布纳。
+「他们把她入土了。」他说。「都完事了。」
+「嗯。」阿布纳说，眼皮也不抬。他明白这话的意思。
+「把她栽下去了。」警察说；这话说得赤裸裸的，在我们听来未免生硬残酷，他却是好意。「把她栽下去了。」
+玛丽·肖已经下葬了。阿布纳仍不作声。
+「她睡的是橡木棺。」警察接着说。「她那号人，用得上橡木板的没几个。」
+「谁出的？」囚犯抬起头问。
+「戈林小姐出的钱。至少是她张罗的；想来是戈林先生付的账。她说她受不得她像济贫院那些人一样，用冷杉板下葬。所以她睡上了橡木。娃娃好好的；戈林小姐安排妥了。你别愁；等治安官齐堂会审，没你的案子。」
+阿布纳不过是叫康利·康利收押候审，等治安官开会那天发落。
+「这个俺知道。」囚犯说。「你晓得不是俺干的；说是俺干的，准是傻子。」
+「好了，俺说过的，有啥都告诉你。」警察说着，准备锁门。「就算她是位千金小姐，也埋不过这么体面了。你一见堂，当场就放。」牢门关上了。
+囚犯的下巴垂落在宽阔的胸膛上。从他默默的悲哀里涌出热泪——失去玛丽的锥心之痛逼不出这泪，监禁的羞辱与冤屈也逼不出，唯有这一点善意的轻触叫它涌流；费丽丝的善意直抵他的心，那颗心在命运石手般的摆弄下，正一天天硬起来。
+对死者说来，冷杉与橡木、与榆木并无分别——一道沟就是一座坟；可对总有一天也要死的活人说来，差别却是天大的。请相信，对死者的敬意，怎样都不为过。这里触到的，是人性琴弦中最深、最微妙的那一根。
+在伦敦，「贫民」（让「贫民」这个词遭诅咒吧！）死者的棺木，有人亲眼见它们摔落在石头街上；一堆死人一车拉走，像拉牲口的尸体，拉得车都压垮了。我们夸耀的委员会自治能干出多么可怕的蠢事——为了省下几个可怜的先令，竟毁掉对死者的敬意，蠢到这般地步！
+阿布纳·布朗天性忠厚实在——正是造就纳尔逊麾下那班好汉的那种「血性」和品格。他愿意干活，愿意在干活时笑，愿意忠心效力七十年。您不觉得他有理由感恩吗？他有三条感恩的主要理由。
+他年迈无依的爹娘，就要被扫地出门，撵到大路上去。
+他的恋人自杀了，为的是不让爹娘因她的丑事受连累。
+他自己身陷牢狱，永远贴上了杀人嫌疑犯的标签，只因为他穷；穿宽幅呢、戴金表链的人，凭这么一桩毫无凭据的指控，是决不会被收押的。
+
+### XXII / 二十二
+===Original===
+
+The day of the great presentation to Cornleigh Cornleigh, Esq., happening just now, Mr. Goring drove Felise in to Maasbury to attend the meeting. For five-and-twenty years he had avoided all such movements, retired among his trees, till at the moment when he desired to act he found himself powerless. Absolute silence﻿—absolute retirement, destroys a man’s hold on the world. Not for the best of all objects could he now obtain the attention of the well-disposed; he could call no one to assist the innocent and helpless.
+Alone, a man is powerless. It is when his voice acts like a lever that he is mighty; a lever that stirs those that hear it, and in their turn they stir others, till the circle widening, an irresistible wave is formed. He had to begin again at the beginning; first, to see and be present at what was going on; next, to make friends; and finally, to set foot in the ring and do battle.
+Though happy with Martial, Felise, when by herself, was greatly depressed by the loss of Mary. If I have not set forth her sorrow in so many words, it is because it must be apparent that a nature like hers would be deeply grieved. Mr. Goring did not like her to remain at home alone, and persuaded her to accompany him into the town, thinking it would be in some degree a change. Martial was to join them there and return with them.
+At the door of the assembly-room, in Maasbury, they were advised to go up in the gallery, as there was a considerable gathering of the opposition party, and a fight was probable. The gallery was reserved for ladies, or those who wished to be spectators merely. They went up, and found it already crowded with ladies, many of whom felt an interest in certain proceedings which were to precede the presentation.
+Rosa was there, and saw Felise immediately﻿—from that moment her eyes were fixed upon Felise﻿—her glance crossed the looks of all others in the gallery: their eyes were bent upon the platform or the scene beneath; Rosa’s glance was across their line of sight. Felise was unconscious of Rosa’s presence, and was occupied in looking for Martial in the crowd below; at length Mr. Goring pointed him out on the platform.
+When an eye looks steadily across the general line of view there seems something sinister in its gaze. Have you never chanced to look aside for a moment from the stage, or the concert, and accidentally caught such a glance regarding someone pitilessly? Your thought has just been filled with noble sentiment, or the ear with sweet sound; this interrupted glance reminds you that behind the scene of life passions or resentments are still burning.
+The front of the crowd in the hall beneath was composed of farmers, or the farming interest, and of respectable tradesmen of Maasbury, who supported the platform with a firm cordon of the “right sort.” For some depth it was in fact packed with the Cornleigh Cornleigh party. But on the left side there began the thin end of the wedge of opposition, which gradually thickened till at the rear it widened out and held the whole hall by the doorway.
+Anyone in the gallery with an eye for tactics could see that if danger was brewing, it would take effect through the thin end of the wedge, which went up within four or five of the platform. If this end were forced forwards by the thick part of the wedge behind, the opposition might very likely succeed in storming the platform.
+To defend a position like a platform effectually you require a very stout cordon in front of it﻿—a cordon equally thick everywhere, and a second body posted towards the other end of the hall to take assailants in flank. Military talent was, however, scarcely to be expected in Maasbury. Robert Godwin was on the platform, of course.
+The opposition was composed of smaller tradesmen, work-people, lower middle-class people living in their own houses, men working in small factories, some very respectable persons from the villages (independent freeholders in a small way), a few labourers of strong political opinion who had stumped in and stood with their hands in their pockets, the tenants of rows of little houses that had been built in the suburbs on ground that did not belong to Cornleigh Cornleigh; in short, of “all sorts and conditions of men.”
+Some rushes had occurred already, and a woman who had foolishly ventured into the hall had to be dragged out fainting.
+“Quite a different scene, I assure you,” whispered Cornleigh Cornleigh’s solicitor (and prompter) to a London visitor at The House who was on the platform﻿—“altogether a different scene to what we used to have at public meetings a few years ago. We used to have such orderly pleasant meetings, and everything went off smoothly and as you would wish. This is all owing to the ballot, you know; devilish thing, sir, the ballot!”
+Somehow the Maasbury world had begun to lose its reverent awe of Cornleigh Cornleigh, Esq.
+Felise was full of wonder at what she saw beneath her; she could not understand it. She had read the great speeches of Demosthenes; they read so calm and composed, as if delivered in an atmosphere of perfect peace. They soothed the mind and disposed it to think, and thought is quiet. Why did these people on the floor of the hall appear to hate each other so intensely? Why did they push and jostle with brutal rudeness, and use expressions of savage violence? It did not look human.
+That men, each in the same likeness, clad alike, speaking the same tongue, living in the same neighbourhood, should be ready to treat each other as blocks of timber to be kicked, pushed, shoved, and thrust about, was inexplicable to her.
+The first view of an excited public meeting is very puzzling and disappointing to a mind accustomed to study and to hold opinions without rancour.
+Felise felt hurt at the spectacle. It was not right. There was not the least necessity for this roughness﻿—no cause whatever. It seemed to lower humanity.
+“This is mildness itself, as yet,” said Mr. Goring, replying to her. “I remember scenes at elections thirty years ago which made one’s blood curdle. The brutality used to be rather encouraged. The more brutal you could be the better you were esteemed. Now you see why the ballot is such an advance; people can honestly express their views without this personal violence.”
+“Is it quite safe for Martial?” asked Felise, anxious about him; the roar of the surging crowd seemed to threaten *him* most, because it was of him she thought.
+“Not the least danger at present.”
+“I wish he would leave the platform,” said Felise. “I do not like it; these people seem as if they would crush anyone who displeased them.”
+Ostensibly the meeting had been called for two objects: first, for the formation of a Society for the Encouragement of Art Culture in the Homes of the Poor; secondly, for the presentation of a testimonial to Cornleigh Cornleigh, Esq., on the completion of his twenty-fifth year of Parliamentary service. In reality it was the commencement of a series of operations designed to raise up and unite the supporters of Cornleigh Cornleigh, and the cause he represented.
+It had long been felt in the select circle that worked the party thereabouts that something must be done. A certain amount of apathy had manifested itself even among the farmers; they did not exactly say so, but they seemed to lay the losses and in some cases the ruin that had overtaken them at the door of the landowners, and to the Toryism they represented. Enthusiasm was absent; there was a coldness among the sturdiest of them. A race remarkable for loyalty even to a bad cause or to a bad man, they stood somewhat aloof.
+Speeches had been made by some of them of an advanced character, not at all of a resigned and praise-the-authorities-that-be description. Something must be done to stir them up, to get them together and talk to them. Much is sometimes accomplished by getting people together and talking to them.
+Besides encouraging their own ranks, there was still harder work to be carried out among the small voters, who had much increased in the neighbourhood of the town; there was the terrible Ballot Act to be countermined; and lastly, there was the enfranchisement of the agricultural labourer looming within “measurable distance.”
+Mrs. Cornleigh Cornleigh was in high spirits at the success of her political management. A hint had been dropped, that owing to diminished income, the Squire thought of retiring from the representation at the next election, and this, too, on the eve of his baronetcy. The fourteen other magnates were much discomposed at this; there was no one among themselves with Cornleigh’s prestige to take his place, and they did not want a stranger sent down by the London clubs; they naturally wished to keep the thing a close preserve. Accordingly purses were opened more freely than could have been expected, and a guarantee fund was formed; besides which an additional amount was subscribed for immediate political or politico-social work.
+“We want to get into the houses of the working-classes and of the labourers,” said Letitia. “We want to lift up their ideas, to raise their aspirations. Let us begin with Art.”
+The proposed Society for the Encouragement of Art Culture in the Homes of the Poor was to furnish the labourer’s cottage with an approved selection of prints and engravings from the works of the great masters, together with watercolours executed by members of the organization. The latter idea proved a great bait, and attracted all the amateurs in the town; every lady who dabbled in paint looked forward to seeing her picture hung at an exhibition that was presently to be held in the house of Cornleigh Cornleigh.
+Of all the odd movements that have been started in the last few years, this for ornamenting the cottage with works of art is the most grotesque. To suppose that any man is likely to be the better because a picture is graciously hung on his walls above the heads of squalling children, and over the table scarcely supplied with bread, is indeed a monstrous perversion of common sense.
+Unless he be a slave-man out of whom poverty has ground all independence, he is much more likely to curse it, to tear it down and trample it under foot, and to abominate the name of Art as synonymous with insult ever afterwards.
+Insult it is of the cruellest and harshest kind. The wretched beings require food, and you give them a picture.
+Felise gave old Abner Brown half-a-crown to purchase himself a beefsteak and a quart of good ale; that is to say, to buy himself fresh blood to circulate in those old and withered limbs.
+Good beef and beer are what the poor want, and you would find it difficult to supply too much of it.
+But somehow or other your modern philanthropist cannot endure the idea of beef and beer.
+He organizes societies to teach the poor how to cook (ye gods, how to cook! with nothing in the frying-pan nor any lard to grease it), and offers them a cold drink from the pump. In the midst of squalling children, over the deal table scarce supplied with bread, he hangs up a picture.
+For the enjoyment of art it is first of all necessary to have a full belly.
+May I inquire, too, of any painter, if such chances to light on these pages, whether he would consider it likely to encourage a love of art merely to hang a picture on a wall? whether he has not known even well educated and wealthy people who possessed scores of valuable pictures without the least love of art? whether, in short, even he, a painter of pictures, considered pictures the whole end and aim of art?
+Is not art rather in the man than on the wall?
+Once now and then I have been into the cottages of farm labourers (who had the good fortune to possess security of tenure) and found old oak furniture; curious grotesque crockery, generally much coloured﻿—the favourite colour red; ancient brazen-faced upright clocks ticking slowly, as the stars go slowly past in the quiet hours of night; odd things on the mantelpiece; an old gun with brass fittings, polished brass ornaments; two or three old books with leather bindings; on the walls quaint smoke-tinted pictures threescore years old.
+Outside, trees in the garden﻿—plums, pears, damsons﻿—trees planted by the owner for fruit and shade, but mostly for solace, since it is a pleasant thing to see a tree grow. These people, having no fear of being turned out of doors, had accumulated such treasures, a chair at a time, making the interior homelike. And out of doors they had planted trees; without love of trees, I doubt if there be any art. Of art itself in itself they had had no thought; not one had ever tried to draw or paint. They had coloured their strips of flower-garden or bordering with bright yellow flowers; that was all the paint they knew.
+Yet I think this home-life in itself was something like true art. There was a sense of the fitness of things, and good instinctive taste in the selection of interior fittings, furniture, and even of colour.
+Oak is our national wood, old oak, dark and deep-shaded﻿—Rembrandt oak﻿—oak is part of our national art. Brass polishes and gleams in sunlight through the window, or glows in the sparkle from winter’s fire. It sets off the black oak. Red-coloured chinaware (perhaps it is a shade of pink) is gay and bright under low-pitched ceilings with dark wood beams and no white ceiling. Yellow flowers light up the brown mould. Altogether a realistic picture painted in actual dark oak, actual brass, actual red china, and actual yellow flowers.
+Here then there was art in the man. Can you put that taste in by hanging a picture on the wall? Letitia’s pictures were chiefly of the pre-Raphaelite ecclesiastical order﻿—saints, saints’ lives and deaths, such as were painted in the fourteenth century, and with which life at the present day has no sort of sympathy.
+There was not a cottage-tenant on the estate of Cornleigh Cornleigh who could call his cottage his own securely for more than six months. How then was it possible for taste to grow up, or to exercise itself if it was there?
+There can be no art in a people who know that at any moment they may be thrust out of doors. Art is of slow growth.
+Up in the north they say there is a district where the labourers spend their idle hours in cutting out and sticking together fiddles. I do not care twopence for a fiddle as a fiddle; but still I think if a labouring man coming home from plough, and exposure to rough wind, and living on coarse fare, can still have spirit enough left to sit down and patiently carve out bits of maple wood and fit them together into a complete and tunable fiddle, then he must have within him some of the true idea of art, and that fiddle is in itself a work of art.
+Nothing of the sort will ever be possible in our cottage homes till the people in them know that they can live therein as long as they please provided they pay the rent, and are not liable to be ordered off into the next county or anywhere because they have displeased someone.
+However, the movement in Maasbury had proved a social success; it was already well patronized; there were many amateurs up in the gallery who had begun to study for the honour of exhibiting in the house of Cornleigh Cornleigh.
+Looking down upon the crowd in the hall from the gallery, it did not appear to care much for art﻿—which is quiet. The hubbub increased, and the jostling was renewed at short intervals; the meeting was impatient and wanted things to begin.
+The first speakers in nowise concern us; they were heard sometimes with cheers, and now and then with hoots; they explained the general organization of the Society.
+
+===Chinese===
+
+恰逢向康利·康利先生盛大赠礼的日子，戈林先生驾车带费丽丝进马斯伯里赴会。二十五年来他避尽这类活动，退隐在他的树木中间，待到想要行动的一刻，才发现自己已无能为力。绝对的沉默——绝对的退隐，会毁掉一个人对世界的把持。如今哪怕为了天底下最好的目标，他也唤不起好心人的注意；他叫不动一个人来救助无辜无告的人。
+孤身一人，便无力量。人的声音要像杠杆一样起作用，他才强大；这杠杆撬动听众，听众再去撬动旁人，圈子一圈圈扩大，终于汇成一股不可抗拒的浪潮。他只得从头开始：先去看，到现场看个明白；其次，交朋友；最后，踏进竞技场，开战。
+费丽丝同马夏尔在一起时是幸福的，可独自一人时，却为失去玛丽深深消沉。我之所以没有用多少笔墨细写她的哀伤，是因为像她这样的天性会何等悲痛，不写自明。戈林先生不愿她独自闷在家里，劝她随自己进城，想着多少也算换换环境。马夏尔将在城里同他们会合，再一同回来。
+在马斯伯里会场门口，有人劝他们上楼廊去，因为反对党到场的人不少，多半要动手。楼廊是留给女士们和纯看热闹的人的。他们上去了，发现那里已挤满了女士，其中许多人对赠礼之前将要进行的某几项议程颇感兴趣。
+罗莎也在那儿，一眼就看见了费丽丝——从那一刻起，她的眼睛就钉在费丽丝身上——她的目光横穿过楼廊里所有别人的视线：别人的眼睛都朝着讲台或楼下的场面；罗莎的目光却横切过他们的视线。费丽丝没有觉察罗莎在场，正忙着在楼下人群中寻找马夏尔；末了是戈林先生指给她看，他才在讲台上。
+当一只眼睛稳稳地横越过众人一致的视线，那目光里便有几分阴森。你可曾在戏院或音乐会上，一时偶然从台上移开眼，不经意撞见这样一道正冷酷地盯着某个人的目光？你方才满脑子还是高贵的情感，或耳中还是甜美的乐音；这被打断的一瞥提醒你：人生的幕布后面，情欲与怨毒仍在燃烧。
+楼下大厅里人群的前部由庄稼人、农业一方和马斯伯里的体面商人组成，用一道「正派人」的结实人墙撑住讲台。往里相当深的一段，实际挤满了康利·康利一党。但左手边开始楔入反对派的楔子尖，渐渐增厚，到后场便拓宽开来，凭门口把整个大厅占住。
+楼廊里凡有点战术眼光的人都能看出，倘若风浪将起，必从那楔子尖上发作——那尖子离讲台只有四五排。楔子尖若被身后粗大的楔身往前顶，反对派很可能一举冲垮讲台。
+要守住讲台这样的阵地，得在它前面布一道极结实的人墙——处处一样厚的人墙——还得在大厅另一头部署第二支队伍，侧击来犯者。只是军事才干在马斯伯里原是难指望的。罗伯特·戈德温当然在讲台上。
+反对派由小商人、做工的、住自家房子的下层中产者、小工厂里的工人、村里来的几位很可敬的人（小本经营的自耕农）、几个政治观点强烈的雇工——他们大步走进来，双手插兜站着——还有郊区成排小屋的住户，那些房子盖在不属于康利·康利的地上；总之，「各色人等，一应俱全」。
+已经冲撞过几回，一个冒失闯进大厅的女人，被人拖出来时已晕了过去。
+「场面真是大不一样了，我向您保证，」康利·康利的事务律师（兼提词人）对台上一位来自府上的伦敦客人耳语道——「同几年前的公众集会完全两样。那时候我们的集会多规矩、多愉快，样样顺顺当当。这全拜投票所赐，您知道；魔鬼的玩意儿，先生，那个无记名投票！」
+不知怎么，马斯伯里这世界对康利·康利先生的敬畏，开始淡了。
+费丽丝望着脚下所见的一切，满心困惑；她不能理解。她读过德摩斯梯尼的伟大演说；读来那样平静从容，仿佛是在一派祥和的气氛中宣读的。它们使人心境安宁，引人思索，而思索是安静的。为什么大厅里这些人彼此显得仇恨如此之深？为什么他们粗野地推搡冲撞，说出凶横的话？这不像是人。
+同样面目的人，穿同样的衣裳，讲同样的话，住在同一片地方，竟准备把彼此当木墩子踢来推去、挤来撞去——她无法索解。
+头一回见到群情激愤的公众集会，对惯于读书、惯于不带怨毒地持论的心灵，是非常令人迷惘而失望的。
+费丽丝看着这光景，心里难受。这是不对的。这样的粗野毫无必要——毫无来由。它仿佛把人性贬低了。
+「这会儿已经算顶温和的了，」戈林先生回答她。「我记得三十年前选举时的场面，叫人血液凝固。那时候暴行还颇受鼓励。你越横，人越敬你。如今你明白投票是多大的进步了；人们可以坦陈见解，不必动粗。」
+「马夏尔在那儿不会有事吧？」费丽丝问，为他悬着心；人群翻涌的吼声仿佛最威胁的是他，因为她心里想着的是他。
+「眼下毫无危险。」
+「但愿他离开讲台，」费丽丝说。「我不喜欢这样；这些人好像谁惹了他们，就要把谁碾碎似的。」
+这场集会名义上为两件事而开：其一，成立一个「贫困家庭艺术陶冶鼓励会」；其二，向服务议会届满二十五年的康利·康利先生赠礼。实际上，它是一连串行动的开端，意在振作并联合康利·康利的支持者，以及他所代表的那个事业。
+在当地操纵党务的小圈子里，人们早已感到必须有所动作。连庄稼人中间也显出了几分冷淡；他们嘴上不明说，却似乎把他们遭受的亏损、有些甚至是倾家荡产，归到地主头上，归到地主所代表的托利主义头上。热忱不见了；连最硬朗的人里也有了一层寒意。这个出了名的连坏事业、坏主子也肯效忠的种族，如今竟有些袖手旁观了。
+他们中有人已经发表过言辞激进的演说，全不是那种逆来顺受、歌颂当权的腔调。总得想个法子把他们鼓动起来，把他们聚拢来，对他们讲讲话。把人聚拢来讲讲话，有时能成不少事。
+除了给自家队伍打气，还有更难的活儿，要做小选民的工作——这一带的小选民已大大增加；还有那可怕的《投票法案》要设法挖它的墙脚；末了，还有农业雇工的选举权，已到了「可以估量的距离」之内，步步逼近。
+康利·康利夫人为她政治经营的成效兴高采烈。有人递过话来，说乡绅因进项缩减，有意下届选举后不再出任代表——而这时又恰在他的从男爵爵位唾手可得的前夕。另外十四位显贵闻讯大为狼狈；他们中间没有一个有康利的威望可以接班，又不情愿伦敦俱乐部派个生人来；他们自然想把这块地盘圈作自家的禁苑。于是钱袋比意料中松快地打开了，成立了一笔保证金；此外又认捐了一笔款子，供当前的政治及政治社会工作之用。
+「我们要走进工人和雇工的家门，」莉蒂西娅说。「我们要提升他们的思想，振拔他们的志气。就从艺术开始吧。」
+拟议中的「贫困家庭艺术陶冶鼓励会」，要给雇工的小屋配上经过审定的名家版画印品，外加该会会员亲笔绘制的水彩画。后一个主意被证明是绝妙的诱饵，把全镇的业余爱好者都招来了；每一位弄过两笔油彩的太太小姐，都巴望自己的画挂进不久将在康利·康利府邸举办的画展。
+近年来发起的种种古怪运动里，这一件——用艺术品装点雇工小屋——要算最荒诞的。以为墙上恭恭敬敬挂一幅画，挂在啼哭的孩子头顶、挨着几乎见不着面包的饭桌，屋主人就会因此好起来——这实在是对常识的莫大歪曲。
+除非他是个被贫穷磨尽了骨气的奴隶人，否则他多半要咒骂它，把它扯下来踩进泥里，从此把「艺术」二字当作侮辱的同义词，深恶痛绝。
+这是一种最残酷、最刻毒的侮辱。这些可怜人要的是吃的，你却给他们一幅画。
+费丽丝给了老阿布纳·布朗半克朗，让他给自己买一份牛排、一品脱好麦酒；也就是说，让他给自己买些新鲜的血，好在那枯老的肢体内流转。
+好牛肉和好啤酒才是穷人要的；你要供，只怕供不够。
+可不知怎么，你们现代的慈善家就是见不得牛肉和啤酒这四个字。
+他组织学会，教穷人怎么烹调（老天爷，怎么烹调！煎锅里空空如也，抹锅的猪油也没有），再从水泵里请他们喝口凉水。在啼哭的孩子中间，在几乎见不着面包的杉木桌上头，他挂起一幅画。
+要享受艺术，头一件事是肚皮要填饱。
+我还想请教任何一位画家——倘若他碰巧读到这几页——单在墙上挂一幅画，便算鼓励了对艺术的爱吗？他难道不认识一些受过良好教育、家资豪富的人，家里挂着几十幅名贵画，对艺术却没有一丝热爱？说到底，就连他这位画画的，难道认为画就是艺术的全部目的和归宿吗？
+艺术不在于墙上，而在于人身上吗？
+我偶尔进过几个雇工的小屋（主人有幸握有稳定的租佃权），见过老旧的橡木家具；古怪诙谐的陶器，多半颜色浓丽——最受宠爱的是红色；黄铜钟面的老立钟慢慢滴答，正如夜静时分星辰缓缓行过；壁炉台上摆着些稀奇物什；一支镶黄铜的老枪，擦得锃亮的铜饰件；两三本皮面的旧书；墙上挂着烟熏出古色的画，六十个年头了。
+屋外，园子里有树——李树、梨树、棠梨——是主人亲手栽的，为果子，为荫凉，但多半为的是慰藉，因为看着一棵树长大是件快活事。这些人不怕被人扫地出门，便这样一件一件攒下这些珍藏，一把椅子一把椅子地攒，攒出一个家的模样。屋外又栽了树；不爱树，我疑心就没有艺术。至于艺术本身，他们从没有想到过；没有一个学过描一笔画。他们把花畦镶上明黄的花边；那就是他们全部的丹青。
+可我认为这家居生活本身，就近乎真正的艺术。这里有对万物各得其所的体察，在选择屋内陈设、家具、乃至颜色上，有一种良好的、出于天性的品味。
+橡木是我们的民族木材，老橡木，色深而荫浓——伦勃朗式的橡木——橡木是我们民族艺术的一部分。黄铜在窗前日光里擦得锃亮，或在冬天炉火的火花里发红光。它衬着黑橡木正好。红色的瓷（也许带一分粉）在低矮的、黑木梁、没有白顶棚的天花板下，显得欢快明亮。黄花照亮褐色的泥土。合起来，便是一幅用真实的深色橡木、真实的黄铜、真实的红瓷和真实的黄花画成的写实画。
+这中间，艺术就在人的身上。这品味，你靠墙上挂一幅画就挂得进去吗？莉蒂西娅的画多半是拉斐尔前派的教会路数——圣徒、圣徒的生与死，画法一律照十四世纪的老样，与今日的人生没有半点相干。
+康利·康利庄园上，没有一个村舍佃户能稳稳当当地把他的村舍称作自己的超过六个月。品味又怎么可能生出来？就算生出来了，又哪里有施展的余地？
+一个随时知道自己可能被扫地出门的民族，是不会有什么艺术的。艺术是慢慢生长的。
+听说在北方有个地方，雇工们把闲暇都用在削削拼拼做提琴上。作为提琴，一把提琴在我眼里不值两便士；可我仍然想，一个扶了一天犁、顶着狂风、吃着粗食回家的做工的人，居然还有心气坐下来，耐心地雕出一块块枫木，拼成一把囫囵的、能调准音的提琴——那他心里必有真正的艺术之念，那把提琴本身就是一件艺术品。
+这一类事，在我们的村舍人家永远无从谈起，除非里面的人知道：只要交着房租，愿住多久住多久，不会因为得罪了谁，就被撵到邻县或随便什么地方去。
+不过，马斯伯里这场运动已证明是一场社交上的成功；赞助者已然不少；楼廊上有许多业余爱好者，已开始用功，为的是争得在康利·康利府邸展出作品的荣誉。
+从楼廊俯望大厅里的人群，他们对艺术——那是安静的东西——似乎并不怎么放在心上。喧声愈来愈高，推搡隔不多久便来一回；集会的人不耐烦了，催着快开场。
+最先上台的几位演说者与我们无关紧要；他们的讲话时而赢得欢呼，时而招来嘘声；他们说明了学会的大致章程。
+
+### XXIII / 二十三
+===Original===
+
+At length Cornleigh Cornleigh rose and said:
+“Mr. Chairman, Ladies and Gentlemen﻿—Upon this very important occasion, I﻿—I﻿—hum﻿—ha [‘think,’ whispered the family solicitor behind him]﻿—I think﻿—the﻿—ah﻿—the [‘sympathies,’ whisper] sympathies of all right-minded persons, to whichever party they [hear, hear!﻿—hoo, hoo! ‘Hoo, hoo!’ will do for groans﻿—modern meetings do not groan, they ‘hoo, hoo!’] There is no doubt that in the future of this great country [hear, hear!]﻿—textile fabrics very important﻿—commercial interest﻿—depend on knowledge of colour﻿—education of the eye﻿—practical value﻿—I﻿—I think﻿—hum﻿—ha﻿—ha﻿—that is [‘competition,’ whisper]﻿—enable us to compete successfully with foreign artists, traders﻿—manufacturers﻿—they should be able to choose the right form, the right hue, and the right place. [Hear, hear!] Connection between agriculture and commerce now﻿—now [‘admitted,’ whisper]﻿—admitted, and the depression of farming [hear, hear!] seen to be injurious, and to﻿—to [‘react,’ whisper]﻿—react upon trade as in this town no doubt [hear, hear! from the tradesmen]﻿—most sincerely hope the worst time past﻿—the spending classes restricted﻿—money﻿—circulation, disastrous﻿—disastrous to working men. [Hoo, hoo, hoo!] The object of this Society is to elevate the artistic ideas of the agricultural labourer [hear, hear!﻿—hoo, hoo!]﻿—contemplation of art﻿—require surroundings﻿—support art manufacture. But incomparably the﻿—the﻿—the﻿—hum﻿—ha [‘highest influence,’ whisper]﻿—the highest effect﻿—influence﻿—art is on the moral and social well-being of the community, and I, for one, Mr. Chairman, shall be delighted to forward the movement to the utmost of my power. [Hear, hear!] This is not a political meeting [hoo, hoo, hoo!], else I might be tempted to address you. In anticipation of the course of Parliamentary discussion﻿—not a good plan﻿—stupid to﻿—I mean awkward﻿—before subject well-threshed out. Still [hear, hear!﻿—hoo, hoo!]﻿—still [hear, hear!﻿—hoo, hoo!]﻿—still [hear, hear!﻿—hoo, hoo, hoo!] But [hear, hear!﻿—hoo, hoo!]﻿—may be permitted, as appealing to the grand sympathies of Englishmen﻿—Englishmen﻿—to allude in the briefest possible manner to innovation﻿—I﻿—hum﻿—ha﻿—ha﻿—I﻿—the [‘From earliest times,’ whisper]﻿—From earliest times the grand boast of the Englishman has been freedom﻿—freedom to express, and say what he likes, voting﻿—open air﻿—light of day [hear, hear!]﻿—no sneaking behind anonymous [hear, hear!]﻿—go to the poll like men﻿—honest men [hear, hear!﻿—hoo, hoo!]﻿—there can be no doubt﻿—I believe the Ballot Act to be demoralizing in its action on the people who have hitherto been accustomed﻿—accustomed﻿—I﻿—ah﻿—hum﻿—[‘atmosphere,’ whisper]﻿—atmosphere of freedom! [Hear, hear!﻿—hoo, hoo!] The time is coming when that measure, so obnoxious and so﻿—I﻿—I﻿—[‘injurious,’ whisper]﻿—in its action﻿—must be﻿—repealed. [Hoo, hoo!﻿—hear, hear!﻿—hoo, hoo﻿—a rush towards the platform with difficulty repelled.] I﻿—I﻿—anxious to calm﻿—I am sincerely desirous [hoo, hoo!] ever to promote the﻿—the﻿—ah﻿—beneficial﻿—and as I enjoy remarkable good health the late hours of the House of Commons not so﻿—ah﻿—ah﻿—I﻿—able to attend to my duties, and to vote [hoo, hoo!]﻿—your interests﻿—acknowledging your very kind reception, I﻿—I﻿—ah﻿—” the speaker sat down in the midst of a perfect howl of hear, hear! and hoo, hoo!
+This was a very long and successful speech for Cornleigh Cornleigh. He delivered it by bending his body forwards at each sentence and jerking the words out﻿—throwing them across the hall. The speech had been written for him by Letitia, and was well expressed in the draft; but his memory, which retained the principal words, forgot the connecting links.
+There was a great uproar as he concluded, and one man in the crowd wished to mount the platform and address the meeting on the Ballot; but this the chairman would not permit, on the pretext that the assemblage was nonpolitical. A rush was again made and repelled; suddenly the chairman asked for a show of hands, and some resolution or other was declared carried. A storm of hisses came from near the doorway, met with cries of “Turn them out!”
+Cornleigh did not appear to hear the disturbance. He sat near the chairman in full view of all, his hands folded, his eyes cast down; the most marked point about him was the red silk handkerchief projecting from his breast-pocket. It would have been difficult to decide whether the utter quietude of his attitude and expression was due to insensibility, to mere incapacity, or to studied purpose. Cornleigh was inscrutable.
+Felise saw Cornleigh’s solicitor (and prompter) place a piece of paper in Martial’s hand. Martial seemed to remonstrate and wish to return it; but it was pressed upon him.
+The Society being now formally established, next came the presentation proceedings. The Vicar of Maasbury advanced and began to speak with the volubility of his order. They had all known the House of Cornleigh [A voice: “Too long!”]﻿—it was established in the midst of them, and was endeared to them all by a thousand deeds of kindness and sympathy; it was interlaced with the prosperity of the town at large; it was interwoven with the progress of every individual inhabitant. For seven hundred years the House of Cornleigh [“What good have ’em done all that time?”] had dwelt in their midst [“Who shut up the park?”], and they were all proud of the historic interest conferred upon the place by that ancient mansion. [“Who stopped up the road?”] In all that lapse of time there was not on record a single instance of their refusing to assist and to lead with all their prestige movements valuable to the people, or to the trade and manufacture of the town. [“Who buys all their grocery in London?”] That beautiful﻿—that noble﻿—that magnificent new parish church of which they were all so proud [“Where’s the old church?” “Where’s the old bones?” “Who built a stable in the churchyard?”] owed its origin to the initiation of a lady, to mention whose name was at once sufficient [hoo﻿—hoo!﻿—“The grey mare!”] to secure the heartiest applause. [Hoo, hoo, hoo!] Were he to recount but one half of what the family of Cornleigh had accomplished for the benefit of Maasbury [Hoo, hoo, hoo!﻿—hear, hear, hear!﻿—two rushes and several free fights.] But the immediate object of his addressing them that afternoon was to recall to their memories﻿—if indeed it wanted recalling, if it was not fresh in their minds﻿—to recall to their memories the services Edward Cornleigh Cornleigh had rendered to them, to the town, to the neighbourhood, to agriculture, and to the country at large by his long, patient, and laborious attendance in the House of Commons as their representative. [Hear, hear!﻿—hear, hear! The Cornleigh party yelled till they overcame the hooting for once.] Fortunately for them Mr. Cornleigh was peculiarly fitted for Parliamentary duties, being blessed with remarkably good health [“So are cows!”], which good health he devoted with unremitting and disinterested assiduity to the service of his constituency. [Oh, oh!] There was reason to believe that this unremitting attention would, in a short time, receive a reward [“Yah! my Lady Letitia!”] by no means equal to the efforts he had made, but sufficient nevertheless to cast a reflected lustre over the constituency which had returned him for five-and-twenty years. [“And won’t do it again!”] Some persons of a flippant turn of mind were easily captured with long speeches﻿—with mere wind and bombast﻿—but men of a right way of thinking valued actions, valued deeds, beyond the mere piling of words upon words. The manner in which Mr. Cornleigh had sat through the wearisome debates, the manner in which he had recorded his vote [“Against everything any good of!”]﻿—these patient actions far surpassed the vain ambitions of talkative politicians. [Hear, hear!﻿—hear, hear!﻿—free fights﻿—a hat thrown on the platform.] Sufficient notice, indeed, could not be taken of this noble exception to the current vice of the day﻿—the vice of self-advertisement﻿—the talk, talk, talking of one’s self into observation. [“He’d talk if he could!”] It was no wonder that the subscriptions to the testimonial had proved so large﻿—no wonder that it had extended far beyond the expectations of the most sanguine, when they looked back in this way upon the services of Mr. Cornleigh to the town and to agriculture. [Hear, hear! from the compact body of tenant-farmers.] Around the town of Maasbury there reached a wide domain﻿—the domain of the House of Cornleigh, which, under their fostering care, had reached a pitch of cultivation rarely seen. [Cheers from the tenant-farmers.] Upon that domain they saw smiling homesteads in the midst of trees, or under the hills, surrounded with corn and grass lands, with groups of cattle in the fields and well-paid labourers [hoo, hoo!﻿—hoo, hoo!]; and they saw fields drained and in the utmost order﻿—they saw the smoke curling upwards from the peaceful villages, so contented and prosperous under Mr. Cornleigh’s rule﻿—a rule which was a happy mingling of lenity and severity, such as a good parent displayed. [Oh, oh! “Pull him down!” “Robert Godwin!” Hiss! Robert was on the platform.] When they saw these things they realised the blessing of a landlord [hoo, hoo, hoo!]﻿—they realised the blessing of a system of land-ownership which it was now so madly desired to destroy﻿—a system which enabled a benevolent and clear-sighted man to arbitrate in all cases of dispute, to eliminate seeds of discord, and to create around him a fortunate, a happy, and a contented tenantry. [Hear, hear!﻿—hear, hear! The tenant-farmers howled their loudest applause.] But not content with what he and his predecessors had accomplished, Mr., Cornleigh, ably assisted by his talented and beloved lady, desired to still farther extend the sphere of his usefulness and benevolence by entering into the cottage home, and placing upon the wall the images of those sainted men and women which the greatest masters of art had handed down to us, in order that the ploughman and the carter might enjoy privileges as great as those of the wealthiest, in order that they might lift up their aspirations, in order [Hear, hear!﻿—hear, hear.] He would not trespass longer upon them﻿—he had to propose that a testimonial be presented to Edward Cornleigh Cornleigh, Esq., in recognition of his long and faithful service in Parliament, and of his devoted labours for the benefit of the town of Maasbury and of agriculture. [Hear, hear!﻿—hoo, hoo!]
+A still more violent attempt was made to storm the platform as the speaker concluded. It was frustrated by the compact body of tenants in the front, but the result of all this pushing was that the thin end of the wedge had become much thickened. On the platform Robert Godwin had fixed his glance upon Martial somewhat in the same way as Rosa had fastened hers upon Felise. His colourless eyes, like those of a fish, never moved from Barnard.
+“Look, Martial is going to speak!” said Felise. Martial had advanced to the edge of the platform; at this even Rosa looked that way. In his hand he held a piece of paper; he had, in fact, been selected by the solicitor to the House of Cornleigh to second the resolution moved by the last speaker. He had remonstrated, but they would take no denial. The largest tenant upon the estate was ill; it fell to him as the next on the roll to laud the House of Cornleigh.
+He was cheered by the compact body of tenant-farmers in front; at the rear they did not know him, and shouted “Who are you?”
+
+===Chinese===
+
+终于，康利·康利站起来说：
+「主席先生，女士们，先生们——在这个非常重大的场合，我——我——嗯——啊〔家庭律师在身后低声提词：「认为」〕——我认为——那——啊——那〔提词：「同情」〕所有心术端正的人的同情，无论他们属于哪个党〔好哇！好哇！——呜，呜！「呜，呜！」顶呻吟用——现代的集会不呻吟了，改「呜，呜！」〕。毫无疑问，在这个伟大国家的未来〔好哇！好哇！〕——纺织品类非常重要——商业利益——系于色彩之学识——眼睛的教育——实际价值——我——我认为——嗯——啊——啊——也就是〔提词：「竞争」〕——使我们能同外国艺术家、商人——厂商——一较短长，他们应能选出恰当的形式、恰当的色调、恰当的位置。〔好哇！好哇！〕农业与商业之间的联系如今——如今〔提词：「公认」〕——已获公认，而农业之萧条〔好哇！好哇！〕已见其有害，并——并〔提词：「反作用于」〕——反作用于贸易，在咱们这座镇上无疑〔好哇！好哇！（商人们喝彩）〕——我衷心希望最坏的时辰已经过去——消费阶层缩减了——货币——流通，灾难性的——对劳动的人是灾难性的。〔呜，呜，呜！〕本会的宗旨，在提高农业雇工的艺术观念〔好哇！好哇！——呜，呜！〕——对艺术的观照——需要环境的陶冶——支持艺术制造。但无可比拟地，那——那——那——嗯——啊〔提词：「至高的影响」〕——至高的效果——影响——艺术是在于社群的道德与社会福祉，而我，主席先生，就是头一个，乐意竭尽绵力推进这项运动。〔好哇！好哇！〕今天不是政治集会〔呜，呜，呜！〕，不然我倒要忍不住对诸位讲几句了。料到议会里将有怎样的辩论——那不是好办法——蠢——我是说难堪——在议题充分翻晒之前。尽管如此〔好哇！好哇！——呜，呜！〕——尽管如此〔好哇！好哇！——呜，呜！〕——尽管如此〔好哇！好哇！——呜，呜，呜！〕但〔好哇！好哇！——呜，呜！〕——或可获准——既然诉诸的是英国人博大的同情——英国人——用最简短的方式提一提革新——我——嗯——啊——啊——我——那〔提词：「自远古以来」〕——自远古以来，英国人最大的自豪就是自由——自由表达、想说什么就说什么的自由，投票——露天——天日之下〔好哇！好哇！〕——不许躲在匿名后头鬼鬼祟祟〔好哇！好哇！〕——像男子汉一样去投票——诚实的男子汉〔好哇！好哇！——呜，呜！〕——毫无疑问——我相信《无记名投票法》败坏了民风，败坏了向来习惯——习惯——我——啊——嗯——〔提词：「氛围」〕——自由氛围里的人！〔好哇！好哇！——呜，呜！〕那项如此可憎、如此——我——我——〔提词：「为害」〕——为害甚烈的措施，终有一天必须——废除。〔呜，呜！——好哇，好哇！——呜，呜——人群向讲台冲去，好不容易才被挡住。〕我——我——亟欲平息——我诚心诚意〔呜，呜！〕愿永远促进那——那——啊——有益的——而本人又享有格外强健的体魄，下议院熬夜开会也不那么——啊——啊——我——能恪尽职守，投得动票〔呜，呜！〕——为诸位的利益——多蒙诸位如此盛情相迎，我——我——啊——」演说家在一片好哇、好哇和呜、呜的大合唱中坐下了。
+对康利·康利来说，这是一场很长也很成功的演说。他讲的时候，每念一句便朝前俯一俯身，把字一句一顿地甩出来——扔过整个大厅。讲稿是莱蒂西娅（Letitia）替他写的，底稿上文从字顺；可他的记性只留得住要点字眼，连接的环节全忘了。
+他一讲完，场内大乱，人群里有一个人想上台就投票法发言；主席以集会不涉政治为由，不许他上台。又一阵冲击，又被挡回；冷不丁主席要求举手表决，某项什么决议便宣告通过。门口一带响起风暴似的嘘声，迎头撞上「把他们轰出去！」的喊声。
+康利似乎听不见这场骚动。他坐在主席旁边，人人看得见的地方，双手交叠，眼帘低垂；他身上最醒目的，还是从胸袋里探出来的那方红绸手帕。他那姿态与神情全然的安静，究竟出于麻木、出于无能，还是出于深藏的用意，实在难以断定。康利这个人，高深莫测。
+费丽丝（Felise）看见康利的律师（兼提词人）把一片纸塞进马夏尔（Martial）手里。马夏尔像是在推辞，想把纸还回去；却被硬塞下了。
+本会既已正式成立，接下来便是赠礼议程。马斯伯里（Maasbury）教区牧师走上前来，以他那一行的滔滔口才开始致辞。康利府，大家都是熟识的〔一个声音：「熟得太久了！」〕——它就坐落在他们中间，以千百件仁慈友爱的事迹，赢得了众人的爱戴；它同全镇的繁荣血脉交织；它同每一个居民的进步经纬相织。七百年来，康利府〔「这么些年干过一件好事没有？」〕就住在他们中间〔「公园是谁圈上的？」〕，那座古老宅邸给这地方带来的历史荣光，他们人人引以为傲。〔「大路是谁堵死的？」〕在那漫长的岁月里，史册上找不出一例他们拒绝襄助、拒绝以全部威望带领任何于民众、于本镇工商有益的义举的记录。〔「人家吃的用的可都是在伦敦买的！」〕那座美丽的——那座高贵的——那座辉煌的新教区教堂，他们人人引以为傲〔「老教堂呢？」「老骨头呢？」「谁在教堂墓地里盖了马厩？」〕——它的缘起，出自一位夫人的倡议，只消提一提她的名字，就足以〔呜——呜！——「灰母马！」〕赢得最衷心的喝彩。〔呜，呜，呜！〕倘若他要细数康利家族为马斯伯里造福的种种，哪怕只说上一半〔呜，呜，呜！——好哇，好哇，好哇！——两次冲击，几场全武行。〕——但他今天下午登台，眼下要说的是：唤起诸位的回忆——倘若这回忆当真需要唤起，倘若它不在诸位心头鲜亮亮地摆着——唤起诸位的回忆，想想爱德华·康利·康利乡绅为他们、为本镇、为乡邻、为农业、更为整个国家立下的功劳：他在下议院身为他们的代表，那漫长、坚忍而辛劳的出席。〔好哇，好哇！——好哇，好哇！康利一党吼得震天，一时竟压倒了倒彩。〕诸位有幸，康利先生天生宜于议会之职，承蒙上天眷顾，身康体健〔「牛也健康！」〕，而他把这副康健，以不懈的、无私的勤勉，奉献给了他选区的福祉。〔哦，哦！〕有理由相信，这份不懈的尽忠，不久便将获得酬报〔「呸！咱们的莱蒂西娅太太！」〕——纵然绝比不上他的辛劳，却也足以给这个二十五年来把他送进议会的选区，添上一道反照的光彩。〔「再也不选他了！」〕有些轻浮之徒，最容易被长篇演说迷住——被空话和浮词糊弄——而心术端正的人看重的是行动，看重的是事迹，胜过那一层层的空话叠空话。康利先生熬过一场场令人昏昏欲睡的辩论的那种样子，他投下自己一票的那种样子〔「回回净投反对好事的票！」〕——这些坚忍的行动，远远胜过那些夸夸其谈的政客的虚荣野心。〔好哇，好哇！——好哇，好哇！——全武行——一顶帽子扔上讲台。〕时下的恶习——自我标榜的恶习——絮絮叨叨把自己说进众人眼里的恶习，出了这样一位高贵的例外，怎么称道都不为过。〔「他倒是想唠叨，可惜不会！」〕赠礼的认捐如此踊跃，不足为奇——远远超出最乐观者的期望，不足为奇——只要他们这样回望康利先生为本镇、为农业立的功劳。〔好哇，好哇！（佃户们结成的方阵。）〕马斯伯里镇的四周，铺展着一片广袤的领地——康利府的领地，在他们的悉心照拂下，耕作之精，世所罕见。〔佃户们的欢呼。〕在那片领地上，他们看见掩映在树木间的、山脚下的怡人田庄，四周环着麦田和草场，田里一群群牛，雇工们工钱优厚〔呜，呜！——呜，呜！〕；他们看见田地排水通畅、井然有序——他们看见炊烟从安宁的村庄袅袅升起，在康利先生治下那样知足而兴旺——那是宽严相济的治理，恰似一位慈父。〔哦，哦！「把他拽下来！」「罗伯特·戈德温！」嘘声！罗伯特已经上了讲台。〕他们见了这些，方才懂得地主之福〔呜，呜，呜！〕——方才懂得这套如今有人疯魔地要加以摧毁的土地所有制之福——正是它，使一位仁厚而明察的绅士得以在一切纠纷里居中裁断，拔除嫌隙的种子，在他身边造出一群富足、快活而安分的佃户。〔好哇，好哇！——好哇，好哇！佃户们把最响亮的喝彩吼了出来。〕而康利先生并不以他和先人们已有的成就为足，在他那位才华出众、众望所归的夫人的得力襄助下，还愿再拓一层他造福施仁的疆域：走进雇工的小家，把历代艺术大师传给我们的那些圣徒男女的画像挂上墙头——好叫犁田的、赶车的也享得上最豪富之人同等的福分，好叫他们的志气得以上升，好叫——〔好哇，好哇！——好哇，好哇。〕他不愿再多占诸位的时候了——他谨提议：向爱德华·康利·康利乡绅敬呈赠礼，以表彰他在议会长期忠勤的效力，以及他为本镇马斯伯里与农业献身的辛劳。〔好哇，好哇！——呜，呜！〕
+致辞人话音刚落，冲击讲台的势头愈发凶猛。前排佃户们结成的方阵把它挡住了，可这一番推撞的结果，是楔子的尖头已经粗了不少。讲台上，罗伯特·戈德温（Robert Godwin）把目光钉在马夏尔身上，那样子，同罗莎（Rosa）当初把目光钉在费丽丝身上如出一辙。他那一双鱼一般的无色眼睛，再没离开过巴纳德。
+「看，马夏尔要讲话了！」费丽丝说。马夏尔已经走到讲台边上；这一下连罗莎也朝那边望去。他手里捏着一片纸；原来，康利府的律师点了他，请他附议方才那位发言人提出的决议。他推辞过，可他们说什么也不依。庄园里最大的佃户病了；按名册顺下来轮到他，只好由他来颂扬康利府。
+前排佃户们结成的方阵为他喝彩；后排的人不认得他，直着嗓子喊：「你是谁？」
+
+### XXIV / 二十四
+===Original===
+
+“Gentlemen,” said Martial in a faltering voice, nervously twisting the piece of paper, “this piece of paper has been put into my hands much against my will [‘Speak up!’]﻿—much against my will. [‘Throw it down then!’] It contains the words in which I am to second the resolution. But I really feel﻿—I do not wish﻿—I am in an awkward position [‘Go home to bed!’], you must understand. [‘Yah! Open your mouth,’ from the opposition. Hear, hear! ‘Let him speak! Fair play﻿—fair play!’ from the tenant-farmers.] My private opinions, then, are not﻿—are not﻿—I [Hear, hear!﻿—hoo, hoo! ‘Why can’t you say what you mean?’] So I will, gentlemen,” said Martial, his face flushed, and his temper rising and overcoming his nervousness; “I will do as that gentleman recommends, I will say what I mean, which is the best thing to do after all. We have just listened to a long and I suppose we must call it an eloquent speech [hear, hear!], the burden of which was the great advantage we all derive﻿—and especially agriculturists like myself﻿—from the interest taken in us by Mr. Cornleigh, [Hear, hear!﻿—hear, hear! from the tenant-farmers.] I suppose you all know I am a farmer. I will now give you a fact﻿—not a speech but a fact﻿—in illustration, or rather as a practical comment upon that eloquent speech. [Hear, hear!﻿—hear, hear! from the tenant-farmers.] Gentlemen, this afternoon before I entered this hall I posted a letter formally stating that I intended﻿—that I was compelled﻿—to give up my farm [sensation], and of course that will be followed by a sale by auction of my stock and effects. Gentlemen, I am ruined. Gentlemen, I do not believe I shall have fifty pounds over when the auction takes place. I beg you to receive this as a practical comment upon the eloquent speech to which you have just listened. [Hear, hear!﻿—cheers from the opposition; tenant-farmers in dead silence; whispering on the platform.] You will now understand why I shrank from seconding a resolution to the terms of which I could not conscientiously subscribe. [Hear, hear!﻿—opposition cheers.] But as it has been forced upon me, I feel entitled to speak out. [‘Goon﻿—go on!﻿—hurrah!’ tremendous opposition applause; dead silence among the tenant-farmers; agitation on the platform.] It was well﻿—it was appropriate﻿—it was fitting that the eloquent speech we have just heard should have been addressed to you by a person interested in maintaining a subsidised falsehood [shouts of applause from the opposition]﻿—by a person interested in maintaining that huge octopus, the Church﻿—that huge octopus which saps with its innumerable suckers the strength out of the land. It was well and it was fitting that the Church which takes our substance in its tithes should eloquently support the landowner who takes our substance in rent. [Frantic applause from the opposition; hoots and yells from the tenant-farmers; another great push for the platform; free fights; Robert Godwin conferring with the solicitor, Cornleigh’s prompter.] Gentlemen, for long years past we have been suffering heavy losses from various causes which fall under two divisions, prominent in the first division being the inclement seasons and the enormous competition of America; for these no man is responsible, and I lay no blame at any man’s door. In the second division of the causes which have increased the depression, there stands out in strong relief the high and disproportionate rents which we were compelled to pay in seasons of prosperity. There stands out in strong relief the tithes which in seasons of prosperity and adversity alike we have been compelled to pay to the Church. These two together are more than equal to the incidence of competition and the failure of sunshine. In our years of prosperity the landlord forced from us the last shilling, so that we were unable to lay by savings for the future. When times of adversity came we had no reserve to meet them with. Tardily, very tardily, the landlord has at length somewhat lowered his rent, but this relief has come too late; slight in itself, grudgingly given, it is too late. [Hear, hear! from the opposition.] But if the landlord has at last, under irresistible pressure﻿—bear this in mind, under irresistible pressure and not from any benevolence﻿—if at last he has reduced his rent, the Church has not reduced its rent. No, not one penny﻿—not one penny﻿—after all that it has received from the tenant-farmers in years gone by, the subscriptions, the moral and physical support﻿—in our distress this Church, which preaches kindness and consideration for others, has not abated one single penny, but has taken from our sides its pound of flesh. [Shouts from the opposition; shouts from the tenant-farmers, and indescribable uproar. Robert Godwin advanced and put his hand on Martial’s shoulder, but Cornleigh’s solicitor drew him back.] I repeat, its pound of flesh; for there are men whom I know, men with families, with growing sons and daughters, and with little children who have been forced, first to partially starve themselves and their children, and finally to go forth penniless into the world. Let me ask you whether we ought to feel grateful? [Uproar and fighting. ‘Pull him down!’ from the tenant-farmers; ‘Go on!’ from the opposition.] Gentlemen, I do not hesitate to denounce the whole system as a cruel farce. [‘Pull him down!’ from the tenants.] We have often, very often, at our public dinners and meetings, heard persons get up and make eloquent speeches, attributing every species of benevolence to our landlords and to our landlords’ agents. [‘Robert Godwin!’ hoo, hoo, hoo! from the opposition.] The truth, as we all know, is exactly the reverse. In return for our loyalty they have oppressed us, and, I will add, they have insulted us in every possible manner. We have been less than dogs [‘Pull him down!’ from the tenant-farmers]; we have been expected to cringe with our hats off [hiss, hiss! from the tenant-farmers: ‘Let him speak!’ ‘Fair play; fair play!’ from the opposition]; we have been expected to look down humbly and to be only too thankful to be noticed, like a dog you pat with your hand [hoo, hoo, hoo! from the tenant-farmers. Angry cries from the opposition: ‘Let him speak, or we’ll drive everyone off the platform!’]; we have been expected to kowtow to our landlords, and not only to them, but to all their agents, friends, and hangers-on; to stand hat in hand before their parsons, and before their solicitors, and before their stewards, and before their gardeners and their gamekeepers﻿—before their very grooms! I deeply regret to say﻿—the truth is forced from me﻿—gentlemen, I deeply regret to own to you that a very large proportion of farmers have consented to this kowtowing, this hat-touching, this contemptible humility. [Yells from the tenant-farmers, who made an effort to tear Barnard from the platform, but were pulled back by the opposition: fighting and hard blows exchanged; at length comparative quiet.] The very memory of it fills me with disgust; such servility has probably never been equalled on the part of free men﻿—such servility as that exhibited by the mass of farmers to their landlord’s circle, down to his very gardener! But why was there this servility? Does anyone suppose that farmers humiliated themselves in this manner of their own free will? No, indeed. The guilt﻿—for it is nothing less than guilt﻿—lies with the landlords, who, through their agents, forced us to this infamy. [Hear, hear! from the Opposition; cheers and counter-cheers.] I say “guilt,” because it is a criminal thing to force a man to part with his own self-respect. [Cheers and uproar.] Either bow the knee and touch the hat﻿—either do as we bid you, vote as we please, give up your very conscience﻿—either bow the knee and touch your hat or leave your farm. [‘Shame!’ cheers and yelling.] We have been asked by a clergyman in an eloquent speech to acknowledge the advantages we have derived from a landlord. I ask you again whether you think we have reason to be grateful? [‘No, no!’ cheers; hoo-hooing from the tenant-farmers.] Gentlemen, I cannot express my astonishment that a member of a Church which professes to hold a falsehood as an abomination [cheers] can have the cool assurance to stand here in the light of day and deliver statements so absolutely at variance with fact. [Agitation on the platform; Robert Godwin held back by the solicitor.] I tell you﻿—and you are, most of you, aware of the fact yourselves﻿—that there does not exist a race of free men on the face of the earth who have been so completely under the thumb as farmers. There are many tenants of Mr. Cornleigh’s here this afternoon. There is not one of these who would dare, were voting not now secret under the Ballot Act, to vote contrary to Mr. Cornleigh’s wishes. [Uproar﻿—savage blows exchanged; Robert Godwin seizes Martial by the shoulder; excited cries, “Let him alone﻿—let him speak!” Martial shakes Robert off roughly.] You see how much liberty﻿—you see we should not be allowed even to speak! [Cheers.] Till the Ballot Act was passed not a farmer dared to vote contrary to his landlord’s opinion; I warn you all that the Ballot Act is not perfect; the secrets of voting are allowed to leak out, and pressure is still put on. I warn you of this! I say that the man who discloses the secret of another man’s vote, deserves as severe a punishment as is awarded to perjury. [Hear, hear! from the opposition; uproar from the tenant-farmers.] We hear very much nowadays of this or that landlord having reduced rent, or having returned ten, twenty, or thirty percent, at audit. This is generous indeed, is it not? For the very same land has fallen in value fifty percent.﻿—﻿an acre that was worth £70 is now hardly worth £35, and in fact you cannot get a purchaser at all. What better proof could there be that the letting value must have depreciated equally? We know that the trade and commerce of this country are declining; it is traced to the depression of farming, and who is responsible for the depression of farming? [Shouts of ‘Cornleigh, Cornleigh!’] Now let us kowtow and bend the knee and touch the hat to our landlords’ grooms and gardeners, stewards, solicitors, agents, and sycophants. [Uproar.] We hear now of landlords seeking tenants; using every blandishment, offering every advantage﻿—even the shooting﻿—fancy, permission to shoot!﻿—lowering rents, and doing everything possible to attract tenants now they find their rent-rolls diminishing and their cash disappearing. Was there ever anything more despicable? To grind us and oppress us, to insult us and ride over us in their time of prosperity; and now to fawn on us and treat us as equals, to beckon to us, and to hope to get over us with such manifestations of affection! [Cheers from the opposition; groans from the tenant-farmers.] The whole thing is a farce, a disgraceful farce and national shame [cheers, met with frantic yelling from the farmers]; a disgraceful farce﻿—I am disgusted with it﻿—I see you are disgusted with it﻿—every man of commonsense in the country is disgusted with it. There never will be any more prosperity in English agriculture till the entire system is revised; till a man can cultivate the land free from vexatious hindrances, medieval hindrances, superstitious hindrances, and burdens such as tithes, ordinary and extraordinary; till there be nothing to contend against but the seasons and the honest competition of the United States. I am thankful to say I have done with it. To me it is not so serious a matter as it is to many. I am young; I can work [cheers from the opposition]; if need be, I can emigrate to those United States. But it is a bitter thing to older men thus forced from their homesteads. To me, too, it will be a bitter thing to quit the old home where I was born, where my father lived, where my grandfather lived, with which all my associations are bound up; but there will be one great compensation for me﻿—from this afternoon I have done with the landlord’s agent; I have done with the steward, with the solicitor, with the parson, with the gardener and the gamekeeper; I have done with the groom, and the whole circle of despicable sycophants!”
+Tremendous cheering and groaning, in the midst of which Martial got off the platform into the crowd. Felise drew her breath, for to her it seemed that in the surging mass he was knocked to and fro like a tennis-ball. The opposition helped him towards the door; the tenant-farmers pushed and struggled and struck to crush him, hooting their loudest at the man who had expressed the very thoughts in their own hearts. He got out at last without hurt, having lost his hat; his coat, having been torn open violently, was split. At the foot of the gallery staircase he found Mr. Goring and Felise; he had to buy a new hat before they started for Beechknoll. The meeting continued for some time, and several speeches were made; but the testimonial was declared to be voted unanimously.
+“It is the first time the truth has been spoken in Maasbury since﻿—since the Crusades,” said Mr. Goring, as they drove homewards. “Did you notice Cornleigh?”
+“I never thought of him﻿—personally,” said Martial. “It was the whole system I thought of.”
+“Well, there he sat demurely all the time, with that faint scarce perceptible smile on his face. I wonder whether it is conceit or stupidity﻿—his hands folded, and looking down in the same innocent manner as if it did not concern him in the least?”
+“Are you quite sure you are not hurt?” said Felise.
+“My shoulder is bruised a little﻿—nothing else.”
+Presently they saw in the distance the village church by which Mary Shaw was buried.
+“Could there be anything more grotesque﻿—more hideous in its mockery?” said Mr. Goring, “than to hang up pictures in cottages, and Mary lying there for want of a home?”
+
+===Chinese===
+
+「诸位先生，」马夏尔用发颤的声音说，神经质地绞着手里的纸片，「这张纸塞到我手里，实在大大违背我的本意〔大声点！〕——大大违背我的本意。〔那就扔掉它！〕上面写着要我附议这项决议的措辞。可我实在觉得——我不愿意——我的处境很尴尬〔回家睡觉去吧！〕，诸位必须明白。〔呀！张开嘴，〕反对派里有人喊。好哇，好哇！「让他说！公道——公道！」租地农场主们喊。那么，我的私见不是——不是——我〔好哇，好哇！——呼，呼！「你怎么不直说？」〕那我就直说，诸位先生，」马夏尔涨红了脸，火气上来压过了紧张，「我就照那位先生劝的办，有什么说什么，这毕竟是上策。我们方才听了一篇冗长的、想必得称之为雄辩的演说〔好，好！〕，它的大意是说康利先生对我们关怀备至，我们大家——尤其像我这样的务农人——从中受益无穷〔好哇，好哇！——租地农场主们喊〕。诸位想必都知道我是个庄稼人。现在我给大家一桩事实——不是演说，是事实——权作那篇雄辩演说的实证评注。〔好哇，好哇！——租地农场主们喊〕诸位先生，今天下午走进这个大厅之前，我寄出了一封信，正式声明我打算——我不得不——放弃我的农场〔全场震动〕，接下来自然就是拍卖我的牲畜和家什。诸位先生，我破产了。诸位先生，我估计到拍卖那天，我剩不下五十镑。请大家把这话当作方才那篇雄辩演说的实证评注，照单收下。〔好，好！——反对派欢呼；租地农场主死一般寂静；讲台上窃窃私语。〕诸位现在该明白，我为什么不肯附议一项我凭良心无法赞同的决议了。〔好，好！——反对派欢呼。〕可它既然硬塞给了我，我就有权把话说透。〔说下去——说下去！——好啊！〕反对派掌声雷动；租地农场主死一般沉寂；讲台上一阵慌乱。我们方才听到的这篇雄辩演说，由一位靠豢养谎言吃饭的人讲给诸位听——合宜——相称——再合适不过〔反对派欢呼〕——由一位靠维持教会那头巨大章鱼吃饭的人——那头章鱼用无数吸盘把土地的膏血吸干。教会拿什一税取走我们的血肉，又雄辩地支持用地租取走我们血肉的地主，这真是合宜，真是相称。〔反对派狂热的掌声；租地农场主的嘘声与吼叫；又一次朝讲台猛冲；混战；罗伯特·戈德温同那位律师、康利的提词人紧急商议。〕诸位先生，多年来我们因种种原因承受着沉重亏损，这些原因可归为两类：第一类里最显眼的是恶年的天时和美国的巨大竞争；这些没有谁该负责，我不怪罪任何人。第二类加深萧条的原因里，最扎眼的是年景好的年头我们被迫缴纳的高得离谱的地租。最扎眼的是丰年荒年一样都得缴给教会的什一税。这两项加在一起，超过了竞争和天灾的总和。年景好时，地主从我们身上拧走最后一个先令，弄得我们无法为将来攒下储蓄。荒年一到，我们手里没有半点储备抵挡。迟了，太迟了，地主总算略微减了租，可这救济来得太晚；本就微薄，又是吝啬给的，太晚了。〔好，好！反对派喊。〕可地主纵然终于——在不可抗拒的压力之下，请记住，是压力之下，不是出于什么仁心——纵然终于减了租，教会可没有减它的租。没有，一便士也没减——一便士也没减——收了佃户们历年多少捐输、多少道义上和力量上的支持之后——在我们困厄之时，这个满口爱人如己的教会，一文未减，反而从我们胁下割走了它那一磅肉。〔反对派的呐喊；租地农场主的呐喊，一片无法形容的大乱。罗伯特·戈德温上前把手搭上马夏尔的肩，却被康利的律师拉了回去。〕我再说一遍，它那一磅肉；因为我认得一些人，拖家带口的人，儿女一天天长大的人，还有小孩子的人，他们先是被迫让自己和孩子半饥半饱，末了一文不名地被赶到世上讨生活。请问，我们该感恩吗？〔大乱，武斗。租地农场主喊：「把他拽下来！」反对派喊：「说下去！」〕诸位先生，我毫不犹豫地断言，这整个制度是一场残忍的闹剧。〔「把他拽下来！」佃户们喊。〕在一次次公宴和集会上，我们常常、太常常听人站起来发表雄辩的演说，把种种仁德都归到我们的地主和地主的代理人头上。〔「罗伯特·戈德温！」呼，呼，呼！反对派喊。〕真相，正如我们都知道的，恰恰相反。我们忠于他们，回报我们的却是压榨，而且我还要说，他们还千方百计地羞辱我们。我们连狗都不如〔「把他拽下来！」租地农场主喊〕；他们要我们脱帽哈腰〔嘘，嘘！租地农场主发嘘声；「让他说！」「公道！公道！」反对派喊〕；他们要我们低眉顺眼，被人看上一眼就感激涕零，像一条你伸手拍拍的狗〔呼，呼，呼！租地农场主喊。反对派怒吼：「让他说话，不然我们把台上的人全赶下去！」〕；他们要我们向地主磕头，不但向地主，还向他全部的代理人、朋友和食客；要我们在他们的牧师面前、他们的律师面前、他们的管家面前、他们的园丁和猎场看守面前——就在他们的马夫面前！——脱帽侍立。我沉痛地说——实情逼着我说——诸位先生，我沉痛地向诸位承认：很大一部分庄稼人竟甘心了这磕头，这脱帽，这可鄙的卑顺。〔租地农场主的吼叫，他们奋力要把巴纳德从台上扯下来，却被反对派拉了回去：武斗，狠拳相向；末了才大致平静。〕单单回想起这些我就作呕；自由人身上这样的奴性，恐怕史所未见——庄稼人这一大群人对地主一党的卑顺，一直卑顺到他的园丁！可为什么会有这奴性？谁以为庄稼人是自愿这样作践自己？不，绝不是。罪——这实在是罪——在地主们，是他们通过代理人逼我们落到这步丑恶。〔好，好！反对派喊；欢呼对欢呼。〕我说「罪」，因为逼一个人交出自己的自尊，是一桩罪。〔欢呼与大乱。〕要么屈膝脱帽——要么照我们吩咐的做，照我们中意的投，连良心也交出来——要么屈膝脱帽，要么滚出你的农场。〔「无耻！」欢呼与喊叫。〕一位牧师在一篇雄辩的演说里请我们承认从地主那里得了好处。我再问诸位一遍：诸位以为我们有理由感恩吗？〔「不，不！」欢呼声；租地农场主一片嘘声。〕诸位先生，我真无法表达我的惊异：一个属于口称以谎言为可憎的教会的人〔欢呼〕，竟有这副冷静的胆量，光天化日之下站在这里，说出同事实截然相反的话来。〔讲台上一阵骚动；罗伯特·戈德温被律师拦住。〕我告诉诸位——诸位多半自己都清楚——普天之下，再没有哪一个自由人的族群，像庄稼人这样彻底捏在人家手心里。今天下午在场的就有许多康利先生的佃户。倘若今天投票还不是《投票法案》下的秘密投票，这些人里没有一个敢投违背康利先生意愿的票。〔大乱——野蛮的拳脚相向；罗伯特·戈德温一把抓住马夏尔的肩膀；激愤的喊声，「放开他——让他说！」马夏尔粗暴地甩开了罗伯特。〕诸位看见了，我们的自由有多少——诸位看见了，我们连说话都不被容许！〔欢呼。〕《投票法案》通过之前，没有一个庄稼人敢违背地主的意思投票；我警告诸位，《投票法案》并不完善；投票的秘密照样有人让它泄漏，压力照样在施加。我警告诸位！我说，泄露他人投票秘密的人，该受伪证罪同样的重罚。〔好，好！反对派喊；租地农场主大乱。〕如今我们听多了这个地主减租、那个地主在结账时退一成两成三成的话。真是大方极了，不是吗？要知道同一样的地，价值已经跌了五成——先前值七十镑一英亩的，如今值不到三十五镑，而且事实上根本找不到买主。还有什么比这更能证明租价必定也同等地跌了？我们知道本国的商业正在衰退；根源追到农业的萧条上，那么谁该对农业萧条负责？〔「康利！康利！」的呐喊。〕来吧，让我们向地主们的马夫和园丁、管家、律师、代理人和帮闲磕头、屈膝、脱帽。〔大乱。〕如今又听说地主们四处找佃户；好话说尽，好处给尽——连打猎都给——想想吧，准你打猎！——减租，千方百计招揽佃户，只因他们见租折日薄、现钱外流。还有比这更下贱的吗？年景好时压榨我们、欺侮我们、侮辱我们、骑在我们头上；如今却向我们献媚，把我们当平辈相待，向我们招手，指望靠这点亲热的表示把我们哄回去！〔反对派欢呼；租地农场主一片嗟叹。〕这整个是一场闹剧，一场丢人的闹剧，一国之耻〔欢呼，招来农场主们狂怒的喊叫〕；一场丢人的闹剧——我恶心透了——我看诸位也恶心透了——全国凡是有点常识的人都恶心透了。英国的农业永远不会再有兴旺之日，除非整个制度得到通盘的改造；除非一个人耕种土地时能摆脱种种恼人的、中世纪的、迷信的障碍和捐税，如什一税，寻常的、非常的，一概摆脱；除非要对付的只剩天时和合众国堂堂正正的竞争。谢天谢地，我已经脱身了。这对我，不比对许多人那样了不得。我还年轻；我还能干活〔反对派欢呼〕；不得已时，我还能移居合众国。可对年长的人，这样被赶出家园是锥心之事。对我来说，离开这出生的老屋——我父亲住过的、我祖父住过的、我一生情缘所系的老屋——也是锥心之事；但我有一桩大大的补偿——从今天下午起，我同地主的代理人一刀两断；同管家一刀两断，同律师、同牧师、同园丁、同猎场看守一刀两断；同马夫，同那一整圈可鄙的帮闲，一刀两断！」
+震耳的欢呼与嗟叹声中，马夏尔下了讲台，走进人群。费丽丝倒吸一口气——在她眼里，他在汹涌的人潮里像只网球被颠来簸去。反对派护着他往门口去；租地农场主们推的推、挤的挤、打的打，要碾碎他，朝这个说出了他们心底话的人拼命喝倒彩。他终于毫发无伤地挤了出来，帽子丢了，外衣被狠狠扯开，撕了道口子。在楼廊楼梯脚下，他找到了戈林先生和费丽丝；动身回比奇诺尔之前，他得先买顶新帽子。会又开了好一阵，又有几个人演说；但赠礼还是被宣布一致通过。
+「这是自打——自打十字军东征以来，头一回有人在马斯伯里说真话，」驱车回家的路上，戈林先生说。「你留意康利了吗？」
+「我没想过他——没想过他这个人，」马夏尔说。「我想的是整个制度。」
+「嘿，他倒从头到尾端端正正坐在那儿，脸上挂着那一丝几乎看不出的笑。不知那是自负还是愚蠢——双手叠着，眼神无辜地朝下望，仿佛这事同他毫不相干？」
+「你真没伤着吗？」费丽丝说。
+「肩膀上擦青了一块——别处没有。」
+不多时，他们望见了远处那座乡村教堂，玛丽·肖就葬在教堂近旁。
+「还有比这更荒诞——更丑恶得近于嘲弄的吗？」戈林先生说，「一面要在村舍里挂画，一面玛丽却因为没有个家，躺在了那儿？」
+
+### XXV / 二十五
+===Original===
+
+A few days afterwards Felise started early in the morning to meet Martial. She was half an hour before the usual time; she was restless and anxious, and could not wait. There was no definite cause for her anxiety﻿—it was a vague feeling of uneasiness, traceable in a great measure to the unhappy death of Mary. By that sudden loss her confidence in the future had been shaken.
+Till some sharp sorrow comes we look forward frankly, and never question the certainty that tomorrow will bring the same settled and pleasant circumstances which surround us today.
+Her confidence in the future was shaken. Martial was hers now﻿—but tomorrow?
+Mary had only left the house an hour, when under the uncontrollable impulse of her secret unhappiness she leaped into the mill-pool.
+Felise could not bear Martial to be away from her; so long as he was near, her heart was at peace; the instant he was gone, her uneasiness returned. She could not wait till the usual time, but started too soon.
+There was also the thought that now Martial had given up his farm, in a little while he would leave his house, and would perhaps go from her for months﻿—no one could say for how long.
+The brook by which she walked flowed on through the meadow, now with its waters level with the sward, now deep between steep banks where the current had worn away the earth. Sometimes a blackbird rushed out from under a hawthorn-bush at her approach; the blackbird loves the water always, and most of all in the warm August days. Now and again the breeze rustled the green flags, tipped with brown, and the tall reeds in the corner seemed to advance and step towards her as they bowed. Felise walked musing by the brook, dreaming in the sunshine, through the shadow of the willows and alders, by the purple loosestrife lifting its spires almost to her hand, by the green rushes where the furrow came to the stream.
+Far, far up in the azure there were thin wisps of white cloud idling motionless in the air, flecks such as a painter might throw from his brush; and between them yet more faint and extended webs of vapour. It was hardly cloud﻿—it was thistledown cloud﻿—so fine, delicate, and vanishing, the eye could scarcely trace the lines and pencilling on the sky.
+Less brilliantly white because it passed through these, the sunshine fell softly upon the aftermath﻿—on the short grass; and in the brook, looking down from the high bank, she saw the image of the sun, shorn of his dazzling rays, reflected in the water.
+The heat was not so overwhelming, the light not so fiery and white-hot; the breeze which blew at times came almost cool, and the rustling of the flags sounded dreamily. A softness and repose had settled on the aftermath and on the stubble; there was haze in the distance, and the masses of elm foliage were rounded and smooth.
+The cawing of the rooks going over scarce disturbed the silence of the morning; there was a tone of complacent rest in their calls to each other. Nothing was quick or suggested haste but the *hist-hist* of a wood-pigeon’s wings cleaving the air with vehement strokes.
+Flags and tall grasses and green things, growing down to the water’s edge and encroaching on the bank, hid the forget-me-nots under their tangled cover.
+Once again the shadow was idle on the dial; Time was idle, drowsy in summer indolence.
+Away in the stubble women were gleaning, gathering ears of wheat from among the streaked convolvulus and the pale field veronica. A sound of pastoral things stays in the word “gleaning;” yet It is the most aching of labours﻿—stoop, stoop, stoop. They laboured and sought the ears of wheat while the summer was slumbering around them.
+Love lingered by the brook and watched the running water, touching the reeds and letting them slip through the fingers, pausing to gather a flower, and then in the act sparing it. Let it bloom; do not injure a flower; let it stay in the sunshine by the running stream.
+All things seem possible in the open air.
+By the water some part of her old faith returned to her. The voice of the sunshine was hope; in the breeze there was a soothing reassurance; a swallow flew before her, following the winding brook low over the sward, and thought shot forward swifter than he.
+There are moments when the earth is so beautiful that sorrow seems a dream. It cannot be﻿—it is not real, this regret; we have fancied it, or surely the sun would not shine, the water sparkle like this. To the beautiful, sadness is unknown﻿—it is not in its sphere; is this why we instinctively cling to loveliness?
+He had said that he could not love her; yet by the running water, in the soft light of the cloud-shaded sunshine, she felt that it was not true: he would love her, he must love. Some day he must love her.
+So by the stream and through the woodlands Felise came to the old barn, and sat down under the chestnut-tree. A jackdaw flew from it, calling *jack-jack-daw* as he passed over the ridge of yellow-red tiles. In a minute or two she got up﻿—she had sat down opposite the cavernous space where the doors of the barn had been﻿—and went round the tree and sat down so as to have it between her and the barn. Either there had been some slight scarce perceptible movement of something in the barn, or the shadow had deepened, or her imagination, more nervous than usual, fancied it. Of course it was nothing﻿—she would have laughed at the idea of the barn being haunted; yet she went round and sat down behind the chestnut.
+Almost immediately a hand was placed on her shoulder; she started, and, as happens in sudden alarm, her lips parted. Before she could cry out a handkerchief was thrust between her teeth, choking the sound in her throat. A loop of stout cord descended round her shoulders and was drawn tight effectually pinioning her arms. Savage force was used to throw her on the ground, and the cord rapidly wound round and round her body to her ankles till she lay swathed in rope. So swiftly was it done that she was helpless before she recognised Robert Godwin.
+He knew her strength; it would have been difficult even for him, powerful as he was, to have mastered her in fair wrestling: at least it would have taken time﻿—there would have been a struggle.
+But the sudden gag in her mouth not only prevented her crying out, it seemed for the moment to stop her breath; she was, too, sitting down, a position unfavourable to effort. The loop of rope fastened her arms; she was thrown and bound, at his mercy.
+Roughly turning her over and over to wind the cord about her, he had not recked that her beautiful face must touch the earth. Now she lay as he had left her on her back, extended at full length; there were marks where a root had pressed into the soft cheek, and a dry leaf adhered to her forehead. Her hat had fallen off﻿—her head was bare.
+From below the shoulder to her ankles she was wrapped in a spiral of rope, preventing all movement of her limbs; she could lift her head, her limbs were powerless.
+An undulation﻿—a wave of muscular exertion went along her form; with all her strength she strove to burst the cords. They would not yield; her breast heaved﻿—her torso seemed to enlarge as she inflated her chest, and setting her shoulders firmly, arched her back and lifted herself, suspended between the neck and the feet. Twice the undulation passed along her form﻿—twice she raised herself on her neck and heels, the body suspended between﻿—arched﻿—and with her limbs pressed outwards against her bonds. All the strength of her beautiful torso﻿—all the strength inhaled upon the hills﻿—was put forth in those great efforts; the rope stretched, but would not give way. Then she lay still and looked up at Godwin.
+His face, usually so black, was blanched to a ghastly paleness﻿—a paleness behind which the dark and sombre expression still remained. Without a word he rushed inside the barn and brought out Ruy, who had been tethered to the broken plough inside.
+The reflex action﻿—the brooding﻿—had done this. It was his duty to punish her.
+The evil thought had grown in his mind﻿—all her conduct had strengthened his belief that she was Martial’s mistress.
+His unapproachable idol had degraded herself﻿—she must be punished﻿—her beauty must be broken as idols were broken. Not in revenge for her loving another, but because she had destroyed her ideal self. She was guilty of crime against herself, and that beauty which she had debased must be ground out of her face forever with Ruy’s iron hoof.
+Her lover’s horse﻿—the horse she had fed and petted; yes, under Ruy’s hoof her beauty should perish. One stamp of that hoof and the lovely mould of her features would become indistinguishable. To kill her was nothing; he did not intend that, but that she should live in her crushed shame.
+There could have been no more distinct proof of his insanity than his thinking to break the mould without inflicting death, for Ruy’s weight would press down the very brain.
+For this chance he had watched morning after morning; but Martial had come too soon, or she had sat looking towards his place of ambush﻿—some little circumstance had delayed him. It was his or Ruy’s movements in the shadow that Felise had seen.
+Holding the bridle, he stood a moment and looked down upon the captive.
+One glance of intolerable indignation shot from her eyes; then she lifted her head and looked towards the wood﻿—looking for Martial.
+He understood, and drew Ruy forward; the horse hesitated to advance, seeing her on the ground almost under him. At the trampling of his hoofs she turned her head again, and comprehended what Godwin intended to do. Her features flushed﻿—it was the suppression of the cry which her gagged lips endeavoured to utter.
+Godwin pulled at the bridle. Ruy came up till his hoof cut the sward within a few inches of her ear, but would not step farther. Godwin struggled with the horse and tugged at the bridle. Ruy drew back; for the third time the man conquered and dragged him to her.
+In that moment the undulation passed along her form, and she struggled to roll over﻿—to shield her face, to turn it to the ground. Godwin put his foot upon her chest, and pressing firmly prevented her. Dragging at the bridle he had aroused Ruy’s temper; Ruy jerked his head and would not come. Godwin paused and took out his pocketknife, intending to stab the horse and drive him by sudden pain over her.
+His foot pressed heavily on her chest.
+She raised her head; she saw a quick something pass through the air; it was in itself invisible, yet something passed; there was a sharp report, and she fainted.
+The bullet struck Ruy by the temple; he staggered back, reared, and fell over on his side. By main strength Martial dragged Felise away along the ground, lest the last plunging kicks of the horse should strike her; but Ruy did not turn after he fell﻿—he was dead almost instantly. Robert had rushed from the spot at the sound of the rifle.
+The little Lancaster oval-bore from which the shot had been fired lay among the thistles at the edge of the copse where Martial had dropped it. Emerging from the wood as he came to meet Felise, he saw Godwin’s foot upon her breast and the horse angrily jerking at his bridle. A shout died on his lips, and the rifle came up to his shoulder. As Robert took out his knife the tube was levelled, and in another instant the ball would have crashed through his brain. But Martial’s good genius, at the instant his finger felt the trigger, caused him to change his aim from the man to the horse; the tube scarcely moved a quarter of an inch, but that quarter of an inch made the entire difference.
+In after-days he shuddered at the recollection that in his anger and fear for Felise he might have shot Godwin; the deed might be justifiable, still it would have been homicide, and a weight on his mind for years. The mere change of his thought﻿—a change effected in the hundredth part of a second﻿—had saved him from this.
+He cut the rope; he lifted her head; he called upon her name. His kisses fell fast on her lips, and under those kisses she awoke to the consciousness of a stream of incoherent words full of one meaning﻿—love. Passion poured upon her﻿—a flood of love fell upon her heart. His trembling arms held her to his breast, his eyes swam with tears; she knew that he loved her, and her joy was supreme.
+
+===Chinese===
+
+几天后，一天清晨，费丽丝（Felise）早早动身去接马夏尔（Martial）。比平常的时辰早了半个钟头；她心神不定、焦灼难安，等不下去。这焦灼说不出个确切的缘由——只是一种含糊的不安，细究起来，大半是因为玛丽的不幸亡故。那场骤然的丧失，把她对将来的信心动摇了。
+在没有遭逢利刃般的哀痛之前，我们总是坦然向前望，从不怀疑：明天自会带来今日环绕着我们的这份安稳与和乐。
+她对将来的信心动摇了。马夏尔如今是她的——可明天呢？
+玛丽离开家门不过一个钟头，便在隐秘愁苦那不可遏制的冲动里，纵身跳进了磨坊水池。
+费丽丝受不得马夏尔离开身边；只要他在近处，她的心便安宁；他一走，不安立刻回来。她等不到惯常的时辰，动身动得太早了。
+还有一层想头：马夏尔既然已经退了农场，不久便要离开他的房子，也许要离开她好几个月——多久，谁也说不上。
+她沿溪而行，溪水穿过草场，一时漫得同草皮齐平，一时又深深夹在被水流掏空的陡岸之间。她走近时，乌鸫有时从山楂丛下扑棱而出；乌鸫素来恋水，暖和的八月里恋得最甚。风时不时把尖上带褐的绿菖蒲吹得沙沙响，拐角里的高苇一低头，仿佛朝她迎前一步。费丽丝沿溪想着心事，在阳光里做梦，穿过柳树和桤木的浓荫，走过几乎递到她手边的紫色千屈菜的花穗，走过犁沟尽头衔接溪流的绿油油的灯心草。
+极高极高的碧空里，几缕薄薄的白云闲悬不动，像画家随手从笔端甩上去的几点；云与云之间，还有更淡、更散的水汽织成的网。那几乎算不上云——那是蓟絮般的云——这样细，这样轻，这样转瞬即逝，眼睛几乎描不出它们在天上画下的线条与笔痕。
+因为穿过这层薄絮，日光不再那样白得耀眼，柔柔地落在再生草上——落在短短的草上；从高岸上俯望，她看见溪水里映着太阳的影子，耀眼的光芒剥去了。
+热不再那样逼人，光不再那样灼白；时时拂来的风已近于凉，菖蒲的沙沙声听来恍恍惚惚。一种柔软、一种安歇落在了再生草和麦茬地上；远处浮着霭，榆树的团团叶冠浑圆而光润。
+白嘴鸦呱呱地掠过，几乎搅不破清晨的寂静；它们彼此的呼应里，带着一种志得意满的安闲。只有斑鸠双翅奋力劈开空气的那阵「飒飒——飒飒」，才显得急促，透着匆促。
+菖蒲、高草和种种绿意，一路长到水边、侵占上岸来，把勿忘我掩在了它们纷披的荫盖底下。
+日晷上的影子又闲着不动了；时光闲着，在夏日的慵懒里打着盹。
+远处麦茬地里，妇人们正拾穗，从条纹的旋花和浅色的田野婆婆纳中间捡拾麦穗。「拾穗」这个词里留着田园牧歌的余音；可它是最折磨人的苦工——弯腰，弯腰，弯腰。夏天在她们四周沉睡，她们却弯着腰、寻着麦穗地劳作。
+爱在溪畔流连，望着流水，抚一抚芦苇，任它们从指间滑走，停下来要摘一朵花，摘到一半又罢手。让它开吧；不要伤一朵花；让它留在奔流的溪水边的阳光里。
+在露天里，样样事都显得可能。
+到了水边，她旧日的信心回来了一部分。阳光的声音就是希望；风里有一种抚慰的宽心；一只燕子飞在她前头，顺着蜿蜒的溪谷低低掠过草地，而思绪比它窜得更快。
+有些时刻，大地美得让哀愁都像一场梦。不可能是真的——这遗憾不是真的；是我们自己想出来的，要不然太阳怎么会这样照耀，水怎么会这样闪光。在美里面，悲哀是无从知晓的——它不属那个境界；莫非正为这个，我们才本能地依恋着美？
+他说过他不会爱她；可是在流水边，在薄云筛过的柔和日光里，她觉得那不是真的：他会爱她的，他必定会爱。总有一天，他必定会爱她。
+就这样，沿着溪流、穿过树林，费丽丝来到老谷仓，在栗树下坐了。一只寒鸦从树上飞起，掠过黄红色的屋脊，一路「啾——啾——啾」地叫。过了一两分钟她站起身——她方才正对着原先安谷仓大门的那个洞穴般的大口坐着——绕到树后头，拣了个树身隔在她和谷仓之间的位置坐下。或是仓里有什么东西轻轻动了一动、几乎察觉不到，或是影子深了一层，或是她那比平日更紧张的想象生出来的幻象。当然什么也没有——若说谷仓闹鬼，她只会一笑置之；可她还是绕过去，坐在了栗树背后。
+几乎同时，一只手按上了她的肩头；她惊得一颤，人在骤然惊吓里嘴唇总会张开。不等她喊出声，一方手帕便塞进了齿间，把声音堵死在喉咙里。一个粗绳圈从肩上罩下来，勒紧，把她的双臂牢牢缚住。一股蛮力把她掼倒在地，绳子飞快地绕着她一圈又一圈，从身子缠到脚踝，直缠得她整个儿裹在绳里。这一切快得她还没认出是罗伯特·戈德温（Robert Godwin），人已经动弹不得了。
+他知道她的力气；纵然他那样有力气，要凭光明正大的角力降住她，也不容易：至少要费些时候——总有一场搏斗。
+可那一下突如其来的堵嘴，不但封住了她的喊声，一时竟像断了她的呼吸；何况她是坐着的，那个姿势使不上劲。绳圈锁死了她的双臂；她被掼倒、被捆住，任凭他摆布。
+为了绕绳，他把她一滚再滚地翻过来，全不顾她那张美丽的脸必得贴着泥土。此刻她仰面躺在他撂下她的地方，身子挺得笔直；软软的脸颊上压出了树根的印子，一片枯叶粘在额头上。帽子掉了——她的头裸露着。
+从肩下到脚踝，她裹在一螺旋的绳子里，四肢全动不得；她抬得起头，四肢却使不上分毫力气。
+一阵起伏——一股肌肉发力的波涛顺着她的身躯滚过；她用尽全身的力气要崩断绳索。绳索纹丝不让；她的胸膛剧烈起伏——吸气时上身仿佛涨大了，她把肩膀撑稳，弓起背脊，把自己拱起来，悬在颈项和脚跟之间。这股力浪两次滚过她的身躯——两次她以颈和踵撑地，身子悬在中间——弓着——四肢抵着绳结向外撑。她那美丽上身里的全部力气——在山冈上吸进胸中的全部力气——都在这几下里使尽了；绳子绷紧了，却不肯断。她便躺着不动，仰望戈德温。
+他的脸，平日那样黑，此刻白得像纸——一层死白，白底下那副阴沉幽暗的神色依然在。他一言不发，冲进谷仓，牵出了鲁伊（Ruy）——马一直拴在里面那架破犁上。
+是那反向的冲动——那日复一日的苦思冥想——干下了这个。惩罚她，是他的本分。
+恶念在他心里长成了——她的一举一动，都坐实了他的信念：她是马夏尔的情妇。
+他那高不可攀的偶像自甘堕落了——她必须受罚——她的美必须像砸偶像那样砸碎。不是报复她爱了别人，而是因为她毁掉了自己理想的本相。她对自己犯了罪，她玷污了的这张美，必须用鲁伊的铁蹄，从她脸上永远碾灭。
+她爱人的马——她喂过、宠过的那匹马；对，就在鲁伊的蹄下，她的美当归于消灭。那蹄子落一下，她眉目那可爱的模子便再也辨不出来。杀了她倒不算什么；他不想那样——他要她活在她被碾碎的耻辱里。
+他自以为砸碎这副模子又能不致死命，这便是他神智失常最明白的证据——鲁伊的分量会把脑浆都压塌。
+为着这个机会，他一天一个清晨地守；可马夏尔来得太早，或是她坐的方向正对着他埋伏的地方——总有这样那样的细枝末节把他耽搁了。费丽丝先前看见的，正是他或鲁伊在暗处的动静。
+他攥着缰绳，站了片刻，低头看这被缚的人。
+她眼里射出不堪忍受的一瞥怒火；随即她抬起头，朝树林那边望去——她在找马夏尔。
+他懂了，牵鲁伊上前；那马见她躺在自己蹄下，踟蹰不肯进。蹄声橐橐，她回过头，明白了戈德温要干什么。她满脸涨红——那是被堵住的嘴拼命要喊、却喊不出的一声哀号。
+戈德温拽缰绳。鲁伊挨到蹄子切进草皮、离她耳朵不过几寸的地方，说什么也不再往前。戈德温同马较劲，死拽缰绳。鲁伊直往后缩；那人第三次制住它，把它硬拖到她跟前。
+就在这一瞬，那股力浪又滚过她的身躯，她拼命要翻滚——要护住脸，把脸转向地面。戈德温一只脚踏上她的胸口，牢牢踩住，不叫她动。他拽缰绳拽得鲁伊起了性子；鲁伊甩着头，死活不来。戈德温顿了顿，掏出随身的小刀——要用突然的剧痛刺它上前，逼它从她身上踏过去。
+他的脚沉沉压在她的胸口上。
+她抬起头；她看见有个疾快的东西穿过空气；那东西本身看不见，可有什么过去了；一声尖锐的爆响，她晕了过去。
+子弹打中了鲁伊的太阳穴；它踉跄后退，人立起来，侧身倒下。马夏尔用尽气力把费丽丝连拖带拽弄离原地，怕马倒地前最后的乱踢伤着她；可鲁伊倒下后再没有动——它几乎当场就死了。枪声一响，罗伯特便从那地方逃走了。
+开枪的那支小小的兰开斯特椭圆膛线枪，躺在他撂下的矮林边蓟草丛里。他出林来接费丽丝，一眼看见戈德温的脚踏在她胸上，那匹马愤怒地甩着缰绳。一声呐喊死在他唇边，枪已抵上肩头。罗伯特掏刀的那一刻，枪口已对平了，再过一瞬，弹丸便要轰进他的脑颅。可就在指尖触到扳机的一刹那，马夏尔心底的善灵叫他挪了准头，从人挪到马；枪管不过移了四分之一英寸——就是这四分之一英寸，改换了整个结局。
+后来想起，他仍不寒而栗：那一瞬间他盛怒交惧，为着费丽丝，他本可能一枪打中戈德温；那一枪纵然情有可原，终究是杀了人，是他心上经年的重负。仅仅是一念之转——在百分之一秒里完成的一转——救了他。
+他割断绳子；托起她的头；一声声唤她的名字。他的吻急雨般落在她唇上，在那些吻里她醒了过来，听见一连串语无伦次的话，千言万语只有一个意思——爱。激情倾泻到她身上——一股爱的洪流浇上她的心。他颤抖的手臂把她搂进胸怀，他的眼里漫着泪；她知道他爱她了，她的欢喜无以复加。
 
 ### XXVI / 二十六
 ===Original===
@@ -4157,6 +4092,71 @@ When he thought he had primed the pistol he closed the pan, again put the muzzle
 自己的暴力偶然失手，给了他这一纸缓刑，戈德温在致命的决心上却没有半分动摇。他打开药锅，从背心口袋里一卷报纸包着的药里，倒进些新的火药。他用别针通净火门，又耐心地尽力把药粒塞进孔里，好叫火焰下一次能引着膛里的主装药。
 前些时候，他在马斯伯里一家铁器行买了两盎司散装的火药——贱价药，卖给人装鸟枪的那种；他不肯破费去买柯蒂斯—哈维的钻石粒。买的时候他自己也不很清楚，这药将来用在自己身上，还是马夏尔身上，还是两个一起。
 估摸着引药装好了，他合上药锅，又把枪口抵住胸膛，扣动扳机。子弹穿进他的心脏，他倒地死了；脸埋进草丛里一簇黄色的菌子，就那样静止了。
+
+### XXIX / 二十九
+===Original===
+
+He had not stayed to look at the stars, or to consider before his deed in the shadow of the chestnut tree. His purpose was death, and he had walked to it straight without looking to the right or to the left. The dim outline of the hills was nothing to him; he had seen in the hills nothing but mounds of chalk in life, why gaze at them on the eve of death? In the years of his life he had never lifted his eyes to the stars except to see if the sky was clear from cloud.
+There was no meaning to him in the stars, or in the hills, or in the sea whose long low surge beat the beach beyond them. The idea of immortality had never been grasped, nor the idea of anything beyond the material and tangible. It is questionable whether he had ever grasped even the idea of a gas, as it is invisible﻿—that which he could see and touch was all that Godwin knew.
+There are many who repeat words of the like import freely, and have no conception of their meaning any more than veritable parrots.
+Godwin was true to himself, and repeated no words the import of which he did not understand.
+He had been insane when he attacked Felise; he had been insane when he struggled so violently in the room at Beechknoll; but he was not insane at the moment of his death.
+The fit had passed from him, and he saw things clearly. As thunder dispels the heaviness of the atmosphere, so the sultry gloom of his brain had been dispelled by that vehement passage of hate and personal violence. His brooding burst out in uncontrollable action, and immediately afterwards his mind was relieved.
+He knew then that the last nine years of his life had been in vain; that he might as well have been dead those nine years; that he might as well have been dead from the very moment he beheld her, and his unattainable love began.
+How powerful, and yet how uncontrollable by ourselves, is the influence of our life upon the lives of others! To Robert Godwin the life﻿—the mere existence of Felise had been a terrible fate. For aught you can tell, your existence may be a fate to another﻿—another’s to you.
+From that instant he might as well have been dead, for his existence since had merely been an increasing madness of desire for the unattainable.
+If anyone could have argued with him and pointed out that however great his trouble now, in time﻿—slow time﻿—the trouble would wear away; in time﻿—slow time﻿—the memory itself would become dull and the vivid impressions fade; that he would come to live again, and to go about his duties as of old﻿—then Robert Godwin would have laughed in derision.
+He did not want his trouble to wear away, nor to return to his former self. So deep and so organic was the change produced by inalienable passion that his former condition before it commenced, even in his unhappiness, appeared to him worthless. He would not have returned to it if he could have done so.
+The moment he came to himself and saw how hopeless his life had been these nine years past, he was dead. The act had not been committed, but he was dead of intent. He saw that, according to the strict logic of his nature, he should have slain himself nine years since.
+The absence of imagination prevented him from amusing himself with possibilities of another life in another land, of finding a face some day in another country which might in part be to him as this one had been. This absence of imagination prevented him from seeing anything that was not immediately before him; it slew him, but it rendered him faithful to his passion and to himself in his death.
+His death atoned for nothing. The manner and the time of it were absolutely and purely selfish. He died for himself and for no other.
+It rendered no reparation﻿—even imaginary or sentimental﻿—for poor Mary Shaw; it had no appearance even of sacrifice for the sake of those whom he had so harshly treated; there was no redeeming regret. There was no nobility, however mistaken, nor elevation in it; with no thought of any other but himself he died, and it seemed to be no matter to the earth any more than the death of the horse beside which he lay.
+By-and-by the night-crows returned to the carcase of the horse in the moonbeams before the chestnut-tree.
+Godwin had left his papers in perfect order, notwithstanding the fact that he had done no pen-work for some time. They were all sorted and filed, and a memorandum had been drawn up stating where the money in hand was to be found, and directing the person who should be deputed for the purpose how to make up the accounts from the sorted papers. Not one sixpence of Cornleigh Cornleigh’s money was missing, so faithful a servant had he had. The mechanical precision with which this had been done was characteristic of the man.
+This was the writing which he had gone upstairs to do, as the constable said, quite quiet and like a lamb. It had occupied him﻿—with intervals of thought﻿—till dusk. He sat awhile after it was finished, then took one of the pistols from the attic where he had accidentally found them, and walked to the barn. As for the act, it scarcely took three minutes till he was stretched lifeless with his face crushing the yellow fungi.
+The silence about the chestnuts and the barn was unbroken till in the morning the rooks awoke in the wood on the hill and flew out over the fields.
+Godwin’s will had been drawn up years before; it left his property to his sister, with the strictest proviso that in case of her marriage the money should devolve upon her children. Beyond receiving the interest, her power over it was little. His estate, real and personal, was estimated at about twenty thousand pounds; an immense sum to be accumulated under such conditions, for sums must be measured by circumstances. That which is a trifle to the financial monarchs of London is a vast amount in the country. What grinding self-denial, what harsh economy to himself and others that twenty thousand pounds represented!
+When it became known in the morning that Godwin had destroyed himself, Mr. Goring and Martial reproached themselves for not at least having endeavoured to obtain his arrest. The circumstances of the assault on Felise, if sworn to before a magistrate, would have secured his detention, and might thus have saved his life.
+That they should have thought thus, again shows how little we understand even those who live close to us, and whose actions appear to give a clue to their minds. Had Robert Godwin been confined in a cell for a month, or six months, it would not have altered his purpose. At the first opportunity he would have carried out his determination. Martial had been eager to bring him to answer for his conduct, but Felise had begged so hard that if possible the matter might not be made public, he had submitted.
+Artistically speaking, Robert Godwin ought not to have committed suicide; he should have removed himself in some other way﻿—he might have gone off to America, or disappeared. He rather spoils the narrative, giving a cold deadly sensation to the finale; but he really could not help it﻿—it was his nature.
+Martial received a notification through Cornleigh’s solicitor, that if he would reconsider his resolution matters could be arranged for him. Either the Squire was advised to make friends with the enemy, or it was feared that Martial’s example might spread, and others leave. Too many had gone already. There seemed the greatest reluctance to part with a tenant, a state of sentiment which to the older farmers contrasted singularly with the treatment they had received a very few years ago.
+Rosa wrote him a letter repeating her noble offer; but despite these persuasions Martial remained unmoved, and took steps to leave the old place. Generous as Rosa’s offer was, he could not endure the idea of marrying with the aid of her money. Nothing could induce him to accept it; Rosa had not even this mournful pleasure.
+What he should do when the stock was sold, and he stepped for the last time over the threshold of the house his forefathers had dwelt in, Martial had but the vaguest idea. While he was considering one plan and another the thing was settled for him.
+A report of his speech at the Maasbury meeting got into the hands of his former London friends, who were so delighted with his independent spirit and opinions﻿—particularly as these chanced to fit their own﻿—that they sent for him to town. The former understanding was renewed, and the old quarrel forgotten. As the years had stolen on, the old folk too began to consider the end; they had no other natural heir but Martial, and with him personally had never disagreed.
+An allowance﻿—a very handsome one﻿—was offered to him; but he refused to accept it unless employed in some way. The upshot was he was engaged in the design department of the great firm of marine engineers in which his friends were the principals. Here his ingenious turn of mind soon found scope. His time was really his own, and he was naturally often at Beechknoll. His friends have given him to understand that at the next election, if it can be arranged, he will be put forward to contest Maasbury independently.
+Before the golden tints had faded from the trees, Felise and Martial were married.
+
+===Chinese===
+
+他没有停下来看星星，也没有在栗树荫下、举事之前细想。他的目的就是死，他径直朝它走去，目不斜视。山冈朦胧的轮廓于他什么也不是；活着的时候，他在山里只看见一堆堆白垩，临死的前夜又何必凝望它们？有生之年，他从不曾抬眼看星，除非为了看看天上有没有云。
+星辰于他没有意义，山冈没有，海也没有——海那长长的低浪，就在山外拍打着海滩。不朽这个观念，他从未抓住过；一切超乎物质、超乎可触之物的观念，他都没有抓住过。甚至「气体」这样的概念他是否抓住过，也成疑问——因为气体看不见。看得见、摸得着的，就是戈德温（Godwin）所知的一切。
+世上多的是人，把这类字眼挂在嘴边随口就说，对其含义却毫无所感，同真正的鹦鹉无异。
+戈德温忠于自己，凡他不解其义的词，一概不说。
+袭击费丽丝（Felise）时，他是疯的；在山毛榉庄（Beechknoll）那间屋里那样死命挣扎时，他是疯的；可死的那一刻，他不疯。
+癫狂过去了，他看事情清清楚楚。正如雷声驱散大气的沉滞，他脑中郁积的阴霾，也被那一场仇恨与暴行的疾风骤雨驱散了。他的苦思冥想迸发成不可遏制的行动，随即，他的心便得了释放。
+他于是明白：这最后的九年白活了；这九年他不如死了干净；从望见她的那一刻、从他那份无望的爱开始的那一刻起，他就不如死了干净。
+我们的生命施加于旁人生命的影响，何其有力，又何其非我们自己所能掌控！对罗伯特·戈德温来说，费丽丝的生命——单是她存在于世这一件事——便是一场可怕的命数。天知道呢，你的存在，也许正是另一个人的命数——另一个人的存在，也正是你的。
+从那一刻起他就等于死了，因为那以后他的存在，不过是对可望不可即之物一场愈烧愈烈的癫狂。
+若有人能同他理论，指出他眼下再苦，日子久了——慢慢地——苦总会磨薄；日子久了——慢慢地——记忆本身也会钝了，鲜活的印象淡了；他还会活转来，照旧当差办事——那罗伯特·戈德温只会冷笑。
+他不要他的苦磨薄，也不要变回从前的自己。那不可移易的激情带来的变化，扎得那样深、那样入了骨，以至于它发生之前的旧光景——哪怕旧光景里也有不快——在他眼里一文不值。纵然回得去，他也不回去。
+他神志清明、看清这九年光阴何等无望的那一刻，他已经死了。事还没做，他已存了必死之心。他明白，按他本性那套严苛的逻辑，他九年前就该杀了自己。
+想象力的缺失，使他不能拿种种可能来自宽：去异邦过另一种日子，在别的国度寻一张脸，或许有一天能几分顶替这一张。这想象力的缺失，也使他看不见眼前之外的任何东西；是它杀了他，可也是它，叫他在死里对他的激情、对他自己，忠贞不渝。
+他的死什么也没有赎。死的方式和时机，彻头彻尾、干干净净是自私的。他为自己而死，不为任何别人。
+它没有补偿可怜的玛丽·肖（Mary Shaw）——连想象的、情感上的补偿也没有；对于他苛待过的那些人，它连一点牺牲的姿态都没有；没有一丝救赎性的悔恨。这里面没有高贵——哪怕是错付的高贵——也没有升华；他死时心里没有别人，只有自己；对大地来说，他的死同他身旁那匹马的死一样，无关紧要。
+后来，夜鸦又回到栗树前的月光里，落向马的尸身。
+戈德温留下的文件井井有条，尽管他有些日子没动过笔了。全部整理归档，还写了一份备忘录，注明手头的现金在何处可寻，并指点奉派办交接的人如何依这些分类文件结账。康利·康利（Cornleigh Cornleigh）的钱，一个六便士也不缺——他竟有过这样忠心的管家。办这一切时那机械般的精确，正是这个人的本色。
+警员说，他上楼去做的，就是这桩笔墨活，安安静静，乖得像头羔羊。这活计——中间夹着一阵阵的出神——占去了他一整天，直到天擦黑。写完他又坐了一会儿，然后从阁楼上——他无意间发现那两支枪的地方——取了一支，走向谷仓。至于那件事，前后不过三分钟，他便直挺挺躺下了，没了气息，脸压碎了黄色的菌子。
+栗树和谷仓四周的寂静，直到清晨才被打破：白嘴鸦在山上林子里醒来，飞出田野上空。
+戈德温的遗嘱是多年前立的；财产留给妹妹，却附着一款最严苛的条件：她若嫁人，这笔钱便转归她的儿女。除按期收取利息外，她对它几乎没有支配之权。他的产业，不动产动产合计，估计约有20000英镑——在这样的境况下攒出这么一笔钱，实属巨款；钱的分量，须看境况来量。在伦敦的金融君王们眼里不足挂齿的数目，在乡下便是天文学。那20000英镑，凝结着怎样的克己自虐，怎样对自己、对旁人的刻薄节俭！
+早晨传来戈德温自戕的消息，戈林（Goring）先生和马夏尔（Martial）都自责不已：早知如此，至少也该设法叫人把他抓起来。费丽丝遭袭的案情，只要在治安官面前宣誓作证，便足以把他收押，说不定就此救他一命。
+他们竟这样想，恰恰又证明：连身边朝夕相处的人，连其行迹似乎透露了心思的人，我们了解得也多么少。罗伯特·戈德温哪怕关上一个月、六个月，他的决心也不会改。头一个机会一来，他就要照他的主意办。马夏尔原本一心要叫他对自己的行径伏法，可费丽丝苦苦哀求，求他若能不声张就不声张，他只好依了她。
+从艺术上讲，罗伯特·戈德温本不该自杀；他本该换个法子退场——去美洲，或者就此失踪。他这样一死，未免败坏了叙事，给结局蒙上一层冷冰冰的死气；可他实在由不得自己——本性如此。
+透过康利的律师，马夏尔接到一个口信：他若肯回心转意，凡事都好商量。或是有人劝老爷同对头修好，或是怕马夏尔这先例一开、旁人跟着走。走掉的人已经太多了。如今要送走一个佃户，竟像是万般不舍——这份心思，同老一辈农场主几年前所受的对待两相对照，何其古怪。
+罗莎（Rosa）来信，重申了她那高贵的提议；可任凭这些劝留，马夏尔不为所动，着手料理旧宅的事，预备离开。罗莎的提议再慷慨，他也受不得靠她的钱成婚这个念头。什么也不能叫他接受；罗莎连这一点哀伤的欢喜也没有落着。
+牲畜家当变卖之后、最后一次跨出祖辈居住的门槛之后做什么，马夏尔只有一个极模糊的念头。他正盘算这个方案那个方案，事情已替他定了。
+他在马斯伯里（Maasbury）集会上那篇演说的报道，辗转到了伦敦旧友手里；他们见他这股独立不羁的气概和见识，欢喜得了不得——尤其这些恰好合乎他们自己的口味——便把他召进城去。旧日的情谊重续，宿怨一笔勾销。岁月悄悄往前爬，老人们也开始考虑身后；除了马夏尔，他们别无子嗣可承，而同他本人，又从无不快。
+他们提出给他一笔年金——十分可观的一笔；他不肯白受，非要有点事情做不可。结果，他进了那家大轮机工程行的设计部——他的朋友们正是那家行的老板。他那机巧的头脑很快有了用武之地。时间真正归他自己支配，人自然常在山毛榉庄。朋友们已向他示意：下届选举，若安排得成，将推他出来，以无党派之身竞选马斯伯里。
+树上的金黄还未褪尽，费丽丝同马夏尔成了婚。
 
 ### XXX / 三十
 ===Original===

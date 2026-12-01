@@ -30,61 +30,27 @@ Sierre, March, 1917
 罗曼·罗兰（R. R.）
 1917 年 3 月，于锡耶尔（Sierre）
 
-## Endnotes / 尾注
+## To the Reader / 致读者
 
 ===Original===
-1. This Introduction was published in the Swiss newspapers in December, 1917, with an episode of the novel and a note explaining the original title, *L’Un contre Tous*. “This somewhat ironical name was suggested—with a difference—by La Boëtie’s *Le Contr’ Un*; but it must not be supposed that the author entertained the extravagant idea of setting one man in opposition to all others; he only wishes to summon the personal conscience to the most urgent conflict of our time, the struggle against the herd-spirit.” ↩︎
-
-2. Leopardi. ↩︎
+This book is not a novel, but rather the confession of a free spirit telling of its mistakes, its sufferings and its struggles from the midst of the tempest; and it is in no sense an autobiography either. Some day I may wish to write of myself, and I will then speak without any disguise or feigned name. Though it is true that I have lent some ideas to my hero, his individuality, his character and the circumstances of his life are all his own; and I have tried to give a picture of the inward labyrinth where a weak spirit wanders, feeling its way, uncertain, sensitive and impressionable, but sincere and ardent in the cause of truth.
 
 ===Chinese===
-1. 本篇导言于 1917 年 12 月发表于瑞士各报，同时刊出的还有小说的一个片段，以及一则说明原书题名《一人抗众人》（L’Un contre Tous）的附注。「这个略带讥讽意味的题名，系受拉博埃西（La Boëtie）的《反独一》（Le Contr’ Un）启发而来——只是略作变化；但切莫以为，作者曾抱有什么让一人与所有其他人对立起来的狂想；他只是想把个人的良知，召入我们这个时代最紧迫的一场冲突——反对羊群精神的斗争。」 ↩︎
-
-2. 莱奥帕尔迪（Leopardi）。 ↩︎
+本书不是一部小说，而是一个自由灵魂的忏悔——他在风暴的中心，诉说着自己的迷误、苦难与挣扎；它也绝非一部自传。有朝一日我若想写写自己，到那时，我会不加任何掩饰、不用任何假名，坦然直言。诚然，我曾把一些思想借给我的主人公，但他的个性、他的品格、他一生的境遇，全然是他自己的；我所力图描绘的，是一座内心的迷宫——一个软弱的灵魂在其中摸索徘徊，犹疑不定，敏感而易受撼动，然而在真理的事业上，却真诚而炽热。
 
 ===Original===
-3. “Simon and I then understood our hatred of strangers and barbarians, and our egotism, in which we included ourselves and our entire small moral family.—*The first care of him who would wish to live must be to surround himself with high walls; but even in his closed garden he must introduce only those who are guided by the same feelings, and interests analogous to his own*.”
- —*A Free Man*
+Some chapters of the book have a family likeness to the meditations of our old French moralists and the stoical essays of the end of the sixteenth century. At a time resembling our own but even exceeding it in tragic horror, amid the convulsions of the League, the Chief-Magistrate Guillaume Du Vair wrote his noble Dialogues, *De la Constance et Consolation ès Calamités Publiques*, with a steadfast mind. While the siege of Paris was at its worst he talked in his garden with his friends, Linus the great traveller, Musée, Dean of the Faculty of Medicine, and the writer Orphée. Poor wretches lay dead of starvation in the streets, women cried out that pike-men were eating children near the Temple; but with their eyes filled with these horrible pictures these wise men sought to raise their unhappy thoughts to the heights where one can reach the mind of the ages and reckon up that which has survived the test. As I reread these Dialogues during the war I more than once felt myself close to that true Frenchman who wrote: Man is born to see and know everything, and it is an injustice to limit him to one place on the earth. To the wise man the whole world is his country. God lends us the world to enjoy in common on one condition only, that we act uprightly.
 
- In three lines, three times, this “free man” expresses the idea of “shutting-up,” “closing,” and “surrounding with walls.” ↩︎
+R. R.
 
-4. Reference to ʻAbduʻl-Bahá, at present the head of the Babists or Bahaists. He was at that time a prisoner at St. Jean d’Acre. See *Lessons of St. Jean d’Acre*, by ʻAbduʻl-Bahá, collected by Laura Clifford Barney. ↩︎
-
-===Chinese===
-3. 「那时，西蒙和我明白了我们对异乡人与蛮族的憎恶，也明白了我们的利己主义——在这利己主义里，我们把我们自己、连同我们整个小小的道德家族，都一并包容在内。——凡愿活下去的人，头一件要紧的事，必是用高墙把自己围起来；但即便在自己封闭的园子里，他也只应接纳那些受同样情感引导、利益与己相近的人。」
- ——《一个自由的人》（A Free Man）
-
- 短短三行之内，这位「自由的人」三度道出同一层意思：「闭门自守」、「封闭」、「筑墙围困」。 ↩︎
-
-4. 指阿博都-巴哈（ʻAbduʻl-Bahá），时任巴布教徒（Babists）或称巴哈伊信徒（Bahaists）之首。他当时正被囚禁于圣让-达克尔（St. Jean d’Acre）。参看阿博都-巴哈所著、劳拉·克利福德·巴尼（Laura Clifford Barney）辑录的《圣让-达克尔讲义》（Lessons of St. Jean d’Acre）。 ↩︎
-
-===Original===
-5. “It is from the North that our light comes today.”
-
- —Voltaire
-
-
- ↩︎
-
-6. “Whose suffering will endure to the world’s end.”
- —Pascal
-
-
- ↩︎
+Paris, May, 1920
 
 ===Chinese===
-5. 「我们今日的光明，正是来自北方。」
+本书有若干章节，与我们古老的法兰西道德家们的沉思、与十六世纪末那些斯多噶式的论说，颇有家族的相似。那是一个同我们这个时代相似、而惨祸之烈犹有过之的年代；在天主教同盟（the League）的痉挛动荡之中，首席法官纪尧姆·迪·韦尔（Guillaume Du Vair）怀着一颗坚定不移的心，写下了他那高贵的《对话录》——《论公共灾祸中的坚忍与慰藉》（De la Constance et Consolation ès Calamités Publiques）。巴黎围城最惨酷之际，他仍在自家园中与友朋倾谈：伟大的旅行家利诺斯（Linus）、医学院院长缪赛俄斯（Musée），还有作家俄耳甫斯（Orphée）。可怜的人们饿死在街头，妇人们哭喊着说，长矛兵正在圣殿塔（the Temple）近旁吃孩子；然而，纵使满眼皆是这些骇人的景象，这些智者仍力求将自己不幸的思绪，提升到那样的高处——在那里，人得以触及历代的心灵，掂量出经得住考验而犹存的一切。战争期间重读这部《对话录》，我不止一次感到自己与那位真正的法国人心意相通；他写道：「人生在世，本为观看并知晓万事万物，把他拘囿于大地一隅，乃是不义。对智者来说，整个世界都是他的祖国。上帝把世界借给我们，供我们共同享有，条件只有一条：行事正直。」
 
- ——伏尔泰（Voltaire）
+R. R.
 
-
- ↩︎
-
-6. 「其苦难将延续至世界的尽头。」
- ——帕斯卡尔（Pascal）
-
-
- ↩︎
+巴黎，1920 年 5 月
 
 ## Part I / 第一部
 
@@ -4090,24 +4056,58 @@ Moreau spoke bitterly of the absurdity of this murder; why not strike one of the
 
 「仇恨是从不失手的。」埃德梅·弗罗芒说。「它被一种可靠的直觉引到了正确的靶子上；因为仇敌往往比朋友看得更清楚。不，这是毫无疑义的：在这暴力、谎言与卑劣妥协的世界上，社会与既成秩序最危险的对手，从来是、现在仍是那个怀有和平与自由良知的人。耶稣被钉十字架不是偶然；他非死不可。放到今天，他照样会被处死；因为一位伟大的福音使者就是革命者，而且是最彻底的革命者。他是革命冲破坚土而涌出的那个不可企及的源头，是精神不屈服于凯撒——无论那凯撒是谁，无论那不义的强力是谁——的永恒原则。这就说明了那些国家的仆从、那些被驯化的民众，为什么恨那位默默望着他们的受辱的基督，也恨他的门徒，恨我们——这些永远的起义者，对上下来的暴政、对今日与明日的暴政良心上的拒服者……恨我们这些走在一位更大者前面的人；那位要来的，给世界带来救恩之道；那位被安放进坟墓、却『将在临终的痛苦中挣扎，直到世界末日』（qui sera en agonie jusqu’à la fin du monde）的主——不受束缚的圣灵，万有的主。」
 
-## To the Reader / 致读者
+## Endnotes / 尾注
 
 ===Original===
-This book is not a novel, but rather the confession of a free spirit telling of its mistakes, its sufferings and its struggles from the midst of the tempest; and it is in no sense an autobiography either. Some day I may wish to write of myself, and I will then speak without any disguise or feigned name. Though it is true that I have lent some ideas to my hero, his individuality, his character and the circumstances of his life are all his own; and I have tried to give a picture of the inward labyrinth where a weak spirit wanders, feeling its way, uncertain, sensitive and impressionable, but sincere and ardent in the cause of truth.
+1. This Introduction was published in the Swiss newspapers in December, 1917, with an episode of the novel and a note explaining the original title, *L’Un contre Tous*. “This somewhat ironical name was suggested—with a difference—by La Boëtie’s *Le Contr’ Un*; but it must not be supposed that the author entertained the extravagant idea of setting one man in opposition to all others; he only wishes to summon the personal conscience to the most urgent conflict of our time, the struggle against the herd-spirit.” ↩︎
+
+2. Leopardi. ↩︎
 
 ===Chinese===
-本书不是一部小说，而是一个自由灵魂的忏悔——他在风暴的中心，诉说着自己的迷误、苦难与挣扎；它也绝非一部自传。有朝一日我若想写写自己，到那时，我会不加任何掩饰、不用任何假名，坦然直言。诚然，我曾把一些思想借给我的主人公，但他的个性、他的品格、他一生的境遇，全然是他自己的；我所力图描绘的，是一座内心的迷宫——一个软弱的灵魂在其中摸索徘徊，犹疑不定，敏感而易受撼动，然而在真理的事业上，却真诚而炽热。
+1. 本篇导言于 1917 年 12 月发表于瑞士各报，同时刊出的还有小说的一个片段，以及一则说明原书题名《一人抗众人》（L’Un contre Tous）的附注。「这个略带讥讽意味的题名，系受拉博埃西（La Boëtie）的《反独一》（Le Contr’ Un）启发而来——只是略作变化；但切莫以为，作者曾抱有什么让一人与所有其他人对立起来的狂想；他只是想把个人的良知，召入我们这个时代最紧迫的一场冲突——反对羊群精神的斗争。」 ↩︎
+
+2. 莱奥帕尔迪（Leopardi）。 ↩︎
 
 ===Original===
-Some chapters of the book have a family likeness to the meditations of our old French moralists and the stoical essays of the end of the sixteenth century. At a time resembling our own but even exceeding it in tragic horror, amid the convulsions of the League, the Chief-Magistrate Guillaume Du Vair wrote his noble Dialogues, *De la Constance et Consolation ès Calamités Publiques*, with a steadfast mind. While the siege of Paris was at its worst he talked in his garden with his friends, Linus the great traveller, Musée, Dean of the Faculty of Medicine, and the writer Orphée. Poor wretches lay dead of starvation in the streets, women cried out that pike-men were eating children near the Temple; but with their eyes filled with these horrible pictures these wise men sought to raise their unhappy thoughts to the heights where one can reach the mind of the ages and reckon up that which has survived the test. As I reread these Dialogues during the war I more than once felt myself close to that true Frenchman who wrote: Man is born to see and know everything, and it is an injustice to limit him to one place on the earth. To the wise man the whole world is his country. God lends us the world to enjoy in common on one condition only, that we act uprightly.
+3. “Simon and I then understood our hatred of strangers and barbarians, and our egotism, in which we included ourselves and our entire small moral family.—*The first care of him who would wish to live must be to surround himself with high walls; but even in his closed garden he must introduce only those who are guided by the same feelings, and interests analogous to his own*.”
+ —*A Free Man*
 
-R. R.
+ In three lines, three times, this “free man” expresses the idea of “shutting-up,” “closing,” and “surrounding with walls.” ↩︎
 
-Paris, May, 1920
+4. Reference to ʻAbduʻl-Bahá, at present the head of the Babists or Bahaists. He was at that time a prisoner at St. Jean d’Acre. See *Lessons of St. Jean d’Acre*, by ʻAbduʻl-Bahá, collected by Laura Clifford Barney. ↩︎
 
 ===Chinese===
-本书有若干章节，与我们古老的法兰西道德家们的沉思、与十六世纪末那些斯多噶式的论说，颇有家族的相似。那是一个同我们这个时代相似、而惨祸之烈犹有过之的年代；在天主教同盟（the League）的痉挛动荡之中，首席法官纪尧姆·迪·韦尔（Guillaume Du Vair）怀着一颗坚定不移的心，写下了他那高贵的《对话录》——《论公共灾祸中的坚忍与慰藉》（De la Constance et Consolation ès Calamités Publiques）。巴黎围城最惨酷之际，他仍在自家园中与友朋倾谈：伟大的旅行家利诺斯（Linus）、医学院院长缪赛俄斯（Musée），还有作家俄耳甫斯（Orphée）。可怜的人们饿死在街头，妇人们哭喊着说，长矛兵正在圣殿塔（the Temple）近旁吃孩子；然而，纵使满眼皆是这些骇人的景象，这些智者仍力求将自己不幸的思绪，提升到那样的高处——在那里，人得以触及历代的心灵，掂量出经得住考验而犹存的一切。战争期间重读这部《对话录》，我不止一次感到自己与那位真正的法国人心意相通；他写道：「人生在世，本为观看并知晓万事万物，把他拘囿于大地一隅，乃是不义。对智者来说，整个世界都是他的祖国。上帝把世界借给我们，供我们共同享有，条件只有一条：行事正直。」
+3. 「那时，西蒙和我明白了我们对异乡人与蛮族的憎恶，也明白了我们的利己主义——在这利己主义里，我们把我们自己、连同我们整个小小的道德家族，都一并包容在内。——凡愿活下去的人，头一件要紧的事，必是用高墙把自己围起来；但即便在自己封闭的园子里，他也只应接纳那些受同样情感引导、利益与己相近的人。」
+ ——《一个自由的人》（A Free Man）
 
-R. R.
+ 短短三行之内，这位「自由的人」三度道出同一层意思：「闭门自守」、「封闭」、「筑墙围困」。 ↩︎
 
-巴黎，1920 年 5 月
+4. 指阿博都-巴哈（ʻAbduʻl-Bahá），时任巴布教徒（Babists）或称巴哈伊信徒（Bahaists）之首。他当时正被囚禁于圣让-达克尔（St. Jean d’Acre）。参看阿博都-巴哈所著、劳拉·克利福德·巴尼（Laura Clifford Barney）辑录的《圣让-达克尔讲义》（Lessons of St. Jean d’Acre）。 ↩︎
+
+===Original===
+5. “It is from the North that our light comes today.”
+
+ —Voltaire
+
+
+ ↩︎
+
+6. “Whose suffering will endure to the world’s end.”
+ —Pascal
+
+
+ ↩︎
+
+===Chinese===
+5. 「我们今日的光明，正是来自北方。」
+
+ ——伏尔泰（Voltaire）
+
+
+ ↩︎
+
+6. 「其苦难将延续至世界的尽头。」
+ ——帕斯卡尔（Pascal）
+
+
+ ↩︎

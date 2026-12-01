@@ -1,3 +1,19 @@
+## Translator's Note / 译者说明
+
+===Original===
+Since there is no actual equivalent of the position of *Staatsanwalt* it is almost impossible to find an English rendering that conveys its full meaning. In part the duties assimilate those of the Public Prosecutor, but in England we can hardly conceive of an official of high judicial status personally identifying himself with his cases to the extent of disguising himself and playing the part of a detective. Wenk's position appears to combine some of the offices which would here be delegated to various individuals acting more or less independently as subordinates to a higher and single authority. He was a barrister and an LL.D., and a person of some influence, however, as his threat to the governor of the women's prison, and his treatment of the night editor prove.
+
+In accordance with modern German usage I have adhered to the original in dropping the "von," when intimates of the same social class are speaking to or of each other, maintaining it in the more formal intercourse and the reports tendered by social inferiors.
+
+Readers should note that in the currency now prevailing, the amounts staked by Hull and his friends would be tens of thousands, and his total losses would run into many millions.
+
+===Chinese===
+由于「检察官」（*Staatsanwalt*）一职在英语中并无真正对等的职位，要想找到一个能传达其全部含义的英文译名，几乎是不可能的事。就职责而言，其一部分与公诉人（Public Prosecutor）相近，但在英格兰，我们很难设想一位具有崇高司法地位的官员，会亲自投入自己的案件到这般地步——竟然乔装改扮，扮起侦探的角色。文克的职位，似乎把在此间通常会分派给若干人等担任的职务合于一身；这些人各自行事，颇多独立，同为更高一元权威的属下。不过，他身为出庭律师（barrister），兼有法学博士学位（LL.D.），也是个颇具影响的人物——他对女子监狱典狱长的威吓，以及他对夜班编辑的处置，便是明证。
+
+依照现代德语用法，笔者遵循原文处理：同一社会阶层中关系亲近的人彼此称呼或谈及对方时，略去「冯」（von）字；而在较为正式的交往场合，以及社会地位较低者呈递的报告中，则保留该字。
+
+读者应留意：按现今通行的币值折算，赫尔及其友人所下的赌注当以数万计，而他的全部输金则高达数百万。
+
 ## I / 一
 
 ===Original===
@@ -1187,592 +1203,6 @@ Moreover, he grew drowsy and it seemed to him as if he had to recover from some 
 归途之上，回到寓所之后，文克把所知的一切关于那个蓄须金发男子的情形在脑子里过了一遍，想拿来同教授留给他的印象做个比较。可是奇怪，尽管关于施拉姆餐馆那个赌徒的诸多细节在他脑海里刻得又深又牢、无法磨灭，他对教授的印象却摇曳模糊，虽然不过一个钟头之前他才同此人打过照面。
 
 不仅如此，他还困倦起来，仿佛需要从这一日里一场超乎寻常的劳乏中恢复过来。他开始宽衣，一阵近乎失血后的虚弱感攫住了他。那种体内轻飘飘的感觉——先前回想起两人较量收场时还觉得无比舒坦的那种感觉——连同最后一幕之后的神经紧张和眩晕之感，此刻把他整个人都占据了。他任其摆布，衣服还没脱完便睡着了。梦里，仿佛有一座神秘魔幻的城堡在他四周拔地而起；他知道，只要能破译"济南府"这三个音节，或是找到海牙教授的嗓音把它们投掷进去的那处墙洞，他就能找到开启这座魔堡之门的钥匙。
-
-## IX / 九
-
-===Original===
-At four o’clock there was a telephone call from Frankfurt. “George Strümpfli, artist, was born in Basle in 1885, and lived at the address indicated from January 1st to December 10th last year. He has now gone abroad, his whereabouts being unknown. In the records he is entered as of Swiss nationality, and he is a married man.”
-
-From the register of the town inhabitants Wenk learnt that Cara Carozza was described as follows: “Maria Strümpfli, formerly Essert, known as Cara Carozza, dancer, born in Brunn, May 1, 1892, arrived in Munich from Copenhagen.”
-
-Wenk wondered how the pronunciation of “Georsh” instead of George could have arisen, for both these people were South Germans by speech, and “Georsh” was only heard in North Germany.
-
-===Chinese===
-四点钟，法兰克福来了电话。“艺术家格奥尔格·施特吕姆普夫利（George Strümpfli），1885 年生于巴塞尔（Basle），去年 1 月 1 日至 12 月 10 日居于所示地址。现已出境，下落不明。登记册上载为瑞士籍，已婚。”
-
-文克又从市民登记册上查得，卡拉·卡罗扎的名下登记如下：“玛丽亚·施特吕姆普夫利，原姓埃塞特（Essert），以卡拉·卡罗扎之名行世，舞者，1892 年 5 月 1 日生于布伦（Brunn），由哥本哈根抵达慕尼黑（Munich）。”
-
-文克暗自纳闷，“格奥尔格”（George）怎么会被念成“格奥尔什”（Georsh），因为这两人口音都是南德腔，而“格奥尔什”这种念法，只有在北德才听得到。
-
-===Original===
-He went again to see the dancer, who was now in a prison cell.
-
-“I don’t want anything to do with you,” she said in a harsh voice to Wenk. “You say you are going to help me, and yet you put me in prison.”
-
-“It was not I: that is a mistake on your part. It is the examining counsel, as I told you at once. I am only here to clear up one difficulty in the case, and that is the name you called out. That is the point at issue.”
-
-“Indeed! you seem rather concerned about the verdict.”
-
-“Yes, of course we are. If you were prepared to help us we might get over the difficulty. Let me see, you said your husband’s name was Carl﻿ ﻿… Carl Strümpfli, wasn’t it?”
-
-===Chinese===
-他又去探视那位舞女，她如今已关进了监狱牢房。
-
-“我不想跟您有任何瓜葛。”她冲文克厉声说道，“您口口声声说要帮我，却把我扔进了监狱。”
-
-“那不是我：您弄错了。是预审法官的安排，我当初就跟您讲明了。我来只为澄清本案的一个疑难，就是您喊出的那个名字。争议的症结正在这里。”
-
-“是嘛！您倒挺关心判决结果。”
-
-“我们当然关心。您若肯帮我们一把，这道难关未尝不能渡过。让我想想，您说过您丈夫名叫卡尔……卡尔·施特吕姆普夫利，对吧？”
-
-===Original===
-“In case you forget it again, his name is George.”
-
-“He is a Swiss?”
-
-“You have evidently been inquiring about him.”
-
-“Certainly,” said Wenk. “And so he is called George. Now tell me, although you may think it a foolish question, had you any special name for him?”
-
-“No.”
-
-===Chinese===
-“省得您再忘掉：他的名字是格奥尔格。”
-
-“他是瑞士人？”
-
-“您分明去打听过他了。”
-
-“当然。”文克说，“所以他叫格奥尔格。那么请告诉我——您也许会觉得这问题问得蠢——您可曾用什么特别的名字称呼过他？”
-
-“没有。”
-
-===Original===
-“You never called him anything but.﻿ ﻿…”
-
-“George. No, only George. When can I get away from here?”
-
-“Ah, that depends upon the examining counsel.”
-
-“Well then, he ought to be here. It is shameful that a well-known artiste like me should.﻿ ﻿…”
-
-“You see, unfortunately everything must take its prescribed course. ‘Without respect of individuals,’ as the legal phrase runs. I cannot promise you any more than my own help.”
-
-===Chinese===
-“除了……您从没叫过他别的？”
-
-“格奥尔格。没有，只有格奥尔格。我什么时候能离开这儿？”
-
-“唉，那要看预审法官了。”
-
-“那他就该到这儿来。像我这样一位知名艺人，竟然……真是岂有此理。”
-
-“您瞧，很不巧，一切都得按规定的程序走。用法律上的话来说，‘不徇个人情面’。除了我本人的助力，我无法许诺您更多。”
-
-===Original===
-“You are going away again? And without me?”
-
-“For the moment I cannot do anything else.”
-
-The dancer turned away.
-
-===Chinese===
-“您又要走了？还不带上我？”
-
-“眼下我别无他法。”
-
-舞女转过身去。
-
-===Original===
-Wenk went to the scene of the crime. He had previously studied the list of those living in its vicinity, and especially those in the Finkenstrasse. He took two plainclothes policemen with him, one of them being the constable who had pursued the criminals as far as the park wall. They examined the wall by daylight; it showed scratches from the tips of shoes, and on the top was a trace of blood. Possibly someone had been lifted up who grasped the top with his hands. In the clear February day the light fell pitilessly on that trace of the murdered Hull.
-
-Wenk entered the houses, many of which, he perceived, led at the back to the park. He spoke to all their occupants separately. Some had heard a noise in the night, but they did not consider that anything unusual, and in the houses themselves, as they told Wenk, they had heard nothing.
-
-===Chinese===
-文克前往案发之地。他事先已研究过那一带的住户名单，尤其是芬肯街（Finkenstrasse）沿街的住户。他带上两名便衣警察，其中一名便是当晚追击歹人、直追到公园墙下的警员。众人在白昼光线下察看那堵墙：墙上留有鞋尖蹬出的划痕，墙顶上有一抹血迹。也许有人被托举上去，双手扒住了墙沿。二月的晴日里，天光无情地照在那道血痕上——遇害的赫尔留下的痕迹。
-
-文克走进一幢幢宅子，发觉其中不少的后面都直通公园。他把住户逐一分开询问。有人说夜里听见过响动，但并不觉得有什么反常；至于宅子里面，他们对文克说，什么也没听见。
-
-===Original===
-He examined the park on the other side of the wall. There was nothing to be seen there beyond a trace of many footprints in one spot, where they had apparently jumped down, for some of the impressions were fairly deep. But this spot had been raked, and carbolic acid thrown upon it. There was an empty tin near, which from its smell had evidently contained carbolic. This precaution was doubtless taken in case the police hounds should be requisitioned, and it might have been put there beforehand, but he did not quite understand the reason, and decided to test it by means of a hound. It took up the scent in the Jägerstrasse, ran to the wall and jumped up on it, but when they lifted it on the other side it went no further. It turned away in disgust at the smell of the carbolic, ran up and down the wall and then back again, always in the same direction, and yet always as if irresolute. It tried to spring into the air.
-
-Wenk had it lifted over the wall again, but when the hound was on the top, and the man on the other side ready to receive it, it escaped from him and ran, barking furiously, along the top. It did not run far, but remained in one spot, barking, with its head downwards, towards the yard of one of the houses, trying to jump down there. Then with one spring the hound was over, running towards the house, where it stood still at the outer wall. This Wenk examined closely, perceiving marks of scratches occurring at regular intervals upwards. Here undoubtedly people had climbed up by means of a ladder, and the tracks led to a window on the first floor. The room it belonged to was empty, and he asked the people of the house how long it had been so. Then all the other lodgers were astonished, for they said it was occupied. One of them exclaimed, “But Georsh is living there!”
-
-Wenk’s heart gave a sudden leap.
-
-===Chinese===
-他察看了围墙另一侧的公园。那里什么也没有，只有一处地上留着杂沓的脚印，他们显然是从那里跳下去的，因为有几枚印痕相当深。但这一处已被耙平，还泼了石炭酸。旁边丢着一只空铁皮罐，从气味判断，原先装的显然就是石炭酸。这一手防范，无疑是为防警方调遣警犬，也可能是事先布置下的；但个中缘由他还看不透，于是决定牵一条警犬来试。那狗在耶格街（Jägerstrasse）衔起嗅迹，一路追到墙边，一跃而登上墙头；可人们把它抱到墙那头，它却再不肯前行。它厌恶地避开石炭酸的气味，沿着墙头跑上跑下，又折回来，始终朝着同一个方向，却又始终像踌躇不决。它一次次向空中跃扑。
-
-文克让人再把它举过墙去；可警犬一到墙顶，那一头的人也张臂待接，它却挣脱出去，狂吠着沿墙顶奔逃。它跑出没多远便停在一处，低头朝着某一座宅子的院子狂吠，想往那儿跳下去。转眼间警犬一跃而过，直奔那座宅子，在宅子的外墙跟前站定。文克凑近细察这面墙，看出自下而上留着间隔匀称的抓蹭痕迹。无疑，有人在此架梯攀过，痕迹直通二楼的一扇窗。窗内那个房间空空如也，他便问宅中之人，这房间空了多久。众房客一听都愕然，因为据他们说，那房间是有人住的。其中一个失声嚷道：“可格奥尔什就住在那儿呀！”
-
-文克的心猛地一跳。
-
-===Original===
-“Who?” he said quickly. “What was his name?”
-
-Again the answer was “Georsh.”
-
-“Did you know him?” he asked of one woman.
-
-“Certainly I knew Georsh!” she replied.
-
-===Chinese===
-“谁？”他急急问道，“他叫什么名字？”
-
-回答依旧是“格奥尔什”。
-
-“您认识他吗？”他问其中一名妇人。
-
-“格奥尔什我怎么会不认得！”她答道。
-
-===Original===
-“Was that his surname?”
-
-“I don’t know.”
-
-“Who used to call him that?”
-
-“The fellows who were always coming to see him.”
-
-“So his name was George?” went on Wenk, desirous of being quite certain.
-
-===Chinese===
-“那是他的姓吗？”
-
-“不知道。”
-
-“都管他这么叫？”
-
-“老来找他的那帮家伙，都这么叫他。”
-
-“这么说，他名叫格奥尔格？”文克追问，只求十足确定。
-
-===Original===
-“No, he was called Georsh,” answered one of them.
-
-“Has he lived here long?”
-
-Nobody knew exactly; some thought it was about a year, but he was hardly ever at home. He tried to get a description of the man, but then a curious fact came to light. Even about the colour of his hair they could not agree. One said he was blue-eyed, another declared his eyes were dark. He was rather tall and thin, and dressed like a sailor. Again, he looked rather like an athlete.
-
-===Chinese===
-“不是，他叫的是格奥尔什。”其中一人答道。
-
-“他在这儿住得久吗？”
-
-谁也说不准；有人说大约一年了，但他难得着家。文克想请他们描述此人的相貌，结果却冒出一桩怪事来：连他头发的颜色，众人都谈不拢。一个说他是蓝眼睛，另一个一口咬定他是深色眼睛。他个子高挑清瘦，穿戴像个水手；时而又说，他看上去倒像个体魄健壮的运动员。
-
-===Original===
-“What was he then? What was his calling?”
-
-“They said he was a commercial traveller.”
-
-It was curious that there was no mention of this Georsh as an occupant of the house; he was not on the list given to Wenk.
-
-===Chinese===
-“那他究竟是什么人？干的哪一行？”
-
-“他们说他是个旅行推销员。”
-
-奇怪的是，住户名册上压根没有这个格奥尔什；交给文克的那份名单上，也没有他。
-
-===Original===
-Wenk went to the Town Register Office, and with the help of the officials he ascertained that one occupant of the house had been a George Hinrichsen from the Elbe district. He had left the place about a month before, and said he was going to Ravensburg, and after that the room had been taken by a commercial traveller named Poldringer.
-
-It was quite clear to Wenk that Hinrichsen and Poldringer the traveller were one and the same person. It was just a month ago that Hull had had that memorable conversation with Wenk. And Hinrichsen and Poldringer were the same individual as the murderer of Hull, or at least the person who directed the murder, and it was his name that the dancer had called out. Possibly the direction Hinrichsen had taken in departure also agreed with this, for Constance lay near Ravensburg, and Switzerland could be reached from there.
-
-Wenk telegraphed to the Constance head-office, with special reference to the passport stations. A few hours later the police officials there telegraphed back that a man named Poldringer had notified his arrival there. He gave Bavaria as his native State, and this had struck the registering official as curious, because the man used a dialect that was unmistakably North German. On that account the police kept him under surveillance. They ascertained that he frequented the society of people who were suspected of smuggling goods across the Swiss frontier. He often travelled by the steamer to Lindau. “Expect me today in Constance,” telephoned Wenk finally.
-
-===Chinese===
-文克前往市民户籍登记处，在办事员的协助下查明：那座宅子曾住过一个易北河地区来的格奥尔格·欣里希森（George Hinrichsen）。此人约一个月前离去，说是要前往拉文斯堡（Ravensburg）；此后那个房间由一个名叫波尔德林格（Poldringer）的旅行推销员租下。
-
-在文克看来，欣里希森与推销员波尔德林格分明是同一人。恰恰一个月前，赫尔才同文克有过那次难忘的谈话。而欣里希森也好、波尔德林格也好，正是杀害赫尔的凶手本人，至少也是幕后主持那场谋杀的人——舞女当时喊出的正是这个名字。或许欣里希森离开时取道的方向也与此相合：康斯坦茨（Constance）就在拉文斯堡左近，从那里便可进入瑞士。
-
-文克致电康斯坦茨警察总局，特别提请各护照检查站留意。几小时后，当地警员回电：一个名叫波尔德林格的人已前来申报户口。他自报原籍巴伐利亚，登记官员顿觉蹊跷，因为此人一口北德方言，错不了。为此警方将他置于监视之下。他们查明，他常混迹于涉嫌向瑞士边境走私货物的人群之中，还常搭轮船去林道（Lindau）。“今天在康斯坦茨等我。”文克最后在电话里说。
-
-===Original===
-Wenk immediately prepared for a journey. He could reach Constance before night if the little monoplane belonging to a friend of his, which was always at his service, were ready for a flight. He telephoned to him and ascertained that it was.
-
-At four o’clock he departed, and in the deepening twilight he descended at the Petershaus aerodrome near Constance. The police described the locality in which these profiteers and smugglers were to be found. He disguised himself as a chauffeur and went to one of their inns to get some supper. He addressed one man whom he thought to be of their party, saying that he could get hold of two cars, and also some sort of export licence, as long as it wasn’t looked at too closely, but if he had the help of one or, better still, of two bold fellows it could be done quite easily. There would be a profit of about ten thousand in it, for the cars were bought in the autumn of 1918 and had been kept hidden ever since. They were first-class cars that had belonged to two generals.
-
-The other did not take long to consider. He would broach the matter to a friend of his, and the three of them would soon pull it off. They went together later to another tavern, which the friend often frequented, but he did not appear.
-
-===Chinese===
-文克当即准备动身。倘若他一位朋友的那架小单翼机可以起飞——那架飞机向来随他调用——他天黑之前便能抵达康斯坦茨。他打电话过去，确认可以。
-
-四点钟他启程，在渐浓的暮色中降落于康斯坦茨近郊的彼得斯豪斯（Petershaus）机场。警方向他描述了这帮暴利贩子和走私客出没的地段。他化装成汽车司机，走进一家他们常去的酒馆吃晚饭。他看中一个像是他们一伙的人，凑上去攀谈，说自己能弄到两辆汽车，还能搞到一份类似出口许可证的东西——只要没人细看就行；再有一两个胆大的伙计相助，两个更好，这事便轻而易举。这里头大约有一万马克的赚头，因为这两辆车是 1918 年秋天买的，此后一直藏着不露面。都是一流好车，原属两位将军所有。
-
-对方没怎么犹豫。他要向一个朋友提起这桩买卖，他们仨很快就能办成。随后两人一同去了那朋友常光顾的另一家酒馆，可他没有露面。
-
-===Original===
-“What is his name?” asked Wenk. “Perhaps I know him.”
-
-“He is called Ball, but you may have known him under some other name. Most of us find it convenient to have one or two different names here; you know all about that, don’t you?”
-
-“Of course I do,” said Wenk.
-
-===Chinese===
-“他叫什么名字？”文克问，“说不定我认识他。”
-
-“他叫巴尔（Ball），不过您知道的，兴许是他别的名字。我们这号人在这儿备下一两个不同的名字是常事，图个方便——这里头的门道您都懂，不是吗？”
-
-“这我自然懂。”文克说。
-
-===Original===
-Then he grew suddenly pale, for just then a man entered, in whom he thought he recognized the chauffeur who had driven him to Schleissheim in the car filled with poison gas. Everything was at stake. Wenk’s disguise was rather a sketchy one. Supposing this man were the Ball they were expecting! If he came to their table and sat down, he would probably recognize Wenk, and the whole story would come out. He employed all his powers to regain his self-control, and tried to disguise his features by contracting his facial muscles. He had already taken the precaution of seating himself in a dark corner.
-
-But the newcomer sat down at some distance from him at a large table where several young fellows were already sitting. He had his back to Wenk, but the lawyer felt he must not venture any further, and promising a rendezvous for the next evening, he hastily took his leave.
-
-He went to the police-station, stated where he had been, and described the suspected man. The sergeant of police sent for a constable, who said that according to the description the man must be Poldringer.
-
-===Chinese===
-这时他倏地脸色发白：恰好有个人走进酒馆，他觉得认出此人正是当日开着那辆满车毒气的汽车、把他送往施莱斯海姆（Schleissheim）的司机。一切都押在这上头了。文克的化装本就草率。万一此人正是他们等的那个巴尔呢！倘若他走过来在桌边坐下，多半会认出文克，全盘皆输。他使出全部定力恢复镇定，又收紧面部肌肉，想让相貌变个样子。亏得他早有防备，拣了个昏暗的角落坐下。
-
-但新来的那人却在离他挺远的一张大桌旁落座，桌边已经坐着几个年轻人。他背对着文克，可这位律师觉得再不敢冒险逗留，遂约定明晚再碰头，匆匆告辞而去。
-
-他去了警察局，说明自己到过哪里，又描述了那个嫌疑人的相貌。警长唤来一名警员，此人听完描述说，这人必是波尔德林格无疑。
-
-===Original===
-“Could we be certain of that? I should like the fact established during the night. But I beg of you to proceed cautiously in the matter, for this man is armed at all points!” urged Wenk.
-
-Then he thought it would be better not to go there, said the constable. It was but a small town, and all the police officials, even the plainclothes men, knew these profiteers. His sudden appearance might give the alarm.
-
-“Well then, I must manage without that. Do you know where he lives?”
-
-===Chinese===
-“能确凿无疑吗？我希望今夜之内坐实此事。但我恳请诸位务必谨慎行事，这个人可是全副武装、处处设防！”文克力陈道。
-
-那警员说，如此说来最好还是别上那儿去。这不过是座小城，全体警务人员连便衣都算上，都认得这帮暴利贩子。他骤然露面，恐怕会打草惊蛇。
-
-“那好吧，没有这一手我也能办。你知道他住在哪儿吗？”
-
-===Original===
-“Certainly.”
-
-“Then take me there at once.”
-
-The sergeant took Wenk to a byway where stood a shabby old inn, which was divided into many courtyards at the back. Wenk at once recognized that it would be extremely difficult to carry through any arrest here without a large body of police, and so many constables could not be quickly and easily procured in a small town like this.
-
-===Chinese===
-“知道。”
-
-“那就立刻带我去。”
-
-警长带文克来到一条僻巷，巷里立着一家破旧的老客栈，宅子后头分隔成好几个院落。文克一眼看出，不调动大批警力，想在此地实施逮捕几乎不可能；而在这样一座小城，这么多警员既难以迅速调集，也无法悄悄瞒过众人。
-
-===Original===
-Opposite the house was an iron-foundry. Here Wenk spent the next forenoon in company with a constable who knew Poldringer, the two concealing themselves behind a dust-begrimed window.
-
-When, about eleven o’clock, the man whom Wenk knew as the sandy-bearded man’s chauffeur came out of the house, the constable nudged him, saying, “That is Poldringer!”
-
-“That’s my man!” said Wenk.
-
-===Chinese===
-客栈对面是一家铸铁厂。第二天上午，文克便在厂里度过，陪他的是一名认识波尔德林格的警员，两人藏身在一扇积满尘垢的窗户后面。
-
-十一点钟光景，那个被文克认作沙色胡须男子司机的家伙从宅子里出来，警员用胳膊肘碰了碰他：“那就是波尔德林格！”
-
-“正是我要找的人！”文克说。
-
-===Original===
-In the afternoon he had a consultation with the head of the Criminal Investigation Department. Wenk said it was not a case of arresting one man, but of getting rid of the whole gang, for here in Constance, as one might say, there was but one division of the army whose general headquarters was in Munich, and until one could lay hold of the leader it was not worth while to secure a dozen or so of his accomplices. Wenk advised their not making use of the announcement of a reward of five thousand marks for information (which had been drawn up contrary to his wish), but rather that they should keep a close watch upon what they now knew to be one of the haunts of the gang. That would be the safest way of entrapping their leader, for if they seized the chauffeur now, his master would receive emphatic warning. And this man, Wenk told them, was undoubtedly one of the most daring criminals to be met with in the last ten years. It was not only a money reward, but fame, that might be looked for, and the constables all promised to do what they could.
-
-In the evening Wenk met the young man who was going to help him get rid of the cars at a big profit. His friend had left the town, he said, for things had gone badly of late. Switzerland was overdone with German goods, and the German authorities seemed to be regaining their control of the Lake. They might soon be starving, he said. But *he* knew what to do. He wasn’t going to starve, and sooner than be driven out of the place by hunger, he would join the Foreign Legion. Then at least he would be safe from the German authorities. He could fill his belly in peace, and if he were shot down it would be as a free man, whereas if he stayed here he was bound to end in quod.
-
-Wenk asked what he had to do to get into the Foreign Legion.
-
-===Chinese===
-下午，他与刑事侦查科的负责人商议。文克说，这不是抓一个人的问题，而是要端掉整个团伙；可以说，康斯坦茨这边不过是那支军队的一个师，司令部设在慕尼黑；拿不到统帅，先捉住十来个党羽毫无意义。文克建议，不要启用那份悬赏五千马克征集线索的通告（它违背文克的心意拟就），而应密切监视这个现已查明为团伙巢穴之一的地方。那才是诱捕其首领最稳妥的路数；因为若此刻拿下那司机，他的主子便会得到响亮的警讯。而此人，文克告诉他们，无疑是近十年来所能遇到的最胆大包天的罪犯之一。这桩差使指望到手的不止是一笔赏金，还有名声；警员们无不答应竭尽全力。
-
-傍晚，文克见到那个要帮他高价脱手汽车的年轻人。那人说，他的朋友已经离城，因为近来市面很不景气。瑞士的德国货已经泛滥成灾，德国当局似乎正在重新把博登湖（Lake Constance）管控起来。他说，他们眼看就要挨饿了。可*他*知道该怎么办。他是不会挨饿的；与其被饥饿从这地方撵走，他宁可去投外籍军团（Foreign Legion）。那样至少德国当局拿他没辙。他能安安稳稳填饱肚子；就算吃枪子儿，也是作为自由人倒下的；可要是留在这儿，迟早免不了蹲班房。
-
-文克问，要进外籍军团得怎么办。
-
-===Original===
-“Oh, that’s easier than ever it was,” answered the man. “Before the war you had to go to Belfort, but now that’s not necessary﻿—you can join up here.”
-
-“Well, that’s a good thing to know. What’s the address of their headquarters?”
-
-“Oh, you only need go to the Black Bull and ask for Poldringer, or else come in the evening to the tavern we went to yesterday, for he was sitting there. He had got a lot of them at his table, and I told him I’d think it over. If our honk-honk business comes off, I shan’t need to, though, but we can’t get hold of that d﻿—﻿—﻿d Ball; he’d want to stand in with us, but I expect he’s got something good on somewhere else. By the way, Poldringer was asking after you last night. You must belong to his part of the country, eh? He said he thought he knew you, but I told him you were from Basle and wanted to get two cars across, and he said, ‘Oh, then it can’t be the man from Munich,’ but I thought to myself a man might have been in Munich and yet be in Basle now, eh, mate?”
-
-===Chinese===
-“哦，这可比从前什么时候都容易。”那人答道，“战前你还得跑一趟贝尔福（Belfort），如今用不着了——在这儿就能入伙。”
-
-“哈，这倒是个有用的消息。他们的总部在哪儿？”
-
-“哦，您只消上‘黑公牛’（Black Bull）酒馆找波尔德林格，要么晚上去咱们昨天去的那家酒馆，他昨天就坐在那儿。他桌边围了一大帮人，我跟他说我得考虑考虑。不过，要是咱们那档子汽车买卖做成了，我就用不着去了；可就是寻不着那个该死的巴尔！他本来该入咱们一股的，我看他八成在别处寻着了好买卖。对了，昨天夜里波尔德林格还打听您来着。您准是他老乡吧，呃？他说他觉得认得您，可我告诉他，您是巴塞尔人，想运两辆车过去，他就说：‘哦，那就不会是慕尼黑来的那个人了。’可我心里想，一个人兴许既在慕尼黑待过，如今又到了巴塞尔，呃，伙计？”
-
-===Original===
-“I’ve never been in Munich,” said Wenk; “he must have mistaken me for someone else.”
-
-“Well, it’s all the same thing, anyhow! We’ll get those cars through, eh? By the way, can you stand me a trifle of ready on the job?”
-
-“A fifty?” asked Wenk.
-
-“Oh well, if it’s not inconvenient, I’d like two fifties.”
-
-===Chinese===
-“我从没去过慕尼黑。”文克说，“他准是把我认成别人了。”
-
-“嗐，反正都是一回事！咱们把那两辆车弄过去，呃？对了，这活儿您能先支我一点儿现钱吗？”
-
-“五十？”文克问。
-
-“哦，要是方便的话，我想借两张五十的。”
-
-===Original===
-“One’s all I can spare at the moment,” said Wenk, pulling a fifty-mark note out of his waistcoat-pocket.
-
-“You needn’t be afraid of showing your purse, even if it has a hole in it,” remarked the man.
-
-“You wouldn’t buy any more with fifty out of my purse than you can with that one!”
-
-“Well, all right; no offence! Where are you staying?”
-
-===Chinese===
-“眼下我匀得出一张。”文克说着，从马甲口袋里抽出一张五十马克的钞票。
-
-“您就是钱包上有个窟窿，也不必怕掏出来给人看哪。”那人说。
-
-“就算从我钱包里再掏五十，您能买到手的，也不会比您手里那张多！”
-
-“行行行，别见怪！您住哪儿？”
-
-===Original===
-“In Barbarossa,” said Wenk, at a venture.
-
-“Oh, if the folks there get hold of you, you won’t get out of their clutches, I can tell you! You go to the Black Bull. They’ll look after you properly there, and everything is arranged so that you can fly off as easily as these greenbacks will. Not a trace left behind!”
-
-Next morning Wenk flew back to Munich. His trip had been successful, and the journey in the pure clean air, cold though it was in the upper regions, invigorated him. He felt as if he were gathering the threads together in his hand and they were about to form a vast and invisible net, and he, the fisherman, felt himself ready and able to drag it in.
-
-===Chinese===
-“巴巴罗萨（Barbarossa）。”文克随口诌了个名目。
-
-“哦，那地方的人要是缠上您，您可就脱不了身喽，我告诉您！您去‘黑公牛’吧。那儿的人会把您伺候得妥妥帖帖，什么都安排得好好的——您想开溜，就跟这些票子一样容易，一点痕迹也不留！”
-
-次日清晨，文克飞回慕尼黑。此行大有所获；高空虽寒，一路纯净清爽的空气却令他精神一振。他觉得，仿佛千条丝线正在他手中收拢，即将织成一张巨大而无形的网；而他，这个撒网人，自觉胸有成竹，只待收网。
-
----
-
-===Original===
-An hour before Wenk took up his stand at the grimy window of the iron-foundry opposite the Black Bull, the following conversation was carried on between Constance and Munich:
-
-“Hulloa, Dr. Dringer speaking. Who is there?”
-
-“Hulloa, this is Dr. Mabuse. What is it, please?”
-
-===Chinese===
-就在文克到“黑公牛”对面那家铸铁厂、在油腻污暗的窗后开始蹲守的一小时之前，康斯坦茨与慕尼黑之间进行了如下一通电话：
-
-“喂，我是德林格医生（Dr. Dringer）。您是哪位？”
-
-“喂，我是马布斯博士。有何见教？”
-
-===Original===
-“The invalid seems to be staying here. I am not quite certain yet that it is he, but I thought I recognized him. I am anxious for instructions.”
-
-“That’s very strange. He was in Munich to my certain knowledge just about four o’clock yesterday. What time did you think you saw him, Doctor?”
-
-“At half-past seven!”
-
-“But the express does not leave until 7 p.m. and only reaches Lindau at 11 p.m. Even if he had used a car he could not possibly have reached Constance by half-past seven!”
-
-===Chinese===
-“那位‘病人’似乎下榻在本处。我还不能完全确定就是他，但我自觉认出来了。我亟盼指示。”
-
-“这就怪了。据我所知，昨天四点钟他还明明在慕尼黑。医生，您觉得自己是在几点钟见到他的？”
-
-“七点半！”
-
-“可是快车要到晚上 7 点才发车，抵达林道已是 11 点。就算他坐汽车，7:30 也绝到不了康斯坦茨！”
-
-===Original===
-“It is possible that I may have been mistaken, but hardly likely. I can’t at once abandon the idea that it was the lunatic we are searching for.”
-
-“Well, in any case, my dear colleague, prosecute your inquiries, and if you are convinced, use the safest means at your command.”
-
-“You mean the strait-waistcoat, Doctor?”
-
-“Certainly, for you know he is dangerous to the community. Have you any other news? What about those neurotic patients?”
-
-===Chinese===
-“我有可能看错，但可能性很小。我一时撇不下这个念头：那就是我们正在寻找的那个疯子。”
-
-“那么，无论如何，亲爱的同行，请继续查证；一旦确信属实，就用您手上最稳妥的手段。”
-
-“您是指拘束衣吧，博士？”
-
-“正是，您知道，他对社会是个危险人物。还有别的消息吗？那几位神经症患者怎么样了？”
-
-===Original===
-“They are quite ready to go to the sanatorium, and they start tomorrow.”
-
-“Good. That’s all, thank you. My best wishes to you, Doctor.”
-
-Mabuse went up and down his room in considerable excitement. How could it be possible that the State Attorney, who was still in Munich at 4 p.m. should have been seen in Constance at 7:30 p.m.? Might not George be mistaken?
-
-===Chinese===
-“他们都已收拾停当，明天就动身去疗养院。”
-
-“好。就这些，谢谢。祝您一切顺利，医生。”
-
-马布斯在房间里来回踱步，激动难平。那位检察官下午 4 时还在慕尼黑，怎么可能在晚上 7:30 被人看见出现在康斯坦茨？会不会是格奥尔格弄错了？
-
-===Original===
-He dressed himself as a messenger and repaired to the Amandastrasse, where Wenk had his chambers. He rang his doorbell, and a servant opened to him.
-
-“Can I see the State Attorney?” he asked.
-
-“He is not at home. Give me the letter.”
-
-===Chinese===
-他乔装成送信人，前往文克设寓的阿曼达街（Amandastrasse）。他按响门铃，一个仆人开了门。
-
-“我能见一见检察官先生吗？”他问。
-
-“他不在家。信给我吧。”
-
-===Original===
-“I was to give it to him personally.﻿ ﻿… When will he be back?”
-
-“I do not know.”
-
-“Has he gone away for long, or shall I be able to hand him the letter this afternoon?”
-
-===Chinese===
-“这信我得当面交给本人。……他什么时候回来？”
-
-“我不知道。”
-
-“他出门要很久吗？还是今天下午我就能把信交到他手上？”
-
-===Original===
-“His honour did not leave word.”
-
-“Ah, then I must rely on you,” said the messenger. “You will be sure to deliver the letter, won’t you?”
-
-“Certainly, give it here,” and the man glanced at the address, but it was directed to the State Attorney, Dr. Müller, and he said, “You are making a mistake. Herr von Wenk is the barrister who lives here.”
-
-===Chinese===
-“老爷没有留话。”
-
-“啊，那我只能仰仗您了。”信差说，“您一定会把信送到，是吧？”
-
-“当然，给我吧。”仆人瞥了一眼信封上的地址，可信是写给检察官米勒博士（Dr. Müller）的，便说：“您弄错了。住在这儿的是律师冯·文克先生。”
-
-===Original===
-“Good heavens, so they’ve given me the wrong number! I always say, ‘Write it down, gentlemen.’ And so I’ve made a mistake here. Where does the gentleman I want live?”
-
-“I don’t know him at all.”
-
-“Well, there’s nothing for it but to go back! Good morning!”
-
-===Chinese===
-“天哪，他们把门牌号报错了！我老是跟人说：‘先生们，写下来。’这不，我就弄岔了。我要找的那位先生住在哪儿？”
-
-“我根本不认识他。”
-
-“唉，那只好回去喽！早安！”
-
-===Original===
-The pseudo-messenger went off, knowing only half he wanted to know. On the way, enlightenment came to him. “Of course,” he said to himself, “he must have gone by aeroplane, and I can guess why.﻿ ﻿…”
-
-For an instant a mist swam before his eyes, so acutely did he feel this discovery of his. For the first time he measured his adversary’s powers. No one had ever used such means against him before. George had not yet sent off the discharged smugglers. Were they the reason of this hasty visit to Constance? Had his—Mabuse’s—band of watchers failed him? The matter became more difficult and dangerous every day, and recently several agents of the Foreign Legion had been discovered and arrested.
-
-“If Wenk has the whole gang imprisoned,” thought Mabuse, “one of them might blab enough to bring the inquiry home to me, and then for the first time I shall no longer be safe. I must have him got out of the way.﻿ ﻿… Why did George let him go, if he had even a suspicion that it might be the lawyer? A plague upon the softheartedness that allowed him to escape us at Schleissheim! My life is not safe until he is wiped out of existence! I shall have to prepare for flight, and I will be off to the Swiss frontier unless I know for certain by eight o’clock tonight whether George is arrested or not. Where did George see him? If I only knew that, for it all depends upon that! I am consumed with impatience, and my hatred of this destroyer of my peace is burning me like a fever. Supposing I never reach my kingdom of Citopomar!”
-
-===Chinese===
-这个假信差走开了，想知道的事只探到了一半。路上，他豁然醒悟。“当然，”他自语道，“他一定是坐飞机去的，缘故我也能猜到几分……”
-
-刹那间，一层薄雾在他眼前浮动——这一发现竟让他刺痛如斯。他头一回掂量出了对手的能耐。此前从没有人对他使过这样的手段。格奥尔格还没有把那批被开释的走私客送走。莫非他们就是这次康斯坦茨仓促之行的缘由？他——马布斯——豢养的那班眼线，难道失灵了？事情一天比一天棘手，一天比一天凶险，而近来外籍军团已有好几名密探被识破逮捕。
-
-“倘若文克把整伙人都关进了大牢，”马布斯思忖，“其中哪一个嘴巴不严，漏出的东西就够把查办引到我头上，到那时我头一回不再安全。必须除掉他。……格奥尔格既然疑心那可能是位律师，为什么还放他走？该死的妇人之仁，竟让他在施莱斯海姆从我们手里溜掉！不把他从这个世界上抹去，我的性命就一天不得安稳！我得做好出逃的准备——今晚八点之前若不能确知格奥尔格是否被捕，我就动身去瑞士边境。格奥尔格是在哪儿见到他的？我要是知道就好了，一切都系在这上头！我心焦如焚，对这个毁我安宁的人的仇恨，正像热病一样炙烤着我。万一我永远到不了我的锡托波马尔王国（Citopomar）呢！”
-
-===Original===
-Then Mabuse went home again, carrying a parcel for himself under his arm. He must be prepared for all eventualities. Should his dwelling be already secretly watched by the police, he was a messenger who had something to deliver, and there were cigars in the parcel. But his chambers were empty, and there was nothing suspicious in the neighbourhood.
-
-That evening he did not leave his house again. It was safer for him to see from the window who was coming to him than to find, on returning after absence, that someone had effected an entry and was watching at the window for him. He must be ready for anything that might happen!
-
-He spent the evening in examining his finances. There was yet six months’ work to be accomplished in Germany before he had the amount he had decided would be necessary. There he knew the ground well, and anywhere else it would take at least a year to accomplish the same result. The languages he was conversant with necessitated his being in countries where German and English were known. Six months! The words throbbed in his brain, and the blood mounted to his heart. “I shall stay!” he said aloud in his lonely room, and it seemed as if the defiance these words awoke rang through him like the blow of the hammer on the anvil.
-
-===Chinese===
-随后马布斯回了家，胳膊底下夹着一个给自己捎的包裹。他必须对一切不测有所防备。万一住处已受警方暗中监视，他就是一个有物投递的信差，包裹里装的是雪茄。但他的寓所空无一人，左近也没有丝毫可疑迹象。
-
-当天晚上他没有再出门。坐在窗前看清来客是谁，总比外出归来时发现有人已破门而入、正守在窗边等他来得安全。他必须对一切可能的变故严阵以待！
-
-这个晚上，他用来盘点自己的财务。还得在德国干上六个月，才能挣足他认定必需的数目。在德国，他熟门熟路；换到任何别的地方，要取得同样的成果，至少得花上一年。他通晓的语言，也限定他只能待在通用德语和英语的国度。六个月！这三个字在他脑子里突突直跳，热血涌上心头。“我留下！”他在空寂的房间里朗声说道；这几个字激起的决绝，仿佛铁锤砸在砧上的轰鸣，铮铮贯穿他的全身。
-
-===Original===
-Next morning at half-past seven there was an urgent telephone call from Constance. “Doctor Dringer speaking! I am sorry, but I fear I have misled my esteemed colleague. There is no further trace to be seen. Everything is in readiness for departure, and the other patients are prepared for their journey.”
-
-“It was a pity, Doctor. Ring up again this evening!”
-
-“You swine!” Mabuse growled between his teeth at his window, looking in the direction of Wenk’s chambers. “If it were only for this half-hour of uncertainty, you should pay for it with your life! The first attempt failed through a mere accident. There shall be no accident the next time!”
-
-===Chinese===
-次日清晨七点半，康斯坦茨来了紧急电话。“我是德林格医生！很抱歉，恐怕我误导致爱的同行了。眼下再看不到任何踪影。出发的一切均已就绪，其余的病人也做好了上路准备。”
-
-“可惜了，医生。今晚再来电话！”
-
-“你这头猪！”马布斯伫立窗前，朝着文克寓所的方向咬牙低吼，“哪怕只为这半个钟头的悬心，你也得拿命来偿！头一回失手，纯属偶然。下一回，绝不容再有偶然！”
-
-===Original===
-Mabuse left his house on foot, went to one of the fashionable hotels, and asked for the general manager, Herr Hungerbühler. Yes, he was there, and would be found in Room 115, he was told.
-
-When Mabuse entered the room unannounced, it was empty. “Spoerri!” he called softly. Then a cupboard door opened and Spoerri came out.
-
-“Wenk seems to be in Constance. George has just telephoned to me. Look after the matter. How is Cara getting on in prison?”
-
-===Chinese===
-马布斯步行出门，走进一家时髦旅馆，求见经理洪格比勒先生（Herr Hungerbühler）。他得到的答复是：在的，可以在 115 号房间找到他。
-
-马布斯不待通报便走进房去，房里空无一人。“施佩里（Spoerri）！”他轻声唤道。随即一扇柜门打开，施佩里从里面走了出来。
-
-“文克似乎在康斯坦茨。格奥尔格刚才来了电话。这件事你去料理。卡拉在狱中怎么样？”
-
-===Original===
-“It would be safer if she were out of the way altogether. Dead men tell no tales!”
-
-“No, I have already told you once, she is safer alive than dead,” answered Mabuse quickly.
-
-“In any case, I have got one of the warders under my control.”
-
-===Chinese===
-“若能让她彻底出局，才更安全。死人不开口！”
-
-“不，这话我已对你说过一回：她活着比死了更保险。”马布斯当即答道。
-
-“无论如何，我已经拿住了牢里的一名看守。”
-
-===Original===
-“Why?”
-
-“To contrive her escape, if she’s to be allowed to live!”
-
-“Fool!” cried Mabuse angrily. “I tell you she is safer where she is. If they were to break open her mouth with a crowbar she would never say anything. Stop talking such d﻿—﻿—﻿d nonsense. She is to come out when I leave Europe, not before! I came to tell you that I give you a month to get rid of Wenk. I make it so long, so that it may be safely undertaken. Make a note of the date, for he’s not to live a day longer than that!” and Mabuse went off, without a word of farewell.
-
-===Chinese===
-“做什么用？”
-
-“万一容她活下去，就安排她越狱！”
-
-“蠢货！”马布斯怒喝，“我告诉你，她待在原地最安全。就是用撬棍撬开她的嘴，她也绝不会吐露半个字。别再讲这种混账废话。等我离开欧洲时再放她出来，此前不行！我来是要告诉你：限你一个月除掉文克。把期限放得这么宽，是为求办得稳妥。把日子记下来——他多活一天也不行！”说罢马布斯扬长而去，连一句道别的话也没有。
-
-## Translator's Note / 译者说明
-
-===Original===
-Since there is no actual equivalent of the position of *Staatsanwalt* it is almost impossible to find an English rendering that conveys its full meaning. In part the duties assimilate those of the Public Prosecutor, but in England we can hardly conceive of an official of high judicial status personally identifying himself with his cases to the extent of disguising himself and playing the part of a detective. Wenk's position appears to combine some of the offices which would here be delegated to various individuals acting more or less independently as subordinates to a higher and single authority. He was a barrister and an LL.D., and a person of some influence, however, as his threat to the governor of the women's prison, and his treatment of the night editor prove.
-
-In accordance with modern German usage I have adhered to the original in dropping the "von," when intimates of the same social class are speaking to or of each other, maintaining it in the more formal intercourse and the reports tendered by social inferiors.
-
-Readers should note that in the currency now prevailing, the amounts staked by Hull and his friends would be tens of thousands, and his total losses would run into many millions.
-
-===Chinese===
-由于「检察官」（*Staatsanwalt*）一职在英语中并无真正对等的职位，要想找到一个能传达其全部含义的英文译名，几乎是不可能的事。就职责而言，其一部分与公诉人（Public Prosecutor）相近，但在英格兰，我们很难设想一位具有崇高司法地位的官员，会亲自投入自己的案件到这般地步——竟然乔装改扮，扮起侦探的角色。文克的职位，似乎把在此间通常会分派给若干人等担任的职务合于一身；这些人各自行事，颇多独立，同为更高一元权威的属下。不过，他身为出庭律师（barrister），兼有法学博士学位（LL.D.），也是个颇具影响的人物——他对女子监狱典狱长的威吓，以及他对夜班编辑的处置，便是明证。
-
-依照现代德语用法，笔者遵循原文处理：同一社会阶层中关系亲近的人彼此称呼或谈及对方时，略去「冯」（von）字；而在较为正式的交往场合，以及社会地位较低者呈递的报告中，则保留该字。
-
-读者应留意：按现今通行的币值折算，赫尔及其友人所下的赌注当以数万计，而他的全部输金则高达数百万。
 
 ## V / 五
 
@@ -3995,6 +3425,576 @@ The town was enveloped as in a misty fog, impressionable and passionate as the h
 
 整座城像裹在一团迷雾里，像人心一样易感而狂热，连城外的春色也为之黯淡。投在人生上的灯光变得刺眼，影子则黑得狂乱而逼人。人心被撕成两半，到处都是内在的交战。
 
+## IX / 九
+
+===Original===
+At four o’clock there was a telephone call from Frankfurt. “George Strümpfli, artist, was born in Basle in 1885, and lived at the address indicated from January 1st to December 10th last year. He has now gone abroad, his whereabouts being unknown. In the records he is entered as of Swiss nationality, and he is a married man.”
+
+From the register of the town inhabitants Wenk learnt that Cara Carozza was described as follows: “Maria Strümpfli, formerly Essert, known as Cara Carozza, dancer, born in Brunn, May 1, 1892, arrived in Munich from Copenhagen.”
+
+Wenk wondered how the pronunciation of “Georsh” instead of George could have arisen, for both these people were South Germans by speech, and “Georsh” was only heard in North Germany.
+
+===Chinese===
+四点钟，法兰克福来了电话。“艺术家格奥尔格·施特吕姆普夫利（George Strümpfli），1885 年生于巴塞尔（Basle），去年 1 月 1 日至 12 月 10 日居于所示地址。现已出境，下落不明。登记册上载为瑞士籍，已婚。”
+
+文克又从市民登记册上查得，卡拉·卡罗扎的名下登记如下：“玛丽亚·施特吕姆普夫利，原姓埃塞特（Essert），以卡拉·卡罗扎之名行世，舞者，1892 年 5 月 1 日生于布伦（Brunn），由哥本哈根抵达慕尼黑（Munich）。”
+
+文克暗自纳闷，“格奥尔格”（George）怎么会被念成“格奥尔什”（Georsh），因为这两人口音都是南德腔，而“格奥尔什”这种念法，只有在北德才听得到。
+
+===Original===
+He went again to see the dancer, who was now in a prison cell.
+
+“I don’t want anything to do with you,” she said in a harsh voice to Wenk. “You say you are going to help me, and yet you put me in prison.”
+
+“It was not I: that is a mistake on your part. It is the examining counsel, as I told you at once. I am only here to clear up one difficulty in the case, and that is the name you called out. That is the point at issue.”
+
+“Indeed! you seem rather concerned about the verdict.”
+
+“Yes, of course we are. If you were prepared to help us we might get over the difficulty. Let me see, you said your husband’s name was Carl﻿ ﻿… Carl Strümpfli, wasn’t it?”
+
+===Chinese===
+他又去探视那位舞女，她如今已关进了监狱牢房。
+
+“我不想跟您有任何瓜葛。”她冲文克厉声说道，“您口口声声说要帮我，却把我扔进了监狱。”
+
+“那不是我：您弄错了。是预审法官的安排，我当初就跟您讲明了。我来只为澄清本案的一个疑难，就是您喊出的那个名字。争议的症结正在这里。”
+
+“是嘛！您倒挺关心判决结果。”
+
+“我们当然关心。您若肯帮我们一把，这道难关未尝不能渡过。让我想想，您说过您丈夫名叫卡尔……卡尔·施特吕姆普夫利，对吧？”
+
+===Original===
+“In case you forget it again, his name is George.”
+
+“He is a Swiss?”
+
+“You have evidently been inquiring about him.”
+
+“Certainly,” said Wenk. “And so he is called George. Now tell me, although you may think it a foolish question, had you any special name for him?”
+
+“No.”
+
+===Chinese===
+“省得您再忘掉：他的名字是格奥尔格。”
+
+“他是瑞士人？”
+
+“您分明去打听过他了。”
+
+“当然。”文克说，“所以他叫格奥尔格。那么请告诉我——您也许会觉得这问题问得蠢——您可曾用什么特别的名字称呼过他？”
+
+“没有。”
+
+===Original===
+“You never called him anything but.﻿ ﻿…”
+
+“George. No, only George. When can I get away from here?”
+
+“Ah, that depends upon the examining counsel.”
+
+“Well then, he ought to be here. It is shameful that a well-known artiste like me should.﻿ ﻿…”
+
+“You see, unfortunately everything must take its prescribed course. ‘Without respect of individuals,’ as the legal phrase runs. I cannot promise you any more than my own help.”
+
+===Chinese===
+“除了……您从没叫过他别的？”
+
+“格奥尔格。没有，只有格奥尔格。我什么时候能离开这儿？”
+
+“唉，那要看预审法官了。”
+
+“那他就该到这儿来。像我这样一位知名艺人，竟然……真是岂有此理。”
+
+“您瞧，很不巧，一切都得按规定的程序走。用法律上的话来说，‘不徇个人情面’。除了我本人的助力，我无法许诺您更多。”
+
+===Original===
+“You are going away again? And without me?”
+
+“For the moment I cannot do anything else.”
+
+The dancer turned away.
+
+===Chinese===
+“您又要走了？还不带上我？”
+
+“眼下我别无他法。”
+
+舞女转过身去。
+
+===Original===
+Wenk went to the scene of the crime. He had previously studied the list of those living in its vicinity, and especially those in the Finkenstrasse. He took two plainclothes policemen with him, one of them being the constable who had pursued the criminals as far as the park wall. They examined the wall by daylight; it showed scratches from the tips of shoes, and on the top was a trace of blood. Possibly someone had been lifted up who grasped the top with his hands. In the clear February day the light fell pitilessly on that trace of the murdered Hull.
+
+Wenk entered the houses, many of which, he perceived, led at the back to the park. He spoke to all their occupants separately. Some had heard a noise in the night, but they did not consider that anything unusual, and in the houses themselves, as they told Wenk, they had heard nothing.
+
+===Chinese===
+文克前往案发之地。他事先已研究过那一带的住户名单，尤其是芬肯街（Finkenstrasse）沿街的住户。他带上两名便衣警察，其中一名便是当晚追击歹人、直追到公园墙下的警员。众人在白昼光线下察看那堵墙：墙上留有鞋尖蹬出的划痕，墙顶上有一抹血迹。也许有人被托举上去，双手扒住了墙沿。二月的晴日里，天光无情地照在那道血痕上——遇害的赫尔留下的痕迹。
+
+文克走进一幢幢宅子，发觉其中不少的后面都直通公园。他把住户逐一分开询问。有人说夜里听见过响动，但并不觉得有什么反常；至于宅子里面，他们对文克说，什么也没听见。
+
+===Original===
+He examined the park on the other side of the wall. There was nothing to be seen there beyond a trace of many footprints in one spot, where they had apparently jumped down, for some of the impressions were fairly deep. But this spot had been raked, and carbolic acid thrown upon it. There was an empty tin near, which from its smell had evidently contained carbolic. This precaution was doubtless taken in case the police hounds should be requisitioned, and it might have been put there beforehand, but he did not quite understand the reason, and decided to test it by means of a hound. It took up the scent in the Jägerstrasse, ran to the wall and jumped up on it, but when they lifted it on the other side it went no further. It turned away in disgust at the smell of the carbolic, ran up and down the wall and then back again, always in the same direction, and yet always as if irresolute. It tried to spring into the air.
+
+Wenk had it lifted over the wall again, but when the hound was on the top, and the man on the other side ready to receive it, it escaped from him and ran, barking furiously, along the top. It did not run far, but remained in one spot, barking, with its head downwards, towards the yard of one of the houses, trying to jump down there. Then with one spring the hound was over, running towards the house, where it stood still at the outer wall. This Wenk examined closely, perceiving marks of scratches occurring at regular intervals upwards. Here undoubtedly people had climbed up by means of a ladder, and the tracks led to a window on the first floor. The room it belonged to was empty, and he asked the people of the house how long it had been so. Then all the other lodgers were astonished, for they said it was occupied. One of them exclaimed, “But Georsh is living there!”
+
+Wenk’s heart gave a sudden leap.
+
+===Chinese===
+他察看了围墙另一侧的公园。那里什么也没有，只有一处地上留着杂沓的脚印，他们显然是从那里跳下去的，因为有几枚印痕相当深。但这一处已被耙平，还泼了石炭酸。旁边丢着一只空铁皮罐，从气味判断，原先装的显然就是石炭酸。这一手防范，无疑是为防警方调遣警犬，也可能是事先布置下的；但个中缘由他还看不透，于是决定牵一条警犬来试。那狗在耶格街（Jägerstrasse）衔起嗅迹，一路追到墙边，一跃而登上墙头；可人们把它抱到墙那头，它却再不肯前行。它厌恶地避开石炭酸的气味，沿着墙头跑上跑下，又折回来，始终朝着同一个方向，却又始终像踌躇不决。它一次次向空中跃扑。
+
+文克让人再把它举过墙去；可警犬一到墙顶，那一头的人也张臂待接，它却挣脱出去，狂吠着沿墙顶奔逃。它跑出没多远便停在一处，低头朝着某一座宅子的院子狂吠，想往那儿跳下去。转眼间警犬一跃而过，直奔那座宅子，在宅子的外墙跟前站定。文克凑近细察这面墙，看出自下而上留着间隔匀称的抓蹭痕迹。无疑，有人在此架梯攀过，痕迹直通二楼的一扇窗。窗内那个房间空空如也，他便问宅中之人，这房间空了多久。众房客一听都愕然，因为据他们说，那房间是有人住的。其中一个失声嚷道：“可格奥尔什就住在那儿呀！”
+
+文克的心猛地一跳。
+
+===Original===
+“Who?” he said quickly. “What was his name?”
+
+Again the answer was “Georsh.”
+
+“Did you know him?” he asked of one woman.
+
+“Certainly I knew Georsh!” she replied.
+
+===Chinese===
+“谁？”他急急问道，“他叫什么名字？”
+
+回答依旧是“格奥尔什”。
+
+“您认识他吗？”他问其中一名妇人。
+
+“格奥尔什我怎么会不认得！”她答道。
+
+===Original===
+“Was that his surname?”
+
+“I don’t know.”
+
+“Who used to call him that?”
+
+“The fellows who were always coming to see him.”
+
+“So his name was George?” went on Wenk, desirous of being quite certain.
+
+===Chinese===
+“那是他的姓吗？”
+
+“不知道。”
+
+“都管他这么叫？”
+
+“老来找他的那帮家伙，都这么叫他。”
+
+“这么说，他名叫格奥尔格？”文克追问，只求十足确定。
+
+===Original===
+“No, he was called Georsh,” answered one of them.
+
+“Has he lived here long?”
+
+Nobody knew exactly; some thought it was about a year, but he was hardly ever at home. He tried to get a description of the man, but then a curious fact came to light. Even about the colour of his hair they could not agree. One said he was blue-eyed, another declared his eyes were dark. He was rather tall and thin, and dressed like a sailor. Again, he looked rather like an athlete.
+
+===Chinese===
+“不是，他叫的是格奥尔什。”其中一人答道。
+
+“他在这儿住得久吗？”
+
+谁也说不准；有人说大约一年了，但他难得着家。文克想请他们描述此人的相貌，结果却冒出一桩怪事来：连他头发的颜色，众人都谈不拢。一个说他是蓝眼睛，另一个一口咬定他是深色眼睛。他个子高挑清瘦，穿戴像个水手；时而又说，他看上去倒像个体魄健壮的运动员。
+
+===Original===
+“What was he then? What was his calling?”
+
+“They said he was a commercial traveller.”
+
+It was curious that there was no mention of this Georsh as an occupant of the house; he was not on the list given to Wenk.
+
+===Chinese===
+“那他究竟是什么人？干的哪一行？”
+
+“他们说他是个旅行推销员。”
+
+奇怪的是，住户名册上压根没有这个格奥尔什；交给文克的那份名单上，也没有他。
+
+===Original===
+Wenk went to the Town Register Office, and with the help of the officials he ascertained that one occupant of the house had been a George Hinrichsen from the Elbe district. He had left the place about a month before, and said he was going to Ravensburg, and after that the room had been taken by a commercial traveller named Poldringer.
+
+It was quite clear to Wenk that Hinrichsen and Poldringer the traveller were one and the same person. It was just a month ago that Hull had had that memorable conversation with Wenk. And Hinrichsen and Poldringer were the same individual as the murderer of Hull, or at least the person who directed the murder, and it was his name that the dancer had called out. Possibly the direction Hinrichsen had taken in departure also agreed with this, for Constance lay near Ravensburg, and Switzerland could be reached from there.
+
+Wenk telegraphed to the Constance head-office, with special reference to the passport stations. A few hours later the police officials there telegraphed back that a man named Poldringer had notified his arrival there. He gave Bavaria as his native State, and this had struck the registering official as curious, because the man used a dialect that was unmistakably North German. On that account the police kept him under surveillance. They ascertained that he frequented the society of people who were suspected of smuggling goods across the Swiss frontier. He often travelled by the steamer to Lindau. “Expect me today in Constance,” telephoned Wenk finally.
+
+===Chinese===
+文克前往市民户籍登记处，在办事员的协助下查明：那座宅子曾住过一个易北河地区来的格奥尔格·欣里希森（George Hinrichsen）。此人约一个月前离去，说是要前往拉文斯堡（Ravensburg）；此后那个房间由一个名叫波尔德林格（Poldringer）的旅行推销员租下。
+
+在文克看来，欣里希森与推销员波尔德林格分明是同一人。恰恰一个月前，赫尔才同文克有过那次难忘的谈话。而欣里希森也好、波尔德林格也好，正是杀害赫尔的凶手本人，至少也是幕后主持那场谋杀的人——舞女当时喊出的正是这个名字。或许欣里希森离开时取道的方向也与此相合：康斯坦茨（Constance）就在拉文斯堡左近，从那里便可进入瑞士。
+
+文克致电康斯坦茨警察总局，特别提请各护照检查站留意。几小时后，当地警员回电：一个名叫波尔德林格的人已前来申报户口。他自报原籍巴伐利亚，登记官员顿觉蹊跷，因为此人一口北德方言，错不了。为此警方将他置于监视之下。他们查明，他常混迹于涉嫌向瑞士边境走私货物的人群之中，还常搭轮船去林道（Lindau）。“今天在康斯坦茨等我。”文克最后在电话里说。
+
+===Original===
+Wenk immediately prepared for a journey. He could reach Constance before night if the little monoplane belonging to a friend of his, which was always at his service, were ready for a flight. He telephoned to him and ascertained that it was.
+
+At four o’clock he departed, and in the deepening twilight he descended at the Petershaus aerodrome near Constance. The police described the locality in which these profiteers and smugglers were to be found. He disguised himself as a chauffeur and went to one of their inns to get some supper. He addressed one man whom he thought to be of their party, saying that he could get hold of two cars, and also some sort of export licence, as long as it wasn’t looked at too closely, but if he had the help of one or, better still, of two bold fellows it could be done quite easily. There would be a profit of about ten thousand in it, for the cars were bought in the autumn of 1918 and had been kept hidden ever since. They were first-class cars that had belonged to two generals.
+
+The other did not take long to consider. He would broach the matter to a friend of his, and the three of them would soon pull it off. They went together later to another tavern, which the friend often frequented, but he did not appear.
+
+===Chinese===
+文克当即准备动身。倘若他一位朋友的那架小单翼机可以起飞——那架飞机向来随他调用——他天黑之前便能抵达康斯坦茨。他打电话过去，确认可以。
+
+四点钟他启程，在渐浓的暮色中降落于康斯坦茨近郊的彼得斯豪斯（Petershaus）机场。警方向他描述了这帮暴利贩子和走私客出没的地段。他化装成汽车司机，走进一家他们常去的酒馆吃晚饭。他看中一个像是他们一伙的人，凑上去攀谈，说自己能弄到两辆汽车，还能搞到一份类似出口许可证的东西——只要没人细看就行；再有一两个胆大的伙计相助，两个更好，这事便轻而易举。这里头大约有一万马克的赚头，因为这两辆车是 1918 年秋天买的，此后一直藏着不露面。都是一流好车，原属两位将军所有。
+
+对方没怎么犹豫。他要向一个朋友提起这桩买卖，他们仨很快就能办成。随后两人一同去了那朋友常光顾的另一家酒馆，可他没有露面。
+
+===Original===
+“What is his name?” asked Wenk. “Perhaps I know him.”
+
+“He is called Ball, but you may have known him under some other name. Most of us find it convenient to have one or two different names here; you know all about that, don’t you?”
+
+“Of course I do,” said Wenk.
+
+===Chinese===
+“他叫什么名字？”文克问，“说不定我认识他。”
+
+“他叫巴尔（Ball），不过您知道的，兴许是他别的名字。我们这号人在这儿备下一两个不同的名字是常事，图个方便——这里头的门道您都懂，不是吗？”
+
+“这我自然懂。”文克说。
+
+===Original===
+Then he grew suddenly pale, for just then a man entered, in whom he thought he recognized the chauffeur who had driven him to Schleissheim in the car filled with poison gas. Everything was at stake. Wenk’s disguise was rather a sketchy one. Supposing this man were the Ball they were expecting! If he came to their table and sat down, he would probably recognize Wenk, and the whole story would come out. He employed all his powers to regain his self-control, and tried to disguise his features by contracting his facial muscles. He had already taken the precaution of seating himself in a dark corner.
+
+But the newcomer sat down at some distance from him at a large table where several young fellows were already sitting. He had his back to Wenk, but the lawyer felt he must not venture any further, and promising a rendezvous for the next evening, he hastily took his leave.
+
+He went to the police-station, stated where he had been, and described the suspected man. The sergeant of police sent for a constable, who said that according to the description the man must be Poldringer.
+
+===Chinese===
+这时他倏地脸色发白：恰好有个人走进酒馆，他觉得认出此人正是当日开着那辆满车毒气的汽车、把他送往施莱斯海姆（Schleissheim）的司机。一切都押在这上头了。文克的化装本就草率。万一此人正是他们等的那个巴尔呢！倘若他走过来在桌边坐下，多半会认出文克，全盘皆输。他使出全部定力恢复镇定，又收紧面部肌肉，想让相貌变个样子。亏得他早有防备，拣了个昏暗的角落坐下。
+
+但新来的那人却在离他挺远的一张大桌旁落座，桌边已经坐着几个年轻人。他背对着文克，可这位律师觉得再不敢冒险逗留，遂约定明晚再碰头，匆匆告辞而去。
+
+他去了警察局，说明自己到过哪里，又描述了那个嫌疑人的相貌。警长唤来一名警员，此人听完描述说，这人必是波尔德林格无疑。
+
+===Original===
+“Could we be certain of that? I should like the fact established during the night. But I beg of you to proceed cautiously in the matter, for this man is armed at all points!” urged Wenk.
+
+Then he thought it would be better not to go there, said the constable. It was but a small town, and all the police officials, even the plainclothes men, knew these profiteers. His sudden appearance might give the alarm.
+
+“Well then, I must manage without that. Do you know where he lives?”
+
+===Chinese===
+“能确凿无疑吗？我希望今夜之内坐实此事。但我恳请诸位务必谨慎行事，这个人可是全副武装、处处设防！”文克力陈道。
+
+那警员说，如此说来最好还是别上那儿去。这不过是座小城，全体警务人员连便衣都算上，都认得这帮暴利贩子。他骤然露面，恐怕会打草惊蛇。
+
+“那好吧，没有这一手我也能办。你知道他住在哪儿吗？”
+
+===Original===
+“Certainly.”
+
+“Then take me there at once.”
+
+The sergeant took Wenk to a byway where stood a shabby old inn, which was divided into many courtyards at the back. Wenk at once recognized that it would be extremely difficult to carry through any arrest here without a large body of police, and so many constables could not be quickly and easily procured in a small town like this.
+
+===Chinese===
+“知道。”
+
+“那就立刻带我去。”
+
+警长带文克来到一条僻巷，巷里立着一家破旧的老客栈，宅子后头分隔成好几个院落。文克一眼看出，不调动大批警力，想在此地实施逮捕几乎不可能；而在这样一座小城，这么多警员既难以迅速调集，也无法悄悄瞒过众人。
+
+===Original===
+Opposite the house was an iron-foundry. Here Wenk spent the next forenoon in company with a constable who knew Poldringer, the two concealing themselves behind a dust-begrimed window.
+
+When, about eleven o’clock, the man whom Wenk knew as the sandy-bearded man’s chauffeur came out of the house, the constable nudged him, saying, “That is Poldringer!”
+
+“That’s my man!” said Wenk.
+
+===Chinese===
+客栈对面是一家铸铁厂。第二天上午，文克便在厂里度过，陪他的是一名认识波尔德林格的警员，两人藏身在一扇积满尘垢的窗户后面。
+
+十一点钟光景，那个被文克认作沙色胡须男子司机的家伙从宅子里出来，警员用胳膊肘碰了碰他：“那就是波尔德林格！”
+
+“正是我要找的人！”文克说。
+
+===Original===
+In the afternoon he had a consultation with the head of the Criminal Investigation Department. Wenk said it was not a case of arresting one man, but of getting rid of the whole gang, for here in Constance, as one might say, there was but one division of the army whose general headquarters was in Munich, and until one could lay hold of the leader it was not worth while to secure a dozen or so of his accomplices. Wenk advised their not making use of the announcement of a reward of five thousand marks for information (which had been drawn up contrary to his wish), but rather that they should keep a close watch upon what they now knew to be one of the haunts of the gang. That would be the safest way of entrapping their leader, for if they seized the chauffeur now, his master would receive emphatic warning. And this man, Wenk told them, was undoubtedly one of the most daring criminals to be met with in the last ten years. It was not only a money reward, but fame, that might be looked for, and the constables all promised to do what they could.
+
+In the evening Wenk met the young man who was going to help him get rid of the cars at a big profit. His friend had left the town, he said, for things had gone badly of late. Switzerland was overdone with German goods, and the German authorities seemed to be regaining their control of the Lake. They might soon be starving, he said. But *he* knew what to do. He wasn’t going to starve, and sooner than be driven out of the place by hunger, he would join the Foreign Legion. Then at least he would be safe from the German authorities. He could fill his belly in peace, and if he were shot down it would be as a free man, whereas if he stayed here he was bound to end in quod.
+
+Wenk asked what he had to do to get into the Foreign Legion.
+
+===Chinese===
+下午，他与刑事侦查科的负责人商议。文克说，这不是抓一个人的问题，而是要端掉整个团伙；可以说，康斯坦茨这边不过是那支军队的一个师，司令部设在慕尼黑；拿不到统帅，先捉住十来个党羽毫无意义。文克建议，不要启用那份悬赏五千马克征集线索的通告（它违背文克的心意拟就），而应密切监视这个现已查明为团伙巢穴之一的地方。那才是诱捕其首领最稳妥的路数；因为若此刻拿下那司机，他的主子便会得到响亮的警讯。而此人，文克告诉他们，无疑是近十年来所能遇到的最胆大包天的罪犯之一。这桩差使指望到手的不止是一笔赏金，还有名声；警员们无不答应竭尽全力。
+
+傍晚，文克见到那个要帮他高价脱手汽车的年轻人。那人说，他的朋友已经离城，因为近来市面很不景气。瑞士的德国货已经泛滥成灾，德国当局似乎正在重新把博登湖（Lake Constance）管控起来。他说，他们眼看就要挨饿了。可*他*知道该怎么办。他是不会挨饿的；与其被饥饿从这地方撵走，他宁可去投外籍军团（Foreign Legion）。那样至少德国当局拿他没辙。他能安安稳稳填饱肚子；就算吃枪子儿，也是作为自由人倒下的；可要是留在这儿，迟早免不了蹲班房。
+
+文克问，要进外籍军团得怎么办。
+
+===Original===
+“Oh, that’s easier than ever it was,” answered the man. “Before the war you had to go to Belfort, but now that’s not necessary﻿—you can join up here.”
+
+“Well, that’s a good thing to know. What’s the address of their headquarters?”
+
+“Oh, you only need go to the Black Bull and ask for Poldringer, or else come in the evening to the tavern we went to yesterday, for he was sitting there. He had got a lot of them at his table, and I told him I’d think it over. If our honk-honk business comes off, I shan’t need to, though, but we can’t get hold of that d﻿—﻿—﻿d Ball; he’d want to stand in with us, but I expect he’s got something good on somewhere else. By the way, Poldringer was asking after you last night. You must belong to his part of the country, eh? He said he thought he knew you, but I told him you were from Basle and wanted to get two cars across, and he said, ‘Oh, then it can’t be the man from Munich,’ but I thought to myself a man might have been in Munich and yet be in Basle now, eh, mate?”
+
+===Chinese===
+“哦，这可比从前什么时候都容易。”那人答道，“战前你还得跑一趟贝尔福（Belfort），如今用不着了——在这儿就能入伙。”
+
+“哈，这倒是个有用的消息。他们的总部在哪儿？”
+
+“哦，您只消上‘黑公牛’（Black Bull）酒馆找波尔德林格，要么晚上去咱们昨天去的那家酒馆，他昨天就坐在那儿。他桌边围了一大帮人，我跟他说我得考虑考虑。不过，要是咱们那档子汽车买卖做成了，我就用不着去了；可就是寻不着那个该死的巴尔！他本来该入咱们一股的，我看他八成在别处寻着了好买卖。对了，昨天夜里波尔德林格还打听您来着。您准是他老乡吧，呃？他说他觉得认得您，可我告诉他，您是巴塞尔人，想运两辆车过去，他就说：‘哦，那就不会是慕尼黑来的那个人了。’可我心里想，一个人兴许既在慕尼黑待过，如今又到了巴塞尔，呃，伙计？”
+
+===Original===
+“I’ve never been in Munich,” said Wenk; “he must have mistaken me for someone else.”
+
+“Well, it’s all the same thing, anyhow! We’ll get those cars through, eh? By the way, can you stand me a trifle of ready on the job?”
+
+“A fifty?” asked Wenk.
+
+“Oh well, if it’s not inconvenient, I’d like two fifties.”
+
+===Chinese===
+“我从没去过慕尼黑。”文克说，“他准是把我认成别人了。”
+
+“嗐，反正都是一回事！咱们把那两辆车弄过去，呃？对了，这活儿您能先支我一点儿现钱吗？”
+
+“五十？”文克问。
+
+“哦，要是方便的话，我想借两张五十的。”
+
+===Original===
+“One’s all I can spare at the moment,” said Wenk, pulling a fifty-mark note out of his waistcoat-pocket.
+
+“You needn’t be afraid of showing your purse, even if it has a hole in it,” remarked the man.
+
+“You wouldn’t buy any more with fifty out of my purse than you can with that one!”
+
+“Well, all right; no offence! Where are you staying?”
+
+===Chinese===
+“眼下我匀得出一张。”文克说着，从马甲口袋里抽出一张五十马克的钞票。
+
+“您就是钱包上有个窟窿，也不必怕掏出来给人看哪。”那人说。
+
+“就算从我钱包里再掏五十，您能买到手的，也不会比您手里那张多！”
+
+“行行行，别见怪！您住哪儿？”
+
+===Original===
+“In Barbarossa,” said Wenk, at a venture.
+
+“Oh, if the folks there get hold of you, you won’t get out of their clutches, I can tell you! You go to the Black Bull. They’ll look after you properly there, and everything is arranged so that you can fly off as easily as these greenbacks will. Not a trace left behind!”
+
+Next morning Wenk flew back to Munich. His trip had been successful, and the journey in the pure clean air, cold though it was in the upper regions, invigorated him. He felt as if he were gathering the threads together in his hand and they were about to form a vast and invisible net, and he, the fisherman, felt himself ready and able to drag it in.
+
+===Chinese===
+“巴巴罗萨（Barbarossa）。”文克随口诌了个名目。
+
+“哦，那地方的人要是缠上您，您可就脱不了身喽，我告诉您！您去‘黑公牛’吧。那儿的人会把您伺候得妥妥帖帖，什么都安排得好好的——您想开溜，就跟这些票子一样容易，一点痕迹也不留！”
+
+次日清晨，文克飞回慕尼黑。此行大有所获；高空虽寒，一路纯净清爽的空气却令他精神一振。他觉得，仿佛千条丝线正在他手中收拢，即将织成一张巨大而无形的网；而他，这个撒网人，自觉胸有成竹，只待收网。
+
+---
+
+===Original===
+An hour before Wenk took up his stand at the grimy window of the iron-foundry opposite the Black Bull, the following conversation was carried on between Constance and Munich:
+
+“Hulloa, Dr. Dringer speaking. Who is there?”
+
+“Hulloa, this is Dr. Mabuse. What is it, please?”
+
+===Chinese===
+就在文克到“黑公牛”对面那家铸铁厂、在油腻污暗的窗后开始蹲守的一小时之前，康斯坦茨与慕尼黑之间进行了如下一通电话：
+
+“喂，我是德林格医生（Dr. Dringer）。您是哪位？”
+
+“喂，我是马布斯博士。有何见教？”
+
+===Original===
+“The invalid seems to be staying here. I am not quite certain yet that it is he, but I thought I recognized him. I am anxious for instructions.”
+
+“That’s very strange. He was in Munich to my certain knowledge just about four o’clock yesterday. What time did you think you saw him, Doctor?”
+
+“At half-past seven!”
+
+“But the express does not leave until 7 p.m. and only reaches Lindau at 11 p.m. Even if he had used a car he could not possibly have reached Constance by half-past seven!”
+
+===Chinese===
+“那位‘病人’似乎下榻在本处。我还不能完全确定就是他，但我自觉认出来了。我亟盼指示。”
+
+“这就怪了。据我所知，昨天四点钟他还明明在慕尼黑。医生，您觉得自己是在几点钟见到他的？”
+
+“七点半！”
+
+“可是快车要到晚上 7 点才发车，抵达林道已是 11 点。就算他坐汽车，7:30 也绝到不了康斯坦茨！”
+
+===Original===
+“It is possible that I may have been mistaken, but hardly likely. I can’t at once abandon the idea that it was the lunatic we are searching for.”
+
+“Well, in any case, my dear colleague, prosecute your inquiries, and if you are convinced, use the safest means at your command.”
+
+“You mean the strait-waistcoat, Doctor?”
+
+“Certainly, for you know he is dangerous to the community. Have you any other news? What about those neurotic patients?”
+
+===Chinese===
+“我有可能看错，但可能性很小。我一时撇不下这个念头：那就是我们正在寻找的那个疯子。”
+
+“那么，无论如何，亲爱的同行，请继续查证；一旦确信属实，就用您手上最稳妥的手段。”
+
+“您是指拘束衣吧，博士？”
+
+“正是，您知道，他对社会是个危险人物。还有别的消息吗？那几位神经症患者怎么样了？”
+
+===Original===
+“They are quite ready to go to the sanatorium, and they start tomorrow.”
+
+“Good. That’s all, thank you. My best wishes to you, Doctor.”
+
+Mabuse went up and down his room in considerable excitement. How could it be possible that the State Attorney, who was still in Munich at 4 p.m. should have been seen in Constance at 7:30 p.m.? Might not George be mistaken?
+
+===Chinese===
+“他们都已收拾停当，明天就动身去疗养院。”
+
+“好。就这些，谢谢。祝您一切顺利，医生。”
+
+马布斯在房间里来回踱步，激动难平。那位检察官下午 4 时还在慕尼黑，怎么可能在晚上 7:30 被人看见出现在康斯坦茨？会不会是格奥尔格弄错了？
+
+===Original===
+He dressed himself as a messenger and repaired to the Amandastrasse, where Wenk had his chambers. He rang his doorbell, and a servant opened to him.
+
+“Can I see the State Attorney?” he asked.
+
+“He is not at home. Give me the letter.”
+
+===Chinese===
+他乔装成送信人，前往文克设寓的阿曼达街（Amandastrasse）。他按响门铃，一个仆人开了门。
+
+“我能见一见检察官先生吗？”他问。
+
+“他不在家。信给我吧。”
+
+===Original===
+“I was to give it to him personally.﻿ ﻿… When will he be back?”
+
+“I do not know.”
+
+“Has he gone away for long, or shall I be able to hand him the letter this afternoon?”
+
+===Chinese===
+“这信我得当面交给本人。……他什么时候回来？”
+
+“我不知道。”
+
+“他出门要很久吗？还是今天下午我就能把信交到他手上？”
+
+===Original===
+“His honour did not leave word.”
+
+“Ah, then I must rely on you,” said the messenger. “You will be sure to deliver the letter, won’t you?”
+
+“Certainly, give it here,” and the man glanced at the address, but it was directed to the State Attorney, Dr. Müller, and he said, “You are making a mistake. Herr von Wenk is the barrister who lives here.”
+
+===Chinese===
+“老爷没有留话。”
+
+“啊，那我只能仰仗您了。”信差说，“您一定会把信送到，是吧？”
+
+“当然，给我吧。”仆人瞥了一眼信封上的地址，可信是写给检察官米勒博士（Dr. Müller）的，便说：“您弄错了。住在这儿的是律师冯·文克先生。”
+
+===Original===
+“Good heavens, so they’ve given me the wrong number! I always say, ‘Write it down, gentlemen.’ And so I’ve made a mistake here. Where does the gentleman I want live?”
+
+“I don’t know him at all.”
+
+“Well, there’s nothing for it but to go back! Good morning!”
+
+===Chinese===
+“天哪，他们把门牌号报错了！我老是跟人说：‘先生们，写下来。’这不，我就弄岔了。我要找的那位先生住在哪儿？”
+
+“我根本不认识他。”
+
+“唉，那只好回去喽！早安！”
+
+===Original===
+The pseudo-messenger went off, knowing only half he wanted to know. On the way, enlightenment came to him. “Of course,” he said to himself, “he must have gone by aeroplane, and I can guess why.﻿ ﻿…”
+
+For an instant a mist swam before his eyes, so acutely did he feel this discovery of his. For the first time he measured his adversary’s powers. No one had ever used such means against him before. George had not yet sent off the discharged smugglers. Were they the reason of this hasty visit to Constance? Had his—Mabuse’s—band of watchers failed him? The matter became more difficult and dangerous every day, and recently several agents of the Foreign Legion had been discovered and arrested.
+
+“If Wenk has the whole gang imprisoned,” thought Mabuse, “one of them might blab enough to bring the inquiry home to me, and then for the first time I shall no longer be safe. I must have him got out of the way.﻿ ﻿… Why did George let him go, if he had even a suspicion that it might be the lawyer? A plague upon the softheartedness that allowed him to escape us at Schleissheim! My life is not safe until he is wiped out of existence! I shall have to prepare for flight, and I will be off to the Swiss frontier unless I know for certain by eight o’clock tonight whether George is arrested or not. Where did George see him? If I only knew that, for it all depends upon that! I am consumed with impatience, and my hatred of this destroyer of my peace is burning me like a fever. Supposing I never reach my kingdom of Citopomar!”
+
+===Chinese===
+这个假信差走开了，想知道的事只探到了一半。路上，他豁然醒悟。“当然，”他自语道，“他一定是坐飞机去的，缘故我也能猜到几分……”
+
+刹那间，一层薄雾在他眼前浮动——这一发现竟让他刺痛如斯。他头一回掂量出了对手的能耐。此前从没有人对他使过这样的手段。格奥尔格还没有把那批被开释的走私客送走。莫非他们就是这次康斯坦茨仓促之行的缘由？他——马布斯——豢养的那班眼线，难道失灵了？事情一天比一天棘手，一天比一天凶险，而近来外籍军团已有好几名密探被识破逮捕。
+
+“倘若文克把整伙人都关进了大牢，”马布斯思忖，“其中哪一个嘴巴不严，漏出的东西就够把查办引到我头上，到那时我头一回不再安全。必须除掉他。……格奥尔格既然疑心那可能是位律师，为什么还放他走？该死的妇人之仁，竟让他在施莱斯海姆从我们手里溜掉！不把他从这个世界上抹去，我的性命就一天不得安稳！我得做好出逃的准备——今晚八点之前若不能确知格奥尔格是否被捕，我就动身去瑞士边境。格奥尔格是在哪儿见到他的？我要是知道就好了，一切都系在这上头！我心焦如焚，对这个毁我安宁的人的仇恨，正像热病一样炙烤着我。万一我永远到不了我的锡托波马尔王国（Citopomar）呢！”
+
+===Original===
+Then Mabuse went home again, carrying a parcel for himself under his arm. He must be prepared for all eventualities. Should his dwelling be already secretly watched by the police, he was a messenger who had something to deliver, and there were cigars in the parcel. But his chambers were empty, and there was nothing suspicious in the neighbourhood.
+
+That evening he did not leave his house again. It was safer for him to see from the window who was coming to him than to find, on returning after absence, that someone had effected an entry and was watching at the window for him. He must be ready for anything that might happen!
+
+He spent the evening in examining his finances. There was yet six months’ work to be accomplished in Germany before he had the amount he had decided would be necessary. There he knew the ground well, and anywhere else it would take at least a year to accomplish the same result. The languages he was conversant with necessitated his being in countries where German and English were known. Six months! The words throbbed in his brain, and the blood mounted to his heart. “I shall stay!” he said aloud in his lonely room, and it seemed as if the defiance these words awoke rang through him like the blow of the hammer on the anvil.
+
+===Chinese===
+随后马布斯回了家，胳膊底下夹着一个给自己捎的包裹。他必须对一切不测有所防备。万一住处已受警方暗中监视，他就是一个有物投递的信差，包裹里装的是雪茄。但他的寓所空无一人，左近也没有丝毫可疑迹象。
+
+当天晚上他没有再出门。坐在窗前看清来客是谁，总比外出归来时发现有人已破门而入、正守在窗边等他来得安全。他必须对一切可能的变故严阵以待！
+
+这个晚上，他用来盘点自己的财务。还得在德国干上六个月，才能挣足他认定必需的数目。在德国，他熟门熟路；换到任何别的地方，要取得同样的成果，至少得花上一年。他通晓的语言，也限定他只能待在通用德语和英语的国度。六个月！这三个字在他脑子里突突直跳，热血涌上心头。“我留下！”他在空寂的房间里朗声说道；这几个字激起的决绝，仿佛铁锤砸在砧上的轰鸣，铮铮贯穿他的全身。
+
+===Original===
+Next morning at half-past seven there was an urgent telephone call from Constance. “Doctor Dringer speaking! I am sorry, but I fear I have misled my esteemed colleague. There is no further trace to be seen. Everything is in readiness for departure, and the other patients are prepared for their journey.”
+
+“It was a pity, Doctor. Ring up again this evening!”
+
+“You swine!” Mabuse growled between his teeth at his window, looking in the direction of Wenk’s chambers. “If it were only for this half-hour of uncertainty, you should pay for it with your life! The first attempt failed through a mere accident. There shall be no accident the next time!”
+
+===Chinese===
+次日清晨七点半，康斯坦茨来了紧急电话。“我是德林格医生！很抱歉，恐怕我误导致爱的同行了。眼下再看不到任何踪影。出发的一切均已就绪，其余的病人也做好了上路准备。”
+
+“可惜了，医生。今晚再来电话！”
+
+“你这头猪！”马布斯伫立窗前，朝着文克寓所的方向咬牙低吼，“哪怕只为这半个钟头的悬心，你也得拿命来偿！头一回失手，纯属偶然。下一回，绝不容再有偶然！”
+
+===Original===
+Mabuse left his house on foot, went to one of the fashionable hotels, and asked for the general manager, Herr Hungerbühler. Yes, he was there, and would be found in Room 115, he was told.
+
+When Mabuse entered the room unannounced, it was empty. “Spoerri!” he called softly. Then a cupboard door opened and Spoerri came out.
+
+“Wenk seems to be in Constance. George has just telephoned to me. Look after the matter. How is Cara getting on in prison?”
+
+===Chinese===
+马布斯步行出门，走进一家时髦旅馆，求见经理洪格比勒先生（Herr Hungerbühler）。他得到的答复是：在的，可以在 115 号房间找到他。
+
+马布斯不待通报便走进房去，房里空无一人。“施佩里（Spoerri）！”他轻声唤道。随即一扇柜门打开，施佩里从里面走了出来。
+
+“文克似乎在康斯坦茨。格奥尔格刚才来了电话。这件事你去料理。卡拉在狱中怎么样？”
+
+===Original===
+“It would be safer if she were out of the way altogether. Dead men tell no tales!”
+
+“No, I have already told you once, she is safer alive than dead,” answered Mabuse quickly.
+
+“In any case, I have got one of the warders under my control.”
+
+===Chinese===
+“若能让她彻底出局，才更安全。死人不开口！”
+
+“不，这话我已对你说过一回：她活着比死了更保险。”马布斯当即答道。
+
+“无论如何，我已经拿住了牢里的一名看守。”
+
+===Original===
+“Why?”
+
+“To contrive her escape, if she’s to be allowed to live!”
+
+“Fool!” cried Mabuse angrily. “I tell you she is safer where she is. If they were to break open her mouth with a crowbar she would never say anything. Stop talking such d﻿—﻿—﻿d nonsense. She is to come out when I leave Europe, not before! I came to tell you that I give you a month to get rid of Wenk. I make it so long, so that it may be safely undertaken. Make a note of the date, for he’s not to live a day longer than that!” and Mabuse went off, without a word of farewell.
+
+===Chinese===
+“做什么用？”
+
+“万一容她活下去，就安排她越狱！”
+
+“蠢货！”马布斯怒喝，“我告诉你，她待在原地最安全。就是用撬棍撬开她的嘴，她也绝不会吐露半个字。别再讲这种混账废话。等我离开欧洲时再放她出来，此前不行！我来是要告诉你：限你一个月除掉文克。把期限放得这么宽，是为求办得稳妥。把日子记下来——他多活一天也不行！”说罢马布斯扬长而去，连一句道别的话也没有。
+
 ## X / 十
 
 ===Original===
@@ -5676,390 +5676,6 @@ Wenk was thoroughly perplexed.
 
 文克全然摸不着头脑了。
 
-## XIX / 十九
-
-===Original===
-Mabuse hastily carried the insensible woman from the bank of the Rhine channel to the nearest house. It was that of an osier-binder.
-
-“We have had an accident,” said Mabuse, and then seated himself at the window to watch the approach.
-
-When an hour had gone by thus, and the Countess opened her eyes again, Mabuse noticed that she started on recognizing him and turned away, overcome with dread. He went hastily towards her and, stooping down, he whispered, “We are saved! We are irrevocably bound together!”
-
-The whispered words impressed her with a certain sense of comfort and security. She no longer withstood him, and soon sat up, the peasant’s wife promising to look after her.
-
-Mabuse sought for the nearest village on the map. Then he went thither, in security, knowing that he was not being followed. George had remained as the victim of the pursuer’s vengeance, and he was saved. The other’s fate was due to the little trick of the police uniform.
-
-===Chinese===
-马布斯急忙把不省人事的女人从莱茵河水道的岸边抱到最近的一户人家。那是一个编柳匠的家。
-
-“我们出了点事故。”马布斯说，随后便在窗前坐下，监视着来路。
-
-就这样过了一个钟头，伯爵夫人再次睁开眼睛。马布斯注意到，她一认出他便惊得一颤，满面惧色地转过脸去。他快步走到她跟前，俯下身来低语道：“我们得救了！我们已经无可挽回地联结在一起了！”
-
-这几句耳语给了她某种安慰与安全之感。她不再抗拒他，不一会儿便坐起身来，农妇一口应承照看她。
-
-马布斯在地图上找到最近的村子，随后放心前往，他知道没有人在跟踪自己。乔治留在了那里，成了追兵泄愤的牺牲品，而他本人得救了。那一个人的命运，就栽在那件警服的小小诡计上。
-
-
-===Original===
-The village was not more than twenty minutes’ distance, and in an inn he found a telephone. He ordered coffee, and then rang up Zürich. In half an hour’s time the call came through, and asking who was there, he was answered, “Dr. Ebenhügel, Zürich.”
-
-“Has Spoerri arrived?” he inquired.
-
-“Spoerri has just come: he is still here;” and Spoerri rushed to the telephone.
-
-“Spoerri, I’ve had a misfortune. George is taken, but we have escaped. Bring the car here at once, and put in a travelling dress and coat for my wife. I shall expect you at 2 p.m. at the Au railway-station in the Rhine Valley.”
-
-“Very good, sir,” replied Spoerri.
-
-“I called her my wife, and said it quite coolly and intentionally,” mused Mabuse, dallying with the thought, which yet seemed to imply something like a fetter; but he dismissed the idea, saying, “She *is* my wife, my own property!﻿ ﻿… It is true, she *is* mine.”
-
-===Chinese===
-村子离此地不过二十分钟的路程，他在一家客栈里找到了电话。他点了咖啡，然后给苏黎世打了电话。半小时后电话接通了，他问对方是哪位，得到的回答是：“苏黎世，埃本许格尔博士。”
-
-“施佩里到了吗？”他问。
-
-“施佩里刚到：他还在这里；”施佩里应声冲到了电话机旁。
-
-“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等您。”
-
-“好的，先生。”施佩里答道。
-
-“我管她叫妻子，叫得那么平静，又是故意的。”马布斯暗自思忖，把玩着这个念头；它却似乎隐含着某种近似枷锁的东西。但他把这个念头撇开了，说道：“她就是我的妻子，我私有的财产！……没错，她就是我的。”
-
----
-
-
-===Original===
-Spoerri arrived punctually. “I shall drive you through the Engadine direct to the Italian frontier,” he said, when Mabuse had told him all that had occurred. But to that proposal Mabuse merely uttered one word: “No!”
-
-“But, Doctor,” Spoerri pleaded, “you can’t remain in Switzerland. The Munich police have informed the authorities here of your movements. We shouldn’t get even as far as Toggeburg. It would be almost better to return to Germany.”
-
-“And that’s exactly what I mean to do! Spoerri, from this day forward the State Attorney’s life stands under my protection. You are to revoke my earlier orders to the Removal Committee at once.”
-
-“You are going in for a remarkable friendship, Doctor,” tittered Spoerri.
-
-“He is to remain absolutely under my protection!” repeated Mabuse, and they drove through the flat marshland back to the peasant’s hut.
-
-The Countess got into the car, and they were soon hastening to the Austrian frontier. “What sort of passports have you for us?” asked Mabuse.
-
-===Chinese===
-施佩里准时到达。等马布斯把事情的经过原原本本讲完，他说：“我送您取道恩加丁，直驶意大利边境。”对这一提议，马布斯只回了一个字：“不！”
-
-“可是，博士，”施佩里恳求道，“您不能留在瑞士。慕尼黑警方已经把您的行踪通报给了这里的当局。我们连托根堡都过不去。差不多还不如回德国去。”
-
-“我打的正是这个主意！施佩里，从今往后，检察官的性命处于我的保护之下。你立刻去撤销我先前给清除委员会下的命令。”
-
-“您这是要结一段非同寻常的友谊啊，博士。”施佩里嗤嗤窃笑。
-
-“他必须绝对处于我的保护之下！”马布斯重复道。随后他们乘车穿过平坦的沼泽地，回到那间农舍。
-
-伯爵夫人上了车，他们很快便朝奥地利边境疾驰而去。“给我们备的是什么样的护照？”马布斯问。
-
-
-===Original===
-“Swiss ones: please take them,” answered Spoerri, handing over documents with many visas, calculated to arouse a confidence which was constantly abused yet remained unconscious of the fact.
-
-Three hours later the car was driving along the highroad leading from Bregenz to Kempten. It drove past a house from which, the night before, a message had been flashed through to Munich telling of its passing, and went towards Würtemberg. The travellers spent the night in a village south of Stuttgart.
-
-In the evening Mabuse went to Spoerri’s room, and said to him: “There is just one thing left for me to do in Germany, in Europe﻿ ﻿… and that is to get hold of that lawyer, the State Attorney, Wenk, alive. I want him *alive*, mark you! as much alive as a fly under a glass. The Countess and I are staying here tomorrow. You will go to Stuttgart and buy, whatever the price may be, a two-seater aeroplane. We are quite safe here. The landlord did not even register us, so if the police appear he is bound to hold his tongue, or else he will be fined. Have you any brandy?”
-
-Spoerri shrank back in dismay; his martyrdom was about to begin again. Nevertheless, he had smuggled three bottles out of Switzerland.
-
-“Of course you have some brandy!” said Mabuse, before he could even answer.
-
-Mabuse drank from the travelling cup which he always carried in his pocket, and Spoerri had to fill the toothglass on the washhandstand.
-
-===Chinese===
-“瑞士的：请收下。”施佩里答道，一面递上签证盖得满满的证件——这些签证精心算计，为的就是唤起一种信任，一种屡遭盗用却始终浑然不觉的信任。
-
-三个小时后，汽车行驶在从布雷根茨通往肯普滕的公路上。它驶过一座房屋——头天夜里，一封报告它经过的电讯正是从那里发往慕尼黑的——随后朝符腾堡方向开去。这几位旅人在斯图加特以南的一个村子里过了夜。
-
-晚上，马布斯走进施佩里的房间，对他说：“在德国，在欧洲……我只剩一件事要办：把那个法律家、检察官文克活着弄到手。我要他活着，你记住！要像玻璃杯底下扣着的苍蝇那样活生生。明天我和伯爵夫人留在这里。你去斯图加特，不管价钱多高，买一架双座飞机。我们在这里万无一失。店主连登记都没给我们登记，所以警察若是找上门来，他必定闭紧嘴巴，不然他自己要吃罚金。你这儿有白兰地吗？”
-
-施佩里惶恐地缩了回去；他的殉难又要开始了。不过，他还是从瑞士私运出来了三瓶。
-
-“你当然有白兰地！”他还没来得及答话，马布斯便说道。
-
-马布斯用他总揣在口袋里的旅行杯喝，施佩里只好往洗脸架上的漱口杯里斟。
-
-
-===Original===
-Mabuse was longing for a carouse, a really heavy carouse which should seize him by the throat and press him under the water, as if he were being given a millstone for a swimming belt. When he had emptied the second bottle, he saw that he was not likely to get his wish.
-
-“Haven’t you any more?” he asked.
-
-“That’s all there is. I couldn’t venture to bring any more across the frontier.”
-
-Mabuse laughed satirically. “That’s fine. Here is Spoerri, who has brought three railway vans full of salvarsan, two of cocaine, enough prostitutes to fill three brothels across the frontier, yet he hasn’t enough courage to bring more than three bottles of brandy! Empty your glass into mine. Don’t your wages include the getting of brandy?”
-
-When the third bottle had been emptied Mabuse, clearheaded as ever, but more hot-blooded, went back to the room next his own, occupied by the Countess. He was out of sorts, and resembled an engine that had been run too fast, so that the heat had covered the glowing cylinders with vapour, and they could not be set in motion.
-
-He approached the Countess’s bed. “You and I had come to an understanding together. You have broken through it: you were ready to betray me!”
-
-===Chinese===
-马布斯渴望一场豪饮，一场真正沉醉的豪饮，好揪住他的咽喉、把他按进水里，仿佛给他套上一块磨石当游泳圈。喝空第二瓶时，他看出自己的心愿多半要落空了。
-
-“你再也没有了？”他问。
-
-“就这些了。我不敢再多带过边境。”
-
-马布斯讥诮地笑了。“好极了。瞧瞧这位施佩里，运过边境三整车皮的砷凡纳明、两车皮可卡因，还有塞得满三家妓院的娼妓，却没有胆量带三瓶以上的白兰地！把你杯里的倒进我的杯里。难道置办白兰地不在你的工钱里吗？”
-
-第三瓶喝空之后，马布斯头脑一如既往地清明，只是血气更加燥热，他回到自己隔壁那间伯爵夫人住的房间。他心绪败坏，像一台开得过快的发动机，热气把烧红的汽缸裹进了蒸雾，再也无法开动。
-
-他走到伯爵夫人的床前。“你我之间有过一个默契。你破坏了它：你已经准备出卖我了！”
-
-
-===Original===
-“I was!” said the Countess in a low voice.
-
-Then ungovernable fury seemed to possess the man. He snatched her from the bed, and as he seized her, lifted her high in the air as if he were going to dash her in pieces against the wall like rotting timber. At that moment he hated her; she was the embodiment of all his weaknesses. For ten long minutes, when the patrol-boat was on their track, the power of his will over her had ceased, and now, when he wanted to destroy her and would have dashed against the wall the head that defied him, he could not do it.
-
-With a low cry the woman found herself held on high, and realized the strength of arm and indomitable willpower of the being to whom she was secretly﻿—and yet irrevocably﻿—bound. She longed for death. Softly she repeated a fragment or two of a prayer learnt in her childhood’s days, and she knew that if she were to die now she would draw this man also to his death.
-
-But Mabuse, conscious of his power over the woman he held aloft in his grasp, suddenly came to himself again. Once more he realized that he was alive, was safe, and felt a fierce joy in the knowledge and in his possession of her. Almost gently he laid her down, and the poor woman, condemned afresh to a life of humiliation and degradation, was at the mercy of the tyrant who dominated her, and from whose power there was now no escape. She lay wide-eyed and tearless till the dawn, her only desire for floods and floods of tears wherein to drown forever the misery of her existence.
-
-===Chinese===
-“我是的！”伯爵夫人低声说。
-
-随后，狂怒似乎不可遏制地攫住了这个男人。他把她从床上猛地拽起，抓住她的同时把她高高举到半空，仿佛要把她当作一段朽木，摔到墙上砸个粉碎。那一刻他恨她；她是他一切弱点的化身。巡逻艇盯上他们的那漫长的十分钟里，他的意志支配她的权柄曾中断过；而此刻，当他想毁掉她、想把那颗公然违逆他的头颅撞到墙上时，他却下不了手。
-
-女人低呼一声，发觉自己已被高高举起，认清了这臂力、这不可屈服的意志力属于怎样一个存在——她已秘密地、而且无可挽回地与此人缚在了一起。她渴望一死。她轻声念诵起一两句童年学会的祷文；她还知道，倘若自己此刻死去，也会把这个男人一并拖向死亡。
-
-可马布斯意识到自己掌控着这个被他高举在掌中的女人，突然又清醒过来。他再度认清自己活着、安全了，并为此、为自己占有她而感到一阵凶狠的狂喜。他几乎是轻柔地把她放下。这可怜的女人被重新判处了屈辱卑贱的一生，任凭那个支配她的暴君摆布——如今再无法从他的掌心逃脱了。她睁着双眼、无泪地躺到天明，唯一渴求的是滔滔不尽的泪水，好把她一生的苦难永远淹没其中。
-
----
-
-
-===Original===
-On the morning of the following day Mabuse flew with her from Stuttgart to Berlin.
-
-There, caught in the toils of the mighty city, among those whose instincts he developed and used to his own ends, he lived, bent on one aim alone. One idea presented itself with ever-increasing intensity, one vision swam ever before his eyes, intoxicating him with a fury of desire. His fantasies, his strivings, and the goal before him gained their force because born of the strongest impulse within him, his lust for power!
-
-There was one man in the world who had set himself to follow his path, had discovered him in his own territory, and dislodged him from his fortress. There was one alone who had dared to disturb his plans, to oblige him to undertake a flight in which his life had been in danger. It was due to this man’s efforts that the State had interfered with his schemes for getting rid of those whom his imperious will desired to remove from his path.
-
-From the woman who had first moved him to the very depths of his being he had wrested all the power of will with which her personality resisted him. It was his pride to know that. He had taken her being, her beauty, her independence, her exclusiveness, and grappled them to himself, and this work of his was the very highest spiritual expression of his powers and capabilities. But between him and her there was a period of ten minutes in which she had escaped his domination, in which he had to renounce his claim to this symbol of his superhuman force. And that period of time, that barren, useless part of his life, he owed to the power of this one man.
-
-His flight from Germany with this woman and his journey across the Atlantic had been so minutely prepared in all its details that only death could intervene. His empire of Citopomar, with its virgin forests, tigers, rattlesnakes, where death lay in wait at every moment, its mountains and its waterfalls and its rare exotic growths, was waiting for him, waiting to set him free from Europe, to offer him a new life. Any day might see him crowned as emperor.
-
-===Chinese===
-第二天早晨，马布斯带她从斯图加特飞往柏林。
-
-在那里，他陷在这座巨大都市的罗网之中，置身于那些被他开发出本能、又被他驱策着为自身目的所用的人们中间，活着，一心只抱定一个目标。一个念头以不断增强的烈度反复浮现，一个幻象始终在他眼前游动，以欲望的狂热将他灌醉。他的种种幻想、种种奋斗，以及他面前的目标，之所以有那份力量，正因为它们都生于他心中最强烈的冲动——他的权力欲！
-
-世上只有一个人，立定心志要循着他的踪迹穷追不舍，在他自己的地盘上把他识破，把他从堡垒里逐了出去。唯有这一个人，胆敢搅乱他的计划，迫他踏上一次性命堪忧的逃亡。也正是由于此人的努力，国家才出面干预，坏掉了他的图谋——他想借此除掉那些他的专横意志必欲从自己道路上清除的人。
-
-从这个头一个把他存在的最深处都撼动了的女人身上，他已经夺尽了她人格中用来抵抗他的全部意志力。明了这一点是他的骄傲。他夺走了她的存在、她的美貌、她的独立、她的孤高，把它们牢牢扣在自己身上，而这番功业，正是他的力量与才干在精神上的极致表现。可在他与她之间，横着一段十分钟的时光，在那段时光里她逃脱了他的支配，他不得不放弃对这一象征——他那超人力量的象征——的一切权利。而那段时光，他生命中那段荒芜无用的部分，正是拜此人的力量所赐。
-
-他带着这个女人逃出德国、远渡大西洋的旅程，每个细节都筹措得万分周密，唯有死亡才能横加阻挠。他的锡托波马尔帝国——原始森林、猛虎、响尾蛇，死神无时无刻不在暗中窥伺，还有群山、瀑布与珍奇的异域草木——正在等他，等着把他从欧洲解脱出来，赐他一种新生活。随便哪一天，都可能见他加冕称帝。
-
-
-===Original===
-But he would eat of Dead Sea fruit for the rest of his life, did he take possession of his realm before he had seized upon this man with all the full force of his lust for power and his deadly hatred, had held him within his grasp and annihilated him. Between him and Wenk it was a struggle for existence, and he could know no peace while the other lived.
-
-Once, when the thoughts surging within him would no longer be controlled, he replied to the Countess’s inquiry as to when they would leave Germany, “I shall catch him alive. I shall catch him like a bird in the snare. He will flutter helpless into my hands. Not till then do I go.”
-
-She turned away afraid, guessing the man he meant. Since that moment of her resistance and hope of escape she seemed to have become more subdued than ever, falling deeper under his demon spell. She did not venture to oppose or question more.
-
-Mabuse’s enterprise with regard to Wenk developed slowly. But steadily and surely the net around him was tightening.﻿ ﻿…
-
-===Chinese===
-可是，倘若他不先倾尽权力欲与致死仇恨的全部伟力抓住此人、把他攥进掌中加以毁灭，便先行登上自己的王国，那么他余生所尝的，将尽是死海之果。在他与文克之间，是一场生死存亡的搏斗；只要对方还活着，他就休想安宁。
-
-有一次，胸中翻腾的思绪再也压制不住，伯爵夫人问起他们何时离开德国，他答道：“我要活捉他。我要像捉罗网中的鸟一样捉住他。他会扑腾着翅膀、无可奈何地落进我手里。不到那时，我不走。”
-
-她害怕地转过脸去，猜到了他指的是哪个人。自从那次反抗与那场逃跑的希望以来，她似乎变得比以往任何时候都更加驯顺，更深地坠入他的魔咒。她再不敢违逆，也不敢多问。
-
-马布斯针对文克的图谋进展缓慢。然而，他周身的那张网，却在稳稳地、确然地收紧。……
-
----
-
-
-===Original===
-Wenk was in Munich again. George had been imprisoned there, and he played the role of a deaf mute. No one had heard a word from him since his arrest. He was confronted with the constables and tradespeople from Schachen who had seen him for many weeks, with the young fellows whom he had tried to hand over to the Foreign Legion, all of whom instantly recognized him, but he did not utter a word.
-
-One morning they found he had hanged himself with his braces. He had written one word on the wall of his cell, the word that one of Napoleon’s generals had made renowned after he had lost the battle of Waterloo.
-
-An exhaustive search in the Villa Elise brought little to light. It merely revealed proofs that Mabuse employed the money obtained by gambling or theft to carry on smuggling and profiteering on a gigantic scale. The police worked side by side with the Swiss authorities, for it was believed that Mabuse must be in Switzerland, or at any rate that he had passed through. Wenk went once a fortnight to Zürich. Now and then one of Mabuse’s gang was caught, but all were so thoroughly schooled that no word of betrayal escaped them.
-
-News reached Wenk from Frankfurt that a gambler was at work there, whose description so closely resembled Mabuse that Wenk travelled thither at once, but when he arrived there was no trace of the man to be found. Three days later there was a report of a similar kind from Cologne, then from Düsseldorf, and later both from Essen and Hanover.
-
-===Chinese===
-文克又回到了慕尼黑。乔治已被囚在那里，他扮演着一个聋哑人的角色。自被捕以来，没有一个人听他说过一个字。人们让他与沙兴来的警员和商贩对质——这些人一连许多个星期见过他——又让他与那几个他曾企图送去外籍军团的年轻人对质；所有这些人当即认出了他，可他一个字也不吐。
-
-一天早晨，人们发现他用背带自缢了。他在囚室墙上写了一个词——那个词，是拿破仑麾下的一位将军在输掉滑铁卢战役之后弄得尽人皆知的。
-
-对埃莉泽别墅（Villa Elise）的彻查几乎一无所获，只是查明了一些证据，证明马布斯把赌博或偷盗所得的钱财用于经营规模庞大的走私与投机倒把。警方与瑞士当局携手办案，因为人们断定马布斯必定在瑞士，或者至少从那里经过。文克每两周去一次苏黎世。马布斯的党羽不时有人落网，但个个都受过严密的调教，没有一个人吐露过半句出卖的话。
-
-消息传到文克那里：法兰克福有一个赌客在活动，相貌描述与马布斯如此相像，文克当即赶去；可等他抵达，那人已无影无踪。三天后，科隆传来一份类似的报告，随后是杜塞尔多夫，再后来埃森和汉诺威也接连传来。
-
-
-===Original===
-Wenk went hither and thither, not doubting in his own mind that he was indeed on the track of Mabuse. The latter must have spies in Munich who watched and reported Wenk’s movements. Knowing that he was followed, he took every possible precaution, and employed all the cunning at his command. On his journeys he made use of trains, cars, aeroplanes indiscriminately. Since he could not help suspecting that Mabuse had accomplices among his own subordinates, Wenk watched these very closely. He changed his chauffeur and his housekeeper, altered his address and his telephone number, took rooms in a hotel, or lodged with friends in the suburbs. But as soon as he arrived at the town where the gambler had been seen, he found he had vanished without trace of any kind, only to reappear a few days later in some other part. The whole country already rang with reports of the existence and operations of the robber-king. Dr. Mabuse, the gambler! It was like a ballad, expressing the devilry and defiance of all who offered resistance to existing law and order, and it spread from place to place.
-
-In all the towns the police arrested men in gangs, but when the criminals were sorted out, this man, whose capture was worth more to them than all the rest, was never to be found. Suddenly it struck Wenk that Mabuse must be making his way by a circuitous route to Berlin. From his superior officers Wenk obtained permission to leave Bavaria, and got in touch with the Prussian courts of justice, and these appointed him to Berlin on special duty.
-
-He at once travelled thither and took lodgings in the Central district. Mabuse saw him arrive at the railway-station, and an hour later he knew where he was staying. At last he had him within reach, in the place where he desired to accomplish his scheme of revenge and towards which he had been working, for Mabuse in reality had never left Berlin. In all the towns to which Wenk had travelled in search of the gambler, Mabuse had doubles, persons of his own gang, instructed by him. Munich was too small for the scheme Mabuse had in hand. The abysses of Berlin would be a safer hunting-ground, and the hunt began on the very next day.
-
-===Chinese===
-文克四处奔波，心里毫不怀疑自己确确实实咬住了马布斯的踪迹。马布斯在慕尼黑必定安有密探，监视着文克的行动并随时上报。文克知道有人盯梢，便处处设防，把手里的一切狡计都用了出来。旅途上，火车、汽车、飞机他无所不用。由于免不了怀疑马布斯连他自己的下属里也安插了同党，文克把他们盯得极紧。他换掉了司机和女管家，更改了住址和电话号码，一时在旅馆开房，一时借宿在郊外朋友家中。可每当赶到那赌客现身过的城市，他总发现对方已消失得无影无踪，不出几天又在别处现身。全国上下已经响遍了关于这位盗贼之王的存在与行藏的种种传闻。赌徒马布斯博士！这简直像一支民谣，唱尽了所有反抗现行法律与秩序之徒的凶顽与肆无忌惮，一处一处传扬开去。
-
-在所有那些城市，警方成伙成伙地抓人，可等把罪犯们一一分拣出来，这个比其余所有人加起来还金贵的要犯，却始终不见踪影。文克猛然醒悟：马布斯必定正取道迂回的路线前往柏林。文克从上级那里获准离开巴伐利亚，同普鲁士法院接上了头，后者委派他赴柏林执行特别任务。
-
-他随即动身前往，在中区落了脚。马布斯看着他抵达车站，一个钟头后便知道了他下榻的地点。他终于把此人够到了手边，就在这座他蓄意完成复仇计划的城市——他一直朝之经营的城市，因为马布斯实际上从未离开柏林。在文克为搜寻那赌客而赶去的所有城市里，出没的都是马布斯的替身，都是他党羽中的人物，由他亲自面授机宜。慕尼黑对于马布斯手中的计划而言太小了。柏林的深渊会是更稳妥的猎场，而狩猎第二天便开了场。
-
----
-
-
-===Original===
-That day Wenk had been describing to a junior colleague in the Berlin police his course of action in “the Mabuse case.” They had talked about it together, discussing a plan of operation, but the only conclusion they had come to was that the gambler should be allowed to show his own hand first. To aim at him in the dark would be likely to reveal to him prematurely the whereabouts of his pursuers.
-
-In the evening, when Wenk had taken a meal in the Traube restaurant, he visited a café, and then, tired out by his long discussion, he sought his lodgings. There a man accosted him, standing in a doorway removed from the light.
-
-“If you please, sir﻿ ﻿…” said he.
-
-“What do you want?” asked Wenk reluctantly.
-
-“Would some cocaine be useful to you, sir?”
-
-Wenk went on without vouchsafing a reply, and he noticed that the man followed him, but when he came to the busy Friedrichstrasse he lost sight of him.
-
-===Chinese===
-那天，文克正向柏林警局一位年轻的同僚讲述自己在“马布斯案”中的行动方针。两人一起商量过，讨论了一套行动方案，但得出的唯一结论是：应当先让那赌客自己亮出牌来。摸着黑朝他下手，反倒可能过早暴露追捕者的行藏。
-
-晚上，文克在特劳贝（Traube）餐馆用了餐，又去了一家咖啡馆，随后，长谈的困倦压上身来，他便往住处走去。有个男人上来搭话，那人站在一道背光的门洞里。
-
-“劳驾，先生……”他说。
-
-“你要什么？”文克不情愿地问。
-
-“来点可卡因对您有用吗，先生？”
-
-文克没有赏他一句答话，径自往前走。他注意到那人跟了上来，但走到人烟熙攘的弗里德里希大街，便把他跟丢了。
-
-
-===Original===
-Wenk soon took himself to task for having let the man escape him thus. He ought to have got into touch with this pedlar of illicit wares, for he belonged to the same stock as Mabuse. He was half inclined to go back, but the feeling of weariness was too strong for him and he went home.
-
-The next night he took the same way home from the restaurant, but the man was not there. Wenk lingered here and there, and then, as he approached his lodgings near the Police Market, a man came out of an entry towards him, saying in a whisper, “Do you want to see some nude dances?”
-
-Wenk stopped still, saying, “You have come just at the right time. I don’t belong to Berlin, and I should like to see the real nightlife of this city just for once. Where are your dancers? Go ahead!”
-
-“Follow me, then. I’ll go in front, and when you see me go in somewhere, you come quick, guv’nor, ’cos of the peelers!”
-
-Wenk promised to follow his lead. The man went round the corner, listened to see if he were following, and then went on again. Suddenly he disappeared. Wenk went a few steps straight on. The man must have gone into one of the entries near, and he walked slowly, expecting to find him, and looking round about. Suddenly he heard the man’s voice behind him, speaking low and reproachfully: “I don’t call that quick, guv’nor. You’ll have the bobbies after you if you can’t be more spry. Come on here, then!” and the man pulled him into a house standing far back. The door opened on to a dark corridor, and silently and unawares it closed behind him, while the corridor was lighted up in the same instant. This corridor led into a little living-room, and that again into a hall crowded with people. Two gentlemen sitting near the door made room for Wenk beside them. His guide had disappeared.
-
-===Chinese===
-文克很快便责备起自己，不该就这样放那人溜走。他本该同这个私货贩子搭上线的，因为此人与马布斯本是同一种货色。他有些想折回去，可倦意太重，压倒了他，他还是回了家。
-
-第二天夜里，他从餐馆循原路回家，那人却不在。文克在各处流连了一会儿，随后，走近警察市场附近的住处时，一个男人从一条门道里朝他走出来，低声问道：“想不想看看裸舞？”
-
-文克站定了，说：“你来得正是时候。我不是柏林人，这座城市的地道夜生活，我倒真想见识一回。你的舞女在哪儿？带路吧！”
-
-“那就跟上。我在头里走，您瞧见我进了哪家，就赶紧跟进来，老板，免得撞上条子！”
-
-文克答应听他引领。那人拐过街角，侧耳听了听他有没有跟上，然后又往前走。突然他不见了。文克径直朝前走了几步。那人准是进了附近哪条门道，于是他放慢脚步，指望寻到他，一边四下张望。忽然，他听见那人的声音在背后响起，低低的，带着责备：“这可算不得快，老板。您再不麻利点，条子可就要来盯您了。跟我上这边来！”那人说着，把他拽进一座深深缩在后面的宅子。门开处是一条黑黢黢的走廊，门在他身后无声无息、不知不觉地阖上了，同一瞬间，走廊里亮起了灯。走廊通向一间小小的起居室，起居室又通向一个挤满了人的大厅。坐在门边的两位绅士给文克腾出了身边的位子。他的引路人已经不知去向。
-
-
-===Original===
-What Wenk saw was a simple performance, deriving its interest only from the secrecy with which it was performed.
-
-He heard the conversation of the two men at his table. One of them said, “The only thing that interests me is how this entertainer manages to get a hundred or more persons here, year in and year out, without the police finding it out. Now, as an expert, you just tell me that!”
-
-The other answered in German that sounded unfamiliar, “Well, you can’t really tell whether it is known to the police or not. There are such places winked at by the police because they are traps for criminals﻿—yes, really traps set for them. Now in Budapest.﻿ ﻿…”
-
-Wenk listened eagerly. The gentlemen went on talking, drawing him naturally into their conversation. They disclosed their calling, and then gave their names. One of the gentlemen was, as Wenk had conjectured, a highly placed police official. They frequently met each other. The Hungarian told of various interesting and complicated cases occurring during the practice of his profession. He described the Budapest haunts of crime, touched on the many secret gaming-houses which had sprung up so quickly everywhere since the war, and waxed eloquent against the ever-increasing boldness displayed by criminals and the mob generally.
-
-===Chinese===
-文克看到的是一场平平无奇的演出，它的引人之处，全在演出时的那份隐秘。
-
-他听见同桌那两个人的交谈。其中一个说：“唯一让我感兴趣的是，这位班主怎么能年复一年把一百来号人弄到这里来，警察却始终察觉不出。来，你是行家，倒给我说说这是怎么回事！”
-
-另一个用听来生硬的德语答道：“这个嘛，你实在说不准警察究竟知不知道。有些地方警察是睁一只眼闭一只眼的，因为它们是给罪犯设下的圈套——对，是真正设来捕他们的陷阱。就说布达佩斯吧。……”
-
-文克听得兴致勃勃。两位绅士接着谈下去，自然而然地把他带进了他们的话题。他们亮明了各自的职业，随后通了姓名。其中一位，正如文克所料，是个位高权重的警官。两人时常会面。那位匈牙利人讲起他执业生涯中种种有趣而错综的案件，描绘布达佩斯的犯罪巢穴，谈到战后各地如此迅速冒出来的大批秘密赌窟，又对罪犯和流氓群伙日益嚣张的气焰慷慨陈词，大加挞伐。
-
-
-===Original===
-Wenk, with a certain unconfessed distrust, talked very warily, saying that he was only on leave in Berlin, for the scene of his activities lay in Munich. But Berlin, as the hotbed of crime, afforded a good field of study for a Munich criminal prosecutor. He touched lightly on the existence of Mabuse, though without naming him, and related some of his bold and shameless crimes.
-
-“Just lately,” said the man from Budapest, interrupting him, “we took into custody a similar adventurer, and we did it by curious and not exactly legal methods, but we got no further in any other way. With us in Hungary, as it is with you here, the assistance of hypnotism in the detection of crime is forbidden. We had the man of whom we were almost certain﻿—but, my dear sir, you won’t betray me, I am sure, for the professional interest you feel in putting an end to such aberrations is just as strong in me﻿—well, we were practically certain that he was the leader of a gang which had several murders to their account. He was in prison, as I have told you. He made himself out a deaf mute, and we could glean nothing from his papers. No one knew him, yet we felt almost sure of our man, and that kind of thing is almost unbearable to an expert, isn’t it?﻿—for when he appeared before their worships, there was the risk of his being acquitted for lack of sufficient evidence. That was a most disagreeable idea to me, for I had spent about six months in tracking him down, and if he were discharged the mistake would be due to me. I therefore took a very bold step. A friend of mine had hypnotic powers. He was a barrister, and had often displayed these gifts of his in private. I wanted him to go to the jail with me, but he said, ‘I can operate on him from outside,’ and, indeed, a quarter of an hour later I knew that we had the leader of the gang at last, and various disclosures were made which shortly after sent him to the gallows.”
-
-While the Hungarian was telling this story Wenk experienced an aversion to him. He had a sensation of profound mental resistance to the man, although he could not explain what had caused such a reversal of feeling.
-
-===Chinese===
-文克心里怀着一种未曾言明的猜疑，说话极为小心，只说自己是来柏林休假，因为他供职的地方在慕尼黑。不过，柏林作为罪恶的温床，对一个慕尼黑的刑事检察官倒是一片上好的考察园地。他轻轻带过马布斯其人，虽未点出姓名，却讲述了此人的几桩胆大包天、寡廉鲜耻的罪行。
-
-“就在不久前，”布达佩斯来客打断了他，“我们也收押过一个类似的冒险家，用的是些古怪的、不大合法的法子，可换别的路子我们一步也迈不动。在我们匈牙利，同你们这里一样，借助催眠术侦查罪行是被禁止的。我们抓住了那个几乎可以断定的人——不过，亲爱的先生，您一定不会出卖我，这我信得过，因为您念兹在兹要根除这类狂悖行径的职业关切，在我心里同样强烈——是这样，我们几乎可以断定，他是一个手下背着好几条人命的匪帮首领。他关在牢里，这我已经告诉过您。他装成聋哑人，从他的证件里我们什么也榨不出来。没有人认得他，可我们对自己的判断几乎十拿九稳，而这种滋味对一个行家来说几乎无法忍受，不是吗？——因为一旦他站到法官大人们面前受审，就有因罪证不足而无罪开释的危险。这念头让我极不痛快：我花了约莫半年工夫才把他追查到手，倘若放跑了他，这个过失就得记在我的账上。于是我走了非常大胆的一步。我有一位朋友身怀催眠的本事。他是个律师，常在私下里显露他这份天赋。我本想让他陪我一道进监狱去，可他说：‘我可以隔着外面对他施术。’果然，一刻钟之后我就知道，我们总算把那个匪帮首领攥在了手里，随后揭出的种种罪行，不久便把他送上了绞架。”
-
-那匈牙利人讲述这段故事的时候，文克对他生出了一种反感。他感到自己对这个人有一种深入心底的抵触，尽管他说不清，是什么造成了这种情感的逆转。
-
-
-===Original===
-“Are you also interested in persons who possess this gift of suggestion?” asked the police superintendent.
-
-“Uncommonly so!” answered Wenk.
-
-“Perhaps you would like to meet my friend, and see something of his gifts?”
-
-“Is he in Berlin, then? Yes, that I certainly should!”
-
-===Chinese===
-“您对具有这种暗示天赋的人也感兴趣吗？”警察总监问道。
-
-“非常感兴趣！”文克答道。
-
-“也许您愿意见见我那位朋友，领教领教他的天赋？”
-
-“那么他人在柏林？好啊，这个我当然愿意！”
-
-
-===Original===
-“Yes, he’s here now. He has given up practising law, and now exercises his gifts openly. He has very quickly become celebrated. You must have heard the name of Weltmann?”
-
-Wenk did not like to say No, so he answered with a subdued “Certainly!”
-
-“Well, he is the celebrated Weltmann. You know he is noticeable on account of his having only one hand. He lost the other in the Carpathians in 1915. Well, we’ll arrange a meeting, then. I will see him in the morning. Are you on the telephone by any chance?”
-
-Wenk mentioned his telephone number. Both the gentlemen then left, to go to a house where ether, cocaine and opium were procurable, and other more obvious vices were pandered to.
-
-On the very next day Wenk was summoned to the telephone. “Police Superintendent Vörös speaking! Things have fallen out most favourably for you, my dear sir! In the home of one of our countrymen, about whom I will tell you a few things in confidence, Weltmann is giving an entertainment this very evening. It is quite enough for you to have expressed the wish; you may consider yourself invited, without any further formality. It is a most hospitable house, and you won’t feel yourself in any way a stranger. There are between sixty and seventy people invited. I’ll undertake all the arrangements, and if it suits you I’ll come in a car for you at nine o’clock. The villa is some distance out behind Nicholas Lake.”
-
-===Chinese===
-“是的，他此刻就在这里。他已经弃律不做，如今公开施展他的天赋。他很快就名满天下了。韦尔特曼（Weltmann）这个名字，您总该听说过吧？”
-
-文克不愿说没有，于是压低了声音答道：“当然！”
-
-“正是，他就是那位大名鼎鼎的韦尔特曼。您知道，他只有一只手，格外惹眼。另一只手，他是 1915 年在喀尔巴阡山丢的。好，那我们就安排一次会面。我明天上午去见他。您府上恰好有电话吗？”
-
-文克报出了自己的电话号码。随后两位绅士起身离去，要去一处能弄到乙醚、可卡因和鸦片的宅邸，那里还兜揽着其他更加露骨的声色罪恶。
-
-第二天一早，文克就被唤到了电话机旁。“我是警察总监沃勒什（Vörös）！亲爱的先生，事情为您安排得再顺利不过了！就在今天晚上，韦尔特曼要在我们一位同胞的宅邸里献艺助兴——那位同胞，回头我再私下跟您透露几句。您只消流露过这个愿望就够了；您只管把自己当作已蒙邀请，不必再讲任何客套。那是一座极其好客的宅邸，您绝不会感到自己是外人。受邀的客人有六七十位。一切安排都包在我身上；若是合您的时间，我九点钟开车来接您。别墅在城外相当远的地方，就在尼古拉斯湖（Nicholas Lake）后面。”
-
-
-===Original===
-“Thank you very much. Your kindness overwhelms me,” answered Wenk, “and I do not know how to requite it.”
-
-“Oh, *that’s* all right,” answered the other heartily. “We Hungarians are only too pleased to have such a chance. Then we can regard that as settled?”
-
-“Quite, thank you!”
-
-“How very amiable the Hungarians are,” thought Wenk, as he hung up the receiver. He felt quite ashamed of himself for having had a doubt of the police superintendent’s good faith.
-
-He spent the afternoon among the archives of the Criminal Investigation Department, where he and the colleague with whom he had talked concerning the Mabuse crimes looked through the collection of photographs of criminals. Face after face drew his attention. He would not give up until he had seen them all, and when he came back to his lodgings, tired out with his protracted labours, he had only just time to don his evening clothes in readiness for the function he was to attend.
-
-===Chinese===
-“太感谢了。您的好意真让我承受不起，”文克答道，“我不知道该怎样报答才好。”
-
-“哦，那个呀，不算什么。”对方由衷地答道。“我们匈牙利人能有这样的机会，高兴还来不及呢。那么，这事就算说定了？”
-
-“说定了，多谢！”
-
-“匈牙利人真是殷勤可亲。”挂上听筒时，文克想道。先前竟怀疑过这位警察总监的诚意，他为此颇感惭愧。
-
-下午，他在刑事调查部的档案室里度过，同那位与他商讨过马布斯罪案的同僚一起，翻检那套罪犯照片集。一张又一张面孔牵住了他的注意。他不把照片全部过目绝不罢休；等他拖着久坐劳顿的身子回到住处，距离他要去出席的那个盛会，只剩下刚刚够换上晚礼服的时间了。
-
 ## XV / 十五
 
 ===Original===
@@ -7519,6 +7135,390 @@ Suddenly the inspector said, “But that is Poldringer, the man we’ve been wat
 督察突然说道：“可这是波尔德林格，我们这几个星期一直盯着的那个人！”
 
 “是的，那是波尔德林格。”文克沉重地答道。马布斯逃脱了。
+
+## XIX / 十九
+
+===Original===
+Mabuse hastily carried the insensible woman from the bank of the Rhine channel to the nearest house. It was that of an osier-binder.
+
+“We have had an accident,” said Mabuse, and then seated himself at the window to watch the approach.
+
+When an hour had gone by thus, and the Countess opened her eyes again, Mabuse noticed that she started on recognizing him and turned away, overcome with dread. He went hastily towards her and, stooping down, he whispered, “We are saved! We are irrevocably bound together!”
+
+The whispered words impressed her with a certain sense of comfort and security. She no longer withstood him, and soon sat up, the peasant’s wife promising to look after her.
+
+Mabuse sought for the nearest village on the map. Then he went thither, in security, knowing that he was not being followed. George had remained as the victim of the pursuer’s vengeance, and he was saved. The other’s fate was due to the little trick of the police uniform.
+
+===Chinese===
+马布斯急忙把不省人事的女人从莱茵河水道的岸边抱到最近的一户人家。那是一个编柳匠的家。
+
+“我们出了点事故。”马布斯说，随后便在窗前坐下，监视着来路。
+
+就这样过了一个钟头，伯爵夫人再次睁开眼睛。马布斯注意到，她一认出他便惊得一颤，满面惧色地转过脸去。他快步走到她跟前，俯下身来低语道：“我们得救了！我们已经无可挽回地联结在一起了！”
+
+这几句耳语给了她某种安慰与安全之感。她不再抗拒他，不一会儿便坐起身来，农妇一口应承照看她。
+
+马布斯在地图上找到最近的村子，随后放心前往，他知道没有人在跟踪自己。乔治留在了那里，成了追兵泄愤的牺牲品，而他本人得救了。那一个人的命运，就栽在那件警服的小小诡计上。
+
+
+===Original===
+The village was not more than twenty minutes’ distance, and in an inn he found a telephone. He ordered coffee, and then rang up Zürich. In half an hour’s time the call came through, and asking who was there, he was answered, “Dr. Ebenhügel, Zürich.”
+
+“Has Spoerri arrived?” he inquired.
+
+“Spoerri has just come: he is still here;” and Spoerri rushed to the telephone.
+
+“Spoerri, I’ve had a misfortune. George is taken, but we have escaped. Bring the car here at once, and put in a travelling dress and coat for my wife. I shall expect you at 2 p.m. at the Au railway-station in the Rhine Valley.”
+
+“Very good, sir,” replied Spoerri.
+
+“I called her my wife, and said it quite coolly and intentionally,” mused Mabuse, dallying with the thought, which yet seemed to imply something like a fetter; but he dismissed the idea, saying, “She *is* my wife, my own property!﻿ ﻿… It is true, she *is* mine.”
+
+===Chinese===
+村子离此地不过二十分钟的路程，他在一家客栈里找到了电话。他点了咖啡，然后给苏黎世打了电话。半小时后电话接通了，他问对方是哪位，得到的回答是：“苏黎世，埃本许格尔博士。”
+
+“施佩里到了吗？”他问。
+
+“施佩里刚到：他还在这里；”施佩里应声冲到了电话机旁。
+
+“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等您。”
+
+“好的，先生。”施佩里答道。
+
+“我管她叫妻子，叫得那么平静，又是故意的。”马布斯暗自思忖，把玩着这个念头；它却似乎隐含着某种近似枷锁的东西。但他把这个念头撇开了，说道：“她就是我的妻子，我私有的财产！……没错，她就是我的。”
+
+---
+
+
+===Original===
+Spoerri arrived punctually. “I shall drive you through the Engadine direct to the Italian frontier,” he said, when Mabuse had told him all that had occurred. But to that proposal Mabuse merely uttered one word: “No!”
+
+“But, Doctor,” Spoerri pleaded, “you can’t remain in Switzerland. The Munich police have informed the authorities here of your movements. We shouldn’t get even as far as Toggeburg. It would be almost better to return to Germany.”
+
+“And that’s exactly what I mean to do! Spoerri, from this day forward the State Attorney’s life stands under my protection. You are to revoke my earlier orders to the Removal Committee at once.”
+
+“You are going in for a remarkable friendship, Doctor,” tittered Spoerri.
+
+“He is to remain absolutely under my protection!” repeated Mabuse, and they drove through the flat marshland back to the peasant’s hut.
+
+The Countess got into the car, and they were soon hastening to the Austrian frontier. “What sort of passports have you for us?” asked Mabuse.
+
+===Chinese===
+施佩里准时到达。等马布斯把事情的经过原原本本讲完，他说：“我送您取道恩加丁，直驶意大利边境。”对这一提议，马布斯只回了一个字：“不！”
+
+“可是，博士，”施佩里恳求道，“您不能留在瑞士。慕尼黑警方已经把您的行踪通报给了这里的当局。我们连托根堡都过不去。差不多还不如回德国去。”
+
+“我打的正是这个主意！施佩里，从今往后，检察官的性命处于我的保护之下。你立刻去撤销我先前给清除委员会下的命令。”
+
+“您这是要结一段非同寻常的友谊啊，博士。”施佩里嗤嗤窃笑。
+
+“他必须绝对处于我的保护之下！”马布斯重复道。随后他们乘车穿过平坦的沼泽地，回到那间农舍。
+
+伯爵夫人上了车，他们很快便朝奥地利边境疾驰而去。“给我们备的是什么样的护照？”马布斯问。
+
+
+===Original===
+“Swiss ones: please take them,” answered Spoerri, handing over documents with many visas, calculated to arouse a confidence which was constantly abused yet remained unconscious of the fact.
+
+Three hours later the car was driving along the highroad leading from Bregenz to Kempten. It drove past a house from which, the night before, a message had been flashed through to Munich telling of its passing, and went towards Würtemberg. The travellers spent the night in a village south of Stuttgart.
+
+In the evening Mabuse went to Spoerri’s room, and said to him: “There is just one thing left for me to do in Germany, in Europe﻿ ﻿… and that is to get hold of that lawyer, the State Attorney, Wenk, alive. I want him *alive*, mark you! as much alive as a fly under a glass. The Countess and I are staying here tomorrow. You will go to Stuttgart and buy, whatever the price may be, a two-seater aeroplane. We are quite safe here. The landlord did not even register us, so if the police appear he is bound to hold his tongue, or else he will be fined. Have you any brandy?”
+
+Spoerri shrank back in dismay; his martyrdom was about to begin again. Nevertheless, he had smuggled three bottles out of Switzerland.
+
+“Of course you have some brandy!” said Mabuse, before he could even answer.
+
+Mabuse drank from the travelling cup which he always carried in his pocket, and Spoerri had to fill the toothglass on the washhandstand.
+
+===Chinese===
+“瑞士的：请收下。”施佩里答道，一面递上签证盖得满满的证件——这些签证精心算计，为的就是唤起一种信任，一种屡遭盗用却始终浑然不觉的信任。
+
+三个小时后，汽车行驶在从布雷根茨通往肯普滕的公路上。它驶过一座房屋——头天夜里，一封报告它经过的电讯正是从那里发往慕尼黑的——随后朝符腾堡方向开去。这几位旅人在斯图加特以南的一个村子里过了夜。
+
+晚上，马布斯走进施佩里的房间，对他说：“在德国，在欧洲……我只剩一件事要办：把那个法律家、检察官文克活着弄到手。我要他活着，你记住！要像玻璃杯底下扣着的苍蝇那样活生生。明天我和伯爵夫人留在这里。你去斯图加特，不管价钱多高，买一架双座飞机。我们在这里万无一失。店主连登记都没给我们登记，所以警察若是找上门来，他必定闭紧嘴巴，不然他自己要吃罚金。你这儿有白兰地吗？”
+
+施佩里惶恐地缩了回去；他的殉难又要开始了。不过，他还是从瑞士私运出来了三瓶。
+
+“你当然有白兰地！”他还没来得及答话，马布斯便说道。
+
+马布斯用他总揣在口袋里的旅行杯喝，施佩里只好往洗脸架上的漱口杯里斟。
+
+
+===Original===
+Mabuse was longing for a carouse, a really heavy carouse which should seize him by the throat and press him under the water, as if he were being given a millstone for a swimming belt. When he had emptied the second bottle, he saw that he was not likely to get his wish.
+
+“Haven’t you any more?” he asked.
+
+“That’s all there is. I couldn’t venture to bring any more across the frontier.”
+
+Mabuse laughed satirically. “That’s fine. Here is Spoerri, who has brought three railway vans full of salvarsan, two of cocaine, enough prostitutes to fill three brothels across the frontier, yet he hasn’t enough courage to bring more than three bottles of brandy! Empty your glass into mine. Don’t your wages include the getting of brandy?”
+
+When the third bottle had been emptied Mabuse, clearheaded as ever, but more hot-blooded, went back to the room next his own, occupied by the Countess. He was out of sorts, and resembled an engine that had been run too fast, so that the heat had covered the glowing cylinders with vapour, and they could not be set in motion.
+
+He approached the Countess’s bed. “You and I had come to an understanding together. You have broken through it: you were ready to betray me!”
+
+===Chinese===
+马布斯渴望一场豪饮，一场真正沉醉的豪饮，好揪住他的咽喉、把他按进水里，仿佛给他套上一块磨石当游泳圈。喝空第二瓶时，他看出自己的心愿多半要落空了。
+
+“你再也没有了？”他问。
+
+“就这些了。我不敢再多带过边境。”
+
+马布斯讥诮地笑了。“好极了。瞧瞧这位施佩里，运过边境三整车皮的砷凡纳明、两车皮可卡因，还有塞得满三家妓院的娼妓，却没有胆量带三瓶以上的白兰地！把你杯里的倒进我的杯里。难道置办白兰地不在你的工钱里吗？”
+
+第三瓶喝空之后，马布斯头脑一如既往地清明，只是血气更加燥热，他回到自己隔壁那间伯爵夫人住的房间。他心绪败坏，像一台开得过快的发动机，热气把烧红的汽缸裹进了蒸雾，再也无法开动。
+
+他走到伯爵夫人的床前。“你我之间有过一个默契。你破坏了它：你已经准备出卖我了！”
+
+
+===Original===
+“I was!” said the Countess in a low voice.
+
+Then ungovernable fury seemed to possess the man. He snatched her from the bed, and as he seized her, lifted her high in the air as if he were going to dash her in pieces against the wall like rotting timber. At that moment he hated her; she was the embodiment of all his weaknesses. For ten long minutes, when the patrol-boat was on their track, the power of his will over her had ceased, and now, when he wanted to destroy her and would have dashed against the wall the head that defied him, he could not do it.
+
+With a low cry the woman found herself held on high, and realized the strength of arm and indomitable willpower of the being to whom she was secretly﻿—and yet irrevocably﻿—bound. She longed for death. Softly she repeated a fragment or two of a prayer learnt in her childhood’s days, and she knew that if she were to die now she would draw this man also to his death.
+
+But Mabuse, conscious of his power over the woman he held aloft in his grasp, suddenly came to himself again. Once more he realized that he was alive, was safe, and felt a fierce joy in the knowledge and in his possession of her. Almost gently he laid her down, and the poor woman, condemned afresh to a life of humiliation and degradation, was at the mercy of the tyrant who dominated her, and from whose power there was now no escape. She lay wide-eyed and tearless till the dawn, her only desire for floods and floods of tears wherein to drown forever the misery of her existence.
+
+===Chinese===
+“我是的！”伯爵夫人低声说。
+
+随后，狂怒似乎不可遏制地攫住了这个男人。他把她从床上猛地拽起，抓住她的同时把她高高举到半空，仿佛要把她当作一段朽木，摔到墙上砸个粉碎。那一刻他恨她；她是他一切弱点的化身。巡逻艇盯上他们的那漫长的十分钟里，他的意志支配她的权柄曾中断过；而此刻，当他想毁掉她、想把那颗公然违逆他的头颅撞到墙上时，他却下不了手。
+
+女人低呼一声，发觉自己已被高高举起，认清了这臂力、这不可屈服的意志力属于怎样一个存在——她已秘密地、而且无可挽回地与此人缚在了一起。她渴望一死。她轻声念诵起一两句童年学会的祷文；她还知道，倘若自己此刻死去，也会把这个男人一并拖向死亡。
+
+可马布斯意识到自己掌控着这个被他高举在掌中的女人，突然又清醒过来。他再度认清自己活着、安全了，并为此、为自己占有她而感到一阵凶狠的狂喜。他几乎是轻柔地把她放下。这可怜的女人被重新判处了屈辱卑贱的一生，任凭那个支配她的暴君摆布——如今再无法从他的掌心逃脱了。她睁着双眼、无泪地躺到天明，唯一渴求的是滔滔不尽的泪水，好把她一生的苦难永远淹没其中。
+
+---
+
+
+===Original===
+On the morning of the following day Mabuse flew with her from Stuttgart to Berlin.
+
+There, caught in the toils of the mighty city, among those whose instincts he developed and used to his own ends, he lived, bent on one aim alone. One idea presented itself with ever-increasing intensity, one vision swam ever before his eyes, intoxicating him with a fury of desire. His fantasies, his strivings, and the goal before him gained their force because born of the strongest impulse within him, his lust for power!
+
+There was one man in the world who had set himself to follow his path, had discovered him in his own territory, and dislodged him from his fortress. There was one alone who had dared to disturb his plans, to oblige him to undertake a flight in which his life had been in danger. It was due to this man’s efforts that the State had interfered with his schemes for getting rid of those whom his imperious will desired to remove from his path.
+
+From the woman who had first moved him to the very depths of his being he had wrested all the power of will with which her personality resisted him. It was his pride to know that. He had taken her being, her beauty, her independence, her exclusiveness, and grappled them to himself, and this work of his was the very highest spiritual expression of his powers and capabilities. But between him and her there was a period of ten minutes in which she had escaped his domination, in which he had to renounce his claim to this symbol of his superhuman force. And that period of time, that barren, useless part of his life, he owed to the power of this one man.
+
+His flight from Germany with this woman and his journey across the Atlantic had been so minutely prepared in all its details that only death could intervene. His empire of Citopomar, with its virgin forests, tigers, rattlesnakes, where death lay in wait at every moment, its mountains and its waterfalls and its rare exotic growths, was waiting for him, waiting to set him free from Europe, to offer him a new life. Any day might see him crowned as emperor.
+
+===Chinese===
+第二天早晨，马布斯带她从斯图加特飞往柏林。
+
+在那里，他陷在这座巨大都市的罗网之中，置身于那些被他开发出本能、又被他驱策着为自身目的所用的人们中间，活着，一心只抱定一个目标。一个念头以不断增强的烈度反复浮现，一个幻象始终在他眼前游动，以欲望的狂热将他灌醉。他的种种幻想、种种奋斗，以及他面前的目标，之所以有那份力量，正因为它们都生于他心中最强烈的冲动——他的权力欲！
+
+世上只有一个人，立定心志要循着他的踪迹穷追不舍，在他自己的地盘上把他识破，把他从堡垒里逐了出去。唯有这一个人，胆敢搅乱他的计划，迫他踏上一次性命堪忧的逃亡。也正是由于此人的努力，国家才出面干预，坏掉了他的图谋——他想借此除掉那些他的专横意志必欲从自己道路上清除的人。
+
+从这个头一个把他存在的最深处都撼动了的女人身上，他已经夺尽了她人格中用来抵抗他的全部意志力。明了这一点是他的骄傲。他夺走了她的存在、她的美貌、她的独立、她的孤高，把它们牢牢扣在自己身上，而这番功业，正是他的力量与才干在精神上的极致表现。可在他与她之间，横着一段十分钟的时光，在那段时光里她逃脱了他的支配，他不得不放弃对这一象征——他那超人力量的象征——的一切权利。而那段时光，他生命中那段荒芜无用的部分，正是拜此人的力量所赐。
+
+他带着这个女人逃出德国、远渡大西洋的旅程，每个细节都筹措得万分周密，唯有死亡才能横加阻挠。他的锡托波马尔帝国——原始森林、猛虎、响尾蛇，死神无时无刻不在暗中窥伺，还有群山、瀑布与珍奇的异域草木——正在等他，等着把他从欧洲解脱出来，赐他一种新生活。随便哪一天，都可能见他加冕称帝。
+
+
+===Original===
+But he would eat of Dead Sea fruit for the rest of his life, did he take possession of his realm before he had seized upon this man with all the full force of his lust for power and his deadly hatred, had held him within his grasp and annihilated him. Between him and Wenk it was a struggle for existence, and he could know no peace while the other lived.
+
+Once, when the thoughts surging within him would no longer be controlled, he replied to the Countess’s inquiry as to when they would leave Germany, “I shall catch him alive. I shall catch him like a bird in the snare. He will flutter helpless into my hands. Not till then do I go.”
+
+She turned away afraid, guessing the man he meant. Since that moment of her resistance and hope of escape she seemed to have become more subdued than ever, falling deeper under his demon spell. She did not venture to oppose or question more.
+
+Mabuse’s enterprise with regard to Wenk developed slowly. But steadily and surely the net around him was tightening.﻿ ﻿…
+
+===Chinese===
+可是，倘若他不先倾尽权力欲与致死仇恨的全部伟力抓住此人、把他攥进掌中加以毁灭，便先行登上自己的王国，那么他余生所尝的，将尽是死海之果。在他与文克之间，是一场生死存亡的搏斗；只要对方还活着，他就休想安宁。
+
+有一次，胸中翻腾的思绪再也压制不住，伯爵夫人问起他们何时离开德国，他答道：“我要活捉他。我要像捉罗网中的鸟一样捉住他。他会扑腾着翅膀、无可奈何地落进我手里。不到那时，我不走。”
+
+她害怕地转过脸去，猜到了他指的是哪个人。自从那次反抗与那场逃跑的希望以来，她似乎变得比以往任何时候都更加驯顺，更深地坠入他的魔咒。她再不敢违逆，也不敢多问。
+
+马布斯针对文克的图谋进展缓慢。然而，他周身的那张网，却在稳稳地、确然地收紧。……
+
+---
+
+
+===Original===
+Wenk was in Munich again. George had been imprisoned there, and he played the role of a deaf mute. No one had heard a word from him since his arrest. He was confronted with the constables and tradespeople from Schachen who had seen him for many weeks, with the young fellows whom he had tried to hand over to the Foreign Legion, all of whom instantly recognized him, but he did not utter a word.
+
+One morning they found he had hanged himself with his braces. He had written one word on the wall of his cell, the word that one of Napoleon’s generals had made renowned after he had lost the battle of Waterloo.
+
+An exhaustive search in the Villa Elise brought little to light. It merely revealed proofs that Mabuse employed the money obtained by gambling or theft to carry on smuggling and profiteering on a gigantic scale. The police worked side by side with the Swiss authorities, for it was believed that Mabuse must be in Switzerland, or at any rate that he had passed through. Wenk went once a fortnight to Zürich. Now and then one of Mabuse’s gang was caught, but all were so thoroughly schooled that no word of betrayal escaped them.
+
+News reached Wenk from Frankfurt that a gambler was at work there, whose description so closely resembled Mabuse that Wenk travelled thither at once, but when he arrived there was no trace of the man to be found. Three days later there was a report of a similar kind from Cologne, then from Düsseldorf, and later both from Essen and Hanover.
+
+===Chinese===
+文克又回到了慕尼黑。乔治已被囚在那里，他扮演着一个聋哑人的角色。自被捕以来，没有一个人听他说过一个字。人们让他与沙兴来的警员和商贩对质——这些人一连许多个星期见过他——又让他与那几个他曾企图送去外籍军团的年轻人对质；所有这些人当即认出了他，可他一个字也不吐。
+
+一天早晨，人们发现他用背带自缢了。他在囚室墙上写了一个词——那个词，是拿破仑麾下的一位将军在输掉滑铁卢战役之后弄得尽人皆知的。
+
+对埃莉泽别墅（Villa Elise）的彻查几乎一无所获，只是查明了一些证据，证明马布斯把赌博或偷盗所得的钱财用于经营规模庞大的走私与投机倒把。警方与瑞士当局携手办案，因为人们断定马布斯必定在瑞士，或者至少从那里经过。文克每两周去一次苏黎世。马布斯的党羽不时有人落网，但个个都受过严密的调教，没有一个人吐露过半句出卖的话。
+
+消息传到文克那里：法兰克福有一个赌客在活动，相貌描述与马布斯如此相像，文克当即赶去；可等他抵达，那人已无影无踪。三天后，科隆传来一份类似的报告，随后是杜塞尔多夫，再后来埃森和汉诺威也接连传来。
+
+
+===Original===
+Wenk went hither and thither, not doubting in his own mind that he was indeed on the track of Mabuse. The latter must have spies in Munich who watched and reported Wenk’s movements. Knowing that he was followed, he took every possible precaution, and employed all the cunning at his command. On his journeys he made use of trains, cars, aeroplanes indiscriminately. Since he could not help suspecting that Mabuse had accomplices among his own subordinates, Wenk watched these very closely. He changed his chauffeur and his housekeeper, altered his address and his telephone number, took rooms in a hotel, or lodged with friends in the suburbs. But as soon as he arrived at the town where the gambler had been seen, he found he had vanished without trace of any kind, only to reappear a few days later in some other part. The whole country already rang with reports of the existence and operations of the robber-king. Dr. Mabuse, the gambler! It was like a ballad, expressing the devilry and defiance of all who offered resistance to existing law and order, and it spread from place to place.
+
+In all the towns the police arrested men in gangs, but when the criminals were sorted out, this man, whose capture was worth more to them than all the rest, was never to be found. Suddenly it struck Wenk that Mabuse must be making his way by a circuitous route to Berlin. From his superior officers Wenk obtained permission to leave Bavaria, and got in touch with the Prussian courts of justice, and these appointed him to Berlin on special duty.
+
+He at once travelled thither and took lodgings in the Central district. Mabuse saw him arrive at the railway-station, and an hour later he knew where he was staying. At last he had him within reach, in the place where he desired to accomplish his scheme of revenge and towards which he had been working, for Mabuse in reality had never left Berlin. In all the towns to which Wenk had travelled in search of the gambler, Mabuse had doubles, persons of his own gang, instructed by him. Munich was too small for the scheme Mabuse had in hand. The abysses of Berlin would be a safer hunting-ground, and the hunt began on the very next day.
+
+===Chinese===
+文克四处奔波，心里毫不怀疑自己确确实实咬住了马布斯的踪迹。马布斯在慕尼黑必定安有密探，监视着文克的行动并随时上报。文克知道有人盯梢，便处处设防，把手里的一切狡计都用了出来。旅途上，火车、汽车、飞机他无所不用。由于免不了怀疑马布斯连他自己的下属里也安插了同党，文克把他们盯得极紧。他换掉了司机和女管家，更改了住址和电话号码，一时在旅馆开房，一时借宿在郊外朋友家中。可每当赶到那赌客现身过的城市，他总发现对方已消失得无影无踪，不出几天又在别处现身。全国上下已经响遍了关于这位盗贼之王的存在与行藏的种种传闻。赌徒马布斯博士！这简直像一支民谣，唱尽了所有反抗现行法律与秩序之徒的凶顽与肆无忌惮，一处一处传扬开去。
+
+在所有那些城市，警方成伙成伙地抓人，可等把罪犯们一一分拣出来，这个比其余所有人加起来还金贵的要犯，却始终不见踪影。文克猛然醒悟：马布斯必定正取道迂回的路线前往柏林。文克从上级那里获准离开巴伐利亚，同普鲁士法院接上了头，后者委派他赴柏林执行特别任务。
+
+他随即动身前往，在中区落了脚。马布斯看着他抵达车站，一个钟头后便知道了他下榻的地点。他终于把此人够到了手边，就在这座他蓄意完成复仇计划的城市——他一直朝之经营的城市，因为马布斯实际上从未离开柏林。在文克为搜寻那赌客而赶去的所有城市里，出没的都是马布斯的替身，都是他党羽中的人物，由他亲自面授机宜。慕尼黑对于马布斯手中的计划而言太小了。柏林的深渊会是更稳妥的猎场，而狩猎第二天便开了场。
+
+---
+
+
+===Original===
+That day Wenk had been describing to a junior colleague in the Berlin police his course of action in “the Mabuse case.” They had talked about it together, discussing a plan of operation, but the only conclusion they had come to was that the gambler should be allowed to show his own hand first. To aim at him in the dark would be likely to reveal to him prematurely the whereabouts of his pursuers.
+
+In the evening, when Wenk had taken a meal in the Traube restaurant, he visited a café, and then, tired out by his long discussion, he sought his lodgings. There a man accosted him, standing in a doorway removed from the light.
+
+“If you please, sir﻿ ﻿…” said he.
+
+“What do you want?” asked Wenk reluctantly.
+
+“Would some cocaine be useful to you, sir?”
+
+Wenk went on without vouchsafing a reply, and he noticed that the man followed him, but when he came to the busy Friedrichstrasse he lost sight of him.
+
+===Chinese===
+那天，文克正向柏林警局一位年轻的同僚讲述自己在“马布斯案”中的行动方针。两人一起商量过，讨论了一套行动方案，但得出的唯一结论是：应当先让那赌客自己亮出牌来。摸着黑朝他下手，反倒可能过早暴露追捕者的行藏。
+
+晚上，文克在特劳贝（Traube）餐馆用了餐，又去了一家咖啡馆，随后，长谈的困倦压上身来，他便往住处走去。有个男人上来搭话，那人站在一道背光的门洞里。
+
+“劳驾，先生……”他说。
+
+“你要什么？”文克不情愿地问。
+
+“来点可卡因对您有用吗，先生？”
+
+文克没有赏他一句答话，径自往前走。他注意到那人跟了上来，但走到人烟熙攘的弗里德里希大街，便把他跟丢了。
+
+
+===Original===
+Wenk soon took himself to task for having let the man escape him thus. He ought to have got into touch with this pedlar of illicit wares, for he belonged to the same stock as Mabuse. He was half inclined to go back, but the feeling of weariness was too strong for him and he went home.
+
+The next night he took the same way home from the restaurant, but the man was not there. Wenk lingered here and there, and then, as he approached his lodgings near the Police Market, a man came out of an entry towards him, saying in a whisper, “Do you want to see some nude dances?”
+
+Wenk stopped still, saying, “You have come just at the right time. I don’t belong to Berlin, and I should like to see the real nightlife of this city just for once. Where are your dancers? Go ahead!”
+
+“Follow me, then. I’ll go in front, and when you see me go in somewhere, you come quick, guv’nor, ’cos of the peelers!”
+
+Wenk promised to follow his lead. The man went round the corner, listened to see if he were following, and then went on again. Suddenly he disappeared. Wenk went a few steps straight on. The man must have gone into one of the entries near, and he walked slowly, expecting to find him, and looking round about. Suddenly he heard the man’s voice behind him, speaking low and reproachfully: “I don’t call that quick, guv’nor. You’ll have the bobbies after you if you can’t be more spry. Come on here, then!” and the man pulled him into a house standing far back. The door opened on to a dark corridor, and silently and unawares it closed behind him, while the corridor was lighted up in the same instant. This corridor led into a little living-room, and that again into a hall crowded with people. Two gentlemen sitting near the door made room for Wenk beside them. His guide had disappeared.
+
+===Chinese===
+文克很快便责备起自己，不该就这样放那人溜走。他本该同这个私货贩子搭上线的，因为此人与马布斯本是同一种货色。他有些想折回去，可倦意太重，压倒了他，他还是回了家。
+
+第二天夜里，他从餐馆循原路回家，那人却不在。文克在各处流连了一会儿，随后，走近警察市场附近的住处时，一个男人从一条门道里朝他走出来，低声问道：“想不想看看裸舞？”
+
+文克站定了，说：“你来得正是时候。我不是柏林人，这座城市的地道夜生活，我倒真想见识一回。你的舞女在哪儿？带路吧！”
+
+“那就跟上。我在头里走，您瞧见我进了哪家，就赶紧跟进来，老板，免得撞上条子！”
+
+文克答应听他引领。那人拐过街角，侧耳听了听他有没有跟上，然后又往前走。突然他不见了。文克径直朝前走了几步。那人准是进了附近哪条门道，于是他放慢脚步，指望寻到他，一边四下张望。忽然，他听见那人的声音在背后响起，低低的，带着责备：“这可算不得快，老板。您再不麻利点，条子可就要来盯您了。跟我上这边来！”那人说着，把他拽进一座深深缩在后面的宅子。门开处是一条黑黢黢的走廊，门在他身后无声无息、不知不觉地阖上了，同一瞬间，走廊里亮起了灯。走廊通向一间小小的起居室，起居室又通向一个挤满了人的大厅。坐在门边的两位绅士给文克腾出了身边的位子。他的引路人已经不知去向。
+
+
+===Original===
+What Wenk saw was a simple performance, deriving its interest only from the secrecy with which it was performed.
+
+He heard the conversation of the two men at his table. One of them said, “The only thing that interests me is how this entertainer manages to get a hundred or more persons here, year in and year out, without the police finding it out. Now, as an expert, you just tell me that!”
+
+The other answered in German that sounded unfamiliar, “Well, you can’t really tell whether it is known to the police or not. There are such places winked at by the police because they are traps for criminals﻿—yes, really traps set for them. Now in Budapest.﻿ ﻿…”
+
+Wenk listened eagerly. The gentlemen went on talking, drawing him naturally into their conversation. They disclosed their calling, and then gave their names. One of the gentlemen was, as Wenk had conjectured, a highly placed police official. They frequently met each other. The Hungarian told of various interesting and complicated cases occurring during the practice of his profession. He described the Budapest haunts of crime, touched on the many secret gaming-houses which had sprung up so quickly everywhere since the war, and waxed eloquent against the ever-increasing boldness displayed by criminals and the mob generally.
+
+===Chinese===
+文克看到的是一场平平无奇的演出，它的引人之处，全在演出时的那份隐秘。
+
+他听见同桌那两个人的交谈。其中一个说：“唯一让我感兴趣的是，这位班主怎么能年复一年把一百来号人弄到这里来，警察却始终察觉不出。来，你是行家，倒给我说说这是怎么回事！”
+
+另一个用听来生硬的德语答道：“这个嘛，你实在说不准警察究竟知不知道。有些地方警察是睁一只眼闭一只眼的，因为它们是给罪犯设下的圈套——对，是真正设来捕他们的陷阱。就说布达佩斯吧。……”
+
+文克听得兴致勃勃。两位绅士接着谈下去，自然而然地把他带进了他们的话题。他们亮明了各自的职业，随后通了姓名。其中一位，正如文克所料，是个位高权重的警官。两人时常会面。那位匈牙利人讲起他执业生涯中种种有趣而错综的案件，描绘布达佩斯的犯罪巢穴，谈到战后各地如此迅速冒出来的大批秘密赌窟，又对罪犯和流氓群伙日益嚣张的气焰慷慨陈词，大加挞伐。
+
+
+===Original===
+Wenk, with a certain unconfessed distrust, talked very warily, saying that he was only on leave in Berlin, for the scene of his activities lay in Munich. But Berlin, as the hotbed of crime, afforded a good field of study for a Munich criminal prosecutor. He touched lightly on the existence of Mabuse, though without naming him, and related some of his bold and shameless crimes.
+
+“Just lately,” said the man from Budapest, interrupting him, “we took into custody a similar adventurer, and we did it by curious and not exactly legal methods, but we got no further in any other way. With us in Hungary, as it is with you here, the assistance of hypnotism in the detection of crime is forbidden. We had the man of whom we were almost certain﻿—but, my dear sir, you won’t betray me, I am sure, for the professional interest you feel in putting an end to such aberrations is just as strong in me﻿—well, we were practically certain that he was the leader of a gang which had several murders to their account. He was in prison, as I have told you. He made himself out a deaf mute, and we could glean nothing from his papers. No one knew him, yet we felt almost sure of our man, and that kind of thing is almost unbearable to an expert, isn’t it?﻿—for when he appeared before their worships, there was the risk of his being acquitted for lack of sufficient evidence. That was a most disagreeable idea to me, for I had spent about six months in tracking him down, and if he were discharged the mistake would be due to me. I therefore took a very bold step. A friend of mine had hypnotic powers. He was a barrister, and had often displayed these gifts of his in private. I wanted him to go to the jail with me, but he said, ‘I can operate on him from outside,’ and, indeed, a quarter of an hour later I knew that we had the leader of the gang at last, and various disclosures were made which shortly after sent him to the gallows.”
+
+While the Hungarian was telling this story Wenk experienced an aversion to him. He had a sensation of profound mental resistance to the man, although he could not explain what had caused such a reversal of feeling.
+
+===Chinese===
+文克心里怀着一种未曾言明的猜疑，说话极为小心，只说自己是来柏林休假，因为他供职的地方在慕尼黑。不过，柏林作为罪恶的温床，对一个慕尼黑的刑事检察官倒是一片上好的考察园地。他轻轻带过马布斯其人，虽未点出姓名，却讲述了此人的几桩胆大包天、寡廉鲜耻的罪行。
+
+“就在不久前，”布达佩斯来客打断了他，“我们也收押过一个类似的冒险家，用的是些古怪的、不大合法的法子，可换别的路子我们一步也迈不动。在我们匈牙利，同你们这里一样，借助催眠术侦查罪行是被禁止的。我们抓住了那个几乎可以断定的人——不过，亲爱的先生，您一定不会出卖我，这我信得过，因为您念兹在兹要根除这类狂悖行径的职业关切，在我心里同样强烈——是这样，我们几乎可以断定，他是一个手下背着好几条人命的匪帮首领。他关在牢里，这我已经告诉过您。他装成聋哑人，从他的证件里我们什么也榨不出来。没有人认得他，可我们对自己的判断几乎十拿九稳，而这种滋味对一个行家来说几乎无法忍受，不是吗？——因为一旦他站到法官大人们面前受审，就有因罪证不足而无罪开释的危险。这念头让我极不痛快：我花了约莫半年工夫才把他追查到手，倘若放跑了他，这个过失就得记在我的账上。于是我走了非常大胆的一步。我有一位朋友身怀催眠的本事。他是个律师，常在私下里显露他这份天赋。我本想让他陪我一道进监狱去，可他说：‘我可以隔着外面对他施术。’果然，一刻钟之后我就知道，我们总算把那个匪帮首领攥在了手里，随后揭出的种种罪行，不久便把他送上了绞架。”
+
+那匈牙利人讲述这段故事的时候，文克对他生出了一种反感。他感到自己对这个人有一种深入心底的抵触，尽管他说不清，是什么造成了这种情感的逆转。
+
+
+===Original===
+“Are you also interested in persons who possess this gift of suggestion?” asked the police superintendent.
+
+“Uncommonly so!” answered Wenk.
+
+“Perhaps you would like to meet my friend, and see something of his gifts?”
+
+“Is he in Berlin, then? Yes, that I certainly should!”
+
+===Chinese===
+“您对具有这种暗示天赋的人也感兴趣吗？”警察总监问道。
+
+“非常感兴趣！”文克答道。
+
+“也许您愿意见见我那位朋友，领教领教他的天赋？”
+
+“那么他人在柏林？好啊，这个我当然愿意！”
+
+
+===Original===
+“Yes, he’s here now. He has given up practising law, and now exercises his gifts openly. He has very quickly become celebrated. You must have heard the name of Weltmann?”
+
+Wenk did not like to say No, so he answered with a subdued “Certainly!”
+
+“Well, he is the celebrated Weltmann. You know he is noticeable on account of his having only one hand. He lost the other in the Carpathians in 1915. Well, we’ll arrange a meeting, then. I will see him in the morning. Are you on the telephone by any chance?”
+
+Wenk mentioned his telephone number. Both the gentlemen then left, to go to a house where ether, cocaine and opium were procurable, and other more obvious vices were pandered to.
+
+On the very next day Wenk was summoned to the telephone. “Police Superintendent Vörös speaking! Things have fallen out most favourably for you, my dear sir! In the home of one of our countrymen, about whom I will tell you a few things in confidence, Weltmann is giving an entertainment this very evening. It is quite enough for you to have expressed the wish; you may consider yourself invited, without any further formality. It is a most hospitable house, and you won’t feel yourself in any way a stranger. There are between sixty and seventy people invited. I’ll undertake all the arrangements, and if it suits you I’ll come in a car for you at nine o’clock. The villa is some distance out behind Nicholas Lake.”
+
+===Chinese===
+“是的，他此刻就在这里。他已经弃律不做，如今公开施展他的天赋。他很快就名满天下了。韦尔特曼（Weltmann）这个名字，您总该听说过吧？”
+
+文克不愿说没有，于是压低了声音答道：“当然！”
+
+“正是，他就是那位大名鼎鼎的韦尔特曼。您知道，他只有一只手，格外惹眼。另一只手，他是 1915 年在喀尔巴阡山丢的。好，那我们就安排一次会面。我明天上午去见他。您府上恰好有电话吗？”
+
+文克报出了自己的电话号码。随后两位绅士起身离去，要去一处能弄到乙醚、可卡因和鸦片的宅邸，那里还兜揽着其他更加露骨的声色罪恶。
+
+第二天一早，文克就被唤到了电话机旁。“我是警察总监沃勒什（Vörös）！亲爱的先生，事情为您安排得再顺利不过了！就在今天晚上，韦尔特曼要在我们一位同胞的宅邸里献艺助兴——那位同胞，回头我再私下跟您透露几句。您只消流露过这个愿望就够了；您只管把自己当作已蒙邀请，不必再讲任何客套。那是一座极其好客的宅邸，您绝不会感到自己是外人。受邀的客人有六七十位。一切安排都包在我身上；若是合您的时间，我九点钟开车来接您。别墅在城外相当远的地方，就在尼古拉斯湖（Nicholas Lake）后面。”
+
+
+===Original===
+“Thank you very much. Your kindness overwhelms me,” answered Wenk, “and I do not know how to requite it.”
+
+“Oh, *that’s* all right,” answered the other heartily. “We Hungarians are only too pleased to have such a chance. Then we can regard that as settled?”
+
+“Quite, thank you!”
+
+“How very amiable the Hungarians are,” thought Wenk, as he hung up the receiver. He felt quite ashamed of himself for having had a doubt of the police superintendent’s good faith.
+
+He spent the afternoon among the archives of the Criminal Investigation Department, where he and the colleague with whom he had talked concerning the Mabuse crimes looked through the collection of photographs of criminals. Face after face drew his attention. He would not give up until he had seen them all, and when he came back to his lodgings, tired out with his protracted labours, he had only just time to don his evening clothes in readiness for the function he was to attend.
+
+===Chinese===
+“太感谢了。您的好意真让我承受不起，”文克答道，“我不知道该怎样报答才好。”
+
+“哦，那个呀，不算什么。”对方由衷地答道。“我们匈牙利人能有这样的机会，高兴还来不及呢。那么，这事就算说定了？”
+
+“说定了，多谢！”
+
+“匈牙利人真是殷勤可亲。”挂上听筒时，文克想道。先前竟怀疑过这位警察总监的诚意，他为此颇感惭愧。
+
+下午，他在刑事调查部的档案室里度过，同那位与他商讨过马布斯罪案的同僚一起，翻检那套罪犯照片集。一张又一张面孔牵住了他的注意。他不把照片全部过目绝不罢休；等他拖着久坐劳顿的身子回到住处，距离他要去出席的那个盛会，只剩下刚刚够换上晚礼服的时间了。
 
 ## XX / 二十
 

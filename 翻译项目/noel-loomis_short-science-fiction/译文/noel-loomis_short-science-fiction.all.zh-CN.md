@@ -1,243 +1,3 @@
-## Day’s Work / 一日之功
-
-===Original===
-Two of the gods had been arguing all morning. A galactic morning, that is—one sixth of the time it took Betelgeuse to complete its orbit around the circumference of a cross-section of the spiral whorl of the sprawling IX Galaxy—some four hundred and twenty thousand years.
-
-And the fury of the last nova explosion indicated that Mogar, ranking member of the IX Galactic Council, was becoming annoyed over his failure to browbeat Dalen, who had come up from the LIII Constellation Committee only a few eons before.
-
-But finally, just before noon, Mogar’s tremendous thought-force thundered at the younger god out of the Lesser Magellanic Cloud and rolled across ninety thought light-years of space to the constellation Bootes, where Dalen was trying to settle a territorial dispute between two solar system deputies who had been involved for eighteen centuries over the jurisdiction of a newly formed binary system.
-
-Mogar’s thought-force said: “Your theories are preposterous and repellent. No entity in physical shape can ever learn to live a useful life. For one thing, they seldom evolve the quality of infinite age. And records will show that in all the II Supergalaxy no species of biped with an opposed thumb has ever been able to live peacefully with itself. All such species are self-destructive.”
-
-A great rumbling came from the Cloud, accompanied by trillion mile streams of sullen fire, and then Mogar’s thought-force, muttered but still understandable at that distance, came again: “When you have been in the Council long enough to become oriented, you will see that these ideas of yours are nothing but sentiment, and have no place in a council of the gods.”
-
-The energy-nucleus that was Dalen absorbed these thoughts, and at length sent his answer back to the Cloud:
-
-“Sire, your venerable age and your seniority on the Galactic Council cause me to answer you with deep respect, but I find it impossible to agree.”
-
-Mogar’s thought returned like cosmic lightning: “Then you will, I suppose, appeal to the Supergalactic Conference.”
-
-Dalen evaded this trap. His answer swept back across the light-years of the galaxy’s length quietly but strongly:
-
-“Sire, I do not think that is necessary.”
-
-===Chinese===
-两位神已争执了整整一个上午。所谓银河之晨，是指参宿四绕那庞然的 IX 银河螺旋涡流的横截面周界完成一圈公转所需时间的六分之一——大约四十二万年。
-
-而最近一次新星爆发的狂怒表明，IX 银河理事会的资深成员莫加（Mogar），正因未能压服达伦（Dalen）而恼火；后者不过几个纪（eon）前才从 LIII 星座委员会升上来。
-
-但终于，临近正午时分，莫加那磅礴的思维力从小麦哲伦云朝着这位年轻的神轰然击出，越过九十思维光年的虚空，滚向牧夫座（Bootes）；达伦正在那里，试图调停两名恒星系副神之间的一场领土纠纷，他俩为一新形成的双星系统的管辖权已纠缠了十八个世纪。
-
-莫加的思维力说道：「你的理论荒谬而可憎。任何具有实体形态的生命，都永远学不会过一种有价值的生活。首先，他们极少进化出无限寿长这一品质。而且记录会证明，在整个 II 超星系中，没有一个长着对生拇指的双足物种曾能与自身和平共处。所有这类物种都是自我毁灭的。」
-
-一阵巨大的轰鸣从那片云中传来，伴随着数万亿英里长的阴郁火焰；随后，莫加的思维力——虽是低语，但在那样远的距离上仍可听清——再度传来：「等你在理事会待得足够久、谙熟了规矩，你就会看出你这些念头不过是多愁善感，在众神的理事会中毫无立足之地。」
-
-作为达伦的能量核，他吸纳了这些念头，终于把答复送回了那片云：
-
-「大人，您尊崇的年岁和您在银河理事会的资历，令我怀着深深的敬意作答，但我仍无法苟同。」
-
-莫加的意念如宇宙闪电般返回：「那么，我想你要向超星系会议上诉了。」
-
-达伦避开了这个陷阱。他的答复越过银河长度上的那些光年，平静而有力地传了回去：
-
-「大人，我认为没有那个必要。」
-
-===Original===
-And of course it was not necessary. While all the nine gods in the Galactic Council had authority in any part of the galaxy, and even certain rights anywhere in the Milky Way Supergalaxy, in practice each member of the council ruled a particular sphere of the galaxy, and by unwritten law might do anything he wished in that region as long as he did not upset the dynamic balance of neighbor regions.
-
-That was where Mogar came in, and why it was necessary to secure his approval before actually beginning the experiment. For Mogar’s ancient seniority on the council and his resultant familiarity with all conditions in the Galaxy of Orion (the IX) had made him a sort of deputy of the Supergalactic Conference, and they had actually given him a temporary appointment as Director of Creation in the IX Galaxy. Temporary, though he had already held it for several ages. The higher gods were very conservative.
-
-===Chinese===
-这当然没有必要。银河理事会的全部九位神虽对银河任何部分都享有权威，甚至在整个银河超星系的任何地方都拥有某些权利，但实际上一名理事会成员各统治银河中一个特定的领域，而不成文的法则是：只要不打破邻近区域的动态平衡，他在自己的区域内可以为所欲为。
-
-莫加正介入于此，所以真正开始实验之前，必须先取得他的首肯。因为莫加在理事会中古老的资历，以及由此而来的对猎户星系（即 IX）一切状况的熟稔，使他成了超星系会议的一种代理，他们甚至给了他一个临时任命——IX 银河的造物总监。说是临时，他却已连任了好几个世代。更高位的众神十分保守。
-
-===Original===
-So it was most desirable to secure Mogar’s approval on any project involving creation, for creation involved the welfare of neighboring regions. But Mogar, long embittered by his own failure to advance beyond the Galactic Council, valued the small eminence his appointment gave him, and had adopted a policy of conservatism as his best means of preserving it. Therefore he could be expected to oppose on principle any experiment the failure or success of which might upset the dynamic balance of the galaxy and throw a shadow on his judgment, and the successes of which could only react favorably to the god who should bring it about.
-
-Dalen considered Mogar’s opposition for the century-long space of a galactic heartbeat. This wasn’t a good start for Dalen to make in the council.
-
-It was well known throughout the entire IV Universe that Mogar was old and crotchety, perhaps even vindictive. Those very weaknesses had long ago cost Mogar a seat in the Supergalactic Conference, but that wasn’t the worst of it. If Mogar had progressed in the usual fashion from the last Beginning, he would by now have had a seat in the mighty Cosmic Chamber.
-
-So the situation exhibited still more serious aspects. Mogar, having seen many younger gods pass him in the long climb upward through the several eternities from the last Beginning, consistently delighted in showing younger gods their place, and under the Laws of Hierarchy, a younger god who lost face would be relegated to some quiet Constellation Committee until the next End and reorganization of the Cosmos. Mogar was known to throw obstacles in the way of every young and ambitious god, and then watch them sharply for a chance to catch them off-guard.
-
-===Chinese===
-因此，任何涉及造物的计划，都最宜先求得莫加的同意，因为造物牵涉邻近区域的福祉。但莫加因自己始终无法晋升至银河理事会之上而久怀怨愤，他珍视这一任命带给他的那点微末显赫，并把保守奉为保住它的最佳手段。所以可以料想，凡是其成败可能打破银河动态平衡、从而给他的判断蒙上阴影的实验，他都会出于原则地反对；而这类实验万一成功，好处只会落到促成它的那位神头上。
-
-达伦在相当于银河心跳一个世纪长的间隙里，思量着莫加的反对。对达伦来说，这不是在理事会立足的好开端。
-
-整个 IV 宇宙都熟知，莫加年老而乖戾，或许还心存报复。正是这些弱点，早早就让莫加丢掉了超星系会议中的一个席位，但这还不是最糟的。倘若莫加自上一个起始以来按常理晋升，他如今早该在威严的宇宙议事厅里占有一席之地了。
-
-如此一来，局势显出更严峻的一面。自上一个起始起的若干永恒之中，莫加眼看许多年轻的神在漫长的攀升之路上越过自己，便一贯以挫年轻神的锐气为乐；而依照阶层法则，一个失了颜面的年轻神会被贬到某个清冷的星座委员会，直到下一次终结与宇宙的重组。众所周知，莫加会给每一个雄心勃勃的年轻神设下障碍，继而紧紧盯住他们，伺机在他们松懈时抓住把柄。
-
-===Original===
-Dalen knew these things. He had been warned by his friend, the middle-aged god Lennat, who had been one of Mogar’s early victims. Lennat had lost a test of strength with Mogar and had been assigned to the obscure constellation, Tracho, where there had not been even a nova explosion for more eons than Dalen could remember.
-
-Dalen considered these things, and he knew what billions of years of inactivity could do to a god’s mind. Even now he felt the lightly restraining touch of Lennat’s thought-force, a little dulled by long disuse. He felt grateful for Lennat’s interest, and yet he had an idea that was more than just that—it was an ideal.
-
-Dalen wanted to see a species evolve that could temper intelligence with sentiment.
-
-Dalen’s belief was that intelligence alone, even the unusually high forms developed by certain Arachnids and some Centipods, was not the most pleasing form of life. He believed that sentiment—even though unsupported in logic—had a definite place in the cosmic aim of finally conjunctive symbiosis, because it provided the most comfortable form of relationship, and there no longer was any argument even among the gods that comfort was the Ultimate Aim.
-
-So Dalen wished to give such an entity an opportunity to evolve. He knew there would be definite limitations. For one thing, there could be only two forms: avian or mammalian.
-
-The birds and the mammals were the only two forms that developed a great deal of conjunctive feeling, and so his choice was necessarily limited to them. He preferred avian for its ability to leave a solid surface, but he liked mammalian for its inevitable eagerness to develop an opposed thumb. And the opposed thumb, Dalen believed, was the quickest answer to any sort of technical progress.
-
-Some of the gods held that technical progress was undesirable, that any form of life would more quickly evolve into the abstract forms such as pure energy, thought-force, and so on, if they should lack technical ability. But Dalen saw desirable things in technics, as he saw desirable things in sentiment, and he had been determined for several ages that he would some day put his theory into effect.
-
-===Chinese===
-达伦知道这些。他的朋友、那位中年神伦纳特（Lennat），曾警告过他；伦纳特是莫加早年的一位受害者。伦纳特在与莫加的角力中落败，被发配到那个冷僻的特拉科星座（Tracho），在那里，比达伦所能记清的还要多的纪里，连一次新星爆发都没有过。
-
-达伦思量着这些，他懂得亿万年的无所事事能对一位神的心智造成什么。即便此刻，他仍能感到伦纳特思维力那轻轻挽留的触碰——因久不使用而略显迟钝。他感激伦纳特的关切，然而他心中有的，不止于此——那是一个理想。
-
-达伦想看到一个物种进化出来，能用情感来调和智慧。
-
-达伦的信念是：单凭智慧，即便某些蛛形类和若干蜈足类发展出了异常高超的形式，也算不上最令人愉悦的生命形态。他相信，情感——尽管在逻辑上无凭无据——在最终走向缔合共生的宇宙目标中确有它的一席之地，因为它提供了最为舒适的关系形式；而舒适乃终极目标这一点，在众神之间早已不再有争议。
-
-所以达伦想给这样的实体一个进化的机会。他清楚会有明确的限制。其一，只能有两种形态：鸟类或哺乳类。
-
-鸟类和哺乳类是仅有的两种能发展出大量缔合情感的形态，因此他的选择必然局限于这二者。他偏爱鸟类，因其能脱离坚实的表面；但他也喜欢哺乳类，因其发展对生拇指的那股不可遏制的劲头。而达伦相信，对生拇指是通向任何技术进步的最快捷径。
-
-有些神认为技术进步并不足取，任何生命形态若缺乏技术能力，反倒会更迅速地进化成纯粹能量、思维力之类的抽象形态。但达伦在技术中看到可取之处，正如他在情感中看到可取之处一样；他已下定决心好几个世代，有朝一日要把自己的理论付诸实践。
-
-===Original===
-Just now Dalen hesitated, not because he was afraid, but from caution stirred by his knowledge of Mogar’s ancient shrewdness. Mogar mistook his hesitation for weakness, and his next thought rolled powerfully and triumphantly from the Magellanic Galaxy, across the intervening vacuum, back to the IX and through its length to Bootes again:
-
-“Then, perhaps, you will challenge me.”
-
-Dalen perceived the note of condescension. He knew that Mogar had challenged many ambitious young gods, and had never lost a test, but still Dalen did not rise to the taunt.
-
-“No, sire, I am not at this time going to challenge you,” Dalen answered evenly.
-
-Mogar’s guffaw thundered across the intergalactic void.
-
-===Chinese===
-此刻达伦迟疑了，并非出于畏惧，而是因深知莫加那历久的老辣而生出的审慎。莫加把他的迟疑当成了软弱，他下一个意念便带着势不可挡的得意，从麦哲伦星系滚滚而出，越过中间的真空，回到 IX，贯穿其长度再度传向牧夫座：
-
-「那么，或许，你要向我挑战。」
-
-达伦察觉出其中居高临下的意味。他知道莫加向许多雄心勃勃的年轻神发过挑战，从未败过一场，然而达伦仍不为这激将所动。
-
-「不，大人，我此刻并不打算向你挑战。」达伦不卑不亢地答道。
-
-莫加的狂笑轰然滚过星际间的虚空。
-
-===Original===
-But Dalen had not been elected to the council from the committeeship of the Constellation Hercules for his caution. At once he reached out to the other galaxy with his sensitive perceptory faculties and probed lightly at Mogar’s mind.
-
-Dalen recently had begun to suspect that the elder god had retained some of the lower mind-centers that were distinctly ungodlike. Now was a chance to find out. But almost as soon as Dalen tried, he was chagrined. He touched one of the intricately convoluted hyper-centers, but it was shielded.
-
-That was embarrassing. Mogar would know that he had tried, and by evening every god on the council would know that the newcomer from the LIII Constellation Committee had tried to probe old Mogar’s mind and had failed. But Dalen was not a god to back away from his chosen course.
-
-He felt that his power was somewhat diminished by the unusual distance, for Mogar was visiting outside his own galaxy today. Dalen channeled his energy through the fifth-dimension space-warp, which offered zero resistance, and in traversing the long parsecs of the galaxy, he gained six years in time before he reached the point in the galaxy nearest Mogar in the Cloud. There he halted and struck suddenly and with all the normal power of his faculties at the depths of Mogar’s mind.
-
-He hit first the reflexive center, but there he met a solid wall of force, and then, because he could shift his probing lance faster than Mogar could erect shields, he stabbed at what would have been Mogar’s instinctive level. He was astounded to find that, too, protected.
-
-===Chinese===
-但达伦当年能从武仙座（Constellation Hercules）的委员之职被选入理事会，靠的并不是审慎。他当即用自己敏锐的感知官能探向另一个星系，轻轻探查莫加的心智。
-
-近来达伦开始怀疑，这位老神保留了一些低层心智中枢——那些分明不合神格的东西。眼下正是一个查证的时机。可几乎在达伦一试的当口，他便懊恼了：他触到了一个盘曲精密的超级中枢，但它被屏蔽着。
-
-这很尴尬。莫加会知道他试过；到傍晚，理事会上的每一位神都会知道，这个从 LIII 星座委员会来的新丁，竟试图探查老莫加的心智，而且失败了。但达伦不是那种会从自己选定的道路上退缩的神。
-
-他感到自己的力量因那异常的距离而有所削减，因为莫加今日正在他自己的星系之外做客。达伦把能量导入五维空间翘曲——它几乎不产生阻力——在穿越银河漫长的秒差距时，他赢得了六年的时间，才抵达银河中离云中莫加最近的那一点。他在那里停住，骤然以全部常态官能之力，直击莫加心智的深处。
-
-他先击中反射中枢，可在那里他撞上一堵坚实的力墙；随即，由于他能挪动探刺的速度快过莫加竖起护盾的速度，他直刺向本应是莫加本能层次的地方。他大为震惊地发现，那里同样有防护。
-
-===Original===
-Dalen had expected to find the lower centers unguarded, because it required untold trillions of macro-ergs of energy to erect a single shield, and Mogar would spend centuries replenishing that energy from atomic dissolution. But also because attempting to probe an elder god’s mind was an audacious thing, and Dalen had not expected Mogar would anticipate it.
-
-But Mogar had, and was taking no chance. Dalen did not hesitate. He had committed himself, so he stabbed again, and this time with tremendous power. He funneled his probing force through the spiral timewarp of the sixth dimension, to give it infinitely compounded power, and with all this inconceivable kinetic momentum he stabbed repeatedly at successively lower layers of the elder’s mind, far past the instinctive and even into the inanimate—but without success.
-
-By now he was ashamed. The newcomer was now only a smart aleck. But Dalen had not finished. How the elder god at his age could endure the awful energy-drain of completely shielding himself was more than Dalen could understand. What Dalen did understand by now was that Mogar definitely would not allow anyone to penetrate his mind.
-
-===Chinese===
-达伦本以为低层中枢是不设防的，因为竖起一道护盾需要数不清的数万亿宏尔格能量，而莫加要从原子分解中重新积聚那些能量，得花上好几个世纪。再者，试图探查一位老神的心智是胆大妄为之举，达伦没料到莫加会料到这一手。
-
-可莫加偏偏料到了，而且不留丝毫侥幸。达伦没有迟疑。他已毫无退路，于是再度刺出，这一次倾尽全力。他把探刺之力导入第六维度的螺旋时间翘曲，赋予它无限倍增的威力，借着这股难以想象的动能动量，他接连刺向老神心智中越来越低的层次，越过本能层，直入乃至无生机层——却毫无所成。
-
-此刻他已羞愧。这个新丁如今不过是个自作聪明的毛头神。但达伦没有收手。这位老神到了这般年纪，怎能承受完全自我屏蔽所带来的骇人能量耗竭，达伦百思不得其解。而达伦如今确实明白的是：莫加绝不容许任何人渗透他的心智。
-
-===Original===
-That was a shock as Dalen realized the implications. Why should a god shield his mind-centers at such a frightful cost of energy? There could be but one answer, and it frightened Dalen a little. It meant that Mogar *did* have disjunctive thoughts and perhaps even feelings. It meant that even if Mogar should withdraw his opposition nominally, he would be glad to see the experiment fail, and he might even help it to fail.
-
-That would be a vicious handicap for Dalen. The evolution of a race was subject to many perils; evolving a particular species was a hothouse sort of process that would take several billion years and much careful nurturing. If another god should be opposed, he could destroy the entire experiment, for instance, by dropping a spore of some malignant virus into the midst of the species—a virus for which the race would be unprepared and against which it would have no resistance. That was only one of infinite ways to eliminate an undesirable species.
-
-So now it was obvious to Dalen that his only recourse was to break down the barriers to Mogar’s mind. He had not intended this, but Mogar was forcing it. If he did break through the shields, then Mogar himself would be relegated, for the entire supergalaxy would know it instantly.
-
-So now Dalen, having unintentionally worked himself into a spot where it was relegation for one or the other, gathered his energy. There was one way in which he felt positive that he could break through Mogar’s protection, even at this great distance. This was by way of the ninth-dimension elliptical spiral. Dalen had never used it, for it was prohibited to any god below the council, but if he could manipulate it into operation he could combine it with the sixth and his infinitely compounded power would be also infinitely squared.
-
-There was one drawback. According to Dalen’s calculations, a combination of the sixth and the ninth would require an output on Dalen’s part of power to the extent of something like 8.4 times ten to the twentieth power macro-ergs-and that would be Dalen’s last effort. He would have to rest for a while after that. If it didn’t succeed, he reflected, there would be eternities to rest.
-
-===Chinese===
-达伦一旦想清其中含义，便是一惊。一位神为何要付出如此骇人的能量代价来屏蔽自己的心智中枢？答案只能有一个，而这让达伦略感惶恐。这意味着莫加*确实*怀有离经叛道的念头，甚至可能是情感。这意味着即便莫加名义上撤回反对，他也会乐见实验失败，甚至可能暗中推一把让它失败。
-
-对达伦而言，这将是恶毒的掣肘。一个种族的进化要历经重重劫难；培育某一特定物种，是一种温室般的过程，需要几十亿年的光阴和大量悉心的呵护。若有另一位神从中作对，他能毁掉整个实验——比方说，往物种中间投落一粒某种恶性病毒的孢子，一种该种族全无防备、无从抵抗的病毒。那不过是铲除一个不受欢迎物种的无数手段之一。
-
-所以此刻达伦很清楚，他唯一的退路就是攻破莫加心智的屏障。他本无意如此，是莫加逼他走到这一步。倘若他真突破了护盾，那么被贬谪的将是莫加自己，因为整个超星系会立刻知晓。
-
-于是，在不经意间把自己逼到了「不是他被贬就是我被贬」的境地之后，达伦敛聚起自己的能量。有一种途径，他有把握能借此突破莫加的防护，哪怕相隔如此遥远。那便是借道第九维度的椭圆螺旋。达伦从未用过它，因为理事会以下的神一律禁用；但只要他能驾驭它运转起来，便可将它与第六维度结合，而他那已无限倍增的威力，将再被无限地平方一次。
-
-却有一个弊端。依达伦的计算，第六与第九的结合，要求他输出大约 8.4 乘以十的二十次方宏尔格的能量——而这将是达伦的最后一击。此后他不得不歇上一阵。他寻思，倘若不成，反正有的是永恒可以歇息。
-
-===Original===
-He concentrated his energy facilities and spiraled them to full power, sucking the last quantum of pure energy from every available atom, even stripping binding energy, and poured it all into his utilization of the two dimensions. Dalen was a young god and a strong god, and it was utterly inconceivable that any god could stand up against that enormous combination of power.
-
-By now the entire IV Universe knew that he and Mogar were fighting it out. Tightness pervaded Dalen’s thought-force which was flung out along the edge of the galaxy. The mighty power of the two dimensions swirled together and lashed out across the interstellar void, gathering momentum as it traveled in ever-increasing spurts.
-
-Perhaps the very first tongue of this energy touched Mogar, when unexpectedly his chuckle—a little forced, it seemed to Dalen—rolled back across the void. He said, as if amused:
-
-“Where do you propose to hold this experiment?”
-
-Dalen relaxed gratefully and allowed the controls to ease from his mind-centers. So Mogar had enough. Mogar had backed down. Only an old god of long seniority could do that without losing face, and also, Dalen understood, that was Mogar’s only way out. Dalen knew now that he would have broken through, and in a way he wished he had. It would have eliminated Mogar’s future unofficial opposition. But Mogar had chosen to break the deadlock, and that was Mogar’s right, so Dalen accepted the gesture.
-
-===Chinese===
-他凝拢自己的能量官能，将其盘旋升至全功率，从每一个可用的原子中榨取最后一量子纯能，乃至剥离束缚能，把这一切尽数倾入对那两个维度的运用之中。达伦是一位年轻的神，也是一位强健的神，任何神竟能扛住那股庞大合力，都是全然不可想象的。
-
-此时整个 IV 宇宙都已知晓，他和莫加正在一决高下。达伦沿银河边缘抛出的思维力弥漫着一股紧绷。两个维度的磅礴之力交汇旋转，抽打着掠过星际间的虚空，随着一浪高过一浪的喷涌前行，动量愈聚愈大。
-
-也许正是这股能量最初的一缕触及了莫加，出乎意料地，他的轻笑——在达伦听来略带勉强——从虚空那头滚了回来。他仿佛被逗乐了似的说道：
-
-「你打算在哪里做这个实验？」
-
-达伦如释重负地松弛下来，任凭操控之力从他的心智中枢缓缓卸去。原来莫加受够了。莫加服软了。只有一位资历深厚的老神才能如此而不失颜面；而且达伦明白，那也是莫加唯一的退路。达伦此刻知道，自己本是可以攻破的，在某种程度上他甚至希望自己当初真那么做了——那就能免除莫加日后非官方的作梗。但莫加选择了打破僵局，那是莫加的权利，于是达伦接受了这一姿态。
-
-===Original===
-“I intend to develop a new solar system, to be known as the XXXVI, out on the fringe of the galaxy, and attached for administrative purposes to my home Constellation Hercules. I will choose one of those planets, sire, to be populated.”
-
-Mogar snorted so loudly it could be heard in the VIII Galaxy. “It will take you two billion years to get a biped. I say give the planet a shower of germanium isotope rays and everything but insects will kill themselves off quickly. Then in a few million years you will have an insect civilization to be proud of.”
-
-But Dalen was firm in his answer. “No, sire. I believe the opposed-thumb biped may prove to be a very desirable life-form. This planet will be only one of ten quadrillion in the Milky Way Supergalaxy. I think it is not too extravagant to use it as an experiment. It is under the jurisdiction of my home constellation, sire,” he said pointedly.
-
-Now Mogar grumbled, and a billion cubic parsecs of cosmic dust exploded before his ire and streamed into the vacuum of intergalactial space. “Very well, then. I withdraw my opposition. But you will see that I am right, and at next week’s meeting I shall expect a report from you on the outcome.”
-
-“Yes, sire,” Dalen said respectfully. He turned in the space between two stars, and began traveling back toward Hercules. He felt now the astonishment in the minds of Lennat and the seven members of the council. Yes, Dalen was audacious. He was young and perhaps impetuous, to brave the wrath of a god like Mogar. Dalen knew now that the other members of the council felt as he did, that Mogar would go to any length to prevent Dalen’s success with the experiment.
-
-===Chinese===
-「我打算在银河的边缘开发一个新的恒星系，定名为 XXXVI，出于行政上的归属，挂在我家乡的武仙座名下。我将从那些行星里挑一颗，大人，用来繁衍生命。」
-
-莫加鼻子里重重一哼，响得连 VIII 银河都听得见。「要弄出一个双足生物，得花你二十亿年。我说不如给那行星来一阵锗同位素射线雨，除昆虫以外的一切都会迅速自取灭亡。那么几百万年后，你就会有一个引以为傲的昆虫文明了。」
-
-但达伦的回答毫不动摇。「不，大人。我相信长着对生拇指的双足生物，或许会证明是一种颇可取的生命形态。这颗行星不过是银河超星系十万亿行星中的一颗。我认为把它拿来做实验，并不算太过奢侈。它在我家乡星座的管辖之下，大人。」他有意地点了一句。
-
-这下莫加嘟囔起来，十亿立方秒差距的宇宙尘埃在他的怒火前炸开，涌进星际空间的真空。「那好。我撤回我的反对。但你会看到我是对的，下周的会议上，我等着你交一份结果报告上来。」
-
-「是，大人。」达伦恭敬地说。他在两颗恒星之间的太空中转过身，开始朝武仙座返航。此刻他感到了伦纳特和理事会其余七位神心中的惊愕。是的，达伦是胆大包天的。他年轻，也许还鲁莽，竟敢触怒莫加那样的一位神。达伦如今知道，理事会其余成员都和他想法一致：莫加会不择手段地阻挠达伦的实验成功。
-
-===Original===
-Dalen resolved more firmly that it should succeed, but it was a heavy load that he bore as he made arrangements for two stars to meet in the outer void of the IX Galaxy. His realization of the difficulties ahead was lightened by only one thought: If he could create the race he wanted, he would be very proud. Even without Mogar’s opposition, the odds were heavy against him. The gods did not like to see their precedents broken.
-
-But the one thought lightened Dalen’s mind: if he should succeed, he would be very proud. No doubt it would mean his elevation to the Supergalactic Conference and perhaps even to the Dioclave. So Dalen’s mind-force was busy with ideas and plans. In fact, he realized a little wryly, he was almost exuberant. He had even selected a name for his experimental species. He would call it “Man,” and by this time next week the entire Supergalaxy would know whether an opposed-thumb biped could be a desirable entity.
-
-This was a good day’s work.
-
-===Chinese===
-达伦更坚定地决心要让实验成功，但在安排两颗恒星于 IX 银河外层虚空相会之际，他肩上的担子沉甸甸的。唯独一个念头，减轻了他对前路艰难的忧虑：只要他能创造出自己想要的种族，他将无比自豪。即便没有莫加的反对，胜算也对他极为不利。众神并不喜欢看到自己的成规被打破。
-
-但正是这一个念头，让达伦的心境轻快起来：倘若成功，他将无比自豪。毫无疑问，那将意味着他晋升超星系会议，甚至有可能升入迪奥克莱夫（Dioclave）。于是达伦的心智之力忙于种种构想与计划。事实上，他带着一丝自嘲地意识到，自己几乎是兴高采烈了。他甚至已为自己的实验物种选好了名字。他要把它叫作「人类」，而到下周这个时候，整个超星系都会知道，一个长着对生拇指的双足生物，究竟能否成为一种可取的实体。
-
-这一天的活儿，干得不赖。
-
 ## Electron Eat Electron / 电子吞噬电子
 
 ===Original===
@@ -2624,6 +2384,1286 @@ In fact, everybody’s got a blonde but me, and everybody’s riding the roller 
 
 说起来，除了我，人人都有个金发女郎；除了我，人人都在坐过山车。我现在坐不了了。我因藐视法庭被判了三十天。
 
+## The Mischievous Typesetter / 淘气的排字机
+
+===Original===
+The judge reared back. High-Pockets waited. “In my opinion,” his honor began a little ambiguously, “a linotype operator is very near the bottom of the scale of humanity. There is only one person who stands beneath him. That is the poet.” The judge’s eyes turned full on High-Pockets, all seven gangling feet of him. “You,” the judge said ominously, “are both.”
+
+High-Pockets waited in dread. He had a premonition that this wasn’t even going to be a nice jail sentence where he could meditate and reflect on his strange power over linotypes. This was going to be the workhouse. The situation was desperate indeed.
+
+“You profess to be a barnstormer and a student of mechanical nature.” The judge smiled sarcastically. “I can offer you an unusual opportunity for research. As an old proofreader, I occasionally help out on the Daily News, and it has come to my attention that there is a linotype on the News known as No. 7 that recently has begun to misbehave. Without apparent reason, it has become almost useless.”
+
+High-Pockets cringed with the impact of the knowledge that His Honor had once been a proofreader. The traditional enmity between proofreaders and operators, High-Pockets perceived, was about to be judicially resolved. So he cringed. He was very sad.
+
+===Chinese===
+法官身子往后一仰。高袋等着。「依我看，」法官大人略带含糊地开口，「linotype 操作员在人类品级的阶梯上几乎垫底。只有一种人比他还低。那就是诗人。」法官的目光整个罩向高袋——他那七英尺瘦长的身板。「你，」法官不祥地说，「两样都占了。」
+
+高袋提心吊胆地等着。他有种预感，这回恐怕连个体面的牢狱之灾都捞不着——好歹蹲号子还能静静冥想，琢磨自己对 linotype 的奇怪影响力。这回是要送劳动营。局面实在危急。
+
+「你自称是巡回鼓动家、机械天性研究者。」法官讥讽地笑笑，「我可以给你一个非同寻常的研究机会。我是个老校对，偶尔在《每日新闻报》（Daily News）帮帮忙，而我注意到该报有一台编号为7号的 linotype，近来开始捣乱了。没有明显的原因，它几乎已经没法用了。」
+
+得知法官大人从前竟是个校对，高袋震得直缩。高袋意识到，校对与操作员之间那传统的世仇，眼看就要由司法来做个了断了。于是他缩了缩。他非常难过。
+
+===Original===
+“Suppose you go up there and try your wizardry on No. 7.” His Honor suggested. “In the meantime, thirty days suspended sentence. If you’re back here before your time is up, it will be sixty days. And if there is drunkenness connected with it,” he said, looking disdainfully at High-Pockets’ red nose, “it will be ninety. Is that clear?”
+
+“Yes, your honor.” High-Pockets mumbled, but he was thinking of other things. He had been sentenced to work at his trade. That meant contact with proofreaders, and High-Pockets bristled. But the bristling subsided rapidly, as High-Pockets, simulating a grateful smile from long habit, realized with a sickly feeling that for perhaps the first time in his long career, a proofreader had had the complete and final word, and High-Pockets did not dare to answer back.…
+
+They spotted High-Pockets coming across the composing-room of the Daily News when they saw a red nose following an eccentric orbit up among the fluorescent lights. High-Pockets didn’t exactly duck the lights. When he came face to face with one, his incredibly tall knees limbered up and he sort of weaved under it.
+
+The union chairman met him with a handshake. “High-Pockets Jones,” he said, grinning, “Dean of Barnstormers and Wizard of the Linotype. I know you from your picture. Can you really make a linotype stand up on its hind legs and talk?”
+
+“Well,” High-Pockets said in a modest, booming voice, “I will admit that’s one of my more difficult stunts.”
+
+===Chinese===
+「你上那儿去，在7号身上试试你的法术。」法官大人提议，「期间判你三十天、缓刑。你要是在期限到之前又回到这儿，那就是六十天。要是这其中还牵涉酗酒，」他说着，轻蔑地瞥了一眼高袋的红鼻子，「那就是九十天。听清楚没有？」
+
+「是，大人。」高袋咕哝着，可他心里在想着别的事。他被判去干自己的本行了。那意味着要和校对打交道，高袋一下炸了毛。可炸毛很快又平息了——出于多年的习惯，高袋堆出一个感激的笑，同时心头泛起一阵虚弱感：在他漫长的职业生涯里，这兴许是头一回，一个校对取得了完全的、最终的决定权，而高袋竟不敢回嘴……
+
+他们在《每日新闻报》排字房里一眼就认出了穿过车间走来的高袋——只见一只红鼻子在日光灯管之间沿一条古怪的轨道移动。高袋倒也不算在躲那些灯。等他和灯管面对面，他那高得离谱的膝盖一软，就那么绕了过去。
+
+工会主席上前跟他握手。「高袋琼斯，」他咧嘴笑着说，「巡回鼓动家之父、linotype 巫师。我见过你的照片。你真能让一台 linotype 后腿着立、开口说话？」
+
+「这个嘛，」高袋用一种谦逊的轰隆嗓音说，「我承认那是我比较难的花样之一。」
+
+===Original===
+The chairman guffawed, and they steered High-Pockets to the slip-board. “I can put you on a week’s stretch.”
+
+High-Pockets stopped as if he had walked into a brick wall. “No!” he boomed. “Can’t do it! Haven’t worked five days straight in twenty years.”
+
+“But look, High-Pockets. Look at it this way. You’re an old-time barnstormer, aren’t you?”
+
+High-Pockets winced.
+
+“Well,” the chairman said diplomatically, “there’s not as much call for barnstormers as there used to be, but—” he said it quickly—“here’s a new field. It needs a good barnstormer as much as they ever did.”
+
+High-Pockets listened intently.
+
+“This poor guy has to sit on No. 7. That’s the linotype nobody can do anything with. The poor devil had to lay off because she pretty nearly drove him crazy. Now you are the guy who can make a linotype behave.” His voice was persuasive. “Won’t you help this guy out for a few nights?”
+
+===Chinese===
+主席哈哈大笑，把高袋领到派活板前。「我能给你排一周的班。」
+
+高袋像撞上了一堵砖墙似的停住。「不行！」他轰隆道，「干不了！我二十年没连续干过五天活了。」
+
+「可你瞧，高袋。你这么想。你是老派的巡回鼓动家，对不对？」
+
+高袋一缩。
+
+「这个嘛，」主席圆滑地说，「如今对巡回鼓动家的需求不比从前了，可是——」他赶紧补上——「这儿是个新领域。它对好巡回鼓动家的需要，一点不比过去少。」
+
+高袋专心地听着。
+
+「这可怜虫得坐7号。那台 linotype 谁也拿它没辙。那倒霉蛋只好歇工，因为这机器差点把他逼疯。而你是那个能让 linotype 服帖的人。」他的话很有说服力。「你就帮这哥们顶几个晚上，行不行？」
+
+===Original===
+For twenty years it had been High-Pockets’ unbroken rule not to hire out for more than a day at a time. “Short-term contracts,” he insisted. But now—well, the world was changed. Maybe this was to be the future of barnstorming—taming machines instead of foremen. If so, it meant he still had a place in the world. And to fulfill that destiny he would even accept a whole week’s work. He took off his rain-wrinkled coat with a sigh.
+
+He was waiting for time to be called when Arturius Wickware, the linotype machinist on the News, came up to him with short, mincing steps and a scowl that undoubtedly was a habit. “Are you the guy that has such wonderful control over a linotype?” he demanded. He wouldn’t give High-Pockets the satisfaction of looking up at him. He scowled at High-Pockets’ breastbone.
+
+High-Pockets was solemn as he stared over Arturius’ head. “I get along well with them.” He smiled gently then. “Somehow a linotype always does what I want it to do.” He looked down and saw the crowd around him and decided he owed them an explanation. “My theory is that any piece of machinery is electrified by some force that I call personal electricity. I don’t exactly know what that is but it seems to bind the piece of machinery as a whole. I think maybe it’s a negative charge, and I think most men are charged positively with that same force, so that men get along well with machines. Opposite poles attract, you know.”
+
+===Chinese===
+整整二十年，高袋从没有过例外的一条铁律：一次受雇绝不超过一天。「短期合同，」他坚持。可如今——唉，世道变了。也许这就是巡回鼓动的未来——驯服机器，而不是驯服工头。若真如此，那就意味着他在世上还有一席之地。而为了完成这使命，他甚至肯接下一整周的活。他叹了口气，脱下那件被雨水泡出皱的外套。
+
+他正等着报时，报社的 linotype 机工阿图里乌斯·威克韦尔（Arturius Wickware）迈着细碎刻板的步子走来，眉头那个皱法，无疑是个积习。「你就是那个对 linotype 有着神奇掌控力的人？」他质问。他不肯给高袋那种仰头看他的满足感。他盯着高袋的胸骨皱眉。
+
+高袋目光越过阿图里乌斯的头顶，神情肃穆。「我跟它们处得来。」随后他温和地笑笑，「不知怎的，linotype 总是按我想的干。」他低头看见周围围了一圈人，觉得该给大家一个解释。「我的理论是，任何一台机器都通着一种电，我称之为『人格电』。我不太清楚那是什么，但它似乎把整台机器维系成一个整体。我想它也许是负电荷，而我觉得大多数人都带同种力的正电荷，所以人跟机器处得来。你知道的，异极相吸。」
+
+===Original===
+Arturius Wickware sputtered, but now High-Pockets had to go on. “Sometimes a man comes along who happens to be negatively charged, and he can’t handle a piece of machinery at all. But now I—you see this scar in the middle of my forehead—” he removed his faded hat, “I was struck by lightning on a freight train out in Utah, and I think it multiplied my ‘personal’ electricity potential a lot—maybe millions of times—so machinery just *has* to do what I want it to, because it *wants* to do it. You see?”
+
+There was an odd silence; then the chairman spoke. “Old No. 7 started acting up when they built the first uranium pile south of town here, but it really went bad when it was hit by lightning that followed down the ventilation pipe two months ago.”
+
+High-Pockets’ blue eyes opened wide. “Maybe its negative field was reversed by some stray rays from the pile, and then when the lightning hit it, it intensified the field so that the machine is now strongly positive. You know how it is,” he said earnestly. “A body illuminated by ultraviolet light becomes positively charged, and even a hot body becomes positively charged by what they call thermionic emission. Well, that’s okay. A linotype is exactly like a woman. It has a soul—if you know how to reach it.”
+
+Old Arturius snorted so loudly the electric relay on No. 7 made contact and the heating switch came on with a clatter. “You can work on No. 7 tonight,” he said acidly. “Let’s see if *it’s* got a soul.” He turned on his heel and stamped back to his bench.…
+
+===Chinese===
+阿图里乌斯·威克韦尔气得直喷唾沫，可这会儿高袋得继续说下去。「有时候会出现一个人，碰巧带负电，他就完全摆弄不了机器。而我呢——你瞧我额头正中这道疤——」他摘下褪色的帽子，「我在犹他州的一列货车上挨了雷击，我想它把我那『人格』电的电位拔高了许多——也许几百万倍——所以机器*非得*照我说的干，因为它*自己想*那么干。明白吗？」
+
+一阵古怪的静默；然后主席开口：「老7号是城里南边建起第一座铀反应堆之后开始犯毛病的，可它真正变坏，是两个月前一道闪电顺着通风管打下来击中它之后。」
+
+高袋蓝色的眼睛睁得大大的。「也许它的负电场被反应堆的杂散射线反转了，然后闪电一击，强化了那个场，使机器如今变成强正电。你知道的，」他诚恳地说，「被紫外线照射的物体会带正电，就连热体也会因所谓的热电子发射带上正电。嗯，这就对了。linotype 跟女人一模一样。它有灵魂——只要你知道怎么触到它。」
+
+老阿图里乌斯哼了一声，响得7号上的电气继电器都吸合了，加热开关咔哒一声跳了起来。「今晚你就用7号，」他尖酸地说，「让我看看*它*有没有灵魂。」他一转身，咚咚地走回自己的工作台……
+
+===Original===
+It never occurred to High-Pockets to doubt his success with No. 7. He carefully hung his ten-year-old coat in an empty locker and made sure the pint of bourbon was safely in the inside pocket of the coat. Then he walked into the composing-room and over to No. 7, and stood for a moment looking her over. He frowned. “It’s almost as if she was laying her ears back and getting ready to snarl at me,” he said wonderingly.
+
+“She’ll snarl,” said Arturius at his back. “She’ll *bite*, before the night’s over.”
+
+High-Pockets tried to look amused. “I’ll have her setting type by herself before lunch time,” he promised.
+
+High-Pockets got the lowest chair in the composing-room, to bring his arms down near the keyboard. His nose was still red and he weaved a little in the chair, but he began to fold in his arms until his hands were over the keyboard.
+
+The first take went smoothly. High-Pockets could feel a clash of wills, but he was slow and careful. He set two more takes, and nothing happened, so he began to relax. His third take was a short piece of telegraph copy for the second edition. He put it in the copy holder and then decided to get a drink of water. He ran into some friends and they spent five minutes around the fountain before the foreman came by.
+
+===Chinese===
+高袋压根没怀疑过自己在7号身上会不成功。他小心翼翼地把那件十年的旧外套挂进一只空储物柜，确认那品脱波本威士忌安稳地待在外套内袋里。然后他走进排字房，走到7号跟前，站着打量了她一会儿。他皱起眉。「简直像是她抿着耳朵、准备冲我龇牙，」他惊奇地说。
+
+「她是要龇牙，」阿图里乌斯在他身后说，「没等天亮她还要*咬人*呢。」
+
+高袋勉强挤出一丝好笑的神情。「午饭前我就让她自己排字了，」他许诺。
+
+高袋在排字房里找了把最矮的椅子，好让胳膊垂到键盘附近。他的鼻子还是红的，在椅子里有点摇晃，但他开始把双臂折叠起来，让手悬在键盘上方。
+
+第一 take 排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两 take，什么也没发生，于是他开始放松。第三 take 是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
+
+===Original===
+High-Pockets went back to the machine. He sat down and got his arms tucked in, then reached for a slug with his name on it and started to put it in the stick. Then he frowned and rang the bell for the machinist.
+
+“Somebody’s playing tricks on me,” he said. “Who’s been working here?”
+
+“Nobody but you,” Arturius said nastily.
+
+High-Pockets licked his lips. “I’d swear I didn’t set this take.” But Arturius looked intensely satisfied and went away. Thoughtfully High-Pockets took the type out of the stick and put his take slug on it and went to the dump. When he sat down again he shook his head and rubbed his eyes before he went to work. “No. 7 musta set that take herself,” he muttered, “but that’s not according to union rules.” He said it without actually believing it.
+
+He got along all right until nearly lunch time. By then, he was dry again, and he got a long take of the next day’s editorial and stuck it in the copy board, then went to the fountain, and finally decided to go to the washroom and smoke a cigarette.
+
+When he got back to the machine he picked up a take slug and pulled back the slug-stacker—and then he froze tight.
+
+===Chinese===
+高袋回到机器前。他坐下，把双臂收拢，伸手去拿一只有自己名字的铅条，准备塞进排字手托。然后他皱起眉，按铃叫机工。
+
+「有人在捉弄我，」他说，「谁在这儿干过活？」
+
+「除了你没别人，」阿图里乌斯恶声恶气地说。
+
+高袋舔了舔嘴唇。「我敢发誓这一 take 不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的 take 铅条，送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那 take，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
+
+他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一 take 长长的明日社论，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
+
+等他回到机器前，他拿起一 take 铅条，拉开堆条器——然后整个人僵住了。
+
+===Original===
+High-Pockets looked a little scared. He licked his lips and took the stick out of the machine. It was a long take, about ten inches of type. He laid it across his knees and compared it with the copy. It checked. He read it over upside down. Not a single error.
+
+“Well, *I* didn’t set it, anyway,” he muttered. “I couldn’t *possibly* set an okay proof, the way *I* feel.”
+
+Somewhat resignedly he took the type to the dump.
+
+The dump-man looked at him. “Turning ’em out pretty fast. Whatta you think this is, a piecework town?”
+
+High-Pockets looked chastened, but said nothing.
+
+He went to the copy desk. There was nothing now but want ads. He got a take and then he had a bright idea. He put the want ads on the copy board and went for a drink of water. He was dry again, anyway. He took plenty of time, and then came back and confidently picked up a take slug.
+
+But he got a jolt when he looked at the stick. It was empty.
+
+High-Pockets nodded wisely. “So it doesn’t like want ads any better than anybody else,” he said to himself. “Now, that’s a dirty shame.”
+
+===Chinese===
+高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一 take 长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
+
+「反正不是*我*排的，」他嘟囔，「凭*我*现在的感觉，*根本*不可能排出一份无误的校样。」
+
+他无可奈何地把活字送到活版台。
+
+活版台的人看他。「出活挺快啊。你以为这是哪儿，计件镇？」
+
+高袋一脸受教的样子，但没吭声。
+
+他走到稿台前。眼下除了分类广告什么也没有。他领了一 take，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一 take 铅条。
+
+可他一看手托，就吓了一跳。手托是空的。
+
+高袋煞有介事地点点头。「敢情它也不比旁人更喜欢分类广告，」他自言自语，「这可真不像话。」
+
+===Original===
+He got all folded in and started to operate. But at the first letter he touched, the keyboard belt broke. He called Arturius and had it fixed, and tried again. The mats jammed up in the chute.
+
+He cleaned them out and then started carefully hitting one letter at a time. But the very first one came to the star wheel, and rang the bell again. “Star wheel spring is loose,” he said. “She won’t bring the mats down.”
+
+Arturius looked at him with a scowl that bore the heavy responsibility of the entire world, and then without a word sat down to fix it. He stood by while High-Pockets tried again. The line finally was filled and High-Pockets sent it in and started on the second line.
+
+“Wait a minute,” said Arturius. “You didn’t get a slug.” He opened the vise. “Short-line stop is out of adjustment,” he growled. “What’s the matter with this machine, anyway?”
+
+High-Pockets looked worried. “Maybe she don’t like want ads,” he said. “Maybe I better set this take somewhere else.”
+
+Arturius grunted. High-Pockets went to No. 8. He set the want ads with one eye on No. 7. He was quite sober now.
+
+===Chinese===
+他把双臂收拢好，开始操作。可他碰的第一个字母，键盘皮带就断了。他叫来阿图里乌斯修好，又试。字模卡在滑道里了。
+
+他清理干净，然后小心地一次只按一个字母。可头一个就到了星轮处，又响了铃。「星轮弹簧松了，」他说，「它带不下字模。」
+
+阿图里乌斯朝他皱着眉，那神情仿佛肩负着整个世界的重任，然后一言不发地坐下修。他站在一旁看高袋再试。一行终于填满，高袋把它送进去，开始排第二行。
+
+「等一下，」阿图里乌斯说，「你没出铅条。」他打开紧版钳。「短行止挡失灵了，」他咆哮，「这机器到底怎么回事？」
+
+高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这 take。」
+
+阿图里乌斯哼了一声。高袋去了8号。他一边排分类广告，一边拿一只眼睛盯着7号。这会儿他相当清醒。
+
+===Original===
+The copy-cutter wasn’t looking when High-Pockets got back to the desk, and High-Pockets did something he’d never done before in his life. He “worked the hook”—instead of taking want ads, he very quietly took a piece of minion, and then looked around guiltily to see if anybody noticed.
+
+He wound his way back to No. 7 and got all set. Arturius was gone. High-Pockets by now realized that he was up against worthy opposition. If he *had* reached No. 7’s soul, he had stirred it the wrong way. From now on he would be extremely careful.
+
+Things went all right until after the cast. The line went up to transfer—and there it stuck. High-Pockets sighed and rang the bell. Arturius came, but the scowl on his face was diluted with self-satisfaction.
+
+He started to lock the spaceband lever, but when he touched the latch, the spaceband lever went over with a crash and the line of mats spilled out in the intermediate channel.
+
+High-Pockets sighed noisily and got up. Arturius was using some uncomplimentary language, and the gleam of satisfaction was all in High-Pockets’ eyes now.
+
+===Chinese===
+高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一 take minion 字号的稿子，然后心虚地四下张望，看有没有人注意到。
+
+他绕来绕去回到7号前，准备就绪。阿图里乌斯不在。高袋这会儿意识到，他遇上了旗鼓相当的对手。如果他*确实*触到了7号的灵魂，那也是把她惹毛了。从今往后他得格外小心。
+
+事情一直顺利，直到浇铸之后。那一行升上去准备转送——然后卡住了。高袋叹口气，按响铃。阿图里乌斯来了，但他脸上的怒气被一丝自得稀释了。
+
+他开始去锁隔空铅杆，可他一碰卡扣，隔空铅杆就哐当一声翻了过去，那一行字模全撒进了中间通道。
+
+高袋大声叹气，站起身。阿图里乌斯正说着一些不中听的话，而这会儿满意的光芒全在高袋眼里。
+
+===Original===
+They picked up the mats, and Arturius pulled out the clutch lever to let the machine finish its revolution. But it stuck on ejection. The clutch grabbed and chattered. He threw the clutch lever in and went around behind. He backed the machine by hand and hammered with the ejector lever. The slug wouldn’t come out.
+
+He came back, looked at the knife, looked at the ejector blade, examined the mouthpiece. “This mill is nuts,” he said in his sourest tone, and added some explanatory remarks that verged on redundancy. He held up the ejector lug while High-Pockets pulled the clutch lever and let the machine go on over.
+
+Arturius had to loosen the mold-cap to get the slug out. Then he stood back for High-Pockets to sit down. But by this time High-Pockets had awakened. He looked hard at the copy and whispered to himself, “Oh-oh, no wonder. We’ve got society. Don’t blame her.” He told Arturius he had to get a drink. When he came back, Arturius was gone, and very quietly High-Pockets went over to No. 8 and set the type.
+
+His next take was a nice piece of telegraph on green copy paper. “She ought to like this.” High-Pockets thought, but his face had a wondering look.
+
+===Chinese===
+他们把字模捡起来，阿图里乌斯拉出离合器杆，让机器走完这一圈。可它在顶出位置卡住了。离合器咬合着嗒嗒作响。他把离合器杆推回去，绕到后面。他手动倒转机器，用顶出杆敲打。铅条就是不出来。
+
+他回到前面，看了看切刀，看了看顶出片，检查了铸口。「这破玩意儿疯了，」他用最酸的腔调说，又加了几句近乎重复的解释性咒骂。他托住顶出凸耳，让高袋拉离合器杆，让机器走过这一圈。
+
+阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。咱们这儿有姑娘家。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
+
+他下一 take 是印在绿色稿纸上的一 take 漂亮的电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
+
+===Original===
+He put the copy in the holder and got ready to massage the keyboard. But he’d just got his arms folded up and his fingers stretched out when the mats began to drop into the assembling elevator. They dropped with perfect timing. The assembling elevator filled and High-Pockets’ eyes began to gleam. “She’ll have to wait for me to send the line in,” he thought. But old No. 7 wouldn’t be denied. The elevator went up, the line went in, the elevator came down, and mats started dropping again. High-Pockets got up and went to a window. He leaned out and breathed the crisp night air.
+
+When he got back the take was finished.
+
+He got the second take of the same story and went back to the machine. He put the take in the copy holder and then, out of habit, he looked at the stick. It was already half full of type. He was almost afraid to compare it with his copy, but he did.
+
+After he checked it, he got up and went to the locker room. Nobody else was there. He pulled the pint bottle out of his coal pocket and without hesitation violated another strict office rule—he took a good, long, healthy drink of bourbon.
+
+He wiped his lips and came back. No. 7 was still running over. He looked at the type. There was a guideline that said “Third Add—Nazi Werewolves.” High-Pockets turned on his heel and went back to the locker room. This time he had two drinks, and when he finished he weaved a little more.
+
+“Monkeying with souls,” he muttered, “is dangerous business.”
+
+===Chinese===
+他把稿子放进稿夹，准备给键盘做「按摩」。可他双臂才折好、手指才伸开，字模就开始落进集模升降机了。它们落得严丝合缝。集模升降机装满了，高袋的眼睛开始发亮。「她总得等我送行进去，」他想。可老7号不肯善罢甘休。升降机升上去，一行送进去，升降机降下来，字模又开始落。高袋起身走到一扇窗前。他探出身子，呼吸夜里的清冽空气。
+
+等他回来，这 take 已经排完了。
+
+他拿了同一报道的第二 take，回到机器前。他把 take 放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
+
+核对完之后，他起身去了更衣室。没别人在。他从煤袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
+
+他抹抹嘴回来。7号还在运转。他看了看活字。有一条导语写着「第三续——纳粹狼人」。高袋转身就回了更衣室。这回他喝了两口，喝完之后晃得更厉害了。
+
+「摆弄灵魂，」他嘟囔，「是危险的营生。」
+
+===Original===
+He was thankful the story had only three takes. First he thought he would dump the third take in the metal pot, but when he picked it up it was so hot that even he, with calloused fingertips from handling hot slugs for twenty years, couldn’t hold it. So he dumped both takes and turned off the motor, then went to lunch.
+
+That is, he borrowed a dollar from the chairman and started for the restaurant. But he passed a saloon on the way, and decided he was more in need of a drink.
+
+When he got back he had a little trouble with the fluorescent lights. They weaved when he weaved, and it took some rather delicate navigation to beat them to the punch. It was fortunate that the light tubes were fixed securely in their sockets, and fortunate that the foreman had gone into the office to check the time cards.
+
+When High-Pockets got back to the copy desk, he was pretty fuzzy around the edges. He looked over his first take as soon as he got behind the desk. Then he gave a relieved sigh. This was Editorial. No. 7 wouldn’t be so fussy—he hoped.
+
+===Chinese===
+他庆幸这则报道只有三 take。起初他想把第三 take 倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两 take 都倒了，关掉马达，去吃午饭。
+
+说是吃午饭，其实就是从主席那儿借了一块钱，往餐馆走。可他路上经过一家酒馆，决定自己更需要喝一杯。
+
+等他回来，他在日光灯上出了点小麻烦。他晃它们也晃，得费点精巧的航行术才能抢到它们前头。幸好灯管牢牢固定在灯座里，也幸好工头已经进办公室查工时卡了。
+
+高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一 take。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
+
+===Original===
+He got four paragraphs through before he ran into trouble. Then some mats jammed up at the top of the assembler entrance cover. High-Pockets started to ring the bell, but decided not to. He could dig it out himself. He’d had enough trouble with Arturius for one night.
+
+He opened the entrance cover, and a hundred mats fell down over his arm and onto the keyboard with an ominous tinkle. Their weight depressed some twenty keys, and the power drive immediately began to function, and the mats from those twenty channels dropped in twenty curving streams on the keyboard, which depressed still more keys and made more mats drop, and in about two minutes No. 7 had poured fifteen hundred mats into High-Pockets’ lap.
+
+He did one thing before he rang the bell. He brushed the mats off the copy holder and looked at the rest of the paragraph. It ended, “—and the blame for Pearl Harbor thus lay at the door of the White House.”
+
+High-Pockets got up, shedding mats by the hundreds. Arturius came, looking as if he were about to detonate. Half the operators in the shop were there to enjoy the fact that at least there was one man who wasn’t afraid to have trouble with No. 7.
+
+Somebody chuckled and said. “Get a basket,” but High-Pockets knew it wasn’t meant for him and nobly disdained a reply. He was muttering to himself, “I’ve heard these machines called a lot of things in my time, but this is the first one I ever saw that could justifiably be called a Republican.”
+
+===Chinese===
+他排了四段才碰上麻烦。一些字模卡在集模入口盖的顶端。高袋想按铃，但决定不按。他自己能掏出来。他这一晚跟阿图里乌斯的麻烦已经够多了。
+
+他打开入口盖，一百只字模带着不祥的叮当声落在他胳膊上、又落到键盘上。它们的重量压下了大约二十个键，动力驱动立刻启动，那二十个通道里的字模便以二十股弧形水流落到键盘上，又压下更多的键、让更多字模落下，约莫两分钟，7号已经把一千五百只字模倾泻到了高袋腿上。
+
+按铃之前他做了一件事。他把字模从稿夹上拂掉，看了看那一段的剩余部分。它的结尾是：「——因此珍珠港的责任，落在了白宫的门上。」
+
+高袋站起身，成百只字模从他身上簌簌落下。阿图里乌斯来了，一脸像要爆炸的样子。车间里半数操作员都围过来看热闹——至少有个汉子不怕跟7号出麻烦，这事够他们乐的。
+
+有人咯咯笑着说：「拿个篮子来，」可高袋知道那话不是说给他听的，便大度地不屑回嘴。他自个儿嘟囔：「我这把年纪听过这些机器被叫成各种东西，可这是头一台能名正言顺被叫做共和党的。」
+
+===Original===
+The machinist was verbose, a little on the vicariously obscene side. High-Pockets helped him pick the mats off the floor, but it was almost an hour before they got the machine going again.
+
+When they did, High-Pockets went back to look at the slip-board. He studied it for a few minutes with a queer look on his face, then started for the chairman. But halfway there, he changed his mind. No machine had ever got the best of him before, and he’d been up against some tough ones. He was a barnstormer, wasn’t he?
+
+So he went back to the battle. But now there wasn’t any copy, so he wandered around with that queer look on his face, and finally wound up in the locker room where he decided he might as well kill the pint. He smoked a cigarette and stuck his head out of the window into the fresh air.
+
+When the pint was thoroughly defunct he returned. The machine was quiet again, but the stick was half full. He didn’t even look at it. There wasn’t any copy, but he took the type to the dump.
+
+The next take was copy for “Good Morning, Glory,” the paper’s star columnist. That seemed to go very well. No. 7 perhaps couldn’t quite make out what was happening. Well, that was nothing. Most columnists were like that.
+
+===Chinese===
+机工话多，带点旁敲侧击的下流劲儿。高袋帮他从地上捡字模，但折腾了快一个小时才让机器重新动起来。
+
+弄好之后，高袋回去看派活板。他对着它琢磨了几分钟，脸上神情古怪，然后朝主席走去。可走到一半，他改了主意。从来没有机器能占过他的上风，他碰过的硬茬也不少。他是个巡回鼓动家，不是吗？
+
+于是他回去再战。可这会儿没稿子了，他脸上挂着那种古怪神情四处溜达，最后溜进了更衣室，决定索性把那品托酒干掉。他抽了根烟，把头探出窗子吸新鲜空气。
+
+等那品托彻底壮烈之后，他回来了。机器又安静了，可手托半满。他看都没看。没稿子，但他还是把活字送到了活版台。
+
+下一 take 是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这 take 似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
+
+===Original===
+Then again there wasn’t any copy. A young fellow came down from the newsroom and spoke to the copy-cutter. “There’ll be a story down for the eleven-fifteen edition,” he said. “‘Two Women Murdered.’ About a column.”
+
+The copy-cutter looked at the clock. “It’s eleven o’clock now,” he said. “Where is it?”
+
+“Just starting to write it upstairs. We’ll get it down as fast as we can.”
+
+The copy-cutter grumbled. “Better have a makeover, then. We won’t have time to handle it.”
+
+But High-Pockets knew better. He poked his head over the desk and sneaked a look at No. 7. She was grinding away. High-Pockets went back to the dump and looked at the guideline of his stickful without copy. It said, “Two Women Murdered.”
+
+But nobody would ever give out a long take like that so near closing time. He looked again. He should have known. The half-a-stickful was divided into thirds, carefully guided “First Add” and “Second Add,” and at the bottom of the last add was a turned slug and a line, “More to Come.”
+
+===Chinese===
+然后又没稿子了。一个小伙子从新闻编辑部下来，对切稿员说：「十一点一刻那版会下来一条新闻，」他说，「『两女子被杀』。大约一栏。」
+
+切稿员看了看钟。「现在十一点了，」他说，「稿子呢？」
+
+「刚上楼开始写。我们会尽快送下来。」
+
+切稿员嘟囔：「那最好重排一下版。我们来不及处理。」
+
+可高袋心里有数。他把头探过台面，偷瞄了一眼7号。她正埋头苦干。高袋回到活版台，看了看他那没稿子的半手托活字的导语。上面写着：「两女子被杀。」
+
+可没人会在快收工时发这么长一 take。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
+
+===Original===
+The copy tube swished, and a carrier thumped in the box. “Here,” the copy-cutter said, “here’s a precede on that atomic bomb explosion. You might as well set that while we’re waiting.”
+
+“Okay,” said High-Pockets, and in the now hazy recesses of his mind he made a mighty resolution: he would set this take himself; No. 7 be damned.
+
+He went straight to the machine. Mats were dropping, but High-Pockets just raised his eyebrows and reached up and turned off the power. That would stop her.
+
+He got his copy all fixed and his arms folded in, and then he unfolded one arm and turned on the power while his right hand hovered over the keyboard. Apparently No. 7 didn’t quite know what to make of this new attack, and he was able to get several lines through before she figured it out. Then she seemed to sit back and get her breath, and High-Pockets, with a wide grin on his face, manipulated the keyboard fast enough to keep the machine hung so she wouldn’t get a chance on her own hook.
+
+But eventually he had a pileup of mats and had to miss a line. He was crestfallen. But strangely enough, she didn’t start in when he got the assembling elevator clear. He watched her out of the corner of his eye while he gingerly assembled the line, but nothing happened. He sent that line in and watched it go through without any disturbance, then he sat back a moment and he and the machine sized each other up. Still no mats dropped of their own volition. High-Pockets grinned. Maybe he was beginning to sober up.
+
+===Chinese===
+送稿管嗖地一响，一只运送盒砰地落进箱里。「喏，」切稿员说，「这是那起原子弹爆炸的导语稿。等的时候你正好先排这个。」
+
+「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这 take 他要自己排；让7号见鬼去。
+
+他径直走到机器前。字模正在落，可高袋只是扬了扬眉，抬手关掉了电源。这能让她停下来。
+
+他把稿子放好、双臂折好，然后展开一只胳膊，重新打开电源，右手悬在键盘上方。显然7号没太搞清这波新攻势，于是他在她反应过来之前排进了几行。然后她似乎往后一仰，喘了口气，高袋咧着大嘴笑，把键盘操纵得飞快，让机器忙不过来，她便没机会自己动手。
+
+可他终究遇上一回字模堆积，漏了一行。他一脸沮丧。但奇怪的是，他把集模升降机清空后，她并没有趁机开动。他用眼角余光瞄着她，小心翼翼地排那行字，什么也没发生。他把那行送进去，看着它毫无干扰地通过，然后往后靠了靠，和机器彼此打量了一番。仍然没有字模自动落下。高袋咧嘴一笑。也许他开始醒酒了。
+
+===Original===
+He set a line and sent it in, watching. It justified and the pot came forward to cast. “Hmp,” said High-Pockets. “Who said she’s human? Subhuman, I call it.”
+
+Something happened when he said that. The second justification lever went up with a bang that shook the whole machine, and High-Pockets reached for the clutch lever with his left hand.
+
+But he was so long he had to grab something with his right hand to balance, and just then the line delivery came back with a snap and smashed his right thumb.
+
+“Ouch!” said High-Pockets, and jumped up and then he swore and shook his hand.
+
+A minute later he sat down again with a determined gleam in his eyes. He tightened the vise-locking screws and leaned over to look at the line, down in the jaws, to be sure the mats were in alignment before he pulled the clutch. And just then the right hand locking stud came loose with a snap and spun clockwise, and the cross-handle cracked him on the chin.
+
+High-Pockets took it like a man. He didn’t even swear this time. He got out of his chair. “I *will* see if that line is all right,” he muttered. “If I don’t—”
+
+===Chinese===
+他排了一行送进去，盯着看。它两端齐行，铅锅上前浇铸。「哼，」高袋说，「谁说她通人性？我说她是次人性。」
+
+话音刚落就出了事。第二齐行杆砰地一声弹起，震动了整台机器，高袋左手去抓离合器杆。
+
+可他胳膊太长，右手得抓点东西才稳得住，就在那一刻，行传送装置咔嚓回弹，砸了他的右手拇指。
+
+「哎哟！」高袋叫道，跳起来，又骂骂咧咧地甩手。
+
+一分钟后他又坐下了，眼里闪着决然的光。他拧紧紧版螺钉，俯身去看钳口里那一行，确认字模对齐了再拉离合器。就在那一刻，右手锁紧螺柱啪地松脱，顺时针旋转，横把手磕在了他下巴上。
+
+高袋像个爷们似的忍了。这回他连骂都没骂。他从椅子上起来。「我*非*要看看这行到底对不对，」他嘟囔，「要是我不——」
+
+===Original===
+He tightened the screw, then he got his head in under the intermediate bar to look. And at that moment a gust of air blew a cloud of graphite out of the intermediate channel and filled his right eye. He was nearly blinded, but he didn’t ask for help. Very quietly he wound his way to the washroom. He cleaned his face and worked the graphite out of his eye as well as he could, and then, with a determined look on his face, went back.
+
+Arturius reached the machine about the same time he did, “What did you leave her on the cast for?” he barked.
+
+High-Pockets didn’t answer.
+
+Arturius indulged in some choice blasphemy with its direction divided equally between High-Pockets and No. 7. High-Pockets felt sorry for Arturius. He went to the locker room and determined to his satisfaction that the pint was still dead, then he came back. The boy had left some proofs on his machine. High-Pockets picked them up to scan them. Then he swore vigorously. “Proofreaders!” he sputtered. “Comma chasers! Look at this!” he invited the world. “Put a hyphen in the word ‘good-will.’ Marked a double e in ‘employe.’ Changed ‘thous‑and’ to ‘thou‑sand!’ ” He clenched his fists and raised them far above his head. “Give me strength!” he groaned. “Give me strength! On top of everything else, the proofreaders have to go nuts too.”
+
+===Chinese===
+他拧紧螺钉，把头伸到中间杆底下看。就在那一刻，一阵气流从中间通道吹出一团石墨粉，灌了他右眼。他几乎睁不开眼，但他没求助。他悄无声息地摸到洗手间。他洗净脸，尽力把石墨从眼里弄出来，然后一脸决然地回去。
+
+阿图里乌斯和他差不多同时到了机器前。「你干嘛把她停在浇铸位？」他吼。
+
+高袋没答。
+
+阿图里乌斯痛痛快快地发了通精选的亵渎之辞，矛头在高袋和7号之间均分。高袋替阿图里乌斯感到难过。他去更衣室，满意地确认那品托仍然壮烈，然后回来。小伙子在他机器上留了几张校样。高袋拿起来扫了一眼。然后他破口大骂。「校对！」他气急败坏，「专抠逗号的货！瞧瞧这个！」他向全世界发出邀请。「在『good-will』里加连字符。在『employe』上标双 e。把『thous-and』改成『thou-sand』！」他攥紧双拳，高高举过头顶。「给我力量！」他呻吟，「给我力量！别的都不算，连校对也跟着疯了。」
+
+===Original===
+He started for the proof room, clutching the proofs in one hand. His long arms swung as he weaved among the lights. He went in the door of the proof room and stood there a moment. His head was above the lights and for a moment he couldn’t see very clearly, but he demanded in his booming voice: “Who signed these proofs ‘R. M. S.’?”
+
+There was a stir in the proofroom, and then a man at the far end of the table got to his feet. “I did,” he said in thunderous voice.
+
+High-Pockets didn’t back down. “What the hell do you think this is—1910?” he demanded, waving the proofs. “This is a newspaper, isn’t it, not a dictionary?”
+
+“Is it indeed?” said the man ominously, and High-Pockets thought he had heard that voice before. He stared toward the man and his eyes began to focus and then he saw who it was. A gulp started in High-Pockets’ adam’s-apple and traveled visibly down the full length of his body to the floor. He opened his mouth but no sound came out. His eyes became glazed like those of a man walking in his sleep.
+
+“Your honor,” he said, at last, struggling to force words from his larynx and looking like a man in a very blue funk, “there are extenuating circumstances.”
+
+===Chinese===
+他一手攥着校样，朝校对室走去。他在灯管间穿行，长臂一甩一甩。他走进校对室门，站了一会儿。他的头高过灯管，一时间看不太清，但他用轰隆的嗓音质问：「这几张校样是谁签的『R. M. S.』？」
+
+校对室里一阵骚动，然后桌子远端的一个男人站了起来。「我签的，」他用雷鸣般的嗓音说。
+
+高袋没退让。「你他妈以为这是哪儿——1910年？」他挥着校样质问，「这是报纸，不是字典，对吧？」
+
+「是吗？」那人不祥地说，高袋觉得这声音似曾相识。他朝那人盯去，眼睛开始聚焦，然后他看清了是谁。一个咽唾沫的动作从高袋的喉结开始，肉眼可见地沿着他长长的身体一路下行，直抵地板。他张了张嘴，却没出声。他的眼睛变得呆滞，像个梦游的人。
+
+「大人，」他终于说道，艰难地从喉头挤出字来，一副魂飞魄散的模样，「有情有可原之处。」
+
+===Original===
+Then he seemed to awaken. He looked around him. Through the glass windows of the proof room he saw a makeup man pushing a turtle to the stereotype room, and this seemed to give him a little grip on reality. He turned back with a certain air of assurance, as if he was about to take things decisively into his own hands. But he looked into His Honor’s stern countenance and that assurance wilted visibly. High-Pockets retreated in confusion.
+
+Maybe No. 7 sympathized with him. At least she allowed him to correct the proofs without any trouble. High-Pockets even began to feel that there was some feeling of friendliness flowing between them.
+
+He was working on his next take when he felt a presence behind him. He revolved in his chair, and he very nearly fell over when he once again faced His Honor, the Judge. His Honor had a long piece of pasted copy in one hand and was waving a proof in the other. “So,” His Honor said malevolently, “you’re the poet.”
+
+“What are you talking about?”
+
+“This.” His Honor waved the proof under High-Pockets’ nose. “You set this verse. It isn’t in the copy at all.”
+
+===Chinese===
+
+然后他似乎醒了过来。他环顾四周。透过校对室的玻璃窗，他看见一个拼版工正推着一辆平板车往铅版浇铸室去，这似乎让他抓住了点现实。他转过身，带着几分笃定，仿佛要果断地把一切掌握在自己手里。可他一接触法官大人那张严厉的脸，那点笃定便肉眼可见地枯萎了。高袋狼狈地退了出去。
+
+也许7号同情他。至少她让他毫无麻烦地改完了校样。高袋甚至开始觉得，他们之间流淌着某种友好的情意。
+
+他正在排下一 take，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
+
+「您在说什么？」
+
+「这个。」法官大人把校样挥到高袋鼻尖下。「这几句诗是你排的。原稿里根本没这玩意儿。」
+
+===Original===
+High-Pockets felt uneasy. “Let’s see.” He read aloud:
+
+’Tis dawn in the woods. A gentleman slumbers
+Beneath the protection of wild cucumbers.
+The woodpeckers woodpeck, the rattlesnakes rattle,
+And all the cockroaches prepare to do battle.
+
+High-Pockets gulped. He handed the proof back to His Honor: he revolved again and folded himself into the chair. He started to set type. Then he remembered. “Your Honor,” he said, “I had nothing to do with it. No. 7 did it.”
+
+His Honor, goaded by High-Pockets’ temporary amnesia which looked very much like disrespect, exploded. “A machine! A machine did this?”
+
+===Chinese===
+
+高袋心下不安。「我看看。」他大声念道：
+
+林中破晓。一位绅士在打盹，
+在野黄瓜的庇护之下安寝。
+啄木鸟啄木，响尾蛇拨响尾，
+所有的蟑螂都摩拳擦掌要迎战。
+
+高袋咽了口唾沫。他把校样还回法官大人；他又转回去，把自己折进椅子。他开始排字。然后他想起来了。「大人，」他说，「这事跟我无关。是7号干的。」
+
+法官大人被高袋这副极似不敬的暂时失忆激怒，爆发了。「一台机器！一台机器干出这种事？」
+
+===Original===
+High-Pockets sent in the line and started another.
+
+“Are you imputing intelligence to a machine?” His Honor demanded, and No. 7 seemed to hesitate for an instant. “No machine on earth could compose such awful poetry as this,” His Honor thundered.
+
+No. 7 was casting. For no reason at all the plunger stuck in the bottom of the well and No. 7’s clutch chattered and shook the entire machine before High-Pockets shut off the power. High-Pockets revolved and looked at the judge and raised his eyebrows, then rang the bell.
+
+This time the machinist was entirely speechless. High-Pockets pointed to the plunger. Arturius worked on it but couldn’t get it loose. He got a Crescent wrench. “Get hold of the first-elevator cam,” he said, “and back her up while I twist the plunger.”
+
+His Honor stood by, waiting to take up the battle with High-Pockets.
+
+High-Pockets got hold of the cam with a sardonic set to his lips. He yanked hard. No. 7 would find out who was boss.
+
+===Chinese===
+
+高袋送进一行，开始排下一行。
+
+「你是在把智能归给一台机器？」法官大人质问，而7号似乎顿了一瞬。「天底下没有机器能写出这么糟糕的诗，」法官大人咆哮。
+
+7号正在浇铸。毫无来由地，柱塞卡在了井底，7号的离合器嗒嗒作响、震动了整台机器，直到高袋切断电源。高袋转过身看着法官，扬了扬眉，按响铃。
+
+这回机工彻底说不出话来。高袋指着柱塞。阿图里乌斯弄了弄，但弄不出来。他拿了把活口扳手。「抓住第一升降机凸轮，」他说，「我拧柱塞的时候你把她倒回去。」
+
+法官大人站在一旁，等着跟高袋继续交锋。
+
+高袋嘴唇讥讽地一撇，抓住了凸轮。他猛地一拽。7号得看看谁说了算。
+
+===Original===
+But when he pulled, the screw holding the end of the second elevator starting spring came loose and the spring shot the screw into High-Pockets’ ribs with the force of a bullet. High-Pockets merely grunted.
+
+“Wait, I’ll take the drive clutch,” Arturius said, as if he was beginning to be concerned.
+
+High-Pockets shut off the power, and Arturius took hold of the clutch, one hand on each end, and turned forward.
+
+The plunger started to lift. It came halfway up, and then the machine suddenly rolled backward again, with the heavy plunger spring helping it. The clutch spun like a top.
+
+Arturius backed away holding the fingers of one hand.
+
+“Get hurt?”
+
+Arturius bit his lip. “No,” he said, “but pull that plunger pin before I try it again.”
+
+===Chinese===
+
+可他一拽，固定第二升降机启动弹簧端头的螺钉松了，弹簧把螺钉像子弹一样射进了高袋的肋骨。高袋只是哼了一声。
+
+「等等，我来弄驱动离合器，」阿图里乌斯说，似乎开始有点担心了。
+
+高袋切断电源，阿图里乌斯两手各抓离合器一头，往前转。
+
+柱塞开始升起。它升到一半，然后机器突然又向后转起来，沉重的柱塞弹簧帮着推。离合器像只陀螺似的飞转。
+
+阿图里乌斯捂着一只手的手指退开。
+
+「伤着了？」
+
+阿图里乌斯咬着嘴唇。「没，」他说，「但下次再试之前，把那根柱塞销拔出来。」
+
+===Original===
+High-Pockets pulled the pin, and Arturius got No. 7 off the cast. Then he went around to the front, took the controlling lever, and started to pull it out to finish the machine’s revolution.
+
+He saw a loose mat on the vise and reached for it with his left hand. At that instant his hand slipped off the controlling lever, and the first elevator head came down with a crash.
+
+But Arturius’ fingers were not there. He backed off and did the most thoroughly human thing he’d done in years. He thumbed his nose at No. 7. The judge looked skeptical.
+
+“Look out!” High-Pockets yelled. “She’s backing!”
+
+His long arms moved with astonishing speed. He practically snatched the judge up from the place where he stood and set him down again two feet away. And just in time, for a stream of silvery, molten metal rose in a wide arc from the vise-jaws of No. 7 and came down exactly where His Honor’s bald head had been. About three pounds of it descended to the floor and lay there hardening and smoking like an overdone pancake.
+
+===Chinese===
+
+高袋拔出销子，阿图里乌斯让7号脱离了浇铸位。然后他绕到前面，握住控制杆，开始往外拉，好让机器走完这一圈。
+
+他看见紧版钳上有只松动的字模，左手去够。就在那一刻，他的手从控制杆上滑脱，第一升降机头哐当一声砸了下来。
+
+可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号捏了自己的鼻子。法官一脸怀疑。
+
+「当心！」高袋喊，「她倒转了！」
+
+他的长臂以惊人的速度挥动。他几乎是把法官从原地抓起来，放到两英尺开外。时机恰到好处，因为一道银白色、滚烫的金属液从7号的钳口里划出一道大弧线升起，又正好落在法官大人那颗光头刚才所在的地方。大约三磅金属液落到地上，在那儿凝固、冒烟，像一张煎过头的薄饼。
+
+===Original===
+Sweat popped out on the judge’s bald head. His Honor’s eyes were bulging. “She squirted hot lead at me!” he said accusingly. “Maliciously and with malice aforethought.” He pulled out a handkerchief to wipe his bald head. His hands were steady. “If that lead had fallen on me,” he said plaintively, “it would have baked my skull. Why did she try to do that to me?”
+
+“You made fun of her poetry,” High-Pockets pointed out. With a certain amount of pleasure he reflected that His Honor could hardly allege contempt, under the circumstances.
+
+But his honor looked at High-Pockets with a new light in his eyes. “You may have saved my life,” he said thoughtfully.
+
+Arturius Wickware looked desperate. “It can’t squirt,” he said. “The plunger pin isn’t in.”
+
+High-Pockets pointed to the metal on the floor. “It did,” he said.
+
+===Chinese===
+
+法官光头上沁出汗珠。法官大人的眼珠子都要瞪出来了。「她朝我喷热铅！」他控诉道，「恶毒地、蓄谋已久地。」他掏出手帕擦光头。他的手很稳。「要是那铅落在我身上，」他哀怨地说，「会把我脑壳烤熟。她为什么要这么干？」
+
+「您嘲笑她的诗，」高袋指出。他带着几分快意想，这种情形下，法官大人很难再以藐视相加。
+
+可法官大人看着高袋，眼中有了新的光。「你或许救了我一命，」他若有所思地说。
+
+阿图里乌斯·威克韦尔一脸绝望。「它喷不出来的，」他说，「柱塞销没插上。」
+
+高袋指着地上的金属。「它喷出来了，」他说。
+
+===Original===
+Arturius looked at No. 7 dourly and shut off the motor. “Please take No. 8,” he begged High-Pockets. It was the first time he had said “please” in thirty years.
+
+High-Pockets was staring at the proof like a man in a trance.
+
+Suddenly he made half a dozen long strides to the machinist’s bench. He laid hands on a twelve-pound sledgehammer. He came back with it over his shoulder, and before the horrified Arturius could utter a word, High-Pockets had gone to the rear of No. 7 and swung the sledge in one devastating left-handed blow that sheared through the ninth and tenth cams. Then he stepped to the right and crashed the hammer down on the pot-pump cam.
+
+He stepped back, breathing hard, the hammer over his shoulder. Pieces of cast iron tinkled to the floor. “Well,” boomed High-Pockets, “I guess I fixed it, didn’t I?”
+
+There was no answer. High-Pockets looked around. Arturius had quietly fainted. The judge looked horrified.
+
+They revived Arturius by the simple expedient of putting a screwdriver in his big hand. He opened his eyes and stared at High-Pockets and shook his head slowly, incredulously.
+
+High-Pockets helped him up. “Don’t worry,” he said.
+
+Arturius sputtered and almost detonated. “Don’t worry!” he snorted. “Five hundred dollars worth of cams busted up and he says, ‘Don’t worry!’ ”
+
+===Chinese===
+
+阿图里乌斯阴沉地盯着7号，关掉马达。「请用8号吧，」他求高袋。这是他三十年来头一回说「请」。
+
+高袋像中了邪似的盯着校样。
+
+突然他大步流星地跨了六步到机工台前。他抄起一把十二磅大锤。他把锤扛在肩上走回来，惊恐的阿图里乌斯还没来得及吭声，高袋已经绕到7号身后，左手一记毁灭性的横扫，把第九和第十凸轮齐齐斩断。然后他向右一步，把锤狠狠砸在铅锅泵凸轮上。
+
+他退后，喘着粗气，锤扛在肩上。碎铸铁叮叮当当落了一地。「好啦，」高袋轰隆道，「我想我把她治了，是不是？」
+
+没人回答。高袋四下看看。阿图里乌斯不声不响地晕了过去。法官一脸惊恐。
+
+他们用个简单的法子把阿图里乌斯弄醒——在他大手里塞了把螺丝刀。他睁开眼，盯着高袋，难以置信地慢慢摇头。
+
+高袋扶他起来。「别担心，」他说。
+
+阿图里乌斯气急败坏，差点爆炸。「别担心！」他嗤道，「五百块钱的凸轮砸烂了，他还说，『别担心！』」
+
+===Original===
+“It won’t cost that much,” said High-Pockets. “I’ll help you piece the cams together. You can get them welded.”
+
+“No,” said Arturius. “I’ll get new ones.”
+
+“It won’t work,” said High-Pockets.
+
+“What won’t work?”
+
+“I did that to chastise the machine. If it wants to be so independent, it will have to endure the penalties as well as enjoy the privileges. If you put in new cams, it will think it’s smart and go right ahead raising hell. But if you have the old ones welded and put back in, the welds, like scars, will remind No. 7 that she’s supposed to be a lady. As long as they are there, No. 7 will behave. I guarantee it.”
+
+The judge wiped his bald head again. “I do believe you’ve got something there, Mr. Jones. If a machine assumes the right of self-determination, what would be more natural than to treat it as you would treat any other self-determining creature?”
+
+High-Pockets heaved a tremendous sigh of relief. He saw now that his stay in the city would not be terminated as a guest in the workhouse. High-Pockets was very happy indeed.
+
+“How can you be sure?” Arturius demanded.
+
+“I’ll show you,” said High-Pockets. “Turn on the motor.”
+
+===Chinese===
+
+「用不了那么多，」高袋说，「我帮你把凸轮拼起来。你能拿去焊。」
+
+「不，」阿图里乌斯说，「我换新的。」
+
+「那行不通，」高袋说。
+
+「什么行不通？」
+
+「我砸它是为了惩戒这机器。它既然想这么独立，就得既享受特权又承担代价。你要是换新凸轮，它会以为自己聪明，继续胡作非为。可你要是把旧的焊好装回去，那些焊缝像伤疤一样，会提醒7号她该是个淑女。只要它们在那儿，7号就会规矩。我打包票。」
+
+法官又擦了擦光头。「我相信你这话有道理，琼斯先生。既然一台机器自封了自决权，那像对待任何有自决力的生灵一样对待它，还有什么比这更顺理成章的呢？」
+
+高袋长长地舒了一口气。他现在看明白了，自己在这城里的逗留不会以劳动营客人的身份告终。高袋确实非常高兴。
+
+「你怎么能肯定？」阿图里乌斯追问。
+
+「我演示给你看，」高袋说，「把马达打开。」
+
+===Original===
+Arturius did. A strange thing happened. No. 7 began to turn. She pulled herself off of the cast. Somehow she broke loose the hardened metal on her vise-jaws. It dropped to the floor in one big piece. She came to a normal stop and stood there obediently.
+
+“That’s utterly impossible!” Arturius shouted. “It can’t even turn over—with those cams broken out.”
+
+“She’s chastened,” High-Pockets said gently. “All you have to do from now on is to be firm.”
+
+The judge came closer. “Mr. Jones,” he said, “I am beginning to believe that even a linotype operator has a place in this modern world. Suppose we all three go out and have a drink.”
+
+High-Pockets turned off the motor. “I heard you the first time, Your Honor, and I am happy to report that there are no extenuating circumstances. Shall we go?”
+
+===Chinese===
+
+阿图里乌斯照办。一件怪事发生了。7号开始转动。她把自己从浇铸位上挪开。她不知怎的弄脱了钳口上凝固的金属。它整块掉到地上。她正常地停了下来，乖乖地立在那儿。
+
+「这绝对不可能！」阿图里乌斯喊，「它根本转不动——凸轮都打碎了。」
+
+「她受了惩戒，」高袋温和地说，「你今后只要做一件事，就是强硬。」
+
+法官凑近些。「琼斯先生，」他说，「我开始相信，即便是一个 linotype 操作员，在现代世界里也有一席之地。咱们三个出去喝一杯吧。」
+
+高袋关掉马达。「您第一遍说我就听见了，大人，而且我很高兴地通报，这回没有任何情有可原之处。走吧？」
+
+## The Wealth of Echindul / 埃金杜尔的财宝
+
+===Original===
+He came up out of the Great Sea-Swamp of Venus like old Father Neptune. He was covered with mud and slime. Seaweed hung from his cheap diving-suit. Brine dripped from his arms that hung limp and weary; it ran from his torso and made a dark trail in the sand.
+
+Without even looking back, he stood for a moment as if fighting to keep on his feet, while the brine made a small puddle in the green sand. Finally he unscrewed the helmet and took it off. He turned around slowly and looked back across the two hundred miles of deadly swamp, at the flaming craters of the Red Lava Range from which he had come.
+
+With fingers that would hardly function from weariness he took off his diving-suit and straightened up. His stooping shoulders were free of that weight for the first time in forty days. He was a small man, hardly over four feet tall, and not well formed. It seemed incredible that he had crossed the Great Sea-Swamp on foot.
+
+And as he looked back at the distant rim of green fire that marked the mountains it seemed incredible to him too. A great sigh of relief and gratefulness shook his unsymmetrical body, and all the nerve and colossal willpower that had carried him for six months, suddenly flowed out of him in a single wave and left him empty. He forgot about the ordeal that still lay ahead. He forgot everything. He pitched forward on his face in the sand, and slept.
+
+===Chinese===
+他从金星的大海沼（Great Sea-Swamp）里冒出来，像年迈的海神涅普顿。他浑身上下糊满了泥和黏液。海草挂在他那套廉价的潜水服上。卤水从他软绵绵、疲惫不堪的双臂上滴落；又顺着他身躯流淌，在沙地上拖出一条深色痕迹。
+
+他连头都没回，站了一会儿，像是在拼命撑住不倒，卤水在绿色的沙地上积出一小汪。他终于拧开头盔，摘了下来。他慢慢转过身，回望身后那两百英里致命的沼泽，望着他来处的红熔岩山脉（Red Lava Range）那喷火的火山口。
+
+他用累得几乎不听使唤的手指脱下潜水服，直起身。他那佝偻的双肩四十天来头一回卸下这副重担。他个子很小，身高勉强过四英尺，身形也不算端正。难以置信，他竟徒步穿过了大海沼。
+
+而当他回望标示着那座山的、遥远的绿色火光边缘，他自己也觉得难以置信。一声如释重负、满怀感激的长叹震动了他那不对称的身躯，而支撑了他六个月的全部胆识与惊人意志力，骤然像一道浪潮般从他身上倾泻而出，把他掏空了。他忘记了前方尚待经历的磨难。他把一切都忘了。他脸朝下扑倒在沙地里，睡了过去。
+
+===Original===
+Some hours later a whistling noise awoke him. He rolled over, awake instantly, for in past months his ears had saved his life as often as had his eyes. High in the sky he picked out a cannibal fish from the Acid Sea. It had set its great wings in a dive.
+
+He raised his heat-gun, fired once, saw the feathers burst into blue flame, saw it falling; then he rolled over and went back to sleep. Not even the thud of its heavy body on the sand disturbed him, but an hour later he heard another warning—a rasping sound—and through the stench of the ancient swamp he smelled a fetidness that meant danger.
+
+This time as he turned he rolled to his feet. He saw the huge coils of the Venusian water-constrictor. One lidless phosphorescent eye gleamed evilly at him, but its great jaws were spread and the dead fish was halfway down its bone-plated throat.
+
+Grant Russell relaxed. Ordinarily he would have been scared to death to be within miles of the big saurian. But now for a few hours, with the fish in its throat it would be comparatively harmless.
+
+Grant rubbed his eyes and stretched. How wonderful sleep could be! For six weeks he had been in the swamp where he never had dared to take off his diving-suit even when he was resting on a clump of floating grass, for fear it would suddenly sink and drop him into a hundred feet of brown water; six weeks walking through mud sometimes over his head, with the brown, infested water above that; six weeks pitting all his swamp lore against sudden death in a thousand forms, with only the light gravity of Venus to aid him, and his indomitable determination to keep him going. But now he felt like a million.
+
+===Chinese===
+几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已经收拢巨翼，俯冲下来。
+
+他举起热枪（heat-gun），开了一枪，看见羽毛爆出蓝色火焰，看见它坠落；然后他翻个身，继续睡。连它沉重的身躯砸在沙地上的闷响都没惊动他，可一小时后他听见另一种警告——一种粗厉的摩擦声——透过古老沼泽的恶臭，他闻到了一股意味着危险的腥臭味。
+
+这回他一翻身便顺势站了起来。他看见了金星水蟒（Venusian water-constrictor）那巨大的盘躯。一只没有眼睑、闪着磷光的眼睛恶毒地瞪着他，可它的大嘴张着，那条死鱼正卡在它覆着骨板的喉咙里，下到一半。
+
+格兰特·拉塞尔（Grant Russell）放松下来。换作平时，离这种巨型蜥蜴几英里之内他都会吓得要死。可眼下这几个钟头，喉咙里卡着鱼的它算是相对无害的。
+
+格兰特揉揉眼，伸了个懒腰。睡眠竟能如此美妙！六周来他待在沼泽里，就算歇在浮草丛上也不敢脱潜水服，生怕草丛突然下沉、把他丢进一百英尺深的褐色水里；六周来他在有时没过头顶的泥里跋涉，头顶上方是褐色的、危机四伏的水；六周来他以全部的沼泽学问对抗上千种形态的猝死，只有金星微弱的重力助他一臂之力，和那股不屈不挠、支撑他前行的决心。可此刻他感觉自己精神得像百万富翁。
+
+===Original===
+No man had ever crossed the Great Swamp alone on foot before. Few had crossed it in any fashion. Few would have tried it but Grant Russell because few wanted to do it as much as he did. In spite of his small size and his scrawny muscles, in spite of Venus which catered to big men and strong men, he had done it.
+
+The food problem alone would have stopped most men, but Grant had spent a lot of time around the swamps of Venus. Often he had gone prospecting with food enough for only one week because he couldn’t buy more, and he had stayed four, five, six weeks.
+
+To do that he had had to experiment. He’d eaten all sorts of things. Sometimes he had been ill but he had acquired immunity to certain poisonous plants that contained food values.
+
+The oxygen problem for a diving-suit for forty days would have stopped most men but Grant had solved that too. If he had not, he never could have gone to the Red Lava Range after the fabulous gizzard-stones of Venus’s prehistoric echindul.
+
+For oxygen, he had discovered a plant that grew in the bottom of the swamp. You could cut its stalk into sections and put them in a container and they would exude oxygen for several hours. But he had to carry at least one extra stalk all the time, and he had to keep his eyes sharp for more. Sometimes it had been close.
+
+===Chinese===
+从未有人独自徒步穿越过大沼泽。无论用什么法子穿越的人都寥寥无几。除了格兰特·拉塞尔，没人会去尝试，因为极少有人像他这样非做不可。尽管他个子小、肌肉干瘪，尽管金星是个只善待大块头和壮汉的星球，他还是做到了。
+
+光是食物问题就能拦住大多数人，可格兰特在金星的沼泽边待过很久。他常去勘探，只带一周的口粮——因为他买不起更多——却能待上四、五、六周。
+
+要做到这点，他不得不拿自己做实验。他什么都吃过。有时他病倒了，但他对某些含营养价值的有毒植物产生了免疫力。
+
+潜水服四十天的氧气问题也足以拦住大多数人，可格兰特把这道也解了。若没解开，他绝不可能去红熔岩山脉寻金星史前埃金杜尔（echindul）那传说中的胃石。
+
+至于氧气，他发现沼泽底长着一种植物。把它的茎切成段放进容器，它们能持续释放氧气好几个小时。但他得随时至少多带一截茎，还得时刻瞪大眼睛寻找新的。有几次他都险些撑不住。
+
+===Original===
+Grant looked at the Red Lava Range and felt the precious leather bag inside his shirt and smiled. Yes, he’d done it. He’d found one of the fabulous nests of the echindul—and it had been loaded with stones, just as ancient Venusian legend insisted.
+
+The extinct echindul had been a sort of flying lizard that had nested in the mysterious, almost inaccessible Red Lava Range. Every echindul had had two gizzard-stones, and each matched pair of stones had an unusual property.
+
+Grant reached in his watch-pocket and brought out the one he had kept out of the bag. He held it up and watched the sunlight, filtering through Venus’s thick clouds, and the firelight, reflected from Red Lava Range two hundred miles away, play on the chatoyant interior of the stone as if they were chasing each other.
+
+Those stones would be worth forty thousand Earth dollars a pair if he could get them to a reputable dealer in Aphrodite, Venus’s largest city. Therein lay Grant Russell’s next problem, and in spite of the satisfaction he felt at emerging from the Great Swamp, he knew that getting safely to Aphrodite might be an even more serious problem.
+
+===Chinese===
+格兰特望着红熔岩山脉，摸了摸衬衫里那只珍贵的皮袋，笑了。是的，他做到了。他找到了一个传说中的埃金杜尔巢穴——里面塞满了石头，正如古老的金星传说所坚称的那样。
+
+已灭绝的埃金杜尔是一种会飞的蜥蜴，在神秘、几乎无法企及的红熔岩山脉筑巢。每只埃金杜尔都有两颗胃石，而每一对相配的石头都有一种不寻常的特性。
+
+格兰特把手伸进表袋，掏出他从袋里留下来的那一颗。他举起来，看着透过金星厚厚云层的阳光，以及从两百英里外的红熔岩山脉反射过来的火光，在那颗石头的猫眼石般内里上跳跃，仿佛相互追逐。
+
+这些石头，要是他能带到金星最大的城市阿芙洛狄忒（Aphrodite）的信誉商人那儿，一对能值四万地球元。这便是格兰特·拉塞尔的下一个难题。尽管从大沼泽脱身让他心满意足，但他清楚，安全抵达阿芙洛狄忒或许是更棘手的难题。
+
+===Original===
+Aphrodite’s only approach over the Lead Vapor Mountains from the southern hemisphere was through The Pass, a legalized city of vice. On one side The Pass was flanked by the Bubbling Zinc Pits and on the other side it was skirted by the Fluoride River, and man had not yet devised any way to navigate either of these. It was doubtful, even, that any species native to Venus could cross those two areas, but on this authorities did not agree for in the year 2542 Venus and its natives were still largely unknown.
+
+Not so far unknown, however, that Grant Russell failed to recognize the single luminous eye that had risen out of the water on a long, slender stalk. “A fish,” he thought, or as some would have said, a Venusian. It saw that he was looking at it, and it dropped out of sight. There was the swirl of brown water that marked its undersurface progress. It swam like a fish, but it wasn’t really a fish. It was one of Venus’s four dominant species and the most “human” of all.
+
+The swirl moved fast across the surface of the water and disappeared in the direction of Aphrodite but Grant knew that its place would be taken within a few minutes by another. And if Grant had had any forlorn hope that he might be able to slip through The Pass, he gave it up, for he knew now that his movements were reported hourly and that his possession of the fabulous stones was undoubtedly known to Relegar, the Uranian.
+
+===Chinese===
+从南半球翻过铅蒸气山脉（Lead Vapor Mountains）到阿芙洛狄忒，唯一的通道是关口（The Pass）——一座合法化的罪恶之城。关口一侧濒临沸腾锌坑（Bubbling Zinc Pits），另一侧被氟化物河（Fluoride River）绕过，而人类尚未想出任何办法渡过这两处中的任何一个。甚至金星本土的物种能否穿越这两处都成疑问，不过在这一点上专家们分歧很大——毕竟到了2542年，金星及其原住民仍大部分未知。
+
+不过还不至于陌生到——格兰特·拉塞尔认不出那只从水中、长在细长茎上单独升起的发光眼睛。「一条鱼，」他想，或者按有些人的说法，一个金星人。它发现他在看它，便沉了下去。褐色的水面一阵漩涡，标示着它在水下的移动。它游起来像鱼，但并不是真正的鱼。它是金星四大优势物种之一，也是其中最「人」的一种。
+
+那道漩涡在水面上迅速移动，朝阿芙洛狄忒方向消失了，可格兰特知道，不出几分钟它的位置就会被另一个接替。而如果格兰特还残存着能溜过关口的渺茫希望，他也放弃了，因为他如今明白，自己的一举一动每小时都有人上报，而那批传奇石头在他手里的事，无疑已被那天王星人（Uranian）雷加（Relegar）知晓。
+
+===Original===
+Relegar was the master of The Pass. He was no human and he had no human feelings. Killings and stealing were a business to him, and he had the most efficient spying system on any planet. It was well known unofficially that he kept an underground factory busy extracting a drug from the stamen of the swamp-orchid. The drug was labeled “Venus-snow,” and Relegar found it highly profitable to trade it to the fish in the Sea-Swamp on the southwest and to the semiaquatic people in the great Gallium Bogs to the southeast—some called them “frogs”—for information.
+
+Relegar’s spy-system was a monopoly by reason of a peculiar fact: the fish-people talked in a high sound-range that no solar being but a Uranian could hear; no Uranian trusted another Uranian, and so Relegar was the only entity in The Pass who knew the dialect of the fish-people. Seldom did any person or any entity find anything of value in the bottom half of Venus that was not promptly reported to the Uranian.
+
+Therefore Grant Russell did not dare enter The Pass with the stones on his person. This was a quick way to lose them—and perhaps his life. Some day, thought Grant wishfully, some big-shot would come along and clean out The Pass and then the little honest men would be safe. On the rare occasions when a prospector did find something of value and get back to land he would be allowed to keep it. Grant wished he had a lot of power or a lot of money. He’d take over the cleanup job. But a fellow like him, without friends, without influence, without money, didn’t have a chance.
+
+===Chinese===
+雷加是关口的霸主。他不是人，也没有人的感情。杀戮与偷窃对他只是桩买卖，而他拥有任何星球上最高效的间谍系统。私下里众所周知，他开着一家地下工厂，不停地从沼泽兰的花药里提取一种毒品。这种毒品被命名为「金星雪（Venus-snow）」，雷加发现把它卖给西南海沼里的鱼人和东南大镓沼（Gallium Bogs）的半水栖族——有人管他们叫「青蛙」——换取情报，利润丰厚。
+
+雷加的间谍系统是垄断的，缘于一个特殊事实：鱼人说话的音频极高，除天王星人外，没有太阳系生物听得见；而天王星人不信任天王星人，于是雷加成了关口唯一懂鱼人方言的实体。难得有人或实体在金星下半部发现什么值钱玩意儿，能不立刻被告到这天王星人那儿。
+
+因此格兰特·拉塞尔不敢把石头带在身上进关口。那是丢了石头——也许还搭上性命——的捷径。格兰特痴痴地想，有朝一日会冒出个大佬，把关口清洗一空，那时小人物、老实人才能平安。极偶尔，某个勘探者真发现了值钱东西并活着回到陆地，他会被允许留下它。格兰特巴望自己有大把权势或大把钱。他会接管这桩清扫活。可像他这样的小人物，没朋友、没影响、没钱，毫无机会。
+
+===Original===
+Grant had thought about that a good many times on his long trip across the swamp, but he had worried more about how to dispose of his own stones before Relegar got hold of him. He would of course have to use deception. But how? If he could hide the stones some place he could go on into The Pass empty-handed and pretend that he’d had the usual lack of luck. Then he could see Netse, the Jovian fence, and make a deal for protection. He’d have to give up half, but that was the easiest way out, for Relegar would keep hands off if Netse got there first.
+
+But where could he hide the stones? There was too much continual volcanic subterranean activity in the swamp, and on what little dry land Venus had it was doubtful that any hiding-place could be called permanent. It might be solid today and swallowed by an earthquake tomorrow.
+
+The only real solution was to have somebody else keep them for a while, Grant thought, and that was a discouraging thought, for whom could he trust in The Pass even if he could reach them? For that matter, who in The Pass would risk his life to help out Grant Russell, the Hard-Luck Man of the Swamp?
+
+===Chinese===
+穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
+
+可他能把石头藏哪儿？沼泽里地下的火山活动持续不断，而金星本就少得可怜的旱地上，任何藏匿处都称不上永久。今天结实着，明天就可能被地震吞掉。
+
+唯一的真正办法，格兰特想，是让旁人替他保管一阵，而这是个让人泄气的念头——就算他能接触到关口里的人，他又能信谁？再说，关口里又有谁肯冒命去帮沼泽的「倒霉蛋」格兰特·拉塞尔？
+
+===Original===
+He’d been known as a hard-luck man as far back as he could remember. His parents had been killed in a rocket crash on a trip to Mars; he’d been raised by one relative after another and they’d each one gotten rid of him as soon as they could. Finally he had married a nice girl and they had been happy until their daughter was born. Then the mother had died.
+
+Grant had gone to pieces for a while. When he came to, he was broke, hungry, ragged. Then when it was too late he had become frantic over the safety of his small daughter, Beth. He found that she was safe in a child welfare home in New Jersey, but they would not release her to him until he could pay what he owed for her care and have enough left over to establish himself as a substantial citizen.
+
+He had told her goodbye. She was the image of her mother, and she had held onto his hand as long as she could and said between sobs, “Daddy, can we have a farm some day, and raise strawberries, and have just us two? I don’t want to be an orphan.” He had gulped and said, “Sure,” and then he had come to Venus. It was a new planet, largely unexplored, full of opportunity.
+
+That had been three years ago. Things had been tough at times but now he could afford to smile. He’d hit the jackpot—a million-year-old nest of the echindul, with sixteen pairs of stones. He put the one stone safely back in his watch-pocket. He was keeping that one. When he sold the others he would have the dealer pick out the mate to this one, and he and Beth would keep this pair. They would be well able to afford it.
+
+===Chinese===
+自打他记事起，他就被人称作倒霉蛋。他父母在一次火星之行的火箭坠毁中罹难；他被一个又一个亲戚拉扯大，而每家都尽快把他甩掉。后来他娶了个好姑娘，两人一直幸福，直到女儿降生。然后母亲死了。
+
+格兰特一度垮了。等他回过神，已经身无分文、饥肠辘辘、衣衫褴褛。而等他终于为小女儿贝丝（Beth）的安危急得发狂时，已经太迟了。他查到她安然无恙地待在新泽西的一家儿童福利院，可人家不肯把她交还给他，除非他付清欠下的抚养费、还能剩下足够的钱立身为一个有根基的公民。
+
+他跟她道了别。她活脱是母亲的模样，她尽可能久地紧紧抓着他的手，抽抽搭搭地说：「爸爸，咱们将来能有个农场吗？种草莓？就咱们俩？我不想当孤儿。」他哽咽着说「当然」，然后就来了金星。这是一颗新行星，大部分尚未勘探，机会遍地。
+
+那是三年前。日子时好时坏，可如今他总算笑得出来了。他中了头彩——一个百万年之久的埃金杜尔巢穴，十六对石头。他把那一颗妥善放回表袋。这一颗他要留着。等他把其余的卖了，他会让商人挑出这一颗的配对，他和贝丝留下这一对。他们完全承担得起。
+
+===Original===
+He felt the bag at his side. The stones didn’t weigh much, perhaps a couple of ounces apiece, but the famous telepathic stones of Venus were well known on Earth. Wealthy young lovers would carry a pair, if they could get them, so that each could know what the other was thinking.
+
+Scientists said the stones were matched crystals so that each pair, in effect, was tuned in together. They said also that the stones were little more than nature’s ultimate extension of man’s feeble attempts at radio communication.
+
+Grant Russell knew little about that. What he did know was that those stones were worth half a million dollars. He gathered up his patched diving-suit and packed it, from long habit. He raised his head and saw another eye watching him from the swamp. He watched the eye and listened to the rasping of the bone-plates in the constrictor’s throat.
+
+Ordinarily he would have tried to kill the big saurian, for its skin had the property of turning slightly radioactive after death and it was worth a couple of hundred dollars delivered in Aphrodite, but a thought occurred to him. He watched the saurian and began to smile. The constrictor could be worth a lot more than two hundred dollars to him.
+
+===Chinese===
+他摸了摸身侧的袋子。石头不重，每颗也许只有几盎司，但金星著名的传心石在地球上是出了名的。富家年轻情侣若弄得到手，会带上一对，这样彼此就能知道对方在想什么。
+
+科学家说这些石头是配对晶体，所以每一对实际上同频共振。他们还说，这些石头不过是自然界对人类微弱的无线电通讯尝试的极致延伸。
+
+这些格兰特·拉塞尔所知甚少。他所知道的是，那些石头值五十万美元。他凭着多年的习惯，把打满补丁的潜水服收拢打包。他抬起头，看见又一只眼睛从沼泽里盯着他。他盯着那只眼，听着蟒蛇喉咙里骨板摩擦的粗厉声响。
+
+换作平时他会设法杀死这条巨蜥，因为它的皮死后会变得略带放射性，送到阿芙洛狄忒能值几百块，可一个念头冒了出来。他看着这条蜥蜴，开始微笑。这条蟒蛇对他而言，可比两百块值钱多了。
+
+===Original===
+He flipped a handful of green sand at the eye in the swamp and it withdrew abruptly into the water. He ran, making a wide circle around the constrictor’s powerful tail. He darted in to the head and stood above the lidless eye. Three years ago he would not have walked this close to a *dead* constrictor, but now—well, he’d learned not to be scared until there was need of it. He bent down. The fish was well inside the saurian’s mouth. The constrictor’s jaws were distended and it was helpless.
+
+Grant whipped the bag of stones from inside of his jacket and tied the leather thong to one leg of the fish. He made sure he had the one single stone in his watch-pocket. That one he had to keep to be able to find the others. He went back to the edge of the swamp and waited until he saw an eye come up, whereupon he flipped another handful of sand at it.
+
+He stayed there for two hours, until the bag of stones was well down the saurian’s throat. Then he set out for The Pass. He was painfully hungry now, but he was lighthearted. Never again would he have to risk the death that infested the Great Sea-Swamp. Within thirty days he would be home—home on Earth. He and Beth would get a little house out in the country and have a little garden, and he could relax and watch his daughter grow up. She was only seven now. It wasn’t too late.
+
+===Chinese===
+他朝沼泽里那只眼扬了一把绿沙，它倏地缩回水里。他跑起来，绕着蟒蛇有力的尾巴兜了个大圈。他冲到它的头前，站在那只无睑之眼的上方。三年前，他绝不会走到离一条*死*蟒这么近的地方，可如今——嗯，他已经学会在没必要害怕时就不害怕。他弯下腰。那条鱼已经深陷蜥蜴口中。蟒蛇的下颌撑得大开，动弹不得。
+
+格兰特从外套内侧掏出那袋石头，把皮绳系在鱼的一条腿上。他确认表袋里那一颗单石还在。这一颗他必须留着，才能找回其余的。他回到沼泽边，等到看见一只眼升起，便又朝它扬了一把沙。
+
+他在那儿待了两小时，直到那袋石头顺着蜥蜴的喉咙深下去。然后他动身前往关口。此刻他饿得发疼，可心情轻松。他再也不必冒死闯荡大海沼了。不出三十天他就会到家——回地球的家。他和贝丝会在乡间弄栋小房子，弄个小花园，他可以歇口气，看着女儿长大。她才七岁。还不算太晚。
+
+===Original===
+It was dark when he got to The Pass, the sinister city where he’d seen men killed for a twenty-dollar bill, where girls had been sold over the counter for fifty. He knew better than to go directly to Netse, for the Jovian and the Uranian had a sort of throat-cutting partnership in the underworld, and while Grant was sure Netse would help him directly to get a bigger cut, he knew also that Netse wouldn’t want to be too obvious about it.
+
+So Grant, by this time weary in the shoulders from carrying his equipment, turned down Thorium Avenue toward Nellie’s Boarding House. But under the first streetlight he was stopped by a grimy boy. This was notable, because the boy was an Earthman. There weren’t too many Earthmen in The Pass.
+
+“Where you been, Hard-Luck Russell?” the boy asked insolently.
+
+Grant’s throat was dry. He knew what that meant. Nobody who knew Hard-Luck Russell would bother to stop him unless they had orders to do it—orders that came from Relegar.
+
+“In the Swamp,” Russell said, swallowing hard.
+
+The kid stared at the diving-suit in Grant’s hand, stared at Grant’s face with a sharp, penetrating, unashamed inquisitiveness that made Grant use all of his willpower to stare back. The kid suddenly disappeared.
+
+===Chinese===
+他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
+
+于是肩上扛设备扛得酸痛的格兰特，拐进了钍大街（Thorium Avenue），朝内莉公寓（Nellie’s Boarding House）走去。可他在头一盏路灯下就被一个脏兮兮的男孩拦住了。这值得注意，因为这男孩是个地球人。关口里地球人不多。
+
+「你上哪儿去了，倒霉蛋拉塞尔？」男孩无礼地问。
+
+格兰特喉咙发干。他知道这意味着什么。认识倒霉蛋拉塞尔的人，若非奉命——奉雷加之命——是不会费神拦他的。
+
+「在沼泽里，」拉塞尔使劲咽着唾沫说。
+
+那小子盯着格兰特手里的潜水服，盯着格兰特的脸，那目光尖锐、穿透、毫不掩饰的好奇，逼得格兰特得用尽全部意志力才能回瞪。那小子忽然消失了。
+
+===Original===
+Grant forced himself not to walk faster. The kid had put the finger on him. It was the first time Relegar had ever done that. Those damned eyes! Relegar must know what Grant had found, and the knowledge that the Uranian knew about the stones made him weak. Relegar was a bad spider.
+
+Grant’s impulse was to run but he forced himself to be steady. Now he didn’t dare go straight to Netse. He went on to Nellie’s place and hammered on the door. “Oh, it’s you. Come on in.” Nellie opened the door. Nellie was a Martian, a century-plant, and nobody knew whether it was he or she or whether it made any difference, but they called it “she” and they called it “Nellie.”
+
+Grant went in. Nellie’s leaves rustled and that queer whispery voice came from her. “Do you want a cot?”
+
+“I’ll have a room this time,” said Grant. “How much?”
+
+“A buck,” said Nellie’s leaves. “Pay now.”
+
+She collected. He took his diving-suit to the room. He didn’t like the smell of cabbage and garlic, and the fumes of chlorine were so strong he nearly choked. A Saturnian must be pickling insects somewhere up on the second floor. He sat down. He was starved but he didn’t want to go outside until he had a chance to figure things out. He thought maybe the first thing to do was to see Netse.
+
+===Chinese===
+格兰特强迫自己不要走快。那小子点了他。这是雷加头一回这么干。那些该死的眼睛！雷加一定知道格兰特找到了什么，而天王星人知晓这批石头的事实让他腿软。雷加是只毒蜘蛛。
+
+格兰特的第一反应是跑，可他强令自己镇定。这下他不敢直接去找涅茨了。他继续走到内莉的店，砰砰敲门。「哦，是你啊。进来吧。」内莉开了门。内莉是个火星人，一株世纪植物，谁也说不清它是男是女、或者这有什么区别，但大家都叫它「她」，叫它「内莉」。
+
+格兰特走进去。内莉的叶子沙沙作响，那种古怪的、气声般的嗓音从她身上传来。「要张折叠床吗？」
+
+「这回我要间房，」格兰特说，「多少钱？」
+
+「一块，」内莉的叶子说，「先付。」
+
+她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
+
+===Original===
+From the sounds he thought the two girls across the hall were getting ready to go out. He lay down on the bed to rest.
+
+At ten o’clock they left, jabbering. It was good to hear Earth-people talk, even if it was French, which he didn’t understand. As soon as the front door closed after the girls he tiptoed across the hall and tried the doorknob. It was locked. He opened it with his skeleton key. The room was dark and he did not turn on a light. He opened the window and dropped softly to the ground in a narrow space between two buildings.
+
+A grating voice said, “Where you going, punk?”
+
+Grant froze. He wanted to run but couldn’t. He turned. Back at the alley, in the light, was a medium-size, solidly built man with black hair and a long scar on his left cheek. Grant wheeled, but stopped short. In front of him, at the street end, was a huge Neptunian. It was ten feet high. Grant shuddered. He didn’t want that thing too close to him with its razor-sharp teeth and its fondness for blood. He walked toward the Earthman.
+
+===Chinese===
+
+从动静听，他对门那两个姑娘正准备出门。他躺到床上歇着。
+
+十点钟她们叽叽喳喳地走了。听见地球人说话真好，哪怕是法语，他听不懂。前门在姑娘们身后一关，他便蹑手蹑脚地穿过走廊，拧了拧门把手。锁着。他用万能钥匙开了门。屋里漆黑，他没开灯。他推开窗，轻轻落到两栋楼之间一条窄缝的地上。
+
+一个粗厉的嗓音说：「上哪儿去，小子？」
+
+格兰特僵住。他想跑，跑不动。他转身。小巷尽头、灯光下，站着一个中等身材、敦实的男人，黑发，左颊一道长疤。格兰特一转身，却又猛地停住。他前方、临街那头，是一个巨大的海王星人（Neptunian）。它足有十英尺高。格兰特打了个寒颤。他可不想让那玩意儿——那剃刀般的利齿和嗜血的性情——靠近自己。他朝那地球人走去。
+
+===Original===
+They took him into a snow-joint over on Chloride Street. The man led, the Neptunian followed. They went down many flights of stairs carved in the solid purple lava and finally into an elevator. They went farther down.
+
+This, then, was Relegar’s headquarters. The Uranian couldn’t stand radiation for any length of time. Out on Uranus they had almost none, and so Venus, with its very heavy clouds that filtered the sunlight, was one of the few planets where a Uranian could live. Even so, the Uranians on Venus, having an instinctive dread of sunlight because sunlight usually meant radiation, preferred to stay underground. Perhaps it was more like their native world that way, for they lived underground even on Uranus.
+
+They got out of the elevator in a rock cavern and walked a hundred feet. They passed two guards and went through a steel door. They were in a big room, dimly lighted by red bulbs. Giant didn’t like the dimness and he didn’t like the smell. He tried to see.
+
+“Here he is,” said the man.
+
+===Chinese===
+
+他们把他带进了氯化物街（Chloride Street）那边的一家雪花馆。男人领路，海王星人殿后。他们沿着一道道在实心紫色熔岩里凿出的楼梯往下走了许多层，最后进了一部电梯。他们继续下行。
+
+那么，这里就是雷加的总部了。天王星人受不了哪怕一小会儿的辐射。天王星上几乎没有辐射，所以金星——凭借厚重的云层过滤阳光——是少数能让天王星人居住的行星之一。即便如此，金星上的天王星人出于对阳光的本能恐惧（阳光通常意味着辐射），更愿待在地下。也许那样更像他们的母星，因为他们在天王星上也是住在地下的。
+
+他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。巨人不喜欢这昏暗，也不喜欢这气味。他努力想看清。
+
+「他就是，」那男人说。
+
+===Original===
+There was an odd bass rambling which Grant recognized as the voice of a Uranian. He shivered. Then there were words, and Grant knew the Uranian, wherever he was—maybe in a different room—was using a modifier to turn his sounds into Earth-language: “Walk closer,” ordered the queer voice. “I want to watch your face.”
+
+It scraped the marrow in his bones, that queer voice. He saw a big tunnel, and at the far end of it, barely discernible in the dim light, was Relegar. Grant stared, chilled. His eyes became used to the queer light, and then he began to make out details. The tunnel was round and big enough so that a man could have walked into it, and at the far end the big Uranian seemed to be standing on his side, with his sixteen huge jointed legs supporting him, half of them on the floor and half on the ceiling. His purple, hairy body was supported in the middle almost as from a web. His two semi-globular eyes, seemingly opaque, were surrounded by six smaller ones. Grant knew the smaller ones could detect infrared, and now he felt his face growing warm and knew they had on infra spot on him.
+
+“What did you find in the swamp?” asked that dissonant voice.
+
+Grant swallowed and licked his lips. “Nothing,” he said finally.
+
+===Chinese===
+
+传来一阵古怪的低音咕噜，格兰特听出那是天王星人的嗓音。他打了个寒颤。然后有了字词，格兰特明白那天王星人——无论他在哪儿，也许在另一间屋——正用一只变声器把自己的声音转成地球语：「走近些，」那古怪的嗓音命令，「我要看清你的脸。」
+
+那古怪的嗓音刮着他的骨髓。他看见一条大隧道，远端在昏光里勉强可辨的，就是雷加。格兰特盯着，发凉。眼睛习惯了这古怪的光，他开始辨清细节。隧道是圆的，大得足够一个人走进去，远端那只巨大的天王星人似乎侧着站立，用十六只巨大的关节腿撑着自己，一半蹬着地、一半蹬着天花板。他紫色多毛的身躯在中部被托住，几乎像挂在蛛网上。他那两只半圆球形、看似不透明的眼睛，周围有六只更小的眼睛。格兰特知道那些小眼能探测红外线，此刻他感到自己的脸发烫，知道他们正把红外聚光灯打在他身上。
+
+「你在沼泽里找到了什么？」那不谐和的嗓音问。
+
+格兰特咽了口唾沫，舔舔嘴唇。「什么也没有，」他终于说。
+
+===Original===
+The great maw of the spider, rimmed in red, opened wide as if the Uranian was yawning. It showed long, curving white fangs. Then Relegar said, “You found stones of the echindul.”
+
+“I have only one,” said Grant, and held it out fearfully.
+
+A curious red began to creep over Relegar’s body. His next words were deadly: “One is no good. You found many. What did you do with them?”
+
+Grant watched the great, gray poison-mandibles lift, and he was terrified. He wanted to speak but he could not.
+
+“You’ve hidden them somewhere,” said the horrible voice. “You intended to go back after them. Well, I am going to let you do that. But I shall be after you. I, in person, shall be on your trail. How will you like that?”
+
+“I—I haven’t got them. I don’t know where they are,” Grant insisted, which, in a manner of speaking, was true.
+
+Relegar’s two big bulbous eyes seemed to grow bigger and bigger, but still the light was reflected only from their surface. Grant took a step backward. Relegar swayed his body toward him, but the legs did not move. “Go get your stones,” he said. “But whenever you do, I’ll be right behind you. And don’t try to go to Aphrodite.”
+
+===Chinese===
+
+蜘蛛那张镶着红边的大嘴大张开来，仿佛天王星人在打哈欠。它露出又长又弯的白色毒牙。然后雷加说：「你找到了埃金杜尔的石头。」
+
+「我只有一颗，」格兰特说，胆战心惊地递出去。
+
+一种古怪的红开始爬上雷加的身体。他下一句话阴森至极：「一颗没用。你找到了许多。你把它们怎么了？」
+
+格兰特看着那对巨大的灰色毒螯抬起，吓得要命。他想说话，却说不出。
+
+「你把它们藏在某处了，」那可怕的声音说。「你打算回去取。好吧，我让你去取。但我会跟着你。我，亲自，会咬着你的踪迹。你怕不怕？」
+
+「我——我没有它们。我不知道它们在哪儿，」格兰特坚持，这话——某种意义上——也是真的。
+
+雷加那两只球状大眼似乎越胀越大，可光仍只从它们表面反射。格兰特退后一步。雷加把身体朝他这边倾了倾，腿却没动。「去拿你的石头吧，」他说，「但无论你何时去取，我都在你身后。还有，别想去阿芙洛狄忒。」
+
+===Original===
+The lights went out. The giant Neptunian was at Grant’s side. Grant felt the leathery skin against his hand. They took him up and kicked him out on the street.
+
+Grant got dazedly to his feet. He had to see Netse the Jovian, quick. Netse would exact a steep price as soon as he found out that Relegar had threatened, but even one-third of the money would be better than nothing. And he knew what it meant to be trailed by Relegar. No being from any planet had ever come back sane from being hunted by Relegar. Most of them didn’t come back.
+
+He stopped at the big jewelry house over on Curium Avenue. He saw that it was now nearly one o’clock in the morning, and of course the jewelry store was closed, but he knew that Netse seldom slept and that the Jovian probably did more business at night than during the day. He pressed the night button and waited.
+
+The square of sidewalk dropped. Grant walked between X-ray scanners and remembered to deposit his heat-gun. He was met by an Earthman who took him up a long escalator. They went into a well-lighted room hung with rich tapestries and golden drapes. The man escorted Grant to a pedestal in the center of the room. The lights went out and it was inky black.
+
+===Chinese===
+
+灯灭了。那海王星人来到格兰特身边。格兰特感到皮革般的皮肤贴上他的手。他们把他架上去，踢到了街上。
+
+格兰特晕头转向地站起来。他得赶紧去见木星星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的 钱 也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
+
+他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
+
+一方块人行道沉了下去。格兰特从X光扫描仪之间走过，记得交存热枪。一个地球人迎上他，带他上一道长自动扶梯。他们进了一间灯光明亮、挂着华美挂毯和金色帷幔的屋子。那人把格兰特领到屋子中央的一只底座前。灯灭了，漆黑一片。
+
+===Original===
+Then suddenly there sprang into sight on the pedestal a transparent dome the size of a small goldfish bowl. It was lighted by ultraviolet from the bottom. In the center of the dome a small golden ball hung by a platinum wire, and on the ball was a tiny butterfly—Netse the Jovian. Netse’s wings moved slowly as he walked around the ball, and the violet light brought out the delicate green luminous tracery in his wings. Grant involuntarily stepped back.
+
+There were whistling words and Grant was aware that they came through a speaker and amplification system. He knew the dome that protected the Jovian was almost indestructible. “You wished to see me?” The wings moved slowly back and forth. Each one had a purple spot in the center like an eye.
+
+Grant gulped. “Yes. I—I have something to show you. I need your help.” He wondered if the purple spots actually were eyes.
+
+“Most people do,” said Netse dryly.
+
+Grant, inordinately ill at ease, fumbled in his watch-pocket. It was incredible that this tiny butterfly that would hardly outweigh a cigarette paper should have the brain to conduct a ramified business such as this one, and it was even more incredible that men and everything else—except perhaps Relegar—would yield to its will. Will, of course, was the key factor. Will was dominant and men obeyed.
+
+===Chinese===
+
+接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
+
+响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
+
+格兰特哽了一下。「是的。我——我有东西要给您看。我需要您的帮助。」他暗自琢磨那些紫斑到底是不是眼睛。
+
+「多数人都需要，」涅茨淡淡地说。
+
+格兰特极不自在地在表袋里摸索。难以置信，这只连一张烟纸都未必压得住的小蝴蝶，竟有头脑经营这样一桩枝蔓庞杂的生意；更难以置信的是，人和其他一切——也许除了雷加——都得向它的意志屈服。意志，当然，是关键。意志至上，人则臣服。
+
+===Original===
+Grant held out the echindul stone. “This is one of a pair,” he said. “I found the other one too.”
+
+“You have just come back from the Red Lava Range,” said the whistling voice. “How many pairs did you find?”
+
+Grant stared at the butterfly. Some thought the Jovians could read minds. Grant wondered. Then he decided to be honest. “Sixteen.”
+
+Netse’s wings quit moving for a minute. “What do you want me to do?”
+
+“I want you to assure me safe passage to your office. I will give you three-fourths of them,” Grant blurted. He had not meant to make an offer like that. He had intended to let Netse ask but the delicacy of his situation hit him abruptly and fully and he was weighed down with sudden desperation.
+
+“How can you find the others?” asked Netse.
+
+“I—” Grant got cautious. “I have provided for that.”
+
+The butterfly fluttered to the top of the dome and hung upside down for a moment. Then the whistling came again. “I am sorry. I do not see where I can be of any assistance.”
+
+Grant was stunned. He held out both hands. “But—”
+
+The lights went out. The Earthman was at his side, leading him out. He was given his heat-gun. “But what—why?—I don’t understand,” Grant said, bewildered.
+
+His escort looked at him, opened his mouth, and showed Grant he was tongueless. He positioned Grant on the square and a moment later Grant was back on the sidewalk.
+
+===Chinese===
+
+格兰特递出那颗埃金杜尔石。「这是一对里的一颗，」他说，「另一颗我也找到了。」
+
+「你刚从红熔岩山脉回来，」尖啸的嗓音说，「你找到了几对？」
+
+格兰特盯着那蝴蝶。有人说木星星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
+
+涅茨的翅膀停了一分钟。「你要我做什么？」
+
+「我要您保证我能安全抵达您的办公室。我把四分之三给您，」格兰特脱口而出。他本不打算开这种条件的。他原想让涅茨先开口，可自己处境之险恶陡然全部压上来，他被一阵突如其来的绝望压得喘不过气。
+
+「你怎么找到其余的？」涅茨问。
+
+「我——」格兰特警觉起来。「我自有安排。」
+
+蝴蝶飞到穹顶顶端，倒挂了片刻。然后尖啸声又起。「很抱歉。我看不出自己能帮上什么忙。」
+
+格兰特如遭雷击。他伸出双手。「可——」
+
+灯灭了。那地球人在他身旁，领他出去。热枪还给了他。「可什么——为什么？——我不明白，」格兰特困惑地说。
+
+那护送者看着他，张开嘴，给格兰特看自己没有舌头。他把格兰特安置在那方块上，片刻后格兰特又回到了人行道上。
+
+===Original===
+Discouragement was on him like a great weight. It deadened him. It smothered him. He paced the streets and eventually found himself before a restaurant. He remembered then that he had not eaten for a long time. He went in and ordered oysters. That was about the only meat you could buy in The Pass and be sure of not eating some sentient being. Then, waiting, he sat in a booth with his head between his hands.
+
+It was apparent they didn’t want him to have any part of his stones—the stones he had spent six months and risked his life for—the stones that meant so much to him and to Beth. They wanted all of his stones. The dirty Shylocks. They weren’t willing to take half, or two-thirds, or three-fourths. They wanted all. They weren’t willing for him to have any part of them. He would have settled for ten percent, which would have been over fifty thousand dollars, but they didn’t offer him ten percent. They offered nothing. They wanted all.
+
+Netse must have been contacted by Relegar and told to keep hands off. That was why Grant had wanted to see Netse first. But he had not dreamed that Netse would refuse him entirely. He had thought it would be merely a matter of the price.
+
+Now what could he do? He didn’t dare let the constrictor have more than three day’s head-start, for the saurian would finish digesting the fish in about five days. That meant Grant would have to start back to the swamp tomorrow. But Relegar’s spies would report every move. The minute he set out, Relegar would be notified. And Relegar would come after him. Grant shuddered. Where his hands touched his face his finger tips were cold.
+
+===Chinese===
+
+泄气像巨石般压在他身上。它让他麻木。它让他窒息。他在街上游荡，最终发现自己停在一家餐馆前。他这才想起自己很久没吃东西了。他走进去，点了牡蛎。这大概是关口里唯一能买到、又能确信吃的不是某种智慧生物的肉。然后，等候之际，他在隔间里双手抱头坐着。
+
+显然他们不想让他留下任何一颗石头——那些他花了六个月、冒死得来的石头——那些对他和贝丝意义重大的石头。他们要他全部的石头。这帮贪婪的夏洛克。他们不愿拿一半，不愿拿三分之二，不愿拿四分之三。他们要全部。他们不愿让他留下任何一颗。他本可以接受百分之十，那也是五万多美元，可他们连百分之十都不给。他们什么都不给。他们要全部。
+
+涅茨一定是被雷加知会过、让他别插手。这正是格兰特想先见涅茨的原因。可他做梦也没想到涅茨会完全拒绝他。他本以为不过是价钱问题。
+
+现在他能怎么办？他不敢让蟒蛇先走超过三天的路，因为这蜥蜴大约五天就能把鱼消化完。这意味着格兰特明天就得动身回沼泽。可雷加的密探会把他每一步动作都报上去。他一出发，雷加就会接到通知。然后雷加会追来。格兰特打了个寒颤。手碰到脸的地方，指尖冰凉。
+
+===Original===
+Relegar would find him. The spider had a locator sense that was infallible. He could set out days later and find Grant unerringly. And how could one fight the Uranian when they met? Relegar’s nervous system was so constructed that he was practically impossible to kill. You could boil him or freeze him without injuring him. Uranians had been boiled alive in prussic acid for forty hours without ill effects. You could cut off legs and even sever the head and they would still live. So what could a man do?
+
+There was only one thing Grant knew. That was to go after the stones. They were his and he would never give them up. They might take the stones away from him, but he would never give them up.
+
+So the next morning he overhauled his suit and patched it. He got fresh oxygen and bought a meager supply of food. He had one more good meal and started out south again with the single stone in his watch-pocket.
+
+It took him seven hours to reach the place where he had left the constrictor. It was gone, of course. How far, he could not know. He took the one telepathic stone from his pocket. He found a spot where he could sit in the open, cross-legged, with his eyes fixed on the stone. From the corner of his eye he saw a brown detached eye on a stalk pop up from the surface of the water, but he paid no attention. He concentrated on the stone.
+
+===Chinese===
+
+雷加会找到他。这蜘蛛有种万无一失的定位感。他可以晚几天出发，照样分毫不差地找到格兰特。而相遇时，人又怎能和天王星人抗衡？雷加的神经系统构造使他几乎无法被杀死。你可以煮他、冻他而不伤他分毫。天王星人曾在氢氰酸里被活煮四十小时而无不良反应。你可以砍掉腿、甚至砍下头，他们仍能活。那么一个人能怎么办？
+
+格兰特只知道一件事。那就是去取石头。石头是他的，他绝不放弃。他们也许会从他手里夺走，但他绝不拱手相让。
+
+于是第二天早上他检修了潜水服，打了补丁。他换了新鲜氧气，买了点少得可怜的食物。他好好吃了一顿，又揣着表袋里那一颗单石动身向南。
+
+他花了七小时才到他留下蟒蛇的地方。它当然走了。走多远，他无从得知。他从口袋里取出那颗传心石。他找了个能露天盘腿坐着、双眼凝视石头的地方。他用余光看见一只长在茎上的褐色独眼从水面冒出来，但他没理会。他全神贯注于那颗石头。
+
+===Original===
+The stone had a fair polish. He looked at its surface and shut out all the normal sounds from his ears. The stone seemed to be in motion on the inside, and presently that motion communicated itself to his mind. He had a picture of a constrictor, lying sleepily in a pool of brown water surrounded by heavy, deep grass that hung over the banks and grew down into the water.
+
+He heard now the distant bellow of a swamp-ox, the buzzing of aquatic bees. Slowly he turned the stone on its edge and revolved it carefully. When the picture was clearest in his mind he picked out an orientation point in the distant mountains. Then, well pleased, he put the stone in his pocket, got into his diving-suit, screwed on the helmet, adjusted the oxygen, and stepped off into the brown water of the swamp.
+
+The bottom here was steep but it was good. It was hard and not more than knee-deep in mud. He traveled carefully, freezing on occasion when huge shadows moved above him. He was in fifty feet of water and he liked that better because it was easier to go unnoticed. He avoided a patch of electric cactus, for the spines would have electrocuted him even through the suit, and he went far around an area of white bull-root, shaped like women’s legs, because he knew the bull-root was always infested with swamp-razors that would cut through the seams of his diving-suit.
+
+===Chinese===
+
+石头抛光得尚可。他凝视它的表面，把所有寻常声响摒除于耳外。石头内里似乎在动，不一会儿那动态传入了他的脑海。他看见一幅画面：一条蟒蛇，昏昏欲睡地卧在一汪褐水里，四周是厚实深密的草，从岸上垂下来、又长进水里。
+
+他听见远处沼泽牛的吼叫、水栖蜂的嗡鸣。他缓缓把石头侧立起来，小心地转动。当脑海里的画面最清晰时，他在远山选定了一个定向点。然后，他满意地把石头放回口袋，套上潜水服，拧上头盔，调好氧气，迈进了沼泽褐色的水里。
+
+这里的底部陡，但不错。硬实，泥只到膝盖以下。他谨慎前行，巨型阴影从头顶移过时便驻足僵立。他在五十英尺深的水里，这反而更合他意，因为不易被发现。他绕开一片电仙人掌，因为它的刺即便隔着潜水服也能把他电死；他还远远绕开一片白牛根区——那东西形状像女人的腿——因为他知道牛根上总是爬满沼泽剃刀鱼，会割穿他潜水服的接缝。
+
+===Original===
+When he came out of the water he found his orientation point and kept going. He came to a wide stretch of water, and with the wind at his back, made fast time by climbing on an island of floating grass and going straight across. This was important. He needed to find the constrictor by the time Relegar started after him.
+
+The spider could travel much faster than Grant for it walked on water where Grant was forced to wade on the bottom. But Relegar would wait a while. He wouldn’t want to be on the surface of Venus any longer than necessary, even for half a million dollars, so he would give Grant plenty of time, since there was no danger of his getting away.
+
+Grant was encouraged by the fact that the constrictor did not appear to be far away. Everything here depended on his reaching the saurian two days ahead of Relegar. Not that he expected to run. That was hopeless. But he did have a partial plan. He thought he knew how to recover the stones and to face the Uranian without being immediately killed. And he hoped for some now unforeseen development that subsequently would help him to get through The Pass.
+
+That last item was a weak point, a very weak point, but there was nothing he could do about it now. He could not wait for a plan. He had to go ahead and trust his own ingenuity to devise a means of getting to Aphrodite later. If he could keep Relegar from going back to The Pass until he himself could get through The Pass, then he would be unmolested, for Relegar was master of The Pass, and no entity of any sort, not even as powerful a one as Netse, would touch any being in whom Relegar was interested unless Relegar himself should order it.
+
+If Grant could get through The Pass and across Division Street he would be safe, for Aphrodite proper was under the jurisdiction of the Planetary Police, and even Relegar respected them.
+
+===Chinese===
+
+他出水后找到定向点，继续前进。他来到一片宽阔的水域，背风，爬上一座浮草岛笔直渡过去，速度很快。这很要紧。他需要在雷加出发之前找到蟒蛇。
+
+蜘蛛能比格兰特快得多，因为它能在水面上走，而格兰特不得不在水底跋涉。但雷加会等一等。他不愿在金星地表多待一秒，哪怕为五十万块也不愿意，所以会给格兰特充裕的时间，反正他跑不掉。
+
+蟒蛇似乎不远，这让格兰特受到鼓舞。这里的一切取决于他能否比雷加早两天抵达蜥蜴处。并不是他打算逃跑。那毫无指望。但他确有半个计划。他觉得自己知道如何取回石头、并且面对天王星人不至于立刻送命。他还盼着眼下无法预见的某种变故，日后能助他穿过关口。
+
+这最后一点是个软肋，极软的软肋，但此刻他无能为力。他不能等一个计划成形。他得先走，相信自己的机智能想出日后抵达阿芙洛狄忒的法子。只要他能在自己穿过关口之前，阻止雷加回到关口，他便可安然无恙——因为雷加是关口的霸主，任何类型的实体，哪怕强大如涅茨，都不会去碰雷加感兴趣的人，除非雷加亲自下令。
+
+只要格兰特能穿过关口、跨过分界街（Division Street），他就安全了，因为阿芙洛狄忒本城归行星警察管辖，连雷加都忌惮他们。
+
+===Original===
+Grant found the constrictor on the second day, lying in a shallow pool with only its dorsal spines showing. Working slowly and carefully and entirely under water, he located the saurian’s head, concealed in a clump of floating grass. The reptile was still in something of a torpor from its meal, and Grant had no difficulty in approaching it through the water and attacking it with the heat-gun on the soft part of the neck below the head.
+
+The first bolt must have gone through and severed its spinal column, but Grant risked destruction from the threshing body long enough to burn the head off entirely. He got out on solid ground and waited until sundown for the monster’s contortions to die. Then he worked fast. The flying scavenger-foxes were already settling on the constrictor’s back and tearing out great chunks of flesh. He went back under water and cut out the saurian’s gizzard with the heat-ray. He dragged it off to one side and tremblingly cut it open with his knife, and he was relieved and exultant when he recovered all fifteen of the stones. The bag had disintegrated, but he put the stones carefully in his pockets.
+
+===Chinese===
+
+第二天格兰特找到了蟒蛇，它卧在一汪浅池里，只露出背脊。他缓慢而小心地、全程在水下行动，找到了藏在浮草丛中的蜥蜴头部。这爬虫饭后仍有些昏沉，格兰特从水中靠近它毫不费力，用热枪击打它头下颈部的柔软处。
+
+第一道热弹想必穿透并切断了它的脊柱，但格兰特冒着被抽打身躯砸死的危险，硬是把整颗头烧了下来。他上到实地，等到日落，等这怪物的挣扎停息。然后他动作飞快。飞行的食腐狐已经落到蟒蛇背上，撕下大块大块的肉。他重新潜入水下，用热射线割下蜥蜴的胃。他把它拖到一旁，哆嗦着用刀剖开，找齐十五颗石头时，他如释重负又欣喜若狂。袋子已经腐烂，他把石头小心地装进口袋。
+
+===Original===
+Then he went back once more. He cut off a piece of the hide two feet square. He took only the outer hide, which was dry and which held the great iridescent scales that formed isotopes after death. From some marsh-bamboo and some wire-vines he formed a shield. By that time it was midnight. He turned his light on the pool where the saurian had been, and shuddered. The water was dull red, and alive with creatures fighting each other to get to the carcass. The surface was covered with flying things, some small, some huge, all fighting, fighting. Life on Venus was an eternal, bloody fight. This slaughter, once started, would go on for weeks, until the fighting creatures in this immediate area of the swamp were exhausted.
+
+Grant snapped off the light as clouds of flying things arose. He started down the neck of dry land and walked all night, going as far as he could without submerging, getting out of range of the holocaust around the dead constrictor. Eventually he came to a lavawood tree. He examined it carefully, then climbed it. He found a crotch in the limbs. He lay down and hung his arms and legs over the limbs, pulled the shield over him, and went to sleep.
+
+From the brilliant, blinding light of the sun even through the clouds, and the vapor arising from the surface of the swamp, he knew it was mid-afternoon when he awoke. He started up, but long habit stopped him almost as soon as he moved. He opened his eyes and was fully awake, listening for the sound that had awakened him. He heard it, a rasping noise like the sound of a knife-blade scraped against the grain of a fresh hog-skin. He looked across the swamp. Less than fifty yards away was Relegar, walking toward him on the water. The sound came from the scraping of his gray poison-mandibles against each other.
+
+===Chinese===
+
+然后他又回去了一趟。他割下一块两英尺见方的皮。他只取外皮，那是干燥的、带着死后会形成同位素的大块虹彩鳞片。他用一些沼泽竹和一些铁丝藤编了一面盾牌。到那时已是半夜。他把灯照向蜥蜴先前所在的池子，一阵战栗。水是暗红的，挤满了互相厮杀着想够到尸体的生物。水面盖满了飞行的东西，有小的，有大的，全都在厮杀、厮杀。金星上的生命是一场永恒的血腥厮杀。这场屠杀一旦开始，就会持续数周，直到沼泽这一带参与厮杀的生物都精疲力竭。
+
+成群的飞行生物腾起，格兰特啪地关了灯。他沿着旱地的狭长地带走去，走了一整夜，尽量不潜水地走远些，远离死蟒周围那场大屠杀。他终于来到一棵熔岩木树前。他仔细检查，然后爬了上去。他在枝杈间找到一个分叉。他躺下，把四肢搭在枝上，把盾牌拉过来盖住自己，睡了。
+
+从即便穿过云层也刺目耀眼的阳光，以及沼泽表面蒸腾的水汽判断，他醒来时知道是午后了。他猛地一坐起，可多年养成的习惯几乎在他刚一动时就制止了他。他睁开眼，彻底清醒，侧耳捕捉那唤醒他的声响。他听见了——一种粗厉的摩擦声，像刀刃逆着刮过新鲜猪皮的声响。他望过沼泽。不到五十码外，是雷加，正踏水朝他走来。那声响来自他灰色毒螯相互摩擦。
+
+===Original===
+Relegar’s mouth, as wide as his body, was open. The two bulbous eyes gleamed like pieces of polished metal. They saw Grant. The spider’s sixteen jointed legs, that held his purple body three feet above the water, moved too fast for Grant to follow them. The Uranian skittered across a hundred feet of water and walked out on the land.
+
+His bone-scraping voice came to Grant in the tree. “I’ll take the stones now.” It was a sinister voice. Grant felt a crawling, instinctive horror as the spider came toward him, its jointed legs moving delicately. “You’ve saved me some trouble by finding them.”
+
+Grant overcame his paralysis and reached for the heat-gun. Relegar saw the motion and stopped. “You can’t hurt me with that heat-projector,” he said. “You might shoot off a leg, but I’d have you half eaten before you could fire a second bolt.”
+
+The knowledge hit Grant with what was almost a shock that there was some way he could get the best of Relegar, otherwise the big spider would not have spoken at all. He well knew that he couldn’t kill Relegar with the heat-gun. He could burn off a leg, yes, but he doubted that the infra-rays would affect the spider’s body at all. He moved a little on the limbs, got a hold on the snake-skin shield, and dropped to the ground.
+
+===Chinese===
+
+雷加那张和身体一样宽的嘴张着。两只球状眼像擦亮的金属片般发亮。它们看见了格兰特。蜘蛛那撑起紫色身子、使之离水三英尺的十六只关节腿，动得格兰特都跟不上。天王星人掠过一百英尺的水面，走上了陆地。
+
+他那刮骨般的嗓音传到树上的格兰特耳中。「我现在就要石头。」这是个阴森的嗓音。蜘蛛朝他逼近，关节腿精巧地移动，格兰特感到一种爬行般本能的恐惧。「你替我找到它们，省了我不少麻烦。」
+
+格兰特克服了瘫软，伸手去够热枪。雷加看见这动作，停下。「你那热射线伤不了我，」他说，「你也许能打断一条腿，但你打第二发之前我就能吃掉你半截。」
+
+一个认知几乎像电击般击中格兰特：他定有某种办法能胜过雷加，否则这大蜘蛛根本不会开口。他清楚热枪杀不死雷加。他能烧断一条腿，是的，但他怀疑红外线对蜘蛛的身体能有多大影响。他在枝上挪了挪，抓住蛇皮盾，跳到地上。
+
+===Original===
+Relegar darted forward to meet him. But ten feet away the spider stopped, and Grant knew he had felt the radiation from the snake-skin. Relegar’s mouth hung open, his white fangs gleaming in the red maw. The two bulbous eyes were suddenly shot with the red fire of anger. Grant did not hesitate. As he landed on the ground he fired a heat-bolt at one of Relegar’s left legs. It smoked. There was an odor of burned hair. The queer material of the leg glowed white for an instant and then burned in two and the bottom part dropped off.
+
+Relegar squealed. His two eyes almost exploded in a rage of red. He wasn’t permanently injured—he would grow a new leg—but he was furious because he dared not come close to the shield. The radiation would paralyze him within a couple of seconds. Grant saw his body sag a little on the corner where the leg had been, and then he had one of those flashes of intuition that every being had to have, to live long in the swamp. He knew how to win this fight. He trained the heat-gun on the second leg on the same side and pressed the trigger. That leg burned in two and Relegar’s body sagged still more.
+
+Grant started on the third one. A feeling of triumph was growing in him. Then Relegar charged.
+
+===Chinese===
+
+雷加窜上前迎他。可十英尺开外蜘蛛停下了，格兰特知道他感受到了蛇皮的辐射。雷加的嘴大张着，白色毒牙在红色的喉腔里闪光。两只球状眼骤然迸出愤怒的红火。格兰特毫不迟疑。他一落地就朝雷加左侧一条腿开了一发热弹。它冒了烟。一股烧焦毛发的气味。那条腿那种奇特的材质白光一闪，随即烧断，下半截掉了下来。
+
+雷加尖叫。两只眼几乎在红色的狂怒中爆炸。他并非永久受伤——他会长出新腿——但他暴怒，因为他不敢靠近那面盾牌。辐射几秒内就能让他瘫痪。格兰特看见他的身体在断腿那一角略略下塌，接着他有了那种直觉的闪念——要在沼泽活久，每个生灵都必须有这种直觉。他知道如何赢下这一仗。他把热枪对准同侧第二条腿，扣下扳机。那条腿烧断了，雷加的身体又塌下去些。
+
+格兰特开始烧第三条。一种胜利感在他胸中生长。然后雷加冲了过来。
+
+===Original===
+Grant hadn’t expected that. There was little he could do but hold the shield frantically before him to try to ward off the fangs and the mandibles.
+
+He had had no idea that the Uranian’s body was so heavy. It seemed to Grant the thing must weigh three or four hundred pounds. It thundered into him and knocked him over as if he had been a straw. The heavy hoofs galloped over him. He was surprised, but he rolled on over and came to his feet, shooting.
+
+He got the fourth and fifth legs this time. Relegar’s body sagged considerably, but the spider, his entire body turning red with rage, spun around and charged again. This time the great mouth was open, the fangs ready, and the mandibles were extended. Grant left himself open until he could feel the spider’s fetid breath in his face, then he flung out his shield.
+
+The sharp fangs struck it. Relegar turned into a tornado of fury for perhaps a second, trying to shake the skin from his teeth. But it was too late. The skin came loose, but the radiation had paralyzed the spider. He sank feebly to the ground with the shield under him. His eyes glared with unutterable malignant hate, but that was all. His muscles were impotent.
+
+Grant stood a few feet away, getting his breath, feeling the trip-hammer in his temple slow down to normal. Then he aimed. The sixth, seventh, and eighth leg burned off. He put the pistol in its holster.
+
+===Chinese===
+
+格兰特没料到这一手。他除了疯狂地把盾牌挡在身前、试图挡开毒牙和毒螯之外，几乎无能为力。
+
+他根本没想到天王星人的身体会这么重。格兰特觉得这玩意儿少说三四百磅。它轰地撞上他，把他像根稻草似的撞翻。沉重的蹄子从他身上踏过。他吃惊，但他顺势一滚站了起来，开火。
+
+这回他打断了第四、第五条腿。雷加的身体明显下塌，可这蜘蛛——整个身子因狂怒变红——旋转着再次冲来。这回大嘴张着，毒牙就位，毒螯伸出。格兰特敞开门户，直到能感到蜘蛛腥臭的气息扑在脸上，才猛地把盾牌甩出去。
+
+锋利的毒牙咬中了它。雷加化作一团风暴般的狂怒，大约有一秒钟，拼命想把蛇皮从牙上甩掉。可太迟了。蛇皮松脱了，但辐射已经瘫痪了蜘蛛。他虚弱地瘫倒在地，盾牌压在身下。他的眼中燃烧着无法言喻的恶毒仇恨，但仅此而已。他的肌肉已无力。
+
+格兰特站在几英尺外喘气，感觉太阳穴里那柄汽锤渐渐缓回正常。然后他瞄准。第六、第七、第八条腿烧断了。他把枪插回枪套。
+
+===Original===
+“I’m not going to try to kill you,” he said. “I suppose that’s impossible anyway, short of cutting you up into small pieces, and I don’t relish that idea. But I’ll leave you the snake-skin. It will have passed the peak of its radioactivity by tomorrow and you can start back for The Pass. But you won’t go back very fast. You’ve got legs on only one side. It’s going to be slow navigating, especially on water. In fact, I think maybe you’ll have to wait until you grow some new legs.”
+
+He patted his pockets filled with half a million dollars’ worth of echindul stones. “Long before that I’ll be in Aphrodite depositing my stones at the First Interplanetary Bank.”
+
+He watched Relegar’s eyes turn dead, cold black, then he screwed on his helmet, adjusted the oxygen, and stepped off into the brown water. He felt rather good, wading through the mud at the bottom of the swamp. He was somewhat astonished that it had fallen to him, a nobody, to be the means of breaking up Relegar’s hold on The Pass. But it was a very satisfactory feeling. He thought about Beth and New Jersey and strawberries with fresh cream. He sighed happily. His luck had changed.
+
+===Chinese===
+
+「我不打算杀你，」他说，「反正那大概也不可能，除非把你切成碎片，我可没兴趣干那事。但蛇皮我留给你。到明天它的放射性就会过峰，你就可以动身回关口了。不过你走不了多快。你只剩一边有腿。这样行进会很慢，尤其是在水上。其实，我想你多半得等到长出些新腿来。」
+
+他拍了拍装满五十万美元埃金杜尔石头的口袋。「早在那之前，我就会到阿芙洛狄忒，把石头存进第一星际银行了。」
+
+他看着雷加的眼睛变成死寂、冰冷的黑，然后拧上头盔，调好氧气，迈进褐色的水里。在沼泽底踩着泥跋涉，他感觉相当不错。落到他这个无名小卒头上、成为打破雷加对关口控制的契机，他有些诧异。但这感觉很惬意。他想着贝丝、新泽西，还有配着鲜奶油的草莓。他幸福地叹了口气。他的运气转了。
+
 ## You Too Can Be a Millionaire / 你也能当百万富翁
 
 ===Original===
@@ -4108,1282 +5148,242 @@ I was exultant. I shook hands with each one of the High-Pocketses as they filed 
 
 「再见，」我说。我很不舍得他走。我锁好厂门——但先切断了所有电源，又找了把铁锨，把哈德森博士的线圈和变压器砸了个稀巴烂。我想明早来上班时，眼里不再有重影。
 
-## The Mischievous Typesetter / 淘气的排字机
+## Day’s Work / 一日之功
 
 ===Original===
-The judge reared back. High-Pockets waited. “In my opinion,” his honor began a little ambiguously, “a linotype operator is very near the bottom of the scale of humanity. There is only one person who stands beneath him. That is the poet.” The judge’s eyes turned full on High-Pockets, all seven gangling feet of him. “You,” the judge said ominously, “are both.”
+Two of the gods had been arguing all morning. A galactic morning, that is—one sixth of the time it took Betelgeuse to complete its orbit around the circumference of a cross-section of the spiral whorl of the sprawling IX Galaxy—some four hundred and twenty thousand years.
 
-High-Pockets waited in dread. He had a premonition that this wasn’t even going to be a nice jail sentence where he could meditate and reflect on his strange power over linotypes. This was going to be the workhouse. The situation was desperate indeed.
+And the fury of the last nova explosion indicated that Mogar, ranking member of the IX Galactic Council, was becoming annoyed over his failure to browbeat Dalen, who had come up from the LIII Constellation Committee only a few eons before.
 
-“You profess to be a barnstormer and a student of mechanical nature.” The judge smiled sarcastically. “I can offer you an unusual opportunity for research. As an old proofreader, I occasionally help out on the Daily News, and it has come to my attention that there is a linotype on the News known as No. 7 that recently has begun to misbehave. Without apparent reason, it has become almost useless.”
+But finally, just before noon, Mogar’s tremendous thought-force thundered at the younger god out of the Lesser Magellanic Cloud and rolled across ninety thought light-years of space to the constellation Bootes, where Dalen was trying to settle a territorial dispute between two solar system deputies who had been involved for eighteen centuries over the jurisdiction of a newly formed binary system.
 
-High-Pockets cringed with the impact of the knowledge that His Honor had once been a proofreader. The traditional enmity between proofreaders and operators, High-Pockets perceived, was about to be judicially resolved. So he cringed. He was very sad.
+Mogar’s thought-force said: “Your theories are preposterous and repellent. No entity in physical shape can ever learn to live a useful life. For one thing, they seldom evolve the quality of infinite age. And records will show that in all the II Supergalaxy no species of biped with an opposed thumb has ever been able to live peacefully with itself. All such species are self-destructive.”
+
+A great rumbling came from the Cloud, accompanied by trillion mile streams of sullen fire, and then Mogar’s thought-force, muttered but still understandable at that distance, came again: “When you have been in the Council long enough to become oriented, you will see that these ideas of yours are nothing but sentiment, and have no place in a council of the gods.”
+
+The energy-nucleus that was Dalen absorbed these thoughts, and at length sent his answer back to the Cloud:
+
+“Sire, your venerable age and your seniority on the Galactic Council cause me to answer you with deep respect, but I find it impossible to agree.”
+
+Mogar’s thought returned like cosmic lightning: “Then you will, I suppose, appeal to the Supergalactic Conference.”
+
+Dalen evaded this trap. His answer swept back across the light-years of the galaxy’s length quietly but strongly:
+
+“Sire, I do not think that is necessary.”
 
 ===Chinese===
-法官身子往后一仰。高袋等着。「依我看，」法官大人略带含糊地开口，「linotype 操作员在人类品级的阶梯上几乎垫底。只有一种人比他还低。那就是诗人。」法官的目光整个罩向高袋——他那七英尺瘦长的身板。「你，」法官不祥地说，「两样都占了。」
+两位神已争执了整整一个上午。所谓银河之晨，是指参宿四绕那庞然的 IX 银河螺旋涡流的横截面周界完成一圈公转所需时间的六分之一——大约四十二万年。
 
-高袋提心吊胆地等着。他有种预感，这回恐怕连个体面的牢狱之灾都捞不着——好歹蹲号子还能静静冥想，琢磨自己对 linotype 的奇怪影响力。这回是要送劳动营。局面实在危急。
+而最近一次新星爆发的狂怒表明，IX 银河理事会的资深成员莫加（Mogar），正因未能压服达伦（Dalen）而恼火；后者不过几个纪（eon）前才从 LIII 星座委员会升上来。
 
-「你自称是巡回鼓动家、机械天性研究者。」法官讥讽地笑笑，「我可以给你一个非同寻常的研究机会。我是个老校对，偶尔在《每日新闻报》（Daily News）帮帮忙，而我注意到该报有一台编号为7号的 linotype，近来开始捣乱了。没有明显的原因，它几乎已经没法用了。」
+但终于，临近正午时分，莫加那磅礴的思维力从小麦哲伦云朝着这位年轻的神轰然击出，越过九十思维光年的虚空，滚向牧夫座（Bootes）；达伦正在那里，试图调停两名恒星系副神之间的一场领土纠纷，他俩为一新形成的双星系统的管辖权已纠缠了十八个世纪。
 
-得知法官大人从前竟是个校对，高袋震得直缩。高袋意识到，校对与操作员之间那传统的世仇，眼看就要由司法来做个了断了。于是他缩了缩。他非常难过。
+莫加的思维力说道：「你的理论荒谬而可憎。任何具有实体形态的生命，都永远学不会过一种有价值的生活。首先，他们极少进化出无限寿长这一品质。而且记录会证明，在整个 II 超星系中，没有一个长着对生拇指的双足物种曾能与自身和平共处。所有这类物种都是自我毁灭的。」
+
+一阵巨大的轰鸣从那片云中传来，伴随着数万亿英里长的阴郁火焰；随后，莫加的思维力——虽是低语，但在那样远的距离上仍可听清——再度传来：「等你在理事会待得足够久、谙熟了规矩，你就会看出你这些念头不过是多愁善感，在众神的理事会中毫无立足之地。」
+
+作为达伦的能量核，他吸纳了这些念头，终于把答复送回了那片云：
+
+「大人，您尊崇的年岁和您在银河理事会的资历，令我怀着深深的敬意作答，但我仍无法苟同。」
+
+莫加的意念如宇宙闪电般返回：「那么，我想你要向超星系会议上诉了。」
+
+达伦避开了这个陷阱。他的答复越过银河长度上的那些光年，平静而有力地传了回去：
+
+「大人，我认为没有那个必要。」
 
 ===Original===
-“Suppose you go up there and try your wizardry on No. 7.” His Honor suggested. “In the meantime, thirty days suspended sentence. If you’re back here before your time is up, it will be sixty days. And if there is drunkenness connected with it,” he said, looking disdainfully at High-Pockets’ red nose, “it will be ninety. Is that clear?”
+And of course it was not necessary. While all the nine gods in the Galactic Council had authority in any part of the galaxy, and even certain rights anywhere in the Milky Way Supergalaxy, in practice each member of the council ruled a particular sphere of the galaxy, and by unwritten law might do anything he wished in that region as long as he did not upset the dynamic balance of neighbor regions.
 
-“Yes, your honor.” High-Pockets mumbled, but he was thinking of other things. He had been sentenced to work at his trade. That meant contact with proofreaders, and High-Pockets bristled. But the bristling subsided rapidly, as High-Pockets, simulating a grateful smile from long habit, realized with a sickly feeling that for perhaps the first time in his long career, a proofreader had had the complete and final word, and High-Pockets did not dare to answer back.…
-
-They spotted High-Pockets coming across the composing-room of the Daily News when they saw a red nose following an eccentric orbit up among the fluorescent lights. High-Pockets didn’t exactly duck the lights. When he came face to face with one, his incredibly tall knees limbered up and he sort of weaved under it.
-
-The union chairman met him with a handshake. “High-Pockets Jones,” he said, grinning, “Dean of Barnstormers and Wizard of the Linotype. I know you from your picture. Can you really make a linotype stand up on its hind legs and talk?”
-
-“Well,” High-Pockets said in a modest, booming voice, “I will admit that’s one of my more difficult stunts.”
+That was where Mogar came in, and why it was necessary to secure his approval before actually beginning the experiment. For Mogar’s ancient seniority on the council and his resultant familiarity with all conditions in the Galaxy of Orion (the IX) had made him a sort of deputy of the Supergalactic Conference, and they had actually given him a temporary appointment as Director of Creation in the IX Galaxy. Temporary, though he had already held it for several ages. The higher gods were very conservative.
 
 ===Chinese===
-「你上那儿去，在7号身上试试你的法术。」法官大人提议，「期间判你三十天、缓刑。你要是在期限到之前又回到这儿，那就是六十天。要是这其中还牵涉酗酒，」他说着，轻蔑地瞥了一眼高袋的红鼻子，「那就是九十天。听清楚没有？」
+这当然没有必要。银河理事会的全部九位神虽对银河任何部分都享有权威，甚至在整个银河超星系的任何地方都拥有某些权利，但实际上一名理事会成员各统治银河中一个特定的领域，而不成文的法则是：只要不打破邻近区域的动态平衡，他在自己的区域内可以为所欲为。
 
-「是，大人。」高袋咕哝着，可他心里在想着别的事。他被判去干自己的本行了。那意味着要和校对打交道，高袋一下炸了毛。可炸毛很快又平息了——出于多年的习惯，高袋堆出一个感激的笑，同时心头泛起一阵虚弱感：在他漫长的职业生涯里，这兴许是头一回，一个校对取得了完全的、最终的决定权，而高袋竟不敢回嘴……
-
-他们在《每日新闻报》排字房里一眼就认出了穿过车间走来的高袋——只见一只红鼻子在日光灯管之间沿一条古怪的轨道移动。高袋倒也不算在躲那些灯。等他和灯管面对面，他那高得离谱的膝盖一软，就那么绕了过去。
-
-工会主席上前跟他握手。「高袋琼斯，」他咧嘴笑着说，「巡回鼓动家之父、linotype 巫师。我见过你的照片。你真能让一台 linotype 后腿着立、开口说话？」
-
-「这个嘛，」高袋用一种谦逊的轰隆嗓音说，「我承认那是我比较难的花样之一。」
+莫加正介入于此，所以真正开始实验之前，必须先取得他的首肯。因为莫加在理事会中古老的资历，以及由此而来的对猎户星系（即 IX）一切状况的熟稔，使他成了超星系会议的一种代理，他们甚至给了他一个临时任命——IX 银河的造物总监。说是临时，他却已连任了好几个世代。更高位的众神十分保守。
 
 ===Original===
-The chairman guffawed, and they steered High-Pockets to the slip-board. “I can put you on a week’s stretch.”
+So it was most desirable to secure Mogar’s approval on any project involving creation, for creation involved the welfare of neighboring regions. But Mogar, long embittered by his own failure to advance beyond the Galactic Council, valued the small eminence his appointment gave him, and had adopted a policy of conservatism as his best means of preserving it. Therefore he could be expected to oppose on principle any experiment the failure or success of which might upset the dynamic balance of the galaxy and throw a shadow on his judgment, and the successes of which could only react favorably to the god who should bring it about.
 
-High-Pockets stopped as if he had walked into a brick wall. “No!” he boomed. “Can’t do it! Haven’t worked five days straight in twenty years.”
+Dalen considered Mogar’s opposition for the century-long space of a galactic heartbeat. This wasn’t a good start for Dalen to make in the council.
 
-“But look, High-Pockets. Look at it this way. You’re an old-time barnstormer, aren’t you?”
+It was well known throughout the entire IV Universe that Mogar was old and crotchety, perhaps even vindictive. Those very weaknesses had long ago cost Mogar a seat in the Supergalactic Conference, but that wasn’t the worst of it. If Mogar had progressed in the usual fashion from the last Beginning, he would by now have had a seat in the mighty Cosmic Chamber.
 
-High-Pockets winced.
-
-“Well,” the chairman said diplomatically, “there’s not as much call for barnstormers as there used to be, but—” he said it quickly—“here’s a new field. It needs a good barnstormer as much as they ever did.”
-
-High-Pockets listened intently.
-
-“This poor guy has to sit on No. 7. That’s the linotype nobody can do anything with. The poor devil had to lay off because she pretty nearly drove him crazy. Now you are the guy who can make a linotype behave.” His voice was persuasive. “Won’t you help this guy out for a few nights?”
+So the situation exhibited still more serious aspects. Mogar, having seen many younger gods pass him in the long climb upward through the several eternities from the last Beginning, consistently delighted in showing younger gods their place, and under the Laws of Hierarchy, a younger god who lost face would be relegated to some quiet Constellation Committee until the next End and reorganization of the Cosmos. Mogar was known to throw obstacles in the way of every young and ambitious god, and then watch them sharply for a chance to catch them off-guard.
 
 ===Chinese===
-主席哈哈大笑，把高袋领到派活板前。「我能给你排一周的班。」
+因此，任何涉及造物的计划，都最宜先求得莫加的同意，因为造物牵涉邻近区域的福祉。但莫加因自己始终无法晋升至银河理事会之上而久怀怨愤，他珍视这一任命带给他的那点微末显赫，并把保守奉为保住它的最佳手段。所以可以料想，凡是其成败可能打破银河动态平衡、从而给他的判断蒙上阴影的实验，他都会出于原则地反对；而这类实验万一成功，好处只会落到促成它的那位神头上。
 
-高袋像撞上了一堵砖墙似的停住。「不行！」他轰隆道，「干不了！我二十年没连续干过五天活了。」
+达伦在相当于银河心跳一个世纪长的间隙里，思量着莫加的反对。对达伦来说，这不是在理事会立足的好开端。
 
-「可你瞧，高袋。你这么想。你是老派的巡回鼓动家，对不对？」
+整个 IV 宇宙都熟知，莫加年老而乖戾，或许还心存报复。正是这些弱点，早早就让莫加丢掉了超星系会议中的一个席位，但这还不是最糟的。倘若莫加自上一个起始以来按常理晋升，他如今早该在威严的宇宙议事厅里占有一席之地了。
 
-高袋一缩。
-
-「这个嘛，」主席圆滑地说，「如今对巡回鼓动家的需求不比从前了，可是——」他赶紧补上——「这儿是个新领域。它对好巡回鼓动家的需要，一点不比过去少。」
-
-高袋专心地听着。
-
-「这可怜虫得坐7号。那台 linotype 谁也拿它没辙。那倒霉蛋只好歇工，因为这机器差点把他逼疯。而你是那个能让 linotype 服帖的人。」他的话很有说服力。「你就帮这哥们顶几个晚上，行不行？」
+如此一来，局势显出更严峻的一面。自上一个起始起的若干永恒之中，莫加眼看许多年轻的神在漫长的攀升之路上越过自己，便一贯以挫年轻神的锐气为乐；而依照阶层法则，一个失了颜面的年轻神会被贬到某个清冷的星座委员会，直到下一次终结与宇宙的重组。众所周知，莫加会给每一个雄心勃勃的年轻神设下障碍，继而紧紧盯住他们，伺机在他们松懈时抓住把柄。
 
 ===Original===
-For twenty years it had been High-Pockets’ unbroken rule not to hire out for more than a day at a time. “Short-term contracts,” he insisted. But now—well, the world was changed. Maybe this was to be the future of barnstorming—taming machines instead of foremen. If so, it meant he still had a place in the world. And to fulfill that destiny he would even accept a whole week’s work. He took off his rain-wrinkled coat with a sigh.
+Dalen knew these things. He had been warned by his friend, the middle-aged god Lennat, who had been one of Mogar’s early victims. Lennat had lost a test of strength with Mogar and had been assigned to the obscure constellation, Tracho, where there had not been even a nova explosion for more eons than Dalen could remember.
 
-He was waiting for time to be called when Arturius Wickware, the linotype machinist on the News, came up to him with short, mincing steps and a scowl that undoubtedly was a habit. “Are you the guy that has such wonderful control over a linotype?” he demanded. He wouldn’t give High-Pockets the satisfaction of looking up at him. He scowled at High-Pockets’ breastbone.
+Dalen considered these things, and he knew what billions of years of inactivity could do to a god’s mind. Even now he felt the lightly restraining touch of Lennat’s thought-force, a little dulled by long disuse. He felt grateful for Lennat’s interest, and yet he had an idea that was more than just that—it was an ideal.
 
-High-Pockets was solemn as he stared over Arturius’ head. “I get along well with them.” He smiled gently then. “Somehow a linotype always does what I want it to do.” He looked down and saw the crowd around him and decided he owed them an explanation. “My theory is that any piece of machinery is electrified by some force that I call personal electricity. I don’t exactly know what that is but it seems to bind the piece of machinery as a whole. I think maybe it’s a negative charge, and I think most men are charged positively with that same force, so that men get along well with machines. Opposite poles attract, you know.”
+Dalen wanted to see a species evolve that could temper intelligence with sentiment.
+
+Dalen’s belief was that intelligence alone, even the unusually high forms developed by certain Arachnids and some Centipods, was not the most pleasing form of life. He believed that sentiment—even though unsupported in logic—had a definite place in the cosmic aim of finally conjunctive symbiosis, because it provided the most comfortable form of relationship, and there no longer was any argument even among the gods that comfort was the Ultimate Aim.
+
+So Dalen wished to give such an entity an opportunity to evolve. He knew there would be definite limitations. For one thing, there could be only two forms: avian or mammalian.
+
+The birds and the mammals were the only two forms that developed a great deal of conjunctive feeling, and so his choice was necessarily limited to them. He preferred avian for its ability to leave a solid surface, but he liked mammalian for its inevitable eagerness to develop an opposed thumb. And the opposed thumb, Dalen believed, was the quickest answer to any sort of technical progress.
+
+Some of the gods held that technical progress was undesirable, that any form of life would more quickly evolve into the abstract forms such as pure energy, thought-force, and so on, if they should lack technical ability. But Dalen saw desirable things in technics, as he saw desirable things in sentiment, and he had been determined for several ages that he would some day put his theory into effect.
 
 ===Chinese===
-整整二十年，高袋从没有过例外的一条铁律：一次受雇绝不超过一天。「短期合同，」他坚持。可如今——唉，世道变了。也许这就是巡回鼓动的未来——驯服机器，而不是驯服工头。若真如此，那就意味着他在世上还有一席之地。而为了完成这使命，他甚至肯接下一整周的活。他叹了口气，脱下那件被雨水泡出皱的外套。
+达伦知道这些。他的朋友、那位中年神伦纳特（Lennat），曾警告过他；伦纳特是莫加早年的一位受害者。伦纳特在与莫加的角力中落败，被发配到那个冷僻的特拉科星座（Tracho），在那里，比达伦所能记清的还要多的纪里，连一次新星爆发都没有过。
 
-他正等着报时，报社的 linotype 机工阿图里乌斯·威克韦尔（Arturius Wickware）迈着细碎刻板的步子走来，眉头那个皱法，无疑是个积习。「你就是那个对 linotype 有着神奇掌控力的人？」他质问。他不肯给高袋那种仰头看他的满足感。他盯着高袋的胸骨皱眉。
+达伦思量着这些，他懂得亿万年的无所事事能对一位神的心智造成什么。即便此刻，他仍能感到伦纳特思维力那轻轻挽留的触碰——因久不使用而略显迟钝。他感激伦纳特的关切，然而他心中有的，不止于此——那是一个理想。
 
-高袋目光越过阿图里乌斯的头顶，神情肃穆。「我跟它们处得来。」随后他温和地笑笑，「不知怎的，linotype 总是按我想的干。」他低头看见周围围了一圈人，觉得该给大家一个解释。「我的理论是，任何一台机器都通着一种电，我称之为『人格电』。我不太清楚那是什么，但它似乎把整台机器维系成一个整体。我想它也许是负电荷，而我觉得大多数人都带同种力的正电荷，所以人跟机器处得来。你知道的，异极相吸。」
+达伦想看到一个物种进化出来，能用情感来调和智慧。
+
+达伦的信念是：单凭智慧，即便某些蛛形类和若干蜈足类发展出了异常高超的形式，也算不上最令人愉悦的生命形态。他相信，情感——尽管在逻辑上无凭无据——在最终走向缔合共生的宇宙目标中确有它的一席之地，因为它提供了最为舒适的关系形式；而舒适乃终极目标这一点，在众神之间早已不再有争议。
+
+所以达伦想给这样的实体一个进化的机会。他清楚会有明确的限制。其一，只能有两种形态：鸟类或哺乳类。
+
+鸟类和哺乳类是仅有的两种能发展出大量缔合情感的形态，因此他的选择必然局限于这二者。他偏爱鸟类，因其能脱离坚实的表面；但他也喜欢哺乳类，因其发展对生拇指的那股不可遏制的劲头。而达伦相信，对生拇指是通向任何技术进步的最快捷径。
+
+有些神认为技术进步并不足取，任何生命形态若缺乏技术能力，反倒会更迅速地进化成纯粹能量、思维力之类的抽象形态。但达伦在技术中看到可取之处，正如他在情感中看到可取之处一样；他已下定决心好几个世代，有朝一日要把自己的理论付诸实践。
 
 ===Original===
-Arturius Wickware sputtered, but now High-Pockets had to go on. “Sometimes a man comes along who happens to be negatively charged, and he can’t handle a piece of machinery at all. But now I—you see this scar in the middle of my forehead—” he removed his faded hat, “I was struck by lightning on a freight train out in Utah, and I think it multiplied my ‘personal’ electricity potential a lot—maybe millions of times—so machinery just *has* to do what I want it to, because it *wants* to do it. You see?”
+Just now Dalen hesitated, not because he was afraid, but from caution stirred by his knowledge of Mogar’s ancient shrewdness. Mogar mistook his hesitation for weakness, and his next thought rolled powerfully and triumphantly from the Magellanic Galaxy, across the intervening vacuum, back to the IX and through its length to Bootes again:
 
-There was an odd silence; then the chairman spoke. “Old No. 7 started acting up when they built the first uranium pile south of town here, but it really went bad when it was hit by lightning that followed down the ventilation pipe two months ago.”
+“Then, perhaps, you will challenge me.”
 
-High-Pockets’ blue eyes opened wide. “Maybe its negative field was reversed by some stray rays from the pile, and then when the lightning hit it, it intensified the field so that the machine is now strongly positive. You know how it is,” he said earnestly. “A body illuminated by ultraviolet light becomes positively charged, and even a hot body becomes positively charged by what they call thermionic emission. Well, that’s okay. A linotype is exactly like a woman. It has a soul—if you know how to reach it.”
+Dalen perceived the note of condescension. He knew that Mogar had challenged many ambitious young gods, and had never lost a test, but still Dalen did not rise to the taunt.
 
-Old Arturius snorted so loudly the electric relay on No. 7 made contact and the heating switch came on with a clatter. “You can work on No. 7 tonight,” he said acidly. “Let’s see if *it’s* got a soul.” He turned on his heel and stamped back to his bench.…
+“No, sire, I am not at this time going to challenge you,” Dalen answered evenly.
+
+Mogar’s guffaw thundered across the intergalactic void.
 
 ===Chinese===
-阿图里乌斯·威克韦尔气得直喷唾沫，可这会儿高袋得继续说下去。「有时候会出现一个人，碰巧带负电，他就完全摆弄不了机器。而我呢——你瞧我额头正中这道疤——」他摘下褪色的帽子，「我在犹他州的一列货车上挨了雷击，我想它把我那『人格』电的电位拔高了许多——也许几百万倍——所以机器*非得*照我说的干，因为它*自己想*那么干。明白吗？」
+此刻达伦迟疑了，并非出于畏惧，而是因深知莫加那历久的老辣而生出的审慎。莫加把他的迟疑当成了软弱，他下一个意念便带着势不可挡的得意，从麦哲伦星系滚滚而出，越过中间的真空，回到 IX，贯穿其长度再度传向牧夫座：
 
-一阵古怪的静默；然后主席开口：「老7号是城里南边建起第一座铀反应堆之后开始犯毛病的，可它真正变坏，是两个月前一道闪电顺着通风管打下来击中它之后。」
+「那么，或许，你要向我挑战。」
 
-高袋蓝色的眼睛睁得大大的。「也许它的负电场被反应堆的杂散射线反转了，然后闪电一击，强化了那个场，使机器如今变成强正电。你知道的，」他诚恳地说，「被紫外线照射的物体会带正电，就连热体也会因所谓的热电子发射带上正电。嗯，这就对了。linotype 跟女人一模一样。它有灵魂——只要你知道怎么触到它。」
+达伦察觉出其中居高临下的意味。他知道莫加向许多雄心勃勃的年轻神发过挑战，从未败过一场，然而达伦仍不为这激将所动。
 
-老阿图里乌斯哼了一声，响得7号上的电气继电器都吸合了，加热开关咔哒一声跳了起来。「今晚你就用7号，」他尖酸地说，「让我看看*它*有没有灵魂。」他一转身，咚咚地走回自己的工作台……
+「不，大人，我此刻并不打算向你挑战。」达伦不卑不亢地答道。
+
+莫加的狂笑轰然滚过星际间的虚空。
 
 ===Original===
-It never occurred to High-Pockets to doubt his success with No. 7. He carefully hung his ten-year-old coat in an empty locker and made sure the pint of bourbon was safely in the inside pocket of the coat. Then he walked into the composing-room and over to No. 7, and stood for a moment looking her over. He frowned. “It’s almost as if she was laying her ears back and getting ready to snarl at me,” he said wonderingly.
+But Dalen had not been elected to the council from the committeeship of the Constellation Hercules for his caution. At once he reached out to the other galaxy with his sensitive perceptory faculties and probed lightly at Mogar’s mind.
 
-“She’ll snarl,” said Arturius at his back. “She’ll *bite*, before the night’s over.”
+Dalen recently had begun to suspect that the elder god had retained some of the lower mind-centers that were distinctly ungodlike. Now was a chance to find out. But almost as soon as Dalen tried, he was chagrined. He touched one of the intricately convoluted hyper-centers, but it was shielded.
 
-High-Pockets tried to look amused. “I’ll have her setting type by herself before lunch time,” he promised.
+That was embarrassing. Mogar would know that he had tried, and by evening every god on the council would know that the newcomer from the LIII Constellation Committee had tried to probe old Mogar’s mind and had failed. But Dalen was not a god to back away from his chosen course.
 
-High-Pockets got the lowest chair in the composing-room, to bring his arms down near the keyboard. His nose was still red and he weaved a little in the chair, but he began to fold in his arms until his hands were over the keyboard.
+He felt that his power was somewhat diminished by the unusual distance, for Mogar was visiting outside his own galaxy today. Dalen channeled his energy through the fifth-dimension space-warp, which offered zero resistance, and in traversing the long parsecs of the galaxy, he gained six years in time before he reached the point in the galaxy nearest Mogar in the Cloud. There he halted and struck suddenly and with all the normal power of his faculties at the depths of Mogar’s mind.
 
-The first take went smoothly. High-Pockets could feel a clash of wills, but he was slow and careful. He set two more takes, and nothing happened, so he began to relax. His third take was a short piece of telegraph copy for the second edition. He put it in the copy holder and then decided to get a drink of water. He ran into some friends and they spent five minutes around the fountain before the foreman came by.
+He hit first the reflexive center, but there he met a solid wall of force, and then, because he could shift his probing lance faster than Mogar could erect shields, he stabbed at what would have been Mogar’s instinctive level. He was astounded to find that, too, protected.
 
 ===Chinese===
-高袋压根没怀疑过自己在7号身上会不成功。他小心翼翼地把那件十年的旧外套挂进一只空储物柜，确认那品脱波本威士忌安稳地待在外套内袋里。然后他走进排字房，走到7号跟前，站着打量了她一会儿。他皱起眉。「简直像是她抿着耳朵、准备冲我龇牙，」他惊奇地说。
+但达伦当年能从武仙座（Constellation Hercules）的委员之职被选入理事会，靠的并不是审慎。他当即用自己敏锐的感知官能探向另一个星系，轻轻探查莫加的心智。
 
-「她是要龇牙，」阿图里乌斯在他身后说，「没等天亮她还要*咬人*呢。」
+近来达伦开始怀疑，这位老神保留了一些低层心智中枢——那些分明不合神格的东西。眼下正是一个查证的时机。可几乎在达伦一试的当口，他便懊恼了：他触到了一个盘曲精密的超级中枢，但它被屏蔽着。
 
-高袋勉强挤出一丝好笑的神情。「午饭前我就让她自己排字了，」他许诺。
+这很尴尬。莫加会知道他试过；到傍晚，理事会上的每一位神都会知道，这个从 LIII 星座委员会来的新丁，竟试图探查老莫加的心智，而且失败了。但达伦不是那种会从自己选定的道路上退缩的神。
 
-高袋在排字房里找了把最矮的椅子，好让胳膊垂到键盘附近。他的鼻子还是红的，在椅子里有点摇晃，但他开始把双臂折叠起来，让手悬在键盘上方。
+他感到自己的力量因那异常的距离而有所削减，因为莫加今日正在他自己的星系之外做客。达伦把能量导入五维空间翘曲——它几乎不产生阻力——在穿越银河漫长的秒差距时，他赢得了六年的时间，才抵达银河中离云中莫加最近的那一点。他在那里停住，骤然以全部常态官能之力，直击莫加心智的深处。
 
-第一 take 排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两 take，什么也没发生，于是他开始放松。第三 take 是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
+他先击中反射中枢，可在那里他撞上一堵坚实的力墙；随即，由于他能挪动探刺的速度快过莫加竖起护盾的速度，他直刺向本应是莫加本能层次的地方。他大为震惊地发现，那里同样有防护。
 
 ===Original===
-High-Pockets went back to the machine. He sat down and got his arms tucked in, then reached for a slug with his name on it and started to put it in the stick. Then he frowned and rang the bell for the machinist.
+Dalen had expected to find the lower centers unguarded, because it required untold trillions of macro-ergs of energy to erect a single shield, and Mogar would spend centuries replenishing that energy from atomic dissolution. But also because attempting to probe an elder god’s mind was an audacious thing, and Dalen had not expected Mogar would anticipate it.
 
-“Somebody’s playing tricks on me,” he said. “Who’s been working here?”
+But Mogar had, and was taking no chance. Dalen did not hesitate. He had committed himself, so he stabbed again, and this time with tremendous power. He funneled his probing force through the spiral timewarp of the sixth dimension, to give it infinitely compounded power, and with all this inconceivable kinetic momentum he stabbed repeatedly at successively lower layers of the elder’s mind, far past the instinctive and even into the inanimate—but without success.
 
-“Nobody but you,” Arturius said nastily.
-
-High-Pockets licked his lips. “I’d swear I didn’t set this take.” But Arturius looked intensely satisfied and went away. Thoughtfully High-Pockets took the type out of the stick and put his take slug on it and went to the dump. When he sat down again he shook his head and rubbed his eyes before he went to work. “No. 7 musta set that take herself,” he muttered, “but that’s not according to union rules.” He said it without actually believing it.
-
-He got along all right until nearly lunch time. By then, he was dry again, and he got a long take of the next day’s editorial and stuck it in the copy board, then went to the fountain, and finally decided to go to the washroom and smoke a cigarette.
-
-When he got back to the machine he picked up a take slug and pulled back the slug-stacker—and then he froze tight.
+By now he was ashamed. The newcomer was now only a smart aleck. But Dalen had not finished. How the elder god at his age could endure the awful energy-drain of completely shielding himself was more than Dalen could understand. What Dalen did understand by now was that Mogar definitely would not allow anyone to penetrate his mind.
 
 ===Chinese===
-高袋回到机器前。他坐下，把双臂收拢，伸手去拿一只有自己名字的铅条，准备塞进排字手托。然后他皱起眉，按铃叫机工。
+达伦本以为低层中枢是不设防的，因为竖起一道护盾需要数不清的数万亿宏尔格能量，而莫加要从原子分解中重新积聚那些能量，得花上好几个世纪。再者，试图探查一位老神的心智是胆大妄为之举，达伦没料到莫加会料到这一手。
 
-「有人在捉弄我，」他说，「谁在这儿干过活？」
+可莫加偏偏料到了，而且不留丝毫侥幸。达伦没有迟疑。他已毫无退路，于是再度刺出，这一次倾尽全力。他把探刺之力导入第六维度的螺旋时间翘曲，赋予它无限倍增的威力，借着这股难以想象的动能动量，他接连刺向老神心智中越来越低的层次，越过本能层，直入乃至无生机层——却毫无所成。
 
-「除了你没别人，」阿图里乌斯恶声恶气地说。
-
-高袋舔了舔嘴唇。「我敢发誓这一 take 不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的 take 铅条，送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那 take，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
-
-他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一 take 长长的明日社论，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
-
-等他回到机器前，他拿起一 take 铅条，拉开堆条器——然后整个人僵住了。
+此刻他已羞愧。这个新丁如今不过是个自作聪明的毛头神。但达伦没有收手。这位老神到了这般年纪，怎能承受完全自我屏蔽所带来的骇人能量耗竭，达伦百思不得其解。而达伦如今确实明白的是：莫加绝不容许任何人渗透他的心智。
 
 ===Original===
-High-Pockets looked a little scared. He licked his lips and took the stick out of the machine. It was a long take, about ten inches of type. He laid it across his knees and compared it with the copy. It checked. He read it over upside down. Not a single error.
+That was a shock as Dalen realized the implications. Why should a god shield his mind-centers at such a frightful cost of energy? There could be but one answer, and it frightened Dalen a little. It meant that Mogar *did* have disjunctive thoughts and perhaps even feelings. It meant that even if Mogar should withdraw his opposition nominally, he would be glad to see the experiment fail, and he might even help it to fail.
 
-“Well, *I* didn’t set it, anyway,” he muttered. “I couldn’t *possibly* set an okay proof, the way *I* feel.”
+That would be a vicious handicap for Dalen. The evolution of a race was subject to many perils; evolving a particular species was a hothouse sort of process that would take several billion years and much careful nurturing. If another god should be opposed, he could destroy the entire experiment, for instance, by dropping a spore of some malignant virus into the midst of the species—a virus for which the race would be unprepared and against which it would have no resistance. That was only one of infinite ways to eliminate an undesirable species.
 
-Somewhat resignedly he took the type to the dump.
+So now it was obvious to Dalen that his only recourse was to break down the barriers to Mogar’s mind. He had not intended this, but Mogar was forcing it. If he did break through the shields, then Mogar himself would be relegated, for the entire supergalaxy would know it instantly.
 
-The dump-man looked at him. “Turning ’em out pretty fast. Whatta you think this is, a piecework town?”
+So now Dalen, having unintentionally worked himself into a spot where it was relegation for one or the other, gathered his energy. There was one way in which he felt positive that he could break through Mogar’s protection, even at this great distance. This was by way of the ninth-dimension elliptical spiral. Dalen had never used it, for it was prohibited to any god below the council, but if he could manipulate it into operation he could combine it with the sixth and his infinitely compounded power would be also infinitely squared.
 
-High-Pockets looked chastened, but said nothing.
-
-He went to the copy desk. There was nothing now but want ads. He got a take and then he had a bright idea. He put the want ads on the copy board and went for a drink of water. He was dry again, anyway. He took plenty of time, and then came back and confidently picked up a take slug.
-
-But he got a jolt when he looked at the stick. It was empty.
-
-High-Pockets nodded wisely. “So it doesn’t like want ads any better than anybody else,” he said to himself. “Now, that’s a dirty shame.”
+There was one drawback. According to Dalen’s calculations, a combination of the sixth and the ninth would require an output on Dalen’s part of power to the extent of something like 8.4 times ten to the twentieth power macro-ergs-and that would be Dalen’s last effort. He would have to rest for a while after that. If it didn’t succeed, he reflected, there would be eternities to rest.
 
 ===Chinese===
-高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一 take 长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
+达伦一旦想清其中含义，便是一惊。一位神为何要付出如此骇人的能量代价来屏蔽自己的心智中枢？答案只能有一个，而这让达伦略感惶恐。这意味着莫加*确实*怀有离经叛道的念头，甚至可能是情感。这意味着即便莫加名义上撤回反对，他也会乐见实验失败，甚至可能暗中推一把让它失败。
 
-「反正不是*我*排的，」他嘟囔，「凭*我*现在的感觉，*根本*不可能排出一份无误的校样。」
+对达伦而言，这将是恶毒的掣肘。一个种族的进化要历经重重劫难；培育某一特定物种，是一种温室般的过程，需要几十亿年的光阴和大量悉心的呵护。若有另一位神从中作对，他能毁掉整个实验——比方说，往物种中间投落一粒某种恶性病毒的孢子，一种该种族全无防备、无从抵抗的病毒。那不过是铲除一个不受欢迎物种的无数手段之一。
 
-他无可奈何地把活字送到活版台。
+所以此刻达伦很清楚，他唯一的退路就是攻破莫加心智的屏障。他本无意如此，是莫加逼他走到这一步。倘若他真突破了护盾，那么被贬谪的将是莫加自己，因为整个超星系会立刻知晓。
 
-活版台的人看他。「出活挺快啊。你以为这是哪儿，计件镇？」
+于是，在不经意间把自己逼到了「不是他被贬就是我被贬」的境地之后，达伦敛聚起自己的能量。有一种途径，他有把握能借此突破莫加的防护，哪怕相隔如此遥远。那便是借道第九维度的椭圆螺旋。达伦从未用过它，因为理事会以下的神一律禁用；但只要他能驾驭它运转起来，便可将它与第六维度结合，而他那已无限倍增的威力，将再被无限地平方一次。
 
-高袋一脸受教的样子，但没吭声。
-
-他走到稿台前。眼下除了分类广告什么也没有。他领了一 take，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一 take 铅条。
-
-可他一看手托，就吓了一跳。手托是空的。
-
-高袋煞有介事地点点头。「敢情它也不比旁人更喜欢分类广告，」他自言自语，「这可真不像话。」
+却有一个弊端。依达伦的计算，第六与第九的结合，要求他输出大约 8.4 乘以十的二十次方宏尔格的能量——而这将是达伦的最后一击。此后他不得不歇上一阵。他寻思，倘若不成，反正有的是永恒可以歇息。
 
 ===Original===
-He got all folded in and started to operate. But at the first letter he touched, the keyboard belt broke. He called Arturius and had it fixed, and tried again. The mats jammed up in the chute.
+He concentrated his energy facilities and spiraled them to full power, sucking the last quantum of pure energy from every available atom, even stripping binding energy, and poured it all into his utilization of the two dimensions. Dalen was a young god and a strong god, and it was utterly inconceivable that any god could stand up against that enormous combination of power.
 
-He cleaned them out and then started carefully hitting one letter at a time. But the very first one came to the star wheel, and rang the bell again. “Star wheel spring is loose,” he said. “She won’t bring the mats down.”
+By now the entire IV Universe knew that he and Mogar were fighting it out. Tightness pervaded Dalen’s thought-force which was flung out along the edge of the galaxy. The mighty power of the two dimensions swirled together and lashed out across the interstellar void, gathering momentum as it traveled in ever-increasing spurts.
 
-Arturius looked at him with a scowl that bore the heavy responsibility of the entire world, and then without a word sat down to fix it. He stood by while High-Pockets tried again. The line finally was filled and High-Pockets sent it in and started on the second line.
+Perhaps the very first tongue of this energy touched Mogar, when unexpectedly his chuckle—a little forced, it seemed to Dalen—rolled back across the void. He said, as if amused:
 
-“Wait a minute,” said Arturius. “You didn’t get a slug.” He opened the vise. “Short-line stop is out of adjustment,” he growled. “What’s the matter with this machine, anyway?”
+“Where do you propose to hold this experiment?”
 
-High-Pockets looked worried. “Maybe she don’t like want ads,” he said. “Maybe I better set this take somewhere else.”
-
-Arturius grunted. High-Pockets went to No. 8. He set the want ads with one eye on No. 7. He was quite sober now.
+Dalen relaxed gratefully and allowed the controls to ease from his mind-centers. So Mogar had enough. Mogar had backed down. Only an old god of long seniority could do that without losing face, and also, Dalen understood, that was Mogar’s only way out. Dalen knew now that he would have broken through, and in a way he wished he had. It would have eliminated Mogar’s future unofficial opposition. But Mogar had chosen to break the deadlock, and that was Mogar’s right, so Dalen accepted the gesture.
 
 ===Chinese===
-他把双臂收拢好，开始操作。可他碰的第一个字母，键盘皮带就断了。他叫来阿图里乌斯修好，又试。字模卡在滑道里了。
+他凝拢自己的能量官能，将其盘旋升至全功率，从每一个可用的原子中榨取最后一量子纯能，乃至剥离束缚能，把这一切尽数倾入对那两个维度的运用之中。达伦是一位年轻的神，也是一位强健的神，任何神竟能扛住那股庞大合力，都是全然不可想象的。
 
-他清理干净，然后小心地一次只按一个字母。可头一个就到了星轮处，又响了铃。「星轮弹簧松了，」他说，「它带不下字模。」
+此时整个 IV 宇宙都已知晓，他和莫加正在一决高下。达伦沿银河边缘抛出的思维力弥漫着一股紧绷。两个维度的磅礴之力交汇旋转，抽打着掠过星际间的虚空，随着一浪高过一浪的喷涌前行，动量愈聚愈大。
 
-阿图里乌斯朝他皱着眉，那神情仿佛肩负着整个世界的重任，然后一言不发地坐下修。他站在一旁看高袋再试。一行终于填满，高袋把它送进去，开始排第二行。
+也许正是这股能量最初的一缕触及了莫加，出乎意料地，他的轻笑——在达伦听来略带勉强——从虚空那头滚了回来。他仿佛被逗乐了似的说道：
 
-「等一下，」阿图里乌斯说，「你没出铅条。」他打开紧版钳。「短行止挡失灵了，」他咆哮，「这机器到底怎么回事？」
+「你打算在哪里做这个实验？」
 
-高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这 take。」
-
-阿图里乌斯哼了一声。高袋去了8号。他一边排分类广告，一边拿一只眼睛盯着7号。这会儿他相当清醒。
+达伦如释重负地松弛下来，任凭操控之力从他的心智中枢缓缓卸去。原来莫加受够了。莫加服软了。只有一位资历深厚的老神才能如此而不失颜面；而且达伦明白，那也是莫加唯一的退路。达伦此刻知道，自己本是可以攻破的，在某种程度上他甚至希望自己当初真那么做了——那就能免除莫加日后非官方的作梗。但莫加选择了打破僵局，那是莫加的权利，于是达伦接受了这一姿态。
 
 ===Original===
-The copy-cutter wasn’t looking when High-Pockets got back to the desk, and High-Pockets did something he’d never done before in his life. He “worked the hook”—instead of taking want ads, he very quietly took a piece of minion, and then looked around guiltily to see if anybody noticed.
+“I intend to develop a new solar system, to be known as the XXXVI, out on the fringe of the galaxy, and attached for administrative purposes to my home Constellation Hercules. I will choose one of those planets, sire, to be populated.”
 
-He wound his way back to No. 7 and got all set. Arturius was gone. High-Pockets by now realized that he was up against worthy opposition. If he *had* reached No. 7’s soul, he had stirred it the wrong way. From now on he would be extremely careful.
+Mogar snorted so loudly it could be heard in the VIII Galaxy. “It will take you two billion years to get a biped. I say give the planet a shower of germanium isotope rays and everything but insects will kill themselves off quickly. Then in a few million years you will have an insect civilization to be proud of.”
 
-Things went all right until after the cast. The line went up to transfer—and there it stuck. High-Pockets sighed and rang the bell. Arturius came, but the scowl on his face was diluted with self-satisfaction.
+But Dalen was firm in his answer. “No, sire. I believe the opposed-thumb biped may prove to be a very desirable life-form. This planet will be only one of ten quadrillion in the Milky Way Supergalaxy. I think it is not too extravagant to use it as an experiment. It is under the jurisdiction of my home constellation, sire,” he said pointedly.
 
-He started to lock the spaceband lever, but when he touched the latch, the spaceband lever went over with a crash and the line of mats spilled out in the intermediate channel.
+Now Mogar grumbled, and a billion cubic parsecs of cosmic dust exploded before his ire and streamed into the vacuum of intergalactial space. “Very well, then. I withdraw my opposition. But you will see that I am right, and at next week’s meeting I shall expect a report from you on the outcome.”
 
-High-Pockets sighed noisily and got up. Arturius was using some uncomplimentary language, and the gleam of satisfaction was all in High-Pockets’ eyes now.
+“Yes, sire,” Dalen said respectfully. He turned in the space between two stars, and began traveling back toward Hercules. He felt now the astonishment in the minds of Lennat and the seven members of the council. Yes, Dalen was audacious. He was young and perhaps impetuous, to brave the wrath of a god like Mogar. Dalen knew now that the other members of the council felt as he did, that Mogar would go to any length to prevent Dalen’s success with the experiment.
 
 ===Chinese===
-高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一 take minion 字号的稿子，然后心虚地四下张望，看有没有人注意到。
+「我打算在银河的边缘开发一个新的恒星系，定名为 XXXVI，出于行政上的归属，挂在我家乡的武仙座名下。我将从那些行星里挑一颗，大人，用来繁衍生命。」
 
-他绕来绕去回到7号前，准备就绪。阿图里乌斯不在。高袋这会儿意识到，他遇上了旗鼓相当的对手。如果他*确实*触到了7号的灵魂，那也是把她惹毛了。从今往后他得格外小心。
+莫加鼻子里重重一哼，响得连 VIII 银河都听得见。「要弄出一个双足生物，得花你二十亿年。我说不如给那行星来一阵锗同位素射线雨，除昆虫以外的一切都会迅速自取灭亡。那么几百万年后，你就会有一个引以为傲的昆虫文明了。」
 
-事情一直顺利，直到浇铸之后。那一行升上去准备转送——然后卡住了。高袋叹口气，按响铃。阿图里乌斯来了，但他脸上的怒气被一丝自得稀释了。
+但达伦的回答毫不动摇。「不，大人。我相信长着对生拇指的双足生物，或许会证明是一种颇可取的生命形态。这颗行星不过是银河超星系十万亿行星中的一颗。我认为把它拿来做实验，并不算太过奢侈。它在我家乡星座的管辖之下，大人。」他有意地点了一句。
 
-他开始去锁隔空铅杆，可他一碰卡扣，隔空铅杆就哐当一声翻了过去，那一行字模全撒进了中间通道。
+这下莫加嘟囔起来，十亿立方秒差距的宇宙尘埃在他的怒火前炸开，涌进星际空间的真空。「那好。我撤回我的反对。但你会看到我是对的，下周的会议上，我等着你交一份结果报告上来。」
 
-高袋大声叹气，站起身。阿图里乌斯正说着一些不中听的话，而这会儿满意的光芒全在高袋眼里。
+「是，大人。」达伦恭敬地说。他在两颗恒星之间的太空中转过身，开始朝武仙座返航。此刻他感到了伦纳特和理事会其余七位神心中的惊愕。是的，达伦是胆大包天的。他年轻，也许还鲁莽，竟敢触怒莫加那样的一位神。达伦如今知道，理事会其余成员都和他想法一致：莫加会不择手段地阻挠达伦的实验成功。
 
 ===Original===
-They picked up the mats, and Arturius pulled out the clutch lever to let the machine finish its revolution. But it stuck on ejection. The clutch grabbed and chattered. He threw the clutch lever in and went around behind. He backed the machine by hand and hammered with the ejector lever. The slug wouldn’t come out.
+Dalen resolved more firmly that it should succeed, but it was a heavy load that he bore as he made arrangements for two stars to meet in the outer void of the IX Galaxy. His realization of the difficulties ahead was lightened by only one thought: If he could create the race he wanted, he would be very proud. Even without Mogar’s opposition, the odds were heavy against him. The gods did not like to see their precedents broken.
 
-He came back, looked at the knife, looked at the ejector blade, examined the mouthpiece. “This mill is nuts,” he said in his sourest tone, and added some explanatory remarks that verged on redundancy. He held up the ejector lug while High-Pockets pulled the clutch lever and let the machine go on over.
+But the one thought lightened Dalen’s mind: if he should succeed, he would be very proud. No doubt it would mean his elevation to the Supergalactic Conference and perhaps even to the Dioclave. So Dalen’s mind-force was busy with ideas and plans. In fact, he realized a little wryly, he was almost exuberant. He had even selected a name for his experimental species. He would call it “Man,” and by this time next week the entire Supergalaxy would know whether an opposed-thumb biped could be a desirable entity.
 
-Arturius had to loosen the mold-cap to get the slug out. Then he stood back for High-Pockets to sit down. But by this time High-Pockets had awakened. He looked hard at the copy and whispered to himself, “Oh-oh, no wonder. We’ve got society. Don’t blame her.” He told Arturius he had to get a drink. When he came back, Arturius was gone, and very quietly High-Pockets went over to No. 8 and set the type.
-
-His next take was a nice piece of telegraph on green copy paper. “She ought to like this.” High-Pockets thought, but his face had a wondering look.
+This was a good day’s work.
 
 ===Chinese===
-他们把字模捡起来，阿图里乌斯拉出离合器杆，让机器走完这一圈。可它在顶出位置卡住了。离合器咬合着嗒嗒作响。他把离合器杆推回去，绕到后面。他手动倒转机器，用顶出杆敲打。铅条就是不出来。
+达伦更坚定地决心要让实验成功，但在安排两颗恒星于 IX 银河外层虚空相会之际，他肩上的担子沉甸甸的。唯独一个念头，减轻了他对前路艰难的忧虑：只要他能创造出自己想要的种族，他将无比自豪。即便没有莫加的反对，胜算也对他极为不利。众神并不喜欢看到自己的成规被打破。
 
-他回到前面，看了看切刀，看了看顶出片，检查了铸口。「这破玩意儿疯了，」他用最酸的腔调说，又加了几句近乎重复的解释性咒骂。他托住顶出凸耳，让高袋拉离合器杆，让机器走过这一圈。
+但正是这一个念头，让达伦的心境轻快起来：倘若成功，他将无比自豪。毫无疑问，那将意味着他晋升超星系会议，甚至有可能升入迪奥克莱夫（Dioclave）。于是达伦的心智之力忙于种种构想与计划。事实上，他带着一丝自嘲地意识到，自己几乎是兴高采烈了。他甚至已为自己的实验物种选好了名字。他要把它叫作「人类」，而到下周这个时候，整个超星系都会知道，一个长着对生拇指的双足生物，究竟能否成为一种可取的实体。
 
-阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。咱们这儿有姑娘家。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
-
-他下一 take 是印在绿色稿纸上的一 take 漂亮的电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
-
-===Original===
-He put the copy in the holder and got ready to massage the keyboard. But he’d just got his arms folded up and his fingers stretched out when the mats began to drop into the assembling elevator. They dropped with perfect timing. The assembling elevator filled and High-Pockets’ eyes began to gleam. “She’ll have to wait for me to send the line in,” he thought. But old No. 7 wouldn’t be denied. The elevator went up, the line went in, the elevator came down, and mats started dropping again. High-Pockets got up and went to a window. He leaned out and breathed the crisp night air.
-
-When he got back the take was finished.
-
-He got the second take of the same story and went back to the machine. He put the take in the copy holder and then, out of habit, he looked at the stick. It was already half full of type. He was almost afraid to compare it with his copy, but he did.
-
-After he checked it, he got up and went to the locker room. Nobody else was there. He pulled the pint bottle out of his coal pocket and without hesitation violated another strict office rule—he took a good, long, healthy drink of bourbon.
-
-He wiped his lips and came back. No. 7 was still running over. He looked at the type. There was a guideline that said “Third Add—Nazi Werewolves.” High-Pockets turned on his heel and went back to the locker room. This time he had two drinks, and when he finished he weaved a little more.
-
-“Monkeying with souls,” he muttered, “is dangerous business.”
-
-===Chinese===
-他把稿子放进稿夹，准备给键盘做「按摩」。可他双臂才折好、手指才伸开，字模就开始落进集模升降机了。它们落得严丝合缝。集模升降机装满了，高袋的眼睛开始发亮。「她总得等我送行进去，」他想。可老7号不肯善罢甘休。升降机升上去，一行送进去，升降机降下来，字模又开始落。高袋起身走到一扇窗前。他探出身子，呼吸夜里的清冽空气。
-
-等他回来，这 take 已经排完了。
-
-他拿了同一报道的第二 take，回到机器前。他把 take 放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
-
-核对完之后，他起身去了更衣室。没别人在。他从煤袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
-
-他抹抹嘴回来。7号还在运转。他看了看活字。有一条导语写着「第三续——纳粹狼人」。高袋转身就回了更衣室。这回他喝了两口，喝完之后晃得更厉害了。
-
-「摆弄灵魂，」他嘟囔，「是危险的营生。」
-
-===Original===
-He was thankful the story had only three takes. First he thought he would dump the third take in the metal pot, but when he picked it up it was so hot that even he, with calloused fingertips from handling hot slugs for twenty years, couldn’t hold it. So he dumped both takes and turned off the motor, then went to lunch.
-
-That is, he borrowed a dollar from the chairman and started for the restaurant. But he passed a saloon on the way, and decided he was more in need of a drink.
-
-When he got back he had a little trouble with the fluorescent lights. They weaved when he weaved, and it took some rather delicate navigation to beat them to the punch. It was fortunate that the light tubes were fixed securely in their sockets, and fortunate that the foreman had gone into the office to check the time cards.
-
-When High-Pockets got back to the copy desk, he was pretty fuzzy around the edges. He looked over his first take as soon as he got behind the desk. Then he gave a relieved sigh. This was Editorial. No. 7 wouldn’t be so fussy—he hoped.
-
-===Chinese===
-他庆幸这则报道只有三 take。起初他想把第三 take 倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两 take 都倒了，关掉马达，去吃午饭。
-
-说是吃午饭，其实就是从主席那儿借了一块钱，往餐馆走。可他路上经过一家酒馆，决定自己更需要喝一杯。
-
-等他回来，他在日光灯上出了点小麻烦。他晃它们也晃，得费点精巧的航行术才能抢到它们前头。幸好灯管牢牢固定在灯座里，也幸好工头已经进办公室查工时卡了。
-
-高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一 take。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
-
-===Original===
-He got four paragraphs through before he ran into trouble. Then some mats jammed up at the top of the assembler entrance cover. High-Pockets started to ring the bell, but decided not to. He could dig it out himself. He’d had enough trouble with Arturius for one night.
-
-He opened the entrance cover, and a hundred mats fell down over his arm and onto the keyboard with an ominous tinkle. Their weight depressed some twenty keys, and the power drive immediately began to function, and the mats from those twenty channels dropped in twenty curving streams on the keyboard, which depressed still more keys and made more mats drop, and in about two minutes No. 7 had poured fifteen hundred mats into High-Pockets’ lap.
-
-He did one thing before he rang the bell. He brushed the mats off the copy holder and looked at the rest of the paragraph. It ended, “—and the blame for Pearl Harbor thus lay at the door of the White House.”
-
-High-Pockets got up, shedding mats by the hundreds. Arturius came, looking as if he were about to detonate. Half the operators in the shop were there to enjoy the fact that at least there was one man who wasn’t afraid to have trouble with No. 7.
-
-Somebody chuckled and said. “Get a basket,” but High-Pockets knew it wasn’t meant for him and nobly disdained a reply. He was muttering to himself, “I’ve heard these machines called a lot of things in my time, but this is the first one I ever saw that could justifiably be called a Republican.”
-
-===Chinese===
-他排了四段才碰上麻烦。一些字模卡在集模入口盖的顶端。高袋想按铃，但决定不按。他自己能掏出来。他这一晚跟阿图里乌斯的麻烦已经够多了。
-
-他打开入口盖，一百只字模带着不祥的叮当声落在他胳膊上、又落到键盘上。它们的重量压下了大约二十个键，动力驱动立刻启动，那二十个通道里的字模便以二十股弧形水流落到键盘上，又压下更多的键、让更多字模落下，约莫两分钟，7号已经把一千五百只字模倾泻到了高袋腿上。
-
-按铃之前他做了一件事。他把字模从稿夹上拂掉，看了看那一段的剩余部分。它的结尾是：「——因此珍珠港的责任，落在了白宫的门上。」
-
-高袋站起身，成百只字模从他身上簌簌落下。阿图里乌斯来了，一脸像要爆炸的样子。车间里半数操作员都围过来看热闹——至少有个汉子不怕跟7号出麻烦，这事够他们乐的。
-
-有人咯咯笑着说：「拿个篮子来，」可高袋知道那话不是说给他听的，便大度地不屑回嘴。他自个儿嘟囔：「我这把年纪听过这些机器被叫成各种东西，可这是头一台能名正言顺被叫做共和党的。」
-
-===Original===
-The machinist was verbose, a little on the vicariously obscene side. High-Pockets helped him pick the mats off the floor, but it was almost an hour before they got the machine going again.
-
-When they did, High-Pockets went back to look at the slip-board. He studied it for a few minutes with a queer look on his face, then started for the chairman. But halfway there, he changed his mind. No machine had ever got the best of him before, and he’d been up against some tough ones. He was a barnstormer, wasn’t he?
-
-So he went back to the battle. But now there wasn’t any copy, so he wandered around with that queer look on his face, and finally wound up in the locker room where he decided he might as well kill the pint. He smoked a cigarette and stuck his head out of the window into the fresh air.
-
-When the pint was thoroughly defunct he returned. The machine was quiet again, but the stick was half full. He didn’t even look at it. There wasn’t any copy, but he took the type to the dump.
-
-The next take was copy for “Good Morning, Glory,” the paper’s star columnist. That seemed to go very well. No. 7 perhaps couldn’t quite make out what was happening. Well, that was nothing. Most columnists were like that.
-
-===Chinese===
-机工话多，带点旁敲侧击的下流劲儿。高袋帮他从地上捡字模，但折腾了快一个小时才让机器重新动起来。
-
-弄好之后，高袋回去看派活板。他对着它琢磨了几分钟，脸上神情古怪，然后朝主席走去。可走到一半，他改了主意。从来没有机器能占过他的上风，他碰过的硬茬也不少。他是个巡回鼓动家，不是吗？
-
-于是他回去再战。可这会儿没稿子了，他脸上挂着那种古怪神情四处溜达，最后溜进了更衣室，决定索性把那品托酒干掉。他抽了根烟，把头探出窗子吸新鲜空气。
-
-等那品托彻底壮烈之后，他回来了。机器又安静了，可手托半满。他看都没看。没稿子，但他还是把活字送到了活版台。
-
-下一 take 是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这 take 似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
-
-===Original===
-Then again there wasn’t any copy. A young fellow came down from the newsroom and spoke to the copy-cutter. “There’ll be a story down for the eleven-fifteen edition,” he said. “‘Two Women Murdered.’ About a column.”
-
-The copy-cutter looked at the clock. “It’s eleven o’clock now,” he said. “Where is it?”
-
-“Just starting to write it upstairs. We’ll get it down as fast as we can.”
-
-The copy-cutter grumbled. “Better have a makeover, then. We won’t have time to handle it.”
-
-But High-Pockets knew better. He poked his head over the desk and sneaked a look at No. 7. She was grinding away. High-Pockets went back to the dump and looked at the guideline of his stickful without copy. It said, “Two Women Murdered.”
-
-But nobody would ever give out a long take like that so near closing time. He looked again. He should have known. The half-a-stickful was divided into thirds, carefully guided “First Add” and “Second Add,” and at the bottom of the last add was a turned slug and a line, “More to Come.”
-
-===Chinese===
-然后又没稿子了。一个小伙子从新闻编辑部下来，对切稿员说：「十一点一刻那版会下来一条新闻，」他说，「『两女子被杀』。大约一栏。」
-
-切稿员看了看钟。「现在十一点了，」他说，「稿子呢？」
-
-「刚上楼开始写。我们会尽快送下来。」
-
-切稿员嘟囔：「那最好重排一下版。我们来不及处理。」
-
-可高袋心里有数。他把头探过台面，偷瞄了一眼7号。她正埋头苦干。高袋回到活版台，看了看他那没稿子的半手托活字的导语。上面写着：「两女子被杀。」
-
-可没人会在快收工时发这么长一 take。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
-
-===Original===
-The copy tube swished, and a carrier thumped in the box. “Here,” the copy-cutter said, “here’s a precede on that atomic bomb explosion. You might as well set that while we’re waiting.”
-
-“Okay,” said High-Pockets, and in the now hazy recesses of his mind he made a mighty resolution: he would set this take himself; No. 7 be damned.
-
-He went straight to the machine. Mats were dropping, but High-Pockets just raised his eyebrows and reached up and turned off the power. That would stop her.
-
-He got his copy all fixed and his arms folded in, and then he unfolded one arm and turned on the power while his right hand hovered over the keyboard. Apparently No. 7 didn’t quite know what to make of this new attack, and he was able to get several lines through before she figured it out. Then she seemed to sit back and get her breath, and High-Pockets, with a wide grin on his face, manipulated the keyboard fast enough to keep the machine hung so she wouldn’t get a chance on her own hook.
-
-But eventually he had a pileup of mats and had to miss a line. He was crestfallen. But strangely enough, she didn’t start in when he got the assembling elevator clear. He watched her out of the corner of his eye while he gingerly assembled the line, but nothing happened. He sent that line in and watched it go through without any disturbance, then he sat back a moment and he and the machine sized each other up. Still no mats dropped of their own volition. High-Pockets grinned. Maybe he was beginning to sober up.
-
-===Chinese===
-送稿管嗖地一响，一只运送盒砰地落进箱里。「喏，」切稿员说，「这是那起原子弹爆炸的导语稿。等的时候你正好先排这个。」
-
-「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这 take 他要自己排；让7号见鬼去。
-
-他径直走到机器前。字模正在落，可高袋只是扬了扬眉，抬手关掉了电源。这能让她停下来。
-
-他把稿子放好、双臂折好，然后展开一只胳膊，重新打开电源，右手悬在键盘上方。显然7号没太搞清这波新攻势，于是他在她反应过来之前排进了几行。然后她似乎往后一仰，喘了口气，高袋咧着大嘴笑，把键盘操纵得飞快，让机器忙不过来，她便没机会自己动手。
-
-可他终究遇上一回字模堆积，漏了一行。他一脸沮丧。但奇怪的是，他把集模升降机清空后，她并没有趁机开动。他用眼角余光瞄着她，小心翼翼地排那行字，什么也没发生。他把那行送进去，看着它毫无干扰地通过，然后往后靠了靠，和机器彼此打量了一番。仍然没有字模自动落下。高袋咧嘴一笑。也许他开始醒酒了。
-
-===Original===
-He set a line and sent it in, watching. It justified and the pot came forward to cast. “Hmp,” said High-Pockets. “Who said she’s human? Subhuman, I call it.”
-
-Something happened when he said that. The second justification lever went up with a bang that shook the whole machine, and High-Pockets reached for the clutch lever with his left hand.
-
-But he was so long he had to grab something with his right hand to balance, and just then the line delivery came back with a snap and smashed his right thumb.
-
-“Ouch!” said High-Pockets, and jumped up and then he swore and shook his hand.
-
-A minute later he sat down again with a determined gleam in his eyes. He tightened the vise-locking screws and leaned over to look at the line, down in the jaws, to be sure the mats were in alignment before he pulled the clutch. And just then the right hand locking stud came loose with a snap and spun clockwise, and the cross-handle cracked him on the chin.
-
-High-Pockets took it like a man. He didn’t even swear this time. He got out of his chair. “I *will* see if that line is all right,” he muttered. “If I don’t—”
-
-===Chinese===
-他排了一行送进去，盯着看。它两端齐行，铅锅上前浇铸。「哼，」高袋说，「谁说她通人性？我说她是次人性。」
-
-话音刚落就出了事。第二齐行杆砰地一声弹起，震动了整台机器，高袋左手去抓离合器杆。
-
-可他胳膊太长，右手得抓点东西才稳得住，就在那一刻，行传送装置咔嚓回弹，砸了他的右手拇指。
-
-「哎哟！」高袋叫道，跳起来，又骂骂咧咧地甩手。
-
-一分钟后他又坐下了，眼里闪着决然的光。他拧紧紧版螺钉，俯身去看钳口里那一行，确认字模对齐了再拉离合器。就在那一刻，右手锁紧螺柱啪地松脱，顺时针旋转，横把手磕在了他下巴上。
-
-高袋像个爷们似的忍了。这回他连骂都没骂。他从椅子上起来。「我*非*要看看这行到底对不对，」他嘟囔，「要是我不——」
-
-===Original===
-He tightened the screw, then he got his head in under the intermediate bar to look. And at that moment a gust of air blew a cloud of graphite out of the intermediate channel and filled his right eye. He was nearly blinded, but he didn’t ask for help. Very quietly he wound his way to the washroom. He cleaned his face and worked the graphite out of his eye as well as he could, and then, with a determined look on his face, went back.
-
-Arturius reached the machine about the same time he did, “What did you leave her on the cast for?” he barked.
-
-High-Pockets didn’t answer.
-
-Arturius indulged in some choice blasphemy with its direction divided equally between High-Pockets and No. 7. High-Pockets felt sorry for Arturius. He went to the locker room and determined to his satisfaction that the pint was still dead, then he came back. The boy had left some proofs on his machine. High-Pockets picked them up to scan them. Then he swore vigorously. “Proofreaders!” he sputtered. “Comma chasers! Look at this!” he invited the world. “Put a hyphen in the word ‘good-will.’ Marked a double e in ‘employe.’ Changed ‘thous‑and’ to ‘thou‑sand!’ ” He clenched his fists and raised them far above his head. “Give me strength!” he groaned. “Give me strength! On top of everything else, the proofreaders have to go nuts too.”
-
-===Chinese===
-他拧紧螺钉，把头伸到中间杆底下看。就在那一刻，一阵气流从中间通道吹出一团石墨粉，灌了他右眼。他几乎睁不开眼，但他没求助。他悄无声息地摸到洗手间。他洗净脸，尽力把石墨从眼里弄出来，然后一脸决然地回去。
-
-阿图里乌斯和他差不多同时到了机器前。「你干嘛把她停在浇铸位？」他吼。
-
-高袋没答。
-
-阿图里乌斯痛痛快快地发了通精选的亵渎之辞，矛头在高袋和7号之间均分。高袋替阿图里乌斯感到难过。他去更衣室，满意地确认那品托仍然壮烈，然后回来。小伙子在他机器上留了几张校样。高袋拿起来扫了一眼。然后他破口大骂。「校对！」他气急败坏，「专抠逗号的货！瞧瞧这个！」他向全世界发出邀请。「在『good-will』里加连字符。在『employe』上标双 e。把『thous-and』改成『thou-sand』！」他攥紧双拳，高高举过头顶。「给我力量！」他呻吟，「给我力量！别的都不算，连校对也跟着疯了。」
-
-===Original===
-He started for the proof room, clutching the proofs in one hand. His long arms swung as he weaved among the lights. He went in the door of the proof room and stood there a moment. His head was above the lights and for a moment he couldn’t see very clearly, but he demanded in his booming voice: “Who signed these proofs ‘R. M. S.’?”
-
-There was a stir in the proofroom, and then a man at the far end of the table got to his feet. “I did,” he said in thunderous voice.
-
-High-Pockets didn’t back down. “What the hell do you think this is—1910?” he demanded, waving the proofs. “This is a newspaper, isn’t it, not a dictionary?”
-
-“Is it indeed?” said the man ominously, and High-Pockets thought he had heard that voice before. He stared toward the man and his eyes began to focus and then he saw who it was. A gulp started in High-Pockets’ adam’s-apple and traveled visibly down the full length of his body to the floor. He opened his mouth but no sound came out. His eyes became glazed like those of a man walking in his sleep.
-
-“Your honor,” he said, at last, struggling to force words from his larynx and looking like a man in a very blue funk, “there are extenuating circumstances.”
-
-===Chinese===
-他一手攥着校样，朝校对室走去。他在灯管间穿行，长臂一甩一甩。他走进校对室门，站了一会儿。他的头高过灯管，一时间看不太清，但他用轰隆的嗓音质问：「这几张校样是谁签的『R. M. S.』？」
-
-校对室里一阵骚动，然后桌子远端的一个男人站了起来。「我签的，」他用雷鸣般的嗓音说。
-
-高袋没退让。「你他妈以为这是哪儿——1910年？」他挥着校样质问，「这是报纸，不是字典，对吧？」
-
-「是吗？」那人不祥地说，高袋觉得这声音似曾相识。他朝那人盯去，眼睛开始聚焦，然后他看清了是谁。一个咽唾沫的动作从高袋的喉结开始，肉眼可见地沿着他长长的身体一路下行，直抵地板。他张了张嘴，却没出声。他的眼睛变得呆滞，像个梦游的人。
-
-「大人，」他终于说道，艰难地从喉头挤出字来，一副魂飞魄散的模样，「有情有可原之处。」
-
-===Original===
-Then he seemed to awaken. He looked around him. Through the glass windows of the proof room he saw a makeup man pushing a turtle to the stereotype room, and this seemed to give him a little grip on reality. He turned back with a certain air of assurance, as if he was about to take things decisively into his own hands. But he looked into His Honor’s stern countenance and that assurance wilted visibly. High-Pockets retreated in confusion.
-
-Maybe No. 7 sympathized with him. At least she allowed him to correct the proofs without any trouble. High-Pockets even began to feel that there was some feeling of friendliness flowing between them.
-
-He was working on his next take when he felt a presence behind him. He revolved in his chair, and he very nearly fell over when he once again faced His Honor, the Judge. His Honor had a long piece of pasted copy in one hand and was waving a proof in the other. “So,” His Honor said malevolently, “you’re the poet.”
-
-“What are you talking about?”
-
-“This.” His Honor waved the proof under High-Pockets’ nose. “You set this verse. It isn’t in the copy at all.”
-
-===Chinese===
-
-然后他似乎醒了过来。他环顾四周。透过校对室的玻璃窗，他看见一个拼版工正推着一辆平板车往铅版浇铸室去，这似乎让他抓住了点现实。他转过身，带着几分笃定，仿佛要果断地把一切掌握在自己手里。可他一接触法官大人那张严厉的脸，那点笃定便肉眼可见地枯萎了。高袋狼狈地退了出去。
-
-也许7号同情他。至少她让他毫无麻烦地改完了校样。高袋甚至开始觉得，他们之间流淌着某种友好的情意。
-
-他正在排下一 take，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
-
-「您在说什么？」
-
-「这个。」法官大人把校样挥到高袋鼻尖下。「这几句诗是你排的。原稿里根本没这玩意儿。」
-
-===Original===
-High-Pockets felt uneasy. “Let’s see.” He read aloud:
-
-’Tis dawn in the woods. A gentleman slumbers
-Beneath the protection of wild cucumbers.
-The woodpeckers woodpeck, the rattlesnakes rattle,
-And all the cockroaches prepare to do battle.
-
-High-Pockets gulped. He handed the proof back to His Honor: he revolved again and folded himself into the chair. He started to set type. Then he remembered. “Your Honor,” he said, “I had nothing to do with it. No. 7 did it.”
-
-His Honor, goaded by High-Pockets’ temporary amnesia which looked very much like disrespect, exploded. “A machine! A machine did this?”
-
-===Chinese===
-
-高袋心下不安。「我看看。」他大声念道：
-
-林中破晓。一位绅士在打盹，
-在野黄瓜的庇护之下安寝。
-啄木鸟啄木，响尾蛇拨响尾，
-所有的蟑螂都摩拳擦掌要迎战。
-
-高袋咽了口唾沫。他把校样还回法官大人；他又转回去，把自己折进椅子。他开始排字。然后他想起来了。「大人，」他说，「这事跟我无关。是7号干的。」
-
-法官大人被高袋这副极似不敬的暂时失忆激怒，爆发了。「一台机器！一台机器干出这种事？」
-
-===Original===
-High-Pockets sent in the line and started another.
-
-“Are you imputing intelligence to a machine?” His Honor demanded, and No. 7 seemed to hesitate for an instant. “No machine on earth could compose such awful poetry as this,” His Honor thundered.
-
-No. 7 was casting. For no reason at all the plunger stuck in the bottom of the well and No. 7’s clutch chattered and shook the entire machine before High-Pockets shut off the power. High-Pockets revolved and looked at the judge and raised his eyebrows, then rang the bell.
-
-This time the machinist was entirely speechless. High-Pockets pointed to the plunger. Arturius worked on it but couldn’t get it loose. He got a Crescent wrench. “Get hold of the first-elevator cam,” he said, “and back her up while I twist the plunger.”
-
-His Honor stood by, waiting to take up the battle with High-Pockets.
-
-High-Pockets got hold of the cam with a sardonic set to his lips. He yanked hard. No. 7 would find out who was boss.
-
-===Chinese===
-
-高袋送进一行，开始排下一行。
-
-「你是在把智能归给一台机器？」法官大人质问，而7号似乎顿了一瞬。「天底下没有机器能写出这么糟糕的诗，」法官大人咆哮。
-
-7号正在浇铸。毫无来由地，柱塞卡在了井底，7号的离合器嗒嗒作响、震动了整台机器，直到高袋切断电源。高袋转过身看着法官，扬了扬眉，按响铃。
-
-这回机工彻底说不出话来。高袋指着柱塞。阿图里乌斯弄了弄，但弄不出来。他拿了把活口扳手。「抓住第一升降机凸轮，」他说，「我拧柱塞的时候你把她倒回去。」
-
-法官大人站在一旁，等着跟高袋继续交锋。
-
-高袋嘴唇讥讽地一撇，抓住了凸轮。他猛地一拽。7号得看看谁说了算。
-
-===Original===
-But when he pulled, the screw holding the end of the second elevator starting spring came loose and the spring shot the screw into High-Pockets’ ribs with the force of a bullet. High-Pockets merely grunted.
-
-“Wait, I’ll take the drive clutch,” Arturius said, as if he was beginning to be concerned.
-
-High-Pockets shut off the power, and Arturius took hold of the clutch, one hand on each end, and turned forward.
-
-The plunger started to lift. It came halfway up, and then the machine suddenly rolled backward again, with the heavy plunger spring helping it. The clutch spun like a top.
-
-Arturius backed away holding the fingers of one hand.
-
-“Get hurt?”
-
-Arturius bit his lip. “No,” he said, “but pull that plunger pin before I try it again.”
-
-===Chinese===
-
-可他一拽，固定第二升降机启动弹簧端头的螺钉松了，弹簧把螺钉像子弹一样射进了高袋的肋骨。高袋只是哼了一声。
-
-「等等，我来弄驱动离合器，」阿图里乌斯说，似乎开始有点担心了。
-
-高袋切断电源，阿图里乌斯两手各抓离合器一头，往前转。
-
-柱塞开始升起。它升到一半，然后机器突然又向后转起来，沉重的柱塞弹簧帮着推。离合器像只陀螺似的飞转。
-
-阿图里乌斯捂着一只手的手指退开。
-
-「伤着了？」
-
-阿图里乌斯咬着嘴唇。「没，」他说，「但下次再试之前，把那根柱塞销拔出来。」
-
-===Original===
-High-Pockets pulled the pin, and Arturius got No. 7 off the cast. Then he went around to the front, took the controlling lever, and started to pull it out to finish the machine’s revolution.
-
-He saw a loose mat on the vise and reached for it with his left hand. At that instant his hand slipped off the controlling lever, and the first elevator head came down with a crash.
-
-But Arturius’ fingers were not there. He backed off and did the most thoroughly human thing he’d done in years. He thumbed his nose at No. 7. The judge looked skeptical.
-
-“Look out!” High-Pockets yelled. “She’s backing!”
-
-His long arms moved with astonishing speed. He practically snatched the judge up from the place where he stood and set him down again two feet away. And just in time, for a stream of silvery, molten metal rose in a wide arc from the vise-jaws of No. 7 and came down exactly where His Honor’s bald head had been. About three pounds of it descended to the floor and lay there hardening and smoking like an overdone pancake.
-
-===Chinese===
-
-高袋拔出销子，阿图里乌斯让7号脱离了浇铸位。然后他绕到前面，握住控制杆，开始往外拉，好让机器走完这一圈。
-
-他看见紧版钳上有只松动的字模，左手去够。就在那一刻，他的手从控制杆上滑脱，第一升降机头哐当一声砸了下来。
-
-可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号捏了自己的鼻子。法官一脸怀疑。
-
-「当心！」高袋喊，「她倒转了！」
-
-他的长臂以惊人的速度挥动。他几乎是把法官从原地抓起来，放到两英尺开外。时机恰到好处，因为一道银白色、滚烫的金属液从7号的钳口里划出一道大弧线升起，又正好落在法官大人那颗光头刚才所在的地方。大约三磅金属液落到地上，在那儿凝固、冒烟，像一张煎过头的薄饼。
-
-===Original===
-Sweat popped out on the judge’s bald head. His Honor’s eyes were bulging. “She squirted hot lead at me!” he said accusingly. “Maliciously and with malice aforethought.” He pulled out a handkerchief to wipe his bald head. His hands were steady. “If that lead had fallen on me,” he said plaintively, “it would have baked my skull. Why did she try to do that to me?”
-
-“You made fun of her poetry,” High-Pockets pointed out. With a certain amount of pleasure he reflected that His Honor could hardly allege contempt, under the circumstances.
-
-But his honor looked at High-Pockets with a new light in his eyes. “You may have saved my life,” he said thoughtfully.
-
-Arturius Wickware looked desperate. “It can’t squirt,” he said. “The plunger pin isn’t in.”
-
-High-Pockets pointed to the metal on the floor. “It did,” he said.
-
-===Chinese===
-
-法官光头上沁出汗珠。法官大人的眼珠子都要瞪出来了。「她朝我喷热铅！」他控诉道，「恶毒地、蓄谋已久地。」他掏出手帕擦光头。他的手很稳。「要是那铅落在我身上，」他哀怨地说，「会把我脑壳烤熟。她为什么要这么干？」
-
-「您嘲笑她的诗，」高袋指出。他带着几分快意想，这种情形下，法官大人很难再以藐视相加。
-
-可法官大人看着高袋，眼中有了新的光。「你或许救了我一命，」他若有所思地说。
-
-阿图里乌斯·威克韦尔一脸绝望。「它喷不出来的，」他说，「柱塞销没插上。」
-
-高袋指着地上的金属。「它喷出来了，」他说。
-
-===Original===
-Arturius looked at No. 7 dourly and shut off the motor. “Please take No. 8,” he begged High-Pockets. It was the first time he had said “please” in thirty years.
-
-High-Pockets was staring at the proof like a man in a trance.
-
-Suddenly he made half a dozen long strides to the machinist’s bench. He laid hands on a twelve-pound sledgehammer. He came back with it over his shoulder, and before the horrified Arturius could utter a word, High-Pockets had gone to the rear of No. 7 and swung the sledge in one devastating left-handed blow that sheared through the ninth and tenth cams. Then he stepped to the right and crashed the hammer down on the pot-pump cam.
-
-He stepped back, breathing hard, the hammer over his shoulder. Pieces of cast iron tinkled to the floor. “Well,” boomed High-Pockets, “I guess I fixed it, didn’t I?”
-
-There was no answer. High-Pockets looked around. Arturius had quietly fainted. The judge looked horrified.
-
-They revived Arturius by the simple expedient of putting a screwdriver in his big hand. He opened his eyes and stared at High-Pockets and shook his head slowly, incredulously.
-
-High-Pockets helped him up. “Don’t worry,” he said.
-
-Arturius sputtered and almost detonated. “Don’t worry!” he snorted. “Five hundred dollars worth of cams busted up and he says, ‘Don’t worry!’ ”
-
-===Chinese===
-
-阿图里乌斯阴沉地盯着7号，关掉马达。「请用8号吧，」他求高袋。这是他三十年来头一回说「请」。
-
-高袋像中了邪似的盯着校样。
-
-突然他大步流星地跨了六步到机工台前。他抄起一把十二磅大锤。他把锤扛在肩上走回来，惊恐的阿图里乌斯还没来得及吭声，高袋已经绕到7号身后，左手一记毁灭性的横扫，把第九和第十凸轮齐齐斩断。然后他向右一步，把锤狠狠砸在铅锅泵凸轮上。
-
-他退后，喘着粗气，锤扛在肩上。碎铸铁叮叮当当落了一地。「好啦，」高袋轰隆道，「我想我把她治了，是不是？」
-
-没人回答。高袋四下看看。阿图里乌斯不声不响地晕了过去。法官一脸惊恐。
-
-他们用个简单的法子把阿图里乌斯弄醒——在他大手里塞了把螺丝刀。他睁开眼，盯着高袋，难以置信地慢慢摇头。
-
-高袋扶他起来。「别担心，」他说。
-
-阿图里乌斯气急败坏，差点爆炸。「别担心！」他嗤道，「五百块钱的凸轮砸烂了，他还说，『别担心！』」
-
-===Original===
-“It won’t cost that much,” said High-Pockets. “I’ll help you piece the cams together. You can get them welded.”
-
-“No,” said Arturius. “I’ll get new ones.”
-
-“It won’t work,” said High-Pockets.
-
-“What won’t work?”
-
-“I did that to chastise the machine. If it wants to be so independent, it will have to endure the penalties as well as enjoy the privileges. If you put in new cams, it will think it’s smart and go right ahead raising hell. But if you have the old ones welded and put back in, the welds, like scars, will remind No. 7 that she’s supposed to be a lady. As long as they are there, No. 7 will behave. I guarantee it.”
-
-The judge wiped his bald head again. “I do believe you’ve got something there, Mr. Jones. If a machine assumes the right of self-determination, what would be more natural than to treat it as you would treat any other self-determining creature?”
-
-High-Pockets heaved a tremendous sigh of relief. He saw now that his stay in the city would not be terminated as a guest in the workhouse. High-Pockets was very happy indeed.
-
-“How can you be sure?” Arturius demanded.
-
-“I’ll show you,” said High-Pockets. “Turn on the motor.”
-
-===Chinese===
-
-「用不了那么多，」高袋说，「我帮你把凸轮拼起来。你能拿去焊。」
-
-「不，」阿图里乌斯说，「我换新的。」
-
-「那行不通，」高袋说。
-
-「什么行不通？」
-
-「我砸它是为了惩戒这机器。它既然想这么独立，就得既享受特权又承担代价。你要是换新凸轮，它会以为自己聪明，继续胡作非为。可你要是把旧的焊好装回去，那些焊缝像伤疤一样，会提醒7号她该是个淑女。只要它们在那儿，7号就会规矩。我打包票。」
-
-法官又擦了擦光头。「我相信你这话有道理，琼斯先生。既然一台机器自封了自决权，那像对待任何有自决力的生灵一样对待它，还有什么比这更顺理成章的呢？」
-
-高袋长长地舒了一口气。他现在看明白了，自己在这城里的逗留不会以劳动营客人的身份告终。高袋确实非常高兴。
-
-「你怎么能肯定？」阿图里乌斯追问。
-
-「我演示给你看，」高袋说，「把马达打开。」
-
-===Original===
-Arturius did. A strange thing happened. No. 7 began to turn. She pulled herself off of the cast. Somehow she broke loose the hardened metal on her vise-jaws. It dropped to the floor in one big piece. She came to a normal stop and stood there obediently.
-
-“That’s utterly impossible!” Arturius shouted. “It can’t even turn over—with those cams broken out.”
-
-“She’s chastened,” High-Pockets said gently. “All you have to do from now on is to be firm.”
-
-The judge came closer. “Mr. Jones,” he said, “I am beginning to believe that even a linotype operator has a place in this modern world. Suppose we all three go out and have a drink.”
-
-High-Pockets turned off the motor. “I heard you the first time, Your Honor, and I am happy to report that there are no extenuating circumstances. Shall we go?”
-
-===Chinese===
-
-阿图里乌斯照办。一件怪事发生了。7号开始转动。她把自己从浇铸位上挪开。她不知怎的弄脱了钳口上凝固的金属。它整块掉到地上。她正常地停了下来，乖乖地立在那儿。
-
-「这绝对不可能！」阿图里乌斯喊，「它根本转不动——凸轮都打碎了。」
-
-「她受了惩戒，」高袋温和地说，「你今后只要做一件事，就是强硬。」
-
-法官凑近些。「琼斯先生，」他说，「我开始相信，即便是一个 linotype 操作员，在现代世界里也有一席之地。咱们三个出去喝一杯吧。」
-
-高袋关掉马达。「您第一遍说我就听见了，大人，而且我很高兴地通报，这回没有任何情有可原之处。走吧？」
-
-## The Wealth of Echindul / 埃金杜尔的财宝
-
-===Original===
-He came up out of the Great Sea-Swamp of Venus like old Father Neptune. He was covered with mud and slime. Seaweed hung from his cheap diving-suit. Brine dripped from his arms that hung limp and weary; it ran from his torso and made a dark trail in the sand.
-
-Without even looking back, he stood for a moment as if fighting to keep on his feet, while the brine made a small puddle in the green sand. Finally he unscrewed the helmet and took it off. He turned around slowly and looked back across the two hundred miles of deadly swamp, at the flaming craters of the Red Lava Range from which he had come.
-
-With fingers that would hardly function from weariness he took off his diving-suit and straightened up. His stooping shoulders were free of that weight for the first time in forty days. He was a small man, hardly over four feet tall, and not well formed. It seemed incredible that he had crossed the Great Sea-Swamp on foot.
-
-And as he looked back at the distant rim of green fire that marked the mountains it seemed incredible to him too. A great sigh of relief and gratefulness shook his unsymmetrical body, and all the nerve and colossal willpower that had carried him for six months, suddenly flowed out of him in a single wave and left him empty. He forgot about the ordeal that still lay ahead. He forgot everything. He pitched forward on his face in the sand, and slept.
-
-===Chinese===
-他从金星的大海沼（Great Sea-Swamp）里冒出来，像年迈的海神涅普顿。他浑身上下糊满了泥和黏液。海草挂在他那套廉价的潜水服上。卤水从他软绵绵、疲惫不堪的双臂上滴落；又顺着他身躯流淌，在沙地上拖出一条深色痕迹。
-
-他连头都没回，站了一会儿，像是在拼命撑住不倒，卤水在绿色的沙地上积出一小汪。他终于拧开头盔，摘了下来。他慢慢转过身，回望身后那两百英里致命的沼泽，望着他来处的红熔岩山脉（Red Lava Range）那喷火的火山口。
-
-他用累得几乎不听使唤的手指脱下潜水服，直起身。他那佝偻的双肩四十天来头一回卸下这副重担。他个子很小，身高勉强过四英尺，身形也不算端正。难以置信，他竟徒步穿过了大海沼。
-
-而当他回望标示着那座山的、遥远的绿色火光边缘，他自己也觉得难以置信。一声如释重负、满怀感激的长叹震动了他那不对称的身躯，而支撑了他六个月的全部胆识与惊人意志力，骤然像一道浪潮般从他身上倾泻而出，把他掏空了。他忘记了前方尚待经历的磨难。他把一切都忘了。他脸朝下扑倒在沙地里，睡了过去。
-
-===Original===
-Some hours later a whistling noise awoke him. He rolled over, awake instantly, for in past months his ears had saved his life as often as had his eyes. High in the sky he picked out a cannibal fish from the Acid Sea. It had set its great wings in a dive.
-
-He raised his heat-gun, fired once, saw the feathers burst into blue flame, saw it falling; then he rolled over and went back to sleep. Not even the thud of its heavy body on the sand disturbed him, but an hour later he heard another warning—a rasping sound—and through the stench of the ancient swamp he smelled a fetidness that meant danger.
-
-This time as he turned he rolled to his feet. He saw the huge coils of the Venusian water-constrictor. One lidless phosphorescent eye gleamed evilly at him, but its great jaws were spread and the dead fish was halfway down its bone-plated throat.
-
-Grant Russell relaxed. Ordinarily he would have been scared to death to be within miles of the big saurian. But now for a few hours, with the fish in its throat it would be comparatively harmless.
-
-Grant rubbed his eyes and stretched. How wonderful sleep could be! For six weeks he had been in the swamp where he never had dared to take off his diving-suit even when he was resting on a clump of floating grass, for fear it would suddenly sink and drop him into a hundred feet of brown water; six weeks walking through mud sometimes over his head, with the brown, infested water above that; six weeks pitting all his swamp lore against sudden death in a thousand forms, with only the light gravity of Venus to aid him, and his indomitable determination to keep him going. But now he felt like a million.
-
-===Chinese===
-几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已经收拢巨翼，俯冲下来。
-
-他举起热枪（heat-gun），开了一枪，看见羽毛爆出蓝色火焰，看见它坠落；然后他翻个身，继续睡。连它沉重的身躯砸在沙地上的闷响都没惊动他，可一小时后他听见另一种警告——一种粗厉的摩擦声——透过古老沼泽的恶臭，他闻到了一股意味着危险的腥臭味。
-
-这回他一翻身便顺势站了起来。他看见了金星水蟒（Venusian water-constrictor）那巨大的盘躯。一只没有眼睑、闪着磷光的眼睛恶毒地瞪着他，可它的大嘴张着，那条死鱼正卡在它覆着骨板的喉咙里，下到一半。
-
-格兰特·拉塞尔（Grant Russell）放松下来。换作平时，离这种巨型蜥蜴几英里之内他都会吓得要死。可眼下这几个钟头，喉咙里卡着鱼的它算是相对无害的。
-
-格兰特揉揉眼，伸了个懒腰。睡眠竟能如此美妙！六周来他待在沼泽里，就算歇在浮草丛上也不敢脱潜水服，生怕草丛突然下沉、把他丢进一百英尺深的褐色水里；六周来他在有时没过头顶的泥里跋涉，头顶上方是褐色的、危机四伏的水；六周来他以全部的沼泽学问对抗上千种形态的猝死，只有金星微弱的重力助他一臂之力，和那股不屈不挠、支撑他前行的决心。可此刻他感觉自己精神得像百万富翁。
-
-===Original===
-No man had ever crossed the Great Swamp alone on foot before. Few had crossed it in any fashion. Few would have tried it but Grant Russell because few wanted to do it as much as he did. In spite of his small size and his scrawny muscles, in spite of Venus which catered to big men and strong men, he had done it.
-
-The food problem alone would have stopped most men, but Grant had spent a lot of time around the swamps of Venus. Often he had gone prospecting with food enough for only one week because he couldn’t buy more, and he had stayed four, five, six weeks.
-
-To do that he had had to experiment. He’d eaten all sorts of things. Sometimes he had been ill but he had acquired immunity to certain poisonous plants that contained food values.
-
-The oxygen problem for a diving-suit for forty days would have stopped most men but Grant had solved that too. If he had not, he never could have gone to the Red Lava Range after the fabulous gizzard-stones of Venus’s prehistoric echindul.
-
-For oxygen, he had discovered a plant that grew in the bottom of the swamp. You could cut its stalk into sections and put them in a container and they would exude oxygen for several hours. But he had to carry at least one extra stalk all the time, and he had to keep his eyes sharp for more. Sometimes it had been close.
-
-===Chinese===
-从未有人独自徒步穿越过大沼泽。无论用什么法子穿越的人都寥寥无几。除了格兰特·拉塞尔，没人会去尝试，因为极少有人像他这样非做不可。尽管他个子小、肌肉干瘪，尽管金星是个只善待大块头和壮汉的星球，他还是做到了。
-
-光是食物问题就能拦住大多数人，可格兰特在金星的沼泽边待过很久。他常去勘探，只带一周的口粮——因为他买不起更多——却能待上四、五、六周。
-
-要做到这点，他不得不拿自己做实验。他什么都吃过。有时他病倒了，但他对某些含营养价值的有毒植物产生了免疫力。
-
-潜水服四十天的氧气问题也足以拦住大多数人，可格兰特把这道也解了。若没解开，他绝不可能去红熔岩山脉寻金星史前埃金杜尔（echindul）那传说中的胃石。
-
-至于氧气，他发现沼泽底长着一种植物。把它的茎切成段放进容器，它们能持续释放氧气好几个小时。但他得随时至少多带一截茎，还得时刻瞪大眼睛寻找新的。有几次他都险些撑不住。
-
-===Original===
-Grant looked at the Red Lava Range and felt the precious leather bag inside his shirt and smiled. Yes, he’d done it. He’d found one of the fabulous nests of the echindul—and it had been loaded with stones, just as ancient Venusian legend insisted.
-
-The extinct echindul had been a sort of flying lizard that had nested in the mysterious, almost inaccessible Red Lava Range. Every echindul had had two gizzard-stones, and each matched pair of stones had an unusual property.
-
-Grant reached in his watch-pocket and brought out the one he had kept out of the bag. He held it up and watched the sunlight, filtering through Venus’s thick clouds, and the firelight, reflected from Red Lava Range two hundred miles away, play on the chatoyant interior of the stone as if they were chasing each other.
-
-Those stones would be worth forty thousand Earth dollars a pair if he could get them to a reputable dealer in Aphrodite, Venus’s largest city. Therein lay Grant Russell’s next problem, and in spite of the satisfaction he felt at emerging from the Great Swamp, he knew that getting safely to Aphrodite might be an even more serious problem.
-
-===Chinese===
-格兰特望着红熔岩山脉，摸了摸衬衫里那只珍贵的皮袋，笑了。是的，他做到了。他找到了一个传说中的埃金杜尔巢穴——里面塞满了石头，正如古老的金星传说所坚称的那样。
-
-已灭绝的埃金杜尔是一种会飞的蜥蜴，在神秘、几乎无法企及的红熔岩山脉筑巢。每只埃金杜尔都有两颗胃石，而每一对相配的石头都有一种不寻常的特性。
-
-格兰特把手伸进表袋，掏出他从袋里留下来的那一颗。他举起来，看着透过金星厚厚云层的阳光，以及从两百英里外的红熔岩山脉反射过来的火光，在那颗石头的猫眼石般内里上跳跃，仿佛相互追逐。
-
-这些石头，要是他能带到金星最大的城市阿芙洛狄忒（Aphrodite）的信誉商人那儿，一对能值四万地球元。这便是格兰特·拉塞尔的下一个难题。尽管从大沼泽脱身让他心满意足，但他清楚，安全抵达阿芙洛狄忒或许是更棘手的难题。
-
-===Original===
-Aphrodite’s only approach over the Lead Vapor Mountains from the southern hemisphere was through The Pass, a legalized city of vice. On one side The Pass was flanked by the Bubbling Zinc Pits and on the other side it was skirted by the Fluoride River, and man had not yet devised any way to navigate either of these. It was doubtful, even, that any species native to Venus could cross those two areas, but on this authorities did not agree for in the year 2542 Venus and its natives were still largely unknown.
-
-Not so far unknown, however, that Grant Russell failed to recognize the single luminous eye that had risen out of the water on a long, slender stalk. “A fish,” he thought, or as some would have said, a Venusian. It saw that he was looking at it, and it dropped out of sight. There was the swirl of brown water that marked its undersurface progress. It swam like a fish, but it wasn’t really a fish. It was one of Venus’s four dominant species and the most “human” of all.
-
-The swirl moved fast across the surface of the water and disappeared in the direction of Aphrodite but Grant knew that its place would be taken within a few minutes by another. And if Grant had had any forlorn hope that he might be able to slip through The Pass, he gave it up, for he knew now that his movements were reported hourly and that his possession of the fabulous stones was undoubtedly known to Relegar, the Uranian.
-
-===Chinese===
-从南半球翻过铅蒸气山脉（Lead Vapor Mountains）到阿芙洛狄忒，唯一的通道是关口（The Pass）——一座合法化的罪恶之城。关口一侧濒临沸腾锌坑（Bubbling Zinc Pits），另一侧被氟化物河（Fluoride River）绕过，而人类尚未想出任何办法渡过这两处中的任何一个。甚至金星本土的物种能否穿越这两处都成疑问，不过在这一点上专家们分歧很大——毕竟到了2542年，金星及其原住民仍大部分未知。
-
-不过还不至于陌生到——格兰特·拉塞尔认不出那只从水中、长在细长茎上单独升起的发光眼睛。「一条鱼，」他想，或者按有些人的说法，一个金星人。它发现他在看它，便沉了下去。褐色的水面一阵漩涡，标示着它在水下的移动。它游起来像鱼，但并不是真正的鱼。它是金星四大优势物种之一，也是其中最「人」的一种。
-
-那道漩涡在水面上迅速移动，朝阿芙洛狄忒方向消失了，可格兰特知道，不出几分钟它的位置就会被另一个接替。而如果格兰特还残存着能溜过关口的渺茫希望，他也放弃了，因为他如今明白，自己的一举一动每小时都有人上报，而那批传奇石头在他手里的事，无疑已被那天王星人（Uranian）雷加（Relegar）知晓。
-
-===Original===
-Relegar was the master of The Pass. He was no human and he had no human feelings. Killings and stealing were a business to him, and he had the most efficient spying system on any planet. It was well known unofficially that he kept an underground factory busy extracting a drug from the stamen of the swamp-orchid. The drug was labeled “Venus-snow,” and Relegar found it highly profitable to trade it to the fish in the Sea-Swamp on the southwest and to the semiaquatic people in the great Gallium Bogs to the southeast—some called them “frogs”—for information.
-
-Relegar’s spy-system was a monopoly by reason of a peculiar fact: the fish-people talked in a high sound-range that no solar being but a Uranian could hear; no Uranian trusted another Uranian, and so Relegar was the only entity in The Pass who knew the dialect of the fish-people. Seldom did any person or any entity find anything of value in the bottom half of Venus that was not promptly reported to the Uranian.
-
-Therefore Grant Russell did not dare enter The Pass with the stones on his person. This was a quick way to lose them—and perhaps his life. Some day, thought Grant wishfully, some big-shot would come along and clean out The Pass and then the little honest men would be safe. On the rare occasions when a prospector did find something of value and get back to land he would be allowed to keep it. Grant wished he had a lot of power or a lot of money. He’d take over the cleanup job. But a fellow like him, without friends, without influence, without money, didn’t have a chance.
-
-===Chinese===
-雷加是关口的霸主。他不是人，也没有人的感情。杀戮与偷窃对他只是桩买卖，而他拥有任何星球上最高效的间谍系统。私下里众所周知，他开着一家地下工厂，不停地从沼泽兰的花药里提取一种毒品。这种毒品被命名为「金星雪（Venus-snow）」，雷加发现把它卖给西南海沼里的鱼人和东南大镓沼（Gallium Bogs）的半水栖族——有人管他们叫「青蛙」——换取情报，利润丰厚。
-
-雷加的间谍系统是垄断的，缘于一个特殊事实：鱼人说话的音频极高，除天王星人外，没有太阳系生物听得见；而天王星人不信任天王星人，于是雷加成了关口唯一懂鱼人方言的实体。难得有人或实体在金星下半部发现什么值钱玩意儿，能不立刻被告到这天王星人那儿。
-
-因此格兰特·拉塞尔不敢把石头带在身上进关口。那是丢了石头——也许还搭上性命——的捷径。格兰特痴痴地想，有朝一日会冒出个大佬，把关口清洗一空，那时小人物、老实人才能平安。极偶尔，某个勘探者真发现了值钱东西并活着回到陆地，他会被允许留下它。格兰特巴望自己有大把权势或大把钱。他会接管这桩清扫活。可像他这样的小人物，没朋友、没影响、没钱，毫无机会。
-
-===Original===
-Grant had thought about that a good many times on his long trip across the swamp, but he had worried more about how to dispose of his own stones before Relegar got hold of him. He would of course have to use deception. But how? If he could hide the stones some place he could go on into The Pass empty-handed and pretend that he’d had the usual lack of luck. Then he could see Netse, the Jovian fence, and make a deal for protection. He’d have to give up half, but that was the easiest way out, for Relegar would keep hands off if Netse got there first.
-
-But where could he hide the stones? There was too much continual volcanic subterranean activity in the swamp, and on what little dry land Venus had it was doubtful that any hiding-place could be called permanent. It might be solid today and swallowed by an earthquake tomorrow.
-
-The only real solution was to have somebody else keep them for a while, Grant thought, and that was a discouraging thought, for whom could he trust in The Pass even if he could reach them? For that matter, who in The Pass would risk his life to help out Grant Russell, the Hard-Luck Man of the Swamp?
-
-===Chinese===
-穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
-
-可他能把石头藏哪儿？沼泽里地下的火山活动持续不断，而金星本就少得可怜的旱地上，任何藏匿处都称不上永久。今天结实着，明天就可能被地震吞掉。
-
-唯一的真正办法，格兰特想，是让旁人替他保管一阵，而这是个让人泄气的念头——就算他能接触到关口里的人，他又能信谁？再说，关口里又有谁肯冒命去帮沼泽的「倒霉蛋」格兰特·拉塞尔？
-
-===Original===
-He’d been known as a hard-luck man as far back as he could remember. His parents had been killed in a rocket crash on a trip to Mars; he’d been raised by one relative after another and they’d each one gotten rid of him as soon as they could. Finally he had married a nice girl and they had been happy until their daughter was born. Then the mother had died.
-
-Grant had gone to pieces for a while. When he came to, he was broke, hungry, ragged. Then when it was too late he had become frantic over the safety of his small daughter, Beth. He found that she was safe in a child welfare home in New Jersey, but they would not release her to him until he could pay what he owed for her care and have enough left over to establish himself as a substantial citizen.
-
-He had told her goodbye. She was the image of her mother, and she had held onto his hand as long as she could and said between sobs, “Daddy, can we have a farm some day, and raise strawberries, and have just us two? I don’t want to be an orphan.” He had gulped and said, “Sure,” and then he had come to Venus. It was a new planet, largely unexplored, full of opportunity.
-
-That had been three years ago. Things had been tough at times but now he could afford to smile. He’d hit the jackpot—a million-year-old nest of the echindul, with sixteen pairs of stones. He put the one stone safely back in his watch-pocket. He was keeping that one. When he sold the others he would have the dealer pick out the mate to this one, and he and Beth would keep this pair. They would be well able to afford it.
-
-===Chinese===
-自打他记事起，他就被人称作倒霉蛋。他父母在一次火星之行的火箭坠毁中罹难；他被一个又一个亲戚拉扯大，而每家都尽快把他甩掉。后来他娶了个好姑娘，两人一直幸福，直到女儿降生。然后母亲死了。
-
-格兰特一度垮了。等他回过神，已经身无分文、饥肠辘辘、衣衫褴褛。而等他终于为小女儿贝丝（Beth）的安危急得发狂时，已经太迟了。他查到她安然无恙地待在新泽西的一家儿童福利院，可人家不肯把她交还给他，除非他付清欠下的抚养费、还能剩下足够的钱立身为一个有根基的公民。
-
-他跟她道了别。她活脱是母亲的模样，她尽可能久地紧紧抓着他的手，抽抽搭搭地说：「爸爸，咱们将来能有个农场吗？种草莓？就咱们俩？我不想当孤儿。」他哽咽着说「当然」，然后就来了金星。这是一颗新行星，大部分尚未勘探，机会遍地。
-
-那是三年前。日子时好时坏，可如今他总算笑得出来了。他中了头彩——一个百万年之久的埃金杜尔巢穴，十六对石头。他把那一颗妥善放回表袋。这一颗他要留着。等他把其余的卖了，他会让商人挑出这一颗的配对，他和贝丝留下这一对。他们完全承担得起。
-
-===Original===
-He felt the bag at his side. The stones didn’t weigh much, perhaps a couple of ounces apiece, but the famous telepathic stones of Venus were well known on Earth. Wealthy young lovers would carry a pair, if they could get them, so that each could know what the other was thinking.
-
-Scientists said the stones were matched crystals so that each pair, in effect, was tuned in together. They said also that the stones were little more than nature’s ultimate extension of man’s feeble attempts at radio communication.
-
-Grant Russell knew little about that. What he did know was that those stones were worth half a million dollars. He gathered up his patched diving-suit and packed it, from long habit. He raised his head and saw another eye watching him from the swamp. He watched the eye and listened to the rasping of the bone-plates in the constrictor’s throat.
-
-Ordinarily he would have tried to kill the big saurian, for its skin had the property of turning slightly radioactive after death and it was worth a couple of hundred dollars delivered in Aphrodite, but a thought occurred to him. He watched the saurian and began to smile. The constrictor could be worth a lot more than two hundred dollars to him.
-
-===Chinese===
-他摸了摸身侧的袋子。石头不重，每颗也许只有几盎司，但金星著名的传心石在地球上是出了名的。富家年轻情侣若弄得到手，会带上一对，这样彼此就能知道对方在想什么。
-
-科学家说这些石头是配对晶体，所以每一对实际上同频共振。他们还说，这些石头不过是自然界对人类微弱的无线电通讯尝试的极致延伸。
-
-这些格兰特·拉塞尔所知甚少。他所知道的是，那些石头值五十万美元。他凭着多年的习惯，把打满补丁的潜水服收拢打包。他抬起头，看见又一只眼睛从沼泽里盯着他。他盯着那只眼，听着蟒蛇喉咙里骨板摩擦的粗厉声响。
-
-换作平时他会设法杀死这条巨蜥，因为它的皮死后会变得略带放射性，送到阿芙洛狄忒能值几百块，可一个念头冒了出来。他看着这条蜥蜴，开始微笑。这条蟒蛇对他而言，可比两百块值钱多了。
-
-===Original===
-He flipped a handful of green sand at the eye in the swamp and it withdrew abruptly into the water. He ran, making a wide circle around the constrictor’s powerful tail. He darted in to the head and stood above the lidless eye. Three years ago he would not have walked this close to a *dead* constrictor, but now—well, he’d learned not to be scared until there was need of it. He bent down. The fish was well inside the saurian’s mouth. The constrictor’s jaws were distended and it was helpless.
-
-Grant whipped the bag of stones from inside of his jacket and tied the leather thong to one leg of the fish. He made sure he had the one single stone in his watch-pocket. That one he had to keep to be able to find the others. He went back to the edge of the swamp and waited until he saw an eye come up, whereupon he flipped another handful of sand at it.
-
-He stayed there for two hours, until the bag of stones was well down the saurian’s throat. Then he set out for The Pass. He was painfully hungry now, but he was lighthearted. Never again would he have to risk the death that infested the Great Sea-Swamp. Within thirty days he would be home—home on Earth. He and Beth would get a little house out in the country and have a little garden, and he could relax and watch his daughter grow up. She was only seven now. It wasn’t too late.
-
-===Chinese===
-他朝沼泽里那只眼扬了一把绿沙，它倏地缩回水里。他跑起来，绕着蟒蛇有力的尾巴兜了个大圈。他冲到它的头前，站在那只无睑之眼的上方。三年前，他绝不会走到离一条*死*蟒这么近的地方，可如今——嗯，他已经学会在没必要害怕时就不害怕。他弯下腰。那条鱼已经深陷蜥蜴口中。蟒蛇的下颌撑得大开，动弹不得。
-
-格兰特从外套内侧掏出那袋石头，把皮绳系在鱼的一条腿上。他确认表袋里那一颗单石还在。这一颗他必须留着，才能找回其余的。他回到沼泽边，等到看见一只眼升起，便又朝它扬了一把沙。
-
-他在那儿待了两小时，直到那袋石头顺着蜥蜴的喉咙深下去。然后他动身前往关口。此刻他饿得发疼，可心情轻松。他再也不必冒死闯荡大海沼了。不出三十天他就会到家——回地球的家。他和贝丝会在乡间弄栋小房子，弄个小花园，他可以歇口气，看着女儿长大。她才七岁。还不算太晚。
-
-===Original===
-It was dark when he got to The Pass, the sinister city where he’d seen men killed for a twenty-dollar bill, where girls had been sold over the counter for fifty. He knew better than to go directly to Netse, for the Jovian and the Uranian had a sort of throat-cutting partnership in the underworld, and while Grant was sure Netse would help him directly to get a bigger cut, he knew also that Netse wouldn’t want to be too obvious about it.
-
-So Grant, by this time weary in the shoulders from carrying his equipment, turned down Thorium Avenue toward Nellie’s Boarding House. But under the first streetlight he was stopped by a grimy boy. This was notable, because the boy was an Earthman. There weren’t too many Earthmen in The Pass.
-
-“Where you been, Hard-Luck Russell?” the boy asked insolently.
-
-Grant’s throat was dry. He knew what that meant. Nobody who knew Hard-Luck Russell would bother to stop him unless they had orders to do it—orders that came from Relegar.
-
-“In the Swamp,” Russell said, swallowing hard.
-
-The kid stared at the diving-suit in Grant’s hand, stared at Grant’s face with a sharp, penetrating, unashamed inquisitiveness that made Grant use all of his willpower to stare back. The kid suddenly disappeared.
-
-===Chinese===
-他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
-
-于是肩上扛设备扛得酸痛的格兰特，拐进了钍大街（Thorium Avenue），朝内莉公寓（Nellie’s Boarding House）走去。可他在头一盏路灯下就被一个脏兮兮的男孩拦住了。这值得注意，因为这男孩是个地球人。关口里地球人不多。
-
-「你上哪儿去了，倒霉蛋拉塞尔？」男孩无礼地问。
-
-格兰特喉咙发干。他知道这意味着什么。认识倒霉蛋拉塞尔的人，若非奉命——奉雷加之命——是不会费神拦他的。
-
-「在沼泽里，」拉塞尔使劲咽着唾沫说。
-
-那小子盯着格兰特手里的潜水服，盯着格兰特的脸，那目光尖锐、穿透、毫不掩饰的好奇，逼得格兰特得用尽全部意志力才能回瞪。那小子忽然消失了。
-
-===Original===
-Grant forced himself not to walk faster. The kid had put the finger on him. It was the first time Relegar had ever done that. Those damned eyes! Relegar must know what Grant had found, and the knowledge that the Uranian knew about the stones made him weak. Relegar was a bad spider.
-
-Grant’s impulse was to run but he forced himself to be steady. Now he didn’t dare go straight to Netse. He went on to Nellie’s place and hammered on the door. “Oh, it’s you. Come on in.” Nellie opened the door. Nellie was a Martian, a century-plant, and nobody knew whether it was he or she or whether it made any difference, but they called it “she” and they called it “Nellie.”
-
-Grant went in. Nellie’s leaves rustled and that queer whispery voice came from her. “Do you want a cot?”
-
-“I’ll have a room this time,” said Grant. “How much?”
-
-“A buck,” said Nellie’s leaves. “Pay now.”
-
-She collected. He took his diving-suit to the room. He didn’t like the smell of cabbage and garlic, and the fumes of chlorine were so strong he nearly choked. A Saturnian must be pickling insects somewhere up on the second floor. He sat down. He was starved but he didn’t want to go outside until he had a chance to figure things out. He thought maybe the first thing to do was to see Netse.
-
-===Chinese===
-格兰特强迫自己不要走快。那小子点了他。这是雷加头一回这么干。那些该死的眼睛！雷加一定知道格兰特找到了什么，而天王星人知晓这批石头的事实让他腿软。雷加是只毒蜘蛛。
-
-格兰特的第一反应是跑，可他强令自己镇定。这下他不敢直接去找涅茨了。他继续走到内莉的店，砰砰敲门。「哦，是你啊。进来吧。」内莉开了门。内莉是个火星人，一株世纪植物，谁也说不清它是男是女、或者这有什么区别，但大家都叫它「她」，叫它「内莉」。
-
-格兰特走进去。内莉的叶子沙沙作响，那种古怪的、气声般的嗓音从她身上传来。「要张折叠床吗？」
-
-「这回我要间房，」格兰特说，「多少钱？」
-
-「一块，」内莉的叶子说，「先付。」
-
-她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
-
-===Original===
-From the sounds he thought the two girls across the hall were getting ready to go out. He lay down on the bed to rest.
-
-At ten o’clock they left, jabbering. It was good to hear Earth-people talk, even if it was French, which he didn’t understand. As soon as the front door closed after the girls he tiptoed across the hall and tried the doorknob. It was locked. He opened it with his skeleton key. The room was dark and he did not turn on a light. He opened the window and dropped softly to the ground in a narrow space between two buildings.
-
-A grating voice said, “Where you going, punk?”
-
-Grant froze. He wanted to run but couldn’t. He turned. Back at the alley, in the light, was a medium-size, solidly built man with black hair and a long scar on his left cheek. Grant wheeled, but stopped short. In front of him, at the street end, was a huge Neptunian. It was ten feet high. Grant shuddered. He didn’t want that thing too close to him with its razor-sharp teeth and its fondness for blood. He walked toward the Earthman.
-
-===Chinese===
-
-从动静听，他对门那两个姑娘正准备出门。他躺到床上歇着。
-
-十点钟她们叽叽喳喳地走了。听见地球人说话真好，哪怕是法语，他听不懂。前门在姑娘们身后一关，他便蹑手蹑脚地穿过走廊，拧了拧门把手。锁着。他用万能钥匙开了门。屋里漆黑，他没开灯。他推开窗，轻轻落到两栋楼之间一条窄缝的地上。
-
-一个粗厉的嗓音说：「上哪儿去，小子？」
-
-格兰特僵住。他想跑，跑不动。他转身。小巷尽头、灯光下，站着一个中等身材、敦实的男人，黑发，左颊一道长疤。格兰特一转身，却又猛地停住。他前方、临街那头，是一个巨大的海王星人（Neptunian）。它足有十英尺高。格兰特打了个寒颤。他可不想让那玩意儿——那剃刀般的利齿和嗜血的性情——靠近自己。他朝那地球人走去。
-
-===Original===
-They took him into a snow-joint over on Chloride Street. The man led, the Neptunian followed. They went down many flights of stairs carved in the solid purple lava and finally into an elevator. They went farther down.
-
-This, then, was Relegar’s headquarters. The Uranian couldn’t stand radiation for any length of time. Out on Uranus they had almost none, and so Venus, with its very heavy clouds that filtered the sunlight, was one of the few planets where a Uranian could live. Even so, the Uranians on Venus, having an instinctive dread of sunlight because sunlight usually meant radiation, preferred to stay underground. Perhaps it was more like their native world that way, for they lived underground even on Uranus.
-
-They got out of the elevator in a rock cavern and walked a hundred feet. They passed two guards and went through a steel door. They were in a big room, dimly lighted by red bulbs. Giant didn’t like the dimness and he didn’t like the smell. He tried to see.
-
-“Here he is,” said the man.
-
-===Chinese===
-
-他们把他带进了氯化物街（Chloride Street）那边的一家雪花馆。男人领路，海王星人殿后。他们沿着一道道在实心紫色熔岩里凿出的楼梯往下走了许多层，最后进了一部电梯。他们继续下行。
-
-那么，这里就是雷加的总部了。天王星人受不了哪怕一小会儿的辐射。天王星上几乎没有辐射，所以金星——凭借厚重的云层过滤阳光——是少数能让天王星人居住的行星之一。即便如此，金星上的天王星人出于对阳光的本能恐惧（阳光通常意味着辐射），更愿待在地下。也许那样更像他们的母星，因为他们在天王星上也是住在地下的。
-
-他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。巨人不喜欢这昏暗，也不喜欢这气味。他努力想看清。
-
-「他就是，」那男人说。
-
-===Original===
-There was an odd bass rambling which Grant recognized as the voice of a Uranian. He shivered. Then there were words, and Grant knew the Uranian, wherever he was—maybe in a different room—was using a modifier to turn his sounds into Earth-language: “Walk closer,” ordered the queer voice. “I want to watch your face.”
-
-It scraped the marrow in his bones, that queer voice. He saw a big tunnel, and at the far end of it, barely discernible in the dim light, was Relegar. Grant stared, chilled. His eyes became used to the queer light, and then he began to make out details. The tunnel was round and big enough so that a man could have walked into it, and at the far end the big Uranian seemed to be standing on his side, with his sixteen huge jointed legs supporting him, half of them on the floor and half on the ceiling. His purple, hairy body was supported in the middle almost as from a web. His two semi-globular eyes, seemingly opaque, were surrounded by six smaller ones. Grant knew the smaller ones could detect infrared, and now he felt his face growing warm and knew they had on infra spot on him.
-
-“What did you find in the swamp?” asked that dissonant voice.
-
-Grant swallowed and licked his lips. “Nothing,” he said finally.
-
-===Chinese===
-
-传来一阵古怪的低音咕噜，格兰特听出那是天王星人的嗓音。他打了个寒颤。然后有了字词，格兰特明白那天王星人——无论他在哪儿，也许在另一间屋——正用一只变声器把自己的声音转成地球语：「走近些，」那古怪的嗓音命令，「我要看清你的脸。」
-
-那古怪的嗓音刮着他的骨髓。他看见一条大隧道，远端在昏光里勉强可辨的，就是雷加。格兰特盯着，发凉。眼睛习惯了这古怪的光，他开始辨清细节。隧道是圆的，大得足够一个人走进去，远端那只巨大的天王星人似乎侧着站立，用十六只巨大的关节腿撑着自己，一半蹬着地、一半蹬着天花板。他紫色多毛的身躯在中部被托住，几乎像挂在蛛网上。他那两只半圆球形、看似不透明的眼睛，周围有六只更小的眼睛。格兰特知道那些小眼能探测红外线，此刻他感到自己的脸发烫，知道他们正把红外聚光灯打在他身上。
-
-「你在沼泽里找到了什么？」那不谐和的嗓音问。
-
-格兰特咽了口唾沫，舔舔嘴唇。「什么也没有，」他终于说。
-
-===Original===
-The great maw of the spider, rimmed in red, opened wide as if the Uranian was yawning. It showed long, curving white fangs. Then Relegar said, “You found stones of the echindul.”
-
-“I have only one,” said Grant, and held it out fearfully.
-
-A curious red began to creep over Relegar’s body. His next words were deadly: “One is no good. You found many. What did you do with them?”
-
-Grant watched the great, gray poison-mandibles lift, and he was terrified. He wanted to speak but he could not.
-
-“You’ve hidden them somewhere,” said the horrible voice. “You intended to go back after them. Well, I am going to let you do that. But I shall be after you. I, in person, shall be on your trail. How will you like that?”
-
-“I—I haven’t got them. I don’t know where they are,” Grant insisted, which, in a manner of speaking, was true.
-
-Relegar’s two big bulbous eyes seemed to grow bigger and bigger, but still the light was reflected only from their surface. Grant took a step backward. Relegar swayed his body toward him, but the legs did not move. “Go get your stones,” he said. “But whenever you do, I’ll be right behind you. And don’t try to go to Aphrodite.”
-
-===Chinese===
-
-蜘蛛那张镶着红边的大嘴大张开来，仿佛天王星人在打哈欠。它露出又长又弯的白色毒牙。然后雷加说：「你找到了埃金杜尔的石头。」
-
-「我只有一颗，」格兰特说，胆战心惊地递出去。
-
-一种古怪的红开始爬上雷加的身体。他下一句话阴森至极：「一颗没用。你找到了许多。你把它们怎么了？」
-
-格兰特看着那对巨大的灰色毒螯抬起，吓得要命。他想说话，却说不出。
-
-「你把它们藏在某处了，」那可怕的声音说。「你打算回去取。好吧，我让你去取。但我会跟着你。我，亲自，会咬着你的踪迹。你怕不怕？」
-
-「我——我没有它们。我不知道它们在哪儿，」格兰特坚持，这话——某种意义上——也是真的。
-
-雷加那两只球状大眼似乎越胀越大，可光仍只从它们表面反射。格兰特退后一步。雷加把身体朝他这边倾了倾，腿却没动。「去拿你的石头吧，」他说，「但无论你何时去取，我都在你身后。还有，别想去阿芙洛狄忒。」
-
-===Original===
-The lights went out. The giant Neptunian was at Grant’s side. Grant felt the leathery skin against his hand. They took him up and kicked him out on the street.
-
-Grant got dazedly to his feet. He had to see Netse the Jovian, quick. Netse would exact a steep price as soon as he found out that Relegar had threatened, but even one-third of the money would be better than nothing. And he knew what it meant to be trailed by Relegar. No being from any planet had ever come back sane from being hunted by Relegar. Most of them didn’t come back.
-
-He stopped at the big jewelry house over on Curium Avenue. He saw that it was now nearly one o’clock in the morning, and of course the jewelry store was closed, but he knew that Netse seldom slept and that the Jovian probably did more business at night than during the day. He pressed the night button and waited.
-
-The square of sidewalk dropped. Grant walked between X-ray scanners and remembered to deposit his heat-gun. He was met by an Earthman who took him up a long escalator. They went into a well-lighted room hung with rich tapestries and golden drapes. The man escorted Grant to a pedestal in the center of the room. The lights went out and it was inky black.
-
-===Chinese===
-
-灯灭了。那海王星人来到格兰特身边。格兰特感到皮革般的皮肤贴上他的手。他们把他架上去，踢到了街上。
-
-格兰特晕头转向地站起来。他得赶紧去见木星星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的 钱 也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
-
-他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
-
-一方块人行道沉了下去。格兰特从X光扫描仪之间走过，记得交存热枪。一个地球人迎上他，带他上一道长自动扶梯。他们进了一间灯光明亮、挂着华美挂毯和金色帷幔的屋子。那人把格兰特领到屋子中央的一只底座前。灯灭了，漆黑一片。
-
-===Original===
-Then suddenly there sprang into sight on the pedestal a transparent dome the size of a small goldfish bowl. It was lighted by ultraviolet from the bottom. In the center of the dome a small golden ball hung by a platinum wire, and on the ball was a tiny butterfly—Netse the Jovian. Netse’s wings moved slowly as he walked around the ball, and the violet light brought out the delicate green luminous tracery in his wings. Grant involuntarily stepped back.
-
-There were whistling words and Grant was aware that they came through a speaker and amplification system. He knew the dome that protected the Jovian was almost indestructible. “You wished to see me?” The wings moved slowly back and forth. Each one had a purple spot in the center like an eye.
-
-Grant gulped. “Yes. I—I have something to show you. I need your help.” He wondered if the purple spots actually were eyes.
-
-“Most people do,” said Netse dryly.
-
-Grant, inordinately ill at ease, fumbled in his watch-pocket. It was incredible that this tiny butterfly that would hardly outweigh a cigarette paper should have the brain to conduct a ramified business such as this one, and it was even more incredible that men and everything else—except perhaps Relegar—would yield to its will. Will, of course, was the key factor. Will was dominant and men obeyed.
-
-===Chinese===
-
-接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
-
-响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
-
-格兰特哽了一下。「是的。我——我有东西要给您看。我需要您的帮助。」他暗自琢磨那些紫斑到底是不是眼睛。
-
-「多数人都需要，」涅茨淡淡地说。
-
-格兰特极不自在地在表袋里摸索。难以置信，这只连一张烟纸都未必压得住的小蝴蝶，竟有头脑经营这样一桩枝蔓庞杂的生意；更难以置信的是，人和其他一切——也许除了雷加——都得向它的意志屈服。意志，当然，是关键。意志至上，人则臣服。
-
-===Original===
-Grant held out the echindul stone. “This is one of a pair,” he said. “I found the other one too.”
-
-“You have just come back from the Red Lava Range,” said the whistling voice. “How many pairs did you find?”
-
-Grant stared at the butterfly. Some thought the Jovians could read minds. Grant wondered. Then he decided to be honest. “Sixteen.”
-
-Netse’s wings quit moving for a minute. “What do you want me to do?”
-
-“I want you to assure me safe passage to your office. I will give you three-fourths of them,” Grant blurted. He had not meant to make an offer like that. He had intended to let Netse ask but the delicacy of his situation hit him abruptly and fully and he was weighed down with sudden desperation.
-
-“How can you find the others?” asked Netse.
-
-“I—” Grant got cautious. “I have provided for that.”
-
-The butterfly fluttered to the top of the dome and hung upside down for a moment. Then the whistling came again. “I am sorry. I do not see where I can be of any assistance.”
-
-Grant was stunned. He held out both hands. “But—”
-
-The lights went out. The Earthman was at his side, leading him out. He was given his heat-gun. “But what—why?—I don’t understand,” Grant said, bewildered.
-
-His escort looked at him, opened his mouth, and showed Grant he was tongueless. He positioned Grant on the square and a moment later Grant was back on the sidewalk.
-
-===Chinese===
-
-格兰特递出那颗埃金杜尔石。「这是一对里的一颗，」他说，「另一颗我也找到了。」
-
-「你刚从红熔岩山脉回来，」尖啸的嗓音说，「你找到了几对？」
-
-格兰特盯着那蝴蝶。有人说木星星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
-
-涅茨的翅膀停了一分钟。「你要我做什么？」
-
-「我要您保证我能安全抵达您的办公室。我把四分之三给您，」格兰特脱口而出。他本不打算开这种条件的。他原想让涅茨先开口，可自己处境之险恶陡然全部压上来，他被一阵突如其来的绝望压得喘不过气。
-
-「你怎么找到其余的？」涅茨问。
-
-「我——」格兰特警觉起来。「我自有安排。」
-
-蝴蝶飞到穹顶顶端，倒挂了片刻。然后尖啸声又起。「很抱歉。我看不出自己能帮上什么忙。」
-
-格兰特如遭雷击。他伸出双手。「可——」
-
-灯灭了。那地球人在他身旁，领他出去。热枪还给了他。「可什么——为什么？——我不明白，」格兰特困惑地说。
-
-那护送者看着他，张开嘴，给格兰特看自己没有舌头。他把格兰特安置在那方块上，片刻后格兰特又回到了人行道上。
-
-===Original===
-Discouragement was on him like a great weight. It deadened him. It smothered him. He paced the streets and eventually found himself before a restaurant. He remembered then that he had not eaten for a long time. He went in and ordered oysters. That was about the only meat you could buy in The Pass and be sure of not eating some sentient being. Then, waiting, he sat in a booth with his head between his hands.
-
-It was apparent they didn’t want him to have any part of his stones—the stones he had spent six months and risked his life for—the stones that meant so much to him and to Beth. They wanted all of his stones. The dirty Shylocks. They weren’t willing to take half, or two-thirds, or three-fourths. They wanted all. They weren’t willing for him to have any part of them. He would have settled for ten percent, which would have been over fifty thousand dollars, but they didn’t offer him ten percent. They offered nothing. They wanted all.
-
-Netse must have been contacted by Relegar and told to keep hands off. That was why Grant had wanted to see Netse first. But he had not dreamed that Netse would refuse him entirely. He had thought it would be merely a matter of the price.
-
-Now what could he do? He didn’t dare let the constrictor have more than three day’s head-start, for the saurian would finish digesting the fish in about five days. That meant Grant would have to start back to the swamp tomorrow. But Relegar’s spies would report every move. The minute he set out, Relegar would be notified. And Relegar would come after him. Grant shuddered. Where his hands touched his face his finger tips were cold.
-
-===Chinese===
-
-泄气像巨石般压在他身上。它让他麻木。它让他窒息。他在街上游荡，最终发现自己停在一家餐馆前。他这才想起自己很久没吃东西了。他走进去，点了牡蛎。这大概是关口里唯一能买到、又能确信吃的不是某种智慧生物的肉。然后，等候之际，他在隔间里双手抱头坐着。
-
-显然他们不想让他留下任何一颗石头——那些他花了六个月、冒死得来的石头——那些对他和贝丝意义重大的石头。他们要他全部的石头。这帮贪婪的夏洛克。他们不愿拿一半，不愿拿三分之二，不愿拿四分之三。他们要全部。他们不愿让他留下任何一颗。他本可以接受百分之十，那也是五万多美元，可他们连百分之十都不给。他们什么都不给。他们要全部。
-
-涅茨一定是被雷加知会过、让他别插手。这正是格兰特想先见涅茨的原因。可他做梦也没想到涅茨会完全拒绝他。他本以为不过是价钱问题。
-
-现在他能怎么办？他不敢让蟒蛇先走超过三天的路，因为这蜥蜴大约五天就能把鱼消化完。这意味着格兰特明天就得动身回沼泽。可雷加的密探会把他每一步动作都报上去。他一出发，雷加就会接到通知。然后雷加会追来。格兰特打了个寒颤。手碰到脸的地方，指尖冰凉。
-
-===Original===
-Relegar would find him. The spider had a locator sense that was infallible. He could set out days later and find Grant unerringly. And how could one fight the Uranian when they met? Relegar’s nervous system was so constructed that he was practically impossible to kill. You could boil him or freeze him without injuring him. Uranians had been boiled alive in prussic acid for forty hours without ill effects. You could cut off legs and even sever the head and they would still live. So what could a man do?
-
-There was only one thing Grant knew. That was to go after the stones. They were his and he would never give them up. They might take the stones away from him, but he would never give them up.
-
-So the next morning he overhauled his suit and patched it. He got fresh oxygen and bought a meager supply of food. He had one more good meal and started out south again with the single stone in his watch-pocket.
-
-It took him seven hours to reach the place where he had left the constrictor. It was gone, of course. How far, he could not know. He took the one telepathic stone from his pocket. He found a spot where he could sit in the open, cross-legged, with his eyes fixed on the stone. From the corner of his eye he saw a brown detached eye on a stalk pop up from the surface of the water, but he paid no attention. He concentrated on the stone.
-
-===Chinese===
-
-雷加会找到他。这蜘蛛有种万无一失的定位感。他可以晚几天出发，照样分毫不差地找到格兰特。而相遇时，人又怎能和天王星人抗衡？雷加的神经系统构造使他几乎无法被杀死。你可以煮他、冻他而不伤他分毫。天王星人曾在氢氰酸里被活煮四十小时而无不良反应。你可以砍掉腿、甚至砍下头，他们仍能活。那么一个人能怎么办？
-
-格兰特只知道一件事。那就是去取石头。石头是他的，他绝不放弃。他们也许会从他手里夺走，但他绝不拱手相让。
-
-于是第二天早上他检修了潜水服，打了补丁。他换了新鲜氧气，买了点少得可怜的食物。他好好吃了一顿，又揣着表袋里那一颗单石动身向南。
-
-他花了七小时才到他留下蟒蛇的地方。它当然走了。走多远，他无从得知。他从口袋里取出那颗传心石。他找了个能露天盘腿坐着、双眼凝视石头的地方。他用余光看见一只长在茎上的褐色独眼从水面冒出来，但他没理会。他全神贯注于那颗石头。
-
-===Original===
-The stone had a fair polish. He looked at its surface and shut out all the normal sounds from his ears. The stone seemed to be in motion on the inside, and presently that motion communicated itself to his mind. He had a picture of a constrictor, lying sleepily in a pool of brown water surrounded by heavy, deep grass that hung over the banks and grew down into the water.
-
-He heard now the distant bellow of a swamp-ox, the buzzing of aquatic bees. Slowly he turned the stone on its edge and revolved it carefully. When the picture was clearest in his mind he picked out an orientation point in the distant mountains. Then, well pleased, he put the stone in his pocket, got into his diving-suit, screwed on the helmet, adjusted the oxygen, and stepped off into the brown water of the swamp.
-
-The bottom here was steep but it was good. It was hard and not more than knee-deep in mud. He traveled carefully, freezing on occasion when huge shadows moved above him. He was in fifty feet of water and he liked that better because it was easier to go unnoticed. He avoided a patch of electric cactus, for the spines would have electrocuted him even through the suit, and he went far around an area of white bull-root, shaped like women’s legs, because he knew the bull-root was always infested with swamp-razors that would cut through the seams of his diving-suit.
-
-===Chinese===
-
-石头抛光得尚可。他凝视它的表面，把所有寻常声响摒除于耳外。石头内里似乎在动，不一会儿那动态传入了他的脑海。他看见一幅画面：一条蟒蛇，昏昏欲睡地卧在一汪褐水里，四周是厚实深密的草，从岸上垂下来、又长进水里。
-
-他听见远处沼泽牛的吼叫、水栖蜂的嗡鸣。他缓缓把石头侧立起来，小心地转动。当脑海里的画面最清晰时，他在远山选定了一个定向点。然后，他满意地把石头放回口袋，套上潜水服，拧上头盔，调好氧气，迈进了沼泽褐色的水里。
-
-这里的底部陡，但不错。硬实，泥只到膝盖以下。他谨慎前行，巨型阴影从头顶移过时便驻足僵立。他在五十英尺深的水里，这反而更合他意，因为不易被发现。他绕开一片电仙人掌，因为它的刺即便隔着潜水服也能把他电死；他还远远绕开一片白牛根区——那东西形状像女人的腿——因为他知道牛根上总是爬满沼泽剃刀鱼，会割穿他潜水服的接缝。
-
-===Original===
-When he came out of the water he found his orientation point and kept going. He came to a wide stretch of water, and with the wind at his back, made fast time by climbing on an island of floating grass and going straight across. This was important. He needed to find the constrictor by the time Relegar started after him.
-
-The spider could travel much faster than Grant for it walked on water where Grant was forced to wade on the bottom. But Relegar would wait a while. He wouldn’t want to be on the surface of Venus any longer than necessary, even for half a million dollars, so he would give Grant plenty of time, since there was no danger of his getting away.
-
-Grant was encouraged by the fact that the constrictor did not appear to be far away. Everything here depended on his reaching the saurian two days ahead of Relegar. Not that he expected to run. That was hopeless. But he did have a partial plan. He thought he knew how to recover the stones and to face the Uranian without being immediately killed. And he hoped for some now unforeseen development that subsequently would help him to get through The Pass.
-
-That last item was a weak point, a very weak point, but there was nothing he could do about it now. He could not wait for a plan. He had to go ahead and trust his own ingenuity to devise a means of getting to Aphrodite later. If he could keep Relegar from going back to The Pass until he himself could get through The Pass, then he would be unmolested, for Relegar was master of The Pass, and no entity of any sort, not even as powerful a one as Netse, would touch any being in whom Relegar was interested unless Relegar himself should order it.
-
-If Grant could get through The Pass and across Division Street he would be safe, for Aphrodite proper was under the jurisdiction of the Planetary Police, and even Relegar respected them.
-
-===Chinese===
-
-他出水后找到定向点，继续前进。他来到一片宽阔的水域，背风，爬上一座浮草岛笔直渡过去，速度很快。这很要紧。他需要在雷加出发之前找到蟒蛇。
-
-蜘蛛能比格兰特快得多，因为它能在水面上走，而格兰特不得不在水底跋涉。但雷加会等一等。他不愿在金星地表多待一秒，哪怕为五十万块也不愿意，所以会给格兰特充裕的时间，反正他跑不掉。
-
-蟒蛇似乎不远，这让格兰特受到鼓舞。这里的一切取决于他能否比雷加早两天抵达蜥蜴处。并不是他打算逃跑。那毫无指望。但他确有半个计划。他觉得自己知道如何取回石头、并且面对天王星人不至于立刻送命。他还盼着眼下无法预见的某种变故，日后能助他穿过关口。
-
-这最后一点是个软肋，极软的软肋，但此刻他无能为力。他不能等一个计划成形。他得先走，相信自己的机智能想出日后抵达阿芙洛狄忒的法子。只要他能在自己穿过关口之前，阻止雷加回到关口，他便可安然无恙——因为雷加是关口的霸主，任何类型的实体，哪怕强大如涅茨，都不会去碰雷加感兴趣的人，除非雷加亲自下令。
-
-只要格兰特能穿过关口、跨过分界街（Division Street），他就安全了，因为阿芙洛狄忒本城归行星警察管辖，连雷加都忌惮他们。
-
-===Original===
-Grant found the constrictor on the second day, lying in a shallow pool with only its dorsal spines showing. Working slowly and carefully and entirely under water, he located the saurian’s head, concealed in a clump of floating grass. The reptile was still in something of a torpor from its meal, and Grant had no difficulty in approaching it through the water and attacking it with the heat-gun on the soft part of the neck below the head.
-
-The first bolt must have gone through and severed its spinal column, but Grant risked destruction from the threshing body long enough to burn the head off entirely. He got out on solid ground and waited until sundown for the monster’s contortions to die. Then he worked fast. The flying scavenger-foxes were already settling on the constrictor’s back and tearing out great chunks of flesh. He went back under water and cut out the saurian’s gizzard with the heat-ray. He dragged it off to one side and tremblingly cut it open with his knife, and he was relieved and exultant when he recovered all fifteen of the stones. The bag had disintegrated, but he put the stones carefully in his pockets.
-
-===Chinese===
-
-第二天格兰特找到了蟒蛇，它卧在一汪浅池里，只露出背脊。他缓慢而小心地、全程在水下行动，找到了藏在浮草丛中的蜥蜴头部。这爬虫饭后仍有些昏沉，格兰特从水中靠近它毫不费力，用热枪击打它头下颈部的柔软处。
-
-第一道热弹想必穿透并切断了它的脊柱，但格兰特冒着被抽打身躯砸死的危险，硬是把整颗头烧了下来。他上到实地，等到日落，等这怪物的挣扎停息。然后他动作飞快。飞行的食腐狐已经落到蟒蛇背上，撕下大块大块的肉。他重新潜入水下，用热射线割下蜥蜴的胃。他把它拖到一旁，哆嗦着用刀剖开，找齐十五颗石头时，他如释重负又欣喜若狂。袋子已经腐烂，他把石头小心地装进口袋。
-
-===Original===
-Then he went back once more. He cut off a piece of the hide two feet square. He took only the outer hide, which was dry and which held the great iridescent scales that formed isotopes after death. From some marsh-bamboo and some wire-vines he formed a shield. By that time it was midnight. He turned his light on the pool where the saurian had been, and shuddered. The water was dull red, and alive with creatures fighting each other to get to the carcass. The surface was covered with flying things, some small, some huge, all fighting, fighting. Life on Venus was an eternal, bloody fight. This slaughter, once started, would go on for weeks, until the fighting creatures in this immediate area of the swamp were exhausted.
-
-Grant snapped off the light as clouds of flying things arose. He started down the neck of dry land and walked all night, going as far as he could without submerging, getting out of range of the holocaust around the dead constrictor. Eventually he came to a lavawood tree. He examined it carefully, then climbed it. He found a crotch in the limbs. He lay down and hung his arms and legs over the limbs, pulled the shield over him, and went to sleep.
-
-From the brilliant, blinding light of the sun even through the clouds, and the vapor arising from the surface of the swamp, he knew it was mid-afternoon when he awoke. He started up, but long habit stopped him almost as soon as he moved. He opened his eyes and was fully awake, listening for the sound that had awakened him. He heard it, a rasping noise like the sound of a knife-blade scraped against the grain of a fresh hog-skin. He looked across the swamp. Less than fifty yards away was Relegar, walking toward him on the water. The sound came from the scraping of his gray poison-mandibles against each other.
-
-===Chinese===
-
-然后他又回去了一趟。他割下一块两英尺见方的皮。他只取外皮，那是干燥的、带着死后会形成同位素的大块虹彩鳞片。他用一些沼泽竹和一些铁丝藤编了一面盾牌。到那时已是半夜。他把灯照向蜥蜴先前所在的池子，一阵战栗。水是暗红的，挤满了互相厮杀着想够到尸体的生物。水面盖满了飞行的东西，有小的，有大的，全都在厮杀、厮杀。金星上的生命是一场永恒的血腥厮杀。这场屠杀一旦开始，就会持续数周，直到沼泽这一带参与厮杀的生物都精疲力竭。
-
-成群的飞行生物腾起，格兰特啪地关了灯。他沿着旱地的狭长地带走去，走了一整夜，尽量不潜水地走远些，远离死蟒周围那场大屠杀。他终于来到一棵熔岩木树前。他仔细检查，然后爬了上去。他在枝杈间找到一个分叉。他躺下，把四肢搭在枝上，把盾牌拉过来盖住自己，睡了。
-
-从即便穿过云层也刺目耀眼的阳光，以及沼泽表面蒸腾的水汽判断，他醒来时知道是午后了。他猛地一坐起，可多年养成的习惯几乎在他刚一动时就制止了他。他睁开眼，彻底清醒，侧耳捕捉那唤醒他的声响。他听见了——一种粗厉的摩擦声，像刀刃逆着刮过新鲜猪皮的声响。他望过沼泽。不到五十码外，是雷加，正踏水朝他走来。那声响来自他灰色毒螯相互摩擦。
-
-===Original===
-Relegar’s mouth, as wide as his body, was open. The two bulbous eyes gleamed like pieces of polished metal. They saw Grant. The spider’s sixteen jointed legs, that held his purple body three feet above the water, moved too fast for Grant to follow them. The Uranian skittered across a hundred feet of water and walked out on the land.
-
-His bone-scraping voice came to Grant in the tree. “I’ll take the stones now.” It was a sinister voice. Grant felt a crawling, instinctive horror as the spider came toward him, its jointed legs moving delicately. “You’ve saved me some trouble by finding them.”
-
-Grant overcame his paralysis and reached for the heat-gun. Relegar saw the motion and stopped. “You can’t hurt me with that heat-projector,” he said. “You might shoot off a leg, but I’d have you half eaten before you could fire a second bolt.”
-
-The knowledge hit Grant with what was almost a shock that there was some way he could get the best of Relegar, otherwise the big spider would not have spoken at all. He well knew that he couldn’t kill Relegar with the heat-gun. He could burn off a leg, yes, but he doubted that the infra-rays would affect the spider’s body at all. He moved a little on the limbs, got a hold on the snake-skin shield, and dropped to the ground.
-
-===Chinese===
-
-雷加那张和身体一样宽的嘴张着。两只球状眼像擦亮的金属片般发亮。它们看见了格兰特。蜘蛛那撑起紫色身子、使之离水三英尺的十六只关节腿，动得格兰特都跟不上。天王星人掠过一百英尺的水面，走上了陆地。
-
-他那刮骨般的嗓音传到树上的格兰特耳中。「我现在就要石头。」这是个阴森的嗓音。蜘蛛朝他逼近，关节腿精巧地移动，格兰特感到一种爬行般本能的恐惧。「你替我找到它们，省了我不少麻烦。」
-
-格兰特克服了瘫软，伸手去够热枪。雷加看见这动作，停下。「你那热射线伤不了我，」他说，「你也许能打断一条腿，但你打第二发之前我就能吃掉你半截。」
-
-一个认知几乎像电击般击中格兰特：他定有某种办法能胜过雷加，否则这大蜘蛛根本不会开口。他清楚热枪杀不死雷加。他能烧断一条腿，是的，但他怀疑红外线对蜘蛛的身体能有多大影响。他在枝上挪了挪，抓住蛇皮盾，跳到地上。
-
-===Original===
-Relegar darted forward to meet him. But ten feet away the spider stopped, and Grant knew he had felt the radiation from the snake-skin. Relegar’s mouth hung open, his white fangs gleaming in the red maw. The two bulbous eyes were suddenly shot with the red fire of anger. Grant did not hesitate. As he landed on the ground he fired a heat-bolt at one of Relegar’s left legs. It smoked. There was an odor of burned hair. The queer material of the leg glowed white for an instant and then burned in two and the bottom part dropped off.
-
-Relegar squealed. His two eyes almost exploded in a rage of red. He wasn’t permanently injured—he would grow a new leg—but he was furious because he dared not come close to the shield. The radiation would paralyze him within a couple of seconds. Grant saw his body sag a little on the corner where the leg had been, and then he had one of those flashes of intuition that every being had to have, to live long in the swamp. He knew how to win this fight. He trained the heat-gun on the second leg on the same side and pressed the trigger. That leg burned in two and Relegar’s body sagged still more.
-
-Grant started on the third one. A feeling of triumph was growing in him. Then Relegar charged.
-
-===Chinese===
-
-雷加窜上前迎他。可十英尺开外蜘蛛停下了，格兰特知道他感受到了蛇皮的辐射。雷加的嘴大张着，白色毒牙在红色的喉腔里闪光。两只球状眼骤然迸出愤怒的红火。格兰特毫不迟疑。他一落地就朝雷加左侧一条腿开了一发热弹。它冒了烟。一股烧焦毛发的气味。那条腿那种奇特的材质白光一闪，随即烧断，下半截掉了下来。
-
-雷加尖叫。两只眼几乎在红色的狂怒中爆炸。他并非永久受伤——他会长出新腿——但他暴怒，因为他不敢靠近那面盾牌。辐射几秒内就能让他瘫痪。格兰特看见他的身体在断腿那一角略略下塌，接着他有了那种直觉的闪念——要在沼泽活久，每个生灵都必须有这种直觉。他知道如何赢下这一仗。他把热枪对准同侧第二条腿，扣下扳机。那条腿烧断了，雷加的身体又塌下去些。
-
-格兰特开始烧第三条。一种胜利感在他胸中生长。然后雷加冲了过来。
-
-===Original===
-Grant hadn’t expected that. There was little he could do but hold the shield frantically before him to try to ward off the fangs and the mandibles.
-
-He had had no idea that the Uranian’s body was so heavy. It seemed to Grant the thing must weigh three or four hundred pounds. It thundered into him and knocked him over as if he had been a straw. The heavy hoofs galloped over him. He was surprised, but he rolled on over and came to his feet, shooting.
-
-He got the fourth and fifth legs this time. Relegar’s body sagged considerably, but the spider, his entire body turning red with rage, spun around and charged again. This time the great mouth was open, the fangs ready, and the mandibles were extended. Grant left himself open until he could feel the spider’s fetid breath in his face, then he flung out his shield.
-
-The sharp fangs struck it. Relegar turned into a tornado of fury for perhaps a second, trying to shake the skin from his teeth. But it was too late. The skin came loose, but the radiation had paralyzed the spider. He sank feebly to the ground with the shield under him. His eyes glared with unutterable malignant hate, but that was all. His muscles were impotent.
-
-Grant stood a few feet away, getting his breath, feeling the trip-hammer in his temple slow down to normal. Then he aimed. The sixth, seventh, and eighth leg burned off. He put the pistol in its holster.
-
-===Chinese===
-
-格兰特没料到这一手。他除了疯狂地把盾牌挡在身前、试图挡开毒牙和毒螯之外，几乎无能为力。
-
-他根本没想到天王星人的身体会这么重。格兰特觉得这玩意儿少说三四百磅。它轰地撞上他，把他像根稻草似的撞翻。沉重的蹄子从他身上踏过。他吃惊，但他顺势一滚站了起来，开火。
-
-这回他打断了第四、第五条腿。雷加的身体明显下塌，可这蜘蛛——整个身子因狂怒变红——旋转着再次冲来。这回大嘴张着，毒牙就位，毒螯伸出。格兰特敞开门户，直到能感到蜘蛛腥臭的气息扑在脸上，才猛地把盾牌甩出去。
-
-锋利的毒牙咬中了它。雷加化作一团风暴般的狂怒，大约有一秒钟，拼命想把蛇皮从牙上甩掉。可太迟了。蛇皮松脱了，但辐射已经瘫痪了蜘蛛。他虚弱地瘫倒在地，盾牌压在身下。他的眼中燃烧着无法言喻的恶毒仇恨，但仅此而已。他的肌肉已无力。
-
-格兰特站在几英尺外喘气，感觉太阳穴里那柄汽锤渐渐缓回正常。然后他瞄准。第六、第七、第八条腿烧断了。他把枪插回枪套。
-
-===Original===
-“I’m not going to try to kill you,” he said. “I suppose that’s impossible anyway, short of cutting you up into small pieces, and I don’t relish that idea. But I’ll leave you the snake-skin. It will have passed the peak of its radioactivity by tomorrow and you can start back for The Pass. But you won’t go back very fast. You’ve got legs on only one side. It’s going to be slow navigating, especially on water. In fact, I think maybe you’ll have to wait until you grow some new legs.”
-
-He patted his pockets filled with half a million dollars’ worth of echindul stones. “Long before that I’ll be in Aphrodite depositing my stones at the First Interplanetary Bank.”
-
-He watched Relegar’s eyes turn dead, cold black, then he screwed on his helmet, adjusted the oxygen, and stepped off into the brown water. He felt rather good, wading through the mud at the bottom of the swamp. He was somewhat astonished that it had fallen to him, a nobody, to be the means of breaking up Relegar’s hold on The Pass. But it was a very satisfactory feeling. He thought about Beth and New Jersey and strawberries with fresh cream. He sighed happily. His luck had changed.
-
-===Chinese===
-
-「我不打算杀你，」他说，「反正那大概也不可能，除非把你切成碎片，我可没兴趣干那事。但蛇皮我留给你。到明天它的放射性就会过峰，你就可以动身回关口了。不过你走不了多快。你只剩一边有腿。这样行进会很慢，尤其是在水上。其实，我想你多半得等到长出些新腿来。」
-
-他拍了拍装满五十万美元埃金杜尔石头的口袋。「早在那之前，我就会到阿芙洛狄忒，把石头存进第一星际银行了。」
-
-他看着雷加的眼睛变成死寂、冰冷的黑，然后拧上头盔，调好氧气，迈进褐色的水里。在沼泽底踩着泥跋涉，他感觉相当不错。落到他这个无名小卒头上、成为打破雷加对关口控制的契机，他有些诧异。但这感觉很惬意。他想着贝丝、新泽西，还有配着鲜奶油的草莓。他幸福地叹了口气。他的运气转了。
+这一天的活儿，干得不赖。

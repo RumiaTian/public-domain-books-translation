@@ -11,38 +11,6 @@
 
 ### To Alice, Three Years Old /
 
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
-### To Alice, Three Years Old /
-
 ### To Alice, Three Years Old / 
 ===Original===
 
@@ -113,38 +81,6 @@ We know the whole conspiracy!
 
 ### Preface /
 
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
 ### Preface / 
 ===Original===
 
@@ -212,38 +148,6 @@ September, 1924.
 
 ### The Song of the Indian Wars /
 
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
-### The Song of the Indian Wars /
-
 ### The Song of the Indian Wars / 
 ===Original===
 
@@ -254,38 +158,6 @@ September, 1924.
 印第安战争之歌
 
 ## I The Sowing of the Dragon / 一 播撒龙种
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
-
-## I The Sowing of the Dragon /
 
 ## I The Sowing of the Dragon /
 
@@ -706,36 +578,6 @@ Of wild marauders.
 劫掠者们远遁的蹄声。
 
 ## II Red Cloud / 二 红云
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
-
-## II Red Cloud /
 
 ## II Red Cloud /
 
@@ -1888,34 +1730,6 @@ Lifted a feeble fist at him and screamed.
 朝他举起无力的拳头，尖声咒骂。
 
 ## III The Council on the Powder / 三 波德河上的议事
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
-
-## III The Council on the Powder /
 
 ## III The Council on the Powder /
 
@@ -3158,32 +2972,6 @@ That leaped and sang as wolves do, yet were men.
 
 ## IV Fort Phil Kearney /
 
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
-## IV Fort Phil Kearney /
-
 ## IV Fort Phil Kearney / 
 ===Original===
 
@@ -4396,30 +4184,6 @@ He had no news of Fetterman.
 
 ## V Rubbed Out /
 
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
-## V Rubbed Out /
-
 ## V Rubbed Out / 
 ===Original===
 
@@ -5060,28 +4824,6 @@ Round Fort Phil Kearney mourning for the slain.
 为阵亡者哀悼。
 
 ## VI The Wagon Boxes / 六 货车箱
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
-
-## VI The Wagon Boxes /
 
 ## VI The Wagon Boxes /
 
@@ -6678,24 +6420,6 @@ Knee-deep in standing arrows.
 他们齐膝立在插立的箭丛中。
 
 ## VII Beecher’s Island / 七 比彻岛
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
-
-## VII Beecher’s Island /
 
 ## VII Beecher’s Island /
 
@@ -8976,18 +8700,6 @@ The cavalry from Wallace!
 
 ## VIII The Yellow God /
 
-## VIII The Yellow God /
-
-## VIII The Yellow God /
-
-## VIII The Yellow God /
-
-## VIII The Yellow God /
-
-## VIII The Yellow God /
-
-## VIII The Yellow God /
-
 ## VIII The Yellow God / 
 ===Original===
 
@@ -9804,16 +9516,6 @@ Pursued what no pursuing overtakes.
 
 ## IX The Village of Crazy Horse /
 
-## IX The Village of Crazy Horse /
-
-## IX The Village of Crazy Horse /
-
-## IX The Village of Crazy Horse /
-
-## IX The Village of Crazy Horse /
-
-## IX The Village of Crazy Horse /
-
 ## IX The Village of Crazy Horse / 
 ===Original===
 
@@ -10593,14 +10295,6 @@ Aroused the camp. Night howled along the slough.
 
 ## X The Sun Dance /
 
-## X The Sun Dance /
-
-## X The Sun Dance /
-
-## X The Sun Dance /
-
-## X The Sun Dance /
-
 ## X The Sun Dance / 
 ===Original===
 
@@ -11241,12 +10935,6 @@ Gave power to his people.
 把力量给了他的人民。
 
 ## XI The Seventh Marches / 十一 第七骑兵团开拔
-
-## XI The Seventh Marches /
-
-## XI The Seventh Marches /
-
-## XI The Seventh Marches /
 
 ## XI The Seventh Marches /
 
@@ -11892,10 +11580,6 @@ And ghost-mules answered.
 幽灵的骡子作了应答。
 
 ## XII High Noon on the Little Horn / 十二 小角河上的正午
-
-## XII High Noon on the Little Horn /
-
-## XII High Noon on the Little Horn /
 
 ## XII High Noon on the Little Horn /
 

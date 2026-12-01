@@ -1,3 +1,14 @@
+===Original===
+To
+
+ Charles Prestwich Scott.
+
+===Chinese===
+
+谨献
+
+ 查尔斯·普雷斯维奇·斯科特（Charles Prestwich Scott）。
+
 ## Introduction1 / 引言
 
 ===Original===
@@ -35,25 +46,6 @@ Edward Garnett.
 
 ===Chinese===
 爱德华·加尼特（Edward Garnett）。
-
-===Original===
-To
-
- Charles Prestwich Scott.
-
-===Chinese===
-
-谨献
-
- 查尔斯·普雷斯维奇·斯科特（Charles Prestwich Scott）。
-
-## Endnotes / 尾注
-
-===Original===
-1. Reprinted in part from *The Academy* of April 4th, 1903. ↩︎
-
-===Chinese===
-1. 部分内容转载自1903年4月4日《学院》（*The Academy*）杂志。↩︎
 
 ## Epigraph / 题词
 
@@ -596,176 +588,6 @@ From the merest thin slit, as it were, between his eyelids, Iden watched the mic
 
 ===Chinese===
 艾登从他那仿佛只有一丝缝隙的眼皮之间，注视着老鼠们在他膝头吃食、跑来跑去，直到它们吃完了每一粒碎屑，顺着他的腿溜到地板上。
-
-## IX
-
-===Original===
-This discordance between her father and mother hurt Amaryllis' affectionate heart exceedingly. It seemed to be always breaking out all the year round.
-
-===Chinese===
-父母之间的分歧深深刺痛了阿玛丽莉斯（Amaryllis）那颗多情的心。这种不和似乎整年都在不断地爆发。
-
-===Original===
-Of a summer's eve, when the day's work among the hot hay was done, Iden would often go out and sit under the russet apple till the dew had filled the grass like a green sea. When the tide of the dew had risen he would take off his heavy boots and stockings, and so walk about in the cool shadows of eve, paddling in the wet grass. He liked the refreshing coolness and the touch of the sward. It was not for washing, because he was scrupulously clean under the ragged old coat; it was because he liked the grass. There was nothing very terrible in it; men, and women, too, take off their shoes and stockings, and wade about on the sands at the sea, and no one thinks that it is anything but natural, reasonable, and pleasant. But, then, you see, *everybody* does it at the seaside, and Iden alone waded in the dew, and that was his crime—that he alone did it.
-
-===Chinese===
-夏日的傍晚，当一天在燥热的干草中劳作完毕后，艾登（Iden）常常会出门坐在那棵褐苹果树下，直到露水盈盈如一片碧绿的海洋铺满草地。待露潮涨起，他便脱去沉重的靴子和袜子，在黄昏清凉的阴影中踩着湿漉漉的草地漫步。他喜欢那沁人心脾的凉意和草皮的触感。他这样做并非为了清洗——他那件破旧外套底下其实整洁得无可挑剔——而是因为他喜欢草地。这本来算不上什么大不了的事：男人也好，女人也罢，都会脱了鞋袜在海边的沙滩上蹚水，没有人觉得这有何不妥，反倒觉得自然、合理、惬意。可是你看，*人人*都在海边这么做，唯独艾登独自在露水中蹚水，这便是他的"罪过"——唯独他一人这么干。
-
-===Original===
-The storm and rage of Mrs. Iden whenever she knew he was paddling in the grass was awful. She would come shuffling out—she had a way of rubbing her shoes along the ground when irritated with her hands under her apron, which she twisted about—and pelt him with scorn.
-
-===Chinese===
-每当艾登太太（Mrs. Iden）发觉他又在草地上蹚水时，那暴风骤雨般的怒火简直吓人。她会拖着脚蹭出来——她一生气就双手揪着围裙在身前绞来绞去，脚上的鞋子一路在地上蹭着——然后劈头盖脸地丢来一通嘲骂。
-
-===Original===
-"There, put your boots on—do, and hide your nasty feet!" (Iden had a particularly white skin, and feet as white as a lady's.) "Disgusting! Nobody ever does it but you, and you ought to be ashamed of yourself! Anything more disgusting I never heard of. Nobody else but you would ever think of such a thing; makes me feel queer to see you."
-
-===Chinese===
-"行了，穿上你的靴子吧——快点，把你那双恶心的脚藏起来！"（艾登皮肤特别白，双脚白得跟淑女的一样。）"真恶心！除了你没别人干这种事，你该害臊才对！再没比这更恶心的事了。除了你谁会想出这种事来；看见你我就浑身不自在。"
-
-===Original===
-Shuffling about, and muttering to herself, "Nobody else"—that was the sin and guilt of it—by-and-by Mrs. Iden would circle round to where he had left his boots, and, suddenly seizing them, would fling them in the ditch.
-
-===Chinese===
-她拖着脚来回踱步，嘴里念叨着"没别人"——这正是他罪孽和过失所在——不一会儿，艾登太太就绕到他脱靴子的地方，猛地抓起靴子，一把扔进了沟里。
-
-===Original===
-And I verily believe, in the depth of her indignation, if she had not been afraid to touch firearms, she would have brought out the gun, and had a shot at him.
-
-===Chinese===
-我深信不疑，若不是她惧怕碰枪，她盛怒之下准会搬出猎枪来朝他开上一枪。
-
-===Original===
-After a time Iden left his old post at the russet apple, and went up the meadow to the horse-chestnut trees that he himself had planted, and there, in peace and quietness and soft cool shadow, waded about in the dew, without anyone to grumble at him.
-
-===Chinese===
-过了一阵，艾登离开了褐苹果树下的老地方，走到草场上头他自己种的那些七叶树下，在那儿平平静静地、在柔和清凉的树荫中踏着露水漫步，再没有人来抱怨他了。
-
-===Original===
-How crookedly things are managed in this world!
-
-===Chinese===
-这世上的事安排得何等歪歪扭扭！
-
-===Original===
-It is the modern fashion to laugh at the East, and despise the Turks and all their ways, making Grand Viziers of barbers, and setting waiters in high places, with the utmost contempt for anything reasonable—all so incongruous and chance-ruled. In truth, all things in our very midst go on in the Turkish manner; crooked men are set in straight places, and straight people in crooked places, just the same as if we had all been dropped promiscuously out of a bag and shook down together on the earth to work out our lives, quite irrespective of our abilities and nature. Such an utter jumble!
-
-===Chinese===
-如今时兴嘲笑东方人，鄙夷土耳其人及其种种作风——让理发师当上大维齐尔，把侍者安插到高位上，对一切合情合理的事物嗤之以鼻——全都这么不伦不类、听天由命。其实，我们身边的一切也无不如此：歪人被摆到正位上，正人被塞进歪处，仿佛我们全是从一个袋子里胡乱倒出来、撒在地上各奔前程的，全然不顾各自的能力与天性。好一锅大杂烩！
-
-===Original===
-Here was Iden, with his great brain and wonderful power of observation, who ought to have been a famous traveller in unexplored Africa or Tibet, bringing home rarities and wonders; or, with his singular capacity for construction, a leading engineer, boring Mont Cenis Tunnels and making Panama Canals; or, with his Baconian intellect, forming a new school of philosophy—here was Iden, tending cows, and sitting, as the old story goes, undecidedly on a stile—sitting astride—and eternally sitting, and unable to make up his mind to get off on one side or the other.
-
-===Chinese===
-艾登这人，天资卓越，观察力惊人，本该成为名扬天下的旅行家，深入未探明的非洲或西藏，带回奇珍异宝；或者凭他那超凡的建造才能，当个首席工程师，去凿穿蒙塞尼隧道、开挖巴拿马运河；又或者凭他那培根式的才智，开创一个新哲学流派——可艾登呢，却在放牛，而且正如老故事里说的那样，犹犹豫豫地骑在篱笆上——两腿叉开坐着——永远坐着，下不了决心从哪边跳下来。
-
-===Original===
-Here was Mrs. Iden, who had had a beautiful shape and expressive eyes, full in her youth of life and fire, who ought to have led the gayest life in London and Paris alternately, riding in a carriage, and flinging money about in the most extravagant, joyous, and good-natured manner—here was Mrs. Iden making butter in a dull farmhouse, and wearing shoes out at the toes.
-
-===Chinese===
-艾登太太年轻时身段曼妙、双眸传神，浑身充满生命的活力与热情，本该在伦敦和巴黎之间过着最欢快的日子，坐马车兜风，以最挥霍、最快活、最和善的方式挥金如土——可艾登太太呢，却在一个死气沉沉的农庄里搅黄油，脚上的鞋子都磨穿了脚趾。
-
-===Original===
-So our lives go on, rumble-jumble, like a carrier's cart over ruts and stones, thumping anyhow instead of running smoothly on new-mown sward like a cricket-ball.
-
-===Chinese===
-我们的生活就是这样磕磕绊绊、乱七八糟，像运货马车碾过车辙和石块一样颠簸，哪儿都在乱撞，而非像板球在新割的草坪上那样平滑地滚动。
-
-===Original===
-It all happens in the Turkish manner.
-
-===Chinese===
-一切尽以土耳其式的方式发生。
-
-===Original===
-Another time there would come a letter from one of the Flammas in London. Could they spare a little bag of lavender?—they grew such lovely sweet lavender at Coombe Oaks. Then you might see Mr. and Mrs. Iden cooing and billing, soft as turtledoves, and fraternising in the garden over the lavender hedge. Here was another side, you see, to the story.
-
-===Chinese===
-另一次，会收到来自伦敦弗拉玛（Flamma）家的一封信。能不能匀一小袋薰衣草给他们？——他们库姆橡树庄园（Coombe Oaks）种的薰衣草又香又甜，可爱极了。这时你就能看到艾登先生和太太像斑鸠一样柔情脉脉，在花园里的薰衣草篱笆旁相亲相爱。你看，这故事还有另外一面呢。
-
-===Original===
-Mrs. Iden was very fond of lavender, the scent, and the plant in every form. She kept little bags of it in all her drawers, and everything at Coombe Oaks upstairs in the bedrooms had a faint, delicious lavender perfume. There is nothing else that smells so sweet and clean and dry. You cannot imagine a damp sheet smelling of lavender.
-
-===Chinese===
-艾登太太非常喜欢薰衣草，爱它的香气，也爱它的一切形态。她所有抽屉里都放着薰衣草小布袋，库姆橡树庄园楼上卧室里的每样东西都带着一缕淡雅怡人的薰衣草清香。没有别的什么气味能如此甜美、洁净又干爽。你绝想象不出一张潮湿的床单能散发出薰衣草的香气来。
-
-===Original===
-Iden himself liked lavender, and used to rub it between his finger and thumb in the garden, as he did, too, with the black-currant leaves and walnut-leaves, if he fancied anything he had touched might have left an unpleasant odour adhering to his skin. He said it cleaned his hands as much as washing them.
-
-===Chinese===
-艾登自己也喜欢薰衣草，常在花园里用拇指和食指揉搓它；若是觉得碰过什么沾上了难闻的气味，他还会揉搓黑加仑叶和核桃叶。他说这样洗手跟用水洗一样干净。
-
-===Original===
-Iden liked Mrs. Iden to like lavender because his mother had been so fond of it, and all the sixteen carved oak-presses which had been so familiar to him in boyhood were full of a thick atmosphere of the plant.
-
-===Chinese===
-艾登乐见艾登太太也喜欢薰衣草，因为他母亲生前就对它情有独钟，而他少年时代无比熟悉的那十六只雕花橡木衣柜里，至今仍弥漫着薰衣草的浓郁气息。
-
-===Original===
-Long since, while yet the honeymoon bouquet remained in the wine of life, Iden had set a hedge of lavender to please his wife. It was so carefully chosen, and set, and watched, that it grew to be the finest lavender in all the country. People used to come for it from round about, quite certain of a favourable reception, for there was nothing so sure to bring peace at Coombe Oaks as a mention of lavender.
-
-===Chinese===
-很久以前，当蜜月的花束还插在生命之酒中时，艾登就种了一道薰衣草篱笆来取悦妻子。他精心挑选、仔细栽种、悉心看护，终于种出了全乡最好的薰衣草。四面八方的人常来讨要，全然不担心被拒，因为在库姆橡树庄园，没有比提到薰衣草更能确保宾主尽欢的事了。
-
-===Original===
-But the letter from the Flammas was the great event—from London, all that way, asking for some Coombe Oaks lavender! Then there was billing and cooing, and fraternising, and sunshine in the garden over the hedge of lavender. If only it could have lasted! Somehow, as people grow older there seems so much grating of the wheels.
-
-===Chinese===
-可弗拉玛家的这封信却是那年头的大事——从伦敦那么远的地方写来，竟然想要库姆橡树庄园的薰衣草！于是便是一番卿卿我我、手足情深，薰衣草篱笆上空阳光灿烂。但愿这般情感能长久！然而不知怎的，人一上了年纪，生活的轮轴就像生了锈，到处咯咯作响。
-
-===Original===
-In time, long time, people's original feelings get strangely confused and overlaid. The churchwardens of the eighteenth century plastered the fresco paintings of the fourteenth in their churches—covered them over with yellowish mortar. The mould grows up, and hides the capital of the fallen column; the acanthus is hidden in earth. At the foot of the oak, where it is oldest, the bark becomes dense and thick, impenetrable, and without sensitiveness; you may cut off an inch thick without reaching the sap. A sort of scale or caking in long, long time grows over original feelings.
-
-===Chinese===
-日久天长，人们最初的感情便渐渐变得迷离而层层覆盖。十八世纪的教堂管事用灰浆涂盖了十四世纪的壁画——将它们埋在黄褐色的灰泥之下。霉菌蔓生，遮住了倒塌柱子的柱头；莨苕叶饰深埋泥土。橡树最古老的底部，树皮变得又密又厚，坚不可摧，毫无知觉；你砍下一寸厚也见不到树汁。一层类似鳞片或硬壳的东西，在漫长的岁月里渐渐长在了最初的感情之上。
-
-===Original===
-There was no one in the world so affectionate and loving as Mrs. Iden—no one who loved a father so dearly; just as Amaryllis loved *her* father.
-
-===Chinese===
-世间再没有比艾登太太更深情慈爱的人了——再没有谁如此挚爱自己的父亲；正如阿玛丽莉斯深爱*她的*父亲一样。
-
-===Original===
-But after they had lived at Coombe Oaks thirty years or so, and the thick dull bark had grown, after the scales or caking had come upon the heart, after the capital of the column had fallen, after the painting had been blurred, it came about that old Flamma, Mrs. Iden's father, died in London.
-
-===Chinese===
-然而在库姆橡树庄园住了大约三十年之后——在那层厚重迟钝的树皮长成之后，在那层鳞甲或硬壳覆上心头之后，在柱头倒塌之后，在壁画模糊之后——艾登太太的父亲老弗拉玛在伦敦去世了。
-
-===Original===
-After thirty years of absolute quiet at Coombe Oaks, husband and wife went up to London to the funeral, which took place at one of those fearful London cemeteries that strike a chill at one's very soul. Of all the horrible things in the world there is nothing so calmly ghastly as a London cemetery.
-
-===Chinese===
-经过库姆橡树庄园三十年的绝对宁静之后，夫妻俩前往伦敦参加葬礼。葬礼在一处令人毛骨悚然的伦敦公墓举行，那地方直往人的灵魂深处灌入寒意。世间种种可怕之物中，再没有比伦敦公墓更阴森惨淡的了。
-
-===Original===
-In the evening, after the funeral, Mr. and Mrs. Iden went to the theatre.
-
-===Chinese===
-葬礼当晚，艾登先生和太太去了剧院。
-
-===Original===
-"How frivolous! How unfeeling!" No, nothing of the sort; how truly sad and human, for to be human is to be sad. That men and women should be so warped and twisted by the pressure of the years out of semblance to themselves; that circumstances should so wall in their lives with insurmountable cliffs of granite facts, compelling them to tread the sunless gorge; that the coldness of death alone could open the door to pleasure.
-
-===Chinese===
-"多轻浮！多无情！"不，绝非如此；这恰恰是何等真切的悲凉与人性，因为做人便是悲凉。男人和女人竟被岁月的压力扭曲得面目全非，不复当年模样；环境竟用花岗岩般不可逾越的峭壁将他们的生活层层围堵，逼他们踏入不见天日的峡谷；唯有死亡的冰冷才能打开通向快乐的大门。
-
-===Original===
-They sat at the theatre with grey hearts. With the music and the song, the dancing, the colours and gay dresses, it was sadder there than in the silent rooms at the house where the dead had been. Old Flamma alone had been dead *there*; they were dead here. Dead in life—at the theatre.
-
-===Chinese===
-他们怀着灰暗的心坐在剧院里。音乐与歌声、舞蹈、色彩与华丽的衣裳，让这里比停放遗体的寂静房间更加悲伤。老弗拉玛只是在*那里*死了；他们却在这里死了。在活着的时候就死了——在剧院里。
-
-===Original===
-They had used to go joyously to the theatre thirty years before, when Iden came courting to town; from the edge of the grave they came back to look on their own buried lives.
-
-===Chinese===
-三十年前，当艾登进城求爱时，他们曾高高兴兴地去剧院；如今，他们从坟墓的边缘回过头来，看着自己被埋葬的一生。
-
-===Original===
-If you will only *think*, you will see it was a most dreadful and miserable incident, that visit to the theatre after the funeral.
-
-===Chinese===
-只要你肯*想一想*，你就会明白，葬礼之后去剧院这件事，是多么可怕而悲惨。
 
 ## V / 第V章
 
@@ -1554,6 +1376,176 @@ In the oratory of abuse there is no resource so successful as raking up the weak
 艾登一把从桌上抓了块面包塞进一个口袋，猛地拉开烤箱门，抓了个烤苹果塞进另一个口袋，就这么走了出去，到田里的一棵树下安安静静地吃他的东西。
 
 在骂人的学问里，没有什么比翻对手家里的老底更管用的了，尤其是结了婚的夫妻之间——他们彼此知根知底，什么隐私都聊过，每条软肋都一清二楚。罗伯特怎么喝酒，汤姆怎么赌钱，萨姆怎么骂人，比尔怎么揍老婆，约瑟夫怎么按波提乏（Potiphar）的老婆吩咐办事，你舅舅为什么不得不逃到西班牙——诸如此类，无穷无尽，跟乘法表似的。
+
+## IX
+
+===Original===
+This discordance between her father and mother hurt Amaryllis' affectionate heart exceedingly. It seemed to be always breaking out all the year round.
+
+===Chinese===
+父母之间的分歧深深刺痛了阿玛丽莉斯（Amaryllis）那颗多情的心。这种不和似乎整年都在不断地爆发。
+
+===Original===
+Of a summer's eve, when the day's work among the hot hay was done, Iden would often go out and sit under the russet apple till the dew had filled the grass like a green sea. When the tide of the dew had risen he would take off his heavy boots and stockings, and so walk about in the cool shadows of eve, paddling in the wet grass. He liked the refreshing coolness and the touch of the sward. It was not for washing, because he was scrupulously clean under the ragged old coat; it was because he liked the grass. There was nothing very terrible in it; men, and women, too, take off their shoes and stockings, and wade about on the sands at the sea, and no one thinks that it is anything but natural, reasonable, and pleasant. But, then, you see, *everybody* does it at the seaside, and Iden alone waded in the dew, and that was his crime—that he alone did it.
+
+===Chinese===
+夏日的傍晚，当一天在燥热的干草中劳作完毕后，艾登（Iden）常常会出门坐在那棵褐苹果树下，直到露水盈盈如一片碧绿的海洋铺满草地。待露潮涨起，他便脱去沉重的靴子和袜子，在黄昏清凉的阴影中踩着湿漉漉的草地漫步。他喜欢那沁人心脾的凉意和草皮的触感。他这样做并非为了清洗——他那件破旧外套底下其实整洁得无可挑剔——而是因为他喜欢草地。这本来算不上什么大不了的事：男人也好，女人也罢，都会脱了鞋袜在海边的沙滩上蹚水，没有人觉得这有何不妥，反倒觉得自然、合理、惬意。可是你看，*人人*都在海边这么做，唯独艾登独自在露水中蹚水，这便是他的"罪过"——唯独他一人这么干。
+
+===Original===
+The storm and rage of Mrs. Iden whenever she knew he was paddling in the grass was awful. She would come shuffling out—she had a way of rubbing her shoes along the ground when irritated with her hands under her apron, which she twisted about—and pelt him with scorn.
+
+===Chinese===
+每当艾登太太（Mrs. Iden）发觉他又在草地上蹚水时，那暴风骤雨般的怒火简直吓人。她会拖着脚蹭出来——她一生气就双手揪着围裙在身前绞来绞去，脚上的鞋子一路在地上蹭着——然后劈头盖脸地丢来一通嘲骂。
+
+===Original===
+"There, put your boots on—do, and hide your nasty feet!" (Iden had a particularly white skin, and feet as white as a lady's.) "Disgusting! Nobody ever does it but you, and you ought to be ashamed of yourself! Anything more disgusting I never heard of. Nobody else but you would ever think of such a thing; makes me feel queer to see you."
+
+===Chinese===
+"行了，穿上你的靴子吧——快点，把你那双恶心的脚藏起来！"（艾登皮肤特别白，双脚白得跟淑女的一样。）"真恶心！除了你没别人干这种事，你该害臊才对！再没比这更恶心的事了。除了你谁会想出这种事来；看见你我就浑身不自在。"
+
+===Original===
+Shuffling about, and muttering to herself, "Nobody else"—that was the sin and guilt of it—by-and-by Mrs. Iden would circle round to where he had left his boots, and, suddenly seizing them, would fling them in the ditch.
+
+===Chinese===
+她拖着脚来回踱步，嘴里念叨着"没别人"——这正是他罪孽和过失所在——不一会儿，艾登太太就绕到他脱靴子的地方，猛地抓起靴子，一把扔进了沟里。
+
+===Original===
+And I verily believe, in the depth of her indignation, if she had not been afraid to touch firearms, she would have brought out the gun, and had a shot at him.
+
+===Chinese===
+我深信不疑，若不是她惧怕碰枪，她盛怒之下准会搬出猎枪来朝他开上一枪。
+
+===Original===
+After a time Iden left his old post at the russet apple, and went up the meadow to the horse-chestnut trees that he himself had planted, and there, in peace and quietness and soft cool shadow, waded about in the dew, without anyone to grumble at him.
+
+===Chinese===
+过了一阵，艾登离开了褐苹果树下的老地方，走到草场上头他自己种的那些七叶树下，在那儿平平静静地、在柔和清凉的树荫中踏着露水漫步，再没有人来抱怨他了。
+
+===Original===
+How crookedly things are managed in this world!
+
+===Chinese===
+这世上的事安排得何等歪歪扭扭！
+
+===Original===
+It is the modern fashion to laugh at the East, and despise the Turks and all their ways, making Grand Viziers of barbers, and setting waiters in high places, with the utmost contempt for anything reasonable—all so incongruous and chance-ruled. In truth, all things in our very midst go on in the Turkish manner; crooked men are set in straight places, and straight people in crooked places, just the same as if we had all been dropped promiscuously out of a bag and shook down together on the earth to work out our lives, quite irrespective of our abilities and nature. Such an utter jumble!
+
+===Chinese===
+如今时兴嘲笑东方人，鄙夷土耳其人及其种种作风——让理发师当上大维齐尔，把侍者安插到高位上，对一切合情合理的事物嗤之以鼻——全都这么不伦不类、听天由命。其实，我们身边的一切也无不如此：歪人被摆到正位上，正人被塞进歪处，仿佛我们全是从一个袋子里胡乱倒出来、撒在地上各奔前程的，全然不顾各自的能力与天性。好一锅大杂烩！
+
+===Original===
+Here was Iden, with his great brain and wonderful power of observation, who ought to have been a famous traveller in unexplored Africa or Tibet, bringing home rarities and wonders; or, with his singular capacity for construction, a leading engineer, boring Mont Cenis Tunnels and making Panama Canals; or, with his Baconian intellect, forming a new school of philosophy—here was Iden, tending cows, and sitting, as the old story goes, undecidedly on a stile—sitting astride—and eternally sitting, and unable to make up his mind to get off on one side or the other.
+
+===Chinese===
+艾登这人，天资卓越，观察力惊人，本该成为名扬天下的旅行家，深入未探明的非洲或西藏，带回奇珍异宝；或者凭他那超凡的建造才能，当个首席工程师，去凿穿蒙塞尼隧道、开挖巴拿马运河；又或者凭他那培根式的才智，开创一个新哲学流派——可艾登呢，却在放牛，而且正如老故事里说的那样，犹犹豫豫地骑在篱笆上——两腿叉开坐着——永远坐着，下不了决心从哪边跳下来。
+
+===Original===
+Here was Mrs. Iden, who had had a beautiful shape and expressive eyes, full in her youth of life and fire, who ought to have led the gayest life in London and Paris alternately, riding in a carriage, and flinging money about in the most extravagant, joyous, and good-natured manner—here was Mrs. Iden making butter in a dull farmhouse, and wearing shoes out at the toes.
+
+===Chinese===
+艾登太太年轻时身段曼妙、双眸传神，浑身充满生命的活力与热情，本该在伦敦和巴黎之间过着最欢快的日子，坐马车兜风，以最挥霍、最快活、最和善的方式挥金如土——可艾登太太呢，却在一个死气沉沉的农庄里搅黄油，脚上的鞋子都磨穿了脚趾。
+
+===Original===
+So our lives go on, rumble-jumble, like a carrier's cart over ruts and stones, thumping anyhow instead of running smoothly on new-mown sward like a cricket-ball.
+
+===Chinese===
+我们的生活就是这样磕磕绊绊、乱七八糟，像运货马车碾过车辙和石块一样颠簸，哪儿都在乱撞，而非像板球在新割的草坪上那样平滑地滚动。
+
+===Original===
+It all happens in the Turkish manner.
+
+===Chinese===
+一切尽以土耳其式的方式发生。
+
+===Original===
+Another time there would come a letter from one of the Flammas in London. Could they spare a little bag of lavender?—they grew such lovely sweet lavender at Coombe Oaks. Then you might see Mr. and Mrs. Iden cooing and billing, soft as turtledoves, and fraternising in the garden over the lavender hedge. Here was another side, you see, to the story.
+
+===Chinese===
+另一次，会收到来自伦敦弗拉玛（Flamma）家的一封信。能不能匀一小袋薰衣草给他们？——他们库姆橡树庄园（Coombe Oaks）种的薰衣草又香又甜，可爱极了。这时你就能看到艾登先生和太太像斑鸠一样柔情脉脉，在花园里的薰衣草篱笆旁相亲相爱。你看，这故事还有另外一面呢。
+
+===Original===
+Mrs. Iden was very fond of lavender, the scent, and the plant in every form. She kept little bags of it in all her drawers, and everything at Coombe Oaks upstairs in the bedrooms had a faint, delicious lavender perfume. There is nothing else that smells so sweet and clean and dry. You cannot imagine a damp sheet smelling of lavender.
+
+===Chinese===
+艾登太太非常喜欢薰衣草，爱它的香气，也爱它的一切形态。她所有抽屉里都放着薰衣草小布袋，库姆橡树庄园楼上卧室里的每样东西都带着一缕淡雅怡人的薰衣草清香。没有别的什么气味能如此甜美、洁净又干爽。你绝想象不出一张潮湿的床单能散发出薰衣草的香气来。
+
+===Original===
+Iden himself liked lavender, and used to rub it between his finger and thumb in the garden, as he did, too, with the black-currant leaves and walnut-leaves, if he fancied anything he had touched might have left an unpleasant odour adhering to his skin. He said it cleaned his hands as much as washing them.
+
+===Chinese===
+艾登自己也喜欢薰衣草，常在花园里用拇指和食指揉搓它；若是觉得碰过什么沾上了难闻的气味，他还会揉搓黑加仑叶和核桃叶。他说这样洗手跟用水洗一样干净。
+
+===Original===
+Iden liked Mrs. Iden to like lavender because his mother had been so fond of it, and all the sixteen carved oak-presses which had been so familiar to him in boyhood were full of a thick atmosphere of the plant.
+
+===Chinese===
+艾登乐见艾登太太也喜欢薰衣草，因为他母亲生前就对它情有独钟，而他少年时代无比熟悉的那十六只雕花橡木衣柜里，至今仍弥漫着薰衣草的浓郁气息。
+
+===Original===
+Long since, while yet the honeymoon bouquet remained in the wine of life, Iden had set a hedge of lavender to please his wife. It was so carefully chosen, and set, and watched, that it grew to be the finest lavender in all the country. People used to come for it from round about, quite certain of a favourable reception, for there was nothing so sure to bring peace at Coombe Oaks as a mention of lavender.
+
+===Chinese===
+很久以前，当蜜月的花束还插在生命之酒中时，艾登就种了一道薰衣草篱笆来取悦妻子。他精心挑选、仔细栽种、悉心看护，终于种出了全乡最好的薰衣草。四面八方的人常来讨要，全然不担心被拒，因为在库姆橡树庄园，没有比提到薰衣草更能确保宾主尽欢的事了。
+
+===Original===
+But the letter from the Flammas was the great event—from London, all that way, asking for some Coombe Oaks lavender! Then there was billing and cooing, and fraternising, and sunshine in the garden over the hedge of lavender. If only it could have lasted! Somehow, as people grow older there seems so much grating of the wheels.
+
+===Chinese===
+可弗拉玛家的这封信却是那年头的大事——从伦敦那么远的地方写来，竟然想要库姆橡树庄园的薰衣草！于是便是一番卿卿我我、手足情深，薰衣草篱笆上空阳光灿烂。但愿这般情感能长久！然而不知怎的，人一上了年纪，生活的轮轴就像生了锈，到处咯咯作响。
+
+===Original===
+In time, long time, people's original feelings get strangely confused and overlaid. The churchwardens of the eighteenth century plastered the fresco paintings of the fourteenth in their churches—covered them over with yellowish mortar. The mould grows up, and hides the capital of the fallen column; the acanthus is hidden in earth. At the foot of the oak, where it is oldest, the bark becomes dense and thick, impenetrable, and without sensitiveness; you may cut off an inch thick without reaching the sap. A sort of scale or caking in long, long time grows over original feelings.
+
+===Chinese===
+日久天长，人们最初的感情便渐渐变得迷离而层层覆盖。十八世纪的教堂管事用灰浆涂盖了十四世纪的壁画——将它们埋在黄褐色的灰泥之下。霉菌蔓生，遮住了倒塌柱子的柱头；莨苕叶饰深埋泥土。橡树最古老的底部，树皮变得又密又厚，坚不可摧，毫无知觉；你砍下一寸厚也见不到树汁。一层类似鳞片或硬壳的东西，在漫长的岁月里渐渐长在了最初的感情之上。
+
+===Original===
+There was no one in the world so affectionate and loving as Mrs. Iden—no one who loved a father so dearly; just as Amaryllis loved *her* father.
+
+===Chinese===
+世间再没有比艾登太太更深情慈爱的人了——再没有谁如此挚爱自己的父亲；正如阿玛丽莉斯深爱*她的*父亲一样。
+
+===Original===
+But after they had lived at Coombe Oaks thirty years or so, and the thick dull bark had grown, after the scales or caking had come upon the heart, after the capital of the column had fallen, after the painting had been blurred, it came about that old Flamma, Mrs. Iden's father, died in London.
+
+===Chinese===
+然而在库姆橡树庄园住了大约三十年之后——在那层厚重迟钝的树皮长成之后，在那层鳞甲或硬壳覆上心头之后，在柱头倒塌之后，在壁画模糊之后——艾登太太的父亲老弗拉玛在伦敦去世了。
+
+===Original===
+After thirty years of absolute quiet at Coombe Oaks, husband and wife went up to London to the funeral, which took place at one of those fearful London cemeteries that strike a chill at one's very soul. Of all the horrible things in the world there is nothing so calmly ghastly as a London cemetery.
+
+===Chinese===
+经过库姆橡树庄园三十年的绝对宁静之后，夫妻俩前往伦敦参加葬礼。葬礼在一处令人毛骨悚然的伦敦公墓举行，那地方直往人的灵魂深处灌入寒意。世间种种可怕之物中，再没有比伦敦公墓更阴森惨淡的了。
+
+===Original===
+In the evening, after the funeral, Mr. and Mrs. Iden went to the theatre.
+
+===Chinese===
+葬礼当晚，艾登先生和太太去了剧院。
+
+===Original===
+"How frivolous! How unfeeling!" No, nothing of the sort; how truly sad and human, for to be human is to be sad. That men and women should be so warped and twisted by the pressure of the years out of semblance to themselves; that circumstances should so wall in their lives with insurmountable cliffs of granite facts, compelling them to tread the sunless gorge; that the coldness of death alone could open the door to pleasure.
+
+===Chinese===
+"多轻浮！多无情！"不，绝非如此；这恰恰是何等真切的悲凉与人性，因为做人便是悲凉。男人和女人竟被岁月的压力扭曲得面目全非，不复当年模样；环境竟用花岗岩般不可逾越的峭壁将他们的生活层层围堵，逼他们踏入不见天日的峡谷；唯有死亡的冰冷才能打开通向快乐的大门。
+
+===Original===
+They sat at the theatre with grey hearts. With the music and the song, the dancing, the colours and gay dresses, it was sadder there than in the silent rooms at the house where the dead had been. Old Flamma alone had been dead *there*; they were dead here. Dead in life—at the theatre.
+
+===Chinese===
+他们怀着灰暗的心坐在剧院里。音乐与歌声、舞蹈、色彩与华丽的衣裳，让这里比停放遗体的寂静房间更加悲伤。老弗拉玛只是在*那里*死了；他们却在这里死了。在活着的时候就死了——在剧院里。
+
+===Original===
+They had used to go joyously to the theatre thirty years before, when Iden came courting to town; from the edge of the grave they came back to look on their own buried lives.
+
+===Chinese===
+三十年前，当艾登进城求爱时，他们曾高高兴兴地去剧院；如今，他们从坟墓的边缘回过头来，看着自己被埋葬的一生。
+
+===Original===
+If you will only *think*, you will see it was a most dreadful and miserable incident, that visit to the theatre after the funeral.
+
+===Chinese===
+只要你肯*想一想*，你就会明白，葬礼之后去剧院这件事，是多么可怕而悲惨。
 
 ## X
 
@@ -2575,236 +2567,6 @@ Thence he took her to an arched door, nail-studded, in the passage wall, and giv
 ===Chinese===
 他随后带她来到巷道墙上一扇钉满铁钉的拱门前，把钥匙递给她，叫她打开，自己在一旁得意洋洋地看着，仿佛那是一扇通往巨大宝藏的大门。她转动钥匙开了锁，他急急忙忙把她推到前面进去，好像非得抓住这个绝佳的时机不可。
 
-## XIX / 第XIX章
-
-===Original===
-So there was tribulation in three houses. Next morning she scarcely dared come in to breakfast, and opened the door timidly, expecting heavy looks, and to be snapped up if she spoke. Instead of which, on taking her place, Iden carefully cut for her the most delicate slice of ham he could find, and removed the superfluous fat before putting it on her plate. Mrs. Iden had a special jug of cream ready for her﻿—Amaryllis was fond of cream﻿—and enriched the tea with it generously.
-
-===Chinese===
-三家子都闹得鸡飞狗跳。第二天早上她几乎不敢进来吃早饭，怯生生地推开门，等着挨白眼，等着一开口就被训。谁知坐下来后，艾登仔细地给她挑了最精的一片火腿，还把多余的肥肉剔掉才放到她盘里。艾登夫人专门给她备了一壶奶油——阿玛丽莉斯好喝奶油——慷慨地往茶里倒了不少。
-
-===Original===
-“And what did you see at the fair?” asked Iden in his kindest voice, lifting up his saucer﻿—from which he always drank﻿—by putting his thumb under it instead of over, so that his thick little finger projected. He always sipped his tea in this way.
-
-===Chinese===
-“在集市上看见什么了？”艾登用最温和的嗓音问道，他端茶碟——他向来喝茶用茶碟——时把拇指搁在碟底而不是碟沿，粗短的小指翘着。他喝茶向来如此。
-
-===Original===
-“You had plenty of fun, didn’t you?” said Mrs. Iden, still more kindly.
-
-===Chinese===
-“玩得可开心了吧？”艾登夫人说得更和气了。
-
-===Original===
-“I﻿—I don’t know; I did not see much of the fair,” said Amaryllis, at a loss to understand the change of manner.
-
-===Chinese===
-“我——我不知道；我没怎么看集市，”阿玛丽莉斯说，不明白他们态度怎么变了。
-
-===Original===
-Iden smiled at his wife and nodded; Mrs. Iden picked up a letter from the tea-tray and gave it to her daughter:
-
-===Chinese===
-艾登朝妻子笑了笑，点了点头；艾登夫人从茶盘上拿起一封信递给女儿。
-
-===Original===
-“Read.”
-
-===Chinese===
-“念。”
-
-===Original===
-Amaryllis read﻿—it was from Grandfather Iden, furiously upbraiding Iden for neglecting his daughter’s education; she had no reverence, no manners﻿—an undutiful, vulgar girl; she had better not show her face in his house again till she had been taught to know her position; her conduct was not fit for the kitchen; she had not the slightest idea how to behave herself in the presence of persons of quality.
-
-===Chinese===
-阿玛丽莉斯念起来——是艾登祖父（Grandfather Iden）来的信，怒斥艾登疏于女儿的教养；她没有敬畏心，没有规矩——是个不孝顺、粗鄙的丫头；她最好别再登他的门，除非先学会了认清自己的身份；她的做派连厨房都不配待；她压根儿不知道在体面人面前该如何自处。
-
-===Original===
-She put it down before she had finished the tirade of abuse; she did not look up, her face was scarlet.
-
-===Chinese===
-还没念完那通辱骂，她就把信放下了；她没抬头，脸涨得通红。
-
-===Original===
-Iden laughed.
-
-===Chinese===
-艾登笑了。
-
-===Original===
-“Horrid old wretch! Served him right!” said Mrs. Iden. “So glad you vexed him, dear!”
-
-===Chinese===
-“讨厌的老东西！活该！”艾登夫人说，“亲爱的，真高兴你气着他了！”
-
-===Original===
-Amaryllis last night a wretch was this morning a heroine. The grandfather’s letter had done this.
-
-===Chinese===
-昨夜还是个祸害，今早倒成了英雄。全凭祖父这封信。
-
-===Original===
-Iden never complained﻿—never mentioned his father﻿—but of course in his heart he bitterly felt the harsh neglect shown towards him and his wife and their child. He was a man who said the less the more he was moved; he gossiped freely with the men at the stile, or even with a hamlet old woman. Not a word ever dropped from him of his own difficulties﻿—he kept his mind to himself. His wife knew nothing of his intentions﻿—he was over-secretive, especially about money matters, in which he affected the most profound mystery, as if everyone in Coombe was not perfectly aware they could hardly get a pound of sugar on credit.
-
-===Chinese===
-艾登从不抱怨——从不提他父亲——可心里对这冷遇自然苦楚得很。他这人越是动情越说不出话；倒是跟路口台阶上闲聊的男人们，甚至跟村里的老婆婆，东拉西扯起来没完。他自己的难处，他一个字不漏——全憋在心里。他妻子对他的盘算一无所知——他藏得太深，尤其是钱的事，他故弄玄虚得不得了，好像库姆（Coombe）人还不知道他们连一磅糖都赊不来似的。
-
-===Original===
-All the more bitterly he resented the manner in which Grandfather Iden treated him, giving away half-crowns, crown-pieces, shillings, and fourpenny bits to anyone who would flatter his peculiarities, leaving his own descendants to struggle daily with debt and insult.
-
-===Chinese===
-艾登祖父对他的态度，他越发愤恨不平——那老头子动不动就把半克朗、克朗、先令和四便士赏给那些奉承他怪脾气的人，却让自家子孙天天在债务和屈辱里挣扎。
-
-===Original===
-Iden was in reality a very proud man, and the insults of his petty creditors fretted him.
-
-===Chinese===
-艾登骨子里是个很骄傲的人，那些小债主的欺辱让他窝火。
-
-===Original===
-He would have been glad if Amaryllis had become her grandfather’s favourite; as the grandfather had thrown savage words at the girl, so much the more was added to the score against the grandfather.
-
-===Chinese===
-要是阿玛丽莉斯能讨祖父欢心，他本是高兴的；可祖父既然对这丫头恶语相向，那笔账就更得记在老头子头上了。
-
-===Original===
-Mrs. Iden hated the grandfather with every drop of Flamma blood in her veins﻿—hated him above all for his pseudo-Flamma relationship, for old Iden had in his youth been connected with the Flammas in business﻿—hated him for his veneration of the aristocratic and medieval Pamments.
-
-===Chinese===
-艾登夫人恨透了祖父，血管里弗拉玛（Flamma）家族的血每一滴都在恨——尤其恨他那层虚情假意的弗拉玛关系，因为老艾登年轻时跟弗拉玛家有过生意往来——恨他对贵族气十足、中世纪派头的帕门特（Pamments）家的顶礼膜拜。
-
-===Original===
-She was always impressing upon Amaryllis the necessity of cultivating her grandfather’s goodwill, and always abusing him﻿—contradicting herself in the most natural manner.
-
-===Chinese===
-她总教导阿玛丽莉斯要讨祖父欢心的重要性，又总骂他——自相矛盾得再自然不过。
-
-===Original===
-This letter had given them such delight, because it showed how deeply Amaryllis had annoyed the old gentleman. Had he been whipped he could hardly have yelled more; he screamed through his scratchy quill. Suppose they did lose his money, he had had *one* good upset, that was something.
-
-===Chinese===
-这封信让他们大为开心，因为它说明阿玛丽莉斯把老头子气得够呛。就算挨了鞭子，他大概也叫不出这么大声；他那支刮纸的破笔简直是声嘶力竭。就算真丢了他那笔钱，好歹让他痛痛快快气了一回，也算值了。
-
-===Original===
-They were eager to hear all about it. Amaryllis was at first very shy to tell, knowing that her father was a thick Tory and an upholder of the Pamments, and fearing his displeasure. But for various reasons both father and mother grew warmer in delight at every fresh incident of her story.
-
-===Chinese===
-他们急着听她讲经过。阿玛丽莉斯起初很羞怯，不敢说，知道父亲是个死硬的托利党人（Tory）和帕门特家的拥护者，怕惹他不高兴。可出于种种原因，父母越听越高兴，她讲的每件新鲜事都让他们愈发得意。
-
-===Original===
-Mrs. Flamma Iden﻿—revolutionary Flamma﻿—detested the Pamments enthusiastically, on principle first, and next, because the grandfather paid them such court.
-
-===Chinese===
-弗拉玛·艾登夫人——革命派的弗拉玛——对帕门特家深恶痛绝，首先是出于原则，其次是因为祖父对他们那般谄媚。
-
-===Original===
-Iden was indeed an extra thick Tory, quite opaque, and had voted in the Pamment interest these thirty years, yet he had his secret reasons for disliking them personally.
-
-===Chinese===
-艾登确实是个铁杆托利党，铁得透不过气来，三十年来一直投帕门特家的票，可私下里他有不喜欢他们的理由。
-
-===Original===
-Both Mr. and Mrs. Iden agreed in their scorn of the grandfather’s pottering about the grounds and in and out the conservatories, as if that was the highest honour on earth. Yet Mrs. Iden used often to accuse her husband of a desire to do the very same thing: “You’re just as stupid,” she would say; “you’d think it wonderful to have a private key﻿—you’re every bit as silly really, only you haven’t got the chance.”
-
-===Chinese===
-艾登夫妇都鄙夷祖父在庭院里晃悠、在暖房里进进出出的做派，好像那是天大的荣耀似的。可艾登夫人又常指责丈夫也想干同样的事："你一样蠢，"她说，"你会觉得有把私用钥匙了不起——其实你跟他一样傻，只不过你没那个机会罢了。"
-
-===Original===
-However, from a variety of causes they agreed in looking on Amaryllis’ disgrace as a high triumph and glory.
-
-===Chinese===
-不过出于种种原因，他们一致认为阿玛丽莉斯的丢脸是一大胜利和荣光。
-
-===Original===
-So she was petted all the morning by both parties﻿—a rare thing﻿—and in the afternoon Iden gave her the sovereign she had brought home, to buy her some new boots, and to spend the rest as she chose on herself.
-
-===Chinese===
-于是她一上午被两边捧着疼着——难得的殊荣——下午艾登把她带回来的那枚金币给她，让她买双新靴子，剩下的随她自己花。
-
-===Original===
-Away went Amaryllis to the town, happy and yet not without regret that she had increased the disagreement between her father and grandfather. She met the vans and gipsies slowly leaving the site of the fair, the children running along with bare brown feet. She went under the archaeologically interesting gateway, and knocked at the door of Tiras Wise, shoemaker, “established 200 years.”
-
-===Chinese===
-阿玛丽莉斯快快乐乐地进城去了，心里却并非没有一丝遗憾——她毕竟加深了父亲和祖父的嫌隙。她遇见大篷车和吉普赛人正慢慢离开集市旧址，孩子们光着褐色的小脚跑来跑去。她走过一座有考古价值的拱门，敲响了蒂拉斯·怀斯（Tiras Wise）鞋匠铺的门，门上写着"创立二百年"。
-
-===Original===
-Tiras Wise of the present generation was thin and nervous, weary of the centuries, worn out, and miserable-looking. Amaryllis, strong in the possession of a golden sovereign, attacked him sharply for his perfidious promises; her boots promised at Christmas were not mended yet.
-
-===Chinese===
-这一代的蒂拉斯·怀斯瘦骨嶙峋、神经兮兮，像是被两百年磨得精疲力竭，一副愁眉苦脸的样子。阿玛丽莉斯手握金币，底气十足，毫不客气地质问他为何食言——圣诞节答应补的靴子到现在还没补好。
-
-===Original===
-Tiras, twiddling a lady’s boot in one hand, and his foot measure in the other, very humbly and deprecatingly excused himself; there had been so much trouble with the workmen, some were so tipsy, and some would not work; they were always demanding higher wages, and just as he had a job in hand going off and leaving it half finished﻿—shoemaker’s tricks these. Sometimes, indeed, he could not get a workman, and then there was the competition of the ready-made boot from Northampton; really, it was most trying﻿—it really was.
-
-===Chinese===
-蒂拉斯一手转着一只女靴，一手握着脚尺，谦卑而惶恐地为自己辩解；工人们太难伺候了，有的喝得醉醺醺，有的干脆不肯干活；他们老嚷着要加薪，好不容易接了活儿，干到一半撂挑子走人——鞋匠的伎俩就是如此。有时候确实雇不到工人，还得跟北安普顿（Northampton）来的成品靴竞争；真的是太难了——真的。
-
-===Original===
-“Well, and when am I going to have the boots?” said Amaryllis, amused at the poor fellow’s distress. “When *are* they going to be finished?”
-
-===Chinese===
-“那我到底什么时候能拿到靴子？”阿玛丽莉斯问，被这可怜虫的狼狈样子逗乐了。“*到底*什么时候能做好？”
-
-===Original===
-“You see, Miss Iden,” said the shoemaker’s mother, coming to help her son, “the fact is, he’s just worried out of his life with his men﻿—and really﻿—”
-
-===Chinese===
-“您看，艾登小姐，”鞋匠的母亲过来帮儿子说话，“实在是，他被那些工人愁得要死——真的——”
-
-===Original===
-“You don’t seem to get on very well with your shoemaking, Mr. Wise,” said the customer, smiling.
-
-===Chinese===
-“怀斯先生，你这鞋匠生意似乎不太顺当啊，”顾客笑着说。
-
-===Original===
-“The fact is,” said poor Wise, in his most melancholy manner, with a deep sigh, “the fact is, the men don’t know their work as they used to, they spoil the leather and cut it wrong, and leave jobs half done, and they’re always drinking; the leather isn’t so good as it used to be; the fact is,” with a still deeper sigh, “*we can’t make a boot*.”
-
-===Chinese===
-“事实是，”可怜的怀斯一脸愁苦，深深叹了口气，“事实是，工人们手艺不如从前了，他们糟蹋皮料，裁剪错误，活儿干一半丢下，而且天天喝酒；皮料也不如从前了；事实是，”又一声更深的叹息，"*我们连一双靴子都做不出来*。"
-
-===Original===
-At which Amaryllis laughed outright, to think that people should have been in business two hundred years as shoemakers, and yet could not make a boot!
-
-===Chinese===
-阿玛丽莉斯听了哈哈大笑，想想这些人做鞋做了两百年，竟然做不出一双靴子！
-
-===Original===
-Her experience of life as yet was short, and she saw things in their first aspect; it is not till much later we observe that the longer people do one thing, the worse they do it, till in the end they cannot do it at all.
-
-===Chinese===
-她阅历尚浅，看事物只看表面；要到很久以后我们才会发现，人们做一件事做得越久，就做得越差，到头来干脆做不了。
-
-===Original===
-She presently selected a pair for herself, 9s., and another pair for her mother, 10s. 6d., leaving sixpence over; add sixpence discount for ready-money, and she was still rich with a shilling. Carrying the parcel, she went up the street and passed old Iden’s door on elate instep, happy that she had not got to cross his threshold that day, happy to think she had the boots for her mother. Looking in at two or three dingy little shops, she fixed at last on one, and bought half-a-dozen of the very finest mild bloaters, of which Mrs. Iden was so fond. This finished the savings, and she turned quickly for home. The bloaters being merely bound round with one thin sheet of newspaper, soon imparted their odour to her hand.
-
-===Chinese===
-她很快给自己挑了一双，九先令，又给母亲挑了一双，十先令六便士，还剩六便士；再加上现金付账的六便士折扣，她还剩一先令，算是富余了。她拎着包裹走上街，趾高气扬地从老艾登家门口走过——庆幸那天不用跨他的门槛，庆幸想着给母亲买了靴子。逛了两三家昏暗的小铺子，她最终选定一家，买了半打顶好的温和熏鲱鱼——艾登夫人最爱这个。这下积蓄花光了，她赶紧转身回家。熏鲱鱼只用一张薄报纸裹着，很快就染得她满手腥味。
-
-===Original===
-A lady whose hand smells of bloaters is not, I hope, too ideal; I hope you will see now that I am not imaginative, or given to the heroinesque. Amaryllis, I can tell you, was quite absorbed in the bloaters and the boots; a very sweet, true, and loving hand it was, in spite of the bloaters﻿—one to kiss fervently.
-
-===Chinese===
-一位手上有熏鲱鱼味的小姐，我想还不至于太理想化；我希望你现在看得出来，我不是个耽于想象的人，也不爱塑造什么女英雄。阿玛丽莉斯，我告诉你，当时满脑子想的都是熏鲱鱼和靴子；尽管沾着鱼腥味，那只手却是极甜美、极真切、极温柔的——一只值得热切亲吻的手。
-
-===Original===
-They soon had the bloaters on over a clear fire of wood-coals, and while they cooked the mother tried her new boots, naturally not a little pleased with the thoughtful present. The Flamma blood surged with gratitude; she would have given her girl the world at that moment. That she should have remembered her mother showed such a good disposition; there was no one like Amaryllis.
-
-===Chinese===
-她们很快把熏鲱鱼架在明净的木炭火上烤，母亲趁烤鱼的工夫试新靴子，对女儿这份体贴的礼物自然满心欢喜。弗拉玛家族的血液涌动着感激；那一刻她愿意把全世界都给女儿。她能惦记着母亲，可见心地多好；没人比得上阿玛丽莉斯。
-
-===Original===
-“Pah!” said Iden, just then entering, “pah!” with a gasp; and holding his handkerchief to his nose, he rushed out faster than he came in, for the smell of bloaters was the pestilence to him.
-
-===Chinese===
-“呸！”艾登这时走进来，"呸！"地倒抽一口气；他拿手帕捂住鼻子，冲出去比进来时还快，因为熏鲱鱼的气味在他看来简直是瘟疫。
-
-===Original===
-They only laughed all the merrier over their supper.
-
-===Chinese===
-她们晚饭时笑得更欢了。
-
 ## XV / 第十五章
 
 ===Original===
@@ -3376,6 +3138,236 @@ The storm raged on; finally Iden growled "Better get out of sight." Then she wen
 可怜的阿玛丽莉斯站在半开的门边，手里攥着帽子，胸口起伏，嘴唇微张、噘着，不是出于愤慨，而是纯粹的痛苦；她的头耷拉着，身姿似乎失去了支撑，弯了下去；她没法像面对别人那样面对他们，因为你看，她是爱他们的，她今天已经尽力了，直到被伤得太深。
 
 风暴还在肆虐；最后艾登低吼了一声："最好别在这儿碍眼了。"她便去了自己的卧室，坐在床上；过了一会儿躺下来，枕着枕头无声地抽泣，之后便睡着了，筋疲力尽，眼底乌青。在屋子的寂静中，两英里外集市上咚咚的鼓声和铜管的喧嚣依稀可闻。
+
+## XIX / 第XIX章
+
+===Original===
+So there was tribulation in three houses. Next morning she scarcely dared come in to breakfast, and opened the door timidly, expecting heavy looks, and to be snapped up if she spoke. Instead of which, on taking her place, Iden carefully cut for her the most delicate slice of ham he could find, and removed the superfluous fat before putting it on her plate. Mrs. Iden had a special jug of cream ready for her﻿—Amaryllis was fond of cream﻿—and enriched the tea with it generously.
+
+===Chinese===
+三家子都闹得鸡飞狗跳。第二天早上她几乎不敢进来吃早饭，怯生生地推开门，等着挨白眼，等着一开口就被训。谁知坐下来后，艾登仔细地给她挑了最精的一片火腿，还把多余的肥肉剔掉才放到她盘里。艾登夫人专门给她备了一壶奶油——阿玛丽莉斯好喝奶油——慷慨地往茶里倒了不少。
+
+===Original===
+“And what did you see at the fair?” asked Iden in his kindest voice, lifting up his saucer﻿—from which he always drank﻿—by putting his thumb under it instead of over, so that his thick little finger projected. He always sipped his tea in this way.
+
+===Chinese===
+“在集市上看见什么了？”艾登用最温和的嗓音问道，他端茶碟——他向来喝茶用茶碟——时把拇指搁在碟底而不是碟沿，粗短的小指翘着。他喝茶向来如此。
+
+===Original===
+“You had plenty of fun, didn’t you?” said Mrs. Iden, still more kindly.
+
+===Chinese===
+“玩得可开心了吧？”艾登夫人说得更和气了。
+
+===Original===
+“I﻿—I don’t know; I did not see much of the fair,” said Amaryllis, at a loss to understand the change of manner.
+
+===Chinese===
+“我——我不知道；我没怎么看集市，”阿玛丽莉斯说，不明白他们态度怎么变了。
+
+===Original===
+Iden smiled at his wife and nodded; Mrs. Iden picked up a letter from the tea-tray and gave it to her daughter:
+
+===Chinese===
+艾登朝妻子笑了笑，点了点头；艾登夫人从茶盘上拿起一封信递给女儿。
+
+===Original===
+“Read.”
+
+===Chinese===
+“念。”
+
+===Original===
+Amaryllis read﻿—it was from Grandfather Iden, furiously upbraiding Iden for neglecting his daughter’s education; she had no reverence, no manners﻿—an undutiful, vulgar girl; she had better not show her face in his house again till she had been taught to know her position; her conduct was not fit for the kitchen; she had not the slightest idea how to behave herself in the presence of persons of quality.
+
+===Chinese===
+阿玛丽莉斯念起来——是艾登祖父（Grandfather Iden）来的信，怒斥艾登疏于女儿的教养；她没有敬畏心，没有规矩——是个不孝顺、粗鄙的丫头；她最好别再登他的门，除非先学会了认清自己的身份；她的做派连厨房都不配待；她压根儿不知道在体面人面前该如何自处。
+
+===Original===
+She put it down before she had finished the tirade of abuse; she did not look up, her face was scarlet.
+
+===Chinese===
+还没念完那通辱骂，她就把信放下了；她没抬头，脸涨得通红。
+
+===Original===
+Iden laughed.
+
+===Chinese===
+艾登笑了。
+
+===Original===
+“Horrid old wretch! Served him right!” said Mrs. Iden. “So glad you vexed him, dear!”
+
+===Chinese===
+“讨厌的老东西！活该！”艾登夫人说，“亲爱的，真高兴你气着他了！”
+
+===Original===
+Amaryllis last night a wretch was this morning a heroine. The grandfather’s letter had done this.
+
+===Chinese===
+昨夜还是个祸害，今早倒成了英雄。全凭祖父这封信。
+
+===Original===
+Iden never complained﻿—never mentioned his father﻿—but of course in his heart he bitterly felt the harsh neglect shown towards him and his wife and their child. He was a man who said the less the more he was moved; he gossiped freely with the men at the stile, or even with a hamlet old woman. Not a word ever dropped from him of his own difficulties﻿—he kept his mind to himself. His wife knew nothing of his intentions﻿—he was over-secretive, especially about money matters, in which he affected the most profound mystery, as if everyone in Coombe was not perfectly aware they could hardly get a pound of sugar on credit.
+
+===Chinese===
+艾登从不抱怨——从不提他父亲——可心里对这冷遇自然苦楚得很。他这人越是动情越说不出话；倒是跟路口台阶上闲聊的男人们，甚至跟村里的老婆婆，东拉西扯起来没完。他自己的难处，他一个字不漏——全憋在心里。他妻子对他的盘算一无所知——他藏得太深，尤其是钱的事，他故弄玄虚得不得了，好像库姆（Coombe）人还不知道他们连一磅糖都赊不来似的。
+
+===Original===
+All the more bitterly he resented the manner in which Grandfather Iden treated him, giving away half-crowns, crown-pieces, shillings, and fourpenny bits to anyone who would flatter his peculiarities, leaving his own descendants to struggle daily with debt and insult.
+
+===Chinese===
+艾登祖父对他的态度，他越发愤恨不平——那老头子动不动就把半克朗、克朗、先令和四便士赏给那些奉承他怪脾气的人，却让自家子孙天天在债务和屈辱里挣扎。
+
+===Original===
+Iden was in reality a very proud man, and the insults of his petty creditors fretted him.
+
+===Chinese===
+艾登骨子里是个很骄傲的人，那些小债主的欺辱让他窝火。
+
+===Original===
+He would have been glad if Amaryllis had become her grandfather’s favourite; as the grandfather had thrown savage words at the girl, so much the more was added to the score against the grandfather.
+
+===Chinese===
+要是阿玛丽莉斯能讨祖父欢心，他本是高兴的；可祖父既然对这丫头恶语相向，那笔账就更得记在老头子头上了。
+
+===Original===
+Mrs. Iden hated the grandfather with every drop of Flamma blood in her veins﻿—hated him above all for his pseudo-Flamma relationship, for old Iden had in his youth been connected with the Flammas in business﻿—hated him for his veneration of the aristocratic and medieval Pamments.
+
+===Chinese===
+艾登夫人恨透了祖父，血管里弗拉玛（Flamma）家族的血每一滴都在恨——尤其恨他那层虚情假意的弗拉玛关系，因为老艾登年轻时跟弗拉玛家有过生意往来——恨他对贵族气十足、中世纪派头的帕门特（Pamments）家的顶礼膜拜。
+
+===Original===
+She was always impressing upon Amaryllis the necessity of cultivating her grandfather’s goodwill, and always abusing him﻿—contradicting herself in the most natural manner.
+
+===Chinese===
+她总教导阿玛丽莉斯要讨祖父欢心的重要性，又总骂他——自相矛盾得再自然不过。
+
+===Original===
+This letter had given them such delight, because it showed how deeply Amaryllis had annoyed the old gentleman. Had he been whipped he could hardly have yelled more; he screamed through his scratchy quill. Suppose they did lose his money, he had had *one* good upset, that was something.
+
+===Chinese===
+这封信让他们大为开心，因为它说明阿玛丽莉斯把老头子气得够呛。就算挨了鞭子，他大概也叫不出这么大声；他那支刮纸的破笔简直是声嘶力竭。就算真丢了他那笔钱，好歹让他痛痛快快气了一回，也算值了。
+
+===Original===
+They were eager to hear all about it. Amaryllis was at first very shy to tell, knowing that her father was a thick Tory and an upholder of the Pamments, and fearing his displeasure. But for various reasons both father and mother grew warmer in delight at every fresh incident of her story.
+
+===Chinese===
+他们急着听她讲经过。阿玛丽莉斯起初很羞怯，不敢说，知道父亲是个死硬的托利党人（Tory）和帕门特家的拥护者，怕惹他不高兴。可出于种种原因，父母越听越高兴，她讲的每件新鲜事都让他们愈发得意。
+
+===Original===
+Mrs. Flamma Iden﻿—revolutionary Flamma﻿—detested the Pamments enthusiastically, on principle first, and next, because the grandfather paid them such court.
+
+===Chinese===
+弗拉玛·艾登夫人——革命派的弗拉玛——对帕门特家深恶痛绝，首先是出于原则，其次是因为祖父对他们那般谄媚。
+
+===Original===
+Iden was indeed an extra thick Tory, quite opaque, and had voted in the Pamment interest these thirty years, yet he had his secret reasons for disliking them personally.
+
+===Chinese===
+艾登确实是个铁杆托利党，铁得透不过气来，三十年来一直投帕门特家的票，可私下里他有不喜欢他们的理由。
+
+===Original===
+Both Mr. and Mrs. Iden agreed in their scorn of the grandfather’s pottering about the grounds and in and out the conservatories, as if that was the highest honour on earth. Yet Mrs. Iden used often to accuse her husband of a desire to do the very same thing: “You’re just as stupid,” she would say; “you’d think it wonderful to have a private key﻿—you’re every bit as silly really, only you haven’t got the chance.”
+
+===Chinese===
+艾登夫妇都鄙夷祖父在庭院里晃悠、在暖房里进进出出的做派，好像那是天大的荣耀似的。可艾登夫人又常指责丈夫也想干同样的事："你一样蠢，"她说，"你会觉得有把私用钥匙了不起——其实你跟他一样傻，只不过你没那个机会罢了。"
+
+===Original===
+However, from a variety of causes they agreed in looking on Amaryllis’ disgrace as a high triumph and glory.
+
+===Chinese===
+不过出于种种原因，他们一致认为阿玛丽莉斯的丢脸是一大胜利和荣光。
+
+===Original===
+So she was petted all the morning by both parties﻿—a rare thing﻿—and in the afternoon Iden gave her the sovereign she had brought home, to buy her some new boots, and to spend the rest as she chose on herself.
+
+===Chinese===
+于是她一上午被两边捧着疼着——难得的殊荣——下午艾登把她带回来的那枚金币给她，让她买双新靴子，剩下的随她自己花。
+
+===Original===
+Away went Amaryllis to the town, happy and yet not without regret that she had increased the disagreement between her father and grandfather. She met the vans and gipsies slowly leaving the site of the fair, the children running along with bare brown feet. She went under the archaeologically interesting gateway, and knocked at the door of Tiras Wise, shoemaker, “established 200 years.”
+
+===Chinese===
+阿玛丽莉斯快快乐乐地进城去了，心里却并非没有一丝遗憾——她毕竟加深了父亲和祖父的嫌隙。她遇见大篷车和吉普赛人正慢慢离开集市旧址，孩子们光着褐色的小脚跑来跑去。她走过一座有考古价值的拱门，敲响了蒂拉斯·怀斯（Tiras Wise）鞋匠铺的门，门上写着"创立二百年"。
+
+===Original===
+Tiras Wise of the present generation was thin and nervous, weary of the centuries, worn out, and miserable-looking. Amaryllis, strong in the possession of a golden sovereign, attacked him sharply for his perfidious promises; her boots promised at Christmas were not mended yet.
+
+===Chinese===
+这一代的蒂拉斯·怀斯瘦骨嶙峋、神经兮兮，像是被两百年磨得精疲力竭，一副愁眉苦脸的样子。阿玛丽莉斯手握金币，底气十足，毫不客气地质问他为何食言——圣诞节答应补的靴子到现在还没补好。
+
+===Original===
+Tiras, twiddling a lady’s boot in one hand, and his foot measure in the other, very humbly and deprecatingly excused himself; there had been so much trouble with the workmen, some were so tipsy, and some would not work; they were always demanding higher wages, and just as he had a job in hand going off and leaving it half finished﻿—shoemaker’s tricks these. Sometimes, indeed, he could not get a workman, and then there was the competition of the ready-made boot from Northampton; really, it was most trying﻿—it really was.
+
+===Chinese===
+蒂拉斯一手转着一只女靴，一手握着脚尺，谦卑而惶恐地为自己辩解；工人们太难伺候了，有的喝得醉醺醺，有的干脆不肯干活；他们老嚷着要加薪，好不容易接了活儿，干到一半撂挑子走人——鞋匠的伎俩就是如此。有时候确实雇不到工人，还得跟北安普顿（Northampton）来的成品靴竞争；真的是太难了——真的。
+
+===Original===
+“Well, and when am I going to have the boots?” said Amaryllis, amused at the poor fellow’s distress. “When *are* they going to be finished?”
+
+===Chinese===
+“那我到底什么时候能拿到靴子？”阿玛丽莉斯问，被这可怜虫的狼狈样子逗乐了。“*到底*什么时候能做好？”
+
+===Original===
+“You see, Miss Iden,” said the shoemaker’s mother, coming to help her son, “the fact is, he’s just worried out of his life with his men﻿—and really﻿—”
+
+===Chinese===
+“您看，艾登小姐，”鞋匠的母亲过来帮儿子说话，“实在是，他被那些工人愁得要死——真的——”
+
+===Original===
+“You don’t seem to get on very well with your shoemaking, Mr. Wise,” said the customer, smiling.
+
+===Chinese===
+“怀斯先生，你这鞋匠生意似乎不太顺当啊，”顾客笑着说。
+
+===Original===
+“The fact is,” said poor Wise, in his most melancholy manner, with a deep sigh, “the fact is, the men don’t know their work as they used to, they spoil the leather and cut it wrong, and leave jobs half done, and they’re always drinking; the leather isn’t so good as it used to be; the fact is,” with a still deeper sigh, “*we can’t make a boot*.”
+
+===Chinese===
+“事实是，”可怜的怀斯一脸愁苦，深深叹了口气，“事实是，工人们手艺不如从前了，他们糟蹋皮料，裁剪错误，活儿干一半丢下，而且天天喝酒；皮料也不如从前了；事实是，”又一声更深的叹息，"*我们连一双靴子都做不出来*。"
+
+===Original===
+At which Amaryllis laughed outright, to think that people should have been in business two hundred years as shoemakers, and yet could not make a boot!
+
+===Chinese===
+阿玛丽莉斯听了哈哈大笑，想想这些人做鞋做了两百年，竟然做不出一双靴子！
+
+===Original===
+Her experience of life as yet was short, and she saw things in their first aspect; it is not till much later we observe that the longer people do one thing, the worse they do it, till in the end they cannot do it at all.
+
+===Chinese===
+她阅历尚浅，看事物只看表面；要到很久以后我们才会发现，人们做一件事做得越久，就做得越差，到头来干脆做不了。
+
+===Original===
+She presently selected a pair for herself, 9s., and another pair for her mother, 10s. 6d., leaving sixpence over; add sixpence discount for ready-money, and she was still rich with a shilling. Carrying the parcel, she went up the street and passed old Iden’s door on elate instep, happy that she had not got to cross his threshold that day, happy to think she had the boots for her mother. Looking in at two or three dingy little shops, she fixed at last on one, and bought half-a-dozen of the very finest mild bloaters, of which Mrs. Iden was so fond. This finished the savings, and she turned quickly for home. The bloaters being merely bound round with one thin sheet of newspaper, soon imparted their odour to her hand.
+
+===Chinese===
+她很快给自己挑了一双，九先令，又给母亲挑了一双，十先令六便士，还剩六便士；再加上现金付账的六便士折扣，她还剩一先令，算是富余了。她拎着包裹走上街，趾高气扬地从老艾登家门口走过——庆幸那天不用跨他的门槛，庆幸想着给母亲买了靴子。逛了两三家昏暗的小铺子，她最终选定一家，买了半打顶好的温和熏鲱鱼——艾登夫人最爱这个。这下积蓄花光了，她赶紧转身回家。熏鲱鱼只用一张薄报纸裹着，很快就染得她满手腥味。
+
+===Original===
+A lady whose hand smells of bloaters is not, I hope, too ideal; I hope you will see now that I am not imaginative, or given to the heroinesque. Amaryllis, I can tell you, was quite absorbed in the bloaters and the boots; a very sweet, true, and loving hand it was, in spite of the bloaters﻿—one to kiss fervently.
+
+===Chinese===
+一位手上有熏鲱鱼味的小姐，我想还不至于太理想化；我希望你现在看得出来，我不是个耽于想象的人，也不爱塑造什么女英雄。阿玛丽莉斯，我告诉你，当时满脑子想的都是熏鲱鱼和靴子；尽管沾着鱼腥味，那只手却是极甜美、极真切、极温柔的——一只值得热切亲吻的手。
+
+===Original===
+They soon had the bloaters on over a clear fire of wood-coals, and while they cooked the mother tried her new boots, naturally not a little pleased with the thoughtful present. The Flamma blood surged with gratitude; she would have given her girl the world at that moment. That she should have remembered her mother showed such a good disposition; there was no one like Amaryllis.
+
+===Chinese===
+她们很快把熏鲱鱼架在明净的木炭火上烤，母亲趁烤鱼的工夫试新靴子，对女儿这份体贴的礼物自然满心欢喜。弗拉玛家族的血液涌动着感激；那一刻她愿意把全世界都给女儿。她能惦记着母亲，可见心地多好；没人比得上阿玛丽莉斯。
+
+===Original===
+“Pah!” said Iden, just then entering, “pah!” with a gasp; and holding his handkerchief to his nose, he rushed out faster than he came in, for the smell of bloaters was the pestilence to him.
+
+===Chinese===
+“呸！”艾登这时走进来，"呸！"地倒抽一口气；他拿手帕捂住鼻子，冲出去比进来时还快，因为熏鲱鱼的气味在他看来简直是瘟疫。
+
+===Original===
+They only laughed all the merrier over their supper.
+
+===Chinese===
+她们晚饭时笑得更欢了。
 
 ## XX
 
@@ -4332,245 +4324,6 @@ It seems to me very wicked that it should be so.
 ===Chinese===
 在我看来，事情弄到这步田地，实在非常邪恶。
 
-## XXIX
-
-===Original===
-Something in Fleet Street holds tight those who once come within its influence. The cerebellum of the world, the "grey matter" of the world's brain, lies somewhere thereabouts. The thoughts of our time issue thence, like the radiating spokes of a wheel, to all places of the earth. There you have touch of the throbbing pulse of the vast multitudes that live and breathe. Their ideas come from Fleet Street.
-
-From the printing-press and the engraver's wood-block, the lithographic-stone, the etcher's plate, from book and magazine, periodical and pamphlet, from world-read newspaper.
-
-From Fleet Street, the centre whence ideas flow outwards.
-
-It is joyous to be in the flower-grown meads; it is sweet to be on the hilltop; delicious to feel the swell and the long roll of the hexameter of the seas; doubtless there is a wild rapture on the summit of the Himalayas; triumph in the heart of the African explorer at the river's source. But if once the mind has been dipped in Fleet Street, let the meads be never so sweet, the mountaintop never so exalted, still to Fleet Street the mind will return, because there is that other Mind, without whose sympathy even success is nothing﻿—the Mind of the world.
-
-I am, of course, thinking not only of the thoroughfare, Fleet Street, but of all that the printing-press means.
-
-===Chinese===
-舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的"灰质"，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
-
-来自印刷机和雕刻师的木版，来自石版和蚀刻版，来自书籍和杂志、期刊和小册子，来自全世界都在读的报纸。
-
-来自舰队街——思想从那里向外流淌的中心。
-
-置身繁花盛开的草地令人欣喜；立于山巅令人陶醉；感受大海六步格般的涌动与绵长翻滚令人心旷神怡；毫无疑问，喜马拉雅山巅有着狂喜；非洲探险家在河流源头有着胜利的欢欣。但一旦心灵浸泡过舰队街的气息，任凭草地多么甜美、山巅多么崇高，心灵仍将回归舰队街，因为那里有另一个心灵，没有它的共鸣，就连成功也一文不值——那就是世界的心灵。
-
-我当然不仅在想舰队街这条大道，还在想印刷机所代表的一切。
-
-===Original===
-Alere was no leader of thought, but it was necessary to him to live and breathe in the atmosphere of thought﻿—to feel the throb and swell around him﻿—to be near the "grey matter" of the world's brain.
-
-Once a man gets into Fleet Street he cannot get out. Flamma would not leave it for months of gilded idleness in any nobleman's mansion.
-
-The flame must be fed. His name had some connection with the design of the Roman lamp on the splendid bindings of the books tooled in the House of Flamma. *Alere Flammam*﻿—feed the flame. The flame of the mind must be fed.
-
-Sad things happen on the stones of Fleet Street; if I could but get at it all to write the inside life of it, it would, indeed, be a book. Stone-cold poverty hovers about. The rich, living in the fool's paradise of money, think they know life, but they do not, for, as was said of the sea﻿
-
-> Only those who share its dangers
->  
-> Comprehend its mystery.
-
-Only those who have shared the struggle literally for bread﻿—for a real, actual loaf﻿—understand the dread realities of man's existence.
-
-===Chinese===
-阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的"灰质"。
-
-一个人一旦走进舰队街，就再也走不出去了。弗拉玛不会为几个月在贵族府邸里的镀金闲暇而离开它。
-
-火焰必须被喂养。他的名字与弗拉玛家族印刷室里那些精美装帧书籍上的罗马油灯图案有着某种关联。*Alere Flammam*——喂养火焰。心灵的火焰必须被喂养。
-
-舰队街的石板路上发生着悲惨的事；倘若我能将这一切都写出来，写下它内部的生活，那确实会是一本书。冰冷彻骨的贫困在周围游荡。富人生活在金钱的愚人天堂里，以为自己懂得生活，但他们不懂，因为正如人们评价大海的那样——
-
-> 只有那些与它共担危险的人
-> 才能理解它的奥秘。
-
-只有那些真正为面包——一块实实在在的面包——挣扎过的人，才能理解人类存在的可怕现实。
-
-===Original===
-Let but a morsel of wood﻿—a little splinter of deal, a curl of carpenter's shaving﻿—lie in Fleet Street, and it draws to it the wretched human beasts as surely as the offal draws the beast of the desert to the camp. A morsel of wood in the streets that are paved with gold!
-
-It is so valuable. Women snatch it up and roll it in their aprons, clasping it tightly, lest it should somehow disappear. Prowling about from street to street, mile after mile, they fill their aprons with these precious splinters of deal, for to those who are poor fuel is as life itself.
-
-Even the wealthy, if they have once been ill, especially of blood-thinning diseases (as rheumatism), sometimes say they would rather go without food than coal. Rather emptiness than chill.
-
-These women know where there are hoardings erected by builders, where shopfronts are being rebuilt, where fires have taken place, where alterations are proceeding; they know them as the birds know the places where they are likely to find food, and visit them day by day for the scraps of wood and splinters that drop on the pavement.
-
-Or they send their children, ragged urchins, battling for a knot of pinewood.
-
-===Chinese===
-只需有一小片木头——一小片松木屑、一卷刨花——丢在舰队街，它就一定会吸引那些可怜的人，就像腐肉吸引荒漠中的野兽一样。在铺满黄金的街道上，竟然有一小片木头！
-
-它如此珍贵。女人们抢起它来裹进围裙，紧紧抱住，生怕它不知怎么就消失了。她们一条街一条街地游荡，一英里又一英里，用这些珍贵的松木屑塞满围裙，因为对穷人来说，燃料就等于生命本身。
-
-就连富人，如果曾经生过病，尤其是血液稀薄的疾病（如风湿病），有时也会说宁愿没有食物也不能没有煤。宁可挨饿也不能受冻。
-
-这些女人知道哪里有建筑商搭的围挡，哪里在重建店面，哪里发生过火灾，哪里在进行改造；她们就像鸟儿知道哪里能找到食物一样了解这些地方，日复一日地去拾取掉落在人行道上的碎木片和刨花。
-
-或者她们打发自己的孩子——衣衫褴褛的小顽童——去争夺一小块松木。
-
-===Original===
-The terror of frost to these creatures is great indeed. Frost is the King of Terrors to them﻿—not Death; they sleep and live with death constantly, the dead frequently in the room with the living, and with the unborn that is near birth.
-
-Alere's ten pounds helped them. The drunkard's wife knew that Flamma, the drinker, would certainly give her the silver in his pocket.
-
-The ragged urchins, battling for a knot of pinewood, knew that they could charm the pennies and the threepenny bits out of his waistcoat; the baked potatoes and the roasted chestnuts looked so nice on the street stove.
-
-Wretched girls whose power of tempting had gone, and with it their means of subsistence, begged, and not in vain, of shaky Alere Flamma. There are many of these wretches in Fleet Street. There is no romance about them to attract the charity of the world.
-
-Once a flower-girl, selling flowers without a licence in the street, was charged by the police. How this harshness to the flower-girl﻿—the human representation of Flora﻿—roused up sentiment in her behalf!
-
-But not every starving girl has the fortune to rouse up sentiment and to be fed. Their faces disfigured with eruptions, their thin shoulders, their dry, disordered hair﻿—hair never looks nice unless soft with its natural oil﻿—their dingy complexions, their threadbare shawls, tempt no one. They cannot please, therefore they must starve.
-
-The good turn from them with horror﻿—Are they not sin made manifest? The trembling hand of Alere fed them.
-
-===Chinese===
-严寒对这些人的恐惧实在太大了。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
-
-阿莱尔的十英镑帮助了他们。酒鬼的妻子知道弗拉玛这个酒徒一定会把口袋里的银币给她。
-
-那些为一小块松木争抢的衣衫褴褛的小顽童知道，他们能从阿莱尔的马甲里骗出便士和三便士硬币；街边炉子上烤着的土豆和栗子看起来多诱人啊。
-
-那些容颜已逝、魅力不再的可怜姑娘们，连同她们赖以维生的手段一并丧失，向摇摇晃晃的阿莱尔·弗拉玛乞讨，而且并非空手而归。舰队街上有许多这样的可怜人。她们身上没有任何浪漫之处能引起世间的怜悯。
-
-有一次，一个卖花女在街上无证卖花，被警察指控了。对这位卖花女——芙罗拉（Flora）的人间化身——的苛待，激起了多少人对她的同情！
-
-但并非每个挨饿的姑娘都有幸激起同情并得到施舍。她们的脸因疮疤而变形，她们瘦削的肩膀，她们干枯凌乱的头发——头发只有柔软且带有天然油脂时才好看——她们暗沉的肤色，她们破旧的披肩，引不起任何人的兴趣。她们无法讨人喜欢，因此只能饿死。
-
-善良的人们带着恐惧转身离去——她们不就是罪孽的明证吗？阿莱尔颤抖的手喂养了她们。
-
-===Original===
-Because the boys bawl do you suppose they are happy? It is curious that people should associate noise with a full stomach. The shoeblack boys, the boys that are gathered into institutions and training ships, are expected to bawl and shout their loudest at the annual fêtes when visitors are present. Your bishops and deans forthwith feel assured that their lives are consequently joyous.
-
-Why then do they set fire to training ships? Why do they break out of reformatory institutions? Bawling is not necessarily happiness. Yet fatuous fools are content if only they can hear a good uproar of bawling.
-
-I have never walked up Fleet Street and the Strand yet without seeing a starving woman and child. The children are indeed dreadful; they run unguarded and unwatched out of the side courts into the broader and more lively Strand﻿—the ceaseless world pushes past﻿—they play on the pavement unregarded. Hatless, shoeless, bound about with rags, their faces white and scarred with nameless disease, their eyes bleared, their hair dirty; little things, such as in happy homes are sometimes set on the table to see how they look.
-
-How *can* people pass without seeing them?
-
-Alere saw them, and his hand went to his waistcoat pocket.
-
-===Chinese===
-就因为那些男孩在大声嚷嚷，你就以为他们快乐吗？奇怪的是，人们总把喧闹和饱腹联系在一起。擦鞋童、被收容进机构和训练船的男孩们，被期望在年度庆典上当着来宾的面拼命叫喊。你们的主教和教长立刻就确信他们的生活因此而幸福。
-
-那他们为什么放火烧训练船？为什么从感化院逃跑？大声嚷嚷并不等于幸福。然而愚昧的蠢人只要能听到一阵响亮的喧闹就心满意足了。
-
-我每次走过舰队街和斯特兰德大街（Strand），总能看到挨饿的妇女和儿童。那些孩子实在令人痛心；他们无人看管地从侧巷跑到更宽阔、更热闹的斯特兰德大街——永不停息的世界从他们身边涌过——他们在人行道上玩耍，无人理会。没有帽子，没有鞋子，裹着破布，脸因无名的疾病而苍白、布满疤痕，眼睛浑浊，头发肮脏；这些小东西，在幸福的家庭里有时会被摆到桌上看他们长什么样。
-
-人们*怎么能*视而不见地走过？
-
-阿莱尔看见了他们，手伸向了马甲的口袋。
-
-===Original===
-The rich folk round about this great Babylon of Misery, where cruel Want sits on the Seven Hills﻿—make a cartoon of that!﻿—the rich folk who receive hundreds on the turn of a stock, who go to the Bank of England on dividend days﻿—how easily the well-oiled doors swing open for them!﻿—who dwell in ease and luxury at Sydenham, at Norwood, at Surbiton, at Streatham, at Brighton, at Seven-oaks, wherever there is pure air, have distinguished themselves lately in the giving of alms, ordained by the Lord whom they kneel before each Sunday, dressed in silk, scarlet, and fine linen, in their cushioned pews.
-
-They have established Homes for Lost Dogs and Homes for Lost Cats, neither of which are such nuisances as human beings.
-
-In the dog institution they have set up an apparatus specially designed by one of the leading scientific men of the age. The dogs that are not claimed in a certain time, or that have become diseased﻿—like the human nuisances﻿—are put into this apparatus, into a comfortable sort of chamber, to gnaw their last bone. By-and-by, a scientific vapour enters the chamber, and breathing this, the animal falls calmly to death, painlessly poisoned in peace.
-
-Seven thousand dogs were thus happily chloroformed "into eternity" in one season. Jubilant congratulations were exchanged at the success of the apparatus. Better than shooting, drowning, hanging, vivisection, or starvation!
-
-===Chinese===
-在这座苦难的巨大巴比伦周围，在这个"贫乏"端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（布莱顿）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
-
-他们建立了走失犬之家和走失猫之家，这两样东西都不像人类那样惹人厌烦。
-
-在犬类收容所里，他们安装了一台由这个时代一位顶尖科学家专门设计的仪器。那些在一定时间内无人认领的狗，或者已经生病的狗——就像那些惹人厌烦的人类一样——被放进这台仪器，放进一个舒适的腔室里，去啃它们最后一根骨头。过一会儿，一种科学气体进入腔室，吸入这种气体后，动物平静地死去，无痛地被和平毒死。
-
-一个季节就有七千条狗被这样愉快地氯仿"送入永恒"。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
-
-===Original===
-Let a dog die in peace. Is not this an age of humanity indeed? To sell all you have and give to the poor was nothing compared to this. We have progressed since Anno Domini I. We know better how to do it now.
-
-Alere did not seem to trouble himself much about the dogs; he saw so much of the human nuisances.
-
-What a capital idea it would be to set up an apparatus like this in the workhouses and in conjunction with the hospitals!
-
-Do you know, thoughtless, happy maiden, singing all the day, that one out of every five people who die in London, die in the workhouse or the hospital?
-
-Eighty-two thousand people died in London in 1882, and of these, fourteen thousand expired in the workhouses, and six thousand in hospitals!
-
-Are not these ghastly figures? By just setting up a few Apparatuses, see what an immense amount of suffering would be saved, and consider what a multitude of human nuisances would be "moved on!"
-
-The poor have a saying that none live long after they have been in a certain hospital. "He's been in that hospital﻿—he won't live long." They carry out such wonderful operations there﻿—human vivisections, but strictly painless, of course, under chloroform﻿—true Christian chopping-up﻿—still the folk do not live long when they come out.
-
-Why not set up the Apparatus? But a man must not die in peace. Starvation is for human nuisances.
-
-===Chinese===
-让一条狗平静地死去吧。这难道不真是一个人道的时代吗？变卖你所有的一切分给穷人，跟这比起来简直不值一提。自公元元年以来，我们进步了。我们现在更懂得如何行事了。
-
-阿莱尔似乎并不太在意那些狗；他看到太多惹人厌烦的人类了。
-
-在济贫院和医院里安装这样一台仪器，那该是个多么绝妙的主意啊！
-
-无忧无虑、终日歌唱的快乐少女啊，你知道吗？在伦敦死去的人中，每五个就有一个死在济贫院或医院里？
-
-一八八二年伦敦有八万两千人死亡，其中一万四千人死在济贫院，六千人死在医院！
-
-这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被"打发走"！
-
-穷人们有句话说，住过某家医院的人没有活长久的。"他住过那家医院——活不长了。"他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
-
-为什么不安上那台仪器？但人不能平静地死。饥饿是为惹人厌烦的人准备的。
-
-===Original===
-These rich folk dwelling round about the great Babylon of Misery, where Want sits on the Seven Hills, have also distinguished themselves by yet another invention. This is the organization of alms. Charity is so holy we will not leave it to chance﻿—to the stray penny﻿—we will organize it. The system is very simple: it is done by ticket. First you subscribe a few shillings to some organization, with its secretary, its clerks, its offices, boardroom, and "machinery." For this you receive tickets.
-
-If a disagreeable woman with a baby in her arms, or a ragged boy, or a maimed man asks you for a "copper," you hand him a ticket. This saves trouble and responsibility.
-
-The beggar can take the ticket to the "office" and get his case "investigated." After an inquiry, and an adjournment for a week; another inquiry, and another adjournment for a week; a third inquiry, and a third adjournment, then, if he be of high moral character and highly recommended, he may get his dinner.
-
-One great advantage is conspicuous in this system: by no possible means can you risk giving a penny to a man not of high moral character, though he be perishing of starvation.
-
-If a man asks for bread, will ye give him a stone? Certainly not; give him a ticket.
-
-They did not understand how to do things in Judea Anno Domini I.
-
-This organization of charity saves such a lot of money: where people used to give away five pounds they now pay five shillings.
-
-Nothing like saving money. And, besides, you walk about with a clear conscience. No matter how many maimed men, or disagreeable women, or ragged boys you see, you can stroll on comfortably and never think about them; your charity is organized.
-
-===Chinese===
-这些居住在"贫乏"端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和"机器"。为此你收到一些票据。
-
-如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个"铜板"，你就递给他一张票据。这省去了麻烦和责任。
-
-乞丐可以把票据拿到"办公室"，让他的案子被"调查"。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
-
-这个制度的一大显著优点是：你绝不可能冒风险把一个便士给一个品德不高尚的人，哪怕他正在饿死。
-
-人若求饼，你会给他石头吗？当然不会；给他一张票据。
-
-公元元年的犹太人不懂得如何做事。
-
-这种慈善的组织化省下了大笔钱财：过去人们要施舍五英镑的地方，现在只需付五先令。
-
-没有什么比省钱更好的了。而且，你还能心安理得地走来走去。无论你看到多少残疾人、讨厌的女人或衣衫褴褛的男孩，你都可以悠然散步，从不去想他们；你的慈善已经组织化了。
-
-===Original===
-If the German thinkers had not found out twenty years ago that there was no Devil, one would be inclined to ascribe this spurious, lying, false, and abominable mockery to the direct instigation of a Satan.
-
-The organization of charity! The very nature of charity is spontaneousness.
-
-You should have heard Alere lash out about this business; he called it charity suppression.
-
-Have you ever seen London in the early winter morning, when the frost lies along the kerb, just melting as the fires are lit; cold, grey, bitter, stony London?
-
-Whatever *can* morning seem like to the starved and chilly wretches who have slept on the floor, and wake up to frost in Fleet Street?
-
-The pavements are covered with expectoration, indicating the chest diseases and misery that thousands are enduring. But I must not write too plainly; it would offend.
-
-===Chinese===
-要不是二十年前德国思想家们发现并不存在魔鬼，人们真会把这种虚伪、撒谎、荒谬、可恶的嘲弄归咎于撒旦的直接唆使。
-
-慈善的组织化！慈善的本质恰恰在于自发性。
-
-你真该听听阿莱尔对这件事的怒斥；他称之为"慈善压制"。
-
-你见过初冬清晨的伦敦吗？霜冻沿着路缘蔓延，炉火刚点着时正在融化；寒冷、灰暗、刺骨、石板般的伦敦。
-
-对于那些睡在地板上、在舰队街的霜冻中醒来的饥寒交迫的可怜人来说，清晨*能*是什么样子？
-
-人行道上满是痰迹，表明成千上万的人正在忍受的胸部疾病和苦难。但我不能写得太直白；那会冒犯人。
-
 ## XXV / 第XXV章
 
 ===Original===
@@ -5050,6 +4803,245 @@ He could not get out of Fleet Street. Ten pounds was a large sum in the company 
 ===Chinese===
 他没有野心，也没有生意上的贪婪。许多没有理想的人，被纯粹的金钱欲望驱使着拼命工作，因而被鞭策向前，成就了接近伟大的事业。阿莱尔不在乎钱。
 他无法离开舰队街。在他交往的圈子里，十英镑就是一大笔钱；他不想要更多。
+
+## XXIX
+
+===Original===
+Something in Fleet Street holds tight those who once come within its influence. The cerebellum of the world, the "grey matter" of the world's brain, lies somewhere thereabouts. The thoughts of our time issue thence, like the radiating spokes of a wheel, to all places of the earth. There you have touch of the throbbing pulse of the vast multitudes that live and breathe. Their ideas come from Fleet Street.
+
+From the printing-press and the engraver's wood-block, the lithographic-stone, the etcher's plate, from book and magazine, periodical and pamphlet, from world-read newspaper.
+
+From Fleet Street, the centre whence ideas flow outwards.
+
+It is joyous to be in the flower-grown meads; it is sweet to be on the hilltop; delicious to feel the swell and the long roll of the hexameter of the seas; doubtless there is a wild rapture on the summit of the Himalayas; triumph in the heart of the African explorer at the river's source. But if once the mind has been dipped in Fleet Street, let the meads be never so sweet, the mountaintop never so exalted, still to Fleet Street the mind will return, because there is that other Mind, without whose sympathy even success is nothing﻿—the Mind of the world.
+
+I am, of course, thinking not only of the thoroughfare, Fleet Street, but of all that the printing-press means.
+
+===Chinese===
+舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的"灰质"，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
+
+来自印刷机和雕刻师的木版，来自石版和蚀刻版，来自书籍和杂志、期刊和小册子，来自全世界都在读的报纸。
+
+来自舰队街——思想从那里向外流淌的中心。
+
+置身繁花盛开的草地令人欣喜；立于山巅令人陶醉；感受大海六步格般的涌动与绵长翻滚令人心旷神怡；毫无疑问，喜马拉雅山巅有着狂喜；非洲探险家在河流源头有着胜利的欢欣。但一旦心灵浸泡过舰队街的气息，任凭草地多么甜美、山巅多么崇高，心灵仍将回归舰队街，因为那里有另一个心灵，没有它的共鸣，就连成功也一文不值——那就是世界的心灵。
+
+我当然不仅在想舰队街这条大道，还在想印刷机所代表的一切。
+
+===Original===
+Alere was no leader of thought, but it was necessary to him to live and breathe in the atmosphere of thought﻿—to feel the throb and swell around him﻿—to be near the "grey matter" of the world's brain.
+
+Once a man gets into Fleet Street he cannot get out. Flamma would not leave it for months of gilded idleness in any nobleman's mansion.
+
+The flame must be fed. His name had some connection with the design of the Roman lamp on the splendid bindings of the books tooled in the House of Flamma. *Alere Flammam*﻿—feed the flame. The flame of the mind must be fed.
+
+Sad things happen on the stones of Fleet Street; if I could but get at it all to write the inside life of it, it would, indeed, be a book. Stone-cold poverty hovers about. The rich, living in the fool's paradise of money, think they know life, but they do not, for, as was said of the sea﻿
+
+> Only those who share its dangers
+>  
+> Comprehend its mystery.
+
+Only those who have shared the struggle literally for bread﻿—for a real, actual loaf﻿—understand the dread realities of man's existence.
+
+===Chinese===
+阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的"灰质"。
+
+一个人一旦走进舰队街，就再也走不出去了。弗拉玛不会为几个月在贵族府邸里的镀金闲暇而离开它。
+
+火焰必须被喂养。他的名字与弗拉玛家族印刷室里那些精美装帧书籍上的罗马油灯图案有着某种关联。*Alere Flammam*——喂养火焰。心灵的火焰必须被喂养。
+
+舰队街的石板路上发生着悲惨的事；倘若我能将这一切都写出来，写下它内部的生活，那确实会是一本书。冰冷彻骨的贫困在周围游荡。富人生活在金钱的愚人天堂里，以为自己懂得生活，但他们不懂，因为正如人们评价大海的那样——
+
+> 只有那些与它共担危险的人
+> 才能理解它的奥秘。
+
+只有那些真正为面包——一块实实在在的面包——挣扎过的人，才能理解人类存在的可怕现实。
+
+===Original===
+Let but a morsel of wood﻿—a little splinter of deal, a curl of carpenter's shaving﻿—lie in Fleet Street, and it draws to it the wretched human beasts as surely as the offal draws the beast of the desert to the camp. A morsel of wood in the streets that are paved with gold!
+
+It is so valuable. Women snatch it up and roll it in their aprons, clasping it tightly, lest it should somehow disappear. Prowling about from street to street, mile after mile, they fill their aprons with these precious splinters of deal, for to those who are poor fuel is as life itself.
+
+Even the wealthy, if they have once been ill, especially of blood-thinning diseases (as rheumatism), sometimes say they would rather go without food than coal. Rather emptiness than chill.
+
+These women know where there are hoardings erected by builders, where shopfronts are being rebuilt, where fires have taken place, where alterations are proceeding; they know them as the birds know the places where they are likely to find food, and visit them day by day for the scraps of wood and splinters that drop on the pavement.
+
+Or they send their children, ragged urchins, battling for a knot of pinewood.
+
+===Chinese===
+只需有一小片木头——一小片松木屑、一卷刨花——丢在舰队街，它就一定会吸引那些可怜的人，就像腐肉吸引荒漠中的野兽一样。在铺满黄金的街道上，竟然有一小片木头！
+
+它如此珍贵。女人们抢起它来裹进围裙，紧紧抱住，生怕它不知怎么就消失了。她们一条街一条街地游荡，一英里又一英里，用这些珍贵的松木屑塞满围裙，因为对穷人来说，燃料就等于生命本身。
+
+就连富人，如果曾经生过病，尤其是血液稀薄的疾病（如风湿病），有时也会说宁愿没有食物也不能没有煤。宁可挨饿也不能受冻。
+
+这些女人知道哪里有建筑商搭的围挡，哪里在重建店面，哪里发生过火灾，哪里在进行改造；她们就像鸟儿知道哪里能找到食物一样了解这些地方，日复一日地去拾取掉落在人行道上的碎木片和刨花。
+
+或者她们打发自己的孩子——衣衫褴褛的小顽童——去争夺一小块松木。
+
+===Original===
+The terror of frost to these creatures is great indeed. Frost is the King of Terrors to them﻿—not Death; they sleep and live with death constantly, the dead frequently in the room with the living, and with the unborn that is near birth.
+
+Alere's ten pounds helped them. The drunkard's wife knew that Flamma, the drinker, would certainly give her the silver in his pocket.
+
+The ragged urchins, battling for a knot of pinewood, knew that they could charm the pennies and the threepenny bits out of his waistcoat; the baked potatoes and the roasted chestnuts looked so nice on the street stove.
+
+Wretched girls whose power of tempting had gone, and with it their means of subsistence, begged, and not in vain, of shaky Alere Flamma. There are many of these wretches in Fleet Street. There is no romance about them to attract the charity of the world.
+
+Once a flower-girl, selling flowers without a licence in the street, was charged by the police. How this harshness to the flower-girl﻿—the human representation of Flora﻿—roused up sentiment in her behalf!
+
+But not every starving girl has the fortune to rouse up sentiment and to be fed. Their faces disfigured with eruptions, their thin shoulders, their dry, disordered hair﻿—hair never looks nice unless soft with its natural oil﻿—their dingy complexions, their threadbare shawls, tempt no one. They cannot please, therefore they must starve.
+
+The good turn from them with horror﻿—Are they not sin made manifest? The trembling hand of Alere fed them.
+
+===Chinese===
+严寒对这些人的恐惧实在太大了。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
+
+阿莱尔的十英镑帮助了他们。酒鬼的妻子知道弗拉玛这个酒徒一定会把口袋里的银币给她。
+
+那些为一小块松木争抢的衣衫褴褛的小顽童知道，他们能从阿莱尔的马甲里骗出便士和三便士硬币；街边炉子上烤着的土豆和栗子看起来多诱人啊。
+
+那些容颜已逝、魅力不再的可怜姑娘们，连同她们赖以维生的手段一并丧失，向摇摇晃晃的阿莱尔·弗拉玛乞讨，而且并非空手而归。舰队街上有许多这样的可怜人。她们身上没有任何浪漫之处能引起世间的怜悯。
+
+有一次，一个卖花女在街上无证卖花，被警察指控了。对这位卖花女——芙罗拉（Flora）的人间化身——的苛待，激起了多少人对她的同情！
+
+但并非每个挨饿的姑娘都有幸激起同情并得到施舍。她们的脸因疮疤而变形，她们瘦削的肩膀，她们干枯凌乱的头发——头发只有柔软且带有天然油脂时才好看——她们暗沉的肤色，她们破旧的披肩，引不起任何人的兴趣。她们无法讨人喜欢，因此只能饿死。
+
+善良的人们带着恐惧转身离去——她们不就是罪孽的明证吗？阿莱尔颤抖的手喂养了她们。
+
+===Original===
+Because the boys bawl do you suppose they are happy? It is curious that people should associate noise with a full stomach. The shoeblack boys, the boys that are gathered into institutions and training ships, are expected to bawl and shout their loudest at the annual fêtes when visitors are present. Your bishops and deans forthwith feel assured that their lives are consequently joyous.
+
+Why then do they set fire to training ships? Why do they break out of reformatory institutions? Bawling is not necessarily happiness. Yet fatuous fools are content if only they can hear a good uproar of bawling.
+
+I have never walked up Fleet Street and the Strand yet without seeing a starving woman and child. The children are indeed dreadful; they run unguarded and unwatched out of the side courts into the broader and more lively Strand﻿—the ceaseless world pushes past﻿—they play on the pavement unregarded. Hatless, shoeless, bound about with rags, their faces white and scarred with nameless disease, their eyes bleared, their hair dirty; little things, such as in happy homes are sometimes set on the table to see how they look.
+
+How *can* people pass without seeing them?
+
+Alere saw them, and his hand went to his waistcoat pocket.
+
+===Chinese===
+就因为那些男孩在大声嚷嚷，你就以为他们快乐吗？奇怪的是，人们总把喧闹和饱腹联系在一起。擦鞋童、被收容进机构和训练船的男孩们，被期望在年度庆典上当着来宾的面拼命叫喊。你们的主教和教长立刻就确信他们的生活因此而幸福。
+
+那他们为什么放火烧训练船？为什么从感化院逃跑？大声嚷嚷并不等于幸福。然而愚昧的蠢人只要能听到一阵响亮的喧闹就心满意足了。
+
+我每次走过舰队街和斯特兰德大街（Strand），总能看到挨饿的妇女和儿童。那些孩子实在令人痛心；他们无人看管地从侧巷跑到更宽阔、更热闹的斯特兰德大街——永不停息的世界从他们身边涌过——他们在人行道上玩耍，无人理会。没有帽子，没有鞋子，裹着破布，脸因无名的疾病而苍白、布满疤痕，眼睛浑浊，头发肮脏；这些小东西，在幸福的家庭里有时会被摆到桌上看他们长什么样。
+
+人们*怎么能*视而不见地走过？
+
+阿莱尔看见了他们，手伸向了马甲的口袋。
+
+===Original===
+The rich folk round about this great Babylon of Misery, where cruel Want sits on the Seven Hills﻿—make a cartoon of that!﻿—the rich folk who receive hundreds on the turn of a stock, who go to the Bank of England on dividend days﻿—how easily the well-oiled doors swing open for them!﻿—who dwell in ease and luxury at Sydenham, at Norwood, at Surbiton, at Streatham, at Brighton, at Seven-oaks, wherever there is pure air, have distinguished themselves lately in the giving of alms, ordained by the Lord whom they kneel before each Sunday, dressed in silk, scarlet, and fine linen, in their cushioned pews.
+
+They have established Homes for Lost Dogs and Homes for Lost Cats, neither of which are such nuisances as human beings.
+
+In the dog institution they have set up an apparatus specially designed by one of the leading scientific men of the age. The dogs that are not claimed in a certain time, or that have become diseased﻿—like the human nuisances﻿—are put into this apparatus, into a comfortable sort of chamber, to gnaw their last bone. By-and-by, a scientific vapour enters the chamber, and breathing this, the animal falls calmly to death, painlessly poisoned in peace.
+
+Seven thousand dogs were thus happily chloroformed "into eternity" in one season. Jubilant congratulations were exchanged at the success of the apparatus. Better than shooting, drowning, hanging, vivisection, or starvation!
+
+===Chinese===
+在这座苦难的巨大巴比伦周围，在这个"贫乏"端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（布莱顿）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
+
+他们建立了走失犬之家和走失猫之家，这两样东西都不像人类那样惹人厌烦。
+
+在犬类收容所里，他们安装了一台由这个时代一位顶尖科学家专门设计的仪器。那些在一定时间内无人认领的狗，或者已经生病的狗——就像那些惹人厌烦的人类一样——被放进这台仪器，放进一个舒适的腔室里，去啃它们最后一根骨头。过一会儿，一种科学气体进入腔室，吸入这种气体后，动物平静地死去，无痛地被和平毒死。
+
+一个季节就有七千条狗被这样愉快地氯仿"送入永恒"。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
+
+===Original===
+Let a dog die in peace. Is not this an age of humanity indeed? To sell all you have and give to the poor was nothing compared to this. We have progressed since Anno Domini I. We know better how to do it now.
+
+Alere did not seem to trouble himself much about the dogs; he saw so much of the human nuisances.
+
+What a capital idea it would be to set up an apparatus like this in the workhouses and in conjunction with the hospitals!
+
+Do you know, thoughtless, happy maiden, singing all the day, that one out of every five people who die in London, die in the workhouse or the hospital?
+
+Eighty-two thousand people died in London in 1882, and of these, fourteen thousand expired in the workhouses, and six thousand in hospitals!
+
+Are not these ghastly figures? By just setting up a few Apparatuses, see what an immense amount of suffering would be saved, and consider what a multitude of human nuisances would be "moved on!"
+
+The poor have a saying that none live long after they have been in a certain hospital. "He's been in that hospital﻿—he won't live long." They carry out such wonderful operations there﻿—human vivisections, but strictly painless, of course, under chloroform﻿—true Christian chopping-up﻿—still the folk do not live long when they come out.
+
+Why not set up the Apparatus? But a man must not die in peace. Starvation is for human nuisances.
+
+===Chinese===
+让一条狗平静地死去吧。这难道不真是一个人道的时代吗？变卖你所有的一切分给穷人，跟这比起来简直不值一提。自公元元年以来，我们进步了。我们现在更懂得如何行事了。
+
+阿莱尔似乎并不太在意那些狗；他看到太多惹人厌烦的人类了。
+
+在济贫院和医院里安装这样一台仪器，那该是个多么绝妙的主意啊！
+
+无忧无虑、终日歌唱的快乐少女啊，你知道吗？在伦敦死去的人中，每五个就有一个死在济贫院或医院里？
+
+一八八二年伦敦有八万两千人死亡，其中一万四千人死在济贫院，六千人死在医院！
+
+这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被"打发走"！
+
+穷人们有句话说，住过某家医院的人没有活长久的。"他住过那家医院——活不长了。"他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
+
+为什么不安上那台仪器？但人不能平静地死。饥饿是为惹人厌烦的人准备的。
+
+===Original===
+These rich folk dwelling round about the great Babylon of Misery, where Want sits on the Seven Hills, have also distinguished themselves by yet another invention. This is the organization of alms. Charity is so holy we will not leave it to chance﻿—to the stray penny﻿—we will organize it. The system is very simple: it is done by ticket. First you subscribe a few shillings to some organization, with its secretary, its clerks, its offices, boardroom, and "machinery." For this you receive tickets.
+
+If a disagreeable woman with a baby in her arms, or a ragged boy, or a maimed man asks you for a "copper," you hand him a ticket. This saves trouble and responsibility.
+
+The beggar can take the ticket to the "office" and get his case "investigated." After an inquiry, and an adjournment for a week; another inquiry, and another adjournment for a week; a third inquiry, and a third adjournment, then, if he be of high moral character and highly recommended, he may get his dinner.
+
+One great advantage is conspicuous in this system: by no possible means can you risk giving a penny to a man not of high moral character, though he be perishing of starvation.
+
+If a man asks for bread, will ye give him a stone? Certainly not; give him a ticket.
+
+They did not understand how to do things in Judea Anno Domini I.
+
+This organization of charity saves such a lot of money: where people used to give away five pounds they now pay five shillings.
+
+Nothing like saving money. And, besides, you walk about with a clear conscience. No matter how many maimed men, or disagreeable women, or ragged boys you see, you can stroll on comfortably and never think about them; your charity is organized.
+
+===Chinese===
+这些居住在"贫乏"端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和"机器"。为此你收到一些票据。
+
+如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个"铜板"，你就递给他一张票据。这省去了麻烦和责任。
+
+乞丐可以把票据拿到"办公室"，让他的案子被"调查"。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
+
+这个制度的一大显著优点是：你绝不可能冒风险把一个便士给一个品德不高尚的人，哪怕他正在饿死。
+
+人若求饼，你会给他石头吗？当然不会；给他一张票据。
+
+公元元年的犹太人不懂得如何做事。
+
+这种慈善的组织化省下了大笔钱财：过去人们要施舍五英镑的地方，现在只需付五先令。
+
+没有什么比省钱更好的了。而且，你还能心安理得地走来走去。无论你看到多少残疾人、讨厌的女人或衣衫褴褛的男孩，你都可以悠然散步，从不去想他们；你的慈善已经组织化了。
+
+===Original===
+If the German thinkers had not found out twenty years ago that there was no Devil, one would be inclined to ascribe this spurious, lying, false, and abominable mockery to the direct instigation of a Satan.
+
+The organization of charity! The very nature of charity is spontaneousness.
+
+You should have heard Alere lash out about this business; he called it charity suppression.
+
+Have you ever seen London in the early winter morning, when the frost lies along the kerb, just melting as the fires are lit; cold, grey, bitter, stony London?
+
+Whatever *can* morning seem like to the starved and chilly wretches who have slept on the floor, and wake up to frost in Fleet Street?
+
+The pavements are covered with expectoration, indicating the chest diseases and misery that thousands are enduring. But I must not write too plainly; it would offend.
+
+===Chinese===
+要不是二十年前德国思想家们发现并不存在魔鬼，人们真会把这种虚伪、撒谎、荒谬、可恶的嘲弄归咎于撒旦的直接唆使。
+
+慈善的组织化！慈善的本质恰恰在于自发性。
+
+你真该听听阿莱尔对这件事的怒斥；他称之为"慈善压制"。
+
+你见过初冬清晨的伦敦吗？霜冻沿着路缘蔓延，炉火刚点着时正在融化；寒冷、灰暗、刺骨、石板般的伦敦。
+
+对于那些睡在地板上、在舰队街的霜冻中醒来的饥寒交迫的可怜人来说，清晨*能*是什么样子？
+
+人行道上满是痰迹，表明成千上万的人正在忍受的胸部疾病和苦难。但我不能写得太直白；那会冒犯人。
 
 ## XXX / XXX
 
@@ -6059,3 +6051,11 @@ And as I must leave them (I trust but for a little while) I will leave them on t
 在《浮士德》（*Faust*）——歌德的《浮士德》——的戏剧中，歌德插入了一个插曲，一个幕间曲；我将把阿玛丽莉斯和阿玛迪斯留在他们的天堂幕间曲中。让人类生命的戏剧，连同它的悲伤和恐惧，暂停片刻；让忧虑退到幕后，让债务和贫困脱去伪装，让衰老站直，让时间停住（哦，奇迹！如同太阳在亚雅仑谷（Vale of Ajalon）所做的那样）。让我们把我们的爱人留在天堂的幕间曲中。
 
 既然我必须离开他们（我相信只是暂时的），我将把他们留在棕色的橡木料上，树液浸染的棕色，在夏日的阳光和跳跃的树影中，在长长的草丛和野花之间。
+
+## Endnotes / 尾注
+
+===Original===
+1. Reprinted in part from *The Academy* of April 4th, 1903. ↩︎
+
+===Chinese===
+1. 部分内容转载自1903年4月4日《学院》（*The Academy*）杂志。↩︎

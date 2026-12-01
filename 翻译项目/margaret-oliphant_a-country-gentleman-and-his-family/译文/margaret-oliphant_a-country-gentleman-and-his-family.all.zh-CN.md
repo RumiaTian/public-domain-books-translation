@@ -623,573 +623,6 @@ Mrs. Warrender rose to her feet at once; her heart rising too almost with pleas
 
 「回客厅去，妈妈。不管出了什么事，都没法子挽回了。」西奥多说。他并非有意，可他话音里有什么东西提醒了每个人——闻声奔来瞧动静的仆人，和依言退下的沃伦德太太——如今这座宅子的主人，是他了。
 
-## IX / IX / 第九章
-===Original===
-
-The post town for the Warren was Highcombe, which was about four miles off. To drive there had always been considered a dissipation, not to say a temptation, for the Warrenders; at least for the feminine portion of the family. There were at Highcombe what the ladies called “quite good shops,”﻿—shops where you could get everything, really as good as town, and if not cheaper, yet still quite as cheap, if you added on the railway fare and all the necessary expenses you were inevitably put to, if you went to town on purpose to shop. Accordingly, it was considered prudent to go to Highcombe as seldom as possible; only when there was actually something wanted, or important letters to post, or such a necessity as balanced the probable inducement to buy things that were not needed, or spend money that might have been spared. The natural consequence of this prudential regulation was that the little shop in the village which lay close to their gates had been encouraged to keep sundry kinds of goods not usually found in a little village shop, and that Minnie and Chatty very often passed that way in their daily walks. Old Mrs. Bagley had a good selection of shaded Berlin wools and a few silks, and even, when the fashion came in for that, crewels. She had a few Berlin patterns, and pieces of muslin stamped for that other curious kind of ornamentation which consisted in cutting holes and sewing them round. And she had beads of different sizes and colours, and in short quite a little case of things intended for the occupation of that superabundant leisure which ladies often have in the country. In the days with which we are concerned there were not so many activities possible as now. The village and parish were not so well looked after. There was no hospital nearer than the county hospital at Highcombe, and the “Union” was in the parish of Standingby, six miles off, too far to be visited; neither had it become the fashion then to visit hospitals and workhouses. The poor of the village were poor neighbours. The sick were nursed, with more or less advantage, at home. Beef-tea and chicken broth flowed from the Warren, whenever it was necessary, into whatsoever cottage stood in need, and very good, wholesome calf’s-foot jelly, though perhaps not quite so clear as that which came from the Highcombe confectioners. Everything was done in a neighbourly way, without organisation.
-
-===Chinese===
-
-沃伦庄的邮政镇是海科姆，离着约四英里。对沃伦德家的人来说——至少对家里的女眷来说——赶车去那儿，向来被看作一桩挥霍，甚至是一种诱惑。
-海科姆有几位小姐口中的“顶好的铺子”——要什么有什么的铺子，真真不输城里；纵然不更便宜，把专程进城购物必然要搭上的火车票钱和种种必需开销算进去，也照样便宜。
-于是，尽可能少去海科姆，便被视为明智之举；只在当真缺什么东西、要寄要紧的信件，或有这等必要足以抵消买无用之物、花可省之钱的诱惑时，才去一趟。
-这条审慎章程的自然结果，便是紧挨着沃伦庄大门的那家乡村小店，被鼓励着备下了小小村店寻常不卖的各色货品；而明妮和查蒂每日散步，也便常常打那儿经过。
-老巴格利太太（Mrs. Bagley）店里，深浅齐备的柏林绒线选得极好，还有几种丝线，绒线绣时兴起来时，她连绒线绣线也进了。她有几张柏林花样，还有几块印好花样的细麻布，供另一种古怪的装饰法用——那法子是剪出孔来，再沿孔缝边。她还有大小不一、颜色各异的珠子；总之满满一小匣东西，专为打发乡下淑女们常常过剩的闲工夫。
-在我们所述的那些年月，可行的活动还不像如今这样多。村子教区也没人怎么照管。最近的海科姆县医院之外再无医院；“济贫联区”远在六英里外的斯坦丁比（Standingby）教区，路太远，去不得；何况那时探视医院济贫院也还没成为风尚。
-村里的穷人就是穷街坊。病人都留在自家将养，或多或少见些功效。每逢必要，牛肉茶和鸡汤便从沃伦庄流进任何一户需要的小屋，还有极好、极养人的牛蹄冻——虽说或许不及海科姆糖果店里的清亮。一切都以街坊之道行之，并无组织。
-
-===Original===
-
-Perhaps it was better, perhaps worse. In human affairs it is always so difficult to make certain. But at all events the young ladies had not so much to do. And lawn tennis had not been yet invented, croquet even was but in the mild fervour of its first existence. Schools of cookery and ambulances were unknown. And needlework, bead-work, muslin-work, flourished. Crochet, even, was still pursued as a fine-art occupation. That period is as far back as the Crusades to the sympathetic reader, but to the Miss Warrenders it was the natural state of affairs. They went to Mrs. Bagley’s very often, in the dullness of the afternoon, to turn over the Berlin wools and the crochet cottons, to match a shade, or to find a size they wanted. The expenditure was not great, and it gave an object to their walk. “I must go out,” they would say to each other, “for there is that pink to match;” or “I shall be at a standstill with my antimacassar; my cotton is almost done.” It was not the fault of Minnie and Chatty that they had nothing better to do.
-Mrs. Bagley was old, but very lively, and capable, even while selling soap, or sugar, or a piece of bacon, or a tin teakettle, of seeing through her old spectacles whether the tint selected was one that matched. She was a woman who had “come through” much in her life. Her children were all grown up, and most of them dead. Those who remained were married, with children of their own, making a great struggle to bring them up, as she herself had done in her day. She had two daughters, widows﻿—one in the village, one at some distance off; and living with herself, dependent on her, yet not dependent altogether, was all that remained of another daughter, the one supposed to have been her favourite. It seemed to the others rather hard that granny should lavish all her benefits upon Eliza, while their own families got only little presents and helps now and then. But Lizzie was always the one with mother, they said, though goodness knows she had cost enough in her lifetime without leaving such a charge on granny’s hands. Lizzie Bagley, who in her day had been the prettiest of the daughters, had married out of her own sphere, though it could not be said to be a very grand marriage. She had married a clerk, a sort of gentleman﻿—not like the ploughman and country tradesman who had fallen to the lot of her sisters.
-
-===Chinese===
-
-这样或许更好，或许更糟。人间事务里，要想拿稳，从来这样难。但无论如何，小姐们没有那么多事可做。
-草地网球还没发明出来；槌球也才初初面世，温温地热着。烹饪学校和救护训练闻所未闻。于是针线活、珠绣、麻布活大为兴盛。就连钩针，也还被当作一门美术来从事。
-在富于同情的读者看来，那个年代之遥远，不下于十字军东征；可对沃伦德家的小姐们，那便是事情的本然。
-午后无聊时，她们常去巴格利太太铺子里，翻翻柏林绒线和钩针棉线，配一个色号，或找一支合意的粗细。花销不大，散步却有了个名目。
-“我得出去一趟，”她们会彼此说，“还要配那个粉红线呢”；或者：“我的椅背巾要停工了，棉线快用完了。”明妮和查蒂没有更好的事可做，这不是她们的过错。
-巴格利太太老了，人却极活络；一边卖着肥皂、白糖、一片咸肉或一把白铁茶壶，一边还能隔着老花眼镜看清你挑的那个颜色配不配得上线。
-她是个一生“熬”过来许多事的女人。儿女个个长大成人，大半已经故去。活着的都成了家，各自有儿女，正大费气力拉扯——正如她当年拉扯他们那样。
-她有两个守寡的女儿——一个在村里，一个住得远些；还有另一个女儿留下的全部骨血，同她住在一起，倚靠着她，又不全倚靠——那一个，据说曾是她的心头肉。
-在其余儿女看来，奶奶把好处一股脑儿浇在伊莱扎身上，自己各家却只偶尔得些小礼物、小贴补，未免偏心。可莉齐（Lizzie）总是陪在娘身边的那一个，她们说——虽说天知道她这辈子花的钱够多了，临了还给奶奶手上搜下这么一副担子。
-莉齐·巴格利当年是几个女儿里最俊的，嫁得高出了自己的阶层，虽然那也算不上什么了不得的婚事。她嫁了个职员，算半个绅士——不像落到她姐妹们头上的，是庄稼汉和乡下买卖人。
-
-===Original===
-
-But he had never done well, had lost one situation after another, and had gone out finally to Canada, where he died﻿—he and his wife both; leaving their girl with foreign ways and a will of her own, such as the aunts thought (or at least said) does not develop on the home soil. As poor little Lizzie, however, had been but two years away, perhaps the blame did not entirely lie with Canada. Her mother’s beauty and her father’s gentility had given to Lizzie many advantages over her cousins. She was prettier and far more “like a lady” than the best of them; she had a slim, straight little person, without the big joints and muscles of the race, and with blue eyes which were really blue, and not whitey-gray. And instead of going out to service, as would have been natural, she had learned dressmaking, which was a fine lady sort of a trade, and put nonsense into her head, and led her into vanity. To see her in the sitting-room behind the shop, with her hair so smooth and her waist so small and collars and cuffs as nice as any young lady’s, was as gall and wormwood to the mothers of girls quite as good (they said) as Lizzie, and just as near to granny, but never cosseted and petted in that way. And what did granny expect was to become of her at the end? So long as she was sure of her ’ome, and so long as the young ladies at the Warren gave her a bit of work now and again, and Mrs. Wilberforce at the Rectory had her in to make the children’s things, all might be well enough. But the young ladies would marry, and the little Wilberforces would grow up, and granny﻿—well, granny could not expect to live forever. And what would Miss Lizzie do then? This was what the aunts would say, shaking their heads. Mrs. Bagley, when she said anything at all in her own defence, declared that poor little Lizzie had no one to look to her, neither father nor mother, and that if her own granny didn’t take her up and do for her, who should? And that, besides, she did very well with her dressmaking. But nevertheless, by time, Mrs. Bagley had her own apprehensions too.
-Minnie and Chatty were fond of making expeditions into the shop, as has been said. They liked to have a talk with Lizzie, and to turn over her fashion-books, old and new, and perhaps to plan, next time they had new frocks, how the sleeves should be made.
-
-===Chinese===
-
-可他从来不发达，差事丢了一个又一个，末了移居加拿大，死在了那里——两口子一起死的；留下的女儿带着一身洋派和自己的一副主意——做姨母的认为（或至少这样说），这样的性子在英国本土的土壤里长不出来。
-不过可怜的小莉齐在外也不过待了两年，这笔账或许不能全算在加拿大头上。
-母亲的美貌加父亲的斯文，给了莉齐许多胜过表姐妹们的先天之利。她比她们中最出色的更俊，也更“像位小姐”；她身量纤瘦挺直，没有那一族的大骨节粗筋肉；一双蓝眼睛是真蓝，不是灰白泛青。
-她也没有像本分该的那样出去帮佣，而是学了裁缝——一门娇小姐式的行当，把糊涂念头装进了她脑袋，把她引上了虚荣。
-看她坐在铺子后头的起居室里，头发那样光洁，腰身那样纤细，领子袖口齐整得不输任何小姐——这在那些女儿同莉齐“一样好”（她们说）、同奶奶一样亲、却从没受过这等娇宠的母亲们眼里，简直就是苦胆和茵陈。
-到头来奶奶又指望她落个什么下场呢？只要她那个“家”还稳当，只要沃伦庄的小姐们时不时给点活计，牧师宅的威尔伯福斯太太（Mrs. Wilberforce）还叫她去做孩子们的衣裳，一切倒也过得去。
-可小姐们总要出嫁，小威尔伯福斯们总要长大，奶奶呢——唉，奶奶总不能指望活到地老天荒。到那时莉齐小姐又怎么办呢？姨母们摇着头，说的便是这些。
-巴格利太太偶尔为自己分辩几句，便说：可怜的小莉齐无人可依，爹娘都没了，她亲奶奶不收留、不照应她，还有谁？再说，她那裁缝活计也干得很好。话虽如此，日子久了，巴格利太太自己心里也未尝没有隐忧。
-如前所说，明妮和查蒂喜欢往那铺子里跑。她们爱同莉齐聊聊天，翻翻她那些新旧时装书，或许还盘算着下回做新衣裳时，袖子该做成什么样式。
-
-===Original===
-
-It was a pleasant “object” for their walk, a break in the monotony, and gave them something to talk about. They went in one afternoon, shortly after the events which have been described. Chatty had occasion for a strip of muslin stamped for working, to complete some of her new underclothing which she had been making. The shop had one large square window, in which a great many different kinds of wares were exhibited, from bottles full of barley sugar and acid drops to bales of striped stuff for petticoats. Bunches of candles dangled from the roof, and nets of onions, and the old lady herself was weighing an ounce of tea for one of her poor customers when the young ladies came in. “Is Lizzie at home, Mrs. Bagley?” said Minnie. “Don’t mind us﻿—we can look for what we want; and you mustn’t let your other customers wait.”
-“You’re always that good, miss,” said the old woman. Her dialect could only be expressed by much multiplication of vowels, and would not be a satisfactory representation even then, so that it is not necessary to trouble the eye of the reader with its peculiarities. A certain amount of this pronunciation may be taken for granted. “If all the quality would be as considerate, it would be a fine thing for poor folks.”
-“Oh, but people with any sense would always be considerate! How is your mother, Sally? Is it for her you are buying the tea? Cocoa is very nourishing; it is an excellent thing for her.”
-“If you please, miss,” said Sally, who was the purchaser, “mother do dearly love a cup of tea.”
-“You ought to tell her that the cocoa is far more nourishing,” said Minnie. “It would do her a great deal more good.”
-“Ah, miss, but there isn’t the heart in it that there is in a cup o’ tea,” said Mrs. Bagley. “It do set a body up when so be as you’re low. Coffee and cocoa and that’s fine and warming of a morning; but when the afternoon do come, and you feels low﻿—”
-“Why should you feel low more in the afternoon than in the morning, Mrs. Bagley? There’s no reason in that.”
-“Ain’t there, miss? There’s a deal of ’uman nature, though. Not young ladies like you, that have everything as you want; but even my Lizzie, I find as she wants her tea badly afternoons.”
-“And so do we,” said Chatty, “especially when we don’t go out. Look here, this is just the same as the last we had. Mrs.
-
-===Chinese===
-
-那是散步的一个愉快“名目”，是单调里的一处间断，还给她们添了谈资。前文所述的那些事变过后不久，一天下午，她们进了铺子。查蒂需要一条印好花样的细麻布，好做完她手头那几件新贴身衣裳。
-铺子有一扇大方橱窗，陈列着许许多多各式货物，从装满大麦糖和酸味糖的瓶子，到一匹匹做衬裙的条纹布。屋顶下悬着一束束蜡烛，还有一网兜一网兜的洋葱；两位小姐进店时，老太太正给一个穷主顾称一盎司茶叶。
-“莉齐在家吗，巴格利太太？”明妮说。“别管我们——我们自己找要的东西；您可别让别的主顾等着。”
-“您总是这样好心，小姐，”老妇人说。她那口土话，只有靠把元音翻倍才表达得出，即便那样也未必传神，所以不必拿它的种种特色来劳读者的眼睛。这样的口音，读者只管想当然地补上几分。“要是上等人都这样体谅，穷人可就有福了。”
-“哦，但凡有点头脑的人，总会体谅的！你母亲怎么样，萨莉？这茶是给她买的吧？可可很滋养；对她极有益。”
-“回小姐的话，”买茶的主顾萨莉说，“俺娘就稀罕一口茶。”
-“你该告诉她，可可滋养得多，”明妮说。“对她好处大得多。”
-“唉，小姐，可它没有一杯茶那份心意，”巴格利太太说。“人心里发蔫的时候，茶才提得起来。咖啡可可什么的，清早喝着热乎，蛮好；可一到下半天，人一蔫——”
-“为什么下半天就比清早更蔫呢，巴格利太太？这里头没有道理。”
-“没有吗，小姐？可有的是人情呢。像您这样事事如意的年轻小姐自然不蔫；可就连我家莉齐，我都瞧见，一到下半天就非喝茶不可。”
-“我们也一样，”查蒂说，“尤其是不出门的日子。看，这块同上回那块一模一样。威尔伯福斯
-
-===Original===
-
-Wilberforce had such a pretty pattern yesterday﻿—a pattern that made a great deal of appearance, and yet went so quick in working. She had done a quarter of a yard in a day.”
-“You’ll find it there, miss,” said the old woman. “Mrs. Wilberforce don’t get her patterns nowhere but from me. Lizzie chose it herself, last time she went to Highcombe. And they all do say as the child has real good taste, better nor many a lady. Lizzie! Why, here’s the young ladies, and you never showing. Lizzie, child! She’s terribly taken up with a﻿—with a﻿—no, I can’t call it a job﻿—with an offer she’s had.”
-“An offer! Do you mean a real *offer*?” cried the girls together, with excitement, both in a breath.
-“Oh, not a hoffer of marriage, miss, if that’s what you’re thinking of, though she’s had them too. This is just as hard to make up her mind about. Not to me,” said the old woman. “But perhaps I’ve give her too much of her own way, and now when I says, Don’t, she up and says, Why, granny? It ain’t always so easy to say why; but when your judgment’s agin it, without no reason, I’m always for following the judgment. Lizzie! Perhaps, miss, you’d give her your advice.”
-Lizzie came out, as this was said, through the little glass door, with a little muslin curtain veiling the lower panes, which opened into the room beyond. She made a curtsey, as in duty bound, to the young ladies, but she said with some petulance, “I ain’t deaf, granny,” as she did so.
-“She has always got her little word to say for herself,” the old woman replied, with a smile. She had opened the glass case which held the muslin patterns, and was turning them over with the tips of her fingers﻿—those fingers which had so many different kinds of goods to touch, and were not, perhaps, adapted for white muslin. “Look at this one, miss; it’s bluebells that is, just for all the world like the bluebells in the woods in the month o’ May.”
-“I’ve got the new Moniture, Miss Warrender, and there are some sweet things in it﻿—some sweetly pretty things,” said Lizzie, holding up her paper. Minnie and Chatty, though they were such steady girls, were not above being fluttered by the *Moniteur de la Mode*. They both abandoned the muslin-work, and passed through the little door of the counter which Mrs. Bagley held open for them.
-
-===Chinese===
-
-“太太昨天得了一个好漂亮的花样——样子出彩，绣起来又快。她一天就绣了四分之一码。”
-“在那儿呢，小姐，”老妇人说。“威尔伯福斯太太的花样，除了我这儿哪儿都不买。是莉齐亲自挑的，上回去海科姆的时候。人人都说这孩子眼光真好，好过好些位太太小姐。莉齐！嗐，小姐们来了，你也不露面。莉齐，孩子！她正让一桩——一桩——不，那算不上差事——让一份请她的话给缠住了。”
-“一份请！您是说真正的那种请？”两位姑娘异口同声，兴奋地叫起来。
-“哦，不是求婚那种请，小姐，若您想的是那个——虽说那种她也得过。这一桩呢，她一样难拿主意。我是不待见的，”老妇人说。“可兴许我把她惯得太任性了，如今我说一句‘别去’，她就顶上来：‘为什么呀，奶奶？’为什么，又不总说得出；可你的心眼既然反着它——哪怕说不出道理——我一向主张跟着心眼走。莉齐！也许，小姐，你们肯给她出出主意。”
-话音里，莉齐从那扇小玻璃门里出来了——门下半截蒙着细布帘，通向里面的屋子。她照着本分向两位小姐屈膝一礼，行礼时却带几分斗气地说：“俺又不聋，奶奶。”
-“她总有她的小话回，”老妇人笑着应道。她已打开盛麻布花样的玻璃柜，用指尖翻动它们——那指尖摸惯了各色货品，或许并不相宜摸白细麻布。“看这张，小姐；这是风铃草，活脱就是五月林子里的风铃草。”
-“我拿到新一期《导报》了，沃伦德小姐，里面有好多可人的东西——可人极了的东西，”莉齐举着她的纸卷说。明妮和查蒂虽是那样端稳的姑娘，也免不了被《时尚导报》（Moniteur de la Mode）搅得心痒。两人搜下麻布活，从柜台那扇小门里走了进去——巴格利太太为她们开着门。
-
-===Original===
-
-The room behind, though perhaps not free from a little perfume of the cheese and bacon which occupied the back part of the shop, was pleasant enough; it had a broad lattice window, looking over the pleasant fields, under which stood Lizzie’s worktable, a large white wooden one, very clean and old, with signs of long scrubbing and the progress of time, scattered over with the little litter of dressmaking. The floor was white deal, very clean also, with a bit of bright-coloured carpet under Lizzie’s chair. As it was the sitting-room and kitchen and all, there was a little fire in the grate.
-“Now,” said Mrs. Bagley, coming in after them and shutting the door, for there was no very lively traffic in the shop, “the young ladies is young like yourself, not to take too great a liberty, and you think as I’m old and old-fashioned. Just you tell the young ladies straight off, and see what they’ll say.”
-“It ain’t of such dreadful consequence, granny. A person would think my life depended on it to hear you speak. Sleeves are quite small this summer, as I said they would be; and if you’ll look at this trimming, Miss Chatty, it is just the right thing for crape.”
-“People don’t wear crape, Miss Muffler tells us, nearly so much as they used to do,” said Miss Warrender, “or at least not nearly so long as they used to do. Six months, she says, for a parent.”
-“Your common dresses will be worn out by then, miss,” said Lizzie. “I wouldn’t put any on your winter frocks, if I was you, for black materials are always heavy, and crape don’t show on those thick stuffs. I’d just have a piping for the best, and﻿—”
-“What’s that,” said Chatty, who was the most curious, “that has such a strong scent﻿—and gilt-edged paper? You must have got some very grand correspondent, Lizzie.”
-Lizzie made a hasty movement to secure a letter which lay on the table, and looked as if about to thrust it into her pocket. She changed her mind, however, with a slight scowl on her innocent-seeming countenance, and, reluctantly unfolding it, showed the date in large gilt letters: “The Elms, Underwood, Highcombe.” Underwood was the name of the village. Minnie and Chatty repeated it aloud; and one recoiled a few steps, while the other turned upon Lizzie with wide-open, horrified eyes. “The Elms! Lizzie, you are not going there!”
-“That’s what I say, miss,” cried Mrs. Bagley with delight; “that’s what I tells her.
-
-===Chinese===
-
-里面的屋子，虽说或许免不了一点奶酪咸肉的气味——它们占了铺子的后半间——却蛮宜人；一扇宽大的花格窗，望出去是宜人的田野；窗下立着莉齐的活计桌，一张宽大的白木桌，又干净又老旧，带着久擦久洗和岁月推移的痕迹，上面散着裁缝活的小小零碎。地板是白松木的，也很干净，莉齐椅下铺着一小块花色鲜亮的地毯。这屋子既是起居室又是厨房又兼一切，炉膛里生着一小炉火。
-“好了，”巴格利太太说着跟进来，关上门——铺子里的买卖并不热闹，“这两位小姐同你一样年轻——恕我多这句嘴——你又当我老派守旧。你就照直说给小姐们听，看她们怎么说。”
-“又不是什么天大的事，奶奶。听您说话的口气，人家还当我这条命拴在上头呢。今年夏天袖子就流行小袖，我早说过会这样；还有，您看这镶边，查蒂小姐，配黑绉纱正合适。”
-“如今人们不兴穿黑绉纱了，马弗勒小姐告诉我们的，远不比从前多，”沃伦德小姐说，“至少不像从前穿得那样久。她说，为父母，六个月。”
-“到那时候您平常的衣裳也穿旧了，小姐，”莉齐说。“若我是您，冬装上一点也别缀——黑料子本来就沉，绉纱缀在那些厚呢上头也显不出来。顶好只滚一道边，还有——”
-“那是什么，”最好奇的查蒂说，“香得这么冲——还是烫金信纸？你准是交了什么了不得的通信人吧，莉齐。”
-莉齐慌忙一伸手，去护桌上放着的一封信，看样子要往兜里塞。可她转念变了主意，那张看似无辜的脸上掠过一丝轻嗔，不情愿地展开信，亮出那几个烫金大字的信头：“海科姆，安德伍德村，榆庐。”安德伍德（Underwood）便是那村子的名字。明妮和查蒂齐声念了出来；一个倒退了几步，另一个瞪圆了惊骇的眼睛盯住莉齐。“榆庐！莉齐，你不会是要去那儿吧！”
-“我就是这话，小姐，”巴格利太太欢喜地叫道；“我就是这样说她的。
-
-===Original===
-
-Out o’ respect to her other customers she couldn’t go there!”
-“To the Elms!” repeated Minnie. She became pale with the horror of the idea. “I can only say, Lizzie, in that case, that mamma would certainly never employ you again. Charlotte and I might be sorry as having known you all our lives, but we could do nothing against mamma. And Mrs. Wilberforce too,” she added. “You may be sure she would do the same. The Elms﻿—why, no respectable person﻿—I should think not even the Vidlers and the Drivers﻿—”
-“That is what I tells her, miss﻿—that’s exactly what I tells her﻿—nobody﻿—much less madam at the Warren, or the young ladies as you’re so fond of: that’s what I tells her every day.”
-Lizzie, whose forehead had been puckered up all this time into a frown, which entirely changed the character of her soft face, here declared with some vehemence that she had never said she was going to the Elms﻿—never! Though when folks asked her civilly, and keeping a lady’s-maid and all, and dressing beautiful, and nothing proved against them, who was she that she should say she wouldn’t go? “And I thought it might be such a good thing for granny, who is always complaining of bad times, if she could get their custom. It’s a house where nothing isn’t spared,” said Lizzie; “even in the servants’ hall the best tea and everything.” She was fond of the young ladies, but at such an opportunity not to give them a gentle blow in passing was beyond the power of woman; for not even in the drawing-room did the gentlefolks at the Warren drink the best tea.
-“I wouldn’t have their custom, not if it was offered to me,” said Mrs. Bagley with vehemence. “And everybody knows as every single thing they have comes from Highcombe, if not London. I hope as they mayn’t find an empty nest some fine morning, and all the birds away. It would serve that nasty Molasis right, as is always taking the bread out of country folk’s mouth.”
-“That’s just what I was thinking, granny,” said the girl. “If I’d gone it would have been chiefly for your sake. But since the young ladies and you are both so set against it, I can’t, and there’s an end.”
-“I am sure she never meant it,” said the younger sister. “She was only just flattered for a moment, weren’t you, Lizzie? and pleased to think of someone new.”
-“That’s about the fact, that is,” said the old woman.
-
-===Chinese===
-
-“念着别的主顾，她也不能去那儿呀！”
-“去榆庐！”明妮重复道。这念头骇得她脸都白了。“那样的话，莉齐，我只能说，妈妈是断断不会再雇你的。夏洛特同我念着从小相识的情分，或许会难受，可我们拗不过妈妈。还有威尔伯福斯太太，”她补上一句。“你只管放心，她也会一样。榆庐——嗐，哪个体面人——我想连维德勒家和德赖弗家怕也——”
-“我就是这么同她说的，小姐——一字不差就是这么说的——谁也不能——更别说沃伦庄的太太，还有你们几位疼她的小姐：我天天这么同她说。”
-莉齐的额头这一路都皱成了一团，那眉头把她那张柔和的脸整个变了性格；此刻她带几分火气地声辩：她从没说过要去榆庐——从来没有！不过，人家客客气气来请，家里又养着贴身女仆，穿得漂漂亮亮，又没查出人家什么错处，她算老几，凭什么开口回绝？
-“我还想着，奶奶一天到晚抱怨世道艰难，若能把这家的生意拉来，对她多好。那是一户什么都不吝惜的人家，”莉齐说；“连仆人下房里都是最好的茶，样样都好。”她喜欢这两位小姐，可这种机会临头，过路不轻轻刺她们一下，非女人之力所能及；因为沃伦庄的老爷太太们，连在客厅里也喝不上最好的茶。
-“他们的生意我不稀罕，捧到手上我也不接，”巴格利太太愤然说。“谁都知道，他们家一根针线都从海科姆买起，闹不好还是伦敦。我只盼哪个清早他们回窝一看，窝空了，鸟全飞了。正好治治那个讨厌的莫拉西斯——尽抢乡下人嘴里的面包。”
-“我正是这么想的，奶奶，”姑娘说。“我若去，多半也是为了您。可既然小姐们同您都这样死命反对，那我不去了，就此了结。”
-“她本来就不是当真的，我敢说，”妹妹说。“不过一时让人捧得飘飘然，是不是，莉齐？欢喜的是有了个新鲜人。”
-“差不离就是这个理，”老妇人说。
-
-===Original===
-
-“Something new; them lasses would just give their souls for something new.”
-“But Lizzie must know,” said Miss Warrender, “that her old customers would never stand it. I was going to talk about some work, and of coming up two days next week to the Warren. But if there is any idea of the﻿—other place﻿—”
-“For goodness’ sake speak up and say, No, miss, there ain’t no thought of it, Lizzie!”
-“Now I know you’re so strong against it, of course I can’t, and there’s an end,” said Lizzie; but she looked more angry than convinced.
-
-===Chinese===
-
-“图个新鲜；这些丫头，为了点新鲜事，魂都肯卖。”
-“可莉齐该明白，”沃伦德小姐说，“她那些老主顾断断容不下这个。我本要谈点活计，请你下星期上沃伦庄来两天的。可你若还有半个念头要去——那个地方——”
-“看在老天的份上，你快照直说一声：没有，小姐，压根没这念头，莉齐！”
-“如今既然你们都这样死命反对，我自然去不成了，就此了结，”莉齐说；可她的神色，恼的成分多，服的成分少。
-
-## L / 第五十章
-===Original===
-
-“Dick!” Curiously enough Dick had not thought till then that even a high gate may be vaulted by a man whose heart has leaped it before him, and who is in perfect training, and knows no fear. He had been more discouraged by Eustace Thynne than any authority on the part of that poor creature at all warranted, and his heart had failed him still more when he thought that perhaps Chatty might have been talked over, and might stand by him no longer. She was his wife, but what if her heart had given him up! But when a man hears the voice he loves best in the world calling him, everything takes a different aspect. “Dick!” Her voice came first faint, so that he scarcely believed it; then nearer and nearer, giving life to the silent world. The thin brown face of the vagabond, as he had called himself, grew crimson with a flush of happiness and new life. He could not wait until she came; his soul flew to meet her in a great revulsion of confidence and joy. The gate was high, but he was eager and she was coming. He put his sinewy, thin hands upon it, and was over in a moment. And there she came, flying, fluttering, her light dress making a line of whiteness under the trees. She did not stop to ask a question, but ran straight to him, into his arms. “Dick, Dick!” and “Chatty, my darling, at last!”﻿—that was all they said.
-Minnie did not run so fast. She had not the same inducement; for opposition, though very nearly as swift, has not quite the same impetus as love. She only came up to them when these first greetings were over, and when, to the consciousness of both, life had taken up its threads again exactly where they had broken off. Chatty did not ask any questions﻿—his presence was answer enough to all questions; but indeed she did not think of any. Everything else went out of her mind except that he was there.
-“Mr. Cavendish!” Minnie came up breathless, putting her hand to her side. “Oh, Chatty, you are shameless! Do you know what you are doing? It was his duty﻿—to satisfy us first. Mr. Cavendish, if she is lost to﻿—all sense of shame﻿—”
-Panting, she had got up to them, and was pulling Chatty away from him by her arm.
-“There is no shame in the matter,” he said. “But, Chatty, your sister is right, and I must explain everything to your relatives at once. There is no time to lose, for the train leaves at six, and I want to take you away with me. If you can be ready.”
-
-===Chinese===
-
-「迪克！」说来奇怪，直到那一刻，迪克都没想到：一道高门，拦不住一个心早已先他跃过门去、浑身正处在巅峰状态、又不知恐惧为何物的男人。那可怜虫尤斯塔斯·锡恩（Eustace Thynne）的权威，先前给他的气馁，远远超出了那家伙配有的分量；而一想到查蒂也许已被人劝转、也许不再站在他这边，他心里就更加发虚。她是他的妻子，可倘若她的心已经把他放弃了呢！可当一个男人听见世上他最爱的一副嗓音在唤他，一切便换了面目。「迪克！」那嗓音起初很远，他几乎不敢相信；随后越来越近、越来越近，把寂静的世界叫活了。这张他自称流浪汉的瘦棕脸，涨得通红——一股幸福和新生的潮水。他等不及她到跟前；他的灵魂带着一场信心与欢乐的大逆转，飞出去迎她。门高，可他心急，而她正来。他一双筋腱毕露的瘦手往门上一搭，转眼间人已翻了过去。而她来了，飞奔着，飘舞着，浅色的裙子在树下曳出一线白。她没有停下问一句话，径直扑进他怀里。「迪克，迪克！」「查蒂，我的宝贝，到底等到了！」——这就是他们全部的话。
-
-明妮没有跑得那么快。她没有同样的动力；因为反对，虽说速度几乎一样，冲劲到底比不过爱情。等她赶到，最初的那番相见已经完了；在两个人的意识里，生活已把它断掉的线头，恰恰从断处重新接起。查蒂什么也没有问——他在，就是对一切问题的回答；何况她根本想不起任何问题。他在这儿，其余的一切都出了她的脑子。
-
-「卡文迪什先生！」明妮赶到时气都喘不上来，手按着腰侧。「哦，查蒂，你不知羞耻！你知道你在做什么吗？他本该——先向我们交代清楚。卡文迪什先生，她若是廉耻丧尽——」
-
-她喘着，总算赶到了，抓住查蒂的胳膊把她从他身边拽。
-
-「这事没有廉耻可言。」他说，「不过，查蒂，你姐姐说得对，我必须立刻向你的家人把一切讲明。一刻也耽误不得，六点的火车，我要带你一起走。你要是来得及准备。」
-
-===Original===
-
-“Yes, Dick, I can be ready. I am ready, whenever you please.”
-He pressed her arm, which she had placed within his, with a look that said everything there was to say. But Minnie replied with a scream. “Take her away! What right have you to take her away? Eustace will never consent, and my mother﻿—oh, even my mother will not hear of that. If you were a hundred times divorced﻿—which it is a shame to think of﻿—you can’t take her away like that; you will have to be married again.”
-“I am sorry to push past you, Mrs. Thynne. It is your husband’s fault, who stopped my entrance in the natural way. But we have no time to lose.” He looked back, waving his hand to Minnie, whose wrath took away the little breath she had left. “I am not a divorced man,” he said. Mrs. Eustace looked after them with feelings indescribable. They went hurrying along, the two figures melting into one, swift, straight, carried as by a wind of triumph. What did he mean? It was horrible to Minnie that she could not go so fast, that she had to wait and take breath. With a pang of angry disappointment she felt at once that they were on the winning side, and that they must inevitably reach the Warren before she could, and that thus she would not hear what Dick had to say. It may here be added that Minnie had, like Chatty, the most perfect confidence that all was right. She no more believed that Dick would have been there had the end of his mission been unsatisfactory than she believed that night was day. She would not have owned this for the world, and she was vexed and mortified by the conviction, but yet at the bottom of her heart, being not at all so bad as she wished to believe she was, felt a sense of consolation and relief, which made it at once easier and more tantalising to have to wait.
-Foolish Chatty held Dick’s arm fast, and kept up a murmur of happiness. “Oh, Dick, are you sure it is you? Have you come at last? Are you well now? And I that could not go to you, that did not know, that had no one to ask! Oh, Dick, didn’t you want me when you were ill? Oh, Dick! oh, Dick!” After all, his mere name was the most satisfactory thing to say.
-
-===Chinese===
-
-「来得及，迪克。我准备好了，随您什么时候。」
-
-他把她的胳膊——她已接进自己臂弯的——紧紧一压，那一眼里话都尽说了。可明妮的回答是一声尖叫。「带她走！你有什么权利带她走？尤斯塔斯决不会答应，我妈妈——哦，连我妈妈也不会答应。哪怕你离过一百次婚——想想都丢人——你也不能就这样把她带走；你们还得重新结一次婚。」
-
-「抱歉要从您身边挤过去，锡恩太太。这得怪您丈夫，是他堵住了我走正门的路。不过我们一刻也耽误不得。」他回头朝明妮挥了挥手，明妮的怒火把她剩下的一口气也烧没了。「我不是离过婚的人。」他说。尤斯塔斯太太望着他们的背影，百感无从说起。两人一路匆匆而去，两道人影融成一道，迅疾，笔直，像被一阵得胜的风托着走。他是什么意思？明妮难受的是自己跑不了那么快，只能停下来喘。她带着一阵恼怒的失望，登时明白：他们占着赢面，必定赶在她前头到沃伦庄，这样一来，迪克要说的话她就听不见了。不妨在此补一句：明妮同查蒂一样，满心笃定一切都没错。迪克那边的事若是不成，他绝不会到这儿来——这一点她信得同信黑夜不是白天一样。她打死也不肯认账，这份信念又叫她气恼、又叫她难堪；可她心底里——她到底不像她自己要相信的那么坏——泛起一阵安慰和轻松，叫等待变得既好受些、又更熬人。
-
-痴心的查蒂紧紧挽着迪克的胳膊，一路喃喃着幸福。「哦，迪克，真的是你么？你到底来了？你如今好了么？而我——去不了你那儿，什么都不知道，连个可问的人都没有！哦，迪克，你病的时候，难道不想我么？哦，迪克！哦，迪克！」到底，单是他的名字，就是那件最叫人称心的事。
-
-===Original===
-
-And as he hurried her along, almost flying over the woodland path, Chatty too was soon out of breath, and ended in a blissful incapacity to say or do anything except to be carried along with him in his eager progress towards the tribunal which he had to face.
-Eustace Thynne opposed his entrance, but quite ineffectually, at the drawing-room door. Dick with his left hand was more than a match for the Reverend Eustace. Warrender stood in the middle of the room, with his head towards the sofa, over which his mother was bending, though his eyes turned to the newcomers as they entered. He made a step towards them as if to stop them, but a movement on the sofa drew him back again as by some fascination. It was Geoff, who struggled up with a little pale gray face and a cut on his forehead, like a little ghost. His sharp voice piped forth all at once in the silence: “I told her, Mr. Cavendish. I gave her your message. Oh, I’m all right, I’m all right. But I told Chatty. I﻿—I did what you said.”
-“Mr. Cavendish!” cried Mrs. Warrender, turning from the child. She was trembling with the excitement of these hurrying events, though the sick terror she had been seized with in respect to Geoff was passing away. “Mr. Cavendish, my son is right in this﻿—that before you saw Chatty we should have had an account of you, he and I.”
-“I should have said so too, in other circumstances,” said Dick holding Chatty’s arm closely within his own. “If my presence or my touch could harm her, even with the most formal fool,”﻿—he flashed a look at Eustace, angrily, which glowed over the pale parson like a passing lamp, but left him quite unconscious. “As it is, you have a right to the fullest explanation, but not to keep my wife from me for a moment.”
-“She is not your wife,” cried Warrender. “Leave him, Chatty. Even in the best of circumstances she cannot be your wife.”
-“Chatty, do not move. I have as full a right to hold her here as you have, or any married man. Mrs. Warrender, I don’t want to get angry. I will tell you my story at once. On our wedding-day, when that terrible interruption occurred, the poor creature whom I then thought, whom I then believed, to have been﻿—”
-“You mean Mrs. Cavendish, your lawful wife.”
-“Poor girl, do not call her by that name; she never bore it. She did not mean to do any harm. There was no sanctity to her in that or any other tie.”
-
-===Chinese===
-
-他携着她几乎是飞过林间小路，不多时查蒂也喘作一团，末了什么也说不出、什么也做不得，只剩被他带着走——带着他那股急切，直奔他必须面对的公堂。
-
-尤斯塔斯·锡恩在客厅门口拦他，拦得毫无用处。迪克一只左手，就胜过了可敬的尤斯塔斯不止一筹。沃伦德立在房间中央，头朝着沙发——母亲正俯在沙发上——眼睛却转向进门的新人。他朝他们跨出一步，像要拦下；沙发上一动，又像被什么勾了魂似的把他拽了回去。是杰夫（Geoff）：他挣着坐起来，一张灰白的小脸，额上一道口子，像个小幽灵。他那尖利的嗓音，忽然在寂静里吹响：「我告诉她了，卡文迪什先生。我把您的信带到了。哦，我没事，我没事。可我告诉查蒂了。我——我照您说的做了。」
-
-「卡文迪什先生！」沃伦德太太从孩子身边转过身来。这一连串风驰电掣的事，叫她激动得直抖，虽然方才为杰夫抽着的那场虚惊正在退去。「卡文迪什先生，我儿子这一点不错——您见查蒂之前，该先向我、向他交代一个底细。」
-
-「换个情形，我也会这么说。」迪克说着，把查蒂的臂膀紧紧贴在自己臂弯里。「倘若我的到场、我的碰触伤得了她——哪怕碰上的是顶顶讲究的傻子——」他朝尤斯塔斯怒闪了一眼，像一盏灯从那苍白的牧师身上掠过去，对方却浑然不觉。「如今这样，你们有权利要一个最充分的交代，却没有权利把我妻子同我隔开片刻。」
-
-「她不是你的妻子。」沃伦德喊道，「离开他，查蒂。哪怕在最好的情形下，她也不可能是你的妻子。」
-
-「查蒂，别动。我在这儿挽住她的权利，同你、同任何一个已婚男人一样足。沃伦德太太，我不想动气。我这就把我的事讲给您听。我们成婚那天，来了那场可怕的搅局，那个可怜的人——我当时以为、我当时相信她是——」
-
-「你是说卡文迪什夫人，你的合法妻子。」
-
-「可怜的姑娘，别用那个名字叫她；她从来没有姓过它。她无意害人。那种名分也好、任何别的约束也好，于她都没有神圣可言。」
-
-===Original===
-
-Chatty pressed his arm more closely in sympathy. “Oh, Dick, I know, I know.”
-“She meant no harm, from her point of view. She scarcely meant to deceive me. Mrs. Warrender, it was a fiction all through. There has been no need of any divorce. She was already married when﻿—she made believe to marry me. The delusion was mine alone. I hunted the man over half the continent. I did not dare to tell you what I was doing, lest it should prove to be a false hope. But at last I found him, and I have all the evidence. I have never had any wife but Chatty. She forgives me what was done in folly so long ago, before I ever saw her. There was no marriage. What was done was a mere idle form, in deference to my prejudices,” he said, with a short laugh of excitement. “I was a fool, it appears, all through; but it was not as a wise man that Chatty married me,” he said, turning to her. “Our marriage is as true as ever marriage was. I have no wife but Chatty. Mrs. Warrender, I have all the evidence. Don’t you believe me? Surely you must believe me!” Dick cried.
-His voice was interrupted by a shrill little outburst from the sofa behind. “Hurrah! Hurrah!” cried little Geoff before Dick had ended. “Chatty, it was me that brought the first news! Chatty, are you happy now?”
-Mrs. Warrender, in the act of going forward to the pair who stood before her awaiting her judgment, turned with a thrill of anxious terror. “Oh, hush, hush!” she cried, putting herself before the boy.
-Theo, too, had turned round with a suppressed but passionate exclamation, clenching his hands. “Mother, I can think of nothing till that imp is out of the way.”
-“He shall go, Theo. Speak to them, speak to them!” cried the mother anxiously, bending over the sofa, with an indescribable tumult in her heart. She had to leave her own child’s fate at its crisis to look after and protect this child who was none of hers, who was the stumbling-block in her son’s way. And yet her heart condemned her son, and took part with the little intruder. Thus Chatty for the moment was left to stand alone before her husband’s judge, but was not aware of it, thought nothing of it, in her confidence and joy. Warrender stood looking darkly after them till his mother had taken his stepson out of the room. The pause, perhaps, was useful in calming the excitement of all. When the door closed Theo turned round, mastering himself with an effort.
-
-===Chinese===
-
-查蒂怜惜地把他接得更紧。「哦，迪克，我知道，我知道。」
-
-「照她的道理，她无意害人。她也说不上有意骗我。沃伦德太太，那从头到尾是一场虚构。根本用不着什么离婚。她同我——假意成婚——的时候，早已嫁了人。受骗的只是我一个。我追着那个男人跑了半个大陆。我不敢告诉你们我在做什么，怕它到头来是一场空欢喜。可我到底找到了他，全部证据都在我手里。除了查蒂，我从来没有过妻子。那么久以前、我还没见过她的时候办下的那桩糊涂事，她饶恕了我。没有婚姻。办过的那一场，不过是个空形式，迁就我的偏见罢了。」他说，激动地短笑了一声。「看来我从头到尾是个傻瓜；可查蒂嫁的本来也不是个聪明人。」他转向她说，「我们的婚姻，同天底下任何婚姻一样真。我除了查蒂没有妻子。沃伦德太太，证据全在我手里。您不信么？您总该信我了！」迪克喊道。
-
-他的话音被身后沙发上一声尖亮的欢呼打断。「好哇！好哇！」小杰夫抢在迪克说完之前就喊了起来。「查蒂，头一个消息是我带到的！查蒂，你这回快活了么？」
-
-沃伦德太太正要迎向那对立在面前等候裁断的人，闻声一个激灵，满心的惶恐转了过去。「哦，嘘，嘘！」她叫道，把身子挡在孩子面前。
-
-西奥也猛地转过身，压着嗓子冲出一声激愤，攢紧了双手。「妈妈，不把这小东西弄开，我什么都想不进去。」
-
-「他这就走，西奥。去同他们说，去同他们说！」母亲焦灼地叫着，俯向沙发，心里翻腾得难以言说。她只得把自己孩子命运的最紧要关头措下，去照看、去保护这个不是她生的孩子——挡在她儿子路上的绊脚石。可她的心偏偏在责备她的儿子，向着那小小的闯入者。查蒂就这样一时被措下，独自立在她丈夫的法官面前；可她浑然不觉，也不在意，一心浸在她的信任和欢喜里。沃伦德沉沉地目送他们，直到母亲把他的继子带出房间。这一段停顿，或许倒有好处，叫众人都定了一定神。门一关上，西奥转过身，强自镇定。
-
-===Original===
-
-Geoff had diverted the rush of hasty temper which was natural to him. He looked upon the newcomer less severely.
-“We can have no interest,” he said, “but that your story should be true. But it cannot rest on your word, Cavendish. You have been deceived once; you may be deceived again. My mother is no judge of points of law, and she is favourable, too favourable, to you. You had better come with us into another room, and let us see what proofs you have of what you say.”
-“That is quite just,” said Dick. “I’d like you to kiss that little beggar for me, Chatty; he knows what it is to stand by a man in trouble. It is all right, Warrender. Of course it is the interest of all of us that there should be no mistake. Send for Wilberforce, who will be impartial; and if you could have Longstaffe too﻿—”
-Minnie came in, out of breath, at this stage of the affairs. “What does he say, Eustace﻿—oh, what does he say? Are you sure it is true? What has he got to say? And what does he mean about Mr. Longstaffe and Mr. Wilberforce? Aren’t you good enough for him? Can’t you judge without Wilberforce? Wilberforce,” she cried, with professional contempt for another clergyman, “is nothing so very wonderful; and he is *his* friend and will be sure to be on his side. Why can’t Eustace do?”
-Mrs. Warrender, with her anxious face, had now come back again alone. She went up to Dick, holding out both her hands. “God bless you!” she said. “I believe you, dear Dick, every word you say. But everything must be made as clear as daylight both for her sake and your own.”
-“I know it, dear mother,” he replied. “I am quite ready. I should be the first to ask for a full examination. Take care of my Chatty while I show my papers. I want to take my wife away with me. I cannot be parted from her again.”
-“Oh, Dick! oh, Dick!” The mother, like the daughter, could find no other words to say.
-Little Geoff found himself alone in Mrs. Warrender’s room. She had taken him there with much kindness and many tender words, and made a little nest for him upon the sofa. “Lie down and try to go to sleep,” she said, stooping to kiss him, a caress which half pleased, half irritated, Geoff. But he obeyed, for his head was still aching and dazed with the suddenness and strangeness of all that had passed.
-
-===Chinese===
-
-杰夫岔开了他天生那股急火。他看这位来客，眼色缓和了些。
-
-「我们别无所图，」他说，「只望你说的是实情。可这事不能只凭你一句话，卡文迪什。你上过一回当；还可能再上一回。我母亲断不了法律的关节，何况她偏向你，偏向得过了头。你最好随我们到另一间屋里去，让我们看看你这些话有什么凭据。」
-
-「这话公道。」迪克说，「查蒂，替我亲亲那个小家伙；他懂得什么叫人在难中有人帮。没事的，沃伦德。事关我们大家，自然谁也不愿有差错。去请威尔伯福斯（Wilberforce）来，他是局外人；要是能把朗斯塔夫也请来——」
-
-事情正到这一步，明妮喘着气进来了。「他说什么，尤斯塔斯——哦，他说什么？你们敢肯定是真的？他还有什么话？他提朗斯塔夫先生和威尔伯福斯先生干什么？就我们俩还配不上他么？没威尔伯福斯你们就断不了案？威尔伯福斯，」她带着一位牧师对另一位牧师的本行的轻蔑，嚷道，「没有什么了不起；何况他是——他——的朋友，准帮他说话。有尤斯塔斯不就行了么？」
-
-沃伦德太太一脸焦灼，这时又独自回来了。她走到迪克跟前，伸出双手。「上帝保佑你！」她说，「我信你，亲爱的迪克，你说的每一个字。可为了她、也为了你自己，一切必须弄得像白昼一样清楚。」
-
-「我懂，亲爱的妈妈。」他答道，「我全准备好了。头一个要求彻底查证的本该是我。我出示文书的时候，替我照看我的查蒂。我要带我妻子一起走。我不能再同她分开了。」
-
-「哦，迪克！哦，迪克！」做母亲的同做女儿的一样，再找不出别的话。
-
-小杰夫发觉自己独自在沃伦德太太的房里。她是那样和气、那样温存地把他带来的，在沙发上给他铺了一个小小的窝。「躺下，想法子睡一觉。」她说，俯身吻他——这一吻叫杰夫半是受用、半是冒火。可他依了；他的头还又疼又晕，为这突然又离奇的一切。
-
-===Original===
-
-To lie down and try to sleep was not so hard for him as for most children of his age, and for the first moment no movement of revolt was in him. He lay down in the silence, not unwilling to rest his head on a soft pillow. But the fire of excitement was in Geoff’s veins, and a restlessness of energy and activity which after a minute or two forebade all possibility of rest. Something had happened to him which had never happened before. He had not been quite clear what it was at first; whether it was the wonder of Dick’s return or of his own part in it﻿—the fact that he had been the messenger and had discharged his trust. But presently it all came to him, as he lay quietly with his aching head pressed against the cool pillow. Geoff had encountered many new experiences in the last two years of his life, but he had not known at any time what personal violence was. Everybody round him had made much of him; his delicate health had always been in the thoughts of those who were about him, and perhaps the rank to which he was so indifferent, of which he was scarcely conscious. Till Theo had appeared upon the scene, Geoff had been the central figure in his own little world. Since that time, the boy had suffered with a magnanimity which few men could have equalled a gradual deposition from most of the things he prized most. He was no longer first; he had partially lost the mother who for so long had been his companion and playfellow as well as the chief object in his existence. Many humiliations had come to the keen feelings and sensitive heart of the little dethroned boy. Many a complaint and reproach had been on his lips, though none had got utterance. But now a deeper indignity still had befallen him. As Geoff lay in the room to which he had been banished to be out of Warrender’s sight, all this swept across his little soul like a tempest. He remembered the suffocating sensation in his throat, the red mist in his eyes, the feeling that he had but a moment left in which to deliver his message; and then the giddy whirl of movement as he was flung away like a rag or a stone, the crash in his ears, the sharp blow which brought back his scattered faculties for a moment, only to banish them again in the momentary unconsciousness which brought all the tingling and thrilling into his ears of which he had not yet got free. How had all this come about?
-
-===Chinese===
-
-躺下睡觉，对他不像对大多数同龄孩子那样难；起初他心里没有半点反抗。他在寂静里躺下，并不抗拒把头搁上软枕。可是兴奋的火在杰夫的血管里烧，那股精力与好动的躁动，一两分钟后便不容任何安歇。他遇上了一件生平未曾有过的事。起初他自己也不很清楚那是什么；是迪克归来之奇，还是他自己那一角的奇——他做了信使、交了差这个事实。可不多时，当他静静地躺着、发疼的头抵着凉枕，一切全想起来了。杰夫生命里最近两年撞见的新事多得很，可他从不曾尝过人身暴力的滋味。他周围人人把他当宝贝；他娇弱的健康，始终挂在身边人的心上——或许还有那份他自己毫不在意、几乎无感的尊贵。西奥登场之前，杰夫一直是他那个小世界的中心。自那以后，这孩子以少有男人及得上的大度，忍了一场从心头宝座上的节节退位。他不再是第一了；他部分地失去了那位母亲——那么久以来，她既是他存在的头号对象，又是他的伴侣和玩伴。许许多多的羞辱，落在这位小小的废黜王子敏锐的感觉和敏感的心上。多少回，抱怨和责备到了他嘴边，可一次也没出口。可如今，一层更深的羞辱又落了下来。杰夫躺在这间被放逐来避开沃伦德视线的屋子里，这一切像一场风暴扫过他小小的灵魂。他记起喉咙里那阵窒息，眼睛里那层红雾，那种只剩一口气也要把信送到的感觉；随后是被人像一块破布、一颗石子似的甩出去时天旋地转的一旋，耳边一声轰响，那狠狠的一击，把他散了的魂灵打回来一瞬，又随即打进一阵昏沉里——耳朵里嗡嗡直响的麻热，到这会儿还没退净。这一切是怎么来的？
-
-===Original===
-
-It was Warrender who had seized him, who had flung him upon the floor, who had﻿—had he? tried to kill him? had he tried to kill him? Was that what Warrender meant? A wild flood of feeling, resentment, terror, desire for revenge, swept through Geoff’s mind. Warrender, to whom already he owed so much; Warrender, who had taken his mother from him, and his home, and everything he cared for in the world﻿—Warrender now wanted to kill him! If mamma knew! Mamma had not ceased to care for her boy. Even now that the babies had come she still loved Geoff﻿—and if she knew! The boy jumped up from his couch. He was pale and trembling, and the cut on his forehead showed doubly from the total absence of colour in his little gray face; but he got himself a great draught of water, and, restored by that and by the rush of rage that swelled all his veins, he flew downstairs, past Joseph in the hall, who gave an outcry of astonishment, to where the gardener’s boy was still holding his pony outside. Geoff, scarcely able to stand, what with the shock and what with the emotion, clambered up upon the pony, and turned its head homewards. The pony was well pleased to find himself in that way, and obeyed with enthusiasm his little master’s impulse. The small steed and rider flew along the road to Markland. Geoff had no cap; he was dusty, as if he had been for days on the road; and as he flew by, the cottagers came out to the doors to look, and said to each other that the little lord must be mad, that he would have an accident like his father. He went on thus, with scarcely a pause, till he reached the gates of Markland, wrath and pain carrying him on at a swifter rate even than the pony, eager for sympathy and for revenge.
-Something stayed this headlong race all at once. It was when he came within sight of the avenue, which was so bare, which had no trees except at distant intervals. There he saw a speck upon the way, a slowly moving figure which he recognised at once. It was his mother, coming down, as was her wont, to meet﻿—whom? Her husband. Geoff’s hot heart, all blazing with childish rage, sank into a shivering calm at the sight of her. In a moment he turned from heat to cold, from headlong passion to the chill of thought and self-sacrifice. Mamma! She it was now who was “delicate,” as he had been all his life. It might make her ill; it would make her miserable. What!
-
-===Chinese===
-
-是沃伦德揪住的他，是沃伦德把他摔在地板上，是——是他要杀他么？他试过要杀他么？沃伦德是那个意思么？一阵狂乱的感受——怨恨、恐惧、复仇的渴望——漫过杰夫的心。沃伦德，他已经欠了他那么多的沃伦德；沃伦德，夺走了他的母亲、他的家、他在这世上心爱的一切的沃伦德——如今又要杀他！妈妈若是知道就好了！妈妈对她的孩子从没断了疼。如今添了小娃娃，她仍旧爱杰夫——她若是知道！孩子从睡榻上跳起来。他脸色苍白，浑身发抖；小灰脸上一点血色没有，额头那道口子显得加倍分明；可他灌了自己一大口水，靠这一口水、又靠涨满血管的怒潮，飞奔下楼，越过门厅里的约瑟夫（Joseph）——约瑟夫惊叫了一声——奔到园丁的儿子还牵着小马在门外等的地方。杰夫，一半是惊、一半是激动，几乎立都立不稳，攀上马背，掉转马头朝家去。小马乐得这么着，热烈服从小主人的冲劲。小小的人马沿通往马克兰的大路飞驰。杰夫没戴帽子；一身尘土，像赶了几天路；他飞驰而过时，村舍里的人都出到门口张望，彼此说小爵爷准是疯了，怕要遭他父亲那样的事故。他就这样几乎不停蹄地赶到马克兰的大门，怒与痛推着他，比小马跑得还快——急着要人疼、急着报仇。
-
-有什么东西陡然煞住了这场狂奔。是他望见林荫道的那一刻——那条光秃秃的道，除相隔很远处几棵树，什么也没有。他看见路上一小点，一个慢慢移动的身影，他一眼认了出来。是他的母亲，照她的老习惯，迎面下来——迎谁？迎她丈夫。杰夫那颗滚烫的、燃着孩子气的怒火的心，一见她，沉进一阵发抖的冷静。转瞬之间，他从热转冷，从横冲直撞的激情，转进冷静的思考和自我牺牲。妈妈！如今「娇弱」的是她了，正如他一生那样。这会叫她病倒的；会叫她心碎的。什么！
-
-===Original===
-
-she who had been everything to him﻿—was he now going to seize upon her as Theo had seized him, and shake her and hurt her, he, her own boy? The child drew up his unwilling pony with a sudden force which almost carried him over its head. No, he could not do that. He would not. He would rather be shaken, strangled, thrown down, anything in the world, rather than hurt mamma. His little heart swelled with a new spring of impassioned emotion. He would bear it for her sake; he would bear anything, he did not mind what, rather. He would never, he cried to himself, with a rush of scalding tears to his eyes, hurt *her*. He turned the pony’s head round with a force of passion which that astonished animal could not resist, to give himself, after the wild rush of his flight homeward, a little time to think. And he thought, knitting his little brows, twitching his little face, his heart aching, his little body, even, all strained with the effort. No! whatever he did, whatever he had to bear, he would not hurt mamma.
-
-===Chinese===
-
-她，那个曾是他一切的人——难道他现在要学西奥揪住他的样子揪住她，摇她、伤她——他，她亲生的孩子？孩子猛地把不情愿的小马勒住，那股劲差点把他从马头上掀过去。不，他不能那样。他不肯。他宁可自己被摇、被掐、被摔倒，天底下什么都行，只是不能伤妈妈。他的小心脏鼓起一股滚烫的新情。他要为她忍；什么都忍，随便什么，他都不在乎。他永远——他心里喊着，一阵滚烫的泪涌上眼睛——永远不伤她。他把马头猛地兜转过来，那股情之猛劲，叫那匹惊愕的小马无从抗拒——好在一路狂奔回家之后，也给自己挣得一点想事情的工夫。他想，蹙着小小的眉头，五官绞在一起，心口发疼，连小小的身子都为这份使劲绷得紧紧的。不！无论他做什么，无论他得忍受什么，他不伤妈妈。
-
-## LI / 第五十一章
-===Original===
-
-Warrender had a long conference with Dick Cavendish in the old library at the Warren. Mr. Wilberforce, who had been sent for, came at once, full of curiosity and excitement; and though Mr. Longstaffe could not be had, the experience of the two clergymen, who knew all about marriage registers and the proofs that were necessary, was of use in this curious family crisis. It was all very important both to Chatty and to the family in general, and Theo did his utmost to keep his attention to it, but his thoughts were elsewhere. He was glad to be released, when all was done that could be done by the little family commission. The result was a kind of compromise. No one had any moral doubt that Dick was right, but some higher sanction seemed to be necessary before he could be allowed to take Chatty away. The ladies had to be called in to soothe and subdue his impetuosity, to get him to consent to delay. Warrender scarcely waited to see how it was settled. The impatience within him was not to be controlled. His heart was at Markland, hot with anger and anxiety, while he was forced to remain here and talk of other things. Yes, to be sure, Chatty’s good name, her happiness﻿—if she considered that her happiness lay in that﻿—were important. It was important for Cavendish too, if anyone cared what was important for Cavendish: but good heavens! not so important﻿—could anyone suppose so for a moment?﻿—as what had happened, what might be happening, elsewhere. Old Joseph had stopped him as he went through the hall to tell him that the little lord had run off and got on his pony, and had gone home. He had gone home. It was a relief for one thing, for Theo had felt that it would be impossible for him to carry that little demon back with him in the dogcart, as it would have been his duty to do. But in another﻿—how could he tell what might be happening while he was kept there, amid maddening delays and hesitations, looking over Dick Cavendish’s papers? What could Dick Cavendish’s papers matter? A few days sooner or later, what could it matter to Dick Cavendish? Whereas to himself﻿—That boy might be lying senseless on the road, for anything he knew; or, what was worse, he might have got home and told his story. And the sting was that he had a story to tell.
-Warrender knew that he had done what he ought not to have done.
-
-===Chinese===
-
-沃伦德同迪克·卡文迪什在沃伦庄的老书房里谈了很久。打发人去请的威尔伯福斯先生一请就到，满肚子好奇和兴奋；朗斯塔夫先生虽请不来，可两位牧师对婚姻登记簿和必需的证物那一套全部在行，在这场离奇的家门危机里派上了用场。这事于查蒂、于全家都干系重大，西奥竭力把心思拴在上面；可他的念头在别处。等这个小小的家庭委员会能做的都做完，他巴不得脱身。结果是一种折中。谁都没有道义上的怀疑——迪克是对的；可要容他把查蒂带走，似乎还需更高一层的认可。女眷们被请了出来，安抚、按捺他的火性，劝得他同意暂缓。沃伦德几乎等不及看它如何收场。他心里的那股急切按不住。他的心在马克兰，烧着怒、烧着忧，人却被钉在这里谈些别的事。是的，当然，查蒂的名节，查蒂的幸福——倘若她认定她的幸福在那上头——是大事。对卡文迪什也是大事，倘若有谁在乎什么对卡文迪什是大事：可是老天爷！总不至于——谁会有一刻这样以为？——大事到那个地步，比别处已经发生的、也许正在发生的事还大。老约瑟夫在他穿门厅时拦住他，告诉他小爵爷跑掉、骑上小马、回家去了。他回家去了。这一层倒松了口气，因为西奥原觉得，按本分他该用双轮马车载那小魔头回去，而那是他做不到的。可在另一层——他被滞在这里，陷在叫人发疯的拖延和犹豫里，翻检迪克·卡文迪什的文书，谁知那边正出着什么事？迪克·卡文迪什的文书算得了什么？早几天晚几天，于迪克·卡文迪什有什么要紧？可于他——那孩子说不定正没知觉地躺在路上呢，他无从知道；或者，更糟，说不定已经到家、把他的故事讲出去了。扎心的是，他手里确实有个故事可讲。
-
-沃伦德知道自己做了不该做的事。
-
-===Original===
-
-He had treated the child with a violence which he knew to be unmanly. He had thrown him down, and stunned, and might have killed him. He did not deny to himself what he had done. He would not deny it to her﻿—and he fully expected that she would meet him with upbraidings, with anger. With anger! when it was he who was the injured person﻿—he, her husband, whose privacy was constantly disturbed and all his rights invaded by her son. He turned this over and over in his mind, adding to the accumulation of his wrongs, till they mounted to a height which was beyond bearing. The fire blazed higher and higher as he kept on throwing in fuel to the flames. It must come to some decision, he said to himself. It was contrary not only to his happiness, but to his dignity, his just position, to let it go on, to be tormented perpetually by this little Mordecai at the gate, this child who was made of more importance than he was, who had to be thought of, and have his wishes consulted, and the supposed necessities of his delicate health made so much of. Geoff’s generosities, the constant sacrifices of which he was conscious, were all lost upon his stepfather. He knew nothing of the restraint the child put on himself, or of the wistful pain with which Lady Markland looked on, divining more than she knew. All that was a sealed book to Theo. From his side of the question Geoff was an offence on every point. Why should he be called upon to endure that interloper always in sight﻿—never to feel master in his own house? To be sure, Markland was not his house, but Geoff’s; but that was only a grievance the more, for he had not wished to live in Markland, while his own house stood ready for his own family, with plenty of room for his wife and children. There grew upon Warrender’s mind a great resolution, or, rather, there started up in his thoughts, like the prophet’s gourd, a determination, that this unendurable condition of affairs should exist no longer. Why should he be bound to Geoff, in whose presence he felt he was not capable of doing himself justice, who turned him the wrong way invariably, and made him look like a hot-tempered fool, which he was not? No, he would not endure it longer. Frances must be brought to see that for the sake of her son her husband was not always to be sacrificed. It should not continue.
-
-===Chinese===
-
-他对那孩子动了暴力，他知道那不像个男子汉。他把人摔倒了，摔昏了，说不定险些摔死了。他对自己干下的事不予否认。对她，他也不会否认——而且他满心料定，她会带着责备、带着怒气来迎他。带着怒气！可受屈的明明是他——他，她的丈夫，他的清静被搅个不停，他的一切权利被她的儿子侵犯个没完。他在心里翻来覆去咀嚼这件事，把冤屈一层层往上摞，直摞到不堪承受的高度。火越烧越旺，因为他不停地往里添柴。总得有个了断，他对自己说。再这样下去，叫他无休无止地受这个门口的末底改的折磨——受这个孩子，这孩子比他本人还金贵，处处要为他着想、事事要问他高兴、他那娇弱身子的一点点臆想的需要被捧上了天——既逆他的幸福，更逆他的体面、他名正言顺的地位。杰夫的种种大方，他甘愿作出的种种退让，在继父眼里全然白费。这孩子加给自己的克制，马克兰夫人旁观时那种含着预感的隐痛——她猜到的比她知道的还多——西奥一概不知。这一切于他是本合着的书。站在他的立场上，杰夫样样都是冒犯。凭什么要他忍着这个眼中钉永远在眼前——在自己家里永远做不得主人？当然，马克兰本不是他的宅子，是杰夫的；可那只是又添一层委屈：他本来并不想住马克兰，他自己的宅子正空着等他自己的家小，装他的妻儿绰绰有余。沃伦德心里长出一个大的决断——或者不如说，一个念头像先知的范麻似的，一夜之间从他心里蹿起：这不堪忍受的局面，不该再存在。凭什么要他同杰夫拴在一起？在这人跟前，他自觉施展不开，那人回回把他引到邪路上，叫他显得像个火性子的傻瓜——他可不是。不，他不再忍了。必须叫弗朗西丝看明白：不能为了她的儿子，就把她的丈夫永远当祭品。不能再这样下去了。
-
-===Original===
-
-The little girls must not grow up to see their father put in the second place, to think him an irritable tyrant. No, it must not continue, not for a day.
-And there occurred to Theo, when he approached the gate of Markland, something like the same experience which had befallen Geoff. He saw going slowly along the bare avenue two figures, clinging closely together﻿—as he had seen them a hundred times, though never without jealousy, when he had no right to interfere. For a long time these walks had been intermitted, and he had almost forgotten the irritation of the past in this respect. But now it all surged back with an exasperation entirely out of proportion to the offence. For the offence was no more than this: that Lady Markland was walking slowly along, with Geoff clinging with both hands to her arm, clasping it, with his head almost on her shoulder, with a sort of proprietorship which made the spectator frantic. He stopped the dogcart and sprang down, flinging the reins to the groom outside of the gate. The sight brought his resolution, his rage, the fierce passion within him, to a climax. Yes, he had been anticipated; that was clear. The story of all that had passed had been poured into his wife’s ear. She would meet him with reproaches, perhaps with tears, pointing to the cut on her son’s forehead. There came into Theo’s mind a maddening recollection that he himself had been cut on the forehead for Geoff; but no one, not *she* at least, would remember that now. She would meet him furious, like a tigress for her cub; or, worse, she would meet him magnanimous, forgiving him, telling him that she knew it must have been an accident﻿—whereas it was no accident. He would make no pretence; he would allow that he had done it, he would allow that he had meant to do it; he would make no further pretences, and tolerate no pretences from this day.
-In his anger he was as swift and light as a deer. Their backs were turned towards him, and they were too much absorbed in their talk to hear his approach. He was close to them, on Lady Markland’s other side, before they heard anything. The mother and son looked up simultaneously, and started as if they were but one being. At the sight of him she gave a faint cry﻿—“Theo!”﻿—and he unclasped her arm and slid from her in a moment: which, though it was what he wished, made the fire burn still higher in Warrender’s heart.
-
-===Chinese===
-
-两个小女儿决不能看着长大、看着父亲屈居第二、把他当成个暴脾气的虐主。不，不能再这样下去，一天也不能。
-
-而当西奥走近马克兰的大门时，他撞上的，竟同杰夫方才的那一幕相仿。他看见光秃秃的林荫道上慢慢走着两个人影，紧紧相偎——这样的情景他见过一百回，每一回都免不了刺心，虽说那时他无权干预。这一类散步停了很久了，往日这方面的恼怒他几乎忘了。可此刻它全涌了回来，那股激愤同冒犯的程度全不相称。因为冒犯不过如此：马克兰夫人沿着道慢慢地走，杰夫双手攀着她的胳膊，紧紧箍着，头几乎靠上她的肩，那一副占有者的姿态，叫旁观的人发狂。他停住双轮马车，跳下来，把缰绳甩给门外的马夫。这幅景象把他心头的决断、狂怒、烈焰，全推到了顶点。是的，他被人抢先了；这明摆着。方才一切的经过，都已灌进了他妻子的耳朵。她会带着数落迎他，也许带着泪，指着儿子额上的口子。西奥心里闪过一件气煞人的旧事：他自己正是为了杰夫，额上破过口子；可如今没有人记得——至少她不记得。她会狂怒地迎他，像母虎护崽；或者更糟，她会宽宏地迎他，饶恕他，说他知道那想必是个意外——可那不是意外。他不做假；他承认是他干的，承认他是有意干的；从今往后，他不再装，也不容忍装。
-
-盛怒之下，他轻捷得像头鹿。他们背朝着他，谈得入了神，听不见他来。等他们听见动静，他已到了跟前，立在马克兰夫人另一侧。母子同时抬头，一惊，像同一个身子的两半。一见他，她发出一声轻呼——「西奥！」——而那孩子登时松开她的胳膊，从她身边滑脱：这一下，虽正是西奥巴望的，却叫他心里的火烧得更旺。
-
-===Original===
-
-“So,” he said, with the harsh laugh of excited temper, “he has been telling you his story. I knew he would.”
-“He has been telling me no story, Theo,” said Lady Markland. “Oh yes, he has been telling me that Mr. Cavendish﻿—”
-“Confound Mr. Cavendish! I am speaking of your boy, Lady Markland. He has been telling you about the cut on his forehead.”
-She looked from the man to the child, growing pale. “He fell,” she said faltering. “But he says it does not hurt.”
-“The little liar!” cried Theo, in his excitement. “Why didn’t you tell your mother the truth?”
-“Warrender!” said little Geoff, in a tone which conveyed such a warning as Theo would not have taken from any man in the excited state of his mind. The child was red with sudden indignation, but still he held fast to his part.
-“Geoff, run away home!” cried his mother, trembling. “Nurse will bathe it for you: and papa,”﻿—she had ventured to call her young husband by this name since the birth of the babies﻿—“will give me his arm.”
-“I tell you he is a little liar,” said Theo again. “He did not fall. I threw him down. He thrust himself into the midst of my family affairs, a meddling little fool, and I caught hold of him and threw him out of the way. It is best that you should know the truth.”
-They stood all three in the middle of the bare road, the afternoon sun throwing its level light into their eyes﻿—looking at each other, confronting each other, standing apart.
-“Theo,” said Lady Markland, “I am sure you did not mean to hurt him. It was﻿—an accident, after all. And Geoff, I am sure, never meant to interfere. But, indeed, you must not use such words of my boy.”
-“What words would you like me to use? He is the pest of my existence. I want you to understand this once for all. I cannot go on in this way, met at every turn by a rival, an antagonist. Yes, he is my rival in your heart, he is my opponent in everything. I cannot turn round at my own table, in my own house, without his little grinning face﻿—” Here Theo stopped, with a still harsher laugh. The startled faces of the mother and son, the glance they gave at each other like a mutual consultation, the glow of indignation that overcame Lady Markland’s paleness, were all apparent to him in a flash of meaning. “Oh, I know what you will say!” he cried. “It is not my house; it is Geoff’s. A woman has no right to subject her husband to such a humiliation.
-
-===Chinese===
-
-「怎么样，」他带着火头上那种刺耳的笑说，「他把他的故事讲给你听了。我料定他会。」
-
-「他没给我讲什么故事，西奥。」马克兰夫人说。「哦，他是讲了，讲卡文迪什先生——」
-
-「卡文迪什见鬼去吧！我说的是你的儿子，马克兰夫人。他把额头上那道口子的来历讲给你听了。」
-
-她的目光从男人移到孩子身上，人渐渐白下去。「他摔了一跤，」她支吾道，「可他说不疼。」
-
-「小骗子！」西奥激愤地喊，「你为什么不把实话告诉你母亲？」
-
-「沃伦德！」小杰夫喝了一声，那口气里的警告，西奥在他此刻的激愤里，从任何一个大人身上都不会接受。孩子因为突来的义愤涨红了脸，可他仍旧死死守着自己的角色。
-
-「杰夫，跑回家去！」母亲发着抖喊，「保姆会替你敷一敷：然后爸爸——」生了小娃娃之后，她才敢用这个称呼叫她年轻的丈夫——「会把手臂给我。」
-
-「我告诉你，他就是个小骗子。」西奥又说了一遍，「他不是摔的。是我摔倒他的。他硬挤进我的家务事中间，一个多管闲事的小傻瓜，我就抓住他，把他甩到一边去了。你最好知道实情。」
-
-三个人站在光秃秃的路中央，午后的太阳平射进他们的眼睛——面面相觑，彼此对峙，各站一头。
-
-「西奥，」马克兰夫人说，「我敢保你不是有意伤他。那——毕竟是个意外。杰夫呢，我也敢保，绝没有存心搅局。可是，真的，你不许用这种字眼说我的儿子。」
-
-「那你要我用什么字眼？他是我此生的祸害。我要你一次弄个明白。这样下去我不行了——一转身就撞上一个对手、一个敌手。是，他是我在你心里的对手，他是我样样事上的对头。我在自己的餐桌边、自己的宅子里，一回头就是他那张陪笑的小脸——」说到这里西奥停住，笑声更刺耳了。母子俩惊愕的脸，他们互相递去的那种商量似的一瞥，马克兰夫人苍白的脸上漫起的义愤的红——这一切，霎时间全亮在他眼前。「哦，我知道你要说什么！」他喊，「这不是我的宅子；是杰夫的。一个女人，无权叫丈夫受这样的羞辱。
-
-===Original===
-
-Get your things together, Frances, and come with me to my own house. I am in a false position here. I will have it no longer. Let him have what is his right. I am resolved that he and I shall not sleep again under the same roof.”
-“Theo, you cannot mean what you say. You can’t be so﻿—If Geoff has done anything wrong, he will beg your pardon. Oh, what is it, what is it?” She did not ask her son for his version of the story with her lips, but she did with her eyes, which exasperated Theo more and more.
-“It does not matter what it is,” he said. “It is not any temporary business, to be got over with an apology. It is just this, that you won’t face what is inevitable. And it is inevitable. You must choose between him and me.”
-Geoff had been overwhelmed by this sudden storm. He was so young to play the hero’s part. He was not above crying when such a tempest burst upon him, and had hard ado to keep back his tears. But when he met his mother’s anguished imploring look, Geoff felt in his little forlorn heart a courage which was more than man. “Warrender,” he said, biting his lips to keep them from quivering﻿—“Warrender, I say. As soon as the holidays are over, I﻿—I’ll go to school. I’ll﻿—be out of the way.”
-“Oh, Geoff!” Lady Markland said, with a heartrending cry.
-“It’s﻿—it’s right enough, mamma; it’s﻿—quite right. I’m too old. I’m too﻿—Warrender, I’ll be going back to school in about six weeks.” Alas, the holidays were just begun. “Won’t that do?” said little Geoff, with horrible twitchings of his face, intended to keep back the tears.
-His mother went up to him, and kissed him passionately, and put him away with her hand. “Go,” she said. “Geoff, go, and wait for me in your room. We must talk﻿—alone; we must talk alone. Go. Go.”
-Geoff would have given much to throw himself into her arms, to support and to be supported by her: but the child was moved beyond himself. He obeyed her without a word, turning his back upon the combat, though he would fain have stood by her in it. Warrender had taken no part in this; he had made no response to Geoff’s appeal. He was walking up and down with all the signs of impatience, pale with passion and opposition. He paused, however, as the boy went away, a solitary forlorn little figure stealing along the avenue in silence, too dutiful even to look back.
-
-===Chinese===
-
-收拾你的东西，弗朗西丝，跟我回我自己的家。我在这里处境是假的。我不要再过下去。属于他名下的，都归他。我拿定了主意：他和我，不能再同睡在一个屋顶底下。」
-
-「西奥，你不是当真的。你不能这样——倘若杰夫做错了什么，他会求你饶恕。哦，到底为了什么，为了什么？」她没有用嘴问儿子他那一个版本的故事，可她用眼睛问了；这愈发叫西奥按捺不住。
-
-「为了什么不要紧。」他说，「这不是道歉两句就能过去的一时一事。就是这样一件事：你不肯面对那个躲不开的。而它躲不开。你必须在我和他之间选。」
-
-杰夫被这场骤起的风暴打懵了。他这么小，却要扮演英雄。这样的狂风暴雨劈头打来，他不是哭不出来的人，泪是好容易才忍住的。可当他迎上母亲那含着剧痛的恳求的目光时，杰夫在他那颗孤零的小心里，鼓起了一股胜过男子汉的勇气。「沃伦德，」他说，咬住嘴唇不许它抖——「沃伦德，我说。一等假期完，我——我就去上学。我——就不碍事了。」
-
-「哦，杰夫！」马克兰夫人一声心碎的呼喊。
-
-「这样——这样很好，妈妈；完全——很好。我太大了。我太——沃伦德，我大约六个星期后就回学校去。」唉，假期才刚开始。「这样行么？」小杰夫说，脸上的肌肉可怕地抽动着，一心想把眼泪逼回去。
-
-母亲走到他跟前，狠狠地吻他，又用手把他推开。「去吧，」她说，「杰夫，去，在你房里等我。咱们得谈一谈——单独谈；咱们必须单独谈。去吧。去吧。」
-
-杰夫巴不得一头扎进她怀里，扶住她、也被她扶住：可这孩子已经动到了自身之外。他一言不发地依了她，背过身退出这场战斗，尽管他满心想站在她一边。沃伦德没有参与这一段；他对杰夫的进言没有一点回应。他只是来回踱着，满身不耐的迹象，因激愤和对峙而苍白。可是当那孩子走开时——一个孤零零的小小身影，悄没声地沿林荫道摊去，乖得连头也不回——他停了步。
-
-===Original===
-
-Lady Markland stood, too, and looked after him, with a pang of compunction, of compassion, of heart-yearning, which it would be impossible to put into words. Her boy! who had been her chief, almost only companion for years; who was more dear﻿—was he more dear?﻿—than anyone; who was her very own, all her own, with no feeling in his mind or experience in his little consciousness that was not all hers﻿—and this man bade her send him away, separate from her child: this﻿—man. It is not safe for a union when one of the parties thinks of the other as that man. All at once a light had flashed up in Lady Markland’s heart. She had been made very soft, very submissive, by her marriage. She had married a young man, younger than herself. She had seemed to herself ever since to be asking pardon of him and of the world for doing so. But now his violence had called her back to herself. She had not been too soft or submissive in the old days. She had been a woman with a marked character, not always yielding. The temporary seemed suddenly to disappear out of her life, and the original came back. She stood for a moment looking after her child, and then, being feeble of body, though waking up to such force of mind, she went to a bench which stood on the edge of the road, and sat down there. “If this is as you say, it is better that we should understand each other,” she said.
-Her tone had changed. From the anxiety to soften and smooth everything, the constant strain of deprecation and apology which had become habitual to her, she had suddenly emerged into a composure which was ominous, which was almost tragic. Even the act of sitting down, which was due to her weakness, made her appear as if taking a high position, assuming an almost judicial place. She did not intend it so, but this was the effect it produced upon Warrender, stinging him more deeply still. He felt that he was judged, that his wife had thrown off the yoke which he had made so heavy, and that his chance of bringing her back to her subjection, and of forcing her into the new and sudden decision which he called for, was small. This conviction increased his fury, but it also made him restrain the outward signs of it. He went after her, and stood in front of the bench of which she had made a sort of judicial throne.
-“You are right in that,” he said. “Things have gone too far to return to their old level.
-
-===Chinese===
-
-马克兰夫人也站着，目送他，心头一阵悔、一阵怜、一阵说不出的疼。她的孩子！多少年来她主要的、几乎唯一的伴侣；比谁都亲——他比谁都亲么？——完全属于她，全是她的：他心里的每一点感受、他小小意识里的每一点经验，无一不是她——而这个男人却命她打发他走，同她的孩子分离：这个——男人。夫妻之间，一旦有一方在心里把另一方想成「这个男人」，这结合就不牢了。骤然间，一道光在马克兰夫人心里亮起。这场婚事把她磨得很软、很顺。她嫁的是个比她年轻的男人。打那以后，她仿佛一直在向他、向全世界为这件事赔罪。可如今他的暴戾把她唤回了她自己。从前她并不这样软、这样顺。她本是个性格鲜明的女人，并不一味退让。一时的东西忽然从她的生活里退了出去，本来的那个她回来了。她目送了孩子片刻，随后——身子虽然弱，心智却醒来了这样一股力——她走到道旁一张长椅前，坐下了。「倘若果真如你所说，那咱们就该把话说透。」
-
-她的调子变了。从那种事事求圆、时时赔罪的惯常的紧张里——那已成了她的积习——她骤然升进一种平静，不祥的、近乎悲剧的平静。连坐下这个动作——本是因为体弱——也使她显得像高踞其上，占了一个近乎法官的位置。她无意如此，可落在沃伦德眼里的正是这个效果，把他刺得更深。他觉得：他被审判了；他的妻子甩掉了他压得那样重的轭；他要再把她拉回隶属、逼她接受他这突如其来的裁断，机会很小了。这个认识给他的狂怒添了火，却也叫他按住了它的外露。他跟过去，立在她那张被她坐成法官宝座的长椅前。
-
-「这一点你不错，」他说，「事情走得太远，回不到旧日的水位了。
-
-===Original===
-
-I must have my house to myself, and for that reason it must be my own. I wish you to come with me to the Warren﻿—the children and you.”
-“Your mother and your sisters are there,” she said, fixing upon him a steady look.
-“What does that matter? There is room, I hope, at all times for the master of the house.”
-“You ask me,” she said, “to turn all my life upside down, to change my habits and arrangements, at a moment’s notice. But you have not told me why. Have you told me? You have said that my little boy of twelve has offended you, and that you knocked him down. Is that why I must change my house, and all my life?”
-The slow steadiness of her tone made him frantic; that, more than the deliberate way in which she was putting him in the wrong.
-“I have told you,” he cried, “that I am in a false position altogether, and that I will not bear it any longer! You ought to see that I am in a false position. As for your little boy﻿—of twelve﻿—”
-“What of him?” she asked, growing very pale, and rising again from her seat.
-“Only this one thing, Frances: that you can’t serve God and mammon, you know; you can’t keep both. You must choose between him and me.”
-“Choose!” She sat down again suddenly, as if her strength had failed her. “Choose! between Geoff, my little Geoff﻿—my boy﻿—my baby﻿—Geoff﻿—”
-There was a kind of ridicule in her voice, a ridicule which was tragic, which was full of passion, which sounded like a scoff at something preposterous, as well as an indignant protest.
-“Your scorn does not make it different. Yes, Geoff, who is all that: and me﻿—between him and me.”
-For a moment they gazed at each other, having arrived at that decisive point, in a duel of the kind, when neither antagonist can find a word more to say. Lady Markland was very pale. She had been brought in a moment from her ease and quiet, when she expected no harm, to what might be the most momentous decision. She was still feeble, her nerves strained and weak from the long tension at which they had been held. She had clasped her hands together, and the fingers quivered. Her eyes seemed to grow larger and more luminous as she looked at him. “Theo,” she said with a long breath. “Theo! do you know﻿—what you are saying? Do you mean﻿—all that﻿—all that?”
-
-===Chinese===
-
-我必须有我自己独据的宅子，因此它必须是我自己的。我要你随我去沃伦庄——你，还有孩子们。」
-
-「你的母亲和你的妹妹都在那儿。」她说，目光定定地钉住他。
-
-「那有什么要紧？宅子的主人，我想，无论什么时候总有地方住的。」
-
-「你要我，」她说，「在一声招呼之间，把我整个生活翻个底朝天，改掉我的习惯、我的安排。可你还没有告诉我为什么。你告诉过我么？你说了：我那十二岁的小儿子冒犯了你，你把他打倒了。这就是我必须换宅子、换掉整个生活的缘故么？」
-
-她那慢而稳的调子叫他发疯；比那蓄意把他钉在错处的言辞更叫他发疯。
-
-「我告诉过你了，」他喊，「我的处境整个是假的，我不要再受了！你本该看出我的处境是假的。至于你那十二岁的小儿子——」
-
-「他怎么了？」她问，脸色大变，又从座位上站起来。
-
-「就是这样一件事，弗朗西丝：一个人不能又侍奉上帝又侍奉玛门，你知道的；两头不能兼得。你必须在我和他之间选。」
-
-「选！」她忽然又坐下去，仿佛力气泄尽了。「选！在杰夫和——我的小杰夫——我的孩子——我的宝贝——杰夫——之间——」
-
-她的嗓音里有一种讥诮，一种悲剧性的讥诮，满含激情，听着像是对一件荒谬绝伦之事的嘲弄，又像一声愤慨的抗议。
-
-「你的讥笑改变不了它。是，杰夫，他正是这一切；还有我——在他和我之间。」
-
-有一瞬，两人对望着，到了那决断的一点——这一类的决斗里，对峙的双方谁也再找不出一句话。马克兰夫人脸色惨白。她在一瞬间，从料不到灾祸的安闲里，被带到了也许是她一生最重大的抉择跟前。她仍旧虚弱，长久的紧张把她的神经拉得又疲又弱。她双手交握，指头直颤。她望着他时，眼睛仿佛越睁越大、越来越亮。「西奥，」她长长吁出一口气，「西奥！你可知道——你在说什么？你是当真的——全都是——全都当真？」
-
-===Original===
-
-He thought he was going to get an easy, an unlooked-for victory; he congratulated himself with a swift flash of premature triumph that he had pushed matters to a crisis, that he had been so firm. “Yes,” he cried, “I mean it all! We can’t go on longer as we are. You must choose between him and me.”
-She kept looking at him, still without relaxing from that fixed gaze. “Do you know what you are asking?” she said again. “That I should give up my child﻿—my firstborn child, my little delicate boy, who has never been parted from me. Was it ever heard of that a mother was asked to give up her child?”
-“They have done it,” he said﻿—“you must know that﻿—when a higher claim came in.”
-“Is there any higher claim? Every other is at our own choice, but this is nature. God made it. It cannot change. There may be other﻿—other”﻿—she faltered, her voice grew choked﻿—“but only one mother,” she said.
-“Other﻿—other?” he cried. “What? To me there has been but one, as you know. I have put all my chances in one. God made it? Has not God made you and me one?﻿—whom God has joined together﻿—”
-“Oh, Theo.” She got up and came towards him, holding out her hands. “One, to bear each other’s burdens, to help each other; not to go against nature, to abandon what is the first of duties. Theo! oh, help me; do not make it impossible, do not rend me in two! What can I say to you? Theo!” She tottered in her weakness; her limbs were not strong enough to support her. But Warrender made no forward step. He did not take the hands she held out to him. He had to be firm. It was now or never, he said to himself.
-“If we are ever to live happily together the sacrifice must be made. I don’t want to hurt you, Frances. If I seem harsh, it is for our good, the good of both of us. Make up your mind. Can anyone doubt what is your first duty? It is to me. It is I that must settle what our life is to be. It is you who must yield and obey. Are you not my wife? Spare yourself farther pain, and me,” he went on, with all the absolute and cruel sincerity of youth. He made it up in his own mind that this was the right thing to do, and steeled himself to resist the appeal of her weakness, to see her flutter back to the hard bench, and drop down there, unsupported, unaided. It was for the best, it was for her good, to put things on a right footing at once and for always.
-
-===Chinese===
-
-他以为马上要得手了，得一场轻易的、意想不到的胜利；他心里闪过一阵过早的得意，庆幸自己把事情逼上了摊牌，庆幸自己这样硬。「是，」他喊，「我全当真！咱们不能再这样过下去。你必须在我和他之间选。」
-
-她仍旧那样定定地望着他，目光分毫不动。「你可知道你在要求什么？」她又说，「要我放弃我的孩子——我的头生的孩子，我那娇弱的小儿子，从没离开过我一步。可曾听说过，有做母亲的被要求放弃自己的孩子？」
-
-「有人做到过，」他说——「这你总知道——当更高的名分来的时候。」
-
-「有什么名分更高？别的都可以由我们自己拣，唯独这个是天性。是上帝造的。它变不了。也许还有别的——别的——」她支吾着，嗓音哽住了——「可是母亲只有一个。」她说。
-
-「别的——别的？」他喊，「什么？对我来说，妻子也只有一个，这你知道。我把我一生的机运全押在了一个上。是上帝造的？上帝不也造了你我成一体么？——上帝所配合的——」
-
-「哦，西奥。」她站起来，朝他走来，伸出双手。「一体，是彼此背负重担，彼此扶助；不是逆天性而行，不是抛弃天字第一号的本分。西奥！哦，帮帮我；别把路堵死，别把我撕成两半！我能对你说什么呢？西奥！」她虚弱得直晃；她的两腿撑不住她了。可沃伦德没有上前一步。他没有去接她伸出的手。他必须硬。就是现在，否则再无机会，他对自己说。
-
-「咱们要想日后过得和睦，这牺牲就必须做。我不想伤你，弗朗西丝。我若显得狠，那是为了咱们好，为了你我两个好。拿定主意吧。你的头一本分是什么，谁会怀疑？是我。咱们的生活该是什么样，得由我来定。该退让、该服从的是你。你不是我的妻子么？免了你我更多的痛，」他接着说，带着青年人那种绝对的、残忍的诚实。他在心里把这一步定成了正当的一步，狠起心肠顶住她那弱态的恳求，眼看她晃回那张硬长椅，跌坐下去，无人扶持，无人相助。这是为好，是为她好：一次把一切摆上正轨，永不再改。
-
-===Original===
-
-After this, never a harsh word, never an opposition, more.
-Her husband thus having her to himself, standing before her, magisterial, coldly setting down what her duty was, enforcing obedience﻿—he who little more than a year ago﻿—She wavered back to her bare seat alone, and sat there, looking up at him till his peroration came to an end. In these few minutes many things flew through Lady Markland’s thoughts﻿—unspeakable offence, revolt against the unlovely duty presented to her, a sudden fierce indignation against him who had thus thrust himself into her life and claimed to command it. At that moment, after all the agitation he had made her suffer, and before the sacrifice he thus demanded of her, she could scarcely believe that she too had loved him, that she had been happy in his love. It seemed to her that he had forced himself upon her, taken advantage of her loneliness, compelled her to put herself in his power. It had been all adoration, boundless devotion, help, and service. And now it was command. Oh, had he but said this before! Had he bidden her then choose between her child and him, before﻿—And as she looked at him a wild ridicule added itself to these other thoughts. To see him standing making his speech, thinking he could coerce like that a woman like herself, thinking in his youthfulness that he could sway any woman’s heart like that, and cut off the ties that vexed him, and settle everything for the good of both! Heaven! to see him lifting up his authoritative head, making his decision, expecting her to obey! Spare yourself, and me! That she should refuse did not enter into his mind. She might struggle for a time, but to what use? Spare yourself, and me! She could not help a faint smile, painful enough, bitter enough, curving her lips.
-“You speak at your ease,” she cried, when his voice stopped. “It is easy to make up your mind for another. What if I should refuse﻿—to obey, as you say? A wife’s obedience, since you appeal to that, is not like a servant’s obedience or a child’s. It must be within reason and within nature. Suppose that I should refuse.”
-He had grown cool and calm in the force of his authority. The crimson flushed to his face and the fire to his eye at her words. “Refuse﻿—and I have my alternative!” he cried. “I will never enter your house again nor interfere in your concerns more.”
-
-===Chinese===
-
-从此以后，再无一句重话，再无一次作对。
-
-她的丈夫就这样把她一个人摆在那里，立在她面前，一脸长官气，冷冷地开列她的本分，勒令服从——他，一年多以前还——她摇摇晃晃独自退回那张光板板的座位，坐在那里仰望着他，直到他这篇宏论的收梢。这几分钟里，许多东西从马克兰夫人心里飞掠而过——说不出的受辱，对摆在她面前的这副不美的本分的反抗，对这个人——就这样闯进她的生活、还要来号令它的人——的一阵烈怒。在这一刻，经了他让她受的这一切激荡，在他这样索要的牺牲面前，她几乎不能相信自己也曾爱过他、曾在他的爱里快活过。在她看来，倒像是他强加于她，趁了她的孤单，逼着她把自己交到他手里。从前那一切，原是崇拜，是无边的奉献，是扶助，是服侍。如今成了号令。哦，他早些这样说该多好！他早些命她在孩子和他之间选，趁着——而她望着他，一阵狂野的讥诮又添在这些念头上。瞧他站在那里发表演说，以为凭这个就能镇住她这样一个女人；以为凭他的年轻，就能这样拨动任何一个女人的心，就能剪掉碍他手脚的牵缠、替两个人把一切安排妥当！天哪！瞧他昂起他那权威的头，下他的断语，等她服从！免了你我更多的痛！她会拒绝——这个可能，压根儿不进他的脑子。她也许会挣扎一阵，可挣扎出什么名堂？免了你我更多的痛！她不由得唇边浮起一丝淡淡的笑，够痛、也够苦的笑。
-
-「你倒说得轻巧，」他的声音一停她就喊起来，「替别人拿主意总是容易的。倘若我拒绝呢——拒绝服从，照你说？妻子的服从，既然你搬出了这一条，可不像仆人的服从、也不像孩子的服从。它得在道理之内、在天性之内。假如我拒绝呢。」
-
-他在自己的权威里已变得冷静、镇定。她这句话叫他满脸涨红、两眼冒火。「拒绝——我可有我的另一手！」他喊，「我永远不再进你的家门，永远不再过问你的事！」
-
-===Original===
-
-Again they contemplated each other in a deadly pause, like antagonists before they close for the last struggle. Then Lady Markland spoke.
-“Theo, I have done all that a woman could do to please you, and satisfy you﻿—all, and more than all. I will not desert my little boy.”
-“You prefer Geoff to me?”
-“There is no preferring; it is altogether different. I will not give up my child.”
-“Then you give up your husband?”
-They looked at each other again﻿—she deadly pale, he crimson with passion, both quivering with the strain of this struggle; her eyes mutely refusing to yield, accepting the alternative, though she said no more. And not another word was said. He turned on his heel, and walked back down the avenue, with quick, swinging steps, without ever turning his head. She watched him till he was out of sight, till he was out of hearing, till the gate swung behind him, and he was gone. She did not know how she was to get back to the house, over that long stretch of road, without anyone to help her, and thought with a sickening and failing of her heart of the long way. But in this great, sudden, unlooked-for revolution of her life she felt no weakness nor failing. The revulsion was all the greater after the long self-restraint. For the first time after so long an interval she was again herself.
-
-===Chinese===
-
-两人又一次在死一样的停顿里对望，像即将做最后一搏的敌手。随后马克兰夫人开口了。
-
-「西奥，一个女人能做的讨你欢心、叫你满意的事，我全做了——全做了，还不止。我不丢弃我的小儿子。」
-
-「你把杰夫摆在我之上？」
-
-「无所谓摆不摆；这是两码事。我不放弃我的孩子。」
-
-「那么你放弃你的丈夫？」
-
-他们又对望了一眼——她死一样白，他涨红着一脸怒火，两个都为这场角力的紧绷而发抖；她的眼睛无言地拒绝退让，默认了那「另一手」，虽然她再没说话。也没有再多一个字。他掉转身子，大步流星沿林荫道走回去，从头到尾没有回头。她望着他，望到望不见，望到听不见，望到大门在他身后荡上，他走了。她不知道自己怎么走回宅子去——那么长的一段路，没有一个人搀她；想起那长长的路，她的心一阵发沉、一阵发虚。可是在她生活这场巨大的、突来的、始料不及的剧变里，她不觉得弱，也不觉得虚。长久的自我压抑之后，这逆转也就格外彻底。隔了这么久，她头一回又做回了自己。
-
-## LII / LII / 第五十二章
-===Original===
-
-That night Lady Markland did not close her eyes. The strength of resistance, of indignation, of self-assertion, failed her, as was inevitable in the long and slow hours, during which she looked out, at first with a certainty, then with a hope, that Theo would come back. He must come back, she said to herself, even if all were over, which seemed impossible, impossible!﻿—all in an hour or two, in one afternoon, when she thought no evil. Still the most prosaic of considerations, the least important, his clothes, if nothing more, must bring him back. She went on saying this to herself, till from a half scorn which was in it at first it came to a kind of despair. He must come back, at all events, for his clothes! She could scarcely bear Geoff all the afternoon, though it was for him all this misery was. She never could, nor would, give up her child: but his society was intolerable to her for the moment; and she felt that if Theo came and found them together he might think﻿—he would have a certain right to think. It was a relief to her when at last Geoff went to bed, silenced in all his questions, chilled, terrified, yet still heroically restraining himself, and making up his mind that he was to be sent away. After this she felt a kind of relief, a freedom in being left to herself, in wandering about the rooms and looking out in succession at every window that commanded the avenue. When the hour came to shut up the house she gave the butler an elaborate explanation; how Mr. Warrender had been obliged to return to the Warren about some business, how it was possible that he might not come back that night; in fact, she did not expect him that night, but still he might return. It was not necessary that anyone should sit up, oh no, not necessary at all. She would hear him if he came, or he could let himself in. “But I really do not expect him tonight. He has﻿—business,” she said, with a smile, which the butler thought not at all like my lady. She was not given to explanations in an ordinary way. She was very kind and considerate; but she was always a great lady, and not expansive to her servants. She smiled in a strange conciliatory way, as if begging him to believe her, and explained, to make it all right. The butler was not deceived. When was any butler ever deceived by such pretences? He knew better﻿—he knew that something had happened.
-
-===Chinese===
-
-那一夜，马克兰夫人没有合眼。抗拒的力量、愤慨的力量、自申的力量，在漫长而缓慢的时辰里渐渐弃她而去——这原是不可避免的。那些时辰里，她起初笃定、继而存希地望着外面，盼着西奥回来。他一定会回来的，她对自己说，哪怕一切都完了——一切怎么就会完了呢，不可能，不可能！——就在一两个钟头里，就在一个下午，而她一点坏事也没想。哪怕最势利的考虑、最无足轻重的考虑——他的衣裳，光为这个也该把他带回来。她一遍遍这样对自己说，说着说着，从起初那点自嘲的意味，说成了一种绝望。无论如何他必须回来，为了他的衣裳！整个下午她几乎忍受不了杰夫，虽然这一切苦痛全是为了他。她永远不会、也永不肯舍弃她的孩子：可此刻他的陪伴让她无法承受；而且她想，倘若西奥回来撞见他们俩在一起，他也许会想——他就有了几分权利去想。最后杰夫上床去了，她才松了一口气：孩子被自己那些问话噇住，又冷又怕，却仍英勇地忍着，自己拿定主意要被送走了。此后她反倒觉出一种解脱，一种独处的自由：在各间屋里游落，换着从每一扇望得见林蔭道的窗口望出去。到了闭门的时辰，她给管家做了一大篇解释：沃伦德先生因沃伦庄上有事不得不回去，今夜也许回不来；其实她并不指望他今夜回来，不过他兴许会回。不必留人守夜，哦不，完全不必。他若回来她自会听见，他自己也进得了门。“可我今晚真不指望他回来。他——有事，”她笑着说；那笑在管家看来，全不像夫人的做派。平日她不作兴解释。她和蕄又体谅；但她素来是位贵妇，对仆从不亲昵多话。此刻她带着一种奇怪的讨好之态笑着，仿佛求他相信她，又解释一番，好把一切囫囵过去。管家没有受骗。这种装点几时骗倒过哪个管家？他心里有数——他晓得出事了。
-
-===Original===
-
-He told the company downstairs that he made no doubt there had been a row, and most likely about Master Geoff, and that they might make up their minds to see rare changes. They were all making their comments upon this in the servants’ hall, while Lady Markland, standing at the window, looked out with a sort of desperation, shaping the figure of Theo a hundred times in the distance, scarcely able to restrain the impulse to go out and look for him; saying to herself, no longer scornfully, but with the profoundest tragic gravity, that he must come back, if only for his clothes! It was a dim summer night, the sky veiled with clouds, and after midnight fitfully lit by the gleam of a waning moon. She went from window to window noiselessly, thinking that now one, now another, had the most perfect command of the avenue; hearing a hundred sounds of footsteps, even of distant wheels and horses’ hoofs, which seemed to beat upon the ground far off, and never came to anything; then when the dawn began to be blue in the sky, threw herself upon her bed and hid her face, knowing that all was over, and that he would come back no more.
-Scarcely less was the consternation in the Warren when Theo, pale and silent, wrapped in silence as in a cloak, making no reply to the questions asked, ordering his old room to be made ready without any explanation, came back to the already excited house. Dick and Chatty and all their affairs were forgotten in the extraordinary new event. “Oh, Theo, what has happened,” Mrs. Warrender cried, “what has happened? Are you not going home?”
-“This is my home, I suppose,” he said, “unless you have any objections,” which closed her mouth. She thought there must have been a quarrel, and that Lady Markland had resented Theo’s treatment of Geoff, which his mother immediately began to justify to herself; saying that of course he did not mean to hurt the child, but that a person put in charge of the children of another, in any case, must have some power of correcting them when they wanted correction, and with great wonder and indignation at his wife had yet a wondering question in her mind﻿—what would she herself have done if anyone had corrected Theo so when he was a boy? She did all she could to urge him to return, sitting up till very late, keeping the groom awake for possible orders. “Frances will be very anxious,” she said to her son.
-
-===Chinese===
-
-他告诉楼下众人，说八成是吵了一架，多半为了杰夫少爷，让他们预备着看稀罕的变化吧。仆人厅里正议论纷纷，马克兰夫人立在窗前，带着一种绝望望出去，在远处一次次勾出西奥的身影，几乎按捺不住要出门寻他的冲动；她对自己说——已不再带嘲讽，而是带着最深沉的悲剧性的庄重——他必须回来，哪怕只为他的衣裳！那是一个昏暯的夏夜，天遮着云，午夜之后偶尔透出一弯残月的微光。她悄没声地从一扇窗走到另一扇窗，觉得这一扇、那一扇，总有一扇能把林蔭道望得最透；一百次听见脚步声，甚至远处的车声、马蹄声，仿佛远远敲在地上，却从不曾成真；待天边泛起蓝色晨光，她扑倒在床上，把脸埋起来，明白一切都完了，他再不会回来了。
-西奥回到家那座已然喣动的宅子时，沃伦庄里的惊惶也不相上下：他脸色苍白，沉默寡言，沉默裹着他像一领斗篷，问什么都不答，只吩咐把他的旧房间收拾出来，不置一句解释。迪克同查蒂同他们的一切，都被这桩罕见的新事挤忘了。“哦，西奥，出什么事了，”沃伦德太太叫道，“出什么事了？你不回家了？”
-“这里就是我的家吧，”他说，“除非你们有异议。”这话堵住了她的嘴。她想，必定是吵架了，马克兰夫人恼了西奥待杰夫的那一套；她当娘的立刻在心中替儿子开脱：他当然不是存心伤那孩子，可一个人受托照管别人的孩子，总得有点管教的权柄吧；她一面又惊文气地对那位妻子，心里却压着一个纳闷的问题——若当年有人这样管教小时候的西奥，她自己又会怎样？她竭力劝他回去，熬到很晚，让马夫醒着随时听候差道。“弗朗西丝会急坏的，”她对儿子说。
-
-===Original===
-
-“She has no reason to be anxious; she knows where I am.” “Oh, Theo, don’t let it come to a quarrel,” Mrs. Warrender urged imploringly, with tears in her eyes. Her attitude put him in mind of his wife’s attitude as she stood holding out her hands, and was intolerable to him. “Good night, mother. I am going to bed,” he said. Mrs. Warrender was as restless as Lady Markland. She had come and listened to his breathing outside his door, and seen that his light was out, and that he had actually gone to bed, as he said, before she would allow herself to be convinced. It was a quarrel, then; and what was to come of it﻿—what was to come of it? Lady Markland was very yielding and gentle, but Theo! Theo was not yielding. Mrs. Warrender, too, lay down when it was nearly morning, as miserable as could be.
-And yet none of them, not even the chief actors, who were both at the pitch of desperation, really believed that what this meant was a breach which should last for years. Even they would not have believed it had it been put to them. That it should not all come right was incredible. But as a matter of fact it did not come right. Lady Markland was not by nature the yielding and anxious woman whom for this year of troubled wedlock she had appeared; and everybody knew that Theo was neither persuadable nor reasonable, but had the hottest temper, the most rigid will, of his own, and that ingenuity in finding himself in the right which gives a fatal character to every quarrel. Lady Markland was willing to make any concession but the one which he required, the abandonment of Geoff. But he would make no concession; he stood upon his rights. With all the fervour and absolutism of inexperience he stood fast. No, nothing less than everything, nothing but entire submission, nothing but obedience. Alarmed and anxious friends gathered to the fray, as was inevitable, and everything was made worse. The result was that within a few weeks Theo Warrender had gone off with a burning sense of injury and wrong, to travel he did not much care where, to forget himself he did not much care how; and Lady Markland, feeling as if she had awakened suddenly from a strange dream, a dream full of fever and unrest, of fugitive happiness but lasting trouble, came to herself all alone with the two little babies, in a strange solitude which was no longer natural, and with Geoff.
-
-===Chinese===
-
-“她没有理由着急；她知道我在哪儿。”“哦，西奥，别闹到吵架的地步，”沃伦德太太含泪恳求。她这副姿态，让他想起妻子亱出双手立着的姿态，令他无法忍受。“晚安，母亲。我去睡了，”他说。
-沃伦德太太同马克兰夫人一样不能安宁。她到他门外听过他的呼吸，见他的灯灭了，见他果真如所说的那样上了床，才肯让自己相信。那么是吵架了；往后会如何呢——往后会如何？马克兰夫人性子柔顺温和，可西奥呢！西奥是不柔顺的。沃伦德太太也是捱到快天亮才躺下，愁得不能再愁。
-然而他们当中谁——连两位主角自己也不例外，两人都已绝望到极点——都不真信这意味的是一场将持续多年的决裂。即便当面说给他们听，连他们自己也不会信。这一切竟不能重归于好，是难以置信的。可事实上，它没有重归于好。马克兰夫人并非天性就是这一年间 troubled 姻缘里显出的那个柔顺惶恐的女人；而人人知道，西奥既劝不动，也不讲理，火气最暴，意志最僵，还有那种事事自占理的巧动——正是它，给每一场争吵都添上决绝的颜色。马克兰夫人什么都可以让，只除了他所要的那一样：舍弃杰夫。而他什么都不让；他站在自己的权利上。带着无阅历者全部的炽烈与专断，他屹立不动。不，少了全副不算，只要彻底的臣服，只要服从。惊惶而焦急的朋友们照例蜂拥赴这场争执，结果弄得更僵。结局是：不出几个星期，西奥·沃伦德揣着一腔灼痛的委屈与不公，出走天涯——去旅行，去哪儿他不太在乎；去忘掉自己，怎么忘他也不太在乎；而马克兰夫人，仿佛从一场奇异的梦里猛然醒来——那梦满是热度与不宁，有倏忽的幸福，更有绵长的烦恼——独自回到自己身边，守着两个小小的婴儿，守着一种再不自然的奇异的孤独，还有杰夫。
-
-===Original===
-
-She had chosen, who could say wrongly?﻿—and yet in a way which set wrong all the circumstances of her life.
-This was how for the moment her second venture came to an end. Theo went forth upon the world for that Wanderyear in which so much of the superfluous vigour of life is so often expended, which it would have been so well for everybody he had taken before: and stormed about the world for a time, no one knowing what volcanoes were exploding in his soul. How much he gathered of better wisdom it is not within the limits of this history to say.
-The happy ones were Dick and Chatty, who began their life together as if there had been no cloud upon it. He had fully lived out his Wanderyear, and had paid dearly for the follies, which had been done with no evil meaning on his part, but in all honour and good intention, bitterly foolish though they were. And perhaps he never was very wise, nor rose above the possibility of being taken in, which is a peculiarity of many generous spirits. But why should we say they were the happy ones? The really happy ones were Minnie and her Eustace, who never felt themselves to be in the wrong, or were anything less than the regulators of everybody’s life and manners wherever they went. It was Mrs. Eustace Thynne’s conviction to the last that all the misfortunes which temporarily befell her sister were owing to the fact that she herself was not on the spot to regulate affairs; and that Theo, if he had taken her advice, would never have placed himself in the way of the trouble which had overwhelmed his life.
-
-===Chinese===
-
-她的选择，谁能说是选错了？——只是那选法，把她一生的种种境况全都摆错了位。
-她这第二段姻缘，就这样暂时落了幕。西奥出门去闯他那漫游之年——多少生命的过剩精力，往往就挥霍在这样的年头里；他若早先就把这一年游掉，于人人本是多么好的事。他到世界上咆哮了一阵，没人知道他灵魂里爆发着几座火山。他究竟汲取了多少更好的智慧，不在本史的范围内。
-幸福的人是迪克同查蒂，他们开始了共同生活，仿佛不曾有过一丝阴云。他早把漫游之年过足了，也为那些荒唐事付足了代价——那些事他并无恶意，全出于体面与好心，只是蠢得厉害。或许他也从来算不上聪明，也从未高出于受骗的可能——这是许多慷慨灵魂的特性。可我们何必说他们才是幸福的人？真正幸福的是明妮同她的尤斯塔斯，他们从不觉得自己有错，走到哪里，都径直是众人生活与举止的调节器。直到最后，尤斯塔斯·泰恩太太都坚信：她妹妹一度遭逢的一切不幸，全因她本人不在场调理事务；而西奥若听了她的劝，绝不会站到那场覆灭了他一生的祸事跟前去。
-
 ## V / V / 第五章
 ===Original===
 
@@ -1822,6 +1255,161 @@ It was she who had come to be the comforter who wept, tears streaming down her c
 「亲爱的——哦，我也说不清，我不能告诉您；可是，从他见着危险到那一击打昏他，中间那一刻，他心里想些什么，谁能知道？倘若我的孩子样样事都逆着我，忽然间一回头，唤了我一声，我会拒绝他么？上帝，」一位母亲向另一位母亲喊道，握住她的手，「岂不比我们更好？」
 
 来做人安慰的，倒先哭了，泪顺腮而下。另一位握着她的手，用干燥发热的眼睛望着她的脸。「您的孩子，」她慢慢地说，「他良善——他良善而仁慈。我的孩子会像他那样么？还是您觉得，这同别的一样，也是会遗传的？」
+
+## IX / IX / 第九章
+===Original===
+
+The post town for the Warren was Highcombe, which was about four miles off. To drive there had always been considered a dissipation, not to say a temptation, for the Warrenders; at least for the feminine portion of the family. There were at Highcombe what the ladies called “quite good shops,”﻿—shops where you could get everything, really as good as town, and if not cheaper, yet still quite as cheap, if you added on the railway fare and all the necessary expenses you were inevitably put to, if you went to town on purpose to shop. Accordingly, it was considered prudent to go to Highcombe as seldom as possible; only when there was actually something wanted, or important letters to post, or such a necessity as balanced the probable inducement to buy things that were not needed, or spend money that might have been spared. The natural consequence of this prudential regulation was that the little shop in the village which lay close to their gates had been encouraged to keep sundry kinds of goods not usually found in a little village shop, and that Minnie and Chatty very often passed that way in their daily walks. Old Mrs. Bagley had a good selection of shaded Berlin wools and a few silks, and even, when the fashion came in for that, crewels. She had a few Berlin patterns, and pieces of muslin stamped for that other curious kind of ornamentation which consisted in cutting holes and sewing them round. And she had beads of different sizes and colours, and in short quite a little case of things intended for the occupation of that superabundant leisure which ladies often have in the country. In the days with which we are concerned there were not so many activities possible as now. The village and parish were not so well looked after. There was no hospital nearer than the county hospital at Highcombe, and the “Union” was in the parish of Standingby, six miles off, too far to be visited; neither had it become the fashion then to visit hospitals and workhouses. The poor of the village were poor neighbours. The sick were nursed, with more or less advantage, at home. Beef-tea and chicken broth flowed from the Warren, whenever it was necessary, into whatsoever cottage stood in need, and very good, wholesome calf’s-foot jelly, though perhaps not quite so clear as that which came from the Highcombe confectioners. Everything was done in a neighbourly way, without organisation.
+
+===Chinese===
+
+沃伦庄的邮政镇是海科姆，离着约四英里。对沃伦德家的人来说——至少对家里的女眷来说——赶车去那儿，向来被看作一桩挥霍，甚至是一种诱惑。
+海科姆有几位小姐口中的“顶好的铺子”——要什么有什么的铺子，真真不输城里；纵然不更便宜，把专程进城购物必然要搭上的火车票钱和种种必需开销算进去，也照样便宜。
+于是，尽可能少去海科姆，便被视为明智之举；只在当真缺什么东西、要寄要紧的信件，或有这等必要足以抵消买无用之物、花可省之钱的诱惑时，才去一趟。
+这条审慎章程的自然结果，便是紧挨着沃伦庄大门的那家乡村小店，被鼓励着备下了小小村店寻常不卖的各色货品；而明妮和查蒂每日散步，也便常常打那儿经过。
+老巴格利太太（Mrs. Bagley）店里，深浅齐备的柏林绒线选得极好，还有几种丝线，绒线绣时兴起来时，她连绒线绣线也进了。她有几张柏林花样，还有几块印好花样的细麻布，供另一种古怪的装饰法用——那法子是剪出孔来，再沿孔缝边。她还有大小不一、颜色各异的珠子；总之满满一小匣东西，专为打发乡下淑女们常常过剩的闲工夫。
+在我们所述的那些年月，可行的活动还不像如今这样多。村子教区也没人怎么照管。最近的海科姆县医院之外再无医院；“济贫联区”远在六英里外的斯坦丁比（Standingby）教区，路太远，去不得；何况那时探视医院济贫院也还没成为风尚。
+村里的穷人就是穷街坊。病人都留在自家将养，或多或少见些功效。每逢必要，牛肉茶和鸡汤便从沃伦庄流进任何一户需要的小屋，还有极好、极养人的牛蹄冻——虽说或许不及海科姆糖果店里的清亮。一切都以街坊之道行之，并无组织。
+
+===Original===
+
+Perhaps it was better, perhaps worse. In human affairs it is always so difficult to make certain. But at all events the young ladies had not so much to do. And lawn tennis had not been yet invented, croquet even was but in the mild fervour of its first existence. Schools of cookery and ambulances were unknown. And needlework, bead-work, muslin-work, flourished. Crochet, even, was still pursued as a fine-art occupation. That period is as far back as the Crusades to the sympathetic reader, but to the Miss Warrenders it was the natural state of affairs. They went to Mrs. Bagley’s very often, in the dullness of the afternoon, to turn over the Berlin wools and the crochet cottons, to match a shade, or to find a size they wanted. The expenditure was not great, and it gave an object to their walk. “I must go out,” they would say to each other, “for there is that pink to match;” or “I shall be at a standstill with my antimacassar; my cotton is almost done.” It was not the fault of Minnie and Chatty that they had nothing better to do.
+Mrs. Bagley was old, but very lively, and capable, even while selling soap, or sugar, or a piece of bacon, or a tin teakettle, of seeing through her old spectacles whether the tint selected was one that matched. She was a woman who had “come through” much in her life. Her children were all grown up, and most of them dead. Those who remained were married, with children of their own, making a great struggle to bring them up, as she herself had done in her day. She had two daughters, widows﻿—one in the village, one at some distance off; and living with herself, dependent on her, yet not dependent altogether, was all that remained of another daughter, the one supposed to have been her favourite. It seemed to the others rather hard that granny should lavish all her benefits upon Eliza, while their own families got only little presents and helps now and then. But Lizzie was always the one with mother, they said, though goodness knows she had cost enough in her lifetime without leaving such a charge on granny’s hands. Lizzie Bagley, who in her day had been the prettiest of the daughters, had married out of her own sphere, though it could not be said to be a very grand marriage. She had married a clerk, a sort of gentleman﻿—not like the ploughman and country tradesman who had fallen to the lot of her sisters.
+
+===Chinese===
+
+这样或许更好，或许更糟。人间事务里，要想拿稳，从来这样难。但无论如何，小姐们没有那么多事可做。
+草地网球还没发明出来；槌球也才初初面世，温温地热着。烹饪学校和救护训练闻所未闻。于是针线活、珠绣、麻布活大为兴盛。就连钩针，也还被当作一门美术来从事。
+在富于同情的读者看来，那个年代之遥远，不下于十字军东征；可对沃伦德家的小姐们，那便是事情的本然。
+午后无聊时，她们常去巴格利太太铺子里，翻翻柏林绒线和钩针棉线，配一个色号，或找一支合意的粗细。花销不大，散步却有了个名目。
+“我得出去一趟，”她们会彼此说，“还要配那个粉红线呢”；或者：“我的椅背巾要停工了，棉线快用完了。”明妮和查蒂没有更好的事可做，这不是她们的过错。
+巴格利太太老了，人却极活络；一边卖着肥皂、白糖、一片咸肉或一把白铁茶壶，一边还能隔着老花眼镜看清你挑的那个颜色配不配得上线。
+她是个一生“熬”过来许多事的女人。儿女个个长大成人，大半已经故去。活着的都成了家，各自有儿女，正大费气力拉扯——正如她当年拉扯他们那样。
+她有两个守寡的女儿——一个在村里，一个住得远些；还有另一个女儿留下的全部骨血，同她住在一起，倚靠着她，又不全倚靠——那一个，据说曾是她的心头肉。
+在其余儿女看来，奶奶把好处一股脑儿浇在伊莱扎身上，自己各家却只偶尔得些小礼物、小贴补，未免偏心。可莉齐（Lizzie）总是陪在娘身边的那一个，她们说——虽说天知道她这辈子花的钱够多了，临了还给奶奶手上搜下这么一副担子。
+莉齐·巴格利当年是几个女儿里最俊的，嫁得高出了自己的阶层，虽然那也算不上什么了不得的婚事。她嫁了个职员，算半个绅士——不像落到她姐妹们头上的，是庄稼汉和乡下买卖人。
+
+===Original===
+
+But he had never done well, had lost one situation after another, and had gone out finally to Canada, where he died﻿—he and his wife both; leaving their girl with foreign ways and a will of her own, such as the aunts thought (or at least said) does not develop on the home soil. As poor little Lizzie, however, had been but two years away, perhaps the blame did not entirely lie with Canada. Her mother’s beauty and her father’s gentility had given to Lizzie many advantages over her cousins. She was prettier and far more “like a lady” than the best of them; she had a slim, straight little person, without the big joints and muscles of the race, and with blue eyes which were really blue, and not whitey-gray. And instead of going out to service, as would have been natural, she had learned dressmaking, which was a fine lady sort of a trade, and put nonsense into her head, and led her into vanity. To see her in the sitting-room behind the shop, with her hair so smooth and her waist so small and collars and cuffs as nice as any young lady’s, was as gall and wormwood to the mothers of girls quite as good (they said) as Lizzie, and just as near to granny, but never cosseted and petted in that way. And what did granny expect was to become of her at the end? So long as she was sure of her ’ome, and so long as the young ladies at the Warren gave her a bit of work now and again, and Mrs. Wilberforce at the Rectory had her in to make the children’s things, all might be well enough. But the young ladies would marry, and the little Wilberforces would grow up, and granny﻿—well, granny could not expect to live forever. And what would Miss Lizzie do then? This was what the aunts would say, shaking their heads. Mrs. Bagley, when she said anything at all in her own defence, declared that poor little Lizzie had no one to look to her, neither father nor mother, and that if her own granny didn’t take her up and do for her, who should? And that, besides, she did very well with her dressmaking. But nevertheless, by time, Mrs. Bagley had her own apprehensions too.
+Minnie and Chatty were fond of making expeditions into the shop, as has been said. They liked to have a talk with Lizzie, and to turn over her fashion-books, old and new, and perhaps to plan, next time they had new frocks, how the sleeves should be made.
+
+===Chinese===
+
+可他从来不发达，差事丢了一个又一个，末了移居加拿大，死在了那里——两口子一起死的；留下的女儿带着一身洋派和自己的一副主意——做姨母的认为（或至少这样说），这样的性子在英国本土的土壤里长不出来。
+不过可怜的小莉齐在外也不过待了两年，这笔账或许不能全算在加拿大头上。
+母亲的美貌加父亲的斯文，给了莉齐许多胜过表姐妹们的先天之利。她比她们中最出色的更俊，也更“像位小姐”；她身量纤瘦挺直，没有那一族的大骨节粗筋肉；一双蓝眼睛是真蓝，不是灰白泛青。
+她也没有像本分该的那样出去帮佣，而是学了裁缝——一门娇小姐式的行当，把糊涂念头装进了她脑袋，把她引上了虚荣。
+看她坐在铺子后头的起居室里，头发那样光洁，腰身那样纤细，领子袖口齐整得不输任何小姐——这在那些女儿同莉齐“一样好”（她们说）、同奶奶一样亲、却从没受过这等娇宠的母亲们眼里，简直就是苦胆和茵陈。
+到头来奶奶又指望她落个什么下场呢？只要她那个“家”还稳当，只要沃伦庄的小姐们时不时给点活计，牧师宅的威尔伯福斯太太（Mrs. Wilberforce）还叫她去做孩子们的衣裳，一切倒也过得去。
+可小姐们总要出嫁，小威尔伯福斯们总要长大，奶奶呢——唉，奶奶总不能指望活到地老天荒。到那时莉齐小姐又怎么办呢？姨母们摇着头，说的便是这些。
+巴格利太太偶尔为自己分辩几句，便说：可怜的小莉齐无人可依，爹娘都没了，她亲奶奶不收留、不照应她，还有谁？再说，她那裁缝活计也干得很好。话虽如此，日子久了，巴格利太太自己心里也未尝没有隐忧。
+如前所说，明妮和查蒂喜欢往那铺子里跑。她们爱同莉齐聊聊天，翻翻她那些新旧时装书，或许还盘算着下回做新衣裳时，袖子该做成什么样式。
+
+===Original===
+
+It was a pleasant “object” for their walk, a break in the monotony, and gave them something to talk about. They went in one afternoon, shortly after the events which have been described. Chatty had occasion for a strip of muslin stamped for working, to complete some of her new underclothing which she had been making. The shop had one large square window, in which a great many different kinds of wares were exhibited, from bottles full of barley sugar and acid drops to bales of striped stuff for petticoats. Bunches of candles dangled from the roof, and nets of onions, and the old lady herself was weighing an ounce of tea for one of her poor customers when the young ladies came in. “Is Lizzie at home, Mrs. Bagley?” said Minnie. “Don’t mind us﻿—we can look for what we want; and you mustn’t let your other customers wait.”
+“You’re always that good, miss,” said the old woman. Her dialect could only be expressed by much multiplication of vowels, and would not be a satisfactory representation even then, so that it is not necessary to trouble the eye of the reader with its peculiarities. A certain amount of this pronunciation may be taken for granted. “If all the quality would be as considerate, it would be a fine thing for poor folks.”
+“Oh, but people with any sense would always be considerate! How is your mother, Sally? Is it for her you are buying the tea? Cocoa is very nourishing; it is an excellent thing for her.”
+“If you please, miss,” said Sally, who was the purchaser, “mother do dearly love a cup of tea.”
+“You ought to tell her that the cocoa is far more nourishing,” said Minnie. “It would do her a great deal more good.”
+“Ah, miss, but there isn’t the heart in it that there is in a cup o’ tea,” said Mrs. Bagley. “It do set a body up when so be as you’re low. Coffee and cocoa and that’s fine and warming of a morning; but when the afternoon do come, and you feels low﻿—”
+“Why should you feel low more in the afternoon than in the morning, Mrs. Bagley? There’s no reason in that.”
+“Ain’t there, miss? There’s a deal of ’uman nature, though. Not young ladies like you, that have everything as you want; but even my Lizzie, I find as she wants her tea badly afternoons.”
+“And so do we,” said Chatty, “especially when we don’t go out. Look here, this is just the same as the last we had. Mrs.
+
+===Chinese===
+
+那是散步的一个愉快“名目”，是单调里的一处间断，还给她们添了谈资。前文所述的那些事变过后不久，一天下午，她们进了铺子。查蒂需要一条印好花样的细麻布，好做完她手头那几件新贴身衣裳。
+铺子有一扇大方橱窗，陈列着许许多多各式货物，从装满大麦糖和酸味糖的瓶子，到一匹匹做衬裙的条纹布。屋顶下悬着一束束蜡烛，还有一网兜一网兜的洋葱；两位小姐进店时，老太太正给一个穷主顾称一盎司茶叶。
+“莉齐在家吗，巴格利太太？”明妮说。“别管我们——我们自己找要的东西；您可别让别的主顾等着。”
+“您总是这样好心，小姐，”老妇人说。她那口土话，只有靠把元音翻倍才表达得出，即便那样也未必传神，所以不必拿它的种种特色来劳读者的眼睛。这样的口音，读者只管想当然地补上几分。“要是上等人都这样体谅，穷人可就有福了。”
+“哦，但凡有点头脑的人，总会体谅的！你母亲怎么样，萨莉？这茶是给她买的吧？可可很滋养；对她极有益。”
+“回小姐的话，”买茶的主顾萨莉说，“俺娘就稀罕一口茶。”
+“你该告诉她，可可滋养得多，”明妮说。“对她好处大得多。”
+“唉，小姐，可它没有一杯茶那份心意，”巴格利太太说。“人心里发蔫的时候，茶才提得起来。咖啡可可什么的，清早喝着热乎，蛮好；可一到下半天，人一蔫——”
+“为什么下半天就比清早更蔫呢，巴格利太太？这里头没有道理。”
+“没有吗，小姐？可有的是人情呢。像您这样事事如意的年轻小姐自然不蔫；可就连我家莉齐，我都瞧见，一到下半天就非喝茶不可。”
+“我们也一样，”查蒂说，“尤其是不出门的日子。看，这块同上回那块一模一样。威尔伯福斯
+
+===Original===
+
+Wilberforce had such a pretty pattern yesterday﻿—a pattern that made a great deal of appearance, and yet went so quick in working. She had done a quarter of a yard in a day.”
+“You’ll find it there, miss,” said the old woman. “Mrs. Wilberforce don’t get her patterns nowhere but from me. Lizzie chose it herself, last time she went to Highcombe. And they all do say as the child has real good taste, better nor many a lady. Lizzie! Why, here’s the young ladies, and you never showing. Lizzie, child! She’s terribly taken up with a﻿—with a﻿—no, I can’t call it a job﻿—with an offer she’s had.”
+“An offer! Do you mean a real *offer*?” cried the girls together, with excitement, both in a breath.
+“Oh, not a hoffer of marriage, miss, if that’s what you’re thinking of, though she’s had them too. This is just as hard to make up her mind about. Not to me,” said the old woman. “But perhaps I’ve give her too much of her own way, and now when I says, Don’t, she up and says, Why, granny? It ain’t always so easy to say why; but when your judgment’s agin it, without no reason, I’m always for following the judgment. Lizzie! Perhaps, miss, you’d give her your advice.”
+Lizzie came out, as this was said, through the little glass door, with a little muslin curtain veiling the lower panes, which opened into the room beyond. She made a curtsey, as in duty bound, to the young ladies, but she said with some petulance, “I ain’t deaf, granny,” as she did so.
+“She has always got her little word to say for herself,” the old woman replied, with a smile. She had opened the glass case which held the muslin patterns, and was turning them over with the tips of her fingers﻿—those fingers which had so many different kinds of goods to touch, and were not, perhaps, adapted for white muslin. “Look at this one, miss; it’s bluebells that is, just for all the world like the bluebells in the woods in the month o’ May.”
+“I’ve got the new Moniture, Miss Warrender, and there are some sweet things in it﻿—some sweetly pretty things,” said Lizzie, holding up her paper. Minnie and Chatty, though they were such steady girls, were not above being fluttered by the *Moniteur de la Mode*. They both abandoned the muslin-work, and passed through the little door of the counter which Mrs. Bagley held open for them.
+
+===Chinese===
+
+“太太昨天得了一个好漂亮的花样——样子出彩，绣起来又快。她一天就绣了四分之一码。”
+“在那儿呢，小姐，”老妇人说。“威尔伯福斯太太的花样，除了我这儿哪儿都不买。是莉齐亲自挑的，上回去海科姆的时候。人人都说这孩子眼光真好，好过好些位太太小姐。莉齐！嗐，小姐们来了，你也不露面。莉齐，孩子！她正让一桩——一桩——不，那算不上差事——让一份请她的话给缠住了。”
+“一份请！您是说真正的那种请？”两位姑娘异口同声，兴奋地叫起来。
+“哦，不是求婚那种请，小姐，若您想的是那个——虽说那种她也得过。这一桩呢，她一样难拿主意。我是不待见的，”老妇人说。“可兴许我把她惯得太任性了，如今我说一句‘别去’，她就顶上来：‘为什么呀，奶奶？’为什么，又不总说得出；可你的心眼既然反着它——哪怕说不出道理——我一向主张跟着心眼走。莉齐！也许，小姐，你们肯给她出出主意。”
+话音里，莉齐从那扇小玻璃门里出来了——门下半截蒙着细布帘，通向里面的屋子。她照着本分向两位小姐屈膝一礼，行礼时却带几分斗气地说：“俺又不聋，奶奶。”
+“她总有她的小话回，”老妇人笑着应道。她已打开盛麻布花样的玻璃柜，用指尖翻动它们——那指尖摸惯了各色货品，或许并不相宜摸白细麻布。“看这张，小姐；这是风铃草，活脱就是五月林子里的风铃草。”
+“我拿到新一期《导报》了，沃伦德小姐，里面有好多可人的东西——可人极了的东西，”莉齐举着她的纸卷说。明妮和查蒂虽是那样端稳的姑娘，也免不了被《时尚导报》（Moniteur de la Mode）搅得心痒。两人搜下麻布活，从柜台那扇小门里走了进去——巴格利太太为她们开着门。
+
+===Original===
+
+The room behind, though perhaps not free from a little perfume of the cheese and bacon which occupied the back part of the shop, was pleasant enough; it had a broad lattice window, looking over the pleasant fields, under which stood Lizzie’s worktable, a large white wooden one, very clean and old, with signs of long scrubbing and the progress of time, scattered over with the little litter of dressmaking. The floor was white deal, very clean also, with a bit of bright-coloured carpet under Lizzie’s chair. As it was the sitting-room and kitchen and all, there was a little fire in the grate.
+“Now,” said Mrs. Bagley, coming in after them and shutting the door, for there was no very lively traffic in the shop, “the young ladies is young like yourself, not to take too great a liberty, and you think as I’m old and old-fashioned. Just you tell the young ladies straight off, and see what they’ll say.”
+“It ain’t of such dreadful consequence, granny. A person would think my life depended on it to hear you speak. Sleeves are quite small this summer, as I said they would be; and if you’ll look at this trimming, Miss Chatty, it is just the right thing for crape.”
+“People don’t wear crape, Miss Muffler tells us, nearly so much as they used to do,” said Miss Warrender, “or at least not nearly so long as they used to do. Six months, she says, for a parent.”
+“Your common dresses will be worn out by then, miss,” said Lizzie. “I wouldn’t put any on your winter frocks, if I was you, for black materials are always heavy, and crape don’t show on those thick stuffs. I’d just have a piping for the best, and﻿—”
+“What’s that,” said Chatty, who was the most curious, “that has such a strong scent﻿—and gilt-edged paper? You must have got some very grand correspondent, Lizzie.”
+Lizzie made a hasty movement to secure a letter which lay on the table, and looked as if about to thrust it into her pocket. She changed her mind, however, with a slight scowl on her innocent-seeming countenance, and, reluctantly unfolding it, showed the date in large gilt letters: “The Elms, Underwood, Highcombe.” Underwood was the name of the village. Minnie and Chatty repeated it aloud; and one recoiled a few steps, while the other turned upon Lizzie with wide-open, horrified eyes. “The Elms! Lizzie, you are not going there!”
+“That’s what I say, miss,” cried Mrs. Bagley with delight; “that’s what I tells her.
+
+===Chinese===
+
+里面的屋子，虽说或许免不了一点奶酪咸肉的气味——它们占了铺子的后半间——却蛮宜人；一扇宽大的花格窗，望出去是宜人的田野；窗下立着莉齐的活计桌，一张宽大的白木桌，又干净又老旧，带着久擦久洗和岁月推移的痕迹，上面散着裁缝活的小小零碎。地板是白松木的，也很干净，莉齐椅下铺着一小块花色鲜亮的地毯。这屋子既是起居室又是厨房又兼一切，炉膛里生着一小炉火。
+“好了，”巴格利太太说着跟进来，关上门——铺子里的买卖并不热闹，“这两位小姐同你一样年轻——恕我多这句嘴——你又当我老派守旧。你就照直说给小姐们听，看她们怎么说。”
+“又不是什么天大的事，奶奶。听您说话的口气，人家还当我这条命拴在上头呢。今年夏天袖子就流行小袖，我早说过会这样；还有，您看这镶边，查蒂小姐，配黑绉纱正合适。”
+“如今人们不兴穿黑绉纱了，马弗勒小姐告诉我们的，远不比从前多，”沃伦德小姐说，“至少不像从前穿得那样久。她说，为父母，六个月。”
+“到那时候您平常的衣裳也穿旧了，小姐，”莉齐说。“若我是您，冬装上一点也别缀——黑料子本来就沉，绉纱缀在那些厚呢上头也显不出来。顶好只滚一道边，还有——”
+“那是什么，”最好奇的查蒂说，“香得这么冲——还是烫金信纸？你准是交了什么了不得的通信人吧，莉齐。”
+莉齐慌忙一伸手，去护桌上放着的一封信，看样子要往兜里塞。可她转念变了主意，那张看似无辜的脸上掠过一丝轻嗔，不情愿地展开信，亮出那几个烫金大字的信头：“海科姆，安德伍德村，榆庐。”安德伍德（Underwood）便是那村子的名字。明妮和查蒂齐声念了出来；一个倒退了几步，另一个瞪圆了惊骇的眼睛盯住莉齐。“榆庐！莉齐，你不会是要去那儿吧！”
+“我就是这话，小姐，”巴格利太太欢喜地叫道；“我就是这样说她的。
+
+===Original===
+
+Out o’ respect to her other customers she couldn’t go there!”
+“To the Elms!” repeated Minnie. She became pale with the horror of the idea. “I can only say, Lizzie, in that case, that mamma would certainly never employ you again. Charlotte and I might be sorry as having known you all our lives, but we could do nothing against mamma. And Mrs. Wilberforce too,” she added. “You may be sure she would do the same. The Elms﻿—why, no respectable person﻿—I should think not even the Vidlers and the Drivers﻿—”
+“That is what I tells her, miss﻿—that’s exactly what I tells her﻿—nobody﻿—much less madam at the Warren, or the young ladies as you’re so fond of: that’s what I tells her every day.”
+Lizzie, whose forehead had been puckered up all this time into a frown, which entirely changed the character of her soft face, here declared with some vehemence that she had never said she was going to the Elms﻿—never! Though when folks asked her civilly, and keeping a lady’s-maid and all, and dressing beautiful, and nothing proved against them, who was she that she should say she wouldn’t go? “And I thought it might be such a good thing for granny, who is always complaining of bad times, if she could get their custom. It’s a house where nothing isn’t spared,” said Lizzie; “even in the servants’ hall the best tea and everything.” She was fond of the young ladies, but at such an opportunity not to give them a gentle blow in passing was beyond the power of woman; for not even in the drawing-room did the gentlefolks at the Warren drink the best tea.
+“I wouldn’t have their custom, not if it was offered to me,” said Mrs. Bagley with vehemence. “And everybody knows as every single thing they have comes from Highcombe, if not London. I hope as they mayn’t find an empty nest some fine morning, and all the birds away. It would serve that nasty Molasis right, as is always taking the bread out of country folk’s mouth.”
+“That’s just what I was thinking, granny,” said the girl. “If I’d gone it would have been chiefly for your sake. But since the young ladies and you are both so set against it, I can’t, and there’s an end.”
+“I am sure she never meant it,” said the younger sister. “She was only just flattered for a moment, weren’t you, Lizzie? and pleased to think of someone new.”
+“That’s about the fact, that is,” said the old woman.
+
+===Chinese===
+
+“念着别的主顾，她也不能去那儿呀！”
+“去榆庐！”明妮重复道。这念头骇得她脸都白了。“那样的话，莉齐，我只能说，妈妈是断断不会再雇你的。夏洛特同我念着从小相识的情分，或许会难受，可我们拗不过妈妈。还有威尔伯福斯太太，”她补上一句。“你只管放心，她也会一样。榆庐——嗐，哪个体面人——我想连维德勒家和德赖弗家怕也——”
+“我就是这么同她说的，小姐——一字不差就是这么说的——谁也不能——更别说沃伦庄的太太，还有你们几位疼她的小姐：我天天这么同她说。”
+莉齐的额头这一路都皱成了一团，那眉头把她那张柔和的脸整个变了性格；此刻她带几分火气地声辩：她从没说过要去榆庐——从来没有！不过，人家客客气气来请，家里又养着贴身女仆，穿得漂漂亮亮，又没查出人家什么错处，她算老几，凭什么开口回绝？
+“我还想着，奶奶一天到晚抱怨世道艰难，若能把这家的生意拉来，对她多好。那是一户什么都不吝惜的人家，”莉齐说；“连仆人下房里都是最好的茶，样样都好。”她喜欢这两位小姐，可这种机会临头，过路不轻轻刺她们一下，非女人之力所能及；因为沃伦庄的老爷太太们，连在客厅里也喝不上最好的茶。
+“他们的生意我不稀罕，捧到手上我也不接，”巴格利太太愤然说。“谁都知道，他们家一根针线都从海科姆买起，闹不好还是伦敦。我只盼哪个清早他们回窝一看，窝空了，鸟全飞了。正好治治那个讨厌的莫拉西斯——尽抢乡下人嘴里的面包。”
+“我正是这么想的，奶奶，”姑娘说。“我若去，多半也是为了您。可既然小姐们同您都这样死命反对，那我不去了，就此了结。”
+“她本来就不是当真的，我敢说，”妹妹说。“不过一时让人捧得飘飘然，是不是，莉齐？欢喜的是有了个新鲜人。”
+“差不离就是这个理，”老妇人说。
+
+===Original===
+
+“Something new; them lasses would just give their souls for something new.”
+“But Lizzie must know,” said Miss Warrender, “that her old customers would never stand it. I was going to talk about some work, and of coming up two days next week to the Warren. But if there is any idea of the﻿—other place﻿—”
+“For goodness’ sake speak up and say, No, miss, there ain’t no thought of it, Lizzie!”
+“Now I know you’re so strong against it, of course I can’t, and there’s an end,” said Lizzie; but she looked more angry than convinced.
+
+===Chinese===
+
+“图个新鲜；这些丫头，为了点新鲜事，魂都肯卖。”
+“可莉齐该明白，”沃伦德小姐说，“她那些老主顾断断容不下这个。我本要谈点活计，请你下星期上沃伦庄来两天的。可你若还有半个念头要去——那个地方——”
+“看在老天的份上，你快照直说一声：没有，小姐，压根没这念头，莉齐！”
+“如今既然你们都这样死命反对，我自然去不成了，就此了结，”莉齐说；可她的神色，恼的成分多，服的成分少。
 
 ## X / X / 第十章
 ===Original===
@@ -2648,1118 +2236,6 @@ He had no right to say it; for he knew, though he could not see, with once more 
 
 他没有权利这样说；因为他知道——虽然看不见，又一次怀着那悲喜交加的一刺——查蒂跟在后面、悄悄走在黑暗里，脸上正带着一副欢喜的满意。
 
-## XIX / XIX / 第十九章
-===Original===
-
-Warrender went off very quickly upon his long walk. He could not but feel, notwithstanding his little bravado of indifference, that it was a very important decision, which he had made irrevocable by thus publishing it. For some time it had been a certainty in his mind; but nothing seems a certainty until it has been said, and now that it had been said, the thought that he had absolutely delivered himself over into the nameless crowd, that he had renounced all further thought of distinction in the only way he knew of for acquiring it, was somewhat awful to him. The unimaginable difference which exists between a man within whose reach a first class is still dangling and him who has no hope but to be “gulfed,” is little comprehensible by the unacademical mind; but it is one not to be contemplated without a shudder. When he thought of what he was resigning, when he thought of what he must drop into, the blood seemed to boil in Theo’s veins and to ring in his ears. To be a passman; to descend among the crowd; to consort with those who had “pulled through,” perhaps with difficulty, who had gone through all sorts of dull workings and struggles, and to whom their books were mere necessary instruments of torture, to be got done with as soon as possible﻿—these were things terrible to contemplate. And in the silence of his own soul, it was difficult to console himself with those theories about the trademark, and the merely professional use of academic distinction. It was all true enough, and yet it was not true. Even now he thought of his tutor with a pang; not the tutor at college, who had dropped him for Brunson, but the genial old tutor at school, who had hoped such great things for him. He said, “Poor old Boreas!” to himself, sympathising in the disappointment with which the news would be received. Warrender a passman! Warrender “gulfed”! Nobody would believe it. This gave him many pangs as he set out upon his walk. He had sacrificed his early glories to the fastidious fancy of youth; but he had never really intended to be distanced by Brunson, to fall out of the ranks at the end.
-Softer thoughts began to steal over him as he pursued his way, as he began to draw near the other country in which she abode. Halfway between the houses was a little wood, through which the road passed, and which was like a vestibule to the smiling place where her throne and empire was.
-
-===Chinese===
-
-沃伦德迈开长路，走得很快。尽管他方才摆出一副无足轻重的飒爽姿态，他不能不感到，这是一桩极重大的决定，一经这样当众说出，便再不可挽回了。有一阵子了，这事在他心里早已笃定；可事情不说出口便终究不算笃定；如今既已说出，一想到自己竟把自己绝对交付给了那无名的人群，一想到自己放弃了在自己唯一知道的成名的路上更进一步的一切念头，他心头便发憷。一个头等学位尚在可及之处的人，同一个只巴望别“坠入深渊”的人之间，存在着不可思议的鸿沟——这层差别，非学院中人的头脑体会不深；可它也绝非可以毫不心悸地从容打量。想到自己放弃的，想到自己势必要坠入的，西奥只觉血液在血管里沸湧，在耳中轰鸣。做一个及格生；降入人群；同一群“混过来”的人为伍——他们多半是勉强混过的，经历过种种沉闷的苦功苦斗，书本于他们只是必要的刑具，巴不得早早了断——这些事想一想都可怕。而在自己灵魂的寂静里，那些关于商标、关于学院声名不过供职业之用的商论，也难以自慰了。那些话都够真，可又都不真。直到此刻，想起他的导师他仍会心口一痛——不是学院里那位、那位为布伦森撂下他的导师，而是中学里那位和蔼的老导师，那位曾对他寄予厚望的。“可怜的老博瑞阿斯（Boreas）！”他对自己说，同那消息将带来的失望共着情。沃伦德做了及格生！沃伦德“坠了渊”！谁也不会相信。踏上旅途时，这给他一阵阵刺痛。他已把早年的荣名牺牲给了青春那挑剔的癖性；可他从不曾真打算叫布伦森甩在身后，从不曾打算在终点掉出行列。
-行行复行行，较软的思绪悄悄罩上他，因为他开始走近她所居的另一片乡土了。两宅之间，半路有一片小树林，公路从中穿过；它像一座门庱，通往她那设着宝座与帝国的、含笑的地方。
-
-===Original===
-
-To other eyes it was no more smiling than the other side, but as soon as Theo became conscious, in the distance, of the bare height, all denuded of trees, on which Markland stood, the landscape seemed to change for him. There was sunshine in it which was nowhere else, more quiet skies and warmer light. He threw down the burden of his thoughts among the autumn leaves that strewed the brook in that bit of woodland, and, on the other side, remembered with an elation that went to his head, that he had this sacrifice, though she might never know it, to lay at her feet; the flower of his life, the garland of honour, the violet crown, all to scatter on her path. He would rather she should put her foot on them than that they should decorate his brow﻿—even if she never knew.
-With these thoughts, he sped along the country road, which no longer was so green, so warm with sunshine, as before. Markland looked already cold in its bareness against the distant sky, all flushed with flying clouds, the young saplings about, bending before the wind, as if they supplicated for shelter and a little warmth, and the old tottering cedar behind the house, looking as if the next blast would bring it down with a crash. There had been a great deal of planting going on, but this only added to the straggling lines of weak-kneed, uncomfortable younglings, who fluttered their handful of leaves, and shivered in every wind that blew. Lady Markland no longer sat on the terrace. She received her familiar visitor where only intimate friends were allowed to come, in the morning-room, to which its new distinction gave something of the barrenness and rigidity of a room of business. The big writing-table filled up the centre, and nothing remained of its old aspect except Geoff’s little settlement within the round of the window; a low table for his few lesson books, where less lawful publications, in the shape of stories, were but too apt to appear, and a low, but virtuously hard chair, on which he was supposed to sit, and﻿—work; but there was not much work done, as everybody knew.
-Lady Markland did not rise to receive her visitor. She had a book in her right hand, which she did not even disturb herself to put down. It was her left hand which she held out to Warrender, with a smile: and this mark of a friendship which had gone beyond all ceremony made his heart overflow.
-
-===Chinese===
-
-在旁人眼里，那边同这边一样毫无笑意；可西奥一远远望见那座光秃秃的、树木斫尽的高地、望见立在其上的马克兰府，风景便仿佛为他变了样。那里面有一种别处没有的阳光，更安静的天色，更温暖的光。他把心思的重担搜在那片小林子里铺满溪面的秋叶上；到了另一边，他想起——一种直冲头顶的兴奋——他有这样一件祭品，虽她可能永不知晓，可以献在她脚前；他生命的花朵，荣誉的花环，紫罗兰的冠冕，统统撒在她的路上。他宁可她一脚踏上它们，也不愿它们装饰他的额头——哪怕她永不知晓。
-怀着这些念头，他沿着乡路疾行；路已不似先前那样绿、那样暖洋洋了。马克兰府赤裸裸地立在远天之下，已然显得寒素——天边红云疾飞，四围新栽的幼树在风里弯着腰，仿佛乞求庇护与一点温暖；宅后那株摇摇欲坠的老雪松，看着像下一阵狂风就会轰然倒下。植树一直植了许多，可这不过给那一列列细脚伶仃、瑟缩难受的幼树再添新丁——它们抖着那一小撮叶子，一阵风来便发一阵抖。马克兰夫人不再坐在露台上了。她在起居室里接待这位熟客——只有至交才能进的那间屋子；新添的气派给它添了几分公事房的荒冷与刻板。大写字台占满了屋子中央；旧观所剩的，只有窗围里杰夫的小小领地：一张矮桌摆着他那几本课本——而形态不太合法的出版物，也就是故事书，总爱在上面出现——还有一把矮而正义凛然的硬椅子，供他就座——用功；但用功的事做得不多，尽人皆知。
-马克兰夫人没有起身迎客。她右手执书，连放下也懒怠放下。她向沃伦德伸出的是左手，带着一个微笑：这份超脱了一切客套的友谊的标记，使他的心涨满了。
-
-===Original===
-
-By an unusual chance, Geoff was not there, staring with his little sharp eyes, and this made everything sweeter. He had her to himself at last.
-“Do I disturb you? Are you busy?” he said.
-“Not at all. At least, if I am busy, it is nothing that requires immediate attention. I am a little stupid about those drainages, and what is the landlord’s part. I wonder if you know any better? You must have the same sort of things to do?”
-“I am ashamed to say I don’t, now; but I’ll get it all up,” he said eagerly﻿—“that must be perfectly easy﻿—and give you the result.”
-“You will cram me, in short,” said Lady Markland, with a smile. “You ought to be somebody’s private secretary. How well you would do it! That was all right about the lease. Mr. Longstaffe was very much astonished that I should know so much. I did not tell him it was you.”
-“It was not me!” cried Warrender. “I had only the facts, and you supplied the understanding. I suppose that is to be my trade too; it will be something to think that you have trained me for it.”
-“That we have studied together,” she said, “with most of the ignorance on my side, and most of the knowledge on yours. Oh, I am not too humble. I allow that I sometimes see my way out of a difficulty, with a jump, before you have reasoned it out. That sort of thing is conceded to a woman. I am ‘not without intelligence,’ Mr. Longstaffe himself says. But what do you mean to imply by that tone of regret﻿—you suppose it is to be your trade?”
-“I don’t mean anything﻿—to make you ask, perhaps. I have no doubt I mean that finding out what was the exact pound of flesh the farmers could demand, and how much on our side we could exact, did not seem very lofty work: until I remembered that you were doing it too.”
-“My doing it makes no difference,” said Lady Markland. “You ought to know better than to make me those little compliments. But for all that, it is a fine trade. Looking after the land is the best of trades. Everything must have begun with it, and it will go on forever. And the pleasure of thinking one can improve, and hand it over richer and better for the expenditure of a little brains upon it, as well as other condiments﻿—” she said, with a laugh. “Guano, you will say, is of more use perhaps than the brains.”
-She carried off a little enthusiasm, which had lit up her eyes, with this laugh at the end.
-“I don’t think so,” said Warrender.
-
-===Chinese===
-
-难得的巧，杰夫不在，没有那双小锐眼盯着，一切便更甜。他终于独占了她。
-“我打搅您了？您正忙？”他说。
-“一点也不。至少，忙是忙的，可没什么刻不容缓的。排水工程那一摊我有点犯傻，分不清哪些是地主该担的。你可懂得多些？你们那边想必也有同样的事要办？”
-“惭愧，如今我不懂；可我会全部钻研出来，”他急急地说——“那必定容易得很——再把结果带给您。”
-“一句话，你要给我填鸭，”马克兰夫人含笑说。“你真该给谁当个私人秘书。你会干得多出色！租约的事全办妥了。朗斯塔夫先生见我懂得这么多，惊讶得很。我没告诉他那是你的功劳。”
-“那不是我！”沃伦德叫道。“我只出了事实，理解全是你补上的。我想这也将是我的行当；想到是你把我训练出来干这一行的，就不枉了。”
-“是我们一起研究，”她说，“无知多半在我这边，学问多半在你那边。哦，我可不过谦。我承认，碰到难题，我有时一蹴而就地先看见了出路，你还在一步步推呢。这种本事，算是许给女人的。我‘并非无智’，朗斯塔夫先生亲口说的。可你那口气里那点惋惜，是什么意思——你想说那将是你的行当？”
-“没什么意思——也许就为引你这一问。我多半是想说：去查明佃户们能讨的那一磅肉究竟几斤几两、我们这边又能榨出多少，实在算不得高尚的功课：直到我想起，你也在做这个。”
-“我做不做，不改变它的性质，”马克兰夫人说。“你该懂得，别拿这些小恭维来送我。话虽如此，这是门好行当。照管土地，是天字第一号的行当。万事必定由它发端，它也将永远继续下去。而想到自己能使它改善，能把它更丰饶、更美好地传下去——只需在上面花一点头脑，外带别的作料——”她笑着补一句。“你又要说了，鸟粪泊也许比头脑更有用。”
-她用结尾这一笑，把照亮过她眼睛的那点热忱掩了过去。
-“我不这么想，”沃伦德说。
-
-===Original===
-
-“Do you think I meant any compliment? but to see you giving yourself up to this, you, who﻿—and to remember that I had been perhaps grumbling, thinking of the schools, and other such paltry honours.”
-“Oh, not paltry﻿—not paltry at all; very, very much the reverse. I am sure no one interested in you can think so.”
-“I think so myself,” he said. “I must tell you my little experiences on that subject.” And with this he told her all his little story about the devotion of the Dons; about their discovery of his pursuits, and the slackening of their approbation; and about how Brunson (a very good fellow, and quite aware of their real meaning) had taken his place. Lady Markland was duly interested, amused, and indignant; interested enough to be quite sincere in her expressions, and yet independent enough to smile a little at the conflict between wounded feeling and philosophy on Warrender’s part.
-“But,” she added, with a woman’s liking for a practicable medium, “you might have postponed your deeper reading till you had done what was necessary, and so pleased both them and yourself.”
-“I thought one could not serve two masters,” said Theo; “and that is why I encourage myself, by your example, to take to the land and its duties, and give up the other poor little bubble of reputation.”
-“Don’t talk of my example,” she said. “I am not disinterested. I am making no choice. What I am doing is for the only object I have in life, the only thing I have in the world.”
-He did not ask any question, but he fixed her with intent, inquiring eyes.
-“You need not look as if you had any doubt what it was. It is Geoff, of course. I don’t care very much for anything else. But to hand back his inheritance unburdened, to make a man of my poor little Geoff﻿—” Her bright eyes moistened with quick-springing tears. She smiled, and her face looked to Theo like the face of an angel; though he was impatient of the motive, he adored her for it. And she gave her head a little toss, as if to shake off this undue emotion. “I need not talk any high-flown nonsense about such a simple duty, need I?” she said, once more with a soft laugh. Instead of making the most of her pathetic position, she would always ignore the claims she had upon sympathy. Her simple duty﻿—that was all.
-
-===Chinese===
-
-“你以为我在恭维你？可亲眼见你献身于这个——你，这样一个人——再想起自己方才居然还在抱怨，还惦着学院，惦着那类芝麻荣名。”
-“哦，不是芝麻——一点也不；恰恰相反，非常非常重大。我肯定，关心你的人谁也不会那样想。”
-“我自己就那样想，”他说。“这个题目上的小小经历，我得讲给你听。”于是他把那段小史讲给她听——学监们的垂爱；他们发现他的志趣所在、赞赏随之冷却；还有布伦森（一个很好的人，也全然明白他们的真意）如何补了他的缺。马克兰夫人循规蹈矩地听得又关切、又好笑、又愤懑；关切得足以使她的话句句真诚，又独立得足以对沃伦德这边受伤的感情与哲理之争微微一笑。
-“可是，”她带着女人对可行中道的偏爱补一句，“你本可以把精深的阅读推后，先办完必要的事，那样两边都取悅了。”
-“我想着一仆不能事二主，”西奥说；“所以我才以你为榜样，激励自己转向土地同它的职责，撇下声名那另一个可怜的小泡泡。”
-“别提我的榜样，”她说。“我不是无私。我不是在选择。我做的一切，只为我在世上仅有的那个目标，我仅有的那一样东西。”
-他没有发问，只以专注探询的目光定定地望住她。
-“你不必装作猜不到那是什么。当然是杰夫。别的事我不很在乎。可要把他的产业完好无负地交还给他，要把我可怜的小杰夫造就成一个男子汉——”她明亮的眼睛湿润了，泪来得很快。她笑了，在西奥眼里，她的脸像一位天使的脸；尽管他对这动机不以为然，他却为此崇拜她。她轻轻一甩头，仿佛要抖掉这份过度的激动。“这么简单的本分，我何须讲什么高调的傻话呢？”她说，又带上了柔软的笑。她从不利用自己悲苦的处境，反而总是抹煞自己对同情的一切权利。她简单的本分——仅此而已。
-
-===Original===
-
-“We must not discuss that question,” he said; “for if I were to say what I thought﻿—And this brings me to what I wanted to talk to you about, Lady Markland. Geoff﻿—”
-She looked at him, with a sudden catching of her breath. She had no expectation of a sudden invasion of the practical into the vague satisfaction of the pause, which kept Geoff still by his mother’s side. And yet she knew that it was her duty to listen, to accept any reasonable suggestion that might be made.
-“There was that question﻿—between a school and a tutor,” he said. “I have been thinking a great deal about it. We settled, you remember, that to send him away to school would be too much; not good for himself, as he is delicate: and for you it would be hard. You would miss him dreadfully.”
-“Miss him!” she said. As if these common words could express the vacancy, the blank solitude, into which her life without Geoff would settle down!
-“But it seems to me now that there is another side to the question,” he continued, with what seemed to Lady Markland a pitiless persistency. “A tutor here would be too much in your way. You would not like to let him live by himself altogether. His presence would be a constant embarrassment. You could not have him with you, nor could you, for Geoff’s sake, keep him quite at a distance.”
-She held out her hands to stop this too clear exposition. “Don’t!” she cried. “Do you think I have not considered all that? You only make me see the difficulties more and more clearly, and I see them so clearly already. But what am I to do?”
-“Dear Lady Markland,” he said, rising from his chair, “I want to propose something to you.” The young man had grown so pale, yet by moments flushed so suddenly, and had altogether such an air of agitation and passionate earnestness, that a certain alarm flashed into her mind. The word had an ominous sound. Could he be thinking﻿—was it possible﻿—She felt a hot flush of shame and a cold shiver of horror and fear at the thought, which after all was not a thought, but only a sharp pang of fright, which went through her like an arrow. He saw that she looked nervously at him, but that was easily explained by what had gone before.
-“It is this,” he said. “It is quite simple; it will cost nobody anything, and give a great deal of pleasure to me. I want you to let *me* be Geoff’s tutor. Wait a moment before you answer. It will be no trouble.
-
-===Chinese===
-
-“这个问题我们不必讨论，”他说；“因为若让我说出所想——而这正引到我要同你谈的事上了，马克兰夫人。杰夫——”
-她望着他，呼吸猛地一屏。她不曾料到，实务会这样突然闯入这段小憩的陶然——这段让杰夫仍留在母亲身边的小憩。然而她也知道，倾听是她的本分，接受任何合理的建议也是她的本分。
-“还有那个问题——学校与家庭教师之间，”他说。“我反复想了很久。我们说定的，你记得：送他去住校太过分了；他身子单薄，于他不宜；于你也是难事。你会想他想得厉害。”
-“想他！”她说。仿佛这些寻常字眼，能道尽没有杰夫的生活将沉入的那片空缺、那片茫然的荒凉！
-“可如今在我看来，这问题还有另一面，”他继续说，在马克兰夫人听来带着一种无情的不舍。“请个家庭教师住在这儿，又处处妨着你。你不会愿意让他完全独门独院。他的存在将是一种无时不在的尴尬。你不能让他随侍你侧，为了杰夫，又不能同他全然疏远。”
-她亱出双手，止住这太清楚的了剖陈。“别说了！”她叫道。“你以为这些我没有全盘想过么？你不过是叫我越来越清楚地看见难处，而我已经看得够清楚了。可叫我怎么办呢？”
-“亲爱的马克兰夫人，”他从椅中站起说，“我想向你提议一件事。”这年轻人脸色白得厉害，一时却又蓦地涨红，通身那副激荡而热烈恳切的气派，叫一道惊惶闪进她心里。那个字眼带着不祥的音响。他会不会是想——可能吗——她感到一阵羞耻的热潮、又一阵恐怖与畏惧的寒栗——那念头毕竟还算不得念头，只是一记锐利的惊悸，像箭一样穿过她。他看见她紧张地望着他，可这不难用方才的话解释。
-“是这样，”他说。“非常简单；不费任何人分毫，却给我极大的快乐。我想请你允许——由我来做杰夫的家庭教师。先别急着回答。这毫不麻烦。
-
-===Original===
-
-I have absolutely nothing to do. My father left all his affairs in complete order; all my farms are let, everything going on quite smoothly. And you must remember our little bit of a place is very different from all you have to think of. No, I don’t want to thrust myself upon you. I will ride over, or drive over, or walk over, every day. The distance is nothing; it will do me all the good in the world. And, honours or no honours, I have plenty of scholarship for Geoff. Ah, don’t refuse me; it will be such a pleasure. I have set my heart on being tutor to Geoff.”
-She had listened to him with a great many endeavours to break in. She stopped him at last almost by force, putting out her hand and taking his when he came to a little pause for breath. “Mr. Warrender,” she said, almost as breathless as he, tears in her eyes, her voice almost choked, “how can I thank you for the thought! God bless you for the thought. Oh, how good, how kind, how full of feeling! I hope if you are ever in trouble you will have as good a friend as you have been to me.”
-“If you will be my friend, Lady Markland﻿—”
-“That I will,” she cried, “all my life; but never be able to make up to you for this.” She had put out both her hands, which he held trembling, but dared not stoop to kiss lest he should betray himself. After a moment, half laughing, half sobbing, she bade him sit down again beside her. “You are very, very good,” she said; “but there are a few things to be talked over. First, you are going back to Oxford in a week or two.”
-“I am not going up this term; that is settled already.”
-“Not going up! But I thought you must go up. You have not taken your degree.”
-“Oh, that is not till next year,” he said lightly, confident in her ignorance of details. “There is no reason why I should hurry; and, in fact, I had made up my mind some time since, so there is no difficulty so far as that goes.”
-She looked at him with keen scrutiny; her mind in a moment flashing over the whole course of their conversation like a light over a landscape, yet seeing it imperfectly, as a landscape under a sudden flash can only be seen with a perception of its chief features, but nothing more. The young man had been tenderly kind to her all through. Since the moment when he came into this very room to tell her of her husband’s accident he had never forsaken her.
-
-===Chinese===
-
-我实在无所事事。父亲把事务留得井井有条；我名下的农田尽数租出，一切都顺顺当当。而且你记得，我们那一小块地方，同你要操心的这一切大不相同。不，我不想硬凑到你身边来。我每天骑马来、驱车来、步行来。这点路算什么；对我有天大的好处。再说，有荣名没荣名的，教杰夫我的学问绰绰有余。啊，别拒绝我；这会是多大的快乐。我已经铁了心要做杰夫的家庭教师。”
-她听着他讲，几次三番想插话。最后她几乎是强行截住了他——趁他换气的小停顿，伸手握住他的手。“沃伦德先生，”她说，同他一样气喘，眼里噙着泪，嗓子几乎哽住，“这份心意叫我怎样谢你！上帝为这份心意赐福给你。哦，多好、多善、多有情义！我盼着你若有一天落难，也有一个像你待我这样好的朋友。”
-“只要你肯做我的朋友，马克兰夫人——”
-“我一定做，”她叫道，“做一生一世；可这份情，我一生也报答不完。”她已亱出双手，他颤抖地握着，却不敢俯身去吻，唯恐泄露了自己。过了一刻，她半笑半哽地请他重新坐回她身旁。“你非常、非常好，”她说；“可还有几件事要商量。第一，一两个星期后你就要回牛津了。”
-“这学期我不回去；已经定了。”
-“不回去！可我以为你非回去不可。你还没拿学位呢。”
-“哦，那是明年的事，”他轻描淡写地说，吃准她不明就里。“我没理由匆昇；其实，这事我早拿定主意了，所以这一层并无难处。”
-她锐利地审视他；她的心思像一道闪电掠过他们整场谈话的疆域，却看得不全——正如骤闪之下的大地，只能辨出主要轮廓，再无余物。这年轻人对她始终温柔有加。自他在这个房间里告诉她她丈夫出事的那一刻起，他从未撇下过她。
-
-===Original===
-
-She had not thought that such chivalrous kindness existed in the world, but she was yet young enough and inexperienced enough to believe in it and in its complete disinterestedness; for what return could she ever make for all he had done? And now, was this a crowning service, an offer of brotherly kindness which was almost sublime, or﻿—what was it? She looked at him as if she could see into his soul. “Oh,” she said, “I know your generosity. I feel as if I could not trust you when you say it doesn’t matter. How could I ever forgive myself if you were injuring your own prospects for Geoff!﻿—if it was for Geoff.”
-For Geoff! Warrender laughed aloud, almost roughly, in a way which half offended her. Could anybody suppose for a moment that for that ugly, precocious little boy﻿—? “You need not distress yourself on that account, Lady Markland,” he said. “It is not for Geoff﻿—I had made up my mind on that question long ago﻿—but by way of occupying my idle time﻿—And if you think me good enough﻿—”
-“Oh, good enough!” she said. But she was too much alarmed and startled to make any definite reply. Almost for the first time she became conscious that Theo was neither a boy nor a visionary young hero of the Sir Galahad kind, but a man like other men. The further discovery which awaited her, that she herself was not a dignified recluse from life, a queen mother ruling the affairs of her son’s kingdom for him and not for herself: but in other people’s eyes, at least, a young woman, still open to other thoughts, was still far from Lady Markland’s mind.
-
-===Chinese===
-
-她不曾想到世上竟存在这样侠骨的厚意；可她还够年轻、够无阅历，肯相信它，也相信它全然无所图；因为他所做的一切，她又能拿什么回报呢？而此刻，这是加冕的一役，一场近乎崇高的手足之情的奉献，还是——它究竟是什么？她望着他，仿佛能看进他的灵魂。“哦，”她说，“我认得你的慷慨。听你说‘这不打紧’，我简直不敢信你。倘若你是在为杰夫断送自己的前程，我怎能原谅自己！——若那是为了杰夫的话。”
-为了杰夫！沃伦德放声笑了，几乎粗鲁，那样子叫她半觉受冒犯。谁能有一瞬间以为，为了那个丑陋早熟的小男孩——？“这个您不必自苦，马克兰夫人，”他说。“不是为了杰夫——这个问题我早拿定主意了——只是为消遣我的闲工夫——倘若您觉得我还够格——”
-“哦，够格！”她说。可她惊惶太甚，作不出任何明确的答复。几乎头一回，她意识到西奥既不是个孩子，也不是加拉哈德爵士那种空想的少年英雄，而是一个同别的男人一样的男人。而那桩还等着她的进一步的发现——她自己也并非生活的庄重隐士、一位只为儿子不为自己的太后，在旁人眼里至少，她还是个年轻女人，还向别的念头敞开着——那时离马克兰夫人的心，还远得很。
-
-## XL / 第四十章
-===Original===
-
-Nevertheless Dick went down to Highcombe on the following Saturday. There are two ways in which advice can work: one by convincing the man who receives it to abandon his own evil way, and adopt the good way set before him, which of course is the object of all good advice, although but rarely attained to; the other is to make him far more hotly and determinedly bent upon his own way, with a sort of personal opposition to the adviser, and angry sense that he has not properly understood the subject, or entered into those subtle reasons below the surface which make a certain course of action, not generally desirable, perhaps, the only one that can be appropriately adopted in this particular case. This was the effect produced upon Dick. He spent the intervening time in turning it over and over in his mind, as he had already done so often, until all the outlines were blurred. For a long time he had been able to put that early, fatal, mad marriage out of his mind altogether, finding himself actually able to forget it; so that if anyone had suddenly accused him of being, as his old friend said, a married man, he would have, on the first shock, indignantly denied the imputation. It had lasted so short a time, it had ended in such miserable disaster! Scarcely a week had passed before he had discovered the horror and folly of what he had done. He had not, like many men, laid the blame upon the unhappy creature who had led him into these toils. She was no unhappy creature, but one of those butterfly-women without any soul, to whom there are no distinctions of right and wrong. He discovered afterwards that if he had not himself been honourable, it was not she who would have insisted upon the bond of marriage, and whether she had ever intended to be bound by it he could not tell. Her easy, artless independence of all moral laws had been a revelation to the young man such as arrested his very life, and filled him with almost awe in the midst of his misery, disgust, and horror. Without any soul, or heart, or shame, or sense that better was required from her﻿—this was what she was. All the evil elements of corrupt civilisation and savage freedom seemed to have got mixed in her blood: half of the worst of the old world, half of the rudest and wildest of the new.
-
-===Chinese===
-
-尽管如此，迪克还是在下个星期六去了海科姆。劝告起作用的路数有两种：一种是说服听的人弃邪归正、采纳摆在他面前的好路——这自然是一切善劝的宗旨，虽然很少能达到；另一种，是叫他更热、更死心塌地地抱定自己的路，对劝的人起一股个人的对抗，一股恼怒之意：怪他没有真正弄懂这个题目，没有领会到水面之下那些微妙的、使某一条行动路线——就一般而论未必可取——在这个特例里成为唯一可行之路的缘由。落在迪克身上的，正是这第二种效果。他把这件事在心里翻来覆去捱了这几天——此前已不知翻过多少遍——直翻到一切轮廓都磨糊了。很久以来，他已经能把那桩早年的、致命的、疯狂的婚事整个逐出脑海，当真忘得掉：倘若有人像他那位老朋友那样，突然指控他是个有妇之夫，第一阵震惊之下，他会愤然否认。那一切来得那样短，收场又那样惨！不出一个星期，他就发现自己干下了怎样恐怖、怎样愚蠢的事。他没有像许多男人那样，把罪责推到那个把他拖进罗网的不幸的人身上。她不是什么不幸的人，而是一个没有灵魂的蝴蝶般的女人，在她那里没有是非的分辨。他后来发现，倘若不是他自己还顾体面，坚持婚姻之约的绝不会是她；她是否曾打算受它的约束，他也说不清。她对一切道德律那种轻松、天真的独立，对这个青年人是一场启示，镇得他生命都停了；在悲惨、憎恶与恐怖当中，几乎叫他生出敬畏。没有灵魂，没有心肝，没有羞耻，没有「人该比这更好」的自觉——她就是这样一个东西。腐败文明与野蛮自由的一切恶质，仿佛都混进了她的血液：一半是旧世界最坏的一半，一半是新世界最粗野狂放的一半。
-
-===Original===
-
-She had been a captivating wonder to the young Englishman, accustomed to all the domestic bonds and decorums, when he saw her first, a fresh wildflower, as he thought, with the purity as well as the savagery of primitive nature. But afterwards it seemed an uncertain matter whether she had ever known what purity was, or whether those links which bound him to her had not bound other men even before his day. She had flung in his face those marriage lines which women of the lower classes generally hold in such reverence, and had laughed and assured him that they were so much waste paper, and that as she did not mean to be bound by them, neither need he; and then she had disappeared, and for years he had not known that she existed. The awful discovery that she was in the neighbourhood of his friends, and that he himself might by chance meet her any moment on the common road, had turned him to stone. Lizzie Hampson had been her maid during the brief period in which she was his wife, and had loved and clung to her, the subject of a fascination not uncommon between women, after every other trace of that episode in her life had passed away. Dick Cavendish had not for years thought of that miserable episode in his until he had by chance recognised Lizzie at Underwood. He had even lent himself with no serious purpose, yet with a light heart, to that scheme of his family and friends about the nice girl who was to convert him into a steady member of society. No doubt the moment it had become serious he must have felt himself brought face to face with the burdens and hindrances of his previous career, even had he not seen Lizzie Hampson. This reminder of what had been, however, came at the exact crisis when Chatty Warrender had (as his errant imagination always pictured her) pushed open lightly the door of his heart and walked in with the bowl of roses in her hands: and hence all the tumults and storms which had suddenly seized again upon a life almost forgetful of any cause for these tempests. He knew what he ought to have done then. He ought to have flown from Chatty and every other “nice girl,” as indeed he had done at once, to do him justice. But who could have foreseen that meeting in London, who provided against the necessity of “paying a little attention” to the mother and sister of his friend? And now here was this invitation, which meant﻿—what did it mean?
-
-===Chinese===
-
-初见时，这个年轻英国人——惯于一切家宅的束缚与礼法——只当她是一大奇观，一枝野花，带着原始自然的纯真与狂野。可后来，她是否懂得纯真为何物，成了说不准的事；那些把他系在她身上的链环，在他之前是否没有系过别的男人，也说不准了。她曾把那张婚书摔在他脸上——下等女人素来奉为神物的一张纸——笑着向他担保：那不过一堆废纸；她既不打算受它拘束，他也不必；随后她就不见了，一连多年，他不知道世上还有她这个人。那桩可怕的发现——她就在他朋友们的左近，他自己随时可能在公共道路上撞见她——把他变成了石头。莉齐·汉普森，曾在她做他妻子那一小段日子里当她的女仆，爱她、黏她——女人之间那种并不罕见的痴迷——在那段插曲的其他一切痕迹都消尽之后，仍旧追随着她。迪克·卡文迪什多年不再想他自己生活里那段可怜的插曲，直到在恩德伍德偶然认出莉齐。他甚至半真半假、却也心情轻松地，顺着家人朋友那套「好姑娘」的计议行事——那要把他改造成社会上一个稳当成员的计议。毫无疑问，这事一旦当真，即便他没有见到莉齐·汉普森，也必已感到自己撞上了前半生留下的重负与障碍。然而这「既往」的提醒，偏偏落在那样一个危机上：查蒂·沃伦德（他那一向走岔的想象，永远这样描画她）轻轻推开他心扉的门，捧着一捧玫瑰走了进来：于是，那些几乎已忘了自己曾为何起风暴的生命，骤然又被一场场风暴攣住了。他知道自己当时该怎么办。他应该躲开查蒂和一切别的「好姑娘」——说句公道话，他当时立刻这样做了。可谁料得到伦敦那场相遇，谁防得住「对朋友的母亲和妹妹稍尽殷勤」的必要呢？而如今又来了这份邀请——它意味着——它意味着什么？
-
-===Original===
-
-It meant at least that Mrs. Warrender did not object to the continuance of that intercourse, that perhaps Chatty herself﻿—perhaps Chatty﻿—His pulses had been beating hotly enough before: but when this thought came, the mingling of a delicious sort of intoxicating pleasure with the misery was more than he could bear. When he got home to his rooms he opened the despatch box which had accompanied him through all his wanderings, and which, he suddenly recollected, should “anything happen to him,” held all the indications of a secret in his life without any explanation of it, and went over its contents. He was interrupted in the midst of this by a chance and inopportune visitor, no less than a younger brother, who pulled the papers about, and cried, “Hallo, what’s this?” with the unjustifiable freedom of a near relation, bringing Dick’s heart into his mouth, and furnishing him with a dreadful example of what might be, were a touch of more authority laid upon those scattered debris of his life. A young brother could be sent away, or otherwise disposed of, but there might come those who could not be sent away. When he was alone again, he found the few papers connected with his secret amid many others of no consequence, and it gave Dick a curious thrill, half of amusement, to think of the spring of astonished interest with which some problematical person who might examine these papers after his death would come upon this little trace of something so different from the tame relics of every day. There was the letter which she had left behind her setting him free, as the lawless creature intended; there was the marriage certificate and some little jumble of mementos which somehow, without any will of his, had got associated with the more important papers. Dick looked over the bundle as if through the eyes of that man who would go through them after his death, finding out this appalling mystery. The man would be delighted, though it might not be a pleasant discovery﻿—it might (Dick went on imagining to himself) throw a horrible doubt, as old What’s-his-name said, upon the standing of his widow, upon the rights of his child﻿—but the man who found it would be delighted. It would come so unexpectedly amid all these uninteresting letters and records of expenditure.
-
-===Chinese===
-
-它至少意味着，沃伦德太太不反对这段来往的继续；也许查蒂自己——也许查蒂——他的脉搏本就跳得够热；可这个念头一来，那甜得醉人的欢喜同悲苦拌在一起，他受不住了。回到寓所，他打开那只随他走遍各地的公文匣——他忽然想起，「万一他出了什么事」，那里面装着一桩人生秘密的全部线索，却无半句解释——把里面的东西检点了一遍。正查到一半，来了一位不巧的不速之客——竟是一位胞弟，把那些纸拖来拖去，喊：「嗬，这是什么？」凭着近亲那份没道理的自由，吓得迪克心都到了嗓子眼；也给了他一个可怕的示范：倘若更有一点权柄的手，落在这些散乱的生活残骸上，会怎样。弟弟可以打发走，可以另行处置；可打发不走的人，也许有一天会来。等他重新独处，他在许多无关紧要的纸件中间，找出了同那桩秘密相连的几页；迪克带着一种古怪的、半是好笑的战栗想：将来那个说不定的什么人，在他死后翻检这些文件，撞见这一点与日常乏味的遗物全然异趣的小小痕迹时，那副惊讶的热劲该有多大。这里有她走时留下的那封信——照那个无法无天的造物的本意，就此放他自由；有那张结婚证书；还有一小堆不知怎么、并非出于他本意、同那些要紧文件裹挟在一起的纪念物。迪克翻着这一小包，仿佛借着那个死后要翻检它们的人的眼睛：那个人将发现这桩骇人的秘密。那人会大喜过望，虽然这发现未必叫人愉快——它也许（迪克接着想象）会像某老先生说的那样，给他的遗孀的名分、给他孩子的权利投下可怕的疑问——可发现它的人会大喜过望。在这一切索然无味的信件和账目中间，它来得这样突然。
-
-===Original===
-
-It would brighten them up with the zest of a story, of a discovery; it would add an interest to all the lawyer’s investigations into his estate. All the men about would meet and shake their heads over it, putting two and two together, making out what it meant. Probably they would advertise cautiously (which was what Dick himself, as a budding lawyer, would recommend in the circumstances) for *her*, poor creature, sure to be dead and buried long before that. They would consult together whether it was necessary to inform poor Mrs. Cavendish until they had something more definite to say. Dick, looking down the vale of years, saw, or thought he saw, with a curious quiver of his heart between pleasure and pity, Chatty in a widow’s cap, shedding tears at the sound of his name, absolutely obtuse and incapable of understanding how any dishonour could have come to her by him. They would think her stupid, Dick believed, with a tear stealing to the corner of his eye. Yes, she would be blank with a holy stupidity, God bless her, idiotic, if you like, my fine gentleman, in that﻿—not capable of understanding dishonour. It was with a sort of grim pleasure that he got up after this and lighted a candle, which shone strangely yellow and smoky in the clear September sunshine. “I’ll balk them,” he said to himself, with fierce satisfaction, as if those respectable imaginary executors of his had been ill-natured gossips bent on exposing him. And he burnt the papers one by one at his candle, watching the last fibre of each fade away in redness and then in blackness, disappearing into nothing.
-And then he packed his portmanteau and went down to Highcombe. There are some people who will think this inconceivable, but then these good persons perhaps have never had a strong overpowering inclination to fight against, never been pressed and even menaced by an urgent adviser, never recognised that necessity of doing one thing which seems to throw the troubled mind into the arms of the other. And then below all these contentions Dick had a stubborn, strong determination to conduct this matter his own way. He had decided in his mind that it was the best way. If there had been any latent doubt on the subject before he consulted his old friend, that had been dissipated by the interview and by all the old gentleman’s cogent reasoning on the other side.
-
-===Chinese===
-
-它会用一桩故事、一场发现的味道，把这一切照亮；它会给他律师清点遗产的差事平添一分趣味。周遭的先生们会聚在一起，为它摇头，二加二地凑，揣出它的意思。多半，他们会谨慎地登报（这正是迪克自己，作为一个初出茅庐的律师，在此情形下要劝的）——找她，那可怜的人，到那时早就死了埋了。他们会合议：在拿到更确实的话之前，要不要知会可怜的卡文迪什太太。迪克顺着岁月的谷望下去，看见——或自以为看见——查蒂戴着一顶寡妇帽，一听到他的名字就落泪，全然懵懂，全然不能理解他怎么可能给她带来任何污点。他们准会觉得她蠢，迪克相信，一滴泪悄悄爬上他的眼角。是，她会一片空白，一种神圣的愚蠢——上帝保佑她——您要这么说，愚蠢也好，我的好先生——在那上头，她不懂什么叫污点。带着一股冷冷的快意，他起身点起一支蜡烛——在九月明净的日光里，那烛光黄得出奇、冒着烟。「我叫你们落空。」他自语道，一阵凶狠的满足，仿佛他那些体面的、想象中的遗嘱执行人，真是一伙存心揭他的恶意长舌。他把那些纸一张一张凑到烛上烧了，看每一张的最后一线纤维烧成红、再烧成黑，化为乌有。
-
-随后他收拾行装，去了海科姆。有人会觉得这不可思议；不过这些好人多半从未有过一股压倒一切的强烈倾向要与之搏斗，从未被一位急切的进言者逼迫过、乃至威吓过，也从未体验过那种「必得做某事」的必要——它偏偏把乱了的心推入另一件事的怀抱。何况这一切争斗底下，迪克还有一股倔强的决心：这件事要照他自己的路子办。他心里已经定了：那是最好的路子。倘若请教老友之前他心里还存着一丝疑影，那场会面和老先生向反面的种种雄辩，已把它烧了个干净。
-
-===Original===
-
-Dick felt that he had taken the bit in his teeth and would be guided by no man. It *was* the best way, there was no risk in it, no wrong in it﻿—certainly no wrong. He had not dealt even harshly with that wretched creature. He knew that he had been kind, that he had tried every way to reclaim her, and she had freed him from every law, human or divine. He could get a divorce anywhere, that he knew; and after all a divorce was but the legal affirmation of that severance which had been made by nature, ay, and by God. Even the pure law of Christianity permitted it for that one cause. Therefore there was no wrong. And to spare publicity was merciful, merciful to her as well as to himself.
-Thus he reasoned, growing more certain on each repetition, and packed his portmanteau. But yet he did not take Mrs. Warrender’s invitation in all its fullness. There was a little salve for any possible prick of conscience in this. Instead of from Monday to Saturday, as she said, he kept to the original proposal and went from Saturday to Monday. There was something in that; it was a self-denial, a self-restraint﻿—he felt that it was something to the other side of the account.
-The Eustace Thynnes were still at Highcombe when he arrived, and Mrs. Warrender had a little foretaste of the gratification which she proposed to herself in announcing to Minnie at some future period the name of her brother-in-law, in perceiving how deeply Minnie was impressed by the visitor, and the evident but very delicately indicated devotion with which he regarded Chatty, a thing which took the young married lady altogether by surprise and gave her much thought. As for Chatty herself, it was with the sensation of one reluctantly awaked out of a dream, that she suffered herself once more to glide into the brighter life which seemed to come and go with Cavendish, an attendant atmosphere. The dream, indeed, had not been happy, but there had been a dim and not unsweet tranquillity in it﻿—a calm which was congenial to Chatty’s nature. Besides that she was still young enough to feel a luxury in that soft languor of disappointment and failure against which she had never rebelled, which she had accepted as her lot. Was it possible that it was not to be her lot after all? Was there something before her brighter, more beautiful, after all?
-
-===Chinese===
-
-迪克觉得自己咬紧了嚼子，谁也缰不住他。那就是最好的路子，里面没有风险，没有错处——断然没有错处。他待那个可怜的造物，连苛刻都谈不上。他知道自己是宽厚的，想尽法子挽救过她；而她把他从一切法律——人的和神的——底下都释放了。离婚，他哪儿都办得来，这他知道；说到底，离婚不过是把那道由天性、是啊、由上帝亲手划开的分离，再由法律追认一遍罢了。连基督教纯净的律法，也为着那一个缘由容许它。所以没有错处。而避开声张，是仁慈——于她于己，都是仁慈。
-
-他这样推论着，一遍比一遍笃定，一面收拾行装。可沃伦德太太的邀请，他没有照单全收。这一点，给他良心可能有的刺，抹了一点膏。照她说的，那该是星期一到星期六；他守着原先的提议，只从星期六待到星期一。这里头有点讲究：这是一次克己，一次自抑——他觉得，这算记在另一头账上的一笔。
-
-他到的时候，尤斯塔斯·锡恩夫妇还在海科姆；沃伦德太太预先尝到了一点她给自己预备的甜头——来日某时，向明妮宣布她小叔子的名字——因为她眼看明妮被这位来客震动得多深，又看出他对查蒂那份虽含而不露、却分明可见的倾心；这叫这位年轻已婚夫人吃了一惊，也添了许多思量。至于查蒂自己，她让自己再一次滑进那道仿佛随卡文迪什来来去去、如同一团随行气流的、更亮的生活里去时，那感觉，像一个人不情愿地从梦里被唤醒。这场梦其实并不快乐，可梦里有种蒙蒙的、并非不甜的安宁——一种同查蒂的天性相宜的静。何况她还年轻，年轻得还能在那份失意与落空的软软的倦怠里觉出一种奢侈——这份倦怠她从没抗拒过，她把它当成了自己的命。难道说，它到底不该是她的命？难道前面到底还有更亮、更美的什么？
-
-===Original===
-
-not an agitated happiness, more excitement than bliss, like that of Theo, not the sort of copartnery of superior natures laying down the law to all surroundings, like Minnie and her Eustace: but something much more lovely, the true ideal, that which poetry was full of﻿—was it possible that to herself, Chatty, the simplest and youngest (she was older than Theo it was true, but that did not seem to count somehow now that Theo was a man and married), this beautiful lot was to come? She was very shy to accept the thought, holding back with a gentle modesty, trying not to see how Dick’s thoughts and looks turned to her﻿—an attitude that was perfect in its conformity with her nature and looks, and filled Dick with tender admiration mingled with a little alarm, such as he had not heretofore felt, but which touched Minnie with astonishment and indignation. “She can’t be going to refuse Mr. Cavendish,” she said afterwards to the partner of all her thoughts. “It would be very surprising,” said Eustace. “Oh, it must not be allowed for a moment,” Minnie cried.
-On the first evening, which was Saturday, Lady Markland and Theo came to dinner: she very sweet, and friendly and gracious to everyone, he full of cloudy bliss, with all his nerves on the surface, ready to be wounded by any chance touch. The differing characteristics of the family thus assembled together might have given an observer much amusement, so full was each of his and her special little circle of wishes and interests: but time does not permit us to linger upon that little society. Lady Markland attached herself most to the mother, with a curious fellow-feeling which touched yet alarmed Mrs. Warrender. “I am more on your level than on theirs,” she whispered. “My dear, that is nonsense, Minnie is as old as you are,” Mrs. Warrender said. But then Minnie had never been anything but a young lady until she married Eustace, and Lady Markland﻿—ah, nothing could alter the fact that Lady Markland had already lived a life with which Theo had nothing to do. In the midst of this family party Chatty and her affairs were a little thrown into the background. She fulfilled all the modest little offices of the young lady of the house, made the tea and served it sweetly, brought her mother’s work and footstool, did everything that was wanted.
-
-===Chinese===
-
-不是西奥那种激荡的幸福、兴奋多于安乐；也不是明妮同她的尤斯塔斯那种高等人联手、向周遭一切下法令的合伙制：而是可爱得多的东西，真正的理想，诗歌里写满了的东西——难道说，这美好的命，会落到她自己、查蒂、这家里最单纯最年幼的一个（她其实比西奥大，这是真的；可如今西奥做了男子汉、成了亲，这一条不知怎么就不作数了）头上来？她怯生生不敢领受这个念头，带着一份温柔的谦逊往后缩，竭力不去看迪克的思想和目光怎样转向她——这姿态同她的天性容貌再合契不过，叫迪克满心温柔的赞叹，又掺一点他前所未感的惊惶；而落在明妮眼里，则是惊讶与义愤。「她总不至于要回绝卡文迪什先生吧。」事后她对她那位事事同谋的伴侣说。「那可就出奇了。」尤斯塔斯说。「哦，一刻也不许它发生。」明妮喊道。
-
-头一晚，是个星期六，马克兰夫人和西奥来赴宴：她非常甜，对谁都友好亲切；他满心云雾般的至乐，神经全浮在表皮上，随人一碰就伤。这一家子聚在一处的种种互异脾性，原可以叫旁观者大大的取乐——人人都满怀各自那一小圈愿望与兴味：只是时光不许我们对这个小社会多作流连。马克兰夫人最贴着那位母亲，带着一种古怪的同病之感，叫沃伦德太太又感动又不安。「我同您是一辈的，同他们不是。」她悄声说。「亲爱的，那是胡说；明妮同你同岁。」沃伦德太太说。可是，明妮在嫁给尤斯塔斯之前，从来只是一个小姐；而马克兰夫人——唉，什么都改不了这个事实：她已经过过一段同西奥全不相干的人生。这家人的聚谈中间，查蒂和她的事便稍被推到了后景。她尽着宅中小姐那份本分的、小小职分：沏茶，甜甜地奉上；取来母亲的针线和小脚凳；要做的一概做。
-
-===Original===
-
-Dick could not talk to her much, indeed talking was not Chatty’s strong point; but he followed her about with his eyes, and took the advantage of all her simple ministrations, in which she shone much more than in talk.
-But the Sunday morning was the best. The Rev. Eustace took the duty by special request of the vicar in the chief church of Highcombe, and Dick went with the mother and daughter to a humble little old church standing a little out of the town, with its little enclosure round it full of those rural graves where one cannot help thinking the inmates must sleep sounder than anywhere else. Here, as it was very near, they were in the habit of attending, and Chatty, though she was not a great musician, played the organ, as so many young ladies in country places do. When the little green curtain that veiled the organ loft was drawn aside for a moment Dick had a glimpse of her, looking out her music before she began, with a chubby-faced boy who was to “blow” for her at her hand: and this foolish lover thought of Luca della Robbia’s friezes, and the white vision of Florentine singers and players on the lute. The puffy-cheeked boy was just like one of those sturdy Tuscan urchins, but the maiden was of finer ware, like a madonna. So Dick thought: although Chatty had never called forth such fine imaginations before. They all walked home together very peacefully in a tender quiet, which lasted until the Eustace Thynnes came back with their remarks upon everybody. And in the afternoon Dick told Mrs. Warrender that he must go over and see Wilberforce at Underwood. There were various things he had to talk to Wilberforce about, and he would be back to dinner, which was late on Sunday to leave time for the evening churchgoing. Chatty had her Sunday-school, so it was as well for him to go. He set out walking, having first engaged the people at the Plough Inn to send a dogcart to bring him back. It was a very quiet unexciting road, rather dusty, with here and there a break through the fields. His mind was full of a hundred things to think of; his business was not with Wilberforce, but with Lizzie Hampson, whom he must see, and ask﻿—what was he to ask? He could scarcely make out to himself. But she was the sole custodian of this secret, and he must know how she could be silenced, or if it would be necessary to silence her, to keep her from interfering.
-
-===Chinese===
-
-迪克同她谈不到多少话——谈话本不是查蒂的强项；可他一路用眼睛追着她，尽情领受她那一切朴素的供奉，在这些事上，她比在言谈里光彩得多。
-
-而最好的，是那个星期天的早晨。应海科姆大教堂牧师的特请，可敬的尤斯塔斯在那边代掌了礼拜；迪克随母女俩去了城外不远处一所简朴的小老教堂——教堂围着一圈小小的坟园，满是这样乡野的坟茔，叫人不由得想：长眠在那里面的人，必定睡得比哪里都沉。因为离家近，她们惯来这儿做礼拜；查蒂虽算不得什么音乐家，也像乡下许多小姐一样，兼着弹管风琴。遮着琴楼的绿色小帘掀开一瞬，迪克瞥见了她：正低头理谱，身旁站着一个胖脸蛋的男孩，替她「鼓风」——这个痴心的恋人想起了卢卡·德拉·罗比亚的浮雕，想起佛罗伦萨那些白袍的歌者与鲁特琴师。那鼓着腮帮的男孩，活脱一个壮实的托斯卡纳小顽童；可那少女是更细的瓷，像一位圣母。迪克这样想——虽然查蒂从不曾引出过这样雅丽的想象。散了礼拜，大家一同安安静静往家走，一路那种柔柔的静，直到尤斯塔斯夫妇带着他们对每个人的评语回来才算完。午后，迪克对沃伦德太太说，他得去一趟恩德伍德看威尔伯福斯。有几样事要同威尔伯福斯谈，赶晚饭前回得来——星期天的晚饭开得晚，好留出晚礼拜的工夫。查蒂要教主日学，他正好去。他步行出发，先同犁沟客栈的人讲好，叫他们派辆双轮马车接他回来。一路安静，毫无景致，尘土不小，间或从田间穿过。他心里塞满一百件事；他的正事不在威尔伯福斯那儿，而在莉齐·汉普森身上——他必须见她，问她——问什么呢？他自己也理不清。可她是这桩秘密唯一的看守人；他必须弄明白，怎样才能叫她缄口，或者，是否必须叫她缄口，好拦住她插手。
-
-===Original===
-
-The walk, though it was six long miles, was not long enough for him to decide what he should say. He went round the longest way, passing the Elms in order to see if the house was still empty, with a chill terror in his heart of seeing some trace of those inhabitants whose presence had been an insult to him. But all was shut up, cold and silent; he knew that they were gone, and yet it was a relief to him when he saw with his eyes that this was so. Then he paused and looked down the little path opening by a rustic gate into the wood, which led to the Warren. It was a footpath free to the villagers, and he saw one or two people at long intervals passing along, for the road led by the farther side of the pond and was a favourite Sunday walk. Dick thought he would like to see what changes Warrender had made and also the spot where he had seen Chatty if not for the first time, yet the first time with the vision which identified her among all women. He went along, lingering to note the trees that had been cut down and the improvements made, and his mind had so completely abandoned its former course of thought for another, that when Lizzie Hampson came out of the little wood, and met him, he started as if he had not known she was here. There was nobody else in sight, and he had time enough as she approached him to recover the former thread of his musings. She did not recognise him until they were close to each other: then she showed the same reluctance to speak to him which she had done before, and after a hasty glance round as if looking for a way of escape, cast down her eyes and head evidently with the intention of hurrying past as if she had not seen him. He saw through the momentary conflict of thought, and kept his eyes upon her. “I am glad that I have met you,” he said; “I wanted to see you,” standing in front of her so that she could not escape.
-“But I don’t want to see you, sir,” Lizzie said, respectfully enough.
-“That may be: but still﻿—I have some questions to ask you. Will you come with me towards the house? We shall be less interrupted there.”
-“If I must, I’d rather hear you here, sir,” said Lizzie. “I won’t have the folks say that I talk with a gentleman in out-of-the-way places. It’s better on the common road.”
-“As you please,” said Dick. “You know what the subject is. I want to know﻿—”
-“What, sir? You said as I was to let you know when trouble came.
-
-===Chinese===
-
-这条路足有六英里长，可走到头也没够他把要说的话定下来。他绕了最长的一条道，特为经过榆庄，看看那宅子是否还空着——心头带着一股寒凛的恐怖，怕撞见那些住户的什么痕迹；他们的存在于他曾是一场侮辱。可一切关得严严的，冷而无声；他早知道他们走了，可亲眼看见果然如此，才松了口气。随后他停下来，望向那条从一道柴门开进树林、通往沃伦庄的小径。那是村民共用的步道；他望见隔老远有零星一两个人走过——这条路绕到池子的远侧，是星期天散步的心爱去处。迪克想去看一看沃伦德做了哪些改动，也想看看那处他见到查蒂的地方——即便不算初见，也是头一回带着那种使她有别于天下所有女人的眼光相见的地方。他一路走去，流连着辨认砍掉的树和种种改良；他的心思这样整个掉了个头，以致莉齐·汉普森从那小树林里出来、同他迎面遇上时，他竟一惊，仿佛不知道她在这一带。四下再无别人；趁她走近，他有的是工夫把先前那缕思路接回去。直到两人快碰上，她才认出他：随即她露出的，是同上回一样的不愿搭理；匆匆环顾一眼，像找退路，然后垂下眼、垂下头，分明打定了主意要匆匆走过，只当没看见。他看穿了她那一瞬的心思交战，眼睛盯住她。「碰见你正好，」他说，「我正要找你。」他立到她面前，叫她走不脱。
-
-「可我不想见您，先生。」莉齐说，倒还恭恭敬敬。
-
-「也许；可我有几句话要问你。往宅子那边走一段好么？那边少受人打搅。」
-
-「要是非说不可，我宁可就在这儿听，先生。」莉齐说，「我不叫人说闲话，说我同一位先生在僻静地方讲话。大路上好。」
-
-「随你。」迪克说，「你知道我要谈什么。我要知道——」
-
-「知道什么，先生？您说过的，等遭了难，叫我知会您。
-
-===Original===
-
-Now no trouble’s come, and there’s no need, nor ever will be. She would never take help from you.”
-“Why? She has done me harm enough,” he said.
-“She never says anything different. She will never take help from you. She will never hear of you, nor you of her. Never, never. Consider her as if she were dead, sir﻿—that’s all her desire.”
-“I might have done that before I saw you. But now﻿—”
-“You don’t mean,” said Lizzie, with a sudden eager gleam of curiosity, “that you﻿—that after all that’s come and gone﻿—?” The look that passed over his face, a flush of indignation, a slight shudder of disgust, gave her the answer to her unspoken question. She drew herself together again, quickly, suddenly catching her breath. “I can’t think,” she said, “what questions there can be.”
-“There is this,” he said: “I had almost forgotten her existence﻿—till I saw you: but now that is not possible. Look here, I may have to try and get a divorce﻿—you know what that means﻿—out there, not here: and she must have warning. Will you let her know?”
-The girl started a little, the word frightened her. “Oh, sir,” she cried, “you wouldn’t punish her, you wouldn’t put her in prison or that? Oh, don’t, sir. She would die﻿—and you know she’s not fit to die.”
-“You mistake,” said Dick; “there is no question of punishment, only to be free of each other﻿—as if indeed, as you say, she were dead to me.”
-“And so she is,” cried Lizzie earnestly. “She never will have her name named to you, that’s what she says, never if she should be ever so﻿—She’s given you your freedom as she’s taken hers, and never, never shall you hear word of her more: that is what she says.”
-“Yet she is in England, for all she says.”
-“Did she ever pass you her word not to come to England? But I don’t say as she’s in England now. Oh, it was an ill wind, sir,” cried Lizzie with vehemence, “that brought you here!”
-“It may be so,” Dick said, with a gravity that went beyond any conscious intention of regret he had. “There is but one thing now, and that is that I must be free. Let her know that I must take proceedings for divorce. I have no way of reaching her but through you.”
-“Sir, there is somebody coming,” said Lizzie; “pass on as if you had been asking me the way. I’ll let her know. I’ll never open my lips to you more nor to anyone, about her, but I’ll do what you say.
-
-===Chinese===
-
-如今难没遭，用不着了，往后也用不着。她永远不会受您的接济。」
-
-「为什么？她害我害得够多了。」他说。
-
-「她说的话从没两样。她永远不会受您的接济。她永远不听人提起您，您也永远听不见她。永远，永远。您只当她死了，先生——这就是她唯一的心愿。」
-
-「见到你之前，我本可以当她死了。可如今——」
-
-「您总不至于说，」莉齐突然闪出一星热切的好奇，「您——经过了这一切之后，还——？」他脸上掠过的那一层神色——一团愤然的红，一丝憎恶的颤——替他回答了她没出口的问话。她赶快把自己收拢，猛地屏住一口气。「我想不出，」她说，「还能有什么可问的。」
-
-「有这个。」他说，「她的存在，我几乎忘了——直到见着你：可如今忘不成了。听着，我也许要设法办离婚——你知道那是什么意思——在那边办，不在本地；她必须预先得到通知。你肯转告她么？」
-
-姑娘一惊，这个词吓着了她。「哦，先生，」她喊道，「您不会惩治她的，您不会把她下狱、或怎么的吧？哦，别，先生。她会死的——您知道，她这样子死不得。」
-
-「你误会了。」迪克说，「谈不上惩治，只是彼此了断——真的就像你说的，她于我如同已死。」
-
-「她本来就是死的呀。」莉齐急切地喊，「她永远不会让人向您提她的名字，她说的，哪怕她落到再怎么样——她放您自由，同她自己取得自由一样；您永远、永远不会再听到她一个字：这是她说的。」
-
-「可她人在英国，任她说什么。」
-
-「她几时答应过您不来英国？可我也没说她如今在英国。哦，先生，」莉齐激烈地喊，「把您引到这儿来的，是一阵邪风！」
-
-「也许是。」迪克说，那份凝重，超出他自己有意的惋惜。「如今只剩一件事：我必须得到自由。告诉她，我必须提起离婚的诉讼。我够到她，只有通过你。」
-
-「先生，有人来了。」莉齐说，「照常走下去，就当您在向我问路。我会告诉她。往后她的事，我对您、对任何人，一个字也不会再吐；可您吩咐的，我照办。
-
-===Original===
-
-That’s the way to the house,” she added, turning, pointing out the path that led away from the side of the pond towards the Warren. He followed the indication without another word, and in a minute stood in the peaceful shadow of the deserted house. It came upon him chill, but wholesome, life reviving after the agitation of that brief encounter. Divorce﻿—it was a bad word to breathe in such an honest place﻿—a bad blasphemous word, worse than an oath. He had not meant to say it, nor thought of it before this meeting: but now he seemed to be pledged to this step involuntarily, unwillingly; was it by some good angel, something that was working in Chatty’s interests and for her sweet sake?
-
-===Chinese===
-
-去宅子是那条路。」她转过身，指着从池边通向沃伦庄的那条小道补了一句。他依言前行，不再多说一句；一分钟后，已立在那一带无人宅子的安宁的荫翳里。一阵寒意罩上他，却是有益的寒意：那场短促交锋的激动过后，生命复苏了。离婚——在这样一个清白的地方，这是个说出来都腌臜的词——一个亵渎的坏词，比咒骂还坏。他本没有打算说它，这次会面之前也从未想过它；可如今，他仿佛身不由己、心不由己地，对这一步许下了信诺；许下它的是不是哪一位善天使——某种在查蒂的利益里运转、为了她那份甜美运转的力量？
-
-## XLI / 第四十一章
-===Original===
-
-Dick went back to town on the Monday, having taken no decisive step, nor said any decisive words. All that he had done was to make it apparent that the matter was not to end there, as had seemed likely when they parted in London. Chatty now saw that it was not to be so. The thing was not to drop into the mere blank of unfulfilledness, but was to be brought to her decision, to yea or nay. This conviction, and the company of Dick in a relation which could not but be new, since it was no longer accidental, but of the utmost gravity in her life, gave a new turn altogether to her existence. The change in her was too subtle for the general eye. Even Minnie, sharp as she was, could make nothing more of it than that Chatty was “more alive looking,” a conclusion which, like most things nowadays, she declared to come from Eustace. Mrs. Warrender entered with more sympathy into her daughter’s life, veiled not so much by intention as by instinctive modesty and reserve from her as from all others: but even she did not know what was in Chatty’s mind, the slow rising of an intense light which illuminated her as the sun lights up a fertile plain﻿—the low land drinking in every ray, unconscious of shadow﻿—making few dramatic effects, but receiving the radiance at every point. Chatty herself felt like that low-lying land. The new life suffused her altogether, drawing forth few reflections, but flooding the surface of her being, and warming her nature through and through. It was to be hers, then﻿—not as Minnie, not as Theo had it﻿—but like Shakespeare, like poetry, like that which maidens dream.
-Dick went back to town. When he had gone to his old friend for advice his mind had revolted against that advice and determined upon his own way; but the short interview with Lizzie Hampson had changed everything. He had not meant to speak to her on the subject; and what did it matter though he had spoken to her for a twelvemonth? She could not have understood him or his desire. She thought he meant to punish the poor, lost creature, perhaps to put her in prison. The word divorce had terrified her. And yet he now felt as if he had committed himself to that procedure, and it must be carried out. Yet a strange reluctance to take the first steps retarded him. Even to an unknown advocate in the far West a man is reluctant to allow that his name has been dishonoured.
-
-===Chinese===
-
-迪克星期一回城去了，没有走决定性的一步，也没有说决定性的话。他所做成的，只是表明这件事不会在伦敦分别时看来的那样就此了结。查蒂如今看出不会那样了。这件事不会掉进那个未偿的空白，而是要送到她面前裁夺，是也不是，不是也是。这个认知，加上迪克处于一种必新的关系里的陪伴——它不再是偶然，而是她生命里顶要紧的事——给她的存在整个换了一个走向。她的变化太微细，逃不过常人的眼，也入不了常人的眼。连明妮那样眼尖，也只看得出查蒂「气色活泛些了」——这个结论，同如今多数事情一样，她声明得自尤斯塔斯。沃伦德太太以更多的同情走进女儿的生活——那份深藏，与其说出于有意，不如说出于天生的羞怯与自敛，对她同对旁人一样；可连她也不知道查蒂心里在想什么：一道强烈的光正缓缓升起，照亮她，像太阳照亮一片沃野——低地饮尽每一线光，不知阴影为何物——少有戏剧性的效果，却在每一点上领受着光焰。查蒂自己就像那片低地。新的生命漫过她的全身，引不出多少反思，却淹没了她存在的表层，把她的天性内外烘透。那么，这要归她了——不像明妮那样有，不像西奥那样有——而是像莎士比亚、像诗、像少女们梦想的那样。
-
-迪克回城去了。他去向老友求教时，心里抗拒那番忠告，拿定了自己的路子；可同莉齐·汉普森那一席短谈，把一切都改变了。他本无意同她谈这个题目；可同她谈上十二个月又有什么两样？她理解不了他，也理解不了他的想望。她以为他要惩治那个可怜的、堕落的人，说不定要把她下狱。离婚那个词把她吓坏了。可如今他却觉得自己既然已对那道程序许了诺，就必须办到底。然而一种古怪的不情愿，拖住了他的第一步。哪怕面对远西一位素不相识的律师，人也不愿承认自己的名声受过辱。
-
-===Original===
-
-The publicity of an investigation before a tribunal, even when three or four thousand miles away, is horrible to think of﻿—although less horrible than had the wrong and misery taken place nearer home. But after six years, and over a great ocean and the greater part of a continent, how futile it seemed to stir up all those long-settled sediments again! He wrote and rewrote a letter to a lawyer whose name he remembered, to whom he had done one or two slight services, in the distant State which was the scene of his brief and miserable story. But he had not yet satisfied himself with this letter when there occurred an interruption which put everything of the kind out of his thoughts.
-This was the receipt of a communication in black borders so portentous that Dick, always alive to the comic side of everything, was moved for the moment to a profane laugh. “No mourning could ever be so deep as this looks,” he said to himself, and opened the gloomy missive with little thought. It could, he believed, only convey to him information of the death of someone whom he knew little, and for whom he cared less. But the first glance effectually changed his aspect. His face grew colourless, the paper fell out of his hands. “Good God!” he said. It was no profane exclamation. What was this? a direct interposition of heaven in his behalf, a miracle such as is supposed never to happen nowadays? The first effect was to take breath and strength from him. He sat with his under jaw fallen, his face livid as if with dismay. His heart seemed to stand still; awe, as if an execution had been performed before his eyes, came over him. He felt as if he had a hand in it, as if some action of his had brought doom upon the sufferer. A cold perspiration came out on his forehead. Had he wished her death in the midst of her sins, poor, miserable woman? Had he set the powers of fate to work against her, he, arrogant in his virtue and the happiness that lay within his reach? Compunction was the first thought. It seemed to him that he had done it. Had he a right to do it, to cut off her time of repentance, to push her beyond the range of hope?
-After this, however, he picked up the letter again with trembling hands, and read it. It was from a man who described himself as the head of a circus company in Liverpool, with whom Emma Altamont had been performing.
-
-===Chinese===
-
-在一个法庭上当众受查——纵然隔着三四千里——想一想也叫人胆寒；虽说到底不如这场冤孽和苦难出在家门口那样骇人。可是事隔六年，隔着一整个大洋、大半个大陆，再去搅起那些早已沉定的积垢，何其徒劳！他给一位记得名字的律师写信，写了又改，改了又写——那人住在那片遥远的州，他那段短促而悲惨的故事发生的地方；他从前替他帮过一两回小忙。这封信还没有写到自己满意，来了一桩横的事，把这一切统统逐出了他的脑子。
-
-那是收到一封信，黑边粗重得吓人，叫迪克——他一向对万事的滑稽面最敏感——当下笑出了一声亵渎的笑。「天下的丧也深不过这一封了。」他自语着，不甚在意地拆开那封阴惨的信。他以为，它至多告诉他某位相知不深、更不挂怀的人的死讯。可第一眼就彻底变了他的脸色。他的脸失了血，信纸从手里落下去。「天哪！」他说。这不是一句妄呼。这是什么？上苍为他所作的一次直接干预，一桩人们认为如今再不会有的神迹？第一个效果，是夺走了他的呼吸和气力。他坐着，下颌垂着，脸青得像遭了大难。他的心仿佛停了；一阵敬畏袭上来，仿佛死刑在他眼前执行过了。他觉得这事有他一只手，仿佛他的某个举动给那受难者招来了末日。一层冷汗沁出他的额头。他曾盼望她死在她的罪里么，这个可怜的、悲惨的女人？他曾驱动命运的力量去对付她么——他，仗着自己的清白和唾手可得的幸福，这样倨傲？悔疚是第一个念头。他觉得自己做了这件事。他有权利做它么——斩断她悔改的时限，把她推出希望的边界之外？
-
-随后，他抖着手重新拾起信来，读。写信人自称是利物浦一个马戏班的班主，艾玛·奥塔蒙特（Emma Altamont）生前一直在他班里演出。
-
-===Original===
-
-She had died in consequence of a fall two days before. “She directed me with her last breath to write to you, to say that you would know her under another name, which she was not going to soil by naming it even on her deathbed, but that you would know. She died very penitent, and leaving her love to all friends. She was very well liked in the company, though she joined it not so very long ago. A few things that she left behind she requested you to have the choice of, if you cared for any keepsake to remember her by, and sent you her forgiveness freely, as she hoped to be forgiven by you. The funeral is to be on Sunday, at two o’clock; and I think she would have taken it kind as a mark of respect if she had thought you would come. I leave that to your own sense of what is best.”
-This was the letter which fell like a bomb into Dick’s life. It was long before he could command himself enough to understand anything but the first startling fact. She was dead. In his heart, by his thoughts, had he killed her? was it his fault? He did not go beyond this horrible idea for some long minutes. Then there suddenly seized upon him a flood of gladness, a sensation of guilty joy. God had stepped in to set the matter straight. The miracle which we all hope for, which never seems impossible in our own case, had been wrought. All lesser ways of making wrong right were unnecessary now. All was over, the pain of retrospection, the painful expedients of law, the danger of publicity, all over. The choice of her poor little leavings for a token to remember her by! Dick shuddered at the thought. To remember her by! when to forget her was all that he wished.
-It was long before he could do anything save think, in confused whirls of recollection, and painful flashes of memory, seeing before his hot eyes a hundred phantasmal scenes. But at last he roused himself to a consideration of what he ought to do. Prudence seemed to suggest an immediate journey to Liverpool, to satisfy himself personally that all was effectually winded up and concluded in this miserable account; but a dread, a repugnance, which he could not overcome, held him back.
-
-===Chinese===
-
-两天前，她坠亡了。「她咽气前叮嘱我写信给您，说您知道她另有一个名字；那名字她连临终的床也不肯玷污，不肯说出口，可您会知道的。她死得非常忏悔，把她的爱留给所有的朋友。班里的人都很喜欢她，虽然她来班上还不久。她留下的几件东西，请您先挑——倘若您愿意留一件念想纪念她——并把她对您的饶恕，全然无偿地送给您，一如她盼望蒙您饶恕。葬礼在星期日两点行；我想，她若想到您会来，会当作一份敬意、领一份情的。这个，就由您自己斟酌了。」
-
-这封信，像一颗炸弹落进迪克的生活。好半天，除了那个惊人的头一个事实，他什么都把握不住。她死了。在他的心里、在他的念头底下，是她死于他手么？是他的错么？有好几分钟，他越不出这个可怕的念头。随后，一阵欢喜的洪流茅地攣住了他，一种负罪的快乐。上帝插手进来，把这件事拨正了。我们人人盼望、而在自己的事情上永远不觉得不可能的那桩神迹，应验了。一切次要的拨乱反正之法，如今都用不着了。全都结束了——回望的痛，法律的苦计，声张的危险——全结束了。从她那些可怜的遗物里挑一件做纪念她的信物！迪克想到这个就发抖。纪念她！他一心想的，不过是忘掉她。
-
-很久，他什么都做不得，只能想——回忆打着混乱的旋，记忆闪着痛的光，滚热的眼前浮出一百幕幻景。可末了他终于振作起来，考虑自己该怎么办。审慎似乎示意他立刻赶一趟利物浦，亲眼证实这桩悲惨的账目确已收清、结死；可他克制不住的一种恐惧、一种憎恶，拉住了他。
-
-===Original===
-
-He could not take part by act or word in anything that concerned her again; not even, poor creature, in her funeral; not from any enmity or hatred to her, poor unfortunate one, but because of the horror, the instinctive shrinking, which he could not overcome. Dick determined, however, to send the man who had charge of his chambers, a man half servant, half clerk, in whom he could fully trust. It was Friday when he received the letter. He sent him down next day to Liverpool with instructions to represent him at the funeral, to offer money if necessary to defray its expenses, to let no “respect” be spared. She would have liked “respect” in this way. It would have given her pleasure to think that she was to have a fine funeral. Dick gave his man the fullest instructions. “She was connected with﻿—friends of mine,” Dick said, “who would wish everything to be respectably done, though they cannot themselves take any part.” “I understand, sir,” said the man, who put the most natural interpretation upon the strange commission, and did not believe in any fiction about Dick’s “friends.” Dick called him back when he had reached the door. “You can see the things of which this person writes, and choose some small thing without value, the smaller the better, to send as he proposes to﻿—the people she belongs to.” This seemed the last precaution of prudence to make assurance sure.
-After this, three days of tumultuous silence till the messenger came back. He came bringing a description of the funeral, a photograph of “the poor young lady,” and a little ring﻿—a ring which Dick himself had given her, so long, so long ago. The sight of these relics had an effect upon him impossible to describe. He had to keep his countenance somehow till the man had been dismissed. The photograph was taken in fancy dress, in one of the circus costumes, and was full of all manner of dreadful accessories; the stage smile, the made-up beauty, the tortured hair: but there was no difficulty in recognising it. A trembling like palsy seized upon him as he gazed at it: then he lit his taper once more, and with a prayer upon his quivering lips burnt it. The ring he twisted up in paper, and carried out with him in his hand till he reached the muddy, dark-flowing river, where he dropped it in. Thus all relics and vestiges of her, poor creature, God forgive her!
-
-===Chinese===
-
-他不能再以任何言语行动参与她相关的任何事——哪怕，可怜的人，是她的葬礼；不是出于对她的敌意或仇恨，可怜的不幸者，而是出于那份他克不胜克的恐怖、那份本能的畏缩。不过迪克决定，派那个替他照管寓所的人去——那人半仆半录事，他信得过。信到的那天是星期五。他第二天就派他下利物浦，嘱咐他代表自己出席葬礼；若钱不敷，尽管垫上；「敬意」不得省半分。她会喜欢这样的「敬意」的。想到自己将有一场体面的葬礼，她会欢喜的。迪克给了他最周全的吩咐。「她同——我的几位朋友沾点亲，」迪克说，「他们希望样样办得体面，只是自己不便出面。」「小的明白，先生。」那人说，对这桩古怪的差使作了最自然不过的解释——他并不相信什么迪克的「朋友」。那人走到门口，迪克又把他叫回来。「你可以看看信里说的那些东西，挑一件小小的、不值钱的——越小越好——照他的提议，寄给——她的家里人。」这似乎是审慎为确保万全的最后一着。
-
-此后，三天的纷乱的静默，直到信差回来。他带回一篇葬礼的描述，一张「可怜的年轻太太」的照片，还有一枚小小的戒指——很久很久以前，迪克亲手送给她的那枚。这些遗物的样子在他身上激起的效果，无从描画。他好歹撑住神色，把那人打发走。照片穿的是戏装，马戏班的一套行头，带着种种可怕的点缀：戏台式的笑，脂粉堆出来的艳，折磨出来的发式；可认出它毫无难处。他望着它，一阵麻痹般的颤抖攣住了他：随后他重新点起蜡烛，嘴唇打着颤念了一句祷词，把它烧了。戒指，他卷进纸里，攢在手里带出门去，走到那条浑浊的黑水河边，把它丢了进去。这样，她的一切遗痕——可怜的人，上帝饶恕她！
-
-===Original===
-
-were vanished and put out of sight forevermore.
-Next day Dick Cavendish, a new man, went once more to Highcombe. He was not quite the lighthearted fellow he had been. There was a little emotion about him, a liquid look in the eyes, a faint quiver about the mouth, which Chatty, when she lifted her soft eyes with a little start of surprise and consciousness to greet him, perceived at once and set down to their true cause. Ah yes, it was their true cause. Here he was, come to offer himself with a past full of the recollections we know, with a life which had been all but ruined in times gone by, to the whitest soul he had ever met with, a woman who was innocence and purity personified; who would perhaps, if she knew, shrink from him, refuse the hand which she would think a soiled one. Dick had all this in his mind, and it showed in his countenance, which was full of feeling, but feeling of which Chatty understood nothing. He found her alone by the merest chance. Everything seemed to work for him in this season of fortune. No inquisitive sister, no intrusive brother-in-law, not even the mother with her inquiring eyes was here to interrupt. The jar with the big campanulas stood in the corner; the mignonettes breathed softly an atmosphere of fragrance; her muslin work was in Chatty’s hand.
-Well, he had not a great deal to say. It had all been said by his eyes in the first moment, so that the formal words were but a repetition. The muslin work dropped after a few seconds, and Chatty’s hands were transferred to his to be caressed and kissed and whispered over. He had loved her ever since that day when she had lightly pushed open the door of the faded drawing-room at the Warren and walked in with her bowl of roses. “That was the door of my heart,” Dick said. “You had come in before I knew. I can smell the roses still, and I shall ask Theo for that bowl for a wedding present. And you, my Chatty, and you?”
-Mrs. Warrender had her little triumph that afternoon. She said, with the most delicate politeness: “I hope, Minnie, that Eustace after all will be able to tolerate his new brother-in-law.” Minnie gave her mother a look of such astonishment as proved that the fine edge of the sarcasm was lost.
-“To tolerate﻿—a Cavendish! I can’t think what you mean, mamma! Eustace is not an ignorant goose, though you seem to think so; nor am I.”
-
-===Chinese===
-
-——尽数消失，永远埋没了。
-
-第二天，迪克·卡文迪什——一个新的人——再次去了海科姆。他已不完全是从前那个轻快的人了。他身上带了一点激动，眼里一层润，唇边一丝轻颤；查蒂抬起她那双柔软的眼睛、带着一点惊讶和自觉迎接他时，一眼便看出了它们，并且归到了真正的缘由上。啊是，那正是真正的缘由。他来了，带着我们知道的满满一怀往事，带着一段从前几乎毁掉的人生，来向她求爱——向他所遇过的最洁白的灵魂，一个纯真与洁净的化身；她若得知，说不定会退缩，会回绝那只她将视为不洁的手。这一切都在迪克心里，也显在他脸上——满脸的感情，可那感情查蒂一样也不懂。他纯出偶然，撞见她独自一人。在这个走运的时节，样样都替他出力。没有多事的姐姐，没有硬闯的姐夫，连那位目光探询的母亲也不在场打搅。角落里立着那瓶大风铃草；木犀草轻轻呼吸着一团香氛；查蒂手里拿着她的细布活计。
-
-他要说的话，其实不多。第一眼，眼睛全说尽了，正式的言辞不过重复一遍。几秒钟后细布活计落了下去，查蒂的两只手转移到他的手里，被爱抚、被亲吻、被低语围拢。自那一天——她轻轻推开沃伦庄那间褪色的客厅的门、捧着一钵玫瑰走进来的那一天——他就爱她。「那就是我心扉的门。」迪克说，「我还没知觉，您已经进来了。我至今闻得见那玫瑰香；我要向西奥讨那只钵，做结婚的礼。还有您呢，我的查蒂，还有您呢？」
-
-那天下午，沃伦德太太得了她小小的一胜。她带着最精致的客气说：「我希望，明妮，尤斯塔斯到底还能容得下他这位新妹夫。」明妮朝母亲投去的那样一瞥惊愕，证明那讥讽的锋刃白磨了。
-
-「容得下——一位卡文迪什！我真不明白您什么意思，妈妈！尤斯塔斯不是只无知鹅，尽管您好像这么看；我也不是。」
-
-===Original===
-
-“I am glad your Honours are pleased,” said the ironical mother, with a laugh. Minnie stared and repeated the speech to Eustace, who was not very clear either about its meaning. But “Depend upon it, dear, your mother meant to be nasty,” he said, which was quite true.
-After this, all was commotion in the house. Dick, though he had been an uncertain lover, was very urgent now. He made a brief explanation to Mrs. Warrender that his proposal had not been made at the time they parted in London, “only because of an entanglement of early youth,” which made her look grave. “I do not inquire what you mean,” she said, “but I hope at least that it is entirely concluded.” “Entirely,” he replied with fervour; “nor am I to blame as you think, nor has it had any existence for six years. I was young then.” “Very young, poor boy!” she said with her old indulgent smile. He made the same brief explanation to Chatty, but Chatty had no understanding whatever of what the words meant and took no notice. If she thought of it at all she thought it was something about money, to her a matter of the most complete indifference. And so everything became bustle and commotion, and the preparations for the wedding were put in hand at once. The atmosphere was full of congratulations, of blushes and wreathed smiles. “Marriage is certainly contagious; when it once begins in a family, one never knows where it will stop,” the neighbours said: and some thought Mrs. Warrender much to be felicitated on getting all her young people settled; and some, much to be condoled with on losing her last girl just as she had settled down. But these last were in the minority, for to get rid of your daughters is a well understood advantage, which commends itself to the meanest capacity.
-It was arranged for the convenience of everybody that the wedding was to take place in London. Dick’s relations were legion, and to stow them away in the Dower house at Highcombe, or even to find room to give them a sandwich and a glass of wine, let alone a breakfast, after the ceremony, was impossible. Dick himself was particularly urgent about this particular, he could not have told why, whether from a foreboding of disturbance or some other incomprehensible reason. But as for disturbance, there was no possibility of that. Every evil thing that could have interfered had been exorcised and lost its power.
-
-===Chinese===
-
-「但愿二位大人满意。」爱挖苦的母亲笑着说。明妮瞪着眼，把这话学给尤斯塔斯；尤斯塔斯对它的含意也不很了了。不过「靠得住，亲爱的，你母亲是想刺人。」他说——这倒全对。
-
-此后，满宅沸沸扬扬。迪克虽做过一个犹疑的情人，如今却催得紧。他向沃伦德太太作了简短的交代：那次在伦敦分别时他之所以没有求婚，「只因早年的一段纠葛」——这话叫她神色一凛。「我不问你指什么，」她说，「可我至少希望，它已经彻底了结。」「彻底。」他热烈地答，「而且错不在我，不像您想的那样；它也已经不存在六年了。我那时年轻。」「太年轻了，可怜的孩子！」她说，带着她惯常的宽容的笑。他对查蒂也作了同样简短的交代；可那些字眼什么意思，查蒂全然不懂，也就没有理会。她若想过，也只当是钱上的什么事——于她，那是全然无关痛痒的一桩。于是样样都成了奔忙和欢腾，婚事的筹备立刻动手。空气里满是道贺，满是绯红的面颊和堆起的笑。「婚姻真会传染；一进人家，就不知道它几时才停。」邻人们说。有人想，沃伦德太太儿女个个安顿妥当，大可称贺；有人想，她刚安顿下来就折了最后的爱女，大可吊慰。可后一种居少数：把女儿嫁出去，是一桩人人皆知的便宜，再不济的头脑也领会得来。
-
-为了各方的方便，婚期定在伦敦举行。迪克的亲眷成群；把他们塞进海科姆的寡妇宅，或哪怕在礼成之后寻个地方给他们一块三明治一杯酒——更不必说一顿喜筵——都办不到。这一条，迪克本人催得格外紧；为什么，他自己说不上——是出于对搅扰的预感，还是别的什么说不清的缘由。至于搅扰，是决不可能有的。一切可能作祟的邪物，都已被祓除，失了灵。
-
-===Original===
-
-There was nothing in his way; nothing to alarm or trouble, but only general approval and the satisfaction of everybody concerned.
-
-===Chinese===
-
-再没有一样拦路的；没有可惊、可扰的，只有众口一声的赞成，和有关人人的满意。
-
-## XLII / XLII / 第四十二章
-===Original===
-
-Lizzie Hampson heard, like everybody in the village, of what was about to happen. Miss Chatty was going to be married. At first all that was known was that the bridegroom was a gentleman from London, which in those days was a description imposing to rustics. He was a gentleman who had once been visiting at the Rectory, who had been seen in the rector’s pew at church, and walking about the village, and on the road to the Warren. Many of the village gossips remembered, or thought they remembered, to have seen him, and they said to each other, with a natural enjoyment of a love story which never fails in women, that no doubt that was when “it was all made up.” It gave many of them a great deal of pleasure to think that before Miss Minnie had ever seen “that parson,” her more popular sister had also had a lover, though he hadn’t spoken till after, being mayhap a shy gentleman, as is seen often and often. He was a fair-haired gentleman and very pleasant spoken. What his name was nobody cared so much; the villagers found it more easy to recollect him by the colour of his hair than by his name. It was some time before Lizzie identified the gentleman whom Miss Chatty was about to marry. She had a small part of the trousseau to prepare, one or two morning dresses to make, a commission which made her proud and happy, and gave her honour in the sight of her friends and detractors, a thing dear to all. And then at the very last Lizzie discovered who the bridegroom was. The discovery affected her very greatly. It was the occasion of innumerable self-arguments, carried on in the absolute seclusion of a mind occupied by matters, its acquaintance with which is unknown. Old Mrs. Bagley talked about the marriage to everyone who came into the shop. It was, she said, almost as if it was a child of her own.
-Thus Lizzie heard﻿—all that there was to hear: and her mind grew more perplexed as time went on. She had the strange ignorances and the still more strange beliefs common to her kind. She put her faith in those popular glosses of the law, at which the better instructed laugh, but which are to the poor and unlearned like the canons of faith. It was the very eve of the wedding before her growing anxiety forced her to action. When Mr.
-
-===Chinese===
-
-莉齐·汉普森同村里每个人一样，听说了即将发生的事：查蒂小姐要出嫁了。起初大家只知道，新郎是一位伦敦来的绅士——在那个年头，这样的描述对乡巴佬极有威势。这位绅士曾在牧师宅做客，有人见过他坐在教堂牧师的席上，在村里踱步，在通往沃伦庄的路上走。许多村里爱嚼舌的记得——或自以为记得——见过他，便彼此说，带着女人们从不缺席的对爱情故事的天然享受：毫无疑问，那正是“事情定下来”的时候。许多人想到，在明妮小姐见到“那位牧师”之前，她那位更讨人喜欢的妹妹也曾有过一位情人——虽说人家迟迟到后来才开口，兴许是位腼腆的绅士，这种事见得多了——心里便大为受用。他是一位金头发的绅士，说话和气。姓什么倒没人怎么上心；村人记他的头发颜色，比记他的名字容易。莉齐过了一阵子才认出，查蒂小姐要嫁的正是那位绅士。她承做了嫁妆里的一小部分，一两件晨衣要缝制——这份差使叫她又骄傲又欢喜，在朋友和毁她的人眼前都添了体面，人人看重的东西。而直到最后，莉齐才发现新郎是谁。这一发现让她大受震动。它引发了无数场自我的争论，在一颗被某些事务占据的心灵的绝对幽独中进行——它与这些事务的交情，无人知晓。老巴格利太太逢人进店便谈这桩婚事。她说，这几乎就像自家孩子的婚事一样。
-于是莉齐听到了——能听到的都听到了：她的心随着时日越来越乱。她有着她那一类人所特有的奇怪的懵懂，和更加奇怪的信念。她笃信那些民间版的法律释义——有学问的人听了要笑——可于穷人无学者，它们就像信经的信条。直到婚礼的前夜，那与日俱增的焦灼才逼她行动。当威尔伯福斯
-
-===Original===
-
-Wilberforce was told that a young woman wanted to see him, he was arranging with his wife the train by which they were to go up to town to the wedding, not without comments on the oddness of the proceeding, which Mrs. Wilberforce thought was but another of the many signs of the times﻿—which severed all bonds, and made a nasty big hotel better than your own house. The rector was in the habit of taking his wife’s comments very calmly, for he himself was not so much alarmed about our national progress to destruction as she was. But yet he had his own opinion on the subject, and thought it was undignified on the part of Mrs. Warrender not to have her daughter married at home. He was only to be the second in importance in point of view of the ceremony itself, having no more to do than to assist a bishop who was of the Cavendish clan: whereas he felt himself quite man enough to have married Chatty out of hand without any assistance at all. However, to assist a bishop in the capacity of the parish clergyman of the bride was a position not without dignity, and he felt that he had, on the whole, little to complain of. He went into his study to speak to the young woman when that little consultation was over. Lizzie was seated, as they always were, upon the edge of one of the chairs. He was surprised to see her, though he could scarcely have said why.
-“Oh, Lizzie! I am sorry to have kept you waiting: but I had something to do for Mrs. Wilberforce,” the rector said.
-“It doesn’t matter, sir. I came to ask your advice, if I may make so bold.”
-“Certainly, certainly, Lizzie﻿—anything that I can do.”
-“It isn’t for me, sir, it’s for a friend,” she said, with the same device which Dick had employed, but in her case with more appropriateness. “I want to ask you, sir, about marriages. Oh, it’s very serious, sir, there’s nothing to smile about.”
-“I will not smile then, Lizzie. I shall be as serious as you please.”
-“It’s just this, sir. When a man has been married and has had his wife run away from him and hasn’t seen her nor heard of her for years﻿—for six or seven years﻿—he’s free to marry again?”
-“Do you think so? I should not like to affirm so much as that.”
-
-===Chinese===
-
-先生听说有位年轻女子求见时，他正同妻子商量进京赴婚的那班火车，免不了对这桩安排的离奇发几句议论——威尔伯福斯太太认为，这不过是时世的又一征兆——那征兆斩断一切纽带，让一家龌龊的大旅馆强似自家的宅子。牧师素来平心静气地受着太太的议论，因为对于国家走向灭亡这一进程，他自己不那样惊惶。可他也有己见，觉得沃伦德太太不在家里嫁女儿，有失体统。就婚礼本身而论，他只能屈居第二，无事可做，不过给一位卡文迪什家族的主教做襄礼——而他自觉单枪匹马为查蒂主婚也绰绰有余。不过，以新娘本堂牧师的身份给一位主教襄礼，这位置也不无尊严；他自忖总的来说没什么可抱怨的。那场小小的磋商一完，他便进书房去见那年轻女子。莉齐照她们惯常的坐法，坐在一张椅子的边沿上。他见了她吃一惊，虽说也说不出为什么。
-“哦，莉齐！对不起叫你久等：我有点事替威尔伯福斯太太办，”牧师说。
-“不打紧，先生。我来求您指点，若我够胆量的话。”
-“当然，当然，莉齐——凡我力所能及。”
-“不是为我自己，先生，是为一位朋友，”她说——用的正是迪克用过的托词，只是用在她身上更贴切些。“我想请教您，先生，关于婚姻的事。哦，事情很严重，先生，没什么可笑的。”
-“那我就不笑，莉齐。你要多严肃我有多严肃。”
-“是这样，先生。一个男人结了婚，妻子跟人跑了，六七年——六七年没见过她、没听到过她的音信——他就可以再娶了？”
-“你这样想吗？我可不敢断言到这一步。”
-
-===Original===
-
-“But what I want you to tell me,” said Lizzie, running on very quickly and taking no notice of his interruption, “is whether, if it could be proved that he *had* heard of her though he hadn’t seen her, if that would make any difference?”
-“I have no doubt it would make all the difference in the world. Even your first statement is doubtful, I fear. I don’t think seven years is a sacred period that would justify a second marriage.”
-“I didn’t say seven, sir, for certain. Six or seven.”
-“That is of little importance. The presumption is, that if he has heard nothing of her for a long period she must be dead; but of course, if he has heard of her existence﻿—”
-“But dead to him, oh, dead to him!” cried Lizzie, “leading a dreadful life, not a woman he could ever touch, or so much as look at again.”
-“I am afraid,” said the rector, shaking his head, “though it is a very hard case for him, that there is nothing to be done. He should try and get a divorce﻿—but that is a serious business. I don’t know what else there is in his power.”
-“Would he be punished for it, sir?”
-“It is not so much the punishment to him. In a hard case like this, the circumstances would be very much taken into consideration. Very likely it would be only a nominal punishment. The fatal consequences are not to the man, but to the woman﻿—I mean the second wife.”
-“But she knows nothing about it, sir. Why should she be punished? It’s no doing of hers. She don’t know.”
-“Then, my good girl, you should warn her. Though she knows nothing about it, and is quite innocent, it is upon her chiefly that the consequences will fall. She will not be his wife at all; her children, if she has any, will be illegitimate. She will have no claim upon him, if he should happen to be a bad fellow. In short, if she was married, even as Miss Warrender is going to be tomorrow, by a bishop, Lizzie, it would be simply no marriage at all.”
-Lizzie uttered a wild exclamation, clasping her hands﻿—and said, “Oh, sir, is there anything that a woman that wishes her well could do?”
-“There is only one thing you can do: to warn her before it is too late. Tell her she must break it off if it were at the last moment﻿—if it were at the very altar. She must not be allowed to sacrifice herself in ignorance. I’ll see her myself, if that will do any good.”
-“She’s going to be married tomorrow,” cried Lizzie breathlessly.
-
-===Chinese===
-
-“可我要您告诉我的，”莉齐飞快地接着说，不理会他的打断，“是假如能证明他虽然没见过她、却听到过她的音信，那会不会有分别？”
-“我毫不怀疑，那会有天壤之别。恐怕连你头一句话都靠不住。我不认为七年是一段神圣的期限，足以让第二桩婚姻名正言顺。”
-“我没准说七年，先生。六年或七年。”
-“这无关紧要。推定是，若他长期没有她的音信，她多半已死；可当然，若他听说过她还活着——”
-“可对他已经死了，哦，对他已经死了！”莉齐叫道，“过着可怕的日子，早不是一个他还能碰、还能看第二眼的女人。”
-“恐怕，”牧师摇头说，“虽说他情状堪怜，却无能为力。他该设法离婚——可那是件大事。除此外还有什么在他的权限之内，我不知道。”
-“他会为此受罚吗，先生？”
-“罚他倒在其次。这样的难案，情由会被大大考虑进去。多半只是象征性的惩罚。致命的后果不落在男人身上，而落在女人身上——我是指第二个妻子。”
-“可她对此一无所知，先生。为什么罚她？这不是她的过错。她不知道。”
-“那么，我的好姑娘，你该去警告她。她虽一无所知、全然无辜，后果却主要落在她头上。她根本做不成他的妻子；她若有了孩子，孩子都是私生的。他若碰巧是个坏人，她对他没有半点权利。一句话，哪怕她像沃伦德小姐明天那样，由一位主教主婚，莉齐，那也根本算不得婚姻。”
-莉齐发出一声狂乱的惊呼，双手紧扣——“哦，先生，一个盼她好的女人，还能做什么吗？”
-“你只做一件事：趁还来得及，去警告她。告诉她必须解除婚约，哪怕在最后一刻——哪怕在圣坛前。不能容她蒙在鼓里牺牲自己。若有用处，我亲自去见她。”
-“她明天就要结婚了，”莉齐气喘吁吁地叫道。
-
-===Original===
-
-“Oh, sir, don’t deceive me! there’s not a creature that knows about it, not one﻿—and she the least of all. Oh, Mr. Wilberforce, how could any judge or jury, or anyone, have the heart to punish *her*?”
-“Neither judge nor jury, my poor girl: but the law which says a man must not marry another woman while his first wife is living. There are many even who will not allow of a divorce in any circumstances; but I am not so sure of that. Tell me who this poor girl is, and I will do my best to warn her while there is time.”
-Lizzie rose up and sat down again, in nervous excitement. She made a hall of her handkerchief and pressed it alternately to each of her wet eyes. “Oh, I don’t know what to do. I don’t know what to do!” she cried.
-“If there is anything that can be done tonight,” he said﻿—“Quick, Lizzie, there is no time to lose, for I must leave early tomorrow for Miss Warrender’s marriage.”
-“And there’s not another train leaves tonight,” cried Lizzie; then she made an effort to compose herself, and a curtsy, rising from her seat. “I must do it myself, sir, thank you all the same,” she said, and went away tottering and unsteady in her great trouble: yet only half believing him after all. For how, oh how, ye heavens, could the law punish one that meant no harm and knew no evil? a question which minds more enlightened than that of Lizzie have often asked in vain.
-
-===Chinese===
-
-“哦，先生，别哄我！这件事没有一个人知道，一个也没有——她最不知道。哦，威尔伯福斯先生，哪位法官、哪个陪审团、哪个人，怎么能狠得下心罚*她*？”
-“不是法官也不是陪审团，我可怜的姑娘：是那条法律——头一个妻子还活着，男人不得另娶。有许多人甚至主张任何情形下都不许离婚；不过这一点我不那样确定。告诉我这可怜的姑娘是谁，趁来得及，我尽力去警告她。”
-莉齐站起来，又坐下，神经质的激动里。她把手绢折成一个圈，轮番压在两只湿漉漉的眼睛上。“哦，我不知道该怎么办。我不知道该怎么办！”她叫道。
-“今夜若还有什么事可做，”他说——“快，莉齐，一分钟也不能耽搁，我明天一早就要动身去沃伦德小姐的婚礼。”
-“今晚也没有别的火车了，”莉齐叫道；随后她竭力定住神，行了个屈膝礼，从座位上起身。“只能我自己去了，先生，还是谢谢您，”她说着走了，踉踉跄跄，在大大的愁苦里站不稳：可说到底，她只信了他一半。因为，哦苍天，法律怎能惩罚一个不存坏心、不识邪恶的人呢？——这个问题，比莉齐的头脑开明得多的头脑们，也常常问而无果。
-
-## XLIII / XLIII / 第四十三章
-===Original===
-
-Lizzie had a tiresome argument with her grandmother that night, who could not understand why she should be so bent on going into Highcombe by the first train. To see Miss Chatty married, that was reasonable enough; but Miss Chatty would not be married till eleven at the earliest, perhaps later. Mrs. Bagley knew that gentlefolks ran it almost too late, as late as was possible, which was the fashion, or else because they didn’t like to get up so early as poor folks﻿—and why should Lizzie start by the seven o’clock train? But Lizzie was determined and got her way, declaring that she would stay up all night and do her work before she started sooner than not go. It would not have mattered much had she done so, for there was no sleep for Lizzie that night. She had not any certainty of being right to support her in what she was going to do. She thought of disturbing all the wedding preparations, stopping the bride with her veil on and the orange blossoms in her hair, and all the guests assembled﻿—for what? because of﻿—one who made no claim, who would never make any claim, who had not been heard of for more than six years. That was the flaw which disturbed Lizzie. It was not quite out seven years. Had that mystic period been accomplished she felt that she could have left Chatty to the protection of God. But at the outside it was only six and a half, and he *had* heard of her through Lizzie herself﻿—though she inwardly resolved that no inducement on earth would make her appear before judge and jury to tell that. No! she would rather fly than tell it. And then her mind came back to the picture of the bride in her glistening white silk or satin, with the veil over her head, and the orange blossoms﻿—to stop all that, to turn away the carriages from the door, and set herself up as knowing better than a gentleman like Mr. Cavendish, and perhaps making a fool of herself, and not being believed or listened to after all!
-These thoughts tormented Lizzie all through the night: she got up very early, while it was still dark, and lighted the fire, and put everything straight for her grandmother, and made herself a cup of tea, which she needed much to settle her agitated nerves. Old Mrs. Bagley got up, too, disturbed by the sound of someone stirring, not without grumbling at being awoke so early. Lizzie came and kissed her before she went away. “Oh, Granny, say God bless you!”
-
-===Chinese===
-
-当夜莉齐同祖母费了一场口舌，老太太怎么也不明白，她为什么非得坐头班火车上海库姆去。去看查蒂小姐出嫁，这说得过去；可查蒂小姐最早也要到十一点才行礼，兴许更晚。巴格利太太知道，上等人办事总拖到不能再晚——那是时髦，再不就是他们不肯像穷人家那样早起——莉齐为什么要搭七点钟的车走？可莉齐心意已决，终于如愿，扬言不叫她去，她宁可整夜不睡，先把活计赶出来。其实她真这样做倒也无甚要紧，因为那一夜莉齐本就无眠。她要做的事，并没有什么把握给她撑腰。她想到要搅乱婚礼的全部筹备，拦住戴了头纱、发间簪着香橙花的新娘，和济济一堂的宾客——为了什么呢？为了——一个不主张权利、永远不会主张权利、六七年杳无音信的人。这正是搅扰莉齐的那个破绽。七年还未满。倘若那段神秘的期限已经圆满，她觉得自己原可以把查蒂托付给上帝保佑。可满打满算只有六年半，况且他*确曾*通过她莉齐本人得到过她的音信——虽然她心里打定主意，天大的好处也不能让她站到法官和陪审团面前去说这个。不！她宁可逃走也不说。随后她的心思又回到那幅新娘的图景上：亮闪闪的白绸或白缎，头上罩着面纱，簪着香橙花——去阻止这一切，叫马车从门口退回去，自命比卡文迪什先生那样的绅士还高明，说不定到头来出尽洋相，人家根本不信她、根本不理她！
-这些念头折磨了莉齐一整夜：天还黑着她就起了床，生上火，替祖母把一切归置停当，又给自己沏了一杯茶——她那激荡的神经正很需要它来定一定。巴格利老太太听见有人走动，也起来了，被吵醒得这样早，少不了嘟囔几句。莉齐临走前去吻了她。“哦，奶奶，说一声上帝保佑你！”
-
-===Original===
-
-she cried; “for I’m all shaking and trembling, and I don’t know what may come to me today.” “Lord bless the child!” said Mrs. Bagley, “what’s a-coming to her? A body would think as it’s you as is going to be married today; but God bless you’s easy said, and meant from the ’art, and never comes amiss; and God bless Miss Chatty too, the dear, and give her a happy weddin’ and a happy life.” Lizzie felt that she could not say Amen. It seemed to choke her, when she tried to utter that word, for it was little happiness poor Miss Chatty would have, if she did what she was going to do. She hurried to the station, which was a long walk in the fresh morning, feeling the air chill and sharp. It was a long way to the station, and then the railway made a round, so that an active person would have found it almost as quick to walk straight to Highcombe, and it was between eight and nine when Lizzie at last found herself before the door of Mrs. Warrender’s house. She thought it looked wonderfully quiet for the morning of a wedding, the shutters still closed over the drawing-room windows. But it would be vain to attempt to describe her dismay when she heard the explanation of this tranquillity. Not here, but in London! Didn’t she know? the housemaid said, who was a girl from Underwood. She thought everybody had known. And Lizzie had the sickening consciousness that had she inquired a little more closely she might have discovered for herself, and saved herself this trouble. She was taken in by the sympathising housemaid to have a second cup of tea at least, if not breakfast, and to hear all about the preparations and the dresses, which Betsey, though sadly disappointed to miss the glories of the wedding, had yet seen, and could describe. And there was not a train to London till nearly ten. She asked herself in her dismay whether it was worth going then, whether perhaps it were not Providence that had stopped her; but then, with a returning obstinacy of purpose, determined that she would not be beaten, that whatever hindered she would not be kept back.
-She got to London just at the hour when the wedding party were to leave for church, and found them gone when she arrived at the house. Lizzie’s habits did not consist with taking cabs. She had toiled along from the station, hot and weary, on foot.
-
-===Chinese===
-
-她叫道；“因为我浑身发抖、直打颤，不知道今天会有什么落到我头上。”“主保佑这孩子！”巴格利太太说，“会有什么落到她头上？人家还当今天要出嫁的是你呢；不过『上帝保佑你』说着容易，是打心眼里说出来的，永远不会落空；也求上帝保佑查蒂小姐，那亲爱的人儿，赐她一场欢喜婚礼、一辈子欢喜日子。”莉齐觉得自己说不出“阿门”来。她试着要说出那个字，却像被哽住了，因为倘若她干出她要去干的事，可怜的查蒂小姐就没什么幸福可言了。她匆匆赶往车站，在清晨的新鲜空气里走了长长一程，只觉寒气凛冽扎人。到车站路途遥远，铁路又绕个弯子，腿脚利落的人径直走去海库姆，功夫也相差无几；莉齐终于站到沃伦德太太家门前时，已是八点到九点之间了。她心想，逢着婚礼的早晨，这宅子竟出奇地安静，客厅窗上的百叶窗还关着。可是等她听到这份安宁的缘故，她的懊丧便不是言语所能描摹的了。不在这儿办，在伦敦！您不知道吗？那女仆说——她是个安德伍德来的姑娘。她原以为人人都知道了。莉齐心里泛起一阵叫人发呕的自知：当初若多问上一句，她自己本可打听出来，省去这一场奔波。那好心相待的女仆把她让进屋去，请她再喝一杯茶——早点就更不必说——听她絮絮讲那些筹备和衣裳：这些东西贝特西虽因错过了婚礼的盛况而大为懊丧，却是亲眼见过，能一样样描摹的。而开往伦敦的火车将近十点才有一班。她在懊丧中自问，那时还值不值得去，拦住她的会不会正是天意；可随即一股回头的执拗又起，她打定主意不认输，无论什么作梗，也休想把她拦住。
-她到达伦敦时，正当迎亲一行人要动身去教堂的时辰；赶到宅子，人已经走了。按莉齐素日的做派，是从不坐出租马车的。她从车站一路徒步挪来，又热又乏。
-
-===Original===
-
-“If you want to catch them up you had better take an ’ansom,” said one of the white-neckclothed men who were busy preparing the wedding breakfast. Lizzie scarcely knew what a hansom was; but she submitted to be put into one, and to get with much difficulty a shilling out of her purse to pay it. The sudden whirl, the jar and noise, the difficult getting out and in, the struggle to pursue that shilling into a corner of her purse among the pennies and sixpences, aided in confusing her brain utterly. She rushed up the steps of the church, which were crowded with idlers, not knowing what she did. The organ was pealing through the place, making a little storm of sound under the gallery, as she rushed in desperate, meeting the fine procession, the bride in all that glory which Lizzie had dreamt of, which she had been so reluctant to spoil; her white dress rustling over the red cloth that had been laid down in the aisle, her white veil flowing over her modest countenance, her arm in that of her bridegroom; all whiteness, peace, and sweet emotion, joy touched with trembling and a thousand soft regrets. Chatty came along slowly, her soft eyes cast down, her soul floating in that ecstasy which is full of awe and solemn thoughts. Dick’s eyes were upon her, and the eyes of all, but hers saw nothing save the wonderful event that had come to pass, the boundary between the old and the new upon which she stood. And Lizzie had forgotten everything that could be called reason or coherence in her thoughts. She forgot her doubts, her scruples, her sense of the misery she might make, her uncertainty as to whether it might be needful at all. At this moment of bewildering excitement she had but one idea. She fell down upon her knees before them in the aisle, and caught at Chatty’s white dress and the folds of her floating veil. “Oh, Miss Chatty, stop, stop, leave go of his arm: for he is married already, and his wife is living.” She lifted her eyes, and there appeared round her a floating sea of horror-stricken faces, faces that she knew in the foreground, and floating farther off, as if in the air, in the distance, one she knew still better. Lizzie gave a shriek which rang through the church. “His wife is living, and she is **here**.”
-
-===Chinese===
-
-“你要赶上他们，顶好打一辆双轮车，”一个系白领结的汉子说——他们正忙着操办喜宴。莉齐几乎不知道双轮车是什么东西；可她由着人把她塞进一辆，又费了好大的劲，从钱包里摸出一先令来付车钱。那猛然的一旋，颠簸与喧嚣，上上下下的艰难，还有把那一先令从一堆便士和六便士中间、从钱包的角落里抠出来的那场奋战——一齐把她本已纷乱的脑子搅得稀烂。她冲上教堂的台阶——台阶上挤满了看热闹的闲人——自己也不知道自己在做什么。风琴的鸣响正激荡全堂，在楼廊底下掀起一阵小小的声浪风暴；她不顾一切地冲进去，正迎上华美的行列，迎上那位浑身荣光的新娘——那正是莉齐梦中所见的荣光，她一直那样不忍去毁掉的荣光；她的白裙在走道里铺就的红毯上窸窣作响，白面纱垂覆着她温婉的脸，手臂挽着新郎的手臂；一身的洁白、安宁与甜蜜的激动，欢喜里带着颤栗，带着千般温柔的怅惘。查蒂缓缓走来，柔和的眼睛低垂着，她的灵魂漂浮在那充满敬畏与庄严之念的狂喜里。迪克的眼睛望着她，所有人的眼睛都望着她，可她的眼睛里只有那桩已然降临的奇迹，只有她此刻正站在上面的、旧生活与新生活之间的界线。而莉齐这时已把一切可以称为理智或条理的东西忘了个干净。她忘了自己的疑虑，忘了顾忌，忘了她可能造成的祸殃，忘了这一切究竟是否必要、她本就没有把握。在这目眩神迷的一刻，她只剩下一个念头。她在走道里当着他们的面扑通跪倒，一把抓住查蒂的白裙和那飘拂的面纱的褶裥。“哦，查蒂小姐，停下，停下，放开他的手臂：因为他已经结过婚了，他的妻子还活着。”她抬起眼睛，四周浮起一圈惊骇脸孔的海洋——近处是她认得的那些脸，再远些，仿佛浮在半空、浮在天边，是一张她认得更清楚的脸。莉齐发出一声尖叫，响彻整座教堂。“他的妻子还活着，而且她**就在这里**。”
-
-## XLIV / 第四十四章
-===Original===
-
-The wedding morning had been confusing and full of many occupations, as wedding mornings always are. Chatty, left in the quiet of her room, had received innumerable little visits: from her mother, who came and came again, with a cheerful front, but her heart very low, merely to look at her, to give her a kiss in passing, to make sure that she was still there: and from Minnie, very busy, wanting to have a finger in everything, to alter her dress at the last moment, and the way in which her veil was put on. “For it is quite different from mine,” Minnie cried, “and it stands to reason that there cannot be *two* ways of putting on a veil.” Then there would come a young sister of Dick’s, very shy, very anxious to make friends, admiring Chatty and her orange blossoms, with that sense of probable future occurrences in her own life of the same description which makes sympathy so warm. Then Mrs. Wilberforce, who though disapproving much of the wedding in London, was yet mollified by her husband’s share in it, and association with the bishop; and Lady Markland, who gave the bride a kiss of tender sympathy and said nothing to her, which Chatty felt to be the kindest of all. Minnie, on the other hand, had a great inclination from the depths of her own experience to give her sister advice. “You must remember, Chatty, that a man is not just like one of us. When you are travelling you must be sure to recollect that﻿—they can’t do with a bun or a cup of coffee or that sort of thing, they must always have something substantial to eat. You see they take so much more out of themselves than we do. And they like you to be ready to the minute, though you have often got to wait for them﻿—and﻿—”
-“But, dear Minnie, men are not all alike,” said Mrs. Wilberforce, “no more than women are. Don’t you think you had better leave her to find out for herself? She will learn soon enough,” she added with a sigh, softly shaking her head, as though the experience could not but be melancholy when it came; “men, like everything else, are changing every day. The chivalry one used to meet with is quite gone﻿—but what can you expect in these times?”
-“I don’t like this puffing at all,” said Minnie; “if I were you, I would have it taken off. Oh, I am not at all of your opinion about the times. We are Liberal on both sides.
-
-===Chinese===
-
-婚礼的早晨总是乱哄哄的，满是种种忙乱，这个早晨也不例外。查蒂独自留在安静的房间里，接待了无数次小小的探视：母亲来了一趟又一趟，面上带着欢喜，心里却低沉得很，只为看看她，路过时亲她一亲，确认她还在那里；明妮也忙个不停，什么事都想插一手，临了还要改她的裙子，还要改面纱的戴法。“因为这跟我的戴法完全两样，”明妮嚷道，“道理明摆着，戴面纱不可能有*两种*戴法。”接着来的是迪克的一个小妹妹，十分害羞，又一心想结交，赞叹着查蒂和她的香橙花，心里怀着将来自己一生多半也会有同样经历的预感——正是这种预感，使同情格外温热。再后来是威尔伯福斯太太，她虽很不赞成把婚礼办在伦敦，却因丈夫在这件事里有一份、又同主教有往来，气也平了些；还有马克兰夫人，她给了新娘一个满怀温柔怜惜的吻，对她一言不发——查蒂觉得这是最贴心的。明妮呢，则有一股强烈的意愿，要从自身经验的深处给妹妹一番忠告。“你必须记住，查蒂，男人跟咱们女人不完全一样。出门旅行的时候千万要记着——一个甜面包、一杯咖啡什么的对付不过去，他们总得有些扎实的东西吃。你要知道，他们耗掉的力气比咱们多得多。还有，他们喜欢你一分钟不差地准备停当，可你却常常得等他们——还有——”“不过，亲爱的明妮，男人也不见得个个相同，”威尔伯福斯太太说，“正如女人也不个个相同。你看，让她自己去体会岂不更好？她很快就会明白的。”她叹口气补上一句，轻轻摇着头，仿佛那经验到来时注定免不了辛酸；“男人同一切事物一样，天天都在变。从前常能遇到的那种骑士风度已荡然无存——可这年头，你还能指望什么呢？”“我一点儿也不喜欢这个蓬蓬的，”明妮说，“我要是你，就叫人把它拆了。哦，时世如何，我全然不同意你的看法。我们娘家婆家两边都是自由党。
-
-===Original===
-
-The Thynnes have always gone in for progress and advancement; and when you think how much everything has improved﻿—”
-“If you call it improvement!” said Mrs. Wilberforce with something like a groan; but whether this was in reference to things in general, or to the removal of the tulle puffing over which Minnie was holding her hand, it would be difficult to say.
-And thus the morning went by. Chatty took it all very sweetly, responding with smiles to everyone, feeling the hours pass like a dream until it was time to go into the dream chariot, and be carried away to the fulfilment of the dream. In the large, dull, London drawing-room below, meanwhile, guests were assembling, guests in rustling garments of many-coloured silk, with bonnets which were enough to drive any ordinary mortal out of her senses, a little tulle tossed up with flowers or feathers into the most perfect little crown for a fair head, a little velvet with nodding plumes that made the wearer at once into a duchess. The duchess herself was present, but she was dowdy, as duchesses have a right to be. And then the arrivals, the carriages that came gleaming up, the horses that pranced and curved their beautiful necks, as highbred as the ladies! Geoff, who had come with his mother, posted himself at one of the windows inside the filmy white curtains to watch the people coming. He suddenly called out “mother” when it was almost time to start, and the brougham was already waiting at the door for the bridegroom. Lady Markland was standing close by the window talking to Dick, who, as bridegrooms often are, was agitated and required support and encouragement. “What is it, Geoff?” she asked in the midst of what she was saying, without turning from her companion.
-“Oh, look here. I say, there is the lady that was at the big house at Underwood, the lady that picked me up the day I ran away﻿—the one that was at the Elms. Look, mamma. Ah, you’re just too late,” cried Geoff, “you are always too late. She’s gone now.”
-It was Dick and not Lady Markland who came forward to the window. “The lady who was at the Elms?” he said, and Geoff, looking up, saw a face that was like ashes looking not at him, but out of the window, with wide staring eyes.
-“Look there﻿—just going away﻿—in a big veil﻿—don’t you see her? but I saw her face quite plain﻿—the same lady that took me up beside her on the big tall phaeton.
-
-===Chinese===
-
-桑恩家（Thynnes）向来讲进步、讲进取；再想想如今样样都改进了多少——“”“这也叫改进！”威尔伯福斯太太说，声音近乎呻吟；不过这话是慨叹世道呢，还是心疼明妮抬手正要摘的那团薄纱蓬饰，可就难说了。一个早晨就这样过去了。查蒂温顺地领受着这一切，对人人报以微笑，只觉时辰如梦一般流过，直到该登上那梦中之车、被载去圆梦的时刻。与此同时，楼下伦敦那间宽大而阴暗的客厅里，宾客正渐渐聚齐——宾客们穿着窸窣作响的各色绸衣，帽子更是精巧得能把任何一个寻常妇人看得神魂颠倒：一点薄纱，缀上花朵或羽毛，耸成一顶绝妙的小冠冕，正好配一颗秀美的头颅；一点天鹅绒，插上颤巍巍的翎毛，戴上的人立时便成了公爵夫人。那位公爵夫人本人也到了，不过她穿得寒素——公爵夫人自有寒素的特权。随后是一拨拨的来客，一辆辆马车粲然驶近，马儿腾跃着弯出优美的颈项，同那些夫人们一样出身高贵！杰夫是跟母亲同来的，他占住一扇窗子，隔着轻纱般的白窗帘，瞧着人们到来。快要动身的时候——新郎的轿式马车已在门口候着——他忽然喊了一声“妈妈”。马克兰夫人正站在窗边同迪克说话；新郎们大都是这样心绪不宁、需要人扶持打气的，迪克也不例外。“什么事，杰夫？”她话说到一半，头也不回地问。“哦，你瞧。我说呀，那儿那位太太，就是住在安德伍德大宅里的那位，就是我逃跑那天把我捎上的那位——住在埃尔姆斯（the Elms）的那位。瞧啊，妈妈。啊，你又是慢了一步，”杰夫嚷道，“你老是慢一步。这会儿她走了。”快步走到窗前的，是迪克，不是马克兰夫人。“住在埃尔姆斯的那位太太？”他说。杰夫抬起头，看见一张死灰般的脸，一双瞪大的眼睛望着窗外，不是望着他。“瞧那儿——正走呢——蒙着大面纱——你没看见吗？可我把她的脸看得清清楚楚——就是让我挨着她、坐上那辆高大四轮马车的同一位太太。我不大喜欢她，”孩子低声补了一句。
-
-===Original===
-
-I did not like her much,” the boy added in an undertone.
-“I think”﻿—in a still lower voice, almost a whisper﻿—“you are mistaken, Geoff; that lady is dead.”
-“I saw her all the same,” said the boy.
-And here some of the jocular persons who make weddings more dreadful than they need to be came forward and touched Dick on the arm. “Come along, old fellow,” he said; “no skulking, it’s too late to draw back. The bridegroom’s carriage stops the way.”
-There are resolute people in the world, who can look as they please, who can receive a mortal blow, and smile all the time, or worse, look gravely self-possessed, as if nothing had ever happened to them, or could happen to the end of time. Dick Cavendish was not of this heroic kind, but yet he managed to make himself look as a bridegroom ought, as he went through the little crowd and made his way downstairs. He said to himself it was not possible; had not her death been certified beyond doubt, had not Saunders attended the funeral and brought that photograph and the poor little ring? Was the certainty of all these facts to be shaken by the random recollection of a foolish child; or a chance resemblance which that child might imagine in a passerby? He said to himself that there could be no greater folly than to pay any attention to such a piece of absurdity. But as he went out, and all the way along as he drove, hearing without paying any attention to the occasional remarks of his best man, who was with him, his eyes were searching among the wayfarers, the little crowd round the door, the other little crowd round the church. Just as he stepped inside the portico, turning round for a last look, he saw something approaching in a hansom﻿—something rather than someone, a gray veil covering an unseen face. Was it some woman peacefully going about her own business, or was it﻿—? He went in, feeling the faces in the church turn round to look at him, wondering if his face was like the face of a man who was going to marry Chatty, or of one who was standing by the side of a grave? When he got up to the altar and took his place to wait for his bride there was a moment of silence, during which no intrusive fool could talk to him.
-
-===Chinese===
-
-“我想”——声音压得更低，几乎是耳语——“你认错了，杰夫；那位太太已经死了。”“反正我看见她了。”孩子说。这时，几个爱打趣的人——正是这种人把婚礼搅得比原本更吓人——走上前来，拍了拍迪克的手臂。“来吧，老伙计，”那人说，“别想溜，要回头也来不及了。新郎的车挡着道呢。”世上自有意志坚强的人，想是什么脸色就是什么脸色，遭到致命一击还能始终微笑，或者更厉害——还能神色俨然、镇定自若，仿佛从来不曾、也永远不会有任何事情落到他们头上。迪克·卡文迪什并非这种英雄气概的人，可他穿过小小的人群、走下楼去时，也还竭力摆出一副新郎该有的模样。他对自己说，这是不可能的；她的死不是已经确凿无疑地证明了吗？桑德斯（Saunders）不是去参加了葬礼，带回了那张照片和那枚可怜的小戒指吗？难道这一切铁定的事实，要被一个傻孩子随口一说的回忆动摇？或被那孩子也许在某个过路人身上想当然认出的偶然相像动摇？他对自己说，把这种荒唐话当回事，天下再没有比这更蠢的了。可是出门之后，一路乘车而去，随行的男傧相时不时说上句话，他听了全不入心，一双眼睛却只顾在行人中间、在大门四周那一小簇人中间、在教堂四周那一小簇人中间搜索。正当他跨进柱廊、回头望最后一眼时，他看见一辆双轮马车里有什么东西正在逼近——是“什么”而不是“谁”，一幅灰色面纱罩着一张看不见的脸。那是个安然去办自己事情的女人，还是——？他走进去，觉出教堂里一张张脸都回过头来望他，心里嘀咕：自己的脸，像不像一个就要迎娶查蒂的人的脸，还是像一个正站在墓穴旁的人的脸？他走到圣坛前，站在自己的位置上等候新娘，这时有一阵短暂的静默，没有一个不知趣的蠢人能来同他搭话。
-
-===Original===
-
-And in the quiet he stood and closed his eyes and felt himself﻿—oh, not here at the altar, waiting for Chatty in her orange flowers, but by the side of the dark pit into which the coffin was descending, straining his eyes to see through the lid if indeed the other was there. But then again, with an effort, he shook his miserable nightmare off. It was not possible he could be deceived. What motive could anyone have to deceive him? Saunders had seen her buried, and had brought the photograph and that ring. The ring was conclusive; unless a horrible trick had been played upon him there was no room for doubt, and to whose interest could it be to play him a trick of this dreadful kind?
-And then came the little rustle and thrill of the arriving train. And something white came up, a succession of whitenesses streaming one after the other, with no sound but the delicate rustle, that soft touch upon the air that might almost have been wings. They stood together, both but half conscious of what was going on round them: Chatty, sweetly wrapped in a maze of soft-coming fancies of wonder and pleasure and awe and regret; while he, touched to the heart by her presence, yet only half conscious of it, went through the whole in a kind of trance, mingling the words spoken with interlinings of unspeakable dumb reasonings, self-assurances, self-exhortations. Nobody knew anything about all this. The ceremony went on, just as such ceremonies go on every day in the year. The priest said the words and paused while they were repeated; by one voice firmly and strongly, by the other low and unassured, yet clear. And then there was the flutter of tension relieved, the gathering round of the little crowd, the little procession to the vestry, where everything was signed, the kissings and good wishes. Dick had no mother, but his elder sister was there, who kissed him in her place, and his younger sister, who was a bridesmaid, and hung about Chatty with all a girl’s enthusiasm. What could be more simple, more natural and true? There was no shadow there of any dread, but everything happy, honest, pure. He recovered his soul a little in the midst of that group; though when Geoff with his little sharp face, in which there always seemed more knowledge than belonged to his age, caught his eye, a slight shiver ran over him.
-
-===Chinese===
-
-在这静默中他站在那里，闭上眼睛，觉出自己——哦，不是在这里的圣坛前，等候着戴香橙花的查蒂，而是站在那口黑沉沉的墓穴旁，棺木正缓缓下降，他竭力眯起眼，想透过棺盖看清里面那个人是否真的在那儿。随即他又挣扎着，把那可怕的梦魇抖落。他不可能受骗。谁会有骗他的动机呢？桑德斯亲眼见她下葬，带回了照片和那枚戒指。那戒指是铁证；除非有人对他使了骇人的毒计，否则没有怀疑的余地——而谁会存心对他使这样可怕的毒计呢？随后而来的是一阵窸窣与悸动，仿佛列车到站。两人并肩站在一起，对身边进行的一切都只剩半知觉：查蒂甜美地沉浸在一团轻柔浮现的遐想里，惊异、欢喜、敬畏与怅惘交织其间；而他，被她近在身旁的存在深深触动，却又只半觉着它，整个人如在恍惚中走完这套仪节，口中念诵的言语，与字里行间无法言说的无声推理、自证、自励，混作了一处。这一切没有人知道分毫。仪式照常进行，正如一年到头这类仪式天天照常进行一样。牧师诵读经文，停下来让他们跟念；一个声音坚定有力，另一个声音低微而不自信，却清晰。然后是紧张松弛下来的一阵骚动，小小的人群围拢过来，一小队人往法衣室去，在那里一一签了字，接着是亲吻与道贺。迪克没有母亲，他的姐姐代母亲吻了他；还有他的妹妹，她是女傧相，怀着少女全部的热忱依偎着查蒂。还有什么比这更简单、更自然、更真挚的呢？那里没有一丝恐惧的阴影，只有欢乐、坦诚、纯洁。在那群人中间，他的魂魄稍稍归了位；只是当杰夫——那张尖尖的小脸上仿佛总带着超出年龄的心智——与他目光相接时，他不由得微微打了个寒噤。
-
-===Original===
-
-He felt as if Geoff knew all about it; and might, for anything he could tell, have some horrible secret to bring forth.
-And then they set out again, the husband with his wife on his arm, to go away. The touch of Chatty’s hand on his arm seemed to restore his confidence. She was his, in spite of all that Fate could do﻿—in spite of everything, he thought. They walked together, he feeling more and more the pride and triumph of the moment, she moving softly, still in her dream, yet beginning too to feel the reality, past the altar where they had knelt a little while before, going down the aisle, facing the spectators who still lingered well pleased to see the bride. And then in a moment the blow fell. Someone seemed to rise up before them, out of the ground, out of the vacancy, forming before his horror-stricken eyes. And then there rose that cry which everybody could hear﻿—which paralysed the bridal procession and brought the clergyman startled out of the vestry, and thrilled the careless lookers-on. “He has a wife living. She is living, and she is here!” Had he heard these words before in a dream? Had he known all along that he would hear them, ringing in his ears on his wedding day? “His wife is living﻿—and she is here!”
-“What is it? what is it?” cried the wedding guests, crowding upon each other, those who were nearest at least, while those at the end of the procession paused with the smile on their lips to stare and wonder at the sudden disturbance. Chatty was the most self-possessed of all. She said softly: “Lizzie, Lizzie! Something has happened to her,” and put out her disengaged hand in its white glove to raise her from her knees.
-“Miss Chatty, it’s you that something has happened to﻿—Oh stop, oh stop! there she is! Don’t﻿—don’t let Miss Chatty go away with him, don’t let her go away with him!” Lizzie cried.
-“The woman is mad!” said someone behind. And so it might have been thought; when suddenly those immediately following who had closed up behind Chatty heard the bridegroom’s voice, extremely agitated, yet with a nervous firmness, say audibly: “It is not true. Lizzie, the woman you speak of is dead. I know for certain that she is dead.”
-“Look there!” the intruder cried.
-
-===Chinese===
-
-他觉得仿佛杰夫什么都知道；而且说不定——他无从断言——正握着什么骇人的秘密要抖出来。随后他们又启程了，丈夫挽着他的妻子，要走了。查蒂的手搭上他的手臂，那一点触感似乎又唤回了他的信心。任凭命运怎样作祟，她是他的了——任凭一切，他想。两人并肩而行，他越来越觉出此刻的荣耀与得意，她则款款移步，仍在梦中，却也渐渐感到了真实；走过方才两人跪过的圣坛，沿走道而下，迎着那些仍在流连、乐得瞻望新娘的观礼人。转瞬间，打击落下来了。仿佛有什么人从地底、从虚空里，在他们面前蓦地立起，在他惊骇的双眼前渐渐成形。接着响起了那声人人都听见的喊叫——它使迎亲的行列僵住，惊得牧师从法衣室里抢出来，令漫不经心的旁观者们浑身一震。“他有一个活着的妻子。她活着，她就在这里！”这些话他可曾在梦里听过？他可曾一直就知道自己会在婚礼这一天听见它们在耳边轰响？“他的妻子活着——她就在这里！”“怎么了？怎么了？”宾客们嚷着，至少近处的人挤作一团；行列末尾的人则唇边含笑驻足，对这突如其来的变故瞪眼诧异。查蒂倒是众人中最镇定的。她轻声说：“莉齐，莉齐！她出什么事了。”一面伸出闲着的那只戴白手套的手，要把她从膝上扶起来。“查蒂小姐，出事的是您哪——哦停下，哦停下！她在那儿呢！别——别让查蒂小姐跟他走，别让她跟他走！”莉齐喊道。“这女人疯了！”后面有人说。想必人人都会这样想；不料紧随查蒂身后围拢上来的人，忽然听见新郎的声音——极度激动，却带着一种神经质的坚定——清晰地响起：“这不是真的。莉齐，你说的那个女人死了。我确切知道她死了。”“看那儿！”闯来的人喊道。
-
-===Original===
-
-And he turned round in the sight of them all, the bride half turning too with the voluntary impulse, and saw behind the sea of anxious wondering faces another, which seemed to float in a mist of horror, from under the half-lifted cloud of a gray veil. He saw this face; and the rest of the wedding guests saw his, blanched with dread and misery, and knew everyone that the marriage was stopped, and Chatty no wife, and he a dishonoured man.
-Her eyes had followed his, she had not looked at him, but still held his arm, giving him a support he was incapable of giving her. The face in the background was not unknown to Chatty. She remembered it well, and with what a compunction of pity she had looked at it when she met that poor creature on the road at home, and wanted in her heart to take the lost one to her mother. She did not understand at all what was going on about her, nor what Mrs. Warrender meant, who came closely up behind, and took hold of her arm, detaching her from Dick. “Chatty, let us get home, my darling. Come, come with me. Theo will take us home,” the mother said.
-Then Chatty, turning round wondering, saw her bridegroom’s face. She looking at him earnestly for the moment, holding his arm tighter, and then said with a strange, troubled, yet clear voice: “Dick﻿—what does it mean? Dick!”
-“Come home, come home, my dearest,” cried Mrs. Warrender, trying to separate them.
-“Come back to the vestry, Cavendish,” cried Theo with threatening tones; and then arose a loud murmur of other suggestions, a tumult most unusual, horrifying, yet exciting to the spectators who closed around. The clergyman came out still in his surplice, hurrying towards the spot “Whatever the interruption is,” he said, “don’t stay there, for Heaven’s sake. Come back if you will, or go home, but don’t let us have a disturbance in the church.”
-“Chatty, go with my mother. For God’s sake, Frances, get them all away.”
-“I will not leave Dick,” said Chatty in her soft voice, “until I know what it is.” She who was so yielding and so simple, she turned round with her own impulse the unhappy young man whose arm she held, and who seemed for the moment incapable of any action of his own, and led him back towards the place from which they had come. The horror had not penetrated sufficiently into Chatty’s mind to do more than pale a little the soft colour in her face.
-
-===Chinese===
-
-他当着众人的面转过身去，新娘也身不由己地随着半转过来，只见在那一海洋般惊疑焦虑的脸后面，还有另一张脸，仿佛浮在一团恐怖的雾气里，从半掀起的灰色面纱的云翳下露出来。他看见了这张脸；其余宾客也看见了他的脸，惨白，写满恐惧与凄惨，人人都明白了：婚事断了，查蒂成不了妻子，而他也成了一个蒙羞的人。她的目光追随着他的目光；她没有看他，却仍挽着他的手臂，给他一份他自己反倒给不了她的支撑。远处那张脸，查蒂并非不认识。她记得清清楚楚——在家乡的路上遇见那可怜人的那天，她是怀着怎样怜惜的痛楚望着它的，心里还想着要把那迷途的人带回母亲身边。她全然不明白身边正在发生什么，也不明白沃伦德太太是什么意思——她紧贴着从后面上来，抓住她的手臂，把她从迪克身边拉开。“查蒂，咱们回家去，亲爱的。来，跟我来。西奥会送我们回家。”母亲说。查蒂诧异地回过头，看见了新郎的脸。她此刻恳切地望着他，把他手臂挽得更紧，然后用一种异样、惶乱却清晰的声音说：“迪克——这是什么意思？迪克！”“回家去，回家去，我最亲爱的。”沃伦德太太喊着，竭力要把两人分开。“回法衣室去，卡文迪什。”西奥声色俱厉地喊道；接着响起七嘴八舌的高声喧哗，一场极不寻常的骚乱——骇人，却又让围拢来的旁观者们心头发热。牧师还穿着白色法衣就赶了出来，匆匆走向出事地点。“不管出了什么乱子，”他说，“看在老天的份上，别站在那里。愿意的话就回来，不然就回家去，只是别让教堂里闹起来。”“查蒂，跟我母亲去吧。看在上帝份上，弗朗西丝（Frances），把她们都带走。”“我不离开迪克，”查蒂柔声说，“除非我弄明白这是怎么回事。”这个素来温顺、素来单纯的人，凭着自己的意思转过身，领着那个她挽着的、此刻仿佛全然不会自主行动的不幸青年，往他们方才来的地方走去。那份恐怖还没有深透进查蒂的心里，只不过让她脸上柔和的红润微微褪了些颜色。
-
-===Original===
-
-She had grown very serious, looking straight before her, taking no notice of anything. They all followed like so many sheep in her train, the ladies crowding together, Dick’s sister at his other hand, Mrs. Warrender close behind, Lizzie carried along with them, now crying bitterly and wringing her hands, utterly cowed by finding herself in the midst of this perfumed and rustling crowd, amid which her flushed and tear-stained face and humble dress showed to such strange disadvantage. Unnoticed by the rest, Geoff, who had wriggled out of the mass, pursued down the farther aisle a hurrying flying figure and stopped her, holding her fast.
-In the vestry Chatty began to fail a little. She relinquished Dick’s arm, and stood trembling, supporting herself by the table. “I want him,” she said, faltering a little, “mamma, to tell me﻿—what it means. There is something﻿—to find out. Dick,” with a tremulous smile, “you have concealed something. It is not that I don’t trust you﻿—but tell me”﻿—Then, still smiling, she murmured, “Lizzie﻿—and that﻿—that poor﻿—girl.”
-Dick had collected himself “My darling,” he said, “I have done wrong. I have concealed what you ought to have known. Warrender, stop before you speak. I married when I was a boy. I declare upon my soul that I had every assurance the woman was dead. My clerk saw her buried, he brought me the certificate, and her portrait, and her ring. I had no reason, no reason at all, to doubt, I have no reason now,” he said, with a sudden recovery of courage, “except what this girl says﻿—who has no way of knowing, while my information is sure. It is sure﻿—quite sure. Chatty! can you think I would have brought you here to﻿—to﻿—The woman is dead.”
-“Mr. Cavendish!” cried Lizzie loudly. “You saw her﻿—as well as I.”
-He looked at her for a moment, his face grew once more gray as ashes, he trembled where he stood. “It must have been﻿—an illusion,” he said.
-Here Warrender caught Lizzie somewhat roughly by the arm. “If this woman is here, find her,” he cried peremptorily, pushing her to the door before him. The church was still full of excited spectators whom the vergers were endeavouring to get rid of. In the aisle stood Geoff with someone veiled and muffled to the eyes. The boy was standing in front of her, like a little dog who has been set to watch. She could not move a step without a movement on his part.
-
-===Chinese===
-
-她变得十分严肃，目视前方，对一切都置若罔闻。众人如一群绵羊跟在她身后：夫人们挤作一团，迪克的姐姐扶着他另一只手，沃伦德太太紧随其后，莉齐也被裹挟着一路走来，这会儿正痛哭着、绞着手，发觉自己夹在这一片熏香与绸缣窸窣的人群中间，吓得全没了主张；她那涨红的、泪痕纵横的脸和寒素的衣裳，在这人群里显得那样格格不入。别人都没有留意，杰夫早已从人堆里钻了出去，顺着那边的走道追赶一个匆匆奔逃的身影，把她拦住，紧紧拽住不放。到了法衣室，查蒂渐渐支撑不住。她放开迪克的手臂，站在那里发颤，扶着桌子。“我要他，”她微微颤抖着说，“妈妈，要他告诉我——这是什么意思。有一件事——得弄清楚。迪克，”她颤着微笑，“你隐瞒了一件事。不是我信不过你——可你要告诉我”——随即她仍微笑着，喃喃道：“莉齐——还有那位——那位可怜的——姑娘。”迪克定住了神。“亲爱的，”他说，“我错了。我隐瞒了一件你理当知道的事。沃伦德，你先别开口。我还是个少年时结过婚。我在灵魂面前起誓，当时我握有那女人已死的十足凭据。我的办事员亲眼见她下葬，带回了证明文件、她的照片和她的戒指。我当时没有任何理由怀疑——丝毫理由也没有；现在也没有，”他说到这里，勇气忽又回来，“除了这姑娘的话——她无从知道真相，而我的消息是确凿的。确凿——千真万确。查蒂！你想，我难道会把你带到这里来——来——那女人已经死了。”“卡文迪什先生！”莉齐高声喊道，“您看见她了——跟我一样看见了。”他朝她望了一瞬，脸色又变成死灰，站在那里发起抖来。“那想必是——错觉。”他说。这时沃伦德一把抓住莉齐的手臂，未免有些粗暴。“要是这女人在这儿，就把她找出来。”他斩钉截铁地喊道，把她推到自己身前的门口。教堂里仍挤满兴奋的看客，教堂司事们正设法把他们撵出去。走道里站着杰夫，旁边是一个蒙着面纱、裹到眼睛的女人。孩子站在她面前，像一只被派了看差的小狗。她挪一步，他就要动一下。
-
-===Original===
-
-He gave to Warrender a sort of invitation with a nod of his little head. “I’ve got her here,” he said; then whispering, “It is the lady﻿—the lady that ran you over, that picked me up﻿—the lady at the Elms.”
-“At the Elms!” There rushed over Theo’s mind a recollection of Dick’s visit to the village, of his hurried departure, of agitation unnoticed at the time. “I must ask you to step into the vestry,” he said.
-“Oh, Mr. Warrender, I know you, though you don’t know me; don’t ask me to do that. What, among all those nicely dressed people, and me so!﻿—oh no, please do not ask me, please don’t ask me! What good could I do? It seems to me I’ve done harm, but I meant none. I thought I’d just come and have a peep after hearing so much about you all, and knowing him so long.”
-“Will you tell me who you are, and what is your connection with Cavendish? Come, and let us know before his face.”
-“Oh, my connection with﻿—Dear, dear! is it necessary to go into that﻿—a thing of an age ago? Oh, Lord, Lizzie, let me alone, will you! it’s all your doing. Why couldn’t you let things alone?”
-“Whatever you have to say, it had better be said before us all,” said Warrender sternly, for various members of the bridal party had straggled out, and were listening from the vestry door. He took her by the arm and led her into the room. “What is your relation to that man?” he said, keeping his hand upon her arm.
-The wedding guests made a circle round, the clergyman in his white surplice among the ladies’ gay dresses, the white figure of Chatty leaning with her hand on the table, her mother’s anxious face close behind her. Poor Dick in his spruce wedding clothes, with his ghostly face, stood drawing back a little, staring with eyes that seemed to sink deeper in their sockets as he gazed. He had never looked upon that face since he parted with her in utter disgust and misery six years before. She came in, almost forced into the enclosure of all those fine people gazing at her, with all her meretricious graces, not an imposing sinner, a creature ready to cry and falter, yet trying to set up against the stare of the ladies the piteous impudence of her kind.
-“What are you to that man?” Theo asked.
-“Oh﻿—what should I be to him? a gentleman doesn’t ask such questions.
-
-===Chinese===
-
-他朝沃伦德点了点小脑袋，算是打了个招呼。“我把她逮在这儿了。”他说；随即悄声道：“就是那位太太——驾着车撞了您、又把我捎上的那位——住在埃尔姆斯的那位。”“埃尔姆斯！”西奥脑中蓦地涌起一连串回忆：迪克那次到村里来，他那匆促的离去，那当时无人留意的心绪不宁。“我只好请您到法衣室去一趟。”他说。“哦，沃伦德先生，我认得您，您却不认得我；别叫我进去。什么，夹在那许多衣冠楚楚的人中间，瞧我这副样子！——哦不，请您别叫我进去，千万别叫我进去！我进去能顶什么用呢？依我看我已经闯了祸，可我原本没有一点恶意。听说你们这么多的事，又同他相识这么久，我想着就进来偷偷看一眼。”“你愿不愿告诉我们你是谁，同卡文迪什是什么关系？来，当着他的面说个明白。”“哦，我同——哎呀呀！那也得翻出来讲吗——老早老早的事了？哦，老天，莉齐，你饶了我行不行！全是你干的好事。你为什么就不能不管闲事呢？”“不管你有什么要说的，都当着我们大家的面说为好。”沃伦德声色俱厉地说，因为迎亲队里三三两两的人已陆续出来，正在法衣室门口听着。他抓住她的手臂，把她领进屋里。“你同那个男人是什么关系？”他说，手仍扣着她的手臂。宾客们围成一圈：穿白色法衣的牧师夹在夫人们鲜丽的衣裙中间，一身白的查蒂一手支着桌子，她母亲焦灼的脸紧贴在她身后。可怜的迪克一身簇新的婚礼服，脸如死灰，微微缩后站着，瞪眼望着，那双眼睛仿佛越瞪越深陷进眼窝。自六年前怀着满心厌恶与凄惨同她分手，他再没见过这张脸。她走了进来，几乎是被人硬推进这一圈衣饰体面、目光灼灼的人中间；她那一身搔首弄姿的风致全没了章法，全无一个气派堂堂的罪人模样，倒是个随时要哭、要发抖的可怜东西，却还想拿她那一类人可怜的泼辣，去抵挡夫人们射来的目光。“你同那个男人是什么关系？”西奥问。“哦——我同他能有什么关系？一位绅士是不问这种问题的。
-
-===Original===
-
-I﻿—I﻿—have been the same to him as I’ve been﻿—you know well enough,” she added, with a horrible little laugh that echoed all about, and made a stir among the people round.
-“Are you his wife?”
-She shuddered, and began to cry. “I﻿—I’m nobody’s wife. I’ve been﻿—a number of things. I like my freedom﻿—I﻿—” She stopped hysterical, overcome by the extraordinary circumstances, and the audience which listened and looked at her with hungry ears and eyes.
-Dick put out his arms as if to wave the crowd away. What were all these spectators doing here, looking on at his agony? He spoke in a hoarse and husky voice. “Why did you deceive me? why did you pretend you were dead, and lead me to this?”
-“Because I’ve nothing to do with you, and I don’t want nothing to do with you,” she cried; “because I’ve been dead to you these long years; because I’m not a bad, cruel woman. I wanted to leave you free. He’s free for me,” she said, turning to Warrender. “It’s not I that wants to bind him. If I made believe it was me that died, where was the wrong? I wanted to set him free. That’s not deceiving him, it was for his good, that he might feel he was free.”
-“Answer, woman. Are you his wife?”
-“What right have you to call me a woman? His wife? How can you tell whether I wasn’t married before ever I set eyes upon him?” she cried, with a hysterical laugh. “They don’t think so much of that where I came from. There! I hope you’ve had enough of me now. Lizzie, you fool, you spoilsport, you hateful creature, give me hold of your arm, and let’s go away. We’ve done you harm, Mr. Cavendish, instead of doing you good, but that is no fault of mine.”
-There was a pause as she went out of the vestry, holding Lizzie’s arm, whose sobs were audible all the way down the aisle. It did not last long, but it was as the silence of death. Then Dick spoke.
-“You see how it is. I married her when I was a boy. She deserted me in a very short time, and I have never seen her from that day to this, nearly seven years ago. Six weeks since I received information that she was dead. She tells you it was a trick, a device﻿—but I﻿—had every reason to believe it. God knows I wanted to believe it! but I thought I spared no pains. Then I went to Chatty, whom I had long loved.” Here he paused to regain his voice, which had become almost inaudible. “I thought all was right. Don’t you believe me?”
-
-===Chinese===
-
-我——我——我待他同我待旁人一个样——你们心里都清楚。”她补上一句，发出一声可怖的轻笑，笑声在四下里回荡，惊得周围的人一阵骚动。“你是他的妻子吗？”她打了个寒噤，哭了起来。“我——我谁的妻子也不是。我当过——好些个角色。我喜欢自由自在——我——”她歇斯底里地顿住了，被这非同寻常的场面，被这些竖着耳朵、瞪着眼睛如饥似渴听她看她的听众，压得再也说不出话。迪克伸出双臂，仿佛要把人群挥开。这些看客在这里做什么，看着他受刑？他声音嘶哑哽咽地说：“你为什么骗我？为什么装死，把我害到这步田地？”“因为我同你早已没有瓜葛，我也不想同你有什么瓜葛，”她嚷道，“因为这些年我在你那儿早已是死人了；因为我不是个狠毒的坏女人。我原想留你自由身。在我这儿他是自由的。”她转向沃伦德说，“要捆住他的不是我。就算我装作死的是我自己，错在哪儿呢？我是想放他自由。那不算骗他，那是为他好，好叫他知道自己自由了。”“回答，女人。你是他的妻子吗？”“你凭什么叫我女人？他的妻子？你怎么知道我遇见他以前没有嫁过人？”她带着歇斯底里的笑嚷道，“我们老家那儿，这种事不算什么。得！你们这回看我够了吧。莉齐，你这傻瓜，你这搅局的，你这讨人嫌的东西，把胳膊给我，咱们走。卡文迪什先生，我们没给您带来好处，反倒害了您，可那不是我的错。”她挽着莉齐的手臂走出法衣室，一路沿走道出去，莉齐的呜咽声清晰可闻。屋里静默了片刻。静默不长，却如死寂一般。随后迪克开了口。“你们都看见了，事情就是这样。我还是个少年时娶了她。她没过多久就弃我而去，从那天到今天，将近七年，我再没见过她。六个星期前，我得到她死了的消息。她告诉你们那是个圈套、一个计谋——可我——当时有一切理由相信那是真的。上帝知道我多么愿意相信！我也自问不遗余力地查证过。然后我才去向查蒂求婚——我早已爱她多时。”说到这里他停下来缓声气，他的声音已低得几乎听不见了。“我以为一切都妥当了。你们不信我吗？”
-
-===Original===
-
-he cried hoarsely, holding out his hands in appeal. At first his little sister was the only one who responded. She threw herself weeping upon one of his outstretched arms and clasped it. Chatty had been put into a chair, where she sat now very pale, under the white mist of the veil, beginning to realise what it was that had happened. When she heard the anguish in Dick’s voice, she suddenly rose to her feet, taking them all by surprise. Instinctively the party had separated into two factions, his side and her side. The group about Chatty started when she moved, and Theo seized hold almost roughly of her elbow. But Chatty did not seem sensible of this clutch. She went forward to the bridegroom so disastrously taken from her, and took his other hand in hers. “I believe you﻿—with all my heart,” Chatty said. “I blame you for nothing, oh, for nothing. I am sorry﻿—for us both.”
-“Take her away, mother. The carriage has come round to the vestry door. Chatty! This is no longer any place for you.”
-Chatty looked round upon her faction, who were encircling her with dark or miserable looks. “We are very unfortunate,” she said, “but we have done nothing that is wrong.”
-“Chatty, O Chatty, my darling, come away. You cannot stay any longer here.”
-“What, without a word to Dick, mother! Speak to him. He is the most to be pitied. We never thought we should have to say goodbye again.” Here she paused and the tears came. She repeated in a voice that went to the hearts of all the staring, excited spectators, “I am sorry﻿—for us both.”
-“God bless you, Chatty! God bless you, my own love! And must we part so?” cried poor Dick, falling down upon his knees, and sobbing over the hands which held his. He was altogether broken down. He knew there was nothing to be said to him, or for him. He was without help or hope. For a moment even Warrender, who was the most severe, could say nothing in sight of this lamentable scene﻿—the bride and her bridegroom, who had been pronounced man and wife half-an-hour before, and now were parting﻿—perhaps forever﻿—two people between whom there was now no bond, whose duty would be to keep apart. Chatty stooped over him, whom she must see no more, her white veil fell over him covering them both, she laid her pale cheek against his. “It is not our fault. We are very unfortunate. We must have patience,” she said.
-
-===Chinese===
-
-他嘶哑地喊道，伸出双手恳求。起初应声的只有他的小妹妹。她扑到他那伸出的臂膀上，哭着抱住它。查蒂被安置在一把椅子里，此刻坐在那里，面纱的白雾下脸色十分苍白，开始明白过来发生了什么事。听见迪克声音里的剧痛，她蓦地站起身来，众人无不吃惊。这一行人早已本能地分成两派，他的一边和她的一边。查蒂一动，围着她那群人都一惊，西奥几乎粗暴地抓住她的臂肘。可查蒂仿佛全没觉出这一抓。她朝那位如此横遭离散的新郎走去，把他另一只手握在自己手里。“我相信你——全心全意地相信，”查蒂说，“我什么都不怪你，哦，什么都不怪。我只是难过——为我们两个难过。”“把她带走吧，妈妈。马车已经绕到法衣室门口了。查蒂！这里不再是您待的地方了。”查蒂环视自己这一派的人，他们正阴沉沉、凄惶惶地围着她。“我们非常不幸，”她说，“但我们没有做错任何事。”“查蒂，哦查蒂，我的宝贝，走吧。你不能再待在这里了。”“什么，跟迪克一句话不说就走吗，妈妈！同他讲讲话吧。他才是最可怜的人。我们谁也没想到还要再道一次别。”说到这里她停住了，眼泪落了下来。她又说了一遍，那声音一直进了所有瞪眼兴奋的旁观者的心里：“我只是难过——为我们两个难过。”“上帝保佑你，查蒂！上帝保佑你，我亲爱的人！我们就这样分手了吗？”可怜的迪克喊道，双膝跪倒，伏在她握着他的那双手上抽泣。他彻底垮了。他知道没有人能对他说什么，也没有什么可替他说的。他孤立无援，再无指望。有一刻，连最严峻的沃伦德，面对这凄惨的一幕也说不出话来——新娘与新郎，半个钟头前刚被宣布结为夫妇，现在就要分别了——也许是永别——两个人之间如今再无纽带，他们的本分是彼此远离。查蒂俯向这个她再不能相见的人，她的白纱落下来罩住他，把两人都罩在里面，她把自己苍白的脸颊贴上他的脸颊。“这不是我们的错。我们非常不幸。我们要有耐心。”她说。
-
-===Original===
-
-He kept on kneeling there, following her with his eyes, while her brother and her mother led her away, then with a groan covered his face with his hands. Was this the end?
-
-===Chinese===
-
-他仍跪在那里，目送她的哥哥和母亲把她领走，然后一声呻吟，双手掩住了脸。这就完了么？
-
-## XLIX / 第四十九章
-===Original===
-
-Two little girls are as unlike as anything can be to one little boy. This gave Warrender a sort of angry satisfaction in the ridiculous incident which had happened in his life. For it is a ridiculous incident. When a man is hardened to it, when he has had several children and is habituated to the paternal honours, it may be amusing and interesting and all the rest. But scarcely a year after his marriage, when he was not quite four-and-twenty, to be the father of twins! He felt sometimes as if it was the result of a conspiracy to make him ridiculous. The neighbouring potentates, when he met them, laughed as they congratulated him. “If you are going to continue like this, you will be a patriarch before you know where you are,” one of them said. It was a joke to the entire country round about. Twins! He felt scarcely any of the stirrings of tenderness in his heart which are supposed to move a young father, when he looked at the two little yawning, gaping morsels of humanity. If there had been but one, perhaps!﻿—but two! He was the laughingstock of the neighbourhood, he felt. The sight of his wife, pale and smiling, touched his heart indeed. But even this sight was not without its pangs. For alas! she knew all about this position which was so novel to him. She understood the babies and their wants, as it was natural a mother who was already experienced in motherhood should. And finally she was so far carried away by the privileges and the expansion of the moment as to ask him﻿—him! the last authority to be consulted on such a subject﻿—whether Geoff was delighted to hear of his little sisters. Geoff’s little sisters! The thought of that boy having anything to do with them, any relationship to claim with *his* children clouded Warrender’s face. He turned it away, and Lady Markland, in the sweet enthusiasm of the moment, fortunately did not perceive that change. She thought in her tender folly that this would make everything right; that Geoff, as the brother of his little girls, would be something nearer to Theo, claiming a more favourable consideration. She preserved this hope for some time, notwithstanding a great many signs to the contrary. Even Theo’s dark face, when he found Geoff one day in his mother’s room, looking with great interest at the children, did not alarm the mother, who was determined not to part with her illusion.
-
-===Chinese===
-
-两个小女孩同一个男孩之间，可以说毫无相似之处。这一点让沃伦德对生活中发生的这桩荒唐事，生出一种带怒气的满足。因为这确是一桩荒唐事。等一个人惯了，生过几个孩子、做惯了父亲的名分，这事也许有趣、有味，什么都好。可他结婚还不满一年、年纪尚不满二十四岁，就当上了双胞胎的父亲！他有时觉得，这仿佛是一场叫他出丑的阴谋的结果。左近的乡绅显贵们碰见他，一边道贺一边笑。“照你这么下去，等你回过神来，就成族长啦。”有一位这么说。这成了方圆整个乡里的一桩笑谈。双胞胎！望着那两个打着哈欠、剳着小嘴的小人儿，他心里几乎全然感觉不到人们以为年轻父亲该有的那阵柔情。要是只有一个，倒也罢了！——可这是两个！他觉得自己成了左近一带的笑柄。妻子苍白含笑的模样，倒确实让他心里一动。可就连这情景也不是全无苦味。因为唉！他在这局面里样样都是生手，她却样样在行。她懂婴儿，懂他们的需要——一个已经做过母亲、有经验的女人，懂这些原是天性。到最后，她被此刻的特权和欢喜冲昏了头，竟然问他——问他！在这类题目上最不该问的人——杰夫听了有小妹妹的消息，是不是高兴。杰夫的小妹妹！想到那男孩同她们有任何瓜葛、同*他的*孩子攀上任何关系，沃伦德的脸就阴下来。他把脸扭了过去；马克兰夫人正沉浸在此刻甜蜜的欢悦里，幸而没有察觉这一变化。她怀着温柔的痴心，以为这一来就万事妥帖了；以为杰夫作为小姑娘们的哥哥，同西奥就近了一层，能讨得更多的照拂。此后好一段时间她都抱着这个希望，尽管种种迹象恰恰相反。甚至有一天，西奥撞见杰夫在母亲房里兴致勃勃地看孩子，脸沉了下来——这也没能让这位母亲警觉，她打定主意不放弃自己的幻想。
-
-===Original===
-
-“Do you think it right to have a boy of Geoff’s age here in your room?” he said. “Oh, Theo, my own boy!﻿—what harm can it do?” she had said, so foolishly, forgetting that Geoff’s crime in the eyes of his young stepfather was exactly this, that he was her own boy.
-Thus the circumstance which everyone concerned hoped was to make the most favourable change in the position did only intensify its difficulties. Geoff naturally was more thrown into the society of his stepfather during his mother’s seclusion, and Geoff was very full of the new event and new relationships, and was no wiser than his mother so far as this was concerned. When they lunched together the boy was so far forgetful of former experiences as to ply Theo with questions, as he had not done since the days when the young man was his tutor, and everything was on so different a footing. Geoff’s excitement made him forget all the prudence he had acquired. His “I say, Warrender,” over and over repeated drove Theo to heights of exasperation indescribable. Everything about Geoff was offensive to his stepfather: his ugly little face, the nervous grimaces which he still made, the familiarity of his address, but above all the questions which it was impossible to silence. Lady Markland averted them more or less when she was present, and Geoff had learnt prudence to some extent, but in his excitement he remembered these precautions no more.
-“I say, Warrender! shall you take mamma away? Nurse says she must go for a change. I think Markland is always the nicest place going, don’t you?”
-“No, I prefer the Warren, as you know.”
-“Oh!” Geoff could scarcely keep out of his voice the wondering contempt with which he received this suggestion: but here his natural insight prevailed, and a sort of sympathetic genius which the little fellow possessed. “To be sure, I like the Warren very much indeed,” he said. “I suppose what makes me like Markland best is being born here.”
-“And I was born there,” Theo said.
-“Yes, I know. I wonder which the babies will like best. They are born here, like me; I hope they will like Markland. It will be fun seeing them run about, both the same size, and so like. They say twins are always so like. Shall we have to tie a red ribbon round one and a blue ribbon round the other, as people do?”
-To this question the father of the babies vouchsafed no reply.
-
-===Chinese===
-
-“你觉得让一个杰夫这么大的男孩待在你房里合适吗？”他说。“哦，西奥，我亲生的孩子！——那能有什么坏处呢？”她当时这样答，答得那样傻，忘了在年轻继父眼里，杰夫的罪过恰恰就在这里——他是她亲生的孩子。于是，人人指望能叫局面为之大好的这件事，反倒只叫难处更深了。母亲坐月子期间，杰夫自然更多地同继父相处；杰夫满心装着这桩新事、这些新关系，在这一点上，他同母亲一样没有眼力。两人一起吃午饭时，这孩子竟把从前的教训忘了个干净，缠着西奥问长问短——自打这位年轻人做他家庭教师、一切还大不相同以来，他就不曾这样过。杰夫一兴奋，把学会的种种谨慎全忘了。他一声声“我说呀，沃伦德”，翻来覆去，把西奥气到了难以言说的高度。杰夫身上的一切都惹继父厌：那张丑丑的小脸，至今还不时抽动的神经质的怪相，说话那股不见外的劲儿，而最惹厌的，是那些怎么也堵不住的问题。马克兰夫人在场时还能岔开几句，杰夫也多少学了点乖，可他一兴奋，这些小心全忘到脑后。“我说呀，沃伦德！您要带妈妈走吗？奶奶说她得换个地方养养。我看马克兰一向是最好的地方，您说呢？”“不，我更喜欢沃伦，这你是知道的。”“哦！”杰夫的声音里几乎藏不住听闻此话时的惊异与轻蔑；可这时他天生的洞察力、这小家伙身上一种善解人意的心性占了上风。“当然啦，沃伦我也实在非常喜欢，”他说，“我想，叫我顶喜欢马克兰的，是因为我生在这儿。”“而我生在那儿。”西奥说。“是啊，我知道。不知道小宝宝们会最喜欢哪儿。她们生在这儿，跟我一样；我希望她们喜欢马克兰。看她们跑来跑去一定好玩，两个一般大，又那么像。人家说双胞胎总是很像的。咱们是不是也得照人家的样子，一个系红丝带，一个系蓝丝带？”对这个问题，双胞胎的父亲未赐答复。
-
-===Original===
-
-“Nurse says they are not a bit like me,” Geoff continued, in a tone of regret.
-“Like you! Why should they be like you?” said Warrender, with a flush of indignation.
-“But why not, Warrender? Brothers and sisters are alike often. You and Chatty are a little alike. When I am at Oxford, if they come to see me, I shall like fellows to say, ‘Oh, I saw your sisters, Markland.’ ”
-“Your sisters!” Theo could scarcely contain his disgust, all the more that he saw the old butler keeping an eye upon him with a sort of severity. The servants in the house, Theo thought, all took part with Geoff, and looked to him as their future master. He continued hastily: “I can only hope they will prefer the Warren, as I do, for that will be their home.”
-“Oh!” cried Geoff again, opening round eyes. “But if it isn’t our home, how can it be theirs? They don’t want a home all to themselves.”
-“I think they do,” said Theo shortly.
-The boy gave him a furtive glance, and thought it wise to change the subject. “Mrs. Warrender is there now. Oh, I say! she will be granny to the babies. I should like to call her granny too. Will she let me, do you think, Warrender? She is always so kind to me.”
-“I should advise you not to try.”
-“Why, Warrender? Would she be angry? She is always very kind. I went to see her once, as soon as she came home, and she was awfully kind, and understood what I wanted.” Geoff paused here, suddenly catching himself up, and remembering with a forlorn sense that he had gone a long way beyond that in his little life, the experiences which were sufficiently painful, of that day.
-“It requires a very wise person to do that,” said Warrender, with an angry smile.
-“Yes, to understand you quite right even when you don’t say anything. I say, Warrender, if mamma has to go away for a change, when shall we go?”
-“We!” said Warrender significantly. “Are you also in want of a change?”
-The boy looked up at him suddenly, with a hasty flush. The tears came to his brave little eyes. He was overpowered by the sudden suggestion, and could not find a word to say.
-“Markland is the best change for you, after Eton,” said Theo. “You don’t want to travel with a nursery, I suppose.”
-Geoff felt something rise in his throat. Why, it was his own nursery, he wanted to say. It was his own family. Where should he go but where they went?
-
-===Chinese===
-
-“奶奶说她们一点也不像我。”杰夫接着说，语气里满是遗憾。“像你！她们凭什么要像你？”沃伦德说，脸上泛起一阵怒意。“可为什么不呢，沃伦德？兄弟姐妹常常相像的。您和查蒂就有点像。等我上了牛津，她们要是来看我，我爱听同学们说：‘哦，我看见你妹妹了，马克兰。’”“你妹妹！”西奥几乎压不住心头的厌恶，尤其因为那位老管家正以一种近乎严厉的神色盯着他。西奥觉得，这宅子里的仆人全都向着杰夫，把他当作未来的主人。他慌忙接着说：“我只希望她们像我一样更喜欢沃伦，因为那才是她们的家。”“哦！”杰夫又喊起来，睜圆了眼睛。“可既然那不是我们的家，怎么会是她们的家呢？她们用不着单独有个家呀。”“我看用得着。”西奥简短地说。孩子偷偷瞟了他一眼，觉得还是换个话题为妙。“沃伦德太太现在就住在那儿。哦，我说呀！她要做小宝宝的奶奶了。我也想叫她奶奶。您看她肯吗，沃伦德？她一向待我那么好。”“我劝你别试。”“为什么，沃伦德？她会生气吗？她一向非常和气。她刚回家那阵子，我去看过她一次，她好得不得了，还懂我要什么。”杰夫说到这里忽然收住，凄然想起自己在小小的一生里早已走远，远远越过了这一步——那一天的经历，已经够痛的了。“那可得非常聪明的人才办得到。”沃伦德带着怒意微笑道。“是啊，哪怕你什么都不说，也能把你看得透透的。我说呀，沃伦德，要是妈妈得出门换换空气，咱们什么时候走？”“咱们！”沃伦德意味深长地说。“你也需要换换空气？”孩子猛地抬起头看他，脸上一阵急红。眼泪涌上那双勇敢的小眼睛。这突如其来的话把他击懵了，一个字也说不出来。“对你来说，最好的换换空气就是马克兰，下了伊顿回家来。”西奥说。“我想你总不至于想带着一屋子奶奶娃娃去旅行吧。”杰夫觉得有什么东西涌上喉头。那本是他的家、他的育儿室，他想这样说。那是他自己的一家人。他们去哪儿，他能去哪儿呢？
-
-===Original===
-
-But the words were stopped on his lips, and his magnanimous little heart swelled high. Oh, if he could but fly to his mother!﻿—but to her he had learnt never now to fly.
-“Wherever we may go,” said Warrender coldly, “I think you had much better spend your holidays here;” and he got up from the table, leaving Geoff in a tumult of feelings which words can scarcely describe. He had suffered a great deal during the past year, and had said little. A sort of preternatural consciousness that he must keep his own secret, that he must betray nothing to his mother, had come upon him. He sat now silent, his little face twitching and working, a sudden new, unlooked-for horror stealing over him, that he was to be separated from his mother; that he was to be left behind while they went away. It did not seem possible, and yet, with all the rapidity of a child’s imagination, Geoff’s mind flashed over what might happen﻿—he to be left alone here, while *they* went away. He saw his mother go smiling into the carriage, thinking of the babies, in their little white hoods, little dolls﻿—oh no, dear little helpless creatures, to whom the boy’s heart went out; his little babies as well as his mother’s. But of course she would think of them. She must think of them. And Geoff would be left behind, with no one, nobody to speak to, the great rooms all empty, only the servants about. He remembered what it had been when his mother was married; but then he had the hope that she would come back to him, that all would be well: and now he knew that never, never, as of old, could he have her back. Geoff did not budge from the table for some time after, but sat with his elbows on it and his head in his hands, in the attitude which he had so often been scolded for, with nobody to scold him or take any notice. He thought to himself that he might put his elbows on the table as much as he liked, and nobody would care. But this thought only made the position more terrible. It was only the return of the servants to clear the table, and the old butler’s question, “What’s the matter, Master Geoff?” that roused him. The butler’s tone was far too sympathetic. He was an old servant, and the only one in the house who did not call poor little Geoff My lord. But the boy was not going to accept sympathy. He sprang up from the table with a “Nothing’s the matter.
-
-===Chinese===
-
-话到嘴边咽了回去，他那小小的宽宏的心高高地胀起来。哦，要是能扑到母亲怀里该多好！——可他早已学会，如今再也不能扑到她那里去了。“不管我们去哪儿，”沃伦德冷冷地说，“我看你的假期还是在这儿过的好。”说罢他离席而起，撇下杰夫，任他心潮翻涌，非言语所能形容。这一年来他受了多少苦，却很少说。一种超乎年龄的自觉压上了他：他必须守住自己的秘密，绝不能向母亲泄露半分。他此刻默默坐着，小脸抽动着、扭曲着，一种猝不及防的、崭新的恐惧悄悄爬上心头：他就要同母亲分开了；他们要走，他将被留下。这看着不像真的，然而孩子的想象力何其迅疾，杰夫的脑子一闪就掠过了种种可能——*他们*走了，把他独自留在这里。他看见母亲含笑上了马车，心里想着小宝宝们——戴着小白帽，像一对小娃娃——哦不，是两个亲爱无助的小生命，孩子的心全扑在他们身上；他们是母亲的小宝宝，也是他的小宝宝。可她当然会想着她们。她必定想着她们。而杰夫会被留下，身边空无一人，没有人说话，一间间大屋子空空荡荡，只有仆人们转来转去。他记起母亲出嫁那时的情形；可那时他还存着希望，盼她会回到他身边，盼一切都会好起来：而如今他知道，往日那样，永远、永远不会再有了。此后好一阵子，杰夫一动不动坐在桌边，胳膊肘支在桌上，双手抱着头——那副样子他挨过多少回训——如今却没有一个人来训他，也没有一个人理他。他心想，如今自己爱怎么把胳膊肘放在桌上都行，没有人在乎了。可这念头只叫处境更可怕。直到仆人进来收拾桌子、老管家问一声“怎么了，杰夫少爷？”，他才回过神来。管家的口气太温存了。他是老仆人，也是宅子里唯一不称可怜的小杰夫“老爷”的人。可孩子不打算领这份情。他腾地从桌边跳起来，说声“没什么。
-
-===Original===
-
-I’m going out for a ride,” and hurried towards the stables, which were now his resource more and more.
-This knowledge rankled in Geoff’s heart through all the time of his mother’s convalescence. He was very brave, very magnanimous, without knowing that he was either. That he would not vex his mother was the determination of his soul. She was very sweet, sweeter than ever, but pale, and her hands so thin that you could see the light through them. Though he anticipated with a dull anguish the time when she should go away, when Warrender would take her away, leaving him behind, Geoff resolved that he would say nothing about it, that he would not make her unhappy. He would bear it; one could bear anything when one tried, even spending the holidays by one’s self. But his heart sank at the thought. Supposing she were to stay a month away﻿—that was four weeks; it was thirty days﻿—and he alone, all alone in Markland. And when she came back it would be time for him to go to school. Sometimes he felt as if he must cry out when he thought of this; but he would not say a word, he would not complain; he would bear it rather than vex mamma. When she came downstairs she was so pale. She began to walk about a little, but only with Warrender’s arm. She drove out, but the babies had to be with her in the carriage; there was no room for Geoff. He twisted his poor little face out of shape altogether in the effort to get rid of the scalding tears, but he would not betray the state of his mind; nothing, he vowed to himself, should make him worry mamma.
-One day he rode over to the Warren, pondering upon what Theo had said, that the Warren must be liked best by the babies, because it was their home. Would it ever really be their home? Would Warrender be so hard as that, to take away mamma and the babies for good, and leave a fellow all alone in Markland, because it was Geoff’s and not his own? Geoff’s little gray face was as serious as that of a man of eighty, and almost as full of wrinkles. He thought and thought what he could do to please Warrender. Though his heart rose against this interloper, this destroyer of his home, Geoff was wise, and knew that to keep his mother he must please her husband. What could he do? Not like him﻿—that was impossible.
-
-===Chinese===
-
-我出去骑马”，便匆匆往马厩去了——如今马厩越来越成了他的去处。这个自知在母亲康复的那些日子里，一直扎在杰夫心上。他非常勇敢、非常宽宏，自己却不知道自己勇敢、不知道自己宽宏。绝不惹母亲伤心，这是他灵魂里立定的主意。她甜美如故，比以往更甜美，只是苍白，那双手瘦得几乎能透光。虽然他怀着钝钝的痛楚预想着那一天——她要走、沃伦德要带她走、把他留下的那一天——杰夫打定主意绝口不提，绝不叫她难过。他忍着；人只要肯忍，什么都能忍，哪怕独自一人过假期。可一想到这个，他的心就往下沉。倘若她一去一个月——那是四个星期；是三十天——他独自一人，孤零零守在马克兰。等她回来，又该是他上学去的时候了。有时想到这些，他觉得自己非喊出来不可；可他一个字也不说，一句怨言也没有；宁可忍着，也不惹妈妈伤心。她下楼来的时候，脸色那样苍白。她开始下来走动走动了，却只挽着沃伦德的手臂。她坐车出门，可马车里必须带着小宝宝们；没有杰夫的位子了。他拼命想把滚烫的眼泪憋回去，把那张可怜的小脸拧得不成样子；可他绝不肯泄露自己的心事；他对自己发誓，无论什么都不能让他去烦妈妈。有一天他骑马去沃伦，一路上琢磨西奥的话——沃伦必定最得小宝宝们的欢心，因为那是她们的家。那真会成为她们的家吗？沃伦德会狠到那个地步吗——把妈妈和小宝宝们永远带走，把一个人孤零零撇在马克兰，就因为马克兰是杰夫的，不是他的？杰夫那张灰色的小脸绷得像八十岁的人一样凝重，皱纹也几乎一样多。他想了又想，自己能做些什么讨沃伦德的欢心。尽管他的心反抗着这个闯入者、这个毁他家的人，杰夫是有头脑的，知道要留住母亲，就必须讨她丈夫的喜欢。他能做什么呢？喜欢他——那是不可能的。
-
-===Original===
-
-Riding along, now slowly, now quickly, rather at the pony’s will than at his own, Geoff, with loose reins in his hands and a slouch in his shoulders which was the despair of Black, pondered the subject till his little mind was all in confusion. What could he do to please Warrender? He would be good to the babies, by nature, and because he liked the two funny little things, but that would not please Warrender. He would do almost anything Warrender chose to tell him, but that wouldn’t please him. What was there, then, that would? He did not know what he could do. He rode very carelessly, almost as much at the mercy of the pony as on the occasion when Theo picked him from under the wheels of the high phaeton; but either the pony was more wise, or Geoff stronger, for there was no question now of being thrown. When he came in sight of the little gate of the Warren, he saw someone standing there, at sight of whom he quickened his pace. He knew the general aspect of the man’s figure though he could not see his face, and this welcome new excitement made the heart jump up again in Geoff’s breast. He hurried along in a sudden cloud of dust, and threw himself off the pony like a little acrobat. “Mr. Cavendish!” cried Geoff, “have you come back?” with a glow of pleasure which drove all his troubles away.
-It was Dick, very brown, very thin, a little wild in his aspect and dress. “Hallo, Geoff!” he replied. “Yes, I have come back. Didn’t they expect me to come back?”
-“Oh, I don’t know. I think they wondered.”
-“That’s how it is in this world,” said the other; “nobody trusts you: as soon as you are out of sight﻿—oh, I don’t say you’re out of mind﻿—but nobody trusts you. They think that perhaps, after all, you were a villain all the time.”
-To this, naturally, Geoff had no reply to make, but he said, “Are you going in that way, Mr. Cavendish?” Upon which Dick burst into a loud laugh, which Geoff knew meant anything but laughing.
-“What do you think, Geoff?” he said. “My wife’s inside, and they’ve locked me out here. That’s a joke, isn’t it?”
-“I don’t think it’s any joke. And Chatty wants you so. Come round to the other door.”
-“Are you sure of that?” said Dick. “Here’s that fellow been here﻿—that Thynne fellow﻿—and tells me﻿—” Then he paused and looked at the boy, with another laugh. “You’re a queer confidant for a poor vagabond, little Geoff.”
-“Is it because I’m little?”
-
-===Chinese===
-
-一路上时快时慢，多半由着小马的性子而不是他自己的，杰夫手里松松挽着缰绳，肩膀耷拉着——这副坐相最叫布莱克（Black）绝望——把这事琢磨来琢磨去，直到小小的脑袋里一团乱。他能做什么讨沃伦德欢心呢？他会待小宝宝们好，这是天性，也因为他的确喜欢那两个滑稽的小东西，可那讨不了沃伦德的欢心。沃伦德吩咐他什么，他几乎都肯做，可那也讨不了欢心。那么，什么才能呢？他不知道自己还能做什么。他骑得漫不经心，几乎像那次被摔下高大的四轮马车、由西奥从车轮底下捡起来时一样听凭小马摆布；不过要么是小马学乖了，要么是杰夫长结实了，反正如今再没有被摔的问题。望见沃伦的小门时，他瞧见那儿站着一个人，一望见那人，他便催马快走。看不清脸，可那身形的大样他认得；这可喜的新鲜劲儿让杰夫的心又欢跳起来。他扬起一阵尘土匆匆赶到，像个小杂技演员似的翻身落马。“卡文迪什先生！”杰夫喊道，“您回来了？”满面喜色，把一切烦恼都赶跑了。正是迪克，晒得黑黑的，瘦瘦的，神色衣着都带几分野气。“哈啰，杰夫！”他答道。“是啊，我回来了。他们没想到我会回来吗？”“哦，我不知道。我看他们是有点纳闷。”“这个世界就是这样，”对方说，“没有人信你：人一走开——哦，我倒不是说人就把你忘了——可就是没有人信你。他们想着，说不定你从头到尾本就是个恶棍。”这话杰夫自然无从接起，只是说：“您是要从这边进去吗，卡文迪什先生？”迪克闻言放声大笑——杰夫知道，这笑声绝非笑意。“你说呢，杰夫？”他说，“我的妻子在里头，他们把我锁在外头。这够滑稽吧？”“我一点也不觉得滑稽。查蒂那么想您呢。绕到那边门去吧。”“你敢肯定？”迪克说。“那个家伙刚来过——桑恩家那家伙——还告诉我——”说到这儿他顿住，看着孩子又笑了一声。“给一个可怜的流浪汉当心腹，你这担子可古怪，小杰夫。”“是因为我小吗？”
-
-===Original===
-
-cried Geoff. “But though I am little there are a heap of things I know. I know they are all against you except Chatty. Come along and see Chatty. I want to go to her this moment and tell her﻿—”
-“I thought,” said Cavendish, “I’d wait for her here. I don’t want to make a mummy of that fellow, my brother-in-law, don’t you know, the first moment. Tell Chatty﻿—tell my wife, Geoff﻿—that I am waiting for her here.”
-Geoff did not wait for another word, but clambered on to his pony again and was off like the wind, round by the village to the other gate. Meantime Dick stood and leaned upon the wooden paling. His face was sharp and thin with illness, with eagerness and suspense, his complexion browned and paled out of its healthful English tints. But this was not because he was weak any longer, or in diminished health. He was worn by incessant travelling, by anxiety and the fluctuation of hope and fear; but the great tension had strung his nerves and strengthened his vitality, though it had worn off every superfluous particle of flesh. A keen anxiety mingled with indignation was in his eyes as he looked across the gate which the clergyman had fastened against him﻿—indignation, yet also a smile. From the moment when Geoff’s little voice had broken upon his angry reverie, Dick had begun to recover himself. “Chatty wants you so.” It was only a child that spoke. But a child does not flatter or deceive, and this was true. What Eustace Thynne thought, what anybody thought, was of little consequence. Chatty! The simple name brought a softening glow to Dick’s eye. Would she come and open to him? Would she reverse the judgment of the family by her own act, or would it be he who must emancipate Chatty? He waited with something of his old gaiety rising in his mind. The position was ludicrous. They had shut him out, but it could not be for long.
-Geoff galloped his pony to the gate, and up the little avenue, which was still very shady and green, though so much of the wood had been cut. He threw himself off and flung the reins to the gardener’s boy, who stood gazing open-mouthed at the little lord’s headlong race. The doors were not open, as usual, but Geoff knew that the drawing-room windows were seldom fastened in the summer weather. He darted along round the corner of the house, and fell against one of the windows, pushing it open.
-
-===Chinese===
-
-杰夫喊道。“别看我小，我知道的事多着呢。我知道他们全都反对您，只有查蒂例外。这就去见查蒂吧。我这会儿就想跑去告诉她——”“我想着，”卡文迪什说，“就在这儿等她。我还不想一见面就把那个家伙、我那位连襟——你明白吧——弄成一具木乃伊。告诉查蒂——告诉我妻子，杰夫——我在这儿等她。”杰夫不等他再说，翻身上了小马，一阵风似的去了，绕过村子直奔另一道门。迪克则倚着木栅栏站着。他的脸因病、因焦灼与悬望而尖瘦，肤色晒黑了又褪白了，失了英国人健康的红润。可这已不是因为他还虚弱、还在病中。他叫不停的奔波、焦灼、希望与恐惧的起落磨坏了；可这场高度的紧张也绷紧了他的神经，反而充实了他的生命力，只是磨掉了每一两多余的肉。他望着那扇被牧师闩起来挡他的门，眼里有焦灼，也有愤懑——愤懑，却也含着一丝笑。自打杰夫的小嗓门闯进他愤怒的沉思那一刻起，迪克就开始缓过来了。“查蒂那么想您呢。”说话的不过是个孩子。可孩子不谄媚、不欺人，这话是真的。尤斯塔斯·桑恩怎么想，随便什么人怎么想，都无关紧要。查蒂！这个简单的名字让迪克眼里泛起一阵暖意。她会来给他开门吗？她会亲自动手推翻全家的裁决，还是得由他来解救查蒂？他等着，心里泛起几分旧日的轻快。眼下的处境实在可笑。他们把他关在了外头，可关不了多久。杰夫催马飞奔到门前，跑上小林荫道——虽然砍去了许多树木，道上依旧浓荫青翠。他翻身下马，把缰绳扔给园丁的儿子；那孩子张着嘴，正呆看小老爷这一路狂奔。大门照常关着，可杰夫知道，夏天里客厅的窗户难得上闩。他沿着屋角一路飞奔，撞在一扇窗上，把它推开了。
-
-===Original===
-
-In the drawing-room there seemed a number of people assembled, whom he saw vaguely without paying any attention. Mr. and Mrs. Thynne, Warrender, in a group, talking with their heads together, Mrs. Warrender standing between them and the tranquil figure of Chatty, who sat at work at the other end of the room, taking no part in the consultation of the others, paying no heed to them. Chatty showed an almost ostentation of disregard, of separation from the others, in her isolated place and the work with which she was busy. She looked up when Geoff came stumbling through the window, with a little alarm, but she did not look as if she expected anyone, as if she had heard who was so near at hand. The boy was covered with dust and hot with haste, his forehead bathed in perspiration. He called out to her almost before he was in the room: “Chatty! Mr. Cavendish is outside at the gate. They will not let him come in. He sent me to tell you.”
-Chatty rose to her feet, and the group in the end of the room scattered and crowded to the window. Theo seized his stepson by the collar, half choking the boy. “You confounded imp!” he cried, “what business is that of yours?”
-“Geoff, where, where?” Chatty rushed to the child and caught his hand. He struggled in Theo’s grasp, in a desperate, nervous anguish, fearing he could not tell what﻿—that he would be strangled, that Chatty would be put in some sort of prison. The strangling was in progress now; he called out in haste, that he might get it out before his breath was gone﻿—
-“Oh, run, Chatty! The little gate in the road﻿—the wooden gate.” She seemed to flash past his eyes﻿—his eyes which were turning in his head, with the pressure and the shaking of Warrender’s arm. Then the child felt himself suddenly pitched forward and fell, stunned for the moment, and thinking, before consciousness failed him, that all was over, and that he was killed indeed﻿—yet scarcely sorry, for Chatty had his message and he had fulfilled his commission before he died.
-Chatty flew along the shady paths, a line of whiteness fluttering through sunshine and shadow. She called out her lover’s name as she approached the gate. She had neither fear nor doubt in her mind. She did not know what news he was going to bring her, what conclusion was to be put to the story. She called to him as soon as he was within hearing, asking no questions, taking no precautions.
-
-===Chinese===
-
-客厅里似乎聚着一群人，他恍恍惚惚看见，并未留意。桑恩先生和桑恩太太、沃伦德凑作一堆，交头接耳地商量；沃伦德太太站在他们与查蒂之间——查蒂安安静静坐在房间那头做针线，不参与旁人的商议，也不理会他们。查蒂坐在冷清的角落里，埋头做活，那份不理不睬、那份与人疏离，几乎成了一种故意摆出来的姿态。杰夫跌跌撞撞翻窗进来时，她抬头望了望，微微一惊；可她那神情不像在盼什么人，不像已经听说谁就近在咫尺。孩子满身尘土，跑得浑身发热，额上汗涔涔的。人还没进屋就喊起来：“查蒂！卡文迪什先生在大门外头。他们不让他进来。他叫我来告诉你。”查蒂霍地站起，屋那头的一堆人顿时散开，涌向窗口。西奥一把揪住继子的领口，差点把孩子勒得背过气去。“该死的小浑蛋！”他吼道，“这关你什么事？”“杰夫，在哪儿，在哪儿？”查蒂扑到孩子跟前，抓住他的手。他在西奥的钳制里挣扎，一阵拼命的、神经质的苦楚，怕自己也说不清怕什么——怕被勒死，怕查蒂被关进什么牢里。勒杀正在进行；他急急喊出来，好赶在气绝之前把话喊完——“快跑，查蒂！路边的小门——木头门！”她仿佛一道白光从他眼前掠过——他的一双眼在沃伦德手臂的挤压摇撼下直往上翻。随后孩子只觉自己被猛地往前一掣，摔了出去，一时昏了过去；失去知觉前他想，这下完了，自己真的被打死了——却几乎不觉得难过，因为查蒂得到了他的口信，他死前把差事办完了。查蒂沿着浓荫的小径飞奔，一道白影在光与影里飘掠。临近大门时，她唤着爱人的名字。她心里没有惧，也没有疑。她不知道他将带给她什么消息，这故事将有个怎样的收梢。一进听力所及，她便唤他，不问一句话，不留一分退路。
-
-===Original===
-
-“Dick, Dick!” Behind her, but at some distance, Minnie too fluttered along, inspired by virtuous indignation, which is only less swift than love and happiness. The gentlemen remained behind, even Eustace perceiving that the matter had now passed beyond their hands. This is one of the points in which men have the advantage over women. They have a practical sense of the point at which opposition becomes impossible. And Warrender had the additional knowledge that he had done that in his fury which at his leisure it would be difficult to account for. Mrs. Warrender, who had not been informed of the crisis, nor known upon what matter her children were consulting, was too much horrified by what had happened to Geoff to think even of Chatty. She raised the boy up and put him on a sofa, and bathed his forehead, her own heart aching and bleeding, while Warrender stood dumbly by, looking at his handiwork, his passion still hot in him, and a half frenzy of dislike and repugnance in his mind.
-
-===Chinese===
-
-“迪克，迪克！”她身后不远，明妮也一路飘然赶来，满怀正义的愤慨——义愤这东西，只比爱情与幸福慢一步。先生们留在了后头，连尤斯塔斯也看出事情如今已非他们所能左右。这正是男人胜过女人的地方之一：对什么时候反对已无可能，他们有种实际的分寸感。沃伦德还多一层自知：盛怒之下他干下的那桩事，等他从容下来，怕是很难交代。沃伦德太太事先没人告知这一场风波，也不知道儿女们在商量什么，此刻只被杰夫遭的事吓坏了，连查蒂也顾不上想。她把男孩抱起来放到沙发上，替他敷额头，自己的心疼痛滴血；沃伦德哑立一旁，看着自己的手笔，怒气未消，心里半是癫狂的厌恶与憎嫌。
-
-## XLV / 第四十五章
-===Original===
-
-After this extraordinary and terrible event there were a great many conferences and explanations, which did little good as may be understood. Dick’s life﻿—the part of it which had passed during his absence, the wanderyear which had brought such painful consequences﻿—was laid entirely open, both to his own family and all the Warrenders. There was nothing in it to be ashamed of﻿—still he had wanted to keep that episode to himself, and the consequence, of course, was that every detail became known. He had thrown himself into the wild, disorderly population on the edge of civilisation: people who lived out of reach of law, and so long as they were not liable to the tribunal of Judge Lynch, did no harm in the eyes of the community. There he had fallen in love, being clean and of pure mind, and disposed to think everybody like himself, and married in haste﻿—a girl whom his tiresome proprieties had wearied at once, and who did not in the most rudimentary way comprehend what to him was the foundation of life. He shuddered, but could give no coherent account of that time. She left him, enclosing him her “marriage lines” and a paper declaring him to be free. And from that time until she had been brought face to face with him in the vestry he had never seen her again. His old father, whom Dick had been anxious to spare from any annoyance, and who was too old to be present at the wedding, had to be called forth from his retirement to hear the whole story; his eldest brother, who was abroad, hurried home, to know what was meant by the paragraphs in the papers, and what it was all about. No particular of bitterness was spared to the unfortunate young man; the particulars of his conduct were discussed at every dinner-party. Had there been collusion? had he known all the time that the woman was not dead? Society did not quite understand the want of accordance with conventional rules that had been shown by everybody concerned. The wicked wife ought to have planned this villainous trick as a way of vengeance against him: whereas it was evident that she had meant only kindness, abandoned creature as she was. And the poor bride, the unfortunate Miss Warrender, should with all her family have sworn everlasting feud with him, whereas it was known that Chatty took his part, and would say nothing but that they were very unfortunate both.
-
-===Chinese===
-
-这场离奇而可怕的事件过后，又有过许许多多的商谈与解释，不出所料，于事无补。迪克那段生活——他离家在外度过的一段，那带来如此惨痛后果的流浪之年——向他自己家里和沃伦德全家摊了个一干二净。那段经历并没有什么可羞的——可他原想把它独自封存，结果自然是每个细节都弄得人尽皆知。他一头扎进了文明边缘那片散漫狂野的人群里：那些人活在法律够不着的地方，只要不至于闹到私刑法庭（林奇法官）跟前，在乡邻眼里便算不得作恶。就是在那儿，他堕入了情网——他心地干净、思想纯正，总以为人人都同自己一样——匆匆娶了一个姑娘；那姑娘顷刻便厌倦了他那套叫人受不了的规矩体统，而且对他视作立身之本的东西，连最起码的理解都没有。他打着寒噤，却对那段时光说不出个连贯的所以然来。她离他而去，给他寄回了“结婚证书”，还有一纸文书，声明他还自由之身。从那时起，直到她在法衣室里被带到他面前，他再没见过她。迪克一心不想让老父亲烦心，老人也年迈得不能出席婚礼；如今却不得不请他出山，把事情从头到尾听一遍。他那位远在国外的大哥也匆匆赶回家来，要弄明白报上那几段文字是什么意思，这究竟是怎么一回事。没有一丝苦味饶得过这个不幸的年轻人；他行事的细枝末节，成了每一场晚宴上的谈资。莫非其中有串通？莫非他一直就知道那女人没有死？上流社会实在看不懂：事情里头相关的每一个人，怎么都不按规矩来。照理说，那个恶妻设下这条毒计，本该是对他的报复才对：可明摆着，她虽是个堕落的人儿，却全出于一片好意。至于那位可怜的新娘，不幸的沃伦德小姐，本该连同全家同他结下不解之仇；可人人皆知，查蒂偏偏向着他，除了“他们两个都非常不幸”之外，什么话也不肯说。
-
-===Original===
-
-Women should not act like this, they should fly at each other’s throats, they should tear each other to pieces.
-But if Chatty (backed up by her mother, it was said) showed undue indulgence, this was not the case with her brother and sister. Theo’s keen temper had taken up and resented the whole matter almost with violence. He had not only treated Cavendish, and the Cavendishes generally, who were more important than the individual Dick, with harsh contumely and enmity, refusing to hear any excuse, and taking the occurrence as an insult to himself: but he had quarrelled with his mother, who was disposed to forgive, and with still more vehemence with Chatty, who made no pretence of any wrath, but believed Dick’s story fully, and would not hear anything against him. Chatty had a soft obstinacy about her which nobody had known till now. She had not broken down, nor hidden herself from her family, nor taken any shame to herself. She had even received him, against the advice of everybody, in a long interview, hearing everything over again, and fully, from his own lips, and had kissed him (it was whispered) at parting, while her mother and his sister looking on could do nothing but cry. There began after a while to be many people who sympathised with these two unhappy lovers﻿—who were not so unhappy either, because they understood and had faith in each other. But Theo made an open quarrel with his mother and sister after this meeting. He was furious against both of them, and even against his wife when it became known that she had gone to see and sympathise with them. Warrender declared that he would consider any man his enemy who spoke to him of Cavendish. He was furious with everything and everybody concerned. He said that he had been covered with shame, though how no one could tell. Lady Markland, who also was on the side of Dick, was helpless to restrain her young husband. She too, poor lady, began to feel that her lot was not one of unmixed good, nor her bed of roses. Though the force of events had carried Theo over all the first drawbacks to their marriage, he had never recovered the bitterness and exasperation which these had given.
-
-===Chinese===
-
-女人不该这样行事；她们该扑上去掐住对方的咽喉，该把对方撕成碎片。如果说查蒂（据说有她母亲撑腰）显得过于宽纵，她的哥哥姐姐却全然不是这样。西奥那暴烈的性子把整桩事揽在身上，愤懑得近乎狂暴。他不仅对卡文迪什——对卡文迪什全家（这一家可比迪克个人要紧得多）——恶语相向、敌意相加，什么解释都不听，把这场变故当作对他的冒犯；还同倾向于宽恕的母亲吵了，同查蒂吵得更凶——查蒂毫无愤懑之态，只是全然相信迪克的说法，什么不利于他的话都不听。查蒂身上有一种柔性的执拗，直到此时才为人所知。她没有垮，没有躲着家里人，也没有引以为耻。她甚至不顾所有人的劝阻，同他长谈了一场，把他的一切又从头、原原本本亲耳听了一遍；分别时还吻了他（有人这样窃窃私语），她母亲和他姐姐在一旁看着，除了哭什么也做不了。过了一阵，开始有许多人同情这对不幸的恋人——其实他们也不算怎么不幸，因为他们彼此了解，彼此信任。可那次会面之后，西奥同母亲和妹妹公然吵翻了。他对她们两个都怒不可遏；待到传出他妻子也去看过她们、也表过同情，连妻子也一起恼上了。沃伦德放话：谁同他提卡文迪什，他就把谁当仇人。凡与这事相干的一切人、一切事，他一概狂怒相向。他说自己蒙尽了羞耻——可怎么个蒙法，谁也说不上来。马克兰夫人也站在迪克一边，却拿她的年轻丈夫毫无办法。她也开始觉得——这位可怜的夫人——自己的命运并非纯然是福，她的床榻也并非铺满玫瑰。虽说情势的推力带着西奥跨过了这桩婚事最初的重重不顺，可那些不顺结下的怨毒与愤懑，他始终没能消掉。
-
-===Original===
-
-He had not forgiven her, though he adored her, for being still Lady Markland, and though he lived at Markland with her, yet it was under a perpetual protest, to which in moments of excitement he sometimes gave utterance, but which even in silence she was always conscious of. His smouldering discontent burst forth on the occasion given him by this *mariage manqué*. The rage that filled him was not called forth by Dick Cavendish alone. It was the outflow of all the discontents and annoyances of his life.
-And Minnie’s outraged virtue was almost more rampant still. That Eustace should have any connection with a scandal which had even got into the newspapers, that a girl who was his sister-in-law should have got herself talked about, was to Minnie a wrong which blazed up to heaven. “For myself, I should not have minded,” she said, “at least, however much I minded I should have said as little as possible; but when I think that Eustace has been made a gazing-stock to all the world through me﻿—oh, you may think it extravagant, but I don’t. Of course, he has been made a gazing-stock. ‘Brother-in-law to *that* Miss Warrender, you know’﻿—that is how people talk, as if it could possibly be his fault. I am sure he bears it like an angel. All he has ever said, even to me, is, ‘Minnie, I wish we had looked into things a little more beforehand,’ and what could I say? I could only say you were all so headstrong, you would have your own way.”
-“Next time he says so, you will perhaps refer him to me, Minnie. I think I shall be able to answer Mr. Thynne!”
-“Oh,” cried Minnie, “by making a quarrel! I know your way of answering, mamma. I tell Eustace if I had been at home it never, never could have happened. I never cared about that man from the first. There was always something in the look of his eyes: I told Eustace before anything happened﻿—something about the corner of his eyes. I did not like it when I heard you had seen so much of him in town. And Eustace said then, ‘I hope your mother has made all the necessary inquiries.’ I did not like to say: ‘Oh, mamma never makes any inquiries!’ but I am sure I might have said so. And this is what it has come to! Chatty’s ruin﻿—yes, it is Chatty’s ruin, whatever you may say. Who will ever look at her﻿—a girl who has been married and yet isn’t married? She will never find anyone.
-
-===Chinese===
-
-他爱她爱得发狂，却始终没有原谅她还是马克兰夫人这件事；他虽然同她一起住在马克兰，却无时无刻不是一种抗议的姿态——激动的时刻他有时会把它说出口，即便不说，她也时刻感觉得到。这桩*未成的婚事*（mariage manqué）给了他由头，他那闷烧的怨气一下子全喷了出来。填满他的狂怒，并非单为迪克·卡文迪什而发。那是他半生一切怨愤与怄气的总宣泄。而明妮那被冒犯的道德感，闹腾得几乎更凶。尤斯塔斯竟同一桩连报纸都登了的丑闻沾了边，他小姨子一个姑娘家竟闹得满城风雨——在明妮看来，这冤屈直冲云霄。“要是我自己，我本不会在意，”她说，“至少，不论多在意，我也会尽量少说；可一想到尤斯塔斯因为我成了全天下的笑柄——哦，你们可以说我小题大做，我可不这么看。他当然是成了笑柄。‘就是*那位*沃伦德小姐的姐夫，你知道吧’——人家就这么讲，倒好像这能是他的错似的。我敢说他忍得像个天使。他连对我，统共只说过一句：‘明妮，早知道咱们事先多打听打听就好了。’我能说什么呢？我只能说，你们一个个都那么倔，非由着自己的性子不可。”“下回他再这么说，你不妨让他来找我，明妮。我倒要看看我能不能回桑恩先生的话！”“哦，”明妮叫道，“回话就是吵架呗！您回话的路数我知道，妈妈。我跟尤斯塔斯说，要是我在家，这事万万、万万出不了。我打头就没看上那个人。他那眼神里始终有点什么：还没出事我就跟尤斯塔斯说过——就是他眼角上那点意思。后来听说您在城里同他来往那么多，我就不喜欢。尤斯塔斯当时就说：‘但愿你母亲把该打听的都打听了。’我不好说：‘哦，妈妈是从不打听什么的！’可我肯定本可以这么说。这不，就落到这一步了！查蒂毁了——是的，不管你们怎么说，查蒂是毁了。谁还会看她一眼——一个结过婚却又没结成婚的姑娘？她这辈子再也找不着人了。
-
-===Original===
-
-She will just have to live with you, like two old cats in a little country town, as Eustace says.”
-“If Mr. Thynne calls your mother an old cat, you should have better taste than to repeat it,” said Mrs. Warrender; “I hope he is not so vulgar, Minnie, nor you so heartless.”
-“Vulgar! Eustace! The Thynnes are just the best bred people in the world. I don’t know what you mean. A couple of old ladies living in a little place, and gossiping about everything﻿—everybody has the same opinion. And this is just what it comes to, when no attention is paid. And they say you have actually let him come here, let Chatty meet him, to take away every scrap of respect that people might have had. He never heard of such a mistake, Eustace says, it shows such a want of knowledge of the world.”
-“This is going too far, Minnie; understand, once for all, that what Eustace Thynne says is not of the least importance to me, and that I think his comments most inappropriate. Poor Dick is going off to California tomorrow. He is going to get his divorce.”
-Minnie gave a scream which made the thinly built London house ring, and clasped her hands. “A **divorce**!” she cried; “it only wanted this. Eustace said that was what it would come to. And you would let your daughter marry a man who has been divorced!”
-Minnie spoke in such a tone of injured majesty that Mrs. Warrender was almost cowed, for it cannot be denied that this speech struck an echo in her own heart. The word was a word of shame. She did not know how to answer; that her Chatty, her child who had come so much more close to her of late, should be placed in any position which was not of good report, that the shadow of any stain should be upon her simple head, was grievous beyond all description to her mother. And she was far from being an emancipated woman. She had all the prejudices, all the diffidences of her age and position. Her own heart cried out against this expedient with a horror which she had done her best to overcome. For the first time she faltered and hesitated as she replied﻿—
-“There can be no hard-and-fast rule; our Lord did not do it, and how can we? It is odious to me as much as to anyone. But what would you have him do? He cannot take that wretched creature, that poor unhappy girl.”
-“You mean that shameless, horrible thing, that abandoned﻿—”
-“There must be some good in her,” said Mrs. Warrender, with a shudder.
-
-===Chinese===
-
-她只好跟着您过活，像两只老猫似的守在一个乡下小城，尤斯塔斯就这么说的。”“桑恩先生要是把你母亲叫作老猫，你也该有点品味，别去学舌。”沃伦德太太说，“我希望他不至于那么粗俗，明妮，你也不至于这么没心肝。”“粗俗！尤斯塔斯！桑恩家是天下最有教养的人家。我不懂您什么意思。两位老小姐住在一个小地方，什么闲话都嚼——人人的看法都是一样。不下点心思，落的就是这么个下场。他们还说，您竟让他上这儿来了，让查蒂同他见面，把人家原本可能存的几分敬意全扫光了。尤斯塔斯说，他从来没听说过这样的失策，足见多么不通世故。”“这话太过了，明妮；你给我记住，只说这一遍：尤斯塔斯·桑恩说什么，于我无足轻重，而且我觉得他的那些议论极不得体。可怜的迪克明天动身去加利福尼亚。他要去办他的离婚。”明妮尖叫一声，震得这单薄的伦敦宅子嗡嗡回响，双手紧紧一攥。“**离婚**！”她喊道，“就差这一出了。尤斯塔斯早说过，迟早要走到这一步。您居然肯让女儿嫁给一个离过婚的男人！”明妮说话的腔调俨然受了天大委屈的贵人，沃伦德太太几乎被镇住了——无可否认，这话也在她自己心里激起了回响。这个词本是个羞耻的字眼。她不知如何作答；她的查蒂，她那近来同她亲近了许多的孩子，竟要被放进任何一种名声不好的境地，那颗单纯的头上竟要罩上任何污点的阴影——做母亲的，痛心得不亚于任何言辞所能形容。况且她远不是个新派的女人。她有着她的时代与地位的全部成见、全部畏怯。她自己心里也带着恐惧呼喊反对这条权宜之计——那恐惧她曾竭力压下去。她回话时，头一回迟疑踌躇起来——“这种事没有一成不变的规矩；我们的主尚且不这样行，我们又怎能？这在我同在任何人一样可憎。可你要他怎么办呢？总不能让他娶那个可怜虫，那个不幸的苦命姑娘。”“您是说那个无耻的怪物，那个下贱的——”“她心里总还有几分善。”沃伦德太太打着寒噤说。
-
-===Original===
-
-“She had tried to do what she could to set him free. It was not her fault if it proved more than useless. I can’t prolong this discussion, Minnie. Eustace and you can please yourselves by making out your fellow-creatures to be as bad as possible. To me it is almost more terrible to see the good in them that might, if things had gone differently﻿—But that is enough. I am going to take Chatty away.”
-“Away! where are you going to take her? For goodness’ sake don’t: they will think you are going after him﻿—they will say﻿—”
-“I am glad you have the grace to stop. I am going to take her abroad. If she can be amused a little and delivered from herself﻿—At all events,” said Mrs. Warrender, “we shall be free from the stare of the world, which we never did anything to attract.”
-“Going away?” Minnie repeated. “Oh, I think, and I am sure Eustace would say, that you ought not to go away. You should live it down. Of course people will blame *you*, they must, I did myself: but after all that is far better than to be at a place abroad where everybody would say, Oh, do you know who that is? that is Mrs. Warrender, whose eldest daughter married one of the Thynnes, whose youngest was the heroine of *that* story, you know about the marriage. Oh, mamma, this is exactly what Eustace said he was afraid you would do. For goodness’ sake don’t! stay at home and live it down. We shall all stand by you,” said Minnie. “I am sure Frances will do her very best, and though Eustace is a clergyman and ought always to show an example, yet in the case of such near relations﻿—we﻿—”
-Mrs. Warrender only turned her back upon these generous promises, walking away without any answer or remark. She was too angry to say anything: and to think that there was a germ of reality in it all, a need of someone to stand by them, a possibility that Chatty might be a subject for evil tongues, made Chatty’s mother half beside herself. It seemed more than she could bear. But Chatty took it all very quietly. She was absorbed in the story, more entertaining than any romance, which was her own story. No thought of what divorce was, or of anything connected with it, disturbed her mind. What Dick had to do seemed to her natural: perhaps anything he had done in the present extraordinary crisis would have seemed to her natural. He was going to put things right.
-
-===Chinese===
-
-“她曾尽力想放他自由。结果非但无用，也不是她的过错。这场话我不陪你说下去了，明妮。尤斯塔斯和你尽可以随意，把你们的同类往最坏里描摹。在我看来，看见他们身上那点善——倘若事情走的是另一条路，那点善本可以……——这才几乎更可怕。可够了。我要带查蒂走。”“走！您要带她上哪儿去？看老天份上别去：人家会当您是追他去——人家会说——”“你能知道住口，我很欣慰。我要带她出国。她要是能散散心、从自己心里解脱出来——无论如何，”沃伦德太太说，“我们总可以躲开世人的盯视——那盯视，我们可从没做过什么去招惹。”“出国？”明妮重复道。“哦，我看——我敢说尤斯塔斯也会这么说——您不该走。您该熬下去，让时间洗清。人家当然要怪*您*，免不了的，我自己就怪过：可这总比待在国外什么地方强——在那儿人人都会说：哦，你知道那位是谁吗？那是沃伦德太太，大女儿嫁了桑恩家的人，小女儿就是*那桩*故事里的女主角，就是那桩婚事。哦，妈妈，这正是尤斯塔斯说他怕您走的一步。看老天份上别去！待在家里熬过去。我们都会撑着您，”明妮说，“弗朗西丝必定尽心尽力；尤斯塔斯虽是牧师、该时时做个榜样，可遇到这样近的亲眷——我们——”沃伦德太太只把背一转，丢下这一片慷慨的许诺，一言不发地走开了。她气得说不出话：而想到这一切里头竟有一粒真实的种子——当真需要有人撑着她们，查蒂当真可能成为毒舌的题目——查蒂的母亲几乎乱了方寸。这仿佛超出了她受得起的。可查蒂把这一切安安静静领受了。她整个人沉浸在那个故事里，比任何传奇都更引人入胜的故事——她自己就是这个故事的主人公。离婚是什么、同离婚相连的一切是什么，这样的念头从没搅扰过她。迪克要去做的事，在她看来顺理成章：眼下这场非常的变故里，他做的无论什么事，在她看来恐怕都会顺理成章。他要把事情扳正。
-
-===Original===
-
-She did not think much for the moment what the means of doing so were, nor what in the meantime her own position was. She had no desire to make any mystery of it, to conceal herself, or what had happened. There was no shame in it so far as Chatty knew. There was a dreadful, miserable mistake. She was “very sorry for us both,” but for herself less than for Dick, who had suffered, she said to herself, far more than she, for though he had done no wrong, he had to bear all the penalties of having done wrong, whereas in her own case there was no question of blame. Chatty was so much absorbed in Dick that she did not seem to have time to realise her own position. She did not think of herself as the chief sufferer. She fell back into the calm of the ordinary life without a murmur, saying little about it. With her own hands she packed up all the new dresses, the wealth of the pretty trousseau. She was a little pale, and yet she smiled. “I wonder if I shall ever have any need for these,” she said, smoothing down the silken folds of the dresses with a tender touch.
-“I hope so, my dear, when poor Dick comes back.”
-Then Chatty’s smile gave way to a sigh. “They say human life is so uncertain, mamma, but I never realised it till now. You cannot tell what a day may bring forth. But it very, very seldom happens, surely, that there are such changes as this. I never heard of one before.”
-“No, my darling, it is very rare: but oh, what a blessing, Chatty, that it was found out at once, before you had gone away!”
-“Yes, I suppose it was a blessing; perhaps it would have been wrong, but I should never have left him, mamma, had we gone away.”
-“Oh, do not let us think of that; you were mercifully saved, Chatty.”
-“On my wedding day! I never heard that such a thing ever happened to a girl before. The real blessing is that Dick had done nothing wrong. That comforts me most of all.”
-“I don’t know, Chatty. He ought perhaps to have taken better care: at all events he ought to have let people know that he was a﻿—that he was not an unmarried man.”
-Chatty trembled a little at these words. She did not like him to be blamed, but so far as this was concerned she could not deny that he was in the wrong. It was the foundation of all. Had it been known that he was or had been married, she would not have given him her love. But at this Chatty flushed deep, and felt that it was a cruel suggestion.
-
-===Chinese===
-
-她一时也不大去想这事要怎么办成，不去想这段日子里她自己是什么处境。她无意把它弄成一件秘事，无意遮掩自己，或遮掩已发生的一切。就查蒂所知，这里头没有羞耻。只有一场可怕的不幸的错失。她“为他们两个难过”，为自己却轻些，为迪克重些——她心里说，他受的苦远比她多；因为虽说他没有做错什么，他却要担当做错了事的一切刑罚，而她自己，则谈不上任何罪责。查蒂满心都是迪克，仿佛腾不出工夫认清自己的处境。她不把自己当作头一个受难的人。她毫无怨言地回到日常生活的平静里，对这事很少开口。她亲手把那些新衣裳一件件收起来——满满一箱娇美的嫁妆。她有点苍白，却还微笑着。“不知我还有没有用得着这些的一天。”她说，用温柔的手抚平衣裳的绸褶。“但愿有，亲爱的，等可怜的迪克回来。”查蒂的微笑化作一声叹息。“人家说人世无常，妈妈，可我直到如今才真明白。一天里会出什么事，谁也说不上。可像这样的大变故，想必千难万难才碰上一回。我从前连听都没听说过。”“是没有，亲爱的，极少极少：可是哦，查蒂，幸而当时就发觉了，还没等你嫁出去，这是何等的福气！”“是，我想是福气；也许那样就错了，可要是我们当真走了，妈妈，我永远不会离开他。”“哦，咱们别想那个了；你被慈悲地救下了，查蒂。”“在我的婚礼当天！从没听说哪个姑娘家遭遇过这种事。真正的福气是迪克没有做错什么。这最叫我得安慰。”“我说不好，查蒂。他也许本该更谨慎些：至少，他早该让人知道他是一个——知道他不是个未婚的男人。”这话让查蒂微微一颤。她不愿听人责备他，可单单这一桩，她无法否认是他不对。这是一切的根子。倘若早知道他结过婚、或曾经结过婚，她就不会把爱给他了。可一想到这个，查蒂涨红了脸，只觉这念头太残忍。
-
-===Original===
-
-To find that she was not married was an endless pain to her, which still she could scarcely understand. But not to have loved him! Poor Dick! To have done him that wrong over and above all the rest, he who had been so much wronged and injured! No, no, neither for him nor for herself could it be anything but profane to wish that. Not to have loved him! Chatty’s life seemed all to sink into gray at the thought.
-“At all events,” she said, returning to those easier outsides of things in which the greatest events have a humble covering, and looking again at her pretty gowns, “they can wait, poor things, to see what will happen. If it should so be, as that it never comes right﻿—”
-“Oh, Chatty, my poor dear.”
-“Life seems so uncertain,” said Chatty, in her newborn wisdom. “It is so impossible to tell what may happen, or what a day may bring forth. I think I never can be very sure of anything now. And if it never should come right, they shall just stay in the boxes, mother. I could not have the heart to wear them.” She put her hand over them caressingly, and patted and pressed them down into the corners. “It seems a little sad to see them there, doesn’t it, mamma, and I in my old gray frock?” The tears were in her eyes, but she looked up at Mrs. Warrender with a little soft laugh at herself, and at the little tragedy, or at least the suspended drama, laid up with something that was half pathetic, half ludicrous, in the wedding clothes.
-Chatty suffered herself to be taken abroad without any very strong opinion of her own. She would have been content to adopt Minnie’s way, to go back to Highcombe and “live it down,” though indeed she was unconscious of scandal, or of the necessity of living down anything. There were some aspects of the case in which she would have preferred that﻿—to live on quietly day by day, looking for news of him, expecting what was to come. But there was much to be said on the other hand for her mother’s plan, and Chatty now, as at all times, was glad to do what pleased her mother. They went off accordingly when the early November gales were blowing, not on any very original plan, to places where a great many people go, to the Riviera, where the roses were still blowing with a sort of soft patience which was like Chatty.
-
-===Chinese===
-
-发觉自己没有结成婚，对她是无尽的痛楚，至今她仍难以理解。可要是从没爱过他呢！可怜的迪克！在旁的一切之外再添这一重亏负——他已经被亏负、被伤害得那么多了！不，不，无论为他还是为她自己，盼那个都是亵渎。从没爱过他！一想到这里，查蒂的整个生命仿佛都沉入了灰色。“无论如何，”她说，又回到事情那比较好受的表层——最重大的事变外面，原都罩着一层平常的衣裳——又望了望那些漂亮的裙子，“它们等得着，可怜的东西，看看会怎样。万一真落到那一步，永远扳不正了——”“哦，查蒂，我可怜的宝贝。”“人世看着这样无常，”查蒂说，带着她新生的智慧。“会出什么事，一天里会带来什么，全然没法预料。我想如今我对什么都再不敢十分确定了。要是永远扳不正，它们就只管待在箱子里好了，妈妈。我狠不下心穿它们。”她爱怜地把手覆在衣裳上，轻轻拍着，把它们掖进箱子角里。“看它们躺在那儿，而我穿着这件旧灰裙，有点叫人难过，是不是，妈妈？”她眼里含着泪，却抬头望着沃伦德太太，对自己、对这出小小的悲剧——或者至少是停摆了的戏文——对自己同嫁衣一起收进箱底的这半是可怜、半是可笑的东西，轻轻笑了一声。查蒂没有什么强烈的主见，由着人带她出了国。按明妮的法子回海库姆去“熬过去”，她也愿意——虽说她实在感觉不到什么丑闻，也感觉不到有什么需要熬过去。这件事的某些方面，她倒更愿意那样——安安静静一天天过下去，盼他的消息，等将要来的。可另一方面，母亲的打算也有许多道理；查蒂同往常一样，乐意做让母亲高兴的事。于是，趁十一月的狂风初起，她们动身走了——没有什么别出心裁的路线，去的是许多人都去的地方：里维埃拉。那里的玫瑰还在开着，带着一种温柔的忍耐，正像查蒂。
-
-===Original===
-
-And thus strangely out of nature, without any habitual cold, or frost, or rain, or anything like what they were used to, that winter which had begun with such very different intentions glided quietly away. Of course they met people now and then who knew their story, but there were also many who did not know: ladies from the country, such as abound on the Riviera, who fortunately did not think a knowledge of London gossip essential to salvation, and who thought Miss Warrender must be delicate, her colour changed so from white to red. But as it is a sort of duty to be delicate on the Riviera and robust persons are looked down upon, they did very well, and the days, so monotonous, so bright, with so little in them, glided harmlessly away. Dick wrote not very often, but yet now and then, which was a thing Minnie had protested against, but then, mamma, Mrs. Eustace Thynne said, *had* always “her own ways of thinking,” and if she permitted it, what could anyone say?
-
-===Chinese===
-
-就这样，在一种奇异的违逆了天时的地方——没有惯常的严寒、霜冻、阴雨，没有一样他们习见的东西——那个以截然不同的心愿开场的冬天，悄悄滑过去了。她们当然时不时遇见知道她们故事的人，可也有许多不知道的：内地来的太太小姐们——里维埃拉一带最不缺这个——幸好她们并不认为通晓伦敦的闲话是灵魂得救所必需，只当沃伦德小姐身子必定娇弱，你看她的脸色由白转红，变得多厉害。不过在里维埃拉，娇弱几乎是一种本分，身板结实的人反倒叫人看不起；她们因此过得还算顺遂。那些日子，那样单调，那样明亮，那样空空落落，无害地滑了过去。迪克来信不算勤，却也不时来一封。这事明妮抗议过；可是话又说回来，妈妈——尤斯塔斯·桑恩太太说——*一向*就是“有她自己的一套想法”，既然是她允许的，旁人还有什么话说？
-
-## XLVI / 第四十六章
-===Original===
-
-Mrs. Warrender and her daughter came home in the early summer, having lingered longer than they intended in the South. They had lingered for one thing, because a long and strange interruption had occurred in the letters from America. Dick had made them aware of his arrival there, and of the beginning of his necessary business, into the details of which naturally he did not enter. He had told them of his long journey, which was not then so rapid as now, but meant long travelling in primitive ways by wagons and on horseback, and also that he had found greater delays and more trouble than he expected. In the spring he was still lingering, investigating matters which he did not explain, but which he said might very likely facilitate what he had to do and make the conclusion more fortunate than he had anticipated. And then there came a pause. They waited, expecting the usual communication, but it did not come; they waited longer, thinking it might have been delayed by accident, and finally returned home with hearts heavier than those with which they went away. Theo came to meet them at the station, when they arrived in London. He was there with his wife in the beginning of the season. Mrs. Warrender’s anxious looks, withdrawn for the moment from Chatty, fell with little more satisfaction upon her son. He was pale and thin, with that fretted look as of constant irritation which is almost more painful to look at than the indications of sorrow. He put aside with a little impatience her inquiries about himself. “I am well enough﻿—what should be the matter with me? I never was an invalid that I know of.”
-“You are not looking well, Theo. You are very thin. London does not agree with you, I fear, and the late nights.”
-“I am a delicate plant to be incapable of late nights,” he said, with a harsh laugh.
-“And how is Frances? I hope she does not do too much: and﻿—”
-“Come, mother, spare me the catalogue. Lady Markland is quite well, and my Lord Markland, for I suppose it was he who was meant by your and﻿—”
-“Geoff, poor little fellow! he is at school, I suppose.”
-“Not a bit of it,” said Warrender, with an ugly smile. “He is delicate, you know. He has had measles or something, and has come home to his mother to be nursed. There’s a little too much of Geoff, mother; let us be free of him here, at least. You are going to your old rooms?”
-“Yes.
-
-===Chinese===
-
-初夏时分，沃伦德太太母女回到了家——她们在南方盘桓得比原打算的更久。盘桓的一个缘故，是美国的来信断了很久，来得蹊跷。迪克来信告知了抵达那边、以及必要事务的开端，细节自然没有多谈。他写过他那趟漫长的旅程——那时不像如今这么快，意味着坐大篷车、骑马，用原始的法子走长途——还写过他遇到的耽搁和麻烦比预想的更多。到了春天他还在耽搁，查证一些他未加说明的事，只说那些事很可能让他要办的事更顺当，结局比他原先指望的更圆满。然后信就断了。她们等着，等惯常的音讯，可它不来；又等了许久，想着也许是路上误了；最后回到家里，心比出门时更沉重。她们到伦敦时，西奥到车站来接。社交季刚开始，他同妻子都在城里。沃伦德太太那焦灼的目光暂时从查蒂身上移开，落到儿子身上，也没多出几分宽慰。他苍白消瘦，带着一种时时被激怒的烦躁神色——那种神色，看着几乎比愁苦的印记更叫人难受。对她的关切问询，他不耐烦地挡了回去。“我好得很——我能有什么事？据我所知，我从来不是个病夫。”“你气色不好，西奥。你瘦得很。我怕伦敦对你不相宜，还有这些熬夜。”“敢情我娇贵得连熬夜都熬不得了。”他冷笑一声说。“弗朗西丝好吗？但愿她没太操劳：还有——”“得了，妈妈，这一串单子就免了吧。马克兰夫人好得很，还有马克兰勋爵——我猜你那个‘还有’指的就是他吧——”“杰夫，可怜的小家伙！他在上学吧，我想。”“才不呢，”沃伦德说，笑得难看。“他娇贵着呢，你知道。出了麻疹还是什么，回家让他母亲照料去了。杰夫这孩子有点太多了，妈妈；至少在这儿，让我们清静清静，别提他。你们还住原来那几间屋？”“是。
-
-===Original===
-
-I thought it might be a little painful: but Chatty made no objection. She said indeed she would like it.”
-“Is she dwelling on that matter still?”
-“Still, Theo! I don’t suppose she will ever cease to dwell on it till it comes all right.”
-“Which is very unlikely, mother. I don’t give my opinion on the subject of divorce. It’s an ugly thing, however you take it; but a man who goes to seek a divorce avowedly, with the intention of marrying again﻿—That is generally the motive, I believe, at the bottom, but few are so bold as to put it frankly on evidence.”
-“Theo! you forget Dick’s position, which is so very peculiar. Could anyone blame him? What could he do otherwise? I hope I am not lax﻿—and I hate the very name of divorce as much as anyone can: but what could he do?”
-“He could put up with it, I suppose, as other men have had to do﻿—and be thankful it is no worse.”
-“You are hard, Theo. I am sure it is not Frances that has taught you to be so hard. Do you think that Chatty’s life destroyed, as well as his own, is so little? and no laws human or divine could bind him to﻿—I don’t think I am lax,” Mrs. Warrender cried, with the poignant consciousness of a woman who has always known herself to be even superstitiously bound to every cause of modesty, and who finds herself suddenly assailed as a champion of the immoral. Her middle-aged countenance flushed with annoyance and shame.
-“No, I don’t suppose you are lax,” said Theo: but the lines in his careworn forehead did not melt, and Chatty, who had been directing the maid about the luggage, now came forward and stopped the conversation. Warrender put his mother and sister into a cab, and promised to “come round” and see them in the evening. After he had shut the door, he came back and asked suddenly: “By the way, I suppose you have the last news of Cavendish. How is he?”
-“We have no news. Why do you ask? is he ill?”
-“Oh, you don’t know then?” said Warrender. “I was wondering. He is down with fever, but getting better, I believe, getting better,” he added hurriedly, as Chatty uttered a tremulous cry. “They wrote to his people. We were wondering whether you might not have heard.”
-“And no one thought it worth while to let us know!”
-
-===Chinese===
-
-我想着也许有点扎心：可查蒂没有异议。她倒是说，她愿意住。””她还在想那件事？“”还在，西奥！我想，那件事不扳正过来，她是不会不想的。“”那是万万难成的，妈妈。离婚这个题目，我不发表意见。无论怎么看，这都是件难看的事；可一个男人公开地去求离婚，为的是再娶——我相信，骨子里一般都是这个动机，只是敢把它摆到明面上作证的没有几个。“”西奥！你忘了迪克的处境有多特殊。谁能怪他？不然他能怎样？但愿我不是个不讲究的人——‘离婚’这两个字，我厌恶得不下于任何人：可他能怎样呢？“”依我说，他忍着就是了，别的男人不也只好忍——还该谢天谢地，事情没有更糟。“”你太苛刻了，西奥。我敢说，教你这么苛刻的不是弗朗西丝。难道查蒂的一生被毁掉，连同他自己的一生，是小事一桩吗？人间和天上的律法哪一条能叫他再去——我不信我是不讲究，“沃伦德太太喊道，心里一阵刺痛——她一向自知连一切妇道名节都近乎迂执地恪守，如今却突然被人当作伤风败俗的辩护士来攻击。她那张中年的脸，气恼和羞愧之下红了。”是，我信你不讲究。“西奥说。可他那憔悴额头上的皱纹并没有化开。查蒂方才正指点女仆安顿行李，这时走上前来，止住了这场谈话。沃伦德把母亲和妹妹送上马车，答应晚上”过来“看她们。车门关上后，他又回身突然问：”对了，你们想必有卡文迪什的最新消息吧。他怎么样？“”我们没有消息。你怎么问？他病了？“”哦，你们还不知道？“沃伦德说。”我还纳闷呢。他发热病倒了，不过在好转，我相信在好转，“查蒂颤声一呼，他急忙补上。”他家里接到了信。我们还在猜你们会不会已经听说了。“”竟没有一个人觉得该让我们知道一声！“
-
-===Original===
-
-“Lady Horton thought if you did not know it was better to say nothing: and that if you did it was unnecessary﻿—besides, they are like me, they think it is monstrous that a man should go off with an avowed intention﻿—they think in any case it is better to drop it altogether.”
-“Theo,” said Chatty, in her soft voice, “can we hear exactly how he is?”
-“He is better, he is going on well, he will get all right. But if you should see Lady Horton﻿—”
-Lady Horton was Dick’s elder and married sister, she who had stood by him on the day that was to have been his wedding-day.
-“I think we had better drive on now,” Chatty said. And when Theo’s somewhat astonished face had disappeared from the window, and they were rattling along over the stones, she suddenly said, “Do you think it should have been﻿—dropped altogether? Why should it be dropped altogether? I seem to be a little bewildered﻿—I don’t﻿—understand. Oh, mamma, I had a presentiment that he was ill﻿—ill and alone, and so far away.”
-“He is getting better, dear; he would think it best not to write to make us anxious; probably he has been waiting on day by day. I will go to Lady Horton tomorrow.”
-“And Lady Horton thinks it should be dropped altogether,” said Chatty, in a musing reflective tone. “She thinks it is monstrous﻿—what is monstrous? I don’t﻿—seem to understand.”
-“Let us not think of it till we get home, till we have a little calm and﻿—time.”
-“As if one could stop thinking till there is time!” said Chatty, with a faint smile. “But I feel that this is a new light. I must think. What must be dropped? Am not I married to him, mother?”
-“Oh, my darling, if it had not been for that woman﻿—”
-“But that woman﻿—my thoughts are all very confused. I don’t understand it: perhaps he is not married to me﻿—but I have always considered that I﻿—The first thing, however, is his health, mother. We must see at once about that.”
-“Yes, dear; but there is nothing alarming in it, from what Theo says.”
-The rest of the drive was in silence. They rattled along the London streets in all the brightness of the May evening, meeting people in carriages going out to dinner, and the steady stream of passengers on foot, coming from the parks, coming from the hundred amusements of the new season. Chatty saw them all without seeing them; her mind was taken up by a new strain of thought.
-
-===Chinese===
-
-”霍顿夫人（Lady Horton）想着，你们不知道就索性不说；知道了呢，说了也无谓——再说，他们同我一样，认为一个男人公开打着那样的主意远走他乡，太不像话——他们认为无论如何，最好索性罢手。“”西奥，“查蒂柔声说，”我们能打听到他究竟怎样了吗？“”他好些了，恢复得顺，会好起来的。只是你们要是见着霍顿夫人——“霍顿夫人是迪克已出嫁的姐姐，就是在那本该是他婚礼之日、站在他身边的那一位。”我看咱们这就走吧。“查蒂说。西奥那张不无惊异的脸从车窗外消失，马车轱辘碾过石路，一路咔哒作响，她忽然开口：”你觉得这事本该——索性罢手吗？为什么要索性罢手？我好像有点懵了——我——不明白。哦，妈妈，我早有预感他病了——病着，孤身一人，在那么远的地方。“”他在好转，亲爱的；他准是想着别写信叫我们悬心；多半是一天一天挨着等自己好。我明天就去霍顿夫人那里。“”霍顿夫人也觉得这事该索性罢手。“查蒂说，语调沉吟。”她觉得太不像话——什么太不像话？我——好像不明白。“”到家再想吧，等咱们定一定神，缓一缓——再说。“”说得好像人能等到有时闲了再想似的！“查蒂淡淡一笑。”可我觉得这是个新的亮光。我非想不可。什么该罢手？妈妈，我不已经嫁给他了吗？“”哦，我的宝贝，若不是那个女人——“可那个女人——我的思绪全乱了。我不明白：也许他并没有娶我——可我一直认定我——不过头一件要紧的是他的病，妈妈。这件事得马上打听。“”是，亲爱的；照西奥的话，倒没有什么可怕的。“余下的一程默默无言。五月的黄昏，天光正好，马车咔哒咔哒驶过伦敦街头，迎面是赴宴的车马，还有川流不息的步行人——从公园来，从新一季的百般消遣中来。查蒂看着这一切，又什么都没看见；她的心被一股新起的思绪占满了。
-
-===Original===
-
-She had taken it for granted that all was natural, that Dick was doing the thing that it was right to do: and now she suddenly found herself in an atmosphere of uncertainty to which she was unaccustomed, and in which, for the moment, all her faculties seemed paralysed. Was it monstrous? Ought it to have been dropped? She was so much bewildered that she could not tell what to say.
-Theo and his wife both “came round” in the evening; she with a fragile look as of impaired health, and an air of watching anxiety which it was painful to see. She seemed to have one eye upon Theo always, whatever she was doing, to see that he was pleased, or at least not displeased. It had been her idea to go to Lady Horton’s on the way and bring the last news of Dick. Much better, going on quite well, will soon be allowed to communicate with his friends, was the bulletin which Lady Markland took Chatty aside to give.
-“He has not been able to write himself all the time. The people who have taken care of him﻿—rough people, but very kind, from all that can be presumed﻿—found his father’s address, and sent him word. Otherwise for six or seven weeks there has been nothing from himself.”
-This gave Chatty a little consolation. “Theo says﻿—it is all wrong, that it ought to be dropped,” she said.
-“Theo has become severe in his judgments, Chatty.”
-“Has he? he was always a little severe. He got angry”﻿—Chatty did not observe the look of recognition in Lady Markland’s face, as of a fact *connu*. She went on slowly: “I wish that you would give me your opinion. I thought for a long time I was the first person to be thought of, and that Dick must do everything that could be done to set us right. But now it seems that is not the right view. Mamma hesitates﻿—she will not speak. Oh, will you tell me what you think﻿—!”
-“About,” said Lady Markland, faltering, “the divorce?”
-“I don’t seem to know what it means; that poor creature﻿—do people think she is﻿—anything to him?”
-“She is his wife, my dear.”
-“His﻿—wife! But then I﻿—am married to him.”
-“Dear Chatty, not except in form, a form which her appearance broke at once.”
-Chatty began to tremble, as if with cold. “I shall always feel that I am married to him. He may not be bound, but I am bound﻿—till death do ye part.”
-“My dear, all that was made as if it never had been said by the appearance of the﻿—wife.”
-
-===Chinese===
-
-她一向认定一切顺理成章，认定迪克做的正是该做的事：此刻却突然发现自己落进了一片她所不习惯的疑雾里，在那里面，她一时仿佛全然没了主张。这事当真不像话吗？当真该罢手吗？她懵得说不出话来。晚上，西奥夫妇都“过来”了；她一副娇弱的病后模样，带着一种守望的焦灼——看着叫人心里难受。无论在做什么，她仿佛总有一只眼睛望着西奥，看他高兴，或者至少不恼。顺路去霍顿夫人府上带回迪克最新消息，是她的主意。马克兰夫人把查蒂拉到一边，传达的告示是：好多了，恢复得很顺，很快就可以同亲友通信了。“这一向他自己一直不能动笔。照护他的那些人——粗人，可心肠很好，从种种情形看是这样——找到他父亲的地址，给他父亲捎了信。要不然，这六七个星期里，他本人一个字也没有。”这给了查蒂一点安慰。“西奥说——全错了，本该罢手的。”她说。“西奥论断起人来变得苛刻了，查蒂。”“是吗？他素来就有点苛刻。他还发过火”——查蒂没有留意马克兰夫人脸上那会意的神色，像认出了一桩*早已知道*（connu）的事。她慢慢说下去：“但愿你把你的看法告诉我。有很长一段时间，我以为头一个该考虑的是我，迪克必须竭尽所能把我们扳正过来。可如今看来，这不是对的看法。妈妈迟疑——她不肯说。哦，你告诉我你是怎么想的——！”“关于，”马克兰夫人迟疑着说，“离婚？”“我好像不知道这两个字是什么意思；那个可怜人——人们是不是觉得她于他——还算什么？”“她是他的妻子，亲爱的。”“他的——妻子！那我——岂不是嫁给了他。”“亲爱的查蒂，那只是个形式罢了，一个她一露面就当场打破的形式。”查蒂发起抖来，像冷似的。“我会永远觉得自己嫁给了他。他可以不受约束，可我受着——直到死亡将我们分开。”“亲爱的，那一切，在那位——妻子一露面的时候，就当作从没说过一样作罢了。”
-
-===Original===
-
-Chatty shivered again, though the evening was warm. “That cannot be,” she cried. “He may not be bound, but I am bound. I promised. It is an oath before God.”
-“Oh, Chatty, it was all, all made an end of when that woman appeared. You are not bound, you are free; and I hope, dear, when a little time has passed﻿—”
-Chatty put up her hand with a cry. “Don’t!” she said. “And do you mean that he is bound to her?﻿—oh, I am sorry for her, I am sorry for her﻿—to one who has forsaken him and gone so far, so very far astray, to one who has done things that cannot be borne, and not to me﻿—by the same words, the same words﻿—which have no meaning to her, for she has left him, she has never held by him, never; and not to me, who said them with all my heart, and meant them with all my heart, and am bound by them forever and ever?” She paused a little, and the flush of vehemence on her cheek and of light in her eye calmed down. “It is not just,” she said.
-“Dear Chatty, it is very hard, harder than can be said.”
-“It is not just,” said Chatty once more, her soft face falling into lines in which Lady Markland saw a reflection of those which made Theo’s countenance so severe.
-“So far as that goes, the law will release him. It would do so even here. I do not think there is any doubt of that﻿—though Theo says﻿—but I feel sure there is not any doubt.”
-“And though the law does release him,” said Chatty, “and he comes back, you will all say to me it must be dropped, that it is not right, that he is divorced, that I must not marry him, though I have married him. I know now what will happen. There will be Minnie and Theo﻿—and even mamma will hesitate, and her voice will tremble. And I don’t know if I will have strength to hold out,” she cried, with a sudden burst of tears. “I have never struggled or fought for myself. Perhaps I may be a coward. I may not have the strength. If they are all against me, and no one to stand by me, perhaps I may be unjust too, and sacrifice him﻿—and myself.”
-This burst of almost inaudible passion from a creature so tranquil and passive took Lady Markland altogether by surprise.
-
-===Chinese===
-
-查蒂又是一阵战栗，虽然晚上天气暖和。“不可能这样，”她喊道。“他可以不受约束，可我受着。我许诺过。那是当着上帝起的誓。”“哦，查蒂，那个女人一露面，那一切、一切就都了结了。你不受约束，你是自由的；而且我希望，亲爱的，等过些时日——”查蒂抬手掩住，喊了一声。“别说！”她说。“你是说，他倒是受她约束的？——哦，我怜惜她，我怜惜她——可偏偏对一个抛弃了他、走了那么远、那么远歧路的人，对一个做下的事不堪忍受的人，他受着约束；却不受我的——凭着同样的言语，同样的言语——那言语于她毫无意义，因为她离开了他，从没守着他，从来没有；却不受理当如此的我——我全心全意说出它们、全心全意信着它们、被它们约束到永永远远的我？”她顿了顿，颊上激出的红、眼里燃起的光，渐渐平了下去。“这不公正。”她说。“亲爱的查蒂，这很苦，苦得说不出。”“这不公正。”查蒂又说了一遍，那张温柔的脸绷出了几道纹路——马克兰夫人在那纹路里，看见了叫西奥的脸显得那样严酷的线条的影子。“就这一点而言，法律会放他自由。哪怕在这儿也会。这一点我不认为有什么可疑——虽说西奥说——可我确信没有可疑。”“就算法律放他自由，”查蒂说，“就算他回来了，你们也都会对我说：这事必须罢手，这样不对，他是离过婚的，我嫁不得他——尽管我已经嫁过他。如今我知道往后会怎样了。会有明妮和西奥——连妈妈也会迟疑，她的声音会发颤。我不知道自己撑不撑得住，”她喊道，眼泪蓦地涌出来。“我从来没有为自己争过、拼过。也许我是个懦夫。也许我没有那个力气。要是他们全都反对我，没有一个人站在我这边，说不定我也会不公正起来，牺牲他——也牺牲我自己。”这一阵几乎听不见的激愤，出自这样恬静柔顺的人，马克兰夫人全然怔住了。
-
-===Original===
-
-Chatty, so soft, so simple, so yielding, driven by cruel fate into a position so terrible, feeling everything at stake, not only her happiness but the life already spoiled and wasted of the man she loved, feeling too that on herself would depend the decision of all that was to follow, and yet seized by a prophetical terror, a fear which was tragic, lest her own habit of submission should still overwhelm all the personal impulse, and sweep away her very life. The girl’s face, moved out of all its gentle softness into the gravity almost stern which this consciousness brought, was a strange sight.
-“I do not count for much,” said Lady Markland. “I cannot expect you to think much of me, if your own sister, and your brother, and even your mother, as you fear, are against you: but I will not be against you, Chatty. So far as I can I will stand by you, if that will do you any good.”
-“Oh yes, it will do me good,” cried Chatty, clasping her hands; “it does me good already to talk to you. You know I am not clever, I don’t go deep down into things,” she added after a moment. “Minnie always said I was on the surface: but I never thought until today, I never thought﻿—I have just been going on, supposing it was all right, that Dick could set it all right. And now it has burst upon me. Perhaps after all mamma will be on my side, and perhaps you will make Theo﻿—” here she paused instinctively, and looked at her sister-in-law, feeling in the haste and rush of her own awakened spirit a sudden insight of which she had not been capable before.
-Lady Markland shook her head. She was a little sad, a little overcast, not so assured in her gentle dignity, slightly nervous and restless, which was unlike her. “You must not calculate on that,” she said. “Theo﻿—has his own way of looking at things. It is right he should. We would not wish him to be influenced by﻿—by anyone.”
-“But you are not﻿—anyone.”
-“No, indeed. I am no one, in that point of view. I am his wife, and ought to take my views from him, not he his from me; and besides,” she said, with a little laugh, “I am, after all, not like an old acqu﻿—not like one he has known all his life, but comparatively new, and a stranger to his ways of thinking﻿—to any of his ways of thinking﻿—and only learning how he will look at this and that; you don’t realise how that operates even when people are married.
-
-===Chinese===
-
-查蒂，这样温柔、这样单纯、这样柔顺，被残忍的命运逼进这样可怕的境地，觉得一切都押上了赌注——不只是她的幸福，还有她所爱的人已被糟蹋蹉跎的一生——又觉得往后一切的裁决都系于她一身；然而却被一种预言般的恐怖、一种悲剧性的恐惧攫住，唯恐自己那顺从的老习惯还会压倒全部的自主之心，把她这条命本身也卷走。这张脸素来温婉柔和，此刻被这番自觉逼出一种近乎峻厉的凝重——那是一副奇异的景象。“我人微言轻，”马克兰夫人说。“你的亲姐姐、你的哥哥，甚至你母亲——如你所怕——都反对你，我不能指望你把我看得很重：可我不会反对你，查蒂。只要我做得到，我会站在你这边——若这于你有些用处。”“哦，有用，”查蒂喊道，双手交握；“同你说说话，已经于我有用了。你知道我不聪明，不会往深处想，”她顿了顿又道。“明妮总说我浮在面上：可我直到今天才想，从没想过——我一直就这么走下去，想着一切都会好的，迪克能把一切扳正。如今它一下子砸到我眼前。也许妈妈终究会向着我，也许你能叫西奥——”说到这里她本能地停住，望着这位嫂子；在她自己那被唤醒的心性匆匆奔涌之间，她忽然生出一种洞察，是从前不曾有过的。马克兰夫人摇了摇头。她有点伤感，有点阴郁，温柔端庄里少了往日的从容，微微有些不安、有些躁动——这不像她。“这一点你可不能指望。”她说。“西奥——看事情有他自己的路数。他理当如此。我们也不愿意他受——受什么人的影响。”“可你不是——什么人。”“不，确实不是。从那个角度说，我谁也不是。我是他的妻子，我的看法理当随他，而不是他的随我；再说，”她轻笑道，“我到底不是老相识——不是他打小认识的人，而是半路来的，对他思想的路数是个外人——对他任何思想的路数都是——如今才在一点点摸清他这样那样的事会怎么看；人就是结了婚，这一点起多大作用，你是体会不到的。
-
-===Original===
-
-Theo has very distinct views﻿—which is what he ought to have. The pity is that﻿—I have lived so much alone﻿—I have too. It is a great deal better to be blank,” she said, laughing again. Her laugh was slightly nervous too, and it seemed to be intended for Theo, whose conversation with his mother had now paused, and who was occasionally glancing, not without suspicion, at his wife and sister in the corner. Did she laugh to make him think that there was nothing serious in their talk? She called to him to join them, making room upon the sofa. “Chatty is tired,” she said, “and out of spirits. I want to try and amuse her a little, Theo, before Mrs. Warrender takes her away.”
-“Amusement is the last thing we were thinking of,” he said, coming forward with a sort of surly opposition, as if it came natural to him to go against what she said. “My opinion is that she should go down to the country at once, and not show at all in town this season. I don’t think it would be pleasant for any of us. There has been talk enough.”
-“There has been no talk that Chatty need care for,” said Lady Markland quietly; “don’t think so, pray don’t think so. Who could say anything of her? People are bad enough in London, but not so bad as that.”
-“Nevertheless, mother,” said Theo, “I think you and I understand each other. Chatty and you have been enjoying yourselves abroad. You never cared for town. It would be much better in every sense that you should go home quietly now.”
-“We intended nothing else,” said Mrs. Warrender, with a slight irritation, “though I confess I see no reason. But we need not discuss that over again. In the end of the week﻿—”
-“But this is only Monday. You cannot have anything to keep you here for days. I think you should go tomorrow. A day’s rest is surely enough.”
-“We have some people to see, Theo.”
-“If I were you I would see nobody. You will be sure to meet with something unpleasant. Take Chatty home, that is far the best thing you can do. Frances would say the same if she had not that unfortunate desire to please everybody, to say what is agreeable, which makes women so untrustworthy. But my advice is, take Chatty home. In the circumstances it is the only thing to do.”
-Chatty rose from where she had been seated by Lady Markland’s side. “Am I to be hidden away?” she said, her pale face flushing nervously. “Have I done anything wrong?”
-
-===Chinese===
-
-西奥的见解非常分明——他也理当如此。可惜的是——我独居得太久——见解也太分明。还是一片空白好得多。”她又笑着说。她这笑也带点紧张，似乎是笑给西奥听的——他同母亲的谈话这时停了，正不时朝角落里的妻子和小姨子瞥上一眼，不无猜疑。她笑，是要让他以为她们的谈话并无要紧事吗？她唤他过来同坐，在沙发上让出位子。“查蒂累了，”她说，“精神也不济。我想想法子让她开开心，西奥，趁沃伦德太太还没带她走。”“开心是我们最顾不上想的事。”他说着走上前来，带着一股愠怒的对抗劲儿，仿佛同她唱反调是他的天性。“依我看，她该立刻下乡去，这个社交季干脆别在城里露面。我想这对我们谁都体面些。闲话已经够多了。”“并没有什么查蒂该放在心上的闲话。”马克兰夫人安静地说；“别这么想，千万别这么想。谁能说她一个字？伦敦人坏是够坏的，可还不至于坏到那个地步。”“尽管如此，妈妈，”西奥说，“我想你我彼此心里有数。查蒂和你在外面也玩够了。你从来不爱城里。无论从哪头说，你们现在悄悄回家去都好得多。”“我们也本没有别的打算，”沃伦德太太说，带一点愠意，“虽说我承认我看不出有什么道理。不过这不必再议了。到周末——”“可今天才星期一。你们不可能还有什么事要在这儿耽搁几天。我看你们明天就走。歇一天总尽够了。”“我们还要见几个人，西奥。”“换了我，谁也不见。你们准会撞上不痛快的事。带查蒂回家，那是你能做的顶好的事。弗朗西丝也会这么说——若不是她有那个倒霉的毛病，只想讨每一个人好、只拣好听的说，那毛病把女人弄得这么靠不住。可我的忠告是：带查蒂回家。眼下的情形，只有这一条路可走。”查蒂从马克兰夫人身边站起来。“是要把我藏起来吗？”她说，苍白的脸激动得发红。“我做错了什么事？”
-
-===Original===
-
-“How silly to ask such questions. You know well enough what I mean. You have been talked about. My mother has more experience; she can tell you. A girl who has been talked about is always at a disadvantage. She had much better keep quite quiet until the story has all died away.”
-“Mother,” cried Chatty, holding out her hands, “take me away then tonight, this moment, from this horrible place, where the people have so little heart and so little sense.”
-
-===Chinese===
-
-“问这种问题多傻。我的意思你清楚得很。人家嚼过你的舌头。我母亲阅历多；她会告诉你。一个被人家嚼过舌头的姑娘总是吃亏的。她最好安安静静待着，等这事风平浪静。”“妈妈，”查蒂伸出双手喊道，“那就今晚带我走，这就带我走，离开这个可怕的地方——这儿的人，心肠这样少，头脑也这样少。”
-
-## XLVII / 第四十七章
-===Original===
-
-“What was Chatty saying to you? I rely upon your good sense, Frances, not to encourage her in this sentimental folly.”
-“Is it sentimental folly? I think it is very true feeling, Theo.”
-“Perhaps these are interchangeable terms,” he said, with the angry smile she knew so well; “but without discussing that matter I am determined that this business shall go no farther. A sister of mine waiting for a married man till he shall be divorced! the very thought makes my blood boil.”
-“Surely that is an unnecessarily strong statement. The circumstances must be taken into consideration.”
-“I will take no circumstances into consideration. It is a thing which must not be. The Cavendishes see it in precisely the same light, and my mother﻿—even my mother begins to hear reason.”
-Lady Markland made no reply. They were walking home, as their house was close at hand, a house taken for the season, in which there was not the room and space of the country, nor its active interests, and which she, having come there with much hope in the change, would already have been glad to exchange for Markland, or the Warren, or almost any other place in the world. He walked more quickly than suited her and she required all her breath to keep up with him; besides that she was silenced by what he said to her, and did not know how to reply.
-“You say nothing,” he continued after a moment, “from which I conclude that you are antagonistic and mean to throw your influence the other way.”
-“Not antagonistic: but I cannot help feeling very much for Chatty, whose heart is so much in it, more perhaps than you think.”
-“Chatty’s heart doesn’t trouble me much,” he said carelessly. “Chatty will always obey whatever impulse is nearest and most continuous, if she is not backed up on the other side.”
-“I don’t believe you realise the strength of her feelings, Theo. That is what she is afraid of, not to be strong enough to hold out.”
-“Oh! So you have been over that ground with her already!”
-“She spoke to me. She was glad of the opportunity to relieve her mind.”
-“And you promised to stand by her?” he said.
-Lady Markland had been a woman full of dignity and composure. She was so still to all outward appearance, and the darkness concealed the flush that rose to her face; But it could not conceal the slight tremor with which she replied after a pause: “I promised not to be against her at least.”
-
-===Chinese===
-
-“查蒂刚才同你说什么来着？我指望你有这份见识，弗朗西丝——别去怂恿她这种多情的痴愚。”“这算多情的痴愚吗？我看这是非常真挚的情感，西奥。”“或许这两样本就是一回事，”他说，带着她熟稔的那种含怒的笑；“可这层且不去理论，我拿定主意，这桩事不能再往前走一步。我的妹妹守着一个有妇之夫，等他离婚！光这么一想，我血就往头上涌。”“这话未免太重了。总得把处境考虑进去。”“什么处境我都不考虑。这事就是不行。卡文迪什家所见与此一模一样，我母亲——连我母亲也开始听得进道理了。”马克兰夫人没有作声。两人正走回家去——宅子就在近处，是为一季租下的，里头既没有乡下的宽敞余地，也没有乡下那些活泛的营生；她来时对这番换环境还抱着许多指望，如今却巴不得拿它换马克兰，换沃伦，或者世上随便哪个别的地方。他走得比她的步子快，她得攒足了气力才跟得上；何况他那番话也把她嘨住了，她不知怎么回答。“你不说话，”他顿了片刻又道，“由此我断定，你是站在对面一边，打算把你那份影响往那头使。”“不是对着干：只是我不由得非常心疼查蒂，她的心全在这上头——只怕比你想的还多。”“查蒂的心烦不着我。”他淡淡地说。“只要没人从另一头给她撑腰，查蒂永远会顺从离她最近、最不停歇的那股劲儿。”“我不信你看出了她感情的分量，西奥。她自己怕的正是这个——怕自己撑不到底。”“哦！这么说着这块地你已经同她踩过一遍了！”“是她同我说的。得着机会吐一吐心曲，她很高兴。”“你就答应站在她那边了？”他说。马克兰夫人原是个端庄沉静的女人。如今外表也依然如此；夜色遮住了她涌上脸来的红晕，却遮不住她停了一停、回话时那一丝颤音：“我答应的，至少是不反对她。”
-
-===Original===
-
-A flood of angry words rose to Theo’s lips, the blood mounted to his head. He had taken the bias so fatal between married people of supposing when his wife disagreed with him that she did it on purpose, not because she herself thought so, but because it was opposition. Perhaps this was because of that inherent contempt for women which is a settled principle in the minds of so many men, perhaps because he had been used to a narrow mind and opinions cut and dry in the case of his sister, perhaps even because of his hot adoration and faith in Lady Markland as perfect. To continue perfect in his eyes, after their marriage, she would have needed to agree always with him, to think his thoughts. He exacted this accord with all the susceptibility of a fastidious nature, which would be content with no forced agreement, and divined in a moment when an effort was required to conform her opinions to his. He would not tolerate such an effort. He would have had her agree with him by instinct, by nature, not even by desire to please him, much less by policy. He could not endure to think of either of these means of procuring what he wanted. What he wanted was the perfect agreement of a nature which arrived at the same conclusions as his by the same means, which responded before he spoke, which was always ready to anticipate, to give him the exquisite satisfaction of feeling he was right by a perpetual seconding of all his decisions and anticipation of his thoughts. Had he married a young creature like Chatty, ready to take the impress of his more active mind, he might have found other drawbacks in her to irritate his amour propre, and probably would have despised her judgment in consequence of her perpetual agreement with him. But the fact was that he was jealous of his wife, not in the ordinary vulgar way, for which there was no possibility, but for every year of additional age, and every experience, and all the life she had led apart from him. He could not endure to think that she had formed the most of her ideas before she knew him: the thought of her past was horrible to him. A suspicion that she was thinking of that, that her mind was going back to something which he did not know, awoke a sort of madness in his brain. All this she knew by painful intuition now, as at first by discoveries which startled her very soul, and seemed to disturb the pillars of the world.
-
-===Chinese===
-
-千言万语的气话涌上西奥的嘴边，血直往头上冲。夫妻之间有一种致命的偏向，他沾染上了：妻子同他意见相左时，他便认定她是故意的——不是因为她自己这么想，而是为了作对。这也许是因为男人心里那种根深蒂固的、对女人的轻蔑——这东西在许许多多男人心里是条定了的原则；也许是因为他习惯了妹妹那样狭小现成的头脑和意见；也许，还因为他对马克兰夫人爱得火热、奉为完人。婚后要想在他眼里继续完美，她就得永远同他一致，想他所想。他以一种挑剔天性全部的敏感来强求这份一致——勉强凑出的一致他不肯要，她一需要费劲把意见凑向他，他立刻就察觉。这种费劲他不能容忍。他要她凭本能、凭天性同他一致——连为了讨他喜欢都不是，更不用说出于心计。一想到这两条得到他所要之物的路子，他就受不了。他要的，是一种天性的完美契合：凭着同他一样的路数得出同他一样的结论，他话未出口先有回应，时时预备着先他一步，用对他一切决定的不断附和、对他心思的时时先知，给他那种“我是对的”的妙不可言的满足。他若娶的是查蒂那样年轻的生命，随时可以被他那更强势的头脑打下印子，他也许会在她身上发现别的短处来刺他的自尊，而且多半会因为她永远附和他而看轻她的见识。可事实是，他嫉妒他的妻子——不是寻常那种庸俗的吃醋，那全无可能——而是嫉妒她多出来的每一年岁、每一段阅历、她在他之外过过的全部生活。一想到她的大半见解是在认识他之前就形成了的，他就受不了：她的过去，于他是一桩可怕的事。只要疑心她正想着那个，疑心她的心思退回到某件他不知道的事上去，他脑子里就会醒来一种疯狂。这一切，她如今凭着痛苦的直觉全知道——当初却是靠一个个发现，每一个都惊动她的魂魄，仿佛撼动了世界的柱石。
-
-===Original===
-
-She was aware of the forced control he kept over himself, not to burst forth upon her, and she would have fled morally, and brought herself round to his ideas and sworn eternal faith to him, if it would have done any good. But she knew very well that his uneasy nature would not be satisfied with that.
-“I might have divined,” he said, after a long pause, during which they went quickly along, he increasing his pace unawares, she losing her breath in keeping up with him, “that you would see this matter differently. But I must ask, at least, that you won’t circumvent us, and neutralise all our plans. The only thing for Chatty to do is to drop it altogether, to receive no more letters, to cut the whole concern. It is a disreputable business altogether. It is better she should never marry at all than marry in that way.”
-“I feel sure, Theo, that except in this way she will never marry at all﻿—if you think that matters.”
-“If I think that matters! It is not very flattering to me that you should think it doesn’t matter,” he said.
-And then they reached their house, and he followed her into the drawing-room, where one dim lamp was burning, and the room had a deserted look. Perhaps that last speech had been a little unkind. Compunction visited him not unfrequently. He seated himself at the little table on which the lamp was standing, as she took off her hat and recovered her breath. “Since we are at home, and alone for once in a way,” he said, more graciously, “which happens seldom enough, I’ll read to you for an hour, if you like, Frances; that is, if you have no letters to write.”
-There was a little irony in the last words, for Lady Markland had, if the truth must be told, a foible that way, and liked, as so many women do, the idea of having a large correspondence, and took pleasure in keeping it up. She answered eagerly that she had no letters to write (though not without a glance at her table where one lay unfinished) and would like his reading above everything: which was so far true that it was a sign of peace, and an occupation which he enjoyed. She got her work while he got the book, not without a horrible sense that Geoff, always wakeful, would have heard her come in, and would call for her, nor without a longing desire to go to him, if only for a moment, which was what she had intended to do.
-
-===Chinese===
-
-她觉得出他在强自按捺，没有冲她发作；倘若有益，她情愿在精神上败退，把自己的想法扭到他的轨道上，对他起誓永世信从。可她太清楚，他那不安分的性子并不以此为足。“我本该料到，”他隔了好久才开口——这一路两人走得飞快，他不自觉越走越急，她跟上他都接不上气——“你看待这事会同我不一样。可我至少得要求你：别绕着我们使绊子，把我们全盘的计划揽黄。查蒂唯一的出路就是一刀两断：不再收信，整桩事一刀两断。这从头到尾是件不光彩的事。她宁可一辈子不嫁，也不能那样嫁。”“我确信，西奥，不这样嫁，她就一辈子不会嫁——如果你觉得这事要紧的话。”“如果我觉得这事要紧！你倒觉得它不要紧，这于我可不算什么恭维。”他说。说着到了家门口，他随她进了客厅。客厅里一盏昏灯亮着，屋子一副冷清相。也许末了那句话有点不厚道。良心的刺痛，他倒不是不常受。她在摘帽子、匀气息，他在灯旁的小桌边坐下。“既然到了家，难得有这么一回两人独处，”他说，口气和婉了些，“这种时候可不多——我给你念一个钟头的书吧，你要是愿意，弗朗西丝；就是说，你没有要写的信的话。”末一句里带一点讥诮，因为说句实话，马克兰夫人有这个癖好——同许许多多女人一样，喜欢有一大摊通信，并乐于经营。她急忙答说她没有信要写（虽不免朝自己桌上瞟了一眼——那儿正摊着一封没写完的）——他念书她喜欢得胜过一切：这话倒也不全假，因为那是和好的兆头，又是他喜欢的一桩消遣。她去拿针线，他去拿书；她心里怀着一种可怕的预感——杰夫那个夜猫子准听见她回来了，会唤她——也怀着一种渴切的想望，想去看看他，哪怕只一会儿——这本是她方才打算做的事。
-
-===Original===
-
-Perhaps it was to prevent this that Theo had been so ready with his offer, and so sensitive was he to every impression that the poor lady felt a thrill of terror lest her half-formed intention, or Geoff’s waking, might thrill through the atmosphere to her husband’s mind, and make him fling down the book with impatience. She got her work with a nervous haste, which it seemed he must divine, and seated herself opposite to him. “Now, I am ready,” she said.
-Poor Lady Markland! He had not read a page﻿—a page to which she gave the most painful attention, trying not to think that the door might open any moment, and the nurse appear begging her to speak a word to Lord Markland﻿—when a faint cry reached her ears. It was faint and far away, but she knew what it was. It was the cry of “Mamma,” from Geoff’s bed, only given forth, she knew, after much tossing and turning, and which a year ago she would have heard from any corner of the house and flown to answer. She started when she heard it, but she had been so much on the alert, and prepared for some interruption of the kind, that she hoped Theo did not see the little instinctive movement “Mamma!” She sat with a nervous thrill upon her, taking no notice, trying to listen, seeing in the dark the little sleepless boy tossing upon his uneasy pillow, and calling in vain for his mother, but resisting all the impulses both of heart and habit. If only Theo might not hear! After a while, however, Theo’s ear caught the sound. “What’s that?” he said sharply, stopping and looking at her across the table. Alas! the repressed agitation in her smile told its own story to Theo. He knew that she pretended to listen, that she knew very well what it was. “*That*” she said, faltering. “What? Oh! it sounds like Geoff calling﻿—someone.”
-“He is calling *you*; and you are dying to be with him, to rush upstairs and coax and kiss him to sleep. You are ruining the boy.”
-“No, Theo. It is probably nurse he is calling. He sleeps so badly,” she said, with a broken voice, for the appeals to mamma came quicker, and she felt as if the child was dragging at her very heartstrings.
-“He would have slept better, had he been paid less attention to; but don’t let me keep you from your boy,” he said, throwing down the book on the table. She made an attempt at an appeal.
-“Theo! please don’t go away. I will run for a moment, and see what is the matter.”
-
-===Chinese===
-
-西奥抢先开出那个提议，也许正是为了拦下这一茬；他对每一丝动静都敏感到这个地步，可怜的夫人竟感到一阵战栗的惶恐——生怕她那半个心眼的打算，或杰夫的醒来，会顺着这屋里的空气颤到她丈夫的心里，惹他不耐烦地把书摔下。她神经兮兮地急急取来针线——这一急他想必察觉得到——在他对面坐下。“好了，我准备好了。”她说。可怜的马克兰夫人！他念了还不到一页——那一页她听得最痛苦专注，一面竭力不去想那扇门随时会开、奶妈随时会出现，求她去同马克兰勋爵说句话——一声微弱的呼唤传进她耳朵。那声音又轻又远，可她知道那是什么。是“妈妈”，从杰夫床上发出的——她知道，那必是翻来覆去许久之后才喊出来的；一年前，这声音无论从宅子哪个角落发出，她都会听见、都会飞奔过去。听见声音她一惊；可她一直提着心、早防着这一类的打断，只盼西奥没看见她那下本能的悸动。“妈妈！”她坐在那里，浑身一阵紧张的战栗，不作理会，强自听着书，黑暗里却看见那个无眠的小男孩在枕上翻腾，徒然唤着母亲——她抵抗着心和习惯的双重冲动。但愿西奥别听见！然而过了一会儿，西奥的耳朵还是捉住了那声音。“那是什么？”他厉声说，停住，隔着桌子看她。唉！她脸上强抑的激动，自己向西奥招了供。他知道她在装作细听，知道她一清二楚那是什么。“*那个*嘛，”她结巴着说，“什么？哦！听着像是杰夫在叫——叫人。”“他在叫*你*；你恨不得马上到他身边，冲上楼去哄他、亲他入睡。你这是在毁这孩子。”“不是，西奥。他叫的多半是奶妈。他睡得坏极了。”她说，声音都碎了——那一声声唤妈妈的来得更急了，她觉得那孩子是在拽她的心弦。“少宠着他，他倒睡得好些；不过别让我拦着你疼儿子。”他说着把书摔在桌上。她试着懃求。“西奥！请别走开。我就跑上去看一眼，看看是怎么了。”
-
-===Original===
-
-“You can do what you please about that: but you are ruining the boy,” said Warrender. And then he began to hum a tune, which showed that he had reached a white heat of exasperation, and left the room. She sat motionless till she heard the street door closed loudly. Her heart seemed to stand still: yet was there, was it possible, a certain relief in the sound? She stole upstairs noiselessly and into Geoff’s room and threw herself down by the bedside. “Oh, Geoff, what is the matter?” she asked: though her heart had dragged her so, there was in her tone a tender exasperation too.
-“I can’t sleep,” the boy said, clinging to her, with his arms round her neck.
-“But you must try to sleep﻿—for my sake. Don’t toss about, but lie quite still, that is far the best way.”
-“I did,” said Geoff, “and said all the poetry I knew, and did the multiplication table twice. I wanted you. I kept quiet as long as I could﻿—but I wanted you so.”
-“But you must not want me. You are too big to want your mother.”
-“I shall never be too big, I want you always,” said Geoff, murmuring in the dark, with his little arms clinging close round her neck.
-“Oh, Geoff, my dearest boy! but for my sake you must content yourself﻿—for my sake.”
-“Was he angry?” the child asked, and in the cover of the darkness he clenched his little hands and contracted his brows; all of which she guessed, though she saw not.
-“That is not a question to ask,” she said. “You must never speak to me so; and remember, Geoff﻿—they say I am spoiling you﻿—I will never come when you call me after tonight.”
-But Lady Markland’s heart was very heavy as she went downstairs. She had put her child away from her; and she sat alone in the large still drawing-room all the evening, hearing the carriages come and go outside, and hansoms dashing up which she hoped might be coming to her own door. But Theo did not come back. This was one of many evenings which she spent alone, in disgrace, not knowing how to get her pardon, feeling guilty, yet having done nothing. Her second venture had not brought her very much additional happiness so far.
-
-===Chinese===
-
-“那随你的便：只是你正在毁这孩子。”沃伦德说。接着他哼起一支曲子来——这表明他的恼怒已到了白热的火候——随后出了房门。她一动不动坐着，直到听见临街的大门砰然关上。她的心仿佛停了跳：可那声响里，可能吗，竟还有几分轻松？她蹑手蹑脚上了楼，进了杰夫的房间，扑倒在床边。“哦，杰夫，怎么了？”她问——心虽被拽得这样疼，语气里却也带着一点温柔的嗔怪。“我睡不着。”孩子说，搂住她，两条小胳膊绕着她的脖颈。“可你得想法子睡——为了我。别翻来覆去，静静地躺着，那样最容易睡着。”“我试了，”杰夫说，“把我会的诗全背了，乘法口诀背了两遍。我想要你。我憋着不出声，憋到不能再憋——可我太想要你了。”“可你不能要我。你这么大了，不能再离不开妈妈。”“我永远也不会大到不要你，我永远要你。”杰夫说，在黑暗里喃喃着，小胳膊紧紧绕住她的脖颈。“哦，杰夫，我最亲的宝贝！可为了我，你得忍一忍——为了我。”“他生气了吗？”孩子问；借着黑暗的遮掩，他攢紧了小拳头，皱起了眉头——这一切她虽看不见，却全猜到了。“这话不许问。”她说。“以后再不许这样同我说话；还有，记住，杰夫——人家说我在惯坏你——过了今夜，你再唤我，我再也不会来了。”可下楼的时候，马克兰夫人的心沉甸甸的。她把自己的孩子推开了；整个晚上，她独自坐在那间空寂的大客厅里，听着外面车来车往，听着一辆辆双轮车疾驰而至——她盼着哪一辆是冲自家门口来的。可西奥没有回来。这是她独守的许多个夜晚之一：带着失宠之身，不知怎样才能求得宽宥，自觉有罪，却什么也没做。她的第二段姻缘，至今没有给她添来多少幸福。
-
-## XLVIII / 第四十八章
-===Original===
-
-“Two little girls. He came over to tell us yesterday. Poor Theo! He is pleased, of course, but I think half ashamed too. It seems a little ridiculous to have twins, and the first.”
-“I can’t think how you can say it is ridiculous. It is very interesting. But nowadays people seem to be ashamed of having children at all. It used to be thought the strength of a country, and doing your duty to the state. But people have different notions now.”
-“Well,” said the rector, “I should have thought Theo would be pleased; for he likes to be original in everything, and two little girls are as unlike as possible to one little boy.”
-Mrs. Warrender’s eyes shot forth a gleam, half of humorous acquiescence, half of irritation, that Mr. Wilberforce should have divined her son’s state of mind. She had come to the Warren with Chatty for a few weeks, for what they called “change,” though the change of a six miles’ journey was not much. The Warren bore a very different aspect now from that which it had borne in former days. It was light and cheerful; some new rooms had been built, which broke the commonplace outlines of the respectable house. It was newly furnished with furniture as unlike as possible to the mahogany catafalques. Only the hall, which had been old-fashioned and harmonious, in which Chatty was attending to the flowers, was the same; and so far as that went, it might have been the very same day on which Dick Cavendish had paid his first visit, when Chatty with her bowl of roses had walked in, as he said, into his heart. There were still roses of the second bloom, with the heat of July in their fervent heart, and she stood at the table arranging them, changed, indeed, but not so changed as to affect the indifferent spectator, to whom she still seemed a part of the background, a figure passive though sweet, with no immediate vocation in life. Old Joseph, too, was in the depths of the hall, just visible, doing something﻿—something that was not of the least urgency or importance, but which kept him about and hearing all that passed. He and his old wife were in charge of the Warren, in the present changed days, and though they both half resented the fact that the young master had abandoned his own house, they were yet more than half pleased to have this tranquillity and ease at the end of their long service.
-
-===Chinese===
-
-“两个小姑娘。他昨天过来告诉我们的。可怜的西奥！他当然高兴，可我想也有一半害臊。一来就是双胞胎，头一胎，多少有点可笑。”“我不明白你怎么能说可笑。这有趣得很。如今的人，好像生了孩子都要害臊似的。从前人们把那当作国家的元气，是对国家尽本分。如今的人念头不一样了。”“嗯，”教区牧师说，“我倒以为西奥该高兴才是；他凡事都喜欢别出心裁，而两个小姑娘同一个男孩，可是再不像不过了。”威尔伯福斯先生竟把她儿子的心思猜了个透，沃伦德太太眼里闪出一道光——一半是好笑的默认，一半是恼意。她同查蒂来沃伦住几个星期，为的是她们所谓的“换换环境”——虽说六英里路的换法，实在换不出多少名堂。如今的沃伦，同往日光景已大不相同。它明亮欢快了；添盖了几间新屋，打破了那座体面宅子平淡的轮廓。屋里的家具也是新置的，同从前那些桃花心木的灵柩架毫无相似之处。只有那间厅堂还是旧式的、浑然一体的老样子，查蒂正在里面照料花；单就它而言，今天简直就可能同迪克·卡文迪什初来访的那一天一模一样——那一天，端着一钵玫瑰的查蒂走进来，用他的话说，走进了他的心里。二度开的玫瑰还有，热烈的花心里含着七月的暑气；她站在桌边插着花——人是变了，却还没有变到能惊动漠然旁观者的地步；在他们眼里，她仍是这背景的一部分，一个甜美然而被动的身影，眼前谈不上什么人生的使命。老约瑟夫也在厅堂深处，影影绰绰看得见，正忙着什么——一件毫不紧急、毫不打紧的事，却把他留在近旁，什么话都听在耳里。在这变了的时日里，看守沃伦的是他们老两口；虽说少爳撂下自家的宅子，两位老人心里多少有点不忿，可长年的差事到头来换来这份清闲安逸，他们又多半是乐意的。
-
-===Original===
-
-To do them justice, they had been glad to receive their old mistress and her daughter, welcoming them as visitors with a sense of hospitality, and declaring that they did not mind the trouble, notwithstanding that Joseph’s health was bad, and late dinners had always been an affliction to his wife.
-“I hope,” Mrs. Warrender said, “that the two little girls will soon make their own welcome, as babies have a way of doing﻿—and make everybody certain that they are much sweeter than any one little boy.”
-This was how Theo’s mother took the sting out of the rector’s speech, which was not intended to have any sting, and was only a stray gleam of insight out of a confused realisation of the state of affairs; but it was so true that it was difficult to believe it was that, and no more. The Wilberforces had come to inquire, not only for Lady Markland and her babies, but into many other things, could they have found the opportunity. But Chatty’s presence stopped even Mrs. Wilberforce’s mouth. And when they went in to inspect all the improvements and the new decorations and furniture, Chatty came after them, and followed everywhere, which seemed very strange to the rector’s wife. Did she mean to prevent them from talking? Was that her purpose? She took little part in the conversation. She was more silent than she had ever been, though she had never been given to much talk; and yet she came with them wherever they went, putting an effectual stop to the questions that quivered on the very edge of Mrs. Wilberforce’s lips. Nor had the rector the sense, which he might so easily have had, to engage her in talk, to occupy her attention, and leave his wife free to speak. Anybody but a man would have had the sense to have done so, but a man is an unteachable creature, and never will divine the things that are required of him which cannot be told him in plain words. Accordingly, the whole party strolled from one room to another, commenting upon the new arrangements without a possibility of any enlightenment as to the real state of affairs. Mrs. Wilberforce was very indignant with her husband as they left﻿—an indignation that seemed very uncalled for to this injured man.
-“What you could have done? Why, you could have talked to Chatty.
-
-===Chinese===
-
-说句公道话，老主母母女到来，他们是由衷欢喜的，怀着待客的心意把她们当客人迎进，口口声声说不嫌麻烦——虽说约瑟夫身子骨已经不好，晚饭一迟向来是他老伴的一桩苦役。“我指望，”沃伦德太太说，“那两个小姑娘很快就会自己给自己挣来欢喜——小娃娃们有这个本事——叫人人都认定，她们比哪一个男孩都香甜得多。”西奥的母亲就这样，把牧师话里的刺拔掉了——那话原无意带刺，不过是对眼下局面懵懵懂懂的意识里漏出的一星洞见的微光；可它又太真切了，叫人很难相信它仅止于此、别无他意。威尔伯福斯夫妇来问安，不只是问马克兰夫人和她的宝宝们——倘若寻得着机会，还要探问许多别的事。可查蒂在场，连威尔伯福斯太太的嘴也给堵住了。进去看那些修缮、新装点和 新家具时，查蒂也跟了进来，走到哪儿跟到哪儿——这在牧师太太看来煞是蹊跷。她是存心不让他们说话吗？她打的是这个主意？她不大插话。她比以往任何时候都沉默——虽说她也从来不健谈；可他们走到哪儿她跟到哪儿，把那些在威尔伯福斯太太嘴边打颤的问题有效地堵了回去。牧师也没有那份轻易就有的机变——引她说话，占住她的心思，好放他妻子自由开口。除了男人，随便谁都有这份机变；可男人是种不可教的生物，凡是不能掰开揉碎明说的、指望他去领会的事，他永远领会不了。于是这一行人从一个房间逛到另一个房间，对新布置品评一番，而对事情的真实状况，无由得着一星半点的启发。出门时威尔伯福斯太太对丈夫好一通恼火——在这位无辜受屈的先生看来，这火发得莫名其妙。“你本可以做什么？唔，你本可以陪查蒂说话呀。
-
-===Original===
-
-You could have interested her on some subject or another, about where they were abroad, or about the parish, or﻿—Dear me, there are always plenty of subjects. When you knew how anxious I was to find out all about it! Dick Cavendish is a great deal more a friend of yours than he was of theirs until this unfortunate business came about, and it seems very strange that we should know nothing. Why, I don’t know even what to call her﻿—whether she is still Miss Warrender, or what she is.”
-“You would not call her Miss Warrender in any case,” said the rector, with a little self-assertion. “And you know that is nonsense, for the moment the other wife was proved to be living, poor Chatty’s marriage was as if it had not been.”
-“Well, that is what I cannot understand, Herbert: to be married just like anybody else, and the ring put on, and everything (by the way, I did notice that she does not wear her ring), and that it is as if it had not been. Bigamy one can understand: but how it should mean nothing! And do you mean to say she could marry somebody else, the same as if it had never happened?”
-“Tomorrow if she likes﻿—and I wish she would, poor Chatty! It would be the best way of cutting the knot.”
-“Then I can tell you one thing that all your superior information would never teach you,” cried Mrs. Wilberforce﻿—“*that she never will!* You may take my word for it, Chatty has far too much principle. What! be married to one man in church, and then go and be married to another! Never, Herbert! Oh, you may tell me the ceremony is nothing, and that they must have nothing to say to each other, and all that: it may be quite true, but that Chatty will ever marry anyone else is not true. She will never do it. For anything I can tell, or you can tell, she may never see Dick Cavendish again. But she will never marry anyone else. It is very hard to be sure of anything nowadays, when all the landmarks are being changed, and the country going headlong to﻿—But if I know anything, I hope I know Chatty Warrender, and *that*, you may be sure, she will never do.”
-This flood of eloquence silenced the rector, and indeed he had no objection to make: for he was aware of all those sacred prejudices that live in the hearts of ladies in the country, and he thought it very likely that Chatty would feel herself bound forever by what was no bond at all.
-
-===Chinese===
-
-你本可以拿个什么题目引她的兴头——她们在国外哪儿啦，教区里的事啦，或者——天哪，题目从来不缺。你明知道我多么想把这事打听个底朝天！迪克·卡文迪什同你的交情，远比同他们的深——在这件不幸的事出来之前——我们竟一无所知，太说不通了。唔，我连称呼她都不知道怎么称呼——她如今还算不算沃伦德小姐，还是算什么。”“无论如何你都不该再叫她沃伦德小姐。”教区牧师说，带一点自恃。“你也知道那是胡说：那位妻子一被证实还活着，可怜的查蒂的婚姻，就已经同没有过一样了。”“哼，这正是我不明白的地方，赫伯特：像旁人一样嫁了人，戒指也戴上了，样样齐全（对了，我倒留意到她没戴戒指）——然后一切就同没发生过一样。重婚罪倒好懂：可怎么会毫无意义呢！你是说她还能另嫁别人，就像这事从没发生过一样？”“她愿意的话，明天就能嫁——我还巴不得她嫁呢，可怜的查蒂！那是斩断这团乱麻最好的法子。”“那我告诉你一件事，你那套高人一等的学问永远教不会你这一条，”威尔伯福斯太太嚷道，“*她永远也不会嫁！*你只管信我的话，查蒂的原则性强得很。什么！在教堂里嫁了一个男人，回头再去嫁另一个！永远不能，赫伯特！哦，你尽可以对我说仪式不算什么，说他们俩从此两不相干，等等等等：兴许全是真的，可查蒂会另嫁别人，这不是真的。她永远做不出来。照我所知道的，或照你所知道的，她说不定再也见不着迪克·卡文迪什了。可她绝不会另嫁。如今这年头，界石全在挪，国家一头往……裁，什么事都难说死——可要说我还有懂的事，我希望我懂查蒂·沃伦德；而*那件事*，你只管放心，她永远做不出来。”这一番雄辩把教区牧师镇住了，他也确实提不出异议：乡下太太们心里那些神圣的成见，他见得多了；他心想，查蒂多半真会觉得，被一根根本不存在的绳索，捆上一辈子。
-
-===Original===
-
-In the meantime there had been only one letter from Dick, a short and hasty one, telling that he was better, explaining that he had not been able to let them know of his illness, and announcing that he was off again as soon as he should be able to move upon his search. Chatty and her mother wondered over this, without communicating its contents to anyone. His search!﻿—what did his search mean? There was no search wanted for those proceedings which he had declared were so easy and so certain at that far end of the world. Evidently they had not been so easy, and the words that he used were very strange to the ladies. He had no doubt, he said, of his success. Doubt! he had spoken of it before he went away as a thing which only required asking for, to have; and the idea that there was no doubt at once gave embodiment and force to the doubt which had never existed. Mrs. Warrender joined the forces of the opposing party from the moment she had read this letter. After a day or two of great depression and seriousness, she had taken Chatty into her arms and advised her to give up the lover, the husband, who was no husband, and perhaps an unfaithful lover. “I said nothing at first,” Mrs. Warrender had said with tears. “I stood by him when there was so much against him. I believed every word he said, notwithstanding everything. But now, my darling﻿—oh, Chatty, now! He was to be gone for three months at the outside, and now it is eight: and he was quite sure of being able to do his business at once. But now he says he has no doubt, and that he is off on his search. His search for what? Oh, my dearest, I am most reluctant to say it, but I fear Theo is right. To think of a man trying, and perhaps trying in vain, to get a divorce in order to marry *you*! Chatty, it is a thing that cannot be; it is impossible, it is disreputable. A divorced man is bad enough﻿—you know how Minnie spoke even of that﻿—but a man who is trying for a divorce with the object﻿—Chatty, my darling, it is a thing which cannot be.”
-Chatty was not a girl of many words, nor did she commit herself to argument: she would enter into no controversy with her mother. She said only that she was married to Dick. Perhaps he was not married to her: that might be: and she might never see him again: but she was bound forever.
-
-===Chinese===
-
-这期间迪克只来过一封信，短短的、匆匆的，说自己好些了，解释病中未能告知，又宣告等能行动了，他就再度上路，去作他的查访。查蒂和母亲对着信纳闷，没有把内容透给任何人。他的查访！——他的查访是什么意思？他先前口口声声说，在天涯那头办那些手续如何容易、如何有把握，根本用不着什么查访。可见并不那么容易，而他用的字眼，在两位女士听来非常古怪。他说，他对成功毫不怀疑。怀疑！临行前他谈起这事，说得像只消开口去要就能到手；而“没有怀疑”这个说法，反倒让那从未存在过的怀疑一下子有了形、有了力。从读到这封信那一刻起，沃伦德太太就投到了对面那一党的阵营。沉沉郁郁、正色了两三天之后，她把查蒂搂进怀里，劝她舍弃那个情人——那个名不副实的丈夫，说不定还是个靠不住的情人。“起初我一个字没说，”沃伦德太太含着泪说。“那么多话对着他，我仍站在他一边。他说的每一个字我都信，什么都不管不顾。可如今，我亲爱的——哦，查蒂，如今呢！他说至多去三个月，如今去了八个月：他还满有把握，说那事一去就能办成。可如今他说他毫不怀疑，说他就要上路去查访。查访什么？哦，我最亲爱的，我一千个不愿意说这话，可我怕西奥是对的。想想吧，一个男人千方百计——说不定还徒劳无功——去求一纸离婚，为的是娶*你*！查蒂，这种事断断不可；不可能，也不光彩。离过婚的男人已经够呛——明妮连这个是怎么说的，你是听见的——可一个男人存着那样的目的去求离婚——查蒂，我的宝贝，这种事断断不可。”查蒂不是个多话的姑娘，也不把自己押上辩场：她不同母亲争执。她只说，她嫁给了迪克。他也许没有娶她：或许如此：她也许再也见不到他：可她受着约束，直到永远。
-
-===Original===
-
-And in the meantime, until they knew all the circumstances, how could they discuss the matter? When Dick returned and gave them the necessary information, then it would be time enough. In the meantime she had nothing to say. And nothing more could be got from her. Minnie came and quoted Eustace: but Chatty only walked out of the room, leaving her sister in possession of the field, but without any of the satisfaction of a victory. And Theo came, but he contented himself with talking to his mother. Something of natural diffidence or feeling prevented him from assailing Chatty in the stronghold of that modest determination which they all called obstinacy.
-Theo came and made his mother miserable, almost commanding her to use her authority, declaring that it would be her fault if this farce went on﻿—this disreputable farce he called it; while poor Mrs. Warrender, now as much opposed to it as he, had to bear the brunt of his objurgations until she was driven to make a stand upon the very arguments which she most disapproved. In the midst of all this Chatty stood firm. If she wept, it was in the solitude of her own chamber, from which even her mother was shut out; if she ever wavered or broke down, it was in secret. Externally, to the view of the world, she was perfectly calm and cheerful, fulfilling all her little duties with the composure of one who has never known what tragedy means. A hundred eager eyes had been upon her, but no one had been able to tell how Chatty “bore it.” She said nothing to anybody. It was thought that she held her head a little higher than usual and was less disposed for society: but then she had never loved society. She arranged her flowers, she took her walks, she carried beef-tea and port wine to the sick people. She even sat down daily at the usual hour and took out her muslin work, a height of tranquillity to which it was indeed difficult to reach. But what woman could do, Chatty would do, and she had accomplished even that. There are many in the world who must act and cannot sit still, but there are also some who, recognising action to be impossible, can wait with the whole passive force of their being, until that passiveness becomes almost sublime. Chatty was of this kind.
-
-===Chinese===
-
-再说，事情的原委一日不知，这题目怎么议呢？等迪克回来、把该说的说了，那时再议不迟。眼下她无话可说。从她嘴里，再问不出别的。明妮来过，一句句引尤斯塔斯的话：可查蒂只是走出房去，把阵地留给姐姐——姐姐全无得胜的快意。西奥也来过，却只同母亲谈。一种天然的畏怯，或者说心软，拦着他不肯去强攻查蒂那座堡垒——那温和的决意，他们大家都管它叫固执。西奥来了就让母亲难受，几乎是命令她动用母亲的威权，扬言这出闹剧——他管它叫不光彩的闹剧——再演下去就是她的过错；可怜的沃伦德太太如今同他一样反对这事，却要首当其冲受他的训责，直到被逼得拿她自己最不以为然的那些道理来抵挡。在这纷纷扰扰中间，查蒂屹然不动。她若哭，是在自己闺房的清寂里哭，连母亲也被关在门外；她若动摇、垮塌，也是背着人。外表上，在世人眼里，她平静愉快极了，从容履行着她那些小小的职分，像个从来不知悲剧为何物的人。一百双窥伺的眼睛盯过她，可谁也说不出查蒂“是怎么熬的”。她对谁也不说什么。人们觉得她头比往常抬得高些，不那么爱应酬了：可她本来就不爱应酬。她插她的花，散她的步，给病人送牛肉汁和波特酒。她甚至每天到了惯常的时辰就坐下，拿出她的细麻布活计——这一层宁静的高峰，实在难以企及。可凡是女人做得到的，查蒂都做得到，连这个她也做到了。世上有许多人非行动不可、坐不住；也有一些，认清了行动无望，便以全副被动的力量等着，直等到那份被动近乎崇高。查蒂属于这一种。
-
-===Original===
-
-Presumably she did not torment herself hour by hour and day by day, as her mother did, by continual re-arguments of the whole question, but if she did, she kept the process altogether to herself.
-There had been one interview, indeed, which had tried her very much, and that had taken place a day or two after her arrival at the Warren, when she had met Lizzie Hampson on the road. Lizzie had shrunk from the young lady in whose life she had interfered with such extraordinary effect, but Chatty had insisted on speaking to her, and had called her almost imperiously. “Why do you run away? Do you think I am angry with you?” she said.
-“Oh, Miss Chatty!” The girl had no breath or courage to say more.
-“You did right, I believe,” Chatty said. “It would have been better if you had come and told me quietly at home, before﻿—anything had happened. But I do not blame you. I think you did right.”
-“I never knew till the last minute that it would hurt you so!” Lizzie cried. “I knew it might be bad for the gentleman, and that he could be tried and put in prison; but she would never, never have done that. She wanted him to be free. It was only when I knew, Miss Chatty, what it would do to you﻿—and then it was too late. I went to Highcombe, but you had gone from there; and then when I got to London﻿—”
-A flush came over Chatty’s face, as all the extraordinary scene came back to her. “It seems strange that it should be you who were mixed up with all,” she said. “Things happen very strangely, I think, in life; one can never tell﻿—If you have no objection, I should like you to tell me something of﻿—. I saw her﻿—do you remember? here, on this very road: and you told me﻿—ah! that to put such people in penitentiaries would not do; that they wanted to enjoy themselves. Do you remember? It seemed very strange to me then. And to think that﻿—” This moved Chatty more than all the rest had done. Her soft face grew crimson, her eyes filled with tears.
-“To think that she﻿—oh, Miss Chatty, I feel as if I ought to go down on my knees and ask you to forgive me for ever having anything to do with her.”
-“That was no fault of yours, I think,” said Chatty very softly. “It can have been nobody’s fault. It is just because﻿—it has happened so: that makes it harder and harder: none of us meant any harm﻿—except perhaps﻿—”
-“Miss Chatty, she didn’t mean any harm to you. She meant no harm to anyone.
-
-===Chinese===
-
-想来她并不像母亲那样，时时刻刻、日复一日地把整个问题翻来覆去地重新论辩，折磨自己；即便她也这样，这过程她也是全然独自受着的。倒有一次会面着实考验了她，那是在她到沃伦的一两天后，在路上遇见了莉齐·汉普森（Lizzie Hampson）。莉齐见了这位被她以那般奇效搅动了人生的年轻小姐，直往后缩；可查蒂执意要同她说话，几乎是威严地唤住了她。“你跑什么？你以为我在生你的气吗？”她说。“哦，查蒂小姐！”姑娘没了气，也没了胆，再说不出别的。“你做得对，我相信。”查蒂说。“要是你当初在家里悄悄告诉我，赶在——任何事情发生之前，那会更好。可我不怪你。我觉得你做得对。”“到最后一刻我才知道会把您伤成这样！”莉齐喊道。“我知道那位于那位先生或许不利，他可能受审、坐牢；可她万万、万万不会那样做的。她只想让他自由。等我知道了，查蒂小姐，这事会怎么落在您身上——已经迟了。我赶到海库姆，可您已经走了；等我到了伦敦——”查蒂的脸涨红了，那离奇的一幕全回到眼前。“掺和在这一切里头的偏偏是你，看着真奇怪。”她说。“人世的事情，我想，发生得非常离奇；谁也说不准——你若不介意，我想请你给我讲讲——我见过她——你可记得？就在这儿，这条路上：你当时同我说——啊！说把那种人关进感化院没有用；说她们要的是及时行乐。你可记得？我当时就觉得非常奇怪。再想想居然——”这一处比先前一切都更撼动查蒂。她那温柔的脸涨得通红，眼里噙满了泪。“想想她居然——哦，查蒂小姐，我觉得自己该跪下来，求您原谅我同她有过任何瓜葛。”“那不是你的错，我想。”查蒂轻轻说。“那不会是任何人的错。只因为——事情就这样发生了：这才叫人越来越难：我们谁都没有恶意——除了也许——”“查蒂小姐，她无意伤害您。她无意伤害任何人。
-
-===Original===
-
-She was never brought up to care for what was good. She was brought up just to please her fancy. Oh, the like of you can’t understand, if you were to be told ever so: nor should I if I hadn’t seen it. They make a sort of principle of that, just to please their fancy. We’re taught here that to please ourselves is mostly wrong: but not there. It’s their religion in a kind of a way, out in these wild places, just to do whatever they like; and then when you come to grief, if you are plucky and take it cheerful﻿—The very words sound dreadful, here where everything is so different,” Lizzie said, with a shudder, looking round her, as if there might be ears in the trees.
-Chatty did not ask any further questions. She walked along very gravely, with her head bent. “It makes one’s heart ache,” she said. There was an ease in speaking to this girl who had played so strange a part in her life, who knew her trouble as no one else did. “It makes one’s heart ache,” she repeated. She was not thinking of herself. “And where is she now? Do you hear of her? Do you know what has become of her?”
-“Only one thing can become of her,” said Lizzie. “She’ll fall lower and lower. Oh, you don’t think a poor creature can fall any lower, I know,” for Chatty had looked at her with wonder, shaking her head; “but lower and lower in her dreadful way. One day there,” said Lizzie philosophically, but sadly, pointing to the high wall of the Elms, “with her fine dresses and her horses and carriages: and the next in dirt and misery. And then she’ll die, perhaps in the hospital. Oh, she’ll not be long in anybody’s way. They die soon, and then they are done with, and everybody is glad of it﻿—” the girl cried, with a burst of sudden tears.
-Chatty stopped suddenly upon the road. They were opposite to the gate from which so often the woman they were discussing had driven forth in her short-lived finery; a stillness as of death had fallen on the uninhabited house, and all was tranquil on the country road, stretching on one side across the tranquil fields, on the other towards the clustering houses of the village and the low spire which pointed to heaven. “Lizzie,” she said, “if it is never put right﻿—and perhaps it will never be put right, for who can tell?﻿—if you will come with me who know so much about it, we will go and be missionaries to these poor girls.
-
-===Chinese===
-
-她从小受的教养里就没有‘向善’这一条。她受的教养，就是怎么痛快怎么来。哦，您这样的人是明白不了的，说破天也明白不了：要不是我亲眼见过，我也不明白。他们把及时行乐当成了原则。咱们这儿教的，是放纵自己多半是错：那边不是。在那样的蛮荒地方，那差不多就是他们的宗教——想干什么就干什么；等到裁了跟头，只要你豁得出去、笑嘻嘻受着——这些话在这儿说出来都吓人，这儿的一切太不一样了。”莉齐说着打了个寒啸，环顾四周，仿佛树里也长着耳朵。查蒂没有再问下去。她低着头，一路走得很凝重。“叫人心疼啊。”她说。同这姑娘说话有一种松快——这姑娘在她生命里扮演了这样奇特的角色，懂她的苦处，懂得胜过任何人。“叫人心疼啊。”她又说了一遍。她想的不是自己。“她如今在哪儿？你有她的消息吗？你知道她后来怎样了？”“她只会有一种下场。”莉齐说。“她会越落越低。哦，我知道您不信一个苦命人还能落到更低。”——查蒂正惊异地望着她，摇着头——“可她还要顺着她那条可怕的路，越落越低。今天还在那儿，”莉齐指着埃尔姆斯的高墙，说得达观，却也伤感，“穿着漂亮衣裳，驾着车马；明天就在泥里、在苦难里。然后她会死，也许死在医院里。哦，她碍不着谁太久。她们死得快，一死就完了，人人都巴不得如此——”姑娘喊道，眼泪蓦地涌上来。查蒂在路上蓦地站住。她们正对着那道门——她们议论的那个女人，曾多少次坐着短暂风光的车马从那里驶出；一片死一般的寂静罩着那座无人居住的宅子；乡间道路上处处安谧，路的一头伸向安谧的田野，另一头通向村庄里攒聚的屋舍和那座指着上天的低矮尖塔。“莉齐，”她说，“倘若这事永远扳不正——也许就永远扳不正了，谁说得准呢？——你既知道这么多，肯不肯跟我一起走，咱们去做这些苦命姑娘的传教士。
-
-===Original===
-
-I will tell them my story, and how I am married but have no husband, and how three lives are all ruined﻿—all ruined forever. And we will tell them that love is not like that; that it is faithful and true: and that women should never be like that﻿—that women should be﻿—oh, I do not believe it, I do not believe it! Of her own free will no woman could ever be like that!” Chatty cried, like Desdemona, suddenly clenching her soft hands in a passion of indignation and pity. “We will go and tell them, Lizzie!”
-“Oh, Miss Chatty! They know it all, every word,” Lizzie cried.
-
-===Chinese===
-
-我要把我的故事讲给她们听，讲我怎样嫁了人却没有丈夫，讲三条性命怎样全毁了——全永远毁了。我们要告诉她们，爱不是那样的；爱是忠贞而真诚的：还要告诉她们，女人永远不该是那样——女人应该是——哦，我不信，我不信！出于自愿，没有一个女人会甘心那样！”查蒂喊道，活像苔丝狄蒙娜，在愤慨与怜悯的激流中猛地攦紧了她柔软的双手。“咱们去，去告诉她们，莉齐！”“哦，查蒂小姐！这些她们全知道，一个字不落。”莉齐喊道。
-
 ## XV / 第十五章
 ===Original===
 
@@ -4144,6 +2620,135 @@ It was her “day,” and nothing in heaven or earth was ever permitted to inter
 ===Chinese===
 
 那天是她的“会客日”——天上地下，无论什么都不许揽了明妮的“会客日”。另外两位呢，倒乐意两人独处，虽说嘴上从不这么说，连彼此之间也要维持一句小小的客套：明妮来不了，多可惜！查蒂比明妮任何时候都更体谅母亲，心里巴不得问上一两个问题——眼下是怎么回事，西奥到底是什么打算——沃伦德太太答起来，也比大女儿在座发表意见时痛快详尽得多。查蒂屏着气问：马克兰夫人是一个嫁过人的女人，遭难时牧师和众亲友都劝慰过她，说她丈夫不是没了，只是先行一步，她日后还要同他重逢——如今竟有另一个男人来爱她、求她——这念头里难道没有一点邪恶的、可怕的东西么。问这话时查蒂臊红了脸。在她看来，这对哪个女人都是一种冒犯。“咱们的纽带，难道只为今世吗！”她说。沃伦德太太答话时把神学问题整个撇开，摇了摇头，说叫她犯愁的，并不是马克兰夫人是个寡妇、或她年长于西奥。“可她永远不会想到他。”母亲说。“哦，查蒂，我这颗心为我可怜的孩子疼。他是在抛掷他的爱，抛掷他一生最好的年成。她永远不会想到他。她满心是自己的事务、自己的孩子。西奥给她的一切她都会收下，却永远不会还他分毫。”“那么，妈妈，您难道愿意——”查蒂喊道，吃了一惊。“只要能叫他快活，我什么都愿意。”母亲说。“快活，是件大事。”这话她多半是说给自己，不是说给女儿；而且说真的，对一个年轻人，这话出于一个女人之口，实在算得最不设防的招认了。“快活，是不是总是意味着——？”查蒂说到这里停住，蕦地一阵飞红，几乎烧着了她的双颊。她把头扭向另一边，仿佛在看树丛里的什么；也许正因为这个，沃伦德太太没听清她说的话。意味着爱——这一句，查蒂没有说出口。种种情事把这个疑问引上了她的心头；可总的说来，母亲没听见，她非常高兴。
+
+## XIX / XIX / 第十九章
+===Original===
+
+Warrender went off very quickly upon his long walk. He could not but feel, notwithstanding his little bravado of indifference, that it was a very important decision, which he had made irrevocable by thus publishing it. For some time it had been a certainty in his mind; but nothing seems a certainty until it has been said, and now that it had been said, the thought that he had absolutely delivered himself over into the nameless crowd, that he had renounced all further thought of distinction in the only way he knew of for acquiring it, was somewhat awful to him. The unimaginable difference which exists between a man within whose reach a first class is still dangling and him who has no hope but to be “gulfed,” is little comprehensible by the unacademical mind; but it is one not to be contemplated without a shudder. When he thought of what he was resigning, when he thought of what he must drop into, the blood seemed to boil in Theo’s veins and to ring in his ears. To be a passman; to descend among the crowd; to consort with those who had “pulled through,” perhaps with difficulty, who had gone through all sorts of dull workings and struggles, and to whom their books were mere necessary instruments of torture, to be got done with as soon as possible﻿—these were things terrible to contemplate. And in the silence of his own soul, it was difficult to console himself with those theories about the trademark, and the merely professional use of academic distinction. It was all true enough, and yet it was not true. Even now he thought of his tutor with a pang; not the tutor at college, who had dropped him for Brunson, but the genial old tutor at school, who had hoped such great things for him. He said, “Poor old Boreas!” to himself, sympathising in the disappointment with which the news would be received. Warrender a passman! Warrender “gulfed”! Nobody would believe it. This gave him many pangs as he set out upon his walk. He had sacrificed his early glories to the fastidious fancy of youth; but he had never really intended to be distanced by Brunson, to fall out of the ranks at the end.
+Softer thoughts began to steal over him as he pursued his way, as he began to draw near the other country in which she abode. Halfway between the houses was a little wood, through which the road passed, and which was like a vestibule to the smiling place where her throne and empire was.
+
+===Chinese===
+
+沃伦德迈开长路，走得很快。尽管他方才摆出一副无足轻重的飒爽姿态，他不能不感到，这是一桩极重大的决定，一经这样当众说出，便再不可挽回了。有一阵子了，这事在他心里早已笃定；可事情不说出口便终究不算笃定；如今既已说出，一想到自己竟把自己绝对交付给了那无名的人群，一想到自己放弃了在自己唯一知道的成名的路上更进一步的一切念头，他心头便发憷。一个头等学位尚在可及之处的人，同一个只巴望别“坠入深渊”的人之间，存在着不可思议的鸿沟——这层差别，非学院中人的头脑体会不深；可它也绝非可以毫不心悸地从容打量。想到自己放弃的，想到自己势必要坠入的，西奥只觉血液在血管里沸湧，在耳中轰鸣。做一个及格生；降入人群；同一群“混过来”的人为伍——他们多半是勉强混过的，经历过种种沉闷的苦功苦斗，书本于他们只是必要的刑具，巴不得早早了断——这些事想一想都可怕。而在自己灵魂的寂静里，那些关于商标、关于学院声名不过供职业之用的商论，也难以自慰了。那些话都够真，可又都不真。直到此刻，想起他的导师他仍会心口一痛——不是学院里那位、那位为布伦森撂下他的导师，而是中学里那位和蔼的老导师，那位曾对他寄予厚望的。“可怜的老博瑞阿斯（Boreas）！”他对自己说，同那消息将带来的失望共着情。沃伦德做了及格生！沃伦德“坠了渊”！谁也不会相信。踏上旅途时，这给他一阵阵刺痛。他已把早年的荣名牺牲给了青春那挑剔的癖性；可他从不曾真打算叫布伦森甩在身后，从不曾打算在终点掉出行列。
+行行复行行，较软的思绪悄悄罩上他，因为他开始走近她所居的另一片乡土了。两宅之间，半路有一片小树林，公路从中穿过；它像一座门庱，通往她那设着宝座与帝国的、含笑的地方。
+
+===Original===
+
+To other eyes it was no more smiling than the other side, but as soon as Theo became conscious, in the distance, of the bare height, all denuded of trees, on which Markland stood, the landscape seemed to change for him. There was sunshine in it which was nowhere else, more quiet skies and warmer light. He threw down the burden of his thoughts among the autumn leaves that strewed the brook in that bit of woodland, and, on the other side, remembered with an elation that went to his head, that he had this sacrifice, though she might never know it, to lay at her feet; the flower of his life, the garland of honour, the violet crown, all to scatter on her path. He would rather she should put her foot on them than that they should decorate his brow﻿—even if she never knew.
+With these thoughts, he sped along the country road, which no longer was so green, so warm with sunshine, as before. Markland looked already cold in its bareness against the distant sky, all flushed with flying clouds, the young saplings about, bending before the wind, as if they supplicated for shelter and a little warmth, and the old tottering cedar behind the house, looking as if the next blast would bring it down with a crash. There had been a great deal of planting going on, but this only added to the straggling lines of weak-kneed, uncomfortable younglings, who fluttered their handful of leaves, and shivered in every wind that blew. Lady Markland no longer sat on the terrace. She received her familiar visitor where only intimate friends were allowed to come, in the morning-room, to which its new distinction gave something of the barrenness and rigidity of a room of business. The big writing-table filled up the centre, and nothing remained of its old aspect except Geoff’s little settlement within the round of the window; a low table for his few lesson books, where less lawful publications, in the shape of stories, were but too apt to appear, and a low, but virtuously hard chair, on which he was supposed to sit, and﻿—work; but there was not much work done, as everybody knew.
+Lady Markland did not rise to receive her visitor. She had a book in her right hand, which she did not even disturb herself to put down. It was her left hand which she held out to Warrender, with a smile: and this mark of a friendship which had gone beyond all ceremony made his heart overflow.
+
+===Chinese===
+
+在旁人眼里，那边同这边一样毫无笑意；可西奥一远远望见那座光秃秃的、树木斫尽的高地、望见立在其上的马克兰府，风景便仿佛为他变了样。那里面有一种别处没有的阳光，更安静的天色，更温暖的光。他把心思的重担搜在那片小林子里铺满溪面的秋叶上；到了另一边，他想起——一种直冲头顶的兴奋——他有这样一件祭品，虽她可能永不知晓，可以献在她脚前；他生命的花朵，荣誉的花环，紫罗兰的冠冕，统统撒在她的路上。他宁可她一脚踏上它们，也不愿它们装饰他的额头——哪怕她永不知晓。
+怀着这些念头，他沿着乡路疾行；路已不似先前那样绿、那样暖洋洋了。马克兰府赤裸裸地立在远天之下，已然显得寒素——天边红云疾飞，四围新栽的幼树在风里弯着腰，仿佛乞求庇护与一点温暖；宅后那株摇摇欲坠的老雪松，看着像下一阵狂风就会轰然倒下。植树一直植了许多，可这不过给那一列列细脚伶仃、瑟缩难受的幼树再添新丁——它们抖着那一小撮叶子，一阵风来便发一阵抖。马克兰夫人不再坐在露台上了。她在起居室里接待这位熟客——只有至交才能进的那间屋子；新添的气派给它添了几分公事房的荒冷与刻板。大写字台占满了屋子中央；旧观所剩的，只有窗围里杰夫的小小领地：一张矮桌摆着他那几本课本——而形态不太合法的出版物，也就是故事书，总爱在上面出现——还有一把矮而正义凛然的硬椅子，供他就座——用功；但用功的事做得不多，尽人皆知。
+马克兰夫人没有起身迎客。她右手执书，连放下也懒怠放下。她向沃伦德伸出的是左手，带着一个微笑：这份超脱了一切客套的友谊的标记，使他的心涨满了。
+
+===Original===
+
+By an unusual chance, Geoff was not there, staring with his little sharp eyes, and this made everything sweeter. He had her to himself at last.
+“Do I disturb you? Are you busy?” he said.
+“Not at all. At least, if I am busy, it is nothing that requires immediate attention. I am a little stupid about those drainages, and what is the landlord’s part. I wonder if you know any better? You must have the same sort of things to do?”
+“I am ashamed to say I don’t, now; but I’ll get it all up,” he said eagerly﻿—“that must be perfectly easy﻿—and give you the result.”
+“You will cram me, in short,” said Lady Markland, with a smile. “You ought to be somebody’s private secretary. How well you would do it! That was all right about the lease. Mr. Longstaffe was very much astonished that I should know so much. I did not tell him it was you.”
+“It was not me!” cried Warrender. “I had only the facts, and you supplied the understanding. I suppose that is to be my trade too; it will be something to think that you have trained me for it.”
+“That we have studied together,” she said, “with most of the ignorance on my side, and most of the knowledge on yours. Oh, I am not too humble. I allow that I sometimes see my way out of a difficulty, with a jump, before you have reasoned it out. That sort of thing is conceded to a woman. I am ‘not without intelligence,’ Mr. Longstaffe himself says. But what do you mean to imply by that tone of regret﻿—you suppose it is to be your trade?”
+“I don’t mean anything﻿—to make you ask, perhaps. I have no doubt I mean that finding out what was the exact pound of flesh the farmers could demand, and how much on our side we could exact, did not seem very lofty work: until I remembered that you were doing it too.”
+“My doing it makes no difference,” said Lady Markland. “You ought to know better than to make me those little compliments. But for all that, it is a fine trade. Looking after the land is the best of trades. Everything must have begun with it, and it will go on forever. And the pleasure of thinking one can improve, and hand it over richer and better for the expenditure of a little brains upon it, as well as other condiments﻿—” she said, with a laugh. “Guano, you will say, is of more use perhaps than the brains.”
+She carried off a little enthusiasm, which had lit up her eyes, with this laugh at the end.
+“I don’t think so,” said Warrender.
+
+===Chinese===
+
+难得的巧，杰夫不在，没有那双小锐眼盯着，一切便更甜。他终于独占了她。
+“我打搅您了？您正忙？”他说。
+“一点也不。至少，忙是忙的，可没什么刻不容缓的。排水工程那一摊我有点犯傻，分不清哪些是地主该担的。你可懂得多些？你们那边想必也有同样的事要办？”
+“惭愧，如今我不懂；可我会全部钻研出来，”他急急地说——“那必定容易得很——再把结果带给您。”
+“一句话，你要给我填鸭，”马克兰夫人含笑说。“你真该给谁当个私人秘书。你会干得多出色！租约的事全办妥了。朗斯塔夫先生见我懂得这么多，惊讶得很。我没告诉他那是你的功劳。”
+“那不是我！”沃伦德叫道。“我只出了事实，理解全是你补上的。我想这也将是我的行当；想到是你把我训练出来干这一行的，就不枉了。”
+“是我们一起研究，”她说，“无知多半在我这边，学问多半在你那边。哦，我可不过谦。我承认，碰到难题，我有时一蹴而就地先看见了出路，你还在一步步推呢。这种本事，算是许给女人的。我‘并非无智’，朗斯塔夫先生亲口说的。可你那口气里那点惋惜，是什么意思——你想说那将是你的行当？”
+“没什么意思——也许就为引你这一问。我多半是想说：去查明佃户们能讨的那一磅肉究竟几斤几两、我们这边又能榨出多少，实在算不得高尚的功课：直到我想起，你也在做这个。”
+“我做不做，不改变它的性质，”马克兰夫人说。“你该懂得，别拿这些小恭维来送我。话虽如此，这是门好行当。照管土地，是天字第一号的行当。万事必定由它发端，它也将永远继续下去。而想到自己能使它改善，能把它更丰饶、更美好地传下去——只需在上面花一点头脑，外带别的作料——”她笑着补一句。“你又要说了，鸟粪泊也许比头脑更有用。”
+她用结尾这一笑，把照亮过她眼睛的那点热忱掩了过去。
+“我不这么想，”沃伦德说。
+
+===Original===
+
+“Do you think I meant any compliment? but to see you giving yourself up to this, you, who﻿—and to remember that I had been perhaps grumbling, thinking of the schools, and other such paltry honours.”
+“Oh, not paltry﻿—not paltry at all; very, very much the reverse. I am sure no one interested in you can think so.”
+“I think so myself,” he said. “I must tell you my little experiences on that subject.” And with this he told her all his little story about the devotion of the Dons; about their discovery of his pursuits, and the slackening of their approbation; and about how Brunson (a very good fellow, and quite aware of their real meaning) had taken his place. Lady Markland was duly interested, amused, and indignant; interested enough to be quite sincere in her expressions, and yet independent enough to smile a little at the conflict between wounded feeling and philosophy on Warrender’s part.
+“But,” she added, with a woman’s liking for a practicable medium, “you might have postponed your deeper reading till you had done what was necessary, and so pleased both them and yourself.”
+“I thought one could not serve two masters,” said Theo; “and that is why I encourage myself, by your example, to take to the land and its duties, and give up the other poor little bubble of reputation.”
+“Don’t talk of my example,” she said. “I am not disinterested. I am making no choice. What I am doing is for the only object I have in life, the only thing I have in the world.”
+He did not ask any question, but he fixed her with intent, inquiring eyes.
+“You need not look as if you had any doubt what it was. It is Geoff, of course. I don’t care very much for anything else. But to hand back his inheritance unburdened, to make a man of my poor little Geoff﻿—” Her bright eyes moistened with quick-springing tears. She smiled, and her face looked to Theo like the face of an angel; though he was impatient of the motive, he adored her for it. And she gave her head a little toss, as if to shake off this undue emotion. “I need not talk any high-flown nonsense about such a simple duty, need I?” she said, once more with a soft laugh. Instead of making the most of her pathetic position, she would always ignore the claims she had upon sympathy. Her simple duty﻿—that was all.
+
+===Chinese===
+
+“你以为我在恭维你？可亲眼见你献身于这个——你，这样一个人——再想起自己方才居然还在抱怨，还惦着学院，惦着那类芝麻荣名。”
+“哦，不是芝麻——一点也不；恰恰相反，非常非常重大。我肯定，关心你的人谁也不会那样想。”
+“我自己就那样想，”他说。“这个题目上的小小经历，我得讲给你听。”于是他把那段小史讲给她听——学监们的垂爱；他们发现他的志趣所在、赞赏随之冷却；还有布伦森（一个很好的人，也全然明白他们的真意）如何补了他的缺。马克兰夫人循规蹈矩地听得又关切、又好笑、又愤懑；关切得足以使她的话句句真诚，又独立得足以对沃伦德这边受伤的感情与哲理之争微微一笑。
+“可是，”她带着女人对可行中道的偏爱补一句，“你本可以把精深的阅读推后，先办完必要的事，那样两边都取悅了。”
+“我想着一仆不能事二主，”西奥说；“所以我才以你为榜样，激励自己转向土地同它的职责，撇下声名那另一个可怜的小泡泡。”
+“别提我的榜样，”她说。“我不是无私。我不是在选择。我做的一切，只为我在世上仅有的那个目标，我仅有的那一样东西。”
+他没有发问，只以专注探询的目光定定地望住她。
+“你不必装作猜不到那是什么。当然是杰夫。别的事我不很在乎。可要把他的产业完好无负地交还给他，要把我可怜的小杰夫造就成一个男子汉——”她明亮的眼睛湿润了，泪来得很快。她笑了，在西奥眼里，她的脸像一位天使的脸；尽管他对这动机不以为然，他却为此崇拜她。她轻轻一甩头，仿佛要抖掉这份过度的激动。“这么简单的本分，我何须讲什么高调的傻话呢？”她说，又带上了柔软的笑。她从不利用自己悲苦的处境，反而总是抹煞自己对同情的一切权利。她简单的本分——仅此而已。
+
+===Original===
+
+“We must not discuss that question,” he said; “for if I were to say what I thought﻿—And this brings me to what I wanted to talk to you about, Lady Markland. Geoff﻿—”
+She looked at him, with a sudden catching of her breath. She had no expectation of a sudden invasion of the practical into the vague satisfaction of the pause, which kept Geoff still by his mother’s side. And yet she knew that it was her duty to listen, to accept any reasonable suggestion that might be made.
+“There was that question﻿—between a school and a tutor,” he said. “I have been thinking a great deal about it. We settled, you remember, that to send him away to school would be too much; not good for himself, as he is delicate: and for you it would be hard. You would miss him dreadfully.”
+“Miss him!” she said. As if these common words could express the vacancy, the blank solitude, into which her life without Geoff would settle down!
+“But it seems to me now that there is another side to the question,” he continued, with what seemed to Lady Markland a pitiless persistency. “A tutor here would be too much in your way. You would not like to let him live by himself altogether. His presence would be a constant embarrassment. You could not have him with you, nor could you, for Geoff’s sake, keep him quite at a distance.”
+She held out her hands to stop this too clear exposition. “Don’t!” she cried. “Do you think I have not considered all that? You only make me see the difficulties more and more clearly, and I see them so clearly already. But what am I to do?”
+“Dear Lady Markland,” he said, rising from his chair, “I want to propose something to you.” The young man had grown so pale, yet by moments flushed so suddenly, and had altogether such an air of agitation and passionate earnestness, that a certain alarm flashed into her mind. The word had an ominous sound. Could he be thinking﻿—was it possible﻿—She felt a hot flush of shame and a cold shiver of horror and fear at the thought, which after all was not a thought, but only a sharp pang of fright, which went through her like an arrow. He saw that she looked nervously at him, but that was easily explained by what had gone before.
+“It is this,” he said. “It is quite simple; it will cost nobody anything, and give a great deal of pleasure to me. I want you to let *me* be Geoff’s tutor. Wait a moment before you answer. It will be no trouble.
+
+===Chinese===
+
+“这个问题我们不必讨论，”他说；“因为若让我说出所想——而这正引到我要同你谈的事上了，马克兰夫人。杰夫——”
+她望着他，呼吸猛地一屏。她不曾料到，实务会这样突然闯入这段小憩的陶然——这段让杰夫仍留在母亲身边的小憩。然而她也知道，倾听是她的本分，接受任何合理的建议也是她的本分。
+“还有那个问题——学校与家庭教师之间，”他说。“我反复想了很久。我们说定的，你记得：送他去住校太过分了；他身子单薄，于他不宜；于你也是难事。你会想他想得厉害。”
+“想他！”她说。仿佛这些寻常字眼，能道尽没有杰夫的生活将沉入的那片空缺、那片茫然的荒凉！
+“可如今在我看来，这问题还有另一面，”他继续说，在马克兰夫人听来带着一种无情的不舍。“请个家庭教师住在这儿，又处处妨着你。你不会愿意让他完全独门独院。他的存在将是一种无时不在的尴尬。你不能让他随侍你侧，为了杰夫，又不能同他全然疏远。”
+她亱出双手，止住这太清楚的了剖陈。“别说了！”她叫道。“你以为这些我没有全盘想过么？你不过是叫我越来越清楚地看见难处，而我已经看得够清楚了。可叫我怎么办呢？”
+“亲爱的马克兰夫人，”他从椅中站起说，“我想向你提议一件事。”这年轻人脸色白得厉害，一时却又蓦地涨红，通身那副激荡而热烈恳切的气派，叫一道惊惶闪进她心里。那个字眼带着不祥的音响。他会不会是想——可能吗——她感到一阵羞耻的热潮、又一阵恐怖与畏惧的寒栗——那念头毕竟还算不得念头，只是一记锐利的惊悸，像箭一样穿过她。他看见她紧张地望着他，可这不难用方才的话解释。
+“是这样，”他说。“非常简单；不费任何人分毫，却给我极大的快乐。我想请你允许——由我来做杰夫的家庭教师。先别急着回答。这毫不麻烦。
+
+===Original===
+
+I have absolutely nothing to do. My father left all his affairs in complete order; all my farms are let, everything going on quite smoothly. And you must remember our little bit of a place is very different from all you have to think of. No, I don’t want to thrust myself upon you. I will ride over, or drive over, or walk over, every day. The distance is nothing; it will do me all the good in the world. And, honours or no honours, I have plenty of scholarship for Geoff. Ah, don’t refuse me; it will be such a pleasure. I have set my heart on being tutor to Geoff.”
+She had listened to him with a great many endeavours to break in. She stopped him at last almost by force, putting out her hand and taking his when he came to a little pause for breath. “Mr. Warrender,” she said, almost as breathless as he, tears in her eyes, her voice almost choked, “how can I thank you for the thought! God bless you for the thought. Oh, how good, how kind, how full of feeling! I hope if you are ever in trouble you will have as good a friend as you have been to me.”
+“If you will be my friend, Lady Markland﻿—”
+“That I will,” she cried, “all my life; but never be able to make up to you for this.” She had put out both her hands, which he held trembling, but dared not stoop to kiss lest he should betray himself. After a moment, half laughing, half sobbing, she bade him sit down again beside her. “You are very, very good,” she said; “but there are a few things to be talked over. First, you are going back to Oxford in a week or two.”
+“I am not going up this term; that is settled already.”
+“Not going up! But I thought you must go up. You have not taken your degree.”
+“Oh, that is not till next year,” he said lightly, confident in her ignorance of details. “There is no reason why I should hurry; and, in fact, I had made up my mind some time since, so there is no difficulty so far as that goes.”
+She looked at him with keen scrutiny; her mind in a moment flashing over the whole course of their conversation like a light over a landscape, yet seeing it imperfectly, as a landscape under a sudden flash can only be seen with a perception of its chief features, but nothing more. The young man had been tenderly kind to her all through. Since the moment when he came into this very room to tell her of her husband’s accident he had never forsaken her.
+
+===Chinese===
+
+我实在无所事事。父亲把事务留得井井有条；我名下的农田尽数租出，一切都顺顺当当。而且你记得，我们那一小块地方，同你要操心的这一切大不相同。不，我不想硬凑到你身边来。我每天骑马来、驱车来、步行来。这点路算什么；对我有天大的好处。再说，有荣名没荣名的，教杰夫我的学问绰绰有余。啊，别拒绝我；这会是多大的快乐。我已经铁了心要做杰夫的家庭教师。”
+她听着他讲，几次三番想插话。最后她几乎是强行截住了他——趁他换气的小停顿，伸手握住他的手。“沃伦德先生，”她说，同他一样气喘，眼里噙着泪，嗓子几乎哽住，“这份心意叫我怎样谢你！上帝为这份心意赐福给你。哦，多好、多善、多有情义！我盼着你若有一天落难，也有一个像你待我这样好的朋友。”
+“只要你肯做我的朋友，马克兰夫人——”
+“我一定做，”她叫道，“做一生一世；可这份情，我一生也报答不完。”她已亱出双手，他颤抖地握着，却不敢俯身去吻，唯恐泄露了自己。过了一刻，她半笑半哽地请他重新坐回她身旁。“你非常、非常好，”她说；“可还有几件事要商量。第一，一两个星期后你就要回牛津了。”
+“这学期我不回去；已经定了。”
+“不回去！可我以为你非回去不可。你还没拿学位呢。”
+“哦，那是明年的事，”他轻描淡写地说，吃准她不明就里。“我没理由匆昇；其实，这事我早拿定主意了，所以这一层并无难处。”
+她锐利地审视他；她的心思像一道闪电掠过他们整场谈话的疆域，却看得不全——正如骤闪之下的大地，只能辨出主要轮廓，再无余物。这年轻人对她始终温柔有加。自他在这个房间里告诉她她丈夫出事的那一刻起，他从未撇下过她。
+
+===Original===
+
+She had not thought that such chivalrous kindness existed in the world, but she was yet young enough and inexperienced enough to believe in it and in its complete disinterestedness; for what return could she ever make for all he had done? And now, was this a crowning service, an offer of brotherly kindness which was almost sublime, or﻿—what was it? She looked at him as if she could see into his soul. “Oh,” she said, “I know your generosity. I feel as if I could not trust you when you say it doesn’t matter. How could I ever forgive myself if you were injuring your own prospects for Geoff!﻿—if it was for Geoff.”
+For Geoff! Warrender laughed aloud, almost roughly, in a way which half offended her. Could anybody suppose for a moment that for that ugly, precocious little boy﻿—? “You need not distress yourself on that account, Lady Markland,” he said. “It is not for Geoff﻿—I had made up my mind on that question long ago﻿—but by way of occupying my idle time﻿—And if you think me good enough﻿—”
+“Oh, good enough!” she said. But she was too much alarmed and startled to make any definite reply. Almost for the first time she became conscious that Theo was neither a boy nor a visionary young hero of the Sir Galahad kind, but a man like other men. The further discovery which awaited her, that she herself was not a dignified recluse from life, a queen mother ruling the affairs of her son’s kingdom for him and not for herself: but in other people’s eyes, at least, a young woman, still open to other thoughts, was still far from Lady Markland’s mind.
+
+===Chinese===
+
+她不曾想到世上竟存在这样侠骨的厚意；可她还够年轻、够无阅历，肯相信它，也相信它全然无所图；因为他所做的一切，她又能拿什么回报呢？而此刻，这是加冕的一役，一场近乎崇高的手足之情的奉献，还是——它究竟是什么？她望着他，仿佛能看进他的灵魂。“哦，”她说，“我认得你的慷慨。听你说‘这不打紧’，我简直不敢信你。倘若你是在为杰夫断送自己的前程，我怎能原谅自己！——若那是为了杰夫的话。”
+为了杰夫！沃伦德放声笑了，几乎粗鲁，那样子叫她半觉受冒犯。谁能有一瞬间以为，为了那个丑陋早熟的小男孩——？“这个您不必自苦，马克兰夫人，”他说。“不是为了杰夫——这个问题我早拿定主意了——只是为消遣我的闲工夫——倘若您觉得我还够格——”
+“哦，够格！”她说。可她惊惶太甚，作不出任何明确的答复。几乎头一回，她意识到西奥既不是个孩子，也不是加拉哈德爵士那种空想的少年英雄，而是一个同别的男人一样的男人。而那桩还等着她的进一步的发现——她自己也并非生活的庄重隐士、一位只为儿子不为自己的太后，在旁人眼里至少，她还是个年轻女人，还向别的念头敞开着——那时离马克兰夫人的心，还远得很。
 
 ## XX / 第二十章
 ===Original===
@@ -4658,122 +3263,6 @@ But Theo! What was he doing? Where was he carrying the heart that beat so high, 
 
 “那正是缘故。”他高深莫测地说，朝她微微一挥手，出门去了。“回来吃晚饭吗，西奥？”他临上马回头，居高临下望着她。“也许我很快就回来。”他说——“多半会；可别管我，怎么都别管。我只求一样：让我独自待着，劳驾。”查蒂也出来了；母女俩仙立门前，望他纵马远去，消失在树影里。“我看他这一趟，怕是去——闯他的运命了。”母亲忍着哽咽说。“哦，妈妈！”单纯的查蒂说，“我想去为他祷告，可不知道求什么。”“我也不知道。”沃伦德太太说。“上帝保佑他——人能说的只有这一句。”可回到宅子里，满目萧然：喜宴的杯盘狼藉，宾客散尽的痕迹。几个钟头前还那样喜气洋洋的这团热闹，如今看着好不凄凉，她们几乎不知道该往哪儿坐。可西奥呢！他在做什么？他正把那颗跳得这样高、再不肯沉默的心，捧往何处？他要把它放到一双会践踏它的脚下吗？他几时回来？怎么回来？他人刚上路，她们已开始侧耳听他归来的蹄声——是载着欢喜，还是载着绝望，谁说得准？
 
-## XXIX / 第二十九章
-===Original===
-
-Mrs. Warrender and Chatty left the Warren in the end of the week in which these events had taken place. They had a farewell visit from the rector and Mrs. Wilberforce, which no doubt was prompted by kindness, yet had other motives as well. The Warren looked its worst on the morning when this visit was paid. It was a gray day, no sun visible, the rain falling by intervals, the sky all neutral tinted, melting in the gray distance into indefinite levels of damp soil and shivering willows﻿—that is, where there was a horizon visible at all. But in the Warren there was no horizon, nothing but patches of whitish gray seen among the branches of the trees, upon which the rain kept up such an endless, dismal patter as became unendurable after a time﻿—a continual dropping, the water dripping off the long branches, drizzling through the leaves with incessant monotonous downfall. The Wilberforces came picking their way through the little pools which alternated with dry patches along all the approaches to the house, their wet umbrellas making a moving glimmer of reflection in the damp atmosphere. Inside, the rooms were all dark, as if it had been twilight. Boxes stood about in the hall, packed and ready, and there were those little signs of neglect in the usual garnishing of the rooms which is so apt to occur when there is a departure. Chatty, with her hat on, stood arranging a few very wet flowers in a solitary vase, as if by way of keeping up appearances, the usual decorations of this kind being all cleared away. “Theo is so little at home,” she said, by way of explanation, “he would get no good of them.” Afterwards when she thought of it, Chatty was sorry that she had mentioned her brother at all.
-“Ah, Theo! We have been hearing wonderful things of Theo,” said Mrs. Wilberforce, as Mrs. Warrender approached from the drawing-room to meet them and bid them enter. “I have never been so surprised in my life; and yet I don’t know why I should be surprised. Of course it makes his conduct all quite reasonable when we look back upon it in that light.”
-“Who speaks of conduct that is reasonable?” said Mrs. Warrender. “It is kinder than reason to come and see us this melancholy day: for it is very discouraging to leave home under such skies.”
-“But you don’t need to leave in such a hurry, surely.
-
-===Chinese===
-
-这些事发生的那一周末，沃伦德太太和查蒂离开了沃伦。教区牧师和威尔伯福斯太太来作了辞行拜访——无疑出于好意，却也另带着别的动机。来访的那个早晨，沃伦正是它最灰头土脸的模样。天是灰的，看不见太阳，雨一阵一阵地下；天空一色的中灰，在灰蒙蒙的远处化入湿土与瑟瑟柳树的漫漶平线——这是说，凡有地平线可看的地方。可沃伦里没有地平线，只有树枝间露出来的一块块灰白的天，雨在那上面敲着无休无止、凄凄惨惨的点子，敲到后来简直叫人受不了——一个劲儿地滴，水从长长的枝条上淌下来，穿过叶子蒙蒙地落，单调地下个不停。威尔伯福斯夫妇一路拣着道来了——通宅子的各条路上，小水洼同干土块相间着；他们湿漉漉的伞在潮乎乎的空气里闪出一道移动的微光。屋里一间间房都暗着，仿佛已到黄昏。厅堂里立着一只只箱子，捆扎停当；各屋惯常的点缀里透出些微疏懒——临行之际最易如此。查蒂戴着帽子，正往一只孤零零的花瓶里插几枝湿透的花，像是撑一撑门面——往常的瓶花都撤净了。“西奥难得在家，”她解释似的说，“花他也受用不着。”事后想起，查蒂懊悔自己根本不该提哥哥。“啊，西奥！我们听说了西奥的了不起的事。”威尔伯福斯太太说——沃伦德太太正从客厅出来迎接他们，请他们进屋。“我这辈子没这么吃惊过；可又不知道自己吃惊个什么。照这层光一看，他先前的种种行径当然就全顺理成章了。”“谁说什么顺理成章的行径了？”沃伦德太太说。“这样的愁天来送我们，比道理还厚道：顶着这样的天离家，实在叫人丧气。”“可你们总不必走得这样急吧。
-
-===Original===
-
-Theo would never press you: and besides, I suppose with a larger house so close at hand they would not live here.”
-“There is nobody going to live here that I know of, except Theo,” said his mother. (“Let me take off your cloak,” cried Chatty;) “notwithstanding the packing and all the fuss the servants love to make, we may surely have some tea. I ought to ask you to come and sit down by the fire. Though it is June, a fire seems the only comfortable thing one can think of.” Mrs. Warrender was full of suppressed excitement, and talked against time that her visitors might not insist upon the one topic of which she was determined nothing should be said. But the rector’s wife was not one whom it was easy to balk.
-“A fire would be cosy,” she said; “but I suppose now the Warren will be made to look very different. With all the will in the world to change, it does need a new start, doesn’t it, a new beginning, to make a real change in a house?”
-This volley was ineffective from the fact that it called forth no remark. As Mrs. Warrender had no answer to make, she took refuge in that which is the most complete of all﻿—silence: and left her adversary to watch, as it were, the smoke of her own guns, dispersing vaguely into the heavy air.
-“We are going to London, first,” Mrs. Warrender said. “No, not for the season, it is too late; but if any little simple gaieties should fall in Chatty’s way﻿—”
-“Little simple gaieties are scarcely appropriate to London in June,” said the rector, with a laugh.
-“No, if we were to be received into the world of fashion, Chatty and I﻿—but that doesn’t seem very likely. We all talk about London as if we were going to plunge into a vortex. Our vortex means two or three people in Kensington, and one little bit of a house in Mayfair.”
-“That might be quite enough to set you going,” said Mrs. Wilberforce. “It only depends upon whom the people are; though now, I hear that in London there are no invitations more sought after, than to the rich parvenu houses﻿—people that never were heard of till they grew rich; and then they have nothing to do but get a grand house in Belgravia, and let it be known how much money they have. Money is everything, alas, now.”
-“It always was a good deal, my dear,” observed the rector mildly.
-“Never in my time, Herbert! Mamma would no more have let us go to such houses!
-
-===Chinese===
-
-西奥决不会催你们：再说，那么大一座宅子就在近旁，想来他们也不会住在这里。”“据我所知，除了西奥，没人要住到这儿来。”他母亲说。（“让我替您脱披肩。”查蒂喊道；）“尽管箱笼捆了一堆、仆人们又爱忙出些动静，喝口茶总还是喝得成的。我该请你们过来炉边坐坐。虽说是六月，炉火倒像是唯一想得到的舒坦东西了。”沃伦德太太满心是按捺着的激动，抢着话头东拉西扯，免得客人们非揪住那一个题目不放——那个题目她打定主意一字不谈。可牧师太太不是容易挡开的人。“炉火是暖和。”她说，“不过我看，沃伦往后要大变样了。任凭你一心想变，总得有个新起头，不是吗，有个新开端，一座宅子才算真变了样？”这一排炮落了空，因为它没引出任何回音。沃伦德太太无言可答，便退进了所有答复中最完全的一种——沉默：任由对手望着自己炮口冒出的烟，在沉滞的空气里散得无影无踪。“我们先去伦敦。”沃伦德太太说。“不，不为社交季，太晚了；只是倘若查蒂撞上些什么小小的、简单的乐子——”“小小的、简单的乐子，同六月的伦敦怕不大相称。”教区牧师笑道。“是啊，倘若人家肯把我们母女收进时髦界——可这看着不大像。我们说起来个个仿佛要去一头扎进漩涡。我们的漩涡，无非是肯辛顿的两三个人，梅费尔的一小座房子。”“那也尽够你们转起来了。”威尔伯福斯太太说。“全看是些什么人；虽说如今我听说，伦敦最抢手的请帖，是那些暴发户人家的——那些人发迹之前谁也没听说过；发迹之后，只消去贝尔格莱维亚置一座豪宅，再让人知道自家有多少钱，就齐了。唉，如今钱就是一切。”“它向来就占了不小的分量，亲爱的。”教区牧师温和地说。“我那时候可从来没有，赫伯特！妈妈决不会放我们去那种人家！
-
-===Original===
-
-It is just one of those signs of the time which you insist on ignoring, but which one day﻿—This new connection will be a great thing for Chatty, dear Mrs. Warrender. It is such a nice thing for a girl to come out under good auspices.”
-“Poor Chatty, we cannot say she is coming out,” said her mother, “and the Thynnes, I have always understood, were dull people, not fashionable at all.”
-“Oh, you don’t think for a moment that I meant the Thynnes! She has been very quiet, to be sure; but now, of course, with a young husband﻿—and I am sure Chatty does not look more than nineteen; I always say she is the youngest looking girl of her age. And as she has never been presented, what is she but a girl coming out? But I do think I would wait till she had her sister-in-law to go out with. It may be a self-denial for a mother, but it gives a girl such an advantage!”
-“But Chatty is not going to have a husband either young or old,” said Mrs. Warrender, with a laugh which was a little forced. “Ah, here is the tea, I wish we had a fire too, Joseph, though it is against rules.”
-“I’ll light you a fire, mum,” said Joseph, “in a minute. None of us would mind the trouble, seeing as it’s only for once, and the family going away.”
-“That is very good of you not to mind,” said his mistress, laughing. “Light it, then, it will make us more cheerful before we go.”
-“Ah, Joseph,” said the rector’s wife, “you may well be kind to your good old mistress, who has always been so considerate to you. For new lords, new laws, you know, and when the new lady comes﻿—”
-Joseph, who was on his knees lighting the fire, turned round with the freedom of an old servant. “There ain’t no new ladies but in folks’ imagination,” he said. “The Warren ain’t a place for nothing new.”
-“Joseph!” cried his mistress sharply; but she was glad of the assistance thus afforded to her. And there was a little interval during which Mrs. Wilberforce was occupied with her tea. She was cold and damp, and the steaming cup was pleasant to see; but she was not to be kept in silence even by this much-needed refreshment. “I should think,” she resumed, “that the boy would be the chief difficulty. A stepmother is a difficult position; but a stepfather, and one so young as dear Theo!”
-“Step-fathering succeeds better than stepmothering,” said the rector, “so far as my experience goes.
-
-===Chinese===
-
-这正是时世的征候之一，你偏要闭眼不看，可总有一天——这门新亲对于查蒂可是件大事，亲爱的沃伦德太太。一个姑娘在有福星的照拂下初入社交界，多好的事。”“可怜的查蒂，谈不上什么初入社交界。”她母亲说，“况且桑恩家，我一向听说，是沉闷人家，毫不时髦。”“哦，你可千万别以为我指桑恩家！她确实一直安安静静；可如今，有了一位年轻的丈夫——我敢说查蒂看上去不过十九；我一向说，她是同龄姑娘里最显小的。她既然从未进宫觐见过，不正等于初入社交界的姑娘吗？不过我真觉得，我会等一等，等她有嫂子陪着再出去。做母亲的这或是克己，可这于姑娘多大的一份便宜！”“可查蒂不论年轻的年老的，都不打算嫁。”沃伦德太太说，笑得有点勉强。“啊，茶来了。约瑟夫，要是再有个火就好了——虽说是犯了规矩。”“我这就给您生火，太太。”约瑟夫说，“一会儿就好。家里人要走，就这么一回，我们谁也不嫌麻烦。”“你不嫌麻烦，真是好样的。”主母笑道。“那就生吧，走之前也好叫咱们心里亮堂些。”“啊，约瑟夫，”牧师太太说，“你原该对这位好心的老主母好些，她待你一向多体贴。新主子新章程嘛，你知道，等那位新的主母一来——”约瑟夫正跪着生火，以老仆的放任回过头来。“新主母只有人脑袋里想出来的那种。”他说，“沃伦这地方，来不得任何新玩意儿。”“约瑟夫！”主母厉声喝道；可对这样递来的援手，她心里是感激的。于是有一小段工夫，威尔伯福斯太太专心对付她的茶。她又冷又潮，那杯热气腾腾的茶看着叫人愉快；可连这急需的慰藉也封不住她的嘴。“依我想，”她又开口了，“那孩子才是头一桩难处。继母的处境已经难了；继父，还是同亲爱的西奥这么年轻的继父！”“论我的经验，”教区牧师说，“当继父比当继母成器的多。
-
-===Original===
-
-Men, my dear, are not so exacting; they are more easily satisfied.”
-“What nonsense, Herbert! They are not brought so much in contact with the children, perhaps, you mean; they are not called on to interfere so much. But how a mother could trust her children’s future to a second husband﻿—For my part I would rather die.”
-“Let us hope you will never need to do so, my dear,” said the rector, at which little pleasantry Mrs. Warrender was glad to laugh.
-“Happily none of us are in danger,” she said. “Chatty must take the warning to heart and beware of fascinating widowers. Is it true about the Elms﻿—that the house is empty and everyone gone?”
-“Thank heaven! it is quite true; gone like a bubble burst, clean swept out, and not a vestige left.”
-“As every such place must go sooner or later,” said Mrs. Wilberforce. “That sort of thing may last for a time, but sooner or later﻿—”
-“I think,” said the rector, “that our friend Cavendish had, perhaps, something to do with it. It appears that it is an uncle of his who bought the house when it was sold three years ago, and these people wanted something done to the drainage, I suppose. I advised Dick to persuade his uncle to do nothing, hoping that the nuisance﻿—for, I suppose, however wicked you are, you may have a nose like other people﻿—might drive them out; and so it has done apparently,” Mr. Wilberforce said, with some complacency, looking like a man who deserved well of his kind.
-“They might have caught fever, too, like other people. I wonder if that is moral, to neglect the drains of the wicked?”
-“No,” said Mrs. Wilberforce firmly; “they have not noses like other people. How should they, people living in that way? The sense of smell is essentially a belonging of the better classes. Servants never smell anything. We all know that. My cook sniffs and looks me in the face and says, ‘I don’t get anything, m’m,’ when it is enough to knock you down! And persons of *that* description living in the midst of every evil﻿—! Not that I believe in all that fuss about drains,” she added, after a moment. “We never had any drains in the old times, and who ever heard of typhoid fever *then*?”
-“But if they had been made very ill?” said Chatty, who, up to this time, had not spoken. “I don’t think surely Mr. Cavendish would have done that.”
-She was a little moved by this new view.
-
-===Chinese===
-
-“男人，亲爱的，不那么苛刻；容易满足些。”“胡说八道，赫伯特！你的意思无非是，他们同孩子打的交道少些；不大需要事事插手。可一个做母亲的，怎么能把孩子的前程托给第二个丈夫——换了我，宁可死。”“但愿你永远用不上那样做，亲爱的。”教区牧师说。这点小小的谈谐，沃伦德太太乐得笑一笑。“幸而我们谁也没有这个危险。”她说。“查蒂得把这话记在心上，提防那些迷死人的鳏夫。埃尔姆斯的事是真的吗——宅子空了，人全走了？”“谢天谢地！千真万确；像肥皂泡破了一样散了，扫得干干净净，一点痕迹不留。”“凡是那样的地方，早晚都得这样散。”威尔伯福斯太太说。“那种事兴许能撑一时，可早晚——”“我想，”教区牧师说，“咱们的朋友卡文迪什于此恐怕有一手。那宅子三年前出售时，买下的原是他的一位伯父；那些人想要修整排水，我猜。我劝迪克说动他伯父什么都别修，指望那桩祸患——因为我想，人再坏，鼻子总同旁人一样有——能把他们熏走；看来还真熏走了。”威尔伯福斯先生说，颇为自得，一副于人类有功的神气。“他们也兴许会染上热病，同旁人一样。放着恶人的排水沟不修，这算不算道德，我倒想问问？”“不算。”威尔伯福斯太太斩钉截铁地说，“他们的鼻子同旁人不一样。那种日子过法的人，鼻子还能怎样？嗅觉这东西，根本是上层阶级的产业。仆人是从来闻不见任何东西的。这谁都知道。我家厨娘朝空气一吸、直望着我的脸说‘我什么也没闻着，太太’——那味儿能把人熏个跟头！还有*那一号*人，生活在百恶之中——！倒不是我信排水沟那一套大惊小怪。”她顿了顿又道，“从前咱们哪有什么排水沟，那时候谁听说过伤寒？”“可要是把他们熏出病来了呢？”一直没作声的查蒂说。“我想卡文迪什先生总不至于做这种事。”
-
-===Original===
-
-Chatty was not interested in general about what was said, but now and then a personal question would rouse her. She thought of the woman with the blue eyes, so wide open and red with crying, and then of Dick with his laugh which it always made her cheerful to think of. Chatty had in her mind no possible link of connection between these two: but the absence of any power of comprehending the abstract in her made her lay hold all the more keenly of the personal, and the thought of Dick in the act of letting in poisonous gases upon that unhappy creature filled her with horror. She was indignant at so false an accusation. “Mr. Cavendish,” she repeated with a little energy, “never would have done that.”
-“It is all a freak of those scientific men,” said Mrs. Wilberforce. “Look at the poor people, they can do a great deal more, and support a great deal more, than we can: yet they live among bad smells. I think they rather like them. I am sure my nursery is on my mind night and day, if there is the least little whiff of anything; but the children are as strong as little ponies﻿—and where is the drainage there?”
-With this triumphant argument she suddenly rose, declaring that she knew the brougham was at the door, and that Mrs. Warrender would be late for the train. She kissed and blessed both the ladies as she took leave of them. “Come back soon, and don’t forget us,” she said to Chatty; while to Mrs. Warrender she gave a little friendly pat on the shoulder. “You won’t say anything, not even to true friends like Herbert and me? but a secret like that can’t be kept, and though you mayn’t think so, everybody knows.”
-“Do you think that is true, mamma?” Chatty asked when the wet umbrellas had again gone glimmering through the shrubberies and under the trees, and the travellers were left alone.
-“That everybody knows? It is very likely. There is no such thing as a secret in a little world like ours; everybody knows everything. But still they cannot say that they have it by authority from you and me. It is time enough to talk of it when it is a fact, if it is to be.”
-“But you have not any doubt of it, mamma?”
-“I have doubt of everything till it is done; even,” she said, with a smile as the wheels of the brougham cut the gravel and came round with a little commotion to the door, “of our going away: though I allow that it seems very like it now.”
-
-===Chinese===
-
-这番新看法叫她有点激动。大体上说，人们对什么话，查蒂都不大上心；可时不时地，一个落在人头上的问题会把她惊动。她想起那个蓝眼睛的女人——眼睛睁得大大的，哭得通红；又想起迪克——想起他的笑，她心里总跟着一亮。查蒂心里从未把这两个人连起过任何一线；可正因为她无从领会抽象之物，她抓具体的人就抓得格外紧：一想到迪克亲手往那个不幸的人身上放毒气，她就满怀恐怖。这样不实的指控叫她愤愤。“卡文迪什先生，”她带一点力气重复道，“决不会做这种事。”“那全是那些科学先生的胡折腾。”威尔伯福斯太太说。“看看穷人们，能干的比我们多，受得住的也比我们多：他们不就活在臭味中间嘛。我看他们还挺喜欢。我家育儿室但凡飘进一丝半点气味，我就日夜悬心；可孩子们壮得跟小马驹似的——那里的排水沟又在哪儿？”带着这番得胜的宏论，她霍然起身，一口咬定轿式马车已到门口、沃伦德太太要误火车了。辞行时她吻了两位女士，为她们祝福。“早点回来，别忘了我们。”她对查蒂说；又朝沃伦德太太肩上友好地轻轻一拍。“您什么都不肯说，连赫伯特和我这样的真朋友也不说？可那样的秘密是守不住的，您尽管不信，人人都知道了。”“您觉得这是真的吗，妈妈？”待那两把湿伞重新闪着微光穿过树篱、隐入树下，行装就绪的旅人独处时，查蒂问。“人人都知道？多半是。咱们这样的小世界里，根本没有秘密这回事；人人什么都知道。可他们总还不能说，是从你我这里得了实证。等它真成了事实——倘若真要成——再说不迟。”“可您心里不怀疑吗，妈妈？”“事没办成，我对什么都怀疑；连——”轿式马车的轮子碾过砾石，带起一阵小骚动转到门前，她含笑说——“连咱们这趟出门也怀疑：虽说我承认，如今看着很像要走了。”
-
-===Original===
-
-They did go away, at last, leaving the Warren very solitary, damp, and gray, under the rain﻿—a melancholy place enough for Theo to return to. But he was not in a state of mind to think of that or of any of his home surroundings grave or gay. Chatty put her head out of the window to look behind her at the melancholy yet dear old house, with tears in her innocent eyes, but Mrs. Warrender, feeling that at last she had shaken herself free from that bondage, notwithstanding the anxiety in her heart for her son, had no feeling to spare for the leave-taking. She waved her hand to Mrs. Bagley at the shop, who was standing out at her door with a shawl over her cap to see the ladies go by. Lizzie stood behind her in the doorway saying nothing, while her grandmother curtsied and waved her hand and called out her wishes for a good journey, and a happy return. Naturally Chatty’s eyes sought those of the girl, who looked after her with a sort of blank longing as if she too would fain have gone out into the world. Lizzie’s eyes seemed to pursue her as they drove past﻿—poor Lizzie, who had other things in her mind, Chatty began to think, beside the fashion books; and then there came the tall red mass of the Elms, with all its windows shut up, and that air of mystery which its encircling wall and still more its recent history conferred upon it. The two ladies looked out upon it, as they drove past, almost with awe.
-“Mamma,” said Chatty, “I never told you. I saw the﻿—the lady, just when she was going away.”
-“What lady?” asked Mrs. Warrender, with surprise.
-“I don’t think,” said Chatty, with a certain solemnity, “that she was any older, perhaps not so old as I. It made my heart sick. Oh, dear mother, must there not be some explanation, some dreadful, dreadful fate, when it happens that one so young﻿—”
-“Sometimes it may be so﻿—but these are mysteries which you, at your age, Chatty, have no need to go into.”
-“At my age﻿—which is about the same as hers,” said Chatty; “and﻿—oh, mamma, I wanted in my heart to stop her, to bring her to you. She had been crying﻿—she had such innocent-looking, distracted eyes﻿—and Lizzie said﻿—”
-“Lizzie! what had Lizzie to do with it?”
-“I promised to tell no one, but you are not anyone, you are the same as myself.
-
-===Chinese===
-
-她们终于还是走了，把沃伦留在雨里——孤零零、湿漉漉、灰蒙蒙——留给西奥回来面对的，一个够凄凉的地方。可他那份心境，顾不上想这个，也顾不上想家里无论愁惨还是喜乐的任何光景。查蒂把头探出车窗，回望那凄凉却亲爱的老宅，无辜的眼睛里噙着泪；沃伦德太太却只觉自己终于抖落了那副枷锁——尽管心里还为儿子悬着——再匀不出感情来伤感这场别离。她朝铺子里的巴格利太太挥手；老太太头上罩着披肩站在店门口，看女士们经过。莉齐站在她身后的门洞里，一言不发；她祖母却又行礼又挥手，扬声祝一路平安、去而复返。查蒂的眼睛自然而然去找那姑娘的眼睛；姑娘目送她，带着一种空落落的向往，仿佛她也恨不得出去闯闯世界。马车驶过时，莉齐的目光仿佛一直追着她——可怜的莉齐，查蒂开始觉得，她心里装的除了时装书，还有别的东西；随后，埃尔姆斯那高大的红砖楼宇到了，窗户全都封着，四围的墙、尤其是近来的历史，赋予它一种秘不可宣的气息。驶过时，两位女士望着它，几乎带着敬畏。“妈妈，”查蒂说，“我一直没告诉您。我见过那位——那位太太，正赶上她要走的当口。”“哪位太太？”沃伦德太太诧异地问。“我想，”查蒂带着几分郑重说，“她不比我大，兴许还没我大。这叫我心里直发苦。哦，亲爱的妈妈，一个这样年轻的人落到这步——这后面岂不是必有隐情，必有可怕的、可怕的运命吗？”“有时也许如此——可这些是谜，你这个年纪，查蒂，不必去探。”“我这个年纪——同她的差不多。”查蒂说；“还有——哦，妈妈，我心里真想拦住她，把她带来见您。她哭过——那双眼睛看着那样无邪、那样失魂落魄——莉齐说——”“莉齐！莉齐同这事有什么相干？”“我答应过谁也不说；可您不是‘谁’，您就同我自己一样。
-
-===Original===
-
-Lizzie says she knew her long ago, that she is the same as a child still, not responsible for what she is doing﻿—fond of toys and sweets like a child.”
-“My dear, I am sorry that Lizzie should have kept up such a friend. I believe there are some poor souls that if an innocent girl were to do what you say, stop them and bring them to her mother, might be saved, Chatty. I do believe that: but not﻿—not that kind.”
-The tears by this time were falling fast from Chatty’s eyes. “I wonder,” she said, “if I shall ever see her again.”
-“Never, I hope; for you could do nothing for her. Shut the window, my dear, the rain is coming in. Poor Theo, how wet he will get coming home! I wonder if he will have the thought to change everything now that there is no occasion to dress, now that we are away.”
-“Joseph will give him no peace till he does,” said Chatty, happily diverted, as her mother had intended, from sadder thoughts. “And don’t you think she will make him stay to dinner on such a day? Don’t you think she must care a great deal for him, mamma?”
-“She must care for him or she would not have listened to him. Poor Theo!” said the mother, with a sigh.
-“But he cares very much for her: and he is happy,” said Chatty, with a certain timidity, a half question; for to her inexperience there were very serious drawbacks, though perhaps not such as might have occurred to a more reasonable person. Mrs. Warrender had to change this subject, too, which Chatty showed a disposition to push too far, by making an inquiry into the number of their bags and parcels, and reminding her daughter that they were drawing near the station. It was a very forlorn little station, wet and dismal, with a few men lounging about, the collars of their coats up to their ears, and Mrs. Warrender’s maid standing by her pile of boxes, having arrived before them. It had been an event long looked for, much talked of, of late, but it was not a cheerful going away.
-But the rain had gone off by the time they reached town, and a June day has a power of recovering itself, such as youth only possesses. But no, that is an error, as Mrs. Warrender proved. She had been leaning back in her corner very quiet, saying little, yet with an intense sense of relief and deliverance. She came in to London with as delightful a consciousness of novelty and freedom as any boy coming to seek his fortune.
-
-===Chinese===
-
-莉齐说她早就认得她；说她到如今还是个孩子，做下的事做不得主——像孩子一样爱玩具、爱甜食。”“亲爱的，莉齐竟保持着这样一位朋友，我很难过。我相信，确有一些可怜的灵魂，倘若一个无邪的姑娘照你说的那样做——拦下她们，带回母亲跟前——是能得救的，查蒂。这我真心信：可不是——不是那一种。”这时查蒂的眼泪已扑籁籁直落。“我不知道，”她说，“此生还会不会再见到她。”“但愿永不；因为你于她无能为力。把窗关上，亲爱的，雨进来了。可怜的西奥，回家这一路要淋成什么样！不知他可会想到把一切换一换——如今用不着布置门面了，我们走了。”“不等他动手，约瑟夫就不会放过他。”查蒂说，快活地转了念——正遂了母亲的心意，从更愁苦的思绪里挪开。“这样的天，您不觉得她会留他吃饭吗？您不觉得她必定很把他放在心上吗，妈妈？”“她必是把他放在心上，不然不会听他。”做母亲的说，叹了口气。“可他把她也放在心上得很：他是幸福的。”查蒂说，带着几分怯意，半个询问；因为在她这毫无阅历的人看来，其中大有严重的缺憾——虽说一个更明白事理的人想到的，兴许还不是这些。这个题目查蒂还显出要追问到底的势头，沃伦德太太也只得岔开——她数起行李包裹的件数，又提醒女儿车站快到了。那是座孤凄的小站，湿漉漉、灰扑扑，几个汉子闲荡着，衣领竖到耳朵；沃伦德太太的女仆先她们一步到了，守着一堆箱子。这是一桩盼望已久、近来谈得很多的大事；可这一走，走得并不欢快。可等她们到达城里，雨已收了；六月的日子自有一种回天的本事，那是唯有青春才有的。不——这话错了，沃伦德太太便是明证。她一直静静靠在车厢角落里，话不多，心里却怀着一份强烈的解脱与获释之感。她进伦敦城时，那份新异与自由的可心滋味，不亚于任何进京闯天下的少年。
-
-===Original===
-
-Chatty’s feelings were all very mild in comparison with her mother’s. She was greatly pleased to see the clouds clear off, and the humid sweetness of the skies, which even the breath of the great city did not obscure. “After all, Theo will have a nice evening for his drive home,” she said, unexcited. Though it was all very agreeable, Chatty did not know of anything that might await her in town. She knew more or less, she believed, what awaited her﻿—a few parties, a play or two, the Row in the morning, the pictures, a pleasant little glimpse of the outside of that fashionable life which was said to be “such a whirl,” which she had no expectation, nor any desire to see much of. There was no likelihood that she and her mother would be drawn into that whirl. If all the people they knew asked them to dinner, or even to a dance, which was not to be thought of, there would still be no extravagant gaiety in that. Driving from the railway to Half Moon Street was as pleasant as anything﻿—to a girl of very highly raised expectations, it might have been the best of all: but Chatty did not anticipate too much, and would not be easily disappointed. She neither expected nor was afraid of any great thing that might be coming to her. Her quiet heart seemed beyond the reach of any touch of fate.
-
-===Chinese===
-
-同母亲一比，查蒂的心境平和得多。见云开雾散，见天上那湿润的甘美——连大都会的气息也遮不暗它——她满心欢喜。“不管怎么说，西奥驱车回家的傍晚倒是好天了。”她说，不惊不喜。虽说这一切都很惬意，城里有什么在等着她，查蒂并不知道。她以为，等着她的大致是什么，她知道：几场聚会，一两出戏，早晨的罗腾道，画展——对那据说“忙得团团转”的时髦生活外面的一小眼愉快的窥望；多看，她既不指望，也无意。她同母亲被卷进那个漩涡的可能性，微乎其微。即便认识的人家个个请她们吃饭——甚至请跳舞，那是想也不用想——也谈不上什么纵情的欢乐。从车站驶往半月街（Half Moon Street）的这一程，本身就是顶惬意的事——对一个期望值抬得老高的姑娘，这兴许已是全部之最了：可查蒂不多存想望，也就不易失望。那将要临头的任何大事，她既不盼，也不怕。她那颗安静的心，仿佛在命运的指头够不着的地方。
-
 ## XXV / 第二十五章
 ===Original===
 
@@ -5189,6 +3678,122 @@ And yet it was nothing wrong.
 ===Chinese===
 
 他此刻的头等大事，是不哭——他觉得哭有失他的体面。他那颗小小的心，凄惶惶的。那是怎么一回事、往后会发生什么，他没有清楚的观念；只有一种模糊的确知：妈妈同西奥会越站越近，而他“在外头”。大人谈的那些事，他插不上嘴；他会被打发去玩，像今天上午那样。他——做过她的伴侣、她的谋士、她的一切的他——会被打发去玩。凄凉的前程，仿佛全总结在这一句里。他光着小脚踩在地毯上，从她怀里滑脱出去，把皮氅从身上一甩。“门开着，我才有点冷；现在我挺暖和了，也困了。早过了、早过了睡觉的时辰了，您说是不是，妈妈？不知道我从前有没有这么晚过？”问这一句时他望着她；蕦时间，在母子两人眼前——于孩子有些朦胧含混，于她却清晰如昨——浮起了那一夜的图景：杰夫同她一同守夜，他蜷在她裙边她的脚旁，而他的父亲正躺在那里死去。哦，*他*没有资格责备她，没有资格！可枕上那张苍白的、可畏的脸——还活着，却已裹在死亡的威严里——在她面前升了起来。她失声喊出来，把杰夫紧紧搂进怀里。她还跪着，他那单薄的小小白色身影被这骤然的重量压得晃了晃、颤了颤。让那张脸像幽灵般在眼前升起，再加上杰夫别过去的脸、他竭力含住泪的小眼睛——世上有什么，值得这样的代价？抹大拉！啊，比抹大拉还不如！抹大拉的眼泪为已往而流；而她这一场羞惭，却是拿去买将来幸福的价钱。可这又并不是错。
+
+## XXIX / 第二十九章
+===Original===
+
+Mrs. Warrender and Chatty left the Warren in the end of the week in which these events had taken place. They had a farewell visit from the rector and Mrs. Wilberforce, which no doubt was prompted by kindness, yet had other motives as well. The Warren looked its worst on the morning when this visit was paid. It was a gray day, no sun visible, the rain falling by intervals, the sky all neutral tinted, melting in the gray distance into indefinite levels of damp soil and shivering willows﻿—that is, where there was a horizon visible at all. But in the Warren there was no horizon, nothing but patches of whitish gray seen among the branches of the trees, upon which the rain kept up such an endless, dismal patter as became unendurable after a time﻿—a continual dropping, the water dripping off the long branches, drizzling through the leaves with incessant monotonous downfall. The Wilberforces came picking their way through the little pools which alternated with dry patches along all the approaches to the house, their wet umbrellas making a moving glimmer of reflection in the damp atmosphere. Inside, the rooms were all dark, as if it had been twilight. Boxes stood about in the hall, packed and ready, and there were those little signs of neglect in the usual garnishing of the rooms which is so apt to occur when there is a departure. Chatty, with her hat on, stood arranging a few very wet flowers in a solitary vase, as if by way of keeping up appearances, the usual decorations of this kind being all cleared away. “Theo is so little at home,” she said, by way of explanation, “he would get no good of them.” Afterwards when she thought of it, Chatty was sorry that she had mentioned her brother at all.
+“Ah, Theo! We have been hearing wonderful things of Theo,” said Mrs. Wilberforce, as Mrs. Warrender approached from the drawing-room to meet them and bid them enter. “I have never been so surprised in my life; and yet I don’t know why I should be surprised. Of course it makes his conduct all quite reasonable when we look back upon it in that light.”
+“Who speaks of conduct that is reasonable?” said Mrs. Warrender. “It is kinder than reason to come and see us this melancholy day: for it is very discouraging to leave home under such skies.”
+“But you don’t need to leave in such a hurry, surely.
+
+===Chinese===
+
+这些事发生的那一周末，沃伦德太太和查蒂离开了沃伦。教区牧师和威尔伯福斯太太来作了辞行拜访——无疑出于好意，却也另带着别的动机。来访的那个早晨，沃伦正是它最灰头土脸的模样。天是灰的，看不见太阳，雨一阵一阵地下；天空一色的中灰，在灰蒙蒙的远处化入湿土与瑟瑟柳树的漫漶平线——这是说，凡有地平线可看的地方。可沃伦里没有地平线，只有树枝间露出来的一块块灰白的天，雨在那上面敲着无休无止、凄凄惨惨的点子，敲到后来简直叫人受不了——一个劲儿地滴，水从长长的枝条上淌下来，穿过叶子蒙蒙地落，单调地下个不停。威尔伯福斯夫妇一路拣着道来了——通宅子的各条路上，小水洼同干土块相间着；他们湿漉漉的伞在潮乎乎的空气里闪出一道移动的微光。屋里一间间房都暗着，仿佛已到黄昏。厅堂里立着一只只箱子，捆扎停当；各屋惯常的点缀里透出些微疏懒——临行之际最易如此。查蒂戴着帽子，正往一只孤零零的花瓶里插几枝湿透的花，像是撑一撑门面——往常的瓶花都撤净了。“西奥难得在家，”她解释似的说，“花他也受用不着。”事后想起，查蒂懊悔自己根本不该提哥哥。“啊，西奥！我们听说了西奥的了不起的事。”威尔伯福斯太太说——沃伦德太太正从客厅出来迎接他们，请他们进屋。“我这辈子没这么吃惊过；可又不知道自己吃惊个什么。照这层光一看，他先前的种种行径当然就全顺理成章了。”“谁说什么顺理成章的行径了？”沃伦德太太说。“这样的愁天来送我们，比道理还厚道：顶着这样的天离家，实在叫人丧气。”“可你们总不必走得这样急吧。
+
+===Original===
+
+Theo would never press you: and besides, I suppose with a larger house so close at hand they would not live here.”
+“There is nobody going to live here that I know of, except Theo,” said his mother. (“Let me take off your cloak,” cried Chatty;) “notwithstanding the packing and all the fuss the servants love to make, we may surely have some tea. I ought to ask you to come and sit down by the fire. Though it is June, a fire seems the only comfortable thing one can think of.” Mrs. Warrender was full of suppressed excitement, and talked against time that her visitors might not insist upon the one topic of which she was determined nothing should be said. But the rector’s wife was not one whom it was easy to balk.
+“A fire would be cosy,” she said; “but I suppose now the Warren will be made to look very different. With all the will in the world to change, it does need a new start, doesn’t it, a new beginning, to make a real change in a house?”
+This volley was ineffective from the fact that it called forth no remark. As Mrs. Warrender had no answer to make, she took refuge in that which is the most complete of all﻿—silence: and left her adversary to watch, as it were, the smoke of her own guns, dispersing vaguely into the heavy air.
+“We are going to London, first,” Mrs. Warrender said. “No, not for the season, it is too late; but if any little simple gaieties should fall in Chatty’s way﻿—”
+“Little simple gaieties are scarcely appropriate to London in June,” said the rector, with a laugh.
+“No, if we were to be received into the world of fashion, Chatty and I﻿—but that doesn’t seem very likely. We all talk about London as if we were going to plunge into a vortex. Our vortex means two or three people in Kensington, and one little bit of a house in Mayfair.”
+“That might be quite enough to set you going,” said Mrs. Wilberforce. “It only depends upon whom the people are; though now, I hear that in London there are no invitations more sought after, than to the rich parvenu houses﻿—people that never were heard of till they grew rich; and then they have nothing to do but get a grand house in Belgravia, and let it be known how much money they have. Money is everything, alas, now.”
+“It always was a good deal, my dear,” observed the rector mildly.
+“Never in my time, Herbert! Mamma would no more have let us go to such houses!
+
+===Chinese===
+
+西奥决不会催你们：再说，那么大一座宅子就在近旁，想来他们也不会住在这里。”“据我所知，除了西奥，没人要住到这儿来。”他母亲说。（“让我替您脱披肩。”查蒂喊道；）“尽管箱笼捆了一堆、仆人们又爱忙出些动静，喝口茶总还是喝得成的。我该请你们过来炉边坐坐。虽说是六月，炉火倒像是唯一想得到的舒坦东西了。”沃伦德太太满心是按捺着的激动，抢着话头东拉西扯，免得客人们非揪住那一个题目不放——那个题目她打定主意一字不谈。可牧师太太不是容易挡开的人。“炉火是暖和。”她说，“不过我看，沃伦往后要大变样了。任凭你一心想变，总得有个新起头，不是吗，有个新开端，一座宅子才算真变了样？”这一排炮落了空，因为它没引出任何回音。沃伦德太太无言可答，便退进了所有答复中最完全的一种——沉默：任由对手望着自己炮口冒出的烟，在沉滞的空气里散得无影无踪。“我们先去伦敦。”沃伦德太太说。“不，不为社交季，太晚了；只是倘若查蒂撞上些什么小小的、简单的乐子——”“小小的、简单的乐子，同六月的伦敦怕不大相称。”教区牧师笑道。“是啊，倘若人家肯把我们母女收进时髦界——可这看着不大像。我们说起来个个仿佛要去一头扎进漩涡。我们的漩涡，无非是肯辛顿的两三个人，梅费尔的一小座房子。”“那也尽够你们转起来了。”威尔伯福斯太太说。“全看是些什么人；虽说如今我听说，伦敦最抢手的请帖，是那些暴发户人家的——那些人发迹之前谁也没听说过；发迹之后，只消去贝尔格莱维亚置一座豪宅，再让人知道自家有多少钱，就齐了。唉，如今钱就是一切。”“它向来就占了不小的分量，亲爱的。”教区牧师温和地说。“我那时候可从来没有，赫伯特！妈妈决不会放我们去那种人家！
+
+===Original===
+
+It is just one of those signs of the time which you insist on ignoring, but which one day﻿—This new connection will be a great thing for Chatty, dear Mrs. Warrender. It is such a nice thing for a girl to come out under good auspices.”
+“Poor Chatty, we cannot say she is coming out,” said her mother, “and the Thynnes, I have always understood, were dull people, not fashionable at all.”
+“Oh, you don’t think for a moment that I meant the Thynnes! She has been very quiet, to be sure; but now, of course, with a young husband﻿—and I am sure Chatty does not look more than nineteen; I always say she is the youngest looking girl of her age. And as she has never been presented, what is she but a girl coming out? But I do think I would wait till she had her sister-in-law to go out with. It may be a self-denial for a mother, but it gives a girl such an advantage!”
+“But Chatty is not going to have a husband either young or old,” said Mrs. Warrender, with a laugh which was a little forced. “Ah, here is the tea, I wish we had a fire too, Joseph, though it is against rules.”
+“I’ll light you a fire, mum,” said Joseph, “in a minute. None of us would mind the trouble, seeing as it’s only for once, and the family going away.”
+“That is very good of you not to mind,” said his mistress, laughing. “Light it, then, it will make us more cheerful before we go.”
+“Ah, Joseph,” said the rector’s wife, “you may well be kind to your good old mistress, who has always been so considerate to you. For new lords, new laws, you know, and when the new lady comes﻿—”
+Joseph, who was on his knees lighting the fire, turned round with the freedom of an old servant. “There ain’t no new ladies but in folks’ imagination,” he said. “The Warren ain’t a place for nothing new.”
+“Joseph!” cried his mistress sharply; but she was glad of the assistance thus afforded to her. And there was a little interval during which Mrs. Wilberforce was occupied with her tea. She was cold and damp, and the steaming cup was pleasant to see; but she was not to be kept in silence even by this much-needed refreshment. “I should think,” she resumed, “that the boy would be the chief difficulty. A stepmother is a difficult position; but a stepfather, and one so young as dear Theo!”
+“Step-fathering succeeds better than stepmothering,” said the rector, “so far as my experience goes.
+
+===Chinese===
+
+这正是时世的征候之一，你偏要闭眼不看，可总有一天——这门新亲对于查蒂可是件大事，亲爱的沃伦德太太。一个姑娘在有福星的照拂下初入社交界，多好的事。”“可怜的查蒂，谈不上什么初入社交界。”她母亲说，“况且桑恩家，我一向听说，是沉闷人家，毫不时髦。”“哦，你可千万别以为我指桑恩家！她确实一直安安静静；可如今，有了一位年轻的丈夫——我敢说查蒂看上去不过十九；我一向说，她是同龄姑娘里最显小的。她既然从未进宫觐见过，不正等于初入社交界的姑娘吗？不过我真觉得，我会等一等，等她有嫂子陪着再出去。做母亲的这或是克己，可这于姑娘多大的一份便宜！”“可查蒂不论年轻的年老的，都不打算嫁。”沃伦德太太说，笑得有点勉强。“啊，茶来了。约瑟夫，要是再有个火就好了——虽说是犯了规矩。”“我这就给您生火，太太。”约瑟夫说，“一会儿就好。家里人要走，就这么一回，我们谁也不嫌麻烦。”“你不嫌麻烦，真是好样的。”主母笑道。“那就生吧，走之前也好叫咱们心里亮堂些。”“啊，约瑟夫，”牧师太太说，“你原该对这位好心的老主母好些，她待你一向多体贴。新主子新章程嘛，你知道，等那位新的主母一来——”约瑟夫正跪着生火，以老仆的放任回过头来。“新主母只有人脑袋里想出来的那种。”他说，“沃伦这地方，来不得任何新玩意儿。”“约瑟夫！”主母厉声喝道；可对这样递来的援手，她心里是感激的。于是有一小段工夫，威尔伯福斯太太专心对付她的茶。她又冷又潮，那杯热气腾腾的茶看着叫人愉快；可连这急需的慰藉也封不住她的嘴。“依我想，”她又开口了，“那孩子才是头一桩难处。继母的处境已经难了；继父，还是同亲爱的西奥这么年轻的继父！”“论我的经验，”教区牧师说，“当继父比当继母成器的多。
+
+===Original===
+
+Men, my dear, are not so exacting; they are more easily satisfied.”
+“What nonsense, Herbert! They are not brought so much in contact with the children, perhaps, you mean; they are not called on to interfere so much. But how a mother could trust her children’s future to a second husband﻿—For my part I would rather die.”
+“Let us hope you will never need to do so, my dear,” said the rector, at which little pleasantry Mrs. Warrender was glad to laugh.
+“Happily none of us are in danger,” she said. “Chatty must take the warning to heart and beware of fascinating widowers. Is it true about the Elms﻿—that the house is empty and everyone gone?”
+“Thank heaven! it is quite true; gone like a bubble burst, clean swept out, and not a vestige left.”
+“As every such place must go sooner or later,” said Mrs. Wilberforce. “That sort of thing may last for a time, but sooner or later﻿—”
+“I think,” said the rector, “that our friend Cavendish had, perhaps, something to do with it. It appears that it is an uncle of his who bought the house when it was sold three years ago, and these people wanted something done to the drainage, I suppose. I advised Dick to persuade his uncle to do nothing, hoping that the nuisance﻿—for, I suppose, however wicked you are, you may have a nose like other people﻿—might drive them out; and so it has done apparently,” Mr. Wilberforce said, with some complacency, looking like a man who deserved well of his kind.
+“They might have caught fever, too, like other people. I wonder if that is moral, to neglect the drains of the wicked?”
+“No,” said Mrs. Wilberforce firmly; “they have not noses like other people. How should they, people living in that way? The sense of smell is essentially a belonging of the better classes. Servants never smell anything. We all know that. My cook sniffs and looks me in the face and says, ‘I don’t get anything, m’m,’ when it is enough to knock you down! And persons of *that* description living in the midst of every evil﻿—! Not that I believe in all that fuss about drains,” she added, after a moment. “We never had any drains in the old times, and who ever heard of typhoid fever *then*?”
+“But if they had been made very ill?” said Chatty, who, up to this time, had not spoken. “I don’t think surely Mr. Cavendish would have done that.”
+She was a little moved by this new view.
+
+===Chinese===
+
+“男人，亲爱的，不那么苛刻；容易满足些。”“胡说八道，赫伯特！你的意思无非是，他们同孩子打的交道少些；不大需要事事插手。可一个做母亲的，怎么能把孩子的前程托给第二个丈夫——换了我，宁可死。”“但愿你永远用不上那样做，亲爱的。”教区牧师说。这点小小的谈谐，沃伦德太太乐得笑一笑。“幸而我们谁也没有这个危险。”她说。“查蒂得把这话记在心上，提防那些迷死人的鳏夫。埃尔姆斯的事是真的吗——宅子空了，人全走了？”“谢天谢地！千真万确；像肥皂泡破了一样散了，扫得干干净净，一点痕迹不留。”“凡是那样的地方，早晚都得这样散。”威尔伯福斯太太说。“那种事兴许能撑一时，可早晚——”“我想，”教区牧师说，“咱们的朋友卡文迪什于此恐怕有一手。那宅子三年前出售时，买下的原是他的一位伯父；那些人想要修整排水，我猜。我劝迪克说动他伯父什么都别修，指望那桩祸患——因为我想，人再坏，鼻子总同旁人一样有——能把他们熏走；看来还真熏走了。”威尔伯福斯先生说，颇为自得，一副于人类有功的神气。“他们也兴许会染上热病，同旁人一样。放着恶人的排水沟不修，这算不算道德，我倒想问问？”“不算。”威尔伯福斯太太斩钉截铁地说，“他们的鼻子同旁人不一样。那种日子过法的人，鼻子还能怎样？嗅觉这东西，根本是上层阶级的产业。仆人是从来闻不见任何东西的。这谁都知道。我家厨娘朝空气一吸、直望着我的脸说‘我什么也没闻着，太太’——那味儿能把人熏个跟头！还有*那一号*人，生活在百恶之中——！倒不是我信排水沟那一套大惊小怪。”她顿了顿又道，“从前咱们哪有什么排水沟，那时候谁听说过伤寒？”“可要是把他们熏出病来了呢？”一直没作声的查蒂说。“我想卡文迪什先生总不至于做这种事。”
+
+===Original===
+
+Chatty was not interested in general about what was said, but now and then a personal question would rouse her. She thought of the woman with the blue eyes, so wide open and red with crying, and then of Dick with his laugh which it always made her cheerful to think of. Chatty had in her mind no possible link of connection between these two: but the absence of any power of comprehending the abstract in her made her lay hold all the more keenly of the personal, and the thought of Dick in the act of letting in poisonous gases upon that unhappy creature filled her with horror. She was indignant at so false an accusation. “Mr. Cavendish,” she repeated with a little energy, “never would have done that.”
+“It is all a freak of those scientific men,” said Mrs. Wilberforce. “Look at the poor people, they can do a great deal more, and support a great deal more, than we can: yet they live among bad smells. I think they rather like them. I am sure my nursery is on my mind night and day, if there is the least little whiff of anything; but the children are as strong as little ponies﻿—and where is the drainage there?”
+With this triumphant argument she suddenly rose, declaring that she knew the brougham was at the door, and that Mrs. Warrender would be late for the train. She kissed and blessed both the ladies as she took leave of them. “Come back soon, and don’t forget us,” she said to Chatty; while to Mrs. Warrender she gave a little friendly pat on the shoulder. “You won’t say anything, not even to true friends like Herbert and me? but a secret like that can’t be kept, and though you mayn’t think so, everybody knows.”
+“Do you think that is true, mamma?” Chatty asked when the wet umbrellas had again gone glimmering through the shrubberies and under the trees, and the travellers were left alone.
+“That everybody knows? It is very likely. There is no such thing as a secret in a little world like ours; everybody knows everything. But still they cannot say that they have it by authority from you and me. It is time enough to talk of it when it is a fact, if it is to be.”
+“But you have not any doubt of it, mamma?”
+“I have doubt of everything till it is done; even,” she said, with a smile as the wheels of the brougham cut the gravel and came round with a little commotion to the door, “of our going away: though I allow that it seems very like it now.”
+
+===Chinese===
+
+这番新看法叫她有点激动。大体上说，人们对什么话，查蒂都不大上心；可时不时地，一个落在人头上的问题会把她惊动。她想起那个蓝眼睛的女人——眼睛睁得大大的，哭得通红；又想起迪克——想起他的笑，她心里总跟着一亮。查蒂心里从未把这两个人连起过任何一线；可正因为她无从领会抽象之物，她抓具体的人就抓得格外紧：一想到迪克亲手往那个不幸的人身上放毒气，她就满怀恐怖。这样不实的指控叫她愤愤。“卡文迪什先生，”她带一点力气重复道，“决不会做这种事。”“那全是那些科学先生的胡折腾。”威尔伯福斯太太说。“看看穷人们，能干的比我们多，受得住的也比我们多：他们不就活在臭味中间嘛。我看他们还挺喜欢。我家育儿室但凡飘进一丝半点气味，我就日夜悬心；可孩子们壮得跟小马驹似的——那里的排水沟又在哪儿？”带着这番得胜的宏论，她霍然起身，一口咬定轿式马车已到门口、沃伦德太太要误火车了。辞行时她吻了两位女士，为她们祝福。“早点回来，别忘了我们。”她对查蒂说；又朝沃伦德太太肩上友好地轻轻一拍。“您什么都不肯说，连赫伯特和我这样的真朋友也不说？可那样的秘密是守不住的，您尽管不信，人人都知道了。”“您觉得这是真的吗，妈妈？”待那两把湿伞重新闪着微光穿过树篱、隐入树下，行装就绪的旅人独处时，查蒂问。“人人都知道？多半是。咱们这样的小世界里，根本没有秘密这回事；人人什么都知道。可他们总还不能说，是从你我这里得了实证。等它真成了事实——倘若真要成——再说不迟。”“可您心里不怀疑吗，妈妈？”“事没办成，我对什么都怀疑；连——”轿式马车的轮子碾过砾石，带起一阵小骚动转到门前，她含笑说——“连咱们这趟出门也怀疑：虽说我承认，如今看着很像要走了。”
+
+===Original===
+
+They did go away, at last, leaving the Warren very solitary, damp, and gray, under the rain﻿—a melancholy place enough for Theo to return to. But he was not in a state of mind to think of that or of any of his home surroundings grave or gay. Chatty put her head out of the window to look behind her at the melancholy yet dear old house, with tears in her innocent eyes, but Mrs. Warrender, feeling that at last she had shaken herself free from that bondage, notwithstanding the anxiety in her heart for her son, had no feeling to spare for the leave-taking. She waved her hand to Mrs. Bagley at the shop, who was standing out at her door with a shawl over her cap to see the ladies go by. Lizzie stood behind her in the doorway saying nothing, while her grandmother curtsied and waved her hand and called out her wishes for a good journey, and a happy return. Naturally Chatty’s eyes sought those of the girl, who looked after her with a sort of blank longing as if she too would fain have gone out into the world. Lizzie’s eyes seemed to pursue her as they drove past﻿—poor Lizzie, who had other things in her mind, Chatty began to think, beside the fashion books; and then there came the tall red mass of the Elms, with all its windows shut up, and that air of mystery which its encircling wall and still more its recent history conferred upon it. The two ladies looked out upon it, as they drove past, almost with awe.
+“Mamma,” said Chatty, “I never told you. I saw the﻿—the lady, just when she was going away.”
+“What lady?” asked Mrs. Warrender, with surprise.
+“I don’t think,” said Chatty, with a certain solemnity, “that she was any older, perhaps not so old as I. It made my heart sick. Oh, dear mother, must there not be some explanation, some dreadful, dreadful fate, when it happens that one so young﻿—”
+“Sometimes it may be so﻿—but these are mysteries which you, at your age, Chatty, have no need to go into.”
+“At my age﻿—which is about the same as hers,” said Chatty; “and﻿—oh, mamma, I wanted in my heart to stop her, to bring her to you. She had been crying﻿—she had such innocent-looking, distracted eyes﻿—and Lizzie said﻿—”
+“Lizzie! what had Lizzie to do with it?”
+“I promised to tell no one, but you are not anyone, you are the same as myself.
+
+===Chinese===
+
+她们终于还是走了，把沃伦留在雨里——孤零零、湿漉漉、灰蒙蒙——留给西奥回来面对的，一个够凄凉的地方。可他那份心境，顾不上想这个，也顾不上想家里无论愁惨还是喜乐的任何光景。查蒂把头探出车窗，回望那凄凉却亲爱的老宅，无辜的眼睛里噙着泪；沃伦德太太却只觉自己终于抖落了那副枷锁——尽管心里还为儿子悬着——再匀不出感情来伤感这场别离。她朝铺子里的巴格利太太挥手；老太太头上罩着披肩站在店门口，看女士们经过。莉齐站在她身后的门洞里，一言不发；她祖母却又行礼又挥手，扬声祝一路平安、去而复返。查蒂的眼睛自然而然去找那姑娘的眼睛；姑娘目送她，带着一种空落落的向往，仿佛她也恨不得出去闯闯世界。马车驶过时，莉齐的目光仿佛一直追着她——可怜的莉齐，查蒂开始觉得，她心里装的除了时装书，还有别的东西；随后，埃尔姆斯那高大的红砖楼宇到了，窗户全都封着，四围的墙、尤其是近来的历史，赋予它一种秘不可宣的气息。驶过时，两位女士望着它，几乎带着敬畏。“妈妈，”查蒂说，“我一直没告诉您。我见过那位——那位太太，正赶上她要走的当口。”“哪位太太？”沃伦德太太诧异地问。“我想，”查蒂带着几分郑重说，“她不比我大，兴许还没我大。这叫我心里直发苦。哦，亲爱的妈妈，一个这样年轻的人落到这步——这后面岂不是必有隐情，必有可怕的、可怕的运命吗？”“有时也许如此——可这些是谜，你这个年纪，查蒂，不必去探。”“我这个年纪——同她的差不多。”查蒂说；“还有——哦，妈妈，我心里真想拦住她，把她带来见您。她哭过——那双眼睛看着那样无邪、那样失魂落魄——莉齐说——”“莉齐！莉齐同这事有什么相干？”“我答应过谁也不说；可您不是‘谁’，您就同我自己一样。
+
+===Original===
+
+Lizzie says she knew her long ago, that she is the same as a child still, not responsible for what she is doing﻿—fond of toys and sweets like a child.”
+“My dear, I am sorry that Lizzie should have kept up such a friend. I believe there are some poor souls that if an innocent girl were to do what you say, stop them and bring them to her mother, might be saved, Chatty. I do believe that: but not﻿—not that kind.”
+The tears by this time were falling fast from Chatty’s eyes. “I wonder,” she said, “if I shall ever see her again.”
+“Never, I hope; for you could do nothing for her. Shut the window, my dear, the rain is coming in. Poor Theo, how wet he will get coming home! I wonder if he will have the thought to change everything now that there is no occasion to dress, now that we are away.”
+“Joseph will give him no peace till he does,” said Chatty, happily diverted, as her mother had intended, from sadder thoughts. “And don’t you think she will make him stay to dinner on such a day? Don’t you think she must care a great deal for him, mamma?”
+“She must care for him or she would not have listened to him. Poor Theo!” said the mother, with a sigh.
+“But he cares very much for her: and he is happy,” said Chatty, with a certain timidity, a half question; for to her inexperience there were very serious drawbacks, though perhaps not such as might have occurred to a more reasonable person. Mrs. Warrender had to change this subject, too, which Chatty showed a disposition to push too far, by making an inquiry into the number of their bags and parcels, and reminding her daughter that they were drawing near the station. It was a very forlorn little station, wet and dismal, with a few men lounging about, the collars of their coats up to their ears, and Mrs. Warrender’s maid standing by her pile of boxes, having arrived before them. It had been an event long looked for, much talked of, of late, but it was not a cheerful going away.
+But the rain had gone off by the time they reached town, and a June day has a power of recovering itself, such as youth only possesses. But no, that is an error, as Mrs. Warrender proved. She had been leaning back in her corner very quiet, saying little, yet with an intense sense of relief and deliverance. She came in to London with as delightful a consciousness of novelty and freedom as any boy coming to seek his fortune.
+
+===Chinese===
+
+莉齐说她早就认得她；说她到如今还是个孩子，做下的事做不得主——像孩子一样爱玩具、爱甜食。”“亲爱的，莉齐竟保持着这样一位朋友，我很难过。我相信，确有一些可怜的灵魂，倘若一个无邪的姑娘照你说的那样做——拦下她们，带回母亲跟前——是能得救的，查蒂。这我真心信：可不是——不是那一种。”这时查蒂的眼泪已扑籁籁直落。“我不知道，”她说，“此生还会不会再见到她。”“但愿永不；因为你于她无能为力。把窗关上，亲爱的，雨进来了。可怜的西奥，回家这一路要淋成什么样！不知他可会想到把一切换一换——如今用不着布置门面了，我们走了。”“不等他动手，约瑟夫就不会放过他。”查蒂说，快活地转了念——正遂了母亲的心意，从更愁苦的思绪里挪开。“这样的天，您不觉得她会留他吃饭吗？您不觉得她必定很把他放在心上吗，妈妈？”“她必是把他放在心上，不然不会听他。”做母亲的说，叹了口气。“可他把她也放在心上得很：他是幸福的。”查蒂说，带着几分怯意，半个询问；因为在她这毫无阅历的人看来，其中大有严重的缺憾——虽说一个更明白事理的人想到的，兴许还不是这些。这个题目查蒂还显出要追问到底的势头，沃伦德太太也只得岔开——她数起行李包裹的件数，又提醒女儿车站快到了。那是座孤凄的小站，湿漉漉、灰扑扑，几个汉子闲荡着，衣领竖到耳朵；沃伦德太太的女仆先她们一步到了，守着一堆箱子。这是一桩盼望已久、近来谈得很多的大事；可这一走，走得并不欢快。可等她们到达城里，雨已收了；六月的日子自有一种回天的本事，那是唯有青春才有的。不——这话错了，沃伦德太太便是明证。她一直静静靠在车厢角落里，话不多，心里却怀着一份强烈的解脱与获释之感。她进伦敦城时，那份新异与自由的可心滋味，不亚于任何进京闯天下的少年。
+
+===Original===
+
+Chatty’s feelings were all very mild in comparison with her mother’s. She was greatly pleased to see the clouds clear off, and the humid sweetness of the skies, which even the breath of the great city did not obscure. “After all, Theo will have a nice evening for his drive home,” she said, unexcited. Though it was all very agreeable, Chatty did not know of anything that might await her in town. She knew more or less, she believed, what awaited her﻿—a few parties, a play or two, the Row in the morning, the pictures, a pleasant little glimpse of the outside of that fashionable life which was said to be “such a whirl,” which she had no expectation, nor any desire to see much of. There was no likelihood that she and her mother would be drawn into that whirl. If all the people they knew asked them to dinner, or even to a dance, which was not to be thought of, there would still be no extravagant gaiety in that. Driving from the railway to Half Moon Street was as pleasant as anything﻿—to a girl of very highly raised expectations, it might have been the best of all: but Chatty did not anticipate too much, and would not be easily disappointed. She neither expected nor was afraid of any great thing that might be coming to her. Her quiet heart seemed beyond the reach of any touch of fate.
+
+===Chinese===
+
+同母亲一比，查蒂的心境平和得多。见云开雾散，见天上那湿润的甘美——连大都会的气息也遮不暗它——她满心欢喜。“不管怎么说，西奥驱车回家的傍晚倒是好天了。”她说，不惊不喜。虽说这一切都很惬意，城里有什么在等着她，查蒂并不知道。她以为，等着她的大致是什么，她知道：几场聚会，一两出戏，早晨的罗腾道，画展——对那据说“忙得团团转”的时髦生活外面的一小眼愉快的窥望；多看，她既不指望，也无意。她同母亲被卷进那个漩涡的可能性，微乎其微。即便认识的人家个个请她们吃饭——甚至请跳舞，那是想也不用想——也谈不上什么纵情的欢乐。从车站驶往半月街（Half Moon Street）的这一程，本身就是顶惬意的事——对一个期望值抬得老高的姑娘，这兴许已是全部之最了：可查蒂不多存想望，也就不易失望。那将要临头的任何大事，她既不盼，也不怕。她那颗安静的心，仿佛在命运的指头够不着的地方。
 
 ## XXX / 第三十章
 ===Original===
@@ -5733,183 +4338,6 @@ She grasped his mother’s hands with a hurried gesture, and an anxious, implori
 
 “哪怕只是知道您懂我，就已经是很多了——还有，别怪我。”“亲爱的马克兰夫人——”“我有一个名字，”她说，笑里盛满痛，仿佛又标出另一桩烦难，“那是我自己的，谁也无可置喙。您肯叫我弗朗西丝吗？这会叫他高兴。他们说，那样做不合常规、不讲道理、是从来没人做的事——放弃——是西奥吗？亲爱的沃伦德太太，如今我知道您这里有一个朋友，我会快活多了。”她勿勿攦住他母亲的双手，眼里一片焦灼的懃求。随后朝镜中急急一瞥，霎时间找回了她那份温柔的端庄，她的微笑。西奥进来时迎着他的，正是这个——他急切而惴惴地进来，一进门，眼睛便找到了她，带着一句无声的急问。她的烦难无论是什么，没有一样叫他看见。
 
-## XXXIX / 第三十九章
-===Original===
-
-When the ladies left London, Dick Cavendish had felt himself something like a wreck upon the shore. The season was very near its end, and invitations no longer came in dozens. To be sure there were a great many other wrecks whose society made life tolerable; but he felt himself out of heart, out of temper, seized by that sudden disgust with life in general which is often the result of the departure of one person who has given it a special interest. It was a strong effect to be produced by Chatty’s unpretending personality, but it affected him more than if she had been in herself a more striking personage. For it was not so much that her presence made a blank in any of the gay scenes that still remained, but that she suggested another kind of scene altogether. He felt that to say it was a bore to go out was no longer that easy fiction which it usually is. It *was* a bore to go out into those aimless assemblies where not to go was a social mistake, yet to go was weariness of the flesh and spirit. In the midst of them his thoughts would turn to the little group in Half Moon Street which had made the commonplace drawing-room of the lodging-house into a home. Chatty over her muslin work﻿—he laughed to himself when he thought of it. It was not lovely; there was no poetry about it; the little scissors and sharp pointed blade that made the little holes; the patient labour that sewed them round. So far as he was aware there was not much use in the work, and no prettiness at all; a lover might linger over an embroidery frame, and rave of seeing the flowers grow under her hand; but the little checkered pattern of holes﻿—there was nothing at all delightful in that. Yet he thought of it, which was amazing, and laughed at himself, then thought of it again. He was not what could be called of the domestic order of man. He had “knocked about,” he had seen all sorts of things and people, and to think that his heart should be caught by Chatty and her muslin work! He was himself astonished and amused, but so it was. He could not take kindly to anything now that she was gone, and even in the rapidity of the last expiring efforts of the season, he felt himself yawn and think of quite another scene: of a little house to go home to, and say what a bore it was, while Chatty took out her muslin work.
-
-===Chinese===
-
-太太们离开伦敦之后，迪克·卡文迪什（Dick Cavendish）只觉得自己像一具搁浅在岸上的沉船残骸。社交季节已近尾声，请柬不再成打地飞来。当然还有许多别的残骸，同他们做伴倒也使日子过得下去；可他只觉心灰意懒、脾气败坏，被一阵对整个生活的突然厌倦攫住了——这种厌倦往往是一个人离去的结果，正是那个人曾给生活添了一份特别的意趣。查蒂（Chatty）那样不事张扬的人，竟能产生这样强烈的影响，可她对他的作用，比一个本身更出众的人物还要大。倒不是因为她的离去给余下那些欢乐场合留下了什么空白，而是她叫人想起另一种全然不同的场景。他觉得，说「出门赴会是桩苦差」如今再也不是惯常那种随口的托辞了。到那些漫无目的的集会里去，不去是社交上的差失，去了又劳神劳形，实在*是*桩苦差。置身其间，他的心思总要飘到半月街那小小的一伙人身上——是他们把那公寓里平平常常的客厅变成了一个家。查蒂低头做着她的抽纱活计——想到这个他独自笑了。这景象并不美，毫无诗意可言；那把小剪刀和尖尖的刀刃扎出一个个小孔，再一针一线耐心地把孔眼缝拢。据他所知，这活计没有什么用处，更谈不上好看；换了绣架前的意中人，情人尽可以流连赞叹，看她手底下开出花来；可这方格纹样的小孔眼——里头实在没有什么动人之处。然而他偏偏想着它，这真叫人惊奇，他笑自己，笑过了又想。他不是那种可以称为居家型的男人。他「闯荡」过，见过各色的人和事，想不到他的心竟会被查蒂和她的抽纱活计俘获！他自己又惊又觉好笑，可事实如此。她一走，他对什么都提不起兴致；即便在社交季节临终前最后的奔忙里，他也自觉得打着呵欠，想着全然另一幅景象：想有一个可以回家去的小宅子，进得门来抱怨一句今天多无聊，而查蒂取出她的抽纱活计。
-
-===Original===
-
-He was so far gone that he scrawled patterns for that muslin work over his blotting books, arrangements of little holes, in squares, in rounds, in diagonal formations, in the shape of primitive leaf and berry, at which he would laugh all by himself and blush, and fling them into the fire﻿—which did not, however, by any means, withdraw the significance from these simple attempts at ornamental art.
-This would have been simple indeed had it been all. All the Cavendishes, small and great, even the highest divinities of the name, would have stooped from their high estate to express their pleasure that Dick had found the “nice girl” who was to settle him and make him everything a Cavendish should be. Ah, had that been but all! Dick was no coxcomb; but he had read so much in Chatty’s modest eyes as warranted him in believing that he would not woo in vain. Though he could still laugh, being of that nature of man, his heart, in fact, was overwhelmed with a weight of trouble such as might have made the strongest cry out. But crying out was not in his constitution. He went about his occupations, his work, which, now that Chatty was gone, had few interruptions, chewing the cud of the bitterest fancy and the most painful thought. He walked about the streets, turning it over and over in his mind. He thought of it even when he made the patterns of the holes and laughed at them, tossing them into the fire. Underneath all his lightest as well as his most serious occupations ran this dark and stern current. The arrival of Mrs. Warrender’s note made it still darker and more urgent, carrying him away upon its tide. It was not the first letter he had received from her. He had insisted upon hearing whether their journey home had been a pleasant one, how they had liked their new house, and many other trivial things, and he had asked for that invitation from Saturday to Monday, which now was reversed and turned into an almost-week, from Monday to Saturday. He did not know whether he meant or not to go: but anyhow the invitation, the power of going if he pleased, was sweet to him. He kept it by him as an anticipation, a sweetmeat which took the bitter taste of life out of his mouth.
-But this letter was more formal, more businesslike, than anything that had gone before.
-
-===Chinese===
-
-他已沉溺到这般地步：竟在吸墨纸上信手画起那种抽纱活计的花样来——一个个小孔排成方格、排成圆圈、排成斜阵，排成原始的枝叶与浆果的形状；画了他又独自发笑、脸红，把它们扔进火里——然而这丝毫也勾销不了这些朴素装饰艺术尝试背后的含义。
-倘若事情仅止于此，倒也简单。卡文迪什家上上下下，连姓这个姓的最尊贵的神仙般人物，也会俯降尊贵，表示他们的欢喜：迪克总算找到了那个能安顿他、能使他成为一个卡文迪什应有样子的「好姑娘」。唉，倘若仅止于此就好了！迪克不是个自负的纨绔；可他从查蒂那双含羞的眼睛里读出了足够的东西，使他能相信自己求婚不会白求。他虽还能笑——他生就这样的性子——他的心实际上已被一副沉重的烦恼压垮了，那分量足能使最强壮的人喊出声来。可喊叫不在他的天性里。他照旧奔波于他的事务、他的工作——查蒂走后，这些也很少再被打断——一面咀嚼着最辛酸的幻想与最痛苦的思虑。他在街上走来走去，把这件事在心里翻来覆去。就连画那些孔眼花样、笑它们、把它们扔进火里的时候，他也在想着这件事。在他最轻闲和最正经的事务底下，都奔流着这条黑暗而严峻的暗流。沃伦德（Warrender）太太那封短笺的到来，使它愈发阴暗、愈发紧迫，把他卷进了它的潮流。这不是他收到的她的第一封信。他曾执意要得知她们回家旅途是否愉快、喜不喜欢新居，还有许多别的琐事；他还讨了那个从周六住到周一的邀请——如今它翻了过来，变成了几乎整整一周，从周一住到周六。他说不准自己究竟是去还是不去：但无论如何，这个邀请，这个想去就能去的许可，于他是甜的。他把它留在身边当作一种期盼，一粒甜果，把生活里的苦味从口中除去。
-但这封信比以往任何一封都更郑重，更公事公办。
-
-===Original===
-
-To go to see the woman whom you think of most in the world, that is a vague thing which other engagements may push aside; but an invitation to go for the partridges is business and has to be answered. Dick got it at his club, where he was lingering though it was September, making little runs into the country, but avoiding his home, where he knew many questions would be put to him about what he was going to do. It is a sad thing when there is nobody who cares what you are going to do﻿—but this is not the view of the matter most apparent to young men. Dick very much disliked the question. It was not one to which he could give any reply. He was going to do﻿—nothing, unless life and feeling should be too much for him and he should be driven into doing what would be a villainy﻿—yes a villainy, though probably no harm would ever come of it; most probably, almost certainly, no harm would come of it﻿—and yet it would be a villainy. These were the thoughts that were with him wherever he went or came. And after he got Mrs. Warrender’s letter they grew harder and harder, more and more urgent. It was this which took him one day to the rooms of an old gentleman who had not Dick’s reasons for staying in town, but others which were perhaps as weighty, which were that he was fond of his corner in the club, and not of much else. His corner in the club, his walk along the streets, his cosy rooms, and the few old fogies, like himself, sharp as so many needles, giving their old opinions upon the events of the time with a humour sharpened by many an experience of the past: who counted every day only half a day when it was spent out of town. This old gentleman was a lawyer of very high repute, though he had retired from all active practice. He was a man who was supposed to know every case that had ever been on the registers of justice. He had refused the Bench, and he might even have been, if he would, Attorney-General, but to all these responsibilities he preferred freedom and his corner at the club.
-
-===Chinese===
-
-去见世上你最牵挂的那个女人，这是一件飘渺的事，别的约会尽可以把它挤开；可请你去打山鹑，那就是一桩正经事务，非得作答不可。迪克是在俱乐部里接到信的，虽已九月，他还在城里盘桓，偶或下乡小住几日，却躲着不肯回家——他知道回家定有一连串问题等着他，问他日后作何打算。没有人关心你的打算，那固然可悲——可这是年轻人最看不透的一层。迪克最厌恶这个问题。它叫他无从答起。他的打算——什么也没有，除非生活和感情逼得太紧，驱使他干出一件恶棍行径来——是的，恶棍行径，虽然多半永远不会酿成祸害；十之八九，几乎可以断定，不会有祸害——但它仍是恶棍行径。这些念头跟着他来来去去。接到沃伦德太太的信以后，它们愈发沉重、愈发急迫了。正是这个缘故，有一天他去看望一位老先生。这位老先生留在城里并非有迪克那样的理由，却另有也许同样分量的理由：他爱他在俱乐部的那个角落，此外爱的不多。俱乐部的角落，沿街的散步，舒适的居所，还有那几个同他一样的老古板——个个尖刻如针，凭着往昔阅历磨出的幽默，对时下的种种大事发着高论：凡出城度过的日子，在他们看来都只算半天。这位老先生是位声望极高的律师，虽已不再实际执掌业务。人们说，司法名册上登过的每一桩案子他都知晓。他谢绝过法官职位，倘若他愿意，连检察总长也做得——可比起这一切重任，他更爱自由，爱他在俱乐部的那个角落。
-
-===Original===
-
-To him Dick went with a countenance fresh and fair, which contrasted with the parchment of the old lawyer’s face, but a heart like a piece of lead lying in his breast, weighing down every impulse, which also contrasted strongly, though no one could see it, with the tough piece of mechanism screwed up to a very level pitch and now seldom out of order, which fulfilled the same organic functions under the old gentleman’s coat.
-“What, Dick! what ill wind﻿—it must be an ill wind﻿—sends you here in September? You ought to be among the partridges, my boy.”
-“It is an ill wind,” said Dick.
-“No need to tell me that: but judging by your complexion nothing of a tremendous character. Money? or love?”
-“Well, sir, it is not really my own business at all. As for my complexion, that don’t matter. I don’t show outside.”
-“Some men don’t,” said the old lawyer laconically; “but if the trouble is not your own that is easy to understand.”
-At this Dick gave a short laugh. He wanted it to be believed that the trouble was not his own, and yet he did not quite care to be supposed indifferent to it.
-“It’s an old story,” he said. “It is something that happened to﻿—Tom Wyld, an old crony of mine out on the other side.”
-“I suppose you mean in America. No more slang than you can help, please. It’s admirably expressive sometimes, I allow: but not being used to it in my youth I have some difficulty in following. Well, about Tom Wyld﻿—one of the old judge’s sons or grandsons, I suppose.”
-Dick’s complexion heightened a little.
-“Oh, not anyone you ever heard of﻿—a fellow I picked up﻿—out there.”
-“Oh, a fellow you picked up out there?”
-“It was in one of the new States far West; not the sort of place for nicety of any sort, sir, to tell the truth. Judge Lynch and not much else, in the way of law.”
-“Works very well I don’t doubt﻿—simplifies business immensely,” said the old lawyer, nodding his head.
-“Makes business, too﻿—lots of it. Well, sir, my friend met with a girl there.” Dick seemed to have great difficulty in getting this out. He stammered and his healthy complexion grew now pale, now red.
-“Most likely﻿—they generally do, both in novels and out of them,” the old gentleman said. “You had better tell me your story straight off. I shall interrupt you no more.”
-“Well, sir, the girl was very young, very pretty, I might say beautiful﻿—not like anything he had ever met before.
-
-===Chinese===
-
-迪克就是到他那里去的，脸上鲜润光洁，同老律师那张羊皮纸似的脸恰成对照；心里却像揣着一块铅，把每一分冲动都压得沉甸甸的——这又同老先生外套底下那具上足了发条、运转得四平八稳、如今很少出毛病的坚实机关恰成对照，虽然谁也看不见。
-「哟，迪克！什么邪风——准是邪风——九月里把你吹到这儿来了？你该在山鹑群里才对，我的孩子。」
-「是邪风。」迪克说。
-「这不用你说：不过看你这气色，总不是什么了不得的大事。钱？还是爱情？」
-「呃，先生，其实根本不是我自己的事。至于气色，那不要紧。我不露在脸上。」
-「有些人是不露。」老律师简短地说；「可既然这麻烦不是你自己的，那就好理解了。」
-迪克闻言短促地笑了一声。他既想让人相信这麻烦不是他自己的，又不大乐意被人当作他对它漠不关心。
-「是个老故事了。」他说。「是出在——汤姆·怀尔德身上的一件事，我的一个老伙伴，在大洋那一边。」
-「你是指美洲吧。行话能少用就少用，劳驾。我承认它有时表达力惊人：可我年轻时没听惯，跟不上。好，说说汤姆·怀尔德——想必是老法官的什么儿子孙子。」
-迪克的脸色红了一红。
-「哦，绝不是您听说过的什么人——一个我在那边结识的家伙。」
-「哦，一个你在那边结识的家伙？」
-「是在远西的一个新加入联邦的州；说实话，先生，那可不是讲究什么讲究的地方。法律方面，除了私刑法官，没有别的。」
-「我毫不怀疑那很管用——把事务简化到极点。」老律师点着头说。
-「也制造事务——制造得多着呢。呃，先生，我那位朋友在那边遇到了一个姑娘。」迪克把这句话说出来似乎万分吃力。他结结巴巴，健康的脸色一阵发白，一阵发红。
-「多半如此——小说里小说外，男人们 generally 都这样。」老先生说。「你最好把故事一口气讲完。我不再打岔了。」
-「呃，先生，那姑娘很年轻，很漂亮，我可以说很美——不像他从前见过的任何女子。
-
-===Original===
-
-Without training, but he thought at her pliable age it was so easy to remedy that.” (The old lawyer shook his head with a groan but said nothing.) “She had never seen anything but the rough people about, and knew only their manners and ways. Everything went on well enough for a little while after they were married.”
-“Good Lord, they were married!”
-“What else?” said Dick, turning scarlet. “He respected her as every man must respect the woman he﻿—the woman he﻿—thinks he loves.”
-“I am glad you have the sense to see that he only thought he﻿—Well, and what was the end of it, Mr. Dick?”
-“The end of it was﻿—what you have foreseen, sir,” said Dick, bowing his head. “The fellow is my friend, that’s to say Tom did all he could. I don’t think he was without patience with her. After, when she left him for good, or rather for bad, bad as could be, he did everything he could to help her. He offered, not to take her back, that was not possible, but to provide for her and﻿—and all that. She had all the savage virtues as well as faults. She was honourable in her way. She would take nothing from him. She even made out what she called a paper, poor thing, to set him free. She would not take her freedom herself and leave him bound, she said. And then she disappeared.”
-“Leaving him the paper?”
-“Yes,” said Dick, with a faint smile, “leaving him the paper. He found it on his table. That is six years ago. He has never seen her since. He came home soon, feeling﻿—I can’t tell you how he felt.”
-“As if life were not much worth living, according to the slang of the day.”
-“Well, sir,” said Dick, “he’s a droll sort of a fellow. He﻿—seemed to get over it somehow. It took a vast deal out of him, but yet he got over it in a kind of a way. He came back among his own people; and what have they been doing since ever he came back but imploring him to marry! It would settle him they all said, if he could get some nice girl: and they have done nothing but throw nice girls in his way﻿—some of the nicest girls in England, I believe﻿—one﻿—”
-“Good Lord!” said the old man, “you don’t mean to say this unlucky young fellow has fallen in love again?”
-Dick shook his head with a rueful air, in which it was impossible not to see a touch of the comic, notwithstanding his despair. “This is precisely why he wants your opinion, that is, someone’s opinion﻿—for of course he has not the honour of knowing you.”
-
-===Chinese===
-
-没有教养；可他原想，趁她年纪还小、性子还柔，补上这一层并不难。」（老律师呻吟一声摇了摇头，却没说话。）「她见过的只有周围那些粗人，学的也只是他们的规矩做派。婚后有一阵子，一切都还过得去。」
-「天哪，他们结婚了！」
-「不然呢？」迪克说，脸涨得通红。「他尊重她，正如每个男人都必须尊重他——他——自以为爱着的那个女人。」
-「我很高兴你有这个见识，知道他只是自以为——好，后来怎么样了，迪克先生？」
-「后来的结局——正是您预见的那样，先生。」迪克低下头说。「那家伙是我的朋友，这就是说，汤姆已尽了全力。我不认为他对她缺少耐心。后来，她永远离开了他——或者说，往坏里离开了，坏得不能再坏——他还是想尽办法帮助她。他提出，不是接她回来，那不可能，而是赡养她，还有——等等一切。她有着野人的一切美德，也有野人的一切毛病。她有她那一套体面。她分文不要他的。她甚至立下了一张她叫做文书的东西，可怜人，来还他自由。她说，她不肯自己得了自由，倒把他捆着。随后她就失踪了。」
-「把那张文书留给了他？」
-「是的。」迪克带着一丝惨笑说，「把文书留给了他。他在自己桌上发现它的。那是六年前。此后他再没见过她。他不久就回了家，心里——我说不出他心里是什么滋味。」
-「照如今的行话说，觉得活着没多大意思了。」
-「呃，先生，」迪克说，「他是个古怪的家伙。他——不知怎么竟熬了过来。那件事耗掉了他大量心血，可他总算勉勉强强熬了过来。他回到自己人中间；可是自从他回来，他们干的又是什么呢？还不是苦苦劝他结婚！他们都说，只要他能娶上一个好姑娘，就能安顿下来：他们干的不停地把好姑娘往他跟前推——我相信，都是英格兰数得着的好姑娘——有一个——」
-「天哪！」老人说，「你莫不是说，这个倒霉的年轻人又恋爱了？」
-迪克摇着头，一脸懊丧，那神情里尽管绝望，却叫人不能不见一丝滑稽。「这正是他要请教您高见的地方，也就是说，请教某人的高见——因为他当然没有那份荣幸认识您。」
-
-===Original===
-
-“Hasn’t he? Ah! I began to think I remembered something about your Tom﻿—or was it Dick﻿—Wyld? Tom Wyld﻿—I think I have heard the name.”
-“If you should meet him in society,” cried Dick, growing very red, “don’t for heaven’s sake make any allusion to this. I ought not to have mentioned his name.”
-“Well, get on with the story,” said the old man. “He thinks, perhaps, he is free to make love to the other girl and marry﻿—because of that precious paper.”
-“He is not such a fool as that: I, even,” said Dick, faltering, “know law enough to warn him that would be folly. But you know, sir, in some of the wild States, like the one he lived in, divorce is the easiest thing in the world.”
-“Well: and he thinks he can get a divorce? He had better do it then without more ado. I suppose the evidence﻿—is sufficient?”
-Dick gave vent to a hoarse, nervous laugh. “Sufficient﻿—for twenty divorces,” he said, then he added quickly: “But that’s not the question.”
-“Why, what is the question then? He should be very thankful to be able to manage it so easily instead of being dragged through the mud for everybody to gloat over in London. What does the fellow want?” said the old man peevishly. “Many a man would be glad to find so easy a way.”
-Dick’s embarrassment was great, he changed colour, he could not keep still, his voice grew husky and broken. “I don’t say that I agree with him, but this is what he thinks. It’s easy enough: but he would have to summon her by the newspapers to answer for herself, which she wouldn’t do. And who can tell what hands that newspaper might fall into? He says that nobody knows anything about it here; no one has the slightest suspicion that he ever was married or had any entanglement. And she, poor soul, to do her justice, would never put forth a claim. She never would molest him, of that he is sure. He thinks﻿—”
-“You take a great deal of interest in your friend’s cause, Dick!” For Dick had paused with parted lips, unable to say any more.
-“I do. It’s a case that has been very interesting to me. He asks why he should take any notice of it at all﻿—a thing done when he was scarcely of age, thousands of miles away, a mistake﻿—an utter failure﻿—a﻿—ah!”﻿—Dick had been speaking very rapidly against time to get out what he had to say before he was interrupted﻿—“you don’t see it in that point of view.”
-
-===Chinese===
-
-「没有吗？啊！我都开始觉得我记得你那位汤姆——还是迪克——怀尔德的什么事了？汤姆·怀尔德——这名字我仿佛听说过。」
-「倘若您在交际场中遇到他，」迪克涨红了脸叫道，「千万看在老天爷份上别提这件事。我不该说出他的名字的。」
-「好，接着讲。」老人说。「他大概是想，凭那张珍贵的文书，他就有自由向另一位姑娘求婚、结婚了。」
-「他还不至于傻到那个地步：连我，」迪克讷讷地说，「都懂得足够的法律，能警告他那是愚妄。可是您知道，先生，在有些荒僻的州，像他住过的那种，离婚是天下最容易的事。」
-「好：那么他以为自己离得了婚？那他最好别再耽搁，赶快办了。我想证据——是充分的吧？」
-迪克发出一声嘶哑紧张的笑。「充分——够离二十次婚的。」他说，随即又急急补上一句：「可问题不在那儿。」
-「哦，那问题在哪儿？他本该谢天谢地能这样轻易了结，省得在伦敦被拖过泥塘、人人围观。这家伙到底想要什么？」老人不耐烦地说。「多少人巴不得有这样一条轻省的路呢。」
-迪克窘迫已极，脸色变了几变，坐立不安，嗓音也沙哑断续起来。「我不是说我赞成他，可他是这么想的。离婚容易是容易：可那就得登报传唤她到庭答辩，而她是决不会到庭的。再说谁知道那份报纸会落到什么人手里？他说，这件事此地没有一个人知道；没有一个人稍稍疑心他结过婚、有过什么牵缠。而她呢，说句公道话，可怜的人，是决不会主张什么权利的。她决不会来纠缠他，这一点他有把握。他想——」
-「你对你朋友的事情可真上心啊，迪克！」原来迪克张着嘴说到这里，再也说不下去了。
-「我是上心。这案子我一直很关心。他问，他凭什么非要理会这件事不可——一件他尚未成年时干下的事，远隔几千里，一个错误——一场彻底的失败——一段——啊！」迪克一直抢着时间飞快地说，想趁着被人打断之前把话说完——「您不从这个角度看它。」
-
-===Original===
-
-“Do you mean to say, sir,” said the old gentleman, “that you contemplate betraying a woman by a fictitious marriage, making her children illegitimate and herself a﻿—I can’t suppose that you have any real intention of that.”
-Dick, who had got up in his excitement, here sat down suddenly as if his strength had failed him, with an exclamation of horror and alarm.
-“You don’t see that? Why, what else would it be? so long as there is a Mrs.﻿—what do you call her?﻿—living﻿—living and undivorced, the union of that woman’s husband with another woman could be nothing but a fictitious marriage. There is a still uglier word by which it could be called.”
-“You forget,” said Dick, “that Mrs. Wyld﻿—neither bears that name nor lays any claim to it. She put it aside long ago when she went upon her own course. It was nothing to her. She is not of the kind that try to keep up appearances or﻿—anything of that sort. I’ll do her that justice, she never meant to give the﻿—the﻿—unfortunate fellow any trouble. She didn’t even want to stand in his way. She told him he should neither hear of her nor see her again. She is honest, though she is﻿—She has been to him as if she did not exist for years.”
-“Why does that matter,” cried the old gentleman, “so long as she does exist? There are women who are mad and never can be otherwise﻿—but that does not give their husbands a right to marry again. Divorce her, since you are sure you can do so, and be thankful you have that remedy. I suppose this woman is﻿—not a lady.”
-“No.” Dick spoke in a very low voice. He was quite cowed and subdued, looking at his old friend with furtive looks of trouble. Though he spoke carefully as if the case were not his own, yet he did not attempt to correct the elder man who at once assumed it to be so. He was so blanched and tremulous, nothing but the red of his lips showing out of his colourless face, and all the lines drawn with inward suffering, that he too might have been an old man. He added in the same low tones: “A man who is divorced would be a sort of monster to them. They would never permit﻿—she would never listen.”
-“You mean﻿—the other? well, that is possible. There is a prejudice, and a just prejudice. So you think on the whole that to do a young lady﻿—for I suppose the second is in your own class﻿—a real, an unspeakable injury would be better than to shock her prejudices?
-
-===Chinese===
-
-「你莫非是说，先生，」老先生说，「你打算用一场虚假的婚姻去坑害一个女人，叫她的儿女成为私生，叫她自己成为一个——我没法设想你真有那种打算。」
-迪克激奋之下早已站起身来，这时忽然又坐了下去，仿佛力气用尽，惊骇惶恐地叫出了声。
-「你看不到这一层？咦，那还能是什么？只要那位怀尔德太太——你管她叫什么来着？——还活着——活着而未曾离婚，那个女人的丈夫同另一个女人的结合就只能是虚假的婚姻。它还有一个更难听的字眼可以称呼。」
-「您忘了，」迪克说，「怀尔德太太——既不用这个姓，也从不主张这个姓。她走她自己那条路的时候，早就把它丢开了。这对她算不得什么。她不是那种死要体面的人——不是那一类人。这一点我得替她说句公道话，她从没想给那——那——倒霉的家伙惹任何麻烦。她甚至连挡他的路都不愿意。她告诉他，他既不会再听到她的消息，也不会再见到她。她是诚实的，虽然她——这些年对他来说，她就如同不存在一样。」
-「那有什么相干，」老先生叫道，「只要她存在？世上有发疯的女人，一辈子疯——可这并不给她们的丈夫再婚的权利。既然你拿得准离得了，那就同她离婚，还得庆幸自己有这一条补救的路。我想这位女子——不是位淑女吧。」
-「不是。」迪克声音压得极低。他完全被慑服了，垂头丧气，用惶惶不安的眼睛偷觑着他的老朋友。他虽然字斟句酌，仿佛案子不是他自己的，却也不去纠正老人——老人一口认定那是他的事了。他面无血色，抖抖索索，惨白的脸上只有嘴唇还透着红，满脸的皱纹都刻着内心的苦楚，看上去他自己也像个老人了。他仍旧低声说：「一个离过婚的男人，在他们眼里就是妖怪一流。他们决不会容许——她决不会听。」
-「你是说——那另一位？唔，那倒可能。这种成见是有的，也是正当的成见。这么说，你整个儿想来想去，认为坑害一位年轻小姐——因为第二位想必同你门当户对——坑害她一桩实实在在、难以言传的大害，倒胜过触犯她的成见？
-
-===Original===
-
-If that is how you of the new generation confuse what’s right and wrong﻿—”
-Dick made no reply. He was not capable of self-defence, or even of understanding the indignation he had called forth. He continued as if only half conscious. “It need never be known. There is not a creature who knows of it. She sent me her marriage lines. She has nothing to prove that there ever was anything﻿—and she would not want to prove anything. She is as if she were dead.”
-“Come, sir,” said the lawyer, “rouse yourself, Dick; she is not dead, and for every honourable man that must be enough. Don’t bewilder yourself with sophistries. Why should you want to marry﻿—again? You have had enough of it, I should think; or else divorce her, since you can. You may be able to do that secretly as well as the marriage. Why not?”
-Dick said nothing, but shook his head. He was so completely cast down that he had not a word to say for himself. How he could have supposed that a dispassionate man could have taken his side and seen with his eyes in such a matter, it is hard to say. He had thought of it so much that all the lines had got blurred to him, and right and wrong had come to seem relative terms. “What harm would it do?” he said to himself, scarcely aware he was speaking aloud. “No one would be wronged, and they would never know. How could they know? it would be impossible. Whereas, on the other side, there must be a great scandal and raking up of everything, and betrayal﻿—to everyone.” He shuddered as he spoke.
-“Whereas, on the other side,” said the old lawyer, “there would be a betrayal﻿—very much more serious. Suppose you were to die, and that then it were to be found out (in the long run everything is found out) that your wife was not your wife, and her children﻿—Come, Dick, you never can have contemplated a blackguard act like that to an unsuspecting girl!”
-“Sir!” cried Dick, starting to his feet. But he could not maintain that resentful attitude. He sank down in the chair again, and said with a groan, “What am I to do?”
-“There is only one thing for you to do: but it is very clear. Either explain the real circumstances to the young lady or her friends﻿—or without any explanation give up seeing her. In any case it is evident that the connection must be cut at once. Of course if she knows the true state of the case, and that you are a married man, she will do that.
-
-===Chinese===
-
-倘若你们这新的一辈就是这样混淆是非——」
-迪克没有回答。他已无力自卫，甚至理解不了自己惹起的这阵义愤。他半似昏迷地接着说：「这事永远不必让人知道。没有一个活人知道它。她把结婚证书寄给了我。她拿不出任何东西证明曾经有过什么——她也根本不想证明什么。她就同死了一样。」
-「得了，先生，」律师说，「振作起来，迪克；她没有死，对每一个正直的人来说，这一条就够了。别拿诡辩把自己绕糊涂。你何必要再——结婚？我想你受够了吧；要不然就同她离婚，既然你办得到。你办婚事能瞒着人，离婚也许同样能瞒着人。为什么不？」
-迪克不言语，只摇着头。他颓丧到了极点，一句替自己辩白的话也说不出。他怎么会设想一个心平气和的人在这类事情上会站在他一边、用他的眼睛看问题，实在难说。这件事他想得太多，所有的界线在他眼里都磨糊了，是和非竟成了相对的字眼。「那又能害了谁呢？」他自言自语，几乎不觉得出了声。「谁也不会受委屈，他们永远也不会知道。他们怎么会知道？不可能的。反过来，若是走那一边，就必得有一场大丑闻，把一切翻个底朝天，还有背弃——对每一个人。」他说着打了个寒噤。
-「反过来，走那一边，」老律师说，「就必得有背弃——严重得多的背弃。假若你死了，那时事情败露出来（长远看来，什么事都会败露），你的妻子原来不是你的妻子，她的儿女——得了，迪克，你总不至于当真对一个毫无猜疑的姑娘打过这种流氓主意吧！」
-「先生！」迪克叫道，霍地站起身来。可他撑不住那副愤慨的姿态。他又跌坐回椅子里，呻吟道：「我该怎么办呢？」
-「你只有一条路可走：但它很清楚。要么把真实情形向那位年轻小姐或她的亲友说明——要么什么也不解释，从此不再同她见面。无论哪样，这层关系显然都必须立刻一刀两断。当然，倘若她知道了实情，知道你是个有妇之夫，她自己就会斩断它。
-
-===Original===
-
-And if you shrink from explanations, *you* must do it without an hour’s delay.”
-Dick made no reply. He sat for a time with his head in his hands: and then rose up with a dazed look, as if he scarcely knew what he was about. “Goodbye,” he said, “and thank you. I’ll﻿—tell Tom﻿—what you said.”
-“Do,” said the old lawyer, getting up. He took Dick’s hand and wrung it in his own with a pressure that, though the thin old fingers had but little force, was painful in its energy. “You don’t ask my silence, but I’ll promise it you﻿—except in one contingency,” and here he wrung Dick’s hand again. “Should I hear of any marriage﻿—after what you have said, I shall certainly think it my duty to interfere.”
-When Dick came out the day seemed to have grown dark to him; the sky was all covered with threads of black; he could scarcely see his way.
-
-===Chinese===
-
-而你既然羞于解释，那就该*由你*动手，一个钟头也不得耽搁。」
-迪克没有回答。他双手抱头坐了一阵：随后站起来，神情恍惚，仿佛不知道自己要做什么。「再见，」他说，「谢谢您。我会——把您的话告诉汤姆。」
-「去吧。」老律师说着站起身来。他握住迪克的手，用自己那只手紧紧一攥——那几根干瘦的老手指虽已没有多少力气，攥出的那股狠劲却是痛的。「你没有求我守口，可我答应你——只除了一种意外，」说到这里他又把迪克的手攥了一把。「倘若我听说有什么婚事——在你说了这番话之后，那我势必要认为干涉是我的本分。」
-迪克走出来时，天色在他眼里仿佛已经暗了；天空蒙满了丝丝缕缕的黑絮；他几乎看不清脚下的路。
-
 ## XXXV / 第三十五章
 ===Original===
 
@@ -6414,3 +4842,1575 @@ She sent this epistle off with great satisfaction, yet a little sense of guilt, 
 ===Chinese===
 
 当天晚上，她满怀着得意、又带着一点问心有愧，把这封书发送了出去，还格外小心地亲手交给客厅女仆，免得查蒂看见信封上的地址。已是九月，鹧鸪的时节开始了。
+
+## XXXIX / 第三十九章
+===Original===
+
+When the ladies left London, Dick Cavendish had felt himself something like a wreck upon the shore. The season was very near its end, and invitations no longer came in dozens. To be sure there were a great many other wrecks whose society made life tolerable; but he felt himself out of heart, out of temper, seized by that sudden disgust with life in general which is often the result of the departure of one person who has given it a special interest. It was a strong effect to be produced by Chatty’s unpretending personality, but it affected him more than if she had been in herself a more striking personage. For it was not so much that her presence made a blank in any of the gay scenes that still remained, but that she suggested another kind of scene altogether. He felt that to say it was a bore to go out was no longer that easy fiction which it usually is. It *was* a bore to go out into those aimless assemblies where not to go was a social mistake, yet to go was weariness of the flesh and spirit. In the midst of them his thoughts would turn to the little group in Half Moon Street which had made the commonplace drawing-room of the lodging-house into a home. Chatty over her muslin work﻿—he laughed to himself when he thought of it. It was not lovely; there was no poetry about it; the little scissors and sharp pointed blade that made the little holes; the patient labour that sewed them round. So far as he was aware there was not much use in the work, and no prettiness at all; a lover might linger over an embroidery frame, and rave of seeing the flowers grow under her hand; but the little checkered pattern of holes﻿—there was nothing at all delightful in that. Yet he thought of it, which was amazing, and laughed at himself, then thought of it again. He was not what could be called of the domestic order of man. He had “knocked about,” he had seen all sorts of things and people, and to think that his heart should be caught by Chatty and her muslin work! He was himself astonished and amused, but so it was. He could not take kindly to anything now that she was gone, and even in the rapidity of the last expiring efforts of the season, he felt himself yawn and think of quite another scene: of a little house to go home to, and say what a bore it was, while Chatty took out her muslin work.
+
+===Chinese===
+
+太太们离开伦敦之后，迪克·卡文迪什（Dick Cavendish）只觉得自己像一具搁浅在岸上的沉船残骸。社交季节已近尾声，请柬不再成打地飞来。当然还有许多别的残骸，同他们做伴倒也使日子过得下去；可他只觉心灰意懒、脾气败坏，被一阵对整个生活的突然厌倦攫住了——这种厌倦往往是一个人离去的结果，正是那个人曾给生活添了一份特别的意趣。查蒂（Chatty）那样不事张扬的人，竟能产生这样强烈的影响，可她对他的作用，比一个本身更出众的人物还要大。倒不是因为她的离去给余下那些欢乐场合留下了什么空白，而是她叫人想起另一种全然不同的场景。他觉得，说「出门赴会是桩苦差」如今再也不是惯常那种随口的托辞了。到那些漫无目的的集会里去，不去是社交上的差失，去了又劳神劳形，实在*是*桩苦差。置身其间，他的心思总要飘到半月街那小小的一伙人身上——是他们把那公寓里平平常常的客厅变成了一个家。查蒂低头做着她的抽纱活计——想到这个他独自笑了。这景象并不美，毫无诗意可言；那把小剪刀和尖尖的刀刃扎出一个个小孔，再一针一线耐心地把孔眼缝拢。据他所知，这活计没有什么用处，更谈不上好看；换了绣架前的意中人，情人尽可以流连赞叹，看她手底下开出花来；可这方格纹样的小孔眼——里头实在没有什么动人之处。然而他偏偏想着它，这真叫人惊奇，他笑自己，笑过了又想。他不是那种可以称为居家型的男人。他「闯荡」过，见过各色的人和事，想不到他的心竟会被查蒂和她的抽纱活计俘获！他自己又惊又觉好笑，可事实如此。她一走，他对什么都提不起兴致；即便在社交季节临终前最后的奔忙里，他也自觉得打着呵欠，想着全然另一幅景象：想有一个可以回家去的小宅子，进得门来抱怨一句今天多无聊，而查蒂取出她的抽纱活计。
+
+===Original===
+
+He was so far gone that he scrawled patterns for that muslin work over his blotting books, arrangements of little holes, in squares, in rounds, in diagonal formations, in the shape of primitive leaf and berry, at which he would laugh all by himself and blush, and fling them into the fire﻿—which did not, however, by any means, withdraw the significance from these simple attempts at ornamental art.
+This would have been simple indeed had it been all. All the Cavendishes, small and great, even the highest divinities of the name, would have stooped from their high estate to express their pleasure that Dick had found the “nice girl” who was to settle him and make him everything a Cavendish should be. Ah, had that been but all! Dick was no coxcomb; but he had read so much in Chatty’s modest eyes as warranted him in believing that he would not woo in vain. Though he could still laugh, being of that nature of man, his heart, in fact, was overwhelmed with a weight of trouble such as might have made the strongest cry out. But crying out was not in his constitution. He went about his occupations, his work, which, now that Chatty was gone, had few interruptions, chewing the cud of the bitterest fancy and the most painful thought. He walked about the streets, turning it over and over in his mind. He thought of it even when he made the patterns of the holes and laughed at them, tossing them into the fire. Underneath all his lightest as well as his most serious occupations ran this dark and stern current. The arrival of Mrs. Warrender’s note made it still darker and more urgent, carrying him away upon its tide. It was not the first letter he had received from her. He had insisted upon hearing whether their journey home had been a pleasant one, how they had liked their new house, and many other trivial things, and he had asked for that invitation from Saturday to Monday, which now was reversed and turned into an almost-week, from Monday to Saturday. He did not know whether he meant or not to go: but anyhow the invitation, the power of going if he pleased, was sweet to him. He kept it by him as an anticipation, a sweetmeat which took the bitter taste of life out of his mouth.
+But this letter was more formal, more businesslike, than anything that had gone before.
+
+===Chinese===
+
+他已沉溺到这般地步：竟在吸墨纸上信手画起那种抽纱活计的花样来——一个个小孔排成方格、排成圆圈、排成斜阵，排成原始的枝叶与浆果的形状；画了他又独自发笑、脸红，把它们扔进火里——然而这丝毫也勾销不了这些朴素装饰艺术尝试背后的含义。
+倘若事情仅止于此，倒也简单。卡文迪什家上上下下，连姓这个姓的最尊贵的神仙般人物，也会俯降尊贵，表示他们的欢喜：迪克总算找到了那个能安顿他、能使他成为一个卡文迪什应有样子的「好姑娘」。唉，倘若仅止于此就好了！迪克不是个自负的纨绔；可他从查蒂那双含羞的眼睛里读出了足够的东西，使他能相信自己求婚不会白求。他虽还能笑——他生就这样的性子——他的心实际上已被一副沉重的烦恼压垮了，那分量足能使最强壮的人喊出声来。可喊叫不在他的天性里。他照旧奔波于他的事务、他的工作——查蒂走后，这些也很少再被打断——一面咀嚼着最辛酸的幻想与最痛苦的思虑。他在街上走来走去，把这件事在心里翻来覆去。就连画那些孔眼花样、笑它们、把它们扔进火里的时候，他也在想着这件事。在他最轻闲和最正经的事务底下，都奔流着这条黑暗而严峻的暗流。沃伦德（Warrender）太太那封短笺的到来，使它愈发阴暗、愈发紧迫，把他卷进了它的潮流。这不是他收到的她的第一封信。他曾执意要得知她们回家旅途是否愉快、喜不喜欢新居，还有许多别的琐事；他还讨了那个从周六住到周一的邀请——如今它翻了过来，变成了几乎整整一周，从周一住到周六。他说不准自己究竟是去还是不去：但无论如何，这个邀请，这个想去就能去的许可，于他是甜的。他把它留在身边当作一种期盼，一粒甜果，把生活里的苦味从口中除去。
+但这封信比以往任何一封都更郑重，更公事公办。
+
+===Original===
+
+To go to see the woman whom you think of most in the world, that is a vague thing which other engagements may push aside; but an invitation to go for the partridges is business and has to be answered. Dick got it at his club, where he was lingering though it was September, making little runs into the country, but avoiding his home, where he knew many questions would be put to him about what he was going to do. It is a sad thing when there is nobody who cares what you are going to do﻿—but this is not the view of the matter most apparent to young men. Dick very much disliked the question. It was not one to which he could give any reply. He was going to do﻿—nothing, unless life and feeling should be too much for him and he should be driven into doing what would be a villainy﻿—yes a villainy, though probably no harm would ever come of it; most probably, almost certainly, no harm would come of it﻿—and yet it would be a villainy. These were the thoughts that were with him wherever he went or came. And after he got Mrs. Warrender’s letter they grew harder and harder, more and more urgent. It was this which took him one day to the rooms of an old gentleman who had not Dick’s reasons for staying in town, but others which were perhaps as weighty, which were that he was fond of his corner in the club, and not of much else. His corner in the club, his walk along the streets, his cosy rooms, and the few old fogies, like himself, sharp as so many needles, giving their old opinions upon the events of the time with a humour sharpened by many an experience of the past: who counted every day only half a day when it was spent out of town. This old gentleman was a lawyer of very high repute, though he had retired from all active practice. He was a man who was supposed to know every case that had ever been on the registers of justice. He had refused the Bench, and he might even have been, if he would, Attorney-General, but to all these responsibilities he preferred freedom and his corner at the club.
+
+===Chinese===
+
+去见世上你最牵挂的那个女人，这是一件飘渺的事，别的约会尽可以把它挤开；可请你去打山鹑，那就是一桩正经事务，非得作答不可。迪克是在俱乐部里接到信的，虽已九月，他还在城里盘桓，偶或下乡小住几日，却躲着不肯回家——他知道回家定有一连串问题等着他，问他日后作何打算。没有人关心你的打算，那固然可悲——可这是年轻人最看不透的一层。迪克最厌恶这个问题。它叫他无从答起。他的打算——什么也没有，除非生活和感情逼得太紧，驱使他干出一件恶棍行径来——是的，恶棍行径，虽然多半永远不会酿成祸害；十之八九，几乎可以断定，不会有祸害——但它仍是恶棍行径。这些念头跟着他来来去去。接到沃伦德太太的信以后，它们愈发沉重、愈发急迫了。正是这个缘故，有一天他去看望一位老先生。这位老先生留在城里并非有迪克那样的理由，却另有也许同样分量的理由：他爱他在俱乐部的那个角落，此外爱的不多。俱乐部的角落，沿街的散步，舒适的居所，还有那几个同他一样的老古板——个个尖刻如针，凭着往昔阅历磨出的幽默，对时下的种种大事发着高论：凡出城度过的日子，在他们看来都只算半天。这位老先生是位声望极高的律师，虽已不再实际执掌业务。人们说，司法名册上登过的每一桩案子他都知晓。他谢绝过法官职位，倘若他愿意，连检察总长也做得——可比起这一切重任，他更爱自由，爱他在俱乐部的那个角落。
+
+===Original===
+
+To him Dick went with a countenance fresh and fair, which contrasted with the parchment of the old lawyer’s face, but a heart like a piece of lead lying in his breast, weighing down every impulse, which also contrasted strongly, though no one could see it, with the tough piece of mechanism screwed up to a very level pitch and now seldom out of order, which fulfilled the same organic functions under the old gentleman’s coat.
+“What, Dick! what ill wind﻿—it must be an ill wind﻿—sends you here in September? You ought to be among the partridges, my boy.”
+“It is an ill wind,” said Dick.
+“No need to tell me that: but judging by your complexion nothing of a tremendous character. Money? or love?”
+“Well, sir, it is not really my own business at all. As for my complexion, that don’t matter. I don’t show outside.”
+“Some men don’t,” said the old lawyer laconically; “but if the trouble is not your own that is easy to understand.”
+At this Dick gave a short laugh. He wanted it to be believed that the trouble was not his own, and yet he did not quite care to be supposed indifferent to it.
+“It’s an old story,” he said. “It is something that happened to﻿—Tom Wyld, an old crony of mine out on the other side.”
+“I suppose you mean in America. No more slang than you can help, please. It’s admirably expressive sometimes, I allow: but not being used to it in my youth I have some difficulty in following. Well, about Tom Wyld﻿—one of the old judge’s sons or grandsons, I suppose.”
+Dick’s complexion heightened a little.
+“Oh, not anyone you ever heard of﻿—a fellow I picked up﻿—out there.”
+“Oh, a fellow you picked up out there?”
+“It was in one of the new States far West; not the sort of place for nicety of any sort, sir, to tell the truth. Judge Lynch and not much else, in the way of law.”
+“Works very well I don’t doubt﻿—simplifies business immensely,” said the old lawyer, nodding his head.
+“Makes business, too﻿—lots of it. Well, sir, my friend met with a girl there.” Dick seemed to have great difficulty in getting this out. He stammered and his healthy complexion grew now pale, now red.
+“Most likely﻿—they generally do, both in novels and out of them,” the old gentleman said. “You had better tell me your story straight off. I shall interrupt you no more.”
+“Well, sir, the girl was very young, very pretty, I might say beautiful﻿—not like anything he had ever met before.
+
+===Chinese===
+
+迪克就是到他那里去的，脸上鲜润光洁，同老律师那张羊皮纸似的脸恰成对照；心里却像揣着一块铅，把每一分冲动都压得沉甸甸的——这又同老先生外套底下那具上足了发条、运转得四平八稳、如今很少出毛病的坚实机关恰成对照，虽然谁也看不见。
+「哟，迪克！什么邪风——准是邪风——九月里把你吹到这儿来了？你该在山鹑群里才对，我的孩子。」
+「是邪风。」迪克说。
+「这不用你说：不过看你这气色，总不是什么了不得的大事。钱？还是爱情？」
+「呃，先生，其实根本不是我自己的事。至于气色，那不要紧。我不露在脸上。」
+「有些人是不露。」老律师简短地说；「可既然这麻烦不是你自己的，那就好理解了。」
+迪克闻言短促地笑了一声。他既想让人相信这麻烦不是他自己的，又不大乐意被人当作他对它漠不关心。
+「是个老故事了。」他说。「是出在——汤姆·怀尔德身上的一件事，我的一个老伙伴，在大洋那一边。」
+「你是指美洲吧。行话能少用就少用，劳驾。我承认它有时表达力惊人：可我年轻时没听惯，跟不上。好，说说汤姆·怀尔德——想必是老法官的什么儿子孙子。」
+迪克的脸色红了一红。
+「哦，绝不是您听说过的什么人——一个我在那边结识的家伙。」
+「哦，一个你在那边结识的家伙？」
+「是在远西的一个新加入联邦的州；说实话，先生，那可不是讲究什么讲究的地方。法律方面，除了私刑法官，没有别的。」
+「我毫不怀疑那很管用——把事务简化到极点。」老律师点着头说。
+「也制造事务——制造得多着呢。呃，先生，我那位朋友在那边遇到了一个姑娘。」迪克把这句话说出来似乎万分吃力。他结结巴巴，健康的脸色一阵发白，一阵发红。
+「多半如此——小说里小说外，男人们 generally 都这样。」老先生说。「你最好把故事一口气讲完。我不再打岔了。」
+「呃，先生，那姑娘很年轻，很漂亮，我可以说很美——不像他从前见过的任何女子。
+
+===Original===
+
+Without training, but he thought at her pliable age it was so easy to remedy that.” (The old lawyer shook his head with a groan but said nothing.) “She had never seen anything but the rough people about, and knew only their manners and ways. Everything went on well enough for a little while after they were married.”
+“Good Lord, they were married!”
+“What else?” said Dick, turning scarlet. “He respected her as every man must respect the woman he﻿—the woman he﻿—thinks he loves.”
+“I am glad you have the sense to see that he only thought he﻿—Well, and what was the end of it, Mr. Dick?”
+“The end of it was﻿—what you have foreseen, sir,” said Dick, bowing his head. “The fellow is my friend, that’s to say Tom did all he could. I don’t think he was without patience with her. After, when she left him for good, or rather for bad, bad as could be, he did everything he could to help her. He offered, not to take her back, that was not possible, but to provide for her and﻿—and all that. She had all the savage virtues as well as faults. She was honourable in her way. She would take nothing from him. She even made out what she called a paper, poor thing, to set him free. She would not take her freedom herself and leave him bound, she said. And then she disappeared.”
+“Leaving him the paper?”
+“Yes,” said Dick, with a faint smile, “leaving him the paper. He found it on his table. That is six years ago. He has never seen her since. He came home soon, feeling﻿—I can’t tell you how he felt.”
+“As if life were not much worth living, according to the slang of the day.”
+“Well, sir,” said Dick, “he’s a droll sort of a fellow. He﻿—seemed to get over it somehow. It took a vast deal out of him, but yet he got over it in a kind of a way. He came back among his own people; and what have they been doing since ever he came back but imploring him to marry! It would settle him they all said, if he could get some nice girl: and they have done nothing but throw nice girls in his way﻿—some of the nicest girls in England, I believe﻿—one﻿—”
+“Good Lord!” said the old man, “you don’t mean to say this unlucky young fellow has fallen in love again?”
+Dick shook his head with a rueful air, in which it was impossible not to see a touch of the comic, notwithstanding his despair. “This is precisely why he wants your opinion, that is, someone’s opinion﻿—for of course he has not the honour of knowing you.”
+
+===Chinese===
+
+没有教养；可他原想，趁她年纪还小、性子还柔，补上这一层并不难。」（老律师呻吟一声摇了摇头，却没说话。）「她见过的只有周围那些粗人，学的也只是他们的规矩做派。婚后有一阵子，一切都还过得去。」
+「天哪，他们结婚了！」
+「不然呢？」迪克说，脸涨得通红。「他尊重她，正如每个男人都必须尊重他——他——自以为爱着的那个女人。」
+「我很高兴你有这个见识，知道他只是自以为——好，后来怎么样了，迪克先生？」
+「后来的结局——正是您预见的那样，先生。」迪克低下头说。「那家伙是我的朋友，这就是说，汤姆已尽了全力。我不认为他对她缺少耐心。后来，她永远离开了他——或者说，往坏里离开了，坏得不能再坏——他还是想尽办法帮助她。他提出，不是接她回来，那不可能，而是赡养她，还有——等等一切。她有着野人的一切美德，也有野人的一切毛病。她有她那一套体面。她分文不要他的。她甚至立下了一张她叫做文书的东西，可怜人，来还他自由。她说，她不肯自己得了自由，倒把他捆着。随后她就失踪了。」
+「把那张文书留给了他？」
+「是的。」迪克带着一丝惨笑说，「把文书留给了他。他在自己桌上发现它的。那是六年前。此后他再没见过她。他不久就回了家，心里——我说不出他心里是什么滋味。」
+「照如今的行话说，觉得活着没多大意思了。」
+「呃，先生，」迪克说，「他是个古怪的家伙。他——不知怎么竟熬了过来。那件事耗掉了他大量心血，可他总算勉勉强强熬了过来。他回到自己人中间；可是自从他回来，他们干的又是什么呢？还不是苦苦劝他结婚！他们都说，只要他能娶上一个好姑娘，就能安顿下来：他们干的不停地把好姑娘往他跟前推——我相信，都是英格兰数得着的好姑娘——有一个——」
+「天哪！」老人说，「你莫不是说，这个倒霉的年轻人又恋爱了？」
+迪克摇着头，一脸懊丧，那神情里尽管绝望，却叫人不能不见一丝滑稽。「这正是他要请教您高见的地方，也就是说，请教某人的高见——因为他当然没有那份荣幸认识您。」
+
+===Original===
+
+“Hasn’t he? Ah! I began to think I remembered something about your Tom﻿—or was it Dick﻿—Wyld? Tom Wyld﻿—I think I have heard the name.”
+“If you should meet him in society,” cried Dick, growing very red, “don’t for heaven’s sake make any allusion to this. I ought not to have mentioned his name.”
+“Well, get on with the story,” said the old man. “He thinks, perhaps, he is free to make love to the other girl and marry﻿—because of that precious paper.”
+“He is not such a fool as that: I, even,” said Dick, faltering, “know law enough to warn him that would be folly. But you know, sir, in some of the wild States, like the one he lived in, divorce is the easiest thing in the world.”
+“Well: and he thinks he can get a divorce? He had better do it then without more ado. I suppose the evidence﻿—is sufficient?”
+Dick gave vent to a hoarse, nervous laugh. “Sufficient﻿—for twenty divorces,” he said, then he added quickly: “But that’s not the question.”
+“Why, what is the question then? He should be very thankful to be able to manage it so easily instead of being dragged through the mud for everybody to gloat over in London. What does the fellow want?” said the old man peevishly. “Many a man would be glad to find so easy a way.”
+Dick’s embarrassment was great, he changed colour, he could not keep still, his voice grew husky and broken. “I don’t say that I agree with him, but this is what he thinks. It’s easy enough: but he would have to summon her by the newspapers to answer for herself, which she wouldn’t do. And who can tell what hands that newspaper might fall into? He says that nobody knows anything about it here; no one has the slightest suspicion that he ever was married or had any entanglement. And she, poor soul, to do her justice, would never put forth a claim. She never would molest him, of that he is sure. He thinks﻿—”
+“You take a great deal of interest in your friend’s cause, Dick!” For Dick had paused with parted lips, unable to say any more.
+“I do. It’s a case that has been very interesting to me. He asks why he should take any notice of it at all﻿—a thing done when he was scarcely of age, thousands of miles away, a mistake﻿—an utter failure﻿—a﻿—ah!”﻿—Dick had been speaking very rapidly against time to get out what he had to say before he was interrupted﻿—“you don’t see it in that point of view.”
+
+===Chinese===
+
+「没有吗？啊！我都开始觉得我记得你那位汤姆——还是迪克——怀尔德的什么事了？汤姆·怀尔德——这名字我仿佛听说过。」
+「倘若您在交际场中遇到他，」迪克涨红了脸叫道，「千万看在老天爷份上别提这件事。我不该说出他的名字的。」
+「好，接着讲。」老人说。「他大概是想，凭那张珍贵的文书，他就有自由向另一位姑娘求婚、结婚了。」
+「他还不至于傻到那个地步：连我，」迪克讷讷地说，「都懂得足够的法律，能警告他那是愚妄。可是您知道，先生，在有些荒僻的州，像他住过的那种，离婚是天下最容易的事。」
+「好：那么他以为自己离得了婚？那他最好别再耽搁，赶快办了。我想证据——是充分的吧？」
+迪克发出一声嘶哑紧张的笑。「充分——够离二十次婚的。」他说，随即又急急补上一句：「可问题不在那儿。」
+「哦，那问题在哪儿？他本该谢天谢地能这样轻易了结，省得在伦敦被拖过泥塘、人人围观。这家伙到底想要什么？」老人不耐烦地说。「多少人巴不得有这样一条轻省的路呢。」
+迪克窘迫已极，脸色变了几变，坐立不安，嗓音也沙哑断续起来。「我不是说我赞成他，可他是这么想的。离婚容易是容易：可那就得登报传唤她到庭答辩，而她是决不会到庭的。再说谁知道那份报纸会落到什么人手里？他说，这件事此地没有一个人知道；没有一个人稍稍疑心他结过婚、有过什么牵缠。而她呢，说句公道话，可怜的人，是决不会主张什么权利的。她决不会来纠缠他，这一点他有把握。他想——」
+「你对你朋友的事情可真上心啊，迪克！」原来迪克张着嘴说到这里，再也说不下去了。
+「我是上心。这案子我一直很关心。他问，他凭什么非要理会这件事不可——一件他尚未成年时干下的事，远隔几千里，一个错误——一场彻底的失败——一段——啊！」迪克一直抢着时间飞快地说，想趁着被人打断之前把话说完——「您不从这个角度看它。」
+
+===Original===
+
+“Do you mean to say, sir,” said the old gentleman, “that you contemplate betraying a woman by a fictitious marriage, making her children illegitimate and herself a﻿—I can’t suppose that you have any real intention of that.”
+Dick, who had got up in his excitement, here sat down suddenly as if his strength had failed him, with an exclamation of horror and alarm.
+“You don’t see that? Why, what else would it be? so long as there is a Mrs.﻿—what do you call her?﻿—living﻿—living and undivorced, the union of that woman’s husband with another woman could be nothing but a fictitious marriage. There is a still uglier word by which it could be called.”
+“You forget,” said Dick, “that Mrs. Wyld﻿—neither bears that name nor lays any claim to it. She put it aside long ago when she went upon her own course. It was nothing to her. She is not of the kind that try to keep up appearances or﻿—anything of that sort. I’ll do her that justice, she never meant to give the﻿—the﻿—unfortunate fellow any trouble. She didn’t even want to stand in his way. She told him he should neither hear of her nor see her again. She is honest, though she is﻿—She has been to him as if she did not exist for years.”
+“Why does that matter,” cried the old gentleman, “so long as she does exist? There are women who are mad and never can be otherwise﻿—but that does not give their husbands a right to marry again. Divorce her, since you are sure you can do so, and be thankful you have that remedy. I suppose this woman is﻿—not a lady.”
+“No.” Dick spoke in a very low voice. He was quite cowed and subdued, looking at his old friend with furtive looks of trouble. Though he spoke carefully as if the case were not his own, yet he did not attempt to correct the elder man who at once assumed it to be so. He was so blanched and tremulous, nothing but the red of his lips showing out of his colourless face, and all the lines drawn with inward suffering, that he too might have been an old man. He added in the same low tones: “A man who is divorced would be a sort of monster to them. They would never permit﻿—she would never listen.”
+“You mean﻿—the other? well, that is possible. There is a prejudice, and a just prejudice. So you think on the whole that to do a young lady﻿—for I suppose the second is in your own class﻿—a real, an unspeakable injury would be better than to shock her prejudices?
+
+===Chinese===
+
+「你莫非是说，先生，」老先生说，「你打算用一场虚假的婚姻去坑害一个女人，叫她的儿女成为私生，叫她自己成为一个——我没法设想你真有那种打算。」
+迪克激奋之下早已站起身来，这时忽然又坐了下去，仿佛力气用尽，惊骇惶恐地叫出了声。
+「你看不到这一层？咦，那还能是什么？只要那位怀尔德太太——你管她叫什么来着？——还活着——活着而未曾离婚，那个女人的丈夫同另一个女人的结合就只能是虚假的婚姻。它还有一个更难听的字眼可以称呼。」
+「您忘了，」迪克说，「怀尔德太太——既不用这个姓，也从不主张这个姓。她走她自己那条路的时候，早就把它丢开了。这对她算不得什么。她不是那种死要体面的人——不是那一类人。这一点我得替她说句公道话，她从没想给那——那——倒霉的家伙惹任何麻烦。她甚至连挡他的路都不愿意。她告诉他，他既不会再听到她的消息，也不会再见到她。她是诚实的，虽然她——这些年对他来说，她就如同不存在一样。」
+「那有什么相干，」老先生叫道，「只要她存在？世上有发疯的女人，一辈子疯——可这并不给她们的丈夫再婚的权利。既然你拿得准离得了，那就同她离婚，还得庆幸自己有这一条补救的路。我想这位女子——不是位淑女吧。」
+「不是。」迪克声音压得极低。他完全被慑服了，垂头丧气，用惶惶不安的眼睛偷觑着他的老朋友。他虽然字斟句酌，仿佛案子不是他自己的，却也不去纠正老人——老人一口认定那是他的事了。他面无血色，抖抖索索，惨白的脸上只有嘴唇还透着红，满脸的皱纹都刻着内心的苦楚，看上去他自己也像个老人了。他仍旧低声说：「一个离过婚的男人，在他们眼里就是妖怪一流。他们决不会容许——她决不会听。」
+「你是说——那另一位？唔，那倒可能。这种成见是有的，也是正当的成见。这么说，你整个儿想来想去，认为坑害一位年轻小姐——因为第二位想必同你门当户对——坑害她一桩实实在在、难以言传的大害，倒胜过触犯她的成见？
+
+===Original===
+
+If that is how you of the new generation confuse what’s right and wrong﻿—”
+Dick made no reply. He was not capable of self-defence, or even of understanding the indignation he had called forth. He continued as if only half conscious. “It need never be known. There is not a creature who knows of it. She sent me her marriage lines. She has nothing to prove that there ever was anything﻿—and she would not want to prove anything. She is as if she were dead.”
+“Come, sir,” said the lawyer, “rouse yourself, Dick; she is not dead, and for every honourable man that must be enough. Don’t bewilder yourself with sophistries. Why should you want to marry﻿—again? You have had enough of it, I should think; or else divorce her, since you can. You may be able to do that secretly as well as the marriage. Why not?”
+Dick said nothing, but shook his head. He was so completely cast down that he had not a word to say for himself. How he could have supposed that a dispassionate man could have taken his side and seen with his eyes in such a matter, it is hard to say. He had thought of it so much that all the lines had got blurred to him, and right and wrong had come to seem relative terms. “What harm would it do?” he said to himself, scarcely aware he was speaking aloud. “No one would be wronged, and they would never know. How could they know? it would be impossible. Whereas, on the other side, there must be a great scandal and raking up of everything, and betrayal﻿—to everyone.” He shuddered as he spoke.
+“Whereas, on the other side,” said the old lawyer, “there would be a betrayal﻿—very much more serious. Suppose you were to die, and that then it were to be found out (in the long run everything is found out) that your wife was not your wife, and her children﻿—Come, Dick, you never can have contemplated a blackguard act like that to an unsuspecting girl!”
+“Sir!” cried Dick, starting to his feet. But he could not maintain that resentful attitude. He sank down in the chair again, and said with a groan, “What am I to do?”
+“There is only one thing for you to do: but it is very clear. Either explain the real circumstances to the young lady or her friends﻿—or without any explanation give up seeing her. In any case it is evident that the connection must be cut at once. Of course if she knows the true state of the case, and that you are a married man, she will do that.
+
+===Chinese===
+
+倘若你们这新的一辈就是这样混淆是非——」
+迪克没有回答。他已无力自卫，甚至理解不了自己惹起的这阵义愤。他半似昏迷地接着说：「这事永远不必让人知道。没有一个活人知道它。她把结婚证书寄给了我。她拿不出任何东西证明曾经有过什么——她也根本不想证明什么。她就同死了一样。」
+「得了，先生，」律师说，「振作起来，迪克；她没有死，对每一个正直的人来说，这一条就够了。别拿诡辩把自己绕糊涂。你何必要再——结婚？我想你受够了吧；要不然就同她离婚，既然你办得到。你办婚事能瞒着人，离婚也许同样能瞒着人。为什么不？」
+迪克不言语，只摇着头。他颓丧到了极点，一句替自己辩白的话也说不出。他怎么会设想一个心平气和的人在这类事情上会站在他一边、用他的眼睛看问题，实在难说。这件事他想得太多，所有的界线在他眼里都磨糊了，是和非竟成了相对的字眼。「那又能害了谁呢？」他自言自语，几乎不觉得出了声。「谁也不会受委屈，他们永远也不会知道。他们怎么会知道？不可能的。反过来，若是走那一边，就必得有一场大丑闻，把一切翻个底朝天，还有背弃——对每一个人。」他说着打了个寒噤。
+「反过来，走那一边，」老律师说，「就必得有背弃——严重得多的背弃。假若你死了，那时事情败露出来（长远看来，什么事都会败露），你的妻子原来不是你的妻子，她的儿女——得了，迪克，你总不至于当真对一个毫无猜疑的姑娘打过这种流氓主意吧！」
+「先生！」迪克叫道，霍地站起身来。可他撑不住那副愤慨的姿态。他又跌坐回椅子里，呻吟道：「我该怎么办呢？」
+「你只有一条路可走：但它很清楚。要么把真实情形向那位年轻小姐或她的亲友说明——要么什么也不解释，从此不再同她见面。无论哪样，这层关系显然都必须立刻一刀两断。当然，倘若她知道了实情，知道你是个有妇之夫，她自己就会斩断它。
+
+===Original===
+
+And if you shrink from explanations, *you* must do it without an hour’s delay.”
+Dick made no reply. He sat for a time with his head in his hands: and then rose up with a dazed look, as if he scarcely knew what he was about. “Goodbye,” he said, “and thank you. I’ll﻿—tell Tom﻿—what you said.”
+“Do,” said the old lawyer, getting up. He took Dick’s hand and wrung it in his own with a pressure that, though the thin old fingers had but little force, was painful in its energy. “You don’t ask my silence, but I’ll promise it you﻿—except in one contingency,” and here he wrung Dick’s hand again. “Should I hear of any marriage﻿—after what you have said, I shall certainly think it my duty to interfere.”
+When Dick came out the day seemed to have grown dark to him; the sky was all covered with threads of black; he could scarcely see his way.
+
+===Chinese===
+
+而你既然羞于解释，那就该*由你*动手，一个钟头也不得耽搁。」
+迪克没有回答。他双手抱头坐了一阵：随后站起来，神情恍惚，仿佛不知道自己要做什么。「再见，」他说，「谢谢您。我会——把您的话告诉汤姆。」
+「去吧。」老律师说着站起身来。他握住迪克的手，用自己那只手紧紧一攥——那几根干瘦的老手指虽已没有多少力气，攥出的那股狠劲却是痛的。「你没有求我守口，可我答应你——只除了一种意外，」说到这里他又把迪克的手攥了一把。「倘若我听说有什么婚事——在你说了这番话之后，那我势必要认为干涉是我的本分。」
+迪克走出来时，天色在他眼里仿佛已经暗了；天空蒙满了丝丝缕缕的黑絮；他几乎看不清脚下的路。
+
+## XL / 第四十章
+===Original===
+
+Nevertheless Dick went down to Highcombe on the following Saturday. There are two ways in which advice can work: one by convincing the man who receives it to abandon his own evil way, and adopt the good way set before him, which of course is the object of all good advice, although but rarely attained to; the other is to make him far more hotly and determinedly bent upon his own way, with a sort of personal opposition to the adviser, and angry sense that he has not properly understood the subject, or entered into those subtle reasons below the surface which make a certain course of action, not generally desirable, perhaps, the only one that can be appropriately adopted in this particular case. This was the effect produced upon Dick. He spent the intervening time in turning it over and over in his mind, as he had already done so often, until all the outlines were blurred. For a long time he had been able to put that early, fatal, mad marriage out of his mind altogether, finding himself actually able to forget it; so that if anyone had suddenly accused him of being, as his old friend said, a married man, he would have, on the first shock, indignantly denied the imputation. It had lasted so short a time, it had ended in such miserable disaster! Scarcely a week had passed before he had discovered the horror and folly of what he had done. He had not, like many men, laid the blame upon the unhappy creature who had led him into these toils. She was no unhappy creature, but one of those butterfly-women without any soul, to whom there are no distinctions of right and wrong. He discovered afterwards that if he had not himself been honourable, it was not she who would have insisted upon the bond of marriage, and whether she had ever intended to be bound by it he could not tell. Her easy, artless independence of all moral laws had been a revelation to the young man such as arrested his very life, and filled him with almost awe in the midst of his misery, disgust, and horror. Without any soul, or heart, or shame, or sense that better was required from her﻿—this was what she was. All the evil elements of corrupt civilisation and savage freedom seemed to have got mixed in her blood: half of the worst of the old world, half of the rudest and wildest of the new.
+
+===Chinese===
+
+尽管如此，迪克还是在下个星期六去了海科姆。劝告起作用的路数有两种：一种是说服听的人弃邪归正、采纳摆在他面前的好路——这自然是一切善劝的宗旨，虽然很少能达到；另一种，是叫他更热、更死心塌地地抱定自己的路，对劝的人起一股个人的对抗，一股恼怒之意：怪他没有真正弄懂这个题目，没有领会到水面之下那些微妙的、使某一条行动路线——就一般而论未必可取——在这个特例里成为唯一可行之路的缘由。落在迪克身上的，正是这第二种效果。他把这件事在心里翻来覆去捱了这几天——此前已不知翻过多少遍——直翻到一切轮廓都磨糊了。很久以来，他已经能把那桩早年的、致命的、疯狂的婚事整个逐出脑海，当真忘得掉：倘若有人像他那位老朋友那样，突然指控他是个有妇之夫，第一阵震惊之下，他会愤然否认。那一切来得那样短，收场又那样惨！不出一个星期，他就发现自己干下了怎样恐怖、怎样愚蠢的事。他没有像许多男人那样，把罪责推到那个把他拖进罗网的不幸的人身上。她不是什么不幸的人，而是一个没有灵魂的蝴蝶般的女人，在她那里没有是非的分辨。他后来发现，倘若不是他自己还顾体面，坚持婚姻之约的绝不会是她；她是否曾打算受它的约束，他也说不清。她对一切道德律那种轻松、天真的独立，对这个青年人是一场启示，镇得他生命都停了；在悲惨、憎恶与恐怖当中，几乎叫他生出敬畏。没有灵魂，没有心肝，没有羞耻，没有「人该比这更好」的自觉——她就是这样一个东西。腐败文明与野蛮自由的一切恶质，仿佛都混进了她的血液：一半是旧世界最坏的一半，一半是新世界最粗野狂放的一半。
+
+===Original===
+
+She had been a captivating wonder to the young Englishman, accustomed to all the domestic bonds and decorums, when he saw her first, a fresh wildflower, as he thought, with the purity as well as the savagery of primitive nature. But afterwards it seemed an uncertain matter whether she had ever known what purity was, or whether those links which bound him to her had not bound other men even before his day. She had flung in his face those marriage lines which women of the lower classes generally hold in such reverence, and had laughed and assured him that they were so much waste paper, and that as she did not mean to be bound by them, neither need he; and then she had disappeared, and for years he had not known that she existed. The awful discovery that she was in the neighbourhood of his friends, and that he himself might by chance meet her any moment on the common road, had turned him to stone. Lizzie Hampson had been her maid during the brief period in which she was his wife, and had loved and clung to her, the subject of a fascination not uncommon between women, after every other trace of that episode in her life had passed away. Dick Cavendish had not for years thought of that miserable episode in his until he had by chance recognised Lizzie at Underwood. He had even lent himself with no serious purpose, yet with a light heart, to that scheme of his family and friends about the nice girl who was to convert him into a steady member of society. No doubt the moment it had become serious he must have felt himself brought face to face with the burdens and hindrances of his previous career, even had he not seen Lizzie Hampson. This reminder of what had been, however, came at the exact crisis when Chatty Warrender had (as his errant imagination always pictured her) pushed open lightly the door of his heart and walked in with the bowl of roses in her hands: and hence all the tumults and storms which had suddenly seized again upon a life almost forgetful of any cause for these tempests. He knew what he ought to have done then. He ought to have flown from Chatty and every other “nice girl,” as indeed he had done at once, to do him justice. But who could have foreseen that meeting in London, who provided against the necessity of “paying a little attention” to the mother and sister of his friend? And now here was this invitation, which meant﻿—what did it mean?
+
+===Chinese===
+
+初见时，这个年轻英国人——惯于一切家宅的束缚与礼法——只当她是一大奇观，一枝野花，带着原始自然的纯真与狂野。可后来，她是否懂得纯真为何物，成了说不准的事；那些把他系在她身上的链环，在他之前是否没有系过别的男人，也说不准了。她曾把那张婚书摔在他脸上——下等女人素来奉为神物的一张纸——笑着向他担保：那不过一堆废纸；她既不打算受它拘束，他也不必；随后她就不见了，一连多年，他不知道世上还有她这个人。那桩可怕的发现——她就在他朋友们的左近，他自己随时可能在公共道路上撞见她——把他变成了石头。莉齐·汉普森，曾在她做他妻子那一小段日子里当她的女仆，爱她、黏她——女人之间那种并不罕见的痴迷——在那段插曲的其他一切痕迹都消尽之后，仍旧追随着她。迪克·卡文迪什多年不再想他自己生活里那段可怜的插曲，直到在恩德伍德偶然认出莉齐。他甚至半真半假、却也心情轻松地，顺着家人朋友那套「好姑娘」的计议行事——那要把他改造成社会上一个稳当成员的计议。毫无疑问，这事一旦当真，即便他没有见到莉齐·汉普森，也必已感到自己撞上了前半生留下的重负与障碍。然而这「既往」的提醒，偏偏落在那样一个危机上：查蒂·沃伦德（他那一向走岔的想象，永远这样描画她）轻轻推开他心扉的门，捧着一捧玫瑰走了进来：于是，那些几乎已忘了自己曾为何起风暴的生命，骤然又被一场场风暴攣住了。他知道自己当时该怎么办。他应该躲开查蒂和一切别的「好姑娘」——说句公道话，他当时立刻这样做了。可谁料得到伦敦那场相遇，谁防得住「对朋友的母亲和妹妹稍尽殷勤」的必要呢？而如今又来了这份邀请——它意味着——它意味着什么？
+
+===Original===
+
+It meant at least that Mrs. Warrender did not object to the continuance of that intercourse, that perhaps Chatty herself﻿—perhaps Chatty﻿—His pulses had been beating hotly enough before: but when this thought came, the mingling of a delicious sort of intoxicating pleasure with the misery was more than he could bear. When he got home to his rooms he opened the despatch box which had accompanied him through all his wanderings, and which, he suddenly recollected, should “anything happen to him,” held all the indications of a secret in his life without any explanation of it, and went over its contents. He was interrupted in the midst of this by a chance and inopportune visitor, no less than a younger brother, who pulled the papers about, and cried, “Hallo, what’s this?” with the unjustifiable freedom of a near relation, bringing Dick’s heart into his mouth, and furnishing him with a dreadful example of what might be, were a touch of more authority laid upon those scattered debris of his life. A young brother could be sent away, or otherwise disposed of, but there might come those who could not be sent away. When he was alone again, he found the few papers connected with his secret amid many others of no consequence, and it gave Dick a curious thrill, half of amusement, to think of the spring of astonished interest with which some problematical person who might examine these papers after his death would come upon this little trace of something so different from the tame relics of every day. There was the letter which she had left behind her setting him free, as the lawless creature intended; there was the marriage certificate and some little jumble of mementos which somehow, without any will of his, had got associated with the more important papers. Dick looked over the bundle as if through the eyes of that man who would go through them after his death, finding out this appalling mystery. The man would be delighted, though it might not be a pleasant discovery﻿—it might (Dick went on imagining to himself) throw a horrible doubt, as old What’s-his-name said, upon the standing of his widow, upon the rights of his child﻿—but the man who found it would be delighted. It would come so unexpectedly amid all these uninteresting letters and records of expenditure.
+
+===Chinese===
+
+它至少意味着，沃伦德太太不反对这段来往的继续；也许查蒂自己——也许查蒂——他的脉搏本就跳得够热；可这个念头一来，那甜得醉人的欢喜同悲苦拌在一起，他受不住了。回到寓所，他打开那只随他走遍各地的公文匣——他忽然想起，「万一他出了什么事」，那里面装着一桩人生秘密的全部线索，却无半句解释——把里面的东西检点了一遍。正查到一半，来了一位不巧的不速之客——竟是一位胞弟，把那些纸拖来拖去，喊：「嗬，这是什么？」凭着近亲那份没道理的自由，吓得迪克心都到了嗓子眼；也给了他一个可怕的示范：倘若更有一点权柄的手，落在这些散乱的生活残骸上，会怎样。弟弟可以打发走，可以另行处置；可打发不走的人，也许有一天会来。等他重新独处，他在许多无关紧要的纸件中间，找出了同那桩秘密相连的几页；迪克带着一种古怪的、半是好笑的战栗想：将来那个说不定的什么人，在他死后翻检这些文件，撞见这一点与日常乏味的遗物全然异趣的小小痕迹时，那副惊讶的热劲该有多大。这里有她走时留下的那封信——照那个无法无天的造物的本意，就此放他自由；有那张结婚证书；还有一小堆不知怎么、并非出于他本意、同那些要紧文件裹挟在一起的纪念物。迪克翻着这一小包，仿佛借着那个死后要翻检它们的人的眼睛：那个人将发现这桩骇人的秘密。那人会大喜过望，虽然这发现未必叫人愉快——它也许（迪克接着想象）会像某老先生说的那样，给他的遗孀的名分、给他孩子的权利投下可怕的疑问——可发现它的人会大喜过望。在这一切索然无味的信件和账目中间，它来得这样突然。
+
+===Original===
+
+It would brighten them up with the zest of a story, of a discovery; it would add an interest to all the lawyer’s investigations into his estate. All the men about would meet and shake their heads over it, putting two and two together, making out what it meant. Probably they would advertise cautiously (which was what Dick himself, as a budding lawyer, would recommend in the circumstances) for *her*, poor creature, sure to be dead and buried long before that. They would consult together whether it was necessary to inform poor Mrs. Cavendish until they had something more definite to say. Dick, looking down the vale of years, saw, or thought he saw, with a curious quiver of his heart between pleasure and pity, Chatty in a widow’s cap, shedding tears at the sound of his name, absolutely obtuse and incapable of understanding how any dishonour could have come to her by him. They would think her stupid, Dick believed, with a tear stealing to the corner of his eye. Yes, she would be blank with a holy stupidity, God bless her, idiotic, if you like, my fine gentleman, in that﻿—not capable of understanding dishonour. It was with a sort of grim pleasure that he got up after this and lighted a candle, which shone strangely yellow and smoky in the clear September sunshine. “I’ll balk them,” he said to himself, with fierce satisfaction, as if those respectable imaginary executors of his had been ill-natured gossips bent on exposing him. And he burnt the papers one by one at his candle, watching the last fibre of each fade away in redness and then in blackness, disappearing into nothing.
+And then he packed his portmanteau and went down to Highcombe. There are some people who will think this inconceivable, but then these good persons perhaps have never had a strong overpowering inclination to fight against, never been pressed and even menaced by an urgent adviser, never recognised that necessity of doing one thing which seems to throw the troubled mind into the arms of the other. And then below all these contentions Dick had a stubborn, strong determination to conduct this matter his own way. He had decided in his mind that it was the best way. If there had been any latent doubt on the subject before he consulted his old friend, that had been dissipated by the interview and by all the old gentleman’s cogent reasoning on the other side.
+
+===Chinese===
+
+它会用一桩故事、一场发现的味道，把这一切照亮；它会给他律师清点遗产的差事平添一分趣味。周遭的先生们会聚在一起，为它摇头，二加二地凑，揣出它的意思。多半，他们会谨慎地登报（这正是迪克自己，作为一个初出茅庐的律师，在此情形下要劝的）——找她，那可怜的人，到那时早就死了埋了。他们会合议：在拿到更确实的话之前，要不要知会可怜的卡文迪什太太。迪克顺着岁月的谷望下去，看见——或自以为看见——查蒂戴着一顶寡妇帽，一听到他的名字就落泪，全然懵懂，全然不能理解他怎么可能给她带来任何污点。他们准会觉得她蠢，迪克相信，一滴泪悄悄爬上他的眼角。是，她会一片空白，一种神圣的愚蠢——上帝保佑她——您要这么说，愚蠢也好，我的好先生——在那上头，她不懂什么叫污点。带着一股冷冷的快意，他起身点起一支蜡烛——在九月明净的日光里，那烛光黄得出奇、冒着烟。「我叫你们落空。」他自语道，一阵凶狠的满足，仿佛他那些体面的、想象中的遗嘱执行人，真是一伙存心揭他的恶意长舌。他把那些纸一张一张凑到烛上烧了，看每一张的最后一线纤维烧成红、再烧成黑，化为乌有。
+
+随后他收拾行装，去了海科姆。有人会觉得这不可思议；不过这些好人多半从未有过一股压倒一切的强烈倾向要与之搏斗，从未被一位急切的进言者逼迫过、乃至威吓过，也从未体验过那种「必得做某事」的必要——它偏偏把乱了的心推入另一件事的怀抱。何况这一切争斗底下，迪克还有一股倔强的决心：这件事要照他自己的路子办。他心里已经定了：那是最好的路子。倘若请教老友之前他心里还存着一丝疑影，那场会面和老先生向反面的种种雄辩，已把它烧了个干净。
+
+===Original===
+
+Dick felt that he had taken the bit in his teeth and would be guided by no man. It *was* the best way, there was no risk in it, no wrong in it﻿—certainly no wrong. He had not dealt even harshly with that wretched creature. He knew that he had been kind, that he had tried every way to reclaim her, and she had freed him from every law, human or divine. He could get a divorce anywhere, that he knew; and after all a divorce was but the legal affirmation of that severance which had been made by nature, ay, and by God. Even the pure law of Christianity permitted it for that one cause. Therefore there was no wrong. And to spare publicity was merciful, merciful to her as well as to himself.
+Thus he reasoned, growing more certain on each repetition, and packed his portmanteau. But yet he did not take Mrs. Warrender’s invitation in all its fullness. There was a little salve for any possible prick of conscience in this. Instead of from Monday to Saturday, as she said, he kept to the original proposal and went from Saturday to Monday. There was something in that; it was a self-denial, a self-restraint﻿—he felt that it was something to the other side of the account.
+The Eustace Thynnes were still at Highcombe when he arrived, and Mrs. Warrender had a little foretaste of the gratification which she proposed to herself in announcing to Minnie at some future period the name of her brother-in-law, in perceiving how deeply Minnie was impressed by the visitor, and the evident but very delicately indicated devotion with which he regarded Chatty, a thing which took the young married lady altogether by surprise and gave her much thought. As for Chatty herself, it was with the sensation of one reluctantly awaked out of a dream, that she suffered herself once more to glide into the brighter life which seemed to come and go with Cavendish, an attendant atmosphere. The dream, indeed, had not been happy, but there had been a dim and not unsweet tranquillity in it﻿—a calm which was congenial to Chatty’s nature. Besides that she was still young enough to feel a luxury in that soft languor of disappointment and failure against which she had never rebelled, which she had accepted as her lot. Was it possible that it was not to be her lot after all? Was there something before her brighter, more beautiful, after all?
+
+===Chinese===
+
+迪克觉得自己咬紧了嚼子，谁也缰不住他。那就是最好的路子，里面没有风险，没有错处——断然没有错处。他待那个可怜的造物，连苛刻都谈不上。他知道自己是宽厚的，想尽法子挽救过她；而她把他从一切法律——人的和神的——底下都释放了。离婚，他哪儿都办得来，这他知道；说到底，离婚不过是把那道由天性、是啊、由上帝亲手划开的分离，再由法律追认一遍罢了。连基督教纯净的律法，也为着那一个缘由容许它。所以没有错处。而避开声张，是仁慈——于她于己，都是仁慈。
+
+他这样推论着，一遍比一遍笃定，一面收拾行装。可沃伦德太太的邀请，他没有照单全收。这一点，给他良心可能有的刺，抹了一点膏。照她说的，那该是星期一到星期六；他守着原先的提议，只从星期六待到星期一。这里头有点讲究：这是一次克己，一次自抑——他觉得，这算记在另一头账上的一笔。
+
+他到的时候，尤斯塔斯·锡恩夫妇还在海科姆；沃伦德太太预先尝到了一点她给自己预备的甜头——来日某时，向明妮宣布她小叔子的名字——因为她眼看明妮被这位来客震动得多深，又看出他对查蒂那份虽含而不露、却分明可见的倾心；这叫这位年轻已婚夫人吃了一惊，也添了许多思量。至于查蒂自己，她让自己再一次滑进那道仿佛随卡文迪什来来去去、如同一团随行气流的、更亮的生活里去时，那感觉，像一个人不情愿地从梦里被唤醒。这场梦其实并不快乐，可梦里有种蒙蒙的、并非不甜的安宁——一种同查蒂的天性相宜的静。何况她还年轻，年轻得还能在那份失意与落空的软软的倦怠里觉出一种奢侈——这份倦怠她从没抗拒过，她把它当成了自己的命。难道说，它到底不该是她的命？难道前面到底还有更亮、更美的什么？
+
+===Original===
+
+not an agitated happiness, more excitement than bliss, like that of Theo, not the sort of copartnery of superior natures laying down the law to all surroundings, like Minnie and her Eustace: but something much more lovely, the true ideal, that which poetry was full of﻿—was it possible that to herself, Chatty, the simplest and youngest (she was older than Theo it was true, but that did not seem to count somehow now that Theo was a man and married), this beautiful lot was to come? She was very shy to accept the thought, holding back with a gentle modesty, trying not to see how Dick’s thoughts and looks turned to her﻿—an attitude that was perfect in its conformity with her nature and looks, and filled Dick with tender admiration mingled with a little alarm, such as he had not heretofore felt, but which touched Minnie with astonishment and indignation. “She can’t be going to refuse Mr. Cavendish,” she said afterwards to the partner of all her thoughts. “It would be very surprising,” said Eustace. “Oh, it must not be allowed for a moment,” Minnie cried.
+On the first evening, which was Saturday, Lady Markland and Theo came to dinner: she very sweet, and friendly and gracious to everyone, he full of cloudy bliss, with all his nerves on the surface, ready to be wounded by any chance touch. The differing characteristics of the family thus assembled together might have given an observer much amusement, so full was each of his and her special little circle of wishes and interests: but time does not permit us to linger upon that little society. Lady Markland attached herself most to the mother, with a curious fellow-feeling which touched yet alarmed Mrs. Warrender. “I am more on your level than on theirs,” she whispered. “My dear, that is nonsense, Minnie is as old as you are,” Mrs. Warrender said. But then Minnie had never been anything but a young lady until she married Eustace, and Lady Markland﻿—ah, nothing could alter the fact that Lady Markland had already lived a life with which Theo had nothing to do. In the midst of this family party Chatty and her affairs were a little thrown into the background. She fulfilled all the modest little offices of the young lady of the house, made the tea and served it sweetly, brought her mother’s work and footstool, did everything that was wanted.
+
+===Chinese===
+
+不是西奥那种激荡的幸福、兴奋多于安乐；也不是明妮同她的尤斯塔斯那种高等人联手、向周遭一切下法令的合伙制：而是可爱得多的东西，真正的理想，诗歌里写满了的东西——难道说，这美好的命，会落到她自己、查蒂、这家里最单纯最年幼的一个（她其实比西奥大，这是真的；可如今西奥做了男子汉、成了亲，这一条不知怎么就不作数了）头上来？她怯生生不敢领受这个念头，带着一份温柔的谦逊往后缩，竭力不去看迪克的思想和目光怎样转向她——这姿态同她的天性容貌再合契不过，叫迪克满心温柔的赞叹，又掺一点他前所未感的惊惶；而落在明妮眼里，则是惊讶与义愤。「她总不至于要回绝卡文迪什先生吧。」事后她对她那位事事同谋的伴侣说。「那可就出奇了。」尤斯塔斯说。「哦，一刻也不许它发生。」明妮喊道。
+
+头一晚，是个星期六，马克兰夫人和西奥来赴宴：她非常甜，对谁都友好亲切；他满心云雾般的至乐，神经全浮在表皮上，随人一碰就伤。这一家子聚在一处的种种互异脾性，原可以叫旁观者大大的取乐——人人都满怀各自那一小圈愿望与兴味：只是时光不许我们对这个小社会多作流连。马克兰夫人最贴着那位母亲，带着一种古怪的同病之感，叫沃伦德太太又感动又不安。「我同您是一辈的，同他们不是。」她悄声说。「亲爱的，那是胡说；明妮同你同岁。」沃伦德太太说。可是，明妮在嫁给尤斯塔斯之前，从来只是一个小姐；而马克兰夫人——唉，什么都改不了这个事实：她已经过过一段同西奥全不相干的人生。这家人的聚谈中间，查蒂和她的事便稍被推到了后景。她尽着宅中小姐那份本分的、小小职分：沏茶，甜甜地奉上；取来母亲的针线和小脚凳；要做的一概做。
+
+===Original===
+
+Dick could not talk to her much, indeed talking was not Chatty’s strong point; but he followed her about with his eyes, and took the advantage of all her simple ministrations, in which she shone much more than in talk.
+But the Sunday morning was the best. The Rev. Eustace took the duty by special request of the vicar in the chief church of Highcombe, and Dick went with the mother and daughter to a humble little old church standing a little out of the town, with its little enclosure round it full of those rural graves where one cannot help thinking the inmates must sleep sounder than anywhere else. Here, as it was very near, they were in the habit of attending, and Chatty, though she was not a great musician, played the organ, as so many young ladies in country places do. When the little green curtain that veiled the organ loft was drawn aside for a moment Dick had a glimpse of her, looking out her music before she began, with a chubby-faced boy who was to “blow” for her at her hand: and this foolish lover thought of Luca della Robbia’s friezes, and the white vision of Florentine singers and players on the lute. The puffy-cheeked boy was just like one of those sturdy Tuscan urchins, but the maiden was of finer ware, like a madonna. So Dick thought: although Chatty had never called forth such fine imaginations before. They all walked home together very peacefully in a tender quiet, which lasted until the Eustace Thynnes came back with their remarks upon everybody. And in the afternoon Dick told Mrs. Warrender that he must go over and see Wilberforce at Underwood. There were various things he had to talk to Wilberforce about, and he would be back to dinner, which was late on Sunday to leave time for the evening churchgoing. Chatty had her Sunday-school, so it was as well for him to go. He set out walking, having first engaged the people at the Plough Inn to send a dogcart to bring him back. It was a very quiet unexciting road, rather dusty, with here and there a break through the fields. His mind was full of a hundred things to think of; his business was not with Wilberforce, but with Lizzie Hampson, whom he must see, and ask﻿—what was he to ask? He could scarcely make out to himself. But she was the sole custodian of this secret, and he must know how she could be silenced, or if it would be necessary to silence her, to keep her from interfering.
+
+===Chinese===
+
+迪克同她谈不到多少话——谈话本不是查蒂的强项；可他一路用眼睛追着她，尽情领受她那一切朴素的供奉，在这些事上，她比在言谈里光彩得多。
+
+而最好的，是那个星期天的早晨。应海科姆大教堂牧师的特请，可敬的尤斯塔斯在那边代掌了礼拜；迪克随母女俩去了城外不远处一所简朴的小老教堂——教堂围着一圈小小的坟园，满是这样乡野的坟茔，叫人不由得想：长眠在那里面的人，必定睡得比哪里都沉。因为离家近，她们惯来这儿做礼拜；查蒂虽算不得什么音乐家，也像乡下许多小姐一样，兼着弹管风琴。遮着琴楼的绿色小帘掀开一瞬，迪克瞥见了她：正低头理谱，身旁站着一个胖脸蛋的男孩，替她「鼓风」——这个痴心的恋人想起了卢卡·德拉·罗比亚的浮雕，想起佛罗伦萨那些白袍的歌者与鲁特琴师。那鼓着腮帮的男孩，活脱一个壮实的托斯卡纳小顽童；可那少女是更细的瓷，像一位圣母。迪克这样想——虽然查蒂从不曾引出过这样雅丽的想象。散了礼拜，大家一同安安静静往家走，一路那种柔柔的静，直到尤斯塔斯夫妇带着他们对每个人的评语回来才算完。午后，迪克对沃伦德太太说，他得去一趟恩德伍德看威尔伯福斯。有几样事要同威尔伯福斯谈，赶晚饭前回得来——星期天的晚饭开得晚，好留出晚礼拜的工夫。查蒂要教主日学，他正好去。他步行出发，先同犁沟客栈的人讲好，叫他们派辆双轮马车接他回来。一路安静，毫无景致，尘土不小，间或从田间穿过。他心里塞满一百件事；他的正事不在威尔伯福斯那儿，而在莉齐·汉普森身上——他必须见她，问她——问什么呢？他自己也理不清。可她是这桩秘密唯一的看守人；他必须弄明白，怎样才能叫她缄口，或者，是否必须叫她缄口，好拦住她插手。
+
+===Original===
+
+The walk, though it was six long miles, was not long enough for him to decide what he should say. He went round the longest way, passing the Elms in order to see if the house was still empty, with a chill terror in his heart of seeing some trace of those inhabitants whose presence had been an insult to him. But all was shut up, cold and silent; he knew that they were gone, and yet it was a relief to him when he saw with his eyes that this was so. Then he paused and looked down the little path opening by a rustic gate into the wood, which led to the Warren. It was a footpath free to the villagers, and he saw one or two people at long intervals passing along, for the road led by the farther side of the pond and was a favourite Sunday walk. Dick thought he would like to see what changes Warrender had made and also the spot where he had seen Chatty if not for the first time, yet the first time with the vision which identified her among all women. He went along, lingering to note the trees that had been cut down and the improvements made, and his mind had so completely abandoned its former course of thought for another, that when Lizzie Hampson came out of the little wood, and met him, he started as if he had not known she was here. There was nobody else in sight, and he had time enough as she approached him to recover the former thread of his musings. She did not recognise him until they were close to each other: then she showed the same reluctance to speak to him which she had done before, and after a hasty glance round as if looking for a way of escape, cast down her eyes and head evidently with the intention of hurrying past as if she had not seen him. He saw through the momentary conflict of thought, and kept his eyes upon her. “I am glad that I have met you,” he said; “I wanted to see you,” standing in front of her so that she could not escape.
+“But I don’t want to see you, sir,” Lizzie said, respectfully enough.
+“That may be: but still﻿—I have some questions to ask you. Will you come with me towards the house? We shall be less interrupted there.”
+“If I must, I’d rather hear you here, sir,” said Lizzie. “I won’t have the folks say that I talk with a gentleman in out-of-the-way places. It’s better on the common road.”
+“As you please,” said Dick. “You know what the subject is. I want to know﻿—”
+“What, sir? You said as I was to let you know when trouble came.
+
+===Chinese===
+
+这条路足有六英里长，可走到头也没够他把要说的话定下来。他绕了最长的一条道，特为经过榆庄，看看那宅子是否还空着——心头带着一股寒凛的恐怖，怕撞见那些住户的什么痕迹；他们的存在于他曾是一场侮辱。可一切关得严严的，冷而无声；他早知道他们走了，可亲眼看见果然如此，才松了口气。随后他停下来，望向那条从一道柴门开进树林、通往沃伦庄的小径。那是村民共用的步道；他望见隔老远有零星一两个人走过——这条路绕到池子的远侧，是星期天散步的心爱去处。迪克想去看一看沃伦德做了哪些改动，也想看看那处他见到查蒂的地方——即便不算初见，也是头一回带着那种使她有别于天下所有女人的眼光相见的地方。他一路走去，流连着辨认砍掉的树和种种改良；他的心思这样整个掉了个头，以致莉齐·汉普森从那小树林里出来、同他迎面遇上时，他竟一惊，仿佛不知道她在这一带。四下再无别人；趁她走近，他有的是工夫把先前那缕思路接回去。直到两人快碰上，她才认出他：随即她露出的，是同上回一样的不愿搭理；匆匆环顾一眼，像找退路，然后垂下眼、垂下头，分明打定了主意要匆匆走过，只当没看见。他看穿了她那一瞬的心思交战，眼睛盯住她。「碰见你正好，」他说，「我正要找你。」他立到她面前，叫她走不脱。
+
+「可我不想见您，先生。」莉齐说，倒还恭恭敬敬。
+
+「也许；可我有几句话要问你。往宅子那边走一段好么？那边少受人打搅。」
+
+「要是非说不可，我宁可就在这儿听，先生。」莉齐说，「我不叫人说闲话，说我同一位先生在僻静地方讲话。大路上好。」
+
+「随你。」迪克说，「你知道我要谈什么。我要知道——」
+
+「知道什么，先生？您说过的，等遭了难，叫我知会您。
+
+===Original===
+
+Now no trouble’s come, and there’s no need, nor ever will be. She would never take help from you.”
+“Why? She has done me harm enough,” he said.
+“She never says anything different. She will never take help from you. She will never hear of you, nor you of her. Never, never. Consider her as if she were dead, sir﻿—that’s all her desire.”
+“I might have done that before I saw you. But now﻿—”
+“You don’t mean,” said Lizzie, with a sudden eager gleam of curiosity, “that you﻿—that after all that’s come and gone﻿—?” The look that passed over his face, a flush of indignation, a slight shudder of disgust, gave her the answer to her unspoken question. She drew herself together again, quickly, suddenly catching her breath. “I can’t think,” she said, “what questions there can be.”
+“There is this,” he said: “I had almost forgotten her existence﻿—till I saw you: but now that is not possible. Look here, I may have to try and get a divorce﻿—you know what that means﻿—out there, not here: and she must have warning. Will you let her know?”
+The girl started a little, the word frightened her. “Oh, sir,” she cried, “you wouldn’t punish her, you wouldn’t put her in prison or that? Oh, don’t, sir. She would die﻿—and you know she’s not fit to die.”
+“You mistake,” said Dick; “there is no question of punishment, only to be free of each other﻿—as if indeed, as you say, she were dead to me.”
+“And so she is,” cried Lizzie earnestly. “She never will have her name named to you, that’s what she says, never if she should be ever so﻿—She’s given you your freedom as she’s taken hers, and never, never shall you hear word of her more: that is what she says.”
+“Yet she is in England, for all she says.”
+“Did she ever pass you her word not to come to England? But I don’t say as she’s in England now. Oh, it was an ill wind, sir,” cried Lizzie with vehemence, “that brought you here!”
+“It may be so,” Dick said, with a gravity that went beyond any conscious intention of regret he had. “There is but one thing now, and that is that I must be free. Let her know that I must take proceedings for divorce. I have no way of reaching her but through you.”
+“Sir, there is somebody coming,” said Lizzie; “pass on as if you had been asking me the way. I’ll let her know. I’ll never open my lips to you more nor to anyone, about her, but I’ll do what you say.
+
+===Chinese===
+
+如今难没遭，用不着了，往后也用不着。她永远不会受您的接济。」
+
+「为什么？她害我害得够多了。」他说。
+
+「她说的话从没两样。她永远不会受您的接济。她永远不听人提起您，您也永远听不见她。永远，永远。您只当她死了，先生——这就是她唯一的心愿。」
+
+「见到你之前，我本可以当她死了。可如今——」
+
+「您总不至于说，」莉齐突然闪出一星热切的好奇，「您——经过了这一切之后，还——？」他脸上掠过的那一层神色——一团愤然的红，一丝憎恶的颤——替他回答了她没出口的问话。她赶快把自己收拢，猛地屏住一口气。「我想不出，」她说，「还能有什么可问的。」
+
+「有这个。」他说，「她的存在，我几乎忘了——直到见着你：可如今忘不成了。听着，我也许要设法办离婚——你知道那是什么意思——在那边办，不在本地；她必须预先得到通知。你肯转告她么？」
+
+姑娘一惊，这个词吓着了她。「哦，先生，」她喊道，「您不会惩治她的，您不会把她下狱、或怎么的吧？哦，别，先生。她会死的——您知道，她这样子死不得。」
+
+「你误会了。」迪克说，「谈不上惩治，只是彼此了断——真的就像你说的，她于我如同已死。」
+
+「她本来就是死的呀。」莉齐急切地喊，「她永远不会让人向您提她的名字，她说的，哪怕她落到再怎么样——她放您自由，同她自己取得自由一样；您永远、永远不会再听到她一个字：这是她说的。」
+
+「可她人在英国，任她说什么。」
+
+「她几时答应过您不来英国？可我也没说她如今在英国。哦，先生，」莉齐激烈地喊，「把您引到这儿来的，是一阵邪风！」
+
+「也许是。」迪克说，那份凝重，超出他自己有意的惋惜。「如今只剩一件事：我必须得到自由。告诉她，我必须提起离婚的诉讼。我够到她，只有通过你。」
+
+「先生，有人来了。」莉齐说，「照常走下去，就当您在向我问路。我会告诉她。往后她的事，我对您、对任何人，一个字也不会再吐；可您吩咐的，我照办。
+
+===Original===
+
+That’s the way to the house,” she added, turning, pointing out the path that led away from the side of the pond towards the Warren. He followed the indication without another word, and in a minute stood in the peaceful shadow of the deserted house. It came upon him chill, but wholesome, life reviving after the agitation of that brief encounter. Divorce﻿—it was a bad word to breathe in such an honest place﻿—a bad blasphemous word, worse than an oath. He had not meant to say it, nor thought of it before this meeting: but now he seemed to be pledged to this step involuntarily, unwillingly; was it by some good angel, something that was working in Chatty’s interests and for her sweet sake?
+
+===Chinese===
+
+去宅子是那条路。」她转过身，指着从池边通向沃伦庄的那条小道补了一句。他依言前行，不再多说一句；一分钟后，已立在那一带无人宅子的安宁的荫翳里。一阵寒意罩上他，却是有益的寒意：那场短促交锋的激动过后，生命复苏了。离婚——在这样一个清白的地方，这是个说出来都腌臜的词——一个亵渎的坏词，比咒骂还坏。他本没有打算说它，这次会面之前也从未想过它；可如今，他仿佛身不由己、心不由己地，对这一步许下了信诺；许下它的是不是哪一位善天使——某种在查蒂的利益里运转、为了她那份甜美运转的力量？
+
+## XLI / 第四十一章
+===Original===
+
+Dick went back to town on the Monday, having taken no decisive step, nor said any decisive words. All that he had done was to make it apparent that the matter was not to end there, as had seemed likely when they parted in London. Chatty now saw that it was not to be so. The thing was not to drop into the mere blank of unfulfilledness, but was to be brought to her decision, to yea or nay. This conviction, and the company of Dick in a relation which could not but be new, since it was no longer accidental, but of the utmost gravity in her life, gave a new turn altogether to her existence. The change in her was too subtle for the general eye. Even Minnie, sharp as she was, could make nothing more of it than that Chatty was “more alive looking,” a conclusion which, like most things nowadays, she declared to come from Eustace. Mrs. Warrender entered with more sympathy into her daughter’s life, veiled not so much by intention as by instinctive modesty and reserve from her as from all others: but even she did not know what was in Chatty’s mind, the slow rising of an intense light which illuminated her as the sun lights up a fertile plain﻿—the low land drinking in every ray, unconscious of shadow﻿—making few dramatic effects, but receiving the radiance at every point. Chatty herself felt like that low-lying land. The new life suffused her altogether, drawing forth few reflections, but flooding the surface of her being, and warming her nature through and through. It was to be hers, then﻿—not as Minnie, not as Theo had it﻿—but like Shakespeare, like poetry, like that which maidens dream.
+Dick went back to town. When he had gone to his old friend for advice his mind had revolted against that advice and determined upon his own way; but the short interview with Lizzie Hampson had changed everything. He had not meant to speak to her on the subject; and what did it matter though he had spoken to her for a twelvemonth? She could not have understood him or his desire. She thought he meant to punish the poor, lost creature, perhaps to put her in prison. The word divorce had terrified her. And yet he now felt as if he had committed himself to that procedure, and it must be carried out. Yet a strange reluctance to take the first steps retarded him. Even to an unknown advocate in the far West a man is reluctant to allow that his name has been dishonoured.
+
+===Chinese===
+
+迪克星期一回城去了，没有走决定性的一步，也没有说决定性的话。他所做成的，只是表明这件事不会在伦敦分别时看来的那样就此了结。查蒂如今看出不会那样了。这件事不会掉进那个未偿的空白，而是要送到她面前裁夺，是也不是，不是也是。这个认知，加上迪克处于一种必新的关系里的陪伴——它不再是偶然，而是她生命里顶要紧的事——给她的存在整个换了一个走向。她的变化太微细，逃不过常人的眼，也入不了常人的眼。连明妮那样眼尖，也只看得出查蒂「气色活泛些了」——这个结论，同如今多数事情一样，她声明得自尤斯塔斯。沃伦德太太以更多的同情走进女儿的生活——那份深藏，与其说出于有意，不如说出于天生的羞怯与自敛，对她同对旁人一样；可连她也不知道查蒂心里在想什么：一道强烈的光正缓缓升起，照亮她，像太阳照亮一片沃野——低地饮尽每一线光，不知阴影为何物——少有戏剧性的效果，却在每一点上领受着光焰。查蒂自己就像那片低地。新的生命漫过她的全身，引不出多少反思，却淹没了她存在的表层，把她的天性内外烘透。那么，这要归她了——不像明妮那样有，不像西奥那样有——而是像莎士比亚、像诗、像少女们梦想的那样。
+
+迪克回城去了。他去向老友求教时，心里抗拒那番忠告，拿定了自己的路子；可同莉齐·汉普森那一席短谈，把一切都改变了。他本无意同她谈这个题目；可同她谈上十二个月又有什么两样？她理解不了他，也理解不了他的想望。她以为他要惩治那个可怜的、堕落的人，说不定要把她下狱。离婚那个词把她吓坏了。可如今他却觉得自己既然已对那道程序许了诺，就必须办到底。然而一种古怪的不情愿，拖住了他的第一步。哪怕面对远西一位素不相识的律师，人也不愿承认自己的名声受过辱。
+
+===Original===
+
+The publicity of an investigation before a tribunal, even when three or four thousand miles away, is horrible to think of﻿—although less horrible than had the wrong and misery taken place nearer home. But after six years, and over a great ocean and the greater part of a continent, how futile it seemed to stir up all those long-settled sediments again! He wrote and rewrote a letter to a lawyer whose name he remembered, to whom he had done one or two slight services, in the distant State which was the scene of his brief and miserable story. But he had not yet satisfied himself with this letter when there occurred an interruption which put everything of the kind out of his thoughts.
+This was the receipt of a communication in black borders so portentous that Dick, always alive to the comic side of everything, was moved for the moment to a profane laugh. “No mourning could ever be so deep as this looks,” he said to himself, and opened the gloomy missive with little thought. It could, he believed, only convey to him information of the death of someone whom he knew little, and for whom he cared less. But the first glance effectually changed his aspect. His face grew colourless, the paper fell out of his hands. “Good God!” he said. It was no profane exclamation. What was this? a direct interposition of heaven in his behalf, a miracle such as is supposed never to happen nowadays? The first effect was to take breath and strength from him. He sat with his under jaw fallen, his face livid as if with dismay. His heart seemed to stand still; awe, as if an execution had been performed before his eyes, came over him. He felt as if he had a hand in it, as if some action of his had brought doom upon the sufferer. A cold perspiration came out on his forehead. Had he wished her death in the midst of her sins, poor, miserable woman? Had he set the powers of fate to work against her, he, arrogant in his virtue and the happiness that lay within his reach? Compunction was the first thought. It seemed to him that he had done it. Had he a right to do it, to cut off her time of repentance, to push her beyond the range of hope?
+After this, however, he picked up the letter again with trembling hands, and read it. It was from a man who described himself as the head of a circus company in Liverpool, with whom Emma Altamont had been performing.
+
+===Chinese===
+
+在一个法庭上当众受查——纵然隔着三四千里——想一想也叫人胆寒；虽说到底不如这场冤孽和苦难出在家门口那样骇人。可是事隔六年，隔着一整个大洋、大半个大陆，再去搅起那些早已沉定的积垢，何其徒劳！他给一位记得名字的律师写信，写了又改，改了又写——那人住在那片遥远的州，他那段短促而悲惨的故事发生的地方；他从前替他帮过一两回小忙。这封信还没有写到自己满意，来了一桩横的事，把这一切统统逐出了他的脑子。
+
+那是收到一封信，黑边粗重得吓人，叫迪克——他一向对万事的滑稽面最敏感——当下笑出了一声亵渎的笑。「天下的丧也深不过这一封了。」他自语着，不甚在意地拆开那封阴惨的信。他以为，它至多告诉他某位相知不深、更不挂怀的人的死讯。可第一眼就彻底变了他的脸色。他的脸失了血，信纸从手里落下去。「天哪！」他说。这不是一句妄呼。这是什么？上苍为他所作的一次直接干预，一桩人们认为如今再不会有的神迹？第一个效果，是夺走了他的呼吸和气力。他坐着，下颌垂着，脸青得像遭了大难。他的心仿佛停了；一阵敬畏袭上来，仿佛死刑在他眼前执行过了。他觉得这事有他一只手，仿佛他的某个举动给那受难者招来了末日。一层冷汗沁出他的额头。他曾盼望她死在她的罪里么，这个可怜的、悲惨的女人？他曾驱动命运的力量去对付她么——他，仗着自己的清白和唾手可得的幸福，这样倨傲？悔疚是第一个念头。他觉得自己做了这件事。他有权利做它么——斩断她悔改的时限，把她推出希望的边界之外？
+
+随后，他抖着手重新拾起信来，读。写信人自称是利物浦一个马戏班的班主，艾玛·奥塔蒙特（Emma Altamont）生前一直在他班里演出。
+
+===Original===
+
+She had died in consequence of a fall two days before. “She directed me with her last breath to write to you, to say that you would know her under another name, which she was not going to soil by naming it even on her deathbed, but that you would know. She died very penitent, and leaving her love to all friends. She was very well liked in the company, though she joined it not so very long ago. A few things that she left behind she requested you to have the choice of, if you cared for any keepsake to remember her by, and sent you her forgiveness freely, as she hoped to be forgiven by you. The funeral is to be on Sunday, at two o’clock; and I think she would have taken it kind as a mark of respect if she had thought you would come. I leave that to your own sense of what is best.”
+This was the letter which fell like a bomb into Dick’s life. It was long before he could command himself enough to understand anything but the first startling fact. She was dead. In his heart, by his thoughts, had he killed her? was it his fault? He did not go beyond this horrible idea for some long minutes. Then there suddenly seized upon him a flood of gladness, a sensation of guilty joy. God had stepped in to set the matter straight. The miracle which we all hope for, which never seems impossible in our own case, had been wrought. All lesser ways of making wrong right were unnecessary now. All was over, the pain of retrospection, the painful expedients of law, the danger of publicity, all over. The choice of her poor little leavings for a token to remember her by! Dick shuddered at the thought. To remember her by! when to forget her was all that he wished.
+It was long before he could do anything save think, in confused whirls of recollection, and painful flashes of memory, seeing before his hot eyes a hundred phantasmal scenes. But at last he roused himself to a consideration of what he ought to do. Prudence seemed to suggest an immediate journey to Liverpool, to satisfy himself personally that all was effectually winded up and concluded in this miserable account; but a dread, a repugnance, which he could not overcome, held him back.
+
+===Chinese===
+
+两天前，她坠亡了。「她咽气前叮嘱我写信给您，说您知道她另有一个名字；那名字她连临终的床也不肯玷污，不肯说出口，可您会知道的。她死得非常忏悔，把她的爱留给所有的朋友。班里的人都很喜欢她，虽然她来班上还不久。她留下的几件东西，请您先挑——倘若您愿意留一件念想纪念她——并把她对您的饶恕，全然无偿地送给您，一如她盼望蒙您饶恕。葬礼在星期日两点行；我想，她若想到您会来，会当作一份敬意、领一份情的。这个，就由您自己斟酌了。」
+
+这封信，像一颗炸弹落进迪克的生活。好半天，除了那个惊人的头一个事实，他什么都把握不住。她死了。在他的心里、在他的念头底下，是她死于他手么？是他的错么？有好几分钟，他越不出这个可怕的念头。随后，一阵欢喜的洪流茅地攣住了他，一种负罪的快乐。上帝插手进来，把这件事拨正了。我们人人盼望、而在自己的事情上永远不觉得不可能的那桩神迹，应验了。一切次要的拨乱反正之法，如今都用不着了。全都结束了——回望的痛，法律的苦计，声张的危险——全结束了。从她那些可怜的遗物里挑一件做纪念她的信物！迪克想到这个就发抖。纪念她！他一心想的，不过是忘掉她。
+
+很久，他什么都做不得，只能想——回忆打着混乱的旋，记忆闪着痛的光，滚热的眼前浮出一百幕幻景。可末了他终于振作起来，考虑自己该怎么办。审慎似乎示意他立刻赶一趟利物浦，亲眼证实这桩悲惨的账目确已收清、结死；可他克制不住的一种恐惧、一种憎恶，拉住了他。
+
+===Original===
+
+He could not take part by act or word in anything that concerned her again; not even, poor creature, in her funeral; not from any enmity or hatred to her, poor unfortunate one, but because of the horror, the instinctive shrinking, which he could not overcome. Dick determined, however, to send the man who had charge of his chambers, a man half servant, half clerk, in whom he could fully trust. It was Friday when he received the letter. He sent him down next day to Liverpool with instructions to represent him at the funeral, to offer money if necessary to defray its expenses, to let no “respect” be spared. She would have liked “respect” in this way. It would have given her pleasure to think that she was to have a fine funeral. Dick gave his man the fullest instructions. “She was connected with﻿—friends of mine,” Dick said, “who would wish everything to be respectably done, though they cannot themselves take any part.” “I understand, sir,” said the man, who put the most natural interpretation upon the strange commission, and did not believe in any fiction about Dick’s “friends.” Dick called him back when he had reached the door. “You can see the things of which this person writes, and choose some small thing without value, the smaller the better, to send as he proposes to﻿—the people she belongs to.” This seemed the last precaution of prudence to make assurance sure.
+After this, three days of tumultuous silence till the messenger came back. He came bringing a description of the funeral, a photograph of “the poor young lady,” and a little ring﻿—a ring which Dick himself had given her, so long, so long ago. The sight of these relics had an effect upon him impossible to describe. He had to keep his countenance somehow till the man had been dismissed. The photograph was taken in fancy dress, in one of the circus costumes, and was full of all manner of dreadful accessories; the stage smile, the made-up beauty, the tortured hair: but there was no difficulty in recognising it. A trembling like palsy seized upon him as he gazed at it: then he lit his taper once more, and with a prayer upon his quivering lips burnt it. The ring he twisted up in paper, and carried out with him in his hand till he reached the muddy, dark-flowing river, where he dropped it in. Thus all relics and vestiges of her, poor creature, God forgive her!
+
+===Chinese===
+
+他不能再以任何言语行动参与她相关的任何事——哪怕，可怜的人，是她的葬礼；不是出于对她的敌意或仇恨，可怜的不幸者，而是出于那份他克不胜克的恐怖、那份本能的畏缩。不过迪克决定，派那个替他照管寓所的人去——那人半仆半录事，他信得过。信到的那天是星期五。他第二天就派他下利物浦，嘱咐他代表自己出席葬礼；若钱不敷，尽管垫上；「敬意」不得省半分。她会喜欢这样的「敬意」的。想到自己将有一场体面的葬礼，她会欢喜的。迪克给了他最周全的吩咐。「她同——我的几位朋友沾点亲，」迪克说，「他们希望样样办得体面，只是自己不便出面。」「小的明白，先生。」那人说，对这桩古怪的差使作了最自然不过的解释——他并不相信什么迪克的「朋友」。那人走到门口，迪克又把他叫回来。「你可以看看信里说的那些东西，挑一件小小的、不值钱的——越小越好——照他的提议，寄给——她的家里人。」这似乎是审慎为确保万全的最后一着。
+
+此后，三天的纷乱的静默，直到信差回来。他带回一篇葬礼的描述，一张「可怜的年轻太太」的照片，还有一枚小小的戒指——很久很久以前，迪克亲手送给她的那枚。这些遗物的样子在他身上激起的效果，无从描画。他好歹撑住神色，把那人打发走。照片穿的是戏装，马戏班的一套行头，带着种种可怕的点缀：戏台式的笑，脂粉堆出来的艳，折磨出来的发式；可认出它毫无难处。他望着它，一阵麻痹般的颤抖攣住了他：随后他重新点起蜡烛，嘴唇打着颤念了一句祷词，把它烧了。戒指，他卷进纸里，攢在手里带出门去，走到那条浑浊的黑水河边，把它丢了进去。这样，她的一切遗痕——可怜的人，上帝饶恕她！
+
+===Original===
+
+were vanished and put out of sight forevermore.
+Next day Dick Cavendish, a new man, went once more to Highcombe. He was not quite the lighthearted fellow he had been. There was a little emotion about him, a liquid look in the eyes, a faint quiver about the mouth, which Chatty, when she lifted her soft eyes with a little start of surprise and consciousness to greet him, perceived at once and set down to their true cause. Ah yes, it was their true cause. Here he was, come to offer himself with a past full of the recollections we know, with a life which had been all but ruined in times gone by, to the whitest soul he had ever met with, a woman who was innocence and purity personified; who would perhaps, if she knew, shrink from him, refuse the hand which she would think a soiled one. Dick had all this in his mind, and it showed in his countenance, which was full of feeling, but feeling of which Chatty understood nothing. He found her alone by the merest chance. Everything seemed to work for him in this season of fortune. No inquisitive sister, no intrusive brother-in-law, not even the mother with her inquiring eyes was here to interrupt. The jar with the big campanulas stood in the corner; the mignonettes breathed softly an atmosphere of fragrance; her muslin work was in Chatty’s hand.
+Well, he had not a great deal to say. It had all been said by his eyes in the first moment, so that the formal words were but a repetition. The muslin work dropped after a few seconds, and Chatty’s hands were transferred to his to be caressed and kissed and whispered over. He had loved her ever since that day when she had lightly pushed open the door of the faded drawing-room at the Warren and walked in with her bowl of roses. “That was the door of my heart,” Dick said. “You had come in before I knew. I can smell the roses still, and I shall ask Theo for that bowl for a wedding present. And you, my Chatty, and you?”
+Mrs. Warrender had her little triumph that afternoon. She said, with the most delicate politeness: “I hope, Minnie, that Eustace after all will be able to tolerate his new brother-in-law.” Minnie gave her mother a look of such astonishment as proved that the fine edge of the sarcasm was lost.
+“To tolerate﻿—a Cavendish! I can’t think what you mean, mamma! Eustace is not an ignorant goose, though you seem to think so; nor am I.”
+
+===Chinese===
+
+——尽数消失，永远埋没了。
+
+第二天，迪克·卡文迪什——一个新的人——再次去了海科姆。他已不完全是从前那个轻快的人了。他身上带了一点激动，眼里一层润，唇边一丝轻颤；查蒂抬起她那双柔软的眼睛、带着一点惊讶和自觉迎接他时，一眼便看出了它们，并且归到了真正的缘由上。啊是，那正是真正的缘由。他来了，带着我们知道的满满一怀往事，带着一段从前几乎毁掉的人生，来向她求爱——向他所遇过的最洁白的灵魂，一个纯真与洁净的化身；她若得知，说不定会退缩，会回绝那只她将视为不洁的手。这一切都在迪克心里，也显在他脸上——满脸的感情，可那感情查蒂一样也不懂。他纯出偶然，撞见她独自一人。在这个走运的时节，样样都替他出力。没有多事的姐姐，没有硬闯的姐夫，连那位目光探询的母亲也不在场打搅。角落里立着那瓶大风铃草；木犀草轻轻呼吸着一团香氛；查蒂手里拿着她的细布活计。
+
+他要说的话，其实不多。第一眼，眼睛全说尽了，正式的言辞不过重复一遍。几秒钟后细布活计落了下去，查蒂的两只手转移到他的手里，被爱抚、被亲吻、被低语围拢。自那一天——她轻轻推开沃伦庄那间褪色的客厅的门、捧着一钵玫瑰走进来的那一天——他就爱她。「那就是我心扉的门。」迪克说，「我还没知觉，您已经进来了。我至今闻得见那玫瑰香；我要向西奥讨那只钵，做结婚的礼。还有您呢，我的查蒂，还有您呢？」
+
+那天下午，沃伦德太太得了她小小的一胜。她带着最精致的客气说：「我希望，明妮，尤斯塔斯到底还能容得下他这位新妹夫。」明妮朝母亲投去的那样一瞥惊愕，证明那讥讽的锋刃白磨了。
+
+「容得下——一位卡文迪什！我真不明白您什么意思，妈妈！尤斯塔斯不是只无知鹅，尽管您好像这么看；我也不是。」
+
+===Original===
+
+“I am glad your Honours are pleased,” said the ironical mother, with a laugh. Minnie stared and repeated the speech to Eustace, who was not very clear either about its meaning. But “Depend upon it, dear, your mother meant to be nasty,” he said, which was quite true.
+After this, all was commotion in the house. Dick, though he had been an uncertain lover, was very urgent now. He made a brief explanation to Mrs. Warrender that his proposal had not been made at the time they parted in London, “only because of an entanglement of early youth,” which made her look grave. “I do not inquire what you mean,” she said, “but I hope at least that it is entirely concluded.” “Entirely,” he replied with fervour; “nor am I to blame as you think, nor has it had any existence for six years. I was young then.” “Very young, poor boy!” she said with her old indulgent smile. He made the same brief explanation to Chatty, but Chatty had no understanding whatever of what the words meant and took no notice. If she thought of it at all she thought it was something about money, to her a matter of the most complete indifference. And so everything became bustle and commotion, and the preparations for the wedding were put in hand at once. The atmosphere was full of congratulations, of blushes and wreathed smiles. “Marriage is certainly contagious; when it once begins in a family, one never knows where it will stop,” the neighbours said: and some thought Mrs. Warrender much to be felicitated on getting all her young people settled; and some, much to be condoled with on losing her last girl just as she had settled down. But these last were in the minority, for to get rid of your daughters is a well understood advantage, which commends itself to the meanest capacity.
+It was arranged for the convenience of everybody that the wedding was to take place in London. Dick’s relations were legion, and to stow them away in the Dower house at Highcombe, or even to find room to give them a sandwich and a glass of wine, let alone a breakfast, after the ceremony, was impossible. Dick himself was particularly urgent about this particular, he could not have told why, whether from a foreboding of disturbance or some other incomprehensible reason. But as for disturbance, there was no possibility of that. Every evil thing that could have interfered had been exorcised and lost its power.
+
+===Chinese===
+
+「但愿二位大人满意。」爱挖苦的母亲笑着说。明妮瞪着眼，把这话学给尤斯塔斯；尤斯塔斯对它的含意也不很了了。不过「靠得住，亲爱的，你母亲是想刺人。」他说——这倒全对。
+
+此后，满宅沸沸扬扬。迪克虽做过一个犹疑的情人，如今却催得紧。他向沃伦德太太作了简短的交代：那次在伦敦分别时他之所以没有求婚，「只因早年的一段纠葛」——这话叫她神色一凛。「我不问你指什么，」她说，「可我至少希望，它已经彻底了结。」「彻底。」他热烈地答，「而且错不在我，不像您想的那样；它也已经不存在六年了。我那时年轻。」「太年轻了，可怜的孩子！」她说，带着她惯常的宽容的笑。他对查蒂也作了同样简短的交代；可那些字眼什么意思，查蒂全然不懂，也就没有理会。她若想过，也只当是钱上的什么事——于她，那是全然无关痛痒的一桩。于是样样都成了奔忙和欢腾，婚事的筹备立刻动手。空气里满是道贺，满是绯红的面颊和堆起的笑。「婚姻真会传染；一进人家，就不知道它几时才停。」邻人们说。有人想，沃伦德太太儿女个个安顿妥当，大可称贺；有人想，她刚安顿下来就折了最后的爱女，大可吊慰。可后一种居少数：把女儿嫁出去，是一桩人人皆知的便宜，再不济的头脑也领会得来。
+
+为了各方的方便，婚期定在伦敦举行。迪克的亲眷成群；把他们塞进海科姆的寡妇宅，或哪怕在礼成之后寻个地方给他们一块三明治一杯酒——更不必说一顿喜筵——都办不到。这一条，迪克本人催得格外紧；为什么，他自己说不上——是出于对搅扰的预感，还是别的什么说不清的缘由。至于搅扰，是决不可能有的。一切可能作祟的邪物，都已被祓除，失了灵。
+
+===Original===
+
+There was nothing in his way; nothing to alarm or trouble, but only general approval and the satisfaction of everybody concerned.
+
+===Chinese===
+
+再没有一样拦路的；没有可惊、可扰的，只有众口一声的赞成，和有关人人的满意。
+
+## XLII / XLII / 第四十二章
+===Original===
+
+Lizzie Hampson heard, like everybody in the village, of what was about to happen. Miss Chatty was going to be married. At first all that was known was that the bridegroom was a gentleman from London, which in those days was a description imposing to rustics. He was a gentleman who had once been visiting at the Rectory, who had been seen in the rector’s pew at church, and walking about the village, and on the road to the Warren. Many of the village gossips remembered, or thought they remembered, to have seen him, and they said to each other, with a natural enjoyment of a love story which never fails in women, that no doubt that was when “it was all made up.” It gave many of them a great deal of pleasure to think that before Miss Minnie had ever seen “that parson,” her more popular sister had also had a lover, though he hadn’t spoken till after, being mayhap a shy gentleman, as is seen often and often. He was a fair-haired gentleman and very pleasant spoken. What his name was nobody cared so much; the villagers found it more easy to recollect him by the colour of his hair than by his name. It was some time before Lizzie identified the gentleman whom Miss Chatty was about to marry. She had a small part of the trousseau to prepare, one or two morning dresses to make, a commission which made her proud and happy, and gave her honour in the sight of her friends and detractors, a thing dear to all. And then at the very last Lizzie discovered who the bridegroom was. The discovery affected her very greatly. It was the occasion of innumerable self-arguments, carried on in the absolute seclusion of a mind occupied by matters, its acquaintance with which is unknown. Old Mrs. Bagley talked about the marriage to everyone who came into the shop. It was, she said, almost as if it was a child of her own.
+Thus Lizzie heard﻿—all that there was to hear: and her mind grew more perplexed as time went on. She had the strange ignorances and the still more strange beliefs common to her kind. She put her faith in those popular glosses of the law, at which the better instructed laugh, but which are to the poor and unlearned like the canons of faith. It was the very eve of the wedding before her growing anxiety forced her to action. When Mr.
+
+===Chinese===
+
+莉齐·汉普森同村里每个人一样，听说了即将发生的事：查蒂小姐要出嫁了。起初大家只知道，新郎是一位伦敦来的绅士——在那个年头，这样的描述对乡巴佬极有威势。这位绅士曾在牧师宅做客，有人见过他坐在教堂牧师的席上，在村里踱步，在通往沃伦庄的路上走。许多村里爱嚼舌的记得——或自以为记得——见过他，便彼此说，带着女人们从不缺席的对爱情故事的天然享受：毫无疑问，那正是“事情定下来”的时候。许多人想到，在明妮小姐见到“那位牧师”之前，她那位更讨人喜欢的妹妹也曾有过一位情人——虽说人家迟迟到后来才开口，兴许是位腼腆的绅士，这种事见得多了——心里便大为受用。他是一位金头发的绅士，说话和气。姓什么倒没人怎么上心；村人记他的头发颜色，比记他的名字容易。莉齐过了一阵子才认出，查蒂小姐要嫁的正是那位绅士。她承做了嫁妆里的一小部分，一两件晨衣要缝制——这份差使叫她又骄傲又欢喜，在朋友和毁她的人眼前都添了体面，人人看重的东西。而直到最后，莉齐才发现新郎是谁。这一发现让她大受震动。它引发了无数场自我的争论，在一颗被某些事务占据的心灵的绝对幽独中进行——它与这些事务的交情，无人知晓。老巴格利太太逢人进店便谈这桩婚事。她说，这几乎就像自家孩子的婚事一样。
+于是莉齐听到了——能听到的都听到了：她的心随着时日越来越乱。她有着她那一类人所特有的奇怪的懵懂，和更加奇怪的信念。她笃信那些民间版的法律释义——有学问的人听了要笑——可于穷人无学者，它们就像信经的信条。直到婚礼的前夜，那与日俱增的焦灼才逼她行动。当威尔伯福斯
+
+===Original===
+
+Wilberforce was told that a young woman wanted to see him, he was arranging with his wife the train by which they were to go up to town to the wedding, not without comments on the oddness of the proceeding, which Mrs. Wilberforce thought was but another of the many signs of the times﻿—which severed all bonds, and made a nasty big hotel better than your own house. The rector was in the habit of taking his wife’s comments very calmly, for he himself was not so much alarmed about our national progress to destruction as she was. But yet he had his own opinion on the subject, and thought it was undignified on the part of Mrs. Warrender not to have her daughter married at home. He was only to be the second in importance in point of view of the ceremony itself, having no more to do than to assist a bishop who was of the Cavendish clan: whereas he felt himself quite man enough to have married Chatty out of hand without any assistance at all. However, to assist a bishop in the capacity of the parish clergyman of the bride was a position not without dignity, and he felt that he had, on the whole, little to complain of. He went into his study to speak to the young woman when that little consultation was over. Lizzie was seated, as they always were, upon the edge of one of the chairs. He was surprised to see her, though he could scarcely have said why.
+“Oh, Lizzie! I am sorry to have kept you waiting: but I had something to do for Mrs. Wilberforce,” the rector said.
+“It doesn’t matter, sir. I came to ask your advice, if I may make so bold.”
+“Certainly, certainly, Lizzie﻿—anything that I can do.”
+“It isn’t for me, sir, it’s for a friend,” she said, with the same device which Dick had employed, but in her case with more appropriateness. “I want to ask you, sir, about marriages. Oh, it’s very serious, sir, there’s nothing to smile about.”
+“I will not smile then, Lizzie. I shall be as serious as you please.”
+“It’s just this, sir. When a man has been married and has had his wife run away from him and hasn’t seen her nor heard of her for years﻿—for six or seven years﻿—he’s free to marry again?”
+“Do you think so? I should not like to affirm so much as that.”
+
+===Chinese===
+
+先生听说有位年轻女子求见时，他正同妻子商量进京赴婚的那班火车，免不了对这桩安排的离奇发几句议论——威尔伯福斯太太认为，这不过是时世的又一征兆——那征兆斩断一切纽带，让一家龌龊的大旅馆强似自家的宅子。牧师素来平心静气地受着太太的议论，因为对于国家走向灭亡这一进程，他自己不那样惊惶。可他也有己见，觉得沃伦德太太不在家里嫁女儿，有失体统。就婚礼本身而论，他只能屈居第二，无事可做，不过给一位卡文迪什家族的主教做襄礼——而他自觉单枪匹马为查蒂主婚也绰绰有余。不过，以新娘本堂牧师的身份给一位主教襄礼，这位置也不无尊严；他自忖总的来说没什么可抱怨的。那场小小的磋商一完，他便进书房去见那年轻女子。莉齐照她们惯常的坐法，坐在一张椅子的边沿上。他见了她吃一惊，虽说也说不出为什么。
+“哦，莉齐！对不起叫你久等：我有点事替威尔伯福斯太太办，”牧师说。
+“不打紧，先生。我来求您指点，若我够胆量的话。”
+“当然，当然，莉齐——凡我力所能及。”
+“不是为我自己，先生，是为一位朋友，”她说——用的正是迪克用过的托词，只是用在她身上更贴切些。“我想请教您，先生，关于婚姻的事。哦，事情很严重，先生，没什么可笑的。”
+“那我就不笑，莉齐。你要多严肃我有多严肃。”
+“是这样，先生。一个男人结了婚，妻子跟人跑了，六七年——六七年没见过她、没听到过她的音信——他就可以再娶了？”
+“你这样想吗？我可不敢断言到这一步。”
+
+===Original===
+
+“But what I want you to tell me,” said Lizzie, running on very quickly and taking no notice of his interruption, “is whether, if it could be proved that he *had* heard of her though he hadn’t seen her, if that would make any difference?”
+“I have no doubt it would make all the difference in the world. Even your first statement is doubtful, I fear. I don’t think seven years is a sacred period that would justify a second marriage.”
+“I didn’t say seven, sir, for certain. Six or seven.”
+“That is of little importance. The presumption is, that if he has heard nothing of her for a long period she must be dead; but of course, if he has heard of her existence﻿—”
+“But dead to him, oh, dead to him!” cried Lizzie, “leading a dreadful life, not a woman he could ever touch, or so much as look at again.”
+“I am afraid,” said the rector, shaking his head, “though it is a very hard case for him, that there is nothing to be done. He should try and get a divorce﻿—but that is a serious business. I don’t know what else there is in his power.”
+“Would he be punished for it, sir?”
+“It is not so much the punishment to him. In a hard case like this, the circumstances would be very much taken into consideration. Very likely it would be only a nominal punishment. The fatal consequences are not to the man, but to the woman﻿—I mean the second wife.”
+“But she knows nothing about it, sir. Why should she be punished? It’s no doing of hers. She don’t know.”
+“Then, my good girl, you should warn her. Though she knows nothing about it, and is quite innocent, it is upon her chiefly that the consequences will fall. She will not be his wife at all; her children, if she has any, will be illegitimate. She will have no claim upon him, if he should happen to be a bad fellow. In short, if she was married, even as Miss Warrender is going to be tomorrow, by a bishop, Lizzie, it would be simply no marriage at all.”
+Lizzie uttered a wild exclamation, clasping her hands﻿—and said, “Oh, sir, is there anything that a woman that wishes her well could do?”
+“There is only one thing you can do: to warn her before it is too late. Tell her she must break it off if it were at the last moment﻿—if it were at the very altar. She must not be allowed to sacrifice herself in ignorance. I’ll see her myself, if that will do any good.”
+“She’s going to be married tomorrow,” cried Lizzie breathlessly.
+
+===Chinese===
+
+“可我要您告诉我的，”莉齐飞快地接着说，不理会他的打断，“是假如能证明他虽然没见过她、却听到过她的音信，那会不会有分别？”
+“我毫不怀疑，那会有天壤之别。恐怕连你头一句话都靠不住。我不认为七年是一段神圣的期限，足以让第二桩婚姻名正言顺。”
+“我没准说七年，先生。六年或七年。”
+“这无关紧要。推定是，若他长期没有她的音信，她多半已死；可当然，若他听说过她还活着——”
+“可对他已经死了，哦，对他已经死了！”莉齐叫道，“过着可怕的日子，早不是一个他还能碰、还能看第二眼的女人。”
+“恐怕，”牧师摇头说，“虽说他情状堪怜，却无能为力。他该设法离婚——可那是件大事。除此外还有什么在他的权限之内，我不知道。”
+“他会为此受罚吗，先生？”
+“罚他倒在其次。这样的难案，情由会被大大考虑进去。多半只是象征性的惩罚。致命的后果不落在男人身上，而落在女人身上——我是指第二个妻子。”
+“可她对此一无所知，先生。为什么罚她？这不是她的过错。她不知道。”
+“那么，我的好姑娘，你该去警告她。她虽一无所知、全然无辜，后果却主要落在她头上。她根本做不成他的妻子；她若有了孩子，孩子都是私生的。他若碰巧是个坏人，她对他没有半点权利。一句话，哪怕她像沃伦德小姐明天那样，由一位主教主婚，莉齐，那也根本算不得婚姻。”
+莉齐发出一声狂乱的惊呼，双手紧扣——“哦，先生，一个盼她好的女人，还能做什么吗？”
+“你只做一件事：趁还来得及，去警告她。告诉她必须解除婚约，哪怕在最后一刻——哪怕在圣坛前。不能容她蒙在鼓里牺牲自己。若有用处，我亲自去见她。”
+“她明天就要结婚了，”莉齐气喘吁吁地叫道。
+
+===Original===
+
+“Oh, sir, don’t deceive me! there’s not a creature that knows about it, not one﻿—and she the least of all. Oh, Mr. Wilberforce, how could any judge or jury, or anyone, have the heart to punish *her*?”
+“Neither judge nor jury, my poor girl: but the law which says a man must not marry another woman while his first wife is living. There are many even who will not allow of a divorce in any circumstances; but I am not so sure of that. Tell me who this poor girl is, and I will do my best to warn her while there is time.”
+Lizzie rose up and sat down again, in nervous excitement. She made a hall of her handkerchief and pressed it alternately to each of her wet eyes. “Oh, I don’t know what to do. I don’t know what to do!” she cried.
+“If there is anything that can be done tonight,” he said﻿—“Quick, Lizzie, there is no time to lose, for I must leave early tomorrow for Miss Warrender’s marriage.”
+“And there’s not another train leaves tonight,” cried Lizzie; then she made an effort to compose herself, and a curtsy, rising from her seat. “I must do it myself, sir, thank you all the same,” she said, and went away tottering and unsteady in her great trouble: yet only half believing him after all. For how, oh how, ye heavens, could the law punish one that meant no harm and knew no evil? a question which minds more enlightened than that of Lizzie have often asked in vain.
+
+===Chinese===
+
+“哦，先生，别哄我！这件事没有一个人知道，一个也没有——她最不知道。哦，威尔伯福斯先生，哪位法官、哪个陪审团、哪个人，怎么能狠得下心罚*她*？”
+“不是法官也不是陪审团，我可怜的姑娘：是那条法律——头一个妻子还活着，男人不得另娶。有许多人甚至主张任何情形下都不许离婚；不过这一点我不那样确定。告诉我这可怜的姑娘是谁，趁来得及，我尽力去警告她。”
+莉齐站起来，又坐下，神经质的激动里。她把手绢折成一个圈，轮番压在两只湿漉漉的眼睛上。“哦，我不知道该怎么办。我不知道该怎么办！”她叫道。
+“今夜若还有什么事可做，”他说——“快，莉齐，一分钟也不能耽搁，我明天一早就要动身去沃伦德小姐的婚礼。”
+“今晚也没有别的火车了，”莉齐叫道；随后她竭力定住神，行了个屈膝礼，从座位上起身。“只能我自己去了，先生，还是谢谢您，”她说着走了，踉踉跄跄，在大大的愁苦里站不稳：可说到底，她只信了他一半。因为，哦苍天，法律怎能惩罚一个不存坏心、不识邪恶的人呢？——这个问题，比莉齐的头脑开明得多的头脑们，也常常问而无果。
+
+## XLIII / XLIII / 第四十三章
+===Original===
+
+Lizzie had a tiresome argument with her grandmother that night, who could not understand why she should be so bent on going into Highcombe by the first train. To see Miss Chatty married, that was reasonable enough; but Miss Chatty would not be married till eleven at the earliest, perhaps later. Mrs. Bagley knew that gentlefolks ran it almost too late, as late as was possible, which was the fashion, or else because they didn’t like to get up so early as poor folks﻿—and why should Lizzie start by the seven o’clock train? But Lizzie was determined and got her way, declaring that she would stay up all night and do her work before she started sooner than not go. It would not have mattered much had she done so, for there was no sleep for Lizzie that night. She had not any certainty of being right to support her in what she was going to do. She thought of disturbing all the wedding preparations, stopping the bride with her veil on and the orange blossoms in her hair, and all the guests assembled﻿—for what? because of﻿—one who made no claim, who would never make any claim, who had not been heard of for more than six years. That was the flaw which disturbed Lizzie. It was not quite out seven years. Had that mystic period been accomplished she felt that she could have left Chatty to the protection of God. But at the outside it was only six and a half, and he *had* heard of her through Lizzie herself﻿—though she inwardly resolved that no inducement on earth would make her appear before judge and jury to tell that. No! she would rather fly than tell it. And then her mind came back to the picture of the bride in her glistening white silk or satin, with the veil over her head, and the orange blossoms﻿—to stop all that, to turn away the carriages from the door, and set herself up as knowing better than a gentleman like Mr. Cavendish, and perhaps making a fool of herself, and not being believed or listened to after all!
+These thoughts tormented Lizzie all through the night: she got up very early, while it was still dark, and lighted the fire, and put everything straight for her grandmother, and made herself a cup of tea, which she needed much to settle her agitated nerves. Old Mrs. Bagley got up, too, disturbed by the sound of someone stirring, not without grumbling at being awoke so early. Lizzie came and kissed her before she went away. “Oh, Granny, say God bless you!”
+
+===Chinese===
+
+当夜莉齐同祖母费了一场口舌，老太太怎么也不明白，她为什么非得坐头班火车上海库姆去。去看查蒂小姐出嫁，这说得过去；可查蒂小姐最早也要到十一点才行礼，兴许更晚。巴格利太太知道，上等人办事总拖到不能再晚——那是时髦，再不就是他们不肯像穷人家那样早起——莉齐为什么要搭七点钟的车走？可莉齐心意已决，终于如愿，扬言不叫她去，她宁可整夜不睡，先把活计赶出来。其实她真这样做倒也无甚要紧，因为那一夜莉齐本就无眠。她要做的事，并没有什么把握给她撑腰。她想到要搅乱婚礼的全部筹备，拦住戴了头纱、发间簪着香橙花的新娘，和济济一堂的宾客——为了什么呢？为了——一个不主张权利、永远不会主张权利、六七年杳无音信的人。这正是搅扰莉齐的那个破绽。七年还未满。倘若那段神秘的期限已经圆满，她觉得自己原可以把查蒂托付给上帝保佑。可满打满算只有六年半，况且他*确曾*通过她莉齐本人得到过她的音信——虽然她心里打定主意，天大的好处也不能让她站到法官和陪审团面前去说这个。不！她宁可逃走也不说。随后她的心思又回到那幅新娘的图景上：亮闪闪的白绸或白缎，头上罩着面纱，簪着香橙花——去阻止这一切，叫马车从门口退回去，自命比卡文迪什先生那样的绅士还高明，说不定到头来出尽洋相，人家根本不信她、根本不理她！
+这些念头折磨了莉齐一整夜：天还黑着她就起了床，生上火，替祖母把一切归置停当，又给自己沏了一杯茶——她那激荡的神经正很需要它来定一定。巴格利老太太听见有人走动，也起来了，被吵醒得这样早，少不了嘟囔几句。莉齐临走前去吻了她。“哦，奶奶，说一声上帝保佑你！”
+
+===Original===
+
+she cried; “for I’m all shaking and trembling, and I don’t know what may come to me today.” “Lord bless the child!” said Mrs. Bagley, “what’s a-coming to her? A body would think as it’s you as is going to be married today; but God bless you’s easy said, and meant from the ’art, and never comes amiss; and God bless Miss Chatty too, the dear, and give her a happy weddin’ and a happy life.” Lizzie felt that she could not say Amen. It seemed to choke her, when she tried to utter that word, for it was little happiness poor Miss Chatty would have, if she did what she was going to do. She hurried to the station, which was a long walk in the fresh morning, feeling the air chill and sharp. It was a long way to the station, and then the railway made a round, so that an active person would have found it almost as quick to walk straight to Highcombe, and it was between eight and nine when Lizzie at last found herself before the door of Mrs. Warrender’s house. She thought it looked wonderfully quiet for the morning of a wedding, the shutters still closed over the drawing-room windows. But it would be vain to attempt to describe her dismay when she heard the explanation of this tranquillity. Not here, but in London! Didn’t she know? the housemaid said, who was a girl from Underwood. She thought everybody had known. And Lizzie had the sickening consciousness that had she inquired a little more closely she might have discovered for herself, and saved herself this trouble. She was taken in by the sympathising housemaid to have a second cup of tea at least, if not breakfast, and to hear all about the preparations and the dresses, which Betsey, though sadly disappointed to miss the glories of the wedding, had yet seen, and could describe. And there was not a train to London till nearly ten. She asked herself in her dismay whether it was worth going then, whether perhaps it were not Providence that had stopped her; but then, with a returning obstinacy of purpose, determined that she would not be beaten, that whatever hindered she would not be kept back.
+She got to London just at the hour when the wedding party were to leave for church, and found them gone when she arrived at the house. Lizzie’s habits did not consist with taking cabs. She had toiled along from the station, hot and weary, on foot.
+
+===Chinese===
+
+她叫道；“因为我浑身发抖、直打颤，不知道今天会有什么落到我头上。”“主保佑这孩子！”巴格利太太说，“会有什么落到她头上？人家还当今天要出嫁的是你呢；不过『上帝保佑你』说着容易，是打心眼里说出来的，永远不会落空；也求上帝保佑查蒂小姐，那亲爱的人儿，赐她一场欢喜婚礼、一辈子欢喜日子。”莉齐觉得自己说不出“阿门”来。她试着要说出那个字，却像被哽住了，因为倘若她干出她要去干的事，可怜的查蒂小姐就没什么幸福可言了。她匆匆赶往车站，在清晨的新鲜空气里走了长长一程，只觉寒气凛冽扎人。到车站路途遥远，铁路又绕个弯子，腿脚利落的人径直走去海库姆，功夫也相差无几；莉齐终于站到沃伦德太太家门前时，已是八点到九点之间了。她心想，逢着婚礼的早晨，这宅子竟出奇地安静，客厅窗上的百叶窗还关着。可是等她听到这份安宁的缘故，她的懊丧便不是言语所能描摹的了。不在这儿办，在伦敦！您不知道吗？那女仆说——她是个安德伍德来的姑娘。她原以为人人都知道了。莉齐心里泛起一阵叫人发呕的自知：当初若多问上一句，她自己本可打听出来，省去这一场奔波。那好心相待的女仆把她让进屋去，请她再喝一杯茶——早点就更不必说——听她絮絮讲那些筹备和衣裳：这些东西贝特西虽因错过了婚礼的盛况而大为懊丧，却是亲眼见过，能一样样描摹的。而开往伦敦的火车将近十点才有一班。她在懊丧中自问，那时还值不值得去，拦住她的会不会正是天意；可随即一股回头的执拗又起，她打定主意不认输，无论什么作梗，也休想把她拦住。
+她到达伦敦时，正当迎亲一行人要动身去教堂的时辰；赶到宅子，人已经走了。按莉齐素日的做派，是从不坐出租马车的。她从车站一路徒步挪来，又热又乏。
+
+===Original===
+
+“If you want to catch them up you had better take an ’ansom,” said one of the white-neckclothed men who were busy preparing the wedding breakfast. Lizzie scarcely knew what a hansom was; but she submitted to be put into one, and to get with much difficulty a shilling out of her purse to pay it. The sudden whirl, the jar and noise, the difficult getting out and in, the struggle to pursue that shilling into a corner of her purse among the pennies and sixpences, aided in confusing her brain utterly. She rushed up the steps of the church, which were crowded with idlers, not knowing what she did. The organ was pealing through the place, making a little storm of sound under the gallery, as she rushed in desperate, meeting the fine procession, the bride in all that glory which Lizzie had dreamt of, which she had been so reluctant to spoil; her white dress rustling over the red cloth that had been laid down in the aisle, her white veil flowing over her modest countenance, her arm in that of her bridegroom; all whiteness, peace, and sweet emotion, joy touched with trembling and a thousand soft regrets. Chatty came along slowly, her soft eyes cast down, her soul floating in that ecstasy which is full of awe and solemn thoughts. Dick’s eyes were upon her, and the eyes of all, but hers saw nothing save the wonderful event that had come to pass, the boundary between the old and the new upon which she stood. And Lizzie had forgotten everything that could be called reason or coherence in her thoughts. She forgot her doubts, her scruples, her sense of the misery she might make, her uncertainty as to whether it might be needful at all. At this moment of bewildering excitement she had but one idea. She fell down upon her knees before them in the aisle, and caught at Chatty’s white dress and the folds of her floating veil. “Oh, Miss Chatty, stop, stop, leave go of his arm: for he is married already, and his wife is living.” She lifted her eyes, and there appeared round her a floating sea of horror-stricken faces, faces that she knew in the foreground, and floating farther off, as if in the air, in the distance, one she knew still better. Lizzie gave a shriek which rang through the church. “His wife is living, and she is **here**.”
+
+===Chinese===
+
+“你要赶上他们，顶好打一辆双轮车，”一个系白领结的汉子说——他们正忙着操办喜宴。莉齐几乎不知道双轮车是什么东西；可她由着人把她塞进一辆，又费了好大的劲，从钱包里摸出一先令来付车钱。那猛然的一旋，颠簸与喧嚣，上上下下的艰难，还有把那一先令从一堆便士和六便士中间、从钱包的角落里抠出来的那场奋战——一齐把她本已纷乱的脑子搅得稀烂。她冲上教堂的台阶——台阶上挤满了看热闹的闲人——自己也不知道自己在做什么。风琴的鸣响正激荡全堂，在楼廊底下掀起一阵小小的声浪风暴；她不顾一切地冲进去，正迎上华美的行列，迎上那位浑身荣光的新娘——那正是莉齐梦中所见的荣光，她一直那样不忍去毁掉的荣光；她的白裙在走道里铺就的红毯上窸窣作响，白面纱垂覆着她温婉的脸，手臂挽着新郎的手臂；一身的洁白、安宁与甜蜜的激动，欢喜里带着颤栗，带着千般温柔的怅惘。查蒂缓缓走来，柔和的眼睛低垂着，她的灵魂漂浮在那充满敬畏与庄严之念的狂喜里。迪克的眼睛望着她，所有人的眼睛都望着她，可她的眼睛里只有那桩已然降临的奇迹，只有她此刻正站在上面的、旧生活与新生活之间的界线。而莉齐这时已把一切可以称为理智或条理的东西忘了个干净。她忘了自己的疑虑，忘了顾忌，忘了她可能造成的祸殃，忘了这一切究竟是否必要、她本就没有把握。在这目眩神迷的一刻，她只剩下一个念头。她在走道里当着他们的面扑通跪倒，一把抓住查蒂的白裙和那飘拂的面纱的褶裥。“哦，查蒂小姐，停下，停下，放开他的手臂：因为他已经结过婚了，他的妻子还活着。”她抬起眼睛，四周浮起一圈惊骇脸孔的海洋——近处是她认得的那些脸，再远些，仿佛浮在半空、浮在天边，是一张她认得更清楚的脸。莉齐发出一声尖叫，响彻整座教堂。“他的妻子还活着，而且她**就在这里**。”
+
+## XLIV / 第四十四章
+===Original===
+
+The wedding morning had been confusing and full of many occupations, as wedding mornings always are. Chatty, left in the quiet of her room, had received innumerable little visits: from her mother, who came and came again, with a cheerful front, but her heart very low, merely to look at her, to give her a kiss in passing, to make sure that she was still there: and from Minnie, very busy, wanting to have a finger in everything, to alter her dress at the last moment, and the way in which her veil was put on. “For it is quite different from mine,” Minnie cried, “and it stands to reason that there cannot be *two* ways of putting on a veil.” Then there would come a young sister of Dick’s, very shy, very anxious to make friends, admiring Chatty and her orange blossoms, with that sense of probable future occurrences in her own life of the same description which makes sympathy so warm. Then Mrs. Wilberforce, who though disapproving much of the wedding in London, was yet mollified by her husband’s share in it, and association with the bishop; and Lady Markland, who gave the bride a kiss of tender sympathy and said nothing to her, which Chatty felt to be the kindest of all. Minnie, on the other hand, had a great inclination from the depths of her own experience to give her sister advice. “You must remember, Chatty, that a man is not just like one of us. When you are travelling you must be sure to recollect that﻿—they can’t do with a bun or a cup of coffee or that sort of thing, they must always have something substantial to eat. You see they take so much more out of themselves than we do. And they like you to be ready to the minute, though you have often got to wait for them﻿—and﻿—”
+“But, dear Minnie, men are not all alike,” said Mrs. Wilberforce, “no more than women are. Don’t you think you had better leave her to find out for herself? She will learn soon enough,” she added with a sigh, softly shaking her head, as though the experience could not but be melancholy when it came; “men, like everything else, are changing every day. The chivalry one used to meet with is quite gone﻿—but what can you expect in these times?”
+“I don’t like this puffing at all,” said Minnie; “if I were you, I would have it taken off. Oh, I am not at all of your opinion about the times. We are Liberal on both sides.
+
+===Chinese===
+
+婚礼的早晨总是乱哄哄的，满是种种忙乱，这个早晨也不例外。查蒂独自留在安静的房间里，接待了无数次小小的探视：母亲来了一趟又一趟，面上带着欢喜，心里却低沉得很，只为看看她，路过时亲她一亲，确认她还在那里；明妮也忙个不停，什么事都想插一手，临了还要改她的裙子，还要改面纱的戴法。“因为这跟我的戴法完全两样，”明妮嚷道，“道理明摆着，戴面纱不可能有*两种*戴法。”接着来的是迪克的一个小妹妹，十分害羞，又一心想结交，赞叹着查蒂和她的香橙花，心里怀着将来自己一生多半也会有同样经历的预感——正是这种预感，使同情格外温热。再后来是威尔伯福斯太太，她虽很不赞成把婚礼办在伦敦，却因丈夫在这件事里有一份、又同主教有往来，气也平了些；还有马克兰夫人，她给了新娘一个满怀温柔怜惜的吻，对她一言不发——查蒂觉得这是最贴心的。明妮呢，则有一股强烈的意愿，要从自身经验的深处给妹妹一番忠告。“你必须记住，查蒂，男人跟咱们女人不完全一样。出门旅行的时候千万要记着——一个甜面包、一杯咖啡什么的对付不过去，他们总得有些扎实的东西吃。你要知道，他们耗掉的力气比咱们多得多。还有，他们喜欢你一分钟不差地准备停当，可你却常常得等他们——还有——”“不过，亲爱的明妮，男人也不见得个个相同，”威尔伯福斯太太说，“正如女人也不个个相同。你看，让她自己去体会岂不更好？她很快就会明白的。”她叹口气补上一句，轻轻摇着头，仿佛那经验到来时注定免不了辛酸；“男人同一切事物一样，天天都在变。从前常能遇到的那种骑士风度已荡然无存——可这年头，你还能指望什么呢？”“我一点儿也不喜欢这个蓬蓬的，”明妮说，“我要是你，就叫人把它拆了。哦，时世如何，我全然不同意你的看法。我们娘家婆家两边都是自由党。
+
+===Original===
+
+The Thynnes have always gone in for progress and advancement; and when you think how much everything has improved﻿—”
+“If you call it improvement!” said Mrs. Wilberforce with something like a groan; but whether this was in reference to things in general, or to the removal of the tulle puffing over which Minnie was holding her hand, it would be difficult to say.
+And thus the morning went by. Chatty took it all very sweetly, responding with smiles to everyone, feeling the hours pass like a dream until it was time to go into the dream chariot, and be carried away to the fulfilment of the dream. In the large, dull, London drawing-room below, meanwhile, guests were assembling, guests in rustling garments of many-coloured silk, with bonnets which were enough to drive any ordinary mortal out of her senses, a little tulle tossed up with flowers or feathers into the most perfect little crown for a fair head, a little velvet with nodding plumes that made the wearer at once into a duchess. The duchess herself was present, but she was dowdy, as duchesses have a right to be. And then the arrivals, the carriages that came gleaming up, the horses that pranced and curved their beautiful necks, as highbred as the ladies! Geoff, who had come with his mother, posted himself at one of the windows inside the filmy white curtains to watch the people coming. He suddenly called out “mother” when it was almost time to start, and the brougham was already waiting at the door for the bridegroom. Lady Markland was standing close by the window talking to Dick, who, as bridegrooms often are, was agitated and required support and encouragement. “What is it, Geoff?” she asked in the midst of what she was saying, without turning from her companion.
+“Oh, look here. I say, there is the lady that was at the big house at Underwood, the lady that picked me up the day I ran away﻿—the one that was at the Elms. Look, mamma. Ah, you’re just too late,” cried Geoff, “you are always too late. She’s gone now.”
+It was Dick and not Lady Markland who came forward to the window. “The lady who was at the Elms?” he said, and Geoff, looking up, saw a face that was like ashes looking not at him, but out of the window, with wide staring eyes.
+“Look there﻿—just going away﻿—in a big veil﻿—don’t you see her? but I saw her face quite plain﻿—the same lady that took me up beside her on the big tall phaeton.
+
+===Chinese===
+
+桑恩家（Thynnes）向来讲进步、讲进取；再想想如今样样都改进了多少——“”“这也叫改进！”威尔伯福斯太太说，声音近乎呻吟；不过这话是慨叹世道呢，还是心疼明妮抬手正要摘的那团薄纱蓬饰，可就难说了。一个早晨就这样过去了。查蒂温顺地领受着这一切，对人人报以微笑，只觉时辰如梦一般流过，直到该登上那梦中之车、被载去圆梦的时刻。与此同时，楼下伦敦那间宽大而阴暗的客厅里，宾客正渐渐聚齐——宾客们穿着窸窣作响的各色绸衣，帽子更是精巧得能把任何一个寻常妇人看得神魂颠倒：一点薄纱，缀上花朵或羽毛，耸成一顶绝妙的小冠冕，正好配一颗秀美的头颅；一点天鹅绒，插上颤巍巍的翎毛，戴上的人立时便成了公爵夫人。那位公爵夫人本人也到了，不过她穿得寒素——公爵夫人自有寒素的特权。随后是一拨拨的来客，一辆辆马车粲然驶近，马儿腾跃着弯出优美的颈项，同那些夫人们一样出身高贵！杰夫是跟母亲同来的，他占住一扇窗子，隔着轻纱般的白窗帘，瞧着人们到来。快要动身的时候——新郎的轿式马车已在门口候着——他忽然喊了一声“妈妈”。马克兰夫人正站在窗边同迪克说话；新郎们大都是这样心绪不宁、需要人扶持打气的，迪克也不例外。“什么事，杰夫？”她话说到一半，头也不回地问。“哦，你瞧。我说呀，那儿那位太太，就是住在安德伍德大宅里的那位，就是我逃跑那天把我捎上的那位——住在埃尔姆斯（the Elms）的那位。瞧啊，妈妈。啊，你又是慢了一步，”杰夫嚷道，“你老是慢一步。这会儿她走了。”快步走到窗前的，是迪克，不是马克兰夫人。“住在埃尔姆斯的那位太太？”他说。杰夫抬起头，看见一张死灰般的脸，一双瞪大的眼睛望着窗外，不是望着他。“瞧那儿——正走呢——蒙着大面纱——你没看见吗？可我把她的脸看得清清楚楚——就是让我挨着她、坐上那辆高大四轮马车的同一位太太。我不大喜欢她，”孩子低声补了一句。
+
+===Original===
+
+I did not like her much,” the boy added in an undertone.
+“I think”﻿—in a still lower voice, almost a whisper﻿—“you are mistaken, Geoff; that lady is dead.”
+“I saw her all the same,” said the boy.
+And here some of the jocular persons who make weddings more dreadful than they need to be came forward and touched Dick on the arm. “Come along, old fellow,” he said; “no skulking, it’s too late to draw back. The bridegroom’s carriage stops the way.”
+There are resolute people in the world, who can look as they please, who can receive a mortal blow, and smile all the time, or worse, look gravely self-possessed, as if nothing had ever happened to them, or could happen to the end of time. Dick Cavendish was not of this heroic kind, but yet he managed to make himself look as a bridegroom ought, as he went through the little crowd and made his way downstairs. He said to himself it was not possible; had not her death been certified beyond doubt, had not Saunders attended the funeral and brought that photograph and the poor little ring? Was the certainty of all these facts to be shaken by the random recollection of a foolish child; or a chance resemblance which that child might imagine in a passerby? He said to himself that there could be no greater folly than to pay any attention to such a piece of absurdity. But as he went out, and all the way along as he drove, hearing without paying any attention to the occasional remarks of his best man, who was with him, his eyes were searching among the wayfarers, the little crowd round the door, the other little crowd round the church. Just as he stepped inside the portico, turning round for a last look, he saw something approaching in a hansom﻿—something rather than someone, a gray veil covering an unseen face. Was it some woman peacefully going about her own business, or was it﻿—? He went in, feeling the faces in the church turn round to look at him, wondering if his face was like the face of a man who was going to marry Chatty, or of one who was standing by the side of a grave? When he got up to the altar and took his place to wait for his bride there was a moment of silence, during which no intrusive fool could talk to him.
+
+===Chinese===
+
+“我想”——声音压得更低，几乎是耳语——“你认错了，杰夫；那位太太已经死了。”“反正我看见她了。”孩子说。这时，几个爱打趣的人——正是这种人把婚礼搅得比原本更吓人——走上前来，拍了拍迪克的手臂。“来吧，老伙计，”那人说，“别想溜，要回头也来不及了。新郎的车挡着道呢。”世上自有意志坚强的人，想是什么脸色就是什么脸色，遭到致命一击还能始终微笑，或者更厉害——还能神色俨然、镇定自若，仿佛从来不曾、也永远不会有任何事情落到他们头上。迪克·卡文迪什并非这种英雄气概的人，可他穿过小小的人群、走下楼去时，也还竭力摆出一副新郎该有的模样。他对自己说，这是不可能的；她的死不是已经确凿无疑地证明了吗？桑德斯（Saunders）不是去参加了葬礼，带回了那张照片和那枚可怜的小戒指吗？难道这一切铁定的事实，要被一个傻孩子随口一说的回忆动摇？或被那孩子也许在某个过路人身上想当然认出的偶然相像动摇？他对自己说，把这种荒唐话当回事，天下再没有比这更蠢的了。可是出门之后，一路乘车而去，随行的男傧相时不时说上句话，他听了全不入心，一双眼睛却只顾在行人中间、在大门四周那一小簇人中间、在教堂四周那一小簇人中间搜索。正当他跨进柱廊、回头望最后一眼时，他看见一辆双轮马车里有什么东西正在逼近——是“什么”而不是“谁”，一幅灰色面纱罩着一张看不见的脸。那是个安然去办自己事情的女人，还是——？他走进去，觉出教堂里一张张脸都回过头来望他，心里嘀咕：自己的脸，像不像一个就要迎娶查蒂的人的脸，还是像一个正站在墓穴旁的人的脸？他走到圣坛前，站在自己的位置上等候新娘，这时有一阵短暂的静默，没有一个不知趣的蠢人能来同他搭话。
+
+===Original===
+
+And in the quiet he stood and closed his eyes and felt himself﻿—oh, not here at the altar, waiting for Chatty in her orange flowers, but by the side of the dark pit into which the coffin was descending, straining his eyes to see through the lid if indeed the other was there. But then again, with an effort, he shook his miserable nightmare off. It was not possible he could be deceived. What motive could anyone have to deceive him? Saunders had seen her buried, and had brought the photograph and that ring. The ring was conclusive; unless a horrible trick had been played upon him there was no room for doubt, and to whose interest could it be to play him a trick of this dreadful kind?
+And then came the little rustle and thrill of the arriving train. And something white came up, a succession of whitenesses streaming one after the other, with no sound but the delicate rustle, that soft touch upon the air that might almost have been wings. They stood together, both but half conscious of what was going on round them: Chatty, sweetly wrapped in a maze of soft-coming fancies of wonder and pleasure and awe and regret; while he, touched to the heart by her presence, yet only half conscious of it, went through the whole in a kind of trance, mingling the words spoken with interlinings of unspeakable dumb reasonings, self-assurances, self-exhortations. Nobody knew anything about all this. The ceremony went on, just as such ceremonies go on every day in the year. The priest said the words and paused while they were repeated; by one voice firmly and strongly, by the other low and unassured, yet clear. And then there was the flutter of tension relieved, the gathering round of the little crowd, the little procession to the vestry, where everything was signed, the kissings and good wishes. Dick had no mother, but his elder sister was there, who kissed him in her place, and his younger sister, who was a bridesmaid, and hung about Chatty with all a girl’s enthusiasm. What could be more simple, more natural and true? There was no shadow there of any dread, but everything happy, honest, pure. He recovered his soul a little in the midst of that group; though when Geoff with his little sharp face, in which there always seemed more knowledge than belonged to his age, caught his eye, a slight shiver ran over him.
+
+===Chinese===
+
+在这静默中他站在那里，闭上眼睛，觉出自己——哦，不是在这里的圣坛前，等候着戴香橙花的查蒂，而是站在那口黑沉沉的墓穴旁，棺木正缓缓下降，他竭力眯起眼，想透过棺盖看清里面那个人是否真的在那儿。随即他又挣扎着，把那可怕的梦魇抖落。他不可能受骗。谁会有骗他的动机呢？桑德斯亲眼见她下葬，带回了照片和那枚戒指。那戒指是铁证；除非有人对他使了骇人的毒计，否则没有怀疑的余地——而谁会存心对他使这样可怕的毒计呢？随后而来的是一阵窸窣与悸动，仿佛列车到站。两人并肩站在一起，对身边进行的一切都只剩半知觉：查蒂甜美地沉浸在一团轻柔浮现的遐想里，惊异、欢喜、敬畏与怅惘交织其间；而他，被她近在身旁的存在深深触动，却又只半觉着它，整个人如在恍惚中走完这套仪节，口中念诵的言语，与字里行间无法言说的无声推理、自证、自励，混作了一处。这一切没有人知道分毫。仪式照常进行，正如一年到头这类仪式天天照常进行一样。牧师诵读经文，停下来让他们跟念；一个声音坚定有力，另一个声音低微而不自信，却清晰。然后是紧张松弛下来的一阵骚动，小小的人群围拢过来，一小队人往法衣室去，在那里一一签了字，接着是亲吻与道贺。迪克没有母亲，他的姐姐代母亲吻了他；还有他的妹妹，她是女傧相，怀着少女全部的热忱依偎着查蒂。还有什么比这更简单、更自然、更真挚的呢？那里没有一丝恐惧的阴影，只有欢乐、坦诚、纯洁。在那群人中间，他的魂魄稍稍归了位；只是当杰夫——那张尖尖的小脸上仿佛总带着超出年龄的心智——与他目光相接时，他不由得微微打了个寒噤。
+
+===Original===
+
+He felt as if Geoff knew all about it; and might, for anything he could tell, have some horrible secret to bring forth.
+And then they set out again, the husband with his wife on his arm, to go away. The touch of Chatty’s hand on his arm seemed to restore his confidence. She was his, in spite of all that Fate could do﻿—in spite of everything, he thought. They walked together, he feeling more and more the pride and triumph of the moment, she moving softly, still in her dream, yet beginning too to feel the reality, past the altar where they had knelt a little while before, going down the aisle, facing the spectators who still lingered well pleased to see the bride. And then in a moment the blow fell. Someone seemed to rise up before them, out of the ground, out of the vacancy, forming before his horror-stricken eyes. And then there rose that cry which everybody could hear﻿—which paralysed the bridal procession and brought the clergyman startled out of the vestry, and thrilled the careless lookers-on. “He has a wife living. She is living, and she is here!” Had he heard these words before in a dream? Had he known all along that he would hear them, ringing in his ears on his wedding day? “His wife is living﻿—and she is here!”
+“What is it? what is it?” cried the wedding guests, crowding upon each other, those who were nearest at least, while those at the end of the procession paused with the smile on their lips to stare and wonder at the sudden disturbance. Chatty was the most self-possessed of all. She said softly: “Lizzie, Lizzie! Something has happened to her,” and put out her disengaged hand in its white glove to raise her from her knees.
+“Miss Chatty, it’s you that something has happened to﻿—Oh stop, oh stop! there she is! Don’t﻿—don’t let Miss Chatty go away with him, don’t let her go away with him!” Lizzie cried.
+“The woman is mad!” said someone behind. And so it might have been thought; when suddenly those immediately following who had closed up behind Chatty heard the bridegroom’s voice, extremely agitated, yet with a nervous firmness, say audibly: “It is not true. Lizzie, the woman you speak of is dead. I know for certain that she is dead.”
+“Look there!” the intruder cried.
+
+===Chinese===
+
+他觉得仿佛杰夫什么都知道；而且说不定——他无从断言——正握着什么骇人的秘密要抖出来。随后他们又启程了，丈夫挽着他的妻子，要走了。查蒂的手搭上他的手臂，那一点触感似乎又唤回了他的信心。任凭命运怎样作祟，她是他的了——任凭一切，他想。两人并肩而行，他越来越觉出此刻的荣耀与得意，她则款款移步，仍在梦中，却也渐渐感到了真实；走过方才两人跪过的圣坛，沿走道而下，迎着那些仍在流连、乐得瞻望新娘的观礼人。转瞬间，打击落下来了。仿佛有什么人从地底、从虚空里，在他们面前蓦地立起，在他惊骇的双眼前渐渐成形。接着响起了那声人人都听见的喊叫——它使迎亲的行列僵住，惊得牧师从法衣室里抢出来，令漫不经心的旁观者们浑身一震。“他有一个活着的妻子。她活着，她就在这里！”这些话他可曾在梦里听过？他可曾一直就知道自己会在婚礼这一天听见它们在耳边轰响？“他的妻子活着——她就在这里！”“怎么了？怎么了？”宾客们嚷着，至少近处的人挤作一团；行列末尾的人则唇边含笑驻足，对这突如其来的变故瞪眼诧异。查蒂倒是众人中最镇定的。她轻声说：“莉齐，莉齐！她出什么事了。”一面伸出闲着的那只戴白手套的手，要把她从膝上扶起来。“查蒂小姐，出事的是您哪——哦停下，哦停下！她在那儿呢！别——别让查蒂小姐跟他走，别让她跟他走！”莉齐喊道。“这女人疯了！”后面有人说。想必人人都会这样想；不料紧随查蒂身后围拢上来的人，忽然听见新郎的声音——极度激动，却带着一种神经质的坚定——清晰地响起：“这不是真的。莉齐，你说的那个女人死了。我确切知道她死了。”“看那儿！”闯来的人喊道。
+
+===Original===
+
+And he turned round in the sight of them all, the bride half turning too with the voluntary impulse, and saw behind the sea of anxious wondering faces another, which seemed to float in a mist of horror, from under the half-lifted cloud of a gray veil. He saw this face; and the rest of the wedding guests saw his, blanched with dread and misery, and knew everyone that the marriage was stopped, and Chatty no wife, and he a dishonoured man.
+Her eyes had followed his, she had not looked at him, but still held his arm, giving him a support he was incapable of giving her. The face in the background was not unknown to Chatty. She remembered it well, and with what a compunction of pity she had looked at it when she met that poor creature on the road at home, and wanted in her heart to take the lost one to her mother. She did not understand at all what was going on about her, nor what Mrs. Warrender meant, who came closely up behind, and took hold of her arm, detaching her from Dick. “Chatty, let us get home, my darling. Come, come with me. Theo will take us home,” the mother said.
+Then Chatty, turning round wondering, saw her bridegroom’s face. She looking at him earnestly for the moment, holding his arm tighter, and then said with a strange, troubled, yet clear voice: “Dick﻿—what does it mean? Dick!”
+“Come home, come home, my dearest,” cried Mrs. Warrender, trying to separate them.
+“Come back to the vestry, Cavendish,” cried Theo with threatening tones; and then arose a loud murmur of other suggestions, a tumult most unusual, horrifying, yet exciting to the spectators who closed around. The clergyman came out still in his surplice, hurrying towards the spot “Whatever the interruption is,” he said, “don’t stay there, for Heaven’s sake. Come back if you will, or go home, but don’t let us have a disturbance in the church.”
+“Chatty, go with my mother. For God’s sake, Frances, get them all away.”
+“I will not leave Dick,” said Chatty in her soft voice, “until I know what it is.” She who was so yielding and so simple, she turned round with her own impulse the unhappy young man whose arm she held, and who seemed for the moment incapable of any action of his own, and led him back towards the place from which they had come. The horror had not penetrated sufficiently into Chatty’s mind to do more than pale a little the soft colour in her face.
+
+===Chinese===
+
+他当着众人的面转过身去，新娘也身不由己地随着半转过来，只见在那一海洋般惊疑焦虑的脸后面，还有另一张脸，仿佛浮在一团恐怖的雾气里，从半掀起的灰色面纱的云翳下露出来。他看见了这张脸；其余宾客也看见了他的脸，惨白，写满恐惧与凄惨，人人都明白了：婚事断了，查蒂成不了妻子，而他也成了一个蒙羞的人。她的目光追随着他的目光；她没有看他，却仍挽着他的手臂，给他一份他自己反倒给不了她的支撑。远处那张脸，查蒂并非不认识。她记得清清楚楚——在家乡的路上遇见那可怜人的那天，她是怀着怎样怜惜的痛楚望着它的，心里还想着要把那迷途的人带回母亲身边。她全然不明白身边正在发生什么，也不明白沃伦德太太是什么意思——她紧贴着从后面上来，抓住她的手臂，把她从迪克身边拉开。“查蒂，咱们回家去，亲爱的。来，跟我来。西奥会送我们回家。”母亲说。查蒂诧异地回过头，看见了新郎的脸。她此刻恳切地望着他，把他手臂挽得更紧，然后用一种异样、惶乱却清晰的声音说：“迪克——这是什么意思？迪克！”“回家去，回家去，我最亲爱的。”沃伦德太太喊着，竭力要把两人分开。“回法衣室去，卡文迪什。”西奥声色俱厉地喊道；接着响起七嘴八舌的高声喧哗，一场极不寻常的骚乱——骇人，却又让围拢来的旁观者们心头发热。牧师还穿着白色法衣就赶了出来，匆匆走向出事地点。“不管出了什么乱子，”他说，“看在老天的份上，别站在那里。愿意的话就回来，不然就回家去，只是别让教堂里闹起来。”“查蒂，跟我母亲去吧。看在上帝份上，弗朗西丝（Frances），把她们都带走。”“我不离开迪克，”查蒂柔声说，“除非我弄明白这是怎么回事。”这个素来温顺、素来单纯的人，凭着自己的意思转过身，领着那个她挽着的、此刻仿佛全然不会自主行动的不幸青年，往他们方才来的地方走去。那份恐怖还没有深透进查蒂的心里，只不过让她脸上柔和的红润微微褪了些颜色。
+
+===Original===
+
+She had grown very serious, looking straight before her, taking no notice of anything. They all followed like so many sheep in her train, the ladies crowding together, Dick’s sister at his other hand, Mrs. Warrender close behind, Lizzie carried along with them, now crying bitterly and wringing her hands, utterly cowed by finding herself in the midst of this perfumed and rustling crowd, amid which her flushed and tear-stained face and humble dress showed to such strange disadvantage. Unnoticed by the rest, Geoff, who had wriggled out of the mass, pursued down the farther aisle a hurrying flying figure and stopped her, holding her fast.
+In the vestry Chatty began to fail a little. She relinquished Dick’s arm, and stood trembling, supporting herself by the table. “I want him,” she said, faltering a little, “mamma, to tell me﻿—what it means. There is something﻿—to find out. Dick,” with a tremulous smile, “you have concealed something. It is not that I don’t trust you﻿—but tell me”﻿—Then, still smiling, she murmured, “Lizzie﻿—and that﻿—that poor﻿—girl.”
+Dick had collected himself “My darling,” he said, “I have done wrong. I have concealed what you ought to have known. Warrender, stop before you speak. I married when I was a boy. I declare upon my soul that I had every assurance the woman was dead. My clerk saw her buried, he brought me the certificate, and her portrait, and her ring. I had no reason, no reason at all, to doubt, I have no reason now,” he said, with a sudden recovery of courage, “except what this girl says﻿—who has no way of knowing, while my information is sure. It is sure﻿—quite sure. Chatty! can you think I would have brought you here to﻿—to﻿—The woman is dead.”
+“Mr. Cavendish!” cried Lizzie loudly. “You saw her﻿—as well as I.”
+He looked at her for a moment, his face grew once more gray as ashes, he trembled where he stood. “It must have been﻿—an illusion,” he said.
+Here Warrender caught Lizzie somewhat roughly by the arm. “If this woman is here, find her,” he cried peremptorily, pushing her to the door before him. The church was still full of excited spectators whom the vergers were endeavouring to get rid of. In the aisle stood Geoff with someone veiled and muffled to the eyes. The boy was standing in front of her, like a little dog who has been set to watch. She could not move a step without a movement on his part.
+
+===Chinese===
+
+她变得十分严肃，目视前方，对一切都置若罔闻。众人如一群绵羊跟在她身后：夫人们挤作一团，迪克的姐姐扶着他另一只手，沃伦德太太紧随其后，莉齐也被裹挟着一路走来，这会儿正痛哭着、绞着手，发觉自己夹在这一片熏香与绸缣窸窣的人群中间，吓得全没了主张；她那涨红的、泪痕纵横的脸和寒素的衣裳，在这人群里显得那样格格不入。别人都没有留意，杰夫早已从人堆里钻了出去，顺着那边的走道追赶一个匆匆奔逃的身影，把她拦住，紧紧拽住不放。到了法衣室，查蒂渐渐支撑不住。她放开迪克的手臂，站在那里发颤，扶着桌子。“我要他，”她微微颤抖着说，“妈妈，要他告诉我——这是什么意思。有一件事——得弄清楚。迪克，”她颤着微笑，“你隐瞒了一件事。不是我信不过你——可你要告诉我”——随即她仍微笑着，喃喃道：“莉齐——还有那位——那位可怜的——姑娘。”迪克定住了神。“亲爱的，”他说，“我错了。我隐瞒了一件你理当知道的事。沃伦德，你先别开口。我还是个少年时结过婚。我在灵魂面前起誓，当时我握有那女人已死的十足凭据。我的办事员亲眼见她下葬，带回了证明文件、她的照片和她的戒指。我当时没有任何理由怀疑——丝毫理由也没有；现在也没有，”他说到这里，勇气忽又回来，“除了这姑娘的话——她无从知道真相，而我的消息是确凿的。确凿——千真万确。查蒂！你想，我难道会把你带到这里来——来——那女人已经死了。”“卡文迪什先生！”莉齐高声喊道，“您看见她了——跟我一样看见了。”他朝她望了一瞬，脸色又变成死灰，站在那里发起抖来。“那想必是——错觉。”他说。这时沃伦德一把抓住莉齐的手臂，未免有些粗暴。“要是这女人在这儿，就把她找出来。”他斩钉截铁地喊道，把她推到自己身前的门口。教堂里仍挤满兴奋的看客，教堂司事们正设法把他们撵出去。走道里站着杰夫，旁边是一个蒙着面纱、裹到眼睛的女人。孩子站在她面前，像一只被派了看差的小狗。她挪一步，他就要动一下。
+
+===Original===
+
+He gave to Warrender a sort of invitation with a nod of his little head. “I’ve got her here,” he said; then whispering, “It is the lady﻿—the lady that ran you over, that picked me up﻿—the lady at the Elms.”
+“At the Elms!” There rushed over Theo’s mind a recollection of Dick’s visit to the village, of his hurried departure, of agitation unnoticed at the time. “I must ask you to step into the vestry,” he said.
+“Oh, Mr. Warrender, I know you, though you don’t know me; don’t ask me to do that. What, among all those nicely dressed people, and me so!﻿—oh no, please do not ask me, please don’t ask me! What good could I do? It seems to me I’ve done harm, but I meant none. I thought I’d just come and have a peep after hearing so much about you all, and knowing him so long.”
+“Will you tell me who you are, and what is your connection with Cavendish? Come, and let us know before his face.”
+“Oh, my connection with﻿—Dear, dear! is it necessary to go into that﻿—a thing of an age ago? Oh, Lord, Lizzie, let me alone, will you! it’s all your doing. Why couldn’t you let things alone?”
+“Whatever you have to say, it had better be said before us all,” said Warrender sternly, for various members of the bridal party had straggled out, and were listening from the vestry door. He took her by the arm and led her into the room. “What is your relation to that man?” he said, keeping his hand upon her arm.
+The wedding guests made a circle round, the clergyman in his white surplice among the ladies’ gay dresses, the white figure of Chatty leaning with her hand on the table, her mother’s anxious face close behind her. Poor Dick in his spruce wedding clothes, with his ghostly face, stood drawing back a little, staring with eyes that seemed to sink deeper in their sockets as he gazed. He had never looked upon that face since he parted with her in utter disgust and misery six years before. She came in, almost forced into the enclosure of all those fine people gazing at her, with all her meretricious graces, not an imposing sinner, a creature ready to cry and falter, yet trying to set up against the stare of the ladies the piteous impudence of her kind.
+“What are you to that man?” Theo asked.
+“Oh﻿—what should I be to him? a gentleman doesn’t ask such questions.
+
+===Chinese===
+
+他朝沃伦德点了点小脑袋，算是打了个招呼。“我把她逮在这儿了。”他说；随即悄声道：“就是那位太太——驾着车撞了您、又把我捎上的那位——住在埃尔姆斯的那位。”“埃尔姆斯！”西奥脑中蓦地涌起一连串回忆：迪克那次到村里来，他那匆促的离去，那当时无人留意的心绪不宁。“我只好请您到法衣室去一趟。”他说。“哦，沃伦德先生，我认得您，您却不认得我；别叫我进去。什么，夹在那许多衣冠楚楚的人中间，瞧我这副样子！——哦不，请您别叫我进去，千万别叫我进去！我进去能顶什么用呢？依我看我已经闯了祸，可我原本没有一点恶意。听说你们这么多的事，又同他相识这么久，我想着就进来偷偷看一眼。”“你愿不愿告诉我们你是谁，同卡文迪什是什么关系？来，当着他的面说个明白。”“哦，我同——哎呀呀！那也得翻出来讲吗——老早老早的事了？哦，老天，莉齐，你饶了我行不行！全是你干的好事。你为什么就不能不管闲事呢？”“不管你有什么要说的，都当着我们大家的面说为好。”沃伦德声色俱厉地说，因为迎亲队里三三两两的人已陆续出来，正在法衣室门口听着。他抓住她的手臂，把她领进屋里。“你同那个男人是什么关系？”他说，手仍扣着她的手臂。宾客们围成一圈：穿白色法衣的牧师夹在夫人们鲜丽的衣裙中间，一身白的查蒂一手支着桌子，她母亲焦灼的脸紧贴在她身后。可怜的迪克一身簇新的婚礼服，脸如死灰，微微缩后站着，瞪眼望着，那双眼睛仿佛越瞪越深陷进眼窝。自六年前怀着满心厌恶与凄惨同她分手，他再没见过这张脸。她走了进来，几乎是被人硬推进这一圈衣饰体面、目光灼灼的人中间；她那一身搔首弄姿的风致全没了章法，全无一个气派堂堂的罪人模样，倒是个随时要哭、要发抖的可怜东西，却还想拿她那一类人可怜的泼辣，去抵挡夫人们射来的目光。“你同那个男人是什么关系？”西奥问。“哦——我同他能有什么关系？一位绅士是不问这种问题的。
+
+===Original===
+
+I﻿—I﻿—have been the same to him as I’ve been﻿—you know well enough,” she added, with a horrible little laugh that echoed all about, and made a stir among the people round.
+“Are you his wife?”
+She shuddered, and began to cry. “I﻿—I’m nobody’s wife. I’ve been﻿—a number of things. I like my freedom﻿—I﻿—” She stopped hysterical, overcome by the extraordinary circumstances, and the audience which listened and looked at her with hungry ears and eyes.
+Dick put out his arms as if to wave the crowd away. What were all these spectators doing here, looking on at his agony? He spoke in a hoarse and husky voice. “Why did you deceive me? why did you pretend you were dead, and lead me to this?”
+“Because I’ve nothing to do with you, and I don’t want nothing to do with you,” she cried; “because I’ve been dead to you these long years; because I’m not a bad, cruel woman. I wanted to leave you free. He’s free for me,” she said, turning to Warrender. “It’s not I that wants to bind him. If I made believe it was me that died, where was the wrong? I wanted to set him free. That’s not deceiving him, it was for his good, that he might feel he was free.”
+“Answer, woman. Are you his wife?”
+“What right have you to call me a woman? His wife? How can you tell whether I wasn’t married before ever I set eyes upon him?” she cried, with a hysterical laugh. “They don’t think so much of that where I came from. There! I hope you’ve had enough of me now. Lizzie, you fool, you spoilsport, you hateful creature, give me hold of your arm, and let’s go away. We’ve done you harm, Mr. Cavendish, instead of doing you good, but that is no fault of mine.”
+There was a pause as she went out of the vestry, holding Lizzie’s arm, whose sobs were audible all the way down the aisle. It did not last long, but it was as the silence of death. Then Dick spoke.
+“You see how it is. I married her when I was a boy. She deserted me in a very short time, and I have never seen her from that day to this, nearly seven years ago. Six weeks since I received information that she was dead. She tells you it was a trick, a device﻿—but I﻿—had every reason to believe it. God knows I wanted to believe it! but I thought I spared no pains. Then I went to Chatty, whom I had long loved.” Here he paused to regain his voice, which had become almost inaudible. “I thought all was right. Don’t you believe me?”
+
+===Chinese===
+
+我——我——我待他同我待旁人一个样——你们心里都清楚。”她补上一句，发出一声可怖的轻笑，笑声在四下里回荡，惊得周围的人一阵骚动。“你是他的妻子吗？”她打了个寒噤，哭了起来。“我——我谁的妻子也不是。我当过——好些个角色。我喜欢自由自在——我——”她歇斯底里地顿住了，被这非同寻常的场面，被这些竖着耳朵、瞪着眼睛如饥似渴听她看她的听众，压得再也说不出话。迪克伸出双臂，仿佛要把人群挥开。这些看客在这里做什么，看着他受刑？他声音嘶哑哽咽地说：“你为什么骗我？为什么装死，把我害到这步田地？”“因为我同你早已没有瓜葛，我也不想同你有什么瓜葛，”她嚷道，“因为这些年我在你那儿早已是死人了；因为我不是个狠毒的坏女人。我原想留你自由身。在我这儿他是自由的。”她转向沃伦德说，“要捆住他的不是我。就算我装作死的是我自己，错在哪儿呢？我是想放他自由。那不算骗他，那是为他好，好叫他知道自己自由了。”“回答，女人。你是他的妻子吗？”“你凭什么叫我女人？他的妻子？你怎么知道我遇见他以前没有嫁过人？”她带着歇斯底里的笑嚷道，“我们老家那儿，这种事不算什么。得！你们这回看我够了吧。莉齐，你这傻瓜，你这搅局的，你这讨人嫌的东西，把胳膊给我，咱们走。卡文迪什先生，我们没给您带来好处，反倒害了您，可那不是我的错。”她挽着莉齐的手臂走出法衣室，一路沿走道出去，莉齐的呜咽声清晰可闻。屋里静默了片刻。静默不长，却如死寂一般。随后迪克开了口。“你们都看见了，事情就是这样。我还是个少年时娶了她。她没过多久就弃我而去，从那天到今天，将近七年，我再没见过她。六个星期前，我得到她死了的消息。她告诉你们那是个圈套、一个计谋——可我——当时有一切理由相信那是真的。上帝知道我多么愿意相信！我也自问不遗余力地查证过。然后我才去向查蒂求婚——我早已爱她多时。”说到这里他停下来缓声气，他的声音已低得几乎听不见了。“我以为一切都妥当了。你们不信我吗？”
+
+===Original===
+
+he cried hoarsely, holding out his hands in appeal. At first his little sister was the only one who responded. She threw herself weeping upon one of his outstretched arms and clasped it. Chatty had been put into a chair, where she sat now very pale, under the white mist of the veil, beginning to realise what it was that had happened. When she heard the anguish in Dick’s voice, she suddenly rose to her feet, taking them all by surprise. Instinctively the party had separated into two factions, his side and her side. The group about Chatty started when she moved, and Theo seized hold almost roughly of her elbow. But Chatty did not seem sensible of this clutch. She went forward to the bridegroom so disastrously taken from her, and took his other hand in hers. “I believe you﻿—with all my heart,” Chatty said. “I blame you for nothing, oh, for nothing. I am sorry﻿—for us both.”
+“Take her away, mother. The carriage has come round to the vestry door. Chatty! This is no longer any place for you.”
+Chatty looked round upon her faction, who were encircling her with dark or miserable looks. “We are very unfortunate,” she said, “but we have done nothing that is wrong.”
+“Chatty, O Chatty, my darling, come away. You cannot stay any longer here.”
+“What, without a word to Dick, mother! Speak to him. He is the most to be pitied. We never thought we should have to say goodbye again.” Here she paused and the tears came. She repeated in a voice that went to the hearts of all the staring, excited spectators, “I am sorry﻿—for us both.”
+“God bless you, Chatty! God bless you, my own love! And must we part so?” cried poor Dick, falling down upon his knees, and sobbing over the hands which held his. He was altogether broken down. He knew there was nothing to be said to him, or for him. He was without help or hope. For a moment even Warrender, who was the most severe, could say nothing in sight of this lamentable scene﻿—the bride and her bridegroom, who had been pronounced man and wife half-an-hour before, and now were parting﻿—perhaps forever﻿—two people between whom there was now no bond, whose duty would be to keep apart. Chatty stooped over him, whom she must see no more, her white veil fell over him covering them both, she laid her pale cheek against his. “It is not our fault. We are very unfortunate. We must have patience,” she said.
+
+===Chinese===
+
+他嘶哑地喊道，伸出双手恳求。起初应声的只有他的小妹妹。她扑到他那伸出的臂膀上，哭着抱住它。查蒂被安置在一把椅子里，此刻坐在那里，面纱的白雾下脸色十分苍白，开始明白过来发生了什么事。听见迪克声音里的剧痛，她蓦地站起身来，众人无不吃惊。这一行人早已本能地分成两派，他的一边和她的一边。查蒂一动，围着她那群人都一惊，西奥几乎粗暴地抓住她的臂肘。可查蒂仿佛全没觉出这一抓。她朝那位如此横遭离散的新郎走去，把他另一只手握在自己手里。“我相信你——全心全意地相信，”查蒂说，“我什么都不怪你，哦，什么都不怪。我只是难过——为我们两个难过。”“把她带走吧，妈妈。马车已经绕到法衣室门口了。查蒂！这里不再是您待的地方了。”查蒂环视自己这一派的人，他们正阴沉沉、凄惶惶地围着她。“我们非常不幸，”她说，“但我们没有做错任何事。”“查蒂，哦查蒂，我的宝贝，走吧。你不能再待在这里了。”“什么，跟迪克一句话不说就走吗，妈妈！同他讲讲话吧。他才是最可怜的人。我们谁也没想到还要再道一次别。”说到这里她停住了，眼泪落了下来。她又说了一遍，那声音一直进了所有瞪眼兴奋的旁观者的心里：“我只是难过——为我们两个难过。”“上帝保佑你，查蒂！上帝保佑你，我亲爱的人！我们就这样分手了吗？”可怜的迪克喊道，双膝跪倒，伏在她握着他的那双手上抽泣。他彻底垮了。他知道没有人能对他说什么，也没有什么可替他说的。他孤立无援，再无指望。有一刻，连最严峻的沃伦德，面对这凄惨的一幕也说不出话来——新娘与新郎，半个钟头前刚被宣布结为夫妇，现在就要分别了——也许是永别——两个人之间如今再无纽带，他们的本分是彼此远离。查蒂俯向这个她再不能相见的人，她的白纱落下来罩住他，把两人都罩在里面，她把自己苍白的脸颊贴上他的脸颊。“这不是我们的错。我们非常不幸。我们要有耐心。”她说。
+
+===Original===
+
+He kept on kneeling there, following her with his eyes, while her brother and her mother led her away, then with a groan covered his face with his hands. Was this the end?
+
+===Chinese===
+
+他仍跪在那里，目送她的哥哥和母亲把她领走，然后一声呻吟，双手掩住了脸。这就完了么？
+
+## XLV / 第四十五章
+===Original===
+
+After this extraordinary and terrible event there were a great many conferences and explanations, which did little good as may be understood. Dick’s life﻿—the part of it which had passed during his absence, the wanderyear which had brought such painful consequences﻿—was laid entirely open, both to his own family and all the Warrenders. There was nothing in it to be ashamed of﻿—still he had wanted to keep that episode to himself, and the consequence, of course, was that every detail became known. He had thrown himself into the wild, disorderly population on the edge of civilisation: people who lived out of reach of law, and so long as they were not liable to the tribunal of Judge Lynch, did no harm in the eyes of the community. There he had fallen in love, being clean and of pure mind, and disposed to think everybody like himself, and married in haste﻿—a girl whom his tiresome proprieties had wearied at once, and who did not in the most rudimentary way comprehend what to him was the foundation of life. He shuddered, but could give no coherent account of that time. She left him, enclosing him her “marriage lines” and a paper declaring him to be free. And from that time until she had been brought face to face with him in the vestry he had never seen her again. His old father, whom Dick had been anxious to spare from any annoyance, and who was too old to be present at the wedding, had to be called forth from his retirement to hear the whole story; his eldest brother, who was abroad, hurried home, to know what was meant by the paragraphs in the papers, and what it was all about. No particular of bitterness was spared to the unfortunate young man; the particulars of his conduct were discussed at every dinner-party. Had there been collusion? had he known all the time that the woman was not dead? Society did not quite understand the want of accordance with conventional rules that had been shown by everybody concerned. The wicked wife ought to have planned this villainous trick as a way of vengeance against him: whereas it was evident that she had meant only kindness, abandoned creature as she was. And the poor bride, the unfortunate Miss Warrender, should with all her family have sworn everlasting feud with him, whereas it was known that Chatty took his part, and would say nothing but that they were very unfortunate both.
+
+===Chinese===
+
+这场离奇而可怕的事件过后，又有过许许多多的商谈与解释，不出所料，于事无补。迪克那段生活——他离家在外度过的一段，那带来如此惨痛后果的流浪之年——向他自己家里和沃伦德全家摊了个一干二净。那段经历并没有什么可羞的——可他原想把它独自封存，结果自然是每个细节都弄得人尽皆知。他一头扎进了文明边缘那片散漫狂野的人群里：那些人活在法律够不着的地方，只要不至于闹到私刑法庭（林奇法官）跟前，在乡邻眼里便算不得作恶。就是在那儿，他堕入了情网——他心地干净、思想纯正，总以为人人都同自己一样——匆匆娶了一个姑娘；那姑娘顷刻便厌倦了他那套叫人受不了的规矩体统，而且对他视作立身之本的东西，连最起码的理解都没有。他打着寒噤，却对那段时光说不出个连贯的所以然来。她离他而去，给他寄回了“结婚证书”，还有一纸文书，声明他还自由之身。从那时起，直到她在法衣室里被带到他面前，他再没见过她。迪克一心不想让老父亲烦心，老人也年迈得不能出席婚礼；如今却不得不请他出山，把事情从头到尾听一遍。他那位远在国外的大哥也匆匆赶回家来，要弄明白报上那几段文字是什么意思，这究竟是怎么一回事。没有一丝苦味饶得过这个不幸的年轻人；他行事的细枝末节，成了每一场晚宴上的谈资。莫非其中有串通？莫非他一直就知道那女人没有死？上流社会实在看不懂：事情里头相关的每一个人，怎么都不按规矩来。照理说，那个恶妻设下这条毒计，本该是对他的报复才对：可明摆着，她虽是个堕落的人儿，却全出于一片好意。至于那位可怜的新娘，不幸的沃伦德小姐，本该连同全家同他结下不解之仇；可人人皆知，查蒂偏偏向着他，除了“他们两个都非常不幸”之外，什么话也不肯说。
+
+===Original===
+
+Women should not act like this, they should fly at each other’s throats, they should tear each other to pieces.
+But if Chatty (backed up by her mother, it was said) showed undue indulgence, this was not the case with her brother and sister. Theo’s keen temper had taken up and resented the whole matter almost with violence. He had not only treated Cavendish, and the Cavendishes generally, who were more important than the individual Dick, with harsh contumely and enmity, refusing to hear any excuse, and taking the occurrence as an insult to himself: but he had quarrelled with his mother, who was disposed to forgive, and with still more vehemence with Chatty, who made no pretence of any wrath, but believed Dick’s story fully, and would not hear anything against him. Chatty had a soft obstinacy about her which nobody had known till now. She had not broken down, nor hidden herself from her family, nor taken any shame to herself. She had even received him, against the advice of everybody, in a long interview, hearing everything over again, and fully, from his own lips, and had kissed him (it was whispered) at parting, while her mother and his sister looking on could do nothing but cry. There began after a while to be many people who sympathised with these two unhappy lovers﻿—who were not so unhappy either, because they understood and had faith in each other. But Theo made an open quarrel with his mother and sister after this meeting. He was furious against both of them, and even against his wife when it became known that she had gone to see and sympathise with them. Warrender declared that he would consider any man his enemy who spoke to him of Cavendish. He was furious with everything and everybody concerned. He said that he had been covered with shame, though how no one could tell. Lady Markland, who also was on the side of Dick, was helpless to restrain her young husband. She too, poor lady, began to feel that her lot was not one of unmixed good, nor her bed of roses. Though the force of events had carried Theo over all the first drawbacks to their marriage, he had never recovered the bitterness and exasperation which these had given.
+
+===Chinese===
+
+女人不该这样行事；她们该扑上去掐住对方的咽喉，该把对方撕成碎片。如果说查蒂（据说有她母亲撑腰）显得过于宽纵，她的哥哥姐姐却全然不是这样。西奥那暴烈的性子把整桩事揽在身上，愤懑得近乎狂暴。他不仅对卡文迪什——对卡文迪什全家（这一家可比迪克个人要紧得多）——恶语相向、敌意相加，什么解释都不听，把这场变故当作对他的冒犯；还同倾向于宽恕的母亲吵了，同查蒂吵得更凶——查蒂毫无愤懑之态，只是全然相信迪克的说法，什么不利于他的话都不听。查蒂身上有一种柔性的执拗，直到此时才为人所知。她没有垮，没有躲着家里人，也没有引以为耻。她甚至不顾所有人的劝阻，同他长谈了一场，把他的一切又从头、原原本本亲耳听了一遍；分别时还吻了他（有人这样窃窃私语），她母亲和他姐姐在一旁看着，除了哭什么也做不了。过了一阵，开始有许多人同情这对不幸的恋人——其实他们也不算怎么不幸，因为他们彼此了解，彼此信任。可那次会面之后，西奥同母亲和妹妹公然吵翻了。他对她们两个都怒不可遏；待到传出他妻子也去看过她们、也表过同情，连妻子也一起恼上了。沃伦德放话：谁同他提卡文迪什，他就把谁当仇人。凡与这事相干的一切人、一切事，他一概狂怒相向。他说自己蒙尽了羞耻——可怎么个蒙法，谁也说不上来。马克兰夫人也站在迪克一边，却拿她的年轻丈夫毫无办法。她也开始觉得——这位可怜的夫人——自己的命运并非纯然是福，她的床榻也并非铺满玫瑰。虽说情势的推力带着西奥跨过了这桩婚事最初的重重不顺，可那些不顺结下的怨毒与愤懑，他始终没能消掉。
+
+===Original===
+
+He had not forgiven her, though he adored her, for being still Lady Markland, and though he lived at Markland with her, yet it was under a perpetual protest, to which in moments of excitement he sometimes gave utterance, but which even in silence she was always conscious of. His smouldering discontent burst forth on the occasion given him by this *mariage manqué*. The rage that filled him was not called forth by Dick Cavendish alone. It was the outflow of all the discontents and annoyances of his life.
+And Minnie’s outraged virtue was almost more rampant still. That Eustace should have any connection with a scandal which had even got into the newspapers, that a girl who was his sister-in-law should have got herself talked about, was to Minnie a wrong which blazed up to heaven. “For myself, I should not have minded,” she said, “at least, however much I minded I should have said as little as possible; but when I think that Eustace has been made a gazing-stock to all the world through me﻿—oh, you may think it extravagant, but I don’t. Of course, he has been made a gazing-stock. ‘Brother-in-law to *that* Miss Warrender, you know’﻿—that is how people talk, as if it could possibly be his fault. I am sure he bears it like an angel. All he has ever said, even to me, is, ‘Minnie, I wish we had looked into things a little more beforehand,’ and what could I say? I could only say you were all so headstrong, you would have your own way.”
+“Next time he says so, you will perhaps refer him to me, Minnie. I think I shall be able to answer Mr. Thynne!”
+“Oh,” cried Minnie, “by making a quarrel! I know your way of answering, mamma. I tell Eustace if I had been at home it never, never could have happened. I never cared about that man from the first. There was always something in the look of his eyes: I told Eustace before anything happened﻿—something about the corner of his eyes. I did not like it when I heard you had seen so much of him in town. And Eustace said then, ‘I hope your mother has made all the necessary inquiries.’ I did not like to say: ‘Oh, mamma never makes any inquiries!’ but I am sure I might have said so. And this is what it has come to! Chatty’s ruin﻿—yes, it is Chatty’s ruin, whatever you may say. Who will ever look at her﻿—a girl who has been married and yet isn’t married? She will never find anyone.
+
+===Chinese===
+
+他爱她爱得发狂，却始终没有原谅她还是马克兰夫人这件事；他虽然同她一起住在马克兰，却无时无刻不是一种抗议的姿态——激动的时刻他有时会把它说出口，即便不说，她也时刻感觉得到。这桩*未成的婚事*（mariage manqué）给了他由头，他那闷烧的怨气一下子全喷了出来。填满他的狂怒，并非单为迪克·卡文迪什而发。那是他半生一切怨愤与怄气的总宣泄。而明妮那被冒犯的道德感，闹腾得几乎更凶。尤斯塔斯竟同一桩连报纸都登了的丑闻沾了边，他小姨子一个姑娘家竟闹得满城风雨——在明妮看来，这冤屈直冲云霄。“要是我自己，我本不会在意，”她说，“至少，不论多在意，我也会尽量少说；可一想到尤斯塔斯因为我成了全天下的笑柄——哦，你们可以说我小题大做，我可不这么看。他当然是成了笑柄。‘就是*那位*沃伦德小姐的姐夫，你知道吧’——人家就这么讲，倒好像这能是他的错似的。我敢说他忍得像个天使。他连对我，统共只说过一句：‘明妮，早知道咱们事先多打听打听就好了。’我能说什么呢？我只能说，你们一个个都那么倔，非由着自己的性子不可。”“下回他再这么说，你不妨让他来找我，明妮。我倒要看看我能不能回桑恩先生的话！”“哦，”明妮叫道，“回话就是吵架呗！您回话的路数我知道，妈妈。我跟尤斯塔斯说，要是我在家，这事万万、万万出不了。我打头就没看上那个人。他那眼神里始终有点什么：还没出事我就跟尤斯塔斯说过——就是他眼角上那点意思。后来听说您在城里同他来往那么多，我就不喜欢。尤斯塔斯当时就说：‘但愿你母亲把该打听的都打听了。’我不好说：‘哦，妈妈是从不打听什么的！’可我肯定本可以这么说。这不，就落到这一步了！查蒂毁了——是的，不管你们怎么说，查蒂是毁了。谁还会看她一眼——一个结过婚却又没结成婚的姑娘？她这辈子再也找不着人了。
+
+===Original===
+
+She will just have to live with you, like two old cats in a little country town, as Eustace says.”
+“If Mr. Thynne calls your mother an old cat, you should have better taste than to repeat it,” said Mrs. Warrender; “I hope he is not so vulgar, Minnie, nor you so heartless.”
+“Vulgar! Eustace! The Thynnes are just the best bred people in the world. I don’t know what you mean. A couple of old ladies living in a little place, and gossiping about everything﻿—everybody has the same opinion. And this is just what it comes to, when no attention is paid. And they say you have actually let him come here, let Chatty meet him, to take away every scrap of respect that people might have had. He never heard of such a mistake, Eustace says, it shows such a want of knowledge of the world.”
+“This is going too far, Minnie; understand, once for all, that what Eustace Thynne says is not of the least importance to me, and that I think his comments most inappropriate. Poor Dick is going off to California tomorrow. He is going to get his divorce.”
+Minnie gave a scream which made the thinly built London house ring, and clasped her hands. “A **divorce**!” she cried; “it only wanted this. Eustace said that was what it would come to. And you would let your daughter marry a man who has been divorced!”
+Minnie spoke in such a tone of injured majesty that Mrs. Warrender was almost cowed, for it cannot be denied that this speech struck an echo in her own heart. The word was a word of shame. She did not know how to answer; that her Chatty, her child who had come so much more close to her of late, should be placed in any position which was not of good report, that the shadow of any stain should be upon her simple head, was grievous beyond all description to her mother. And she was far from being an emancipated woman. She had all the prejudices, all the diffidences of her age and position. Her own heart cried out against this expedient with a horror which she had done her best to overcome. For the first time she faltered and hesitated as she replied﻿—
+“There can be no hard-and-fast rule; our Lord did not do it, and how can we? It is odious to me as much as to anyone. But what would you have him do? He cannot take that wretched creature, that poor unhappy girl.”
+“You mean that shameless, horrible thing, that abandoned﻿—”
+“There must be some good in her,” said Mrs. Warrender, with a shudder.
+
+===Chinese===
+
+她只好跟着您过活，像两只老猫似的守在一个乡下小城，尤斯塔斯就这么说的。”“桑恩先生要是把你母亲叫作老猫，你也该有点品味，别去学舌。”沃伦德太太说，“我希望他不至于那么粗俗，明妮，你也不至于这么没心肝。”“粗俗！尤斯塔斯！桑恩家是天下最有教养的人家。我不懂您什么意思。两位老小姐住在一个小地方，什么闲话都嚼——人人的看法都是一样。不下点心思，落的就是这么个下场。他们还说，您竟让他上这儿来了，让查蒂同他见面，把人家原本可能存的几分敬意全扫光了。尤斯塔斯说，他从来没听说过这样的失策，足见多么不通世故。”“这话太过了，明妮；你给我记住，只说这一遍：尤斯塔斯·桑恩说什么，于我无足轻重，而且我觉得他的那些议论极不得体。可怜的迪克明天动身去加利福尼亚。他要去办他的离婚。”明妮尖叫一声，震得这单薄的伦敦宅子嗡嗡回响，双手紧紧一攥。“**离婚**！”她喊道，“就差这一出了。尤斯塔斯早说过，迟早要走到这一步。您居然肯让女儿嫁给一个离过婚的男人！”明妮说话的腔调俨然受了天大委屈的贵人，沃伦德太太几乎被镇住了——无可否认，这话也在她自己心里激起了回响。这个词本是个羞耻的字眼。她不知如何作答；她的查蒂，她那近来同她亲近了许多的孩子，竟要被放进任何一种名声不好的境地，那颗单纯的头上竟要罩上任何污点的阴影——做母亲的，痛心得不亚于任何言辞所能形容。况且她远不是个新派的女人。她有着她的时代与地位的全部成见、全部畏怯。她自己心里也带着恐惧呼喊反对这条权宜之计——那恐惧她曾竭力压下去。她回话时，头一回迟疑踌躇起来——“这种事没有一成不变的规矩；我们的主尚且不这样行，我们又怎能？这在我同在任何人一样可憎。可你要他怎么办呢？总不能让他娶那个可怜虫，那个不幸的苦命姑娘。”“您是说那个无耻的怪物，那个下贱的——”“她心里总还有几分善。”沃伦德太太打着寒噤说。
+
+===Original===
+
+“She had tried to do what she could to set him free. It was not her fault if it proved more than useless. I can’t prolong this discussion, Minnie. Eustace and you can please yourselves by making out your fellow-creatures to be as bad as possible. To me it is almost more terrible to see the good in them that might, if things had gone differently﻿—But that is enough. I am going to take Chatty away.”
+“Away! where are you going to take her? For goodness’ sake don’t: they will think you are going after him﻿—they will say﻿—”
+“I am glad you have the grace to stop. I am going to take her abroad. If she can be amused a little and delivered from herself﻿—At all events,” said Mrs. Warrender, “we shall be free from the stare of the world, which we never did anything to attract.”
+“Going away?” Minnie repeated. “Oh, I think, and I am sure Eustace would say, that you ought not to go away. You should live it down. Of course people will blame *you*, they must, I did myself: but after all that is far better than to be at a place abroad where everybody would say, Oh, do you know who that is? that is Mrs. Warrender, whose eldest daughter married one of the Thynnes, whose youngest was the heroine of *that* story, you know about the marriage. Oh, mamma, this is exactly what Eustace said he was afraid you would do. For goodness’ sake don’t! stay at home and live it down. We shall all stand by you,” said Minnie. “I am sure Frances will do her very best, and though Eustace is a clergyman and ought always to show an example, yet in the case of such near relations﻿—we﻿—”
+Mrs. Warrender only turned her back upon these generous promises, walking away without any answer or remark. She was too angry to say anything: and to think that there was a germ of reality in it all, a need of someone to stand by them, a possibility that Chatty might be a subject for evil tongues, made Chatty’s mother half beside herself. It seemed more than she could bear. But Chatty took it all very quietly. She was absorbed in the story, more entertaining than any romance, which was her own story. No thought of what divorce was, or of anything connected with it, disturbed her mind. What Dick had to do seemed to her natural: perhaps anything he had done in the present extraordinary crisis would have seemed to her natural. He was going to put things right.
+
+===Chinese===
+
+“她曾尽力想放他自由。结果非但无用，也不是她的过错。这场话我不陪你说下去了，明妮。尤斯塔斯和你尽可以随意，把你们的同类往最坏里描摹。在我看来，看见他们身上那点善——倘若事情走的是另一条路，那点善本可以……——这才几乎更可怕。可够了。我要带查蒂走。”“走！您要带她上哪儿去？看老天份上别去：人家会当您是追他去——人家会说——”“你能知道住口，我很欣慰。我要带她出国。她要是能散散心、从自己心里解脱出来——无论如何，”沃伦德太太说，“我们总可以躲开世人的盯视——那盯视，我们可从没做过什么去招惹。”“出国？”明妮重复道。“哦，我看——我敢说尤斯塔斯也会这么说——您不该走。您该熬下去，让时间洗清。人家当然要怪*您*，免不了的，我自己就怪过：可这总比待在国外什么地方强——在那儿人人都会说：哦，你知道那位是谁吗？那是沃伦德太太，大女儿嫁了桑恩家的人，小女儿就是*那桩*故事里的女主角，就是那桩婚事。哦，妈妈，这正是尤斯塔斯说他怕您走的一步。看老天份上别去！待在家里熬过去。我们都会撑着您，”明妮说，“弗朗西丝必定尽心尽力；尤斯塔斯虽是牧师、该时时做个榜样，可遇到这样近的亲眷——我们——”沃伦德太太只把背一转，丢下这一片慷慨的许诺，一言不发地走开了。她气得说不出话：而想到这一切里头竟有一粒真实的种子——当真需要有人撑着她们，查蒂当真可能成为毒舌的题目——查蒂的母亲几乎乱了方寸。这仿佛超出了她受得起的。可查蒂把这一切安安静静领受了。她整个人沉浸在那个故事里，比任何传奇都更引人入胜的故事——她自己就是这个故事的主人公。离婚是什么、同离婚相连的一切是什么，这样的念头从没搅扰过她。迪克要去做的事，在她看来顺理成章：眼下这场非常的变故里，他做的无论什么事，在她看来恐怕都会顺理成章。他要把事情扳正。
+
+===Original===
+
+She did not think much for the moment what the means of doing so were, nor what in the meantime her own position was. She had no desire to make any mystery of it, to conceal herself, or what had happened. There was no shame in it so far as Chatty knew. There was a dreadful, miserable mistake. She was “very sorry for us both,” but for herself less than for Dick, who had suffered, she said to herself, far more than she, for though he had done no wrong, he had to bear all the penalties of having done wrong, whereas in her own case there was no question of blame. Chatty was so much absorbed in Dick that she did not seem to have time to realise her own position. She did not think of herself as the chief sufferer. She fell back into the calm of the ordinary life without a murmur, saying little about it. With her own hands she packed up all the new dresses, the wealth of the pretty trousseau. She was a little pale, and yet she smiled. “I wonder if I shall ever have any need for these,” she said, smoothing down the silken folds of the dresses with a tender touch.
+“I hope so, my dear, when poor Dick comes back.”
+Then Chatty’s smile gave way to a sigh. “They say human life is so uncertain, mamma, but I never realised it till now. You cannot tell what a day may bring forth. But it very, very seldom happens, surely, that there are such changes as this. I never heard of one before.”
+“No, my darling, it is very rare: but oh, what a blessing, Chatty, that it was found out at once, before you had gone away!”
+“Yes, I suppose it was a blessing; perhaps it would have been wrong, but I should never have left him, mamma, had we gone away.”
+“Oh, do not let us think of that; you were mercifully saved, Chatty.”
+“On my wedding day! I never heard that such a thing ever happened to a girl before. The real blessing is that Dick had done nothing wrong. That comforts me most of all.”
+“I don’t know, Chatty. He ought perhaps to have taken better care: at all events he ought to have let people know that he was a﻿—that he was not an unmarried man.”
+Chatty trembled a little at these words. She did not like him to be blamed, but so far as this was concerned she could not deny that he was in the wrong. It was the foundation of all. Had it been known that he was or had been married, she would not have given him her love. But at this Chatty flushed deep, and felt that it was a cruel suggestion.
+
+===Chinese===
+
+她一时也不大去想这事要怎么办成，不去想这段日子里她自己是什么处境。她无意把它弄成一件秘事，无意遮掩自己，或遮掩已发生的一切。就查蒂所知，这里头没有羞耻。只有一场可怕的不幸的错失。她“为他们两个难过”，为自己却轻些，为迪克重些——她心里说，他受的苦远比她多；因为虽说他没有做错什么，他却要担当做错了事的一切刑罚，而她自己，则谈不上任何罪责。查蒂满心都是迪克，仿佛腾不出工夫认清自己的处境。她不把自己当作头一个受难的人。她毫无怨言地回到日常生活的平静里，对这事很少开口。她亲手把那些新衣裳一件件收起来——满满一箱娇美的嫁妆。她有点苍白，却还微笑着。“不知我还有没有用得着这些的一天。”她说，用温柔的手抚平衣裳的绸褶。“但愿有，亲爱的，等可怜的迪克回来。”查蒂的微笑化作一声叹息。“人家说人世无常，妈妈，可我直到如今才真明白。一天里会出什么事，谁也说不上。可像这样的大变故，想必千难万难才碰上一回。我从前连听都没听说过。”“是没有，亲爱的，极少极少：可是哦，查蒂，幸而当时就发觉了，还没等你嫁出去，这是何等的福气！”“是，我想是福气；也许那样就错了，可要是我们当真走了，妈妈，我永远不会离开他。”“哦，咱们别想那个了；你被慈悲地救下了，查蒂。”“在我的婚礼当天！从没听说哪个姑娘家遭遇过这种事。真正的福气是迪克没有做错什么。这最叫我得安慰。”“我说不好，查蒂。他也许本该更谨慎些：至少，他早该让人知道他是一个——知道他不是个未婚的男人。”这话让查蒂微微一颤。她不愿听人责备他，可单单这一桩，她无法否认是他不对。这是一切的根子。倘若早知道他结过婚、或曾经结过婚，她就不会把爱给他了。可一想到这个，查蒂涨红了脸，只觉这念头太残忍。
+
+===Original===
+
+To find that she was not married was an endless pain to her, which still she could scarcely understand. But not to have loved him! Poor Dick! To have done him that wrong over and above all the rest, he who had been so much wronged and injured! No, no, neither for him nor for herself could it be anything but profane to wish that. Not to have loved him! Chatty’s life seemed all to sink into gray at the thought.
+“At all events,” she said, returning to those easier outsides of things in which the greatest events have a humble covering, and looking again at her pretty gowns, “they can wait, poor things, to see what will happen. If it should so be, as that it never comes right﻿—”
+“Oh, Chatty, my poor dear.”
+“Life seems so uncertain,” said Chatty, in her newborn wisdom. “It is so impossible to tell what may happen, or what a day may bring forth. I think I never can be very sure of anything now. And if it never should come right, they shall just stay in the boxes, mother. I could not have the heart to wear them.” She put her hand over them caressingly, and patted and pressed them down into the corners. “It seems a little sad to see them there, doesn’t it, mamma, and I in my old gray frock?” The tears were in her eyes, but she looked up at Mrs. Warrender with a little soft laugh at herself, and at the little tragedy, or at least the suspended drama, laid up with something that was half pathetic, half ludicrous, in the wedding clothes.
+Chatty suffered herself to be taken abroad without any very strong opinion of her own. She would have been content to adopt Minnie’s way, to go back to Highcombe and “live it down,” though indeed she was unconscious of scandal, or of the necessity of living down anything. There were some aspects of the case in which she would have preferred that﻿—to live on quietly day by day, looking for news of him, expecting what was to come. But there was much to be said on the other hand for her mother’s plan, and Chatty now, as at all times, was glad to do what pleased her mother. They went off accordingly when the early November gales were blowing, not on any very original plan, to places where a great many people go, to the Riviera, where the roses were still blowing with a sort of soft patience which was like Chatty.
+
+===Chinese===
+
+发觉自己没有结成婚，对她是无尽的痛楚，至今她仍难以理解。可要是从没爱过他呢！可怜的迪克！在旁的一切之外再添这一重亏负——他已经被亏负、被伤害得那么多了！不，不，无论为他还是为她自己，盼那个都是亵渎。从没爱过他！一想到这里，查蒂的整个生命仿佛都沉入了灰色。“无论如何，”她说，又回到事情那比较好受的表层——最重大的事变外面，原都罩着一层平常的衣裳——又望了望那些漂亮的裙子，“它们等得着，可怜的东西，看看会怎样。万一真落到那一步，永远扳不正了——”“哦，查蒂，我可怜的宝贝。”“人世看着这样无常，”查蒂说，带着她新生的智慧。“会出什么事，一天里会带来什么，全然没法预料。我想如今我对什么都再不敢十分确定了。要是永远扳不正，它们就只管待在箱子里好了，妈妈。我狠不下心穿它们。”她爱怜地把手覆在衣裳上，轻轻拍着，把它们掖进箱子角里。“看它们躺在那儿，而我穿着这件旧灰裙，有点叫人难过，是不是，妈妈？”她眼里含着泪，却抬头望着沃伦德太太，对自己、对这出小小的悲剧——或者至少是停摆了的戏文——对自己同嫁衣一起收进箱底的这半是可怜、半是可笑的东西，轻轻笑了一声。查蒂没有什么强烈的主见，由着人带她出了国。按明妮的法子回海库姆去“熬过去”，她也愿意——虽说她实在感觉不到什么丑闻，也感觉不到有什么需要熬过去。这件事的某些方面，她倒更愿意那样——安安静静一天天过下去，盼他的消息，等将要来的。可另一方面，母亲的打算也有许多道理；查蒂同往常一样，乐意做让母亲高兴的事。于是，趁十一月的狂风初起，她们动身走了——没有什么别出心裁的路线，去的是许多人都去的地方：里维埃拉。那里的玫瑰还在开着，带着一种温柔的忍耐，正像查蒂。
+
+===Original===
+
+And thus strangely out of nature, without any habitual cold, or frost, or rain, or anything like what they were used to, that winter which had begun with such very different intentions glided quietly away. Of course they met people now and then who knew their story, but there were also many who did not know: ladies from the country, such as abound on the Riviera, who fortunately did not think a knowledge of London gossip essential to salvation, and who thought Miss Warrender must be delicate, her colour changed so from white to red. But as it is a sort of duty to be delicate on the Riviera and robust persons are looked down upon, they did very well, and the days, so monotonous, so bright, with so little in them, glided harmlessly away. Dick wrote not very often, but yet now and then, which was a thing Minnie had protested against, but then, mamma, Mrs. Eustace Thynne said, *had* always “her own ways of thinking,” and if she permitted it, what could anyone say?
+
+===Chinese===
+
+就这样，在一种奇异的违逆了天时的地方——没有惯常的严寒、霜冻、阴雨，没有一样他们习见的东西——那个以截然不同的心愿开场的冬天，悄悄滑过去了。她们当然时不时遇见知道她们故事的人，可也有许多不知道的：内地来的太太小姐们——里维埃拉一带最不缺这个——幸好她们并不认为通晓伦敦的闲话是灵魂得救所必需，只当沃伦德小姐身子必定娇弱，你看她的脸色由白转红，变得多厉害。不过在里维埃拉，娇弱几乎是一种本分，身板结实的人反倒叫人看不起；她们因此过得还算顺遂。那些日子，那样单调，那样明亮，那样空空落落，无害地滑了过去。迪克来信不算勤，却也不时来一封。这事明妮抗议过；可是话又说回来，妈妈——尤斯塔斯·桑恩太太说——*一向*就是“有她自己的一套想法”，既然是她允许的，旁人还有什么话说？
+
+## XLVI / 第四十六章
+===Original===
+
+Mrs. Warrender and her daughter came home in the early summer, having lingered longer than they intended in the South. They had lingered for one thing, because a long and strange interruption had occurred in the letters from America. Dick had made them aware of his arrival there, and of the beginning of his necessary business, into the details of which naturally he did not enter. He had told them of his long journey, which was not then so rapid as now, but meant long travelling in primitive ways by wagons and on horseback, and also that he had found greater delays and more trouble than he expected. In the spring he was still lingering, investigating matters which he did not explain, but which he said might very likely facilitate what he had to do and make the conclusion more fortunate than he had anticipated. And then there came a pause. They waited, expecting the usual communication, but it did not come; they waited longer, thinking it might have been delayed by accident, and finally returned home with hearts heavier than those with which they went away. Theo came to meet them at the station, when they arrived in London. He was there with his wife in the beginning of the season. Mrs. Warrender’s anxious looks, withdrawn for the moment from Chatty, fell with little more satisfaction upon her son. He was pale and thin, with that fretted look as of constant irritation which is almost more painful to look at than the indications of sorrow. He put aside with a little impatience her inquiries about himself. “I am well enough﻿—what should be the matter with me? I never was an invalid that I know of.”
+“You are not looking well, Theo. You are very thin. London does not agree with you, I fear, and the late nights.”
+“I am a delicate plant to be incapable of late nights,” he said, with a harsh laugh.
+“And how is Frances? I hope she does not do too much: and﻿—”
+“Come, mother, spare me the catalogue. Lady Markland is quite well, and my Lord Markland, for I suppose it was he who was meant by your and﻿—”
+“Geoff, poor little fellow! he is at school, I suppose.”
+“Not a bit of it,” said Warrender, with an ugly smile. “He is delicate, you know. He has had measles or something, and has come home to his mother to be nursed. There’s a little too much of Geoff, mother; let us be free of him here, at least. You are going to your old rooms?”
+“Yes.
+
+===Chinese===
+
+初夏时分，沃伦德太太母女回到了家——她们在南方盘桓得比原打算的更久。盘桓的一个缘故，是美国的来信断了很久，来得蹊跷。迪克来信告知了抵达那边、以及必要事务的开端，细节自然没有多谈。他写过他那趟漫长的旅程——那时不像如今这么快，意味着坐大篷车、骑马，用原始的法子走长途——还写过他遇到的耽搁和麻烦比预想的更多。到了春天他还在耽搁，查证一些他未加说明的事，只说那些事很可能让他要办的事更顺当，结局比他原先指望的更圆满。然后信就断了。她们等着，等惯常的音讯，可它不来；又等了许久，想着也许是路上误了；最后回到家里，心比出门时更沉重。她们到伦敦时，西奥到车站来接。社交季刚开始，他同妻子都在城里。沃伦德太太那焦灼的目光暂时从查蒂身上移开，落到儿子身上，也没多出几分宽慰。他苍白消瘦，带着一种时时被激怒的烦躁神色——那种神色，看着几乎比愁苦的印记更叫人难受。对她的关切问询，他不耐烦地挡了回去。“我好得很——我能有什么事？据我所知，我从来不是个病夫。”“你气色不好，西奥。你瘦得很。我怕伦敦对你不相宜，还有这些熬夜。”“敢情我娇贵得连熬夜都熬不得了。”他冷笑一声说。“弗朗西丝好吗？但愿她没太操劳：还有——”“得了，妈妈，这一串单子就免了吧。马克兰夫人好得很，还有马克兰勋爵——我猜你那个‘还有’指的就是他吧——”“杰夫，可怜的小家伙！他在上学吧，我想。”“才不呢，”沃伦德说，笑得难看。“他娇贵着呢，你知道。出了麻疹还是什么，回家让他母亲照料去了。杰夫这孩子有点太多了，妈妈；至少在这儿，让我们清静清静，别提他。你们还住原来那几间屋？”“是。
+
+===Original===
+
+I thought it might be a little painful: but Chatty made no objection. She said indeed she would like it.”
+“Is she dwelling on that matter still?”
+“Still, Theo! I don’t suppose she will ever cease to dwell on it till it comes all right.”
+“Which is very unlikely, mother. I don’t give my opinion on the subject of divorce. It’s an ugly thing, however you take it; but a man who goes to seek a divorce avowedly, with the intention of marrying again﻿—That is generally the motive, I believe, at the bottom, but few are so bold as to put it frankly on evidence.”
+“Theo! you forget Dick’s position, which is so very peculiar. Could anyone blame him? What could he do otherwise? I hope I am not lax﻿—and I hate the very name of divorce as much as anyone can: but what could he do?”
+“He could put up with it, I suppose, as other men have had to do﻿—and be thankful it is no worse.”
+“You are hard, Theo. I am sure it is not Frances that has taught you to be so hard. Do you think that Chatty’s life destroyed, as well as his own, is so little? and no laws human or divine could bind him to﻿—I don’t think I am lax,” Mrs. Warrender cried, with the poignant consciousness of a woman who has always known herself to be even superstitiously bound to every cause of modesty, and who finds herself suddenly assailed as a champion of the immoral. Her middle-aged countenance flushed with annoyance and shame.
+“No, I don’t suppose you are lax,” said Theo: but the lines in his careworn forehead did not melt, and Chatty, who had been directing the maid about the luggage, now came forward and stopped the conversation. Warrender put his mother and sister into a cab, and promised to “come round” and see them in the evening. After he had shut the door, he came back and asked suddenly: “By the way, I suppose you have the last news of Cavendish. How is he?”
+“We have no news. Why do you ask? is he ill?”
+“Oh, you don’t know then?” said Warrender. “I was wondering. He is down with fever, but getting better, I believe, getting better,” he added hurriedly, as Chatty uttered a tremulous cry. “They wrote to his people. We were wondering whether you might not have heard.”
+“And no one thought it worth while to let us know!”
+
+===Chinese===
+
+我想着也许有点扎心：可查蒂没有异议。她倒是说，她愿意住。””她还在想那件事？“”还在，西奥！我想，那件事不扳正过来，她是不会不想的。“”那是万万难成的，妈妈。离婚这个题目，我不发表意见。无论怎么看，这都是件难看的事；可一个男人公开地去求离婚，为的是再娶——我相信，骨子里一般都是这个动机，只是敢把它摆到明面上作证的没有几个。“”西奥！你忘了迪克的处境有多特殊。谁能怪他？不然他能怎样？但愿我不是个不讲究的人——‘离婚’这两个字，我厌恶得不下于任何人：可他能怎样呢？“”依我说，他忍着就是了，别的男人不也只好忍——还该谢天谢地，事情没有更糟。“”你太苛刻了，西奥。我敢说，教你这么苛刻的不是弗朗西丝。难道查蒂的一生被毁掉，连同他自己的一生，是小事一桩吗？人间和天上的律法哪一条能叫他再去——我不信我是不讲究，“沃伦德太太喊道，心里一阵刺痛——她一向自知连一切妇道名节都近乎迂执地恪守，如今却突然被人当作伤风败俗的辩护士来攻击。她那张中年的脸，气恼和羞愧之下红了。”是，我信你不讲究。“西奥说。可他那憔悴额头上的皱纹并没有化开。查蒂方才正指点女仆安顿行李，这时走上前来，止住了这场谈话。沃伦德把母亲和妹妹送上马车，答应晚上”过来“看她们。车门关上后，他又回身突然问：”对了，你们想必有卡文迪什的最新消息吧。他怎么样？“”我们没有消息。你怎么问？他病了？“”哦，你们还不知道？“沃伦德说。”我还纳闷呢。他发热病倒了，不过在好转，我相信在好转，“查蒂颤声一呼，他急忙补上。”他家里接到了信。我们还在猜你们会不会已经听说了。“”竟没有一个人觉得该让我们知道一声！“
+
+===Original===
+
+“Lady Horton thought if you did not know it was better to say nothing: and that if you did it was unnecessary﻿—besides, they are like me, they think it is monstrous that a man should go off with an avowed intention﻿—they think in any case it is better to drop it altogether.”
+“Theo,” said Chatty, in her soft voice, “can we hear exactly how he is?”
+“He is better, he is going on well, he will get all right. But if you should see Lady Horton﻿—”
+Lady Horton was Dick’s elder and married sister, she who had stood by him on the day that was to have been his wedding-day.
+“I think we had better drive on now,” Chatty said. And when Theo’s somewhat astonished face had disappeared from the window, and they were rattling along over the stones, she suddenly said, “Do you think it should have been﻿—dropped altogether? Why should it be dropped altogether? I seem to be a little bewildered﻿—I don’t﻿—understand. Oh, mamma, I had a presentiment that he was ill﻿—ill and alone, and so far away.”
+“He is getting better, dear; he would think it best not to write to make us anxious; probably he has been waiting on day by day. I will go to Lady Horton tomorrow.”
+“And Lady Horton thinks it should be dropped altogether,” said Chatty, in a musing reflective tone. “She thinks it is monstrous﻿—what is monstrous? I don’t﻿—seem to understand.”
+“Let us not think of it till we get home, till we have a little calm and﻿—time.”
+“As if one could stop thinking till there is time!” said Chatty, with a faint smile. “But I feel that this is a new light. I must think. What must be dropped? Am not I married to him, mother?”
+“Oh, my darling, if it had not been for that woman﻿—”
+“But that woman﻿—my thoughts are all very confused. I don’t understand it: perhaps he is not married to me﻿—but I have always considered that I﻿—The first thing, however, is his health, mother. We must see at once about that.”
+“Yes, dear; but there is nothing alarming in it, from what Theo says.”
+The rest of the drive was in silence. They rattled along the London streets in all the brightness of the May evening, meeting people in carriages going out to dinner, and the steady stream of passengers on foot, coming from the parks, coming from the hundred amusements of the new season. Chatty saw them all without seeing them; her mind was taken up by a new strain of thought.
+
+===Chinese===
+
+”霍顿夫人（Lady Horton）想着，你们不知道就索性不说；知道了呢，说了也无谓——再说，他们同我一样，认为一个男人公开打着那样的主意远走他乡，太不像话——他们认为无论如何，最好索性罢手。“”西奥，“查蒂柔声说，”我们能打听到他究竟怎样了吗？“”他好些了，恢复得顺，会好起来的。只是你们要是见着霍顿夫人——“霍顿夫人是迪克已出嫁的姐姐，就是在那本该是他婚礼之日、站在他身边的那一位。”我看咱们这就走吧。“查蒂说。西奥那张不无惊异的脸从车窗外消失，马车轱辘碾过石路，一路咔哒作响，她忽然开口：”你觉得这事本该——索性罢手吗？为什么要索性罢手？我好像有点懵了——我——不明白。哦，妈妈，我早有预感他病了——病着，孤身一人，在那么远的地方。“”他在好转，亲爱的；他准是想着别写信叫我们悬心；多半是一天一天挨着等自己好。我明天就去霍顿夫人那里。“”霍顿夫人也觉得这事该索性罢手。“查蒂说，语调沉吟。”她觉得太不像话——什么太不像话？我——好像不明白。“”到家再想吧，等咱们定一定神，缓一缓——再说。“”说得好像人能等到有时闲了再想似的！“查蒂淡淡一笑。”可我觉得这是个新的亮光。我非想不可。什么该罢手？妈妈，我不已经嫁给他了吗？“”哦，我的宝贝，若不是那个女人——“可那个女人——我的思绪全乱了。我不明白：也许他并没有娶我——可我一直认定我——不过头一件要紧的是他的病，妈妈。这件事得马上打听。“”是，亲爱的；照西奥的话，倒没有什么可怕的。“余下的一程默默无言。五月的黄昏，天光正好，马车咔哒咔哒驶过伦敦街头，迎面是赴宴的车马，还有川流不息的步行人——从公园来，从新一季的百般消遣中来。查蒂看着这一切，又什么都没看见；她的心被一股新起的思绪占满了。
+
+===Original===
+
+She had taken it for granted that all was natural, that Dick was doing the thing that it was right to do: and now she suddenly found herself in an atmosphere of uncertainty to which she was unaccustomed, and in which, for the moment, all her faculties seemed paralysed. Was it monstrous? Ought it to have been dropped? She was so much bewildered that she could not tell what to say.
+Theo and his wife both “came round” in the evening; she with a fragile look as of impaired health, and an air of watching anxiety which it was painful to see. She seemed to have one eye upon Theo always, whatever she was doing, to see that he was pleased, or at least not displeased. It had been her idea to go to Lady Horton’s on the way and bring the last news of Dick. Much better, going on quite well, will soon be allowed to communicate with his friends, was the bulletin which Lady Markland took Chatty aside to give.
+“He has not been able to write himself all the time. The people who have taken care of him﻿—rough people, but very kind, from all that can be presumed﻿—found his father’s address, and sent him word. Otherwise for six or seven weeks there has been nothing from himself.”
+This gave Chatty a little consolation. “Theo says﻿—it is all wrong, that it ought to be dropped,” she said.
+“Theo has become severe in his judgments, Chatty.”
+“Has he? he was always a little severe. He got angry”﻿—Chatty did not observe the look of recognition in Lady Markland’s face, as of a fact *connu*. She went on slowly: “I wish that you would give me your opinion. I thought for a long time I was the first person to be thought of, and that Dick must do everything that could be done to set us right. But now it seems that is not the right view. Mamma hesitates﻿—she will not speak. Oh, will you tell me what you think﻿—!”
+“About,” said Lady Markland, faltering, “the divorce?”
+“I don’t seem to know what it means; that poor creature﻿—do people think she is﻿—anything to him?”
+“She is his wife, my dear.”
+“His﻿—wife! But then I﻿—am married to him.”
+“Dear Chatty, not except in form, a form which her appearance broke at once.”
+Chatty began to tremble, as if with cold. “I shall always feel that I am married to him. He may not be bound, but I am bound﻿—till death do ye part.”
+“My dear, all that was made as if it never had been said by the appearance of the﻿—wife.”
+
+===Chinese===
+
+她一向认定一切顺理成章，认定迪克做的正是该做的事：此刻却突然发现自己落进了一片她所不习惯的疑雾里，在那里面，她一时仿佛全然没了主张。这事当真不像话吗？当真该罢手吗？她懵得说不出话来。晚上，西奥夫妇都“过来”了；她一副娇弱的病后模样，带着一种守望的焦灼——看着叫人心里难受。无论在做什么，她仿佛总有一只眼睛望着西奥，看他高兴，或者至少不恼。顺路去霍顿夫人府上带回迪克最新消息，是她的主意。马克兰夫人把查蒂拉到一边，传达的告示是：好多了，恢复得很顺，很快就可以同亲友通信了。“这一向他自己一直不能动笔。照护他的那些人——粗人，可心肠很好，从种种情形看是这样——找到他父亲的地址，给他父亲捎了信。要不然，这六七个星期里，他本人一个字也没有。”这给了查蒂一点安慰。“西奥说——全错了，本该罢手的。”她说。“西奥论断起人来变得苛刻了，查蒂。”“是吗？他素来就有点苛刻。他还发过火”——查蒂没有留意马克兰夫人脸上那会意的神色，像认出了一桩*早已知道*（connu）的事。她慢慢说下去：“但愿你把你的看法告诉我。有很长一段时间，我以为头一个该考虑的是我，迪克必须竭尽所能把我们扳正过来。可如今看来，这不是对的看法。妈妈迟疑——她不肯说。哦，你告诉我你是怎么想的——！”“关于，”马克兰夫人迟疑着说，“离婚？”“我好像不知道这两个字是什么意思；那个可怜人——人们是不是觉得她于他——还算什么？”“她是他的妻子，亲爱的。”“他的——妻子！那我——岂不是嫁给了他。”“亲爱的查蒂，那只是个形式罢了，一个她一露面就当场打破的形式。”查蒂发起抖来，像冷似的。“我会永远觉得自己嫁给了他。他可以不受约束，可我受着——直到死亡将我们分开。”“亲爱的，那一切，在那位——妻子一露面的时候，就当作从没说过一样作罢了。”
+
+===Original===
+
+Chatty shivered again, though the evening was warm. “That cannot be,” she cried. “He may not be bound, but I am bound. I promised. It is an oath before God.”
+“Oh, Chatty, it was all, all made an end of when that woman appeared. You are not bound, you are free; and I hope, dear, when a little time has passed﻿—”
+Chatty put up her hand with a cry. “Don’t!” she said. “And do you mean that he is bound to her?﻿—oh, I am sorry for her, I am sorry for her﻿—to one who has forsaken him and gone so far, so very far astray, to one who has done things that cannot be borne, and not to me﻿—by the same words, the same words﻿—which have no meaning to her, for she has left him, she has never held by him, never; and not to me, who said them with all my heart, and meant them with all my heart, and am bound by them forever and ever?” She paused a little, and the flush of vehemence on her cheek and of light in her eye calmed down. “It is not just,” she said.
+“Dear Chatty, it is very hard, harder than can be said.”
+“It is not just,” said Chatty once more, her soft face falling into lines in which Lady Markland saw a reflection of those which made Theo’s countenance so severe.
+“So far as that goes, the law will release him. It would do so even here. I do not think there is any doubt of that﻿—though Theo says﻿—but I feel sure there is not any doubt.”
+“And though the law does release him,” said Chatty, “and he comes back, you will all say to me it must be dropped, that it is not right, that he is divorced, that I must not marry him, though I have married him. I know now what will happen. There will be Minnie and Theo﻿—and even mamma will hesitate, and her voice will tremble. And I don’t know if I will have strength to hold out,” she cried, with a sudden burst of tears. “I have never struggled or fought for myself. Perhaps I may be a coward. I may not have the strength. If they are all against me, and no one to stand by me, perhaps I may be unjust too, and sacrifice him﻿—and myself.”
+This burst of almost inaudible passion from a creature so tranquil and passive took Lady Markland altogether by surprise.
+
+===Chinese===
+
+查蒂又是一阵战栗，虽然晚上天气暖和。“不可能这样，”她喊道。“他可以不受约束，可我受着。我许诺过。那是当着上帝起的誓。”“哦，查蒂，那个女人一露面，那一切、一切就都了结了。你不受约束，你是自由的；而且我希望，亲爱的，等过些时日——”查蒂抬手掩住，喊了一声。“别说！”她说。“你是说，他倒是受她约束的？——哦，我怜惜她，我怜惜她——可偏偏对一个抛弃了他、走了那么远、那么远歧路的人，对一个做下的事不堪忍受的人，他受着约束；却不受我的——凭着同样的言语，同样的言语——那言语于她毫无意义，因为她离开了他，从没守着他，从来没有；却不受理当如此的我——我全心全意说出它们、全心全意信着它们、被它们约束到永永远远的我？”她顿了顿，颊上激出的红、眼里燃起的光，渐渐平了下去。“这不公正。”她说。“亲爱的查蒂，这很苦，苦得说不出。”“这不公正。”查蒂又说了一遍，那张温柔的脸绷出了几道纹路——马克兰夫人在那纹路里，看见了叫西奥的脸显得那样严酷的线条的影子。“就这一点而言，法律会放他自由。哪怕在这儿也会。这一点我不认为有什么可疑——虽说西奥说——可我确信没有可疑。”“就算法律放他自由，”查蒂说，“就算他回来了，你们也都会对我说：这事必须罢手，这样不对，他是离过婚的，我嫁不得他——尽管我已经嫁过他。如今我知道往后会怎样了。会有明妮和西奥——连妈妈也会迟疑，她的声音会发颤。我不知道自己撑不撑得住，”她喊道，眼泪蓦地涌出来。“我从来没有为自己争过、拼过。也许我是个懦夫。也许我没有那个力气。要是他们全都反对我，没有一个人站在我这边，说不定我也会不公正起来，牺牲他——也牺牲我自己。”这一阵几乎听不见的激愤，出自这样恬静柔顺的人，马克兰夫人全然怔住了。
+
+===Original===
+
+Chatty, so soft, so simple, so yielding, driven by cruel fate into a position so terrible, feeling everything at stake, not only her happiness but the life already spoiled and wasted of the man she loved, feeling too that on herself would depend the decision of all that was to follow, and yet seized by a prophetical terror, a fear which was tragic, lest her own habit of submission should still overwhelm all the personal impulse, and sweep away her very life. The girl’s face, moved out of all its gentle softness into the gravity almost stern which this consciousness brought, was a strange sight.
+“I do not count for much,” said Lady Markland. “I cannot expect you to think much of me, if your own sister, and your brother, and even your mother, as you fear, are against you: but I will not be against you, Chatty. So far as I can I will stand by you, if that will do you any good.”
+“Oh yes, it will do me good,” cried Chatty, clasping her hands; “it does me good already to talk to you. You know I am not clever, I don’t go deep down into things,” she added after a moment. “Minnie always said I was on the surface: but I never thought until today, I never thought﻿—I have just been going on, supposing it was all right, that Dick could set it all right. And now it has burst upon me. Perhaps after all mamma will be on my side, and perhaps you will make Theo﻿—” here she paused instinctively, and looked at her sister-in-law, feeling in the haste and rush of her own awakened spirit a sudden insight of which she had not been capable before.
+Lady Markland shook her head. She was a little sad, a little overcast, not so assured in her gentle dignity, slightly nervous and restless, which was unlike her. “You must not calculate on that,” she said. “Theo﻿—has his own way of looking at things. It is right he should. We would not wish him to be influenced by﻿—by anyone.”
+“But you are not﻿—anyone.”
+“No, indeed. I am no one, in that point of view. I am his wife, and ought to take my views from him, not he his from me; and besides,” she said, with a little laugh, “I am, after all, not like an old acqu﻿—not like one he has known all his life, but comparatively new, and a stranger to his ways of thinking﻿—to any of his ways of thinking﻿—and only learning how he will look at this and that; you don’t realise how that operates even when people are married.
+
+===Chinese===
+
+查蒂，这样温柔、这样单纯、这样柔顺，被残忍的命运逼进这样可怕的境地，觉得一切都押上了赌注——不只是她的幸福，还有她所爱的人已被糟蹋蹉跎的一生——又觉得往后一切的裁决都系于她一身；然而却被一种预言般的恐怖、一种悲剧性的恐惧攫住，唯恐自己那顺从的老习惯还会压倒全部的自主之心，把她这条命本身也卷走。这张脸素来温婉柔和，此刻被这番自觉逼出一种近乎峻厉的凝重——那是一副奇异的景象。“我人微言轻，”马克兰夫人说。“你的亲姐姐、你的哥哥，甚至你母亲——如你所怕——都反对你，我不能指望你把我看得很重：可我不会反对你，查蒂。只要我做得到，我会站在你这边——若这于你有些用处。”“哦，有用，”查蒂喊道，双手交握；“同你说说话，已经于我有用了。你知道我不聪明，不会往深处想，”她顿了顿又道。“明妮总说我浮在面上：可我直到今天才想，从没想过——我一直就这么走下去，想着一切都会好的，迪克能把一切扳正。如今它一下子砸到我眼前。也许妈妈终究会向着我，也许你能叫西奥——”说到这里她本能地停住，望着这位嫂子；在她自己那被唤醒的心性匆匆奔涌之间，她忽然生出一种洞察，是从前不曾有过的。马克兰夫人摇了摇头。她有点伤感，有点阴郁，温柔端庄里少了往日的从容，微微有些不安、有些躁动——这不像她。“这一点你可不能指望。”她说。“西奥——看事情有他自己的路数。他理当如此。我们也不愿意他受——受什么人的影响。”“可你不是——什么人。”“不，确实不是。从那个角度说，我谁也不是。我是他的妻子，我的看法理当随他，而不是他的随我；再说，”她轻笑道，“我到底不是老相识——不是他打小认识的人，而是半路来的，对他思想的路数是个外人——对他任何思想的路数都是——如今才在一点点摸清他这样那样的事会怎么看；人就是结了婚，这一点起多大作用，你是体会不到的。
+
+===Original===
+
+Theo has very distinct views﻿—which is what he ought to have. The pity is that﻿—I have lived so much alone﻿—I have too. It is a great deal better to be blank,” she said, laughing again. Her laugh was slightly nervous too, and it seemed to be intended for Theo, whose conversation with his mother had now paused, and who was occasionally glancing, not without suspicion, at his wife and sister in the corner. Did she laugh to make him think that there was nothing serious in their talk? She called to him to join them, making room upon the sofa. “Chatty is tired,” she said, “and out of spirits. I want to try and amuse her a little, Theo, before Mrs. Warrender takes her away.”
+“Amusement is the last thing we were thinking of,” he said, coming forward with a sort of surly opposition, as if it came natural to him to go against what she said. “My opinion is that she should go down to the country at once, and not show at all in town this season. I don’t think it would be pleasant for any of us. There has been talk enough.”
+“There has been no talk that Chatty need care for,” said Lady Markland quietly; “don’t think so, pray don’t think so. Who could say anything of her? People are bad enough in London, but not so bad as that.”
+“Nevertheless, mother,” said Theo, “I think you and I understand each other. Chatty and you have been enjoying yourselves abroad. You never cared for town. It would be much better in every sense that you should go home quietly now.”
+“We intended nothing else,” said Mrs. Warrender, with a slight irritation, “though I confess I see no reason. But we need not discuss that over again. In the end of the week﻿—”
+“But this is only Monday. You cannot have anything to keep you here for days. I think you should go tomorrow. A day’s rest is surely enough.”
+“We have some people to see, Theo.”
+“If I were you I would see nobody. You will be sure to meet with something unpleasant. Take Chatty home, that is far the best thing you can do. Frances would say the same if she had not that unfortunate desire to please everybody, to say what is agreeable, which makes women so untrustworthy. But my advice is, take Chatty home. In the circumstances it is the only thing to do.”
+Chatty rose from where she had been seated by Lady Markland’s side. “Am I to be hidden away?” she said, her pale face flushing nervously. “Have I done anything wrong?”
+
+===Chinese===
+
+西奥的见解非常分明——他也理当如此。可惜的是——我独居得太久——见解也太分明。还是一片空白好得多。”她又笑着说。她这笑也带点紧张，似乎是笑给西奥听的——他同母亲的谈话这时停了，正不时朝角落里的妻子和小姨子瞥上一眼，不无猜疑。她笑，是要让他以为她们的谈话并无要紧事吗？她唤他过来同坐，在沙发上让出位子。“查蒂累了，”她说，“精神也不济。我想想法子让她开开心，西奥，趁沃伦德太太还没带她走。”“开心是我们最顾不上想的事。”他说着走上前来，带着一股愠怒的对抗劲儿，仿佛同她唱反调是他的天性。“依我看，她该立刻下乡去，这个社交季干脆别在城里露面。我想这对我们谁都体面些。闲话已经够多了。”“并没有什么查蒂该放在心上的闲话。”马克兰夫人安静地说；“别这么想，千万别这么想。谁能说她一个字？伦敦人坏是够坏的，可还不至于坏到那个地步。”“尽管如此，妈妈，”西奥说，“我想你我彼此心里有数。查蒂和你在外面也玩够了。你从来不爱城里。无论从哪头说，你们现在悄悄回家去都好得多。”“我们也本没有别的打算，”沃伦德太太说，带一点愠意，“虽说我承认我看不出有什么道理。不过这不必再议了。到周末——”“可今天才星期一。你们不可能还有什么事要在这儿耽搁几天。我看你们明天就走。歇一天总尽够了。”“我们还要见几个人，西奥。”“换了我，谁也不见。你们准会撞上不痛快的事。带查蒂回家，那是你能做的顶好的事。弗朗西丝也会这么说——若不是她有那个倒霉的毛病，只想讨每一个人好、只拣好听的说，那毛病把女人弄得这么靠不住。可我的忠告是：带查蒂回家。眼下的情形，只有这一条路可走。”查蒂从马克兰夫人身边站起来。“是要把我藏起来吗？”她说，苍白的脸激动得发红。“我做错了什么事？”
+
+===Original===
+
+“How silly to ask such questions. You know well enough what I mean. You have been talked about. My mother has more experience; she can tell you. A girl who has been talked about is always at a disadvantage. She had much better keep quite quiet until the story has all died away.”
+“Mother,” cried Chatty, holding out her hands, “take me away then tonight, this moment, from this horrible place, where the people have so little heart and so little sense.”
+
+===Chinese===
+
+“问这种问题多傻。我的意思你清楚得很。人家嚼过你的舌头。我母亲阅历多；她会告诉你。一个被人家嚼过舌头的姑娘总是吃亏的。她最好安安静静待着，等这事风平浪静。”“妈妈，”查蒂伸出双手喊道，“那就今晚带我走，这就带我走，离开这个可怕的地方——这儿的人，心肠这样少，头脑也这样少。”
+
+## XLVII / 第四十七章
+===Original===
+
+“What was Chatty saying to you? I rely upon your good sense, Frances, not to encourage her in this sentimental folly.”
+“Is it sentimental folly? I think it is very true feeling, Theo.”
+“Perhaps these are interchangeable terms,” he said, with the angry smile she knew so well; “but without discussing that matter I am determined that this business shall go no farther. A sister of mine waiting for a married man till he shall be divorced! the very thought makes my blood boil.”
+“Surely that is an unnecessarily strong statement. The circumstances must be taken into consideration.”
+“I will take no circumstances into consideration. It is a thing which must not be. The Cavendishes see it in precisely the same light, and my mother﻿—even my mother begins to hear reason.”
+Lady Markland made no reply. They were walking home, as their house was close at hand, a house taken for the season, in which there was not the room and space of the country, nor its active interests, and which she, having come there with much hope in the change, would already have been glad to exchange for Markland, or the Warren, or almost any other place in the world. He walked more quickly than suited her and she required all her breath to keep up with him; besides that she was silenced by what he said to her, and did not know how to reply.
+“You say nothing,” he continued after a moment, “from which I conclude that you are antagonistic and mean to throw your influence the other way.”
+“Not antagonistic: but I cannot help feeling very much for Chatty, whose heart is so much in it, more perhaps than you think.”
+“Chatty’s heart doesn’t trouble me much,” he said carelessly. “Chatty will always obey whatever impulse is nearest and most continuous, if she is not backed up on the other side.”
+“I don’t believe you realise the strength of her feelings, Theo. That is what she is afraid of, not to be strong enough to hold out.”
+“Oh! So you have been over that ground with her already!”
+“She spoke to me. She was glad of the opportunity to relieve her mind.”
+“And you promised to stand by her?” he said.
+Lady Markland had been a woman full of dignity and composure. She was so still to all outward appearance, and the darkness concealed the flush that rose to her face; But it could not conceal the slight tremor with which she replied after a pause: “I promised not to be against her at least.”
+
+===Chinese===
+
+“查蒂刚才同你说什么来着？我指望你有这份见识，弗朗西丝——别去怂恿她这种多情的痴愚。”“这算多情的痴愚吗？我看这是非常真挚的情感，西奥。”“或许这两样本就是一回事，”他说，带着她熟稔的那种含怒的笑；“可这层且不去理论，我拿定主意，这桩事不能再往前走一步。我的妹妹守着一个有妇之夫，等他离婚！光这么一想，我血就往头上涌。”“这话未免太重了。总得把处境考虑进去。”“什么处境我都不考虑。这事就是不行。卡文迪什家所见与此一模一样，我母亲——连我母亲也开始听得进道理了。”马克兰夫人没有作声。两人正走回家去——宅子就在近处，是为一季租下的，里头既没有乡下的宽敞余地，也没有乡下那些活泛的营生；她来时对这番换环境还抱着许多指望，如今却巴不得拿它换马克兰，换沃伦，或者世上随便哪个别的地方。他走得比她的步子快，她得攒足了气力才跟得上；何况他那番话也把她嘨住了，她不知怎么回答。“你不说话，”他顿了片刻又道，“由此我断定，你是站在对面一边，打算把你那份影响往那头使。”“不是对着干：只是我不由得非常心疼查蒂，她的心全在这上头——只怕比你想的还多。”“查蒂的心烦不着我。”他淡淡地说。“只要没人从另一头给她撑腰，查蒂永远会顺从离她最近、最不停歇的那股劲儿。”“我不信你看出了她感情的分量，西奥。她自己怕的正是这个——怕自己撑不到底。”“哦！这么说着这块地你已经同她踩过一遍了！”“是她同我说的。得着机会吐一吐心曲，她很高兴。”“你就答应站在她那边了？”他说。马克兰夫人原是个端庄沉静的女人。如今外表也依然如此；夜色遮住了她涌上脸来的红晕，却遮不住她停了一停、回话时那一丝颤音：“我答应的，至少是不反对她。”
+
+===Original===
+
+A flood of angry words rose to Theo’s lips, the blood mounted to his head. He had taken the bias so fatal between married people of supposing when his wife disagreed with him that she did it on purpose, not because she herself thought so, but because it was opposition. Perhaps this was because of that inherent contempt for women which is a settled principle in the minds of so many men, perhaps because he had been used to a narrow mind and opinions cut and dry in the case of his sister, perhaps even because of his hot adoration and faith in Lady Markland as perfect. To continue perfect in his eyes, after their marriage, she would have needed to agree always with him, to think his thoughts. He exacted this accord with all the susceptibility of a fastidious nature, which would be content with no forced agreement, and divined in a moment when an effort was required to conform her opinions to his. He would not tolerate such an effort. He would have had her agree with him by instinct, by nature, not even by desire to please him, much less by policy. He could not endure to think of either of these means of procuring what he wanted. What he wanted was the perfect agreement of a nature which arrived at the same conclusions as his by the same means, which responded before he spoke, which was always ready to anticipate, to give him the exquisite satisfaction of feeling he was right by a perpetual seconding of all his decisions and anticipation of his thoughts. Had he married a young creature like Chatty, ready to take the impress of his more active mind, he might have found other drawbacks in her to irritate his amour propre, and probably would have despised her judgment in consequence of her perpetual agreement with him. But the fact was that he was jealous of his wife, not in the ordinary vulgar way, for which there was no possibility, but for every year of additional age, and every experience, and all the life she had led apart from him. He could not endure to think that she had formed the most of her ideas before she knew him: the thought of her past was horrible to him. A suspicion that she was thinking of that, that her mind was going back to something which he did not know, awoke a sort of madness in his brain. All this she knew by painful intuition now, as at first by discoveries which startled her very soul, and seemed to disturb the pillars of the world.
+
+===Chinese===
+
+千言万语的气话涌上西奥的嘴边，血直往头上冲。夫妻之间有一种致命的偏向，他沾染上了：妻子同他意见相左时，他便认定她是故意的——不是因为她自己这么想，而是为了作对。这也许是因为男人心里那种根深蒂固的、对女人的轻蔑——这东西在许许多多男人心里是条定了的原则；也许是因为他习惯了妹妹那样狭小现成的头脑和意见；也许，还因为他对马克兰夫人爱得火热、奉为完人。婚后要想在他眼里继续完美，她就得永远同他一致，想他所想。他以一种挑剔天性全部的敏感来强求这份一致——勉强凑出的一致他不肯要，她一需要费劲把意见凑向他，他立刻就察觉。这种费劲他不能容忍。他要她凭本能、凭天性同他一致——连为了讨他喜欢都不是，更不用说出于心计。一想到这两条得到他所要之物的路子，他就受不了。他要的，是一种天性的完美契合：凭着同他一样的路数得出同他一样的结论，他话未出口先有回应，时时预备着先他一步，用对他一切决定的不断附和、对他心思的时时先知，给他那种“我是对的”的妙不可言的满足。他若娶的是查蒂那样年轻的生命，随时可以被他那更强势的头脑打下印子，他也许会在她身上发现别的短处来刺他的自尊，而且多半会因为她永远附和他而看轻她的见识。可事实是，他嫉妒他的妻子——不是寻常那种庸俗的吃醋，那全无可能——而是嫉妒她多出来的每一年岁、每一段阅历、她在他之外过过的全部生活。一想到她的大半见解是在认识他之前就形成了的，他就受不了：她的过去，于他是一桩可怕的事。只要疑心她正想着那个，疑心她的心思退回到某件他不知道的事上去，他脑子里就会醒来一种疯狂。这一切，她如今凭着痛苦的直觉全知道——当初却是靠一个个发现，每一个都惊动她的魂魄，仿佛撼动了世界的柱石。
+
+===Original===
+
+She was aware of the forced control he kept over himself, not to burst forth upon her, and she would have fled morally, and brought herself round to his ideas and sworn eternal faith to him, if it would have done any good. But she knew very well that his uneasy nature would not be satisfied with that.
+“I might have divined,” he said, after a long pause, during which they went quickly along, he increasing his pace unawares, she losing her breath in keeping up with him, “that you would see this matter differently. But I must ask, at least, that you won’t circumvent us, and neutralise all our plans. The only thing for Chatty to do is to drop it altogether, to receive no more letters, to cut the whole concern. It is a disreputable business altogether. It is better she should never marry at all than marry in that way.”
+“I feel sure, Theo, that except in this way she will never marry at all﻿—if you think that matters.”
+“If I think that matters! It is not very flattering to me that you should think it doesn’t matter,” he said.
+And then they reached their house, and he followed her into the drawing-room, where one dim lamp was burning, and the room had a deserted look. Perhaps that last speech had been a little unkind. Compunction visited him not unfrequently. He seated himself at the little table on which the lamp was standing, as she took off her hat and recovered her breath. “Since we are at home, and alone for once in a way,” he said, more graciously, “which happens seldom enough, I’ll read to you for an hour, if you like, Frances; that is, if you have no letters to write.”
+There was a little irony in the last words, for Lady Markland had, if the truth must be told, a foible that way, and liked, as so many women do, the idea of having a large correspondence, and took pleasure in keeping it up. She answered eagerly that she had no letters to write (though not without a glance at her table where one lay unfinished) and would like his reading above everything: which was so far true that it was a sign of peace, and an occupation which he enjoyed. She got her work while he got the book, not without a horrible sense that Geoff, always wakeful, would have heard her come in, and would call for her, nor without a longing desire to go to him, if only for a moment, which was what she had intended to do.
+
+===Chinese===
+
+她觉得出他在强自按捺，没有冲她发作；倘若有益，她情愿在精神上败退，把自己的想法扭到他的轨道上，对他起誓永世信从。可她太清楚，他那不安分的性子并不以此为足。“我本该料到，”他隔了好久才开口——这一路两人走得飞快，他不自觉越走越急，她跟上他都接不上气——“你看待这事会同我不一样。可我至少得要求你：别绕着我们使绊子，把我们全盘的计划揽黄。查蒂唯一的出路就是一刀两断：不再收信，整桩事一刀两断。这从头到尾是件不光彩的事。她宁可一辈子不嫁，也不能那样嫁。”“我确信，西奥，不这样嫁，她就一辈子不会嫁——如果你觉得这事要紧的话。”“如果我觉得这事要紧！你倒觉得它不要紧，这于我可不算什么恭维。”他说。说着到了家门口，他随她进了客厅。客厅里一盏昏灯亮着，屋子一副冷清相。也许末了那句话有点不厚道。良心的刺痛，他倒不是不常受。她在摘帽子、匀气息，他在灯旁的小桌边坐下。“既然到了家，难得有这么一回两人独处，”他说，口气和婉了些，“这种时候可不多——我给你念一个钟头的书吧，你要是愿意，弗朗西丝；就是说，你没有要写的信的话。”末一句里带一点讥诮，因为说句实话，马克兰夫人有这个癖好——同许许多多女人一样，喜欢有一大摊通信，并乐于经营。她急忙答说她没有信要写（虽不免朝自己桌上瞟了一眼——那儿正摊着一封没写完的）——他念书她喜欢得胜过一切：这话倒也不全假，因为那是和好的兆头，又是他喜欢的一桩消遣。她去拿针线，他去拿书；她心里怀着一种可怕的预感——杰夫那个夜猫子准听见她回来了，会唤她——也怀着一种渴切的想望，想去看看他，哪怕只一会儿——这本是她方才打算做的事。
+
+===Original===
+
+Perhaps it was to prevent this that Theo had been so ready with his offer, and so sensitive was he to every impression that the poor lady felt a thrill of terror lest her half-formed intention, or Geoff’s waking, might thrill through the atmosphere to her husband’s mind, and make him fling down the book with impatience. She got her work with a nervous haste, which it seemed he must divine, and seated herself opposite to him. “Now, I am ready,” she said.
+Poor Lady Markland! He had not read a page﻿—a page to which she gave the most painful attention, trying not to think that the door might open any moment, and the nurse appear begging her to speak a word to Lord Markland﻿—when a faint cry reached her ears. It was faint and far away, but she knew what it was. It was the cry of “Mamma,” from Geoff’s bed, only given forth, she knew, after much tossing and turning, and which a year ago she would have heard from any corner of the house and flown to answer. She started when she heard it, but she had been so much on the alert, and prepared for some interruption of the kind, that she hoped Theo did not see the little instinctive movement “Mamma!” She sat with a nervous thrill upon her, taking no notice, trying to listen, seeing in the dark the little sleepless boy tossing upon his uneasy pillow, and calling in vain for his mother, but resisting all the impulses both of heart and habit. If only Theo might not hear! After a while, however, Theo’s ear caught the sound. “What’s that?” he said sharply, stopping and looking at her across the table. Alas! the repressed agitation in her smile told its own story to Theo. He knew that she pretended to listen, that she knew very well what it was. “*That*” she said, faltering. “What? Oh! it sounds like Geoff calling﻿—someone.”
+“He is calling *you*; and you are dying to be with him, to rush upstairs and coax and kiss him to sleep. You are ruining the boy.”
+“No, Theo. It is probably nurse he is calling. He sleeps so badly,” she said, with a broken voice, for the appeals to mamma came quicker, and she felt as if the child was dragging at her very heartstrings.
+“He would have slept better, had he been paid less attention to; but don’t let me keep you from your boy,” he said, throwing down the book on the table. She made an attempt at an appeal.
+“Theo! please don’t go away. I will run for a moment, and see what is the matter.”
+
+===Chinese===
+
+西奥抢先开出那个提议，也许正是为了拦下这一茬；他对每一丝动静都敏感到这个地步，可怜的夫人竟感到一阵战栗的惶恐——生怕她那半个心眼的打算，或杰夫的醒来，会顺着这屋里的空气颤到她丈夫的心里，惹他不耐烦地把书摔下。她神经兮兮地急急取来针线——这一急他想必察觉得到——在他对面坐下。“好了，我准备好了。”她说。可怜的马克兰夫人！他念了还不到一页——那一页她听得最痛苦专注，一面竭力不去想那扇门随时会开、奶妈随时会出现，求她去同马克兰勋爵说句话——一声微弱的呼唤传进她耳朵。那声音又轻又远，可她知道那是什么。是“妈妈”，从杰夫床上发出的——她知道，那必是翻来覆去许久之后才喊出来的；一年前，这声音无论从宅子哪个角落发出，她都会听见、都会飞奔过去。听见声音她一惊；可她一直提着心、早防着这一类的打断，只盼西奥没看见她那下本能的悸动。“妈妈！”她坐在那里，浑身一阵紧张的战栗，不作理会，强自听着书，黑暗里却看见那个无眠的小男孩在枕上翻腾，徒然唤着母亲——她抵抗着心和习惯的双重冲动。但愿西奥别听见！然而过了一会儿，西奥的耳朵还是捉住了那声音。“那是什么？”他厉声说，停住，隔着桌子看她。唉！她脸上强抑的激动，自己向西奥招了供。他知道她在装作细听，知道她一清二楚那是什么。“*那个*嘛，”她结巴着说，“什么？哦！听着像是杰夫在叫——叫人。”“他在叫*你*；你恨不得马上到他身边，冲上楼去哄他、亲他入睡。你这是在毁这孩子。”“不是，西奥。他叫的多半是奶妈。他睡得坏极了。”她说，声音都碎了——那一声声唤妈妈的来得更急了，她觉得那孩子是在拽她的心弦。“少宠着他，他倒睡得好些；不过别让我拦着你疼儿子。”他说着把书摔在桌上。她试着懃求。“西奥！请别走开。我就跑上去看一眼，看看是怎么了。”
+
+===Original===
+
+“You can do what you please about that: but you are ruining the boy,” said Warrender. And then he began to hum a tune, which showed that he had reached a white heat of exasperation, and left the room. She sat motionless till she heard the street door closed loudly. Her heart seemed to stand still: yet was there, was it possible, a certain relief in the sound? She stole upstairs noiselessly and into Geoff’s room and threw herself down by the bedside. “Oh, Geoff, what is the matter?” she asked: though her heart had dragged her so, there was in her tone a tender exasperation too.
+“I can’t sleep,” the boy said, clinging to her, with his arms round her neck.
+“But you must try to sleep﻿—for my sake. Don’t toss about, but lie quite still, that is far the best way.”
+“I did,” said Geoff, “and said all the poetry I knew, and did the multiplication table twice. I wanted you. I kept quiet as long as I could﻿—but I wanted you so.”
+“But you must not want me. You are too big to want your mother.”
+“I shall never be too big, I want you always,” said Geoff, murmuring in the dark, with his little arms clinging close round her neck.
+“Oh, Geoff, my dearest boy! but for my sake you must content yourself﻿—for my sake.”
+“Was he angry?” the child asked, and in the cover of the darkness he clenched his little hands and contracted his brows; all of which she guessed, though she saw not.
+“That is not a question to ask,” she said. “You must never speak to me so; and remember, Geoff﻿—they say I am spoiling you﻿—I will never come when you call me after tonight.”
+But Lady Markland’s heart was very heavy as she went downstairs. She had put her child away from her; and she sat alone in the large still drawing-room all the evening, hearing the carriages come and go outside, and hansoms dashing up which she hoped might be coming to her own door. But Theo did not come back. This was one of many evenings which she spent alone, in disgrace, not knowing how to get her pardon, feeling guilty, yet having done nothing. Her second venture had not brought her very much additional happiness so far.
+
+===Chinese===
+
+“那随你的便：只是你正在毁这孩子。”沃伦德说。接着他哼起一支曲子来——这表明他的恼怒已到了白热的火候——随后出了房门。她一动不动坐着，直到听见临街的大门砰然关上。她的心仿佛停了跳：可那声响里，可能吗，竟还有几分轻松？她蹑手蹑脚上了楼，进了杰夫的房间，扑倒在床边。“哦，杰夫，怎么了？”她问——心虽被拽得这样疼，语气里却也带着一点温柔的嗔怪。“我睡不着。”孩子说，搂住她，两条小胳膊绕着她的脖颈。“可你得想法子睡——为了我。别翻来覆去，静静地躺着，那样最容易睡着。”“我试了，”杰夫说，“把我会的诗全背了，乘法口诀背了两遍。我想要你。我憋着不出声，憋到不能再憋——可我太想要你了。”“可你不能要我。你这么大了，不能再离不开妈妈。”“我永远也不会大到不要你，我永远要你。”杰夫说，在黑暗里喃喃着，小胳膊紧紧绕住她的脖颈。“哦，杰夫，我最亲的宝贝！可为了我，你得忍一忍——为了我。”“他生气了吗？”孩子问；借着黑暗的遮掩，他攢紧了小拳头，皱起了眉头——这一切她虽看不见，却全猜到了。“这话不许问。”她说。“以后再不许这样同我说话；还有，记住，杰夫——人家说我在惯坏你——过了今夜，你再唤我，我再也不会来了。”可下楼的时候，马克兰夫人的心沉甸甸的。她把自己的孩子推开了；整个晚上，她独自坐在那间空寂的大客厅里，听着外面车来车往，听着一辆辆双轮车疾驰而至——她盼着哪一辆是冲自家门口来的。可西奥没有回来。这是她独守的许多个夜晚之一：带着失宠之身，不知怎样才能求得宽宥，自觉有罪，却什么也没做。她的第二段姻缘，至今没有给她添来多少幸福。
+
+## XLVIII / 第四十八章
+===Original===
+
+“Two little girls. He came over to tell us yesterday. Poor Theo! He is pleased, of course, but I think half ashamed too. It seems a little ridiculous to have twins, and the first.”
+“I can’t think how you can say it is ridiculous. It is very interesting. But nowadays people seem to be ashamed of having children at all. It used to be thought the strength of a country, and doing your duty to the state. But people have different notions now.”
+“Well,” said the rector, “I should have thought Theo would be pleased; for he likes to be original in everything, and two little girls are as unlike as possible to one little boy.”
+Mrs. Warrender’s eyes shot forth a gleam, half of humorous acquiescence, half of irritation, that Mr. Wilberforce should have divined her son’s state of mind. She had come to the Warren with Chatty for a few weeks, for what they called “change,” though the change of a six miles’ journey was not much. The Warren bore a very different aspect now from that which it had borne in former days. It was light and cheerful; some new rooms had been built, which broke the commonplace outlines of the respectable house. It was newly furnished with furniture as unlike as possible to the mahogany catafalques. Only the hall, which had been old-fashioned and harmonious, in which Chatty was attending to the flowers, was the same; and so far as that went, it might have been the very same day on which Dick Cavendish had paid his first visit, when Chatty with her bowl of roses had walked in, as he said, into his heart. There were still roses of the second bloom, with the heat of July in their fervent heart, and she stood at the table arranging them, changed, indeed, but not so changed as to affect the indifferent spectator, to whom she still seemed a part of the background, a figure passive though sweet, with no immediate vocation in life. Old Joseph, too, was in the depths of the hall, just visible, doing something﻿—something that was not of the least urgency or importance, but which kept him about and hearing all that passed. He and his old wife were in charge of the Warren, in the present changed days, and though they both half resented the fact that the young master had abandoned his own house, they were yet more than half pleased to have this tranquillity and ease at the end of their long service.
+
+===Chinese===
+
+“两个小姑娘。他昨天过来告诉我们的。可怜的西奥！他当然高兴，可我想也有一半害臊。一来就是双胞胎，头一胎，多少有点可笑。”“我不明白你怎么能说可笑。这有趣得很。如今的人，好像生了孩子都要害臊似的。从前人们把那当作国家的元气，是对国家尽本分。如今的人念头不一样了。”“嗯，”教区牧师说，“我倒以为西奥该高兴才是；他凡事都喜欢别出心裁，而两个小姑娘同一个男孩，可是再不像不过了。”威尔伯福斯先生竟把她儿子的心思猜了个透，沃伦德太太眼里闪出一道光——一半是好笑的默认，一半是恼意。她同查蒂来沃伦住几个星期，为的是她们所谓的“换换环境”——虽说六英里路的换法，实在换不出多少名堂。如今的沃伦，同往日光景已大不相同。它明亮欢快了；添盖了几间新屋，打破了那座体面宅子平淡的轮廓。屋里的家具也是新置的，同从前那些桃花心木的灵柩架毫无相似之处。只有那间厅堂还是旧式的、浑然一体的老样子，查蒂正在里面照料花；单就它而言，今天简直就可能同迪克·卡文迪什初来访的那一天一模一样——那一天，端着一钵玫瑰的查蒂走进来，用他的话说，走进了他的心里。二度开的玫瑰还有，热烈的花心里含着七月的暑气；她站在桌边插着花——人是变了，却还没有变到能惊动漠然旁观者的地步；在他们眼里，她仍是这背景的一部分，一个甜美然而被动的身影，眼前谈不上什么人生的使命。老约瑟夫也在厅堂深处，影影绰绰看得见，正忙着什么——一件毫不紧急、毫不打紧的事，却把他留在近旁，什么话都听在耳里。在这变了的时日里，看守沃伦的是他们老两口；虽说少爳撂下自家的宅子，两位老人心里多少有点不忿，可长年的差事到头来换来这份清闲安逸，他们又多半是乐意的。
+
+===Original===
+
+To do them justice, they had been glad to receive their old mistress and her daughter, welcoming them as visitors with a sense of hospitality, and declaring that they did not mind the trouble, notwithstanding that Joseph’s health was bad, and late dinners had always been an affliction to his wife.
+“I hope,” Mrs. Warrender said, “that the two little girls will soon make their own welcome, as babies have a way of doing﻿—and make everybody certain that they are much sweeter than any one little boy.”
+This was how Theo’s mother took the sting out of the rector’s speech, which was not intended to have any sting, and was only a stray gleam of insight out of a confused realisation of the state of affairs; but it was so true that it was difficult to believe it was that, and no more. The Wilberforces had come to inquire, not only for Lady Markland and her babies, but into many other things, could they have found the opportunity. But Chatty’s presence stopped even Mrs. Wilberforce’s mouth. And when they went in to inspect all the improvements and the new decorations and furniture, Chatty came after them, and followed everywhere, which seemed very strange to the rector’s wife. Did she mean to prevent them from talking? Was that her purpose? She took little part in the conversation. She was more silent than she had ever been, though she had never been given to much talk; and yet she came with them wherever they went, putting an effectual stop to the questions that quivered on the very edge of Mrs. Wilberforce’s lips. Nor had the rector the sense, which he might so easily have had, to engage her in talk, to occupy her attention, and leave his wife free to speak. Anybody but a man would have had the sense to have done so, but a man is an unteachable creature, and never will divine the things that are required of him which cannot be told him in plain words. Accordingly, the whole party strolled from one room to another, commenting upon the new arrangements without a possibility of any enlightenment as to the real state of affairs. Mrs. Wilberforce was very indignant with her husband as they left﻿—an indignation that seemed very uncalled for to this injured man.
+“What you could have done? Why, you could have talked to Chatty.
+
+===Chinese===
+
+说句公道话，老主母母女到来，他们是由衷欢喜的，怀着待客的心意把她们当客人迎进，口口声声说不嫌麻烦——虽说约瑟夫身子骨已经不好，晚饭一迟向来是他老伴的一桩苦役。“我指望，”沃伦德太太说，“那两个小姑娘很快就会自己给自己挣来欢喜——小娃娃们有这个本事——叫人人都认定，她们比哪一个男孩都香甜得多。”西奥的母亲就这样，把牧师话里的刺拔掉了——那话原无意带刺，不过是对眼下局面懵懵懂懂的意识里漏出的一星洞见的微光；可它又太真切了，叫人很难相信它仅止于此、别无他意。威尔伯福斯夫妇来问安，不只是问马克兰夫人和她的宝宝们——倘若寻得着机会，还要探问许多别的事。可查蒂在场，连威尔伯福斯太太的嘴也给堵住了。进去看那些修缮、新装点和 新家具时，查蒂也跟了进来，走到哪儿跟到哪儿——这在牧师太太看来煞是蹊跷。她是存心不让他们说话吗？她打的是这个主意？她不大插话。她比以往任何时候都沉默——虽说她也从来不健谈；可他们走到哪儿她跟到哪儿，把那些在威尔伯福斯太太嘴边打颤的问题有效地堵了回去。牧师也没有那份轻易就有的机变——引她说话，占住她的心思，好放他妻子自由开口。除了男人，随便谁都有这份机变；可男人是种不可教的生物，凡是不能掰开揉碎明说的、指望他去领会的事，他永远领会不了。于是这一行人从一个房间逛到另一个房间，对新布置品评一番，而对事情的真实状况，无由得着一星半点的启发。出门时威尔伯福斯太太对丈夫好一通恼火——在这位无辜受屈的先生看来，这火发得莫名其妙。“你本可以做什么？唔，你本可以陪查蒂说话呀。
+
+===Original===
+
+You could have interested her on some subject or another, about where they were abroad, or about the parish, or﻿—Dear me, there are always plenty of subjects. When you knew how anxious I was to find out all about it! Dick Cavendish is a great deal more a friend of yours than he was of theirs until this unfortunate business came about, and it seems very strange that we should know nothing. Why, I don’t know even what to call her﻿—whether she is still Miss Warrender, or what she is.”
+“You would not call her Miss Warrender in any case,” said the rector, with a little self-assertion. “And you know that is nonsense, for the moment the other wife was proved to be living, poor Chatty’s marriage was as if it had not been.”
+“Well, that is what I cannot understand, Herbert: to be married just like anybody else, and the ring put on, and everything (by the way, I did notice that she does not wear her ring), and that it is as if it had not been. Bigamy one can understand: but how it should mean nothing! And do you mean to say she could marry somebody else, the same as if it had never happened?”
+“Tomorrow if she likes﻿—and I wish she would, poor Chatty! It would be the best way of cutting the knot.”
+“Then I can tell you one thing that all your superior information would never teach you,” cried Mrs. Wilberforce﻿—“*that she never will!* You may take my word for it, Chatty has far too much principle. What! be married to one man in church, and then go and be married to another! Never, Herbert! Oh, you may tell me the ceremony is nothing, and that they must have nothing to say to each other, and all that: it may be quite true, but that Chatty will ever marry anyone else is not true. She will never do it. For anything I can tell, or you can tell, she may never see Dick Cavendish again. But she will never marry anyone else. It is very hard to be sure of anything nowadays, when all the landmarks are being changed, and the country going headlong to﻿—But if I know anything, I hope I know Chatty Warrender, and *that*, you may be sure, she will never do.”
+This flood of eloquence silenced the rector, and indeed he had no objection to make: for he was aware of all those sacred prejudices that live in the hearts of ladies in the country, and he thought it very likely that Chatty would feel herself bound forever by what was no bond at all.
+
+===Chinese===
+
+你本可以拿个什么题目引她的兴头——她们在国外哪儿啦，教区里的事啦，或者——天哪，题目从来不缺。你明知道我多么想把这事打听个底朝天！迪克·卡文迪什同你的交情，远比同他们的深——在这件不幸的事出来之前——我们竟一无所知，太说不通了。唔，我连称呼她都不知道怎么称呼——她如今还算不算沃伦德小姐，还是算什么。”“无论如何你都不该再叫她沃伦德小姐。”教区牧师说，带一点自恃。“你也知道那是胡说：那位妻子一被证实还活着，可怜的查蒂的婚姻，就已经同没有过一样了。”“哼，这正是我不明白的地方，赫伯特：像旁人一样嫁了人，戒指也戴上了，样样齐全（对了，我倒留意到她没戴戒指）——然后一切就同没发生过一样。重婚罪倒好懂：可怎么会毫无意义呢！你是说她还能另嫁别人，就像这事从没发生过一样？”“她愿意的话，明天就能嫁——我还巴不得她嫁呢，可怜的查蒂！那是斩断这团乱麻最好的法子。”“那我告诉你一件事，你那套高人一等的学问永远教不会你这一条，”威尔伯福斯太太嚷道，“*她永远也不会嫁！*你只管信我的话，查蒂的原则性强得很。什么！在教堂里嫁了一个男人，回头再去嫁另一个！永远不能，赫伯特！哦，你尽可以对我说仪式不算什么，说他们俩从此两不相干，等等等等：兴许全是真的，可查蒂会另嫁别人，这不是真的。她永远做不出来。照我所知道的，或照你所知道的，她说不定再也见不着迪克·卡文迪什了。可她绝不会另嫁。如今这年头，界石全在挪，国家一头往……裁，什么事都难说死——可要说我还有懂的事，我希望我懂查蒂·沃伦德；而*那件事*，你只管放心，她永远做不出来。”这一番雄辩把教区牧师镇住了，他也确实提不出异议：乡下太太们心里那些神圣的成见，他见得多了；他心想，查蒂多半真会觉得，被一根根本不存在的绳索，捆上一辈子。
+
+===Original===
+
+In the meantime there had been only one letter from Dick, a short and hasty one, telling that he was better, explaining that he had not been able to let them know of his illness, and announcing that he was off again as soon as he should be able to move upon his search. Chatty and her mother wondered over this, without communicating its contents to anyone. His search!﻿—what did his search mean? There was no search wanted for those proceedings which he had declared were so easy and so certain at that far end of the world. Evidently they had not been so easy, and the words that he used were very strange to the ladies. He had no doubt, he said, of his success. Doubt! he had spoken of it before he went away as a thing which only required asking for, to have; and the idea that there was no doubt at once gave embodiment and force to the doubt which had never existed. Mrs. Warrender joined the forces of the opposing party from the moment she had read this letter. After a day or two of great depression and seriousness, she had taken Chatty into her arms and advised her to give up the lover, the husband, who was no husband, and perhaps an unfaithful lover. “I said nothing at first,” Mrs. Warrender had said with tears. “I stood by him when there was so much against him. I believed every word he said, notwithstanding everything. But now, my darling﻿—oh, Chatty, now! He was to be gone for three months at the outside, and now it is eight: and he was quite sure of being able to do his business at once. But now he says he has no doubt, and that he is off on his search. His search for what? Oh, my dearest, I am most reluctant to say it, but I fear Theo is right. To think of a man trying, and perhaps trying in vain, to get a divorce in order to marry *you*! Chatty, it is a thing that cannot be; it is impossible, it is disreputable. A divorced man is bad enough﻿—you know how Minnie spoke even of that﻿—but a man who is trying for a divorce with the object﻿—Chatty, my darling, it is a thing which cannot be.”
+Chatty was not a girl of many words, nor did she commit herself to argument: she would enter into no controversy with her mother. She said only that she was married to Dick. Perhaps he was not married to her: that might be: and she might never see him again: but she was bound forever.
+
+===Chinese===
+
+这期间迪克只来过一封信，短短的、匆匆的，说自己好些了，解释病中未能告知，又宣告等能行动了，他就再度上路，去作他的查访。查蒂和母亲对着信纳闷，没有把内容透给任何人。他的查访！——他的查访是什么意思？他先前口口声声说，在天涯那头办那些手续如何容易、如何有把握，根本用不着什么查访。可见并不那么容易，而他用的字眼，在两位女士听来非常古怪。他说，他对成功毫不怀疑。怀疑！临行前他谈起这事，说得像只消开口去要就能到手；而“没有怀疑”这个说法，反倒让那从未存在过的怀疑一下子有了形、有了力。从读到这封信那一刻起，沃伦德太太就投到了对面那一党的阵营。沉沉郁郁、正色了两三天之后，她把查蒂搂进怀里，劝她舍弃那个情人——那个名不副实的丈夫，说不定还是个靠不住的情人。“起初我一个字没说，”沃伦德太太含着泪说。“那么多话对着他，我仍站在他一边。他说的每一个字我都信，什么都不管不顾。可如今，我亲爱的——哦，查蒂，如今呢！他说至多去三个月，如今去了八个月：他还满有把握，说那事一去就能办成。可如今他说他毫不怀疑，说他就要上路去查访。查访什么？哦，我最亲爱的，我一千个不愿意说这话，可我怕西奥是对的。想想吧，一个男人千方百计——说不定还徒劳无功——去求一纸离婚，为的是娶*你*！查蒂，这种事断断不可；不可能，也不光彩。离过婚的男人已经够呛——明妮连这个是怎么说的，你是听见的——可一个男人存着那样的目的去求离婚——查蒂，我的宝贝，这种事断断不可。”查蒂不是个多话的姑娘，也不把自己押上辩场：她不同母亲争执。她只说，她嫁给了迪克。他也许没有娶她：或许如此：她也许再也见不到他：可她受着约束，直到永远。
+
+===Original===
+
+And in the meantime, until they knew all the circumstances, how could they discuss the matter? When Dick returned and gave them the necessary information, then it would be time enough. In the meantime she had nothing to say. And nothing more could be got from her. Minnie came and quoted Eustace: but Chatty only walked out of the room, leaving her sister in possession of the field, but without any of the satisfaction of a victory. And Theo came, but he contented himself with talking to his mother. Something of natural diffidence or feeling prevented him from assailing Chatty in the stronghold of that modest determination which they all called obstinacy.
+Theo came and made his mother miserable, almost commanding her to use her authority, declaring that it would be her fault if this farce went on﻿—this disreputable farce he called it; while poor Mrs. Warrender, now as much opposed to it as he, had to bear the brunt of his objurgations until she was driven to make a stand upon the very arguments which she most disapproved. In the midst of all this Chatty stood firm. If she wept, it was in the solitude of her own chamber, from which even her mother was shut out; if she ever wavered or broke down, it was in secret. Externally, to the view of the world, she was perfectly calm and cheerful, fulfilling all her little duties with the composure of one who has never known what tragedy means. A hundred eager eyes had been upon her, but no one had been able to tell how Chatty “bore it.” She said nothing to anybody. It was thought that she held her head a little higher than usual and was less disposed for society: but then she had never loved society. She arranged her flowers, she took her walks, she carried beef-tea and port wine to the sick people. She even sat down daily at the usual hour and took out her muslin work, a height of tranquillity to which it was indeed difficult to reach. But what woman could do, Chatty would do, and she had accomplished even that. There are many in the world who must act and cannot sit still, but there are also some who, recognising action to be impossible, can wait with the whole passive force of their being, until that passiveness becomes almost sublime. Chatty was of this kind.
+
+===Chinese===
+
+再说，事情的原委一日不知，这题目怎么议呢？等迪克回来、把该说的说了，那时再议不迟。眼下她无话可说。从她嘴里，再问不出别的。明妮来过，一句句引尤斯塔斯的话：可查蒂只是走出房去，把阵地留给姐姐——姐姐全无得胜的快意。西奥也来过，却只同母亲谈。一种天然的畏怯，或者说心软，拦着他不肯去强攻查蒂那座堡垒——那温和的决意，他们大家都管它叫固执。西奥来了就让母亲难受，几乎是命令她动用母亲的威权，扬言这出闹剧——他管它叫不光彩的闹剧——再演下去就是她的过错；可怜的沃伦德太太如今同他一样反对这事，却要首当其冲受他的训责，直到被逼得拿她自己最不以为然的那些道理来抵挡。在这纷纷扰扰中间，查蒂屹然不动。她若哭，是在自己闺房的清寂里哭，连母亲也被关在门外；她若动摇、垮塌，也是背着人。外表上，在世人眼里，她平静愉快极了，从容履行着她那些小小的职分，像个从来不知悲剧为何物的人。一百双窥伺的眼睛盯过她，可谁也说不出查蒂“是怎么熬的”。她对谁也不说什么。人们觉得她头比往常抬得高些，不那么爱应酬了：可她本来就不爱应酬。她插她的花，散她的步，给病人送牛肉汁和波特酒。她甚至每天到了惯常的时辰就坐下，拿出她的细麻布活计——这一层宁静的高峰，实在难以企及。可凡是女人做得到的，查蒂都做得到，连这个她也做到了。世上有许多人非行动不可、坐不住；也有一些，认清了行动无望，便以全副被动的力量等着，直等到那份被动近乎崇高。查蒂属于这一种。
+
+===Original===
+
+Presumably she did not torment herself hour by hour and day by day, as her mother did, by continual re-arguments of the whole question, but if she did, she kept the process altogether to herself.
+There had been one interview, indeed, which had tried her very much, and that had taken place a day or two after her arrival at the Warren, when she had met Lizzie Hampson on the road. Lizzie had shrunk from the young lady in whose life she had interfered with such extraordinary effect, but Chatty had insisted on speaking to her, and had called her almost imperiously. “Why do you run away? Do you think I am angry with you?” she said.
+“Oh, Miss Chatty!” The girl had no breath or courage to say more.
+“You did right, I believe,” Chatty said. “It would have been better if you had come and told me quietly at home, before﻿—anything had happened. But I do not blame you. I think you did right.”
+“I never knew till the last minute that it would hurt you so!” Lizzie cried. “I knew it might be bad for the gentleman, and that he could be tried and put in prison; but she would never, never have done that. She wanted him to be free. It was only when I knew, Miss Chatty, what it would do to you﻿—and then it was too late. I went to Highcombe, but you had gone from there; and then when I got to London﻿—”
+A flush came over Chatty’s face, as all the extraordinary scene came back to her. “It seems strange that it should be you who were mixed up with all,” she said. “Things happen very strangely, I think, in life; one can never tell﻿—If you have no objection, I should like you to tell me something of﻿—. I saw her﻿—do you remember? here, on this very road: and you told me﻿—ah! that to put such people in penitentiaries would not do; that they wanted to enjoy themselves. Do you remember? It seemed very strange to me then. And to think that﻿—” This moved Chatty more than all the rest had done. Her soft face grew crimson, her eyes filled with tears.
+“To think that she﻿—oh, Miss Chatty, I feel as if I ought to go down on my knees and ask you to forgive me for ever having anything to do with her.”
+“That was no fault of yours, I think,” said Chatty very softly. “It can have been nobody’s fault. It is just because﻿—it has happened so: that makes it harder and harder: none of us meant any harm﻿—except perhaps﻿—”
+“Miss Chatty, she didn’t mean any harm to you. She meant no harm to anyone.
+
+===Chinese===
+
+想来她并不像母亲那样，时时刻刻、日复一日地把整个问题翻来覆去地重新论辩，折磨自己；即便她也这样，这过程她也是全然独自受着的。倒有一次会面着实考验了她，那是在她到沃伦的一两天后，在路上遇见了莉齐·汉普森（Lizzie Hampson）。莉齐见了这位被她以那般奇效搅动了人生的年轻小姐，直往后缩；可查蒂执意要同她说话，几乎是威严地唤住了她。“你跑什么？你以为我在生你的气吗？”她说。“哦，查蒂小姐！”姑娘没了气，也没了胆，再说不出别的。“你做得对，我相信。”查蒂说。“要是你当初在家里悄悄告诉我，赶在——任何事情发生之前，那会更好。可我不怪你。我觉得你做得对。”“到最后一刻我才知道会把您伤成这样！”莉齐喊道。“我知道那位于那位先生或许不利，他可能受审、坐牢；可她万万、万万不会那样做的。她只想让他自由。等我知道了，查蒂小姐，这事会怎么落在您身上——已经迟了。我赶到海库姆，可您已经走了；等我到了伦敦——”查蒂的脸涨红了，那离奇的一幕全回到眼前。“掺和在这一切里头的偏偏是你，看着真奇怪。”她说。“人世的事情，我想，发生得非常离奇；谁也说不准——你若不介意，我想请你给我讲讲——我见过她——你可记得？就在这儿，这条路上：你当时同我说——啊！说把那种人关进感化院没有用；说她们要的是及时行乐。你可记得？我当时就觉得非常奇怪。再想想居然——”这一处比先前一切都更撼动查蒂。她那温柔的脸涨得通红，眼里噙满了泪。“想想她居然——哦，查蒂小姐，我觉得自己该跪下来，求您原谅我同她有过任何瓜葛。”“那不是你的错，我想。”查蒂轻轻说。“那不会是任何人的错。只因为——事情就这样发生了：这才叫人越来越难：我们谁都没有恶意——除了也许——”“查蒂小姐，她无意伤害您。她无意伤害任何人。
+
+===Original===
+
+She was never brought up to care for what was good. She was brought up just to please her fancy. Oh, the like of you can’t understand, if you were to be told ever so: nor should I if I hadn’t seen it. They make a sort of principle of that, just to please their fancy. We’re taught here that to please ourselves is mostly wrong: but not there. It’s their religion in a kind of a way, out in these wild places, just to do whatever they like; and then when you come to grief, if you are plucky and take it cheerful﻿—The very words sound dreadful, here where everything is so different,” Lizzie said, with a shudder, looking round her, as if there might be ears in the trees.
+Chatty did not ask any further questions. She walked along very gravely, with her head bent. “It makes one’s heart ache,” she said. There was an ease in speaking to this girl who had played so strange a part in her life, who knew her trouble as no one else did. “It makes one’s heart ache,” she repeated. She was not thinking of herself. “And where is she now? Do you hear of her? Do you know what has become of her?”
+“Only one thing can become of her,” said Lizzie. “She’ll fall lower and lower. Oh, you don’t think a poor creature can fall any lower, I know,” for Chatty had looked at her with wonder, shaking her head; “but lower and lower in her dreadful way. One day there,” said Lizzie philosophically, but sadly, pointing to the high wall of the Elms, “with her fine dresses and her horses and carriages: and the next in dirt and misery. And then she’ll die, perhaps in the hospital. Oh, she’ll not be long in anybody’s way. They die soon, and then they are done with, and everybody is glad of it﻿—” the girl cried, with a burst of sudden tears.
+Chatty stopped suddenly upon the road. They were opposite to the gate from which so often the woman they were discussing had driven forth in her short-lived finery; a stillness as of death had fallen on the uninhabited house, and all was tranquil on the country road, stretching on one side across the tranquil fields, on the other towards the clustering houses of the village and the low spire which pointed to heaven. “Lizzie,” she said, “if it is never put right﻿—and perhaps it will never be put right, for who can tell?﻿—if you will come with me who know so much about it, we will go and be missionaries to these poor girls.
+
+===Chinese===
+
+她从小受的教养里就没有‘向善’这一条。她受的教养，就是怎么痛快怎么来。哦，您这样的人是明白不了的，说破天也明白不了：要不是我亲眼见过，我也不明白。他们把及时行乐当成了原则。咱们这儿教的，是放纵自己多半是错：那边不是。在那样的蛮荒地方，那差不多就是他们的宗教——想干什么就干什么；等到裁了跟头，只要你豁得出去、笑嘻嘻受着——这些话在这儿说出来都吓人，这儿的一切太不一样了。”莉齐说着打了个寒啸，环顾四周，仿佛树里也长着耳朵。查蒂没有再问下去。她低着头，一路走得很凝重。“叫人心疼啊。”她说。同这姑娘说话有一种松快——这姑娘在她生命里扮演了这样奇特的角色，懂她的苦处，懂得胜过任何人。“叫人心疼啊。”她又说了一遍。她想的不是自己。“她如今在哪儿？你有她的消息吗？你知道她后来怎样了？”“她只会有一种下场。”莉齐说。“她会越落越低。哦，我知道您不信一个苦命人还能落到更低。”——查蒂正惊异地望着她，摇着头——“可她还要顺着她那条可怕的路，越落越低。今天还在那儿，”莉齐指着埃尔姆斯的高墙，说得达观，却也伤感，“穿着漂亮衣裳，驾着车马；明天就在泥里、在苦难里。然后她会死，也许死在医院里。哦，她碍不着谁太久。她们死得快，一死就完了，人人都巴不得如此——”姑娘喊道，眼泪蓦地涌上来。查蒂在路上蓦地站住。她们正对着那道门——她们议论的那个女人，曾多少次坐着短暂风光的车马从那里驶出；一片死一般的寂静罩着那座无人居住的宅子；乡间道路上处处安谧，路的一头伸向安谧的田野，另一头通向村庄里攒聚的屋舍和那座指着上天的低矮尖塔。“莉齐，”她说，“倘若这事永远扳不正——也许就永远扳不正了，谁说得准呢？——你既知道这么多，肯不肯跟我一起走，咱们去做这些苦命姑娘的传教士。
+
+===Original===
+
+I will tell them my story, and how I am married but have no husband, and how three lives are all ruined﻿—all ruined forever. And we will tell them that love is not like that; that it is faithful and true: and that women should never be like that﻿—that women should be﻿—oh, I do not believe it, I do not believe it! Of her own free will no woman could ever be like that!” Chatty cried, like Desdemona, suddenly clenching her soft hands in a passion of indignation and pity. “We will go and tell them, Lizzie!”
+“Oh, Miss Chatty! They know it all, every word,” Lizzie cried.
+
+===Chinese===
+
+我要把我的故事讲给她们听，讲我怎样嫁了人却没有丈夫，讲三条性命怎样全毁了——全永远毁了。我们要告诉她们，爱不是那样的；爱是忠贞而真诚的：还要告诉她们，女人永远不该是那样——女人应该是——哦，我不信，我不信！出于自愿，没有一个女人会甘心那样！”查蒂喊道，活像苔丝狄蒙娜，在愤慨与怜悯的激流中猛地攦紧了她柔软的双手。“咱们去，去告诉她们，莉齐！”“哦，查蒂小姐！这些她们全知道，一个字不落。”莉齐喊道。
+
+## XLIX / 第四十九章
+===Original===
+
+Two little girls are as unlike as anything can be to one little boy. This gave Warrender a sort of angry satisfaction in the ridiculous incident which had happened in his life. For it is a ridiculous incident. When a man is hardened to it, when he has had several children and is habituated to the paternal honours, it may be amusing and interesting and all the rest. But scarcely a year after his marriage, when he was not quite four-and-twenty, to be the father of twins! He felt sometimes as if it was the result of a conspiracy to make him ridiculous. The neighbouring potentates, when he met them, laughed as they congratulated him. “If you are going to continue like this, you will be a patriarch before you know where you are,” one of them said. It was a joke to the entire country round about. Twins! He felt scarcely any of the stirrings of tenderness in his heart which are supposed to move a young father, when he looked at the two little yawning, gaping morsels of humanity. If there had been but one, perhaps!﻿—but two! He was the laughingstock of the neighbourhood, he felt. The sight of his wife, pale and smiling, touched his heart indeed. But even this sight was not without its pangs. For alas! she knew all about this position which was so novel to him. She understood the babies and their wants, as it was natural a mother who was already experienced in motherhood should. And finally she was so far carried away by the privileges and the expansion of the moment as to ask him﻿—him! the last authority to be consulted on such a subject﻿—whether Geoff was delighted to hear of his little sisters. Geoff’s little sisters! The thought of that boy having anything to do with them, any relationship to claim with *his* children clouded Warrender’s face. He turned it away, and Lady Markland, in the sweet enthusiasm of the moment, fortunately did not perceive that change. She thought in her tender folly that this would make everything right; that Geoff, as the brother of his little girls, would be something nearer to Theo, claiming a more favourable consideration. She preserved this hope for some time, notwithstanding a great many signs to the contrary. Even Theo’s dark face, when he found Geoff one day in his mother’s room, looking with great interest at the children, did not alarm the mother, who was determined not to part with her illusion.
+
+===Chinese===
+
+两个小女孩同一个男孩之间，可以说毫无相似之处。这一点让沃伦德对生活中发生的这桩荒唐事，生出一种带怒气的满足。因为这确是一桩荒唐事。等一个人惯了，生过几个孩子、做惯了父亲的名分，这事也许有趣、有味，什么都好。可他结婚还不满一年、年纪尚不满二十四岁，就当上了双胞胎的父亲！他有时觉得，这仿佛是一场叫他出丑的阴谋的结果。左近的乡绅显贵们碰见他，一边道贺一边笑。“照你这么下去，等你回过神来，就成族长啦。”有一位这么说。这成了方圆整个乡里的一桩笑谈。双胞胎！望着那两个打着哈欠、剳着小嘴的小人儿，他心里几乎全然感觉不到人们以为年轻父亲该有的那阵柔情。要是只有一个，倒也罢了！——可这是两个！他觉得自己成了左近一带的笑柄。妻子苍白含笑的模样，倒确实让他心里一动。可就连这情景也不是全无苦味。因为唉！他在这局面里样样都是生手，她却样样在行。她懂婴儿，懂他们的需要——一个已经做过母亲、有经验的女人，懂这些原是天性。到最后，她被此刻的特权和欢喜冲昏了头，竟然问他——问他！在这类题目上最不该问的人——杰夫听了有小妹妹的消息，是不是高兴。杰夫的小妹妹！想到那男孩同她们有任何瓜葛、同*他的*孩子攀上任何关系，沃伦德的脸就阴下来。他把脸扭了过去；马克兰夫人正沉浸在此刻甜蜜的欢悦里，幸而没有察觉这一变化。她怀着温柔的痴心，以为这一来就万事妥帖了；以为杰夫作为小姑娘们的哥哥，同西奥就近了一层，能讨得更多的照拂。此后好一段时间她都抱着这个希望，尽管种种迹象恰恰相反。甚至有一天，西奥撞见杰夫在母亲房里兴致勃勃地看孩子，脸沉了下来——这也没能让这位母亲警觉，她打定主意不放弃自己的幻想。
+
+===Original===
+
+“Do you think it right to have a boy of Geoff’s age here in your room?” he said. “Oh, Theo, my own boy!﻿—what harm can it do?” she had said, so foolishly, forgetting that Geoff’s crime in the eyes of his young stepfather was exactly this, that he was her own boy.
+Thus the circumstance which everyone concerned hoped was to make the most favourable change in the position did only intensify its difficulties. Geoff naturally was more thrown into the society of his stepfather during his mother’s seclusion, and Geoff was very full of the new event and new relationships, and was no wiser than his mother so far as this was concerned. When they lunched together the boy was so far forgetful of former experiences as to ply Theo with questions, as he had not done since the days when the young man was his tutor, and everything was on so different a footing. Geoff’s excitement made him forget all the prudence he had acquired. His “I say, Warrender,” over and over repeated drove Theo to heights of exasperation indescribable. Everything about Geoff was offensive to his stepfather: his ugly little face, the nervous grimaces which he still made, the familiarity of his address, but above all the questions which it was impossible to silence. Lady Markland averted them more or less when she was present, and Geoff had learnt prudence to some extent, but in his excitement he remembered these precautions no more.
+“I say, Warrender! shall you take mamma away? Nurse says she must go for a change. I think Markland is always the nicest place going, don’t you?”
+“No, I prefer the Warren, as you know.”
+“Oh!” Geoff could scarcely keep out of his voice the wondering contempt with which he received this suggestion: but here his natural insight prevailed, and a sort of sympathetic genius which the little fellow possessed. “To be sure, I like the Warren very much indeed,” he said. “I suppose what makes me like Markland best is being born here.”
+“And I was born there,” Theo said.
+“Yes, I know. I wonder which the babies will like best. They are born here, like me; I hope they will like Markland. It will be fun seeing them run about, both the same size, and so like. They say twins are always so like. Shall we have to tie a red ribbon round one and a blue ribbon round the other, as people do?”
+To this question the father of the babies vouchsafed no reply.
+
+===Chinese===
+
+“你觉得让一个杰夫这么大的男孩待在你房里合适吗？”他说。“哦，西奥，我亲生的孩子！——那能有什么坏处呢？”她当时这样答，答得那样傻，忘了在年轻继父眼里，杰夫的罪过恰恰就在这里——他是她亲生的孩子。于是，人人指望能叫局面为之大好的这件事，反倒只叫难处更深了。母亲坐月子期间，杰夫自然更多地同继父相处；杰夫满心装着这桩新事、这些新关系，在这一点上，他同母亲一样没有眼力。两人一起吃午饭时，这孩子竟把从前的教训忘了个干净，缠着西奥问长问短——自打这位年轻人做他家庭教师、一切还大不相同以来，他就不曾这样过。杰夫一兴奋，把学会的种种谨慎全忘了。他一声声“我说呀，沃伦德”，翻来覆去，把西奥气到了难以言说的高度。杰夫身上的一切都惹继父厌：那张丑丑的小脸，至今还不时抽动的神经质的怪相，说话那股不见外的劲儿，而最惹厌的，是那些怎么也堵不住的问题。马克兰夫人在场时还能岔开几句，杰夫也多少学了点乖，可他一兴奋，这些小心全忘到脑后。“我说呀，沃伦德！您要带妈妈走吗？奶奶说她得换个地方养养。我看马克兰一向是最好的地方，您说呢？”“不，我更喜欢沃伦，这你是知道的。”“哦！”杰夫的声音里几乎藏不住听闻此话时的惊异与轻蔑；可这时他天生的洞察力、这小家伙身上一种善解人意的心性占了上风。“当然啦，沃伦我也实在非常喜欢，”他说，“我想，叫我顶喜欢马克兰的，是因为我生在这儿。”“而我生在那儿。”西奥说。“是啊，我知道。不知道小宝宝们会最喜欢哪儿。她们生在这儿，跟我一样；我希望她们喜欢马克兰。看她们跑来跑去一定好玩，两个一般大，又那么像。人家说双胞胎总是很像的。咱们是不是也得照人家的样子，一个系红丝带，一个系蓝丝带？”对这个问题，双胞胎的父亲未赐答复。
+
+===Original===
+
+“Nurse says they are not a bit like me,” Geoff continued, in a tone of regret.
+“Like you! Why should they be like you?” said Warrender, with a flush of indignation.
+“But why not, Warrender? Brothers and sisters are alike often. You and Chatty are a little alike. When I am at Oxford, if they come to see me, I shall like fellows to say, ‘Oh, I saw your sisters, Markland.’ ”
+“Your sisters!” Theo could scarcely contain his disgust, all the more that he saw the old butler keeping an eye upon him with a sort of severity. The servants in the house, Theo thought, all took part with Geoff, and looked to him as their future master. He continued hastily: “I can only hope they will prefer the Warren, as I do, for that will be their home.”
+“Oh!” cried Geoff again, opening round eyes. “But if it isn’t our home, how can it be theirs? They don’t want a home all to themselves.”
+“I think they do,” said Theo shortly.
+The boy gave him a furtive glance, and thought it wise to change the subject. “Mrs. Warrender is there now. Oh, I say! she will be granny to the babies. I should like to call her granny too. Will she let me, do you think, Warrender? She is always so kind to me.”
+“I should advise you not to try.”
+“Why, Warrender? Would she be angry? She is always very kind. I went to see her once, as soon as she came home, and she was awfully kind, and understood what I wanted.” Geoff paused here, suddenly catching himself up, and remembering with a forlorn sense that he had gone a long way beyond that in his little life, the experiences which were sufficiently painful, of that day.
+“It requires a very wise person to do that,” said Warrender, with an angry smile.
+“Yes, to understand you quite right even when you don’t say anything. I say, Warrender, if mamma has to go away for a change, when shall we go?”
+“We!” said Warrender significantly. “Are you also in want of a change?”
+The boy looked up at him suddenly, with a hasty flush. The tears came to his brave little eyes. He was overpowered by the sudden suggestion, and could not find a word to say.
+“Markland is the best change for you, after Eton,” said Theo. “You don’t want to travel with a nursery, I suppose.”
+Geoff felt something rise in his throat. Why, it was his own nursery, he wanted to say. It was his own family. Where should he go but where they went?
+
+===Chinese===
+
+“奶奶说她们一点也不像我。”杰夫接着说，语气里满是遗憾。“像你！她们凭什么要像你？”沃伦德说，脸上泛起一阵怒意。“可为什么不呢，沃伦德？兄弟姐妹常常相像的。您和查蒂就有点像。等我上了牛津，她们要是来看我，我爱听同学们说：‘哦，我看见你妹妹了，马克兰。’”“你妹妹！”西奥几乎压不住心头的厌恶，尤其因为那位老管家正以一种近乎严厉的神色盯着他。西奥觉得，这宅子里的仆人全都向着杰夫，把他当作未来的主人。他慌忙接着说：“我只希望她们像我一样更喜欢沃伦，因为那才是她们的家。”“哦！”杰夫又喊起来，睜圆了眼睛。“可既然那不是我们的家，怎么会是她们的家呢？她们用不着单独有个家呀。”“我看用得着。”西奥简短地说。孩子偷偷瞟了他一眼，觉得还是换个话题为妙。“沃伦德太太现在就住在那儿。哦，我说呀！她要做小宝宝的奶奶了。我也想叫她奶奶。您看她肯吗，沃伦德？她一向待我那么好。”“我劝你别试。”“为什么，沃伦德？她会生气吗？她一向非常和气。她刚回家那阵子，我去看过她一次，她好得不得了，还懂我要什么。”杰夫说到这里忽然收住，凄然想起自己在小小的一生里早已走远，远远越过了这一步——那一天的经历，已经够痛的了。“那可得非常聪明的人才办得到。”沃伦德带着怒意微笑道。“是啊，哪怕你什么都不说，也能把你看得透透的。我说呀，沃伦德，要是妈妈得出门换换空气，咱们什么时候走？”“咱们！”沃伦德意味深长地说。“你也需要换换空气？”孩子猛地抬起头看他，脸上一阵急红。眼泪涌上那双勇敢的小眼睛。这突如其来的话把他击懵了，一个字也说不出来。“对你来说，最好的换换空气就是马克兰，下了伊顿回家来。”西奥说。“我想你总不至于想带着一屋子奶奶娃娃去旅行吧。”杰夫觉得有什么东西涌上喉头。那本是他的家、他的育儿室，他想这样说。那是他自己的一家人。他们去哪儿，他能去哪儿呢？
+
+===Original===
+
+But the words were stopped on his lips, and his magnanimous little heart swelled high. Oh, if he could but fly to his mother!﻿—but to her he had learnt never now to fly.
+“Wherever we may go,” said Warrender coldly, “I think you had much better spend your holidays here;” and he got up from the table, leaving Geoff in a tumult of feelings which words can scarcely describe. He had suffered a great deal during the past year, and had said little. A sort of preternatural consciousness that he must keep his own secret, that he must betray nothing to his mother, had come upon him. He sat now silent, his little face twitching and working, a sudden new, unlooked-for horror stealing over him, that he was to be separated from his mother; that he was to be left behind while they went away. It did not seem possible, and yet, with all the rapidity of a child’s imagination, Geoff’s mind flashed over what might happen﻿—he to be left alone here, while *they* went away. He saw his mother go smiling into the carriage, thinking of the babies, in their little white hoods, little dolls﻿—oh no, dear little helpless creatures, to whom the boy’s heart went out; his little babies as well as his mother’s. But of course she would think of them. She must think of them. And Geoff would be left behind, with no one, nobody to speak to, the great rooms all empty, only the servants about. He remembered what it had been when his mother was married; but then he had the hope that she would come back to him, that all would be well: and now he knew that never, never, as of old, could he have her back. Geoff did not budge from the table for some time after, but sat with his elbows on it and his head in his hands, in the attitude which he had so often been scolded for, with nobody to scold him or take any notice. He thought to himself that he might put his elbows on the table as much as he liked, and nobody would care. But this thought only made the position more terrible. It was only the return of the servants to clear the table, and the old butler’s question, “What’s the matter, Master Geoff?” that roused him. The butler’s tone was far too sympathetic. He was an old servant, and the only one in the house who did not call poor little Geoff My lord. But the boy was not going to accept sympathy. He sprang up from the table with a “Nothing’s the matter.
+
+===Chinese===
+
+话到嘴边咽了回去，他那小小的宽宏的心高高地胀起来。哦，要是能扑到母亲怀里该多好！——可他早已学会，如今再也不能扑到她那里去了。“不管我们去哪儿，”沃伦德冷冷地说，“我看你的假期还是在这儿过的好。”说罢他离席而起，撇下杰夫，任他心潮翻涌，非言语所能形容。这一年来他受了多少苦，却很少说。一种超乎年龄的自觉压上了他：他必须守住自己的秘密，绝不能向母亲泄露半分。他此刻默默坐着，小脸抽动着、扭曲着，一种猝不及防的、崭新的恐惧悄悄爬上心头：他就要同母亲分开了；他们要走，他将被留下。这看着不像真的，然而孩子的想象力何其迅疾，杰夫的脑子一闪就掠过了种种可能——*他们*走了，把他独自留在这里。他看见母亲含笑上了马车，心里想着小宝宝们——戴着小白帽，像一对小娃娃——哦不，是两个亲爱无助的小生命，孩子的心全扑在他们身上；他们是母亲的小宝宝，也是他的小宝宝。可她当然会想着她们。她必定想着她们。而杰夫会被留下，身边空无一人，没有人说话，一间间大屋子空空荡荡，只有仆人们转来转去。他记起母亲出嫁那时的情形；可那时他还存着希望，盼她会回到他身边，盼一切都会好起来：而如今他知道，往日那样，永远、永远不会再有了。此后好一阵子，杰夫一动不动坐在桌边，胳膊肘支在桌上，双手抱着头——那副样子他挨过多少回训——如今却没有一个人来训他，也没有一个人理他。他心想，如今自己爱怎么把胳膊肘放在桌上都行，没有人在乎了。可这念头只叫处境更可怕。直到仆人进来收拾桌子、老管家问一声“怎么了，杰夫少爷？”，他才回过神来。管家的口气太温存了。他是老仆人，也是宅子里唯一不称可怜的小杰夫“老爷”的人。可孩子不打算领这份情。他腾地从桌边跳起来，说声“没什么。
+
+===Original===
+
+I’m going out for a ride,” and hurried towards the stables, which were now his resource more and more.
+This knowledge rankled in Geoff’s heart through all the time of his mother’s convalescence. He was very brave, very magnanimous, without knowing that he was either. That he would not vex his mother was the determination of his soul. She was very sweet, sweeter than ever, but pale, and her hands so thin that you could see the light through them. Though he anticipated with a dull anguish the time when she should go away, when Warrender would take her away, leaving him behind, Geoff resolved that he would say nothing about it, that he would not make her unhappy. He would bear it; one could bear anything when one tried, even spending the holidays by one’s self. But his heart sank at the thought. Supposing she were to stay a month away﻿—that was four weeks; it was thirty days﻿—and he alone, all alone in Markland. And when she came back it would be time for him to go to school. Sometimes he felt as if he must cry out when he thought of this; but he would not say a word, he would not complain; he would bear it rather than vex mamma. When she came downstairs she was so pale. She began to walk about a little, but only with Warrender’s arm. She drove out, but the babies had to be with her in the carriage; there was no room for Geoff. He twisted his poor little face out of shape altogether in the effort to get rid of the scalding tears, but he would not betray the state of his mind; nothing, he vowed to himself, should make him worry mamma.
+One day he rode over to the Warren, pondering upon what Theo had said, that the Warren must be liked best by the babies, because it was their home. Would it ever really be their home? Would Warrender be so hard as that, to take away mamma and the babies for good, and leave a fellow all alone in Markland, because it was Geoff’s and not his own? Geoff’s little gray face was as serious as that of a man of eighty, and almost as full of wrinkles. He thought and thought what he could do to please Warrender. Though his heart rose against this interloper, this destroyer of his home, Geoff was wise, and knew that to keep his mother he must please her husband. What could he do? Not like him﻿—that was impossible.
+
+===Chinese===
+
+我出去骑马”，便匆匆往马厩去了——如今马厩越来越成了他的去处。这个自知在母亲康复的那些日子里，一直扎在杰夫心上。他非常勇敢、非常宽宏，自己却不知道自己勇敢、不知道自己宽宏。绝不惹母亲伤心，这是他灵魂里立定的主意。她甜美如故，比以往更甜美，只是苍白，那双手瘦得几乎能透光。虽然他怀着钝钝的痛楚预想着那一天——她要走、沃伦德要带她走、把他留下的那一天——杰夫打定主意绝口不提，绝不叫她难过。他忍着；人只要肯忍，什么都能忍，哪怕独自一人过假期。可一想到这个，他的心就往下沉。倘若她一去一个月——那是四个星期；是三十天——他独自一人，孤零零守在马克兰。等她回来，又该是他上学去的时候了。有时想到这些，他觉得自己非喊出来不可；可他一个字也不说，一句怨言也没有；宁可忍着，也不惹妈妈伤心。她下楼来的时候，脸色那样苍白。她开始下来走动走动了，却只挽着沃伦德的手臂。她坐车出门，可马车里必须带着小宝宝们；没有杰夫的位子了。他拼命想把滚烫的眼泪憋回去，把那张可怜的小脸拧得不成样子；可他绝不肯泄露自己的心事；他对自己发誓，无论什么都不能让他去烦妈妈。有一天他骑马去沃伦，一路上琢磨西奥的话——沃伦必定最得小宝宝们的欢心，因为那是她们的家。那真会成为她们的家吗？沃伦德会狠到那个地步吗——把妈妈和小宝宝们永远带走，把一个人孤零零撇在马克兰，就因为马克兰是杰夫的，不是他的？杰夫那张灰色的小脸绷得像八十岁的人一样凝重，皱纹也几乎一样多。他想了又想，自己能做些什么讨沃伦德的欢心。尽管他的心反抗着这个闯入者、这个毁他家的人，杰夫是有头脑的，知道要留住母亲，就必须讨她丈夫的喜欢。他能做什么呢？喜欢他——那是不可能的。
+
+===Original===
+
+Riding along, now slowly, now quickly, rather at the pony’s will than at his own, Geoff, with loose reins in his hands and a slouch in his shoulders which was the despair of Black, pondered the subject till his little mind was all in confusion. What could he do to please Warrender? He would be good to the babies, by nature, and because he liked the two funny little things, but that would not please Warrender. He would do almost anything Warrender chose to tell him, but that wouldn’t please him. What was there, then, that would? He did not know what he could do. He rode very carelessly, almost as much at the mercy of the pony as on the occasion when Theo picked him from under the wheels of the high phaeton; but either the pony was more wise, or Geoff stronger, for there was no question now of being thrown. When he came in sight of the little gate of the Warren, he saw someone standing there, at sight of whom he quickened his pace. He knew the general aspect of the man’s figure though he could not see his face, and this welcome new excitement made the heart jump up again in Geoff’s breast. He hurried along in a sudden cloud of dust, and threw himself off the pony like a little acrobat. “Mr. Cavendish!” cried Geoff, “have you come back?” with a glow of pleasure which drove all his troubles away.
+It was Dick, very brown, very thin, a little wild in his aspect and dress. “Hallo, Geoff!” he replied. “Yes, I have come back. Didn’t they expect me to come back?”
+“Oh, I don’t know. I think they wondered.”
+“That’s how it is in this world,” said the other; “nobody trusts you: as soon as you are out of sight﻿—oh, I don’t say you’re out of mind﻿—but nobody trusts you. They think that perhaps, after all, you were a villain all the time.”
+To this, naturally, Geoff had no reply to make, but he said, “Are you going in that way, Mr. Cavendish?” Upon which Dick burst into a loud laugh, which Geoff knew meant anything but laughing.
+“What do you think, Geoff?” he said. “My wife’s inside, and they’ve locked me out here. That’s a joke, isn’t it?”
+“I don’t think it’s any joke. And Chatty wants you so. Come round to the other door.”
+“Are you sure of that?” said Dick. “Here’s that fellow been here﻿—that Thynne fellow﻿—and tells me﻿—” Then he paused and looked at the boy, with another laugh. “You’re a queer confidant for a poor vagabond, little Geoff.”
+“Is it because I’m little?”
+
+===Chinese===
+
+一路上时快时慢，多半由着小马的性子而不是他自己的，杰夫手里松松挽着缰绳，肩膀耷拉着——这副坐相最叫布莱克（Black）绝望——把这事琢磨来琢磨去，直到小小的脑袋里一团乱。他能做什么讨沃伦德欢心呢？他会待小宝宝们好，这是天性，也因为他的确喜欢那两个滑稽的小东西，可那讨不了沃伦德的欢心。沃伦德吩咐他什么，他几乎都肯做，可那也讨不了欢心。那么，什么才能呢？他不知道自己还能做什么。他骑得漫不经心，几乎像那次被摔下高大的四轮马车、由西奥从车轮底下捡起来时一样听凭小马摆布；不过要么是小马学乖了，要么是杰夫长结实了，反正如今再没有被摔的问题。望见沃伦的小门时，他瞧见那儿站着一个人，一望见那人，他便催马快走。看不清脸，可那身形的大样他认得；这可喜的新鲜劲儿让杰夫的心又欢跳起来。他扬起一阵尘土匆匆赶到，像个小杂技演员似的翻身落马。“卡文迪什先生！”杰夫喊道，“您回来了？”满面喜色，把一切烦恼都赶跑了。正是迪克，晒得黑黑的，瘦瘦的，神色衣着都带几分野气。“哈啰，杰夫！”他答道。“是啊，我回来了。他们没想到我会回来吗？”“哦，我不知道。我看他们是有点纳闷。”“这个世界就是这样，”对方说，“没有人信你：人一走开——哦，我倒不是说人就把你忘了——可就是没有人信你。他们想着，说不定你从头到尾本就是个恶棍。”这话杰夫自然无从接起，只是说：“您是要从这边进去吗，卡文迪什先生？”迪克闻言放声大笑——杰夫知道，这笑声绝非笑意。“你说呢，杰夫？”他说，“我的妻子在里头，他们把我锁在外头。这够滑稽吧？”“我一点也不觉得滑稽。查蒂那么想您呢。绕到那边门去吧。”“你敢肯定？”迪克说。“那个家伙刚来过——桑恩家那家伙——还告诉我——”说到这儿他顿住，看着孩子又笑了一声。“给一个可怜的流浪汉当心腹，你这担子可古怪，小杰夫。”“是因为我小吗？”
+
+===Original===
+
+cried Geoff. “But though I am little there are a heap of things I know. I know they are all against you except Chatty. Come along and see Chatty. I want to go to her this moment and tell her﻿—”
+“I thought,” said Cavendish, “I’d wait for her here. I don’t want to make a mummy of that fellow, my brother-in-law, don’t you know, the first moment. Tell Chatty﻿—tell my wife, Geoff﻿—that I am waiting for her here.”
+Geoff did not wait for another word, but clambered on to his pony again and was off like the wind, round by the village to the other gate. Meantime Dick stood and leaned upon the wooden paling. His face was sharp and thin with illness, with eagerness and suspense, his complexion browned and paled out of its healthful English tints. But this was not because he was weak any longer, or in diminished health. He was worn by incessant travelling, by anxiety and the fluctuation of hope and fear; but the great tension had strung his nerves and strengthened his vitality, though it had worn off every superfluous particle of flesh. A keen anxiety mingled with indignation was in his eyes as he looked across the gate which the clergyman had fastened against him﻿—indignation, yet also a smile. From the moment when Geoff’s little voice had broken upon his angry reverie, Dick had begun to recover himself. “Chatty wants you so.” It was only a child that spoke. But a child does not flatter or deceive, and this was true. What Eustace Thynne thought, what anybody thought, was of little consequence. Chatty! The simple name brought a softening glow to Dick’s eye. Would she come and open to him? Would she reverse the judgment of the family by her own act, or would it be he who must emancipate Chatty? He waited with something of his old gaiety rising in his mind. The position was ludicrous. They had shut him out, but it could not be for long.
+Geoff galloped his pony to the gate, and up the little avenue, which was still very shady and green, though so much of the wood had been cut. He threw himself off and flung the reins to the gardener’s boy, who stood gazing open-mouthed at the little lord’s headlong race. The doors were not open, as usual, but Geoff knew that the drawing-room windows were seldom fastened in the summer weather. He darted along round the corner of the house, and fell against one of the windows, pushing it open.
+
+===Chinese===
+
+杰夫喊道。“别看我小，我知道的事多着呢。我知道他们全都反对您，只有查蒂例外。这就去见查蒂吧。我这会儿就想跑去告诉她——”“我想着，”卡文迪什说，“就在这儿等她。我还不想一见面就把那个家伙、我那位连襟——你明白吧——弄成一具木乃伊。告诉查蒂——告诉我妻子，杰夫——我在这儿等她。”杰夫不等他再说，翻身上了小马，一阵风似的去了，绕过村子直奔另一道门。迪克则倚着木栅栏站着。他的脸因病、因焦灼与悬望而尖瘦，肤色晒黑了又褪白了，失了英国人健康的红润。可这已不是因为他还虚弱、还在病中。他叫不停的奔波、焦灼、希望与恐惧的起落磨坏了；可这场高度的紧张也绷紧了他的神经，反而充实了他的生命力，只是磨掉了每一两多余的肉。他望着那扇被牧师闩起来挡他的门，眼里有焦灼，也有愤懑——愤懑，却也含着一丝笑。自打杰夫的小嗓门闯进他愤怒的沉思那一刻起，迪克就开始缓过来了。“查蒂那么想您呢。”说话的不过是个孩子。可孩子不谄媚、不欺人，这话是真的。尤斯塔斯·桑恩怎么想，随便什么人怎么想，都无关紧要。查蒂！这个简单的名字让迪克眼里泛起一阵暖意。她会来给他开门吗？她会亲自动手推翻全家的裁决，还是得由他来解救查蒂？他等着，心里泛起几分旧日的轻快。眼下的处境实在可笑。他们把他关在了外头，可关不了多久。杰夫催马飞奔到门前，跑上小林荫道——虽然砍去了许多树木，道上依旧浓荫青翠。他翻身下马，把缰绳扔给园丁的儿子；那孩子张着嘴，正呆看小老爷这一路狂奔。大门照常关着，可杰夫知道，夏天里客厅的窗户难得上闩。他沿着屋角一路飞奔，撞在一扇窗上，把它推开了。
+
+===Original===
+
+In the drawing-room there seemed a number of people assembled, whom he saw vaguely without paying any attention. Mr. and Mrs. Thynne, Warrender, in a group, talking with their heads together, Mrs. Warrender standing between them and the tranquil figure of Chatty, who sat at work at the other end of the room, taking no part in the consultation of the others, paying no heed to them. Chatty showed an almost ostentation of disregard, of separation from the others, in her isolated place and the work with which she was busy. She looked up when Geoff came stumbling through the window, with a little alarm, but she did not look as if she expected anyone, as if she had heard who was so near at hand. The boy was covered with dust and hot with haste, his forehead bathed in perspiration. He called out to her almost before he was in the room: “Chatty! Mr. Cavendish is outside at the gate. They will not let him come in. He sent me to tell you.”
+Chatty rose to her feet, and the group in the end of the room scattered and crowded to the window. Theo seized his stepson by the collar, half choking the boy. “You confounded imp!” he cried, “what business is that of yours?”
+“Geoff, where, where?” Chatty rushed to the child and caught his hand. He struggled in Theo’s grasp, in a desperate, nervous anguish, fearing he could not tell what﻿—that he would be strangled, that Chatty would be put in some sort of prison. The strangling was in progress now; he called out in haste, that he might get it out before his breath was gone﻿—
+“Oh, run, Chatty! The little gate in the road﻿—the wooden gate.” She seemed to flash past his eyes﻿—his eyes which were turning in his head, with the pressure and the shaking of Warrender’s arm. Then the child felt himself suddenly pitched forward and fell, stunned for the moment, and thinking, before consciousness failed him, that all was over, and that he was killed indeed﻿—yet scarcely sorry, for Chatty had his message and he had fulfilled his commission before he died.
+Chatty flew along the shady paths, a line of whiteness fluttering through sunshine and shadow. She called out her lover’s name as she approached the gate. She had neither fear nor doubt in her mind. She did not know what news he was going to bring her, what conclusion was to be put to the story. She called to him as soon as he was within hearing, asking no questions, taking no precautions.
+
+===Chinese===
+
+客厅里似乎聚着一群人，他恍恍惚惚看见，并未留意。桑恩先生和桑恩太太、沃伦德凑作一堆，交头接耳地商量；沃伦德太太站在他们与查蒂之间——查蒂安安静静坐在房间那头做针线，不参与旁人的商议，也不理会他们。查蒂坐在冷清的角落里，埋头做活，那份不理不睬、那份与人疏离，几乎成了一种故意摆出来的姿态。杰夫跌跌撞撞翻窗进来时，她抬头望了望，微微一惊；可她那神情不像在盼什么人，不像已经听说谁就近在咫尺。孩子满身尘土，跑得浑身发热，额上汗涔涔的。人还没进屋就喊起来：“查蒂！卡文迪什先生在大门外头。他们不让他进来。他叫我来告诉你。”查蒂霍地站起，屋那头的一堆人顿时散开，涌向窗口。西奥一把揪住继子的领口，差点把孩子勒得背过气去。“该死的小浑蛋！”他吼道，“这关你什么事？”“杰夫，在哪儿，在哪儿？”查蒂扑到孩子跟前，抓住他的手。他在西奥的钳制里挣扎，一阵拼命的、神经质的苦楚，怕自己也说不清怕什么——怕被勒死，怕查蒂被关进什么牢里。勒杀正在进行；他急急喊出来，好赶在气绝之前把话喊完——“快跑，查蒂！路边的小门——木头门！”她仿佛一道白光从他眼前掠过——他的一双眼在沃伦德手臂的挤压摇撼下直往上翻。随后孩子只觉自己被猛地往前一掣，摔了出去，一时昏了过去；失去知觉前他想，这下完了，自己真的被打死了——却几乎不觉得难过，因为查蒂得到了他的口信，他死前把差事办完了。查蒂沿着浓荫的小径飞奔，一道白影在光与影里飘掠。临近大门时，她唤着爱人的名字。她心里没有惧，也没有疑。她不知道他将带给她什么消息，这故事将有个怎样的收梢。一进听力所及，她便唤他，不问一句话，不留一分退路。
+
+===Original===
+
+“Dick, Dick!” Behind her, but at some distance, Minnie too fluttered along, inspired by virtuous indignation, which is only less swift than love and happiness. The gentlemen remained behind, even Eustace perceiving that the matter had now passed beyond their hands. This is one of the points in which men have the advantage over women. They have a practical sense of the point at which opposition becomes impossible. And Warrender had the additional knowledge that he had done that in his fury which at his leisure it would be difficult to account for. Mrs. Warrender, who had not been informed of the crisis, nor known upon what matter her children were consulting, was too much horrified by what had happened to Geoff to think even of Chatty. She raised the boy up and put him on a sofa, and bathed his forehead, her own heart aching and bleeding, while Warrender stood dumbly by, looking at his handiwork, his passion still hot in him, and a half frenzy of dislike and repugnance in his mind.
+
+===Chinese===
+
+“迪克，迪克！”她身后不远，明妮也一路飘然赶来，满怀正义的愤慨——义愤这东西，只比爱情与幸福慢一步。先生们留在了后头，连尤斯塔斯也看出事情如今已非他们所能左右。这正是男人胜过女人的地方之一：对什么时候反对已无可能，他们有种实际的分寸感。沃伦德还多一层自知：盛怒之下他干下的那桩事，等他从容下来，怕是很难交代。沃伦德太太事先没人告知这一场风波，也不知道儿女们在商量什么，此刻只被杰夫遭的事吓坏了，连查蒂也顾不上想。她把男孩抱起来放到沙发上，替他敷额头，自己的心疼痛滴血；沃伦德哑立一旁，看着自己的手笔，怒气未消，心里半是癫狂的厌恶与憎嫌。
+
+## L / 第五十章
+===Original===
+
+“Dick!” Curiously enough Dick had not thought till then that even a high gate may be vaulted by a man whose heart has leaped it before him, and who is in perfect training, and knows no fear. He had been more discouraged by Eustace Thynne than any authority on the part of that poor creature at all warranted, and his heart had failed him still more when he thought that perhaps Chatty might have been talked over, and might stand by him no longer. She was his wife, but what if her heart had given him up! But when a man hears the voice he loves best in the world calling him, everything takes a different aspect. “Dick!” Her voice came first faint, so that he scarcely believed it; then nearer and nearer, giving life to the silent world. The thin brown face of the vagabond, as he had called himself, grew crimson with a flush of happiness and new life. He could not wait until she came; his soul flew to meet her in a great revulsion of confidence and joy. The gate was high, but he was eager and she was coming. He put his sinewy, thin hands upon it, and was over in a moment. And there she came, flying, fluttering, her light dress making a line of whiteness under the trees. She did not stop to ask a question, but ran straight to him, into his arms. “Dick, Dick!” and “Chatty, my darling, at last!”﻿—that was all they said.
+Minnie did not run so fast. She had not the same inducement; for opposition, though very nearly as swift, has not quite the same impetus as love. She only came up to them when these first greetings were over, and when, to the consciousness of both, life had taken up its threads again exactly where they had broken off. Chatty did not ask any questions﻿—his presence was answer enough to all questions; but indeed she did not think of any. Everything else went out of her mind except that he was there.
+“Mr. Cavendish!” Minnie came up breathless, putting her hand to her side. “Oh, Chatty, you are shameless! Do you know what you are doing? It was his duty﻿—to satisfy us first. Mr. Cavendish, if she is lost to﻿—all sense of shame﻿—”
+Panting, she had got up to them, and was pulling Chatty away from him by her arm.
+“There is no shame in the matter,” he said. “But, Chatty, your sister is right, and I must explain everything to your relatives at once. There is no time to lose, for the train leaves at six, and I want to take you away with me. If you can be ready.”
+
+===Chinese===
+
+「迪克！」说来奇怪，直到那一刻，迪克都没想到：一道高门，拦不住一个心早已先他跃过门去、浑身正处在巅峰状态、又不知恐惧为何物的男人。那可怜虫尤斯塔斯·锡恩（Eustace Thynne）的权威，先前给他的气馁，远远超出了那家伙配有的分量；而一想到查蒂也许已被人劝转、也许不再站在他这边，他心里就更加发虚。她是他的妻子，可倘若她的心已经把他放弃了呢！可当一个男人听见世上他最爱的一副嗓音在唤他，一切便换了面目。「迪克！」那嗓音起初很远，他几乎不敢相信；随后越来越近、越来越近，把寂静的世界叫活了。这张他自称流浪汉的瘦棕脸，涨得通红——一股幸福和新生的潮水。他等不及她到跟前；他的灵魂带着一场信心与欢乐的大逆转，飞出去迎她。门高，可他心急，而她正来。他一双筋腱毕露的瘦手往门上一搭，转眼间人已翻了过去。而她来了，飞奔着，飘舞着，浅色的裙子在树下曳出一线白。她没有停下问一句话，径直扑进他怀里。「迪克，迪克！」「查蒂，我的宝贝，到底等到了！」——这就是他们全部的话。
+
+明妮没有跑得那么快。她没有同样的动力；因为反对，虽说速度几乎一样，冲劲到底比不过爱情。等她赶到，最初的那番相见已经完了；在两个人的意识里，生活已把它断掉的线头，恰恰从断处重新接起。查蒂什么也没有问——他在，就是对一切问题的回答；何况她根本想不起任何问题。他在这儿，其余的一切都出了她的脑子。
+
+「卡文迪什先生！」明妮赶到时气都喘不上来，手按着腰侧。「哦，查蒂，你不知羞耻！你知道你在做什么吗？他本该——先向我们交代清楚。卡文迪什先生，她若是廉耻丧尽——」
+
+她喘着，总算赶到了，抓住查蒂的胳膊把她从他身边拽。
+
+「这事没有廉耻可言。」他说，「不过，查蒂，你姐姐说得对，我必须立刻向你的家人把一切讲明。一刻也耽误不得，六点的火车，我要带你一起走。你要是来得及准备。」
+
+===Original===
+
+“Yes, Dick, I can be ready. I am ready, whenever you please.”
+He pressed her arm, which she had placed within his, with a look that said everything there was to say. But Minnie replied with a scream. “Take her away! What right have you to take her away? Eustace will never consent, and my mother﻿—oh, even my mother will not hear of that. If you were a hundred times divorced﻿—which it is a shame to think of﻿—you can’t take her away like that; you will have to be married again.”
+“I am sorry to push past you, Mrs. Thynne. It is your husband’s fault, who stopped my entrance in the natural way. But we have no time to lose.” He looked back, waving his hand to Minnie, whose wrath took away the little breath she had left. “I am not a divorced man,” he said. Mrs. Eustace looked after them with feelings indescribable. They went hurrying along, the two figures melting into one, swift, straight, carried as by a wind of triumph. What did he mean? It was horrible to Minnie that she could not go so fast, that she had to wait and take breath. With a pang of angry disappointment she felt at once that they were on the winning side, and that they must inevitably reach the Warren before she could, and that thus she would not hear what Dick had to say. It may here be added that Minnie had, like Chatty, the most perfect confidence that all was right. She no more believed that Dick would have been there had the end of his mission been unsatisfactory than she believed that night was day. She would not have owned this for the world, and she was vexed and mortified by the conviction, but yet at the bottom of her heart, being not at all so bad as she wished to believe she was, felt a sense of consolation and relief, which made it at once easier and more tantalising to have to wait.
+Foolish Chatty held Dick’s arm fast, and kept up a murmur of happiness. “Oh, Dick, are you sure it is you? Have you come at last? Are you well now? And I that could not go to you, that did not know, that had no one to ask! Oh, Dick, didn’t you want me when you were ill? Oh, Dick! oh, Dick!” After all, his mere name was the most satisfactory thing to say.
+
+===Chinese===
+
+「来得及，迪克。我准备好了，随您什么时候。」
+
+他把她的胳膊——她已接进自己臂弯的——紧紧一压，那一眼里话都尽说了。可明妮的回答是一声尖叫。「带她走！你有什么权利带她走？尤斯塔斯决不会答应，我妈妈——哦，连我妈妈也不会答应。哪怕你离过一百次婚——想想都丢人——你也不能就这样把她带走；你们还得重新结一次婚。」
+
+「抱歉要从您身边挤过去，锡恩太太。这得怪您丈夫，是他堵住了我走正门的路。不过我们一刻也耽误不得。」他回头朝明妮挥了挥手，明妮的怒火把她剩下的一口气也烧没了。「我不是离过婚的人。」他说。尤斯塔斯太太望着他们的背影，百感无从说起。两人一路匆匆而去，两道人影融成一道，迅疾，笔直，像被一阵得胜的风托着走。他是什么意思？明妮难受的是自己跑不了那么快，只能停下来喘。她带着一阵恼怒的失望，登时明白：他们占着赢面，必定赶在她前头到沃伦庄，这样一来，迪克要说的话她就听不见了。不妨在此补一句：明妮同查蒂一样，满心笃定一切都没错。迪克那边的事若是不成，他绝不会到这儿来——这一点她信得同信黑夜不是白天一样。她打死也不肯认账，这份信念又叫她气恼、又叫她难堪；可她心底里——她到底不像她自己要相信的那么坏——泛起一阵安慰和轻松，叫等待变得既好受些、又更熬人。
+
+痴心的查蒂紧紧挽着迪克的胳膊，一路喃喃着幸福。「哦，迪克，真的是你么？你到底来了？你如今好了么？而我——去不了你那儿，什么都不知道，连个可问的人都没有！哦，迪克，你病的时候，难道不想我么？哦，迪克！哦，迪克！」到底，单是他的名字，就是那件最叫人称心的事。
+
+===Original===
+
+And as he hurried her along, almost flying over the woodland path, Chatty too was soon out of breath, and ended in a blissful incapacity to say or do anything except to be carried along with him in his eager progress towards the tribunal which he had to face.
+Eustace Thynne opposed his entrance, but quite ineffectually, at the drawing-room door. Dick with his left hand was more than a match for the Reverend Eustace. Warrender stood in the middle of the room, with his head towards the sofa, over which his mother was bending, though his eyes turned to the newcomers as they entered. He made a step towards them as if to stop them, but a movement on the sofa drew him back again as by some fascination. It was Geoff, who struggled up with a little pale gray face and a cut on his forehead, like a little ghost. His sharp voice piped forth all at once in the silence: “I told her, Mr. Cavendish. I gave her your message. Oh, I’m all right, I’m all right. But I told Chatty. I﻿—I did what you said.”
+“Mr. Cavendish!” cried Mrs. Warrender, turning from the child. She was trembling with the excitement of these hurrying events, though the sick terror she had been seized with in respect to Geoff was passing away. “Mr. Cavendish, my son is right in this﻿—that before you saw Chatty we should have had an account of you, he and I.”
+“I should have said so too, in other circumstances,” said Dick holding Chatty’s arm closely within his own. “If my presence or my touch could harm her, even with the most formal fool,”﻿—he flashed a look at Eustace, angrily, which glowed over the pale parson like a passing lamp, but left him quite unconscious. “As it is, you have a right to the fullest explanation, but not to keep my wife from me for a moment.”
+“She is not your wife,” cried Warrender. “Leave him, Chatty. Even in the best of circumstances she cannot be your wife.”
+“Chatty, do not move. I have as full a right to hold her here as you have, or any married man. Mrs. Warrender, I don’t want to get angry. I will tell you my story at once. On our wedding-day, when that terrible interruption occurred, the poor creature whom I then thought, whom I then believed, to have been﻿—”
+“You mean Mrs. Cavendish, your lawful wife.”
+“Poor girl, do not call her by that name; she never bore it. She did not mean to do any harm. There was no sanctity to her in that or any other tie.”
+
+===Chinese===
+
+他携着她几乎是飞过林间小路，不多时查蒂也喘作一团，末了什么也说不出、什么也做不得，只剩被他带着走——带着他那股急切，直奔他必须面对的公堂。
+
+尤斯塔斯·锡恩在客厅门口拦他，拦得毫无用处。迪克一只左手，就胜过了可敬的尤斯塔斯不止一筹。沃伦德立在房间中央，头朝着沙发——母亲正俯在沙发上——眼睛却转向进门的新人。他朝他们跨出一步，像要拦下；沙发上一动，又像被什么勾了魂似的把他拽了回去。是杰夫（Geoff）：他挣着坐起来，一张灰白的小脸，额上一道口子，像个小幽灵。他那尖利的嗓音，忽然在寂静里吹响：「我告诉她了，卡文迪什先生。我把您的信带到了。哦，我没事，我没事。可我告诉查蒂了。我——我照您说的做了。」
+
+「卡文迪什先生！」沃伦德太太从孩子身边转过身来。这一连串风驰电掣的事，叫她激动得直抖，虽然方才为杰夫抽着的那场虚惊正在退去。「卡文迪什先生，我儿子这一点不错——您见查蒂之前，该先向我、向他交代一个底细。」
+
+「换个情形，我也会这么说。」迪克说着，把查蒂的臂膀紧紧贴在自己臂弯里。「倘若我的到场、我的碰触伤得了她——哪怕碰上的是顶顶讲究的傻子——」他朝尤斯塔斯怒闪了一眼，像一盏灯从那苍白的牧师身上掠过去，对方却浑然不觉。「如今这样，你们有权利要一个最充分的交代，却没有权利把我妻子同我隔开片刻。」
+
+「她不是你的妻子。」沃伦德喊道，「离开他，查蒂。哪怕在最好的情形下，她也不可能是你的妻子。」
+
+「查蒂，别动。我在这儿挽住她的权利，同你、同任何一个已婚男人一样足。沃伦德太太，我不想动气。我这就把我的事讲给您听。我们成婚那天，来了那场可怕的搅局，那个可怜的人——我当时以为、我当时相信她是——」
+
+「你是说卡文迪什夫人，你的合法妻子。」
+
+「可怜的姑娘，别用那个名字叫她；她从来没有姓过它。她无意害人。那种名分也好、任何别的约束也好，于她都没有神圣可言。」
+
+===Original===
+
+Chatty pressed his arm more closely in sympathy. “Oh, Dick, I know, I know.”
+“She meant no harm, from her point of view. She scarcely meant to deceive me. Mrs. Warrender, it was a fiction all through. There has been no need of any divorce. She was already married when﻿—she made believe to marry me. The delusion was mine alone. I hunted the man over half the continent. I did not dare to tell you what I was doing, lest it should prove to be a false hope. But at last I found him, and I have all the evidence. I have never had any wife but Chatty. She forgives me what was done in folly so long ago, before I ever saw her. There was no marriage. What was done was a mere idle form, in deference to my prejudices,” he said, with a short laugh of excitement. “I was a fool, it appears, all through; but it was not as a wise man that Chatty married me,” he said, turning to her. “Our marriage is as true as ever marriage was. I have no wife but Chatty. Mrs. Warrender, I have all the evidence. Don’t you believe me? Surely you must believe me!” Dick cried.
+His voice was interrupted by a shrill little outburst from the sofa behind. “Hurrah! Hurrah!” cried little Geoff before Dick had ended. “Chatty, it was me that brought the first news! Chatty, are you happy now?”
+Mrs. Warrender, in the act of going forward to the pair who stood before her awaiting her judgment, turned with a thrill of anxious terror. “Oh, hush, hush!” she cried, putting herself before the boy.
+Theo, too, had turned round with a suppressed but passionate exclamation, clenching his hands. “Mother, I can think of nothing till that imp is out of the way.”
+“He shall go, Theo. Speak to them, speak to them!” cried the mother anxiously, bending over the sofa, with an indescribable tumult in her heart. She had to leave her own child’s fate at its crisis to look after and protect this child who was none of hers, who was the stumbling-block in her son’s way. And yet her heart condemned her son, and took part with the little intruder. Thus Chatty for the moment was left to stand alone before her husband’s judge, but was not aware of it, thought nothing of it, in her confidence and joy. Warrender stood looking darkly after them till his mother had taken his stepson out of the room. The pause, perhaps, was useful in calming the excitement of all. When the door closed Theo turned round, mastering himself with an effort.
+
+===Chinese===
+
+查蒂怜惜地把他接得更紧。「哦，迪克，我知道，我知道。」
+
+「照她的道理，她无意害人。她也说不上有意骗我。沃伦德太太，那从头到尾是一场虚构。根本用不着什么离婚。她同我——假意成婚——的时候，早已嫁了人。受骗的只是我一个。我追着那个男人跑了半个大陆。我不敢告诉你们我在做什么，怕它到头来是一场空欢喜。可我到底找到了他，全部证据都在我手里。除了查蒂，我从来没有过妻子。那么久以前、我还没见过她的时候办下的那桩糊涂事，她饶恕了我。没有婚姻。办过的那一场，不过是个空形式，迁就我的偏见罢了。」他说，激动地短笑了一声。「看来我从头到尾是个傻瓜；可查蒂嫁的本来也不是个聪明人。」他转向她说，「我们的婚姻，同天底下任何婚姻一样真。我除了查蒂没有妻子。沃伦德太太，证据全在我手里。您不信么？您总该信我了！」迪克喊道。
+
+他的话音被身后沙发上一声尖亮的欢呼打断。「好哇！好哇！」小杰夫抢在迪克说完之前就喊了起来。「查蒂，头一个消息是我带到的！查蒂，你这回快活了么？」
+
+沃伦德太太正要迎向那对立在面前等候裁断的人，闻声一个激灵，满心的惶恐转了过去。「哦，嘘，嘘！」她叫道，把身子挡在孩子面前。
+
+西奥也猛地转过身，压着嗓子冲出一声激愤，攢紧了双手。「妈妈，不把这小东西弄开，我什么都想不进去。」
+
+「他这就走，西奥。去同他们说，去同他们说！」母亲焦灼地叫着，俯向沙发，心里翻腾得难以言说。她只得把自己孩子命运的最紧要关头措下，去照看、去保护这个不是她生的孩子——挡在她儿子路上的绊脚石。可她的心偏偏在责备她的儿子，向着那小小的闯入者。查蒂就这样一时被措下，独自立在她丈夫的法官面前；可她浑然不觉，也不在意，一心浸在她的信任和欢喜里。沃伦德沉沉地目送他们，直到母亲把他的继子带出房间。这一段停顿，或许倒有好处，叫众人都定了一定神。门一关上，西奥转过身，强自镇定。
+
+===Original===
+
+Geoff had diverted the rush of hasty temper which was natural to him. He looked upon the newcomer less severely.
+“We can have no interest,” he said, “but that your story should be true. But it cannot rest on your word, Cavendish. You have been deceived once; you may be deceived again. My mother is no judge of points of law, and she is favourable, too favourable, to you. You had better come with us into another room, and let us see what proofs you have of what you say.”
+“That is quite just,” said Dick. “I’d like you to kiss that little beggar for me, Chatty; he knows what it is to stand by a man in trouble. It is all right, Warrender. Of course it is the interest of all of us that there should be no mistake. Send for Wilberforce, who will be impartial; and if you could have Longstaffe too﻿—”
+Minnie came in, out of breath, at this stage of the affairs. “What does he say, Eustace﻿—oh, what does he say? Are you sure it is true? What has he got to say? And what does he mean about Mr. Longstaffe and Mr. Wilberforce? Aren’t you good enough for him? Can’t you judge without Wilberforce? Wilberforce,” she cried, with professional contempt for another clergyman, “is nothing so very wonderful; and he is *his* friend and will be sure to be on his side. Why can’t Eustace do?”
+Mrs. Warrender, with her anxious face, had now come back again alone. She went up to Dick, holding out both her hands. “God bless you!” she said. “I believe you, dear Dick, every word you say. But everything must be made as clear as daylight both for her sake and your own.”
+“I know it, dear mother,” he replied. “I am quite ready. I should be the first to ask for a full examination. Take care of my Chatty while I show my papers. I want to take my wife away with me. I cannot be parted from her again.”
+“Oh, Dick! oh, Dick!” The mother, like the daughter, could find no other words to say.
+Little Geoff found himself alone in Mrs. Warrender’s room. She had taken him there with much kindness and many tender words, and made a little nest for him upon the sofa. “Lie down and try to go to sleep,” she said, stooping to kiss him, a caress which half pleased, half irritated, Geoff. But he obeyed, for his head was still aching and dazed with the suddenness and strangeness of all that had passed.
+
+===Chinese===
+
+杰夫岔开了他天生那股急火。他看这位来客，眼色缓和了些。
+
+「我们别无所图，」他说，「只望你说的是实情。可这事不能只凭你一句话，卡文迪什。你上过一回当；还可能再上一回。我母亲断不了法律的关节，何况她偏向你，偏向得过了头。你最好随我们到另一间屋里去，让我们看看你这些话有什么凭据。」
+
+「这话公道。」迪克说，「查蒂，替我亲亲那个小家伙；他懂得什么叫人在难中有人帮。没事的，沃伦德。事关我们大家，自然谁也不愿有差错。去请威尔伯福斯（Wilberforce）来，他是局外人；要是能把朗斯塔夫也请来——」
+
+事情正到这一步，明妮喘着气进来了。「他说什么，尤斯塔斯——哦，他说什么？你们敢肯定是真的？他还有什么话？他提朗斯塔夫先生和威尔伯福斯先生干什么？就我们俩还配不上他么？没威尔伯福斯你们就断不了案？威尔伯福斯，」她带着一位牧师对另一位牧师的本行的轻蔑，嚷道，「没有什么了不起；何况他是——他——的朋友，准帮他说话。有尤斯塔斯不就行了么？」
+
+沃伦德太太一脸焦灼，这时又独自回来了。她走到迪克跟前，伸出双手。「上帝保佑你！」她说，「我信你，亲爱的迪克，你说的每一个字。可为了她、也为了你自己，一切必须弄得像白昼一样清楚。」
+
+「我懂，亲爱的妈妈。」他答道，「我全准备好了。头一个要求彻底查证的本该是我。我出示文书的时候，替我照看我的查蒂。我要带我妻子一起走。我不能再同她分开了。」
+
+「哦，迪克！哦，迪克！」做母亲的同做女儿的一样，再找不出别的话。
+
+小杰夫发觉自己独自在沃伦德太太的房里。她是那样和气、那样温存地把他带来的，在沙发上给他铺了一个小小的窝。「躺下，想法子睡一觉。」她说，俯身吻他——这一吻叫杰夫半是受用、半是冒火。可他依了；他的头还又疼又晕，为这突然又离奇的一切。
+
+===Original===
+
+To lie down and try to sleep was not so hard for him as for most children of his age, and for the first moment no movement of revolt was in him. He lay down in the silence, not unwilling to rest his head on a soft pillow. But the fire of excitement was in Geoff’s veins, and a restlessness of energy and activity which after a minute or two forebade all possibility of rest. Something had happened to him which had never happened before. He had not been quite clear what it was at first; whether it was the wonder of Dick’s return or of his own part in it﻿—the fact that he had been the messenger and had discharged his trust. But presently it all came to him, as he lay quietly with his aching head pressed against the cool pillow. Geoff had encountered many new experiences in the last two years of his life, but he had not known at any time what personal violence was. Everybody round him had made much of him; his delicate health had always been in the thoughts of those who were about him, and perhaps the rank to which he was so indifferent, of which he was scarcely conscious. Till Theo had appeared upon the scene, Geoff had been the central figure in his own little world. Since that time, the boy had suffered with a magnanimity which few men could have equalled a gradual deposition from most of the things he prized most. He was no longer first; he had partially lost the mother who for so long had been his companion and playfellow as well as the chief object in his existence. Many humiliations had come to the keen feelings and sensitive heart of the little dethroned boy. Many a complaint and reproach had been on his lips, though none had got utterance. But now a deeper indignity still had befallen him. As Geoff lay in the room to which he had been banished to be out of Warrender’s sight, all this swept across his little soul like a tempest. He remembered the suffocating sensation in his throat, the red mist in his eyes, the feeling that he had but a moment left in which to deliver his message; and then the giddy whirl of movement as he was flung away like a rag or a stone, the crash in his ears, the sharp blow which brought back his scattered faculties for a moment, only to banish them again in the momentary unconsciousness which brought all the tingling and thrilling into his ears of which he had not yet got free. How had all this come about?
+
+===Chinese===
+
+躺下睡觉，对他不像对大多数同龄孩子那样难；起初他心里没有半点反抗。他在寂静里躺下，并不抗拒把头搁上软枕。可是兴奋的火在杰夫的血管里烧，那股精力与好动的躁动，一两分钟后便不容任何安歇。他遇上了一件生平未曾有过的事。起初他自己也不很清楚那是什么；是迪克归来之奇，还是他自己那一角的奇——他做了信使、交了差这个事实。可不多时，当他静静地躺着、发疼的头抵着凉枕，一切全想起来了。杰夫生命里最近两年撞见的新事多得很，可他从不曾尝过人身暴力的滋味。他周围人人把他当宝贝；他娇弱的健康，始终挂在身边人的心上——或许还有那份他自己毫不在意、几乎无感的尊贵。西奥登场之前，杰夫一直是他那个小世界的中心。自那以后，这孩子以少有男人及得上的大度，忍了一场从心头宝座上的节节退位。他不再是第一了；他部分地失去了那位母亲——那么久以来，她既是他存在的头号对象，又是他的伴侣和玩伴。许许多多的羞辱，落在这位小小的废黜王子敏锐的感觉和敏感的心上。多少回，抱怨和责备到了他嘴边，可一次也没出口。可如今，一层更深的羞辱又落了下来。杰夫躺在这间被放逐来避开沃伦德视线的屋子里，这一切像一场风暴扫过他小小的灵魂。他记起喉咙里那阵窒息，眼睛里那层红雾，那种只剩一口气也要把信送到的感觉；随后是被人像一块破布、一颗石子似的甩出去时天旋地转的一旋，耳边一声轰响，那狠狠的一击，把他散了的魂灵打回来一瞬，又随即打进一阵昏沉里——耳朵里嗡嗡直响的麻热，到这会儿还没退净。这一切是怎么来的？
+
+===Original===
+
+It was Warrender who had seized him, who had flung him upon the floor, who had﻿—had he? tried to kill him? had he tried to kill him? Was that what Warrender meant? A wild flood of feeling, resentment, terror, desire for revenge, swept through Geoff’s mind. Warrender, to whom already he owed so much; Warrender, who had taken his mother from him, and his home, and everything he cared for in the world﻿—Warrender now wanted to kill him! If mamma knew! Mamma had not ceased to care for her boy. Even now that the babies had come she still loved Geoff﻿—and if she knew! The boy jumped up from his couch. He was pale and trembling, and the cut on his forehead showed doubly from the total absence of colour in his little gray face; but he got himself a great draught of water, and, restored by that and by the rush of rage that swelled all his veins, he flew downstairs, past Joseph in the hall, who gave an outcry of astonishment, to where the gardener’s boy was still holding his pony outside. Geoff, scarcely able to stand, what with the shock and what with the emotion, clambered up upon the pony, and turned its head homewards. The pony was well pleased to find himself in that way, and obeyed with enthusiasm his little master’s impulse. The small steed and rider flew along the road to Markland. Geoff had no cap; he was dusty, as if he had been for days on the road; and as he flew by, the cottagers came out to the doors to look, and said to each other that the little lord must be mad, that he would have an accident like his father. He went on thus, with scarcely a pause, till he reached the gates of Markland, wrath and pain carrying him on at a swifter rate even than the pony, eager for sympathy and for revenge.
+Something stayed this headlong race all at once. It was when he came within sight of the avenue, which was so bare, which had no trees except at distant intervals. There he saw a speck upon the way, a slowly moving figure which he recognised at once. It was his mother, coming down, as was her wont, to meet﻿—whom? Her husband. Geoff’s hot heart, all blazing with childish rage, sank into a shivering calm at the sight of her. In a moment he turned from heat to cold, from headlong passion to the chill of thought and self-sacrifice. Mamma! She it was now who was “delicate,” as he had been all his life. It might make her ill; it would make her miserable. What!
+
+===Chinese===
+
+是沃伦德揪住的他，是沃伦德把他摔在地板上，是——是他要杀他么？他试过要杀他么？沃伦德是那个意思么？一阵狂乱的感受——怨恨、恐惧、复仇的渴望——漫过杰夫的心。沃伦德，他已经欠了他那么多的沃伦德；沃伦德，夺走了他的母亲、他的家、他在这世上心爱的一切的沃伦德——如今又要杀他！妈妈若是知道就好了！妈妈对她的孩子从没断了疼。如今添了小娃娃，她仍旧爱杰夫——她若是知道！孩子从睡榻上跳起来。他脸色苍白，浑身发抖；小灰脸上一点血色没有，额头那道口子显得加倍分明；可他灌了自己一大口水，靠这一口水、又靠涨满血管的怒潮，飞奔下楼，越过门厅里的约瑟夫（Joseph）——约瑟夫惊叫了一声——奔到园丁的儿子还牵着小马在门外等的地方。杰夫，一半是惊、一半是激动，几乎立都立不稳，攀上马背，掉转马头朝家去。小马乐得这么着，热烈服从小主人的冲劲。小小的人马沿通往马克兰的大路飞驰。杰夫没戴帽子；一身尘土，像赶了几天路；他飞驰而过时，村舍里的人都出到门口张望，彼此说小爵爷准是疯了，怕要遭他父亲那样的事故。他就这样几乎不停蹄地赶到马克兰的大门，怒与痛推着他，比小马跑得还快——急着要人疼、急着报仇。
+
+有什么东西陡然煞住了这场狂奔。是他望见林荫道的那一刻——那条光秃秃的道，除相隔很远处几棵树，什么也没有。他看见路上一小点，一个慢慢移动的身影，他一眼认了出来。是他的母亲，照她的老习惯，迎面下来——迎谁？迎她丈夫。杰夫那颗滚烫的、燃着孩子气的怒火的心，一见她，沉进一阵发抖的冷静。转瞬之间，他从热转冷，从横冲直撞的激情，转进冷静的思考和自我牺牲。妈妈！如今「娇弱」的是她了，正如他一生那样。这会叫她病倒的；会叫她心碎的。什么！
+
+===Original===
+
+she who had been everything to him﻿—was he now going to seize upon her as Theo had seized him, and shake her and hurt her, he, her own boy? The child drew up his unwilling pony with a sudden force which almost carried him over its head. No, he could not do that. He would not. He would rather be shaken, strangled, thrown down, anything in the world, rather than hurt mamma. His little heart swelled with a new spring of impassioned emotion. He would bear it for her sake; he would bear anything, he did not mind what, rather. He would never, he cried to himself, with a rush of scalding tears to his eyes, hurt *her*. He turned the pony’s head round with a force of passion which that astonished animal could not resist, to give himself, after the wild rush of his flight homeward, a little time to think. And he thought, knitting his little brows, twitching his little face, his heart aching, his little body, even, all strained with the effort. No! whatever he did, whatever he had to bear, he would not hurt mamma.
+
+===Chinese===
+
+她，那个曾是他一切的人——难道他现在要学西奥揪住他的样子揪住她，摇她、伤她——他，她亲生的孩子？孩子猛地把不情愿的小马勒住，那股劲差点把他从马头上掀过去。不，他不能那样。他不肯。他宁可自己被摇、被掐、被摔倒，天底下什么都行，只是不能伤妈妈。他的小心脏鼓起一股滚烫的新情。他要为她忍；什么都忍，随便什么，他都不在乎。他永远——他心里喊着，一阵滚烫的泪涌上眼睛——永远不伤她。他把马头猛地兜转过来，那股情之猛劲，叫那匹惊愕的小马无从抗拒——好在一路狂奔回家之后，也给自己挣得一点想事情的工夫。他想，蹙着小小的眉头，五官绞在一起，心口发疼，连小小的身子都为这份使劲绷得紧紧的。不！无论他做什么，无论他得忍受什么，他不伤妈妈。
+
+## LI / 第五十一章
+===Original===
+
+Warrender had a long conference with Dick Cavendish in the old library at the Warren. Mr. Wilberforce, who had been sent for, came at once, full of curiosity and excitement; and though Mr. Longstaffe could not be had, the experience of the two clergymen, who knew all about marriage registers and the proofs that were necessary, was of use in this curious family crisis. It was all very important both to Chatty and to the family in general, and Theo did his utmost to keep his attention to it, but his thoughts were elsewhere. He was glad to be released, when all was done that could be done by the little family commission. The result was a kind of compromise. No one had any moral doubt that Dick was right, but some higher sanction seemed to be necessary before he could be allowed to take Chatty away. The ladies had to be called in to soothe and subdue his impetuosity, to get him to consent to delay. Warrender scarcely waited to see how it was settled. The impatience within him was not to be controlled. His heart was at Markland, hot with anger and anxiety, while he was forced to remain here and talk of other things. Yes, to be sure, Chatty’s good name, her happiness﻿—if she considered that her happiness lay in that﻿—were important. It was important for Cavendish too, if anyone cared what was important for Cavendish: but good heavens! not so important﻿—could anyone suppose so for a moment?﻿—as what had happened, what might be happening, elsewhere. Old Joseph had stopped him as he went through the hall to tell him that the little lord had run off and got on his pony, and had gone home. He had gone home. It was a relief for one thing, for Theo had felt that it would be impossible for him to carry that little demon back with him in the dogcart, as it would have been his duty to do. But in another﻿—how could he tell what might be happening while he was kept there, amid maddening delays and hesitations, looking over Dick Cavendish’s papers? What could Dick Cavendish’s papers matter? A few days sooner or later, what could it matter to Dick Cavendish? Whereas to himself﻿—That boy might be lying senseless on the road, for anything he knew; or, what was worse, he might have got home and told his story. And the sting was that he had a story to tell.
+Warrender knew that he had done what he ought not to have done.
+
+===Chinese===
+
+沃伦德同迪克·卡文迪什在沃伦庄的老书房里谈了很久。打发人去请的威尔伯福斯先生一请就到，满肚子好奇和兴奋；朗斯塔夫先生虽请不来，可两位牧师对婚姻登记簿和必需的证物那一套全部在行，在这场离奇的家门危机里派上了用场。这事于查蒂、于全家都干系重大，西奥竭力把心思拴在上面；可他的念头在别处。等这个小小的家庭委员会能做的都做完，他巴不得脱身。结果是一种折中。谁都没有道义上的怀疑——迪克是对的；可要容他把查蒂带走，似乎还需更高一层的认可。女眷们被请了出来，安抚、按捺他的火性，劝得他同意暂缓。沃伦德几乎等不及看它如何收场。他心里的那股急切按不住。他的心在马克兰，烧着怒、烧着忧，人却被钉在这里谈些别的事。是的，当然，查蒂的名节，查蒂的幸福——倘若她认定她的幸福在那上头——是大事。对卡文迪什也是大事，倘若有谁在乎什么对卡文迪什是大事：可是老天爷！总不至于——谁会有一刻这样以为？——大事到那个地步，比别处已经发生的、也许正在发生的事还大。老约瑟夫在他穿门厅时拦住他，告诉他小爵爷跑掉、骑上小马、回家去了。他回家去了。这一层倒松了口气，因为西奥原觉得，按本分他该用双轮马车载那小魔头回去，而那是他做不到的。可在另一层——他被滞在这里，陷在叫人发疯的拖延和犹豫里，翻检迪克·卡文迪什的文书，谁知那边正出着什么事？迪克·卡文迪什的文书算得了什么？早几天晚几天，于迪克·卡文迪什有什么要紧？可于他——那孩子说不定正没知觉地躺在路上呢，他无从知道；或者，更糟，说不定已经到家、把他的故事讲出去了。扎心的是，他手里确实有个故事可讲。
+
+沃伦德知道自己做了不该做的事。
+
+===Original===
+
+He had treated the child with a violence which he knew to be unmanly. He had thrown him down, and stunned, and might have killed him. He did not deny to himself what he had done. He would not deny it to her﻿—and he fully expected that she would meet him with upbraidings, with anger. With anger! when it was he who was the injured person﻿—he, her husband, whose privacy was constantly disturbed and all his rights invaded by her son. He turned this over and over in his mind, adding to the accumulation of his wrongs, till they mounted to a height which was beyond bearing. The fire blazed higher and higher as he kept on throwing in fuel to the flames. It must come to some decision, he said to himself. It was contrary not only to his happiness, but to his dignity, his just position, to let it go on, to be tormented perpetually by this little Mordecai at the gate, this child who was made of more importance than he was, who had to be thought of, and have his wishes consulted, and the supposed necessities of his delicate health made so much of. Geoff’s generosities, the constant sacrifices of which he was conscious, were all lost upon his stepfather. He knew nothing of the restraint the child put on himself, or of the wistful pain with which Lady Markland looked on, divining more than she knew. All that was a sealed book to Theo. From his side of the question Geoff was an offence on every point. Why should he be called upon to endure that interloper always in sight﻿—never to feel master in his own house? To be sure, Markland was not his house, but Geoff’s; but that was only a grievance the more, for he had not wished to live in Markland, while his own house stood ready for his own family, with plenty of room for his wife and children. There grew upon Warrender’s mind a great resolution, or, rather, there started up in his thoughts, like the prophet’s gourd, a determination, that this unendurable condition of affairs should exist no longer. Why should he be bound to Geoff, in whose presence he felt he was not capable of doing himself justice, who turned him the wrong way invariably, and made him look like a hot-tempered fool, which he was not? No, he would not endure it longer. Frances must be brought to see that for the sake of her son her husband was not always to be sacrificed. It should not continue.
+
+===Chinese===
+
+他对那孩子动了暴力，他知道那不像个男子汉。他把人摔倒了，摔昏了，说不定险些摔死了。他对自己干下的事不予否认。对她，他也不会否认——而且他满心料定，她会带着责备、带着怒气来迎他。带着怒气！可受屈的明明是他——他，她的丈夫，他的清静被搅个不停，他的一切权利被她的儿子侵犯个没完。他在心里翻来覆去咀嚼这件事，把冤屈一层层往上摞，直摞到不堪承受的高度。火越烧越旺，因为他不停地往里添柴。总得有个了断，他对自己说。再这样下去，叫他无休无止地受这个门口的末底改的折磨——受这个孩子，这孩子比他本人还金贵，处处要为他着想、事事要问他高兴、他那娇弱身子的一点点臆想的需要被捧上了天——既逆他的幸福，更逆他的体面、他名正言顺的地位。杰夫的种种大方，他甘愿作出的种种退让，在继父眼里全然白费。这孩子加给自己的克制，马克兰夫人旁观时那种含着预感的隐痛——她猜到的比她知道的还多——西奥一概不知。这一切于他是本合着的书。站在他的立场上，杰夫样样都是冒犯。凭什么要他忍着这个眼中钉永远在眼前——在自己家里永远做不得主人？当然，马克兰本不是他的宅子，是杰夫的；可那只是又添一层委屈：他本来并不想住马克兰，他自己的宅子正空着等他自己的家小，装他的妻儿绰绰有余。沃伦德心里长出一个大的决断——或者不如说，一个念头像先知的范麻似的，一夜之间从他心里蹿起：这不堪忍受的局面，不该再存在。凭什么要他同杰夫拴在一起？在这人跟前，他自觉施展不开，那人回回把他引到邪路上，叫他显得像个火性子的傻瓜——他可不是。不，他不再忍了。必须叫弗朗西丝看明白：不能为了她的儿子，就把她的丈夫永远当祭品。不能再这样下去了。
+
+===Original===
+
+The little girls must not grow up to see their father put in the second place, to think him an irritable tyrant. No, it must not continue, not for a day.
+And there occurred to Theo, when he approached the gate of Markland, something like the same experience which had befallen Geoff. He saw going slowly along the bare avenue two figures, clinging closely together﻿—as he had seen them a hundred times, though never without jealousy, when he had no right to interfere. For a long time these walks had been intermitted, and he had almost forgotten the irritation of the past in this respect. But now it all surged back with an exasperation entirely out of proportion to the offence. For the offence was no more than this: that Lady Markland was walking slowly along, with Geoff clinging with both hands to her arm, clasping it, with his head almost on her shoulder, with a sort of proprietorship which made the spectator frantic. He stopped the dogcart and sprang down, flinging the reins to the groom outside of the gate. The sight brought his resolution, his rage, the fierce passion within him, to a climax. Yes, he had been anticipated; that was clear. The story of all that had passed had been poured into his wife’s ear. She would meet him with reproaches, perhaps with tears, pointing to the cut on her son’s forehead. There came into Theo’s mind a maddening recollection that he himself had been cut on the forehead for Geoff; but no one, not *she* at least, would remember that now. She would meet him furious, like a tigress for her cub; or, worse, she would meet him magnanimous, forgiving him, telling him that she knew it must have been an accident﻿—whereas it was no accident. He would make no pretence; he would allow that he had done it, he would allow that he had meant to do it; he would make no further pretences, and tolerate no pretences from this day.
+In his anger he was as swift and light as a deer. Their backs were turned towards him, and they were too much absorbed in their talk to hear his approach. He was close to them, on Lady Markland’s other side, before they heard anything. The mother and son looked up simultaneously, and started as if they were but one being. At the sight of him she gave a faint cry﻿—“Theo!”﻿—and he unclasped her arm and slid from her in a moment: which, though it was what he wished, made the fire burn still higher in Warrender’s heart.
+
+===Chinese===
+
+两个小女儿决不能看着长大、看着父亲屈居第二、把他当成个暴脾气的虐主。不，不能再这样下去，一天也不能。
+
+而当西奥走近马克兰的大门时，他撞上的，竟同杰夫方才的那一幕相仿。他看见光秃秃的林荫道上慢慢走着两个人影，紧紧相偎——这样的情景他见过一百回，每一回都免不了刺心，虽说那时他无权干预。这一类散步停了很久了，往日这方面的恼怒他几乎忘了。可此刻它全涌了回来，那股激愤同冒犯的程度全不相称。因为冒犯不过如此：马克兰夫人沿着道慢慢地走，杰夫双手攀着她的胳膊，紧紧箍着，头几乎靠上她的肩，那一副占有者的姿态，叫旁观的人发狂。他停住双轮马车，跳下来，把缰绳甩给门外的马夫。这幅景象把他心头的决断、狂怒、烈焰，全推到了顶点。是的，他被人抢先了；这明摆着。方才一切的经过，都已灌进了他妻子的耳朵。她会带着数落迎他，也许带着泪，指着儿子额上的口子。西奥心里闪过一件气煞人的旧事：他自己正是为了杰夫，额上破过口子；可如今没有人记得——至少她不记得。她会狂怒地迎他，像母虎护崽；或者更糟，她会宽宏地迎他，饶恕他，说他知道那想必是个意外——可那不是意外。他不做假；他承认是他干的，承认他是有意干的；从今往后，他不再装，也不容忍装。
+
+盛怒之下，他轻捷得像头鹿。他们背朝着他，谈得入了神，听不见他来。等他们听见动静，他已到了跟前，立在马克兰夫人另一侧。母子同时抬头，一惊，像同一个身子的两半。一见他，她发出一声轻呼——「西奥！」——而那孩子登时松开她的胳膊，从她身边滑脱：这一下，虽正是西奥巴望的，却叫他心里的火烧得更旺。
+
+===Original===
+
+“So,” he said, with the harsh laugh of excited temper, “he has been telling you his story. I knew he would.”
+“He has been telling me no story, Theo,” said Lady Markland. “Oh yes, he has been telling me that Mr. Cavendish﻿—”
+“Confound Mr. Cavendish! I am speaking of your boy, Lady Markland. He has been telling you about the cut on his forehead.”
+She looked from the man to the child, growing pale. “He fell,” she said faltering. “But he says it does not hurt.”
+“The little liar!” cried Theo, in his excitement. “Why didn’t you tell your mother the truth?”
+“Warrender!” said little Geoff, in a tone which conveyed such a warning as Theo would not have taken from any man in the excited state of his mind. The child was red with sudden indignation, but still he held fast to his part.
+“Geoff, run away home!” cried his mother, trembling. “Nurse will bathe it for you: and papa,”﻿—she had ventured to call her young husband by this name since the birth of the babies﻿—“will give me his arm.”
+“I tell you he is a little liar,” said Theo again. “He did not fall. I threw him down. He thrust himself into the midst of my family affairs, a meddling little fool, and I caught hold of him and threw him out of the way. It is best that you should know the truth.”
+They stood all three in the middle of the bare road, the afternoon sun throwing its level light into their eyes﻿—looking at each other, confronting each other, standing apart.
+“Theo,” said Lady Markland, “I am sure you did not mean to hurt him. It was﻿—an accident, after all. And Geoff, I am sure, never meant to interfere. But, indeed, you must not use such words of my boy.”
+“What words would you like me to use? He is the pest of my existence. I want you to understand this once for all. I cannot go on in this way, met at every turn by a rival, an antagonist. Yes, he is my rival in your heart, he is my opponent in everything. I cannot turn round at my own table, in my own house, without his little grinning face﻿—” Here Theo stopped, with a still harsher laugh. The startled faces of the mother and son, the glance they gave at each other like a mutual consultation, the glow of indignation that overcame Lady Markland’s paleness, were all apparent to him in a flash of meaning. “Oh, I know what you will say!” he cried. “It is not my house; it is Geoff’s. A woman has no right to subject her husband to such a humiliation.
+
+===Chinese===
+
+「怎么样，」他带着火头上那种刺耳的笑说，「他把他的故事讲给你听了。我料定他会。」
+
+「他没给我讲什么故事，西奥。」马克兰夫人说。「哦，他是讲了，讲卡文迪什先生——」
+
+「卡文迪什见鬼去吧！我说的是你的儿子，马克兰夫人。他把额头上那道口子的来历讲给你听了。」
+
+她的目光从男人移到孩子身上，人渐渐白下去。「他摔了一跤，」她支吾道，「可他说不疼。」
+
+「小骗子！」西奥激愤地喊，「你为什么不把实话告诉你母亲？」
+
+「沃伦德！」小杰夫喝了一声，那口气里的警告，西奥在他此刻的激愤里，从任何一个大人身上都不会接受。孩子因为突来的义愤涨红了脸，可他仍旧死死守着自己的角色。
+
+「杰夫，跑回家去！」母亲发着抖喊，「保姆会替你敷一敷：然后爸爸——」生了小娃娃之后，她才敢用这个称呼叫她年轻的丈夫——「会把手臂给我。」
+
+「我告诉你，他就是个小骗子。」西奥又说了一遍，「他不是摔的。是我摔倒他的。他硬挤进我的家务事中间，一个多管闲事的小傻瓜，我就抓住他，把他甩到一边去了。你最好知道实情。」
+
+三个人站在光秃秃的路中央，午后的太阳平射进他们的眼睛——面面相觑，彼此对峙，各站一头。
+
+「西奥，」马克兰夫人说，「我敢保你不是有意伤他。那——毕竟是个意外。杰夫呢，我也敢保，绝没有存心搅局。可是，真的，你不许用这种字眼说我的儿子。」
+
+「那你要我用什么字眼？他是我此生的祸害。我要你一次弄个明白。这样下去我不行了——一转身就撞上一个对手、一个敌手。是，他是我在你心里的对手，他是我样样事上的对头。我在自己的餐桌边、自己的宅子里，一回头就是他那张陪笑的小脸——」说到这里西奥停住，笑声更刺耳了。母子俩惊愕的脸，他们互相递去的那种商量似的一瞥，马克兰夫人苍白的脸上漫起的义愤的红——这一切，霎时间全亮在他眼前。「哦，我知道你要说什么！」他喊，「这不是我的宅子；是杰夫的。一个女人，无权叫丈夫受这样的羞辱。
+
+===Original===
+
+Get your things together, Frances, and come with me to my own house. I am in a false position here. I will have it no longer. Let him have what is his right. I am resolved that he and I shall not sleep again under the same roof.”
+“Theo, you cannot mean what you say. You can’t be so﻿—If Geoff has done anything wrong, he will beg your pardon. Oh, what is it, what is it?” She did not ask her son for his version of the story with her lips, but she did with her eyes, which exasperated Theo more and more.
+“It does not matter what it is,” he said. “It is not any temporary business, to be got over with an apology. It is just this, that you won’t face what is inevitable. And it is inevitable. You must choose between him and me.”
+Geoff had been overwhelmed by this sudden storm. He was so young to play the hero’s part. He was not above crying when such a tempest burst upon him, and had hard ado to keep back his tears. But when he met his mother’s anguished imploring look, Geoff felt in his little forlorn heart a courage which was more than man. “Warrender,” he said, biting his lips to keep them from quivering﻿—“Warrender, I say. As soon as the holidays are over, I﻿—I’ll go to school. I’ll﻿—be out of the way.”
+“Oh, Geoff!” Lady Markland said, with a heartrending cry.
+“It’s﻿—it’s right enough, mamma; it’s﻿—quite right. I’m too old. I’m too﻿—Warrender, I’ll be going back to school in about six weeks.” Alas, the holidays were just begun. “Won’t that do?” said little Geoff, with horrible twitchings of his face, intended to keep back the tears.
+His mother went up to him, and kissed him passionately, and put him away with her hand. “Go,” she said. “Geoff, go, and wait for me in your room. We must talk﻿—alone; we must talk alone. Go. Go.”
+Geoff would have given much to throw himself into her arms, to support and to be supported by her: but the child was moved beyond himself. He obeyed her without a word, turning his back upon the combat, though he would fain have stood by her in it. Warrender had taken no part in this; he had made no response to Geoff’s appeal. He was walking up and down with all the signs of impatience, pale with passion and opposition. He paused, however, as the boy went away, a solitary forlorn little figure stealing along the avenue in silence, too dutiful even to look back.
+
+===Chinese===
+
+收拾你的东西，弗朗西丝，跟我回我自己的家。我在这里处境是假的。我不要再过下去。属于他名下的，都归他。我拿定了主意：他和我，不能再同睡在一个屋顶底下。」
+
+「西奥，你不是当真的。你不能这样——倘若杰夫做错了什么，他会求你饶恕。哦，到底为了什么，为了什么？」她没有用嘴问儿子他那一个版本的故事，可她用眼睛问了；这愈发叫西奥按捺不住。
+
+「为了什么不要紧。」他说，「这不是道歉两句就能过去的一时一事。就是这样一件事：你不肯面对那个躲不开的。而它躲不开。你必须在我和他之间选。」
+
+杰夫被这场骤起的风暴打懵了。他这么小，却要扮演英雄。这样的狂风暴雨劈头打来，他不是哭不出来的人，泪是好容易才忍住的。可当他迎上母亲那含着剧痛的恳求的目光时，杰夫在他那颗孤零的小心里，鼓起了一股胜过男子汉的勇气。「沃伦德，」他说，咬住嘴唇不许它抖——「沃伦德，我说。一等假期完，我——我就去上学。我——就不碍事了。」
+
+「哦，杰夫！」马克兰夫人一声心碎的呼喊。
+
+「这样——这样很好，妈妈；完全——很好。我太大了。我太——沃伦德，我大约六个星期后就回学校去。」唉，假期才刚开始。「这样行么？」小杰夫说，脸上的肌肉可怕地抽动着，一心想把眼泪逼回去。
+
+母亲走到他跟前，狠狠地吻他，又用手把他推开。「去吧，」她说，「杰夫，去，在你房里等我。咱们得谈一谈——单独谈；咱们必须单独谈。去吧。去吧。」
+
+杰夫巴不得一头扎进她怀里，扶住她、也被她扶住：可这孩子已经动到了自身之外。他一言不发地依了她，背过身退出这场战斗，尽管他满心想站在她一边。沃伦德没有参与这一段；他对杰夫的进言没有一点回应。他只是来回踱着，满身不耐的迹象，因激愤和对峙而苍白。可是当那孩子走开时——一个孤零零的小小身影，悄没声地沿林荫道摊去，乖得连头也不回——他停了步。
+
+===Original===
+
+Lady Markland stood, too, and looked after him, with a pang of compunction, of compassion, of heart-yearning, which it would be impossible to put into words. Her boy! who had been her chief, almost only companion for years; who was more dear﻿—was he more dear?﻿—than anyone; who was her very own, all her own, with no feeling in his mind or experience in his little consciousness that was not all hers﻿—and this man bade her send him away, separate from her child: this﻿—man. It is not safe for a union when one of the parties thinks of the other as that man. All at once a light had flashed up in Lady Markland’s heart. She had been made very soft, very submissive, by her marriage. She had married a young man, younger than herself. She had seemed to herself ever since to be asking pardon of him and of the world for doing so. But now his violence had called her back to herself. She had not been too soft or submissive in the old days. She had been a woman with a marked character, not always yielding. The temporary seemed suddenly to disappear out of her life, and the original came back. She stood for a moment looking after her child, and then, being feeble of body, though waking up to such force of mind, she went to a bench which stood on the edge of the road, and sat down there. “If this is as you say, it is better that we should understand each other,” she said.
+Her tone had changed. From the anxiety to soften and smooth everything, the constant strain of deprecation and apology which had become habitual to her, she had suddenly emerged into a composure which was ominous, which was almost tragic. Even the act of sitting down, which was due to her weakness, made her appear as if taking a high position, assuming an almost judicial place. She did not intend it so, but this was the effect it produced upon Warrender, stinging him more deeply still. He felt that he was judged, that his wife had thrown off the yoke which he had made so heavy, and that his chance of bringing her back to her subjection, and of forcing her into the new and sudden decision which he called for, was small. This conviction increased his fury, but it also made him restrain the outward signs of it. He went after her, and stood in front of the bench of which she had made a sort of judicial throne.
+“You are right in that,” he said. “Things have gone too far to return to their old level.
+
+===Chinese===
+
+马克兰夫人也站着，目送他，心头一阵悔、一阵怜、一阵说不出的疼。她的孩子！多少年来她主要的、几乎唯一的伴侣；比谁都亲——他比谁都亲么？——完全属于她，全是她的：他心里的每一点感受、他小小意识里的每一点经验，无一不是她——而这个男人却命她打发他走，同她的孩子分离：这个——男人。夫妻之间，一旦有一方在心里把另一方想成「这个男人」，这结合就不牢了。骤然间，一道光在马克兰夫人心里亮起。这场婚事把她磨得很软、很顺。她嫁的是个比她年轻的男人。打那以后，她仿佛一直在向他、向全世界为这件事赔罪。可如今他的暴戾把她唤回了她自己。从前她并不这样软、这样顺。她本是个性格鲜明的女人，并不一味退让。一时的东西忽然从她的生活里退了出去，本来的那个她回来了。她目送了孩子片刻，随后——身子虽然弱，心智却醒来了这样一股力——她走到道旁一张长椅前，坐下了。「倘若果真如你所说，那咱们就该把话说透。」
+
+她的调子变了。从那种事事求圆、时时赔罪的惯常的紧张里——那已成了她的积习——她骤然升进一种平静，不祥的、近乎悲剧的平静。连坐下这个动作——本是因为体弱——也使她显得像高踞其上，占了一个近乎法官的位置。她无意如此，可落在沃伦德眼里的正是这个效果，把他刺得更深。他觉得：他被审判了；他的妻子甩掉了他压得那样重的轭；他要再把她拉回隶属、逼她接受他这突如其来的裁断，机会很小了。这个认识给他的狂怒添了火，却也叫他按住了它的外露。他跟过去，立在她那张被她坐成法官宝座的长椅前。
+
+「这一点你不错，」他说，「事情走得太远，回不到旧日的水位了。
+
+===Original===
+
+I must have my house to myself, and for that reason it must be my own. I wish you to come with me to the Warren﻿—the children and you.”
+“Your mother and your sisters are there,” she said, fixing upon him a steady look.
+“What does that matter? There is room, I hope, at all times for the master of the house.”
+“You ask me,” she said, “to turn all my life upside down, to change my habits and arrangements, at a moment’s notice. But you have not told me why. Have you told me? You have said that my little boy of twelve has offended you, and that you knocked him down. Is that why I must change my house, and all my life?”
+The slow steadiness of her tone made him frantic; that, more than the deliberate way in which she was putting him in the wrong.
+“I have told you,” he cried, “that I am in a false position altogether, and that I will not bear it any longer! You ought to see that I am in a false position. As for your little boy﻿—of twelve﻿—”
+“What of him?” she asked, growing very pale, and rising again from her seat.
+“Only this one thing, Frances: that you can’t serve God and mammon, you know; you can’t keep both. You must choose between him and me.”
+“Choose!” She sat down again suddenly, as if her strength had failed her. “Choose! between Geoff, my little Geoff﻿—my boy﻿—my baby﻿—Geoff﻿—”
+There was a kind of ridicule in her voice, a ridicule which was tragic, which was full of passion, which sounded like a scoff at something preposterous, as well as an indignant protest.
+“Your scorn does not make it different. Yes, Geoff, who is all that: and me﻿—between him and me.”
+For a moment they gazed at each other, having arrived at that decisive point, in a duel of the kind, when neither antagonist can find a word more to say. Lady Markland was very pale. She had been brought in a moment from her ease and quiet, when she expected no harm, to what might be the most momentous decision. She was still feeble, her nerves strained and weak from the long tension at which they had been held. She had clasped her hands together, and the fingers quivered. Her eyes seemed to grow larger and more luminous as she looked at him. “Theo,” she said with a long breath. “Theo! do you know﻿—what you are saying? Do you mean﻿—all that﻿—all that?”
+
+===Chinese===
+
+我必须有我自己独据的宅子，因此它必须是我自己的。我要你随我去沃伦庄——你，还有孩子们。」
+
+「你的母亲和你的妹妹都在那儿。」她说，目光定定地钉住他。
+
+「那有什么要紧？宅子的主人，我想，无论什么时候总有地方住的。」
+
+「你要我，」她说，「在一声招呼之间，把我整个生活翻个底朝天，改掉我的习惯、我的安排。可你还没有告诉我为什么。你告诉过我么？你说了：我那十二岁的小儿子冒犯了你，你把他打倒了。这就是我必须换宅子、换掉整个生活的缘故么？」
+
+她那慢而稳的调子叫他发疯；比那蓄意把他钉在错处的言辞更叫他发疯。
+
+「我告诉过你了，」他喊，「我的处境整个是假的，我不要再受了！你本该看出我的处境是假的。至于你那十二岁的小儿子——」
+
+「他怎么了？」她问，脸色大变，又从座位上站起来。
+
+「就是这样一件事，弗朗西丝：一个人不能又侍奉上帝又侍奉玛门，你知道的；两头不能兼得。你必须在我和他之间选。」
+
+「选！」她忽然又坐下去，仿佛力气泄尽了。「选！在杰夫和——我的小杰夫——我的孩子——我的宝贝——杰夫——之间——」
+
+她的嗓音里有一种讥诮，一种悲剧性的讥诮，满含激情，听着像是对一件荒谬绝伦之事的嘲弄，又像一声愤慨的抗议。
+
+「你的讥笑改变不了它。是，杰夫，他正是这一切；还有我——在他和我之间。」
+
+有一瞬，两人对望着，到了那决断的一点——这一类的决斗里，对峙的双方谁也再找不出一句话。马克兰夫人脸色惨白。她在一瞬间，从料不到灾祸的安闲里，被带到了也许是她一生最重大的抉择跟前。她仍旧虚弱，长久的紧张把她的神经拉得又疲又弱。她双手交握，指头直颤。她望着他时，眼睛仿佛越睁越大、越来越亮。「西奥，」她长长吁出一口气，「西奥！你可知道——你在说什么？你是当真的——全都是——全都当真？」
+
+===Original===
+
+He thought he was going to get an easy, an unlooked-for victory; he congratulated himself with a swift flash of premature triumph that he had pushed matters to a crisis, that he had been so firm. “Yes,” he cried, “I mean it all! We can’t go on longer as we are. You must choose between him and me.”
+She kept looking at him, still without relaxing from that fixed gaze. “Do you know what you are asking?” she said again. “That I should give up my child﻿—my firstborn child, my little delicate boy, who has never been parted from me. Was it ever heard of that a mother was asked to give up her child?”
+“They have done it,” he said﻿—“you must know that﻿—when a higher claim came in.”
+“Is there any higher claim? Every other is at our own choice, but this is nature. God made it. It cannot change. There may be other﻿—other”﻿—she faltered, her voice grew choked﻿—“but only one mother,” she said.
+“Other﻿—other?” he cried. “What? To me there has been but one, as you know. I have put all my chances in one. God made it? Has not God made you and me one?﻿—whom God has joined together﻿—”
+“Oh, Theo.” She got up and came towards him, holding out her hands. “One, to bear each other’s burdens, to help each other; not to go against nature, to abandon what is the first of duties. Theo! oh, help me; do not make it impossible, do not rend me in two! What can I say to you? Theo!” She tottered in her weakness; her limbs were not strong enough to support her. But Warrender made no forward step. He did not take the hands she held out to him. He had to be firm. It was now or never, he said to himself.
+“If we are ever to live happily together the sacrifice must be made. I don’t want to hurt you, Frances. If I seem harsh, it is for our good, the good of both of us. Make up your mind. Can anyone doubt what is your first duty? It is to me. It is I that must settle what our life is to be. It is you who must yield and obey. Are you not my wife? Spare yourself farther pain, and me,” he went on, with all the absolute and cruel sincerity of youth. He made it up in his own mind that this was the right thing to do, and steeled himself to resist the appeal of her weakness, to see her flutter back to the hard bench, and drop down there, unsupported, unaided. It was for the best, it was for her good, to put things on a right footing at once and for always.
+
+===Chinese===
+
+他以为马上要得手了，得一场轻易的、意想不到的胜利；他心里闪过一阵过早的得意，庆幸自己把事情逼上了摊牌，庆幸自己这样硬。「是，」他喊，「我全当真！咱们不能再这样过下去。你必须在我和他之间选。」
+
+她仍旧那样定定地望着他，目光分毫不动。「你可知道你在要求什么？」她又说，「要我放弃我的孩子——我的头生的孩子，我那娇弱的小儿子，从没离开过我一步。可曾听说过，有做母亲的被要求放弃自己的孩子？」
+
+「有人做到过，」他说——「这你总知道——当更高的名分来的时候。」
+
+「有什么名分更高？别的都可以由我们自己拣，唯独这个是天性。是上帝造的。它变不了。也许还有别的——别的——」她支吾着，嗓音哽住了——「可是母亲只有一个。」她说。
+
+「别的——别的？」他喊，「什么？对我来说，妻子也只有一个，这你知道。我把我一生的机运全押在了一个上。是上帝造的？上帝不也造了你我成一体么？——上帝所配合的——」
+
+「哦，西奥。」她站起来，朝他走来，伸出双手。「一体，是彼此背负重担，彼此扶助；不是逆天性而行，不是抛弃天字第一号的本分。西奥！哦，帮帮我；别把路堵死，别把我撕成两半！我能对你说什么呢？西奥！」她虚弱得直晃；她的两腿撑不住她了。可沃伦德没有上前一步。他没有去接她伸出的手。他必须硬。就是现在，否则再无机会，他对自己说。
+
+「咱们要想日后过得和睦，这牺牲就必须做。我不想伤你，弗朗西丝。我若显得狠，那是为了咱们好，为了你我两个好。拿定主意吧。你的头一本分是什么，谁会怀疑？是我。咱们的生活该是什么样，得由我来定。该退让、该服从的是你。你不是我的妻子么？免了你我更多的痛，」他接着说，带着青年人那种绝对的、残忍的诚实。他在心里把这一步定成了正当的一步，狠起心肠顶住她那弱态的恳求，眼看她晃回那张硬长椅，跌坐下去，无人扶持，无人相助。这是为好，是为她好：一次把一切摆上正轨，永不再改。
+
+===Original===
+
+After this, never a harsh word, never an opposition, more.
+Her husband thus having her to himself, standing before her, magisterial, coldly setting down what her duty was, enforcing obedience﻿—he who little more than a year ago﻿—She wavered back to her bare seat alone, and sat there, looking up at him till his peroration came to an end. In these few minutes many things flew through Lady Markland’s thoughts﻿—unspeakable offence, revolt against the unlovely duty presented to her, a sudden fierce indignation against him who had thus thrust himself into her life and claimed to command it. At that moment, after all the agitation he had made her suffer, and before the sacrifice he thus demanded of her, she could scarcely believe that she too had loved him, that she had been happy in his love. It seemed to her that he had forced himself upon her, taken advantage of her loneliness, compelled her to put herself in his power. It had been all adoration, boundless devotion, help, and service. And now it was command. Oh, had he but said this before! Had he bidden her then choose between her child and him, before﻿—And as she looked at him a wild ridicule added itself to these other thoughts. To see him standing making his speech, thinking he could coerce like that a woman like herself, thinking in his youthfulness that he could sway any woman’s heart like that, and cut off the ties that vexed him, and settle everything for the good of both! Heaven! to see him lifting up his authoritative head, making his decision, expecting her to obey! Spare yourself, and me! That she should refuse did not enter into his mind. She might struggle for a time, but to what use? Spare yourself, and me! She could not help a faint smile, painful enough, bitter enough, curving her lips.
+“You speak at your ease,” she cried, when his voice stopped. “It is easy to make up your mind for another. What if I should refuse﻿—to obey, as you say? A wife’s obedience, since you appeal to that, is not like a servant’s obedience or a child’s. It must be within reason and within nature. Suppose that I should refuse.”
+He had grown cool and calm in the force of his authority. The crimson flushed to his face and the fire to his eye at her words. “Refuse﻿—and I have my alternative!” he cried. “I will never enter your house again nor interfere in your concerns more.”
+
+===Chinese===
+
+从此以后，再无一句重话，再无一次作对。
+
+她的丈夫就这样把她一个人摆在那里，立在她面前，一脸长官气，冷冷地开列她的本分，勒令服从——他，一年多以前还——她摇摇晃晃独自退回那张光板板的座位，坐在那里仰望着他，直到他这篇宏论的收梢。这几分钟里，许多东西从马克兰夫人心里飞掠而过——说不出的受辱，对摆在她面前的这副不美的本分的反抗，对这个人——就这样闯进她的生活、还要来号令它的人——的一阵烈怒。在这一刻，经了他让她受的这一切激荡，在他这样索要的牺牲面前，她几乎不能相信自己也曾爱过他、曾在他的爱里快活过。在她看来，倒像是他强加于她，趁了她的孤单，逼着她把自己交到他手里。从前那一切，原是崇拜，是无边的奉献，是扶助，是服侍。如今成了号令。哦，他早些这样说该多好！他早些命她在孩子和他之间选，趁着——而她望着他，一阵狂野的讥诮又添在这些念头上。瞧他站在那里发表演说，以为凭这个就能镇住她这样一个女人；以为凭他的年轻，就能这样拨动任何一个女人的心，就能剪掉碍他手脚的牵缠、替两个人把一切安排妥当！天哪！瞧他昂起他那权威的头，下他的断语，等她服从！免了你我更多的痛！她会拒绝——这个可能，压根儿不进他的脑子。她也许会挣扎一阵，可挣扎出什么名堂？免了你我更多的痛！她不由得唇边浮起一丝淡淡的笑，够痛、也够苦的笑。
+
+「你倒说得轻巧，」他的声音一停她就喊起来，「替别人拿主意总是容易的。倘若我拒绝呢——拒绝服从，照你说？妻子的服从，既然你搬出了这一条，可不像仆人的服从、也不像孩子的服从。它得在道理之内、在天性之内。假如我拒绝呢。」
+
+他在自己的权威里已变得冷静、镇定。她这句话叫他满脸涨红、两眼冒火。「拒绝——我可有我的另一手！」他喊，「我永远不再进你的家门，永远不再过问你的事！」
+
+===Original===
+
+Again they contemplated each other in a deadly pause, like antagonists before they close for the last struggle. Then Lady Markland spoke.
+“Theo, I have done all that a woman could do to please you, and satisfy you﻿—all, and more than all. I will not desert my little boy.”
+“You prefer Geoff to me?”
+“There is no preferring; it is altogether different. I will not give up my child.”
+“Then you give up your husband?”
+They looked at each other again﻿—she deadly pale, he crimson with passion, both quivering with the strain of this struggle; her eyes mutely refusing to yield, accepting the alternative, though she said no more. And not another word was said. He turned on his heel, and walked back down the avenue, with quick, swinging steps, without ever turning his head. She watched him till he was out of sight, till he was out of hearing, till the gate swung behind him, and he was gone. She did not know how she was to get back to the house, over that long stretch of road, without anyone to help her, and thought with a sickening and failing of her heart of the long way. But in this great, sudden, unlooked-for revolution of her life she felt no weakness nor failing. The revulsion was all the greater after the long self-restraint. For the first time after so long an interval she was again herself.
+
+===Chinese===
+
+两人又一次在死一样的停顿里对望，像即将做最后一搏的敌手。随后马克兰夫人开口了。
+
+「西奥，一个女人能做的讨你欢心、叫你满意的事，我全做了——全做了，还不止。我不丢弃我的小儿子。」
+
+「你把杰夫摆在我之上？」
+
+「无所谓摆不摆；这是两码事。我不放弃我的孩子。」
+
+「那么你放弃你的丈夫？」
+
+他们又对望了一眼——她死一样白，他涨红着一脸怒火，两个都为这场角力的紧绷而发抖；她的眼睛无言地拒绝退让，默认了那「另一手」，虽然她再没说话。也没有再多一个字。他掉转身子，大步流星沿林荫道走回去，从头到尾没有回头。她望着他，望到望不见，望到听不见，望到大门在他身后荡上，他走了。她不知道自己怎么走回宅子去——那么长的一段路，没有一个人搀她；想起那长长的路，她的心一阵发沉、一阵发虚。可是在她生活这场巨大的、突来的、始料不及的剧变里，她不觉得弱，也不觉得虚。长久的自我压抑之后，这逆转也就格外彻底。隔了这么久，她头一回又做回了自己。
+
+## LII / LII / 第五十二章
+===Original===
+
+That night Lady Markland did not close her eyes. The strength of resistance, of indignation, of self-assertion, failed her, as was inevitable in the long and slow hours, during which she looked out, at first with a certainty, then with a hope, that Theo would come back. He must come back, she said to herself, even if all were over, which seemed impossible, impossible!﻿—all in an hour or two, in one afternoon, when she thought no evil. Still the most prosaic of considerations, the least important, his clothes, if nothing more, must bring him back. She went on saying this to herself, till from a half scorn which was in it at first it came to a kind of despair. He must come back, at all events, for his clothes! She could scarcely bear Geoff all the afternoon, though it was for him all this misery was. She never could, nor would, give up her child: but his society was intolerable to her for the moment; and she felt that if Theo came and found them together he might think﻿—he would have a certain right to think. It was a relief to her when at last Geoff went to bed, silenced in all his questions, chilled, terrified, yet still heroically restraining himself, and making up his mind that he was to be sent away. After this she felt a kind of relief, a freedom in being left to herself, in wandering about the rooms and looking out in succession at every window that commanded the avenue. When the hour came to shut up the house she gave the butler an elaborate explanation; how Mr. Warrender had been obliged to return to the Warren about some business, how it was possible that he might not come back that night; in fact, she did not expect him that night, but still he might return. It was not necessary that anyone should sit up, oh no, not necessary at all. She would hear him if he came, or he could let himself in. “But I really do not expect him tonight. He has﻿—business,” she said, with a smile, which the butler thought not at all like my lady. She was not given to explanations in an ordinary way. She was very kind and considerate; but she was always a great lady, and not expansive to her servants. She smiled in a strange conciliatory way, as if begging him to believe her, and explained, to make it all right. The butler was not deceived. When was any butler ever deceived by such pretences? He knew better﻿—he knew that something had happened.
+
+===Chinese===
+
+那一夜，马克兰夫人没有合眼。抗拒的力量、愤慨的力量、自申的力量，在漫长而缓慢的时辰里渐渐弃她而去——这原是不可避免的。那些时辰里，她起初笃定、继而存希地望着外面，盼着西奥回来。他一定会回来的，她对自己说，哪怕一切都完了——一切怎么就会完了呢，不可能，不可能！——就在一两个钟头里，就在一个下午，而她一点坏事也没想。哪怕最势利的考虑、最无足轻重的考虑——他的衣裳，光为这个也该把他带回来。她一遍遍这样对自己说，说着说着，从起初那点自嘲的意味，说成了一种绝望。无论如何他必须回来，为了他的衣裳！整个下午她几乎忍受不了杰夫，虽然这一切苦痛全是为了他。她永远不会、也永不肯舍弃她的孩子：可此刻他的陪伴让她无法承受；而且她想，倘若西奥回来撞见他们俩在一起，他也许会想——他就有了几分权利去想。最后杰夫上床去了，她才松了一口气：孩子被自己那些问话噇住，又冷又怕，却仍英勇地忍着，自己拿定主意要被送走了。此后她反倒觉出一种解脱，一种独处的自由：在各间屋里游落，换着从每一扇望得见林蔭道的窗口望出去。到了闭门的时辰，她给管家做了一大篇解释：沃伦德先生因沃伦庄上有事不得不回去，今夜也许回不来；其实她并不指望他今夜回来，不过他兴许会回。不必留人守夜，哦不，完全不必。他若回来她自会听见，他自己也进得了门。“可我今晚真不指望他回来。他——有事，”她笑着说；那笑在管家看来，全不像夫人的做派。平日她不作兴解释。她和蕄又体谅；但她素来是位贵妇，对仆从不亲昵多话。此刻她带着一种奇怪的讨好之态笑着，仿佛求他相信她，又解释一番，好把一切囫囵过去。管家没有受骗。这种装点几时骗倒过哪个管家？他心里有数——他晓得出事了。
+
+===Original===
+
+He told the company downstairs that he made no doubt there had been a row, and most likely about Master Geoff, and that they might make up their minds to see rare changes. They were all making their comments upon this in the servants’ hall, while Lady Markland, standing at the window, looked out with a sort of desperation, shaping the figure of Theo a hundred times in the distance, scarcely able to restrain the impulse to go out and look for him; saying to herself, no longer scornfully, but with the profoundest tragic gravity, that he must come back, if only for his clothes! It was a dim summer night, the sky veiled with clouds, and after midnight fitfully lit by the gleam of a waning moon. She went from window to window noiselessly, thinking that now one, now another, had the most perfect command of the avenue; hearing a hundred sounds of footsteps, even of distant wheels and horses’ hoofs, which seemed to beat upon the ground far off, and never came to anything; then when the dawn began to be blue in the sky, threw herself upon her bed and hid her face, knowing that all was over, and that he would come back no more.
+Scarcely less was the consternation in the Warren when Theo, pale and silent, wrapped in silence as in a cloak, making no reply to the questions asked, ordering his old room to be made ready without any explanation, came back to the already excited house. Dick and Chatty and all their affairs were forgotten in the extraordinary new event. “Oh, Theo, what has happened,” Mrs. Warrender cried, “what has happened? Are you not going home?”
+“This is my home, I suppose,” he said, “unless you have any objections,” which closed her mouth. She thought there must have been a quarrel, and that Lady Markland had resented Theo’s treatment of Geoff, which his mother immediately began to justify to herself; saying that of course he did not mean to hurt the child, but that a person put in charge of the children of another, in any case, must have some power of correcting them when they wanted correction, and with great wonder and indignation at his wife had yet a wondering question in her mind﻿—what would she herself have done if anyone had corrected Theo so when he was a boy? She did all she could to urge him to return, sitting up till very late, keeping the groom awake for possible orders. “Frances will be very anxious,” she said to her son.
+
+===Chinese===
+
+他告诉楼下众人，说八成是吵了一架，多半为了杰夫少爷，让他们预备着看稀罕的变化吧。仆人厅里正议论纷纷，马克兰夫人立在窗前，带着一种绝望望出去，在远处一次次勾出西奥的身影，几乎按捺不住要出门寻他的冲动；她对自己说——已不再带嘲讽，而是带着最深沉的悲剧性的庄重——他必须回来，哪怕只为他的衣裳！那是一个昏暯的夏夜，天遮着云，午夜之后偶尔透出一弯残月的微光。她悄没声地从一扇窗走到另一扇窗，觉得这一扇、那一扇，总有一扇能把林蔭道望得最透；一百次听见脚步声，甚至远处的车声、马蹄声，仿佛远远敲在地上，却从不曾成真；待天边泛起蓝色晨光，她扑倒在床上，把脸埋起来，明白一切都完了，他再不会回来了。
+西奥回到家那座已然喣动的宅子时，沃伦庄里的惊惶也不相上下：他脸色苍白，沉默寡言，沉默裹着他像一领斗篷，问什么都不答，只吩咐把他的旧房间收拾出来，不置一句解释。迪克同查蒂同他们的一切，都被这桩罕见的新事挤忘了。“哦，西奥，出什么事了，”沃伦德太太叫道，“出什么事了？你不回家了？”
+“这里就是我的家吧，”他说，“除非你们有异议。”这话堵住了她的嘴。她想，必定是吵架了，马克兰夫人恼了西奥待杰夫的那一套；她当娘的立刻在心中替儿子开脱：他当然不是存心伤那孩子，可一个人受托照管别人的孩子，总得有点管教的权柄吧；她一面又惊文气地对那位妻子，心里却压着一个纳闷的问题——若当年有人这样管教小时候的西奥，她自己又会怎样？她竭力劝他回去，熬到很晚，让马夫醒着随时听候差道。“弗朗西丝会急坏的，”她对儿子说。
+
+===Original===
+
+“She has no reason to be anxious; she knows where I am.” “Oh, Theo, don’t let it come to a quarrel,” Mrs. Warrender urged imploringly, with tears in her eyes. Her attitude put him in mind of his wife’s attitude as she stood holding out her hands, and was intolerable to him. “Good night, mother. I am going to bed,” he said. Mrs. Warrender was as restless as Lady Markland. She had come and listened to his breathing outside his door, and seen that his light was out, and that he had actually gone to bed, as he said, before she would allow herself to be convinced. It was a quarrel, then; and what was to come of it﻿—what was to come of it? Lady Markland was very yielding and gentle, but Theo! Theo was not yielding. Mrs. Warrender, too, lay down when it was nearly morning, as miserable as could be.
+And yet none of them, not even the chief actors, who were both at the pitch of desperation, really believed that what this meant was a breach which should last for years. Even they would not have believed it had it been put to them. That it should not all come right was incredible. But as a matter of fact it did not come right. Lady Markland was not by nature the yielding and anxious woman whom for this year of troubled wedlock she had appeared; and everybody knew that Theo was neither persuadable nor reasonable, but had the hottest temper, the most rigid will, of his own, and that ingenuity in finding himself in the right which gives a fatal character to every quarrel. Lady Markland was willing to make any concession but the one which he required, the abandonment of Geoff. But he would make no concession; he stood upon his rights. With all the fervour and absolutism of inexperience he stood fast. No, nothing less than everything, nothing but entire submission, nothing but obedience. Alarmed and anxious friends gathered to the fray, as was inevitable, and everything was made worse. The result was that within a few weeks Theo Warrender had gone off with a burning sense of injury and wrong, to travel he did not much care where, to forget himself he did not much care how; and Lady Markland, feeling as if she had awakened suddenly from a strange dream, a dream full of fever and unrest, of fugitive happiness but lasting trouble, came to herself all alone with the two little babies, in a strange solitude which was no longer natural, and with Geoff.
+
+===Chinese===
+
+“她没有理由着急；她知道我在哪儿。”“哦，西奥，别闹到吵架的地步，”沃伦德太太含泪恳求。她这副姿态，让他想起妻子亱出双手立着的姿态，令他无法忍受。“晚安，母亲。我去睡了，”他说。
+沃伦德太太同马克兰夫人一样不能安宁。她到他门外听过他的呼吸，见他的灯灭了，见他果真如所说的那样上了床，才肯让自己相信。那么是吵架了；往后会如何呢——往后会如何？马克兰夫人性子柔顺温和，可西奥呢！西奥是不柔顺的。沃伦德太太也是捱到快天亮才躺下，愁得不能再愁。
+然而他们当中谁——连两位主角自己也不例外，两人都已绝望到极点——都不真信这意味的是一场将持续多年的决裂。即便当面说给他们听，连他们自己也不会信。这一切竟不能重归于好，是难以置信的。可事实上，它没有重归于好。马克兰夫人并非天性就是这一年间 troubled 姻缘里显出的那个柔顺惶恐的女人；而人人知道，西奥既劝不动，也不讲理，火气最暴，意志最僵，还有那种事事自占理的巧动——正是它，给每一场争吵都添上决绝的颜色。马克兰夫人什么都可以让，只除了他所要的那一样：舍弃杰夫。而他什么都不让；他站在自己的权利上。带着无阅历者全部的炽烈与专断，他屹立不动。不，少了全副不算，只要彻底的臣服，只要服从。惊惶而焦急的朋友们照例蜂拥赴这场争执，结果弄得更僵。结局是：不出几个星期，西奥·沃伦德揣着一腔灼痛的委屈与不公，出走天涯——去旅行，去哪儿他不太在乎；去忘掉自己，怎么忘他也不太在乎；而马克兰夫人，仿佛从一场奇异的梦里猛然醒来——那梦满是热度与不宁，有倏忽的幸福，更有绵长的烦恼——独自回到自己身边，守着两个小小的婴儿，守着一种再不自然的奇异的孤独，还有杰夫。
+
+===Original===
+
+She had chosen, who could say wrongly?﻿—and yet in a way which set wrong all the circumstances of her life.
+This was how for the moment her second venture came to an end. Theo went forth upon the world for that Wanderyear in which so much of the superfluous vigour of life is so often expended, which it would have been so well for everybody he had taken before: and stormed about the world for a time, no one knowing what volcanoes were exploding in his soul. How much he gathered of better wisdom it is not within the limits of this history to say.
+The happy ones were Dick and Chatty, who began their life together as if there had been no cloud upon it. He had fully lived out his Wanderyear, and had paid dearly for the follies, which had been done with no evil meaning on his part, but in all honour and good intention, bitterly foolish though they were. And perhaps he never was very wise, nor rose above the possibility of being taken in, which is a peculiarity of many generous spirits. But why should we say they were the happy ones? The really happy ones were Minnie and her Eustace, who never felt themselves to be in the wrong, or were anything less than the regulators of everybody’s life and manners wherever they went. It was Mrs. Eustace Thynne’s conviction to the last that all the misfortunes which temporarily befell her sister were owing to the fact that she herself was not on the spot to regulate affairs; and that Theo, if he had taken her advice, would never have placed himself in the way of the trouble which had overwhelmed his life.
+
+===Chinese===
+
+她的选择，谁能说是选错了？——只是那选法，把她一生的种种境况全都摆错了位。
+她这第二段姻缘，就这样暂时落了幕。西奥出门去闯他那漫游之年——多少生命的过剩精力，往往就挥霍在这样的年头里；他若早先就把这一年游掉，于人人本是多么好的事。他到世界上咆哮了一阵，没人知道他灵魂里爆发着几座火山。他究竟汲取了多少更好的智慧，不在本史的范围内。
+幸福的人是迪克同查蒂，他们开始了共同生活，仿佛不曾有过一丝阴云。他早把漫游之年过足了，也为那些荒唐事付足了代价——那些事他并无恶意，全出于体面与好心，只是蠢得厉害。或许他也从来算不上聪明，也从未高出于受骗的可能——这是许多慷慨灵魂的特性。可我们何必说他们才是幸福的人？真正幸福的是明妮同她的尤斯塔斯，他们从不觉得自己有错，走到哪里，都径直是众人生活与举止的调节器。直到最后，尤斯塔斯·泰恩太太都坚信：她妹妹一度遭逢的一切不幸，全因她本人不在场调理事务；而西奥若听了她的劝，绝不会站到那场覆灭了他一生的祸事跟前去。

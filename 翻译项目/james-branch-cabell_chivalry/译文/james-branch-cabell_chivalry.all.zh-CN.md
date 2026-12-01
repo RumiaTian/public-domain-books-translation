@@ -1,3 +1,155 @@
+谨献
+
+				安妮·布兰奇·卡贝尔（Anne Branch Cabell）
+
+===Original===
+"Ainsi a vous, Madame, a ma très haulte et très noble dame, a qui j'ayme a devoir attachement et obéissance, j'envoye ce livret."
+
+===Chinese===
+"谨以此小书奉上，夫人，吾之至高至贵之女主人，吾甘愿以忠诚与顺从相报。"
+
+## Precautional / 预防性声明
+
+===Original===
+I
+
+Imprimis, as concerns the authenticity of these tales perhaps the less debate may be the higher wisdom, if only because this Nicolas de Caen, by common report, was never a Gradgrindian. And in this volume in particular, writing it (as Nicolas is supposed to have done) in 1470, as a dependant on the Duke of Burgundy, it were but human nature should he, in dealing with the putative descendants of Dom Manuel and Alianora of Provence, be niggardly in his ascription of praiseworthy traits to any member of the house of Lancaster or of Valois. Rather must one in common reason accept old Nicolas as confessedly a partisan writer, who upon occasion will recolor an event with such nuances as will be least inconvenient to a Yorkist and Burgundian bias.
+
+===Chinese===
+一
+
+首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个格拉金迪式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的阿丽亚诺拉（Alianora of Provence）的虚构后裔时，要他慷慨地将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，实属人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
+
+===Original===
+The reteller of these stories needs in addition to plead guilty of having abridged the tales with a free hand. Item, these tales have been a trifle pulled about, most notably in "The Story of the Satraps," where it seemed advantageous, on reflection, to put into Gloucester's mouth a history which in the original version was related ab ovo, and as a sort of bungling prologue to the story proper.
+
+===Chinese===
+这些故事的转述者还须坦承，自己曾大刀阔斧地删节了这些故事。其二，这些故事也做了些许调整，最明显的是在《总督的故事》（The Story of the Satraps）中——事后回想，将原版中从头道来、笨拙地充当故事引子的一段历史，改由格洛斯特（Gloucester）之口说出，似更为妥当。
+
+===Original===
+Item, the reteller of these stories desires hereby to tender appropriate acknowledgment to Mr. R. E. Townsend for his assistance in making an English version of the lyrics included hereinafter; and to avoid discussion as to how freely, in these lyrics, Nicolas has plagiarized from Raimbaut de Vaqueiras and other elder poets.1
+
+And—"sixth and lastly"—should confession be made that in the present rendering a purely arbitrary title has been assigned this little book; chiefly for commercial reasons, since the word "dizain" has been adjudged both untranslatable and, in its pristine form, repellantly outré.
+
+===Chinese===
+其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。
+
+其六也是最后一项——须坦白承认，在目前这个译本中，这本小书被赋予了一个纯粹武断的书名；这主要是出于商业考量，因为"dizain"一词已被判定既无法翻译，其原始形式又令人望而生畏地不合时宜。
+
+===Original===
+II
+
+You are to give my titular makeshift, then, a wide interpretation; and are always to remember that in the bleak, florid age these tales commemorate this Chivalry was much the rarelier significant of any personal trait than of a worldwide code in consonance with which all estimable people lived and died. Its root was the assumption (uncontested then) that a gentleman will always serve his God, his honor and his lady without any reservation; nor did the many emanating bylaws ever deal with special cases as concerns this triple, fixed, and fundamental homage.
+
+Such is the trinity served hereinafter. Now about lady-service, or domnei, I have written elsewhere. Elsewhere also I find it recorded that "the cornerstone of Chivalry is the idea of vicarship: for the chivalrous person is, in his own eyes at least, the child of God, and goes about this world as his Father's representative in an alien country."
+
+===Chinese===
+二
+
+因此，读者当对我这个权宜的书名作宽泛的理解；并须始终铭记，在这些故事所纪念的那个荒凉而华丽的年代，"骑士精神"（Chivalry）极少指涉个人品性，而更多指一套普世的准则——所有可敬之人都据此准则生与死。其根基在于一个当时无人质疑的预设：一位绅士将毫无保留地侍奉他的上帝、他的荣誉和他的女士；由此衍生的诸多细则，从未对这三重、固定且根本的敬奉之礼涉及的特殊情形作过任何规定。
+
+下文所展现的，正是这一三重侍奉。关于侍奉女士之礼，即"多姆内"（domnei），我在别处已有论述。在别处我亦找到这样的记载："骑士精神的基石是代理的理念：因为骑士——至少在他自己眼中——是上帝之子，在这个陌生的国度行走于世，充当他天父的代言人。"
+
+===Original===
+I believe the definition holds: it certainly tends to explain the otherwise puzzling pertinacity with which the characters in these tales talk about God and act upon an assured knowledge as to Heaven's private intentions and preferences. These people are the members of one family engrossed, as all of us are apt to be when in the society of our kin, by family matters and traditions and bywords. It is not merely that they are all large children consciously dependent in all things upon a not foolishly indulgent Father, Who keeps an interested eye upon the least of their doansings, and punishes at need—not merely that they know themselves to act under surveillance and to speak within earshot of a divine eavesdropper. The point is, rather, that they know this observation to be as tender, the punishment to be as unwilling, as that which they themselves extend to their own children's pranks and misdemeanors. The point is that to them Heaven is a place as actual and tangible as we consider Alaska or Algiers to be, and that their living is a conscious journeying toward this actual place. The point is that the Father is a real father, and not a word spelt with capital letters in the Church Service; not an abstraction, not a sort of a something vaguely describable as "the Life Force," but a very famous kinsman, of whom one is naively proud, and whom one is on the way to visit. … The point, in brief, is that His honor and yours are inextricably blended, and are both implicated in your behavior on the journey.
+
+===Chinese===
+我相信这个定义是成立的：它无疑有助于解释——这些故事中的人物何以会以那种令人费解的执拗谈论上帝，并依据对上天隐秘旨意和偏好的确信行事。这些人是同一个家族的成员，正如我们与亲人相处时往往沉浸于家事、传统和谚语之中，他们同样如此。这不仅仅是说他们全都是些长不大的孩子，清醒地知道自己事事依赖一位并非愚蠢纵容的天父——这位天父密切关注他们最细微的举动，并在必要时施以惩罚；也不仅仅意味着他们知道自己身处监视之下，在一位神圣的窃听者的听力范围之内说话。关键毋宁在于，他们知道这种注视是温柔的，这种惩罚是不情愿的，正如他们自己对待儿女们的恶作剧和过失时所展现的那样。关键在于，对他们而言，天堂是一个与我们眼中的阿拉斯加或阿尔及尔同样真实可触的地方，而他们的生活是朝着这个真实之地的一场自觉的旅程。关键在于，这位天父是一位真实的父亲，而非礼拜仪式中以大写字母拼写的一个词语；不是某种抽象概念，不是某种可模糊描述为"生命力"的东西，而是一位非常显赫的亲人——人们天真地为之自豪，并正在前去探访的路上。……简言之，关键在于，祂的荣誉与你的荣誉不可分割地交织在一起，而两者都牵涉到你在旅途中的行为。
+
+===Original===
+We nowadays can just cloudily imagine this viewing of life as a sort of boarding-school from which one eventually goes home, with an official report as to progress and deportment: and in retaliation for being debarred from the comforts of this view, the psychoanalysts have no doubt invented for it some opprobrious explanation. At all events, this Chivalry was a pragmatic hypothesis: it "worked," and served society for a long while, not faultlessly of course, but by creating, like all the other codes of human conduct which men have yet tried, a tragicomic melee wherein contended "courtesy and humanity, friendliness, hardihood, love and friendship, and murder, hate, and virtue, and sin."
+
+===Chinese===
+我们如今只能朦胧地将这种人生观想象为一种寄宿学校——人最终会回家去，带着一份关于学业与品行的官方报告：而精神分析学家们无疑为此种美好想象之丧失发明了一个可耻的解释作为报复。无论如何，这骑士精神乃是一个实用主义的假说：它"行之有效"，长久地服务于社会——当然并非完美无缺——但正如人类迄今尝试过的所有其他行为准则一样，它创造了一出悲喜交集的混战，其中"礼仪与人性、友善、刚毅、爱与友谊，以及谋杀、仇恨、美德与罪孽"彼此交锋。
+
+===Original===
+III
+
+For the rest, since good wine needs no bush, and an inferior beverage is not likely to be bettered by arboreal adornment, I elect to piece out my exordium (however lamely) with "The Printer's Preface." And it runs in this fashion:
+
+"Here begins the volume called and entitled the Dizain of Queens, composed and extracted from divers chronicles and other sources of information, by that extremely venerable person and worshipful man, Messire Nicolas de Caen, priest and chaplain to the right noble, glorious and mighty prince in his time, Philippe, Duke of Burgundy, of Brabant, etc., in the year of the Incarnation of our Lord God a thousand four hundred and seventy: and imprinted by me, Colard Mansion, at Bruges, in the year of our said Lord God a thousand four hundred and seventy-one; at the commandment of the right high, mighty and virtuous Princess, my redoubted Lady, Isabella of Portugal, by the grace of God Duchess of Burgundy and Lotharingia, of Brabant and Limbourg, of Luxembourg and of Gueldres, Countess of Flanders, of Artois, and of Burgundy, Palatine of Hainault, of Holland, of Zealand and of Namur, Marquesse of the Holy Empire, and Lady of Frisia, of Salins and of Mechlin; whom I beseech Almighty God less to increase than to continue in her virtuous disposition in this world, and after our poor fleet existence to receive eternally. Amen."
+
+===Chinese===
+三
+
+其余事项，既然好酒无需招牌，劣饮亦非树木装饰所能增色，我便选择以"印刷商前言"来补全我的开场白（无论多么力不从心）。其文如下：
+
+"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随堂牧师——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"
+
+## The Prologue / 序章
+
+===Original===
+"Afin que les entreprises honorables et les nobles aventures et faicts d'armes soyent noblement enregistrés et conservés, je vais traiter et raconter et inventer ung galimatias."
+
+The Dizain of Queens of that noble maker in the French tongue, Messire Nicolas de Caen, dedicated to the most illustrious Isabella of Portugal, of the house of the indomitable Alfonso Henriques, and Duchess Dowager of Burgundy. Here begins in auspicious wise the prologue.
+
+===Chinese===
+"为使光荣的事业、高贵的冒险与赫赫战功得以庄重地记录与保存，我将论述、讲述并编造一篇杂谈。"
+
+此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第太妃殿下。序章于此吉庆开篇。
+
+===Original===
+*A Sa Dame*
+
+Inasmuch as it was by your command, illustrious and exalted lady, that I have gathered together these stories to form the present little book, you should the less readily suppose I have presumed to dedicate to your Serenity this trivial offering because of my esteeming it to be not undeserving of your acceptance. The truth is otherwise: your postulant approaches not spurred toward you by vainglory, but rather by equity, and equity's plain need to acknowledge that he who seeks to write of noble ladies must necessarily implore at outset the patronage of her who is the light and mainstay of our age. I humbly bring my book to you as Phidyle approached another and less sacred shrine, *farre pio et saliente mica*, and lay before you this my valueless mean tribute not as appropriate to you but as the best I have to offer.
+
+===Chinese===
+*献予我的夫人*
+
+正因奉了您的谕命，尊贵而崇高的夫人，我才将这些故事搜集整理成眼前这本小书，故而您当不致轻易以为，我冒昧将此微末之礼呈献于您的御前，乃因自认它配得上您的垂纳。实情并非如此：我这个恳求者趋近您前，并非受虚荣心驱策，而是出于公义——公义那明白无误的需要，即凡欲书写高贵女士之人，必当在开篇之初恳请我们这个时代之光与支柱的庇佑。我恭谨地将此书呈至您前，如同菲迪勒（Phidyle）走近另一座不甚神圣的庙宇，献上"虔诚的麦粉与一撮盐"（farre pio et saliente mica），将这鄙陋的微薄敬意呈于您面前——并非因为它配得上您，而是因为这是我所能献出的最好的东西。
+
+===Original===
+It is a little book wherein I treat of divers queens and of their love-business; and with necessitated candor I concede my chosen field to have been harvested, and scrupulously gleaned, by many writers of innumerable conditions. Since Dares Phrygius wrote of Queen Heleine, and Virgil (that shrewd necromancer) of Queen Dido, a preponderating mass of clerks, in casting about for high and serious matter, have chosen, as though it were by common instinct, to dilate upon the amours of royal women. Even in romance we scribblers must contrive it so that the fair Nicolete shall be discovered in the end to be no less than the King's daughter of Carthage, and that Sir Doön of Mayence shall never sink in his love affairs beneath the degree of a Saracen princess; and we are backed in this old procedure not only by the authority of Aristotle but, oddly enough, by that of reason.
+
+===Chinese===
+这是一本小书，我在其中谈及若干女王及其情爱之事；我不得不坦然承认，我选定的这个领域已被无数身份各异的作家反复耕耘、精细拾穗。自达雷斯·弗里基乌斯（Dares Phrygius）书写了海伦女王（Queen Heleine），维吉尔（那个精明的巫术师）书写了狄多女王（Queen Dido）以来，数量庞大的文人在寻觅崇高而严肃的题材时，仿佛出于本能一般，都选择了详述王室女性的爱情。即便在传奇故事中，我们这些涂鸦之辈也须设法让美丽的妮可莱特（Nicolete）最终被发现竟是迦太基国王之女，让美因茨的杜恩爵士（Sir Doön of Mayence）在情场上永不低于一位撒拉逊公主的身份；我们沿袭这一古老做法，不仅有亚里士多德的权威为靠山，而且——说来也怪——还有理性的支持。
+
+===Original===
+Kings have their policies and wars wherewith to drug each human appetite. But their consorts are denied these makeshifts; and love may rationally be defined as the pivot of each normal woman's life, and in consequence as the arbiter of that ensuing life which is eternal. Because—as anciently Propertius demanded, though not, to speak the truth, of any woman—
+
+===Chinese===
+国王有其权谋与战争，足以麻醉人间种种欲望。但他们的配偶却被剥夺了这些权宜之计；爱——理性地讲——可以被定义为每一个正常女性生命的核心枢纽，因而也是那随之而来的永恒生命的裁决者。因为——正如古罗马诗人普罗佩提乌斯（Propertius）当年所追问的，尽管平心而论，他并非在向任何女性发问——
+
+===Original===
+Quo fugis? ah demens! nulla est fuga, tu licet usque
+
+Ad Tanaim fugias, usque sequetur amor.
+
+===Chinese===
+Quo fugis? ah demens! nulla est fuga, tu licet usque
+
+Ad Tanaim fugias, usque sequetur amor.
+
+===Original===
+And a dairymaid, let us say, may love whom she will, and nobody else be a penny the worse for her mistaking of the preferable nail whereon to hang her affections; whereas with a queen this choice is more portentous. She plays the game of life upon a loftier table, ruthlessly illuminated, she stakes by her least movement a tall pile of counters, some of which are, of necessity, the lives and happiness of persons whom she knows not, unless it be by vague report. Grandeur sells itself at this hard price, and at no other. A queen must always play, in fine, as the vicar of destiny, free to choose but very certainly compelled in the ensuing action to justify that choice: as is strikingly manifested by the authentic histories of Brunhalt, and of Guenevere, and of swart Cleopatra, and of many others that were born to the barbaric queenhoods of extinct and dusty times.
+
+===Chinese===
+比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、格尼薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
+
+===Original===
+All royal persons are (I take it) the immediate and the responsible stewards of Heaven; and since the nature of each man is like a troubled stream, now muddied and now clear, their prayer must ever be, *Defenda me, Dios, de me*! Yes, of exalted people, and even of their near associates, life, because it aims more high than the aforementioned Aristotle, demands upon occasion a more great catharsis, which would purge any audience of unmanliness, through pity and through terror, because, by a quaint paradox, the players have been purged of humanity. For a moment Destiny has thrust her scepter into the hands of a human being and Chance has exalted a human being to decide the issue of many human lives. These two—with what immortal chucklings one may facilely imagine—have left the weakling thus enthroned, free to direct the heavy outcome, free to choose, and free to evoke much happiness or age-long weeping, but with no intermediate course unbarred. "Now prove thyself!" saith Destiny; and Chance appends: "Now prove thyself to be at bottom a god or else a beast, and now eternally abide that choice. And now (*O crowning irony!*) we may not tell thee clearly by which choice thou mayst prove either."
+
+===Chinese===
+一切王室成员——我如此认为——都是天庭直接而负责的管家；既然人性如同一条浑浊的河流，时而浑浊时而清澈，他们的祈祷必定永远是：*Defenda me, Dios, de me*（上帝啊，救我于我自身）！是的，对于显贵之人，甚至对于他们身边亲近的人，生命——因为它比前述亚里士多德所追求的更为崇高——有时要求一种更为伟大的净化，一种借由怜悯与恐惧来涤除一切怯懦之气的净化，因为——说来悖论颇妙——剧中人自身已丧失了人性的温存。在某一刻，命运将权杖塞入一个凡人的手中，而偶然将一个凡人提升到裁决众生命运的位置。这二者——人们不难想象它们那不朽的窃笑——将这个被如此扶上宝座的懦弱之人留在那里，自由地指引沉重的结局，自由地选择，自由地唤起无尽的幸福或亘古的泪水，但绝无中间道路可走。"现在证明你自己吧！"命运如是说；偶然补充道："现在证明你骨子里究竟是个神还是头野兽，并永远承担那个选择的后果。而现在（*啊，最登峰造极的讽刺！*）我们不能清楚地告诉你，哪一个选择能证明其中哪一面。"
+
+===Original===
+In this little book about the women who intermarried, not very enviably, with an unhuman race (a race predestinate to the red ending which I have chronicled elsewhere, in *The Red Cuckold*), it is of ten such moments that I treat.
+
+===Chinese===
+在这本关于与一个非人类种族联姻——这联姻并不十分令人艳羡——的小书中，我所讲述的正是十个这样的时刻（这个种族命中注定要迎来我在他处、在《红帽者》（*The Red Cuckold*）中所记述的那个血色结局）。
+
+===Original===
+You alone, I think, of all persons living, have learned, as you have settled by so many instances, to rise above mortality in such a testing, and unfailingly to merit by your conduct the plaudits and the adoration of our otherwise dissentient world. You have often spoken in the stead of Destiny, with nations to abide your verdict; and in so doing have both graced and hallowed your high vicarship. If I forbear to speak of this at greater length, it is because I dare not couple your well-known perfection with any imperfect encomium. Upon no plea, however, can anyone forbear to acknowledge that he who seeks to write of noble ladies must necessarily implore at outset the patronage of her who is the light and mainstay of our age.
+
+===Chinese===
+我想，在所有在世之人中，唯独您——正如您以无数实例所证明的那样——已经学会了在这种考验中超越凡人的局限，始终以您的品行赢得我们这个本不协调的世界的喝彩与崇拜。您常常代替命运发言，万国臣服于您的裁决；在如此作为中，您既荣耀又神圣化了您崇高的代理人之职。我之所以不再详述，是因为我不敢将您那举世皆知的完美与任何不完美的颂词并列。然而，无论以何种理由，任何人都无法回避这样一个承认：凡欲书写高贵女士之人，必当在开篇之初恳请我们这个时代之光与支柱的庇佑。
+
+===Original===
+*Therefore to you, madame—most excellent and noble lady, to whom I love to owe both loyalty and love—I dedicate this little book.*
+
+===Chinese===
+*因此，夫人——最卓越而高贵的女士，我乐于将忠诚与爱一并献于您前——谨将这本小书献给您。*
+
 ## I / 塞斯蒂纳的故事
 
 ===Original===
@@ -6805,58 +6957,6 @@ Next day the English entered Troyes and in the cathedral church these two were b
 
 次日，英格兰人进入特鲁瓦，在大教堂里，两人订了婚。亨利身着一套奇特的抛光盔甲，华美异常；头盔羽翎的位置，他戴着一支点缀珠宝的狐尾，这不寻常的装饰在两军好事者中引起了广泛的议论。
 
-谨献
-
-				安妮·布兰奇·卡贝尔（Anne Branch Cabell）
-
-===Original===
-"Ainsi a vous, Madame, a ma très haulte et très noble dame, a qui j'ayme a devoir attachement et obéissance, j'envoye ce livret."
-
-===Chinese===
-"谨以此小书奉上，夫人，吾之至高至贵之女主人，吾甘愿以忠诚与顺从相报。"
-
-## Endnotes / 尾注
-
-===Original===
-
-For this perplexing matter the curious may consult Paul Verville’s *Notice sur la vie de Nicolas de Caen*, p. 93 et seq. The indebtedness to Antoine Riczi is, of course, conceded by Nicolas in his “Epilogue.” ↩︎
-
-===Chinese===
-
-关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉斯·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉斯在其“尾声”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
-
-===Original===
-
-She was the daughter of King Ferdinand of Leon and Castile, whose conversion to sainthood the inquisitive may find recorded elsewhere. ↩︎
-
-===Chinese===
-
-她是莱昂与卡斯蒂利亚国王费迪南德（Ferdinand）之女，其封圣之事，好奇者可另寻记载。↩︎
-
-===Original===
-
-Not without indulgence in anachronism. But Nicolas, be it repeated, was no Gradgrindian. ↩︎
-
-===Chinese===
-
-不无时代错置之嫌。但须再次强调，尼古拉斯绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
-
-===Original===
-
-Nicolas gives this ballad in full, but, for obvious reasons, his translator would prefer to do otherwise. ↩︎
-
-===Chinese===
-
-尼古拉斯全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
-
-===Original===
-
-Nicolas unaccountably omits to mention that during the French wars she had ruled England as Regent with signal capacity﻿—although this fact, as you will see more lately, is the pivot of his chronicle. ↩︎
-
-===Chinese===
-
-尼古拉斯莫名地省略了提及，在法兰西战争期间，她曾以摄政王身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎
-
 ## The Epilogue / 跋
 
 ===Original===
@@ -7013,144 +7113,44 @@ And counts all else impertinence!
 
 Explicit Decas Reginarum / 《十女王集》终
 
-## Precautional / 预防性声明
+## Endnotes / 尾注
 
 ===Original===
-I
 
-Imprimis, as concerns the authenticity of these tales perhaps the less debate may be the higher wisdom, if only because this Nicolas de Caen, by common report, was never a Gradgrindian. And in this volume in particular, writing it (as Nicolas is supposed to have done) in 1470, as a dependant on the Duke of Burgundy, it were but human nature should he, in dealing with the putative descendants of Dom Manuel and Alianora of Provence, be niggardly in his ascription of praiseworthy traits to any member of the house of Lancaster or of Valois. Rather must one in common reason accept old Nicolas as confessedly a partisan writer, who upon occasion will recolor an event with such nuances as will be least inconvenient to a Yorkist and Burgundian bias.
+For this perplexing matter the curious may consult Paul Verville’s *Notice sur la vie de Nicolas de Caen*, p. 93 et seq. The indebtedness to Antoine Riczi is, of course, conceded by Nicolas in his “Epilogue.” ↩︎
 
 ===Chinese===
-一
 
-首先，关于这些故事的真实性，或许少一些争论方为上策——只因这位尼古拉·德·卡昂（Nicolas de Caen），据普遍传闻，从来就不是一个格拉金迪式的刻板之人。尤其在本卷中，据称尼古拉写作于一四七〇年，身为勃艮第公爵的附庸，在涉及多姆·曼努埃尔（Dom Manuel）与普罗旺斯的阿丽亚诺拉（Alianora of Provence）的虚构后裔时，要他慷慨地将值得称颂的品性赋予兰开斯特家族或瓦卢瓦家族的任何成员，实属人之常情。理性的读者理当承认老尼古拉是一位坦率的党派作家，偶尔会以最不碍于约克派与勃艮第派立场的微妙色彩重新渲染某一事件。
+关于此困惑之处，好奇者可查阅保罗·维尔维尔（Paul Verville）的《尼古拉斯·德·卡昂生平考》（*Notice sur la vie de Nicolas de Caen*）第93页及以下。尼古拉斯在其“尾声”中当然承认了对安托万·里齐（Antoine Riczi）的借鉴。↩︎
 
 ===Original===
-The reteller of these stories needs in addition to plead guilty of having abridged the tales with a free hand. Item, these tales have been a trifle pulled about, most notably in "The Story of the Satraps," where it seemed advantageous, on reflection, to put into Gloucester's mouth a history which in the original version was related ab ovo, and as a sort of bungling prologue to the story proper.
+
+She was the daughter of King Ferdinand of Leon and Castile, whose conversion to sainthood the inquisitive may find recorded elsewhere. ↩︎
 
 ===Chinese===
-这些故事的转述者还须坦承，自己曾大刀阔斧地删节了这些故事。其二，这些故事也做了些许调整，最明显的是在《总督的故事》（The Story of the Satraps）中——事后回想，将原版中从头道来、笨拙地充当故事引子的一段历史，改由格洛斯特（Gloucester）之口说出，似更为妥当。
+
+她是莱昂与卡斯蒂利亚国王费迪南德（Ferdinand）之女，其封圣之事，好奇者可另寻记载。↩︎
 
 ===Original===
-Item, the reteller of these stories desires hereby to tender appropriate acknowledgment to Mr. R. E. Townsend for his assistance in making an English version of the lyrics included hereinafter; and to avoid discussion as to how freely, in these lyrics, Nicolas has plagiarized from Raimbaut de Vaqueiras and other elder poets.1
 
-And—"sixth and lastly"—should confession be made that in the present rendering a purely arbitrary title has been assigned this little book; chiefly for commercial reasons, since the word "dizain" has been adjudged both untranslatable and, in its pristine form, repellantly outré.
+Not without indulgence in anachronism. But Nicolas, be it repeated, was no Gradgrindian. ↩︎
 
 ===Chinese===
-其三，这些故事的转述者谨此向R. E. 汤森先生（Mr. R. E. Townsend）致以恰当的谢意，感谢他协助将本书所附抒情诗译成英文；同时也意在回避一个话题——尼古拉在这些诗作中从雷姆博·德·瓦凯拉（Raimbaut de Vaqueiras）及其他前辈诗人处借鉴了多少。
 
-其六也是最后一项——须坦白承认，在目前这个译本中，这本小书被赋予了一个纯粹武断的书名；这主要是出于商业考量，因为"dizain"一词已被判定既无法翻译，其原始形式又令人望而生畏地不合时宜。
+不无时代错置之嫌。但须再次强调，尼古拉斯绝非葛擂梗式（Gradgrindian）的刻板之人。↩︎
 
 ===Original===
-II
 
-You are to give my titular makeshift, then, a wide interpretation; and are always to remember that in the bleak, florid age these tales commemorate this Chivalry was much the rarelier significant of any personal trait than of a worldwide code in consonance with which all estimable people lived and died. Its root was the assumption (uncontested then) that a gentleman will always serve his God, his honor and his lady without any reservation; nor did the many emanating bylaws ever deal with special cases as concerns this triple, fixed, and fundamental homage.
-
-Such is the trinity served hereinafter. Now about lady-service, or domnei, I have written elsewhere. Elsewhere also I find it recorded that "the cornerstone of Chivalry is the idea of vicarship: for the chivalrous person is, in his own eyes at least, the child of God, and goes about this world as his Father's representative in an alien country."
+Nicolas gives this ballad in full, but, for obvious reasons, his translator would prefer to do otherwise. ↩︎
 
 ===Chinese===
-二
 
-因此，读者当对我这个权宜的书名作宽泛的理解；并须始终铭记，在这些故事所纪念的那个荒凉而华丽的年代，"骑士精神"（Chivalry）极少指涉个人品性，而更多指一套普世的准则——所有可敬之人都据此准则生与死。其根基在于一个当时无人质疑的预设：一位绅士将毫无保留地侍奉他的上帝、他的荣誉和他的女士；由此衍生的诸多细则，从未对这三重、固定且根本的敬奉之礼涉及的特殊情形作过任何规定。
-
-下文所展现的，正是这一三重侍奉。关于侍奉女士之礼，即"多姆内"（domnei），我在别处已有论述。在别处我亦找到这样的记载："骑士精神的基石是代理的理念：因为骑士——至少在他自己眼中——是上帝之子，在这个陌生的国度行走于世，充当他天父的代言人。"
+尼古拉斯全文收录了这首民谣，但出于显而易见的原因，其译者宁愿另作处理。↩︎
 
 ===Original===
-I believe the definition holds: it certainly tends to explain the otherwise puzzling pertinacity with which the characters in these tales talk about God and act upon an assured knowledge as to Heaven's private intentions and preferences. These people are the members of one family engrossed, as all of us are apt to be when in the society of our kin, by family matters and traditions and bywords. It is not merely that they are all large children consciously dependent in all things upon a not foolishly indulgent Father, Who keeps an interested eye upon the least of their doansings, and punishes at need—not merely that they know themselves to act under surveillance and to speak within earshot of a divine eavesdropper. The point is, rather, that they know this observation to be as tender, the punishment to be as unwilling, as that which they themselves extend to their own children's pranks and misdemeanors. The point is that to them Heaven is a place as actual and tangible as we consider Alaska or Algiers to be, and that their living is a conscious journeying toward this actual place. The point is that the Father is a real father, and not a word spelt with capital letters in the Church Service; not an abstraction, not a sort of a something vaguely describable as "the Life Force," but a very famous kinsman, of whom one is naively proud, and whom one is on the way to visit. … The point, in brief, is that His honor and yours are inextricably blended, and are both implicated in your behavior on the journey.
+
+Nicolas unaccountably omits to mention that during the French wars she had ruled England as Regent with signal capacity﻿—although this fact, as you will see more lately, is the pivot of his chronicle. ↩︎
 
 ===Chinese===
-我相信这个定义是成立的：它无疑有助于解释——这些故事中的人物何以会以那种令人费解的执拗谈论上帝，并依据对上天隐秘旨意和偏好的确信行事。这些人是同一个家族的成员，正如我们与亲人相处时往往沉浸于家事、传统和谚语之中，他们同样如此。这不仅仅是说他们全都是些长不大的孩子，清醒地知道自己事事依赖一位并非愚蠢纵容的天父——这位天父密切关注他们最细微的举动，并在必要时施以惩罚；也不仅仅意味着他们知道自己身处监视之下，在一位神圣的窃听者的听力范围之内说话。关键毋宁在于，他们知道这种注视是温柔的，这种惩罚是不情愿的，正如他们自己对待儿女们的恶作剧和过失时所展现的那样。关键在于，对他们而言，天堂是一个与我们眼中的阿拉斯加或阿尔及尔同样真实可触的地方，而他们的生活是朝着这个真实之地的一场自觉的旅程。关键在于，这位天父是一位真实的父亲，而非礼拜仪式中以大写字母拼写的一个词语；不是某种抽象概念，不是某种可模糊描述为"生命力"的东西，而是一位非常显赫的亲人——人们天真地为之自豪，并正在前去探访的路上。……简言之，关键在于，祂的荣誉与你的荣誉不可分割地交织在一起，而两者都牵涉到你在旅途中的行为。
 
-===Original===
-We nowadays can just cloudily imagine this viewing of life as a sort of boarding-school from which one eventually goes home, with an official report as to progress and deportment: and in retaliation for being debarred from the comforts of this view, the psychoanalysts have no doubt invented for it some opprobrious explanation. At all events, this Chivalry was a pragmatic hypothesis: it "worked," and served society for a long while, not faultlessly of course, but by creating, like all the other codes of human conduct which men have yet tried, a tragicomic melee wherein contended "courtesy and humanity, friendliness, hardihood, love and friendship, and murder, hate, and virtue, and sin."
-
-===Chinese===
-我们如今只能朦胧地将这种人生观想象为一种寄宿学校——人最终会回家去，带着一份关于学业与品行的官方报告：而精神分析学家们无疑为此种美好想象之丧失发明了一个可耻的解释作为报复。无论如何，这骑士精神乃是一个实用主义的假说：它"行之有效"，长久地服务于社会——当然并非完美无缺——但正如人类迄今尝试过的所有其他行为准则一样，它创造了一出悲喜交集的混战，其中"礼仪与人性、友善、刚毅、爱与友谊，以及谋杀、仇恨、美德与罪孽"彼此交锋。
-
-===Original===
-III
-
-For the rest, since good wine needs no bush, and an inferior beverage is not likely to be bettered by arboreal adornment, I elect to piece out my exordium (however lamely) with "The Printer's Preface." And it runs in this fashion:
-
-"Here begins the volume called and entitled the Dizain of Queens, composed and extracted from divers chronicles and other sources of information, by that extremely venerable person and worshipful man, Messire Nicolas de Caen, priest and chaplain to the right noble, glorious and mighty prince in his time, Philippe, Duke of Burgundy, of Brabant, etc., in the year of the Incarnation of our Lord God a thousand four hundred and seventy: and imprinted by me, Colard Mansion, at Bruges, in the year of our said Lord God a thousand four hundred and seventy-one; at the commandment of the right high, mighty and virtuous Princess, my redoubted Lady, Isabella of Portugal, by the grace of God Duchess of Burgundy and Lotharingia, of Brabant and Limbourg, of Luxembourg and of Gueldres, Countess of Flanders, of Artois, and of Burgundy, Palatine of Hainault, of Holland, of Zealand and of Namur, Marquesse of the Holy Empire, and Lady of Frisia, of Salins and of Mechlin; whom I beseech Almighty God less to increase than to continue in her virtuous disposition in this world, and after our poor fleet existence to receive eternally. Amen."
-
-===Chinese===
-三
-
-其余事项，既然好酒无需招牌，劣饮亦非树木装饰所能增色，我便选择以"印刷商前言"来补全我的开场白（无论多么力不从心）。其文如下：
-
-"兹开始此卷，题名为《女王十韵集》（Dizain of Queens），由极其可敬的尊者尼古拉·德·卡昂——当世尊贵、光荣而强大的王子、勃艮第与布拉班特等公爵菲利普殿下之神父与随堂牧师——采撷多种编年史及其他资料来源编撰而成，时值我主上帝道成肉身之年一千四百七十年：由我科拉尔·曼西翁（Colard Mansion）于布鲁日印制，时值我上述主上帝之年一千四百七十一年；奉至尊、强大而贤德的公主殿下——我所敬畏的夫人、葡萄牙的伊莎贝拉（Isabella of Portugal）之命，蒙上帝恩典为勃艮第与洛林、布拉班特与林堡、卢森堡与海尔德公爵夫人，佛兰德斯、阿图瓦与勃艮第女伯爵，埃诺、荷兰、泽兰与那慕尔的帕拉丁女伯爵，神圣帝国侯爵夫人，弗里斯兰、萨兰与梅赫伦女领主；我恳求全能的上帝，与其在此世增添她的美德，不如延续她美好的性情，并在我们短暂的尘世生命之后永远接纳她。阿门。"
-
-## The Prologue / 序章
-
-===Original===
-"Afin que les entreprises honorables et les nobles aventures et faicts d'armes soyent noblement enregistrés et conservés, je vais traiter et raconter et inventer ung galimatias."
-
-The Dizain of Queens of that noble maker in the French tongue, Messire Nicolas de Caen, dedicated to the most illustrious Isabella of Portugal, of the house of the indomitable Alfonso Henriques, and Duchess Dowager of Burgundy. Here begins in auspicious wise the prologue.
-
-===Chinese===
-"为使光荣的事业、高贵的冒险与赫赫战功得以庄重地记录与保存，我将论述、讲述并编造一篇杂谈。"
-
-此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第太妃殿下。序章于此吉庆开篇。
-
-===Original===
-*A Sa Dame*
-
-Inasmuch as it was by your command, illustrious and exalted lady, that I have gathered together these stories to form the present little book, you should the less readily suppose I have presumed to dedicate to your Serenity this trivial offering because of my esteeming it to be not undeserving of your acceptance. The truth is otherwise: your postulant approaches not spurred toward you by vainglory, but rather by equity, and equity's plain need to acknowledge that he who seeks to write of noble ladies must necessarily implore at outset the patronage of her who is the light and mainstay of our age. I humbly bring my book to you as Phidyle approached another and less sacred shrine, *farre pio et saliente mica*, and lay before you this my valueless mean tribute not as appropriate to you but as the best I have to offer.
-
-===Chinese===
-*献予我的夫人*
-
-正因奉了您的谕命，尊贵而崇高的夫人，我才将这些故事搜集整理成眼前这本小书，故而您当不致轻易以为，我冒昧将此微末之礼呈献于您的御前，乃因自认它配得上您的垂纳。实情并非如此：我这个恳求者趋近您前，并非受虚荣心驱策，而是出于公义——公义那明白无误的需要，即凡欲书写高贵女士之人，必当在开篇之初恳请我们这个时代之光与支柱的庇佑。我恭谨地将此书呈至您前，如同菲迪勒（Phidyle）走近另一座不甚神圣的庙宇，献上"虔诚的麦粉与一撮盐"（farre pio et saliente mica），将这鄙陋的微薄敬意呈于您面前——并非因为它配得上您，而是因为这是我所能献出的最好的东西。
-
-===Original===
-It is a little book wherein I treat of divers queens and of their love-business; and with necessitated candor I concede my chosen field to have been harvested, and scrupulously gleaned, by many writers of innumerable conditions. Since Dares Phrygius wrote of Queen Heleine, and Virgil (that shrewd necromancer) of Queen Dido, a preponderating mass of clerks, in casting about for high and serious matter, have chosen, as though it were by common instinct, to dilate upon the amours of royal women. Even in romance we scribblers must contrive it so that the fair Nicolete shall be discovered in the end to be no less than the King's daughter of Carthage, and that Sir Doön of Mayence shall never sink in his love affairs beneath the degree of a Saracen princess; and we are backed in this old procedure not only by the authority of Aristotle but, oddly enough, by that of reason.
-
-===Chinese===
-这是一本小书，我在其中谈及若干女王及其情爱之事；我不得不坦然承认，我选定的这个领域已被无数身份各异的作家反复耕耘、精细拾穗。自达雷斯·弗里基乌斯（Dares Phrygius）书写了海伦女王（Queen Heleine），维吉尔（那个精明的巫术师）书写了狄多女王（Queen Dido）以来，数量庞大的文人在寻觅崇高而严肃的题材时，仿佛出于本能一般，都选择了详述王室女性的爱情。即便在传奇故事中，我们这些涂鸦之辈也须设法让美丽的妮可莱特（Nicolete）最终被发现竟是迦太基国王之女，让美因茨的杜恩爵士（Sir Doön of Mayence）在情场上永不低于一位撒拉逊公主的身份；我们沿袭这一古老做法，不仅有亚里士多德的权威为靠山，而且——说来也怪——还有理性的支持。
-
-===Original===
-Kings have their policies and wars wherewith to drug each human appetite. But their consorts are denied these makeshifts; and love may rationally be defined as the pivot of each normal woman's life, and in consequence as the arbiter of that ensuing life which is eternal. Because—as anciently Propertius demanded, though not, to speak the truth, of any woman—
-
-===Chinese===
-国王有其权谋与战争，足以麻醉人间种种欲望。但他们的配偶却被剥夺了这些权宜之计；爱——理性地讲——可以被定义为每一个正常女性生命的核心枢纽，因而也是那随之而来的永恒生命的裁决者。因为——正如古罗马诗人普罗佩提乌斯（Propertius）当年所追问的，尽管平心而论，他并非在向任何女性发问——
-
-===Original===
-Quo fugis? ah demens! nulla est fuga, tu licet usque
-
-Ad Tanaim fugias, usque sequetur amor.
-
-===Chinese===
-Quo fugis? ah demens! nulla est fuga, tu licet usque
-
-Ad Tanaim fugias, usque sequetur amor.
-
-===Original===
-And a dairymaid, let us say, may love whom she will, and nobody else be a penny the worse for her mistaking of the preferable nail whereon to hang her affections; whereas with a queen this choice is more portentous. She plays the game of life upon a loftier table, ruthlessly illuminated, she stakes by her least movement a tall pile of counters, some of which are, of necessity, the lives and happiness of persons whom she knows not, unless it be by vague report. Grandeur sells itself at this hard price, and at no other. A queen must always play, in fine, as the vicar of destiny, free to choose but very certainly compelled in the ensuing action to justify that choice: as is strikingly manifested by the authentic histories of Brunhalt, and of Guenevere, and of swart Cleopatra, and of many others that were born to the barbaric queenhoods of extinct and dusty times.
-
-===Chinese===
-比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、格尼薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
-
-===Original===
-All royal persons are (I take it) the immediate and the responsible stewards of Heaven; and since the nature of each man is like a troubled stream, now muddied and now clear, their prayer must ever be, *Defenda me, Dios, de me*! Yes, of exalted people, and even of their near associates, life, because it aims more high than the aforementioned Aristotle, demands upon occasion a more great catharsis, which would purge any audience of unmanliness, through pity and through terror, because, by a quaint paradox, the players have been purged of humanity. For a moment Destiny has thrust her scepter into the hands of a human being and Chance has exalted a human being to decide the issue of many human lives. These two—with what immortal chucklings one may facilely imagine—have left the weakling thus enthroned, free to direct the heavy outcome, free to choose, and free to evoke much happiness or age-long weeping, but with no intermediate course unbarred. "Now prove thyself!" saith Destiny; and Chance appends: "Now prove thyself to be at bottom a god or else a beast, and now eternally abide that choice. And now (*O crowning irony!*) we may not tell thee clearly by which choice thou mayst prove either."
-
-===Chinese===
-一切王室成员——我如此认为——都是天庭直接而负责的管家；既然人性如同一条浑浊的河流，时而浑浊时而清澈，他们的祈祷必定永远是：*Defenda me, Dios, de me*（上帝啊，救我于我自身）！是的，对于显贵之人，甚至对于他们身边亲近的人，生命——因为它比前述亚里士多德所追求的更为崇高——有时要求一种更为伟大的净化，一种借由怜悯与恐惧来涤除一切怯懦之气的净化，因为——说来悖论颇妙——剧中人自身已丧失了人性的温存。在某一刻，命运将权杖塞入一个凡人的手中，而偶然将一个凡人提升到裁决众生命运的位置。这二者——人们不难想象它们那不朽的窃笑——将这个被如此扶上宝座的懦弱之人留在那里，自由地指引沉重的结局，自由地选择，自由地唤起无尽的幸福或亘古的泪水，但绝无中间道路可走。"现在证明你自己吧！"命运如是说；偶然补充道："现在证明你骨子里究竟是个神还是头野兽，并永远承担那个选择的后果。而现在（*啊，最登峰造极的讽刺！*）我们不能清楚地告诉你，哪一个选择能证明其中哪一面。"
-
-===Original===
-In this little book about the women who intermarried, not very enviably, with an unhuman race (a race predestinate to the red ending which I have chronicled elsewhere, in *The Red Cuckold*), it is of ten such moments that I treat.
-
-===Chinese===
-在这本关于与一个非人类种族联姻——这联姻并不十分令人艳羡——的小书中，我所讲述的正是十个这样的时刻（这个种族命中注定要迎来我在他处、在《红帽者》（*The Red Cuckold*）中所记述的那个血色结局）。
-
-===Original===
-You alone, I think, of all persons living, have learned, as you have settled by so many instances, to rise above mortality in such a testing, and unfailingly to merit by your conduct the plaudits and the adoration of our otherwise dissentient world. You have often spoken in the stead of Destiny, with nations to abide your verdict; and in so doing have both graced and hallowed your high vicarship. If I forbear to speak of this at greater length, it is because I dare not couple your well-known perfection with any imperfect encomium. Upon no plea, however, can anyone forbear to acknowledge that he who seeks to write of noble ladies must necessarily implore at outset the patronage of her who is the light and mainstay of our age.
-
-===Chinese===
-我想，在所有在世之人中，唯独您——正如您以无数实例所证明的那样——已经学会了在这种考验中超越凡人的局限，始终以您的品行赢得我们这个本不协调的世界的喝彩与崇拜。您常常代替命运发言，万国臣服于您的裁决；在如此作为中，您既荣耀又神圣化了您崇高的代理人之职。我之所以不再详述，是因为我不敢将您那举世皆知的完美与任何不完美的颂词并列。然而，无论以何种理由，任何人都无法回避这样一个承认：凡欲书写高贵女士之人，必当在开篇之初恳请我们这个时代之光与支柱的庇佑。
-
-===Original===
-*Therefore to you, madame—most excellent and noble lady, to whom I love to owe both loyalty and love—I dedicate this little book.*
-
-===Chinese===
-*因此，夫人——最卓越而高贵的女士，我乐于将忠诚与爱一并献于您前——谨将这本小书献给您。*
+尼古拉斯莫名地省略了提及，在法兰西战争期间，她曾以摄政王身份卓越地统治英格兰——尽管此事实，如您稍后将见，乃其编年史之关键。↩︎

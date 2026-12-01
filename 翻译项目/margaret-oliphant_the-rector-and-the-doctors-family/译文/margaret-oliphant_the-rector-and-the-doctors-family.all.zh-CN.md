@@ -1,450 +1,4 @@
-### I / 一
-
-===Original===
-Young Dr. Rider lived in the new quarter of Carlingford: had he aimed at a reputation in society, he could not possibly have done a more foolish thing; but such was not his leading motive. The young man, being but young, aimed at a practice. He was not particular in the meantime as to the streets in which his patients dwelt. A new house, gazing with all its windows over a brick-field, was as interesting to the young surgeon as if it had been one of those exclusive houses in Grange Lane, where the aristocracy of Carlingford lived retired within their garden walls. His own establishment, though sufficiently comfortable, was of a kind utterly to shock the feelings of the refined community: a corner house, with a surgery round the corner, throwing the gleam of its red lamp over all that chaotic district of half-formed streets and full-developed brick-fields, with its night-bell prominent, and young Rider’s name on a staring brass plate, with mysterious initials after it. M.R.C.S. the unhappy young man had been seduced to put after his name upon that brass plate, though he was really Dr. Rider, a physician, if not an experienced one. Friends had advised him that in such districts people were afraid of physicians, associating only with dread adumbrations of a guinea a visit that miscomprehended name; so, with a pang, the young surgeon had put his degree in his pocket, and put up with the inferior distinction. Of course, Dr. Marjoribanks had all the patronage of Grange Lane. The great people were infatuated about that snuffy old Scotchman﻿—a man behind his day, who had rusted and grown old among the soft diseases of Carlingford, where sharp practice was so seldom necessary; and no opening appeared for young Rider except in the new district, in the smug corner house, with the surgery and the red lamp, and M.R.C.S. on a brass plate on his door.
-
-If you can imagine that the young man bowed his spirit to this without a struggle, you do the poor young fellow injustice. He had been hard enough put to it at divers periods of his life. Ambition had not been possible for him either in one shape or another. Some people said he had a vulgar mind when he subsided into that house; other people declared him a shabby fellow when he found out, after the hardest night’s thought he ever went through in his life, that he durst not ask Bessie Christian to marry him. You don’t suppose that he did not know in his secret heart, and feel tingling through every vein, those words which nobody ever said to his face? But he could not help it. He could only make an indignant gulp of his resentment and shame, which were shame and resentment at himself for wanting the courage to dare everything, as well as at other people for finding him out, and go on with his work as he best could. He was not a hero nor a martyr; men made of that stuff have large compensations. He was an ordinary individual, with no sublimity in him, and no compensation to speak of for his sufferings﻿—no consciousness of lofty right-doing, or of a course of action superior to the world.
-
-Perhaps you would prefer to go upstairs and see for yourself what was the skeleton in Edward Rider’s cupboard, rather than have it described to you. His drag came to the door an hour ago, and he went off with Care sitting behind him, and a certain angry pang aching in his heart, which perhaps Bessie Christian’s wedding-veil, seen far off in church yesterday, might have something to do with. His looks were rather black as he twitched the reins out of his little groom’s hands, and went off at a startling pace, which was almost the only consolation the young fellow had. Now that he is certainly gone, and the coast clear, we may go upstairs. It is true he all but kicked the curate down for taking a similar liberty, but we who are less visible may venture while he is away.
-
-===Chinese===
-年轻的莱德（Rider）医生住在卡林福德（Carlingford）的新区：倘若他志在博取社交界的名声，那便再没有比这更愚蠢的做法了；不过这并非他的主要动机。年轻人毕竟年轻，一心想的是开业行医。眼下他还不在乎病人住在哪几条街上。一幢新屋，纵然满窗对着一片砖场，在这位年轻外科医生眼里，也同格兰奇巷（Grange Lane）那些高门独院的宅邸一样有吸引力——卡林福德的显贵们正是在那些花园围墙之内深居简出。他自己的宅子虽说相当舒适，却属于那种足以叫讲究风雅的街坊惊骇莫名的类型：一幢街角屋，拐角处设着诊室，红灯光芒洒遍那片杂乱无章的地界——那里的街道才起了个头，砖场却已大具规模；夜铃装得惹眼，一块刺眼的黄铜门牌上刻着年轻莱德的大名，名字后头还缀着几个神秘的缩写字母。那块铜牌上，这位不走运的年轻人是受了人劝诱，才在自己名字后面添上 M.R.C.S.（皇家外科医学会会员）字样的，其实他是莱德医生——一位内科医师，纵然还称不上经验老到。朋友们劝过他：在这种地界，人们见了内科医生就害怕，一听到这名称，联想到的只是每次诊金一畿尼（guinea）的模糊而可怕的影子；于是这位年轻外科医生忍着刺痛，把博士学位揣进了口袋，屈就了这个低一等的头衔。当然啦，格兰奇巷的病家恩顾，全在马杰里班克斯（Marjoribanks）医生手里。大人物们对那位鼻烟渍斑斑的苏格兰老头迷得很——一个落在时代后面的人，在卡林福德那些温吞小病中间生了锈、老了去，而这地方难得有一回用得着动刀子的外科场面；年轻的莱德除了新区的这幢整洁气派的街角屋——带着诊室和红灯，门上铜牌刻着 M.R.C.S.——再没有别的出路了。
-
-倘若你以为这个年轻人毫无挣扎便向这命运低下了头，那你就冤枉了这可怜的小伙子。他一生的好几个关口，日子都熬得着实够呛。无论以哪种形式出现的抱负，都不曾对他敞开过。他落进那幢房子安身，有人说他志趣庸俗；当他熬过平生最艰难的一夜苦思、发现自己终究不敢开口求贝西·克里斯琴（Bessie Christian）嫁给他时，又有人骂他是个没出息的家伙。你总不至于以为，那些从没有人当面说破的话，他心底就毫无知觉、不觉得每一根血管里都刺痒难当吧？可他无可奈何。他只能把满腔的怨愤与羞惭愤愤地一口咽下——那羞惭与怨愤，一半冲着自己：恨自己缺少豁出一切去的胆量；一半冲着旁人：恨他们把他的底细看了出来——然后照旧尽其所能做他的营生。他不是英雄，也不是殉道者；那种材料做成的人自有丰厚的补偿。他是个寻常人，胸中没有半点崇高气，受的苦也谈不上什么补偿——既没有自觉行事高洁的快意，也没有自以为立身行世高出于世人的意识。
-
-或许你宁可亲自上楼去，看一看爱德华·莱德“衣橱里的骷髅”（skeleton in the cupboard，即家丑）究竟是什么模样，也不愿听人转述。一个钟头以前，他的马车来到门前，他载着坐在身后的愁神（Care）驱车而去，心头窝着一阵恼怒的隐痛——这或许与昨天在教堂里远远望见的贝西·克里斯琴的婚礼头纱不无干系。他从小马倌手里夺过缰绳时，脸色相当阴沉，随即以惊人的速度疾驰而去——这几乎是这小伙子仅有的一点安慰了。如今他确已走远，四下无人，我们可以上楼去了。不错，方才那位副牧师只因斗胆做了同样的事，就险些被他一脚踹下楼去；但我们这些不易被看见的访客，趁他不在，不妨冒险一试。
-
-===Original===
-This skeleton is not in a cupboard. It is in an upstairs room, comfortable enough, but heated, close, unwholesome﻿—a place from which, even when the window is open, the fresh air seems shut out. There is no fresh air nor current of life in this stifling place. There is a fire, though it is not cold﻿—a sofa near the fire﻿—a sickening heavy smell of abiding tobacco﻿—not light whiffs of smoke, such as accompany a man’s labours, but a dead pall of idle heavy vapour; and in the midst of all a man stretched lazily on the sofa, with his pipe laid on the table beside him, and a book in his soft, boneless, nerveless hands. A large man, interpenetrated with smoke and idleness and a certain dreary sodden dissipation, heated yet unexcited, reading a novel he has read half-a-dozen times before. He turns his bemused eyes to the door when his invisible visitors enter. He fancies he hears someone coming, but will not take the trouble to rise and see who is there﻿—so, instead of that exertion, he takes up his pipe, knocks the ashes out of it upon his book, fills it with coarse tobacco, and stretches his long arm over the shoulder of the sofa for a light. His feet are in slippers, his person clothed in a greasy old coat, his linen soiled and untidy. That is the skeleton in young Rider’s house.
-
-The servants, you may be sure, knew all about this unwelcome visitor. They went with bottles and jugs secretly to bring him what he wanted; they went to the circulating library for him; they let him in when he had been out in the twilight all shabby and slovenly. They would not be human if they did not talk about him. They say he is very good-natured, poor gentleman﻿—always has a pleasant word﻿—is nobody’s enemy but his own; and to see how “the doctor do look at him, and he his own brother as was brought up with him,” is dreadful, to be sure.
-
-All this young Rider takes silently, never saying a word about it to any human creature. He seems to know by intuition what all these people say of him, as he drives about furiously in his drag from patient to patient; and wherever he goes, as plain, nay, far more distinctly than the actual prospect before him, he sees that sofa, that dusty slow-burning fire﻿—that pipe, with the little heap of ashes knocked out of it upon the table﻿—that wasted ruined life chafing him to desperation with its dismal content. It is very true that it would have been sadly imprudent of the young man to go to the little house in Grove Street a year ago, and tell Bessie Christian he was very fond of her, and that somehow for her love he would manage to provide for those old people whom that cheerful little woman toiled to maintain. It was a thing not to be done in any way you could contemplate it; and with a heartache the poor young doctor had turned his horse’s head away from Grove Street, and left Bessie to toil on in her poverty. Bessie had escaped all that nowadays; but who could have forewarned the poor doctor that his elder brother, once the hope of the family﻿—that clever Fred, whom all the others had been postponed to﻿—he who with his evil reputation had driven poor Edward out of his first practice, and sent him to begin life a second time at Carlingford﻿—was to drop listlessly in again, and lay a harder burden than a harmless old father-in-law upon the young man’s hands﻿—a burden which no grateful Bessie shared and sweetened? No wonder black Care sat at the young doctor’s back as he drove at that dangerous pace through the new, encumbered streets. He might have broken his neck over those heaps of brick and mortar, and it is doubtful whether he would have greatly cared.
-
-===Chinese===
-这具骷髅并不在衣橱里。它在楼上的一个房间里——那房间够舒适，却燥热、憋闷、于健康有损，即便开着窗，清新的空气也仿佛被关在窗外。这个令人窒息的地方，既没有新鲜空气，也没有生活的气流。屋里生着火，虽然天并不冷——火旁一张沙发——一股经年不散、叫人恶心的浓重烟味——不是伴随人劳作的那种轻烟细缕，而是一层死气沉沉、又厚又重的浊雾；而这一切的中央，一个男人懒洋洋地摊在沙发上，烟斗搁在身旁桌上，一双绵软无力、仿佛没有骨头没有筋络的手里捧着一本书。好一条大汉，浑身浸透了烟雾、懒惰和一种阴郁昏沉的放浪习气，燥热却打不起精神，正读着一本已经读过五六遍的小说。看不见的访客进来时，他把惺忪的醉眼转向门口。他仿佛听见有人来，却懒得起身看看是谁——于是省了那份劳神，转而拿起烟斗，把烟灰磕在书上，装上粗劣的烟丝，再从沙发靠背上探出长胳膊去点火。他趿着拖鞋，身上裹一件油腻的旧外套，内衣又脏又乱。这就是年轻的莱德家里那具骷髅。
-
-不用说，佣人们对这位不受欢迎的客人的底细知道得一清二楚。他们偷偷拿着瓶瓶罐罐，把他要的东西一样样买回来；替他跑流通图书馆；他趁着暮色在外头逛得衣衫寒碜、形容邋遢回来时，替他开门。他们若不议论他，就不成其为佣人了。他们说，这位可怜的先生脾气顶好——开口从来和和气气——从不错害人，只害自己；至于瞧着“大夫那样拿眼瞪他——他又是一块儿长大的亲哥哥”，那光景实在叫人心里发沉，这没得说。
-
-这一切，年轻的莱德都默默咽下，从不对任何人吐露半个字。他驾着马车，风风火火地从一家病人赶到另一家，却仿佛凭直觉就知道这些人背后怎样议论他；而且无论走到哪里，那沙发，那蒙着灰尘、慢慢燃着的炉火——那支烟斗，连磕出来的一小堆烟灰都还留在桌上——那条苟延残喘、毁掉了的性命，都以它凄惨的知足煎熬着他，把他逼向绝望，这一切比眼前的实景还要分明，不，分明得多。的确，倘若一年前他就跑到格罗夫街（Grove Street）那所小房子去，对贝西·克里斯琴说他十分爱她，说为了她的爱，他总有法子养活那位快活的小妇人辛辛苦苦赡养的那几位老人，那实在是再冒失不过的事。无论从哪个角度想，这都是万万做不得的；于是可怜的年轻医生怀着心痛，掉转马头离开了格罗夫街，任凭贝西在贫困中继续操劳。如今贝西已经躲开了这一切；可谁能预先告诉这位可怜的医生：他的哥哥——一家子往日的指望，那位众人都得让他三分的聪明弗雷德（Fred）——正是凭着一身劣迹把可怜的爱德华从最初开业的诊所里挤出去、逼他到卡林福德从头再来一遍的人——竟会无精打采地重新晃了回来，压到年轻人手上，成为比一位不碍事的老岳父更沉的担子——而这副担子，再没有知恩的贝西来分担、来化苦为甜？难怪年轻医生以那样危险的速度驱车穿过新区那些壅塞的街道时，黑色的愁神坐在他的背后。他本可能在那一堆堆砖头灰浆上摔断脖子，而且很难说他会有多在乎。
-
-===Original===
-When Dr. Rider went home that night, the first sight he saw when he pulled up at his own door was his brother’s large indolent shabby figure prowling up the street. In the temper he was then in, this was not likely to soothe him. It was not a much-frequented street, but the young doctor knew instinctively that his visitor had been away in the heart of the town at the booksellers’ shops buying cheap novels, and ordering them magnificently to be sent to Dr. Rider’s; and could guess the curious questions and large answers which had followed. He sprang to the ground with a painful suppressed indignation, intensified by many mingled feelings, and waited the arrival of the maudlin wanderer. Ah me! one might have had some consolation in the burden freely undertaken for love’s sake, and by love’s self shared and lightened: but this load of disgrace and ruin which nobody could take part of﻿—which it was misery so much as to think that anybody knew of﻿—the doctor’s fraternal sentiments, blunted by absence and injury, were not strong enough to bear that weight.
-
-“So, Fred, you have been out,” said Dr. Rider, moodily, as he stood aside on his own threshold to let his brother pass in﻿—not with the courtesy of a host, but the precaution of a jailer, to see him safe before he himself entered and closed the door.
-
-“Yes, you can’t expect a man to sit in the house forever,” said the prodigal, stumbling in to his brother’s favourite sitting-room, where everything was tidy and comfortable for the brief leisure of the hardworking man. The man who did no work threw himself heavily into the doctor’s easy-chair, and rolled his bemused eyes round upon his brother’s household gods. Those bookshelves with a bust at either corner, those red curtains drawn across the window, those prints on the walls﻿—all once so pleasant to the doctor’s eyes﻿—took a certain air of squalor and wretchedness tonight which sickened him to look at. The lamp flared wildly with an untrimmed wick, or at least Dr. Rider thought so; and threw a hideous profile of the intruder upon the wall behind him. The hearth was cold, with that chill, of sentiment rather than reality, naturally belonging to a summer night. Instead of a familiar place where rest and tranquillity awaited him, that room, the only vision of home which the poor young fellow possessed, hardened into four walls, and so many chairs and tables, in the doctor’s troubled eyes.
-
-===Chinese===
-那天夜里莱德医生回家，在自家门口勒住马时，第一眼看见的，就是哥哥那高大、懒散、寒碜的身影正沿着街逡巡而来。以他当时的心境，这景象断不能让他心平气和。这条街本就行人寥寥，可年轻医生凭直觉就知道：这位客人进城到市中心的书店去了，买的是廉价小说，还大气地吩咐把书送到莱德医生府上；他也能猜得到随后招来的那些好奇的盘问与夸下海口的回答。他跳下马车，一腔压抑的怒火灼灼作痛，又有种种心绪交缠，愈发难忍，便站在那儿等那位醉意昏昏、自怨自艾的游荡者到来。唉！倘若那副担子是看在爱的份上甘愿挑起的，又有爱亲手来分担、来减轻，人或许还能从中得些安慰；可眼下这副耻辱与破败的重负，无人能替他分担一角——哪怕仅仅想到有人知道，便已苦不堪言——而这位医生的手足之情，久经离散与亏欠，早已磨钝，担不起这样的分量。
-
-“这么说，弗雷德，你出门了。”莱德医生闷闷地说，一边侧身在自家门槛上让哥哥进屋——那不是主人的客套，倒是狱卒的戒备：要先看着他安稳进去，自己才进门关门。
-
-“是啊，你总不能指望一个人成天枯坐在屋里。”浪子答道，跌跌撞撞进了弟弟那间心爱的起居室——为了这位苦干人难得的片刻闲暇，屋里的一切都收拾得整洁舒适。这个什么活也不干的人，一屁股沉沉陷进医生的安乐椅，昏花的醉眼滴溜溜转着，打量弟弟满屋的心爱陈设。那些书架，两端各立一尊胸像；那些红窗帘，拢在窗前；墙上那些版画——件件从前在医生眼里何等悦目——今晚却透出一股寒酸凄凉的气息，看得他心里发呕。灯芯没剪，灯焰乱蹿，至少莱德医生是这么觉得；灯光把闯入者一副狰狞的侧影投在他身后的墙上。炉膛是冷的——那是夏夜天然带有的寒意，与其说是真冷，不如说是心里觉出的冷。这间屋子，原是这可怜小伙子唯一可称作“家”的图景，原该是安歇与宁静等着他的熟悉去处，此刻在医生烦乱的眼中，却硬化成四面墙壁，外加几件桌椅。
-
-===Original===
-But it bore a different aspect in the eyes of his maudlin brother. Looking round with those bewildered orbs, all this appeared luxury to the wanderer. Mentally he appraised the prints over the mantelshelf, and reckoned how much of *his* luxuries might be purchased out of them. That was all so much money wasted by the Croesus before him. What a mint of money the fellow must be making; and grudged a little comfort to his brother, his elder brother, the cleverest of the family! The dull exasperation of selfishness woke in the mind of the self-ruined man!
-
-“You’re snug enough here,” he exclaimed, “though you shut me in upstairs to burrow out of sight. By Jove! as if I were not good enough to face your Carlingford patients. I’ve had a better practice in my day than ever you’ll see, my fine fellow, with your beggarly M.R.C.S. And you’d have me shut myself up in my garret into the bargain! You’re ashamed of me, forsooth! You can go spending money on that rubbish there, and can’t pay a tailor’s bill for your elder brother; and as for introducing me in this wretched hole of a place, and letting me pick up a little money for myself﻿—I, a man with twice the experience in the profession that you have﻿—”
-
-“Fred, stop that,” cried the doctor﻿—“I’ve had about enough. Look here﻿—I can’t deny you shelter and what you call necessaries, because you’re my brother; but I won’t submit to be ruined a second time by any man. If I am ever to do any good in this world﻿—and whether I do any good or not,” he added fiercely, “I’ll not have my good name tarnished and my work interfered with *again*. I don’t care two straws for my life. It’s hard enough﻿—as hard as a treadmill, and never a drop of consolation in the cup; though I might have had that if I had been anything but a fool. But look here, I do care for my practice﻿—I won’t have you put your confounded spoke in my wheel again. Keep on in your own way; smoke and drink and dream if you will; but I’ll stand no interference with my work﻿—and that I tell you once for all.”
-
-===Chinese===
-可在他那醉意昏昏的哥哥眼里，这屋子却全然是另一副面目。这位游荡者睁着一双迷离醉眼四下一扫，只觉得处处是奢华。他心里悄悄给壁炉架上方的那些版画估了价，盘算着从这里头能变卖出多少*他自己的*享受来。在他看来，这统统是眼前那位克罗伊斯（Croesus）老爷白白糟蹋掉的钱。这家伙不知挣着多大的金山；竟连一点舒坦都舍不得分给亲兄弟——给他哥哥，给全家最聪明的这一个！自私自利的郁郁怒火，在这个自毁前程的人心里醒了过来！
-
-“你这屋子够舒服的啊，”他嚷道，“倒把我关在楼上，像土拨鼠似的藏着不见人。老天爷！倒像我不配见你卡林福德的病人似的。想当年我行的医，比你这辈子能见着的都大，我的好老弟，凭你那寒碜的 M.R.C.S.。你还得寸进尺，要我把自己锁进阁楼里去！你还嫌我丢人现眼呢，真是岂有此理！你有钱去添那边那堆破烂，却付不出你亲哥哥的裁缝账；至于在这个寒碜得可怜的地方替我引荐引荐，让我自己捞几个钱花——凭我在这一行里的经验比你多一倍——”
-
-“弗雷德，住口，”医生喝道，“我受够了。你听着——我不能不给你个安身之处，不能不供你那些所谓的必需品，因为你是我的兄弟；但我绝不会再让任何人把我毁第二回。倘若我这辈子还能干出点名堂——且不论干不干得成名堂，”他狠狠地补上一句，“我决不容我的名声*再*遭玷污、我的营生*再*受搅扰。我这条命，我压根儿不在乎。这日子已经够苦了——苦得像踩苦役的踏车，杯子里永远滴酒不沾，一滴安慰也没有；其实当初只要我不是个傻瓜，这本是可以有的。可是你听着，我的诊务我是真的在乎——我决不容你那根该死的搅棍再一次插进我的车轮。你走你的路；想抽烟、喝酒、做梦，随你的便；可我的营生，谁也别想插手——这话我只说这一回，说定了。”
-
-===Original===
-This speech was uttered with great vehemence, the speaker walking up and down the room all the while. The bitterness of ingratitude and malice had entered into the young man’s soul. All the wrongs which the clever elder brother, to whose claims everybody else was subordinated, had done to his family, rose upon the recollection of the younger; all the still bitterer sting of that injury which had been personal to himself; all the burden and peril of this present undesired visit, the discontent, the threats, the evident power of doing evil, woke the temper and spirit of the young doctor. It was not Fred’s fault that his brother had made that mistake in life which he repented so bitterly. Bessie Christian’s bridal veil, and white ribbons; her joyful face untouched with any pensive reminiscences; and the dead dullness of that house, into which foot of woman never entered, were not of Fred’s doing; but passion is not reasonable. The doctor gave Fred credit unconsciously for the whole. He walked up and down the room with a whole world of passionate mortified feeling﻿—vexation, almost despair, throbbing within him. He seemed to have made a vast sacrifice for the sake of this brother who scorned him to his face.
-
-“You’re hot,” said the disreputable figure in Dr. Rider’s easy-chair, “much hotter than there’s any occasion for. Do I envy you your beggarly patients, do you suppose? But, Ned, you never were cut out for the profession﻿—a good shopkeeping business would have been a deal better for you. Hang it! you haven’t the notions of a gentleman. You think bread and water is all you’re bound to furnish your brother when he is under a cloud. As for society, I never see a soul﻿—not even yourself, though you’re no great company. Look here﻿—I am not unreasonable; order in some supper﻿—there’s a good fellow﻿—and let’s have a comfortable evening together. You’re not the man you used to be, Ned. You used to be a fellow of spirit; somebody’s jilted you, or something﻿—I don’t want to pry into your secrets; but let’s have a little comfort for once in a way, and you shall have the whole business about the old colony, and how I came to leave it﻿—the truth, and nothing but the truth.”
-
-It was some time before the victim yielded; at last, half to escape the painful ferment of his own thoughts, and half with a natural yearning for some sympathy and companionship, however uncongenial, he fell out of his heat and passion into a more complacent mood. He sat down, watching with a gulp of hardly-restrained disgust that lolling figure in the chair, every gesture of which was the more distasteful for being so familiar, and recalling a hundred preliminary scenes all tending towards this total wreck and shame. Then his mind softened with fraternal instincts﻿—strange interlacement of loathing and affection. He was tired, hungry, chilled to his heart. The spell of material comfort, even in such company, came upon the young man. They supped together, not much to the advantage of Dr. Rider’s head, stomach, or temper, on the following morning. The elder told his story of inevitable failure, and strange unexplainable fatality. The younger dropped forth expressions of disappointment and trouble which partly eased his own mind. Thus they spent together the unlovely evening; and perhaps a few such nights would have done as much harm to the young doctor’s practice as had he introduced his disreputable brother without more ado into the particular little world of Carlingford.
-
-===Chinese===
-这一席话说得声色俱厉，说话的人同时在屋里踱来踱去。忘恩负义与恶毒刻薄酿成的苦味，已经渗进这年轻人的灵魂。那位聪明的哥哥——家中人人都得让着他的要求——对全家造下的种种亏欠，一齐涌上弟弟的记忆；加之那桩专门落在他自己头上的伤害，刺痛更是锥心；再添上眼前这场不速而至的造访带来的一切重负与凶险——那不满，那威胁，那明摆着作恶的能量——年轻医生的火气与意气全给激发起来了。爱德华铸下那桩令他痛悔不已的人生错着，本不是弗雷德的过错。贝西·克里斯琴的新娘头纱和白缎带；她那喜气洋洋、不见一丝怅惘追忆的脸；还有那所从没有女人的脚踏进去过的、死气沉沉的房子——这些都不是弗雷德干出来的；可是激情从不讲理。医生不知不觉把这一切全记在了弗雷德账上。他在屋里踱来踱去，胸中翻腾着满怀屈辱愤懑的激情——懊恼，近乎绝望，在心头突突地跳。他仿佛是为了眼前这个当面羞辱他的哥哥，作出了一场天大的牺牲。
-
-“你火气真大，”莱德医生安乐椅上那个不成体统的身影说道，“大得全无必要。你以为我眼红你那几个寒碜病人吗？可是，内德（Ned），你天生就不是吃这行饭的材料——你要是去做点像样的买卖，管保比现在强得多。真见鬼！你连个绅士的见识都没有。你以为兄弟倒了霉，你给他口面包白水，就算尽了本分。至于社交，我连一个人影也见不着——连你也见不着，虽说你这人也算不得什么好伴儿。听我说——我不是不讲理的人；叫人开一顿晚饭来——这才是好兄弟——咱们舒舒服服过一个晚上。内德，你已经不是从前的你了。你从前是个有血性的汉子；保不齐是让哪位姑娘甩了，还是出了什么事——我不想探你的隐私；不过咱们也该偶尔痛快一回，我把那块老殖民地的全部经过讲给你听，讲我是怎么离开的——句句是真，绝无虚言。”
-
-那位“受害者”过了一阵才让步；末了，一半为了躲开自己思绪里那番叫人痛苦的翻搅，一半出于对几分同情与陪伴的天生渴望——哪怕这陪伴如何格格不入——他从火气与激愤里退了下来，心境转入较为平和。他坐下来，喉头一阵哽噎，强压着几乎按捺不住的厌恶，望着椅子上那个懒洋洋的身影——那身影的每一个姿势都因太过熟悉而愈发惹人嫌恶；又回想此前上百幕先前的光景——幕幕都通向这彻底的沉沦与羞辱。随后他的心软了下来，涌起手足的天性——厌恶与亲情竟这样奇异地交织。他累了，饿了，寒意浸到了心底。物质舒适的魔力降临到这年轻人身上，哪怕身边是这样一位侣伴。两人一起吃了顿晚饭——只是到了第二天早晨，这顿饭对莱德医生的头脑、肠胃和脾气都没什么好处。做哥哥的讲了他那注定失败的故事，还有那离奇得无从解释的厄运。做弟弟的吐出几句失望与烦恼的言语，多少宽解了自己的心。这个不讨人喜欢的夜晚，就这样一起打发过去；而这样的夜晚再多几回，对年轻医生诊务的损害，恐怕不亚于他毫不迟疑地把那位声名狼藉的哥哥径直引进卡林福德那个独特的小天地。
-
-### II / 二
-
-===Original===
-
-Next morning Dr. Rider rose mightily vexed with himself, as was to be supposed. He was half an hour late for breakfast: he had a headache, his hand shook, and his temper was “awful.” Before he was dressed, ominous knocks came to the door; and all feverish and troubled as he was, you may imagine that the prospect of the day’s work before him did not improve his feelings, and that self-reproach, direst of tormentors, did not mend the matter. Two ladies were waiting for him, he was told when he went downstairs﻿—not to say sundry notes and messages in the ordinary way of business﻿—two ladies who had brought two boxes with them, and asked leave to put them in the hall till they could see Dr. Rider. The sight of this luggage in his little hall startled the doctor. Patients do not generally carry such things about with them. What did it mean? What could two ladies want with him? The young man felt his face burn with painful anticipations, a little shame, and much impatience. Probably the sister who adored Fred, and never could learn to believe that he was not unfortunate and a victim. This would be a climax to the occupation of his house.
-
-As the poor doctor gloomily approached the door of the room in which he had spent last evening, he heard a little rustle and commotion not quite consistent with his expectations﻿—a hum of voices and soft stir such as youthful womankind only makes. Then a voice entirely strange to him uttered an exclamation. Involuntarily he started and changed his aspect. He did not know the voice, but it was young, sweet, peculiar. The cloud lightened a little upon the doctor’s face. Notwithstanding Bessie Christian, he was still young enough to feel a little flutter of curiosity when he heard such a voice sounding out of his room. Hark! what did she say? It was a profoundly prosaic speech.
-
-“What an intolerable smell of smoke! I shouldn’t wonder a bit﻿—indeed, I rather think he must be, or he wouldn’t live in a place like this﻿—if he were exactly such another as Fred.”
-
-===Chinese===
-
-第二天早晨，莱德医生（Dr. Rider）一觉醒来，果然不出所料，正狠狠地生着自己的气。他吃早饭迟了半个钟头：头疼，手发抖，脾气“糟透了”。还没穿戴停当，门上便传来几声不祥的敲击；他本就发着热、心烦意乱，可以想见，摆在眼前的一整天活计只会叫他心绪更坏，而自我责备——折磨人最凶的那一个——更让事情雪上加霜。他下楼时被告知，有两位太太在等他——且不说照常送来的那些字条与口信——两位太太还随身带着两口箱子，请求把箱子暂放门厅，等见到莱德医生再说。小小的门厅里赫然摆着这堆行李，医生吃了一惊。病人出门一般不会随身带这种东西。这是什么意思？两位太太找他能有什么事？年轻人只觉得脸上发烧，怀着痛苦的预感，几分羞惭，更多的是不耐烦。多半是那位把弗雷德（Fred）疼在心尖上的妹妹——她永远学不会相信弗雷德不是个倒霉的受害者。若是如此，倒给他这所房子被“占领”一事添上了一个登峰造极的收场。
-
-可怜的医生阴沉着脸，朝昨晚待过的那间屋子门口走去，听见里面一阵窸窣与骚动，和他预想的不太相符——一片低语声、轻柔的响动，唯有年轻女子才会弄出这种动静。接着，一个他全然陌生的声音惊呼了一声。他不由自主地一怔，神色顿时变了。那声音他不认识，却年轻、甜润、独特。医生脸上的阴云稍稍散开了些。撇开贝西·克里斯琴（Bessie Christian）不谈，他毕竟还年轻，听见这样一个声音从自己屋里传出来，心头仍不免掠过一丝好奇的悸动。听！她在说什么？说的却是一句再平淡不过的大白话。
-
-“这烟味儿真叫人受不了！要是他跟弗雷德是一个模子倒出来的，我才一点儿也不奇怪——说真的，我倒觉得他准是那路人，不然怎么会住在这么个地方。”
-
-===Original===
-
-“Poor Fred!” said a plaintive voice, “if we only can learn where he is. Hush, there is a footstep! Ah, it is not my poor fellow’s footstep! Nettie, hark!”
-
-“No, indeed! twenty thousand times sharper, and more like a man,” said the other, in hurried breathless accents. “Hark! here he is.”
-
-The entire bewilderment, the amaze, apprehension, confusion with which Dr. Rider entered the room from which this scrap of conversation reached him, is indescribable. A dreadful sense that something was about to happen seized the young man’s mind with an indescribable curiosity. He paused an instant to recover himself, and then went boldly and silently into the room which had become mysterious through its new inmates. They both turned round upon him as he entered. Two young women: one who had been sitting at the table, looking faded, plaintive, and anxious, rose up suddenly, and, clasping her hands, as if in entreaty, fixed two bright but sunken eyes upon his face. The other, a younger, lighter figure, all action and haste, interposed between him and her companion. She put up one hand in warning to the petitioner behind her, and one to call the attention of the bewildered stranger before. Evidently the one thing which alarmed this young lady was that somebody would speak before her, and the conduct of the *situation* be taken out of her hands. She was little, very slight, very pretty, but her prettiness was peculiar. The young doctor, accustomed to the fair Saxon version of beauty given by Bessie Christian, did not at the first glance believe that the wonderful little person before him possessed any; for she was not only slender, but *thin*, dark, eager, impetuous, with blazing black eyes and red lips, and nothing else notable about her. So he thought, gazing fascinated, yet not altogether attracted﻿—scarcely sure that he was not repelled﻿—unable, however, to withdraw his eyes from that hurried, eager little figure. Nothing in the least like her had ever yet appeared before Dr. Rider’s eyes.
-
-===Chinese===
-
-“可怜的弗雷德！”一个哀伤的声音说，“要是能打听出他在哪儿就好了。嘘，有脚步声！唉，不是我那可怜人的脚步声！妮蒂（Nettie），你听！”
-
-“才不是呢！尖了两万倍，倒更像是个男人，”另一个急急匆匆、气都喘不上来地说，“听！他来了。”
-
-莱德医生迈进那间传出这番对话的屋子时，心里那份茫无头绪的惊愕、疑惧与慌乱，简直无法形容。一种大祸将临的可怕预感攫住了年轻人的心，同时裹挟着一股说不清的好奇。他停了一瞬，定一定神，随即放轻脚步、鼓起胆子，走进那间因新住户而变得神秘莫测的屋子。他一进门，两人同时转过身来。是两个年轻女人：一个方才坐在桌旁，模样憔悴、哀伤、满面愁容，这时霍地站起身，双手合在胸前，像在哀告，一双明亮却深陷的眼睛直直盯着他的脸。另一个身形更年轻、更轻快，浑身上下都是动作与急切，抢身挡在她同伴和来客之间。她一手举起，警告身后的哀告者，一手抬起，唤住眼前这个不知所措的陌生人。显然，这位小姐唯一害怕的，就是让别人抢在她前头开口，把*局面*的主导权从她手里夺走。她个子小，十分纤瘦，非常好看，可她的好看有点特别。年轻医生看惯了贝西·克里斯琴那种白皙的撒克逊式美人，乍一看竟不信眼前这个了不起的小人儿有什么姿色；因为她不但苗条，简直是*瘦*，肤色黑，性子急，风风火火，一双黑眼睛灼灼发光，两片嘴唇红艳，此外再没什么可称道之处。他心里这样想着，目光却看得入了迷——虽说算不上全然倾心，甚至几乎说不准自己不是心生排斥——却怎么也挪不开眼，离不开那副风风火火、急切热切的小身形。莱德医生活到如今，眼前还从没出现过哪怕一星半点儿像她的人。
-
-===Original===
-
-“We want to inquire about your brother,” said the little stranger; “we know this was to be his address, and we want to know whether he is living here. His letters were to be sent to your care; but my sister has not heard from him now for a year.”
-
-“Never mind that!﻿—never mind telling that, Nettie,” cried the other behind her. “Oh, sir! only tell me where my poor Fred is?”
-
-“So she began to fear he was ill,” resumed the younger of the two, undauntedly; “though Susan will do nothing but praise him, he has behaved to her very shamefully. Do you happen to know, sir, where he is?”
-
-===Chinese===
-
-“我们是来打听您哥哥的，”小个子的陌生人说，“我们知道这里本该是他的通信地址，想知道他是不是就住在这儿。他的信本该寄给您转交；可我姐姐到如今已经一年没收到他的音信了。”
-
-“别管那个！——妮蒂，别往下说了，”她身后那人喊道，“哦，先生！只求您告诉我，我可怜的弗雷德在哪儿？”
-
-“所以她开始担心他病了，”两人中年轻的那位毫不气馁地接着说，“尽管苏珊（Susan）开口只会夸他，他对她可是行为无耻到了极点。先生，您可巧知道他在哪儿吗？”
-
-===Original===
-
-“Did you say Fred﻿—my brother Fred?” cried the poor young doctor in utter dismay; “and may I ask who it is that expresses so much interest in him?”
-
-There was a momentary pause; the two women exchanged looks. “I told you so,” cried the eager little spokeswoman. “He never has let his friends know; he was afraid of that. I told you how it was. This,” she continued, with a little tragic air, stretching out her arm to her sister, and facing the doctor﻿—“this is Mrs. Frederick Rider, or rather Mrs. Rider, I should say, as he is the eldest of the family! Now will you please to tell us where he is?”
-
-The doctor made no immediate answer. He gazed past the speaker to the faded woman behind, and exclaimed, with a kind of groan, “Fred’s wife!”
-
-===Chinese===
-
-“你说的是弗雷德——我哥哥弗雷德？”可怜的年轻医生惊慌失色地嚷道，“可否请问，如此殷切关怀他的是哪一位？”
-
-一时间静了一瞬；两个女人交换了一下眼色。“我早说过吧，”这位心急的小发言人嚷道，“他从来不肯让朋友们知道；他怕的就是这个。我说过会是这么个局面。这一位，”她接着说，带上几分小小的悲剧腔，一面朝她姐姐伸出胳膊，一面迎着医生，“这一位是弗雷德里克·莱德太太（Mrs. Frederick Rider）——哦不，该直接说莱德太太才对，因为他是家里的长子！好了，现在请您告诉我们，他在哪儿？”
-
-医生没有立刻答话。他的目光越过说话的人，落在后面那个憔悴的女人身上，呻吟似的惊呼出声：“弗雷德的妻子！”
-
-===Original===
-
-“Yes, Fred’s wife,” cried the poor creature, rushing forward to him; “and oh! where is he? I’ve come thousands of miles to hear. Is he ill? has anything happened to him? Where is Fred?”
-
-“Susan, you are not able to manage this; leave it to me,” said her sister, drawing her back peremptorily. “Dr. Rider, please to answer us. We know you well enough, though you don’t seem ever to have heard of us. It was you that my brother-in-law gave up his business to before he came out to the colony. Oh, we know all about it! To keep him separate from his wife cannot do you any benefit, Dr. Edward. Yes, I know your name, and all about it; and I don’t mean indeed to suffer my sister to be injured and kept from her husband. I have come all this way with her to take care of her. I mean to stay with her to take care of her. I have not parted with my money, though she gave all hers away; and I mean to see her have her rights.”
-
-“Oh, Nettie, Nettie, how you talk!” cried the unfortunate wife. “You keep him from answering me. All this time I cannot hear﻿—where is Fred?”
-
-===Chinese===
-
-“是啊，弗雷德的妻子，”那可怜的人儿抢身上前，嚷道，“哦！他在哪儿？我千里迢迢赶来，就为听这一句。他病了吗？出什么事了吗？弗雷德到底在哪儿？”
-
-“苏珊，这事你摆布不了；交给我，”她姐姐不由分说地把她拉了回去。“莱德医生，请您回话。我们对您的底细清楚得很，虽然您好像从没听说过我们。我姐夫动身去殖民地之前，把诊所让给的正是您。哦，这里头的前后经过我们全知道！让他跟妻子分开，对您可没有半点好处，爱德华医生（Dr. Edward）。对，我知道您的名字，里里外外都知道；我实不能坐视我姐姐受委屈，被人拦着见不着自己的丈夫。我陪她大老远一路赶来，就是为了照应她。我还要留下来照应她。我自己的钱一个子儿也没撒手，她倒是把自己的全给了人；我非要看着她讨回她应得的权益不可。”
-
-“哦，妮蒂，妮蒂，瞧你说的是什么话！”不幸的妻子嚷道，“你拦着人家回我的话。这么半天了，我还听不着一句话——弗雷德到底在哪儿？”
-
-===Original===
-
-“Be seated, please,” said the doctor, with dreadful civility, “and compose yourselves. Fred is well enough; as well as he ever is. I don’t know,” added poor Rider, with irrestrainable bitterness, “whether he is quite presentable to ladies; but I presume, madam, if you’re his wife, you’re acquainted with his habits. Excuse me for being quite unprepared for such a visit. I have not much leisure for anything out of my profession. I can scarcely spare these minutes, that is the truth; but if you will favour me with a few particulars, I will have the news conveyed to my brother. I﻿—I beg your pardon. When a man finds he has new relations he never dreamed of, it naturally embarrasses him at the moment. May I ask if you ladies have come from Australia alone?”
-
-“Oh, not alone; the children are at the hotel. Nettie said it was no use coming unless we all came,” said his new sister-in-law, with a half-sob.
-
-“The children!” Dr. Rider’s gasp of dismay was silent, and made no sound. He stood staring blankly at those wonderful invaders of his bachelor house, marvelling what was to be done with them in the first place. Was he to bring Fred down all slovenly and half-awakened? was he to leave them in possession of his private sanctuary? The precious morning moments were passing while he pondered, and his little groom fidgeted outside with a message for the doctor. While he stood irresolute, the indefatigable Nettie once more darted forward.
-
-===Chinese===
-
-“请坐，”医生说，客气得可怕，“二位请定一定神。弗雷德很好；跟往常一样的好。我不知道，”可怜的莱德禁不住辛酸地补上一句，“他这副样子见得了见不得太太们；不过夫人，我想，您既是他的妻子，对他的习惯总该是知道的。请恕我全无准备，接待这样的来访。分外之事，我没有多少闲工夫。说句实话，眼下这几分钟我都难得匀出来；不过您若肯把详情见告，我会把消息转给我哥哥。我——我请您原谅。一个人忽然发现自己多出一门做梦也想不到的亲戚，当场难免有些狼狈。冒昧问一句，两位太太是从澳大利亚独自来的吗？”
-
-“哦，不是一个人；孩子们在旅店里。妮蒂说，要是不全家一起来，来了也没用，”他的新嫂子带着半声呜咽说。
-
-“孩子们！”莱德医生倒抽一口冷气，却只在心里，没敢出声。他直勾勾地望着这伙闯进他单身汉巢穴的了不起的不速之客，心里直犯难，第一步究竟该怎么安置他们。难道要他让弗雷德衣冠不整、睡眼惺忪地下楼来见客？还是任凭他们占住他的私人净地不放？宝贵的上午时光在他踌躇之间流逝，小马夫还在外头等着向医生传话，急得直打转。他正拿不定主意，不知疲倦的妮蒂又一次抢步上前。
-
-===Original===
-
-“Give me Fred’s address, please,” said this managing woman. “I’ll see him, and prepare him for meeting Susan. He can say what he pleases to me; *I* don’t mind it in the very least; but Susan of course must be taken care of. Now, look here, Dr. Edward; Susan is your sister-in-law, and I am her sister. We don’t want to occupy your time. I can manage everything; but it is quite necessary in the first place that you should confide in me.”
-
-“Confide!” cried the bewildered man. “Fred is not under my authority. He is here in my house much against my will. He is in bed, and not fit to be awakened; and I am obliged to tell you simply, ladies,” said the unfortunate doctor, “that my house has no accommodation for a family. If you will go back to the hotel where you left the children”﻿—and here the speaker gave another gasp of horror﻿—“I’ll have him roused and sent to you. It is the only thing I can do.”
-
-“Susan can go,” said the prompt Nettie; “I’ll stay here until Fred is ready, and take him to see them. It is necessary he should be prepared, you know. Don’t talk nonsense, Susan﻿—I shall stay here, and Dr. Rider, of course, will call a cab for you.”
-
-===Chinese===
-
-“请把弗雷德的住处给我，”这位好管事的女人说，“我去看他，先给他打个底，让他好见苏珊。他爱对我说什么随他去；*我*压根儿不往心里去；可苏珊当然得有人护着。好，您听我说，爱德华医生；苏珊是您的嫂子，我是她的妹妹。我们不想占用您的时间。一切都能由我来安排；只是头一桩，您得对我推心置腹，这最要紧。”
-
-“推心置腹！”这人已被搅得晕头转向，叫了起来，“弗雷德又不归我管。他住在我家里，大大违背我的本意。他在床上睡着，这会儿不适宜叫醒；二位太太，我只好直话直说，”倒霉的医生说，“我这房子安置不下一家人。请二位回你们搁下孩子的那家旅店去”——说到这里，说话人又恐怖地倒抽了一口气——“我叫人把他唤醒，送去见你们。我只有这个办法。”
-
-“苏珊可以先去，”干脆利落的妮蒂说，“我就在这儿等弗雷德收拾停当，再带他去看他们。你知道，总得先让他有个准备。苏珊，别说傻话——我要留下，莱德医生自然会叫辆马车送您。”
-
-===Original===
-
-“But Nettie, Nettie dear, it isn’t proper. I can’t leave you all by yourself in a strange house,” remonstrated her sister.
-
-“Don’t talk such stuff; I am perfectly well able to take care of myself; I am not a London young lady,” said the courageous Nettie. “It is perfectly unnecessary to say another word to me﻿—I know my duty﻿—I shall stay here.”
-
-With which speech she seated herself resolutely in that same easy-chair which Fred had lolled in last night, took off her bonnet, for hats were not in these days, and shed off from her face, with two tiny hands, exquisite in shape if a little brown in colour, the great braids of dark-brown silky hair which encumbered her little head. The gesture mollified Dr. Rider in the most unaccountable way in spite of himself. The intolerable idea of leaving these two in his house became less intolerable, he could not tell how. And the little groom outside fairly knocked at the door in that softening moment with a message which could be delayed no longer. The doctor put his head out to receive the call, and looked in again perplexed and uncertain. Nettie had quite established herself in the easy-chair. She sat there looking with her bright eyes into the vacant air before her, in a pretty attitude of determination and readiness, beating her little foot on the carpet. Something whimsical, odd, and embarrassing about her position made it all the more piquant to the troubled eyes which, in spite of all their worldly wisdom, were still the eyes of a young man. He could not tell in the world what to say to her. To order that creature out of his house was simply impossible; to remain there was equally so; to leave them in possession of the field﻿—what could the unfortunate young doctor do? One thing was certain, the impatient patient could no longer be neglected; and after a few minutes longer of bewildered uncertainty, Dr. Rider went off in the wildest confusion of mind, leaving his brother’s unknown family triumphant in his invaded house.
-
-===Chinese===
-
-“可是妮蒂，妮蒂好妹妹，这不合规矩。我不能把你一个人撇在生人家里，”她姐姐规劝道。
-
-“别说这种话；我完全照看得住自己；我又不是伦敦娇小姐，”胆大的妮蒂说，“再跟我说一个字都是多余的——我知道自己的本分——我就留在这儿。”
-
-说罢，她断然在那把安乐椅里坐下——正是弗雷德昨晚歪着躺过的那把——摘下软帽（那个年头还不兴戴帽子），用两只小手——模样精巧，只是颜色略带棕色——把她小小的脑袋给缠累得慌的那些深褐色丝一般的大辫子，从脸上拢开。这个姿态竟莫名其妙地叫莱德医生心软了，连他自己都作不得主。把这两个人留在自己家里的念头，本叫人无法忍受，如今不知怎的，竟不那么忍不得了。门外的小马夫偏偏挑中这个人心转软的当口敲门，送来一件再耽搁不得的口信。医生探出头去应了这桩传唤，又回头往屋里看，一脸困惑，拿不定主意。妮蒂已在安乐椅里安营扎寨。她坐在那儿，一双亮眼睛望着眼前的空茫处，摆出一副又坚决、又蓄势待发的好看姿态，小脚在地毯上一下一下地点。她这副坐姿透着几分随心、古怪和发窘的味道，在那双烦乱的眼睛看来反倒愈发惹眼——那双眼睛尽管颇有几分处世老练，骨子里仍是一双年轻人的眼睛。他完全想不出该对她说什么。要把那个小东西请出自己的家门，根本不可能；自己就这么待在这儿，同样不可能；撒手让他们占住阵地——这倒霉的年轻医生还能怎么办？有一点是确定的：那位等得不耐烦的病人再不能撂着不管了；又胡乱踌躇了几分钟，莱德医生便在一塌糊涂的思绪里走掉了，任他哥哥那门素不相识的亲眷，在他失守的宅子里高奏凯歌。
-
-===Original===
-
-To describe the feelings with which the unfortunate doctor went fasting about his day’s work﻿—the manner in which that scene returned to him after every visit he made﻿—the continual succession in which wrath, dismay, alarm, bitter disgust with the falsehood of the brother who, no further gone than last night, had pretended to confide in him, but never breathed a syllable of this biggest unconcealable secret, swept through the mind of the victim; all culminating, however, in the softening of that moment, in the tiny figure, indomitable elf or fairy, shedding back with dainty fingers those soft abundant locks﻿—would be impossible. The young man got through his work somehow, in a maze of confusion and excitement﻿—angry excitement, indignant confusion, determination to yield nothing further, but to defend himself and his house once for all from the inroads of what he angrily pronounced in his own mind “another man’s family”﻿—yet, withal, of curiosity and interest which gave zest greater than usual to the idea of going home. When he was able at last to turn his horse’s head towards his own dwelling, it was with feelings very different from the usual unexpecting blank of sullen displeasure. What he should find there, was a curious, exciting, alarming question; perhaps an entire nursery with Nettie in charge; perhaps a recusant husband with Nettie mounting guard over him; perhaps a thrilling scene of family explanation and reconciliation. The day had been a specially long and hard one. He had been obliged to snatch a hurried lunch at one of his patients’ houses, and to postpone his hard-earned dinner to the most fashionable of hours. It was indeed quite evening, almost twilight, when he made his way home at last. As he neared the scene of action, the tired man condoled with himself over the untimely excitement that awaited him. He said to himself with pathetic self-pity that it was hard indeed for a man who had earned a little repose to go in upon all the troubles of another man’s family. He had denied himself﻿—he had not undertaken upon his own shoulders that pleasing burden; and now what was he to be saddled with?﻿—the burden without the consolation﻿—the responsibility without the companionship. All this Dr. Rider represented to himself very pathetically as he wended his homeward way. Yet it is astonishing, notwithstanding, with what alacrity he hastened upon that path, and how much the curiosity, the excitement, the dramatic stir and commotion made in his monotonous life by this entirely new unexpected incident, occupied his mind. With expectations highly roused, he drew up once more before his own house. It was surprising to him to see how exactly it looked like itself. The blinds half-drawn down in the genteelest calm as they always were﻿—no faces peeping at the windows﻿—no marks of an arrival on the pavement, or in the composed countenance of Mary, who stood holding the door open for him. He went in with a little thrill of curiosity; the house was very quiet﻿—dead-quiet in comparison with the commotion of his thoughts; so was the sitting-room where he had left Nettie resolutely planted in the easy-chair; there was nobody there now; the boxes were out of the hall, not a sound was to be heard in the house. He turned rather blankly upon Mary, who was going away quite composedly, as if there was nothing which she wanted to tell or he to hear.
-
-===Chinese===
-
-要描述那倒霉的医生空着肚子在外奔波一整天的种种心境——他每看完一家病，那一幕便在心头重演一回——受害人的脑子里，怎样轮番翻涌着怒火、惊愕、恐慌，和对那哥哥的虚伪的切齿厌恶：那人迟至昨晚还装出推心置腹的样子，对这桩最了不得、再怎么也瞒不住的秘密却一个字儿都没露；而这一切翻腾到顶点，偏偏又总化成那一刻的心软，化成那个小小的身影——那不肯屈服的小精灵——用纤纤十指拢开的柔软浓密的长发——要描述这些是不可能的。年轻人总算把一天的活儿对付了下来，头脑里一团乱麻，又乱又亢奋——带着怒气的亢奋，愤懑的乱麻，还有一狠心：决计不再退让半步，要一劳永逸地保卫自己、保卫自己的房子，挡住他气冲冲在心里咒作“别人家的一家人”的那伙人的入侵——然而与此同时，又有几分好奇与兴味，使“回家”这个念头比往常添了几分滋味。待他终于能拨转马头朝自己的住处走时，心境已全然不同于往常那种郁郁不乐、不抱指望的一片空白。到家会看见什么，是个又诱人、又揪心、又骇人的问题：也许满屋子已成了育儿室，由妮蒂当家照管；也许那个不肯就范的哥哥正被妮蒂站岗看守着；也许一场全家剖白心迹、言归于好的动人场面正在上演。这一天过得格外长、格外累。他不得不在一家病人家匆匆扒了几口午饭，把辛苦挣来的晚饭一直推迟到最时髦的钟点。待到他终于往家走时，天当真已是傍晚，几乎暮色四合了。临近那出戏的舞台，疲惫的人先自怜起来，怜悯自己就要迎来这场不合时宜的风波。他带着几分可怜巴巴的自怨自艾对自己说：一个好不容易挣得片刻安宁的人，却要一头扎进别人家的层层烦恼，这实在也太苦了。他原本是拒而不受的——那份美差他可没往自己肩上揽；如今倒好，叫他驮上的是什么？——是有负担没有安慰，有责任没有伴侣。莱德医生一路往家挪，一路凄凄惨惨地把这一套在心里演说了一遍。可是怪得很，他偏偏又走得那样起劲；那份好奇、那份兴奋、这桩全然出乎意外的新鲜事在他单调生活里搅起的戏剧性风波，占了他多少心神。他满心雀跃着期待，再一次在自己门前勒住了马。说来奇怪，那房子看上去竟分毫不差还是原样。百叶窗拉下一半，一如往常，体面又安静——窗后没有探头张望的脸——人行道上没有来客的痕迹，玛丽（Mary）的脸色也泰然自若，她正敞着门候他。他怀着一点好奇的悸动走了进去；屋里静悄悄的——比起他心头的翻江倒海，简直是死一般的静；那间他留下妮蒂在安乐椅里稳坐的起居室也是一样；这会儿里面空无一人；箱子已搬出门厅，屋里听不见一点声音。他有些发怔地朝玛丽转过身去，玛丽却正若无其事地要走开，仿佛她没什么要禀报，他也没什么可听的。
-
-===Original===
-
-“Where is my brother and the ladies?” said the amazed doctor.
-
-“They all went off to the ’otel, sir, as soon as Mr. Rider came downstairs,” said Mary, complacently. “I assured Miss as it was the best thing she could do, sir, for that I was ’most sure you’d never have the children here﻿—as to be sure there wasn’t no room neither,” said the doctor’s factotum. “As soon as Mr. Frederick came down, she called a cab, did Miss, and took ’em both away.”
-
-“Oh! so they’re gone, are they?” said the doctor.
-
-“Hours and hours ago,” answered Mary; “dinner’ll be up in two minutes. But I wouldn’t say much for the potatoes, sir. When a gentleman’s irreg’lar, it’s hard laws on the poor servants﻿—nothink will keep, going on for two hours, and not take no harm; but all’s quiet and comfortable in your room.”
-
-===Chinese===
-
-“我哥哥和那两位太太呢？”惊愕的医生问。
-
-“先生，莱德先生一下楼，他们就全都上旅店去了，”玛丽得意洋洋地说，“我跟小姐说了，这是她顶好的办法，先生，因为我差不多敢肯定，您决计不会让孩子们住这儿——再说，明摆着也没房间呀，”这位医生的万用女仆说，“弗雷德里克先生一下楼，小姐就叫了辆马车，把他们两位全带走了。”
-
-“哦！这么说，他们都走了？”医生说。
-
-“好多个钟头以前就走了，”玛丽答道，“晚饭再过两分钟就端上来。不过土豆我可不敢替它说好话，先生。老爷吃饭不按钟点，苦的是我们这些可怜的下人——没有什么东西经得起搁上两个来钟头还不走味儿的；好在您屋里又安静又舒坦。”
-
-===Original===
-
-And with this assurance, which she evidently thought a very grateful one, Mary went off to get the doctor’s dinner. He walked to the end of the room, and then back again, with solemnity﻿—then threw himself into that easy-chair. “Blessed riddance!” said the doctor; but somehow he looked glum, wonderfully glum. There was no accounting for those blank looks of his; he who had been condoling with himself over the exciting scene he expected, so uncomfortable a conclusion to a long day’s labour, how was it he did not look relieved when that scene was spared him? To tell the truth, when one has been expecting something to happen, of whatever description, and has been preparing one’s courage, one’s temper, one’s fortitude, in anticipatory rehearsals﻿—when one has placed one’s self in the attitude of a martyr, and prepared to meet with fiery trials﻿—it is mortifying, to say the least, when one finds all the necessities of the case disappear, and the mildest calm replace that tragical anticipation: the quiet falls blank upon the excited fancy. Of course Dr. Rider was relieved; but it was with something mightily like disappointment that he leant back in his chair and knitted his brows at the opposite wall. Not for the world would he have acknowledged himself to be disappointed; but the calm was wonderfully monotonous after all those expectations. He was never so bored and sick of a night by himself. He tried to read, but reading did not occupy his mind. He grew furious over his charred chops and sodden potatoes. As for the tea Mary brought, he would have gladly pitched it at her by way of diversifying that blank evening with an incident. The contrast between what he had looked for and what he had, was wonderful. How delicious this stillness should have been, this consciousness of having his house to himself, and nobody to interrupt his brief repose! But somehow it appears that human nature takes best with not having its wishes granted. It is indescribable how Dr. Rider yawned﻿—how dull he found his newspaper﻿—how few books worth reading there were in the house﻿—how slow the minutes ran on. If somebody had chosen to be ill that night, of all nights the best for such a purpose, the doctor would not have objected to such an interruption. Failing that, he went to bed early, dreadfully tired of his own society. Such were the wonderful results of that invasion so much dreaded, and that retreat so much hoped for. Perhaps his own society had never in his life been so distasteful to him before.
-
-===Chinese===
-
-得了这句显然自认为十分受用的宽慰话，玛丽便去张罗医生的晚饭了。他从屋子这头庄严地踱到那头，又踱回来——然后一头栽进那把安乐椅。“谢天谢地，总算清静了！”医生说；可不知怎么，他面色阴郁，阴郁得厉害。他那一脸的茫然没法解释；他方才还在自怜自叹，说等着他的是一场何等热闹的场面，是漫长一天辛劳之后多么不舒服的收场，如今那场面免了，他怎么反倒不见轻松？说实在的，当一个人一直巴望某件事发生——不管是什么事——并且在预先的彩排里把勇气、耐性、毅力都操练起来；当一个人摆好殉道者的架势，准备迎接烈火般的考验——到头来却发现事情的一切必要条件统统消失，最温和的平静取代了那悲剧性的预想，这份滋味至少是难堪的：那片宁静落在亢奋的想象上，只落得一片空茫。莱德医生当然是松了口气；可他往椅背上一靠、冲着对面墙壁皱起眉头的时候，心里那滋味跟失望实在相去无几。打死他也不会承认自己失望；可经历了那么多期待之后，这份平静实在单调得可以。他从来没有哪个晚上独自枯坐得这样百无聊赖、这样腻味。他想看点书，可书排遣不了他的心思。对着烤焦的肉排和煮烂的土豆，他越看越冒火。至于玛丽端来的茶，他恨不得劈手掷到她身上，好给这个空洞的夜晚添上一桩事由调剂调剂。所期待的和所得到的，这对比真叫绝妙。这份清静本该是何等美妙——这独享自家宅院、无人搅扰片刻安宁的滋味！可不知怎的，人的天性仿佛偏偏跟“如愿以偿”最合不来。莱德医生哈欠打得有多勤——报纸看得有多乏味——家里值得读的书有多稀少——钟点走得多慢——都难以形容。倘若那晚上偏巧有人生病——偏偏那一晚最适合干这个——医生对这样的打搅是绝不会见怪的。这一出没等到，他便早早上了床，对自己作伴腻烦得要死。这就是那场人人畏惧的入侵和那场人人企盼的撤退所结出的奇妙果实。跟自己作伴，他这辈子大概还从没这样倒过胃口。
-
-### III / III
-
-===Original===
-Next day Dr. Rider audibly congratulated himself at breakfast upon having once more his house to himself﻿—audibly, as if it were really necessary to give utterance to the thought before he could quite feel its force. A week before, if Fred had departed, however summarily, there can be no doubt that his brother’s feelings of relief and comfort would have been unfeigned; now, however, he began to think the matter over, and to justify to himself his extraordinary sense of disappointment. As he poured out his own coffee with a sober face, his eye rested upon that easy-chair which had been brought into such prominence in the history of the last two days. He kept looking at it as he sipped that gloomy coffee. Fred had faded from the great chair; his big image threw no shadow upon it. There sat a little fairy queen, tiny as Titania, but dark as an elf of the East, putting up those two shapely tiny hands, brown and beautiful, to push aside the flood of hair, which certainly would have veiled her little figure all over, the doctor thought, had it been let down. Wonderful little sprite! She, no doubt, had dragged her plaintive sister over the seas﻿—she it was that had forced her way into Edward Rider’s house; taken her position in it, ousted the doctor; and she doubtless it was who swept the husband and wife out of it again, leaving no trace behind. Waking up from a little trance of musing upon this too interesting subject, Dr. Rider suddenly raised himself into an erect position, body and mind, with an involuntary movement, as if to shake off the yoke of the enchantress. He reminded himself instinctively of his brother’s falsehood and ingratitude. After throwing himself a most distasteful burden on Edward’s charity for five long dreary months, the bugbear of the doctor’s dreams, and heavy ever-recurring climax of his uncomfortable thoughts, here had Fred departed without a word of explanation or thanks, or even without saying goodbye. The doctor thought himself quite justified in being angry. He began to feel that the suspicious uneasiness which possessed him was equally natural and inevitable. Such a thankless, heartless departure was enough to put any man out. To imagine that Fred could be capable of it, naturally went to his brother’s heart.
-
-That day there was still no word of the party who had disappeared so mysteriously out of the doctor’s house. Dr. Rider went to his hard day’s work vaguely expectant, feeling sure he must hear of them somehow, and more interested in hearing of them than was to be expected from his former low ebb of fraternal affection. When he returned and found still no letter, no message, the blank disappointment of the former night closed still more blankly upon him. When one is all by one’s self, and has nothing at best but an easy-chair to go home to, and goes home expecting a letter, or a message, or a visitor who has not arrived, and has no chance of arriving, the revulsion of feeling is not agreeable. It did not improve the doctor’s temper in the first place. The chill loneliness of that trim room, with its drawn curtains and tidy pretence of being comfortable, exasperated him beyond bearing. He felt shut up in it, and yet would not leave it. Somebody certainly might come even tonight. Fred himself perhaps, if he could escape from the rigid guardianship he was under; or was that miraculous Australian Nettie a little witch, who had spirited the whole party in a nutshell over the seas? Never was man delivered from a burden with a worse grace than was Dr. Rider; and the matter had not mended in these twenty-four hours.
-
-Next morning, however, this fever of fraternal suspense was assuaged. A three-cornered note, addressed in an odd feminine hand, very thin, small, and rapid, came among Dr. Rider’s letters. He signalled it out by instinct, and opened it with an impatience wonderful to behold.
-
-===Chinese===
-第二天吃早饭的时候，莱德医生（Dr. Rider）出了声地庆贺自己，说他总算又一次独自占有了这座房子——是出了声的，仿佛非把这念头说出嘴来，他才能真切地掂出它的分量。要在一星期之前，倘若弗雷德（Fred）告去——无论走得多么仓促——毫无疑问，做兄弟的那份如释重负、安心落意，必定半点不假；可如今，他开始把这件事细细思量，为自己那份异乎寻常的失落感寻出自圆其说的理由。他板着脸给自己倒咖啡，目光却落在那把安乐椅上——过去两天里，这把椅子在这户人家的历史中可算出尽了风头。他一面啜着那杯阴郁的咖啡，一面不住地端详它。弗雷德已经从那张大椅子上隐去了；他魁伟的身影再没有在上头投下一丝影子。坐在那里的是一位小小的仙后，娇小如泰坦妮亚（Titania），却黑得像东方的小精灵，正抬起那双匀称小巧的手——棕褐、秀美——把瀑布般的长发撩向一旁；医生心想，那头青丝若放将下来，准会把她小小的身形整个儿遮没。了不得的小精灵！不用怀疑，准是她拖着那位哭哭啼啼的姐姐漂洋过海而来；是她硬闯进爱德华·莱德（Edward Rider）的家门，在里头站定了脚跟，把医生挤到一边；而把这对夫妻再扫地出门、不留一点痕迹的，无疑也还是她。从对这桩太有意思的题目的出神冥想中醒来，莱德医生猛地挺直了身子——身与心一齐，动作全出于本能——仿佛要抖落那位摄魂的妖女压在他身上的轭。他本能地提醒自己，想起他哥哥的虚伪与忘恩。把一副最讨嫌的担子撂在爱德华的善心上，一撂就是漫长阴郁的五个月，做了医生梦里的魔影，成了他烦闷心思中反复压顶的重负——到头来，弗雷德就这样走了，没有一句解释，没有一声道谢，甚至连声再见也不说。医生认定自己动怒是全然有理的。他开始觉得，那股缠住他的疑神疑鬼的不安，也同样自然，同样无可避免。这样一场不知感恩、无情无义的出走，足够叫任何人心里堵得慌。而一想到弗雷德竟干得出来，自然深深刺痛了做兄弟的心。
-
-那一天，那伙人依旧杳无音讯——他们就是这样神秘地出了医生的家门，踪影全无。莱德医生照旧去熬他那辛苦的一天活计，心里隐约有所期待，认定自己总得从哪条道上听到他们的消息；而这份关切，比起他先前那低落到谷底的手足之情来，实在有些出人意料。晚上回来，仍旧没有信，没有口信，头一晚那种空落落的失望，便愈发空茫地罩上他的心头。一个人孤零零的，回家顶多只有一把安乐椅等着，却偏偏指望一封信、一个口信，或是一位没有到、也断乎不会到的客人——这种心情的翻覆实在不好受。这首先就没有改善医生的脾气。那间清爽整齐的屋子，窗帘拉得严严的，装出一副井然舒适的假模样，透出来的寒凉孤清，恼得他忍无可忍。他觉得自己被囚在里头，却又不肯离开。今儿晚上，保不齐还是有人会来的。弗雷德本人兴许就来——只要他能从人家严密的看管底下脱身；要不然，就是那位神奇的澳大利亚妮蒂（Nettie）是个小女巫，把一整伙人装进核桃壳里，念动咒语渡过大海去了。卸下重负而卸得像莱德医生这样难看的人，普天之下怕是从来没有过；何况这二十四小时里，情形也未见半点起色。
-
-不过，到了第二天早晨，这阵手足悬念的焦灼平息了。一封三折的便笺混进了莱德医生的一叠信里，信封上的字迹出自一个古怪的女人的手笔——纤细、瘦小、急促。他凭直觉一眼把它挑了出来，随即以一种旁人见了都要称奇的不耐烦拆开了它。
-
-===Original===
-> “**Sir**﻿—We are all at the Blue Boar until we can get lodgings, which I hope to be today. I am utterly ashamed of Fred for not having let you know, and indeed of myself for trusting to him. I should not wonder but we may have been under a mistake about him and you. If you could call about one, I should most likely be in to see you, and perhaps you could give me your advice about the lodgings. Neither of *them* have the least judgment in such matters. I am sorry to trouble you; but being a stranger, perhaps you will excuse me. I understand you are only at home in the evening, and that is just the time I can’t come out, as I have the whole of them to look to, which is the reason I ask you to call on me. Begging you will pardon me, I remain,
-> “Nettie Underwood.”
-
-===Chinese===
-> “**先生**——我们眼下全都住在蓝猪旅馆（the Blue Boar），等寻着寄宿的地方就搬，希望就在今天。弗雷德没知会您一声，我替他臊死了；说实在的，也怪我自己不该把这事托付给他。说不定，我们把他和您两位都看走眼了。您若能一点钟前后屈驾过来一趟，我多半在家，可以见您，或许还能请您对寻住处的事指点指点。他们*两个*在这种事上连半点眼力也没有。打搅您，实在过意不去；不过我们是外乡人，想必您会恕罪。听说您只有晚间在家，可那正是我脱不开身的时辰，一家老小都得我照应，所以才请您上我这儿来。冒昧之处，尚祈宽宥。谨此，
-> “妮蒂·安德伍德（Nettie Underwood）。”
-
-===Original===
-“She remains Nettie Underwood,” said the doctor, unawares. He laughed to himself at that conclusion. Then an odd gleam came across his face. It was probably the first time he had laughed in a natural fashion for some months back, and the unusual exertion made his cheeks tingle. His temper was improved that morning. He went off to his patients almost in a good humour. When he passed the great house where Bessie Christian now reigned, he recalled her image with a positive effort. Astonishing what an effect of distance had floated over the apparition of that bride. Was it a year since he saw her and gnashed his teeth at the thought of his own folly, or was it only last Sunday? The doctor could not tell. He put Nettie’s note in his pocketbook, and was at the hotel door punctually at one o’clock. It was in the principal street of Carlingford, George Street, where all the best shops, and indeed some of the best houses, were. From the corner window of the hotel you could see down into the bowery seclusion of Grange Lane, and Mr. Wodehouse’s famous apple-trees holding tempting clusters over the high wall. The prospect was very different from that which extended before Dr. Rider’s window. Instinctively he marvelled within himself whether, if Dr. Marjoribanks were to die﻿—people cannot live forever even in Carlingford﻿—whether it might not be a disadvantage to a man to live so far out of the world. No doubt it was a temptation of the Evil One. Happily the young man did not take sufficient time to answer himself, but walked forward briskly through the mazy old passages of the old inn, to a room from which sundry noises issued. Dr. Rider walked in with the natural confidence of a man who has an appointment. The room was in undisturbed possession of three children﻿—three children making noise enough for six﻿—all very small, very precocious, with staring round eyes and the most complete independence of speech and manners. The doctor confronted the little rabble thunderstruck; they were his brother’s children, unrecognisable little savages as they were. One little fellow, in a linen pinafore, was mounted on the arm of a sofa, spurring vigorously; another was pursuing his sister about the room, trying to catch her feet with the tongs, and filling the air with repeated loud snaps of disappointment. They intermitted their occupations to stare at him. “Look here﻿—here’s a man,” said the youngest, meditatively, beholding his dismayed uncle with a philosophic eye. “Can’t someone go and tell Nettie?” said the little girl, gazing also with calm equanimity. “If he wants Nettie he’ll have to wait,” said the elder boy. A pause followed; the unhappy doctor stood transfixed by the steady stare of their three pair of eyes. Suddenly the little girl burst out of the room, and ran screaming along the passage. “Mamma, mamma, here’s a man come,” cried the wonderful colonial child. A few minutes afterwards their mother appeared, languid and faded as before. Perhaps she had been even prettier than Nettie in her bright days, if any days had ever been bright for Fred Rider’s wife. She was fairer, larger, smoother than her sister; but these advantages had lapsed in a general fade, which transformed her colour into washy pinkness, made her figure stoop, and her footsteps drag. She came remonstrating all the way in feeble accents. It was not for her, certainly, that the doctor had taken the trouble to come to the Blue Boar.
-
-===Chinese===
-“她还‘依旧’是妮蒂·安德伍德呢。”医生不由自主地出了声。他对着这个结论暗自失笑。跟着，一丝奇异的光彩掠过他的脸。这大概是他好几个月以来头一回开怀自然地笑，这番不寻常的运动叫他两颊都有些发烫。那天上午，他的脾气见好了。他出门去看病人，几乎算得上心情舒畅。路过贝西·克里斯琴（Bessie Christian）如今当家作主的那座大宅时，他着实费了一把劲，才回想起她的模样来。真不可思议，一层遥远的薄雾，竟已浮上那位新娘的身影。自他见她那面、为自己的愚蠢咬牙切齿，到如今是一年了呢，还是不过上个礼拜天？医生自己也说不清。他把妮蒂的便条收进袖珍记事本，一点钟整，准时到了旅馆门口。旅馆坐落在卡林福德的正街——乔治街（George Street）上，全镇顶好的铺面，实在说连几处顶好的宅子，都在这条街上。从旅馆的转角窗望出去，可以一直望进格兰奇巷（Grange Lane）绿荫掩映的幽静深处，望见伍德豪斯先生（Mr. Wodehouse）那几棵出名的苹果树，探过高墙，把一串串惹人嘴馋的果子悬在墙外。这景象，同莱德医生窗前摊开的那一片，真是大不相同。他不由得在心里暗暗纳罕：倘若马杰里班克斯医生（Dr. Marjoribanks）一旦过世——纵在卡林福德，人也不能长生不死——一个人住得这样远隔尘寰，没准儿反倒是一桩不利。不用说，这是魔鬼的诱惑。所幸这位年轻人没有容出工夫来给自己作答，便脚步轻快地穿过老客栈迷宫似的旧过道，朝一间传出种种响动的屋子走去。莱德医生带着赴约人天生的那股笃定，迈步走了进去。屋子里由三个孩子稳稳地独占着——三个孩子，闹出的响动顶得上六个——个个那么小，又个个早熟得厉害，圆眼睛直瞪着，言谈举止全然自成一格，谁也不放在眼里。医生迎头撞上这一小群乱兵，如遭雷殛；那是他哥哥的孩子，一群小野人，认都认不出来了。一个穿亚麻布围兜的小家伙骑在沙发扶手上，起劲地磕着马刺；另一个满屋子追他姐姐，抡着火钳去夹她的脚，夹空的咔嗒声一声接一声，响彻满屋。两人撂下营生，瞪眼瞧他。“瞧——来了个男人。”顶小的那个若有所思地说，用一副哲学家的眼光端详这位狼狈的叔叔。“就不能去个人告诉妮蒂一声么？”小姑娘说，也同样平心静气地凝望着。“他要找妮蒂，就得等着。”大些的男孩说。接着是一阵静默；倒霉的医生被三对眼睛纹丝不动的直视钉在原地。忽然，小姑娘冲出屋去，一路尖叫着跑过长廊。“妈妈，妈妈，来了个男人！”这个了不得的殖民地孩子喊道。几分钟后，他们的母亲出现了，还是先前那副有气无力、颜色褪尽的样子。她风华正茂的日子，也许比妮蒂还要好看几分——倘若弗雷德·莱德的妻子真有过什么风华正茂的日子的话。她比妹妹白皙，比妹妹高大，也比妹妹丰润；可这些长处都在一场全面的褪色里消磨净了：气色成了寡淡的水粉，身形佝偻下去，脚步也拖沓起来。她一路用软塌塌的声调数落着走过来。医生特地劳神跑到蓝猪旅馆来，当然不是为了她。
-
-===Original===
-“Please to sit down,” said Mrs. Fred, and stood leaning on the table, looking at her brother-in-law with a calm curiosity, not unlike that of her children. “Nettie and my husband have gone out together; but now that we are all so happy and united,” she continued, with a sort of feeble spitefulness, “I am sure it is quite a pity to trouble you. You could not take us in, you know. You said that very plain, Mr. Edward.”
-
-“It was perfectly true, madam,” said the doctor. “I have not ventured on the step my brother has taken, and have naturally no accommodation for a family. But I am not here for my own pleasure. Your sister, I presume it is, wrote to me. I was requested to call here today.”
-
-“Oh, yes; Nettie is very self-willed﻿—very; though, of course, we could not get on without her. She attacked Fred like a wildcat for not writing you: but I daresay, if the truth were known, you did not expect to hear from my husband,” said the wife, recovering her voice, and fixing a vindictive gaze upon her visitor, who felt himself betrayed.
-
-“I came by Miss Underwood’s instructions and at her request,” said the unfortunate man. “We need not enter into any question between Fred and myself.”
-
-“Ah, yes, that is very safe and wise for you,” laughed Fred’s wife.
-
-===Chinese===
-“请坐吧。”弗雷德太太（Mrs. Fred）说，倚桌站着，带着一种平静的好奇打量她的小叔子——那神气同她的孩子们如出一辙。“妮蒂同我丈夫一块儿出去了。不过如今我们大家都这样快活、这样一条心了，”她接着说，话音里透着一种绵软无力的怨毒，“再来打搅您，未免太不应该。您是收留不下我们的，这您知道。您当时说得明明白白，爱德华先生。”
-
-“这话半点不假，太太，”医生说。“我可没有贸然学我哥哥的样子行事，家里自然也安置不下一家人。不过我今天来，并非为了自己高兴。给我写信的，想必就是您妹妹。是承她吩咐，我才上这儿来的。”
-
-“哦，是啊，妮蒂是个顶任性的人——顶任性；不过当然，没有她我们也过不下去。为了弗雷德没给您写信，她跟只野猫似的扑了他一顿。可我敢说，若把实情抖出来，您原本也没指望会得着我丈夫的信吧。”做妻子的说，嗓门缓过来了，一双怨怼的眼睛死死盯住客人；客人只觉自己被人出卖了。
-
-“我是奉安德伍德小姐之命、应她之请来的，”这位倒霉的人说。“弗雷德同我之间的事，就不必提了。”
-
-“啊，是喽，这样对您顶稳妥、顶聪明。”弗雷德的妻子笑道。
-
-===Original===
-The doctor was deeply exasperated, as was only natural: he eyed the feeble helpless creature for a moment angrily, provoked to answer her; but his gaze became one of wonder and dismay ere he withdrew it. Surely of all incomprehensible entities, the most amazing is a fool﻿—a creature insensate, unreasoning, whom neither argument nor fact can make any impression upon. Appalled and impressed, the doctor’s gaze left that pretty faded face to turn upon the children. Dreadful imps! If Fred had only taken to evil ways after he became possessed of such a family, his brother could have forgiven him. While these thoughts passed through Dr. Rider’s mind, however, deliverance approached. He heard Nettie’s voice in the passage, long before she reached the door. Not that it was loud like the voices of this dreadful household; but the tone was sufficiently peculiar to be recognised anywhere. With a most penetrating clearness, it came through the long passages, words inaudible, only the sound of a voice, rapid, breathless, decided﻿—with the distant sound of Fred’s long, shambling, uncertain footsteps coming in as the strange accompaniment. Then they entered the room﻿—the one tiny, bright, dauntless, an intrepid, undiscourageable little soul; the other with his heavy large limbs, his bemused face, his air of hopeless failure, idleness, content. Edward Rider gazed involuntarily from one to another of this two. He saw the sprite place herself between the husband and wife, a vain little Quixote, balancing these extremes of helplessness and ruin. He could not help looking at her with a certain unconscious admiration and amazement, as he might have looked at a forlorn hope. Thousands of miles away from her friends, wherever and whatever they might be, with Fred and his wife and children on her hands, a household of incapables﻿—what was that little creature to do?
-
-“Good morning, Dr. Edward,” said Nettie. “I thought I should have been back sooner; but Fred is so slow, I cannot manage to get him along at all. We have found some lodgings a little way out of Carlingford, near that chapel, you know, or church, or something, that stands a little off the road: where it’s open, and there’s morning service, and such a handsome young clergyman. Who is he? We went into the chapel, and it’s so fine, you would not believe it. Well, just a hundred yards from there is the house. Four rooms, exactly what I wanted, with a garden for the children to play in﻿—quite quiet, and fresh and pleasant. Tell me who the people are﻿—their name is Smith. If they’re respectable, I’ll go back and take it. I can afford the rent.”
-
-===Chinese===
-医生怒火中烧，这也是再自然不过：他狠狠瞪了那个软弱无助的可怜虫片刻，几乎被激得要回敬一句；可目光收回之前，已经变成惊愕与惶惑。天下的不可理喻之物里，顶教人惊骇的莫过于一个蠢人——一个麻木不仁、全无理性的活物，雄辩也罢，事实也罢，都休想在他身上留半点印子。医生又惊又骇，目光从那张褪了色的姣好面孔上移开，转向孩子们。可恶的小鬼！倘若弗雷德是在背上这样一大家子之后才走上邪路的，做哥哥的原可以饶恕他。然而，正当这些念头掠过莱德医生的心头，解救临近了。离房门还老远，他就在长廊里听见了妮蒂的声音。倒不是说那嗓门像这可怕一家人似的又高又嚷，而是那音色太特别，搁在哪儿都认得出。那声音穿透力极强、清晰异常，一路穿过长长的过道传来，字句听不真切，只听得出一串话音——急促、带喘、斩钉截铁——远处还跟着弗雷德那双长腿拖沓、踉跄、迟疑不定的脚步声，权充奇特的伴奏。随后两人进了屋——一个娇小、明快、无所畏惧，是颗勇往直前、百折不回的小小魂灵；另一个四肢粗大沉重，一脸懵懂，浑身上下一副无可救药的失败、懒散而自足的神气。爱德华·莱德不由自主地打量这个，又打量那个。他看见这小精灵站到夫妻二人中间，一位徒劳的小堂吉诃德，要在无助与沉沦这两个极端之间撑住平衡。他不由得望着她，带着几分连自己都未曾察觉的赞叹与惊异，就像人们望着一支注定覆没的敢死队。离她的亲友千山万水——不管他们是谁、身在何方——弗雷德连同老婆孩子全压在她手上，一窝子的无能之辈——这个小家伙可怎么办呢？
-
-“早安，爱德华医生，”妮蒂说。“我原以为能回来得早些，可弗雷德太磨蹭，我压根儿没法子催他挪动。我们在卡林福德城外不远的地方找着了一处住处，就在那个礼拜堂旁边——您知道的，是礼拜堂还是教堂来着，反正立在离大路稍偏一点的地方：那儿门敞着，有晨祷，还有一位年轻牧师，长得可真俊。他是谁呀？我们进去看了看，那叫一个讲究，您简直不能信。喏，离那儿一百码就是那房子。四个房间，正合我的意，还有个园子给孩子们玩——清静，空气又新鲜，又舒坦。您告诉我房东是什么人家——姓史密斯（Smith）。要是正派，我就回去把房子定下。房租我出得起。”
-
-===Original===
-“Near St. Roque’s? They belong to the church there. I daresay they are all right,” said the doctor, “but it is a long way off, and inconvenient, and﻿—”
-
-“That is just why I want it,” said Nettie. “We never were used to conveniences, and none of us want to be much in the town, so far as I know. It is the very thing. Why has not lunch come up?﻿—what do these people mean, Susan, by not attending to their orders? Ring the bell, Freddy﻿—ring loud; and after lunch, as your drag is at the door, Dr. Edward, you’ll drive me down to this place again, that I may secure it, won’t you? I want to have a talk with you besides.﻿—Lunch, please, immediately. I ordered it to be ready at one﻿—now it is half-past. We can’t have our time wasted this way.﻿—Dr. Edward, please, you’ll stay.”
-
-The doctor gazed with ever-increasing amazement at the little speaker. Nobody else had spoken a word. Fred had nodded to him sullenly. Fred’s wife had sunk back on the sofa﻿—everybody seemed to recognise Nettie as supreme. He hesitated, it must be confessed, to put his grievances so entirely aside as to sit down in perfect amity with Fred and his household; but to refuse to drive Nettie to St. Roque’s was impossible. The blood rushed to the doctor’s face at the thought. What the world of Carlingford would say to see his well-known vehicle proceeding down Grange Lane, through Dr. Marjoribanks’s territories, under such circumstances, was a question he did not choose to consider; neither did he enter too minutely into the special moment at which his next patient might be expecting him. The young man was under the spell, and did not struggle against it. He yielded to the invitation, which was a command. He drew near the table at which Nettie, without hesitation, took the presiding place. A dull amount of conversation, often interrupted by that lively little woman, rose in the uncongenial party. Nettie cut up the meat for those staring imps of children﻿—did them all up in snowy napkins﻿—kept them silent and in order. She regulated what Susan was to have, and which things were best for Fred. She appealed to Dr. Edward perpetually, taking him into her confidence in a way which could not fail to be flattering to that young man, and actually reduced to the calmness of an ordinary friendly party this circle so full of smouldering elements of commotion. Through all she was so dainty, so pretty, her rapid fingers so shapely, her eager talk so sweet-toned, that it was beyond the power of mortal man to remain uninterested. It was a development of womankind unknown to Dr. Rider. Bessie Christian had exhausted the race for him until now; but Nettie was a thousand times more piquant than Bessie Christian. He gazed and wondered, and moralised secretly in his own mind, what was to become of the girl?﻿—what could she do?
-
-===Chinese===
-“在圣罗克教堂（St. Roque's）附近？他们是那座教堂的会众。多半错不了，”医生说，“可那地方太远，又不便当，而且——”
-
-“我正图的就是这个，”妮蒂说。“我们从来就不惯于讲享受，依我看，我们谁也不想多在镇上泡。这房子再合适没有了。午饭怎么还不端上来？——这些人安的什么心，苏珊（Susan），吩咐了也不照办？拉铃，弗雷迪（Freddy）——使劲拉。吃过午饭，您的马车就在门口，爱德华医生，您送我再到那地方去一趟，好让我把房子定下来，好不好？另外我还得同您谈谈。——午饭，劳驾，马上就来。我叫他们一点钟备好——这会儿已经一点半了。我们的时间可不能这样白白糟蹋。——爱德华医生，请您务必留下。”
-
-医生望着这位小小的发令人，惊异一层深过一层。旁人一字没吭。弗雷德闷闷地朝他点了点头。弗雷德的妻子瘫回沙发上——人人似乎都认了妮蒂的至上权威。说句实话，他心里着实踌躇，不肯把自己的满腹委屈撇得这样干净，同弗雷德和他一家和和美美地同桌坐下；可要拒绝载妮蒂去圣罗克教堂，那是万万不能的。一想到这里，血直往医生脸上涌。卡林福德的社会要是瞧见他那一辆人人认得的车子，在这种情况下驶下格兰奇巷、穿过马杰里班克斯医生的地界，会说出些什么话来——这个问题他可不敢细想；下一位病人此刻正眼巴巴等他，究竟等到什么时辰了，他也没有细算。这位年轻人已经着了魔，也不打算同魔咒较量。他顺从了那邀请——那原是一道命令。他走近桌边，妮蒂毫不迟疑地在主位上坐了下来。在这满桌格格不入的人当中，泛起了些索然无味的谈天，不时被那位活泼的小妇人打断。妮蒂替那几个瞪眼的小鬼切肉，一个个用雪白的餐巾掖好，管得他们不声不响、规规矩矩。她替苏珊定下该吃哪一样，又替弗雷德拣出哪些东西最相宜。她一迭连声地向爱德华医生讨主意，把他拉进自己的心腹里，这份信任叫那年轻人听着怎能不受用；她居然把这一圈郁积着火星、随时要炸的人，安定得像一场寻常亲友小聚的太平。自始至终，她那么秀气，那么好看，敏捷的手指那么纤巧，热切的谈吐那么甜润，凡是有血有肉的男人，休想无动于衷。这是莱德医生从未见识过的一种女性类型。直到如今，贝西·克里斯琴在他眼里已经把女性这一族占尽了；可妮蒂比贝西·克里斯琴撩人千倍。他望着，惊叹，心里暗自论断：这姑娘往后会落到什么地步？——她能有什么法子？
-
-===Original===
-“You have left some of your things at my house, Fred,” said the doctor, making an attempt to approach his sullen brother, who evidently expected no overtures of friendship.
-
-“Yes. Mrs. Rider, you see, arrived unexpectedly,” said Fred, with confusion﻿—“in fact, I knew nothing about it, or﻿—or I should have told you﻿—Nettie﻿—”
-
-“Nettie thought it best to come off at once, without writing,” explained Fred’s wife.
-
-“What was the use of writing?” cried that little person. “You had written to Fred for six months without ever getting an answer. You made everybody unhappy round you with your fears and troubles about him. I knew perfectly he was quite well and enjoying himself; but, of course, Susan would not be convinced. So what was there for it but bringing her away? What else could I do, Dr. Edward? And to leave the children would have been preposterous. In the first place, I should have been miserable about them; and so, as soon as she found Fred was all right, would Susan: and something would certainly have happened﻿—scarlet fever or something﻿—and at the end of all I should have had to go out again to fetch them. So the shortest way was to bring them at once. Don’t you think so? And to see us all here so comfortable, I am sure is enough to repay anyone for the trouble. Fred, don’t drink any more beer.”
-
-===Chinese===
-“弗雷德，你还有些东西落在我家里。”医生说，试着向那位闷闷不乐的哥哥递一点和气——哥哥显然没指望有人来示好。
-
-“是啊。莱德太太，您瞧，冷不防地就到了，”弗雷德慌乱地说——“其实，我事先一点也不知道，要不然——要不然我早告诉您了——妮蒂——”
-
-“妮蒂觉得，说走就走、不写信最好。”弗雷德的妻子解释道。
-
-“写信有什么用？”那个小人儿嚷道。“您给弗雷德写了六个月的信，一封回音也没得着。您为他担惊受怕，把周围的人都搅得郁郁寡欢。我心里透亮，他好好的，正自得其乐呢；可苏珊当然不肯信。那除了把她带出来，还有什么法子？爱德华医生，不然我还能怎么办？撇下孩子们？那更是荒唐透顶。头一样，我会为他们愁死；苏珊呢，一旦晓得弗雷德平安无事，也一样要愁死：而且多半要出事——猩红热什么的——到头来我还得再漂洋过海去接他们。所以最省事的路子，就是把人一下子都带来。您说是不是？再看我们大家如今在这儿安顿得这样舒坦，我敢说，单凭这个，谁费这份心也抵得过啦。弗雷德，别再灌啤酒了。”
-
-===Original===
-Nettie put out her tiny hand as she spoke to arrest the bottle. Fred stared at her with a dull red flush on his face; but he gave in, in the most inexplicable way; it seemed a matter of course to yield to Nettie. The doctor’s amazement began to be mingled with amusement. To see how she managed them all was worth the sacrifice of a little time﻿—unconsciously he became more fraternal in his thoughts. He spoke to foolish faded Mrs. Fred with a total forgiveness and forgetfulness of her spiteful speech. He hoped she would like Carlingford; he said something to the children. But it was not easy to talk in presence of that amazing family party, the existence of which he had not dreamed of a few days ago. To see his brother at the head of such a group had, in spite of himself, a wonderful effect upon Dr. Rider. Their children, of course, must be supported somehow. Who was to do it? Was their father, grown incapable and useless in the middle of his days, to be forced into the current of life again? Was it a vague faith in Providence which had brought the helpless household here; or was it a more distinct, if not so elevated, confidence in Nettie? The doctor’s heart sank once more within him as he looked round the table. Three helpless by nature﻿—two equally helpless who ought in nature to have been the support of the whole﻿—nothing but one bright ready little spirit between them all and destitution; and what could Nettie do to stave that wolf from the door? Once more Dr. Rider’s countenance fell. If the household broke down in its attempt at independence, who had they to turn to but himself?﻿—such a prospect was not comfortable. When a man works himself to death for his own family, he takes the pleasure with the pain; but when another’s family threatens to fall upon his hands, the prospect is naturally appalling﻿—and even if Fred could do anything, what was Fred’s life, undermined by evil habit, to depend upon? Silence once more fell over the little company﻿—silence from all but Nettie and the children, who referred to her naturally instead of to their mother. Fred was sullen, and his wife took her cue from him. Edward was uneasy and dismayed. Family parties suddenly assembled without due warning are seldom greatly successful; and even Nettie could not make immediate reconciliation and fraternal kindness out of this.
-
-===Chinese===
-妮蒂说着，伸出她那只小手按住了酒瓶。弗雷德瞪着她，脸上泛起一阵暗红；却以最莫名其妙的方式认了输，依从妮蒂仿佛天经地义。医生的惊异里，开始掺进了看戏的兴味。瞧她怎样摆布这满屋的人，就值得赔上一点工夫——不知不觉地，他心里的手足之情浓了几分。他同那位糊涂而憔悴的弗雷德太太攀谈起来，把她那番恶话全然宽宥、全然忘却。他希望她会喜欢卡林福德；又同孩子们搭了两句话。可当着这惊人的一家老小——几天之前，他做梦也想不到世上还有这么一伙人——要谈出话来实在不容易。看见哥哥坐在这一群人的首席，莱德医生心里起了奇异的波澜，想按也按不住。这些孩子，当然总得设法养活。靠谁去养？是他们的父亲——正当盛年就变得无能无用的父亲——被硬拽回生活的洪流里去吗？把这一家无助的人带到此地来的，是对天意的一种朦胧信仰呢，还是对妮蒂的一种不那么崇高、却更切实的信心？医生环视一桌，心又一次沉了下去。三个生来无助的——外加两个同样无助、按理本当撑起全家的——横在这满门老小与赤贫之间的，只有一个伶俐爽快的小小魂灵；而妮蒂又有什么法子，能把那只门口的饿狼挡在外面？莱德医生的脸色又一次沉了下来。这一家人自立自养的打算若砸了锅，不找他又找谁？——这样的前景可不叫人舒坦。一个人为自家累到死，苦里也自带着甜头；可要是别人的一家子眼看要砸到自己手上，那前景自然骇人——何况就算弗雷德能顶点用，弗雷德这条被恶习从根底下蛀空的命，又指得上几时？一小桌人又一次静了下来——静的只是众人，唯有妮蒂和孩子们除外；孩子们有事自自然然找的是她，不是他们的母亲。弗雷德闷声不响，他妻子便跟着他的调子闷声不响。爱德华坐立不安，心绪黯然。不预先知会便突然拼凑起来的家庭聚会，难得有大成功的；连妮蒂也没法子，从这一桌里立刻变出和好与手足之情来。
-
-### IV / 四
-
-===Original===
-
-“Take me down this long pretty road. There must be delicious houses inside the walls. Look here; drive slowly, and let us have a peep in at this open door,” said Nettie. “How sweet and cosy! and who is that pretty young lady coming out? I saw her in the chapel this morning. Oh,” added Nettie, with a little sharpness, “she knows *you*—tell me who she is.”
-
-“That is Miss Lucy Wodehouse—one of our Carlingford beauties,” said Dr. Rider.
-
-“Do you know her very well?” asked the inquisitive Nettie. “How she stares—why does she stare, do you suppose? Is there anything absurd about my dress? Look here—don’t they wear bonnets just like this in England?”
-
-===Chinese===
-
-“带我走这条又长又好看的马路。围墙里头准是些叫人心爱的宅子。瞧这儿；把车赶慢点儿，让我们从这扇敞开的门里瞅上一眼，”妮蒂（Nettie）说。“多甜美、多安逸！打里头出来的那位漂亮小姐是谁？今儿早上我在礼拜堂里见到过她。哦，”妮蒂带着几分尖利补了一句，“她认得*你*——告诉我，她是谁。”
-
-“那是露西·伍德豪斯（Lucy Wodehouse）小姐——我们卡林福德（Carlingford）的美人儿之一，”莱德医生（Dr. Rider）说。
-
-“您同她很熟吗？”打破砂锅问到底的妮蒂问。“瞧她直盯着我看——您说，她干吗要盯着我看？我这身穿戴有什么可笑的地方吗？瞧瞧——在英国，人们不就戴的正是这种软帽吗？”
-
-===Original===
-
-“So far as I am able to judge,” said the doctor, looking at the tiny head overladen with hair, from which the bonnet had fallen half off.
-
-“I suppose she is surprised to see me here. Drive on faster, Dr. Edward, I want to talk to you. I see Fred has been telling us a parcel of stories. It would be cruel to tell Susan, you know, for she believes in him; but you may quite trust me. Is your brother good for anything, Dr. Edward, do you suppose?”
-
-“Not very much now, I fear,” said the doctor.
-
-===Chinese===
-
-“就凭我的眼力判断，”医生说，一面望着那颗压满浓发的小脑袋——软帽已从上头滑落了一半。
-
-“我想，她看见我在这儿，是吃惊了。把车赶快点儿，爱德华医生（Dr. Edward），我有话要同您说。我看弗雷德（Fred）给我们编了一大篇瞎话。这要是告诉了苏珊（Susan）就太狠心了，您知道，她是一心信他的；不过您尽可以放心信我。您哥哥还能派上一点儿用场吗，爱德华医生，您看呢？”
-
-“眼下怕是派不上什么了，”医生说。
-
-===Original===
-
-“Not very much *now*. I suppose he never was good for much,” said the indignant Nettie; “but he was said to be very clever when he first came out to the colony. I can’t tell why Susan married him. She is very self-willed, though you would fancy her so submissive. She is one of those people, you know, who fall ill when they are crossed, and threaten to die, so that one daren’t cross her. Now, then, what is to be done with them? He will not go back to the colony, and I don’t care to do it myself. Must I keep them here?”
-
-“Miss Underwood—” began the perplexed doctor.
-
-“It would save trouble to call me Nettie—everybody does,” said his strange companion; “besides, you are my brother in a kind of a way, and the only person I can consult with; for, of course, it would not do to tell one’s difficulties to strangers. Fred may not be very much to depend upon, you know, but still he is Fred.”
-
-===Chinese===
-
-“*眼下*派不上。我看他从来就没大派上过用场，”气鼓鼓的妮蒂说；“不过他刚到殖民地那阵子，人人都说他非常能干。我真说不上苏珊为什么嫁他。她的性子其实极有主意，尽管你准会当她是百依百顺。她就是那种人，您知道，一不顺心就闹病，动不动拿死来吓唬人，闹得人不敢拂逆她。好啦，那么，把他们怎么办呢？他不肯回殖民地去，我自己又不情愿去。难道非得我把他们留在这儿？”
-
-“安德伍德小姐（Miss Underwood）——”给难住的医生刚开口说。
-
-“叫我妮蒂倒省事——人人都这么叫，”他这位古怪的同伴说；“再说，你也算得上我半个哥哥，又是我唯一能商量事的人；因为，当然，自己的难处总不能讲给外人听。弗雷德这个人指靠不大上，您知道，可他到底是弗雷德。”
-
-===Original===
-
-“Yes,” said the doctor, with a little self-reproach, “still he is Fred; but pardon me, the name suggests long aggravations. You can’t tell how often I have had to put up with affronts and injuries because it was Fred. I shouldn’t like to grieve you—”
-
-“Never mind about grieving me;—*I* am not in love with him;—let me hear all about it!” said Nettie.
-
-Dr. Rider paused a little; seeing the abyss upon the brink of which this brave little girl was standing, he had not the heart to aggravate her by telling the failures of the past. Better to soften the inevitable discovery if possible. But his hesitation was quite apparent to Nettie. With considerable impatience she turned round upon him.
-
-===Chinese===
-
-“是啊，”医生说，带着几分自责，“他到底是弗雷德；不过请恕我直言，这个名字叫人想起的是一长串的气恼。您想不到，就因为他叫弗雷德，我咽下过多少回羞辱和损害。我不忍叫您伤心——”
-
-“别管我伤心不伤心；——*我*又没有爱上他；——把事情原原本本讲给我听吧！”妮蒂说。
-
-莱德医生顿了顿；眼见这个勇敢的小姑娘正站在深渊边上，他不忍心再把往日的败绩一件件抖出来，加重她的伤心。若能办到，还是让那桩不可避免的揭穿来得和缓些为好。可他的迟疑在妮蒂眼里一清二楚。她相当不耐烦地转过身来冲着他。
-
-===Original===
-
-“If you think I don’t know what I am doing, but have gone into this business like a fool, you are quite mistaken, Dr. Edward,” she said, a little sharply. “I see how it is as well as anybody can do. I knew how it was when I left the colony. Don’t be alarmed about me. Do you think I am to be turned against my own flesh and blood by finding out their follies; or to grumble at the place God put me in?—Nothing of the sort! I know the kind of situation perfectly—but one *may* make the best of it, you know: and for that reason tell me everything, please.”
-
-“But, Miss Underwood, consider,” cried the doctor, in consternation. “You are taking responsibilities upon yourself which nobody could lay upon you; you! young—tender” (the doctor paused for a word, afraid to be too complimentary)—“delicate! Why, the whole burden of this family will come upon you. There is not one able to help himself in the whole bundle! I am shocked!—I am alarmed!—I don’t know what to say to you—”
-
-“Don’t say anything, please,” said Nettie. “I know what I am about. Do you call this a street or a lane, or what do you call it? Oh, such nice houses! shouldn’t I like to be able to afford to have one of them, and nurses, and governesses, and everything proper for the children! I should like to dress them so nicely, and give them such a good education. I don’t know anything particular to speak of, myself—I shall never be able to teach them when they grow older. If Fred, now, was only to be trusted, and would go and work like a man and make something for the children, I daresay I could keep up the house;—but if he won’t do anything, you know, it will take us every farthing just to live. Look here, Dr. Edward: I have two hundred a-year;—Susan had the same, you know, but Fred got all the money when they were married, and muddled it away. Now, how much can one do in Carlingford with three children upon two hundred a-year?”
-
-===Chinese===
-
-“您要是以为我不知道自己在干什么，是像个傻子似的闯进这桩事里来的，那您就大错特错了，爱德华医生，”她说，口气有点儿尖利。“事情是什么情形，我看得同任何人一样清楚。离开殖民地的时候，我就知道是什么情形。不必替我担惊。您以为，发现了自家骨肉的愚妄，我就该同他们离心背德；或是埋怨上帝把我安放在什么位置？——全没有的事！我对自己这样的处境清楚得很——可人*总还*能尽力把日子过好，您知道：所以就为这个，请把一切讲给我听吧。”
-
-“可是，安德伍德小姐，您掂量掂量，”医生惊慌失措地喊道。“您这是把谁也没法强加给您的责任揽到自己肩上；您！这样年轻——柔嫩”（医生斟酌字眼，停了一停，怕恭维得太过了）——“娇弱！唉，这一大家子的担子都要落到您身上。这一窝里头，没有一个养活得了自己！我震惊！——我担忧！——我不知道该对您说什么才好——”
-
-“请什么都别说，”妮蒂说。“我知道自己在做什么。您管这个叫大街还是小巷，还是管它叫什么？哦，多好的房子！我要是能住得起其中一座，再配上保姆、家庭女教师，孩子们该有的样样齐全，那该多美！我要把他们打扮得漂漂亮亮，让他们受那么好的教育。我自己谈不上有什么拿得出手的学问——等他们长大了，我压根儿教不了他们。要是弗雷德呢，靠得住，肯像个男子汉那样去做工，为孩子们挣出一份家业，我敢说我还能把这个家撑持起来；——可要是他什么都不肯做，您知道，光维持生活就得把我们每一个小钱都花光。您听着，爱德华医生：我一年有两百镑；——苏珊本来也有这个数，您知道，可他们结婚的时候，钱全叫弗雷德拿了去，糊里糊涂败了个精光。如今，在卡林福德，带着三个孩子，靠一年两百镑，能办得了多少事？”
-
-===Original===
-
-“Fred will be the meanest blackguard in existence,” cried the doctor, “if he takes his living from you.”
-
-“He took his living from *you*, it appears,” said Nettie, coolly, “and did not thank you much. We must make the best of him. We can’t help ourselves. Now, there is the pretty church, and there is our little house. Come in with me and answer for me, Dr. Edward. You can say I am your sister-in-law, you know, and then, perhaps, we can get into possession at once; for,” said Nettie, suddenly turning round upon the doctor with her brilliant eyes shining out quaintly under the little brow all puckered into curves of foresight, “it is so sadly expensive living where we are now.”
-
-===Chinese===
-
-“弗雷德要是把你们的生计也夺了去，”医生嚷道，“那他就是天底下最卑劣的无赖。”
-
-“照看起来，他的生计是从*您*手里拿去的，”妮蒂冷冷地说，“也没怎么谢您。我们只好将就着他。此外别无办法。瞧，那就是那座好看的教堂，那儿就是我们的小房子。陪我一块儿进去，替我作个保，爱德华医生。您就说我是您的姻亲妹子，您知道，这样也许咱们马上就能把房子接过来住了；因为，”妮蒂说，说着突然朝医生转过身来，一双明亮的眸子古怪地闪着光，衬着那小巧的、全皱成一道道深谋远虑弧线的额头，“眼下住的地方，开销实在贵得叫人发愁。”
-
-===Original===
-
-To look at the creature thus flashing those shining eyes, not without a smile lurking in their depths, upon him—to see the triumphant, undaunted, undoubting youthfulness which never dreamt of failure—to note that pretty anxiety, the look which might have become a bride in her first troubles ‘playing at housekeeping,’ and think how desperate was the position she had assumed, how dreary the burden she had taken upon her—was almost too much for the doctor’s self-control. He did not know whether to admire the little heroine as half-divine, or to turn from her as half-crazy. Probably, had the strange little spirit possessed a different frame, the latter was the sentiment which would have influenced the unimaginative mind of Edward Rider. But there was no resisting that little brown Titania, with her little head overladen with its beautiful hair, her red, delicate mouth closing firm and sweet above that little decided chin, her eyes which seemed to concentrate the light. She seemed only a featherweight when the bewildered doctor helped her to alight—an undoubted sprite and creature of romance. But to hear her arranging about all the domestic necessities within, and disclosing her future plans for the children, and all the order of that life of which she took the charge so unhesitatingly, bewildered the mistress of the house as much as it did the wondering doctor. The two together stood gazing at her as she moved about the room, pouring forth floods of eager talk. Her words were almost as rapid as her step—her foot, light as it was, almost as decided and firm as her resolutions. She was a wonder to behold as she pushed about the furniture, and considered how it could be brightened up and made more comfortable. Gazing at her with his silent lips apart, Dr. Rider sighed at the word. Comfortable! Was she to give her mind to making Fred and his children comfortable—such a creature as this? Involuntarily it occurred to Edward that, under such ministrations, sundry changes might come over the aspect of that prim apartment in which he had seen her first; the room with the bookcase and the red curtains, and the prints over the mantelpiece—a very tidy, comfortable room before any bewitching imp came to haunt it, and whisper suspicions of its imperfection—the doctor’s own retirement, where he had chewed the cud of sweet and bitter fancies often enough, without much thought of his surroundings. But Nettie now had taken possession of the prosaic place, and, all unconscious of that spiritual occupation, was as busy and as excited about Mrs. Smith’s lodgings at St. Roque’s Cottage as if it were an ideal home she was preparing, and the life to be lived in it was the brightest and most hopeful in the world.
-
-===Chinese===
-
-瞧着这个小东西就这样把一双亮眼睛——眼底深处还潜伏着一丝笑意——向他闪过来；看着那副志在必得、毫无畏惧、从不生疑的青春神气，做梦也不曾梦见过失败；留意到那份好看的忧心——那神情，本该属于一个在最初的烦难里“玩家家操持家务”的新嫁娘——再想想她给自己揽下的处境何等险恶，她挑起的担子何等凄惶——这几乎是医生的克制力再也承受不住的了。他不知道，该把这位小女杰当作半是神明来敬慕，还是该把她当半个疯子，掉头而去。这个奇异的小精灵倘若生就另一副身形，那么多半便是后一种情绪，会支配爱德华·莱德那缺乏想象力的头脑了。可是谁也拗不过那只棕色的小泰坦妮亚（Titania）：小小的脑袋叫一头秀发压得沉甸甸，红润纤巧的小嘴，在那份果决的小下巴上方抿得又坚定又甜美，一双眼睛仿佛能把光都聚拢到里头。晕头转向的医生扶她下车时，她轻得仿佛只有一根羽毛的分量——一个如假包换的小精灵，传奇故事的造物。可是听着她在屋里安排一切家用必需的琐事，听她把为孩子们筹划的将来，以及她毫不迟疑接管的整个生活章程一一和盘托出，宅子的女主人听得同那个惊愕不已的医生一样发懵。两个人一道站在那里，望着她在屋里走来走去，倾泻出滔滔不绝的热切谈锋。她的话语几乎同她的脚步一样迅疾——她那双轻盈的脚，也几乎同她的决心一样果断、坚定。看她把家具推来挪去，盘算着怎样能拾掇得鲜亮些、更舒服些，真是一大奇观。莱德医生默默张着嘴唇凝望她，听到那个字眼，不由长叹了一声。舒服！竟要叫这样一个人物去操心，把弗雷德和他的孩子们安顿得舒舒服服？爱德华不由自主地起了念头：经过这样的调理，他初见她的那间古板体面的屋子，说不定会改换出好些新模样；那间有书柜、有红窗帘、壁炉架上挂着版画的屋子——在任何魅惑人的小妖精跑来作祟、悄悄挑剔它不完满之前，本是间十分齐整、舒服的屋子——医生自己的退居静地，他在那里多少回咀嚼那些又甜又苦的遐想，却不大理会四周的陈设。可如今妮蒂已经把这平淡无奇的地方占了去，对她这场精神上的占领浑然不觉，正为史密斯太太（Mrs. Smith）在圣罗克小屋（St. Roque’s Cottage）的这处赁屋忙得起劲、兴奋不已，仿佛那是她正在布置的一个理想的家，仿佛将要在这里过起来的日子，是世上最明亮、最有盼头的日子。
-
-===Original===
-
-When Dr. Rider reached home that night, and took his lonely meal in his lonely room, certain bitter thoughts of unequal fortune occupied the young man’s mind. Let a fellow be but useless, thankless, and heartless enough, and people spring up on all sides to do his work for him, said the doctor to himself, with a bitterness as natural as it was untrue. The more worthless a fellow is, the more all the women connected with him cling to him and make excuses for him, said Edward Rider in his indignant heart. Mother and sister in the past—wife and Nettie now—to think how Fred had secured for himself such perpetual ministrations, by neglecting all the duties of life! No wonder an indignant pang transfixed the lonely bosom of the virtuous doctor, solitary and unconsoled as he was. *His* laborious days knew no such solace. And as he fretted and pondered, no visions of Bessie Christian perplexed his thoughts. He had forgotten that young woman. All his mind was fully occupied chafing at the sacrifice of Nettie. He was not sorry, he was angry, to think of her odd position, and the duties she had taken upon herself. What had she to do with those wretched children, and that faded spiteful mother? Edward Rider was supremely disgusted. He said to himself, with the highest moral indignation, that such a girl ought not to be permitted to tie herself to such a fate.
-
-===Chinese===
-
-那天夜里，莱德医生回到家中，在自己那间冷清的屋里吃他冷清的饭食，一些关于命运不公的辛酸念头占据了年轻人的心。一个人只要够无用、够忘恩、够没心肝，四面八方自会有人跳出来替他把事办了，医生对自己说，那份酸楚来得自然，却于事理不合。一个人越是不中用，同他沾亲带故的女人们就越是死缠住他，处处替他开脱，爱德华·莱德在心里愤愤地说。从前是母亲和妹妹——如今是妻子和妮蒂——想想弗雷德吧，把人生的一切本分都置之不理，倒给自己挣下了这份永不断绝的伺候！难怪一阵愤懑的刺痛扎透了这位品行端方的医生的孤寂胸膛——他孤身一人，无人慰藉。*他*那些劳碌的日子，可从没尝过这样的安慰。而且在他烦恼寻思的时候，也没有贝西·克里斯琴（Bessie Christian）的影子来搅扰他的思绪。他已经把那位年轻女人忘了。他满副心肠都被一件事占着：为妮蒂的牺牲愤愤不平。想到她那古怪的处境、她揽到自己身上的那些职分，他不是难过，而是气愤。那些可怜巴巴的孩子，那个憔悴而怨毒的母亲，同她有什么相干？爱德华·莱德厌恶到了极点。他怀着最崇高的道义愤慨对自己说：这样的姑娘，决不该容许她把自己拴到这样一种命运上。
+## The Rector / 牧师
 
 ### I / 一
 
@@ -1082,119 +636,455 @@ And if in future years any traveller, if travellers still fall upon adventures, 
 
 将来若有什么旅人——倘若旅人尚有奇遇可言——偶然撞见一处偏远的牧师住宅，里面有一位上了年纪、局促不安的牧师，带着一位穿鸽灰色衣裙的温婉妻子，痛苦地辛劳着追随他的职分，一天比一天把心交给了这份工作，一天比一天更发觉那份久已荒疏的才能难以言达——那就请他确信：这正是卡林福德的前任牧师，他亲手把自己逐出了那座令人不安的乐园，不合时宜地、却也还不算太迟地启程，走向这个劳碌的尘世。
 
-### IX / 九
-
-===Original===
-Another life and a changed world! What small matters sometimes bring about that sudden disenchantment! Two or three words exchanged without much thought﻿—one figure disappearing out of the landscape﻿—and, lo! all the prismatic colours have faded from the horizon, and blank daylight glares upon startled eyes! Nettie had not, up to this time, entertained a suspicion of how distinct a place the doctor held in her limited firmament﻿—she was totally unaware how much exhilaration and support there was in his troubled, exasperated, impatient admiration. Now, all at once, she found it out. It was the same life, yet it was different. Her occupations were unchanged, her surroundings just what they used to be. She had still to tolerate Fred, to manage Susan, to superintend with steady economy all the expenditure of the strange little household. The very rooms and aspect of everything was the same; yet had she been suddenly transported back again to the Antipodes, life could not have been more completely changed to Nettie. She recognised it at once with some surprise, but without any struggle. The fact was too clearly apparent to leave her in any doubt. Nobody but herself had the slightest insight into the great event which had happened﻿—nobody could know of it, or offer Nettie any sympathy in that unforeseen personal trial. In her youth and buoyant freshness, half contemptuous of the outside troubles which were no match for her indomitable heart, Nettie had been fighting against hard external circumstances for a great part of her valorous little life, and had not hesitated to take upon herself the heaviest burdens of outside existence. Such struggles are not hard when one’s heart is light and sound. With a certain splendid youthful scorn of all these labours and drudgeries, Nettie had gone on her triumphant way, wearing her bonds as if they were ornaments. Suddenly, without any premonition, the heart had died out of her existence. A personal blow, striking with subtle force into that unseen centre of courage and hope, had suddenly disabled Nettie. She said not a word on the subject to any living creature﻿—if she shed any tears over it, they were dropped in the darkness, and left no witness behind; but she silently recognised and understood what had happened to her. It was not that she had lost her lover﻿—it was not that the romance of youth had glimmered and disappeared from before her eyes. It was not that she had ever entered, even in thought, as Edward Rider had done, into that life, glorified out of common existence, which the two could have lived together. Such was not the form which this extraordinary loss took to Nettie. It was her personal happiness, wonderful wine of life, which had suddenly failed to the brave little girl. Ah, the difference it made! Labours, disgusts, endurances of all kinds: what cannot one undertake so long as one has that cordial at one’s heart? When the endurance and the labour remain, and the cordial is gone, it is a changed world into which the surprised soul enters. This was what had happened to Nettie. Nobody suspected the sudden change which had passed upon everything. The only individual in the world who could have divined it, had persuaded himself in a flush of anger and mortification that she did not care. He consoled himself by elaborate avoidance of that road which led past St. Roque’s﻿—by bows of elaborate politeness when he encountered her anywhere in the streets of Carlingford﻿—by taking a sudden plunge into such society as was open to him in the town, and devoting himself to Miss Marjoribanks, the old physician’s daughter. Nettie was not moved by these demonstrations, which showed her sway still undiminished over the doctor’s angry and jealous heart. She did not regard the petulant shows of pretended indifference by which a more experienced young woman might have consoled herself. She had enough to do, now that the unsuspected stimulus of her life was withdrawn for the moment, to go on steadily without making any outward show of it. She had come to the first real trial of her strength and worthiness. And Nettie did not know what a piece of heroism she was enacting, nor that the hardest lesson of youthful life﻿—how to go on stoutly without the happiness which that absolute essence of existence demands and will not be refused﻿—was being taught her now. She only knew it was dull work just for the moment﻿—a tedious sort of routine, which one was glad to think could not last forever; and so went on, the steadfast little soul, no one being any the wiser, upon that suddenly-clouded, laborious way.
-
-===Chinese===
-又是一种生涯，一个变样的世界！有时，多么细小的事情，竟能促成那样一场猝然的幻灭！三两句话，不曾深想，便交谈了过去——一个身影从风景里隐没了——而看哪！地平线上虹霓的五彩尽数褪尽，空茫茫的白昼直刺着受惊的眼睛！直到此刻，妮蒂（Nettie）还不曾起过一丝疑心，不知道医生在她那片狭小的天宇里，占着一个多么分明的位置——她全然不曾觉察，他那纷乱、气恼、焦躁的爱慕之中，原含着多少提神振气的支撑。如今，她一下子全都明白了。日子还是原来的日子，却又全然不同。她的操持一如往昔，四周的一切也照旧。她照旧得容让弗雷德（Fred），管束苏珊（Susan），以稳健的俭省，督理那户古怪小家庭的全部用度。屋子还是那些屋子，万般景象一如其旧；然而就算她骤然被遣回地球另一端的对跖之地，在妮蒂，生活的变换也不会比眼前更彻底。她立时认出了这一点，带着几分诧异，却毫无挣扎。事实太显豁，不容她存半点疑虑。这桩已经发生的大事，除了她自己，无人有最浅的一层洞察——无人知晓，也无人能在那场猝不及防的切身试炼里，给妮蒂一点同情。妮蒂正当青春，鲜活泼辣，对于那些敌不过她那颗不屈之心的外部烦难，向来半带轻蔑；在她那勇武的小半生里，她大半光阴都在同艰苦的外部境况相搏，从不迟疑地，把身外生存最沉重的担子揽上自己的肩头。心里若轻快而健全，这样的搏斗并不难。妮蒂怀着一种堂皇的青春的轻蔑，睥睨这一切劳碌与贱役，在凯旋的路上走着，身上的锁链，在她竟像饰物一般。蓦然间，毫无先兆，她生命里的那颗心熄灭了。一记切身的重击，以幽微的力道直中那个看不见的、勇气与希望的中枢，霎时叫妮蒂失去了力量。这件事，她对世上任何一个活人不曾吐露一言——倘若她为此洒过泪，那泪是滴在黑暗里的，不曾留下见证；可她默默认清了、懂得了发生在自己身上的事。并非她失去了恋人——并非青春的绮梦在她眼前明灭了一下、就此消隐。也不是她曾像爱德华·莱德（Edward Rider）那样，哪怕只在意念里，踏入过那种从凡俗生涯中超拔而出、焕然生辉的生活——那本是他们两个可以一同过活的日子。这场异乎寻常的丧失，落到妮蒂身上，并不是这样一种形态。失去的是她一己的幸福，是生命的神妙醇酒——它骤然从这勇敢的小姑娘那里断绝了。啊，这一失，造成了何等的不同！劳碌、厌烦、各样的忍受：只要心头存着那剂强心的醇酿，人还有什么担不起？而当忍受与劳碌依然在，那醇酿却杳然无踪，惊愕的灵魂所踏入的，便是一个变样的世界。妮蒂遭逢的正是这个。万物所经历的这场骤变，无人起疑。世上唯一能猜中内情的那个人，正在恼怒与羞窘交迸的热头上，说服了自己：她根本不在乎。他靠种种煞费苦心的规避来宽解自己：绕开那条打圣罗克小屋（St. Roque’s）门前经过的路；在卡林福德（Carlingford）街上无论何处遇见她，都行一套过分周全的礼数；突然一头扎进镇上向他敞开的社交场里，专意奉承老医生的女儿马杰里班克斯小姐（Miss Marjoribanks）。这些做派，妮蒂并不为之所动——它们恰好表明：在医生那颗恼怒而妒忌的心上，她的威灵依旧没有减退分毫。那些赌气做作的冷面把戏，换一个更经事的年轻女人，或许能拿来安慰自己；妮蒂却全不放在眼里。如今，那滋养她一生而她从不自知的兴奋剂暂时撤走了，她只求稳稳走下去，外表不露一丝痕迹——这就够她忙的了。她已经来到自己的力量与品格所受的第一场真格的试炼跟前。而妮蒂并不知道，她此刻正扮演着一出何等英雄的戏；也不知道青春人生里最难的一课——怎样在没有幸福的时候照样昂然前行，而这幸福，正是生命的绝对精髓所索求、断断不肯被拒的——此刻正教到她的头上。她只知道，眼下这是一桩沉闷的活计——一种冗长腻烦的例行公事，想到它总不会天长地久，人便觉得宽心；于是她就这样走着，那颗坚忍的小小灵魂，无人知晓分毫，走着这条骤然阴云笼罩的、劳碌的路。
-
-===Original===
-It is sad to be obliged to confess that Dr. Rider’s conduct was nothing like so heroical. He, injured and indignant and angry, thought first of all of revenging himself upon Nettie﻿—of proving to her that he would get over it, and that there were women in the world more reasonable than herself. Dr. Marjoribanks, who had already made those advances to the doctor which that poor young fellow had gone to carry the news of, not without elation of heart, on that memorable night, to St. Roque’s, asked Edward to dinner a few days after; and Miss Marjoribanks made herself very agreeable, with just that degree of delicate regard and evident pleasure in his society which is so soothing when one has met with a recent discomfiture. Miss Marjoribanks, it is true, was over thirty, and by no means a Titania. Edward Rider, who had retired from the field in Bessie Christian’s case, and whom Nettie had rejected, asked himself savagely why he should not make an advantageous marriage now, when the chance offered. Old Marjoribanks’s practice and savings, with a not unagreeable, rather clever, middle-aged wife﻿—why should he not take it into consideration? The young doctor thought of that possibility with a certain thrill of cruel pleasure. He said to himself that he would make his fortune, and be revenged on Nettie. Whenever there was a chance of Nettie hearing of it, he paid the most devoted attentions to Miss Marjoribanks. Ready gossips took it up and made the matter public. Everybody agreed it would be an admirable arrangement. “The most sensible thing I’ve heard of for years﻿—step into the old fellow’s practice, and set himself up for life﻿—eh, don’t you think so?﻿—that’s my opinion,” said Mr. Wodehouse. Mr. Wodehouse’s daughters talked over the matter, and settled exactly between themselves what was Miss Marjoribanks’s age, and how much older she was than her supposed suitor﻿—a question always interesting to the female mind. And it was natural that in these circumstances Nettie should come to hear of it all in its full details, with the various comments naturally suggesting themselves thereupon. What Nettie’s opinion was, however, nobody could ever gather; perhaps she thought Dr. Edward was justified in putting an immediate barrier between himself and her. At all events, she was perfectly clear upon the point that it could not have been otherwise, and that no other decision was possible to herself.
-
-===Chinese===
-不得不承认，莱德医生（Dr. Rider）的行止，可远没有这般英雄气概——这是叫人难过的事。他受了伤，愤懑填膺，怒气冲天，头一个念头便是向妮蒂报复——要向她证明他挺得过去，证明这世上有的是比她通情达理的女人。马杰里班克斯医生（Dr. Marjoribanks）早已向医生示过那几番友善的殷勤——就在那个难忘的夜晚，这个可怜的年轻人心里不无得意，赶着把那消息带到圣罗克小屋去报知——过了几天，他便请爱德华来家吃饭；马杰里班克斯小姐招待得十分可意，那份细入毫芒的关切，同他在座时显而易见的欣悦，恰是新近遭了挫败的人最能受用的抚慰。诚然，马杰里班克斯小姐已年过三十，绝算不得一位提泰妮娅（Titania）。爱德华·莱德——他在贝西·克里斯琴（Bessie Christian）那桩事上早已退出战场，又在妮蒂跟前吃了闭门羹——此刻恶狠狠地自问：机会既已送上门来，他为什么不趁此结一门于己有利的亲事？老马杰里班克斯的诊务和积蓄，外加一位并非不讨人喜欢、倒还相当精明的中年妻子——他为什么不该把这笔账盘算盘算？青年医生想到这个可能，心头掠过一阵残忍而快意的震颤。他对自己说：他要立业发家，向妮蒂报复。凡有让妮蒂听闻此事的机会，他便向马杰里班克斯小姐大献殷勤，体贴备至。好事的饶舌者立刻接了过去，把事情张扬得人人皆知。人人都说，这是一桩再妥帖不过的安排。“多少年里头一回听到的明白主意——接手老家伙的诊务，一辈子受用不尽——呃，你不这么想吗？——我是这么看的，”伍德豪斯先生（Mr. Wodehouse）说。伍德豪斯家的女儿们把这件事翻来覆去地议论，并且在她们中间精确地核定出马杰里班克斯小姐的年岁，算出她比那位传闻中的求婚者年长几何——这个问题，向来是女性心窍里顶有趣味的一道题。这样的情势之下，妮蒂自然会把这一切听了个全须全尾，连随之而来的种种评点，也一并入了耳。可是妮蒂作何感想，谁也无从探得；或许她认为，爱德华医生立即在自己与她之间竖起一道屏障，原是情有可原的。无论如何，在这一层上她看得清清楚楚：事情决不可能有别的样子，而她自己，也断无第二重抉择的可能。
-
-===Original===
-The spring lagged on, accordingly, under these circumstances. Those commonplace unalterable days, varied in nothing but the natural fluctuations of making and mending﻿—those evenings with Fred sulky by the fire﻿—always sulky, because deprived by Nettie’s presence of his usual indulgences; or if not so, then enjoying himself after his dismal fashion in his own room, with most likely Susan bearing him company, and the little maiden head of the house left all by herself in the solitary parlour﻿—passed on one by one, each more tedious than the other. It seemed impossible that such heavy hours could last, and prolong themselves into infinitude, as they did; but still one succeeded another in endless hard procession. And Nettie shed back her silky load of hair, and pressed her tiny fingers on her eyes, and went on again, always dauntless. She said to herself, with homely philosophy, that this could not last very long; not with any tragical meaning, but with a recognition of the ordinary laws of nature which young ladies under the pressure of a first disappointment are not apt to recur to. She tried, indeed, to calculate in herself, with forlorn heroism, how long it might be expected to last, and, though she could not fix the period, endeavoured to content herself with the thought that things must eventually fall into their natural condition. In the meantime it was slow and tedious work enough﻿—but they did pass one after another, these inevitable days.
-
-===Chinese===
-于是，春天便在这样的光景里，迟迟地捱着。那些庸常无可更改的日子，除了缝补浆洗里自然的起落消长，再无别的变化——那些夜晚，弗雷德在炉边生着闷气——总是生闷气，因为妮蒂在场，他惯常的放纵便一样也捞不着；若不然，他便在自己屋里，照那套阴郁的路数自寻其乐，多半还有苏珊作陪，而这一家的小小女主人，却孤零零地撇在冷清的客厅里——这些日子一个接一个地过去，一个比一个更磨人。这样的重压的时辰竟能捱下去，竟能像它们那样把自身延展入无穷，似乎万万不能；然而它们依旧一个跟着一个，排成一条无尽而艰难的行列。妮蒂把那头丝缎似的沉甸甸的头发向后掠去，把小小的手指压在眼睛上，随即又干起来，永远无所畏惧。她以一种家常的哲理自语道：这样的光景不会拖得很久；这话并无悲怆之意，只是体认了一种寻常的天理——初遭失意的姑娘们在重压之下，向来不惯于想起这种道理。诚然，她也试着怀着一种孤绝的英雄气，在心里估算这光景还会拖多久；既然定不出期限，她便竭力拿这样的念头安顿自己：万事终归要落回它们的自然之境。在此期间，这实在是够慢、够腻烦的活计——然而这些无从逃避的日子，毕竟一个接一个，挨过去了。
-
-===Original===
-One night Nettie was sitting by herself in the parlour busy over her needlework. Fred and his wife, she thought, were upstairs. They had left her early in the evening﻿—Susan to lie down, being tired﻿—Fred to his ordinary amusements. It was a matter of course, and cost Nettie no special thought. After the children went to bed, she sat all by herself, with her thread and scissors on the table, working on steadily and quietly at the little garment she was making. Her needle flew swift and nimbly; the sleeve of her dress rustled as she moved her arm; her soft breath went and came: but for that regular monotonous movement, and those faint steady sounds of life, it might have been a picture of domestic tranquillity and quiet, and not a living woman with aches in her heart. It did not matter what she was thinking. She was facing life and fortune﻿—indomitable, not to be discouraged. In the silence of the house she sat late over her needlework, anxious to have some special task finished. She heard the mistress of the cottage locking up, but took no notice of that performance, and went on at her work, forgetting time. It got to be very silent in the house and without; not a sound in the rooms where everybody was asleep; not a sound outside, except an occasional rustle of the night wind through the bare willow-branches﻿—deep night and not a creature awake but herself, sitting in the heart of that intense and throbbing silence. Somehow there was a kind of pleasure to Nettie in the isolation which was so impossible to her at other hours. She sat rapt in that laborious quiet as if her busy fingers were under some spell.
-
-===Chinese===
-一天夜里，妮蒂独自坐在客厅里，忙着做她的针线。她想，弗雷德两口子在楼上。傍晚他们很早就撇下了她——苏珊乏了，躺下歇着；弗雷德去寻他日常的消遣。这本是家常便饭，妮蒂不曾多想。孩子们睡下之后，她独自坐着，针线和剪刀搁在桌上，安安静静、稳稳当当，赶做那件小小的衣裳。她的针飞得又快又轻捷；一抬臂，衣袖便窸窣作响；柔和的呼吸一起一伏：若不是那规律而单调的动作，和那几缕微弱而持续的生命之响，这满可以充作一幅居家安恬的图画，而不是一个心口作痛的活生生的女人。她在想什么，原不要紧。她正直面人生与命运——不屈不挠，不受挫阻。在满屋的岑寂里，她坐着做针线，直到深夜，一心要把一件特别的活计赶完。她听见小屋的女主人上锁闩门，却不理会那套章程，照旧做她的活，把时辰都忘了。屋里屋外，渐渐静极了；人人睡熟的那几个房间里，声息全无；外面也听不见什么，只有夜风不时拂过光秃秃的柳条，飒飒一响——夜已深沉，醒着的生灵唯有她自己，坐在那片紧张而悸动的岑寂的中心。也不知为何，这份孤独——在别的时辰她怎么也求之不得的——此刻竟给了妮蒂一种隐隐的快意。她沉在那劳作的静谧里，出了神，仿佛那双忙碌的手指被什么符咒摄住了。
-
-===Original===
-When suddenly she heard a startled motion upstairs, as if someone had got up hastily; then a rustling about the room overhead, which was Susan’s room. After a while, during which Nettie, restored by the sound to all her growing cares, rose instantly to consideration of the question, What had happened now? the door above was stealthily opened, and a footstep came softly down the stair. Nettie put down her work and listened breathlessly. Presently Susan’s head peeped in at the parlour door. After all, then, it was only some restlessness of Susan’s. Nettie took up her work, impatient, perhaps almost disappointed, with the dead calm in which nothing ever happened. Susan came in stealthy, pale, trembling with cold and fright. She came forward to the table in her white nightdress like a faded ghost. “Fred has never come in,” said Susan, in a shivering whisper; “is it very late? He promised he would only be gone an hour. Where *can* he have gone? Nettie, Nettie, don’t sit so quiet and stare at me. I fell asleep, or I should have found it out sooner; all the house is locked up, and he has never come in.”
-
-===Chinese===
-忽然，她听见楼上一阵受惊的响动，仿佛有人匆匆忙忙起了身；随后，头顶那间屋里一阵窸窣的走动——那是苏珊的屋子。过了一阵——这阵子里，那声响把妮蒂唤回到她那与日俱增的种种忧劳之中，她立时便转上这个念头：这回又出了什么事？——楼上的门给悄悄拨开，一个脚步轻轻地下了楼梯。妮蒂放下活计，屏着呼吸听。不多时，苏珊的头从客厅门口探了进来。说到底，不过是苏珊一时睡不安稳罢了。妮蒂重新拾起活计，心里透着不耐——对着这片从无事故的死寂，或许还近乎失望。苏珊走进来，蹑手蹑脚，脸色灰白，又冷又怕，浑身发抖。她一身白色睡衣，走到桌前，像一缕褪了色的幽灵。“弗雷德一直没进来，”苏珊用发颤的耳语说；“很晚了吗？他答应只出去一个钟头的。他*究竟*能上哪儿去了呢？妮蒂，妮蒂，别这么静静坐着，直瞪着我。我方才睡着了，不然早该发觉了；全宅都上了锁，他却一直没进来。”
-
-===Original===
-“If he comes we can unlock the house,” said Nettie. “When did he go out, and why didn’t you tell me? Of course I should have let Mrs. Smith know, not to frighten her; but I told Fred pretty plainly last time that we could not do with such hours. It will make him ill if he does not mind. Go to bed, and I’ll let him in.”
-
-===Chinese===
-“他回来我们再开锁就是，”妮蒂说。“他什么时候出去的，你怎么不告诉我？我自然该先告诉史密斯太太（Mrs. Smith）一声，免得吓着她；可是上回我把话对弗雷德说得很明白：这样的时候，我们消受不起。他再不留神，要闹出病来的。上床去，我来给他开门。”
-
-===Original===
-“Go to bed! it is very easy for you to say so; don’t you know it’s the middle of the night, and as dark as pitch, and my husband out all by himself?” cried Susan. “Oh, Fred, Fred! after all the promises you made, to use me like this again! Do you think I can go upstairs and lie shivering in the dark, and imagining all sorts of dreadful things happening to him? I shall stay here with you till he comes in.”
-
-===Chinese===
-“上床去！你说得倒轻巧；你不知道已是半夜了么，黑得像锅底，我丈夫一个人在外头？”苏珊嚷道。“哦，弗雷德，弗雷德！你许下那么多誓愿，到头来又这样作践我！你想我上得了楼去，在黑暗里哆嗦着躺下，由着脑袋想各样可怕的事落在他身上么？他不进来，我就在这儿陪你守着。”
-
-===Original===
-Nettie entered into no controversy. She got up quietly and fetched a shawl and put it round her shivering sister; then sat down again and took up her needlework. But Susan’s excited nerves could not bear the sight of that occupation. The rustle of Nettie’s softly-moving hand distracted her. “It sounds always like Fred’s step on the way,” said the fretful anxious woman. “Oh, Nettie, Nettie! do open the end window and look out; perhaps he is looking for the light in the windows to guide him straight! It is so dark! Open the shutters, Nettie, and, oh, do look out and see! Where do you suppose he can have gone to? I feel such a pang at my heart, I believe I shall die.”
-
-===Chinese===
-妮蒂没有争辩。她悄悄起身，取来一条披巾，围上她那位抖个不停的姐姐；然后重新坐下，拿起针线。可是苏珊那绷紧的神经，受不了这副劳作的景象。妮蒂那只轻柔移动的手发出的窸窣声，搅得她心神不定。“那声音听着，总像是弗雷德走在半路上，”这个焦灼不安的女人说。“哦，妮蒂，妮蒂！把头窗打开，往外看看吧；说不定他正望着窗户里的灯亮，好照直走回来呢！天太黑了！把护窗板拉开，妮蒂，哦，快朝外看看呀！你猜他会上哪儿去了呢？我心口这样一阵阵地疼，我想我要死了。”
-
-===Original===
-“Oh, no, you will not die,” said Nettie. “Take a book and read, or do something. We know what is about the worst that will happen to Fred. He will come home *like that* you know, as he did before. We can’t mend it, but we need not break our hearts over it. Lie down on the sofa, and put up your feet and wrap the shawl round you if you won’t go to bed. I can fancy all very well how it will be. It is nothing new, Susan, that you should break your heart.”
-
-===Chinese===
-“哦，不会的，你死不了，”妮蒂说。“拿本书读读，或是找点事做。弗雷德顶坏的结局是什么，我们心里有数。他到家时，还是会是*那副模样*，你知道的，跟从前一样。这我们改变不了，可也不必为它哭碎了心。你要是不肯上床，就在沙发上躺下，脚翘起来，披巾裹在身上。往后是什么情形，我全想象得出。你这样伤心断肠，苏珊，早不是头一回了。”
-
-===Original===
-“It’s you that have no feeling. Oh, Nettie, how hard you are! I don’t believe you know what it is to love anybody,” said Susan. “Hark! is that someone coming now?”
-
-===Chinese===
-“没心肝的是你。哦，妮蒂，你的心多硬啊！我不信你懂得爱一个人是怎么回事，”苏珊说。“听！这会儿可是有人来了？”
-
-===Original===
-They thought someone was coming fifty times in the course of that dreadful lingering night. Nobody came; the silence closed in deeper and deeper around the two silent women. All the world﻿—everything round about them, to the veriest atom﻿—seemed asleep. The cricket had stopped his chirrup in the kitchen, and no mouse stirred in the slumbering house. By times Susan dozed on the sofa, shivering, notwithstanding her shawl, and Nettie took up her needlework for the moment to distract her thoughts. When Susan started from these snatches of slumber, she importuned her sister with ceaseless questions and entreaties. Where had he gone?﻿—where did Nettie imagine he could have gone?﻿—and oh! would she go to the window and look out to see if anyone was coming, or put the candle to the window to guide him, if perhaps he might have lost the way? At last the terrible pale dawn came in and took the light out of Nettie’s candle. The two looked at each other, and acknowledged with a mutual start that the night was over. They had watched these long hours through with sentiments very different; now a certain thrill of sympathy drew Nettie nearer to her sister. It was daylight again, remorseless and uncompromising, and where was Fred, who loved the darkness? He had little money and less credit in the limited place where himself and his story were known. What could have become of him? Nettie acknowledged that there was ground for anxiety. She folded up her work and put out her candle, and promptly took into consideration what she could do.
-
-===Chinese===
-那个可怕而缠磨不尽的长夜里，她们五十次当有人来了。谁也没有来；寂静在那两个默然的女人四周，围拢得越来越深。整个世界——她们周遭的一切，直到最细小的一粒微尘——仿佛都睡熟了。厨房里蟋蟀的唧唧声止了，沉睡的宅子里连一只耗子也不曾动弹。苏珊不时在沙发上打着盹，裹着披巾仍冷得发抖；妮蒂便趁这空当拿起针线，好岔开心思。每当苏珊从这断续的小睡里惊起，她便缠住妹妹，问个没完，求个不住。他上哪儿去了？——妮蒂想他会上哪儿去了？——还有，哦！她可肯到窗口瞧瞧有没有人来，或是把蜡烛举到窗口给他引个亮——说不定他迷了路呢？末了，那可怕的、灰白的黎明渗了进来，把妮蒂烛上的光夺走了。两人彼此对望，一齐一惊，都认了：夜尽了。这许多时辰，她们怀着迥然不同的心绪守了过来；此刻，一丝同情的震颤，把妮蒂向姐姐身边拉近了。天光又亮了，不容情，也不容商议；而那个贪恋黑暗的弗雷德，人在何处？在这方圆有限的地方——他本人同他的底细无人不晓——他钱囊瘪瘪，信誉更薄。他能落到什么地步呢？妮蒂承认，这一层忧惧是有根有据的。她把活计叠起，吹熄蜡烛，随即盘算起自己能做什么来。
-
-===Original===
-“If you will go to bed, Susan, I shall go out and look for him,” said Nettie. “He might have stumbled in the field and fallen asleep. Men have done such things before now, and been none the worse for it. If you will go and lie down, I’ll see after it, Susan. Now it’s daylight, you know, no great harm can happen to him. Come and lie down, and leave me to look for Fred.”
-
-===Chinese===
-“你要是肯上床去，苏珊，我就出门找他去，”妮蒂说。“他兴许在野地里绊了一跤，就地睡着了。从前也有男人出过这样的事，并没因此吃半点亏。你肯去躺下，这事就归我，苏珊。你知道，如今天亮了，他吃不了多大亏。来，躺下歇着，找弗雷德的事，交给我。”
-
-===Original===
-“But you don’t know where to go, and he won’t like to have you going after him. Nettie, send to Edward,” said Susan; “he ought to come and look after his brother: he ought to have done it all through, and not to have left us to manage everything; and he hasn’t even been to see us for ever so long. But send to Edward, Nettie﻿—it’s his business. For Fred won’t like to have you going after him, and you don’t know where to go.”
-
-===Chinese===
-“可你不知道往哪儿去，他也不愿意你跟着他跑。妮蒂，打发人叫爱德华去吧，”苏珊说；“他本该来看看他哥哥的：这事从头到尾都该他来，不该把样样事撂给我们料理；他连这么久都没上门来看过我们。可是打发人叫爱德华去吧，妮蒂——这本是他的事。弗雷德不愿意你跟着他跑，你也不知道往哪儿去。”
-
-===Original===
-“Fred must have me going after him whether he likes it or no,” said Nettie, sharply, “and I shall not send to Dr. Edward. You choose to insult him whenever you can, and then you think it is his business to look after his brother. Go to bed, and leave it to me. I can’t leave you shivering here, to catch something, and be ill, and laid up for weeks. I want to get my bonnet on, and to see you in bed. Make haste, and come upstairs with me.”
-
-===Chinese===
-“不管弗雷德乐意不乐意，他都得由着我去跟他，”妮蒂尖声说，“我也不会打发人去请爱德华医生（Dr. Edward）。你们逮着机会就作践他，末了倒认为照看他哥哥是他分内的事。上床去，把事交给我。我不能让你在这儿抖着，受了寒，害起病来，一躺几个礼拜。我要戴上帽子，还得看着你上了床。快些，跟我上楼去。”
-
-===Original===
-Susan obeyed with some mutterings of inarticulate discontent. The daylight, after the first shock of finding that the night was really over, brought some comfort to her foolish heart. She thought that as Nettie said “no more harm” could come to him, he must be sleeping somewhere, the foolish fellow. She thought most likely Nettie was right, and that she had best go to bed to consume the weary time till there could be something heard of him; and Nettie, of course, would find it all out.
-
-===Chinese===
-苏珊依从了，嘴里含含糊糊咕哝出几句不平。天光，在头一阵“夜果真过去了”的震悚之后，给她那颗愚直的心带来几分安慰。她想，既然妮蒂说了他再出不了“大亏”，那他准是在什么地方睡着了呢，这个傻家伙。她想，多半还是妮蒂有理，她顶好上床去，把那倦人的时辰消磨过去，等有了他的什么消息再说；而这消息，妮蒂自然会打探得一清二楚。
-
-===Original===
-Such was the arrangement accordingly. Susan covered herself up warm, and lay thinking all she should say to him when he came home, and how she certainly never would again let him go out and keep it secret from Nettie. Nettie, for her part, bathed her hot eyes, put on her bonnet, and went out, quietly undoing all the bolts and bars, into the chill morning world, where nobody was yet awake. She was a little uncertain which way to turn, but noway uncertain of her business. Whether he had gone into the town, or towards the low quarter by the banks of the canal, she felt it difficult to conclude. But remembering her own suggestion that he might have stumbled in the field, and fallen asleep there, she took her way across the misty grass. It was still spring, and a little hoarfrost crisped the wintry sod. Everything lay forlorn and chill under the leaden morning skies﻿—not even an early market-cart disturbed the echoes. When the cock crew somewhere, it startled Nettie. She went like a spectre across the misty fields, looking down into the ditches and all the inequalities of the way. On the other side lay the canal, not visible, except by the line of road that wound beside it, from the dead flat around. She bent her steps in that direction, thinking of a certain mean little tavern which, somehow, when she saw it, she had associated with Fred﻿—a place where the men at the door looked slovenly and heated, like Fred himself, and lounged with their hands in their pockets at noon of working-days. Some instinct guided Nettie there.
-
-===Chinese===
-事情便这样定下了。苏珊把自己裹得暖暖的，躺着反复思量：等他回家时她要说的所有话，以及她断断乎再不会放他出门、还瞒着妮蒂了。妮蒂那边，洗了洗发烫的眼睛，戴上帽子，悄没声地拔开一重重门闩，走进那个清寒的晨的世界——那里还没有一个人醒来。往哪头走，她略有点拿不定；至于要办的事，她没有半分游移。他是进了镇子，还是奔运河岸边那片下等街坊去了，她觉得难以断定。可她记起自己那句揣度——他兴许绊倒在野地里，就地睡熟了——便踩着雾蒙蒙的草地，一路走去。时令还在早春，一层薄薄的白霜，把那犹带寒意的草皮冻得发脆。铅灰色的晨天底下，万物凄惶而清冷——连一辆赶早的菜市马车也不曾搅动这片空寂。不知何处一声鸡啼，倒叫妮蒂吃了一惊。她像个魅影一般穿过雾里的田野，一路低头察看沟渠，和道上每一处高低不平。运河卧在那一头，在四周死平的旷野上，除了贴着它蜿蜒的那一线道路，什么也望不见。她朝着那个方向迈步，心里想着某一家寒伧的小酒馆——不知怎么，她每次望见它，总把它同弗雷德连在一处——那地方，门口的汉子们一个个邋里邋遢、热汗蒸腾，像极了弗雷德本人，大白天做活的时辰，也把手插在口袋里，懒懒地荡着。一种直觉，把妮蒂引往了那里。
-
-===Original===
-But she had no need to go so far. Before she reached that place the first sounds of life that she had yet heard attracted Nettie’s attention. They came from a boat which lay in the canal, in which the bargemen seemed preparing to start on their day’s journey. Some men were leisurely leading forward the horses to the towing-path, while two in the boat were preparing for their start inside. All at once a strange cry rang into the still, chill air﻿—such a cry as startles all who can hear it. The men with the horses hurried forward to the edge of the canal, the bargemen hung over the side of their boat; visible excitement rose among them about something there. Nettie, never afraid, was less timid than ever this morning. Without thinking of the risk of trusting herself with these rude fellows alone, she went straight forward into the midst of them with a curiosity for which she could scarcely account; not anxiety, only a certain wonder and impatience, possessed her to see what they had here.
-
-===Chinese===
-可她不必走那么远。还没走到那地方，她至今听到的头一缕人世的声息，便引住了妮蒂的注意。声息来自运河里泊着的一条船，船上的船夫们似乎正准备动身，开始他们一天的行程。几个人慢悠悠地把马往纤道上牵，船里还有两个，正在舱内作动身的准备。蓦然间，一声怪叫在静冷的空气里荡开——那样的叫声，凡听得见的人无不心惊。牵马的人们急急赶到运河边上，船夫们扒着船舷探出身去；那里有什么东西，在他们中间激起一阵看得出的骚动。妮蒂素来不怕，这天早晨比平日更无怯意。她全不想想，孤身把自己交给这伙粗汉会有什么险处，径直走进他们当中，怀着一种连自己也说不明白的好奇；攫住她的并非忧惧，只是一阵说不出的诧异与焦切，要看他们这里到底得了什么。
-
-===Original===
-What had they there?﻿—not a man﻿—a dreadful drowned image, all soiled and swollen﻿—a squalid tragic form, immovable, never to move more. Nettie did not need to look at the dread, uncovered, upturned face. The moment she saw the vague shape of it rising against the side of the boat, a heap of dead limbs, recognisable only as something human, the terrible truth flashed upon Nettie. She had found not him, but It. She saw nothing more for one awful moment﻿—heaven and earth reeling and circling around her, and a horror of darkness on her eyes. Then the cold light opened up again﻿—the group of living creatures against the colourless skies, the dead creature staring and ghastly, with awful dead eyes gazing blank into the shuddering day. The girl steadied herself as she could on the brink of the sluggish current, and collected her thoughts. The conclusion to her search, and answer to all her questions, lay, not to be doubted or questioned, before her. She dared not yield to her own horror, or grief, or dismay. Susan sleeping, unsuspicious, in full trust of his return﻿—the slumbering house into which this dreadful figure must be carried﻿—obliterated all personal impressions from Nettie’s mind. She explained to the amazed group who and what the dead man was﻿—where he must be brought to﻿—instantly, silently, before the world was awake. She watched them lay the heavy form upon a board, and took off her own shawl to lay over it, to conceal it from the face of day. Then she went on before them, with her tiny figure in its girlish dress, like a child in the shadow of the rough but pitying group that followed. Nettie did not know why the wind went so chill to her heart after she had taken off her shawl. She did not see the unequal sod under her feet as she went back upon that dread and solemn road. Nothing in the world but what she had to do occupied the throbbing heroic heart. There was nobody else to do it. How could the girl help but execute the work put into her hand? Thinking neither of the hardship nor the horror of such dread work falling to her lot, but only this, that she must do it, Nettie took home to the unconscious sleeping cottage that thing which was Fred Rider; no heavier on his bearers’ hands today than he had been already for years of his wasted life.
-
-===Chinese===
-他们那里得了什么？——不是一个人——是一幅可怖的溺亡的形骸，浑身污胀——一具褴褛惨烈的躯壳，僵着，从此再不会动了。那张骇人的、袒露的、朝天仰着的脸，妮蒂不必去看。那模糊的形影刚在船舷边冒起——一堆死去的肢体，只认得出是人的形状——那可怕的真相，便电光一般击中了妮蒂。她找到的不是他，而是它。有那么一个骇人的瞬间，她眼前一无所见——天旋地转，绕着她颠簸回旋，一片黑暗的恐怖罩上了她的眼睛。随后，那冷光又豁然张开——一群活着的生灵衬着没有颜色的天空，那死去的东西直挺挺瞪着，惨白骇人，一双死去的眼睛，空茫茫地凝进这个战栗的白昼。姑娘在那滞缓的水流边上，勉力站稳身子，收拢了心神。她这场寻找的归结，她一切疑问的答案，就摆在眼前，不容置疑，也无从追问。她不敢向自己的恐怖、悲哀或惊惶低头。苏珊还睡着，全无疑心，满心笃信他就要回来——那座沉睡的小屋，这具可怕的形骸早晚要抬进去——这一切，把妮蒂心头切身的种种感应全抹去了。她即刻、悄然地——赶在世人未醒之前——向那惊呆的一群说明：死者是谁，是什么样的人，该把他抬到哪儿去。她看着他们把那沉重的身躯放上木板，又解下自己的披巾覆在上面，把它从天光眼前遮住。随后她走在他们前头，那娇小的身影裹在少女的衣裙里，衬着后面那群粗豪而怀着怜悯的汉子，倒像个孩子。妮蒂不明白，为什么解下披巾之后，那风一阵阵直凉进她的心口。她踏上那条可怖而肃穆的归途，也不曾看见脚下高低不平的草皮。除了她非做不可的事，世上再没有任何东西能撼住那颗悸动的英雄之心。没有旁人能做。这样一副交到她手里的活计，这姑娘又怎能不把它完成呢？这件可怕的差事落到她的命里，是何等艰苦、何等恐怖，她一概不去想；她只想一件事：她必须做。妮蒂就这样把那件东西——那便是弗雷德·莱德——抬回了那座浑然不觉的沉睡小屋；今天压在抬尸人手上的他，并不比他蹉跎岁月、潦倒半生里累年压在旁人身上的分量，更重一分。
-
 ## The Doctor’s Family / 医生的家人
 
-## The Rector / 牧师
+### I / 一
+
+===Original===
+Young Dr. Rider lived in the new quarter of Carlingford: had he aimed at a reputation in society, he could not possibly have done a more foolish thing; but such was not his leading motive. The young man, being but young, aimed at a practice. He was not particular in the meantime as to the streets in which his patients dwelt. A new house, gazing with all its windows over a brick-field, was as interesting to the young surgeon as if it had been one of those exclusive houses in Grange Lane, where the aristocracy of Carlingford lived retired within their garden walls. His own establishment, though sufficiently comfortable, was of a kind utterly to shock the feelings of the refined community: a corner house, with a surgery round the corner, throwing the gleam of its red lamp over all that chaotic district of half-formed streets and full-developed brick-fields, with its night-bell prominent, and young Rider’s name on a staring brass plate, with mysterious initials after it. M.R.C.S. the unhappy young man had been seduced to put after his name upon that brass plate, though he was really Dr. Rider, a physician, if not an experienced one. Friends had advised him that in such districts people were afraid of physicians, associating only with dread adumbrations of a guinea a visit that miscomprehended name; so, with a pang, the young surgeon had put his degree in his pocket, and put up with the inferior distinction. Of course, Dr. Marjoribanks had all the patronage of Grange Lane. The great people were infatuated about that snuffy old Scotchman﻿—a man behind his day, who had rusted and grown old among the soft diseases of Carlingford, where sharp practice was so seldom necessary; and no opening appeared for young Rider except in the new district, in the smug corner house, with the surgery and the red lamp, and M.R.C.S. on a brass plate on his door.
+
+If you can imagine that the young man bowed his spirit to this without a struggle, you do the poor young fellow injustice. He had been hard enough put to it at divers periods of his life. Ambition had not been possible for him either in one shape or another. Some people said he had a vulgar mind when he subsided into that house; other people declared him a shabby fellow when he found out, after the hardest night’s thought he ever went through in his life, that he durst not ask Bessie Christian to marry him. You don’t suppose that he did not know in his secret heart, and feel tingling through every vein, those words which nobody ever said to his face? But he could not help it. He could only make an indignant gulp of his resentment and shame, which were shame and resentment at himself for wanting the courage to dare everything, as well as at other people for finding him out, and go on with his work as he best could. He was not a hero nor a martyr; men made of that stuff have large compensations. He was an ordinary individual, with no sublimity in him, and no compensation to speak of for his sufferings﻿—no consciousness of lofty right-doing, or of a course of action superior to the world.
+
+Perhaps you would prefer to go upstairs and see for yourself what was the skeleton in Edward Rider’s cupboard, rather than have it described to you. His drag came to the door an hour ago, and he went off with Care sitting behind him, and a certain angry pang aching in his heart, which perhaps Bessie Christian’s wedding-veil, seen far off in church yesterday, might have something to do with. His looks were rather black as he twitched the reins out of his little groom’s hands, and went off at a startling pace, which was almost the only consolation the young fellow had. Now that he is certainly gone, and the coast clear, we may go upstairs. It is true he all but kicked the curate down for taking a similar liberty, but we who are less visible may venture while he is away.
+
+===Chinese===
+年轻的莱德（Rider）医生住在卡林福德（Carlingford）的新区：倘若他志在博取社交界的名声，那便再没有比这更愚蠢的做法了；不过这并非他的主要动机。年轻人毕竟年轻，一心想的是开业行医。眼下他还不在乎病人住在哪几条街上。一幢新屋，纵然满窗对着一片砖场，在这位年轻外科医生眼里，也同格兰奇巷（Grange Lane）那些高门独院的宅邸一样有吸引力——卡林福德的显贵们正是在那些花园围墙之内深居简出。他自己的宅子虽说相当舒适，却属于那种足以叫讲究风雅的街坊惊骇莫名的类型：一幢街角屋，拐角处设着诊室，红灯光芒洒遍那片杂乱无章的地界——那里的街道才起了个头，砖场却已大具规模；夜铃装得惹眼，一块刺眼的黄铜门牌上刻着年轻莱德的大名，名字后头还缀着几个神秘的缩写字母。那块铜牌上，这位不走运的年轻人是受了人劝诱，才在自己名字后面添上 M.R.C.S.（皇家外科医学会会员）字样的，其实他是莱德医生——一位内科医师，纵然还称不上经验老到。朋友们劝过他：在这种地界，人们见了内科医生就害怕，一听到这名称，联想到的只是每次诊金一畿尼（guinea）的模糊而可怕的影子；于是这位年轻外科医生忍着刺痛，把博士学位揣进了口袋，屈就了这个低一等的头衔。当然啦，格兰奇巷的病家恩顾，全在马杰里班克斯（Marjoribanks）医生手里。大人物们对那位鼻烟渍斑斑的苏格兰老头迷得很——一个落在时代后面的人，在卡林福德那些温吞小病中间生了锈、老了去，而这地方难得有一回用得着动刀子的外科场面；年轻的莱德除了新区的这幢整洁气派的街角屋——带着诊室和红灯，门上铜牌刻着 M.R.C.S.——再没有别的出路了。
+
+倘若你以为这个年轻人毫无挣扎便向这命运低下了头，那你就冤枉了这可怜的小伙子。他一生的好几个关口，日子都熬得着实够呛。无论以哪种形式出现的抱负，都不曾对他敞开过。他落进那幢房子安身，有人说他志趣庸俗；当他熬过平生最艰难的一夜苦思、发现自己终究不敢开口求贝西·克里斯琴（Bessie Christian）嫁给他时，又有人骂他是个没出息的家伙。你总不至于以为，那些从没有人当面说破的话，他心底就毫无知觉、不觉得每一根血管里都刺痒难当吧？可他无可奈何。他只能把满腔的怨愤与羞惭愤愤地一口咽下——那羞惭与怨愤，一半冲着自己：恨自己缺少豁出一切去的胆量；一半冲着旁人：恨他们把他的底细看了出来——然后照旧尽其所能做他的营生。他不是英雄，也不是殉道者；那种材料做成的人自有丰厚的补偿。他是个寻常人，胸中没有半点崇高气，受的苦也谈不上什么补偿——既没有自觉行事高洁的快意，也没有自以为立身行世高出于世人的意识。
+
+或许你宁可亲自上楼去，看一看爱德华·莱德“衣橱里的骷髅”（skeleton in the cupboard，即家丑）究竟是什么模样，也不愿听人转述。一个钟头以前，他的马车来到门前，他载着坐在身后的愁神（Care）驱车而去，心头窝着一阵恼怒的隐痛——这或许与昨天在教堂里远远望见的贝西·克里斯琴的婚礼头纱不无干系。他从小马倌手里夺过缰绳时，脸色相当阴沉，随即以惊人的速度疾驰而去——这几乎是这小伙子仅有的一点安慰了。如今他确已走远，四下无人，我们可以上楼去了。不错，方才那位副牧师只因斗胆做了同样的事，就险些被他一脚踹下楼去；但我们这些不易被看见的访客，趁他不在，不妨冒险一试。
+
+===Original===
+This skeleton is not in a cupboard. It is in an upstairs room, comfortable enough, but heated, close, unwholesome﻿—a place from which, even when the window is open, the fresh air seems shut out. There is no fresh air nor current of life in this stifling place. There is a fire, though it is not cold﻿—a sofa near the fire﻿—a sickening heavy smell of abiding tobacco﻿—not light whiffs of smoke, such as accompany a man’s labours, but a dead pall of idle heavy vapour; and in the midst of all a man stretched lazily on the sofa, with his pipe laid on the table beside him, and a book in his soft, boneless, nerveless hands. A large man, interpenetrated with smoke and idleness and a certain dreary sodden dissipation, heated yet unexcited, reading a novel he has read half-a-dozen times before. He turns his bemused eyes to the door when his invisible visitors enter. He fancies he hears someone coming, but will not take the trouble to rise and see who is there﻿—so, instead of that exertion, he takes up his pipe, knocks the ashes out of it upon his book, fills it with coarse tobacco, and stretches his long arm over the shoulder of the sofa for a light. His feet are in slippers, his person clothed in a greasy old coat, his linen soiled and untidy. That is the skeleton in young Rider’s house.
+
+The servants, you may be sure, knew all about this unwelcome visitor. They went with bottles and jugs secretly to bring him what he wanted; they went to the circulating library for him; they let him in when he had been out in the twilight all shabby and slovenly. They would not be human if they did not talk about him. They say he is very good-natured, poor gentleman﻿—always has a pleasant word﻿—is nobody’s enemy but his own; and to see how “the doctor do look at him, and he his own brother as was brought up with him,” is dreadful, to be sure.
+
+All this young Rider takes silently, never saying a word about it to any human creature. He seems to know by intuition what all these people say of him, as he drives about furiously in his drag from patient to patient; and wherever he goes, as plain, nay, far more distinctly than the actual prospect before him, he sees that sofa, that dusty slow-burning fire﻿—that pipe, with the little heap of ashes knocked out of it upon the table﻿—that wasted ruined life chafing him to desperation with its dismal content. It is very true that it would have been sadly imprudent of the young man to go to the little house in Grove Street a year ago, and tell Bessie Christian he was very fond of her, and that somehow for her love he would manage to provide for those old people whom that cheerful little woman toiled to maintain. It was a thing not to be done in any way you could contemplate it; and with a heartache the poor young doctor had turned his horse’s head away from Grove Street, and left Bessie to toil on in her poverty. Bessie had escaped all that nowadays; but who could have forewarned the poor doctor that his elder brother, once the hope of the family﻿—that clever Fred, whom all the others had been postponed to﻿—he who with his evil reputation had driven poor Edward out of his first practice, and sent him to begin life a second time at Carlingford﻿—was to drop listlessly in again, and lay a harder burden than a harmless old father-in-law upon the young man’s hands﻿—a burden which no grateful Bessie shared and sweetened? No wonder black Care sat at the young doctor’s back as he drove at that dangerous pace through the new, encumbered streets. He might have broken his neck over those heaps of brick and mortar, and it is doubtful whether he would have greatly cared.
+
+===Chinese===
+这具骷髅并不在衣橱里。它在楼上的一个房间里——那房间够舒适，却燥热、憋闷、于健康有损，即便开着窗，清新的空气也仿佛被关在窗外。这个令人窒息的地方，既没有新鲜空气，也没有生活的气流。屋里生着火，虽然天并不冷——火旁一张沙发——一股经年不散、叫人恶心的浓重烟味——不是伴随人劳作的那种轻烟细缕，而是一层死气沉沉、又厚又重的浊雾；而这一切的中央，一个男人懒洋洋地摊在沙发上，烟斗搁在身旁桌上，一双绵软无力、仿佛没有骨头没有筋络的手里捧着一本书。好一条大汉，浑身浸透了烟雾、懒惰和一种阴郁昏沉的放浪习气，燥热却打不起精神，正读着一本已经读过五六遍的小说。看不见的访客进来时，他把惺忪的醉眼转向门口。他仿佛听见有人来，却懒得起身看看是谁——于是省了那份劳神，转而拿起烟斗，把烟灰磕在书上，装上粗劣的烟丝，再从沙发靠背上探出长胳膊去点火。他趿着拖鞋，身上裹一件油腻的旧外套，内衣又脏又乱。这就是年轻的莱德家里那具骷髅。
+
+不用说，佣人们对这位不受欢迎的客人的底细知道得一清二楚。他们偷偷拿着瓶瓶罐罐，把他要的东西一样样买回来；替他跑流通图书馆；他趁着暮色在外头逛得衣衫寒碜、形容邋遢回来时，替他开门。他们若不议论他，就不成其为佣人了。他们说，这位可怜的先生脾气顶好——开口从来和和气气——从不错害人，只害自己；至于瞧着“大夫那样拿眼瞪他——他又是一块儿长大的亲哥哥”，那光景实在叫人心里发沉，这没得说。
+
+这一切，年轻的莱德都默默咽下，从不对任何人吐露半个字。他驾着马车，风风火火地从一家病人赶到另一家，却仿佛凭直觉就知道这些人背后怎样议论他；而且无论走到哪里，那沙发，那蒙着灰尘、慢慢燃着的炉火——那支烟斗，连磕出来的一小堆烟灰都还留在桌上——那条苟延残喘、毁掉了的性命，都以它凄惨的知足煎熬着他，把他逼向绝望，这一切比眼前的实景还要分明，不，分明得多。的确，倘若一年前他就跑到格罗夫街（Grove Street）那所小房子去，对贝西·克里斯琴说他十分爱她，说为了她的爱，他总有法子养活那位快活的小妇人辛辛苦苦赡养的那几位老人，那实在是再冒失不过的事。无论从哪个角度想，这都是万万做不得的；于是可怜的年轻医生怀着心痛，掉转马头离开了格罗夫街，任凭贝西在贫困中继续操劳。如今贝西已经躲开了这一切；可谁能预先告诉这位可怜的医生：他的哥哥——一家子往日的指望，那位众人都得让他三分的聪明弗雷德（Fred）——正是凭着一身劣迹把可怜的爱德华从最初开业的诊所里挤出去、逼他到卡林福德从头再来一遍的人——竟会无精打采地重新晃了回来，压到年轻人手上，成为比一位不碍事的老岳父更沉的担子——而这副担子，再没有知恩的贝西来分担、来化苦为甜？难怪年轻医生以那样危险的速度驱车穿过新区那些壅塞的街道时，黑色的愁神坐在他的背后。他本可能在那一堆堆砖头灰浆上摔断脖子，而且很难说他会有多在乎。
+
+===Original===
+When Dr. Rider went home that night, the first sight he saw when he pulled up at his own door was his brother’s large indolent shabby figure prowling up the street. In the temper he was then in, this was not likely to soothe him. It was not a much-frequented street, but the young doctor knew instinctively that his visitor had been away in the heart of the town at the booksellers’ shops buying cheap novels, and ordering them magnificently to be sent to Dr. Rider’s; and could guess the curious questions and large answers which had followed. He sprang to the ground with a painful suppressed indignation, intensified by many mingled feelings, and waited the arrival of the maudlin wanderer. Ah me! one might have had some consolation in the burden freely undertaken for love’s sake, and by love’s self shared and lightened: but this load of disgrace and ruin which nobody could take part of﻿—which it was misery so much as to think that anybody knew of﻿—the doctor’s fraternal sentiments, blunted by absence and injury, were not strong enough to bear that weight.
+
+“So, Fred, you have been out,” said Dr. Rider, moodily, as he stood aside on his own threshold to let his brother pass in﻿—not with the courtesy of a host, but the precaution of a jailer, to see him safe before he himself entered and closed the door.
+
+“Yes, you can’t expect a man to sit in the house forever,” said the prodigal, stumbling in to his brother’s favourite sitting-room, where everything was tidy and comfortable for the brief leisure of the hardworking man. The man who did no work threw himself heavily into the doctor’s easy-chair, and rolled his bemused eyes round upon his brother’s household gods. Those bookshelves with a bust at either corner, those red curtains drawn across the window, those prints on the walls﻿—all once so pleasant to the doctor’s eyes﻿—took a certain air of squalor and wretchedness tonight which sickened him to look at. The lamp flared wildly with an untrimmed wick, or at least Dr. Rider thought so; and threw a hideous profile of the intruder upon the wall behind him. The hearth was cold, with that chill, of sentiment rather than reality, naturally belonging to a summer night. Instead of a familiar place where rest and tranquillity awaited him, that room, the only vision of home which the poor young fellow possessed, hardened into four walls, and so many chairs and tables, in the doctor’s troubled eyes.
+
+===Chinese===
+那天夜里莱德医生回家，在自家门口勒住马时，第一眼看见的，就是哥哥那高大、懒散、寒碜的身影正沿着街逡巡而来。以他当时的心境，这景象断不能让他心平气和。这条街本就行人寥寥，可年轻医生凭直觉就知道：这位客人进城到市中心的书店去了，买的是廉价小说，还大气地吩咐把书送到莱德医生府上；他也能猜得到随后招来的那些好奇的盘问与夸下海口的回答。他跳下马车，一腔压抑的怒火灼灼作痛，又有种种心绪交缠，愈发难忍，便站在那儿等那位醉意昏昏、自怨自艾的游荡者到来。唉！倘若那副担子是看在爱的份上甘愿挑起的，又有爱亲手来分担、来减轻，人或许还能从中得些安慰；可眼下这副耻辱与破败的重负，无人能替他分担一角——哪怕仅仅想到有人知道，便已苦不堪言——而这位医生的手足之情，久经离散与亏欠，早已磨钝，担不起这样的分量。
+
+“这么说，弗雷德，你出门了。”莱德医生闷闷地说，一边侧身在自家门槛上让哥哥进屋——那不是主人的客套，倒是狱卒的戒备：要先看着他安稳进去，自己才进门关门。
+
+“是啊，你总不能指望一个人成天枯坐在屋里。”浪子答道，跌跌撞撞进了弟弟那间心爱的起居室——为了这位苦干人难得的片刻闲暇，屋里的一切都收拾得整洁舒适。这个什么活也不干的人，一屁股沉沉陷进医生的安乐椅，昏花的醉眼滴溜溜转着，打量弟弟满屋的心爱陈设。那些书架，两端各立一尊胸像；那些红窗帘，拢在窗前；墙上那些版画——件件从前在医生眼里何等悦目——今晚却透出一股寒酸凄凉的气息，看得他心里发呕。灯芯没剪，灯焰乱蹿，至少莱德医生是这么觉得；灯光把闯入者一副狰狞的侧影投在他身后的墙上。炉膛是冷的——那是夏夜天然带有的寒意，与其说是真冷，不如说是心里觉出的冷。这间屋子，原是这可怜小伙子唯一可称作“家”的图景，原该是安歇与宁静等着他的熟悉去处，此刻在医生烦乱的眼中，却硬化成四面墙壁，外加几件桌椅。
+
+===Original===
+But it bore a different aspect in the eyes of his maudlin brother. Looking round with those bewildered orbs, all this appeared luxury to the wanderer. Mentally he appraised the prints over the mantelshelf, and reckoned how much of *his* luxuries might be purchased out of them. That was all so much money wasted by the Croesus before him. What a mint of money the fellow must be making; and grudged a little comfort to his brother, his elder brother, the cleverest of the family! The dull exasperation of selfishness woke in the mind of the self-ruined man!
+
+“You’re snug enough here,” he exclaimed, “though you shut me in upstairs to burrow out of sight. By Jove! as if I were not good enough to face your Carlingford patients. I’ve had a better practice in my day than ever you’ll see, my fine fellow, with your beggarly M.R.C.S. And you’d have me shut myself up in my garret into the bargain! You’re ashamed of me, forsooth! You can go spending money on that rubbish there, and can’t pay a tailor’s bill for your elder brother; and as for introducing me in this wretched hole of a place, and letting me pick up a little money for myself﻿—I, a man with twice the experience in the profession that you have﻿—”
+
+“Fred, stop that,” cried the doctor﻿—“I’ve had about enough. Look here﻿—I can’t deny you shelter and what you call necessaries, because you’re my brother; but I won’t submit to be ruined a second time by any man. If I am ever to do any good in this world﻿—and whether I do any good or not,” he added fiercely, “I’ll not have my good name tarnished and my work interfered with *again*. I don’t care two straws for my life. It’s hard enough﻿—as hard as a treadmill, and never a drop of consolation in the cup; though I might have had that if I had been anything but a fool. But look here, I do care for my practice﻿—I won’t have you put your confounded spoke in my wheel again. Keep on in your own way; smoke and drink and dream if you will; but I’ll stand no interference with my work﻿—and that I tell you once for all.”
+
+===Chinese===
+可在他那醉意昏昏的哥哥眼里，这屋子却全然是另一副面目。这位游荡者睁着一双迷离醉眼四下一扫，只觉得处处是奢华。他心里悄悄给壁炉架上方的那些版画估了价，盘算着从这里头能变卖出多少*他自己的*享受来。在他看来，这统统是眼前那位克罗伊斯（Croesus）老爷白白糟蹋掉的钱。这家伙不知挣着多大的金山；竟连一点舒坦都舍不得分给亲兄弟——给他哥哥，给全家最聪明的这一个！自私自利的郁郁怒火，在这个自毁前程的人心里醒了过来！
+
+“你这屋子够舒服的啊，”他嚷道，“倒把我关在楼上，像土拨鼠似的藏着不见人。老天爷！倒像我不配见你卡林福德的病人似的。想当年我行的医，比你这辈子能见着的都大，我的好老弟，凭你那寒碜的 M.R.C.S.。你还得寸进尺，要我把自己锁进阁楼里去！你还嫌我丢人现眼呢，真是岂有此理！你有钱去添那边那堆破烂，却付不出你亲哥哥的裁缝账；至于在这个寒碜得可怜的地方替我引荐引荐，让我自己捞几个钱花——凭我在这一行里的经验比你多一倍——”
+
+“弗雷德，住口，”医生喝道，“我受够了。你听着——我不能不给你个安身之处，不能不供你那些所谓的必需品，因为你是我的兄弟；但我绝不会再让任何人把我毁第二回。倘若我这辈子还能干出点名堂——且不论干不干得成名堂，”他狠狠地补上一句，“我决不容我的名声*再*遭玷污、我的营生*再*受搅扰。我这条命，我压根儿不在乎。这日子已经够苦了——苦得像踩苦役的踏车，杯子里永远滴酒不沾，一滴安慰也没有；其实当初只要我不是个傻瓜，这本是可以有的。可是你听着，我的诊务我是真的在乎——我决不容你那根该死的搅棍再一次插进我的车轮。你走你的路；想抽烟、喝酒、做梦，随你的便；可我的营生，谁也别想插手——这话我只说这一回，说定了。”
+
+===Original===
+This speech was uttered with great vehemence, the speaker walking up and down the room all the while. The bitterness of ingratitude and malice had entered into the young man’s soul. All the wrongs which the clever elder brother, to whose claims everybody else was subordinated, had done to his family, rose upon the recollection of the younger; all the still bitterer sting of that injury which had been personal to himself; all the burden and peril of this present undesired visit, the discontent, the threats, the evident power of doing evil, woke the temper and spirit of the young doctor. It was not Fred’s fault that his brother had made that mistake in life which he repented so bitterly. Bessie Christian’s bridal veil, and white ribbons; her joyful face untouched with any pensive reminiscences; and the dead dullness of that house, into which foot of woman never entered, were not of Fred’s doing; but passion is not reasonable. The doctor gave Fred credit unconsciously for the whole. He walked up and down the room with a whole world of passionate mortified feeling﻿—vexation, almost despair, throbbing within him. He seemed to have made a vast sacrifice for the sake of this brother who scorned him to his face.
+
+“You’re hot,” said the disreputable figure in Dr. Rider’s easy-chair, “much hotter than there’s any occasion for. Do I envy you your beggarly patients, do you suppose? But, Ned, you never were cut out for the profession﻿—a good shopkeeping business would have been a deal better for you. Hang it! you haven’t the notions of a gentleman. You think bread and water is all you’re bound to furnish your brother when he is under a cloud. As for society, I never see a soul﻿—not even yourself, though you’re no great company. Look here﻿—I am not unreasonable; order in some supper﻿—there’s a good fellow﻿—and let’s have a comfortable evening together. You’re not the man you used to be, Ned. You used to be a fellow of spirit; somebody’s jilted you, or something﻿—I don’t want to pry into your secrets; but let’s have a little comfort for once in a way, and you shall have the whole business about the old colony, and how I came to leave it﻿—the truth, and nothing but the truth.”
+
+It was some time before the victim yielded; at last, half to escape the painful ferment of his own thoughts, and half with a natural yearning for some sympathy and companionship, however uncongenial, he fell out of his heat and passion into a more complacent mood. He sat down, watching with a gulp of hardly-restrained disgust that lolling figure in the chair, every gesture of which was the more distasteful for being so familiar, and recalling a hundred preliminary scenes all tending towards this total wreck and shame. Then his mind softened with fraternal instincts﻿—strange interlacement of loathing and affection. He was tired, hungry, chilled to his heart. The spell of material comfort, even in such company, came upon the young man. They supped together, not much to the advantage of Dr. Rider’s head, stomach, or temper, on the following morning. The elder told his story of inevitable failure, and strange unexplainable fatality. The younger dropped forth expressions of disappointment and trouble which partly eased his own mind. Thus they spent together the unlovely evening; and perhaps a few such nights would have done as much harm to the young doctor’s practice as had he introduced his disreputable brother without more ado into the particular little world of Carlingford.
+
+===Chinese===
+这一席话说得声色俱厉，说话的人同时在屋里踱来踱去。忘恩负义与恶毒刻薄酿成的苦味，已经渗进这年轻人的灵魂。那位聪明的哥哥——家中人人都得让着他的要求——对全家造下的种种亏欠，一齐涌上弟弟的记忆；加之那桩专门落在他自己头上的伤害，刺痛更是锥心；再添上眼前这场不速而至的造访带来的一切重负与凶险——那不满，那威胁，那明摆着作恶的能量——年轻医生的火气与意气全给激发起来了。爱德华铸下那桩令他痛悔不已的人生错着，本不是弗雷德的过错。贝西·克里斯琴的新娘头纱和白缎带；她那喜气洋洋、不见一丝怅惘追忆的脸；还有那所从没有女人的脚踏进去过的、死气沉沉的房子——这些都不是弗雷德干出来的；可是激情从不讲理。医生不知不觉把这一切全记在了弗雷德账上。他在屋里踱来踱去，胸中翻腾着满怀屈辱愤懑的激情——懊恼，近乎绝望，在心头突突地跳。他仿佛是为了眼前这个当面羞辱他的哥哥，作出了一场天大的牺牲。
+
+“你火气真大，”莱德医生安乐椅上那个不成体统的身影说道，“大得全无必要。你以为我眼红你那几个寒碜病人吗？可是，内德（Ned），你天生就不是吃这行饭的材料——你要是去做点像样的买卖，管保比现在强得多。真见鬼！你连个绅士的见识都没有。你以为兄弟倒了霉，你给他口面包白水，就算尽了本分。至于社交，我连一个人影也见不着——连你也见不着，虽说你这人也算不得什么好伴儿。听我说——我不是不讲理的人；叫人开一顿晚饭来——这才是好兄弟——咱们舒舒服服过一个晚上。内德，你已经不是从前的你了。你从前是个有血性的汉子；保不齐是让哪位姑娘甩了，还是出了什么事——我不想探你的隐私；不过咱们也该偶尔痛快一回，我把那块老殖民地的全部经过讲给你听，讲我是怎么离开的——句句是真，绝无虚言。”
+
+那位“受害者”过了一阵才让步；末了，一半为了躲开自己思绪里那番叫人痛苦的翻搅，一半出于对几分同情与陪伴的天生渴望——哪怕这陪伴如何格格不入——他从火气与激愤里退了下来，心境转入较为平和。他坐下来，喉头一阵哽噎，强压着几乎按捺不住的厌恶，望着椅子上那个懒洋洋的身影——那身影的每一个姿势都因太过熟悉而愈发惹人嫌恶；又回想此前上百幕先前的光景——幕幕都通向这彻底的沉沦与羞辱。随后他的心软了下来，涌起手足的天性——厌恶与亲情竟这样奇异地交织。他累了，饿了，寒意浸到了心底。物质舒适的魔力降临到这年轻人身上，哪怕身边是这样一位侣伴。两人一起吃了顿晚饭——只是到了第二天早晨，这顿饭对莱德医生的头脑、肠胃和脾气都没什么好处。做哥哥的讲了他那注定失败的故事，还有那离奇得无从解释的厄运。做弟弟的吐出几句失望与烦恼的言语，多少宽解了自己的心。这个不讨人喜欢的夜晚，就这样一起打发过去；而这样的夜晚再多几回，对年轻医生诊务的损害，恐怕不亚于他毫不迟疑地把那位声名狼藉的哥哥径直引进卡林福德那个独特的小天地。
+
+### II / 二
+
+===Original===
+
+Next morning Dr. Rider rose mightily vexed with himself, as was to be supposed. He was half an hour late for breakfast: he had a headache, his hand shook, and his temper was “awful.” Before he was dressed, ominous knocks came to the door; and all feverish and troubled as he was, you may imagine that the prospect of the day’s work before him did not improve his feelings, and that self-reproach, direst of tormentors, did not mend the matter. Two ladies were waiting for him, he was told when he went downstairs﻿—not to say sundry notes and messages in the ordinary way of business﻿—two ladies who had brought two boxes with them, and asked leave to put them in the hall till they could see Dr. Rider. The sight of this luggage in his little hall startled the doctor. Patients do not generally carry such things about with them. What did it mean? What could two ladies want with him? The young man felt his face burn with painful anticipations, a little shame, and much impatience. Probably the sister who adored Fred, and never could learn to believe that he was not unfortunate and a victim. This would be a climax to the occupation of his house.
+
+As the poor doctor gloomily approached the door of the room in which he had spent last evening, he heard a little rustle and commotion not quite consistent with his expectations﻿—a hum of voices and soft stir such as youthful womankind only makes. Then a voice entirely strange to him uttered an exclamation. Involuntarily he started and changed his aspect. He did not know the voice, but it was young, sweet, peculiar. The cloud lightened a little upon the doctor’s face. Notwithstanding Bessie Christian, he was still young enough to feel a little flutter of curiosity when he heard such a voice sounding out of his room. Hark! what did she say? It was a profoundly prosaic speech.
+
+“What an intolerable smell of smoke! I shouldn’t wonder a bit﻿—indeed, I rather think he must be, or he wouldn’t live in a place like this﻿—if he were exactly such another as Fred.”
+
+===Chinese===
+
+第二天早晨，莱德医生（Dr. Rider）一觉醒来，果然不出所料，正狠狠地生着自己的气。他吃早饭迟了半个钟头：头疼，手发抖，脾气“糟透了”。还没穿戴停当，门上便传来几声不祥的敲击；他本就发着热、心烦意乱，可以想见，摆在眼前的一整天活计只会叫他心绪更坏，而自我责备——折磨人最凶的那一个——更让事情雪上加霜。他下楼时被告知，有两位太太在等他——且不说照常送来的那些字条与口信——两位太太还随身带着两口箱子，请求把箱子暂放门厅，等见到莱德医生再说。小小的门厅里赫然摆着这堆行李，医生吃了一惊。病人出门一般不会随身带这种东西。这是什么意思？两位太太找他能有什么事？年轻人只觉得脸上发烧，怀着痛苦的预感，几分羞惭，更多的是不耐烦。多半是那位把弗雷德（Fred）疼在心尖上的妹妹——她永远学不会相信弗雷德不是个倒霉的受害者。若是如此，倒给他这所房子被“占领”一事添上了一个登峰造极的收场。
+
+可怜的医生阴沉着脸，朝昨晚待过的那间屋子门口走去，听见里面一阵窸窣与骚动，和他预想的不太相符——一片低语声、轻柔的响动，唯有年轻女子才会弄出这种动静。接着，一个他全然陌生的声音惊呼了一声。他不由自主地一怔，神色顿时变了。那声音他不认识，却年轻、甜润、独特。医生脸上的阴云稍稍散开了些。撇开贝西·克里斯琴（Bessie Christian）不谈，他毕竟还年轻，听见这样一个声音从自己屋里传出来，心头仍不免掠过一丝好奇的悸动。听！她在说什么？说的却是一句再平淡不过的大白话。
+
+“这烟味儿真叫人受不了！要是他跟弗雷德是一个模子倒出来的，我才一点儿也不奇怪——说真的，我倒觉得他准是那路人，不然怎么会住在这么个地方。”
+
+===Original===
+
+“Poor Fred!” said a plaintive voice, “if we only can learn where he is. Hush, there is a footstep! Ah, it is not my poor fellow’s footstep! Nettie, hark!”
+
+“No, indeed! twenty thousand times sharper, and more like a man,” said the other, in hurried breathless accents. “Hark! here he is.”
+
+The entire bewilderment, the amaze, apprehension, confusion with which Dr. Rider entered the room from which this scrap of conversation reached him, is indescribable. A dreadful sense that something was about to happen seized the young man’s mind with an indescribable curiosity. He paused an instant to recover himself, and then went boldly and silently into the room which had become mysterious through its new inmates. They both turned round upon him as he entered. Two young women: one who had been sitting at the table, looking faded, plaintive, and anxious, rose up suddenly, and, clasping her hands, as if in entreaty, fixed two bright but sunken eyes upon his face. The other, a younger, lighter figure, all action and haste, interposed between him and her companion. She put up one hand in warning to the petitioner behind her, and one to call the attention of the bewildered stranger before. Evidently the one thing which alarmed this young lady was that somebody would speak before her, and the conduct of the *situation* be taken out of her hands. She was little, very slight, very pretty, but her prettiness was peculiar. The young doctor, accustomed to the fair Saxon version of beauty given by Bessie Christian, did not at the first glance believe that the wonderful little person before him possessed any; for she was not only slender, but *thin*, dark, eager, impetuous, with blazing black eyes and red lips, and nothing else notable about her. So he thought, gazing fascinated, yet not altogether attracted﻿—scarcely sure that he was not repelled﻿—unable, however, to withdraw his eyes from that hurried, eager little figure. Nothing in the least like her had ever yet appeared before Dr. Rider’s eyes.
+
+===Chinese===
+
+“可怜的弗雷德！”一个哀伤的声音说，“要是能打听出他在哪儿就好了。嘘，有脚步声！唉，不是我那可怜人的脚步声！妮蒂（Nettie），你听！”
+
+“才不是呢！尖了两万倍，倒更像是个男人，”另一个急急匆匆、气都喘不上来地说，“听！他来了。”
+
+莱德医生迈进那间传出这番对话的屋子时，心里那份茫无头绪的惊愕、疑惧与慌乱，简直无法形容。一种大祸将临的可怕预感攫住了年轻人的心，同时裹挟着一股说不清的好奇。他停了一瞬，定一定神，随即放轻脚步、鼓起胆子，走进那间因新住户而变得神秘莫测的屋子。他一进门，两人同时转过身来。是两个年轻女人：一个方才坐在桌旁，模样憔悴、哀伤、满面愁容，这时霍地站起身，双手合在胸前，像在哀告，一双明亮却深陷的眼睛直直盯着他的脸。另一个身形更年轻、更轻快，浑身上下都是动作与急切，抢身挡在她同伴和来客之间。她一手举起，警告身后的哀告者，一手抬起，唤住眼前这个不知所措的陌生人。显然，这位小姐唯一害怕的，就是让别人抢在她前头开口，把*局面*的主导权从她手里夺走。她个子小，十分纤瘦，非常好看，可她的好看有点特别。年轻医生看惯了贝西·克里斯琴那种白皙的撒克逊式美人，乍一看竟不信眼前这个了不起的小人儿有什么姿色；因为她不但苗条，简直是*瘦*，肤色黑，性子急，风风火火，一双黑眼睛灼灼发光，两片嘴唇红艳，此外再没什么可称道之处。他心里这样想着，目光却看得入了迷——虽说算不上全然倾心，甚至几乎说不准自己不是心生排斥——却怎么也挪不开眼，离不开那副风风火火、急切热切的小身形。莱德医生活到如今，眼前还从没出现过哪怕一星半点儿像她的人。
+
+===Original===
+
+“We want to inquire about your brother,” said the little stranger; “we know this was to be his address, and we want to know whether he is living here. His letters were to be sent to your care; but my sister has not heard from him now for a year.”
+
+“Never mind that!﻿—never mind telling that, Nettie,” cried the other behind her. “Oh, sir! only tell me where my poor Fred is?”
+
+“So she began to fear he was ill,” resumed the younger of the two, undauntedly; “though Susan will do nothing but praise him, he has behaved to her very shamefully. Do you happen to know, sir, where he is?”
+
+===Chinese===
+
+“我们是来打听您哥哥的，”小个子的陌生人说，“我们知道这里本该是他的通信地址，想知道他是不是就住在这儿。他的信本该寄给您转交；可我姐姐到如今已经一年没收到他的音信了。”
+
+“别管那个！——妮蒂，别往下说了，”她身后那人喊道，“哦，先生！只求您告诉我，我可怜的弗雷德在哪儿？”
+
+“所以她开始担心他病了，”两人中年轻的那位毫不气馁地接着说，“尽管苏珊（Susan）开口只会夸他，他对她可是行为无耻到了极点。先生，您可巧知道他在哪儿吗？”
+
+===Original===
+
+“Did you say Fred﻿—my brother Fred?” cried the poor young doctor in utter dismay; “and may I ask who it is that expresses so much interest in him?”
+
+There was a momentary pause; the two women exchanged looks. “I told you so,” cried the eager little spokeswoman. “He never has let his friends know; he was afraid of that. I told you how it was. This,” she continued, with a little tragic air, stretching out her arm to her sister, and facing the doctor﻿—“this is Mrs. Frederick Rider, or rather Mrs. Rider, I should say, as he is the eldest of the family! Now will you please to tell us where he is?”
+
+The doctor made no immediate answer. He gazed past the speaker to the faded woman behind, and exclaimed, with a kind of groan, “Fred’s wife!”
+
+===Chinese===
+
+“你说的是弗雷德——我哥哥弗雷德？”可怜的年轻医生惊慌失色地嚷道，“可否请问，如此殷切关怀他的是哪一位？”
+
+一时间静了一瞬；两个女人交换了一下眼色。“我早说过吧，”这位心急的小发言人嚷道，“他从来不肯让朋友们知道；他怕的就是这个。我说过会是这么个局面。这一位，”她接着说，带上几分小小的悲剧腔，一面朝她姐姐伸出胳膊，一面迎着医生，“这一位是弗雷德里克·莱德太太（Mrs. Frederick Rider）——哦不，该直接说莱德太太才对，因为他是家里的长子！好了，现在请您告诉我们，他在哪儿？”
+
+医生没有立刻答话。他的目光越过说话的人，落在后面那个憔悴的女人身上，呻吟似的惊呼出声：“弗雷德的妻子！”
+
+===Original===
+
+“Yes, Fred’s wife,” cried the poor creature, rushing forward to him; “and oh! where is he? I’ve come thousands of miles to hear. Is he ill? has anything happened to him? Where is Fred?”
+
+“Susan, you are not able to manage this; leave it to me,” said her sister, drawing her back peremptorily. “Dr. Rider, please to answer us. We know you well enough, though you don’t seem ever to have heard of us. It was you that my brother-in-law gave up his business to before he came out to the colony. Oh, we know all about it! To keep him separate from his wife cannot do you any benefit, Dr. Edward. Yes, I know your name, and all about it; and I don’t mean indeed to suffer my sister to be injured and kept from her husband. I have come all this way with her to take care of her. I mean to stay with her to take care of her. I have not parted with my money, though she gave all hers away; and I mean to see her have her rights.”
+
+“Oh, Nettie, Nettie, how you talk!” cried the unfortunate wife. “You keep him from answering me. All this time I cannot hear﻿—where is Fred?”
+
+===Chinese===
+
+“是啊，弗雷德的妻子，”那可怜的人儿抢身上前，嚷道，“哦！他在哪儿？我千里迢迢赶来，就为听这一句。他病了吗？出什么事了吗？弗雷德到底在哪儿？”
+
+“苏珊，这事你摆布不了；交给我，”她姐姐不由分说地把她拉了回去。“莱德医生，请您回话。我们对您的底细清楚得很，虽然您好像从没听说过我们。我姐夫动身去殖民地之前，把诊所让给的正是您。哦，这里头的前后经过我们全知道！让他跟妻子分开，对您可没有半点好处，爱德华医生（Dr. Edward）。对，我知道您的名字，里里外外都知道；我实不能坐视我姐姐受委屈，被人拦着见不着自己的丈夫。我陪她大老远一路赶来，就是为了照应她。我还要留下来照应她。我自己的钱一个子儿也没撒手，她倒是把自己的全给了人；我非要看着她讨回她应得的权益不可。”
+
+“哦，妮蒂，妮蒂，瞧你说的是什么话！”不幸的妻子嚷道，“你拦着人家回我的话。这么半天了，我还听不着一句话——弗雷德到底在哪儿？”
+
+===Original===
+
+“Be seated, please,” said the doctor, with dreadful civility, “and compose yourselves. Fred is well enough; as well as he ever is. I don’t know,” added poor Rider, with irrestrainable bitterness, “whether he is quite presentable to ladies; but I presume, madam, if you’re his wife, you’re acquainted with his habits. Excuse me for being quite unprepared for such a visit. I have not much leisure for anything out of my profession. I can scarcely spare these minutes, that is the truth; but if you will favour me with a few particulars, I will have the news conveyed to my brother. I﻿—I beg your pardon. When a man finds he has new relations he never dreamed of, it naturally embarrasses him at the moment. May I ask if you ladies have come from Australia alone?”
+
+“Oh, not alone; the children are at the hotel. Nettie said it was no use coming unless we all came,” said his new sister-in-law, with a half-sob.
+
+“The children!” Dr. Rider’s gasp of dismay was silent, and made no sound. He stood staring blankly at those wonderful invaders of his bachelor house, marvelling what was to be done with them in the first place. Was he to bring Fred down all slovenly and half-awakened? was he to leave them in possession of his private sanctuary? The precious morning moments were passing while he pondered, and his little groom fidgeted outside with a message for the doctor. While he stood irresolute, the indefatigable Nettie once more darted forward.
+
+===Chinese===
+
+“请坐，”医生说，客气得可怕，“二位请定一定神。弗雷德很好；跟往常一样的好。我不知道，”可怜的莱德禁不住辛酸地补上一句，“他这副样子见得了见不得太太们；不过夫人，我想，您既是他的妻子，对他的习惯总该是知道的。请恕我全无准备，接待这样的来访。分外之事，我没有多少闲工夫。说句实话，眼下这几分钟我都难得匀出来；不过您若肯把详情见告，我会把消息转给我哥哥。我——我请您原谅。一个人忽然发现自己多出一门做梦也想不到的亲戚，当场难免有些狼狈。冒昧问一句，两位太太是从澳大利亚独自来的吗？”
+
+“哦，不是一个人；孩子们在旅店里。妮蒂说，要是不全家一起来，来了也没用，”他的新嫂子带着半声呜咽说。
+
+“孩子们！”莱德医生倒抽一口冷气，却只在心里，没敢出声。他直勾勾地望着这伙闯进他单身汉巢穴的了不起的不速之客，心里直犯难，第一步究竟该怎么安置他们。难道要他让弗雷德衣冠不整、睡眼惺忪地下楼来见客？还是任凭他们占住他的私人净地不放？宝贵的上午时光在他踌躇之间流逝，小马夫还在外头等着向医生传话，急得直打转。他正拿不定主意，不知疲倦的妮蒂又一次抢步上前。
+
+===Original===
+
+“Give me Fred’s address, please,” said this managing woman. “I’ll see him, and prepare him for meeting Susan. He can say what he pleases to me; *I* don’t mind it in the very least; but Susan of course must be taken care of. Now, look here, Dr. Edward; Susan is your sister-in-law, and I am her sister. We don’t want to occupy your time. I can manage everything; but it is quite necessary in the first place that you should confide in me.”
+
+“Confide!” cried the bewildered man. “Fred is not under my authority. He is here in my house much against my will. He is in bed, and not fit to be awakened; and I am obliged to tell you simply, ladies,” said the unfortunate doctor, “that my house has no accommodation for a family. If you will go back to the hotel where you left the children”﻿—and here the speaker gave another gasp of horror﻿—“I’ll have him roused and sent to you. It is the only thing I can do.”
+
+“Susan can go,” said the prompt Nettie; “I’ll stay here until Fred is ready, and take him to see them. It is necessary he should be prepared, you know. Don’t talk nonsense, Susan﻿—I shall stay here, and Dr. Rider, of course, will call a cab for you.”
+
+===Chinese===
+
+“请把弗雷德的住处给我，”这位好管事的女人说，“我去看他，先给他打个底，让他好见苏珊。他爱对我说什么随他去；*我*压根儿不往心里去；可苏珊当然得有人护着。好，您听我说，爱德华医生；苏珊是您的嫂子，我是她的妹妹。我们不想占用您的时间。一切都能由我来安排；只是头一桩，您得对我推心置腹，这最要紧。”
+
+“推心置腹！”这人已被搅得晕头转向，叫了起来，“弗雷德又不归我管。他住在我家里，大大违背我的本意。他在床上睡着，这会儿不适宜叫醒；二位太太，我只好直话直说，”倒霉的医生说，“我这房子安置不下一家人。请二位回你们搁下孩子的那家旅店去”——说到这里，说话人又恐怖地倒抽了一口气——“我叫人把他唤醒，送去见你们。我只有这个办法。”
+
+“苏珊可以先去，”干脆利落的妮蒂说，“我就在这儿等弗雷德收拾停当，再带他去看他们。你知道，总得先让他有个准备。苏珊，别说傻话——我要留下，莱德医生自然会叫辆马车送您。”
+
+===Original===
+
+“But Nettie, Nettie dear, it isn’t proper. I can’t leave you all by yourself in a strange house,” remonstrated her sister.
+
+“Don’t talk such stuff; I am perfectly well able to take care of myself; I am not a London young lady,” said the courageous Nettie. “It is perfectly unnecessary to say another word to me﻿—I know my duty﻿—I shall stay here.”
+
+With which speech she seated herself resolutely in that same easy-chair which Fred had lolled in last night, took off her bonnet, for hats were not in these days, and shed off from her face, with two tiny hands, exquisite in shape if a little brown in colour, the great braids of dark-brown silky hair which encumbered her little head. The gesture mollified Dr. Rider in the most unaccountable way in spite of himself. The intolerable idea of leaving these two in his house became less intolerable, he could not tell how. And the little groom outside fairly knocked at the door in that softening moment with a message which could be delayed no longer. The doctor put his head out to receive the call, and looked in again perplexed and uncertain. Nettie had quite established herself in the easy-chair. She sat there looking with her bright eyes into the vacant air before her, in a pretty attitude of determination and readiness, beating her little foot on the carpet. Something whimsical, odd, and embarrassing about her position made it all the more piquant to the troubled eyes which, in spite of all their worldly wisdom, were still the eyes of a young man. He could not tell in the world what to say to her. To order that creature out of his house was simply impossible; to remain there was equally so; to leave them in possession of the field﻿—what could the unfortunate young doctor do? One thing was certain, the impatient patient could no longer be neglected; and after a few minutes longer of bewildered uncertainty, Dr. Rider went off in the wildest confusion of mind, leaving his brother’s unknown family triumphant in his invaded house.
+
+===Chinese===
+
+“可是妮蒂，妮蒂好妹妹，这不合规矩。我不能把你一个人撇在生人家里，”她姐姐规劝道。
+
+“别说这种话；我完全照看得住自己；我又不是伦敦娇小姐，”胆大的妮蒂说，“再跟我说一个字都是多余的——我知道自己的本分——我就留在这儿。”
+
+说罢，她断然在那把安乐椅里坐下——正是弗雷德昨晚歪着躺过的那把——摘下软帽（那个年头还不兴戴帽子），用两只小手——模样精巧，只是颜色略带棕色——把她小小的脑袋给缠累得慌的那些深褐色丝一般的大辫子，从脸上拢开。这个姿态竟莫名其妙地叫莱德医生心软了，连他自己都作不得主。把这两个人留在自己家里的念头，本叫人无法忍受，如今不知怎的，竟不那么忍不得了。门外的小马夫偏偏挑中这个人心转软的当口敲门，送来一件再耽搁不得的口信。医生探出头去应了这桩传唤，又回头往屋里看，一脸困惑，拿不定主意。妮蒂已在安乐椅里安营扎寨。她坐在那儿，一双亮眼睛望着眼前的空茫处，摆出一副又坚决、又蓄势待发的好看姿态，小脚在地毯上一下一下地点。她这副坐姿透着几分随心、古怪和发窘的味道，在那双烦乱的眼睛看来反倒愈发惹眼——那双眼睛尽管颇有几分处世老练，骨子里仍是一双年轻人的眼睛。他完全想不出该对她说什么。要把那个小东西请出自己的家门，根本不可能；自己就这么待在这儿，同样不可能；撒手让他们占住阵地——这倒霉的年轻医生还能怎么办？有一点是确定的：那位等得不耐烦的病人再不能撂着不管了；又胡乱踌躇了几分钟，莱德医生便在一塌糊涂的思绪里走掉了，任他哥哥那门素不相识的亲眷，在他失守的宅子里高奏凯歌。
+
+===Original===
+
+To describe the feelings with which the unfortunate doctor went fasting about his day’s work﻿—the manner in which that scene returned to him after every visit he made﻿—the continual succession in which wrath, dismay, alarm, bitter disgust with the falsehood of the brother who, no further gone than last night, had pretended to confide in him, but never breathed a syllable of this biggest unconcealable secret, swept through the mind of the victim; all culminating, however, in the softening of that moment, in the tiny figure, indomitable elf or fairy, shedding back with dainty fingers those soft abundant locks﻿—would be impossible. The young man got through his work somehow, in a maze of confusion and excitement﻿—angry excitement, indignant confusion, determination to yield nothing further, but to defend himself and his house once for all from the inroads of what he angrily pronounced in his own mind “another man’s family”﻿—yet, withal, of curiosity and interest which gave zest greater than usual to the idea of going home. When he was able at last to turn his horse’s head towards his own dwelling, it was with feelings very different from the usual unexpecting blank of sullen displeasure. What he should find there, was a curious, exciting, alarming question; perhaps an entire nursery with Nettie in charge; perhaps a recusant husband with Nettie mounting guard over him; perhaps a thrilling scene of family explanation and reconciliation. The day had been a specially long and hard one. He had been obliged to snatch a hurried lunch at one of his patients’ houses, and to postpone his hard-earned dinner to the most fashionable of hours. It was indeed quite evening, almost twilight, when he made his way home at last. As he neared the scene of action, the tired man condoled with himself over the untimely excitement that awaited him. He said to himself with pathetic self-pity that it was hard indeed for a man who had earned a little repose to go in upon all the troubles of another man’s family. He had denied himself﻿—he had not undertaken upon his own shoulders that pleasing burden; and now what was he to be saddled with?﻿—the burden without the consolation﻿—the responsibility without the companionship. All this Dr. Rider represented to himself very pathetically as he wended his homeward way. Yet it is astonishing, notwithstanding, with what alacrity he hastened upon that path, and how much the curiosity, the excitement, the dramatic stir and commotion made in his monotonous life by this entirely new unexpected incident, occupied his mind. With expectations highly roused, he drew up once more before his own house. It was surprising to him to see how exactly it looked like itself. The blinds half-drawn down in the genteelest calm as they always were﻿—no faces peeping at the windows﻿—no marks of an arrival on the pavement, or in the composed countenance of Mary, who stood holding the door open for him. He went in with a little thrill of curiosity; the house was very quiet﻿—dead-quiet in comparison with the commotion of his thoughts; so was the sitting-room where he had left Nettie resolutely planted in the easy-chair; there was nobody there now; the boxes were out of the hall, not a sound was to be heard in the house. He turned rather blankly upon Mary, who was going away quite composedly, as if there was nothing which she wanted to tell or he to hear.
+
+===Chinese===
+
+要描述那倒霉的医生空着肚子在外奔波一整天的种种心境——他每看完一家病，那一幕便在心头重演一回——受害人的脑子里，怎样轮番翻涌着怒火、惊愕、恐慌，和对那哥哥的虚伪的切齿厌恶：那人迟至昨晚还装出推心置腹的样子，对这桩最了不得、再怎么也瞒不住的秘密却一个字儿都没露；而这一切翻腾到顶点，偏偏又总化成那一刻的心软，化成那个小小的身影——那不肯屈服的小精灵——用纤纤十指拢开的柔软浓密的长发——要描述这些是不可能的。年轻人总算把一天的活儿对付了下来，头脑里一团乱麻，又乱又亢奋——带着怒气的亢奋，愤懑的乱麻，还有一狠心：决计不再退让半步，要一劳永逸地保卫自己、保卫自己的房子，挡住他气冲冲在心里咒作“别人家的一家人”的那伙人的入侵——然而与此同时，又有几分好奇与兴味，使“回家”这个念头比往常添了几分滋味。待他终于能拨转马头朝自己的住处走时，心境已全然不同于往常那种郁郁不乐、不抱指望的一片空白。到家会看见什么，是个又诱人、又揪心、又骇人的问题：也许满屋子已成了育儿室，由妮蒂当家照管；也许那个不肯就范的哥哥正被妮蒂站岗看守着；也许一场全家剖白心迹、言归于好的动人场面正在上演。这一天过得格外长、格外累。他不得不在一家病人家匆匆扒了几口午饭，把辛苦挣来的晚饭一直推迟到最时髦的钟点。待到他终于往家走时，天当真已是傍晚，几乎暮色四合了。临近那出戏的舞台，疲惫的人先自怜起来，怜悯自己就要迎来这场不合时宜的风波。他带着几分可怜巴巴的自怨自艾对自己说：一个好不容易挣得片刻安宁的人，却要一头扎进别人家的层层烦恼，这实在也太苦了。他原本是拒而不受的——那份美差他可没往自己肩上揽；如今倒好，叫他驮上的是什么？——是有负担没有安慰，有责任没有伴侣。莱德医生一路往家挪，一路凄凄惨惨地把这一套在心里演说了一遍。可是怪得很，他偏偏又走得那样起劲；那份好奇、那份兴奋、这桩全然出乎意外的新鲜事在他单调生活里搅起的戏剧性风波，占了他多少心神。他满心雀跃着期待，再一次在自己门前勒住了马。说来奇怪，那房子看上去竟分毫不差还是原样。百叶窗拉下一半，一如往常，体面又安静——窗后没有探头张望的脸——人行道上没有来客的痕迹，玛丽（Mary）的脸色也泰然自若，她正敞着门候他。他怀着一点好奇的悸动走了进去；屋里静悄悄的——比起他心头的翻江倒海，简直是死一般的静；那间他留下妮蒂在安乐椅里稳坐的起居室也是一样；这会儿里面空无一人；箱子已搬出门厅，屋里听不见一点声音。他有些发怔地朝玛丽转过身去，玛丽却正若无其事地要走开，仿佛她没什么要禀报，他也没什么可听的。
+
+===Original===
+
+“Where is my brother and the ladies?” said the amazed doctor.
+
+“They all went off to the ’otel, sir, as soon as Mr. Rider came downstairs,” said Mary, complacently. “I assured Miss as it was the best thing she could do, sir, for that I was ’most sure you’d never have the children here﻿—as to be sure there wasn’t no room neither,” said the doctor’s factotum. “As soon as Mr. Frederick came down, she called a cab, did Miss, and took ’em both away.”
+
+“Oh! so they’re gone, are they?” said the doctor.
+
+“Hours and hours ago,” answered Mary; “dinner’ll be up in two minutes. But I wouldn’t say much for the potatoes, sir. When a gentleman’s irreg’lar, it’s hard laws on the poor servants﻿—nothink will keep, going on for two hours, and not take no harm; but all’s quiet and comfortable in your room.”
+
+===Chinese===
+
+“我哥哥和那两位太太呢？”惊愕的医生问。
+
+“先生，莱德先生一下楼，他们就全都上旅店去了，”玛丽得意洋洋地说，“我跟小姐说了，这是她顶好的办法，先生，因为我差不多敢肯定，您决计不会让孩子们住这儿——再说，明摆着也没房间呀，”这位医生的万用女仆说，“弗雷德里克先生一下楼，小姐就叫了辆马车，把他们两位全带走了。”
+
+“哦！这么说，他们都走了？”医生说。
+
+“好多个钟头以前就走了，”玛丽答道，“晚饭再过两分钟就端上来。不过土豆我可不敢替它说好话，先生。老爷吃饭不按钟点，苦的是我们这些可怜的下人——没有什么东西经得起搁上两个来钟头还不走味儿的；好在您屋里又安静又舒坦。”
+
+===Original===
+
+And with this assurance, which she evidently thought a very grateful one, Mary went off to get the doctor’s dinner. He walked to the end of the room, and then back again, with solemnity﻿—then threw himself into that easy-chair. “Blessed riddance!” said the doctor; but somehow he looked glum, wonderfully glum. There was no accounting for those blank looks of his; he who had been condoling with himself over the exciting scene he expected, so uncomfortable a conclusion to a long day’s labour, how was it he did not look relieved when that scene was spared him? To tell the truth, when one has been expecting something to happen, of whatever description, and has been preparing one’s courage, one’s temper, one’s fortitude, in anticipatory rehearsals﻿—when one has placed one’s self in the attitude of a martyr, and prepared to meet with fiery trials﻿—it is mortifying, to say the least, when one finds all the necessities of the case disappear, and the mildest calm replace that tragical anticipation: the quiet falls blank upon the excited fancy. Of course Dr. Rider was relieved; but it was with something mightily like disappointment that he leant back in his chair and knitted his brows at the opposite wall. Not for the world would he have acknowledged himself to be disappointed; but the calm was wonderfully monotonous after all those expectations. He was never so bored and sick of a night by himself. He tried to read, but reading did not occupy his mind. He grew furious over his charred chops and sodden potatoes. As for the tea Mary brought, he would have gladly pitched it at her by way of diversifying that blank evening with an incident. The contrast between what he had looked for and what he had, was wonderful. How delicious this stillness should have been, this consciousness of having his house to himself, and nobody to interrupt his brief repose! But somehow it appears that human nature takes best with not having its wishes granted. It is indescribable how Dr. Rider yawned﻿—how dull he found his newspaper﻿—how few books worth reading there were in the house﻿—how slow the minutes ran on. If somebody had chosen to be ill that night, of all nights the best for such a purpose, the doctor would not have objected to such an interruption. Failing that, he went to bed early, dreadfully tired of his own society. Such were the wonderful results of that invasion so much dreaded, and that retreat so much hoped for. Perhaps his own society had never in his life been so distasteful to him before.
+
+===Chinese===
+
+得了这句显然自认为十分受用的宽慰话，玛丽便去张罗医生的晚饭了。他从屋子这头庄严地踱到那头，又踱回来——然后一头栽进那把安乐椅。“谢天谢地，总算清静了！”医生说；可不知怎么，他面色阴郁，阴郁得厉害。他那一脸的茫然没法解释；他方才还在自怜自叹，说等着他的是一场何等热闹的场面，是漫长一天辛劳之后多么不舒服的收场，如今那场面免了，他怎么反倒不见轻松？说实在的，当一个人一直巴望某件事发生——不管是什么事——并且在预先的彩排里把勇气、耐性、毅力都操练起来；当一个人摆好殉道者的架势，准备迎接烈火般的考验——到头来却发现事情的一切必要条件统统消失，最温和的平静取代了那悲剧性的预想，这份滋味至少是难堪的：那片宁静落在亢奋的想象上，只落得一片空茫。莱德医生当然是松了口气；可他往椅背上一靠、冲着对面墙壁皱起眉头的时候，心里那滋味跟失望实在相去无几。打死他也不会承认自己失望；可经历了那么多期待之后，这份平静实在单调得可以。他从来没有哪个晚上独自枯坐得这样百无聊赖、这样腻味。他想看点书，可书排遣不了他的心思。对着烤焦的肉排和煮烂的土豆，他越看越冒火。至于玛丽端来的茶，他恨不得劈手掷到她身上，好给这个空洞的夜晚添上一桩事由调剂调剂。所期待的和所得到的，这对比真叫绝妙。这份清静本该是何等美妙——这独享自家宅院、无人搅扰片刻安宁的滋味！可不知怎的，人的天性仿佛偏偏跟“如愿以偿”最合不来。莱德医生哈欠打得有多勤——报纸看得有多乏味——家里值得读的书有多稀少——钟点走得多慢——都难以形容。倘若那晚上偏巧有人生病——偏偏那一晚最适合干这个——医生对这样的打搅是绝不会见怪的。这一出没等到，他便早早上了床，对自己作伴腻烦得要死。这就是那场人人畏惧的入侵和那场人人企盼的撤退所结出的奇妙果实。跟自己作伴，他这辈子大概还从没这样倒过胃口。
+
+### III / III
+
+===Original===
+Next day Dr. Rider audibly congratulated himself at breakfast upon having once more his house to himself﻿—audibly, as if it were really necessary to give utterance to the thought before he could quite feel its force. A week before, if Fred had departed, however summarily, there can be no doubt that his brother’s feelings of relief and comfort would have been unfeigned; now, however, he began to think the matter over, and to justify to himself his extraordinary sense of disappointment. As he poured out his own coffee with a sober face, his eye rested upon that easy-chair which had been brought into such prominence in the history of the last two days. He kept looking at it as he sipped that gloomy coffee. Fred had faded from the great chair; his big image threw no shadow upon it. There sat a little fairy queen, tiny as Titania, but dark as an elf of the East, putting up those two shapely tiny hands, brown and beautiful, to push aside the flood of hair, which certainly would have veiled her little figure all over, the doctor thought, had it been let down. Wonderful little sprite! She, no doubt, had dragged her plaintive sister over the seas﻿—she it was that had forced her way into Edward Rider’s house; taken her position in it, ousted the doctor; and she doubtless it was who swept the husband and wife out of it again, leaving no trace behind. Waking up from a little trance of musing upon this too interesting subject, Dr. Rider suddenly raised himself into an erect position, body and mind, with an involuntary movement, as if to shake off the yoke of the enchantress. He reminded himself instinctively of his brother’s falsehood and ingratitude. After throwing himself a most distasteful burden on Edward’s charity for five long dreary months, the bugbear of the doctor’s dreams, and heavy ever-recurring climax of his uncomfortable thoughts, here had Fred departed without a word of explanation or thanks, or even without saying goodbye. The doctor thought himself quite justified in being angry. He began to feel that the suspicious uneasiness which possessed him was equally natural and inevitable. Such a thankless, heartless departure was enough to put any man out. To imagine that Fred could be capable of it, naturally went to his brother’s heart.
+
+That day there was still no word of the party who had disappeared so mysteriously out of the doctor’s house. Dr. Rider went to his hard day’s work vaguely expectant, feeling sure he must hear of them somehow, and more interested in hearing of them than was to be expected from his former low ebb of fraternal affection. When he returned and found still no letter, no message, the blank disappointment of the former night closed still more blankly upon him. When one is all by one’s self, and has nothing at best but an easy-chair to go home to, and goes home expecting a letter, or a message, or a visitor who has not arrived, and has no chance of arriving, the revulsion of feeling is not agreeable. It did not improve the doctor’s temper in the first place. The chill loneliness of that trim room, with its drawn curtains and tidy pretence of being comfortable, exasperated him beyond bearing. He felt shut up in it, and yet would not leave it. Somebody certainly might come even tonight. Fred himself perhaps, if he could escape from the rigid guardianship he was under; or was that miraculous Australian Nettie a little witch, who had spirited the whole party in a nutshell over the seas? Never was man delivered from a burden with a worse grace than was Dr. Rider; and the matter had not mended in these twenty-four hours.
+
+Next morning, however, this fever of fraternal suspense was assuaged. A three-cornered note, addressed in an odd feminine hand, very thin, small, and rapid, came among Dr. Rider’s letters. He signalled it out by instinct, and opened it with an impatience wonderful to behold.
+
+===Chinese===
+第二天吃早饭的时候，莱德医生（Dr. Rider）出了声地庆贺自己，说他总算又一次独自占有了这座房子——是出了声的，仿佛非把这念头说出嘴来，他才能真切地掂出它的分量。要在一星期之前，倘若弗雷德（Fred）告去——无论走得多么仓促——毫无疑问，做兄弟的那份如释重负、安心落意，必定半点不假；可如今，他开始把这件事细细思量，为自己那份异乎寻常的失落感寻出自圆其说的理由。他板着脸给自己倒咖啡，目光却落在那把安乐椅上——过去两天里，这把椅子在这户人家的历史中可算出尽了风头。他一面啜着那杯阴郁的咖啡，一面不住地端详它。弗雷德已经从那张大椅子上隐去了；他魁伟的身影再没有在上头投下一丝影子。坐在那里的是一位小小的仙后，娇小如泰坦妮亚（Titania），却黑得像东方的小精灵，正抬起那双匀称小巧的手——棕褐、秀美——把瀑布般的长发撩向一旁；医生心想，那头青丝若放将下来，准会把她小小的身形整个儿遮没。了不得的小精灵！不用怀疑，准是她拖着那位哭哭啼啼的姐姐漂洋过海而来；是她硬闯进爱德华·莱德（Edward Rider）的家门，在里头站定了脚跟，把医生挤到一边；而把这对夫妻再扫地出门、不留一点痕迹的，无疑也还是她。从对这桩太有意思的题目的出神冥想中醒来，莱德医生猛地挺直了身子——身与心一齐，动作全出于本能——仿佛要抖落那位摄魂的妖女压在他身上的轭。他本能地提醒自己，想起他哥哥的虚伪与忘恩。把一副最讨嫌的担子撂在爱德华的善心上，一撂就是漫长阴郁的五个月，做了医生梦里的魔影，成了他烦闷心思中反复压顶的重负——到头来，弗雷德就这样走了，没有一句解释，没有一声道谢，甚至连声再见也不说。医生认定自己动怒是全然有理的。他开始觉得，那股缠住他的疑神疑鬼的不安，也同样自然，同样无可避免。这样一场不知感恩、无情无义的出走，足够叫任何人心里堵得慌。而一想到弗雷德竟干得出来，自然深深刺痛了做兄弟的心。
+
+那一天，那伙人依旧杳无音讯——他们就是这样神秘地出了医生的家门，踪影全无。莱德医生照旧去熬他那辛苦的一天活计，心里隐约有所期待，认定自己总得从哪条道上听到他们的消息；而这份关切，比起他先前那低落到谷底的手足之情来，实在有些出人意料。晚上回来，仍旧没有信，没有口信，头一晚那种空落落的失望，便愈发空茫地罩上他的心头。一个人孤零零的，回家顶多只有一把安乐椅等着，却偏偏指望一封信、一个口信，或是一位没有到、也断乎不会到的客人——这种心情的翻覆实在不好受。这首先就没有改善医生的脾气。那间清爽整齐的屋子，窗帘拉得严严的，装出一副井然舒适的假模样，透出来的寒凉孤清，恼得他忍无可忍。他觉得自己被囚在里头，却又不肯离开。今儿晚上，保不齐还是有人会来的。弗雷德本人兴许就来——只要他能从人家严密的看管底下脱身；要不然，就是那位神奇的澳大利亚妮蒂（Nettie）是个小女巫，把一整伙人装进核桃壳里，念动咒语渡过大海去了。卸下重负而卸得像莱德医生这样难看的人，普天之下怕是从来没有过；何况这二十四小时里，情形也未见半点起色。
+
+不过，到了第二天早晨，这阵手足悬念的焦灼平息了。一封三折的便笺混进了莱德医生的一叠信里，信封上的字迹出自一个古怪的女人的手笔——纤细、瘦小、急促。他凭直觉一眼把它挑了出来，随即以一种旁人见了都要称奇的不耐烦拆开了它。
+
+===Original===
+> “**Sir**﻿—We are all at the Blue Boar until we can get lodgings, which I hope to be today. I am utterly ashamed of Fred for not having let you know, and indeed of myself for trusting to him. I should not wonder but we may have been under a mistake about him and you. If you could call about one, I should most likely be in to see you, and perhaps you could give me your advice about the lodgings. Neither of *them* have the least judgment in such matters. I am sorry to trouble you; but being a stranger, perhaps you will excuse me. I understand you are only at home in the evening, and that is just the time I can’t come out, as I have the whole of them to look to, which is the reason I ask you to call on me. Begging you will pardon me, I remain,
+> “Nettie Underwood.”
+
+===Chinese===
+> “**先生**——我们眼下全都住在蓝猪旅馆（the Blue Boar），等寻着寄宿的地方就搬，希望就在今天。弗雷德没知会您一声，我替他臊死了；说实在的，也怪我自己不该把这事托付给他。说不定，我们把他和您两位都看走眼了。您若能一点钟前后屈驾过来一趟，我多半在家，可以见您，或许还能请您对寻住处的事指点指点。他们*两个*在这种事上连半点眼力也没有。打搅您，实在过意不去；不过我们是外乡人，想必您会恕罪。听说您只有晚间在家，可那正是我脱不开身的时辰，一家老小都得我照应，所以才请您上我这儿来。冒昧之处，尚祈宽宥。谨此，
+> “妮蒂·安德伍德（Nettie Underwood）。”
+
+===Original===
+“She remains Nettie Underwood,” said the doctor, unawares. He laughed to himself at that conclusion. Then an odd gleam came across his face. It was probably the first time he had laughed in a natural fashion for some months back, and the unusual exertion made his cheeks tingle. His temper was improved that morning. He went off to his patients almost in a good humour. When he passed the great house where Bessie Christian now reigned, he recalled her image with a positive effort. Astonishing what an effect of distance had floated over the apparition of that bride. Was it a year since he saw her and gnashed his teeth at the thought of his own folly, or was it only last Sunday? The doctor could not tell. He put Nettie’s note in his pocketbook, and was at the hotel door punctually at one o’clock. It was in the principal street of Carlingford, George Street, where all the best shops, and indeed some of the best houses, were. From the corner window of the hotel you could see down into the bowery seclusion of Grange Lane, and Mr. Wodehouse’s famous apple-trees holding tempting clusters over the high wall. The prospect was very different from that which extended before Dr. Rider’s window. Instinctively he marvelled within himself whether, if Dr. Marjoribanks were to die﻿—people cannot live forever even in Carlingford﻿—whether it might not be a disadvantage to a man to live so far out of the world. No doubt it was a temptation of the Evil One. Happily the young man did not take sufficient time to answer himself, but walked forward briskly through the mazy old passages of the old inn, to a room from which sundry noises issued. Dr. Rider walked in with the natural confidence of a man who has an appointment. The room was in undisturbed possession of three children﻿—three children making noise enough for six﻿—all very small, very precocious, with staring round eyes and the most complete independence of speech and manners. The doctor confronted the little rabble thunderstruck; they were his brother’s children, unrecognisable little savages as they were. One little fellow, in a linen pinafore, was mounted on the arm of a sofa, spurring vigorously; another was pursuing his sister about the room, trying to catch her feet with the tongs, and filling the air with repeated loud snaps of disappointment. They intermitted their occupations to stare at him. “Look here﻿—here’s a man,” said the youngest, meditatively, beholding his dismayed uncle with a philosophic eye. “Can’t someone go and tell Nettie?” said the little girl, gazing also with calm equanimity. “If he wants Nettie he’ll have to wait,” said the elder boy. A pause followed; the unhappy doctor stood transfixed by the steady stare of their three pair of eyes. Suddenly the little girl burst out of the room, and ran screaming along the passage. “Mamma, mamma, here’s a man come,” cried the wonderful colonial child. A few minutes afterwards their mother appeared, languid and faded as before. Perhaps she had been even prettier than Nettie in her bright days, if any days had ever been bright for Fred Rider’s wife. She was fairer, larger, smoother than her sister; but these advantages had lapsed in a general fade, which transformed her colour into washy pinkness, made her figure stoop, and her footsteps drag. She came remonstrating all the way in feeble accents. It was not for her, certainly, that the doctor had taken the trouble to come to the Blue Boar.
+
+===Chinese===
+“她还‘依旧’是妮蒂·安德伍德呢。”医生不由自主地出了声。他对着这个结论暗自失笑。跟着，一丝奇异的光彩掠过他的脸。这大概是他好几个月以来头一回开怀自然地笑，这番不寻常的运动叫他两颊都有些发烫。那天上午，他的脾气见好了。他出门去看病人，几乎算得上心情舒畅。路过贝西·克里斯琴（Bessie Christian）如今当家作主的那座大宅时，他着实费了一把劲，才回想起她的模样来。真不可思议，一层遥远的薄雾，竟已浮上那位新娘的身影。自他见她那面、为自己的愚蠢咬牙切齿，到如今是一年了呢，还是不过上个礼拜天？医生自己也说不清。他把妮蒂的便条收进袖珍记事本，一点钟整，准时到了旅馆门口。旅馆坐落在卡林福德的正街——乔治街（George Street）上，全镇顶好的铺面，实在说连几处顶好的宅子，都在这条街上。从旅馆的转角窗望出去，可以一直望进格兰奇巷（Grange Lane）绿荫掩映的幽静深处，望见伍德豪斯先生（Mr. Wodehouse）那几棵出名的苹果树，探过高墙，把一串串惹人嘴馋的果子悬在墙外。这景象，同莱德医生窗前摊开的那一片，真是大不相同。他不由得在心里暗暗纳罕：倘若马杰里班克斯医生（Dr. Marjoribanks）一旦过世——纵在卡林福德，人也不能长生不死——一个人住得这样远隔尘寰，没准儿反倒是一桩不利。不用说，这是魔鬼的诱惑。所幸这位年轻人没有容出工夫来给自己作答，便脚步轻快地穿过老客栈迷宫似的旧过道，朝一间传出种种响动的屋子走去。莱德医生带着赴约人天生的那股笃定，迈步走了进去。屋子里由三个孩子稳稳地独占着——三个孩子，闹出的响动顶得上六个——个个那么小，又个个早熟得厉害，圆眼睛直瞪着，言谈举止全然自成一格，谁也不放在眼里。医生迎头撞上这一小群乱兵，如遭雷殛；那是他哥哥的孩子，一群小野人，认都认不出来了。一个穿亚麻布围兜的小家伙骑在沙发扶手上，起劲地磕着马刺；另一个满屋子追他姐姐，抡着火钳去夹她的脚，夹空的咔嗒声一声接一声，响彻满屋。两人撂下营生，瞪眼瞧他。“瞧——来了个男人。”顶小的那个若有所思地说，用一副哲学家的眼光端详这位狼狈的叔叔。“就不能去个人告诉妮蒂一声么？”小姑娘说，也同样平心静气地凝望着。“他要找妮蒂，就得等着。”大些的男孩说。接着是一阵静默；倒霉的医生被三对眼睛纹丝不动的直视钉在原地。忽然，小姑娘冲出屋去，一路尖叫着跑过长廊。“妈妈，妈妈，来了个男人！”这个了不得的殖民地孩子喊道。几分钟后，他们的母亲出现了，还是先前那副有气无力、颜色褪尽的样子。她风华正茂的日子，也许比妮蒂还要好看几分——倘若弗雷德·莱德的妻子真有过什么风华正茂的日子的话。她比妹妹白皙，比妹妹高大，也比妹妹丰润；可这些长处都在一场全面的褪色里消磨净了：气色成了寡淡的水粉，身形佝偻下去，脚步也拖沓起来。她一路用软塌塌的声调数落着走过来。医生特地劳神跑到蓝猪旅馆来，当然不是为了她。
+
+===Original===
+“Please to sit down,” said Mrs. Fred, and stood leaning on the table, looking at her brother-in-law with a calm curiosity, not unlike that of her children. “Nettie and my husband have gone out together; but now that we are all so happy and united,” she continued, with a sort of feeble spitefulness, “I am sure it is quite a pity to trouble you. You could not take us in, you know. You said that very plain, Mr. Edward.”
+
+“It was perfectly true, madam,” said the doctor. “I have not ventured on the step my brother has taken, and have naturally no accommodation for a family. But I am not here for my own pleasure. Your sister, I presume it is, wrote to me. I was requested to call here today.”
+
+“Oh, yes; Nettie is very self-willed﻿—very; though, of course, we could not get on without her. She attacked Fred like a wildcat for not writing you: but I daresay, if the truth were known, you did not expect to hear from my husband,” said the wife, recovering her voice, and fixing a vindictive gaze upon her visitor, who felt himself betrayed.
+
+“I came by Miss Underwood’s instructions and at her request,” said the unfortunate man. “We need not enter into any question between Fred and myself.”
+
+“Ah, yes, that is very safe and wise for you,” laughed Fred’s wife.
+
+===Chinese===
+“请坐吧。”弗雷德太太（Mrs. Fred）说，倚桌站着，带着一种平静的好奇打量她的小叔子——那神气同她的孩子们如出一辙。“妮蒂同我丈夫一块儿出去了。不过如今我们大家都这样快活、这样一条心了，”她接着说，话音里透着一种绵软无力的怨毒，“再来打搅您，未免太不应该。您是收留不下我们的，这您知道。您当时说得明明白白，爱德华先生。”
+
+“这话半点不假，太太，”医生说。“我可没有贸然学我哥哥的样子行事，家里自然也安置不下一家人。不过我今天来，并非为了自己高兴。给我写信的，想必就是您妹妹。是承她吩咐，我才上这儿来的。”
+
+“哦，是啊，妮蒂是个顶任性的人——顶任性；不过当然，没有她我们也过不下去。为了弗雷德没给您写信，她跟只野猫似的扑了他一顿。可我敢说，若把实情抖出来，您原本也没指望会得着我丈夫的信吧。”做妻子的说，嗓门缓过来了，一双怨怼的眼睛死死盯住客人；客人只觉自己被人出卖了。
+
+“我是奉安德伍德小姐之命、应她之请来的，”这位倒霉的人说。“弗雷德同我之间的事，就不必提了。”
+
+“啊，是喽，这样对您顶稳妥、顶聪明。”弗雷德的妻子笑道。
+
+===Original===
+The doctor was deeply exasperated, as was only natural: he eyed the feeble helpless creature for a moment angrily, provoked to answer her; but his gaze became one of wonder and dismay ere he withdrew it. Surely of all incomprehensible entities, the most amazing is a fool﻿—a creature insensate, unreasoning, whom neither argument nor fact can make any impression upon. Appalled and impressed, the doctor’s gaze left that pretty faded face to turn upon the children. Dreadful imps! If Fred had only taken to evil ways after he became possessed of such a family, his brother could have forgiven him. While these thoughts passed through Dr. Rider’s mind, however, deliverance approached. He heard Nettie’s voice in the passage, long before she reached the door. Not that it was loud like the voices of this dreadful household; but the tone was sufficiently peculiar to be recognised anywhere. With a most penetrating clearness, it came through the long passages, words inaudible, only the sound of a voice, rapid, breathless, decided﻿—with the distant sound of Fred’s long, shambling, uncertain footsteps coming in as the strange accompaniment. Then they entered the room﻿—the one tiny, bright, dauntless, an intrepid, undiscourageable little soul; the other with his heavy large limbs, his bemused face, his air of hopeless failure, idleness, content. Edward Rider gazed involuntarily from one to another of this two. He saw the sprite place herself between the husband and wife, a vain little Quixote, balancing these extremes of helplessness and ruin. He could not help looking at her with a certain unconscious admiration and amazement, as he might have looked at a forlorn hope. Thousands of miles away from her friends, wherever and whatever they might be, with Fred and his wife and children on her hands, a household of incapables﻿—what was that little creature to do?
+
+“Good morning, Dr. Edward,” said Nettie. “I thought I should have been back sooner; but Fred is so slow, I cannot manage to get him along at all. We have found some lodgings a little way out of Carlingford, near that chapel, you know, or church, or something, that stands a little off the road: where it’s open, and there’s morning service, and such a handsome young clergyman. Who is he? We went into the chapel, and it’s so fine, you would not believe it. Well, just a hundred yards from there is the house. Four rooms, exactly what I wanted, with a garden for the children to play in﻿—quite quiet, and fresh and pleasant. Tell me who the people are﻿—their name is Smith. If they’re respectable, I’ll go back and take it. I can afford the rent.”
+
+===Chinese===
+医生怒火中烧，这也是再自然不过：他狠狠瞪了那个软弱无助的可怜虫片刻，几乎被激得要回敬一句；可目光收回之前，已经变成惊愕与惶惑。天下的不可理喻之物里，顶教人惊骇的莫过于一个蠢人——一个麻木不仁、全无理性的活物，雄辩也罢，事实也罢，都休想在他身上留半点印子。医生又惊又骇，目光从那张褪了色的姣好面孔上移开，转向孩子们。可恶的小鬼！倘若弗雷德是在背上这样一大家子之后才走上邪路的，做哥哥的原可以饶恕他。然而，正当这些念头掠过莱德医生的心头，解救临近了。离房门还老远，他就在长廊里听见了妮蒂的声音。倒不是说那嗓门像这可怕一家人似的又高又嚷，而是那音色太特别，搁在哪儿都认得出。那声音穿透力极强、清晰异常，一路穿过长长的过道传来，字句听不真切，只听得出一串话音——急促、带喘、斩钉截铁——远处还跟着弗雷德那双长腿拖沓、踉跄、迟疑不定的脚步声，权充奇特的伴奏。随后两人进了屋——一个娇小、明快、无所畏惧，是颗勇往直前、百折不回的小小魂灵；另一个四肢粗大沉重，一脸懵懂，浑身上下一副无可救药的失败、懒散而自足的神气。爱德华·莱德不由自主地打量这个，又打量那个。他看见这小精灵站到夫妻二人中间，一位徒劳的小堂吉诃德，要在无助与沉沦这两个极端之间撑住平衡。他不由得望着她，带着几分连自己都未曾察觉的赞叹与惊异，就像人们望着一支注定覆没的敢死队。离她的亲友千山万水——不管他们是谁、身在何方——弗雷德连同老婆孩子全压在她手上，一窝子的无能之辈——这个小家伙可怎么办呢？
+
+“早安，爱德华医生，”妮蒂说。“我原以为能回来得早些，可弗雷德太磨蹭，我压根儿没法子催他挪动。我们在卡林福德城外不远的地方找着了一处住处，就在那个礼拜堂旁边——您知道的，是礼拜堂还是教堂来着，反正立在离大路稍偏一点的地方：那儿门敞着，有晨祷，还有一位年轻牧师，长得可真俊。他是谁呀？我们进去看了看，那叫一个讲究，您简直不能信。喏，离那儿一百码就是那房子。四个房间，正合我的意，还有个园子给孩子们玩——清静，空气又新鲜，又舒坦。您告诉我房东是什么人家——姓史密斯（Smith）。要是正派，我就回去把房子定下。房租我出得起。”
+
+===Original===
+“Near St. Roque’s? They belong to the church there. I daresay they are all right,” said the doctor, “but it is a long way off, and inconvenient, and﻿—”
+
+“That is just why I want it,” said Nettie. “We never were used to conveniences, and none of us want to be much in the town, so far as I know. It is the very thing. Why has not lunch come up?﻿—what do these people mean, Susan, by not attending to their orders? Ring the bell, Freddy﻿—ring loud; and after lunch, as your drag is at the door, Dr. Edward, you’ll drive me down to this place again, that I may secure it, won’t you? I want to have a talk with you besides.﻿—Lunch, please, immediately. I ordered it to be ready at one﻿—now it is half-past. We can’t have our time wasted this way.﻿—Dr. Edward, please, you’ll stay.”
+
+The doctor gazed with ever-increasing amazement at the little speaker. Nobody else had spoken a word. Fred had nodded to him sullenly. Fred’s wife had sunk back on the sofa﻿—everybody seemed to recognise Nettie as supreme. He hesitated, it must be confessed, to put his grievances so entirely aside as to sit down in perfect amity with Fred and his household; but to refuse to drive Nettie to St. Roque’s was impossible. The blood rushed to the doctor’s face at the thought. What the world of Carlingford would say to see his well-known vehicle proceeding down Grange Lane, through Dr. Marjoribanks’s territories, under such circumstances, was a question he did not choose to consider; neither did he enter too minutely into the special moment at which his next patient might be expecting him. The young man was under the spell, and did not struggle against it. He yielded to the invitation, which was a command. He drew near the table at which Nettie, without hesitation, took the presiding place. A dull amount of conversation, often interrupted by that lively little woman, rose in the uncongenial party. Nettie cut up the meat for those staring imps of children﻿—did them all up in snowy napkins﻿—kept them silent and in order. She regulated what Susan was to have, and which things were best for Fred. She appealed to Dr. Edward perpetually, taking him into her confidence in a way which could not fail to be flattering to that young man, and actually reduced to the calmness of an ordinary friendly party this circle so full of smouldering elements of commotion. Through all she was so dainty, so pretty, her rapid fingers so shapely, her eager talk so sweet-toned, that it was beyond the power of mortal man to remain uninterested. It was a development of womankind unknown to Dr. Rider. Bessie Christian had exhausted the race for him until now; but Nettie was a thousand times more piquant than Bessie Christian. He gazed and wondered, and moralised secretly in his own mind, what was to become of the girl?﻿—what could she do?
+
+===Chinese===
+“在圣罗克教堂（St. Roque's）附近？他们是那座教堂的会众。多半错不了，”医生说，“可那地方太远，又不便当，而且——”
+
+“我正图的就是这个，”妮蒂说。“我们从来就不惯于讲享受，依我看，我们谁也不想多在镇上泡。这房子再合适没有了。午饭怎么还不端上来？——这些人安的什么心，苏珊（Susan），吩咐了也不照办？拉铃，弗雷迪（Freddy）——使劲拉。吃过午饭，您的马车就在门口，爱德华医生，您送我再到那地方去一趟，好让我把房子定下来，好不好？另外我还得同您谈谈。——午饭，劳驾，马上就来。我叫他们一点钟备好——这会儿已经一点半了。我们的时间可不能这样白白糟蹋。——爱德华医生，请您务必留下。”
+
+医生望着这位小小的发令人，惊异一层深过一层。旁人一字没吭。弗雷德闷闷地朝他点了点头。弗雷德的妻子瘫回沙发上——人人似乎都认了妮蒂的至上权威。说句实话，他心里着实踌躇，不肯把自己的满腹委屈撇得这样干净，同弗雷德和他一家和和美美地同桌坐下；可要拒绝载妮蒂去圣罗克教堂，那是万万不能的。一想到这里，血直往医生脸上涌。卡林福德的社会要是瞧见他那一辆人人认得的车子，在这种情况下驶下格兰奇巷、穿过马杰里班克斯医生的地界，会说出些什么话来——这个问题他可不敢细想；下一位病人此刻正眼巴巴等他，究竟等到什么时辰了，他也没有细算。这位年轻人已经着了魔，也不打算同魔咒较量。他顺从了那邀请——那原是一道命令。他走近桌边，妮蒂毫不迟疑地在主位上坐了下来。在这满桌格格不入的人当中，泛起了些索然无味的谈天，不时被那位活泼的小妇人打断。妮蒂替那几个瞪眼的小鬼切肉，一个个用雪白的餐巾掖好，管得他们不声不响、规规矩矩。她替苏珊定下该吃哪一样，又替弗雷德拣出哪些东西最相宜。她一迭连声地向爱德华医生讨主意，把他拉进自己的心腹里，这份信任叫那年轻人听着怎能不受用；她居然把这一圈郁积着火星、随时要炸的人，安定得像一场寻常亲友小聚的太平。自始至终，她那么秀气，那么好看，敏捷的手指那么纤巧，热切的谈吐那么甜润，凡是有血有肉的男人，休想无动于衷。这是莱德医生从未见识过的一种女性类型。直到如今，贝西·克里斯琴在他眼里已经把女性这一族占尽了；可妮蒂比贝西·克里斯琴撩人千倍。他望着，惊叹，心里暗自论断：这姑娘往后会落到什么地步？——她能有什么法子？
+
+===Original===
+“You have left some of your things at my house, Fred,” said the doctor, making an attempt to approach his sullen brother, who evidently expected no overtures of friendship.
+
+“Yes. Mrs. Rider, you see, arrived unexpectedly,” said Fred, with confusion﻿—“in fact, I knew nothing about it, or﻿—or I should have told you﻿—Nettie﻿—”
+
+“Nettie thought it best to come off at once, without writing,” explained Fred’s wife.
+
+“What was the use of writing?” cried that little person. “You had written to Fred for six months without ever getting an answer. You made everybody unhappy round you with your fears and troubles about him. I knew perfectly he was quite well and enjoying himself; but, of course, Susan would not be convinced. So what was there for it but bringing her away? What else could I do, Dr. Edward? And to leave the children would have been preposterous. In the first place, I should have been miserable about them; and so, as soon as she found Fred was all right, would Susan: and something would certainly have happened﻿—scarlet fever or something﻿—and at the end of all I should have had to go out again to fetch them. So the shortest way was to bring them at once. Don’t you think so? And to see us all here so comfortable, I am sure is enough to repay anyone for the trouble. Fred, don’t drink any more beer.”
+
+===Chinese===
+“弗雷德，你还有些东西落在我家里。”医生说，试着向那位闷闷不乐的哥哥递一点和气——哥哥显然没指望有人来示好。
+
+“是啊。莱德太太，您瞧，冷不防地就到了，”弗雷德慌乱地说——“其实，我事先一点也不知道，要不然——要不然我早告诉您了——妮蒂——”
+
+“妮蒂觉得，说走就走、不写信最好。”弗雷德的妻子解释道。
+
+“写信有什么用？”那个小人儿嚷道。“您给弗雷德写了六个月的信，一封回音也没得着。您为他担惊受怕，把周围的人都搅得郁郁寡欢。我心里透亮，他好好的，正自得其乐呢；可苏珊当然不肯信。那除了把她带出来，还有什么法子？爱德华医生，不然我还能怎么办？撇下孩子们？那更是荒唐透顶。头一样，我会为他们愁死；苏珊呢，一旦晓得弗雷德平安无事，也一样要愁死：而且多半要出事——猩红热什么的——到头来我还得再漂洋过海去接他们。所以最省事的路子，就是把人一下子都带来。您说是不是？再看我们大家如今在这儿安顿得这样舒坦，我敢说，单凭这个，谁费这份心也抵得过啦。弗雷德，别再灌啤酒了。”
+
+===Original===
+Nettie put out her tiny hand as she spoke to arrest the bottle. Fred stared at her with a dull red flush on his face; but he gave in, in the most inexplicable way; it seemed a matter of course to yield to Nettie. The doctor’s amazement began to be mingled with amusement. To see how she managed them all was worth the sacrifice of a little time﻿—unconsciously he became more fraternal in his thoughts. He spoke to foolish faded Mrs. Fred with a total forgiveness and forgetfulness of her spiteful speech. He hoped she would like Carlingford; he said something to the children. But it was not easy to talk in presence of that amazing family party, the existence of which he had not dreamed of a few days ago. To see his brother at the head of such a group had, in spite of himself, a wonderful effect upon Dr. Rider. Their children, of course, must be supported somehow. Who was to do it? Was their father, grown incapable and useless in the middle of his days, to be forced into the current of life again? Was it a vague faith in Providence which had brought the helpless household here; or was it a more distinct, if not so elevated, confidence in Nettie? The doctor’s heart sank once more within him as he looked round the table. Three helpless by nature﻿—two equally helpless who ought in nature to have been the support of the whole﻿—nothing but one bright ready little spirit between them all and destitution; and what could Nettie do to stave that wolf from the door? Once more Dr. Rider’s countenance fell. If the household broke down in its attempt at independence, who had they to turn to but himself?﻿—such a prospect was not comfortable. When a man works himself to death for his own family, he takes the pleasure with the pain; but when another’s family threatens to fall upon his hands, the prospect is naturally appalling﻿—and even if Fred could do anything, what was Fred’s life, undermined by evil habit, to depend upon? Silence once more fell over the little company﻿—silence from all but Nettie and the children, who referred to her naturally instead of to their mother. Fred was sullen, and his wife took her cue from him. Edward was uneasy and dismayed. Family parties suddenly assembled without due warning are seldom greatly successful; and even Nettie could not make immediate reconciliation and fraternal kindness out of this.
+
+===Chinese===
+妮蒂说着，伸出她那只小手按住了酒瓶。弗雷德瞪着她，脸上泛起一阵暗红；却以最莫名其妙的方式认了输，依从妮蒂仿佛天经地义。医生的惊异里，开始掺进了看戏的兴味。瞧她怎样摆布这满屋的人，就值得赔上一点工夫——不知不觉地，他心里的手足之情浓了几分。他同那位糊涂而憔悴的弗雷德太太攀谈起来，把她那番恶话全然宽宥、全然忘却。他希望她会喜欢卡林福德；又同孩子们搭了两句话。可当着这惊人的一家老小——几天之前，他做梦也想不到世上还有这么一伙人——要谈出话来实在不容易。看见哥哥坐在这一群人的首席，莱德医生心里起了奇异的波澜，想按也按不住。这些孩子，当然总得设法养活。靠谁去养？是他们的父亲——正当盛年就变得无能无用的父亲——被硬拽回生活的洪流里去吗？把这一家无助的人带到此地来的，是对天意的一种朦胧信仰呢，还是对妮蒂的一种不那么崇高、却更切实的信心？医生环视一桌，心又一次沉了下去。三个生来无助的——外加两个同样无助、按理本当撑起全家的——横在这满门老小与赤贫之间的，只有一个伶俐爽快的小小魂灵；而妮蒂又有什么法子，能把那只门口的饿狼挡在外面？莱德医生的脸色又一次沉了下来。这一家人自立自养的打算若砸了锅，不找他又找谁？——这样的前景可不叫人舒坦。一个人为自家累到死，苦里也自带着甜头；可要是别人的一家子眼看要砸到自己手上，那前景自然骇人——何况就算弗雷德能顶点用，弗雷德这条被恶习从根底下蛀空的命，又指得上几时？一小桌人又一次静了下来——静的只是众人，唯有妮蒂和孩子们除外；孩子们有事自自然然找的是她，不是他们的母亲。弗雷德闷声不响，他妻子便跟着他的调子闷声不响。爱德华坐立不安，心绪黯然。不预先知会便突然拼凑起来的家庭聚会，难得有大成功的；连妮蒂也没法子，从这一桌里立刻变出和好与手足之情来。
+
+### IV / 四
+
+===Original===
+
+“Take me down this long pretty road. There must be delicious houses inside the walls. Look here; drive slowly, and let us have a peep in at this open door,” said Nettie. “How sweet and cosy! and who is that pretty young lady coming out? I saw her in the chapel this morning. Oh,” added Nettie, with a little sharpness, “she knows *you*—tell me who she is.”
+
+“That is Miss Lucy Wodehouse—one of our Carlingford beauties,” said Dr. Rider.
+
+“Do you know her very well?” asked the inquisitive Nettie. “How she stares—why does she stare, do you suppose? Is there anything absurd about my dress? Look here—don’t they wear bonnets just like this in England?”
+
+===Chinese===
+
+“带我走这条又长又好看的马路。围墙里头准是些叫人心爱的宅子。瞧这儿；把车赶慢点儿，让我们从这扇敞开的门里瞅上一眼，”妮蒂（Nettie）说。“多甜美、多安逸！打里头出来的那位漂亮小姐是谁？今儿早上我在礼拜堂里见到过她。哦，”妮蒂带着几分尖利补了一句，“她认得*你*——告诉我，她是谁。”
+
+“那是露西·伍德豪斯（Lucy Wodehouse）小姐——我们卡林福德（Carlingford）的美人儿之一，”莱德医生（Dr. Rider）说。
+
+“您同她很熟吗？”打破砂锅问到底的妮蒂问。“瞧她直盯着我看——您说，她干吗要盯着我看？我这身穿戴有什么可笑的地方吗？瞧瞧——在英国，人们不就戴的正是这种软帽吗？”
+
+===Original===
+
+“So far as I am able to judge,” said the doctor, looking at the tiny head overladen with hair, from which the bonnet had fallen half off.
+
+“I suppose she is surprised to see me here. Drive on faster, Dr. Edward, I want to talk to you. I see Fred has been telling us a parcel of stories. It would be cruel to tell Susan, you know, for she believes in him; but you may quite trust me. Is your brother good for anything, Dr. Edward, do you suppose?”
+
+“Not very much now, I fear,” said the doctor.
+
+===Chinese===
+
+“就凭我的眼力判断，”医生说，一面望着那颗压满浓发的小脑袋——软帽已从上头滑落了一半。
+
+“我想，她看见我在这儿，是吃惊了。把车赶快点儿，爱德华医生（Dr. Edward），我有话要同您说。我看弗雷德（Fred）给我们编了一大篇瞎话。这要是告诉了苏珊（Susan）就太狠心了，您知道，她是一心信他的；不过您尽可以放心信我。您哥哥还能派上一点儿用场吗，爱德华医生，您看呢？”
+
+“眼下怕是派不上什么了，”医生说。
+
+===Original===
+
+“Not very much *now*. I suppose he never was good for much,” said the indignant Nettie; “but he was said to be very clever when he first came out to the colony. I can’t tell why Susan married him. She is very self-willed, though you would fancy her so submissive. She is one of those people, you know, who fall ill when they are crossed, and threaten to die, so that one daren’t cross her. Now, then, what is to be done with them? He will not go back to the colony, and I don’t care to do it myself. Must I keep them here?”
+
+“Miss Underwood—” began the perplexed doctor.
+
+“It would save trouble to call me Nettie—everybody does,” said his strange companion; “besides, you are my brother in a kind of a way, and the only person I can consult with; for, of course, it would not do to tell one’s difficulties to strangers. Fred may not be very much to depend upon, you know, but still he is Fred.”
+
+===Chinese===
+
+“*眼下*派不上。我看他从来就没大派上过用场，”气鼓鼓的妮蒂说；“不过他刚到殖民地那阵子，人人都说他非常能干。我真说不上苏珊为什么嫁他。她的性子其实极有主意，尽管你准会当她是百依百顺。她就是那种人，您知道，一不顺心就闹病，动不动拿死来吓唬人，闹得人不敢拂逆她。好啦，那么，把他们怎么办呢？他不肯回殖民地去，我自己又不情愿去。难道非得我把他们留在这儿？”
+
+“安德伍德小姐（Miss Underwood）——”给难住的医生刚开口说。
+
+“叫我妮蒂倒省事——人人都这么叫，”他这位古怪的同伴说；“再说，你也算得上我半个哥哥，又是我唯一能商量事的人；因为，当然，自己的难处总不能讲给外人听。弗雷德这个人指靠不大上，您知道，可他到底是弗雷德。”
+
+===Original===
+
+“Yes,” said the doctor, with a little self-reproach, “still he is Fred; but pardon me, the name suggests long aggravations. You can’t tell how often I have had to put up with affronts and injuries because it was Fred. I shouldn’t like to grieve you—”
+
+“Never mind about grieving me;—*I* am not in love with him;—let me hear all about it!” said Nettie.
+
+Dr. Rider paused a little; seeing the abyss upon the brink of which this brave little girl was standing, he had not the heart to aggravate her by telling the failures of the past. Better to soften the inevitable discovery if possible. But his hesitation was quite apparent to Nettie. With considerable impatience she turned round upon him.
+
+===Chinese===
+
+“是啊，”医生说，带着几分自责，“他到底是弗雷德；不过请恕我直言，这个名字叫人想起的是一长串的气恼。您想不到，就因为他叫弗雷德，我咽下过多少回羞辱和损害。我不忍叫您伤心——”
+
+“别管我伤心不伤心；——*我*又没有爱上他；——把事情原原本本讲给我听吧！”妮蒂说。
+
+莱德医生顿了顿；眼见这个勇敢的小姑娘正站在深渊边上，他不忍心再把往日的败绩一件件抖出来，加重她的伤心。若能办到，还是让那桩不可避免的揭穿来得和缓些为好。可他的迟疑在妮蒂眼里一清二楚。她相当不耐烦地转过身来冲着他。
+
+===Original===
+
+“If you think I don’t know what I am doing, but have gone into this business like a fool, you are quite mistaken, Dr. Edward,” she said, a little sharply. “I see how it is as well as anybody can do. I knew how it was when I left the colony. Don’t be alarmed about me. Do you think I am to be turned against my own flesh and blood by finding out their follies; or to grumble at the place God put me in?—Nothing of the sort! I know the kind of situation perfectly—but one *may* make the best of it, you know: and for that reason tell me everything, please.”
+
+“But, Miss Underwood, consider,” cried the doctor, in consternation. “You are taking responsibilities upon yourself which nobody could lay upon you; you! young—tender” (the doctor paused for a word, afraid to be too complimentary)—“delicate! Why, the whole burden of this family will come upon you. There is not one able to help himself in the whole bundle! I am shocked!—I am alarmed!—I don’t know what to say to you—”
+
+“Don’t say anything, please,” said Nettie. “I know what I am about. Do you call this a street or a lane, or what do you call it? Oh, such nice houses! shouldn’t I like to be able to afford to have one of them, and nurses, and governesses, and everything proper for the children! I should like to dress them so nicely, and give them such a good education. I don’t know anything particular to speak of, myself—I shall never be able to teach them when they grow older. If Fred, now, was only to be trusted, and would go and work like a man and make something for the children, I daresay I could keep up the house;—but if he won’t do anything, you know, it will take us every farthing just to live. Look here, Dr. Edward: I have two hundred a-year;—Susan had the same, you know, but Fred got all the money when they were married, and muddled it away. Now, how much can one do in Carlingford with three children upon two hundred a-year?”
+
+===Chinese===
+
+“您要是以为我不知道自己在干什么，是像个傻子似的闯进这桩事里来的，那您就大错特错了，爱德华医生，”她说，口气有点儿尖利。“事情是什么情形，我看得同任何人一样清楚。离开殖民地的时候，我就知道是什么情形。不必替我担惊。您以为，发现了自家骨肉的愚妄，我就该同他们离心背德；或是埋怨上帝把我安放在什么位置？——全没有的事！我对自己这样的处境清楚得很——可人*总还*能尽力把日子过好，您知道：所以就为这个，请把一切讲给我听吧。”
+
+“可是，安德伍德小姐，您掂量掂量，”医生惊慌失措地喊道。“您这是把谁也没法强加给您的责任揽到自己肩上；您！这样年轻——柔嫩”（医生斟酌字眼，停了一停，怕恭维得太过了）——“娇弱！唉，这一大家子的担子都要落到您身上。这一窝里头，没有一个养活得了自己！我震惊！——我担忧！——我不知道该对您说什么才好——”
+
+“请什么都别说，”妮蒂说。“我知道自己在做什么。您管这个叫大街还是小巷，还是管它叫什么？哦，多好的房子！我要是能住得起其中一座，再配上保姆、家庭女教师，孩子们该有的样样齐全，那该多美！我要把他们打扮得漂漂亮亮，让他们受那么好的教育。我自己谈不上有什么拿得出手的学问——等他们长大了，我压根儿教不了他们。要是弗雷德呢，靠得住，肯像个男子汉那样去做工，为孩子们挣出一份家业，我敢说我还能把这个家撑持起来；——可要是他什么都不肯做，您知道，光维持生活就得把我们每一个小钱都花光。您听着，爱德华医生：我一年有两百镑；——苏珊本来也有这个数，您知道，可他们结婚的时候，钱全叫弗雷德拿了去，糊里糊涂败了个精光。如今，在卡林福德，带着三个孩子，靠一年两百镑，能办得了多少事？”
+
+===Original===
+
+“Fred will be the meanest blackguard in existence,” cried the doctor, “if he takes his living from you.”
+
+“He took his living from *you*, it appears,” said Nettie, coolly, “and did not thank you much. We must make the best of him. We can’t help ourselves. Now, there is the pretty church, and there is our little house. Come in with me and answer for me, Dr. Edward. You can say I am your sister-in-law, you know, and then, perhaps, we can get into possession at once; for,” said Nettie, suddenly turning round upon the doctor with her brilliant eyes shining out quaintly under the little brow all puckered into curves of foresight, “it is so sadly expensive living where we are now.”
+
+===Chinese===
+
+“弗雷德要是把你们的生计也夺了去，”医生嚷道，“那他就是天底下最卑劣的无赖。”
+
+“照看起来，他的生计是从*您*手里拿去的，”妮蒂冷冷地说，“也没怎么谢您。我们只好将就着他。此外别无办法。瞧，那就是那座好看的教堂，那儿就是我们的小房子。陪我一块儿进去，替我作个保，爱德华医生。您就说我是您的姻亲妹子，您知道，这样也许咱们马上就能把房子接过来住了；因为，”妮蒂说，说着突然朝医生转过身来，一双明亮的眸子古怪地闪着光，衬着那小巧的、全皱成一道道深谋远虑弧线的额头，“眼下住的地方，开销实在贵得叫人发愁。”
+
+===Original===
+
+To look at the creature thus flashing those shining eyes, not without a smile lurking in their depths, upon him—to see the triumphant, undaunted, undoubting youthfulness which never dreamt of failure—to note that pretty anxiety, the look which might have become a bride in her first troubles ‘playing at housekeeping,’ and think how desperate was the position she had assumed, how dreary the burden she had taken upon her—was almost too much for the doctor’s self-control. He did not know whether to admire the little heroine as half-divine, or to turn from her as half-crazy. Probably, had the strange little spirit possessed a different frame, the latter was the sentiment which would have influenced the unimaginative mind of Edward Rider. But there was no resisting that little brown Titania, with her little head overladen with its beautiful hair, her red, delicate mouth closing firm and sweet above that little decided chin, her eyes which seemed to concentrate the light. She seemed only a featherweight when the bewildered doctor helped her to alight—an undoubted sprite and creature of romance. But to hear her arranging about all the domestic necessities within, and disclosing her future plans for the children, and all the order of that life of which she took the charge so unhesitatingly, bewildered the mistress of the house as much as it did the wondering doctor. The two together stood gazing at her as she moved about the room, pouring forth floods of eager talk. Her words were almost as rapid as her step—her foot, light as it was, almost as decided and firm as her resolutions. She was a wonder to behold as she pushed about the furniture, and considered how it could be brightened up and made more comfortable. Gazing at her with his silent lips apart, Dr. Rider sighed at the word. Comfortable! Was she to give her mind to making Fred and his children comfortable—such a creature as this? Involuntarily it occurred to Edward that, under such ministrations, sundry changes might come over the aspect of that prim apartment in which he had seen her first; the room with the bookcase and the red curtains, and the prints over the mantelpiece—a very tidy, comfortable room before any bewitching imp came to haunt it, and whisper suspicions of its imperfection—the doctor’s own retirement, where he had chewed the cud of sweet and bitter fancies often enough, without much thought of his surroundings. But Nettie now had taken possession of the prosaic place, and, all unconscious of that spiritual occupation, was as busy and as excited about Mrs. Smith’s lodgings at St. Roque’s Cottage as if it were an ideal home she was preparing, and the life to be lived in it was the brightest and most hopeful in the world.
+
+===Chinese===
+
+瞧着这个小东西就这样把一双亮眼睛——眼底深处还潜伏着一丝笑意——向他闪过来；看着那副志在必得、毫无畏惧、从不生疑的青春神气，做梦也不曾梦见过失败；留意到那份好看的忧心——那神情，本该属于一个在最初的烦难里“玩家家操持家务”的新嫁娘——再想想她给自己揽下的处境何等险恶，她挑起的担子何等凄惶——这几乎是医生的克制力再也承受不住的了。他不知道，该把这位小女杰当作半是神明来敬慕，还是该把她当半个疯子，掉头而去。这个奇异的小精灵倘若生就另一副身形，那么多半便是后一种情绪，会支配爱德华·莱德那缺乏想象力的头脑了。可是谁也拗不过那只棕色的小泰坦妮亚（Titania）：小小的脑袋叫一头秀发压得沉甸甸，红润纤巧的小嘴，在那份果决的小下巴上方抿得又坚定又甜美，一双眼睛仿佛能把光都聚拢到里头。晕头转向的医生扶她下车时，她轻得仿佛只有一根羽毛的分量——一个如假包换的小精灵，传奇故事的造物。可是听着她在屋里安排一切家用必需的琐事，听她把为孩子们筹划的将来，以及她毫不迟疑接管的整个生活章程一一和盘托出，宅子的女主人听得同那个惊愕不已的医生一样发懵。两个人一道站在那里，望着她在屋里走来走去，倾泻出滔滔不绝的热切谈锋。她的话语几乎同她的脚步一样迅疾——她那双轻盈的脚，也几乎同她的决心一样果断、坚定。看她把家具推来挪去，盘算着怎样能拾掇得鲜亮些、更舒服些，真是一大奇观。莱德医生默默张着嘴唇凝望她，听到那个字眼，不由长叹了一声。舒服！竟要叫这样一个人物去操心，把弗雷德和他的孩子们安顿得舒舒服服？爱德华不由自主地起了念头：经过这样的调理，他初见她的那间古板体面的屋子，说不定会改换出好些新模样；那间有书柜、有红窗帘、壁炉架上挂着版画的屋子——在任何魅惑人的小妖精跑来作祟、悄悄挑剔它不完满之前，本是间十分齐整、舒服的屋子——医生自己的退居静地，他在那里多少回咀嚼那些又甜又苦的遐想，却不大理会四周的陈设。可如今妮蒂已经把这平淡无奇的地方占了去，对她这场精神上的占领浑然不觉，正为史密斯太太（Mrs. Smith）在圣罗克小屋（St. Roque’s Cottage）的这处赁屋忙得起劲、兴奋不已，仿佛那是她正在布置的一个理想的家，仿佛将要在这里过起来的日子，是世上最明亮、最有盼头的日子。
+
+===Original===
+
+When Dr. Rider reached home that night, and took his lonely meal in his lonely room, certain bitter thoughts of unequal fortune occupied the young man’s mind. Let a fellow be but useless, thankless, and heartless enough, and people spring up on all sides to do his work for him, said the doctor to himself, with a bitterness as natural as it was untrue. The more worthless a fellow is, the more all the women connected with him cling to him and make excuses for him, said Edward Rider in his indignant heart. Mother and sister in the past—wife and Nettie now—to think how Fred had secured for himself such perpetual ministrations, by neglecting all the duties of life! No wonder an indignant pang transfixed the lonely bosom of the virtuous doctor, solitary and unconsoled as he was. *His* laborious days knew no such solace. And as he fretted and pondered, no visions of Bessie Christian perplexed his thoughts. He had forgotten that young woman. All his mind was fully occupied chafing at the sacrifice of Nettie. He was not sorry, he was angry, to think of her odd position, and the duties she had taken upon herself. What had she to do with those wretched children, and that faded spiteful mother? Edward Rider was supremely disgusted. He said to himself, with the highest moral indignation, that such a girl ought not to be permitted to tie herself to such a fate.
+
+===Chinese===
+
+那天夜里，莱德医生回到家中，在自己那间冷清的屋里吃他冷清的饭食，一些关于命运不公的辛酸念头占据了年轻人的心。一个人只要够无用、够忘恩、够没心肝，四面八方自会有人跳出来替他把事办了，医生对自己说，那份酸楚来得自然，却于事理不合。一个人越是不中用，同他沾亲带故的女人们就越是死缠住他，处处替他开脱，爱德华·莱德在心里愤愤地说。从前是母亲和妹妹——如今是妻子和妮蒂——想想弗雷德吧，把人生的一切本分都置之不理，倒给自己挣下了这份永不断绝的伺候！难怪一阵愤懑的刺痛扎透了这位品行端方的医生的孤寂胸膛——他孤身一人，无人慰藉。*他*那些劳碌的日子，可从没尝过这样的安慰。而且在他烦恼寻思的时候，也没有贝西·克里斯琴（Bessie Christian）的影子来搅扰他的思绪。他已经把那位年轻女人忘了。他满副心肠都被一件事占着：为妮蒂的牺牲愤愤不平。想到她那古怪的处境、她揽到自己身上的那些职分，他不是难过，而是气愤。那些可怜巴巴的孩子，那个憔悴而怨毒的母亲，同她有什么相干？爱德华·莱德厌恶到了极点。他怀着最崇高的道义愤慨对自己说：这样的姑娘，决不该容许她把自己拴到这样一种命运上。
 
 ### V / 五
 
@@ -1625,6 +1515,116 @@ The open door, with the light shining out from it, shone upon them at that momen
 
 ===Chinese===
 就在那一刻，敞开的门和从里面泻出的灯光照到他们身上，史密斯太太正候着放这位小姐进去。两个人谁也不敢面对那道突然的光。医生把包裹搁在台阶上，往妮蒂纷乱的耳边低低说了句什么——她辨不清是些什么话——便退回黑暗里，消失不见了。直到此刻，妮蒂才开始醒悟到发生了什么，以及它真正的分量。也许再有的一分钟、再多的一个字，本可能改变一切——那总是欠缺着的一字一分。她茫然地望着他去远了，几乎不能说服自己一切已经终了，随后带着一种无法形容的、昏昏沉沉木木然的感觉走了进去。爱德华·莱德在平静的寂静里听见门关上了，为她那份镇定、那份冷心肠，在心里狠狠地咒骂。照例，得面对光亮与注视、把痛苦掩起来的，是女人。男人奔回黑暗里去，那些伤口扎在他的自尊上，同扎在他心上一样狠。妮蒂走了进去，猛然意识到世界已经变了，她已踏进了另一种生活。
+
+### IX / 九
+
+===Original===
+Another life and a changed world! What small matters sometimes bring about that sudden disenchantment! Two or three words exchanged without much thought﻿—one figure disappearing out of the landscape﻿—and, lo! all the prismatic colours have faded from the horizon, and blank daylight glares upon startled eyes! Nettie had not, up to this time, entertained a suspicion of how distinct a place the doctor held in her limited firmament﻿—she was totally unaware how much exhilaration and support there was in his troubled, exasperated, impatient admiration. Now, all at once, she found it out. It was the same life, yet it was different. Her occupations were unchanged, her surroundings just what they used to be. She had still to tolerate Fred, to manage Susan, to superintend with steady economy all the expenditure of the strange little household. The very rooms and aspect of everything was the same; yet had she been suddenly transported back again to the Antipodes, life could not have been more completely changed to Nettie. She recognised it at once with some surprise, but without any struggle. The fact was too clearly apparent to leave her in any doubt. Nobody but herself had the slightest insight into the great event which had happened﻿—nobody could know of it, or offer Nettie any sympathy in that unforeseen personal trial. In her youth and buoyant freshness, half contemptuous of the outside troubles which were no match for her indomitable heart, Nettie had been fighting against hard external circumstances for a great part of her valorous little life, and had not hesitated to take upon herself the heaviest burdens of outside existence. Such struggles are not hard when one’s heart is light and sound. With a certain splendid youthful scorn of all these labours and drudgeries, Nettie had gone on her triumphant way, wearing her bonds as if they were ornaments. Suddenly, without any premonition, the heart had died out of her existence. A personal blow, striking with subtle force into that unseen centre of courage and hope, had suddenly disabled Nettie. She said not a word on the subject to any living creature﻿—if she shed any tears over it, they were dropped in the darkness, and left no witness behind; but she silently recognised and understood what had happened to her. It was not that she had lost her lover﻿—it was not that the romance of youth had glimmered and disappeared from before her eyes. It was not that she had ever entered, even in thought, as Edward Rider had done, into that life, glorified out of common existence, which the two could have lived together. Such was not the form which this extraordinary loss took to Nettie. It was her personal happiness, wonderful wine of life, which had suddenly failed to the brave little girl. Ah, the difference it made! Labours, disgusts, endurances of all kinds: what cannot one undertake so long as one has that cordial at one’s heart? When the endurance and the labour remain, and the cordial is gone, it is a changed world into which the surprised soul enters. This was what had happened to Nettie. Nobody suspected the sudden change which had passed upon everything. The only individual in the world who could have divined it, had persuaded himself in a flush of anger and mortification that she did not care. He consoled himself by elaborate avoidance of that road which led past St. Roque’s﻿—by bows of elaborate politeness when he encountered her anywhere in the streets of Carlingford﻿—by taking a sudden plunge into such society as was open to him in the town, and devoting himself to Miss Marjoribanks, the old physician’s daughter. Nettie was not moved by these demonstrations, which showed her sway still undiminished over the doctor’s angry and jealous heart. She did not regard the petulant shows of pretended indifference by which a more experienced young woman might have consoled herself. She had enough to do, now that the unsuspected stimulus of her life was withdrawn for the moment, to go on steadily without making any outward show of it. She had come to the first real trial of her strength and worthiness. And Nettie did not know what a piece of heroism she was enacting, nor that the hardest lesson of youthful life﻿—how to go on stoutly without the happiness which that absolute essence of existence demands and will not be refused﻿—was being taught her now. She only knew it was dull work just for the moment﻿—a tedious sort of routine, which one was glad to think could not last forever; and so went on, the steadfast little soul, no one being any the wiser, upon that suddenly-clouded, laborious way.
+
+===Chinese===
+又是一种生涯，一个变样的世界！有时，多么细小的事情，竟能促成那样一场猝然的幻灭！三两句话，不曾深想，便交谈了过去——一个身影从风景里隐没了——而看哪！地平线上虹霓的五彩尽数褪尽，空茫茫的白昼直刺着受惊的眼睛！直到此刻，妮蒂（Nettie）还不曾起过一丝疑心，不知道医生在她那片狭小的天宇里，占着一个多么分明的位置——她全然不曾觉察，他那纷乱、气恼、焦躁的爱慕之中，原含着多少提神振气的支撑。如今，她一下子全都明白了。日子还是原来的日子，却又全然不同。她的操持一如往昔，四周的一切也照旧。她照旧得容让弗雷德（Fred），管束苏珊（Susan），以稳健的俭省，督理那户古怪小家庭的全部用度。屋子还是那些屋子，万般景象一如其旧；然而就算她骤然被遣回地球另一端的对跖之地，在妮蒂，生活的变换也不会比眼前更彻底。她立时认出了这一点，带着几分诧异，却毫无挣扎。事实太显豁，不容她存半点疑虑。这桩已经发生的大事，除了她自己，无人有最浅的一层洞察——无人知晓，也无人能在那场猝不及防的切身试炼里，给妮蒂一点同情。妮蒂正当青春，鲜活泼辣，对于那些敌不过她那颗不屈之心的外部烦难，向来半带轻蔑；在她那勇武的小半生里，她大半光阴都在同艰苦的外部境况相搏，从不迟疑地，把身外生存最沉重的担子揽上自己的肩头。心里若轻快而健全，这样的搏斗并不难。妮蒂怀着一种堂皇的青春的轻蔑，睥睨这一切劳碌与贱役，在凯旋的路上走着，身上的锁链，在她竟像饰物一般。蓦然间，毫无先兆，她生命里的那颗心熄灭了。一记切身的重击，以幽微的力道直中那个看不见的、勇气与希望的中枢，霎时叫妮蒂失去了力量。这件事，她对世上任何一个活人不曾吐露一言——倘若她为此洒过泪，那泪是滴在黑暗里的，不曾留下见证；可她默默认清了、懂得了发生在自己身上的事。并非她失去了恋人——并非青春的绮梦在她眼前明灭了一下、就此消隐。也不是她曾像爱德华·莱德（Edward Rider）那样，哪怕只在意念里，踏入过那种从凡俗生涯中超拔而出、焕然生辉的生活——那本是他们两个可以一同过活的日子。这场异乎寻常的丧失，落到妮蒂身上，并不是这样一种形态。失去的是她一己的幸福，是生命的神妙醇酒——它骤然从这勇敢的小姑娘那里断绝了。啊，这一失，造成了何等的不同！劳碌、厌烦、各样的忍受：只要心头存着那剂强心的醇酿，人还有什么担不起？而当忍受与劳碌依然在，那醇酿却杳然无踪，惊愕的灵魂所踏入的，便是一个变样的世界。妮蒂遭逢的正是这个。万物所经历的这场骤变，无人起疑。世上唯一能猜中内情的那个人，正在恼怒与羞窘交迸的热头上，说服了自己：她根本不在乎。他靠种种煞费苦心的规避来宽解自己：绕开那条打圣罗克小屋（St. Roque’s）门前经过的路；在卡林福德（Carlingford）街上无论何处遇见她，都行一套过分周全的礼数；突然一头扎进镇上向他敞开的社交场里，专意奉承老医生的女儿马杰里班克斯小姐（Miss Marjoribanks）。这些做派，妮蒂并不为之所动——它们恰好表明：在医生那颗恼怒而妒忌的心上，她的威灵依旧没有减退分毫。那些赌气做作的冷面把戏，换一个更经事的年轻女人，或许能拿来安慰自己；妮蒂却全不放在眼里。如今，那滋养她一生而她从不自知的兴奋剂暂时撤走了，她只求稳稳走下去，外表不露一丝痕迹——这就够她忙的了。她已经来到自己的力量与品格所受的第一场真格的试炼跟前。而妮蒂并不知道，她此刻正扮演着一出何等英雄的戏；也不知道青春人生里最难的一课——怎样在没有幸福的时候照样昂然前行，而这幸福，正是生命的绝对精髓所索求、断断不肯被拒的——此刻正教到她的头上。她只知道，眼下这是一桩沉闷的活计——一种冗长腻烦的例行公事，想到它总不会天长地久，人便觉得宽心；于是她就这样走着，那颗坚忍的小小灵魂，无人知晓分毫，走着这条骤然阴云笼罩的、劳碌的路。
+
+===Original===
+It is sad to be obliged to confess that Dr. Rider’s conduct was nothing like so heroical. He, injured and indignant and angry, thought first of all of revenging himself upon Nettie﻿—of proving to her that he would get over it, and that there were women in the world more reasonable than herself. Dr. Marjoribanks, who had already made those advances to the doctor which that poor young fellow had gone to carry the news of, not without elation of heart, on that memorable night, to St. Roque’s, asked Edward to dinner a few days after; and Miss Marjoribanks made herself very agreeable, with just that degree of delicate regard and evident pleasure in his society which is so soothing when one has met with a recent discomfiture. Miss Marjoribanks, it is true, was over thirty, and by no means a Titania. Edward Rider, who had retired from the field in Bessie Christian’s case, and whom Nettie had rejected, asked himself savagely why he should not make an advantageous marriage now, when the chance offered. Old Marjoribanks’s practice and savings, with a not unagreeable, rather clever, middle-aged wife﻿—why should he not take it into consideration? The young doctor thought of that possibility with a certain thrill of cruel pleasure. He said to himself that he would make his fortune, and be revenged on Nettie. Whenever there was a chance of Nettie hearing of it, he paid the most devoted attentions to Miss Marjoribanks. Ready gossips took it up and made the matter public. Everybody agreed it would be an admirable arrangement. “The most sensible thing I’ve heard of for years﻿—step into the old fellow’s practice, and set himself up for life﻿—eh, don’t you think so?﻿—that’s my opinion,” said Mr. Wodehouse. Mr. Wodehouse’s daughters talked over the matter, and settled exactly between themselves what was Miss Marjoribanks’s age, and how much older she was than her supposed suitor﻿—a question always interesting to the female mind. And it was natural that in these circumstances Nettie should come to hear of it all in its full details, with the various comments naturally suggesting themselves thereupon. What Nettie’s opinion was, however, nobody could ever gather; perhaps she thought Dr. Edward was justified in putting an immediate barrier between himself and her. At all events, she was perfectly clear upon the point that it could not have been otherwise, and that no other decision was possible to herself.
+
+===Chinese===
+不得不承认，莱德医生（Dr. Rider）的行止，可远没有这般英雄气概——这是叫人难过的事。他受了伤，愤懑填膺，怒气冲天，头一个念头便是向妮蒂报复——要向她证明他挺得过去，证明这世上有的是比她通情达理的女人。马杰里班克斯医生（Dr. Marjoribanks）早已向医生示过那几番友善的殷勤——就在那个难忘的夜晚，这个可怜的年轻人心里不无得意，赶着把那消息带到圣罗克小屋去报知——过了几天，他便请爱德华来家吃饭；马杰里班克斯小姐招待得十分可意，那份细入毫芒的关切，同他在座时显而易见的欣悦，恰是新近遭了挫败的人最能受用的抚慰。诚然，马杰里班克斯小姐已年过三十，绝算不得一位提泰妮娅（Titania）。爱德华·莱德——他在贝西·克里斯琴（Bessie Christian）那桩事上早已退出战场，又在妮蒂跟前吃了闭门羹——此刻恶狠狠地自问：机会既已送上门来，他为什么不趁此结一门于己有利的亲事？老马杰里班克斯的诊务和积蓄，外加一位并非不讨人喜欢、倒还相当精明的中年妻子——他为什么不该把这笔账盘算盘算？青年医生想到这个可能，心头掠过一阵残忍而快意的震颤。他对自己说：他要立业发家，向妮蒂报复。凡有让妮蒂听闻此事的机会，他便向马杰里班克斯小姐大献殷勤，体贴备至。好事的饶舌者立刻接了过去，把事情张扬得人人皆知。人人都说，这是一桩再妥帖不过的安排。“多少年里头一回听到的明白主意——接手老家伙的诊务，一辈子受用不尽——呃，你不这么想吗？——我是这么看的，”伍德豪斯先生（Mr. Wodehouse）说。伍德豪斯家的女儿们把这件事翻来覆去地议论，并且在她们中间精确地核定出马杰里班克斯小姐的年岁，算出她比那位传闻中的求婚者年长几何——这个问题，向来是女性心窍里顶有趣味的一道题。这样的情势之下，妮蒂自然会把这一切听了个全须全尾，连随之而来的种种评点，也一并入了耳。可是妮蒂作何感想，谁也无从探得；或许她认为，爱德华医生立即在自己与她之间竖起一道屏障，原是情有可原的。无论如何，在这一层上她看得清清楚楚：事情决不可能有别的样子，而她自己，也断无第二重抉择的可能。
+
+===Original===
+The spring lagged on, accordingly, under these circumstances. Those commonplace unalterable days, varied in nothing but the natural fluctuations of making and mending﻿—those evenings with Fred sulky by the fire﻿—always sulky, because deprived by Nettie’s presence of his usual indulgences; or if not so, then enjoying himself after his dismal fashion in his own room, with most likely Susan bearing him company, and the little maiden head of the house left all by herself in the solitary parlour﻿—passed on one by one, each more tedious than the other. It seemed impossible that such heavy hours could last, and prolong themselves into infinitude, as they did; but still one succeeded another in endless hard procession. And Nettie shed back her silky load of hair, and pressed her tiny fingers on her eyes, and went on again, always dauntless. She said to herself, with homely philosophy, that this could not last very long; not with any tragical meaning, but with a recognition of the ordinary laws of nature which young ladies under the pressure of a first disappointment are not apt to recur to. She tried, indeed, to calculate in herself, with forlorn heroism, how long it might be expected to last, and, though she could not fix the period, endeavoured to content herself with the thought that things must eventually fall into their natural condition. In the meantime it was slow and tedious work enough﻿—but they did pass one after another, these inevitable days.
+
+===Chinese===
+于是，春天便在这样的光景里，迟迟地捱着。那些庸常无可更改的日子，除了缝补浆洗里自然的起落消长，再无别的变化——那些夜晚，弗雷德在炉边生着闷气——总是生闷气，因为妮蒂在场，他惯常的放纵便一样也捞不着；若不然，他便在自己屋里，照那套阴郁的路数自寻其乐，多半还有苏珊作陪，而这一家的小小女主人，却孤零零地撇在冷清的客厅里——这些日子一个接一个地过去，一个比一个更磨人。这样的重压的时辰竟能捱下去，竟能像它们那样把自身延展入无穷，似乎万万不能；然而它们依旧一个跟着一个，排成一条无尽而艰难的行列。妮蒂把那头丝缎似的沉甸甸的头发向后掠去，把小小的手指压在眼睛上，随即又干起来，永远无所畏惧。她以一种家常的哲理自语道：这样的光景不会拖得很久；这话并无悲怆之意，只是体认了一种寻常的天理——初遭失意的姑娘们在重压之下，向来不惯于想起这种道理。诚然，她也试着怀着一种孤绝的英雄气，在心里估算这光景还会拖多久；既然定不出期限，她便竭力拿这样的念头安顿自己：万事终归要落回它们的自然之境。在此期间，这实在是够慢、够腻烦的活计——然而这些无从逃避的日子，毕竟一个接一个，挨过去了。
+
+===Original===
+One night Nettie was sitting by herself in the parlour busy over her needlework. Fred and his wife, she thought, were upstairs. They had left her early in the evening﻿—Susan to lie down, being tired﻿—Fred to his ordinary amusements. It was a matter of course, and cost Nettie no special thought. After the children went to bed, she sat all by herself, with her thread and scissors on the table, working on steadily and quietly at the little garment she was making. Her needle flew swift and nimbly; the sleeve of her dress rustled as she moved her arm; her soft breath went and came: but for that regular monotonous movement, and those faint steady sounds of life, it might have been a picture of domestic tranquillity and quiet, and not a living woman with aches in her heart. It did not matter what she was thinking. She was facing life and fortune﻿—indomitable, not to be discouraged. In the silence of the house she sat late over her needlework, anxious to have some special task finished. She heard the mistress of the cottage locking up, but took no notice of that performance, and went on at her work, forgetting time. It got to be very silent in the house and without; not a sound in the rooms where everybody was asleep; not a sound outside, except an occasional rustle of the night wind through the bare willow-branches﻿—deep night and not a creature awake but herself, sitting in the heart of that intense and throbbing silence. Somehow there was a kind of pleasure to Nettie in the isolation which was so impossible to her at other hours. She sat rapt in that laborious quiet as if her busy fingers were under some spell.
+
+===Chinese===
+一天夜里，妮蒂独自坐在客厅里，忙着做她的针线。她想，弗雷德两口子在楼上。傍晚他们很早就撇下了她——苏珊乏了，躺下歇着；弗雷德去寻他日常的消遣。这本是家常便饭，妮蒂不曾多想。孩子们睡下之后，她独自坐着，针线和剪刀搁在桌上，安安静静、稳稳当当，赶做那件小小的衣裳。她的针飞得又快又轻捷；一抬臂，衣袖便窸窣作响；柔和的呼吸一起一伏：若不是那规律而单调的动作，和那几缕微弱而持续的生命之响，这满可以充作一幅居家安恬的图画，而不是一个心口作痛的活生生的女人。她在想什么，原不要紧。她正直面人生与命运——不屈不挠，不受挫阻。在满屋的岑寂里，她坐着做针线，直到深夜，一心要把一件特别的活计赶完。她听见小屋的女主人上锁闩门，却不理会那套章程，照旧做她的活，把时辰都忘了。屋里屋外，渐渐静极了；人人睡熟的那几个房间里，声息全无；外面也听不见什么，只有夜风不时拂过光秃秃的柳条，飒飒一响——夜已深沉，醒着的生灵唯有她自己，坐在那片紧张而悸动的岑寂的中心。也不知为何，这份孤独——在别的时辰她怎么也求之不得的——此刻竟给了妮蒂一种隐隐的快意。她沉在那劳作的静谧里，出了神，仿佛那双忙碌的手指被什么符咒摄住了。
+
+===Original===
+When suddenly she heard a startled motion upstairs, as if someone had got up hastily; then a rustling about the room overhead, which was Susan’s room. After a while, during which Nettie, restored by the sound to all her growing cares, rose instantly to consideration of the question, What had happened now? the door above was stealthily opened, and a footstep came softly down the stair. Nettie put down her work and listened breathlessly. Presently Susan’s head peeped in at the parlour door. After all, then, it was only some restlessness of Susan’s. Nettie took up her work, impatient, perhaps almost disappointed, with the dead calm in which nothing ever happened. Susan came in stealthy, pale, trembling with cold and fright. She came forward to the table in her white nightdress like a faded ghost. “Fred has never come in,” said Susan, in a shivering whisper; “is it very late? He promised he would only be gone an hour. Where *can* he have gone? Nettie, Nettie, don’t sit so quiet and stare at me. I fell asleep, or I should have found it out sooner; all the house is locked up, and he has never come in.”
+
+===Chinese===
+忽然，她听见楼上一阵受惊的响动，仿佛有人匆匆忙忙起了身；随后，头顶那间屋里一阵窸窣的走动——那是苏珊的屋子。过了一阵——这阵子里，那声响把妮蒂唤回到她那与日俱增的种种忧劳之中，她立时便转上这个念头：这回又出了什么事？——楼上的门给悄悄拨开，一个脚步轻轻地下了楼梯。妮蒂放下活计，屏着呼吸听。不多时，苏珊的头从客厅门口探了进来。说到底，不过是苏珊一时睡不安稳罢了。妮蒂重新拾起活计，心里透着不耐——对着这片从无事故的死寂，或许还近乎失望。苏珊走进来，蹑手蹑脚，脸色灰白，又冷又怕，浑身发抖。她一身白色睡衣，走到桌前，像一缕褪了色的幽灵。“弗雷德一直没进来，”苏珊用发颤的耳语说；“很晚了吗？他答应只出去一个钟头的。他*究竟*能上哪儿去了呢？妮蒂，妮蒂，别这么静静坐着，直瞪着我。我方才睡着了，不然早该发觉了；全宅都上了锁，他却一直没进来。”
+
+===Original===
+“If he comes we can unlock the house,” said Nettie. “When did he go out, and why didn’t you tell me? Of course I should have let Mrs. Smith know, not to frighten her; but I told Fred pretty plainly last time that we could not do with such hours. It will make him ill if he does not mind. Go to bed, and I’ll let him in.”
+
+===Chinese===
+“他回来我们再开锁就是，”妮蒂说。“他什么时候出去的，你怎么不告诉我？我自然该先告诉史密斯太太（Mrs. Smith）一声，免得吓着她；可是上回我把话对弗雷德说得很明白：这样的时候，我们消受不起。他再不留神，要闹出病来的。上床去，我来给他开门。”
+
+===Original===
+“Go to bed! it is very easy for you to say so; don’t you know it’s the middle of the night, and as dark as pitch, and my husband out all by himself?” cried Susan. “Oh, Fred, Fred! after all the promises you made, to use me like this again! Do you think I can go upstairs and lie shivering in the dark, and imagining all sorts of dreadful things happening to him? I shall stay here with you till he comes in.”
+
+===Chinese===
+“上床去！你说得倒轻巧；你不知道已是半夜了么，黑得像锅底，我丈夫一个人在外头？”苏珊嚷道。“哦，弗雷德，弗雷德！你许下那么多誓愿，到头来又这样作践我！你想我上得了楼去，在黑暗里哆嗦着躺下，由着脑袋想各样可怕的事落在他身上么？他不进来，我就在这儿陪你守着。”
+
+===Original===
+Nettie entered into no controversy. She got up quietly and fetched a shawl and put it round her shivering sister; then sat down again and took up her needlework. But Susan’s excited nerves could not bear the sight of that occupation. The rustle of Nettie’s softly-moving hand distracted her. “It sounds always like Fred’s step on the way,” said the fretful anxious woman. “Oh, Nettie, Nettie! do open the end window and look out; perhaps he is looking for the light in the windows to guide him straight! It is so dark! Open the shutters, Nettie, and, oh, do look out and see! Where do you suppose he can have gone to? I feel such a pang at my heart, I believe I shall die.”
+
+===Chinese===
+妮蒂没有争辩。她悄悄起身，取来一条披巾，围上她那位抖个不停的姐姐；然后重新坐下，拿起针线。可是苏珊那绷紧的神经，受不了这副劳作的景象。妮蒂那只轻柔移动的手发出的窸窣声，搅得她心神不定。“那声音听着，总像是弗雷德走在半路上，”这个焦灼不安的女人说。“哦，妮蒂，妮蒂！把头窗打开，往外看看吧；说不定他正望着窗户里的灯亮，好照直走回来呢！天太黑了！把护窗板拉开，妮蒂，哦，快朝外看看呀！你猜他会上哪儿去了呢？我心口这样一阵阵地疼，我想我要死了。”
+
+===Original===
+“Oh, no, you will not die,” said Nettie. “Take a book and read, or do something. We know what is about the worst that will happen to Fred. He will come home *like that* you know, as he did before. We can’t mend it, but we need not break our hearts over it. Lie down on the sofa, and put up your feet and wrap the shawl round you if you won’t go to bed. I can fancy all very well how it will be. It is nothing new, Susan, that you should break your heart.”
+
+===Chinese===
+“哦，不会的，你死不了，”妮蒂说。“拿本书读读，或是找点事做。弗雷德顶坏的结局是什么，我们心里有数。他到家时，还是会是*那副模样*，你知道的，跟从前一样。这我们改变不了，可也不必为它哭碎了心。你要是不肯上床，就在沙发上躺下，脚翘起来，披巾裹在身上。往后是什么情形，我全想象得出。你这样伤心断肠，苏珊，早不是头一回了。”
+
+===Original===
+“It’s you that have no feeling. Oh, Nettie, how hard you are! I don’t believe you know what it is to love anybody,” said Susan. “Hark! is that someone coming now?”
+
+===Chinese===
+“没心肝的是你。哦，妮蒂，你的心多硬啊！我不信你懂得爱一个人是怎么回事，”苏珊说。“听！这会儿可是有人来了？”
+
+===Original===
+They thought someone was coming fifty times in the course of that dreadful lingering night. Nobody came; the silence closed in deeper and deeper around the two silent women. All the world﻿—everything round about them, to the veriest atom﻿—seemed asleep. The cricket had stopped his chirrup in the kitchen, and no mouse stirred in the slumbering house. By times Susan dozed on the sofa, shivering, notwithstanding her shawl, and Nettie took up her needlework for the moment to distract her thoughts. When Susan started from these snatches of slumber, she importuned her sister with ceaseless questions and entreaties. Where had he gone?﻿—where did Nettie imagine he could have gone?﻿—and oh! would she go to the window and look out to see if anyone was coming, or put the candle to the window to guide him, if perhaps he might have lost the way? At last the terrible pale dawn came in and took the light out of Nettie’s candle. The two looked at each other, and acknowledged with a mutual start that the night was over. They had watched these long hours through with sentiments very different; now a certain thrill of sympathy drew Nettie nearer to her sister. It was daylight again, remorseless and uncompromising, and where was Fred, who loved the darkness? He had little money and less credit in the limited place where himself and his story were known. What could have become of him? Nettie acknowledged that there was ground for anxiety. She folded up her work and put out her candle, and promptly took into consideration what she could do.
+
+===Chinese===
+那个可怕而缠磨不尽的长夜里，她们五十次当有人来了。谁也没有来；寂静在那两个默然的女人四周，围拢得越来越深。整个世界——她们周遭的一切，直到最细小的一粒微尘——仿佛都睡熟了。厨房里蟋蟀的唧唧声止了，沉睡的宅子里连一只耗子也不曾动弹。苏珊不时在沙发上打着盹，裹着披巾仍冷得发抖；妮蒂便趁这空当拿起针线，好岔开心思。每当苏珊从这断续的小睡里惊起，她便缠住妹妹，问个没完，求个不住。他上哪儿去了？——妮蒂想他会上哪儿去了？——还有，哦！她可肯到窗口瞧瞧有没有人来，或是把蜡烛举到窗口给他引个亮——说不定他迷了路呢？末了，那可怕的、灰白的黎明渗了进来，把妮蒂烛上的光夺走了。两人彼此对望，一齐一惊，都认了：夜尽了。这许多时辰，她们怀着迥然不同的心绪守了过来；此刻，一丝同情的震颤，把妮蒂向姐姐身边拉近了。天光又亮了，不容情，也不容商议；而那个贪恋黑暗的弗雷德，人在何处？在这方圆有限的地方——他本人同他的底细无人不晓——他钱囊瘪瘪，信誉更薄。他能落到什么地步呢？妮蒂承认，这一层忧惧是有根有据的。她把活计叠起，吹熄蜡烛，随即盘算起自己能做什么来。
+
+===Original===
+“If you will go to bed, Susan, I shall go out and look for him,” said Nettie. “He might have stumbled in the field and fallen asleep. Men have done such things before now, and been none the worse for it. If you will go and lie down, I’ll see after it, Susan. Now it’s daylight, you know, no great harm can happen to him. Come and lie down, and leave me to look for Fred.”
+
+===Chinese===
+“你要是肯上床去，苏珊，我就出门找他去，”妮蒂说。“他兴许在野地里绊了一跤，就地睡着了。从前也有男人出过这样的事，并没因此吃半点亏。你肯去躺下，这事就归我，苏珊。你知道，如今天亮了，他吃不了多大亏。来，躺下歇着，找弗雷德的事，交给我。”
+
+===Original===
+“But you don’t know where to go, and he won’t like to have you going after him. Nettie, send to Edward,” said Susan; “he ought to come and look after his brother: he ought to have done it all through, and not to have left us to manage everything; and he hasn’t even been to see us for ever so long. But send to Edward, Nettie﻿—it’s his business. For Fred won’t like to have you going after him, and you don’t know where to go.”
+
+===Chinese===
+“可你不知道往哪儿去，他也不愿意你跟着他跑。妮蒂，打发人叫爱德华去吧，”苏珊说；“他本该来看看他哥哥的：这事从头到尾都该他来，不该把样样事撂给我们料理；他连这么久都没上门来看过我们。可是打发人叫爱德华去吧，妮蒂——这本是他的事。弗雷德不愿意你跟着他跑，你也不知道往哪儿去。”
+
+===Original===
+“Fred must have me going after him whether he likes it or no,” said Nettie, sharply, “and I shall not send to Dr. Edward. You choose to insult him whenever you can, and then you think it is his business to look after his brother. Go to bed, and leave it to me. I can’t leave you shivering here, to catch something, and be ill, and laid up for weeks. I want to get my bonnet on, and to see you in bed. Make haste, and come upstairs with me.”
+
+===Chinese===
+“不管弗雷德乐意不乐意，他都得由着我去跟他，”妮蒂尖声说，“我也不会打发人去请爱德华医生（Dr. Edward）。你们逮着机会就作践他，末了倒认为照看他哥哥是他分内的事。上床去，把事交给我。我不能让你在这儿抖着，受了寒，害起病来，一躺几个礼拜。我要戴上帽子，还得看着你上了床。快些，跟我上楼去。”
+
+===Original===
+Susan obeyed with some mutterings of inarticulate discontent. The daylight, after the first shock of finding that the night was really over, brought some comfort to her foolish heart. She thought that as Nettie said “no more harm” could come to him, he must be sleeping somewhere, the foolish fellow. She thought most likely Nettie was right, and that she had best go to bed to consume the weary time till there could be something heard of him; and Nettie, of course, would find it all out.
+
+===Chinese===
+苏珊依从了，嘴里含含糊糊咕哝出几句不平。天光，在头一阵“夜果真过去了”的震悚之后，给她那颗愚直的心带来几分安慰。她想，既然妮蒂说了他再出不了“大亏”，那他准是在什么地方睡着了呢，这个傻家伙。她想，多半还是妮蒂有理，她顶好上床去，把那倦人的时辰消磨过去，等有了他的什么消息再说；而这消息，妮蒂自然会打探得一清二楚。
+
+===Original===
+Such was the arrangement accordingly. Susan covered herself up warm, and lay thinking all she should say to him when he came home, and how she certainly never would again let him go out and keep it secret from Nettie. Nettie, for her part, bathed her hot eyes, put on her bonnet, and went out, quietly undoing all the bolts and bars, into the chill morning world, where nobody was yet awake. She was a little uncertain which way to turn, but noway uncertain of her business. Whether he had gone into the town, or towards the low quarter by the banks of the canal, she felt it difficult to conclude. But remembering her own suggestion that he might have stumbled in the field, and fallen asleep there, she took her way across the misty grass. It was still spring, and a little hoarfrost crisped the wintry sod. Everything lay forlorn and chill under the leaden morning skies﻿—not even an early market-cart disturbed the echoes. When the cock crew somewhere, it startled Nettie. She went like a spectre across the misty fields, looking down into the ditches and all the inequalities of the way. On the other side lay the canal, not visible, except by the line of road that wound beside it, from the dead flat around. She bent her steps in that direction, thinking of a certain mean little tavern which, somehow, when she saw it, she had associated with Fred﻿—a place where the men at the door looked slovenly and heated, like Fred himself, and lounged with their hands in their pockets at noon of working-days. Some instinct guided Nettie there.
+
+===Chinese===
+事情便这样定下了。苏珊把自己裹得暖暖的，躺着反复思量：等他回家时她要说的所有话，以及她断断乎再不会放他出门、还瞒着妮蒂了。妮蒂那边，洗了洗发烫的眼睛，戴上帽子，悄没声地拔开一重重门闩，走进那个清寒的晨的世界——那里还没有一个人醒来。往哪头走，她略有点拿不定；至于要办的事，她没有半分游移。他是进了镇子，还是奔运河岸边那片下等街坊去了，她觉得难以断定。可她记起自己那句揣度——他兴许绊倒在野地里，就地睡熟了——便踩着雾蒙蒙的草地，一路走去。时令还在早春，一层薄薄的白霜，把那犹带寒意的草皮冻得发脆。铅灰色的晨天底下，万物凄惶而清冷——连一辆赶早的菜市马车也不曾搅动这片空寂。不知何处一声鸡啼，倒叫妮蒂吃了一惊。她像个魅影一般穿过雾里的田野，一路低头察看沟渠，和道上每一处高低不平。运河卧在那一头，在四周死平的旷野上，除了贴着它蜿蜒的那一线道路，什么也望不见。她朝着那个方向迈步，心里想着某一家寒伧的小酒馆——不知怎么，她每次望见它，总把它同弗雷德连在一处——那地方，门口的汉子们一个个邋里邋遢、热汗蒸腾，像极了弗雷德本人，大白天做活的时辰，也把手插在口袋里，懒懒地荡着。一种直觉，把妮蒂引往了那里。
+
+===Original===
+But she had no need to go so far. Before she reached that place the first sounds of life that she had yet heard attracted Nettie’s attention. They came from a boat which lay in the canal, in which the bargemen seemed preparing to start on their day’s journey. Some men were leisurely leading forward the horses to the towing-path, while two in the boat were preparing for their start inside. All at once a strange cry rang into the still, chill air﻿—such a cry as startles all who can hear it. The men with the horses hurried forward to the edge of the canal, the bargemen hung over the side of their boat; visible excitement rose among them about something there. Nettie, never afraid, was less timid than ever this morning. Without thinking of the risk of trusting herself with these rude fellows alone, she went straight forward into the midst of them with a curiosity for which she could scarcely account; not anxiety, only a certain wonder and impatience, possessed her to see what they had here.
+
+===Chinese===
+可她不必走那么远。还没走到那地方，她至今听到的头一缕人世的声息，便引住了妮蒂的注意。声息来自运河里泊着的一条船，船上的船夫们似乎正准备动身，开始他们一天的行程。几个人慢悠悠地把马往纤道上牵，船里还有两个，正在舱内作动身的准备。蓦然间，一声怪叫在静冷的空气里荡开——那样的叫声，凡听得见的人无不心惊。牵马的人们急急赶到运河边上，船夫们扒着船舷探出身去；那里有什么东西，在他们中间激起一阵看得出的骚动。妮蒂素来不怕，这天早晨比平日更无怯意。她全不想想，孤身把自己交给这伙粗汉会有什么险处，径直走进他们当中，怀着一种连自己也说不明白的好奇；攫住她的并非忧惧，只是一阵说不出的诧异与焦切，要看他们这里到底得了什么。
+
+===Original===
+What had they there?﻿—not a man﻿—a dreadful drowned image, all soiled and swollen﻿—a squalid tragic form, immovable, never to move more. Nettie did not need to look at the dread, uncovered, upturned face. The moment she saw the vague shape of it rising against the side of the boat, a heap of dead limbs, recognisable only as something human, the terrible truth flashed upon Nettie. She had found not him, but It. She saw nothing more for one awful moment﻿—heaven and earth reeling and circling around her, and a horror of darkness on her eyes. Then the cold light opened up again﻿—the group of living creatures against the colourless skies, the dead creature staring and ghastly, with awful dead eyes gazing blank into the shuddering day. The girl steadied herself as she could on the brink of the sluggish current, and collected her thoughts. The conclusion to her search, and answer to all her questions, lay, not to be doubted or questioned, before her. She dared not yield to her own horror, or grief, or dismay. Susan sleeping, unsuspicious, in full trust of his return﻿—the slumbering house into which this dreadful figure must be carried﻿—obliterated all personal impressions from Nettie’s mind. She explained to the amazed group who and what the dead man was﻿—where he must be brought to﻿—instantly, silently, before the world was awake. She watched them lay the heavy form upon a board, and took off her own shawl to lay over it, to conceal it from the face of day. Then she went on before them, with her tiny figure in its girlish dress, like a child in the shadow of the rough but pitying group that followed. Nettie did not know why the wind went so chill to her heart after she had taken off her shawl. She did not see the unequal sod under her feet as she went back upon that dread and solemn road. Nothing in the world but what she had to do occupied the throbbing heroic heart. There was nobody else to do it. How could the girl help but execute the work put into her hand? Thinking neither of the hardship nor the horror of such dread work falling to her lot, but only this, that she must do it, Nettie took home to the unconscious sleeping cottage that thing which was Fred Rider; no heavier on his bearers’ hands today than he had been already for years of his wasted life.
+
+===Chinese===
+他们那里得了什么？——不是一个人——是一幅可怖的溺亡的形骸，浑身污胀——一具褴褛惨烈的躯壳，僵着，从此再不会动了。那张骇人的、袒露的、朝天仰着的脸，妮蒂不必去看。那模糊的形影刚在船舷边冒起——一堆死去的肢体，只认得出是人的形状——那可怕的真相，便电光一般击中了妮蒂。她找到的不是他，而是它。有那么一个骇人的瞬间，她眼前一无所见——天旋地转，绕着她颠簸回旋，一片黑暗的恐怖罩上了她的眼睛。随后，那冷光又豁然张开——一群活着的生灵衬着没有颜色的天空，那死去的东西直挺挺瞪着，惨白骇人，一双死去的眼睛，空茫茫地凝进这个战栗的白昼。姑娘在那滞缓的水流边上，勉力站稳身子，收拢了心神。她这场寻找的归结，她一切疑问的答案，就摆在眼前，不容置疑，也无从追问。她不敢向自己的恐怖、悲哀或惊惶低头。苏珊还睡着，全无疑心，满心笃信他就要回来——那座沉睡的小屋，这具可怕的形骸早晚要抬进去——这一切，把妮蒂心头切身的种种感应全抹去了。她即刻、悄然地——赶在世人未醒之前——向那惊呆的一群说明：死者是谁，是什么样的人，该把他抬到哪儿去。她看着他们把那沉重的身躯放上木板，又解下自己的披巾覆在上面，把它从天光眼前遮住。随后她走在他们前头，那娇小的身影裹在少女的衣裙里，衬着后面那群粗豪而怀着怜悯的汉子，倒像个孩子。妮蒂不明白，为什么解下披巾之后，那风一阵阵直凉进她的心口。她踏上那条可怖而肃穆的归途，也不曾看见脚下高低不平的草皮。除了她非做不可的事，世上再没有任何东西能撼住那颗悸动的英雄之心。没有旁人能做。这样一副交到她手里的活计，这姑娘又怎能不把它完成呢？这件可怕的差事落到她的命里，是何等艰苦、何等恐怖，她一概不去想；她只想一件事：她必须做。妮蒂就这样把那件东西——那便是弗雷德·莱德——抬回了那座浑然不觉的沉睡小屋；今天压在抬尸人手上的他，并不比他蹉跎岁月、潦倒半生里累年压在旁人身上的分量，更重一分。
 
 ### X / 十
 
